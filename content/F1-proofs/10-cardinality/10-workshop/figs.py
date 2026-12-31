@@ -84,8 +84,7 @@ def walks(t, num):
         for a, b in zip(sorted(at), sorted(at)[1:], strict=False):
             if b == a + 1:
                 (x1, y1), (x2, y2) = at[a], at[b]
-                near = abs(x1 - x2) <= 58 and abs(y1 - y2) <= 58
-                s.line(x1, y1, x2, y2, BLUE if near else '#c9d3de', 3 if near else 1.6)
+                s.line(x1, y1, x2, y2, BLUE, 2.6)
         for n, (x, y) in at.items():
             special = (x, y) == (x0 + 29 + 58 * 3, 94 + 58 * 3)
             s.dot(x, y, '#fdeedd' if special else '#e9f0dc', 16)

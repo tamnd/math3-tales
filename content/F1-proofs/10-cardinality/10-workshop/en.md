@@ -58,11 +58,11 @@ Now look at the three slips. Is there one that lists just what lies on the plate
 | 3 | knife, fork | fork | fork, spoon | nothing |
 | 4 | nothing | fork | fork, spoon | knife |
 
-They never agree. At each change the plate steps aside. Suppose the slip under the fork listed just what lies on the plate. If the fork is on the plate, its name stands on its slip, and then by the rule it must not be on the plate. If it is not on the plate, its name is missing on its slip, and then it must be there. There are $8\cdot8\cdot8=512$ ways to write three slips, and a program has tried them all, but the reason needs only one slip at a time. It also holds for a drawer without a bottom. You have laid the Club of the Sleepless from Tale 10.6 on a plate.
+They never agree. At each change the plate steps aside. Suppose the slip under the fork listed just what lies on the plate. If the fork is on the plate, its name stands on its slip, and then by the rule it must not be on the plate. If it is not on the plate, its name is missing on its slip, and then it must be there. There are $8\cdot8\cdot8=512$ ways to write three slips, and a program has tried them all, but the reason needs only one slip at a time. It also holds for a drawer with endlessly many things. You have laid the Club of the Sleepless from Tale 10.6 on a plate.
 
 ### 3. Peas on a napkin
 
-Take a napkin or a sheet with squares, and think of it as endless to the right and downwards. The rows and the columns have the numbers 0, 1, 2, ... Now lay out dried peas, first pea 0, then pea 1, and so on, one on each square. In which order must you go, so that each square gets its pea at some time? One way is the way of the cat in Tale 10.3: pea 0 in the corner, then one slanting row after the other, always from the right above to the left below. Guess which pea will lie in row 3 and column 3. Then lay them out, and read on after that.
+Take a napkin or a sheet with squares, and think of it as endless to the right and downwards. The rows and the columns have the numbers 0, 1, 2, ... Now lay out dried peas, first pea 0, then pea 1, and so on, one on each square. In which order must you go, so that each square gets its pea at some time? One way is the way of the cat in Tale 10.3: pea 0 in the corner, then one slanting row after the other, always from the right above to the left below. Another way goes in squares: pea 0 in the corner, then down the next column as far as the peas reach, then along the next row from the left up to the corner, and so on. After each such turn the peas fill a larger square. A third way lays out all of row 0 first. Guess which pea will lie in row 3 and column 3. Then lay them out, and read on after that.
 
 | Row | Column | Along the slants | In squares | First all of row 0 |
 |---:|---:|---:|---:|---|
@@ -71,7 +71,7 @@ Take a napkin or a sheet with squares, and think of it as endless to the right a
 | 3 | 3 | 24 | 15 | never |
 | 9 | 9 | 180 | 99 | never |
 
-![Figure 2. Two walks over the napkin. On the left the peas go along the slants. On the right they go down a new column and then along a new row.](figs/03-en.svg)
+![Figure 2. Two walks over the napkin. On the left the peas go along the slants, and after pea 14 the walk leaves the picture for a time. On the right they go down a new column and then along a new row.](figs/03-en.svg)
 
 Both walks reach each square, and they give different numbers. So the number of a pea says something about the walk. That each square gets a number at all says something about the napkin: the pairs are countable. The third walk also uses peas without end and does not get beyond the first row. A plan that fails does not show that all plans fail.
 
@@ -95,7 +95,7 @@ The first ones are for the time until the soup. For the last two the train may b
 2. Four, for with three each could have another colour. For three of the same colour one needs seven, for with six there could be two of each colour.
 3. The slants before the one with $2+5=7$ hold $1+2+\dots+7=28$ peas, the peas 0 to 27. So this slant begins with pea 28 in row 0, and in row 2 lies pea 30. Since $1+2+\dots+9=45$, pea 45 begins the slant with the sum 9, and pea 50 lies in row 5 and column 4.
 4. On the four cards the diagonal has beat 3 of the first, beat 2 of the second, beat 1 of the third and beat 0 of the fourth. These are 1, 1, 1 and 0. The opposites are 0, 0, 0 and 1. In the order of the beats 0 to 3 the pattern is 1 0 0 0. It differs from each card at one beat.
-5. The first two are countable. A pattern with finitely many strikes is known by the finite list of its strikes, and these lists are countable (Tale 10.4). The third is uncountable. Put a rest after each beat of any pattern: then two strikes never follow each other directly, and different patterns stay different. If the third collection were countable, all patterns would be countable.
+5. The first two are countable. A pattern with exactly one strike is known by the number of that beat. A pattern with finitely many strikes is known by the finite list of its strikes, and these lists are countable (Tale 10.4). The third is uncountable. Put a rest after each beat of any pattern: then two strikes never follow each other directly, and different patterns stay different. If the third collection were countable, all patterns would be countable.
 6. Put the beats of the first drummer on the beats 0, 2, 4, ... and those of the second on 1, 3, 5, ... From two patterns comes one, and each single pattern can be taken apart into two again. That is a pairing.
 7. For example $\frac13=0.333\dots$ The list contains only numbers whose digits come to an end. That they are countable is right, but there are others.
 8. Neither follows. World A: two guests who do not greet each other. World B: two guests who greet each other. In both all three rules hold.
@@ -105,8 +105,8 @@ The first ones are for the time until the soup. For the last two the train may b
 
 | Question | Answer of the chapter | When to be careful |
 |---|---|---|
-| When do two collections have the same size? | When their members can be paired, one to one | A pairing that fails proves nothing |
-| What is finite? | What can be paired with the numbers 1 to $n$ | Only there is each part that misses something smaller |
+| When do two collections have the same size? | When their members can be paired, one to one | An attempt that leaves something over does not prove that the sizes differ |
+| What is finite? | What can be paired with the numbers 1 to $n$ | Only for finite collections is a part, with something left out, always smaller than the whole |
 | What is countable? | What fits on a list on which each member has a place | A walk can get lost in the first row |
 | Is everything countable? | No. The diagonal makes a pattern that is missing on the list | Ask whether the new thing belongs on the list |
 | Is there a largest size? | No. A collection has always more clubs than members | So there is no collection of all things |
@@ -135,10 +135,10 @@ The first ones are for the time until the soup. For the last two the train may b
 
 ## The next door
 
-At noon the soup came, and the peas were in it. The drummer beat time with two spoons. Alice counted: he had struck five times. Then she held her own spoon still in the air.
+At noon the soup came, and the peas were in it. The drummer beat time with two spoons. Alice counted: he had struck five times. Then she stopped, with her own spoon in the air, for a question had come to her.
 
 In this chapter they had counted guests, fractions and drums, and each time the numbers 0, 1, 2, ... had been there already, like the plates on the table. They had put them on doors and on pages. They had proved that these numbers go on without an end, and that they are the smallest endless size. But nobody had said what they *are*. Five guests one can see. Has anybody ever seen a five?
 
 ![Figure 3. An empty bowl, and beside it the numbers. Somebody must have begun with one of them.](figs/04-en.svg)
 
-Professor Abel pushed the sugar bowl across to them. It was empty, for Oliver had been there before him. How many lumps are in it? None, said Oliver. Good, said the professor, then we have something to begin with. Outside, the hills became lower, and in the end there was only a plain, wide and bare, without a house and without a tree. The train slowed down. Can one build all numbers there from an empty bowl and the word "next"? And who made the first one?
+Professor Abel pushed the sugar bowl across to them. It was empty, for Oliver had been there before him. How many lumps are in it? None, said Oliver. Good, said the professor, then we have something to begin with. Outside, the hills became lower, and in the end there was only a wide, bare plain. The train slowed down. Can one build all numbers there from an empty bowl and the word "next"? And who made the first one?

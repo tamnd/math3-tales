@@ -21,24 +21,24 @@ TEXT = {
                 'The list f with two slots and the new pattern with one slot', 'A word that goes to the shelf, and proofs that rest on proofs',
                 'Five things in four places on the paper, thirteen umbrellas and twelve holes in the head', 'What rests on what: rule, letter, steps and the yes']),
     'vi': dict(
-        sign='nửa trang giấy', bag='100 trang', strip='danh sách trên giấy', end='đến đây hết giấy', place='chỗ', number='số',
+        sign='nửa trang giấy', bag='100 trang', strip='danh sách trên giấy', end='đến đây hết giấy', place='vị trí', number='số',
         rule='quy tắc', twice='nhân hai', page='trang', beat='nhịp', answer=['gõ', 'hoặc nghỉ'], new='điệu mới', opp='làm ngược lại',
         word='inferInstance', order='hãy đến kệ', top=('phân số là đếm được', 'một chứng minh trên kệ'),
         mid=[('các cặp số là đếm được', 'một chứng minh'), ('phần của tập đếm được', 'một chứng minh')], low=('một ít quy tắc gốc', 'nhận mà không chứng minh'),
-        paper='trên giấy: 5 vật, 4 chỗ', mind='trong đầu: 13 chiếc ô, 12 cái lỗ', yes='có', noyes='chưa trả lời',
-        a=('quy tắc trên một dòng', 'nắm giữ danh sách vô tận'), b=('một chữ cái f', 'thay cho mọi danh sách'), c=('năm dòng', 'bước nào cũng đúng với mọi f'),
-        d=('chứng minh trên kệ', 'lấy xuống bằng một từ'), e=('có', 'cho đúng điều viết trên giấy'),
+        paper='trên giấy: 5 vật, 4 chỗ', mind='trong đầu: 13 chiếc ô, 12 cái lỗ', yes='được', noyes='chưa trả lời',
+        a=('quy tắc trên một dòng', 'ghi được danh sách vô tận'), b=('một chữ cái f', 'thay cho mọi danh sách'), c=('năm dòng', 'bước nào cũng đúng với mọi f'),
+        d=('chứng minh trên kệ', 'lấy xuống bằng một từ'), e=('được', 'cho đúng điều viết trên giấy'),
         titles=['Ô cửa nhỏ có song sắt, hai bàn tay, Alice cầm tờ khai và Oliver xách va li', 'Một dải giấy ghi số chẵn và một quy tắc nhân hai',
                 'Danh sách f có hai khe và điệu mới có một khe', 'Một từ đi đến kệ, và những chứng minh dựa trên chứng minh',
-                'Trên giấy năm vật vào bốn chỗ, trong đầu mười ba chiếc ô và mười hai cái lỗ', 'Cái gì dựa trên cái gì: quy tắc, chữ cái, các bước và tiếng có']),
+                'Trên giấy năm vật vào bốn chỗ, trong đầu mười ba chiếc ô và mười hai cái lỗ', 'Cái gì dựa trên cái gì: quy tắc, chữ cái, các bước và tiếng được']),
 }
 
 
 def window(t, num):
     s = Sheet(700, 330)
     s.rect(30, 20, 300, 290, '#e6ddcc', DARK, 2.2, r=8)
-    s.rect(92, 34, 176, 30, '#fff', INK, 1.5, r=5)
-    s.text(180, 54, t['sign'], bold=True)
+    s.text(400, 112, t['sign'], bold=True)
+    s.line(388, 120, 360, 218, GREY, 1.6)
     s.rect(80, 78, 200, 160, '#4a4f58', DARK, 3)
     s.poly([(150, 100), (210, 100), (232, 134), (128, 134)], '#4f7f52', INK, 1.6)
     s.poly([(132, 135), (228, 135), (262, 236), (98, 236)], LAMP, LAMP, 1)
@@ -50,7 +50,8 @@ def window(t, num):
     s.rect(70, 240, 220, 16, WOOD, DARK, 1.8)
     s.rect(130, 256, 100, 7, '#23262b', INK, 1)
     s.add(kit.person('alice', 400, 306, 1.2, -1))
-    s.rect(350, 232, 26, 17, '#fff', INK, 1.4)
+    s.rect(340, 222, 40, 27, '#fff', INK, 1.4)
+    s.line(346, 231, 374, 231, INK, 1.2)
     s.add(kit.person('oliver', 490, 306, 1.2, -1))
     s.rect(524, 236, 106, 70, '#a9713f', INK, 2, r=7)
     s.rect(562, 224, 30, 12, 'none', INK, 3, r=4)
@@ -139,11 +140,16 @@ def claims(t, num):
     for k, g in enumerate(goal):
         x, y = 61 + 58 * k, 82 + 0 * g
         s.arrow(x, y + 11, 90 + 58 * g + (7 * (k - 1.5) if g == 1 else 0), 152, GREY, 2)
-        s.dot(x, y, ORANGE if g == 1 else INK, 9)
+        s.rect(x - 9, y - 14, 18, 17, ORANGE if g == 1 else '#8d9199', INK, 1.5, r=3)
+        s.rect(x - 16, y + 1, 32, 6, ORANGE if g == 1 else '#8d9199', INK, 1.5, r=3)
+    s.rect(56, 154, 242, 10, WOOD, DARK, 1.6)
     for g in range(4):
-        s.rect(68 + 58 * g, 156, 44, 28, '#dfeaf6', INK, 1.6, r=4)
+        x = 90 + 58 * g
+        s.path(f'M {x} 164 V 180 A 7 7 0 0 0 {x + 14} 180 V 174', INK, 3)
     for k in range(13):
-        s.dot(385 + 23 * k, 82, INK, 7)
+        x = 385 + 23 * k
+        s.line(x, 80, x, 98, INK, 2)
+        s.poly([(x - 10, 82), (x - 7, 73), (x, 69), (x + 7, 73), (x + 10, 82)], INK, INK, 1)
     for k in range(12):
         s.rect(387 + 23 * k, 158, 17, 26, '#dfeaf6', INK, 1.5, r=4)
     s.rect(117, 206, 120, 46, '#dff0e2', '#4f7f52', 2.6, r=8)

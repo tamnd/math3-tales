@@ -7,17 +7,17 @@ by: "Notice beside the small window in the station"
 
 Oliver came to the station with a suitcase full of even numbers.
 
-He had written all night. The form for the journey had half a page of room for things that one takes along, and he wanted to take along something endless. In the suitcase lay a hundred pages with fifty numbers on each, beginning with 0. The last one was 9,998, and after it Oliver had fallen asleep.
+He had written all night. The form for the journey had half a page of room for things that one takes along, and he wanted to take along something endless. In the suitcase lay a hundred pages with fifty numbers on each, beginning with 0. Above them he had written: *These are all even numbers.* The last one was 9,998, and after it Oliver had fallen asleep.
 
-At the end of the platform was a small window with a grille. Behind it burned a lamp, and under the lamp lay two hands in grey sleeves. That was the clerk. He read what one pushed through the slot, line by line, and then he said one of two words. Oliver pushed the first page through the slot, then the second.
+At the end of the platform was a small window with a grille. Behind it burned a lamp, and under the lamp lay two hands in grey sleeves. That was the clerk. One pushed a claim through the slot, together with its proof, and he checked it line by line. If each step was right, he said yes, and otherwise no. Oliver pushed the first page through the slot, then all the others.
 
 "No," said the clerk.
 
 ![Figure 1. The small window at the station. The form has half a page, and Oliver's list has a hundred.](figs/01-en.svg)
 
-He did not say why. The porter, who had brought the luggage, knew the reason: on a hundred pages there is not one even number more than 9,998. So the list was not there. There was only its beginning.
+He did not say why. The porter, who had brought the luggage, knew the reason: 10,000 is an even number too, and it was on none of the hundred pages. The claim above the list was false. There was only the beginning of the list.
 
-Alice took the form and wrote a single line on it: *at place $n$ stands the number $2n$.* That is the whole list. What stands at place 500? The number 1,000. At place 7 million? 14 million. The line answers each question of this kind, although nobody has written the answers down.
+Alice took the form and wrote a single line on it: *at place $n$ stands the number $2n$.* This is a rule for the whole list. What stands at place 500? The number 1,000. At place 7 million? 14 million. The line answers each question of this kind, although nobody has written the answers down. And now the claim has a proof: each even number is $2n$ for some $n$, so it stands at place $n$.
 
 | Endless thing | The rule on one line | A question to the rule | Answer |
 |---|---|---|---|
@@ -25,7 +25,7 @@ Alice took the form and wrote a single line on it: *at place $n$ stands the numb
 | the even numbers | at place $n$ stands $2n$ | what stands at place 500? | 1000 |
 | a drum pattern | strike if 3 divides the number of the beat | what happens at beat 900? | a strike |
 
-An endless list does not need endless paper. It needs a **rule** that says for each place what stands there, and a rule can be short.
+So an endless list fits on half a page if it has a **rule** that says for each place what stands there.
 
 ![Figure 2. Two ways to hold a list. The strip of paper stops somewhere. The rule takes a place and gives the number.](figs/02-en.svg)
 
@@ -57,7 +57,7 @@ From $f$ she makes the new pattern by a rule. At beat $n$ look at page $n$, ther
 
 ## Five lines on the form
 
-The clerk reads only a language in which each word has one fixed meaning. The language and the program that checks it are called **Lean**, for there is no person behind the grille. This is the proof from Tale 10.5 as Lean reads it.
+The clerk reads only a language in which each word has one fixed meaning. The language is called **Lean**. The hands in the grey sleeves are only our picture: behind the grille works a program, and it is called Lean too. This is the proof from Tale 10.5 as Lean reads it.
 
 ```lean
 theorem diagonal (f : ℕ → ℕ → Bool) : ¬ Function.Surjective f := by
@@ -67,7 +67,7 @@ theorem diagonal (f : ℕ → ℕ → Bool) : ¬ Function.Surjective f := by
   simp at h
 ```
 
-One does not have to be able to write this. But one can read it, if somebody points at the words.
+One does not have to be able to write this. But one can read it, if somebody points at the signs. The sign `¬` means "not". `Function.Surjective f` says that each pattern stands on some page of $f$. With `:= by` the claim ends and the steps of the proof begin. The piece `fun n => !f n n` is a rule like the one on Alice's form: it takes $n$ and gives what stands behind the arrow. There `!` turns strike into rest and rest into strike. In `⟨k, hk⟩` two things are held together, a page and a fact about it. And `congrFun` is the step "if two patterns are equal, they agree at each beat".
 
 | On the form | In words |
 |---|---|
@@ -78,13 +78,13 @@ One does not have to be able to write this. But one can read it, if somebody poi
 | `have h := congrFun hk k` | page $k$ and the opposite pattern agree at each beat, so also at beat $k$ |
 | `simp at h` | so a strike would be a rest there: this cannot be, and the supposition falls |
 
-The sign `!` turns strike into rest and rest into strike. In `!f n n` the letter `n` stands twice, once for the page and once for the beat. That is the diagonal, and it needs no picture.
+In `!f n n` the letter `n` stands twice, once for the page and once for the beat. This is the diagonal.
 
 At first Alice forgot the last step. It seemed to her that everything had been said. "No," said the clerk. She added it. "Yes," said the clerk, in the same voice.
 
-So a no does not mean that the claim is false. The claim was just as true a minute before. The no means only that this paper is not yet a proof of it.
+So a no does not always mean that the claim is false. Oliver's claim was false, but this one was just as true a minute before. The no means only that the paper is not a proof of its claim.
 
-And did the clerk look through a list? He could not have done it, there are too many, and each is endless. He read five lines. Each step is right for *every* $f$, and therefore the claim is right for every $f$ too.
+And did the clerk look through the lists? There are too many, and each is endless. He read five lines. Each step is right for *every* $f$, and therefore the claim is right for every $f$ too.
 
 ## One word for the fractions
 
@@ -98,7 +98,7 @@ example : Countable ℚ := inferInstance
 
 Here ℚ is the name for all fractions. On the left of `:=` stands the claim, and on the right one word instead of a proof. Is that not the same as "everybody knows that"? It looks so. But the word is an order. It says: go to the shelf and find a proof for this.
 
-Behind the clerk there is a long shelf, called **Mathlib**, with proofs that many people have written. On it lies a proof that the fractions are countable. It rests on other proofs, and these on others again, down to a few basic rules. All of them have gone through the window too. If there had been no such proof on the shelf, the one word would have got a no.
+Behind the clerk there is a long shelf, called **Mathlib**, with proofs that many people have written. On it lies a proof that the fractions are countable. It rests on other proofs, and these on others again, down to a few basic rules. All these proofs have gone through the window too. Only the basic rules are taken without a proof. If there had been no such proof on the shelf, the one word would have got a no.
 
 ![Figure 4. The one word goes to the shelf. The proof that lies there rests on other proofs, and in the end all of them rest on the basic rules.](figs/04-en.svg)
 
@@ -115,7 +115,7 @@ example (f : Fin 5 → Fin 4) : ∃ x y, x ≠ y ∧ f x = f y :=
 
 "Yes," said the clerk. Oliver threw his hat into the air. The clerk had approved the umbrellas!
 
-Had he? Read the first line. `Fin 5` stands for five things with the numbers 0 to 4, and `Fin 4` stands for four places. The rest of the line says: there are two different things $x$ and $y$ that get the same place. The second line fetches the pigeonhole principle from the shelf, under its long name, and `by simp` checks that 4 is less than 5. All this is right. But no thirteen stands there, and no twelve. Somebody had proved it for five hats on four hooks.
+Had he? Read the first line. `Fin 5` stands for five things with the numbers 0 to 4, and `Fin 4` stands for four places. The sign `∃` means "there is", and `∧` means "and". So the rest of the line says: there are things $x$ and $y$, they are different, and they get the same place. The second line fetches the pigeonhole principle from the shelf, under its long name, and `by simp` checks that 4 is less than 5. All this is right. But no thirteen stands there, and no twelve. Somebody had proved it for five hats on four hooks.
 
 | What Oliver meant | What stood on the paper |
 |---|---|
@@ -160,7 +160,7 @@ The porter shook hands with everybody, and with Euclid too. Alice took her umbre
 >
 > **What a yes means.** If the program accepts a proof, then the claim that was typed follows from its basic rules. Whether this claim says what we had in mind, a person must check by reading it.
 
-In the language of the window $f(k)_n$ is written `f k n`, without brackets, and `!` does what the subtraction from 1 does in the formula. The sign `¬` means "not", `∃` means "there is", and `∧` means "and". The line `intro hf` begins a proof by contradiction as in Chapter 3: one supposes the opposite and comes to something impossible.
+In the language of the window $f(k)_n$ is written `f k n`, without brackets, and `!` does what the subtraction from 1 does in the formula. The line `intro hf` begins a proof by contradiction as in Chapter 3: one supposes the opposite and comes to something impossible.
 
 For the secret one also relies on the program itself. The part of it that has the last word is kept small on purpose, so that people can examine it.
 
@@ -188,6 +188,6 @@ For the secret one also relies on the program itself. The part of it that has th
 
 ## History notes
 
-**A yes for the card.** Lean was begun by Leonardo de Moura in 2013. Its library Mathlib grows through the work of a large community. In 2021 Jesse Michael Han and Floris van Doorn described a proof, checked by Lean, that the continuum hypothesis can neither be proved nor refuted from the usual axioms. So even the porter's card has been at the small window: not its question, but the stamp that says that the rules do not answer it.
+**A yes for the card.** Lean was begun by Leonardo de Moura in 2013. Its library Mathlib grows through the work of a large community. In 2021 Jesse Michael Han and Floris van Doorn described a proof, checked by Lean, that the continuum hypothesis can neither be proved nor refuted from the usual axioms. So the porter's stamp has been at the small window too: Lean has checked that the rules do not answer the question on the card.
 
 *Source: Jesse Michael Han and Floris van Doorn, "A Formal Proof of the Independence of the Continuum Hypothesis", arXiv 2102.02901; Lean FRO, "About", lean-lang.org.*
