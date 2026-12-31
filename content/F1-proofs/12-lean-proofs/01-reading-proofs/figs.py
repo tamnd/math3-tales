@@ -6,32 +6,32 @@ from sums import NEAR, SQUARES
 OAK, CHALK, WOOD, GOOD = '#3d3630', '#f4f1e8', '#b9a27e', '#398d76'
 TEXT = {
     'en': dict(
-        lines=['1  Suppose that some fraction has the square 2.', '2  Write it as a/b in lowest terms.', '3  So a²/b² = 2.', '4  So a² = 2b².',
+        lines=['1  Suppose that some fraction has the square 2.', '2  a/b in lowest terms: only 1 divides both.', '3  So a²/b² = 2.', '4  So a² = 2b².',
                '5  So a² is even.', '6  So a is even. This is easy.', '7  So a = 2c, with a whole number c.', '8  So 4c² = 2b², which gives b² = 2c².',
                '9  So b is even too, for the same reason.', '10  So 2 divides both, against line 2.'],
         square='square', suppose='1 suppose: a/b has the square 2', low='2 lowest terms', first='lines 3 to 6', first2='show: a is even', second='lines 7 to 9', second2='show: b is even',
-        against='10 against line 2', out='outside the frame: no such fraction', easy='easy', nailed='nailed: a reason in the margin', loose='loose: no reason yet',
+        against='10 against line 2', out='outside the frame: no such fraction', easy='easy', like='the same as 6', nailed='nailed: a reason in the margin', loose='loose: no reason yet',
         with2='with 2', with4='with 4', p2=['a² = 2b²', '2 divides a²', '2 divides a'], p4=['a² = 4b²', '4 divides a²', '4 divides a'], q='why?', wrong='a = 2: false', line='line', number='number',
         fr='rules of fractions', even='what "even" means', gap='?', gap2='the missing reason', titles=[
             'A high dark gate with ten lines of chalk, a ladder with ten rungs, Oliver, Alice, the keeper and the cat',
             'A line of numbers from 1.9 to 2.3 with the squares 1.96, 1.9988, 2.0069 and 2.25',
             'A frame with four boxes: suppose, a is even, b is even, against line 2. Outside the frame stands the result',
-            'A ladder with ten rungs. The sixth is loose and has the word easy',
+            'A ladder with ten rungs. The sixth is loose and has the word easy, and the ninth is loose too',
             'Two columns with lines 4, 5 and 6, on the left with 2, on the right with 4, where line 6 is false',
             'The numbers 1 to 10 with their squares; the even ones are dark in both rows',
             'A tree of the ten lines: lines 6 and 9 lie on an empty box']),
     'vi': dict(
-        lines=['1  Giả sử có một phân số mà bình phương bằng 2.', '2  Viết phân số ấy thành a/b tối giản.', '3  Vậy a²/b² = 2.', '4  Vậy a² = 2b².',
+        lines=['1  Giả sử có một phân số mà bình phương bằng 2.', '2  Viết thành a/b tối giản: ước chung chỉ có 1.', '3  Vậy a²/b² = 2.', '4  Vậy a² = 2b².',
                '5  Vậy a² là số chẵn.', '6  Vậy a là số chẵn. Điều này dễ.', '7  Vậy a = 2c, với c là số tự nhiên.', '8  Vậy 4c² = 2b², suy ra b² = 2c².',
                '9  Vậy b cũng là số chẵn, lý do như trên.', '10  Vậy 2 là ước chung, trái với dòng 2.'],
         square='bình phương', suppose='1 giả sử: a/b có bình phương bằng 2', low='2 tối giản', first='dòng 3 đến dòng 6', first2='cho thấy a chẵn', second='dòng 7 đến dòng 9', second2='cho thấy b chẵn',
-        against='10 trái với dòng 2', out='ra khỏi khung: không có phân số như thế', easy='dễ', nailed='đã đóng đinh: có lý do ghi bên lề', loose='nằm hờ: chưa có lý do',
+        against='10 trái với dòng 2', out='ra khỏi khung: không có phân số như thế', easy='dễ', like='lý do như bậc 6', nailed='đã đóng đinh: có lý do ghi bên lề', loose='nằm hờ: chưa có lý do',
         with2='với số 2', with4='với số 4', p2=['a² = 2b²', 'a² chia hết cho 2', 'a chia hết cho 2'], p4=['a² = 4b²', 'a² chia hết cho 4', 'a chia hết cho 4'], q='tại sao?', wrong='a = 2: sai', line='dòng', number='số',
         fr='quy tắc phân số', even='nghĩa của chữ "chẵn"', gap='?', gap2='lý do còn thiếu', titles=[
             'Cánh cổng cao màu sẫm có mười dòng phấn, chiếc thang mười bậc, Oliver, Alice, người gác cổng và con mèo',
             'Trục số từ 1,9 đến 2,3 với các bình phương 1,96; 1,9988; 2,0069 và 2,25',
             'Một khung có bốn ô: giả sử, a chẵn, b chẵn, trái với dòng 2. Kết quả nằm ngoài khung',
-            'Chiếc thang mười bậc. Bậc thứ sáu nằm hờ và mang chữ dễ',
+            'Chiếc thang mười bậc. Bậc thứ sáu nằm hờ và mang chữ dễ, bậc thứ chín cũng nằm hờ',
             'Hai cột với dòng 4, 5, 6: bên trái là số 2, bên phải là số 4 và dòng 6 sai',
             'Các số từ 1 đến 10 và bình phương; số chẵn tô đậm ở cả hai hàng',
             'Cây của mười dòng: dòng 6 và dòng 9 nằm trên một ô trống']),
@@ -112,10 +112,10 @@ def ladder(t, num):
     s.line(210, 366, 210, 14, WOOD, 11)
     for i in range(10):
         y = 32 + i * 35
-        if i == 5:
+        if i in (5, 8):
             s.add(f'<g transform="rotate(-7 150 {y})"><rect x="76" y="{y - 6}" width="148" height="12" rx="6" fill="{ORANGE}"/></g>')
             s.path(f'M236 {y - 14}a17 17 0 1 1 -2 26', stroke=ORANGE, width=2.5)
-            s.text(272, y + 6, '"' + t['easy'] + '"', ORANGE, at='start', size=19, bold=True)
+            s.text(272, y + 6, '"' + t['easy'] + '"' if i == 5 else t['like'], ORANGE, at='start', size=19 if i == 5 else 16, bold=True)
         else:
             s.rect(90, y - 5, 120, 10, WOOD, r=3)
             for x in (90, 210):
