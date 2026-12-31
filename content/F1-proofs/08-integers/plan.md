@@ -1,60 +1,59 @@
-# Plan: The Two Jugs
+# Plan of F1 Chapter 8: The Two Jugs | Hai chiếc bình
 
-F1, Chapter 8, sections 8.1 to 8.6. This page is for writers. It tells the end.
+The place is the yard of a mason: stones, rods, carts and two jugs. The guest of the chapter is the mason. He has no name. In Vietnamese he is "bác thợ đá" in each tale.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The eighth gate stands alone in a field, beside a stone yard. Its sign says: THIS GATE OPENS WHEN THE WALL STANDS. On the left of the gate 252 fingers of wall are missing, on the right 198. The yard has one mason, and her apprentice has not been seen since Thursday |
-| Clock | The frost comes on Saturday night. Mortar that is not in the wall by then is lost |
-| Mystery | What is behind the last heap, on the old piece of wall? And who in the post office knows what the mason writes to her sister? The first question is answered in 8.6. The second one belongs to Chapter 9 |
-| Low point | 8.5. The four-litre can has a hole. The first tub of mortar gets five litres of water, and it runs out of the wall. There are eight sacks of lime left for eight rows |
-| Rescue | 8.5. Two jugs without marks, of three and of five litres, make each number of litres, and so also four |
-| Tool | One question: does it go in without a rest? If it does not, look at the rest |
-| Door riddle | It is printed over 8.1. The answer is the rest of a division |
-| Way out | The wall stands, the gate opens, and Vernaxa punches the eighth hole. On the old wall, written in twos, is the number 3233, and under it a note from the post office. It asks the finder to come. This opens Chapter 9 |
+The summit of the chapter is 8.5: the smallest amount that two jugs can make divides each amount that they can make. So it is the longest common measure, which 8.4 found with two cords.
 
-## The chain
+## What the reader can explain after the chapter
 
-| Day | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Monday | 8.1 The Rules of the Yard | The mason sent her apprentice for a stone that is longer than nothing and shorter than one finger. It is an old joke. Each apprentice comes back after an hour, but this one is thorough. He comes back only if somebody can tell him why there is none, and the slate of the yard has eight rules and no room for a ninth | if there were such stones, one of them would be the shortest, and that many times that stone would be shorter still. Jexver comes home. He has found another thing: a stone that is one finger too long |
-| Tuesday | 8.2 What Goes In without a Rest | A wall is built with one rod. It must go into each stone without a rest. No rod goes into the stone of 61 fingers. The lowest stone at the gate is half in the earth, and nobody can measure it | the rod goes into the whole row and into the other stones, so it goes into the hidden one too |
-| Wednesday | 8.3 The Last Cart | The carter drives with six stones or not at all. 47 foot stones make 7 carts and leave 5. Then the post office wants 47 stones back, and Alice only puts a minus in front of the carts | for a debt of 47 one sends 8 carts, and one stone comes back. The heap is low now |
-| Thursday | 8.4 The Longest Rod That Fits Both | The wall needs as few joints as possible, so the rod must be as long as possible. Oliver makes two lists. Alice has two cords and cuts the short one off the long one, again and again | 18 fingers. A row has 14 stones on the left and 11 on the right |
-| Friday | 8.5 The Two Jugs | The mortar needs exactly four litres. Oliver pours, and the carter brings two bigger jugs, of 6 and of 15 litres, to save time | with 3 and 5 each litre can be made. With 6 and 15 nobody ever gets four, and Jexver need not try. He goes to bed |
-| Saturday | 8.6 The Tally on the Wall | The book of the mason says 148 stones, the book of the apprentice says 200. Both have counted right. Behind the last heap there are notches in the old wall | she counts in dozens and he in tens. The notches are in twos: 3233. The gate opens |
+| Section | Idea | Wrong belief before it | Scene that shows it |
+|---|---|---|---|
+| 8.1 The Rules of the Yard | Eight rules are given. The other facts are proved from them: a number times 0, minus times minus, the turn of an inequality, cancelling, no whole number between 0 and 1 | "Minus times minus is plus" is a habit, and "nothing between 0 and 1" is so plain that it needs no reason | A short board at the gate, two crossed-out debts, and an order for a stone longer than nothing and shorter than one finger |
+| 8.2 What Goes In without a Rest | a divides b when b is a times a whole number. A rod that goes into two stones goes into each sum and difference of them | What goes into a sum goes into its parts | Rods along stones of 24 and 36 fingers, and rod 5, which goes only into both together |
+| 8.3 The Last Cart | For each a and each b > 0 there is one quotient and one remainder with 0 ≤ r < b, also when a is below 0 | A remainder is what is left, however much it is. The remainder of a debt is a debt | 47 stones, six in a cart, and three waybills that are all true |
+| 8.4 The Longest Rod That Fits Both | The common divisors stay the same when the long one is replaced by the remainder. So the last remainder that is not 0 is the greatest common divisor | One must list all divisors | Gaps of 252 and 198 fingers, two cords, and a cat that collects the pieces |
+| 8.5 The Two Jugs | The amounts that can be made are the multiples of the greatest common divisor, and the reason is a remainder that would be smaller than the smallest | One must try long enough to know that something cannot be made | 4 litres from jugs of 3 and 5, and an afternoon with jugs of 6 and 15 |
+| 8.6 The Tally on the Wall | Each number from 1 on has exactly one list of digits in each base from 2 on, and division finds it from the right | 148 and 200 cannot be the same number | Two counts of one heap, packed in tens and in twelves |
 
-The batons are a stone that nobody can sell, a hidden stone, a rest, a cord in pieces, a jug, and a row of notches.
+## Way in, odd event, last question
 
-## Who finds what
+| Section | Way in | Odd event | Last question |
+|---|---|---|---|
+| 8.1 | A board that is too short | Oliver looks for one hour for a stone that cannot be there | Which rods go into a stone without a rest? |
+| 8.2 | A rack of rods and the habits of rod 5 | Oliver lays a rod of length 0 | What does one do with what is left over? |
+| 8.3 | A donkey that knows the number six | A yard that owes 47 stones gets one stone back | How does one find the longest rod for two lengths? |
+| 8.4 | Two gaps beside a new gate | The cat takes each piece that is cut off | What can one make by adding and taking away two lengths? |
+| 8.5 | A can with a hole | Oliver has wet shoes and a list of 60 pourings | How does one write a large number so that it fits on a wall? |
+| 8.6 | A wall that is full of notches | The heap has "841" stones for a moment | Which numbers go into no equal parts? (workshop) |
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 8.1 | Oliver, for the nought crates. Alice, for the stone that is not there | Oliver, who wants to look into the heaps |
-| 8.2 | Oliver, with the hidden stone | Jexver, who trusts only what he has measured |
-| 8.3 | Oliver | Alice, who puts a minus in front of the carts and leaves the rest as it is |
-| 8.4 | Alice, with the cords. Oliver gets the same answer from two lists | Nobody. One way is long and one is short, and nobody praises the short one |
-| 8.5 | Oliver pours the four litres. Alice sees why the big jugs cannot do it | The mason, who takes five for nearly four |
-| 8.6 | Alice for the two books, Oliver for the notches | Everybody who begins to read at the wrong end |
+## What must agree in the chapter
 
-## New people
+- The yard, the rods, the stones, the carts and the jugs belong to the mason. Alice and Oliver help him, and Professor Abel comes by.
+- Lengths are in fingers (EN "finger", VI "đốt"), always whole numbers of them.
+- A cart takes six stones. The donkey is not named.
+- The rods of the rack are as long as their numbers: rod 5 has 5 fingers.
+- 8.4: gaps of 252 and 198 fingers, longest rod 18, 14 + 11 = 25 stones in one row. 8.6: 8 rows of 25 stones are 200 stones.
+- 8.5: jugs of 3 and 5 litres, then jugs of 6 and 15 litres. A tub stands under the pump.
+- Rules 1 to 8 are taken as given. Chapter 11 builds the whole numbers and proves the rules. Rule 8 is the well-ordering principle of Chapter 7.
 
-- **Jorvane** is the mason. She is broad and grey, about sixty, and white with dust to the elbows. She is deaf on the side of the hammer, and she says: "Whole or not at all." When she was an apprentice, she was sent for the short stone too. She came back after an hour and said that there was none. Her teacher asked why. She did not know, and she has been a little ashamed of it for forty years. To know it is her wish. In Vietnamese she is "bác Jorvane".
-- **Jexver** is the apprentice. He is seventeen, long and pale, and he does what he is told, all of it. He has a notebook with a pencil on a string. On Monday he does not stop looking because nobody can tell him why he should. On Friday Alice tells him why, and he sleeps. In Vietnamese he is "anh Jexver".
-- The carter has a cart for six stones and a donkey. He has no name.
+## Vietnamese words of the chapter
 
-A search of the English Wikipedia and of Open Library on 2026-12-29 knows no Jorvane and no Jexver.
+| Idea | Write |
+|---|---|
+| mason, yard | bác thợ đá, bãi đá |
+| finger (the unit) | đốt (một đốt ngón tay của bác) |
+| rod, stone, cart | cây thước, viên đá, xe |
+| goes in without a rest | đo vừa khít |
+| divides, divisor, multiple | chia hết, ước, bội |
+| quotient, remainder | thương, số dư |
+| the whole numbers (integers) | số nguyên |
+| combination of a and b | tổ hợp nguyên của a và b |
+| least common multiple | bội chung nhỏ nhất |
+| jug, tub, pump | bình, chậu, máy bơm |
+| tally, notch | vạch khắc |
+| base, digit | cơ số, chữ số |
+| the number 0 | số 0 or $0$, never "không" |
 
-## Things that must agree
+## Scenes that are not used here
 
-- All lengths are in fingers. A stone is a whole number of fingers long. The heaps go from 1 to 60. So a stone of 61 fingers is one finger too long.
-- The slate: eight rules, and the frame is full. The front has five and the back has three.
-- The stone that is one finger too long has 61 fingers. Nothing goes into it except 1 and 61, so nobody buys it. With 60 it would have twelve buyers. It lies beside the track and is a bench at the end.
-- The teacher of the mason had one more of this kind, of 53 fingers. The post office bought it. It asked only if she was sure that nothing goes into it. Nobody in this chapter says that 53 times 61 is 3233, and nobody notices it.
-- The chalk line of this chapter is "Then twice q times q is four times r times r", on the stone of 61 fingers, in 8.2. Alice copies it into her notebook. Nobody explains it.
-- The wall: 252 fingers on the left, between the old wall and the gate, and 198 on the right, between the gate and the rock. The rod of 8.2 has 6 fingers and is only for the foot of the wall. The rod of 8.4 has 18. A row has 25 stones, and eight rows have 200. In dozens that is 148.
-- The debt to the post office is 47 stones. The mason wrote to her sister on Wednesday morning that she was carting 47 stones. The letter of the post office comes in the afternoon. It says: "We read everything."
-- There were nine sacks of lime, one for each row and one too many. The first one is lost in 8.5.
-- The jug of five litres goes along on the train. In N1 it is a flower vase.
-- The notches: 1 1 0 0 1 0 1 0 0 0 0 1, a long notch for 1 and a short one for 0. From the wrong end they read 2131. The ones are at the end near the gate.
-- Vernaxa punches the eighth hole in 8.6. There is no small window in this chapter.
+T1 tells of divisors with round tables, bells, dials, a cave, floors of square tiles, wheels that measure each other and a shop without change. This chapter does not use them.

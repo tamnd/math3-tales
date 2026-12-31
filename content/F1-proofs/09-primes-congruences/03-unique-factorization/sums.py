@@ -1,46 +1,50 @@
-"""The sums of F1 9.3: door 1,260 taken apart, the even side of the street, the divisors, the street 1, 4, 7, the play, the puzzles."""
-from math import gcd, lcm, prod
+"""The numbers of tale 9.3: 360 in two ways, products of primes that nearly meet, the even houses, and the divisors that one reads from the stamps."""
+from collections import Counter
+from math import gcd, prod
 
 
-def split(n):
-    out, d = [], 2
-    while d*d <= n:
-        while n % d == 0: out.append(d); n //= d
-        d += 1
-    return out+[n] if n > 1 else out
+def recipe(n):
+    """The primes whose product is n, in order, each as often as it occurs."""
+    out, p = [], 2
+    while p * p <= n:
+        while n % p == 0:
+            out.append(p)
+            n //= p
+        p += 1
+    return out + [n] * (n > 1)
 
 
-def recipes(n, world, least=2):
-    """All ways to write n as a product of members of the world that do not split there, in order of size."""
-    solid = lambda m: not any(m % d == 0 and world(d) and world(m//d) for d in range(2, m))
-    out = [(n,)] if world(n) and n >= least and solid(n) else []
-    for d in range(least, int(n**.5)+1):
-        if n % d == 0 and world(d) and solid(d): out += [(d, *r) for r in recipes(n//d, world, d)]
-    return out
+def all_recipes(n, least=2):
+    """All lists of primes in rising order with the product n, found by trying each prime that goes into n."""
+    if n == 1:
+        return [[]]
+    return [[p, *rest] for p in range(least, n + 1) if n % p == 0 and all(p % d for d in range(2, p)) for rest in all_recipes(n // p, p)]
 
 
-every, even, third = lambda n: n >= 2, lambda n: n >= 2 and n % 2 == 0, lambda n: n >= 4 and n % 3 == 1
+def even_recipes(n, least=2):
+    """The same in Even Street: only even houses, and a stamp is an even number that is no product of two even numbers."""
+    if n == 1:
+        return [[]]
+    return [[p, *rest] for p in range(least, n + 1, 2) if p % 4 and n % p == 0 and (n == p or n // p % 2 == 0) for rest in even_recipes(n // p, p)]
 
-# two beginnings
-assert 10*126 == 36*35 == 1260 and 126 == 2*63 and 63 == 7*9
-assert sorted([2, 5, 2, 7, 3, 3]) == sorted([2, 3, 2, 3, 5, 7]) == split(1260)
-assert 2*2310 == 66*70 == 4620 and 300-3 == 297 and 300-280 == 20
-assert all(recipes(n, every) == [tuple(split(n))] for n in range(2, 700)) and recipes(1260, every) == [(2, 2, 3, 3, 5, 7)]
-# the even side
-solid = [n for n in range(2, 32, 2) if recipes(n, even) == [(n,)]]
-assert solid == [2, 6, 10, 14, 18, 22, 26, 30] and recipes(8, even) == [(2, 2, 2)] and recipes(60, even) == [(2, 30), (6, 10)]
-assert all(recipes(n, even) for n in range(2, 700, 2)) and 60 % 6 == 0 and 2 % 6 and 30 % 6 == 0 and (30//6) % 2 == 1
-assert min(n for n in range(2, 700, 2) if len(recipes(n, even)) > 1) == 36
-# the secret
-div = lambda n: [d for d in range(1, n+1) if n % d == 0]
-assert len(div(1260)) == 36 == 3*3*2*2 and 2**2*3**2*5*7 == 1260 and len(div(360)) == 24
-assert gcd(1260, 720) == 2**2*3**2*5 and lcm(1260, 720) == 2**4*3**2*5*7
-# the play: doors and what is possible
-assert [len(recipes(n, even)) for n in (24, 36, 60, 84)] == [1, 2, 2, 2] and recipes(24, even) == [(2, 2, 6)]
-assert recipes(36, even) == [(2, 18), (6, 6)] and recipes(84, even) == [(2, 42), (6, 14)]
-# the puzzles
-assert split(1001) == [7, 11, 13] and split(2024) == [2, 2, 2, 11, 23] and set(split(1001)) & set(split(2024)) == {11}
-assert len(div(720)) == 30 == 5*3*2 and 2**4*3**2*5 == 720
-assert [n for n in range(4, 26, 3) if recipes(n, third) == [(n,)]] == [4, 7, 10, 13, 19, 22, 25] and recipes(16, third) == [(4, 4)]
-assert recipes(100, third) == [(4, 25), (10, 10)] and prod((10, 10)) == 100
-print('F1 9.3: all sums are right')
+
+def divisors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
+
+
+if __name__ == '__main__':
+    assert recipe(360) == [2, 2, 2, 3, 3, 5] and 36 * 10 == 8 * 45 == 360 and recipe(12) == [2, 2, 3]
+    assert all(len(all_recipes(n)) == 1 and all_recipes(n)[0] == recipe(n) for n in range(2, 1500))
+    assert 19 * 29 == 551 and 2 * 5 * 5 * 11 == 550 and recipe(1001) == [7, 11, 13] and 17 * 59 == 1003
+    assert even_recipes(60) == [[2, 30], [6, 10]] and even_recipes(20) == [[2, 10]] and all(len(even_recipes(n)) == 1 for n in range(2, 36, 2))
+    assert len(even_recipes(36)) == 2 and even_recipes(36) == [[2, 18], [6, 6]]
+    assert len(divisors(360)) == 24 == 4 * 3 * 2 and len(divisors(12)) == 6 == 3 * 2
+    for n in range(1, 2000):
+        assert len(divisors(n)) == prod(k + 1 for k in Counter(recipe(n)).values())
+    a, b = Counter(recipe(360)), Counter(recipe(84))
+    assert recipe(84) == [2, 2, 3, 7] and prod((a & b).elements()) == 12 == gcd(360, 84) and prod((a | b).elements()) == 2520 == 360 * 84 // 12
+    assert recipe(2024) == [2, 2, 2, 11, 23] and len(divisors(2024)) == 16
+    for n in range(1, 500):  # the square of a number has each prime an even number of times, and twice a square has the 2 an odd number of times
+        assert all(k % 2 == 0 for k in Counter(recipe(n * n)).values()) and Counter(recipe(2 * n * n))[2] % 2 == 1
+    assert gcd(24, 36) == 12 == 2 ** 2 * 3 and 24 * 36 // 12 == 72 == 2 ** 3 * 3 ** 2 and 4 * 9 == 36 and recipe(24) == [2, 2, 2, 3]
+    print('ok')

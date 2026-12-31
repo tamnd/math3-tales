@@ -1,238 +1,167 @@
 ---
 title: One Recipe for Each Number
+form: 2
+quote: "Take two twos and a three. Stir. If you get a thirteen, something fell in."
+by: "From the kitchen of the post office"
 ---
 
-::: sofar
-**The story so far.** The ninth gate opens for a letter that anybody may read and only one can understand. At the head office of the post one multiplies the stamps on a letter, and that gives the number of the door. A stamp has a number that will not split, and since Tuesday nobody says any more that the album is complete. On Wednesday morning there was steam in the corridor.
+House 12 can be reached with the stamps 2, 2 and 3. It can also be reached with the stamps 2, 2, 3 and 1. Oliver had found this out on Wednesday before breakfast. In the lowest drawer lay a sheet of stamps with a 1 on them. The printer had once made them by mistake, and nobody had ever sold one.
+
+His aunt lives in house 12, and he wanted to send her a letter that looked like something. He stuck a one beside the three. The product was still 12. He stuck on another. When the postmistress came down with the coffee, there were sixty, on both sides, and the letter stood on the counter without being held.
+
+::: {.verse}
+**A Well-Paid Letter**
+
+| He stuck a one beside the two,
+|     A one beside the three.
+| He stuck on forty, for he knew
+|     That every one was free.
+|
+| They changed the house by not one door,
+|     However many there.
+| And so he stuck on twenty more
+|     And left no corner bare.
+|
+| The letter stood up, stiff and proud,
+|     But no one knows to whom,
+| For underneath that yellow crowd
+|     The address has no room.
 :::
 
-It came out from under the door of the First Reader.
+![Figure 1. All these letters go to house 12, but the third has no room left for the number. Only the first shows the recipe with nothing to spare.](figs/01-en.svg)
 
-"That's the kettle," said Rixvane. "On Wednesdays she opens the letters."
+She put the letter over the steam, and it took her an hour. Then she threw the rest of the sheet into the stove. If stamps with a 1 are allowed, no house has one recipe. It has a recipe with no one, a recipe with one one, with two, with sixty. That is the reason why 1 is not called a prime. One wants to be able to say "the recipe of 12" and mean one thing.
 
-"With a kettle?" asked Oliver.
+But was it now one thing? The ones were burnt, and the question from last night was still there. Suppose one sees only the number of the house. Is it certain which primes were on the letter?
 
-"The steam makes the glue soft. Then one can lift the flap and read and shut it again, and nobody notices."
+## Two ways to take 360 apart
 
-"But that's not allowed!"
+In the washing bowl lay the stamps of a letter to house 360, and they had to be put back. Oliver and Alice each worked with a piece of paper, and they did not look at each other's.
 
-"It's her duty," said Rixvane. "It says so on the door. The rest of us aren't allowed."
+Oliver began with $360=36\cdot10$. Then he took 36 apart into $6\cdot6$, and each 6 into $2\cdot3$, and the 10 into $2\cdot5$.
 
-At that moment the lid of the kettle flew off. They heard it land. The door sprang open, and the steam came out like a cow that has seen the meadow, and behind it came Rulvenna. Both pairs of glasses had gone white. In her hand she held a letter, and she had read it in the *middle*.
+Alice began with $360=8\cdot45$. Her 8 became $2\cdot2\cdot2$, and her 45 became $5\cdot9$, and the 9 became $3\cdot3$.
 
-"I wanted to know how it goes on," she said. "Only this once. And I forgot the water."
+| | First step | Next step | Last pieces |
+|---|---|---|---|
+| Oliver | 36 · 10 | 6 · 6 · 2 · 5 | 2, 3, 2, 3, 2, 5 |
+| Alice | 8 · 45 | 2 · 2 · 2 · 5 · 9 | 2, 2, 2, 5, 3, 3 |
 
-It was not a small kettle. She had opened three hundred letters at the same time. The flaps had come up as they should. But the steam does not ask on which side of the paper it finds the glue. On three hundred envelopes there was not one stamp left. They had slid down, and curled up, and what lay on the floor now was a wet, many-coloured heap. Rixvane went down on his knees and gathered it with both hands into a bowl.
+![Figure 2. Two ways down from 360. After the first step they have no number in common, and at the end they have the same six pieces.](figs/02-en.svg)
 
-"The numbers of the doors are still there," said Alice. She held up an envelope. Under the address stood *Door 1,260* in good black ink.
+After the first step they had not one number in common. At the end both had three twos, two threes and one five.
 
-"The numbers don't help me," said Rixvane from the floor. "A letter without stamps doesn't go. And people have paid for their stamps, two of this one and one of that one. I've got to stick on exactly what was on it before." He looked into the bowl. "How should I know what was on it before?"
+Oliver found this natural. A plate that falls breaks into pieces, and which pieces they are does not depend on who dropped it. Does it not? At home he had seen two plates of the same set break in two different ways. So the plate proves nothing, and house 360 proves nothing for the other houses.
 
-## Two beginnings
+So he looked for a counterexample, although he believed that there was none. He wanted two letters with different primes to the same house. He got near. The stamps 19 and 29 lead to house 551, and the stamps 2, 5, 5 and 11 lead to house 550, next door. The stamps 7, 11 and 13 lead to 1001, and 17 and 59 to 1003. Often he missed by one or two. Why does one never hit?
 
-"One can work it out," said Oliver. "Door 1,260. That's ten times 126. And ten's two times five."
+## Two bowls
 
-"I would've begun with thirty-six times thirty-five," said Alice.
+Alice set two bowls on the table. In each of them, she said, let there be the stamps of a letter, all primes, and let both letters go to the same house. We do not know the house, and we do not know the stamps. We take one stamp out of the left bowl. Say that it is a 7.
 
-They looked at each other.
+What do we know of the right bowl? The 7 goes into the product of the left bowl, since it is one of its factors. The product of the right bowl is the same number, so 7 goes into that product too. On Monday (tale 9.1) they had seen what a prime does then: it goes into one of the factors. There it was a product of two factors, and here there may be more, say $a\cdot b\cdot c$. But then 7 goes into $a$ or into $b\cdot c$, and in the second case into $b$ or into $c$. With still more factors one goes on in the same way. So 7 goes into one of the stamps on the right. But that stamp is a prime as well. Its only divisors are 1 and itself, and 7 is not 1. So that stamp is a 7.
 
-"Then we'll get something different," said Alice. "You've got a ten in it, and I haven't got one. You began at quite another corner."
+Take both sevens away. Each product is now a seventh of what it was, and so the two are equal again. The game can go on with the next stamp.
 
-They took two sheets and sat down back to back, so that nobody could copy. Oliver split his ten into two and five. He split 126 into two and 63, and then 63 into seven and nine. Alice split her thirty-six into six times six, and both sixes, and then the thirty-five. When nothing would split any more, each of them had a row of numbers that lay across the page like shoes in a hall.
+![Figure 3. Two bowls with the same product. How many stamps lie in each, nobody knows yet. The two sevens leave together.](figs/03-en.svg)
 
-"Two, five, two, seven, three, three," read Oliver.
+In this way the stamps leave in pairs, until one bowl is empty. The product of an empty bowl counts as 1, for that is what is left when the last stamp has been divided out. Then the other bowl has the product 1 too. Can there be a stamp in it? No, since each stamp is at least 2. So both bowls become empty at the same time, and each stamp had its partner. The two letters had the same stamps, each of them equally often.
 
-"Two, three, two, three, five, seven," read Alice.
+This sentence is called the **fundamental theorem of arithmetic**. Each number from 2 up is a product of primes, and in one way only, if one does not count the order. That there is a recipe was known from Chapter 7, and Alice's bowls showed that there is no second one.
 
-They put them in order. It was the same six stamps.
+## Even Street
 
-![Figure 1. The door 1,260, taken apart twice. Oliver begins with 10 times 126, and Alice begins with 36 times 35.](figs/1-trees.svg)
+The proof with the bowls did not need the plate. It needed Euclid's lemma. Suppose that there were a place where this lemma does not hold. Could a house there have two recipes? The postmistress knew such a place.
 
-"Well then," said Rixvane, and reached for the bowl.
+At the edge of the town lies Even Street. Its houses have only even numbers, its people know no other numbers, and they have their own printer. He prints a stamp for each even number that is not a product of two even numbers. So there is a stamp 2, a stamp 6, a stamp 10 and also a stamp 30, because $2\cdot15$, $3\cdot10$ and $5\cdot6$ all need an odd number, and there are none in Even Street. For the people there, these stamps cannot be taken apart. They are their primes.
 
-"That was luck," said Alice. "Or it was because the number's small. If it goes wrong for a single letter, then you stick on the wrong ones, and somebody loses a seven."
+And how does one write to house 60?
 
-They took another door, 4,620. Oliver began with 2 times 2,310 and Alice with 66 times 70. It was the same again. They took a third one. By then it was ten o'clock, and there were 297 letters left.
+![Figure 4. In Even Street two different letters go to house 60, and none of the four stamps can be taken apart there.](figs/04-en.svg)
 
-"One can't try them all," said Rixvane.
+With 2 and 30, or with 6 and 10. All four stamps are smallest parts, and still there are two recipes. The mail to house 60 is a matter of dispute there.
 
-"No," said Alice. "One needs a because."
+Where does the game with the two bowls stop? Take the 2 out of the left bowl. It goes into the product 60 on the right, because $60=2\cdot30$, and 30 is even. But it goes neither into 6 nor into 10, since for that one would need the numbers 3 and 5. So the 2 goes into the product and into none of its factors. The bag of six on Monday did the same with $4\cdot9$. So "cannot be taken apart" is not enough. What makes the recipe certain is the other property: a prime that goes into a product goes into one of the factors.
 
-## Two envelopes
+## What one can read from the stamps
 
-Oliver had taken two empty envelopes from the heap and painted the same number on both. He did not say which. He put them side by side. "Suppose it goes wrong," he said. "Suppose there are two people who write to the same door. Both have stuck on the right stamps, and it isn't the same ones. That's what you're afraid of."
+Since there is only one recipe, one can work with the stamps instead of with the number. Which numbers go into 360? If $360=d\cdot e$, then the stamps of $d$ and the stamps of $e$ together make a recipe of 360, and so they are the six stamps from the bowl.
 
-"Yes," said Alice.
+![Figure 5. The six stamps of 360 in two heaps. Each way to share them gives two numbers whose product is 360, here 12 and 30.](figs/05-en.svg)
 
-"I'm looking at the left one. There's a stamp of seven on it, let's say. So seven goes into the number of the door."
+So one gets each divisor by choosing some of these stamps. One takes no 2, one, two or three of them. That makes 4 choices. For the 3 there are 3 choices and for the 5 there are 2.
 
-"And?"
+| Stamps 3 and 5 | no 2 | one 2 | two 2s | three 2s |
+|---|---:|---:|---:|---:|
+| none | 1 | 2 | 4 | 8 |
+| 3 | 3 | 6 | 12 | 24 |
+| 3, 3 | 9 | 18 | 36 | 72 |
+| 5 | 5 | 10 | 20 | 40 |
+| 3, 5 | 15 | 30 | 60 | 120 |
+| 3, 3, 5 | 45 | 90 | 180 | 360 |
 
-"And on the right one there are only stamps too. If you multiply *them*, you get the same door. So seven goes into that." He tapped on the right envelope, on which there was nothing. "And now it's like Monday."
+There are $4\cdot3\cdot2=24$ divisors, none is missing, and none stands twice. Without the theorem nobody could promise the last two things.
 
-What do you say? On the right envelope there is a row of stamps, and one cannot see which. But one knows that their product can be divided by 7. What did they learn on Monday about a number that will not split, when it goes into a product? And what does Oliver do next with the two envelopes?
+There is a price. One has to have the stamps first. For 360 this takes a minute. For a number with many hundreds of digits it can be hopeless. With the machines that exist, nobody knows a fast way that works for all of them. One knows only that the one recipe exists. In tale 9.7 somebody will make good use of this.
 
-"The grey bag," said Alice.
+## The road so far
 
-"The grey bag! It can't put one piece into this stamp and one piece into that one. It hasn't got any pieces. So it goes into one of them, into a whole one. But the stamps don't split either! What goes into a stamp? Only one, and the stamp itself. So the one that it goes into *is* a seven." He licked his finger, although there was nothing to lick. "On the right one there's a seven too. And now I peel both of them off."
+![Figure 6. What lies on what. Two reasons meet in the theorem, one from Chapter 7 and one from the bowls.](figs/06-en.svg)
 
-"Both sevens."
+::: {.verse}
+**Two Bowls**
 
-"Left and right. And then I've got two envelopes again, and they go to the same door again, only it's a smaller one. A seventh of it. And I look at the left one, and there's a three on it, let's say."
+| Two bowls lead to the same front door,
+|     A seven lies in one.
+| The other has one too in store,
+|     And so the game's begun.
+|
+| Take both away. What's left agrees.
+|     Take two, and two again.
+| They leave in pairs, the fives, the threes,
+|     Till no more stamps remain.
+:::
 
-"And there's one on the right," said Alice.
-
-"And I peel. And I peel, and I peel." He was peeling so hard at his empty envelopes that Rixvane moved the bowl out of the way. "And at some time or other the left one's bare."
-
-"And the right one's got one stamp left over," said Alice quickly.
-
-Oliver stopped. He looked at the bare left one. Without a stamp on it, a letter went nowhere. It was multiplied by nothing. "Then we're at door one," he said. "And the right one goes to door one as well. But if there were a stamp on it, a two at least, it'd go to door two at least. So there isn't."
-
-"So they are bare at the same time," said Alice. She thought it over once more from the beginning, and one could see that she would have liked to find something. She did not find anything. "You've had the same stamps on both of them, all the way through. You didn't even have to know what the door was."
-
-"I didn't write one on that you could check," said Oliver. "It was just a squiggle."
-
-Then they had an easy time of it. The boy with the long legs read out the doors, Oliver and Alice split them, each as they liked, and Rixvane fished the stamps out of the bowl with his tweezers. The bowl got emptier. At three o'clock there were 280 letters done.
-
-![Figure 2. Two letters to the same door. A stamp of 7 on the left one means a stamp of 7 on the right one. One takes both off and begins again.](figs/2-peel.svg)
-
-## The even side
-
-"The last ones look different," said the boy.
-
-They did. The stamps that were still in the bowl were pink, and there was an oval on them with the head of a gentleman. Two, six, ten, fourteen, eighteen, thirty.
-
-"Six?" asked Oliver. "Six splits!"
-
-"Not with us," said somebody.
-
-In the hall, between the pillar and the umbrella stand, there was a counter that had not been there on Monday. Above it hung a sign. EVERY EVEN DOOR CAN BE REACHED WITH OUR STAMPS. A small brown coat hung from a nail beside it. Behind it stood Mr Edmund of Edmund & Sons.
-
-"We only do the even side of the street," he explained. "So we only have even stamps. Six is two times three, and we do not stock three. It is an odd sort of number. So with us six does not split. Neither does ten, neither does thirty."
-
-"And eight?" asked Alice.
-
-"Two, two and two. One does not need a stamp for that." He bowed slightly. "We have thought about it, you know."
-
-Alice read the sign once more. It was true. An even number either splits into two even numbers or it does not, and if it does not, he sold a stamp for it.
-
-There were twenty letters for the even side, and it went well for a while. Then the boy read out, "Door 60." And then he read out, "Door 60" once more. There were two letters. In the bowl lay two stamps for the one and two stamps for the other, and those were 2, 30, 6 and 10.
-
-"Two times thirty," said Oliver. "That's sixty."
-
-"Six times ten," said Alice.
-
-They looked into the bowl, and then at the two letters. On one of them the address was in green ink, and on the other one in blue.
-
-"Peel!" said Rixvane. "You've got a six on the one. So there must be a six on the other one."
-
-"There isn't," said Oliver.
-
-"But six goes into sixty."
-
-"It goes in. But it doesn't go into the two, and it doesn't go into the thirty. Thirty is six times *five*, and he hasn't got a five." Oliver rubbed his nose. "It's put its pieces in different places. It's like the red bags on Monday. *His* six does have pieces. He only doesn't sell them."
-
-![Figure 3. Two letters to door 60 with the stamps from the even side. Here one cannot tell from the door what was on the envelope.](figs/3-even.svg)
-
-"Is something wrong with our stamps?" asked Mr Edmund.
-
-"No," said Alice. "The sign is right. One can reach every even door. It's only that one can reach some of them in two ways."
-
-"But that is a *second* advantage!" said Mr Edmund, and he reached for his paint.
-
-What was on the green letter nobody could find out. Rulvenna had read both of them, and she knew what the aunt in house 60 was getting for her birthday, but she had not looked at the stamps. In the end they stuck on 2 and 30 here and 6 and 10 there. The aunt collected stamps, the boy said, and she would get all four in any case.
-
-## The last thing in the bowl
-
-At the bottom of the bowl something was sticking. Rixvane scraped it off with the tweezers and held it against the light. It was grey with age, and there was a one on it.
-
-"That must have been in the bowl for thirty years," he said. "The first time that she had a kettle. In those days there was still a stamp of one."
-
-"What was it good for?" asked Oliver.
-
-"For nothing. It cost nothing, and it did nothing. You could stick it on or not. People thought it was pretty. Some had one on their letter, and some had nine. And then came the kettle." He was quiet for a moment. "We worked out all the doors, and all the other stamps found their places. And then there was half a bowl of ones, and there wasn't a letter in the house that could tell us how many it had had. That was when I got rid of them."
-
-"So that's why one isn't a prime number," said Oliver. "Because of a kettle."
-
-Nobody could say anything against that.
+In the evening they put the last stamps in order, and the postmistress wound up the clock over the door to the yard. It is an odd clock. It has only seven hours, and it does not measure the time. It counts parcels, and after the seventh it begins again. Everything large it forgets. Is there anything that one can still calculate with such a clock?
 
 ## The mathematical secret
 
-This is the **fundamental theorem of arithmetic**. Each natural number $n\ge2$ is a product of primes, and it is so in only one way, if one does not look at the order.
+> **Fundamental theorem of arithmetic.** Each natural number $n\ge2$ is a product of primes. The product is unique up to the order of the factors.
 
-That there is at least one way was shown in 7.3. One splits, and the pieces get smaller. That there is *only* one way is Oliver's part. Let $$p_1p_2\cdots p_k=q_1q_2\cdots q_l$$ with primes on both sides. The prime $p_1$ divides the left side, and so it divides the right side. By Euclid's lemma (9.1) it divides one of the $q$. That one is prime, so it is $p_1$ itself. Cancel both. Now there is a smaller number with two such products, and one goes on until the left side is 1. Then the right side is 1 too, and no prime is left there.
+An exponent says how often a prime occurs, so $360=2^3\cdot3^2\cdot5$ stands for three twos, two threes and one five. In letters:
 
-One writes equal primes as a power, $1260=2^2\cdot3^2\cdot5\cdot7$. Then one can read off what goes into 1260. It is each number that uses no more of a stamp than there is: no 2, one or two, no 3, one or two, with or without 5, with or without 7. That makes $3\cdot3\cdot2\cdot2=36$ divisors. For two numbers, the greatest common divisor takes from each prime the smaller number of stamps, and the least common multiple takes the larger one.
+> With equal primes collected one writes $n=p_1^{a_1}\cdot p_2^{a_2}\cdots p_k^{a_k}$, where $p_1<p_2<\ldots<p_k$ are primes and the exponents $a_1,\ldots,a_k$ are at least $1$.
 
-With the even numbers alone the theorem is false, for $60=2\cdot30=6\cdot10$. Each even number is still a product of numbers that do not split there, so that half of the proof is fine. What breaks is Euclid's lemma. In the even world 6 goes into $2\cdot30$, but not into 2 and not into 30. So the theorem is not a matter of course. It needs the bell.
+**Proof of uniqueness.** Let $p_1\cdots p_r=q_1\cdots q_s$ with primes on both sides. Then $p_1$ divides the right side, and by Euclid's lemma it divides one of the $q$. Both are primes, so $p_1$ is equal to that $q$. Divide both sides by it and go on in the same way. If one side has no factor left, it is $1$, and then the other side has none left either, because each prime is at least $2$.
 
-Now one also sees why 1 is not a prime. If it were, then $6=2\cdot3=1\cdot2\cdot3=1\cdot1\cdot2\cdot3$, and there would be no single recipe any more.
+**What it gives.** The number $n=p_1^{a_1}\cdots p_k^{a_k}$ has $(a_1+1)(a_2+1)\cdots(a_k+1)$ positive divisors. Take also $24=2^3\cdot3$ and $36=2^2\cdot3^2$. A common divisor has at most two twos, because 36 has no more, and at most one three, because 24 has no more. So the greatest one is $2^2\cdot3=12$. In general each prime stands in the greatest common divisor with the smaller of its two exponents. In the least common multiple it stands with the larger one, here $2^3\cdot3^2=72$.
 
-::: {.play #two-recipes}
-![](figs/play-still.svg)
+## Alice's notebook
 
-**Two recipes.** There are two letters to the same door. Click on a number and choose how to split it, on the left in one way and on the right in another, until nothing splits any more. Can the two letters end with different stamps? Try it first with all numbers and then on the even side. If you think that it cannot be done, say so. On paper, begin with 36.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| One recipe for each number | Two ways down from 360, the same six stamps | One may say "the" primes of a number |
+| Why there is no second one | Two bowls, and the stamps leave in pairs | The proof with Euclid's lemma |
+| 1 is not a prime | A letter with sixty useless stamps | Otherwise 12 would have endless recipes |
+| It can fail | House 60 in Even Street | "Cannot be taken apart" is not enough |
+| Divisors are choices of stamps | 4 times 3 times 2 for 360 | Count and find all divisors |
+
+## Think about it
+
+1. Find the recipes of 84 and of 2024. How many divisors does 2024 have?
+2. Which stamps do the letters to 360 and to 84 have in common? What number do these stamps make, and what is it for the two houses? Which is the smallest number that both 360 and 84 divide?
+3. Suppose that $a\cdot a=2\cdot b\cdot b$ for two natural numbers $a$ and $b$ from 1 up. Count the stamps with a 2 on each side. Why can the two sides not be equal?
+
+::: {.answers}
+**Answers.** 1. $84=2\cdot2\cdot3\cdot7$ and $2024=2\cdot2\cdot2\cdot11\cdot23$. The number 2024 has $4\cdot2\cdot2=16$ divisors. 2. In common they have 2, 2 and 3, so 12, and this is the greatest common divisor. For the smallest common multiple one needs all the stamps of 360 and also the 7: $360\cdot7=2520$. 3. In $a\cdot a$ each stamp of $a$ occurs twice, so the number of twos is even. The same holds for $b\cdot b$, but on the right there is one 2 more, so the number of twos is odd. If the sides were equal, one number would have two recipes. So no fraction $a/b$ has the square 2. This is a second proof that the square root of 2 is not a fraction (the first one was in Chapter 3).
 :::
 
-## Puzzles
+## History notes
 
-1. What stamps belong on a letter to door 1,001, and what on a letter to door 2,024? Which is the only stamp that is on both?
-2. How many different doors can you reach if you may use some of the stamps of door 720, or all of them, or none?
-3. In a long street the houses have the numbers 1, 4, 7, 10, 13 and so on, always three more. The product of two such numbers is on the street again. Which of the numbers up to 25 do not split there? Find a door up to 100 that has two recipes.
+**The one that stayed in the list.** For a long time not everybody left 1 out. In his well-known textbook "A Course of Pure Mathematics" the English mathematician G. H. Hardy gave Euclid's proof of the infinitely many primes, and his list began 1, 2, 3, 5. So it stood in the first six editions, from 1908 to 1933. In the seventh, of 1938, the list begins with 2. But in another place of the book there is a decimal number that shows the primes by its digits, and its first digit still counts 1 as a prime. That example stayed the same in all ten editions.
 
-::: answers
-**1.** $1001=7\cdot11\cdot13$ and $2024=2^3\cdot11\cdot23$. Only the 11 is on both. **2.** $720=2^4\cdot3^2\cdot5$, and that makes $5\cdot3\cdot2=30$ doors. With no stamp one is at door 1. **3.** Up to 25 only $16=4\cdot4$ splits. So 4, 7, 10, 13, 19, 22 and 25 do not. Door 100 has two recipes, $4\cdot25=10\cdot10$.
-:::
+*Source: C. K. Caldwell and Y. Xiong, "What Is the Smallest Prime?", Journal of Integer Sequences 15 (2012), Article 12.9.7.*
 
-## Where the story is not quite true
+**A proof that lost its ground.** On 1 March 1847 Gabriel Lamé told the Academy in Paris that he had proved a famous claim, Fermat's last theorem. He took numbers apart into factors in a larger world of numbers. Joseph Liouville asked at once whether there is only one recipe in that world. On 24 May he read out a letter from Ernst Kummer. In a paper of 1844 Kummer had shown that there can be more than one, as in Even Street. He had since found a way to get the one recipe back with the help of new, "ideal" numbers.
 
-Steam does take off stamps, and people really used it to open letters. But no kettle does it for three hundred of them at once. And with large numbers the children would not have an easy time. That there is only one recipe does not mean that one can find it. For a number with some hundreds of digits nobody knows a way that is fast enough. Keep that in mind until Saturday.
-
-## On the landing
-
-Rixvane washed the bowl. The boy with the long legs was carrying out the letters in baskets, down one stair and up another, and he had made a song of it, because in the corridor there was a fine echo.
-
-::: verse
-| Peel off a three here, and a three comes off there,
-| and peel until both of the letters are bare.
-| There's never a stamp that has not got a pair,
-| but which one was stuck on the first, I don't care.
-:::
-
-Alice's notebook had got wet too. She had put it on the First Reader's stove to dry, open, with the pages down. When she came to fetch it, it was lying the right way up.
-
-"You write a good hand," said Rulvenna, and she was wiping both pairs of glasses.
-
-From the hall one heard somebody shout a number. Then somebody shouted another number, and somebody else shouted a third one. It sounded as if none of them was going to stop.
-
-"That's the bill from gate ten," said Rulvenna. "It comes each year. It always ends in the same way."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · Lamé's great day**
-
-On 1 March 1847 Gabriel Lamé told the Academy in Paris that he had proved Fermat's Last Theorem. He split the equation into factors with complex numbers. Joseph Liouville spoke after him. He said that one would need unique factorization for these numbers, and he doubted if it was true. Weeks of argument followed. On 24 May Liouville read out a letter from Ernst Kummer, who had enclosed a paper of 1844. In it he had proved that for such numbers the factorization can fail to be unique. Kummer had also found a way to save a part of the plan, with "ideal" numbers.
-
-*Source: MacTutor History of Mathematics, "Fermat's last theorem".*
-:::
-
-::: card
-**How it happened · When 1 was a prime**
-
-For a long time people did not agree about 1. Euler left it out of the primes, and Goldbach put it in. G. H. Hardy wrote a famous textbook, *A Course of Pure Mathematics*. In its first six editions, from 1908 to 1933, the primes in Euclid's proof begin with 1, 2, 3, 5. In the seventh edition of 1938 they begin with 2. But in another place the old 1 was forgotten. There is a decimal whose digits show which numbers are prime, and it begins with .111. It stayed like that in all ten editions.
-
-*Source: C. K. Caldwell and Y. Xiong, "What Is the Smallest Prime?", Journal of Integer Sequences 15, 2012.*
-:::
-
-::: links
-**Next tale:** 9.4, *The Clock with Seven Hours*. Three clerks have worked out the same bill, and they have three answers.
-
-**Look back:** 9.1, *The Parcels That Would Not Split*, for the grey bag. In T1 5.1 a visitor with the number 360 has twenty-four buttons on his waistcoat, and now one can count them from his recipe.
-
-**A postcard from the station A4** (Rings): *"Dear Alice, we stock a kind of number in which 6 comes in two packings, and neither packing can be opened any further. Customers ask which one is the real one. Both are. Edmund & Sons, Packing Branch."*
-
-**In the Math3 Handbook:** F1, section 9.3, theorem `thm:fundamental-theorem-arithmetic`, the example `ex:pc-divisors-of-12`, the proposition `prop:pc-divisors` and the warning `pit:pc-uniqueness-not-free`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Fermat's last theorem", MacTutor History of Mathematics Archive.*

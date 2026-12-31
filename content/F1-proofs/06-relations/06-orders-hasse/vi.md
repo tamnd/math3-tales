@@ -1,234 +1,158 @@
 ---
 title: Đám rước không ai chịu đi đầu
+form: 2
+quote: "Tôi thổi bốn nhịp đầu đến ba chục lần. Lần nào họ cũng chỉ cúi chào nhau."
+by: "Người thợ bánh, hôm ấy cầm kèn"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sau hàng song sắt, đường ray vẫn chạy tiếp, mà cái then thì phải đủ 240 người cùng nâng mới nổi. Thị trấn có đúng 240 người, năm phường, bốn lá cờ và một cán cờ không vải. Hôm nay là thứ Bảy, ngày rước. Tối qua bà thị trưởng đã hỏi từng phường *Ai phải làm xong thì các vị mới bắt đầu được?*, và trong mỗi phường ai cũng trả lời giống nhau. Giờ bà chỉ còn việc xếp thứ tự.
+Mười giờ là đám rước phải lên đường, vậy mà mười rưỡi rồi mọi người vẫn còn đứng nói "xin mời ông đi trước".
+
+Hôm ấy là thứ Bảy, mới chỉ tập thử ngoài quảng trường. Tám người sẽ đi rước, những người còn lại đứng xem và góp ý. Ông thị trưởng đã lo trước mọi chuyện. Để không ai cãi nhau vì chỗ đứng, ông lấy các huy hiệu ra làm quy tắc. Thị trấn này có ba loại huy hiệu. Ai giúp việc ở tòa thị chính thì được *chìa khóa*, ai làm việc ban đêm thì được *ngọn đèn*, ai quét quảng trường thì được *cái chổi*. Quy tắc viết thế này: *Nếu người kia có đủ mọi huy hiệu của bạn thì bạn đi trước người ấy.* Như vậy người nhiều huy hiệu nhất sẽ đi sau cùng, đúng kiểu một đám rước tử tế.
+
+Đứng đầu hàng là bác sĩ. Ông ngoái lại nhìn, thấy có gì chưa ổn, bèn cúi chào. Bên lề, người thợ bánh lại thổi bốn nhịp đầu.
+
+![Hình 1. Buổi tập sáng thứ Bảy. Ai cũng có lý do để chờ, trừ một người chẳng biết mình có trong đám rước.](figs/01-vi.svg)
+
+## Ai đeo huy hiệu gì
+
+Oliver đi hỏi từng người rồi ghi lại. Người thợ bánh kia chẳng đeo gì. Mãi đến hôm thứ Tư thị trấn mới nhớ ra ông, và cho đến giờ chưa ai nghĩ tới chuyện tặng ông một cái huy hiệu.
+
+| Người | Huy hiệu | Phải chờ ai |
+| --- | --- | --- |
+| người thợ bánh kia | không có gì | không phải chờ ai |
+| bác sĩ | chìa khóa | người thợ bánh kia |
+| thợ rèn | ngọn đèn | người thợ bánh kia |
+| người quét ống khói | cái chổi | người thợ bánh kia |
+| cô giáo | chìa khóa, ngọn đèn | người thợ bánh kia, bác sĩ, thợ rèn |
+| người làm vườn | chìa khóa, cái chổi | người thợ bánh kia, bác sĩ, người quét ống khói |
+| bác gác đêm | ngọn đèn, cái chổi | người thợ bánh kia, thợ rèn, người quét ống khói |
+| thị trưởng | cả ba thứ | tất cả những người kia |
+
+Nhìn bảng là thấy ngay. Bác sĩ phải chờ người thợ bánh kia. Còn ông này thì đang đứng cạnh đài phun nước, tay xách giỏ bánh, định bụng xem đám rước. Ông tưởng không có huy hiệu thì mình chẳng có phần trong đám rước. Nhưng quy tắc nói khác. Mọi huy hiệu của ông thì ai cũng có đủ, vì có cái nào đâu mà thiếu. **Vậy ông đi trước tất cả những người kia, và cả quảng trường chỉ có mình ông là đi đầu được.**
+
+## Một thứ tự còn bỏ ngỏ
+
+Ta viết $a\preceq b$ nếu $b$ đeo đủ mọi huy hiệu mà $a$ đeo. Đọc $a\preceq b$ là "$a$ đi trước $b$". Trong chương này, chữ ấy kể cả chính nó, nên $a$ nào cũng đi trước $a$. Trong bốn câu hỏi trên các cánh cửa tòa thị chính, quan hệ này qua được ba. Ai cũng đeo đủ huy hiệu của chính mình, nên $a\preceq a$: quan hệ này phản xạ. Nếu $b$ có đủ huy hiệu của $a$, và $c$ có đủ huy hiệu của $b$, thì $c$ có đủ huy hiệu của $a$: quan hệ này bắc cầu. Và nếu hai bộ huy hiệu mà bộ này chứa bộ kia, bộ kia cũng chứa bộ này, thì đó là cùng một bộ: quan hệ này phản đối xứng. Quan hệ có ba tính chất ấy gọi là **thứ tự bộ phận**.
+
+Hãy so với quy tắc chia phường. Ở đó tính chất thứ hai là *đối xứng*, và người ta đứng cạnh nhau. Ở đây là *phản đối xứng*, và người ta đứng kẻ trước người sau.
+
+Nhưng sao lại chỉ là *bộ phận*? Hãy lấy bác sĩ có chìa khóa và bác thợ rèn có ngọn đèn. Ông thị trưởng muốn gỡ rối giúp họ. "Bác sĩ không đi trước thợ rèn," ông nói, "vậy thì thợ rèn đi trước bác sĩ." Sai ở đâu? Sai ở hai chữ *vậy thì*. Bác thợ rèn cũng đâu có chìa khóa, nên chẳng ai trong hai người có đủ huy hiệu của người kia. Về hai người này quy tắc không nói gì, chiều nào cũng không. Họ *không so sánh được* với nhau. Hai người cùng có đúng một huy hiệu thì cũng chẳng ích gì. Thế là số huy hiệu bằng nhau, mà quy tắc có hỏi đến số huy hiệu bao giờ đâu.
+
+![Hình 2. Cô giáo có đủ huy hiệu của bác sĩ, nên bác sĩ đi trước cô. Bác sĩ và thợ rèn thì không so sánh được: mỗi người có một thứ mà người kia thiếu.](figs/02-vi.svg)
+
+Thứ tự mà trong đó hai phần tử nào cũng so sánh được với nhau gọi là **thứ tự toàn phần**. Các số xếp theo độ lớn là như thế, các từ trong từ điển cũng vậy. Nhiều thứ tự khác thì không:
+
+| Thứ tự | $a$ đi trước $b$ nếu | Hai phần tử không so sánh được |
+| --- | --- | --- |
+| Các số theo độ lớn | $a\leq b$ | không có: thứ tự toàn phần |
+| Các từ trong từ điển | $a$ đứng ở trước, hoặc $a=b$ | không có: thứ tự toàn phần |
+| Gia phả | $a$ là tổ tiên của $b$, hoặc $a=b$ | hai anh em họ |
+| Các bộ huy hiệu | $a$ là tập con của $b$ | $\{\text{chìa khóa}\}$ và $\{\text{ngọn đèn}\}$ |
+| Các số từ $1$ trở lên, theo "chia hết" | $a$ chia hết $b$ | $4$ và $6$ |
+
+::: {.verse}
+**Xin mời đi trước**
+
+| Một ông chìa khóa sáng thay,
+| Một ông đèn nhỏ đứng ngay bên đường.
+| Cúi chào, mời mọc, nhún nhường,
+| Giở tờ quy tắc, tỏ tường gì đâu!
+| Chẳng ai đi trước, đi sau,
+| Kèn còn thổi mãi một câu đón chào.
 :::
 
-Đám rước định chín giờ khởi hành. Mười giờ, mọi người vẫn đứng nguyên chỗ họ đứng lúc tám giờ.
+## Hai ngọn đèn
 
-Sáng ấy trời đẹp. Bác gác đêm đã gõ cửa từng nhà, chẳng ai ngủ quên. Trên quảng trường giăng đủ cờ, CHÚNG TÔI DẬY LÚC 4 GIỜ, rồi CHÚNG TÔI CÓ 48 NGƯỜI, và ở giữa là bác Gavonn, tay giữ cái cán có bốn cái vòng, đứng thẳng như cây nến. Có bánh cắm que, có cả trống. Chỉ không có ai ở hàng đầu.
+Đúng lúc ấy ông chủ cối xay chạy tới. Ông vừa tìm được trong ngăn kéo một cái huy hiệu ngọn đèn, thế là ông cũng có phần. Bây giờ bác thợ rèn có đúng một ngọn đèn, và ông chủ cối xay cũng có đúng một ngọn đèn. Theo quy tắc, thợ rèn đi trước chủ cối xay, mà chủ cối xay cũng đi trước thợ rèn. Hai người cúi chào nhau, và cứ thế thì chắc đến giờ vẫn còn chào. Hai người khác nhau mà cả hai chiều đều đúng: đó chính là điều mà tính phản đối xứng không cho phép.
 
-"Tôi trước bà," một bà cụ nói. Trên cổ áo bà có cái bánh xe cối xay nhỏ bằng bạc.
+Vậy quy tắc này không xếp thứ tự cho chín *con người*. Nó xếp thứ tự cho *các bộ huy hiệu*. "Có cùng bộ huy hiệu" là một quan hệ tương đương, và bác thợ rèn với ông chủ cối xay ở trong cùng một lớp. Vì thế hai người chung một chỗ trong thứ tự. Còn ở chỗ ấy ai bước trước thì hai người tung đồng xu. Bác thợ rèn thắng.
 
-"*Tôi* trước bà chứ," bà cụ kia đáp. Trên cổ áo bà có cái đe nhỏ bằng bạc.
+## Dây thừng
 
-"Thôi chết," Oliver kêu khẽ. Cậu nhận ra hai bà. Hai bà đã từng đứng y như thế ở sảnh nhà hát, trước một cánh cửa mở toang.
+Với những chuyện rắc rối còn lại, ông thị trưởng có sẵn một cách. Hãy căng một sợi dây từ mỗi người đến tất cả những ai đi sau người ấy, thế là hết nhầm. Ông chủ cối xay không có dây riêng. Ông chung chỗ với bác thợ rèn nên nắm luôn dây của bác. Thế là còn tám chỗ, mỗi bộ huy hiệu một chỗ. Chữ *sau* thì ông thị trưởng hiểu đúng như quy tắc, nên mỗi chỗ còn được một sợi dây nối với chính nó. Giữa tám chỗ có $27$ cặp, ông lấy $27$ sợi dây. Sau đó thì chẳng ai nhúc nhích được nữa.
 
-"Tôi tám mươi mốt," bà cụ Cối Xay nói. "Bà ấy mới bảy mươi chín."
+![Hình 3. Tất cả các cặp của quy tắc vẽ thành mũi tên, có 27 cái. Tám cái là vòng, vì theo quy tắc ai cũng đi trước chính mình. Vòng tròn nét đứt nghĩa là không có huy hiệu. Ông chủ cối xay không được vẽ, vì ông đứng cùng chỗ với thợ rèn.](figs/03-vi.svg)
 
-"Tôi đến thị trấn này năm lên hai," bà cụ Lò Rèn nói. "Bà ấy ba mươi tuổi mới về đây làm dâu."
+"Sợi nào cho mình biết thêm điều gì mới?" Alice hỏi. Cô gỡ tám cái vòng trước, vì thứ tự bộ phận nào mà chẳng có chúng. Rồi đến sợi dây từ người thợ bánh kia đến ông thị trưởng. Điều ấy đã biết nhờ những sợi khác: từ người thợ bánh kia đến bác sĩ, rồi đến cô giáo, rồi đến ông thị trưởng. Nếu ở giữa có người thì sợi dây chỉ là một lối tắt, và lúc nào cần, tính bắc cầu sẽ cho lại nó. Cô tìm được bảy lối tắt như thế. Còn lại $27-8-7=12$ sợi dây.
 
-Cả hai điều vẫn đúng.
+Mười hai sợi này thì không gỡ được sợi nào. Giữa người thợ bánh kia và bác sĩ không có ai, nên gỡ sợi ấy ra là không còn biết ai trước ai sau. Ta nói $b$ **phủ** $a$ nếu $b$ đi sau $a$ và không có phần tử thứ ba nào nằm giữa. Hình chỉ vẽ những sợi dây ấy, người đi sau luôn vẽ cao hơn, gọi là **biểu đồ Hasse**. Hình này không cần mũi tên, vì cứ đi lên là đúng chiều.
 
-## Hai bản danh sách và một tờ giấy
+![Hình 4. Vẫn quy tắc ấy với 12 đoạn nối. Người này đi trước người kia khi và chỉ khi có một đường toàn đi lên từ người này đến người kia. Từ người thợ bánh kia lên ông thị trưởng có sáu đường, một đường được tô màu.](figs/04-vi.svg)
 
-"Chuyện này có phải của riêng hai bà đâu," bà thị trưởng nói. "Đây là chuyện các phường. Có đủ cả ở đây rồi." Bà giơ tờ giấy tối qua đã đi từng nhà ghi được.
+Nhìn hình này có đọc lại được hết không? Có. Nếu có một đường đi lên thì tính bắc cầu nối các đoạn của nó lại. Còn nếu $a$ đi trước $b$ mà không có đoạn nối thì ở giữa phải có người. Đặt người ấy vào, rồi lại hỏi như thế với hai khoảng mới. Chỉ có tám bộ huy hiệu nên việc này phải dừng, và lúc ấy ta có một đường gồm toàn đoạn nối.
 
-| Phường | Ai phải làm xong thì các vị mới bắt đầu được? |
-| --- | --- |
-| Lò Bánh | "Cối Xay. Không có bột thì chúng tôi chỉ có một căn phòng ấm." |
-| Bánh Xe | "Lò Rèn, vì cần sắt. Cả Cối Xay nữa, vì cần mỡ tra trục." |
-| Quầy Hàng | "Lò Bánh và Bánh Xe. Không thì bán cái gì?" |
-| Cối Xay | "Chẳng ai cả." |
-| Lò Rèn | "Chẳng ai cả. Hỏi lạ chưa." |
+## Cây cầu hẹp
 
-"Phường nào có người cần đến thì đi trước người cần mình," bà thị trưởng nói. "Vậy trên cùng tôi phải viết là ..." Cây bút chì của bà lơ lửng trên không từ bảy giờ sáng. Bút tốt lắm, có cả nắp bạc.
+Đường rước đi qua chiếc cầu bộ hành ở nhà ga, mà trên cầu mỗi lần chỉ một người đi lọt. Vậy cái thứ tự còn bỏ ngỏ kia phải biến thành một hàng một. Những chỗ bỏ ngỏ là những cặp không so sánh được. Có làm được không, mà vẫn đúng quy tắc?
 
-"Cối Xay," bà cụ Cối Xay nói, rồi rút từ trong tay áo ra một bản danh sách. "Đầu tiên là Cối Xay. Rồi Lò Bánh, ngay sau chúng tôi, cho bột còn mới. Sau đó là Lò Rèn, Bánh Xe và Quầy Hàng."
+Cứ mỗi lượt, ta cho đi một người không còn phải chờ ai nữa. Lúc nào cũng có người như thế. Hãy hỏi một người bất kỳ: "Có phải chờ ai không?" Nếu có thì ta đến chỗ người được chờ và hỏi lại câu ấy. Người này có ít huy hiệu hơn, nên chẳng mấy chốc là phải dừng. Đi đầu là người thợ bánh kia. Tiếp theo có ba người đi được: bác sĩ, thợ rèn và người quét ống khói, muốn chọn ai cũng được. **Chỗ nào quy tắc im lặng thì ở mỗi bước ta được tự chọn, và cuối cùng ta có một thứ tự toàn phần hợp với quy tắc.**
 
-Bà thị trưởng lấy ngón tay dò. Lò Bánh đi sau Cối Xay. Bánh Xe đi sau cả hai phường mà nó cần. Quầy Hàng đi sau tất cả. "Đúng rồi," bà nói, nghe rõ là nhẹ cả người.
+Nhưng phải chọn từng bước một. Trước đó ông thị trưởng đã quyết sẵn những cặp bỏ ngỏ, cặp nào riêng cặp ấy: bác sĩ trước thợ rèn, thợ rèn trước người quét ống khói, người quét ống khói trước bác sĩ. Thế là thành một vòng tròn, và trong vòng ấy chẳng ai đi đầu được.
 
-"Lò Rèn," bà cụ Lò Rèn nói, rồi rút từ trong găng tay ra một bản danh sách. "Đầu tiên là Lò Rèn, rồi mới đến Cối Xay. Sau đó là Bánh Xe, Lò Bánh và Quầy Hàng."
+![Hình 5. Một cách xếp hàng để qua cầu. Mỗi sợi dây trong 12 sợi vẽ thành một vòng cung, và vòng nào cũng đi sang phải. Ông chủ cối xay đi ngay sau thợ rèn. Ông nắm dây của thợ rèn nên không có vòng cung riêng.](figs/05-vi.svg)
 
-Ngón tay bà thị trưởng lại dò từ trên xuống, mỗi lúc một chậm. "Cũng đúng," bà nói.
+Có $48$ cách xếp hàng như thế, và câu đố 4 sẽ đếm chúng. Vậy mà ông thị trưởng cứ đi tìm cách đúng duy nhất.
 
-![Hình 1. Mười giờ sáng thứ Bảy. Hai bản danh sách, bản nào cũng đúng.](figs/1-lists.svg)
+## Con đường đã đi
 
-## Ai cũng có cách
+Người thợ đồng hồ vẽ hình cuối cùng. Với các bánh xe của ông, chỉ những số là ước của $12$ mới đáng kể, và quan hệ "chia hết" cũng xếp thứ tự cho chúng. Ở đây $6$ lớn hơn $4$ mà không đi sau $4$, vì $4$ không chia hết $6$.
 
-Khi có việc gì đứng im thì ai cũng biết phải làm thế nào.
+![Hình 6. Sáu ước của 12, xếp thứ tự theo quan hệ "chia hết". Từ 3 có một đường đi lên đến 12. Giữa 4 và 6 thì không có đường nào toàn đi lên.](figs/06-vi.svg)
 
-"Theo thứ tự chuông," thầy ký tay dài nói. "Ai dậy trước đi trước." Thế thì Lò Bánh đi trước Cối Xay. "Lấy bột ở đâu ra?" bà trưởng phường Lò Bánh hỏi.
+![Hình 7. Cái gì dựa vào cái gì. Ba tính chất làm nên thứ tự bộ phận. Nhờ bắc cầu và hữu hạn nên 12 đoạn nối là đủ. Và vì không bao giờ đi vòng tròn nên lúc nào cũng xếp được thành một hàng.](figs/07-vi.svg)
 
-"Theo tuổi," ông cụ chín mươi mốt tuổi nói, rồi cứ thế bước đi, một mình. Ông thuộc phường Quầy Hàng. Người ta phải chạy theo mời ông về.
+::: {.verse}
+**Cứ đi lên**
 
-"Đi ngang hàng nhau," cô con gái ông chủ cối xay nói. Nhưng phố chính chỉ vừa một cỗ xe, hai bà mà đội mũ thì không lọt.
+| Dây mình nối với chính mình,
+| Gỡ ra thì cũng rành rành là ta.
+| Dây nào tắt lối từ xa,
+| Hai dây ngắn nối vẫn là tới nơi.
+| Mười hai sợi ở lại thôi:
+| Cứ lên từng nấc tới người đứng trên.
+:::
 
-"Tung đồng xu," ông trưởng phường Bánh Xe nói. Ông đã tung thử hai lần.
-
-"Rồi tôi ăn nói sao với bà bị thua?" bà thị trưởng hỏi. "Danh sách của bà đúng đấy, nhưng không tính?"
-
-Cuối cùng họ kéo nhau ra cửa sau nhà hội các phường, cửa của những quy tắc xếp người thành hàng. Bác gác cửa hỏi đủ ba câu. *Bà có đứng trước chính mình, hoặc ngang chính mình không?* Bà cụ Cối Xay không phản đối. *Nếu hai người mà ai cũng đứng trước người kia, thì có phải là một người không?* Phải. *Thế nó có truyền tiếp không?* Có. Cửa mở, và bà bước vào. Rồi đến bà cụ Lò Rèn, cũng ba câu trả lời ấy, và bà cũng bước vào, ngay sau lưng bà kia.
-
-"Cả hai ư?" bà thị trưởng kêu lên. "Thế thứ tự nào mới đúng?"
-
-"Tôi có nói là chỉ có một thứ tự bao giờ chưa?" bác gác cửa hỏi.
-
-## Alice vẽ mũi tên
-
-Alice ngồi trên thành giếng đã một lúc lâu, tờ giấy của bà thị trưởng để trên đầu gối. Cô không nhìn hai bản danh sách. Cô nhìn những gì chính các phường đã nói. Rồi cô nhảy xuống, cầm phấn vẽ năm cái vòng lên mặt đường, và từ mỗi phường kẻ mũi tên đến phường nào phải chờ nó.
-
-"Cối Xay đến Lò Bánh. Cối Xay đến Bánh Xe. Lò Rèn đến Bánh Xe. Lò Bánh đến Quầy Hàng. Bánh Xe đến Quầy Hàng."
-
-"Cả Cối Xay đến Quầy Hàng nữa," Oliver nói. "Không có bột thì không có bánh, mà không có bánh thì quầy trống trơn. Lò Rèn đến Quầy Hàng cũng thế, vì có Bánh Xe ở giữa."
-
-Cô vẽ thêm hai mũi tên ấy. Giờ có bảy cái, một cái chạy cắt ngang cái khác. Trông như cuộn len đánh rơi.
-
-"Bớt cái nào đi thì cháu thấy tiếc?" giáo sư Abel hỏi. Ông đứng sau lưng cô, tay cầm cái bánh cắm que.
-
-Alice chưa hiểu ngay. Giờ đến lượt bạn, vì bạn cũng thấy bảy mũi tên ấy. Mưa xóa mất những cái nào thì nhìn phần còn lại ta vẫn đọc ra được ai phải chờ ai? Và có cái nào không được đụng đến không?
-
-"Cái này," Alice nói, đặt chân lên mũi tên từ Cối Xay đến Quầy Hàng. "Em không cần nó. Em đi từ Cối Xay đến Lò Bánh, rồi từ Lò Bánh đến Quầy Hàng, là tới nơi. Nó chẳng kể thêm được gì." Cô lấy gót giày xóa đi. Rồi cô xóa cái từ Lò Rèn đến Quầy Hàng. "Cái này thì Bánh Xe kể rồi."
-
-"Thế cái từ Cối Xay đến Bánh Xe?" Oliver hỏi.
-
-Alice tìm một đường khác từ Cối Xay đến Bánh Xe. Không có. "Xóa nó là mất luôn," cô nói. "Chẳng ai còn biết chuyện mỡ tra trục nữa."
-
-Vậy là còn năm, và không cái nào cắt cái nào.
-
-![Hình 2. Bên trái là bảy mũi tên. Bên phải vẫn thế, nhưng bớt đi hai cái suy ra được từ những cái khác. Nếu vòng nào đi sau cũng nằm cao hơn, thì chẳng cần vẽ đầu mũi tên nữa.](figs/2-arrows.svg)
-
-"Nhưng thế này vẫn chưa biết ai đi đầu," bà thị trưởng nói. Bà đi quanh hình vẽ tìm chỗ bắt đầu. "Nó có hai đầu!"
-
-"Vâng," Alice nói. "Vì đúng là có hai ạ. Không ai phải đi trước Cối Xay, cũng không ai phải đi trước Lò Rèn. Còn giữa hai phường ấy thì không có mũi tên. Cháu không quên đâu. Không có thật."
-
-"Nhưng đám rước thì phải là một *hàng* chứ!"
-
-"Có năm hàng đều đúng," thầy ký tay dài nói. Nãy giờ thầy vẫn ghi. "Ba hàng Cối Xay đi đầu, hai hàng Lò Rèn đi đầu. Hàng nào tôi cũng xin giới thiệu."
-
-"Rồi sẽ có người hỏi sao không phải một trong bốn hàng kia," Oliver nói.
-
-"Ai cũng sẽ hỏi," bà thị trưởng nói. Bà biết thị trấn của mình.
-
-## Cả thị trấn lên đường
-
-Đúng lúc ấy Alice mới để ý mình đang vẽ ở đâu. Trước mặt cô là cái giếng. Phía sau giếng, bên trái là ngõ thợ bánh, bên phải là ngõ thợ đóng xe. Cô xoay một vòng. Cô nhìn các mái nhà, rồi nhìn những nét phấn, rồi lại nhìn các mái nhà.
-
-"Cối xay ở đâu ạ?" cô hỏi.
-
-"Dưới suối," cô con gái ông chủ cối xay nói.
-
-"Từ đó lên đây thì ..."
-
-"Đi ngang mấy cái lò bánh. Hoặc qua cây cầu nhỏ, ngang nhà thợ đóng xe."
-
-"Còn thợ rèn?"
-
-"Ở phía bên kia," bác thợ rèn nói. "Tại ồn. Chúng tôi chỉ có một con đường, cũng đi ngang nhà thợ đóng xe."
-
-"Mà ngõ thợ bánh với ngõ thợ đóng xe đều ra chợ," Alice nói. "Chỗ các quầy hàng. Ngay trước hàng song sắt." Cô nói mỗi lúc một nhanh. "Mọi người đâu cần một hàng! Mọi người *có sẵn* rồi! Mọi người vẫn sống trong nó từ xưa đến giờ! Ai về nhà nấy đi ạ. Rồi đồng hồ điểm thì Cối Xay lên đường, và Lò Rèn cũng lên đường, cùng một lúc. Còn những người khác cứ đứng chờ ở cửa nhà mình, đến khi nào mọi người mà mình cần đã đi qua hết."
-
-Im lặng một lát. Rồi 240 người chạy về nhà.
-
-![Hình 3. Thị trấn nhìn từ trên cao. Phường nào cũng chờ ở cửa nhà mình, đến khi mọi người mà họ cần đã đi qua.](figs/3-town.svg)
-
-Mười một giờ, đồng hồ điểm. Dưới suối, bà cụ Cối Xay hếch cằm lên và bước đi, trước mặt không có ai. Sau ngôi nhà cuối cùng, bà cụ Lò Rèn hếch cằm lên và bước đi, trước mặt không có ai. Ở lò bánh, ba mươi sáu người đứng nơi ngưỡng cửa nghe tiếng trống lại gần. Người thợ xay cuối cùng vừa qua khỏi, bác Gavonn vác cán cờ bước ra, cả phường theo sau. Bánh Xe phải chờ lâu hơn một chút. Họ đã nghe Cối Xay đi qua, nhưng chưa nghe Lò Rèn, và ông trưởng phường Bánh Xe đếm thợ rèn đến hai lần.
-
-Ở góc phố nhà thợ đóng xe, nơi hai con đường gặp nhau, xảy ra một chuyện mà chẳng ai tính trước. Hai bà cụ đến đó cùng một lúc.
-
-Hai bà đứng lại. Ai đi sau cũng đứng lại. Nghe được cả tiếng bốn cái vòng leng keng cách đấy hai con ngõ.
-
-"Mời bà đi trước," bà cụ Cối Xay nói.
-
-"Ai lại thế," bà cụ Lò Rèn nói. "Mời *bà*."
-
-Cũng phải mất một lúc. Rồi hai bà khoác tay nhau mà đi. Bỏ mũ ra thì con ngõ vừa khít.
+Mười một rưỡi, người thợ bánh kia đặt giỏ xuống, vuốt lại tạp dề rồi bước đi. Tiếng kèn cất lên, và cả đám rước nối theo sau ông, cứ như chưa từng có gì khó khăn. Đi đầu là một người còn chưa chắc người ta có gọi mình không. Đi cuối là ông thị trưởng với cả ba huy hiệu, và ông đã ngước nhìn lên vách đá, nơi Chủ nhật này phải treo một vòng hoa. Ai đi sau tất cả mọi người, và có cái gì còn ở trên cả người ấy?
 
 ## Bí mật toán học
 
-Một **thứ tự bộ phận** trên tập $A$ là một quan hệ $\preceq$ phản xạ, phản đối xứng và bắc cầu:
+> **Thứ tự bộ phận.** Quan hệ $\preceq$ trên tập hợp $A$ là một thứ tự bộ phận nếu nó phản xạ, phản đối xứng và bắc cầu.
+>
+> **So sánh được, toàn phần.** Hai phần tử $a$ và $b$ so sánh được với nhau nếu $a\preceq b$ hoặc $b\preceq a$. Nếu hai phần tử bất kỳ của $A$ đều so sánh được thì $\preceq$ là một thứ tự toàn phần.
+>
+> **Biểu đồ Hasse.** Cho $A$ hữu hạn, và cho $a\prec b$ nghĩa là $a\preceq b$ và $a\neq b$. Khi đó $b$ phủ $a$ nếu $a\prec b$ và không có $c$ nào với $a\prec c\prec b$. Ta vẽ $b$ cao hơn $a$ mỗi khi $a\prec b$, và chỉ vẽ đoạn nối nếu $b$ phủ $a$. Khi đó $a\preceq b$ khi và chỉ khi có một đường toàn đi lên từ $a$ đến $b$. Đường ấy có thể có độ dài $0$.
+>
+> **Xếp thành một hàng.** Với mỗi thứ tự bộ phận trên một tập hữu hạn, có một thứ tự toàn phần $\leq$ trên tập ấy sao cho $a\leq b$ mỗi khi $a\preceq b$.
 
-1. $a\preceq a$,
-2. nếu $a\preceq b$ và $b\preceq a$ thì $a=b$,
-3. nếu $a\preceq b$ và $b\preceq c$ thì $a\preceq c$.
+Đọc $a\preceq b$ là "$a$ đi trước $b$, hoặc chính là $b$", còn $a\prec b$ là "$a$ thật sự đi trước $b$". Ở phần cuối, dấu $\leq$ chỉ thứ tự của hàng mới, không phải độ lớn của các số.
 
-Đó là ba câu hỏi ở cửa sau. Với các phường, $a\preceq b$ nghĩa là $a$ chính là $b$, hoặc $b$ phải chờ $a$, trực tiếp hay qua người khác.
+## Sổ tay của Alice
 
-Ba điều ấy *không* hứa rằng hai phần tử nào cũng so sánh được. Nếu có thêm điều đó, tức là luôn có $a\preceq b$ hoặc $b\preceq a$, thì ta có một **thứ tự toàn phần**. Các số với quan hệ $\le$ là như thế, một hàng người trước quầy cũng vậy. Còn Cối Xay và Lò Rèn thì không so sánh được. Danh sách không thiếu gì cả, thứ tự ấy vốn thế.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Thứ tự bộ phận | Ai có đủ huy hiệu của tôi thì đi sau tôi | Xếp trước sau, có thể còn bỏ ngỏ |
+| Không so sánh được | Chìa khóa và ngọn đèn | Đừng kết luận *vậy thì ngược lại* |
+| Hai người cùng huy hiệu | Thợ rèn và chủ cối xay cúi chào nhau | Thấy rõ thứ được xếp là huy hiệu, không phải người |
+| Biểu đồ Hasse | 12 sợi dây thay cho 27 | Vẽ một thứ tự sao cho đọc được |
+| Thứ tự toàn phần hợp quy tắc | Hàng một trên cây cầu hẹp | Làm lần lượt từng việc |
 
-Khi vẽ, ta bỏ hết những gì đọc được từ phần còn lại. Ta nói $b$ **phủ** $a$ nếu $a\prec b$ và không có gì nằm hẳn ở giữa. **Biểu đồ Hasse** có một chấm cho mỗi phần tử, phần tử lớn hơn luôn nằm cao hơn, và chỉ kẻ một đoạn khi cái này phủ cái kia. Khi đó $a\preceq b$ đúng khi và chỉ khi từ $a$ ta đi được lên $b$ theo các đoạn ấy.
+## Thử nghĩ xem
 
-Các số cũng làm thế. Cho $a\preceq b$ nghĩa là $a$ chia hết $b$, tức $b$ là bội của $a$. Số 2 và số 3 không số nào chia hết số nào, cả hai chia hết 6, và tất cả chia hết 12. Hình của 2, 3, 4, 6, 12 lại chính là bản đồ thị trấn. Với các tập hợp thì ta dùng quan hệ "nằm trong", và các tập con của ba đồ vật cho một khối lập phương đứng trên một đỉnh.
+1. Vẽ biểu đồ Hasse của các ước của $18$, xếp thứ tự theo quan hệ "chia hết". Có bao nhiêu đoạn nối, và những cặp nào không so sánh được?
+2. Trong tám bộ huy hiệu, những bộ nào so sánh được với $\{\text{chìa khóa}\}$, kể cả chính nó?
+3. Trên các số nguyên, cho $a$ đi trước $b$ nếu $a=b$ hoặc $a<b-1$. Đây có phải thứ tự bộ phận không? Có phải thứ tự toàn phần không?
+4. Tám bộ huy hiệu xếp thành một hàng qua cầu được bao nhiêu cách? Hãy bắt đầu từ ba người có một huy hiệu.
 
-![Hình 4. Ba thứ tự. Các số 2, 3, 4, 6, 12 với quan hệ chia hết, rồi 1, 2, 4, 8 cũng với quan hệ chia hết, lần này thành một đường thẳng, và tám tập con của ba đồ vật.](figs/4-hasse.svg)
-
-Một hàng rước đúng là một thứ tự toàn phần tôn trọng mọi đoạn của biểu đồ. Với thứ tự hữu hạn thì luôn có ít nhất một hàng. Ta tìm một người mà phía trước không còn thiếu ai, cho người ấy đi, rồi lại tìm. Thường có nhiều hàng, và thứ tự không ưu tiên hàng nào.
-
-::: {.play #right-lines}
-![](figs/play-still.svg)
-
-**Mọi hàng đúng.** Hãy cho các phường lần lượt lên đường. Không ai được đi trước người mà mình cần. Khi mọi người đã đi hết, hàng của bạn được ghi lại. Hãy tìm đủ năm hàng của thị trấn, rồi tìm các hàng của hai mạng còn lại. Có một nút cho mọi người đi được cùng đi một lúc. Trên giấy thì bạn chép lại mạng, gạch một chấm mà phía dưới không còn ai, ghi nó ra, rồi cứ thế cho đến hết.
+::: {.answers}
+**Lời giải.** 1. Các ước là $1;\ 2;\ 3;\ 6;\ 9;\ 18$. Các đoạn nối đi từ $1$ lên $2$ và $3$, từ $2$ lên $6$, từ $3$ lên $6$ và $9$, từ $6$ và $9$ lên $18$: bảy đoạn. Không so sánh được là $2$ với $3$, $2$ với $9$, và $6$ với $9$. 2. Năm bộ: bộ rỗng, chính $\{\text{chìa khóa}\}$, chìa khóa và ngọn đèn, chìa khóa và cái chổi, và bộ đủ ba thứ. 3. Đây là một thứ tự bộ phận. Để thấy nó bắc cầu, cho $a<b-1$ và $b<c-1$. Khi đó $a<b-1<c-2$, nên $a<c-1$. Nếu $a=b$ hoặc $b=c$ thì không phải làm gì. Hai số khác nhau mà đúng cả hai chiều thì $a<b$ và $b<a$, không thể có. Nó không toàn phần: $0$ và $1$ không so sánh được, vì $0<0$ là sai. 4. Người thợ bánh kia đứng đầu, ông thị trưởng đứng cuối. Ba người có một huy hiệu xếp được $3\cdot2\cdot1=6$ kiểu. Giả sử đó là bác sĩ, thợ rèn, rồi người quét ống khói. Cô giáo chỉ phải chờ bác sĩ và thợ rèn. Nếu cô đi trước người quét ống khói thì người ấy đi ngay sau cô, và hai người cuối xếp được $2$ kiểu. Nếu cô đi sau người quét ống khói thì cả ba người có hai huy hiệu đứng ở cuối, xếp được $6$ kiểu. Thế là $2+6=8$, và tất cả có $6\cdot8=48$ cách.
 :::
 
-## Thử tại nhà: cái mạng buổi sáng
+## Ghi chú lịch sử
 
-Hãy viết lên các mẩu giấy những việc bạn làm trước khi ra khỏi nhà buổi sáng. Tất, giày, áo, ấm nước, bữa sáng, đánh răng, cặp sách. Chỉ đặt một mũi tên giữa hai việc khi việc này thật sự phải xong trước việc kia. Rồi bỏ những mũi tên suy ra được từ các mũi tên khác. Có bao nhiêu chỗ bắt đầu? Hai người giúp nhau thì làm cùng lúc được những việc không có đường nối. Bạn có thể ra khỏi nhà sớm hơn bao nhiêu?
+**Bộ dây cương bọc xích.** Ngày 30 tháng 9 năm 1661, một sứ thần Thụy Điển vào thành London, và xe ngựa của sứ thần Tây Ban Nha với xe ngựa của sứ thần Pháp đánh nhau để giành chỗ ngay sau ông. Samuel Pepys ghi trong nhật ký rằng phía Tây Ban Nha đã lót xích sắt vào dây cương để không ai cắt được. Họ thắng, và mấy người cùng ba con ngựa kéo xe của phía Pháp bị giết. Ngày nay đã có quy tắc. Theo Điều 16 của Công ước Vienna năm 1961, những người đứng đầu cơ quan đại diện cùng một cấp được xếp thứ tự theo ngày giờ nhận chức.
 
-## Câu đố
+*Nguồn: Nhật ký của Samuel Pepys, 30 tháng 9 năm 1661, pepysdiary.com. Công ước Vienna về quan hệ ngoại giao, 1961, Điều 16.*
 
-1. Các ước của 18 là 1, 2, 3, 6, 9 và 18. Hãy vẽ biểu đồ Hasse của quan hệ chia hết. Có bao nhiêu đoạn? Những cặp nào không so sánh được?
-2. Trong khối lập phương ở Hình 4, có bao nhiêu đường đi lên từ tập rỗng đến cả tập? Mỗi đường kể chuyện gì?
-3. Lấy hai bản danh sách của hai bà cụ: Cối Xay, Lò Bánh, Lò Rèn, Bánh Xe, Quầy Hàng và Lò Rèn, Cối Xay, Bánh Xe, Lò Bánh, Quầy Hàng. Hãy ghi ra mọi cặp mà cả hai bản cùng xếp một phường đi trước. Bạn có nhận ra kết quả không?
+**Đếm các thứ tự.** Có bao nhiêu cách đặt một thứ tự bộ phận trên $n$ vật khác nhau? Một vật thì có $1$ cách, hai vật có $3$, ba vật có $19$, bốn vật có $219$, và năm vật đã có $4231$. Những số tiếp theo tìm được nhờ máy tính đếm rất lâu. Tháng 6 năm 2026, Rafael Ayala đưa lên mạng một bài báo có con số cho $n=19$. Sau đó ông tìm ra số cho $n=20$, và Lim Li tìm ra số cho $n=21$. Trong bộ Bách khoa toàn thư các dãy số nguyên, nơi các số này mang tên A001035, danh sách đến tháng 12 năm 2026 dừng ở đó.
 
-::: answers
-**1.** Bảy đoạn: 1 với 2, 1 với 3, 2 với 6, 3 với 6, 3 với 9, 6 với 18, 9 với 18. Các cặp 2 và 3, 2 và 9, 6 và 9 không so sánh được. **2.** Sáu. Mỗi đường lần lượt bỏ ba đồ vật vào, nên nó là một trong $3!=6$ cách xếp thứ tự ba đồ vật. **3.** Cối Xay trước Lò Bánh, Bánh Xe và Quầy Hàng, Lò Rèn trước Bánh Xe và Quầy Hàng, Lò Bánh trước Quầy Hàng, Bánh Xe trước Quầy Hàng. Đó đúng là bảy mũi tên của Alice. Điều hai bà cùng công nhận là thứ tự của thị trấn. Phần còn lại chỉ là chuyện của hai bà.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Thị trấn này may mắn về đường sá. Chẳng ai phải đi xuyên qua phòng khách nhà ai. Có những thứ tự mà biểu đồ không vẽ được lên mặt giấy phẳng nếu không cho các đoạn cắt nhau, và một thị trấn như thế sẽ cần thêm cầu. Công việc thật cũng không phải lúc nào cũng dễ chịu. Nếu thợ rèn phải có bánh ăn mới làm việc được, mà đúng là thế, thì Lò Rèn cần Lò Bánh, Lò Bánh cần Cối Xay, và chỉ cần cái cối có một chiếc đinh sắt là vòng khép lại. Khi ấy câu hỏi thứ hai hỏng, và không ai bắt đầu được cả.
-
-## Trên bến tàu
-
-Gần trưa, họ từ hai phía gặp nhau ở chợ, và tất cả đứng trước hàng song sắt. Sau những thanh sắt có thể thấy một cầu thang. Nó đi lên, và không ai thấy nó dừng ở đâu. Trên bậc thấp nhất, Euclid ngồi liếm chân. Khe nào giữa hai thanh sắt nó cũng chui lọt.
-
-"Rốt cuộc ai đi đầu?" ông cụ chín mươi mốt tuổi hỏi.
-
-Ai cũng nhìn Euclid, rồi vội nhìn đi chỗ khác. Ai đứng ở lò bánh thì thấy Cối Xay đến trước. Ai đứng ở đường thợ rèn thì thấy Lò Rèn. Còn ai đi trong đám rước thì chỉ thấy lưng người khác.
-
-"Thế *bà* đi ở đâu ạ?" Oliver hỏi bà thị trưởng.
-
-"Trong phường Quầy Hàng," bà Grovexa nói, chính bà cũng ngạc nhiên. "Tôi tra rồi. Tôi ở tờ thứ năm, giữa ông bác sĩ và bác bán ô. Bao nhiêu năm nay tôi chưa bao giờ đi *trong* đám rước. Chẳng nhìn thấy gì hết. Thích lắm."
-
-::: verse
-| Hai bà cùng đứng tranh nhau,
-| bà nào cũng bảo đi đầu là tôi.
-| Mũi tên thừa cứ xóa rồi,
-| hai bên cùng bước, một nơi hẹn về.
-:::
-
-Cô Vernaxa đứng cạnh cái then, lau cái còi. "Mỗi người hai tay," cô nói. "Đủ cả 240."
-
-Họ lại gần. Họ đưa tay ra. Lúc ấy cậu học việc nhỏ nhất hỏi một câu rất phải. "Thế trong lúc đó thì ai cầm cờ ạ?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Những sợi xích trong bộ cương**
-
-Ngày 30 tháng 9 năm 1661, một đại sứ mới của Thụy Điển vào thành London. Đại sứ Tây Ban Nha và đại sứ Pháp đều muốn xe của mình đi trước. Nhà vua ra lệnh không người Anh nào được xen vào, và lính tráng cầm vũ khí suốt cả ngày. Samuel Pepys nghe chuyện lúc uống cốc rượu buổi sáng, rồi chiều chạy theo mấy cỗ xe "qua đủ thứ bùn và những con phố đông nghịt người". Bên Tây Ban Nha thắng. Trong số các mẹo của họ có việc lót xích sắt vào bộ cương để không ai cắt được. Ba con ngựa và mấy người đã chết. Từ năm 1961, một công ước ghi rằng các trưởng đoàn ngoại giao được xếp theo ngày giờ họ nhận việc.
-
-*Nguồn: The Diary of Samuel Pepys, 30 September 1661. Vienna Convention on Diplomatic Relations, 1961, Điều 16.*
-:::
-
-::: card
-**Chưa ai biết · Có bao nhiêu thứ tự?**
-
-Có bao nhiêu cách đặt một thứ tự bộ phận lên một nhóm người có tên? Một người thì có 1 cách, hai người có 3, ba người có 19, rồi 219 và 4 231. Mới năm người mà đã quá bốn nghìn. Chưa ai biết một công thức ngắn. Phải đếm thật khéo, bằng máy tính. Con số cho 19 người do Rafael Ayala tìm ra và công bố tháng 6 năm 2026. Trong bản danh sách mà các nhà toán học lưu những con số như thế, đến cuối năm 2026 vẫn chưa ghi gì cho 23 người.
-
-*Nguồn: The On-Line Encyclopedia of Integer Sequences, A001035.*
-:::
-
-::: links
-**Truyện sau:** 6.7, *Bậc thấp nhất trong những bậc cao*. Năm cán cờ dựa vào một cầu thang. Phải treo một vòng lá cao hơn tất cả, nhưng không được cao thừa một bậc nào.
-
-**Quay lại:** 5.7, *Người thư ký đọc những tấm vé*. Ở đó hai bà cụ lần đầu đứng trước một cánh cửa. Và 6.2, nơi cửa sau từng mở ra mà không ai bước vào.
-
-**Bưu thiếp từ ga D13** (Tập sắp thứ tự, dàn và matroid): *"Thưa hai bà, chúng tôi làm mũ có thêu chữ SỐ MỘT. Mũ nào cũng làm theo đơn đặt, và chưa từng có ai đặt chỉ một chiếc. Edmund & Sons, chi nhánh mũ nón."*
-
-**Trong Math3 Handbook:** F1, mục 6.6, các định nghĩa `def:partial-order`, `def:total-order` và `def:hasse-diagram`, cùng các ví dụ `ex:rel-hasse-divisors` và `ex:rel-hasse-subsets`.
-:::
+*Nguồn: The On-Line Encyclopedia of Integer Sequences, A001035. Rafael Ayala, arXiv 2606.31526.*

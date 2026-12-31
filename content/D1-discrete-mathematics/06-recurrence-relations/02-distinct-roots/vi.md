@@ -1,235 +1,184 @@
 ---
 title: Đoán một lũy thừa
+form: 2
+quote: "Xanh với cam thì có ý gì đâu. Nhà còn đúng hai thùng sơn dở, mà vợ tôi đã gọi về ăn cơm."
+by: "Bác thợ sơn, khi được hỏi vì sao chọn hai màu ấy"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông Edmund đã hứa không bao giờ lát hai lần cùng một kiểu, và ông thư ký tòa thị chính muốn biết lối đi 32 bước của hiệu giặt có bao nhiêu kiểu lát. Với viên ngắn và viên dài thì mỗi số là tổng của hai số đứng trước. Thế thì chỉ việc cộng. Nhưng tối Chủ nhật có một sà lan chở đá mới đến, và một nửa số viên dài màu đỏ.
+Sát vách Chi nhánh lát đường có một bác thợ sơn không bao giờ nỡ đổ sơn thừa đi. Tối hôm trước còn dở hai thùng, bác bèn trèo tường sang sân bên cạnh, sơn hết đống viên dài của ông thợ lát đường, một nửa màu xanh, một nửa màu cam. Bác làm giúp hàng xóm thôi, và chẳng nói với ai, vì bác vốn khiêm tốn.
+
+Sáng ra thì công việc đã khác hẳn. Alice và Oliver đến để bàn chuyện những lối đi dài một trăm mét. Giờ trước mặt họ là ba đống đá: viên ngắn vẫn màu xám, viên dài xanh và viên dài cam. Tòa Thị chính cấm hai lối đi giống hệt nhau, mà lối có viên xanh thì trông khác lối có viên cam.
+
+Bác thợ sơn ngó qua tường. Nhờ có bác, bây giờ lát được bao nhiêu lối đi dài hai mươi mét khác nhau? Bác muốn viết con số ấy lên xe kéo của mình. Lá thư của Tòa Thị chính được chặn dưới một viên đá, để đó tính sau.
+
+## Gần gấp đôi
+
+Họ làm đúng như hôm trước đã học: nhấc viên cuối lên. Nếu là viên ngắn thì còn lại một lối ngắn hơn một mét. Nếu là viên dài thì còn lại một lối ngắn hơn hai mét, và có hai cách như thế, vì viên dài có thể xanh hoặc cam. Gọi $a_n$ là số lối đi có màu dài $n$ mét. Với mọi chiều dài từ ba mét trở lên,
+
+$$a_n=a_{n-1}+2a_{n-2}.$$
+
+Dài một mét thì có một lối. Dài hai mét thì có ba lối: hai viên ngắn, một viên xanh, hoặc một viên cam. Vậy $a_1=1$, $a_2=3$, và quy tắc cho số tiếp theo là $3+2\cdot1=5$.
+
+![Hình 1. Tất cả các lối đi có màu dài một, hai và ba mét. Cổng ở bên trái.](figs/01-vi.svg)
+
+Oliver leo lên vài bậc: 1, 3, 5, 11, 21, 43. Cứ thế mà leo đến hai mươi thì cũng được. Nhưng bác thợ sơn đã pha sẵn màu để viết lên xe, và biết đâu lần sau lại có người hỏi đến hai trăm. Lúc ấy Alice nhận ra một điều. Mỗi số gần gấp đôi số đứng trước. Có lần dư một, lần sau lại thiếu một, rồi lại dư một.
+
+| Mét | Số lối | Hai lần số đứng trước | Chênh lệch |
+|---:|---:|---:|---:|
+| 2 | 3 | 2 | $+1$ |
+| 3 | 5 | 6 | $-1$ |
+| 4 | 11 | 10 | $+1$ |
+| 5 | 21 | 22 | $-1$ |
+| 6 | 43 | 42 | $+1$ |
+
+## Chỗ nào cũng một câu hỏi
+
+Dãy gấp đôi quen thuộc nhất là dãy các lũy thừa của 2: 2, 4, 8, 16, 32. Dãy ấy có theo đúng quy tắc của ông thợ không? Oliver thử ở mấy chỗ đầu tiên thử được.
+
+$$8=4+2\cdot2,\qquad 16=8+2\cdot4,\qquad 32=16+2\cdot8$$
+
+Đúng cả. Chỉ có phần đầu là sai, vì dãy bắt đầu bằng 2 và 4 chứ không phải 1 và 3. Cậu thử tiếp các lũy thừa của 3, tức là 3, 9, 27. Nhưng $9+2\cdot3$ bằng 15, không bằng 27. Vậy số 2 thì được, số 3 thì hỏng.
+
+Thế có phải đem các lũy thừa của 2 ra thử ở mọi chỗ, thử đến tận cùng trời cuối đất không? Hãy nhìn lại ba dòng trên. Chia dòng thứ nhất cho 2, dòng thứ hai cho 4, dòng thứ ba cho 8. Lần nào cũng còn lại đúng một dòng: $4=2+2$.
+
+![Hình 2. Ba chỗ trong dãy các lũy thừa của 2. Chia xong thì chỗ nào cũng hỏi cùng một câu.](figs/02-vi.svg)
+
+Đó là lý do người ta đoán một lũy thừa. Trong dãy các lũy thừa, muốn đi từ một số sang số kế tiếp thì lúc nào cũng nhân với cùng một số. Lấy các lũy thừa của một số $r$ bất kỳ khác 0. Ở chỗ thứ 4, quy tắc đòi $r^4=r^3+2r^2$, chia cho $r^2$ thì còn $r^2=r+2$. Ở chỗ thứ 5, quy tắc đòi $r^5=r^4+2r^3$. Lần này chia cho $r^3$, và lại còn $r^2=r+2$. Ở chỗ thứ $n$ (số đứng ở đó, sách toán gọi là số hạng thứ $n$), quy tắc đòi $r^n=r^{n-1}+2r^{n-2}$. Chia cho $r^{n-2}$ thì $n$ biến mất:
+
+$$r^2=r+2.$$
+
+Hễ phương trình này đúng thì các lũy thừa của $r$ theo đúng quy tắc ở mọi chỗ, còn hễ sai thì chỗ nào cũng hỏng.
+
+Số làm cho phương trình đúng gọi là **nghiệm** của phương trình. Một nghiệm thì ta biết rồi, vì $2^2=2+2$. Muốn xem còn nghiệm nào nữa, hãy chuyển hết sang một vế: $r^2-r-2=0$. Vế trái là một tích:
+
+$$r^2-r-2=(r-2)(r+1).$$
+
+Bạn có thể nhân ra để thử lại: $r\cdot r+r-2r-2$. Một tích chỉ bằng 0 khi có một thừa số bằng 0. Vậy $r-2=0$ hoặc $r+1=0$, và có đúng hai nghiệm là 2 và $-1$. Quả thật $(-1)^2=1$, mà $-1+2$ cũng bằng 1.
+
+Oliver cầm phấn gạch chéo số $-1$. Các lũy thừa của $-1$ là $-1,1,-1,1$. Theo dãy này, ai đặt lối đi dài một mét sẽ nhận được âm một lối. Người ấy sẽ phải vác một lối từ nhà đến đền cho sân.
+
+::: {.verse}
+**Âm một lối đi**
+
+| Có bà đến hỏi mua hàng,
+| Ông rằng: "Âm một, xin mang bù vào."
+| Bà về vác lối qua rào,
+| Đặt ngay cạnh cổng, ông chào thong dong.
+| Bây giờ đếm lại cho thông:
+| Trong sân số lối bằng không, bà à.
 :::
 
-Oliver đã cộng cho đến giờ đi ngủ. Sáng thứ Hai cậu mang tờ giấy đến cửa hiệu, gấp thật nhỏ, và không cho ai xem. Cậu bỏ nó vào lò sưởi.
+## Hai dãy cùng sai
 
-"Viên dài màu đỏ thì khác gì viên dài màu xám nhỉ?" ông Edmund hỏi. "Có mỗi cái màu."
+Vậy là có một dãy thỏa mãn quy tắc nhưng mở đầu sai. Lại có một dãy khác, đã bị gạch chéo, cũng thỏa mãn quy tắc nhưng chẳng có nghĩa gì. Giáo sư Abel nãy giờ vẫn ngồi trên đống viên ngắn. Ông hỏi: nếu cộng hai dãy ấy lại, từng cặp số ở cùng một chỗ, thì được gì?
 
-Họ hỏi bà Lommisk. Thứ Hai là ngày giặt, cái giỏ của bà cao đến mức bà phải đi bằng đầu gối mới lọt qua cửa hiệu. Bà dừng trước hai lối đi và nhìn khoảng đất trước mặt mình. "Lối này của tôi," bà nói. "Còn lối kia có viên đỏ. Tôi không vào đâu." Rồi bà đi tiếp, vẫn bằng đầu gối.
+| Chỗ thứ | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| Lũy thừa của 2 | 2 | 4 | 8 | 16 |
+| Lũy thừa của $-1$ | $-1$ | 1 | $-1$ | 1 |
+| Tổng | 1 | 5 | 7 | 17 |
 
-"Vậy là khác," Oliver nói.
+Oliver thử dãy tổng, và dãy ấy cũng thỏa mãn quy tắc: $5+2\cdot1=7$ và $7+2\cdot5=17$. Không thể khác được. Ở chỗ thứ 4, dãy thứ nhất nói $16=8+2\cdot4$, dãy thứ hai nói $1=-1+2\cdot1$. Cộng hai dòng ấy, vế trái với vế trái, vế phải với vế phải, ta được $17=7+2\cdot5$, đúng là dòng của dãy tổng. Ở chỗ khác cũng làm y như vậy. Còn nếu nhân cả một dãy với 5 hay với $\frac23$ thì hai vế của mỗi dòng cùng được nhân lên, nên dãy vẫn theo đúng quy tắc.
 
-Alice đang đứng trên viên cuối của một lối đi. "Viên này có thể ngắn," cô nói. "Thế thì bên dưới còn một lối đi ngắn hơn một bước. Hoặc nó dài và màu xám, phần còn lại ngắn hơn hai bước. Hoặc nó dài và *màu đỏ*, phần còn lại cũng ngắn hơn hai bước." Cô chuyển chân từ viên này sang viên kia. "Vậy là số đứng trước, cộng hai lần số đứng trước nữa."
+![Hình 3. Cộng từng cặp số ở cùng một chỗ. Hai dãy trên thỏa mãn quy tắc thì dãy tổng cũng vậy.](figs/03-vi.svg)
 
-$$a_n = a_{n-1} + 2a_{n-2}$$
+Vậy muốn lấy bao nhiêu phần của dãy thứ nhất và bao nhiêu phần của dãy thứ hai cũng được. Gọi $b$ là số phần của các lũy thừa của 2, $c$ là số phần của các lũy thừa của $-1$. Sách toán gọi các số phần này là **hệ số**. Hệ số có thể là phân số, cũng có thể là số âm. Dãy trộn là
 
-Lối đi không có bước nào thì có một kiểu, là kiểu không có đá. Một bước cũng có một kiểu. Từ đó trở đi Oliver vừa đi vừa đọc được: 1, 1, 3, 5, 11, 21, 43.
+$$b\cdot2^n+c\cdot(-1)^n,$$
 
-![Hình 1. Tất cả các lối đi dài bốn bước, xếp theo viên cuối. Có 5 lối kết thúc bằng viên ngắn, 3 lối bằng viên dài màu xám, 3 lối bằng viên dài màu đỏ. Cộng lại là 11.](figs/2-last.svg)
+và dù $b$, $c$ bằng bao nhiêu thì dãy trộn vẫn theo đúng quy tắc. Giờ đã sửa được phần đầu. Ở chỗ thứ 1 phải là số 1, ở chỗ thứ 2 phải là số 3:
 
-## Hai tờ giấy dài
+$$\begin{aligned}2b-c&=1\\4b+c&=3\end{aligned}$$
 
-Lần này ông thư ký tòa thị chính không liều. Ông dẫn theo hai người ngày nào cũng cộng vì họ thích cộng, là ông thư ký hàng và bà thư ký cột. Ông xếp họ ngồi hai bàn, quay lưng vào nhau. "Cộng đến ba mươi hai," ông nói. "Rồi mình so."
+Cộng hai dòng thì $c$ mất đi: $6b=4$. Vậy $b=\frac23$, suy ra $c=\frac13$. Oliver lấy tay áo lau dấu chéo trên số $-1$. Hóa ra họ cần đến số ấy, cần đúng một phần ba.
 
-Suốt buổi sáng im phăng phắc. Chỉ nghe thấy hai cây bút và cái đồng hồ.
+$$a_n=\tfrac23\cdot2^n+\tfrac13\cdot(-1)^n=\frac{2^{n+1}+(-1)^n}3$$
 
-![Hình 2. Mười một giờ rưỡi. Ông thư ký hàng và bà thư ký cột đã cộng đến 32 bước, lưng quay vào nhau.](figs/2-clerks.svg)
+Nhưng mới chỉ sửa cho đúng hai số đầu. Các số sau có đúng không? Dãy các lối đi và dãy trộn có chung hai số đầu. Quy tắc làm ra số thứ ba từ hai số ấy, nên số thứ ba của hai dãy bằng nhau. Số thứ tư sinh ra từ số thứ hai và số thứ ba, nên cũng bằng nhau, và cứ thế, còn lát thêm được lối đi thì hai dãy còn bằng nhau.
 
-Mười một giờ rưỡi, ông thư ký hàng đặt bút xuống, thật ngay ngắn. Một lát sau bà thư ký cột cũng đặt bút. Mỗi người có một tờ giấy dài với ba mươi ba con số. Ông thư ký tòa thị chính nhìn dòng cuối của tờ này, rồi nhìn dòng cuối của tờ kia.
+![Hình 4. Dãy trộn với chiều dài từ một đến bốn mét. Nét đậm đánh dấu hai phần ba của lũy thừa của 2. Bớt đi một phần ba (ô trắng) hoặc thêm một phần ba (ô cam) thì được số lối đi.](figs/04-vi.svg)
 
-| | 32 bước |
-| --- | --- |
-| ông thư ký hàng | 2.863.311.531 |
-| bà thư ký cột | 2.875.108.101 |
+Với hai mươi mét thì phải nhân hai mươi mốt số 2 với nhau. $2^{10}$ là 1024, nên $2^{20}=1024^2=1\,048\,576$ và $2^{21}=2\,097\,152$. Cộng 1, vì 20 là số chẵn, rồi chia cho 3. Được 699 051 lối đi khác nhau, và bác thợ sơn viết con số ấy lên xe.
 
-"Có một người cộng sai," ông nói.
+## Công thức nói gì
 
-"Đúng vậy," ông thư ký hàng nói.
+Giờ thì hiểu vì sao các số gần gấp đôi. Phần thứ nhất, $\frac23\cdot2^n$, mỗi lần gấp đúng hai. Phần thứ hai là một phần ba, lúc cộng lúc trừ, và không bao giờ lớn hơn thế. Vậy nghiệm 2 quyết định dãy lớn nhanh đến đâu. Còn nghiệm $-1$ chỉ làm dãy chao qua chao lại. Số lối đi luôn là số nguyên gần $\frac23\cdot2^n$ nhất. Với mười mét, tích ấy là $682{,}67$, và có 683 lối.
 
-"Đúng vậy," bà thư ký cột nói.
+![Hình 5. Số lối đi chia cho lũy thừa của 2. Các điểm chao quanh mức hai phần ba, và mỗi lần độ lệch giảm một nửa. Thang đo bên trái bắt đầu từ 0,4 chứ không từ 0.](figs/05-vi.svg)
 
-Không ai quay lại.
+Giả sử bác thợ sơn để lại cho hàng xóm một cái sân có 2 lối dài một mét và 4 lối dài hai mét. Khi ấy $b=1$, $c=0$, và dãy chẳng chao chút nào. Nói chung, nghiệm nằm xa số 0 nhất quyết định, miễn là hệ số của nghiệm ấy khác 0 và chỉ có một nghiệm xa nhất. Hai nghiệm 2 và $-2$ thì cách số 0 bằng nhau, nên không bỏ qua phần nào được.
 
-"Sai ở dòng nào?" ông Edmund hỏi.
+Quy tắc hôm nay dễ tính ở ba điểm. Một là **tuyến tính**: chỉ cộng các bội của những số đứng trước, không bao giờ nhân hai số ấy với nhau hay lấy bình phương. Hai là **thuần nhất**: ngoài ra không cộng thêm gì nữa. Ba là các thừa số, ở đây là 1 và 2, đều cố định, chỗ nào cũng như nhau. Bảng dưới đây cho thấy thiếu một điểm thì chuyện gì xảy ra.
 
-"Sai một dòng thì mọi dòng sau đều sai theo," Oliver nói. "Số nào cũng từ hai số đứng trước mà ra. Muốn kiểm số cuối thì phải làm lại từ đầu."
+| Quy tắc | Thử $r^n$ thì sao | Dùng được mẹo này không? |
+|---|---|---|
+| $a_n=a_{n-1}+2a_{n-2}$ | Một câu hỏi, hai nghiệm | Được, với hai hệ số |
+| $a_n=2a_{n-1}+a_{n-2}-2a_{n-3}$ | Một câu hỏi, $r^3=2r^2+r-2$, có nghiệm 1, $-1$ và 2 | Được, với ba hệ số |
+| $a_n=a_{n-1}^2$ | Câu hỏi thay đổi theo $n$ | Không, mà cũng không trộn được hai dãy: $(2+3)^2=25$, còn $2^2+3^2=13$ |
+| $D_n=(n-1)(D_{n-1}+D_{n-2})$, thư lạc phong bì | Thừa số $n-1$ thay đổi theo $n$ | Không. Vẫn trộn được hai dãy, nhưng không lũy thừa nào thỏa mãn quy tắc |
+| $T_n=2T_{n-1}+1$, tòa tháp | Số 1 cũng bị đem chia, nên $n$ vẫn còn trong câu hỏi | Chưa dùng ngay được |
 
-"Thì làm lại," ông thư ký hàng nói, tay lấy một tờ giấy mới.
+## Con đường đã đi
 
-"Thế nếu ra một số thứ ba?" ông thư ký tòa thị chính hỏi. Ông nhìn đồng hồ. Mười hai giờ ông ăn bánh mì. Ông không phải người hay nghi ngờ ai, nhưng ông phải ký, mà đã ký thì ông muốn biết mình ký cái gì. "Tôi cần một dòng thôi," ông nói. "Một dòng mà tự tôi tính được. Tôi không muốn phải tin ba mươi dòng khác trước đã."
+![Hình 6. Từ hai thùng sơn đến một công thức.](figs/06-vi.svg)
 
-## Gần như gấp đôi
+::: {.verse}
+**Hai dãy số**
 
-Oliver nằm dài ra sàn cửa hiệu với mấy con số đầu tiên. Nằm thẳng thì cậu nghĩ tốt hơn.
-
-$$1,\ \ 1,\ \ 3,\ \ 5,\ \ 11,\ \ 21,\ \ 43,\ \ 85$$
-
-"Chúng gần như gấp đôi," một lúc sau cậu nói. "Hai lần 5 là 10, mà đây là 11. Hai lần 11 là 22, mà đây là 21. Lần nào cũng lệch một."
-
-"Thì cứ cho nó gấp đôi đi," ông Edmund nói. "Bạn bè với nhau, một viên đá có đáng gì."
-
-"Lần nào cũng lệch một," ông thư ký tòa thị chính nói. "Tôi không ký vào chữ *gần như* được."
-
-Oliver viết ra dãy số gấp đôi thật: 1, 2, 4, 8, 16, 32. Rồi cậu làm một việc mà về sau cậu không giải thích được. Cậu hỏi xem chúng có biết quy tắc không. "4 là 2 cộng hai lần 1," cậu đọc. "8 là 4 cộng hai lần 2. 16 là 8 cộng hai lần 4." Cậu ngồi bật dậy. "Chúng *biết* đấy! Dãy gấp đôi theo đúng quy tắc của đá. Đúng không lệch chút nào."
-
-"Thế sao nó lại sai?" Alice hỏi.
-
-"Nó có sai đâu. Nó chỉ bắt đầu sai thôi. Một bước thì nó bảo có hai lối, mà thật ra có một." Cậu lại nằm xuống. "Tiếc thật. Dãy này dễ thế. Số thứ ba mươi hai nói được luôn, chẳng cần những số kia. Cứ hai nhân hai nhân hai, ba mươi hai số hai là xong."
-
-Alice nhìn chữ *hai* một lúc.
-
-"Mà sao lại là hai?" cô hỏi. "Sao không phải mỗi lần gấp ba? Hay một số nào khác?"
-
-Họ thử. Đặt một số, rồi số ấy nhân với chính nó, xem quy tắc có đúng không. Với ba thì được 1, 3, 9. Nhưng quy tắc đòi 3 cộng hai lần 1, tức là 5. Với một thì được 1, 1, 1. Nhưng quy tắc đòi 3.
-
-Bạn dừng ở đây một chút và tự tìm xem. Lấy số 1, rồi một số nào đó, rồi số ấy nhân với chính nó. Số cuối phải bằng số ở giữa cộng thêm hai. Số hai làm được. Còn ai làm được nữa?
-
-"Mười thì to quá," ông Edmund nói. Ông đã bắt đầu thấy thích.
-
-"Thế ở phía bên kia có gì ạ?" Alice hỏi.
-
-"Bên kia của cái gì?"
-
-"Của số không ạ." Cô cầm lấy viên phấn. "Âm một. Mỗi lần nhân với âm một. Thế thì được 1, âm 1, 1, âm 1." Cô chỉ tay vào từng số. "Âm 1 cộng hai lần 1 là 1. Đúng rồi! Còn 1 cộng hai lần âm 1 là âm 1. Lại đúng. Cứ thế đúng mãi!"
-
-"Tôi không có bán đá âm," ông Edmund nói.
-
-"Bác có phải lát chúng đâu," Alice nói. "Bác chỉ phải cộng chúng thôi ạ."
-
-## Hai dãy số trên một tờ giấy
-
-Vậy là có hai dãy theo đúng quy tắc, một dãy lớn dần và một dãy chỉ nhảy qua nhảy lại. Chẳng dãy nào bắt đầu bằng 1 và 1.
-
-"Khi tôi cộng hai hàng của tôi," ông thư ký hàng bỗng nói, "thì tổng cũng là một hàng." Ông vẫn không quay lại. Nhưng nãy giờ ông có nghe.
-
-"Mà nếu cả hai cùng theo một quy tắc như của các cháu," bà thư ký cột nói, "thì tổng cũng theo quy tắc ấy. Cộng trước rồi dùng quy tắc, hay dùng quy tắc trước rồi cộng, đằng nào cũng thế." Bà im một lúc. "Cột thì cũng vậy."
-
-Oliver đã viết từ nãy. Cậu không lấy mỗi dãy một lần, vì như thế sẽ bắt đầu bằng 2 và 1. Cậu thử vài lần ở mép giấy. Rồi cậu lấy dãy gấp đôi hai lần và dãy nhảy một lần.
-
-| số bước | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| hai lần dãy gấp đôi | 2 | 4 | 8 | 16 | 32 | 64 | 128 |
-| dãy nhảy | 1 | −1 | 1 | −1 | 1 | −1 | 1 |
-| cộng lại | 3 | 3 | 9 | 15 | 33 | 63 | 129 |
-
-"3 và 3," Alice nói. "Mình cần 1 và 1 cơ."
-
-"Lớn gấp ba," Oliver nói. "Nhưng *cả hai* chỗ đều lớn gấp ba. Vậy thì chỗ nào cũng lớn gấp ba." Cậu chia. "1, 1, 3, 5, 11, 21, 43."
-
-Không ai nói gì. Người ta nghe thấy hai người thư ký đặt bút xuống lần thứ hai trong buổi sáng.
-
-![Hình 3. Đường trơn là hai phần ba của dãy gấp đôi. Các số đếm thật nhảy qua nhảy lại hai bên đường ấy, lần nào cũng lệch một phần ba kiểu.](figs/2-hop.svg)
-
-"Không thể ra số khác được," Oliver chậm rãi nói. "Nó theo quy tắc, và hai số đầu thì đúng. Mà hai số đầu đã đúng thì quy tắc làm ra mọi số còn lại. Nó có được chọn đâu."
-
-Cậu chép lại vào một tờ giấy sạch cho ông thư ký tòa thị chính, vừa đúng một dòng.
-
-$$a_n = \frac{2^{n+1} + (-1)^n}{3}$$
-
-Ông thư ký tòa thị chính mang tờ giấy ra cửa sổ. Với 32 bước thì ông cần tích của ba mươi ba số hai. Ông tính theo cách của ông: mười lần gấp đôi là 1.024, nên ba chục lần gấp đôi là 1.024 nhân 1.024 nhân 1.024, rồi còn ba lần nữa. Ông tính mất mười lăm phút, vừa tính vừa ngân nga.
-
-$$\begin{aligned}
-1.024 \cdot 1.024 \cdot 1.024 \cdot 8 &= 8.589.934.592 \\
-8.589.934.592 + 1 &= 8.589.934.593 \\
-8.589.934.593 : 3 &= 2.863.311.531
-\end{aligned}$$
-
-"Ông thư ký hàng đúng," ông nói.
-
-Ông thư ký hàng chỉnh lại cây bút cho thẳng, dù nó đang thẳng. Bà thư ký cột cầm tờ giấy của mình lên, không nói nửa lời. Bà không dò từ trên xuống. Bà thử công thức của Oliver ở dòng 24, thì dòng của bà sai. Bà thử dòng 12, thì dòng của bà đúng. Thử thêm ba lần nữa là bà tìm ra. "Mười sáu bước," bà nói. "Đáng lẽ là 43.691. Tôi viết 43.961." Bà nhìn hai con số với vẻ gần như nể phục. "Chúng có cùng những chữ số ấy. Dò lại bao nhiêu lần tôi cũng sẽ đi qua mất."
-
-"Cô kiểm được một dòng mà không cần những dòng kia," giáo sư Abel nói. Nãy giờ ông ngồi trên cầu thang với một tách trà và để mọi người làm. "Khác nhau ở chỗ ấy. Quy tắc cho biết cách đi một bước. Công thức cho biết mình đang ở đâu."
-
-"Thế mình tìm ra nó bằng cách nào ạ?" Alice hỏi. "Bọn cháu chỉ đoán thôi mà."
-
-"Các cháu đoán một lũy thừa," giáo sư nói. "Nhưng rồi các cháu đem thử, và thử xong thì nó không còn là đoán nữa."
-
-Ông thư ký hàng và bà thư ký cột đã quay ghế lại với nhau. Hai người cùng làm một bài thơ, ông lo các dòng, bà lo các vần, còn ông thư ký tòa thị chính đóng dấu lên trên.
-
-::: verse
-| Đoán đi, một lũy thừa thôi,
-| thử vào quy tắc, khớp rồi thì ghi.
-| Khớp thêm số nữa cũng ghi,
-| trộn hai dãy lại vẫn y luật này.
-| Hai số đầu đã đúng ngay
-| thì bao nhiêu số sau này đúng theo.
-
-*Bài này treo trong phòng của hai người thư ký, bên trên cái bàn cất những tờ giấy cộng sai. Người ta không vứt chúng đi. Biết đâu có người cần.*
+| Dãy này cứ gấp đôi lên,
+| Mở đầu quá lớn, chẳng nên việc gì.
+| Dãy kia âm một, lạ kỳ,
+| Rồi sang dương một, lại đi về đầu.
+| Cộng hai dãy ấy với nhau
+| Vẫn theo quy tắc, trước sau một lòng.
+| Hai phần chọn khéo là xong,
+| Số đầu đã trúng, cả dòng trúng theo.
 :::
+
+Ông thợ lát đường thích mẹo mới lắm, đem thử ngay với một quy tắc khác. Lát sau ông cầm tờ giấy quay lại. Ông tìm hai lũy thừa, hóa ra là 2 và 2. Hai lần đoán mà ra cùng một số thì làm thế nào?
 
 ## Bí mật toán học
 
-Một quy tắc như $a_n = a_{n-1} + 2a_{n-2}$ gọi là **hệ thức truy hồi tuyến tính** cấp hai: mỗi số là tổng của hai số đứng trước, mỗi số nhân với một hệ số không đổi. Ta thử $a_n = r^n$ với $r$ khác không. Quy tắc nói $r^n = r^{n-1} + 2r^{n-2}$. Chia cho $r^{n-2}$ thì chỉ còn một phương trình ngắn, và với $n$ nào nó cũng là phương trình ấy:
+> Hệ thức truy hồi $a_n=p\,a_{n-1}+q\,a_{n-2}$ với $p$, $q$ là những số cố định được gọi là **tuyến tính** và **thuần nhất**, và có **bậc 2**, vì nhìn lại hai số. Giả sử $q\neq0$. Các lũy thừa $r^n$ của một số $r\neq0$ theo đúng quy tắc khi và chỉ khi
+>
+> $$r^2=p\,r+q.$$
+>
+> Biểu thức $x^2-p\,x-q$ gọi là **đa thức đặc trưng**, và nghiệm của đa thức là những số $x$ làm cho nó bằng 0. Nếu có hai nghiệm khác nhau $r$ và $s$ thì mọi dãy theo đúng quy tắc đều là một dãy trộn
+>
+> $$a_n=b\,r^n+c\,s^n,$$
+>
+> và hai số đầu của dãy quyết định $b$ và $c$.
+>
+> Với bậc $k$ và $k$ nghiệm khác nhau thì cũng như vậy, có $k$ hệ số và $k$ số đầu. Riêng câu cuối này ta tạm tin, chưa chứng minh.
 
-$$r^2 = r + 2, \qquad \text{hay} \qquad (r-2)(r+1) = 0.$$
+Ký hiệu $r^n$ đọc là "$r$ mũ $n$". Với hai nghiệm thì lúc nào cũng tìm được $b$ và $c$, vì từ hai phương trình $rb+sc=a_1$ và $r^2b+s^2c=a_2$ có thể khử bớt một ẩn. Lấy phương trình thứ hai trừ đi $s$ lần phương trình thứ nhất thì còn $r(r-s)\,b=a_2-s\,a_1$. Hai nghiệm khác nhau và đều khác 0, nên $r(r-s)$ khác 0 và ta chia được.
 
-Vậy $2^n$ và $(-1)^n$ theo đúng quy tắc, và không có lũy thừa nào khác. Đa thức $x^2 - x - 2$ gọi là **đa thức đặc trưng** của quy tắc.
+## Sổ tay của Alice
 
-Nếu hai dãy theo đúng quy tắc thì mọi cách trộn $b_1 2^n + b_2 (-1)^n$ cũng thế, vì ta được phép cộng hai quy tắc lại. Bây giờ chọn cách trộn sao cho chỗ bắt đầu đúng. Với $n = 0$ và $n = 1$ phải ra 1 và 1:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đoán một lũy thừa | Chỗ nào cũng một câu hỏi | Một phương trình thay cho vô số |
+| Giữ lại nghiệm kỳ quặc | Số $-1$ từng bị gạch chéo | Một nghiệm thì chưa sửa được phần đầu |
+| Trộn hai dãy | Hai dòng phép tính, cộng lại | Tạo dãy mới vẫn theo đúng quy tắc |
+| Hai hệ số | $\frac23$ và $\frac13$ | Để trúng hai số đầu |
+| Nghiệm lớn quyết định | Gần gấp đôi, có chao một chút | Biết dãy lớn nhanh đến đâu |
 
-$$b_1 + b_2 = 1, \qquad 2b_1 - b_2 = 1.$$
+## Thử nghĩ xem
 
-Từ đó $b_1 = \frac{2}{3}$ và $b_2 = \frac{1}{3}$. Một dãy theo quy tắc này được định sẵn bởi hai số đầu, nên cách trộn ấy *chính là* dãy số kiểu lát. Cách này dùng được cho mọi quy tắc cùng loại nếu phương trình có hai nghiệm khác nhau. Nếu bước cuối phải ngoái lại $k$ số thì cần $k$ nghiệm khác nhau và $k$ số đầu.
+1. Một dãy bắt đầu với $a_1=1$, $a_2=5$ và có quy tắc $a_n=5a_{n-1}-6a_{n-2}$. Hãy tìm công thức và thử lại ở chỗ thứ ba.
+2. Hai dãy cùng theo quy tắc $a_n=a_{n-1}+2a_{n-2}$. Bạn chỉ biết chúng bằng nhau ở chỗ thứ 5 và chỗ thứ 6. Ở chỗ thứ 1 chúng có bằng nhau không?
+3. Bắt đầu từ 1, 1 và dùng quy tắc $a_n=a_{n-1}-a_{n-2}$. Hãy viết ra mười số. Vì sao ở đây không có số thực $r$ nào dùng được?
 
-::: {.play #two-lines}
-![](figs/play-still.svg)
-
-**Trộn hai lũy thừa.** Mỏ đá gửi đến đá nhiều màu hơn. Trước hết hãy tìm hai số có lũy thừa theo đúng quy tắc. Rồi trộn hai dãy, dãy này mấy phần, dãy kia mấy phần, cho đến khi chỗ bắt đầu đúng. Hãy để ý xem cách trộn đúng có liên quan gì đến hai số kia. *Trên giấy: viên ngắn có một màu, viên dài có sáu màu. Hai lũy thừa nào theo đúng quy tắc? Có bao nhiêu lối đi dài bốn bước?*
+::: {.answers}
+**Lời giải.** 1. Phương trình là $r^2=5r-6$, tức là $(r-2)(r-3)=0$. Từ $2b+3c=1$ và $4b+9c=5$ ta được $c=1$, $b=-1$, nên $a_n=3^n-2^n$. Số thứ ba là $27-8=19$, còn quy tắc cho $5\cdot5-6\cdot1=19$. 2. Có. Quy tắc còn đọc ngược được: $a_{n-2}=\frac12(a_n-a_{n-1})$. Vậy chỗ 5 và chỗ 6 quyết định chỗ 4, rồi chỗ 3, chỗ 2, chỗ 1. 3. Dãy là $1,1,0,-1,-1,0,1,1,0,-1$, cứ sáu số lại quay vòng. Phương trình sẽ là $r^2-r+1=0$. Nhưng $r^2-r+1=(r-\frac12)^2+\frac34$ không bao giờ nhỏ hơn $\frac34$. Có một thế giới số rộng hơn, gọi là số phức, ở đó bình phương có thể là số âm. Trong thế giới ấy phương trình có hai nghiệm, và mẹo này lại dùng được.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Mỏ đá gửi viên ngắn hai màu và viên dài ba màu. Khi ấy $a_n = 2a_{n-1} + 3a_{n-2}$, với $a_0 = 1$ và $a_1 = 2$. Hãy tìm công thức. Có bao nhiêu lối đi dài sáu bước?
-2. Ông thư ký tòa thị chính muốn kiểm một con số trong truyện này mà không có thời gian. Ông chỉ xem nó có lẻ không. Với dãy 1, 1, 3, 5, 11, 21 thì cách kiểm ấy có tốt không? Nó có tìm ra lỗi của bà thư ký cột không?
-3. Một dãy bắt đầu bằng 0 và 1, và mỗi số là số đứng trước *trừ đi* số đứng trước nữa. Hãy viết tám số đầu. Lũy thừa của số nào theo đúng quy tắc này?
+**Qua biên giới.** Các số 1, 3, 5, 11, 21, 43 mang tên Ernst Jacobsthal. Ông dạy ở Berlin, và năm 1934 chính quyền Hitler tước quyền dạy học của ông. Năm 1939 ông lên đường sang Anh ở với anh trai. Dọc đường ông ghé Trondheim thăm bạn, chiến tranh nổ ra, và ông ở lại. Năm 1942, ngay ở Na Uy ông cũng không còn an toàn. Một giáo sư bị giam trong trại đã lâu nhắn ra: "Dù có phải bò sát đất mà qua biên giới thì họ cũng phải đi cho thoát." Trong số họ chẳng ai biết trượt tuyết. Họ chờ vài tuần trên vùng núi rồi vượt sang Thụy Điển.
 
-::: answers
-**1.** $r^2 = 2r + 3$ có nghiệm 3 và −1, và $a_n = \frac{1}{4}(3^{n+1} + (-1)^n)$. Với sáu bước thì được $(2187 + 1) : 4 = 547$. **2.** Số nào trong dãy cũng lẻ, vì nó là một số lẻ cộng với hai lần một số khác. Vậy gặp số chẵn thì chắc chắn sai. Nhưng 43.961 là số lẻ, và mọi số sau nó cũng lẻ, nên cách kiểm ấy chẳng tìm ra gì. **3.** 0, 1, 1, 0, −1, −1, 0, 1. Cứ sáu số thì lặp lại. Không số nào trên trục số theo được, vì $r^2 = r - 1$ không có nghiệm thực. Nó có hai nghiệm phức, và với hai nghiệm ấy thì mọi điều trong truyện vẫn đúng như cũ, dù các số trong dãy vẫn là số nguyên.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Ernst Jacobsthal", MacTutor History of Mathematics.*
 
-## Chỗ câu chuyện nói chưa thật
+**Vẫn dãy ấy trên sàn nhà.** Có một sàn nhà rộng hai mét và hai loại gạch: gạch đôi cỡ một mét nhân hai mét, gạch vuông cỡ hai mét nhân hai mét. Phần cuối sàn được lấp bằng một viên gạch đôi đặt ngang, hoặc hai viên gạch đôi đặt dọc, hoặc một viên gạch vuông. Vậy có một cách để đi thêm một mét và hai cách để đi thêm hai mét. Vì thế số cách lát những sàn dài 1, 2, 3 và 4 mét lại là 1, 3, 5 và 11.
 
-Hai người cộng suốt một buổi sáng thì không chỉ sai một chỗ. Người viết biết điều này, vì người viết đã thử.
-
-Phương trình $r^2 = r + 2$ rất dễ tính. Nghiệm của nó là hai số nguyên, và một cô bé có viên phấn là tìm được. Phần lớn các quy tắc khác thì khó chiều hơn. Đá của ông Edmund hôm thứ Bảy, khi chưa có viên đỏ, dẫn đến $r^2 = r + 1$, và chẳng có số nguyên nào chịu. Bạn cứ thử mà xem. Một thì bé quá, hai thì lớn quá.
-
-## Trên bến tàu
-
-Oliver đã thử thật, ở cầu thang, tối thứ Hai. "Chắc nó nằm giữa một và hai," cậu nói.
-
-"Giữa một và hai chẳng có gì cả," ông Edmund nói. "Có thì tôi đã biết. Tôi bán cả một lẫn hai mà."
-
-Ông đang rất vui. Trên tờ khai của tòa thị chính đã có một con số, và nó dài mười chữ số. Nếu mỗi ngày ông lát một lối thì hơn bảy triệu năm mới hết. "Ông thị trưởng phải xem mới được," ông nói. "Không chỉ xem con số. Phải xem *lối đi*." Vì thế ông đã đặt làm một tấm bảng mẫu treo trong cửa sổ, có đủ mọi lối đi dài sáu bước, lối nọ dưới lối kia. Làm mẫu thì không cần đá thật. Đá con con là đủ, một bước bằng một đốt ngón tay, và đá như thế thì muốn dài bao nhiêu cũng có.
-
-"Bao nhiêu cũng có ạ?" Oliver hỏi.
-
-"Một, hai, ba, bốn, năm hay sáu," ông Edmund nói. "Tất cả ở dưới hầm. Mai cháu mang lên nhé? Chắc không nhiều đâu."
-
-Oliver nhìn ông Edmund. Đúng cái giọng ấy, hôm thứ Bảy ông đã nói là ông đếm trên ngón tay cũng xong.
-
-"Cháu muốn biết con số trước đã ạ," Oliver nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ernst Jacobsthal, người định sang Anh**
-
-Các số 1, 1, 3, 5, 11, 21, 43 mang tên Ernst Jacobsthal, sinh ở Berlin năm 1882. Vì là người Do Thái, năm 1934 ông bị tước quyền giảng dạy. Năm 1939 ông lên đường sang Anh với người anh trai, và dọc đường ông ghé Trondheim thăm bạn là Max Dehn. Chiến tranh nổ ra, thế là ông ở lại. Năm 1942 ông phải trốn đi, dù ông không biết trượt tuyết. "Dù có phải bò bằng bụng qua biên giới thì họ cũng phải đi", đó là lời nhắn của giáo sư Tambs Lyche, người đã ở lâu trong trại Falstad. Ông sang được Thụy Điển. Sau chiến tranh ông trở lại Trondheim và nhập quốc tịch Na Uy.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Ernst Jacobsthal", MacTutor History of Mathematics; dãy số: OEIS, A001045.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Món đồ chơi tự cộng ra giọng nói**
-
-Tháng Sáu năm 1978, một món đồ chơi biết nói của hãng Texas Instruments ra cửa hàng. Chiếc Speak & Spell có bộ tổng hợp tiếng nói đầu tiên nằm gọn trong một con chip. Bên trong là một hệ thức truy hồi tuyến tính: mỗi mẩu âm thanh nhỏ được làm từ những mẩu ngay trước nó, nhân với các hệ số cố định rồi cộng lại, thêm một cú đẩy nhẹ. Trước ngày ra mắt, một người trong nhóm gọi điện cho các nhà khoa học mà nhóm đã học theo. John Markel hỏi tiền bản quyền của mình đâu. Người ta bảo sắp gửi đến. Một tuần sau ông nhận được một chiếc Speak & Spell.
-
-*Nguồn: Robert M. Gray, "Linear Predictive Coding and the Internet Protocol", 2010, mục 20.*
-:::
-
-::: links
-**Truyện sau:** 6.3, *Khi hai lần đoán trùng nhau*, khi Oliver chỉ chịu xuống hầm sau khi biết mình phải đi mấy lượt.
-
-**Quay lại:** 6.1, *Viên cuối dài một hay dài hai*, nơi có bàn chân đặt trên viên cuối. Và A1 8.1, *Mũi tên không chịu đổi phương*, cho những thứ chỉ dài ra mà không đổi hướng.
-
-**Bưu thiếp từ ga A1** (Đại số tuyến tính): *"Oliver thân mến, chúng tôi nghe nói cậu có hai dãy số cộng lại mà vẫn theo quy tắc cũ. Một nơi như thế thì chúng tôi có sẵn tên gọi, có một căn phòng, và trong phòng có hai cái ghế. Edmund & Sons, chi nhánh Không Gian."*
-
-**Trong Math3 Handbook:** D1, mục 6.2, định lý `thm:distinct-roots-solution` và ví dụ `ex:rec-two-roots`. Quy tắc lặp lại sau sáu số là ví dụ `ex:rec-complex-roots`.
-:::
+*Nguồn: The On-Line Encyclopedia of Integer Sequences, A001045.*
