@@ -5,7 +5,7 @@ from sums import AT_ONE, AT_TWO, CEILING, gentle, ones, total
 TEXT = {
     'en': dict(lamp='the lamp', spans='height, spans', mark='mark', wicks='wicks that burn', ceiling='ceiling', rest='2 spans', at='mark {}',
                two='at mark 2', one='at mark 1', share='size of the share', wick='wick', bound='6, 3, 3/2, ...', left='at mark −1', right='at mark 1',
-               first='1/(1 − x)', second='1/(1 + x²)', nine='9 wicks', eleven='11 wicks',
+               first='1/(1 − x)', second='1/(1 + x²)', nine='9 wicks', pair='11 and 9 wicks', eleven='11 wicks',
                road=[('Mark x', 'how far from the lamp?'), ('Compare |x| with R', 'ratio or roots give R'), ('Nearer than R', 'one can read, always'),
                      ('Exactly at R', 'test each end by itself'), ('Farther than R', 'dark, always')],
                titles=['The wall behind mark 0.5 with the shares of the wicks', 'Running heights at the marks 0.5, 0.9, 1.1 and −1',
@@ -13,7 +13,7 @@ TEXT = {
                        'Two curves and the heights after 9 and 11 wicks', 'Three cases for the distance from the lamp']),
     'vi': dict(lamp='ngọn đèn', spans='độ cao, gang', mark='vạch', wicks='số sợi bấc đang cháy', ceiling='trần', rest='2 gang', at='vạch {}',
                two='ở vạch 2', one='ở vạch 1', share='độ lớn phần góp', wick='sợi bấc', bound='6, 3, 3/2, ...', left='ở vạch −1', right='ở vạch 1',
-               first='1/(1 − x)', second='1/(1 + x²)', nine='9 sợi bấc', eleven='11 sợi bấc',
+               first='1/(1 − x)', second='1/(1 + x²)', nine='9 sợi bấc', pair='11 và 9 sợi', eleven='11 sợi bấc',
                road=[('Vạch x', 'cách đèn bao xa?'), ('So |x| với R', 'tỉ số hoặc căn cho R'), ('Gần hơn R', 'luôn đọc được'),
                      ('Đúng bằng R', 'thử riêng từng đầu'), ('Xa hơn R', 'luôn tối')],
                titles=['Bức tường ở vạch 0,5 và phần góp của các sợi bấc', 'Độ cao sau từng sợi bấc ở các vạch 0,5, 0,9, 1,1 và −1',
@@ -136,7 +136,8 @@ def hills(t, num):
         s.curve([(x0 + x * u, y0 - v * h) for x, v in points if v <= top], BLUE, 3.5)
         s.text(x0 - 20, 34, name, BLUE, size=17, bold=True)
     s.text(684, 66, t['nine'], ORANGE, 'end', 14)
-    s.text(596, 278, t['eleven'], ORANGE, 'end', 14)
+    s.text(585, 280, t['eleven'], ORANGE, 'end', 14)
+    s.text(76, 84, t['pair'], ORANGE, 'start', 14)
     return s
 
 
