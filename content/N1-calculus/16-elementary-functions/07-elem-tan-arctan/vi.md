@@ -82,7 +82,7 @@ $$
 \frac1{1+t^2}=1-t^2+t^4-\frac{t^6}{1+t^2}.
 $$
 
-Đẳng thức này đúng tuyệt đối. Không có chữ "cứ thế mãi" nào, chỉ có một phần dư ở cuối. Bây giờ lấy diện tích. Phần dư không bao giờ lớn hơn $t^6$, nên diện tích của nó nhiều nhất là $\frac17$:
+Đẳng thức này đúng tuyệt đối. Không có chữ "cứ thế mãi" nào, chỉ có một phần dư ở cuối. Bây giờ lấy diện tích. Phần dư không bao giờ lớn hơn $t^6$, nên diện tích của phần ấy nhiều nhất là $\frac17$:
 
 $$
 \frac\pi4=1-\frac13+\frac15-\text{(nhiều nhất }\tfrac17).

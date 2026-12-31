@@ -73,7 +73,7 @@ $$
 n\sin\frac\pi n<\pi<n\tan\frac\pi n .
 $$
 
-Trong hình, $\pi$ là một nửa chiếc vòng đồng bán kính 1. Bên trong là một hàng $n$ thanh thẳng, bên ngoài là một hàng nữa, và hai số kia là nửa độ dài của hai hàng ấy. (Độ dài của chiếc vòng tròn nằm ở giữa: điều này ta tạm tin cho đến N2. Bất đẳng thức thì không cần đến nó.) Với $n=6$ thì sin bằng $\frac12$, còn đi từ $n$ lên $2n$ thì chỉ cần căn bậc hai, như phần bí mật sẽ cho thấy.
+Trong hình, $\pi$ là một nửa chiếc vòng đồng bán kính 1. Bên trong là một hàng $n$ thanh thẳng, bên ngoài là một hàng nữa, và hai số kia là nửa độ dài của hai hàng ấy. (Độ dài của chiếc vòng tròn nằm ở giữa: điều này ta tạm tin cho đến N2. Bất đẳng thức thì không cần đến điều ấy.) Với $n=6$ thì sin bằng $\frac12$, còn đi từ $n$ lên $2n$ thì chỉ cần căn bậc hai, như phần bí mật sẽ cho thấy.
 
 | $n$ | $n\sin\frac\pi n$ | $n\tan\frac\pi n$ | Khoảng hở |
 |---:|---:|---:|---:|

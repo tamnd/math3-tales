@@ -78,14 +78,14 @@ Dây chuyền cho khoảng 0,20 chứ không phải 0,25. Bây giờ nhổ một
 
 Các câu từ 1 đến 3 nhắc lại những câu chuyện. Các câu từ 4 đến 6 cần một ý. Câu 7 và câu 8 khó.
 
-1. Bốn tấm nhãn rơi khỏi tường. "Độ dốc của tôi là độ cao của chính tôi." "Tôi đổi tích thành tổng." "Ai đợi $2\pi$ phút thì lại thấy tôi như cũ." "Độ dốc của tôi tại $x$ là $\frac1{1+x^2}$." Chúng thuộc về những cái tên nào? Có một tấm hợp với hai tên. (Chuyện 1, 2, 5 và 7.)
-2. Bọt xà phòng cứ mỗi giờ lại tăng gấp đôi. Sau bao nhiêu giờ thì nhiều gấp một nghìn lần? (Chuyện 3.)
-3. Bạn chỉ biết $\ln2=0{,}693$ và $\ln3=1{,}099$. Với hai số ấy, bạn ghi được những số nào từ 4 đến 10 lên dải giấy? (Chuyện 2.)
-4. Có người đặt $e^{-10}$ từ vòi 1. Mở từng ống thì được 1; −10; 50; −166,7 và cứ thế, có lúc chảy tới chảy lui hơn 2700 lít, mà cuối cùng gần như chẳng còn gì. Hãy tìm một cách không cần dấu trừ nào. (Chuyện 1.)
-5. Trong mười phút đầu, những lúc nào nước ở bể 3 và bể 4 cao bằng nhau? (Chuyện 6 và 7.)
-6. Sau 100 phút, bánh xà phòng ở đâu? Xà phòng đã bơi được bao nhiêu vòng trọn vẹn, và đang ở phần tư nào của hồ? (Chuyện 6.)
-7. Đặt ba hình vuông bằng nhau sát cạnh nhau. Từ góc dưới bên trái, kẻ đường thẳng đến góc trên bên phải của hình thứ nhất, hình thứ hai và hình thứ ba. Ba đường ấy đi lên theo ba góc. Cộng cả ba góc lại thì đúng bằng một góc vuông. Vì sao? (Chuyện 7. Các độ dốc là 1, $\frac12$ và $\frac13$.)
-8. Số nào lớn hơn, $e^\pi$ hay $\pi^e$? Đừng dùng máy tính cho hai số này. Hãy nhìn hàm số $\frac{\ln x}x$ và hỏi xem hàm này lớn nhất ở đâu. (Chuyện 2 và 3.)
+1. Bốn tấm nhãn rơi khỏi tường. "Độ dốc của tôi là độ cao của chính tôi." "Tôi đổi tích thành tổng." "Ai đợi $2\pi$ phút thì lại thấy tôi như cũ." "Độ dốc của tôi tại $x$ là $\frac1{1+x^2}$." Chúng thuộc về những cái tên nào? Có một tấm hợp với hai tên. (Truyện 1, 2, 5 và 7.)
+2. Bọt xà phòng cứ mỗi giờ lại tăng gấp đôi. Sau bao nhiêu giờ thì nhiều gấp một nghìn lần? (Truyện 3.)
+3. Bạn chỉ biết $\ln2=0{,}693$ và $\ln3=1{,}099$. Với hai số ấy, bạn ghi được những số nào từ 4 đến 10 lên dải giấy? (Truyện 2.)
+4. Có người đặt $e^{-10}$ từ vòi 1. Mở từng ống thì được 1; −10; 50; −166,7 và cứ thế, có lúc chảy tới chảy lui hơn 2700 lít, mà cuối cùng gần như chẳng còn gì. Hãy tìm một cách không cần dấu trừ nào. (Truyện 1.)
+5. Trong mười phút đầu, những lúc nào nước ở bể 3 và bể 4 cao bằng nhau? (Truyện 6 và 7.)
+6. Sau 100 phút, bánh xà phòng ở đâu? Xà phòng đã bơi được bao nhiêu vòng trọn vẹn, và đang ở phần tư nào của hồ? (Truyện 6.)
+7. Đặt ba hình vuông bằng nhau sát cạnh nhau. Từ góc dưới bên trái, kẻ đường thẳng đến góc trên bên phải của hình thứ nhất, hình thứ hai và hình thứ ba. Ba đường ấy đi lên theo ba góc. Cộng cả ba góc lại thì đúng bằng một góc vuông. Vì sao? (Truyện 7. Các độ dốc là 1, $\frac12$ và $\frac13$.)
+8. Số nào lớn hơn, $e^\pi$ hay $\pi^e$? Đừng dùng máy tính cho hai số này. Hãy nhìn hàm số $\frac{\ln x}x$ và hỏi xem hàm này lớn nhất ở đâu. (Truyện 2 và 3.)
 
 ::: {.answers}
 **Lời giải.**
@@ -96,7 +96,7 @@ Các câu từ 1 đến 3 nhắc lại những câu chuyện. Các câu từ 4 �
 4. $e^{-10}=\frac1{e^{10}}$. Hãy mở các ống cho $+10$, ở đó không có gì bị lấy đi, rồi lấy 1 chia cho kết quả: $\frac1{22026}$, khoảng 0,000045.
 5. $\sin x=\cos x$ nghĩa là $\tan x=1$. Điều đó xảy ra tại $\frac\pi4$, rồi lặp lại sau mỗi nửa vòng: ở các phút 0,785; 3,927 và 7,069. Lần kế tiếp đã quá phút 10.
 6. $\frac{100}{2\pi}=15{,}9$, nên xà phòng đã bơi 15 vòng trọn vẹn. Sau đó còn lại 5,75 phút, nhiều hơn $\frac{3\pi}2=4{,}71$ và ít hơn $2\pi$. Vậy xà phòng đang ở phần tư cuối: bên phải và phía dưới. ($\cos100=0{,}862$; $\sin100=-0{,}506$.)
-7. Đo các góc bằng thời gian trên đường tròn thì được $\arctan1$, $\arctan\frac12$ và $\arctan\frac13$. Hai góc sau cộng lại là $\frac\pi4$, như trong chuyện 7, còn riêng góc đầu đã là $\frac\pi4$. Tất cả là $\frac\pi2$, một phần tư vòng.
+7. Đo các góc bằng thời gian trên đường tròn thì được $\arctan1$, $\arctan\frac12$ và $\arctan\frac13$. Hai góc sau cộng lại là $\frac\pi4$, như trong truyện 7, còn riêng góc đầu đã là $\frac\pi4$. Tất cả là $\frac\pi2$, một phần tư vòng.
 8. Đạo hàm của $\frac{\ln x}x$ là $\frac{1-\ln x}{x^2}$. Đạo hàm này dương trước $e$ và âm sau $e$, nên hàm số lớn nhất tại $e$, với giá trị $\frac1e$. Vì vậy $\frac{\ln\pi}\pi<\frac1e$, tức là $e\ln\pi<\pi$, và $\pi^e<e^\pi$. (22,46 so với 23,14.)
 
 *Mở bao nhiêu ống?* Bảng ghi số của ống cuối cùng phải mở. Bớt một ống thì xô nước chưa đạt.
@@ -114,7 +114,7 @@ Vậy kết quả lớn hay nhỏ gần như không quan trọng. Được 22 02
 
 ## Sổ tay của cả chương
 
-| Chuyện | Câu hỏi | Ý tưởng | Cẩn thận |
+| Truyện | Câu hỏi | Ý tưởng | Cẩn thận |
 |---|---|---|---|
 | Tấm nhãn | Vòi nào có lưu lượng bằng chính mực nước? | $e^x$ là một tổng vô hạn, $e^{x+y}=e^xe^y$ | $e$ là kết quả, không ai chọn |
 | Đường về | Khi nào thì có $y$ lít? | $\ln$, cũng là diện tích dưới $\frac1t$ | Chỉ khi $y>0$ |
