@@ -1,99 +1,207 @@
-"""The pictures of N1 8.1: the yard before the gate, three boxes from one sheet, the level place, and four tops."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
-from sums import SIDE, box, slope
+import os
+import sys
 
-SKY, SNOW, STONE, TIN = '#dce6ee', '#f6f8fa', '#b9b6ad', '#c9d2d6'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
+from sums import coal, path, path_slope, volume, volume_slope
 
+RUST, NAVY, TIN = '#a8492e', '#1f4f7a', '#dfe5e8'
 
-def gate(x, y, s=1.0):
-    """The gate of the town: a tower with an arch, oak doors, one window and an iron lamp; (x, y) is the middle of its base."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">'
-    g += f'<path d="M-90 0 V-250 h18 v14 h22 v-14 h24 v14 h26 v-14 h24 v14 h24 v-14 h18 V0 Z" transform="translate(6 0)" fill="{STONE}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-46 0 V-84 A46 46 0 0 1 46 -84 V0 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>'+line(0, 0, 0, -130, INK, 2)
-    g += ''.join(line(a, 0, a, -122, '#8a6a42', 1.2) for a in (-30, -15, 15, 30))+f'<circle cx="-7" cy="-58" r="4" fill="{INK}"/><circle cx="7" cy="-58" r="4" fill="{INK}"/>'
-    g += f'<rect x="-22" y="-212" width="44" height="46" fill="#4a4a55" stroke="{INK}" stroke-width="2"/><rect x="-28" y="-167" width="56" height="7" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>'
-    return g+'</g>'
-
-
-def tinbox(x, y, w=34, h=12):
-    """The tin box, seen from the side; (x, y) is the middle of its bottom."""
-    return (f'<path d="M{x-w/2} {y-h} L{x-w/2+5} {y-h-6} H{x+w/2+5} V{y-6} L{x+w/2} {y} Z" fill="#aab6bc" stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"/>'
-            f'<rect x="{x-w/2}" y="{y-h}" width="{w}" height="{h}" fill="{TIN}" stroke="{INK}" stroke-width="1.4"/>')
-
-
-def sledge(x, y, s=1.0, seal=True):
-    """The sledge of the miller; (x, y) is the ground below its middle."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-62 -4 H44 C62 -4 66 -18 56 -26" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>'
-    g += line(-44, -4, -44, -24, INK, 4)+line(28, -4, 28, -24, INK, 4)+f'<path d="M-62 -24 H46 L40 -46 H-58 Z" fill="#8f3d2c" stroke="{INK}" stroke-width="2"/><path d="M-58 -46 L-66 -72 L-52 -72 L-44 -46 Z" fill="#8f3d2c" stroke="{INK}" stroke-width="2"/>'
-    if seal: g += f'<circle cx="-8" cy="-6" r="9" fill="{RED}" stroke="{INK}" stroke-width="1.4"/><circle cx="-8" cy="-6" r="4.6" fill="none" stroke="{PAPER}" stroke-width="1.4"/>'
-    return g+'</g>'
-
-
-def curve(f, a, b, X, Y, n=80):
-    return 'M'+' L'.join(f'{X(a+(b-a)*i/n):.1f} {Y(f(a+(b-a)*i/n)):.1f}' for i in range(n+1))
-
-
-# 1: the yard
-W, H = 640, 380
-body = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<path d="M0 214 L96 120 L170 190 L258 84 L360 200 L640 60 V{H} H0 Z" fill="#c8d3da"/>', f'<path d="M0 316 C160 300 420 306 640 312 V{H} H0 Z" fill="{SNOW}" stroke="{INK}" stroke-width="1.4"/>']
-body += [f'<rect x="400" y="210" width="240" height="106" fill="{STONE}" stroke="{INK}" stroke-width="2"/>', gate(470, 316, 1.1)]
-body += [f'<rect x="18" y="196" width="150" height="120" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', f'<path d="M4 200 L93 136 L182 200 Z" fill="{SNOW}" stroke="{INK}" stroke-width="2"/>', f'<rect x="34" y="228" width="40" height="34" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/>', line(54, 228, 54, 262, INK, 1.4), f'<rect x="106" y="236" width="40" height="80" fill="#5a4632" stroke="{INK}" stroke-width="1.8"/>']
-body += [line(500, 132, 500, 214, INK, 1.6), line(500, 132, 484, 116, INK, 1.6), line(500, 214, 486, 226, INK, 1.2), line(500, 214, 514, 226, INK, 1.2), tinbox(498, 240)]
-body += [sledge(258, 336, .95), person('oliver', 344, 342, .78, 1, 24), person('alice', 398, 346, .78, 1, 66), cat(312, 350, .5), person(('bernard', dict(coat='#26365e', hair='#8d8a86', h=128)), 196, 330, .74, 1, 8)]
-save('1-yard.svg', W, H, body, 'A snowy yard with a post house on the left, a sledge with a red seal, and a stone gate on the right. A tin box hangs on a rope below the window of the gate')
-
-
-# 2: three boxes from one sheet
-def cut(x, y, c, k):
-    """The sheet with its corners cut off, k picture units for a centimetre; (x, y) is the top left corner."""
-    s = SIDE*k; q = c*k
-    g = f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="none" stroke="{INK}" stroke-width="1.2" stroke-dasharray="4 4"/>'
-    g += f'<path d="M{x+q:.1f} {y} H{x+s-q:.1f} V{y+q:.1f} H{x+s} V{y+s-q:.1f} H{x+s-q:.1f} V{y+s} H{x+q:.1f} V{y+s-q:.1f} H{x} V{y+q:.1f} H{x+q:.1f} Z" fill="{TIN}" stroke="{INK}" stroke-width="1.8"/>'
-    return g+f'<rect x="{x+q:.1f}" y="{y+q:.1f}" width="{s-2*q:.1f}" height="{s-2*q:.1f}" fill="#e9c88a" stroke="{INK}" stroke-width="1" stroke-dasharray="3 3"/>'
+TEXT = {
+    'en': dict(
+        side='12 cm', bend='bend up', high='x high', bottom='12 − 2x', cube='the cube, x = 4', low='the box, x = 2',
+        size='x in cm', holds='volume in cm³', up='slope 60', down='slope −36', level='slope 0', lost='the bottom is gone',
+        river='river', bump='bump', dip='dip', door='doorstep', metres='metres', tens='tens of metres',
+        flat=['x³ at 0', 'level, no top'], fold=['|x| at 0', 'lowest, no slope'], end=['the end', 'highest, slope 6'],
+        coal='kg of coal for 1 km', speed='km/h', best='level at 10',
+        steps=[('The sheet of tin', 'x from 0 to 6'), ('One more step', 'down on both sides'), ('Fermat’s rule', 'slope 0 at an inner top'),
+               ('The bump', 'only a local maximum'), ('The list', 'flat places, corners, ends'), ('Compare', 'the largest value wins')],
+        titles=['A square sheet of tin with a small square marked in each corner, and the open box that is bent from it',
+                'A cube of 4 centimetres that holds 64 and a low box of 8 by 8 by 2 that holds 128',
+                'The curve of the volume for x from 0 to 6 with its tangents at 1, 2 and 3. The tangent at 2 is level',
+                'The garden path from the river to the doorstep with a bump at 1, a dip at 2 and the cat on the doorstep at 3',
+                'Three small curves: level without a top, a corner at the lowest place, and a steep end that is the highest place',
+                'The coal for one kilometre as a curve over the speed from 5 to 20, lowest and level at 10',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        side='12 cm', bend='bẻ lên', high='cao x', bottom='12 − 2x', cube='hình lập phương, x = 4', low='hộp có x = 2',
+        size='x (cm)', holds='thể tích (cm³)', up='độ dốc 60', down='độ dốc −36', level='độ dốc 0', lost='không còn đáy',
+        river='bờ sông', bump='cái gò', dip='chỗ trũng', door='bậc cửa', metres='mét', tens='x (chục mét)',
+        flat=['x³ tại 0', 'phẳng, không phải đỉnh'], fold=['|x| tại 0', 'thấp nhất, không có độ dốc'], end=['đầu mút', 'cao nhất, độ dốc 6'],
+        coal='kg than cho 1 km', speed='km/h', best='nằm ngang ở 10',
+        steps=[('Tấm sắt tây', 'x từ 0 đến 6'), ('Bước thử', 'bên nào cũng xuống'), ('Định lý Fermat', 'đỉnh bên trong thì phẳng'),
+               ('Cái gò', 'chỉ là cực đại địa phương'), ('Danh sách', 'chỗ phẳng, gãy góc, đầu mút'), ('So sánh', 'giá trị lớn nhất thắng')],
+        titles=['Tấm sắt tây hình vuông có bốn ô vuông nhỏ ở bốn góc, và cái hộp không nắp bẻ từ tấm sắt ấy',
+                'Hình lập phương cạnh 4 xentimét đựng được 64 và cái hộp thấp 8 nhân 8 nhân 2 đựng được 128',
+                'Đường cong thể tích với x từ 0 đến 6 và các tiếp tuyến tại 1, 2 và 3. Tiếp tuyến tại 2 nằm ngang',
+                'Con đường trong vườn từ bờ sông đến bậc cửa, có cái gò ở 1, chỗ trũng ở 2 và con mèo trên bậc cửa ở 3',
+                'Ba đường cong nhỏ: phẳng mà không phải đỉnh, chỗ thấp nhất bị gãy góc, và đầu mút vừa dốc vừa cao nhất',
+                'Lượng than cho một kilômét theo vận tốc từ 5 đến 20, thấp nhất và nằm ngang ở 10',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def stand(x, y, c, k):
-    """The folded box, drawn aslant; (x, y) is the front left corner of its bottom."""
-    a, h, d = (SIDE-2*c)*k, c*k, (SIDE-2*c)*k*.36
-    g = f'<path d="M{x} {y-h:.1f} l{d:.1f} {-d:.1f} h{a:.1f} l{-d:.1f} {d:.1f} Z" fill="#e9c88a" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/>'
-    return g+f'<path d="M{x+a:.1f} {y-h:.1f} l{d:.1f} {-d:.1f} v{h:.1f} l{-d:.1f} {d:.1f} Z" fill="#aab6bc" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/><rect x="{x}" y="{y-h:.1f}" width="{a:.1f}" height="{h:.1f}" fill="{TIN}" stroke="{INK}" stroke-width="1.8"/>'
+def box(s, x, y, a, h, k):
+    """An open box with the square bottom a and the height h, in centimetres; (x, y) is the front corner on the left."""
+    dx, dy, w, up = a * k * .45, a * k * .3, a * k, h * k
+    p = [(x, y), (x + w, y), (x + w + dx, y - dy), (x + dx, y - dy)]
+    s.poly(p, SAND, INK, 1.5)
+    s.poly([p[3], p[2], (p[2][0], p[2][1] - up), (p[3][0], p[3][1] - up)], '#cfd8dc', INK, 1.5)
+    s.poly([p[0], p[3], (p[3][0], p[3][1] - up), (p[0][0], p[0][1] - up)], TIN, INK, 1.5)
+    s.poly([p[1], p[2], (p[2][0], p[2][1] - up), (p[1][0], p[1][1] - up)], TIN, INK, 1.5, .85)
+    s.poly([p[0], p[1], (p[1][0], p[1][1] - up), (p[0][0], p[0][1] - up)], TIN, INK, 1.5, .85)
 
 
-W, H = 640, 350
-body = []
-for i, (c, col) in enumerate(((1, INK), (5, RED), (13, INK))):
-    x0 = 30+i*212
-    body += [cut(x0, 20, c, 5.2), stand(x0+(6 if c < 6 else 58), 288, c, 4.1), text(x0+78, 318, f'{c} cm', 20, col), text(x0+78, 341, f'{box(c)} cm³', 20, col)]
-save('2-boxes.svg', W, H, body, 'Three square sheets with corners cut off, and the three boxes that one folds from them: a plate, a box and a narrow chimney')
+def sheet_of_tin(t, num):
+    s = Sheet(700, 300)
+    x, y, a, c = 60, 40, 210, 44
+    s.rect(x, y, a, a, TIN, INK, 2)
+    for i in (0, 1):
+        for j in (0, 1):
+            s.rect(x + i * (a - c), y + j * (a - c), c, c, ORANGE, INK, 1.5, opacity=.35)
+            s.text(x + i * (a - c) + c / 2, y + j * (a - c) + c / 2 + 6, 'x', bold=True, italic=True, size=18)
+    s.line(x + c, y + c, x + a - c, y + c, GREY, 1.5, '5 5')
+    s.line(x + c, y + a - c, x + a - c, y + a - c, GREY, 1.5, '5 5')
+    s.line(x + c, y + c, x + c, y + a - c, GREY, 1.5, '5 5')
+    s.line(x + a - c, y + c, x + a - c, y + a - c, GREY, 1.5, '5 5')
+    s.text(x + a / 2, y + a / 2 + 6, t['bottom'], bold=True)
+    s.size(x, y + a + 14, x + a, y + a + 14, t['side'], gap=8)
+    s.arrow(300, 145, 388, 145, INK, 2.5)
+    s.text(344, 132, t['bend'])
+    box(s, 420, 220, 8, 2.9, 20)
+    s.text(500, 246, t['bottom'], bold=True)
+    s.size(406, 220, 406, 220 - 58)
+    s.text(398, 196, t['high'], at='end', size=15)
+    return s
 
-# 3: the soup over the cut, with the lath at 3, 5 and 15
-W, H = 640, 390
-X, Y = lambda c: 66+c*35.5, lambda v: 330-v*.128                               # noqa: E731
-body = [line(66, 330, 618, 330, INK, 2), line(66, 330, 66, 40, INK, 2), f'<path d="{curve(box, 0, 15, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="4.4" stroke-linejoin="round"/>']
-body += [text(X(c), 354, str(c), 19) for c in (0, 3, 5, 10, 15)]+[line(X(c), 326, X(c), 334) for c in range(16)]
-body += [text(58, Y(v)+6, t, 19, INK, 'end') for v, t in ((1000, '1 l'), (2000, '2 l'))]+[line(61, Y(v), 71, Y(v)) for v in (1000, 2000)]
-for c, half, col in ((3, 1.35, INK), (5, 2.3, RED), (15, 1.1, RED)):
-    v, m = box(c), slope(c)
-    body += [line(X(c-half), Y(v-m*half), X(min(15.4, c+half)), Y(v+m*(min(15.4, c+half)-c)), WOOD, 8), line(X(c), Y(v), X(c), 330, SOFT, 1.6, 'stroke-dasharray="5 5"') if v else '', f'<circle cx="{X(c)}" cy="{Y(v)}" r="6.5" fill="{col}" stroke="{PAPER}" stroke-width="1.6"/>']
-body += [text(604, 380, 'cm', 19)]
-save('3-level.svg', W, H, body, 'A curve that rises to a top at five, falls and ends at fifteen. A lath lies on it steeply at three, level at five and level at fifteen')
 
-# 4: four places
-W, H = 640, 210
-body = []
-shapes = [(lambda u: 1.5-1.4*u*u, 0, True, -1, 1), (lambda u: .2+.75*(u+1), 1, False, -1, 1), (lambda u: 1.55-1.5*abs(u), 0, False, -1, 1), (lambda u: .8+.8*u**3, 0, True, -1, 1)]
-for i, (f, c, level, a, b) in enumerate(shapes):
-    X, Y = lambda u, i=i: 84+i*158+u*56, lambda v: 160-v*70                    # noqa: E731
-    body += [f'<rect x="{16+i*158}" y="14" width="136" height="180" rx="10" fill="none" stroke="{SOFT}" stroke-width="1.6"/>', f'<path d="{curve(f, a, b, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>']
-    if level: body += [line(X(c)-36, Y(f(c)), X(c)+36, Y(f(c)), WOOD, 5)]
-    if i == 1: body += [line(X(1)+4, 34, X(1)+4, 180, INK, 2, 'stroke-dasharray="5 5"')]
-    body += [f'<circle cx="{X(c):.1f}" cy="{Y(f(c)):.1f}" r="7" fill="{GREEN if i < 3 else RED}" stroke="{PAPER}" stroke-width="1.6"/>']
-save('4-tops.svg', W, H, body, 'Four small curves: a round top, a top at the end of the way, a top with a corner, and a flat place in the middle of a rise')
+def two_boxes(t, num):
+    s = Sheet(700, 270)
+    k = 25
+    box(s, 70, 200, 4, 4, k)
+    box(s, 340, 200, 8, 2, k)
+    s.text(135, 230, t['cube'], bold=True)
+    s.text(470, 230, t['low'], bold=True)
+    s.text(135, 254, f'4 · 4 · 4 = {volume(4)} cm³', RUST)
+    s.text(470, 254, f'8 · 8 · 2 = {volume(2)} cm³', NAVY)
+    return s
 
-# the play without a program
-W, H = 420, 236
-X, Y = lambda c: 40+c*24, lambda v: 206-v*.088                                 # noqa: E731
-body = [line(40, 206, 410, 206, INK, 1.6), line(40, 206, 40, 16, INK, 1.6)]+[text(X(c), 226, str(c), 15) for c in (0, 5, 10, 15)]
-body += [f'<circle cx="{X(c)}" cy="{Y(box(c)):.1f}" r="5" fill="{BLUE}"/>' for c in (1, 2, 4, 8, 11)]+[line(X(c)-14, Y(box(c)-slope(c)*14/24), X(c)+14, Y(box(c)+slope(c)*14/24), WOOD, 4) for c in (1, 2, 4, 8, 11)]
-body += [text(X(5.6), 24, '?', 24, RED)]
-save('play-still.svg', W, H, body, 'Five dots with short laths on them. The place of the top is not drawn')
+
+def tops(t, num):
+    s = Sheet(700, 370)
+    x0, y0, u, v = 80, 318, 92, 1.95
+    p = Plane(x0, y0, u, v)
+    for y in (32, 64, 96, 128):
+        s.line(*p(0, y), *p(6.1, y), '#e6e6e6', 1)
+        s.text(x0 - 10, p(0, y)[1] + 5, y, GREY, at='end', size=14)
+    for x in range(7):
+        s.line(*p(x, 0), p(x, 0)[0], y0 + 5, GREY, 1.5)
+        s.text(p(x, 0)[0], y0 + 22, x, GREY, size=14)
+    s.arrow(x0, y0, 670, y0, GREY, 1.5, head=8)
+    s.arrow(x0, y0, x0, 28, GREY, 1.5, head=8)
+    s.text(x0 + 10, 30, t['holds'], at='start', size=15)
+    s.text(670, y0 + 42, t['size'], at='end', size=15)
+    s.curve([p(k / 50, volume(k / 50)) for k in range(301)], BLUE, 3.5)
+    for c, r, colour in ((1, .42, GREY), (2, .85, ORANGE), (3, .62, GREY)):
+        m = volume_slope(c)
+        s.line(*p(c - r, volume(c) - m * r), *p(c + r, volume(c) + m * r), colour, 3)
+        s.dot(*p(c, volume(c)), INK, 6)
+    a, b, c = p(1, 100), p(2, 128), p(3, 108)
+    s.text(a[0] + 16, a[1] + 20, t['up'], at='start', size=15)
+    s.text(b[0], b[1] - 16, t['level'], RUST, bold=True, size=17)
+    s.text(c[0] + 26, c[1] - 6, t['down'], at='start', size=15)
+    s.text(p(6, 0)[0] + 24, y0 - 52, t['lost'], at='end', size=15)
+    return s
+
+
+def garden(t, num):
+    s = Sheet(700, 330)
+    p = Plane(70, 270, 175, 44)
+    pts = [p(k / 100, path(k / 100)) for k in range(301)]
+    s.poly([p(0, -.5)] + pts + [p(3, -.5)], '#dfe9d2')
+    # the doorstep: a stone in front of the house, and the path ends at its edge
+    s.rect(p(3, 0)[0], p(3, 4.5)[1], 60, p(0, -.5)[1] - p(3, 4.5)[1], '#cfd0cc')
+    s.rect(p(3, 0)[0] + 60, 14, 40, p(0, -.5)[1] - 14, '#a47a4c', INK, 1.5)
+    s.rect(0, 262, 70, 30, '#dcebf0')
+    s.curve(pts, '#6c8a4a', 5)
+    s.line(*p(3, 0), *p(3, 4.5), GREY, 1.5, '4 5')
+    for x in (1, 2):
+        s.line(*p(x, 0), *p(x, path(x)), GREY, 1.5, '4 5')
+        s.line(p(x, 0)[0] - 62, p(x, path(x))[1], p(x, 0)[0] + 62, p(x, path(x))[1], ORANGE, 3)
+        s.dot(*p(x, path(x)), INK, 6)
+    s.dot(*p(3, 4.5), INK, 6)
+    for x, w, high in ((1, 'bump', 2.5), (2, 'dip', 2), (3, 'door', 4.5)):
+        s.text(p(x, 0)[0] + 6, 262, f'{num(high)} m', at='start', size=15)
+        s.text(p(x, 0)[0], 312, t[w], bold=True)
+    s.text(8, 312, t['river'], at='start', bold=True)
+    s.add(kit.person('oliver', p(1, 0)[0], p(1, 2.5)[1] - 6, .78, arm=20))
+    s.add(kit.cat(p(3, 0)[0] + 28, p(3, 4.5)[1] - 3, .72, look=-1))
+    return s
+
+
+def suspects(t, num):
+    s = Sheet(700, 270)
+    for i, key in enumerate(('flat', 'fold', 'end')):
+        x = 122 + i * 228
+        s.rect(x - 106, 16, 212, 176, SAND, r=8)
+        if key == 'flat':
+            s.curve([(x + 84 * k / 50, 104 - 74 * (k / 50) ** 3) for k in range(-50, 51)], BLUE, 3.5)
+            s.line(x - 44, 104, x + 44, 104, ORANGE, 2.5)
+            s.dot(x, 104, INK, 6)
+        elif key == 'fold':
+            s.curve([(x - 84, 66), (x, 150), (x + 84, 66)], BLUE, 3.5)
+            s.dot(x, 150, INK, 6)
+        else:
+            q = Plane(x - 150, 210, 78, 37)
+            s.curve([q(k / 50, path(k / 50)) for k in range(65, 151)], BLUE, 3.5)
+            m = path_slope(3)
+            s.line(*q(2.62, 4.5 - .38 * m), *q(3.03, 4.5 + .03 * m), ORANGE, 2.5)
+            s.dot(*q(3, 4.5), INK, 6)
+        s.text(x, 220, t[key][0], bold=True)
+        s.text(x, 244, t[key][1], size=15)
+    return s
+
+
+def steamer(t, num):
+    s = Sheet(700, 310)
+    p = Plane(10, 250, 31, 28)
+
+    def at(v, c):
+        return p(v, c - 18)
+    for c in (20, 22, 24):
+        s.line(*at(4.5, c), *at(20.5, c), '#e6e6e6', 1)
+        s.text(at(4.5, c)[0] - 10, at(4.5, c)[1] + 5, c, GREY, at='end', size=14)
+    s.text(at(4.5, 18)[0] - 10, 255, 18, GREY, at='end', size=14)
+    s.arrow(at(4.5, 18)[0], 250, 676, 250, GREY, 1.5, head=8)
+    s.arrow(at(4.5, 18)[0], 250, at(4.5, 18)[0], 34, GREY, 1.5, head=8)
+    for v in (5, 8, 10, 12.5, 15, 20):
+        s.line(at(v, 18)[0], 250, at(v, 18)[0], 255, GREY, 1.5)
+        s.text(at(v, 18)[0], 272, num(v), GREY, size=14)
+    s.curve([at(5 + k / 10, coal(5 + k / 10)) for k in range(151)], BLUE, 3.5)
+    s.line(*at(7.6, 20), *at(12.4, 20), ORANGE, 3)
+    for v in (5, 8, 10, 12.5, 20):
+        s.dot(*at(v, coal(v)), INK, 5)
+        side = -1 if v > 12 else 1
+        s.text(at(v, 0)[0] + 12 * side, at(v, coal(v))[1] + (6 if v == 5 else -11), num(coal(v)), at='start' if side > 0 else 'end', size=15, bold=v == 10)
+    s.text(at(10, 0)[0], at(10, 20)[1] + 28, t['best'], RUST, bold=True)
+    s.text(at(4.5, 0)[0] + 10, 30, t['coal'], at='start', size=15)
+    s.text(676, 294, t['speed'], at='end', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'], w=206)
+    return s
+
+
+PICTURES = [sheet_of_tin, two_boxes, tops, garden, suspects, steamer, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

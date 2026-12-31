@@ -1,213 +1,161 @@
 ---
-title: Người đánh xe không hề nhúc nhích
+title: Con mèo không hề nhúc nhích
+form: 2
+quote: "Bị cáo không khai gì. Bị cáo rửa một bên tai, lát sau rửa bên kia."
+by: "Biên bản phiên tòa, do người thư ký ghi"
 ---
 
-::: sofar
-**Chuyện đã qua.** Oliver đã chỉ ra rằng có một lúc cậu đi đúng mười tám ki-lô-mét một giờ. Tiền phạt sẽ là ba xu, và thế là xong vụ này. Nhưng bà thẩm phán không ghi một vận tốc vào sổ khi bà chưa biết từ nó suy ra được gì. Trong sân có một ông cụ, và trong vụ của cụ có một vận tốc bé tí nằm đã mười một năm.
+Cái xúc xích ấy là bữa trưa của bà thẩm phán. Lúc chín giờ xúc xích còn nằm trên đĩa ở bậu cửa sổ, đến trưa thì chỉ còn cái đĩa. Trong phòng chỉ có một kẻ không có luật sư: mèo Euclid. Mèo ta ngồi trên tấm thảm trước lò sưởi, cách cửa sổ ba mét. Alice đứng ra bênh. Từ chín giờ đến mười một giờ rưỡi cô bé ngồi làm bài ở bàn, quay lưng về phía mèo mà lắng nghe. Cổ mèo có đeo chuông, chuông còn im thì vận tốc của mèo còn bằng $0$. Cô bé ghi vận tốc hết trang này sang trang khác, và trang nào cũng ghi cùng một con số. Tại mỗi thời điểm vận tốc đều bằng $0$. Vậy là mèo ở yên một chỗ.
+
+"Câu thứ nhất nói về các thời điểm," bà thẩm phán bảo. "Câu thứ hai nói về cả buổi sáng. Từ câu này làm sao cháu sang được câu kia?"
+
+Nếu tại từng thời điểm một vận tốc đều bằng $0$, liệu gộp lại có thể thành ba mét không?
+
+## Một quyển sổ toàn số 0
+
+Oliver thấy câu hỏi thật ngớ ngẩn. Vận tốc bằng $0$ nghĩa là ở yên một chỗ, cậu nói, chữ nghĩa rành rành ra đấy. Nhưng bà thẩm phán nhớ đến một cái bánh rán. Ở chỗ cao nhất vận tốc của bánh bằng $0$, vậy mà bánh có ở lại trên ấy đâu. Một thời điểm có vận tốc bằng $0$ chưa chứng minh được là đứng yên. Tại sao nhiều thời điểm lại chứng minh được? Nhiều số $0$ cộng lại thì vẫn là $0$, Oliver đáp. Bà thẩm phán bảo cậu đếm thử xem một buổi sáng có bao nhiêu thời điểm. Cậu đếm được đến chín giờ mười lăm.
+
+![Hình 1. Phòng xử. Từ tấm thảm đến bậu cửa sổ là ba mét.](figs/01-vi.svg)
+
+Alice thử lập luận ngược lại. Giả sử mèo không ở nguyên một chỗ. Khi ấy phải có hai lúc mèo ở hai chỗ khác nhau. Chẳng hạn lúc mười giờ mèo ở trên thảm, lúc mười một giờ ở trên bậu cửa sổ, cách đó ba mét. Trong một giờ mèo đi được ba mét, vậy vận tốc trung bình là ba mét một giờ. Đến đây thì mời định lý ở vụ xe trượt ra, tức là định lý giá trị trung bình: có một thời điểm giữa mười giờ và mười một giờ mà vận tốc của mèo đúng bằng số trung bình. Tại thời điểm ấy vận tốc là ba mét một giờ chứ không phải $0$. Nhưng quyển sổ ghi $0$ cho mọi thời điểm. Vậy chuyện này không thể xảy ra. Với hai lúc khác, hai chỗ khác thì cũng không thể, vì hễ hai chỗ khác nhau thì vận tốc trung bình khác $0$.
+
+![Hình 2. Giả sử mèo đã ở hai chỗ. Khi ấy dây cung không nằm ngang, và ở đâu đó có một tiếp tuyến dốc đúng bằng dây cung. Trong sổ không có độ dốc nào như thế.](figs/02-vi.svg)
+
+Gọi $f(t)$ là số mét mèo đã đi từ tấm thảm về phía cửa sổ, tính đến thời điểm $t$. (Đi ngang sang hai bên thì làm y như thế thêm một lần nữa.) Với hai lúc bất kỳ $x<y$ có một điểm $c$ ở giữa sao cho
+
+$$f(y)-f(x)=f'(c)\,(y-x)=0\cdot(y-x)=0.$$
+
+Vậy $f(x)=f(y)$. **Nếu đạo hàm bằng $0$ ở khắp nơi trên một khoảng thì hàm số không đổi trên khoảng ấy.** Hàm số không đổi còn gọi là hàm hằng. Nghe cứ như nói thừa. Nhưng đạo hàm mỗi lần chỉ nhìn một thời điểm, còn câu kia nói về cả buổi sáng. Cây cầu nối hai bên chính là định lý giá trị trung bình.
+
+## Nhân chứng cầm chổi
+
+Bà thẩm phán hài lòng với câu ấy, còn với con mèo thì chưa. Bà gọi hai nhân chứng. Lúc mười giờ người thư ký đã bước qua Euclid trên tấm thảm. Lúc mười một giờ bác lao công quét dưới đuôi mèo, mà là ở trên bậu cửa sổ.
+
+Thế là một bên có chứng minh mèo không hề nhúc nhích, một bên có hai người trông thấy mèo ở hai chỗ. Oliver hết nhìn người này lại nhìn người kia. Bà thẩm phán thì không. "Chứng minh của cháu cần mọi thời điểm giữa mười giờ và mười một giờ," bà nói. "Cháu đếm lại số trang đi."
+
+Cứ mười lăm phút có một trang. Trang từ mười giờ mười lăm đến mười giờ ba mươi không thấy đâu. Trang ấy còn trắng, và đang nằm trong túi áo khoác của Oliver. Cậu cần giấy để viết bài cãi khoản phạt, thế là Alice xé một trang rồi ra hành lang cầm hộ cậu lọ mực. Lúc quay vào, cô bé nghe chuông vẫn im nên lại ghi số $0$, chẳng ngoái nhìn.
+
+| Thời gian | 9 giờ đến 10 giờ 15 | 10 giờ 15 đến 10 giờ 30 | 10 giờ 30 đến 11 giờ 30 |
+|---|---|---|---|
+| Vận tốc ghi trong sổ | 0 | mất trang | 0 |
+| Chỗ của mèo | trên thảm | không ai biết | trên bậu cửa sổ |
+| Khoảng cách đến thảm | 0 m | ? | 3 m |
+
+![Hình 3. Khoảng cách đến tấm thảm. Trên mỗi mảnh độ dốc bằng 0 và khoảng cách không đổi. Nhưng hai mảnh có hai số khác nhau.](figs/03-vi.svg)
+
+Vậy tại mọi thời điểm có trong sổ thì sổ đều ghi đúng, mà rốt cuộc mèo vẫn sang chỗ khác. (Đến trưa mèo đã về nằm trên thảm, nhưng lúc ấy sổ đã gấp lại rồi.) Muốn chứng minh được thì phải có trọn quãng từ $x$ đến $y$, không thủng chỗ nào. Các thời điểm phải làm thành **một khoảng liền một mảnh**. Hàm số $\frac x{|x|}$ cũng là chuyện ấy, chỉ thiếu con mèo. Tại $-5$ hàm số bằng $\frac{-5}5=-1$, tại $3$ bằng $\frac33=1$. Cứ thế, với mọi $x$ âm hàm số bằng $-1$, với mọi $x$ dương hàm số bằng $1$. Ở đâu có hàm số thì ở đó độ dốc bằng $0$, vậy mà đó vẫn không phải là hàm hằng. Chỗ bị thiếu là số $0$.
+
+::: {.verse}
+**Quyển sổ toàn số 0**
+
+| Không, không, rồi lại không, không,
+| Cô ngồi cô viết từng dòng đều tay.
+| Chuông im một mạch sáng nay,
+| Hẳn là mèo chẳng đổi thay chỗ nằm.
+| Thiếu đi một mảnh mười lăm,
+| Là mèo đã tới, lặng thầm, bên song.
+| Sổ mà có lỗ ở trong
+| Thì mèo đi trọn một vòng cũng qua.
 :::
 
-Thứ Năm, cụ Jothsev quét sạch tuyết trong xe, vì hôm nay cụ đợi khách. Alice ngồi cạnh cụ, Oliver ngồi trên càng xe, còn giáo sư thì đứng, tay cầm ngọn đèn dù trời đã sáng. Bác thư ký mang cà phê ra. Bác không quay vào ngay. Bác nhìn xuống sàn xe.
+## Cùng vận tốc thì độ chênh giữ nguyên
 
-"Chuyện cũng chẳng có gì nhiều," cụ Jothsev nói. "Hồi ấy ta đánh xe thư. Một tối, lúc tám giờ, ta vào cái sân này và để xe ở đây, sau cái giếng. Ta mệt. Ta nằm ra phía sau, chui xuống dưới mấy tấm lông thú. Sáu giờ sáng ta dậy thì ta ở đằng kia." Cụ cầm cái chén chỉ ra cổng. "Cách đây bốn mươi mét. Ngay trước vòm cổng, chỗ ban đêm không ai được đỗ. Đỗ là phải phạt."
+Quy tắc này còn một quy tắc họ hàng. Hai chiếc xe trượt cùng chạy trên một con đường, chiếc này ở trước chiếc kia $200$ mét, và tại mỗi thời điểm hai xe có cùng vận tốc. Có lúc cả hai cùng chậm, có lúc cả hai cùng nhanh. Khi ấy tại mỗi thời điểm độ chênh giữa hai xe thay đổi với vận tốc $0$, nên độ chênh không đổi. Lúc xuất phát là $200$ mét thì lúc dừng cũng là $200$ mét.
 
-"Thế là cụ vừa ngủ vừa đánh xe," Oliver nói.
+**Nếu hai hàm số có cùng đạo hàm trên một khoảng thì hiệu của chúng không đổi.** Vậy vận tốc chưa cho ta biết vị trí, nhưng cho biết tất cả, chỉ trừ một con số. Biết độ dốc ở khắp nơi là $3x^2$ thì ta biết một hàm số có độ dốc ấy, đó là $x^3$, còn mọi hàm số khác là $x^3$ dời lên hoặc dời xuống. Nếu biết thêm rằng tại $1$ độ cao bằng $2$ thì ta biết hết: đó là $x^3+1$. Cả Chương 11 sống nhờ điều này.
 
-"Tòa cũng bảo thế. Nhưng hồi ấy xe thư nào cũng có một cây bút." Sau ghế ngồi có một cái hộp nhỏ nắp kính. Trong hộp là một cuộn giấy, và trên cuộn giấy treo một cây bút mảnh như sợi ria mèo. "Có cái bánh xe con chạy trên tuyết. Cuộn giấy quay, và cây bút ghi lại từng lúc một mình đi nhanh đến đâu. Họ lấy nó ra, họ xem. Từ tám giờ tối đến sáu giờ sáng nó ghi số không."
+![Hình 4. Bên trái là hai chiếc xe có cùng vận tốc tại mỗi thời điểm. Bên phải là vài đường cong có độ dốc 3x². Chỉ một đường có độ cao 2 tại chỗ 1.](figs/04-vi.svg)
 
-Cụ rút trong áo ra một tờ giấy. Nó đã ố vàng, gấp đi gấp lại nhiều đến nỗi gần thành vải. Dọc mép dưới có một nét bút chạy thẳng như kẻ. *Không. Không. Không.*
+## Dấu cộng thì lên, dấu trừ thì xuống
 
-"Cây bút là của tòa, nên nó không nói dối," cụ Jothsev nói. "Cái sân cũng là của tòa, nên bốn mươi mét kia cũng không nói dối. Thế là họ để ngỏ vụ này. Họ bảo ta đợi đây một lát."
+Làm được với số $0$ thì cũng làm được với dấu. Nếu độ dốc lớn hơn $0$ tại mỗi chỗ của một khoảng thì hàm số đi lên trên khoảng ấy: với $x<y$, hiệu $f(y)-f(x)=f'(c)(y-x)$ là một số dương nhân với một số dương. Nếu độ dốc ở đâu cũng nhỏ hơn $0$ thì hàm số đi xuống. Vì thế muốn biết một đường cong, bà thẩm phán không cần đến một trăm điểm. Bà chỉ cần dấu. Lấy $f(x)=\frac13x^3-x^2-3x$. Độ dốc là $x^2-2x-3=(x+1)(x-3)$, bằng $0$ tại $-1$ và tại $3$. Hai chỗ này chia đường thẳng thành ba mảnh, và mỗi mảnh chỉ cần thử một số, vì muốn đổi từ dương sang âm thì độ dốc phải đi qua $0$.
 
-Cụ uống cà phê.
+| Mảnh | bên trái $-1$ | giữa $-1$ và $3$ | bên phải $3$ |
+|---|---|---|---|
+| Thử | $f'(-2)=5$ | $f'(0)=-3$ | $f'(4)=5$ |
+| Dấu của độ dốc | + | − | + |
+| Đường cong | đi lên | đi xuống | đi lên |
 
-"Mấy năm đầu ta biết là ta không đánh xe," cụ nói. "Bây giờ ta không chắc nữa. Ngồi lâu thì nghĩ nhiều. Có khi ta có đi thật, một tí thôi, và chậm lắm."
+![Hình 5. Đường cong, và ở dưới là dấu của độ dốc. Lên rồi xuống thì thành đỉnh, xuống rồi lên thì thành đáy.](figs/05-vi.svg)
 
-![Hình 1. Cái sân mười một năm trước. Buổi tối chiếc xe đứng sau giếng, buổi sáng nó đứng trước cổng, cách đó bốn mươi mét. Suốt đêm cây bút ghi số không.](figs/1-night.svg)
+Tại $-1$ đường cong đang lên chuyển thành xuống. Vậy ở đó có cực đại địa phương, độ cao $\frac53$. Tại $3$ đường cong đang xuống chuyển thành lên, nên ở đó có cực tiểu địa phương, độ cao $-9$. Đây là **quy tắc xét dấu đạo hàm cấp một**. Quy tắc này trả lời nốt điều mà định lý Fermat bỏ ngỏ: chỗ phẳng mà dấu đổi từ $+$ sang $-$ là đỉnh, từ $-$ sang $+$ là đáy, còn hai bên cùng dấu thì chẳng phải đỉnh cũng chẳng phải đáy.
 
-## Một câu hỏi nghe ngớ ngẩn
+Đường cong $x^3$ thuộc loại cuối cùng. Độ dốc $3x^2$ bằng $0$ tại $0$, vậy mà đường cong vẫn lên suốt. Leo không nghỉ mà vẫn có lúc dưới chân bằng phẳng. Vì thế từ câu "đường cong đi lên" chỉ suy ra được rằng độ dốc không ở đâu nhỏ hơn $0$. Và dấu cộng phải có trên cả một mảnh. Chỉ có dấu cộng tại một chỗ thì chưa chắc đường cong đã đi lên trên một đoạn nhỏ nào quanh chỗ ấy. (Truyện cuối chương có một câu đố về chuyện này.)
 
-"Nhưng làm gì có chuyện ấy," Oliver nói vọng lên cửa sổ. "Vận tốc bằng không suốt đêm thì cụ ở đâu vẫn ở đấy. Trẻ con cũng biết."
+## Biết dấu thì được gì
 
-"Tôi không phải trẻ con," giọng nói sau bậu cửa sổ đáp. "Lý lẽ đâu?"
+Gửi ngân hàng một trăm đồng, mỗi năm lãi một đồng, tiền lãi để nguyên đó rồi lại sinh lãi. Sau một trăm năm món tiền thành bao nhiêu? Oliver đoán là gấp đôi, vì một trăm lần một phần trăm là trọn một. Ít nhất là được thế. Với $x>-1$ và mỗi số nguyên $n\ge1$ ta có
 
-"Không nhúc nhích thì là không nhúc nhích ạ!"
+$$(1+x)^n\ge1+nx.$$
 
-"Ai bảo là ông cụ không nhúc nhích? Cây bút chỉ bảo vận tốc của ông cụ bằng không." Im lặng một lát, rồi bà thẩm phán nói chậm rãi, như người đã nghĩ chuyện này nhiều đêm. "Hôm thứ Ba em gái cháu dạy tôi một điều. Trên này cái hộp của tôi có vận tốc bằng không, mà nó vẫn chuyển động. Nó từ dưới lên, và nó đang quay xuống. Nó đứng yên mà không dừng lại. Đấy là một khoảnh khắc. Nhưng một đêm có rất nhiều khoảnh khắc. Nhỡ ông cụ lúc nào cũng đứng yên theo kiểu ấy thì sao? Mỗi khoảnh khắc một số không be bé như thế, cái nọ nối cái kia, và sáng ra ông cụ đã cách đấy bốn mươi mét?"
+Muốn thấy vì sao, hãy xét độ chênh $g(x)=(1+x)^n-1-nx$. Theo Chương 7, độ dốc là $n(1+x)^{n-1}-n=n\big((1+x)^{n-1}-1\big)$. Nếu $x$ dương thì $1+x$ lớn hơn $1$, các lũy thừa của số ấy không nhỏ hơn $1$, nên độ dốc không âm. Nếu $x$ nằm giữa $-1$ và $0$ thì $1+x$ nằm giữa $0$ và $1$, các lũy thừa không lớn hơn $1$, nên độ dốc không dương. Vậy trước $0$ độ chênh không lúc nào lên, sau $0$ không lúc nào xuống. Tại $0$ độ chênh bằng $0$, và đó là giá trị thấp nhất. Đây là **bất đẳng thức Bernoulli**. Với $x=0{,}01$ và $n=100$ bất đẳng thức nói "ít nhất gấp đôi". Máy tính bảo là gấp $2{,}7048$ lần.
 
-Oliver mở miệng. Rồi cậu ngậm lại, vì cậu nhận ra câu hỏi ấy chẳng ngớ ngẩn chút nào.
+Biết vận tốc tối đa cũng có ích. Cứ cho là mèo chạy nhanh nhất tám mét một giây. Thế thì sau năm giây, dù chạy đi đâu, mèo cũng chỉ cách chỗ cũ nhiều nhất $40$ mét, vì vận tốc trung bình của mèo là vận tốc tại một thời điểm nào đó. Bà thẩm phán dùng cách ấy để tính xem trong mười lăm phút bị mất trang Euclid có thể đi xa đến đâu. Trong $900$ giây mèo chạy được $7200$ mét, nghĩa là đủ để đến một chỗ cách đó $3{,}6$ kilômét rồi quay về.
 
-"Mũi tên đang bay thì ở mỗi khoảnh khắc cũng chỉ ở một chỗ," giáo sư nói. "Đã có người mất ngủ vì chuyện đó."
+![Hình 6. Một con mèo không bao giờ chạy nhanh hơn tám mét một giây. Sau năm giây mèo ở đâu đó giữa 40 mét bên trái và 40 mét bên phải.](figs/06-vi.svg)
 
-"Vậy là bà muốn biết làm sao đi được từ từng khoảnh khắc đến cả một đêm," Alice nói.
+## Con đường đã đi
 
-"Vận tốc là để *dùng vào việc ấy*," bà thẩm phán nói. "Không làm được thế thì tôi ghi nó vào sổ làm gì."
+![Hình 7. Từ những số 0 trong sổ đến mức chặn cho một con mèo.](figs/07-vi.svg)
 
-Alice nhìn tờ giấy vàng rất lâu. Rồi cô nhìn anh. "Chiếc xe buồn tẻ của anh," cô nói.
+Vậy là có rất nhiều cái xúc xích mà mèo với tới được. Bà thẩm phán đứng dậy tuyên án. Đã chứng minh được rằng Euclid có nhúc nhích, vào lúc nào đó giữa mười giờ mười lăm và mười giờ ba mươi. Chưa chứng minh được rằng mèo đã ăn. Euclid mở một mắt. Rồi mèo ta lại tiếp tục không nhúc nhích, và Alice mở một trang mới.
 
-"Nó làm sao?"
+::: {.verse}
+**Dấu nói gì**
 
-"Hôm qua anh có cần biết gì về chuyến đi đâu. Anh chỉ nói: mười giờ xe ở đây, mười rưỡi xe ở kia, vậy có một lúc xe đi đúng bằng vận tốc trung bình. Bây giờ anh lấy hai lúc nào đó trong đêm đi. Nếu hai lúc ấy cụ ở hai chỗ khác nhau, thì vận tốc trung bình của cụ là bao nhiêu?"
-
-"Không phải số không," Oliver nói. "Bao nhiêu thì cũng không phải số không." Cậu đứng bật dậy. "Mà phải có một lúc cụ đi đúng như thế! Đi thật! Tính cả đêm thì là bốn mét một giờ. Mỗi giây một mi-li-mét, chậm như ốc sên, nhưng không phải số không. Cây bút phải ghi được nó, ít nhất là một lần!"
-
-"Mà nó không ghi," Alice nói. "Vậy thì không có hai lúc nào cụ ở hai chỗ khác nhau. Nửa đêm cũng không, ba giờ cũng không, không bao giờ." Cô quay lên cửa sổ. "Lý lẽ đây ạ, thưa bà thẩm phán. Lúc nào cũng là số không thì cả đêm là số không. Cụ không hề nhúc nhích."
-
-"Chấp nhận," bà thẩm phán nói ngay. Nghe giọng thì biết bà vui. Rồi bà thêm: "Nhưng ông cụ đã đỗ trước cổng của tôi."
-
-Cả sân im bặt. Euclid nhảy từ thành giếng xuống xe, và im đến nỗi nghe được cả tiếng một con mèo đặt chân xuống.
-
-Bây giờ đến lượt bạn. Lý lẽ thì đúng, cây bút thì tốt. Thế mà sáng ra chiếc xe lại ở cách đó bốn mươi mét. Bạn sẽ hỏi ông cụ điều gì? Hoặc nếu được xem lại một thứ, bạn sẽ xin xem thứ gì?
-
-## Hai mẩu giấy
-
-"Cái mép," Alice lẩm bẩm. "Hôm thứ Ba em chưa nói với bà ấy về cái mép." Cô đếm trên đầu ngón tay. "Không được nhảy cóc. Và lúc nào cũng phải có vận tốc. Lúc nào cũng phải có, từ tối cho đến sáng." Cô ngẩng lên. "Cháu cầm tờ giấy được không ạ?"
-
-Cô không nhìn nét bút. Cô nhìn hai đầu giấy. Rồi cô giơ nó lên trước mặt trời, và ở ngay chính giữa có một nét thứ hai, chạy từ trên xuống dưới, mảnh như sợi tóc.
-
-"Đây không phải một dải giấy," Alice nói. "Là hai dải. Người ta đã dán chúng lại."
-
-"Thì tất nhiên là hai," bác thư ký nói. "Buổi tối một dải dùng được bốn tiếng, ban đêm một dải dùng được sáu tiếng. Nửa đêm phải thay. Chính tay tôi thay mà. Tuần đầu tiên tôi đi làm."
-
-"Thế lúc bác thay giấy thì cây bút ghi gì ạ?"
-
-"Chẳng ghi gì. Trong hộp có giấy đâu." Bác thư ký cười. Rồi bác thôi cười. Bác đặt bình cà phê lên thành giếng, rất khẽ, như đặt một quả trứng.
-
-"Thay có lâu không ạ?" Alice hỏi.
-
-"Không lâu," bác thư ký nói. "Lấy dải cũ ra. Hơ mực cho ấm, vì mực hay đóng băng. Rồi đêm ấy xe cào tuyết đến, nó phải đi qua sân, mà ở đây, sau cái giếng..." Bác nhìn chỗ chiếc xe đang đứng. "Ở đây có người chắn đường. Ông cụ ngủ say quá. Tôi không nỡ gọi. Tôi lấy con ngựa của xe cào tuyết, tôi kéo ông cụ dịch ra một ít. Ra đằng kia, chỗ rộng ấy. Rồi tôi mới lắp dải mới."
-
-Không ai nói gì.
-
-"Tôi có ghi lại," bác thư ký nói khẽ. "Việc gì tôi cũng ghi. *Dời xe trượt, bốn mươi mét.* Tôi cất ở mục *Tuyết*."
-
-"Mười một năm trời ạ?" Oliver nói.
-
-"Có ai hỏi tôi đâu. Họ chỉ hỏi ông cụ có đánh xe không." Bác thư ký ngồi xuống thành giếng, cạnh bình cà phê. Mười một năm nay chưa ai thấy bác ngồi. "Đáng ra họ phải hỏi tôi."
-
-![Hình 2. Dải giấy của cây bút. Mẩu bên trái ghi số không, mẩu bên phải cũng ghi số không. Ở giữa không có giấy, và bốn mươi mét nằm ở đó.](figs/2-strips.svg)
-
-Alice lại gần cụ Jothsev, ngồi xuống bên cụ. "Cụ không hề nhúc nhích," cô nói. "Trước nửa đêm thì không. Chắc chắn, vì chỗ ấy giấy còn liền. Sau nửa đêm cũng không. Mấy năm đầu cụ nghĩ đúng đấy ạ."
-
-Ông cụ nhìn tờ giấy vàng. Cụ đặt ngón cái lên nét mảnh ở chính giữa, và ngón tay che kín nó.
-
-"Ta ngủ," cụ Jothsev nói. "Ta vẫn bảo là ta ngủ mà." Rồi một lúc lâu cụ không nói gì, còn giáo sư thì bỗng dưng phải lau kính.
-
-## Vận tốc dùng để làm gì
-
-Trên kia có tiếng sột soạt, và nó kéo dài mãi. "Tòa đã sai suốt mười một năm," cuối cùng bà thẩm phán nói. "Tôi nói sao thì tôi ghi vậy, bằng thứ mực vẫn ghi mọi việc khác. Vụ này khép lại. Ông Jothsev, ông về nhà được rồi."
-
-Cụ Jothsev trèo xuống xe. Cụ xuống rất chậm, vì mười một năm nay cụ chỉ xuống có mỗi việc lấy xúp. Cụ đứng trên tuyết, nhìn sang trái rồi nhìn sang phải.
-
-"Con ngựa thì không còn nữa," cụ nói. "Hồi ấy nó đã già rồi."
-
-"Tòa có một con ngựa cái," giọng nói sau bậu cửa sổ bảo. "Nó kéo xe cào tuyết, và nó đang béo ra. Nó cần một người biết đánh xe. Nếu ông thích."
-
-Hóa ra là cụ thích. Cụ đi sang chuồng ngựa, và qua cánh cửa mở người ta nghe thấy cụ đang tự giới thiệu với con ngựa.
-
-"Bây giờ đến các cháu," bà thẩm phán nói. "Tôi vừa học được một điều, và tôi muốn thử xem mình có dùng được không. Chiếc xe buồn tẻ hôm qua của cháu ấy, chàng trai ạ. Giả sử có một chiếc nữa chạy cạnh nó, và cây bút xe này lúc nào cũng ghi giống hệt cây bút xe kia. Không phải chỉ mười tám đâu, mà nét nào cũng được, lên xuống tùy ý. Thì suy ra được gì?"
-
-Oliver nghĩ. "Thì khoảng cách giữa hai xe có vận tốc bằng không," cậu nói. "Suốt cả chuyến. Vậy là..."
-
-"Vậy là nó giữ nguyên," Alice nói. "Hai xe không nhất thiết phải cạnh nhau. Nhưng xe này đi trước mười mét thì đến tối nó vẫn đi trước mười mét."
-
-"Thế thì cây bút cho tôi biết hết về chuyến đi," bà thẩm phán nói. "Chỉ trừ chỗ bắt đầu."
-
-"Mà bà biết được xe ở đâu vào một lúc nào đó, chỉ một lúc thôi, thì cả cái ấy bà cũng biết ạ," Oliver nói.
-
-"Miễn là chưa ai dán giấy," Alice nói.
-
-![Hình 3. Hai chiếc xe có dải giấy giống hệt nhau. Chúng xuất phát từ hai chỗ khác nhau, và khoảng cách giữa chúng giữ nguyên. Chúng bắt đầu từ đâu thì cây bút không biết.](figs/3-pair.svg)
-
-"Được," bà thẩm phán nói. "Dùng vào việc ấy thì tốt. Từ giờ tôi tin vào vận tốc." Chiếc găng cầm lấy cái hộp. "Đã tin thì tôi muốn biết thêm về nó. Cái số mười tám của cháu, trong một khoảnh khắc ấy. Nó từ đâu đến, rồi nó đi đâu? Bác gác đêm đứng ở ngọn đồi dưới kia, và cái gì bác ấy cũng nghe thấy. Tôi đã cho người đi lấy sổ của bác ấy."
-
-Alice nhìn anh. Cô muốn cười với cậu. Nhưng Oliver đang nhìn xuống càng xe của bác thợ xay, và cậu không cười nữa.
-
-::: {.play #glued-paper}
-![](figs/play-still.svg)
-
-**Hai cây bút.** Hai chiếc xe đứng cách nhau hai mươi mét, và suốt đêm hai cây bút ghi giống hệt nhau. Bạn hãy uốn nét bút ấy tùy thích. Bạn có làm được cho buổi sáng hai xe đứng cạnh nhau không? Nếu chịu thua thì hãy lấy kéo. Trên giấy thì bạn vẽ một đường cong, đồ lại nó lên tờ giấy mỏng rồi đẩy thẳng lên trên. Hãy đo khoảng cách ở năm chỗ.
+| Dốc dương suốt cả đoạn,
+| Đường cong cứ leo lên.
+| Độ dốc 0 cả đoạn,
+| Đường cong cứ đứng yên.
+|
+| Dương sang âm: cái gò,
+| Âm sang dương: chỗ trũng.
+| Nhưng thủng mất một mảnh
+| Thì kết luận chẳng đúng.
 :::
+
+Mười tám trên đường ven hồ, toàn số $0$ trên tấm thảm: cái đo được ở từng thời điểm quyết định chuyện của cả chuyến đi. Oliver vẫn còn một tia hy vọng. Cậu nghĩ rằng vận tốc có thể bỏ sót cái gì đó. Một người chạy năm, về sau chạy mười tám, thì ở giữa có nhất thiết phải có lúc chạy mười hai không?
 
 ## Bí mật toán học
 
-> **Đâu đâu cũng dốc bằng không.** Nếu một hàm có đạo hàm bằng 0 tại mọi điểm của một khoảng, thì trên khoảng đó nó là hằng số.
+> **Độ dốc bằng 0.** Cho $f$ liên tục trên một khoảng $I$ và $f'(x)=0$ tại mỗi điểm trong của $I$. Khi đó $f$ không đổi trên $I$.
+>
+> **Hai đạo hàm bằng nhau.** Nếu $f'=g'$ trên một khoảng thì $f-g$ không đổi trên khoảng ấy.
+>
+> **Dấu.** Cho $f$ liên tục trên khoảng $I$ và khả vi ở bên trong. Nếu $f'>0$ ở bên trong thì $f$ tăng nghiêm ngặt trên $I$. Nếu $f'\ge0$ ở bên trong thì $f$ tăng, nghĩa là $x<y$ cho ta $f(x)\le f(y)$. Nếu $f'<0$ ở bên trong thì $f$ giảm nghiêm ngặt, còn nếu $f'\le0$ thì $f$ giảm. Nếu $f$ tăng thì $f'\ge0$ ở bên trong, và không suy ra được gì hơn.
+>
+> **Quy tắc xét dấu đạo hàm cấp một.** Cho $f$ liên tục trên một khoảng mở chứa $c$ và khả vi ở đó, có thể trừ chính điểm $c$. Nếu tại $c$ dấu của $f'$ đổi từ $+$ sang $-$ thì $f$ có cực đại địa phương tại $c$. Nếu đổi từ $-$ sang $+$ thì $f$ có cực tiểu địa phương tại $c$.
+>
+> **Mức chặn.** Nếu $|f'|\le M$ ở bên trong $I$ thì $|f(x)-f(y)|\le M\,|x-y|$ với mọi $x$ và $y$ thuộc $I$.
 
-*Khoảng* là một mẩu liền, ở giữa không thiếu chỗ nào. Chứng minh là của Alice. Lấy hai điểm $x<y$ trong khoảng ấy. Theo định lý giá trị trung bình, $f(y)-f(x)=f'(c)\,(y-x)$ với một số $c$ ở giữa. Mà $f'(c)=0$, nên $f(y)=f(x)$.
+Ở đây "khoảng" là một mảnh của đường thẳng không thủng chỗ nào, có thể lấy cả đầu mút, và điểm trong là điểm không phải đầu mút. "Nghiêm ngặt" nghĩa là $f(x)<f(y)$, tức là đường cong không có đoạn nào nằm ngang. Sách giáo khoa gọi tăng nghiêm ngặt là đồng biến, giảm nghiêm ngặt là nghịch biến.
 
-Hệ quả thứ nhất thì bà thẩm phán đã rút ra rồi. Nếu $f'=g'$ trên một khoảng thì $f-g$ có đạo hàm bằng 0, nên $f=g+C$ với một số $C$ cố định. Chẳng hạn, hàm nào có đạo hàm $3x^2$ và có giá trị 2 tại 1? Ta biết một hàm có đạo hàm ấy là $x^3$. Vậy hàm nào như thế cũng là $x^3+C$, và từ $1+C=2$ ta được $x^3+1$. Không còn hàm nào khác.
+## Sổ tay của Alice
 
-Đừng quên chữ "khoảng". Hãy xem $\frac{x}{|x|}$. Bên trái số 0 nó bằng $-1$, bên phải nó bằng 1, còn tại 0 thì nó không có mặt. Ở đâu nó có giá trị thì ở đó đạo hàm của nó bằng 0, thế mà nó không phải là hằng số. Ở giữa đã có người thay giấy.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Độ dốc bằng $0$ ở khắp nơi thì không đổi | Quyển sổ toàn số $0$ | Từ các thời điểm suy ra cả buổi sáng |
+| Một khoảng liền một mảnh | Trang giấy trong túi áo Oliver | Nhìn ra một chứng minh sai |
+| Cùng độ dốc thì độ chênh không đổi | Hai chiếc xe luôn cách nhau 200 mét | Tìm hàm số từ độ dốc và một giá trị |
+| Cộng thì lên, trừ thì xuống | Ba mảnh, ba lần thử | Vẽ đường cong với vài điểm, tìm đỉnh và đáy |
+| Mức chặn của độ dốc | Con mèo trong năm giây | Biết một thứ có thể đi xa đến đâu |
 
-![Hình 4. Một hàm mà ở đâu có mặt thì ở đó dốc bằng không. Nó sống trên hai mẩu rời, nên nó có thể có hai giá trị.](figs/4-gap.svg)
+## Thử nghĩ xem
 
-Cũng bước đi ấy, từ từng khoảnh khắc đến cả chuyến, còn cho ta nhiều hơn nữa. Vì $f(y)-f(x)=f'(c)\,(y-x)$ nên:
+1. Hãy chứng tỏ rằng $x^3+x$ tăng nghiêm ngặt trên cả đường thẳng.
+2. Đường cong $x^3-12x$ đi lên ở đâu, đi xuống ở đâu, và cực trị địa phương ở đâu?
+3. Độ dốc của $f$ ở khắp nơi là $2x+1$, và $f(0)=3$. Đó là hàm số nào?
 
-- Nếu đạo hàm không bao giờ dưới 0 thì hàm không bao giờ đi xuống. Nếu ở đâu nó cũng trên 0 thì hàm đi lên.
-- Nếu vận tốc không bao giờ quá 15 thì trong một giờ ta đi được nhiều nhất 15 ki-lô-mét, và trong mười phút nhiều nhất 2,5.
-
-## Câu đố
-
-1. Đạo hàm của $x^3-12x$ là $3x^2-12$. Hàm đi lên ở đâu, đi xuống ở đâu? Nó quay đầu ở đâu?
-2. Một cây bút ghi $3t^2$, và lúc 1 chiếc xe ở chỗ 2. Lúc 5 nó ở đâu?
-3. Hãy chỉ ra rằng $(1+x)^{10}$ không bao giờ nhỏ hơn $1+10x$, nếu $x\ge-1$. Gợi ý: hãy xét hiệu của chúng, và hỏi nó đi xuống ở đâu, đi lên ở đâu.
-
-::: answers
-**1.** Nó đi lên cho đến $-2$, đi xuống từ $-2$ đến 2, rồi lại đi lên. Nó quay đầu tại $-2$ với giá trị 16 và tại 2 với giá trị $-16$. **2.** Chỗ của xe là $t^3+1$, nên lúc 5 nó ở 126. **3.** Hiệu $(1+x)^{10}-1-10x$ có đạo hàm $10(1+x)^9-10$. Với $x$ dưới 0 thì số này dưới 0, với $x$ trên 0 thì nó trên 0. Vậy hiệu đi xuống cho đến 0, rồi đi lên. Giá trị nhỏ nhất của nó là ở 0, và ở đó nó bằng 0.
+::: {.answers}
+**Lời giải.** 1. Độ dốc là $3x^2+1$, ở đâu cũng ít nhất là $1$. Vậy độ dốc lớn hơn $0$ trên cả đường thẳng, mà đường thẳng là một khoảng liền một mảnh. 2. Độ dốc $3x^2-12$ bằng $0$ tại $-2$ và tại $2$. Số này dương ở bên trái $-2$ và bên phải $2$, âm ở giữa. Vậy có cực đại địa phương tại $-2$ với độ cao $16$ và cực tiểu địa phương tại $2$ với độ cao $-16$. 3. Một hàm số có độ dốc ấy là $x^2+x$. Mọi hàm số khác hơn kém hàm này một hằng số, mà độ cao tại $0$ phải bằng $3$. Vậy đó là $x^2+x+3$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Cây bút thật có bề dày của nó, và bánh xe thật thì hơi kẹt một chút trước khi quay. Một vận tốc như ốc sên, mỗi giây một mi-li-mét, có lẽ nó đã bỏ qua. Lý lẽ trong truyện cần một cây bút ghi đúng từng vận tốc, dù bé đến đâu. Và chẳng tòa án tử tế nào bắt ai ngồi ngoài sân mười một năm vì bốn mươi mét. Chuyện ấy chỉ có trong truyện, và với những tờ giấy cất ở mục *Tuyết*.
+**Mũi tên không bao giờ bay.** Vào thế kỷ thứ năm trước Công nguyên, Zeno xứ Elea lập luận rằng một mũi tên đang bay thật ra đứng yên: tại mỗi thời điểm mũi tên chiếm một chỗ dài đúng bằng mình, nên không chuyển động. Aristotle kể lại chuyện này trong cuốn "Vật lý học" và bảo rằng lập luận ấy sai, vì thời gian không ghép từ các thời điểm. Truyện này cho một câu trả lời thứ hai. Nếu tại mỗi thời điểm vận tốc của mũi tên bằng $0$ thì Zeno đúng, và mũi tên chẳng bao giờ tới đích. Nhưng chiếm một chỗ tại một thời điểm khác với có vận tốc $0$ tại thời điểm ấy. Vận tốc là giới hạn của quãng đường chia cho thời gian, và với mũi tên giới hạn này khác $0$.
 
-## Trên bến tàu
+*Nguồn: Aristotle, "Vật lý học", quyển VI, chương 9.*
 
-Tối hôm ấy trên bàn bếp có hai tấm thiếc. "Mỗi vụ được một tấm," bác thư ký nói, "mà vụ của cụ là vụ mới, vì bây giờ nó khép rồi." Cụ Jothsev cầm lấy cái kéo. Ở mỗi góc cụ đo năm xăng-ti-mét, và cụ không vội.
+**Những tảng đá không có nhân chứng.** Trên một lòng hồ khô ở Thung lũng Chết, California, có những tảng đá nặng kéo theo sau một vệt dài, và từ thập niên 1940 các nhà khoa học đã bàn xem đá di chuyển bằng cách nào. Tháng 12 năm 2013, Richard Norris cùng các đồng nghiệp đã tận mắt trông thấy. Những phiến băng mỏng nổi trên nước, được gió nhẹ đẩy đi, đã xô hơn sáu mươi tảng đá trên nền đất ướt trong một ngày, với vận tốc từ hai đến năm mét một phút. Vài tảng đá có gắn máy thu ghi lại vị trí. Mỗi lần các tảng ấy chỉ di chuyển nhiều nhất mười sáu phút, nên các tác giả cho rằng khách đến xem rất dễ bỏ lỡ.
 
-::: verse
-| Ta ngồi yên quá, ngồi lâu quá,
-| người ta tưởng ta mọc giữa sân.
-| Cây bút nói không, chỗ nằm nói có,
-| tin cả hai thì thật khó khăn.
-|
-| Cây bút ghi không, rồi lại ghi không,
-| ghi suốt đêm cho đến rạng đông.
-| Chẳng một ai ngẩng đầu mà hỏi
-| giấy có khi nào ngoảnh mặt không.
-|
-| Nếu anh tin chắc, mà ai nấy
-| lắc đầu rồi gấp cuốn sổ dày,
-| thì hãy giơ tờ giấy ra trước nắng,
-| đông hay tây cũng được, xem ngay.
-:::
-
-Xúp đầy đến tận miệng hộp. Bác thư ký ngồi ăn cùng bàn với mọi người, trên một cái ghế, và trông bác như đang ngồi thử. Bảy giờ, ngoài cửa có tiếng giậm ủng, rồi có người gõ cửa bằng một quyển sổ.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Những hòn đá đi dạo**
-
-Ở Thung lũng Chết, bang California, có một cái hồ cạn phẳng như mặt bàn. Trên đó có hàng trăm hòn đá, và sau lưng chúng là những vệt dài trong bùn. Từ những năm 1940 người ta đã hỏi ai đẩy chúng, vì chưa ai trông thấy. Rồi các nhà nghiên cứu gắn máy ghi vị trí vào mười lăm hòn đá và chờ. Ngày 20 tháng 12 năm 2013, hơn sáu mươi hòn cùng nhúc nhích. Ban đêm, trên một vũng nước đã đóng một lớp băng mỏng, chỉ dày vài mi-li-mét. Nắng lên, nó vỡ thành những tấm lớn, và một cơn gió nhẹ đẩy chúng vào đá. Đá bò đi, mỗi phút hai đến năm mét.
-
-*Nguồn: R. D. Norris và các đồng nghiệp, "Sliding Rocks on Racetrack Playa, Death Valley National Park", PLOS ONE, 2014.*
-:::
-
-::: card
-**Có người đã nhầm · Mũi tên đứng yên**
-
-Khoảng 2.500 năm trước, Zeno xứ Elea nói rằng mũi tên đang bay thì đứng yên. Vì ở mỗi lúc nó chỉ ở một chỗ vừa bằng nó, mà cái gì ở một chỗ thì không chuyển động. Vậy nó không bao giờ chuyển động. Aristotle kể lại điều này trong cuốn Vật lý học và bảo là sai. Ông nói thời gian không phải do từng khoảnh khắc rời ghép lại. Ngày nay giáo sư sẽ nói thế này. Chỉ nhìn một khoảnh khắc thì không biết một vật có chuyển động không. Vận tốc là so với những khoảnh khắc bên cạnh. Và nếu so ở đâu cũng ra số không, thì mũi tên đứng yên thật.
-
-*Nguồn: Aristotle, Vật lý học, quyển VI, phần 9.*
-:::
-
-::: links
-**Truyện sau:** 8.5, *Vận tốc cũng không bỏ sót gì*. Bác gác đêm đã nghe thấy một điều, và Oliver đỏ mặt.
-
-**Quay lại:** 6.1, *Con đường không bỏ sót độ cao nào*. Ở đó mọi sự cũng nhờ con đường liền một mẩu.
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Alice thân mến, người canh của chúng tôi báo rằng từ tám giờ đến nửa đêm không có chuyện gì, từ nửa đêm đến sáu giờ cũng không có chuyện gì. Chúng tôi chỉ thiếu mất cái két. Edmund & Sons, chi nhánh Canh Gác."*
-
-**Trong Math3 Handbook:** N1, mục 8.4, mệnh đề `prop:zero-derivative-constant`, hệ quả `cor:mvt-same-derivative`, chỗ dễ nhầm `pit:mvt-interval-needed`, mệnh đề `prop:derivative-sign-monotone`, ví dụ `ex:mvt-bernoulli`, mệnh đề `prop:mvt-lipschitz`.
-:::
+*Nguồn: R. D. Norris và các tác giả khác, "Sliding Rocks on Racetrack Playa, Death Valley National Park", PLOS ONE 9 (2014), e105948.*
