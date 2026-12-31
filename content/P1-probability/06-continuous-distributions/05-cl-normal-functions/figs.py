@@ -22,14 +22,14 @@ TEXT = {
                 'A curve that rises quickly from 0 and sinks slowly. One line stands at 1 and one at 1.65',
                 'Six steps: the square, near zero, two squares, one by the other, the middle line, a power of e']),
     'vi': dict(
-        error='số bước', fine='tiền phạt', half='½', hill='sai số, tính bằng bước', coins='tiền phạt, tính bằng đồng xu', low='683 trong 1000',
+        error='số bước', fine='tiền phạt', half='½', hill='sai số, tính bằng bước', coins='tiền phạt, tính bằng xu', low='683 trong 1000',
         ring='bình phương khoảng cách', drops='số giọt trong vành', says='theo đường cong',
         inside='từ −1 đến 1', steepness='độ dốc', cauchy='Cauchy', normal='ngọn đồi', side='ngang', ahead='dọc',
         count='số giọt đã rơi', slope='trung bình độ dốc', err='trung bình sai số', median='trung vị 1', mean='kỳ vọng 1,65', gram='gam',
         road=[('Bình phương', 'tiền phạt không bù trừ'), ('Gần số 0', 'cao bao nhiêu cũng được'), ('Hai bình phương', 'phân phối của ngọn đèn'),
               ('Số này chia số kia', 'không có kỳ vọng'), ('Đường đứng giữa', 'trung vị thì vẫn có'), ('Lũy thừa của e', 'kỳ vọng cao hơn trung vị')],
-        titles=['Ông thanh tra đứng bên bàn có cái cân và chiếc tách không. Một trang sổ ghi các khoản phạt: nửa bước một phần tư đồng xu, một bước 1 đồng xu, hai bước 4 đồng xu, ba bước 9 đồng xu, xếp thành hình vuông',
-                'Bên trái là ngọn đồi từ trừ 3 đến 3, bên phải là đường cong cao vô hạn khi đến gần 0 rồi thấp dần. Phần đến một bước và phần đến một đồng xu cùng màu',
+        titles=['Ông thanh tra đứng bên bàn có cái cân và chiếc tách không. Một trang sổ ghi các khoản phạt: nửa bước một phần tư xu, một bước 1 xu, hai bước 4 xu, ba bước 9 xu, xếp thành hình vuông',
+                'Bên trái là ngọn đồi từ trừ 3 đến 3, bên phải là đường cong cao vô hạn khi đến gần 0 rồi thấp dần. Phần đến một bước và phần đến một xu cùng màu',
                 'Bên trái là 400 giọt trà quanh một bông hoa nhỏ, với tám vành cùng diện tích. Bên phải là tám cột: 163, 94, 53, 33, 18, 19, 12 và 3 giọt, cùng một đường cong đi xuống',
                 'Bên trái là một vòng tròn các hướng, hai phần tư ở hai bên được tô màu. Bên phải là hai đường cong: ở giữa ngọn đồi cao hơn, từ khoảng 2 trở ra đường Cauchy cao hơn',
                 'Hai đường theo số giọt trà từ 10 đến 100 000. Đường xanh lắng về 0. Đường cam lang thang rồi nhảy lên gần 4 sau 60 000 giọt',
@@ -105,9 +105,9 @@ def square(t, num):
     floor(s, x, y, (-2, -1, 0, 1, 2), ('−2', '−1', 0, 1, 2), t['hill'], x(3.3))
     s.arrow(330, 150, 376, 150, INK, 3)
     x, high = lambda v: 410 + v * 50, 190
-    for a, b, colour in ((.0295, 1, '#f3b98a'), (1, 4, '#a9cbe8')):
+    for a, b, colour in ((.0997, 1, '#f3b98a'), (1, 4, '#a9cbe8')):
         s.poly([(x(a if a > .5 else 0), y)] + ([(x(0), y - high * fine(a))] if a < .5 else []) + path(x, y, high, fine, a, b, 200) + [(x(b), y)], colour)
-    s.curve(path(x, y, high, fine, .0295, 5.1, 400), INK, 3)
+    s.curve(path(x, y, high, fine, .0997, 5.1, 400), INK, 3)
     s.line(x(0), y, x(5.2), y, GREY, 2)
     s.line(x(0), y, x(0), 20, GREY, 1.5)
     s.text(x(.5), 232, '683', size=17, bold=True)

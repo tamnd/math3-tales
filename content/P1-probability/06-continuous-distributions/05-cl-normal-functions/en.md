@@ -24,15 +24,25 @@ Tale 6.3 told us what the errors look like. Counted in steps, the error of a cup
 
 What does a cup cost on average? The average of $Z^2$ is the variance of $Z$, because the mean of $Z$ is 0. So it is exactly 1 coin, and a thousand cups cost about a thousand coins. A small fine is common, and now and then comes a large one: 317 cups of 1000 pay more than the average, and 46 pay more than four times as much.
 
-Is the law of the fines a hill again? It has no left side, since no fine is below 0. And at 0 something strange happens. A fine below $0.01$ needs an error below $0.1$ steps. The hill is about $0.4$ high there and the strip is $0.2$ wide, so this happens to 80 cups of 1000. A fine below $0.0001$ needs an error below $0.01$ steps, and that happens to 8. The second piece of the line is a hundred times shorter, but it holds a tenth of the first chance and not a hundredth. The thickness, which is chance divided by length, grows from $\frac{0.08}{0.01}=8$ to $\frac{0.008}{0.0001}=80$. Nearer to 0 it grows without limit. Its formula is
+Is the law of the fines a hill again? It has no left side, since no fine is below 0. And at 0 something strange happens. A very small fine comes from a narrow strip in the middle of the hill, and there the hill is about $0.4$ high.
+
+| | first piece | second piece |
+|---|---:|---:|
+| Fine below, in coins | 0.01 | 0.0001 |
+| Error below, in steps | 0.1 | 0.01 |
+| Width of the strip, to the left and right of 0 | 0.2 | 0.02 |
+| Chance: 0.4 times the width | 0.08 | 0.008 |
+| Thickness: chance divided by the fine in the first line | 8 | 80 |
+
+Nearer to 0 the thickness grows without limit. Its formula is
 
 $$f(x)=\frac1{\sqrt{2\pi x}}\,e^{-x/2}\qquad(x>0).$$
 
 The $\sqrt x$ below the line does that. A curve may be as high as it likes, as long as its area is 1.
 
-![Figure 2. On the left the hill of the errors, on the right the curve of the fines. Areas of the same colour are equal.](figs/02-en.svg)
+![Figure 2. On the left the hill of the errors, on the right the curve of the fines, which goes on upwards beyond the picture. Areas of the same colour are equal.](figs/02-en.svg)
 
-We have met this shape. A power of $x$ times a falling exponential function is a gamma law, and here it is $\mathrm{Gamma}(\frac12,\frac12)$, the case between the whole numbers that we kept from Tale 6.4. As a law of squares it has a second name, the **chi-squared distribution** with one degree of freedom, written $\chi^2(1)$.
+We have met this shape. A power of $x$ times a falling exponential function is a gamma law, and here it is $\mathrm{Gamma}(\frac12,\frac12)$, the case between the whole numbers that we kept from Tale 6.4. As a law of squares it has a second name, the **chi-squared distribution** with one degree of freedom, written $\chi^2(1)$. The degrees of freedom count the independent numbers that are squared.
 
 ## The last drop
 
@@ -42,7 +52,7 @@ $$Z_1^2+Z_2^2.$$
 
 By Pythagoras this is the square of the distance between the drop and the middle.
 
-What law does it have? The two hills are multiplied, and the exponents add:
+What law does it have? Chances of independent things are multiplied. So the two hills are multiplied, and the exponents add:
 
 $$\frac1{\sqrt{2\pi}}e^{-x^2/2}\cdot\frac1{\sqrt{2\pi}}e^{-y^2/2}=\frac1{2\pi}\,e^{-(x^2+y^2)/2}.$$
 
@@ -54,9 +64,9 @@ $$\pi d\cdot\frac1{2\pi}\,e^{-s/2}=\frac12\,e^{-s/2}\,d.$$
 
 This is the law of the lamp, $\mathrm{Exp}(\frac12)$, with the mean 2. Two squared hills together make an exponential law. The drop is more than 2 steps away if the square is more than 4, and that has the chance $e^{-2}\approx0.135$. One error alone is beyond 2 steps only 46 times in 1000.
 
-![Figure 3. Four hundred drops around the flower (made by a computer, start number 5). All rings have the same area. The bars on the right count the drops in each ring.](figs/03-en.svg)
+![Figure 3. Four hundred drops around the flower (made by a computer, start number 5). All rings have the same area. The bars on the right count the drops in each ring. Five drops fell outside the last ring and are not drawn.](figs/03-en.svg)
 
-With more squares one goes on in this way. The sum of $k$ independent squares has the law $\chi^2(k)$, the chi-squared distribution with $k$ degrees of freedom. It is $\mathrm{Gamma}(\frac k2,\frac12)$, with the mean $k$ and the variance $2k$. For an even $k$ we can see it: the squares go in pairs, each pair is one wait of the lamp, and $\frac k2$ independent waits in a row are the gamma law of Tale 6.4. For an odd $k$ Chapter 7 gives the reason.
+With more squares one goes on in this way. The sum of $k$ independent squares has the law $\chi^2(k)$, the chi-squared distribution with $k$ degrees of freedom. It is $\mathrm{Gamma}(\frac k2,\frac12)$, with the mean $k$ and the variance $2k$. For an even $k$ we can see it: the squares go in pairs, each pair is one wait of the lamp, and $\frac k2$ independent waits in a row are the gamma law of Tale 6.4. For an odd $k$ we take it on trust.
 
 The word "independent" is needed. If the inspector writes the fine of one cup twice, he gets $2Z^2$, and this also has the mean 2. But it is at most half a coin for 383 cups of 1000, as the first table shows, and the sum of two independent fines is at most half a coin only with the chance $1-e^{-1/4}\approx0.221$.
 
@@ -68,19 +78,19 @@ The word "independent" is needed. If the inspector writes the fine of one cup tw
 | The notebook did not see it so
 |     And wrote down square by square.
 |
-| A square has neither left nor right
-|     And never falls below
-| The zero, where the fines are slight
-|     And thickest in the row.
+| A square has neither left nor right,
+|     And no one pays you back.
+| The many little fines are light,
+|     The big ones fill the sack.
 :::
 
 ## One error divided by another
 
-The notebook had one more column. The inspector drew a line from the flower to the drop and wrote down how steep it was: the error forwards divided by the error sideways, $Z_2/Z_1$. He had filled this column for years, he said, and he only wanted its average.
+The notebook had one more column. The inspector drew a line from the flower to the drop and wrote down how steep it was. That is the way up divided by the way across, here the error forwards divided by the error sideways, $Z_2/Z_1$. He had filled this column for years, he said, and he only wanted its average.
 
-This number too comes from two hills, and it is as often below 0 as above. One expects one more hill. But the heap of drops is round, so each direction of the line is as likely as any other. Measure its angle $\theta$ from the sideways direction, between $-90°$ and $90°$. The steepness is $\tan\theta$. It lies between $-1$ and $1$ if the angle lies between $-45°$ and $45°$, and that is half of all directions. In the same way each chance in the table is a share of the angles. The sign is left out.
+This number too comes from two hills, and it is as often below 0 as above. One expects one more hill. But the heap of drops is round, so each direction of the line is as likely as any other. Measure its angle $\theta$ from the sideways direction, between $-90°$ and $90°$. At $45°$ the ways up and across are equal, and the steepness is 1. In general it is $\tan\theta$. It lies between $-1$ and $1$ if the angle lies between $-45°$ and $45°$, and that is half of all directions. In the same way each chance in the table below is a share of the angles. Only the size counts there, without the sign.
 
-| More than | 1 | 3 | 10 | 100 |
+| Size more than | 1 | 3 | 10 | 100 |
 |---|---:|---:|---:|---:|
 | Standard normal error, of 1000 | 317 | 3 | 0 | 0 |
 | Steepness of the line, of 1000 | 500 | 205 | 63 | 6 |
@@ -89,7 +99,7 @@ This number too comes from two hills, and it is as often below 0 as above. One e
 
 This law is the **Cauchy distribution**. Its density is $\frac1{\pi(1+x^2)}$. From afar it looks like a hill, but its ends sink much more slowly.
 
-And its average? By the balance of Chapter 4 one multiplies each value by its chance. In the table 63 lines of 1000 are steeper than 10 and only 6 are steeper than 100. This goes on: ten times larger values are about ten times rarer. So the pieces from 10 to 100, from 100 to 1000, and so on, all bring nearly the same weight. (By an integral it is about $0.73$ for each of them.) There is no end to these pieces. The right side of the balance is infinitely heavy, and the left side too. Zero lies in the middle, but it is not the mean. This law has no mean at all.
+And its average? By the balance of Chapter 4 one multiplies each value by its chance. In the table 63 lines of 1000 are steeper than 10 and only 6 are steeper than 100. This goes on: ten times larger values are about ten times rarer. So the pieces from 10 to 100, from 100 to 1000, and so on, all bring nearly the same weight. (By an integral it is about $0.73$ for each of them.) There is no end to these pieces. The right side of the balance is infinitely heavy, and the left side too. Zero lies in the middle, but it is not the mean. For if one always counts ten times as far to the right as to the left, the right side stays heavier by $0.73$, however far one goes. Other ways of counting give other answers. So this law has no mean at all.
 
 One can see it in the notebook. A computer let 100,000 drops fall, with the start number 54, and wrote down two averages on the way. The first is the average of the forward errors, for comparison.
 
@@ -98,23 +108,23 @@ One can see it in the notebook. A computer let 100,000 drops fall, with the star
 | Average error forwards | −0.01 | 0.08 | −0.03 | −0.01 | 0.00 |
 | Average steepness | −0.22 | 0.67 | −1.45 | 0.39 | 2.45 |
 
-The errors settle down and the steepness does not. Drop number 61,470 lay almost exactly straight ahead or straight behind, with a steepness of 133,544, and this one drop lifted the average of all drops from 1.77 to 3.94. Another start gives other jumps. Chapter 7 proves what we take here on trust: the average of a hundred steepnesses has exactly the same law as a single one. The inspector had filled his column for years and knew as much as on the first evening.
+The errors settle down and the steepness does not. Drop number 61,470 lay almost exactly straight ahead or straight behind, with a steepness of 133,544, and this one drop lifted the average of all drops from 1.77 to 3.94. Another start gives other jumps. One thing we take on trust: the average of a hundred steepnesses has exactly the same law as a single one. The inspector had filled his column for years and knew as much as on the first evening.
 
-He may ask for the median. It is 0, and half of the lines lie between −1 and 1. These numbers exist, and they describe the law.
+He may ask for the median. It is 0, and half of the lines lie between −1 and 1. These two numbers exist, and they are enough to describe the law.
 
-![Figure 5. The two averages over 100,000 drops. The blue line settles at 0. The orange line jumps whenever a very steep line comes.](figs/05-en.svg)
+![Figure 5. The two averages over 100,000 drops. The blue line settles at 0. The orange line jumps up or down whenever a very steep line comes. From mark to mark on the lower axis there are ten times as many drops.](figs/05-en.svg)
 
 ## The hammer and the sugar
 
-The last thing on the tray was sugar. It comes to town as a big loaf, and somebody breaks it with a hammer. Each blow leaves a part of a lump, and parts are multiplied. In the logarithm they are added, and Chapter 11 will say why many small accidents that are added make a hill. So let us assume that the logarithm of the weight is the hill, and that a lump weighs $e^Z$ grams.
+The last thing on the tray was sugar. It comes to town as a big loaf, and somebody breaks it with a hammer. Each blow leaves a part of a lump. If one blow leaves a half and the next a third, a sixth is left: the parts are multiplied. The logarithm turns a product into a sum, and Chapter 11 will say why many small accidents that are added make a hill. So let us assume that the logarithm of the weight follows the hill, and that a lump weighs $e^Z$ grams.
 
-| Error $Z$ | −2 | −1 | 0 | 1 | 2 |
+| Number $Z$ | −2 | −1 | 0 | 1 | 2 |
 |---|---:|---:|---:|---:|---:|
 | Weight $e^Z$ in grams | 0.14 | 0.37 | 1 | 2.72 | 7.39 |
 
-Half of the lumps have $Z$ below 0, so half of them weigh less than 1 gram. This is the median. But a step up adds $1.72$ grams, and a step down takes away only $0.63$. So the mean is higher, namely $e^{1/2}\approx1.65$ grams, and only 309 lumps of 1000 are heavier than the mean. Whoever gets the average lump has done better than most. This is the **log-normal distribution**: not the number, but its logarithm is normal.
+Half of the lumps have $Z$ below 0, so half of them weigh less than 1 gram. This is the median. But a step up adds $1.72$ grams, and a step down takes away only $0.63$. So the mean is higher, namely $e^{1/2}\approx1.65$ grams, and only 309 lumps of 1000 are heavier than the mean. Whoever gets the average lump has done better than most. This is the **log-normal distribution**: the logarithm of the number is normal.
 
-![Figure 6. The weights of the sugar lumps. The median is at 1 gram, and the few heavy lumps pull the mean to 1.65.](figs/06-en.svg)
+![Figure 6. The weights of the sugar lumps. The median is at 1 gram, and the few heavy lumps, drawn as boxes, pull the mean to 1.65.](figs/06-en.svg)
 
 ## The road so far
 
@@ -129,9 +139,9 @@ Half of the lumps have $Z$ below 0, so half of them weigh less than 1 gram. This
 |     And nothing was the same.
 |
 | I put them in a row by size
-|     And asked the one between.
-| The steepest line may reach the skies,
-|     The middle stays serene.
+|     And asked the middle one.
+| The steepest line may reach the skies:
+|     No harm to that is done.
 :::
 
 For her thousand cups the tea mistress owed about a thousand coins. She paid in tea. As she poured it by eye, there was an error in the payment, and the inspector wrote it down.
@@ -148,7 +158,7 @@ Then he turned one more page of her list, and there were no cups on it. A thousa
 >
 > **Log-normal:** $e^{\mu+\sigma Z}$ has the median $e^\mu$ and the mean $e^{\mu+\sigma^2/2}$.
 
-The mean of $e^Z$ comes from a shifted hill. In $e^z\cdot e^{-z^2/2}$ the exponent is $z-\frac{z^2}2=\frac12-\frac{(z-1)^2}2$. So one has $e^{1/2}$ times a hill over 1, and the area of that hill is 1. The formula for the fine is found by length: a short piece $d$ of fines near $x$ belongs to two pieces of errors, near $\sqrt x$ and near $-\sqrt x$, and each has the length $\frac d{2\sqrt x}$. It also gives a present, for its area is 1 only if $\Gamma(\frac12)=\sqrt\pi$. Books on statistics have two more relatives. **Student's t** is a standard normal number divided by the root of an average of independent squares, and the **F** distribution belongs to an average of squares divided by another one.
+The mean of $e^Z$ comes from a shifted hill. In $e^z\cdot e^{-z^2/2}$ the exponent is $z-\frac{z^2}2=\frac12-\frac{(z-1)^2}2$. So one has $e^{1/2}$ times a hill over 1, and the area of that hill is 1. The formula for the fine is found by length: a short piece $d$ of fines near $x$ belongs to two pieces of errors, near $\sqrt x$ and near $-\sqrt x$, and each has the length $\frac d{2\sqrt x}$. It also gives a present, for its area is 1 only if $\Gamma(\frac12)=\sqrt\pi$.
 
 ## Alice's notebook
 
@@ -168,12 +178,12 @@ The mean of $e^Z$ comes from a shifted hill. In $e^z\cdot e^{-z^2/2}$ the expone
 3. On another day all errors were one step too high: $Z+1$ in the place of $Z$. What is the average fine now?
 
 ::: {.answers}
-**Answers.** 1. The law is $\chi^2(4)$, so the mean is 4 coins and the variance is 8. 2. The square of the distance must be more than 1. The chance is $e^{-1/2}\approx0.61$. 3. $(Z+1)^2=Z^2+2Z+1$. The means are 1, 0 and 1, together 2 coins. One coin pays for the spread and one for the shift. This law is not chi-squared, because the errors no longer have the mean 0.
+**Answers.** 1. The law is $\chi^2(4)$, so the mean is 4 coins and the variance is 8. 2. The square of the distance must be more than 1. The chance is $e^{-1/2}\approx0.61$. 3. $(Z+1)^2=Z^2+2Z+1$. The means are 1, 0 and 1, together 2 coins. The second coin comes from the shift. This law is not chi-squared, because the errors no longer have the mean 0.
 :::
 
 ## History notes
 
-**The student in the brewery.** William Gosset was a chemist, and from 1899 he worked in the Guinness brewery in Dublin. There he needed statistics for small samples. He published under the name "Student", and the t distribution of this tale still carries it. He found it partly by calculation and partly with random numbers.
+**The student in the brewery.** William Gosset was a chemist, and from 1899 he worked in the Guinness brewery in Dublin. There he needed statistics for small samples. He published under the name "Student", and Student's t distribution, a relative of the laws of this tale, still carries it. He found it partly by calculation and partly with random numbers.
 
 *Source: J. J. O'Connor and E. F. Robertson, "William Sealy Gosset", MacTutor History of Mathematics.*
 

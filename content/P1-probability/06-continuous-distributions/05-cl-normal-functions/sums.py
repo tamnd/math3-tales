@@ -92,6 +92,9 @@ if __name__ == '__main__':
     assert pi * phi(0) ** 2 == 1 / 2 or abs(pi * phi(0) ** 2 - 1 / 2) < 1e-12
     rings = [sum(k <= x * x + y * y < k + 1 for x, y in tray()) for k in range(8)]
     assert rings == [163, 94, 53, 33, 18, 19, 12, 3] and [round(400 * (exp(-k / 2) - exp(-(k + 1) / 2))) for k in range(4)] == [157, 95, 58, 35]
+    assert sum(rings) == 395
+    # most of the money comes from the 317 fines above 1
+    assert round(1 - boards(lambda z: z * z * phi(z), -1, 1), 2) == .8
     # the same error twice: at most half a coin
     assert round(1000 * fine_at_most(.25)) == 383 and round(1000 * (1 - exp(-1 / 4))) == 221
     # the steepness
@@ -103,6 +106,8 @@ if __name__ == '__main__':
     half = lambda m: log(1 + m * m) / (2 * pi)
     assert [round(half(10 ** k), 2) for k in (1, 2, 3, 4)] == [.73, 1.47, 2.2, 2.93] and abs(boards(lambda x: x * steep(x), 0, 10) - half(10)) < 1e-5
     assert round(log(10) / pi, 2) == .73
+    # ten times as far to the right as to the left: the right side stays heavier
+    assert all(round(half(10 * m) - half(m), 2) == .73 for m in (100, 1000, 10 ** 5))
     # the averages that do not settle
     got = {k: (a, b) for k, a, b in averages() if k in (*STOPS, 61469, 61470)}
     assert [round(got[k][0], 2) for k in STOPS] == [-.22, .67, -1.45, .39, 2.45] and [round(got[k][1], 2) for k in STOPS] == [-.01, .08, -.03, -.01, 0]
