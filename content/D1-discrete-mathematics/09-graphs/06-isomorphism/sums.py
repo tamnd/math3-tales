@@ -1,4 +1,4 @@
-"""The numbers of D1 9.6: the ring and the star, three plates with nine threads, maps with and without names, two gases."""
+"""The numbers of D1 9.6: the ring and the pentagram, three plates with nine threads, maps with and without names, two gases."""
 from itertools import combinations, permutations
 from math import factorial
 

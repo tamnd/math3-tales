@@ -45,8 +45,8 @@ The question of the chapter: what is left of a map if one keeps only who is join
 | 9.5 | $K_4$ has 64 spanning subgraphs and 15 induced ones | | A count |
 | 9.5 | The complement has exactly the missing lines: $m+\overline m=n(n-1)/2$, and the degrees at a dot add up to $n-1$ | What is not there cannot be drawn | A ferry may run only where there is no bridge |
 | 9.5 | Cliques and independent sets change places | | Three islands that are all joined |
-| 9.5 | A graph can have the shape of its own complement, but only if $n(n-1)/2$ is even | | The ring of five gives a star |
-| 9.6 Isomorphism | Two graphs are the same if a pairing of the dots keeps joined and not joined | A star is not a ring | Pins that move, threads that stay |
+| 9.5 | A graph can have the shape of its own complement, but only if $n(n-1)/2$ is even | | The ring of five gives a pentagram |
+| 9.6 Isomorphism | Two graphs are the same if a pairing of the dots keeps joined and not joined | A pentagram is not a ring | Pins that move, threads that stay |
 | 9.6 | "Exactly when" needs both directions | It is enough that lines go to lines | The ring inside the full five |
 | 9.6 | An invariant is a number that no move of the pins can change. If it differs, the graphs differ | Equal numbers prove that graphs are equal | Six pins, nine threads, three at each pin |
 | 9.6 | The prism has two triangles and $K_{3,3}$ has none | | The three plates |
@@ -67,8 +67,8 @@ The question of the chapter: what is left of a map if one keeps only who is join
 | 9.2 At Most One Line between Two | A quarrel of three brothers | A contest that nobody can win | The numbers 3, 2, 2, 2, 1 add up to twice the number of lines. By chance? |
 | 9.3 The Odd Ones Come in Pairs | A tray with the label "Wrong, but where?" | An order of the council that cannot be done | Some maps come again and again. Who are they? |
 | 9.4 A Shelf of Old Friends | A shelf where boxes have names like people | The last hat does not fit | Ten dots have 45 pairs, and the last box uses 15. What about the other 30? |
-| 9.5 The Map of the Missing Bridges | The thickest book in the room is about what is not there | Bridges that end in the water | The missing lines of a ring are a star. Is it a new map? |
-| 9.6 The Ring and the Star | A fee for each new map | Oliver pays the fee back too early | How does one write a map down if one cannot trust the drawing? |
+| 9.5 The Map of the Missing Bridges | The thickest book in the room is about what is not there | Bridges that end in the water | The missing lines of a ring are a pentagram. Is it a new map? |
+| 9.6 The Ring and the Pentagram | A fee for each new map | Oliver pays the fee back too early | How does one write a map down if one cannot trust the drawing? |
 | 9.7 Two Ways to Keep a Map | The map room must move into a smaller room | The table goes out of the door and down to the harbour | What do hands find out that rules do not say? |
 
 ## The words that a reader can confuse
