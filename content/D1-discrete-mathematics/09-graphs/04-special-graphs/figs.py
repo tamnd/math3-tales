@@ -1,33 +1,35 @@
-"""The seven pictures of D1 9.4: the shelf, four friends, the hats, two sides, the lamps, and the ten watches."""
+"""The eight pictures of D1 9.4: the shelf, four friends, the hats, two sides, the lamps, the ten watches, and the ring of four that is not there."""
 from math import cos, pi, sin
 
 import kit
-from sheet import BLUE, INK, ORANGE, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import PETERSEN, RING5, complete, cube, degrees, path, ring, sides, star
 
 TEXT = {
     'en': dict(
         boxes=['Path', 'Ring', 'Star', 'Complete', 'Two sides', 'Cube', 'Petersen'], feast='feast', red='r', white='w', left='left', right='right', sum='degrees', dot='dots', line='lines', lamp=['one lamp', 'two lamps', 'three lamps'],
-        road=[('The shelf', 'maps that come back'), ('Path, ring, star', 'and the complete graph'), ('The last hat', 'an odd ring says no'),
-              ('Two sides', 'equal sums'), ('Three lamps', 'two copies, twins joined'), ('Petersen', 'try your rule on him')],
+        share='1 is in both', left45='without 1, 2, 3: only 45', second='a second one?',
+        road=[('Ring of 4', 'red, white, red, white: yes'), ('Ring of 5', 'no hat for the fifth: no'), ('Petersen', 'a ring of 5 in it: no')],
         titles=['A shelf with seven boxes and a box for the feast. Alice points at a name, Oliver holds a hat, and the cat sits on the floor',
                 'A path, a ring, a star and a complete graph with five dots each',
                 'A ring of four with the hats r, w, r, w. A ring of five with r, w, r, w and a question mark',
                 'Three dots on the left, four on the right, all twelve lines between them. The degrees are 4 on the left and 3 on the right',
                 'The dots 0 and 1 with a line, the square of 00, 01, 10, 11, and the cube of the eight signals. The lines between the twins are orange',
                 'The ten pairs from 1 to 5 as dots, five outside and five inside, with fifteen lines. A ring of five is orange',
-                'Six steps from the shelf to the graph of Petersen']),
+                'The watches 12 and 13 are both joined to 45. Below stands a question mark with dashed lines to both',
+                'Three boxes. A ring of 4 can wear the hats, a ring of 5 cannot, and Petersen cannot, for there is a ring of 5 in it']),
     'vi': dict(
-        boxes=['Đường Đi', 'Vòng', 'Ngôi Sao', 'Đầy Đủ', 'Hai Phía', 'Khối Vuông', 'Petersen'], feast='hội hè', red='đ', white='t', left='trái', right='phải', sum='bậc', dot='chấm', line='đường', lamp=['một ngọn đèn', 'hai ngọn đèn', 'ba ngọn đèn'],
-        road=[('Cái kệ', 'những bản đồ cứ quay lại'), ('Đường, vòng, sao', 'và đồ thị đầy đủ'), ('Mũ cuối cùng', 'vòng lẻ thì không được'),
-              ('Hai phía', 'hai tổng bằng nhau'), ('Ba ngọn đèn', 'hai bản sao, nối sinh đôi'), ('Petersen', 'đem quy tắc ra thử')],
+        boxes=['Đường Đi', 'Vòng', 'Ngôi Sao', 'Đầy Đủ', 'Hai Phía', 'Lập Phương', 'Petersen'], feast='hội hè', red='đ', white='t', left='trái', right='phải', sum='bậc', dot='chấm', line='đường', lamp=['một ngọn đèn', 'hai ngọn đèn', 'ba ngọn đèn'],
+        share='1 có ở cả hai', left45='không có 1, 2, 3: chỉ còn 45', second='thêm một phiên?',
+        road=[('Vòng 4 chấm', 'đỏ, trắng, đỏ, trắng: được'), ('Vòng 5 chấm', 'chấm thứ năm: không được'), ('Petersen', 'có vòng 5: không được')],
         titles=['Cái kệ với bảy hộp và một hộp đồ hội hè. Alice chỉ vào một cái tên, Oliver cầm mũ, con mèo ngồi dưới sàn',
                 'Đường đi, vòng, ngôi sao và đồ thị đầy đủ, mỗi đồ thị có năm chấm',
                 'Vòng bốn chấm với các mũ đ, t, đ, t. Vòng năm chấm với đ, t, đ, t và một dấu hỏi',
                 'Ba chấm bên trái, bốn chấm bên phải, đủ mười hai đường ở giữa. Bậc bên trái là 4, bên phải là 3',
                 'Hai chấm 0 và 1 với một đường, hình vuông 00, 01, 10, 11, và khối lập phương của tám tín hiệu. Đường nối các chấm sinh đôi màu cam',
                 'Mười cặp lấy từ 1 đến 5 là các chấm, năm chấm ngoài và năm chấm trong, có mười lăm đường. Một vòng năm chấm màu cam',
-                'Sáu bước từ cái kệ đến đồ thị Petersen']),
+                'Phiên 12 và phiên 13 đều nối với 45. Phía dưới là một dấu hỏi với đường đứt nét đến cả hai',
+                'Ba ô. Vòng 4 chấm đội được mũ, vòng 5 chấm không đội được, Petersen không đội được vì trong đó có vòng 5 chấm']),
 }
 RED, WOOD, STRAW = '#c2410c', '#a87b4f', '#e9d9bd'
 
@@ -49,7 +51,7 @@ def shelf(t, num):
         x = 20 + 83 * i
         s.rect(x, 44, 79, 74, STRAW if i < 7 else '#d9c3a8', INK, 1.5, r=3)
         s.rect(x - 1, 72, 81, 24, '#fff', INK, 1, r=2)
-        s.text(x + 39.5, 89, name, size=14)
+        s.text(x + 39.5, 89, name, size=14 if len(name) < 10 else 12.5)
     s.rect(14, 316, 672, 6, WOOD)
     s.add(kit.person('alice', 470, 316, 1.35, 1, 62), kit.person('oliver', 210, 316, 1.35, 1, 24), kit.cat(330, 316, 1.1))
     hat(s, 268, 212, 'red', '')
@@ -142,14 +144,33 @@ def watches(t, num):
     return s
 
 
+def nofour(t, num):
+    """12 and 13 have one common neighbour. A ring of four would need two."""
+    assert [v for v in PETERSEN[0] if not set(v) & set('123')] == ['45']
+    s = Sheet(700, 250)
+    at = {'12': (230, 125), '13': (430, 125), '45': (330, 45)}
+    for v in ('12', '13'):
+        s.line(*at[v], *at['45'], INK, 3)
+        s.line(*at[v], 330, 205, GREY, 2.5, '6 8')
+    for v, (x, y) in at.items():
+        s.dot(x, y, BLUE, 17, v)
+    s.dot(330, 205, '#fff', 17)
+    s.ring(330, 205, 17, colour=GREY, width=2, dash='')
+    s.text(330, 212, '?', size=20, bold=True)
+    s.text(330, 131, t['share'])
+    s.text(362, 40, t['left45'], at='start')
+    s.text(362, 220, t['second'], at='start')
+    return s
+
+
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((shelf, four, hats, twosides, lamps, watches, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((shelf, four, hats, twosides, lamps, watches, nofour, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 
