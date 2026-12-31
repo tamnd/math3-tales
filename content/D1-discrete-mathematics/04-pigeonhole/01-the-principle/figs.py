@@ -21,15 +21,15 @@ TEXT = {
     'vi': dict(
         rule=('Mỗi ô chuồng', 'không được', 'quá một con.'), attempt='Lần {}', wall='trong tường: nhiều nhất 9', birds='bồ câu: 10', cap='không ở trong ô',
         ways=['một ô có hai', 'ba ô có hai', 'một ô có ba', 'mười con một ô'], full='cặp đủ đôi', six='sáu số', five='năm số',
-        road=[('Đếm số vật', 'mười con bồ câu'), ('Đếm số ô', 'chín ô chuồng'), ('Kiểm tra hai điều', 'vật nhiều hơn, đều ở trong ô'),
-              ('Có ô bị chung', 'ít nhất hai vật'), ('Là ô nào?', 'nguyên lý không nói'), ('Những ô khác', 'tháng, cặp số, sợi tóc')],
+        road=[('Đếm số vật', 'mười con bồ câu'), ('Đếm số ô', 'chín ô chuồng'), ('Kiểm tra hai điều', 'nhiều hơn, đều trong ô'),
+              ('Có ô phải ở chung', 'ít nhất hai vật'), ('Là ô nào?', 'nguyên lý không nói'), ('Những ô khác', 'tháng, cặp số, sợi tóc')],
         titles=['Ông Gurrisk đứng cạnh bức tường gỗ có chín ô chuồng, đánh số từ 1 đến 9. Mười chú bồ câu có tên đậu trên lan can, và lá thư viết: mỗi ô chuồng không được quá một con',
                 'Năm bức tường nhỏ ghi số bồ câu trong từng ô. Lần nào cũng có ít nhất một ô chứa hai con trở lên',
                 'Chín ô, mỗi ô nhiều nhất một con, thì có nhiều nhất chín con. Con thứ mười không có ô riêng',
                 'Mỗi ô trong chín ô có một con bồ câu. Oliver đứng cạnh tường và con thứ mười, Juno, đậu trên mũ cậu',
                 'Bốn bức tường với mười con bồ câu: một ô có hai con, ba ô có hai con, một ô có ba con, và cả mười con trong một ô',
                 'Các số từ 1 đến 10 xếp thành năm cặp. Với 1, 3, 4, 6, 8 và 10 thì cặp 3 và 4 đủ đôi. Với 1, 3, 5, 7 và 9 thì không cặp nào đủ đôi',
-                'Sáu khung: đếm số vật, đếm số ô, kiểm tra hai điều, có ô bị chung, nguyên lý không nói ô nào, những ô khác']),
+                'Sáu khung: đếm số vật, đếm số ô, kiểm tra hai điều, có ô phải ở chung, nguyên lý không nói ô nào, những ô khác']),
 }
 
 

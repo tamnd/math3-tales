@@ -5,7 +5,7 @@ quote: "I have counted them three times, and I am sorry to report that the pigeo
 by: "Gurrisk, postmaster of the pigeons, in a letter to the Head Office"
 ---
 
-Until that Thursday, Alice and Oliver had only ever counted things that lay in front of them, and so nobody had warned them about the pigeon house.
+Until that Thursday, Alice and Oliver had believed that one must look at things in order to count them. Then they climbed up to the pigeon house.
 
 It stands on the smallest island of the Archipelago, at the top of forty steps, and it belongs to the post. It is a wooden wall with nine round holes in three rows of three, numbered from 1 to 9, and behind each hole is a small room with straw. The pigeons that carry the letters sleep there. Gurrisk, who looks after them, is a small and gentle man with crumbs in all his pockets. The punctual pigeons are fed from his left pocket and the late ones from his right, and he takes care that the crumbs are the same, so that nobody is hurt.
 
@@ -49,11 +49,11 @@ So there are at most nine pigeons in the wall. But ten went in. The sum of the h
 
 This is called the **pigeonhole principle**. If more things are put into holes than there are holes, then some hole gets at least two of the things.
 
-It looks like something that a pigeon could have thought of. But notice what Alice did not need. She did not need the plan, or the ladder, or the names. Her sum speaks about the five attempts that failed, and also about all those that nobody had made yet. How many are there? Each pigeon can go to any of nine holes, and in Chapter 1 we multiplied such choices, so ten pigeons can go to bed in
+It looks like something that a pigeon could have thought of. But notice that Alice did not need to know the plan. Her sum speaks about the five attempts that failed, and also about all those that nobody had made yet. How many are there? We want to know which pigeon is where, and holes may be shared. So each pigeon can go to any of nine holes. In Chapter 1 we multiplied such choices, so ten pigeons can go to bed in
 
 $$9^{10}=3\,486\,784\,401$$
 
-ways. At one attempt a minute, day and night, Oliver would have been busy for more than $6600$ years. One line of addition settled them all.
+ways. At one attempt a minute, day and night, Oliver would have been busy for more than $6600$ years. Alice's line of addition speaks about all of them.
 
 ## The tenth pigeon finds a way out
 
@@ -74,10 +74,10 @@ He had not counted his cap. Alice wrote this on the back of the letter:
 | "Then who is sitting on your cap
 |     And finishing my bun?"
 |
-| You may count caps and chimney pots
-|     As holes, and then, it's true,
-| All ten of them can sleep alone,
-|     And one can see the view.
+| "If caps are holes," said Alice then,
+|     "You have ten holes, it's true,
+| And all the birds can sleep alone,
+|     And one can see the view."
 :::
 
 The principle had not been broken. It speaks about ten pigeons that are all *in holes*, and Juno was in none.
@@ -97,13 +97,15 @@ Juno was carried in, and hole 6 now had two pigeons. Gurrisk asked whether he mi
 | That only one hole is shared | No. In attempt 4 there were five |
 | That nobody sits three to a hole | No. In attempt 5 hole 7 had three |
 | That no hole is empty | No. In attempt 4 four holes were empty |
-| That some hole has at least two pigeons | Yes, on every evening |
+| That some hole has at least two pigeons | Yes, on every evening with all ten in the wall |
 
-It is as if somebody told you that there is a coin in one of your coats, and would not say in which. A sentence of this kind is called a statement of **existence**: the thing is there, and how to find it is another question. Sometimes this is all that one can know, and often it is enough.
+It is as if somebody told you that there is a coin in one of your coats, and would not say in which. A sentence of this kind is called a statement of **existence**: the thing is there, and how to find it is another question. Often this is enough.
 
 ![Figure 5. Four ways to put ten pigeons into nine holes. The principle is true in all four, and it does not tell them apart.](figs/05-en.svg)
 
-The principle can also be read from the back. If somebody writes from another island that all his pigeons are at home and no two of them share, then he has at most as many pigeons as holes. We know this without a visit, for with more pigeons two of them would share. A rule that never sends two different things to the same place is called **injective**. From ten things to nine places there is no injective rule, and that is the whole reason why the Head Office could not be obeyed.
+The principle also works in the other direction. Suppose that somebody on another island writes a letter: all his pigeons are in their holes, and no two of them share one. How many pigeons does he have? At most as many as he has holes, for with more pigeons two of them would share. We know this without a visit.
+
+There is a word for such an order. A rule that gives each thing a place, and never gives two different things the same place, is called **injective**. The Head Office had asked for an injective rule from ten pigeons to nine holes. There is none, so nobody could obey.
 
 ## Holes without straw
 
@@ -111,11 +113,11 @@ A hole need not be made of wood. Take thirteen people and ask each one for the m
 
 Here the holes were ready to use. Often one has to make them. Gurrisk's pigeons wear rings with the numbers from 1 to 10, one number each, and six of the ten fly in the morning. He had noticed that two of the six always had neighbouring numbers, such as 3 and 4, and he took it for friendship.
 
-Alice put the ten numbers into five pairs: 1 with 2, 3 with 4, 5 with 6, 7 with 8, and 9 with 10. These are the holes. Six numbers go into five pairs, so one pair gets two of them, and the two numbers of a pair are neighbours.
+Alice wanted holes in which only neighbours meet. So she put the ten numbers into five pairs: 1 with 2, 3 with 4, 5 with 6, 7 with 8, and 9 with 10. These are the holes. Six numbers go into five pairs, so one pair gets two of them, and the two numbers of a pair are neighbours.
 
 ![Figure 6. Five pairs are five holes. Above, six numbers are chosen, and one pair is full. Below, five numbers are chosen, and no pair has to be full.](figs/06-en.svg)
 
-Six is needed. With five numbers one can avoid it, for example with 1, 3, 5, 7 and 9. This has to be shown separately, because the principle promises something for six and is silent about five. An example settles it.
+Six is needed. With five numbers one can avoid it, for example with 1, 3, 5, 7 and 9. This has to be shown separately, because the principle promises something for six and is silent about five. One example is enough.
 
 So each use of the principle has the same three questions.
 
@@ -147,8 +149,8 @@ It was dark when Gurrisk sat down to answer the letter. He was afraid of soundin
 | If no hole held a second bird,
 |     There would be nine in all.
 |
-| So somewhere two are sharing straw.
-|     I need not look to swear.
+| So somewhere two are sharing straw,
+|     Although I can't say where.
 | It's not the birds who are to blame:
 |     One hole is just not there.
 |
@@ -168,9 +170,9 @@ The Head Office did not send a saw. It sent a timetable. On Saturday was the gre
 >
 > **For maps.** Let $A$ and $B$ be finite sets with $\lvert A\rvert>\lvert B\rvert$, and let $f\colon A\to B$ be a map. Then there are $a\ne a'$ in $A$ with $f(a)=f(a')$.
 >
-> **From the back.** If $f\colon A\to B$ is injective, then $\lvert A\rvert\le\lvert B\rvert$.
+> **The other direction.** If $f\colon A\to B$ is injective, then $\lvert A\rvert\le\lvert B\rvert$.
 
-How to read the signs: $\lvert A\rvert$ is the number of things in the set $A$. A map $f\colon A\to B$ is a rule that sends each thing of $A$ to one place in $B$, so $f(a)$ is the hole of the pigeon $a$. The dash in $a'$ only makes a second name. Injective means that different things go to different places.
+How to read the signs: a set is a collection of things, and it is finite if one can count them to the end. $\lvert A\rvert$ is the number of things in the finite set $A$. A map $f\colon A\to B$ is a rule that sends each thing of $A$ to one place in $B$, so $f(a)$ is the hole of the pigeon $a$. The dash in $a'$ only makes a second name. Injective means that different things go to different places.
 
 ## Alice's notebook
 
@@ -195,6 +197,6 @@ How to read the signs: $\lvert A\rvert$ is the number of things in the set $A$. 
 
 ## History notes
 
-**Hairs and gold coins.** The principle is older than its name. In 1622 Jean Leurechon published a book of mathematical statements at Pont-à-Mousson. On its second page he says in Latin that two men must have the same number of hairs, and that it is the same with gold pieces and similar things. Two years later the sentence came back in a French book of mathematical games, and this time the reason stood beside it. The first known use in mathematics came in 1842, when Peter Gustav Lejeune Dirichlet used it for fractions that come close to a given number. In many languages the principle still has his name.
+**Hairs and gold coins.** The principle is older than its name. In 1622 Jean Leurechon published a book of mathematical statements at Pont-à-Mousson. On its second page he says in Latin that two men must have the same number of hairs, and that it is the same with gold pieces and similar things. Two years later the sentence came back in a French book of mathematical games, with explanations that use the principle. In 1842 Peter Gustav Lejeune Dirichlet used it in a proof about fractions that come close to a given number. In many languages the principle still has his name.
 
 *Source: Mathematical Garden, "Finite Sets and their Cardinalities" (2020), section on the pigeonhole principle, which cites Benoît Rittaud and Albrecht Heeffer, The Mathematical Intelligencer 36 (2014), 27 to 29.*
