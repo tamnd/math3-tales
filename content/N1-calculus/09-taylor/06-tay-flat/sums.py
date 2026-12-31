@@ -41,6 +41,8 @@ if __name__ == '__main__':
     # heights
     assert round(floor(2), 2) == .78 and round(floor(1), 3) == .368 and round(1000 * floor(.5)) == 18
     assert round(1000 * floor(.3), 3) == .015 and f'{floor(.2):.1e}' == '1.4e-11' and f'{floor(.1):.0e}' == '4e-44'
+    # one divided by e^25 at two metres
+    assert len(str(int(exp(25)))) == 11 and abs(floor(.2) * exp(25) - 1) < 1e-9
     # shares of the powers
     share = lambda x, n: floor(x) / x**n
     print([[f'{share(x, n):.2g}' for n in (2, 4, 10)] for x in (.5, .3, .2, .1)])

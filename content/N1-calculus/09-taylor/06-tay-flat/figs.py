@@ -15,10 +15,10 @@ TEXT = {
                      ('Polynomial', ('it ends at zero:', 'all is known')), ('Horn and wave', ('it goes to zero:', 'all is known too')), ('Floor', ('it stays: the scrap', 'does not know it'))],
                title6='From one point come the copies, then the remainder, and there the way has three ends'),
     'vi': dict(copy='bản chép', floor='mặt sàn', middle='giữa phòng', title1='Mặt sàn dài 40 mét. Ở hai bức tường nó cao 78 xentimét, quanh điểm giữa trông như nằm ngang',
-               title2='Các đường x bình phương, x mũ bốn và mặt sàn với x từ 0 đến 1', copies='số thứ tự n của bản chép', mistake='phần sai của bản chép', horn='chiếc loa', title3='Phần sai của các bản chép T0 đến T9. Với chiếc loa nó dần về không, với mặt sàn nó đứng ở 0,37',
+               title2='Các đường x bình phương, x mũ bốn và mặt sàn với x từ 0 đến 1', copies='số thứ tự n của bản chép', mistake='phần sai của bản chép', horn='chiếc loa', title3='Phần sai của các bản chép T0 đến T9. Với chiếc loa nó dần về 0, với mặt sàn nó đứng ở 0,37',
                both='loa và sàn', copy4='T₃ của cả hai', title4='Đường e mũ x và đường e mũ x cộng mặt sàn từ âm 1,5 đến 1,2, cùng bản chép chung T3', ramp='phẳng, rồi lên dốc', hill='phẳng, một ngọn đồi, phẳng', title5='Một đường nằm ngang chuyển thành lối dốc, và một ngọn đồi có đồng bằng ở hai bên',
                road=[('Một điểm', ('độ cao, độ dốc, độ uốn,', 'và cứ thế tiếp')), ('Bản chép', ('thêm một số,', 'thêm một mảnh')), ('Phần dư', ('khoảng còn lại giữa', 'bản chép và đường cong')),
-                     ('Đa thức', ('phần dư hết hẳn:', 'biết tất cả')), ('Loa và sóng', ('phần dư dần về không:', 'cũng biết tất cả')), ('Mặt sàn', ('phần dư đứng yên:', 'mẩu giấy không hay'))],
+                     ('Đa thức', ('phần dư hết hẳn:', 'biết tất cả')), ('Loa và sóng', ('phần dư dần về 0:', 'cũng biết tất cả')), ('Mặt sàn', ('phần dư đứng yên:', 'mẩu giấy không cho biết'))],
                title6='Từ một điểm có các bản chép, rồi tới phần dư, và từ đó có ba ngả'),
 }
 WOOD = '#e4c79a'
@@ -74,8 +74,9 @@ def draw(lang, t, num):
         u = p(x, 0)[0]
         s.line(u, 250, u, 257, GREY, 1.5)
         s.text(u, 275, f'{num(abs(10 * x))} m' if x else t['middle'], GREY, size=14)
-    s.text(640, 80, '78 cm', at='end', size=15)
-    s.text(494, p(1, floor(1))[1] - 6, '37 cm', at='end', size=15)
+    for x, u in ((1, 500), (2, 634)):
+        s.size(u, p(0, floor((u - 350) / 150))[1] + 3, u, 215, '')
+        s.text(u + 9 if x == 1 else u - 9, 190 if x == 1 else 170, '37 cm' if x == 1 else '78 cm', at='start' if x == 1 else 'end', size=15)
     s.dot(350, 215, ORANGE, 5)
     s.save('01', lang, t['title1'])
 
