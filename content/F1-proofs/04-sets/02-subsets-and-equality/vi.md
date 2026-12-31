@@ -1,255 +1,181 @@
 ---
 title: Chiếc hộp trong chiếc hộp
+form: 2
+quote: "Tôi kêu lách cách thì đã sao? Thử nằm ở một nơi mà danh sách nơi ấy không có tên mình xem."
+by: "Chiếc cúc của một cái áo khoác xanh"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cánh cổng thứ tư là cửa sau của một ngôi nhà chín tầng, và nó không mở được, vì đồ đạc người ta gửi suốt năm mươi năm nằm chất đống ngay trước cửa. Đến sáu giờ chiều thứ Bảy, vật nào cũng phải nằm trong một chiếc hộp, và hộp nào cũng phải có tên trong một danh sách. Hôm thứ Hai, Oliver, Alice và cô Quonna, người đóng hộp, đã dọn gần xong tầng 9. Chiếc hộp có sáu cái đồng hồ là chiếc to nhất từ đầu tuần đến giờ, và chiếc hộp rỗng nằm trong đó. Bây giờ là chín giờ tối, và có người gõ cửa.
+Từ bữa sáng, chiếc áo khoác của Oliver khép lại được là nhờ một chiếc cúc và nhờ phép lịch sự. Chiếc cúc thứ hai đã nhảy đi đâu mất, chưa thấy về. Cho nên khi trong chiếc rương cạnh cửa có vật gì nho nhỏ kêu lách cách, cậu đoán ngay được là ai.
+
+Bà Quonna lấy danh sách của rương ra xem. Một đồng hồ, một chiếc đèn, một hộp thiếc nhỏ: ba món, không có cúc. Rồi bà làm đúng việc mà điều 1 cho phép. Bà hỏi rương có cúc không, và rương đáp là không.
+
+Oliver áp tai vào nắp, bà Quonna lắc rương. Cách, cách, cách. Có ai trong ấy bảo là có.
+
+Không bên nào nói dối cả. Sao lại thế được?
+
+## Hai cách cất một chiếc cúc
+
+Họ mở nắp rương. Đây là đồng hồ, đây là đèn, và đây là hộp thiếc. Alice mở hộp thiếc ra, trong đó có chiếc cúc và một cây kim. Chắc cây kim cũng đang đi tìm cái áo ấy.
+
+Bây giờ thì rõ rồi. Cúc ở trong hộp thiếc, hộp thiếc ở trong rương. Trong lời nói hằng ngày, chữ "trong" chui qua được mọi cái nắp. Chiếc cúc vì thế ở trong hộp thiếc, trong rương, trong nhà, và trong cả vương quốc nữa. Còn dấu $\in$ ở câu chuyện 4.1 thì không chui qua nắp. Dấu ấy hỏi về đồ của *chính* chiếc hộp này, mà hộp thiếc đậy nắp thì tính là một món. Gọi hộp thiếc là $T$, chiếc rương là $C$, ta có
+
+$$
+\begin{gathered}
+T=\{\text{cúc},\ \text{kim}\}\qquad C=\{\text{đồng hồ},\ \text{đèn},\ T\}\\
+\text{cúc}\in T,\qquad T\in C,\qquad\text{cúc}\notin C
+\end{gathered}
+$$
+
+![Hình 1. Cúc ở trong hộp thiếc, hộp thiếc ở trong rương. Danh sách của rương chỉ ghi ba món.](figs/01-vi.svg)
+
+Bà Quonna còn một cách xếp nữa, dành cho những khách thích nhìn thấy cúc của mình. Bà dốc đồ trong hộp thiếc ra rương rồi cất hộp thiếc đi. Bây giờ trong rương có bốn món: đồng hồ, đèn, cúc và kim. Alice gọi chiếc rương lúc này là $D$.
+
+![Hình 2. Bên trái, hộp thiếc là một món trong rương. Bên phải, đồ của hộp thiếc nằm trong rương, còn hộp thiếc đã cất đi.](figs/02-vi.svg)
+
+Cả hai lần đều có thể nói: "Đồ trong hộp thiếc đang ở trong rương." Nhưng hỏi cho chính xác thì hai lần trả lời ngược nhau:
+
+| Câu hỏi | $C$, hộp thiếc đậy nắp | $D$, hộp thiếc đã dốc ra |
+|---|---|---|
+| Cúc có trong rương không? | Không | Có |
+| Hộp thiếc có trong rương, như một món, không? | Có | Không |
+| Có phải món nào của hộp thiếc cũng là món của rương không? | Không | Có |
+
+Câu cuối là câu hỏi mới. Câu này hỏi một lượt về tất cả các món của một hộp: có tìm thấy đủ cả ở hộp kia không? Nếu đủ, tập hợp thứ nhất là **tập con** của tập hợp thứ hai, hay là một phần của tập hợp ấy, và ta viết $T\subseteq D$. (Sách ở trường thường viết là $T\subset D$.) Khi hộp thiếc đậy nắp thì không được như thế, ta viết $T\not\subseteq C$: cúc thuộc $T$, nhưng cúc không phải là một trong ba món của $C$.
+
+Vậy bên trái dấu $\in$ là một món đồ, còn bên trái dấu $\subseteq$ là một chiếc hộp, và ta tìm từng món của nó ở hộp bên phải. Có khi nào cả hai cùng đúng không? Có, nếu cất một vật hai lần, một lần để rời, một lần trong hộp nhỏ. Tập hợp $\{1,\{1\}\}$ có hai phần tử: số $1$ và hộp nhỏ $\{1\}$. Vậy $\{1\}$ là một phần tử. Nó cũng là một tập con, vì món duy nhất của nó là số $1$, mà số $1$ còn nằm rời ở đó nữa.
+
+![Hình 3. Hộp lớn đựng một số 1 để rời và một hộp nhỏ có số 1 bên trong. Hộp nhỏ là một phần tử. Nhờ số 1 để rời, nó còn là một tập con.](figs/03-vi.svg)
+
+::: {.verse}
+**Lời chiếc cúc**
+
+| Tôi nằm trong hộp thiếc con,
+|     Hộp trong rương, nắp vẫn còn kín hơi.
+| Hỏi rương, rương chẳng nhắc tôi:
+|     Đồng hồ, đèn, hộp, thế thôi, hết lời.
+| Đổ tôi ra, cất hộp rồi,
+|     Hỏi rương, rương bảo: "Trong tôi có mà!"
+| Cúc này vẫn cúc hôm qua,
+|     Chỉ vì bỏ nắp, hóa ra khác lời.
 :::
 
-Bà ấy đã sống ba mươi năm không có cái thìa cà phê, và bà rất kiên nhẫn.
+## Làm sao biết chắc là tập con
 
-"Tôi khuấy bằng bút chì," bà khách cầm đèn lồng nói. "Tôi khuấy bằng chìa khóa. Mười năm nay thì tôi thôi không khuấy nữa. Thế là đường nằm lại dưới đáy, và lúc nào mình cũng còn một thứ để mong." Bà giơ tấm vé ra. *Một thìa cà phê. Gửi đến mai.* Đúng là chữ của ông Loxenn, chỉ có điều trẻ hơn ba mươi tuổi và vội hơn. "Trên thị trấn họ bảo nhà này sắp đóng cửa."
+Hộp thiếc có hai món thì chỉ cần nhìn. Nhưng trên kệ ngoài hành lang có hộp $S$ đựng mọi bội của $6$, và bên cạnh là hộp $E$ đựng mọi số chẵn. $S$ có phải là tập con của $E$ không?
 
-"Nó ở đây," ông Loxenn nói. "Tôi nhớ bà mà. Hôm ấy mưa đá."
+Oliver lấy ra $6$, $12$, $-18$ và $600$. Số nào cũng chẵn. Cậu sắp viết chữ "có" thì nhìn lại xem trong hộp còn bao nhiêu số, và trông cứ như chưa ai lấy ra số nào.
 
-Cô Quonna đã mang các danh sách trong ngày ra. Cô trải cả mười một tờ lên bậc thang rồi rà từng tờ bằng đầu bút chì, một lượt từ trên xuống, một lượt từ dưới lên.
+Bốn số chưa phải là tất cả, biết đâu số lấy ra ngày mai lại lẻ. Alice làm cách khác. Cô nhắm mắt và lấy từ $S$ ra một số $n$ *bất kì*. Cô không biết đó là số nào. Cô chỉ biết một điều, vì số ấy ở hộp này mà ra: nó bằng $6$ nhân với một số nguyên $k$ nào đó. Thế là đủ, vì khi ấy
 
-"Không có cái thìa cà phê nào," cô nói.
+$$n=6k=2\cdot(3k)$$
 
-"Nó ở trong tráp thiếc," ông Loxenn nói. "Cái tráp có bông hồng trên nắp ấy."
+mà gấp đôi một số nguyên thì là số chẵn. Cô không dùng đến điều gì riêng của số mình cầm. Ai lấy ra số khác cũng đọc lại được y nguyên những lời ấy. Vậy $S\subseteq E$, và đây là một chứng minh cho cả hộp.
 
-"Thế cái tráp ở đâu?"
+![Hình 4. Các bội của 6 giữa những số chẵn từ -12 đến 24. Hình chỉ vẽ được bảy bội. Lập luận với 6k thì đúng cho tất cả, kể cả các bội nhỏ hơn 0.](figs/04-vi.svg)
 
-"Tôi đưa cô lúc ăn súp. Cô bỏ nó vào hộp đồng hồ để chèn cho khỏi lục cục."
+Theo chiều ngược lại, một số thôi cũng đủ làm hỏng chuyện. Số $4$ thuộc $E$ nhưng không thuộc $S$, vì $4$ nằm giữa $0$ và $6$, mà ở quãng ấy không có bội nào của $6$. Vậy $E\not\subseteq S$. Tập con không phải là cả hộp thì gọi là **tập con thực sự**: $S\subsetneq E$.
 
-Cô Quonna cầm danh sách của chiếc hộp to lên, đọc: "*Sáu cái đồng hồ. Chiếc hộp rỗng. Một cái tráp có bông hồng.*" Cô ngẩng lên. "Trong hộp to không có cái thìa cà phê nào."
+| Điều muốn nói | Muốn chứng tỏ là đúng | Muốn chứng tỏ là sai |
+|---|---|---|
+| $A\subseteq B$ | Lấy một phần tử bất kì của $A$ rồi nêu lí do nó thuộc $B$ | Đưa ra một phần tử thuộc $A$ mà không thuộc $B$ |
+| $A=B$ | Chứng tỏ $A\subseteq B$ và cả $B\subseteq A$ | Đưa ra một phần tử chỉ thuộc một trong hai tập hợp |
 
-Ông Loxenn đi đến chỗ hộp to, dang hai tay ôm lấy nó mà lắc. Sáu cái đồng hồ lên tiếng phản đối. Rồi có cái gì đó kêu, mảnh và trong: *keng*.
+Các hộp số của 4.1 cũng nối nhau như thế, hộp trước là tập con của hộp sau. Ở mỗi bước đều có một số mới làm chứng rằng hộp đã lớn thêm:
 
-"Trong hộp to *có* một cái thìa cà phê," ông Loxenn nói.
+$$\mathbb N\subsetneq\mathbb Z\subsetneq\mathbb Q\subsetneq\mathbb R$$
 
-Hai người nhìn nhau, và nhìn là biết người nào cũng sẵn sàng thề là mình đúng.
+![Hình 5. Mỗi hộp là tập con của hộp tiếp theo. Con số nằm ngoài mỗi vòng cho thấy hộp tiếp theo lớn hơn.](figs/05-vi.svg)
 
-"Tối mai tôi quay lại," bà khách cầm đèn lồng nói. "Tôi quen với ngày mai rồi."
+Tập con của một tập con vẫn là tập con. Nếu $A\subseteq B$ và $B\subseteq C$ thì $A\subseteq C$: phần tử của $A$ thuộc $B$, đã thuộc $B$ thì thuộc $C$. Với dấu $\in$ thì không bắc cầu được như thế, và chiếc cúc đứng ra làm chứng. Cúc ở trong hộp thiếc, hộp thiếc ở trong rương $C$, vậy mà cúc không phải là một món của $C$.
 
-![Hình 1. Chín giờ tối thứ Hai. Danh sách bảo không, chiếc hộp bảo keng.](figs/1-kling.svg)
+## Lấy được gì từ một chiếc hộp rỗng?
 
-## Tầng 8
+Bà Quonna đặt chiếc hộp dẹt màu xám trong tủ bếp cạnh rương rồi ghi: "Một phần của rương". Oliver phản đối. Trong hộp chẳng có gì, thì làm sao là một phần của cái gì được.
 
-Sáng thứ Ba, trên cầu thang có một tấm biển mới. Chủ mới gửi nó theo chuyến thư sớm. HỘP NÀO BÊN TRONG CŨNG NHỎ HƠN. Vừa leo cầu thang họ vừa nghĩ về câu ấy, và không ai tìm ra nó sai ở đâu.
+"Vậy cậu chỉ ra chỗ tôi sai đi," bà Quonna nói. Muốn thế, cậu phải đưa ra một món có trong hộp xám mà không có trong rương. Oliver thò tay vào đến cổ tay. (Hộp chỉ sâu có thế.) Cậu sờ đủ bốn góc, rồi rút ra bàn tay của mình.
 
-Tầng 8 là tầng của những thứ nhỏ. Ở đó có tráp, có hòm con, có hộp xì gà, có bao diêm đựng đúng một cái răng, có bao kính và bao sáo, và cái nào cũng đầy, vì ông Loxenn đâu có giữ hộp nào mà không để làm gì.
+Chẳng có gì mà đưa. "Mỗi món trong hộp xám đều có trong rương" là câu nói về không món nào cả. Câu ấy chỉ sai khi có một món của hộp xám bị thiếu trong rương, mà món như thế thì không có. Vậy câu ấy đúng, với chiếc rương này và với mọi hộp khác:
 
-"Ít cũng hai trăm cái," người đánh xe đứng ở cửa nói. "Một chuyến tôi chở được bốn mươi hộp. Nếu là hộp. Bao diêm thì tôi không chở. Con ngựa nó ngượng."
+$$\varnothing\subseteq A\qquad\text{với mọi tập hợp }A$$
 
-"Vậy thì hộp nhỏ cho vào hộp lớn," cô Quonna nói.
+Còn $\varnothing\in A$ chỉ đúng khi có người đã đặt một chiếc hộp rỗng vào $A$. Trong rương thì không có.
 
-Oliver cầm một hộp xì gà đặt vào một chiếc hộp lớn. Alice cầm một hộp khác, mở nắp ra và trút hết những gì bên trong vào chính chiếc hộp lớn ấy: năm viên bi và một cái còi.
+![Hình 6. Muốn bác lời bà Quonna, Oliver phải lấy được một món trong hộp xám. Tay cậu chẳng có gì.](figs/06-vi.svg)
 
-"Em làm gì thế?" "Anh làm gì thế?" hai anh em hỏi cùng một lúc.
+## Một lượt đi, một lượt về
 
-"Anh cho cái hộp vào," Oliver nói.
+Khi nào hai chiếc hộp là cùng một tập hợp? Khi mỗi món ở hộp này đều có ở hộp kia, *và* ngược lại. Đó là hai việc. Oliver viết một danh sách mới cho chiếc rương $D$: đồng hồ, đèn, cúc. Cậu dò từng dòng, cả ba món đều có trong rương, và cậu bảo thế là khớp. Đó mới là việc thứ nhất. Để nhắc việc thứ hai, bà Quonna giơ cây kim lên và nhìn cậu qua lỗ kim.
 
-"Em cũng thế," Alice nói.
+Làm với số cũng dễ quên việc thứ hai y như vậy. Lấy tập hợp $L=\{x\in\mathbb R\mid x^2<4\}$ và khoảng $(-3;3)$. Nếu $x^2$ nhỏ hơn $4$ thì cũng nhỏ hơn $9$, nên $x$ nằm giữa $-3$ và $3$. Điều đó đúng, nhưng chỉ cho biết $L\subseteq(-3;3)$. Ở lượt về, số $2{,}5$ bị rớt lại. Nó nằm trong khoảng ấy, mà bình phương của nó là $6{,}25$.
 
-Cô Quonna đứng giữa hai người, bút chì lơ lửng trên giấy. Phần Oliver cô viết một dòng. *Một hộp xì gà.* Phần Alice cô cần sáu dòng, năm viên bi và một cái còi, còn chính cái hộp xì gà thì vẫn ở trong tay Alice và không có mặt trong danh sách.
+![Hình 7. Tập hợp L là tập con thực sự của khoảng từ -3 đến 3. Số 2,5 cho thấy điều đó.](figs/07-vi.svg)
 
-"Thế này thì cô chịu không ghi được," cô nói. "Phải chọn một trong hai kiểu thôi."
+Khoảng đúng là $(-2;2)$, và lần này cả hai lượt đều trót lọt. Nếu $x$ nằm giữa $-2$ và $2$ thì $x$ cách số $0$ chưa đến $2$, nên bình phương nhỏ hơn $4$. Vậy $(-2;2)\subseteq L$. Chiều kia thì hỏi về một số *không* nằm ở đó sẽ dễ hơn. Số ấy cách số $0$ ít nhất là $2$, nên bình phương ít nhất là $4$, và nó không thuộc $L$. Vậy mọi số của $L$ đều phải nằm giữa $-2$ và $2$, tức là $L=(-2;2)$.
 
-Chuyện này thì phải ngồi xuống cầu thang mà nghĩ, và Oliver mang theo cái tráp có bông hồng. Cậu đã nghĩ về nó từ lúc nghe tiếng *keng*. Cậu mở nắp. Trong tráp có ba thứ: một cái thìa cà phê, một cái đê khâu và một cái cúc xanh.
+Từ đây còn suy ra một điều nữa. Trên gác xép có thêm một chiếc hộp dẹt, cũng rỗng như chiếc thứ nhất. Vậy có nhiều tập rỗng chăng? Hộp thứ nhất là tập con của hộp thứ hai, vì tập rỗng là tập con của mọi tập hợp. Hộp thứ hai là tập con của hộp thứ nhất, cũng vì lẽ đó. Vậy hai tập hợp ấy bằng nhau, và bà Quonna ghi vào hóa đơn một dòng cho cả hai.
 
-"Có người đưa cho cô một cái hộp thì cô làm gì ạ?" cậu hỏi cô Quonna. "Cô chỉ làm bằng tay thôi, đừng nói."
+## Con đường đã đi
 
-Cô Quonna làm cho cậu xem. Cô đặt cái tráp vào hộp to, bên cạnh mấy cái đồng hồ. Nắp nó đậy kín, và cô đặt thật nhẹ.
+![Hình 8. Hai câu hỏi về những chiếc hộp, và những gì suy ra từ câu thứ hai.](figs/08-vi.svg)
 
-"Còn ông Loxenn ạ. Lúc ông bảo cái thìa ở trong đó thì ông nhìn thấy gì?"
+::: {.verse}
+**Muốn cho chắc**
 
-Ông Loxenn lấy cái tráp ra, mở nắp và úp ngược nó xuống phía trên mấy cái đồng hồ. Cái thìa rơi ra, rồi cái đê, còn cái cúc thì lăn xuống gầm một cái đồng hồ. "*Đấy*," ông nói. "Tôi thấy thế đấy. Cả ba thứ ở trong đó chứ còn gì nữa? Chúng gói trong cái gì thì liên quan gì đến tôi."
+| Nhắm mắt lấy một món,
+| Món nào cũng được thôi.
+| Lí do đúng cho nó
+| Là đúng cả hộp rồi.
+|
+| Còn muốn nói không phải,
+| Tìm một món thôi mà.
+| Hộp kia không có nó:
+| Đủ rồi, khỏi tìm xa.
+|
+| Hộp xám chẳng đựng gì,
+| Ai lấy được món nào?
+| Hộp nào cũng nhận nó
+| Làm tập con, lạ sao!
+|
+| Đi sang rồi quay lại,
+| Cả hai lượt đều xong,
+| Thì hai hộp là một,
+| Khác nắp mà chung lòng.
+:::
 
-"Có hai việc khác nhau," Oliver nói chậm rãi. "Mà cô với ông gọi chúng bằng cùng một từ. Nếu cháu bỏ cái tráp vào, nắp vẫn đậy, thì trong hộp to có thêm *một* vật. Là cái tráp. Cái thìa không nằm trong hộp to. Cái thìa nằm trong tráp. Hỏi hộp to về cái thìa thì nó phải trả lời là không."
-
-"Thì cô nói thế mà," cô Quonna nói.
-
-"Còn nếu cháu đổ cái tráp ra thì cái gì trong tráp cũng ở trong hộp to. Thêm ba vật. Khi ấy hỏi về cái thìa thì nó bảo có. Nhưng hỏi về cái tráp thì nó lại bảo không."
-
-"Thì tôi nói thế mà," ông Loxenn nói.
-
-"Nhưng thế thì đâu phải là ông *bỏ* nó *vào*," Oliver nói. "Ông làm cho nó thành *một phần*."
-
-![Hình 2. Vẫn một cái tráp, hai lần. Bên trái: bỏ vào, danh sách thêm một dòng. Bên phải: đổ ra, danh sách thêm ba dòng.](figs/2-ways.svg)
-
-Cô Quonna lẩm nhẩm hai cách nói ấy, như người ta ướm thử găng tay. Rồi cô lấy ra một cây bút chì đỏ và một cây bút chì xanh. Từ lúc đó, ai ôm hộp leo lên cầu thang cũng bị hỏi cùng một câu. "Bỏ vào hay đổ ra?" Người đánh xe khoái câu ấy đến nỗi đem hỏi cả con ngựa.
-
-## Cái nằm dưới đáy
-
-"Nếu em không đổ ra thì làm sao biết nó là một phần?" Alice muốn biết. Đã quá trưa, tay cô mỏi nhừ. Mỗi tay cô cầm một tờ danh sách, một tờ ngắn, một tờ dài. "Có cần đến hộp không nhỉ?"
-
-Cô đặt hai tờ cạnh nhau trên bậc thang. Cô chỉ ngón tay vào dòng đầu của tờ ngắn rồi tìm nó trên tờ dài. Có đây. Cô đánh một dấu. Rồi dòng thứ hai, rồi dòng thứ ba. Khi dòng nào của tờ ngắn cũng có dấu thì cô dừng.
-
-"Cái gì ở tờ này cũng có ở tờ kia," cô nói. "Là một phần thì chỉ có nghĩa là thế thôi. Cháu chẳng phải khuân gì cả."
-
-"Thế nếu có một dòng không được đánh dấu?" cô Quonna hỏi.
-
-"Thì không phải là một phần ạ. Chỉ một dòng là đủ hỏng rồi."
-
-Cứ thế công việc trôi được một lúc. Rồi Alice đến chỗ hộp đồng hồ và đứng lại, vì trong danh sách của nó có một dòng khiến người ta vấp. *Chiếc hộp rỗng.*
-
-"Bỏ vào hay đổ ra?" Oliver hỏi theo thói quen.
-
-"Bỏ vào," Alice nói. "Hôm qua cô Quonna bỏ nó vào. Nắp đậy hẳn hoi." Cô nhíu mày. "Nhưng nó có phải là *một phần* của hộp này nữa không?"
-
-Bây giờ đến lượt bạn. Chiếc hộp rỗng nằm trong hộp to, bên cạnh sáu cái đồng hồ. Đó là một chuyện. Nhưng nó có phải còn là một *phần* của hộp to không? Bạn biết cách tìm ra rồi đấy: đổ nó ra, hoặc lấy danh sách của nó rồi đánh dấu từng dòng. Hãy làm trong đầu trước khi đọc tiếp.
-
-Oliver lôi nó ra từ giữa đám đồng hồ. Cậu cởi dây, mở nắp, úp ngược chiếc hộp xám phía trên hộp to và lắc. Chẳng có gì rơi ra. Họ nhìn vào hộp to. Nó vẫn y như trước.
-
-"Vậy là cái gì ở trong nó bây giờ cũng đã ở trong này," Oliver nói.
-
-"Trong nó có cái gì đâu."
-
-"Thì không có. Nhưng tất cả *đã ở trong này* rồi."
-
-"Ăn gian," người đánh xe nói.
-
-"Thế bác chỉ ra cái nào không ở trong này đi ạ," Alice nói. Cô nói chầm chậm, vì cô cũng vừa mới nghĩ ra. "Ở thị trấn của những cánh cửa có một người hay khoe khoang. Muốn cãi lại câu nói rằng *cái nào cũng* thế này thế nọ thì phải đem ra được một cái không thế. Bác đem ra cho cháu một vật có trong hộp xám mà không có trong hộp to đi ạ."
-
-Người đánh xe nhìn vào hộp xám một lúc lâu. Bác còn thò cả tay vào. "Hừm," bác nói, rồi trả nó lại.
-
-Sau đó bác giơ nó lên trên hộp bi, và cũng thế. Họ giơ nó lên trên hộp sáo, lên trên bao kính, lên trên cái bồn tắm. Đổ nó vào đâu cũng được, và chẳng nơi nào thay đổi gì.
-
-"Nó là một phần của *mọi* chiếc hộp," Oliver nói. "Nhưng nó chỉ *nằm trong* một chiếc thôi. Là chiếc kia, vì cô Quonna đã bỏ nó vào đấy."
-
-"Vậy ở đây là cả hai," cô Quonna nói. Cô cầm bút đỏ và bút xanh chập vào nhau trong một tay, và viết dòng ấy bằng cả hai cây.
-
-![Hình 3. Chiếc hộp rỗng nằm trong hộp to, và nó cũng là một phần của hộp to. Với hộp sáo thì nó chỉ là một phần.](figs/3-empty.svg)
-
-## Đúng như cũ
-
-Bảy giờ tối, chuyến xe cuối cùng đi khỏi, và tầng 8 trống đến nỗi nói gì cũng có tiếng vọng. Chín giờ thì có tiếng gõ cửa.
-
-"Tôi muốn nó nằm trong tráp như cũ," bà khách cầm đèn lồng nói. "Đúng y như cũ. Nó quen thế rồi."
-
-Oliver đỏ mặt. Từ sáng đến giờ cái tráp rỗng không. Cậu chạy lên chỗ hộp đồng hồ, xếp lại cái tráp, xếp rất cẩn thận, và lúc đi xuống thì cậu đã kiểm tra hai lần.
-
-"Một cái thìa cà phê và một cái đê ạ," cậu nói. "Đúng những cái cũ. Cái gì trong tráp này cũng là đồ trong tráp của bà."
-
-"Đấy mới là một nửa," cô Quonna nói.
-
-"Sao lại một nửa ạ? Đúng hết mà cô!"
-
-"Cái gì trong tráp này cũng có trong tráp cũ. Cô tin cháu. Cháu mới kiểm tra điều ấy thôi." Cô Quonna đã lấy ra tờ danh sách cũ giắt trong nắp, giấy ngả nâu và gấp tư. "Bây giờ đi theo chiều ngược lại. Cái gì trong tráp cũ cũng có trong tráp này chưa?"
-
-Oliver chỉ tay vào dòng đầu. *Thìa cà phê.* Có. *Cái đê.* Có. *Cúc xanh.*
-
-"Ối," Oliver nói.
-
-Cậu đã xếp được một phần của nó. Cứ việc soát cái tráp bao nhiêu lần tùy thích, cái nào trong đó cũng đúng, và một trăm năm cũng không tìm ra chỗ sai. Chỉ đi từ phía bên kia lại mới tìm ra.
-
-Cái cúc không ở dưới mấy cái đồng hồ. Nó không ở trong đám bi. Cuối cùng giáo sư Abel tìm thấy nó, vì ông lại được dặn là ngồi yên, mà chỗ ấy Euclid đã ngồi từ trước, ngồi ngay lên cái cúc, và ủ cho nó ấm.
-
-"Một lượt đi, một lượt về," cô Quonna nói, và đầu bút chì của cô chạy xuống tờ này rồi chạy lên tờ kia. "Cái gì của cháu cũng có trong tráp cũ. Cái gì trong tráp cũ cũng có trong tráp của cháu. *Bây giờ* mới là cùng một cái tráp."
-
-Bà khách cầm đèn lồng ngồi xuống bậc thang dưới cùng. Bà xin một tách trà, ba viên đường. Rồi bà cầm cái thìa của mình lên và khuấy, lần đầu tiên sau mười năm, và ai cũng lắng tai nghe. Bà uống.
-
-Bà đặt tách xuống.
-
-"Trời đất ơi," bà nói, "ngọt gắt cả cổ." Bà nhìn cái thìa. "Hay là tôi gửi lại nó ở đây nhỉ? Chỉ gửi đến..."
-
-"*Không ạ!*" mọi người đồng thanh, và to nhất là ông Loxenn.
+Có sẵn kim, bà Quonna khâu lại chiếc cúc, và Oliver được buông tay khỏi vạt áo. Ngoài sảnh, hai chiếc vòng bằng dây thừng đã nằm sẵn trên sàn. Một vòng dành cho đồ bạc, vòng kia dành cho đồ pha trà. Sảnh đã gọn gàng, trừ một chiếc ấm trà bằng bạc cứ bị bưng từ vòng này sang vòng kia rồi lại bưng về. Một vật thuộc về cả hai nơi thì đứng ở đâu?
 
 ## Bí mật toán học
 
-Nếu phần tử nào của $A$ cũng là phần tử của $B$ thì $A$ gọi là một **tập con** của $B$, và ta viết $A\subseteq B$. Đó là cái tráp được đổ ra. Còn dấu $\in$ là cái tráp được bỏ vào, nắp vẫn đậy.
+> **Tập con:** $A\subseteq B$ nghĩa là: với mỗi $x$, nếu $x\in A$ thì $x\in B$. Nếu thêm $A\ne B$ thì $A$ là tập con thực sự, viết là $A\subsetneq B$.
+>
+> **Luôn đúng:** $\varnothing\subseteq A$ và $A\subseteq A$. Từ $A\subseteq B$ và $B\subseteq C$ suy ra $A\subseteq C$.
+>
+> **Bằng nhau:** $A=B$ khi và chỉ khi $A\subseteq B$ và $B\subseteq A$. Vì thế chỉ có một tập rỗng.
 
-$$\{1,2\}\subseteq\{1,2,3\},\qquad \{1,2\}\in\{\{1,2\},3\}.$$
+Dấu $\subseteq$ trông như dấu $\le$ có cái mũi tròn, và nét gạch dưới cũng làm cùng một việc: cho phép hai tập hợp bằng nhau. Ở dấu $\subsetneq$, nét ấy bị gạch bỏ. Một chứng minh cho $A\subseteq B$ mở đầu bằng "Lấy $x$ là một phần tử bất kì của $A$" và kết thúc bằng "vậy $x$ thuộc $B$". Ở giữa là lí do, và trong lí do ấy chỉ được dùng một điều về $x$: $x$ thuộc $A$.
 
-Chiếc hộp đứng cuối bên phải chỉ có hai phần tử, là chiếc hộp nhỏ và số 3. Hỏi nó về số 1 thì nó bảo không. Vậy dấu $\in$ không đi xuyên qua nắp: từ $1\in\{1,2\}$ và $\{1,2\}\in\{\{1,2\},3\}$ không suy ra được $1\in\{\{1,2\},3\}$. Với dấu $\subseteq$ thì khác. Một phần của một phần thì vẫn là một phần.
+## Sổ tay của Alice
 
-Cả hai có thể cùng đúng. Trong $\{1,\{1\}\}$, chiếc hộp nhỏ $\{1\}$ là một phần tử, vì nó nằm ở đó. Nó cũng là một tập con, vì phần tử duy nhất của nó, số 1, cũng nằm ở đó.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $\text{cúc}\notin C$ | Hộp thiếc đậy nắp | Dấu $\in$ không chui qua nắp |
+| $T\subseteq D$ | Hộp thiếc dốc ra rương | Hộp này là tập con của hộp kia |
+| Lấy $x$ bất kì của $A$ | Alice nhắm mắt | Chứng minh $A\subseteq B$ |
+| $\varnothing\subseteq A$ | Bàn tay không của Oliver | Tập rỗng là tập con của mọi tập hợp |
+| $A=B$ | Một lượt đi, một lượt về | Hai chứng minh, mỗi chiều một cái |
 
-Tập hợp rỗng là tập con của mọi tập hợp. Muốn chỉ ra $\varnothing\not\subseteq A$ thì phải có một phần tử của $\varnothing$ mà $A$ không có, và chẳng ai đem ra được. Còn $\varnothing\in A$ thì chỉ đúng khi có ai đó đã bỏ nó vào.
+## Thử nghĩ xem
 
-**Hai tập hợp bằng nhau đúng khi tập này là tập con của tập kia và ngược lại:** $A=B$ nghĩa là $A\subseteq B$ và $B\subseteq A$. Đó là "một lượt đi, một lượt về" của cô Quonna, và người làm toán ngày nào cũng làm như thế. Gọi $A$ là tập các số nguyên chia hết cho 6, và $B$ là tập các số chẵn chia hết cho 3.
+1. Cho $B=\{1,\{2\}\}$. Trong bốn câu $\varnothing\subseteq B$, $\varnothing\in B$, $\{2\}\in B$, $\{2\}\subseteq B$, những câu nào đúng?
+2. Hãy chứng tỏ mỗi bội của $4$ đều chẵn, và tập hợp các bội của $4$ là tập con thực sự của tập hợp các số chẵn.
+3. Có người muốn chứng minh $A=B$. Người ấy chỉ ra rằng vật nào không thuộc $A$ thì cũng không thuộc $B$. Như vậy đã xong chưa?
 
-- *Đi.* Nếu $n=6k$ thì $n=2\cdot 3k$ là số chẵn, và $n=3\cdot 2k$ chia hết cho 3. Vậy $A\subseteq B$.
-- *Về.* Nếu $n=3m$ là số chẵn thì $m$ phải chẵn, vì $m$ lẻ thì $3m$ cũng lẻ. Vậy $m=2k$ và $n=6k$. Vậy $B\subseteq A$.
-
-Ai chỉ làm nửa đầu là mới xếp vào tráp một cái thìa và một cái đê.
-
-![Hình 4. Một tập hợp và một phần của nó. Vật nào ở trong vòng nhỏ cũng ở trong vòng lớn.](figs/4-rings.svg)
-
-::: {.play #lid-question}
-![](figs/play-still.svg)
-
-**Bỏ vào hay đổ ra?** Bạn thấy một hộp lớn và một hộp nhỏ. Hộp nhỏ có nằm trong hộp lớn không? Nó có là một phần của hộp lớn không? Hay là cả hai, hay không cái nào? Có bảy cặp, và cặp cuối hơi ác. Trên giấy thì một người vẽ một hộp lớn, trong đó có thể có cả những hộp đậy nắp, rồi vẽ một hộp nhỏ bên cạnh. Người kia nói "nằm trong", "một phần", "cả hai" hoặc "không cái nào", và phải chỉ ra được vì sao.
+::: {.answers}
+**Lời giải.** 1. Câu thứ nhất và câu thứ ba. $\varnothing$ là tập con của mọi tập hợp, nhưng chưa ai đặt nó vào $B$. Hộp $\{2\}$ là một phần tử của $B$. Hộp ấy không phải là tập con của $B$, vì số $2$ không nằm rời trong $B$. 2. Lấy một bội bất kì của $4$. Nó là $4k=2\cdot(2k)$, nên là số chẵn. Số $2$ chẵn nhưng không phải là bội của $4$. 3. Chưa. Người ấy mới chỉ ra rằng vật nào thuộc $B$ thì phải thuộc $A$, tức là $B\subseteq A$. Còn thiếu chiều từ $A$ sang $B$.
 :::
 
-## Thử tại nhà: hai cái túi
+## Ghi chú lịch sử
 
-Lấy một túi đi chợ to và một túi nhỏ. Bỏ ba món vào túi nhỏ rồi buộc lại. Trước hết cho nguyên cái túi nhỏ vào túi to, và nhờ ai đó ghi ra trong túi to có gì. Cái túi nhỏ cần mấy dòng? Sau đó lấy nó ra, mở, trút hết vào túi to rồi nhờ ghi lại lần nữa. Cuối cùng, với mỗi tờ danh sách, hỏi một người thứ ba: "Quả táo có ở trong túi to không?" Đừng ngạc nhiên nếu người ấy trả lời như ông Loxenn. Trong bếp thì ông nói đúng.
+**Một chữ cái từ Na Uy.** Ký hiệu $\varnothing$ được in lần đầu năm 1939, trong cuốn sách của một nhóm nhà toán học Pháp cùng kí tên chung là Nicolas Bourbaki. André Weil, một người trong nhóm, kể trong hồi kí rằng ông chịu trách nhiệm về ký hiệu này. Ông viết rằng nó lấy "từ bảng chữ cái Na Uy", và trong nhóm chỉ có ông biết bảng chữ cái ấy. Nhiều năm sau, con gái ông là Nicolette học ký hiệu này ở trường, và ông kể với con rằng chính mình đã đưa nó vào.
 
-## Câu đố
-
-1. Cho $A=\{1,2,3\}$. Những câu nào đúng? $2\in A$, $\{2\}\in A$, $\{2\}\subseteq A$, $\varnothing\subseteq A$, $\varnothing\in A$.
-2. $\{\varnothing\}$ có bao nhiêu phần tử? Còn $\{\{1,2,3\}\}$?
-3. Có ba chiếc hộp đứng thành vòng. Chiếc thứ nhất là một phần của chiếc thứ hai, chiếc thứ hai là một phần của chiếc thứ ba, và chiếc thứ ba là một phần của chiếc thứ nhất. Bạn biết gì về chúng?
-
-::: answers
-**1.** Câu thứ nhất, câu thứ ba và câu thứ tư. $\{2\}$ là một chiếc hộp, mà trong $A$ không có chiếc hộp nào nằm cả, hộp rỗng cũng không. **2.** Một, và một. Chiếc hộp có hộp rỗng ở trong thì không rỗng. Còn ba vật trong một cái tráp đậy nắp là một cái tráp. **3.** Cả ba là cùng một chiếc hộp. Chiếc thứ hai là một phần của chiếc thứ ba, chiếc thứ ba là một phần của chiếc thứ nhất, nên chiếc thứ hai là một phần của chiếc thứ nhất, mà chiếc thứ nhất lại là một phần của chiếc thứ hai. Các chiếc còn lại cũng thế.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Đổ một cái tráp thật ra thì trong tráp chẳng còn gì. Một tập hợp thì không mất gì khi nó là một phần của tập hợp khác. $\{1,2\}$ là tập con của cả nghìn tập hợp cùng một lúc, mà số 1 và số 2 của nó thì vẫn còn nguyên. Còn trong bếp thì chữ "trong" đúng là có cả hai nghĩa. Lỗi không phải ở ông Loxenn, cũng không phải ở cô Quonna, mà ở một chữ dùng cho hai việc.
-
-## Trên bến tàu
-
-Lại có súp, mà bây giờ thì không còn thìa, vì bà khách cầm đèn lồng đã được mời mang thìa của bà về nhà. Họ uống súp bằng tách. Cả ngày hôm ấy Oliver chạy lên chạy xuống cầu thang và nói đi nói lại một điều, hai trăm lần, nên đến tối thì điều ấy đã có vần có nhịp.
-
-::: verse
-| Đậy tôi mà bỏ vào trong,
-| sổ kia chỉ chép một dòng mà thôi.
-| Mở ra mà đổ hết tôi,
-| bao nhiêu thứ, bấy nhiêu lời chép ra.
-| Hỏi thìa, hộp lớn rằng: xa!
-| Trong tôi có tráp, hỏi qua tráp này.
-:::
-
-"Cái tráp nói đấy," cậu giải thích.
-
-"Cô cũng đoán thế," cô Quonna nói.
-
-Có ai luồn hai mảnh giấy qua khe cửa trước. Ông Loxenn đọc to, kính trễ xuống tận chóp mũi. Mảnh thứ nhất ghi: *Xin gửi tất cả đồ bạc đến bảo tàng.* Mảnh thứ hai ghi: *Xin gửi tất cả đồ uống trà đến quán cà phê ở nhà hát.*
-
-"Cái này thì dễ," Oliver nói rồi ngáp.
-
-Cô Quonna ngồi thẳng dậy. "Thế cái ấm trà bằng bạc thì sao?" cô hỏi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Một chữ cái đến từ phương bắc**
-
-Ký hiệu $\varnothing$ của tập hợp rỗng không phải là số không bị gạch chéo, dù nhiều người viết như thế. Nó được in ra lần đầu năm 1939, trong một cuốn sách của Nicolas Bourbaki. Bourbaki không phải là một người mà là một nhóm nhà toán học Pháp dùng chung một cái tên. Một người trong nhóm, André Weil, về sau viết rằng ký hiệu ấy là do mình: nó lấy từ bảng chữ cái Na Uy, mà trong nhóm Bourbaki thì chỉ có một mình ông biết. Đó là chữ Ø. Thế là chiếc hộp không có gì bên trong lại mang một chữ cái mà trong nhóm chẳng ai khác biết.
-
-*Nguồn: Jeff Miller, trang về những lần dùng đầu tiên của các ký hiệu tập hợp và logic, MacTutor.*
-:::
-
-::: card
-**Có người đã nhầm · Chiếc hộp có một vật**
-
-Chiếc hộp đựng một quả táo có phải chính là quả táo không? Năm 1888, Richard Dedekind viết một cuốn sách nhỏ nổi tiếng về các con số, và hình như trong đó ông không phân biệt hai thứ ấy. Gottlob Frege chê điều này vào năm 1893. Dedekind cũng tự thấy như thế nguy hiểm đến đâu. Trong một ghi chép khoảng năm 1900, ông lấy một hộp $a$ có hai vật khác nhau là $b$ và $c$, rồi bỏ nó vào một chiếc hộp riêng. Trong hộp ngoài chỉ có $a$. Nếu hộp ngoài cũng chính là $a$ thì $b$ và $c$ đều phải là $a$, mà chúng lại khác nhau. Trong lời tựa cho lần in thứ ba, năm 1911, ông xin người đọc lượng thứ.
-
-*Nguồn: Akihiro Kanamori, bài về tập hợp rỗng, tập một phần tử và cặp có thứ tự, Bulletin of Symbolic Logic 9 (2003).*
-:::
-
-::: links
-**Truyện sau:** 4.3, *Hai chiếc vòng trên sàn*. Cái ấm trà bằng bạc phải vào hai chiếc hộp cùng một lúc.
-
-**Quay lại:** 2.3, *Bắt bẻ người khoe khoang*. Muốn bác một câu có chữ "mọi" thì phải đem ra được một cái không vừa. Từ một chiếc hộp rỗng thì chẳng ai đem ra được.
-
-**Bưu thiếp từ ga S7** (Hình khối, diện tích và thể tích): *"Oliver thân mến, chúng tôi xếp khối lập phương vào hộp rồi đếm. Một chiếc hộp trong chiếc hộp trong chiếc hộp thì rất nhiều bìa mà gần như không có khối nào. Chúng tôi tính tiền theo bìa. Edmund & Sons, chi nhánh Bao bì."*
-
-**Trong Math3 Handbook:** F1, mục 4.2, định nghĩa `def:subset`, các mệnh đề `prop:sets-subset-basics` và `prop:extensionality`, và lời cảnh báo `pit:sets-in-versus-subset`.
-:::
+*Nguồn: Earliest Uses of Symbols of Set Theory and Logic, MacTutor, Đại học St Andrews, có trích A. Weil, The Apprenticeship of a Mathematician, 1992.*
