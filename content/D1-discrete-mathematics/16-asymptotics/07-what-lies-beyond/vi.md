@@ -134,7 +134,7 @@ Bốn giờ, bác hoa tiêu đặt tờ danh sách lên ghế thuyền, chặn m
 | Khó đến đâu, còn xa.
 :::
 
-Thuyền đã về, chương này đã hết, và cuốn sách cũng hết theo. Nhưng vẫn còn dư một buổi tối. Còn những thứ để thử với bài lá và giấy bút, còn mấy câu đố, và trang cuối cùng sẽ nhìn lại cả mười sáu chương.
+Thuyền đã về, chương này đã hết, và cuốn sách cũng hết theo. Nhưng vẫn còn dư một buổi tối. Còn những thứ để thử với dây buộc và giấy bút, còn mấy câu đố, và trang cuối cùng sẽ nhìn lại cả mười sáu chương.
 
 ## Bí mật toán học
 

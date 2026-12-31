@@ -137,7 +137,7 @@ At four the pilot put the list on the seat, laid a stone on it and rowed off. Fr
 | And not how hard such ways must be.
 :::
 
-The boat is back, and the chapter is finished, and with it the book. But one evening is left over. There are things to try with cards and paper, there are puzzles, and the last page looks back at all sixteen chapters.
+The boat is back, and the chapter is finished, and with it the book. But one evening is left over. There are things to try with string and paper, there are puzzles, and the last page looks back at all sixteen chapters.
 
 ## The mathematical secret
 

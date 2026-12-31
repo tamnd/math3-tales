@@ -145,7 +145,7 @@ def trees(t, num):
         x0 = 10 + 350 * i
         chart(s, .49, x0, 40, {'H': INK}, tree, None, minutes=False)
         s.text(x0 + 168, 26, f"{word}, {t['total']} {sum(WAYS[e] for e in tree)}", size=16, bold=True)
-        for e in tree:
+        for e in sorted(tree):
             (a, b), (c, d) = AT[e[0]], AT[e[1]]
             x, y = x0 + .49 * (a + c) / 2, 40 + .49 * (b + d) / 2
             s.dot(x, y, '#fff', 9.5)
