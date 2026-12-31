@@ -1,7 +1,7 @@
 """The numbers of P1 3.4: the stair of the noon ferry, eight Sunday tickets, the first noon, a stair on all fractions."""
 from fractions import Fraction
 from itertools import product
-from math import comb, exp, factorial
+from math import comb, exp, factorial, perm
 from random import Random
 
 NOON = [Fraction(n, 8) for n in (1, 3, 3, 1)]  # the bars of the noon ferry
@@ -35,7 +35,8 @@ if __name__ == '__main__':
     # eight Sunday tickets, by trying all 256 stories
     sundays = list(product((0, 1), repeat=8))
     assert len(sundays) == 256 and SUNDAY == [sum(sum(s) == k for s in sundays) for k in range(9)] == [1, 8, 28, 56, 70, 56, 28, 8, 1]
-    assert 8 * 7 // 2 == 28 and 8 * 7 * 6 // 6 == 56 and 8 * 7 * 6 * 5 // 24 == 70
+    assert 8 * 7 // 2 == 28 and 8 * 7 * 6 == 336 and 336 // 6 == 56 and 8 * 7 * 6 * 5 == 1680 and 1680 // 24 == 70
+    assert all(comb(n, k) == perm(n, k) // factorial(k) for n in range(12) for k in range(n + 1))
     assert sum(SUNDAY[5:]) == 93 and round(93 / 256, 2) == .36 and sum(SUNDAY[:5]) == 163
     # with the chance 1/3 for each person
     third = Fraction(1, 3)
@@ -57,6 +58,7 @@ if __name__ == '__main__':
         late += n > 3
     assert abs(late / 40000 - .125) < .01
     # a bar on each fraction between 0 and 1
+    assert Fraction(17, 40) in fractions(500) and max(q.denominator for q in fractions(500)[:fractions(500).index(Fraction(17, 40))]) == 40
     assert [str(q) for q in fractions(9)] == ['1/2', '1/3', '2/3', '1/4', '3/4', '1/5', '2/5', '3/5', '4/5']
     assert Fraction(1, 2) + Fraction(1, 4) + Fraction(1, 32) == Fraction(25, 32)
     assert [q for q in fractions(9)[:7] if q <= Fraction(1, 2)] == [Fraction(1, 2), Fraction(1, 3), Fraction(1, 4), Fraction(1, 5), Fraction(2, 5)]
@@ -72,4 +74,6 @@ if __name__ == '__main__':
     assert sum(KICKS) == 280 and sum(k * n for k, n in enumerate(KICKS)) == 196 and 196 / 280 == .7
     fit = [280 * exp(-.7) * .7 ** k / factorial(k) for k in range(5)]
     assert [round(x) for x in fit] == [139, 97, 34, 8, 1] and [round(x, 1) for x in fit] == [139.0, 97.3, 34.1, 7.9, 1.4]
+    his = [143.1, 92.1, 33.3, 8.9, 2.0, .6]  # the row of the author, page 24 of the scan
+    assert round(sum(his), 1) == 280.0
     print('ok')

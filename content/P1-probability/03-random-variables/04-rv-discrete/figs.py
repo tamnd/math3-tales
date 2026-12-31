@@ -7,20 +7,20 @@ LAMP = '#f5cf5b'
 TEXT = {
     'en': dict(
         people='passengers', most='at most x', half='height at 1/2: 1/8', nojump='no jump here', stair='the stair F', bars='the bars p', eight='people in the boat', out='stories out of 256', enough='four cushions are enough', borrow='borrow cushions: 93 of 256',
-        noon='noon', loaf='the loaf', rest='rest', at='from 0 to 1', ship='1/4', where='no bars here', climbs='climbs, no jump',
+        noon='noon', loaf='the ribbon', rest='rest', where='no bars here', climbs='climbs, no jump', h='.',
         road=[('Stair F', 'heights: at most'), ('Jumps', 'exactly this number'), ('Bars', 'add up to 1'), ('Short list', 'eight tickets'), ('Endless list', 'the first noon'), ('No list', 'the lamp ship')],
         titles=['A stair with jumps at 0, 1, 2 and 3 to the heights 1/8, 4/8, 7/8 and 1. At one half it is level at the height 1/8',
-                'Above, the stair with its four jumps. Below, the four jumps stand on the floor as bars', 'Nine bars: 1, 8, 28, 56, 70, 56, 28, 8 and 1. The last four are dark',
-                'Bars for the noons 1 to 7, each half as long as the one before, and a loaf cut into the same parts', 'Bars at the fractions between 0 and 1. The longest one stands at one half',
-                'One bar of a quarter at 4.10, and a curve that climbs after 4.10 without a jump', 'Six steps: stair, jumps, bars, short list, endless list, no list']),
+                'Above, the stair with its four jumps. Below, the four jumps stand on the floor as bars', 'Nine bars: 1, 8, 28, 56, 70, 56, 28, 8 and 1. The last four are orange',
+                'Bars for the noons 1 to 7, each half as long as the one before, and a ribbon cut into the same parts', 'Bars at the fractions between 0 and 1. The longest one stands at one half',
+                'Above, a curve that jumps to one quarter at 4.10 and then climbs to 1 without a jump. Below, one bar of a quarter at 4.10 and no other bar', 'Six steps: stair, jumps, bars, short list, endless list, no list']),
     'vi': dict(
-        people='hành khách', most='không quá x', half='độ cao tại 1/2: 1/8', nojump='ở đây không nhảy', stair='cầu thang F', bars='các cột p', eight='số người trên đò', out='số câu chuyện trên 256', enough='bốn chiếc đệm là đủ', borrow='phải mượn đệm: 93 trên 256',
-        noon='buổi trưa thứ', loaf='ổ bánh mì', rest='còn lại', at='từ 0 đến 1', ship='1/4', where='ở đây không có cột', climbs='đi lên, không nhảy',
+        people='số khách', most='không quá x', half='độ cao tại 1/2: 1/8', nojump='ở đây không nhảy', stair='cầu thang F', bars='các cột p', eight='số khách', out='số câu chuyện trên 256', enough='bốn chiếc đệm là đủ', borrow='phải mượn đệm: 93 trên 256',
+        noon='buổi trưa thứ', loaf='dải ruy băng', rest='còn lại', where='ở đây không có cột', climbs='đi lên, không nhảy', h='h',
         road=[('Cầu thang F', 'độ cao: không quá'), ('Bước nhảy', 'đúng bằng số ấy'), ('Các cột', 'cộng lại bằng 1'), ('Danh sách ngắn', 'tám tấm vé'), ('Danh sách vô tận', 'buổi trưa đầu tiên'), ('Không danh sách', 'tàu dầu đèn')],
         titles=['Cầu thang có bước nhảy tại 0, 1, 2 và 3, lên các độ cao 1/8, 4/8, 7/8 và 1. Tại một phần hai, cầu thang nằm ngang ở độ cao 1/8',
-                'Phía trên là cầu thang với bốn bước nhảy. Phía dưới, bốn bước nhảy đứng trên sàn thành bốn cột', 'Chín cột: 1, 8, 28, 56, 70, 56, 28, 8 và 1. Bốn cột cuối tô đậm',
-                'Các cột cho buổi trưa thứ 1 đến thứ 7, cột sau bằng nửa cột trước, và một ổ bánh mì cắt thành những phần như thế', 'Các cột tại những phân số nằm giữa 0 và 1. Cột dài nhất ở một phần hai',
-                'Một cột bằng một phần tư tại 4 giờ 10, và một đường cong đi lên sau 4 giờ 10 mà không nhảy', 'Sáu bước: cầu thang, bước nhảy, cột, danh sách ngắn, danh sách vô tận, không danh sách']),
+                'Phía trên là cầu thang với bốn bước nhảy. Phía dưới, bốn bước nhảy đứng trên sàn thành bốn cột', 'Chín cột: 1, 8, 28, 56, 70, 56, 28, 8 và 1. Bốn cột cuối màu cam',
+                'Các cột cho buổi trưa thứ 1 đến thứ 7, cột sau bằng nửa cột trước, và một dải ruy băng cắt thành những phần như thế', 'Các cột tại những phân số nằm giữa 0 và 1. Cột cao nhất ở một phần hai',
+                'Phía trên, đường cong nhảy lên một phần tư tại 4h10 rồi đi lên đến 1 mà không nhảy nữa. Phía dưới, một cột cao một phần tư tại 4h10, ngoài ra không có cột nào', 'Sáu bước: cầu thang, bước nhảy, cột, danh sách ngắn, danh sách vô tận, không danh sách']),
 }
 
 
@@ -110,16 +110,16 @@ def noons(t, num):
     s.text(24, y0 + 24, t['noon'], at='start', size=15)
     s.text(24, 302, t['loaf'], at='start', size=15)
     x, w = 24, 652
-    s.rect(x, 316, w, 58, SAND, INK, 2, 22)
+    s.rect(x, 322, w, 46, SAND, INK, 2)
     left = x
     for n in range(1, 8):
         part = w * float(first(n))
         if n < 7:
-            s.line(left + part, 317, left + part, 373, INK, 1.8)
+            s.line(left + part, 322, left + part, 368, INK, 1.8)
         if n < 6:
             s.text(left + part / 2, 351, n, size=16, bold=True)
         left += part
-    s.arrow(620, 296, 664, 312, INK, 1.8, head=8)
+    s.arrow(620, 298, 664, 317, INK, 1.8, head=8)
     s.text(612, 300, t['rest'], at='end', size=15)
     return s
 
@@ -133,31 +133,38 @@ def dense(t, num):
         h = float(first(n))
         if n < 9:
             s.line(*p(float(q), 0), *p(float(q), h), ORANGE, 6)
-        if n < 60:
-            s.line(p(float(q), 0)[0], 274, p(float(q), 0)[0], 281, GREY, 1)
-    for n, q in enumerate(row[:5], 1):
-        s.text(p(float(q), 0)[0], p(0, float(first(n)))[1] - 9, f'1/{2 ** n}', size=15, bold=True)
-        s.text(p(float(q), 0)[0], 304, str(q), size=16)
+        s.line(p(float(q), 0)[0], 275, p(float(q), 0)[0], 283, GREY, .7)
+    for n, q in enumerate(row[:8], 1):
+        s.text(p(float(q), 0)[0], p(0, float(first(n)))[1] - 9, f'1/{2 ** n}', size=13 if n > 5 else 15, bold=True)
+        s.text(p(float(q), 0)[0], 304, str(q), size=15)
     for v in (0, 1):
         s.text(p(v, 0)[0], 304, v, size=16)
     return s
 
 
 def ship(t, num):
-    s = Sheet(700, 330)
-    p = Plane(190, 268, 130, 200)
-    s.arrow(*p(-.8, 0), *p(3.7, 0), GREY, 1.5, head=8)
-    for h, words in ((.25, '1/4'), (1, '1')):
-        s.line(*p(-.8, h), *p(3.5, h), PALE, 1)
-        s.text(p(-.8, 0)[0] - 10, p(0, h)[1] + 5, words, at='end', size=15)
-    s.curve([p(0, .25), p(3, 1), p(3.5, 1)], BLUE, 2.5)
-    s.curve([p(-.8, 0), p(0, 0)], BLUE, 2.5)
-    s.rect(p(0, 0)[0] - 9, p(0, .25)[1], 18, 50, ORANGE, INK, 1.3)
-    for k in range(4):
-        s.text(p(k, 0)[0], 294, f'{4 + k}.10', size=16)
-    s.text(*p(1.9, .1), t['where'], size=16, bold=True)
-    s.text(*p(1.75, .52), t['climbs'], at='start', size=15)
-    s.add(kit.boat(p(0, 0)[0], 120, '#c2410c', .8, -1))
+    s = Sheet(700, 480)
+    top, low = Plane(190, 236, 130, 170), Plane(190, 440, 130, 170)
+    for p, marks in ((top, ((.25, '1/4'), (1, '1'))), (low, ((.25, '1/4'),))):
+        for h, words in marks:
+            s.line(*p(-.8, h), *p(3.5, h), PALE, 1)
+            s.text(p(-.8, 0)[0] - 10, p(0, h)[1] + 5, words, at='end', size=15)
+        s.arrow(*p(-.8, 0), *p(3.7, 0), GREY, 1.5, head=8)
+        for k in range(4):
+            s.line(*p(k, 0), p(k, 0)[0], p(0, 0)[1] + 6, GREY, 1.5)
+            s.text(p(k, 0)[0], p(0, 0)[1] + 26, f'{4 + k}{t["h"]}10', size=16)
+    s.curve([top(0, .25), top(3, 1), top(3.5, 1)], BLUE, 3.5)
+    s.curve([top(-.8, 0), top(0, 0)], BLUE, 3.5)
+    s.line(*top(0, 0), *top(0, .25), ORANGE, 5)
+    x, y = top(0, 0)
+    s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
+    s.dot(*top(0, .25), BLUE, 6)
+    s.rect(low(0, 0)[0] - 11, low(0, .25)[1], 22, 170 * .25, ORANGE, INK, 1.3)
+    s.text(24, 30, t['stair'], at='start', size=17, bold=True)
+    s.text(24, 320, t['bars'], at='start', size=17, bold=True)
+    s.text(*low(1.75, .1), t['where'], size=16, bold=True)
+    s.text(*top(1.8, .5), t['climbs'], at='start', size=15)
+    s.add(kit.boat(top(0, 0)[0], 130, '#c2410c', .8, -1))
     return s
 
 

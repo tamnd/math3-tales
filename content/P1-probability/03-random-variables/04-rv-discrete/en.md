@@ -32,13 +32,13 @@ The boy who scrubs the plank asked if he could have one of the halves. He has kn
 | For half of a passenger, who,
 |   By the height of the stair,
 |   Had a chance to be there
-| Of an eighth. It was written in blue.
+| Of an eighth. That was all that he knew.
 |
 | But the eighth that he read at one half
 | Was for nobody. Please do not laugh:
-|   Where the stair makes no jump
-|   There is no one to plump
-| On a cushion, not even a calf.
+|   Where the stair does not climb
+|   No one comes at that time.
+| There is only a line on the graph.
 :::
 
 ## Let the jumps fall down
@@ -59,15 +59,17 @@ On Sundays the ferry is another matter. Eight people have a Sunday ticket, each 
 
 There are $2^8=256$ stories, each with the chance $\tfrac1{256}$, and nobody wants to write them on cards. But only the length of the bars is needed: how many stories have exactly $k$ people in the boat?
 
-For one person there are 8. For two people, choose a first one in 8 ways and a second one in 7, which makes 56. But the pair of the tuner and the cook was counted twice, once in each order, so there are $56:2=28$ pairs. For three people it is $8\cdot7\cdot6=336$ rows, and each group of three was counted in 6 orders, so 56 groups are left. The number of groups of $k$ people out of 8 is written $\binom8k$ and read "8 choose $k$". From the other end it is the same, because choosing the three who stay at home is as much work as choosing the three who come.
+For one person there are 8. For two people, choose a first one in 8 ways and a second one in 7, which makes 56. But the pair of the tuner and the cook was counted twice, once in each order, so there are $56:2=28$ pairs. For three people it is $8\cdot7\cdot6=336$ rows. The names of one group of three can be called in $3\cdot2\cdot1=6$ orders: any of the three first, one of the other two next, then the last. So each group was counted 6 times, and $336:6=56$ groups are left. For four people it is $8\cdot7\cdot6\cdot5=1680$ rows and $4\cdot3\cdot2\cdot1=24$ orders, which makes 70 groups.
+
+For five one need not start again. If five are in the boat, three are at home, and there are 56 ways to choose these three. So the table reads the same from both ends. The number of groups of $k$ people out of $n$ is written $\binom nk$ and read "$n$ choose $k$": multiply $k$ numbers downwards from $n$, and divide by $1\cdot2\cdots k$.
 
 | People in the boat | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Stories out of 256 | 1 | 8 | 28 | 56 | 70 | 56 | 28 | 8 | 1 |
 
-![Figure 3. The bars of the Sunday ferry. The dark ones are the Sundays on which four cushions are not enough.](figs/03-en.svg)
+![Figure 3. The bars of the Sunday ferry. The orange ones are the Sundays on which four cushions are not enough.](figs/03-en.svg)
 
-More than four people come in $56+28+8+1=93$ stories. This is the chance $\tfrac{93}{256}$, about 0.36. So on somewhat more than one Sunday in three he must borrow.
+More than four people come in $56+28+8+1=93$ stories. This is the chance $\tfrac{93}{256}$, about 0.36. So he must borrow on somewhat more than a third of the Sundays.
 
 In winter, let us say, each of the eight comes only with the chance $\tfrac13$. Then the stories no longer have the same weight. A story in which two certain people come and the six others stay at home weighs $(\tfrac13)^2\cdot(\tfrac23)^6=\tfrac{64}{6561}$. There are still 28 such stories, so the bar at 2 has the length $28\cdot\tfrac{64}{6561}$, about 0.27. In general, for $n$ people who come with the chance $p$ each, the bar at $k$ is
 
@@ -81,42 +83,41 @@ The washerwoman never says on which noon she will come. The ferryman would like 
 
 It is noon 1 with the chance $\tfrac12$. For noon 2 she must stay away once and then come: $\tfrac12\cdot\tfrac12=\tfrac14$. For noon 3 it is $\tfrac18$. Each bar is half as long as the one before, and there is no last one, since no noon is so late that she must have come by then.
 
-Do endlessly many bars fit into the chance 1? Think of a loaf. The first bar takes half of it, the second takes half of what is left, and so on. After 10 noons $\tfrac1{1024}$ of the loaf is left, after $n$ noons $\tfrac1{2^n}$. This rest becomes smaller than any crumb one can name. So all the bars together make exactly 1, and nothing is kept back for "she never comes".
+Do endlessly many bars fit into the chance 1? Think of a ribbon from which the bars are cut. The first bar takes half of it, the second takes half of what is left, and so on. After 10 noons $\tfrac1{1024}$ of the ribbon is left, after $n$ noons $\tfrac1{2^n}$. This rest becomes shorter than any length one can name. So all the bars together make exactly 1, and "she never comes" has the chance 0. One can tell such a story, but no chance lies on it.
 
-![Figure 4. The bars for the first noon, and the loaf from which they are cut. Each bar takes half of the rest.](figs/04-en.svg)
+![Figure 4. The bars for the first noon, and the ribbon from which they are cut. Each bar takes half of the rest.](figs/04-en.svg)
 
-The loaf answers questions too. Later than the third noon? That is what is left after three cuts, $\tfrac18$. With another chance $p$ in place of $\tfrac12$, the bar at $n$ has the length $(1-p)^{n-1}p$: she stays away $n-1$ times and then she comes. After $n$ noons the rest is $(1-p)^n$, and it also goes to 0 if $p$ is not 0.
+The ribbon answers questions too. Later than the third noon? That is what is left after three cuts, $\tfrac18$. With another chance $p$ in place of $\tfrac12$, the bar at $n$ has the length $(1-p)^{n-1}p$: she stays away $n-1$ times and then she comes. After $n$ noons the rest is $(1-p)^n$, and it also goes to 0 if $p$ is not 0.
 
 ## A stair without a level place
 
 Oliver had been thinking about his cushion. Half a passenger has no chance, he said, because the numbers 0, 1, 2, 3 stand so far apart. So he would build something in which they do not.
 
-He wrote all fractions between 0 and 1 in a row, first those with the lower number 2, then 3, then 4, and he left out what was already there: $\tfrac12,\tfrac13,\tfrac23,\tfrac14,\tfrac34,\tfrac15$ and so on. Each fraction gets its turn. Then he waited for the washerwoman. If she comes for the first time on noon $n$, one reads the $n$th fraction of the row. So $\tfrac12$ gets the bar $\tfrac12$, $\tfrac13$ gets the bar $\tfrac14$, $\tfrac23$ gets the bar $\tfrac18$, and even $\tfrac{17}{40}$ gets a bar, although one needs a good magnifying glass for it.
+He wrote all fractions between 0 and 1 in a row, first those with the lower number 2, then 3, then 4, and he left out what was already there: $\tfrac12,\tfrac13,\tfrac23,\tfrac14,\tfrac34,\tfrac15$ and so on. No fraction is forgotten: before $\tfrac{17}{40}$ stand only fractions with the lower numbers 2 to 40, and these come to an end. Then he waited for the washerwoman. If she comes for the first time on noon $n$, one reads the $n$th fraction of the row. So $\tfrac12$ gets the bar $\tfrac12$, $\tfrac13$ gets the bar $\tfrac14$, $\tfrac23$ gets the bar $\tfrac18$, and even $\tfrac{17}{40}$ gets a bar, although one needs a good magnifying glass for it.
 
-![Figure 5. The longest bars of Oliver's row. Between any two places there are still endlessly many others.](figs/05-en.svg)
+![Figure 5. The eight longest bars of Oliver's row. The short strokes mark the places of some further bars, and between any two of them there are still endlessly many others.](figs/05-en.svg)
 
-Between any two numbers from 0 to 1 there is a fraction, and at each fraction the curve jumps. So this stair has no level place at all between 0 and 1. Is the number still discrete? Yes. The values are in a list, and the bars add up to 1, because they are the washerwoman's bars. **Discrete means that one can list the values. It does not mean that they stand far apart.**
+Between any two numbers from 0 to 1 there is a fraction, and at each fraction the curve jumps. So this stair has no level place at all between 0 and 1. Is the number still discrete? Yes. The values are in a list, and the bars add up to 1, because they are the washerwoman's bars. **Discrete means that one can list the values**, and they may stand as close together as one likes.
 
 ## The ship has only one bar
 
 And the lamp ship of tale 3.3? With the chance $\tfrac14$ it comes at 4.10 exactly. There the curve jumps, and there stands a bar of the length $\tfrac14$. After that the curve climbs for three hours without a jump. So no other moment has a bar.
 
-![Figure 6. The lamp ship. One bar of a quarter stands at 4.10. The other three quarters are nowhere to be seen.](figs/06-en.svg)
+![Figure 6. The lamp ship. Above is its curve. Below are its bars, and there is only one, a quarter at 4.10.](figs/06-en.svg)
 
-Perhaps one only has to look longer? Let somebody write a list of moments after 4.10, as long as he likes, even an endless one. Each moment on it has the chance 0, and a sum of nothing but zeros is 0. So no list ever catches the late ships. The delay of the lamp ship is not discrete, and its bars tell only a quarter of the truth.
+Perhaps one only has to look longer? Let somebody write a list of moments after 4.10, as long as he likes, even an endless one. Each moment on it has the chance 0, and a sum of nothing but zeros is 0. So no list ever catches the late ships. The delay of the lamp ship is not discrete. Its one bar has the chance $\tfrac14$, and for the other $\tfrac34$ one needs something else than bars.
 
-## Four names
+## Three names
 
-Some rows of bars are met so often that they have names. You have seen three of them. For the fourth, chapter 5 will give the reason.
+Some rows of bars are met so often that they have names. The first one belongs to a single Sunday ticket.
 
 | Name | What is counted | Bars |
 |---|---|---|
 | Bernoulli | does this one person come, 1 or 0 | $p$ at 1 and $1-p$ at 0 |
 | binomial | how many of $n$ people come | $\binom nk p^k(1-p)^{n-k}$ at $k$ |
 | geometric | the first noon on which she comes | $(1-p)^{n-1}p$ at $n$ |
-| Poisson | something rare, such as hats that fall into the water in a month | $e^{-\lambda}\dfrac{\lambda^k}{k!}$ at $k$ |
 
-In the last row, $\lambda$ is a positive number that says about how many hats one is used to, and $k!$ is the product $1\cdot2\cdots k$, with $0!=1$. These bars also add up to 1, because the numbers $\tfrac{\lambda^k}{k!}$ add up to $e^\lambda$. This sum is proved in the volume N1, and here we take it on trust.
+A fourth famous row, for rare things, needs a new number and waits for chapter 5.
 
 ## The road so far
 
@@ -147,7 +148,7 @@ How to read the signs: $\sum$ means "add", and under it stands what is added: al
 | Height and jump | The cushion that was cut in half | Do not take "at most $x$" for "exactly $x$" |
 | Mass function | The jumps fall down to the floor | Answer each question by adding bars |
 | Counting stories | Eight Sunday tickets | The bars for "how many come" |
-| Endlessly many bars | Half of the rest of the loaf | Add up without ever being finished |
+| Endlessly many bars | Half of the rest of the ribbon | Add up without ever being finished |
 | Discrete | Oliver's row of fractions | A list is enough, gaps are not needed |
 | Not discrete | The ship with one bar | See when bars are not the whole truth |
 
@@ -163,6 +164,6 @@ How to read the signs: $\sum$ means "add", and under it stands what is added: al
 
 ## History notes
 
-**Bars for a rare accident.** In 1898 Ladislaus von Bortkiewicz published a book on rare events. One of its tables counts the soldiers of the Prussian army who were killed by the kick of a horse, for fourteen corps in twenty years, which makes 280 results. No death was counted 144 times, one death 91 times, two 32 times, three 11 times and four twice. That is 196 deaths, or 0.7 for each result. The Poisson bars for $\lambda=0.7$, multiplied by 280, are 139, 97, 34, 8 and 1. We calculated these numbers ourselves. The author gave each corps a number of its own, and his row is 143.1, 92.1, 33.8, 8.9 and 2.0.
+**Bars for a rare accident.** In 1898 Ladislaus von Bortkiewicz published a book on rare events. One of its tables counts the soldiers of the Prussian army who were killed by the kick of a horse, for fourteen corps in twenty years, which makes 280 results. No death was counted 144 times, one death 91 times, two 32 times, three 11 times and four twice. That is 196 deaths, or 0.7 for each result. For such rare things there is a row of bars that chapter 5 explains, the Poisson bars. From the 0.7 alone they expect the counts 139, 97, 34, 8 and 1. We calculated these numbers ourselves. The author gave each corps a number of its own, and his row is 143.1, 92.1, 33.3, 8.9 and 2.0, with 0.6 for five deaths or more.
 
-*Source: L. von Bortkiewicz, "Das Gesetz der kleinen Zahlen", Leipzig 1898, § 12, scan at archive.org, opened on 31 December 2026.*
+*Source: L. von Bortkiewicz, "Das Gesetz der kleinen Zahlen", Leipzig 1898, § 12, pages 23 to 25, scan at archive.org, opened on 31 December 2026.*
