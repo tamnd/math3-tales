@@ -176,9 +176,9 @@ Where does $\frac M{2n\delta^2}$ come from? The share of heads has the variance 
 
 ## History notes
 
-**Weierstrass and the coin.** Karl Weierstrass proved in 1885 that every continuous line over a closed stretch can be approached by polynomials as closely as one likes. In 1912 Sergei Bernstein found a short proof with chances: he took a game that is won with the chance $x$ and let the player be paid an amount that depends on the share of games won. The mean of this pay is the polynomial. It can be written down at once, with nothing but some heights of the line.
+**Weierstrass and the coin.** Karl Weierstrass published in 1885 the theorem that every continuous line over a closed stretch can be approached by polynomials as closely as one likes. In 1912 Sergei Bernstein gave a proof with the methods of probability that fills only two pages. It also shows the polynomials themselves. Each one can be written down at once, with nothing but some heights of the line.
 
-*Source: Encyclopedia of Mathematics, "Bernstein polynomials"; S. N. Bernstein, "Démonstration du théorème de Weierstrass fondée sur le calcul des probabilités", Communications of the Kharkov Mathematical Society 13 (1912).*
+*Source: Encyclopedia of Mathematics, "Weierstrass theorem" and "Bernstein polynomials"; T. Cui and F. Pillichshammer, "Bernstein approximation and beyond: proofs by means of elementary probability theory", arXiv 2307.11533.*
 
 **The same curves in letters and cars.** For a long time Bernstein's polynomials were thought too slow to be useful. About 1960 two engineers of French car makers used them to draw. Paul de Casteljau worked at Citroën from 1959 on, and Pierre Bézier published his curves in 1962 for Renault. They did not take many throws but few posts, three or four for each piece, and joined many pieces together. That the curve does not pass through the middle posts is no fault there. One pulls at a post, and the curve follows gently. The letters on this page are probably drawn with such pieces.
 

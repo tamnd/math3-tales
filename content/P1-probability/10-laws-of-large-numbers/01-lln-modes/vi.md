@@ -170,7 +170,7 @@ Với cách thứ ba, các $X_n$ không cần ở trên cùng một không gian,
 3. Vào đêm thứ $n$, một quán trà tặng khách $n$ chén miễn phí với xác suất $1/n$, còn không thì chẳng tặng gì. Số chén trung bình là bao nhiêu? Theo nghĩa của Alice, số chén có tiến tới $0$ không?
 
 ::: {.answers}
-**Lời giải.** 1. Có. Con đò cách đầu bên trái một khoảng $d>0$ sẽ tối kể từ lúc $1/n<d$, còn riêng khoảng cách $0$ có xác suất $0$. Tổng $1+\frac12+\frac13+\cdots$ là vô hạn nên phép thử không giúp được gì ở đây. Qua được phép thử là đủ, nhưng không bắt buộc phải qua. 2. Vòng 9 gồm các phút từ 511 đến 1022, mỗi chớp chiếu $1/512$ vùng neo. Xác suất là $1/512$. 3. Đêm nào trung bình cũng là $n\cdot\frac1n=1$. Xác suất để được tặng là $1/n$ và tiến tới $0$, nên số chén tiến tới $0$ theo xác suất. Trung bình vẫn có thể lớn nhờ một đêm hiếm hoi mà rất hào phóng.
+**Lời giải.** 1. Có. Con đò cách đầu bên trái một khoảng $d>0$ sẽ tối kể từ lúc $1/n < d$, còn riêng khoảng cách $0$ có xác suất $0$. Tổng $1+\frac12+\frac13+\cdots$ là vô hạn nên phép thử không giúp được gì ở đây. Qua được phép thử là đủ, nhưng không bắt buộc phải qua. 2. Vòng 9 gồm các phút từ 511 đến 1022, mỗi chớp chiếu $1/512$ vùng neo. Xác suất là $1/512$. 3. Đêm nào trung bình cũng là $n\cdot\frac1n=1$. Xác suất để được tặng là $1/n$ và tiến tới $0$, nên số chén tiến tới $0$ theo xác suất. Trung bình vẫn có thể lớn nhờ một đêm hiếm hoi mà rất hào phóng.
 :::
 
 ## Ghi chú lịch sử

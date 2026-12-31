@@ -170,7 +170,7 @@ For the third way the $X_n$ need not live on one space, because only their lists
 3. On night $n$ a café gives a guest $n$ free cups with the chance $1/n$, and otherwise nothing. What is the mean number of cups? Does the number of cups go to $0$ in Alice's sense?
 
 ::: {.answers}
-**Answers.** 1. Yes. A ferry that lies at the distance $d>0$ from the left end has no light as soon as $1/n<d$, and the distance $0$ itself has the chance $0$. The sum $1+\frac12+\frac13+\cdots$ is infinite, so the test does not help here. The test is enough, but it is not necessary. 2. Round 9 has the minutes 511 to 1022, and one flash lights $1/512$ of the mile. The chance is $1/512$. 3. The mean is $n\cdot\frac1n=1$ on each night. The chance to get anything at all is $1/n$ and goes to $0$, so the number of cups goes to $0$ in probability. A mean can stay large because of a rare and generous night.
+**Answers.** 1. Yes. A ferry that lies at the distance $d>0$ from the left end has no light as soon as $1/n < d$, and the distance $0$ itself has the chance $0$. The sum $1+\frac12+\frac13+\cdots$ is infinite, so the test does not help here. The test is enough, but it is not necessary. 2. Round 9 has the minutes 511 to 1022, and one flash lights $1/512$ of the mile. The chance is $1/512$. 3. The mean is $n\cdot\frac1n=1$ on each night. The chance to get anything at all is $1/n$ and goes to $0$, so the number of cups goes to $0$ in probability. A mean can stay large because of a rare and generous night.
 :::
 
 ## History notes

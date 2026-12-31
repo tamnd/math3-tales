@@ -170,9 +170,9 @@ Phần $\frac M{2n\delta^2}$ từ đâu ra? Tỉ lệ ngửa có phương sai $\
 
 ## Ghi chú lịch sử
 
-**Weierstrass và đồng xu.** Năm 1885 Karl Weierstrass chứng minh rằng mọi đường liên tục trên một đoạn đều có những đa thức ở sát nó bao nhiêu tùy ý. Năm 1912 Sergei Bernstein tìm ra một chứng minh ngắn bằng xác suất: ông lấy một trò chơi có xác suất thắng là $x$, và cho người chơi nhận một số tiền phụ thuộc vào tỉ lệ ván thắng. Kỳ vọng của số tiền ấy chính là đa thức. Đa thức này viết ra được ngay, chỉ cần biết một số chiều cao của đường ấy.
+**Weierstrass và đồng xu.** Năm 1885 Karl Weierstrass công bố định lý nói rằng mọi đường liên tục trên một đoạn đều có những đa thức ở sát nó bao nhiêu tùy ý. Năm 1912 Sergei Bernstein đưa ra một chứng minh bằng xác suất, chỉ dài hai trang. Chứng minh ấy còn chỉ rõ các đa thức đó là gì. Đa thức nào cũng viết ra được ngay, chỉ cần biết một số chiều cao của đường ấy.
 
-*Nguồn: Encyclopedia of Mathematics, "Bernstein polynomials"; S. N. Bernstein, "Démonstration du théorème de Weierstrass fondée sur le calcul des probabilités", Communications of the Kharkov Mathematical Society 13 (1912).*
+*Nguồn: Encyclopedia of Mathematics, "Weierstrass theorem" and "Bernstein polynomials"; T. Cui and F. Pillichshammer, "Bernstein approximation and beyond: proofs by means of elementary probability theory", arXiv 2307.11533.*
 
 **Cùng những đường cong ấy trong chữ in và xe hơi.** Suốt một thời gian dài người ta cho rằng đa thức Bernstein quá chậm nên không có ích. Khoảng năm 1960, hai kỹ sư của các hãng xe hơi Pháp dùng chúng để vẽ. Paul de Casteljau làm việc này ở Citroën từ năm 1959, còn Pierre Bézier công bố các đường cong của mình năm 1962 khi làm cho Renault. Họ không tung nhiều lần mà dùng ít cọc, ba hay bốn cọc cho mỗi mảnh, rồi nối nhiều mảnh lại với nhau. Ở đây, việc đường cong không đi qua các cọc giữa chẳng phải là khuyết điểm. Kéo một cây cọc thì đường cong nhẹ nhàng đi theo. Các chữ trên trang này có lẽ cũng được vẽ bằng những mảnh như thế.
 
