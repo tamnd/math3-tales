@@ -6,7 +6,7 @@ D1, Chapter 4, sections 4.1 to 4.6 and the workshop. This page is for writers. T
 
 - The wall has nine holes in three rows of three, with the numbers 1 to 9.
 - The ten pigeons of the house are Ada, Bix, Coro, Dot, Elma, Fitz, Gus, Hob, Ivy and Juno. Juno is the last one.
-- Tale 4.1 is on a Thursday evening. The race of the hundred pigeons is on the Saturday after it (4.2). The post office is open on Monday (4.3). The lighthouse is on Monday evening (4.4). The ferry leaves on Tuesday morning (4.5). The dream is in the night after that (4.6).
+- Tale 4.1 is on a Thursday evening. The race of the hundred pigeons is on the Saturday after it (4.2). The post office is open on Monday (4.3). The lighthouse is on Monday evening (4.4). The ferry leaves on Tuesday morning (4.5). The dream is in the night after that (4.6). On Wednesday the saw comes, the tenth hole is cut before breakfast, and the workshop is in the evening (4.7).
 - "Hole" is the place of a pigeon, and later each place that a thing can be put into. Squares, chains, remainders, pieces of a circle and cards are holes too.
 
 ## The knowledge list
@@ -37,13 +37,13 @@ D1, Chapter 4, sections 4.1 to 4.6 and the workshop. This page is for writers. T
 | 4.5 | Among ten different heights in a row four rise or four fall, whatever the row is | A clever mix avoids it | Oliver arranges the queue |
 | 4.5 | Each person gets a card with two numbers, and no two cards are equal | One must search all groups of four | The later one is taller or shorter |
 | 4.5 | Nine cards with numbers up to 3, and ten people | The proof is a new trick | The wall with nine holes again |
-| 4.5 | With nine people it can be avoided | Nine would be enough | 3 2 1, 6 5 4, 9 8 7 |
+| 4.5 | With nine people a stair of four can be avoided. A stair of three is still certain | Nine would be enough | 3 2 1, 6 5 4, 9 8 7 |
 | 4.5 | $rs+1$ people: $r+1$ rise or $s+1$ fall. Among $n$ people there is a stair of at least $\sqrt n$ | The length grows with half of the row | The table of queues |
 | 4.6 | Endlessly many things in finitely many holes: some hole gets endlessly many | Each hole gets endlessly many | A dream in which the pigeons do not stop |
 | 4.6 | Nobody can find the hole by watching for a time | The leader after a million evenings is the hole | Two books that begin alike |
 | 4.6 | It fails for endlessly many holes | Endless is always endless in one place | A wall without an end |
 | 4.6 | The digits of $\pi$: at least two digits come back without end, and nobody has proved it for the digit 7 | What is seen in the first trillion digits is proved | Ten holes for the digits |
-| 4.6 | Each endless row of numbers has an endless part that rises or an endless part that never rises | One needs a rule for the row | Who sees the sunrise |
+| 4.6 | Each endless row of numbers has an endless part that rises or an endless part that never rises (equal heights are allowed, and somebody of equal height does not hide the sunrise) | One needs a rule for the row | Who sees the sunrise |
 
 ## The way in and the end of each tale
 
