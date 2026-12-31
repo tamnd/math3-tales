@@ -6,7 +6,7 @@ from sums import CUTS, EUCLID, STEP, TIGER
 TEXT = {
     'en': dict(
         places=['garden', 'tea house', 'kite loft', 'orchard', 'ferry'], beds=['basket', 'stove', 'piano', 'suitcase', 'hat'],
-        stay='stays: 1/2', length='length', need='needed', sticks='on the sticks', stick='stick', start='at the start', cut='cut {}', key='1 basket, 2 stove, 3 piano, 4 suitcase, 5 hat',
+        stay='stays: 1/2', length='length', need='needed', sticks='on the sticks', stick='stick', start='at the start', cut='cut {}', key='0 basket, 1 stove, 2 piano, 3 suitcase, 4 hat',
         titles=['A tray with the garden in the middle and four places round it. Four arrows with 1/8 lead out of the garden, and one arrow leads back to it with 1/2',
                 'Five steps of a staircase with the tops 0.5, 0.625, 0.75, 0.875 and 1. A line at the height 0.7712 meets the step of the orchard',
                 'On the left five bars of the lengths 2.5 and four times 0.625. On the right five full sticks: the first has one colour, the others have the colour of the garden above 0.625',
@@ -17,7 +17,7 @@ TEXT = {
               ('Times 5', 'stick and height'), ('Average 1', 'a longer one is there'), ('Saw once', 'if the chances stay')]),
     'vi': dict(
         places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], beds=['giỏ', 'bếp lò', 'piano', 'va li', 'mũ'],
-        stay='ở lại: 1/2', length='độ dài', need='phần cần có', sticks='trên các cây gậy', stick='gậy', start='lúc đầu', cut='nhát cưa {}', key='1 giỏ, 2 bếp lò, 3 đàn piano, 4 va li, 5 mũ',
+        stay='ở lại: 1/2', length='độ dài', need='phần cần có', sticks='trên các cây gậy', stick='gậy', start='lúc đầu', cut='nhát cưa {}', key='0 giỏ, 1 bếp lò, 2 đàn piano, 3 va li, 4 mũ',
         titles=['Cái khay với khu vườn ở giữa và bốn chốn chung quanh. Bốn mũi tên ghi 1/8 rời khu vườn, một mũi tên ghi 1/2 quay lại khu vườn',
                 'Năm bậc cầu thang với các đỉnh 0,5, 0,625, 0,75, 0,875 và 1. Đường ngang ở độ cao 0,7712 gặp bậc của vườn quả',
                 'Bên trái là năm cột dài 2,5 và bốn lần 0,625. Bên phải là năm cây gậy đầy: cây đầu một màu, các cây kia có màu của khu vườn ở phía trên 0,625',
@@ -34,7 +34,7 @@ def block(s, x, y, w, h, i, label=True):
     """A piece of colour i whose upper left corner is (x, y), with its number in it."""
     s.rect(x, y, w, h, COLOURS[i], '#fff', 1.2)
     if label and h > 17:
-        s.text(x + w / 2, y + h / 2 + 5, i + label if label is not True else i, '#fff', bold=True, size=14)
+        s.text(x + w / 2, y + h / 2 + 5, i, '#fff', bold=True, size=14)
 
 
 def tiger(s, x, y, k=1.0):
@@ -145,10 +145,10 @@ def beds(t, num):
             x = x0 + 37 * i
             if i in done:
                 own, other = done[i]
-                block(s, x, y0 - float(own) * u, 33, float(own) * u, i, 1)
-                block(s, x, y0 - u, 33, (1 - float(own)) * u, other, 1)
+                block(s, x, y0 - float(own) * u, 33, float(own) * u, i)
+                block(s, x, y0 - u, 33, (1 - float(own)) * u, other)
             else:
-                block(s, x, y0 - float(high[i]) * u, 33, float(high[i]) * u, i, 1)
+                block(s, x, y0 - float(high[i]) * u, 33, float(high[i]) * u, i)
                 s.text(x + 16, y0 - float(high[i]) * u - 6, num(float(high[i]), 1), size=14)
     s.rect(478, 300, 196, 108, SAND, INK, r=9)
     for k, part in enumerate(t['key'].split(', ')):

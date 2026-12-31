@@ -13,7 +13,7 @@ How a tiger walks they knew from Chapter 12. Its next place depends only on the 
 
 ## Up the staircase
 
-They began with what they had. The curve of yesterday has five jumps here, and each jump is as high as the chance of a place. One can lay these heights on top of each other and get a staircase. The fair number is a height, and the step in which it lies is the next place.
+They began with what they had. The curve of yesterday has five jumps here, and each jump is as high as the chance of a place. Lay these heights on top of each other, and you get a staircase. The fair number is a height, and the step in which it lies is the next place.
 
 | Next place | Chance | Heights that belong to it | Questions until one knows |
 |---|---:|---|---:|
@@ -23,11 +23,11 @@ They began with what they had. The curve of yesterday has five jumps here, and e
 | orchard | 1/8 | 0.75 to 0.875 | 4 |
 | ferry | 1/8 | 0.875 to 1 | 4 |
 
-For $0.7712$ Bodmur asked: is it below $0.5$? Below $0.625$? Below $0.75$? Below $0.875$? At the fourth question he had it. The tiger goes to the orchard. If a height lies exactly on a border, it belongs to the step above.
+For $0.7712$ Bodmur asked: is it below $0.5$? Below $0.625$? Below $0.75$? Below $0.875$? At the fourth question he had it. The tiger goes to the orchard. If a height lies exactly on a border, it belongs to the step above. Yesterday it belonged to the step below. That changes no chance, because a single height has the chance $0$.
 
 ![Figure 2. The chances on top of each other. The height 0.7712 lies in the step of the orchard.](figs/02-en.svg)
 
-This is right, and for five places it is quick. On the average it takes $\frac12\cdot1+\frac18\cdot2+\frac18\cdot3+\frac18\cdot4+\frac18\cdot4$ questions, and that is $2.125$. But Bodmur thought of his hotel, which has more rooms than he can count. For a thousand rooms with equal chances he would climb past about five hundred of them each time. If one always asks at the middle of what is left, about ten questions are enough. Could one manage with a single question, however many places there are?
+This is right, and for five places it is quick. On the average it takes $\frac12\cdot1+\frac18\cdot2+\frac18\cdot3+\frac18\cdot4+\frac18\cdot4$ questions, and that is $2.125$. But Bodmur thought of his hotel, which has more rooms than he can count. For a thousand rooms with equal chances he would climb past about five hundred of them each time. It is better to ask always at the middle. Of $1000$ rooms $500$ are then left, then $250$, then $125$, and after ten questions a single one. Could one manage with a single question, however many places there are?
 
 ## Sticks from the umbrella stand
 
@@ -55,11 +55,11 @@ On the staircase the number $0.7712$ had led to the orchard, and here it leads t
 
 ![Figure 4. The line from 0 to 1 is cut into five equal pieces, and each piece is stretched to a stick.](figs/04-en.svg)
 
-One can see this on the line. It is cut into five pieces of the same length, and each piece is stretched to a stick. So each stick comes with the chance $\frac15$. Within its piece the number has no favourite height, whichever piece it is. The stick therefore says nothing about the height. The garden has the length $2.5$ on sticks which are $5$ long together, and so it comes with the chance $\frac{2.5}{5}=\frac12$. Each other place gets $\frac{0.625}{5}=\frac18$. There was one throw and one question.
+One can see this on the line. It is cut into five pieces of the same length, and each piece is stretched to a stick. So each stick comes with the chance $\frac15$. And in each piece all heights are equally likely. So whoever knows the stick still knows nothing about the height. The garden has the length $2.5$ on sticks which are $5$ long together, and so it comes with the chance $\frac{2.5}{5}=\frac12$. Each other place gets $\frac{0.625}{5}=\frac18$.
 
 ## The beds of the cat
 
-"That went well," said Oliver, "because you had four alike." He looked for a harder case and found it on the sofa. Euclid, the cat of the house, has five beds. Out of $100$ naps he takes $28$ in the basket, $28$ on the stove, $28$ on the piano, $8$ in a suitcase and $8$ in a hat. Times five, and as parts of one, these are the lengths $1.4$, $1.4$, $1.4$, $0.4$ and $0.4$.
+"That went well," said Oliver, "because you had four alike." He looked for a harder case and found it on the sofa. Euclid, the cat of the house, has five beds. Out of $100$ naps he takes $28$ in the basket, $28$ on the stove, $28$ on the piano, $8$ in a suitcase and $8$ in a hat. The chance of the basket is $0.28$, so it needs the length $5\cdot0.28=1.4$, like the stove and the piano. Suitcase and hat need $5\cdot0.08=0.4$ each.
 
 The hat has only $0.4$. The basket fills the gap of $0.6$, and it keeps $1.4-0.6=0.8$. Now the basket itself has too little for its stick. Did they do something wrong?
 
@@ -80,9 +80,9 @@ Each stick is closed as soon as it has got its second colour. So there are never
 **Five Sticks**
 
 | The short one has a gap on top,
-|     The long one has a tail.
-| So saw the long one, fill the short,
-|     And lay it on the scale.
+|     The long one has too much.
+| So saw the long one, fill the gap,
+|     And let the edges touch.
 |
 | If now the giver is too short,
 |     Then it shall get its share:
@@ -90,14 +90,14 @@ Each stick is closed as soon as it has got its second colour. So there are never
 |     A longer one is there.
 |
 | And in the end they all are full,
-|     At most two on each stick:
-| The one who owned it from the start
-|     And one who did the trick.
+|     And two at most must share:
+| The one who owned the stick at first
+|     And one with length to spare.
 :::
 
 ## When it pays
 
-In the evening the machine sent $1000$ paper tigers out of the garden, each for one step. The sticks led $474$ of them back into the garden, and $142$, $142$, $129$ and $113$ to the tea house, the kite loft, the orchard and the ferry. For the garden one expects $500$, give or take about $16$, and for each other place $125$, give or take about $10$. These counts are within twice the usual deviation.
+In the evening the machine sent $1000$ paper tigers out of the garden, each for one step. The sticks led $474$ of them back into the garden, and $142$, $142$, $129$ and $113$ to the tea house, the kite loft, the orchard and the ferry. For the garden one expects $500$ with the standard deviation $16$, and for each other place $125$ with the standard deviation $10$. All five counts are less than two standard deviations off.
 
 The sawing has to be done only once, before the first step. After that each step costs one number and one question, for five places and for a million. But if the chances change after each step, one would have to saw again each time, and then the staircase is quicker. For the tiger the sticks pay: it has five places to start from, so one prepares five sets and can let it walk for years.
 

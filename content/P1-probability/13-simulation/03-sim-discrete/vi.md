@@ -1,5 +1,5 @@
 ---
-title: Một lần ném cho năm chốn
+title: Một lần gieo cho năm chốn
 form: 2
 quote: "Tôi từng bị đem khuấy sơn, bị ngồi lên, bị quẳng vào xó. Nay họ còn cưa tôi ra cho đủ hai màu."
 by: "Một cây gậy chống trong giá để ô"
@@ -23,11 +23,11 @@ Họ bắt đầu bằng cái đã có. Đường cong hôm qua ở đây có n�
 | vườn quả | 1/8 | 0,75 đến 0,875 | 4 |
 | bến phà | 1/8 | 0,875 đến 1 | 4 |
 
-Với số $0{,}7712$, ông Bodmur hỏi: có dưới $0{,}5$ không? Có dưới $0{,}625$ không? Có dưới $0{,}75$ không? Có dưới $0{,}875$ không? Đến câu thứ tư thì ông biết: con cọp đến vườn quả. Độ cao nào nằm đúng ranh giới thì tính cho bậc phía trên.
+Với số $0{,}7712$, ông Bodmur hỏi: có dưới $0{,}5$ không? Có dưới $0{,}625$ không? Có dưới $0{,}75$ không? Có dưới $0{,}875$ không? Đến câu thứ tư thì ông biết: con cọp đến vườn quả. Độ cao nào nằm đúng ranh giới thì tính cho bậc phía trên. Hôm qua thì tính cho bậc phía dưới. Điều đó không làm thay đổi xác suất nào, vì một độ cao riêng lẻ có xác suất $0$.
 
 ![Hình 2. Các xác suất chồng lên nhau. Độ cao 0,7712 nằm trong bậc của vườn quả.](figs/02-vi.svg)
 
-Làm thế là đúng, và với năm chốn thì cũng nhanh. Trung bình phải hỏi $\frac12\cdot1+\frac18\cdot2+\frac18\cdot3+\frac18\cdot4+\frac18\cdot4$ câu, tức là $2{,}125$ câu. Nhưng ông Bodmur nghĩ đến khách sạn của mình, nơi có nhiều phòng đến nỗi ông đếm không xuể. Với một nghìn phòng có xác suất bằng nhau, lần nào ông cũng phải leo qua chừng năm trăm phòng. Nếu luôn hỏi ở chính giữa phần còn lại thì khoảng mười câu là đủ. Liệu có cách nào chỉ hỏi một câu, dù có bao nhiêu chốn đi nữa?
+Làm thế là đúng, và với năm chốn thì cũng nhanh. Trung bình phải hỏi $\frac12\cdot1+\frac18\cdot2+\frac18\cdot3+\frac18\cdot4+\frac18\cdot4$ câu, tức là $2{,}125$ câu. Nhưng ông Bodmur nghĩ đến khách sạn của mình, nơi có nhiều phòng đến nỗi ông đếm không xuể. Với một nghìn phòng có xác suất bằng nhau, lần nào ông cũng phải leo qua chừng năm trăm phòng. Hỏi vào chính giữa thì hơn. Trong $1000$ phòng, sau câu đầu còn $500$, rồi $250$, rồi $125$, và sau mười câu thì chỉ còn một phòng. Liệu có cách nào chỉ hỏi một câu, dù có bao nhiêu chốn đi nữa?
 
 ## Mấy cây gậy trong giá để ô
 
@@ -37,7 +37,7 @@ Cô bé Alice mang ra năm cây gậy dài bằng nhau, mỗi chốn một cây.
 
 Khu vườn có quá nhiều cho một cây gậy, còn những chốn kia thì quá ít. Vậy mỗi chốn trong bốn chốn ấy tô lên cây gậy của mình một đoạn $0{,}625$ bằng màu của mình. Phía trên còn trống $0{,}375$, và khu vườn lấp vào. Bốn chỗ trống như thế lấy của khu vườn $1{,}5$, và phần khu vườn giữ lại là $1$, vừa đúng một cây gậy. Bây giờ cây nào cũng đầy, và không cây nào có quá hai màu.
 
-Oliver muốn chọn gậy bằng cái máy nhỏ vẫn chia ghế. Mặt số chỉ các số từ $0$ đến $7$. Cậu sẽ chia cho năm rồi lấy số dư. Nhưng các số dư $0$, $1$ và $2$ mỗi số dư đến từ hai con số, còn $3$ và $4$ chỉ đến từ chính $3$ và $4$. Ba cây gậy đầu sẽ được chọn thường gấp đôi hai cây sau. Tám con số thì không thể chia đều cho năm cây gậy.
+Oliver muốn chọn gậy bằng cái máy nhỏ vẫn chia ghế. Mặt số chỉ các số từ $0$ đến $7$. Cậu sẽ chia cho năm rồi lấy số dư. Nhưng mỗi số dư $0$, $1$, $2$ ứng với hai con số trên mặt số, còn mỗi số dư $3$, $4$ chỉ ứng với một. Vậy mỗi cây trong ba cây đầu được chọn nhiều gấp đôi mỗi cây trong hai cây sau. Tám con số thì không thể chia đều cho năm cây gậy.
 
 ## Một con số làm hai việc
 
@@ -55,15 +55,15 @@ Trên cầu thang, số $0{,}7712$ dẫn đến vườn quả, còn ở đây d�
 
 ![Hình 4. Đoạn từ 0 đến 1 được cắt thành năm khúc bằng nhau, mỗi khúc kéo giãn ra thành một cây gậy.](figs/04-vi.svg)
 
-Nhìn vào trục số thì thấy ngay. Đoạn từ $0$ đến $1$ được cắt thành năm khúc bằng nhau, và mỗi khúc được kéo giãn ra thành một cây gậy. Vậy mỗi cây gậy đến với xác suất $\frac15$. Bên trong một khúc, con số chẳng ưu ái độ cao nào, dù đó là khúc nào đi nữa. Thế nên biết cây gậy cũng không biết thêm gì về độ cao. Khu vườn chiếm độ dài $2{,}5$ trên những cây gậy dài tổng cộng $5$, nên đến với xác suất $\frac{2{,}5}{5}=\frac12$. Mỗi chốn kia được $\frac{0{,}625}{5}=\frac18$. Chỉ một lần ném, chỉ một câu hỏi.
+Nhìn vào trục số thì thấy ngay. Đoạn từ $0$ đến $1$ được cắt thành năm khúc bằng nhau, và mỗi khúc được kéo giãn ra thành một cây gậy. Vậy mỗi cây gậy được chọn với xác suất $\frac15$. Và trong khúc nào thì mọi độ cao cũng có khả năng như nhau. Vì thế biết trúng cây nào rồi vẫn chẳng đoán thêm được gì về độ cao. Khu vườn chiếm độ dài $2{,}5$ trên những cây gậy dài tổng cộng $5$, nên được chọn với xác suất $\frac{2{,}5}{5}=\frac12$. Mỗi chốn kia được $\frac{0{,}625}{5}=\frac18$.
 
 ## Những chỗ ngủ của con mèo
 
-Oliver bảo như thế là gặp may, vì có đến bốn chốn giống nhau. Cậu đi tìm một ca khó hơn, và tìm thấy trên ghế xô pha. Euclid, con mèo của khách sạn, có năm chỗ ngủ. Cứ $100$ giấc thì có $28$ giấc trong giỏ, $28$ giấc trên bếp lò, $28$ giấc trên đàn piano, $8$ giấc trong va li và $8$ giấc trong mũ. Đem các phần ấy nhân với năm, ta được các độ dài $1{,}4$, $1{,}4$, $1{,}4$, $0{,}4$ và $0{,}4$.
+Oliver bảo như thế là gặp may, vì có đến bốn chốn giống nhau. Cậu đi tìm một ca khó hơn, và tìm thấy trên ghế xô pha. Euclid, con mèo của khách sạn, có năm chỗ ngủ. Cứ $100$ giấc thì có $28$ giấc trong giỏ, $28$ giấc trên bếp lò, $28$ giấc trên đàn piano, $8$ giấc trong va li và $8$ giấc trong mũ. Xác suất của cái giỏ là $0{,}28$, vậy giỏ cần độ dài $5\cdot0{,}28=1{,}4$, bếp lò và đàn piano cũng thế. Va li và mũ mỗi thứ cần $5\cdot0{,}08=0{,}4$.
 
 Cái mũ chỉ có $0{,}4$. Cái giỏ lấp chỗ trống $0{,}6$ và còn giữ $1{,}4-0{,}6=0{,}8$. Thế là bây giờ chính cái giỏ cũng không đủ cho cây gậy của mình. Họ đã làm sai ở đâu chăng?
 
-| Cây gậy được lấp | Màu của mình | Lấp thêm nhờ | Người cho còn lại |
+| Cây gậy được lấp | Màu của mình | Lấp thêm nhờ | Phần còn lại của bên cho |
 |---|---:|---|---|
 | mũ | 0,4 | giỏ cho 0,6 | giỏ 0,8 |
 | va li | 0,4 | bếp lò cho 0,6 | bếp lò 0,8 |
@@ -84,14 +84,14 @@ Cây gậy nào nhận màu thứ hai xong là được cất đi ngay. Vì th�
 | Phần cưa lấp chỗ đang cần,
 | Cây nào đầy đủ cất dần một bên.
 | Có khi cho bớt, hụt liền,
-| Chớ lo, còn gậy dài trên mức này.
-| Trung bình là một xưa nay,
+| Chớ lo, còn gậy cao trên vạch này.
+| Trung bình vẫn một xưa nay,
 | Có cây hụt, ắt có cây dư bù.
 :::
 
 ## Khi nào thì đáng công
 
-Tối ấy cái máy cho $1000$ con cọp giấy rời khu vườn, mỗi con đi một bước. Các cây gậy đưa $474$ con trở lại khu vườn, còn $142$, $142$, $129$ và $113$ con đến quán trà, gác diều, vườn quả và bến phà. Với khu vườn, người ta chờ đợi $500$ con, xê dịch chừng $16$; với mỗi chốn kia là $125$ con, xê dịch chừng $10$. Các số đếm này đều nằm trong vòng hai lần độ lệch thường gặp.
+Tối ấy cái máy cho $1000$ con cọp giấy rời khu vườn, mỗi con đi một bước. Các cây gậy đưa $474$ con trở lại khu vườn, còn $142$, $142$, $129$ và $113$ con đến quán trà, gác diều, vườn quả và bến phà. Với khu vườn thì dự kiến $500$ con, độ lệch chuẩn chừng $16$; với mỗi chốn kia là $125$ con, độ lệch chuẩn chừng $10$. Cả năm số đếm đều lệch chưa đến hai lần độ lệch chuẩn.
 
 Chỉ phải cưa một lần, trước bước đầu tiên. Sau đó mỗi bước tốn một con số và một câu hỏi, với năm chốn hay một triệu chốn cũng thế. Nhưng nếu sau mỗi bước các xác suất lại thay đổi, thì lần nào cũng phải cưa lại, và khi ấy leo cầu thang nhanh hơn. Với con cọp thì gậy rất đáng công: cọp chỉ có năm chốn để xuất phát, nên ta chuẩn bị năm bộ gậy rồi có thể cho cọp đi hàng năm trời.
 
@@ -105,17 +105,17 @@ Chỉ phải cưa một lần, trước bước đầu tiên. Sau đó mỗi bư
 
 Có $k$ giá trị với các xác suất $p_1,\dots,p_k$, tổng của chúng bằng $1$.
 
-> **Cầu thang:** lấy chốn $i$ đầu tiên thỏa mãn $u<p_1+\dots+p_i$. Chốn ấy đến với xác suất $p_i$.
+> **Cầu thang:** lấy chốn $i$ đầu tiên thỏa mãn $u<p_1+\dots+p_i$. Chốn ấy được chọn với xác suất $p_i$.
 >
 > **Những cây gậy:** luôn có $k$ cây gậy dài $1$ sao cho chốn $i$ chiếm tổng độ dài $k\,p_i$ và không cây nào có quá hai màu. Nhiều nhất $k-1$ nhát cưa là đủ.
 >
-> **Một lần ném:** gọi $j$ là phần nguyên của $k\,u$. Khi đó
+> **Một lần gieo:** gọi $j$ là phần nguyên của $k\,u$. Khi đó
 >
 > $$\text{cây gậy }j,\qquad\text{độ cao }v=k\,u-j.$$
 >
-> Cây gậy và độ cao độc lập với nhau và đều có phân phối đều. Màu ở độ cao $v$ là giá trị cần tìm, và chốn $i$ đến với xác suất $\frac{k\,p_i}{k}=p_i$.
+> Cây gậy và độ cao độc lập với nhau và đều có phân phối đều. Màu ở độ cao $v$ là giá trị cần tìm, và chốn $i$ được chọn với xác suất $\frac{k\,p_i}{k}=p_i$.
 
-Hãy đọc $k\,p_i$ là "độ dài phần màu mà chốn $i$ cần, khi tất cả các cây gậy dài tổng cộng $k$". Gậy được đếm từ $0$, như trên mặt số. Cây gậy và độ cao chỉ độc lập một cách chính xác khi số công bằng là lý tưởng. Máy có hữu hạn trạng thái, nên nếu có rất nhiều gậy thì phần cho độ cao chỉ còn ít trạng thái. Với năm cây gậy thì chẳng hại gì. Trong sách, màu thứ hai của một cây gậy được gọi là *alias*, tiếng Anh nghĩa là bí danh, và cách làm này là phương pháp bí danh.
+Hãy đọc $k\,p_i$ là "độ dài phần màu mà chốn $i$ cần, khi tất cả các cây gậy dài tổng cộng $k$". Gậy được đếm từ $0$, như trên mặt số. Cây gậy và độ cao chỉ độc lập một cách chính xác khi số công bằng là lý tưởng. Máy có hữu hạn trạng thái, nên nếu có rất nhiều gậy thì phần cho độ cao chỉ còn ít trạng thái. Với năm cây gậy thì chẳng hại gì. Trong sách, màu thứ hai của một cây gậy được gọi là *alias*, tiếng Anh nghĩa là bí danh, và cách làm này là phương pháp bí danh (alias method).
 
 ## Sổ tay của Alice
 
@@ -134,7 +134,7 @@ Hãy đọc $k\,p_i$ là "độ dài phần màu mà chốn $i$ cần, khi tất
 3. Sau nhát cưa đầu tiên cho con mèo, cái giỏ chỉ còn $0{,}8$. Vì sao đến cuối cùng đàn piano không thể bị hụt?
 
 ::: {.answers}
-**Lời giải.** 1. Các độ dài là $1{,}5$, $0{,}9$ và $0{,}6$. Cây thứ ba nhận $0{,}6$ của mình và $0{,}4$ của chốn thứ nhất, chốn này còn $1{,}1$. Cây thứ hai nhận $0{,}9$ của mình và $0{,}1$ của chốn thứ nhất, chốn này còn $1$. 2. Chỉ cần ba cây gậy, mỗi cây một màu. Phần nguyên của $3u$ là số của chốn, và $3\cdot0{,}7712=2{,}3136$ cho số $2$ nếu đếm từ $0$: bến phà. 3. Khi mọi cây khác đã đầy thì chỉ còn một cây, và lúc ấy tổng độ dài của các cây chưa xong là $1$. Vậy cây ấy vừa đúng đầy.
+**Lời giải.** 1. Các độ dài là $1{,}5$, $0{,}9$ và $0{,}6$. Cây thứ ba nhận $0{,}6$ của mình và $0{,}4$ của chốn thứ nhất, chốn này còn $1{,}1$. Cây thứ hai nhận $0{,}9$ của mình và $0{,}1$ của chốn thứ nhất, chốn này còn $1$. 2. Chỉ cần ba cây gậy, mỗi cây một màu. Phần nguyên của $3u$ là số của chốn, và $3\cdot0{,}7712=2{,}3136$ cho số $2$ nếu đếm từ $0$: bến phà. 3. Khi mọi cây khác đã đầy thì chỉ còn một cây, và lúc ấy tổng độ dài của các cây chưa xong là $1$. Vậy cây ấy vừa khít.
 :::
 
 ## Ghi chú lịch sử

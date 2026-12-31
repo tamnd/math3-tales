@@ -14,7 +14,7 @@ def fair(start, turns):
 
 
 STEP = [Q(1, 2)] + [Q(1, 8)] * 4  # from the garden: garden, tea house, kite loft, orchard, ferry
-CAT = [Q(28, 100)] * 3 + [Q(8, 100)] * 2  # basket, stove, armchair, piano, suitcase
+CAT = [Q(28, 100)] * 3 + [Q(8, 100)] * 2  # basket, stove, piano, suitcase, hat
 
 
 def stairs(weights, u):
