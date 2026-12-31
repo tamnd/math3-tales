@@ -15,21 +15,21 @@ $$a_{n+1}=a_n^2,\qquad a_0=2.$$
 
 ![Figure 1. The cover, page 1, and one path from page 2. Its two halves both come from page 1.](figs/01-en.svg)
 
-That makes 2, 4, 16, 256. On page 3 the paver ran out of ink. Before he bought more, he wanted to know what was still to come. For that one had tricks now.
+That makes 2, 4, 16, 256. On page 3 the paver ran out of ink. Before he bought more, he wanted to know what was still to come.
 
 ## Three tricks that fail
 
-Oliver guessed a power. With the powers of $r$ one always multiplies by the same number to get from one place to the next. But here one multiplies by 2, then by 4, then by 16, that is, each time by the number that one already has. No $r$ can keep up with that.
+Oliver guessed a power. With the powers of $r$ one always multiplies by the same number to get from one place to the next. But here one multiplies by 2, then by 4, then by 16, that is, each time by the number that one already has. With this beginning no $r$ can keep up.
 
-Then he wanted to mix. In the painter's cellar there was a bucket of orange, and with three colours the cover has 3 paths, page 1 has 9, and page 2 has 81. This row keeps the same rule. So he added the two rows place by place, as he had done since the painted stones, and got 5, 13 and 97. But the rule asks for the square, and $5^2$ is 25 and not 13. The square of a sum is more than the sum of the squares. Here $2\cdot2\cdot3=12$ are missing. Mixing had worked because the earlier numbers were only multiplied by fixed numbers and added. A rule that squares does something else.
+Then he wanted to mix. In the painter's cellar there was a bucket of orange, and with three colours the cover has 3 paths, page 1 has 9, and page 2 has 81. This row keeps the same rule. So he added the two rows place by place, as he had done since the painted stones, and got 5, 13 and 97. But the rule asks for the square, and $5^2$ is 25 and not 13. The square of a sum is more than the sum of the squares. Here $2\cdot2\cdot3=12$ are missing. Mixing had worked because the earlier numbers were only multiplied by fixed numbers and added.
 
 And there was no extra that one could have taken away.
 
-Alice did not look for a fourth trick. She counted something else. The paver counts paths, but a path has stones, and their number is 1 on the cover, then 2, 4, 8, 16. It only doubles. For a doubling one does not need a trick at all, since page $n$ has paths with $2^n$ stones. And with each stone one has two choices, so with $k$ stones there are $2^k$ paths. Put together, that is
+Alice did not look for a fourth trick. She counted something else. The paver counts paths, but a path has stones, and their number is 1 on the cover, then 2, 4, 8, 16. It only doubles, and so page $n$ has paths with $2^n$ stones. And with each stone one has two choices, so with $k$ stones there are $2^k$ paths. Put together, that is
 
 $$a_n=2^{2^n}.$$
 
-One reads it from the top. First work out $2^n$, which is the number of stones, and then 2 to that power.
+First work out $2^n$, which is the number of stones, and then 2 to that power.
 
 | Page | Stones in a path | Paths |
 |---:|---:|---:|
@@ -46,7 +46,7 @@ The rule was the same as before, and only the name of its numbers had changed. I
 
 ## The number on the wall
 
-The paver gave up drawing. But he did not give up the book. If he could not show the paths, he could at least show how many they were, and he wished to do it in chalk on the wall of his yard, with ten centimetres for each digit. The wall was twenty-five metres long, and that was plenty. The number for page 5 took up one metre.
+The paver gave up drawing. If he could not show the paths, he could at least show how many they were, in chalk on the wall of his yard, with ten centimetres for each digit. The wall was twenty-five metres long, and that was plenty. The number for page 5 took up one metre.
 
 Oliver did the multiplying. For page 8 there were 78 digits, and for page 9 there were 155. The last multiplication took him two days, and he does not like to be asked about it. It gave a number of 309 digits. The paver wrote from Saturday noon until it got dark, with his back to the street and one step to the right after each third digit. When he looked up, he was standing in front of the painter's kitchen. The last 59 digits were on the house next door, straight across a window and the front door, and the painter had already begun to colour them in.
 
@@ -68,11 +68,15 @@ Oliver did the multiplying. For page 8 there were 78 digits, and for page 9 ther
 
 ## Two more new names
 
-The painter had a row of his own. He could not throw paint away, but he could stretch it. In his bucket there had been a litre of pure orange, and every evening he poured in a litre of water. He kept a book about it, in which he wrote the strength, that is, the litres of pure paint in one litre of the mixture. His rule was that one has to divide the strength by one more than itself:
+The painter had a row of his own. He could not throw paint away, but he could stretch it. In his bucket there had been a litre of pure orange, and every evening he poured in a litre of water. He kept a book about it, in which he wrote the strength, that is, the litres of pure paint in one litre of the mixture. In the book he had found a rule. Divide the strength by one more than itself, and you have the strength of the next evening:
 
 $$x_{n+1}=\frac{x_n}{1+x_n},\qquad x_0=1.$$
 
-This looked bad, and nobody wanted to guess a power for it. But Alice asked what was in the bucket. All the time there is one litre of paint in it. If the strength is $x$, the bucket therefore holds $\frac1x$ litres, and of these there is simply one more every evening. So one turns the numbers upside down.
+Nobody wanted to guess a power for this. Alice asked what was in the bucket. All the time there is one litre of paint in it. When it is spread over 3 litres, the strength is $\frac13$. So with the strength $x$ the bucket holds $\frac1x$ litres, and every evening there is one litre more:
+
+$$\frac1{x_{n+1}}=\frac1{x_n}+1=\frac{1+x_n}{x_n}$$
+
+Turn the first and the last fraction upside down, and there is the painter's rule. But the litres are easier to count.
 
 | Evening | Strength | Litres in the bucket |
 |---:|---:|---:|
@@ -85,25 +89,31 @@ After $n$ evenings the strength is $\frac1{n+1}$. After thirty evenings it is $\
 
 ![Figure 4. The bucket on four evenings. The paint stays one litre, and only the water grows.](figs/04-en.svg)
 
-The paver had such a rule too. He had sixteen sample stones with numbers on their backs, and they had fallen down in disorder. He sorts in his own way. If two rows are in order already, he joins them. He always lifts the smaller one of the two front stones and puts it at the end of the new row. So each stone is lifted once. To sort $n$ stones, he sorts one half, then the other, and then he joins them. If $M(n)$ is the number of times that he lifts a stone, then
+The paver had such a rule too. He had eight sample stones with numbers on their backs, and they had fallen down in disorder. If two rows are in order already, he can join them. Say that one row is 1, 3, 6, 8 and the other 2, 4, 5, 7. He compares the two front stones, 1 and 2, and lifts the smaller one, the 1. Now 3 and 2 are in front, so the 2 is next, and after it the 3. At the end each stone has been lifted once. To sort $n$ stones, he sorts one half, then the other, and then he joins them. Let $M(n)$ be the number of times that he lifts a stone. (The place stands in brackets here, and not below.) Then
 
 $$M(n)=2M\bigl(\tfrac n2\bigr)+n,\qquad M(1)=0.$$
 
-Here one goes from the half to the whole, and none of the old tricks fits. Now count for one single stone. It is lifted once when it comes into a row of two, once for a row of four, once for eight and once for sixteen. That makes four times, and it is the same for each stone. So sixteen stones need $16\cdot4=64$ lifts. In general a row of $n=2^k$ stones needs $k\cdot2^k$. (If $n$ is not a power of 2, the halves do not always come out even, and one has to look more closely.)
+Here one goes from the half to the whole, and none of the old tricks fits. Now count for one single stone. It is lifted once when it comes into a row of two, once for a row of four and once for the row of eight. That makes three times, and it is the same for each stone. So eight stones need $8\cdot3=24$ lifts. In general a row of $n=2^k$ stones needs $k\cdot2^k$. (If $n$ is not a power of 2, the halves do not always come out even, and one has to look more closely.)
 
-![Figure 5. Eight stones are put in order. In each round every stone is lifted once, and there are three rounds.](figs/05-en.svg)
+![Figure 5. Eight stones are put in order. In each round every stone is lifted once, and there are three rounds. The last round joins the two rows 1, 3, 6, 8 and 2, 4, 5, 7.](figs/05-en.svg)
 
 ## One more
 
-By now they all believed that there is always a new name. Then the stone cutter leaned over the wall. She had slabs of 1, 2, 4, 8 and 16 metres. In her shop a slab either stays whole, or it is cut in the middle, and then each half has the same choice again. How many ways are there for each slab?
+By now they all believed that there is always a new name. Then the stone cutter leaned over the wall. She had slabs of 1, 2, 4, 8 and 16 metres. In her shop a slab either stays whole, or it is cut in the middle, and then each half has the same choice again. Only a slab of one metre is not cut any more. How many ways are there for each slab?
 
 If the half has $b$ ways, then the two halves together have $b\cdot b$. In addition there is the slab that nobody has cut:
 
 $$b_{n+1}=b_n^2+1,\qquad b_0=1.$$
 
-That is 1, 2, 5, 26, 677. There is only a 1 more than in the paver's rule. They counted stones, but one slab may give few stones or many. They turned the numbers upside down. They looked for the power of 2 in them, and 5 is not one. Alice tried until the evening. The paver was looking at the orange number on the painter's house, and at last he said what a tradesman does not like to say. He did not know any trick for this one. Professor Abel nodded. He did not know one either.
+That is 1, 2, 5, 26, 677. There is only a 1 more than in the paver's rule. They counted stones, but one slab may give few stones or many. They turned the numbers upside down. They looked for powers of 2, and 5 is not one. That does not prove that there is no new name. But Alice tried until the evening, and she found none. At last the paver said what a tradesman does not like to say. He did not know any trick for this one. Professor Abel nodded. He did not know one either.
 
-But they were not left with nothing. Each number is at least the square of the one before, so it grows at least as fast as the catalogue. And it does not grow much faster. If $b+1$ is at most $a$, then the next number with 1 added is $b^2+2$, and that is at most $(b+1)^2$, because $2b$ is at least 1. So it is at most $a^2$. On the cover this is right, because $1+1=2$, and therefore it goes on for ever. On the other side, $b_1$ is 2, just like the cover. So the slab always lies between two pages that follow each other.
+But one can put a fence on each side of these numbers. The upper fence is the page with the same number. The claim is that $b_n+1$ is at most $a_n$. On the cover this is right, for $1+1=2$. And if it is right on one page, it is right on the next:
+
+$$\begin{aligned}b_{n+1}+1&=b_n^2+2\\&\le b_n^2+2b_n+1\\&=(b_n+1)^2\\&\le a_n^2=a_{n+1}\end{aligned}$$
+
+In the second line the 2 was exchanged for $2b_n+1$, which is at least 3. In the last line the claim for page $n$ was used.
+
+The lower fence is the page before. The number $b_1$ is 2, as on the cover, and from there each number is more than the square of the last one. So $b_n$ is always at least $a_{n-1}$.
 
 | $n$ | Page $n-1$ | Ways for the slab, $b_n$ | Page $n$ |
 |---:|---:|---:|---:|
@@ -113,9 +123,11 @@ But they were not left with nothing. Each number is at least the square of the o
 | 4 | 256 | 677 | 65 536 |
 | 5 | 65 536 | 458 330 | 4 294 967 296 |
 
+This gives only the rough size, for the fences stand far apart. Since page $n$ is the square of page $n-1$, one learns that $b_n$ has at least half as many digits as page $n$, and at most as many.
+
 ![Figure 6. The five ways for a slab of four metres: whole, or in halves, and each half has two ways.](figs/06-en.svg)
 
-If one needs the number itself, one climbs. And with such a rule one is soon there: after five steps one is already at 458 330. The paver wiped the wall, his own part of it, and in the place of the number he wrote for his customers: *Paths of all kinds. We count while you wait.*
+If one needs the number itself, one climbs, and five steps lead to 458 330. The paver wiped the wall, his own part of it, and in the place of the number he wrote for his customers: *Paths of all kinds. We count while you wait.*
 
 ## The road so far
 
@@ -125,14 +137,14 @@ If one needs the number itself, one climbs. And with such a rule one is soon the
 **Another Name**
 
 | A rule may square, a rule may split,
-|     And mixing lets you down.
-| Then ask what else is meant by it
-|     And count another noun.
+|     And mixing fails you then.
+| Look for another name for it,
+|     And start to count again.
 
-| Not paths, but stones: they only double.
-|     Not strength, but what's to pour.
-| Not all the lifts, which gave us trouble:
-|     One stone, and one lift more.
+| The stones of every path will double,
+|     The litres grow by one,
+| And for one stone it is no trouble
+|     To count what has been done.
 
 | And if no other name is found,
 |     Then climb, and hold on tight.
@@ -176,6 +188,6 @@ In the first line the new name is the exponent, in the second it is $\frac1{x_n}
 
 *Source: A. V. Aho and N. J. A. Sloane, "Some Doubly Exponential Sequences", The Fibonacci Quarterly 11 (1973).*
 
-**A quarter of an hour.** The exponent as a new name for a number is called its logarithm. John Napier published a table of logarithms in 1614. In the next summer Henry Briggs travelled for days from London to Edinburgh to see him. When they stood face to face, it is told, they admired each other for almost a quarter of an hour before one of them spoke. Afterwards Briggs calculated for years. His book of 1624 has the logarithms of 30 000 numbers with 14 digits behind the point.
+**A quarter of an hour.** The exponent as a new name for a number is called its logarithm. One has to say of which number the powers are taken. In this tale it was 2, and for Briggs it was 10. John Napier published a table of logarithms in 1614. In the next summer Henry Briggs travelled for days from London to Edinburgh to see him. When they stood face to face, it is told, they admired each other for almost a quarter of an hour before one of them spoke. Afterwards Briggs calculated for years. His book of 1624 has the logarithms of 30 000 numbers with 14 digits behind the point.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Henry Briggs", MacTutor History of Mathematics.*

@@ -124,7 +124,7 @@ Số cuối cùng có hai mươi mốt chữ số, và chữ số nào cũng đ�
 **Hai con số dài đuôi**
 
 | Dài đuôi hai số chung lời:
-| “Thêm cho một nữa là tôi bình phương.”
+| "Thêm cho một nữa là tôi bình phương."
 | Viết ra hai bảng tỏ tường,
 | Trừ cho nhau, hết vấn vương phần thừa.
 | Căn năm chia nốt là vừa,

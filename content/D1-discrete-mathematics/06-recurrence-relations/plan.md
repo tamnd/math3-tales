@@ -40,7 +40,7 @@ The question of the chapter: if each number comes from the numbers before it, ca
 | 6.6 Nonlinear | Squaring: 2, 4, 16, 256. The guess of a power and the mixture both fail | The trick of 6.2 works again | A book of paths of square stones in two colours. Each page has paths twice as long |
 | 6.6 | A new name: write the numbers as powers of 2, and the exponents only double | One must climb | The number of page 10 has 309 digits and runs along the wall to the house of the painter |
 | 6.6 | Upside down: $x_{n+1}=\frac{x_n}{1+x_n}$ becomes adding 1 | Fractions are harder | A bucket of paint that is thinned with water each evening |
-| 6.6 | A new name for the place: $M(n)=2M(n/2)+n$ with $n=2^k$ | A rule must look one place back | Sixteen sample stones that are put in order |
+| 6.6 | A new name for the place: $M(n)=2M(n/2)+n$ with $n=2^k$ | A rule must look one place back | Eight sample stones that are put in order |
 | 6.6 | $b^2+1$: a small extra, and no trick of the chapter helps. One can still climb, and say how fast it grows | Each rule has a formula if one is clever enough | The slab that is cut in the middle or left whole |
 | Workshop | Five numbers do not fix a rule: 1, 2, 4, 8, 16, 31. In the tower each disc moves twice as often as the one below it. Two first numbers and the rule fix the whole row | The row must go on with 32 | A wedding plate with dots on the rim, four coins, four painted boards |
 

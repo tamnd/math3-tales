@@ -58,6 +58,8 @@ if __name__ == '__main__':
     assert all(len(set(slab(2**n))) == len(slab(2**n)) == CUTS[n] and all(sum(p) == 2**n for p in slab(2**n)) for n in range(5))
     assert sorted(slab(4)) == [(1, 1, 1, 1), (1, 1, 2), (2, 1, 1), (2, 2), (4,)]
     assert all(PAGE[n - 1] <= CUTS[n] < PAGE[n] for n in range(1, 8)) and [round(log2(v), 2) for v in CUTS[:5]] == [0, 1, 2.32, 4.7, 9.4]
+    assert all(b + 1 <= a for a, b in zip(PAGE, CUTS, strict=False)) and all(2 * b + 1 >= 3 for b in CUTS)
+    assert all(len(str(PAGE[n])) <= 2 * len(str(CUTS[n])) <= 2 * len(str(PAGE[n])) for n in range(8))
     # "Think about it": cubes from 2, the strength with two litres a day, and the half of a squared row.
     cube = [2]
     for _ in range(3):
