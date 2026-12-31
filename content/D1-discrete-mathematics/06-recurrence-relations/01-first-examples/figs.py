@@ -1,128 +1,176 @@
-"""The pictures of D1 6.1: the queue, the foot on the last stone, the rabbits, and the barge with the red stones."""
-from itertools import product
+"""The pictures of D1 6.1, drawn from the paths, the tower and the lines of sums.py."""
+from sheet import GREY, INK, ORANGE, SAND, Sheet, both
+from sums import P, paths
 
-from kit import GOLD, GREEN, INK, SKIN, cat, line, person, save, text
-
-GREY, SLATE, REDSTONE = '#c9c3b4', '#8f9ba6', '#c4553b'
-WALL, LANE, GRASS, SKY = '#efe4cc', '#d9cdb4', '#b9cc9c', '#e6f1f5'
-NAVY = '#26365e'
-
-
-def stone(x, y, w, h, c, extra=''):
-    """One stone seen from above; (x, y) is its upper left corner."""
-    return f'<rect x="{x+1.5:.1f}" y="{y+1.5:.1f}" width="{w-3:.1f}" height="{h-3:.1f}" rx="5" fill="{c}" stroke="{INK}" stroke-width="1.6" {extra}/>'
-
-
-def path(p, x, y, u, h, colours=None):
-    """A pattern of stones from left to right. A stone of length k is k*u wide."""
-    g, at = '', 0
-    for i, k in enumerate(p):
-        g += stone(x+at*u, y, k*u, h, colours[i] if colours else (GREY if k == 1 else SLATE))
-        at += k
-    return g
-
-
-def paths(n):
-    return [p for k in range(n+1) for p in product((1, 2), repeat=k) if sum(p) == n]
-
-
-def edmund(x, y, s=1.0, look=1, arm=None):
-    return person(('edmund', dict(coat='#4a5560')), x, y, s, look, arm)
-
-
-def fendrisk(x, y, s=1.0, look=1, arm=-50):
-    """The officer of the flags: a thin man in a long blue coat with a flat cap."""
-    return person(('officer', dict(h=146, coat=NAVY, hair='#d9d4c8', legs='#3b3a36')), x, y, s, look, arm)
+LONG = '#a9c6e4'
+TEXT = {
+    'en': dict(
+        short='short stone, 1 metre', long='long stone, 2 metres', gate='gate', unit='metres', one='metre', after='the last stone is short', after2='the last stone is long',
+        left4='5 paths of 4 metres', left3='3 paths of 3 metres', source='from here', free='to here', rest='the 3 smaller discs', count='pieces', line='line', point='one common point', flat='two parallel lines',
+        road=[('City Hall asks', 'paths of 10 metres'), ('Five breaks 1, 2, 3', 'a list is no reason'), ('Look at the end', 'the rest is shorter'),
+              ('Start values', 'then the rule runs'), ('Largest disc', 'nobody is faster'), ('Last line', 'it adds n pieces')],
+        titles=['A short stone of one metre, a long stone of two metres, and the paths short, long and long, short, which both start at the gate',
+                'All paths of one, two, three and four metres: 1, 2, 3 and 5 of them',
+                'The eight paths of five metres in two groups: five end with a short stone, three with a long one',
+                'Three posts. The largest disc is alone on the first, the second is empty, and the three smaller discs stand on the third',
+                'A yard with one, two and three chalk lines: 2, 4 and 7 pieces',
+                'Two yards with three lines each: three lines through one point, and two parallel lines with a third across them. Both have 6 pieces',
+                'Six steps: the question, the broken list, the last stone, the initial values, the largest disc, the last line']),
+    'vi': dict(
+        short='viên ngắn, 1 mét', long='viên dài, 2 mét', gate='cổng', unit='mét', one='mét', after='viên cuối ngắn', after2='viên cuối dài',
+        left4='5 lối dài 4 mét', left3='3 lối dài 3 mét', source='từ đây', free='sang đây', rest='3 đĩa nhỏ hơn', count='mảnh', line='vạch', point='chung một điểm', flat='hai vạch song song',
+        road=[('Tòa Thị chính hỏi', 'lối đi dài 10 mét'), ('Số 5 phá dãy 1, 2, 3', 'dãy chưa phải lý do'), ('Nhìn viên cuối', 'phần còn lại ngắn hơn'),
+              ('Giá trị ban đầu', 'rồi quy tắc chạy'), ('Đĩa to nhất', 'không ai nhanh hơn'), ('Vạch cuối', 'thêm n mảnh sân')],
+        titles=['Một viên ngắn dài một mét, một viên dài dài hai mét, và hai lối đi ngắn, dài và dài, ngắn, cùng bắt đầu từ cổng',
+                'Tất cả các lối đi dài một, hai, ba và bốn mét: có 1, 2, 3 và 5 lối',
+                'Tám lối đi năm mét chia thành hai nhóm: năm lối kết thúc bằng viên ngắn, ba lối kết thúc bằng viên dài',
+                'Ba chiếc cọc. Đĩa to nhất đứng một mình trên cọc thứ nhất, cọc thứ hai trống, ba đĩa nhỏ hơn ở cọc thứ ba',
+                'Một mảnh sân có một, hai và ba vạch phấn: 2, 4 và 7 mảnh',
+                'Hai sân, mỗi sân có ba vạch: ba vạch qua một điểm, và hai vạch song song với một vạch cắt ngang. Sân nào cũng có 6 mảnh',
+                'Sáu chặng: câu hỏi, dãy số bị hỏng, viên cuối, giá trị ban đầu, đĩa to nhất, vạch cuối']),
+}
 
 
-def lommisk(x, y, s=1.0, look=1):
-    """The head of the laundry. The basket hides her face."""
-    g = person(('clara', dict(h=126, coat='#5f86a8', hair='#5a4632')), 0, 0, 1, 1, 6)
-    pile = ''.join(f'<path d="M{16+i%2*3} {-92-i*13} q26 {-9-i%3*2} 56 0 q5 7 0 13 q-28 5 -56 0 q-5 -7 0 -13 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/>' for i, c in enumerate(('#fff', '#dfe9f0', '#fff', '#f3e3c4', '#fff', '#d9e4ec')))
-    basket = f'<path d="M10 -96 H80 L72 -52 H18 Z" fill="#c9a06a" stroke="{INK}" stroke-width="2"/><path d="M12 -84 H78 M14 -72 H76 M16 -62 H74" stroke="#8a6436" stroke-width="2"/><path d="M8 -96 H82" stroke="#8a6436" stroke-width="6" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}{pile}{basket}<circle cx="42" cy="-72" r="5" fill="{SKIN}"/></g>'
+def path(s, x, y, stones, k, h, gate=True, pale=0):
+    """A path from the gate on the left. The last `pale` stones have a heavy frame."""
+    if gate:
+        s.line(x - 7, y - 4, x - 7, y + h + 4, INK, 4)
+    for i, length in enumerate(stones):
+        last = i >= len(stones) - pale
+        s.rect(x, y, length * k - 2, h, SAND if length == 1 else LONG, ORANGE if last else INK, 3 if last else 1.4, r=4)
+        x += length * k
 
 
-def clerk(x, y, s=1.0, look=1):
-    """The clerk who signs for the mayor, with a form."""
-    return person(('edmund', dict(h=128, coat='#2b2a2e', hair='#b9a27a')), x, y, s, look, -10) + f'<g transform="translate({x} {y}) scale({s*look} {s})"><rect x="0" y="-84" width="13" height="66" fill="#2b2a2e"/><path d="M-13 -86 L12 -34" stroke="{GOLD}" stroke-width="4"/><rect x="38" y="-98" width="26" height="34" rx="2" fill="#fff" stroke="{INK}" stroke-width="1.3" transform="rotate(8 50 -80)"/><path d="M43 -86 H59 M43 -79 H59" stroke="{INK}" stroke-width="1.4"/></g>'
+def two_stones(t, num):
+    s, k = Sheet(700, 210), 62
+    path(s, 90, 36, (1,), k, k - 2, gate=False)
+    s.text(90 + k / 2, 124, t['short'], at='middle', size=15)
+    path(s, 250, 36, (2,), k, k - 2, gate=False)
+    s.text(250 + k, 124, t['long'], size=15)
+    for y, w in ((26, (1, 2)), (120, (2, 1))):
+        path(s, 470, y, w, k, k - 2)
+    s.text(463, 202, t['gate'], size=15)
+    return s
 
 
-def rabbit(x, y, s=1.0, c='#8a6a4c', look=1):
-    """A sitting rabbit; (x, y) is the middle of its base."""
-    g = f'<path d="M3 -33 C-2 -54 4 -60 7 -57 C11 -50 10 -40 9 -32 Z M10 -32 C10 -52 17 -58 20 -54 C22 -46 17 -36 15 -30 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="-19" cy="-7" r="6.5" fill="#fff" stroke="{INK}" stroke-width="1"/>'
-    g += f'<path d="M-17 0 C-24 -18 -10 -30 2 -25 C10 -18 13 -8 12 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="11" cy="-26" r="10.5" fill="{c}" stroke="{INK}" stroke-width="1.2"/><path d="M4 0 h11 M-14 0 h13" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/><circle cx="14" cy="-28" r="1.8" fill="{INK}"/><circle cx="21" cy="-25" r="1.8" fill="#d98a8a"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
+def all_small(t, num):
+    s, k, x = Sheet(700, 262), 40, 34
+    for n in range(1, 5):
+        s.text(x + n * k / 2, 24, f"{n} {t['one'] if n == 1 else t['unit']}", bold=True, size=15)
+        for i, w in enumerate(sorted(paths(n))):
+            path(s, x, 40 + i * 34, w, k, 24)
+        s.text(x + n * k / 2, 232, str(P[n]), size=20, bold=True)
+        x += n * k + 62
+    return s
 
 
-def pair(x, y, small):
-    s, c = (.56, '#e6d3b5') if small else (.92, '#8a6a4c')
-    return rabbit(x+13*s, y-3, s, c, -1) + rabbit(x-13*s, y, s, c)
+def sorted_five(t, num):
+    s, k = Sheet(700, 292), 40
+    for x, last, word, rest in ((60, 1, t['after'], t['left4']), (420, 2, t['after2'], t['left3'])):
+        group = sorted(w for w in paths(5) if w[-1] == last)
+        s.text(x + 2.5 * k, 26, word, bold=True)
+        for i, w in enumerate(group):
+            path(s, x, 44 + i * 36, w, k, 26, pale=1)
+        low = 44 + len(group) * 36 + 6
+        s.size(x, low, x + (5 - last) * k - 2, low, rest)
+    return s
 
 
-def shoe(x, y, s=1.0):
-    """A shoe from above, on a stone; (x, y) is its middle."""
-    return f'<g transform="translate({x} {y}) scale({s}) rotate(90)"><path d="M-9 26 C-13 8 -13 -14 -5 -26 C4 -32 13 -22 12 -8 C11 4 9 12 9 26 C6 32 -6 32 -9 26 Z" fill="#7a4a2b" stroke="{INK}" stroke-width="1.8"/><path d="M-6 6 C-2 2 5 2 8 6 L8 25 C5 29 -5 29 -7 25 Z" fill="#d9a41c" stroke="{INK}" stroke-width="1.2"/></g>'
+def tower(t, num):
+    s, floor = Sheet(700, 214), 160
+    posts, high = (130, 350, 570), 22
+    s.line(30, floor, 670, floor, INK, 3)
+    for x in posts:
+        s.line(x, floor, x, 40, GREY, 5)
+    s.rect(posts[0] - 84, floor - high - 1, 168, high, '#f0c9a4', ORANGE, 2.5, r=6)
+    for i, half in enumerate((66, 48, 30)):
+        s.rect(posts[2] - half, floor - 1 - (i + 1) * high, 2 * half, high, LONG, INK, 1.5, r=6)
+    s.path(f'M{posts[0]} 112C{posts[0] + 50} 84 {posts[1] - 60} 84 {posts[1] - 14} 126', stroke=ORANGE, width=2.5)
+    s.poly([(posts[1] - 8, 134), (posts[1] - 21, 126), (posts[1] - 10, 118)], fill=ORANGE)
+    for x, word in zip(posts, (t['source'], t['free'], t['rest']), strict=True):
+        s.text(x, 190, word)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the queue
-    b = [f'<rect width="800" height="430" fill="{SKY}"/><rect y="336" width="800" height="94" fill="{LANE}"/>']
-    b += [f'<rect x="16" y="70" width="300" height="276" fill="{WALL}" stroke="{INK}" stroke-width="2"/><path d="M0 74 L166 6 L332 74 Z" fill="#c2643c" stroke="{INK}" stroke-width="2"/><rect x="34" y="92" width="264" height="44" rx="4" fill="#5a4632" stroke="{INK}" stroke-width="2"/>', path((1, 2, 1, 2, 1, 1), 54, 100, 28, 28)]
-    b += [f'<rect x="42" y="160" width="86" height="186" fill="#7a5830" stroke="{INK}" stroke-width="2"/><circle cx="116" cy="258" r="5" fill="{GOLD}"/>']
-    b += [f'<rect x="196" y="164" width="96" height="74" fill="#cfe3ec" stroke="{INK}" stroke-width="2"/>', line(244, 164, 244, 238, INK, 1.5), cat(270, 237, .6)]
-    b += [path((1, 2, 1, 2, 1, 2, 1), 20, 368, 38, 38), line(0, 346, 800, 346, '#b8a988', 1.5)]
-    b += [edmund(176, 392, 1.25, 1, 66)]
-    b += [f'<g stroke="{SKIN}" stroke-width="3.4" stroke-linecap="round">' + ''.join(f'<path d="M206 256 l{dx} {dy}"/>' for dx, dy in ((-11, -8), (-6, -14), (0, -16), (6, -14), (12, -7))) + '</g>']
-    b += [lommisk(404, 398, 1.25, -1), person('oliver', 252, 414, 1.12, 1, -40), clerk(476, 402, 1.2, -1)]
-    looks = [('#7a4a72', '#a9a39a', 118, 'clara'), ('#8a5a3c', '#5a4632', 134, 'edmund'), ('#4d7c5a', '#2f2320', 108, 'clara'), ('#6f6a88', '#b5702f', 128, 'edmund'), ('#c79a2b', '#3a2c20', 116, 'clara'), ('#5b6f8f', '#8d8a86', 130, 'edmund')]
-    b += [person((w, dict(h=h, coat=c, hair=hair)), 540+i*49, 392-i*7, 1.12-i*.05, -1, -75) for i, (c, hair, h, w) in reversed(list(enumerate(looks)))]
-    save('1-queue.svg', 800, 430, b, 'In front of a shop with stones on its sign, Edmund holds up one hand with five fingers. A woman comes to him behind a laundry basket that is higher than her head. Behind her are a clerk with a form and a long queue')
+def six(t, num):
+    s, w, h = Sheet(700, 258), 200, 180
+    yards = [([((0, 44), (w, 128)), ((50, h), (150, 0)), ((0, 120), (w, 52))], (100, 86), t['point']),
+             ([((0, 30), (w, 90)), ((60, h), (140, 0)), ((0, 100), (w, 160))], None, t['flat'])]
+    for (lines, common, word), x in zip(yards, (90, 410), strict=True):
+        s.rect(x, 20, w, h, SAND, INK, 2)
+        for i, ((a, b), (c, d)) in enumerate(lines):
+            s.line(x + a, 20 + b, x + c, 20 + d, ORANGE if i == 2 else INK, 3.5 if i == 2 else 2.5)
+        if common is None:
+            # the one crossing of the third line with the second
+            (a, b), (c, d) = lines[2]
+            (e, f), (g, k) = lines[1]
+            u = side((e, f), (g, k), (a, b)) / (side((e, f), (g, k), (a, b)) - side((e, f), (g, k), (c, d)))
+            common = a + u * (c - a), b + u * (d - b)
+        s.dot(x + common[0], 20 + common[1], INK, 5.5)
+        spots = middles(lines, w, h)
+        assert len(spots) == 6
+        for i, (a, b) in enumerate(spots):
+            s.text(x + a, 26 + b, str(i + 1), size=16, bold=True)
+        s.text(x + w / 2, 224, word)
+        s.text(x + w / 2, 246, f"{len(spots)} {t['count']}", bold=True)
+    return s
 
-    # ---- 2: the foot on the last stone
-    U, H, b = 58, 46, []
-    left, right = [p for p in paths(5) if p[-1] == 1], [p for p in paths(5) if p[-1] == 2]
-    assert (len(left), len(right)) == (5, 3)
-    b += [f'<rect x="20" y="16" width="362" height="368" rx="12" fill="{GRASS}" opacity=".45"/><rect x="418" y="16" width="362" height="368" rx="12" fill="{GRASS}" opacity=".45"/>']
-    for col, x0 in ((left, 56), (right, 454)):
-        for r, p in enumerate(col):
-            y = 44+r*66
-            b += [path(p, x0, y, U, H, [GREY if k == 1 else SLATE for k in p[:-1]]+['#f0c75e'])]
-    b += [shoe(56+4.5*U, 44+H/2, .8), shoe(454+4*U, 44+H/2, .8)]
-    b += [text(602, 300, '5 + 3 = 8', 40), cat(602, 372, .9)]
-    save('1-foot.svg', 800, 400, b, 'Eight paths of five steps. On the left five of them end in a short yellow stone, on the right three end in a long yellow stone. A shoe stands on the first yellow stone of each side')
 
-    # ---- 3: the rabbits
-    rows = [[(0, True, None)]]
-    for _ in range(5):
-        new = []
-        for i, (_, small, _) in enumerate(rows[-1]):
-            new.append((0, False, i))
-            if not small: new.append((0, True, i))
-        rows.append(new)
-    assert [len(r) for r in rows] == [1, 1, 2, 3, 5, 8]
-    X = lambda r, i: 60+(i+.5)*(660/len(rows[r]))
-    b = [f'<rect width="800" height="500" fill="{GRASS}" opacity=".4"/><rect x="726" y="10" width="64" height="480" rx="6" fill="#9a7142" stroke="{INK}" stroke-width="2"/>']
-    for r in range(1, 6):
-        b += [line(X(r-1, src), 68+(r-1)*80, X(r, i), 30+r*80, '#6f8a4d' if not small else GOLD, 2.2, '' if not small else 'stroke-dasharray="5 5"') for i, (_, small, src) in enumerate(rows[r])]
-    for r, row in enumerate(rows):
-        b += [pair(X(r, i), 68+r*80, small) for i, (_, small, _) in enumerate(row)] + [text(758, 62+r*80, len(row), 34, '#fff')]
-    save('1-rabbits.svg', 800, 500, b, 'Six rows of rabbit pairs with 1, 1, 2, 3, 5 and 8 pairs. Large dark pairs stay, and each of them has one small light pair more in the next row')
+def side(p, q, r):
+    return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
 
-    # ---- 4: the barge
-    b = ['<rect width="800" height="420" fill="#f3d9b8"/><circle cx="640" cy="178" r="46" fill="#f0a24a"/><rect y="190" width="800" height="230" fill="#8fb4c2"/>', '<path d="M0 190 C40 168 120 168 170 190 Z" fill="#9db08a"/>']
-    b += [f'<path d="M{x} {y} h{w}" stroke="#f3d9b8" stroke-width="3" stroke-linecap="round"/>' for x, y, w in ((600, 212, 80), (616, 226, 52), (626, 240, 30), (380, 214, 40), (720, 262, 36))]
-    b += [f'<path d="M250 262 H760 C752 320 726 344 700 350 H306 C278 340 258 306 250 262 Z" fill="#6d4f30" stroke="{INK}" stroke-width="2.5"/><path d="M250 262 H762" stroke="#c79a2b" stroke-width="7"/>']
-    for r, n in enumerate((4, 4, 3)):
-        for i in range(n): b += [stone(318+i*88+r*20, 226-r*34, 86, 34, REDSTONE if (i+r) % 2 else SLATE)]
-    b += [person(('magnus', dict(h=140, coat='#8a7a55', hair='#5a4632')), 712, 264, .98, -1, 20)]
-    b += [f'<path d="M0 330 H250 V420 H0 Z" fill="#a89a80" stroke="{INK}" stroke-width="2"/><path d="M0 352 H250 M60 330 V352 M150 330 V352 M210 330 V352" stroke="{INK}" stroke-width="1"/>']
-    b += [fendrisk(48, 330, 1.12, 1, 24), edmund(120, 332, 1.08, 1, -30), person('oliver', 176, 334, 1.08, 1, 74), line(184, 211, 206, 203, GOLD, 4), person('alice', 226, 334, 1.05, 1, -10)]
-    save('1-barge.svg', 800, 420, b, 'Evening. A barge with a pile of long stones comes to the mole. Half of the stones are grey, and half are red. Fendrisk, Edmund, Oliver and Alice look at them')
 
-    # ---- the play, before it starts
-    b = ['<rect width="420" height="170" fill="#fffdf7"/>', line(210, 14, 210, 156, '#a89878', 1.5)]
-    for x0, col in ((24, ((1, 1, 1), (2, 1))), (246, ((1, 2),))):
-        for r, p in enumerate(col): b += [path(p, x0, 26+r*50, 50, 38, [GREY if k == 1 else SLATE for k in p[:-1]]+['#f0c75e'])]
-    b += [text(321, 122, '?', 40, GREEN)]
-    save('play-still.svg', 420, 170, b, 'Three paths of three steps. Two of them end in a short yellow stone, and one ends in a long one')
+def yard(t, num):
+    s, w, h = Sheet(700, 258), 200, 180
+    lines = [((0, 44), (w, 128)), ((52, h), (150, 0)), ((0, 172), (w, 88))]
+
+    def meet(a, b):
+        (x1, y1), (x2, y2) = a
+        d, e = side(*b, (x1, y1)), side(*b, (x2, y2))
+        f = d / (d - e)
+        return x1 + f * (x2 - x1), y1 + f * (y2 - y1)
+
+    cuts = sorted([lines[2][0], lines[2][1], meet(lines[2], lines[0]), meet(lines[2], lines[1])])
+    regions = [middles(lines[:j + 1], w, h) for j in range(3)]
+    for j in range(3):
+        x, y = 20 + j * 230, 20
+        s.rect(x, y, w, h, SAND, INK, 2)
+        for i in range(j + 1):
+            (a, b), (c, d) = lines[i]
+            if j == 2 and i == 2:
+                for (a, b), (c, d) in zip(cuts, cuts[1:], strict=False):
+                    s.line(x + a, y + b, x + c, y + d, ORANGE, 3.5)
+                for a, b in cuts[1:3]:
+                    s.dot(x + a, y + b, INK, 5.5)
+            else:
+                s.line(x + a, y + b, x + c, y + d, INK, 2.5)
+        for i, (a, b) in enumerate(regions[j]):
+            s.text(x + a, y + b + 6, str(i + 1), size=16, bold=True)
+        s.text(x + w / 2, 234, f"{len(regions[j])} {t['count']}", bold=True)
+    return s
+
+
+def middles(lines, w, h):
+    """The middle of each piece, by looking at small squares of the yard: the point of the piece that is farthest from its edges."""
+    best = {}
+    for a in range(4, w, 4):
+        for b in range(4, h, 4):
+            gaps = [side(p, q, (a, b)) / ((q[0] - p[0])**2 + (q[1] - p[1])**2)**.5 for p, q in lines]
+            free = min([abs(g) for g in gaps] + [a, b, w - a, h - b])
+            sign = tuple(g > 0 for g in gaps)
+            best[sign] = max(best.get(sign, (0, 0, 0)), (free, a, b))
+    return [(a, b) for _, a, b in sorted([v for v in best.values() if v[0] > 5], key=lambda v: (v[2] // 40, v[1]))]
+
+
+def the_road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((two_stones, all_small, sorted_five, tower, yard, six, the_road)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

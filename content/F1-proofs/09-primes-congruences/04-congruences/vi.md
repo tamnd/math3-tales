@@ -1,238 +1,167 @@
 ---
 title: Chiếc đồng hồ bảy giờ
+form: 2
+quote: "Tôi đếm suốt đêm, và sáng ra vẫn khôn đúng bằng tối qua."
+by: "Chiếc đồng hồ trên cửa ra sân, nếu biết nói"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cổng thứ chín chỉ mở cho lá thư ai cũng được đọc mà chỉ một người hiểu. Chuyến thư cuối đi cổng mười là sáu giờ chiều thứ Bảy. Thứ Tư, tem bong khỏi ba trăm lá thư. Thứ Năm, cả sảnh ầm lên tiếng hô, vì tờ hóa đơn đã đến.
+Cạnh cửa ra sân có một cần gạt bằng đồng, phía trên cửa treo chiếc đồng hồ có bảy giờ, từ 0 đến 6. Mỗi bưu kiện đi ra thì gạt cần một cái, và kim nhích thêm một giờ. Xe chở được bảy kiện. Khi kim về 0, người đánh xe hô "Đầy!" rồi cho xe chạy, và chiếc xe sau được đẩy vào cửa.
+
+Sáng thứ Năm, bà trưởng bưu điện ngước nhìn đồng hồ. Kim chỉ số 3, y như tối hôm trước, và trên xe có ba kiện. Mọi thứ đâu vào đấy. Chỉ có điều bà hơi mệt, vì suốt đêm có tiếng gì cứ lách cách bên dưới phòng ngủ. Trên cần gạt còn vướng mấy sợi lông đen.
+
+::: {.verse}
+**Ca đêm**
+
+| Mèo ngồi bên cần gạt,
+| Cạch một cái, kim trôi.
+| Lại cạch thêm cái nữa,
+| Suốt đêm chẳng chịu thôi.
+|
+| Hàng trăm kiện trong gió
+| Đi qua chẳng ai hay.
+| Sáng ra nhìn mặt số:
+| Vẫn số ba, lạ thay!
+|
+| Đủ bảy lần là hết,
+| Kim quay lại chỗ xưa.
+| Đã mấy vòng, ai biết?
+| Mèo ngủ, chẳng buồn thưa.
 :::
 
-"Ba triệu hai trăm năm mươi lăm nghìn không trăm bảy mươi sáu!"
+![Hình 1. Chiếc đồng hồ trên cửa ra sân. Kim cho biết trên chiếc xe chưa đầy đang có mấy kiện.](figs/01-vi.svg)
 
-"Ba triệu năm trăm hai mươi lăm nghìn không trăm linh sáu!"
+Euclid đã gạt bao nhiêu lần? Đồng hồ không biết. Gạt 7 lần thì kim về số 3, mà 70 lần hay 700 lần thì cũng thế. Nhưng đồng hồ cho biết chắc rằng số lần gạt là một bội của 7. Nếu không thì kim đã đứng ở chỗ khác.
 
-"Thưa các ông," người thứ ba nói, "ba triệu hai trăm năm mươi lăm nghìn không trăm linh *sáu*."
+## Những số mà đồng hồ không phân biệt được
 
-Ba người thư ký ngồi bên một cái bàn dài. Người thứ nhất tính bằng bút, người thứ hai tính bằng bàn tính, còn người thứ ba có một cái gối ngồi và tính nhẩm. Trước mặt họ là tờ hóa đơn dài chấm đất.
+Người ta cho chiếc xe ba kiện đi trước, rồi vặn kim về 0. Từ đó đến trưa, Oliver đứng cần gạt. Khi người đánh xe cuối cùng hỏi đã có bao nhiêu kiện đi ra, Oliver ngước lên và đáp: ba kiện. Thật ra là 52, mà $52=7\cdot7+3$. Đồng hồ chỉ giữ lại 3 kiện không nằm trên chiếc xe đầy nào.
 
-"Mỗi năm một lần, cổng mười trả tiền thư," bà Rulvenna nói. "Họ nhận 4 738 bao, mỗi bao giá 687 xu. Đấy là dòng đầu. Từ hôm qua đến giờ vẫn ở dòng đầu."
+Vậy mỗi giờ đại diện cho rất nhiều số cùng một lúc. Kim chỉ số 3 sau 3 kiện, sau 10, 17, 24 kiện, và cả sau 52 kiện. Từ số này sang số kia trong đám ấy, kim luôn đi đúng một số vòng trọn.
 
-"Rồi nó kết thúc thế nào ạ?" Oliver hỏi.
+![Hình 2. Mỗi giờ gom các số của mình. Hai số trên cùng một tia hơn kém nhau những vòng trọn, mỗi vòng bảy.](figs/02-vi.svg)
 
-"Lấy số ở giữa."
+Có hai cách để nói rằng đồng hồ không phân biệt được hai số. Có thể nói: chia cho 7 thì hai số có cùng số dư. Hoặc có thể nói: hiệu của hai số là bội của 7. Hai câu ấy có phải là một không? Nếu cả hai cùng dư 3 thì khi trừ, hai phần 3 mất đi, chỉ còn những nhóm bảy trọn. Ngược lại, nếu hiệu gồm toàn nhóm bảy thì từ số này đến số kia là những vòng trọn, kim đi rồi lại về chỗ cũ, nên số dư như nhau. Vậy hai câu luôn cùng đúng hoặc cùng sai.
 
-"Ở giữa cái gì ạ?"
+Hai số như thế gọi là **đồng dư modulo 7**. Ta viết $52\equiv3\pmod7$. Ba gạch thay cho hai gạch để nhắc rằng hai số ấy chưa chắc bằng nhau.
 
-"Ở giữa ba số. Xưa nay vẫn thế. Thế là công bằng nhất." Tay bà cầm một lá thư, lá duy nhất sáng nay không phải qua ấm nước. Nó đã mở sẵn, và trên đó có dấu ngón tay cái màu trắng. Thấy Alice nhìn, bà nhét nó vào ống tay áo.
+Đồng hồ còn chạy lùi được. Giả sử kim vừa về 0, xe chưa kịp chạy, mà có người bê kiện cuối cùng trở vào nhà. Khi ấy kim lùi về 6. Vậy $-1\equiv6\pmod7$, và hiệu của chúng đúng là 7.
 
-"Tôi lại ở giữa," người thư ký cầm bút nói, vẻ hài lòng.
+## Tính bằng phần còn lại
 
-## Mỗi ngày bảy chuyến thư
+Buổi chiều có thêm 40 kiện đi ra. Nếu đồng hồ bắt đầu từ 0 thì riêng 40 kiện ấy đưa kim đến 5, vì $40=5\cdot7+5$. Lúc trưa kim ở 3. Cô bé Alice đặt ngón tay vào số 3, đếm thêm 5, đi ngang qua số 0 và dừng ở số 1. Mà 92 đúng là $13\cdot7+1$. Chẳng ai cần biết đã có bao nhiêu xe đầy, vì xe đầy không làm kim đổi chỗ.
 
-Phía trên bàn treo một chiếc đồng hồ, và nó có gì đó không ổn. Oliver đếm hai lần. Nó có bảy giờ. Các giờ đi từ 0 đến 6, và chỉ có một cái kim.
+Còn phép nhân thì sao? Một tháng có 27 buổi sáng làm việc. Bà trưởng bưu điện muốn biết sau 27 buổi, mỗi buổi 52 kiện, kim sẽ ở đâu, nếu bắt đầu từ 0. Oliver tính $52\cdot27=1404$ rồi đem chia. Dư 4. Alice thì không tính 1404. Số 52 đứng ở 3, còn 27 đứng ở 6, vì $27=3\cdot7+6$. Cô nhân hai giờ ấy với nhau, $3\cdot6=18$, và 18 đứng ở 4. Có thể chỉ là may.
 
-"Đồng hồ bưu điện đấy," cậu bé chân dài nói. "Một ngày có bảy chuyến thư. Tớ cần mười hai để làm gì?"
+Cô vẽ 1404 kiện thành một hình chữ nhật, dài 52, rộng 27, rồi cắt ở chỗ hết các nhóm bảy trọn.
 
-"Thế hôm nay là ngày nào?"
+![Hình 3. 52 nhân 27 chia làm bốn mảnh. Trong ba mảnh, có một cạnh gồm toàn nhóm bảy. Chỉ góc nhỏ 3 nhân 6 mới có thể để lại số dư.](figs/03-vi.svg)
 
-"Nó không nói. Cái ấy tớ tự biết."
+| Mảnh | Bao nhiêu kiện | Có đầy các xe không? |
+|---|---:|---|
+| 49 · 21 | 1029 | có |
+| 49 · 6 | 294 | có |
+| 3 · 21 | 63 | có |
+| 3 · 6 | 18 | đầy hai xe, còn lại 4 kiện |
 
-Kim đang chỉ số ba. "Kể từ bây giờ, chuyến thư thứ một trăm đi lúc mấy giờ?" cậu bé hỏi, vì cậu ta thích đố người ta câu ấy. "Cậu được nghĩ đến khi tớ buộc xong dây giày."
+Ba mảnh đầu đều có một cạnh là bội của 7, nên cả mảnh cũng là bội của 7. Đồng hồ chỉ nhìn thấy góc nhỏ, và góc nhỏ chính là tích của hai số dư. Điều này không phụ thuộc vào 52 và 27. Số nào cũng gồm những nhóm bảy trọn và một số dư, nên tích nào cũng chia được làm bốn mảnh như thế. Ta được phép lấy số dư **trước** khi cộng hay nhân.
 
-Oliver bắt đầu lần ngón tay quanh mặt đồng hồ. Alice thì không. "Cứ bảy là quay về chỗ cũ," cô nói. "Vậy chị bỏ hết các số bảy đi được. Một trăm là mười bốn lần bảy và hai. Từ ba đi thêm hai. Năm!"
+## Hóa đơn của ông thợ in
 
-Cậu bé còn chưa thắt xong cái nơ. "Đến lúc này phần lớn mọi người mới đếm được ba mươi," cậu ta nói.
+Gần tối, ông thợ in gửi hóa đơn đến. Ông đã giao 2026 tờ tem, mỗi tờ 38 xu, và đòi 76 998 xu. Bà trưởng bưu điện biết tính ông thợ in của mình. Chính ông đã in ra những con tem số 1. Nhưng sau chiếc phong bì hôm thứ Ba, bà chẳng còn bụng dạ nào mà nhân nữa.
 
-"Nó vứt các ngày đi," Oliver nói và nhìn chiếc đồng hồ bằng con mắt khác. "Nó chỉ giữ phần dư. Ba, mười, mười bảy, một trăm linh một, với nó đều như nhau. Nó tưởng đó là *một* số."
+Dưới chiếc đồng hồ có một ngăn kéo đựng những mặt số khác. Alice lấy mặt số có chín giờ. Cô chọn số chín là vì cách ta viết các con số. Mười hơn chín 1 đơn vị, một trăm hơn 99 cũng 1 đơn vị, một nghìn hơn 999 cũng 1 đơn vị. Vậy trên mặt số này, 10, 100 và 1000 đều đứng ở 1.
 
-"Thế thì làm thư ký tồi lắm," người có cái gối nói.
+![Hình 4. Số 2026 trên mặt số chín giờ. Mỗi nghìn, mỗi trăm, mỗi chục chỉ để lại 1. Cộng lại thì được tổng các chữ số.](figs/04-vi.svg)
 
-"Vâng," Alice chậm rãi nói. "Nhưng làm *nhân chứng* thì tốt."
+Số 2026 gồm hai nghìn, 0 trăm, hai chục và sáu đơn vị. Trên mặt số chín giờ, số ấy thành $2+0+2+6=10$, mà 10 là 1. Muốn biết một số đứng ở đâu, chỉ việc cộng các chữ số của số ấy. Cũng thế, 38 cho $3+8=11$, tức là 2. Vậy tích đúng phải đứng ở $1\cdot2=2$. Còn hóa đơn? Số 76 998 có tổng các chữ số là 39, rồi $3+9=12$, rồi 3.
 
-## Cái vòng chín giờ nói gì?
+Kim của hóa đơn ở số 3, kim của tích đúng ở số 2. Vậy hóa đơn sai. Chưa ai nhân 2026 với 38 mà vẫn chắc chắn là sai.
 
-"Trong một phép tính, có thể vứt các số bảy đi từ đầu, hoặc ở giữa, hoặc ở cuối," Alice nói. "Đằng nào cũng đến đúng một chỗ. Vậy chị không cần biết 4 738 nhân 687 là bao nhiêu. Chị hỏi đồng hồ xem kết quả *phải* ở đâu. Rồi chị hỏi ba số của các bác đang ở đâu."
+Ông thợ in xin lỗi và gửi hóa đơn khác. Lần này là 76 898 xu. Cộng các chữ số được 38, rồi 11, rồi 2. Oliver với lấy bút định viết chữ "đúng". Đồng hồ đã đồng ý rồi còn gì?
 
-"Đâu cần đồng hồ bảy giờ," Oliver nói. "Lấy cái nào cũng được mà. Em thì lấy cái mười giờ. Đó là chữ số cuối, chẳng phải chia gì cả." Cậu học được điều này từ một người tên là Tay Ngắn. "Tám nhân bảy là năm mươi sáu. Vậy nó phải kết thúc bằng sáu."
+Alice lắp lại mặt số bảy giờ. Ở đó 2026 đứng ở 3, vì $2026=289\cdot7+3$, và 38 cũng đứng ở 3. Tích đứng ở 9, tức là ở 2. Nhưng $76\,898=10\,985\cdot7+3$ lại đứng ở 3.
 
-Họ nhìn ba tờ giấy. Sáu, sáu và sáu.
+| | Phải đứng ở | Hóa đơn đầu, 76 998 | Hóa đơn sau, 76 898 |
+|---|---:|---:|---:|
+| Mặt số chín giờ | 2 | 3 | 2 |
+| Mặt số bảy giờ | 2 | 5 | 3 |
 
-"Nhân chứng không thấy gì," người có cái gối nói.
+![Hình 5. Hóa đơn thứ hai trên hai mặt số. Mặt số chín giờ không thấy gì, mặt số bảy giờ thấy có chỗ sai.](figs/05-vi.svg)
 
-Oliver không chịu thôi. Cậu lấy viên phấn trên bàn, vẽ xuống nền gạch một cái vòng to đến mức đi trên đó được, và vạch chín vạch, từ 0 đến 8.
+Hóa đơn thứ hai cũng sai. Số đúng là 76 988. Ông thợ in đã viết đổi chỗ hai chữ số 8 và 9, mà tổng các chữ số thì không để ý đến chỗ đứng.
 
-"Sao lại chín?" Alice hỏi.
+Hai số đứng ở hai giờ khác nhau thì khác nhau. Hai số đứng cùng một giờ thì có thể bằng nhau, cũng có thể hơn kém nhau những vòng trọn. Vậy đồng hồ chứng minh được rằng một hóa đơn sai, nhưng không mặt số nào chứng minh được rằng hóa đơn đúng.
 
-"Bảy là của chị, còn mười thì chẳng nói gì." Cậu ra đứng ở số không. "Mười bước," cậu nói, rồi đi, rồi đứng ở số một. "Bây giờ đến một trăm." Cậu bắt đầu, rồi dừng. "Thế thì đến tối mất. Một trăm là mười lần mười bước. Mà mười bước thì cũng như *một* bước."
+## Một việc không làm được
 
-Bạn thấy sao? Trên cái vòng này, đi mười bước cũng đến đúng chỗ như đi một bước. Vậy đi một trăm bước, rồi một nghìn bước thì đến đâu? Và nếu muốn biết 4 738 đứng ở đâu, bạn phải đi những bước nào?
+Trên đồng hồ nào ta cũng cộng, trừ, nhân được. Oliver đoán là cũng giản ước được. Nếu $2\cdot a$ và $2\cdot b$ đứng cùng một giờ thì $a$ và $b$ có phải đứng cùng một giờ không? Trên mặt số sáu giờ, $2\cdot3=6$ đứng ở 0, và $2\cdot0$ cũng đứng ở 0. Nhưng 3 và 0 là hai giờ khác nhau. Muốn chia hết cho 6, số $2\cdot(a-b)$ phải có một thừa số 2 và một thừa số 3. Số 2 đứng ngoài đã góp thừa số 2, nên $a-b$ chỉ còn phải góp thừa số 3. Hiệu ấy không cần chia hết cho 6.
 
-"Một," Oliver nói. "Một trăm cũng là *một*! Còn một nghìn là mười lần một trăm, thế lại là một! Tất cả đều là một!" Cậu nhảy tại chỗ. "Vậy bốn nghìn là bốn bước, bảy trăm là bảy, ba mươi là ba, tám là tám. Em đi các chữ số! Chỉ các chữ số thôi, hết chữ này đến chữ kia!"
+![Hình 6. Mặt số sáu giờ. Hai lần 3 và hai lần 0 rơi vào cùng một giờ.](figs/06-vi.svg)
 
-Cậu đi. Bốn, bảy, ba và tám là hai mươi hai, và cậu dừng ở số 4. Rồi cậu đi 687, tức là hai mươi mốt bước, và dừng ở số 3. "Bốn nhân ba là mười hai," cậu nói, "mà mười hai ở chỗ số 3. Vậy nó phải ở số 3."
+Trên mặt số bảy giờ thì số 2 ấy vô hại. Nếu $2a-2b=2\cdot(a-b)$ chia hết cho 7 thì theo bổ đề Euclid (truyện 9.1), 2 chia hết cho 7 hoặc $a-b$ chia hết cho 7, mà 2 thì không. Vậy $a$ và $b$ đứng cùng một giờ. Khi số giờ là số nguyên tố, ta giản ước được mọi thừa số không đứng ở 0.
 
-![Hình 1. Cái vòng chín giờ. Mười bước thì dừng ở số 1, một trăm và một nghìn bước cũng vậy. Vì thế chỉ cần đi các chữ số.](figs/1-ring.svg)
+## Con đường đã đi
 
-Rồi cậu đi ba đáp số, và ba người thư ký nhoài qua bàn để nhìn chân cậu. Ba triệu năm trăm hai mươi lăm nghìn không trăm linh sáu là hai mươi mốt bước, đến số 3. Ba triệu hai trăm năm mươi lăm nghìn không trăm linh sáu cũng hai mươi mốt bước. Số ở giữa thì hai mươi tám bước. Oliver đứng ở số 1.
+![Hình 7. Điều gì dựa vào điều gì. Từ một câu về những vòng trọn mà ra cách tính, phép thử bằng số chín và giới hạn của phép thử ấy.](figs/07-vi.svg)
 
-Bên bàn im phăng phắc.
+::: {.verse}
+**Điều đồng hồ biết**
 
-"Chắc tôi nhớ nhầm một con bảy," cuối cùng người thư ký cầm bút nói. Ông đặt bút xuống. "Tôi ở giữa bao nhiêu năm rồi nhỉ?"
+| Bao nhiêu vòng trọn bỏ đi,
+|     Đồng hồ chỉ giữ những gì còn dư.
+| Đem nhân, đem cộng từ từ,
+|     Giờ ra vẫn đúng, y như số đầy.
+|
+| Kim mà lệch hóa đơn này
+|     Thì bà cứ trả lại ngay, rõ ràng.
+| Còn khi khớp, chớ vội vàng:
+|     Có khi vẫn khớp mà đang sai rồi.
+:::
 
-"Mười một," bà Rulvenna nói.
-
-## Một nhân chứng không nhìn thấy ai đứng ở đâu
-
-Còn lại hai người. Trên vòng, cả hai đều đứng ở số 3.
-
-"Nhưng hai số ấy có giống nhau đâu!" cậu bé nói.
-
-"Chúng có cùng các chữ số," Oliver nói. "Hai, năm, năm với năm, hai, năm. Bác ấy đổi chỗ hai chữ số." Cậu nhìn cái vòng của mình, và nó đã làm cậu thất vọng. "Nó không thấy được chuyện đó. Với cái vòng, số hai là hai bước, đứng ở đâu cũng thế. Vừa nãy em mừng chính vì điều ấy."
-
-"Vậy đến lượt chị," Alice nói.
-
-Cô chia cho bảy, trên giấy, vì với bảy thì chẳng có mẹo nào với các chữ số. 4 738 dư 6, còn 687 dư 1. Sáu nhân một là 6. Vậy kim phải chỉ số 6. Đáp số của cái gối dư 6. Đáp số của bàn tính dư 2.
-
-"Đấy," Alice nói.
-
-Người thư ký có bàn tính đẩy một hạt về chỗ cũ và bảo là tại gió lùa.
-
-"Còn bác cầm bút thì sao ạ?" Oliver hỏi. "Đồng hồ của chị nói gì về bác ấy?"
-
-Alice tính. Dư 6. Chiếc đồng hồ bảy giờ sẽ cho ông đi qua mà không nói một lời. Ông sai bảy mươi, mà bảy mươi là trọn mấy ngày.
-
-![Hình 2. Ba đáp số và ba chiếc đồng hồ. Mỗi đồng hồ nói đáp số phải ở đâu. Dấu chéo đỏ nghĩa là đáp số ở chỗ khác.](figs/2-witness.svg)
-
-"Vậy là tôi," người có cái gối nói và ngồi thẳng lên. "Các đồng hồ tha bổng tôi rồi."
-
-"Không ạ," Alice nói.
-
-"Chúng đều nói sáu, ba và sáu mà!"
-
-"Chúng không có gì để chê bác thôi. Hai chuyện khác nhau ạ. Nếu bác sai đúng bảy nhân chín nhân mười thì trên cả ba đồng hồ bác vẫn đứng đúng chỗ, mà bác vẫn sai." Cô tính ra ở lề giấy. "Tức là sai 630. Khi ấy bọn cháu vẫn đứng đây và chúc mừng bác."
-
-"Đồng hồ nói được chữ *không*," giáo sư nói. Ông đã vào từ lúc nào, tay cầm tách trà, ngồi lên đoạn cuối tờ hóa đơn. "Nó không nói được chữ *có*."
-
-Thế là rốt cuộc họ vẫn phải tính lại dòng đầu một lần nữa, cùng nhau, thật chậm, mỗi người một cột. Mất mười lăm phút. Kết quả là 3 255 006. Người có cái gối không nói gì. Ông chỉ lật mặt cái gối.
-
-## Vết mực
-
-Dòng thứ hai ngắn, nhưng hôm thứ Tư nó nằm gần cái ấm. Trên đó ghi *4 lọ mực, mỗi lọ*, rồi đến một vết nhòe. Của tổng số ở cuối dòng chỉ còn đọc được chữ số cuối cùng. Đó là số 2.
-
-"Cái này cháu làm được," Alice nói. "Trên đồng hồ mười giờ. Bốn nhân gì đó thì ở số 2. Bốn nhân ba là mười hai. Vậy cháu chia cho bốn, và mỗi lọ ba xu."
-
-"Tám," cậu bé chân dài nói.
-
-"Ba! Bốn nhân ba..."
-
-"Một lọ giá tám xu. Em là người đi mua mà."
-
-Alice nhìn tờ giấy của mình. Bốn nhân tám là ba mươi hai. Cũng ở số 2.
-
-"Nhưng chị đã *chia* mà," cô nói. "Bốn lần cái này bằng bốn lần cái kia thì cái này bằng cái kia. Lúc nào cũng thế!"
-
-"Với xu thì thế," Oliver nói. "Trên đồng hồ thì không." Cậu lấy viên phấn thứ hai và đi trên đồng hồ mười giờ, mỗi bước bốn giờ. Bốn, tám, hai, sáu, không. Rồi lại bốn. "Em chỉ đến được các số chẵn. Mà số nào em cũng đến hai lần. Khi em đứng ở số 2, em không biết đấy là lần đầu hay lần thứ hai."
-
-"Em làm với cái của chị đi," Alice nói.
-
-Cậu làm thế trên đồng hồ bảy giờ. Bốn, một, năm, hai, sáu, ba, không. Cậu đứng im. "Em đến được *tất cả*," cậu nói. "Mỗi số một lần. Trên cái của chị thì chia được đấy."
-
-"Sao lại trên cái của chị?"
-
-Cả hai nhìn hai chiếc đồng hồ, và chẳng chiếc nào có chữ *vì* cho họ.
-
-![Hình 3. Mỗi bước bốn giờ. Trên đồng hồ mười giờ chỉ đến được năm chỗ, mỗi chỗ hai lần. Trên đồng hồ bảy giờ thì đến đủ mọi chỗ, mỗi chỗ một lần.](figs/3-fours.svg)
+Trong ngăn kéo còn một thứ nữa, một tay quay nhỏ có đề chữ "nhân". Vặn tay quay vào sau lưng đồng hồ thì kim không nhích từng giờ một nữa. Mỗi vòng quay, giờ đang chỉ được nhân với một số định trước. Oliver đặt tay quay ở số 3 và kim ở số 1. Cứ quay, quay mãi, kim sẽ đi những đâu, và có khi nào trở về số 1 không?
 
 ## Bí mật toán học
 
-Cho $n\ge1$. Hai số nguyên $a$ và $b$ **đồng dư modulo $n$** nếu $n$ chia hết $a-b$. Ta viết $a\equiv b\pmod n$. Điều đó xảy ra đúng khi cả hai có cùng số dư khi chia cho $n$, tức là khi chúng đứng ở cùng một giờ trên đồng hồ có $n$ giờ. Tất cả các số đứng ở một giờ làm thành một **lớp thặng dư**.
+Trong phần thứ hai của khung dưới đây, $a'$ là một số khác có thể đứng thay cho $a$, như số 3 đã đứng thay cho 52.
 
-*Lúc nào cũng được rút gọn.* Nếu $a\equiv a'$ và $b\equiv b'$ modulo $n$ thì cũng có $$a+b\equiv a'+b',\qquad ab\equiv a'b'.$$ Với tích, hãy nhìn $$ab-a'b'=a(b-b')+(a-a')b'.$$ Cả hai phần bên phải đều chia hết cho $n$. Làm đi làm lại như thế thì được $a^k\equiv a'^k$.
+> **Đồng dư.** Cho số tự nhiên $n\ge1$. Hai số nguyên $a$ và $b$ đồng dư modulo $n$ nếu $n\mid a-b$. Ta viết $a\equiv b\pmod n$. Điều này xảy ra khi và chỉ khi $a$ và $b$ có cùng số dư khi chia cho $n$.
+>
+> **Tính toán.** Nếu $a\equiv a'$ và $b\equiv b'\pmod n$ thì $a+b\equiv a'+b'$, $a-b\equiv a'-b'$ và $a\cdot b\equiv a'\cdot b'\pmod n$. Do đó $a^k\equiv(a')^k\pmod n$ với mọi số tự nhiên $k$.
 
-*Phép thử với số chín.* Vì $10\equiv1\pmod9$ nên $10^k\equiv1$ với mọi $k$. Vậy mỗi số đồng dư với tổng các chữ số của nó modulo 9. Người ta gọi đó là phép bỏ chín.
+Ký hiệu $a\equiv b\pmod n$ đọc là "$a$ đồng dư với $b$ modulo $n$". Số $n$ là số giờ trên mặt đồng hồ.
 
-*Không được chia.* Từ $4\cdot3\equiv4\cdot8\pmod{10}$ không suy ra $3\equiv8$. Khi nào vẫn giản ước được thì 9.5 sẽ nói. Số mũ cũng không được rút gọn: $10\equiv3\pmod7$, nhưng $2^{10}\equiv2$ còn $2^3\equiv1$.
+Với phép nhân, chỉ cần một dòng:
 
-Được lợi gì? Số $7^{100}$ có 85 chữ số. Nhưng $7^4=2401\equiv1\pmod{10}$, nên $7^{100}=(7^4)^{25}\equiv1$. Nó kết thúc bằng 1, và chẳng ai phải viết nó ra.
+$$ab-a'b'=a\cdot(b-b')+(a-a')\cdot b'.$$
 
-::: {.play #clock-witness}
-![](figs/play-still.svg)
+Cả hai dấu ngoặc đều là bội của $n$, nên cả vế phải cũng thế. Ở Chương 6, quan hệ tương đương là quan hệ chia mọi vật thành các lớp, và mỗi vật nằm trong đúng một lớp. Đồng dư là một quan hệ như thế. Mỗi lớp đồng dư là một giờ cùng với mọi số của giờ ấy.
 
-**Các nhân chứng.** Bạn nhận bốn tờ hóa đơn, trên mỗi tờ có vài đáp số, và một đáp số đúng. Hãy gọi các đồng hồ 7, 9, 10 hoặc 11 giờ ra làm nhân chứng. Mỗi đồng hồ gạch đi những đáp số đứng sai giờ. Bạn có thể đi đến một đáp số duy nhất với thật ít đồng hồ không? Ở tờ cuối cùng thì đừng tin ai. Trên giấy, hãy lấy $23\cdot46$ và các đáp số 1 058, 1 085 và 1 168.
+**Quy tắc số chín.** Vì $10\equiv1\pmod9$ nên mọi lũy thừa của mười đều đồng dư với $1$. Vậy mỗi số đồng dư modulo $9$ với tổng các chữ số của số ấy.
+
+**Một lời cảnh báo.** Từ $c\cdot a\equiv c\cdot b\pmod n$ chưa thể suy ra $a\equiv b\pmod n$. Nếu $c$ và $n$ nguyên tố cùng nhau thì suy ra được.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đồng dư modulo 7 | Trên xe vẫn ba kiện, mặc cho mèo gạt cả đêm | Chỉ phần còn lại là đáng kể |
+| Cùng số dư, hay hiệu là bội của 7 | Từ số này đến số kia là những vòng trọn | Hai cách nói một điều |
+| Lấy số dư trước khi nhân | Góc nhỏ 3 nhân 6 | Tính tích lớn mà không cần số lớn |
+| Tổng các chữ số | Mỗi chục, mỗi trăm chỉ để lại 1 | Thử nhanh một phép tính |
+| Phép thử khớp chưa phải là chứng minh | Hóa đơn có hai chữ số đổi chỗ | Cùng giờ: đúng, hoặc sai những vòng trọn |
+
+## Thử nghĩ xem
+
+1. Chữ số tận cùng của $7^{100}$, tức là tích của một trăm số 7, là chữ số nào? Mặt số có mấy giờ thì giúp được ta?
+2. Có người bảo $4372\cdot59=257\,848$. Hãy thử lại bằng số chín.
+3. Trên mặt số bảy giờ, 10 và 3 đứng cùng một chỗ. Có được thay số mũ 10 trong $2^{10}$ bằng 3 không? Hãy tính cả hai lũy thừa rồi so hai giờ.
+
+::: {.answers}
+**Lời giải.** 1. Chữ số tận cùng là giờ trên mặt số mười giờ. Ở đó $7\cdot7=49$ đứng ở 9, và $9\cdot9=81$ đứng ở 1. Vậy bốn số 7 cho ta 1, mà một trăm số 7 là 25 nhóm bốn. Chữ số tận cùng là 1. 2. Số 4372 có tổng các chữ số là 16, đứng ở 7. Số 59 có tổng 14, đứng ở 5. Tích phải đứng ở $35$, tức là ở 8. Nhưng 257 848 có tổng 34, đứng ở 7. Vậy sai. (Số đúng là 257 948.) 3. Không. $2^3=8$ đứng ở 1, còn $2^{10}=1024=146\cdot7+2$ đứng ở 2. Số mũ không phải là một giờ. Số mũ đếm số lần nhân.
 :::
 
-## Thử tại nhà: chữ số bị lấy mất
+## Ghi chú lịch sử
 
-Hãy nhờ ai đó viết một số dài và thầm cộng các chữ số lại. Rồi họ lấy số ấy trừ đi tổng vừa tính. Trong kết quả, họ gạch một chữ số, nhưng không được gạch số 0, rồi đọc cho bạn các chữ số còn lại theo thứ tự nào cũng được. Bạn cộng những gì nghe thấy. Còn thiếu bao nhiêu để đến bội tiếp theo của chín thì đó là chữ số bị gạch. Nếu không thiếu gì thì đó là số 9. Hãy nghĩ xem vì sao lại được, và vì sao họ phải để yên số không.
+**Số 8 để riêng ra.** Phép thử bằng số chín có từ lâu. Fibonacci, người Ý, dùng nó trong cuốn "Liber abaci" năm 1202. Ông chia 13 976 cho 23, được 607 và còn dư 15. Có đúng không? Trên mặt số chín giờ, 13 976 đứng ở số 8, và ông dặn người đọc để riêng số 8 ấy ra. Số 607 đứng ở số 4, số 23 đứng ở số 5. Tích của chúng là 20, tức là 2. Cộng thêm phần dư 15 thì $2+15=17$, lại đứng ở số 8, đúng bằng số đã để riêng.
 
-## Câu đố
-
-1. Hôm nay là thứ Ba. 1 000 ngày nữa là thứ mấy?
-2. Chữ số cuối cùng của $3^{2026}$ là gì? Trước hết hãy xem các lũy thừa của 3 đi quanh đồng hồ mười giờ thế nào.
-3. Một người thư ký nói 111 111 nhân 111 111 là 12 345 654 321. Hãy hỏi các đồng hồ chín, mười và bảy giờ. Có chiếc nào chê gì không?
-
-::: answers
-**1.** Thứ Hai. $1000=142\cdot7+6$, và sáu ngày sau thứ Ba, hay một ngày trước nó, là thứ Hai. **2.** Chúng đi 3, 9, 7, 1 rồi lại từ đầu. $2026=506\cdot4+2$, nên đó là số 9. **3.** Không. Chín: $6\cdot6=36\equiv0$, và các chữ số của đáp số có tổng 36. Mười: $1\cdot1=1$. Bảy: $111111=7\cdot15873$, nên hai bên đều ở số 0. Đáp số ấy cũng đúng thật, nhưng các đồng hồ chưa chứng minh điều đó.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Chẳng tờ hóa đơn nào tệ đến thế, và chẳng ai lấy số ở giữa. Nhưng phép bỏ chín thì đã là việc thật trong các phòng kế toán thật suốt mấy trăm năm. Các đồng hồ cũng không nghiêm như trong truyện. Nếu ai đó tính sai một cách tình cờ, cái vòng chín bỏ sót khoảng một lần trong chín lần, còn bảy, chín và mười cùng nhau thì bỏ sót khoảng một lần trong 630 lần. Với ba cái vòng phấn thì thế cũng không tệ.
-
-## Trên bến tàu
-
-Buổi tối, người thư ký cầm bút quét phấn, nhưng ông chừa cái vòng ra. Ông đi hóa đơn của chính mình trên đó, tiền sữa. Vừa đi ông vừa có cái để đọc.
-
-::: verse
-| Mười là một, trăm cũng là một,
-| bỏ hết chín đi, còn một chút thôi.
-| Tôi sai thì nó mách tôi,
-| ai đúng nó chẳng có lời nào đâu.
-:::
-
-Oliver ngồi trên bậc cửa đã mòn trước nắp khe thư bằng đồng, cái hộp sắt đặt trên đầu gối. Dưới con số lớn có một dòng chữ nhỏ. Hôm thứ Hai nó chẳng nói gì với cậu.
-
-*3233. Nhân mười bảy lần. Giữ phần dư. Viết lên thẻ.*
-
-"Chị Alice," cậu nói. "Đây là một chiếc đồng hồ."
-
-Cô đến ngồi xuống cạnh cậu. "Có 3 233 giờ," cô nói. "Người ta nghĩ ra một số, vặn các bánh xe đến số ấy, rồi đóng nắp. Rồi nhân số ấy với chính nó đến khi có đủ mười bảy lần, và lúc nào cũng vứt 3 233 đi. Phần dư thì viết lên thẻ."
-
-"Và ai cũng đọc được. Nhưng muốn biết số ban đầu *là gì* thì phải đi giật lùi."
-
-"Trên đồng hồ không chia được."
-
-"Trên cái của chị thì được mà," Oliver nói.
-
-Họ nhìn nắp hộp. Đây là chiếc đồng hồ kiểu bảy giờ, hay kiểu mười giờ? Nhìn từ ngoài thì không biết được.
-
-"Em muốn có một cái nhỏ hơn trước đã," Oliver nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Fibonacci để riêng một số**
-
-Trong cuốn *Liber abaci* năm 1202, Leonardo xứ Pisa, tức Fibonacci, chia 13 976 cho 23. Ông được 607, và còn dư 15. Rồi ông thử lại bằng phép bỏ chín, và phần còn lại ông gọi là *pensa*. Ông viết rằng pensa của 13 976 "là 8, và hãy để riêng nó ra". Pensa của 607 là 4, của 23 là 5. Nhân lại được 20, và pensa của nó là 2. Ông cộng thêm 15, được 17, "pensa của nó là 8, như ở trên ta đã để riêng". Năm 1494, Luca Pacioli khen phép thử này nhanh và hợp với nhà buôn.
-
-*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục "Casting out nines", theo bản dịch của Michel Ballieu.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Ba lần, một lần, ba lần, một lần**
-
-Chữ số cuối dưới mã vạch trên gói hàng là một nhân chứng. Với mã Mỹ có mười hai chữ số, người ta lấy chữ số thứ nhất ba lần, chữ số thứ hai một lần, chữ số thứ ba ba lần, và cứ thế. Tổng phải kết thúc bằng 0. Nhờ vậy máy quét nhận ra mọi lỗi sai một chữ số. Nếu hai chữ số cạnh nhau bị đổi chỗ, nó nhận ra trong 88,9 phần trăm trường hợp, vì hệ số 3 và 1 nhìn thấy chữ số đứng ở đâu. Nó mù khi hai chữ số hơn kém nhau 5. Theo một nghiên cứu, 79,1 phần trăm lỗi là sai một chữ số, và 10,2 phần trăm là đổi chỗ hai chữ số cạnh nhau.
-
-*Nguồn: Joseph A. Gallian, "The Mathematics of Identification Numbers", The College Mathematics Journal 22, 1991.*
-:::
-
-::: links
-**Truyện sau:** 9.5, *Bước chân quay về nhà*. Họ làm một cái hộp nhỏ có số 11 trên nắp, và Alice mở nó mà không cần chìa.
-
-**Quay lại:** Trong 6.5, Tay Ngắn chỉ nhìn chữ số cuối cùng. Trong T1 1.1 có bảy cái ghế xếp thành vòng tròn, và một người nhảy múa ngồi lên chúng.
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Gửi Oliver, trên đồng hồ mười hai giờ, chúng tôi đã thử mọi cỡ bước từ 1 đến 11. Chỉ bốn cỡ đi được đến đủ mọi giờ: 1, 5, 7 và 11. Bảy cỡ kia bán nửa giá. Edmund & Sons, chi nhánh Bước Chân."*
-
-**Trong Math3 Handbook:** F1, mục 9.4, định nghĩa `def:congruence` và `def:residue-class`, mệnh đề `prop:pc-same-remainder` và `prop:pc-congruence-arithmetic`, các ví dụ `ex:pc-last-digit`, `ex:pc-powers-of-three` và `ex:pc-casting-out-nines`, và lời cảnh báo `pit:pc-no-division`.
-:::
+*Nguồn: Jeff Miller và các cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (C)", mục "Casting out nines", MacTutor History of Mathematics Archive.*
