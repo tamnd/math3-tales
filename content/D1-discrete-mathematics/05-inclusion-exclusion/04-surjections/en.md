@@ -1,243 +1,182 @@
 ---
 title: Nobody Goes Home without a Letter
+form: 2
+quote: "Nobody writes to me, and I always answer by return of post."
+by: "Professor Abel"
 ---
 
-::: sofar
-**The story so far.** The chance that not one letter is right is a little more than one in three. The night watch heard the end of this sentence and not the beginning, and he went away. His lantern stands on the lowest step, and his window is dark. Nobody showed the hours last night. Three digits for the *Report of a Misfortune* are still missing.
+Professor Abel had brought his reading glasses, because he had been told that there would be letters. Nobody ever writes to him. He had put on a clean collar.
+
+On the table lay seven letters. The storm had washed the addresses off them, and nobody would ever find out whose they were. The regulations of the post say that each letter must be given to somebody. They do not say to whom. The lady who had wished for one the evening before had gone home, and in her joy she had forgotten to leave her address. So the night sorter had invited three people who never got any letters either: Alice, Oliver and the professor.
+
+He set out three trays, one for each of them, and to be fair he took a die from the box of lost property. One or two meant Alice, three or four meant Oliver, five or six meant the professor. He threw it once for every letter. When he had finished, Alice had four letters and Oliver had three. In the third tray lay Euclid, who had found that it was just his size.
+
+![Figure 1. Seven letters for three trays. The third one is not empty, but there is no letter in it.](figs/01-en.svg)
+
+The professor said that it did not matter at all, and he took off his glasses, and put them on again. Nobody could look at this for long. "How often does that happen?" asked Oliver. What do you think? If the night sorter gave out seven letters like this on a hundred evenings, on how many of them would somebody go home with nothing?
+
+## What a way is
+
+We count ways to give out the letters. The letters are different, for one is blue and one smells of lavender, and the people are different too. A **way** says for each letter who gets it. It does not say in which order the letters are handed over, and it does not matter how they lie in the tray.
+
+A rule that sends each letter to exactly one person is what mathematicians call a **function** from the letters to the people. If everybody gets at least one letter, the function is **onto**, or a **surjection**. We write $\operatorname{Sur}(7,3)$ for the number of surjections from seven letters to three people. This is the number we are looking for.
+
+All the ways together are easy to count. The first letter has $3$ places to go, the second again $3$, and so on, so there are $3^7=2187$. The die treats the three trays alike and does not remember what it did before. So all $2187$ ways are equally likely, and the share of the bad ways will answer Oliver's question.
+
+## One for each, and then the rest
+
+Oliver knew at once how to do it so that nobody is left out. First everybody gets one letter, and after that the rest may fall as they like. That is a good way to give out letters. Is it also a good way to count?
+
+Let us try it with four letters. Alice gets one of $4$, Oliver one of the $3$ that are left, the professor one of $2$. The last letter may go to any of the $3$. This makes $4\cdot3\cdot2\cdot3=72$ ways.
+
+But look at the trays when it is over. The professor has letters $1$ and $2$. Perhaps letter $1$ was his first one and letter $2$ came later as the rest. Perhaps it was the other way round. The trays do not know. It is one way, and Oliver has counted it twice.
+
+![Figure 2. Two stories, and the same letters in the same trays. The dashed letter came last.](figs/02-en.svg)
+
+With four letters this happens to every way, for there is always one person with two letters. So Oliver may halve his number, and $36$ is right. He was delighted, and proposed to halve from now on. With five letters he gets $5\cdot4\cdot3\cdot9=540$, and half of it would be $270$. The truth is different:
+
+| Letters in the trays | Ways | Each is counted by Oliver | Oliver's number |
+|---|---:|---:|---:|
+| three, one, one | 60 | 3 times | 180 |
+| two, two, one | 90 | $2\cdot2=4$ times | 360 |
+| together | 150 | | 540 |
+
+Any of three letters may have been the first in a tray of three. In two trays of two there are two choices each. So some ways are counted three times and others four times, and no single division can put that right. For seven letters Oliver's number is $7\cdot6\cdot5\cdot81=17{,}010$. That would be a great many ways, and there are only $2187$ of them.
+
+## An empty tray is a fault
+
+We have the tool already. In 5.2 we counted the things that have no fault, by taking away and giving back in turn. This time a thing is a way to give out the letters, and a fault is an empty tray. There are three possible faults, one for each person.
+
+Again we begin with four letters, and $3^4=81$ ways. If Alice's tray stays empty, each letter has only $2$ places to go, so there are $2^4=16$ such ways. In some of them another tray is empty too, and we do not mind. The same is true for Oliver and for the professor. If two named trays stay empty, everything goes into the third, in $1$ way, and there are three pairs of trays. All three trays cannot be empty, because the letters must go somewhere. So
+
+$$81-3\cdot16+3\cdot1=81-48+3=36$$
+
+This can be checked in another way. Somebody has two letters, and there are $3$ choices for that person. There are $6$ choices of the two letters, and the other two people can share the other two letters in $2$ ways. That makes $3\cdot6\cdot2=36$.
+
+![Figure 3. All 81 ways to give four letters to three people. The four signs in a box say who gets the letters 1, 2, 3 and 4. In the 36 blue boxes nobody is left out.](figs/03-en.svg)
+
+With seven letters it is no harder. If one named tray stays empty, there are $2^7=128$ ways:
+
+$$\operatorname{Sur}(7,3)=3^7-3\cdot2^7+3\cdot1^7=2187-384+3=1806$$
+
+In general let there be $n$ letters and $k$ people, with at least one of each. We choose the $j$ people whose trays stay empty. The number of choices is $\binom kj$ from Chapter 3. The letters go to the other $k-j$ people, in $(k-j)^n$ ways. With the rule of 5.2,
+
+$$\operatorname{Sur}(n,k)=k^n-\binom k1(k-1)^n+\binom k2(k-2)^n-\cdots$$
+
+and the sum goes on until all $k$ trays are empty, which can be done in $0$ ways.
+
+## Seventeen evenings of a hundred
+
+Now for Oliver's question. Of the $2187$ ways, $2187-1806=381$ leave somebody without a letter. That is a share of about $0.174$. On about $17$ of a hundred evenings somebody would go home with nothing, more than one evening in six. The professor was not even unlucky in a special way.
+
+![Figure 4. The 2187 ways. In 378 of them exactly one tray is empty, in 3 of them two.](figs/04-en.svg)
+
+| Letters for three people | All ways | Nobody left out | Share |
+|---:|---:|---:|---:|
+| 3 | 27 | 6 | 0.22 |
+| 4 | 81 | 36 | 0.44 |
+| 5 | 243 | 150 | 0.62 |
+| 6 | 729 | 540 | 0.74 |
+| 7 | 2187 | 1806 | 0.83 |
+
+![Figure 5. The share of the ways in which nobody is left out. It climbs slowly, and it never becomes 1.](figs/05-en.svg)
+
+The formula even knows what it is not told. For two letters and three people it gives $9-12+3=0$, and indeed two letters cannot please three people. For three letters it gives $27-24+3=6$, which is $3!$, because then each person gets exactly one, and this is only a question of the order.
+
+::: {.verse}
+**The Professor's Tray**
+
+| Now Alice had four letters there,
+|     And Oliver had three.
+| The third tray held a sleeping cat,
+|     And nothing else to see.
+|
+| "I do not mind," the teacher said,
+|     "I'm used to it, you know.
+| One gets a great deal written when
+|     The morning post is slow."
+|
+| He tipped the tray from side to side
+|     And shook it, just in case.
+| The cat slid out, and after that
+|     There was an empty place.
 :::
 
-On Wednesday there was no bread.
+## Three parcels without names
 
-A queue stood before the bakery, and it had stood there for a long time, although nobody could say how long. The shop was dark. At last the pilot threw a small stone against the window over the door. It opened, and the baker looked out in his nightcap.
+The night sorter gathered the letters up again and threw the die once more from the beginning. This time everybody had something. The professor got one letter. It asked him to bring back a library book after eleven years. It was not his book, but he read the letter three times, and he said that the style was excellent.
 
-"It isn't four yet," he said.
+When they had all been read, the letters had to go to the head office in three grey parcels, none of them empty, and all three alike. No name stands on a parcel. In how many ways can that be done?
 
-"The sun is shining!" called somebody.
+Take any such division into three parcels. The contents are different, so there are $3!=6$ ways to write the three names on the parcels. Each of them is one of our $1806$ ways, and each of the $1806$ comes from exactly one division. So there are $1806:6=301$. For four letters there are $36:6=6$ divisions, and these we can draw. The number of divisions of $n$ things into $k$ parcels like this is called a **Stirling number of the second kind** and is written $S(n,k)$. So
 
-The baker had seen the sun. He had looked out eleven times already. "At four the night watch goes by in the yellow coat and the fur hat," he said. "Nobody has gone by in a fur hat. So it isn't four." And he shut the window, for he needed his sleep.
+$$\operatorname{Sur}(n,k)=k!\cdot S(n,k)$$
 
-![Figure 1. Wednesday, at some time in the morning. The baker has looked out eleven times, and nobody has gone by in a fur hat.](figs/4-bakery.svg)
+![Figure 6. The six divisions of four letters into three parcels. With names on the parcels, each of them becomes six ways.](figs/06-en.svg)
 
-"The night watch has left with the ferry," said the people in the queue. They all knew it. They had it from the ropemaker, and she had it from the postmaster, and he had it from Oliver. Oliver had it from himself. He became a little red and said nothing.
+It matters that no parcel is empty. Two empty parcels are alike, and if they change their names, nothing has changed. The number $2187$ cannot even be divided by $6$.
 
-He had seven walnuts in his pocket, as on every day. Never before had so many people looked at them.
+The professor did not wait for the parcels. He went home and wrote an answer by return of post, four pages long, about libraries. He did not know to whom he should send it, so he left the envelope blank and put it into the nearest letter box. On the next evening there was an eighth letter without an address.
 
-## My dear nephew
+## The road so far
 
-At the pigeon post stood three brothers. They were of three sizes, and none of them had a hat on. The clerk of the town hall stood with them, and he had a paper.
+![Figure 7. From the trays to the parcels.](figs/07-en.svg)
 
-"Seven letters came with the morning boat," said Gurrisk. "Dry. Whole. No feet on them." He sounded as if he were talking about a rare bird. "They are from the aunt of these three gentlemen. And now look at that."
+The die had been thrown fourteen times that evening, and this is what it had to say:
 
-He opened the first letter. *My dear nephew*, it said. He opened the second. *My dear nephew*, it said. All seven began like this, and no name stood on any of them. One was about a goose and one was about her knee. One was eleven pages long.
+::: {.verse}
+**What the Die Said**
 
-"She always does that," said the eldest brother. "Last month she sent us seven hats. They weren't marked either."
+| Count every way that I can fall,
+| Two thousand and a bit in all.
+| Then choose a tray and keep it bare,
+| And strike the ways that put none there.
+| Do this three times. But when you do,
+| The ways that empty two go too,
+| Each one struck twice. So give back three:
+| What's left leaves no tray letter-free.
+:::
 
-Alice looked up. "Seven different hats?" she asked. "And each of you wanted one, or there would be shouting?"
-
-"There was shouting," said the smallest one. "The slip is still with the officer of the flags. The hats are at home on the bed, and no one may touch them until somebody has worked it out."
-
-"Then the matter is quite simple," said the clerk of the town hall, and read out his paper. He signed for the mayor, who was out for a walk.
-
-*Rule 11. Letters without a name are given out by lot. In the box lies one ticket for each way to give them out. Each way in which somebody goes home with nothing is to be removed first. Then one ticket is drawn.*
-
-"So how many tickets are there?" he asked. "I need the number for the form. Before noon, please."
-
-"When is noon?" asked Gurrisk. They looked at each other.
-
-## Twenty-seven rows
-
-The number of all ways was no trouble. The goose letter can go to one of three brothers, the knee letter also to one of three, and so on, seven times. That makes 2,187.
-
-"Somebody would have to write them all down," said Oliver, and he had hardly said it when he noticed how quiet it was behind him. The row clerk had put down his spoon. The column clerk had already opened the big ruler.
-
-"Twenty-seven rows," said the row clerk.
-
-"Eighty-one columns," said the column clerk. "One field for each way. In each field it says who gets letter 1, who gets letter 2, and so on to 7."
-
-They looked happy. In eleven years nobody had given them such a sheet. They wrote it from both ends, and they met in the middle. Then the three brothers cut it up, and all the tickets went into a box. There were 2,187, for the brothers counted them as they cut. It gave them something to do in place of breakfast.
-
-"Now we remove," said the clerk of the town hall. He took a clean list and turned to the eldest. "On how many tickets do you get nothing?"
-
-"Then all the letters go to the other two," said Alice. "Two times two, seven times over. 128."
-
-"And I?" asked the middle one.
-
-"128 too. It's the same for everybody."
-
-"Three times 128 is 384," said the clerk, and he wrote it on his form in ink. "So 1,803 tickets stay in the box."
-
-Then they put all the tickets on the floor and looked for those with nothing for the eldest. They found 128. The clerk nodded, and tied them up with a string.
-
-Now they looked for those with nothing for the middle brother, among the tickets that were still on the floor. Before you read on: how many did they find?
-
-## One is missing
-
-"127," said the column clerk.
-
-"128," said the clerk of the town hall. "It's on the form."
-
-They counted again. It was 127. One ticket was missing. They looked under the table and between the bags of corn, and the row clerk got down on his stomach again, for he knew the way. He found another spoon.
-
-"Go on to the third one," said the clerk of the town hall. His voice had become thin. They looked for the tickets with nothing for the youngest. There were 126.
-
-"Two!" cried the clerk. "Two are missing now, and one before, that makes three. Three tickets have been *stolen*. They were in this room, and somebody has them in his pocket." He looked at Oliver's pocket. It is true that it was full.
-
-"Those are walnuts," said Oliver.
-
-"I'd like to see that."
-
-So Oliver put his walnuts on the table, all seven. Everybody looked at them. The three brothers looked in a particular way, for they had not had any breakfast.
-
-"Seven walnuts," said the smallest one. "And we're three."
-
-And because the clerk was writing down that they were walnuts, and because one cannot well put seven walnuts back into one's pocket when three hungry people are looking, Oliver began to give them out. First he gave all of them to the smallest one, to see how that looked. It looked very unfair. The eldest had nothing. The middle one had nothing.
-
-"Neither one has anything," said Oliver slowly. He did not take the walnuts back. "This is a way too. This is on a ticket. All seven for the youngest! And where is it now?" He turned round to the bundle with the string. "The eldest gets nothing. So we've already taken it out, it's in *there*. And then the clerk looks for it once more, because the middle one gets nothing either. He wants to take it out twice. But it's only there once!"
-
-Alice had already pulled at the string. It was the lowest ticket of the bundle, and all seven letters on it went to the youngest.
-
-"And all for the middle one is in there too," she said. "The eldest has nothing on it, and the youngest has nothing. And all for the eldest is with the 127. That makes three tickets, and each of them is on two lists."
-
-![Figure 2. What the lists say, and what lay on the floor. Each list has 128 tickets, but three tickets are on two lists. They can be taken out only once.](figs/4-piles.svg)
-
-"Nobody has stolen anything," said Oliver. "You've only taken three away twice. On paper you can do that. With tickets you can't."
-
-The clerk looked at his form. It was in ink. "So I give three back," he said.
-
-"Yes."
-
-"To whom?"
-
-"To the number," said Alice.
-
-$$2187 - 3 \cdot 128 + 3 = 1806$$
-
-They counted what was left in the box. It took a long time, but everybody helped, and it was 1,806.
-
-"It could even be somebody who gets nothing of all three," said the row clerk. "Then there would be a fourth row."
-
-"If all three get nothing, who has the letters?" asked the column clerk. He thought about it, and he saw that the fourth row was empty.
-
-## The drawer
-
-"RECEIVED!" came a call from below. The officer of the flags was standing in the street. He had heard a number, and with numbers his ears are good. He held a drawer under one arm, and in his other hand he had a slip.
-
-"SEVEN HATS, THREE BROTHERS," he called. "THE SLIP HAS BEEN LYING IN MY CABINET FOR THREE WEEKS. IS IT 1,806 FOR HATS TOO?"
-
-"It doesn't matter at all what it's about," called Oliver back.
-
-Fendrisk came up, nearly to the top. It was a good day for his arms, because there was a drawer in them. He put it down on the stairs. In front it still said *Empty*, in chalk. He wiped off the word with his sleeve.
-
-Then Alice wrote the rule on a sheet for him, not with sevens and threes, but so that it was good for each number of things and people: all ways, less those that leave out one, plus those that leave out two, and so on to and fro. She put it into the drawer, and Fendrisk pushed the slip after it. Things that one can tell apart, people whom one can tell apart, and nobody gets nothing.
-
-"Now only four are empty," he said. "ONE DOESN'T KNOW FOR HOW LONG."
-
-![Figure 3. The first row of the cabinet is full. The drawer on the right had said "Empty" for three weeks.](figs/4-drawer.svg)
-
-The clerk of the town hall drew one ticket out of the box, with his eyes shut and his face turned away. Everybody held their breath. The middle brother got letter 5, and only this one. The eldest got two, and the youngest got four.
-
-Nobody shouted. The middle one looked at his one letter, and then he smiled. It was the one with the eleven pages.
+The night sorter had had enough of letters that belonged to nobody. From now on, he decided, each one should carry a label with a number, such as "letter 90 of 360". Oliver was to write the labels, and there was not much ink left. Letter $90$ of $360$, thought Oliver, is just as good as $1$ of $4$. Which labels can be made shorter like this, and how many cannot?
 
 ## The mathematical secret
 
-You give $n$ things that are all different to $k$ people, and nobody is to go home with nothing. If each thing knows to whom it goes, that is a map from the things to the people. If it reaches everybody, it is called a **surjection**.
+> A **function** from the letters to the people sends each letter to exactly one person. A **surjection** is a function that leaves nobody out. The number of surjections from $n$ things to $k$ things is written $\operatorname{Sur}(n,k)$.
+>
+> **The number:** for $n\ge1$ and $k\ge1$, $\operatorname{Sur}(n,k)=\displaystyle\sum_{j=0}^{k}(-1)^j\binom kj(k-j)^n$.
+>
+> **Too few, just enough:** $\operatorname{Sur}(n,k)=0$ for $n<k$, and $\operatorname{Sur}(n,n)=n!$.
+>
+> **Without names:** let $S(n,k)$ be the number of ways to divide $n$ different things into $k$ parcels that look alike, none of them empty. Then $\operatorname{Sur}(n,k)=k!\cdot S(n,k)$.
 
-There are $k^n$ maps in all. If you name $j$ people who are to get nothing, $(k-j)^n$ maps are left. There are $\binom{k}{j}$ choices of $j$ people. The principle gives
+How to read the signs: $\binom kj$ is the number of choices of $j$ people out of $k$, and $(k-j)^n$ is the number of ways to give $n$ letters to the others. The sign $\sum$ with $j=0$ below and $k$ above says that we put in $j=0$, $1$, and so on up to $k$, and add everything. The factor $(-1)^j$ makes the signs change in turn, beginning with plus.
 
-$$\operatorname{Sur}(n, k) = \sum_{j=0}^{k} (-1)^j \binom{k}{j} (k-j)^n .$$
+## Alice's notebook
 
-For seven letters and three brothers it is $3^7 - 3 \cdot 2^7 + 3 \cdot 1^7 = 1806$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Surjection | No tray without a letter | Say exactly what "nobody left out" means |
+| An empty tray is a fault | Two places to go instead of three | Use the rule of 5.2 |
+| One each, then the rest | Two stories, the same trays | Notice when something is counted twice |
+| $\operatorname{Sur}(7,3)=1806$ | 17 bad evenings of a hundred | Judge how lucky a fair die is |
+| Divide by $k!$ | Grey parcels without names | Pass from people to parcels |
 
-The formula also knows when a thing cannot be done. With two letters for three brothers it says $9 - 3 \cdot 4 + 3 = 0$. And with three letters for three brothers it says $27 - 3 \cdot 8 + 3 = 6 = 3!$, for then each gets exactly one.
+## Think about it
 
-If there are no brothers, but three plain bags that one cannot tell apart, then each way comes $3! = 6$ times. So there are $1806 / 6 = 301$ ways to pack the letters into three bags with none empty. This is a number for another drawer. Fendrisk does not fill it yet, for a rule in which one takes away, gives back and then divides is not a rule that he wants to call down the stairs. There is a better one in Chapter 8.
+1. Five letters are given to two people, and nobody is to go home without one. How many ways are there? And into how many pairs of parcels without names can the five letters be divided?
+2. Four letters and four people. Write down the sum with $4^4$, $3^4$, $2^4$ and $1^4$. Which number must come out, and why?
+3. Oliver proposes: "Throw the die, and if somebody has nothing, start again from the beginning." Are the $1806$ good ways then still equally likely?
 
-::: verse
-| Seven letters, brothers three,
-| write each way that there can be.
-| Where the first has nothing: out!
-| Where the next has nothing: out!
-| Where the last has nothing: out!
-| That's three times. Now look about.
-|
-| One who gets the whole big heap
-| leaves two brothers who could weep.
-| Both of them have called it out,
-| so it went with double shout.
-| Three such tickets: add them then,
-| and the number's right again.
-
-*The three brothers say it with one voice each, and at each "out" somebody throws a ticket.*
+::: {.answers}
+**Answers.** 1. There are $2^5=32$ ways in all, and in two of them one person gets everything. So $32-2=30$ ways, and without names $30:2=15$ pairs of parcels. 2. $256-4\cdot81+6\cdot16-4\cdot1=256-324+96-4=24$. It must be $4!=24$, because with four letters for four people each person gets exactly one. 3. Yes. In each round the good ways are equally likely, and a bad round is forgotten entirely. So none of the $1806$ has an advantage. Only the evening may become long.
 :::
 
-::: {.play #ticket-box}
-![](figs/play-still.svg)
+## History notes
 
-**The box of tickets.** Four letters go to three brothers, and each ticket shows one of the 81 ways. Take out all the tickets with nothing for the first brother, then for the second, then for the third. Guess each time how many you will find. After this, try it with three letters, and then with two. *On paper: write the eight ways to give three letters to two brothers on eight slips, and take out what must go.*
-:::
+**Seven pounds of diamonds.** In December 1877 the steamer European went down off the island of Ushant. The mail was saved, but it was soaked with sea water. In a bag from Cape Town the sorters in London found packets of diamonds with their addresses washed away, and about seven pounds of loose diamonds at the bottom among the pulp. The owners of the whole packets were found. The loose stones could no longer be told apart, so they were sold together for 19,000 pounds, and the money was divided among those who had a claim. James Wilson Hyde reports that not one of them complained.
 
-## Puzzles
+*Source: J. W. Hyde, "The Royal Mail: Its Curiosities and Romance", Chapter VI, Project Gutenberg.*
 
-1. The eldest brother goes to sea, and the seven letters are for two. In how many ways does each of them get at least one?
-2. The aunt has written only five letters for the three. How many tickets stay in the box now?
-3. Five different hats go to four sisters, and each wants at least one. Find the number with the formula. Can you also find it without taking away anything?
+**A word that was put to the test.** The word surjection comes from the books of Nicolas Bourbaki, in a volume of 1954, together with injection and bijection. In 1959 a reviewer, R. O. Gandy, wrote that good words for these things were badly needed for what people had been calling "one-to-one" and "onto", and he asked whether these three would "prove acceptable". They did, in English too. The little word "onto" has stayed as well, and both mean that nobody is left out.
 
-::: answers
-**1.** $2^7 - 2 = 126$. Only the two tickets with everything for one go out. It is the number that was found for the youngest: his tickets had nothing for him, and something for both of the others. **2.** $243 - 3 \cdot 32 + 3 = 150$. **3.** $1024 - 4 \cdot 243 + 6 \cdot 32 - 4 = 240$. Without taking away: exactly one sister gets two hats. There are 10 ways to choose this pair of hats, and then four parcels go to four sisters in 24 ways. $10 \cdot 24 = 240$.
-:::
-
-## Where the story is not quite true
-
-Nobody has to write tickets in order to draw lots. One can throw a die for each letter, and if somebody has nothing at the end, one begins again. This is just as fair. Each of the 1,806 ways has the same chance, and the box stays at home. But try telling that to the row clerk.
-
-A lot of this kind is fair to the brothers and not to the letters. That each of them has the same chances does not mean that each of them gets the same number. A ticket with two, one and four is no worse than one with two, two and three.
-
-## On the landing
-
-Towards noon there was bread. The baker had looked out a twelfth time, and the pilot had gone by in a yellow raincoat and her grandfather's fur hat. She is a practical person, and she was hungry.
-
-Oliver's walnuts had also become fewer. He had handed out six, two for each brother. One was left. One always is.
-
-"We'll stay and help," said the eldest. "What needs doing?"
-
-"A hundred and sixty envelopes," said Gurrisk. "On Friday they'll be opened. And shut again afterwards, if that is possible."
-
-"With steam," said the three brothers, all at once. Anyone with seven hats knows about steam, because hats get crushed. They had a kettle at home that one could have a bath in.
-
-The middle brother was still reading. He was on page nine. "Listen," he said. "*Here in the Bell Hills nobody ever sleeps too long. At night a clerk from the Office of Divisors goes round with a hand bell and rings each hour. One can borrow him.*"
-
-It became quiet on the stairs. Tonight it would get dark again.
-
-"In our town nothing strikes after dark," said Alice. "Doesn't anybody know why?"
-
-But the clerk of the town hall had already taken a new form out of his bag. *For the mayor*, he wrote, *who is out for a walk. One clerk. With bell.*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · 980 stickers**
-
-The album for the football World Cup of 2026 has places for 980 different stickers, and they come in packs of seven. If you were lucky with each pack, 140 packs would be enough. Three researchers from Natal in Brazil let a computer play it. With only two players, who swap with each other, one of them needs more than 740 packs on average. With 1,000 players who meet often to swap, it is 166. The worst rule was to give a shiny sticker only for a shiny one. The best was to give things away generously at the end.
-
-*Source: Luana Ferraz Alvarenga, Caetano Alvarenga Costa and César Rennó-Costa, "The Power of Altruism in Sticker Economics", arXiv 2606.10330, 2026.*
-:::
-
-::: card
-**Where the word comes from · Surjection**
-
-For a long time mathematicians had no fixed words for maps that reach everything, or that never hit the same place twice. In English they said "onto" and "one-to-one", and a map that does both was "one-to-one onto". The word injection was printed in 1950. In 1954 a French book on sets by Nicolas Bourbaki brought the whole family: injection, surjection and bijection. Five years later a reviewer, R. O. Gandy, wrote that standard terms were "badly needed", and he asked whether these three would "prove acceptable". They did, and quickly, even with mathematicians who write in English.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", entry for injection, surjection and bijection.*
-:::
-
-::: links
-**Next tale:** 5.5, *The Clerk from the Bell Hills*, where he rings at twelve, and then he rings at one.
-
-**Look back:** 2.6, *Twelve Drawers*. There Alice said, "I'd have to give something back. I can't do it yet."
-
-**A postcard from the station D5** (Coding Theory): *"Dear Oliver, we send each word with spare letters, in case one falls out on the way. Now somebody has sent back the spare letters, neatly tied up, with thanks. Edmund & Sons, Branch for Telegrams."*
-
-**In the Math3 Handbook:** D1, section 5.4, the definition `def:surjection-count`, the theorem `thm:surjection-count`, the corollary `cor:ie-surjection-identities`, the proposition `prop:ie-stirling-formula` and the example `ex:ie-toys`.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor.*
