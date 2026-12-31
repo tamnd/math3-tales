@@ -62,7 +62,7 @@ Oliver had turned the sentence and had put in no nots. Alice had put in the nots
 | F | T | F | T | T | T |
 | F | F | T | T | T | T |
 
-The last two columns are the same from top to bottom. Two formulas with the same value in each row are called **logically equivalent**, and one writes $p\Rightarrow q\equiv\lnot q\Rightarrow\lnot p$. The turned sentence with the two nots is the **contrapositive**. This time the check of the examples is a real proof. In the morning, behind each number that was tried there was another one. Here there are four rows and no fifth, whatever $p$ and $q$ may say, and we have looked at all of them.
+The last two columns are the same from top to bottom. A sentence written with letters and signs, like $p\Rightarrow q$, is a **formula**. Two formulas with the same value in each row are called **logically equivalent**, and one writes $(p\Rightarrow q)\equiv(\lnot q\Rightarrow\lnot p)$. The turned sentence with the two nots is the **contrapositive**. This time the check of the examples is a real proof. In the morning, behind each number that was tried there was another one. Here there are four rows and no fifth, whatever $p$ and $q$ may say, and we have looked at all of them.
 
 One can also see it without a table. The driver sees a dark lamp and thinks: if the points were stuck, the lamp would burn. It does not burn, so they are not stuck. In the picture with the rings, "stuck" lies inside "lamp burns". Whoever stands outside the large ring stands outside the small one too.
 
@@ -70,19 +70,19 @@ One can also see it without a table. The driver sees a dark lamp and thinks: if 
 
 So each "if" has three relatives. The converse and Alice's version, which is called the **inverse**, are equivalent to each other, but only the contrapositive is equivalent to the "if" itself. The number 6 shows it. *If a number is divisible by 4, it is even* is true, and so is *if a number is odd, it is not divisible by 4*. *If a number is even, it is divisible by 4* and *if a number is not divisible by 4, it is odd* both break on 6.
 
-![Figure 3. The four relatives. Equivalent sentences are joined by a double line.](figs/03-en.svg)
+![Figure 3. The sign and its three relatives. Equivalent sentences are joined by a double line.](figs/03-en.svg)
 
 ## In small steps
 
 A table needs no idea, but with five letters it has 32 rows. There is another way: change a sentence in small steps, and let each step keep its value.
 
-The first step gets rid of the arrow. The sign is broken only by stuck points and a dark lamp. So it says that *the points are not stuck, or the lamp burns*, and this "or" is false in the same single case. In signs: $p\Rightarrow q\equiv\lnot p\lor q$. The other steps are smaller. In an "or" the two parts can change places. And two nots, one on top of the other, cancel, for whoever turns round twice looks forward again.
+The first step gets rid of the arrow. The sign is broken only by stuck points and a dark lamp. So it says that *the points are not stuck, or the lamp burns*, and this "or" is false in the same single case. In signs: $(p\Rightarrow q)\equiv(\lnot p\lor q)$. The other steps are smaller. In an "or" the two parts can change places. And two nots, one on top of the other, cancel, for whoever turns round twice looks forward again.
 
-$$\begin{aligned}p\Rightarrow q&\equiv\lnot p\lor q&&\text{no arrow}\\&\equiv q\lor\lnot p&&\text{change places}\\&\equiv\lnot(\lnot q)\lor\lnot p&&\text{two nots}\\&\equiv\lnot q\Rightarrow\lnot p&&\text{the arrow is back}\end{aligned}$$
+$$\begin{aligned}(p\Rightarrow q)&\equiv(\lnot p\lor q)&&\text{no arrow}\\&\equiv(q\lor\lnot p)&&\text{change places}\\&\equiv(\lnot(\lnot q)\lor\lnot p)&&\text{two nots}\\&\equiv(\lnot q\Rightarrow\lnot p)&&\text{the arrow is back}\end{aligned}$$
 
-![Figure 4. The sentence changes in small steps, and its value never changes.](figs/04-en.svg)
+![Figure 4. The sentence changes in four small steps, and its value never changes. A dark lamp is a lamp that does not burn.](figs/04-en.svg)
 
-The last line is the first step read from right to left, with $\lnot q$ in the place of $p$ and $\lnot p$ in the place of $q$. That is allowed, because the step holds for any two statements. One may also change a part inside a longer sentence, because the rest of the sentence sees only the value of that part, just as the bell sees only the lamps.
+The last step is the first one again. The first step holds for any two statements, so we may put $\lnot q$ for $p$ and $\lnot p$ for $q$. Then it says $(\lnot q\Rightarrow\lnot p)\equiv(\lnot(\lnot q)\lor\lnot p)$, and we read this from right to left. One may also change a part inside a longer sentence, because the rest of the sentence sees only the value of that part, just as the bell sees only the lamps.
 
 Now one can also say what the opposite of an "if" is. Many people would say: *If the points are stuck, the lamp does not burn.* But when the points are not stuck, this sentence and the sign are both true, and a sentence and its opposite are never both true. The opposite is the one case that breaks the sign: *the points are stuck, and the lamp does not burn,* $p\land\lnot q$. It is not an "if" at all.
 
@@ -94,7 +94,7 @@ On the lamp post hung a report about the lamp and the warning bell: *Lamp and be
 
 "Not both in order" means that at least one of them is broken. "Neither is in order" would mean that both are. If $a$ says that the lamp is in order and $b$ says the same of the bell, then
 
-$$\lnot(a\land b)\equiv\lnot a\lor\lnot b\qquad\text{and}\qquad\lnot(a\lor b)\equiv\lnot a\land\lnot b.$$
+$$\begin{aligned}\lnot(a\land b)&\equiv(\lnot a\lor\lnot b),\\\lnot(a\lor b)&\equiv(\lnot a\land\lnot b).\end{aligned}$$
 
 These are the **laws of De Morgan**. When a "not" goes into a bracket, it turns each part, and it also turns "and" into "or" and "or" into "and". The reason fits into one line. "Both" fails as soon as one part fails, and "at least one" fails only when all parts fail. With numbers it is the same: the opposite of *even and greater than 10* is *odd, or at most 10*. The number 4 needs that "or", because it is not greater than 10, but it is not odd either.
 
@@ -102,17 +102,17 @@ With such laws one can calculate with sentences nearly as with numbers.
 
 | Law | With numbers | With statements |
 |---|---|---|
-| Change places | $3+4=4+3$ | $p\lor q\equiv q\lor p$, and the same for $\land$ |
-| Spread the first kind | $2\cdot(3+4)=2\cdot3+2\cdot4$ | $p\land(q\lor r)\equiv(p\land q)\lor(p\land r)$ |
-| Spread the second kind | fails: $2+3\cdot4=14$, but $(2+3)\cdot(2+4)=30$ | $p\lor(q\land r)\equiv(p\lor q)\land(p\lor r)$ |
+| Change places | $3+4=4+3$ | $(p\lor q)\equiv(q\lor p)$, and the same for $\land$ |
+| Spread the first kind | $2\cdot(3+4)=2\cdot3+2\cdot4$ | $p\land(q\lor r)$ is equivalent to $(p\land q)\lor(p\land r)$ |
+| Spread the second kind | fails: $2+3\cdot4=14$, but $(2+3)\cdot(2+4)=30$ | $p\lor(q\land r)$ is equivalent to $(p\lor q)\land(p\lor r)$ |
 
-In the last row the statements can do something that numbers cannot. If $p$ is true, both sides are true. If $p$ is false, both sides have the value of $q\land r$. There is no third case, and so this is a proof too.
+In the last row the statements can do something that numbers cannot. The proof looks only at $p$. If $p$ is true, both sentences are true. If $p$ is false, both have the value of $q\land r$. There is no third case. The first kind goes in the same way: if $p$ is false, both sentences are false, and if $p$ is true, both have the value of $q\lor r$.
 
 Alice held the board, and Oliver painted: IF THE RED LAMP DOES NOT BURN, THE POINTS ARE NOT STUCK. The snail had reached the other rail by then and was in no danger.
 
 ## The road so far
 
-![Figure 6. What lies on what. The table carries the first small laws, and the laws carry the rest.](figs/06-en.svg)
+![Figure 6. What lies on what. The table carries four laws, and two of them together give the contrapositive a second time.](figs/06-en.svg)
 
 ::: {.verse}
 **Turn It Round**
@@ -122,10 +122,10 @@ Alice held the board, and Oliver painted: IF THE RED LAMP DOES NOT BURN, THE POI
 | Just put in nots: the same mistake.
 | Do both at once, for goodness' sake!
 |
-| "Not both are fine" means one is not,
-| And maybe neither of the lot.
-| When "not" walks through a bracket's door,
-| Each "or" turns "and", each "and" turns "or".
+| When "not" goes through a bracket's door,
+| It turns each part, and "and" to "or".
+| "Not both are good" will therefore say
+| That one is bad, or both, today.
 :::
 
 The new sign said the same as the old one and nothing more, and that had been the order. But in the evening the travellers would stand on the platforms, and there hung several signs, each of them true. None of them said from which platform the night train leaves. Can sentences together say something that none of them says?
@@ -134,17 +134,17 @@ The new sign said the same as the old one and nothing more, and that had been th
 
 > **Definition.** Two formulas $A$ and $B$ are **logically equivalent**, $A\equiv B$, if they have the same value in each row of the truth table.
 >
-> **Contrapositive.** $p\Rightarrow q\equiv\lnot q\Rightarrow\lnot p$. The converse $q\Rightarrow p$ and the inverse $\lnot p\Rightarrow\lnot q$ are equivalent to each other, and not to $p\Rightarrow q$.
+> **Contrapositive.** $(p\Rightarrow q)\equiv(\lnot q\Rightarrow\lnot p)$. The converse $q\Rightarrow p$ and the inverse $\lnot p\Rightarrow\lnot q$ are equivalent to each other, and not to $p\Rightarrow q$.
 >
-> **An "if" without an arrow.** $p\Rightarrow q\equiv\lnot p\lor q$, and $\lnot(p\Rightarrow q)\equiv p\land\lnot q$.
+> **An "if" without an arrow.** $(p\Rightarrow q)\equiv(\lnot p\lor q)$, and $\lnot(p\Rightarrow q)\equiv(p\land\lnot q)$.
 >
-> **De Morgan.** $\lnot(p\land q)\equiv\lnot p\lor\lnot q$ and $\lnot(p\lor q)\equiv\lnot p\land\lnot q$.
+> **De Morgan.** $\lnot(p\land q)\equiv(\lnot p\lor\lnot q)$ and $\lnot(p\lor q)\equiv(\lnot p\land\lnot q)$.
 >
-> **More laws.** $\lnot\lnot p\equiv p$. The parts of "and" can change places and can be grouped in any way, and the same holds for "or". Each of the two can be spread over the other. $p\land p\equiv p$ and $p\lor p\equiv p$.
+> **More laws.** $\lnot\lnot p\equiv p$. The parts of "and" can change places and can be grouped in any way, for example $((p\land q)\land r)\equiv(p\land(q\land r))$, and the same holds for "or". Each of the two can be spread over the other. $(p\land p)\equiv p$ and $(p\lor p)\equiv p$.
 >
-> **Two arrows.** $p\Leftrightarrow q\equiv(p\Rightarrow q)\land(q\Rightarrow p)$.
+> **Two arrows.** $(p\Leftrightarrow q)\equiv((p\Rightarrow q)\land(q\Rightarrow p))$.
 
-Read $A\equiv B$ as "A is equivalent to B". The sign $\equiv$ is no fourth plug for the board. It speaks about two formulas and says that they agree in all rows, while $p\Leftrightarrow q$ is one statement that is true in some rows and false in others.
+Read $A\equiv B$ as "A is equivalent to B". The sign $\equiv$ is not one more plug for the board. It speaks about two formulas and says that they agree in all rows, while $p\Leftrightarrow q$ is one statement that is true in some rows and false in others.
 
 ## Alice's notebook
 

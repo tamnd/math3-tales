@@ -5,22 +5,22 @@ from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 TEXT = {
     "en": dict(
         titles=["Movable rails, a red lamp on a post, a standing sign and an empty board", "The ring of the stuck points inside the ring of the burning lamp",
-                "Four sentences in a square, joined in two pairs", "Four boxes with sentences, joined by arrows with the name of each step",
+                "Four sentences in a square, joined in two pairs", "Five sentences one under the other, joined by arrows with the name of each step",
                 "The four cases of the lamp and the bell", "The map of tale 1.4"],
         sign=["If the points", "are stuck, the", "red lamp burns."], points="points", stuck="points stuck", burns="lamp burns", dark="lamp dark",
         kin=["the sign", "converse", "inverse", "contrapositive"], four=["If stuck, the lamp burns.", "If the lamp burns, stuck.", "If not stuck, the lamp is dark.", "If the lamp is dark, not stuck."],
-        turn="turn round", nots="two nots", steps=["If the points are stuck,|the lamp burns.", "The points are not stuck,|or the lamp burns.", "The lamp burns,|or the points are not stuck.", "If the lamp does not burn,|the points are not stuck."],
-        names=["no arrow", "change places", "the arrow|is back"], lamp=["lamp in order", "lamp broken"], bell=["bell in order", "bell broken"], both="both in order", one="one broken", none="both broken",
-        report="the report allows these three", table="truth table: look at all the rows", small=["De Morgan", "the arrow as an \"or\"", "change places,|two nots"], made=["the opposite of an \"if\":|p and not q", "the contrapositive"]),
+        turn="turn round", nots="two nots", steps=["If the points are stuck, the lamp burns.", "The points are not stuck, or the lamp burns.", "The lamp burns, or the points are not stuck.", "The lamp is not dark, or the points are not stuck.", "If the lamp is dark, the points are not stuck."],
+        names=["no arrow", "change places", "two nots", "the arrow is back"], lamp=["lamp in order", "lamp broken"], bell=["bell in order", "bell broken"], both="both in order", one="one broken", none="both broken",
+        report="the report allows these three", table="truth table: look at all the rows", small=["De Morgan:|\"not\" goes into|a bracket", "the opposite|of an \"if\":|p and not q", "the arrow|as an \"or\":|not p, or q", "change places,|and two nots|cancel"], made="the contrapositive"),
     "vi": dict(
         titles=["Đoạn ray xoay được, đèn đỏ trên cột, một tấm biển đứng và một tấm gỗ trống", "Vòng ghi kẹt nằm trong vòng đèn sáng",
-                "Bốn câu xếp thành hình vuông, nối với nhau thành hai cặp", "Bốn ô chứa câu văn, nối bằng mũi tên có tên của từng bước",
+                "Bốn câu xếp thành hình vuông, nối với nhau thành hai cặp", "Năm câu xếp từ trên xuống, nối bằng mũi tên có tên của từng bước",
                 "Bốn trường hợp của đèn và chuông", "Bản đồ của chuyện 1.4"],
         sign=["Nếu ghi kẹt", "thì đèn đỏ", "sáng."], points="ghi", stuck="ghi kẹt", burns="đèn sáng", dark="đèn tắt",
         kin=["tấm biển", "mệnh đề đảo", "mệnh đề phản", "mệnh đề phản đảo"], four=["Nếu ghi kẹt thì đèn sáng.", "Nếu đèn sáng thì ghi kẹt.", "Nếu ghi không kẹt thì đèn tắt.", "Nếu đèn tắt thì ghi không kẹt."],
-        turn="xoay ngược", nots="hai chữ không", steps=["Nếu ghi kẹt|thì đèn sáng.", "Ghi không kẹt,|hoặc đèn sáng.", "Đèn sáng,|hoặc ghi không kẹt.", "Nếu đèn không sáng|thì ghi không kẹt."],
-        names=["bỏ mũi tên", "đổi chỗ", "mũi tên|trở lại"], lamp=["đèn tốt", "đèn hỏng"], bell=["chuông tốt", "chuông hỏng"], both="cả hai tốt", one="một thứ hỏng", none="cả hai hỏng",
-        report="biên bản cho phép ba trường hợp này", table="bảng chân trị: xem đủ mọi hàng", small=["De Morgan", "mũi tên thành \"hoặc\"", "đổi chỗ,|hai chữ không"], made=["phủ định của câu \"nếu\":|p và không q", "mệnh đề phản đảo"]),
+        turn="xoay ngược", nots="hai chữ không", steps=["Nếu ghi kẹt thì đèn sáng.", "Ghi không kẹt, hoặc đèn sáng.", "Đèn sáng, hoặc ghi không kẹt.", "Đèn không tắt, hoặc ghi không kẹt.", "Nếu đèn tắt thì ghi không kẹt."],
+        names=["bỏ mũi tên", "đổi chỗ", "thêm hai chữ không", "mũi tên trở lại"], lamp=["đèn tốt", "đèn hỏng"], bell=["chuông tốt", "chuông hỏng"], both="cả hai tốt", one="một thứ hỏng", none="cả hai hỏng",
+        report="biên bản cho phép ba trường hợp này", table="bảng chân trị: xem đủ mọi hàng", small=["De Morgan:|\"không\" đi vào|trong ngoặc", "phủ định của|câu \"nếu\":|p và không q", "mũi tên|thành \"hoặc\":|không p, hoặc q", "đổi chỗ, và|hai chữ không|triệt tiêu"], made="mệnh đề phản đảo"),
 }
 GREEN, WOOD, DARK, RED = "#2f6b4a", "#c9a36b", "#8a6236", "#e0402f"
 
@@ -73,10 +73,10 @@ def points(t, num):
     s.text(240, 252, t["points"], size=15)
     s.rect(505, 96, 8, 160, DARK, INK, 1.2)
     lamp(s, 509, 84, True, 16)
-    s.rect(592, 130, 8, 126, DARK, INK, 1.2)
-    s.rect(530, 56, 146, 82, "#fff", INK, 2, r=4)
+    s.rect(617, 130, 8, 126, DARK, INK, 1.2)
+    s.rect(550, 56, 142, 82, "#fff", INK, 2, r=4)
     for i, words in enumerate(t["sign"]):
-        s.text(603, 80 + i * 22, words, size=16)
+        s.text(621, 80 + i * 22, words, size=16)
     s.add(guard(82, g, look=1, arm=5), person("alice", 168, g - 6, look=1), person("oliver", 330, 208, look=-1, arm=-5))
     s.rect(196, 112, 104, 62, WOOD, INK, 2, r=3)
     return s
@@ -118,17 +118,16 @@ def square(t, num):
 
 
 def chain(t, num):
-    s = Sheet(700, 292)
-    spots = ((12, 40), (412, 40), (412, 192), (12, 192))
-    for i, ((x, y), words) in enumerate(zip(spots, t["steps"], strict=True)):
-        s.rect(x, y, 276, 76, BLUE if i in (0, 3) else "#fff", INK, 1.6, r=10, opacity=.18 if i in (0, 3) else 1)
-        lines(s, x + 138, y + 44, words, size=16, step=24)
-    s.arrow(292, 78, 408, 78, INK, 2.5)
-    s.text(350, 66, t["names"][0], size=15, italic=True)
-    s.arrow(550, 120, 550, 188, INK, 2.5)
-    s.text(536, 159, t["names"][1], size=15, italic=True, at="end")
-    s.arrow(408, 230, 292, 230, INK, 2.5)
-    lines(s, 350, 256 + (10 if "|" in t["names"][2] else 0), t["names"][2], italic=True)
+    s = Sheet(700, 392)
+    signs = ("p ⇒ q", "¬p ∨ q", "q ∨ ¬p", "¬(¬q) ∨ ¬p", "¬q ⇒ ¬p")
+    for i, (words, tex) in enumerate(zip(t["steps"], signs, strict=True)):
+        y, end = 12 + i * 82, i in (0, 4)
+        s.rect(20, y, 660, 40, BLUE if end else "#fff", INK, 1.6, r=10, opacity=.18 if end else 1)
+        s.text(110, y + 26, tex, size=17)
+        s.text(430, y + 26, words, size=17)
+        if i < 4:
+            s.arrow(110, y + 43, 110, y + 79, INK, 2.5)
+            s.text(130, y + 66, t["names"][i], size=15, italic=True, at="start")
     return s
 
 
@@ -141,12 +140,15 @@ def report(t, num):
         for j, b in enumerate((True, False)):
             x, y, good = 156 + i * 264, 38 + j * 148, a + b
             s.rect(x, y, 248, 136, "#eee" if good == 2 else "#fff", GREY if good == 2 else INK, 1.6, r=8)
-            lamp(s, x + 74, y + 54, a, 16)
-            bell(s, x + 172, y + 54)
-            if not a:
-                crack(s, x + 74, y + 54)
-            if not b:
-                crack(s, x + 172, y + 54)
+            s.dot(x + 74, y + 40, "#f3b6ae" if a else "#c9c9c9", 16)
+            s.ring(x + 74, y + 40, 16, 16, INK, 1.8, dash="")
+            s.rect(x + 67, y + 55, 14, 9, "#6d6d6d", INK, 1.2)
+            bell(s, x + 172, y + 48)
+            for cx, fine in ((x + 74, a), (x + 172, b)):
+                if fine:
+                    s.path(f"M{cx + 24} {y + 60}l7 8 14-18", stroke=BLUE, width=4)
+                else:
+                    crack(s, cx, y + 46)
             s.text(x + 124, y + 116, (t["none"], t["one"], t["both"])[good], size=16, bold=good == 0)
     s.path("M412 32H674V328H150V180H412Z", stroke=ORANGE, width=4)
     s.text(412, 356, t["report"], size=16, colour="#a3541a", bold=True)
@@ -154,23 +156,18 @@ def report(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 334)
+    s = Sheet(700, 262)
     s.rect(110, 12, 480, 50, SAND, INK, 2, r=10)
     s.text(350, 43, t["table"], bold=True, size=17)
-    middle, below = ((20, 200), (250, 200), (480, 200)), ((70, 240), (390, 240))
-    for (x, w), words, tex in zip(middle, t["small"], ("¬(p ∨ q) ≡ ¬p ∧ ¬q", "p ⇒ q ≡ ¬p ∨ q", "¬¬p ≡ p"), strict=True):
-        s.rect(x, 108, w, 88, BLUE, INK, 1.5, r=10, opacity=.18)
-        s.arrow(x + w / 2, 64, x + w / 2, 104, INK, 2)
-        two = "|" in words
-        lines(s, x + w / 2, 142 if two else 138, words, bold=True)
-        s.text(x + w / 2, 182 if two else 172, tex, size=15)
-    for x1, x2 in ((110, 130), (300, 200), (400, 480), (520, 280), (590, 560)):
-        s.arrow(x1, 198, x2, 246, INK, 2)
-    for (x, w), words, tex in zip(below, t["made"], ("", "¬q ⇒ ¬p"), strict=True):
-        s.rect(x, 250, w, 70, "#fff", INK, 2, r=10)
-        lines(s, x + w / 2, 290 if not tex else 278, words, bold=True)
-        if tex:
-            s.text(x + w / 2, 304, tex, size=16)
+    for x, words in zip((8, 182, 356, 530), t["small"], strict=True):
+        s.rect(x, 100, 162, 86, BLUE, INK, 1.5, r=10, opacity=.18)
+        s.arrow(max(130, min(570, x + 81)), 64, x + 81, 97, INK, 2)
+        for i, words in enumerate(words.split("|")):
+            s.text(x + 81, 126 + i * 22, words, size=15, bold=True)
+    s.arrow(437, 188, 480, 212, INK, 2)
+    s.arrow(611, 188, 570, 212, INK, 2)
+    s.rect(400, 214, 250, 40, "#fff", INK, 2, r=10)
+    s.text(525, 240, t["made"], bold=True, size=16)
     return s
 
 
