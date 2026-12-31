@@ -11,7 +11,7 @@ door, planks, WOOD, BLUEDOOR, PAPER = (STREET[k] for k in ('door', 'planks', 'WO
 TEXT = {
     'en': dict(
         witness='the witness', more='three more flaps',
-        alice='Alice: a cat flap', oliver='Oliver: every bell', found='door 9', last='the twelfth bell',
+        alice='Alice: a cat flap', oliver='Oliver: every bell', found='door 9', last='the twelfth bell, 17:20: now it is known',
         prime='a prime', times='41 rows with 41 cells: 1681', n='n =',
         row='one row: n stones', rows='n rows',
         half='half', quarter='a quarter', square='one half of the width, one half of the height',
@@ -28,14 +28,14 @@ TEXT = {
                 'Planks: predicate and domain at the bottom, then at least one and each one, on top the ways to prove there exists and for all']),
     'vi': dict(
         witness='vật chứng', more='thêm ba lỗ mèo',
-        alice='Alice: lỗ mèo', oliver='Oliver: mọi chuông', found='cửa 9', last='chuông thứ mười hai',
+        alice='Alice: lỗ mèo', oliver='Oliver: mọi chuông', found='cửa 9', last='chuông thứ mười hai, 17:20: giờ mới biết',
         prime='số nguyên tố', times='41 hàng, mỗi hàng 41 ô: 1681', n='n =',
         row='một hàng: n viên', rows='n hàng',
         half='một nửa', quarter='một phần tư', square='một nửa chiều rộng, một nửa chiều cao',
         test='Cửa xanh không?', yes='có', no='không', flap='Có lỗ mèo không?', ok='có, cả hai', free='chẳng ai hỏi gì',
-        planks=[[(20, 206, 'Tồn tại', 'một vật chứng, một lý do'), (246, 206, 'Với mọi: thử từng cái', 'chỉ khi có điểm cuối'), (474, 206, 'Với mọi: lấy tùy ý', 'chỉ dùng điều chung')],
+        planks=[[(20, 206, 'Tồn tại', 'một vật chứng, một lý do'), (246, 206, 'Với mọi: thử từng cái', 'chỉ khi có điểm cuối'), (474, 206, 'Với mọi: lấy tùy ý', 'một phần tử, điều chung')],
                 [(20, 206, 'Có ít nhất một', 'tập đúng khác rỗng'), (246, 434, 'Từng phần tử, không trừ cái nào', 'tập đúng là cả miền')],
-                [(20, 660, 'Vị từ và miền của biến', 'tờ phiếu có chỗ trống, và những gì được điền')]],
+                [(20, 660, 'Vị từ và miền của biến', 'tờ phiếu có chỗ trống, và những gì được phép điền')]],
         titles=['Mười hai cánh cửa của phố. Các cửa 3, 7, 9 và 10 có lỗ mèo. Một vòng tròn đánh dấu cửa 9, nơi con mèo chui vào, là vật chứng',
                 'Hai đường thời gian từ mười giờ đến mười tám giờ. Đường của Alice dừng sau năm phút. Đường của Oliver có mười hai đoạn bốn mươi phút, mỗi đoạn một tách trà',
                 'Các số từ 0 đến 40 trong các ô. Các ô từ 0 đến 39 được tô, nghĩa là cho số nguyên tố. Ô 40 để trắng, bên cạnh là hình vuông 41 hàng 41 ô',
@@ -141,13 +141,13 @@ def blue(t):
     for n in DOORS:
         x, y = 14 + (n - 1) % 4 * 46, 14 + (n - 1) // 4 * 98
         door(s, x + 4, y, 36, 78, n, BLUEDOOR if n in BLUES else WOOD, n in FLAPS)
-    s.arrow(200, 150, 238, 150, INK, 3)
-    s.poly([(244, 150), (320, 96), (396, 150), (320, 204)], PAPER, INK, 2)
+    s.arrow(200, 150, 235, 150, INK, 3)
+    s.poly([(240, 150), (320, 88), (400, 150), (320, 212)], PAPER, INK, 2)
     s.text(320, 156, t['test'], size=14, bold=True)
-    s.arrow(358, 120, 426, 84, INK, 3)
-    s.text(384, 88, t['yes'], bold=True)
-    s.arrow(358, 180, 426, 224, INK, 3)
-    s.text(384, 226, t['no'], bold=True)
+    s.arrow(362, 118, 426, 84, INK, 3)
+    s.text(376, 86, t['yes'], bold=True)
+    s.arrow(362, 182, 426, 224, INK, 3)
+    s.text(374, 238, t['no'], bold=True)
     s.rect(434, 14, 252, 128, '#eef4fa', INK, 2, r=8)
     for i, n in enumerate(BLUES):
         door(s, 450 + i * 50, 46, 38, 82, n, BLUEDOOR, True)

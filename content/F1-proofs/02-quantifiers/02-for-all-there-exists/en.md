@@ -17,7 +17,7 @@ What had taken him so long?
 
 Alice had simply followed the cat. Euclid went down the street with his tail up, turned at the blue door, number $9$, and disappeared through a small flap at the bottom. She waited until his tail had gone in too. Then she wrote *door 9* on a slip and went back.
 
-She did not look at the other eleven doors, and she did not have to. *There is a door with a cat flap* promises one, and here was one. An element that shows such a sentence to be true is called a **witness**.
+She did not look at the other eleven doors, and she did not have to. *There is a door with a cat flap* promises one, and here was one. An element that makes such a sentence true is called a **witness**.
 
 ![Figure 1. The first sentence needs one door that fits. Alice named door 9. That there are three more flaps changes nothing.](figs/01-en.svg)
 
@@ -31,7 +31,7 @@ $$12\cdot40=480\ \text{minutes}=8\ \text{hours}$$
 
 From ten o'clock, that is six o'clock.
 
-![Figure 2. The same day for both. Alice was finished after the first door that fitted. Oliver was finished after the last door.](figs/02-en.svg)
+![Figure 2. The same day for both. Alice knew after the first door that fitted. Oliver knew only at the bell of the last door, at 17:20, and then came the last tea.](figs/02-en.svg)
 
 He could not have saved much. What did he know at each new door, just after its bell had rung?
 
@@ -72,7 +72,7 @@ The Professor pushed the cake aside and wrote something on his paper napkin. Tak
 | 3 | 53 | yes |
 | 39 | 1601 | yes |
 
-A prime number is a whole number larger than $1$ that only $1$ and itself divide. The napkin was large, and in the end the whole row from $0$ to $39$ was on it: forty numbers and forty primes. Oliver was ready to write *for every $n$ it is a prime* under it. The Professor asked for one more line. For $n=40$ the first two parts are $40\cdot40+40=40\cdot41$, that is forty times $41$. With the last $41$ one gets it once more:
+A prime number is a whole number larger than $1$ that can be divided only by $1$ and by itself. The napkin was large, and in the end the whole row from $0$ to $39$ was on it: forty numbers and forty primes. Oliver was ready to write *for every $n$ it is a prime* under it. The Professor asked for one more line. For $n=40$ the first two parts are $40\cdot40+40=40\cdot41$, that is forty times $41$. With the last $41$ one gets it once more:
 
 $$40\cdot41+41=41\cdot41=1681$$
 
@@ -96,15 +96,15 @@ If it is $0$, then its square is $0$ too, and $0$ is at least as large as $0$. I
 
 ![Figure 4. For an arbitrary number that is not 0, the square has at least one row, and one row is already the number.](figs/04-en.svg)
 
-Which number was it? One cannot tell, and there lies the strength of it. The two reasons fit $7$, and $1{,}000{,}000$, and every number that somebody will think of tomorrow. With one visit we have rung at all the doors.
+Which number was it? One cannot tell. The two reasons fit $7$, and $1{,}000{,}000$, and every number that somebody will think of tomorrow. So they need to be written down only once, as if a single visit could ring all the bells of the street.
 
-The reason also shows where it ends. It said "if it is not $0$, then it is at least $1$". Among the fractions this is false. Half of a half is a quarter, $\frac12\cdot\frac12=\frac14$, and that is less than $\frac12$. So the same sentence is true on the natural numbers and false on the fractions. The domain belongs to the sentence.
+The reason also shows where it ends. It said "if it is not $0$, then it is at least $1$". Among the fractions this is false. Half of a half is a quarter, $\frac12\cdot\frac12=\frac14$, and that is less than $\frac12$. So the same sentence is true on the natural numbers and false on the fractions.
 
 ![Figure 5. Half of the width and half of the height make a quarter of the cake. That is less than half of it.](figs/05-en.svg)
 
 ## If it is blue
 
-The postman had one more wish. Blue doors have the most letters, he had heard, so he wanted to know: *Does every blue door have a cat flap?* This sentence does not speak about all doors. Doors $3$ and $9$ are blue, both have a flap, and it is true. Written out for all twelve doors, it says: *for every door, if it is blue, then it has a cat flap.* Door $1$ is not blue, so nobody asks anything of it, and by Chapter 1 the "if" sentence is true for it.
+The postman had one more wish. Blue doors have the most letters, he had heard, so he wanted to know: *Does every blue door have a cat flap?* This sentence does not speak about all doors. Doors $3$ and $9$ are blue, both have a flap, and it is true. Written out for all twelve doors, it says: *for every door, if it is blue, then it has a cat flap.* Door $1$ is not blue. An "if" sentence is false only when the first half is true and the second half is not, as in Chapter 1. So door $1$ cannot make it false, whatever it has at the bottom, and the "if" sentence is true for it.
 
 *Some blue door has a cat flap* is built in another way: *there is a door that is blue **and** has a cat flap.*
 
@@ -115,7 +115,9 @@ The postman had one more wish. Blue doors have the most letters, he had heard, s
 | Every blue door has a flap. | For every door: **if** it is blue, then it has a flap. |
 | Some blue door has a flap. | There is a door: it is blue **and** has a flap. |
 
-One must not exchange the two small words. *Every door is blue and has a flap* is false already at door $1$. And what about yellow doors? There is no yellow door in the street. *All yellow doors here hang upside down*, said Oliver, who was tired. It is true. To make it false one would need a yellow door that hangs the right way up, and there is none. "All" promises nothing about how many there are.
+One must not exchange the two small words. With "and", *every door is blue and has a flap* is false already at door $1$. With "if", the other sentence becomes too easy. There is no yellow door in the street. And yet *there is a door: if it is yellow, it has a flap* is true, because door $1$ is not yellow, and so the "if" sentence is true for it. Nobody who asks for a yellow door with a flap wants that answer.
+
+*All yellow doors here hang upside down*, said Oliver, who was tired. This is true as well. To make it false one would need a yellow door that hangs the right way up, and there is none.
 
 ## The road so far
 
@@ -133,7 +135,7 @@ The postman took the card and put it in his cap. Kennax looked at Oliver, who wa
 >
 > **How to prove them.** For $\exists x\,P(x)$ give a witness $a$ and a reason for $P(a)$. For $\forall x\,P(x)$ take an arbitrary $a$ in $D$ and prove $P(a)$. If $D$ is finite, one can also check all its elements.
 >
-> **With a condition.** "Each $x$ with $B(x)$ has $P(x)$" is $\forall x\,(B(x)\Rightarrow P(x))$. "Some $x$ with $B(x)$ has $P(x)$" is $\exists x\,(B(x)\land P(x))$.
+> **With a condition.** Let $B(x)$ be the condition, such as "door $x$ is blue". "Each $x$ with $B(x)$ has $P(x)$" is $\forall x\,(B(x)\Rightarrow P(x))$. "Some $x$ with $B(x)$ has $P(x)$" is $\exists x\,(B(x)\land P(x))$.
 
 $\forall$ is an A that stands on its head, and it is read "for all". $\exists$ is an E that looks the other way, and it is read "there exists". Together they are called **quantifiers**. If one wants to see the domain, one writes it down: $\forall n\in\mathbb N,\ n^2\ge n$ is read "for all $n$ in the natural numbers, $n$ squared is at least $n$". After a quantifier the letter is no longer an empty hole. With $m$ in place of $n$ it is the same statement.
 
@@ -163,6 +165,6 @@ $\forall$ is an A that stands on its head, and it is read "for all". $\exists$ i
 
 *Source: "Earliest Uses of Symbols of Set Theory and Logic", MacTutor.*
 
-**A talk without a word.** Is there a whole number, apart from $1$ and itself, that divides $2^{67}-1$? Édouard Lucas had shown that there must be one, but nobody could name it. In October 1903 Frank Nelson Cole gave a talk to the American Mathematical Society. He wrote $2^{67}-1=147573952589676412927$ on the board. Then he wrote $761838257287$ and $193707721$, multiplied them by hand, and reached the same number. He sat down to applause, and he had not said a single word. He had shown his two witnesses.
+**A talk without a word.** Is there a whole number, apart from $1$ and itself, that divides $2^{67}-1$? Édouard Lucas had shown that there must be one, but nobody could name it. In October 1903 Frank Nelson Cole gave a talk to the American Mathematical Society. He wrote $2^{67}-1=147573952589676412927$ on the board. Then he wrote $761838257287$ and $193707721$, multiplied them by hand, and reached the same number. He sat down to applause, and the story goes that he had not said a single word. Each of the two numbers is a witness, and one of them would have been enough.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Perfect numbers", MacTutor.*
