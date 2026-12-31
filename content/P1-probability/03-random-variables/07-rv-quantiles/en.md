@@ -15,7 +15,7 @@ How does one get a ship from it?
 
 Alice pushed. The wheel stopped at 0.7.
 
-Oliver had it at once: 0.7 of three hours are 2.1 hours, so the ship comes at 6.16. They did this for a while, until the boy with the scrubbing brush came to ask why the ship was never on the dot. In the harbour book it is, on a quarter of the afternoons. With Oliver's way each moment of the three hours is alike, and exactly 4.10 has the chance 0.
+Oliver had it at once: 0.7 of three hours are 2.1 hours, so the ship comes at 6.16. They did this for a while, until the boy with the scrubbing brush came to ask why the ship was never on the dot. In the harbour book it is, on a quarter of the afternoons. With Oliver's way each moment of the three hours is equally likely, and exactly 4.10 has the chance 0.
 
 The wheel does not know the lamp ship. Everything that is known about its delay stands in the curve $F$ of tale 3.3: at 4.10 it jumps to $\tfrac14$, then it climbs evenly and reaches 1 at 7.10. Until now we gave the curve a time, and it gave us a height. Alice gave it a height and wanted a time.
 

@@ -2,7 +2,6 @@
 import runpy
 from fractions import Fraction
 from itertools import product
-from math import exp
 from pathlib import Path
 from random import Random
 
@@ -76,5 +75,5 @@ if __name__ == '__main__':
     for days in product((0, 1), repeat=8):
         sunday[sum(days)] += 1
     assert [sum(sunday[:k + 1]) for k in (4, 5, 6)] == [163, 219, 247] and 219 / 256 < .9 <= 247 / 256
-    assert abs(1 - exp(-.6931) - .5) < 1e-4
+    assert 9 * Fraction(1, 10) < 1 <= 10 * Fraction(1, 10) and 99 * Fraction(1, 100) < 1 <= 100 * Fraction(1, 100)
     print('ok')

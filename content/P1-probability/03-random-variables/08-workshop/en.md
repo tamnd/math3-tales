@@ -5,7 +5,7 @@ quote: The wheel may be pushed by anyone. Ships that come of it must be put back
 by: Notice on the door of the ferry hut
 ---
 
-On Monday the ferryman hung the wheel lower, so that everybody could reach it, and went over to the other shore, where one can hear him all the same. On the table in the hut lay the two sheets from Sunday, a strip of paper, a ruler and a cup. The three experiments may be done in any order. For each one there is a guess to make first, and the guess is the best part.
+On Monday the ferryman hung the wheel lower, so that everybody could reach it, and went over to the other shore. In the hut one could still hear every word of his. On the table in the hut lay the two sheets from Sunday, a strip of paper, a ruler and a cup. The three experiments may be done in any order. Each one begins with a guess.
 
 ## The laboratory
 
@@ -17,7 +17,7 @@ Each sheet holds 32 rehearsed lamp ships, in the order in which they came. One i
 
 **Which one is made up?** Oliver tried the curve first. On both sheets 8 ships came at 4.10 on the dot, just a quarter. He laid the curves over the true one. For the first sheet the largest gap was 0.05, for the second one 0.08. So, he said, it is the second. Do you agree?
 
-Alice did not. A curve only says how the times are spread, and it forgets the order. In tale 3.2 two tables did not say how two numbers belong together, and here it is the same with 32 of them. So before she looked, she wrote down what she would count. Always four ships make a row. In how many rows is *exactly one* ship on the dot?
+Alice did not. A curve only says how the times are spread, and it forgets the order. So before she looked, she wrote down what she would count. Always four ships make a row. In how many rows is *exactly one* ship on the dot?
 
 If the wheel does not remember its pushes, one can calculate it. One of the four ships must be the punctual one, with the chance $\tfrac14$, and the other three must not, with $\tfrac34$ each. There are four places for it:
 
@@ -30,7 +30,7 @@ So of 8 rows one expects between 3 and 4 of this kind. Count now, and then read 
 | First sheet, ships at 4.10 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | Second sheet, ships at 4.10 | 0 | 3 | 0 | 1 | 0 | 2 | 1 | 1 |
 
-The first sheet has exactly one in each of the 8 rows. The wheel does this with the chance $\left(\tfrac{27}{64}\right)^8$, about 1 in 1,000. That is no proof, but the boy went red up to his ears. He knew that one ship in four is on the dot, and so he had given one to each four. The wheel knows nothing of a debt. It gave three punctual ships in a row, and then none among the next seven.
+The first sheet has exactly one in each of the 8 rows. The wheel does this with the chance $\left(\tfrac{27}{64}\right)^8$, about 1 in 1,000. That is no proof, but the boy went red up to his ears. He knew that one ship in four is on the dot, and so he had given one to each four. The wheel does not remember what it gave before. In the second row it gave three punctual ships one after the other, and then none among the next seven.
 
 ### 2. Which rule makes this heap?
 
@@ -49,7 +49,11 @@ The next one needs the wheel, but not the lamp ship. One pushes, reads a number 
 On paper it goes like this. Draw ten boxes from 0 to 1. Take ten slips with the numbers 0.05, 0.15 and so on up to 0.95, and put them in a cup. Draw one, or two with the first one put back in between, use your rule and make a dot above the box. A number on the border of two boxes goes to the right one. Thirty dots show the shape.
 :::
 
-Here are the results. Read them only after your guess. The last two columns say how likely the lowest and the highest of the ten boxes is.
+Here are the results. Read them only after your guess.
+
+![Figure 2. The four heaps after very many pushes. The dashed line is the slope that was wanted.](figs/05-en.svg)
+
+The last two columns say how likely the lowest and the highest of the ten boxes is.
 
 | Rule | Chance of at most $x$ | Lowest box | Highest box |
 |---|---|---:|---:|
@@ -58,21 +62,29 @@ Here are the results. Read them only after your guess. The last two columns say 
 | middle of $u$ and $v$ | $2x^2$ up to $\tfrac12$, then $1-2(1-x)^2$ | 0.02 | 0.02 |
 | the larger one | $x^2$ | 0.01 | 0.19 |
 
-The even slope has the thickness $2x$, and so the curve $x^2$. Read backwards, this is $\sqrt u$, as in tale 3.7. But the fourth rule makes the same heap. The larger number is at most $x$ if *both* are, and for two independent pushes this has the chance $x\cdot x$. Two rules, two stories, one distribution. The first rule is the salt fee, thick at the left. The third one makes a roof: for a middle near 1 both numbers must be large, but for a middle near $\tfrac12$ a large one and a small one will do as well. In "Think about it" of tale 3.7 the dart also had the curve $r^2$. So for a dart one may throw twice on a line and keep the worse throw.
+The even slope begins at 0 and is a triangle over the way from 0 to 1. Its area must be 1, so its height at the end is 2, and the thickness at $x$ is $2x$. Up to $x$ lies a smaller triangle, $x$ wide and $2x$ high, with the area $x^2$. This is the curve $F$. Read backwards, it gives $\sqrt u$, as in tale 3.7.
+
+But the fourth rule makes the same heap. The larger number is at most $x$ if *both* are, and for two independent pushes this has the chance $x\cdot x$.
+
+The first rule is the salt fee, thick at the left. The third one makes a roof. All pairs $u$, $v$ fill a square with the side 1, and equal areas are equally likely. For $x$ up to $\tfrac12$, the middle is at most $x$ if $u+v$ is at most $2x$. This cuts off a corner of the square, a triangle with two sides of the length $2x$ and the area $2x^2$. For $x$ over $\tfrac12$ one takes away the opposite corner.
 
 ### 3. The strip in the kitchen
 
-Cut a strip of paper 20 centimetres long. Put 20 slips with the numbers 1 to 20 into a cup. Draw one and take half a centimetre away: the slip 7 means the place $6{.}5$. There you fold the strip. Measure the shorter piece and the longer one, put the slip back, and do it 20 times.
+Cut a strip of paper 20 centimetres long. Put 20 slips with the numbers 1 to 20 into a cup. Draw one and take away a half: the slip with the number 7 means the place 6.5 centimetres from the left end. There you fold the strip. Measure the shorter piece and the longer one, put the slip back, and do it 20 times.
 
-How long is the shorter piece compared with the longer one? Name a part that is reached in about half of the cases. Most people say one half.
+What part of the longer piece is the shorter one? Guess a number so that about half of your folds give a larger part, and the other half a smaller one.
 
-![Figure 2. If the fold lies in the dark middle, the shorter piece is at least a third of the longer one.](figs/03-en.svg)
+![Figure 3. If the fold lies in the blue middle, the shorter piece is at least a third of the longer one.](figs/03-en.svg)
 
 | Shorter piece, as a part of the longer one | at most 1/3 | at most 1/2 | at most 1 |
 |---|---:|---:|---:|
 | Chance | 1/2 | 2/3 | 1 |
 
-The median is one third. The safe way of tale 3.6 shows it. Let the strip have the length 1 and the shorter piece the length $s$. All its lengths from 0 to $\tfrac12$ are alike, so at most $s$ has the chance $2s$. The part is $\tfrac s{1-s}$. This is at most $r$ if $s$ is at most $\tfrac r{1+r}$. So the chance is $\tfrac{2r}{1+r}$, and for $r=\tfrac13$ this is $\tfrac{2/3}{4/3}=\tfrac12$. Of your 20 slips, 10 give more than a third: the numbers 6 to 15.
+The median is one third. The safe way of tale 3.6 shows it. Let the strip have the length 1 and the shorter piece the length $s$. It lies evenly between 0 and $\tfrac12$, so at most $s$ has the chance $2s$. The longer piece has the length $1-s$, and the part is $\tfrac s{1-s}$. When is this at most $r$? Multiply by $1-s$ and collect what has an $s$:
+
+$$s\le r-rs,\qquad s(1+r)\le r,\qquad s\le\frac r{1+r}$$
+
+So the chance is $\tfrac{2r}{1+r}$, and for $r=\tfrac13$ this is $\tfrac{2/3}{4/3}=\tfrac12$. Of your 20 slips, 10 give more than a third: the numbers 6 to 15.
 
 ## Puzzles
 
@@ -84,7 +96,7 @@ The median is one third. The safe way of tale 3.6 shows it. Let the strip have t
 6. A fair coin gives $X=0$ or $X=1$. Which values does $F(X)$ take? Is it a fair number between 0 and 1?
 7. On Sundays each of the eight ticket holders comes with the chance $\tfrac12$, independent of the others. How many cushions must the ferryman have so that they are enough with a chance of at least 0.9? Of the 256 Sunday stories, 163 have at most 4 passengers, 56 have 5 and 28 have 6.
 8. Let $X$ be the delay of the mail boat. Do $X$ and $-X$ have the same distribution? How likely is it that they are equal?
-9. How many jumps larger than $\tfrac1{10}$ can a distribution function have? Why can one write all its jumps in one list, even if they are infinitely many?
+9. How many jumps larger than $\tfrac1{10}$ can a distribution function have? And how many larger than $\tfrac1{100}$?
 
 ::: {.answers}
 **Answers.**
@@ -97,7 +109,7 @@ The median is one third. The safe way of tale 3.6 shows it. Let the strip have t
 6. $F(0)=\tfrac12$ and $F(1)=1$, each with the chance $\tfrac12$. It is not fair, because a fair number has no such lumps. $F$ has jumps, and then the way back to the wheel fails.
 7. Six. Five are enough with the chance $\tfrac{219}{256}\approx0.86$, six with $\tfrac{247}{256}\approx0.96$. Six is the 0.9 quantile.
 8. Yes, because its density $\tfrac32-6x^2$ is the same on the left and on the right. They are equal only for $X=0$, and that has the chance 0.
-9. At most nine, because ten of them would add up to more than 1. In the same way there are fewer than 100 jumps over $\tfrac1{100}$, and so on. Write down first the jumps over $\tfrac1{10}$, then the others over $\tfrac1{100}$, then over $\tfrac1{1000}$. Each jump gets its turn.
+9. At most nine, because ten of them would add up to more than 1. In the same way there are at most 99 jumps larger than $\tfrac1{100}$.
 :::
 
 ## The notebook of the chapter
@@ -108,22 +120,22 @@ The median is one third. The safe way of tale 3.6 shows it. Let the strip have t
 | What is left if one forgets the stories? | The distribution: how much chance lies where (3.2) | Same distribution does not mean same number |
 | What holds all of it in one line? | $F(x)=\mathbb P(X\le x)$ (3.3) | At a jump, "before" and "by" differ |
 | What if there are only single values? | Bars, added one by one (3.4) | There may be infinitely many |
-| What if no single value has a chance? | A density. A chance is an area (3.5) | The height is no chance and can be over 1 |
+| What if no single value has a chance? | Often there is a density, and a chance is an area (3.5) | The height is no chance and can be over 1. Cantor's curve has no density |
 | What does a calculation do to it? | Ask $F$ again: which $x$ give at most $y$? (3.6) | Do not forget the stretching and the second way back |
-| How does one make such a number? | $F^{-1}(U)$, one fair number, read backwards (3.7) | The order of many needs independent pushes |
+| How does one make such a number? | $F^{-1}(U)$, one fair number, read backwards (3.7) | For a second number, push the wheel again |
 
 ::: {.verse}
 **What the Quay Knows**
 
-| A tale goes in, a number comes out,
+| A tale goes in, and a number comes out,
 | And nobody asks what the tale was about.
-| The numbers are many, the curve is but one,
-| It counts what is in till the counting is done.
+| The curve counts the ships that are in by and by:
+| At the left it lies low, at the right it stands high.
 |
-| It climbs in a leap where the ship keeps her time,
-| And elsewhere the jam says how steeply to climb.
-| Then turn it around, let the old wheel run,
-| And out of the curve sails a ship. It is done.
+| It leaps at the minute that many ships keep,
+| And where jam is thick, there the curve will be steep.
+| Then push the old wheel, read the curve from the side,
+| And a ship that was nowhere comes in with the tide.
 :::
 
 ## The next door
@@ -132,6 +144,6 @@ In the evening the ferryman came back with a letter from the harbour master. The
 
 "One," said Oliver, because one passenger is as likely as any other number. Alice said that two is exactly as likely. The median did not help them either, because each number from 1 to 2 is one. With 1 the harbour seemed to be too lucky, and with 2 the ferryman.
 
-![Figure 3. The bars of the noon ferry, and a sum that is still missing.](figs/04-en.svg)
+![Figure 4. The bars of the noon ferry, and a sum that is still missing.](figs/04-en.svg)
 
-The geese walked once around the table. A number that nobody knows yet has many chances. If one must name one price for it, which one?
+A number that nobody knows yet can have many values, each with its chance. If one must name one price for it, which one?

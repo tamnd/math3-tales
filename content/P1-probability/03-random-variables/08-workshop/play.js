@@ -1,7 +1,7 @@
 Tales.start('pea-heap', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', PEA = '#7f9a4a', LINE = '#c2410c', SAND = '#f4efe4';
   const RULES = [(u, v) => u * u, u => Math.sqrt(u), (u, v) => (u + v) / 2, (u, v) => Math.max(u, v)], FIT = [1, 3];
-  const NAMES = vi ? ['u · u', '√u', 'chính giữa u và v', 'số lớn hơn: u hay v'] : ['u · u', '√u', 'middle of u and v', 'larger of u and v'];
+  const NAMES = vi ? ['u · u', '√u', 'chính giữa u và v', 'số lớn hơn trong u và v'] : ['u · u', '√u', 'middle of u and v', 'larger of u and v'];
   let rule = -1, last = null, boxes = Array(10).fill(0); const full = new Set();
   const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Mười ô từ 0 đến 1, một đường dốc cần tìm và đống đậu của bạn' : 'Ten boxes from 0 to 1, a wanted slope and your heap of peas' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
@@ -16,8 +16,8 @@ Tales.start('pea-heap', (box, lang) => {
     if (total() >= 500) full.add(rule);
     draw();
   };
-  const once = el('button', { type: 'button', onclick: () => push(1) }, vi ? 'Đẩy một lần' : 'Push once');
-  const many = el('button', { type: 'button', onclick: () => push(500) }, vi ? 'Đẩy 500 lần' : 'Push 500 times');
+  const once = el('button', { type: 'button', onclick: () => push(1) }, vi ? 'Quay một lần' : 'Push once');
+  const many = el('button', { type: 'button', onclick: () => push(500) }, vi ? 'Quay 500 lần' : 'Push 500 times');
   function draw() {
     const n = total(), kids = [];
     boxes.forEach((c, k) => {
@@ -31,7 +31,7 @@ Tales.start('pea-heap', (box, lang) => {
     svg.replaceChildren(...kids);
     picks.forEach((b, i) => b.setAttribute('aria-pressed', String(i === rule)));
     once.disabled = many.disabled = rule < 0;
-    if (rule < 0) { say.textContent = vi ? 'Đống đậu nào sẽ đi theo đường dốc? Hãy chọn một quy tắc rồi đẩy bánh lái.' : 'Which heap will follow the slope? Choose a rule, then push the wheel.'; return; }
+    if (rule < 0) { say.textContent = vi ? 'Đống đậu nào sẽ đi theo đường dốc? Hãy chọn một quy tắc rồi quay bánh lái.' : 'Which heap will follow the slope? Choose a rule, then push the wheel.'; return; }
     if (!n) { say.textContent = (vi ? 'Quy tắc: ' : 'The rule: ') + NAMES[rule] + (vi ? '. Chưa có hạt đậu nào.' : '. No pea yet.'); return; }
     if (n < 40) {
       const two = rule > 1 ? `, v = ${num(last.v, 2)}` : '';
