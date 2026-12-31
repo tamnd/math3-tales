@@ -7,7 +7,7 @@ by: "Professor Abel"
 
 Professor Abel had brought his reading glasses, because he had been told that there would be letters. Nobody ever writes to him. He had put on a clean collar.
 
-On the table lay seven letters. The storm had washed the addresses off them, and nobody would ever find out whose they were. The regulations of the post say that each letter must be given to somebody. They do not say to whom. The lady who had wished for one the evening before had gone home, and in her joy she had forgotten to leave her address. So the night sorter had invited three people who never got any letters either: Alice, Oliver and the professor.
+On the table lay seven letters. The storm had washed the addresses off them, and nobody would ever find out whose they were. The regulations of the post say that each letter must be given to somebody. They do not say to whom. The neighbour who had wished for one the evening before could not come, because one of the guests had asked her to supper. So the night sorter had invited three other people who never got any letters: Alice, Oliver and the professor.
 
 He set out three trays, one for each of them, and to be fair he took a die from the box of lost property. One or two meant Alice, three or four meant Oliver, five or six meant the professor. He threw it once for every letter. When he had finished, Alice had four letters and Oliver had three. In the third tray lay Euclid, who had found that it was just his size.
 
@@ -29,7 +29,7 @@ Oliver knew at once how to do it so that nobody is left out. First everybody get
 
 Let us try it with four letters. Alice gets one of $4$, Oliver one of the $3$ that are left, the professor one of $2$. The last letter may go to any of the $3$. This makes $4\cdot3\cdot2\cdot3=72$ ways.
 
-But look at the trays when it is over. The professor has letters $1$ and $2$. Perhaps letter $1$ was his first one and letter $2$ came later as the rest. Perhaps it was the other way round. The trays do not know. It is one way, and Oliver has counted it twice.
+But look at the trays when it is over. The professor has letters $1$ and $2$. Perhaps letter $1$ was his first one and letter $2$ came later as the rest. Perhaps it was the other way round. When all is done, nobody can see which came first. It is one way, and Oliver has counted it twice.
 
 ![Figure 2. Two stories, and the same letters in the same trays. The dashed letter came last.](figs/02-en.svg)
 
@@ -59,7 +59,7 @@ With seven letters it is no harder. If one named tray stays empty, there are $2^
 
 $$\operatorname{Sur}(7,3)=3^7-3\cdot2^7+3\cdot1^7=2187-384+3=1806$$
 
-In general let there be $n$ letters and $k$ people, with at least one of each. We choose the $j$ people whose trays stay empty. The number of choices is $\binom kj$ from Chapter 3. The letters go to the other $k-j$ people, in $(k-j)^n$ ways. With the rule of 5.2,
+In general let there be $n$ letters and $k$ people, with at least one of each. We choose the $j$ people whose trays stay empty. The number of choices is $\binom kj$ from Chapter 3, which we wrote in 5.3 as $\frac{k!}{j!\,(k-j)!}$. The letters go to the other $k-j$ people, in $(k-j)^n$ ways. With the rule of 5.2,
 
 $$\operatorname{Sur}(n,k)=k^n-\binom k1(k-1)^n+\binom k2(k-2)^n-\cdots$$
 
@@ -67,7 +67,9 @@ and the sum goes on until all $k$ trays are empty, which can be done in $0$ ways
 
 ## Seventeen evenings of a hundred
 
-Now for Oliver's question. Of the $2187$ ways, $2187-1806=381$ leave somebody without a letter. That is a share of about $0.174$. On about $17$ of a hundred evenings somebody would go home with nothing, more than one evening in six. The professor was not even unlucky in a special way.
+Now for Oliver's question. Of the $2187$ ways, $2187-1806=381$ leave somebody without a letter. That is a share of about $0.174$. On about $17$ of a hundred evenings somebody would go home with nothing, more than one evening in six.
+
+That it is the professor is a different question. The ways in which his tray stays empty are the $2^7=128$ from above, and $128/2187\approx0.059$. So he goes home with nothing on about $6$ of a hundred evenings, and the same is true for Alice and for Oliver. Three times $128$ is $384$ and not $381$, because the $3$ ways with two empty trays are then counted twice.
 
 ![Figure 4. The 2187 ways. In 378 of them exactly one tray is empty, in 3 of them two.](figs/04-en.svg)
 
@@ -79,9 +81,9 @@ Now for Oliver's question. Of the $2187$ ways, $2187-1806=381$ leave somebody wi
 | 6 | 729 | 540 | 0.74 |
 | 7 | 2187 | 1806 | 0.83 |
 
-![Figure 5. The share of the ways in which nobody is left out. It climbs slowly, and it never becomes 1.](figs/05-en.svg)
+![Figure 5. The share of the ways in which nobody is left out. It climbs slowly. It never becomes 1, because some ways always leave a tray empty.](figs/05-en.svg)
 
-The formula even knows what it is not told. For two letters and three people it gives $9-12+3=0$, and indeed two letters cannot please three people. For three letters it gives $27-24+3=6$, which is $3!$, because then each person gets exactly one, and this is only a question of the order.
+The formula is also right when there are too few letters. For two letters and three people it gives $9-12+3=0$, and indeed two letters cannot please three people. For three letters it gives $27-24+3=6$, which is $3!$, because then each person gets exactly one, and this is only a question of the order.
 
 ::: {.verse}
 **The Professor's Tray**
@@ -106,15 +108,15 @@ The formula even knows what it is not told. For two letters and three people it 
 
 The night sorter gathered the letters up again and threw the die once more from the beginning. This time everybody had something. The professor got one letter. It asked him to bring back a library book after eleven years. It was not his book, but he read the letter three times, and he said that the style was excellent.
 
-When they had all been read, the letters had to go to the head office in three grey parcels, none of them empty, and all three alike. No name stands on a parcel. In how many ways can that be done?
+Before anybody could keep a letter, the head office had to put its stamp on it. So the seven letters went there and back in three grey parcels, none of them empty, and all three alike. No name stands on a parcel. In how many ways can seven letters be packed like this?
 
-Take any such division into three parcels. The contents are different, so there are $3!=6$ ways to write the three names on the parcels. Each of them is one of our $1806$ ways, and each of the $1806$ comes from exactly one division. So there are $1806:6=301$. For four letters there are $36:6=6$ divisions, and these we can draw. The number of divisions of $n$ things into $k$ parcels like this is called a **Stirling number of the second kind** and is written $S(n,k)$. So
+Take any such division into three parcels. The contents are different, so there are $3!=6$ ways to write the three names on the parcels. Each of them is one of our $1806$ ways, and each of the $1806$ comes from exactly one division. So there are $1806/6=301$ divisions. For four letters there are $36/6=6$, and these we can draw. The number of divisions of $n$ things into $k$ parcels like this is called a **Stirling number of the second kind** and is written $S(n,k)$. So
 
 $$\operatorname{Sur}(n,k)=k!\cdot S(n,k)$$
 
 ![Figure 6. The six divisions of four letters into three parcels. With names on the parcels, each of them becomes six ways.](figs/06-en.svg)
 
-It matters that no parcel is empty. Two empty parcels are alike, and if they change their names, nothing has changed. The number $2187$ cannot even be divided by $6$.
+It matters that no parcel is empty. If all seven letters are in one parcel, the other two are empty, and nobody can tell these two apart. Then the three names can be written in only $3$ ways that differ, and not in $6$. That is why $2187$, the number of all ways, cannot be divided by $6$.
 
 The professor did not wait for the parcels. He went home and wrote an answer by return of post, four pages long, about libraries. He did not know to whom he should send it, so he left the envelope blank and put it into the nearest letter box. On the next evening there was an eighth letter without an address.
 
@@ -127,14 +129,16 @@ The die had been thrown fourteen times that evening, and this is what it had to 
 ::: {.verse}
 **What the Die Said**
 
-| Count every way that I can fall,
+| Count all the ways the letters fall,
 | Two thousand and a bit in all.
 | Then choose a tray and keep it bare,
-| And strike the ways that put none there.
-| Do this three times. But when you do,
-| The ways that empty two go too,
-| Each one struck twice. So give back three:
-| What's left leaves no tray letter-free.
+| And strike the ways with nothing there.
+| Do this for all three trays, and then
+| Three ways were struck, and struck again:
+| All seven letters in one tray.
+| So add them once, and you can say
+| How many ways, when I have done,
+| Leave something there for everyone.
 :::
 
 The night sorter had had enough of letters that belonged to nobody. From now on, he decided, each one should carry a label with a number, such as "letter 90 of 360". Oliver was to write the labels, and there was not much ink left. Letter $90$ of $360$, thought Oliver, is just as good as $1$ of $4$. Which labels can be made shorter like this, and how many cannot?
@@ -158,7 +162,7 @@ How to read the signs: $\binom kj$ is the number of choices of $j$ people out of
 | Surjection | No tray without a letter | Say exactly what "nobody left out" means |
 | An empty tray is a fault | Two places to go instead of three | Use the rule of 5.2 |
 | One each, then the rest | Two stories, the same trays | Notice when something is counted twice |
-| $\operatorname{Sur}(7,3)=1806$ | 17 bad evenings of a hundred | Judge how lucky a fair die is |
+| $\operatorname{Sur}(7,3)=1806$ | 17 evenings of a hundred | See how often somebody gets nothing |
 | Divide by $k!$ | Grey parcels without names | Pass from people to parcels |
 
 ## Think about it
@@ -168,7 +172,7 @@ How to read the signs: $\binom kj$ is the number of choices of $j$ people out of
 3. Oliver proposes: "Throw the die, and if somebody has nothing, start again from the beginning." Are the $1806$ good ways then still equally likely?
 
 ::: {.answers}
-**Answers.** 1. There are $2^5=32$ ways in all, and in two of them one person gets everything. So $32-2=30$ ways, and without names $30:2=15$ pairs of parcels. 2. $256-4\cdot81+6\cdot16-4\cdot1=256-324+96-4=24$. It must be $4!=24$, because with four letters for four people each person gets exactly one. 3. Yes. In each round the good ways are equally likely, and a bad round is forgotten entirely. So none of the $1806$ has an advantage. Only the evening may become long.
+**Answers.** 1. There are $2^5=32$ ways in all, and in two of them one person gets everything. So $32-2=30$ ways, and without names $30/2=15$ pairs of parcels. 2. $256-4\cdot81+6\cdot16-4\cdot1=256-324+96-4=24$. It must be $4!=24$, because with four letters for four people each person gets exactly one. 3. Yes. In each round the good ways are equally likely, and a bad round is forgotten entirely. So none of the $1806$ has an advantage. But it may take several rounds.
 :::
 
 ## History notes

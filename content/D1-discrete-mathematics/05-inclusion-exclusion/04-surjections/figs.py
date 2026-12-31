@@ -14,12 +14,12 @@ TEXT = {
         titles=['Three trays, seven letters and a cat', 'Two stories, the same trays', '81 ways to give out four letters', 'The 2187 ways for seven letters', 'The share climbs', 'Six divisions, and six names for one of them', 'The road to the parcels'],
         names=('Alice', 'Oliver', 'Professor'), first='letter 1 first, letter 2 last', last='letter 2 first, letter 1 last', count=('nobody left out', 'one tray empty', 'two trays empty'),
         letters='letters for three people', share='share of the ways in which nobody is left out', plain='without names: 6 divisions', named='the first one with names: 6 ways',
-        road=[('All the ways', '3 · 3 · 3 · 3 · 3 · 3 · 3'), ('One each first', '72 is too many'), ('Empty tray, a fault', '81 − 48 + 3 = 36'), ('Seven letters', '2187 − 384 + 3 = 1806'), ('Bad evenings', '17 of a hundred'), ('Parcels', '1806 : 6 = 301')]),
+        road=[('All the ways', '3 · 3 · 3 · 3 · 3 · 3 · 3'), ('One each first', '72 is too many'), ('Empty tray, a fault', '81 − 48 + 3 = 36'), ('Seven letters', '2187 − 384 + 3 = 1806'), ('Bad evenings', '17 of a hundred'), ('Parcels', '1806 / 6 = 301')]),
     'vi': dict(
         titles=['Ba cái khay, bảy lá thư và một chú mèo', 'Hai câu chuyện, các khay y như nhau', '81 cách chia bốn lá thư', '2187 cách chia bảy lá thư', 'Tỉ lệ tăng dần', 'Sáu cách gói, và sáu cách đề tên cho một cách gói', 'Con đường đến ba bưu kiện'],
         names=('Alice', 'Oliver', 'Giáo sư'), first='lá 1 đến trước, lá 2 sau cùng', last='lá 2 đến trước, lá 1 sau cùng', count=('không ai tay không', 'một khay trống', 'hai khay trống'),
         letters='số lá thư cho ba người', share='tỉ lệ những cách mà không ai tay không', plain='không đề tên: 6 cách gói', named='cách gói đầu tiên, đã đề tên: 6 cách chia',
-        road=[('Tất cả các cách', '3 · 3 · 3 · 3 · 3 · 3 · 3'), ('Mỗi người một lá đã', '72 là quá nhiều'), ('Khay trống là lỗi', '81 − 48 + 3 = 36'), ('Bảy lá thư', '2187 − 384 + 3 = 1806'), ('Buổi tối kém vui', '17 trong một trăm'), ('Ba bưu kiện', '1806 : 6 = 301')]),
+        road=[('Tất cả các cách', '3 · 3 · 3 · 3 · 3 · 3 · 3'), ('Mỗi người một lá đã', '72 là quá nhiều'), ('Khay trống là lỗi', '81 − 48 + 3 = 36'), ('Bảy lá thư', '2187 − 384 + 3 = 1806'), ('Có người tay không', '17 trong một trăm'), ('Ba bưu kiện', '1806 / 6 = 301')]),
 }
 
 

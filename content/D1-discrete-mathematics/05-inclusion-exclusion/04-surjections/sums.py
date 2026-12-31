@@ -40,6 +40,8 @@ if __name__ == '__main__':
     seven = [len(set(w)) for w in product(range(3), repeat=7)]
     assert [seven.count(m) for m in (3, 2, 1)] == [1806, 378, 3] and 3 * (128 - 2) == 378 and 1806 + 378 + 3 == 2187
     assert f'{381 / 2187:.3f}' == '0.174' and 378 + 3 == 381
+    # the professor alone: his tray empty, whatever the others get; three times that counts the 3 ways with two empty trays twice
+    assert sum(2 not in w for w in product(range(3), repeat=7)) == 128 and f'{128 / 2187:.3f}' == '0.059' and 3 * 128 == 384 == 381 + 3
     # one each first, then the rest: too many
     assert perm(4, 3) * 3 == 72 and perm(5, 3) * 9 == 540 and perm(7, 3) * 3 ** 4 == 17010 > 2187
     five = [sizes(w) for w in product(range(3), repeat=5)]
@@ -48,7 +50,7 @@ if __name__ == '__main__':
     # too few letters, and just enough
     assert 9 - 12 + 3 == onto(2, 3) == 0 and 27 - 24 + 3 == onto(3, 3) == 6
     # parcels without names
-    assert len(parts(4)) == 6 and len(parts(7)) == 301 == 1806 // 6 and 1806 % 6 == 0 and 2187 % 6
+    assert len(parts(4)) == 6 and len(parts(7)) == 301 == 1806 // 6 and 1806 % 6 == 0 and 2187 % 6 == 3
     # the questions: five letters for two people, six for three, two parcels
     assert onto(5, 2) == 30 == 2 ** 5 - 2 and 30 // 2 == 15 == 2 ** 4 - 1 and onto(4, 4) == 24 == 256 - 4 * 81 + 6 * 16 - 4
     print('ok')
