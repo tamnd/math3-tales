@@ -23,7 +23,7 @@ Nghe ai nói cũng có lý, mà hai người không thể cùng đúng. Bạn h�
 
 Trước hết phải biết mình đang đếm cái gì. Bác phân thư chẳng nhìn thấy gì, nên không cách xếp nào được ưu ái hơn cách nào. Mọi cách bỏ thư vào phong bì có khả năng xảy ra như nhau. Lá đầu tiên vào được bất kỳ chiếc nào trong mười phong bì, lá sau vào một trong chín chiếc còn lại, cứ thế mãi, nên có tất cả $10!=3\,628\,800$ cách. Câu hỏi là trong đó có bao nhiêu cách mà mọi lá đều sai chỗ, và số ấy chiếm bao nhiêu phần của tất cả các cách.
 
-Mỗi cách bỏ thư vào phong bì là một thứ tự, hay một **hoán vị**, của các số từ $1$ đến $10$. Lá thư nằm đúng phong bì của mình gọi là một **điểm cố định**. Ta sẽ đếm các **hoán vị không có điểm cố định**, và viết $D_n$ cho số hoán vị như thế của $n$ thứ.
+Mỗi cách bỏ thư vào phong bì là một thứ tự, hay một **hoán vị**, của các số từ $1$ đến $10$. Lá thư nằm đúng phong bì của mình gọi là một **điểm bất động**. Ta sẽ đếm các **hoán vị không có điểm bất động**, và viết $D_n$ cho số hoán vị như thế của $n$ thứ.
 
 Một lá thư thì luôn đúng chỗ, nên $D_1=0$. Hai lá thì hoặc cả hai cùng đúng, hoặc đã đổi chỗ cho nhau, nên $D_2=1$, tức là một nửa số cách. Với ba lá, trong sáu cách có hai cách sai hết.
 
@@ -40,7 +40,7 @@ Với bốn lá thư, Alice vẽ đủ $24$ cách. Cô vẽ cẩn thận, vì đ
 | 3 | 6 | 2 | 0,3333 |
 | 4 | 24 | 9 | 0,3750 |
 
-Oliver mong tỉ lệ giảm dần, Alice thì mong tỉ lệ tăng dần. Chẳng ai được như ý. Tỉ lệ ấy lên rồi lại xuống.
+Oliver tưởng tỉ lệ sẽ giảm dần, Alice thì tưởng tỉ lệ sẽ tăng dần. Hóa ra tỉ lệ ấy cứ một lên một xuống.
 
 ## Riêng tối nay, đúng chỗ là lỗi
 
@@ -52,7 +52,7 @@ $$24-4\cdot6+6\cdot2-4\cdot1+1=24-24+12-4+1=9$$
 
 và đó chính là chín cách trong Hình 3.
 
-Bây giờ đến $n$ lá thư. Ta chọn $j$ lá cho nằm đúng chỗ, $n-j$ lá còn lại có $(n-j)!$ cách. Ở Chương 2 ta đã đếm số cách chọn $j$ thứ từ $n$ thứ: có $\dfrac{n!}{j!\,(n-j)!}$ cách. Nhân hai số ấy với nhau thì $(n-j)!$ triệt tiêu, chỉ còn lại một thứ rất gọn:
+Bây giờ đến $n$ lá thư. Ta chọn $j$ lá cho nằm đúng chỗ, $n-j$ lá còn lại có $(n-j)!$ cách. Ở Chương 2 ta đã đếm số cách chọn $j$ thứ từ $n$ thứ: có $\dfrac{n!}{j!\,(n-j)!}$ cách. Đó chính là số mà Chương 3 viết là $\binom nj$. Nhân hai số ấy với nhau thì $(n-j)!$ triệt tiêu, chỉ còn lại một thứ rất gọn:
 
 $$S_j=\frac{n!}{j!\,(n-j)!}\cdot(n-j)!=\frac{n!}{j!}$$
 
@@ -68,7 +68,11 @@ Ta nhìn vào trong ngoặc. Đầu tiên là $1-1+\frac12-\frac16+\frac1{24}$, 
 
 ![Hình 4. Tỉ lệ lên rồi xuống, nhưng bước sau luôn nhỏ hơn bước trước. Từ bảy lá thư trở đi, tỉ lệ hầu như đứng yên.](figs/04-vi.svg)
 
-Mà các bước thì teo đi rất nhanh. Bước thứ năm là $\frac1{120}$, bước thứ sáu là $\frac1{720}$. Vì tổng cứ một lên một xuống, và bước sau nhỏ hơn bước trước, nên không bao giờ ra khỏi được khoảng giữa hai chỗ vừa đi qua. Sau mười lá thư, bước kế tiếp sẽ là $\frac1{11!}$, tức là một phần của $39\,916\,800$ phần. Vậy tỉ lệ với mười nghìn lá chênh với tỉ lệ của mười lá còn chưa đến chừng ấy.
+Mà các bước thì teo đi rất nhanh. Phần dành cho lá thứ năm là $\frac1{120}$, phần dành cho lá thứ sáu chỉ còn $\frac1{720}$.
+
+Các bước cứ một lên một xuống, và bước sau nhỏ hơn bước trước. Vì thế tỉ lệ bị nhốt giữa hai chỗ vừa đi qua. Với hai lá thư, tỉ lệ là $0{,}5$, với ba lá là $0{,}3333$. Bước kế tiếp đi lên, nhưng lên ít hơn lần vừa xuống, nên không về lại tới $0{,}5$ mà dừng ở $0{,}3750$. Rồi một bước đi xuống, nhưng xuống ít hơn lần vừa lên, nên không về lại tới $0{,}3333$. Từ đây trở đi, mọi tỉ lệ đều nằm giữa $0{,}3333$ và $0{,}3750$, rồi giữa $0{,}3667$ và $0{,}3750$, và cứ thêm một lá thư thì khoảng ấy lại hẹp thêm.
+
+Sau mười lá thư, bước kế tiếp sẽ là $\frac1{11!}$, tức là một phần của $39\,916\,800$ phần. Vậy tỉ lệ với mười nghìn lá chênh với tỉ lệ của mười lá chưa tới chừng ấy.
 
 | Số thư | Sai hết | Tỉ lệ |
 |---:|---:|---:|
@@ -78,36 +82,32 @@ Mà các bước thì teo đi rất nhanh. Bước thứ năm là $\frac1{120}$,
 | 10 | 1 334 961 | 0,3679 |
 | 10 000 | một số có hơn 35 000 chữ số | 0,3679 |
 
-Hóa ra cả hai đều đoán trật. Mười lá hay mười nghìn lá thì tỉ lệ vẫn nhỉnh hơn một phần ba một chút, và giống nhau đến bảy chữ số sau dấu phẩy. Lý do của Oliver là thật, vì thư nhiều hơn. Lý do của Alice cũng là thật, vì mỗi lá ít hy vọng hơn. Hai lý do kéo về hai phía, và như ta vừa tính, chúng ghìm nhau gần như đứng yên.
+Hóa ra cả hai đều đoán trật. Với mười nghìn lá, chuyện mọi lá đều sai chỗ không khó xảy ra hơn như Oliver nghĩ, cũng không dễ xảy ra hơn như Alice nghĩ. Cả hai trường hợp, tỉ lệ đều nhỉnh hơn một phần ba một chút, và giống nhau đến bảy chữ số sau dấu phẩy. Lý do của Oliver là thật, vì thư nhiều hơn. Lý do của Alice cũng là thật, vì mỗi lá ít hy vọng hơn. Phép tính cho thấy hai lý do ấy cộng lại thì ra sao: tỉ lệ hầu như không nhúc nhích.
 
 ::: {.verse}
 **Lá thư gửi nhầm**
 
-| Tôi là thư gửi dì,
-| Lại đến tay ông bác.
-| Đèn tắt lúc canh khuya,
-| Nên tôi vào nhà khác.
-|
-| Thư ông thì hôm nay
-| Đang nằm nhà cô giáo.
-| Thư cô giáo, ai hay,
-| Lại rơi vào hàng gạo.
-|
-| Mười lá, lạc cả mười,
-| Không lá nào đúng cửa.
-| Bác phân thư mỉm cười:
-| "Ba đêm, hơn một bữa!"
+| Tôi là thư gửi cho dì,
+| Đèn vừa phụt tắt, lạc đi nhà người.
+| Dì cầm thư "Cổng gãy rồi",
+| Người lo sửa cổng được mời cơm chiều.
+| Cả mười lá lạc đủ điều,
+| Không ai đúng cửa, thật liều, đèn ơi!
+| Bác phân thư ngẫm mà cười:
+| "Ba đêm, một bận cả mười lạc đi.
+| Nhỉnh hơn một chút, nhớ ghi!
+| Nhờ ông thợ điện tức thì sửa đèn!"
 :::
 
 ## Con số đứng đằng sau
 
-Nếu số thư cứ tăng mãi thì tỉ lệ đi về đâu? Nếu tổng trong ngoặc được viết tiếp mãi mãi, giá trị của tổng là $\dfrac1e$, khoảng $0{,}36787944$. Ở đây $e$ là con số vẫn gặp khi tiền hay rừng cây lớn lên trong từng khoảnh khắc. Điều này ta mượn từ Chương 16 của tập N1, nơi giải thích cái tổng không có hồi kết ấy.
+Nếu số thư cứ tăng mãi thì tỉ lệ đi về đâu? Nếu tổng trong ngoặc được viết tiếp mãi mãi, giá trị của tổng là $\dfrac1e$, khoảng $0{,}36787944$. Ở đây $e$ là một con số riêng, khoảng $2{,}71828$. Vì sao tổng kéo dài mãi ấy cho đúng $\frac1e$ thì truyện này không chứng minh. Ta chỉ mượn kết quả từ Chương 16 của tập N1, nơi giải thích số $e$.
 
-Tỉ lệ với mười lá thư là $0{,}36787946$. Số ấy không phải $\frac1e$, chỉ là hàng xóm sát vách. Và dù bao nhiêu lá thư đi nữa, tỉ lệ cũng không bao giờ trúng $\frac1e$. Tỉ lệ là phân số của hai số nguyên, $D_n$ chia cho $n!$, còn $e$ thì không viết được thành phân số như vậy, điều này cũng được chứng minh trong Chương 16 của N1. Thế thì $\frac1e$ cũng không viết được.
+Tỉ lệ với mười lá thư là $0{,}36787946$. Số ấy không phải $\frac1e$, chỉ là hàng xóm sát vách. Và dù bao nhiêu lá thư đi nữa, tỉ lệ cũng không bao giờ trúng $\frac1e$. Tỉ lệ là phân số của hai số nguyên, $D_n$ chia cho $n!$, còn $e$ thì không viết được thành phân số như vậy. Điều này ta cũng mượn từ Chương 16 của N1. Thế thì $\frac1e$ cũng không viết được.
 
-![Hình 5. Những chữ số khớp với một phần e được in đậm. Từ năm lá đến mười lá, số chữ số khớp tăng từ hai lên bảy, vậy mà chẳng bao giờ khớp hết.](figs/05-vi.svg)
+![Hình 5. Những chữ số khớp với một phần e được tô màu. Từ năm lá đến mười lá, số chữ số khớp tăng từ hai lên bảy, vậy mà chẳng bao giờ khớp hết.](figs/05-vi.svg)
 
-Trong ngoặc còn giấu một điều nữa. Khi đi từ chín lá lên mười lá, mọi phần đều được nhân với $10$, và ở cuối có thêm một phần mới là $10!\cdot\frac1{10!}=1$. Vậy $D_{10}=10\cdot D_9+1$, và từ $D_9=133\,496$ ta có ngay $1\,334\,961$ chỉ trong một dòng. Tổng quát:
+Trong ngoặc còn giấu một điều nữa. Khi đi từ chín lá lên mười lá, các phần trong ngoặc giữ nguyên, ở cuối có thêm một phần mới. Bên ngoài ngoặc, $9!$ thành $10!$, tức là $10\cdot9!$. Vậy mọi thứ đã có đều được nhân với $10$, còn phần mới góp thêm $10!\cdot\frac1{10!}=1$. Vậy $D_{10}=10\cdot D_9+1$, và từ $D_9=133\,496$ ta có ngay $1\,334\,961$ chỉ trong một dòng. Tổng quát:
 
 $$D_n=n\cdot D_{n-1}+(-1)^n$$
 
@@ -129,7 +129,7 @@ $$D_n=n\cdot D_{n-1}+(-1)^n$$
 
 Rồi họ uống trà dưới ánh đèn. Uống cạn mới biết Oliver vừa uống tách của Alice, Alice uống tách của bác phân thư, còn bác phân thư uống tách của Oliver. Euclid thì chiếm bình sữa, mà bình sữa cũng đâu phải phần của chú mèo.
 
-Sáng hôm sau, mười lá thư lên đường. Tối đến, có người gõ cửa phòng phân thư. Ba mươi năm nay chưa từng có chuyện ấy. Bên ngoài là một bà cầm lá thư nói về cái cổng gãy, sau lưng bà là một ông cầm thiếp mời ăn tối, sau lưng ông là tám người nữa, ai cũng nghiêng ngó phong bì của nhau mà cười. Cả thảy mười người. Bác phân thư đếm hai lần, rồi đi đun nước.
+Sáng hôm sau, mười lá thư lên đường. Tối đến, có người gõ cửa phòng phân thư. Ba mươi năm nay chưa từng có chuyện ấy. Bên ngoài là một bà cầm lá thư nói về cái cổng gãy, sau lưng bà là một ông cầm thiếp mời ăn tối, sau lưng ông là tám người nữa, ai cũng nghiêng ngó phong bì của nhau mà cười. Thế là đủ mười người. Người thứ mười một là cô hàng xóm của bà có cái cổng. Cô không có lá thư nào, chỉ đi theo để xem thư của mọi người. Bác phân thư đếm hai lần, rồi đi đun nước.
 
 ## Con đường đã đi
 
@@ -141,28 +141,28 @@ Khách về hết rồi, ngọn đèn vẫn còn ngẫm nghĩ:
 **Ngọn đèn làm tính**
 
 | Một trừ đi một, số không,
-| Cộng thêm một nửa, chớ mong đứng chờ.
-| Bớt đi phần sáu, bấy giờ
-| Lại thêm phần nữa, như tờ giấy thôi.
-| Bước sau bé nữa, thế rồi
-| Qua qua lại lại, một nơi đứng dần.
-| Dù mười hay vạn, cũng gần
-| Một phần ba, nhỉnh một phần nhỏ thôi.
+| Cộng vào một nửa là trông thấy nhiều.
+| Bớt phần sáu, sụt bấy nhiêu,
+| Phần hai mươi bốn, thêm liều tí teo.
+| Bước sau lại bé hơn theo,
+| Lên lên xuống xuống, chẳng trèo đi đâu.
+| Dù mười, dù vạn, như nhau:
+| Hơn phần ba chút, trước sau thế thôi.
 :::
 
-Trong số khách có một cô bảo rằng cô thèm được nhận thư lắm, gửi nhầm cũng được, vì chẳng ai viết cho cô bao giờ. Bác phân thư nghĩ mãi về câu ấy. Trên giá vẫn còn bảy lá thư bị nước cuốn mất địa chỉ. Nếu đem tặng cho những người chưa từng có thư, thì có bao nhiêu cách chia để không ai phải ra về tay không?
+Cô hàng xóm lúc nãy bảo rằng cô thèm được nhận thư lắm, gửi nhầm cũng được, vì chẳng ai viết cho cô bao giờ. Bác phân thư nghĩ mãi về câu ấy. Trên giá vẫn còn bảy lá thư bị nước cuốn mất địa chỉ. Nếu đem tặng cho những người chưa từng có thư, thì có bao nhiêu cách chia để không ai phải ra về tay không?
 
 ## Bí mật toán học
 
-> **Hoán vị** của $n$ thứ là một trong $n!$ thứ tự của chúng. **Điểm cố định** là một thứ nằm đúng chỗ của mình. Gọi $D_n$ là số **hoán vị không có điểm cố định** của $n$ thứ.
+> **Hoán vị** của $n$ thứ là một trong $n!$ thứ tự của chúng. **Điểm bất động** là một thứ nằm đúng chỗ của mình. Gọi $D_n$ là số **hoán vị không có điểm bất động** của $n$ thứ.
 >
 > **Công thức:** $D_n=n!\left(1-\dfrac1{1!}+\dfrac1{2!}-\cdots+(-1)^n\dfrac1{n!}\right)$.
 >
 > **Từ $n-1$ lên $n$:** $D_n=n\cdot D_{n-1}+(-1)^n$.
 >
-> **Tỉ lệ:** nếu $n!$ thứ tự có khả năng như nhau thì xác suất để không có điểm cố định nào là $\dfrac{D_n}{n!}$. Số này chênh với $\dfrac1e\approx0{,}3679$ một khoảng nhỏ hơn $\dfrac1{(n+1)!}$, và không bao giờ bằng $\dfrac1e$.
+> **Tỉ lệ:** nếu $n!$ thứ tự có khả năng như nhau thì xác suất để không có điểm bất động nào là $\dfrac{D_n}{n!}$. Số này chênh với $\dfrac1e\approx0{,}3679$ một khoảng nhỏ hơn $\dfrac1{(n+1)!}$, và không bao giờ bằng $\dfrac1e$.
 >
-> **Đúng $k$ điểm cố định:** chọn $k$ thứ nằm đúng chỗ, rồi nhân với $D_{n-k}$. Ở đây $D_0=1$.
+> **Đúng $k$ điểm bất động:** chọn $k$ thứ nằm đúng chỗ, rồi nhân với $D_{n-k}$. Ở đây $D_0=1$.
 
 Cách đọc các ký hiệu: $n!$ là $1\cdot2\cdot3\cdots n$. Thừa số $(-1)^n$ bằng $1$ khi $n$ chẵn và bằng $-1$ khi $n$ lẻ. Xác suất là tỉ lệ trong tất cả các cách, khi mọi cách có khả năng như nhau. Ta quy ước $D_0=1$ vì khi không có lá thư nào thì có một cách, là chẳng làm gì cả, và khi ấy không có lá nào nằm đúng phong bì.
 
@@ -171,27 +171,27 @@ Cách đọc các ký hiệu: $n!$ là $1\cdot2\cdot3\cdots n$. Thừa số $(-1
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Đặt tên cho lỗi | Riêng tối nay, lá thư đúng chỗ là lỗi | Dùng được quy tắc của mục 5.2 |
-| Hoán vị không có điểm cố định | Chín khung xanh trong 24 cách | Đếm các thứ tự sai hết |
+| Hoán vị không có điểm bất động | Chín khung xanh trong 24 cách | Đếm các thứ tự sai hết |
 | Các bước nhỏ dần | Tỉ lệ gần như đứng yên sau bảy lá | Thấy vì sao mười lá và mười nghìn lá giống nhau |
 | Sát bên $\frac1e$ | Chữ số khớp dần mà không bao giờ khớp hết | Ước lượng ngay |
 | Không thể chỉ sai một lá | Khoảng trống ở số ba | Bắt lỗi một lời đoán |
 
 ## Thử nghĩ xem
 
-1. Năm lá thư được bỏ vào phong bì trong bóng tối. Có bao nhiêu cách để đúng một lá đúng chỗ? Số này có nhiều hơn số cách không lá nào đúng chỗ không?
+1. Năm lá thư được bỏ vào phong bì trong bóng tối. Có bao nhiêu cách mà chỉ một lá đúng chỗ? Số này có nhiều hơn số cách không lá nào đúng chỗ không?
 2. Dùng máy tính bỏ túi tính $5!/e$. Số nguyên gần nhất là bao nhiêu? Vì sao số ấy phải là $D_5$?
 3. Nếu bác phân thư sờ thấy một phong bì dày hơn hẳn những chiếc khác thì đáp số có còn là $0{,}3679$ không?
 
 ::: {.answers}
-**Lời giải.** 1. Có $5$ kiểu chọn lá đúng chỗ và $D_4=9$ cách cho bốn lá kia, vậy có $45$ cách. Không lá nào đúng chỗ thì có $D_5=5\cdot9-1=44$ cách. Vậy số cách để đúng một lá đúng chỗ nhiều hơn, nhưng chỉ hơn một cách. 2. $5!/e$ xấp xỉ $44{,}15$, số nguyên gần nhất là $44=D_5$. Tỉ lệ chênh với $1/e$ chưa đến $1/6!$. Nhân với $5!$ thì mức chênh chưa đến $1/6$, tức là chưa đến một nửa. 3. Không chắc nữa. Ta đã đếm với điều kiện mọi cách có khả năng như nhau, vì bác không biết gì cả. Nếu sờ thấy lá nào dài, phong bì nào dày, thì vài cách sẽ dễ xảy ra hơn những cách khác, và phải đếm kiểu khác.
+**Lời giải.** 1. Có $5$ kiểu chọn lá đúng chỗ và $D_4=9$ cách cho bốn lá kia, vậy có $45$ cách. Không lá nào đúng chỗ thì có $D_5=5\cdot9-1=44$ cách. Vậy số cách mà chỉ một lá đúng chỗ nhiều hơn, nhưng chỉ hơn một cách. 2. $5!/e$ xấp xỉ $44{,}15$, số nguyên gần nhất là $44=D_5$. Tỉ lệ chênh với $1/e$ chưa đến $1/6!$. Nhân với $5!$ thì mức chênh chưa đến $1/6$, tức là chưa đến một nửa. 3. Không chắc nữa. Ta đã đếm với điều kiện mọi cách có khả năng như nhau, vì bác không biết gì cả. Nếu sờ thấy lá nào dài, phong bì nào dày, thì vài cách sẽ dễ xảy ra hơn những cách khác, và phải đếm kiểu khác.
 :::
 
 ## Ghi chú lịch sử
 
-**Trò chơi mười ba.** Năm 1708, Pierre Rémond de Montmort in một cuốn sách về các trò may rủi. Trong đó có trò Treize, tiếng Pháp nghĩa là mười ba. Người chia bài lật mười ba quân bài, miệng gọi "một", "hai", "ba" cho đến "mười ba", và thắng nếu có lúc lật trúng quân bài mình đang gọi. Luật đầy đủ, với ván mới sau mỗi lần thắng, rối đến mức năm 1710 Jean Bernoulli viết cho Montmort rằng cả đời người cũng không đủ để tính cho xong. Thời nay thì máy tính đã tính xong. Montmort bắt đầu từ những câu hỏi đơn giản hơn, và câu đầu tiên chính là câu hỏi về mười lá thư của chúng ta.
+**Trò chơi mười ba.** Năm 1708, Pierre Rémond de Montmort cho in một cuốn sách về các trò may rủi. Trong đó có trò Treize, tiếng Pháp nghĩa là mười ba. Người chia bài lật mười ba quân bài, miệng gọi "một", "hai", "ba" cho đến "mười ba", và thắng nếu có lúc lật trúng quân bài mình đang gọi. Luật đầy đủ, với ván mới sau mỗi lần thắng, rối đến mức năm 1710 Jean Bernoulli viết cho Montmort rằng cả đời người cũng không đủ để tính cho xong. Thời nay thì máy tính đã tính xong. Montmort bắt đầu từ những câu hỏi đơn giản hơn, và câu đầu tiên chính là câu hỏi về mười lá thư của chúng ta.
 
 *Nguồn: P. G. Doyle và C. M. Grinstead, "Solution of Montmort's Problème du Treize", 2010.*
 
-**Cỗ máy không thể viết A thành A.** Trong Thế chiến thứ hai, điện tín của quân Đức được xáo trộn bằng một cỗ máy tên là Enigma. Bấm một phím thì một chữ cái khác sáng lên. Do cách dòng điện chạy vào rồi chạy ngược ra trong máy, chữ sáng lên không bao giờ là chữ trên phím vừa bấm. Tony Sale, người viết về cỗ máy này và về những người đã giải được điện tín của quân Đức, gọi đó là "một sai lầm rất nặng trong thiết kế". Dù máy được chỉnh thế nào, bảng chữ cái đi ra luôn là một hoán vị không có điểm cố định của bảng chữ cái đi vào.
+**Cỗ máy không thể viết A thành A.** Trong Thế chiến thứ hai, điện tín của quân Đức được xáo trộn bằng một cỗ máy tên là Enigma. Bấm một phím thì một chữ cái khác sáng lên. Do cách dòng điện chạy vào rồi chạy ngược ra trong máy, chữ sáng lên không bao giờ là chữ trên phím vừa bấm. Tony Sale, người viết về cỗ máy này và về những người đã giải được điện tín của quân Đức, gọi đó là "một sai lầm thiết kế rất nghiêm trọng". Dù máy được chỉnh thế nào, bảng chữ cái đi ra luôn là một hoán vị không có điểm bất động của bảng chữ cái đi vào.
 
 *Nguồn: T. Sale, "The components of the Enigma machine", codesandciphers.org.uk.*

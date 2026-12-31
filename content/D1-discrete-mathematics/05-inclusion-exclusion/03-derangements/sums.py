@@ -38,6 +38,9 @@ if __name__ == '__main__':
     assert factorial(11) == 39916800
     big = share(200)  # ten thousand letters differ from this by less than 1/201!
     assert 0 < share(10) - big < Fraction(1, factorial(11))
+    # after three letters every share lies between the last two
+    assert all(min(share(n - 2), share(n - 1)) < share(m) < max(share(n - 2), share(n - 1)) for n in range(4, 12) for m in range(n, 20))
+    assert f'{e:.5f}' == '2.71828'
     # the ladder from nine letters to ten
     assert all(none_right(n) == n * none_right(n - 1) + (-1) ** n for n in range(1, 30)) and 10 * 133496 + 1 == 1334961
     # the nearest whole number to n!/e, and exactly one letter right out of five

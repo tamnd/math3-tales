@@ -12,7 +12,7 @@ TEXT = {
     'en': dict(
         titles=['Ten closed envelopes', 'Two letters and three letters', 'The 24 ways for four letters', 'The share for one to ten letters', 'The digits agree one after another', 'The gap at three', 'The road to one divided by e'],
         two='two letters', three='three letters', own='in its own envelope', other='in another envelope', letters='letters', share='share of the ways with every letter wrong',
-        one='1 divided by e', ways='ways', right='right letters', none='nobody can be the only one wrong',
+        one='1 divided by e', ways='ways', right='right letters', none='one letter alone cannot be wrong',
         road=[('Small cases', '0, 1, 2, 9'), ('Right is a fault', '24 − 24 + 12 − 4 + 1'), ('Any number', 'share 1 − 1 + 1/2 − 1/6'), ('Small steps', '10 is like 10,000'), ('The neighbour', '1/e, never reached'), ('One right, two right', '8 and 6')]),
     'vi': dict(
         titles=['Mười phong bì đã dán', 'Hai lá thư và ba lá thư', '24 cách với bốn lá thư', 'Tỉ lệ khi có từ một đến mười lá thư', 'Các chữ số khớp dần', 'Khoảng trống ở số ba', 'Con đường đến một phần e'],
@@ -92,8 +92,8 @@ def swing(t, num):
     for n, (x, y) in enumerate(points, 1):
         s.dot(x, y, INK, 6)
         s.text(x, 306, n, size=15)
-        if 1 < n <= 6:
-            up = n in (2, 4, 6)
+        if n > 1:
+            up = n % 2 == 0
             s.text(x, y - 14 if up else y + 25, num(float(share(n)), 4 if n > 2 else 1), bold=True, size=15)
     s.text(680, 326, t['letters'], at='end', size=15)
     s.text(56, 24, t['share'], at='start', size=15)
@@ -128,10 +128,11 @@ def gap(t, num):
             s.rect(x - 26, 200 - i * 18, 52, 15, BLUE if k == 0 else ORANGE, opacity=.85, r=2)
         s.text(x, 200 - n * 18 + 8, n, bold=True, size=18)
         s.text(x, 240, k, size=16)
-    s.ring(120 + 3 * 122, 208, 40, 14, GREY, 1.5, '5 4')
+    s.ring(120 + 3 * 122, 202, 24, 16, GREY, 1.5, '5 4')
+    s.line(120 + 3 * 122, 170, 120 + 3 * 122, 184, GREY, 1.5)
     s.line(70, 220, 660, 220, INK, 1.5)
     s.text(660, 258, t['right'], at='end', size=15)
-    s.text(690, 112, t['none'], GREY, 'end', 15, italic=True)
+    s.text(400, 160, t['none'], GREY, 'start', 15, italic=True)
     return s
 
 

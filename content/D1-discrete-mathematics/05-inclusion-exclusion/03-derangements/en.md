@@ -40,7 +40,7 @@ For four letters Alice drew all $24$ ways. She drew them carefully, because a dr
 | 3 | 6 | 2 | 0.3333 |
 | 4 | 24 | 9 | 0.3750 |
 
-Oliver had been hoping that the share would go down, and Alice that it would go up. It does neither. It goes up and down.
+Oliver had expected that the share would go down, and Alice that it would go up. It does both in turn.
 
 ## For once, the right letter is the fault
 
@@ -52,7 +52,7 @@ $$24-4\cdot6+6\cdot2-4\cdot1+1=24-24+12-4+1=9$$
 
 and these are the nine ways of Figure 3.
 
-Now for $n$ letters. We choose the $j$ letters that are to be right, and the other $n-j$ letters have $(n-j)!$ ways. In Chapter 2 we counted the choices of $j$ things out of $n$: there are $\dfrac{n!}{j!\,(n-j)!}$. When we multiply the two numbers, $(n-j)!$ cancels, and something very simple is left:
+Now for $n$ letters. We choose the $j$ letters that are to be right, and the other $n-j$ letters have $(n-j)!$ ways. In Chapter 2 we counted the choices of $j$ things out of $n$: there are $\dfrac{n!}{j!\,(n-j)!}$. This is the number that Chapter 3 writes as $\binom nj$. When we multiply the two numbers, $(n-j)!$ cancels, and something very simple is left:
 
 $$S_j=\frac{n!}{j!\,(n-j)!}\cdot(n-j)!=\frac{n!}{j!}$$
 
@@ -68,7 +68,11 @@ Look at the bracket. It begins $1-1+\frac12-\frac16+\frac1{24}$, and it begins l
 
 ![Figure 4. The share goes up and down, but each step is smaller than the one before. From seven letters on it hardly moves.](figs/04-en.svg)
 
-And the steps shrink in a great hurry. The fifth is $\frac1{120}$, the sixth is $\frac1{720}$. Because the sum goes in turn up and down and each step is smaller than the last, it can never again leave the gap between two places where it has just been. After ten letters the next step would be $\frac1{11!}$, which is one part in $39{,}916{,}800$. So the share for ten thousand letters differs from the share for ten by less than that.
+And the steps shrink in a great hurry. The part for five letters is $\frac1{120}$, the part for six is only $\frac1{720}$.
+
+The steps go up and down in turn, and each is smaller than the one before. So the share is caught between the last two places where it has been. With two letters it is $0.5$, and with three it is $0.3333$. The next step goes up, but by less than the last one went down, so it does not reach $0.5$ again. It stops at $0.3750$. Then a step goes down, but by less than the last one went up, so it does not reach $0.3333$ again. From here on every share lies between $0.3333$ and $0.3750$, then between $0.3667$ and $0.3750$, and the gap becomes narrower with every letter.
+
+After ten letters the next step would be $\frac1{11!}$, which is one part in $39{,}916{,}800$. So the share for ten thousand letters differs from the share for ten by less than that.
 
 | Letters | All wrong | Share |
 |---:|---:|---:|
@@ -78,7 +82,7 @@ And the steps shrink in a great hurry. The fifth is $\frac1{120}$, the sixth is 
 | 10 | 1,334,961 | 0.3679 |
 | 10,000 | a number with more than 35,000 digits | 0.3679 |
 
-So neither of them had guessed it. With ten letters or with ten thousand, the share is a little more than one third, and it is the same to seven digits. Oliver's reason is true, for there are more letters. Alice's reason is true, for each of them has less hope. The two pull in opposite directions, and as we have just calculated, they hold each other almost perfectly still.
+So neither of them had guessed it. With ten thousand letters it is not less likely that all are wrong, as Oliver thought, and not more likely, as Alice thought. The share is a little more than one third both times, and it is the same to seven digits. Oliver's reason is true, for there are more letters. Alice's reason is true, for each of them has less hope. The calculation shows what the two reasons do together: the share hardly moves.
 
 ::: {.verse}
 **A Letter to Somebody Else**
@@ -101,13 +105,13 @@ So neither of them had guessed it. With ten letters or with ten thousand, the sh
 
 ## The number behind it
 
-Where is the share going, if the letters never end? If the sum in the bracket is continued for ever, its value is $\dfrac1e$, about $0.36787944$. Here $e$ is the number that turns up when money or a forest grows at every moment. We take this from Chapter 16 of the volume N1, where the endless sum is explained.
+Where is the share going, if the letters never end? If the sum in the bracket is continued for ever, its value is $\dfrac1e$, about $0.36787944$. Here $e$ is a number of its own, about $2.71828$. That the endless sum gives exactly $\frac1e$ is not shown in this tale. We only quote it from Chapter 16 of the volume N1, where the number $e$ is explained.
 
-The share for ten letters is $0.36787946$. It is not $\frac1e$, only a close neighbour. And no number of letters will ever hit it. A share is a fraction of two whole numbers, $D_n$ divided by $n!$, and $e$ cannot be written as such a fraction, which is also shown in Chapter 16 of N1. So then $\frac1e$ cannot be one either.
+The share for ten letters is $0.36787946$. It is not $\frac1e$, only a close neighbour. And no number of letters will ever hit it. A share is a fraction of two whole numbers, $D_n$ divided by $n!$, and $e$ cannot be written as such a fraction. This too we quote from Chapter 16 of N1. So then $\frac1e$ cannot be one either.
 
-![Figure 5. The digits that agree with one divided by e are dark. From five letters to ten the agreement grows from two digits to seven, and yet it never becomes complete.](figs/05-en.svg)
+![Figure 5. The digits that agree with one divided by e are coloured. From five letters to ten the agreement grows from two digits to seven, and yet it never becomes complete.](figs/05-en.svg)
 
-The bracket hides one more thing. When we go from nine letters to ten, everything is multiplied by $10$, and one new part is added at the end, $10!\cdot\frac1{10!}=1$. So $D_{10}=10\cdot D_9+1$, and from $D_9=133{,}496$ we get $1{,}334{,}961$ in one line. In general,
+The bracket hides one more thing. When we go from nine letters to ten, the parts in the bracket stay, and one more joins them at the end. Outside the bracket $9!$ becomes $10!$, and that is $10\cdot9!$. So everything we had is multiplied by $10$, and the new part adds $10!\cdot\frac1{10!}=1$. So $D_{10}=10\cdot D_9+1$, and from $D_9=133{,}496$ we get $1{,}334{,}961$ in one line. In general,
 
 $$D_n=n\cdot D_{n-1}+(-1)^n$$
 
@@ -129,7 +133,7 @@ That is the one thing that can never happen. If nine letters lie in their own en
 
 Then they drank their tea by the light of the lamp. When the cups were empty, it turned out that Oliver had drunk Alice's, Alice had drunk the night sorter's, and the night sorter had drunk Oliver's. Euclid had taken the milk jug, which did not belong to him either.
 
-The ten letters went out in the morning. In the evening somebody knocked at the door of the sorting room. In all his thirty years this had never happened. A lady stood outside with a letter about a broken gate, and behind her stood a gentleman with an invitation, and behind him eight more people, and they were looking at one another's envelopes and laughing. There were ten of them. The night sorter counted twice, and then he put the kettle on.
+The ten letters went out in the morning. In the evening somebody knocked at the door of the sorting room. In all his thirty years this had never happened. A lady stood outside with a letter about a broken gate, and behind her stood a gentleman with an invitation, and behind him eight more people, and they were looking at one another's envelopes and laughing. That made ten. The eleventh was a neighbour of the lady with the gate. She had no letter and had only come along to look at the others'. The night sorter counted twice, and then he put the kettle on.
 
 ## The road so far
 
@@ -150,7 +154,7 @@ When all the guests had gone, the lamp was still thinking about the matter:
 | They stop at almost the same door.
 :::
 
-One of the guests had said that she would have liked a letter very much, even a wrong one, since nobody ever wrote to her. The night sorter thought about this for a long time. There were still seven letters on the shelf whose addresses had been washed away. If they were given to people who never get any, in how many ways could it be done so that nobody goes home without one?
+The neighbour had said that she would have liked a letter very much, even a wrong one, since nobody ever wrote to her. The night sorter thought about this for a long time. There were still seven letters on the shelf whose addresses had been washed away. If they were given to people who never get any, in how many ways could it be done so that nobody goes home without one?
 
 ## The mathematical secret
 
