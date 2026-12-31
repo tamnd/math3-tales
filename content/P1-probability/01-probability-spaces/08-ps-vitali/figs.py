@@ -135,7 +135,7 @@ def cabinet(s, t, _):
     for i, row in enumerate(t['rows']):
         s.rect(52, 98 + 36 * i, 398, 29, '#fff', INK, 1.5, r=3)
         s.text(251, 118 + 36 * i, row, size=14)
-    for i, (dx, dy) in enumerate(((0, 0), (38, -22), (74, 8), (20, 30), (58, 42), (104, -14), (110, 34), (-18, 14))):
+    for dx, dy in ((0, 0), (38, -22), (74, 8), (20, 30), (58, 42), (104, -14), (110, 34), (-18, 14)):
         s.dot(530 + dx, 120 + dy, RED, 6)
     s.text(575, 202, t['out'], RED, bold=True)
 

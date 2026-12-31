@@ -42,7 +42,8 @@ if __name__ == '__main__':
     # question 1: 1/2 - 1/2^(n+1) runs to 1/2, so from above 1/2 + 1/(2n) runs to 1/2
     assert [F(1, 2) + F(1, 2 * n) for n in (1, 2, 3, 10)] == [1, F(3, 4), F(2, 3), F(11, 20)]
     # question 2: heads and tails in turn
-    assert [F(sum(all(x == 'HT'[i % 2] for i, x in enumerate(row)) for row in product('HT', repeat=n)), 2 ** n) for n in (1, 2, 3)] == [F(1, 2), F(1, 4), F(1, 8)]
+    for n in (1, 2, 3):
+        assert F(sum(all(x == 'HT'[i % 2] for i, x in enumerate(row)) for row in product('HT', repeat=n)), 2 ** n) == F(1, 2 ** n)
     # a coin with one head in a thousand throws
     assert round(.999 ** 1000, 3) == .368 and round(.999 ** 10000, 6) == .000045
     print('ok')
