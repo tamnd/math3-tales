@@ -7,17 +7,17 @@ from sums import CAKE, EXPECTED, LUMPS, MONTH, NIGHT, tally
 TEXT = {
     'en': dict(
         raisins='raisins in the piece', pieces='pieces', more='5 or more', slots='slots', single='100 single raisins', lumps='ten lumps of ten',
-        hours=['10', '11', '12', '1', '2'], minutes='one hour',
+        hours=['10', '11', '12', '1', '2 o\'clock'], minutes='one hour', nights=['drawn from imagination', 'from the notes of the clerk'],
         road=[('A cake', 'a piece gets post'), ('An hour', 'cut into small slots'), ('An empty sky', 'time for tea'),
               ('Two nights', 'clumps and holes'), ('Three crowns', 'but in 50 streets'), ('Lumps', 'the variance tells on them')],
         titles=['A cake in 50 pieces with raisins', 'Rows of pieces for 0, 1, 2, 3, 4 and 5 or more raisins', 'One hour with six stars, cut three times',
                 'Two nights with 19 stars each', 'Fifty squares with crowns', 'Two cakes, one with single raisins and one with lumps', 'The steps of the tale']),
     'vi': dict(
-        raisins='số quả nho trong miếng', pieces='số miếng', more='từ 5', slots='khoảng', single='100 quả nho rời', lumps='mười cục, mỗi cục mười quả',
-        hours=['22', '23', '0', '1', '2'], minutes='một giờ',
+        raisins='số quả nho trong miếng', pieces='số miếng', more='từ 5 trở lên', slots='khoảng', single='100 quả nho rời', lumps='mười cục, mỗi cục mười quả',
+        hours=['10 giờ', '11 giờ', '12 giờ', '1 giờ', '2 giờ'], minutes='một giờ', nights=['vẽ theo tưởng tượng', 'theo ghi chép của bà thư ký'],
         road=[('Chiếc bánh', 'miếng bánh nhận thư'), ('Một giờ', 'cắt thành khoảng nhỏ'), ('Trời vắng sao', 'đủ để đi pha trà'),
               ('Hai đêm', 'chỗ dày và chỗ trống'), ('Ba vương miện', 'nhưng có tới 50 phố'), ('Nho dính cục', 'phương sai mách cho biết')],
-        titles=['Chiếc bánh cắt thành 50 miếng có nho khô', 'Các hàng miếng bánh có 0, 1, 2, 3, 4 và từ 5 quả nho', 'Một giờ với sáu ngôi sao, cắt theo ba cách',
+        titles=['Chiếc bánh cắt thành 50 miếng có nho khô', 'Các hàng miếng bánh có 0, 1, 2, 3, 4 và từ 5 quả nho trở lên', 'Một giờ với sáu ngôi sao, cắt theo ba cách',
                 'Hai đêm, mỗi đêm 19 ngôi sao', 'Năm mươi ô vuông với các vương miện', 'Hai chiếc bánh, nho rời và nho dính cục', 'Các bước của truyện']),
 }
 BROWN = '#6b4a2f'
@@ -92,18 +92,21 @@ def slots(t, num):
 
 
 def nights(t, num):
-    s, rng = Sheet(700, 270), Random(3)
+    s, rng = Sheet(700, 300), Random(3)
     polite = [(i + .5 + rng.uniform(-.27, .27)) * 240 / 19 for i in range(19)]
     for row, times in enumerate((polite, NIGHT)):
-        y = 24 + row * 112
+        y = 34 + row * 116
+        s.text(40, y - 10, t['nights'][row], at='start', bold=True, size=15)
         s.rect(40, y, 620, 76, '#22304a', r=6)
-        heights = Random(4 + row)
+        heights, last, h = Random(4 + row), -9, 0
         for m in times:
-            star(s, 54 + m * 592 / 240, y + 38 + heights.uniform(-24, 24), 7, '#ffd98a')
+            h = (h - 26 if h > 0 else h + 26) if m - last < 6 else heights.uniform(-24, 24)
+            last = m
+            star(s, 54 + m * 592 / 240, y + 38 + h, 7, '#ffd98a')
     for i, h in enumerate(t['hours']):
-        s.line(54 + i * 148, 220, 54 + i * 148, 228, GREY, 1.5)
-        s.text(54 + i * 148, 248, h, size=15)
-    s.line(54, 220, 646, 220, GREY, 1.5)
+        s.line(54 + i * 148, 244, 54 + i * 148, 252, GREY, 1.5)
+        s.text(54 + i * 148, 272, h, size=15)
+    s.line(54, 244, 646, 244, GREY, 1.5)
     return s
 
 

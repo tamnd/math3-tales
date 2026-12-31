@@ -59,7 +59,18 @@ if __name__ == '__main__':
     assert 1e-27 < even < 1.1e-27
     # lumps of ten raisins
     assert round(50 * .98 ** 10) == 41 and Fraction(100 * 10 * 49, 2500) == Fraction(196, 10) and LUMPS.count(0) >= 40
+    # how far the variance of a well stirred cake is from the mean
+    rng, inside, top = random.Random(1), 0, 0
+    for _ in range(20000):
+        c = [0] * 50
+        for _ in range(100):
+            c[rng.randrange(50)] += 1
+        v = sum(x * x for x in c) / 50 - 4
+        inside, top = inside + (1.2 <= v <= 2.8), max(top, v)
+    assert round(inside / 200) == 97 and top < 5
+    assert Fraction(10, 50) * Fraction(49, 50) == Fraction(196, 1000)
     # the stars
+    assert round(poisson(6, 6), 3) == .161
     assert [round((1 - 6 / n) ** (n // 6), 3) for n in (60, 3600)] == [.349, .368] and round(exp(-1), 3) == .368
     assert [round(exp(-m / 10), 3) for m in (10, 20, 30, 60)] == [.368, .135, .050, .002]
     gaps = [b - a for a, b in zip(NIGHT, NIGHT[1:], strict=False)]
