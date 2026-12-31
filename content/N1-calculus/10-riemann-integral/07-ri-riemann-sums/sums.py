@@ -58,6 +58,7 @@ if __name__ == '__main__':
         s = [a + (b - a) * F(rng.randrange(0, 11), 10) for a, b in zip(q, q[1:], strict=False)]
         x = sum(float(garden(t)) * float(b - a) for a, b, t in zip(q, q[1:], s, strict=False))
         assert float(low) - 1.593 <= x <= float(high) + 1.593
+    assert 2 * 9 * 1 == 18 and round(log(2), 4) == .6931
     # the box and the questions
     assert all(sum(F(k * k, n ** 3) for k in range(1, n + 1)) == F((n + 1) * (2 * n + 1), 6 * n * n) for n in (1, 10, 100))
     assert round(sum(F(k * k, 1000 ** 3) for k in range(1, 1001)), 4) == F('0.3338') and abs(sum(1 / (1000 + k) for k in range(1, 1001)) - log(2)) < 3e-4

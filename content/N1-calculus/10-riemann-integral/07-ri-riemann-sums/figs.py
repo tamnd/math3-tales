@@ -14,15 +14,15 @@ TEXT = {
     'en': dict(titles=['The meadow with five strips, a seat in each, and a rectangle as deep as the meadow at the seat', 'One strip with three seats between the board and the sheet', 'A thousand posts in the first ten metres and one strip of ninety metres',
                        'Six strips of different widths and the crate of their leftover pieces', 'The garden with a good row of six strips and a fine row with five red strips', 'Random sums for 2 to 59 strips between two curves that come together',
                        'The road of the tale: a good row and a small mesh lead to the integral'],
-               road='metres from the gate', seat='seat {}', board='board', sheet='sheet', many='1000 strips', first='seat at 10', last='seat at 100', area='{} m²', widest='widest strip', crate='the crate', wide='as wide as this', good='good post', fine='short posts: Oliver\'s row',
+               road='metres from the gate', seat='seat {}', board='board', sheet='sheet', many='1000 strips', first='seat at 10', last='seat at 100', area='{} m²', widest='widest strip: 26 m', crate='the crate', wide='as wide as this', good='good post', fine='short posts: Oliver\'s row',
                strips='number of equal strips', sums='sum in m²', true='the integral',
-               flow=[('Land with an integral', 'the bet can be won'), ('A greatest depth', 'nothing deeper'), ('A good row', 'finitely many posts'), ('A small mesh', 'chosen afterwards'), ('Little harm', 'at the good posts'), ('Any seats', 'near the integral')]),
+               flow=[('Land with an integral', 'the bet can be won'), ('A greatest depth', 'nothing deeper'), ('A good row', 'finitely many posts'), ('A small mesh', 'chosen afterwards'), ('Little error', 'at the good posts'), ('Any seats', 'near the integral')]),
     'vi': dict(titles=['Cánh đồng chia năm dải, mỗi dải một chỗ ngồi, và hình chữ nhật sâu bằng cánh đồng ở chỗ ngồi', 'Một dải với ba chỗ ngồi, giữa ván và vải', 'Một nghìn cọc trong mười mét đầu và một dải rộng chín mươi mét',
                        'Sáu dải rộng hẹp khác nhau và cái thùng đựng các mẩu thừa', 'Khu vườn với hàng cọc tốt gồm sáu dải và hàng cọc mịn có năm dải đỏ', 'Các tổng ngẫu nhiên với 2 đến 59 dải, giữa hai đường cong đi lại gần nhau',
                        'Đường đi của câu chuyện: hàng cọc tốt và độ mịn nhỏ dẫn đến tích phân'],
-               road='số mét tính từ cổng', seat='ngồi ở {}', board='ván', sheet='vải', many='1000 dải', first='ngồi ở 10', last='ngồi ở 100', area='{} m²', widest='dải rộng nhất', crate='cái thùng', wide='rộng bằng dải này', good='cọc tốt', fine='cọc ngắn: hàng của Oliver',
+               road='số mét tính từ cổng', seat='ngồi ở {}', board='ván', sheet='vải', many='1000 dải', first='ngồi ở 10', last='ngồi ở 100', area='{} m²', widest='dải rộng nhất: 26 m', crate='cái thùng', wide='rộng bằng dải này', good='cọc tốt', fine='cọc ngắn: hàng của Oliver',
                strips='số dải bằng nhau', sums='tổng, tính bằng m²', true='tích phân',
-               flow=[('Đất có tích phân', 'thắng cược được'), ('Có chiều sâu lớn nhất', 'không chỗ nào hơn'), ('Hàng cọc tốt', 'có hữu hạn cọc'), ('Độ mịn nhỏ', 'chọn sau'), ('Hại rất ít', 'ở chỗ các cọc tốt'), ('Ngồi đâu cũng được', 'vẫn gần tích phân')]),
+               flow=[('Đất có tích phân', 'thắng cược được'), ('Có chiều sâu lớn nhất', 'không chỗ nào hơn'), ('Hàng cọc tốt', 'có hữu hạn cọc'), ('Độ mịn nhỏ', 'chọn sau'), ('Sai thêm rất ít', 'ở chỗ các cọc tốt'), ('Ngồi đâu cũng được', 'vẫn gần tích phân')]),
 }
 
 
@@ -76,24 +76,23 @@ def thousand(s, lang, t, num):
 
 
 def crate(s, lang, t, num):
-    m = Field(s, 40, 280, 4.7, 1.9, river=False)
+    m = Field(s, 40, 280, 4.4, 1.9, river=False)
     p = [0, 14, 22, 48, 62, 71, 90, 100]
-    cx = 556
+    cx = 522
     for a, b in zip(p, p[1:], strict=False):
         lo, hi = depth(a), depth(b)
         y, h = m.at(0, hi)[1], float(hi - lo) * 1.9
-        s.rect(m.at(a, 0)[0], y, (b - a) * 4.7, h, BLUE, DARK, 1.5, opacity=.42)
-        s.rect(cx, y, (b - a) * 4.7, h, BLUE, DARK, 1.5, opacity=.42)
-    s.path(f'M{cx - 3} {m.at(0, 120)[1] - 8:.1f}V{m.at(0, 20)[1] + 3:.1f}H{cx + 26 * 4.7 + 3:.1f}V{m.at(0, 120)[1] - 8:.1f}', stroke=RUST, width=4)
+        s.rect(m.at(a, 0)[0], y, (b - a) * 4.4, h, BLUE, DARK, 1.5, opacity=.42)
+        s.rect(cx, y, (b - a) * 4.4, h, BLUE, DARK, 1.5, opacity=.42)
+    s.path(f'M{cx - 3} {m.at(0, 120)[1] - 8:.1f}V{m.at(0, 20)[1] + 3:.1f}H{cx + 26 * 4.4 + 3:.1f}V{m.at(0, 120)[1] - 8:.1f}', stroke=RUST, width=4)
     m.edge()
     m.road()
     m.marks(p)
     s.size(m.at(22, 0)[0], 312, m.at(48, 0)[0], 312, '')
     s.text(m.at(35, 0)[0], 336, t['widest'], RUST, bold=True)
-    s.text(cx + 61, 36, t['crate'], bold=True)
-    s.text(cx + 61, 268, t['wide'], RUST, bold=True, size=15)
-    s.size(cx + 132, m.at(0, 120)[1], cx + 132, m.at(0, 20)[1], '')
-    s.text(cx + 61, 292, '26 × 100', size=15)
+    s.text(cx + 57, 36, t['crate'], bold=True)
+    s.text(cx + 57, 268, t['wide'], RUST, bold=True, size=15)
+    s.size(cx + 124, m.at(0, 120)[1], cx + 124, m.at(0, 20)[1], '100 m')
 
 
 def rows(s, lang, t, num):

@@ -27,7 +27,7 @@ $$4400\le5527{,}6\le6400.$$
 
 ![Hình 2. Một dải với ba chỗ ngồi. Hình chữ nhật nào trong ba hình cũng nằm giữa ván và vải.](figs/02-vi.svg)
 
-Diện tích đúng cũng nằm giữa ván và vải. Vậy Oliver và số đúng ở trong cùng một căn phòng, và chúng không thể cách nhau xa hơn hai bức tường. Khoảng cách giữa hai bức tường là phần còn ngờ, ở đây là $2000$ mét vuông. Dải hẹp lại thì phòng cũng hẹp lại, còn cậu vẫn được ngồi ở chỗ mình thích.
+Diện tích đúng cũng nằm giữa ván và vải. Vậy số của Oliver và số đúng ở chung một căn phòng, nên không thể cách nhau quá bề ngang căn phòng. Bề ngang ấy là phần còn ngờ, ở đây là $2000$ mét vuông. Dải hẹp lại thì phòng cũng hẹp lại, còn cậu vẫn được ngồi ở chỗ mình thích.
 
 | Số dải bằng nhau | 5 | 50 | 500 |
 |---|---:|---:|---:|
@@ -35,7 +35,7 @@ Diện tích đúng cũng nằm giữa ván và vải. Vậy Oliver và số đ�
 | Luôn ở chính giữa | 5300 | 5333 | 5333,33 |
 | Vải, luôn ở đầu phải | 6400 | 5434 | 5343,34 |
 
-Với $500$ dải thì chọn chỗ ngồi kiểu gì cũng được một số nằm giữa $5323{,}34$ và $5343{,}34$. Ở đây ngồi chính giữa thì tốt nhất, vì phần thiếu ở bên này gần như được bù bằng phần thừa ở bên kia. Nhưng không ai bắt buộc phải ngồi giữa.
+Với $500$ dải thì chọn chỗ ngồi kiểu gì cũng được một số nằm giữa $5323{,}34$ và $5343{,}34$. Trong ba cách ngồi ở bảng này thì ngồi chính giữa là tốt nhất, vì phần thiếu ở bên này gần như được bù bằng phần thừa ở bên kia.
 
 ## Một nghìn cái cọc
 
@@ -45,7 +45,7 @@ Oliver có một nghìn chỗ ngồi chẳng rộng hơn ngón tay cái là mấ
 
 ![Hình 3. Một nghìn dải hẹp và một dải rộng. Trong dải rộng, chọn chỗ ngồi nào thì ra số ấy, từ 1890 đến 10 800 mét vuông.](figs/03-vi.svg)
 
-Vậy số cọc chẳng nói lên điều gì. Điều đáng hỏi là bề rộng của dải **rộng nhất**. Bề rộng ấy gọi là **độ mịn** của hàng cọc, giống như bột rây mịn đến đâu là do lỗ to nhất của cái rây.
+Vậy chỉ riêng số cọc thì chẳng nói lên điều gì. Điều đáng hỏi là bề rộng của dải **rộng nhất**. Độ mịn là bề rộng của dải rộng nhất; số ấy càng nhỏ, hàng cọc càng mịn. Cái rây cũng thế: bột mịn đến đâu là do lỗ to nhất của rây.
 
 Với cánh đồng này ta thấy ngay độ mịn làm được gì. Các mẩu thừa giữa ván và vải xếp vừa cái thùng của Oliver, vì chiều sâu không lúc nào giảm. Nếu các dải rộng hẹp khác nhau thì thùng phải rộng bằng dải rộng nhất, còn chiều cao là $120-20=100$ mét. Vậy với mọi hàng cọc và mọi chỗ ngồi,
 
@@ -59,17 +59,17 @@ Nếu độ mịn nhỏ hơn một xentimét thì tổng của Oliver sai chưa 
 
 "Còn mấy mô đất ở hạ lưu thì sao?" bà Rood hỏi. "Chúng cứ lên rồi xuống. Làm gì có một cái thùng chung."
 
-Với những mô đất ấy Alice cần hai điều. Mảnh đất phải có tích phân, nghĩa là thắng cược được ở đó: với độ chênh nào được nói ra cũng có một hàng cọc tốt, mà vải hơn ván ít hơn chừng ấy. Và phải có một chiều sâu lớn nhất. Cô chỉ cho mọi người thấy trên khu vườn của ông chủ cối xay, dài $60$ mét và không chỗ nào sâu quá $9$ mét.
+Với những mô đất ấy Alice cần hai điều. Mảnh đất phải có tích phân, nghĩa là thắng cược được ở đó: cho trước độ chênh nào cũng có một hàng cọc tốt, vải nhiều hơn ván chưa tới chừng ấy. Và phải có một chiều sâu lớn nhất. Cô chỉ cho mọi người thấy trên khu vườn của ông chủ cối xay, dài $60$ mét và không chỗ nào sâu quá $9$ mét.
 
-Lấy độ chênh là $20$ mét vuông. Một hàng cọc tốt cho độ chênh ấy là hàng cọc cắm từng mét một. Hàng này có $60$ dải, và phần còn ngờ giữa ván và vải của nó là $18$ mét vuông. Ta giữ chặt hàng cọc này. Không kể hai đầu thì nó có $59$ cọc nằm bên trong khu vườn.
+Lấy độ chênh là $20$ mét vuông. Một hàng cọc tốt cho độ chênh ấy là hàng cọc cắm từng mét một. Hàng này có $60$ dải. Khu vườn cần hai cái thùng, một cho lúc lên, một cho lúc xuống, thùng nào cũng cao $9$ mét và rộng một mét. Vậy phần còn ngờ giữa ván và vải của hàng này là $2\cdot9\cdot1=18$ mét vuông. Ta cố định hàng cọc này. Không kể hai đầu thì có $59$ cọc nằm bên trong khu vườn.
 
-Bây giờ Oliver cứ đến với một hàng cọc khác, không đều, với những chỗ ngồi của riêng cậu, miễn là các dải hẹp. Phần lớn các dải của cậu nằm trọn trong một dải của hàng cọc tốt. Ở đó chiều sâu cậu đo nằm giữa ván tốt và vải tốt, nên chẳng gây hại gì. Chỉ dải nào có một cọc tốt ở bên trong mới có thể khác, vì nó nhìn sang hai dải tốt cùng một lúc. Có nhiều nhất $59$ dải như thế, mỗi cọc tốt một dải. Trong mỗi dải ấy cậu sai nhiều nhất là $9$ mét nhân với bề rộng của dải.
+Bây giờ Oliver cứ đến với một hàng cọc khác, không đều, với những chỗ ngồi của riêng cậu, miễn là các dải hẹp. Phần lớn các dải của cậu nằm trọn trong một dải của hàng cọc tốt. Ở đó chiều sâu cậu đo nằm giữa ván tốt và vải tốt, nên có bao nhiêu hình chữ nhật của cậu nằm ở đó thì cộng lại cũng vẫn ở giữa, không làm sai thêm. Chỉ dải nào có một cọc tốt ở bên trong mới có thể khác, vì dải ấy vắt qua hai dải tốt. Có nhiều nhất $59$ dải như thế, mỗi cọc tốt một dải. Trong mỗi dải ấy cậu sai nhiều nhất là $9$ mét nhân với bề rộng của dải.
 
-![Hình 5. Hàng cọc tốt là những cọc dài, hàng cọc của Oliver là những cọc ngắn. Chỉ những dải chứa một cọc dài, tô màu đỏ, mới có thể lọt ra ngoài ván tốt và vải tốt.](figs/05-vi.svg)
+![Hình 5. Hàng cọc tốt là những cọc dài, hàng cọc của Oliver là những cọc ngắn. Chỉ những dải chứa một cọc dài, tô màu đỏ, mới có thể sai nhiều hơn. Hình này chỉ vẽ năm cọc tốt, còn hàng cọc trong truyện có 59 cọc.](figs/05-vi.svg)
 
-Nếu dải nào của cậu cũng rộng không quá $3$ milimét thì tất cả những dải ấy cộng lại chỉ gây hại nhiều nhất $59\cdot9\cdot0{,}003=1{,}593$ mét vuông. Vậy tổng của cậu ra khỏi căn phòng giữa ván tốt và vải tốt nhiều nhất chừng ấy. Số đúng thì ở trong phòng, phòng rộng $18$, mà $18+1{,}593$ nhỏ hơn $20$.
+Nếu dải nào của cậu cũng rộng không quá $3$ milimét thì tất cả những dải ấy cộng lại làm sai thêm nhiều nhất $59\cdot9\cdot0{,}003=1{,}593$ mét vuông. Vậy tổng của cậu lớn hơn vải tốt nhiều nhất chừng ấy, hoặc nhỏ hơn ván tốt nhiều nhất chừng ấy. Diện tích đúng nằm giữa ván tốt và vải tốt, mà hai số này cách nhau $18$. Vậy tổng của cậu lệch với diện tích đúng nhiều nhất $18+1{,}593$, nhỏ hơn $20$.
 
-Được như thế là nhờ thứ tự các bước. Trước hết chọn hàng cọc tốt, và khi ấy số cọc của nó đã định rồi. Sau đó mới hỏi dải của Oliver phải hẹp đến đâu. Số dải của cậu có thể nhiều vô kể, vì cậu có bao nhiêu dải cũng không quan trọng. Quan trọng là có bao nhiêu cọc tốt chen vào giữa chúng.
+Thứ tự các bước là điều quan trọng. Trước hết chọn hàng cọc tốt, và khi ấy số cọc tốt đã định rồi. Sau đó mới hỏi dải của Oliver phải hẹp đến đâu. Cậu có bao nhiêu dải cũng được, vì chỉ phải tính những dải có cọc tốt ở bên trong, mà những dải ấy không bao giờ quá $59$.
 
 Vậy với mọi mảnh đất có tích phân, **hàng cọc nào có độ mịn đủ nhỏ, với chỗ ngồi nào cũng được, đều cho tổng gần tích phân tùy ý.** Bà Rood cất đi bản danh sách dài những chỗ sâu nhất.
 
@@ -79,12 +79,12 @@ Vậy với mọi mảnh đất có tích phân, **hàng cọc nào có độ m�
 **Chỗ Oliver ngồi**
 
 | Dải này cạnh bụi gai non,
-| dải kia gốc mát, dải còn đá trơ.
-| Đo đâu cũng chẳng vu vơ,
-| ván trong, ngoài vải, đứng chờ hai bên.
+| dải kia gốc mát, dải còn cỏ tơ.
+| Ngồi đâu cũng chẳng vu vơ,
+| ván thì chặn trước, vải chờ chặn sau.
 |
 | Nghìn cây cọc đóng kề nhau
-| mà chừa dải rộng phía sau thì hoài.
+| mà chừa dải rộng, đo đâu cũng sai.
 | Thu cho hẹp dải rộng dài,
 | rồi ngồi đâu cũng chẳng sai bao nhiêu.
 :::
@@ -93,7 +93,7 @@ Vậy với mọi mảnh đất có tích phân, **hàng cọc nào có độ m�
 
 ![Hình 7. Khởi đầu là mảnh đất có tích phân. Bước cuối cùng cần cả hàng cọc tốt lẫn độ mịn nhỏ.](figs/07-vi.svg)
 
-Oliver cứ ngồi như thế mà đi hết một quãng sông, và hai ngày thì xong bảy mô đất. Đến chỗ cuối cùng trong danh sách thì có chuyện lạ. Cậu đo ở đó với độ mịn rất nhỏ, và tổng của cậu bằng $0$. Alice đo đúng những dải ấy, với những chỗ ngồi khác, thì được diện tích của cả mảnh đất, đến tận hàng rào. Họ chia dải hẹp hơn rồi đo lại, và vẫn thế: cậu chẳng được gì, còn cô được tất cả. Đó là cánh đồng kiểu gì vậy?
+Oliver cứ ngồi như thế mà đi hết một quãng sông, và hai ngày thì xong bảy mô đất. Đến chỗ cuối cùng trong danh sách của Sở Đường Bộ thì có chuyện lạ. Cậu đo ở đó với độ mịn rất nhỏ, và tổng của cậu bằng $0$. Alice đo đúng những dải ấy, với những chỗ ngồi khác, thì được diện tích của cả mảnh đất, đến tận hàng rào. Họ chia dải hẹp hơn rồi đo lại, và vẫn thế: cậu chẳng được gì, còn cô được tất cả. Đó là cánh đồng kiểu gì vậy?
 
 ## Bí mật toán học
 
@@ -115,13 +115,13 @@ Câu chuyện đã đi từ tích phân đến các tổng. Đường về thì 
 
 Cả hai chữ "mọi" đều cần. Nếu chỉ xét các dải bằng nhau và luôn ngồi ở đầu phải thì các tổng vẫn có thể có giới hạn mà $f$ không khả tích. Câu chuyện sau có một hàm số như thế.
 
-**Những tổng là tích phân.** Chia $[0;1]$ thành các dải bằng nhau và ngồi ở đầu phải thì tổng là $\frac1n\sum f\left(\frac kn\right)$. Vậy
+**Những tổng có giới hạn là tích phân.** Chia $[0;1]$ thành các dải bằng nhau và ngồi ở đầu phải thì tổng là $\frac1n\sum f\left(\frac kn\right)$. Vậy
 
 $$\frac{1^2+2^2+\dots+n^2}{n^3}\to\int_0^1x^2\,dx=\frac13,$$
 
 $$\frac1{n+1}+\frac1{n+2}+\dots+\frac1{2n}\to\int_0^1\frac{dx}{1+x}.$$
 
-Tổng thứ hai vào khoảng $0{,}6688$ khi $n=10$ và $0{,}6929$ khi $n=1000$.
+Giới hạn của tổng thứ hai là diện tích ở dưới mép $\frac1{1+x}$ từ $0$ đến $1$. Đó là lôgarit tự nhiên của $2$, khoảng $0{,}6931$, điều này ở đây ta không chứng minh. Tổng ấy vào khoảng $0{,}6688$ khi $n=10$ và $0{,}6929$ khi $n=1000$.
 
 ## Sổ tay của Alice
 

@@ -35,7 +35,7 @@ The true area lies between the boards and the sheets too. So Oliver and the trut
 | Always the middle | 5300 | 5333 | 5333.33 |
 | Sheets, always the right end | 6400 | 5434 | 5343.34 |
 
-With $500$ strips every choice of seats gives a number between $5323.34$ and $5343.34$. Whoever sits in the middle does best here, because the depth that is missing on the one side is nearly made up on the other. But nobody has to.
+With $500$ strips every choice of seats gives a number between $5323.34$ and $5343.34$. Of the three seats in the table the middle one is the best here, because the depth that is missing on the one side is nearly made up on the other.
 
 ## A thousand posts
 
@@ -45,7 +45,7 @@ Oliver had a thousand seats that were hardly wider than his thumb, and then a si
 
 ![Figure 3. A thousand narrow strips and a wide one. In the wide strip the choice of the seat decides between 1890 and 10,800 square metres.](figs/03-en.svg)
 
-So the number of posts says nothing. What matters is the width of the **widest** strip. It is called the **mesh** of the row, as the width of the holes decides what gets through a net.
+So the number of posts alone says nothing. What matters is the width of the **widest** strip. It is called the **mesh** of the row, as the width of the holes decides what gets through a net.
 
 For this meadow one can see at once what the mesh does. The leftover pieces between boards and sheets fit into Oliver's crate, because the depth never falls. If the strips have different widths, the crate must be as wide as the widest of them, and it is $120-20=100$ metres high. So for every row of posts and all seats
 
@@ -61,15 +61,15 @@ If the mesh is less than one centimetre, Oliver's sum is wrong by less than one 
 
 For them Alice needed two things. The land must have an integral, that is, the bet can be won on it: for each difference that is named there is a good row of posts whose sheets have less than this much more than its boards. And there must be a greatest depth. She showed it on the miller's garden, which is $60$ metres long and nowhere deeper than $9$ metres.
 
-Let the difference be $20$ square metres. A good row for it is one with a post at every metre. It has $60$ strips, and the doubt between its boards and its sheets is $18$ square metres. We hold this row fast. It has $59$ posts inside the garden, not counting the two ends.
+Let the difference be $20$ square metres. A good row for it is one with a post at every metre. It has $60$ strips. The garden needs two crates, one for the way up and one for the way down, each $9$ metres high and one metre wide. So the doubt between the boards and the sheets of this row is $2\cdot9\cdot1=18$ square metres. We hold this row fast. It has $59$ posts inside the garden, not counting the two ends.
 
-Now let Oliver come with another row, uneven, with his own seats, but with narrow strips. Most of his strips lie wholly inside one strip of the good row. There his depth lies between the good board and the good sheet, and he does no harm. Only a strip that has a good post in its inside can be different, because it looks into two good strips at once. There are at most $59$ such strips, one for each good post. In each of them he is wrong by at most $9$ metres times its width.
+Now let Oliver come with another row, uneven, with his own seats, but with narrow strips. Most of his strips lie wholly inside one strip of the good row. There his depth lies between the good board and the good sheet, so his rectangles stay between them, however many of them lie there. Only a strip that has a good post in its inside can be different, because it lies across two good strips. There are at most $59$ such strips, one for each good post. In each of them he is wrong by at most $9$ metres times its width.
 
-![Figure 5. The good row has long posts, Oliver's row has short ones. Only the strips that contain a long post, marked in red, can break out of the good boards and sheets.](figs/05-en.svg)
+![Figure 5. The good row has long posts, Oliver's row has short ones. Only the strips that contain a long post, marked in red, can go wrong by more. Only five good posts are drawn here. The row in the text has 59.](figs/05-en.svg)
 
-If his strips are at most $3$ millimetres wide, then all these strips together do no more harm than $59\cdot9\cdot0.003=1.593$ square metres. So his sum leaves the room between the good boards and the good sheets by at most this much. The truth is inside the room, the room is $18$ wide, and $18+1.593$ is less than $20$.
+If his strips are at most $3$ millimetres wide, then all these strips together add an error of at most $59\cdot9\cdot0.003=1.593$ square metres. So his sum is at most this much larger than the good sheets, or this much smaller than the good boards. The true area lies between the good boards and the good sheets, which are $18$ apart. So his sum differs from the true area by at most $18+1.593$, and this is less than $20$.
 
-The order of the steps is what makes it work. First the good row is chosen, and with it the number of its posts is fixed. Only then one asks how narrow Oliver's strips have to be. Their own number may be enormous, because it does not matter how many strips he has. It matters how many good posts can get in their way.
+The order of the steps matters. First the good row is chosen, and with it the number of its posts is fixed. After this one asks how narrow Oliver's strips have to be. He may have any number of strips, because only those with a good post inside count, and there are never more than $59$ of them.
 
 So for every piece of land that has an integral, **all rows with a small enough mesh and all seats give sums as near to the integral as one likes.** Mrs Rood put away the long list of deepest places.
 
@@ -78,13 +78,13 @@ So for every piece of land that has an integral, **all rows with a small enough 
 ::: {.verse}
 **Where Oliver Sat**
 
-| One seat was a thistle, one seat was a stone,
-| One seat was a tree with a shade of its own.
+| One seat by a thistle, one out in the sun,
+| One under a tree, and each strip had just one.
 | The board was not deeper, the sheet was not less,
 | So somewhere between them he sat with his guess.
 |
 | "I put in a thousand!" the tidy man cried.
-| But what do they help, if one strip is so wide?
+| But what is the use, when one strip stays so wide?
 | The widest of all is the one to make small,
 | And then you may sit where you like in them all.
 :::
@@ -93,7 +93,7 @@ So for every piece of land that has an integral, **all rows with a small enough 
 
 ![Figure 7. The land with an integral is the starting point. The good row and the small mesh are both needed for the last step.](figs/07-en.svg)
 
-Oliver sat his way down the river, and seven banks were done in two days. At the last place on the list something was wrong. He measured there with a very small mesh, and his sum was $0$. Alice measured the same strips, with other seats, and she got the area of the whole piece, right up to its fence. They narrowed the strips and tried again, and again it was nothing for him and everything for her. What kind of meadow is that?
+Oliver sat his way down the river, and seven banks were done in two days. At the last place on the Road Office's list something was wrong. He measured there with a very small mesh, and his sum was $0$. Alice measured the same strips, with other seats, and she got the area of the whole piece, right up to its fence. They narrowed the strips and tried again, and again it was nothing for him and everything for her. What kind of meadow is that?
 
 ## The mathematical secret
 
@@ -115,13 +115,13 @@ The story showed the way from the integral to the sums. The way back is short. I
 
 Both parts of "every" are needed. If one looks only at equal strips and always sits at the right end, the sums can have a limit although $f$ is not integrable. The next tale has such a function.
 
-**Sums that are integrals.** For equal strips of $[0,1]$ with the seat at the right end the sum is $\frac1n\sum f\left(\frac kn\right)$. So
+**Sums whose limit is an integral.** For equal strips of $[0,1]$ with the seat at the right end the sum is $\frac1n\sum f\left(\frac kn\right)$. So
 
 $$\frac{1^2+2^2+\dots+n^2}{n^3}\to\int_0^1x^2\,dx=\frac13,$$
 
 $$\frac1{n+1}+\frac1{n+2}+\dots+\frac1{2n}\to\int_0^1\frac{dx}{1+x}.$$
 
-The second sum is about $0.6688$ for $n=10$ and $0.6929$ for $n=1000$.
+The limit of the second sum is the area under the edge $\frac1{1+x}$ from $0$ to $1$. It is the natural logarithm of $2$, about $0.6931$, which is not shown here. The sum is about $0.6688$ for $n=10$ and $0.6929$ for $n=1000$.
 
 ## Alice's notebook
 
