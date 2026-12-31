@@ -11,7 +11,7 @@ TEXT = {
     'en': dict(
         kinds=['know each other', 'strangers', 'cousins'], guests=['on the one side', 'the guest', 'on the other side'],
         glass=['through the glasses', 'without the glasses'], other='other lines',
-        split=['6 cousins', '5 friends', '5 strangers'], cellist='the cellist', sixteen='6 + 5 + 5 = 16 lines', if2='two of them cousins:', trio='a purple trio',
+        split=['6 cousins', '5 friends', '5 strangers'], cellist='the cellist', sixteen='6 + 5 + 5 = 16 lines', if2='two of the six are cousins:', trio='a purple trio', if0='no two of the six are cousins:', trio0='a red or a blue trio',
         cards=['guest X', 'guest Y', 'guest Z'], place='place', twice='place 4 changes twice', lists=['blue list', 'purple list'],
         one='all lines of one guest', allred='all red lines',
         road=[('A third colour', 'cousins, purple dots'), ('Dark glasses', 'two colours look alike'), ('Two colours left', 'so a number exists'),
@@ -22,7 +22,7 @@ TEXT = {
     'vi': dict(
         kinds=['quen nhau', 'người lạ', 'họ hàng'], guests=['họ bên nội', 'vị khách', 'họ bên ngoại'],
         glass=['nhìn qua kính', 'bỏ kính ra'], other='nét khác',
-        split=['6 người họ hàng', '5 người quen', '5 người lạ'], cellist='cô nhạc công', sixteen='6 + 5 + 5 = 16 nét', if2='có hai người là họ hàng:', trio='bộ ba tím',
+        split=['6 người họ hàng', '5 người quen', '5 người lạ'], cellist='cô nhạc công', sixteen='6 + 5 + 5 = 16 nét', if2='hai trong sáu người là họ hàng của nhau:', trio='bộ ba tím', if0='sáu người không ai có họ với ai:', trio0='bộ ba đỏ hoặc xanh',
         cards=['khách X', 'khách Y', 'khách Z'], place='vị trí', twice='vị trí 4 đổi hai lần', lists=['danh sách xanh', 'danh sách tím'],
         one='mọi nét của một vị khách', allred='tất cả các nét đỏ',
         road=[('Màu thứ ba', 'họ hàng, nét tím chấm'), ('Cặp kính râm', 'hai màu trông như một'), ('Còn hai màu', 'nên có một con số'),
@@ -80,22 +80,38 @@ def glasses(t):
 
 
 def split(t):
-    s = Sheet(700, 370)
-    c = (350, 60)
+    s = Sheet(700, 480)
+    c = (350, 40)
     for x0, n, which, word in ((130, 6, 'purple', t['split'][0]), (380, 5, 'red', t['split'][1]), (590, 5, 'blue', t['split'][2])):
-        at = [(x0 + 36 * (i - (n - 1) / 2), 206) for i in range(n)]
+        at = [(x0 + 36 * (i - (n - 1) / 2), 140) for i in range(n)]
         for p in at:
             link(s, c, p, which, 2.4)
-        if which == 'purple':
-            s.path(f'M{at[1][0]} {at[1][1]} C{at[1][0]} {252} {at[4][0]} {252} {at[4][0]} {at[4][1]}', stroke=PURPLE, width=3.8, extra=' stroke-dasharray="1 7" stroke-linecap="round"')
         for p in at:
             s.dot(*p, GREY, 11)
-        s.text(x0, 282, word, bold=True)
+        s.text(x0, 174, word, bold=True)
     s.dot(*c, INK, 16, 'C')
-    s.text(376, 50, t['cellist'], at='start', bold=True)
-    s.text(130, 308, t['if2'], size=15)
-    s.text(130, 330, t['trio'], size=15)
-    s.text(350, 358, t['sixteen'], bold=True)
+    s.text(376, 32, t['cellist'], at='start', bold=True)
+    s.text(350, 204, t['sixteen'], bold=True)
+    s.line(20, 222, 680, 222, PALE, 1.5)
+    # below on the left: two of the six cousins are cousins of each other
+    c, at = (175, 292), [(175 + 44 * (i - 2.5), 394) for i in range(6)]
+    s.poly([c, at[1], at[4]], fill=PURPLE, opacity=.14)
+    for p in at:
+        link(s, c, p, 'purple', 2.4)
+    link(s, at[1], at[4], 'purple', 3)
+    for p in at:
+        s.dot(*p, GREY, 11)
+    s.dot(*c, INK, 14, 'C')
+    # below on the right: only red and blue lines among the six, for example the plan of 14.1
+    six, red = circle(6, 525, 354, 82), {(0, 1), (1, 2), (2, 3), (3, 4), (0, 4), (0, 5), (2, 5)}
+    s.poly([six[1], six[3], six[5]], fill=BLUE, opacity=.14)
+    for e in combinations(range(6), 2):
+        link(s, six[e[0]], six[e[1]], 'red' if e in red else 'blue', 2.4)
+    for p in six:
+        s.dot(*p, GREY, 11)
+    for x, first, second in ((175, t['if2'], t['trio']), (525, t['if0'], t['trio0'])):
+        s.text(x, 250, first, size=15)
+        s.text(x, 466, second, bold=True)
     return s
 
 
@@ -122,11 +138,11 @@ def cards(t):
         yy = 72 + 92 * k + 46
         for i in pattern(p, q):
             s.arrow(x0 + 34 * (i - 1), yy - 18, x0 + 34 * (i - 1), yy + 18, INK, 2, head=8)
-        s.text(x0 + 146, yy + 5, ''.join(map(str, pattern(p, q))), bold=True, at='start')
+        s.text(x0 + 146, yy + 5, ','.join(map(str, pattern(p, q))), bold=True, at='start')
     s.line(490, 72, 520, 72, INK, 1.5)
     s.line(520, 72, 520, 256, INK, 1.5)
     s.line(490, 256, 520, 256, INK, 1.5)
-    s.text(534, 169, ''.join(map(str, pattern(x, z))), bold=True, at='start')
+    s.text(534, 169, ','.join(map(str, pattern(x, z))), bold=True, at='start')
     s.text(x0 + 51, 306, t['twice'], size=15)
     assert combine(pattern(x, y), pattern(y, z)) == pattern(x, z)
     return s
@@ -134,17 +150,17 @@ def cards(t):
 
 def pairs(t):
     s = Sheet(700, 290)
-    for x0, name, word, c in ((40, 'blue', t['lists'][0], BLUE), (380, 'purple', t['lists'][1], PURPLE)):
-        some = [''.join(map(str, p)) for p in LISTS[name]]
-        w, h = 52, 36
-        s.text(x0 + 140, 28, word, bold=True)
+    for x0, name, word, c in ((30, 'blue', t['lists'][0], BLUE), (364, 'purple', t['lists'][1], PURPLE)):
+        some = [','.join(map(str, p)) for p in LISTS[name]]
+        w, h = 62, 36
+        s.text(x0 + 183, 28, word, bold=True)
         for j in range(1, 5):
             s.text(x0 + 24 + (j + .5) * w - 26, 62, some[j], c, bold=True)
         for i in range(4):
             s.text(x0 + 14, 98 + i * (h + 8), some[i], c, bold=True)
             for j in range(i + 1, 5):
                 got = combine(LISTS[name][i], LISTS[name][j])
-                s.cell(x0 + 24 + j * w - 24, 74 + i * (h + 8), w - 6, h, ''.join(map(str, got)), PALE, 1)
+                s.cell(x0 + 24 + j * w - 24, 74 + i * (h + 8), w - 6, h, ','.join(map(str, got)), PALE, 1)
     return s
 
 
