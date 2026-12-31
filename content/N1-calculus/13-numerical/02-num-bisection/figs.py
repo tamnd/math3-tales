@@ -18,7 +18,7 @@ TEXT = {
                 'Two small graphs. On the left a curve touches the line at 1. On the right a curve falls away on one side of 1 and comes from above on the other side',
                 'Three boxes in a ring: two posts, the middle, keep one half, with an arrow back. A fourth box is the way out']),
     'vi': dict(
-        full='mặt nước khi hồ đầy', depth='d', middle='tâm bóng', arm='cánh tay sắt', wall='tường', tap='vòi vào, đã đóng', below='thấp hơn mặt nước d − 1',
+        full='mặt nước khi hồ đầy', depth='d', middle='tâm bóng', arm='cánh tay sắt', wall='tường', tap='vòi cấp nước, đã đóng', below='dưới mặt nước: d − 1',
         d='độ sâu d (dm)', value='d²(3 − d) − 2,4', sinks='còn chìm thêm', rises='nổi lên', zero='độ sâu cần tìm', step='bước', length='độ dài', middles='điểm giữa của bước', bound='lời hứa', dots='sai số thật', error='sai số (mỗi vạch bằng một phần tư vạch trên)', near='1,125, gần nhờ may',
         touch='chạm', jump='nhảy bậc', plus='+', minus='−', none='dấu không đổi', wrong='dấu có đổi, nhưng không có nghiệm',
         road=[('Hai cây cọc', 'khác dấu, không nhảy bậc'), ('Điểm giữa', 'mang dấu nào?'), ('Giữ một nửa', 'nửa có đổi dấu'), ('Sau n bước', 'đoạn còn 1/2ⁿ độ dài đầu')], again='làm lại, n lần', out='rồi dừng',
@@ -79,8 +79,9 @@ def curve(t, num):
         s.dot(px, at(0, x * x * (3 - x) - 2.4)[1], ORANGE, 5)
         s.line(px, py, px, y - 16, ORANGE, 1.2, '3 4')
         s.text(px + (-8 if x in (1, 1.125) else 0) + (22 if x == 1.125 else 0), y, num(x, {1: 0, 1.5: 1, 1.25: 2, 1.125: 3}[x]), ORANGE, bold=True, size=15)
-    s.dot(*at(DEEP, 0), INK, 6)
-    s.line(at(DEEP, 0)[0] - 3, 224, 330, 176, INK, 1.2)
+    x0, y0 = at(DEEP, 0)
+    s.poly([(x0 + 10 * cos(a / 10), y0 + 10 * sin(a / 10)) for a in range(63)], 'none', INK, 2)
+    s.line(x0 - 4, y0 - 9, 330, 176, INK, 1.2)
     s.text(326, 168, t['zero'], at='end', bold=True)
     s.text(170, 262, t['sinks'], '#335', size=15)
     s.text(600, 200, t['rises'], '#335', size=15)
@@ -156,8 +157,8 @@ def failures(t, num):
         s.curve([(370 + 100 * x, 140 - 26 / (x - 1)) for x in (a + (b - a) * i / 60 for i in range(61))], BLUE, 3.5)
     s.line(470, 40, 470, 240, GREY, 1.5, '5 5')
     s.text(482, 158, '1', bold=True)
-    s.text(400, 130, t['minus'], ORANGE, size=22, bold=True)
-    s.text(610, 160, t['plus'], ORANGE, size=22, bold=True)
+    s.text(400, 164, t['minus'], ORANGE, size=22, bold=True)
+    s.text(610, 118, t['plus'], ORANGE, size=22, bold=True)
     return s
 
 

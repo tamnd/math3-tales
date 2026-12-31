@@ -48,4 +48,10 @@ if __name__ == '__main__':
     # ten pieces: length 1/1024
     low, high = ROWS[10][0], ROWS[10][1]
     assert high - low == F(1, 1024) and abs(float((low + high) / 2) - DEEP) < 1 / 2048
+    # the tenth middle: the machine rounds it to 1.134, and only then is the side nearer to 2.400 than to 2.399
+    side = [float(d * d * (3 - d)) for d in (ROWS[9][2], F(1134, 1000))]
+    assert float(ROWS[9][2]) == 1.1337890625 and [round(v, 5) for v in side] == [2.39897, 2.39959]
+    assert 2.4 - side[0] > .001 and 2.4 - side[1] < .0005
+    # the sixth middle is promised 1/64, the middle after six cuts 1/128
+    assert ROWS[5][1] - ROWS[5][0] == F(1, 32) and ROWS[6][1] - ROWS[6][0] == F(1, 64)
     print('after ten:', float(low), float(high), float((low + high) / 2))

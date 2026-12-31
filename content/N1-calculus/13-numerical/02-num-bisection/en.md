@@ -31,11 +31,11 @@ Oliver looked for a way to bring $d$ alone to one side. There is a formula for s
 
 Alice wanted to try a number. With $d=1$ the left side is $1\cdot2=2$, and that is too little. If the ball were in only to its middle, it would push away too little water, and it would sink further. With $d=2$ she got $4\cdot1=4$, and that is too much.
 
-So the right depth is between 1 and 2. This is not a feeling. The left side changes without a jump when $d$ goes from 1 to 2, and the tale 6.1 has shown what follows: on its way from 2 to 4 it takes the value 2.4 somewhere.
+So the right depth is between 1 and 2. When $d$ goes from 1 to 2, the left side goes from 2 to 4 without a jump, and on its way it must pass 2.4 somewhere. (The tale 6.1 tells why.) Two numbers with the depth between them we shall call **posts**, as if they stood in the ground to its left and right.
 
-But where? The tale 6.1 looked in the middle, and we do the same. In the middle is 1.5, and there the left side is 3.375. Too much. So the change from "too little" to "too much" lies between 1 and 1.5, and the half from 1.5 to 2 can be forgotten. We have the same task as before, on a piece that is half as long. This is called **bisection**, which means cutting in two.
+But where between the posts? We look in the middle. That is 1.5, and there the left side is 3.375. Too much. So the change from "too little" to "too much" lies between 1 and 1.5, and the half from 1.5 to 2 can be forgotten. We have the same task as before, on a piece that is half as long. This is called **bisection**, which means cutting in two.
 
-The machine did the multiplying, about three minutes for each middle. Alice wrote down the posts on paper, with all their digits, since halving a number needs no machine.
+The machine did the multiplying, about three minutes for each middle. Alice wrote down the posts on paper, with all their digits, since halving a number needs no machine. The fourth column shows what stood in the windows. There each result has been rounded on the way, so a pocket calculator may give another last digit.
 
 | Step | Between | Middle | $d^2(3-d)$ in the windows | The middle is |
 |---:|---|---:|---:|---|
@@ -46,7 +46,7 @@ The machine did the multiplying, about three minutes for each middle. Alice wrot
 | 5 | 1.125 and 1.1875 | 1.15625 | 2.464 | too deep |
 | 6 | 1.125 and 1.15625 | 1.140625 | 2.420 | too deep |
 
-![Figure 2. The curve of d²(3 − d) minus 2.4. Below 0 the ball still sinks, and above 0 it comes up. The posts close in on the place where the sign changes.](figs/02-en.svg)
+![Figure 2. The curve of d²(3 − d) minus 2.4. Below 0 the ball still sinks, and above 0 it comes up. The posts close in on the place where the sign changes, in the black ring. The post 1.125 is already inside it.](figs/02-en.svg)
 
 At each step the keeper stood behind them with the drill. "So it is 1.5?" he had asked at the first, and at the second: "So it is 1.25?" Alice explained to him that it was none of these numbers. All that they knew was between which two it lay.
 
@@ -60,7 +60,7 @@ At each step the keeper stood behind them with the drill. "So it is 1.5?" he had
 |
 | I let the empty half go free
 |     And cut the other one.
-| Less than a thousandth's left to me
+| A thousandth part is left to me
 |     When ten such cuts are done.
 :::
 
@@ -68,15 +68,15 @@ At each step the keeper stood behind them with the drill. "So it is 1.5?" he had
 
 The smith wanted to know when he could begin. Usually one cannot answer such a question. Here one can, and even before the first step.
 
-At the start the piece has the length 1. After one step it is $\frac12$ long, after two steps $\frac14$, after three $\frac18$, and after $n$ steps $\frac1{2^n}$. If you now name the middle of the last piece, the true depth lies to the left or to the right of it, and it is at most half a piece away. So the error is at most $\frac1{2^{n+1}}$.
+At the start the piece has the length 1. After one step it is $\frac12$ long, after two steps $\frac14$, after three $\frac18$, and after $n$ steps $\frac1{2^n}$. If you now name the middle of the last piece, the true depth lies to the left or to the right of it, and it is at most half a piece away. So the error of the middle that you name after $n$ steps is at most $\frac1{2^{n+1}}$.
 
-The smith drills to a millimetre, and that is 0.01 decimetres. After six steps the error is at most $\frac1{128}$, and this is less than 0.01. Six steps of three minutes are eighteen minutes. Each further ten steps make the piece 1,024 times shorter, and that is about three more digits.
+The smith drills to a millimetre, and that is 0.01 decimetres. After six steps he can be given the middle of the last piece, with an error of at most $\frac1{128}$, and this is less than 0.01. Six steps of three minutes are eighteen minutes. Each further ten steps make the piece 1,024 times shorter, and that is about three more digits.
 
-![Figure 3. The piece in which the depth lies, step after step. Each bar is half as long as the one above it.](figs/03-en.svg)
+![Figure 3. The piece in which the depth lies, step after step. Each bar is half as long as the one above it. The middles are drawn for the first five steps, and after that the bars are too short.](figs/03-en.svg)
 
-It does not matter how the curve looks between the posts. It may be bent or have waves: if it does not jump, the halves are the same, and so is the time. That is the good side of this method, and it is also its bad side. If the curve shows plainly that the zero is close to the left post, bisection still goes to the middle.
+It does not matter how the curve looks between the posts. It may be bent or have waves: if it does not jump, the halves are the same, and so is the time. But the method also learns nothing from the curve. Even if the curve shows plainly that its zero, the place where it is 0, is close to the left post, bisection still goes to the middle.
 
-## A promise about the bound
+## The promise says only: at most
 
 Oliver found something in the table that he did not like. The middle of step 3 was 1.125, and after that the middles went to 1.1875 and to 1.15625. "It was better before," he said.
 
@@ -91,11 +91,11 @@ He was right. On Thursday we shall find a way to many digits of this depth, and 
 | 5 | 1.15625 | 0.022 | 0.03125 |
 | 6 | 1.140625 | 0.006 | 0.015625 |
 
-The third middle was near by luck, and nobody could see the luck at that moment. What gets smaller at each step is the promise in the last column. A single middle can be better than the next two.
+The third middle was near by luck, and nobody could see the luck at that moment. What gets smaller at each step is the promise in the last column. The table speaks of the middle at which a step cuts. The sixth middle lies in a piece that is $\frac1{32}$ long, so it is promised $\frac1{64}$, or 0.015625. The $\frac1{128}$ for the smith belongs to the next middle, after the sixth cut.
 
 ![Figure 4. The dots are the true errors of the middles, and the line is the promise. No dot is above the line, but the dots jump.](figs/04-en.svg)
 
-There was time left, so they went on past the sixth step. At the tenth the middle was 1.1337890625. The machine rounds this to 1.134, works out the left side, and shows 2.400. Is that too much or too little? The windows do not say. The true value is a little below 2.4, but the difference is smaller than the gap between two marks. From here on more steps bring nothing, because the sign that they need is made of rounding errors. So the nine steps before it count. They leave a piece $\frac1{512}$ long, and its middle, 1.134 when rounded, is wrong by about a thousandth of a decimetre at most, a tenth of a millimetre.
+There was time left, so they went on past the sixth step. At the tenth the middle was 1.1337890625. The machine rounds this to 1.134, works out the left side, and shows 2.400. Is that too much or too little? The windows do not say. For 1.134 the true value is 2.3996, a little too little, but the windows can show only 2.399 or 2.400, and 2.400 is nearer. From here on more steps bring nothing, because the sign that they need is made of rounding errors. Nine cuts were good. They leave a piece that is $\frac1{512}$ long, and its middle, the 1.134, is wrong by about a thousandth of a decimetre at most, a tenth of a millimetre.
 
 ## Where halving finds nothing
 
@@ -115,7 +115,7 @@ And if there are three zeros between the posts, bisection finds one of them and 
 
 At a quarter to twelve the smith drilled. The ball sinks 1.134 decimetres, so its middle is 0.134 decimetres, or 1.3 centimetres, below the water when the pool is full. That is where the arm went. The second ball came with the noon boat. Oliver was allowed to look at it from a distance of two metres.
 
-It floated as it should, and the keeper let it bob for a while and put oil on the joint. Then he went to his big gate, for there he had a trouble of the same kind, and an older one. The gate slides sideways, and it is supposed to stand just as far open as the water is deep. But when he moves it, the water changes too, so he runs after a number that runs away from him. Can one catch such a number by running after it?
+It floated as it should, and the keeper let it bob for a while and put oil on the joint. Then he went to his big gate, for there he had a trouble of the same kind, and an older one. The gate slides sideways, and it is supposed to stand just as far open as the water is deep. But when he moves it, the water changes too, and then the gate is wrong again. Can one catch such a number by running after it?
 
 ## The mathematical secret
 
@@ -149,7 +149,7 @@ How much does the machine spoil? If the value of $f$ is uncertain by an amount $
 3. A function has the values $-1$ at 0 and 5 at 4, and it does not jump. It has exactly three zeros there. Can one of them be lost in the first step, and can all be lost?
 
 ::: {.answers}
-**Answers.** 1. $f(1)=-1$, $f(2)=2$. In the middle $f(1.5)=0.25$, too much. $f(1.25)=-0.4375$, too little. $f(1.375)=-0.109375$, too little. So $\sqrt2$ is between 1.375 and 1.5, and the middle 1.4375 is wrong by at most 0.0625. 2. We need $2^{n+1}\ge3000$. Now $2^{11}=2048$ is not enough and $2^{12}=4096$ is, so 11 steps. 3. One can be lost, and also two: they may lie in the half that is thrown away. All of them cannot be lost, because the signs at the ends of the half that we keep are different, and there is no jump.
+**Answers.** 1. $f(1)=-1$, $f(2)=2$. In the middle $f(1.5)=0.25$, too much. $f(1.25)=-0.4375$, too little. $f(1.375)=-0.109375$, too little. So $\sqrt2$ is between 1.375 and 1.5, and the middle 1.4375 is wrong by at most 0.0625. 2. We need $2^{n+1}\ge3000$. Now $2^{11}=2048$ is not enough and $2^{12}=4096$ is, so 11 steps. 3. The half that is thrown away has the same sign at both ends. If the curve crosses 0 at each of the three places, the sign changes at each, so this half holds none of them or two. One alone can be lost if the curve only touches 0 there, as in Figure 5 on the left. All three cannot be lost, because the signs at the ends of the half that we keep are different, and there is no jump.
 :::
 
 ## History notes
