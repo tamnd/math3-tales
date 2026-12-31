@@ -1,226 +1,153 @@
 ---
 title: The Same Chances, Another Story
+form: 2
+quote: I know each passenger by his feet. The cleanest ones belong to those who are not there.
+by: The boy who scrubs the plank
 ---
 
-::: sofar
-**The story so far.** The hotel needs ten coins for a new lamp, and so Oliver and Alice count for the ferry. The ferryman asks only three things: how many, how heavy, how late. For the noon ferry there are eight stories, and a rule gives each of them a number. He has two rolls of tickets, a grey one for noon and a violet one for the evening. The violet one is nearly finished, and a new one costs a coin. Today is Tuesday, and they are going to practise.
+At six in the morning the ferryman bowed to two passengers who were not there, and gave each of them a dry cushion. Then he shouted "GOOD DAY!" at an empty bench, waited a polite moment for the answer and cast off.
+
+"Rehearsal," he said when he noticed Oliver, and he said it as loudly as everything else. A noon ferry has to go smoothly, so he rehearses it. How many passengers does he rehearse with? That is decided by an old tea tin. In it lie eight tickets with the numbers 0, 1, 1, 1, 2, 2, 2 and 3. He draws one, looks at it, puts it back and carries that many cushions.
+
+Oliver thought this was cheating. On the ticket there is no washerwoman, no tuner and no goose. How can a tea tin know what will happen at noon?
+
+## Eight bags of sand
+
+The tin comes from a piece of work that they had done the day before. At noon the washerwoman, the piano tuner and the woman with the two geese may come. Each comes on half of the days and none of them asks the others, so there are eight stories with the chance $\tfrac18$ each. The ferryman counts the passengers in each story.
+
+Alice filled eight small bags with sand, all with the same weight, and laid one on each story card. Together they were the whole chance, so each bag was one eighth of it. Then she read the number of a card and carried the bag from the card to a shelf with this number. She did this eight times.
+
+![Figure 1. Each bag of sand leaves its story and goes to the number of the story. In the end, one bag lies at 0, three at 1, three at 2 and one at 3.](figs/01-en.svg)
+
+When the last bag had moved, she did something bold. She put the cards into the stove. Now the shelf had to answer alone.
+
+Nothing was missing. "Exactly two passengers?" Three bags, $\tfrac38$. "At most one?" One bag and three bags, $\tfrac48$. "More than half a passenger and at most two and a half?" That was Oliver, who wanted to catch the shelf out. But between a half and two and a half lie six bags, and the answer is $\tfrac68$.
+
+![Figure 2. Any piece of the shelf has a chance: the sand that lies in it.](figs/02-en.svg)
+
+This shelf with its weights is called the **distribution** of the number of passengers. It tells, for each set of numbers, how much of the chance lies in it. It does not say which story stood behind a number.
+
+## The queue in the evening
+
+In the evening another ferry leaves, and no washerwoman takes it. The baker sends apprentices with bread to the other shore. How many he sends has nothing to do with bread. He cannot make up his mind, and so each evening he draws one of eight cards and does as it says: 0, 1, 1, 1, 2, 2, 2, 3.
+
+So the evening has eight stories too, but no streets and no geese come into them, only a pack of cards. Alice took eight new bags, one for each card of the baker, and carried them to a second shelf.
+
+![Figure 3. Two different kinds of stories, and two shelves that nobody can tell apart.](figs/03-en.svg)
+
+| Passengers | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| Chance at noon | 1/8 | 3/8 | 3/8 | 1/8 |
+| Chance in the evening | 1/8 | 3/8 | 3/8 | 1/8 |
+
+One says: the two numbers **have the same distribution**. For the ferryman this is a comfort. One tin is enough for both rehearsals.
+
+## Oliver saves himself a walk
+
+Oliver drew a conclusion from it. If two things have the same table, they are the same thing. So whoever knows the noon knows the evening too, and need not go down to the quay to count. On Monday three passengers came at noon. Oliver put three dry cushions into the evening boat, wrote "3" on the slate and went home to bed early.
+
+One apprentice came. He was a well brought up boy and did not want to hurt anybody's feelings, so he sat on all three cushions, one on top of the other, and held on to the mast.
+
+| | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Noon | 3 | 2 | 1 | 0 | 1 | 2 | 2 |
+| Evening | 1 | 2 | 2 | 1 | 1 | 0 | 1 |
+
+In this week the two numbers were equal on two days. How likely is it that they are equal? The table with the chances does not say it yet. One has to know what noon and evening have to do with each other. The ferryman assumes: nothing. The washerwoman does not know what the baker draws. So nobody comes at noon on an eighth of the days, on average, and also on an eighth of *these* days nobody comes in the evening. That is why the chances of independent things are multiplied: "0 and 0" has the chance $\tfrac18\cdot\tfrac18=\tfrac1{64}$, "1 and 1" has $\tfrac38\cdot\tfrac38=\tfrac9{64}$, and so on:
+
+$$\tfrac1{64}+\tfrac9{64}+\tfrac9{64}+\tfrac1{64}=\tfrac{20}{64}=\tfrac5{16}$$
+
+![Figure 4. All 64 pairs of a noon story and an evening card. Only in the 20 blue cells are the two numbers equal.](figs/04-en.svg)
+
+So the same number at noon and in the evening has a chance of 5 in 16. Different numbers are more likely than equal ones, although the two tables agree in each place.
+
+## Passengers and empty cushions
+
+It can be worse still. The boat has exactly three cushions. If $X$ passengers come, $3-X$ cushions stay empty. How is the number of empty cushions distributed?
+
+If nobody comes, three cushions are empty, and this has the chance $\tfrac18$. If one person comes, two are empty: $\tfrac38$. If two come, one is empty: $\tfrac38$. If three come, none is: $\tfrac18$. It is the same shelf for the third time.
+
+![Figure 5. Passengers and empty cushions are always three together. Both numbers have the same distribution, and in no story are they equal.](figs/05-en.svg)
+
+But this time the two numbers are *never* equal. They add up to 3, and to be equal, each of them would have to be one and a half. So there are pairs with the same distribution that are always equal, for example $X$ and $X$ itself. There are pairs that are never equal, and there are noon and evening in between. **Two distributions, each for itself, do not say how the two numbers belong together.** For this one needs a common table, and it gets its own place in chapter 7.
+
+Twice the number of passengers, on the other hand, has another distribution, because its bags lie at 0, 2, 4 and 6.
+
+## Who needs a washerwoman?
+
+Now the tea tin. Take the eight tickets themselves as the stories, each with the chance $\tfrac18$. The rule is the shortest one there is: read what is on the ticket. Then one bag goes to 0, three go to 1, three to 2 and one to 3.
+
+![Figure 6. The tin is a story too. One draws a ticket and reads it, and the shelf of the noon ferry comes out.](figs/06-en.svg)
+
+With equal tickets one can copy each shelf whose weights are fractions. For a weight such as $1/\sqrt2$ no number of tickets is right. But the trick works without tickets too. Take the places of the shelf themselves as the stories, each piece of the shelf with the weight that lies on it, and as the rule: read the place. The number that comes out has exactly this shelf as its distribution. How one really draws a place on a shelf without gaps is the question of tale 3.7.
+
+So one may speak of a distribution without knowing any story for it. Famous distributions have names of their own, and some of them come back in chapters 5 and 6.
+
+Oliver was right about one thing. The tin does not know what will happen at noon. It may give a two on a day on which nobody comes. It only gives each number with the right chance.
+
+## The road so far
+
+![Figure 7. From the stories to the shelf, and from the shelf back to a number that one can draw.](figs/07-en.svg)
+
+::: {.verse}
+**Rehearsal at Six**
+
+| At six o'clock the boat is bare.
+| He bows to two who are not there.
+| He plumps a cushion for the one
+| And turns the other to the sun.
+|
+| The tin said two. The tin will do:
+| At noon it may be truly two,
+| Or one, or three, or none at all.
+| The tin has tickets for them all.
+|
+| He does not know yet who will ride,
+| But lays the cushions side by side,
+| Then lifts his hat and shouts "GOOD DAY!"
+| To both of them, and sails away.
 :::
 
-"Good morning," said the ferryman to a sack of sand. "Mind the step."
-
-It was eight o'clock, and the fog lay on the water like a second ferry. He had torn a ticket from the grey roll. There was a 2 on it. So now two sacks sat on two stools, and he had put a hat on one of them, because it was sitting in the wind.
-
-"Does he do that every day?" whispered Oliver.
-
-"Every day when there's fog," said Alice. "I asked him. He wants his hands to know it by noon."
-
-The ferryman cast off, pulled the rope tight, tied up again and helped the sacks to get out. Then he tore off the next ticket. It was a 1, so one sack went for a trip. The next one was a 1 as well. Then came a 3, and it became quite lively.
-
-![Figure 1. The rehearsal. On the ticket stands a number, and nothing about who it is.](figs/2-sacks.svg)
-
-"But that isn't the noon ferry!" said Oliver. "On our list there are the washerwoman, the tuner and the geese. On the roll there's nobody."
-
-"There's a two on it," said the ferryman. "I get two stools out."
-
-"Where does the roll come from?" asked Alice.
-
-He had it printed. Eight hundred tickets, well mixed. For thirty years the printer had asked him the same question: how many of each? And he had always given the same answer. Nought a hundred times, one three hundred times, two three hundred times, three a hundred times.
-
-Alice took out yesterday's sheet. One of eight, three of eight, three of eight, one of eight.
-
-"He has thrown away the stories and kept the weights," she said slowly. "And for the stools that's enough. Whatever he wants to know about *how many*, he can ask the roll."
-
-Behind them one of the sacks fell off its stool. The ferryman apologised to it.
-
-## The baker's cards
-
-The violet roll was for the ferry at six o'clock. On that one there were no regular guests, only the boys of the baker. They go across to fetch flour from the ships.
-
-"How many boys?" asked Oliver.
-
-"Ask the baker. He draws it."
-
-So Oliver went up to the bakery. The baker had flour in his eyebrows, and he was putting a stamp on the buns. It had the form of a paw. In this town people no longer said anything about that. In a drawer below the till lay eight cards, and each afternoon he drew one. He had tried it the other way, he said, with thinking. It had given him no better buns, and it had given him headaches.
-
-He laid the cards on the table. *0, 1, 1, 1, 2, 2, 2, 3.*
-
-Oliver wrote it down and wanted to go. Then he looked at his paper once more. He sat down on a flour sack and began to laugh. The baker gave him a bun, to be on the safe side.
-
-He ran the whole way back.
-
-"No geese!" he shouted into the fog. "No tuner, no bell, no string, nothing is the same! They're boys, and it's in the evening, and it's cards! And nought has one eighth, and one has three eighths, and two has three eighths, and three has one eighth."
-
-"That's our noon," said Alice.
-
-"That's our noon's *table*. Yesterday I asked what the difference is between the two rolls, and he told me, and I thought it was a joke." Oliver was quite out of breath. "One is grey! That's really all. You don't need a new violet one. If you want to practise the evening, take the grey one."
-
-The ferryman held the two rolls next to each other for a long time. Then he took a coin out of his waistcoat, which he had put there for the printer, looked at it with pleasure, and put it back.
-
-"Thirty years," he said. "Two rolls."
-
-![Figure 2. Eight noons and eight cards. They have nothing to do with each other, and yet they lead to the same four weights.](figs/2-table.svg)
-
-## Soup for a whole day
-
-At ten he always makes soup. Whoever goes with the ferry gets a bowl, at noon as well as in the evening. And because it was a good day, he wanted to practise the soup too.
-
-He tore off a grey ticket. A 2. "Two at noon," he said. "The evening has the same table. So two in the evening. Makes four bowls."
-
-He tore off the next one. A 1. "One at noon, one in the evening. Two bowls."
-
-"That's fast," said Oliver, who was still pleased with himself.
-
-It went on like that for a while, and Alice wrote down the bowls. *4, 2, 2, 6, 0, 4.* She looked at the row, and something about it was too neat. "Have you ever had a day with five bowls?" she asked.
-
-He had a book for that. Last Thursday, five bowls. On the Friday before, three.
-
-"With your tickets that can't happen," said Alice. "You always count one number twice. It will never be odd."
-
-The ferryman looked at the roll as if it had bitten him. "But the chances are the same. He said it himself."
-
-"The *chances*," said Oliver. He had become red. "Not the day. If the geese come at noon, the baker doesn't know that. He puts his hand into the drawer and draws whatever he draws." He thought about how to say it to somebody who only asks how many. "Two dice have the same table, too. And if I throw a six, you still have to throw for yourself."
-
-"So one roll," said the ferryman.
-
-"One roll. But for each ferry a new ticket."
-
-Now it is your turn, too. For the soup there are now two tickets, and each of them can be one of eight. That makes 64 pairs, and all of them weigh the same. The pot holds exactly three bowls. How many of the 64 pairs are just right for it?
-
-"Nought at noon and three in the evening, that's one pair," said Oliver. "One and two, that's three times three. Then the same again, the other way round. One and nine and nine and one. Twenty."
-
-They wrote down the whole row, and it looked like a hill. *1, 6, 15, 20, 15, 6, 1.* The right foot of the hill, everything above three, had 22 of the 64. So on about one day of three the pot is too small. With a single ticket for both it had been one day of two.
-
-"Then all my life I've cooked too much," said the ferryman.
-
-"You've *practised* too much," said Alice. "You've always cooked three bowls."
-
-He admitted that. There was only one pot.
-
-## The third eater
-
-"And what happens at noon with the bowls that nobody wants?" asked Oliver.
-
-It turned out that the cat got them. Not the ferry's cat, for the ferry had none. *A* cat. A black one. Since yesterday. It sat on the coil of rope, and it looked like someone who has an agreement.
-
-"For each empty stool one bowl," said the ferryman. "Three stools. Nobody comes: three bowls for the cat. All come: none."
-
-Alice worked it out in her head. "Three with one eighth. Two with three eighths. One with three eighths. Nought with one eighth." She stopped. "That's the table again!"
-
-"Aha," said the ferryman. He had learned something this morning, and he wanted to use it. "One roll. But for each a new ticket." And he tore off one for the guests, a 2, and one for the cat, a 3. "Five bowls!" he said, shocked, and looked into the pot.
-
-Nobody said anything. The cat didn't, either, but it moved a little closer.
-
-"But there are only three stools," said Oliver.
-
-"It eats what's *left over*," said Alice. "It doesn't draw. It looks at the stools! If there are two guests, then it's one bowl, and no ticket in the world can make a three of it. Together it's always three. Every noon. Exactly."
-
-The ferryman put the tickets down on the bench, side by side. The same roll, the same numbers on it, the same weights. The baker had drawn for himself. The cat had done sums. And his first idea had been a day on which the evening copies the noon.
-
-"With *how many*, I know what one queue does," he said at last. "With two queues I have to know what they have to do with each other." He sighed. "That's nearly *who*."
-
-![Figure 3. Two numbers with the same table, added up in three ways. The dashed line is the pot with its three bowls.](figs/2-soup.svg)
+For passengers, eight tickets are enough. But in the afternoon the ferryman waits for a ship, and a ship can come at any moment, at 4.31 or a second later. How does one write a shelf that has no end of places?
 
 ## The mathematical secret
 
-::: verse
-| Two clocks may have the selfsame face,
-| the selfsame hands, the selfsame chime.
-| That does not put them in one place,
-| and does not make them show one time.
+> Let $X$ be a random variable on $\Omega$ with the chance $\mathbb P$. The **distribution** of $X$ gives to each set $B$ of numbers that one can ask about the chance
+>
+> $$\mu_X(B)=\mathbb P(X\in B).$$
+>
+> $\mu_X$ obeys the three rules of a probability, now on the line $\mathbb R$.
+>
+> $X$ and $Y$ **have the same distribution** if $\mathbb P(X\in B)=\mathbb P(Y\in B)$ for each such $B$. This does not mean $X=Y$, and it does not say how $X$ and $Y$ belong together.
+>
+> Each probability on $\mathbb R$ is the distribution of a random variable: take $\Omega=\mathbb R$ with this probability, and $X(\omega)=\omega$, the rule "read the place".
 
-*Cut into the bench of the ferry. The ferryman says that it was there when he bought it.*
+How to read the signs: $\mu$ is the Greek letter mu, and $\mu_X(B)$ is the sand that lies in the piece $B$ of the shelf. $\{X\in B\}$ is the bag of all stories whose number lies in $B$. The three rules are those of tale 1.3: no weight is below 0, all together have the weight 1, and pieces without a common part may be added, also endlessly many of them. They hold on the shelf because they held for the stories: separate pieces of the shelf come from separate bags of stories.
+
+"The sets that one can ask about" are all intervals, and all sets that one gets from them by joining, by taking what is left over, and by doing this again, also with an endless list of sets. The handbook calls them the Borel sets.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Distribution | Bags of sand on a shelf | Answer each question about the number, without the stories |
+| The same distribution | Noon and evening | One tin for two queues |
+| Not equal | The apprentice on three cushions | Do not take the same table for the same number |
+| Never equal | Passengers and empty cushions | See that two tables say nothing about the pair |
+| A number for each table | The tea tin | Rehearse something without knowing its story |
+
+## Think about it
+
+1. A fair die shows $X$. On its bottom side is $7-X$. Do the two numbers have the same distribution? How likely is it that they are equal?
+2. The ferryman loses the ticket with the 0. Which distribution does the tin have now, and why is it wrong for the noon?
+3. The washerwoman comes on each noon with the chance $\tfrac12$, independent of all other noons. Let $T$ be the number of the first noon on which she comes. How much sand lies on 1, 2, 3 and 4, and how much on all numbers from 5 on?
+
+::: {.answers}
+**Answers.** 1. Yes. Each number from 1 to 6 has the chance $\tfrac16$ on the top and also at the bottom. They are never equal, because $X=7-X$ would mean $X=3\tfrac12$. 2. Seven tickets are left, each with the chance $\tfrac17$: on 1 and on 2 lie $\tfrac37$, on 3 lies $\tfrac17$, on 0 nothing. The day on which nobody comes would never be rehearsed. 3. For the noon $n$ she must stay away $n-1$ times and then come, so the chance is $\tfrac12$ multiplied $n$ times: $\tfrac12$, $\tfrac14$, $\tfrac18$, $\tfrac1{16}$. Together these are $\tfrac{15}{16}$. For all numbers from 5 on, $\tfrac1{16}$ is left: she stays away four times in a row.
 :::
 
-Let $X$ be a random variable. For each set $B$ of numbers for which it is allowed to ask, there is the chance that $X$ falls into $B$. This rule
+## History notes
 
-$$\mu_X(B) = P(X \in B)$$
+**A fair coin from a bent one.** In 1951 a short report by John von Neumann was printed about ways to make random digits. One of them needs only a coin that is not fair. Throw it twice. If both throws show the same side, throw them away and begin again. If heads comes first and then tails, count it as heads, and if tails comes first, count it as tails. With a coin that shows heads with the chance 0.7, and with independent throws, the first story has the chance $0.7\cdot0.3=0.21$ and the second has $0.3\cdot0.7=0.21$. The price is a number of wasted throws: von Neumann notes that the method is at most 25 percent as efficient as ordinary tossing. Two different stories have the same chance, and for a fair coin nothing more is needed.
 
-is the **distribution** of $X$. It takes the weights away from the stories and puts them on the line of numbers. Here it puts 1/8 on 0, 3/8 on 1, 3/8 on 2 and 1/8 on 3. For example $\mu_X([1.5, 10]) = \frac38 + \frac18 = \frac12$. Nobody looked at a goose for this.
-
-**The distribution is itself a probability.** Its weights are not negative, they add up to one, and heaps without overlap may be added. So it is a new customs form, and now the squares are numbers.
-
-**Each distribution has a roll.** If somebody gives us only the table, we can always find a random variable for it: draw a number with these weights and read it out. No washerwoman is needed. That is why books simply say "let $X$ be a random variable with this distribution".
-
-**The same distribution does not mean the same variable.** Let $X$ be the guests at noon, $Y$ the boys in the evening, and $K = 3 - X$ the bowls of the cat. All three have the same distribution. But
-
-| Bowls together | 0 | 1 | 2 | 3 | 4 | 5 | 6 | more than 3 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $X + X$, one ticket | 8/64 | 0 | 24/64 | 0 | 24/64 | 0 | 8/64 | 32/64 |
-| $X + Y$, two tickets | 1/64 | 6/64 | 15/64 | 20/64 | 15/64 | 6/64 | 1/64 | 22/64 |
-| $X + K$, guests and cat | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-
-$X$ and $K$ are never equal, not in a single story, because $X + K = 3$ is odd. From two tables alone one cannot work out the table of the sum. For that one has to know how the two numbers hang together. In the second row they have nothing to do with each other, and then one may multiply, as in 2.3. How to write down such ties, Chapter 7 will tell.
-
-## Try it at home: heads, tails and a neighbour
-
-Throw three coins twelve times. Each time write down two numbers, the heads and the tails. At the same time a second person throws three coins and writes down only the heads.
-
-Now you have three rows with twelve numbers. Give them to somebody who has not watched, but don't say which one is which. Can they tell from a *single* row if it was heads, tails or the neighbour? Then let them add up two rows, number by number. Now one can see it at once.
-
-::: {.play #covered-roll}
-![](figs/play-still.svg)
-
-**The covered roll.** Somebody practises behind a cloth, and you hear only how many bowls there were in the whole day. Did they use one ticket for both, two tickets, or the cat? Listen to a few days and then decide. In the last round you hear less. *On paper: one person throws three coins, once or twice, and only says the sum. The other one guesses how it was made.*
-:::
-
-## Puzzles
-
-1. You throw one die. $X$ is the number on the top, and $Y$ is the number on the bottom. On a die, top and bottom always make seven. Do $X$ and $Y$ have the same distribution? How often are they equal?
-2. The ferryman tears off a ticket for noon and a new one for the evening. The tables are the same. On how many of the 64 pairs are the two numbers the same as well?
-3. Oliver throws a coin again and again. $H$ is the number of the throw with the first heads, $T$ the number of the throw with the first tails. What is the chance of $H \ge 5$, and what is the chance of $T \ge 5$? Can $H$ and $T$ be equal?
-
-::: answers
-**1.** Yes, each number from 1 to 6 has the chance 1/6 on the top and on the bottom. They are never equal, because seven is odd. **2.** 1 + 9 + 9 + 1 = 20 of 64, which is 5/16. So on more than two days of three the numbers are different, with the same table. **3.** $H \ge 5$ means that the first four throws are tails, and that is 1/16. For $T$ it is the same, with four heads. But the first throw is heads or tails, so one of the two is always 1 and the other is always more than 1. They are never equal.
-:::
-
-## Where the story is not quite true
-
-A printed roll isn't quite the same as the table. When a 3 has been torn off, one 3 less is on the roll, so the next ticket knows a tiny bit about the last one. With eight hundred tickets one doesn't notice this at a ferry. A roll that forgets everything would have to be endless, or one would have to put each ticket back.
-
-And we have simply believed the baker that he mixes his cards. If he draws a 3 on Mondays because he likes Mondays, then it isn't his table that is wrong, but our two tickets.
-
-## On the landing
-
-At six the ferry went across with two boys, and it came back with flour. Professor Abel had sat at the front with a bowl of soup. He had paid for it with a pencil. Now he held out the empty bowl, looked at the pot and raised his eyebrows.
-
-"There's one more," said the ferryman. "But it belongs to the empty stool."
-
-The empty stool had green eyes. The professor put his bowl down again.
-
-In the hut somebody had pushed a letter under the door. It had a square stamp of the harbour, and in it was a list. The ferryman read it aloud, as if it had to be heard on the other shore. *The ship with the lamps. Sunday, ten past four, at the long mole. It is too deep for the town. Eight people hold a ticket for a lamp. The hotel, one.*
-
-"That's ours!" said Oliver.
-
-"They all have to go across with me, and back," said the ferryman. "Before the gong." He turned the letter over, but there was nothing on the back. "Two lamps on each trip. More won't fit in with the people. If they all want to come, I have to take the barge along. And if I take the barge, I must know it at noon, because of the tide."
-
-"Is it on time, this ship?" asked Alice.
-
-The ferryman had known the ship with the lamps for thirty years. He thought about how to put it politely.
-
-"It's often been close to it," he said.
-
-Then he held the letter to his mouth, as he does with the fog, and asked it: "How late?"
-
-The letter was from Tuesday. It knew nothing about Sunday.
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · A fair coin out of a bent one**
-
-What can one do if one has only a coin that falls on heads too often? In 1951 John von Neumann wrote down an answer in a few lines. Throw it twice. "If we get heads-heads or tails-tails, we reject the tosses and try again. If we get heads-tails (or tails-heads), we accept the result as heads (or tails)." Nobody has to know how bent the coin is. Heads-tails and tails-heads are two different stories, and still they always weigh the same. The price is time: many throws are for nothing. Von Neumann reckoned that the process is at most a quarter as efficient as simply throwing the coin.
-
-*Source: J. von Neumann, "Various Techniques Used in Connection with Random Digits", 1951, a copy is at mcnp.lanl.gov.*
-:::
-
-::: links
-**Next tale:** 3.3, *At Most This Late*, where everybody asks something else about the same ship, and one curve answers all of them.
-
-**Look back:** 1.6, *A Weight on Each Thing*. There a table of weights was enough for a whole hotel. Here it is enough for one queue.
-
-**A postcard from the station P2** (Statistics): *"Dear Oliver, we only ever get the numbers. The stories stay at home. From two hundred tickets we work out what stands on the roll, and nobody has ever sent us the roll."*
-
-**In the Math3 Handbook:** P1, section 3.2, definition `def:distribution`, propositions `prop:rv-distribution-is-probability` and `prop:rv-canonical`, and the pitfall `pit:rv-distribution-not-variable`.
-:::
+*Source: J. von Neumann, "Various Techniques Used in Connection With Random Digits", summary by G. E. Forsythe, National Bureau of Standards, Applied Mathematics Series 12, 1951, pages 36 to 38. We opened a reprint, which prints Series 3, on 31 December 2026.*

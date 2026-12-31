@@ -1,262 +1,159 @@
 ---
 title: Mỗi thứ một quả cân
+form: 2
+quote: "Xin đừng gọi xuống hỏi một con số bất kỳ. Hãy gọi sữa."
+by: "Mẩu giấy dán cạnh chuông đêm của khách sạn ông Bodmur"
 ---
 
-::: sofar
-**Chuyện đã qua.** Từ thứ Sáu tờ khai đã có dấu: hai mươi mốt đêm, chắc 0,99. Có dấu cũng chẳng ích gì. Khách sạn có một chiếc chìa cho mỗi con số, mà hội đồng muốn chìa nào cũng có cơ hội như nhau. Từ đó đến nay chưa ai nhận được chìa. Thế là họ lại ngủ ở trạm hải quan, và trong đêm Alice thấy trong túi áo mình có một chiếc chìa. Chắc nó đã tuột khỏi cái vòng của Bodmur.
+Khách trọ hay đãng trí, cho nên chìa khóa nào trong khách sạn của ông Bodmur cũng đeo một cục chì. Chưa ai rời thị trấn mà còn chìa khóa trong túi. Phòng đánh số $1,2,3$, cứ thế mãi, không có phòng cuối cùng, chìa treo trên một tấm bảng dài, và tấm bảng treo trên một cái đinh. Cái đinh chịu được đúng một cân. Xưa nay chưa ai bắt nó chịu hơn.
+
+Những cục chì còn có việc thứ hai. Mỗi đêm có đúng một vị khách rung chuông xin một cốc sữa nóng. Trước khi chuông rung thì không ai biết đó là ai. Nhưng cục chì trên mỗi chìa cho biết tiếng chuông dễ đến từ phòng ấy tới đâu: nửa cân là xác suất $\tfrac12$, một phần tư cân là $\tfrac14$. Tất cả các chìa gộp lại nặng một cân, vì thế nào cũng có người rung chuông.
+
+Cậu Oliver nhìn dọc tấm bảng và thấy những chìa đầu thì nặng, những chìa sau thì nhẹ. Cậu thấy bất công quá. Khách ở phòng $700$ cũng biết khát chứ. Trong lúc người khuân hành lý còn đang vác cái rương leo cầu thang, Oliver tháo chì xuống và treo lại từ chìa số $1$, chìa nào cũng nặng như nhau.
+
+## Tấm bảng rơi
+
+Cậu nghĩ một phần nghìn cân là khiêm tốn lắm rồi. Cậu treo lên chìa số $1$, số $2$, số $3$. Đến chìa số $1000$ thì vừa đầy một cân. Cậu treo nốt chìa số $1001$, và cái đinh bật khỏi tường.
+
+Lỗi không phải ở con số một phần nghìn. Cứ lấy một cục chì nhẹ hơn, nhẹ bao nhiêu tùy bạn, miễn là lớn hơn $0$. Một phần triệu cân thì sau một triệu chìa cũng đầy. Bao giờ cũng có một số chìa đủ làm đầy một cân, mà đằng sau vẫn còn vô số chìa chưa có chút chì nào. Còn nếu không chìa nào có chì cả? Khi ấy tấm bảng treo rất vững. Có điều nó nặng $0+0+0+\cdots=0$ chứ không phải một cân, cứ như chẳng bao giờ có ai rung chuông.
+
+![Hình 1. Chìa nào cũng nặng như nhau. Hoặc tổng vượt quá một cân, hoặc tổng nằm im ở 0.](figs/01-vi.svg)
+
+Không còn cách thứ ba: **với vô hạn phòng xếp thành một danh sách, không có cách chọn nào công bằng.** Với một nghìn phòng thì có, với một triệu phòng cũng có. Ai bảo *hãy nghĩ một số tự nhiên bất kỳ, số nào cũng có cơ hội như nhau* là đang đòi một thứ không hề tồn tại. Ông Bodmur không ngạc nhiên. Theo kinh nghiệm của ông, sự công bằng chỉ đi được đến quãng cuối dãy hành lang thứ nhất.
+
+## Những tấm bảng treo được
+
+Không chia đều được thì chia thế nào? Cả đời ông Bodmur đã thử nhiều tấm bảng. Cái đinh chịu mọi tấm bảng, miễn là đủ hai điều: không phần nặng nào dưới $0$, và tất cả gộp lại đúng một cân. Dưới đây là bốn tấm, hàng nào cũng có tổng bằng $1$.
+
+| Tấm bảng | Phòng 1 | Phòng 2 | Phòng 3, 4 | Từ phòng 5 trở đi |
+|---|---:|---:|---:|---:|
+| Bảng chia đôi | 1/2 | 1/4 | 1/8; 1/16 | 1/16 |
+| Bảng chậm | 1/2 | 1/6 | 1/12; 1/20 | 1/5 |
+| Mặt 6 đầu tiên của xúc xắc | 0,167 | 0,139 | 0,116; 0,096 | 0,482 |
+| Chỉ có phòng 3 | 0 | 0 | 1; 0 | 0 |
+
+Tấm thứ nhất ta đã gặp ở đồng xu của người khuân hành lý. Tấm thứ ba làm theo cách ấy với một con xúc xắc: mặt 6 đầu tiên ra ở lần gieo $1$ với xác suất $\tfrac16$, ở lần $2$ với xác suất $\tfrac56\cdot\tfrac16$, vân vân. Ở tấm cuối cùng, phòng $3$ giữ trọn một cân, vì chắc chắn ông thẩm phán sẽ rung chuông. Tấm ấy cũng đúng luật.
+
+Bảng chậm treo $\tfrac1{n(n+1)}$ lên chìa số $n$. Vì sao gộp lại đúng một cân? Alice lại lấy dải giấy ra cắt, lần này cắt ở $\tfrac12$, ở $\tfrac23$, ở $\tfrac34$, ở $\tfrac45$. Từ $\tfrac12$ đến $\tfrac23$ dài $\tfrac16$, từ $\tfrac23$ đến $\tfrac34$ dài $\tfrac1{12}$. Đó chính là các phần nặng. Sau chìa số $n$, dải giấy đã cắt đến $\tfrac n{n+1}$ và còn lại $\tfrac1{n+1}$. Phần còn lại rồi sẽ nhỏ hơn mọi mẩu giấy vụn, vậy tổng là $1$.
+
+![Hình 2. Bảng chậm vẽ thành dải giấy. Sau chìa số n còn lại 1/(n+1).](figs/02-vi.svg)
+
+Hai tấm bảng đầu đều mở đầu bằng $\tfrac12$ và nhẹ dần từng chìa một. Nhưng càng về sau chúng càng khác nhau. Xác suất để chuông reo từ phòng $10$ hoặc xa hơn nữa là bao nhiêu? Với bảng chia đôi là $\tfrac1{2^9}=\tfrac1{512}$, chừng $0{,}002$. Với bảng chậm là $\tfrac1{10}$, và ngay từ phòng $1000$ trở đi vẫn còn $\tfrac1{1000}$.
+
+![Hình 3. Hai tấm bảng mở đầu giống nhau. Cột cuối gộp mọi phòng từ 10 trở đi.](figs/03-vi.svg)
+
+Còn cả một tập hợp phòng, chẳng hạn mọi phòng số chẵn, thì sao? Cứ cộng chì trên các chìa của chúng. Với bảng chia đôi ta được $\tfrac14+\tfrac1{16}+\cdots=\tfrac13$, như đã thấy trong ván cá của người khuân hành lý. Cứ hai phòng thì có một phòng chẵn, nhưng xác suất không phải là một nửa, vì các chìa lẻ nặng hơn.
+
+## Chìa khóa trên sàn
+
+Bấy giờ mọi thứ nằm cả trên sàn, vô số chìa khóa cùng những cục chì. Ông Bodmur muốn treo lại bảng chia đôi. Họ nhặt chìa theo thứ tự tìm thấy: chìa $2$ trước, rồi $1$, rồi $4$, rồi $3$, rồi $6$ và $5$. Oliver đọc to các tổng, và cậu lo. Cộng vô hạn số theo một thứ tự khác thì có ra kết quả cũ không?
+
+| Chìa nhặt được | 2 | 1 | 4 | 3 | 6 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Phần nặng | 1/4 | 1/2 | 1/16 | 1/8 | 1/64 | 1/32 |
+| Tổng đến lúc ấy | 1/4 | 3/4 | 13/16 | 15/16 | 61/64 | 63/64 |
+
+Trông thì ổn, nhưng sáu chiếc chìa chưa phải là một lý do. Alice tìm được một lý do đúng cho mọi thứ tự.
+
+*Oliver không bao giờ được quá một cân.* Dù nhặt đến lúc nào, trong tay cậu cũng chỉ có hữu hạn chìa. Nếu số lớn nhất trong đó là $578$ thì chúng đều thuộc $578$ chìa đầu tiên của tấm bảng cũ. Vậy chúng không nặng hơn chừng ấy chìa, tức là chưa đến một cân.
+
+*Cậu cũng không được ít hơn.* Hãy xét $578$ chìa đầu tiên của tấm bảng cũ. Chìa nào trước sau cũng được nhặt, nên đến một lúc nào đó Oliver có đủ cả $578$ chìa ấy, có khi còn thêm vài chìa khác. Từ lúc ấy, tổng của cậu ít nhất bằng tổng của chúng. Với một nghìn chìa đầu, một triệu chìa đầu cũng vậy, mà chừng ấy chìa thì muốn gần một cân bao nhiêu cũng được. Vậy các tổng của Oliver cũng chạy tới một cân.
+
+![Hình 4. Cùng những chiếc chìa theo hai thứ tự. Các mảnh đổi chỗ cho nhau, còn dải giấy vẫn đầy như trước.](figs/04-vi.svg)
+
+Cô đã dùng điều kiện không phần nặng nào dưới $0$ ở chỗ nào? Ở chỗ nói rằng nắm ít chìa thì không nặng hơn nắm nhiều chìa. Một lát bánh mì nướng $-0{,}6$ sẽ làm hỏng câu ấy. Và hỏng thật: $1-\tfrac12+\tfrac13-\tfrac14+\cdots$ chạy tới khoảng $0{,}693$. Cũng những số ấy mà cộng theo thứ tự khác, cứ hai số mang dấu cộng rồi đến một số mang dấu trừ, thì chạy tới khoảng $1{,}040$. Hai kết quả này do máy tính cộng ra, còn lý do thì thuộc về môn học các tổng vô hạn. Vậy khi tính phần nặng của một tập hợp phòng, cộng theo thứ tự nào cũng được, chính vì không phần nặng nào dưới $0$.
+
+## Những cái giỏ
+
+Chia phần nặng như thế thì có thỏa đủ ba điều luật không? Hai điều đầu thì thấy ngay: không phần nặng nào dưới $0$, và gộp lại đúng một cân. Điều thứ ba nói về các tập hợp rời nhau từng đôi, và để thử, ông Bodmur mang ra những cái giỏ.
+
+Ông bắt đầu với hai giỏ, một giỏ cho chìa lẻ, một giỏ cho chìa chẵn. Với bảng chia đôi, các chìa chẵn nặng $\tfrac13$. Các chìa lẻ nặng gấp đôi, tức là $\tfrac23$, vì chìa $1$ nặng gấp đôi chìa $2$, chìa $3$ nặng gấp đôi chìa $4$, cứ thế mãi. Hai giỏ cộng lại có đúng là một cân không? Alice bốc ở mỗi giỏ một nắm. Các chìa $1,3,5,7$ nặng $\tfrac{85}{128}\approx0{,}664$, các chìa $2,4,6,8$ nặng $\tfrac{85}{256}\approx0{,}332$. Gộp hai nắm lại thì được tám chìa đầu tiên, nặng $\tfrac{255}{256}\approx0{,}996$. Bốc nắm càng to thì các số càng gần $\tfrac23$, $\tfrac13$ và $1$. Vậy $\tfrac23+\tfrac13=1$ không phải là chuyện tình cờ.
+
+Rồi ông mang ra vô số giỏ. Giỏ thứ nhất vẫn đựng các chìa lẻ, giỏ thứ hai đựng $2,6,10$ và tiếp tục như vậy, giỏ thứ ba đựng $4,12,20$ và tiếp tục như vậy. Chìa nào cũng vào đúng một giỏ, và giỏ nào cũng có vô số chìa.
+
+Giỏ thứ hai nặng bao nhiêu? Trong giỏ có $\tfrac14$, $\tfrac1{64}$, $\tfrac1{1024}$, cứ thế mãi, số sau bằng một phần mười sáu số trước. Vậy sau $\tfrac14$ là cả cái giỏ ấy lặp lại, chỉ nhẹ đi mười sáu lần. Gọi $s$ là phần nặng của giỏ thì $s=\tfrac14+\tfrac s{16}$, suy ra $s=\tfrac4{15}$. Cũng như thế, giỏ thứ nhất có $s=\tfrac12+\tfrac s4=\tfrac23$, giỏ thứ ba có $s=\tfrac1{16}+\tfrac s{256}=\tfrac{16}{255}$.
+
+![Hình 5. Chìa của bảng chia đôi trong vô số cái giỏ. Ba giỏ đầu giữ 2/3, 4/15 và 16/255 của một cân.](figs/05-vi.svg)
+
+Ba giỏ này cộng lại được $\tfrac{254}{255}$. Còn tất cả các giỏ?
+
+*Không quá một cân.* Hãy lấy ba giỏ đầu, hay một trăm giỏ đầu, và bốc ở mỗi giỏ một nắm hữu hạn nặng gần bằng cả giỏ. Gộp các nắm lại vẫn chỉ là hữu hạn chìa, nên không quá một cân. Mà *gần bằng* thì muốn sát đến đâu cũng được, nên chính các giỏ ấy cũng không quá một cân.
+
+*Không dưới một cân.* Một nghìn chìa đầu nặng gần một cân, và chúng nằm trong hữu hạn giỏ. Vậy các giỏ ấy ít nhất cũng nặng chừng đó. Lấy thêm chìa thì muốn gần một cân bao nhiêu cũng được.
+
+Vậy các giỏ có tổng bằng $1$. Lập luận này không dùng đến cách chia chìa vào giỏ, và nếu bắt đầu từ một phần số chìa thì cũng làm y như thế. Đó là điều luật thứ ba.
+
+Đi ngược lại cũng được. Nếu có người đem đến một xác suất cho mọi tập hợp phòng thì trong đó có con số cho từng phòng một, và ta treo con số ấy thành chì lên chìa. Tập hợp nào cũng là phép *hoặc* của các phòng trong đó, mà các phòng thì xếp được thành danh sách. Vậy theo điều luật thứ ba, xác suất của tập hợp là tổng số chì của nó. **Trên một danh sách, chỉ cần biết phần nặng của từng kết quả là biết hết**, và hỏi về tập hợp nào cũng được.
+
+::: {.verse}
+**Quả cân công bằng**
+
+| Chìa nào cũng nặng như nhau,
+| Nghìn chìa còn giữ, chìa sau rụng rời.
+| Bỏ chì cho nhẹ, than ôi,
+| Cộng đi cộng lại vẫn ngồi số 0.
+| Chìa hơn chìa kém cũng xong,
+| Treo bao nhiêu nữa, đinh trông vững vàng.
+| Vô vàn chìa nối thành hàng,
+| Gom chì vừa đúng, rõ ràng một cân.
 :::
 
-Trên chìa là số 70.214, và không ai nhận ra là nó bị thiếu.
+## Con đường đã đi
 
-"Thế này là ăn cắp đấy," Oliver nói.
+![Hình 6. Tấm bảng của ông Bodmur, từ cái đinh đến những cái giỏ.](figs/06-vi.svg)
 
-"Giữ lại thì mới là ăn cắp," Alice nói. Thế là hai anh em leo một trăm bốn mươi bậc khi còn chưa ăn sáng.
+Nửa đêm, có một vị khách rung chuông xin sữa. Đó là phòng $1$. Ông Bodmur bảo một lần thì chưa chứng tỏ điều gì, rồi đi hâm sữa.
 
-Bodmur đỡ chiếc chìa bằng cả hai tay. Một lúc lâu ông không nói nên lời. "Chưa có ai mang trả tôi chiếc nào," ông nói. "Mà cũng phải, từ mùa xuân đến giờ tôi có phát chiếc nào đâu." Ông ngồi xuống mép quầy, xỏ đôi giày đi bộ, và thắt nút hai lần. "Từ đây đến cái móc ấy xa lắm. Các cháu cứ tự nhiên như ở nhà. Tức là, trong chừng mực người chưa có phòng."
-
-Rồi ông xách đèn đi dọc tấm bảng và khuất sau góc nhà. Mười một phút sau họ vẫn còn nghe tiếng chân ông. Giáo sư ngồi xuống bậc thang dưới cùng và mở tờ báo.
-
-Ông khách ngồi trên cái ghế duy nhất. Ông dịch cái mũ sang bên một chút cho họ thấy mặt quầy. Trên quầy có bức thư của hội đồng, cạnh bức thư là một lọ cát mịn.
-
-## Một cân cát
-
-"*Kính gửi ông chủ khách sạn,*" Alice đọc. "*Mỗi chìa phải treo kèm một túi cát. Túi càng nặng thì chìa càng dễ được rút trúng. Tất cả các túi gộp lại nặng một cân, xin gửi kèm theo thư. Các túi phải nặng như nhau. Trân trọng.*"
-
-"Đúng là tấm bảng ở trạm hải quan," Oliver nói. "Không gì dưới không, và tất cả gộp lại nặng bằng một. Họ gửi luôn cả số một đến."
-
-Tấm bảng có móc không chạm vào tường. Nó treo trên trần bằng một sợi xích sắt, và trên xích có miếng đồng nhỏ: *Chịu được một cân. Hội đồng.*
-
-"Thế thì khó ở chỗ nào nhỉ?" Oliver nói. Cậu tìm thấy trong ngăn quầy một hộp túi giấy nhỏ. "Mình lấy cái thìa bé thôi."
-
-Mỗi chìa cậu cho một phần nghìn cân. Cái thìa ấy bé lắm. Alice treo túi, còn ông khách đếm, vì ông đã quen việc đếm. Mọi chuyện êm đẹp cho đến chiếc chìa số 1.000. Rồi Oliver vét vét trong lọ, và lọ đã hết. Chìa 1.001 treo ở đó mà chẳng có gì. Chìa sau nó cũng vậy, và tất cả những chìa khuất sau góc nhà cũng vậy.
-
-"Lấy thìa bé hơn," Oliver nói.
-
-"Một phần triệu ạ?" Alice hỏi. "Thì đến chìa thứ một triệu anh lại đứng vét lọ."
-
-Cậu nhìn dọc theo tấm bảng. Sau chìa thứ một triệu vẫn còn đúng bằng ấy chìa như bây giờ. Đó là cái khó chịu của nó.
-
-"Vậy thì cần thêm cát," cậu nói.
-
-![Hình 1. Các túi như nhau. Lọ đã cạn, mà tấm bảng còn chạy tiếp.](figs/6-alike.svg)
-
-Bác khuân vác xuống bến lấy cát. Nói cho đúng thì bác tung đồng xu, ra mặt ngửa bác mới đi, nên gần mười giờ mới có một bao cát đặt cạnh quầy. Lần này Oliver rộng rãi hẳn. Cậu cho mỗi chìa một phần trăm cân. Đến chìa thứ một trăm thì sợi xích căng như dây đàn. Đến chìa thứ một trăm lẻ một thì nó đứt.
-
-Tấm bảng chỉ rơi xuống chừng một gang tay rồi gác lên gờ gỗ trên tường. Nhưng tất cả các chìa đều nảy lên trên móc. Tiếng leng keng chạy dọc bức tường, vòng qua góc nhà, rồi chạy tiếp theo hành lang. Họ đứng im chờ nó dứt. Nó nhỏ dần. Bốn phút sau Oliver ngồi xuống bao cát.
-
-"Dây xích có hỏng gì đâu," bác khuân vác nói, và bác lấy răng uốn lại cái mắt xích. "Nó chịu được một cân. Trên đó viết rõ thế mà."
-
-## Một cảm giác quay về
-
-"Số không," ông khách nói từ trên ghế.
-
-Họ nhìn ông. Ông đã đặt cái mũ xuống sàn, và hai má ông đỏ lên.
-
-"Tất cả như nhau," ông nói. "Bác *biết ngay* là bác biết chuyện này mà. Nếu mỗi chìa được một chút gì đó, ít mấy cũng thế, thì đến một chìa nào đó sẽ hết sạch một cân, mà vẫn còn chìa. Vậy chỉ có thể là chẳng được gì. Mỗi chìa số không. Thế là công bằng, mà tấm bảng không rơi."
-
-"Và chẳng ai rút trúng chìa nào," Alice nói. "Vì tất cả gộp lại cũng là không."
-
-"Đúng thế," ông khách nói. "Bác mất mười một năm đấy. Số đêm nào bác cũng cho số không, và cô hải quan ghi bên cạnh một số ba. Như nhau cả, mà lại không có cuối, thì chịu. Không quá nặng thì quá nhẹ. *Lúc nào* cũng là một trong hai." Ông nhặt mũ lên, trông trẻ ra đến mười tuổi. "Bác mừng quá, hóa ra không phải tại cái ghế của bác."
-
-Bodmur từ sau góc nhà đi ra. Ông nhìn tấm bảng, nhìn sợi xích, nhìn bao cát. Ông không hỏi gì. Ông đã nghĩ về chuyện này từ mùa xuân.
-
-"Vậy là không thể được," ông nói, và ngồi xuống bậc cuối của cái thang. "Ý tôi là điều hội đồng muốn ấy. Không phải tại tôi."
-
-"Không phải tại bác đâu ạ," Alice nói. "Họ muốn các túi như nhau, lại muốn tất cả là một. Khách sạn bốn trăm phòng thì được cả hai. Bác nhiều phòng quá."
-
-"Hành lang ấy rẻ lắm," Bodmur khẽ nói.
-
-## Mỗi lần nửa chỗ còn lại
-
-"Thì đừng cho như nhau nữa," Oliver nói. Cậu trút các túi vào lọ cho đến khi đủ lại một cân. "Chìa đầu một nửa. Chìa thứ hai một nửa chỗ còn lại. Rồi lại một nửa của chỗ ấy. Kiểu này anh rành, mình làm với hơi nước rồi."
-
-Cái lọ không cạn. Nhìn nó cũng thấy thích. Sau ba chìa trong lọ còn một phần tám, sau mười chìa còn một phần nghìn, và chìa sau lúc nào cũng còn phần. Một nửa, một phần tư, một phần tám, cứ thế, gộp lại là một. Sợi xích không đứt.
-
-Bodmur đã đứng dậy khỏi cái thang. "Chìa nào cũng có phần," ông nói. "Chìa *nào* cũng có." Ông cầm bút chì đi dọc tấm bảng và tính từ móc này sang móc kia. Đến chìa 20 thì ông dừng.
-
-"Một phần triệu," ông nói.
-
-"Nhưng vẫn có mà bác," Oliver nói.
-
-"Một phần một triệu không trăm bốn mươi tám nghìn năm trăm bảy mươi sáu," Bodmur nói. "Còn phòng 412." Ông viết một hồi lâu lên mặt gỗ. "Là một số có một trăm hai mươi lăm chữ số. Một phần của chừng ấy." Ông gài bút lên tai, và cái bút rơi xuống. "Sáng nào nó cũng tự dọn giường, các cháu biết đấy."
-
-Không ai nói gì. Năm chìa đầu giữ gần trọn một cân. Sau chúng là một hàng túi giấy dài vô tận, trong mỗi túi còn một chút bụi.
-
-"Không nên giảm nhanh thế," cuối cùng Oliver nói. "Cứ chia đôi thì tham quá. Để anh giảm từ từ. Chìa đầu một nửa, chìa thứ hai một phần ba, chìa thứ ba một phần tư, rồi một phần năm. *Thế này* cũng nhỏ dần chứ."
-
-Giờ đến lượt bạn, trước khi bác khuân vác lại phải uốn xích. Treo được bao nhiêu túi như thế?
-
-## Phần ở lại trong lọ
-
-Đến túi thứ ba thì xích đứt. Một nửa với một phần ba là năm phần sáu, vậy chỉ còn trống một phần sáu, mà một phần tư thì hơn thế. Tiếng leng keng chạy vòng qua góc nhà. Lần này họ không chờ nó dứt nữa.
-
-"Dãy số hay thế mà," Oliver nói. Cậu tiếc thật lòng. "Một nửa, một phần ba, một phần tư, một phần năm. Nó giảm chậm rãi, êm ơi là êm."
-
-Cả buổi sáng Euclid không hề ngó đến mấy chiếc chìa. Nó ngồi bên cái lọ, mũi kề miệng lọ, và nhìn cát.
-
-Alice nhìn theo nó.
-
-"Dãy của anh đúng đấy," cô nói chậm rãi. "Chỉ là đặt nhầm chỗ. Mình cứ hỏi treo gì lên *chìa*. Hãy hỏi cái gì ở lại trong *lọ* cơ."
-
-"Thế cái gì nên ở lại?"
-
-"Sau chìa đầu, một nửa. Sau chìa thứ hai, một phần ba. Sau chìa thứ ba, một phần tư. Dãy của anh đấy, anh Oliver. Nó không bao giờ về đến không, nên ai cũng có phần. Mà nó nhỏ hơn bất cứ số nào anh nghĩ ra. Vậy rốt cuộc chẳng thừa gì, và các túi giữ trọn một cân."
-
-Cô đổ đầy lọ rồi bắt đầu. Sau chìa đầu phải còn một nửa, vậy chìa ấy được một nửa. Rồi phải còn một phần ba.
-
-"Từ một nửa xuống một phần ba," Oliver nói. "Chìa thứ hai được một phần sáu."
-
-"Từ một phần ba xuống một phần tư."
-
-"Một phần mười hai. Rồi một phần hai mươi. Rồi một phần ba mươi." Cậu ngừng lại. "Một nhân hai. Hai nhân ba. Ba nhân bốn. Bốn nhân năm. Alice ơi, là số trên chìa này nhân với số trên chìa kế nó!"
-
-![Hình 2. Cái lọ sau mỗi chìa. Còn lại một nửa, rồi một phần ba, rồi một phần tư. Túi được phần chênh ở giữa.](figs/6-jar.svg)
-
-Họ treo đến chìa số 9. Trong lọ còn một phần mười.
-
-"Chỗ này là của tất cả các chìa kia," Alice nói. "Chìa 10 và mọi chìa sau nó. Với cách chia đôi thì chúng chỉ được chừng một phần năm trăm."
-
-Sợi xích kêu khẽ một tiếng, và không đứt.
-
-## Bốn trăm sáu mươi sáu năm
-
-Bodmur cầm bút chì đi dọc tấm bảng. Lần này ông không dừng ở chìa 20. Chỗ ấy là một phần 420. Họ nghe ông lẩm nhẩm sau góc nhà. Rồi im lặng rất lâu.
-
-"Bốn trăm mười hai nhân bốn trăm mười ba," ông nói khi quay lại. "Một trăm bảy mươi nghìn một trăm năm mươi sáu. Mỗi đêm tôi có một khách, thì phòng 412 cứ khoảng bốn trăm sáu mươi sáu năm lại có một người."
-
-"Cháu tiếc quá," Alice nói.
-
-"Sao lại tiếc?" Bodmur nói. Trông ông như vừa được ai bảo là *thứ Năm*. "Vậy là *có ngày*. Tôi sẽ mở cửa sổ phòng ấy cho thoáng."
-
-![Hình 3. Cùng một cân, chia hai cách: ở trên chia đôi mãi, ở dưới theo dãy của Alice. Ở dưới còn thấy được các phòng xa.](figs/6-two.svg)
-
-Ông lấy một tờ giấy mới viết thư cho hội đồng. *Không thể cho các túi nặng như nhau. Nếu mỗi túi có nặng chút gì đó thì xích đứt. Nếu mỗi túi chẳng nặng gì thì không ai có giường. Điều này suy ra từ ba điều luật của chính quý vị, xin gửi kèm theo thư.* Ông đọc to hai lần. Lần thứ hai ông đọc cho ông khách nghe, và ông khách gật đầu ở mỗi dấu chấm.
-
-"Giờ thì tôi lại phát chìa được rồi," ông nói. "Ai muốn có chìa thì rút thăm. Chìa nhẹ thì hiếm khi ra, chìa nặng thì hay ra. Ai cũng tự tính được. Còn thích hay không thì tùy."
-
-"Vậy bọn cháu rút luôn ạ," Oliver nói và chìa tay ra.
-
-Bodmur ngạc nhiên nhìn cậu.
-
-"Nhưng hôm nay là thứ Bảy," ông nói. "Chủ nhật mới rút. Khi ấm nước hát."
+Trên giá bên bếp có một cái ấm, giờ này đã nguội. Tối nào ấm cũng reo vào một lúc nào đó giữa tám giờ và chín giờ, trước tiếng cồng, và trong khách sạn không ai nói trước được là lúc nào. Oliver nhìn cái ấm và nghĩ đến tất cả các khoảnh khắc của nó. Cậu vẫn còn thừa ít chì. Một khoảnh khắc thì phải đeo bao nhiêu chì?
 
 ## Bí mật toán học
 
-Đây là danh sách những điều có thể xảy ra, $\omega_1, \omega_2, \omega_3, \ldots$ Danh sách có thể hữu hạn, có thể dài mãi, nhưng phải là một *danh sách*. Hãy treo lên mỗi điều một trọng lượng $p(\omega)$, với hai điều kiện:
+> Cho $\Omega$ là một tập hợp mà các phần tử xếp được thành danh sách, hữu hạn hay vô hạn. Cho mỗi kết quả $\omega$ một trọng số $p(\omega)\ge0$ sao cho
+>
+> $$\sum_{\omega\in\Omega}p(\omega)=1 .$$
+>
+> Với mỗi tập hợp $A\subseteq\Omega$, đặt
+>
+> $$\mathbb P(A)=\sum_{\omega\in A}p(\omega).$$
+>
+> Khi đó $\mathbb P$ thỏa mãn ba điều luật, và tập hợp $A$ nào cũng là một biến cố. Đây là một **không gian xác suất rời rạc**. Mọi xác suất trên tất cả các tập con của $\Omega$ đều do các trọng số như thế mà ra, với $p(\omega)=\mathbb P(\{\omega\})$.
+>
+> Cộng theo thứ tự nào cũng được, vì không trọng số nào dưới $0$: tổng trên $A$ là số nhỏ nhất không bé hơn tổng của bất kỳ phần hữu hạn nào của $A$.
+>
+> **Không có cách chọn công bằng.** Nếu $\Omega$ vô hạn thì các trọng số không thể bằng nhau hết. Nếu cùng bằng $0$ thì tổng là $0$. Nếu cùng bằng $c>0$ thì chỉ cần hơn $\dfrac1c$ kết quả là đã nặng hơn $1$.
+>
+> **Hai ví dụ** trên $1,2,3,\dots$:
+>
+> $$\sum_{n=1}^{\infty}\frac1{2^n}=1,\qquad \sum_{n=1}^{\infty}\frac1{n(n+1)}=1 .$$
 
-$$p(\omega) \ge 0 \qquad \text{và} \qquad \sum_{\omega} p(\omega) = 1.$$
+Cách đọc các ký hiệu: $\omega$ là chữ ô-mê-ga nhỏ của tiếng Hy Lạp, chỉ một kết quả, còn $\Omega$ là tập hợp mọi kết quả. Dấu tổng có $\omega\in A$ bên dưới nghĩa là cộng trên các kết quả thuộc $A$, theo thứ tự nào cũng được. Phần nặng của một kết quả trong sách gọi là **trọng số**. *Rời rạc* nghĩa là gồm từng mảnh tách nhau, đếm được lần lượt, chứ không có ý chê là lộn xộn.
 
-Khi ấy câu hỏi nào về kết quả cũng có một xác suất. Ta lấy những túi thuộc về câu hỏi ấy rồi cân chung:
+## Sổ tay của Alice
 
-$$P(A) = \sum_{\omega \in A} p(\omega).$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Phần nặng | Chì đeo trên chìa, gộp lại một cân | Tả mọi xác suất trên một danh sách |
+| Không chọn đều được | Cái đinh và chìa số 1001 | Hỏi lại khi có người nói *một số bất kỳ* |
+| Phần còn lại ở xa | Hai tấm bảng từ phòng 10 trở đi | Biết phía xa còn nặng bao nhiêu |
+| Thứ tự tùy ý | Nhặt chìa trên sàn | Cộng theo cách nào tiện nhất |
+| Những cái giỏ | Phòng lẻ, rồi 2, 6, 10 | Thấy vì sao điều luật thứ ba đúng |
 
-Cả ba điều luật trên tường tự khắc đúng, và trên một danh sách thì không có cách nào khác. Đây gọi là **không gian xác suất rời rạc**. Cân các túi theo thứ tự nào cũng được, vì không trọng lượng nào dưới không.
+## Thử nghĩ xem
 
-Trên một danh sách vô hạn, các trọng lượng **không thể bằng nhau cả**. Nếu mỗi trọng lượng là $c > 0$ thì hơn $1/c$ túi gộp lại đã nặng hơn một. Nếu $c = 0$ thì tất cả gộp lại bằng không. Không có trường hợp thứ ba.
+1. Với bảng chậm, xác suất để chuông reo từ một trong các phòng $5$ đến $9$ là bao nhiêu?
+2. Có người muốn treo $\tfrac c{3^n}$ lên các phòng $n=1,2,3,\dots$, tức là cục sau nặng bằng một phần ba cục trước. Số $c$ nào làm cho tất cả vừa đúng một cân?
+3. Oliver nói: *Tôi chọn một số từ $1$ đến một nghìn, số nào cũng như nhau, rồi từ $1$ đến một triệu, rồi cao hơn mãi. Cuối cùng tôi có cách chọn công bằng giữa tất cả các số.* Xác suất của số $7$ thay đổi ra sao?
 
-Với các trọng lượng của Alice, tổng gấp lại như một chiếc ống nhòm, vì chìa này để lại bao nhiêu thì chìa sau gặp đúng bấy nhiêu:
-
-$$p(n) = \frac{1}{n} - \frac{1}{n+1} = \frac{1}{n(n+1)}, \qquad p(1) + \cdots + p(n) = 1 - \frac{1}{n+1}.$$
-
-Tổng tiến tới một, vậy các trọng lượng này dùng được. Và xác suất rút trúng chìa 10 hay một chìa sau nó chính là phần còn trong lọ sau chín chìa, $\frac1{10}$.
-
-| chìa | 1 | 2 | 3 | 4 | 20 | 412 |
-| --- | --- | --- | --- | --- | --- | --- |
-| chia đôi, một phần | 2 | 4 | 8 | 16 | 1.048.576 | 125 chữ số |
-| Alice, một phần | 2 | 6 | 12 | 20 | 420 | 170.156 |
-
-::: verse
-| Chìa nào cũng một thìa con,
-| đến chìa một nghìn chẳng còn hạt chi.
-| Thay thìa nhỏ xíu, xúc đi,
-| đến chìa một triệu lại thì nhẵn không.
-|
-| Cho không mỗi chiếc, nhẹ bông,
-| trẻ già như một, chí công xiết bao!
-| Đem cân cả đám xem sao,
-| kim không nhúc nhích. Chuyện nào lạ đâu.
-
-*Ông khách viết vào mặt sau tờ khai cũ của mình. Giữa các lời phê còn rất nhiều chỗ trống.*
+::: {.answers}
+**Lời giải.** 1. Từ phòng $5$ trở đi là $\tfrac15$, từ phòng $10$ trở đi là $\tfrac1{10}$. Vậy các phòng ở giữa có $\tfrac15-\tfrac1{10}=\tfrac1{10}$. 2. $\tfrac13+\tfrac19+\tfrac1{27}+\cdots=\tfrac12$. Để thấy điều đó, hãy cắt dải giấy làm ba phần bằng nhau. Một phần cho phòng $1$, một phần để riêng, phần thứ ba lại cắt làm ba. Trong đó một phần cho phòng $2$, một phần để riêng, phần thứ ba cắt tiếp, cứ thế mãi. Lần nào các phòng cũng được đúng bằng phần để riêng, và cuối cùng dải giấy được chia hết. Vậy các phòng có một nửa, và $c=2$. 3. Xác suất ấy là $\tfrac1{1000}$, rồi một phần triệu, và chạy tới $0$. Số nào cũng thế. Rốt cuộc mọi số có xác suất $0$, và tổng là $0$ chứ không phải $1$. Lần chọn nào cũng công bằng, nhưng chúng không chạy tới một cách chọn nào cả.
 :::
 
-## Thử tại nhà: một bát gạo
+## Ghi chú lịch sử
 
-Đặt một bát gạo lên bàn và gọi nó là "một". Xếp một hàng đĩa nhỏ bên cạnh. Đĩa đầu được một nửa chỗ gạo, đĩa thứ hai được một nửa chỗ còn lại, cứ thế. Sau mấy đĩa thì bạn phải đếm từng hạt?
+**Một ví dụ không được công bố.** Khách sạn có vô hạn phòng xuất hiện trong các bài giảng của David Hilbert mùa đông 1924 đến 1925. Nếu khách sạn đã kín mà có khách mới đến, mỗi vị khách cũ chuyển sang phòng kế tiếp. Hilbert không công bố các bài giảng ấy, và với ông khách sạn chỉ là một ví dụ. Nhờ một cuốn sách của George Gamow in năm 1947 mà nhiều người biết đến nó. Nhà sử học Helge Kragh thoạt đầu tưởng Gamow là người nghĩ ra. Ông đã sửa lại điều này khi các bài giảng của Hilbert được in năm 2013. Khách sạn của ông Bodmur cùng một loại với khách sạn ấy, và các chìa khóa cho thấy một khách sạn như vậy không thể chia đều chuyện gọi sữa.
 
-Giờ làm theo kiểu Alice, và chỉ nhìn phần còn trong bát: một nửa, một phần ba, một phần tư, một phần năm. Lần này bạn đi được bao xa? Với gạo thật thì hàng nào rồi cũng hết, vì khó mà chẻ đôi một hạt gạo. Nhưng có một hàng hết muộn hơn nhiều.
+*Nguồn: Helge Kragh, "The True (?) Story of Hilbert's Infinite Hotel", arXiv 1403.0059.*
 
-::: {.play #heavy-board}
-![](figs/play-still.svg)
+**Những trang đầu bị bẩn.** Năm 1881, nhà thiên văn Simon Newcomb viết một bài ngắn hai trang. Trong các cuốn bảng logarit, những trang đầu bẩn và sờn hơn những trang cuối, vậy là người ta tra các số bắt đầu bằng chữ số nhỏ nhiều hơn. Năm 1938, nhà vật lý Frank Benford cũng thấy như thế, và ông kiểm tra trên khoảng $20\,000$ số lấy từ hai mươi lĩnh vực. Ông không nhắc đến Newcomb. Vậy những con số lấy từ đời thật cũng không chia đều theo chữ số đầu tiên.
 
-**Tấm bảng nặng.** Có người đã chọn quy tắc cho các túi. Bạn chọn túi đầu nặng bao nhiêu, rồi các túi sau cứ thế theo. Tất cả gộp lại phải đúng một cân: thiếu thì không biết ai được giường, thừa thì xích đứt. Ở vòng cuối không có số nào đúng. *Trên giấy: mỗi túi nặng bằng một phần ba túi trước. Nếu túi đầu nặng một nửa thì sợi xích phải chịu bao nhiêu? Vậy túi đầu được nặng bao nhiêu?*
-:::
-
-## Câu đố
-
-1. Bodmur treo các túi theo kiểu chia đôi: một nửa, một phần tư, một phần tám, cứ thế. Xác suất để khách được phòng có số chia hết cho ba là bao nhiêu?
-2. Một chủ khách sạn khác muốn mỗi túi nặng bằng một phần ba túi trước. Túi đầu phải nặng bao nhiêu?
-3. Mỗi tối Bodmur phải tháo khỏi vòng bao nhiêu chìa để với xác suất 0,99, chiếc chìa cần tìm nằm trong số đó? Hãy tính cho kiểu chia đôi, rồi cho các trọng lượng của Alice.
-
-::: answers
-**1.** Các chìa 3, 6, 9, cứ thế, có 1/8, 1/64, 1/512, cứ thế. Mỗi số bằng một phần tám số trước, và gộp lại là 1/7. **2.** Hai phần ba. Sau túi đầu là một phần ba của nó, rồi một phần chín của nó, cứ thế, và tất cả gộp lại bằng một lần rưỡi túi đầu. **3.** Chia đôi thì bảy chìa là đủ, vì còn lại 1/128. Với các trọng lượng của Alice thì ông cần 99 chìa, vì sau đó còn lại 1/100. Đó là cái giá cho phòng 412.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Cát có hạt. Trong một cái lọ thật, đến một chìa nào đó sẽ còn chưa đầy một hạt, và thế là hết. Cân cát trong truyện thì chia mãi được, như một con số.
-
-Bốn trăm sáu mươi sáu năm là số trung bình chứ không phải ngày hẹn. Phòng 412 có thể có khách ngay ngày mai. Mà sau bốn trăm sáu mươi sáu năm trống, nó cũng chẳng gần một vị khách thêm đêm nào.
-
-Còn chuyện các trọng lượng không thể bằng nhau thì chỉ đúng với một *danh sách*. Có những thứ không xếp thành danh sách được, như mọi khoảnh khắc từ tám giờ đến chín giờ. Ở đó từng cái một có thể nặng bằng không, mà gộp lại vẫn thành một. Ông khách chưa biết điều này. Ta đừng đánh thức ông.
-
-## Trên bến tàu
-
-Ngoài kia sương lại xuống, và đã quá tám giờ. Không có chìa thì không có phòng. Nhưng gian sảnh thì không phải là phòng, và bao cát thì không phải là giường. Bodmur nghĩ rất lâu, rồi ông tin chắc rằng thế này không phải là ngoại lệ. Ông mang bao cát đến, cùng một ôm khăn tắm.
-
-Giáo sư bảo ông từng ngủ ở những chỗ tệ hơn, có lần trên bục giảng. Ông khách vẫn ngồi trên ghế của mình. Đèn chưa tắt ông đã ngủ.
-
-Gian sảnh nằm sâu trong nhà, và tiếng cồng đi qua ba lần cửa, nghe rất khẽ. Euclid đã chui vào cái lọ rỗng. Nó lấp vừa khít cái lọ.
-
-"Ấm nước hát nghĩa là sao ạ?" Alice hỏi vào bóng tối.
-
-"Nó ở trong bếp," giọng Bodmur nói từ phía quầy. "Nó hát vào khoảng giữa tám giờ và chín giờ. Ai nói trước được là khoảnh khắc nào thì khỏi phải rút thăm. Người ấy được căn phòng nhìn ra cảnh đẹp."
-
-Oliver ngồi bật dậy trên bao cát. "*Đúng* khoảnh khắc ấy ạ?"
-
-"Đúng khoảnh khắc ấy."
-
-"Thế bao lâu thì có người được ạ?"
-
-Im lặng một lúc. Xa tít sau góc nhà, vẫn còn một chiếc chìa đang đung đưa.
-
-"Ba mươi năm nay," Bodmur nói, "chưa có ai."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Khách sạn chỉ là một ví dụ**
-
-Mùa đông năm 1924 sang 1925, David Hilbert kể cho sinh viên ở Göttingen nghe về một khách sạn có vô hạn phòng, và phòng nào cũng có khách. Một người khách mới đến. Người quản lý mời mỗi khách chuyển sang phòng mang số kế tiếp, thế là phòng đầu tiên trống. Với Hilbert đó chỉ là một ví dụ, và ông không đăng nó ở đâu. Nó được biết đến năm 1947, khi nhà vật lý George Gamow đưa vào một cuốn sách. Về sau không ai dám chắc Hilbert có từng nói thế không. Nhà sử học Helge Kragh lúc đầu viết rằng nó là của Gamow. Rồi các bài giảng được in ra, và Kragh rút lại điều ấy trong một bài báo sau.
-
-*Nguồn: Helge Kragh, "The True (?) Story of Hilbert's Infinite Hotel", 2014, arXiv:1403.0059.*
-:::
-
-::: card
-**Định lý này của ai? · Những trang đầu bị bẩn**
-
-Khi chưa có máy tính bỏ túi, người ta tra số trong bảng lôgarit. Năm 1881, nhà thiên văn Simon Newcomb nhận thấy những trang đầu của các cuốn ấy bẩn hơn những trang cuối. Vậy là các số bắt đầu bằng 1 được tra nhiều hơn. Ông viết hai trang về chuyện đó, rồi chúng bị quên. Năm 1938, nhà vật lý Frank Benford thấy đúng điều ấy trên những trang sách cùng loại. Ông gom khoảng 20.000 con số từ hai mươi lĩnh vực và tìm ra trọng lượng của chín chữ số đầu. Chúng không bằng nhau: chữ số 1 được khoảng 0,30, còn chữ số 9 chưa được 0,05. Ngày nay nó gọi là luật Benford. Benford không nhắc đến Newcomb.
-
-*Nguồn: T. A. Mir và M. Ausloos, "Benford's law: a 'sleeping beauty' sleeping in the dirty pages of logarithmic tables", 2017, arXiv:1702.00554.*
-:::
-
-::: links
-**Truyện sau:** 1.7, *Một khoảnh khắc không nặng gì*, nơi một ấm nước hát lên vào một khoảnh khắc nào đó, dù chẳng khoảnh khắc nào có cơ hội.
-
-**Quay lại:** N1 4.3, *Hóa đơn của nhà hàng xóm*. Ở đó tổng cũng gấp lại y như thế này, và cuối cùng chỉ còn mảnh đầu với mảnh cuối.
-
-**Bưu thiếp từ ga C9** (Mật mã học): *"Alice thân mến, ở đây mọi chìa đều phải nặng đúng bằng nhau. Làm được, vì chúng tôi chỉ có hữu hạn chìa. Có bao nhiêu thì chúng tôi xin không nói."*
-
-**Trong Math3 Handbook:** P1, mục 1.6, định nghĩa `def:discrete-probability-space`, ví dụ `ex:ps-discrete-worked` và cạm bẫy `pit:ps-weights-not-density`.
-:::
+*Nguồn: Tariq Ahmad Mir và Marcel Ausloos, "Benford's law: a 'sleeping beauty' sleeping in the dirty pages of logarithmic tables", arXiv 1702.00554.*

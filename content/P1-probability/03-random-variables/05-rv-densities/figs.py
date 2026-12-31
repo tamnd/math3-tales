@@ -1,64 +1,175 @@
-"""The pictures of P1 3.5: one pat on three slices, three boards at the gate, the density of the mail boat, and the play."""
-from kit import BLUE, INK, RED, WOOD, arrow, line, person, save, text
-from sums import thick
+"""The eight pictures of P1 3.5, drawn from the density of the mail boat, the lamp ship and Cantor's curve."""
+from sheet import BLUE, GREY, INK, PALE, SAND, Plane, Sheet, both
+from sums import BOOK, F, cantor, f, middle
 
-BUTTER, BREAD, CRUST, WALL, GREY = '#f5cf5b', '#ead2a4', '#a9773c', '#e6d8bd', '#8b8f98'
-MASTER = ('sorrel', dict(coat='#2b3a4a', hair='#9a9a9a'))
-
-
-def slice_(x, y, w, h=34):
-    """A slice of bread seen from the side; (x, y) is the left end of its upper edge."""
-    holes = ''.join(f'<ellipse cx="{x+u:.0f}" cy="{y+v}" rx="4" ry="2.6" fill="#d6b67c"/>' for u, v in ((q, 12 + 9 * (i % 2)) for i, q in enumerate(range(16, int(w) - 8, 24))))
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="9" fill="{BREAD}" stroke="{CRUST}" stroke-width="3"/>{holes}'
-
-
-def block(x, y, w, h):
-    return f'<rect x="{x}" y="{y-h:.1f}" width="{w}" height="{h:.1f}" fill="{BUTTER}" stroke="{INK}" stroke-width="1.8"/>'
-
-
-def bump(x, y, w, high):
-    """Butter with the shape of the density of the mail boat."""
-    pts = [(x + w * k / 60, y - high * float(thick((k - 30) / 60)) / 1.5) for k in range(61)]
-    return 'M' + ' L'.join(f'{a:.1f} {b:.1f}' for a, b in pts)
-
-
-def knife(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 0 L-6 -10 V-58 H5 V0 Z" fill="#dfe3e6" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/><rect x="-7" y="-92" width="13" height="36" rx="5" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/></g>'
+JAM, TICKS = '#b8324f', ((-.5, '3.40'), (-.25, '3.55'), (0, '4.10'), (.25, '4.25'), (.5, '4.40'))
+TEXT = {
+    'en': dict(
+        hour='chance for each hour', minute='for each minute', day='for each day', book='the harbour book', model="Alice's model", area='area = chance', line='a line: area 0', chance='chance of the piece', per='for each hour', whole='area 1',
+        thick='thickness f', jam='jam so far, F', lump='weight 1/4, no width', layer='area 3/4', high='height 1/4 for each hour', level='level', h='.',
+        road=[('Heaps', 'finer and finer'), ('Loaf and jam', 'one jar is 1'), ('Density f', 'chance for each hour'), ('Area', 'chance of an interval'), ('F', 'its slope is f'), ('Lumps', 'no density')],
+        titles=['A hill over the hour from 3.40 to 4.40 with the height 1.5 at 4.10, and four boxes with the heights 0.625, 1.375, 1.375 and 0.625',
+                'The hill with a dark area from 4.10 to 4.25, and a thin upright line at 3.55', 'Three pieces around 4.10 of 30, 12 and 6 minutes, with their chances and their heights',
+                'The same hill three times. The top is 1.5 for each hour, 0.025 for each minute, 36 for each day', 'Above the hill, below the distribution function from 0 to 1. It is steepest at 4.10',
+                'An upright arrow at 4.10 with the weight 1/4, and a low even layer from 4.10 to 7.10 with the height 1/4 and the area 3/4', "Cantor's curve from 0 to 1 with level pieces at 1/2, 1/4, 3/4 and smaller ones", 'Six steps: heaps, loaf and jam, density, area, F, lumps']),
+    'vi': dict(
+        hour='xác suất trên mỗi giờ', minute='trên mỗi phút', day='trên mỗi ngày', book='sổ của cảng', model='mô hình của Alice', area='diện tích = xác suất', line='một vạch: diện tích 0', chance='xác suất của khúc', per='trên mỗi giờ', whole='diện tích 1',
+        thick='độ dày f', jam='số mứt đến lúc ấy, F', lump='nặng 1/4, không có bề rộng', layer='diện tích 3/4', high='cao 1/4 trên mỗi giờ', level='nằm ngang', h='h',
+        road=[('Các đống', 'nhỏ dần mãi'), ('Bánh và mứt', 'một hũ là 1'), ('Hàm mật độ f', 'xác suất trên mỗi giờ'), ('Diện tích', 'xác suất của khoảng'), ('F', 'có độ dốc là f'), ('Cục mứt', 'không có mật độ')],
+        titles=['Đường cong trên quãng từ 3 giờ 40 đến 4 giờ 40, cao 1,5 tại 4 giờ 10, và bốn hình chữ nhật cao 0,625, 1,375, 1,375 và 0,625',
+                'Đường cong với phần diện tích đậm từ 4 giờ 10 đến 4 giờ 25, và một vạch đứng mảnh tại 3 giờ 55', 'Ba khúc quanh 4 giờ 10 dài 30, 12 và 6 phút, kèm xác suất và độ cao',
+                'Cùng một đường cong ba lần. Đỉnh cao 1,5 trên mỗi giờ, 0,025 trên mỗi phút, 36 trên mỗi ngày', 'Phía trên là độ dày, phía dưới là hàm phân phối từ 0 đến 1, dốc nhất tại 4 giờ 10',
+                'Một mũi tên đứng tại 4 giờ 10, ghi nặng 1/4, và một lớp thấp phẳng từ 4 giờ 10 đến 7 giờ 10, cao 1/4, diện tích 3/4', 'Đường cong của Cantor từ 0 đến 1, có các đoạn nằm ngang ở 1/2, 1/4, 3/4 và những đoạn ngắn hơn', 'Sáu bước: các đống, bánh và mứt, hàm mật độ, diện tích, F, cục mứt']),
+}
 
 
-if __name__ == '__main__':
-    # ---- 1: one pat on three slices; every pat has the area 5400
-    b = [f'<rect width="720" height="440" fill="{WALL}"/>', '<rect y="396" width="720" height="44" fill="#b9a57d"/>', line(0, 396, 720, 396, INK, 2)]
-    b += [slice_(170, 90, 450), block(170, 90, 450, 12), slice_(170, 224, 72), block(170, 224, 72, 75), slice_(170, 346, 300)]
-    b += [f'<path d="{bump(170, 346, 300, 27)} Z" fill="{BUTTER}" stroke="{INK}" stroke-width="1.8"/>']
-    b += [*(block(56, y, 60, 60) for y in (112, 246, 372)), *(arrow(128, y, 158, y, INK, 2.6, 8) for y in (84, 218, 344))]
-    b += [knife(320, 322, .72), knife(454, 338, .72)]
-    b += [f'<path d="M{x} {y0} V{y1}" stroke="{RED}" stroke-width="3"/><path d="M{x-6} {y0} h12 M{x-6} {y1} h12" stroke="{RED}" stroke-width="3"/>' for x, y0, y1 in ((640, 78, 90), (262, 149, 224))]
-    b += [person('oliver', 660, 424, 1.05, -1, 50), person('alice', 556, 424, 1.05, -1, 30)]
-    save('5-butter.svg', 720, 440, b, 'Three slices of bread with the same amount of butter: on the long slice it lies thin, on the short one it stands high, and on the third one it is thick in the middle and thin at the ends, where two knives prick into it')
+def hill(p, a=-.5, b=.5, n=80):
+    return [p(a + (b - a) * i / n, float(f(a + (b - a) * i / n))) for i in range(n + 1)]
 
-    # ---- 2: the three boards
-    b = ['<rect width="720" height="400" fill="#e4ebec"/>', '<rect y="350" width="720" height="50" fill="#b9a57d"/>', line(0, 350, 720, 350, INK, 2)]
-    b += [*(f'<rect x="{x}" y="60" width="18" height="290" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>' for x in (20, 350, 682)), *(f'<rect x="10" y="{y}" width="700" height="16" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>' for y in (84, 236))]
-    for x, big, small in ((130, '1½', '/ h'), (360, '1/40', '/ min'), (590, '36', '/ 24 h')):
-        b += [line(x - 40, 92, x - 40, 120, INK, 2), line(x + 40, 92, x + 40, 120, INK, 2), f'<rect x="{x-86}" y="118" width="172" height="96" rx="6" fill="#3f4a44" stroke="{INK}" stroke-width="3"/>', text(x, 168, big, 44, '#fff'), text(x, 201, small, 24, BUTTER)]
-    b += [person('oliver', 110, 372, 1.05, 1, 40), person('alice', 200, 372, 1.05, 1, 50), person(MASTER, 520, 372, 1.12, -1, 55), f'<rect x="478" y="204" width="8" height="66" rx="1" transform="rotate(14 482 268)" fill="#d3a93f" stroke="{INK}" stroke-width="1.4"/>']
-    save('5-boards.svg', 720, 400, b, 'Three boards hang at the gate of the harbour: one and a half per hour, one fortieth per minute, thirty-six per day; the harbour master holds up her ruler')
 
-    # ---- 3: the density
-    def X(x): return 380 + 460 * x
-    def Y(v): return 330 - 170 * v
-    curve = 'M' + ' L'.join(f'{X(k/80):.1f} {Y(float(thick(k/80))):.1f}' for k in range(-40, 41))
-    strip = f'M{X(-.1)} {Y(0)} ' + ' '.join(f'L{X(k/80):.1f} {Y(float(thick(k/80))):.1f}' for k in range(-8, 9)) + f' L{X(.1)} {Y(0)} Z'
-    b = ['<rect width="720" height="400" fill="#faf8f3"/>', f'<path d="{curve} Z" fill="{BUTTER}" opacity=".45"/>', f'<path d="{strip}" fill="{BUTTER}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [arrow(70, 330, 700, 330, INK, 2, 9), arrow(100, 350, 100, 40, INK, 2, 9), text(124, 52, 'f(x)', 20, INK, 'start', ' font-style="italic"'), text(694, 356, 'x', 20, INK, extra=' font-style="italic"')]
-    b += [line(94, Y(v), 106, Y(v), INK, 2) + text(86, Y(v) + 6, s, 18, INK, 'end') for v, s in ((.5, '½'), (1, '1'), (1.5, '1½'))]
-    b += [line(106, Y(1.5), X(0), Y(1.5), BLUE, 1.6, ' stroke-dasharray="5 5"'), line(74, 330, X(-.5), 330, RED, 4.5), f'<path d="{curve}" fill="none" stroke="{RED}" stroke-width="4.5"/>', line(X(.5), 330, 686, 330, RED, 4.5)]
-    b += [line(X(v), 324, X(v), 336, INK, 2) + text(X(v), 356, s, 18, INK) + text(X(v), 380, c, 15, GREY) for v, s, c in ((-.5, '−½', '3.40'), (0, '0', '4.10'), (.5, '½', '4.40'))]
-    b += [f'<circle cx="{X(0)}" cy="{Y(1.5)}" r="6" fill="{RED}"/>', arrow(X(-.1), 306, X(.1), 306, INK, 2, 7), arrow(X(.1), 306, X(-.1), 306, INK, 2, 7), text(X(0), 296, '12 min', 16, INK)]
-    save('5-density.svg', 720, 400, b, 'The density of the mail boat: nought until half an hour early, a hill with the height one and a half at ten past four, nought again from half an hour late; a narrow strip of twelve minutes around ten past four is darker')
+def loaf(s, p, y0, marks, t, left=-.62, right=.62, size=15):
+    """Axes with the loaf below the line. marks are pairs of a height and its words."""
+    for h, w in marks:
+        s.line(*p(left, h), *p(right, h), PALE, 1)
+        s.text(p(left, 0)[0] - 8, p(0, h)[1] + 5, w, at='end', size=size)
+    a, b = p(-.5, 0)[0], p(.5, 0)[0]
+    s.rect(a - 4, y0, b - a + 8, 16, SAND, INK, 1.3, 7)
+    s.arrow(*p(left, 0), *p(left, 1.72), GREY, 1.5, head=8)
+    s.line(*p(left, 0), *p(right, 0), GREY, 1.5)
+    for x, w in TICKS:
+        s.text(p(x, 0)[0], y0 + 36, w.replace('.', t['h']), size=size)
+    s.text(p(left, 0)[0], p(0, 1.8)[1], t['hour'], at='start', size=15)
 
-    # ---- the play
-    b = ['<rect width="640" height="260" fill="#faf8f3"/>', slice_(70, 190, 200), block(70, 190, 200, 100), slice_(400, 190, 100)]
-    b += [f'<rect x="400" y="40" width="100" height="150" fill="none" stroke="{INK}" stroke-width="2" stroke-dasharray="6 5"/>', text(450, 130, '?', 40, RED), text(170, 250, '1 h', 20, INK), text(450, 250, '½ h', 20, INK), arrow(292, 140, 376, 140, INK, 3, 10), knife(566, 190, 1.2)]
-    save('play-still.svg', 640, 260, b, 'A slice of one hour with a pat of butter on it, and a slice of half an hour that waits for its pat')
+
+def model(t, num):
+    s = Sheet(700, 400)
+    p = Plane(350, 340, 460, 170)
+    loaf(s, p, 340, ((.5, num(.5, 1)), (1, 1), (1.5, num(1.5, 1))), t)
+    for k, n in enumerate(BOOK):
+        x, h = -.5 + k / 4, n / 320 * 4
+        s.rect(*p(x, h), 115, 170 * h, BLUE, INK, 1.2, opacity=.3)
+        s.text(p(x + .125, 0)[0], p(0, .28)[1], n, size=17, bold=True)
+    s.curve(hill(p), JAM, 3.5)
+    s.rect(500, 20, 16, 16, BLUE, INK, 1, opacity=.3)
+    s.text(524, 34, t['book'], at='start', size=15)
+    s.line(498, 54, 518, 54, JAM, 3.5)
+    s.text(524, 59, t['model'], at='start', size=15)
+    return s
+
+
+def areas(t, num):
+    s = Sheet(700, 400)
+    p = Plane(350, 340, 460, 170)
+    s.poly([p(-.5, 0), *hill(p), p(.5, 0)], JAM, opacity=.18)
+    s.poly([p(0, 0), *hill(p, 0, .25), p(.25, 0)], JAM, opacity=.75)
+    loaf(s, p, 340, ((.5, num(.5, 1)), (1, 1), (1.5, num(1.5, 1))), t)
+    s.curve(hill(p), JAM, 3)
+    s.line(*p(-.25, 0), *p(-.25, float(f(-.25))), INK, 1.6)
+    s.rect(p(.125, 0)[0] - 30, p(0, .72)[1] - 18, 60, 26, '#fff', r=5)
+    s.text(p(.125, 0)[0], p(0, .72)[1], num(11 / 32, 2), size=17, bold=True)
+    s.text(676, 90, t['area'], at='end', size=15)
+    s.arrow(610, 98, p(.21, 0)[0], p(0, .95)[1], INK, 1.8)
+    s.text(p(-.6, 0)[0], p(0, 1.32)[1], t['line'], at='start', size=15)
+    s.arrow(p(-.4, 0)[0], p(0, 1.27)[1], p(-.262, 0)[0], p(0, 1.02)[1], INK, 1.8)
+    return s
+
+
+def pieces(t, num):
+    s = Sheet(700, 330)
+    for i, m in enumerate((30, 12, 6)):
+        p = Plane(128 + i * 226, 214, 180, 100)
+        a = m / 120
+        s.poly([p(-.5, 0), *hill(p), p(.5, 0)], JAM, opacity=.12)
+        s.poly([p(-a, 0), *hill(p, -a, a), p(a, 0)], JAM, opacity=.75)
+        s.curve(hill(p), JAM, 2.5)
+        s.line(*p(-.52, 0), *p(.52, 0), GREY, 1.5)
+        s.text(p(0, 0)[0], 236, f"4{t['h']}10", size=15)
+        s.text(p(0, 0)[0], 36, f'{m} min' if t['per'] == 'for each hour' else f'{m} phút', size=17, bold=True)
+        c = float(middle(m))
+        s.text(p(0, 0)[0], 268, t['chance'], size=14.5)
+        s.text(p(0, 0)[0], 288, num(c, 4 if m != 12 else 3), size=16, bold=True)
+        s.text(p(0, 0)[0], 314, f"{t['per']}: {num(c * 60 / m, 3 if m != 12 else 2)}", size=15)
+    return s
+
+
+def units(t, num):
+    s = Sheet(700, 250)
+    for i, (words, top) in enumerate(((t['hour'], num(1.5, 1)), (t['minute'], num(.025, 3)), (t['day'], '36'))):
+        p = Plane(140 + i * 226, 196, 150, 86)
+        s.poly([p(-.5, 0), *hill(p), p(.5, 0)], JAM, opacity=.45)
+        s.curve(hill(p), JAM, 2.5)
+        s.arrow(*p(-.6, 0), *p(-.6, 1.72), GREY, 1.5, head=8)
+        s.line(*p(-.6, 0), *p(.55, 0), GREY, 1.5)
+        s.line(*p(-.6, 1.5), *p(0, 1.5), INK, 1, '3 4')
+        s.text(p(-.6, 0)[0] - 7, p(0, 1.5)[1] + 5, top, at='end', size=16, bold=True)
+        s.text(p(-.6, 0)[0] - 7, p(0, 0)[1] + 5, 0, at='end', size=15)
+        s.text(p(0, 0)[0], p(0, .45)[1], t['whole'], size=15)
+        s.text(p(-.05, 0)[0], 26, words if i else t['per'], size=15)
+        for x, w in ((-.5, '3.40'), (.5, '4.40')):
+            s.text(p(x, 0)[0], 218, w.replace('.', t['h']), size=14)
+    return s
+
+
+def two(t, num):
+    s = Sheet(700, 500)
+    p, q = Plane(350, 216, 460, 100), Plane(350, 446, 460, 170)
+    s.poly([p(-.5, 0), *hill(p, -.5, .1), p(.1, 0)], JAM, opacity=.4)
+    s.curve(hill(p), JAM, 3)
+    for y in (216, 446):
+        s.line(60, y, 640, y, GREY, 1.5)
+    for h, w in ((.5, '1/2'), (1, '1')):
+        s.line(*q(-.62, h), *q(.62, h), PALE, 1)
+        s.text(q(-.62, 0)[0] - 8, q(0, h)[1] + 5, w, at='end', size=15)
+    s.curve([q(-.62, 0), *[q(-.5 + i / 80, float(F(-.5 + i / 80))) for i in range(81)], q(.62, 1)], BLUE, 3.5)
+    s.line(*p(.1, float(f(.1))), *q(.1, 0), INK, 1.4, '4 4')
+    s.dot(*q(.1, float(F(.1))), BLUE, 6)
+    s.text(p(-.07, 0)[0], p(0, .55)[1], num(float(F(.1)), 3), size=17, bold=True)
+    s.text(q(.1, 0)[0] + 14, q(0, float(F(.1)))[1] + 18, num(float(F(.1)), 3), at='start', size=17, bold=True)
+    s.text(64, 34, t['thick'], at='start', size=17, bold=True)
+    s.text(64, 262, t['jam'], at='start', size=17, bold=True)
+    for x, w in TICKS:
+        s.line(q(x, 0)[0], 446, q(x, 0)[0], 452, GREY, 1.5)
+        s.text(q(x, 0)[0], 474, w.replace('.', t['h']), size=15)
+    s.text(q(.1, 0)[0], 492, f"4{t['h']}16", size=15)
+    return s
+
+
+def lamp(t, num):
+    s = Sheet(700, 330)
+    p = Plane(130, 260, 150, 260)
+    s.rect(p(0, 0)[0], 260, 450, 16, SAND, INK, 1.3)
+    s.rect(*p(0, .25), 450, 65, JAM, INK, 1.2, opacity=.5)
+    s.line(40, 260, 670, 260, GREY, 1.5)
+    s.arrow(p(0, 0)[0], 260, p(0, 0)[0], 60, JAM, 5, head=16)
+    s.text(154, 84, t['lump'], at='start', size=17, bold=True)
+    s.text(p(1.5, 0)[0], p(0, .125)[1] + 6, t['layer'], size=17, bold=True)
+    s.text(p(1.5, 0)[0], p(0, .25)[1] - 12, t['high'], size=16)
+    for k in range(4):
+        s.text(p(k, 0)[0], 300, f"{4 + k}{t['h']}10", size=16)
+    return s
+
+
+def staircase(t, num):
+    s = Sheet(700, 400)
+    p = Plane(110, 350, 520, 310)
+    for h, w in ((.25, '1/4'), (.5, '1/2'), (.75, '3/4'), (1, '1')):
+        s.line(*p(0, h), *p(1, h), PALE, 1)
+        s.text(98, p(0, h)[1] + 5, w, at='end', size=15)
+    s.arrow(*p(0, 0), *p(1.07, 0), GREY, 1.5, head=8)
+    s.arrow(*p(0, 0), *p(0, 1.1), GREY, 1.5, head=8)
+    s.curve([p(i / 2187, cantor(min(i / 2187, 1 - 1e-12))) for i in range(2188)], BLUE, 3)
+    for x, w in ((0, 0), (1 / 3, '1/3'), (2 / 3, '2/3'), (1, 1)):
+        s.text(p(x, 0)[0], 376, w, size=16)
+    s.text(p(.5, 0)[0], p(0, .5)[1] - 12, t['level'], size=15)
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((model, areas, pieces, units, two, lamp, staircase)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('08', lang, t['titles'][7])
+
+
+both(draw, TEXT)
