@@ -28,6 +28,10 @@ if __name__ == '__main__':
         assert mean(t, lambda x, t=t: x - mean(t)) == 0                          # the plain distances cancel
         assert var(t) == mean(t, lambda x: x * x) - mean(t) ** 2                 # the short way
     assert mean(TOAST) == mean(PIANO) == 10
+    coin, two = {1: F(1, 2), -1: F(1, 2)}, {2: F(1, 4), 0: F(1, 2), -2: F(1, 4)}
+    assert var(coin) == 1 and var(two) == 2 and mean(coin, abs) == 1 == mean(two, abs)      # variances add, mean distances do not
+    assert mean(TOAST, lambda x: (x - 10) ** 3) == 0 < mean(PIANO, lambda x: (x - 10) ** 3)
+    assert 50 * (F(1, 10) - F(1, 100)) == F(45, 10)
     assert F(19, 20) * 10 == F(95, 10) == F(1, 20) * 190
     assert mean(TOAST, lambda x: abs(x - 10)) == 2 and mean(PIANO, lambda x: abs(x - 10)) == 19
     assert var(TOAST) == 4 and var(PIANO) == 1900 == F(19, 20) * 100 + F(1, 20) * 36100 and 95 + 1805 == 1900

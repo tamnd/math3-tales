@@ -1,7 +1,7 @@
 ---
-title: How Far from the Middle?
+title: How Far from the Balance Point?
 form: 2
-quote: "Both rods had the same middle. Only one of them had my hat."
+quote: "Both rods had the same balance point. Only one of them had my hat."
 by: "Oliver, after the experiment"
 ---
 
@@ -19,7 +19,7 @@ Mr Edmund signed the first paper at once. Over the second his pen stopped in the
 
 ## The distances cancel
 
-A second number is needed, which says how far the values lie from the mean. Oliver took this at its word. For each value he wrote its distance from 10, to the left with a minus and to the right with a plus, and took the mean:
+A second number is needed, which says how far the values lie from the mean. Oliver did exactly that. For each value he wrote its distance from 10, to the left with a minus and to the right with a plus, and took the mean:
 
 | Paper | Value | Weight | Distance from 10 | Weight times distance |
 |---|---:|---:|---:|---:|
@@ -34,11 +34,11 @@ So the signs must go. One way is to leave out every minus. Then the mean distanc
 
 ## The drum major
 
-Anybody can hold these two rods level, one as easily as the other. But try to turn them! Oliver was to spin each of them once round his finger like the baton of a drum major. The rod with the toast went round without trouble. The rod with the piano did not want to start, and then it did not want to stop. Its long end came round the yard, took Oliver's hat along, then the postman's hat, and opened a window on the ground floor.
+Anybody can hold these two rods level, one as easily as the other. But try to turn them! Oliver was to spin each of them once round his finger like the baton of a drum major. The rod with the toast went round without trouble. The rod with the piano did not want to start, and then it did not want to stop. Its long end came round the yard, and it knocked the hats off two heads, first Oliver's and then the postman's.
 
-![Figure 2. The rods while they turn. Double the distance means a double way for each turn, and also a double lever.](figs/02-en.svg)
+![Figure 2. The rods while they turn. Double the distance means a double path for each turn, and also a double lever.](figs/02-en.svg)
 
-Why is a far weight so stubborn? Hang a weight twice as far out. In each turn it has to travel twice as far, so it must become twice as fast. And the hand moves it by a lever that is twice as long, so each push arrives only half as strong. Twice and twice again makes four times. Three times as far, nine times the effort. A turning rod counts the **square** of the distance. (This is a law of mechanics, and we borrow it.)
+Why is a far weight so stubborn? Hang a weight twice as far out. In each turn it has to travel twice as far, so it must become twice as fast, and for that it needs twice the push. But the lever is also twice as long, so of each push of the hand only half arrives out there. To make up for both, the hand must push $2\cdot2=4$ times as hard. At three times the distance it is $3\cdot3=9$ times. A turning rod counts the **square** of the distance. (This is a law of mechanics, and we borrow it.)
 
 So let us measure as the rod does: square each distance, and take the mean with the weights.
 
@@ -46,29 +46,31 @@ $$\text{toast:}\quad\tfrac12\cdot2^2+\tfrac12\cdot2^2=4$$
 
 $$\text{piano:}\quad\tfrac{19}{20}\cdot10^2+\tfrac1{20}\cdot190^2=95+1805=1900$$
 
-These numbers have the name **variance**, and we write $\operatorname{Var}(X)$. If $\mu$ is the mean of $X$, then $\operatorname{Var}(X)=\mathbb{E}[(X-\mu)^2]$. (The sign $\mu$ is a Greek m, read "mew".) The square keeps an eye on the rare thing that lies far away. Of the 1900 of the piano, 1805 come from the one case in twenty.
+These numbers have the name **variance**, and we write $\operatorname{Var}(X)$. If $\mu$ is the mean of $X$, then $\operatorname{Var}(X)=\mathbb{E}[(X-\mu)^2]$. (The sign $\mu$ is a Greek m, read "mew".) Of the 1900 of the piano, 1805 come from the one case in twenty.
 
 One thing about 1900 is odd: it is measured in square pennies, and nobody has ever seen one. So we take the root and are back in pennies. The root is called **standard deviation**, or here for short the **spread**. It is written $\sigma$, a Greek s, read "sigma". For the toast it is $\sqrt4=2$ pennies, and for the piano $\sqrt{1900}\approx43.6$ pennies.
 
-The spread is not the mean distance. For the piano the mean distance was 19. The square listens more to the far values, and therefore the spread is larger here. It tells about how large the distances are, and it is not a limit: 200 is much more than $43.6$ away from 10.
+The spread is not the mean distance. For the piano the mean distance was 19. A square makes the far values count more, and therefore the spread is larger here. It tells about how large the distances are, but values can lie farther away: 200 is 190 away from 10, and that is much more than $43.6$.
+
+Why did Mr Edmund not stay with the mean distance? A price is not a rod, so the yard is only a picture. The real reason is that variances are easier to calculate with. Take two coins, and let each bring 1 penny or cost 1 penny. Each has the variance 1. Together they bring $2$, $0$, $0$ or $-2$, and the variance is $\frac{4+0+0+4}4=2$, which is $1+1$. For coins that know nothing of each other the variances may be added. The mean distance is 1 for each coin, but for both together it is $\frac{2+0+0+2}4=1$ again, and not 2.
 
 ::: {.verse}
 **The Drum Major**
 
 | Two rods on a finger lie level and still.
 | Now turn them, and notice that one has a will.
-| A weight that is near follows round like a lamb.
-| A weight that is far goes wherever it can.
+| A weight that is near goes around without sound.
+| A weight that is far sends your hat to the ground.
 |
-| So measure the distance from middle to weight,
-| And square it, for two becomes four, three gives eight
-| Plus one that makes nine. Take the mean of them all,
-| And then take the root, and beware of the hall.
+| So square every distance, the small and the large:
+| For three times as far there is nine times the charge.
+| Then take the mean square, and the root at the end,
+| And square pennies turn into pennies to spend.
 :::
 
 ## The short way
 
-To find the variance one does not need the distances at all. Take the square with the toast, $(X-10)^2$, and multiply it out: $X^2-20X+100$. The means may be added one by one, as we know from 4.4. The mean of $X$ is 10, so we get
+To find the variance one does not need the distances at all. From school we know $(a-b)^2=a^2-2ab+b^2$. For the toast this gives $(X-10)^2=X^2-20X+100$. The means may be added one by one, as we know from 4.4. The mean of $X$ is 10, so we get
 
 $$\mathbb{E}[X^2]-20\cdot10+100=\mathbb{E}[X^2]-100$$
 
@@ -82,7 +84,7 @@ If he doubles the policy, the toast costs 16 or 24, and the mean is 20. Each dis
 
 ![Figure 3. If all distances double, the squares over them become four times as large.](figs/03-en.svg)
 
-And here is a trap. Two policies on the *same* toast have together the variance 16, although each alone has 4. But suppose that Mr Edmund has a cousin who signs the opposite paper: whenever Mr Edmund must pay, the cousin gives him the same amount. The cousin's paper also has the variance 4. Together the two papers cost 0 in each case. The variance of the sum is 0! So variances are not simply added as means are. It depends on how the two numbers hang together, and that is the subject of Chapter 7.
+And here is a trap. Two policies on the *same* toast have together the variance 16, although each alone has 4. But suppose that Mr Edmund has a cousin who signs the opposite paper: whenever Mr Edmund must pay, the cousin gives him the same amount. The cousin's paper also has the variance 4. Together the two papers cost 0 in each case. The variance of the sum is 0! So variances may be added for two coins, but not always. It depends on how the two numbers hang together, and that is the subject of Chapter 7.
 
 | Paper | Values | Mean | Variance | Spread |
 |---|---:|---:|---:|---:|
@@ -102,7 +104,7 @@ This is called **standardizing**. Subtract the mean, divide by the spread. The n
 
 ![Figure 4. Each table with a ruler of its own. One step is one spread.](figs/04-en.svg)
 
-There are also tables for which this ruler does not exist. Take a board that begins at 1 and has the thickness $\frac2{x^3}$. It has a mean, and it is 2. But for the mean of the square we have to add up $x^2\cdot\frac2{x^3}=\frac2x$, and this is the trouble from the wall in 4.2: from 1 to 10, from 10 to 100, from 100 to 1000, each stretch adds the same amount, about $4.6$. The mean of the square is infinite. Such a rod can be balanced, but no hand can turn it.
+There are also tables for which this ruler does not exist. Take a board that begins at 1 and has the thickness $\frac2{x^3}$. It has the mean 2. But to the mean of the square each stretch from 1 to 10, from 10 to 100, from 100 to 1000 adds the same amount, about $4.6$, as it was with the wall in 4.2. So the mean of the square is infinite, and there is no spread.
 
 ## The road so far
 
@@ -111,9 +113,9 @@ There are also tables for which this ruler does not exist. Take a board that beg
 There were still the umbrellas from the party, 50 of them, each with the chance $\frac1{10}$ to break on the way home. In both kinds of wind the mean is 5. Mr Edmund now calculated the second number too.
 
 * **One gust for all.** With the chance $\frac1{10}$ all 50 break. The mean of the square is $\frac1{10}\cdot2500=250$, the variance is $250-25=225$, and the spread is **15**.
-* **Many little puffs.** Each umbrella has its own luck, and the luck of one says nothing about the others. A machine has calculated the table for this. The variance is $4.5$, and the spread is about **2.1**.
+* **Many little puffs.** Each umbrella has its own luck, and the luck of one says nothing about the others. So here the variances may be added, as with the coins. One umbrella gives 1 with the chance $\frac1{10}$ and otherwise 0, and its variance is $\frac1{10}-\frac1{100}=0.09$. For 50 umbrellas this is $50\cdot0.09=4.5$, and the spread is about **2.1**.
 
-![Figure 6. The number of broken umbrellas in the two winds. The mean is 5 in both, and the grey band shows one spread to each side. The heights in the two charts have different scales.](figs/06-en.svg)
+![Figure 6. The number of broken umbrellas in the two winds. The mean is 5 in both, and the grey band shows one spread to each side, but nothing below 0. The heights in the two charts have different scales.](figs/06-en.svg)
 
 He would gladly sign the second paper. For the first one he would like a cousin.
 
@@ -121,7 +123,7 @@ From now on he wrote two numbers on each policy, the mean and the spread. It loo
 
 ## The mathematical secret
 
-> Let $X$ be a chance number with $\mathbb{E}[X^2]<\infty$. Then it also has a mean. Call it $\mu$.
+> Let $X$ be a random variable with $\mathbb{E}[X^2]<\infty$. Then it also has a mean (the expected value). Call it $\mu$.
 >
 > **Variance:**
 >
@@ -133,9 +135,11 @@ From now on he wrote two numbers on each policy, the mean and the spread. It loo
 >
 > **Standardizing:** if $\sigma>0$, then $\dfrac{X-\mu}\sigma$ has the mean 0 and the variance 1.
 >
-> **Two examples:** a number that is 1 with the chance $p$ and otherwise 0 has the variance $p(1-p)$. A number that lies evenly between $a$ and $b$ has the variance $\dfrac{(b-a)^2}{12}$.
+> **Two examples:** an indicator, which is 1 with the chance $p$ and otherwise 0, has the variance $p(1-p)$. A number that lies evenly between $a$ and $b$ has the variance $\dfrac{(b-a)^2}{12}$.
 
-The first example comes from the short way: the square of 1 is 1 and the square of 0 is 0, so $\mathbb{E}[X^2]=p$. The mean of $X^k$ is called the **moment** of order $k$. So the mean is the first moment. The third moment tells about a rod that is not the same on both sides, and the fourth about far weights. If the mean of $\lvert X\rvert^k$ is finite, then all moments of lower order exist too.
+The first example comes from the short way: the square of 1 is 1 and the square of 0 is 0, so $\mathbb{E}[X^2]=p$, and $p-p^2=p(1-p)$. The second comes from the same way with integrals, and here we take it on trust.
+
+The mean of $X^k$ is called the **moment** of order $k$, and the mean of $(X-\mu)^k$ is the **central moment** of order $k$. So the mean is the first moment, and the variance is the second central moment. The third central moment compares the two sides of the rod. For the toast it is $\frac12\cdot(-2)^3+\frac12\cdot2^3=0$, because both sides are alike. For the piano it is far above 0, because the far weight hangs on the right. If the mean of $\lvert X\rvert^k$ is finite, then all moments of lower order exist too.
 
 ## Alice's notebook
 

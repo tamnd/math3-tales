@@ -8,24 +8,24 @@ BRASS, IRON, SKIN = '#c9a24a', '#8d99a6', '#f0c9a4'
 TEXT = {
     'en': dict(
         names=['the toast', 'the piano'], balance='balance point 10',
-        near='near: turns easily', far='twice as far', way=['way', 'double way'], lever=['lever', 'double lever'],
+        near='near: turns easily', far='twice as far', way=['path', 'double path'], lever=['lever', 'double lever'],
         times=['distance 2', 'distance 4'], square=['square 4', 'square 16'], more='each square: 4 times as large',
         step='one step = {}', here='{} steps from the mean',
-        winds=['many little puffs', 'one gust for all'], umb='broken umbrellas', sd='mean 5, spread {}',
+        winds=['one gust for all', 'many little puffs'], umb='broken umbrellas', sd='mean 5, spread {}',
         road=[('Two equal prices', 'toast and piano, mean 10'), ('Plain distances', 'they always cancel'), ('Turn the rod', 'far weights count squared'),
               ('Take the root', 'square pennies to pennies'), ('Double the paper', 'four times the variance'), ('Own ruler', 'steps of one spread')],
         titles=['Two rods with a finger at 10. Above weights at 8 and 12, below a big weight at 0 and a small one at 200',
-                'A weight on a turning rod, and the same weight twice as far out, whose way and lever are twice as long',
+                'A weight on a turning rod, and the same weight twice as far out, whose path and lever are twice as long',
                 'Squares with the side 2 over the distances of the toast, and squares with the side 4 after doubling',
                 'Two rulers. On the toast ruler 12 is one step from the mean, on the piano ruler 200 is 4.36 steps from it',
                 'Six steps from two equal prices to a ruler for each table',
                 'Two distributions with the mean 5. The bars of the little puffs stand close to it, the gust has bars at 0 and 50']),
     'vi': dict(
-        names=['bánh mì', 'đàn'], balance='điểm giữ thăng bằng 10',
+        names=['bánh mì', 'đàn'], balance='điểm thăng bằng 10',
         near='gần: quay nhẹ', far='xa gấp đôi', way=['quãng đường', 'quãng đường gấp đôi'], lever=['cánh tay đòn', 'cánh tay đòn gấp đôi'],
         times=['khoảng cách 2', 'khoảng cách 4'], square=['bình phương 4', 'bình phương 16'], more='mỗi hình vuông lớn gấp 4',
         step='một bước = {}', here='cách trung bình {} bước',
-        winds=['nhiều cơn gió nhỏ', 'một cơn gió giật chung'], umb='số ô hỏng', sd='trung bình 5, độ lệch chuẩn {}',
+        winds=['một cơn gió giật chung', 'nhiều cơn gió nhỏ'], umb='số ô gãy', sd='trung bình 5, độ lệch chuẩn {}',
         road=[('Hai giá bằng nhau', 'bánh mì và đàn, đều là 10'), ('Khoảng cách có dấu', 'luôn triệt tiêu nhau'), ('Quay thanh cân', 'cân xa tính bình phương'),
               ('Lấy căn bậc hai', 'xu vuông trở lại thành xu'), ('Gấp đôi hợp đồng', 'phương sai gấp bốn'), ('Thước riêng', 'mỗi bước một độ lệch chuẩn')],
         titles=['Hai thanh có ngón tay ở 10. Trên là quả cân ở 8 và 12, dưới là quả cân to ở 0 và quả cân nhỏ ở 200',
@@ -74,6 +74,7 @@ def rods(t, num):
             weight(s, x - 30, low - 15, 13)
             weight(s, x + 30, low - 15, 13)
             finger(s, x, low - 14)
+            s.text(x + 72, low + 20, t['balance'], ORANGE, 'start', 15)
         s.text(left + 10 * unit + 4, y - 13, 10, ORANGE, bold=True)
     s.text(left + 10 * unit, 277, t['balance'], ORANGE, at='middle', size=15)
     return s
@@ -141,9 +142,10 @@ def rulers(t, num):
 def winds(t, num):
     s = Sheet(700, 370)
     left, unit = 150, 10.2
-    for base, table, name, high in ((150, PUFFS, t['winds'][0], 480), (320, ONE_GUST, t['winds'][1], 100)):
+    for base, table, name, high in ((150, ONE_GUST, t['winds'][0], 100), (320, PUFFS, t['winds'][1], 480)):
         m, sd = float(mean(table)), spread(table)
-        s.rect(left + (m - sd) * unit, base - 100, 2 * sd * unit, 100, GREY, opacity=.2)
+        low = max(0, m - sd)
+        s.rect(left + low * unit, base - 100, (m + sd - low) * unit, 100, GREY, opacity=.2)
         s.line(left - 11 * unit, base, left + 51.5 * unit, base, INK, 1.8)
         for k, p in table.items():
             if p > .0004:
