@@ -1,34 +1,43 @@
-"""Every number and every claim of F1 2.5 that a reader can check. The table of the locks is the one of tale 2.3."""
+"""The cuts, the shop, the two names and the equations of F1 tale 2.5."""
 from itertools import product
 
-LOCKS = ('.3. .3. 23. 2.4 ..4 2.1 2.. 3.2 23. .12 .3. 5.. 2.4 5.. .3. 2.. ..4 2.4 2.4 2.. 3.. 23. 2.4 5.5 ..4 2.4 ..3 2.4 23. 2.. '
-         '2.. 2.. 2.. .34 ..4 2.4 .34 32. 2.. .3. ..2 .3. 23. .2. 2.. 14. 23. ..4 13. ..4 1.. .34 .34 ..4 .55 ..4 2.. 2.. 23. .3.').split()
-KEYS = [''.join(k) for k in product('12345', repeat=3)]
-GATE = '413'
+CUTS = list(product((1, 2, 3, 4), repeat=3))
+SEVEN = (3, 1, 4)
+WANTS = {'7': {1: 3, 2: 1, 3: 4}, '12': {2: 3, 3: 1}, '9': {2: 3}, 'shed': {}}   # which tooth, and which height it must have
 
 
-def fits(key, lock):
-    return all(w in ('.', t) for t, w in zip(key, lock, strict=True))
+def turns(cut, lock):
+    return all(cut[tooth - 1] == height for tooth, height in WANTS[lock].items())
 
 
-def number(lock):
-    return sum(fits(k, lock) for k in KEYS)
+def opening(lock):
+    return [c for c in CUTS if turns(c, lock)]
 
 
-assert len(KEYS) == 125 and 125-40 == 85
-assert number(GATE) == 1 and GATE not in LOCKS and not any(all(w != '.' for w in x) for x in LOCKS)     # no door asks for all three teeth
-assert (number(LOCKS[7-1]), number(LOCKS[1-1]), number(LOCKS[4-1])) == (25, 25, 5) and LOCKS[4-1] == '2.4'
-assert sum(fits(k, LOCKS[0]) and fits(k, LOCKS[6]) for k in KEYS) == 5                                   # puzzle 2
+NAIL = [(2, 3, 4), (4, 3, 1), (2, 1, 1), (4, 2, 2), (2, 3, 1)]                   # the five keys of Thursday hang in the shop too
+SHOP = NAIL + [c for i, c in enumerate(CUTS) if i % 4 == (i // 8 * 3 + 1) % 4 and c != SEVEN and c not in NAIL][:15]
 
-for lock in product('12345', repeat=3):                          # a lock that asks for three heights: two keys that open are equal
-    good = [k for k in KEYS if fits(k, lock)]
-    assert all(a == b for a in good for b in good) and len(good) == 1
-assert fits('214', '2..') and fits('252', '2..')                 # figure 2, below: two different keys for door 7
 
-assert {number(''.join(x)) for x in product('.123456', repeat=3)} == {0, 1, 5, 25, 125}                  # the play: 6 is a tooth that no key has
+def solutions(p, domain):
+    return [x for x in domain if p(x)]
 
-R = range(-50, 51)                                               # the sums, tested on the whole numbers from -50 to 50
-assert [x for x in R if 2*x+1 == 7] == [3] and [x for x in R if x*x == 4] == [-2, 2] and not [x for x in R if x*x == -1]
-assert [x for x in R if 3*x+2 == 14] == [4] and [n for n in range(200) if n*n == n] == [0, 1]
-assert [p for p in range(2, 500, 2) if all(p % d for d in range(2, p))] == [2]
-assert [n for n in range(200) if n*n <= n] == [0, 1]             # puzzle 3
+
+if __name__ == '__main__':
+    assert [len(opening(k)) for k in ('7', '12', '9', 'shed')] == [1, 4, 16, 64]
+    assert opening('7') == [SEVEN] and opening('12') == [(1, 3, 1), (2, 3, 1), (3, 3, 1), (4, 3, 1)]
+    assert len(SHOP) == len(set(SHOP)) == 20 and set(NAIL) < set(SHOP) and SEVEN not in SHOP and 64 - 1 - 20 == 43
+    assert not any(turns(c, '7') for c in SHOP)
+    # exactly one is the same as at least one and at most one, on every truth set in a domain of five
+    for bits in product((False, True), repeat=5):
+        s = [i for i, b in enumerate(bits) if b]
+        assert (len(s) == 1) == (bool(s) and all(b == c for b in s for c in s))
+        assert (len(s) != 1) == (not s or any(b != c for b in s for c in s))
+    whole, natural = range(-60, 61), range(61)
+    assert solutions(lambda x: 2 * x + 1 == 7, whole) == [3]
+    assert solutions(lambda x: x * x == 4, whole) == [-2, 2] and solutions(lambda x: x * x == 4, natural) == [2]
+    assert solutions(lambda x: x * x == -1, whole) == []
+    # the questions
+    assert solutions(lambda x: 5 * x - 2 == 13, whole) == [3]
+    assert solutions(lambda x: x * x < 1, whole) == [0] and solutions(lambda x: x * x < 2, whole) == [-1, 0, 1]
+    assert solutions(lambda x: x * x == x, natural) == [0, 1]
+    print('ok')
