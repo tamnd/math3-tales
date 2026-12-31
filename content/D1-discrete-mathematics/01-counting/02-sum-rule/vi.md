@@ -9,7 +9,7 @@ Trong kho, chỉ có dây thừng là ở được hai nơi cùng một lúc. Đ
 
 Vẫn là Ngày đếm hai lần, ngày cuối tháng Mười, khi mọi thứ trong kho của sở cầu đều phải được đếm. Đèn đã xong. Bà Brennisk, người coi cầu, vốn phải gõ lên từng tấm ván rồi mới tin, cũng đã gõ vào hai cái kệ để dây và cho chúng đạt. Kệ trên có dây, kệ dưới cũng có dây. Riêng một sợi dài thì nằm trên cả hai: một đầu ở trên này, một đầu ở dưới kia, còn khúc giữa võng xuống, lười biếng.
 
-"Tạm để sợi ấy sang một bên," giáo sư Abel nói. "Ta làm chỗ dễ trước. Làm xong chỗ dễ, ta sẽ biết rõ hơn chỗ khó khó ở đâu."
+"Tạm để sợi ấy sang một bên," giáo sư Abel nói. "Ta làm chỗ dễ trước. Làm xong chỗ dễ, ta sẽ biết rõ hơn chỗ khó thì khó ở đâu."
 
 Thế là Alice đặt sợi dây dài lên bàn thợ.
 
@@ -37,7 +37,7 @@ Rồi sợi dây dài trở về chỗ cũ, vắt qua cả hai kệ. Hai ngườ
 
 "Tốt," bà Brennisk bảo. "Mang cả ra bàn thợ cho bà."
 
-Oliver mang bốn sợi đầu ra bàn, rồi quay lại lấy sợi thứ năm. Sợi ấy không chịu ra. Cậu kéo. Ở phía bên kia, Alice đang quỳ gối kéo sợi thứ tư của mình, và sợi ấy cũng không chịu ra. Có vẻ như nó còn kéo lại nữa, mà dây thừng thì chẳng mấy khi làm thế. Oliver bèn đạp một chân vào tường, Alice chống cả hai chân vào thanh gỗ dưới cùng, và hai người kéo hết sức mình. Bà Brennisk chỉ chấm cho cái kệ trên đạt ở mức dùng thường ngày. Cái kệ từ từ nghiêng đi rồi đổ, kéo theo mấy sợi dây cuối cùng, kéo theo cả Oliver, và một hộp hắc ín, may mà đậy kín.
+Oliver mang bốn sợi đầu ra bàn, rồi quay lại lấy sợi thứ năm. Sợi ấy không chịu ra. Cậu kéo. Ở phía bên kia, Alice đang quỳ gối kéo sợi thứ tư của mình, và sợi ấy cũng không chịu ra. Hình như sợi dây còn biết kéo lại nữa, mà dây thừng thì chẳng mấy khi làm thế. Oliver bèn đạp một chân vào tường, Alice chống cả hai chân vào thanh gỗ dưới cùng, và hai người kéo hết sức mình. Bà Brennisk chỉ chấm cho cái kệ trên đạt ở mức dùng thường ngày. Cái kệ từ từ nghiêng đi rồi đổ, kéo theo mấy sợi dây cuối cùng, kéo theo cả Oliver, và một hộp hắc ín, may mà đậy kín.
 
 ::: {.verse}
 **Sợi dây biết kéo lại**

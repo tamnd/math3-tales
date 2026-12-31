@@ -31,7 +31,7 @@ Một điều ước là một danh sách những cái cốc phải ngửa, còn
 Trên giấy: vẽ chín ô tròn thành một vòng và đặt lên mỗi ô một đồng xu, mặt sấp ở trên. Mỗi cái bắt tay lật hai đồng xu cạnh nhau. Mỗi lần bắt tay thì gạch một gạch, và với mỗi điều ước lại bắt đầu từ chín mặt sấp.
 :::
 
-Đến điều ước thứ ba, Alice không lật cái cốc nào. Cô nhìn, uống một ngụm trà, rồi nói điều cần nói. Bạn có làm được như cô không?
+Với một trong năm điều ước, Alice không lật cái cốc nào. Cô nhìn danh sách, uống một ngụm trà, rồi nói điều cần nói. Bạn có làm được như cô không?
 
 ### Hạt đậu đi dạo
 
@@ -69,7 +69,7 @@ Với hai thứ thì dễ. Bắt đầu từ khay trống, đặt thìa vào, đ
 
 ![Hình 4. Mười sáu nắm để gạch dần. Nắm đầu tiên là khay trống.](figs/04-vi.svg)
 
-Nếu bị tắc, hãy quay về với hai thứ, và xem danh sách của ba thứ có thể mọc ra từ đó thế nào. Oliver tắc ba lần. Đến lần thứ tư cậu ăn luôn quả óc chó, và với ba thứ thì cậu tìm ra.
+Nếu bị tắc, hãy quay về với hai thứ, và xem danh sách của ba thứ có thể mọc ra từ đó thế nào. Oliver tắc ba lần. Đến lần thứ tư cậu ăn luôn quả óc chó, thế là chỉ còn phải lo có ba thứ.
 
 ## Câu đố
 
@@ -95,7 +95,7 @@ Nếu bị tắc, hãy quay về với hai thứ, và xem danh sách của ba th
 | Thứ tư | 1 với 2, 2 với 3, 6 với 7, 7 với 8 | 4 |
 | Thứ năm | 1 với 2, 4 với 5, 7 với 8 | 3 |
 
-Cốc ngửa nếu người ngồi sau nó đã bắt tay một số lẻ lần, và theo truyện 1.6 thì số người như vậy là số chẵn. Vậy không thể có ba cốc ngửa. Vì sao không có cách nào ngắn hơn? Cùng hai người ấy mà bắt tay hai lần thì chẳng thay đổi gì, nên với mỗi cặp trong chín cặp ngồi cạnh nhau, ta chỉ cần biết "có" hay "không". Hãy chọn "có" hay "không" cho cặp $9$ và $1$. Khi đó cốc $1$ quyết định cho cặp $1$ và $2$, cốc $2$ quyết định cho cặp tiếp theo, và như thế đi hết vòng. Vậy mỗi điều ước có nhiều nhất hai cách. Nếu một cách làm được, thì cách ngược lại, đổi "có" thành "không" và "không" thành "có", cũng làm được, vì mỗi cốc thuộc hai cặp. Hai cách ấy gộp lại dùng đủ $9$ cặp, nên một trong hai cách dùng nhiều nhất $4$ cặp. Nếu xếp thành hàng thẳng thì điều ước thứ hai phải cần năm cái bắt tay.
+Cốc ngửa nếu người ngồi sau cốc ấy đã bắt tay một số lẻ lần, và theo truyện 1.6 thì số người như vậy là số chẵn. Vậy không thể có ba cốc ngửa. Vì sao không có cách nào ngắn hơn? Cùng hai người ấy mà bắt tay hai lần thì chẳng thay đổi gì, nên với mỗi cặp trong chín cặp ngồi cạnh nhau, ta chỉ cần biết "có" hay "không". Hãy chọn "có" hay "không" cho cặp $9$ và $1$. Khi đó cốc $1$ quyết định cho cặp $1$ và $2$, cốc $2$ quyết định cho cặp tiếp theo, và như thế đi hết vòng. Vậy mỗi điều ước có nhiều nhất hai cách. Nếu một cách làm được, thì cách ngược lại, đổi "có" thành "không" và "không" thành "có", cũng làm được, vì mỗi cốc thuộc hai cặp. Hai cách ấy gộp lại dùng đủ $9$ cặp, nên một trong hai cách dùng nhiều nhất $4$ cặp. Nếu xếp thành hàng thẳng thì điều ước thứ hai phải cần năm cái bắt tay.
 
 **Hạt đậu.** Lần thứ nhất, hàng $3$ và cột $4$ bớt đi một, nên hạt đậu ở ô mà hàng và cột ấy cắt nhau. Lần thứ hai, hàng $2$ và cột $3$ bớt một, còn hàng $4$ và cột $2$ thêm một. Vậy hạt đậu đi từ hàng $2$, cột $3$ sang hàng $4$, cột $2$. Cách này không dò ra hết nếu hạt đậu đi trong cùng một hàng. Khi đó không hàng nào thay đổi. Các cột cho biết hạt đậu đi từ cột nào sang cột nào, nhưng không cho biết ở hàng nào. Nếu hạt đậu đi trong cùng một cột thì cũng vậy, chỉ đổi vai hàng và cột.
 

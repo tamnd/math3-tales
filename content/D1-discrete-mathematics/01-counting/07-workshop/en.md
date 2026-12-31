@@ -31,7 +31,7 @@ A wish is a list of cups that are to stand up, while all others are upside down.
 On paper: draw a ring of nine circles and put a coin on each, tails up. A handshake turns over two neighbouring coins. Make a stroke for each handshake, and begin again from tails for each wish.
 :::
 
-Alice did not turn a single cup for the third wish. She looked at it, drank some tea, and said what she had to say about it. Can you do that too?
+For one of the five wishes, Alice did not turn a single cup. She looked at the list, drank some tea, and said what she had to say about it. Can you do that too?
 
 ### The bean that went for a walk
 
@@ -69,7 +69,7 @@ With two things it is easy. Begin with nothing, put the spoon in, put the cork i
 
 ![Figure 4. The sixteen handfuls to cross out. The first one is the empty tray.](figs/04-en.svg)
 
-If you are stuck, go back to two things and look at how the list of three could grow out of it. Oliver got stuck three times. The fourth time he ate the walnut, and with three things he found it.
+If you are stuck, go back to two things and look at how the list of three could grow out of it. Oliver got stuck three times. The fourth time he ate the walnut, and after that he had only three things to worry about.
 
 ## Puzzles
 
@@ -83,7 +83,7 @@ If you are stuck, go back to two things and look at how the list of three could 
 8. Back to the nine cups, which all begin upside down. How many different pictures of cups can one reach by handshakes of neighbours?
 
 ::: {.answers}
-**Answers to the puzzles.** 1. Six strokes have five gaps, so each gap takes $1$ second. Twelve strokes have eleven gaps: $11$ seconds. 2. There are $50$ even numbers and $20$ that can be divided by $5$. The $10$ numbers $10,20,\dots,100$ are in both groups, so $50+20-10=60$. 3. There he has $3\cdot4$ ways. On the way back only three roads are left to the market and only two from there: $3\cdot4\cdot3\cdot2=72$. 4. The rows would give $4\cdot10=40$ and the columns $5\cdot7=35$ for the same sum. So there is no such table. 5. Put the boys in the rows and the girls in the columns, and make a mark for each two who danced. The rows give $12\cdot4=48$ marks, and each column has $3$, so there were $48/3=16$ girls. 6. Each of the nine plays $8$ games, and each game has two players: $9\cdot8/2=36$ games. With five games for each, the sum would be $45$, which is odd. So there is no such moment. 7. Half of them, $512$. Turn round the answer of nail $1$: if it was in, take it out, and if it was out, put it in. This pairs each even handful with an odd one, and nothing is left over. 8. Exactly the pictures with an even number of cups that stand up. No others can be reached, because a handshake changes this number by two or not at all. And all of these can be reached: if neighbours shake hands along the way from one cup to another, each cup between them is turned twice, and only the two at the ends have changed. So two chosen cups at a time can be made to stand up. As in puzzle 7, half of the $2^9=512$ pictures are even, which makes $256$.
+**Answers to the puzzles.** 1. Six strokes have five gaps, so each gap takes $1$ second. Twelve strokes have eleven gaps: $11$ seconds. 2. There are $50$ even numbers and $20$ that can be divided by $5$. The $10$ numbers $10,20,\dots,100$ are in both groups, so $50+20-10=60$. 3. On the way there he has $3\cdot4$ ways. On the way back only three roads are left to the market and only two from there: $3\cdot4\cdot3\cdot2=72$. 4. The rows would give $4\cdot10=40$ and the columns $5\cdot7=35$ for the same sum. So there is no such table. 5. Put the boys in the rows and the girls in the columns, and make a mark for each two who danced. The rows give $12\cdot4=48$ marks, and each column has $3$, so there were $48/3=16$ girls. 6. Each of the nine plays $8$ games, and each game has two players: $9\cdot8/2=36$ games. With five games for each, the sum would be $45$, which is odd. So there is no such moment. 7. Half of them, $512$. Turn round the answer of nail $1$: if it was in, take it out, and if it was out, put it in. This pairs each even handful with an odd one, and nothing is left over. 8. Exactly the pictures with an even number of cups that stand up. No others can be reached, because a handshake changes this number by two or not at all. And all of these can be reached: if neighbours shake hands along the way from one cup to another, each cup between them is turned twice, and only the two at the ends have changed. So two chosen cups at a time can be made to stand up. As in puzzle 7, half of the $2^9=512$ pictures are even, which makes $256$.
 
 **The nine cups.** The fewest handshakes are $3$, $4$, impossible, $4$ and $3$.
 
@@ -95,7 +95,7 @@ If you are stuck, go back to two things and look at how the list of three could 
 | Fourth | 1 with 2, 2 with 3, 6 with 7, 7 with 8 | 4 |
 | Fifth | 1 with 2, 4 with 5, 7 with 8 | 3 |
 
-A cup stands up if its guest was in an odd number of handshakes, and by tale 1.6 the number of such guests is even. Three cups cannot be had. Why is there no shorter way? To use the same two neighbours twice changes nothing, so for each of the nine pairs of neighbours only "yes" or "no" matters. Say "yes" or "no" for the pair $9$ and $1$. Then cup $1$ decides about the pair $1$ and $2$, cup $2$ decides about the next pair, and so on round the ring. So a wish has at most two ways. If one way fulfils it, then the opposite one, with "yes" and "no" exchanged, does so too, because each cup is touched by two pairs. The two ways together use all $9$ pairs, so one of them has at most $4$. In a straight row the second wish would need five.
+A cup stands up if its guest was in an odd number of handshakes, and by tale 1.6 the number of such guests is even. So three cups can never stand up alone. Why is there no shorter way? To use the same two neighbours twice changes nothing, so for each of the nine pairs of neighbours only "yes" or "no" matters. Say "yes" or "no" for the pair $9$ and $1$. Then cup $1$ decides about the pair $1$ and $2$, cup $2$ decides about the next pair, and so on round the ring. So a wish has at most two ways. If one way fulfils it, then the opposite one, with "yes" and "no" exchanged, does so too, because each cup is touched by two pairs. The two ways together use all $9$ pairs, so one of them has at most $4$. In a straight row the second wish would need five.
 
 **The beans.** On the first visit row $3$ and column $4$ have lost one, so the bean came from the box where they cross. On the second visit row $2$ and column $3$ have lost one, and row $4$ and column $2$ have won one. So the bean went from row $2$, column $3$ to row $4$, column $2$. The trick fails if the bean stays in its row. Then no row changes, and the columns say from where to where, but not in which row. If the bean stays in its column, it is the same with the roles exchanged.
 

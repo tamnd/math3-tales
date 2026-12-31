@@ -7,7 +7,7 @@ by: "Brennisk, about her box of nails"
 
 Brennisk's ten best nails had names, but she would not say them in front of the others. There was a long one and a bent one, one of copper, one with a square head, and one that had been in the water for a year and did not like to be asked about it. No two were alike. They lay side by side in a flat box, and under each of them Alice had written a number, from $1$ to $10$.
 
-It was the afternoon of the Day of the Two Counts, and the form of the town hall had one more line: "Handfuls of nails: how many are possible?" The carpenters took nails out of this box, one or three or six at a time, and brought them back in the evening. Somebody in the town hall wished to know how many different handfuls there could be.
+It was the afternoon of the Day of the Two Counts, and the form of the town hall had one more line: "Handfuls of nails: how many are possible?" Until Brennisk forgot the number of the lock, the carpenters used to take nails out of this box, one or three or six at a time, and bring them back in the evening. Somebody in the town hall wished to know how many different handfuls there could be.
 
 "Ten times ten," said Oliver. "A hundred." He took nail $4$, put it back, and took nail $9$. That can be done in a hundred ways, and it was a fine answer. But the question had been about something else.
 
@@ -162,6 +162,6 @@ How to read the signs: $n^k$ is $n\cdot n\cdots n$ with $k$ factors, one for eac
 
 ## History notes
 
-**Six dots under a finger.** Louis Braille was fifteen when he showed the director of his school a new way of writing for blind people. The letters are made of raised dots. Each sign has six places, in two rows of three, and at each place there is a dot or there is none. A web page of the American Foundation for the Blind says that sixty-four combinations are possible with one or more of the dots. The number $2^6=64$ is right for all patterns. But one of them has no dot at all, so with one or more dots there are $63$.
+**Six dots under a finger.** Louis Braille was fifteen when he showed the director of his school a new way of writing for blind people. The letters are made of raised dots. Each sign has six places, in two columns of three, and at each place there is a dot or there is none. A web page of the American Foundation for the Blind says that sixty-four combinations are possible with one or more of the dots. The number $2^6=64$ is right for all patterns. But one of them has no dot at all, so with one or more dots there are $63$.
 
 *Source: American Foundation for the Blind, "Braille Invents His Code", online museum of Louis Braille.*

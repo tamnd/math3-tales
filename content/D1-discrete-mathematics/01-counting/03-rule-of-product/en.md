@@ -25,7 +25,7 @@ There are three rows, and each row has four boxes. No box lies in two rows, beca
 
 $$|C\times H|=|C|\cdot|H|=3\cdot4=12$$
 
-This is the **product rule**. It is nothing new, only the sum rule for groups of the same size. Oliver's $7$ was a correct answer too, but to another question. It is the number of things that hang there, and one of them would have been enough if the question had been "What shall I carry to the wash?"
+This is the **product rule**. It is nothing new, only the sum rule for groups of the same size. Oliver's $7$ was a correct answer too, but to another question. It is the number of things that hang there, and it would have been very useful if somebody had asked how much there was to carry to the wash.
 
 ## Two pairs of boots
 
@@ -68,7 +68,7 @@ They got him out backwards, and nothing had to be sawn. But the red coat and the
 
 ![Figure 4. One box is crossed out. The rows have 3, 4 and 4 boxes, so one must add them.](figs/04-en.svg)
 
-The product rule needs rows of the same length. Now they are not of the same length, and no product of "coats times hats" can be right. The sum rule still works: $3+4+4=11$.
+The product rule needs rows of the same length. Now they are not of the same length, and the number of coats times the number of hats is no longer the answer. The sum rule still works: $3+4+4=11$.
 
 Then there is a case that looks dangerous and is not. Alice and Oliver both need a coat, and there are three coats. Alice chooses first and has $3$ choices. Then Oliver has $2$, and which two they are depends on Alice. If she takes the red one, he has green and grey. If she takes the grey one, he has red and green. The coats are different each time, but it is always two of them. So there are $3\cdot2=6$ ways to share out the coats. For each step one must ask only this: does the *number* of choices stay the same, whatever was chosen before?
 
@@ -101,7 +101,7 @@ Oliver was proud, and he wanted to do it once more, from the other end. The last
 
 It is the red coat again: the rows do not have the same length. The numbers are the same numbers, and there are still $648$ of them, but in this order one cannot simply multiply. So begin with the wheel that has a special wish. After that, the others are easy to please.
 
-And how many three-digit numbers have some digit at least twice, such as $277$, $707$ or $555$? One could look for them in many small cases. But each number from $100$ to $999$ either has three different digits or it has not. There are $999-100+1=900$ of them, and the others are the rest, as it was with the dry pulleys:
+And how many three-digit numbers have some digit at least twice, such as $277$, $707$ or $555$? One could look for them in many small cases. But each number from $100$ to $999$ either has three different digits or it has not. There are $999-100+1=900$ of them, and the ones that we want are the rest, as it was with the dry pulleys:
 
 $$900-648=252$$
 

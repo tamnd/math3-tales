@@ -7,7 +7,7 @@ by: "Bà Brennisk, nói về hộp đinh của mình"
 
 Mười cái đinh quý nhất của bà Brennisk đều có tên, nhưng bà không chịu gọi tên cái nào trước mặt những cái khác. Có một cái dài, một cái cong, một cái bằng đồng, một cái đầu vuông, và một cái từng nằm dưới nước cả năm trời, không thích ai hỏi đến chuyện ấy. Không cái nào giống cái nào. Chúng nằm cạnh nhau trong một cái hộp dẹt, và dưới mỗi cái Alice đã viết một số, từ $1$ đến $10$.
 
-Đã sang buổi chiều của Ngày đếm hai lần, và tờ khai của tòa thị chính còn một dòng nữa: "Nắm đinh: có thể có bao nhiêu?" Các bác thợ mộc vẫn lấy đinh trong hộp này, khi một cái, khi ba cái, khi sáu cái, rồi tối đem trả. Ở tòa thị chính có người muốn biết cả thảy có thể có bao nhiêu nắm khác nhau.
+Đã sang buổi chiều của Ngày đếm hai lần, và tờ khai của tòa thị chính còn một dòng nữa: "Nắm đinh: có thể có bao nhiêu?" Hồi bà Brennisk chưa quên số khóa, các bác thợ mộc vẫn lấy đinh trong hộp này, khi một cái, khi ba cái, khi sáu cái, rồi tối đem trả. Ở tòa thị chính có người muốn biết cả thảy có thể có bao nhiêu nắm khác nhau.
 
 "Mười nhân mười," Oliver nói. "Một trăm." Cậu lấy cái đinh số $4$, đặt lại vào hộp, rồi lấy cái số $9$. Làm như thế thì đúng là có một trăm cách, và đó là một đáp số rất ổn. Chỉ có điều người ta hỏi chuyện khác.
 
@@ -160,6 +160,6 @@ Cách đọc các ký hiệu: $n^k$ là tích $n\cdot n\cdots n$ có $k$ thừa 
 
 ## Ghi chú lịch sử
 
-**Sáu chấm dưới đầu ngón tay.** Louis Braille mười lăm tuổi khi ông cho thầy hiệu trưởng xem một cách viết mới dành cho người mù. Chữ được làm bằng những chấm nổi. Mỗi ký hiệu có sáu vị trí, xếp thành hai hàng, mỗi hàng ba vị trí, và ở mỗi vị trí hoặc có chấm hoặc không. Một trang của Hội Người mù Hoa Kỳ (American Foundation for the Blind) viết rằng có thể tạo ra sáu mươi tư tổ hợp từ một hay nhiều chấm. Con số $2^6=64$ là đúng nếu tính mọi kiểu. Nhưng trong đó có một kiểu không có chấm nào, nên từ một chấm trở lên thì có $63$ kiểu.
+**Sáu chấm dưới đầu ngón tay.** Louis Braille mười lăm tuổi khi ông cho thầy hiệu trưởng xem một cách viết mới dành cho người mù. Chữ được làm bằng những chấm nổi. Mỗi ký hiệu có sáu vị trí, xếp thành hai cột, mỗi cột ba vị trí, và ở mỗi vị trí hoặc có chấm hoặc không. Một trang của Hội Người mù Hoa Kỳ (American Foundation for the Blind) viết rằng có thể tạo ra sáu mươi tư tổ hợp từ một hay nhiều chấm. Con số $2^6=64$ là đúng nếu tính mọi kiểu. Nhưng trong đó có một kiểu không có chấm nào, nên từ một chấm trở lên thì có $63$ kiểu.
 
 *Nguồn: American Foundation for the Blind, "Braille Invents His Code", bảo tàng trực tuyến về Louis Braille.*

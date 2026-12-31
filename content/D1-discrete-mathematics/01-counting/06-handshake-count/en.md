@@ -107,7 +107,7 @@ $$3+5+3+3=14=2\cdot7$$
 
 ![Figure 7. The old town. Each bridge has two ends, and each part of the town has reported its own ends.](figs/07-en.svg)
 
-And on the back of the list, in brown ink, stood the rule: "In this town everything is counted from both sides." So that was it. For bridges this is good sense. It was somebody later who had made a law of it for lamps, ropes, coats and nails, which have no other side. The clerks looked at each other. They had come to every last day of October for twenty years.
+And on the back of the list, in brown ink, stood the rule: "In this town everything is counted from both sides." So that was it. For bridges this is good sense. It was somebody later who had made a law of it for lamps, ropes, coats and nails, which have no other side. The clerks looked at each other. They had come here on the last day of October for twenty years.
 
 "And we shall keep it," said the broad clerk after a while. After all, it had just found a paw.
 
@@ -160,7 +160,7 @@ How to read the signs: $d_i$ is read "d i" and is the number of guest $i$. The f
 3. Six guests come to a party, and two people shake hands at most once. Five of them have the numbers $1$, $2$, $3$, $4$ and $5$. What does the lemma say about the sixth? And can you find the number itself?
 
 ::: {.answers}
-**Answers.** 1. The patches have $12\cdot5+20\cdot6=180$ sides. Each seam uses two sides, so there are $90$ seams. The patches also have $180$ corners, and three of them meet each time, so the ball has $60$ corners. 2. With $15$ villages the sum would be $75$, which is odd, so it is impossible. With $14$ villages it would be $70$, so $35$ roads. There is such a plan: put the villages in a ring, and join each one to its two neighbours on both sides and to the village opposite. 3. The sum of the five is $15$, so the sixth number is odd. The guest with $5$ has shaken hands with all others, so the guest with $1$ only with him. The guest with $4$ has shaken hands with all but the guest with $1$. So the guest with $2$ has met the guests with $5$ and $4$, and nobody else. The guest with $3$ needs a third hand besides these two, and only the sixth is left. So the sixth has met the guests with $5$, $4$ and $3$, and the number is $3$.
+**Answers.** 1. The patches have $12\cdot5+20\cdot6=180$ sides. Each seam uses two sides, so there are $90$ seams. The patches also have $180$ corners, and three of them meet each time, so the ball has $60$ corners. 2. With $15$ villages the sum would be $75$, which is odd, so it is impossible. With $14$ villages it would be $70$, so $35$ roads. There is such a plan: put the villages in a ring, and join each one to the two nearest villages on each side and to the village opposite. 3. The sum of the five is $15$, so the sixth number is odd. The guest with $5$ has shaken hands with all others, so the guest with $1$ only with him. The guest with $4$ has shaken hands with all but the guest with $1$. So the guest with $2$ has met the guests with $5$ and $4$, and nobody else. The guest with $3$ needs a third hand besides these two, and only the sixth is left. So the sixth has met the guests with $5$, $4$ and $3$, and the number is $3$.
 :::
 
 ## History notes
