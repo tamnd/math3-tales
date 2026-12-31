@@ -52,7 +52,7 @@ The story takes sixteen days. On Monday they count the book. On Wednesday a scho
 | Tale | Way in | Odd event | Last question |
 | --- | --- | --- | --- |
 | 12.1 | 112 steps and a book | A hat on a page | What does a print say when two nights lie in between? |
-| 12.2 | Benches and jam sandwiches | A chair in the wrong saucer: a cow eats the timetable | Can the tiger get everywhere, at every time? |
+| 12.2 | Benches and jam sandwiches | Eleven sixteenths of the tiger are missing | Can there be a walk that gets to some places only on certain days, or never at all? |
 | 12.3 | A clock that has a tiger in place of a cuckoo | Oliver wants a cake and lands in the pond | How long does one wait for the garden? |
 | 12.4 | A teacher with nineteen children asks how long | The benches start to grow | And if the street had no end? |
 | 12.5 | A moth that cannot find the lamp | Oliver walks by coin and comes back for supper | Do weights exist that stay? |
