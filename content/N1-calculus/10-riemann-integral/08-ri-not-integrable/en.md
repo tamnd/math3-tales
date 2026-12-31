@@ -25,7 +25,7 @@ First the riddle of the two sums. Both had cut the metre into ten strips. Alice 
 
 ## In every strip there is both
 
-"Then we need finer posts," said Mrs Rood. They had helped on every piece of land so far.
+"Then we need finer posts," said Mrs Rood. They had helped almost everywhere so far.
 
 Take a narrow strip, say from $0.7135$ to $0.7160$. The fraction $0.714$ lies in it, so it has a blade. Now go on from $0.714$ by the diagonal of a tile with sides of a tenth of a millimetre. That is about $0.00014$ of a metre, so you are still in the strip, and you stand on bare earth.
 

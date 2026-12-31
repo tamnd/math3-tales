@@ -25,7 +25,7 @@ Trước hết là chuyện hai cái tổng. Cả hai đều đã chia mét đ�
 
 ## Dải nào cũng có cả hai
 
-"Thế thì phải cắm cọc dày hơn," bà Rood nói. Từ đầu tới giờ, ở mảnh đất nào cách ấy cũng có ích.
+"Thế thì phải cắm cọc dày hơn," bà Rood nói. Từ đầu tới giờ, hầu như ở mảnh đất nào cách ấy cũng có ích.
 
 Ta thử lấy một dải hẹp, chẳng hạn từ $0{,}7135$ đến $0{,}7160$. Dải ấy có phân số $0{,}714$, nên có một ngọn cỏ. Bây giờ từ $0{,}714$ ta đi thêm một đường chéo của viên gạch có cạnh một phần mười milimét. Đoạn ấy dài khoảng $0{,}00014$ mét, nên ta vẫn còn ở trong dải, và đang đứng trên đất trống.
 
