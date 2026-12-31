@@ -1,53 +1,66 @@
-"""Every number of N1 9.4: the four lay-bys, what the later lines are worth, the puzzles, and the sticky runners."""
-from math import cos, factorial
+"""The numbers of tale 9.4: level spots on a path, and how closely two curves keep together. The drawings import them."""
+from math import cos
 
-corners = {'well': [0, 0, -2, 0, 0], 'bakery': [0, 0, 0, 6, 0], 'church': [0, 0, 0, 0, -24], 'school': [0, 0, 0, 0, 24]}
-
-
-def ground(card):
-    return lambda x: sum(c*x**k/factorial(k) for k, c in enumerate(card))
+# the spots of the five scraps: (sign, power), one unit is 10 metres along the path and upwards
+SPOTS = {'A': (1, 2), 'B': (-1, 2), 'C': (1, 3), 'D': (1, 4), 'E': (-1, 4)}
 
 
-def kind(card):                                 # the rule of the tale
-    if card[1]:
-        return 'not level'
-    k, c = next((k, c) for k, c in enumerate(card) if k > 1 and c)
-    return 'shelf' if k % 2 else 'hollow' if c > 0 else 'hill'
+def spot(name, x):
+    sign, n = SPOTS[name]
+    return sign * x**n
 
 
-def look(card):                                 # the same by looking, close to the middle
-    f = ground(card)
-    a, b = (f(s*.05)-f(0) for s in (-1, 1))
-    return 'hollow' if a > 0 and b > 0 else 'hill' if a < 0 and b < 0 else 'shelf'
+def numbers(name):
+    """The first four numbers at the spot after the height: slope, bend, third, fourth."""
+    sign, n = SPOTS[name]
+    fact = {2: 2, 3: 6, 4: 24}[n]
+    return [sign * fact if k == n else 0 for k in (1, 2, 3, 4)]
 
 
-assert {k: kind(c) for k, c in corners.items()} == {'well': 'hill', 'bakery': 'shelf', 'church': 'hill', 'school': 'hollow'}
-assert all(kind(c) == look(c) for c in corners.values())
-assert all(abs(ground(corners['bakery'])(x)-x**3) < 1e-12 and abs(ground(corners['school'])(x)-x**4) < 1e-12 for x in (-1, -.5, .3, 1))
-assert ground(corners['bakery'])(1) == 1 and ground(corners['bakery'])(-1) == -1
+def slope_a(x):
+    return 2 * x
 
-# a tenth of a rope is four metres: a centimetre at the well, a millimetre above the bakery
-assert round(ground(corners['well'])(.1)*1000) == -10 and round(ground(corners['bakery'])(-.1)*1000) == -1
 
-# the next line, with no floor over 24, against the cube
-assert [round(24*x**4/factorial(4)/x**3, 9) for x in (1, .5, .1)] == [1, .5, .1]
+def path(x):
+    """The path with a hill at -1 and a hollow at 1, heights in metres."""
+    return x**3 - 3 * x
 
-# figure 3: half a rope
-assert [100*.5**n for n in (2, 3, 4)] == [25, 12.5, 6.25]
 
-# puzzles
-f, d, e = (lambda x: x**4-2*x*x), (lambda x: 4*x**3-4*x), (lambda x: 12*x*x-4)
-assert [(d(x), e(x), f(x)) for x in (-1, 0, 1)] == [(0, 8, -1), (0, -4, 0), (0, 8, -1)]
-assert abs((cos(.001)-1)/.001**2+.5) < 1e-6
-third = [7, 0, 0, 0, 0, -120, 720]
-assert kind(third) == look(third) == 'shelf' and all(abs(ground(third)(x)-(7-x**5+x**6)) < 1e-12 for x in (-.5, .2, .7)) and ground(third)(.1) < 7
+# rails, in metres: a straight track, then a circle of radius R
+R, LONG, SPEED = 500, 100, 20
 
-# runners that hold up to one metre in a hundred: the slope in metres for a rope of 40 metres is 0.4
-assert abs(2*(8/40)-.4) < 1e-12 and 14.5 < 40*(.4/3)**.5 < 15
 
-# the cards of the play
-play = [([0, 0, -2, 0, 0, 0, 0], 'hill'), ([0, 0, 0, 6, 0, 0, 0], 'shelf'), ([5, 0, 3, -6, 0, 0, 0], 'hollow'),
-        ([0, 1, 4, 0, 0, 0, 0], 'not level'), ([0, 0, 0, 0, 24, 0, 0], 'hollow'), ([2, 0, 0, 0, 0, -120, 720], 'shelf'), ([0, 0, 0, 0, -24, 0, 720], 'hill')]
-assert all(kind(c) == k and (k == 'not level' or look(c) == k) for c, k in play)
-assert 47+13 == 60
-print('sums ok')
+def easy(x):
+    """A piece of track whose bend grows evenly from 0 to 1/R over LONG metres."""
+    return x**3 / (6 * R * LONG)
+
+
+if __name__ == '__main__':
+    assert numbers('A') == [0, 2, 0, 0] and numbers('B') == [0, -2, 0, 0] and numbers('C') == [0, 0, 6, 0]
+    assert numbers('D') == [0, 0, 0, 24] and numbers('E') == [0, 0, 0, -24]
+    # heights in millimetres, one metre (x = 0.1) to the left and to the right
+    mm = {k: [round(spot(k, x) * 10000, 6) for x in (-.1, .1)] for k in SPOTS}
+    assert mm == {'A': [100, 100], 'B': [-100, -100], 'C': [-10, 10], 'D': [1, 1], 'E': [-1, -1]}
+    assert [round(slope_a(x), 9) for x in (-.2, -.1, 0, .1, .2)] == [-.4, -.2, 0, .2, .4]
+    # the path
+    assert path(-1) == 2 and path(1) == -2 and path(-2) == -2 and path(-3) == -18
+    assert all(path(x / 100) > -2 for x in range(-199, 1000) if x != 100) and all(path(x / 100) < -2 for x in range(-1000, -200))
+    # the second derivative 6x: -6 at the hill, 6 at the hollow
+    h = 1e-4
+    assert [round((path(c + h) - 2 * path(c) + path(c - h)) / h**2) for c in (-1, 1)] == [-6, 6]
+    # x^2 - 10x^3: the first piece and the next one, in millimetres
+    pair = [(round(x**2 * 1e4, 6), round(10 * x**3 * 1e4, 6)) for x in (.1, .01)]
+    assert pair == [(100, 100), (1, .1)]
+    assert all(x**2 - 10 * x**3 > 0 for x in (i / 1000 for i in range(-500, 100)) if x)
+    # the ends of the three small drawings, in metres
+    assert [round(10 * spot(k, .5), 4) for k in 'CDE'] == [1.25, .625, -.625]
+    # the field: a fence of 40 metres around a rectangle
+    assert max(range(21), key=lambda x: x * (20 - x)) == 10 and 10 * 10 == 100
+    # rails
+    assert abs(SPEED**2 / R - .8) < 1e-12 and 9.81 / .8 > 12 and round(easy(LONG), 2) == 3.33
+    assert abs((easy(LONG + .01) - 2 * easy(LONG) + easy(LONG - .01)) / 1e-4 - 1 / R) < 1e-7
+    # the questions
+    q = lambda x: x**4 - 2 * x**2
+    assert q(1) == q(-1) == -1 and q(0) == 0 and all(q(x / 100) >= -1 for x in range(-300, 301))
+    assert round((1 - cos(.1)) / .1**2, 2) == .5
+    print('ok')

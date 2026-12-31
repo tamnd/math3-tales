@@ -1,225 +1,170 @@
 ---
 title: Có thể sai tới đâu?
+form: 2
+quote: "Tôi có lạc thì cũng chỉ lạc trong vòng hai con phố. Thế nên chẳng ai phải đi tìm."
+by: "Người đưa thư ca đêm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa thứ Bảy chị bưu tá từ trên núi xuống. Tuyết phủ phẳng con đường, và phải có người cắm cọc cho chị, mỗi cái cọc dài vừa với chỗ đất sâu. Tấm bản đồ cũ chỉ còn lại một góc. Từ những con số trên góc ấy, người sao chép Quilsev đã vẽ con đường ba lần. Ở cổng, cả ba bản sao đều giống nhau. Ra xa thì mỗi bản nói một kiểu.
+Phía trên bàn làm việc của người sao chép có treo một câu đóng khung. *Muốn biết mình sai bao nhiêu, trước hết phải biết thế nào là đúng.* Chữ viết rất đẹp, nhưng ai đó đã gạch ngang một nét mực đỏ. Người gạch chính là bà.
+
+Hôm ấy bể bơi thành phố đặt một con sóng. Sóng cưa từ ván gỗ, treo trên cửa vào, nhô cao một mét so với đường giữa và chạy dài ba mét về bên phải cây đinh. Bản vẽ cũ đã vào bụng chuột. Ông quản lý viết rằng con sóng phải lắp vừa cái khung có sẵn trên tường, và cái khung ấy chỉ châm chước được một xentimét. Vậy xin bà ghi rõ trên giấy: bản chép này sai bao nhiêu?
+
+Oliver thấy đòi hỏi ấy thật vô lý. Nếu bà biết mình sai bao nhiêu thì bà đã sửa rồi, còn sai gì nữa. Chưa biết đường cong đúng thì làm sao nói được bản chép sai bao nhiêu?
+
+## Bác lái xe không nhớ đường
+
+Nói được, chỉ cần thêm hai chữ "nhiều nhất". Ở Chương 8 có một bác lái xe như thế. Bác không nhớ mình đã rẽ những đâu, nhưng chưa lúc nào bác chạy quá $60$ kilômét một giờ, và bác chạy nửa tiếng. Vậy bác chỉ ở cách đây nhiều nhất $30$ kilômét. Không cần biết bác đang ở đâu. Tốc độ có giới hạn thì quãng đường cũng có giới hạn.
+
+::: {.verse}
+**Bác lái xe đêm**
+
+| Đêm qua chẳng nhớ đường đi,
+| Chỉ hay sáu chục là khi chạy mau.
+| Nửa giờ, dù rẽ về đâu,
+| Vẫn trong ba chục trước sau quanh nhà.
+|
+| Hỏi rằng bác ở gần, xa?
+| Xin thưa chưa biết. Chỉ là không hơn.
 :::
 
-Trên bàn của người sao chép có treo một cái khung. Ai cũng tưởng trong khung phải là một bức tranh hay một tấm bằng. Hoá ra là một dòng chữ nắn nót, *Phải biết cái đúng trước đã chứ*, và một gạch đỏ thật đậm gạch ngang qua dòng chữ.
+![Hình 1. Đường đi của bác lái xe. Bác có thể ở bất cứ đâu giữa hai vạch, và sau nửa giờ thì cách chỗ xuất phát nhiều nhất 30 kilômét.](figs/01-vi.svg)
 
-"Cái gì thế ạ?" Oliver hỏi. Lúc ấy là tám giờ sáng thứ Hai.
+Với con sóng cũng cần một giới hạn như vậy. Đường cong là $\sin x$, một đơn vị là một mét. Độ dốc của nó là $\cos x$, độ uốn là $-\sin x$, và cứ sau bốn lần lại quay về đầu. (Các quy tắc này được chứng minh ở Chương 16, ở đây ta tạm tin.) Sin hay cosin thì không bao giờ vượt quá $1$ hay xuống dưới $-1$. Nhờ đó, chưa nhìn thấy con sóng bà đã biết một điều về nó: *đạo hàm nào của nó cũng nằm giữa $-1$ và $1$, tại mọi chỗ.* Một giới hạn như thế ta gọi là một cái **trần**.
 
-"Câu mà trong phòng này không ai được nói," bà Quilsev bảo. "Ai nói thì phải đãi mỗi người một cái bánh sữa. Thầy ta treo lên đấy."
+## Xuống cầu thang
 
-Cả đêm bà không ngủ. Trên bàn có một tờ giấy vẽ con đường, một tờ rất đẹp, có ngọn đồi, có cả chỗ đất bắt đầu trũng xuống. Góc dưới bên phải in sẵn cái dòng mà ở Sắp Đến tờ nào cũng có:
+Bản chép đầu tiên bà làm từ các số $0$, $1$, $0$, $-1$, $0$ ở chỗ cây đinh:
 
-*Bản sao này sai nhiều nhất là* ........ *Ký tên:* ........
+$$T_4(x)=x-\frac{x^3}{6}.$$
 
-Hai chỗ trống vẫn còn trống.
+Bà không nhìn con sóng, cũng không nhìn bản chép. Bà nhìn hiệu $d$, tức con sóng trừ bản chép. Đó chính là phần sai, và nó có hai điểm tốt. Một là ở chỗ cây đinh, độ cao, độ dốc, độ uốn, số thứ ba và số thứ tư của $d$ đều bằng $0$, vì ở đó bản chép có cùng các số ấy với con sóng. Hai là đạo hàm cấp năm của $d$ cũng chính là đạo hàm cấp năm của con sóng, vì $x^3$ lần lượt thành $3x^2$, $6x$, $6$, rồi từ đó bằng $0$. Vậy đạo hàm cấp năm của $d$ có trần là $1$.
 
-"Thế này thì ta không được phép đưa cho ai," bà nói. "Luật là thế. Mà luật ấy tốt. Người ta cưa cọc theo tờ giấy của ta thì người ta phải biết tin được đến đâu. Mùa hè thì ta cắp tờ giấy với cái thước, đi dọc con đường mà so. Mùa đông thì chỉ có đi trên khăn trải bàn."
+Từ đó bà đi xuống, mỗi lần một bậc. Gọi $s$ là quãng đi tính từ cây đinh.
 
-"Thế thì chịu rồi ạ!" Oliver nói. "Muốn biết sai bao nhiêu thì phải biết cái đúng trước đã ch..."
+- Đạo hàm cấp bốn của $d$ xuất phát từ $0$, có độ dốc nhiều nhất là $1$. Giống bác lái xe, đi hết quãng $s$ thì nó nhiều nhất là $s$.
+- Đạo hàm cấp ba xuất phát từ $0$, có độ dốc nhiều nhất là $s$. Mà $\frac{s^2}2$ cũng xuất phát từ $0$ và có độ dốc đúng bằng $s$. Hai người khởi hành ở cùng độ cao, người này không lúc nào leo nhanh hơn người kia thì không thể ở cao hơn người kia. Vậy đạo hàm cấp ba nhiều nhất là $\frac{s^2}2$.
+- Cũng thế, độ uốn của $d$ nhiều nhất là $\frac{s^3}6$, vì biểu thức này có độ dốc $\frac{s^2}2$.
+- Độ dốc của $d$ nhiều nhất là $\frac{s^4}{24}$.
+- Và bản thân $d$ nhiều nhất là $\frac{s^5}{120}$.
 
-Cậu bịt miệng lại. Muộn mất rồi.
+Đạo hàm cấp năm cũng không bao giờ xuống dưới $-1$. Vẫn những bậc ấy cho thấy $d$ không bao giờ xuống dưới $-\frac{s^5}{120}$. Bên trái cây đinh, ta đi theo chiều ngược lại và gặp đúng những số ấy. Ở cuối con sóng, tại $s=3$, các bậc thang cao thế này:
 
-"Năm cái bánh sữa," có tiếng nói từ phía bàn có con mèo, chỗ giáo sư Abel đang ngồi.
+| Bậc | Đạo hàm cấp bốn | Cấp ba | Độ uốn | Độ dốc | Phần sai $d$ |
+|---|---:|---:|---:|---:|---:|
+| Nhiều nhất | $s$ | $\frac{s^2}{2}$ | $\frac{s^3}{6}$ | $\frac{s^4}{24}$ | $\frac{s^5}{120}$ |
+| Tại $s=1$ | 1 | 0,5 | 0,167 | 0,042 | 0,008 |
+| Tại $s=3$ | 3 | 4,5 | 4,5 | 3,4 | 2,0 |
 
-## Số hạng tiếp theo
+![Hình 2. Cầu thang. Đường nào cũng là độ dốc của đường kế tiếp, và cũng xuất phát từ 0. Đường cuối cùng là giới hạn cho phần sai.](figs/02-vi.svg)
 
-Trong lúc đi mua bánh, Oliver thấy xấu hổ, mà lúc xấu hổ thì bao giờ cậu cũng nghĩ nhanh.
+Cách cây đinh một mét, bản chép sai nhiều nhất $8$ milimét. Muốn nói vậy chẳng cần biết con sóng. Cách ba mét thì nó có thể sai tới hai mét, và một con sóng như thế đủ làm khách bơi bỏ chạy. Bà cần thêm số. Trong cầu thang không có gì phụ thuộc vào số $4$. Nếu bản chép dùng $n$ đạo hàm, và $M$ là trần của đạo hàm kế tiếp trên suốt quãng đi, thì vẫn những bậc ấy dẫn tới
 
-"Dễ lắm ạ," cậu nói khi quay về. "Bản sao thứ hai sai là vì thiếu số hạng thứ ba. Vậy cái sai *chính là* số hạng thứ ba. Chỉ cần tính thêm một số hạng nữa, không vẽ nó, mà ghi nó xuống góc dưới."
+$$|f(x)-T_n(x)|\le M\cdot\frac{s^{n+1}}{(n+1)!},\qquad s=|x-a|.$$
 
-Đơn giản đến nỗi không ai nghĩ ra điều gì để cãi. Ngay cả người sao chép cũng ngừng nhai.
+Ta gọi đây là lời hứa của bản chép. Với con sóng thì lúc nào cũng lấy được $M=1$.
 
-"Cháu thử với cái mà mình biết cái đúng xem," giáo sư nói. "*Biết* thì được. Chỉ không được nói ra thôi."
+| Bản chép dừng ở | Độ cao tại 3 mét | Lời hứa: sai nhiều nhất | Sai thật |
+|---|---:|---:|---:|
+| $x^3$ | −1,5000 | 2,0250 | 1,6411 |
+| $x^5$ | 0,5250 | 0,4339 | 0,3839 |
+| $x^7$ | 0,0911 | 0,0542 | 0,0500 |
+| $x^9$ | 0,1453 | 0,0044 | 0,0042 |
+| $x^{11}$ | 0,1409 | 0,0003 | 0,0002 |
 
-Thế là Oliver lấy mẩu giấy hôm qua, $x\cdot x\cdot x$ nhìn từ chỗ một, có bốn số hạng $1$, $3u$, $3u^2$, $u^3$. "Cháu chỉ vẽ số hạng đầu. Cái đường nằm ngang. Sang bên một bước nó bảo là một, mà đúng ra là tám. Vậy là sai bảy." Cậu nhìn số hạng tiếp theo. "Ba."
+Lúc ấy bà chỉ có ba cột đầu. Cột cuối mãi về sau mới đo được, khi có người tìm thấy con sóng cũ dưới hầm. Bà chọn hàng có $x^9$, ghi vào góc tờ giấy *sai nhiều nhất 5 milimét*, rồi ký tên.
 
-"Bảy có phải là ba đâu," Alice nói.
+![Hình 3. Con sóng màu xám và bốn bản chép. Tại ba mét, mắt thường không còn phân biệt được bản có lũy thừa chín với con sóng.](figs/03-vi.svg)
 
-"Anh thấy rồi." Cậu vẽ hai số hạng. Một với ba là bốn. "Sai bốn. Còn số hạng tiếp theo thì bảo... ba." Cậu đặt bút chì xuống. "Lại ba. Cả hai lần đều thiếu. Nó không phải là cái sai. Nó mới là chỗ cái sai *bắt đầu* thôi."
+## Lối tắt của Oliver
 
-Cậu ăn cái bánh sữa của mình, và chẳng thấy ngon.
+Oliver xem bảng và cho rằng chẳng cần cầu thang. Sau $x^9$, mảnh kế tiếp là $\frac{x^{11}}{11!}$, tại $x=3$ nó bằng $0{,}0044$. Vậy phần sai nhiều nhất là bằng mảnh đầu tiên bị bỏ lại! Cậu xin ký chiếc loa kèn ở truyện trước theo quy tắc này. Bản chép $T_2=1+x+\frac12x^2$ ở miệng loa, tại $x=1$, có độ cao $2{,}5$. Mảnh kế tiếp là $\frac16x^3$. Một đơn vị là mười xentimét, nên mảnh ấy là $1{,}7$ xentimét.
 
-Nhưng Alice vẫn đang nhìn số bảy. "Sang bên một bước mà nó lên được bảy," cô nói. "Vậy trung bình là nó lên với độ dốc bảy. Mà lúc đầu độ dốc là ba. Lúc cuối là mười hai. Thế thì *đâu đó* ở giữa..."
+Nhưng ở đó bán kính chiếc loa là $27{,}2$ xentimét, còn bản chép là $25$. Sai mất $2{,}2$ xentimét.
 
-"Mười tám!" Oliver kêu lên. "Số mười tám của anh! Anh đi lúc chậm hơn, lúc nhanh hơn, nên ở giữa anh phải đi đúng mười tám! Đâu đó nó dốc đúng bảy!"
+Quy tắc hỏng ở đâu? Mảnh kế tiếp lấy số thứ ba ở chỗ cây đinh, và ở đó nó bằng $1$. Trên đường ra miệng loa, nó đâu có giữ nguyên là $1$. Đạo hàm cấp ba của chiếc loa cũng chính là chiếc loa, nên nó tăng từ $1$ lên $2{,}72$. Lấy giá trị nhỏ nhất, cầu thang cho $\frac16$. Lấy giá trị lớn nhất, cầu thang cho $\frac{2{,}72}6=0{,}45$. Phần sai thật phải nằm giữa hai số này, và đúng thế: nó là $0{,}218=\frac{1{,}31}6$. Còn $1{,}31$ là một giá trị mà số thứ ba có đi qua, tại $x\approx0{,}27$.
 
-"Vậy cái sai vẫn là số hạng tiếp theo," Alice nói. "Độ dốc nhân với bước. Chỉ có điều độ dốc không đọc ở đây. Phải đọc ở đâu đó ở giữa."
+![Hình 4. Đạo hàm cấp ba của chiếc loa trên đường từ cây đinh ra miệng loa. Có một chỗ nó bằng 1,31, và lấy giá trị này thì mảnh kế tiếp cho đúng phần sai.](figs/04-vi.svg)
 
-Hai đứa thử với số bốn. Số hạng tiếp theo là nửa độ cong nhân với $u\cdot u$. Muốn được bốn thì độ cong phải là tám. Ở chỗ một nó là sáu, ở chỗ hai nó là mười hai.
+Lần nào cũng vậy. Phần sai có dạng của mảnh kế tiếp, nhưng đạo hàm thì lấy tại một chỗ $c$ nào đó trên đường đi:
 
-"Sáu, đâu đó là tám, rồi mười hai," Oliver nói chậm rãi. "Vậy số hạng tiếp theo là đúng. Chỉ có điều đọc nó không đúng chỗ."
+$$f(x)-T_n(x)=\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}.$$
 
-"Thế đúng chỗ là chỗ nào?" người sao chép hỏi. Bà đã rút cây bút trên tai xuống.
+Đây là **phần dư Taylor dạng Lagrange**. Lý do chính là điều vừa thấy. Nếu trên đường đi đạo hàm có giá trị nhỏ nhất và giá trị lớn nhất thì phần sai nằm giữa cầu thang dựng bằng giá trị nhỏ nhất và cầu thang dựng bằng giá trị lớn nhất. Vậy nó ứng với một giá trị nào đó ở giữa. Đạo hàm đã bằng $1$ ở chỗ này và $2{,}72$ ở chỗ kia thì ở giữa phải có chỗ bằng $1{,}31$, vì nó không nhảy qua một giá trị nào (Chương 8). Với $n=0$, đó là định lý giá trị trung bình: có một lúc tốc độ đúng bằng tốc độ trung bình. Khi đạo hàm không có giá trị nhỏ nhất và lớn nhất thì công thức vẫn đúng, nhưng điều này ta tạm tin.
 
-Hai đứa nhìn nhau.
+$c$ nằm ở đâu? Định lý không nói. Với chiếc loa ta tính ra được chỉ vì đã biết phần sai từ trước. Thế nên người ta dùng cái trần: $c$ ở đâu mặc lòng, đạo hàm ở đó cũng nhiều nhất là $M$. Với con sóng, quy tắc của Oliver đúng là nhờ may, vì số kế tiếp ở cây đinh vừa khéo bằng cái trần.
 
-"Đâu đó ạ," Alice nói.
+## Hai trợ thủ và một ngày xui
 
-![Hình 1. Ở chỗ 2, bản sao nằm ngang sai mất bảy. Ở một điểm đỏ nào đó ở giữa, đường cong dốc đúng bảy. Không ai cần biết điểm ấy nằm ở đâu.](figs/1-between.svg)
+Có hai thứ làm cho lời hứa nhỏ đi. Thứ nhất là lũy thừa của $s$. Trong lời hứa của $T_2$ có $s^3$. Cách cây đinh một xentimét thay vì mười thì nó nhỏ đi một nghìn lần. Thứ hai là giai thừa ở mẫu số, và nó giúp được cả ở chỗ xa. Với $s=3$, các số $\frac{3^k}{k!}$ là
 
-## Con dấu
+$$3;\quad4{,}5;\quad4{,}5;\quad3{,}4;\quad2{,}0;\quad1{,}0;\quad0{,}4;\quad0{,}16;\quad0{,}05;\quad\ldots$$
 
-"*Đâu đó*," bà Quilsev nói, "thì cũng giống như *gần* với *sắp*." Bà lại đặt bút xuống.
+Mỗi số bằng số đứng trước nhân với $3$ rồi chia cho $k$. Khi $k$ còn nhỏ hơn $3$ thì chúng tăng. Từ $k=6$ trở đi, mỗi số nhiều nhất bằng một nửa số đứng trước. Với $s=100$ thì phải tới $k=200$ mới được như thế, và trước đó các số lớn lên khủng khiếp. Nhưng rốt cuộc giai thừa vẫn thắng.
 
-Mọi người im lặng. Dưới nhà có người đang giũ bột trong bao. Alice cầm góc bản đồ khô lên, vì có cái gì trong tay thì dễ nghĩ hơn. Cô lật nó lại. Mặt sau có một con dấu tròn, đỏ, đóng hơi lệch.
+![Hình 5. Các số 3^k/k!. Ban đầu chúng tăng, về sau giai thừa thắng.](figs/05-vi.svg)
 
-*KHÔNG TẦNG NÀO QUÁ 1.*
+Vậy với trần là $1$, lời hứa cho con sóng giảm dần về $0$ tại mọi chỗ, nếu ta dùng ngày càng nhiều số. Tổng vô hạn cho ra chính con sóng:
 
-"Cái này nghĩa là gì ạ?"
+$$\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots$$
 
-"À, cái ấy," người sao chép nói. "Bản đồ cũ nào mà chẳng có. Ta vẫn tưởng là quy định về xây nhà. Ở đây không ai xây cao, vì tuyết."
+Trên quãng từ $0$ đến $x$, chiếc loa cũng có một cái trần chung cho mọi đạo hàm, đó là độ cao lớn nhất của nó trên quãng ấy. Vì thế $e^x=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$ với mọi $x$. Một tổng vô hạn như vậy gọi là **chuỗi Taylor**.
 
-Alice đưa góc giấy lên sát mắt, nhìn mặt trước, rồi nhìn mặt sau. Độ cao, độ dốc, độ cong, độ cong của độ cong, cứ thế. *Tầng.* "Cháu nghĩ là không phải nói về nhà đâu ạ," cô nói.
+Nhưng tất cả đều treo trên cái trần, mà cái trần có thể tăng theo $n$. Chiếc cầu trượt $\frac1{1-x}$ có độ uốn $\frac2{(1-x)^3}$. Từ cây đinh tới $x=\frac12$, số này nhiều nhất là $2\cdot2^3=16$. Vậy lời hứa của $T_1$ là $\frac{16}2\cdot\frac14=2$. Đạo hàm cấp ba là $\frac6{(1-x)^4}$, trên quãng ấy nhiều nhất là $6\cdot2^4=96$, nên lời hứa của $T_2$ là $\frac{96}6\cdot\frac18=2$. Phần kia nhỏ đi bao nhiêu thì cái trần cao lên bấy nhiêu, và cứ thế mãi: với $n$ nào lời hứa cũng bằng $2$. Trong khi đó, mỗi lần thêm số, phần sai thật lại giảm một nửa. Vậy có lời hứa đúng mà vẫn chẳng dùng được vào việc gì.
 
-Đúng lúc ấy Oliver bật dậy, làm cái ghế đổ kềnh ra.
+## Con đường đã đi
 
-"Cháu *cần gì* biết chỗ ấy ở đâu!" cậu kêu lên. "Kệ nó! Nó thích ở đâu thì ở! Cả con đường không có chỗ nào dốc quá một, không có chỗ nào cong quá một, chẳng có cái gì ở đâu quá một cả! Vậy nó ở chỗ nào thì con số cháu đọc được ở đấy cũng *nhiều nhất là một*!"
+![Hình 6. Đường đi của truyện này. Một ý, cái cầu thang, dẫn tới hai kết quả.](figs/06-vi.svg)
 
-Thế với bản sao thứ nhất, tức là đường thẳng, thì điều ấy nói gì? Nó đúng độ cao và đúng độ dốc. Cái nó không biết bắt đầu từ độ cong, mà độ cong nhiều nhất là một. Đi được một dây thì con đường có thể cách đường thẳng nhiều nhất bao nhiêu? Trước khi đọc tiếp, bạn thử tìm một con số.
+::: {.verse}
+**Chữ ký**
 
-## Đi lên cầu thang
-
-"Từ từ đã," người sao chép nói. "Ta sắp ký tên vào đấy cơ mà."
-
-Thế là Alice đi cầu thang. Bên cạnh cô có cầu thang thật, chín bậc từ gác xép xuống tiệm bánh, và thế cũng giúp được nhiều. "Cháu lấy con đường trừ đi bản sao," cô nói. "Lấy phần còn thừa ra. Đấy là cái sai, và cháu muốn biết nó lớn được đến đâu. Ở cổng nó bằng không. Độ dốc của nó ở cổng cũng bằng không, vì bản sao đúng độ dốc rồi. Còn độ cong của nó thì chính là độ cong của con đường. Đường thẳng làm gì có độ cong."
-
-"Nhiều nhất là một," Oliver nói.
-
-"Bây giờ cháu đi lên. Độ cong nhiều nhất là một thì cứ mỗi dây độ dốc tăng thêm nhiều nhất là một. Mà nó bắt đầu từ không. Vậy sau $x$ dây độ dốc nhiều nhất là $x$." Cô bước lên một bậc. "Mà một cái gì đó bắt đầu từ không, đi với tốc độ nhiều nhất là $x$..."
-
-"Là cái nút bấc," Oliver nói. "Chỉ khác là lúc nào cũng đi với tốc độ lớn nhất được phép. Một nửa của $x\cdot x$!"
-
-"Vậy sau một dây thì đường thẳng sai nhiều nhất nửa mét. Con đường muốn làm *gì* thì làm." Cô đang đứng cao hơn lúc nãy hai bậc, và chính cô cũng hơi ngạc nhiên. "Còn nếu ba tầng đầu đều đúng thì lên thêm một tầng nữa. Lúc ấy có số ba rơi ra. Một phần sáu của $x\cdot x\cdot x$. Rồi đến một phần hai mươi tư. Lần nào cũng là số hạng tiếp theo, chỉ có điều bên trong là con số lớn nhất mà con dấu cho phép."
-
-"Mà số không cũng tính nữa," Oliver nói. Bây giờ cậu đã kéo tờ giấy về trước mặt. "Ở cổng độ cong là không, mà đường thẳng thì không cong. Vậy là về độ cong nó cũng đúng, chẳng mất gì cả! Đến tầng *ba* nó mới không biết gì. Còn bản thứ hai thì đúng luôn cả tầng bốn. Đến tầng *năm* nó mới không biết gì."
-
-"Vậy là $x\cdot x\cdot x\cdot x\cdot x$ chia cho một trăm hai mươi," Alice nói. "Đi được một dây thì chưa đến một xăng-ti-mét."
-
-Người sao chép không nói gì. Bà lấy thước và kẻ hai nét mảnh, một nét ở trên bản sao, một nét ở dưới. Ở cổng, hai nét nằm đè lên bản sao. Rồi chúng tách ra, lúc đầu rất chậm, về sau thì như một cái miệng đang há.
-
-"Ở trong này," bà nói. "Con đường ở trong này. Ở đâu thì ta không biết. Nhưng ta biết nó không ra được."
-
-![Hình 2. Bản sao có hai số hạng, và dải băng quanh nó. Con đường thật chạy đâu đó ở bên trong. Quá mét thứ 57, dải băng rộng hơn năm xăng-ti-mét về mỗi phía.](figs/2-band.svg)
-
-## Mỗi số hạng ba mươi mét
-
-"Một cái cọc được phép sai năm xăng-ti-mét," bà Quilsev nói. "Quá thế thì sợi dây phía trên bắt đầu võng, và chị bưu tá sẽ nói to cho cả phố nghe chị ấy nghĩ gì về chúng ta."
-
-Sau đó thì chỉ còn việc tính, và Oliver tính. Với mỗi bản sao, cậu tìm chỗ mà lời hứa vừa đúng năm xăng-ti-mét.
-
-| Số số hạng trong bản sao | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-|---|---|---|---|---|---|---|---|
-| Dùng được đến mét thứ | 26 | 57 | 88 | 118 | 149 | 180 | 210 |
-
-"Mọi người nhìn này," cậu nói. "Mỗi số hạng mua được ba mươi mét. Lần nào cũng thế! Cứ như là đường bán theo khúc." Cậu đưa ngón tay dọc theo hàng số. Tờ giấy hết ở mét một trăm tám mươi tám. "Sáu thì chưa đủ. Bảy thì đủ. Mà với bảy số hạng thì cái cọc cuối cùng..." Cậu tính hết hai tờ giấy. "Chín mươi hai phần trăm của một xăng-ti-mét."
-
-"Một," người sao chép nói. "Ta làm tròn lên. Bao giờ cũng lên." Bà chấm bút, và mọi người nín thở, vì đã lâu lắm rồi bà mới lại làm việc này giữa mùa đông. Bà viết, tay không hề run.
-
-*Bản sao này sai nhiều nhất là* một xăng-ti-mét. *Ký tên:* Quilsev.
-
-Ở cửa có một ông mặc áo khoác xám, mũ đã bỏ ra cầm tay. "Edmund & Sons," ông nói khẽ. "Chúng tôi cho thuê cả sai số nữa. Sai số bằng *không*, thưa bà, có khung hẳn hoi. Tính theo nửa giờ. Chỉ cần trả lại trước khi có người đo."
-
-"Đi ra," bà Quilsev nói.
-
-"Thế còn phần còn lại ạ?" Alice hỏi. "Chị bưu tá phải đi hai trăm bốn mươi mét. Mà tờ này hết ngay ở giữa chỗ trũng."
-
-"Phần còn lại là cái ao. Tờ ấy ta có từ ba mươi năm nay." Người sao chép kéo ngăn kéo và đặt tờ thứ hai bên cạnh tờ thứ nhất. Mép giấy đã ngả vàng. Trên giấy gần như chẳng có gì, chỉ một dấu chữ thập với mấy số không, và một đường nằm ngang từ trái sang phải. Alice đọc dòng chữ ở dưới, rồi đọc lại lần nữa.
-
-*Bản sao này sai nhiều nhất là* không. *Ký tên:* Quilsev.
-
-"Không ạ?" cô nói. Ở Sắp Đến, đến con mèo cũng còn có một con số.
-
-"Hồi ấy ta còn trẻ," người sao chép nói, "mà chỗ ấy thì phẳng lì." Rồi bà đẩy ngăn kéo lại.
-
-::: {.play #sign-the-copy}
-![](figs/play-still.svg)
-
-**Bạn dám ký bao nhiêu?** Bạn thấy một bản sao và con dấu cho tầng đầu tiên mà nó không biết gì. Bạn chọn dải băng rộng bao nhiêu rồi ký. Hứa ít quá thì sẽ có một đường cong hiện ra, cùng góc giấy, cùng con dấu, mà đi ra khỏi dải băng của bạn. Hứa nhiều quá thì tờ giấy vẫn đúng, nhưng chẳng ai cưa cọc theo nó được. Chơi trên giấy thì bạn lấy bản sao nằm ngang 2 và con dấu "độ dốc không quá 1". Sau ba bước, đường cong có thể cách nó bao nhiêu?
+| Ký là "đúng đấy": lời suông.
+| Ghi "sai một tấc là cùng": ngủ yên.
+| Tấc mà hóa dặm, chẳng phiền,
+| Lời ghi vẫn đúng, còn nguyên trên tường.
+|
+| Thật thà, lễ độ, khiêm nhường,
+| Chỉ là chẳng ích cho phường thợ cưa.
 :::
+
+Ở đầu cuối, con sóng cao hơn bản gốc bốn milimét, đúng trong mức ghi ở góc tờ giấy, và cái khung châm chước được. Ông quản lý gửi biếu một tấm vé bơi cả mùa. Oliver xin câu cũ, và bà cho cậu luôn, cả khung lẫn nét gạch đỏ.
+
+Tối hôm đó có người nhét một đơn hàng qua khe cửa. Đơn này không đặt đường cong nào. Người ta đặt một con số, mười chữ số sau dấu phẩy phải đúng cả, trước nửa đêm. Bản chép có hứa được tới từng chữ số không?
 
 ## Bí mật toán học
 
-> **Định lý Taylor với phần dư Lagrange.** Giả sử $f$ có $n+1$ đạo hàm ở giữa $a$ và $x$, và $n$ đạo hàm đầu liên tục đến tận hai đầu. Khi đó có một chỗ $\xi$ nằm giữa $a$ và $x$ sao cho
-> $$f(x)=T_n(x)+\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-a)^{n+1}.$$
+> **Định lý Taylor, dạng Lagrange:** cho $f$ có $n+1$ đạo hàm trên một khoảng chứa $a$ và $x$, với $x\ne a$. Khi đó có một số $c$ nằm thực sự giữa $a$ và $x$ sao cho $f(x)=T_n(x)+\dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
+>
+> **Dạng Cauchy:** cũng có một số $c$ nằm thực sự giữa $a$ và $x$ sao cho $f(x)-T_n(x)=\dfrac{f^{(n+1)}(c)}{n!}(x-c)^n(x-a)$. Nói chung đây là một số $c$ khác.
+>
+> **Lời hứa:** nếu $|f^{(n+1)}(t)|\le M$ với mọi $t$ giữa $a$ và $x$ thì $|f(x)-T_n(x)|\le\dfrac{M}{(n+1)!}|x-a|^{n+1}$.
+>
+> **Chuỗi:** nếu có một số $M$ làm trần cho mọi đạo hàm giữa $a$ và $x$ thì $T_n(x)\to f(x)$ khi $n$ tăng: bản chép tới gần $f(x)$ bao nhiêu cũng được.
 
-Vậy phần dư trông giống hệt số hạng tiếp theo, nhưng con số của nó đọc ở $\xi$ chứ không đọc ở $a$. Với $n=0$ thì đây là định lý giá trị trung bình, chuyện số mười tám của Oliver. Chữ $\xi$ là chữ x của người Hy Lạp, và ở đây nó chỉ là một cái tên thay cho "đâu đó". Định lý không nói đó là đâu, và gần như chẳng bao giờ tìm ra được. Mà cũng không cần:
+"Nằm thực sự giữa" nghĩa là $c$ khác cả $a$ lẫn $x$. Truyện chưa chỉ ra vì sao $c$ không cần rơi vào một trong hai đầu. Dạng Cauchy ở đây cũng chưa được chứng minh, ta tạm tin. Có khi nó cho lời hứa tốt hơn. Lấy chiếc cầu trượt với $T_1$ tại $x=\frac12$. Dạng Cauchy nói phần sai bằng $\frac{2}{(1-c)^3}\left(\frac12-c\right)\frac12$, và với mọi $c$ từ $0$ đến $\frac12$, số này nhỏ hơn $0{,}6$. Lời hứa kia là $2$, còn phần sai thật là $0{,}5$.
 
-> **Lời hứa.** Nếu $|f^{(n+1)}|\le M$ ở mọi chỗ giữa $a$ và $x$, thì
-> $$|f(x)-T_n(x)|\le M\,\frac{|x-a|^{n+1}}{(n+1)!}.$$
+## Sổ tay của Alice
 
-Số $M$ chính là con dấu. Không có nó thì không ai ký được. Với hàm sin, đạo hàm nào cũng là $\pm\sin$ hoặc $\pm\cos$, nên $M=1$ lúc nào cũng dùng được, ở tầng nào cũng vậy.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Lời hứa | Dòng "sai nhiều nhất 5 milimét" ở góc tờ giấy | Nói bản chép có thể sai bao nhiêu khi chưa biết đáp số đúng |
+| Cầu thang | Bác lái xe có giới hạn tốc độ, năm lần liền | Hiểu lũy thừa và giai thừa từ đâu ra |
+| Dạng Lagrange | Số thứ ba của chiếc loa, ở đâu đó trên đường | Coi phần sai là một mảnh có chỗ lấy chưa biết |
+| $\frac{s^k}{k!}\to0$ | Hàng cột cao lên rồi thấp xuống | Tới được chỗ xa nhờ dùng nhiều số |
+| Cái trần tăng theo $n$ | Cầu trượt với lời hứa bằng 2 | Nhận ra khi một lời hứa vô dụng |
 
-Lời hứa ấy tốt đến đâu? Con đường trên tờ thứ nhất là $\sin x$. Ở cái cọc cuối cùng $x=4{,}7$, và với bảy số hạng thì lời hứa là $4{,}7^{15}/15!$, tức là 0,92 xăng-ti-mét. Cái sai thật là 0,85. Đến mùa hè người sao chép sẽ vui lắm.
+## Thử nghĩ xem
 
-## Câu đố
+1. Một đường cong có độ cao $0$ và độ dốc $0$ ở cây đinh, độ uốn luôn nằm giữa $-2$ và $2$. Đi hết quãng $3$ thì nó cách $0$ nhiều nhất bao nhiêu?
+2. Nếu $f$ là một đa thức bậc không quá $n$ thì dạng Lagrange nói gì?
+3. Với $x>0$, mọi bản chép $T_n$ của chiếc loa đều thấp hơn chiếc loa. Vì sao? Còn tại $x=-1$, vì sao $T_1$ thấp quá mà $T_2$ lại cao quá?
 
-1. Bản sao $1+x+\frac{x^2}2$ của $e^x$ tại $0$ được dùng cho đến $x=1$. Ở đoạn ấy không đạo hàm nào lớn hơn 3. Ta ký được bao nhiêu?
-2. Cần bao nhiêu số hạng của hàm sin để tính $\sin 1$ mà sai không quá một phần triệu?
-3. Một đường cong bắt đầu ở $0$ với độ cao 0, độ dốc 0 và độ cong 0. Tầng thứ ba của nó ở đâu cũng không quá 6. Ở $x=2$ nó cao nhiều nhất bao nhiêu? Đường cong nào cao đúng bằng ấy?
-
-::: answers
-**1.** Tầng tiếp theo là tầng thứ ba, nên nhiều nhất là $3\cdot\frac{1}{3!}=\frac12$. Cái sai thật vào khoảng 0,22. **2.** Với các số hạng đến $x^7$ thì tầng đầu tiên chưa biết là tầng thứ chín, mà $\frac1{9!}$ gần bằng ba phần triệu. Thế là nhiều quá. Thêm một số hạng nữa thì được $\frac1{11!}$, nhỏ hơn một phần triệu. Vậy cần năm số hạng. **3.** Nhiều nhất là $6\cdot\frac{2^3}{3!}=8$. Đường cong ấy là $x^3$, tầng thứ ba của nó ở đâu cũng bằng 6.
+::: {.answers}
+**Lời giải.** 1. Độ dốc nhiều nhất là $2s$, nên độ cao nhiều nhất là $s^2$, và sau quãng $3$ thì bằng $9$. 2. Đạo hàm cấp $n+1$ bằng $0$ ở mọi chỗ, nên phần sai bằng $0$ và $T_n=f$. 3. Phần sai là $\frac{e^c}{(n+1)!}x^{n+1}$, trong đó $e^c$ dương. Với $x>0$ thì lũy thừa cũng dương, nên chiếc loa cao hơn bản chép. Với $x=-1$, dấu của phần sai là dấu của $(-1)^{n+1}$. Khi $n=1$ là dấu cộng, bản chép thấp quá. Khi $n=2$ là dấu trừ, bản chép cao quá.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Con dấu là một món quà. Ngoài đời chẳng ai đóng dấu lên sườn đồi rằng nó dốc nhiều nhất bao nhiêu. Con số ấy phải lấy từ đâu đó, từ một công thức, từ vật lý hay từ kinh nghiệm, và nhiều khi đó là nửa khó hơn của công việc. Với lại một con đường thật thì còn lệch vì một hòn đá, một cái rễ cây, chẳng liên quan gì đến các tầng.
+**Không có giới hạn thì nguy hiểm.** Năm 1797, Joseph-Louis Lagrange cho in ở Paris một cuốn sách về lý thuyết hàm số. Trong đó ông đòi hỏi phải ước lượng được sai số do những số hạng bị bỏ đi gây ra. Ông viết rằng về mặt này, hầu hết các phương pháp tính gần đúng thời ấy còn rất chưa hoàn thiện, và dùng chúng mà thiếu một ước lượng như thế thì thường nguy hiểm. Dạng phần dư mang tên ông chính là dạng nằm trong khung ở trên.
 
-## Trên bến tàu
-
-Mọi người ngồi trên cầu thang, mỗi người một bậc, và trên đầu gối Alice là tờ danh sách. Có bốn mươi bảy con số, mỗi cọc một số, chính xác đến từng xăng-ti-mét. Cọc mười sáu, trên đỉnh đồi, một mét. Cọc bốn mươi bảy, dưới chỗ trũng, ba mét.
-
-::: verse
-| Tôi lạc ở đâu, tôi chẳng rõ,
-| lạc từ khi nào, tôi cũng quên.
-| Nhưng hỏi lạc *nhiều nhất* bao nhiêu,
-| tôi xin trả lời, và ký tên.
-|
-| Gặp ai lúc nào cũng nói *đúng*,
-| đúng rồi, đúng hết, đúng từ xưa,
-| hãy hỏi hôm nay sai nhiều nhất...
-| Bảo "không", thì nhớ ngó sau cửa.
-:::
-
-"Anh cũng muốn được người ta nói như thế về mình," Oliver nói. "Sai nhiều nhất một xăng-ti-mét."
-
-"Anh còn nợ năm cái bánh sữa," Alice nói. "Nhiều nhất."
-
-Ông thợ bánh bưng khay đi lên, và cô đưa cho ông tờ danh sách. Ông đọc từ trên xuống dưới, đôi lông mày trắng đưa theo từng dòng. "Tốt," ông nói. "Thế thì phải có cọc." Ông đọc lại lần nữa. Rồi mặt ông đổi hẳn, và ông ngồi xuống bậc thang cạnh hai đứa, làm cả cái cầu thang kêu răng rắc.
-
-"Chúng để trong cái kho sau lò," ông nói. "Sáu mươi cái. Gỗ tốt, khô lắm." Ông nhìn hai bàn tay mình. "Tuần vừa rồi lạnh quá."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Điều Lagrange thấy còn thiếu**
-
-Năm 1797 Joseph-Louis Lagrange cho in các bài giảng của mình về phép tính vi phân. Ông là giáo sư giải tích đầu tiên của trường École polytechnique mới mở ở Paris. Trong sách, ông kẹp phần dư của một chuỗi vào giữa hai giới hạn, và ông nói vì sao phải làm thế. Các phương pháp dùng chuỗi, ông viết, chỉ tốt khi "ta ước lượng được sai số do những số hạng bị bỏ đi gây ra". Rồi đến một câu mà chắc không phải ai cũng thích: về mặt này, "gần như mọi phương pháp tính gần đúng" dùng cho các bài toán hình học và cơ học đều "còn rất chưa hoàn hảo". Vậy là người ta đã tính cả trăm năm, mà gần như chẳng ai ký tên.
-
-*Nguồn: J.-L. Lagrange, Théorie des fonctions analytiques, Paris 1797, chúng tôi dịch, và J. J. O'Connor cùng E. F. Robertson, "Joseph-Louis Lagrange", MacTutor.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Cái ô nhỏ trên hải đồ**
-
-Hải đồ cho biết biển sâu bao nhiêu, mà nhìn mặt biển thì chẳng ai biết chỗ nào đã đo. Vì thế trên hải đồ của cơ quan đo đạc bờ biển Mỹ có một cái ô nhỏ. Nó ghi từng mảng của tấm hải đồ tốt đến đâu, từ A1, A2, B xuống đến C và D, và mỗi hạng nghĩa là gì. Cần lắm. Năm 2016 cơ quan ấy viết rằng quá nhiều chỗ số liệu đã hơn 150 năm tuổi, và ở Alaska có những con số có thể là của thuyền trưởng Cook, người đến đó năm 1778. Thuyền trưởng nào xem cái ô ấy trước thì biết phải chừa bao nhiêu nước dưới đáy tàu.
-
-*Nguồn: NOAA Office of Coast Survey, "How accurate are nautical charts?", ngày 8 tháng 4 năm 2016.*
-:::
-
-::: links
-**Truyện sau:** 9.3, *Mười chữ số dưới ánh đèn*. Có người còn sáu mươi cái cọc, và không lấy tiền.
-
-**Quay lại:** 8.3, *Khoản phạt không có nhân chứng*. Ở đó có một lúc Oliver đi đúng mười tám, và đến nay vẫn không ai biết là lúc nào.
-
-**Bưu thiếp từ ga P1** (Vương quốc May Rủi): *"Alice thân mến, bạn viết 'nhiều nhất'. Chúng tôi chỉ viết 'hiếm khi hơn'. Như thế rẻ hơn nhiều, và đến nay hiếm có ai kêu ca. Edmund & Sons, Ban May Mắn."*
-
-**Trong Math3 Handbook:** N1, mục 9.2, định lý `thm:taylor-lagrange` và `thm:taylor-cauchy`, hệ quả `cor:tay-bound`, ví dụ `ex:tay-exp-remainder`.
-:::
+*Nguồn: J.-L. Lagrange, "Théorie des fonctions analytiques", Paris 1797, bản trên Internet Archive.*
