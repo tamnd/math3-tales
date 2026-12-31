@@ -22,7 +22,7 @@ def plans(n):
     """All plans for n guests: each one is the set of its red lines."""
     lines = [frozenset(p) for p in combinations(range(n), 2)]
     for choice in product((0, 1), repeat=len(lines)):
-        yield {e for e, c in zip(lines, choice) if c}
+        yield {e for e, c in zip(lines, choice, strict=True) if c}
 
 
 def mixed_corners(guests, red):
@@ -40,7 +40,7 @@ if __name__ == '__main__':
     assert 10 * 2**15 / 3600 > 90
     assert trios('ABCDEF', RING6) == [('blue', 'ACE'), ('blue', 'BDF')]
     # Oliver joins F to the five of last week in all 32 ways, and there is a trio each time
-    ways = [RING5 | {frozenset(('F', x)) for x, c in zip(FIVE, choice) if c} for choice in product((0, 1), repeat=5)]
+    ways = [RING5 | {frozenset(('F', x)) for x, c in zip(FIVE, choice, strict=True) if c} for choice in product((0, 1), repeat=5)]
     assert len(ways) == 32 and all(trios('ABCDEF', w) for w in ways)
     assert trios('ABCDEF', DINNER) == [('blue', 'BDF'), ('blue', 'BEF')]
     assert trios('ABCDEF', LATER) == [('red', 'ABF'), ('red', 'BCF')]

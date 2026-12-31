@@ -55,7 +55,7 @@ def fears(t):
     s = Sheet(700, 270)
     for x, colours, word in ((125, (1, 1, 1), t['fears'][0]), (350, (0, 0, 0), t['fears'][1]), (575, (1, 1, 0), t['fears'][2])):
         at = [(x, 45), (x + 72, 165), (x - 72, 165)]
-        for (p, q), c in zip(((0, 1), (0, 2), (1, 2)), colours):
+        for (p, q), c in zip(((0, 1), (0, 2), (1, 2)), colours, strict=True):
             link(s, at[p], at[q], c)
         for p in at:
             s.dot(*p, INK, 11)
