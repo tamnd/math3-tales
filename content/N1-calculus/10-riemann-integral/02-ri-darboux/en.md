@@ -5,7 +5,7 @@ quote: "I have not moved anything. I have only put it where it is tidier."
 by: "The man from the Road Office, after his second row of posts"
 ---
 
-The man from the Road Office had been tidy twice. The first time he had put up red posts, $0$, $50$ and $100$ metres from the gate. Then he had stepped back, found something wrong with them, and put up a row of white posts at $0$, $20$, $80$ and $100$ metres. He had left the red ones where they were. So two rows of posts now stood along the road, and Alice had laid her boards by the red row while Mrs Rood had laid her sheets by the white one.
+The man from the Road Office had been tidy twice. The first time he had put up red posts, $0$, $50$ and $100$ metres from the gate. Then he had put up a row of white posts at $0$, $20$, $80$ and $100$ metres. He had left the red ones where they were. So two rows of posts now stood along the road, and Alice had laid her boards by the red row while Mrs Rood had laid her sheets by the white one.
 
 Professor Abel looked from one row to the other and held on to his purse. He is buying a meadow whose far side is a river, and he pays for boards. A board is a rectangle that begins at the road and lies wholly on the meadow. A sheet is a rectangle that hides its whole strip and hangs into the river. So far the boards had always come out smaller than the sheets. But so far both of them had used the same posts. Could the boards of one row come out larger than the sheets of another?
 
@@ -47,11 +47,11 @@ The middle strip is $8$ metres deep at both of its posts. A sheet of $8$ metres 
 
 ![Figure 2. The garden with three strips. The deepest place of the middle strip lies between the posts, and the sheet has to reach it.](figs/02-en.svg)
 
-Sometimes a strip has no shallowest place. One metre from its end the garden is $59$ centimetres deep, one decimetre from its end about $6$ centimetres, one centimetre from its end about $6$ millimetres. Now suppose that exactly at the end, on a line without any width, there stands an old wall one metre long, so that the depth measured there is one metre. Where is this strip shallowest? Not at the wall. And not at any other place, for a place still nearer to the wall is shallower. All the same there is a largest number that no depth falls below, and here it is $0$. The board gets this depth. In the same way a sheet gets the smallest number that no depth exceeds.
+Sometimes a strip has no shallowest place. One metre from its end the garden is $59$ centimetres deep, one decimetre from its end about $6$ centimetres, one centimetre from its end about $6$ millimetres. But exactly at the end stands a fence, and it is one metre long. On a plan a fence is a line without any width, so for the place $60$ itself the plan says: one metre. Where is this strip shallowest? Not at the fence. And not at any other place, for a place still nearer to the fence is shallower. All the same there is a largest number that no depth falls below, and here it is $0$. The board gets this depth. In the same way a sheet gets the smallest number that no depth exceeds.
 
 ![Figure 3. The end of the garden under a glass. The depth gets as near to 0 as you like, and exactly at the end it is one metre. No place has the depth 0, and still the board must have it.](figs/03-en.svg)
 
-An earlier chapter calls these two numbers the greatest lower bound and the least upper bound, and it says when they exist: the depth must stay between two fixed numbers. One says that the depth is **bounded**. Ours is, and when we say "the shallowest place" from now on, we mean this number, even if no place has it.
+Chapter 1 calls these two numbers the greatest lower bound and the least upper bound, and it says when they exist: the depth must stay between two fixed numbers. One says that the depth is **bounded**. Ours is, and when we say "the shallowest place" from now on, we mean this number, even if no place has it.
 
 ## One more post
 
@@ -64,7 +64,7 @@ Now back to the meadow and to the red strip from $50$ to $100$. Its board is $45
 | Sheet before | 3600 | 2400 | 6000 |
 | Sheets after | 2520 | 2400 | 4920 |
 
-Left of the new post the board stays $45$ metres deep. Right of it the shallowest place now has $84$ metres, so the board there can grow. With the sheet it is the other way round: its right part stays, and its left part is cut back from $120$ to $84$ metres.
+Left of the new post the board stays $45$ metres deep. Right of it the shallowest place now has $84$ metres, so the board there grows by $20\cdot39=780$ square metres. With the sheet it is the other way round: its right part stays, and its left part is cut back from $120$ to $84$ metres, so it loses $30\cdot36=1080$.
 
 ![Figure 4. A new post at 80. The board on the right grows, the sheet on the left is cut back, and everything else stays as it was.](figs/04-en.svg)
 
@@ -86,7 +86,7 @@ This third row comes from the red one by adding posts, at $20$ and $80$. It also
 | white | 0, 20, 80, 100 | 3520 | 7920 |
 | red and white | 0, 20, 50, 80, 100 | 4150 | 6750 |
 
-Start with Alice's boards by the red row. Add the white posts, and the boards do not get smaller. Go from these boards to the sheets of the same strips, and you do not get smaller. Now take the red posts away in thought, except those that are white as well, and the sheets do not get smaller either. That is the way from Alice's boards to Mrs Rood's sheets:
+Start with Alice's boards by the red row. Add the white posts, and the boards do not get smaller. Go from these boards to the sheets of the same strips, and you do not get smaller. The last step goes backwards, from all the posts to the white ones. All the posts come from the white row when one adds the post at $50$, and an added post never makes the sheets larger. So the sheets of the white row, without this post, are at least as large. That is the way from Alice's boards to Mrs Rood's sheets:
 
 $$3250\le4150\le6750\le7920.$$
 
@@ -94,7 +94,7 @@ $$3250\le4150\le6750\le7920.$$
 
 None of the three steps asked where the posts stand, how many there are, or how the river runs, as long as the depth is bounded. So it is true for any two partitions: **no lower sum is larger than any upper sum.** And nobody had to say the word area.
 
-This is of use to a surveyor. She may measure today by one row and tomorrow by another, keep the largest lower sum of all days and the smallest upper sum, and these two can never contradict each other. The professor put his purse back into his pocket, for the time being.
+This is of use to a surveyor. She may measure today by one row and tomorrow by another, keep the largest lower sum of all days and the smallest upper sum, and as long as she makes no mistake in measuring, the first is never larger than the second. The professor put his purse back into his pocket, for the time being.
 
 ::: {.verse}
 **The Tidy Man**
@@ -106,18 +106,18 @@ This is of use to a surveyor. She may measure today by one row and tomorrow by a
 |
 | By the red lay the boards on the grass,
 | By the white hung the sheets in the stream,
-| And no one could say, for alas,
-| Not a strip of them matched at the seam.
+| And wherever along them you pass,
+| No two strips lie seam upon seam.
 |
 | "Leave them both," said the lady, "and look:
 | They are one, with a post more or two."
-| So he wrote down one row in his book,
-| And it did what no other could do.
+| So he wrote them as one in his book,
+| And he found there was nothing to do.
 :::
 
 ## The road so far
 
-![Figure 7. The way from the boards of one row to the sheets of the other goes through the row of all posts. Two steps use that a post was added, and the step in the middle uses one strip at a time.](figs/07-en.svg)
+![Figure 7. The way from the boards of one row to the sheets of the other goes through the row of all posts. The first step adds posts, the last one takes a post away, and the step in the middle uses one strip at a time.](figs/07-en.svg)
 
 That evening Mrs Rood drew a line for the prices. She marked each lower sum that she could think of with an orange dot and each upper sum with a blue one, and all the orange dots lay left of all the blue ones. She will sign the paper when the two prices are the same. But in this meadow no row of posts makes them the same, for the last sheet always hangs into the water. How can two prices meet if they are never equal?
 

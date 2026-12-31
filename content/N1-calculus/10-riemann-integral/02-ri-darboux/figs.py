@@ -11,25 +11,25 @@ from sums import ALL, BAD, RED, WHITE
 RED_POST = '#b3261e'
 TEXT = {
     'en': dict(titles=['Boards by the red posts at 0, 50 and 100, and sheets by the white posts at 0, 20, 80 and 100', 'The garden with posts at 0, 20, 40 and 60, a board in the middle strip and a sheet in each strip',
-                       'The end of the garden much enlarged, with depths of 59, 30 and 6 centimetres and a wall at the end', 'The strip from 50 to 100 before and after a new post at 80',
+                       'The end of the garden much enlarged, with depths of 59, 30 and 6 centimetres and a fence at the end', 'The strip from 50 to 100 before and after a new post at 80',
                        'Boards by the posts 0, 5, 10, 100 and boards by the posts 0, 50, 100', 'Boards and sheets by all five posts',
                        'The road of the tale: from the red boards over all the posts to the white sheets'],
                road='metres from the gate', board='board', sheet='sheet', redrow='red posts: boards 3250', whiterow='white posts: sheets 7920', garden='the garden', road2='metres from the left end',
-               deepest='deepest place: 9 m', wall='the wall: 1 m', end='cm from the end', near='the depth goes to 0', before='one board, one sheet', after='a new post at 80', more='more', less='less',
+               deepest='deepest place: 9 m', wall='the fence: 1 m', end='cm from the end', near='the depth goes to 0', before='one board, one sheet', after='a new post at 80', more='more', less='less',
                four='4 posts: boards 2091.25', three='3 posts: boards 3250', red='red', white='white', all='boards 4150, sheets 6750',
                flow=[('Red boards', '3250'), ('Boards of all posts', '4150'), ('Sheets of all posts', '6750'), ('White sheets', '7920')],
-               why=['posts added,', 'boards not smaller', 'same strip,', 'shallowest ≤ deepest', 'posts added,', 'sheets not larger'],
+               why=['posts added,', 'boards not smaller', 'same strip,', 'shallowest ≤ deepest', 'a post taken away,', 'sheets not smaller'],
                end2='Any red row, any white row: no lower sum is larger than any upper sum'),
     'vi': dict(titles=['Ván đặt theo cọc đỏ ở 0, 50, 100 và vải trải theo cọc trắng ở 0, 20, 80, 100', 'Khu vườn có cọc ở 0, 20, 40, 60, dải giữa có ván, dải nào cũng có vải',
-                       'Đầu khu vườn phóng to, các chiều sâu 59, 30 và 6 xentimét, sát đầu là bức tường', 'Dải từ 50 đến 100 trước và sau khi có cọc mới ở 80',
+                       'Đầu khu vườn phóng to, các chiều sâu 59, 30 và 6 xentimét, ở đúng đầu là hàng rào', 'Dải từ 50 đến 100 trước và sau khi có cọc mới ở 80',
                        'Ván theo các cọc 0, 5, 10, 100 và ván theo các cọc 0, 50, 100', 'Ván và vải theo cả năm cọc',
                        'Đường đi của câu chuyện: từ ván của hàng đỏ, qua hàng gồm mọi cọc, đến vải của hàng trắng'],
                road='số mét tính từ cổng', board='tấm ván', sheet='tấm vải', redrow='cọc đỏ: ván 3250', whiterow='cọc trắng: vải 7920', garden='khu vườn', road2='số mét tính từ đầu bên trái',
-               deepest='chỗ sâu nhất: 9 m', wall='bức tường: 1 m', end='số cm tính từ đầu vườn', near='chiều sâu tiến về 0', before='một ván, một vải', after='thêm cọc ở 80', more='thêm', less='bớt',
+               deepest='chỗ sâu nhất: 9 m', wall='hàng rào: 1 m', end='số cm tính từ đầu vườn', near='chiều sâu tiến về 0', before='một ván, một vải', after='thêm cọc ở 80', more='thêm', less='bớt',
                four='4 cọc: ván 2091,25', three='3 cọc: ván 3250', red='đỏ', white='trắng', all='ván 4150, vải 6750',
                flow=[('Ván theo cọc đỏ', '3250'), ('Ván theo mọi cọc', '4150'), ('Vải theo mọi cọc', '6750'), ('Vải theo cọc trắng', '7920')],
-               why=['thêm cọc thì', 'ván không ít đi', 'trong cùng một dải,', 'nông nhất ≤ sâu nhất', 'thêm cọc thì', 'vải không nhiều lên'],
-               end2='Hàng cọc nào cũng vậy: không tổng dưới nào lớn hơn một tổng trên'),
+               why=['thêm cọc thì', 'ván không ít đi', 'trong cùng một dải,', 'nông nhất ≤ sâu nhất', 'bớt cọc thì', 'vải không ít đi'],
+               end2='Hàng cọc nào cũng vậy: không tổng dưới nào lớn hơn bất cứ tổng trên nào'),
 }
 
 

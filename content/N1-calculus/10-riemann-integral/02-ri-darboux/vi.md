@@ -5,7 +5,7 @@ quote: "Tôi có dời gì đâu. Tôi chỉ cắm lại cho gọn thôi."
 by: "Người của Sở Đường Bộ, sau khi cắm xong hàng cọc thứ hai"
 ---
 
-Người của Sở Đường Bộ đã dọn cho gọn đến hai lần. Lần đầu ông cắm cọc đỏ ở mét thứ $0$, $50$ và $100$ tính từ cổng. Rồi ông lùi lại ngắm, thấy chưa vừa ý, bèn cắm thêm một hàng cọc trắng ở mét thứ $0$, $20$, $80$ và $100$. Cọc đỏ thì ông để nguyên. Thế là dọc đường có hai hàng cọc. Cô bé Alice đặt ván theo hàng đỏ, còn bà Rood trải vải theo hàng trắng.
+Người của Sở Đường Bộ đã dọn cho gọn đến hai lần. Lần đầu ông cắm cọc đỏ ở mét thứ $0$, $50$ và $100$ tính từ cổng. Rồi ông cắm thêm một hàng cọc trắng ở mét thứ $0$, $20$, $80$ và $100$. Cọc đỏ thì ông để nguyên. Thế là dọc đường có hai hàng cọc. Alice đặt ván theo hàng đỏ, còn bà Rood trải vải theo hàng trắng.
 
 Giáo sư Abel nhìn hết hàng này sang hàng kia, tay giữ chặt cái ví. Ông định mua một cánh đồng có một cạnh là dòng sông, và ông trả tiền theo ván. Ván là hình chữ nhật bắt đầu từ đường và nằm trọn trên cỏ. Vải là hình chữ nhật trùm kín cả dải đất, một góc thõng xuống sông. Từ trước đến giờ ván cộng lại lúc nào cũng ít hơn vải. Nhưng từ trước đến giờ hai bên vẫn dùng chung một hàng cọc. Liệu ván của hàng cọc này có thể nhiều hơn vải của hàng cọc kia không?
 
@@ -47,24 +47,24 @@ Dải giữa sâu $8$ mét ở cả hai cọc. Nếu trải một tấm vải $8
 
 ![Hình 2. Khu vườn chia thành ba dải. Chỗ sâu nhất của dải giữa nằm giữa hai cọc, và tấm vải phải vươn tới đó.](figs/02-vi.svg)
 
-Có khi một dải chẳng có chỗ nào nông nhất. Cách đầu vườn một mét, vườn sâu $59$ xentimét. Cách một đềximét thì sâu khoảng $6$ xentimét, cách một xentimét thì sâu khoảng $6$ milimét. Bây giờ giả sử ở đúng đầu vườn, trên một đường kẻ không có bề rộng, có một bức tường cũ dài một mét, thành ra chiều sâu đo ngay tại đó là một mét. Dải này nông nhất ở đâu? Không phải ở bức tường. Mà ở chỗ khác cũng không phải, vì nhích lại gần tường một chút thì còn nông hơn. Dù vậy vẫn có một số lớn nhất mà không chiều sâu nào xuống dưới được, ở đây là $0$. Tấm ván lấy số ấy làm chiều sâu. Cũng như thế, tấm vải lấy số bé nhất mà không chiều sâu nào vượt qua.
+Có khi một dải chẳng có chỗ nào nông nhất. Cách đầu vườn một mét, vườn sâu $59$ xentimét. Cách một đề-xi-mét thì sâu khoảng $6$ xentimét, cách một xentimét thì sâu khoảng $6$ milimét. Nhưng ở đúng đầu vườn lại có một hàng rào dài một mét. Trên bản vẽ, hàng rào là một đường kẻ không có bề rộng, nên tại đúng mét thứ $60$, bản vẽ ghi: một mét. Dải này nông nhất ở đâu? Không phải ở hàng rào. Mà ở chỗ khác cũng không phải, vì nhích lại gần hàng rào một chút thì còn nông hơn. Dù vậy vẫn có một số lớn nhất mà không chiều sâu nào xuống dưới được, ở đây là $0$. Tấm ván lấy số ấy làm chiều sâu. Cũng như thế, tấm vải lấy số bé nhất mà không chiều sâu nào vượt qua.
 
 ![Hình 3. Đầu khu vườn phóng to. Chiều sâu gần 0 bao nhiêu cũng được, mà đúng ở đầu vườn lại là một mét. Không chỗ nào sâu 0 mét, thế mà tấm ván vẫn phải lấy số 0.](figs/03-vi.svg)
 
-Ở một chương trước, hai số ấy có tên là cận dưới đúng và cận trên đúng, và chương ấy cũng cho biết khi nào thì có chúng: chiều sâu phải luôn nằm giữa hai số cố định. Khi ấy ta nói chiều sâu **bị chặn**. Đất của ta thì bị chặn. Từ đây trở đi, hễ nói "chỗ nông nhất" là ta nói đến số ấy, kể cả khi chẳng có chỗ nào sâu đúng bằng nó.
+Ở Chương 1, hai số ấy có tên là cận dưới đúng và cận trên đúng, và chương ấy cũng cho biết khi nào thì có chúng: chiều sâu phải luôn nằm giữa hai số cố định. Khi ấy ta nói chiều sâu **bị chặn**. Đất của ta thì bị chặn. Từ đây trở đi, hễ nói "chỗ nông nhất" là ta nói đến số ấy, kể cả khi chẳng có chỗ nào sâu đúng bằng nó.
 
 ## Thêm một cây cọc
 
-Bây giờ trở lại cánh đồng, vào dải đỏ từ $50$ đến $100$. Ván ở đây sâu $45$ mét, vải sâu $120$ mét. Có người đóng thêm một cây cọc ở $80$. Cây cọc cắt cả ván lẫn vải làm đôi.
+Bây giờ trở lại cánh đồng, vào dải đỏ từ $50$ đến $100$. Ván ở đây sâu $45$ mét, vải sâu $120$ mét. Có người đóng thêm một cây cọc ở $80$. Cây cọc cắt cả ván lẫn vải làm hai phần.
 
-| Dải từ 50 đến 100 | Nửa trái, rộng 30 | Nửa phải, rộng 20 | Cộng lại |
+| Dải từ 50 đến 100 | Phần trái, rộng 30 | Phần phải, rộng 20 | Cộng lại |
 |---|---:|---:|---:|
 | Ván lúc trước | 1350 | 900 | 2250 |
 | Ván lúc sau | 1350 | 1680 | 3030 |
 | Vải lúc trước | 3600 | 2400 | 6000 |
 | Vải lúc sau | 2520 | 2400 | 4920 |
 
-Bên trái cọc mới, ván vẫn sâu $45$ mét. Bên phải, chỗ nông nhất bây giờ đã sâu $84$ mét, nên tấm ván ở đó dài ra được. Vải thì ngược lại: bên phải giữ nguyên, bên trái được cắt từ $120$ mét xuống còn $84$ mét.
+Bên trái cọc mới, ván vẫn sâu $45$ mét. Bên phải, chỗ nông nhất bây giờ đã sâu $84$ mét, nên ván ở đó thêm được $20\cdot39=780$ mét vuông. Vải thì ngược lại: bên phải giữ nguyên, bên trái được cắt từ $120$ mét xuống còn $84$ mét, tức là bớt $30\cdot36=1080$ mét vuông.
 
 ![Hình 4. Cọc mới ở mét 80. Tấm ván bên phải dài ra, tấm vải bên trái ngắn lại, những chỗ khác giữ nguyên.](figs/04-vi.svg)
 
@@ -78,7 +78,7 @@ Nhưng phải là *thêm* cọc. Một hàng cọc mới, chỉ được cái đ
 
 "Thế rốt cuộc tôi nhổ hàng nào đây?" người của Sở Đường Bộ hỏi. Cứ thấy hai hàng cọc là ông không chịu được. Bà Rood giơ tay định chỉ, rồi lại hạ tay xuống. Chẳng phải nhổ hàng nào cả. Cọc đỏ và cọc trắng gộp lại cũng là một hàng, đứng ở mét thứ $0$, $20$, $50$, $80$ và $100$. Hàng cọc thứ ba ấy vẫn đứng ngay trước mắt mọi người từ nãy.
 
-Từ hàng đỏ, đóng thêm cọc ở $20$ và $80$ thì được hàng thứ ba. Từ hàng trắng, đóng thêm cọc ở $50$ thì cũng được chính hàng ấy. Vậy nhìn từ phía nào ta cũng biết được một điều về hàng thứ ba. Còn ở quãng giữa thì chỉ cần một lẽ này: trong cùng một dải, chỗ nông nhất không sâu hơn chỗ sâu nhất.
+Từ hàng đỏ, đóng thêm cọc ở $20$ và $80$ thì được hàng thứ ba. Từ hàng trắng, đóng thêm cọc ở $50$ thì cũng được chính hàng ấy. Vậy nhìn từ phía nào ta cũng biết được một điều về hàng thứ ba. Nối hai phía lại thì chỉ cần nhớ: trong cùng một dải, chỗ nông nhất không sâu hơn chỗ sâu nhất.
 
 | Phân hoạch | Các cọc | Tổng dưới | Tổng trên |
 |---|---|---:|---:|
@@ -86,15 +86,15 @@ Từ hàng đỏ, đóng thêm cọc ở $20$ và $80$ thì được hàng thứ
 | trắng | 0; 20; 80; 100 | 3520 | 7920 |
 | cả đỏ lẫn trắng | 0; 20; 50; 80; 100 | 4150 | 6750 |
 
-Ta đi từ ván của Alice theo hàng đỏ. Thêm các cọc trắng vào thì ván không ít đi. Từ ván ấy bước sang vải trên cùng các dải ấy thì số cũng không nhỏ đi. Bây giờ tưởng tượng bỏ các cọc đỏ, chỉ giữ những cọc trùng với cọc trắng, thì vải cũng không ít đi. Thế là ta đã đi từ ván của Alice sang tới vải của bà Rood:
+Ta đi từ ván của Alice theo hàng đỏ. Thêm các cọc trắng vào thì ván không ít đi. Vẫn các dải ấy, đổi ván lấy vải thì số cũng không nhỏ đi. Bước cuối cùng đi ngược, từ hàng gồm mọi cọc về hàng trắng. Hàng trắng thêm cọc ở $50$ thì thành hàng gồm mọi cọc, mà thêm cọc thì vải không bao giờ nhiều lên. Vậy khi chưa có cọc ấy, vải của hàng trắng ít nhất cũng bằng chừng này. Thế là ta đã đi từ ván của Alice sang tới vải của bà Rood:
 
 $$3250\le4150\le6750\le7920.$$
 
 ![Hình 6. Cả năm cọc gộp lại. Ván ở đây ít nhất cũng bằng ván của Alice, vải ở đây nhiều nhất cũng chỉ bằng vải của bà Rood, và tấm ván nào cũng có tấm vải của riêng mình.](figs/06-vi.svg)
 
-Trong ba bước ấy, không bước nào hỏi cọc đứng ở đâu, có bao nhiêu cọc, hay sông chảy ra sao, miễn là chiều sâu bị chặn. Vậy với hai phân hoạch bất kỳ, điều này luôn đúng: **không tổng dưới nào lớn hơn một tổng trên nào.** Mà ta chưa phải nhắc đến hai chữ diện tích.
+Trong ba bước ấy, không bước nào hỏi cọc đứng ở đâu, có bao nhiêu cọc, hay sông chảy ra sao, miễn là chiều sâu bị chặn. Vậy với hai phân hoạch bất kỳ, điều này luôn đúng: **không tổng dưới nào lớn hơn bất cứ tổng trên nào.** Mà ta chưa phải nhắc đến hai chữ diện tích.
 
-Với người đo đất thì điều này có ích. Hôm nay bà đo theo hàng cọc này, mai đo theo hàng cọc khác, rồi giữ lại tổng dưới lớn nhất và tổng trên bé nhất trong mọi ngày. Hai số ấy chẳng bao giờ cãi nhau. Giáo sư cất ví vào túi, tạm thời thế đã.
+Với người đo đất thì điều này có ích. Hôm nay bà đo theo hàng cọc này, mai đo theo hàng cọc khác, rồi giữ lại tổng dưới lớn nhất và tổng trên bé nhất trong mọi ngày. Miễn là bà không đo sai, số thứ nhất chẳng bao giờ lớn hơn số thứ hai. Giáo sư cất ví vào túi, tạm thời thế đã.
 
 ::: {.verse}
 **Ông Sở Đường Bộ**
@@ -106,18 +106,18 @@ Với người đo đất thì điều này có ích. Hôm nay bà đo theo hàn
 |
 | Ván theo cọc đỏ nằm yên,
 | vải theo cọc trắng thõng bên dòng dài.
-| So từng dải, chẳng khớp ai,
+| Tìm đôi dải khớp, tìm hoài,
 | so đi so lại, vẫn hai hàng rời.
 |
 | Bà Rood: "Cứ để vậy thôi,
-| đỏ chung với trắng ta coi một hàng."
-| Hàng chung đứng giữa đôi đàng,
-| ván bên này ít, vải sang bên nhiều.
+| đỏ chung với trắng, ta coi là xong."
+| Dù theo hàng cọc nào đong,
+| ván gom cả lại, vải không kém gì.
 :::
 
 ## Con đường đã đi
 
-![Hình 7. Muốn đi từ ván của hàng này sang vải của hàng kia thì phải đi qua hàng gồm mọi cọc. Hai bước dùng việc thêm cọc, bước ở giữa so ván với vải trong từng dải.](figs/07-vi.svg)
+![Hình 7. Muốn đi từ ván của hàng này sang vải của hàng kia thì phải đi qua hàng gồm mọi cọc. Bước đầu thêm cọc, bước cuối bớt cọc, còn bước ở giữa so ván với vải trong từng dải.](figs/07-vi.svg)
 
 Tối hôm ấy bà Rood kẻ một đường thẳng để ghi giá. Tổng dưới nào nghĩ ra được bà chấm một chấm cam, tổng trên nào nghĩ ra được bà chấm một chấm xanh, và mọi chấm cam đều nằm bên trái mọi chấm xanh. Khi nào hai cái giá bằng nhau thì bà mới ký giấy. Nhưng ở cánh đồng này không hàng cọc nào làm cho hai giá bằng nhau được, vì tấm vải cuối cùng lúc nào cũng thõng xuống nước. Không bao giờ bằng nhau thì làm sao mà gặp nhau?
 
@@ -163,6 +163,6 @@ Một ví dụ mà hàm số giảm rồi mới tăng là $f(x)=x^2$ trên $[-1;
 
 ## Ghi chú lịch sử
 
-**Người dùng cả hai tổng.** Gaston Darboux sinh năm 1842 ở Nîmes, trong một ngôi nhà vốn là nhà nguyện của nhà thờ lớn được sửa lại. Giấy khai sinh ghi ông ra đời lúc một giờ sáng ngày 14 tháng 8. Còn ông thì suốt đời bảo rằng lúc ấy là nửa đêm. Ông đứng đầu kỳ thi vào của cả hai trường lớn ở Paris. Năm 1875 ông công bố cách nhìn của mình về tích phân của Riemann. Cách ấy dùng tổng dưới và tổng trên, và hàm số khả tích nếu hiệu của hai tổng tiến về $0$ khi các đoạn chia nhỏ dần.
+**Người dùng cả hai tổng.** Gaston Darboux sinh năm 1842 ở Nîmes, trong một ngôi nhà sửa lại từ nhà nguyện cũ của nhà thờ lớn. Giấy khai sinh ghi ông ra đời lúc một giờ sáng ngày 14 tháng 8. Còn ông thì suốt đời bảo rằng lúc ấy là nửa đêm. Ông đứng đầu kỳ thi vào của cả hai trường lớn ở Paris. Năm 1875 ông công bố cách nhìn của mình về tích phân của Riemann. Cách ấy dùng tổng dưới và tổng trên, và hàm số khả tích nếu hiệu của hai tổng tiến về $0$ khi các đoạn chia nhỏ dần.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Jean Gaston Darboux", MacTutor History of Mathematics Archive.*
