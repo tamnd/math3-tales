@@ -29,7 +29,7 @@ SHAPES = {
     'spoon': p('M0 0 L0 -28', width=4, stroke='#8a939c') + p('M0 -28 C-10 -30 -9 -50 0 -50 C9 -50 10 -30 0 -28 Z', SILVER),
     'string': p('M-17 -17 a17 17 0 1 0 34 0 a17 17 0 1 0 -34 0', '#e3c07a') + p('M-14 -24 C-4 -14 6 -12 15 -14 M-16 -14 C-4 -6 6 -5 12 -7 M-8 -31 C-2 -20 8 -20 16 -21 M12 -5 C20 0 26 -3 30 1', width=1.4),
     'duck': p('M-20 -14 C-20 2 16 4 20 -12 C12 -14 10 -18 11 -24 C12 -36 -4 -38 -6 -27 C-6 -18 -14 -18 -20 -14 Z', '#e9bd3f') + p('M11 -28 L21 -25 L11 -22 Z', ORANGE) + '<circle cx="4" cy="-29" r="1.8" fill="#3b3a36"/>',
-    'candle': p('M-7 0 V-32 H7 V0 Z', '#fbf3dd') + p('M0 -32 V-37') + p('M0 -52 C8 -44 5 -37 0 -37 C-5 -37 -8 -44 0 -52 Z', '#f2a33a'),
+    'candle': p('M-20 0 H15 V-14 H-20 C-25 -14 -25 0 -20 0 Z', '#fbf3dd') + p('M15 0 C20 0 20 -14 15 -14 C10 -14 10 0 15 0 Z', '#fff', width=1.4) + p('M15 -7 C20 -7 21 -10 25 -9', width=2.4),
     'button': '<circle cx="0" cy="-13" r="12" fill="#2f6f8f" stroke="#3b3a36" stroke-width="1.8"/>' + ''.join(f'<circle cx="{a}" cy="{b}" r="1.8" fill="#fff"/>' for a in (-4, 4) for b in (-17, -9)),
     'needle': p('M-15 -2 L13 -30', width=2.6, stroke='#7a8794') + p('M9 -26 C6 -38 20 -36 14 -31', width=1.6, stroke=RED) + p('M14 -31 C24 -26 12 -14 24 -8', width=1.4, stroke=RED),
     'clock': p('M-18 0 V-32 C-18 -52 18 -52 18 -32 V0 Z', WOOD) + '<circle cx="0" cy="-28" r="12" fill="#fff" stroke="#3b3a36" stroke-width="1.6"/>' + p('M0 -28 V-37 M0 -28 L6 -25'),
@@ -141,4 +141,4 @@ def quonna(x, y, s=1.0, look=1, arm=None):
     return person(who, x, y, s, look, arm) + f'<g transform="translate({x} {y}) scale({s * look} {s})">{pencils}</g>'
 
 
-__all__ = ['BLUE', 'CARD', 'EDGE', 'GREEN', 'GREY', 'INK', 'ORANGE', 'PALE', 'RED', 'SAND', 'SILVER', 'TEA', 'WOOD', 'carton', 'at', 'block', 'cup', 'lens', 'moon', 'paper', 'piece', 'quonna', 'rope', 'ruler', 'thing']
+__all__ = ['BLUE', 'CARD', 'EDGE', 'GREEN', 'GREY', 'INK', 'ORANGE', 'PALE', 'RED', 'SAND', 'SHAPES', 'SILVER', 'TEA', 'WOOD', 'carton', 'at', 'block', 'cup', 'lens', 'moon', 'paper', 'piece', 'quonna', 'rope', 'ruler', 'thing']

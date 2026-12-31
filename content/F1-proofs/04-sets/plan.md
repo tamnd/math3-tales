@@ -47,9 +47,10 @@ The question of the chapter: a proof speaks about "all these things". What is su
 
 ## Things that must agree
 
+- The house itself moves. Its windows are open, the boxes stand in the grass, and all spoons but one are out there already (the end of Chapter 3). On Saturday at six the van takes the boxes, and the empty house walks behind it (4.1 and 4.8).
 - Quonna is the packer, with a pencil behind each ear, and she reads her contract aloud. In Vietnamese she is "bà Quonna" in the whole chapter.
 - The contract is read in clauses. Clause 1 (4.1): "Of a box one may ask only one thing: is this in it?" Clause 4 (4.1, and again in 4.7): "A new box is filled only from a box that is there already."
-- The kitchen box $A$ of 4.1: kettle, spoon, ball of string, wooden duck, candle. Five things. The list of Oliver has six lines.
+- The kitchen box $A$ of 4.1: kettle, spoon, ball of string, wooden duck, candle. Five things. The list of Oliver has six lines. The candle does not burn and lies on its side.
 - The empty box of 4.1 is flat and grey. It comes again in 4.2 and in 4.6.
 - The chest of 4.2: a clock, a lamp and a small tin. In the tin are a button and a needle. The button belongs to the jacket of Oliver.
 - The hall of 4.3 has ten things: teapot, sugar tongs, candlestick, bell (silver); teapot, sugar tongs, cup, tea cosy, strainer (for tea); boot, umbrella, globe (neither). Four, five, two in both, seven in the rings, three outside.

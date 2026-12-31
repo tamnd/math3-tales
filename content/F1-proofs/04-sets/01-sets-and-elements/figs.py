@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from kit import person  # noqa: E402
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both  # noqa: E402
 from sums import ABEL, ALICE, IN_N, IN_Z, OLIVER  # noqa: E402
-from things import CARD, EDGE, block, carton, paper, piece, ruler, thing  # noqa: E402
+from things import CARD, EDGE, SHAPES, at, block, carton, paper, piece, ruler, thing  # noqa: E402
 
 TEXT = {
     'en': dict(
@@ -28,7 +28,7 @@ TEXT = {
         abel=['kettle', 'string', 'candle', 'spoon', 'duck'], list='Trong hộp đồ bếp', box='hộp đồ bếp', owners=['Oliver', 'Alice', 'Giáo sư Abel'], yes='có', no='không', ask='Có trong hộp không?', same='cùng một chiếc hộp',
         old='Hộp A', rolls='biết lăn?', new='Hộp mới', stays='chỉ ở trong hộp cũ', question='x² nhỏ hơn 5?', many='không liệt kê hết được', real='và mọi số nằm giữa hai đầu',
         empty='rỗng', one='1 phần tử', two='2 phần tử', zero='0 phần tử', small='hộp {1, 2}',
-        road=[('Câu hỏi duy nhất', 'có trong hộp không?'), ('Danh sách', 'không kể thứ tự, không kể lặp'), ('Câu hỏi chọn đồ', 'lấy từ hộp đã có'), ('Hỏi gì cũng đáp: không', 'tập rỗng'), ('Đoạn và khoảng', 'có lấy đầu mút không?'), ('Hộp cũng là một vật', 'nên làm phần tử được')],
+        road=[('Câu hỏi duy nhất', 'có trong hộp không?'), ('Danh sách', 'không kể thứ tự, không kể lặp'), ('Câu hỏi chọn đồ', 'lấy từ hộp đã có'), ('Hỏi gì cũng đáp: không', 'tập rỗng'), ('Đoạn và khoảng', 'nửa khoảng lấy một đầu mút'), ('Hộp cũng là một vật', 'nên làm phần tử được')],
         titles=['Danh sách sáu dòng, có hai dòng ghi thìa, và chiếc hộp đựng năm món',
                 'Ba câu hỏi dành cho hộp: thìa có, vịt gỗ có, ấm trà không',
                 'Danh sách của Oliver, của Alice và của giáo sư Abel cùng trỏ vào một chiếc hộp',
@@ -48,7 +48,7 @@ def draw(lang, t, num):
     paper(s, 120, 40, 190, [w[x] for x in OLIVER], t['list'], 27, 16, (1, 5))
     s.rect(400, 130, 270, 130, CARD, EDGE, 2, r=2, opacity=.55)
     for i, x in enumerate(ALICE):
-        thing(s, x, 432 + 52 * i, 206, 1, None)
+        thing(s, x, 428 + 52 * i, 206, 1, None)
     s.text(535, 246, t['box'], bold=True)
     s.text(215, 268, '6', ORANGE, size=22, bold=True)
     s.text(535, 110, '5', BLUE, size=22, bold=True)
@@ -86,12 +86,12 @@ def draw(lang, t, num):
     for x, x0 in (('kettle', 112), ('spoon', 190), ('duck', 262)):
         thing(s, x, x0, 98 + (x0 - 40) * 80 / 430, 1.15, None)
         s.text(x0, 146 + (x0 - 40) * 80 / 430, w[x], size=15)
-    for x, x0 in (('candle', 345), ('string', 425)):
-        thing(s, x, x0, 98 + (x0 - 40) * 80 / 430, 1.15, None)
+    s.add(at(345, 98 + 305 * 80 / 430, f'<g transform="rotate(10.5)">{SHAPES["candle"]}</g>', 1.15))
+    thing(s, 'string', 425, 98 + 385 * 80 / 430, 1.15, None)
     s.path('M455 130 C500 120 520 140 540 176', stroke=ORANGE, width=3)
     s.arrow(536, 168, 543, 184, ORANGE, 3)
     s.text(505, 104, t['rolls'], ORANGE, size=17, bold=True)
-    s.text(200, 226, t['stays'], GREY, size=15)
+    s.text(200, 226, t['stays'], size=15)
     s.rect(500, 200, 180, 88, CARD, EDGE, 2, r=2, opacity=.55)
     thing(s, 'candle', 550, 262, 1, None)
     thing(s, 'string', 625, 262, 1, None)
@@ -122,6 +122,8 @@ def draw(lang, t, num):
             s.text(360, y + 42, words, BLUE, size=16, bold=True)
         else:
             piece(s, lambda v: 360 + 62 * v, y, -5 ** .5, 5 ** .5, False, False)
+            for v, end in ((-1, '−√5'), (1, '√5')):
+                s.text(360 + v * 62 * 5 ** .5, y - 14, end, BLUE, size=15, bold=True)
             s.text(360, y + 58, words, BLUE, size=16, bold=True)
     s.save('05', lang, t['titles'][4])
 

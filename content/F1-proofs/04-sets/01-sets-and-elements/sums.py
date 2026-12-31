@@ -24,6 +24,7 @@ if __name__ == '__main__':
     assert {x for x in KITCHEN if x in ROLLS} == {'string', 'candle'}
     assert {2, F(4, 2), 1 + 1, 5} == {2, 5} and len({2, F(4, 2), 1 + 1, 5}) == 2
     assert IN_N == [0, 1, 2] and IN_Z == [-2, -1, 0, 1, 2]
+    assert (5 ** .5) ** 2 - 5 < 1e-9 and 2.2 < 5 ** .5 < 2.3
     assert 1.5 ** 2 < 5 and 2.2 ** 2 < 5 < 2.3 ** 2 and 3 * 3 == 9
     assert [2 * k for k in range(-2, 3)] == [-4, -2, 0, 2, 4]
     assert not [x for x in WHOLE if x >= 0 and x + 1 == 0]
