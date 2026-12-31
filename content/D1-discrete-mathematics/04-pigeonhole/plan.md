@@ -55,3 +55,4 @@ D1, Chapter 4, sections 4.1 to 4.6 and the workshop. This page is for writers. T
 | 4.4 | A pigeon that is afraid of the dark | Oliver runs after the light | Is there order in a row of people who did not want any? |
 | 4.5 | A picture for a stamp, and nobody gives up a place | Oliver sorts the queue so that it has no order | What if the row has no end? |
 | 4.6 | Gurrisk counts pigeons to fall asleep | Oliver waits for the last pigeon with sandwiches | Can one do this at the kitchen table? |
+| 4.7 | Ten cards on the kitchen table, and Juno already sits there | Nobody has ever won the patience | How do we count a letter that belongs in two groups? |
