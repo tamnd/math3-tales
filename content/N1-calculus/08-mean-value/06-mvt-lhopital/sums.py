@@ -54,9 +54,13 @@ if __name__ == '__main__':
     assert abs(rise(.1) - .01) < 1e-5 and abs(rise(.2) - .04) < 2e-4
     for x in (.1, .01, .001):
         assert abs((1 - cos(x)) / x ** 2 - .5) < x * x and abs(sin(x) / (2 * x) - .5) < x * x
+    assert .1 * 180 / pi < 6 and .1 * 180 / pi > 5.7
     # half of t is too much, and by how much
     for t in (.1, .01, .001):
         assert abs((sqrt(1 + t) - 1 - t / 2) / t ** 2 + 1 / 8) < t / 8
+    for t in (0, .1, .5):                                                     # the slope of the slope of the root
+        e = 1e-4
+        assert abs((sqrt(1 + t + e) - 2 * sqrt(1 + t) + sqrt(1 + t - e)) / e ** 2 + 1 / (4 * (1 + t) * sqrt(1 + t))) < 1e-6
     assert round(1 + .05 - .00125, 5) == 1.04875 and round(sqrt(1.1), 5) == 1.04881
     # breakfast
     assert (1 + 1) / (1 + 1) == 1 and 2 * 1 / 1 == 2

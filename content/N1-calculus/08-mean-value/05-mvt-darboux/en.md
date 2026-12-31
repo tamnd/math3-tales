@@ -15,7 +15,7 @@ Can a speed get from five to eighteen without being at twelve on the way?
 
 Oliver had a comparison ready. A lamp is off, and then it is on. In between there is nothing, no quarter of a light and no half of one. Why shouldn't a speed do the same? The pony had made a leap, he said, and the leap had gone from five to eighteen.
 
-Alice shook her head. A sledge can't go from the mill to the bridge without coming past the board, because its place changes without jumps. That is the intermediate value theorem: a continuous function leaves out no value between two of its values. So the speed can't leave out twelve either.
+Alice shook her head. A sledge itself can't go from the mill to the bridge without coming past the board, because its place changes without jumps. That is the intermediate value theorem: a continuous function leaves out no value between two of its values. So the speed can't leave out twelve either.
 
 "Is the speed continuous?" asked the judge. "Who has promised you that?"
 
@@ -32,11 +32,11 @@ Since nobody had seen Oliver at twelve, the judge thought of somebody who does n
 
 ![Figure 2. Above, Oliver's speed. Below, the gap to the sledge that drives at twelve. The gap is lowest at the instant at which he drives at twelve himself.](figs/02-en.svg)
 
-Perhaps he didn't get quicker evenly at all. That doesn't matter, because the judge needs only the two ends. At the mill he drives at five and the other one at twelve. So he falls back, and a moment after the mill the gap is lower than at the mill. On the bridge he drives at eighteen and the other one at twelve. So he is catching up, and a moment before the bridge the gap was lower than on the bridge.
+Perhaps he didn't get quicker evenly at all. That doesn't matter, because the judge needs only the two ends. At the mill he drives at five and the other one at twelve. So he falls back, and a moment after the mill the number in the second row is below $0$. On the bridge he drives at eighteen and the other one at twelve. So he is catching up, and a moment before the bridge the gap was lower than on the bridge.
 
-The gap changes without jumps, and so it has a lowest value somewhere in these six minutes. (This is the extreme value theorem of Chapter 6. We take it on trust here too.) The lowest value isn't at the start, and it isn't at the end. So it is somewhere in between, at an inner instant. And at a lowest place inside the slope is $0$. That was Fermat's rule, from the first tale of this chapter. At this instant the gap is neither growing nor shrinking, so both sledges have the same speed. The other one drives at twelve. So Oliver does too.
+The gap changes without jumps, and so it has a lowest value somewhere in these six minutes. (This is the extreme value theorem of Chapter 6. We take it on trust here too.) The lowest value isn't at the start, and it isn't at the end. So it is somewhere in between, at an inner instant. And at a lowest place inside the slope is $0$. That was Fermat's rule, from the first tale of this chapter. The slope of the gap is the speed of Oliver minus the speed of the other one. At this instant the gap is neither growing nor shrinking, so both sledges have the same speed. The other one drives at twelve. So Oliver does too.
 
-In letters: $f(t)$ is the distance, $f'(t)$ the speed, and $k$ a number between $f'(a)$ and $f'(b)$. The gap is
+In symbols, $f(t)$ is the distance, $f'(t)$ the speed, and $k$ a number between $f'(a)$ and $f'(b)$. The gap is
 
 $$g(t)=f(t)-k\,t,\qquad g'(t)=f'(t)-k.$$
 
@@ -45,38 +45,40 @@ At one end $g'$ is negative and at the other end positive. So $g$ has its lowest
 ::: {.verse}
 **Beside the Even Sleigh**
 
-| At five he fell behind the sleigh
-| That kept an even pace.
-| At eighteen he made up the way
-| And gained upon its place.
+| At five he fell behind the sleigh,
+| At eighteen he drew near.
+| The other sleigh kept twelve all day,
+| And that will make it clear.
 |
-| So somewhere he was most behind,
-| And there, you will agree,
-| The gap stood still, and so we find:
-| As fast as twelve was he.
+| One moment he was most behind,
+| And when that moment came
+| The gap stood still, and so we find
+| Their speeds were just the same.
 :::
 
-And the leap of the pony? Suppose that the speed really went from five to eighteen in one instant. Then the graph of the distance has a corner there, with the slope of five on the left and that of eighteen on the right, and a corner has no slope at all. The theorem asks for a speed at each instant. "At that instant, then, you had no speed," said the judge. "Not five, not eighteen, and not nought. Would you like to say that in court?" Oliver thought about it and withdrew the leap.
+And the leap of the pony? Suppose that the speed really went from five to eighteen in one instant. Then the graph of the distance has a corner there, with the slope of five on the left and that of eighteen on the right, and a corner has no slope at all. The theorem asks for a speed at each instant. "At that instant, then, you had no speed at all," said the judge. "Would you like to say that in court?" Oliver thought about it and withdrew the leap.
 
 ![Figure 3. A speed that jumps would need a distance with a corner. At the corner there is no speed.](figs/03-en.svg)
 
 ## The needle that doesn't come to rest
 
-Was it worth the trouble? Surely a real speed changes little by little. Alice wanted to see one that doesn't, and it exists. Take the distance $k(x)=x^2\sin\frac1x$, with $k(0)=0$. The sine goes up and down between $-1$ and $1$, and the nearer $x$ comes to $0$, the quicker it does so. The factor $x^2$ presses these waves flat, for $k$ stays between $-x^2$ and $x^2$. So there is a slope even at $0$: the chord from $0$ to $x$ has the slope $\frac{k(x)}x=x\sin\frac1x$, which is at most $|x|$ in size, and it goes to $0$. So $k'(0)=0$.
+Was it worth the trouble? Imagine a dial on the sledge, with a needle that shows the speed. Surely such a needle moves little by little, and then Alice's short reason would do. She wanted to see a needle that doesn't come to rest, and there is one. It belongs to a path with waves. The sine is a wave: it goes up and down between $-1$ and $1$ for ever, and that is all we need to know about it here. In $\sin\frac1x$ the waves get closer and closer together when $x$ comes near $0$, because $\frac1x$ grows without end. Now make these waves flat near $0$, with the factor $x^2$. That gives the distance $w(x)=x^2\sin\frac1x$, with $w(0)=0$.
 
-Everywhere else the rules of Chapter 7 give $k'(x)=2x\sin\frac1x-\cos\frac1x$. (That the slope of the sine is the cosine, and that of the cosine is minus the sine, we take on trust until Chapter 16.) Look at some places near $0$.
+At $x=0.1$ this distance is at most $0.01$ in size, and at $x=0.01$ at most $0.0001$. So there is a slope even at $0$. The chord from $0$ to $x$ has the slope $\frac{w(x)}x=x\sin\frac1x$. That is at most $|x|$ in size, and so it goes to $0$. We have $w'(0)=0$.
+
+Everywhere else the rules of Chapter 7 give $w'(x)=2x\sin\frac1x-\cos\frac1x$. (That the slope of the sine is the cosine, and that of the cosine is minus the sine, we take on trust until Chapter 16.) Look at some places near $0$.
 
 | $x$ | $\frac1{20\pi}\approx0.01592$ | $\frac1{21\pi}\approx0.01516$ | $\frac1{200\pi}\approx0.00159$ | $\frac1{201\pi}\approx0.00158$ | $0$ |
 |---|---:|---:|---:|---:|---:|
-| Slope $k'(x)$ | −1 | 1 | −1 | 1 | 0 |
+| Slope $w'(x)$ | −1 | 1 | −1 | 1 | 0 |
 
-At the first four places the sine is $0$ and the cosine is $1$ or $-1$. Between any place and $0$ there are more such places. So near $0$ the slope swings from $-1$ to $1$ and back, again and again, and it has no limit there. It is a derivative at each place, and it isn't continuous. Alice's short reason would fail here. The judge's reason still works: it asks only that there is a speed, and not that the speed behaves. So this slope, too, takes each value between $-1$ and $1$, and it does so in each piece next to $0$, however short.
+At these four places the sine is $0$ and the cosine is $1$ or $-1$. With $2000\pi$ and $2001\pi$ one gets two more places, still nearer to $0$, and so on without end. So near $0$ the needle swings from $-1$ to $1$ and back, again and again, and it has no limit there. There is a speed at each place, but the speed isn't continuous at $0$. Alice's short reason would fail here. The judge's reason still works, because it asks only that there is a speed at each place. Take a piece next to $0$, as short as you like. It holds a place with the slope $-1$ and one with the slope $1$. So by Darboux's theorem it holds each slope between them too.
 
-![Figure 4. On the left the distance, pressed between two parabolas. On the right its slope. It keeps swinging between about −1 and 1.](figs/04-en.svg)
+![Figure 4. On the left the distance, pressed between two parabolas. On the right its slope. It keeps swinging between about −1 and 1. Near 0 the waves are so close that they run together.](figs/04-en.svg)
 
 ## Two pieces of rail
 
-A rail follows $x^2$ as far as $x=1$, and from there on it follows $2x-1$. Two formulas, said Oliver, so there is a corner where they meet. The judge gave him a table to fill in, with two more joints.
+Oliver didn't give up so easily. What if one formula ends at a place and another one begins? There at least a slope could jump. He drew a rail that follows $x^2$ as far as $x=1$, and from there on $2x-1$. The judge gave him a table to fill in, with two more joints.
 
 | Up to 1, then | Heights at the joint | Slopes near the joint | Slope at the joint |
 |---|---|---|---|
@@ -86,7 +88,7 @@ A rail follows $x^2$ as far as $x=1$, and from there on it follows $2x-1$. Two f
 
 ![Figure 5. Three joints at the place 1. Only in the first one do both the heights and the slopes agree.](figs/05-en.svg)
 
-In the first row nobody had to calculate a quotient at the joint itself. Why is that allowed? Take a short piece from $1$ to $1+h$. By the mean value theorem its chord has the slope $f'(c)$ for some $c$ between $1$ and $1+h$. When $h$ gets smaller, $c$ is pushed towards $1$, whether it wants to or not. There all slopes are near $2$, so the chord's slope is near $2$ as well. And the limit of the chords is the derivative at $1$. **If a function is continuous at a place, and its slope has a limit when we come near, then this limit is the derivative at that place.** The second row shows what "continuous" is for. A chord that starts at the joint and goes to the right has to climb over the step, however short the piece is. So its slope isn't near $2$ at all, and the mean value theorem doesn't hold there.
+In the first row nobody had to calculate a chord at the joint itself. Why is that allowed? Take a short piece from $1$ to $1.1$. By the mean value theorem its chord has the same slope as the curve at some place $c$ between $1$ and $1.1$. Take the piece from $1$ to $1.01$, and there is again such a place, now between $1$ and $1.01$. The shorter the piece, the nearer its $c$ must be to $1$. And near $1$ all slopes are near $2$. So the slopes of the chords go to $2$, and their limit is the derivative at $1$. **If a function is continuous at a place, and its slope has a limit when we come near, then this limit is the derivative at that place.** The second row shows what "continuous" is for. There the chord from $1$ to $1.1$ goes from the height $1$ to the height $2.2$, over the step, and has the slope $12$. From $1$ to $1.01$ it has the slope $102$. The mean value theorem doesn't hold there.
 
 Coming from the right only, one gets the slope to the right, and in the same way for the left.
 
@@ -94,9 +96,9 @@ Coming from the right only, one gets the slope to the right, and in the same way
 
 Now the lamp again. Write $0$ for "off" and $1$ for "on": $0$ for each instant before noon, and $1$ from noon on. Is there any distance at all that has this for its speed? By Darboux's theorem its speed would have to be $\frac12$ at some instant, and it never is. So there is none.
 
-With the rails one sees even more. Suppose there is a speed at each instant, and that it goes to a limit when we come to an instant from the right. Then this limit is the speed at that instant itself. The same holds from the left. So a derivative has no jumps. If it isn't continuous somewhere, then on one side at least it has no limit there, like the needle at $0$.
+With the rails one sees even more. Suppose there is a speed at each instant. If the speed goes to a limit when we come to an instant from the left, then this limit is the speed at the instant itself. The same holds from the right. So the two limits can't be different, and a jump, from one limit to another, can't happen. There is only one other way for a speed not to be continuous: it has no limit at all, at least on one side. That is what the needle does at $0$.
 
-This is good for more than tolls. If a path starts with the slope $-1$ and ends with the slope $3$, it has a level place between them, even if nobody has the formula. And if a list of speeds shows five and then eighteen, then either there was a knock, or the numbers between them were driven and nobody wrote them down.
+This is good for more than tolls. If a path starts with the slope $-1$ and ends with the slope $3$, it has a level place between them, even if nobody has the formula. And if a list of speeds shows five and then eighteen, then either something hit the sledge, or the numbers between them were driven and nobody wrote them down.
 
 ![Figure 6. Down at the start, up at the end. Between them there is a place where a marble could lie.](figs/06-en.svg)
 
@@ -109,18 +111,18 @@ One crown for the way from the mill to the bridge, then. Oliver put it on the ta
 ::: {.verse}
 **Past the Toll**
 
-| A speed may tremble, up and down,
-| As near as you can see.
-| It can't go past a toll in town
-| And say, "That wasn't me."
+| A lamp can jump from dark to bright
+| With nothing in between.
+| A speed can't leap, for all its might,
+| From five up to eighteen.
 |
-| It can't be five and then eighteen
-| With nothing on the way.
-| Each number that there is between
-| It has to be, and pay.
+| However much the needle shakes,
+| Twelve has to have its turn.
+| One crown is what the old board takes,
+| And one for the return.
 :::
 
-Outside, two sledges came past the post side by side, for there the race began. Somebody took a photograph at exactly this instant. On it both have gone nought metres in nought seconds. Can one tell from this first instant which of them is the quicker, and how many times?
+Outside, two sledges came past a post side by side, for there the race began. Somebody took a photograph at exactly this instant. On it both have gone nought metres in nought seconds. Can one tell from this first instant which of them is the quicker, and how many times?
 
 ## The mathematical secret
 
@@ -146,7 +148,7 @@ The sign $x\to c^+$ means that $x$ comes to $c$ from the right, through numbers 
 
 1. A car stands still, later drives at $50$, and then stands still again. At least how many times was it driving at exactly $30$?
 2. The slope of $f$ is $-1$ at $0$ and $3$ at $2$, and $f$ has a slope everywhere between them. Show that $f$ has a critical point between $0$ and $2$. Is it a local minimum for certain?
-3. For $f(x)=|x|^3$ the slope is $3x^2$ on the right of $0$ and $-3x^2$ on the left. Find $f'(0)$ without a quotient.
+3. For $f(x)=|x|^3$ the slope is $3x^2$ on the right of $0$ and $-3x^2$ on the left. Find $f'(0)$ without a chord.
 
 ::: {.answers}
 **Answers.** 1. At least twice, once on the way from $0$ to $50$ and once on the way back. 2. The number $0$ lies between $-1$ and $3$, so $f'(c)=0$ for some $c$ between them. Not each such place must be a local minimum. But the lowest place on $[0,2]$ isn't at an end, as in the tale, so at least one of these critical points is a local minimum. 3. $f$ is continuous at $0$, and both slopes go to $0$ when $x$ goes to $0$. So $f'(0)=0$.

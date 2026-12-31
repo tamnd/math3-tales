@@ -26,15 +26,15 @@ TEXT = {
                 'The steps of the tale in six boxes']),
     'vi': dict(
         mill='cối xay', bridge='cầu', board=['đúng 12 km/h:', '1 curon'], minutes='6 phút', speed='vận tốc (km/h)', ahead='ở trước xe chạy đều (mét)',
-        minute='phút', knock=['Vận tốc', 'Quãng đường'], jump='nhảy từ 5 lên 18', corner='gãy góc, không có độ dốc', time='thời gian', way=['Quãng đường', 'Hệ số góc'],
-        between='giữa x² và −x²', first='x² và 2x − 1', second='x² và 2x', third='x² và x', joints=['hệ số góc 2', 'có bậc', 'gãy góc'],
-        down='hệ số góc −1', up='hệ số góc 3', level='nằm ngang, hệ số góc 0',
+        minute='phút', knock=['Vận tốc', 'Quãng đường'], jump='nhảy từ 5 lên 18', corner='gãy góc, không có độ dốc', time='thời gian', way=['Quãng đường', 'Độ dốc'],
+        between='giữa x² và −x²', first='x² và 2x − 1', second='x² và 2x', third='x² và x', joints=['độ dốc 2', 'có bậc', 'gãy góc'],
+        down='độ dốc −1', up='độ dốc 3', level='nằm ngang, độ dốc 0',
         steps=[('Như ngọn đèn?', 'từ 5 lên 18, bỏ qua 12'), ('Chiếc xe chạy đều', 'suốt đường chạy 12'), ('Độ chênh thấp nhất', 'ở trong: cùng vận tốc'),
-               ('Cái kim', 'hệ số góc không giới hạn'), ('Hai đoạn ray', 'giới hạn là hệ số góc'), ('Không nhảy', 'đèn không là vận tốc')],
+               ('Cái kim', 'độ dốc không có giới hạn'), ('Hai đoạn ray', 'giới hạn là độ dốc'), ('Không nhảy', 'đèn không là vận tốc')],
         titles=['Xe trượt trên đường ven hồ giữa cối xay và cầu, có tấm biển đòi một đồng curon cho đúng mười hai kilômét một giờ',
                 'Vận tốc của Oliver tăng từ 5 lên 18 và bằng 12 đúng vào phút mà độ chênh với xe chạy đều thấp nhất',
                 'Bên trái là vận tốc nhảy từ 5 lên 18, bên phải là quãng đường tương ứng, bị gãy góc',
-                'Quãng đường x bình phương nhân sin của 1 phần x nằm giữa hai parabol, và hệ số góc đu giữa khoảng trừ 1 và 1',
+                'Quãng đường x bình phương nhân sin của 1 phần x nằm giữa hai parabol, và độ dốc đu giữa khoảng trừ 1 và 1',
                 'Ba mối nối tại chỗ 1: một mối trơn, một mối có bậc, một mối gãy góc',
                 'Lối đi lúc đầu xuống, lúc cuối lên, ở giữa có chỗ nằm ngang và một hòn bi nằm yên ở đó',
                 'Sáu ô ghi lại các bước của câu chuyện']),
@@ -81,10 +81,10 @@ def lake_road(t, num):
     s.poly([(58, 108), (85, 82), (112, 108)], RUST, INK, 1.5)
     for dx, dy in ((38, 24), (24, -38), (-38, -24), (-24, 38)):
         s.line(85, 116, 85 + dx, 116 + dy, INK, 5)
-    s.line(300, 192, 300, 108, '#7a5a3a', 6)
-    s.rect(214, 44, 172, 66, '#fff', INK, 2, 5)
-    s.text(300, 72, t['board'][0], bold=True)
-    s.text(300, 98, t['board'][1], bold=True)
+    s.line(350, 192, 350, 108, '#7a5a3a', 6)
+    s.rect(264, 44, 172, 66, '#fff', INK, 2, 5)
+    s.text(350, 72, t['board'][0], bold=True)
+    s.text(350, 98, t['board'][1], bold=True)
     sledge(s, 172, 192, .95)
     pony(s, 268, 192, .74)
     s.line(208, 172, 246, 168, INK, 1.5)
@@ -212,11 +212,11 @@ def joints(t, num):
 
 
 def dip(t, num):
-    s = Sheet(700, 290)
-    p = Plane(130, 158, 220, 56)
+    s = Sheet(700, 310)
+    p = Plane(270, 222, 88, 88)
     low = min((abs(dale_slope(k / 1000)), k / 1000) for k in range(200, 1000))[1]
     pts = [p(k / 60, dale(k / 60)) for k in range(-6, 124)]
-    s.poly([(pts[0][0], 250), *pts, (pts[-1][0], 250)], '#e7dcc4')
+    s.poly([(pts[0][0], 284), *pts, (pts[-1][0], 284)], '#e7dcc4')
     s.curve(pts, '#7a5a3a', 4)
     for x, slope in ((0, -1), (2, 3)):
         d = .28 if x == 0 else .12
@@ -225,13 +225,13 @@ def dip(t, num):
     y = p(0, dale(low))[1]
     s.line(p(low, 0)[0] - 70, y, p(low, 0)[0] + 70, y, ORANGE, 3)
     s.dot(p(low, 0)[0], y - 12, RUST, 10)
-    s.text(p(0, 0)[0] + 40, 118, t['down'], size=16)
-    s.text(p(2, 0)[0] - 90, 52, t['up'], at='end', size=16)
-    s.text(p(low, 0)[0], y + 32, t['level'], size=16)
-    s.text(p(0, 0)[0], 276, num(0), GREY, size=14)
-    s.text(p(2, 0)[0], 276, num(2), GREY, size=14)
-    s.line(p(0, 0)[0], 250, p(0, 0)[0], 258, GREY, 1.5)
-    s.line(p(2, 0)[0], 250, p(2, 0)[0], 258, GREY, 1.5)
+    s.text(p(0, 0)[0] - 34, 200, t['down'], at='end', size=16)
+    s.text(p(2, 0)[0] - 34, 62, t['up'], at='end', size=16)
+    s.text(p(low, 0)[0] + 12, y + 28, t['level'], size=16)
+    s.text(p(0, 0)[0], 304, num(0), GREY, size=14)
+    s.text(p(2, 0)[0], 304, num(2), GREY, size=14)
+    s.line(p(0, 0)[0], 284, p(0, 0)[0], 290, GREY, 1.5)
+    s.line(p(2, 0)[0], 284, p(2, 0)[0], 290, GREY, 1.5)
     return s
 
 

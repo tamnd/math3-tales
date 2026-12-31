@@ -55,7 +55,7 @@ if __name__ == '__main__':
         left = (1 - (1 - e) ** 2) / e
         assert abs(left - 2) <= e
         assert (2 * (1 + e) - 1 - 1) / e == 2                                  # 2x - 1: the slope 2 on the right as well
-        assert (2 * (1 + e) - 1) / e > 1 / e                                   # 2x: a step of 1, the quotient grows without end
+        assert (2 * (1 + e) - 1) / e == 2 + 1 / e                                   # 2x: a step of 1, the quotient grows without end
         assert ((1 + e) - 1) / e == 1                                          # x: another slope
     assert abs(dale_slope(0) + 1) < 1e-9 and abs(dale_slope(2) - 3) < 1e-9
     for k in range(1, 200):
