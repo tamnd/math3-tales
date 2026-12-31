@@ -1,257 +1,170 @@
 ---
 title: Every Door and Some Door
+form: 2
+quote: "The bell at number nine is for ringing. The cat at number nine is not."
+by: "A card beside door 9"
 ---
 
-::: sofar
-**The story so far.** In the town of doors the locksmith Kennax is in court with the mayor, and until Saturday at noon she may not turn a key for anybody. So the gate stays shut, and the train stays where it is. Oliver and Alice have made the list for the court. There are 60 doors on it, not one more and not one less. Now it is Monday, and Kennax has to show that every one of them has a key.
+At nine o'clock on Tuesday morning the new postman stopped at the shop of Kennax and asked two questions before he would carry a single letter. Is there a door in Twelve Door Street with a cat flap? He did not like to be surprised at the knees. And does every door have a bell that rings? He did not like to knock. Kennax wrote two sentences on a card: *There is a door with a cat flap. Every door has a bell that rings.* But the postman came from the Kingdom of Why like everybody else, and he would not take the card without a reason for each sentence.
+
+Alice took the first one. Oliver had written the second one himself the evening before, so he had to have it. They both left the shop at ten.
+
+At five past ten Alice was back. Oliver came back at six in the evening, he walked slowly, and he did not want any tea.
+
+What had taken him so long?
+
+## One flap is enough
+
+Alice had simply followed the cat. Euclid went down the street with his tail up, turned at the blue door, number $9$, and disappeared through a small flap at the bottom. She waited until his tail had gone in too. Then she wrote *door 9* on a slip and went back.
+
+She did not look at the other eleven doors, and she did not have to. *There is a door with a cat flap* promises one, and here was one. An element that makes such a sentence true is called a **witness**.
+
+![Figure 1. The first sentence needs one door that fits. Alice named door 9. That there are three more flaps changes nothing.](figs/01-en.svg)
+
+The postman was not quite happy. "One door has a flap," he said, "so the others have none?" In daily life one may hear it in this way. If somebody says that some of the biscuits are left, he usually means that some are gone. In mathematics "some" or "there is" means **at least one**, and it is silent about the rest. In truth there were flaps at doors $3$, $7$, $9$ and $10$. If all twelve doors had one, the sentence would be just as true.
+
+## Twelve cups of tea
+
+Oliver's sentence was about *every* door. So he had to go to every door. He rang at number $1$, and the bell rang. In any other country he would now have gone on to number $2$. But in the Kingdom of Why nobody can ring without giving a reason, the reason was interesting, and one was asked in for tea. It took forty minutes at each door.
+
+$$12\cdot40=480\ \text{minutes}=8\ \text{hours}$$
+
+From ten o'clock, that is six o'clock.
+
+![Figure 2. The same day for both. Alice knew after the first door that fitted. Oliver knew only at the bell of the last door, at 17:20, and then came the last tea.](figs/02-en.svg)
+
+He could not have saved much. What did he know at each new door, just after its bell had rung?
+
+| Time | Bells that have rung | *Every bell rings* |
+|---|---:|---|
+| 10:00 | 1 | not known |
+| 10:40 | 2 | not known |
+| 16:40 | 11 | not known |
+| 17:20 | 12 | known: true |
+
+Only one thing would have sent him home early, and that is a bell that does not ring. Then the sentence would have been false at once. As long as they ring, one must go on.
+
+::: {.verse}
+**Eleven Bells**
+
+| One cat flap settles "There is one,"
+| And after that the work is done.
+| But "every bell" is not so kind.
+| It leaves no single door behind.
+|
+| Eleven bells have rung today.
+| The twelfth has nothing yet to say.
+| You cannot hear it from the rest,
+| So walk, and put it to the test.
 :::
 
-At eight in the morning a card stood in the small window of the town hall. There were two lines on it.
+## Forty good answers
 
-*1. Some door on the list can be opened with a hairpin.*
+At number $10$ Professor Abel was sitting at the table, in his purple coat, behind a cake. Oliver put down his hat and said that he would now stop. Ten bells had rung, one after the other, so surely the last two would ring too. A rule that has been right ten times is a rule.
 
-*2. Every door on the list has a key.*
+The Professor pushed the cake aside and wrote something on his paper napkin. Take a number $n$, he said, square it, add the number itself, and then add $41$. What sort of number comes out?
 
-Under them was printed: *Show it by six.*
+| $n$ | $n^2+n+41$ | A prime number? |
+|---:|---:|---|
+| 0 | 41 | yes |
+| 1 | 43 | yes |
+| 2 | 47 | yes |
+| 3 | 53 | yes |
+| 39 | 1601 | yes |
 
-"The first one comes from the mayor," said Kennax. "It is about my cheap locks."
+A prime number is a whole number larger than $1$ that can be divided only by $1$ and by itself. The napkin was large, and in the end the whole row from $0$ to $39$ was on it: forty numbers and forty primes. Oliver was ready to write *for every $n$ it is a prime* under it. The Professor asked for one more line. For $n=40$ the first two parts are $40\cdot40+40=40\cdot41$, that is forty times $41$. With the last $41$ one gets it once more:
 
-"And is it true?" asked Alice.
+$$40\cdot41+41=41\cdot41=1681$$
 
-"Of course it's true. They want to pay for one tooth, and then they are surprised that it has only one." She put down her two buckets. "But I may not touch a door for anybody. Somebody else has to show it."
+So $41$ divides it, and it is not a prime.
 
-Two lines and two children. The professor thought that this came out well, because the lines were about equally long. Oliver took the second one at once. *Every* sounded like more.
+![Figure 3. Forty numbers in a row give a prime. The next one gives a full square of 41 times 41 cells.](figs/03-en.svg)
 
-Alice went to Vernaxa and asked for a hairpin. The guard lifted her cap, and there were eleven in there. Then Alice went to door 1, because it was the nearest, bent the pin a little, and put it into the lock. It clicked. Behind the door stood a man with foam on one half of his face.
+Forty good answers had been worth nothing for the sentence with "every", and Oliver had only ten. He picked up his hat and went on to number $11$. At twenty past five he pressed the bell of number $12$. It rang, and now the sentence was shown. Then he had to go in, because there was tea.
 
-"Good morning," said Alice. "Thank you. That was all." And she shut the door again.
+## A street without an end
 
-It was one minute past eight.
+Twelve doors can be tried, and after the twelfth one knows. But the natural numbers $0,1,2,3,\dots$ are a street without a last house. Look at this sentence: *the square of every natural number is at least as large as the number itself.* The first cases are right:
 
-"That's *one* door," said Oliver.
+| $n$ | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| $n^2$ | 0 | 1 | 4 | 9 | 16 |
 
-"It says *some* door."
+This is only the napkin again, and no evening is late enough to finish it. So one does something else. One takes *one* number, and does not say which. It is an **arbitrary** number, which means that we use nothing about it except that it is a natural number.
 
-"And what about the other fifty-nine?"
+If it is $0$, then its square is $0$ too, and $0$ is at least as large as $0$. If it is not $0$, then it is at least $1$. Lay out $n$ rows with $n$ stones in each row. That makes $n\cdot n$ stones. One row alone has $n$ stones, and there is at least one row. So the square is at least $n$.
 
-"They can do as they like," said Alice. She held the hairpin up to the grille, and behind it something came down with a thud. *Yes.*
+![Figure 4. For an arbitrary number that is not 0, the square has at least one row, and one row is already the number.](figs/04-en.svg)
 
-"You were lucky. What if door 1 hadn't opened?"
+Which number was it? One cannot tell. The two reasons fit $7$, and $1{,}000{,}000$, and every number that somebody will think of tomorrow. So they need to be written down only once, as if a single visit could ring all the bells of the street.
 
-She thought about it. "Then I'd have gone to door 2. And nobody would have known any more than before."
+The reason also shows where it ends. It said "if it is not $0$, then it is at least $1$". Among the fractions this is false. Half of a half is a quarter, $\frac12\cdot\frac12=\frac14$, and that is less than $\frac12$. So the same sentence is true on the natural numbers and false on the fractions.
 
-![Figure 1. One minute past eight. Alice has finished her line, and Oliver is about to begin his.](figs/1-hairpin.svg)
+![Figure 5. Half of the width and half of the height make a quarter of the cake. That is less than half of it.](figs/05-en.svg)
 
-## Ten minutes a door
+## If it is blue
 
-A key has three teeth, and each tooth is filed to one of five heights. Kennax knew them by their sound. She knelt down in front of each door, put her ear to the lock, and then her arm went into the bucket up to the elbow. "Not you," she said. "Nor you. You've got a cold." When she had the right one she gave it to Oliver, because he was allowed to turn it.
+The postman had one more wish. Blue doors have the most letters, he had heard, so he wanted to know: *Does every blue door have a cat flap?* This sentence does not speak about all doors. Doors $3$ and $9$ are blue, both have a flap, and it is true. Written out for all twelve doors, it says: *for every door, if it is blue, then it has a cat flap.* Door $1$ is not blue. An "if" sentence is false only when the first half is true and the second half is not, as in Chapter 1. So door $1$ cannot make it false, whatever it has at the bottom, and the "if" sentence is true for it.
 
-"Why don't they hang on hooks?" he asked at door 3.
+*Some blue door has a cat flap* is built in another way: *there is a door that is blue **and** has a cat flap.*
 
-"I should need a wall for that," said Kennax. "And a year with nothing else to do."
+![Figure 6. "Every blue door has a cat flap." Only the blue doors come to the test. The other ten pass by, and nobody asks them.](figs/06-en.svg)
 
-It took ten minutes. The next one took ten minutes too. The doors that were not locked had to be done as well, because a key can also turn in an open door. That made six doors an hour. Oliver had worked it out on the evening before, but it is one thing to work out ten hours and another thing to stand in them.
+| In daily words | With "for every" or "there is" |
+|---|---|
+| Every blue door has a flap. | For every door: **if** it is blue, then it has a flap. |
+| Some blue door has a flap. | There is a door: it is blue **and** has a flap. |
 
-At noon he had 24 doors, and all 24 had a key. He limped to the window.
+One must not exchange the two small words. With "and", *every door is blue and has a flap* is false already at door $1$. With "if", the other sentence becomes too easy. There is no yellow door in the street. And yet *there is a door: if it is yellow, it has a flap* is true, because door $1$ is not yellow, and so the "if" sentence is true for it. Nobody who asks for a yellow door with a flap wants that answer.
 
-"Every door has a key," he said through the grille.
+*All yellow doors here hang upside down*, said Oliver, who was tired. This is true as well. To make it false one would need a yellow door that hangs the right way up, and there is none.
 
-*No*, said the stamp.
+## The road so far
 
-"But it hasn't gone wrong once!"
+![Figure 7. What lies on what. One question leads to two kinds of work. On an endless domain only the right-hand way is left for "for all".](figs/07-en.svg)
 
-*No.*
+The difference costs time in every office. A program that asks whether there is an unpaid bill in a list may stop at the first one it finds. A program that has to say that all bills are paid must read the list to its end.
 
-"The clerk doesn't say that it's false," said Kennax, who had been in court for a year and knew the sound. "The clerk says that you haven't shown it."
-
-He did the street with the theatre, and he did both sides of the market. At door 47 a woman gave him soup, and he ate it standing up, with a key in the other hand. When he passed the shop of the locksmith, Alice was sitting on the step in the sun with a cup of cocoa. She was looking at the wall. When he passed again she had another cup, and she was still looking at the wall. She called something to him, but he only shouted a number back.
-
-![Figure 2. Oliver's Monday. Six doors stand in each row, and each row is one hour. The last hour is not over yet.](figs/2-hours.svg)
-
-At ten minutes to six he sat down on the kerb in Brick Lane and took off his shoes.
-
-"Fifty-nine," he said. "Fifty-nine out of sixty, and not a single bad one! It will be the same with the last one. It has been the same all day. I'm going to go and tell them *every*."
-
-Alice had come round the corner with her cup. Kennax said nothing. The town hall was four minutes away, and the window shuts at six.
-
-Would you have let him go?
-
-## Number sixty
-
-"What do you know about the last one?" asked Alice.
-
-"That fifty-nine others," said Oliver, and then he stopped. "Nothing," he said. "I know it all about the others."
-
-He stood up in his socks.
-
-Kennax put her arm into the first bucket, and it was in there for a long time. She put it into the second one. Then she tipped both of them out on the stones, and it sounded as if a church had fallen over. All fifty-nine were there, and some for the houses beyond the hill. She went through them with both hands. One saw how she began again from the front.
-
-"It isn't here," she said.
-
-Oliver looked at the town hall clock. Fifty-nine good doors were lying behind him, and one bad one would do for them all.
-
-"Perhaps you've never cut one," said Alice carefully.
-
-"There is one for each lock that ever left the shop. This was the lock when my grandmother stood behind me and held my elbow." Kennax stopped. She put her black hand to her neck. There was a string, and on the string, under the collar, there was a key. It was a little crooked. "My first one," said Kennax. "I have had it on for so long that I don't hear it any more."
-
-Oliver turned it. It was three minutes to six, and door 60 opened with a groan, and behind it there were bricks.
-
-They had known it, but it was still odd to see. The wall stood right behind the frame, red and dry, with a spider on it. Alice looked at the inside of the door instead. There was old chalk on the wood, in a small slanting hand:
-
-*Then there are two whole numbers, p above and q below, not both even.*
-
-She already had her notebook out. "It's the same hand as under the box," she said. "And it begins with *then*."
-
-"It's about a house with two floors," said Oliver, who had one shoe on. "P lives above and Q lives below, and at least one of them is odd."
-
-"One could say that of any house," said Kennax. "Run!"
-
-He ran with the key in his hand and the other shoe under his arm, and he was at the grille when the clock struck. It struck six times. Then came the thud.
-
-*Yes.*
-
-![Figure 3. Door 60 opens to bricks, and on the inside of the door somebody has written something in chalk.](figs/3-bricks.svg)
-
-## The door that was not there
-
-They walked back slowly, because of his feet. Somebody was hammering at the corner of the market.
-
-It was the café owner. He stood on a chair with three nails in his mouth, and he was hanging a door. It was yellow, and the paint was wet. The people at the back tables wanted to get to the garden, he said through the nails, and for years they had climbed out of the window.
-
-Oliver stared at it.
-
-"That wasn't there," he said. "I've done every door. *Every* door! That wasn't there at two o'clock!"
-
-"It's number 61," said the café owner proudly.
-
-"The court won't mind," said Kennax. "The list is signed. We talk about sixty."
-
-But that was no comfort to him. All day he had carried a sentence home, one piece after another, and a quarter of an hour later somebody with a hammer had made it too short. "It may still be true," he said. "I just don't know it any more. I'll have to come back tomorrow. And if he hangs up another one, then the day after tomorrow too."
-
-"It has a key," said Alice.
-
-She had not even looked at the lock.
-
-"How do you know? You've been sitting on a step all day."
-
-"I called you at about door 40. You shouted *forty* at me." She pointed at the yellow door with her cup. "It hangs in this town, and nothing is hung here without a lock, because the mayor doesn't allow it. The lock is from Kennax, because there's no other shop. And no lock leaves her shop before its own key has turned in it. That's written on her wall. Her grandmother wrote it. So it has a key."
-
-"That's true for *this* door," said Oliver.
-
-"Which door?" asked Alice. "What did I say about it? I didn't say that it's yellow. I didn't say that it's in the café. I only said that it hangs in this town. Go through it again and think of door 7."
-
-He went through it again, half aloud, and thought of door 7. It hangs in this town. The lock is from Kennax. The key has turned in it. He thought of door 8, and nothing changed except the number. He thought of door 60. The bricks did not come into it.
-
-"I could think of one that isn't there yet," he said slowly.
-
-"That's what I like about it," said Alice.
-
-The café owner had been feeling in his apron all this time. He found a key and put it into the wet yellow door, and it turned. Everybody nodded, and nobody was surprised.
-
-"Then the gate has a key too!" cried Oliver.
-
-Now it was Alice who had to think. "No," she said. "I mean, I don't know. Is the lock of the gate from your shop?"
-
-"It was there before the shop," said Kennax.
-
-"Then I can't say anything about it. My reason only goes as far as your wall does."
+The postman took the card and put it in his cap. Kennax looked at Oliver, who was lying on two chairs, and she was sorry for him. A sentence with "every" was a proud sentence, she said, she had a very proud one on her own shop sign. Oliver opened one eye and read it through the window. *All my keys turn.* He had no wish to try them all. But suppose somebody did not believe it: how much work would *he* have?
 
 ## The mathematical secret
 
-In mathematics these two words have signs of their own. If $P(x)$ is a sentence with a hole, then
+> **For all.** Let $P(x)$ be a predicate on a domain $D$. The statement $\forall x\,P(x)$ is true if $P(a)$ is true for each element $a$ of $D$, and false otherwise.
+>
+> **There exists.** The statement $\exists x\,P(x)$ is true if $P(a)$ is true for at least one element $a$ of $D$, and false otherwise. Such an $a$ is a witness.
+>
+> **How to prove them.** For $\exists x\,P(x)$ give a witness $a$ and a reason for $P(a)$. For $\forall x\,P(x)$ take an arbitrary $a$ in $D$ and prove $P(a)$. If $D$ is finite, one can also check all its elements.
+>
+> **With a condition.** Let $B(x)$ be the condition, such as "door $x$ is blue". "Each $x$ with $B(x)$ has $P(x)$" is $\forall x\,(B(x)\Rightarrow P(x))$. "Some $x$ with $B(x)$ has $P(x)$" is $\exists x\,(B(x)\land P(x))$.
 
-$$\exists x\; P(x) \qquad\text{and}\qquad \forall x\; P(x)$$
+$\forall$ is an A that stands on its head, and it is read "for all". $\exists$ is an E that looks the other way, and it is read "there exists". Together they are called **quantifiers**. If one wants to see the domain, one writes it down: $\forall n\in\mathbb N,\ n^2\ge n$ is read "for all $n$ in the natural numbers, $n$ squared is at least $n$". After a quantifier the letter is no longer an empty hole. With $m$ in place of $n$ it is the same statement.
 
-are finished sentences. The first says: **there is** an $x$ in the domain for which $P(x)$ is true. One is enough, and there may be more. The second says: **for all** $x$ in the domain $P(x)$ is true, without exception. Each of them is either true or false, and you have to work differently for each.
+## Alice's notebook
 
-| | To show that it is true | To show that it is false |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| $\exists$ | one thing that fits | look at all of them, or have a reason |
-| $\forall$ | look at all of them, or have a reason | one thing that does not fit |
+| There exists, $\exists$ | The tail of a cat in a flap | Show that something is possible |
+| Witness | *Door 9* on a slip | Settle "there is" with one example |
+| For all, $\forall$ | Twelve cups of tea | Say something that has no exception |
+| Arbitrary element | One visit that rings all the bells | Prove "for all" on an endless domain |
+| "If" with "all", "and" with "some" | The doors that nobody asks | Speak about a part of the domain |
 
-The one thing that fits is called a **witness**. Alice's witness was door 1. For $\forall$, looking at all of them only works if there is an end. The numbers $0,1,2,3,\ldots$ have none, and somebody hangs a new door there all the time. Here one needs a reason like Alice's. It is about *any* $x$, and it uses nothing about this $x$ except that it belongs to the domain.
+## Think about it
 
-Here is such a sentence: for every whole number $n$ from 1 on, $n\cdot(n+1)$ is even. Oliver would begin with $2, 6, 12, 20, 30$, and he would still be standing there. Alice lays $n$ rows of $n+1$ squares. Then she colours a staircase, with one square in the first row, two in the second, and $n$ in the last. What is left over is the same staircase, turned round. So the rectangle consists of two equal parts, and the number is even.
+1. True or false? *For all natural numbers $n$: $n+1>n$.* *There is a whole number $x$ with $x^2=2$.* *For all fractions $x$ above $0$: $x^3\ge x$.*
+2. The domain is $\{1,2,3,4\}$. Is there an $x$ with $x^2=x+2$? Is it true for all $x$? What did you have to do for each answer?
+3. A box of matches says *Each match in this box burns.* How would one test this in Oliver's way, and what is wrong with it?
 
-![Figure 4. Two rows of three, three rows of four, five rows of six. Each time the blue staircase and the yellow one are equally large.](figs/4-stairs.svg)
-
-The picture shows three rectangles, but the reason is not in the number of rows. You can think of a hundred rows, and nothing changes except the size of the paper.
-
-::: {.play #some-or-every}
-![](figs/play-still.svg)
-
-**Eight doors.** The page shows you a sentence about eight doors. Open as few as possible, and then say "true" or "false". If you speak too early, the page may put something behind the shut doors that makes you wrong, because you have not looked there. On paper one player puts eight cups upside down and knows what is under them. The other one may lift a cup, or speak. If you speak while two answers are still possible, you have lost.
+::: {.answers}
+**Answers.** 1. The first is true, because one more is always more. The second is false: $1^2=1$ and $2^2=4$, larger numbers give still larger squares, $0$ gives $0$, and a minus sign changes nothing in a square. The third is false, because $\frac12\cdot\frac12\cdot\frac12=\frac18$ is less than $\frac12$. 2. There is one: $2^2=4=2+2$, and one number is enough. It is not true for all, since $1^2=1$ and $1+2=3$. One number is enough here too, but it must be one that fails. 3. One would strike each match, and afterwards the sentence is known and the box is of no use. So a factory tests some matches of a large pile. That is a good reason to trust the pile, but it is not a proof for each match.
 :::
 
-## Try it at home: every spoon
+## History notes
 
-Look for a sentence with *every* about your kitchen that you can be sure of without opening a single drawer. "Every spoon in the drawer is made of metal" will not do, because somebody may have put a wooden one in. "Every spoon in this shut drawer is shorter than the drawer from corner to corner" is better. Why? The others may try to catch you with one single thing. Whoever still has an uncaught sentence at the end need not wash up.
+**The E that looks the other way.** The two signs are not of the same age. According to Florian Cajori, the turned $\exists$ was used by Giuseppe Peano in a book that came out in 1897, and a copy of the page shows it with small feet, as a printer's letter has them. The turned $\forall$ came much later. Gerhard Gentzen used it in 1935 and explained it in a footnote. He called it the "All-Zeichen", the sign for "all", and he had made it to match the $\exists$, which he had borrowed from Bertrand Russell.
 
-## Puzzles
+*Source: "Earliest Uses of Symbols of Set Theory and Logic", MacTutor.*
 
-1. "Some month has a 28th day." "Every month has a 28th day." Which of the two is true?
-2. A hundred marbles are in a bag, and you take them out one after the other. You want to know whether the sentence "some marble is red" is true. How many do you have to take out if you are lucky, and how many if you are not? And what about "every marble is red"?
-3. In a street live the numbers from 1 to 60. The sentence is "the number that is larger by one lives here too". For how many of them is it true? Change the street so that it is true for everybody.
+**A talk without a word.** Is there a whole number, apart from $1$ and itself, that divides $2^{67}-1$? Édouard Lucas had shown that there must be one, but nobody could name it. In October 1903 Frank Nelson Cole gave a talk to the American Mathematical Society. He wrote $2^{67}-1=147573952589676412927$ on the board. Then he wrote $761838257287$ and $193707721$, multiplied them by hand, and reached the same number. He sat down to applause, and the story goes that he had not said a single word. Each of the two numbers is a witness, and one of them would have been enough.
 
-::: answers
-**1.** Both. Most people think of February and take the first, but *some* never says *only one*. **2.** For both sentences it is one if you are lucky and a hundred if you are not. But the luck is different. In the first case the lucky marble is red, and the answer is yes. In the second case it is not red, and the answer is no. **3.** It is true for 59 of them, and it fails for 60. If 61 moves in, then 60 is content and 61 is not. It helps only if all the whole numbers 1, 2, 3 and so on live there, because then nobody is the last one.
-:::
-
-## Where the story is not quite true
-
-Alice's reason stands on three legs. No door without a lock, no lock from anywhere else, and no lock without a key that has turned in it. If somebody brings a lock home from a holiday, the whole thing falls over. In mathematics the legs are written down, and one calls them assumptions. And it is not true that Oliver's day was for nothing. He looked at sixty doors, and he needed no legs at all except his own two.
-
-## On the landing
-
-They sat on the steps of the last coach, and Oliver had both feet in the washing-up bucket.
-
-"You had cocoa," he said. "I had sixty doors."
-
-"I had three cocoas," said Alice.
-
-The professor gave him the towel. "Sixty doors," he said, "and behind the last one a line of chalk that no reason had told you about."
-
-::: verse
-| For *some* you may stop at the first that is right,
-| for *every* you walk until late in the night,
-| or sit on a step with your back to the wall
-| and find you a reason that fits one and all.
-:::
-
-The street was quiet by now. The yellow door was still shining a little, because of the paint. Then somebody came down the street with a bag on his back that was larger than he was. He stopped under the lamp in front of the mayor's house, put down the bag, and took out something long that was wrapped in velvet.
-
-"One key," they heard him say. "One single key, Your Honour, and it opens every door in this town."
-
-"Did he say *every*?" asked Oliver.
-
-And he reached for his shoes.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where does the sign come from? · Two letters that were turned round**
-
-In 1897 Giuseppe Peano in Turin printed an E that looks to the left. It stood for *there is*. Bertrand Russell took it over and wrote it in front of a letter, as we do. For *for all* he had no such sign, and he simply put the letter in brackets. The other sign is almost forty years younger. Gerhard Gentzen used it in 1935 and explained it in a footnote. He called it the *All-Zeichen*, the sign for all, and he said that he had made it to match the E, which he had borrowed from Russell. It is an A that stands on its head.
-
-*Source: J. Miller, "Earliest Uses of Symbols of Set Theory and Logic", MacTutor.*
-:::
-
-::: card
-**How did it happen? · A talk without a word**
-
-In 1876 Édouard Lucas had shown that $2^{67}-1$ is not a prime number. So there had to be two smaller numbers whose product it is, but nobody knew them. In October 1903 Frank Nelson Cole went to the blackboard at a meeting of the American Mathematical Society. He wrote down $147573952589676412927$, which is that number. Then he wrote $761838257287$ and under it $193707721$, multiplied the two by hand, and got the same thing. He sat down without having spoken, and the audience applauded. For "there is" one needs no more than a witness.
-
-*Source: "Perfect numbers", MacTutor.*
-:::
-
-::: links
-**Next tale:** 2.3, *How to Catch a Boaster*, where Oliver again says one word too many.
-
-**Look back:** 2.1, *The Sentence with a Hole in It*. There the sentences were finished by putting something in. Here one word in front does it, and nothing need be put in.
-
-**A postcard from the station D1** (Discrete Mathematics): *"Dear Oliver, all spring we have looked for a walk that crosses every bridge here just once. We found none, which shows nothing. Yesterday somebody sent us a reason. We have stopped looking. Edmund & Sons, Bridge Branch."*
-
-**In the Math3 Handbook:** F1, section 2.2, definitions `def:universal-quantifier` and `def:existential-quantifier`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Perfect numbers", MacTutor.*

@@ -1,126 +1,176 @@
-"""The pictures of F1 4.6. The seven boxes hold twelve hats, and the digits on the cube are top hat, straw hat, nightcap, as in sums.py."""
-from kit import GOLD, INK, PAPER, RED, arrow, cat, line, person, save, text
+"""The eight pictures of F1 4.6: three hats, eight boxes, a cube, a crate, a pair, and two coats."""
+import sys
+from pathlib import Path
 
-LIT = '#ffd36b'
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from kit import person  # noqa: E402
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both  # noqa: E402
+from sums import COATS, HATS, boxes  # noqa: E402
+from things import CARD, EDGE, block, card, thing  # noqa: E402
 
-
-def quonna(x, y, s=1.0, look=1, arm=None):
-    """The packer: a brick red work dress, dark hair, and a pencil behind each ear."""
-    g = person(('nell', dict(h=130, coat='#a5482f', hair='#2f2320')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-15 -124 L6 -112" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/><path d="M6 -112 l4 2" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/></g>'
-
-
-def crate(x, y, w, h, inside='', c='#c99f66', dark='#8f6b3c', lid=0, sheet=None):
-    """An open box that one sees from the front, a little from above; (x, y) is the left lower corner of the front. The front is as low as a tray, so that one sees what is in it."""
-    d = 16
-    g = f'<path d="M{x} {y} L{x+d} {y-h} H{x+w-d} L{x+w} {y} Z" fill="{dark}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
-    if lid: g += f'<path d="M{x+d} {y-h} L{x+d+lid*.25} {y-h-lid} H{x+w-d+lid*.25} L{x+w-d} {y-h} Z" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
-    g += inside+f'<rect x="{x}" y="{y-h*.3:.1f}" width="{w}" height="{h*.3+10:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-    return g+(f'<path d="M{x+w*.5:.1f} {y-h*.3+4:.1f} v6" stroke="{INK}"/>' if sheet is None else sheet)
-
-
-def coach(x, y, w=190, s=1.0):
-    """The last coach of the train; (x, y) is the left end of the rails under it."""
-    g = f'<rect x="0" y="-130" width="{w}" height="98" rx="8" fill="#2f6b3e" stroke="{INK}" stroke-width="2"/><path d="M0 -130 Q{w/2} -154 {w} -130 Z" fill="#26402c" stroke="{INK}" stroke-width="2"/><path d="M0 -58 H{w}" stroke="{GOLD}" stroke-width="3"/>'
-    n = int(w//62); g += ''.join(f'<rect x="{14+i*(w-14)/n:.1f}" y="-114" width="40" height="42" rx="4" fill="{LIT}" stroke="{INK}"/>' for i in range(n))
-    g += f'<rect x="-4" y="-32" width="{w+8}" height="8" fill="{INK}"/>'+''.join(f'<circle cx="{k}" cy="-15" r="15" fill="#59636c" stroke="{INK}" stroke-width="3"/><circle cx="{k}" cy="-15" r="4" fill="{INK}"/>' for k in (34, w-34))
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def hat(x, y, s=1.0, kind='top', c='#26211f'):
-    """A hat that stands on its brim at (x, y)."""
-    g = {'top': f'<path d="M-12 0 L-10 -26 H12 L13 0 Z" fill="{c}" stroke="{INK}"/><path d="M-12 -5 H13" stroke="{PAPER}" stroke-width="3"/><path d="M-21 0 H22" stroke="{INK}" stroke-width="4.4" stroke-linecap="round"/>',
-         'wide': f'<path d="M-13 -1 C-12 -17 13 -17 14 -1 Z" fill="{c}" stroke="{INK}"/><ellipse cx="1" cy="0" rx="29" ry="5" fill="{c}" stroke="{INK}"/><circle cx="-11" cy="-7" r="4.5" fill="{RED}"/><circle cx="-4" cy="-8" r="3.6" fill="{GOLD}"/>',
-         'cone': f'<path d="M-13 1 L2 -34 L15 1 Z" fill="{c}" stroke="{INK}"/><circle cx="2" cy="-35" r="4" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/>'}[kind]
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def sheet(x, y, w, h, turn=0, inside=''):
-    """A sheet of paper; (x, y) is its left upper corner."""
-    return f'<g transform="translate({x} {y}) rotate({turn})"><rect x="3" y="4" width="{w}" height="{h}" fill="{INK}" opacity=".18"/><rect width="{w}" height="{h}" fill="#fffdf7" stroke="{INK}" stroke-width="1.5"/>{inside}</g>'
+GENT = ('edmund', dict(coat='#5b4a6b', hair='#c9c4ba'))
+TEXT = {
+    'en': dict(
+        three='3 hats', two='with two', one='with one', all='with all', seven='seven boxes', names=['top hat', 'straw hat', 'nightcap'], coats=['grey', 'red'], none='no hat', hat=['no hat', 'top hat comes', 'straw hat comes', 'nightcap comes'],
+        a='A: three hats', pa='the crate 𝒫(A): eight boxes', set='{2, 3} = {3, 2}', which='which one first?', pair='(2, 3): straw hat by day, nightcap by night', kur='{{2}, {2, 3}}', first='in both: first',
+        road=[('One question for each hat', 'are you coming?'), ('A row of answers', 'one box, one part'), ('Power set', '2ⁿ boxes, ∅ is one'), ('First and second place', '(a, b)'), ('Product A × B', 'a table, m · n pairs')],
+        titles=['A gentleman with a nightcap, a straw hat and a top hat on his head, and seven boxes with one, two or three hats',
+                'Eight boxes: one empty, three with one hat, three with two hats, one with three',
+                'Four rows: one box, two boxes, four boxes, eight boxes. In each row a new hat is added to half of the boxes',
+                'A cube with a box at each corner. Neighbouring boxes differ in one hat',
+                'On the left three hats, on the right a crate with eight closed boxes',
+                'On the left one box with two hats, on the right a big box with a box for one hat and a box for both hats',
+                'A table with three hats and two coats and six pairs',
+                'A question for each hat leads to rows of answers and to the power set. First and second place lead to the product']),
+    'vi': dict(
+        three='3 mũ', two='có hai mũ', one='có một mũ', all='có cả ba', seven='bảy chiếc hộp', names=['mũ chóp cao', 'mũ rơm', 'mũ ngủ'], coats=['xám', 'đỏ'], none='không mũ', hat=['chưa có mũ', 'mũ chóp cao đến', 'mũ rơm đến', 'mũ ngủ đến'],
+        a='A: ba chiếc mũ', pa='cái thùng 𝒫(A): tám chiếc hộp', set='{2, 3} = {3, 2}', which='chiếc nào trước?', pair='(2; 3): ban ngày mũ rơm, ban đêm mũ ngủ', kur='{{2}, {2, 3}}', first='có trong cả hai hộp: chiếc thứ nhất',
+        road=[('Hỏi từng chiếc mũ', 'bạn có đi không?'), ('Một dãy câu trả lời', 'một hộp, một tập con'), ('Tập lũy thừa', '2ⁿ hộp, kể cả ∅'), ('Chỗ thứ nhất, thứ hai', '(a; b)'), ('Tích A × B', 'một bảng, m · n cặp')],
+        titles=['Ông khách đội mũ ngủ, mũ rơm và mũ chóp cao chồng lên nhau, bên cạnh là bảy hộp có một, hai hoặc ba mũ',
+                'Tám chiếc hộp: một hộp rỗng, ba hộp một mũ, ba hộp hai mũ, một hộp ba mũ',
+                'Bốn hàng: một hộp, hai hộp, bốn hộp, tám hộp. Ở mỗi hàng, một nửa số hộp nhận thêm chiếc mũ mới',
+                'Hình lập phương có một chiếc hộp ở mỗi đỉnh. Hai hộp cạnh nhau khác nhau một chiếc mũ',
+                'Bên trái ba chiếc mũ, bên phải cái thùng đựng tám chiếc hộp đóng kín',
+                'Bên trái một hộp có hai mũ, bên phải một hộp to đựng một hộp một mũ và một hộp hai mũ',
+                'Bảng ba chiếc mũ và hai chiếc áo khoác với sáu cặp',
+                'Câu hỏi cho từng chiếc mũ dẫn đến dãy câu trả lời và tập lũy thừa. Chỗ thứ nhất và thứ hai dẫn đến tích']),
+}
 
 
-def straw(x, y, s=1.0):
-    """A straw hat with a red ribbon; it stands on its brim at (x, y)."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-13 -1 C-14 -19 14 -19 14 -1 Z" fill="#e6c568" stroke="{INK}" stroke-width="1.3"/><path d="M-13.400 -5 Q0 -1 14 -5" fill="none" stroke="{RED}" stroke-width="4.6"/><ellipse cx="0" cy="1" rx="27" ry="4.6" fill="#e6c568" stroke="{INK}" stroke-width="1.3"/><path d="M-22 1 H22" stroke="#b08d35" stroke-width="1" stroke-dasharray="4 3"/></g>'
+def packed(s, box, x, y, w=104, h=46, k=.62, new=None, pile=False):
+    """A box with cards in it. (x, y) is the middle of its upper side. pile puts the cards one above the other."""
+    s.rect(x - w / 2, y, w, h, '#dcdcd6' if not box else CARD, GREY if not box else EDGE, 2, r=4, opacity=.8 if not box else .55)
+    row = [a for a in HATS if a in box]
+    k = k if pile else min(k * 1.15, (w - 8) / 54 / max(1, len(row)), (h - 8) / 54)
+    for i, a in enumerate(row):
+        if pile:
+            card(s, a, x, y + h - 6 - 56 * k * i, k)
+        else:
+            card(s, a, x + (i - (len(row) - 1) / 2) * 54 * k, y + h - 6, k)
+    if new:
+        s.rect(x - w / 2, y, w, h, 'none', ORANGE, 3, r=4)
 
 
-def cap(x, y, s=1.0):
-    """A nightcap whose point hangs down, with a tassel."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 0 C-13 -22 0 -34 18 -26 C26 -22 28 -14 27 -7 C22 -13 17 -14 13 0 Z" fill="#8fb3cf" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M-8 -16 L9 -4 M0 -25 L15 -13" stroke="#fff" stroke-width="2.4" opacity=".8"/><rect x="-16" y="-4" width="31" height="7" rx="3.5" fill="#fffdf7" stroke="{INK}" stroke-width="1.2"/><circle cx="27" cy="-3" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.2"/><path d="M24 1 l-1 7 M27 2 v7 M30 1 l1 7" stroke="{GOLD}" stroke-width="2"/></g>'
+def draw(lang, t, num):
+    eight = boxes(HATS)
+
+    s = Sheet(700, 330)
+    s.add(person(GENT, 92, 316, 1.3))
+    thing(s, 'night', 92, 158, 1.35)
+    thing(s, 'straw', 92, 137, 1.25)
+    thing(s, 'top', 92, 112, 1.25)
+    for (x, y), box in zip(((284, 40), (408, 40), (532, 40), (284, 130), (408, 130), (532, 130), (408, 224)), eight[1:], strict=True):
+        packed(s, box, x, y, 112, 56, .72)
+    for y, words in ((40, 'one'), (130, 'two'), (220, 'all')):
+        s.text(692, y + 34, t[words], at='end', size=15)
+    for d in (-1, 1):
+        s.path(f'M408 212 L{408 + 9 * d} 230 L{408 + 17 * d} 226 Z', '#c8372d', '#8a2a22', 1.5)
+        s.path(f'M408 212 L{408 + 30 * d} 198 C{408 + 36 * d} 206 {408 + 36 * d} 218 {408 + 30 * d} 226 Z', '#e0574b', '#8a2a22', 1.5)
+    s.add('<circle cx="408" cy="212" r="6" fill="#c8372d" stroke="#8a2a22" stroke-width="1.5"/>')
+    s.text(408, 318, t['seven'], bold=True, size=18)
+    s.save('01', lang, t['titles'][0])
+
+    s = Sheet(700, 300)
+    for (x, y), box in zip(((80, 20), (90, 116), (222, 116), (354, 116), (90, 206), (222, 206), (354, 206), (566, 156)), eight, strict=True):
+        packed(s, box, x if box else 566, y if box else 40, 118 if box else 150, 60, .78)
+        words = '{' + ', '.join(str(HATS.index(a) + 1) for a in HATS if a in box) + '}' if box else '∅'
+        s.text(x if box else 566, (y if box else 40) + 78, words, size=16, bold=True)
+    for i, a in enumerate(HATS):
+        thing(s, a, 90 + 132 * i, 62, 1)
+        s.text(90 + 132 * i, 84, f'{i + 1}: {t["names"][i]}', size=15)
+    s.text(566, 28, t['none'], ORANGE, bold=True)
+    s.save('02', lang, t['titles'][1])
+
+    s = Sheet(700, 430)
+    rows = [[()]]
+    for hat in HATS:
+        rows.append([b + e for b in rows[-1] for e in ((), (hat,))])
+    for i, row in enumerate(rows):
+        y, step = 20 + 80 * i, 576 / len(row)
+        s.text(8, y + 6, t['hat'][i], at='start', size=14)
+        s.text(8, y + 34, str(len(row)), at='start', size=22, bold=True, colour=BLUE)
+        for j, b in enumerate(row):
+            x = 118 + step * (j + .5)
+            packed(s, b, x, y, 60 if i == 3 else 116, 150 if i == 3 else 50, .82 if i == 3 else .66, new=i and j % 2, pile=i == 3)
+            if i < 3:
+                for d in (-1, 1):
+                    s.line(x, y + 52, x + d * step / 4, y + 78, GREY, 1.5)
+    s.save('03', lang, t['titles'][2])
+
+    s = Sheet(700, 400)
+    def corner(b):
+        return 160 + 250 * ('top' in b) + 130 * ('straw' in b), 316 - 190 * ('night' in b) - 76 * ('straw' in b)
+    pairs = [(a, b) for a in eight for b in eight if len(b - a) == 1 and a < b]
+    for a, b in pairs:
+        (x1, y1), (x2, y2) = corner(a), corner(b)
+        s.line(x1, y1 + 24, x2, y2 + 24, {'top': '#4a4a55', 'straw': '#d9a41c', 'night': '#6fa8dc'}[next(iter(b - a))], 3.5)
+    for b in eight:
+        x, y = corner(b)
+        s.rect(x - 54, y, 108, 48, '#fff', '#fff', 1, r=4)
+        packed(s, b, x, y, 108, 48, .64)
+    for i, colour in enumerate(('#4a4a55', '#d9a41c', '#6fa8dc')):
+        s.line(570, 316 + 28 * i, 600, 316 + 28 * i, colour, 4)
+        s.text(608, 321 + 28 * i, t['names'][i], at='start', size=14)
+    s.save('04', lang, t['titles'][3])
+
+    s = Sheet(700, 290)
+    s.ring(120, 130, 108, None, INK, 2.5, '')
+    for a, (x, y) in zip(HATS, ((120, 92), (76, 164), (166, 172)), strict=True):
+        thing(s, a, x, y, 1.05)
+        s.text(x, y + 18, str(HATS.index(a) + 1), size=15, bold=True)
+    s.text(120, 270, t['a'], bold=True)
+    s.rect(262, 20, 428, 222, '#efe0c4', EDGE, 4, r=4)
+    for i, b in enumerate(eight):
+        packed(s, b, 316 + 107 * (i % 4), 50 + 96 * (i // 4), 94, 54, .56)
+        words = '{' + ', '.join(str(HATS.index(a) + 1) for a in HATS if a in b) + '}' if b else '∅'
+        s.text(316 + 107 * (i % 4), 122 + 96 * (i // 4), words, size=14)
+    s.text(476, 270, t['pa'], bold=True)
+    s.save('05', lang, t['titles'][4])
+
+    s = Sheet(700, 290)
+    s.line(290, 16, 290, 274, GREY, 1, '4 5')
+    packed(s, {'straw', 'night'}, 144, 76, 220, 100, 1.3)
+    s.text(144, 46, t['which'], ORANGE, bold=True, size=18)
+    s.text(144, 214, t['set'], bold=True, size=20)
+    s.rect(318, 60, 366, 134, '#efe0c4', EDGE, 3, r=4)
+    packed(s, {'straw'}, 398, 80, 130, 90, 1.25)
+    packed(s, {'straw', 'night'}, 578, 80, 186, 90, 1.15)
+    s.ring(398, 146, 48, 24, ORANGE, 3, '')
+    s.ring(532, 146, 45, 24, ORANGE, 3, '')
+    s.text(500, 46, t['first'], ORANGE, bold=True, size=18)
+    s.text(500, 224, t['kur'], bold=True, size=20)
+    s.text(500, 262, t['pair'], size=16)
+    s.save('06', lang, t['titles'][5])
+
+    s = Sheet(700, 340)
+    x0, y0, w, h = 150, 92, 176, 118
+    for i, a in enumerate(HATS):
+        thing(s, a, x0 + w * (i + .5), 56, 1)
+        s.text(x0 + w * (i + .5), 80, t['names'][i], size=15, bold=True)
+    for j, c in enumerate(COATS):
+        thing(s, c, 88, y0 + h * j + 82, 1.25)
+        s.text(88, y0 + h * j + 104, t['coats'][j], size=15, bold=True)
+        for i, a in enumerate(HATS):
+            s.rect(x0 + w * i, y0 + h * j, w, h, '#fff' if (i + j) % 2 else SAND, INK, 1.5)
+            x, y = x0 + w * i + 88, y0 + h * j + 108
+            s.text(x - 62, y - 32, '(', size=52)
+            thing(s, a, x - 26, y - 30, .8)
+            s.text(x + 4, y - 34, ';' if lang == 'vi' else ',', size=30)
+            thing(s, c, x + 34, y - 28, .95)
+            s.text(x + 66, y - 32, ')', size=52)
+    s.save('07', lang, t['titles'][6])
+
+    s = Sheet(700, 290)
+    q = t['road']
+    block(s, 30, 218, 300, *q[0], fill='#dbe8f5')
+    block(s, 30, 118, 300, *q[1])
+    block(s, 30, 18, 300, *q[2], fill='#fdf6e3')
+    block(s, 390, 168, 280, *q[3], fill='#dbe8f5')
+    block(s, 390, 58, 280, *q[4], fill='#fdf6e3')
+    for x, a, b in ((180, 214, 182), (180, 114, 82), (530, 164, 122)):
+        s.arrow(x, a, x, b, INK, 2)
+    s.save('08', lang, t['titles'][7])
 
 
-def topper(x, y, s=1.0): return hat(x, y, s, 'top', '#3a3532')
-
-
-def hatmaker(x, y, s=1.0, look=1, arm=None, hats=False):
-    """The hat maker: a blue grey coat, and grey hair that stands up in three directions when there is no hat on it."""
-    g = person(('clara', dict(h=126, coat='#4a6b7c', hair='#bdb7ab')), x, y, s, look, arm)
-    over = topper(0, -119, 1.0)+straw(0, -146, .92)+cap(0, -160, .92) if hats else '<path d="M-15 -110 C-24 -114 -30 -122 -28 -132 C-22 -126 -14 -124 -9 -122 C-10 -132 -6 -139 1 -144 C0 -136 4 -129 5 -123 C12 -125 19 -129 21 -137 C26 -126 20 -115 13 -111 C4 -114 -6 -114 -15 -110 Z" fill="#bdb7ab" stroke="#8f897d" stroke-width="1" stroke-linejoin="round" transform="translate(0 -4)"/>'+f'<path d="M3 -108 q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.8" stroke-linecap="round"/><circle cx="7" cy="-110" r="3" fill="#f0cba8"/><path d="M3 -110 q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.8" stroke-linecap="round"/>'
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{over}</g>'
-
-
-DRAW = {'t': topper, 's': straw, 'n': cap}
-
-
-def wall(w, h):
-    return f'<rect width="{w}" height="{h}" fill="#dfe3cf"/>'+''.join(f'<path d="M{x} 0 V{h}" stroke="#cdd3b8" stroke-width="7"/>' for x in range(20, w, 44))
-
-
-def packed(x, y, w, h, what, s):
-    """An open box with the hats side by side."""
-    n = len(what); xs = {0: [], 1: [.5], 2: [.31, .69], 3: [.22, .5, .79]}[n]
-    return crate(x, y, w, h, ''.join(DRAW[c](x+w*p, y-h*.3-4-(7 if n == 3 and i == 1 else 0), s) for i, (c, p) in enumerate(zip(what, xs, strict=True))))
-
-
-# ---- 1: noon in the front door
-b = [wall(760, 430), '<rect y="318" width="760" height="112" fill="#a5795a"/><path d="M0 352 H760 M0 390 H760" stroke="#8a6146" stroke-width="1.6"/>']
-b += [f'<rect x="372" y="42" width="196" height="290" fill="#cfe3ea" stroke="{INK}" stroke-width="3"/><path d="M374 240 Q430 212 500 232 T566 226 V330 H374 Z" fill="#a9bd86"/><path d="M430 330 Q470 280 452 234 L470 232 Q510 280 520 330 Z" fill="#d9c79c"/>', f'<path d="M568 42 L664 20 V366 L568 332 Z" fill="#2f6b3e" stroke="{INK}" stroke-width="3"/><path d="M584 70 L648 56 V180 L584 184 Z M584 204 L648 202 V330 L584 310 Z" fill="none" stroke="#1f4a2a" stroke-width="3"/><circle cx="580" cy="196" r="6" fill="{GOLD}" stroke="{INK}"/>']
-b += [hatmaker(468, 350, 1.22, -1, 14, hats=True), sheet(372, 230, 46, 26, -8, text(23, 19, '(2, 3)', 14))]
-b += [person('oliver', 250, 376, 1.14, 1, 4)]
-for i, (dx, c) in enumerate(((0, '#c99f66'), (4, '#b9cfd6'), (-3, '#dcb9a4'))): b.append(f'<rect x="{262+dx}" y="{274-i*32}" width="70" height="31" fill="{c}" stroke="{INK}" stroke-width="1.8"/><path d="M{262+dx} {283-i*32} h70" stroke="{INK}" stroke-width="1.2"/>')
-b += [person('alice', 160, 384, 1.14, 1, 20), quonna(72, 374, 1.14, 1), cat(656, 404, .95, look=-1)]
-save('1-door.svg', 760, 430, b, 'In the open front door stands a hat maker who wears three hats one on top of the other: a top hat, on it a straw hat with a red ribbon, and on that a nightcap with a tassel. The hat maker holds out a ticket with the pair (2, 3). Oliver carries three boxes, and Alice, Quonna and the cat look on')
-
-# ---- 2: nine floors, three rooms on each
-b = ['<rect width="760" height="470" fill="#cfe0e6"/><rect y="430" width="760" height="40" fill="#a9bd86"/>', f'<rect x="200" y="50" width="330" height="384" fill="#d8b48c" stroke="{INK}" stroke-width="2.4"/><path d="M184 52 L365 8 L546 52 Z" fill="#8f4a3a" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/>']
-for f in range(1, 10):
-    y = 434-f*42
-    b += [text(176, y+27, str(f), 19), f'<path d="M200 {y+40} H530" stroke="#b08a60" stroke-width="2"/>']
-    for r in range(1, 4):
-        x = 226+(r-1)*100; on = (f, r) in ((2, 3), (3, 2))
-        b.append(f'<rect x="{x}" y="{y+3}" width="78" height="34" fill="{"#fbe6a2" if on else "#8fa9b3"}" stroke="{RED if (f, r) == (2, 3) else INK}" stroke-width="{3.4 if on else 1.6}"/>'+('' if on else f'<path d="M{x+39} {y+3} v34" stroke="{INK}" stroke-width="1.2"/>'))
-        if (f, r) == (2, 3): b += [topper(x+17, y+33, .62), straw(x+38, y+34, .55), cap(x+60, y+34, .7)]
-        if (f, r) == (3, 2): b += [person('oliver', x+39, y+36, .27, 1), f'<path d="M{x+64} {y+12} v6" stroke="{INK}" stroke-width="2.4"/>']
-b += [text(265+(r-1)*100, 456, str(r), 19) for r in (1, 2, 3)]
-b += [sheet(604, 292, 108, 58, 5, text(54, 39, '(2, 3)', 28)), arrow(600, 330, 516, 366, RED, 3.4, 13), sheet(36, 176, 108, 58, -5, text(54, 39, '(3, 2)', 28)), arrow(148, 222, 322, 316, INK, 3, 13)]
-save('2-house.svg', 760, 470, b, 'The front of the house with nine floors and three windows on each. The floors have the numbers 1 to 9 on the left, the rooms the numbers 1 to 3 below. The ticket (2, 3) points to floor 2, room 3, where three hats hang. The ticket (3, 2) points to floor 3, room 2, where Oliver stands in an empty room')
-
-# ---- 3: seven boxes and no hat left
-b = [wall(760, 430), '<rect y="246" width="760" height="184" fill="#8d8069"/>', coach(470, 262, 330, 1.12), f'<rect x="560" y="22" width="150" height="56" rx="4" fill="#fffdf7" stroke="{INK}" stroke-width="2"/><path d="M582 22 V4 M688 22 V4" stroke="{INK}" stroke-width="2.4"/>'+line(576, 42, 694, 42, '#8b8476', 4)+line(576, 58, 660, 58, '#8b8476', 4)]
-b += [f'<rect x="26" y="34" width="116" height="218" fill="#cfe3ea" stroke="{INK}" stroke-width="3"/><path d="M28 190 Q80 168 140 184 V250 H28 Z" fill="#a9bd86"/>', *(f'<path d="M{x} {y} q20 -10 40 0 t40 0 q12 -6 8 -13 q-7 -6 -11 1" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>' for x, y in ((44, 84), (38, 118), (44, 150)))]
-b += [hatmaker(212, 306, 1.16, -1), person('alice', 306, 306, 1.08, -1), person('oliver', 398, 306, 1.08, 1, -22), quonna(506, 304, 1.06, -1), cat(618, 306, .85, look=-1)]
-b += [packed(18+i*104, 404, 98, 56, c, .72 if len(c) == 3 else .86) for i, c in enumerate(('t', 's', 'ts', 'tn', 'sn', 'tsn', 'n'))]
-save('3-seven.svg', 760, 430, b, 'Seven open boxes in a row: one with a top hat, one with a straw hat, one with both, then top hat and nightcap, straw hat and nightcap, all three, and the nightcap by itself. Behind them the hat maker stands with a bare head and shut eyes in the wind of the open door, and grey hair stands up in three directions. Only Alice looks at the hat maker. Oliver counts the boxes')
-
-# ---- 4: the cube
-b = ['<rect width="760" height="470" fill="#efe8d8"/>']
-def C(t, s, n): return 128+t*300+n*180, 402-s*240-n*92
-AX = (('#35557a', (1, 0, 0)), ('#c98a1c', (0, 1, 0)), (RED, (0, 0, 1)))
-ALL = [(t, s, n) for n in (1, 0) for s in (0, 1) for t in (0, 1)]
-for c, d in AX:
-    for p in ALL:
-        if not p[d.index(1)]:
-            q = tuple(i+j for i, j in zip(p, d, strict=True)); (x1, y1), (x2, y2) = C(*p), C(*q); b.append(line(x1, y1-14, x2, y2-14, c, 5))
-for p in ALL:
-    x, y = C(*p); what = ''.join(k for k, on in zip('tsn', p, strict=True) if on)
-    b += [packed(x-46, y, 92, 46, what, .62 if len(what) == 3 else .76), f'<rect x="{x-24}" y="{y+14}" width="48" height="24" rx="4" fill="#fffdf7" stroke="{INK}" stroke-width="1.3"/>', text(x, y+32, ''.join(map(str, p)), 18)]
-save('4-cube.svg', 760, 470, b, 'A cube with a box on each of its eight corners. Each box has three digits, for top hat, straw hat and nightcap: 000 is empty, 100 holds the top hat, 010 the straw hat, 110 both, 001 the nightcap, and so on up to 111 with all three. Blue edges change the top hat, golden edges the straw hat, red edges the nightcap')
-
-# ---- the play, standing still
-b = ['<rect width="420" height="236" fill="#dfe3cf"/>', topper(96, 62, 1.3), straw(210, 62, 1.3), cap(318, 62, 1.3)]
-for y in (146, 218): b.append(f'<rect x="8" y="{y+7}" width="404" height="6" fill="#8a5a33" stroke="{INK}"/>')
-for i, c in enumerate(('', 't', 's', 'ts', 'n', 'tn', 'sn', '?')):
-    x, y = 14+i % 4*100, 146+i//4*72
-    b.append(f'<rect x="{x}" y="{y-46}" width="92" height="52" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="5 4"/>'+text(x+46, y-10, '?', 30, RED) if c == '?' else packed(x, y, 92, 44, c, .74))
-save('play-still.svg', 420, 236, b, 'A top hat, a straw hat and a nightcap above a shelf with eight places. Seven of them hold boxes, one of these is empty, and in the last place there is a question mark')
+if __name__ == '__main__':
+    both(draw, TEXT)

@@ -1,342 +1,160 @@
 ---
 title: The Small Window
+form: 2
+quote: "I wished him a good evening. He said no. I must admit that he was right."
+by: "Oliver, on a postcard to his aunt"
 ---
 
-::: sofar
-**The story so far.** The night train leaves at midnight from one of three platforms, and each of them is an hour away on foot. On Saturday Oliver and Alice lost two good chains and found a better one. It begins with a red lamp that does not burn. But nobody gets on without a stamp, and the stamp is behind the small window, which opens at ten and shuts at eleven. Oliver has written down the platform and the reason, in nine words. The clock has just struck ten.
+The clerk behind the grille knew two words, and he used them one at a time.
+
+"Good evening," said Oliver.
+
+"No," said the clerk.
+
+Oliver was a little hurt. But the clerk had not meant it rudely. People pushed papers under his grille, he compared what stood on them, and then he said "yes" or "no". He had heard no reason for a good evening, so he had refused it. It was eleven o'clock. The night train stood at platform 2, and the way to platform 2 went past this window.
+
+Alice pushed the first paper through. *The train leaves from platform 2. We are quite sure.* No. Oliver wrote in larger letters, and that was no help. So they looked at what the clerk took and what he gave back.
+
+| The paper | The clerk | What was on it |
+|---|:---:|---|
+| Good evening | no | No claim and no proof |
+| The train leaves from platform 2, we are sure | no | A claim and no proof |
+| $2+2=5$, for one can compute it | no | A claim, and a proof that does not prove it |
+| $2+2=4$, for one can compute it | yes | A claim, and a proof of just this claim |
+
+Now they saw his whole work. A paper must have two parts, a claim and a proof. The clerk does not ask if the claim is interesting, new or welcome. He asks one thing: is this a proof of exactly this claim? A proof that is written so exactly that such a clerk can check it, step by step and by fixed rules, is a **formal proof**.
+
+![Figure 1. The small window beside the gate. The clerk compares the claim with the proof and says yes or no.](figs/01-en.svg)
+
+## The first yes
+
+There are such clerks outside the Kingdom of Why too. They are computer programs, and the one of this book is called **Lean**. A paper for Lean is written in its own language. Here is the one that got a yes.
+
+```lean
+theorem two_plus_two : 2 + 2 = 4 := rfl
+```
+
+It looks like a telegram, but it has only four parts. The word `theorem` says that a claim is coming. Then comes its name, `two_plus_two`, so that one can find it again. After the colon stands the claim, `2 + 2 = 4`. And after the sign `:=` stands the proof, `rfl`. This short word means: compute both sides, and they are the same. Lean does that, finds 4 and 4, and is content. When Lean accepts a line, it says nothing at all.
+
+![Figure 2. The paper with its four parts: keyword, name, claim and proof.](figs/02-en.svg)
+
+If one writes a 5 in the place of the 4, the claim is false. Lean computes 4 on the left and 5 on the right, and it answers with an error. The word `rfl` is no charm that makes a claim true. It is a step, and the clerk tries it.
+
+## Letters, pairs and machines
+
+But their reason for platform 2 was not a sum. It had letters and an "if" in it. How does one hand over a proof of an "if"? For each connective of this chapter one must know what a proof of it looks like.
+
+| In this book | At the window | What a proof of it is |
+|---|---|---|
+| $p\land q$ | `p ∧ q` | A pair: a proof of $p$ and a proof of $q$ |
+| $p\lor q$ | `p ∨ q` | A proof of one of the two is enough |
+| $p\Rightarrow q$ | `p → q` | A machine: a proof of $p$ goes in, a proof of $q$ comes out |
+| $\lnot p$ | `¬p` | A machine: a proof of $p$ goes in, a contradiction comes out |
+
+The signs are nearly the old ones, only the arrow is thinner. New is the last column. In the last row, "a contradiction" is a proof of something like $q\land\lnot q$, which tale 1.5 called by this name. Nobody can have such a proof. So whoever owns the machine for `¬p` knows that nobody can ever bring a proof of $p$ to put in.
+
+Take the first row, and let us use it at once. If "tea and cake" is certain, then "cake and tea" is certain too. The clerk wants even that in writing.
+
+```lean
+theorem swap_parts (p q : Prop) (h : p ∧ q) : q ∧ p := ⟨h.2, h.1⟩
+```
+
+Again there are the name, the claim after the colon and the proof after `:=`. Between the name and the colon stands what is given, in round brackets. The first bracket says that `p` and `q` are statements, and `Prop` is the word of Lean for "statement". The second bracket says that somebody has a proof of `p ∧ q`, and this proof is called `h`. That is the premise. It is a pair, so one can take it apart: `h.1` is the first half and `h.2` the second. The pointed brackets put a new pair together, with the second half in front.
+
+![Figure 3. A proof of "p and q" is a pair. The new pair has the same halves in the other order.](figs/03-en.svg)
+
+::: {.verse}
+**The Clerk**
+
+| He does not smile, he does not frown.
+| He takes your paper, puts it down,
+| And reads each letter, one by one.
+| He nods or shakes. And he is done.
+|
+| He will not say your proof is deep.
+| He will not say it made him weep.
+| But if a step is missing there,
+| He finds the hole. He finds it where
+| You wrote "of course" and hurried on.
+| He says his "no", and you are gone.
 :::
 
-"No," said the window.
+## The dark lamp, letter by letter
 
-It was as large as a tea tray, and it sat round the corner in the stone of the gate. It had a grille, and under the grille a slot. Behind the grille there was a green lampshade, and under the lampshade lay two hands in grey sleeves. That was all one saw of the clerk. The hands had taken the paper, held it in the light, and pushed it out again.
+Now came the paper for the lamp. In words it says: if the points are stuck, the lamp burns; the lamp does not burn; so the points are not stuck. Let `p` be *the points are stuck* and `q` *the lamp burns*. Alice wrote:
 
-"No?" said Oliver.
+```lean
+theorem mt_example (p q : Prop) (hpq : p → q) (hnq : ¬q) : ¬p :=
+  fun hp => hnq (hpq hp)
+```
 
-It was the first No of the week. Even the box had only ever said *tack*.
+The letters "mt" stand for modus tollens. The first line has nothing new. Two things are given, and each has a name. `hpq` is the sign beside the points, a machine from "stuck" to "burns". `hnq` is the dark lamp. It says *not burning*, so by the table it is a machine too: if somebody came with a proof that the lamp burns, `hnq` would turn it into a contradiction. The claim is `¬p`, *not stuck*. So Alice must hand over a machine too, one that takes "stuck" and ends in a contradiction.
 
-He read his paper again. *It is platform 2, because the lamp is out.* "Is it the wrong platform?" he asked through the grille. The hands lay one on top of the other and waited. "Then what's the matter with it?"
+The second line builds it. The word `fun` begins a machine, and `hp` is what one puts in: suppose that somebody brings a proof that the points are stuck. The sign `=>` stands between what goes in and what comes out. It is not the arrow $\Rightarrow$ of an "if". Behind it one reads from the inside to the outside. `hpq hp` means: put `hp` into the first machine. Out comes a proof that the lamp burns, and this one step is modus ponens. `hnq (hpq hp)` means: put that into the second machine. Out comes a contradiction. This is the thought of the driver in the afternoon, only slower. If the points were stuck, the lamp would burn, and it does not.
 
-"The clerk says yes or no to what is on a paper," said Vernaxa. She stood beside the window with a form under her arm, because on Saturdays that was part of her work.
+![Figure 4. Two machines in a row. Together they are the machine that the claim asks for.](figs/04-en.svg)
 
-"And why was it no?"
+For a moment nothing was to be heard but the pencil of the clerk. "Yes," he said.
 
-"That isn't on a paper," said Vernaxa.
+The second step was still missing: platform 2 or stuck, not stuck, so platform 2. They wrote it in the same way, and it got its yes. We leave that paper out, but its idea is short. Whoever is given an "or" does not know which part has the proof, so he must be ready for both cases. If it is a proof of "platform 2", that is what we want. If it is a proof of "stuck", the machine for "not stuck" makes a contradiction out of it, so this case cannot happen.
 
-Oliver took the pencil and drew a line under *because*. No. He drew a second line under it. No. He wrote *really* in front of *out*, and after some thought he wrote it in front of *platform 2* as well. No, said the window, and no. It did not become louder, and it did not become tired. It was ten past ten.
+Not every step must be built by hand. Many checked proofs come with Lean, and many more lie in its large library, **Mathlib**. Each has a name, and one may use it. The second law of De Morgan is called `not_or`.
 
-"Give me that," said Alice. She turned the bill to a free corner and wrote: *It is platform 1, because the lamp is out.*
+The timetable in the golden frame, $p\lor\lnot p$, is called `Classical.em`, and it is a special case. By our table, a proof of it would be a proof of $p$ or a proof of $\lnot p$. But there are statements for which nobody has the one or the other. So Lean does not build this proof out of the parts. It takes it from a principle that most of mathematics accepts, and this book too: each statement is true or false, even if nobody knows which. Lean can tell for each proof whether this principle was used.
 
-"But that's wrong!" said Oliver.
+## What the clerk does not see
 
-"I know," said Alice, and she pushed it through the slot.
+Oliver wanted to thank the clerk for finding out that the points were in order. But the clerk had not found that out. He had never seen the points. He knew that `¬p` follows from `p → q` and `¬q`, for any two statements. That `p` meant the points, that the sign was true and that the lamp was dark, he had taken from the paper. It was Alice who had gone to the lamp.
 
-"No," said the window, in exactly the same voice.
+![Figure 5. Two sorts of work. The clerk compares claim and proof, and people take care of the rest.](figs/05-en.svg)
 
-"There you are," said Oliver. "It says no to everything."
+The paper could also have been wrong in another way. Suppose that Oliver had mixed up the letters and had claimed `¬q`, *the lamp does not burn*, in the place of `¬p`. That is one of the given things, so `hnq` is a correct proof of it. The clerk would have said yes, and it would have been a perfect proof of the wrong sentence. The clerk cannot know what somebody wanted to say. And he never says why a thing is true. For that one needs Alice's words and the picture with the two rings.
 
-"It said no to the wrong platform *and* to the right one," said Alice. "So it isn't talking about the platform at all. What is it talking about?"
+So the two sorts of reader need each other. A person sees the reason, but may miss a hole in the proof. The clerk finds each hole, but he sees no reason.
 
-![Figure 1. Saturday, ten past ten. The paper has gone in six times, and it has come out six times.](figs/1-window.svg)
+## The road so far
 
-Behind that grille sits somebody who has been outside for none of this. Somebody like that gets a paper with nine words: *It is platform 2, because the lamp is out.* What would you have to write in between? Take a scrap of paper and try, before Oliver does it.
+![Figure 6. What lies on what. The yes of the clerk carries the chain, and what the people have seen carries the premises.](figs/06-en.svg)
 
-## A hole as big as a railway
+The gate opened. At the top of the stairs Vernaxa made the first hole in the tickets, and one minute before midnight the travellers climbed into the train. Behind them she walked along the platform and called: "Every door is locked!"
 
-Oliver leaned against the gate and read his paper aloud. He read it as one reads it when one has been sitting behind a grille all week.
-
-"*The lamp is out.* Oh. Good night, then. *It is platform 2.* Congratulations." He looked up. "What has the one got to do with the other?"
-
-"The points," said Alice.
-
-"And where are the points?"
-
-"Behind the toll house," said Vernaxa.
-
-"On the *paper!*" cried Oliver. "There aren't any! We sat on them for nearly an hour, and I've left them out!"
-
-He sat down in the light that fell on the grass, and he turned over a new bill. "It says yes to Dovenn every evening," he said while he wrote. "He's got three lines, and he goes from each one to the next. I jumped. The hole in the middle is as big as a railway."
-
-"Write down beside each line how you got there," said Alice. "Otherwise it's only three jumps instead of one."
-
-It took him six minutes, and this time he did not write it in one go.
-
-> 1. *The red lamp does not burn.* We have seen it.
-> 2. *So the points are not stuck.* From 1, and the sign at the points.
-> 3. *So the train leaves from platform 2.* From 2, and the board in the middle.
-
-"Thirty-nine words," said Oliver. "And there's not one thing in it that we didn't know at nine o'clock."
-
-The hands took the paper. First Vernaxa had to read out what was on her form. "Are the signs true?"
-
-Dovenn had been sitting on a stool beside the window the whole time, with his hat on his knees. Now he stood up for it. "Yes," he said. "Each one."
-
-A finger went along the first line and stopped at the end.
-
-"Yes," said the window.
-
-The finger went to the second line, and back to the first, and up to a list of all the signs that hung under the lampshade, and back again. "Yes." It went to the third line, and back to the second. "Yes."
-
-It was the voice of every evening at seven, and it had not become any friendlier. One hand reached for the stamp and lifted it.
-
-"Wait!" said Alice.
-
-The stamp stayed where it was, in the air.
-
-"How do you know that the lamp's out?" she asked through the grille.
-
-The hands did not move. She turned round. "Vernaxa. Has anybody in there looked at the lamp?"
-
-"No," said Vernaxa.
-
-"But it said yes to line 1!"
-
-"Beside line 1 it says: *We have seen it,*" said Vernaxa. "So it takes that from you."
-
-"And we *have* seen it," said Oliver.
-
-"At nine," said Alice. "It's half past ten. What if a stone has fallen into the points since then? Then the lamp is burning now, and we've got three yeses and a stamp, and we're standing at platform 2 and looking at the lights." She already had the yellow lantern in her hand. "Somebody has to look after line 1. It isn't going to do it!"
-
-She ran. One saw the lantern hop along the rails, and stop, and rise a little. She held it to the points first. There was no stone. Then she held it up as high as she could. The glass of the lamp was whole, and behind it, it was black.
-
-She came back at a run, and for a while she could only nod.
-
-"It's out," she said then.
-
-*Bang,* went the stamp.
-
-"It was up in the air the whole time," said Oliver. "I watched it. It didn't even shake."
-
-![Figure 2. Half past ten. Three lines, three yeses, a stamp that waits, and one person who goes and looks.](figs/2-lamp.svg)
-
-::: {.play #clerk-steps}
-![](figs/play-still.svg)
-
-**A paper for the clerk.** At the top there are lines that are given. Hand in one line after the other until you come to the line that is wanted. The clerk says *Yes* if any two lines on the paper are enough for the new one, and otherwise *No*, and does not say why. One of the four papers cannot be written by anybody. Which one? On paper, write each line on a strip. One of you lays the next strip, and the other one is the clerk, covers all the rest and looks for two strips that are enough.
-:::
-
-## The first line
-
-There was nothing left to do but to walk. Dovenn put on his hat. Then he took it off again, because something was in it, and out of old habit he unfolded the paper and looked at it, and folded it up.
-
-Alice was still out of breath. That was perhaps why she said it without thinking.
-
-"Who looks after *your* line 1?"
-
-"I beg your pardon?" said Dovenn.
-
-"*If my sister had forgiven me, she would have written.* It's at the top. The window only takes it from you. Has anybody gone to look?"
-
-Dovenn felt for the pencils, but here there were none. "One knows one's sister," he said. "That is, my acquaintance does."
-
-Vernaxa opened her mouth, and she shut it again.
-
-This time Oliver was standing so that he saw it. "You did that this afternoon as well," he said. "When Alice was talking about the stockings."
-
-"Yes," said Vernaxa.
-
-"*Were* they at the stove of platform 1?"
-
-"Yes. They're dry now."
-
-"Then why didn't you say so?"
-
-"Because you didn't ask," said Vernaxa.
-
-Oliver looked at Alice. Alice looked at Oliver. Then, quite slowly, both of them looked at Dovenn.
-
-"Vernaxa," said Alice. "Has Dovenn's sister forgiven him?"
-
-"Yes," said Vernaxa.
-
-It was so quiet that one could hear the box through the wall. *Tick. Tack.*
-
-"Since when?" asked Oliver at last.
-
-"Since the second week."
-
-Dovenn sat down. The stool stood a little further to the left, and so he sat in the grass. "Twenty-six years," he said. "Why have you never told me?"
-
-"Because you never asked me," said Vernaxa. She said it just as she said everything. But she had taken hold of her whistle, and she turned it round and round. "She keeps the station at the end of the other line. I bring her the timetable each spring."
-
-"And why hasn't she ever written?" asked Alice.
-
-"Because she thinks that he's angry. *He* hasn't written." Vernaxa considered whether that had been the whole question. "She has a paper too. *If he weren't angry, he would have written.* It has three lines. There's a small window up there as well, and it says yes to all of them."
-
-The professor had taken off his glasses and was cleaning them, and he took a long time over it.
-
-"But mine held," said Dovenn from below. "It *held.* Every evening."
-
-"It still does," said Oliver, and he helped him up. "That's just it."
-
-![Figure 3. Two papers with three lines, and two windows that said yes to both. In between there are twenty-six years and nobody who asked.](figs/3-sisters.svg)
-
-In this kingdom nothing is wiped out, but one may add something. Dovenn turned his paper over. The back was still quite empty. He wrote standing up, against the gate, and now one saw how the ink got on his cuffs.
-
-*I was never angry. Do you still like cake?*
-
-"The box would only take the first half," said Oliver, who was reading along. "The second one is a question."
-
-"The second one," said Dovenn, "isn't for the box."
-
-It was ten to eleven, and they had to go.
-
-## All the lights
-
-The middle road went uphill, and it was very dark. Vernaxa had gone to the shed for her train. Oliver carried the lantern, Alice carried the paper with the stamp, the professor carried Euclid, and Euclid allowed it. Dovenn came too. He had shut the door of the toll house behind him, and after a hundred steps he had looked round at it, as if it might say something. Then the clock struck eleven down there, and they heard the window come down with a squeak.
-
-"I had promised her that I wouldn't tell her a lie," he said, when nobody had spoken for some time. "The night train leaves from platform 1, I told her, or from platform 3. And that was true."
-
-"Which one did it leave from?" asked Alice.
-
-"From 3."
-
-"Did you know that?"
-
-"Yes," said Dovenn. They heard his large shoes, left and right. "I wanted her to stay a little longer. She stood at 1. One sees all the lights from there. Then she took another train."
-
-On Tuesday he had said that such a thing was not a lie. This time he did not say it.
-
-Platform 2 was a strip of gravel with a bench and a number. There was no train. Down on the left somebody else's platform lay in the dark, with a small house and a thread of smoke that nobody needed any more. It was ten to twelve.
-
-"We've got a stamp," said Oliver.
-
-"The train can't read," said Alice.
-
-So he held the lantern to the paper and went through it again, line after line. It held. It did not get any warmer for that.
-
-"How sure are you?" asked Alice.
-
-Oliver thought about it. "As sure as the signs," he said. "And as sure as you, that you saw the lamp."
-
-"And how sure is that?"
-
-He was still looking for the answer when there was a light below. It came out of the shed and rolled towards the points, not fast at all. There it could go to the left, or to the right, or straight up. One heard the wheels go over the joint. *Clack.* Then there were two lights, and three, and a whistle, and they all became larger, and none of them went to the side.
-
-At five to twelve the night train stood at platform 2. It looked as if it had never thought of doing anything else.
-
-Vernaxa climbed down with a small pair of iron tongs. "Tickets," she said. *Click.* It was a round hole, no bigger than a pea. Oliver held the long green ticket up to the lantern and looked through it. On the other side there was Alice, who was looking through hers.
-
-Dovenn gave Vernaxa the folded paper. "When will she get it?" he asked.
-
-"On Tuesday," said Vernaxa.
-
-It was only the second question that he had ever asked her, and he had already got better at it.
-
-Then the train left, on the dot. When they leaned out of the window of the last coach, he was standing on the gravel, tall and thin and with his hat in his hand. There was nothing in it. All the lights went past him, one after the other, and he looked at every one.
+The clerk would write `p` for that, one letter for the whole train. But how many doors must one try before this letter is true, and what must one do to show that it is false?
 
 ## The mathematical secret
 
-A **proof** is a list of sentences. Each of them stands there for one of two reasons. Either it was given at the start, or it follows from lines above it, by a step that holds on each night. The last line is the one that was wanted. Write $L$ for "the lamp burns", $S$ for "the points are stuck" and $T$ for "the train leaves from platform 2". Then Oliver's paper, with the signs written out, looks like this:
+> **Definition.** A **formal proof** is a proof in an exact language in which a program can check each step by fixed rules.
+>
+> **A line of Lean** has the form `theorem name (given things) : claim := proof`. Each given thing has a name. Lean accepts the line only if the proof proves exactly this claim from the given things.
+>
+> **What a proof is.** A proof of `p ∧ q` is a pair. A proof of `p → q` turns each proof of `p` into a proof of `q`. A proof of `¬p` turns each proof of `p` into a contradiction.
+>
+> **What the check does not say.** It does not say that the given things are true in the world, that the claim says what somebody meant, or why it is true.
 
-| Line | Sentence | Why it may stand there |
+Read `h : p ∧ q` as "h is a proof of p and q", and `hpq hp` as "hpq, applied to hp". In this book the reason in words always comes first. A piece of Lean only shows that no step is missing. Whoever wants to try the three pieces can type them at live.lean-lang.org, without installing anything. For a sign that is not on the keys, type a backslash, right after it a short word, and then a space. The word is `and` for `∧`, `or` for `∨`, `to` for `→` and `not` for `¬`. For the pointed brackets it is only the sign `<` or `>`.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| 1 | $\neg L$ | given, Alice has looked |
-| 2 | $S\Rightarrow L$ | given, the sign at the points |
-| 3 | $\neg S$ | from 1 and 2, modus tollens |
-| 4 | $\neg S\Rightarrow T$ | given, the board in the middle, turned into an "if" |
-| 5 | $T$ | from 3 and 4, modus ponens |
+| Formal proof | A paper that the clerk can read | To check a proof without having to understand trains |
+| Claim and proof | The colon and the sign `:=` | To find the way in a line of Lean |
+| Proof of "and" | A pair that one can take apart | To use one half, or to build a new pair |
+| Proof of "if" | A machine with a proof as input | Modus ponens: put it in, take it out |
+| Proof of "not" | A machine that ends in a contradiction | The dark lamp |
+| The limits of the check | The clerk who never saw the lamp | To know what people must still look at |
 
-A "no" of the clerk means: this line does not follow from what is above it. It does not mean that the line is false. Platform 2 was the right one at ten o'clock too. And a "yes" does not mean that the line is true. It means: whoever accepts the given lines must accept this one as well.
+## Think about it
 
-There is a program that does the work of the clerk. It is called **Lean**, and from here to the puzzles you may skip everything that looks strange. The train leaves all the same. This is Oliver's paper in Lean:
+1. In the paper `swap_parts`, which part is the name, what is given, what is the claim, and what is the proof?
+2. Somebody writes `example : 3 + 4 = 7 := rfl` and then the same line with 8 in the place of 7. What does Lean say to each? (The word `example` is a `theorem` without a name.)
+3. What does this line claim, and why is `h.1` a proof of it? `example (p q : Prop) (h : p ∧ q) : p := h.1`. Would it also work with `p ∨ q` in the place of `p ∧ q`?
 
-```lean
-theorem night_train
-    (Lamp Stuck Two : Prop)
-    (sign : Stuck → Lamp)
-    (board : ¬Stuck → Two)
-    (dark : ¬Lamp) : Two :=
-  board (fun s => dark (sign s))
-```
-
-After `theorem` comes a name. `Prop` is Lean's word for something that is true or false. Each bracket after that is a given line, and it has a name too, so that one can call it later. After the last colon stands what is wanted, `Two`, and after `:=` stands the proof. One reads it like Oliver between the rails. Suppose somebody comes with an `s`, a reason that the points are stuck. Then `sign s` is a reason that the lamp burns. But `dark` says that it does not. So nobody can come with an `s`, and that is just what `board` wants to hear. Lean reads this and says nothing at all. That is its yes.
-
-And this was Oliver's smoke in the afternoon:
-
-```lean
-theorem smoke
-    (One Stove : Prop)
-    (sign : One → Stove)
-    (lit : Stove) : One :=
-  sign lit
-```
-
-Here Lean does say something. *Application type mismatch*, it says: at this place it was given a `Stove`, and it needs a `One`. The sign wants a train and has been handed a warm stove.
-
-## Try it at home: be the clerk
-
-You need two people and something that everybody in the house knows, for example: *Today nobody has to go to school.* One of you writes down why. The other one is the clerk. The clerk has never been in this house, has never seen a calendar, and may only say *yes* or *no*, one line at a time. If you write *because it is Saturday*, that is a no. What does a Saturday do with a school?
-
-Count the noes until the paper is through. Then change places. At the end draw a circle round each line that the clerk had to take from you. Those are the ones that somebody has to go and look at.
-
-## Puzzles
-
-1. Somebody hands in: *1. If it is Sunday, the baker is shut. Given. 2. The baker is shut. Given. 3. So it is Sunday. From 1 and 2.* What does the clerk say to each line? And is it Sunday?
-2. Given are: *If the kettle whistles, Dovenn gets up. If Dovenn gets up, he puts the pencils straight. The pencils are not straight.* Now somebody writes: *So the kettle has not whistled.* The clerk of the play says no. Which line is missing?
-3. The paper of Dovenn and the paper of his sister both hold. Yet the last line is false on both of them. How can that be?
-4. For readers who did not skip Lean. The word `rfl` means: work out both sides, and look whether the same thing comes out. What does Lean say to `example : 3 + 4 = 7 := rfl`, and what to `example : 3 + 4 = 8 := rfl`?
-
-::: answers
-**1.** Yes, yes, no. The first two are given. The third one runs backwards through an "if". Whether it is Sunday one cannot say. The no is about the step and not about the day, and even on a Sunday this paper would get a no. **2.** *So Dovenn has not got up.* It follows from the second sign and the pencils. From this line and the first sign it then follows that the kettle has not whistled. The clerk of the play looks at two lines at a time, and the jump needed three. **3.** A step carries the truth from the lines above to the line below. If a line at the top is false, there is nothing to carry. On both papers it was the first line: *she would have written*, *he would have written*. Neither of them had. **4.** To the first one it says nothing, and that is a yes. To the second one it reports an error, because 7 comes out on one side and 8 on the other. Here it is not only the step that is wrong. No other proof would help either.
+::: {.answers}
+**Answers.** 1. The name is `swap_parts`. Given are two statements `p` and `q` and a proof `h` of `p ∧ q`. The claim is `q ∧ p`, and the proof is the pair of `h.2` and `h.1`. 2. The first line is accepted, because both sides compute to 7. The second one gives an error, because 7 is not 8. 3. It claims that from "p and q" follows "p". The proof `h` is a pair, and its first half is a proof of `p`. With "or" it does not work, because from "p or q" the statement "p" does not follow: "p" can be false and "q" true.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Oliver's nine words were not wrong, only short. Among people who know the points they would have been enough, and proofs in books jump too. How large a jump may be depends on who is reading. Lean wants each step, though it has helpers that fill small gaps on their own. And in mathematics nobody runs out with a lantern. The given lines there are definitions and axioms, on which one has agreed, or sentences that have been proved before. That makes the first line safer, but it does not make it superfluous: one still has to read it, and ask whether it says what one meant. No program does this for you, because it can only see what is written.
+**A program made of a family.** In 1955 and 1956 Allen Newell, Herbert Simon and Cliff Shaw planned a program that should find proofs in logic, the Logic Theorist. In January 1956 it did not yet run on a computer. So Simon gave a card to his wife, to each of his three children and to some students. On each card stood the task of one part of the program, and together they played the machine. Later it ran on a real computer and proved 38 of the first 52 theorems in a famous book of logic, Principia Mathematica. The people with the cards had only to follow their rules exactly, and that is the whole work of the clerk.
 
-## On the landing
-
-There was no landing up here. There was the last coach, with four beds in it, and the wheels, which said the same thing again and again. The professor had found his slippers. They were standing where he had left them on Monday, and he greeted them.
-
-Nobody could sleep, and so Oliver made a verse to the wheels. Alice wrote it into the notebook, on the page after the line of chalk.
-
-::: verse
-| One line for the lamp, and one line for each stride,
-| with a reason for each of them written beside.
-| The window says yes to each step that is right,
-| but nobody in there looks out at the light.
-:::
-
-"You still owe me an answer," said Alice in the dark. "How sure *is* it, when one has seen a thing?"
-
-"Ask me tomorrow," said Oliver.
-
-In the morning he woke up because nothing was rattling. The train stood still. He pushed the curtain to one side.
-
-There was a street with small houses in the sun. He counted the windows of the first one, because it looked odd. Then he counted the doors. He did it again at the next house, and at the one after that.
-
-"Alice," he said. "Every house here has more doors than windows."
-
-In the middle of the street stood two people, each of them held up a sheet of paper in front of the other one's nose, and both of them were red in the face.
-
-![Figure 4. Sunday morning. The ticket has one hole, and through it one sees the next town.](figs/4-town.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A computer made of a family**
-
-Allen Newell, Herbert Simon and Clifford Shaw wrote a program that was meant to find proofs in logic, the Logic Theorist. Before it ran on a machine, they tried it out with people. On a dark winter evening in January 1956 Simon gathered his wife, his three children and some graduate students. Everybody got a card with one part of the program, and did only what was on it, and only when called. The children were nine, eleven and thirteen. The theorems were proved. "Here was nature imitating art imitating nature," Simon wrote. Later the program itself proved 38 of the first 52 theorems in a famous book on logic, the *Principia Mathematica*.
-
-*Source: Herbert A. Simon, Models of My Life, 1996, pp. 206 to 207, as quoted by Bill Benzon, New Savanna, 2024; Jeremy Norman, HistoryofInformation.com.*
-:::
-
-::: card
-**Go and see · A window that is always open**
-
-You can hand in a paper yourself. Lean is open to everybody, and there is a page on which one can try it without installing anything: live.lean-lang.org. Type `example : 2 + 2 = 4 := rfl` and then change the 4 to a 5. The makers of the page list what it is for, and one of the points is "doodling around with Lean before installing it as a newcomer". The program does not run in your browser, by the way. It sits on a server somewhere else, and only its answers come to you.
-
-*Source: Lean 4 Web, README of the project, github.com/leanprover-community/lean4web, read in December 2026.*
-:::
-
-::: links
-**Next tale:** 2.1, *The Sentence with a Hole in It*, where two people have written the same seven words and are in court because of them.
-
-**Look back:** 1.2, *The Board with Two Lamps*. There Dovenn says that nobody can call it a lie. Now you know who he was talking about.
-
-**A postcard from the station F4** (Formal Mathematics): *"Dear Oliver, I offered the Notary a sign: Everything here is checked. They sent it back. Nobody had checked it. I have ordered a smaller sign. Edmund & Sons, branch at the Clockwork Notary."*
-
-**In the Math3 Handbook:** F1, section 1.6, *A first look at Lean*, and the check `chk:stmt-lean`. The two steps are from the proposition `prop:stmt-argument-forms` in section 1.5.
-:::
+*Source: Jeremy Norman, HistoryofInformation.com, "Newell, Simon and Shaw Develop the First Artificial Intelligence Program".*

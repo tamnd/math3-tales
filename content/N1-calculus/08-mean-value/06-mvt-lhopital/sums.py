@@ -1,54 +1,77 @@
-"""The numbers of N1 8.6: the ways of the pony, the mare and the goose, in metres, t minutes after the start.
-
-Run: python3 sums.py
-"""
+"""The numbers of the tale "Zero against Zero". The program stops at the first false claim."""
 from fractions import Fraction as F
-from math import cos, sin, sqrt
-
-PONY, MARE = (0, 0, 60, -10), (0, 0, 30, 10)                                   # coefficients of 1, t, t^2, t^3
-GOOSE, CAT, WATCHMAN = (0, 40), (0, 45, -15), (0, 15, 15)
-AHEAD = (10, 20)                                                               # metres from the gate: the pony's nose, the mare's tail
-STAMPS = (F(1), F(1, 2), F(1, 10), F(1, 100))
+from math import cos, isclose, pi, sin, sqrt
 
 
-def at(p, t):
-    return sum(c*t**k for k, c in enumerate(p))
+def oliver(t):
+    """Oliver's way in metres, t seconds after the post. He starts at 2 metres a second and gets slower."""
+    return 4 * (sqrt(1 + t) - 1)
 
 
-def down(p):
-    """One floor down: the coefficients of the derivative."""
-    return tuple(k*c for k, c in enumerate(p))[1:] or (0,)
+def oliver_speed(t):
+    return 2 / sqrt(1 + t)
 
 
-def ahead(p, d):
-    return (p[0]+d, *p[1:])
+def alice(t):
+    return 4 * t
+
+
+def ratio(t):
+    """Oliver's way divided by Alice's, in a form that is exact near 0 too."""
+    return 1 / (sqrt(1 + t) + 1)
+
+
+def speed_ratio(t):
+    return 1 / (2 * sqrt(1 + t))
+
+
+def meet(t):
+    """The instant c between 0 and t at which the ratio of the speeds is the ratio of the ways up to t."""
+    return ((sqrt(1 + t) + 1) / 2) ** 2 - 1
+
+
+def rise(x, rope=2.0):
+    """How many metres the seat of a swing rises at the angle x."""
+    return rope * (1 - cos(x))
 
 
 if __name__ == '__main__':
-    assert [at(PONY, t) for t in STAMPS[:2]] == [50, F(55, 4)] and [at(MARE, t) for t in STAMPS[:2]] == [40, F(35, 4)]
-    assert (round(at(PONY, .1)*100), round(at(MARE, .1)*100)) == (59, 31) and (round(at(PONY, .01)*1000), round(at(MARE, .01)*1000)) == (6, 3)
-    q = [at(PONY, t)/at(MARE, t) for t in STAMPS]
-    assert [round(float(x), 2) for x in q] == [1.25, 1.57, 1.9, 1.99] and all(x < 2 for x in q)
-    # the speeds are nought against nought again, one floor below it is a hundred and twenty against sixty
-    v, w = down(PONY), down(MARE)
-    assert v == (0, 120, -30) and w == (0, 60, 30) and (at(v, 0), at(w, 0)) == (0, 0)
-    assert (at(down(v), 0), at(down(w), 0)) == (120, 60)
-    assert (at(v, 1), at(w, 1)) == (90, 90)
-    # Oliver's grey sledge does what the mare does, 1.9 times: is there an instant before the tenth of a minute at which the pony is as fast?
-    k = q[2]; c = (120-60*k)/(30+30*k)
-    assert 0 < c < STAMPS[2] and abs(at(v, c)-k*at(w, c)) == 0 and round(float(c*60), 1) == 4.0
-    # with the head start: half as far at the start, and the nose touches the tail after one minute, at the same speed
-    p, m = ahead(PONY, AHEAD[0]), ahead(MARE, AHEAD[1])
-    assert F(at(p, 0), at(m, 0)) == F(1, 2) and at(p, 1) == at(m, 1) == 60
-    assert all(at(p, F(i, 100)) < at(m, F(i, 100)) for i in range(100)) and at(p, F(1, 100))/at(m, F(1, 100)) < F(51, 100)
-    # the goose is off at once: against the mare there is no bound
-    assert at(GOOSE, F(1, 100))/at(MARE, F(1, 100)) > 130
-    assert at(CAT, 1) == at(WATCHMAN, 1) == 30 and at(down(CAT), 0)/at(down(WATCHMAN), 0) == 3
-    # the first letter of the secret: the root
-    assert abs((sqrt(1+1e-6)-1)/1e-6-.5) < 1e-6
-    # puzzles
-    assert F(4*2**3, 3*2**2) == F(8, 3) and abs((2.0001**4-16)/(2.0001**3-8)-8/3) < 1e-3
-    assert abs(((1.0001**5)-1)/((1.0001**3)-1)-5/3) < 1e-3
-    x = 1e-3; assert abs((sqrt(1+x)-1-x/2)/x**2+1/8) < 1e-3
-    x = 1e-4; assert abs(x*sin(1/x)) <= x and abs(cos(1/x)) <= 1
+    for t, a, o, q in ((1, 4, 1.657, .4142), (.1, .4, .1952, .4881), (.01, .04, .01995, .4988)):
+        assert isclose(alice(t), a) and abs(oliver(t) - o) < 5e-4 * o + 1e-9 and abs(oliver(t) / alice(t) - q) < 5e-5
+        assert isclose(ratio(t), oliver(t) / alice(t), rel_tol=1e-9)
+    assert [round(meet(t), 4) for t in (1, .1, .01)] == [.4571, .0494, .005]
+    for k in range(1, 5000):
+        t = k / 500
+        assert 0 < meet(t) < t and isclose(speed_ratio(meet(t)), ratio(t))
+        e = 1e-5
+        assert abs((oliver(t + e) - oliver(t - e)) / (2 * e) - oliver_speed(t)) < 1e-6
+        assert isclose(oliver_speed(t) / 4, speed_ratio(t))
+    assert 0 < .5 - speed_ratio(.04) < .01 and 0 < .5 - ratio(.04) < .01       # the bet: within 0.01 from 0.04 seconds on
+    for x in (F(101, 100), F(99, 100)):
+        assert abs((x ** 5 - 1) / (x ** 3 - 1) - F(5, 3)) < F(2, 100)
+    assert round(float((F(101, 100) ** 5 - 1) / (F(101, 100) ** 3 - 1)), 3) == 1.683
+    # the swing
+    assert abs(rise(.1) - .01) < 1e-5 and abs(rise(.2) - .04) < 2e-4
+    for x in (.1, .01, .001):
+        assert abs((1 - cos(x)) / x ** 2 - .5) < x * x and abs(sin(x) / (2 * x) - .5) < x * x
+    assert .1 * 180 / pi < 6 and .1 * 180 / pi > 5.7
+    # half of t is too much, and by how much
+    for t in (.1, .01, .001):
+        assert abs((sqrt(1 + t) - 1 - t / 2) / t ** 2 + 1 / 8) < t / 8
+    for t in (0, .1, .5):                                                     # the slope of the slope of the root
+        e = 1e-4
+        assert abs((sqrt(1 + t + e) - 2 * sqrt(1 + t) + sqrt(1 + t - e)) / e ** 2 + 1 / (4 * (1 + t) * sqrt(1 + t))) < 1e-6
+    assert round(1 + .05 - .00125, 5) == 1.04875 and round(sqrt(1.1), 5) == 1.04881
+    # breakfast
+    assert (1 + 1) / (1 + 1) == 1 and 2 * 1 / 1 == 2
+    for n in (20, 200):
+        assert abs(sin(n * pi) / (n * pi)) < 1e-9
+    # far out
+    assert isclose(ratio(99), 1 / 11) and isclose(ratio(9999), 1 / 101) and isclose(speed_ratio(9999), .005)
+    # the questions
+    for h in (1e-3, 1e-5):
+        assert abs(((1 + h) ** (1 / 3) - 1) / h - 1 / 3) < h
+        x = 2 + h
+        assert abs((x ** 4 - 16) / (x ** 3 - 8) - 8 / 3) < 2 * h
+    assert (0 + 3) / (0 + 1) == 3
     print('ok')

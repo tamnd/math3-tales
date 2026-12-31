@@ -1,170 +1,161 @@
-"""The pictures of F1 4.7. The table of figure 4 and its last row are the ones in sums.py."""
-from kit import GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of F1 4.7: five lists, the hole, the fork, the table, the folder, the window, the road."""
+import sys
+from pathlib import Path
 
-LIT = '#ffd36b'
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from kit import person  # noqa: E402
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both  # noqa: E402
+from sums import LISTS, TABLE  # noqa: E402
+from things import CARD, EDGE, GREEN, RED, block, paper  # noqa: E402
 
-
-def loxenn(x, y, s=1.0, look=1, arm=None, skates=False):
-    """The keeper of the house: seventy-nine, a brown house coat, a white moustache, and often a pair of roller skates round his neck."""
-    g = person(('edmund', dict(h=124, coat='#7d5a3c', hair='#f3f0e6')), x, y, s, look, arm)
-    g += f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M0 -88 H14 L17 -14 H-7 Z" fill="#7d5a3c"/><path d="M4 -88 L6 -20" stroke="#5f4526" stroke-width="1.6"/><path d="M7 -103 C2 -105 -5 -101 -8 -92 C0 -92 6 -96 8 -99 C11 -96 17 -92 23 -93 C21 -101 14 -105 7 -103 Z" fill="#fbfaf5" stroke="#a9a498" stroke-width=".9"/><path d="M-16 -104 C-22 -114 -16 -124 -7 -120 L-9 -108 Z" fill="#fbfaf5" stroke="#a9a498" stroke-width=".9"/></g>'
-    if arm is not None: g += f'<g transform="translate({x} {y}) scale({s*look} {s}) rotate({-arm} 7 -82)"><path d="M7 -82 H49" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><path d="M7 -82 H49" stroke="#7d5a3c" stroke-width="8" stroke-linecap="round"/><circle cx="49" cy="-82" r="4.6" fill="#f0cba8"/></g>'
-    if skates: g += f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-7 -88 Q-6 -70 -7 -62 M8 -88 Q9 -70 8 -62" fill="none" stroke="{INK}" stroke-width="1.6"/>{skate(-7, -48, .62)}{skate(8, -48, .62)}</g>'
-    return g
-
-
-def quonna(x, y, s=1.0, look=1, arm=None):
-    """The packer: a brick red work dress, dark hair, and a pencil behind each ear."""
-    g = person(('nell', dict(h=130, coat='#a5482f', hair='#2f2320')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-15 -124 L6 -112" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/><path d="M6 -112 l4 2" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/></g>'
-
-
-def skate(x, y, s=1.0, c=RED):
-    """One roller skate; (x, y) is the middle of its sole."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 -4 V-24 H-3 L0 -13 L15 -10 V-4 Z" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/><rect x="-16" y="-4" width="33" height="4" fill="#59636c" stroke="{INK}"/><circle cx="-10" cy="5" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><circle cx="11" cy="5" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/></g>'
-
-
-def duck(x, y, s=1.0, c='#e0b23c', look=1):
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-22 -2 C-24 14 14 18 18 2 C19 -4 12 -6 8 -8 C2 -4 -14 -2 -22 -2 Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/><circle cx="12" cy="-14" r="8.5" fill="{c}" stroke="{INK}" stroke-width="1.6"/><path d="M19 -15 L29 -12 L19 -9 Z" fill="{RED}" stroke="{INK}"/><circle cx="14" cy="-16" r="1.7" fill="{INK}"/><path d="M-12 2 Q-4 9 6 3" fill="none" stroke="{INK}" stroke-width="1.4"/><circle cx="-10" cy="16" r="4" fill="{WOOD}" stroke="{INK}"/><circle cx="9" cy="16" r="4" fill="{WOOD}" stroke="{INK}"/></g>'
-
-
-def crate(x, y, w, h, inside='', c='#c99f66', dark='#8f6b3c', lid=0, sheet=None):
-    """An open box that one sees from the front, a little from above; (x, y) is the left lower corner of the front. The front is as low as a tray, so that one sees what is in it."""
-    d = 16
-    g = f'<path d="M{x} {y} L{x+d} {y-h} H{x+w-d} L{x+w} {y} Z" fill="{dark}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
-    if lid: g += f'<path d="M{x+d} {y-h} L{x+d+lid*.25} {y-h-lid} H{x+w-d+lid*.25} L{x+w-d} {y-h} Z" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>'
-    g += inside+f'<rect x="{x}" y="{y-h*.3:.1f}" width="{w}" height="{h*.3+10:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-    return g+(f'<path d="M{x+w*.5:.1f} {y-h*.3+4:.1f} v6" stroke="{INK}"/>' if sheet is None else sheet)
-
-
-def coach(x, y, w=190, s=1.0):
-    """The last coach of the train; (x, y) is the left end of the rails under it."""
-    g = f'<rect x="0" y="-130" width="{w}" height="98" rx="8" fill="#2f6b3e" stroke="{INK}" stroke-width="2"/><path d="M0 -130 Q{w/2} -154 {w} -130 Z" fill="#26402c" stroke="{INK}" stroke-width="2"/><path d="M0 -58 H{w}" stroke="{GOLD}" stroke-width="3"/>'
-    n = int(w//62); g += ''.join(f'<rect x="{14+i*(w-14)/n:.1f}" y="-114" width="40" height="42" rx="4" fill="{LIT}" stroke="{INK}"/>' for i in range(n))
-    g += f'<rect x="-4" y="-32" width="{w+8}" height="8" fill="{INK}"/>'+''.join(f'<circle cx="{k}" cy="-15" r="15" fill="#59636c" stroke="{INK}" stroke-width="3"/><circle cx="{k}" cy="-15" r="4" fill="{INK}"/>' for k in (34, w-34))
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+TEXT = {
+    'en': dict(
+        names=['Kitchen', 'Hats', 'Coffee stain', 'All lists', 'Paper things'], kitchen=['kettle', 'spoon', 'string', 'duck', 'candle'], hats=['top hat', 'straw hat', 'nightcap'],
+        wrap='wrapping paper', roll='contract', own='names itself', new='New list', add='It does not name itself: write it in!', rub='It names itself: rub it out!', folder='the folder', outside='outside',
+        suppose=('Suppose the list is there', 'Is its own name on it?'), ways=[('Yes, it is', 'Only those that do not name'), ('No, it is not', 'All those that do not name')], more='themselves stand here.',
+        ends=['So it is not.', 'So it is.'], stop='Both ways break. There is no such list.', turned='turned round',
+        kinds=['a number', 'a set of numbers'], answer=['yes', 'comes back'],
+        road=[('The free rule', 'each description makes a set'), ('Contradiction', 'R ∈ R exactly when R ∉ R'), ('Only from a set A', '{x ∈ A | P(x)}'), ('Types', 'x ∈ x is sent back'), ('No set of all sets', 'something is always outside')],
+        titles=['Five lists in a folder. The list of all lists and the list of paper things have their own name on them',
+                'Oliver between two sheets of paper: he writes the name in and rubs it out, round and round',
+                'A fork with two ways. From yes comes no, from no comes yes, and both end at: there is no such list',
+                'A table with five rows and five columns. The five places from top left to bottom right are marked, and below is a new row with the opposite in each place',
+                'A folder with five lists, and next to it the new list with three names',
+                'A clerk behind a window and two questions. A number in a set of numbers gets the answer yes. A set of numbers in a set of numbers is sent back',
+                'Five blocks: the free rule, the contradiction above it, two ways out, and above the first way: no set of all sets']),
+    'vi': dict(
+        names=['Đồ bếp', 'Mũ', 'Vết cà phê', 'Mọi bản', 'Đồ bằng giấy'], kitchen=['ấm đun nước', 'thìa', 'cuộn dây', 'vịt gỗ', 'nến'], hats=['mũ chóp cao', 'mũ rơm', 'mũ ngủ'],
+        wrap='giấy gói', roll='cuộn hợp đồng', own='ghi tên mình', new='Bản mới', add='Nó không ghi tên mình: viết vào!', rub='Nó ghi tên mình: xóa đi!', folder='tập hồ sơ', outside='ở ngoài',
+        suppose=('Giả sử có bản danh sách ấy', 'Trên đó có tên của nó không?'), ways=[('Có', 'Ở đây chỉ có những bản'), ('Không', 'Ở đây có mọi bản')], more='không ghi tên mình.',
+        ends=['Vậy là không.', 'Vậy là có.'], stop='Cả hai đường đều hỏng. Không có bản nào như thế.', turned='lật ngược',
+        kinds=['một số', 'một tập hợp số'], answer=['có', 'bị trả lại'],
+        road=[('Quy tắc thả cửa', 'mô tả nào cũng cho tập hợp'), ('Mâu thuẫn', 'R ∈ R khi và chỉ khi R ∉ R'), ('Chỉ lấy từ một tập hợp A', '{x ∈ A | P(x)}'), ('Kiểu', 'x ∈ x bị trả lại'), ('Không có tập hợp của mọi tập hợp', 'luôn có thứ ở ngoài')],
+        titles=['Năm bản danh sách trong tập hồ sơ. Danh sách mọi bản và danh sách đồ bằng giấy có ghi tên chính mình',
+                'Oliver ngồi giữa hai tờ giấy: viết tên vào rồi lại xóa đi, cứ thế quay vòng',
+                'Một ngã rẽ hai đường. Từ có ra không, từ không ra có, và cả hai đều dừng ở: không có bản nào như thế',
+                'Một cái bảng năm hàng năm cột. Năm ô từ góc trên bên trái xuống góc dưới bên phải được đánh dấu, bên dưới là hàng mới ngược lại ở từng ô',
+                'Tập hồ sơ có năm bản danh sách, bên cạnh là bản mới với ba cái tên',
+                'Viên thư kí sau ô cửa và hai câu hỏi. Một số trong một tập hợp số thì được trả lời là có. Một tập hợp số trong một tập hợp số thì bị trả lại',
+                'Năm khối: quy tắc thả cửa, bên trên là mâu thuẫn, hai lối ra, và bên trên lối thứ nhất: không có tập hợp của mọi tập hợp']),
+}
 
 
-def tick(x, y, s=1.0): return f'<path d="M{x-9*s:.1f} {y} l{7*s:.1f} {8*s:.1f} l{13*s:.1f} {-18*s:.1f}" fill="none" stroke="{GREEN}" stroke-width="{5*s:.1f}" stroke-linecap="round" stroke-linejoin="round"/>'
+def stain(s, x, y):
+    s.ring(x, y, 19, 18, '#a9713c', 4, '')
+    s.ring(x + 1, y + 1, 17, 16, '#c99a6a', 1.5, '')
 
 
-def sheet(x, y, w, h, turn=0, inside=''):
-    """A sheet of paper; (x, y) is its left upper corner."""
-    return f'<g transform="translate({x} {y}) rotate({turn})"><rect x="3" y="4" width="{w}" height="{h}" fill="{INK}" opacity=".18"/><rect width="{w}" height="{h}" fill="#fffdf7" stroke="{INK}" stroke-width="1.5"/>{inside}</g>'
+def folder(s, x, y, w, h, words):
+    s.poly([(x, y), (x + 16, y - 20), (x + 130, y - 20), (x + 146, y)], CARD, EDGE, 2)
+    s.rect(x, y, w, h, CARD, EDGE, 2, r=5)
+    s.text(x + 73, y - 4, words, size=15, bold=True)
 
 
-WALLP = '#dfe3cf'
+def draw(lang, t, num):
+    n = t['names']
+
+    s = Sheet(700, 300)
+    folder(s, 6, 34, 688, 250, t['folder'])
+    lines = [t['kitchen'], t['hats'], [n[0], n[3]], n, [*n, t['wrap'], t['roll']]]
+    for i, words in enumerate(lines):
+        x = 16 + 135 * i
+        if i > 2:
+            s.text(x + 64, 272, t['own'], RED, bold=True, size=15)
+        paper(s, x, 50, 128, words, n[i], mark=(i,) if i > 2 else (), h=200, size=14, step=22)
+        if i in (0, 3):
+            stain(s, x + 102, 228)
+    s.save('01', lang, t['titles'][0])
+
+    s = Sheet(700, 330)
+    paper(s, 20, 76, 170, n[:3], t['new'], step=28)
+    paper(s, 510, 76, 170, [*n[:3], t['new']], t['new'], step=28, mark=(3,))
+    s.add(person('oliver', 350, 276, 1.2))
+    s.path('M196 96 C260 38 440 38 498 90', stroke=GREEN, width=3)
+    s.arrow(488, 81, 504, 96, GREEN, 3)
+    s.text(350, 34, t['add'], GREEN, bold=True)
+    s.path('M504 226 C470 306 230 306 200 224', stroke=RED, width=3)
+    s.arrow(205, 236, 194, 212, RED, 3)
+    s.text(350, 322, t['rub'], RED, bold=True)
+    s.save('02', lang, t['titles'][1])
+
+    s = Sheet(700, 370)
+    block(s, 190, 10, 320, *t['suppose'], fill='#dbe8f5')
+    for x, (word, line), end, colour in ((30, t['ways'][0], t['ends'][0], GREEN), (390, t['ways'][1], t['ends'][1], RED)):
+        other = RED if colour == GREEN else GREEN
+        s.arrow(350 + (x - 210) * .4, 74, x + 140, 106, colour, 3)
+        s.rect(x, 110, 280, 140, SAND, INK, r=9)
+        s.text(x + 140, 138, word, colour, bold=True, size=20)
+        s.text(x + 140, 168, line, size=15)
+        s.text(x + 140, 189, t['more'], size=15)
+        s.text(x + 140, 226, end, other, bold=True, size=20)
+        s.arrow(x + 140, 254, 350 + (x - 210) * .4, 296, other, 3)
+    s.rect(130, 300, 440, 54, '#fdf6e3', INK, r=9)
+    s.text(350, 333, t['stop'], bold=True)
+    s.save('03', lang, t['titles'][2])
+
+    s = Sheet(700, 340)
+    x0, y0, w, h = 160, 40, 102, 40
+    for i in range(len(LISTS)):
+        s.text(x0 + w * (i + .5), 28, n[i], size=14, bold=True)
+        s.text(x0 - 12, y0 + h * (i + .5) + 5, n[i], at='end', size=15, bold=True)
+    for i, row in enumerate(TABLE):
+        for j, yes in enumerate(row):
+            s.rect(x0 + w * j, y0 + h * i, w, h, '#fbe3c4' if i == j else '#fff', GREY, 1.2)
+            if yes:
+                s.dot(x0 + w * (j + .5), y0 + h * (i + .5), ORANGE if i == j else BLUE, 8)
+    y = 280
+    s.text(x0 - 12, y + 25, t['new'], at='end', size=15, bold=True, colour=RED)
+    for j in range(len(LISTS)):
+        s.rect(x0 + w * j, y, w, h, '#fbe3c4', RED, 2)
+        if not TABLE[j][j]:
+            s.dot(x0 + w * (j + .5), y + h / 2, RED, 8)
+    s.arrow(x0 + w * 2.5, 246, x0 + w * 2.5, 274, RED, 2.5)
+    s.text(x0 + w * 2.5 + 14, 266, t['turned'], RED, at='start', size=15)
+    s.save('04', lang, t['titles'][3])
+
+    s = Sheet(700, 310)
+    folder(s, 10, 34, 420, 262, t['folder'])
+    for i, name in enumerate(n):
+        x, y = (26 + 134 * i, 50) if i < 3 else (92 + 134 * (i - 3), 178)
+        s.rect(x, y, 122, 104, '#fffdf5', RED if i < 3 else GREY, 3 if i < 3 else 1.5, r=3)
+        s.text(x + 61, y + 26, name, size=15, bold=True)
+        for k in range(3):
+            s.line(x + 14, y + 46 + 17 * k, x + 100 - 14 * k, y + 46 + 17 * k, GREY, 1.5)
+    s.arrow(418, 102, 494, 126, RED, 3)
+    paper(s, 502, 74, 170, n[:3], t['new'], step=28)
+    s.text(587, 238, t['outside'], bold=True)
+    s.save('05', lang, t['titles'][4])
+
+    s = Sheet(700, 310)
+    s.rect(14, 20, 170, 250, '#d9cdb8', EDGE, 3, r=4)
+    s.rect(34, 44, 130, 166, '#fffdf5', EDGE, 3)
+    s.add(person('officer', 99, 268, 1.45))
+    s.rect(16, 212, 166, 57, '#d9cdb8')
+    s.rect(26, 208, 146, 12, EDGE)
+    for y, k in ((20, 0), (164, 1)):
+        colour = RED if k else GREEN
+        s.rect(206, y, 330, 118, '#fffdf5', GREY, 1.5, r=4)
+        s.text(371, y + 42, ('7 ∈ {1, 7, 9} ?', '{1, 7, 9} ∈ {1, 7, 9} ?')[k], bold=True, size=22)
+        for x, w, words, tint in ((214, 146, t['kinds'][k], '#fbd9d3' if k else '#dbe8f5'), (382, 146, t['kinds'][1], '#dbe8f5')):
+            s.rect(x, y + 68, w, 36, tint, RED if k and x < 300 else INK, 1.5, r=16)
+            s.text(x + w / 2, y + 91, words, size=15)
+        s.text(371, y + 92, '∈', bold=True, size=20)
+        s.arrow(544, y + 58, 574, y + 58, colour, 3.5)
+        s.text(634, y + 54, '✗' if k else '✓', colour, bold=True, size=34)
+        s.text(634, y + 84, t['answer'][k], colour, bold=True, size=16)
+    s.save('06', lang, t['titles'][5])
+
+    s = Sheet(700, 380)
+    q = t['road']
+    block(s, 200, 308, 300, *q[0], fill='#dbe8f5')
+    block(s, 200, 212, 300, *q[1])
+    block(s, 20, 114, 300, *q[2], fill='#fdf6e3')
+    block(s, 380, 114, 300, *q[3], fill='#fdf6e3')
+    block(s, 20, 18, 300, *q[4], fill='#fdf6e3')
+    for x1, y1, x2, y2 in ((350, 304, 350, 276), (290, 208, 210, 178), (410, 208, 490, 178), (170, 110, 170, 82)):
+        s.arrow(x1, y1, x2, y2, INK, 2)
+    s.save('07', lang, t['titles'][6])
 
 
-def wall(w, h):
-    return f'<rect width="{w}" height="{h}" fill="{WALLP}"/>'+''.join(f'<path d="M{x} 0 V{h}" stroke="#cdd3b8" stroke-width="7"/>' for x in range(20, w, 44))
-
-
-def tiles(bottom, top, y0, y1, nx=10, ny=5):
-    """The black and white floor: bottom and top are (left, right) at the heights y0 (near) and y1 (far)."""
-    def p(u, v): return bottom[0]+(top[0]-bottom[0])*v+u*((bottom[1]-bottom[0])*(1-v)+(top[1]-top[0])*v), y0+(y1-y0)*v
-    g = ''
-    for i in range(nx):
-        for j in range(ny):
-            q = [p(i/nx, j/ny), p((i+1)/nx, j/ny), p((i+1)/nx, (j+1)/ny), p(i/nx, (j+1)/ny)]
-            g += '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in q)+f' Z" fill="{"#f6f0e0" if (i+j) % 2 else "#2f2d2b"}" stroke="{INK}" stroke-width=".8"/>'
-    return g
-
-
-def rows(n, w, y=12, step=9, c='#8b8476'):
-    return ''.join(line(7, y+i*step, w-7-(i*5 % 11), y+i*step, c, 2.2) for i in range(n))
-
-
-def strip(x, y, w, h, n, turn=0):
-    """A long strip of wallpaper with n lines on it; (x, y) is its left upper corner."""
-    return f'<g transform="translate({x} {y}) rotate({turn})"><rect width="{w}" height="{h}" fill="{WALLP}" stroke="{INK}" stroke-width="1.6"/><path d="M{w*.3:.1f} 0 V{h} M{w*.78:.1f} 0 V{h}" stroke="#cdd3b8" stroke-width="5"/>{rows(n, w)}</g>'
-
-
-def peg(x, y): return f'<rect x="{x-3}" y="{y-7}" width="6" height="15" rx="2" fill="{WOOD}" stroke="{INK}"/>'
-
-
-def hung(x, y, w=34, h=42, n=3):
-    """A list on the string; (x, y) is the point where the peg is."""
-    return sheet(x-w/2, y, w, h, 0, rows(n, w, 11, 9))+peg(x, y)
-
-
-def plate(x, y, w, h, words, c='#fbf6ea'):
-    """A sign: grey words on a plate, one row for each list of word lengths."""
-    g = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{c}" stroke="{INK}" stroke-width="2.4"/>'
-    for k, row in enumerate(words):
-        full = sum(row)+8*(len(row)-1); u = x+w/2-full/2; v = y+h*(k+1)/(len(words)+1)
-        for r in row: g += line(u, v, u+r, v, INK, 5); u += r+8
-    return g
-
-
-def front(x, y):
-    """The green front door; (x, y) is the middle of its sill."""
-    return f'<rect x="{x-72}" y="{y-232}" width="144" height="232" fill="#8a7a5c" stroke="{INK}" stroke-width="2.4"/><rect x="{x-58}" y="{y-218}" width="116" height="218" fill="#2f6b3e" stroke="{INK}" stroke-width="2"/><path d="M{x-46} {y-70} h92 v56 h-92 Z" fill="none" stroke="#1f4a2a" stroke-width="3"/><circle cx="{x+46}" cy="{y-90}" r="6" fill="{GOLD}" stroke="{INK}"/>'
-
-
-def carter(x, y, s=1.0, look=1, arm=None): return person(('dealer', dict(h=132, coat='#59636c')), x, y, s, look, arm)
-
-
-# ---- 1: line eighty
-b = [wall(760, 430), tiles((-120, 880), (40, 720), 430, 330), f'<path d="M0 66 Q380 104 760 66" fill="none" stroke="{INK}" stroke-width="2.4"/>']
-b += [hung(x, 66+38*(1-((x-380)/380)**2)*.5, n=2+k % 3) for k, x in enumerate((34, 84, 134, 184, 584, 634, 684, 734))]
-b += ['<rect x="282" y="26" width="196" height="372" fill="#fffdf7" opacity=".55"/>', strip(290, 34, 180, 356, 0)]
-b += [line(306, 62+i*13, 452-(i*17 % 31), 62+i*13, '#6d675b', 3) for i in range(18)]
-b += [f'<path d="M306 328 l10 -14 l16 5 l18 -9 l14 8 l20 -6 l16 6 l22 -4 l10 12 l-6 14 l-20 -2 l-14 9 l-22 -6 l-18 7 l-20 -8 l-20 2 Z" fill="#a9a48f" stroke="{INK}" stroke-width="1.6"/>', line(316, 368, 330, 368, '#6d675b', 4), line(338, 368, 344, 368, '#6d675b', 4)]
-b += [f'<g transform="translate(412 338) rotate(-32)"><path d="M0 0 L14 -6 H92 V6 H14 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M0 0 L6 -2.600 V2.600 Z" fill="{INK}"/><rect x="92" y="-6" width="7" height="12" fill="#c9cdd2" stroke="{INK}"/><rect x="99" y="-6" width="13" height="12" rx="3" fill="#d98c8c" stroke="{INK}"/></g>']
-b += [quonna(548, 414, 1.32, -1, 42), person('oliver', 220, 414, 1.24, 1, 30), person('alice', 140, 418, 1.2, 1), carter(676, 412, 1.22, -1), cat(56, 414, .9, look=1)]
-save('1-eighty.svg', 760, 430, b, 'In the hall a long strip of wallpaper hangs like a poster, full of lines; where the last line should be there is a hole with torn edges, and the packer holds a pencil with a rubber at its end next to it; on the left stand the boy, the girl and the cat, on the right the carter, and behind them hangs a string with lists')
-
-# ---- 2: inside and outside
-b = ['<rect width="760" height="430" fill="#cfe3ea"/><rect y="352" width="760" height="78" fill="#b9ab86"/>', f'<g transform="translate(24 60)">{wall(420, 292)}</g>', tiles((24, 444), (24, 444), 400, 352, 9, 2)]
-b += [f'<path d="M8 62 L234 6 L460 62" fill="#8f5a45" stroke="{INK}" stroke-width="2.4"/><path d="M24 60 V402 H444 V60 Z" fill="none" stroke="{INK}" stroke-width="7"/>', f'<path d="M28 96 Q234 128 440 96" fill="none" stroke="{INK}" stroke-width="2.4"/>']
-b += [strip(46, 104, 62, 224, 23), peg(77, 104), f'<path d="M100 308 C150 330 152 214 110 210" fill="none" stroke="{RED}" stroke-width="3.4"/>', arrow(118, 211, 107, 210, RED, 3.4, 12)]
-b += [hung(144+k*42, 104+[2, 5, 7, 8, 8, 6, 3][k], n=2+(k*2) % 3) for k in range(7)]
-b += [loxenn(266, 392, 1.14, -1, 12, skates=True), crate(300, 384, 124, 72, lid=0), person('abel', 184, 392, 1.1, 1)]
-b += [f'<path d="M300 334 h124 v-14 h-124 Z" fill="#c99f66" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<path d="M448 62 V392 H618 V62 Z" fill="#c9b48c" stroke="{INK}" stroke-width="2.4"/><path d="M448 62 L448 40 L600 40 L634 62 Z" fill="#8f5a45" stroke="{INK}" stroke-width="2.4"/>', *(f'<rect x="{x}" y="92" width="40" height="46" fill="#8fa9b5" stroke="{INK}" stroke-width="2"/>' for x in (478, 566)), front(544, 392), plate(494, 184, 100, 34, [(24, 14, 8), (28,)]), plate(486, 226, 116, 58, [(26, 34), (12, 36)], '#fbe6a2')]
-b += [person('alice', 634, 412, 1.14, -1, 46), f'<g transform="translate(604 318) rotate(-24)"><rect x="-3" y="0" width="6" height="34" fill="{WOOD}" stroke="{INK}"/><rect x="-13" y="-8" width="26" height="12" rx="2" fill="#59636c" stroke="{INK}"/></g>']
-b += [quonna(700, 416, 1.18, 1, 12), strip(724, 322, 24, 80, 6, 0)]
-save('2-outside.svg', 760, 430, b, 'A house cut open. Inside, on a string across the hall, hang the lists, and one long strip among them has a red arrow that goes back to itself; the keeper and the professor stand next to the last box. Outside, two signs hang on the front door, and a girl with a hammer and the packer with one more strip in her hand stand in front of it')
-
-# ---- 3: the scratch
-b = [wall(760, 430), tiles((-60, 820), (90, 690), 430, 250, 11, 6)]
-b += [f'<rect x="470" y="60" width="176" height="192" fill="#e8b36a" stroke="{INK}" stroke-width="3"/><circle cx="560" cy="196" r="28" fill="#f7dd8e"/><path d="M472 214 Q540 196 600 210 T644 204 V250 H472 Z" fill="#7d8a5c"/>', f'<path d="M470 60 L408 38 V284 L470 252 Z M646 60 L708 38 V284 L646 252 Z" fill="#2f6b3e" stroke="{INK}" stroke-width="2.6"/><path d="M460 78 L420 64 V150 L460 152 Z M460 170 L420 170 V260 L460 240 Z M656 78 L696 64 V150 L656 152 Z M656 170 L696 170 V260 L656 240 Z" fill="none" stroke="#1f4a2a" stroke-width="3"/>']
-b += [f'<path d="M150 424 Q400 420 440 350 Q470 290 556 256" fill="none" stroke="{RED}" stroke-width="4"/>', coach(-120, 272, 250, 1.12)]
-b += [f'<g transform="rotate(9 452 362)">{loxenn(452, 362, 1.3, 1, 56)}</g><g transform="translate(452 362)"><path d="M-22 -4 h30 l6 5 h-36 Z" fill="#7a4a2a" stroke="{INK}" stroke-width="1.4"/><path d="M4 -6 h26 l6 5 h-32 Z" fill="#7a4a2a" stroke="{INK}" stroke-width="1.4"/></g>']
-b += [f'<circle cx="{452+x}" cy="366" r="4.6" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>' for x in (-16, 6, 14, 28)]
-b += [duck(330, 402, 1.2), f'<path d="M372 300 h-34 M366 322 h-44 M372 344 h-30 M300 392 h-26 M296 402 h-34" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/>']
-b += [person('oliver', 176, 318, 1.0, 1, 50), person('alice', 226, 312, 1.0, 1), quonna(288, 312, 1.0, 1), cat(88, 414, 1.0, look=1)]
-save('3-skates.svg', 760, 430, b, 'The empty hall with its black and white floor. The old keeper glides on roller skates along a long red scratch towards a wide green gate that has opened into the room, with the evening sun behind it; a wooden duck slides after him, and two children, the packer and the cat look on')
-
-# ---- 4: the diagonal
-T = ((0, 1, 0, 1), (1, 1, 0, 0), (0, 0, 0, 1), (1, 0, 1, 1))
-X, Y, W, H = 210, 62, 74, 54
-b = [f'<rect width="760" height="{Y+5*H+42}" fill="#efe8d8"/>']
-b += [f'<rect x="{X+j*W}" y="{Y+i*H+(14 if i == 4 else 0)}" width="{W}" height="{H}" fill="{"#fbe6a2" if i == j < 4 else "#d8e6d4" if i == 4 and j < 4 else "#f3cdbb" if i == j else "#fffdf7"}" stroke="{INK}" stroke-width="1.6"/>' for i in range(5) for j in range(5)]
-for i in range(4):
-    b += [text(X-28, Y+i*H+36, 'ABCD'[i], 24, extra='font-style="italic"'), text(X+i*W+W/2, Y-16, 'ABCD'[i], 24, extra='font-style="italic"')]
-    b += [tick(X+j*W+W/2-2, Y+i*H+H/2+2, .95) for j in range(4) if T[i][j]]
-    if not T[i][i]: b.append(tick(X+i*W+W/2-2, Y+4*H+14+H/2+2, .95))
-b += [text(X-28, Y+4*H+50, 'R', 24, RED, extra='font-style="italic"'), text(X+4*W+W/2, Y-16, 'R', 24, RED, extra='font-style="italic"'), text(X+4*W+W/2, Y+4*H+52, '?', 34, RED)]
-save('4-diagonal.svg', 760, Y+5*H+42, b, 'A table with the rows and columns A, B, C, D and R and ticks in it. The four places on the diagonal are yellow. The last row has a tick exactly where the diagonal has none. In the corner, where the row R and the column R meet, there is a question mark')
-
-# ---- 5: the house is empty
-b = ['<rect width="760" height="430" fill="#6b6a8c"/><path d="M0 262 Q380 226 760 262 V346 H0 Z" fill="#a97f86"/><path d="M0 306 Q380 282 760 306 V346 H0 Z" fill="#d79a72"/><rect y="346" width="760" height="84" fill="#5a5c49"/>', *(f'<circle cx="{x}" cy="{y}" r="1.8" fill="{PAPER}"/>' for x, y in ((36, 60), (400, 150), (560, 140), (706, 120)))]
-b += [f'<path d="M84 84 L214 24 L344 84 V360 H84 Z" fill="#b9a27a" stroke="{INK}" stroke-width="2.6"/>', *(f'<rect x="{x}" y="{y}" width="26" height="26" fill="#27324a" stroke="{INK}" stroke-width="1.6"/>' for x, y in ((104, 94), (154, 94), (248, 94), (298, 94), (102, 150), (102, 206), (300, 150), (300, 206), (300, 262))), f'<g transform="translate(-66 0)">{front(280, 360)}{plate(230, 166, 100, 34, [(24, 14, 8), (28,)])}{plate(222, 206, 116, 58, [(26, 34), (12, 36)], "#fbe6a2")}</g>']
-b += [f'<circle cx="214" cy="216" r="96" fill="{LIT}" opacity=".13"/>', f'<path d="M0 382 H760" stroke="{INK}" stroke-width="0"/>', f'<path d="M348 366 H760 M348 374 H760" stroke="{INK}" stroke-width="3"/>', coach(380, 372, 210, .92), coach(584, 372, 210, .92)]
-b += ['', person('edmund', 72, 398, 1.12, 1), f'<rect x="32" y="376" width="84" height="42" rx="3" fill="#7a4a2a" stroke="{INK}" stroke-width="2"/>']
-b += [f'<g transform="rotate(-3 590 52)"><rect x="438" y="26" width="306" height="54" rx="4" fill="#9cc49a" stroke="{INK}" stroke-width="2"/>', *(f'<circle cx="{462+i*23.4:.1f}" cy="53" r="8.4" fill="{"#27324a" if i < 4 else "none"}" stroke="{INK}" stroke-width="1.6" {"" if i < 4 else "stroke-dasharray=" + chr(34) + "3 3" + chr(34)}/>' for i in range(12)), '</g>']
-save('5-empty.svg', 760, 430, b, 'Evening. A tall house with dark windows; two signs hang on its front door, and in front of it a man with a moustache sits on a flat case and looks at them. On the right a green train with lit windows drives away, and above it there is a long green ticket with twelve places, four of them punched')
-
-# ---- the play, standing still
-b = ['<rect width="420" height="236" fill="#e9e2d0"/>']
-P = ((1, 0, 1, 0), (0, 0, 1, 1), (1, 1, 0, 0), (0, 1, 0, 1))
-for i in range(5):
-    y = 30+i*37+(8 if i == 4 else 0)
-    for j in range(5):
-        b.append(f'<rect x="{96+j*54}" y="{y}" width="54" height="37" fill="{"#f3cdbb" if i == j == 4 else "#fbe6a2" if i == j else "#fffdf7"}" stroke="{INK}" stroke-width="1.4"/>')
-        if i < 4 and j < 4 and P[i][j]: b.append(tick(121+j*54, y+20, .75))
-    b += [text(78, y+26, 'ABCDL'[i], 19, RED if i == 4 else INK), text(123+i*54, 22, 'ABCDL'[i], 19, RED if i == 4 else INK)]
-b.append(text(339, 214, '?', 28, RED))
-save('play-still.svg', 420, 236, b, 'A small table with the lists A, B, C, D and L in rows and columns; ticks stand in the first four rows, the row L is still empty, and in its last place there is a question mark')
+if __name__ == '__main__':
+    both(draw, TEXT)

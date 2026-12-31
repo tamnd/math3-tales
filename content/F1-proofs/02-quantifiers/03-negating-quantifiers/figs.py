@@ -1,127 +1,204 @@
-"""The pictures of F1 2.3. The locks and the walk of the pedlar are the ones of sums.py."""
-from kit import GOLD, INK, PAPER, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of F1 2.3: one bent key, four hooks, planks in a row and side by side, the box of found keys, the Mondays, the walk of "not", and what lies on what."""
+import runpy
+from pathlib import Path
 
-SKY, ROAD, STONE, LIT = '#e4ecef', '#cbbfa6', '#8d8a82', '#ffd36b'
-WALLS = ['#e9cfae', '#d9b7a0', '#cfd5c0', '#e6d9b8', '#c9c4d4']
-DOORS = ['#7a4a2b', '#2f6b5e', '#8f2f3f', '#35557a', '#a8742e', '#5a4a72']
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import BAG, FOUND, HOOKS
 
-
-def door(x, y, w, h, c, s=None, lit=False):
-    """A door on hinges; (x, y) is the left end of its sill."""
-    g = f'<rect x="{x-3}" y="{y-h-3}" width="{w+6}" height="{h+3}" fill="{PAPER}" stroke="{INK}"/><rect x="{x}" y="{y-h}" width="{w}" height="{h}" fill="{LIT if lit else c}" stroke="{INK}"/>'
-    g += ''.join(f'<rect x="{x-2}" y="{y-h*k-3:.1f}" width="6" height="6" fill="{INK}"/>' for k in (.82, .2))+f'<circle cx="{x+w-6}" cy="{y-h*.45:.1f}" r="2.6" fill="{GOLD}" stroke="{INK}" stroke-width=".6"/>'
-    return g+(text(x+w/2, y-h*.62, s, 14 if w < 40 else 17 if len(s) > 2 else 20, INK if lit else PAPER) if s is not None else '')
-
-
-def paper(x, y, turn=0):
-    """A signed paper with lines of writing."""
-    g = f'<g transform="translate({x} {y}) rotate({turn})"><rect x="-15" y="-20" width="30" height="40" fill="#fff" stroke="{INK}"/>'
-    return g+''.join(line(-10, k, 10 if k < 6 else 2, k, '#8a8678', 1.6) for k in (-12, -5, 2, 9))+'<path d="M-9 15 q4 -5 7 0 t8 -1" fill="none" stroke="#1d4ed8" stroke-width="1.6"/></g>'
-
-
-def kennax(x, y, s=1.0, look=1, arm=None):
-    """The locksmith: a dark green dress, a leather apron, black hands and three files in the belt."""
-    g = person(('clara', dict(h=130, coat='#31564f', hair='#26211f')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">'+''.join(f'<path d="M{k} -62 l2 -18" stroke="#c9cdd2" stroke-width="2.6"/><path d="M{k} -62 l-1 8" stroke="{WOOD}" stroke-width="4"/>' for k in (-9, -4, 1))+f'<path d="M-15 -60 L15 -60" stroke="{INK}" stroke-width="3"/></g>'
-
-
-def mayor(x, y, s=1.0, look=1, arm=None, lean=7):
-    """The mayor: a wine red coat, a chain, and a pocket full of keys that pulls to one side."""
-    g = person(('abel', dict(h=132, coat='#8f2f3f', hair='#7d5a3c')), 0, 0, 1, 1, arm)
-    g += f'<path d="M-9 -94 Q1 -66 11 -94" fill="none" stroke="{GOLD}" stroke-width="3.4"/><circle cx="1" cy="-78" r="5" fill="{GOLD}" stroke="{INK}" stroke-width=".8"/>'
-    if lean: g += f'<path d="M-26 -46 L-10 -46 L-7 -16 C-10 -8 -25 -8 -28 -16 Z" fill="#6f2230" stroke="{INK}"/>'+''.join(f'<path d="M{k} -46 v-7" stroke="{GOLD}" stroke-width="2.4"/><circle cx="{k}" cy="-56" r="3.4" fill="none" stroke="{GOLD}" stroke-width="2"/>' for k in (-24, -18, -12))
-    return f'<g transform="translate({x} {y}) scale({s*look} {s}) rotate({-lean})">{g}</g>'
-
-
-def vernaxa(x, y, s=1.0, look=1, arm=None):
-    """The guard of the train: short, a long green coat, a cap and a whistle."""
-    g = person(('officer', dict(h=108, coat='#2f6b3e', hair='#8a4a2b')), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M3 -74 Q9 -60 12 -52" fill="none" stroke="{PAPER}" stroke-width="1.4"/><rect x="9" y="-54" width="9" height="6" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width=".7"/></g>'
-
-
-def key(x, y, teeth, s=1.0, turn=0, c=GOLD):
-    """A key that lies with its ring at (x, y); the three teeth have heights from 1 to 5."""
-    g = f'<circle cx="0" cy="0" r="9" fill="none" stroke="{INK}" stroke-width="7"/><circle cx="0" cy="0" r="9" fill="none" stroke="{c}" stroke-width="4.6"/><rect x="11" y="-3" width="52" height="6" fill="{c}" stroke="{INK}" stroke-width="1.2"/>'
-    g += ''.join(f'<rect x="{31+i*11}" y="2" width="8" height="{2+h*3.4:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.2"/>' for i, h in enumerate(teeth))
-    return f'<g transform="translate({x} {y}) rotate({turn}) scale({s})">{g}</g>'
-
-
-def bucket(x, y, s=1.0):
-    """A bucket full of keys; (x, y) is the middle of its base."""
-    g = ''.join(key(a, -34+b, t, .5, r) for a, b, t, r in ((-12, 0, (2, 4, 1), -70), (0, -4, (3, 1, 5), -95), (11, 0, (5, 2, 2), -110), (-4, 2, (1, 3, 4), -50), (6, 2, (4, 4, 2), -130)))
-    g += f'<path d="M-22 -36 L22 -36 L16 0 L-16 0 Z" fill="#8f979c" stroke="{INK}" stroke-width="1.4"/><path d="M-20 -26 H20 M-17 -8 H17" stroke="#6d757a" stroke-width="2"/><path d="M-21 -34 C-18 -70 18 -70 21 -34" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+STREET = runpy.run_path(str(Path(__file__).parents[1] / 'street.py'))
+door, key, planks, slip, BRASS = (STREET[k] for k in ('door', 'key', 'planks', 'slip', 'BRASS'))
+TEXT = {
+    'en': dict(
+        sign='All my keys turn', pencil='All?', bent='one bent key: the sign is false', rest='22 more: nothing changes',
+        turn='turn', all_='All turn', none='None turns', one='One or more do not', yes='true', no='false',
+        and_='"and": one gap is enough', or_='"or": each one must be broken',
+        minute='minute', hope='still hope', done='it is false', bag='15 found keys at door 5',
+        monday='cut on a Monday', other='cut on another day', turns='turns', bad='does not turn', counter='counterexample', silent='the sentence does not speak about it', good='as promised',
+        walk=[[('not', 0), ('for all x', 1), ('P(x)', 2)], [('there is x', 1), ('not', 0), ('P(x)', 2)], [('not', 0), ('there is x', 1), ('P(x)', 2)], [('for all x', 1), ('not', 0), ('P(x)', 2)]], same='the same as',
+        planks=[[(20, 220, 'A counterexample', 'one is enough'), (240, 220, 'The condition stays', '"if" becomes "and"'), (460, 220, 'No largest number', 'each m has m + 1')],
+                [(20, 330, 'Not "for all"', 'there is one that does not'), (350, 330, 'Not "there is"', 'for all: it does not')],
+                [(20, 330, '"All" is a long "and"', '"there is" is a long "or"'), (350, 330, 'De Morgan, Chapter 1', '"and" and "or" change places')]],
+        titles=['The sign All my keys turn with a word in pencil under it. Below it one bent key in a ring, and beside it 22 small grey keys',
+                'Four hooks with three keys each. On them 3, 2, 1 and 0 keys turn. Under each hook stands which of three sentences is true',
+                'At the top a path of three planks in a row, and the middle one is broken. Below, three planks side by side over a stream, two are broken and one is left',
+                'A door with the number 5 and 15 cells, one for each found key. The first 14 failures leave hope. The last one decides',
+                'A table with four fields: cut on a Monday or not, turns or not. Only the field Monday and does not turn is marked as a counterexample',
+                'Two lines of boxes. Not, for all x, P of x becomes there is x, not, P of x. Not, there is x, P of x becomes for all x, not, P of x',
+                'Planks: the long and and the long or beside the rules of De Morgan at the bottom, then the two rules for not, on top counterexample, condition and no largest number']),
+    'vi': dict(
+        sign='Mọi chìa khóa của tôi đều mở được', pencil='Chiếc nào cũng thế ạ?', bent='một chìa cong: câu trên biển sai', rest='thêm 22 chiếc: chẳng đổi gì',
+        turn='mở được', all_='Chiếc nào cũng mở', none='Không chiếc nào mở', one='Có chiếc không mở', yes='đúng', no='sai',
+        and_='"và": hỏng một tấm là tắc', or_='"hoặc": hỏng hết mới tắc',
+        minute='phút', hope='vẫn còn hy vọng', done='giờ mới biết là sai', bag='15 chiếc chìa nhặt được, thử ở cửa số 5',
+        monday='cắt vào thứ Hai', other='cắt vào ngày khác', turns='mở được', bad='không mở được', counter='phản ví dụ', silent='câu kia không nói về loại này', good='đúng như lời hứa',
+        walk=[[('không', 0), ('với mọi x', 1), ('P(x)', 2)], [('tồn tại x', 1), ('không', 0), ('P(x)', 2)], [('không', 0), ('tồn tại x', 1), ('P(x)', 2)], [('với mọi x', 1), ('không', 0), ('P(x)', 2)]], same='tương đương',
+        planks=[[(20, 220, 'Phản ví dụ', 'một là đủ'), (240, 220, 'Điều kiện giữ nguyên', '"nếu" thành "và"'), (460, 220, 'Không có số lớn nhất', 'mỗi m đều có m + 1')],
+                [(20, 330, 'Không phải "với mọi"', 'có một cái làm câu sai'), (350, 330, 'Không "tồn tại"', 'cái nào cũng làm câu sai')],
+                [(20, 330, '"Mọi" là chữ "và" kéo dài', '"có một" là chữ "hoặc" kéo dài'), (350, 330, 'De Morgan, Chương 1', '"và" với "hoặc" đổi chỗ')]],
+        titles=['Biển hiệu Mọi chìa khóa của tôi đều mở được, bên dưới có dòng bút chì. Phía dưới là một chiếc chìa cong được khoanh lại và 22 chiếc chìa nhỏ màu xám',
+                'Bốn cái móc, mỗi móc ba chiếc chìa. Số chìa mở được lần lượt là 3, 2, 1 và 0. Dưới mỗi móc ghi câu nào trong ba câu là đúng',
+                'Phía trên là lối đi qua ba tấm ván nối nhau, tấm giữa đã gãy. Phía dưới là ba tấm ván cạnh nhau bắc qua suối, hai tấm gãy và một tấm còn lành',
+                'Cánh cửa số 5 và 15 ô, mỗi ô một chiếc chìa nhặt được. Mười bốn ô đầu hỏng vẫn còn hy vọng. Ô cuối quyết định',
+                'Bảng bốn ô: cắt vào thứ Hai hay ngày khác, mở được hay không. Chỉ ô thứ Hai và không mở được là phản ví dụ',
+                'Hai dòng ô chữ. Không, với mọi x, P của x thành tồn tại x, không, P của x. Không, tồn tại x, P của x thành với mọi x, không, P của x',
+                'Những tấm ván: chữ và kéo dài, chữ hoặc kéo dài và quy tắc De Morgan ở dưới, rồi hai quy tắc cho chữ không, trên cùng là phản ví dụ, điều kiện và không có số lớn nhất']),
+}
 
 
-def pedlar(x, y, s=1.0, look=1, arm=None, bag=True):
-    """The key pedlar: a mustard yellow coat, a hat with a feather and a bag that is larger than he is."""
-    g = ''
-    if bag: g += '<path d="M-16 -104 C-66 -112 -78 -20 -44 -14 C-20 -10 -8 -30 -10 -90 Z" fill="#7d6a4a" stroke="#3b3a36"/><path d="M-60 -70 q20 10 44 2" fill="none" stroke="#5f4f36" stroke-width="3"/>'
-    g += person(('dealer', dict(h=128, coat='#b5862f', hair='#4a3a2a')), 0, 0, 1, 1, arm)
-    g += '<path d="M-19 -121 Q0 -130 20 -119 L18 -115 Q0 -124 -18 -116 Z" fill="#5a3a3f" stroke="#3b3a36"/><path d="M-13 -121 C-12 -140 12 -140 13 -121 Z" fill="#5a3a3f" stroke="#3b3a36"/><path d="M-9 -128 C-24 -136 -26 -150 -20 -156 C-12 -146 -8 -138 -7 -128 Z" fill="#4d7c5a" stroke="#3b3a36"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+def bent(s, x, y, colour=ORANGE, k=1.0):
+    """The key from the sardine tin: its shaft goes up in a bow."""
+    s.ring(x, y, 15 * k, colour=colour, width=6 * k, dash='')
+    s.path(f'M{x + 15 * k} {y}c{34 * k} 2 {34 * k} {4 * k} {52 * k} {-22 * k}c{12 * k} {-18 * k} {30 * k} {-14 * k} {32 * k} {2 * k}', stroke=colour, width=8 * k)
+    s.path(f'M{x + 62 * k} {y - 14 * k}l{14 * k} {10 * k}M{x + 74 * k} {y - 30 * k}l{12 * k} {9 * k}', stroke=colour, width=8 * k)
 
 
-def bag(x, y, s=1.0): return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 -92 C-62 -96 -70 -8 -38 -4 C-10 0 0 -20 -4 -80 Z" fill="#7d6a4a" stroke="{INK}"/><path d="M-54 -58 q20 10 44 2" fill="none" stroke="#5f4f36" stroke-width="3"/></g>'
+def small(s, x, y, good, k=.62):
+    """A hanging key: a straight one turns, and one with a bend does not."""
+    colour = BRASS if good else GREY
+    s.ring(x, y, 11, colour=colour, width=4.5, dash='')
+    if good:
+        s.line(x, y + 11, x, y + 72, colour, 6)
+        for d in (46, 58, 70):
+            s.line(x, y + d, x + 13, y + d, colour, 5)
+    else:
+        s.path(f'M{x} {y + 11}v24l-13 12l15 10l-8 14', stroke=colour, width=6)
+        s.line(x - 6, y + 70, x + 8, y + 74, colour, 5)
 
 
-BAD = [6, 8, 10, 12, 14, 21, 24, 27, 38, 41, 44, 46, 49, 51, 55]
-SHOWN = [1, 2, 3, 4, 5, 7, 9, 11, 13, 15, 16, 17, 18, 19, 20, 22, 23, 25, 26]
-
-# ---- 1: Monday evening
-b = ['<rect width="760" height="390" fill="#34425e"/>', '<circle cx="90" cy="60" r="22" fill="#f6ecc9"/>', *(f'<circle cx="{x}" cy="{y}" r="1.6" fill="#f6ecc9"/>' for x, y in ((160, 40), (230, 78), (300, 30), (420, 56), (520, 24), (30, 120))), '<path d="M0 300 H760 V390 H0 Z" fill="#7d745f"/>']
-b += [f'<rect x="452" y="74" width="308" height="228" fill="#b99a86" stroke="{INK}"/><path d="M440 74 L606 12 L772 74 Z" fill="#8a4030" stroke="{INK}"/>', door(560, 286, 74, 150, '#8f2f3f', '19'), *(f'<rect x="{x}" y="138" width="48" height="58" fill="{LIT}" stroke="{INK}" stroke-width="2"/>'+line(x+24, 138, x+24, 196, INK, 2)+line(x, 167, x+48, 167, INK, 2) for x in (482, 672)), f'<path d="M540 286 H654 V296 H670 V308 H524 V296 H540 Z" fill="{STONE}" stroke="{INK}"/>']
-b += [f'<rect x="0" y="120" width="236" height="182" fill="#8d8f9b" stroke="{INK}"/><path d="M-10 120 L118 72 L246 120 Z" fill="#6f3a30" stroke="{INK}"/>', door(24, 302, 54, 112, DOORS[1], '6'), door(100, 302, 54, 112, DOORS[3], '7'), door(176, 302, 54, 112, DOORS[5], '8')]
-b += ['<circle cx="352" cy="118" r="80" fill="#6d6748" opacity=".5"/><circle cx="352" cy="118" r="48" fill="#a08c4c" opacity=".6"/>', line(352, 372, 352, 132, '#26211f', 6), f'<path d="M338 134 L342 100 H362 L366 134 Z" fill="{LIT}" stroke="{INK}" stroke-width="2"/><path d="M336 100 L352 86 L368 100 Z" fill="#26211f"/>']
-b += [mayor(540, 368, 1.22, -1, 4), pedlar(424, 370, 1.24, 1, 0), '<path d="M456 262 h50 l-6 40 l-12 -8 l-14 10 l-12 -8 Z" fill="#5a3a7a" stroke="#3b3a36"/>', key(462, 256, (2, 3, 4), .7)]
-b += [person('oliver', 268, 374, 1.25, 1, 42), person('alice', 206, 376, 1.22, 1, 12), person('abel', 146, 376, 1.12, 1), kennax(662, 372, 1.18, -1, -70), bucket(706, 374, .95), cat(312, 380, .8)]
-save('1-pedlar.svg', 760, 390, b, 'Evening in the street; under a lamp stands a man with a feather in his hat and a large bag on his back, and he holds out a golden key on a purple cloth to the mayor; Oliver throws up his arm and Alice reaches for his sleeve; the locksmith stands beside her bucket and looks on')
+def cross(s, x, y, r=8, colour=ORANGE, width=3.5):
+    s.line(x - r, y - r, x + r, y + r, colour, width)
+    s.line(x - r, y + r, x + r, y - r, colour, width)
 
 
-# ---- 2: the walk: odd numbers above, even numbers below, as in a street
-def spot(d): return 44+((d-1)//2)*54, 116 if d % 2 else 262
+def row(t):
+    s = Sheet(700, 268)
+    s.rect(130, 10, 440, 56, '#3d3a45', INK, 2, r=6)
+    s.text(350, 46, t['sign'], '#f1cf6b', size=20, bold=True)
+    s.text(568, 90, t['pencil'], GREY, at='end', italic=True, size=17)
+    s.rect(24, 112, 134, 84, '#fbeee2', ORANGE, 3, r=12)
+    bent(s, 52, 168)
+    s.text(24, 232, t['bent'], at='start', bold=True)
+    for i in range(BAG - 1):
+        x, y = 196 + i % 11 * 45, 124 + i // 11 * 42
+        s.ring(x, y, 7, colour='#b5b5b5', width=3, dash='')
+        s.line(x + 7, y, x + 30, y, '#b5b5b5', 4)
+        s.line(x + 26, y, x + 26, y + 9, '#b5b5b5', 4)
+        s.line(x + 19, y, x + 19, y + 7, '#b5b5b5', 4)
+    s.text(676, 232, t['rest'], at='end')
+    return s
 
 
-b = [f'<rect width="740" height="300" fill="{ROAD}"/>', f'<rect y="18" width="740" height="104" fill="{WALLS[0]}"/><rect y="186" width="740" height="82" fill="#a9a7b8"/>', line(0, 121, 740, 121, STONE, 5), line(0, 267, 740, 267, STONE, 5)]
-for d in range(1, 27):
-    x, y = spot(d)
-    b.append(door(x-16, y, 32, 66, '#5a5f6b' if d not in SHOWN else GOLD, str(d), d in SHOWN))
-path = [(spot(d)[0], 138 if d % 2 else 172) for d in SHOWN]
-b += ['<path d="M'+' L'.join(f'{x} {y}' for x, y in path)+'" fill="none" stroke="#c2410c" stroke-width="3.6" stroke-dasharray="1 8" stroke-linecap="round"/>', arrow(path[-1][0]-3, 172, path[-1][0]+28, 172, '#c2410c', 3, 13)]
-b.append(f'<ellipse cx="{spot(12)[0]}" cy="230" rx="27" ry="42" fill="none" stroke="#c2410c" stroke-width="3" stroke-dasharray="7 6"/>')
-save('2-walk.svg', 740, 300, b, 'A street from above and from the front: the doors 1 to 25 with odd numbers on one side and 2 to 26 with even numbers on the other; nineteen of them are bright and a dotted path joins them; the doors 6, 8, 10, 12, 14, 21 and 24 are dark, and a ring of dashes is around number 12')
+def hooks(t):
+    s = Sheet(700, 300)
+    for i, good in enumerate(HOOKS):
+        x = 212 + i * 136
+        s.line(x - 46, 24, x + 46, 24, INK, 5)
+        for j in range(3):
+            small(s, x - 34 + j * 34, 42, j < good)
+        s.text(x, 150, f'{good} {t["turn"]}', bold=True, size=15)
+        for r, on in enumerate((good == 3, good == 0, good < 3)):
+            y = 170 + r * 42
+            s.rect(x - 56, y, 112, 34, (GREY, GREY, ORANGE)[r] if on else PALE, None, r=5, opacity=.55 if on else .45)
+            s.text(x, y + 23, t['yes'] if on else t['no'], bold=on, size=15)
+    for r, name in enumerate((t['all_'], t['none'], t['one'])):
+        s.text(146, 193 + r * 42, name, at='end', size=14, bold=r == 2)
+    return s
 
-# ---- 3: the same key in two locks
-b, U = [], 15
-for y0, wants, no in ((70, '2..', 7), (270, '5..', 12)):
-    b += [f'<rect x="196" y="{y0+18}" width="330" height="110" rx="6" fill="{"#dfe7d8" if no == 7 else "#eed9cf"}" stroke="{INK}" stroke-width="2"/>']
-    for i, h in enumerate((2, 3, 4)):
-        x = 250+i*88; w = wants[i]; deep = 5 if w == '.' else int(w)
-        b.append(f'<rect x="{x-20}" y="{y0+16}" width="40" height="{deep*U+4}" fill="#4c453d"/>')
-        if w == '.': b.append(f'<rect x="{x-20}" y="{y0+16}" width="40" height="{deep*U+4}" fill="none" stroke="#fffdf7" stroke-dasharray="4 4"/>')
-        ok = w == '.' or int(w) == h
-        b.append(f'<rect x="{x-16}" y="{y0+6}" width="32" height="{h*U+(12 if w == "." else 13)}" fill="{GOLD if ok else "#c2410c"}" stroke="{INK}" stroke-width="1.4"/>'+text(x, y0+32, str(h), 20, INK if ok else PAPER))
-        if w != '.': b.append(text(x, y0+deep*U+42, w, 22, '#4d7c5a' if ok else '#c2410c'))
-    b += [f'<rect x="96" y="{y0-10}" width="390" height="20" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/><circle cx="70" cy="{y0}" r="32" fill="none" stroke="{INK}" stroke-width="15"/><circle cx="70" cy="{y0}" r="32" fill="none" stroke="{GOLD}" stroke-width="12"/>']
-    b += [door(556, y0+128, 60, 130, DOORS[no % 6], str(no), no == 7)]
-    b.append(f'<path d="M640 {y0+66} l12 14 l24 -32" fill="none" stroke="#4d7c5a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>' if no == 7 else line(642, y0+50, 672, y0+80, '#c2410c', 8)+line(672, y0+50, 642, y0+80, '#c2410c', 8))
-save('3-teeth.svg', 700, 420, b, 'A key with three teeth of the heights 2, 3 and 4, two times; in lock 7 the first slot is 2 deep and the tooth fills it; in lock 12 the first slot is 5 deep, and the tooth with the height 2 hangs in the empty slot')
 
-# ---- 4: how many of the sixty
-X = lambda n: 40+n*11   # noqa: E731
-b = [f'<rect x="{X(0)-5.5}" y="84" width="{61*11}" height="30" fill="#fff" stroke="{INK}"/>']
-b += [f'<rect x="{X(n)-5}" y="85" width="10" height="28" fill="{"#c2410c" if n == 0 else "#4d7c5a" if n == 60 else "#e4c98a"}"/>' for n in range(61)]
-b += [text(X(n), 136, str(n), 16) for n in (0, 10, 20, 30, 40, 50, 60)]
-b += [arrow(X(45), 44, X(45), 80, INK, 3, 12), key(X(45)-26, 26, (2, 3, 4), .85), text(X(45)+44, 34, '45', 20)]
-b += [f'<path d="M{X(0)-5} 156 v8 H{X(59)+5} v-8" fill="none" stroke="#1d4ed8" stroke-width="3"/>', text(X(29.5), 190, '¬ ∀', 26, '#1d4ed8'), text(X(60), 54, '∀', 26, '#4d7c5a'), text(X(0), 54, '¬ ∃', 26, '#c2410c'), f'<path d="M{X(1)-5} 74 v-8 H{X(45)-14} M{X(45)+14} 66 H{X(60)+5} v8" fill="none" stroke="#8a6a1c" stroke-width="3"/>', text(X(22), 54, '∃', 26, '#8a6a1c')]
-save('4-between.svg', 740, 204, b, 'A row of 61 small boxes with the numbers 0 to 60; the box 0 is red, the box 60 is green, all the others are yellow; a key points at 45; a blue bracket goes from 0 to 59 and a brown one from 1 to 60')
+def plank(s, x, y, w, broken):
+    if not broken:
+        s.rect(x, y, w, 20, '#c79f68', INK, 1.6, r=2)
+        return
+    m = x + w / 2
+    s.poly([(x, y), (m - 16, y), (m - 24, y + 7), (m - 13, y + 12), (m - 22, y + 20), (x, y + 20)], '#c79f68', INK, 1.6)
+    s.poly([(x + w, y), (m + 14, y), (m + 22, y + 8), (m + 12, y + 13), (m + 20, y + 20), (x + w, y + 20)], '#c79f68', INK, 1.6)
+    cross(s, m, y + 10, 9)
 
-# ---- the play, standing still
-b = ['<rect width="420" height="190" fill="#e9e2d0"/>']
-for i, ok in enumerate((1, 1, 0, 1, 1)):
-    x = 128+i*36
-    b += [f'<rect x="{x-14}" y="70" width="28" height="48" rx="4" fill="{("#8f2f3f", "#8f2f3f", "#8f2f3f", "#35557a", "#35557a")[i]}" stroke="{INK}"/>', f'<path d="M{x-7} 92 l5 6 l9 -13" fill="none" stroke="#fffdf7" stroke-width="3.4"/>' if ok else line(x-6, 87, x+6, 99, PAPER, 3.4)+line(x+6, 87, x-6, 99, PAPER, 3.4)]
-for x, on in ((56, 0), (364, 1)):
-    b += [f'<circle cx="{x}" cy="78" r="46" fill="{LIT}" opacity=".45"/>' if on else '', f'<circle cx="{x}" cy="78" r="28" fill="{LIT if on else "#8d8a82"}" stroke="{INK}" stroke-width="2"/><rect x="{x-12}" y="104" width="24" height="20" fill="#5b6472" stroke="{INK}"/>', line(x-12, 111, x+12, 111, INK), line(x-12, 117, x+12, 117, INK)]
-b += [text(56, 164, '∀', 30), text(364, 164, '?', 30)]
-save('play-still.svg', 420, 190, b, 'Two lamps, and between them five small locks, three red and two blue; one lock does not open; the left lamp is off and the right lamp is on')
+
+def crossing(t):
+    s = Sheet(700, 340)
+    s.text(350, 28, t['and_'], bold=True)
+    s.rect(0, 44, 700, 74, '#dcebf5')
+    for x in (0, 218, 430, 648):
+        s.rect(x, 50, 52, 62, '#cfdcb5', INK, 1.4, r=8)
+    for i in range(3):
+        plank(s, 44 + i * 213 + (0 if i else 0), 71, 184, i == 1)
+        s.text(136 + i * 213, 66, i + 1, bold=True, size=15)
+    s.text(350, 160, t['or_'], bold=True)
+    s.rect(0, 176, 700, 154, '#dcebf5')
+    for x in (0, 560):
+        s.rect(x, 180, 140, 146, '#cfdcb5', INK, 1.4, r=8)
+    for i in range(3):
+        plank(s, 126, 194 + i * 45, 448, i < 2)
+        s.text(110, 210 + i * 45, i + 1, bold=True, size=15)
+    s.arrow(594, 294, 676, 294, INK, 3)
+    s.arrow(24, 294, 92, 294, INK, 3)
+    return s
+
+
+def bag(t):
+    s = Sheet(700, 196)
+    door(s, 24, 28, 78, 140, 5)
+    s.text(410, 34, t['bag'], bold=True)
+    for i in range(FOUND):
+        x, y = 128 + i * 37, 56
+        last = i == FOUND - 1
+        s.rect(x, y, 32, 52, '#fbeee2' if last else '#fff', ORANGE if last else GREY, 3 if last else 1.5, r=5)
+        s.text(x + 16, y + 18, i + 1, size=14, bold=last)
+        cross(s, x + 16, y + 36, 8, INK if last else GREY, 3)
+    s.path('M128 116v10h513v-10', stroke=GREY, width=2)
+    s.text(384, 146, f'{FOUND - 1}: {t["hope"]}', size=15)
+    s.arrow(662, 160, 662, 114, ORANGE, 3)
+    s.text(684, 180, f'{FOUND}: {t["done"]}', at='end', bold=True, size=15)
+    return s
+
+
+def monday(t):
+    s = Sheet(700, 250)
+    for c, head in enumerate((t['turns'], t['bad'])):
+        s.text(310 + c * 258, 28, head, bold=True)
+    for r, head in enumerate((t['monday'], t['other'])):
+        s.text(166, 92 + r * 98, head, at='end', bold=True, size=15)
+        for c in range(2):
+            hit = r == 0 and c == 1
+            x, y = 184 + c * 258, 42 + r * 98
+            s.rect(x, y, 250, 90, '#fbdcc0' if hit else '#fff' if r else '#eef4fa', ORANGE if hit else GREY, 3.5 if hit else 1.4, r=6)
+            if c:
+                bent(s, x + 66, y + 48, ORANGE if hit else GREY, .8)
+            else:
+                key(s, x + 54, y + 30, (3, 1, 2), BRASS if r == 0 else GREY, tall=5)
+            s.text(x + 125, y + 78, t['counter'] if hit else t['silent'] if r else t['good'], bold=hit, size=16 if hit else 14)
+    return s
+
+
+def walk(t):
+    s = Sheet(700, 236)
+    colours = {0: ORANGE, 1: BLUE, 2: GREY}
+    for r in range(2):
+        y = 30 + r * 112
+        for side in range(2):
+            x = 16 + side * 382
+            for word, kind in t['walk'][2 * r + side]:
+                w = {0: 70, 1: 124, 2: 74}[kind]
+                s.rect(x, y, w, 52, colours[kind], INK if kind == 0 else None, 2, r=6, opacity=.32)
+                s.text(x + w / 2, y + 32, word, bold=kind != 2)
+                x += w + 8
+        s.text(350, y + 20, t['same'], size=14)
+        s.arrow(340, y + 32, 392, y + 32, INK, 2.5)
+        s.arrow(360, y + 32, 308, y + 32, INK, 2.5)
+        s.path(f'M52 {y + 58}c30 32 {420} 32 {482} 6', stroke=ORANGE, width=2, extra='stroke-dasharray="6 5"')
+    return s
+
+
+def lies(t):
+    s = Sheet(700, 212)
+    planks(s, t['planks'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((row, hooks, crossing, bag, monday, walk, lies), t['titles'], strict=True), 1):
+        picture(t).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

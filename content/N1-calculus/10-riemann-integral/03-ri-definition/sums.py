@@ -1,39 +1,44 @@
-"""The numbers of N1 10.3: a fence for each doubt, and the numbers that fall out."""
-import runpy
+"""The numbers of tale 10.3: the price from inside and from outside, the bet, and two rows of posts put together."""
+import os
+import sys
 from fractions import Fraction as F
-from pathlib import Path
 
-_m = runpy.run_path(str(Path(__file__).parent.parent/'01-ri-area'/'sums.py'), run_name='meadow')
-inside, outside, river, posts, TRUE, PRICE = (_m[k] for k in ('inside', 'outside', 'river', 'posts', 'TRUE', 'PRICE'))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from meadow import equal, inside, outside, whole
 
-YARD = [F(5000), F(5300), F(5350), F(5330), F(5333), TRUE]          # the six numbers of the play
-
-
-def low(n):
-    """The short way of the grandmother, with n equal strips."""
-    return TRUE-F(5000, n)+F(5000, 3*n*n)
+PRICE = 3 * whole(0, 100) / 100
 
 
-def high(n):
-    return TRUE+F(5000, n)+F(5000, 3*n*n)
+def low(posts):
+    return 3 * inside(posts) / 100
 
 
-def stays(x, n):
-    return low(n) <= x <= high(n)
+def high(posts):
+    return 3 * outside(posts) / 100
 
+
+TABLE = {n: (low(equal(n)), high(equal(n))) for n in (10, 100, 1000)}
+BETS = {F(1): 301, F(1, 100): 30001, F(1, 1000): 300001}
+P, Q = equal(300), equal(301)
 
 if __name__ == '__main__':
-    for n in (1, 2, 4, 5, 10, 20, 75, 76, 100, 1000):
-        assert (low(n), high(n)) == (inside(posts(n)), outside(posts(n))) and high(n)-low(n) == F(10000, n)
-    assert [10000//n for n in (4, 5, 10, 20)] == [2500, 2000, 1000, 500]
-    assert [float(river(x)) for x in (63, 18, 36, 54, 72, 81)] == [59.69, 23.24, 32.96, 49.16, 71.84, 85.61]
-    assert (low(100), high(100), low(1000), high(1000)) == (5283.5, 5383.5, F('5328.335'), F('5338.335'))
-    assert (float(low(10000)), float(high(10000))) == (5332.83335, 5333.83335)
-    assert all(stays(5350, n) for n in (10, 100)) and not stays(5350, 1000) and round(5350-float(high(1000))) == 12
-    assert not stays(5300, 1000) and stays(5330, 1000) and not stays(5330, 10000) and stays(5333, 10000) and stays(5333.5, 10000)
-    assert (low(100)+high(100))/2 == 5333.5 and TRUE*PRICE == 160
-    assert round(float(high(75)), 2) == 5400.30 and round(float(high(76)), 2) == 5399.41 and stays(5400.2, 75)
-    first = [next(n for n in range(1, 20000) if not stays(x, n)) for x in YARD[:-1]]
-    assert first == [15, 150, 301, 1500, 15000]
-    assert all(stays(TRUE, n) for n in range(1, 2000)) and stays(TRUE, 10**9)
+    assert PRICE == 160
+    assert TABLE[10] == (F('145.5'), F('175.5')) and TABLE[100] == (F('158.505'), F('161.505'))
+    assert TABLE[1000] == (F('159.85005'), F('160.15005'))
+    for n in range(1, 80):
+        assert low(equal(n)) == 160 - F(150, n) + F(50, n * n) and high(equal(n)) == 160 + F(150, n) + F(50, n * n)
+        assert high(equal(n)) - low(equal(n)) == F(300, n)
+    assert 160 - F(150, 10 ** 4) + F(50, 10 ** 8) == F('159.9850005') and F(300, 10 ** 4) == F('0.03')
+    for named, n in BETS.items():
+        assert F(300, n) < named <= F(300, n - 1)
+    assert low([0, 20, 50, 80, 100]) == F('124.5') and high([0, 20, 50, 80, 100]) == F('202.5')
+    # two different rows, each good on one side, and all their posts together
+    assert low(P) > F('159.5') and high(P) > F('160.5') and high(Q) < F('160.5')
+    assert round(float(low(P)), 4) == 159.5006 and round(float(high(P)), 4) == 160.5006
+    R = sorted({*P, *Q})
+    assert low(P) <= low(R) <= 160 <= high(R) <= high(Q) and high(R) - low(R) < 1 and len(R) == 601
+    # the straight meadow, and the questions
+    assert 3 * 20 * 100 / 100 == 60
+    for n in range(1, 40):
+        assert F(sum(range(n)), n * n) == F(1, 2) - F(1, 2 * n) and F(sum(range(1, n + 1)), n * n) == F(1, 2) + F(1, 2 * n)
     print('ok')

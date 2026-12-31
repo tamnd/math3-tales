@@ -1,65 +1,199 @@
-"""The pictures of N1 10.1: the meadow with boards and cloths, and the same meadow with four and with ten strips."""
-from itertools import pairwise
+"""The pictures of tale 10.1: the meadow, boards and sheets, the middle that moves, the doubt, the corner in its square, the cube, a bent river, the road."""
+import os
+import sys
+from math import cos, pi, sin
 
-from kit import BLUE, GREEN, INK, PAPER, WOOD, cat, line, person, save, text
-from sums import posts, river
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from meadow import BLUE, DARK, GRASS, GREY, INK, ORANGE, RUST, WATER, Field, big, depth, flow, key
+from sheet import Sheet, both
+from sums import FOUR, ROWS
 
-GRASS, WATER, CLOTH, STRAW = '#cfdcae', '#a9cfdd', '#f4f1ea', '#cdb084'
-LEAF = '#8fb57f'
-CLERK, ULSEMM = ('bernard', dict(coat='#26365e', hair='#8d8a86', h=128)), ('clara', dict(coat='#5f7a52', hair='#e9e6de', h=112))
+TEXT = {
+    'en': dict(titles=['The meadow between the road and the river, 20 metres deep at the gate and 120 at the far end', 'Four strips with a board and a sheet in each',
+                       'The bars between boards and sheets for 4, 10, 100 and 1000 strips, with their middles', 'The depths of the boards and of the sheets side by side',
+                       'The meadow cut into a straight strip and a crooked corner in a square', 'A cube of two blocks with three plates of four, a cube of three blocks, and a cube of two blocks with three plates of nine',
+                       'A river that comes and goes, with four strips of different widths', 'The road of the tale: boards and sheets lead to one number'],
+               road='road, metres from the gate', river='the Long River', meadow='the meadow', board='board', sheet='sheet', strips='{} strips',
+               boards='boards', sheets='sheets', none='no partner', strip='straight strip: 2000 m²', corner='crooked corner', square='square, 10,000 m²',
+               plates='less: 8 and three of 4', cube='8 and the skin of 19', more='more: 8 and three of 9', parts='slices: 14 and 30 of 64',
+               flow=[('Boards inside', 'never too large'), ('Sheets outside', 'never too small'), ('The area', 'lies between them'),
+                     ('The doubt', 'as small as you like'), ('The cubes', 'one third always fits'), ('Only one number', '5333 and a third')]),
+    'vi': dict(titles=['Cánh đồng nằm giữa con đường và dòng sông, ở cổng sâu 20 mét, ở đầu kia sâu 120 mét', 'Bốn dải đất, mỗi dải có một tấm ván và một tấm vải',
+                       'Khúc nằm giữa ván và vải khi có 4, 10, 100 và 1000 dải, cùng với điểm chính giữa', 'Độ sâu của các tấm ván và của các tấm vải đặt cạnh nhau',
+                       'Cánh đồng chia thành một dải thẳng và một góc cong nằm trong hình vuông', 'Khối lập phương cạnh hai thêm ba tấm bốn viên, khối lập phương cạnh ba, và khối cạnh hai thêm ba tấm chín viên',
+                       'Con sông lúc xa lúc gần, và bốn dải rộng hẹp khác nhau', 'Đường đi của câu chuyện: ván và vải cùng dẫn đến một số'],
+               road='con đường, số mét tính từ cổng', river='sông Dài', meadow='cánh đồng', board='tấm ván', sheet='tấm vải', strips='{} dải',
+               boards='ván', sheets='vải', none='không có cặp', strip='dải thẳng: 2000 m²', corner='góc cong', square='hình vuông, 10\u2009000 m²',
+               plates='ít hơn: 8 và ba tấm 4', cube='8 và lớp vỏ 19 viên', more='nhiều hơn: 8 và ba tấm 9', parts='số lát: 14 và 30, trong 64',
+               flow=[('Ván ở trong', 'không bao giờ quá lớn'), ('Vải ở ngoài', 'không bao giờ quá bé'), ('Diện tích', 'nằm giữa hai bên'),
+                     ('Phần còn ngờ', 'bé bao nhiêu cũng được'), ('Khối lập phương', 'một phần ba luôn lọt'), ('Chỉ một số', '5333 và một phần ba')]),
+}
 
 
-def bank(X, Y, a=0, b=100, f=river):
-    return ' L'.join(f'{X(a+(b-a)*i/60):.1f} {Y(f(a+(b-a)*i/60)):.1f}' for i in range(61))
+def meadow(s, lang, t, num):
+    m = Field(s, 90, 290, 5.2, 2.1, top=132)
+    m.edge()
+    m.road()
+    m.marks(FOUR)
+    for x in FOUR:
+        px, py = m.at(x, depth(x))
+        s.line(px, py, *m.at(x, 0), RUST, 2.5)
+        s.text(px + 8, (py + 290) / 2 + 6, f'{num(float(depth(x)))} m', at='start', size=16, bold=True)
+    s.text(350, 335, t['road'], size=15)
+    s.text(230, 70, t['river'], DARK, bold=True, size=18)
+    s.text(418, 280, t['meadow'], '#4a5d23', size=16)
 
 
-def meadow(X, Y, top):
-    """Grass between the road and the river, and the river behind it."""
-    return [f'<path d="M{bank(X, Y)} L{X(100):.1f} {top} L{X(0):.1f} {top} Z" fill="{WATER}"/>', f'<path d="M{bank(X, Y)} L{X(100):.1f} {Y(0):.1f} L{X(0):.1f} {Y(0):.1f} Z" fill="{GRASS}"/>']
+def pair(s, lang, t, num):
+    m = Field(s, 60, 290, 4.6, 2.1, top=132)
+    m.boards(FOUR)
+    m.sheets(FOUR)
+    m.edge()
+    m.road()
+    m.marks(FOUR)
+    for i, a in enumerate(FOUR[:-1]):
+        x = m.at(a + 12.5, 0)[0]
+        s.text(x, m.at(0, depth(a))[1] + 20, num(float(depth(a))), RUST, size=16, bold=True)
+        s.text(x, m.at(0, depth(FOUR[i + 1]))[1] - 8, num(float(depth(FOUR[i + 1]))), DARK, size=16, bold=True)
+    key(s, 568, 60, t['board'], t['sheet'])
+    s.text(290, 335, t['road'], size=15)
 
 
-def box(X, Y, a, b, h, fill, edge, extra=''):
-    return f'<rect x="{X(a):.1f}" y="{Y(h):.1f}" width="{X(b)-X(a):.1f}" height="{Y(0)-Y(h):.1f}" fill="{fill}" stroke="{edge}" stroke-width="1.8" {extra}/>'
+def middle(s, lang, t, num):
+    x = lambda v: 165 + (float(v) - 4000) * .16
+    for i, n in enumerate((4, 10, 100, 1000)):
+        y, (low, high) = 32 + 52 * i, ROWS[n]
+        s.text(100, y + 6, t['strips'].format(n), at='end', size=16, bold=True)
+        s.rect(x(low), y - 9, x(high) - x(low), 18, GREY, opacity=.28)
+        s.rect(x(low) - 5, y - 13, 5, 26, ORANGE)
+        s.rect(x(high), y - 13, 5, 26, BLUE)
+        s.text(x(low) - 12, y + 6, big(low, lang), RUST, at='end', size=16)
+        s.text(x(high) + 12, y + 6, big(high, lang), DARK, at='start', size=16)
+        mid = x((low + high) / 2)
+        for d in (-1, 1):
+            s.line(mid - 6, y - 6 * d, mid + 6, y + 6 * d, INK, 3)
+    s.line(x(4000), 224, x(7000), 224, GREY, 1.5)
+    for v in range(4000, 7001, 500):
+        s.line(x(v), 219, x(v), 229, GREY, 1.5)
+        s.text(x(v), 248, v, GREY, size=14)
+    s.text(x(7000) + 14, 229, 'm²', GREY, at='start', size=15)
 
 
-def goat(x, y, s=1.0, look=1):
-    """The goat of Ulsemm, standing and eating; (x, y) is on the ground between its feet."""
-    b = f'<g transform="translate({x} {y}) scale({s*look} {s})" stroke="{INK}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'
-    b += ''.join(f'<path d="M{u} -24 V0" stroke-width="5"/>' for u in (-20, -12, 12, 19))+'<path d="M-28 -44 C-30 -56 20 -54 26 -48 C30 -40 26 -22 18 -21 L-20 -21 C-28 -22 -29 -36 -28 -44 Z" fill="#f7f4ec"/><path d="M-28 -46 l-7 -8" stroke-width="4"/>'
-    b += '<path d="M20 -48 L38 -66 C48 -68 56 -58 58 -48 C54 -44 48 -46 42 -48 L26 -30 Z" fill="#f7f4ec"/><path d="M42 -66 C36 -80 30 -80 24 -78 M46 -66 C44 -80 38 -84 32 -86" fill="none" stroke-width="3.4"/><path d="M36 -62 l-11 2 l9 5 Z" fill="#e3dccb"/><path d="M50 -45 l1 11 l5 -10" fill="#f7f4ec"/>'
-    return b+f'<circle cx="47" cy="-59" r="2.2" fill="{INK}" stroke="none"/></g>'
+def partners(s, lang, t, num):
+    y0, w = 236, 70
+    for row, (name, values, first) in enumerate(((t['boards'], FOUR[:-1], 0), (t['sheets'], FOUR[1:], 1))):
+        x0 = 50 + 330 * row
+        for i, x in enumerate(values):
+            h = float(depth(x)) * 1.5
+            left = x0 + i * w
+            alone = (row == 0 and i == 0) or (row == 1 and i == 3)
+            s.rect(left, y0 - h, w - 10, h, BLUE if row else ORANGE, (DARK if row else RUST), 3 if alone else 1.2, opacity=.2 if row else .42)
+            s.text(left + (w - 10) / 2, y0 - h - 8, num(float(depth(x))), size=16, bold=alone)
+            if alone:
+                s.text(left + (w - 10) / 2 + (8 if row == 0 else 0), y0 + 48, t['none'], size=15, bold=True)
+            else:
+                s.dot(left + (w - 10) / 2, y0 + 17, INK, 12, 'abc'[i - 1 + first])
+        s.line(x0 - 8, y0, x0 + 4 * w, y0, INK, 3)
+        s.text(x0 + 2 * w - 5, y0 + 78, name, bold=True, size=18)
 
 
-if __name__ == '__main__':
-    # 1: Monday morning
-    W, H = 640, 430
-    X, Y = lambda x: 70+x*5, lambda y: 318-y*2.3                                    # noqa: E731
-    body = [f'<rect width="{W}" height="{H}" fill="#dfe8d2"/>', f'<rect y="318" width="{W}" height="40" fill="#d9cbb0"/>']+meadow(X, Y, 0)
-    body += [f'<path d="M0 0 H70 V{Y(20):.1f} H0 Z" fill="{WATER}"/><path d="M570 0 H640 V{Y(120)+6:.1f} L570 {Y(120):.1f} Z" fill="{WATER}"/>']
-    p = posts(4)
-    for a, b in pairwise(p):
-        body += [box(X, Y, a+.8, b-.8, river(b)+1.5, CLOTH, '#b8b0a0', 'fill-opacity=".72"'), box(X, Y, a+.8, b-.8, river(a)-.6, STRAW, WOOD)]
-        body += [line(X(a+.8+k), Y(1), X(a+.8+k), Y(river(a)-1.6), WOOD, 1) for k in (6, 12, 18)]
-    body += [f'<path d="M{bank(X, Y)}" fill="none" stroke="{BLUE}" stroke-width="4"/>', line(X(0), Y(0), X(0), Y(20), INK, 5), line(X(100), Y(0), X(100), Y(120), INK, 5), line(X(0), Y(0), X(100), Y(0), INK, 3)]
-    body += [text(X(0)-10, Y(10)+7, '20 m', 20, INK, 'end'), text(X(100)+34, Y(62), '120', 20), text(X(100)+34, Y(62)+22, 'm', 20), text(330, 346, '100 m', 20)]
-    body += [person(CLERK, 128, 418, .92, 1, 40), person('oliver', 236, 420, .92, 1), person('alice', 384, 420, .92, 1, 62), person('abel', 446, 420, .88, -1), person(ULSEMM, 582, 420, .96, -1, 40), cat(316, 414, .7), goat(494, 306, .8, 1)]
-    save('1-meadow.svg', W, H, body, 'A meadow seen from above between a road and a river that swings away. Four wide boards lie in it and stop before the water, and four pale cloths go on into the river. The clerk, Oliver, Alice, the professor and an old woman stand on the road, and a goat stands in the meadow')
+def corner(s, lang, t, num):
+    k, x0, y0 = 2.9, 110, 372
+    m = Field(s, x0, y0, k, k, top=120)
+    s.rect(x0, y0 - 20 * k, 100 * k, 20 * k, '#b7cf95')
+    m.edge()
+    m.road()
+    s.path(f'M{x0} {y0 - 20 * k}V{y0 - 120 * k}H{x0 + 100 * k}V{y0 - 20 * k}Z', stroke=RUST, width=2.5, extra='stroke-dasharray="7 5"')
+    s.size(x0 - 14, y0, x0 - 14, y0 - 20 * k)
+    s.text(x0 - 26, y0 - 10 * k + 5, '20 m', at='end', size=16)
+    s.size(x0 - 14, y0 - 20 * k, x0 - 14, y0 - 120 * k)
+    s.text(x0 - 26, y0 - 70 * k + 5, '100 m', at='end', size=16)
+    s.size(x0, y0 + 14, x0 + 100 * k, y0 + 14, '100 m')
+    s.text(x0 + 140, y0 - 24, t['strip'], size=16)
+    s.text(x0 + 220, y0 - 82, t['corner'], size=16, bold=True)
+    s.text(x0 + 18, y0 - 310, t['square'], at='start', size=16)
+    # the right half: the corner alone, in four strips, counted in parts of the square
+    x1, y1, u = 440, 330, 232
+    s.rect(x1, y1 - u, u, u, WATER)
+    s.poly([(x1, y1), *[(x1 + u * i / 60, y1 - u * (i / 60) ** 2) for i in range(61)], (x1 + u, y1)], fill=GRASS)
+    s.curve([(x1 + u * i / 60, y1 - u * (i / 60) ** 2) for i in range(61)], DARK, 2.5)
+    for k in range(1, 16):
+        s.line(x1, y1 - u * k / 16, x1 + u, y1 - u * k / 16, '#c9d2d9', .7)
+    for i in range(4):
+        low, high = u * i * i / 16, u * (i + 1) ** 2 / 16
+        s.rect(x1 + i * u / 4, y1 - low, u / 4, low, ORANGE, RUST, 1.5, opacity=.42)
+        s.path(f'M{x1 + i * u / 4} {y1}V{y1 - high}h{u / 4}V{y1}', stroke=BLUE, width=2, extra='stroke-dasharray="6 4"', fill=BLUE, opacity=.1)
+        s.text(x1 + (i + .5) * u / 4, y1 - low + (18 if i != 1 else -1), i * i, RUST, bold=True, size=17)
+        s.text(x1 + (i + .5) * u / 4, y1 - high - 8, (i + 1) ** 2, DARK, bold=True, size=17)
+    s.rect(x1, y1 - u, u, u, 'none', RUST, 2.5)
+    s.text(x1 + u / 2, y1 + 44, t['parts'], size=17, bold=True)
 
-    # 2: four strips and ten strips
-    W, H = 640, 330
-    body = []
-    for n, x0 in ((4, 34), (10, 344)):
-        X, Y = lambda x, x0=x0: x0+x*2.62, lambda y: 268-y*1.95                     # noqa: E731
-        p = posts(n)
-        body += [box(X, Y, a, b, river(b), '#bfd0f4', BLUE) for a, b in pairwise(p)]+[box(X, Y, a, b, river(a), LEAF, GREEN) for a, b in pairwise(p)]
-        body += [f'<path d="M{bank(X, Y)}" fill="none" stroke="{INK}" stroke-width="4"/>', line(X(0), Y(0), X(100), Y(0), INK, 3)]
-        body += [text(X(50), 294, {4: '4,187.5 to 6,687.5', 10: '4,850 to 5,850'}[n].replace(',', '\u2009'), 21), text(X(0)+4, 40, f'{n}', 30, INK, 'start')]
-    save('2-strips.svg', W, H, body, 'The meadow twice, on the left with four strips and on the right with ten. Green boxes lie under the curve and blue boxes reach above it. With ten strips the blue rest is much smaller')
 
-    # the play without a program
-    W, H = 420, 240
-    X, Y = lambda x: 40+x*3.4, lambda y: 214-y*1.6                                  # noqa: E731
-    p = posts(5)
-    body = meadow(X, Y, 8)+[box(X, Y, a, b, river(b), CLOTH, BLUE, 'fill-opacity=".6"') for a, b in list(pairwise(p))[:3]]+[box(X, Y, a, b, river(a), STRAW, WOOD) for a, b in pairwise(p)]
-    body += [f'<path d="M{bank(X, Y)}" fill="none" stroke="{INK}" stroke-width="3.6"/>', line(X(0), Y(0), X(100), Y(0), INK, 3)]+[f'<circle cx="{X((a+b)/2):.1f}" cy="{Y(river(a)):.1f}" r="7" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>' for a, b in pairwise(p)]
-    save('play-still.svg', W, H, body, 'The meadow with five strips. A board lies in each, and three of them already have a cloth')
+def block(s, x, y, a, tone):
+    """One block of the isometric drawing with its front corner at (x, y)."""
+    c, h = a * cos(pi / 6), a * sin(pi / 6)
+    top, left, right = tone
+    s.poly([(x, y - a), (x + c, y - a - h), (x, y - a - 2 * h), (x - c, y - a - h)], top, INK, 1)
+    s.poly([(x, y), (x, y - a), (x - c, y - a - h), (x - c, y - h)], left, INK, 1)
+    s.poly([(x, y), (x, y - a), (x + c, y - a - h), (x + c, y - h)], right, INK, 1)
+
+
+def stack(s, x, y, a, cells, tone):
+    """Blocks at the cells (i, j, k), i to the left back, j to the right back, k up. The far ones come first."""
+    c, h = a * cos(pi / 6), a * sin(pi / 6)
+    for i, j, k in sorted(cells, key=lambda q: (-q[0] - q[1], q[2])):
+        block(s, x + (j - i) * c, y - (i + j) * h - k * a, a, tone)
+
+
+WOOD, SKIN = ('#f0dfc0', '#d9bd8b', '#c7a669'), ('#cfe0f2', '#9dbfe3', '#7ba6d4')
+
+
+def cubes(s, lang, t, num):
+    a, two = 27, range(2)
+    for x, side, g, words in ((116, two, .55, t['plates']), (584, range(-1, 2), .75, t['more'])):
+        y = 200
+        stack(s, x, y, a, [(i, j, k) for i in two for j in two for k in two], WOOD)
+        up = [k + (side[0] < 0) for k in side]
+        stack(s, x, y, a, [(i, j, 2 + g) for i in side for j in side], SKIN)
+        stack(s, x, y, a, [(i, -1 - g, k) for i in side for k in up], SKIN)
+        stack(s, x, y, a, [(-1 - g, j, k) for j in side for k in up], SKIN)
+        s.text(x, 292, words, bold=True, size=16)
+    three = range(-1, 2)
+    stack(s, 350, 200, a, [(i, j, k + 1) for i in three for j in three for k in three], SKIN)
+    s.text(350, 292, t['cube'], bold=True, size=16)
+    for x in (232, 464):
+        s.text(x, 162, '<', bold=True, size=30)
+
+
+def shore(x):
+    return 62 + 34 * sin(2 * pi * float(x) / 78 - .35) - 9 * cos(2 * pi * float(x) / 40)
+
+
+def bent(s, lang, t, num):
+    posts = [0, 15, 60, 80, 100]
+    m = Field(s, 60, 280, 4.6, 2.1, f=shore, top=122)
+    ends = [[shore(a + (b - a) * k / 400) for k in range(401)] for a, b in zip(posts, posts[1:], strict=False)]
+    m.boards(posts, [min(e) for e in ends])
+    m.sheets(posts, [max(e) for e in ends])
+    m.edge()
+    m.road()
+    m.marks(posts)
+    key(s, 568, 60, t['board'], t['sheet'])
+    s.text(290, 325, t['road'], size=15)
+
+
+def road(s, lang, t, num):
+    b = t['flow']
+    flow(s, {'in': (180, 14, *b[0]), 'out': (520, 14, *b[1]), 'area': (350, 116, *b[2]), 'doubt': (180, 218, *b[3]), 'cube': (520, 218, *b[4]), 'one': (350, 320, *b[5])},
+         [('in', 'area'), ('out', 'area'), ('area', 'doubt'), ('area', 'cube'), ('doubt', 'one'), ('cube', 'one')], w=210)
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((meadow, 350), (pair, 350), (middle, 260), (partners, 326), (corner, 412), (cubes, 310), (bent, 340), (road, 400))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
