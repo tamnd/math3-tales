@@ -1,232 +1,181 @@
 ---
 title: Two Curtains
+form: 2
+quote: "Do not look at the two small dials. If you have looked already, the water for hiccups stands on the left."
+by: "Notice on the big kettle, in Gessolk's hand"
 ---
 
-::: sofar
-**The story so far.** An order for the valve of the Dark Works goes through the steam as a shadow. A pin stands in a table with sixty holes, and all pins on one slat throw the same shadow. The boiler must cool until noon on Tuesday. It is Monday morning, the furnace burns straight again, and Gerdisk has come running with his cap in his hand. The steam has split. Now there are two banks of it.
+The thick curtain had gone to the wash, and it came back as a handkerchief.
+
+Gessolk the stoker held it against the lamp on Thursday morning and put it into the pocket of her apron. Until then it had hung in front of the big kettle, and it had work to do there. The kettle has three dials. The first two sit on two thin pipes, and their pointers twitch all day. The third sits on the kettle itself and stands still, and this is the number that the people at the lift ask for. Whoever watches twitching pointers for more than a minute gets hiccups. Oliver had watched for ten minutes, because he wanted to know if this was true, and it was.
+
+There were two thin curtains in the chest, each wide enough for one pipe. Gessolk hung the first in front of the first pipe. The second pointer went on twitching, and Oliver went on hiccuping.
+
+Can two thin curtains, one after the other, do the work of the thick one? And can one see afterwards that it was done in two steps?
+
+## Three numbers, two numbers, one number
+
+What the three dials show is a triple $(x,y,z)$, and all triples together are the space $V=\mathbb R^3$. Alice wrote down the dials at three moments, and beside them what is left behind the curtains.
+
+| Moment | No curtain | The first curtain | Both curtains |
+|---|---|---|---|
+| 1 | $(5,4,7)$ | $(4,7)$ | $7$ |
+| 2 | $(2,4,7)$ | $(4,7)$ | $7$ |
+| 3 | $(9,1,7)$ | $(1,7)$ | $7$ |
+
+![Figure 1. The dials at the three moments. A grey cloth is a curtain. With both curtains nothing twitches any more.](figs/01-en.svg)
+
+From moment 1 to moment 2 only the first pointer moved, and with one curtain nobody notices. At moment 3 the second pointer has moved too, and now the second curtain is needed. With both, one sees 7 and 7 and 7. The thick curtain had shown the same. Oliver watched it for ten minutes more and was cured.
+
+Let us say this with the words of Tuesday. All changes of the first dial alone are the vectors $(a,0,0)$. They form a line, and we call it $U$. The first curtain leaves the quotient $V/U$: two triples count as one if their difference lies in $U$. The coset of $(5,4,7)$ holds all triples that end in $4,7$, so $(4,7)$ is a good name for it. The size is $3-1=2$.
+
+The thick curtain hid all changes $(a,b,0)$ of the first two dials. They form a plane $W$, and the line $U$ lies in it. The quotient $V/W$ has the size $3-2=1$, and its cosets are named by one number, here 7.
+
+## What the second curtain forgets
+
+The second thin curtain does not hang in front of the bare dials. It hangs in front of what the first one has left. So it must forget a direction of $V/U$, and we have to say which.
+
+It forgets the changes of the second dial, as one sees them through the first curtain. These are the cosets $(0,b,0)+U$. We get the same cosets from all vectors $(a,b,0)$ of $W$, because the $a$ is hidden anyway. So we write $W/U$ for them: what is left of $W$ if one does not see $U$. It is a line in $V/U$, for $2-1=1$.
+
+After both curtains we have the quotient $V/U$, and in it we agree not to see $W/U$. In signs this is $(V/U)/(W/U)$. Its members are cosets of cosets, which sounds worse than it is, for each of them is one number like 7. Our claim is this:
+
+$$(V/U)/(W/U)\cong V/W$$
+
+It looks as if somebody had cancelled $U$ in a fraction. But these are no fractions, and we need a reason. The theorem of Wednesday gives it. It said: a linear map, divided by what it forgets, is a copy of what it reaches. So we look for a map from $V/U$ onto $V/W$ that forgets exactly $W/U$. We try
+
+$$v+U\;\mapsto\;v+W.$$
+
+On the kettle it sends $(4,7)$ to $7$. The rule uses one triple $v$ of the coset, so let two people test it. Alice takes $(5,4,7)$ and Oliver takes $(2,4,7)$. The difference $(3,0,0)$ lies in $U$, and $U$ is a part of $W$. So both land in the same coset of $W$. For any two triples of one coset it is the same. The rule is also linear, because one adds cosets by adding their members.
+
+What does it forget? The coset $v+W$ is the zero of $V/W$ exactly when $v$ lies in $W$, so the kernel is $W/U$. What does it reach? Everything, because each coset of $W$ has some $v$ in it. This is all that the theorem of Wednesday asks for. The result is the **third isomorphism theorem**: if $U$ lies in $W$, then first forgetting $U$ and then what is left of $W$ gives a copy of $V/W$.
+
+![Figure 2. Two ways from the three dials to one number. The way over V/U has two steps, the way below has one, and they end at the same place.](figs/02-en.svg)
+
+::: {.verse}
+**Two Thin Curtains**
+
+| The first dial danced. We hung a sheet.
+| The second danced. We hung one more.
+| The kettle hummed, the pipes gave heat,
+| The third showed seven, as before.
+|
+| One heavy curtain, two of lace,
+| Or hung the other way about:
+| The same one number keeps its place,
+| And both the dancers are left out.
 :::
 
-A second bank had come up through the floor in the night. It was thin, thinner than the old one, and it stood on this side of the chain with the numbers. Between the two there was a gap as wide as a small room.
+## When it goes wrong
 
-Oliver put a pin into the slat of four. The shadow fell on the new steam. There were no numbers there, and there was nobody behind it who could have read them. It simply stopped, like a letter that somebody has pushed under the wrong door.
+Oliver, who could speak again, asked for the rule without the words "if $U$ lies in $W$". So let the first curtain hide dial 1 as before, and let $W$ be the changes of dial 2 alone, $(0,b,0)$. Now $U$ does not lie in $W$. The quotient $V/W$ keeps dials 1 and 3. Moments 1 and 2 have the names $(5,7)$ and $(2,7)$ there. But behind the first curtain both are $(4,7)$. Whoever sees $(4,7)$ cannot say if it should become $(5,7)$ or $(2,7)$. There is no map from $V/U$ to $V/W$ with this rule. What the first step has forgotten, the second cannot bring back.
 
-They waited. There was no knock.
+## The scale that errs twice
 
-"So somebody must go into the gap," said Dunmirra, "and send it on."
+Where does one forget on purpose in two steps? The coal that comes down is weighed every hour, and the true weights of four hours are $3,4,6,9$. But somebody had left a bucket on the scale, and so it shows 2 too much. On another day the spring is tired as well and adds 1 more with each hour. Then the errors are $2,3,4,5$.
 
-On the left, where the new curtain ended, one could squeeze past along the wall. It was as hot in there as in a laundry, but one could breathe. Everybody looked at the floor.
+| What the scale shows | The steps | The steps between the steps |
+|---|---|---|
+| True: $3,4,6,9$ | $1,2,3$ | $1,1$ |
+| Bucket: $5,6,8,11$ | $1,2,3$ | $1,1$ |
+| Bucket and spring: $5,7,10,14$ | $2,3,4$ | $1,1$ |
 
-"I'll sit down in there," said Gilmirk. "I am good at sitting down."
+Here $V$ is the space of all rows of four numbers. The rows $(c,c,c,c)$ form $U$. The rows that change by the same amount each hour form $W$, and $U$ lies in $W$, because the amount can be 0. Whoever writes down only the steps has forgotten $U$, and the bucket is gone. Whoever takes the steps of the steps has forgotten $W$, and the spring is gone too. The sizes are 4, then 3, then 2.
 
-## String and a longer pin
+![Figure 3. The three rows of the table as lines of dots. The bucket shifts the whole line, the spring tilts it. The way it bends stays the same.](figs/03-en.svg)
 
-They gave him the spare table, which had sixty holes as well, and the spare lamp, which also threw its light two to the left for each row. He took a cushion. He took no paper.
+People treat long records of temperatures or prices in this way if they do not trust the zero or fear a steady drift. They pay for it. If the coal itself grows by the same amount each hour, this is forgotten along with the error.
 
-But what was he to read? A shadow without numbers is only a dark patch. For this Gerdisk did something that nobody would have believed on Saturday. He emptied his pockets. He untied thirty-seven bundles from the night before, and he knotted all of his string into a net, with meshes one step wide. They hung it in front of the new curtain. A red thread marked the nought.
+## A book, seen along its spine
 
-And because he had now given away his string, he wanted something for it.
+What can one still say of $V$ behind the first curtain? Gessolk's coal book gives a picture. Stand it upright, open it, and look at it from above, along the spine. The spine is the direction that we do not see, our $U$. From above it is one point, and each page is a line through this point.
 
-"The curtain has an *up*," he said. "The chain has only a left and a right. On the curtain a shadow can say two things at once."
+![Figure 4. Left, three pages in space, with the spine U. Right, the same pages from above. Each page has become a line through 0.](figs/04-en.svg)
 
-He took a knitting needle out of the drawer, and a brass ring that one could clamp to it, on the first notch, the second or the third. The needle went into a hole like any other pin. Now the ring stood over the table, and where it was took three numbers: to the right, to the back, and up.
+By a page we mean a whole plane through the spine, without an edge. The page $y=z$, for example, contains $(5,4,4)$, and from above this is $(4,4)$ on the line $y=z$.
 
-"The pumps get the hole," said Gerdisk, "and the furnace gets the height. The furnace only ever wants to close today. One notch up means two turns less. For once we send two orders and add nothing up. Seven stays seven, and it says so."
+| In $V$, with the spine inside | In $V/U$ |
+|---|---|
+| The spine $U$ alone | The point $0$ |
+| The page $y=z$ | The line $y=z$ |
+| The page $z=0$, our $W$ | The line $z=0$, that is $W/U$ |
+| All of $V$ | All of $V/U$ |
 
-He was as happy as a man with ink on his chin can be.
+Each line on the right comes from one page and no other. To find it, collect all vectors that one sees on this line. They form a subspace, and the spine belongs to it, since one sees the spine at $0$. A page through the spine also contains, with each vector, everything that lies above and below it along the spine. So it holds all vectors that one sees on its line, and a second page with the same line would be the same page. The reasoning does not care for sizes. For every $V$ and $U$ the subspaces of $V/U$ match the subspaces of $V$ that contain $U$. This is called the **correspondence**.
 
-At nine o'clock the pumps wanted seven open, and the furnace wanted four closed. Four is two notches. Oliver put the needle into the hole $(9,1)$, and the ring sat on the second notch. The light took it two to the left for the one row, and it left the height alone. On the net the shadow of the ring stood at seven, two up.
+A plane that does not contain the spine is lost. The planes $x=0$ and $x=y+z$ are different, but from above each of them covers everything.
 
-![Figure 1. From the right to the left: the lamp, the ring on its needle, the first curtain with the net, Gilmirk with the spare table, and the old steam with the chain. The stoker is behind it.](figs/1-two-banks.svg)
+## A ramp in the steam
 
-"Seven," said Gilmirk's voice in the steam. "Two up. I have a hole like that. Seven to the right and two back." One heard him put in a pin. One heard the spare lamp click.
+So far one subspace lay in the other. What if it does not? A ramp for the coal barrows rises from the floor of the gallery. We take new letters for new things: a place is $(x,y,z)$ with the height $z$, the ramp is the plane $U$ of all places with $z=x$, and the floor is the plane $W$ of all places with $z=0$. The steam lies in level layers, and through it one sees only how high somebody stands. So one sees the cosets of $W$, one for each height.
 
-*Tock. Tock. Tock.*
+Oliver wanted to divide the ramp by the floor and write $U/W$. This has no meaning, since the floor is not a part of the ramp. Which steps on the ramp does the steam hide? Those that lie on the ramp and keep the height, so those in both planes. They form the **intersection** $U\cap W$. Here these are the vectors $(0,y,0)$, straight across the ramp. The places $(2,1,2)$ and $(2,5,2)$ differ by $(0,4,0)$, and both have the height 2.
 
-## Three
+![Figure 5. The ramp U rises from the floor W. Each layer of steam, a coset of W, meets the ramp in one level line.](figs/05-en.svg)
 
-"What did you send?" called Gerdisk.
+Now the method of Wednesday again. The map sends a place $u$ of the ramp to its layer $u+W$. Its kernel is $U\cap W$. It reaches the layers $u+W$, and all places in these layers are sums $u+w$. The set of these sums is called $U+W$. So the image is $(U+W)/W$, and we get the **second isomorphism theorem**:
 
-"Three," said the steam.
+$$U/(U\cap W)\cong(U+W)/W$$
 
-"But I gave you a seven! A seven and a two! They arrived in perfect order!"
+In words: the level lines on the ramp match the layers that the ramp reaches. The sizes are $2-1$ on the left and $3-2$ on the right.
 
-"Yes," said the steam. "Pretty, they were. And then it was three."
+Why $U+W$ and not all of $V$? Take a chalk line on the floor in place of the ramp, all $(x,0,0)$. It lies in $W$, so $U\cap W=U$ and the left side is only $0$. The chalk line reaches one layer, the floor itself. Then $U+W=W$, and the right side is $0$ too. But $V/W$ still has a layer for each height.
 
-Gerdisk turned to the others. He was quite pale, except for the ink. "Now he has forgotten the pumps," he said. "And the furnace. You can't see in a three who wanted what."
+If the sizes are finite, the theorem gives $\dim U-\dim(U\cap W)=\dim(U+W)-\dim W$. This is the rule for the dimension of a sum from Chapter 5 of the first book.
 
-"The valve doesn't ask who wanted what," said Dunmirra. "The valve is a wheel. Three is right."
+## Three theorems, one method
 
-"It's the same lamp," said Alice. "Yours forgets *which* seven it was. There are two of them, one in the front row and one behind. And his one forgets which was the pumps and which was the furnace."
+Alice drew a table, and Gessolk nailed it up where the notice about the hiccups had been.
 
-![Figure 2. On the left the net. The shadow of the ring is at seven, two up. On the right the table of Gilmirk with the pin in the hole (7, 2), and the light takes it to three.](figs/2-net.svg)
+| Theorem | The map | It forgets | It reaches |
+|---|---|---|---|
+| First | $v\mapsto T(v)$ | $\ker T$ | $\operatorname{im}T$ |
+| Second | $u\mapsto u+W$, for $u$ in $U$ | $U\cap W$ | $(U+W)/W$ |
+| Third | $v+U\mapsto v+W$ | $W/U$ | $V/W$ |
 
-It went on like this until noon, one order in each hour, and each time there was the right number of knocks. And in the gap somebody hummed.
+Nobody has to learn three theorems. One looks for a map, asks what it forgets and what it reaches, and then the first theorem says the rest.
 
-::: verse
-| The first one forgot which seven it was.
-| The second forgot it was seven.
-| But three goes through, and three is enough
-| to keep a boiler from heaven.
-:::
+## The road so far
 
-## Two slates
+![Figure 6. From two thin curtains to one method.](figs/06-en.svg)
 
-After lunch the table began to shake. That was the pumps, which had woken up properly. The needle wobbled, and Dunmirra wanted to know which wobble did any harm and which did none.
+In the evening Gessolk had to sneeze. She pulled the handkerchief out of her apron, and three keys fell on the floor. They were for one door, she said. Behind it was a store without an end.
 
-So they tried it out. Alice moved the ring. Oliver watched the net, and Gilmirk called when something changed on the chain. The professor hung a slate beside each lamp for the result. He had written over them: *What does one not see here?*
-
-It took them a quarter of an hour. On the net one did not see it when the ring went two to the right and one back. Everything else one saw. So Oliver wrote on the first slate:
-
-*Two right, one back. That is 1 direction.*
-
-On the chain one did not see this either. And one more thing one did not see there: two to the right and one *up*. The shadow moved on the net, that was true. But Gilmirk moved his pin along the light, and his three stayed a three. Oliver wrote on the second slate:
-
-*Two right, one back. Two right, one up. That is 2 directions.*
-
-He stepped back in order to look at it. Then he did what he always does when there are two numbers in front of him.
-
-"One and two is three," he said.
-
-He looked at the ring. To the right, to the back, up.
-
-"The ring only *has* three directions," he said. "The first lamp forgets one of them. The second forgets two. Three less three is nought. Nothing gets through at all. We've been sending nothing since nine o'clock!"
-
-"But she knocks," said Alice.
-
-"Then she's guessing."
-
-They all listened to the steam. It was an awful thought, that somebody over there had guessed right four times and was perhaps getting tired of it.
-
-## Can one forget a thing twice?
-
-"I once forgot your birthday twice," said Gilmirk's voice.
-
-"That was two birthdays," said Gerdisk.
-
-Alice was not listening. She had her hand on the needle, and she pushed it two to the right and one back, and then she pulled it back again, over and over.
-
-"I'm looking for something," she said. "I want to move the ring so that it stays quiet on the net, and moves on the chain."
-
-"That should be possible," said Oliver. "Out of all the places."
-
-Is it possible? The ring may go wherever you like. The first shadow must stay where it is, and the last one must move. If you find a way, then Gilmirk is a magician. If you find none, then you also know what is wrong with Oliver's sum.
-
-::: {.play #ring-and-net}
-![](figs/play-still.svg)
-
-**The ring and the net.** Move the ring to the right, to the back and up, and watch both curtains. In the first job nobody may notice. In the second job only the net may notice, and in the third one only the chain. One of the three cannot be done, and you must say why. On paper, write three numbers for the ring, and under them the first less twice the second, and beside that the third.
-:::
-
-"It isn't possible," said Alice after a while. "It *can't* be. He doesn't see the ring. He only sees the net. If nothing moves on the net, he sits there and does nothing. He'd be sitting there anyway."
-
-"I am a man of the second row," said the steam.
-
-"So whatever the first one has forgotten, the second one hasn't got either. It can't give it back." She went to the second slate and put her finger on the upper line. "It's here again. *Two right, one back.* It's the same one, Oliver. You've counted it twice. The first lamp threw it away, and the second one only wrote down that it wasn't there."
-
-Oliver looked from the one slate to the other. Then he took the sponge, and on the second slate he wiped out the line that was already on the first.
-
-"Three," he said. "The first lamp takes one, and two are left. Then the second lamp can only take something from the two. It takes one. One is left." He counted it again on his fingers. "You can't forget a thing twice."
-
-"No," said the professor. "But one can write it down twice. That happens in the best offices."
-
-![Figure 3. Three directions start at the ring, and one of them ends at the first curtain. Two go on, and one of these ends at the second curtain. One arrives.](figs/3-three-two-one.svg)
-
-"And if I took away Gilmirk," said Oliver slowly, "and had one single lamp that forgot both things at once, both lines on this slate, then the same would come out."
-
-"Exactly the same," said Alice. "Only he wouldn't have to sweat."
-
-"Now you say it," said the steam.
-
-Gerdisk had been standing beside the slates the whole time. He read them both twice, from the top to the bottom. Then he took his pencil, and for the first time in forty years he wrote something about Gilmirk in his book that was not a complaint. He even read it aloud.
-
-"*He forgot exactly what he was meant to forget.*"
-
-In the steam the cushion creaked. For a while there was no humming.
+How large is something endless, if one can say only what is missing from it?
 
 ## The mathematical secret
 
-Let $V$ be a space, $W$ a subspace, and $U$ a smaller subspace inside $W$. You can forget all of $W$ at once. This gives $V/W$. Or you can forget $U$ first. Then you have $V/U$, and what is left of $W$ in it is $W/U$. Forget this too. The **third isomorphism theorem** says that you arrive at the same place:
+> **Third isomorphism theorem.** Let $U\subseteq W$ be subspaces of $V$. Then $W/U$ is a subspace of $V/U$, and $(V/U)/(W/U)\cong V/W$.
+>
+> **Second isomorphism theorem.** Let $U$ and $W$ be any subspaces of $V$. Then $U/(U\cap W)\cong(U+W)/W$.
+>
+> **Correspondence.** Let $U$ be a subspace of $V$. Each subspace of $V/U$ is $W/U$ for exactly one subspace $W$ of $V$ that contains $U$.
 
-$$(V/U)\,/\,(W/U)\;\cong\;V/W$$
+The sign $U\subseteq W$ means that each vector of $U$ lies in $W$, and $U=W$ is allowed. $U\cap W$ holds the vectors that lie in both, and $U+W$ holds all sums $u+w$. The three statements hold over each field and need no finite dimension.
 
-It looks like shortening a fraction, and one may remember it that way. For us $V$ is all places of the ring, with three directions. $U$ is the line of $(2,1,0)$. $W$ is the plane of $(2,1,0)$ and $(2,0,1)$, which contains the line. The sizes are
+## Alice's notebook
 
-$$(3-1)-(2-1)=1=3-2$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $W/U$ | Dial 2, seen through the first curtain | Name what the second step forgets |
+| $(V/U)/(W/U)\cong V/W$ | Two thin curtains, one thick one | Forget in steps |
+| $U\subseteq W$ | $(4,7)$ does not know the 5 | See when two steps can be one |
+| Steps of the steps | The bucket and the tired spring | Remove errors from a record |
+| Correspondence | A book, seen along its spine | Find the subspaces of a quotient |
+| $U/(U\cap W)\cong(U+W)/W$ | The ramp in the steam | Compare two subspaces |
+| One method | Map, kernel, image | Find such theorems again |
 
-Oliver had counted $3-1-2$. In his sum he took away $U$ once by itself, and once more as a part of $W$.
+## Think about it
 
-And what if neither of the two parts lies inside the other? Then they still may have something in common, and one must take care of the same mistake. If $U$ and $W$ are any two subspaces, then $U+W$ is everything that one can put together from both, and
+1. In $\mathbb R^4$ let $U$ be all $(a,b,0,0)$ and $W$ all $(0,b,c,0)$. Find $U\cap W$ and $U+W$, and the sizes of both sides of the second theorem.
+2. Let $W$ be a plane through $0$ in $\mathbb R^3$. Which subspaces does $\mathbb R^3/W$ have, and which subspaces of $\mathbb R^3$ belong to them?
+3. Take the steps of the row $3,4,6,9$ three times. What is left, how large is the space of all possible results, and how large is the space of rows that this forgets?
 
-$$(U+W)/W\;\cong\;U/(U\cap W)$$
-
-This is the **second isomorphism theorem**. It says: if $W$ is forgotten already, then $U$ only counts as far as it brings something new.
-
-## Puzzles
-
-1. The needle is in the hole $(8,1)$, and the ring sits on the first notch. Where is the shadow on the net, and how many knocks are there?
-2. A clerk forgets the last digit of 4836. A second clerk gets what is left and forgets the last digit of it. A third clerk gets 4836 and forgets the last two digits. Who has forgotten more?
-3. Two different sheets of card go through the same point in space. Each has two directions. Together they reach everything, and that is only three directions. Where did the fourth one go?
-
-::: answers
-**1.** On the net it is at $8-2=6$, one up. Gilmirk puts his pin into $(6,1)$, and there are $6-2=4$ knocks. **2.** Nobody. All of them end with 48. The two clerks have forgotten in two steps what the third one forgets in one. **3.** It was never there. The two sheets meet in a line, and this line has been counted twice: $2+2-1=3$.
+::: {.answers}
+**Answers.** 1. $U\cap W$ is all $(0,b,0,0)$, with the size 1. $U+W$ is all $(a,b,c,0)$, with the size 3. The left side has $2-1=1$ and the right side $3-2=1$. 2. $\mathbb R^3/W$ has the size $3-2=1$. It is a line, so its only subspaces are $0$ and itself. To $0$ belongs $W$, and to the whole line belongs $\mathbb R^3$. There is nothing between a plane and the space. 3. The steps are $1,2,3$, then $1,1$, then $0$. The results are single numbers, and each number is possible, for example from the row $0,0,0,c$, so the size is 1. By $4-3=1$ the forgotten rows form a space of size 3.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A shadow on steam has no sharp edge, and on a second bank it would be only a grey cloud. For this reason Gilmirk does not send the first shadow on. He reads it and makes a new one, as at a relay station. There are only sixty holes and three notches, so not every walk fits on the table. For the theorem one needs the whole space, and there the walks go on for ever. And one must say it once more: the two sides of $\cong$ are not the same things. On the left there are heaps of heaps, and on the right there are heaps. But they fit together one to one, and one calculates with them in the same way.
+**A name in front of a name.** In Göttingen, Emmy Noether was for years not allowed to teach under her own name. David Hilbert therefore announced her lectures under his. In the list for the winter of 1916 to 1917 one reads: "Mathematical Physics Seminar: Professor Hilbert, with the assistance of Dr E Noether, Mondays from 4-6, no tuition." The right to teach came in 1919. Later B. L. van der Waerden studied with her for a year and then wrote his *Moderne Algebra*, and most of its second volume is her work. Hermann Weyl said that many of her ideas took shape only in the papers of her students and colleagues.
 
-## On the landing
-
-They did not go to the landing that evening. They ate standing up, at the signal table, because at six o'clock Oliver had seen a brick through the steam.
-
-It was an ordinary brick, in the wall on the far side of the gap. In the morning there had not been any wall.
-
-At seven the net hung there with nothing behind it. The new curtain was gone. Gilmirk came out from behind the string, as wet as a towel, with his cushion under his arm. Nobody had to squeeze past anything now.
-
-"But that's good," said Oliver. "Isn't it? Then we can soon go over."
-
-Dunmirra took a rag, wound it round the end of her long ruler and pushed it into the old steam behind the chain. She counted to ten and pulled it out again. The rag was smoking.
-
-"Too hot for a person," she said. "Until tomorrow noon at least."
-
-Then the professor held the lamp behind a pin. They all looked for the shadow. After a while they found it. It was as grey as dishwater, and it was gone before one had read the number.
-
-![Figure 4. Monday evening. The net hangs in front of nothing, and behind the chain there is hardly any steam. A shadow needs something that it can fall on.](figs/4-thin.svg)
-
-"It will settle again in the night," said Dunmirra. "A little. In the morning it will carry a signal. Or two." She shut her eyes and listened to the wall. "Two. Not more."
-
-"And how many do we need?" asked Alice.
-
-"Nine o'clock, ten, eleven, twelve," said Dunmirra. "Four."
-
-Too thin for a shadow and too hot for a person. Nobody said anything for a while. On the other side of the steam somebody put a pot down on something, very far away, and then it was quiet there too.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Ghosts on smoke**
-
-Etienne-Gaspard Robertson was born in Liège in 1763 and was a keen balloonist. In 1799 he rented an abandoned convent in Paris for his ghosts. His projector stood on rollers behind a large screen, so that the pictures grew and seemed to rush at the public. The screens were of thin gauze soaked in wax, and sometimes he projected onto smoke. "I have promised that I will raise the dead and I will raise them," he told his visitors. For a spell the police closed the show, because people were afraid that he could bring back King Louis XVI.
-
-*Source: M. Warner, "Darkness Visible", Cabinet 24, winter 2006 to 2007.*
-:::
-
-::: card
-**At work today · Five digits, forgotten from the right**
-
-Since 1 July 1963 letters in the United States have carried a ZIP Code with five digits. The first digit names one of ten large areas of the country. The second one narrows it down to a state or a part of one, and the third to a large sorting place. The last two name the single post office. A place that only sends mail on to the next large sorting place may forget the last two digits. Farther away one may forget still more. Nobody has to forget all at once. Each office forgets what it does not need, and the letter arrives.
-
-*Source: "ZIP Code Introduced", Library of Congress, with a quotation from the annual report of the Post Office for 1963.*
-:::
-
-::: links
-**Next tale:** 2.5, *One Condition, One Direction Less*, on the last morning, with four hours and two signals.
-
-**Look back:** 2.3, *What Comes Out Is What Was Not Forgotten*, where Gerdisk tied the bundles that have now become a net.
-
-**A postcard from the station N2** (Multivariable Calculus): *"Dear Oliver, we add up a whole field. First each row, and then the rows. Our neighbour does it all at once and gets the same. We have weighed his field too. Edmund & Sons, Field Branch."*
-
-**In the Math3 Handbook:** A2, section 2.4, theorems `thm:quo-second-isomorphism`, `thm:quo-third-isomorphism` and `thm:quo-correspondence`, example `ex:quo-two-planes`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Emmy Amalie Noether", MacTutor History of Mathematics Archive.*
