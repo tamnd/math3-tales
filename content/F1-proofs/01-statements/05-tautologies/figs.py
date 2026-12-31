@@ -1,6 +1,6 @@
 """The pictures of tale 1.5. Run: uv run tools/tales.py figs F1/01-05"""
 from kit import person
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, INK, ORANGE, SAND, Sheet, both
 from sums import LEFT
 
 TEXT = {

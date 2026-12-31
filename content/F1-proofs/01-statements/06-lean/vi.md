@@ -28,7 +28,7 @@ Giờ thì thấy rõ công việc của ông. Tờ giấy phải có hai phần
 
 ## Tiếng "được" đầu tiên
 
-Ngoài Vương quốc Vì sao cũng có những thư ký như vậy. Đó là các chương trình máy tính, và chương trình dùng trong sách này tên là **Lean**. Giấy đưa cho Lean phải viết bằng ngôn ngữ riêng của Lean. Đây là tờ giấy đã được nhận.
+Ngoài Vương quốc Vì Sao cũng có những thư ký như vậy. Đó là các chương trình máy tính, và chương trình dùng trong sách này tên là **Lean**. Giấy đưa cho Lean phải viết bằng ngôn ngữ riêng của Lean. Đây là tờ giấy đã được nhận.
 
 ```lean
 theorem two_plus_two : 2 + 2 = 4 := rfl
