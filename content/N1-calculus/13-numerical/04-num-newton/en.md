@@ -19,13 +19,13 @@ At least the keeper had a machine with enough windows. He pulled the blanket off
 
 "You ask the curve a question," said Professor Abel, "and then you listen to half of the answer."
 
-What did he mean? In the middle of the first piece, at 1.5, the curve had answered 0.975. From this, halving takes only the word "too deep" and throws the 0.975 away. But a curve that is 0.975 too high has some way to go down to 0, and we can also find out how steep it is there. The left side is $3d^2-d^3-2.4$, so its derivative is $6d-3d^2$, and at 1.5 this gives 2.25. So a short way to the left brings the height down by about 2.25 times as much.
+What did he mean? In the middle of the first piece, at 1.5, the curve had answered 0.975. From this, halving takes only the word "too deep" and throws the 0.975 away. But a curve that is 0.975 too high has some way to go down to 0, and we can also find out how steep it is there. The left side is $3d^2-d^3-2.4$. The derivative of $d^2$ is $2d$, and that of $d^3$ is $3d^2$, so together it is $6d-3d^2$, and at 1.5 this gives 2.25. So a short way to the left brings the height down by about 2.25 times as much.
 
 If the curve went on straight from here, it would reach 0 further left by
 
 $$\frac{0.975}{2.25}\approx0.4333$$
 
-that is, at the place $1.5-0.4333=1.0667$. The straight line that touches the curve and has its slope is the **tangent**. To find where a curve is 0 is hard. To find where a straight line is 0 takes one division. So we walk down the tangent instead, and see where we arrive.
+that is, at the place $1.5-0.4333=1.0667$. The straight line that touches the curve and has its slope is the **tangent**. For a straight line one division tells where it is 0, and for our curve we have no such short way. So we walk down the tangent instead, and see where we arrive.
 
 ![Figure 1. The curve and its tangent at 1.5. The tangent reaches 0 at about 1.0667. The curve reaches it a little further to the right.](figs/01-en.svg)
 
@@ -33,7 +33,7 @@ We do not arrive at the zero of the curve, because the curve bends and the tange
 
 $$\text{new place}=\text{old place}-\frac{\text{height}}{\text{slope}}$$
 
-The keeper turned the crank, Oliver read the windows aloud, and Alice wrote.
+The height is the value of the left side, with a minus below 0. The keeper turned the crank, Oliver read the windows aloud, and Alice wrote.
 
 | Slide | Place | Height there | Slope there | Go back by |
 |---:|---:|---:|---:|---:|
@@ -43,24 +43,24 @@ The keeper turned the crank, Oliver read the windows aloud, and Alice wrote.
 | 4 | 1.1341378230 | −0.0000000667 | 2.9460211333 | −0.0000000227 |
 | 5 | 1.1341378457 | 0.0000000000 | | |
 
-"Go back" by a number below 0 means: go forward. After the first slide they stood too far to the left, so the second one went to the right.
+To go back by −0.067 means to go forward by 0.067. After the first slide they stood too far to the left, so the second one went to the right.
 
 It was six minutes to twelve. Four slides of three minutes, and all ten digits stood there. Oliver knocked on the brass, because he thought that something was stuck.
 
-![Figure 2. Three looks at the same zero, each one through a stronger glass. The dots are the places after the first, the second and the third slide.](figs/02-en.svg)
+![Figure 2. Three looks at the same zero, each one through a stronger glass: the second shows a piece 100 times shorter than the first, and the third one 20,000 times shorter than the second. The dots are the places after the first, the second and the third slide.](figs/02-en.svg)
 
 ::: {.verse}
 **The Board**
 
-| The hill was bent, the way was long,
-|     And so I took a board
-| And laid it where I stood, along
-|     The slope, and slid toward
+| The hill was bent, the way was long.
+|     I laid a board to slide.
+| I slid, and landed slightly wrong,
+|     A little to one side.
 |
-| The water. That was not quite right.
-|     I laid the board once more,
-| And this time missed it by a mite
-|     Of what I missed before.
+| I laid a second where I stood,
+|     And then the miss was small.
+| The third one landed where it should:
+|     I saw no miss at all.
 :::
 
 ## Why it gets faster
@@ -69,13 +69,13 @@ Halving makes the error half as big each time. The rule on the enamel plate made
 
 | Place after | Error, about | Zeros after the point |
 |---|---:|---:|
-| 1 slide | 0.067 | 1 |
-| 2 slides | 0.00041 | 3 |
-| 3 slides | 0.000000023 | 7 |
+| 1 slide, 1.0667 | 0.067 | 1 |
+| 2 slides, 1.1337 | 0.00041 | 3 |
+| 3 slides, 1.1341378230 | 0.000000023 | 7 |
 
-The reason is the way in which a curve leaves its tangent. At the point where they touch, both have the same height and the same slope. So close to it they hardly differ, and the gap between them begins very slowly. The copyist of Chapter 9 has shown how it grows: about like the square of the distance. Ten times nearer, and the gap is a hundred times smaller.
+The reason is the way in which a curve leaves its tangent. At the point where they touch, both have the same height and the same slope. So close to it they hardly differ, and the gap between them begins very slowly. The simplest example is the curve $y=x^2$ at 0, where its tangent is the level line. At the distance 0.1 the curve is 0.01 above it, and at the distance 0.01 only 0.0001. Ten times nearer, and the gap is a hundred times smaller. It grows like the square of the distance, and with our curve it is about the same.
 
-Try it at the second slide. The place 1.0667 is 0.0675 away from the zero. The square of this is about 0.0046, and the machine shows that the gap between curve and tangent at the zero is about a quarter of that, 0.0012. By this height the tangent misses. It rises with a slope of about 3, so it reaches 0 at a place that is wrong by $0.0012:3$, and that is 0.0004. The table says the same.
+Try it at the second slide. The place 1.0667 is 0.0675 away from the zero. On this way the tangent climbs by $2.9867\cdot0.06747$, about 0.2015. It began at the height −0.2003, so at the zero it stands at 0.0012, while the curve is at 0 there. This is the gap, and it is about a quarter of the square of 0.0675, which is 0.0046. It rises with a slope of about 3, so it reaches 0 at a place that is wrong by $0.0012:3$, and that is 0.0004. The table says the same.
 
 ![Figure 3. The gap between the curve and its tangent at 1.5. Half the distance leaves less than a third of the gap here, and closer to the point about a quarter.](figs/03-en.svg)
 
@@ -85,7 +85,7 @@ That is also why the man on the doorstep need not wait for a sixth line. The las
 
 ## Oliver starts with care
 
-There were six minutes left. A number that one has found twice is worth more, said Oliver, so he would find it again from another side. And he would do it with more care. They had thrown the ball into the water up to 1.5. He would lower it slowly, and start at 0.1.
+There were six minutes left. A number that one has found twice is worth more, said Oliver, so he would find it again from another side. And he would do it with more care. The first time they had begun at 1.5, with the ball three quarters under the water. He would begin where it hardly dips in, at 0.1.
 
 At 0.1 the curve is 2.371 too low, and its slope is 0.57. So go forward by $2.371:0.57$. The keeper turned, and in the windows stood
 
@@ -105,7 +105,7 @@ Oliver was stubborn, and in the afternoon the keeper had to go on turning for hi
 
 ## First the ladder, then the slide
 
-So we have a slow method and a fast one. The slow one keeps the zero between two posts and does not let it out. The fast one runs, and it may run away.
+So we have a slow method and a fast one. The slow one keeps the zero between two posts, and the fast one may run away from it.
 
 "I have a ladder and I have a slide," said the keeper. "I don't ask which is better."
 
@@ -115,9 +115,9 @@ And how short is short enough? For our curve this can be said. Between 0.77 and 
 
 ## The road so far
 
-![Figure 6. Two roads from the same equation. A good start and a steep curve lead to the zero, and a flat place leads away. The ladder leads to the good start.](figs/06-en.svg)
+![Figure 6. Two roads from the same equation. A good start and a steep curve lead to the zero, and a flat place leads away. The ladder leads to the good start. The dashed arrow says that one can also reach it without the ladder, by luck.](figs/06-en.svg)
 
-At noon the bell rang. On the paper stood 1.134137846, that is one digit before the point and nine after it, and the man put it into his bag and went off with it. Oliver kept the other number. He said that somewhere there might be a ball for it.
+At noon the bell rang. On the paper stood 1.134137846, that is one digit before the point and nine after it, and the man put it into his bag and went off with it. Oliver kept the number 2.6611. He said that somewhere there might be a ball for it.
 
 Then Alice saw that the letter had a back. Last Sunday at noon you began to empty the small basin, it said there. How many barrels of water ran out between one o'clock and two? By tomorrow noon. The keeper had measured the flow five times in that hour, and it had been weaker each time. How does one get a whole hour out of five moments?
 

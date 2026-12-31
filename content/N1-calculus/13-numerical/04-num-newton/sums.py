@@ -55,6 +55,9 @@ if __name__ == '__main__':
     gap = f(DEEP) - f(a) - steep(a) * (DEEP - a)
     assert abs(abs(gap) - D('0.0012')) < D('0.00005') and abs(abs(gap) / (DEEP - a)**2 - D('0.25')) < D('0.03') and abs(DEEP - a - D('0.0675')) < D('0.0001')
     assert f(D('0.1')) == D('-2.371') and steep(D('0.1')) == D('0.57') and f'{CAREFUL[1]:.10f}' == '4.2596491228'
+    # the same gap from the numbers of the text, and the curve of the square at 0.1 and 0.01
+    assert f'{D("2.9867") * D("0.06747"):.4f}' == '0.2015' and D('0.2015') - D('0.2003') == D('0.0012') and round(D('0.0675')**2, 4) == D('0.0046')
+    assert D('0.1')**2 == D('0.01') and D('0.01')**2 == D('0.0001') and D('0.2') / D('0.002') == 100 and D('0.002') / D('0.0000001') == 20000
     # the box: the interval of radius 0.366 round the zero
     ball = [DEEP - D('0.366') + D('0.732') * k / 500 for k in range(501)]
     low, bend = min(map(steep, ball)), max(abs(6 - 6 * x) for x in ball)

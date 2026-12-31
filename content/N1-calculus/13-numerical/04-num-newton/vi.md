@@ -5,9 +5,9 @@ quote: "Ai cũng bảo tôi dài. Chẳng ai hỏi tôi dài bao nhiêu, mà tô
 by: "Lá thư của Sở Thủy lợi"
 ---
 
-Lá thư đi đường mất ba ngày, vậy mà đến nơi rồi mới vội. Quả bóng của các vị chìm sâu bao nhiêu? Sở Thủy lợi viết. Xin cho đủ mười chữ số, trước mười hai giờ trưa nay. Người đưa thư ngồi xuống bậc cửa chờ câu trả lời. Lúc ấy là mười hai giờ kém hai mươi.
+Lá thư đủng đỉnh trên đường ba ngày, đến nơi mới giục cuống lên. Quả bóng của các vị chìm sâu bao nhiêu? Sở Thủy lợi viết. Xin cho đủ mười chữ số, trước mười hai giờ trưa nay. Người đưa thư ngồi xuống bậc cửa chờ câu trả lời. Lúc ấy là mười hai giờ kém hai mươi.
 
-Sở làm loại bóng này cho mọi cửa cống trên sông và sắp in một bảng số. Hôm thứ ba, ở đây hai bạn đã tìm ra độ sâu chính xác đến một phần mười milimét, bằng cách chia đôi. Độ sâu $d$, tính bằng đêximét, là số nằm giữa 1 và 2 sao cho
+Sở làm loại bóng này cho mọi cửa cống trên sông và sắp in một bảng số. Hôm thứ Ba, ở đây hai bạn đã tìm ra độ sâu chính xác đến một phần mười milimét, bằng cách chia đôi. Độ sâu $d$, tính bằng đêximét, là số nằm giữa 1 và 2 sao cho
 
 $$d^2(3-d)-2{,}4=0$$
 
@@ -15,25 +15,25 @@ Dưới 0 thì bóng chưa đủ sâu, trên 0 thì bóng sâu quá. Alice nhẩ
 
 May là bác giữ cống có một cỗ máy đủ nhiều ô cửa. Bác kéo tấm chăn khỏi cái hộp đồng thứ hai ở góc nhà, cái to, giữ được mười hai chữ số. Máy này quay bằng tay quay như tay quay giếng nước, nên bác đích thân đứng quay.
 
-## Đường cong đâu chỉ nói có với không
+## Đường cong không chỉ biết nói có hay không
 
 "Hai cháu hỏi đường cong một câu," giáo sư Abel nói, "rồi chỉ nghe một nửa câu trả lời."
 
-Ông muốn nói gì? Ở điểm giữa đầu tiên, tại 1,5, đường cong đã đáp 0,975. Phương pháp chia đôi chỉ giữ lại hai chữ "sâu quá" và vứt con số 0,975 đi. Nhưng đường cong đang cao hơn 0 những 0,975 thì còn phải xuống một quãng, mà ta lại biết được chỗ ấy dốc bao nhiêu. Vế trái là $3d^2-d^3-2{,}4$, nên đạo hàm là $6d-3d^2$, và tại 1,5 đạo hàm bằng 2,25. Vậy hễ lùi sang trái một quãng ngắn thì độ cao giảm chừng 2,25 lần quãng ấy.
+Ông muốn nói gì? Ở điểm giữa đầu tiên, tại 1,5, đường cong đã đáp 0,975. Phương pháp chia đôi chỉ giữ lại hai chữ "sâu quá" và vứt con số 0,975 đi. Nhưng đường cong đang cao hơn 0 những 0,975 thì còn phải xuống một quãng, mà ta lại biết được chỗ ấy dốc bao nhiêu. (Độ dốc của đường cong ở một chỗ chính là hệ số góc của tiếp tuyến trong sách giáo khoa.) Vế trái là $3d^2-d^3-2{,}4$. Đạo hàm của $d^2$ là $2d$, của $d^3$ là $3d^2$, nên gộp lại là $6d-3d^2$, và tại 1,5 đạo hàm bằng 2,25. Vậy hễ lùi sang trái một quãng ngắn thì độ cao giảm chừng 2,25 lần quãng ấy.
 
 Nếu từ đây đường cong cứ đi thẳng, nó sẽ xuống tới 0 sau khi lùi sang trái
 
 $$\frac{0{,}975}{2{,}25}\approx0{,}4333$$
 
-tức là tại $1{,}5-0{,}4333=1{,}0667$. Đường thẳng chạm vào đường cong và có cùng độ dốc với đường cong ở đó gọi là **tiếp tuyến**. Tìm chỗ một đường cong bằng 0 thì khó. Tìm chỗ một đường thẳng bằng 0 thì chỉ mất một phép chia. Thế nên ta đi xuống theo tiếp tuyến, rồi xem mình đến đâu.
+tức là tại $1{,}5-0{,}4333=1{,}0667$. Đường thẳng chạm vào đường cong và có cùng độ dốc với đường cong ở đó gọi là **tiếp tuyến**. Với một đường thẳng, chỉ cần một phép chia là biết nó bằng 0 ở đâu, còn với đường cong của ta thì không có lối tắt nào như thế. Vậy ta đi xuống theo tiếp tuyến, rồi xem mình đến đâu.
 
 ![Hình 1. Đường cong và tiếp tuyến tại 1,5. Tiếp tuyến xuống tới 0 ở khoảng 1,0667. Đường cong xuống tới 0 ở bên phải chỗ ấy một chút.](figs/01-vi.svg)
 
-Ta không đến đúng nghiệm, vì đường cong thì cong mà tiếp tuyến thì thẳng. Nhưng ta đã ở gần hơn trước, và ở chỗ mới lại làm y như thế: độ cao mới, độ dốc mới, tiếp tuyến mới. Đó là **phương pháp Newton**:
+Ta không đến đúng nghiệm, vì đường cong thì cong mà tiếp tuyến thì thẳng. Nhưng ta đã ở gần hơn trước, và ở chỗ mới lại làm y như thế: độ cao mới, độ dốc mới, tiếp tuyến mới. Đó là **phương pháp Newton**, còn gọi là phương pháp tiếp tuyến:
 
 $$\text{chỗ mới}=\text{chỗ cũ}-\frac{\text{độ cao}}{\text{độ dốc}}$$
 
-Bác giữ cống quay máy, Oliver đọc to các ô cửa, Alice ghi.
+Độ cao là giá trị của vế trái, dưới 0 thì mang dấu trừ. Bác giữ cống quay máy, Oliver đọc to các ô cửa, Alice ghi.
 
 | Lần trượt | Chỗ đứng | Độ cao ở đó | Độ dốc ở đó | Lùi lại |
 |---:|---:|---:|---:|---:|
@@ -43,21 +43,21 @@ Bác giữ cống quay máy, Oliver đọc to các ô cửa, Alice ghi.
 | 4 | 1,1341378230 | −0,0000000667 | 2,9460211333 | −0,0000000227 |
 | 5 | 1,1341378457 | 0,0000000000 | | |
 
-Lùi lại một số nhỏ hơn 0 nghĩa là tiến lên. Sau lần trượt đầu, hai bạn đứng quá về bên trái, nên lần thứ hai phải đi sang phải.
+Lùi −0,067 tức là tiến 0,067. Sau lần trượt đầu, hai bạn đứng quá về bên trái, nên lần thứ hai phải đi sang phải.
 
 Lúc ấy là mười hai giờ kém sáu phút. Bốn lần trượt, mỗi lần ba phút, và cả mười chữ số đã hiện ra. Oliver gõ gõ vào vỏ đồng, vì cậu tưởng máy bị kẹt.
 
-![Hình 2. Ba lần nhìn cùng một nghiệm, mỗi lần qua một kính mạnh hơn. Các chấm là chỗ đứng sau lần trượt thứ nhất, thứ hai và thứ ba.](figs/02-vi.svg)
+![Hình 2. Ba lần nhìn cùng một nghiệm, mỗi lần qua một kính mạnh hơn: khung thứ hai cho thấy một đoạn ngắn hơn khung thứ nhất 100 lần, khung thứ ba lại ngắn hơn khung thứ hai 20 000 lần. Các chấm là chỗ đứng sau lần trượt thứ nhất, thứ hai và thứ ba.](figs/02-vi.svg)
 
 ::: {.verse}
 **Tấm ván**
 
 | Đồi cong, đi bộ thì lâu,
 | Tôi đem tấm ván bắc cầu trượt chơi.
-| Lần đầu trượt lệch xa vời,
+| Lần đầu còn lệch chút thôi,
 | Đặt thêm tấm nữa, gần nơi phải về.
-| Lần ba sát mép bờ đê,
-| Lần tư xem lại, chẳng hề thấy sai.
+| Lần ba sát rạt, hết chê,
+| Xem đi xét lại, chẳng hề thấy sai.
 :::
 
 ## Vì sao càng đi càng nhanh
@@ -66,25 +66,25 @@ Chia đôi thì mỗi lần sai số còn một nửa. Quy tắc trên tấm bi�
 
 | Chỗ đứng sau | Sai số, khoảng | Số chữ số 0 sau dấu phẩy |
 |---|---:|---:|
-| 1 lần trượt | 0,067 | 1 |
-| 2 lần trượt | 0,00041 | 3 |
-| 3 lần trượt | 0,000000023 | 7 |
+| 1 lần trượt, 1,0667 | 0,067 | 1 |
+| 2 lần trượt, 1,1337 | 0,00041 | 3 |
+| 3 lần trượt, 1,1341378230 | 0,000000023 | 7 |
 
-Lý do nằm ở cách đường cong rời khỏi tiếp tuyến. Tại chỗ chạm nhau, hai đường cao bằng nhau và dốc như nhau. Vì thế ở gần đó chúng hầu như không khác gì nhau, và khe hở giữa chúng mở ra rất chậm. Người sao chép đường cong ở Chương 9 đã chỉ ra khe hở ấy lớn lên thế nào: gần như theo bình phương khoảng cách. Lại gần hơn mười lần thì khe hở hẹp đi một trăm lần.
+Lý do nằm ở cách đường cong rời khỏi tiếp tuyến. Tại chỗ chạm nhau, hai đường cao bằng nhau và dốc như nhau. Vì thế ở gần đó chúng hầu như không khác gì nhau, và khe hở giữa chúng mở ra rất chậm. Ví dụ đơn giản nhất là đường cong $y=x^2$ tại 0, ở đó tiếp tuyến là đường nằm ngang. Cách 0,1 thì đường cong cao hơn nó 0,01, cách 0,01 thì chỉ còn cao hơn 0,0001. Lại gần hơn mười lần thì khe hở hẹp đi một trăm lần. Khe hở lớn lên như bình phương khoảng cách, và với đường cong của ta cũng gần như thế.
 
-Hãy thử với lần trượt thứ hai. Chỗ 1,0667 cách nghiệm 0,0675. Bình phương lên được chừng 0,0046, và máy cho biết khe hở giữa đường cong và tiếp tuyến, đo tại nghiệm, bằng khoảng một phần tư số ấy, tức 0,0012. Tiếp tuyến trượt khỏi đích đúng bằng độ cao này. Nó dốc chừng 3, nên chỗ nó gặp 0 sai mất $0{,}0012:3$, tức là 0,0004. Trong bảng cũng ghi đúng như thế.
+Hãy thử với lần trượt thứ hai. Chỗ 1,0667 cách nghiệm 0,0675. Trên quãng ấy tiếp tuyến lên thêm $2{,}9867\cdot0{,}06747$, khoảng 0,2015. Nó bắt đầu ở độ cao −0,2003, nên đến nghiệm thì nó ở độ cao 0,0012, còn đường cong ở đó bằng 0. Đấy là khe hở, và nó bằng khoảng một phần tư của 0,0046, tức là của bình phương 0,0675. Tiếp tuyến dốc chừng 3, nên chỗ nó gặp 0 sai mất $0{,}0012:3$, tức là 0,0004. Trong bảng cũng ghi đúng như thế.
 
 ![Hình 3. Khe hở giữa đường cong và tiếp tuyến tại 1,5. Ở đây, khoảng cách còn một nửa thì khe hở còn chưa tới một phần ba, càng gần điểm chạm thì càng gần một phần tư.](figs/03-vi.svg)
 
 Lần trượt nào cũng vậy. Sai số mới bằng bình phương sai số cũ, nhân với một số hầu như không đổi nữa khi ta đã ở gần. Ở đây số ấy khoảng 0,14. Thế nên sai số dưới một phần trăm thành sai số dưới một phần vạn, rồi thành sai số dưới một phần trăm triệu. Hai chữ số 0 sau dấu phẩy thành ít nhất bốn, bốn thành ít nhất tám. Cứ mỗi lần trượt, số chữ số đúng tăng gần gấp đôi.
 
-Cũng vì thế mà người ngồi ở bậc cửa không phải chờ thêm một dòng thứ sáu. Bước cuối dài 0,0000000227, còn phần chưa tới thì cỡ bình phương số ấy. Phần ấy nằm xa sau ô cửa cuối cùng.
+Cũng vì thế mà người ngồi ở bậc cửa không phải chờ thêm một dòng thứ sáu. Lần cuối chỉ xê dịch 0,0000000227, còn phần chưa tới thì cỡ bình phương số ấy. Phần ấy nhỏ quá, ô cửa cuối cùng cũng không hiện tới.
 
 ## Oliver bắt đầu cẩn thận
 
-Còn sáu phút. Oliver bảo con số nào tìm được hai lần thì đáng tin hơn, nên cậu sẽ tìm lại từ một phía khác. Mà lần này phải cẩn thận hơn. Lúc nãy hai người ấn quả bóng xuống tận 1,5. Cậu thì sẽ thả bóng xuống từ từ, bắt đầu từ 0,1.
+Còn sáu phút. Oliver bảo con số nào tìm được hai lần thì đáng tin hơn, nên cậu sẽ tìm lại từ một phía khác. Mà lần này phải cẩn thận hơn. Lúc nãy hai bạn bắt đầu từ 1,5, khi bóng đã ngập ba phần tư chiều dày. Cậu thì sẽ bắt đầu từ chỗ bóng mới chạm nước, từ 0,1.
 
-Tại 0,1 đường cong còn thấp hơn 0 mất 2,371, và dốc 0,57. Vậy phải tiến lên $2{,}371:0{,}57$. Bác giữ cống quay máy, và trong các ô cửa hiện ra
+Tại 0,1 đường cong còn ở dưới 0 tới 2,371, và dốc 0,57. Vậy phải tiến lên $2{,}371:0{,}57$. Bác giữ cống quay máy, và trong các ô cửa hiện ra
 
 $$4{,}2596491228$$
 
@@ -102,21 +102,21 @@ Oliver bướng, nên buổi chiều bác giữ cống phải quay tiếp cho c�
 
 ## Leo thang trước, trượt sau
 
-Vậy ta có một phương pháp chậm và một phương pháp nhanh. Phương pháp chậm giữ nghiệm giữa hai cây cọc, không để lọt ra ngoài. Phương pháp nhanh thì chạy, và có thể chạy mất.
+Vậy ta có một phương pháp chậm và một phương pháp nhanh. Phương pháp chậm giữ nghiệm giữa hai cây cọc, còn phương pháp nhanh thì có thể chạy lạc mất.
 
 "Nhà bác có cái thang, lại có cái cầu trượt," bác giữ cống nói. "Bác có hỏi cái nào tốt hơn đâu."
 
-Trước hết chia đôi, cho đến khi nghiệm bị nhốt trong một đoạn ngắn mà ở đó đường cong chỗ nào cũng dốc. Rồi mới trượt. Hôm thứ ba, điểm giữa thứ mười là 1,1337890625. Từ đó trượt một lần được 1,1341378291, trượt lần nữa là đủ cả mười chữ số. Tính ra leo mười bậc thang và trượt hai lần. Nếu có lần trượt nào vẫn văng ra khỏi đoạn thì ta bỏ lần ấy đi và chia đôi thêm một bước.
+Trước hết chia đôi, cho đến khi nghiệm bị nhốt trong một đoạn ngắn mà ở đó đường cong chỗ nào cũng dốc. Rồi mới trượt. Hôm thứ Ba, điểm giữa thứ mười là 1,1337890625. Từ đó trượt một lần được 1,1341378291, trượt lần nữa là đủ cả mười chữ số. Tính ra leo mười bậc thang và trượt hai lần. Nếu có lần trượt nào vẫn văng ra khỏi đoạn thì ta bỏ lần ấy đi và chia đôi thêm một bước.
 
 Thế ngắn đến mức nào thì đủ ngắn? Với đường cong này thì nói được. Từ 0,77 đến 1,5, độ dốc không chỗ nào dưới 2,25, và đường cong chỉ cong ít thôi, nên sai số mới nhiều nhất bằng hai phần ba bình phương sai số cũ. Hai phần ba ấy từ đâu ra thì khung ở dưới sẽ cho biết. Xuất phát từ bất cứ đâu trong đoạn này, ta đều trượt tới quả bóng.
 
 ## Con đường đã đi
 
-![Hình 6. Hai ngả đường từ cùng một phương trình. Xuất phát tốt và đường cong dốc thì tới nghiệm, chỗ gần nằm ngang thì đi lạc. Cái thang dẫn tới chỗ xuất phát tốt.](figs/06-vi.svg)
+![Hình 6. Hai ngả đường từ cùng một phương trình. Xuất phát tốt và đường cong dốc thì tới nghiệm, chỗ gần nằm ngang thì đi lạc. Cái thang dẫn tới chỗ xuất phát tốt. Mũi tên đứt nét nói rằng nếu may thì không cần thang cũng tới được đó.](figs/06-vi.svg)
 
-Trưa, chuông rung. Trên giấy là 1,134137846, một chữ số trước dấu phẩy và chín chữ số sau. Người đưa thư bỏ tờ giấy vào túi rồi lên đường. Con số kia thì Oliver giữ lại. Cậu bảo biết đâu ở nơi nào đó có quả bóng hợp với nó.
+Trưa, chuông rung. Trên giấy là 1,134137846, một chữ số trước dấu phẩy và chín chữ số sau. Người đưa thư bỏ tờ giấy vào túi rồi lên đường. Con số 2,6611 thì Oliver giữ lại. Cậu bảo biết đâu ở nơi nào đó có quả bóng hợp với nó.
 
-Lúc ấy Alice mới thấy lá thư còn mặt sau. Trưa chủ nhật vừa rồi các vị bắt đầu tháo cạn cái hồ nhỏ, mặt sau viết. Từ một giờ đến hai giờ có bao nhiêu thùng nước chảy ra? Xin trả lời trước trưa mai. Trong giờ ấy bác giữ cống đã đo dòng chảy năm lần, và lần sau nào cũng yếu hơn lần trước. Từ năm khoảnh khắc, làm sao có được cả một giờ?
+Lúc ấy Alice mới thấy lá thư còn mặt sau. Trưa Chủ nhật vừa rồi các vị bắt đầu tháo cạn cái hồ nhỏ, mặt sau viết. Từ một giờ đến hai giờ có bao nhiêu thùng nước chảy ra? Xin trả lời trước trưa mai. Trong giờ ấy bác giữ cống đã đo lưu lượng năm lần, và lần sau nào nước cũng chảy yếu hơn lần trước. Từ năm khoảnh khắc, làm sao có được cả một giờ?
 
 ## Bí mật toán học
 
@@ -127,7 +127,7 @@ Lúc ấy Alice mới thấy lá thư còn mặt sau. Trưa chủ nhật vừa r
 > **Sai số bị bình phương.** Cho $f(p)=0$, và gọi $I$ là đoạn gồm mọi điểm cách $p$ nhiều nhất $r$. Trên $I$, giả sử $f$ khả vi hai lần, $\lvert f'(x)\rvert\ge m>0$ và $\lvert f''(x)\rvert\le M$. Đặt $K=\dfrac{M}{2m}$. Nếu $x_0$ thuộc $I$ và $K\lvert x_0-p\rvert<1$ thì mọi $x_n$ đều ở lại trong $I$, dãy $x_n$ tiến đến $p$, và
 > $$\lvert x_{n+1}-p\rvert\le K\,\lvert x_n-p\rvert^2$$
 
-Cách đọc các ký hiệu: $x_n$ là chỗ đứng sau $n$ lần trượt. $f'$ là độ dốc, $f''$ là độ dốc của độ dốc, cho biết đường cong cong mạnh đến đâu. Số $m$ là mức mà độ lớn của độ dốc không xuống dưới, số $M$ là mức mà độ cong không vượt quá.
+Cách đọc các ký hiệu: $x_n$ là chỗ đứng sau $n$ lần trượt. $f'$ là độ dốc, $f''$ là độ dốc của độ dốc, cho biết đường cong cong mạnh đến đâu. Trên $I$, độ dốc, không kể dấu, chỗ nào cũng ít nhất là $m$, còn $f''$, không kể dấu, nhiều nhất là $M$.
 
 Bình phương từ đâu ra? Định lý Taylor ở Chương 9, viết cho điểm $x_n$ và đích $p$, nói rằng
 
