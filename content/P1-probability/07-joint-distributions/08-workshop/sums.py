@@ -3,7 +3,7 @@ import random
 from collections import Counter
 from fractions import Fraction as Q
 from itertools import product
-from math import cos, erf, exp, hypot, log, pi, sin, sqrt
+from math import cos, erf, exp, hypot, log, pi, sqrt
 
 LID = 10                                    # the radius of the lid in centimetres
 MEANS = {'rim': 4 / pi, 'radius': pi / 2, 'lentil': 4 / 3}      # the mean length of the piece on the lid, in radii
@@ -54,7 +54,7 @@ if __name__ == '__main__':
     # the lid: the means by a sum over many thin parts, and one evening
     n = 200_000
     mid = [(k + .5) / n for k in range(n)]
-    assert abs(sum(2 * sin(pi / 2 * u) for u in mid) / n - MEANS['rim']) < 1e-6
+    assert abs(sum(2 * cos(pi / 2 * u) for u in mid) / n - MEANS['rim']) < 1e-6
     assert abs(sum(2 * sqrt(1 - d * d) for d in mid) / n - MEANS['radius']) < 1e-6
     assert abs(sum(2 * sqrt(1 - d * d) * 2 * d for d in mid) / n - MEANS['lentil']) < 1e-6
     assert [round(10 * m, 1) for m in MEANS.values()] == [12.7, 15.7, 13.3]
@@ -68,7 +68,7 @@ if __name__ == '__main__':
     plain = tuple(range(1, 7))
     assert sums(*ODD) == sums(plain, plain) == {s: 6 - abs(s - 7) for s in range(2, 13)}
     assert STRIPS == [[1, 2, 2, 1, 0, 0, 0, 0], [1, 0, 1, 1, 1, 1, 0, 1]]
-    assert Q(sum(a == b for a, b in product(*ODD)), 36) == Q(1, 9)
+    assert Q(sum(a == b for a, b in product(*ODD)), 36) == Q(4, 36) and Q(sum(a == b for a, b in product(plain, plain)), 36) == Q(6, 36)
     # the cards
     zero = [low for low in ALL if cov(low) == 0]
     assert zero == [(a, 12 - 2 * a, a) for a in range(7)] and [low for low in ALL if independent(low)] == [(4, 4, 4)]

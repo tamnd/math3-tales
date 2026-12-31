@@ -10,7 +10,7 @@ TEXT = {
         ruler='ruler', lentil='lentil', length='how long?', first='first die', second='second die, turned round', total='sum 5:', cases='cases',
         columns=['left', 'middle', 'right'], rows=['high', 'low'], one='one swap',
         titles=['A loft in the evening with a stove, three logs, a round table with spaghetti, paper strips and cards, the kite maker, two children and a cat',
-                'A round lid with a ruler from the centre to the edge, a lentil and a piece of spaghetti whose length between the edges is marked with a question',
+                'A round lid with a ruler from the centre to the edge, a lentil and a piece of spaghetti whose chord is marked with a question',
                 'Two strips of paper one above the other. The first has 1, 2, 2, 1 and zeros, the second runs backwards, and four pairs of cells stand one above the other',
                 'Six fields with small cards. High: 10, 8, 6. Low: 2, 4, 6. Two arrows between the left and the middle column show one swap',
                 'An orchard in the evening. The gardener stands on a ladder at a tree with buds, baskets stand below, and two children look on']),
@@ -18,7 +18,7 @@ TEXT = {
         ruler='thước', lentil='hạt đậu', length='dài bao nhiêu?', first='con thứ nhất', second='con thứ hai, quay ngược', total='tổng 5:', cases='trường hợp',
         columns=['trái', 'giữa', 'phải'], rows=['cao', 'thấp'], one='một lần đổi',
         titles=['Gác diều buổi tối với bếp lò, ba khúc củi, bàn tròn có mì sợi, dải giấy và thẻ, bác thợ diều, hai bạn nhỏ và con mèo',
-                'Một cái nắp tròn với cây thước từ tâm ra mép, một hạt đậu lăng và một sợi mì, đoạn nối hai mép được đánh dấu hỏi',
+                'Một cái nắp tròn với cây thước từ tâm ra mép, một hạt đậu lăng và một sợi mì, dây cung được đánh dấu hỏi',
                 'Hai dải giấy nằm trên dưới nhau. Dải trên có 1, 2, 2, 1 rồi các số 0, dải dưới chạy ngược, và bốn cặp ô nằm trên dưới nhau',
                 'Sáu ô với những tấm thẻ nhỏ. Cao: 10, 8, 6. Thấp: 2, 4, 6. Hai mũi tên giữa cột trái và cột giữa chỉ một lần đổi',
                 'Vườn cây buổi tối. Người làm vườn đứng trên thang bên một cây có nụ, bên dưới là những chiếc giỏ, hai bạn nhỏ đứng nhìn']),
@@ -142,7 +142,7 @@ def orchard(t, num):
             x, y = a + (c - a) * (k + 1) / 7, b + (d - b) * (k + 1) / 7
             for side in (-1, 1):
                 s.line(x, y, x + 6, y + 13 * side, '#6b4d34', 2)
-                s.dot(x + 6, y + 15 * side, '#f2b8c0', 5)
+                s.dot(x + 6, y + 15 * side, '#b9cf86', 3.5)
     for x in (426, 462):
         s.line(x, 298, x - 32, 128, '#c9a25f', 5)
     for k in range(7):

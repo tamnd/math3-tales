@@ -42,10 +42,10 @@ Tales.start('straw-ways', (box, lang) => {
     svg.replaceChildren(...kids);
   }
   function tell() {
-    if (guess < 0) { say.textContent = vi ? 'Bạn đoán trước đã: cách nào cho đoạn dài nhất, tính trung bình?' : 'First your guess: which way gives the longest pieces on the average?'; return; }
+    if (guess < 0) { say.textContent = vi ? 'Bạn đoán trước đã: cách nào cho dây cung dài nhất, tính trung bình?' : 'First your guess: which way gives the longest chords on the average?'; return; }
     let s = vi ? `Bạn đoán: ${NAME[guess]}. Đang đặt theo cách: ${NAME[way]}. ` : `Your guess: ${NAME[guess]}. The way now: ${NAME[way]}. `;
     const m = total.map((v, i) => v / count[i]), order = [0, 1, 2].filter(i => count[i]).sort((a, b) => m[b] - m[a]).map(i => `${NAME[i]} ${num(m[i], 1)}`).join(vi ? '; ' : ', ');
-    if (last.length === 1) s += vi ? `Đoạn vừa rồi dài ${num(20 * last[0][1], 1)} cm. ` : `The last piece is ${num(20 * last[0][1], 1)} cm long. `;
+    if (last.length === 1) s += vi ? `Dây cung vừa rồi dài ${num(20 * last[0][1], 1)} cm. ` : `The last chord is ${num(20 * last[0][1], 1)} cm long. `;
     const least = Math.min(...count);
     if (!Math.max(...count)) s += vi ? 'Bây giờ chọn một cách rồi đặt mì. Bán kính của nắp là 10 cm.' : 'Now choose a way and lay the spaghetti. The radius of the lid is 10 cm.';
     else if (!least) s += vi ? `Trung bình đến giờ: ${order}. Hãy thử cả ba cách.` : `The means so far: ${order}. Try all three ways.`;
