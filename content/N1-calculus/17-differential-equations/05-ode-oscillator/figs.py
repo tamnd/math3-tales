@@ -7,9 +7,9 @@ from sums import pole, speed
 
 TEXT = {
     'en': dict(
-        sec='time (seconds)', y='height (dm)', v='speed (dm per second)', mid='height of rest', down='above: bends down', up='below: bends up', top='highest after 0.93 s',
+        pull='pull', sec='time (seconds)', y='height (dm)', v='speed (dm per second)', down='above: bends down', up='below: bends up', top='highest after 0.93 s',
         push='3 cos t + 4 sin t: speed 4', none='3 cos t: speed 0', start='start', fast='fastest', high='highest', low='lowest',
-        one='one round: 6.28 s', sizes=('8 dm', '5 dm', '2 dm'), stretch='distance from rest (cm)', light='0.5 kg: 0.63 s', heavy='2 kg: 1.26 s',
+        one='one round: 6.28 s', sizes=('8 dm', '5 dm', '2 dm'), stretch='above or below the middle (cm)', light='0.5 kg: 0.63 s', heavy='2 kg: 1.26 s',
         rule=("The rule y'' = −y", 'a pull to the middle'), sol=('Sine and cosine', 'each start has a solution'), energy=("y² + y'² does not change", 'the difference stays 0'),
         only=('Just one tomorrow', 'for height and speed at the start'), time=('One round takes 2π', 'whatever the height'),
         titles=['A small pole with a walker on it, and a wave over 12.6 seconds between 5 and minus 5 decimetres that starts at 3 and goes up',
@@ -19,17 +19,17 @@ TEXT = {
                 'Two waves over 2.5 seconds. The one for 0.5 kilograms does four rounds, the one for 2 kilograms does two',
                 'Boxes: from the rule one way leads to sine and cosine, a second one to the energy. Both lead to just one tomorrow. From sine and cosine an arrow leads to the time of one round']),
     'vi': dict(
-        sec='thời gian (giây)', y='độ cao (dm)', v='vận tốc (dm trên giây)', mid='mức nổi yên', down='phía trên: uốn xuống', up='phía dưới: uốn lên', top='cao nhất sau 0,93 giây',
+        pull='sức kéo', sec='thời gian (giây)', y='độ cao (dm)', v='vận tốc (dm trên giây)', down='phía trên: uốn xuống', up='phía dưới: uốn lên', top='cao nhất sau 0,93 giây',
         push='3 cos t + 4 sin t: vận tốc 4', none='3 cos t: vận tốc 0', start='xuất phát', fast='nhanh nhất', high='cao nhất', low='thấp nhất',
-        one='một vòng: 6,28 giây', sizes=('8 dm', '5 dm', '2 dm'), stretch='khoảng cách đến chỗ yên (cm)', light='0,5 kg: 0,63 giây', heavy='2 kg: 1,26 giây',
-        rule=("Phương trình y'' = −y", 'sức kéo về giữa'), sol=('Sin và cosin', 'xuất phát nào cũng có nghiệm'), energy=("y² + y'² không đổi", 'hiệu mãi bằng 0'),
+        one='một vòng: 6,28 giây', sizes=('8 dm', '5 dm', '2 dm'), stretch='độ lệch khỏi chỗ giữa (cm)', light='0,5 kg: 0,63 giây', heavy='2 kg: 1,26 giây',
+        rule=("Chỉ dẫn y'' = −y", 'sức kéo về giữa'), sol=('Sin và cosin', 'xuất phát nào cũng có nghiệm'), energy=("y² + y'² không đổi", 'hiệu mãi bằng 0'),
         only=('Chỉ có một ngày mai', 'khi biết độ cao và vận tốc đầu'), time=('Một vòng mất 2π', 'dù lên cao bao nhiêu'),
         titles=['Một chiếc cọc nhỏ có người đứng trên, và một đường sóng trong 12,6 giây giữa 5 và âm 5 đêximét, xuất phát từ 3 rồi đi lên',
                 'Hai đường sóng trong 6,28 giây cùng xuất phát từ độ cao 3. Một đường lên đến 5, đường kia đi xuống ngay',
                 'Đường tròn bán kính 5 với bốn điểm: 3 và 4, 4 và âm 3, âm 3 và âm 4, âm 4 và 3. Mũi tên chỉ chiều kim đồng hồ',
                 'Ba đường sóng cao 8, 5 và 2, cùng qua chỗ giữa vào những thời điểm như nhau',
                 'Hai đường sóng trong 2,5 giây. Đường của 0,5 kilôgam đi bốn vòng, đường của 2 kilôgam đi hai vòng',
-                'Các ô: từ phương trình, một con đường dẫn đến sin và cosin, con đường thứ hai dẫn đến năng lượng. Cả hai dẫn đến một ngày mai duy nhất. Từ sin và cosin có mũi tên đến thời gian một vòng']),
+                'Các ô: từ chỉ dẫn, một con đường dẫn đến sin và cosin, con đường thứ hai dẫn đến năng lượng. Cả hai dẫn đến một ngày mai duy nhất. Từ sin và cosin có mũi tên đến thời gian một vòng']),
 }
 
 
@@ -74,8 +74,9 @@ def bob(t, num):
     s.line(20, 176, 140, 176, BLUE, 2)
     s.rect(72, y, 16, 332 - y, '#c9a66b', INK, 1.5)
     s.add(kit.person(('clara', dict(h=146, coat='#8b8d8f', hair='#5a4632')), 80, y, .62))
-    s.arrow(118, 160, 118, 120, ORANGE, 3)
-    s.arrow(118, 192, 118, 232, ORANGE, 3)
+    s.arrow(118, 126, 118, 166, ORANGE, 3)
+    s.arrow(118, 226, 118, 186, ORANGE, 3)
+    s.text(115, 246, t['pull'], ORANGE, bold=True, size=14)
     return s
 
 
@@ -88,7 +89,7 @@ def starts(t, num):
     s.dot(*at(0, 3), INK, 7)
     s.text(at(1.55, 0)[0], at(0, 4.7)[1], t['push'], BLUE, at='start', bold=True, size=15)
     s.text(at(.14, 0)[0], at(0, -3.4)[1], t['none'], ORANGE, at='start', bold=True, size=15)
-    s.text(at(.12, 0)[0], at(0, 2.05)[1] + 6, t['start'], at='start', size=15)
+    s.text(at(.08, 0)[0], at(0, 1.05)[1] + 6, t['start'], at='start', size=15)
     return s
 
 
@@ -116,8 +117,8 @@ def circle(t, num):
         s.poly([(x + 13 * cos(w + g), y + 13 * -sin(w + g)) for g in (-pi / 2, 0, pi)], BLUE)
     s.text(*(at(5, 0)[0] + 12, at(5, 0)[1] - 10), t['high'], at='start', size=14)
     s.text(*(at(-5, 0)[0] - 12, at(-5, 0)[1] - 10), t['low'], at='end', size=14)
-    s.text(*(at(0, 5)[0] - 10, at(0, 5)[1] - 12), t['fast'], at='end', size=14)
-    s.text(*(at(0, -5)[0] + 10, at(0, -5)[1] + 22), t['fast'], at='start', size=14)
+    s.text(*(at(0, 5)[0] - 26, at(0, 5)[1] - 13), t['fast'], at='end', size=14)
+    s.text(*(at(0, -5)[0] + 14, at(0, -5)[1] + 24), t['fast'], at='start', size=14)
     return s
 
 

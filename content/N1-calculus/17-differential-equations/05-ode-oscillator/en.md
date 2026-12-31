@@ -13,13 +13,21 @@ A pole that has risen too high is pulled down by its weight, and one that is too
 
 ## What pulls, and how much
 
-Alice measured the height $y$ above the height of rest, in decimetres, and below it $y$ is negative. The time $t$ runs in seconds. The slope $y'$ is the speed, positive upwards. The slope of the speed, $y''$, says how much speed is added per second, and this is what a pull does.
+Alice measured the height $y$ above the height of rest, in decimetres, and below it $y$ is negative. The time $t$ runs in seconds. The slope $y'$ is the speed, positive upwards. The slope of the speed, $y''$, is called the **acceleration**. It says how much speed is added per second, and this is what a pull does. Suppose that the pole rises with 4 decimetres per second and the pull stays the same for two seconds:
 
-How strong is the pull? With Lummane on it the pole goes 9.8 metres deep when it is at rest, and then the water carries its whole weight. If it stands 1 decimetre higher, a piece of 1 decimetre is missing under water, and one ninety-eighth of the weight is not carried. The whole weight would add 98 decimetres per second in each second, as with any falling thing. One ninety-eighth of it adds 1. At a height of 3 decimetres it is 3, and always downwards. We count neither the friction in the water nor the water that has to move along, so this is a model. It gives a rule of a new kind:
+| Pull $y''$ | Speed at the start | After 1 second | After 2 seconds |
+|---:|---:|---:|---:|
+| −3 | 4 | 1 | −2 |
+| 0 | 4 | 4 | 4 |
+| 3 | 4 | 7 | 10 |
+
+With the pull −3 the pole has turned round before the two seconds are over.
+
+How strong is the pull? With Lummane on it the pole goes 9.8 metres deep when it is at rest, and then the water carries its whole weight. If it stands 1 decimetre higher, a piece of 1 decimetre is missing under water, and one ninety-eighth of the weight is not carried. A thing that nothing carries falls, and each second it gets faster by 98 decimetres per second. One ninety-eighth of the weight does this only by 1. At a height of 3 decimetres it is 3, and always downwards. We count neither the friction in the water nor the water that has to move along, so this is a model. It gives a rule of a new kind:
 
 $$y''=-y.$$
 
-At the start of the watch the pole was 3 decimetres above the middle and rose with 4 decimetres per second. Alice wrote down what she saw at each quarter of the way:
+At the start of the watch the pole was 3 decimetres above the middle and rose with 4 decimetres per second. Alice wrote down what she saw at each quarter of a bob:
 
 | Time (seconds) | Height $y$ | Speed $y'$ | Pull $y''$ |
 |---:|---:|---:|---:|
@@ -29,11 +37,11 @@ At the start of the watch the pole was 3 decimetres above the middle and rose wi
 | 4.71 | −4 | 3 | 4 |
 | 6.28 | 3 | 4 | −3 |
 
-![Figure 1. The height of the pole over two rounds. Where the curve is above the middle it bends down, below the middle it bends up.](figs/01-en.svg)
+![Figure 1. The height of the pole over two bobs. The orange arrows show the pull, which goes to the middle. Where the curve is above the middle it bends down, below the middle it bends up.](figs/01-en.svg)
 
-The first question can now be answered. In the middle the pull is 0. But a pull changes the speed, and a pull of 0 leaves the speed as it is. After about 2.5 seconds the pole comes down through the middle for the first time, and just there it is faster than anywhere else, with 5 decimetres per second. It has no reason to stop. Only on the other side does the pull begin to slow it.
+The first question can now be answered. In the middle the pull is 0, and a pull of 0 leaves the speed as it is. After about 2.5 seconds the pole comes down through the middle for the first time, and just there it is faster than anywhere else, with 5 decimetres per second. Only on the other side does the pull begin to slow it.
 
-## A curve that is its own bend
+## A curve that bends by its own height
 
 Which curve has a slope of its slope that is the curve itself turned over? We met two of them at the wall of taps in Chapter 16. The slope of $\sin t$ is $\cos t$, and its slope is $-\sin t$. For $\cos t$ it goes in the same way. And because the rule is linear, one may multiply them by numbers and add them. Alice took
 
@@ -41,7 +49,7 @@ $$y=3\cos t+4\sin t,\qquad y'=4\cos t-3\sin t.$$
 
 At $t=0$ this has the height 3 and the speed 4, as it should, and the slope of $y'$ is $-4\sin t-3\cos t=-y$. A movement by this rule is called a **harmonic oscillation**.
 
-At all earlier rules one number was enough for the start. Here it is not. A second pole that starts at the same height 3, but is only let go there, follows $3\cos t$. The height is the same and the tomorrow is another one. The rule speaks of the second slope, so the start needs two numbers: where the pole is, and how fast it is.
+At all earlier rules one number was enough for the start. Here it is not. A second pole that starts at the same height 3, but is only let go there, follows $3\cos t$. The rule speaks of the second slope, so the start needs two numbers: where the pole is, and how fast it is.
 
 ![Figure 2. Two poles start at the height 3. One of them has a speed of 4, the other has none, and they part at once.](figs/02-en.svg)
 
@@ -49,7 +57,7 @@ At all earlier rules one number was enough for the start. Here it is not. A seco
 
 Look at the table once more. The heights are 3, 4, −3, −4, and the speeds are 4, −3, −4, 3. In each row the two squares add up to $9+16=25$. Oliver drew a map on the wet boards of the boat, with the height to the right and the speed upwards, and marked each row as a point. All of them lay on a circle of radius 5.
 
-![Figure 3. Height and speed as one point. It runs round a circle, in the direction of the clock.](figs/03-en.svg)
+![Figure 3. Height and speed as one point: the first number is the height, the second the speed. The point runs round a circle, in the direction of the clock.](figs/03-en.svg)
 
 Between the rows it is no different, and one sees this from a slope. The sum $y^2+(y')^2$ has the slope $2yy'+2y'y''$. By the rule $y''$ is $-y$, so this is $2yy'-2y'y=0$. What has the slope 0 does not change (Chapter 8). At the top all of the 25 is height, in the middle all of it is speed, and on the way the one is changed into the other. The sum is called the **energy** of the movement, up to a fixed factor.
 
@@ -63,25 +71,27 @@ So the pole cannot come to rest, for at rest the sum would be 0. It cannot rise 
 | I passed it from above, in flight,
 |     I passed it from below.
 |
-| When I am high, my speed is spent,
-|     When fast, I'm in between,
-| And where I stop I never meant
-|     To stop, or to be seen.
+| When I stand still, I am too high
+|     Or just as much too low,
+| And at the middle I rush by,
+|     The fastest that I go.
 :::
 
 ## No other tomorrow
 
 Could the pole do anything else with the start 3 and 4? In 17.2 and 17.4 a glass decided this. Here the energy does it. Suppose that a second solution began with the same height and the same speed. We take the difference $z$ of the two. In it the starts cancel, so $z$ begins with the height 0 and the speed 0. The rule holds for $z$ as well, since $z''=-y_1+y_2=-z$. So the sum $z^2+(z')^2$ does not change, and at the start it is $0+0$. Two squares have the sum 0 only if both are 0. Therefore $z$ is 0 at all times, and the two solutions are one.
 
-So $3\cos t+4\sin t$ is not merely a curve that fits. It is the only one. For a start with the height $a$ and the speed $b$ it is $a\cos t+b\sin t$, and there is nothing beyond this.
+So $3\cos t+4\sin t$ is the only solution with this start. For a start with the height $a$ and the speed $b$ it is $a\cos t+b\sin t$, and there is nothing beyond this.
 
 ## How long does one bob take?
 
-Oliver now jumped up and down in the boat until waves ran, and the pole rose 8 decimetres instead of 5. He expected longer bobs, since the way is longer. The watch said 6.28 seconds, as before. With $a$ and $b$ one changes how large the circle is. How long one round takes is in the cosine and the sine, and it is $2\pi$ for all of them. A pole that goes higher has a longer way, and it is faster by just as much.
+Oliver now jumped up and down in the boat until waves ran and pushed the pole. When the water was calm again, the pole rose 8 decimetres instead of 5. He expected longer bobs, since the way is longer. The watch said 6.28 seconds, as before. Each movement is $a\cos t+b\sin t$, and cosine and sine are back at their start after $2\pi$, whatever $a$ and $b$ are. A pole that goes higher has a longer way, and it is faster by just as much.
 
 ![Figure 4. Three heights, one time. All of them are through the middle at the same moment.](figs/04-en.svg)
 
-What does change the time is the pole. With a quarter of the depth, the same decimetre is four times as large a part of the weight, so the rule is $y''=-4y$. Its solutions are made of $\cos2t$ and $\sin2t$, because each of the two slopes brings a factor of 2. They are round in half the time, in 3.14 seconds. For a thing of the mass $m$ on a spring of the stiffness $\kappa$ the rule is $y''=-\frac{\kappa}{m}y$, and one round takes $2\pi\sqrt{\frac m\kappa}$.
+What does change the time is the pole. With a quarter of the depth, the same decimetre is four times as large a part of the weight, so the rule is $y''=-4y$. Its solutions are made of $\cos2t$ and $\sin2t$, because each of the two slopes brings a factor of 2. They are round in half the time, in 3.14 seconds.
+
+With a spring it is the same. The **stiffness** $\kappa$ of a spring (a Greek k, kappa) is its force for each metre of stretch, in newtons per metre. At the stretch $y$ it pulls back with the force $\kappa y$. A force of 1 newton gives a mass of 1 kilogram the acceleration 1, in metres, and twice the mass only half of that. So the mass $m$ stands below: $y''=-\frac{\kappa}{m}y$. One round takes $2\pi\sqrt{\frac m\kappa}$.
 
 | What is changed | Time for one round |
 |---|---|
@@ -89,7 +99,7 @@ What does change the time is the pole. With a quarter of the depth, the same dec
 | Four times the mass on the spring | twice as long |
 | Four times the stiffness | half as long |
 
-This is of use where no scale works. In a space station nothing weighs anything, so a person is strapped to a seat on a spring, and one measures how long a swing takes. With 600 newtons per metre and 2.3 seconds, seat and person together have a mass of about 80 kilograms.
+This is of use where no scale works. In a space station every scale shows 0, so a person is strapped to a seat on a spring, and one measures how long a swing takes. With 600 newtons per metre and 2.3 seconds, seat and person together have a mass of about 80 kilograms.
 
 ![Figure 5. A mass on a spring. Four times the mass has twice the time.](figs/05-en.svg)
 
@@ -113,7 +123,7 @@ Towards evening Lummane had come to rest at last and tied the rope. They climbed
 >
 > **Other springs.** For $\omega>0$ the solutions of $y''+\omega^2y=0$ are $a\cos\omega x+b\sin\omega x$. Their period is $\frac{2\pi}{\omega}$.
 
-How to read the signs: $\varphi$ (phi) says how far the wave is shifted. For the pole $R=5$ and $\varphi\approx0.93$, so it was highest after 0.93 seconds. The letter $\omega$ (omega) says how fast one goes round. For a spring $\omega=\sqrt{\kappa/m}$, and $\kappa$ (kappa) is the force per metre of stretching.
+How to read the signs: $\varphi$ (phi) says how far the wave is shifted. For the pole $R=5$ and $\varphi\approx0.93$, so it was highest after 0.93 seconds. The letter $\omega$ (omega) says how fast one goes round. For a spring $\omega=\sqrt{\kappa/m}$, and $\kappa$ is the stiffness.
 
 *Proof.* Let $z=y-a\cos x-b\sin x$. Then $z''+z=0$ and $z(0)=z'(0)=0$. For $E=z^2+(z')^2$ one gets $E'=2z'(z+z'')=0$. So $E$ is constant, and $E=E(0)=0$. Therefore $z=0$. In the same way $\bigl(y^2+(y')^2\bigr)'=0$.
 
