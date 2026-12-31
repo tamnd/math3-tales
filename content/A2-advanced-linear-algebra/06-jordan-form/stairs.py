@@ -4,6 +4,7 @@ A matrix is a tuple of rows, and its entries are whole numbers or fractions. The
 In the pictures a stair goes up to the right. Step 1 is the lowest one and stands on the left. A beat moves everything one step to the left and down.
 """
 from fractions import Fraction as F
+from math import hypot
 
 from sheet import BLUE, GREY, INK, ORANGE
 
@@ -104,13 +105,6 @@ def stair(s, x, y, k, w=46, h=26, balls=None, colour=ORANGE, fill=WOOD, names=No
         s.text(x + (j + .5) * w, y - (j + 1) * h + 18, word, size=14)
 
 
-def fall(s, x1, y1, x2, y2, colour=INK, width=2):
-    """The arrow of a fall: up a little, over the edge and down."""
-    top = min(y1, y2) - 14
-    s.path(f'M{x1} {y1}C{x1 - 4} {top} {x2 + 6} {top} {x2} {y2 - 6}', stroke=colour, width=width)
-    s.poly([(x2 - .5, y2), (x2 - 4, y2 - 10), (x2 + 6, y2 - 8)], fill=colour)
-
-
 def dots(s, x, y, sizes, gap=30, r=9, gone=0, colour=BLUE):
     """The dot diagram: one column for each stair, step 1 in the first row. The first rows that are gone after some beats are empty rings."""
     for i, size in enumerate(sizes):
@@ -119,3 +113,12 @@ def dots(s, x, y, sizes, gap=30, r=9, gone=0, colour=BLUE):
                 s.ring(x + i * gap, y + j * gap, r - 1, colour=GREY, dash='')
             else:
                 s.dot(x + i * gap, y + j * gap, colour, r)
+
+
+def bend(s, x1, y1, cx, cy, x2, y2, colour=INK, width=2, dash=''):
+    """A curved arrow from (x1, y1) to (x2, y2). The curve is drawn towards the point (cx, cy)."""
+    long = hypot(x2 - cx, y2 - cy) or 1
+    ux, uy = (x2 - cx) / long, (y2 - cy) / long
+    s.path(f'M{x1:.1f} {y1:.1f}Q{cx:.1f} {cy:.1f} {x2 - 8 * ux:.1f} {y2 - 8 * uy:.1f}', stroke=colour, width=width,
+           extra=f'stroke-dasharray="{dash}"' if dash else '')
+    s.poly([(x2, y2), (x2 - 10 * ux - 4.5 * uy, y2 - 10 * uy + 4.5 * ux), (x2 - 10 * ux + 4.5 * uy, y2 - 10 * uy - 4.5 * ux)], fill=colour)

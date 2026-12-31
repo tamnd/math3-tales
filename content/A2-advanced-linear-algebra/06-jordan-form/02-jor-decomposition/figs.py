@@ -80,7 +80,7 @@ def room_two(lang, t, num):
 
 def cutting(lang, t, num):
     s, w, h = Sheet(700, 236), 50, 38
-    for j, word in enumerate(t['rooms']):
+    for j in range(2):
         s.text(350 + 230 * j, 30, t['behind'].format(j + 2), bold=True)
     for i, v in enumerate(FLOOR):
         y, two, three = 46 + i * 62, *cut(v)

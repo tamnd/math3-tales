@@ -32,7 +32,7 @@ The file `stairs.py` has the exact sums with matrices and the drawing of a stair
 | 6.5 | One count is not enough. 3 and 1, and 2 and 2, agree after one beat | The first fall says all | Oliver guesses after one beat |
 | 6.5 | Two matrices over a field in which $\chi$ splits are similar if and only if the ranks agree for each root | $\chi$ and $m$ are enough | Two catalogues with 2 and 2, and 2 and 1 and 1 |
 | 6.5 | Blocks for other numbers never lose rank. Number Eight: 8, 6, 5, 4, 4 | All eight dials take part in the count | Four numbers that stay |
-| 6.6 Computing | A change of size $\varepsilon$ in the plate moves a number of a stair of $n$ steps by $\varepsilon^{1/n}$ | A small fault stays small | The two weighings disagree for the first time |
+| 6.6 Computing | A change of the size $\varepsilon$ in the plate moves the number for a stair of $n$ steps by $\varepsilon^{1/n}$ | A small fault stays small | The two weighings disagree for the first time |
 | 6.6 | The Jordan form is not continuous. For measured or rounded numbers it cannot be decided | One needs more digits | A dial that shows 0.0000 |
 | 6.6 | Exact plates and proofs use the Jordan form. Programs with rounding use the Schur form and singular values with a tolerance | The Jordan form is useless | Two drawers |
 | 6.7 Functions | $J_k(\lambda)^m$ has the entries $\binom mj\lambda^{m-j}$ | A power of a block has only powers in it | A letter from the neighbour below |
