@@ -14,13 +14,13 @@ On the east side stood the little houses East 0, East 1, East 2 and so on, a row
 | on the east side opens West | 0 | 2 | 4 | 6 | 8 | 10 |
 | on the west side opens East | 0 | 2 | 4 | 6 | 8 | 10 |
 
-![Figure 1. The keys that hang in the east open only houses with even numbers in the west, and it is the same the other way round. The lines from 4 to 7 lead out of the picture.](figs/01-en.svg)
+![Figure 1. The keys that hang in the east open only houses with even numbers in the west, and it is the same the other way round. The keys in the houses 4, 5, 6 and 7 open houses outside the picture.](figs/01-en.svg)
 
-All the houses of the east together reach only the even numbers of the west. For West 1, West 3 and West 5 there is no key. So the west is twice as large, said Oliver. Then he walked round the wall and saw the same thing from behind, and now the east was twice as large as the west. He sat down on the grass. With umbrellas one would call the police at this point.
+All the houses of the east together reach only the even numbers of the west. For West 1, West 3 and West 5 there is no key. So the west is twice as large, said Oliver. Then he walked round the wall and saw the same thing from behind, and now the east was twice as large as the west. He sat down on the grass.
 
-What had he really seen? Each house in the east has a house of its own in the west, namely the one that its key opens. In such a case we say that the east is **at most as large** as the west. This does not say that the east is a part of the west. It says only that it *fits* into the west, one to one. And the west is at most as large as the east as well.
+What had he really seen? Each house in the east has a house of its own in the west, namely the one that its key opens. In such a case we say that the east is **at most as large** as the west. This says only that it *fits* into the west, one to one. And the west is at most as large as the east as well.
 
-For finite numbers the matter is quickly settled. If the first is at most the second and the second is at most the first, they are equal. But on both sides houses are left over here, and endless rows have surprised us before. Can the houses really be paired, so that no house is left alone on either side?
+For finite numbers the matter is quickly settled. If the first is at most the second and the second is at most the first, they are equal. But on both sides houses are left over here, and endless rows have surprised us before. With the numbers on the doors it is easy: East 0 with West 0, East 1 with West 1, and so on. But most collections have no numbers on their doors. Can one also pair the houses if one uses nothing but the keys?
 
 ## The silver key
 
@@ -42,10 +42,10 @@ So one must use some keys from the east and some from the west. But which? He le
 | And behind it a key for the next on the trail,
 | And there's always one more, and the garden is wide.
 |
-| Now walk the way back, to the door where you were.
-| There is one key at most that unlocks any door.
-| So the path never forks, and you never can err,
-| And perhaps there's a lock with no key any more.
+| Now turn and walk back on the path through the grass.
+| For each lock that you meet there is one key, no more.
+| So the path never forks at a house that you pass,
+| And where it begins there's no key to the door.
 :::
 
 ## Following a chain
@@ -74,8 +74,8 @@ So one begins with the house that has the fewest possibilities. If the chain beg
 |---|---|---|
 | in the east | the east | East 1 with West 2, East 4 with West 8 |
 | in the west | the west | West 1 with East 2, West 4 with East 8 |
-| nowhere, it is a ring | the east | East 0 with West 0 |
 | nowhere, it comes from endlessly far away | the east | not in this garden |
+| nowhere, it is a ring | the east | East 0 with West 0 |
 
 ![Figure 4. The four kinds of chains and their pairs. The grey frames show which two houses belong together.](figs/04-en.svg)
 
@@ -97,15 +97,15 @@ It is often hard to find a pairing, and easy to find two ways of fitting in. Thr
 
 ![Figure 5. The ribbon with both ends, made half as long, fits into the ribbon without ends. The number x goes to one half of x plus one quarter.](figs/05-en.svg)
 
-**Fractions.** Give each positive fraction in lowest terms a key number: $\frac23$ gets $2^2\cdot3^3=4\cdot27=108$. A number can be taken apart into primes in one way only, so no two fractions get the same number. And the whole numbers fit into the positive fractions: 0, 1, 2 go to $\frac11,\frac21,\frac31$. So both have the same size, and the cat need not walk at all.
+**Fractions.** Give each positive fraction in lowest terms a whole number: $\frac23$ gets $2^2\cdot3^3=4\cdot27=108$. A number can be taken apart into primes in one way only, so no two fractions get the same number. And the whole numbers fit into the positive fractions: 0, 1, 2 go to $\frac11,\frac21,\frac31$. So both have the same size, and the cat need not walk at all.
 
-**Numbers and drums.** From each drum pattern Oliver's digits make a number between 0 and 1: a rest gives a 4, a strike gives a 5. Different patterns give different numbers. For the way back we take the queue of all fractions, with those below 0 too. A number $x$ becomes the pattern that strikes at beat $k$ if fraction $k$ in the queue is smaller than $x$. Between two different numbers there is always a fraction (this we take on trust, and volume N1 proves it in Chapter 1). At the beat of this fraction the two patterns are different. So there are as many numbers on the line as drum patterns.
+**Numbers and drums.** From each drum pattern Oliver's digits make a number between 0 and 1: a rest gives a 4, a strike gives a 5. Different patterns give different numbers. For the way back we take the queue of all fractions, with those below 0 too. A number $x$ becomes the pattern that strikes at beat $k$ if fraction $k$ in the queue is smaller than $x$. Between two different numbers there is always a fraction (this we take on trust, and volume N1 proves it in Chapter 1). For example, $\frac{101}{200}=0.505$ lies between $0.5$ and $0.51$. At the beat of this fraction the pattern of $0.5$ rests and the pattern of $0.51$ strikes, so the two patterns are different. So there are as many numbers on the line as drum patterns.
 
-Be careful with one thing. One needs a way *there* and a way *back*. The whole numbers fit into the line, as $0,1,2,\dots$ and also as $0,-1,-2,\dots$ These are two ways, but both go in the same direction, and they prove nothing.
+Be careful with one thing. One needs a way *there* and a way *back*. The whole numbers fit into the line, as $0,1,2,\dots$ and also as $0,-1,-2,\dots$ But both ways go in the same direction, so they do not show that the sizes are the same.
 
 ## The road so far
 
-![Figure 6. What rests on what. The two rules about the keys make the chains, the chains make the pairs, and the pairs open the gate.](figs/06-en.svg)
+![Figure 6. What rests on what. From the two rules about the keys we get the chains, and we cut these into pairs.](figs/06-en.svg)
 
 The porter oiled the gate and hung the silver key round his neck, although nothing had to be locked any more.
 
@@ -139,7 +139,7 @@ Now all sizes can be put on a shelf, said Alice, the smaller ones below and the 
 
 Here $A$ is the east and $B$ is the west. The key in $x$ opens $f(x)$, and $g^{-1}(x)$ is the house in which the key to $x$ hangs. If the chain begins in $B$, then $x$ is not its first house, so there is such a key, and $g^{-1}(x)$ makes sense.
 
-In the last line $[0,1]$ is the ribbon with both ends and $(0,1)$ the one without them. That an interval has the size of the whole line $\mathbb R$ was shown in Tale 10.1, and $\mathcal P(\mathbb N)$ is the collection of all clubs in the hotel, or of all drum patterns.
+In the last line $[0,1]$ is the ribbon with both ends and $(0,1)$ the one without them. Tale 10.1 has shown that an interval has the size of the whole line $\mathbb R$, and $\mathcal P(\mathbb N)$ is the collection of all clubs in the hotel, or of all drum patterns.
 
 ## Alice's notebook
 

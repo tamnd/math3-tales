@@ -27,19 +27,19 @@ TEXT = {
                 'The usual rules and two worlds in which they hold', 'What rests on what: two worlds show that rules do not settle a question']),
     'vi': dict(
         shelves=[('câu lạc bộ các điệu trống', 'và còn nữa ở trên'), ('cỡ của các điệu trống', 'mọi số trên trục số'), None,
-                 ('cỡ của các căn phòng', 'số nguyên, phân số'), ('0, 1, 2, 3, ...', 'các cỡ hữu hạn')],
+                 ('cỡ của các căn phòng', 'số tự nhiên, phân số'), ('0, 1, 2, 3, ...', 'các cỡ hữu hạn')],
         nothing='ở giữa không có gì', open='?', shoes='giày: luôn lấy chiếc trái', socks='tất: chiếc nào?',
         rooms='cỡ của các căn phòng', drums='cỡ của các điệu trống', middle='ở giữa',
         left=['số chẵn', 'mọi phân số', 'số có tên gọi'], right=['các số từ 0 đến 1', 'chỉ có chữ số 4 và 5'],
         hotel={'A': 'khách sạn A', 'B': 'khách sạn B'}, says={'A': 'có người tự chào mình: có', 'B': 'có người tự chào mình: không'},
-        rules=('các quy tắc thông thường', 'giữ ở cả hai thế giới'), empty='thế giới không có cỡ nào ở giữa', full='thế giới có một cỡ ở giữa',
+        rules=('các quy tắc thông thường', 'đúng ở cả hai thế giới'), empty='thế giới không có cỡ nào ở giữa', full='thế giới có một cỡ ở giữa',
         who=('Gödel 1938', 'Cohen 1963'),
-        a=('một thế giới, đáp án có', 'giữ mọi quy tắc'), b=('một thế giới, đáp án không', 'giữ mọi quy tắc'),
-        c=('bộ quy tắc không giải quyết', 'không chứng minh được có hay không'), d=('tiên đề chọn', 'từ các quy tắc còn lại'),
+        a=('một thế giới, đáp án có', 'mọi quy tắc đều đúng'), b=('một thế giới, đáp án không', 'mọi quy tắc đều đúng'),
+        c=('bộ quy tắc không giải quyết', 'không chứng minh, không bác bỏ được'), d=('tiên đề chọn', 'từ các quy tắc còn lại'),
         e=('giả thuyết continuum', 'từ mọi quy tắc thông thường'),
         titles=['Năm ngăn để các cỡ, ngăn giữa phòng và điệu trống còn trống', 'Hành lang có những đôi giày và những đôi tất',
                 'Các lần thử của bác trực đêm, xếp về bên trái và bên phải', 'Hai khách sạn có những vị khách chào nhau',
-                'Các quy tắc thông thường và hai thế giới giữ các quy tắc ấy', 'Cái gì dựa trên cái gì: hai thế giới cho thấy bộ quy tắc không giải quyết được']),
+                'Các quy tắc thông thường và hai thế giới trong đó các quy tắc ấy đều đúng', 'Cái gì dựa trên cái gì: hai thế giới cho thấy bộ quy tắc không giải quyết được']),
 }
 
 
@@ -114,7 +114,8 @@ def hotels(t, num):
         if (0, 0) in greets:
             s.rect(x0 + 206, 84, 66, 134, '#e4eef5', DARK, 3, r=20)
             s.add(kit.person(('officer', dict(coat='#4f7f52', hair='#5b4636')), x0 + 239, 212, .66, -1))
-            s.arrow(x0 + 136, 128, x0 + 200, 128, INK, 2.2)
+            s.line(x0 + 136, 128, x0 + 200, 128, INK, 2.2)
+            s.line(x0 + 200, 128, x0 + 200, 156, INK, 2.2)
             s.arrow(x0 + 200, 156, x0 + 136, 156, INK, 2.2)
         else:
             s.arrow(x0 + 110, 128, x0 + 210, 128, INK, 2.2)

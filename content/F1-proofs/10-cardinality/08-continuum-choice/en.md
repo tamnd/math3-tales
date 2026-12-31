@@ -20,9 +20,9 @@ Alice wanted to look at it calmly, and for this the sizes had to be put in order
 
 Is there something between the finite sizes and the rooms? No. Take any collection that is not finite. Pick one member and give it room 0. Pick another one and give it room 1, then another one for room 2, and so on. The collection never runs out, or else it would be finite. So each room gets a member, and the rooms fit into the collection. The size of the rooms is the smallest endless size.
 
-![Figure 1. The shelves in the cupboard. Between the finite sizes and the rooms there is nothing. Nobody has written anything on the shelf between the rooms and the drums.](figs/01-en.svg)
+![Figure 1. The shelves in the cupboard. Between the finite sizes and the rooms there is nothing. On the shelf between the rooms and the drums stands only a question mark.](figs/01-en.svg)
 
-Professor Abel had listened with closed eyes. Pick one, he repeated. Then pick another one, and so on without end. According to which rule?
+Professor Abel had listened with closed eyes, and he had an objection. We are to pick one member, then another one, and so on without end. But which rule tells us which one to pick?
 
 ## Shoes and socks
 
@@ -32,7 +32,9 @@ Now take one sock from each pair. The two socks of a pair are alike, and none of
 
 ![Figure 2. For the shoes there is one rule for all doors. For the socks one would need endlessly many decisions.](figs/02-en.svg)
 
-Mathematics has a rule that helps here. It says: if you have a family of collections, and none of them is empty, then there is a choice of one member from each. It does not say how to find it. This is the **axiom of choice**. An axiom is a basic rule, one that is not proved and from which one proves the rest. In Tale 10.4 we chose a guest list for each of endlessly many houses, and just now we chose a member for each room. Both times we have used this rule.
+Mathematics has a rule that helps here. It says: if you have a family of collections, and none of them is empty, then there is a choice of one member from each. It does not say how to find it. This is the **axiom of choice**. An axiom is a basic rule, one that is not proved and from which one proves the rest. In Tale 10.4 we needed it to choose a guest list for each of endlessly many houses.
+
+It also answers the professor. We use it once, for all parts of our collection that are not empty. Then each such part has one chosen member. Room 0 gets the member that was chosen for the whole collection. Room 1 gets the one that was chosen for what is left, and so on. Now there is a rule at each step.
 
 ::: {.verse}
 **Shoes and Socks**
@@ -48,7 +50,7 @@ Mathematics has a rule that helps here. It says: if you have a family of collect
 | But who chooses at all, when there's always one more?
 :::
 
-With this rule any two sizes can be compared, so that all sizes fit on one ladder of shelves. This we take on trust. The rule also has a strange result, which we take on trust too. A solid ball can be cut into finitely many pieces, and from these pieces one can put together two balls, each as large as the first. No knife can do this, for the pieces are so ragged that no volume can be given to them. The usual mathematics accepts the rule all the same, and this book does it too.
+With this rule any two sizes can be compared, so that all sizes fit on one ladder of shelves. This we take on trust. The usual mathematics accepts the rule, and this book does it too.
 
 ## The gap
 
@@ -57,7 +59,7 @@ Now back to the card. The porter had tried it himself, on quiet nights, with one
 | Collection of numbers | Its size | Why |
 |---|---|---|
 | the even numbers, all fractions | the rooms | Tales 10.1 and 10.3 |
-| all numbers that have a name | the rooms | Tale 10.5 |
+| all numbers that have a name in our language | the rooms | Tale 10.5 |
 | all numbers from 0 to 1 | the drums | Tale 10.7 |
 | all decimals between 0 and 1 with only 4 and 5 as digits | the drums | read 4 as a rest and 5 as a strike |
 
@@ -88,13 +90,15 @@ Do they tell us whether some guest greets himself? The professor drew two hotels
 
 ![Figure 4. Two hotels with the same three rules. An arrow means that somebody greets. In hotel A the question has the answer yes, and in hotel B it has the answer no.](figs/04-en.svg)
 
-Why can it not be proved? A proof from the three rules would hold in each hotel with these rules, so also in hotel B. But there it is false. And a proof of the opposite would hold in hotel A, and there *that* is false. So no proof exists, neither for yes nor for no. This does not mean that nobody has found one. We *know* that there is none, and we know it from two pictures. One says that the question is **independent** of the rules.
+Why can it not be proved? A proof from the three rules would hold in each hotel with these rules, so also in hotel B. But there it is false. And a proof of the opposite would hold in hotel A, and there *that* is false. So no proof exists, neither for yes nor for no. We *know* this, and we know it from two pictures. One says that the question is **independent** of the rules.
 
 In each single hotel the question has a clear answer. It is only that the rules do not say in which hotel we live. If one adds a fourth rule, "Nobody greets himself", then the question is settled. But then one plays a different game.
 
 ## What has been proved
 
-And the card? For collections there are usual rules too, about ten of them, and nearly all of mathematics can be proved from them. The axiom of choice is one of them. In 1938 Kurt Gödel described a world of collections in which all these rules hold and in which nothing lies between the rooms and the drums. In 1963 Paul Cohen found a way to build a world in which all these rules hold too, and in which there *is* something in between.
+And the card? For collections there are usual rules too, about ten of them, and nearly all of mathematics can be proved from them. The axiom of choice is one of them.
+
+Each hotel of the professor was a small world: some guests, and a list that says who greets whom. In such a world one can check each rule. A world of collections has some things that are called collections, and it says which of them is a member of which. Here too one can check each rule. In 1938 Kurt Gödel described a world of collections in which all these rules hold and in which nothing lies between the rooms and the drums. In 1963 Paul Cohen found a way to build a world in which all these rules hold too, and in which there *is* something in between.
 
 Such a world cannot be drawn on a laundry list. We take the two results on trust, and volume F3 comes back to them. One condition belongs to them: the usual rules must not contradict each other. From rules that contradict each other everything can be proved, yes and no at once. Nobody has ever met such a contradiction.
 
@@ -105,7 +109,7 @@ Such a world cannot be drawn on a laundry list. We take the two results on trust
 
 ![Figure 5. The rules of collections stand in the middle. In one world the gap is empty, in another it is not, and the rules hold in both.](figs/05-en.svg)
 
-So Oliver can go to bed. Whoever brings a proof from the usual rules, for yes or for no, has made a mistake somewhere, or has found a contradiction in the rules. This is no opinion and no matter of taste. It is a theorem, and its subject is the rules.
+So Oliver can go to bed. Whoever brings a proof from the usual rules, for yes or for no, has made a mistake somewhere, or has found a contradiction in the rules. This is a theorem about the rules.
 
 Is the story of the card over, then? Some people say that nothing more is to be asked. Others look for a new rule that is so convincing that all would accept it, and that settles the question. Up to now they have not agreed on one.
 
@@ -113,7 +117,7 @@ Is the story of the card over, then? Some people say that nothing more is to be 
 
 ![Figure 6. What rests on what. Two worlds with the same rules show that the rules do not settle a question. For choice and for the gap there are such worlds.](figs/06-en.svg)
 
-The porter took a stamp and pressed it on the card with care: *Cannot be answered with the rules of the house. Proved.* Then he put it back between the glove and the umbrella.
+The porter took a stamp and pressed it on the card with care: *If the rules of the house do not contradict each other, they cannot answer this. Proved.* Then he put it back between the glove and the umbrella.
 
 ::: {.verse}
 **The Card in the Cupboard**
@@ -125,8 +129,8 @@ The porter took a stamp and pressed it on the card with care: *Cannot be answere
 |
 | It is not that we'd find it if only we'd stay,
 | And it is not a question of taste or of play.
-| We know what the rules can and cannot decide,
-| And the card in the cupboard has nothing to hide.
+| There is proof that the rules by themselves can't decide,
+| For they hold in two worlds that stand here side by side.
 :::
 
 Tomorrow the three travellers had to leave, and Alice wanted to take something with her: the reason that no list holds all drums. The porter scratched his ear. At the station, he said, there is a small window, and behind it sits a clerk who checks what guests take along. The form has half a page. How do you get an endless list onto half a page?
@@ -142,7 +146,7 @@ Tomorrow the three travellers had to leave, and Alice wanted to take something w
 >
 > **What is known.** Suppose that the usual axioms do not contradict each other. Then the continuum hypothesis cannot be refuted from them (Gödel, 1938) and cannot be proved from them (Cohen, 1963). The same is true for the axiom of choice and the other axioms.
 
-The usual axioms are called ZFC, after Ernst Zermelo and Abraham Fraenkel, and C stands for choice. The sign $\aleph$ is the first letter of the Hebrew alphabet. The line $\mathbb N\prec S\prec\mathbb R$ says that $S$ is larger in size than the whole numbers and smaller than the line.
+The usual axioms are called ZFC, after Ernst Zermelo and Abraham Fraenkel, and C stands for choice. The sign $\aleph$ is the first letter of the Hebrew alphabet. The formula $\mathbb N\prec S\prec\mathbb R$ says that $S$ is larger in size than the whole numbers and smaller in size than the collection of all numbers of the line.
 
 A claim is **independent** of some axioms if they can neither prove nor refute it. To show this one gives two worlds. In both of them the axioms hold, and in one the claim is true, in the other it is false.
 
@@ -176,6 +180,6 @@ Cantor's theorem and the theorem with the two keyholes do not need the axiom of 
 
 *Source: Stanford Encyclopedia of Philosophy, "The Continuum Hypothesis".*
 
-**A rule that made a storm.** In 1904 Ernst Zermelo stated the axiom of choice in order to prove that each collection can be put into an order in which each part that is not empty has a first member. Many mathematicians protested, because the rule promises a choice and does not say how it is made. Stefan Banach and Alfred Tarski published their two balls from one ball in 1924. By then it had become clear that many well-known proofs had used the rule, as we did for the lowest endless shelf.
+**A rule that made a storm.** In 1904 Ernst Zermelo stated the axiom of choice in order to prove that each collection can be put into an order in which each part that is not empty has a first member. Many mathematicians protested, because the rule promises a choice and does not say how it is made. In 1924 Stefan Banach and Alfred Tarski used it to prove that a solid ball can be cut into finitely many pieces from which one can put together two balls, each as large as the first. By then it had become clear that many well-known proofs had used the rule, as we did for the lowest endless shelf.
 
 *Source: Stanford Encyclopedia of Philosophy, "The Axiom of Choice".*

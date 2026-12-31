@@ -5,7 +5,7 @@ quote: "Bên nào cũng hỏi tôi bên nào là mặt trước. Với bên nào
 by: "Cánh cổng vườn, nói riêng"
 ---
 
-Bức tường trong vườn cũ đến nỗi chẳng ai còn nhớ nó che cho bên nào khỏi bên nào.
+Bức tường trong vườn đã cũ đến nỗi chẳng ai còn nhớ nó che cho bên nào khỏi bên nào.
 
 Bên đông có những ngôi nhà nhỏ mang tên Đông 0, Đông 1, Đông 2, ..., thành một dãy vô tận. Bên tây có Tây 0, Tây 1, Tây 2, ... Nhà nào cũng có một chiếc chìa khóa treo trên đinh. Sau bữa trưa, bốn người đi từng nhà để thử chìa. Chìa treo trong nhà Đông 3 mở nhà Tây 6. Chìa treo trong nhà Tây 5 mở nhà Đông 10. Đến giờ uống trà thì quy luật đã rõ: chìa nào cũng mở ngôi nhà ở bên kia mang số gấp đôi.
 
@@ -14,23 +14,23 @@ Bên đông có những ngôi nhà nhỏ mang tên Đông 0, Đông 1, Đông 2,
 | ở bên đông mở nhà Tây | 0 | 2 | 4 | 6 | 8 | 10 |
 | ở bên tây mở nhà Đông | 0 | 2 | 4 | 6 | 8 | 10 |
 
-![Hình 1. Chìa treo ở bên đông chỉ mở những nhà số chẵn ở bên tây, và theo chiều ngược lại cũng vậy. Các đoạn từ 4 đến 7 đi ra ngoài hình.](figs/01-vi.svg)
+![Hình 1. Chìa treo ở bên đông chỉ mở những nhà số chẵn ở bên tây, và theo chiều ngược lại cũng vậy. Chìa trong các nhà 4, 5, 6 và 7 mở những nhà nằm ngoài hình.](figs/01-vi.svg)
 
-Mọi nhà bên đông gộp lại cũng chỉ với tới các số chẵn ở bên tây. Tây 1, Tây 3, Tây 5 không có chìa nào mở. Vậy là bên tây lớn gấp đôi, Oliver bảo. Rồi cậu đi vòng qua bức tường, thấy ở mặt sau cũng y như thế, và bây giờ bên đông lại lớn gấp đôi bên tây. Cậu ngồi phịch xuống cỏ. Với những chiếc ô mà gặp chuyện này thì người ta đã gọi cảnh sát.
+Mọi nhà bên đông gộp lại cũng chỉ với tới các số chẵn ở bên tây. Tây 1, Tây 3, Tây 5 không có chìa nào mở. Vậy là bên tây lớn gấp đôi, Oliver bảo. Rồi cậu đi vòng qua bức tường, thấy ở mặt sau cũng y như thế, và bây giờ bên đông lại lớn gấp đôi bên tây. Cậu ngồi phịch xuống cỏ.
 
-Thật ra cậu đã thấy gì? Mỗi nhà bên đông có riêng một nhà ở bên tây, đó là nhà mà chìa của nó mở. Khi ấy ta nói bên đông **không lớn hơn** bên tây. Nói thế không có nghĩa bên đông là một phần của bên tây. Nó chỉ có nghĩa là bên đông *xếp vừa* vào bên tây, mỗi nhà một chỗ riêng. Và bên tây cũng không lớn hơn bên đông.
+Thật ra cậu đã thấy gì? Mỗi nhà bên đông có riêng một nhà ở bên tây, đó là nhà mà chiếc chìa treo trong nó mở được. Khi ấy ta nói bên đông **không lớn hơn** bên tây. Nói thế chỉ có nghĩa là bên đông *xếp vừa* vào bên tây, mỗi nhà một chỗ riêng. Và bên tây cũng không lớn hơn bên đông.
 
-Với các số hữu hạn thì chuyện này xong ngay. Nếu số thứ nhất không lớn hơn số thứ hai, và số thứ hai không lớn hơn số thứ nhất, thì hai số bằng nhau. Nhưng ở đây bên nào cũng thừa ra những ngôi nhà, và các dãy vô tận đã từng làm ta bất ngờ. Liệu có ghép cặp được các ngôi nhà sao cho cả hai bên không nhà nào lẻ loi không?
+Với các số hữu hạn thì chuyện này xong ngay. Nếu số thứ nhất không lớn hơn số thứ hai, và số thứ hai không lớn hơn số thứ nhất, thì hai số bằng nhau. Nhưng ở đây bên nào cũng thừa ra những ngôi nhà, và các dãy vô tận đã từng làm ta bất ngờ. Nhìn số trên cửa thì dễ thôi: Đông 0 với Tây 0, Đông 1 với Tây 1, và cứ thế. Nhưng phần lớn các tập hợp không có số ghi trên cửa. Nếu chỉ dựa vào những chiếc chìa thì có ghép cặp được các ngôi nhà không?
 
 ## Chiếc chìa bạc
 
 Giữa bức tường là một cánh cổng có hai lỗ khóa, một ở mặt đông, một ở mặt tây. Bên cạnh treo một chiếc chìa bằng bạc, kèm một tấm nhãn chữ nhỏ.
 
-*Hãy ghép cho các nhà bạn cặp ở bên kia, mỗi nhà không quá một bạn cặp. Trong mỗi cặp, một nhà phải giữ chìa của nhà kia. Tôi xoay được ở mặt đông nếu bên đông không nhà nào lẻ loi. Tôi xoay được ở mặt tây nếu bên tây không nhà nào lẻ loi. Muốn mở cổng phải được cả hai.*
+*Hãy ghép cho các nhà bạn cặp ở bên kia, mỗi nhà không quá một bạn cặp. Trong mỗi cặp, chìa treo trong nhà này phải mở được nhà kia. Tôi xoay được ở mặt đông nếu bên đông không nhà nào lẻ loi. Tôi xoay được ở mặt tây nếu bên tây không nhà nào lẻ loi. Muốn mở cổng phải được cả hai.*
 
-Oliver nhanh tay. Cậu ghép mỗi nhà bên đông với nhà mà chìa của nó mở: Đông 1 với Tây 2, Đông 2 với Tây 4, và cứ theo cách ấy. Chiếc chìa bạc xoay được ở mặt đông. Ở mặt tây nó không nhúc nhích, vì Tây 1 lẻ loi, Tây 3 cũng vậy. Cậu bèn chỉ dùng chìa của bên tây. Bây giờ mặt tây xoay được, còn mặt kia thì không.
+Oliver nhanh tay. Cậu ghép mỗi nhà bên đông với nhà mà chìa treo trong nó mở được: Đông 1 với Tây 2, Đông 2 với Tây 4, và cứ theo cách ấy. Chiếc chìa bạc xoay được ở mặt đông. Ở mặt tây nó không nhúc nhích, vì Tây 1 lẻ loi, Tây 3 cũng vậy. Cậu bèn chỉ dùng chìa treo ở bên tây. Bây giờ mặt tây xoay được, còn mặt kia thì không.
 
-Vậy phải dùng một số chìa của bên đông và một số chìa của bên tây. Nhưng là những chìa nào? Cậu để Đông 1 dùng chìa của nó, thế là Đông 1 ghép cặp với Tây 2. Cậu ghép Đông 2 với Tây 1, vì chìa trong Tây 1 mở Đông 2. Còn Đông 4? Chìa mở Đông 4 treo trong Tây 2, mà Tây 2 đã có bạn cặp. Vậy Đông 4 phải dùng chìa của chính nó, và được ghép với Tây 8. Rồi rắc rối ấy lặp lại với Đông 16, vì chìa mở nhà này treo trong Tây 8.
+Vậy phải dùng một số chìa treo ở bên đông và một số chìa treo ở bên tây. Nhưng là những chìa nào? Cậu dùng chìa treo trong Đông 1, thế là Đông 1 ghép cặp với Tây 2. Cậu ghép Đông 2 với Tây 1, vì chìa trong Tây 1 mở Đông 2. Còn Đông 4? Chìa mở Đông 4 treo trong Tây 2, mà Tây 2 đã có bạn cặp. Vậy phải dùng chìa treo trong Đông 4, và Đông 4 được ghép với Tây 8. Rồi rắc rối ấy lặp lại với Đông 16, vì chìa mở nhà này treo trong Tây 8.
 
 "Cái này kéo theo cái kia," Alice nói. Cô bé nói đúng, vì những chiếc chìa móc vào nhau như các mắt của một sợi xích.
 
@@ -38,44 +38,44 @@ Vậy phải dùng một số chìa của bên đông và một số chìa của
 **Chìa treo trên đinh**
 
 | Nhà nào cũng một chìa treo,
-| Mở nhà bên nọ, khỏi trèo tường đâu.
-| Vào trong lại thấy chìa sau,
-| Cứ đi, đi mãi, vườn sâu ngút ngàn.
+| Mở nhà bên nọ, khỏi leo tường cao.
+| Vào đi, chìa nữa đón chào,
+| Cứ theo chìa ấy đi vào mênh mang.
 |
-| Quay lui, lần ngược từng gian,
-| Cửa này không quá một chàng chìa thôi.
+| Quay lui theo dấu rõ ràng,
+| Mỗi nhà nhiều nhất một đàng lùi thôi.
 | Cho nên đường chẳng rẽ đôi,
-| Có khi gặp ổ khóa côi lạnh lùng.
+| Nhà đầu chuỗi, khóa mồ côi không chìa.
 :::
 
 ## Lần theo một chuỗi
 
 Hãy lấy chìa trong nhà Đông 1. Chìa ấy mở Tây 2. Trong đó treo một chìa, và chìa này mở Đông 4. Trong đó lại treo một chìa, và chìa này mở Tây 8. Cứ thế không bao giờ hết, vì nhà nào cũng có một chìa.
 
-Ta cũng lần ngược lại được. Ai giữ chìa của Đông 12? Chỉ có Tây 6. Ai giữ chìa của Tây 6? Chỉ có Đông 3. Ai giữ chìa của Đông 3? Không ai cả. Vậy chuỗi này bắt đầu ở Đông 3.
+Ta cũng lần ngược lại được. Chìa mở Đông 12 treo ở đâu? Chỉ ở Tây 6. Chìa mở Tây 6 treo ở đâu? Chỉ ở Đông 3. Còn chìa mở Đông 3? Không ở đâu cả. Vậy chuỗi này bắt đầu ở Đông 3.
 
 ![Hình 2. Bốn chuỗi và một vòng kín. Nhà bên đông vẽ vuông, nhà bên tây vẽ tròn. Mỗi chuỗi bắt đầu ở một nhà không có chìa nào mở.](figs/02-vi.svg)
 
 Mọi chuyện dựa trên hai điều. Mỗi nhà treo đúng một chìa, nên có đúng một lối đi tiếp. Và không có hai chìa nào mở cùng một nhà, nên có không quá một lối quay lui. Một chuỗi không bao giờ rẽ nhánh, và hai chuỗi không bao giờ gặp nhau. Vậy mỗi ngôi nhà trong vườn thuộc đúng một chuỗi.
 
-Nếu lần ngược một chuỗi đến hết mức thì ta gặp gì? Hoặc ta đến một nhà không có chìa nào mở, ở bên đông hay ở bên tây. Hoặc ta lùi mãi mà không gặp nhà đầu tiên. Hoặc ta đi một vòng về chỗ cũ. Trong vườn này, số 0 là như thế: chìa của Đông 0 mở Tây 0, và chìa của Tây 0 mở Đông 0. Chuỗi không có nhà đầu tiên thì ở đây không có, vì ngoài số 0 không số nào chia đôi mãi được. Ở một khu vườn khác thì có thể có, chẳng hạn khi chìa nào cũng mở số kế tiếp, và các số âm cũng có nhà.
+Nếu lần ngược một chuỗi đến hết mức thì ta gặp gì? Hoặc ta đến một nhà không có chìa nào mở, ở bên đông hay ở bên tây. Hoặc ta lùi mãi mà không gặp nhà đầu tiên. Hoặc ta đi một vòng về chỗ cũ. Trong vườn này, số 0 là như thế: chìa treo trong Đông 0 mở Tây 0, và chìa treo trong Tây 0 mở Đông 0. Chuỗi không có nhà đầu tiên thì ở đây không có, vì ngoài số 0 không số nào chia đôi mãi được. Ở một khu vườn khác thì có thể có, chẳng hạn khi chìa nào cũng mở số kế tiếp, và các số âm cũng có nhà.
 
 ## Cắt thành từng cặp
 
 Bây giờ ta xét riêng từng chuỗi. Các nhà trong chuỗi lần lượt nằm bên đông rồi bên tây. Vậy có thể cắt chuỗi thành từng khúc hai nhà, và mỗi khúc là một cặp có chìa.
 
-Chỉ cần cắt cho đúng chỗ. Giả sử một chuỗi bắt đầu ở bên đông: Đông 1, Tây 2, Đông 4, Tây 8. Nếu bắt đầu cắt từ nhà đầu tiên thì các cặp là Đông 1 với Tây 2, Đông 4 với Tây 8, ..., và không ai bị sót. Còn nếu ghép Tây 2 với Đông 4 thì Đông 1 đứng một mình, mà ngoài ra chẳng nhà nào có chìa của nó.
+Chỉ cần cắt cho đúng chỗ. Giả sử một chuỗi bắt đầu ở bên đông: Đông 1, Tây 2, Đông 4, Tây 8. Nếu bắt đầu cắt từ nhà đầu tiên thì các cặp là Đông 1 với Tây 2, Đông 4 với Tây 8, ..., và không ai bị sót. Còn nếu ghép Tây 2 với Đông 4 thì Đông 1 đứng một mình, mà chẳng còn chìa nào khác mở nó.
 
 ![Hình 3. Cùng một chuỗi, hai cách cắt. Ở trên, cắt từ nhà đầu tiên. Ở dưới, nhà đầu tiên bị bỏ lại một mình.](figs/03-vi.svg)
 
-Vậy hãy bắt đầu với ngôi nhà ít khả năng nhất. Chuỗi bắt đầu ở bên đông thì các nhà bên đông dùng chìa của mình. Chuỗi bắt đầu ở bên tây thì các nhà bên tây dùng chìa của mình. Nếu chuỗi không có nhà đầu tiên, hoặc là vòng kín, thì cách nào cũng được, và ta quy ước dùng chìa của bên đông.
+Vậy hãy bắt đầu với ngôi nhà ít lựa chọn nhất. Chuỗi bắt đầu ở bên đông thì ta dùng những chìa treo ở bên đông. Chuỗi bắt đầu ở bên tây thì ta dùng những chìa treo ở bên tây. Nếu chuỗi không có nhà đầu tiên, hoặc là vòng kín, thì cách nào cũng được, và ta quy ước dùng chìa treo ở bên đông.
 
-| Chuỗi bắt đầu | Bên nào dùng chìa của mình? | Ví dụ |
+| Chuỗi bắt đầu | Dùng chìa treo ở bên nào? | Ví dụ |
 |---|---|---|
 | ở bên đông | bên đông | Đông 1 với Tây 2, Đông 4 với Tây 8 |
 | ở bên tây | bên tây | Tây 1 với Đông 2, Tây 4 với Đông 8 |
-| không ở đâu, vì là vòng kín | bên đông | Đông 0 với Tây 0 |
 | không ở đâu, vì lùi mãi không hết | bên đông | vườn này không có |
+| không ở đâu, vì là vòng kín | bên đông | Đông 0 với Tây 0 |
 
 ![Hình 4. Bốn loại chuỗi và các cặp của chúng. Khung xám cho biết hai nhà nào là một cặp.](figs/04-vi.svg)
 
@@ -97,15 +97,15 @@ Tìm một phép ghép cặp thường khó, còn tìm hai cách xếp vừa th�
 
 ![Hình 5. Dải ruy băng có hai điểm mút, thu ngắn còn một nửa, nằm gọn trong dải không có điểm mút. Số x đi đến một nửa của x cộng một phần tư.](figs/05-vi.svg)
 
-**Phân số.** Cho mỗi phân số dương tối giản một số khóa: $\frac23$ nhận $2^2\cdot3^3=4\cdot27=108$. Mỗi số chỉ phân tích thành các số nguyên tố theo một cách, nên không có hai phân số nào nhận cùng một số khóa. Ngược lại, các số tự nhiên xếp vừa vào các phân số dương: 0, 1, 2 đi đến $\frac11,\frac21,\frac31$. Vậy hai bên cùng cỡ, và con mèo chẳng cần đi bước nào.
+**Phân số.** Cho mỗi phân số dương tối giản nhận một số tự nhiên: $\frac23$ nhận $2^2\cdot3^3=4\cdot27=108$. Mỗi số chỉ phân tích thành các số nguyên tố theo một cách, nên không có hai phân số nào nhận cùng một số. Ngược lại, các số tự nhiên xếp vừa vào các phân số dương: 0, 1, 2 đi đến $\frac11,\frac21,\frac31$. Vậy hai bên cùng cỡ, và con mèo chẳng cần đi bước nào.
 
-**Các số và các điệu trống.** Từ mỗi điệu trống, dùng các chữ số của Oliver, ta làm ra một số nằm giữa 0 và 1: nghỉ thì ghi 4, gõ thì ghi 5. Điệu khác nhau cho số khác nhau. Theo chiều ngược lại, ta lấy hàng của mọi phân số, kể cả phân số âm. Số $x$ biến thành điệu gõ ở nhịp $k$ nếu phân số thứ $k$ trong hàng nhỏ hơn $x$. Giữa hai số khác nhau bao giờ cũng có một phân số (điều này ta tạm tin, Chương 1 của tập N1 chứng minh nó). Ở nhịp của phân số ấy, hai điệu khác nhau. Vậy các số trên trục số và các điệu trống cùng cỡ.
+**Các số và các điệu trống.** Từ mỗi điệu trống, dùng các chữ số của Oliver, ta làm ra một số nằm giữa 0 và 1: nghỉ thì ghi 4, gõ thì ghi 5. Điệu khác nhau cho số khác nhau. Theo chiều ngược lại, ta lấy hàng của mọi phân số, kể cả phân số âm. Số $x$ biến thành điệu gõ ở nhịp $k$ nếu phân số thứ $k$ trong hàng nhỏ hơn $x$. Giữa hai số khác nhau bao giờ cũng có một phân số (điều này ta tạm tin, Chương 1 của tập N1 chứng minh nó). Ví dụ, $\frac{101}{200}=0{,}505$ nằm giữa $0{,}5$ và $0{,}51$. Ở nhịp của phân số này, điệu của $0{,}5$ nghỉ, điệu của $0{,}51$ gõ, nên hai điệu khác nhau. Vậy các số trên trục số và các điệu trống cùng cỡ.
 
-Phải cẩn thận một điều. Cần có một đường *đi* và một đường *về*. Các số tự nhiên xếp vừa vào trục số thành $0,1,2,\dots$, mà cũng xếp được thành $0,-1,-2,\dots$ Đó là hai đường, nhưng cùng một chiều, nên chẳng chứng minh được gì.
+Phải cẩn thận một điều. Cần có một đường *đi* và một đường *về*. Các số tự nhiên xếp vừa vào trục số thành $0,1,2,\dots$, mà cũng xếp được thành $0,-1,-2,\dots$ Nhưng hai đường ấy cùng một chiều, nên chưa cho biết hai bên có cùng cỡ hay không.
 
 ## Con đường đã đi
 
-![Hình 6. Cái gì dựa trên cái gì. Hai điều về những chiếc chìa cho các chuỗi, các chuỗi cho các cặp, và các cặp mở được cổng.](figs/06-vi.svg)
+![Hình 6. Cái gì dựa trên cái gì. Từ hai điều về những chiếc chìa ta có các chuỗi, rồi cắt chuỗi thành từng cặp.](figs/06-vi.svg)
 
 Bác trực đêm tra dầu cho cánh cổng và đeo chiếc chìa bạc vào cổ, tuy chẳng còn gì phải khóa nữa.
 
@@ -117,10 +117,10 @@ Bác trực đêm tra dầu cho cánh cổng và đeo chiếc chìa bạc vào c
 | Cắt từ đấy thành đôi,
 | Không nhà nào bị lỡ.
 |
-| Chuỗi không có nhà đầu,
-| Hay khép thành vòng kín,
-| Cắt từ đâu cũng được,
-| Đôi nào cũng bịn rịn.
+| Chuỗi vòng, hoặc lùi mãi
+| Vẫn không thấy nhà đầu,
+| Muốn cắt đâu cũng được,
+| Nhà nào cũng có nhau.
 :::
 
 Bây giờ thì xếp được mọi cỡ lên kệ, Alice nói, cỡ nhỏ ở dưới, cỡ lớn ở trên. Đầu tiên là các cỡ 0, 1, 2 và mọi cỡ hữu hạn. Rồi đến cỡ của các căn phòng. Đâu đó phía trên là cỡ của các điệu trống, và trục số cũng cỡ ấy. Nhưng giữa các căn phòng và các điệu trống có còn cỡ nào không? Bác trực đêm ngừng tay tra dầu. Câu hỏi đó, bác chậm rãi nói, đã có người từng hỏi ở khách sạn này.
@@ -135,11 +135,11 @@ Bây giờ thì xếp được mọi cỡ lên kệ, Alice nói, cỡ nhỏ ở 
 > $$h(x)=\begin{cases}g^{-1}(x)&\text{nếu chuỗi bắt đầu trong }B,\\ f(x)&\text{trong mọi trường hợp khác}\end{cases}$$
 > là một phép ghép cặp giữa $A$ và $B$.
 >
-> **Trục số.** Ta có $[0,1]\approx(0,1)\approx\mathbb R\approx\mathcal P(\mathbb N)$.
+> **Trục số.** Ta có $[0;1]\approx(0;1)\approx\mathbb R\approx\mathcal P(\mathbb N)$.
 
-Ở đây $A$ là bên đông, $B$ là bên tây. Chìa treo trong $x$ mở $f(x)$, còn $g^{-1}(x)$ là ngôi nhà có treo chìa của $x$. Nếu chuỗi bắt đầu trong $B$ thì $x$ không phải là nhà đầu tiên, nên có chiếc chìa ấy, và $g^{-1}(x)$ có nghĩa.
+Ở đây $A$ là bên đông, $B$ là bên tây. Chìa treo trong $x$ mở $f(x)$, còn $g^{-1}(x)$ là ngôi nhà treo chiếc chìa mở $x$. Nếu chuỗi bắt đầu trong $B$ thì $x$ không phải là nhà đầu tiên, nên có chiếc chìa ấy, và $g^{-1}(x)$ có nghĩa.
 
-Ở dòng cuối, đoạn $[0,1]$ là dải ruy băng có hai điểm mút, khoảng $(0,1)$ là dải không có điểm mút. Truyện 10.1 đã cho thấy một khoảng cùng cỡ với cả trục số $\mathbb R$. Còn $\mathcal P(\mathbb N)$ là tập hợp mọi câu lạc bộ trong khách sạn, cũng là mọi điệu trống.
+Ở dòng cuối, đoạn $[0;1]$ là dải ruy băng có hai điểm mút, khoảng $(0;1)$ là dải không có điểm mút. Truyện 10.1 đã cho thấy một khoảng cùng cỡ với cả trục số $\mathbb R$. Còn $\mathcal P(\mathbb N)$ là tập hợp mọi câu lạc bộ trong khách sạn, cũng là mọi điệu trống.
 
 ## Sổ tay của Alice
 
@@ -157,10 +157,10 @@ Bây giờ thì xếp được mọi cỡ lên kệ, Alice nói, cỡ nhỏ ở 
 2. Ở một khu vườn khác, chìa nào cũng mở số kế tiếp: Đông $n$ mở Tây $n+1$, và Tây $n$ mở Đông $n+1$. Có những chuỗi nào? Bạn cặp của Đông 0, 1, 2 và 3 là những nhà nào?
 3. Giả sử cả hai bên chỉ có hữu hạn nhà, và hai điều về chìa khóa vẫn đúng. Vì sao chuỗi nào cũng là vòng kín?
 4. Có người treo chìa sao cho hai chiếc mở cùng một nhà. Bước nào của lý lẽ bị hỏng?
-5. Không cần tìm phép ghép cặp khó, hãy chứng tỏ rằng một cái đĩa tròn và một cái đĩa vuông có cùng lực lượng các điểm.
+5. Không cần tìm phép ghép cặp khó, hãy chứng tỏ rằng tập hợp điểm của một cái đĩa tròn và của một cái đĩa vuông có cùng lực lượng.
 
 ::: {.answers}
-**Lời giải.** 1. Chìa của Đông 12 ở Tây 6, chìa của Tây 6 ở Đông 3, và chuỗi bắt đầu ở đó. Vậy Đông 12 dùng chìa của mình, bạn cặp là Tây 24. Chìa của Đông 10 ở Tây 5, và chuỗi bắt đầu ở đó, nên bạn cặp là Tây 5. 2. Có hai chuỗi: Đông 0, Tây 1, Đông 2, Tây 3, ... và Tây 0, Đông 1, Tây 2, Đông 3, ... Bạn cặp lần lượt là Tây 1, 0, 3 và 2. 3. Chuỗi thì đi tiếp mãi, mà nhà chỉ có hữu hạn, nên có nhà gặp lại lần nữa. Nhà gặp lại đầu tiên phải là nhà xuất phát, vì mỗi nhà có không quá một lối quay lui. 4. Bước "không quá một lối quay lui". Hai chuỗi có thể gặp nhau ở nhà ấy, và khi đó các cặp vướng vào nhau. 5. Một bản thu nhỏ của đĩa tròn nằm gọn trong đĩa vuông, và một bản thu nhỏ của đĩa vuông nằm gọn trong đĩa tròn. Phép thu nhỏ là đơn ánh. Phần còn lại là việc của định lý.
+**Lời giải.** 1. Chìa mở Đông 12 treo trong Tây 6, chìa mở Tây 6 treo trong Đông 3, và chuỗi bắt đầu ở đó. Vậy ta dùng chìa treo trong Đông 12, bạn cặp là Tây 24. Chìa mở Đông 10 treo trong Tây 5, và chuỗi bắt đầu ở đó, nên bạn cặp là Tây 5. 2. Có hai chuỗi: Đông 0, Tây 1, Đông 2, Tây 3, ... và Tây 0, Đông 1, Tây 2, Đông 3, ... Bạn cặp lần lượt là Tây 1, 0, 3 và 2. 3. Chuỗi thì đi tiếp mãi, mà nhà chỉ có hữu hạn, nên có nhà gặp lại lần nữa. Nhà gặp lại đầu tiên phải là nhà xuất phát, vì mỗi nhà có không quá một lối quay lui. 4. Bước "không quá một lối quay lui". Hai chuỗi có thể gặp nhau ở nhà ấy, và khi đó các cặp vướng vào nhau. 5. Một bản thu nhỏ của đĩa tròn nằm gọn trong đĩa vuông, và một bản thu nhỏ của đĩa vuông nằm gọn trong đĩa tròn. Phép thu nhỏ là đơn ánh. Phần còn lại là việc của định lý.
 :::
 
 ## Ghi chú lịch sử
