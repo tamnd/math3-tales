@@ -139,7 +139,7 @@ On Sunday nobody washes. The loft is free, and there are paper strips, coins and
 >
 > **Inside the border** the value of a sum or a product of lines is the sum or the product of the values. Lines with the same values near $0$ have the same cards.
 >
-> **Examples:** $\dfrac1{1-x}$ holds for $|x|<1$. $E(x)=\displaystyle\sum_{n\ge0}\frac{x^n}{n!}$ holds for each $x$, $E(1)=e$, and $\dfrac{D_n}{n!}$ goes to $\dfrac1e$.
+> **Examples:** $\dfrac1{1-x}$ holds for $|x|<1$. $E(x)=\displaystyle\sum_{n\ge0}\frac{x^n}{n!}$ holds for each $x$, $E(1)=e$, and $\dfrac{W_n}{n!}$ goes to $\dfrac1e$.
 
 $|x|$ is the distance of $x$ from $0$, and $\infty$ in the place of $R$ means that there is no border. "Has a value" means: the running totals go to one number.
 

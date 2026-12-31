@@ -13,7 +13,7 @@ It was the crew of the ferry: Ada, Ben, Cora and Dirk. Beside the door of the wa
 
 "Not one of the four on its own hook," said Oliver. "What bad luck!"
 
-Professor Abel asked how bad it was. There are $24$ orders in which one can hang four shirts on four hooks. In how many of them does no shirt hang on its own hook? Oliver guessed one half, $12$. Alice thought that so much must go wrong at once that there could be only one or two. The line was asked. But it had never yet seen a thing with a name.
+Professor Abel asked how bad it was. There are $24$ orders in which one can hang four shirts on four hooks. In how many of them does no shirt hang on its own hook? Oliver guessed one half, $12$. Alice thought that so much must go wrong at once that there could be only one or two. The washing line can count such things. But until now nothing on it had had a name.
 
 ## Two shirts on two rods
 
@@ -41,7 +41,7 @@ The old product does not have these new factors. Must the laundress now learn a 
 
 $$\binom nk=\frac{n!}{k!\,(n-k)!}.$$
 
-Below stands a $k!$, and it can go to $a_k$. Then there is an $(n-k)!$, and it can go to $b_{n-k}$. The $n!$ above goes to the other side of the equation. Then
+So there is a division by $k!$, and we divide $a_k$ by it. There is also a division by $(n-k)!$, and we divide $b_{n-k}$ by it. The $n!$ stands in each term, so we divide both sides of the equation by $n!$. Then
 
 $$\frac{c_n}{n!}=\frac{a_0}{0!}\cdot\frac{b_n}{n!}+\frac{a_1}{1!}\cdot\frac{b_{n-1}}{(n-1)!}+\cdots+\frac{a_n}{n!}\cdot\frac{b_0}{0!},$$
 
@@ -53,20 +53,22 @@ is called the **exponential generating function** of the numbers $a_0,a_1,a_2,\d
 
 For one rod the counts are $1,1,2,6,24$, and divided they are all $1$. That is the line of ones, $\frac1{1-x}$. For two rods it is $\frac1{(1-x)^2}$ with the cards $1,2,3,4,\dots$ On peg $2$ hangs a $3$, and $3\cdot2!=6$. There are the six ways.
 
+So there are two kinds of lines, and the things decide which one is needed. If they are all alike, as the shirts of the choir and the coins of one kind are, the counts go on the line as they are. If they have names, and one must choose who belongs to which group, each count is divided by $n!$ first.
+
 ![Figure 3. One rod. Each count is divided by n!, and the line of ones appears.](figs/03-en.svg)
 
 ::: {.verse}
 **Two Collars**
 
-| Two shirts alike, one left, one right:
-|     There's one way one can do it.
-| With names sewn in, in black on white,
-|     There is a second to it.
+| Two shirts alike, one on each side:
+|     It can be done one way.
+| With names there's something to decide:
+|     Whose shirt goes left today?
 |
-| You choose the names for left, and then
-|     You count on either side.
-| Or let the old rule work again
-|     With cards you first divide.
+| So choose the names for left, and count
+|     The orders, left and right.
+| Or first divide each card's amount,
+|     And Monday's rule is right.
 :::
 
 ## The line of the basket
@@ -77,15 +79,15 @@ $$E(x)=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$$
 
 What does $E\cdot E$ count? $n$ named shirts in a red and a blue basket. Each shirt goes into one of two baskets, so there are $2^n$ ways. The cards are $\frac{2^n}{n!}$, and that is the line $E$ with $2x$ in the place of $x$.
 
-![Figure 4. The line of one basket, and its product with itself. The last row shows the cards times n!.](figs/04-en.svg)
+![Figure 4. The line of one basket, and its product with itself. On peg 3 of the product stands 1/6 + 1/2 + 1/2 + 1/6 = 4/3. The last row shows the cards times n!.](figs/04-en.svg)
 
-If there are $a$ red and $b$ blue baskets, each shirt has $a+b$ places. So $E(ax)\cdot E(bx)=E((a+b)x)$. On peg $n$ this says $(a+b)^n=\sum\binom nka^kb^{n-k}$, and that is the binomial theorem of Chapter 2. It also holds if $a$ or $b$ is negative. With $a=1$ and $b=-1$ we get $E(0)$, a $1$ and nothing after it:
+If there are $a$ red and $b$ blue baskets, each shirt has $a+b$ places. So $E(ax)\cdot E(bx)=E((a+b)x)$. In particular $E\cdot E\cdot E=E(3x)$.
+
+Alice also looked for the inverse of $E$. She gave every second card a minus, $1,-1,\frac12,-\frac16,\dots$, and called this line $E(-x)$. Then she multiplied it by $E$. On peg $1$ there was $1-1=0$, on peg $2$ there was $\frac12-1+\frac12=0$, and on peg $3$ there was $\frac16-\frac12+\frac12-\frac16=0$. On each peg $n\ge1$ the card times $n!$ is $\binom n0-\binom n1+\binom n2-\cdots$. By the binomial theorem of Chapter 2 this is $(1-1)^n$, and so it is $0$. Only the $1$ on peg $0$ is left:
 
 $$E(x)\cdot E(-x)=1.$$
 
-So the inverse of $E$ is as easy as $E$: every second card gets a minus. On peg $2$ one can see it: $\frac12-1+\frac12=0$.
-
-Ada wished that no basket stays empty. Then one takes the $1$ from peg $0$ of each line and multiplies $E-1$ with itself. For three baskets this is $(E-1)^3=E(3x)-3E(2x)+3E(x)-1$. So four shirts can lie in three baskets, with none of them empty, in $3^4-3\cdot2^4+3=36$ ways.
+Ada wished that no basket stays empty. Then one takes the $1$ from peg $0$ of each line and multiplies $E-1$ with itself. For three baskets one opens the brackets, $(E-1)^3=E^3-3E^2+3E-1$, and this is $E(3x)-3E(2x)+3E(x)-1$. So four shirts can lie in three baskets, with none of them empty, in $3^4-3\cdot2^4+3=36$ ways.
 
 ## The hooks
 
@@ -93,33 +95,37 @@ Now for the four shirts and their hooks. Alice wrote down all six orders for thr
 
 ![Figure 5. The six orders of three shirts. The shirts on their own hook are marked.](figs/05-en.svg)
 
-Each order splits the shirts into two groups. Some hang on their own hook, and the others all hang on a wrong one. Let $D_n$ be the number of orders of $n$ shirts in which no shirt hangs on its own hook. The mathematicians call such an order a **derangement**. For no shirts we set $D_0=1$: nobody can complain.
+Each order splits the shirts into two groups. Some hang on their own hook, and the others all hang on a wrong one. Let $W_n$ be the number of orders of $n$ shirts in which no shirt hangs on its own hook. The mathematicians call such an order a **derangement**. For no shirts we set $W_0=1$: nobody can complain.
 
-If $k$ shirts are right, there are $\binom nk$ choices for these. They can hang in one way only, and the other $n-k$ can hang in $D_{n-k}$ ways. For three shirts that gives
+If $k$ shirts are right, there are $\binom nk$ choices for these. They can hang in one way only, and the other $n-k$ can hang in $W_{n-k}$ ways. For three shirts that gives
 
-$$1\cdot D_3+3\cdot D_2+3\cdot D_1+1\cdot D_0=2+3+0+1=6.$$
+$$1\cdot W_3+3\cdot W_2+3\cdot W_1+1\cdot W_0=2+3+0+1=6.$$
 
-This is a product of two lines for things with names. The group of the right shirts is like a basket, so its line is $E$. Let $D$ be the line of the wrong ones (a new $D$, and not the one of Wednesday), with the cards $\frac{D_n}{n!}$. Together they give all orders, and that is the line of ones:
+This is a product of two lines for things with names. The group of the right shirts is like a basket, so its line is $E$. Let $W$ be the line of the wrong ones, with the cards $\frac{W_n}{n!}$. Together they give all orders, and that is the line of ones:
 
-$$E\cdot D=\frac1{1-x}.$$
+$$E\cdot W=\frac1{1-x}.$$
 
-We want $D$. So we multiply both sides by $E(-x)$, and $E$ is gone:
+We want $W$. So we multiply both sides by $E(-x)$, because $E(-x)\cdot E=1$:
 
-$$D=\frac{E(-x)}{1-x}.$$
+$$W=\frac{E(-x)}{1-x}.$$
 
 To divide by $1-x$ means to make running totals, as we know since Monday. The cards of $E(-x)$ are $1,-1,\frac12,-\frac16,\frac1{24}$. Alice added them up from the window outwards, and at the end she multiplied each by $n!$.
 
 ![Figure 6. From top to bottom: E(−x), its running totals, and the totals times n!.](figs/06-en.svg)
 
-On peg $4$ hangs $\frac38$, and $\frac38\cdot24=9$. So in $9$ of the $24$ orders no shirt hangs on its own hook. Oliver's guess was too high, and Alice's was too low.
+On peg $4$ hangs $\frac38$, and $\frac38\cdot24=9$. So in $9$ of the $24$ orders no shirt hangs on its own hook. Neither of the two guesses was right.
 
 ![Figure 7. The nine orders of four shirts in which none is on its own hook.](figs/07-en.svg)
 
 ## More and more shirts
 
-Each total is the one before it plus the next card. Written with counts, this is a short rule:
+Each total is the one before it plus the next card of $E(-x)$:
 
-$$D_n=n\,D_{n-1}+(-1)^n.$$
+$$\frac{W_n}{n!}=\frac{W_{n-1}}{(n-1)!}+\frac{(-1)^n}{n!}.$$
+
+Multiply this by $n!$, and remember that $n!=n\cdot(n-1)!$. Then the fractions are gone, and a short rule for the counts is left:
+
+$$W_n=n\,W_{n-1}+(-1)^n.$$
 
 From $9$ comes $5\cdot9-1=44$, and from $44$ comes $6\cdot44+1=265$.
 
@@ -135,20 +141,20 @@ From four shirts on, the share hardly moves. For ten it is $1\,334\,961$ of $3\,
 
 ![Figure 8. From two rods to four hooks.](figs/08-en.svg)
 
-So it was no very bad luck. The crew stood in a circle, and each handed a shirt to the left. One pass was enough. Oliver held the pegs, and he wrote a poem for the collar of his own shirt:
+So it was no very bad luck. The crew took the shirts off, stood in a circle, and each handed a shirt to the left. One pass was enough. Oliver held the pegs, and he wrote a poem for the collar of his own shirt:
 
 ::: {.verse}
 **Four Hooks**
 
-| Some shirts hang right, the others wrong.
+| Some shirts hang right, and some hang wrong:
 |     Each order splits in two.
-| So E times D, the whole line long,
+| So right times wrong, the whole line long,
 |     Gives all that shirts can do.
 |
-| Now turn the signs of E, and run
-|     The totals down the line.
-| Peg four has three eighths. Nearly done:
-|     Times twenty-four is nine.
+| Change every second sign of E
+|     And add along the line.
+| Three eighths is what peg four will be:
+|     Times twenty-four, that's nine.
 :::
 
 Only one thing in the last table gave Alice no peace. The share goes up and down, but less and less, as if it wanted to reach a number. On the line hang endlessly many cards, $1,-1,\frac12,-\frac16$ and so on. May one add them all?
@@ -161,7 +167,7 @@ Only one thing in the last table gave Alice no peace. The share goes up and down
 >
 > **The line $E$:** $\displaystyle E(x)=\sum_{n\ge0}\frac{x^n}{n!}$ has $E(ax)\,E(bx)=E((a+b)x)$, and so $E(x)\,E(-x)=1$.
 >
-> **Derangements:** the number $D_n$ of orders of $n$ things in which none is on its own place has the line $\displaystyle\sum_{n\ge0}D_n\frac{x^n}{n!}=\frac{E(-x)}{1-x}$. So $D_n=n!\left(1-\dfrac1{1!}+\dfrac1{2!}-\cdots+\dfrac{(-1)^n}{n!}\right)$.
+> **Derangements:** the number $W_n$ of orders of $n$ things in which none is on its own place has the line $\displaystyle\sum_{n\ge0}W_n\frac{x^n}{n!}=\frac{E(-x)}{1-x}$. So $W_n=n!\left(1-\dfrac1{1!}+\dfrac1{2!}-\cdots+\dfrac{(-1)^n}{n!}\right)$.
 >
 > **No group empty:** the ways to put $n$ named things into $k$ named baskets, none of them empty, have the line $(E(x)-1)^k$.
 
@@ -185,7 +191,7 @@ Read $a_n\frac{x^n}{n!}$ as "on peg $n$ hangs $a_n$, divided by $n!$". The two g
 3. When do you use the line of Monday, and when the one of today: for paying a bill with coins, and for seating people in two rows?
 
 ::: {.answers}
-**Answers.** 1. $(E-1)^2=E(2x)-2E(x)+1$. On peg $3$ the count is $2^3-2=6$. 2. Choose the right shirt in $4$ ways. The other three all hang wrong, in $D_3=2$ ways. That makes $8$. 3. Coins of one kind are all alike, so for a bill use the line of Monday. People have names, and one must choose who sits in which row, so there use the line of today.
+**Answers.** 1. $(E-1)^2=E(2x)-2E(x)+1$. On peg $3$ the count is $2^3-2=6$. 2. Choose the right shirt in $4$ ways. The other three all hang wrong, in $W_3=2$ ways. That makes $8$. 3. Coins of one kind are all alike, so for a bill use the line of Monday. People have names, and one must choose who sits in which row, so there use the line of today.
 :::
 
 ## History notes

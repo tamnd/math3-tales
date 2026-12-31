@@ -1,7 +1,7 @@
 ---
 title: Sợi dây cho những thứ có tên
 form: 2
-quote: "Áo này là của tôi. Bạn đọc được dòng này tức là bạn đang đứng quá gần."
+quote: "Áo này là của tôi. Đọc được dòng này là bạn đứng gần quá rồi đấy."
 by: "Khâu trong cổ áo của một thủy thủ trên phà"
 ---
 
@@ -11,9 +11,9 @@ Chiều tối thứ Sáu có bốn người đứng ngoài sân, và ai cũng đ
 
 ![Hình 1. Bốn cái móc và bốn chiếc áo. Trên mỗi móc là tên một người, trên mỗi áo là chữ cái đầu của cái tên khâu trong cổ áo.](figs/01-vi.svg)
 
-"Bốn chiếc mà không chiếc nào ở đúng móc của nó," Oliver nói. "Xui thật!"
+"Bốn chiếc mà không chiếc nào ở đúng móc của nó," Oliver nói. "Rủi thật!"
 
-Giáo sư Abel hỏi xui đến mức nào. Có $24$ thứ tự treo bốn chiếc áo lên bốn cái móc. Trong bao nhiêu thứ tự thì không chiếc áo nào ở đúng móc của nó? Oliver đoán là một nửa, tức là $12$. Alice thì nghĩ phải có quá nhiều chỗ sai cùng một lúc, nên chắc chỉ có một hai thứ tự thôi. Phải hỏi sợi dây vậy. Nhưng sợi dây chưa bao giờ gặp một thứ có tên.
+Giáo sư Abel hỏi rủi đến mức nào. Có $24$ thứ tự treo bốn chiếc áo lên bốn cái móc. Trong bao nhiêu thứ tự thì không chiếc áo nào ở đúng móc của nó? Oliver đoán là một nửa, tức là $12$. Alice thì nghĩ sai cùng lúc cả bốn chỗ là khó lắm, nên chắc chỉ có một hai thứ tự thôi. Sợi dây phơi đếm được những chuyện như thế. Nhưng cho đến nay, trên dây chưa có thứ gì mang tên.
 
 ## Hai chiếc áo trên hai cây sào
 
@@ -41,7 +41,7 @@ Phép nhân cũ không có các thừa số mới này. Chẳng lẽ bà thợ g
 
 $$\binom nk=\frac{n!}{k!\,(n-k)!}.$$
 
-Dưới mẫu có $k!$, ta giao nó cho $a_k$. Rồi có $(n-k)!$, ta giao nó cho $b_{n-k}$. Còn $n!$ trên tử thì chuyển sang vế kia của phương trình. Khi ấy
+Vậy có một phép chia cho $k!$, và ta lấy $a_k$ chia cho nó. Lại có một phép chia cho $(n-k)!$, và ta lấy $b_{n-k}$ chia cho nó. Còn $n!$ thì số hạng nào cũng có, nên ta chia cả hai vế cho $n!$. Khi ấy
 
 $$\frac{c_n}{n!}=\frac{a_0}{0!}\cdot\frac{b_n}{n!}+\frac{a_1}{1!}\cdot\frac{b_{n-1}}{(n-1)!}+\cdots+\frac{a_n}{n!}\cdot\frac{b_0}{0!},$$
 
@@ -53,19 +53,27 @@ gọi là **hàm sinh mũ** của các số $a_0,a_1,a_2,\dots$ Ai muốn lấy 
 
 Với một sào, các số đếm là $1,1,2,6,24$, chia xong thì đều bằng $1$. Đó là dây toàn số một, $\frac1{1-x}$. Với hai sào thì được $\frac1{(1-x)^2}$, có các thẻ $1,2,3,4,\dots$ Ở kẹp số $2$ có số $3$, và $3\cdot2!=6$. Sáu cách đây rồi.
 
+Vậy có hai loại dây, và phải nhìn vào các món đồ mới biết cần loại nào. Nếu chúng giống hệt nhau, như áo của đội hợp xướng hay những đồng xu cùng loại, thì ta treo thẳng số đếm lên dây. Nếu chúng có tên, và phải chọn món nào vào nhóm nào, thì ta chia mỗi số đếm cho $n!$ trước đã.
+
 ![Hình 3. Một sào. Mỗi số đếm được chia cho n!, và dây toàn số một hiện ra.](figs/03-vi.svg)
 
 ::: {.verse}
 **Hai cổ áo**
 
-| Áo hai chiếc giống hệt nhau,
-| Mỗi bên một chiếc, trước sau một bề.
-| Cổ khâu tên, hỏi ai về:
-| Bên này, bên ấy, hai bề khác xa.
-| Chọn tên, đếm cách, nhân ra,
-| Hoặc chia thẻ trước, rồi là nhân thôi.
-| Chia cho mấy? Cứ đổi ngôi,
-| Ra bao thứ tự, thì tôi chia vào.
+| Hai áo giống hệt nhau,
+| Mỗi bên treo một chiếc:
+| Chỉ có một cách thôi,
+| Đổi chỗ chẳng ai biết.
+|
+| Khâu tên vào cổ áo,
+| Đổi chỗ là khác ngay.
+| Phải chọn ai bên ấy,
+| Ai treo ở bên này.
+|
+| Hoặc chia trước từng thẻ
+| Cho giai thừa là xong:
+| Nhân như hôm thứ Hai,
+| Khỏi chọn tên mất công.
 :::
 
 ## Sợi dây của cái giỏ
@@ -76,15 +84,15 @@ $$E(x)=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$$
 
 Vậy $E\cdot E$ đếm cái gì? Nó đếm các cách bỏ $n$ chiếc áo có tên vào một giỏ đỏ và một giỏ xanh. Mỗi chiếc vào một trong hai giỏ, nên có $2^n$ cách. Các thẻ là $\frac{2^n}{n!}$, và đó là dây $E$ với $2x$ thay vào chỗ của $x$.
 
-![Hình 4. Dây của một giỏ, và tích của nó với chính nó. Dòng cuối là các thẻ nhân với n!.](figs/04-vi.svg)
+![Hình 4. Dây của một giỏ, và tích của nó với chính nó. Ở kẹp số 3 của tích có 1/6 + 1/2 + 1/2 + 1/6 = 4/3. Dòng cuối là các thẻ nhân với n!.](figs/04-vi.svg)
 
-Nếu có $a$ giỏ đỏ và $b$ giỏ xanh thì mỗi chiếc áo có $a+b$ chỗ. Vậy $E(ax)\cdot E(bx)=E((a+b)x)$. Ở kẹp số $n$, điều này nói rằng $(a+b)^n=\sum\binom nka^kb^{n-k}$, tức là định lý nhị thức của Chương 2. Nó cũng đúng khi $a$ hoặc $b$ âm. Lấy $a=1$ và $b=-1$ thì ta được $E(0)$, tức là số $1$ và sau đó không còn gì:
+Nếu có $a$ giỏ đỏ và $b$ giỏ xanh thì mỗi chiếc áo có $a+b$ chỗ. Vậy $E(ax)\cdot E(bx)=E((a+b)x)$. Nói riêng, $E\cdot E\cdot E=E(3x)$.
+
+Alice còn tìm nghịch đảo của $E$. Cứ cách một thẻ cô lại thêm một dấu trừ, $1,-1,\frac12,-\frac16,\dots$, và gọi dây ấy là $E(-x)$. Rồi cô nhân nó với $E$. Kẹp số $1$ có $1-1=0$, kẹp số $2$ có $\frac12-1+\frac12=0$, kẹp số $3$ có $\frac16-\frac12+\frac12-\frac16=0$. Ở mỗi kẹp số $n\ge1$, tấm thẻ nhân với $n!$ là $\binom n0-\binom n1+\binom n2-\cdots$. Theo định lý nhị thức của Chương 2, số này bằng $(1-1)^n$, tức là bằng $0$. Chỉ còn lại số $1$ ở kẹp số $0$:
 
 $$E(x)\cdot E(-x)=1.$$
 
-Vậy nghịch đảo của $E$ cũng dễ như $E$: cứ cách một thẻ lại thêm một dấu trừ. Ở kẹp số $2$ ta thấy được ngay: $\frac12-1+\frac12=0$.
-
-Ada muốn không giỏ nào bị bỏ trống. Khi ấy ta bỏ số $1$ ở kẹp số $0$ của mỗi dây rồi nhân $E-1$ với chính nó. Với ba giỏ thì $(E-1)^3=E(3x)-3E(2x)+3E(x)-1$. Vậy bốn chiếc áo nằm trong ba giỏ mà không giỏ nào trống thì có $3^4-3\cdot2^4+3=36$ cách.
+Ada đòi giỏ nào cũng phải có áo. Khi ấy ta bỏ số $1$ ở kẹp số $0$ của mỗi dây rồi nhân $E-1$ với chính nó. Với ba giỏ, ta mở ngoặc, $(E-1)^3=E^3-3E^2+3E-1$, và đó là $E(3x)-3E(2x)+3E(x)-1$. Vậy bỏ bốn chiếc áo vào ba giỏ mà không giỏ nào trống thì có $3^4-3\cdot2^4+3=36$ cách.
 
 ## Những cái móc
 
@@ -92,33 +100,37 @@ Bây giờ đến bốn chiếc áo với bốn cái móc. Alice viết ra cả 
 
 ![Hình 5. Sáu thứ tự của ba chiếc áo. Những chiếc ở đúng móc của mình được tô màu.](figs/05-vi.svg)
 
-Mỗi thứ tự chia các chiếc áo thành hai nhóm. Một số chiếc ở đúng móc, những chiếc còn lại đều ở sai móc. Gọi $D_n$ là số thứ tự của $n$ chiếc áo mà không chiếc nào ở đúng móc của nó. Các nhà toán học gọi mỗi thứ tự như thế là một **hoán vị không có điểm cố định**. Khi không có chiếc áo nào, ta đặt $D_0=1$: chẳng ai có gì để kêu.
+Mỗi thứ tự chia các chiếc áo thành hai nhóm. Một số chiếc ở đúng móc, những chiếc còn lại đều ở sai móc. Gọi $W_n$ là số thứ tự của $n$ chiếc áo mà không chiếc nào ở đúng móc của nó. Các nhà toán học gọi mỗi thứ tự như thế là một **hoán vị không có điểm cố định**. Khi không có chiếc áo nào, ta đặt $W_0=1$: chẳng ai có gì để kêu.
 
-Nếu có $k$ chiếc đúng móc thì có $\binom nk$ cách chọn những chiếc ấy. Chúng chỉ treo được theo một cách, còn $n-k$ chiếc kia treo được theo $D_{n-k}$ cách. Với ba chiếc áo ta được
+Nếu có $k$ chiếc đúng móc thì có $\binom nk$ cách chọn những chiếc ấy. Chúng chỉ treo được theo một cách, còn $n-k$ chiếc kia treo được theo $W_{n-k}$ cách. Với ba chiếc áo ta được
 
-$$1\cdot D_3+3\cdot D_2+3\cdot D_1+1\cdot D_0=2+3+0+1=6.$$
+$$1\cdot W_3+3\cdot W_2+3\cdot W_1+1\cdot W_0=2+3+0+1=6.$$
 
-Đây là tích của hai dây cho những thứ có tên. Nhóm áo đúng móc giống như một cái giỏ, nên dây của nó là $E$. Gọi $D$ là dây của nhóm sai móc (một chữ $D$ mới, khác với hôm thứ Tư), với các thẻ $\frac{D_n}{n!}$. Nhân lại thì được mọi thứ tự, tức là dây toàn số một:
+Đây là tích của hai dây cho những thứ có tên. Nhóm áo đúng móc giống như một cái giỏ, nên dây của nó là $E$. Gọi $W$ là dây của nhóm sai móc, với các thẻ $\frac{W_n}{n!}$. Nhân lại thì được mọi thứ tự, tức là dây toàn số một:
 
-$$E\cdot D=\frac1{1-x}.$$
+$$E\cdot W=\frac1{1-x}.$$
 
-Ta muốn tìm $D$. Vậy nhân cả hai vế với $E(-x)$, và $E$ biến mất:
+Ta muốn tìm $W$. Vậy nhân cả hai vế với $E(-x)$, vì $E(-x)\cdot E=1$:
 
-$$D=\frac{E(-x)}{1-x}.$$
+$$W=\frac{E(-x)}{1-x}.$$
 
 Chia cho $1-x$ nghĩa là lấy tổng dồn, ta biết điều này từ hôm thứ Hai. Các thẻ của $E(-x)$ là $1,-1,\frac12,-\frac16,\frac1{24}$. Alice cộng dồn chúng từ phía cửa sổ ra ngoài, và cuối cùng nhân mỗi tổng với $n!$.
 
 ![Hình 6. Từ trên xuống: E(−x), các tổng dồn của nó, và các tổng ấy nhân với n!.](figs/06-vi.svg)
 
-Ở kẹp số $4$ có $\frac38$, và $\frac38\cdot24=9$. Vậy trong $24$ thứ tự có $9$ thứ tự mà không chiếc áo nào ở đúng móc của nó. Oliver đoán cao quá, còn Alice đoán thấp quá.
+Ở kẹp số $4$ có $\frac38$, và $\frac38\cdot24=9$. Vậy trong $24$ thứ tự có $9$ thứ tự mà không chiếc áo nào ở đúng móc của nó. Cả hai người đều đoán trượt.
 
 ![Hình 7. Chín thứ tự của bốn chiếc áo mà không chiếc nào ở đúng móc của nó.](figs/07-vi.svg)
 
 ## Thêm áo, thêm móc
 
-Mỗi tổng dồn bằng tổng đứng trước nó cộng với tấm thẻ kế tiếp. Viết bằng số đếm thì đây là một quy tắc ngắn:
+Mỗi tổng dồn bằng tổng đứng trước nó cộng với tấm thẻ kế tiếp của $E(-x)$:
 
-$$D_n=n\,D_{n-1}+(-1)^n.$$
+$$\frac{W_n}{n!}=\frac{W_{n-1}}{(n-1)!}+\frac{(-1)^n}{n!}.$$
+
+Nhân cả hai vế với $n!$ và nhớ rằng $n!=n\cdot(n-1)!$. Các phân số mất hết, và còn lại một quy tắc ngắn cho số đếm:
+
+$$W_n=n\,W_{n-1}+(-1)^n.$$
 
 Từ $9$ ta được $5\cdot9-1=44$, và từ $44$ ta được $6\cdot44+1=265$.
 
@@ -134,25 +146,25 @@ Từ bốn chiếc áo trở đi, tỉ lệ này gần như đứng yên. Với 
 
 ![Hình 8. Từ hai cây sào đến bốn cái móc.](figs/08-vi.svg)
 
-Vậy là cũng không xui lắm. Bốn người đứng thành vòng tròn, và ai cũng đưa chiếc áo mình đang cầm cho người bên trái. Chỉ một lượt là xong. Oliver đứng giữ kẹp cho họ, rồi viết một bài thơ để khâu vào cổ áo của chính cậu:
+Vậy là cũng không rủi lắm. Bốn người cởi áo ra, đứng thành vòng tròn, rồi ai cũng đưa chiếc áo trong tay cho người bên trái. Chỉ một lượt là xong. Oliver đứng giữ kẹp cho họ, rồi viết một bài thơ để khâu vào cổ áo của chính cậu:
 
 ::: {.verse}
 **Bốn cái móc**
 
-| Áo nào về đúng móc,
-| Xếp một nhóm cho ngay.
-| Áo nào treo sai chỗ,
-| Thì đếm ở nhóm này.
+| Áo đúng móc, áo sai,
+| Hai nhóm đứng bên nhau.
+| Đem hai dây nhân lại,
+| Đủ mọi cách trước sau.
 |
-| Hai nhóm nhân với nhau,
-| Thành mọi cách có thể.
-| Chia đi cho dây E,
-| Đổi dấu là được thế.
+| Dây E thì đổi dấu,
+| Cứ một thẻ lại thay.
+| Rồi cộng dồn từng kẹp
+| Từ cửa sổ dọc dây.
 |
-| Cộng dồn dọc theo dây,
-| Kẹp số bốn, dừng bước:
-| Ba phần tám hăm bốn,
-| Chín cách là đếm được.
+| Kẹp bốn: ba phần tám.
+| Nhân hai mươi bốn vào,
+| Được chín cách treo áo
+| Mà chẳng đúng chiếc nào.
 :::
 
 Chỉ còn một điều trong bảng cuối làm Alice không yên. Tỉ lệ cứ lên rồi xuống, nhưng mỗi lần một ít hơn, như thể nó muốn đi tới một con số nào đó. Trên dây có vô số tấm thẻ, $1,-1,\frac12,-\frac16$ và cứ thế tiếp. Có được cộng tất cả chúng lại không?
@@ -165,7 +177,7 @@ Chỉ còn một điều trong bảng cuối làm Alice không yên. Tỉ lệ c
 >
 > **Dây $E$:** $\displaystyle E(x)=\sum_{n\ge0}\frac{x^n}{n!}$ có $E(ax)\,E(bx)=E((a+b)x)$, và do đó $E(x)\,E(-x)=1$.
 >
-> **Hoán vị không có điểm cố định:** số $D_n$ các thứ tự của $n$ thứ mà không thứ nào ở đúng chỗ của nó có dây $\displaystyle\sum_{n\ge0}D_n\frac{x^n}{n!}=\frac{E(-x)}{1-x}$. Vậy $D_n=n!\left(1-\dfrac1{1!}+\dfrac1{2!}-\cdots+\dfrac{(-1)^n}{n!}\right)$.
+> **Hoán vị không có điểm cố định:** số $W_n$ các thứ tự của $n$ thứ mà không thứ nào ở đúng chỗ của nó có dây $\displaystyle\sum_{n\ge0}W_n\frac{x^n}{n!}=\frac{E(-x)}{1-x}$. Vậy $W_n=n!\left(1-\dfrac1{1!}+\dfrac1{2!}-\cdots+\dfrac{(-1)^n}{n!}\right)$.
 >
 > **Không nhóm nào trống:** số cách bỏ $n$ thứ có tên vào $k$ giỏ có tên, không giỏ nào trống, có dây $(E(x)-1)^k$.
 
@@ -189,7 +201,7 @@ Hãy đọc $a_n\frac{x^n}{n!}$ là "ở kẹp số $n$ có $a_n$ chia cho $n!$"
 3. Khi nào dùng dây của hôm thứ Hai, khi nào dùng dây của hôm nay: khi trả tiền bằng đồng xu, và khi xếp người ngồi vào hai hàng ghế?
 
 ::: {.answers}
-**Lời giải.** 1. $(E-1)^2=E(2x)-2E(x)+1$. Ở kẹp số $3$, số đếm là $2^3-2=6$. 2. Có $4$ cách chọn chiếc áo đúng móc. Ba chiếc kia đều sai móc, có $D_3=2$ cách. Vậy có $8$ thứ tự. 3. Các đồng xu cùng loại giống hệt nhau, nên với hóa đơn ta dùng dây của hôm thứ Hai. Người thì có tên, và phải chọn ai ngồi hàng nào, nên ở đó ta dùng dây của hôm nay.
+**Lời giải.** 1. $(E-1)^2=E(2x)-2E(x)+1$. Ở kẹp số $3$, số đếm là $2^3-2=6$. 2. Có $4$ cách chọn chiếc áo đúng móc. Ba chiếc kia đều sai móc, có $W_3=2$ cách. Vậy có $8$ thứ tự. 3. Các đồng xu cùng loại giống hệt nhau, nên với hóa đơn ta dùng dây của hôm thứ Hai. Người thì có tên, và phải chọn ai ngồi hàng nào, nên ở đó ta dùng dây của hôm nay.
 :::
 
 ## Ghi chú lịch sử

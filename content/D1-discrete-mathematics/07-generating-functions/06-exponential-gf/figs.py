@@ -16,8 +16,8 @@ TEXT = {
         left='left rod', right='right rod', counts='counts', divide='divide by', cards='cards', one='E', two='E · E', back='times n!',
         all='all three', single='exactly one', none='none', minus='E(−x)', totals='totals',
         road=[('Two rods', 'choose who hangs left'), ('Divide by n!', 'the old product works'), ('One basket', 'the line E'),
-              ('Turn the signs', 'E(x) · E(−x) = 1'), ('Right and wrong', 'E · D = 1/(1 − x)'), ('Four hooks', '9 of 24 orders')],
-        titles=['Four hooks with the names Ada, Ben, Cora, Dirk. On them hang the shirts B, C, D, A',
+              ('Turn the signs', 'E(x) · E(−x) = 1'), ('Right and wrong', 'E · W = 1/(1 − x)'), ('Four hooks', '9 of 24 orders')],
+        titles=['Four hooks with the names Ada, Ben, Cora, Dirk. On them hang the shirts B, C, D, A. The shirt B is large and C is small',
                 'Two rods with two shirts: AB or BA on the left, A left and B right, B left and A right, AB or BA on the right',
                 'The counts 1, 1, 2, 6, 24 divided by 1, 1, 2, 6, 24 give the line of ones',
                 'The line E with 1, 1, 1/2, 1/6, 1/24, its square with 1, 2, 2, 4/3, 2/3, and the counts 1, 2, 4, 8, 16',
@@ -29,8 +29,8 @@ TEXT = {
         left='sào trái', right='sào phải', counts='số đếm', divide='chia cho', cards='thẻ', one='E', two='E · E', back='nhân với n!',
         all='cả ba chiếc', single='đúng một chiếc', none='không chiếc nào', minus='E(−x)', totals='tổng dồn',
         road=[('Hai cây sào', 'chọn ai treo bên trái'), ('Chia cho n!', 'phép nhân cũ vẫn dùng'), ('Một cái giỏ', 'sợi dây E'),
-              ('Đổi dấu', 'E(x) · E(−x) = 1'), ('Đúng và sai', 'E · D = 1/(1 − x)'), ('Bốn cái móc', '9 trong 24 thứ tự')],
-        titles=['Bốn cái móc có tên Ada, Ben, Cora, Dirk. Trên đó treo các áo B, C, D, A',
+              ('Đổi dấu', 'E(x) · E(−x) = 1'), ('Đúng và sai', 'E · W = 1/(1 − x)'), ('Bốn cái móc', '9 trong 24 thứ tự')],
+        titles=['Bốn cái móc có tên Ada, Ben, Cora, Dirk. Trên đó treo các áo B, C, D, A. Áo B to, áo C nhỏ',
                 'Hai cây sào với hai chiếc áo: AB hoặc BA bên trái, A trái và B phải, B trái và A phải, AB hoặc BA bên phải',
                 'Các số đếm 1, 1, 2, 6, 24 chia cho 1, 1, 2, 6, 24 cho dây toàn số một',
                 'Dây E với 1, 1, 1/2, 1/6, 1/24, bình phương của nó với 1, 2, 2, 4/3, 2/3, và các số đếm 1, 2, 4, 8, 16',
@@ -58,13 +58,13 @@ def words(v):
 
 
 def yard(t, num):
-    s = Sheet(700, 190)
+    s = Sheet(700, 204)
     s.rect(80, 48, 540, 14, WOOD, INK, 1.2, 3)
     for k, letter in enumerate('BCDA'):
         x = 146 + k * 136
         s.text(x, 34, CREW[NAMES[k]], bold=True)
         hook(s, x, 62)
-        shirt(s, x, 78, letter, 1.9)
+        shirt(s, x, 78, letter, {'A': 1.8, 'B': 2.5, 'C': 1.3, 'D': 2.0}[letter])
     return s
 
 

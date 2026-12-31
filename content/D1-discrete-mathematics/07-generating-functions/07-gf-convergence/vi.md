@@ -138,7 +138,7 @@ Chủ nhật không ai giặt giũ gì. Gác phơi bỏ trống, trên đó có 
 >
 > **Bên trong ranh giới**, giá trị của tổng hoặc tích các dây là tổng hoặc tích các giá trị. Hai dây có cùng giá trị ở gần $0$ thì có cùng các tấm thẻ.
 >
-> **Ví dụ:** $\dfrac1{1-x}$ giữ được khi $|x|<1$. $E(x)=\displaystyle\sum_{n\ge0}\frac{x^n}{n!}$ giữ được với mọi $x$, $E(1)=e$, và $\dfrac{D_n}{n!}$ tiến tới $\dfrac1e$.
+> **Ví dụ:** $\dfrac1{1-x}$ giữ được khi $|x|<1$. $E(x)=\displaystyle\sum_{n\ge0}\frac{x^n}{n!}$ giữ được với mọi $x$, $E(1)=e$, và $\dfrac{W_n}{n!}$ tiến tới $\dfrac1e$.
 
 $|x|$ là khoảng cách từ $x$ đến $0$, còn $\infty$ ở chỗ của $R$ nghĩa là không có ranh giới. "Có giá trị" nghĩa là các tổng dồn tiến tới một con số.
 
