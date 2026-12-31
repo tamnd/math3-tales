@@ -16,7 +16,7 @@ The place is a town on islands in the Archipelago of Bridges. Everything here co
 | 4 | One Hole Too Few | Thiếu một ô chuồng | A pigeon house with nine holes, a lighthouse, a queue | Gurrisk, postmaster of the pigeons | Why too many things in too few places must share, and how to find the places |
 | 5 | The Wrong Envelopes | Thư lạc phong bì | A sorting room after a storm: wet, torn and wrong letters | The night sorter | How to count when the groups overlap, by taking away and giving back |
 | 6 | The Paving Branch | Chi nhánh lát đường | A yard with short and long stones, paths, a tower of discs | The paver | How each number can come from the numbers before it, and how one finds a formula for it |
-| 7 | The Endless Washing Line | Dây phơi không có đầu cuối | A line with one number on each peg | The laundress | How a whole sequence becomes one object, and what one can do with it |
+| 7 | The Endless Washing Line | Dây phơi dài vô tận | A line with one number on each peg | The laundress | How a whole sequence becomes one object, and what one can do with it |
 | 8 | Who Shares a Boat | Ai đi chung thuyền | Boats, a song of four lines, round dances, crates | The ferrywoman | How many ways there are to sort things into groups, rings and heaps |
 | 9 | The Map without Distances | Tấm bản đồ không có khoảng cách | The map room: dots, lines, plates with pins | The map clerk | What a graph is, what it leaves out, and when two drawings are the same graph |
 | 10 | The Lowest Tide | Con nước ròng nhất năm | The old town on foot: bridges, fog, a thread | Brennisk, the bridge master | How to find a way, the shortest way, the way over each bridge once, and why the way to each island once is so hard |
@@ -135,7 +135,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 6.5 | Whole Numbers out of a Crooked One | Số nguyên từ một con số dài đuôi | A formula full of the root of five, and out come 1, 1, 2, 3, 5 without a fraction |
 | 6.6 | The Rule That Runs Away | Quy tắc chạy mất dạng | Squaring at each step. A few of these rules become tame with a new name for the numbers. For most there is no trick, and the paver is allowed to say so |
 
-### Chapter 7: The Endless Washing Line | Dây phơi không có đầu cuối
+### Chapter 7: The Endless Washing Line | Dây phơi dài vô tận
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.2 | The Line of Ones | Sợi dây toàn số một | One on each peg for ever, and it is short to write down. All other lines are made from it |
 | 7.3 | Read It off the Line | Đọc ngay trên dây | The paths of the paver hang here too. They take the line apart, and each part is an old friend |
 | 7.4 | Shirts within Shirts | Áo lồng trong áo | In how many ways can things be put one inside the other? The line answers with a square root |
-| 7.5 | Only Odd Coins, or No Coin Twice | Chỉ xu lẻ, hay không xu nào lặp | Two rules for paying, and for each bill they allow the same number of ways |
+| 7.5 | Only Odd Coins, or No Coin Twice | Chỉ đồng số lẻ, hay không đồng nào lặp | Two rules for paying, and for each bill they allow the same number of ways |
 | 7.6 | The Line for Things with Names | Sợi dây cho những thứ có tên | If each shirt has a name, the pegs need another weight. In how many ways can no shirt hang on its own peg? |
 | 7.7 | May One Put a Number In? | Có được thay số vào không? | So far the line was only a line. Now they ask when it is also a function, and when it tears |
 
