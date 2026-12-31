@@ -39,8 +39,15 @@ if __name__ == '__main__':
     a, b = float(ROWS[1][1]), float(ROWS[2][1])
     assert round(a, 2) == 694.44 and round(a - b, 2) == 1.19 and round((a - b) / 15, 2) == .08 and round(float(ROWS[2][2]), 2) == 693.17
     assert round(b - TRUE, 2) == .11 and round(float(ROWS[2][2]) - TRUE, 2) == .03 and abs(693.2 - TRUE) < .1
+    # rounded readings: all weights of the triangle are positive and make 1, so each result moves by at most 0.05
+    unit = [[planks(lambda t, k=k: F(int(t == 1 + F(k, 8))), n) for n in (1, 2, 4, 8)] for k in range(9)]
+    for row in range(4):
+        for col in range(row + 1):
+            weights = [triangle(u)[row][col] for u in unit]
+            assert sum(weights) == 1 and min(weights) >= 0
+    assert abs(float(ROWS[2][2]) - TRUE) + .05 < .1
     assert round(f[16] - TRUE, 2) == .24 and abs(float(ROWS[4][4]) - TRUE) < 2e-6
-    # clocks: 5 and 20 minutes past, one four times as fast as the other
+    # clocks: 5 and 20 minutes past, one four times as far ahead as the other
     assert mix(20, 5) == 0
     # the test of the factor, with three straight numbers
     print('water', (f[1] - f[2]) / (f[2] - f[4]), 'steep', {n: round(v, 1) for n, v in STEEP.items()})

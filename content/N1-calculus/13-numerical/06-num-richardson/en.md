@@ -17,9 +17,9 @@ How far below? That was the whole trouble. And they had no lath any more, and th
 
 ## Two clocks
 
-Professor Abel put his spoon down and told them about two clocks. Both are fast, one of them four times as much as the other. The better one says five past twelve, and the worse one says twenty past. What time is it?
+Professor Abel put his spoon down and told them about two clocks. Both are ahead of the true time, and one of them is four times as far ahead as the other. The better one says five past twelve, and the worse one says twenty past. What time is it?
 
-There are 15 minutes between them. If the better one is fast by some error, the worse one is fast by four such errors, and between them lie three. So one error is 5 minutes, and it is noon. Neither of the clocks shows noon. But from both together one can read it.
+There are 15 minutes between them. If the better one is ahead by some error, the worse one is ahead by four such errors, and between them lie three. So one error is 5 minutes, and it is noon. Neither clock shows noon, but the two together tell it.
 
 "And who tells me that it is four times as much?" asked Alice, and then she remembered who had told her. If the planks are half as long, the error is about a quarter. They had seen that on Friday, in the gaps between the planks and the curve. Oliver's planks are twice as long as hers, so his error is about four times hers.
 
@@ -29,17 +29,17 @@ $$\begin{gathered}708.33-697.02=11.31\\ 11.31:3=3.77\\ 697.02-3.77=693.25\end{ga
 
 Oliver looked at this for a while. Then he said that his number had been needed, and that it had been needed because it was four times as wrong. He wanted to have that in writing.
 
-He was right. If both errors had been the same, the numbers would have been the same too, and nobody could have learned anything from them. What helps is a worse number of which one knows by how much it is worse. This way of using it is called **Richardson extrapolation**. In words it is
+He was right. If both errors had been the same, the numbers would have been the same too, and nobody could have learned anything from them. What helps is a worse number of which one knows by how much it is worse. This way of using it is called **Richardson extrapolation**. To find a number between two known ones is to interpolate. Here the number lies outside of both, and so the word is extrapolate. The rule is
 
 $$\text{new}=\text{better}-\frac{\text{worse}-\text{better}}{3}$$
 
 ::: {.verse}
 **Two Clocks**
 
-| The kitchen clock says five past noon,
-|     The hall clock, twenty past.
-| The two of them strike noon too soon,
-|     The hall clock four times as fast.
+| Both clocks are fast. The big one's lead
+|     Is four times that of the small.
+| It's five past noon on the small, I read,
+|     And twenty past in the hall.
 |
 | The quarter hour that lies between
 |     Is three times what I seek.
@@ -49,11 +49,11 @@ $$\text{new}=\text{better}-\frac{\text{worse}-\text{better}}{3}$$
 
 ## A straight line through two wrong numbers
 
-One can also draw it. The error goes about with the square of the width of the strips. So do not draw the numbers over the width, but over its square. Oliver's strips are half an hour wide, and the square is $\frac14$. For Alice's it is $\frac1{16}$. If the error were exactly a number times the square, all plank numbers would lie on one straight line, and at 0 this line would be at the true number. Nobody can lay planks of width 0. But one can draw the line through two points and see where it arrives.
+One can also draw it. The error is about a fixed number times the square of the width of the strips. So do not draw the numbers over the width, but over its square. Oliver's strips are half an hour wide, and the square is $\frac14$. For Alice's it is $\frac1{16}$. If the error were exactly this number times the square, all plank numbers would lie on one straight line, and at 0 this line would be at the true number. Nobody can lay planks of width 0. But one can draw the line through two points and see where it arrives.
 
-![Figure 3. The plank numbers over the square of the width. The line through two of them reaches 0 at 693.25. The number of one single plank, 750, lies a little beside the line.](figs/03-en.svg)
+![Figure 3. The plank numbers over the square of the width. The line through two of them reaches 0 at 693.25. The number of one single plank, 750, lies a little beside the line. The scale on the left starts at 680.](figs/03-en.svg)
 
-The number of one plank is there too, and it is not quite on the line. The law with the square is not exact. There is a rest, and it shrinks faster than the square. That such a law holds for each curve that is smooth enough, up to the ends, is a theorem of Euler and Maclaurin, and we take it on trust here.
+The number of one plank is there too, and it is not quite on the line. The law with the square is not exact. Besides the part that goes with the square, each error has a small rest, and this rest shrinks faster when the strips get narrower. That such a law holds for each curve that is smooth enough, up to the ends, is a theorem of Euler and Maclaurin, and we take it on trust here.
 
 ## The ruler that is not allowed
 
@@ -69,7 +69,7 @@ Is that chance? Take three nails with the heights left, middle and right, and lo
 | minus the one plank | $\frac12$ | 2 | $\frac12$ |
 | divided by 3 | $\frac16$ | $\frac46$ | $\frac16$ |
 
-The last row is 1, 4, 1, divided by six, and that is Simpson's rule. (Better minus a third of the difference is the same as four times the better minus the worse, all divided by 3.) They had never touched a lath today, and yet they had the lath's number.
+The last row is 1, 4, 1, divided by six, and that is Simpson's rule. (Better minus a third of the difference is the same as four times the better minus the worse, all divided by 3.) So they had the number of the lath without a lath.
 
 ![Figure 4. How much each nail counts, for one plank, for two planks and for their mixture. The mixture has the weights of the lath.](figs/04-en.svg)
 
@@ -79,13 +79,15 @@ The man with the post bag had left the rules of the Office on the bench, so that
 
 But is 693.25 right to a tenth? The keeper had to sign it, and he asked.
 
-There was a third number, that of the single plank, 750. With Oliver's it can be mixed in the same way, and this gives 694.44. So now there are two mixed numbers, 694.44 and 693.25, and again one is worse and one is better. What stands in the way of doing it again? Only the four. Mixed numbers are lath numbers, and for laths Friday's factor was not 4 but about 16, when the strips are half as wide. So now the difference is 15 errors long:
+There was a third number, that of the single plank, 750. With Oliver's it can be mixed in the same way, and this gives 694.44. So now there are two mixed numbers, 694.44 and 693.25, and again one is worse and one is better. Can one do it again? Yes, but not with a 4. Mixed numbers are lath numbers, and Friday's factor for laths was about 16, when the strips are half as wide. So now the difference is 15 errors long:
 
 $$\begin{gathered}694.44-693.25=1.19\\ 1.19:15\approx0.08\\ 693.25-0.08=693.17\end{gathered}$$
 
-So the 693.25 was probably too high by 0.08, and the new number should be better than that. This is an estimate and no promise, for 16 is only about right. The keeper wrote 693.2, for the time being in pencil.
+So the 693.25 was probably too high by 0.08, and the new number should be better than that. This is an estimate and no promise, for 16 is only about right.
 
-The numbers stand in a triangle. The first column comes from planks. In each further column a number is mixed from the one to the left of it and the one above that, with 4, then with 16, then with 64.
+And the readings themselves? They stand in the table to a tenth, so each can be wrong by 0.05. All these rules take a mean of the readings, in which no reading counts less than 0. So the result can move by 0.05 at most. With readings in whole barrels it could have been half a barrel, and no mixing takes such an error away. The keeper wrote 693.2, for the time being in pencil.
+
+The numbers stand in a triangle. The first column comes from planks. In each further column a number is mixed from the one to the left of it and the one above that, as the arrows in Figure 5 show. The first mixing takes away the part with the square of the width, the next one the part with the fourth power, then comes the sixth. So the factors are 4, 16 and 64.
 
 | Planks | Straight | Mixed with 4 | Mixed with 16 | Mixed with 64 |
 |---:|---:|---:|---:|---:|
@@ -94,11 +96,11 @@ The numbers stand in a triangle. The first column comes from planks. In each fur
 | 4 | 697.0238 | 693.2540 | 693.1746 | |
 | 8 | 694.1219 | 693.1545 | 693.1479 | 693.1475 |
 
-The last row needs nine readings, and Professor Abel had worked out the four missing ones from his curve of Friday, 1,000 divided by the time. If this curve is the right one, the hour had 693.1472 barrels. So the eight planks alone are wrong by almost a whole barrel, and the end of their row by three ten-thousandths. No new reading was made on the way from the left to the right. The errors were there from the beginning, and in good order, and one had only to take them off.
+The last row needs nine readings, and Professor Abel had worked out the four missing ones from his curve of Friday, 1,000 divided by the time. If this curve is the right one, the hour had 693.1472 barrels. So the eight planks alone are wrong by almost a whole barrel, and the end of their row by three ten-thousandths. Nobody measured anything new on the way from the left to the right. The first column is enough, because its errors follow a law.
 
 ![Figure 5. The triangle. Each number to the right is made from two numbers on its left. Below each one stands its error, in barrels.](figs/05-en.svg)
 
-## Is the four a four?
+## Is the factor 4?
 
 Oliver now wanted to mix everything. He took the example with the steep start from Friday, $1000\sqrt t$ from 0 to 1, where the planks give too little.
 
@@ -108,19 +110,19 @@ Oliver now wanted to mix everything. He took the example with the steep start fr
 | 2 | 603.6 | 103.6 |
 | 4 | 643.3 | 39.7 |
 
-With the four he got 656.5. The true number is 666.7. The mixture is better than the planks, but it is wrong by 10 barrels, and nothing about it looks wrong.
+With the factor 4 he got 656.5. The true number is 666.7. The mixture is better than the planks, but it is wrong by 10 barrels, and nothing about it looks wrong.
 
-One could have seen it before mixing. If each error is a quarter of the one above, the errors are 16, 4 and 1 of something. Then the steps between the numbers are 12 and 3, and each step too is a quarter of the one above. So divide the steps. For the river it was $41.67:11.31$, about 3.7, and that is near to 4. Here it is $103.6:39.7$, and that is 2.6. The four is no four here.
+One could have seen it before mixing. If each error is a quarter of the one above, the errors are 16, 4 and 1 of something. Then the steps between the numbers are 12 and 3, and each step too is a quarter of the one above. So divide the steps. For the river it was $41.67:11.31$, about 3.7, and that is near to 4. Here it is $103.6:39.7$, and that is 2.6. So here the factor is not 4.
 
-The steps can tell this without the true number, and that is what makes them useful: three plank numbers are enough for a test. It is a test and no proof, but whoever leaves it out does not notice when the law is another one. For this steep start the factor comes nearer and nearer to about 2.83. (We take this on trust too.) If one mixes with 2.83 in place of 4, one gets about 665.
+The steps can tell this without the true number, and that is what makes them useful: three plank numbers are enough for a test. It is a test and no proof, but whoever leaves it out does not notice when the law is another one. And where would the right factor come from? At a steep start like that of $\sqrt t$ the error goes with the power $h^{1.5}$ of the width and not with $h^2$. We take this on trust too. If $h$ is halved, the error gets $2^{1.5}\approx2.83$ times smaller. If one mixes with 2.83 in place of 4, one gets about 665.
 
-![Figure 6. The steep start, drawn over the square of the width. The points do not lie on a line, and the line through two of them misses the true number by 10.](figs/06-en.svg)
+![Figure 6. The steep start, drawn over the square of the width. The points do not lie on a line, and the line through two of them misses the true number by 10. The scale starts at 580.](figs/06-en.svg)
 
 ## The road so far
 
-![Figure 7. Two wrong numbers and a law for their errors give a better one. First comes the question whether the law holds. If it does, one can do the same again.](figs/07-en.svg)
+![Figure 7. Two wrong numbers and a law for their errors give a better one. First comes the question whether the law holds. If it does, one can do the same again. If it does not, one looks for the right factor.](figs/07-en.svg)
 
-It was twenty past ten when the keeper wrote the 693.2 over in ink and put it into an envelope. On the other days the number had come at the last moment, and now there was an hour and forty minutes left over. He oiled the bell. He oiled the hinge of the kitchen door. Oliver had got his piece of paper, and on it stood in the keeper's hand that 708.33 had been wrong in a useful way.
+It was twenty past ten when the keeper wrote the 693.2 over in ink and put it into an envelope. On the other days the number had come at the last moment, and now there was an hour and forty minutes left over. He oiled the bell and the hinge of the kitchen door. Oliver had got his piece of paper, and on it stood in the keeper's hand that 708.33 had been wrong in a useful way.
 
 Then the keeper looked at the calendar. Tomorrow was Sunday, the Office was closed, and he had no question for noon. What does one do with four people, two brass boxes and a kitchen, when nobody needs a number?
 

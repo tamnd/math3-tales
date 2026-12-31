@@ -5,9 +5,9 @@ from sums import ROWS, STEEP, STEEP_TRUE, TRUE, T, mix
 TEXT = {
     'en': dict(
         barrels='barrels', alice='Alice, 4 planks', oliver='Oliver, 2 planks', middle='the middle', somewhere='the true number lies on this side', new='new', better='better', worse='worse', one='1 error', three='3 errors',
-        square='square of the width', planks=['1 plank', '2 planks', '4 planks'], arrive='here the line arrives',
+        square='square of the width', planks=['1 plank', '2 planks', '4 planks', '8 planks'], arrive='here the line arrives',
         nails=['left', 'middle', 'right'], rows=['one plank', 'two planks', 'mixture'], columns=['straight', 'with 4', 'with 16', 'with 64'], water='water (barrels)', line='line through two', true='true number', miss='10 too low',
-        road=[('Two wrong numbers', 'width h and half of it'), ('Is the factor known?', 'divide the steps'), ('Yes: difference', 'divided by factor − 1'), ('A better number', 'without a new reading'), ('No: do not mix', 'look for the right factor'), ('And once more', 'with the next factor')],
+        road=[('Two wrong numbers', 'width h and half of it'), ('Is the factor known?', 'divide the steps'), ('Yes: difference', 'divided by (factor − 1)'), ('A better number', 'without a new reading'), ('No: do not mix', 'look for the right factor'), ('And once more', 'with the next factor')],
         titles=['A line with the numbers from 692 to 710. At 697.02 stands Alice, at 708.33 Oliver and between them the middle. An arrow points to the left of 697',
                 'A line with three numbers. From the new number to the better one is one error, from there to the worse one are three',
                 'Three points over the squares of the widths, 1, one quarter and one sixteenth, and a line through two of them that reaches 0 at 693.25',
@@ -16,17 +16,17 @@ TEXT = {
                 'Points that rise more and more steeply towards 0. A straight line through two of them meets the axis below the true number',
                 'From two wrong numbers to the question whether the factor is known. Yes leads to a better number and back again, no leads to a stop']),
     'vi': dict(
-        barrels='thùng', alice='Alice, 4 tấm ván', oliver='Oliver, 2 tấm ván', middle='chính giữa', somewhere='con số đúng nằm về phía này', new='số mới', better='số tốt hơn', worse='số tệ hơn', one='1 lần sai số', three='3 lần sai số',
-        square='bình phương bề rộng', planks=['1 tấm ván', '2 tấm ván', '4 tấm ván'], arrive='đường thẳng đến đây',
+        barrels='thùng', alice='Alice, 4 tấm ván', oliver='Oliver, 2 tấm ván', middle='chính giữa', somewhere='con số đúng nằm về phía này', new='số mới', better='số tốt hơn', worse='số tệ hơn', one='1 sai số', three='3 sai số',
+        square='bình phương bề rộng', planks=['1 tấm ván', '2 tấm ván', '4 tấm ván', '8 tấm ván'], arrive='đường thẳng đến đây',
         nails=['trái', 'giữa', 'phải'], rows=['một tấm ván', 'hai tấm ván', 'trộn lại'], columns=['thẳng', 'với 4', 'với 16', 'với 64'], water='lượng nước (thùng)', line='đường qua hai điểm', true='số đúng', miss='thiếu 10',
-        road=[('Hai con số sai', 'bề rộng h và nửa h'), ('Biết giảm mấy lần?', 'chia các bước nhảy'), ('Biết: lấy khoảng chênh', 'chia cho số lần − 1'), ('Một số tốt hơn', 'không phải đo thêm'), ('Chưa: đừng trộn', 'tìm đúng số lần đã'), ('Làm thêm lần nữa', 'với số lần tiếp theo')],
+        road=[('Hai con số sai', 'bề rộng h và nửa h'), ('Biết hệ số chưa?', 'chia các bước nhảy'), ('Biết: lấy khoảng chênh', 'chia cho (hệ số − 1)'), ('Một số tốt hơn', 'không phải đo thêm'), ('Chưa: đừng trộn', 'tìm hệ số đúng đã'), ('Làm thêm lần nữa', 'với hệ số tiếp theo')],
         titles=['Trục số từ 692 đến 710. Alice đứng ở 697,02, Oliver ở 708,33, giữa hai người là số chính giữa. Một mũi tên chỉ sang bên trái 697',
-                'Trục số có ba con số. Từ số mới đến số tốt hơn là một lần sai số, từ đó đến số tệ hơn là ba lần',
+                'Trục số có ba con số. Từ số mới đến số tốt hơn là một sai số, từ đó đến số tệ hơn là ba sai số',
                 'Ba điểm vẽ theo bình phương bề rộng, 1, một phần tư và một phần mười sáu, và một đường thẳng qua hai điểm, đến 0 ở 693,25',
                 'Ba hàng cột cho đinh trái, đinh giữa, đinh phải: một nửa, 0, một nửa; rồi một phần tư, một nửa, một phần tư; rồi một phần sáu, bốn phần sáu, một phần sáu',
                 'Tam giác mười con số kèm sai số. Sai số nhỏ dần khi đi xuống và khi đi sang phải',
                 'Các điểm lên dốc càng lúc càng gắt khi tới gần 0. Đường thẳng qua hai điểm gặp trục ở thấp hơn số đúng',
-                'Từ hai con số sai đến câu hỏi đã biết sai số giảm mấy lần chưa. Nếu biết thì đến số tốt hơn và làm lại, nếu chưa thì dừng']),
+                'Từ hai con số sai đến câu hỏi đã biết hệ số chưa. Nếu biết thì đến số tốt hơn và làm lại, nếu chưa thì dừng']),
 }
 
 
@@ -159,11 +159,10 @@ def bent(t, num):
     n = mix(STEEP[2], STEEP[4])
     s.line(*at(1 / 16, STEEP[4]), *at(.265, STEEP[2] - (STEEP[4] - STEEP[2]) / (3 / 16) * .015), BLUE, 2.5)
     s.line(*at(1 / 16, STEEP[4]), *at(0, n), BLUE, 2.5, '6 5')
-    for k, name in ((2, '1/4'), (4, '1/16'), (8, '1/64'), (16, None), (32, None)):
-        s.dot(*at(1 / k**2, STEEP[k]), ORANGE, 7 if k < 16 else 5)
-        if name:
-            s.line(at(1 / k**2, 0)[0], 302, at(1 / k**2, 0)[0], 310, INK, 1.5)
-            s.text(at(1 / k**2, 0)[0], 330, name, '#555', size=14)
+    for k, name in ((2, '1/4'), (4, '1/16'), (8, '1/64')):
+        s.dot(*at(1 / k**2, STEEP[k]), ORANGE, 7)
+        s.line(at(1 / k**2, 0)[0], 302, at(1 / k**2, 0)[0], 310, INK, 1.5)
+        s.text(at(1 / k**2, 0)[0], 330, name, '#555', size=14)
     s.text(100, 330, 0, '#555', size=14)
     s.ring(*at(0, n), 8, 8, BLUE, 3)
     s.dot(*at(0, STEEP_TRUE), INK, 7)
@@ -173,6 +172,7 @@ def bent(t, num):
     s.text(at(.16, 0)[0], at(0, 640)[1], t['line'], BLUE, at='start', size=15)
     s.text(at(.25, 0)[0] - 14, at(0, STEEP[2])[1] + 20, f"{t['planks'][1]}: {num(STEEP[2], 1)}", at='end', size=15)
     s.text(at(1 / 16, 0)[0] + 14, at(0, STEEP[4])[1] - 8, f"{t['planks'][2]}: {num(STEEP[4], 1)}", at='start', size=15)
+    s.text(at(1 / 64, 0)[0] + 14, at(0, STEEP[8])[1] + 4, f"{t['planks'][3]}: {num(STEEP[8], 1)}", at='start', size=15)
     s.text(370, 356, t['square'], size=15)
     return s
 
