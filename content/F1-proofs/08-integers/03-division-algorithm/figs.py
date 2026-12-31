@@ -5,26 +5,26 @@ from sums import CART, RESTS, SLIPS, STONES
 STONE = '#cfc8b8'
 TEXT = {
     'en': dict(
-        who=['Alice', 'Oliver', 'the mason'], one='1 borrowed', after='after', carts='carts: ', left='left over', strip='0 to 5', load='−6',
+        who=['Alice', 'Oliver', 'the mason'], one='1 borrowed', carts='carts:', left='left over:', strip='the strip from 0 to 5', load='−6',
         goes='8 carts go to the bridge: 48 stones', back='1 stone comes back', debt='debt: 47', multiples='multiples of 6',
-        drawer='remainder', group='3 · 3', piece=['9 stones', '6 stones', '6 stones', '4 = 3 + 1'], three='3', two='2',
+        drawer='remainder', group='3 · 3', piece=['9 stones', '6 stones', '6 stones', '4 = 3 + 1'], three='3', two='2', lone='1 left over: 25 = 3 · 8 + 1',
         boxes=['Rule 8', 'a smallest rest exists', 'No integer in the gap', 'no multiple of b between 0 and b', 'a = q · b + r with 0 ≤ r < b', 'one pair, and only one',
-               'Rest 0', 'the same as "b divides a"', 'Below 0', 'one more cart, one rest back', 'Drawers', 'even and odd, squares by 3'],
+               'Rest 0', 'the same as "b divides a"', 'Below 0', 'pay in full loads, then go on', 'Drawers', 'even and odd, squares by 3'],
         titles=['Three rows of carts with six stones each: seven carts and five stones, six carts and eleven stones, eight carts with one borrowed stone',
-                'The numbers 47, 41 and so on down to 5 and −1 with arrows of six. A coloured strip shows the numbers from 0 to 5',
+                'The numbers 47, 41 and so on down to 5 and −1 with arrows of six. Below them an orange strip with the six places 0 to 5. Only the 5 falls into it',
                 'A debt of 47 stones, eight carts of six stones that go to the bridge, and one stone that comes back',
                 'Two number lines: from 42 it is five steps to 47, and from −48 it is one step to −47',
                 'Six drawers with the integers from −12 to 17, sorted by the remainder on division by 6',
                 'A square of 25 stones, cut into pieces of 9, 6, 6 and 4 stones',
                 'A map: Rule 8 and the empty gap lead to the theorem, and from it come three facts']),
     'vi': dict(
-        who=['Alice', 'Oliver', 'bác thợ đá'], one='1 viên mượn', after='sau', carts='số xe: ', left='còn lại', strip='0 đến 5', load='−6',
+        who=['Alice', 'Oliver', 'bác thợ đá'], one='1 viên mượn', carts='số xe:', left='còn lại:', strip='dải từ 0 đến 5', load='−6',
         goes='8 xe đi ra cầu: 48 viên', back='1 viên quay về', debt='nợ: 47', multiples='bội của 6',
-        drawer='số dư', group='3 · 3', piece=['9 viên', '6 viên', '6 viên', '4 = 3 + 1'], three='3', two='2',
+        drawer='số dư', group='3 · 3', piece=['9 viên', '6 viên', '6 viên', '4 = 3 + 1'], three='3', two='2', lone='lẻ ra 1: 25 = 3 · 8 + 1',
         boxes=['Điều 8', 'có số viên còn lại nhỏ nhất', 'Khoảng trống', 'giữa 0 và b không có bội của b', 'a = q · b + r với 0 ≤ r < b', 'có một cặp, và chỉ một',
-               'Số dư 0', 'cũng là "b chia hết a"', 'Số âm', 'thêm một xe, có viên quay về', 'Ngăn kéo', 'chẵn lẻ, bình phương chia 3'],
+               'Số dư 0', 'cũng là "b chia hết a"', 'Số âm', 'trả vào từng xe đầy, rồi làm tiếp', 'Ngăn kéo', 'chẵn lẻ, số dư của bình phương'],
         titles=['Ba hàng xe, mỗi xe sáu viên: bảy xe và năm viên, sáu xe và mười một viên, tám xe có một viên đi mượn',
-                'Các số 47, 41 và tiếp tục xuống đến 5 và −1, mỗi mũi tên bớt sáu. Dải màu ghi các số từ 0 đến 5',
+                'Các số 47, 41 và tiếp tục xuống đến 5 và −1, mỗi mũi tên bớt sáu. Bên dưới là dải màu cam có sáu ô từ 0 đến 5. Chỉ số 5 rơi vào dải',
                 'Món nợ 47 viên, tám xe chở sáu viên đi ra cầu, và một viên quay về',
                 'Hai trục số: từ 42 đến 47 là năm bước, từ −48 đến −47 là một bước',
                 'Sáu ngăn kéo với các số nguyên từ −12 đến 17, xếp theo số dư khi chia cho 6',
@@ -65,20 +65,26 @@ def slips(t, num):
 
 
 def row(t, num):
-    s, w = Sheet(700, 230), 70
-    x0 = 700 - 14 - len(RESTS) * w
-    s.rect(x0 + 7 * w + 3, 34, w - 6, 80, ORANGE, r=6, opacity=.25)
-    s.text(x0 + 7.5 * w, 24, t['strip'], size=15)
+    s, w = Sheet(700, 250), 66
+    x0 = 700 - 6 - len(RESTS) * w
+    s.text(8, 30, t['carts'], at='start', size=15)
+    s.text(8, 78, t['left'], at='start', size=15)
+    s.line(8, 42, 692, 42, PALE, 1)
     for i, r in enumerate(RESTS):
         x = x0 + (i + .5) * w
-        s.cell(x - 24, 62, 48, 44, num(r), BLUE if r >= 0 else GREY, .22, bold=i == 7)
-        s.text(x, 166, i)
+        s.text(x, 30, i)
+        s.cell(x - 21, 52, 42, 42, num(r), BLUE if r >= 0 else GREY, .22, bold=i == 7)
         if i:
-            s.arrow(x - w + 27, 84, x - 27, 84, INK, 2, head=8)
-            s.text(x - w / 2, 132, t['load'], size=14)
-    s.line(x0, 146, 690, 146, PALE, 1)
-    s.text(x0 + 4.5 * w, 200, t['carts'] + '0, 1, 2, ..., 8', size=15)
-    s.text(x0 + 4 * w, 48, t['left'], size=15)
+            s.arrow(x - w + 23, 73, x - 23, 73, INK, 2, head=8)
+            s.text(x - w / 2, 114, t['load'], size=14)
+    u, at = 50, x0 + 7.5 * w
+    left = at - 5.5 * u
+    s.rect(left - 5, 181, 6 * u + 10, 54, ORANGE, ORANGE, 2, r=6, opacity=.3)
+    for v in range(CART):
+        s.rect(left + v * u, 186, u, 44, ORANGE if v == 5 else '#fff', INK, 1.2, opacity=.55 if v == 5 else 1)
+        s.text(left + v * u + u / 2, 214, v, bold=v == 5, size=18)
+    s.arrow(at, 98, at, 176, ORANGE, 3)
+    s.text(left - 16, 214, t['strip'], at='end', bold=True)
     return s
 
 
@@ -120,12 +126,12 @@ def drawers(t, num):
     s, w = Sheet(700, 290), 112
     for r in range(CART):
         x = 14 + r * w
-        s.rect(x, 40, w - 8, 214, SAND, INK, r=6)
+        s.rect(x, 38, w - 8, 240, SAND, INK, r=6)
         s.text(x + (w - 8) / 2, 28, f"{t['drawer']} {r}", size=15, bold=True)
+        for y in (56, 264):
+            s.text(x + (w - 8) / 2, y, '...', size=18, bold=True)
         for k in range(-2, 3):
-            s.text(x + (w - 8) / 2, 72 + (k + 2) * 38, num(k * CART + r), size=18)
-        s.line(x + 38, 246, x + w - 46, 246, '#8a6b45', 4)
-    s.text(350, 278, '...', size=18, bold=True)
+            s.text(x + (w - 8) / 2, 90 + (k + 2) * 37, num(k * CART + r), size=18)
     return s
 
 
@@ -151,7 +157,7 @@ def square(t, num):
         s.rect(390, y, 26, 26, colour, INK, 1.2, r=3, opacity=opacity)
         s.text(430, y + 19, words + (f' = {note}' if note else ''), at='start', size=17)
     s.rect(390, 270, 26, 26, ORANGE, INK, 1.2, r=3, opacity=.75)
-    s.text(430, 289, '25 = 3 · 8 + 1', at='start', size=17, bold=True)
+    s.text(430, 289, t['lone'], at='start', size=17, bold=True)
     return s
 
 

@@ -29,6 +29,10 @@ if __name__ == '__main__':
     for k in range(-20, 21):
         assert (3 * k + 1) ** 2 == 3 * (3 * k * k + 2 * k) + 1 and (3 * k + 2) ** 2 == 3 * (3 * k * k + 4 * k + 1) + 1
     assert 47 == 3 * 15 + 2 and 25 == 3 * 8 + 1
+    # a debt: pay in full loads until the number is no longer below 0
+    paid = [-STONES + q * CART for q in range(9)]
+    assert paid[:3] == [-47, -41, -35] and paid[-3:] == [-11, -5, 1] and -8 * CART + 1 == -STONES
+    assert 16 == 3 * 5 + 1 and 25 % 2 == 47 % 2 == 1 and -7 * -6 + 5 == STONES
     # C, Java and Go round the quotient toward 0, as fmod does. Python rounds it down.
     assert fmod(-47, 6) == -5 and -47 % 6 == 1 and fmod(-3, 2) == -1 and fmod(-7, 5) == -2
     assert -100 // 7 == -15 and -100 % 7 == 5 and 5 == 0 * 8 + 5
