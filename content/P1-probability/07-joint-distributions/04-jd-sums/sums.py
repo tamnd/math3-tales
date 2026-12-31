@@ -63,6 +63,7 @@ if __name__ == '__main__':
     same = aligned(RED, BLUE)
     assert sum(same[4:]) == Q(3, 10) and mean(same) == mean(SUM)
     # two flat pulls
+    assert roof(Q(6, 10)) == Q(6, 10) == roof(Q(14, 10))
     assert roof_below(Q(1, 2)) == Q(1, 8) and roof_below(Q(3, 2)) == Q(7, 8)
     r, n = random.Random(74), 200_000
     s = [r.random() + r.random() for _ in range(n)]

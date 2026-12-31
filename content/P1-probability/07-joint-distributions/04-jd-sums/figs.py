@@ -80,8 +80,11 @@ def cells(t, num):
     s.text(x0 + 2 * (w + 4), y0 + h + 48, t['pull'], size=15)
     s.text(x0 - 44, y0 - h / 2 - 2, t['other'], at='end', size=15)
     a, b = x0 + w + 4 + w / 2, y0 - 2 * (h + 4) + h / 2
-    for lo, hi in ((-1.05, -.6), (2.6, 3.05)):
-        s.line(a + lo * (w + 4), b + lo * (h + 4), a + hi * (w + 4), b + hi * (h + 4), ORANGE, 2.5, '7 5')
+    s.line(a - 1.05 * (w + 4), b - 1.05 * (h + 4), a + 3.05 * (w + 4), b + 3.05 * (h + 4), INK, 2)
+    for i, q in enumerate(SMALL):
+        x, y = x0 + (3 - i) * (w + 4) + w / 2, y0 - i * (h + 4) + h / 2
+        s.rect(x - 25, y - 14, 50, 28, '#fffdf7', ORANGE, 1.5, 4)
+        s.text(x, y + 6, num(float(RED[3 - i] * q), 2), size=16, bold=True)
     s.text(520, 120, t['marked'][0], at='start', size=16, bold=True)
     s.text(520, 142, t['marked'][1], at='start', size=16, bold=True)
     s.text(502, 176, t['add'], at='start', size=14)
@@ -139,9 +142,9 @@ def roofs(t, num):
         s.text(x - 8, y - v * h + 5, num(v), at='end', size=14)
     s.text(x + u, 40, t['roof'], size=15, bold=True)
     s.text(x + u, y + 46, 's', size=15, italic=True)
-    s.text(x + 4, 78, t['half'][0], at='start', size=14)
-    s.text(x + 4, 96, t['half'][1], at='start', size=14)
-    s.line(x + 26, 102, x + 42, 236, INK, 1.3)
+    s.text(x + 14, 78, t['half'][0], at='start', size=14)
+    s.text(x + 14, 96, t['half'][1], at='start', size=14)
+    s.line(x + 34, 102, x + 44, 236, INK, 1.3)
     return s
 
 

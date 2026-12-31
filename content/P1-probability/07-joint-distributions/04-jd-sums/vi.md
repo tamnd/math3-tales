@@ -7,6 +7,8 @@ by: "Cái móc trên tường bến cảng"
 
 Cái móc trên tường bến cảng còn nhiều tuổi hơn ông trưởng bến cảng. Bên dưới có một tấm biển nhỏ ghi *3 kilôgam*. Ngày hội, hai con diều sẽ buộc vào đó: con đỏ đứng trong gió biển, con xanh đứng cao hơn, trong gió đồi.
 
+Ngày thì đã in rồi, còn gió thì không ai đặt trước được. Nếu thị trấn được như ý thì hôm ấy đồi lặng gió, và con xanh chỉ treo ở đó thôi. Nhưng cái móc phải chuẩn bị cho mọi kiểu ngày tháng Năm.
+
 Với 4 kilôgam thì cái móc thấy thế nào, chưa ai biết. Có thể thử, nhưng chỉ thử được một lần, mà cái móc như thế cũng chỉ có một.
 
 Bác thợ diều đã cho từng con diều kéo cái cân của mình trong nhiều ngày, con đỏ trong gió biển, con xanh trong gió đồi. Bác làm tròn đến kilôgam.
@@ -16,13 +18,13 @@ Bác thợ diều đã cho từng con diều kéo cái cân của mình trong nh
 | **Diều đỏ** | 0,1 | 0,2 | 0,4 | 0,3 |
 | **Diều xanh** | 0,5 | 0,3 | 0,2 | 0 |
 
-Cậu Oliver tính nhanh lắm. Con đỏ hay kéo 2 nhất, con xanh hay kéo 0 nhất. Vậy cả hai cộng lại hay kéo 2 nhất, cậu bảo, và cái móc còn dư một kilôgam. Cộng hai ngọn gió có phải làm như thế không?
+Cậu Oliver tính nhanh lắm. Con đỏ thường kéo 2 kilôgam nhất, còn con xanh thường chẳng kéo chút nào. Vậy cả hai cộng lại thường kéo 2 kilôgam nhất, cậu bảo, và cái móc còn dư một kilôgam. Cộng hai ngọn gió có phải làm như thế không?
 
 ![Hình 1. Hai con diều, hai ngọn gió, một cái móc. Tấm biển ghi cái móc chịu được bao nhiêu.](figs/01-vi.svg)
 
 ## Đi dọc các đường chéo
 
-Gọi sức kéo của con đỏ là $X$, của con xanh là $Y$. Như ở câu chuyện trước, hai ngọn gió không để ý đến nhau, và tháng này không có dông. Vậy $X$ và $Y$ độc lập, mỗi ô trong bảng chung của chúng là một tích. Cái móc chỉ cảm thấy một con số, là **tổng** $S=X+Y$.
+Gọi sức kéo của con đỏ là $X$, của con xanh là $Y$. Như ở câu chuyện trước, hai ngọn gió không ảnh hưởng gì đến nhau, và đây là một tháng Năm không có dông. Vậy $X$ và $Y$ độc lập, mỗi ô trong bảng chung của chúng là một tích. Cái móc chỉ cảm thấy một con số, là **tổng** $S=X+Y$.
 
 Khi nào cái móc cảm thấy đúng 3 kilôgam? Có ba cách: 3 và 0, hoặc 2 và 1, hoặc 1 và 2. Xác suất của chúng là $0{,}3\cdot0{,}5=0{,}15$, rồi $0{,}4\cdot0{,}3=0{,}12$, và $0{,}2\cdot0{,}2=0{,}04$. Hai cách khác nhau không thể xảy ra trong cùng một ngày, nên ta cộng lại: $0{,}31$.
 
@@ -39,13 +41,13 @@ Trong bảng, ba ô ấy nằm trên một đường nghiêng. Mỗi giá trị 
 | 4 | 3 và 1, 2 và 2 | 0,09 + 0,08 = 0,17 |
 | 5 | 3 và 2 | 0,06 |
 
-Tổng dễ gặp nhất là 3. Ô của Oliver, 2 và 0, đúng là ô lớn nhất trong cả bảng với $0{,}20$. Nhưng cái móc không nhìn thấy ô. Móc chỉ cảm thấy từng đường chéo, và đường của số 3 mang nhiều hơn.
+Tổng dễ gặp nhất là 3. Ô của Oliver, 2 và 0, đúng là ô lớn nhất trong cả bảng với $0{,}20$. Nhưng cặp nào có tổng 3 thì cái móc cũng cảm thấy như nhau, và cả đường chéo của số 3 cộng lại thì nhiều hơn.
 
-Cái móc bị kéo quá sức khi tổng là 4 hoặc 5. Xác suất là $0{,}17+0{,}06=0{,}23$, gần một phần tư số ngày hội. Trung bình không nói gì về mối nguy này. Trung bình là $1{,}9+0{,}7=2{,}6$ kilôgam, và với số ấy thì cái móc hài lòng.
+Cái móc bị kéo quá sức khi tổng là 4 hoặc 5. Xác suất là $0{,}17+0{,}06=0{,}23$, tức là gần một phần tư số ngày tháng Năm. Trung bình không nói gì về mối nguy này. Trung bình là $1{,}9+0{,}7=2{,}6$ kilôgam, và với số ấy thì cái móc hài lòng.
 
 ## Hai băng giấy
 
-Bác thợ diều không muốn mỗi cặp diều lại kẻ một cái bảng. Vì vậy bác viết phân phối của con đỏ lên một băng giấy, phân phối của con xanh lên một băng khác, nhưng viết ngược. Rồi bác đặt băng thứ hai dưới băng thứ nhất.
+Bác thợ diều không muốn mỗi cặp diều lại kẻ một cái bảng. Vì vậy bác viết phân phối của con đỏ lên một băng giấy, phân phối của con xanh lên một băng khác, nhưng viết ngược. Rồi bác đặt băng thứ hai dưới băng thứ nhất, sao cho trượt được.
 
 ![Hình 3. Băng của con xanh viết ngược. Đặt ở chỗ này thì cặp nào đứng thẳng hàng cũng có tổng là 3.](figs/03-vi.svg)
 
@@ -55,32 +57,34 @@ Viết $p(j)$ cho xác suất con đỏ kéo $j$, và $q(j)$ cho xác suất con
 
 $$P(S=k)=\sum_jp(j)\,q(k-j).$$
 
-Con đỏ góp $j$, con xanh phải góp phần còn thiếu là $k-j$. Nếu con xanh không kéo nổi chừng ấy, hoặc đáng lẽ phải đẩy, thì xác suất là 0. Cách làm ra một phân phối từ hai phân phối như thế gọi là **tích chập** của $p$ và $q$. Ta viết $p*q$ và đọc là "p sao q".
+Con đỏ góp $j$, con xanh phải góp phần còn thiếu là $k-j$. Nếu con xanh không kéo nổi chừng ấy, hoặc nếu $k-j$ âm, tức là con xanh phải đẩy chứ không kéo, thì xác suất là 0. Cách làm ra một phân phối từ hai phân phối như thế gọi là **tích chập** của $p$ và $q$. Ta viết $p*q$ và đọc là "p sao q".
 
 ::: {.verse}
 **Cái móc**
 
-| Con hai, con nữa một cân,
-| Trên tường, móc thấy ba phần kéo căng.
-| Cặp nào cộng lại cũng bằng
-| Ba cân, lấy cả hai đằng nhân nhau.
-| Nhân xong, cộng trước cộng sau,
-| Trong hai ngọn gió, móc đau một lần.
+| Diều xanh một, đỏ kéo hai,
+| Móc mang tất cả trên vai một lần.
+| Cặp nào đủ số ba cân
+| Thì hai xác suất đem nhân với nhau.
+| Bao nhiêu tích, cộng cho mau,
+| Ra ngay xác suất móc đau ba cân.
 :::
 
 ## Phẳng cộng phẳng thành mái nhà
 
-Còn có hai con diều rất bé do trẻ con làm. Mỗi con kéo một sức nào đó từ 0 đến 1 kilôgam, đoạn nào cũng như đoạn nào. Vậy hàm mật độ của mỗi con là 1, từ 0 đến 1. Cả hai treo chung một cái móc, trong hai ngọn gió riêng. "Phẳng cộng phẳng là phẳng," Oliver nói. "Tổng nằm đâu đó từ 0 đến 2, độ dày là một nửa." Nếu thế thì xác suất để cả hai cùng kéo nhiều nhất nửa kilôgam phải là $\frac12\cdot\frac12=\frac14$.
+Còn có hai con diều rất bé do trẻ con làm. Sức kéo của mỗi con có phân phối đều từ 0 đến 1 kilôgam. Vậy hàm mật độ của mỗi con bằng 1 trên cả đoạn từ 0 đến 1, tức là phẳng. Cả hai treo chung một cái móc, trong hai ngọn gió riêng. "Phẳng cộng phẳng là phẳng," Oliver nói. "Tổng nằm đâu đó từ 0 đến 2, độ dày là một nửa." Nếu thế thì xác suất để cả hai cùng kéo nhiều nhất nửa kilôgam phải là $\frac12\cdot\frac12=\frac14$.
 
 Hãy vẽ cặp số thành một điểm $(x;\ y)$. Vì độc lập nên độ dày là $1\cdot1=1$ trên cả hình vuông, như trên bãi cỏ ở câu chuyện đầu. Tổng nhiều nhất là $\frac12$ ở đâu? Ở góc, phía dưới đường nối $(0;\ \frac12)$ với $(\frac12;\ 0)$. Đó là một tam giác nhỏ có diện tích $\frac12\cdot\frac12\cdot\frac12=\frac18$. Số của Oliver lớn gấp đôi.
 
 ![Hình 4. Bên trái, hai sức kéo là một điểm trong hình vuông. Các đường nghiêng dài ở giữa và ngắn ở hai góc, nên hàm mật độ của tổng là một mái nhà.](figs/04-vi.svg)
 
-Muốn tổng gần 0 thì cần hai số nhỏ. Còn tổng gần 1 thì có nhiều cách tạo ra, từ $0{,}1$ và $0{,}9$ cũng được, từ $0{,}5$ và $0{,}5$ cũng được. Nhìn các đường nghiêng $x+y=s$ thì thấy, đó lại là các đường chéo. Bây giờ chúng nhiều đến mức phải cộng bằng tích phân:
+Muốn tổng gần 0 thì cần hai số nhỏ. Còn tổng gần 1 thì có nhiều cách tạo ra, từ $0{,}1$ và $0{,}9$ cũng được, từ $0{,}5$ và $0{,}5$ cũng được. Nhìn các đường nghiêng $x+y=s$ thì thấy, đó lại là các đường chéo. Bây giờ mỗi số $s$ có một đường, nên trên từng đường ta phải cộng bằng tích phân:
 
 $$g(s)=\int f_X(x)\,f_Y(s-x)\,dx.$$
 
-Đây là tích chập của hai hàm mật độ, và hình ảnh của nó vẫn là một băng giấy trượt. Trong trường hợp này, hàm dưới dấu tích phân bằng 1 khi cả $x$ và $s-x$ đều nằm giữa 0 và 1, và bằng 0 ở mọi chỗ khác. Với $s$ không quá 1, đó là những $x$ từ 0 đến $s$, một đoạn dài $s$. Sau đó là những $x$ từ $s-1$ đến 1, một đoạn dài $2-s$. Vậy hàm mật độ đi lên từ 0 đến 1 rồi đi xuống. Đồ thị là một **mái nhà**.
+Đây là tích chập của hai hàm mật độ, và hình ảnh của nó vẫn là một băng giấy trượt. Trong trường hợp này hai thừa số chỉ bằng 1 hoặc 0, nên tích phân chính là độ dài của đoạn mà $x$ được phép nằm. Lấy tổng $0{,}6$. Con thứ nhất kéo bao nhiêu cũng được, từ 0 đến $0{,}6$, con thứ hai góp phần còn lại. Đoạn này dài $0{,}6$, nên $g(0{,}6)=0{,}6$. Bây giờ lấy tổng $1{,}4$. Con thứ hai kéo nhiều nhất là 1, nên con thứ nhất phải kéo ít nhất $0{,}4$. Con thứ nhất được kéo từ $0{,}4$ đến 1, và đoạn này cũng dài $0{,}6$.
+
+Nói chung, với tổng $s$ không quá 1 thì độ dài là $s$. Sau đó đoạn chạy từ $s-1$ đến 1, dài $2-s$. Vậy hàm mật độ đi lên từ 0 đến 1 rồi đi xuống. Đồ thị là một **mái nhà**.
 
 ## Vẫn hai con diều ấy, trong gió khác
 
@@ -94,23 +98,23 @@ Vậy chuyện của tổng cũng giống chuyện của các ô. Hai phân ph�
 
 ## Gió giật từ hai phía
 
-Còn có gió giật, từng cơn ngắn làm cái móc kêu leng keng. Trung bình mỗi giờ có 2 cơn từ biển và 3 cơn từ đồi. Các cơn từ một phía thì hiếm và không hỏi ý nhau, nên ở Chương 5 chúng có phân phối Poisson: xác suất để có đúng $j$ cơn từ biển là $e^{-2}\,\frac{2^j}{j!}$. Cái móc kêu mà không biết gió đến từ phía nào. Xác suất để trong một giờ có đúng hai tiếng kêu là bao nhiêu?
+Còn có gió giật, từng cơn ngắn làm cái móc kêu leng keng. Trung bình mỗi giờ có 2 cơn từ biển và 3 cơn từ đồi. Trong một giây bất kỳ thì gió giật là chuyện hiếm, và cơn này không kéo theo cũng không cản cơn kia, nên ở Chương 5 chúng có phân phối Poisson: xác suất để có đúng $j$ cơn từ biển là $e^{-2}\,\frac{2^j}{j!}$. Cái móc kêu mà không biết gió đến từ phía nào. Xác suất để trong một giờ có đúng hai tiếng kêu là bao nhiêu?
 
 Ta trượt băng giấy. Từ biển có 0, 1 hoặc 2 cơn, phần còn lại từ đồi:
 
 $$\begin{aligned}&e^{-2}e^{-3}\Bigl(\tfrac{3^2}{2}+2\cdot3+\tfrac{2^2}{2}\Bigr)\\&\qquad=\tfrac{e^{-5}}{2}\,(9+12+4)=\tfrac{e^{-5}}{2}\cdot25.\end{aligned}$$
 
-Mà $25$ là $(2+3)^2$, và $9+12+4$ là bình phương ấy nhân ra. Vậy xác suất có hai cơn là $e^{-5}\,\frac{5^2}{2!}$. Với $k$ cơn, làm như vậy ta được $e^{-5}\,\frac{5^k}{k!}$, nhờ công thức nhị thức. Thế là cái móc nghe thấy một phân phối Poisson có trung bình 5. Nghe tiếng leng keng thì không biết được là có hai ngọn gió.
+Mà $25$ là $(2+3)^2$, và $9+12+4$ là bình phương ấy nhân ra. Vậy xác suất có hai cơn là $e^{-5}\,\frac{5^2}{2!}$. Với ba cơn thì có bốn tích, và đó là bốn phần của $(2+3)^3$ nhân với cùng một thừa số. Với $k$ cơn, làm như vậy ta được $e^{-5}\,\frac{5^k}{k!}$, nhờ công thức nhị thức. Thế là tiếng leng keng của cái móc có phân phối Poisson với trung bình 5, y như khi chỉ có một ngọn gió.
 
-Những phân phối cộng vào mà vẫn ở trong họ của mình như thế không nhiều, nên đáng lập một danh sách. Ở dòng nào hai phần cũng phải độc lập.
+Phần lớn các phân phối cộng vào thì ra khỏi họ của mình. Đây là ba loại vẫn ở lại. Ở dòng nào hai phần cũng phải độc lập.
 
 | Phần thứ nhất | Phần thứ hai | Tổng |
 |---|---|---|
 | nhị thức, $n$ phép thử | nhị thức, $m$ phép thử, cùng xác suất | nhị thức, $n+m$ phép thử |
 | Poisson, trung bình $\lambda$ | Poisson, trung bình $\mu$ | Poisson, trung bình $\lambda+\mu$ |
-| chuẩn, phương sai $a$ | chuẩn, phương sai $b$ | chuẩn, phương sai $a+b$ |
+| phân phối chuẩn, phương sai $a$ | phân phối chuẩn, phương sai $b$ | phân phối chuẩn, phương sai $a+b$ |
 
-Dòng đầu không cần tính: ta làm $n$ phép thử, rồi làm thêm $m$ phép thử nữa. Dòng thứ ba thì tạm tin cho đến câu chuyện cuối của chương. Còn phân phối đều không có trong danh sách, như ta vừa thấy.
+Dòng đầu không cần tính: ta làm $n$ phép thử, rồi làm thêm $m$ phép thử nữa. Dòng thứ ba thì tạm tin cho đến câu chuyện cuối của chương. Còn phân phối đều thì không ở lại, như ta vừa thấy.
 
 ## Con đường đã đi
 
@@ -118,15 +122,15 @@ Dòng đầu không cần tính: ta làm $n$ phép thử, rồi làm thêm $m$ p
 
 Bác thợ diều mua một cái móc chịu được 5 kilôgam. Cái cũ vẫn ở trên tường bên cạnh và được giao cho một chiếc đèn.
 
-Hai con diều bé đã treo ba lần: trong cùng một ngọn gió, trong hai ngọn gió ngược nhau, và trong hai ngọn gió riêng. Lần nào trung bình của tổng cũng là 1, vậy mà có ngày cái móc bị giật tung lên, có ngày lại buồn tẻ. Phải có một con số cho chuyện này, Alice nghĩ, con số cho biết hai thứ cùng lên với nhau đến mức nào. Đó là số nào?
+Hai con diều bé đã treo ba lần: trong cùng một ngọn gió, trong hai ngọn gió ngược nhau, và trong hai ngọn gió riêng. Lần nào trung bình của tổng cũng là 1, vậy mà có ngày cái móc rung bần bật, có ngày lại buồn tẻ. Phải có một con số cho chuyện này, Alice nghĩ, con số cho biết hai thứ cùng lên cùng xuống đến mức nào. Đó là số nào?
 
 ## Bí mật toán học
 
-> **Tích chập:** nếu $X$ và $Y$ độc lập và nhận các số nguyên với xác suất $p(k)$ và $q(k)$ thì
+> **Tích chập:** nếu $X$ và $Y$ rời rạc, độc lập và nhận các số nguyên với xác suất $p(k)$ và $q(k)$ thì
 >
 > $$P(X+Y=k)=\sum_jp(j)\,q(k-j).$$
 >
-> Nếu chúng độc lập và có hàm mật độ $f_X$, $f_Y$ thì $X+Y$ có hàm mật độ
+> Nếu chúng liên tục, độc lập và có hàm mật độ $f_X$, $f_Y$ thì $X+Y$ có hàm mật độ
 >
 > $$g(s)=\int f_X(x)\,f_Y(s-x)\,dx.$$
 >
@@ -134,9 +138,9 @@ Hai con diều bé đã treo ba lần: trong cùng một ngọn gió, trong hai 
 >
 > - nhị thức $(n;\ p)$ và nhị thức $(m;\ p)$ cho nhị thức $(n+m;\ p)$,
 > - Poisson $\lambda$ và Poisson $\mu$ cho Poisson $\lambda+\mu$,
-> - chuẩn $(\mu_1;\ \sigma_1^2)$ và chuẩn $(\mu_2;\ \sigma_2^2)$ cho chuẩn $(\mu_1+\mu_2;\ \sigma_1^2+\sigma_2^2)$.
+> - phân phối chuẩn $(\mu_1;\ \sigma_1^2)$ và phân phối chuẩn $(\mu_2;\ \sigma_2^2)$ cho phân phối chuẩn $(\mu_1+\mu_2;\ \sigma_1^2+\sigma_2^2)$.
 
-Tổng chạy trên mọi số nguyên $j$, tích phân chạy trên cả đường thẳng. Chữ $p$ trong dòng về phân phối nhị thức là xác suất thành công của một phép thử, chứ không phải phân phối của con diều nào. Công thức thứ hai đến từ cái bảng, khi ta đi dọc những đường chéo nằm ngày càng sát nhau. Lý do được phép làm thế là việc đổi thứ tự hai lần cộng, thuộc về N2.
+Tổng chạy trên mọi số nguyên $j$, tích phân chạy trên cả đường thẳng. Chữ $p$ trong dòng về phân phối nhị thức là xác suất thành công của một phép thử, chứ không phải phân phối của con diều nào. Công thức thứ hai đến từ một cái bảng có các ô nhỏ dần, nhỏ dần, nên các đường chéo nằm ngày càng sát nhau. Muốn chứng minh thì phải đổi thứ tự hai tích phân, việc ấy thuộc về tập giải tích nhiều biến (N2).
 
 ## Sổ tay của Alice
 
@@ -160,6 +164,6 @@ Tổng chạy trên mọi số nguyên $j$, tích phân chạy trên cả đư�
 
 ## Ghi chú lịch sử
 
-**Sáu lần ngắm một ngôi sao.** Năm 1755 vẫn có những người có tiếng tăm tin một lần quan sát cẩn thận ngang với trung bình của nhiều lần. Thomas Simpson, một thầy dạy toán, viết bài phản đối. Ông giả thiết mỗi quan sát có thể sai từ $-5$ đến $5$ giây, với xác suất theo tỉ lệ $1:2:3:4:5:6:5:4:3:2:1$. Đó chính là phân phối của tổng hai con xúc xắc, một mái nhà có bậc. Rồi ông cộng sáu sai số như thế. Với một quan sát, tỉ số giữa sai nhiều nhất một giây và sai hơn một giây là 16 trên 20. Với trung bình của sáu quan sát, ông tìm được 788 814 800 trên 299 576 368. Vậy xác suất tăng từ khoảng 0,44 lên khoảng 0,72.
+**Sáu lần ngắm một ngôi sao.** Năm 1755, nhiều người tiếng tăm vẫn tin rằng một lần quan sát cẩn thận cũng tốt bằng trung bình của nhiều lần. Thomas Simpson, một thầy dạy toán, viết bài phản đối. Ông giả thiết mỗi quan sát có thể sai từ $-5$ đến $5$ giây, với xác suất theo tỉ lệ $1:2:3:4:5:6:5:4:3:2:1$. Đó chính là phân phối của tổng hai con xúc xắc, một mái nhà có bậc. Rồi ông cộng sáu sai số như thế. Với một quan sát, tỉ số giữa sai nhiều nhất một giây và sai hơn một giây là 16 trên 20. Với trung bình của sáu quan sát, ông tìm được 788 814 800 trên 299 576 368. Vậy xác suất tăng từ khoảng 0,44 lên khoảng 0,72.
 
-*Nguồn: T. Simpson, bài về lợi ích của việc lấy trung bình nhiều quan sát trong thiên văn, Miscellaneous Tracts, 1757, trang 64 đến 75, in lần đầu trong Philosophical Transactions 49, 1755.*
+*Nguồn: T. Simpson, bài có nhan đề mở đầu bằng "An Attempt to shew the Advantage arising by Taking the Mean", Miscellaneous Tracts, 1757, trang 64 đến 75, in lần đầu trong Philosophical Transactions 49, 1755.*
