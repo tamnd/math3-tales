@@ -5,7 +5,7 @@ quote: "Người ta chỉ nhờ tôi giữ nồi súp cho ấm. Giờ tôi biế
 by: "Cái bếp lò trong gác diều"
 ---
 
-Cuối mùa đông, bếp lò trong gác diều vẫn cứ mỗi giờ lại đòi một khúc củi mới, và đến chín giờ, khi tiếng cồng vang lên, cô bé Alice và cậu Oliver về nhà. Bác thợ diều đặt ba khúc củi cạnh bếp và ba thứ lên bàn tròn: một gói mì ống dài, hai dải giấy và 36 tấm thẻ.
+Cuối mùa đông, bếp lò trong gác diều vẫn cứ mỗi giờ lại đòi một khúc củi mới, và đến chín giờ, khi tiếng cồng vang lên, cô bé Alice và cậu Oliver về nhà. Cạnh bếp có ba khúc củi. Trên bàn tròn có cọng rơm rút từ cái chổi, hai dải giấy và 36 tấm thẻ. Một cọng rơm thì không chịu nổi nhiều thí nghiệm, mà cái chổi còn cần những cọng kia, nên bác thợ diều đặt một gói mì sợi dài vào chỗ ấy.
 
 "Mỗi khúc củi một thứ," bác nói. "Làm không kịp thì bếp tắt, và hai cháu sẽ phải quàng khăn mà nghĩ."
 

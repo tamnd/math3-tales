@@ -47,7 +47,7 @@ And if two numbers are independent? Then each chance in the table is a product, 
 
 ## The same days in metres
 
-Is 2.2 much or little? Write the heights in metres, 30, 60, 20, 50, 90. Nothing has changed on the sky, but every deviation of the height is ten times larger, and the covariance is 22.
+Is 2.2 much or little? Write the heights in metres, 30, 60, 20, 50, 90. Nothing has changed in the sky, but every deviation of the height is ten times larger, and the covariance is 22.
 
 So one measures each deviation by what is usual for it, by the standard deviation. The squares of the wind deviations are 4, 1, 0, 1, 4 with the mean 2. For the height they are 4, 1, 9, 0, 16 with the mean 6. Divide by the roots of both:
 

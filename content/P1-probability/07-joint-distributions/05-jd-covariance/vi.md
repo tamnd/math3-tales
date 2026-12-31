@@ -159,7 +159,7 @@ Cần kỳ vọng hữu hạn để mọi con số ở đây tồn tại. Điề
 
 1. Một sợi dây dài mười mét bị cắt làm hai ở một chỗ thay đổi. Hệ số tương quan của hai độ dài là bao nhiêu?
 2. Hai con xúc xắc cân đối ra $A$ và $B$. Cho $X=A+B$ và $Y=A-B$. Hiệp phương sai của chúng là bao nhiêu, và chúng có độc lập không?
-3. Ở dòng thứ ba trong tuần, có người sửa độ cao từ 6 thành 11, các ngày khác giữ nguyên. Số trung bình nào thay đổi, và bây giờ hiệp phương sai là bao nhiêu?
+3. Trong bảng, ở dòng của ngày có gió 2, có người sửa độ cao từ 6 thành 11, các ngày khác giữ nguyên. Số trung bình nào thay đổi, và bây giờ hiệp phương sai là bao nhiêu?
 
 ::: {.answers}
 **Lời giải.** 1. Nếu một đoạn là $X$ thì đoạn kia là $10-X$. Mọi điểm nằm trên một đường thẳng đi xuống, nên hệ số là $-1$. 2. $E[XY]=E[A^2-B^2]=0$, vì hai con xúc xắc có cùng phân phối, và $E[Y]=0$. Vậy hiệp phương sai bằng 0. Chúng không độc lập: nếu $X=12$ thì $Y$ phải bằng 0. 3. Độ cao trung bình tăng từ 5 lên 6. Các tích là $(-2)(-3)=6$, $(-1)(5)=-5$, 0, $(1)(-1)=-1$ và $(2)(3)=6$, cộng lại được 6, nên hiệp phương sai là $1{,}2$.

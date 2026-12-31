@@ -5,7 +5,7 @@ quote: "I was asked to keep the soup warm. Now I know eleven places where a lent
 by: "The stove in the kite loft"
 ---
 
-At the end of winter the stove in the kite loft still wants a new log every hour, and when the gong sounds at nine, Alice and Oliver go home. The kite maker put three logs beside the stove and three things on the round table: a packet of spaghetti, two strips of paper and 36 cards.
+At the end of winter the stove in the kite loft still wants a new log every hour, and when the gong sounds at nine, Alice and Oliver go home. Beside the stove lay three logs. On the round table lay the straw from the broom, two strips of paper and 36 cards. One straw does not live through many experiments, and the broom needs the others, so the kite maker put a packet of spaghetti in its place.
 
 "One thing for each log," she said. "If you are not ready in time, the stove goes out, and you will have to think in a scarf."
 
