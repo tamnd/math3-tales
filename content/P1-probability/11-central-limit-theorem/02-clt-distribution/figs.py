@@ -7,23 +7,40 @@ from sums import below, stair
 
 TEXT = {
     'en': dict(stair='stair', ramp='ramp', harbour='harbour', market='market', glide='The hand glides', jump='The hand jumps', atmost='chance of at most x', x='x, part of the round',
-               half='1/2', half4='1/4', half34='3/4', open='chance that he is open', clock='clock', days=['day 1', 'day 2', 'day 3', 'day 10'], ok='punctual baker', nine='9:00', ten='10:00', before='8:30', halfpast='9:30',
+               half='1/2', half4='1/4', half34='3/4', open='chance that he is open', clock='clock', days=['day 1', 'day 2', 'day 3', 'day 10'], ok='punctual: 1', no='late days: 0', nine='9:00', ten='10:00', before='8:30', halfpast='9:30',
                mark=['mark at 4/10', 'mark at 5/10'], m='m', tenth='1/10', box='the stair is caught here', coins='{} coins', mean='mean number of buns', true='true scale', glass='enlarged {} times', guests='{} customers',
                road=[('Two clocks', 'marks or no marks'), ('At most x', 'a stair and a ramp'), ('The late baker', 'do not ask at a jump'),
                      ('Nine chalk marks', 'one gap for all places'), ('4, 16, 64 coins', 'half the middle step'), ('Magnifying glass', 'the errors are a hill')],
-               titles=['A stair and a ramp between the harbour and the market', 'Two clock faces, one with twelve marks', 'The distribution functions of the two clocks',
+               titles=['A stair and a ramp between the harbour and the market, with a donkey and the market master', 'Two clock faces, one with twelve marks', 'The distribution functions of the two clocks',
                        'The steps of the baker on days 1, 2, 3 and 10 and of a punctual baker', 'The stair between two chalk marks on the ramp', 'The stairs of 4, 16 and 64 coins beside the normal ramp',
                        'The law of the mean number of buns on the true scale and enlarged', 'The road of this tale']),
-    'vi': dict(stair='cầu thang', ramp='dốc', harbour='bến cảng', market='chợ', glide='Kim trôi', jump='Kim nhảy', atmost='xác suất không quá x', x='x, phần của một vòng',
-               half='1/2', half4='1/4', half34='3/4', open='xác suất đã mở', clock='giờ', days=['ngày 1', 'ngày 2', 'ngày 3', 'ngày 10'], ok='người đúng giờ', nine='9 giờ', ten='10 giờ', before='8 giờ 30', halfpast='9 giờ 30',
+    'vi': dict(stair='cầu thang', ramp='dốc', harbour='bến cảng', market='chợ', glide='Kim trôi', jump='Kim nhảy', atmost='xác suất chưa đi quá x', x='x, tính theo phần vòng',
+               half='1/2', half4='1/4', half34='3/4', open='xác suất đã mở', clock='giờ', days=['ngày 1', 'ngày 2', 'ngày 3', 'ngày 10'], ok='người đúng giờ: 1', no='ngày trễ: 0', nine='9 giờ', ten='10 giờ', before='8 giờ 30', halfpast='9 giờ 30',
                mark=['vạch 4/10', 'vạch 5/10'], m='m', tenth='1/10', box='cầu thang bị kẹp ở đây', coins='{} đồng xu', mean='số bánh trung bình', true='tỉ lệ thật', glass='phóng to {} lần', guests='{} khách',
-               road=[('Hai chiếc đồng hồ', 'có vạch, không vạch'), ('Không quá x', 'cầu thang và dốc'), ('Thợ bánh trễ giờ', 'chỗ nhảy thì bỏ qua'),
+               road=[('Hai chiếc đồng hồ', 'có vạch, không vạch'), ('Không quá x', 'cầu thang và dốc'), ('Bác thợ bánh trễ', 'chỗ nhảy thì bỏ qua'),
                      ('Chín vạch phấn', 'một số cho mọi chỗ'), ('4, 16, 64 đồng xu', 'nửa bậc ở giữa'), ('Chiếc kính lúp', 'sai số thành đồi')],
-               titles=['Cầu thang và con dốc giữa bến cảng và chợ', 'Hai mặt đồng hồ, một chiếc có mười hai vạch', 'Hàm phân phối của hai chiếc đồng hồ',
-                       'Các bậc của thợ bánh vào ngày 1, 2, 3, 10 và của người đúng giờ', 'Cầu thang giữa hai vạch phấn trên dốc', 'Cầu thang của 4, 16 và 64 đồng xu bên cạnh con dốc chuẩn',
+               titles=['Cầu thang và con dốc giữa bến cảng và chợ, có con lừa và ông quản chợ', 'Hai mặt đồng hồ, một chiếc có mười hai vạch', 'Hàm phân phối của hai chiếc đồng hồ',
+                       'Các bậc của bác thợ bánh vào ngày 1, 2, 3, 10 và của người đúng giờ', 'Cầu thang giữa hai vạch phấn trên dốc', 'Cầu thang của 4, 16 và 64 đồng xu bên cạnh con dốc chuẩn',
                        'Phân phối của số bánh trung bình theo tỉ lệ thật và sau khi phóng to', 'Con đường của câu chuyện này']),
 }
-STONE, SEA = '#d9d2c3', '#cfe3ec'
+STONE, SEA, FUR = '#d9d2c3', '#cfe3ec', '#a39b90'
+
+
+def master(x, y, s=1.0, look=1):
+    """The market master, with the chalk behind his ear."""
+    man = kit.person(('edmund', dict(coat='#6d5a43', hair='#4a4038', h=134)), x, y, s, look)
+    chalk = f'<g transform="translate({x} {y}) scale({s * look} {s})"><line x1="-15" y1="-120" x2="0" y2="-128" stroke="#8a8a8a" stroke-width="5" stroke-linecap="round"/><line x1="-15" y1="-120" x2="0" y2="-128" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>'
+    return man + chalk
+
+
+def donkey(x, y, turn, s=1.0):
+    """A donkey with a round cheese on its back and its nose near the ground, its feet at (x, y)."""
+    legs = ''.join(f'<line x1="{dx}" y1="-30" x2="{dx + 2}" y2="0" stroke="{FUR}" stroke-width="7" stroke-linecap="round"/>' for dx in (-28, -18, 18, 28))
+    return (f'<g transform="translate({x} {y}) rotate({turn}) scale({s})">{legs}<path d="M-36 -44q-14 8 -12 24" fill="none" stroke="{INK}" stroke-width="3"/>'
+            f'<ellipse cx="0" cy="-42" rx="38" ry="18" fill="{FUR}"/><path d="M26 -50L56 -30" stroke="{FUR}" stroke-width="17" stroke-linecap="round"/>'
+            f'<ellipse cx="62" cy="-20" rx="9" ry="16" fill="{FUR}" transform="rotate(-24 62 -20)"/><ellipse cx="67" cy="-9" rx="7" ry="6" fill="#ded7cb"/>'
+            f'<path d="M50 -38L42 -62M56 -36L54 -62" stroke="{FUR}" stroke-width="6" stroke-linecap="round"/><circle cx="60" cy="-25" r="2.2" fill="{INK}"/>'
+            f'<rect x="-22" y="-76" width="40" height="18" rx="4" fill="#f2c14e" stroke="{INK}" stroke-width="2"/></g>')
 
 
 def ways(t, num):
@@ -48,7 +65,7 @@ def ways(t, num):
     s.arrow(300, 184, 316, 192, BLUE, 2, head=8)
     s.text(452, 222, t['ramp'], bold=True)
     s.arrow(446, 206, 408, 164, ORANGE, 2, head=8)
-    s.add(kit.person('alice', 48, 280, .85), kit.person('oliver', 92, 280, .85), kit.person('abel', 655, 90, .55, -1))
+    s.add(master(70, 280, .95), donkey(486, 126.3, -23.4, .9))
     return s
 
 
@@ -105,8 +122,14 @@ def late(t, num):
         s.add(f'<polyline points="{x:.1f},{y0} {x:.1f},{y0 - h} 664,{y0 - h}" fill="none" stroke="{BLUE}" stroke-opacity="{shade}" stroke-width="3"/>')
         s.text(x, y0 - h - (12 if day < 10 else 12), words, size=15)
     s.curve([(44, y0), (x0, y0), (x0, y0 - h), (664, y0 - h)], ORANGE, 3)
-    s.dot(x0, y0 - h, ORANGE, 6)
-    s.text(x0 - 12, y0 - h + 24, t['ok'], at='end', bold=True)
+    for day in (1, 2, 3, 10):
+        x = x0 + w / day
+        s.dot(x, y0 - h, BLUE, 4)
+        s.add(f'<circle cx="{x:.1f}" cy="{y0}" r="4" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
+    s.dot(x0, y0 - h, ORANGE, 7)
+    s.dot(x0, y0, BLUE, 7)
+    s.text(x0 - 12, y0 - h + 24, t['ok'], ORANGE, at='end', bold=True, size=15)
+    s.text(x0 - 12, y0 - 12, t['no'], BLUE, at='end', bold=True, size=15)
     for x, name in ((-.5, 'before'), (0, 'nine'), (.5, 'halfpast'), (1, 'ten')):
         if x0 + x * w > 0:
             s.line(x0 + x * w, y0, x0 + x * w, y0 + 7, INK, 1.5)
