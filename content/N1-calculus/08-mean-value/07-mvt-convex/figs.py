@@ -1,77 +1,178 @@
-"""The pictures of N1 8.7: the yard with the rope of lamps, Oliver's bar and the true bar, the rope with its string, and a curve that sags."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
-from sums import DOWN, UP, rope
+import os
+import sys
+from math import sqrt
 
-STONE, LAMP, NIGHT = '#c9c2b2', '#f6d66b', '#3c4a68'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
+from sums import TROUSERS, rope, rope_slope, stick
+
+MUD, WOOD, SKY = '#8a6b4a', '#7a5a3a', '#eef3f5'
+
+TEXT = {
+    'en': dict(
+        plan="Oliver's line", real='the real line', gap='0.5 m', hook='metres from the left hook', height='height (m)', chord='chord', line='line', mixed='weighted mean 1.5', left='left hook: weight ⅓', right='right hook: weight ⅔', there='height 1',
+        convex='convex: x²', concave='concave: √x', turn='x³: concave, then convex', broom='tangent at', square='side (cm)', area='area (cm²)', mean1='mean of the areas: 1000', of1='area for the mean side: 900',
+        steps=[('Below the chord', 'between any two pegs'), ('Slopes', 'never fall'), ("f'' ≥ 0", 'one line of calculation'), ('Above tangents', 'level means lowest'),
+               ('Two cakes', 'two middle ones are less'), ('Jensen', 'any number, any weights')],
+        titles=['A yard with two hooks. The dashed straight line would hold the trousers above the ground, the sagging line lets the legs lie in the mud',
+                'The curve of the line and the chord between its ends; at two metres the chord is at 1.5 and the curve at 1',
+                'The curve of x squared below its chord, the curve of the root above its chord, the curve of x cubed that crosses its chord',
+                'The sagging curve with its tangents at 0.4, 1 and 2 metres, all of them below it',
+                'The curve of x squared with the chord from 20 to 40; at 30 the chord is at 1000 and the curve at 900',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        plan='dây theo Oliver tính', real='dây thật', gap='0,5 m', hook='cách móc trái (m)', height='độ cao (m)', chord='dây cung', line='sợi dây', mixed='trung bình có trọng số: 1,5', left='móc trái: trọng số ⅓', right='móc phải: trọng số ⅔', there='độ cao 1',
+        convex='lồi: x²', concave='lõm: √x', turn='x³: lõm rồi lồi', broom='tiếp tuyến tại', square='cạnh (cm)', area='diện tích (cm²)', mean1='trung bình hai diện tích: 1000', of1='cạnh trung bình: 900',
+        steps=[('Dưới dây cung', 'giữa hai cái kẹp bất kỳ'), ('Độ dốc', 'không bao giờ giảm'), ("f'' ≥ 0", 'chỉ một dòng tính'), ('Trên tiếp tuyến', 'nằm ngang là thấp nhất'),
+               ('Hai cái bánh', 'hai cái cỡ vừa thì ít hơn'), ('Jensen', 'bao nhiêu số cũng được')],
+        titles=['Sân có hai cái móc. Đường thẳng đứt nét sẽ giữ cái quần cao hơn mặt đất, sợi dây võng để hai ống quần nằm trong bùn',
+                'Đường cong của sợi dây và dây cung nối hai đầu; ở mét thứ hai dây cung cao 1,5 còn đường cong cao 1',
+                'Đường cong x bình phương nằm dưới dây cung, đường cong căn bậc hai nằm trên dây cung, đường cong x lập phương cắt dây cung',
+                'Đường cong võng cùng các tiếp tuyến tại 0,4, 1 và 2 mét, tất cả nằm bên dưới',
+                'Đường cong x bình phương với dây cung từ 20 đến 40; tại 30 dây cung ở mức 1000 còn đường cong ở mức 900',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def gate(x, y, s=1.0):
-    """The gate of the town: a tower with an arch, oak doors, one window and an iron lamp; (x, y) is the middle of its base."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">'
-    g += f'<path d="M-90 0 V-250 h18 v14 h22 v-14 h24 v14 h26 v-14 h24 v14 h24 v-14 h18 V0 Z" transform="translate(6 0)" fill="{STONE}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-46 0 V-84 A46 46 0 0 1 46 -84 V0 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>'+line(0, 0, 0, -130, INK, 2)
-    g += ''.join(line(a, 0, a, -122, '#8a6a42', 1.2) for a in (-30, -15, 15, 30))+f'<circle cx="-7" cy="-58" r="4" fill="{INK}"/><circle cx="7" cy="-58" r="4" fill="{INK}"/>'
-    g += f'<rect x="-22" y="-212" width="44" height="46" fill="{LAMP}" stroke="{INK}" stroke-width="2"/><rect x="-28" y="-167" width="56" height="7" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>'
-    return g+'</g>'
+def trousers(s, x, y, k, low):
+    """Trousers over a line at (x, y); k pixels for one metre; what is lower than `low` lies on the ground."""
+    end = min(y + float(TROUSERS) * k, low)
+    s.poly([(x - 24, y), (x + 24, y), (x + 27, end), (x + 5, end), (x, y + 42), (x - 5, end), (x - 27, end)], '#6d86a5', INK, 1.5)
+    s.rect(x - 24, y, 48, 8, '#4c6482', INK, 1.2)
+    return end
 
 
-def curve(f, a, b, X, Y, n=80):
-    return 'M'+' L'.join(f'{X(a+(b-a)*i/n):.1f} {Y(f(a+(b-a)*i/n)):.1f}' for i in range(n+1))
+def yard(t, num):
+    s = Sheet(700, 370)
+    p = Plane(110, 300, 160, 130)
+    s.rect(0, 0, 700, 300, SKY)
+    s.rect(0, 300, 700, 70, SAND)
+    s.rect(80, p(0, 1)[1] - 24, 18, 124 + 30, WOOD)
+    s.rect(602, p(3, 1.75)[1] - 24, 18, 300 - p(3, 1.75)[1] + 24, WOOD)
+    s.line(98, p(0, 1)[1], 112, p(0, 1)[1], INK, 5)
+    s.line(588, p(3, 1.75)[1], 602, p(3, 1.75)[1], INK, 5)
+    s.add(f'<ellipse cx="{p(2, 0)[0]}" cy="306" rx="72" ry="13" fill="{MUD}"/>')
+    x, y = p(2, rope(2))
+    end = trousers(s, x, y, 130, 303)
+    for side in (-1, 1):
+        s.poly([(x + side * 5, end - 4), (x + side * 27, end - 4), (x + side * 44, end + 6), (x + side * 10, end + 6)], '#6d86a5', INK, 1.2)
+    s.line(*p(0, stick(0)), *p(3, stick(3)), ORANGE, 3, '9 7')
+    s.curve([p(k / 30, rope(k / 30)) for k in range(91)], BLUE, 4)
+    s.size(x, p(2, 1.5)[1] + 4, x, y - 5, t['gap'], at='start')
+    s.text(p(1.25, 0)[0], p(0, 1.5)[1], t['plan'], ORANGE, at='end', bold=True)
+    s.text(p(.95, 0)[0], p(0, .52)[1], t['real'], BLUE, bold=True)
+    s.add(kit.person('oliver', 560, 350, .82, look=-1, arm=40))
+    s.add(kit.cat(205, 350, .8))
+    for m in range(4):
+        s.text(p(m, 0)[0], 362, num(m), size=15)
+    return s
 
 
-def lamp(x, y, r):
-    return f'<circle cx="{x:.1f}" cy="{y+r+3:.1f}" r="{r*2.1:.1f}" fill="{LAMP}" fill-opacity=".28"/>'+line(x, y, x, y+4, INK, 1.6)+f'<circle cx="{x:.1f}" cy="{y+r+3:.1f}" r="{r}" fill="{LAMP}" stroke="{INK}" stroke-width="1.6"/>'
+def axes(s, p, xs, ys, x_end, y_end, num):
+    x0, y0 = p(0, 0)
+    s.arrow(x0, y0, p(x_end, 0)[0], y0, GREY, 1.5, head=8)
+    s.arrow(x0, y0, x0, p(0, y_end)[1], GREY, 1.5, head=8)
+    for x in xs:
+        s.line(p(x, 0)[0], y0, p(x, 0)[0], y0 + 5, GREY, 1.5)
+        s.text(p(x, 0)[0], y0 + 21, num(x), GREY, size=14)
+    for y in ys:
+        s.line(x0 - 5, p(0, y)[1], x0, p(0, y)[1], GREY, 1.5)
+        s.text(x0 - 10, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
 
 
-# 1: the yard at dusk
-W, H = 640, 380
-X, Y = lambda v: 60+(v-UP)*76, lambda m: 338-m*46                              # noqa: E731
-body = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>', '<path d="M0 0 H640 V150 H0 Z" fill="#54638a"/>', '<circle cx="236" cy="172" r="26" fill="#e58b3a"/>']
-body += ['<path d="M0 206 Q120 132 250 168 T640 150 V380 H0 Z" fill="#8794ad"/>', '<path d="M0 262 Q200 228 420 254 T640 262 V380 H0 Z" fill="#dfe5ec"/>', '<path d="M118 262 Q60 224 140 206 Q214 192 176 170" fill="none" stroke="#dfe5ec" stroke-width="6"/>', '<circle cx="150" cy="203" r="10" fill="#f6d66b" fill-opacity=".4"/>', f'<circle cx="150" cy="203" r="4" fill="{LAMP}"/>']
-body += [gate(546, 312, .92), line(X(UP), 344, X(UP), Y(6)-4, WOOD, 8), line(X(DOWN), 344, X(DOWN), Y(4)-4, WOOD, 8), line(X(UP), Y(6), X(DOWN), Y(4), PAPER, 1.6, 'stroke-dasharray="5 5"')]
-body += [f'<path d="{curve(rope, UP, DOWN, X, Y)}" fill="none" stroke="{INK}" stroke-width="3"/>']+[lamp(X(v), Y(rope(v)), 11 if v == 12.5 else 6) for v in (10.8, 11.6, 12.5, 13.4, 14.2)]
-body += [person(('bernard', dict(coat='#26365e', hair='#8d8a86', h=128)), 126, 366, .86, 1, 60), person('alice', 220, 368, .86, -1), person('abel', 306, 368, .86, -1), person(('bernard', dict(coat='#f1efe8', hair='#fffdf7')), 392, 368, .86, -1), cat(476, 366, .72, look=-1)]
-save('1-yard.svg', W, H, body, 'A yard in the snow at dusk before a town gate. A rope with five lamps hangs from a high pole to a low one, a little below a straight string. Far off on the hill road there is one small light')
+def share(t, num):
+    s = Sheet(700, 370)
+    p = Plane(110, 310, 165, 145)
+    axes(s, p, (0, 1, 2, 3), (.5, 1, 1.5), 3.3, 1.95, num)
+    s.text(118, 30, t['height'], at='start', size=15)
+    s.text(p(3.3, 0)[0], 354, t['hook'], at='end', size=15)
+    s.line(*p(2, 0), *p(2, 1.5), GREY, 1.5, '4 5')
+    s.line(*p(0, 1), *p(3, 1.75), ORANGE, 3.2)
+    s.curve([p(k / 30, rope(k / 30)) for k in range(91)], BLUE, 4)
+    for x, y, c in ((0, 1, INK), (3, 1.75, INK), (2, 1.5, ORANGE), (2, 1, BLUE)):
+        s.dot(*p(x, y), c, 7)
+    s.text(p(1.95, 0)[0], p(0, 1.64)[1], t['mixed'], ORANGE, at='end', bold=True)
+    s.text(p(2.12, 0)[0], p(0, .92)[1], t['there'], BLUE, at='start', bold=True)
+    s.text(p(.55, 0)[0], p(0, 1.24)[1], t['chord'], ORANGE)
+    s.text(p(.8, 0)[0], p(0, .62)[1], t['line'], BLUE)
+    s.size(p(0, 0)[0] + 3, p(0, .2)[1], p(2, 0)[0] - 3, p(0, .2)[1], '2 m')
+    s.size(p(2, 0)[0] + 3, p(0, .2)[1], p(3, 0)[0], p(0, .2)[1], '1 m')
+    s.text(p(.04, 0)[0], p(0, .32)[1], t['left'], at='start', size=16)
+    s.text(p(3.3, 0)[0], p(0, .32)[1], t['right'], at='end', size=16)
+    return s
 
-# 2: the two bars
-W, H = 640, 270
-X = lambda m: 34+m*6.3                                                         # noqa: E731
-body = []
-for y, parts, c in ((58, (43.2, 43.2), GOLD), (158, (36, 54), None)):
-    a = 0
-    for m, k in zip(parts, (BLUE, RED), strict=True):
-        body += [f'<rect x="{X(a):.1f}" y="{y}" width="{m*6.3:.1f}" height="46" fill="{c or k}" fill-opacity=".75" stroke="{INK}" stroke-width="1.6"/>']
-        a += m
-body += [text(X(18), 188, '36', 22, PAPER), text(X(63), 188, '54', 22, PAPER), text(X(21.6), 88, '9 km', 20), text(X(64.8), 88, '9 km', 20)]
-body += [line(X(87), 34, X(87), 222, INK, 3.4, 'stroke-dasharray="8 5"'), text(X(87)-6, 26, '17.27', 20), text(34, 240, '16.00', 20, INK, 'start'), text(X(90), 240, '17.30', 20, RED)]
-save('2-bars.svg', W, H, body, 'Two long bars over the time from four o clock. The upper one has two equal halves and ends just before a dashed line at 17.27. The lower one has a short part of 36 minutes and a long one of 54, and it ends behind the line')
 
-# 3: the rope and the string
-W, H = 640, 360
-X, Y = lambda v: 90+(v-UP)*94, lambda m: 312-(m-3)*88                          # noqa: E731
-mid = (UP+DOWN)/2
-body = [line(40, 312, 610, 312, INK, 1.8), line(X(UP), 312, X(UP), Y(6)-8, WOOD, 9), line(X(DOWN), 312, X(DOWN), Y(4)-8, WOOD, 9), line(X(UP), Y(6), X(DOWN), Y(4), GOLD, 4)]
-body += [f'<path d="{curve(rope, UP, DOWN, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="5"/>', line(X(mid), 312, X(mid), Y(rope(mid)), SOFT, 2, 'stroke-dasharray="5 5"'), line(X(mid), Y(rope(mid)), X(mid), Y(5), RED, 6)]
-body += [f'<circle cx="{X(mid)}" cy="{Y(5)}" r="8" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>', f'<circle cx="{X(mid)}" cy="{Y(rope(mid)):.1f}" r="9" fill="{LAMP}" stroke="{INK}" stroke-width="2"/>']
-body += [text(X(UP), 338, '10', 21), text(X(DOWN), 338, '15', 21), text(X(UP)-24, Y(6)+8, '6', 24), text(X(DOWN)+24, Y(4)+8, '4', 24), text(X(mid)+14, Y(5)-10, '5', 24, INK, 'start'), text(X(mid)-14, Y(rope(mid))+32, '12 s', 20, RED, 'end')]
-body += [person('oliver', X(mid)+70, 312, .82, -1, 60)]
-save('3-rope.svg', W, H, body, 'A blue rope hangs from a pole of height six over the speed ten to a pole of height four over the speed fifteen. A straight golden string runs above it, and a short red piece joins them in the middle')
+def three(t, num):
+    s = Sheet(700, 270)
+    root = [(k / 20) ** 2 for k in range(1, 41)]
+    for x0, y0, u, v, a, b, xs, f, c in (
+            (110, 210, 48, 38, -1.5, 2, [k / 20 for k in range(-38, 43)], lambda x: x * x, BLUE),
+            (272, 210, 40, 74, .1, 3.6, root, sqrt, ORANGE),
+            (575, 125, 56, 23, -1.3, 1.4, [k / 20 for k in range(-31, 32)], lambda x: x ** 3, INK)):
+        p = Plane(x0, y0, u, v)
+        s.line(p(min(xs[0], 0), 0)[0] - 8, y0, p(xs[-1], 0)[0] + 12, y0, GREY, 1.3)
+        s.line(x0, 224 if y0 == 210 else 222, x0, 30, GREY, 1.3)
+        for x in (1, 2, 3) if c == ORANGE else (-1, 1):
+            s.line(p(x, 0)[0], y0 - 4, p(x, 0)[0], y0 + 4, GREY, 1.3)
+            s.text(p(x, 0)[0], y0 + (18 if x > 0 or c == BLUE else -9), num(x), GREY, size=13)
+        s.line(x0 - 4, p(0, 1)[1], x0 + 4, p(0, 1)[1], GREY, 1.3)
+        s.text(x0 - 8, p(0, 1)[1] + (5 if c != BLUE else -4), num(1), GREY, at='end', size=13)
+        s.line(*p(a, f(a)), *p(b, f(b)), GREY, 2.4, '7 5')
+        s.curve([p(x, f(x)) for x in xs], c, 3.6)
+        s.dot(*p(a, f(a)), INK, 5)
+        s.dot(*p(b, f(b)), INK, 5)
+    s.text(112, 256, t['convex'], BLUE, bold=True)
+    s.text(350, 256, t['concave'], ORANGE, bold=True)
+    s.text(575, 256, t['turn'], INK, bold=True)
+    return s
 
-# 4: strings above and laths below
-W, H = 640, 330
-f = lambda x: x*x/2                                                            # noqa: E731
-X, Y = lambda x: 310+x*105, lambda y: 270-y*62                                 # noqa: E731
-body = []
-for a, b in ((-2.5, .6), (-1.2, 2.3), (.4, 2.6)): body += [line(X(a), Y(f(a)), X(b), Y(f(b)), GOLD, 3.4)]
-for a in (-1.8, 0, 1.6): body += [line(X(a-.75), Y(f(a)-.75*a), X(a+.75), Y(f(a)+.75*a), WOOD, 8)]
-body += [f'<path d="{curve(f, -2.72, 2.72, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="5"/>']
-body += [f'<circle cx="{X(a):.1f}" cy="{Y(f(a)):.1f}" r="6.5" fill="{PAPER}" stroke="{INK}" stroke-width="2.4"/>' for a in (-2.5, .6, -1.2, 2.3, .4, 2.6)]
-save('4-between.svg', W, H, body, 'A blue curve like a hanging rope. Three golden strings between points of the curve lie above it, and three wooden laths touch it from below')
 
-# the play without a program
-W, H = 420, 240
-X, Y = lambda v: 60+(v-8)*36, lambda m: 200-(m-3)*40                           # noqa: E731
-body = [line(30, 200, 400, 200, INK, 2), f'<path d="{curve(rope, 8, 17, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="4.5"/>', line(X(10), Y(6), X(15), Y(4), GOLD, 4)]
-body += [f'<circle cx="{X(v)}" cy="{Y(rope(v))}" r="9" fill="{c}" stroke="{INK}" stroke-width="2"/>' for v, c in ((10, RED), (15, GREEN))]+[lamp(X(mid), Y(rope(mid)), 8)]
-body += [text(X(10), 224, '10', 17), text(X(15), 224, '15', 17), text(330, 60, '17.27 ?', 24)]
-save('play-still.svg', W, H, body, 'A curve that falls and sags, with two points on it, a string between them and a lamp in the middle of the curve')
+def broom(t, num):
+    s = Sheet(700, 370)
+    p = Plane(100, 310, 168, 145)
+    axes(s, p, (0, 1, 2, 3), (.5, 1, 1.5), 3.3, 1.95, num)
+    s.text(108, 30, t['height'], at='start', size=15)
+    s.text(p(3.3, 0)[0], 354, t['hook'], at='end', size=15)
+    for c, a, b, dash, at, dx, dy in ((.4, 0, 1.75, '9 6', 1.75, 10, 14), (1, 0, 2.6, '', 2.6, 10, 5), (2, .55, 3.05, '3 5', 3.05, -4, 46)):
+        f = [float(rope(c)) + float(rope_slope(c)) * (x - c) for x in (a, b)]
+        s.line(*p(a, f[0]), *p(b, f[1]), ORANGE, 2.8, dash)
+        s.text(p(at, 0)[0] + dx, p(0, f[1])[1] + dy, f'{t["broom"]} {num(c)}', at='start' if dx > 0 else 'middle', size=15)
+    s.curve([p(k / 30, rope(k / 30)) for k in range(91)], BLUE, 4)
+    for c in (.4, 1, 2):
+        s.dot(*p(c, float(rope(c))), INK, 6)
+    s.text(p(2.45, 0)[0], p(0, 1.48)[1], t['line'], BLUE, at='end', bold=True)
+    return s
+
+
+def means(t, num):
+    s = Sheet(700, 370)
+    p = Plane(110, 312, 11.4, .148)
+    axes(s, p, (0, 20, 30, 40), (400, 900, 1600), 47, 1900, num)
+    s.text(118, 30, t['area'], at='start', size=15)
+    s.text(p(47, 0)[0], 356, t['square'], at='end', size=15)
+    s.line(*p(30, 0), *p(30, 1000), GREY, 1.4, '4 5')
+    s.line(*p(20, 400), *p(40, 1600), ORANGE, 3)
+    s.curve([p(k, k * k) for k in range(0, 43)], BLUE, 3.6)
+    for x, y, c in ((20, 400, INK), (40, 1600, INK), (30, 1000, ORANGE), (30, 900, BLUE)):
+        s.dot(*p(x, y), c, 5.5)
+    s.text(p(29, 0)[0], p(0, 1090)[1], t['mean1'], ORANGE, at='end', bold=True)
+    s.text(p(31.2, 0)[0], p(0, 780)[1], t['of1'], BLUE, at='start', bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'], w=214)
+    return s
+
+
+PICTURES = [yard, share, three, broom, means, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

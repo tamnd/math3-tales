@@ -1,256 +1,153 @@
 ---
 title: The Two Prices Meet
+form: 2
+quote: "My smallest coin is a penny. My smallest doubt is a good deal smaller."
+by: "Professor Abel, with his purse on the table"
 ---
 
-::: sofar
-**The story so far.** On Saturday at noon the barley must be in the ground, but Ulsemm sells her meadow only when there is one number on the paper. With all fifteen posts there are still two, 4,958.32 from inside and 5,730.68 from outside. Yesterday the judge has opened a small window. She does not want to know how large the meadow is. She wants to ask for a doubt.
+The paper of the Road Office had one line for the price, and two people stood ready to fill it in. Alice had the price from inside: she lays boards on the meadow, as deep as each strip allows without touching the river, and at $3$ crowns for $100$ square metres the boards have a price. Mrs Rood had the price from outside, from the sheets that hide the whole meadow. The rule at the foot of the paper said that nobody may sign unless both prices are the same.
+
+"Then we need more posts," said Oliver. They had them in the cart. They cut the meadow into ten strips of equal width, then into a hundred, then into a thousand, and in the evening they were still not allowed to sign.
+
+| Strips | Price of the boards | Price of the sheets | Difference |
+|---:|---:|---:|---:|
+| 10 | 145.50 | 175.50 | 30 |
+| 100 | 158.505 | 161.505 | 3 |
+| 1000 | 159.85005 | 160.15005 | 0.30 |
+
+With $n$ equal strips the difference is $\frac{300}n$ crowns, and this is never zero. Unequal strips do not help either, because the meadow gets deeper all the way, and so in each strip the sheet is deeper than the board. No row of posts will ever make the two prices the same. And still one feels that there is only one price here. What does this feeling mean?
+
+## Two crowds on one line
+
+Mrs Rood drew a line for the prices. She put an orange dot at the price of the boards for each row of posts, and a blue dot at the price of the sheets. The last tale showed why no orange dot lies to the right of any blue one: for two rows of posts one takes all the posts together.
+
+![Figure 1. Prices from inside in orange and from outside in blue, for six rows of posts. The two crowds never mix.](figs/01-en.svg)
+
+In this meadow there is no last orange dot. Whichever you take, more posts bring another one farther right. But the orange crowd has walls in front of it: each blue dot is a number that no orange dot exceeds. Chapter 1 took on trust, as a property of the numbers, that among all such walls there is one that stands farthest to the left. It is the least number that no orange dot exceeds. We call it **the best price from inside**, because the boards can come as near to it as one likes. In the same way there is a greatest number that no blue dot falls below, and this is **the best price from outside**.
+
+![Figure 2. The crowd from inside has no last dot, but it has a nearest wall. It is the least number that none of these dots exceeds.](figs/02-en.svg)
+
+So there are two numbers now in place of two crowds, and the best price from inside is not larger than the best price from outside. For take any blue dot. No orange dot exceeds it, so this blue dot is one of the walls. The best price from inside is the nearest wall, so it is at most as large as this blue dot. The same is true for each blue dot. So no blue dot falls below the best price from inside. And the best price from outside is the greatest number that no blue dot falls below.
+
+Two cases are left. Either there is a gap between the two numbers, and then nobody can say what the land is worth. Or the two numbers are the same.
+
+![Figure 3. Above, a gap stays between the two crowds, however many posts one takes. Below, the crowds have the same wall. Only then does the land have one price.](figs/03-en.svg)
+
+**The two prices meet if the best price from inside is equal to the best price from outside.** No single row of posts has to bring the two together.
+
+## The bet
+
+But how does one find this out? Nobody can write down all rows of posts and look for the wall. Professor Abel had a way, and it was a bet. "I name a difference," he said, "and you find me posts for which the two prices are closer together than that."
+
+He named one crown. Alice knows the rule $\frac{300}n$, so she took $301$ strips. He named one penny, which is a hundredth of a crown. She took $30{,}001$ strips. Below the penny there are no coins, and Oliver reached for the pen. But the professor went on and named a tenth of a penny.
+
+| Difference named | Equal strips that are enough |
+|---:|---:|
+| 1 crown | 301 |
+| 0.01 crowns | 30,001 |
+| 0.001 crowns | 300,001 |
+
+![Figure 4. The doubt for 4, 8 and 16 strips, between the boards and the sheets. Pushed together it is one column, half as wide each time.](figs/04-en.svg)
+
+Why was he not content with the penny? Suppose that he had stopped there. Then there could still be a gap of half a penny between the two best prices, and he would never have noticed. But suppose that Alice wins **for each difference that he can name**. Then there is no gap. For a gap would have some width, half a penny, say. All orange dots lie on its left and all blue ones on its right, so for each row of posts the two prices would differ by at least half a penny. He would only have to name a quarter of a penny, and Alice would lose. So whoever wins every time has shown that the two prices meet.
+
+The order of the two moves matters. First he names the difference, and then she looks for the posts. If she had to put up her posts first, once and for all, she would lose at once: with $301$ strips there stays a difference of almost a crown, and he would name a penny. She does not need one row that serves for all his numbers.
+
+![Figure 5. The bet in the right order and in the wrong order. In the right one Alice answers a number that she knows.](figs/05-en.svg)
+
+## The bet is fair
+
+Is it perhaps too much to ask? Could there be land where the two best prices are the same, and Alice loses all the same? No, and here the third row of posts comes back.
+
+Say that both best prices are $160$ crowns, and that he names one crown. Alice allows half a crown on each side of $160$. The number $159.50$ is less than the best price from inside, so it is not a wall: some orange dot lies to the right of it. This gives a first row of posts. In our meadow $300$ equal strips will do, for their boards cost $159.5006$ crowns. And $160.50$ is more than the best price from outside, so some blue dot lies to the left of it. This gives a second row. Here $300$ strips are not quite enough, because their sheets cost $160.5006$, but $301$ are. The two rows have only the first and the last post in common, and neither of them has to be good on both sides. Now take all the posts together. The boards do not get smaller and the sheets do not get larger, so now both prices lie between $159.50$ and $160.50$. They differ by less than a crown. In the same way she halves each other number that he names, and she wins against it.
+
+![Figure 6. The same for another piece of land, where the two rows differ more. One row is good from inside, another from outside. All posts together are good from both sides.](figs/06-en.svg)
+
+So the bet and the two best prices say the same thing, once with posts that one can show and once with numbers that nobody has to look for. In the tales to come we shall use the bet.
+
+## A sign for the price
+
+From here on we speak only of land with a bounded depth, because otherwise no sheet would be long enough. When its two best values are equal, the land is called **integrable**, and the common value is its **integral**. The integral of our meadow is its area, $5333\frac13$ square metres. The price is only this number times $\frac3{100}$, so the two prices meet exactly when the two measures of the area do. The sign for the integral still shows where it comes from. One adds up strips, and each strip has a depth times a small width. Of the word "sum" only a long S is left, and it is written like this: $\int$.
+
+$$\int_0^{100}\Big(20+\frac{x^2}{100}\Big)\,dx=5333\tfrac13.$$
+
+Read it as: from $0$ to $100$, add up depth times width of strip. At the bottom stands where the road begins, at the top where it ends. In Figure 7 the depth at the place $x$ is written $f(x)$ for short. The $dx$ stands for the width of a strip along $x$. It tells us which letter runs along the road, and this letter may have any name. If one calls the metres from the gate $t$, one gets the same meadow.
+
+![Figure 7. The parts of the sign. The long S says "add up", the depth is the height of a strip, and dx recalls its width.](figs/07-en.svg)
+
+The bet says that there is one number. It does not say which. That it is $5333\frac13$ comes from the cubes of the first tale: there we saw that this number lies between the boards and the sheets for each number of equal strips, and between two crowds that meet there is room for one number only. At $3$ crowns for a hundred square metres it makes $160$ crowns. For a straight strip of land $20$ metres deep it is simpler. Its board and its sheet are the same rectangle, already with two posts, and the price is $60$ crowns without any bet.
+
+Mrs Rood wrote $160$ and took off her hat to the paper. The professor counted the coins and looked at his table once more. Each further digit had cost ten times as many posts. The bet is a good proof, but a slow way to work out a price.
+
+::: {.verse}
+**The Bet**
+
+| "A crown," he said. She set her posts
+| And left them less than that apart.
+| "A penny, then." She sent the cart
+| For all the timber on the coasts.
+|
+| "And less than that?" "Then tell me what.
+| I have to know before I go.
+| First comes your number, high or low,
+| And then the posts, and then the plot."
+|
+| No row of posts makes both the same.
+| But if a gap were left, he'd say
+| Half of its width, and win the day.
+| He never won in all the game.
 :::
 
-Behind the bakery an outside stair went up to a landing. There was a bench on it, and a door that somebody had painted shut, and next to the door the small window. Its shutter was half closed.
+## The road so far
 
-"Sit down," said the judge Jolumm behind it. "I had your bench dusted. Is the doubt with you?"
+![Figure 8. Two crowds give two numbers. Whether these are equal is found out with the bet, and which number it is needs a reason of its own.](figs/08-en.svg)
 
-"Yes," said Oliver. "Seven hundred and seventy-two square metres and a bit. It's the outside less the inside. The real size is somewhere in there."
-
-"I can't sleep with that," said the judge. "One could hide a street in it."
-
-A glove came out, a woollen one without fingers, and in it lay a slip of paper. It said *100*.
-
-"What's a hundred?" asked Alice.
-
-"That is what I could sleep with. Don't tell me how large it is. Bring me a fence in which the doubt is not more than a hundred. Where you put the posts is your affair."
-
-## Nobody gets wet feet
-
-"Doubts," said Oliver on the stairs. "I've got a list of those." He had, on the back of a flour bag, and he had written it only because he liked to see the numbers under each other.
-
-| Equal strips | 4 | 5 | 10 | 20 |
-| --- | --- | --- | --- | --- |
-| Doubt | 2,500 | 2,000 | 1,000 | 500 |
-
-"Twice as many strips, half the doubt," said Alice.
-
-"And always ten thousand if you multiply them." He tried it with all four. "Then for a hundred we need a hundred strips."
-
-"Why is it always ten thousand?" asked Alice.
-
-He looked at the bag from both sides. "I don't know. It just does it."
-
-The clerk of the court had listened, and he had gone pale. "A hundred strips," he said. "That's ninety-nine posts, and a rope from each of them to the water. I have been *in* the water. It's snow that has given up."
-
-"But we needn't," said Oliver. "The river's got a rule! I've had it since Monday, only you had no thumbs left. It goes away from the road by one, and then by three more, and then five, seven, nine. Put together that's one, four, nine, sixteen. Those are the squares!" He wrote it on the gatepost. "Take the metres from the gate, times themselves, by a hundred. And twenty for the fence."
-
-$$\text{depth at }x\;=\;20+\frac{x^2}{100}$$
-
-"For your ten posts," said Alice. "You made it from those. It *has* to be right there."
-
-So they tried it on the others. When Oliver made the rule, the red posts of Edmund had not been there yet. For 63 the rule said 59.69 metres. The professor took the rope and pulled it tight, and the rope said 59.69. They tried 18, 36, 54, 72 and 81, and it was right each time.
-
-"Fifteen posts," said the clerk, and he was so happy that he put both pencils behind one ear. "It obeys. Nobody gets wet feet. But who is going to add up a hundred numbers?"
-
-"I am," said somebody in the gate of the yard. It was Quilsev, the copyist. She had only come for bread, and she was already pushing up her sleeve protectors. "By noon. Wrong by at most nothing at all."
-
-## A slip, and another slip
-
-At noon she had it. The boards came to 5,283.5 and the sheets to 5,383.5. That was exactly a hundred.
-
-The box went up on its rope, because the judge took papers only in the tin box. It came down again. There were two slips in it. On one stood *Granted*. On the other stood *10*.
-
-"But you said a hundred!" cried Oliver.
-
-"Yes, and I slept very well, for a quarter of an hour," said the voice. "Now I should like ten."
-
-A thousand strips. The clerk sat down on the lowest step. But Quilsev did not look worried. "There's a short way for adding squares," she said. "It's in my grandmother's hand. A thousand take no longer than a hundred. It's only more ink."
-
-Meanwhile it had got about that numbers were being tried, and half of Nearly stood in the yard. The baker had bet on 5,300, because it was round and suited him. Ulsemm said 5,330, for her roof. Somebody at the back shouted "5,333!", and nobody knew who it was.
-
-"And you?" the professor asked Alice.
-
-"5,350," said Alice at once. "That's the middle from Monday. I know that the middle needn't be right. But it's still in! It has been in with ten strips, and in with fifteen posts, and now it's in with a hundred. I believe in it."
-
-At two o'clock Quilsev was back. From inside 5,328.335. From outside 5,338.335.
-
-It was quiet in the yard while everybody looked for his own number.
-
-"Mine's out," said the baker. "So much for round."
-
-"Mine too," said Alice. She said it a second time, because it was so odd. For two days the number had been *possible*, and now it was simply wrong. It had not moved. The walls had moved. "It's twelve too much. No one can come and make it right again, can they? The sheets really do cover everything, and they're smaller than my number. It's out for good."
-
-"For good," said the professor. "One can throw a number out for ever, with a single fence. But to be in means only that nobody has thrown you out *yet*."
-
-![Figure 1. The landing behind the bakery. The judge never shows more than a glove. The tin box carries doubts down and fences up.](figs/1-landing.svg)
-
-The box came down with a slip. *Granted*. And *1*.
-
-## Oliver answers in advance
-
-Ten thousand strips. From inside 5,332.83 and from outside 5,333.83, and a little behind each of them. Now Ulsemm's number was out too. The box came down again.
-
-"She'll never stop," said the clerk. "A half next, then a tenth. And there I'll be, an old man with a white beard, and the barley will be soup."
-
-"She can't win," said Oliver.
-
-He said it slowly, because he had only noticed while he was speaking. "She can name what she likes. I always know what comes next. Ten thousand, divided by her number, and that's how many strips we need. For a tenth it's a hundred thousand. For a thousandth it's ten million. She can go on till Christmas! She'll never name one that I haven't got a fence for." He asked for a pencil, and he wrote the judge a slip of his own.
-
-*For each doubt you name: 10,000 divided by it, that many equal strips. Please fill in the doubt yourself. Oliver.*
-
-The box went up. This time it was a long while before anything came down, and it was only one slip.
-
-*Thank you. That is the first answer that spares me the asking. J.*
-
-"Good," said Ulsemm. "And where's my number?"
-
-One could not hold that against her. Up there somebody was asleep at last, but on the paper there were still two numbers. They were very near each other, and they were two.
-
-![Figure 2. Each line shows the piece between boards and sheets of the line above, ten times as large. The wall never moves in the picture, only the numbers fly out.](figs/2-throw-out.svg)
-
-Of all the numbers from the yard two were left. One was the 5,333 that belonged to nobody. The other was Alice's new one. After the thousand strips she had taken the middle of the hundred ones, 5,333.5, a little ashamed of herself.
-
-What do you think? Both of them are still in. Must one of them go one day? And if the judge had gone on naming doubts for ever, could there be two numbers that nobody ever throws out?
-
-## No room for two
-
-Alice sat on the bench under the shutter, from where one could see the whole meadow. She did not add anything up. She held up two fingers, one for each number, and looked at the river between them.
-
-"They're a half apart," she said.
-
-"Yes," said Oliver.
-
-"Then name me a doubt that's less than a half."
-
-He understood it only when she put her fingers together. If the piece between the boards and the sheets was shorter than a half, there was not enough room in it for two numbers that stood a half apart. One of them had to go. Which one, she could not yet say. But they could not both stay.
-
-"And that isn't because of the half," said Alice, and now she stood up. "Take *any* two! They can be as near each other as they like. They're still a bit apart, or they'd be one. Then the judge names that bit, and you've got a fence for it. So two can never stay. You could try all the numbers there are, and all but one fly out."
-
-"All but one?" asked the baker. "Or all?"
-
-Alice opened her mouth and looked at the professor.
-
-"Yesterday helps you there," he said. "No board sum is ever above a sheet sum, whoever has put the posts. Think of all the board sums that there could ever be, each of them a mark on one long wall. At Kolumm's locks there was one lowest height that the water never ran over. Take that one. No board sum is above it. And no sheet sum can be below it, for each of them is a height that the boards never run over, and we took the lowest."
-
-"So one is always in," said Oliver. "From yesterday."
-
-"And never two," said Alice. "From today."
-
-Ulsemm looked from one to the other. "Then *which*?" she said.
-
-Quilsev coughed. She had her grandmother's page with her, and she had been looking at it for some time. "I didn't want to interrupt," she said. "But it's in every one of my lines. Look. The boards are always 5,333⅓, less half the doubt, and plus a crumb. The sheets are 5,333⅓, plus half the doubt, plus the same crumb. And the crumb is smaller than the half doubt. A hundred strips, a thousand, a million, it's written here for all of them."
-
-"So 5,333⅓ is always between," said Alice.
-
-"Always."
-
-"Then that's it." She said it quite softly. "It's not in the *middle*. It's what's left over."
-
-The clerk took a new sheet, and on it he wrote one number. Then he took three crowns for every hundred, and he had to look twice, because there was nothing after the point. "A hundred and sixty crowns," he said. "Not nearly. A hundred and sixty."
-
-Ulsemm took the paper in both hands and read it to the goat.
-
-::: {.play #name-doubts}
-![](figs/play-still.svg)
-
-**Throw them out.** Six numbers want to be the size of the meadow. Choose one of them, choose how many strips you need to get rid of it, and press "Try". Use as few strips as you can. Five of them must go. Then try the sixth. The picture always shows the piece between the boards and the sheets, and it stretches it to the same width each time. On paper, take a number from the yard, work out how far it is from 5,333⅓, and ask Oliver for a fence with that doubt.
-:::
+The next morning a letter came from the Road Office. There are more meadows along the Long River, said the letter, some with hills and some with steps, and for most of them nobody has a formula like $\frac{300}n$. Must Alice begin the bet anew for each of them, or can one see from the shape of a meadow that she will win?
 
 ## The mathematical secret
 
-Take all lower sums of a bounded function $f$ on $[a,b]$, for all partitions that there are. By yesterday's rule each upper sum lies above them all. So they have a supremum, and it is called the **lower integral** $L(f)$. In the same way all upper sums have an infimum, the **upper integral** $U(f)$, and always
-
-$$L(f,P)\;\le\;L(f)\;\le\;U(f)\;\le\;U(f,P).$$
-
-If the two in the middle are the same number, then $f$ is called **integrable**. That number is the **integral** of $f$, and it is the size that we were looking for:
-
-$$\int_a^b f(x)\,dx .$$
-
-The sign $\int$ is a long S, for "sum", and $f(x)\,dx$ reminds us of a strip with the depth $f(x)$ and a small width. For the letter $x$ one may write any other one.
-
-Nobody can go through all partitions. That is why the game of the judge is worth so much.
-
-> **The game of the judge (Riemann's criterion).** A bounded function $f$ is integrable exactly when for each doubt $\varepsilon>0$ there is a partition $P$ with
+> **The integral.** Let $f$ be bounded on $[a,b]$. The **lower integral** $L(f)$ is the supremum of all lower sums $L(f,P)$, and the **upper integral** $U(f)$ is the infimum of all upper sums $U(f,P)$. For each partition $P$,
 >
-> $$U(f,P)-L(f,P)<\varepsilon .$$
+> $$L(f,P)\le L(f)\le U(f)\le U(f,P).$$
+>
+> If $L(f)=U(f)$, then $f$ is **integrable** in the sense of Riemann, and the common value is the integral
+>
+> $$\int_a^bf(x)\,dx.$$
+>
+> **Riemann's criterion.** A bounded function $f$ on $[a,b]$ is integrable if and only if for each $\varepsilon>0$ there is a partition $P$ with
+>
+> $$U(f,P)-L(f,P)<\varepsilon.$$
+>
+> **Limits of sums.** If $P_1,P_2,P_3,\ldots$ are partitions with $U(f,P_n)-L(f,P_n)\to0$, then $f$ is integrable, and both $L(f,P_n)$ and $U(f,P_n)$ have the integral as their limit.
 
-If there is such a fence for each doubt, then $U(f)-L(f)$ is smaller than every positive number, so it is 0. This is Alice's step. And the other way round: if $f$ is integrable, then some fence has boards that miss the integral by less than $\frac\varepsilon2$, and some other fence has sheets that do. All posts of both together give one fence with a doubt below $\varepsilon$. This is Oliver's step from yesterday.
+How to read the signs: $\varepsilon$ is the difference that is named, a positive number as small as somebody likes. $P$ may depend on $\varepsilon$. $\int_a^b$ reads "the integral from $a$ to $b$". The supremum is the least number that no element of a set exceeds, the infimum the greatest number that none falls below.
 
-For the meadow the page of the grandmother says that with $n$ equal strips
+Why the last line is true: the integral lies between $L(f,P_n)$ and $U(f,P_n)$. So each of the two is no farther from it than $U(f,P_n)-L(f,P_n)$, and this goes to $0$.
 
-$$
-\begin{aligned}
-L_n&=\frac{16000}3-\frac{5000}n+\frac{5000}{3n^2},\\
-U_n&=\frac{16000}3+\frac{5000}n+\frac{5000}{3n^2}.
-\end{aligned}
-$$
+If $f$ is constant with the value $c$, each lower and each upper sum is $c(b-a)$, and so is the integral. For $f(x)=x^2$ on $[0,1]$ and $n$ equal pieces the difference of the sums is $\frac1n$, and $\int_0^1x^2\,dx=\frac13$. All this is only for bounded functions, because the others have no lower or no upper sums.
 
-The doubt is $\frac{10000}n$, and it goes below every $\varepsilon$. The number $\frac{16000}3$ lies between the two for each $n$. So
+## Alice's notebook
 
-$$\int_0^{100}\Bigl(20+\frac{x^2}{100}\Bigr)dx=\frac{16000}3=5333\tfrac13 .$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Lower and upper integral | The nearest wall in front of a crowd | Turn all rows of posts into two numbers |
+| Integrable | Two crowds with one wall | Say when a crooked thing has an area |
+| Riemann's criterion | A bet: you name, I find posts | Prove it with one row for each number |
+| The order of the moves | First the penny, then the posts | Not to ask one row to serve for all |
+| $\int\ldots dx$ | A long S over many thin strips | Write the area, the price, the way |
 
-## Puzzles
+## Think about it
 
-1. Somebody has a fence for another meadow. The boards give 2.37, and the doubt is less than 0.01. What do you know about the size?
-2. The seed is enough for 5,400 square metres. With 75 strips the sheets give 5,400.30, and with 76 they give 5,399.41. Which of the two fences does the baker need, and why does he not need 5,333⅓ at all?
-3. A meadow has the same depth $c$ everywhere, from $a$ to $b$. How large is the doubt, whatever the fence is? What is its integral?
+1. For some land and some row of posts the boards cover $237$ square metres and the sheets $238$. The land is integrable. What do you know about its integral?
+2. Alice wins the bet for one crown, for half a crown and for a penny. Is the land integrable?
+3. A triangle has the depth $x$ from $x=0$ to $x=1$. With $n$ equal strips the boards make $\frac12-\frac1{2n}$ and the sheets $\frac12+\frac1{2n}$. How many strips win against a hundredth? And what is $\int_0^1x\,dx$?
 
-::: answers
-**1.** It is at least 2.37 and less than 2.38. The boards are never too much, and the sheets are less than 0.01 above them. **2.** He needs the one with 76 strips. The sheets cover the whole meadow, so it has at most 5,399.41 square metres, and the seed is enough. With 75 strips the meadow *could* still have 5,400.2. That is not so, but one cannot see it from that fence. **3.** In each strip the board and the sheet are the same, so the doubt is 0 with each fence, even with one strip. The integral is $c\,(b-a)$, which is the good old rectangle.
+::: {.answers}
+**Answers.** 1. It lies between $237$ and $238$. So $237.5$ is wrong by at most half a square metre. 2. Nobody can tell yet. A gap of half a penny could still be there. She must have an answer for each positive number. 3. The difference is $\frac1n$, so $101$ strips are enough. The same works for each number, so the triangle is integrable. The number $\frac12$ lies between all these boards and sheets, so the integral is $\frac12$, as it must be for half a square.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No river keeps to a formula. If the rule is wrong by the width of a hand somewhere, then all thirds of a square metre are only decoration. The number belongs to the *rule*, and it is exactly right for that. Whether the rule belongs to the river is another question, and one has to ask the river. And for the short way of the grandmother one must first prove that it is right for all $n$. That can be done, with the staircase from F1.
+**A long S.** On 29 October 1675 Gottfried Wilhelm Leibniz wrote in a manuscript that he did not publish: "Utile erit scribi $\int$ pro omnia", it will be useful to write $\int$ for *omnia*. Until then he had put "omn.", short for *omnia*, "all", in front of what he wanted to add up. In the same sentence he explained that the new sign stands for the *summa*, the sum. About two weeks later, on 11 November, he wrote $dx$ after it for the first time. Both manuscripts were first published by Gerhardt.
 
-## On the landing
-
-"And the seed?" asked the baker, when the yard was empty.
-
-"It's enough," said Oliver. "Since seventy-six strips."
-
-The baker carried the sack to a warmer corner, as one gives a better chair to somebody who has passed an examination. The noses were as long as a grain of rice now. Behind the shutter somebody was humming, a little off the note, and Quilsev, who can leave nothing lying about, wrote it down.
-
-::: verse
-| Name me a doubt, however small,
-| I'll put more fences in.
-| Go on and name them, name them all,
-| you'll never, never win.
-|
-| The first went out at half past ten,
-| at two the next one flew.
-| There's always room for one, but then
-| there's never room for two.
-:::
-
-The box came down once more. The contract lay in it, with a seal, and across it somebody had written in small upright letters:
-
-*Granted, for a river that keeps to the rule. You have asked it at fifteen posts. I should like to know who told it about the rest.*
-
-Oliver read it twice. Then he looked over the railing at the meadow, between the post at 81 and the post at 90, where nobody had ever stretched a rope.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the sign comes from · A long S**
-
-On 29 October 1675 Gottfried Wilhelm Leibniz sat over a sheet that was not meant for anybody else. When he wanted to add up all lines $l$ of a figure, he had written "omn. l" until then, short for the Latin word for "all". Now he noted that it would be useful to write ∫ in its place, so that ∫ l means the sum of those lines. The sign is an S as people wrote it in those days, long and thin, for "summa". Two weeks later he first put a dx behind it. The sheets were printed only long after his death.
-
-*Source: J. Miller, "Earliest Uses of Symbols of Calculus"; the manuscript was published by C. I. Gerhardt.*
-:::
-
-::: card
-**At work today · Numbers with a doubt of their own**
-
-A computer rounds, and after a million steps nobody knows how much has got lost. There are programs that do it as the judge likes it. They never keep a number alone. They keep a middle and a doubt, and together these are called a ball. If you add or multiply two balls, you get a new one, and its doubt is made so large that the true result is certainly inside. So at the end there is not just a number but also a proof of how wrong it may be at most. One such program library is called FLINT, and it can also work out integrals in this way.
-
-*Source: FLINT documentation, user guide, "Ball arithmetic".*
-:::
-
-::: links
-**Next tale:** 10.4, *The Staircase and the Hill*. Who has told the river the rule? Oliver only wants to tidy up some cloth, and he finds that one does not need a rule at all.
-
-**Look back:** 3.1, *The Water That Never Runs Over*, for the lowest height above all marks. 1.6, *The Boxes That Close In*, for one number that is left over.
-
-**A postcard from the station C4** (Optimization): *"Dear Alice, we also always have two numbers, one that we have got and one that nobody can beat. When they meet, we may go home. We charge for the time until then. Edmund & Sons, Branch for Gaps."*
-
-**In the Math3 Handbook:** N1, section 10.3, definitions `def:ri-lower-upper-integral`, `def:riemann-integrable` and `def:riemann-integral`, theorem `thm:riemann-criterion`, corollary `cor:ri-sequence-of-partitions`.
-:::
+*Source: J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor History of Mathematics Archive.*

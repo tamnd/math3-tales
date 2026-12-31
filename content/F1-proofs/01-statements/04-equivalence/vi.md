@@ -1,279 +1,173 @@
 ---
 title: Hai tấm biển, một ý nghĩa
+form: 2
+quote: "Hôm nay hai hành khách của tôi vừa đồng ý với nhau. Tôi chưa bao giờ lo đến thế."
+by: "Cô Vernaxa, trong sổ trực tàu"
 ---
 
-::: sofar
-**Chuyện đã qua.** Nửa đêm thứ Bảy, tàu sẽ chạy từ một trong ba sân ga. Các hành khách muốn biết là sân nào, và họ chỉ có những tấm biển ở ngã ba. Ở xứ này không được xóa gì cả. Nhưng trong cơn bão, Oliver bám vào một cây cột, cây cột gãy, và mưa rửa sạch tấm biển, chỉ chừa lại một chữ *Nếu*. Không ai nhớ trên đó viết gì. Tấm sinh đôi của nó vẫn còn đứng: *Nếu ghi bị kẹt thì đèn đỏ sáng.*
+Sơn đã khuấy, tấm gỗ đã lau sạch, chỉ phiền một nỗi là chẳng ai biết phải viết gì lên đó.
+
+Tấm biển rơi xuống bùn là biển của chỗ bẻ ghi phía sau ngã ba. Ghi là đoạn ray ngắn xoay được, đưa tàu sang đường này hay đường kia. Ghi mà kẹt thì tàu chạy vào chỗ không nên vào. Cạnh ghi có một ngọn đèn đỏ, và cạnh đèn là tấm biển chưa đổ. Biển ấy ghi: *Nếu ghi kẹt thì đèn đỏ sáng.*
+
+Tấm biển mất chữ cũng nói đúng điều ấy, cô Vernaxa kể, nhưng mở đầu bằng ngọn đèn. Biển đó viết cho bác tài. Từ xa bác đã trông thấy đèn, còn mấy thanh ray lẫn trong cỏ có kẹt hay không thì bác chịu. "Mở đầu bằng ngọn đèn," cô dặn, "và đừng nói thêm điều gì mà tấm biển kia không nói."
+
+![Hình 1. Chỗ bẻ ghi, ngọn đèn đỏ, tấm biển còn đứng và tấm gỗ chưa có chữ.](figs/01-vi.svg)
+
+Cậu Oliver xoay ngược câu lại. *Nếu đèn đỏ sáng thì ghi kẹt.* Cô bé Alice lắc đầu, vì đó là mệnh đề đảo, mà lúc trưa mệnh đề đảo đã sai. Cô bé giữ nguyên thứ tự và thêm vào hai chữ "không". *Nếu ghi không kẹt thì đèn đỏ không sáng.* Rồi hai bạn đặt hai tờ giấy cạnh nhau và thử cả bốn trường hợp. Trường hợp nào hai tờ cũng cho cùng một câu trả lời. Họ bắt tay nhau. Hai người, hai cách, mà ra cùng một kết quả thì ắt phải đúng.
+
+Oliver treo tờ giấy của mình lên, xem trông thế nào.
+
+## Bác tài đi tìm chỗ hỏng
+
+Một chuyến tàu hàng chạy tới. Bác tài thấy đèn đỏ, đọc tờ giấy, rồi kéo phanh. Bác trèo xuống, cầm kính lúp soi hết thanh ray này tới thanh ray khác. Trên ray có một con ốc sên. Ngoài ra thì ghi tốt nguyên. Đèn sáng là vì cô Vernaxa đang lau đèn, mà lau đèn thì phải bật lên mới thấy chỗ bẩn.
+
+::: {.verse}
+**Bác tài và con ốc sên**
+
+| Đèn kia đỏ rực bên mương,
+|     Bác tài phanh lại, dò đường xuống ngay.
+| Ghi thì vẫn tốt thế này,
+|     Chỉ con ốc nhỏ trên ray ngẩng đầu.
+| Cô rằng: "Đèn bẩn đã lâu,
+|     Tôi lau nên bật, kẹt đâu bác tài!"
+| Kẹt ghi, đèn đỏ không sai,
+|     Đỏ đèn chưa chắc lỗi ngoài đường ray.
 :::
 
-Sơn khô rất chậm khi có người đứng nhìn. Bác Dovenn đang đứng nhìn. Bác đã bày lên bàn một hũ sơn đen, hai cây cọ, một cây cột mới, hai tấm ván mới và một cái búa, tất cả xếp song song với nhau.
+Gọi $p$ là *ghi kẹt*, $q$ là *đèn đỏ sáng*. Đây là tấm biển cũ và hai tờ giấy, với đủ bốn trường hợp.
 
-"Trước thứ Bảy phải xong," bác nói. "Không thì tôi phải khai là thiếu một tấm. Mà một tấm biển đã thiếu thì đâu có nói thật được."
+| $p$ | $q$ | Tấm biển $p\Rightarrow q$ | Oliver $q\Rightarrow p$ | Alice $\lnot p\Rightarrow\lnot q$ |
+|:---:|:---:|:---:|:---:|:---:|
+| Đ | Đ | Đ | Đ | Đ |
+| Đ | S | **S** | Đ | Đ |
+| S | Đ | Đ | **S** | **S** |
+| S | S | Đ | Đ | Đ |
 
-"Cháu làm gãy," Oliver nói. "Để cháu sơn." Cậu cầm một cây cọ và một tấm ván, đi ra kho củi rồi đóng cửa lại.
+Hãy nhìn hai cột cuối. Hai cột giống nhau ở mọi hàng, nên về chuyện này, họ bắt tay nhau là phải. Nhưng không cột nào giống cột của tấm biển. Ở hàng thứ ba, đèn sáng mà ghi vẫn tốt, tấm biển giữ lời còn hai tờ giấy đều sai. Ở hàng thứ hai thì ngược lại, và hàng này mới nguy hiểm: ghi kẹt, đèn tắt, mà đọc hai tờ giấy thì chẳng thấy có gì lạ. Hai người đồng ý với nhau thì chưa có nghĩa là họ đồng ý với tấm biển.
 
-Alice nhìn cánh cửa một lúc. Rồi cô cầm nốt cây cọ kia. "Phòng khi một tấm bị đổ," cô nói với con mèo, và ngồi xuống sau lò sưởi.
+## Vừa xoay ngược, vừa thêm "không"
 
-Chẳng có mấy thứ để dựa vào. Hôm thứ Ba bác Edmund đã nói thế nào là một cặp biển. Tấm thứ hai nói y hệt tấm thứ nhất, chỉ khác lời. Còn bác Dovenn thì đi đi lại lại từ năm giờ sáng, và nhớ ra được hai điều. "Đèn đứng trước," bác nói. "Cái này thì tôi chắc. Đèn trước, ghi ở cuối câu." Rồi sau tách trà thứ ba: "Trên ấy có chữ *không*. Những hai chữ. Tôi còn nhớ tờ hóa đơn."
+Oliver đã xoay câu mà không thêm chữ "không" nào. Alice đã thêm hai chữ "không" mà không xoay câu. Nếu làm cả hai việc thì sao? *Nếu đèn đỏ không sáng thì ghi không kẹt.* Câu này mở đầu bằng ngọn đèn, đúng như lời dặn. Chỉ còn phải xem có nói cùng một điều hay không.
 
-Điều thứ nhất bác nói với Oliver, qua cánh cửa kho củi. Điều thứ hai bác nói với Alice.
+| $p$ | $q$ | $\lnot q$ | $\lnot p$ | $\lnot q\Rightarrow\lnot p$ | Tấm biển $p\Rightarrow q$ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Đ | Đ | S | S | Đ | Đ |
+| Đ | S | Đ | S | S | S |
+| S | Đ | S | Đ | Đ | Đ |
+| S | S | Đ | Đ | Đ | Đ |
 
-![Hình 1. Kho củi và chỗ ngồi sau lò sưởi. Mỗi bên có một nửa tin tức.](figs/1-paint.svg)
+Hai cột cuối giống nhau từ trên xuống dưới. Một câu viết bằng chữ cái và ký hiệu, như $p\Rightarrow q$, gọi là một **công thức**. Hai công thức có cùng giá trị ở mọi hàng gọi là **tương đương logic**, và người ta viết $(p\Rightarrow q)\equiv(\lnot q\Rightarrow\lnot p)$. Câu vừa xoay ngược vừa thêm hai chữ "không" gọi là **mệnh đề phản đảo**. Lần này thử hết các trường hợp là đã chứng minh xong. Sáng nay, với tờ giấy của giáo sư, thử xong số nào vẫn còn số sau. Ở đây chỉ có bốn hàng, không có hàng thứ năm, dù $p$ và $q$ nói về chuyện gì đi nữa, và ta đã xem đủ cả bốn.
 
-## Hai anh em đồng ý
+Không cần bảng cũng thấy được. Bác tài thấy đèn tắt và nghĩ: ghi mà kẹt thì đèn đã sáng. Đèn không sáng, vậy ghi không kẹt. Trên hình có hai vòng, vòng "ghi kẹt" nằm trong vòng "đèn sáng". Ai đứng ngoài vòng lớn thì cũng đứng ngoài vòng nhỏ.
 
-Oliver quay vào với mười ngón tay đen. Cậu đã nghĩ rất lâu. Tấm biển cũ nói về ghi trước, về đèn sau. Nếu đèn phải đứng trước thì chỉ việc đổi thứ tự. Cậu đặt tấm ván của mình lên bàn.
+![Hình 2. Tấm biển vẽ thành hai vòng. Điểm nào ở ngoài vòng lớn thì cũng ở ngoài vòng nhỏ.](figs/02-vi.svg)
 
-*Nếu đèn đỏ sáng thì ghi bị kẹt.*
+Vậy mỗi câu "nếu, thì" có ba người họ hàng. Mệnh đề đảo và câu của Alice, gọi là **mệnh đề phản**, tương đương với nhau, nhưng chỉ có mệnh đề phản đảo mới tương đương với chính câu "nếu, thì" ấy. Số 6 cho thấy điều đó. Câu *nếu một số chia hết cho 4 thì số đó chẵn* là đúng, và câu *nếu một số lẻ thì số đó không chia hết cho 4* cũng đúng. Còn hai câu *nếu một số chẵn thì số đó chia hết cho 4* và *nếu một số không chia hết cho 4 thì số đó lẻ* đều sai với số 6.
 
-"Lạ thật," Alice nói, và đặt tấm của mình bên cạnh. Cô cũng nghĩ lâu đúng bằng ấy. Nếu phải thêm hai chữ *không* thì có đúng hai chỗ để đặt chúng.
+![Hình 3. Tấm biển và ba người họ hàng. Hai câu tương đương thì nối với nhau bằng vạch đôi.](figs/03-vi.svg)
 
-*Nếu ghi không bị kẹt thì đèn đỏ không sáng.*
+## Từng bước nhỏ một
 
-Hai anh em cúi xuống hai tấm ván.
+Lập bảng thì không cần nghĩ ra ý gì hay, nhưng với năm chữ cái, bảng dài tới 32 hàng. Còn một cách khác: đổi câu từng chút một, sao cho sau mỗi bước, giá trị vẫn y nguyên.
 
-"Có giống nhau đâu," Oliver nói.
+Bước đầu tiên bỏ mũi tên. Tấm biển chỉ sai khi ghi kẹt mà đèn tắt. Vậy tấm biển nói rằng *ghi không kẹt, hoặc đèn sáng*, vì câu "hoặc" này cũng chỉ sai trong mỗi trường hợp ấy. Viết bằng ký hiệu: $(p\Rightarrow q)\equiv(\lnot p\lor q)$. Các bước sau còn nhỏ hơn. Trong câu "hoặc", hai phần đổi chỗ cho nhau được. Và hai chữ "không" chồng lên nhau thì triệt tiêu, vì ai quay lưng hai lần thì lại nhìn về phía trước.
 
-"Chúng có cần giống nhau đâu. Chúng cần *nói* giống nhau," Alice nói. "Tấm của anh nói dối khi nào?"
+$$\begin{aligned}(p\Rightarrow q)&\equiv(\lnot p\lor q)&&\text{bỏ mũi tên}\\&\equiv(q\lor\lnot p)&&\text{đổi chỗ}\\&\equiv(\lnot(\lnot q)\lor\lnot p)&&\text{thêm hai chữ không}\\&\equiv(\lnot q\Rightarrow\lnot p)&&\text{mũi tên trở lại}\end{aligned}$$
 
-Điều này họ vừa học hôm qua, với đôi chân ướt. Oliver không cần nghĩ lâu. "Nó nói dối nếu đèn sáng mà ghi vẫn không kẹt. Chỉ khi ấy thôi. Còn tấm của em?"
+![Hình 4. Câu văn đổi qua bốn bước nhỏ, còn giá trị thì không đổi. Đèn tắt là đèn không sáng.](figs/04-vi.svg)
 
-"Nếu ghi không kẹt mà đèn vẫn sáng." Alice khựng lại. "Anh Oliver! Cùng một đêm!"
+Bước cuối cũng chính là bước đầu tiên. Bước đầu đúng với hai mệnh đề bất kỳ, nên ta được thay $p$ bằng $\lnot q$ và thay $q$ bằng $\lnot p$. Khi ấy bước đầu nói rằng $(\lnot q\Rightarrow\lnot p)\equiv(\lnot(\lnot q)\lor\lnot p)$, và ta đọc câu này từ phải sang trái. Ta cũng được phép đổi một phần nằm trong một câu dài, vì phần còn lại của câu chỉ nhìn thấy giá trị của phần ấy, cũng như quả chuông chỉ nhìn thấy đèn.
 
-Đúng là cùng một đêm. Họ đếm trên ngón tay cả bốn trường hợp, rồi đếm ngược lại lần nữa. Không có đêm nào mà một tấm nói thật còn tấm kia nói dối. Hai người nghĩ trong hai căn phòng, sau hai cánh cửa, mà ra cùng một kết quả.
+Bây giờ cũng nói được phủ định của câu "nếu, thì" là gì. Nhiều người sẽ đáp: *Nếu ghi kẹt thì đèn đỏ không sáng.* Nhưng khi ghi không kẹt, câu này và tấm biển đều đúng, mà một câu và phủ định của câu ấy thì không bao giờ cùng đúng. Phủ định của tấm biển là trường hợp duy nhất làm tấm biển sai: *ghi kẹt, và đèn đỏ không sáng,* tức là $p\land\lnot q$. Đó chẳng phải là một câu "nếu" nữa.
 
-"Thế thì phải đúng rồi," Oliver nói.
+## Biên bản của thanh tra
 
-"Phải đúng chứ," Alice nói.
+Trên cột đèn có dán tờ biên bản về ngọn đèn và quả chuông báo: *Không phải cả đèn lẫn chuông đều tốt.* Oliver đã cầm bút viết giấy xin một chiếc đèn mới và một quả chuông mới.
 
-Họ bắt tay nhau, và cả hai đều dính sơn đen. Bác Dovenn đứng đó như thể có ai vừa nhóm lò trong áo khoác của bác. "Hai người mà cùng một ý," bác nói. "Với hai cháu thì tôi chưa gặp bao giờ."
+![Hình 5. Bốn trường hợp của đèn và chuông. Biên bản cho phép ba trường hợp, và chỉ một trong ba là cả hai cùng hỏng.](figs/05-vi.svg)
 
-Giáo sư đã hé một mắt. Ông đọc tấm thứ nhất, rồi đọc tấm thứ hai. Rồi ông nhìn từ tấm này sang tấm kia, như một người nghe hai chiếc đồng hồ cùng điểm mười ba tiếng. "Các cháu lấy tấm nào?" ông hỏi.
+"Không phải cả hai đều tốt" nghĩa là có ít nhất một thứ hỏng. Phải viết "không thứ nào tốt" thì mới là cả hai cùng hỏng. Gọi $a$ là *đèn tốt*, $b$ là *chuông tốt*, thì
 
-"Tấm nào cũng thế ạ," Oliver vui vẻ đáp. "Chúng nói giống nhau mà."
+$$\begin{aligned}\lnot(a\land b)&\equiv(\lnot a\lor\lnot b),\\\lnot(a\lor b)&\equiv(\lnot a\land\lnot b).\end{aligned}$$
 
-"Ừ, giống nhau," giáo sư nói, rồi đi tìm đôi dép. Một chiếc vẫn còn ướt.
+Đó là hai **định luật De Morgan**. Chữ "không" đi vào trong ngoặc thì lật từng phần, và lật cả "và" thành "hoặc", "hoặc" thành "và". Lý do gói trong một dòng. Câu "cả hai" sai ngay khi một phần sai, còn câu "ít nhất một" chỉ sai khi mọi phần cùng sai. Với các số cũng thế: phủ định của *số chẵn và lớn hơn 10* là *số lẻ, hoặc không quá 10*. Số 4 cần đến chữ "hoặc" ấy, vì số 4 không lớn hơn 10, mà cũng chẳng phải số lẻ.
 
-Bạn thấy sao? Bạn có dám dựng một trong hai tấm ấy lên không? Tấm cũ ghi: *Nếu ghi bị kẹt thì đèn đỏ sáng.*
+Có những luật như thế, ta tính với các câu gần giống như tính với các số.
 
-## Đèn sáng
+| Luật | Với các số | Với các mệnh đề |
+|---|---|---|
+| Đổi chỗ (giao hoán) | $3+4=4+3$ | $(p\lor q)\equiv(q\lor p)$, và với $\land$ cũng vậy |
+| Phân phối kiểu thứ nhất | $2\cdot(3+4)=2\cdot3+2\cdot4$ | $p\land(q\lor r)$ tương đương với $(p\land q)\lor(p\land r)$ |
+| Phân phối kiểu thứ hai | không được: $2+3\cdot4=14$, mà $(2+3)\cdot(2+4)=30$ | $p\lor(q\land r)$ tương đương với $(p\lor q)\land(p\lor r)$ |
 
-Đến trưa, mọi người đã đứng ở chỗ bẻ ghi với cây cột mới, và mưa đã tạnh. Họ mang tấm của Alice, vì cô chừa lề rộng hơn. Oliver được đóng đinh. Có bốn cái.
+Ở hàng cuối, các mệnh đề làm được một việc mà các số không làm được. Muốn chứng minh, chỉ cần nhìn vào $p$. Nếu $p$ đúng thì cả hai câu đều đúng. Nếu $p$ sai thì cả hai câu đều có giá trị của $q\land r$. Không có trường hợp thứ ba. Kiểu thứ nhất cũng làm như vậy: $p$ sai thì cả hai câu đều sai, còn $p$ đúng thì cả hai câu đều có giá trị của $q\lor r$.
 
-"Biển chỉ tính là biển từ cái đinh cuối cùng," bác Dovenn nói. "Trước đó nó là một miếng gỗ."
+Alice giữ tấm gỗ, Oliver quét sơn: NẾU ĐÈN ĐỎ KHÔNG SÁNG THÌ GHI KHÔNG KẸT. Con ốc sên lúc ấy đã bò sang thanh ray bên kia, không còn gì nguy hiểm.
 
-Một cái. Hai cái. Đến cái thứ ba, Oliver ngước lên để khỏi đập vào ngón tay, và cậu thấy giữa hai đường ray, trên cây cột sắt, ngọn đèn đỏ.
+## Con đường đã đi
 
-Nó đang sáng.
+![Hình 6. Cái gì dựa vào cái gì. Bảng chân trị cho bốn luật, và ghép hai trong bốn luật ấy thì lại ra mệnh đề phản đảo.](figs/06-vi.svg)
 
-"Đèn sáng!" Oliver kêu lên, tay hạ búa xuống. "Thế là ghi bị kẹt! Biển của cháu bảo thế. *Nếu đèn sáng thì ghi bị kẹt.* Mà ghi kẹt thì tàu sẽ chạy ... sẽ chạy ..."
+::: {.verse}
+**Lật biển**
 
-"Cháu cầm hộ tôi cái này nhé?" cô Vernaxa nói.
-
-Cô đang đứng cạnh cột đèn với một cái xô và một miếng giẻ. Cô đưa cho Alice miếng giẻ đen sì, rồi đi vào cái chòi nhỏ bên đường ray. Cửa chòi mở. Bên trong có một cái cần, dài bằng cả người Oliver. Cô đặt cái xô xuống và kéo cần bằng một tay.
-
-*Cách,* ghi kêu. Hai thanh ray dịch sang trái. *Cách.* Chúng dịch trở lại. Trơn tru như một ngăn kéo.
-
-"Không kẹt," cô Vernaxa nói. "Thứ Năm nào tôi cũng xem."
-
-Mọi người nhìn ngọn đèn. Nó vẫn sáng.
-
-"Thế sao nó lại *sáng* ạ?" Alice hỏi.
-
-"Vì tôi đang lau nó."
-
-"Sao cô thắp đèn khi đang lau ạ?"
-
-"Vì không thắp thì làm sao biết đã sạch hay chưa," cô Vernaxa nói.
-
-![Hình 2. Trưa thứ Năm. Đèn sáng, mà ghi thì chạy trơn như ngăn kéo.](figs/2-lamp.svg)
-
-Oliver vẫn cầm cái búa. Ghi không kẹt, và đèn đang sáng. Đúng cái đêm ấy, cái đêm họ đã đếm trên ngón tay, chỉ có điều lúc này là giữa trưa. Tấm biển của cậu nói dối. Tấm của Alice cũng nói dối, cùng một câu nói dối.
-
-"Một cái đinh," bác Dovenn khẽ nói. "Chỉ còn thiếu một cái đinh."
-
-Bác ngồi xuống thanh ray.
-
-## Với một cái cưa
-
-"Thế còn tấm cũ?" một lúc sau giáo sư hỏi. Ông đang tựa vào cây cột còn đứng vững. "Nó nói gì về hôm nay?"
-
-Alice đọc to. "*Nếu ghi bị kẹt thì đèn đỏ sáng.* Ghi có kẹt đâu. Vậy là không nói gì." Cô đọc lại lần nữa. "Nó không nói gì về hôm nay. Chuyện hôm nay chẳng phiền đến nó chút nào."
-
-"Mình chỉ xem *hai anh em mình* có khớp nhau không," Oliver nói. "Mình không xem có khớp với *nó* không."
-
-Không ai bảo là cậu nói đúng. Thanh ray lạnh ngắt.
-
-"Tấm cũ nói dối khi nào nhỉ?" Alice hỏi. Cô lấy cán cọ vẽ xuống cát ướt một cái cần và một ngọn đèn. "Ghi bị kẹt mà đèn thì tắt. Một đêm thôi. Vậy mình cần một câu nói dối đúng vào đêm ấy. Đêm ấy, và không đêm nào khác."
-
-"Đèn đứng trước," Oliver nói. "Bác ấy bảo anh thế. *Đèn trước.*"
-
-"*Cái gì* trước cơ?"
-
-"Đèn trước, ghi ở cuối câu."
-
-"Bác ấy lại bảo em là có hai chữ *không*," Alice nói.
-
-Hai anh em nhìn nhau. Rồi cả hai nhìn bác Dovenn, và bác đã úp mặt vào hai bàn tay. "Tôi nói với mỗi cháu một điều," bác nói qua kẽ ngón tay. "Tôi không muốn làm phiền ai đến hai lần."
-
-"Trong cái đêm xấu ấy đèn tắt," Alice nói. "Vậy câu phải bắt đầu từ đó. *Nếu đèn đỏ không sáng* ..."
-
-"... *thì ghi không bị kẹt,*" Oliver nói.
-
-Phải một lúc sau mới có tiếng động, và đó là tiếng giáo sư gãi đầu.
-
-"Còn nếu đèn tắt mà ghi vẫn kẹt?" Oliver nói. "Thì câu này nói dối. Đúng là đêm của tấm cũ! Còn hôm nay? Hôm nay đèn sáng. Vậy hôm nay nó không nói gì. Tấm cũ cũng không nói gì." Cậu xét nốt hai đêm còn lại, xét thành tiếng, và không ai giục cậu.
-
-::: {.play #sign-twins}
-![](figs/play-still.svg)
-
-**Xưởng làm biển sinh đôi.** Phía trên có một tấm biển. Hãy làm tấm thứ hai nói y hệt như thế bằng lời khác. Bạn được đổi chỗ hai vế, và được đặt vào mỗi vế một chữ *không*. Dưới mỗi đêm, bạn thấy tấm nào bị sai trong đêm ấy. Chơi trên giấy thì cần hai dải bìa. Một dải ghi *đèn đỏ sáng* ở mặt trước và *đèn đỏ không sáng* ở mặt sau. Dải kia cũng làm như thế với ghi. Đặt chữ *Nếu*, rồi một dải, rồi dải còn lại. Có bao nhiêu cách đặt, và cách nào cho ra cặp sinh đôi?
+| Chỉ xoay ngược tấm biển:
+| Thành một câu khác rồi.
+| Chỉ thêm hai chữ "không":
+| Cũng lạc như thế thôi.
+|
+| Vừa xoay lại vừa thêm,
+| Thì y nguyên lời cũ.
+| Muốn tin chắc điều ấy,
+| Xem bốn hàng là đủ.
+|
+| Chữ "không" vào trong ngoặc,
+| Lật từng phần một ngay.
+| Gặp "hoặc" thì hóa "và",
+| Gặp "và", "hoặc" vào thay.
 :::
 
-"Tuyệt," bác Dovenn nói. "Và hết sơn rồi."
-
-Đúng thế thật. Hũ sơn đã cạn, có hai tấm ván, và tấm nào cũng viết sai. Một tấm đúng thứ tự nhưng thiếu chữ *không*. Tấm kia có đủ chữ *không* nhưng sai thứ tự.
-
-"Không được xóa gì cả," Oliver nói. "Thế có chỗ nào ghi là không được *cưa* không ạ?"
-
-Bác Dovenn nghĩ. Bác nghĩ lâu đến nỗi ngọn đèn đã sạch bong và cô Vernaxa đã thổi tắt nó. "Không," rồi bác nói. "Về chuyện cưa thì không thấy ghi gì."
-
-Thế là họ cưa. Họ nhổ ba cái đinh ra và lấy tấm của Alice, vì nó có hai chữ *không*. Nhát thứ nhất sau chữ *Nếu*, nhát thứ hai và thứ ba ở hai bên chữ *thì*. Oliver xếp các mảnh lên thanh ray theo thứ tự của cậu: mảnh có đèn đứng trước, mảnh có ghi đứng sau, chữ *thì* vẫn ở giữa. Rồi cậu đẩy mảnh *Nếu* bé xíu về lại đầu câu.
-
-"Khoan đã," Alice nói.
-
-Từ sáng đến giờ cô vẫn kẹp một thứ dưới nách, bọc trong một chiếc tất. Đó là đầu tấm biển cũ, còn đúng một chữ mà mưa đã chừa lại. Cô nhấc chữ *Nếu* mới ra và đặt chữ cũ vào chỗ ấy. Vừa khít. Nó chỉ xám hơn những mảnh kia một chút.
-
-*Nếu đèn đỏ không sáng thì ghi không bị kẹt.*
-
-Bác Dovenn đọc, môi mấp máy theo. Bác đọc mỗi lúc một nhanh, và đến cuối thì bác đi trước hàng chữ một chút. Giống như khi có người ngân nga một điệu cũ, và ta tự hát nốt được câu cuối. Bác rút khăn tay ra, nhìn nó, rồi lại cất đi.
-
-"Bốn cái đinh," bác nói với Oliver. "Nhờ cháu."
-
-![Hình 3. Mấy nhát cưa. Thứ tự của Oliver, chữ không của Alice, còn chữ Nếu là chữ cũ.](figs/3-saw.svg)
-
-## Nửa giá
-
-Còn thừa lại tấm của Oliver. *Nếu đèn đỏ sáng thì ghi bị kẹt.* Không xóa được, mà cũng không dựng lên được. Cô Vernaxa xin nó. Cô bảo cô cần cái gì đó để kê xô, và cô sẽ úp mặt chữ xuống đất. Đến giờ nó vẫn nằm ở đấy.
-
-Ở ngã ba có một người mặc áo khoác màu gạch nung đang đứng đếm các tấm biển.
-
-"Nghe nói có cái gì vừa đổ," bác Edmund nói. Trông rõ là bác rất muốn nói thêm điều gì, và bác đang tự tính tiền mình từng chữ một. "Tôi nghĩ mãi. Các bác còn một tấm chưa ai đến lấy. Nó đi cặp với tấm bảng ở giữa. Người gác cổng trước bác Dovenn bảo rằng nửa giá vẫn đắt."
-
-"Cặp với câu có chữ *hoặc* ấy ạ?" Alice hỏi. "Câu *hoặc* cũng có sinh đôi ạ?"
-
-"Câu nào cũng có," bác Edmund nói. "Nếu cháu muốn thì tôi nói nó bằng chữ *nếu*."
-
-Oliver ngước nhìn tấm bảng lớn. *Chuyến tàu đêm chạy từ sân ga số 2, hoặc ghi bị kẹt.* "Nó nói dối khi nào nhỉ?" cậu lẩm bẩm. Bây giờ cậu tự hỏi câu ấy, như người ta chùi chân trước khi vào nhà. "Không phải sân số 2, mà cũng không kẹt. Một đêm thôi." Cậu giơ hai ngón tay lên rồi gập cả hai xuống.
-
-"Vậy nếu ghi *không* kẹt ..." Alice nói.
-
-"... thì phải là sân ga số 2," Oliver nói.
-
-Bác Edmund bật nắp hòm hàng. Tấm biển gói trong giấy nâu, đã bốn mươi năm, và chưa ai đọc nó bao giờ. *Nếu ghi không bị kẹt thì chuyến tàu đêm chạy từ sân ga số 2.*
-
-"Đúng từng chữ," bác Edmund nói. "Gần đúng. Các cháu không nợ tôi gì cả. Coi như các cháu tự sơn lấy." Trông bác có vẻ hơi đau.
-
-Alice ghi hết vào sổ. Cô viết rất lâu, rồi khoanh tròn hai dòng.
-
-"Gì thế?" Oliver hỏi.
-
-"Chưa có gì đâu," Alice nói. "Hôm nay đèn vẫn sáng mà."
-
-![Hình 4. Chiều tối thứ Năm. Sương mù đang quay lại.](figs/4-basket.svg)
+Tấm biển mới nói đúng điều tấm biển cũ đã nói, không hơn, và người ta chỉ cần có thế. Nhưng tối nay mọi người sẽ ra sân ga, mà ở đó treo mấy tấm biển, tấm nào cũng đúng. Không tấm nào bảo chuyến tàu đêm chạy từ sân ga số mấy. Mấy câu ghép lại với nhau có nói được một điều mà không câu nào nói ra hay không?
 
 ## Bí mật toán học
 
-Hai câu là **tương đương logic** khi chúng cùng đúng và cùng sai trong đúng những đêm như nhau, dù đêm mang đến chuyện gì. Ta viết $A\equiv B$. Muốn biết thì không thể xem chữ nghĩa có giống nhau không. Phải đi qua tất cả các dòng.
+> **Định nghĩa.** Hai công thức $A$ và $B$ **tương đương logic**, viết là $A\equiv B$, nếu chúng có cùng giá trị ở mọi hàng của bảng chân trị.
+>
+> **Mệnh đề phản đảo.** $(p\Rightarrow q)\equiv(\lnot q\Rightarrow\lnot p)$. Mệnh đề đảo $q\Rightarrow p$ và mệnh đề phản $\lnot p\Rightarrow\lnot q$ tương đương với nhau, và không tương đương với $p\Rightarrow q$.
+>
+> **Phép kéo theo không có mũi tên.** $(p\Rightarrow q)\equiv(\lnot p\lor q)$, và $\lnot(p\Rightarrow q)\equiv(p\land\lnot q)$.
+>
+> **De Morgan.** $\lnot(p\land q)\equiv(\lnot p\lor\lnot q)$ và $\lnot(p\lor q)\equiv(\lnot p\land\lnot q)$.
+>
+> **Các luật khác.** $\lnot\lnot p\equiv p$. Các phần của một câu "và" đổi chỗ được (giao hoán), nhóm lại cách nào cũng được (kết hợp), chẳng hạn $((p\land q)\land r)\equiv(p\land(q\land r))$, và với "hoặc" cũng vậy. Mỗi phép phân phối được đối với phép kia. $(p\land p)\equiv p$ và $(p\lor p)\equiv p$.
+>
+> **Hai mũi tên.** $(p\Leftrightarrow q)\equiv((p\Rightarrow q)\land(q\Rightarrow p))$.
 
-Gọi $p$ là "ghi bị kẹt" và $q$ là "đèn đỏ sáng". Bốn tấm biển của ngày hôm nay có tên như sau:
+$A\equiv B$ đọc là "A tương đương với B". Dấu $\equiv$ không phải là thêm một phích cắm nữa cho tấm bảng. Dấu ấy nói về hai công thức, rằng chúng khớp nhau ở mọi hàng, còn $p\Leftrightarrow q$ là một mệnh đề, đúng ở hàng này và sai ở hàng kia.
 
-| Tấm biển | Viết bằng chữ cái | Tên | Nói dối khi |
-|---|---|---|---|
-| Tấm cũ | $p\Rightarrow q$ | phép kéo theo | ghi kẹt, đèn tắt |
-| Của Oliver | $q\Rightarrow p$ | **mệnh đề đảo** | ghi không kẹt, đèn sáng |
-| Của Alice | $\neg p\Rightarrow\neg q$ | **mệnh đề phản** | ghi không kẹt, đèn sáng |
-| Tấm đã cưa | $\neg q\Rightarrow\neg p$ | **mệnh đề phản đảo** | ghi kẹt, đèn tắt |
+## Sổ tay của Alice
 
-Vậy là có hai cặp, và không được lẫn cặp này với cặp kia:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tương đương, $A\equiv B$ | Hai cột giống nhau từ trên xuống dưới | Thay một câu bằng câu khác dễ dùng hơn |
+| Mệnh đề phản đảo | Bác tài dưới ngọn đèn tắt | Chứng minh câu "nếu, thì" từ đầu bên kia, như Chương 3 sẽ làm |
+| Mệnh đề đảo và mệnh đề phản | Cái bắt tay trên hai tờ giấy sai | Nhắc rằng đồng ý với nhau chưa phải là chứng minh |
+| $\lnot p\lor q$ | Ghi không kẹt, hoặc đèn sáng | Để tính toán với chữ "nếu" |
+| $p\land\lnot q$ | Ghi kẹt mà đèn tắt | Biết phải tìm ra điều gì thì mới bác bỏ được câu "nếu, thì" |
+| De Morgan | Biên bản của thanh tra | Đưa chữ "không" vào trong ngoặc |
 
-$$p\Rightarrow q\ \equiv\ \neg q\Rightarrow\neg p\qquad\text{và}\qquad q\Rightarrow p\ \equiv\ \neg p\Rightarrow\neg q$$
+## Thử nghĩ xem
 
-Mệnh đề đảo cũng có thể đúng. Nhưng khi ấy nó đúng vì một lý do của riêng nó, và ta phải đi tìm lý do ấy riêng.
+1. Viết mệnh đề phản đảo và mệnh đề đảo của câu "Nếu là ngày lễ thì bác bán bánh mì ngủ dậy muộn." Câu nào nói cùng một điều với câu đã cho?
+2. Cũng làm như thế với câu "Nếu một số tự nhiên có tận cùng là 5 thì số đó chia hết cho 5." Trong các câu ấy, câu nào đúng?
+3. Viết phủ định mà không để chữ "không" đứng trước dấu ngoặc: (a) "Chìa khóa ở trong nồi và con mèo ở trên mái nhà." (b) "Nếu ấm nước reo thì trà đã xong."
 
-Một câu "hoặc" cũng có một câu "nếu" làm sinh đôi, và ngược lại. "$p$ hoặc $q$" nói y hệt "nếu không $p$ thì $q$". Thế còn những chữ "không" hôm thứ Ba? Bác Edmund có một chữ dài cho cả câu và những chữ nhỏ cho từng ngọn đèn. Có hai quy tắc để đổi chữ dài lấy những chữ nhỏ, gọi là **luật De Morgan**.
-
-$$\neg(p\lor q)\ \equiv\ \neg p\land\neg q\qquad\qquad\neg(p\land q)\ \equiv\ \neg p\lor\neg q$$
-
-Khi chữ "không" đi vào bên trong, "hoặc" biến thành "và", còn "và" biến thành "hoặc". "Không có trà hoặc bánh" nghĩa là không có trà *và* không có bánh. Vì thế mười sáu câu của bác Dovenn thật ra chỉ là tám. Câu nào cũng có một câu sinh đôi trong cùng danh sách, và bác đã thử mọi câu hai lần.
-
-## Thử tại nhà: bốn anh em họ
-
-Hãy gom ba câu có chữ *nếu* vẫn đúng ở nhà bạn. *Nếu con mèo nằm trên ghế thì không ai ngồi lên ghế. Nếu là Chủ nhật thì có bánh rán.* Với mỗi câu, viết ba câu họ hàng của nó: trước tiên đổi thứ tự, rồi thêm hai chữ *không*, rồi làm cả hai.
-
-Bây giờ hãy tìm một ngày mà câu đầu tiên đúng, còn một trong ba câu họ hàng sai. Bánh rán vào thứ Tư là một ngày như thế. Ngày ấy bắt lỗi được mấy câu? Lần nào bạn cũng bắt được hai câu cùng lúc, và luôn có một câu bạn không bao giờ bắt được.
-
-## Câu đố
-
-1. *Nếu một số nguyên dương chia hết cho 4 thì nó là số chẵn.* Câu này đúng. Hãy viết ba câu họ hàng của nó. Câu nào đúng, và số nhỏ nhất làm hỏng hai câu kia là số nào?
-2. Trên cửa chạn có hai mẩu giấy. Mẩu trên ghi: *Không đúng là trong này có bơ hoặc mứt.* Mẩu dưới ghi: *Không đúng là trong này có cả bơ và mứt.* Oliver thèm bánh mì phết bơ. Với mẩu giấy nào thì đáng công mở cửa chạn?
-3. Phía trên giường bác Edmund treo một tấm biển: *Nếu bạn không trả tiền thì bạn không được nhận biển.* Hãy làm tấm sinh đôi của nó mà không dùng một chữ *không* nào.
-
-::: answers
-**1.** *Nếu một số là số chẵn thì nó chia hết cho 4* là sai. *Nếu một số không chia hết cho 4 thì nó không là số chẵn* cũng sai. Số 2 làm hỏng cả hai. *Nếu một số không là số chẵn thì nó không chia hết cho 4* là đúng, và đó là câu sinh đôi. **2.** Chỉ với mẩu dưới. Mẩu trên nghĩa là không có bơ và cũng không có mứt. Mẩu dưới chỉ nói rằng thiếu ít nhất một thứ, và nếu may thì thứ thiếu là mứt. **3.** *Nếu bạn được nhận biển thì bạn trả tiền.* Đổi chỗ hai vế rồi phủ định cả hai. Khi ấy trước mỗi vế có hai chữ *không*, và chúng triệt tiêu nhau. Bác Edmund bảo tấm ngắn đáng giá hơn. Nó ít chữ hơn, nhưng người ta nhìn nó lâu hơn.
+::: {.answers}
+**Lời giải.** 1. Mệnh đề phản đảo là "Nếu bác bán bánh mì không ngủ dậy muộn thì hôm ấy không phải ngày lễ", và câu này nói cùng một điều. Mệnh đề đảo là "Nếu bác bán bánh mì ngủ dậy muộn thì hôm ấy là ngày lễ". 2. Câu đã cho đúng, và mệnh đề phản đảo cũng đúng: "Nếu một số tự nhiên không chia hết cho 5 thì số đó không có tận cùng là 5". Mệnh đề đảo "Nếu số đó chia hết cho 5 thì có tận cùng là 5" sai, cứ nhìn số 10 thì thấy. 3. (a) Chìa khóa không ở trong nồi, hoặc con mèo không ở trên mái nhà. (b) Ấm nước reo mà trà chưa xong.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hai câu tương đương thì nói cùng một điều, nhưng chúng không *kể* cùng một chuyện. "Nếu ghi bị kẹt thì đèn sáng" làm ta nghĩ đến một cỗ máy bật đèn. "Nếu đèn tắt thì ghi không bị kẹt" làm ta nghĩ đến một người đứng trong bóng tối và rút ra kết luận. Với cái bảng thì chúng như nhau, với người đọc thì không. Vì thế biết cả hai câu mới có lợi. Ngoài ra, một chiếc hòm gỗ sồi hay một thư ký nghiêm khắc sẽ không chịu cho đếm bằng ngón tay. Ở đây bốn dòng là đủ, vì chỉ có hai chuyện có thể thế này hoặc thế kia. Với ba chuyện thì có tám dòng, còn với mười chuyện thì có 1024 dòng.
+**Người có hai định luật mang tên mình.** Augustus De Morgan sinh năm 1806 ở Madura, Ấn Độ, và mất thị lực mắt phải ít lâu sau khi ra đời. Ông là giáo sư toán đầu tiên của trường University College ở London. Ông thích những chuyện lạ về con số. Năm 1864 ông ghi lại rằng mình đã được $x$ tuổi vào năm $x^2$. Ở đây $x$ là 43, vì $43^2=1849$, và $1849-43=1806$. Ngày nay hai định luật về "không", "và", "hoặc" mang tên ông.
 
-## Trên bến tàu
-
-Lúc ấy là bảy giờ hai mươi. Giọng nói kia đã nói xong ba tiếng, còn bác Dovenn đã quay về và treo mũ lên. Trên dải băng mũ thò ra một mẩu giấy, và có thể thấy trên đó có ba dòng, có đánh số. "Danh sách đi chợ," Oliver nói. Bác Dovenn nhét nó vào sâu hơn, và không rõ là bác có nghe thấy hay không.
-
-Alice đang viết lên trang trống đầu tiên, chữ thật to. "Cho hai anh em mình," cô nói. "Để khỏi bị lần nữa."
-
-::: verse
-| Đảo thôi, câu dễ sai rồi,
-| Thêm hai chữ *không*, than ôi, cũng lầm.
-| Làm cả hai, khẽ đọc thầm:
-| Câu xưa lại hiện, chẳng nhầm đêm nao.
-:::
-
-Bên ngoài, sương mù dâng lên trên đường ray, và các con đường lần lượt biến mất. Trong chút ánh sáng cuối cùng, có người đang đi ngược con đường bên trái, chân đi ủng cao su, mình mặc áo khoác xanh lá, tay khoác một cái giỏ. Trong giỏ đầy những chiếc tất ướt.
-
-"Cô ấy mang chỗ tất ấy đi đâu thế ạ?" Alice hỏi.
-
-"Chắc là đi hong khô," bác Dovenn nói. "Trên lò của chúng ta hết chỗ rồi."
-
-"Nhưng hong *ở đâu* ạ?" Alice hỏi. Nhưng lúc ấy ngoài kia chỉ còn sương mù.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Cô Alice kia**
-
-Trong bữa tiệc trà điên rồ, Thỏ Tháng Ba bảo Alice rằng nghĩ sao thì phải nói vậy. Alice đáp rằng ít ra thì cô nói sao nghĩ vậy, và hai điều ấy là một. "Chẳng phải là một tí nào!" bác Thợ Mũ kêu lên. Nói thế thì "tôi thấy thứ tôi ăn" cũng là một với "tôi ăn thứ tôi thấy" hay sao? Bác Thợ Mũ có lý. Cô bé đã đảo ngược một câu, y như Oliver. Người viết ra cảnh này là giảng viên toán ở Oxford. Ông tên là Charles Dodgson, lấy bút danh Lewis Carroll, và về sau còn xuất bản cuốn *The Game of Logic*.
-
-*Nguồn: L. Carroll, Alice's Adventures in Wonderland, chương VII; "Charles Lutwidge Dodgson", MacTutor History of Mathematics.*
-:::
-
-::: card
-**Người ấy là ai? · Người mê những con số lạ**
-
-Augustus De Morgan sinh năm 1806 ở Madura, Ấn Độ, và ngay sau khi sinh ít lâu ông mất thị lực mắt phải. Năm 1828 ông trở thành giáo sư toán đầu tiên của trường đại học mới ở London. Ông từ chức hai lần, cả hai lần đều vì nguyên tắc. Hai luật về "không", "và", "hoặc" mang tên ông. Ông thích những chuyện lạ về con số, và tìm được một chuyện ngay trong đời mình: ông $x$ tuổi vào năm $x^2$. Đó là năm 1849, khi ông 43 tuổi. Những ai sinh năm 1980 cũng được tặng món quà ấy vào năm 2025.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Augustus De Morgan", MacTutor History of Mathematics.*
-:::
-
-::: links
-**Truyện sau:** 1.5, *Ba con đường tới chuyến tàu đêm*, trong đó Oliver tin chắc vào một sân ga, Alice tin chắc vào một sân ga khác, và đồng hồ điểm chín giờ.
-
-**Quay lại:** Trong truyện 1.3, *Tấm biển chỉ đường không nói dối*, lần đầu tiên có người hỏi vào ngày nào thì một tấm biển nói dối.
-
-**Bưu thiếp từ ga S16** (Hình học Euclid): *"Oliver thân mến, ở đây có một tấm biển đọc ngược vẫn đúng: góc vuông, và hai hình vuông trên hai cạnh ngắn vừa lấp đầy hình vuông lớn. Phải chứng minh riêng từng chiều. Họ gửi hai hóa đơn. Edmund & Sons, chi nhánh Khu vườn của người đo đất."*
-
-**Trong Math3 Handbook:** F1, mục 1.4, định nghĩa `def:logical-equivalence`, các mệnh đề `prop:contrapositive`, `prop:implication-as-or` và `prop:de-morgan-logic`, và chỗ dễ nhầm `pit:stmt-four-implications`.
-:::
+*Nguồn: MacTutor History of Mathematics, "Augustus De Morgan".*

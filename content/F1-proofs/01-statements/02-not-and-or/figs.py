@@ -1,120 +1,251 @@
-"""The pictures of F1 1.2: tea with cake, the bell in four states, the two garden paths and the board in the middle."""
-from math import cos, pi, sin
+"""The pictures of tale 1.2. Run: uv run tools/tales.py figs F1/01-02"""
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import CUPS, READINGS
 
-from kit import BLUE, GREEN, INK, PAPER, RED, SKIN, SOFT, cat, line, person, save, text
-
-OAK, DARK, BRASS, WALL = '#6b4a32', '#4a3323', '#c9a13b', '#efe6d2'
-VERNAXA, EDMUND = ('officer', dict(h=112, coat='#3c7048', hair='#9a5a2e')), ('edmund', dict(coat='#a4552f', hair='#3d3128'))
-
-
-def dovenn(x, y, s=1.0, look=1, arm=-62):
-    """The toll keeper: tall and thin, a long grey coat, ink on the cuffs."""
-    a = arm*pi/180; ax, ay = 6+44*cos(a), -114-44*sin(a); cx, cy = 6+34*cos(a), -114-34*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'+''.join(f'<path d="M{d} -22 V-3 H{d+11}" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>' for d in (-6, 5))
-    g += '<path d="M-8 -118 L8 -118 L12 -20 L-13 -20 Z" fill="#85868d" stroke="#85868d" stroke-width="6" stroke-linejoin="round"/><path d="M3 -118 L4 -20" stroke="#5f6068" stroke-width="1.5"/>'
-    g += ''.join(f'<circle cx="8" cy="{y0}" r="1.8" fill="{INK}"/>' for y0 in (-100, -84, -68))
-    g += f'<path d="M6 -114 L{ax:.1f} {ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><path d="M6 -114 L{cx:.1f} {cy:.1f}" stroke="#74757d" stroke-width="8" stroke-linecap="round"/><path d="M{cx:.1f} {cy:.1f} L{ax:.1f} {ay:.1f}" stroke="#2b3a67" stroke-width="8"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-139" rx="13" ry="17" fill="{SKIN}"/><path d="M12 -141 L20 -134 L12 -132 Z" fill="{SKIN}"/><path d="M-13 -136 C-18 -156 0 -162 13 -152 C4 -152 -6 -150 -8 -138 Z" fill="#4d4540"/>'
-    return g+f'<circle cx="5" cy="-142" r="1.7" fill="{INK}"/><circle cx="11" cy="-142" r="1.7" fill="{INK}"/><path d="M5 -128 h8" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-
-
-def scribble(x, y, w, c=INK, k=1.6):
-    """A line of writing that cannot be read."""
-    n = max(2, int(w/7)); return f'<path d="M{x:.1f} {y:.1f} '+' '.join(f'q{w/n/2:.1f} {-5 if i % 3 else -8} {w/n:.1f} 0' for i in range(n))+f'" fill="none" stroke="{c}" stroke-width="{k}" stroke-linecap="round"/>'
-
-
-def paper(x, y, s='', turn=0, w=62, h=34, c=PAPER):
-    inner = text(0, 6, s, 17) if s else scribble(-w/2+8, -3, w-16)+scribble(-w/2+8, 9, w-24)
-    return f'<g transform="translate({x} {y}) rotate({turn})"><rect x="{-w/2}" y="{-h/2}" width="{w}" height="{h}" fill="{c}" stroke="{INK}" stroke-width="1.2"/>{inner}</g>'
-
-
-def fog(*bands): return ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#f6f6f2" opacity="{o}"/>' for x, y, rx, ry, o in bands)
+TEXT = {
+    "en": dict(
+        titles=["The waiting room with the tea trolley, the door and the board above it", "The wires: two side by side, one with two gaps, and one that works the wrong way round, in its two cases",
+                "Two, four and eight cases", "Four cups of tea and three ways to read the label", "Level scales, and the numbers that are not greater than b",
+                "The map of tale 1.2"],
+        card=["This guest", "has taken", "tea or cake."], tea="tea", cake="cake", door="to the platforms",
+        wires=['"or"', '"and"', '"not"'], when=["one lamp is enough", "both lamps must burn", "dark lamp: it rings", "burning lamp: silent"],
+        lamps=["1 lamp", "2 lamps", "3 lamps"], t="T", f="F", cases="cases", label="not milk and lemon", milk="milk", lemon="lemon", plain="plain",
+        read=["not both", "no milk, and lemon", "neither"], a="Alice", o="Oliver", less="less than b", equal="equal", greater="greater than b", ng="not greater than b",
+        parts="two statements p, q", boxes=["p and q", "p or q", "not p"], need=["both lamps", "at least one lamp", "turns the value"],
+        table="truth table: all the cases", made=["not (p and q)|not both", "(not p) and (not q)|neither", "(p or q) and not (p and q)|one of the two, not both"]),
+    "vi": dict(
+        titles=["Phòng đợi với xe đẩy trà, cánh cửa và tấm bảng phía trên", "Các kiểu mắc dây: hai dây song song, một dây có hai chỗ hở, và một dây làm ngược trong cả hai trường hợp",
+                "Hai, bốn và tám trường hợp", "Bốn tách trà và ba cách đọc mẩu giấy", "Chiếc cân thăng bằng, và những số không lớn hơn b",
+                "Bản đồ của chuyện 1.2"],
+        card=["Vị khách này", "đã dùng", "trà hoặc bánh."], tea="trà", cake="bánh", door="ra sân ga",
+        wires=['"hoặc"', '"và"', '"không"'], when=["một đèn sáng là đủ", "cả hai đèn phải sáng", "đèn tắt: chuông reo", "đèn sáng: chuông im"],
+        lamps=["1 đèn", "2 đèn", "3 đèn"], t="Đ", f="S", cases="trường hợp", label="không cho sữa và chanh", milk="sữa", lemon="chanh", plain="trà suông",
+        read=["không phải cả hai", "không sữa, và có chanh", "không thứ nào cả"], a="Alice", o="Oliver", less="nhỏ hơn b", equal="bằng nhau", greater="lớn hơn b", ng="không lớn hơn b",
+        parts="hai mệnh đề p, q", boxes=["p và q", "p hoặc q", "không p"], need=["cả hai đèn", "ít nhất một đèn", "lật giá trị"],
+        table="bảng chân trị: đủ mọi trường hợp", made=["không (p và q)|không phải cả hai", "(không p) và (không q)|không thứ nào cả", "(p hoặc q) và không (p và q)|một trong hai, không phải cả hai"]),
+}
+WOOD, DARK, GREEN, GOLD = "#c9a36b", "#8a6236", "#2f6b4a", "#ffd34d"
 
 
-def bulb(x, y, on, r=15, no=False):
-    """A lamp on the board, with a small NOT in front of it or without."""
-    b = f'<circle cx="{x}" cy="{y}" r="{r*2.1}" fill="#ffd95e" opacity=".35"/>' if on else ''
-    b += f'<circle cx="{x}" cy="{y}" r="{r}" fill="{"#ffe27a" if on else "#8c8f93"}" stroke="{INK}" stroke-width="1.8"/><rect x="{x-r*.45}" y="{y+r*.85}" width="{r*.9}" height="{r*.55}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2"/>'
-    return b+(f'<path d="M{x-r*1.3} {y-r*.35} H{x+r*1.3} V{y+r*.35}" fill="none" stroke="{RED}" stroke-width="5"/>' if no else '')
+def guard(x, y, s=1.0, look=1, arm=None):
+    """Vernaxa: short, with a long green coat, a cap and a whistle on a string."""
+    top = y - 112 * s
+    return person(("officer", dict(h=112, coat=GREEN, hair="#5a3a22")), x, y, s, look, arm) + (
+        f'<path d="M{x - 5 * look} {top + 34 * s} L{x + 3 * look} {top + 58 * s} L{x + 9 * look} {top + 35 * s}" fill="none" stroke="#fff" stroke-width="1.5"/>'
+        f'<circle cx="{x + 3 * look}" cy="{top + 60 * s}" r="4" fill="#e3b23c"/>')
 
 
-def bell(x, y, s=1.0, ring=False):
-    b = f'<g transform="translate({x} {y}) scale({s})"><path d="M-20 10 C-14 4 -15 -20 0 -22 C15 -20 14 4 20 10 Z" fill="{BRASS}" stroke="{INK}" stroke-width="1.8"/><circle cx="0" cy="14" r="5" fill="{DARK}"/><circle cx="0" cy="-24" r="3.5" fill="{BRASS}" stroke="{INK}"/>'
-    if ring: b += f'<g fill="none" stroke="{RED}" stroke-width="3" stroke-linecap="round"><path d="M-27 -20 Q-36 -6 -29 8 M-37 -26 Q-50 -6 -39 14 M27 -20 Q36 -6 29 8 M37 -26 Q50 -6 39 14"/></g>'
-    return b+'</g>'
+def lamp(s, x, y, on, r=11):
+    s.dot(x, y, GOLD if on else "#6d6d6d", r)
+    s.ring(x, y, r, r, INK, 1.5, dash="")
+    if on:
+        for dx, dy in ((-1, -1), (0, -1.35), (1, -1)):
+            s.line(x + dx * (r + 2), y + dy * (r + 2), x + dx * (r + 8), y + dy * (r + 8), "#d39b00", 2)
 
 
-def cup(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><ellipse cx="0" cy="2" rx="19" ry="4" fill="#fff" stroke="{INK}" stroke-width="1.2"/><path d="M-12 -14 H12 Q11 0 5 1 H-5 Q-11 0 -12 -14 Z" fill="#fff" stroke="{INK}" stroke-width="1.4"/><path d="M12 -11 q8 0 5 6 q-2 3 -7 3" fill="none" stroke="{INK}" stroke-width="1.4"/><ellipse cx="0" cy="-14" rx="12" ry="2.6" fill="#a5642d"/></g>'
+def bell(s, x, y, on=True):
+    s.path(f"M{x - 15} {y + 8}c3-4 4-8 4-14a11 11 0 0 1 22 0c0 6 1 10 4 14z", "#e3b23c" if on else "#ddd", INK, 1.5)
+    s.dot(x, y + 11, INK, 3)
+    if on:
+        for k in (-1, 1):
+            s.path(f"M{x + 20 * k} {y - 8}q{6 * k} 8 0 16", stroke=INK, width=1.5)
 
 
-def slice_(x, y, s=1.0):
-    g = f'<g transform="translate({x} {y}) scale({s})"><ellipse cx="0" cy="3" rx="27" ry="5" fill="#fff" stroke="{INK}" stroke-width="1.2"/><path d="M-20 0 V-17 L18 -21 V0 Z" fill="#c98a4b" stroke="{INK}" stroke-width="1.4"/><path d="M-20 -17 L18 -21 V-26 L-20 -22 Z" fill="#fffdf7" stroke="{INK}" stroke-width="1.2"/>'
-    return g+''.join(f'<circle cx="{a}" cy="{b}" r="2.6" fill="#5b2d4a"/>' for a, b in ((-13, -7), (-3, -12), (4, -5), (12, -13)))+'</g>'
+def cup(s, x, y, milk, lemon):
+    s.path(f"M{x - 24} {y}h48c0 22-8 32-24 32s-24-10-24-32z", "#fff", INK, 1.8)
+    s.path(f"M{x + 24} {y + 5}c14-2 14 16-3 16", stroke=INK, width=1.8)
+    s.add(f'<ellipse cx="{x}" cy="{y}" rx="24" ry="7" fill="{"#e8d3b4" if milk else "#a8652a"}" stroke="{INK}" stroke-width="1.8"/>')
+    if lemon:
+        s.dot(x + 12, y - 5, "#ffe14d", 10)
+        s.ring(x + 12, y - 5, 10, 10, "#b39700", 1.5, dash="")
+        for a, b in ((-8, 0), (8, 0), (0, -8), (0, 8)):
+            s.line(x + 12, y - 5, x + 12 + a, y - 5 + b, "#b39700", 1)
+    if milk:
+        s.path(f"M{x - 16} {y}q5-5 9 0t9 0", stroke="#fff", width=3)
 
 
-# ---- 1: four o'clock
-b = [f'<rect width="760" height="400" fill="{WALL}"/><rect y="340" width="760" height="60" fill="#b99b72"/>', *(line(x, 340, x-30, 400, '#a3855e', 1.6) for x in range(40, 800, 80)), line(0, 340, 760, 340, '#8f7450', 3)]
-b += [f'<rect x="60" y="50" width="120" height="120" fill="#dfe2de" stroke="{OAK}" stroke-width="8"/>', line(120, 50, 120, 170, OAK, 5), line(60, 110, 180, 110, OAK, 5), cat(148, 172, .9)]
-b += [f'<rect x="300" y="42" width="190" height="66" rx="4" fill="#23211f" stroke="{OAK}" stroke-width="6"/>', text(326, 85, '4', 30, '#f3efe4'), scribble(350, 68, 118, '#f3efe4', 2.6), scribble(350, 92, 94, '#f3efe4', 2.6)]
-b += ['<path d="M20 362 V214 Q20 196 40 196 H104 Q124 196 124 214 V362 Z" fill="#8a4b52" stroke="#5f3138" stroke-width="2"/>', f'<g transform="rotate(-9 74 360)">{person("abel", 72, 372, 1.0, 1, -75)}</g>', '<path d="M12 300 H52 V366 H12 Z M100 300 H138 V366 H100 Z" fill="#9c5860" stroke="#5f3138" stroke-width="2"/><path d="M36 318 h78 v26 h-78 Z" fill="#9c5860" stroke="#5f3138" stroke-width="2"/>']
-b += [person('alice', 262, 358, 1.35, 1, -30), person('oliver', 424, 360, 1.3, 1, 8)]
-b += [f'<path d="M190 268 H540 L560 290 H172 Z" fill="#a9794c" stroke="{INK}" stroke-width="1.8"/><rect x="172" y="290" width="388" height="12" fill="#8a6242" stroke="{INK}" stroke-width="1.6"/>', *(f'<rect x="{x}" y="302" width="14" height="82" fill="#8a6242" stroke="{INK}" stroke-width="1.4"/>' for x in (190, 528))]
-b += [cup(312, 280, 1.15), cup(414, 280, 1.15), slice_(468, 281, 1.1)]
-b += [f'<g transform="translate(504 272) rotate(3)"><path d="M0 0 H34 L42 24 V112 q-8 7 -18 0 t-18 0 V24 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>'+''.join(scribble(11, y, 24, '#5a5148', 1.5) for y in range(34, 104, 13))+'</g>']
-b += [person(VERNAXA, 664, 384, 1.6, -1, 0), f'<path d="M548 254 H646 L640 262 H554 Z" fill="#9aa1a6" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<ellipse cx="592" cy="252" rx="34" ry="6" fill="#fff" stroke="{INK}" stroke-width="1.2"/><path d="M566 250 V226 A26 7 0 0 1 618 226 V250 A26 6 0 0 1 566 250 Z" fill="#c98a4b" stroke="{INK}" stroke-width="1.4"/><ellipse cx="592" cy="226" rx="26" ry="7" fill="#fffdf7" stroke="{INK}" stroke-width="1.2"/>', *(f'<circle cx="{x}" cy="{y}" r="2.8" fill="#5b2d4a"/>' for x, y in ((574, 242), (586, 248), (598, 240), (609, 246)))]
-save('1-tray.svg', 760, 400, b, 'Tea in the toll house. Alice sits behind a cup, Oliver behind a cup and a slice of plum cake, and beside his plate a long bill hangs over the edge of the table. The guard holds a tray with the cake, the professor sleeps in his chair, and the cat sits at the window')
+def room(t, num):
+    s, g = Sheet(700, 316), 272
+    s.line(0, g, 700, g, GREY, 2)
+    s.rect(30, 178, 178, 10, WOOD, INK, 1.5, r=2)
+    s.rect(40, 226, 158, 8, WOOD, INK, 1.5, r=2)
+    for x in (46, 192):
+        s.line(x, 188, x, 256, INK, 3)
+        s.dot(x, 262, INK, 9)
+        s.dot(x, 262, "#ddd", 4)
+    s.path("M52 178c-8-26 2-42 22-42s30 16 22 42z", "#5b88b5", INK, 1.5)
+    s.path("M52 158l-16-14M97 148c16-4 16 20 0 20", stroke=INK, width=3)
+    s.dot(74, 133, INK, 3.5)
+    s.rect(124, 154, 66, 24, "#f0c58c", INK, 1.5, r=4)
+    s.path("M124 160q8 10 16 0t16 0t17 0t17 0v-8h-66z", "#fff", INK, 1.2)
+    s.dot(157, 148, "#c0392b", 5)
+    s.add(guard(246, g, look=-1, arm=5), person("alice", 312, g, look=1), person("abel", 372, g, s=.95, look=1), person("oliver", 440, g, look=1, arm=5))
+    s.line(447, 197, 470, 220, "#fff", 11)
+    s.line(447, 197, 470, 220, "#2f6f8f", 8)
+    s.dot(471, 221, "#f0cba8", 4.6)
+    s.poly([(462, 215), (486, 215), (486, 204), (464, 208)], "#f0c58c", INK, 1.2)
+    s.dot(478, 201, "#c0392b", 2.8)
+    s.path("M474 180h20c0 9-3 13-10 13s-10-4-10-13z", "#fff", INK, 1.4)
+    s.path("M494 182c7-1 7 7-1 7", stroke=INK, width=1.4)
+    s.rect(530, 118, 116, 154, "#7d5a3a", INK, 2)
+    s.dot(542, 206, "#e3b23c", 4)
+    s.rect(536, 130, 104, 62, "#fff", INK, 1.2, r=2)
+    for i, words in enumerate(t["card"]):
+        s.text(588, 148 + i * 18, words, size=14)
+    s.rect(500, 14, 176, 78, WOOD, INK, 2, r=6)
+    lamp(s, 530, 44, True)
+    lamp(s, 646, 44, True)
+    s.text(530, 82, t["tea"], size=15)
+    s.text(646, 82, t["cake"], size=15)
+    bell(s, 588, 50)
+    s.text(588, 296, t["door"], size=15)
+    s.add(cat(505, g, .8))
+    return s
 
-# ---- 2: the bell in all four states
-b = [f'<rect width="760" height="320" fill="{WALL}"/><rect y="270" width="760" height="50" fill="#cbb48c"/>', line(0, 270, 760, 270, '#a08a62', 2)]
-for i, (l, r) in enumerate(((0, 0), (1, 0), (0, 1), (1, 1))):
-    x = 148+i*134
-    b += [f'<rect x="{x-56}" y="118" width="112" height="140" rx="8" fill="{OAK}" stroke="{INK}" stroke-width="2"/><rect x="{x-47}" y="127" width="94" height="122" rx="4" fill="#8a6242"/>', bulb(x-25, 164, l), bulb(x+25, 164, r)]
-    b += [f'<rect x="{x-24}" y="203" width="48" height="26" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>', scribble(x-17, 219, 34), line(x, 194, x, 203, INK, 2), line(x, 118, x, 104, INK, 3), bell(x, 86, 1.0, i in (1, 2))]
-    if i == 3: b += [text(x, 46, '?', 34, RED)]
-b += [dovenn(40, 304, 1.28, 1, -50), person(EDMUND, 706, 304, 1.22, -1, 46)]
-save('2-four.svg', 760, 320, b, 'Four boards in a row, each with two lamps and a bell. With both lamps out the bell is silent. With only the left lamp and with only the right lamp it rings. On the last board both lamps burn, and there is a question mark over the bell')
+
+def gap(s, x, y, on, closed=None):
+    """A gap in the wire of 44 px, with its lamp above. A burning lamp closes it, if nothing else is said."""
+    closed = on if closed is None else closed
+    s.dot(x, y, INK, 4)
+    s.dot(x + 44, y, INK, 4)
+    if closed:
+        s.line(x, y, x + 44, y, BLUE, 4)
+    else:
+        s.line(x, y, x + 36, y - 20, INK, 3)
+    lamp(s, x + 22, y - 32, on, 9)
 
 
-# ---- 3: the garden paths behind the board
-def gate(x, y, wide=False):
-    """A garden gate across a path that runs from left to right. wide means that it stands open."""
-    b = ''.join(f'<rect x="{x-5}" y="{y+d-10}" width="10" height="18" fill="#fffdf7" stroke="{INK}" stroke-width="1.4"/>' for d in (-24, 28))
-    if wide: return b+f'<path d="M{x} {y+20} L{x+36} {y+30} M{x+4} {y+13} L{x+38} {y+23} M{x+12} {y+10} V{y+28} M{x+24} {y+14} V{y+31}" stroke="#fffdf7" stroke-width="4"/><path d="M{x} {y+24} L{x+38} {y+34}" stroke="{INK}" stroke-width="1"/>'
-    return b+f'<path d="M{x-4} {y-18} V{y+20} M{x+5} {y-18} V{y+20}" stroke="{INK}" stroke-width="6"/><path d="M{x-4} {y-18} V{y+20} M{x+5} {y-18} V{y+20} M{x-8} {y-10} H{x+9} M{x-8} {y+2} H{x+9} M{x-8} {y+13} H{x+9}" stroke="#fffdf7" stroke-width="3.6"/>'
+def wires(t, num):
+    s = Sheet(700, 452)
+    for i, (word, when) in enumerate(zip([*t["wires"], ""], t["when"], strict=True)):
+        y = (84, 212, 330, 416)[i]
+        if word:
+            s.text(20, y + (49 if i == 2 else 6), word, at="start", bold=True, size=18)
+        s.line(104, y, 150, y, BLUE, 4)
+        s.text(560, y + 6, when, size=15)
+        if i == 0:
+            for dy, on in ((-24, True), (36, False)):
+                s.path(f"M150 {y}V{y + dy}H220", stroke=BLUE if on else GREY, width=4)
+                gap(s, 220, y + dy, on)
+                s.path(f"M264 {y + dy}H340V{y}", stroke=BLUE if on else GREY, width=4)
+            s.line(340, y, 410, y, BLUE, 4)
+            bell(s, 430, y)
+        elif i == 1:
+            s.line(150, y, 180, y, BLUE, 4)
+            gap(s, 180, y, True)
+            s.line(224, y, 276, y, BLUE, 4)
+            gap(s, 276, y, False)
+            s.line(320, y, 410, y, GREY, 4)
+            bell(s, 430, y, False)
+        else:
+            s.line(150, y, 220, y, BLUE, 4)
+            gap(s, 220, y, i == 3, closed=i == 2)
+            s.line(264, y, 410, y, BLUE if i == 2 else GREY, 4)
+            bell(s, 430, y, i == 2)
+        if i < 2:
+            s.line(20, (148, 260)[i], 680, (148, 260)[i], "#ddd", 1.5)
+    return s
 
 
-def bush(x, y, r=16): return ''.join(f'<circle cx="{x+dx*r}" cy="{y+dy*r}" r="{r*k}" fill="{c}"/>' for dx, dy, k, c in ((-.8, .2, .8, '#6d9a62'), (.8, .2, .8, '#6d9a62'), (0, -.3, 1, '#7faa72')))
+def tree(t, num):
+    s = Sheet(700, 270)
+    for n in (1, 2, 3):
+        y, k = 20 + (n - 1) * 84, 2**n
+        s.text(16, y + 24, t["lamps"][n - 1], at="start", bold=True, size=15)
+        s.text(684, y + 24, f"{k}", at="end", bold=True, size=20)
+        for i in range(k):
+            x = 90 + (i + .5) * 540 / k
+            word = "".join(t["f"] if i >> (n - 1 - j) & 1 else t["t"] for j in range(n))
+            w = 26 + 14 * n
+            s.rect(x - w / 2, y, w, 36, BLUE if word[-1] == t["t"] else "#fff", INK, 1.5, r=5, opacity=.25 if word[-1] == t["t"] else None)
+            s.text(x, y + 24, " ".join(word), bold=True, size=17)
+            if n < 3:
+                for d in (-1, 1):
+                    s.line(x, y + 38, x + d * 540 / k / 4, y + 82, GREY, 2)
+    s.text(684, 250, t["cases"], at="end", size=15)
+    return s
 
 
-PATH = 'fill="none" stroke="#e6d3a5" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"'
-b = [f'<rect width="760" height="440" fill="{DARK}"/><rect x="14" y="14" width="732" height="186" rx="6" fill="#a9c79c"/><rect x="14" y="214" width="732" height="212" rx="6" fill="#a9c79c"/>']
-b += [bush(x, y, r) for x, y, r in ((60, 50, 17), (180, 44, 14), (330, 48, 18), (560, 46, 15), (640, 168, 14), (250, 176, 15), (430, 172, 17), (60, 250, 15), (668, 250, 17), (356, 322, 20), (420, 326, 14), (60, 398, 16), (590, 406, 14))]
-b += [f'<path d="M100 112 H650" {PATH}/>', gate(270, 112, True), gate(470, 112), bell(690, 110, 1.3), person('oliver', 104, 124, .62, 1, 10)]
-b += [f'<path d="M100 320 H180 L240 262 H500 L560 320 H650 M180 320 L240 382 H500 L560 320" {PATH}/>', gate(370, 262), gate(370, 382, True), bell(690, 318, 1.3, True), person('oliver', 104, 332, .62, 1, 10), cat(500, 392, .55)]
-b += [f'<path d="M300 118 H452" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><path d="M126 118 H262" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>', f'<path d="M126 326 H182 L240 388 H500 L562 326 H650" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>']
-save('3-paths.svg', 760, 440, b, 'Two gardens. In the upper one a single path leads through two gates to a bell. The first gate is open and the second one is shut, so the footprints end there. In the lower one the path divides, with one gate in each half. The upper gate is shut, the lower one is open, and the footprints reach the bell, which rings')
+def cups(t, num):
+    s = Sheet(700, 330)
+    s.rect(12, 34, 184, 34, "#fff", INK, 1.5, r=3)
+    s.text(104, 56, t["label"], italic=True, size=15)
+    names = [f'{t["milk"]} + {t["lemon"]}', t["milk"], t["lemon"], t["plain"]]
+    for i, ((milk, lemon), name) in enumerate(zip(CUPS, names, strict=True)):
+        x = 262 + i * 118
+        cup(s, x, 58, milk, lemon)
+        s.text(x, 112, name, size=15)
+    for j, (values, words) in enumerate(zip(READINGS.values(), t["read"], strict=True)):
+        y = 134 + j * 64
+        s.rect(16, y, 668, 54, SAND, r=8)
+        s.text(30, y + 33, words, at="start", bold=True, size=15)
+        for i, ok in enumerate(values):
+            x = 262 + i * 118
+            if ok:
+                s.path(f"M{x - 13} {y + 27}l9 10l18-22", stroke=BLUE, width=5)
+            else:
+                s.path(f"M{x - 9} {y + 18}l18 18m0-18l-18 18", stroke=ORANGE, width=3)
+    return s
 
-# ---- 4: the board in the middle
-b = ['<defs><radialGradient id="l"><stop offset="0" stop-color="#ffd97a" stop-opacity=".62"/><stop offset="1" stop-color="#ffd97a" stop-opacity="0"/></radialGradient></defs>', '<rect width="760" height="420" fill="#2a3450"/>']
-b += [f'<circle cx="{x}" cy="{y}" r="1.5" fill="#fff" opacity=".85"/>' for x, y in ((90, 50), (612, 40), (700, 96))]
-b += ['<path d="M0 250 C110 190 210 224 300 196 C400 160 480 210 560 190 C640 170 700 190 760 180 V420 H0 Z" fill="#3b4763"/><path d="M0 330 C180 300 300 316 400 308 C540 298 660 314 760 304 V420 H0 Z" fill="#4b5a63"/>', '<path d="M250 420 C300 350 350 330 372 300 H400 C420 330 470 350 520 420 Z" fill="#b7ab8f"/>']
-b += [''.join(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#f6f6f2" opacity="{o}"/>' for x, y, rx, ry, o in ((90, 300, 170, 20, .16), (650, 290, 190, 24, .16), (380, 280, 160, 14, .12)))]
-b += ['<circle cx="258" cy="212" r="190" fill="url(#l)"/>']
-b += [f'<rect x="{x}" y="70" width="14" height="300" fill="#8a6242" stroke="{INK}" stroke-width="1.5"/>' for x in (276, 494)]
-b += [f'<rect x="250" y="78" width="284" height="116" rx="4" fill="#e8dcc0" stroke="{INK}" stroke-width="2.4"/>', scribble(270, 112, 110, '#5a4632', 2.8), scribble(394, 112, 74, '#5a4632', 2.8), text(500, 122, '2', 36, '#5a4632'), scribble(270, 146, 50, '#a03a2a', 3), scribble(334, 146, 90, '#5a4632', 2.8), scribble(270, 174, 116, '#5a4632', 2.8)]
-b += [f'<rect x="636" y="110" width="12" height="260" fill="#8a6242" stroke="{INK}" stroke-width="1.5"/>']
-for y, turn, side, wide in ((140, -12, 1, 74), (176, 14, -1, 66), (214, 9, 1, 66)):
-    b += [f'<g transform="translate(642 {y}) rotate({turn}) scale({side} 1)"><path d="M-12 -11 H{wide} L{wide+16} 0 L{wide} 11 H-12 Z" fill="#dccba6" stroke="{INK}" stroke-width="1.5"/>{scribble(6, 3, wide-14, "#5a4632", 1.8)}<path d="M{wide+24} 9 q3 -9 0 -18 M{wide+33} 6 q2 -6 0 -12" fill="none" stroke="#dfe6f5" stroke-width="2.4" stroke-linecap="round" opacity=".8"/></g>']
-b += [person('oliver', 214, 398, 1.35, 1, 48), person('alice', 330, 404, 1.3, 1, -18), f'<path d="M370 316 l28 -7 v20 l-28 7 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>', person('abel', 446, 400, 1.12, -1, -40), person(VERNAXA, 548, 402, 1.32, -1, -60), cat(110, 404, .95)]
-b += [f'<g transform="translate(255 262)"><path d="M-9 0 C-9 -18 9 -18 9 0" fill="none" stroke="{BRASS}" stroke-width="2.4"/><rect x="-11" y="0" width="22" height="28" rx="3" fill="#ffe08a" stroke="{BRASS}" stroke-width="3"/><path d="M0 22 q-5 -7 0 -15 q5 8 0 15" fill="#e58a2b"/></g>']
-save('4-middle.svg', 760, 420, b, 'Night at the crossroads. Oliver holds a lantern up to a large board on two posts, and in the writing on it one can see a 2. Alice writes in her notebook, the professor and the guard look up. On a post beside them the wind turns three smaller signs')
 
-# ---- the still of the play
-b = [f'<rect width="620" height="330" fill="{WALL}"/><rect y="292" width="620" height="38" fill="#cbb48c"/>', f'<rect x="150" y="84" width="320" height="140" rx="10" fill="{OAK}" stroke="{INK}" stroke-width="2"/><rect x="162" y="96" width="296" height="116" rx="5" fill="#8a6242"/>']
-b += [bulb(216, 146, True, 24), bulb(404, 146, False, 24, True), f'<rect x="268" y="130" width="84" height="44" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', text(310, 163, '?', 30, RED), line(310, 96, 310, 130, INK, 2.4), line(310, 84, 310, 66, INK, 4), bell(310, 44, 1.25, True)]
-for i, (l, r) in enumerate(((0, 0), (1, 0), (0, 1), (1, 1))):
-    x = 190+i*80; b += [f'<rect x="{x-32}" y="240" width="64" height="42" rx="5" fill="{SOFT}" stroke="{INK}" stroke-width="1.3"/>', bulb(x-15, 254, l, 7), bulb(x+15, 254, r, 7), f'<circle cx="{x}" cy="274" r="4.5" fill="{GREEN if i in (1, 2) else "#fff"}" stroke="{INK}"/>']
-b += [person(EDMUND, 66, 318, 1.2, 1, 24), dovenn(556, 320, 1.2, -1, -40)]
-save('play-still.svg', 620, 330, b, 'The board with two lamps, a card with a question mark between them and a bell on top. Under it the four states of the lamps. Edmund stands on the left, the toll keeper on the right')
+def scales(t, num):
+    s = Sheet(700, 350)
+    s.poly([(350, 60), (330, 196), (370, 196)], WOOD, INK, 1.5)
+    s.line(180, 62, 520, 62, INK, 6)
+    s.dot(350, 62, "#e3b23c", 8)
+    for x, colour, name in ((200, "#a8492e", t["o"]), (500, "#5b88b5", t["a"])):
+        s.line(x, 62, x - 56, 158, GREY, 2)
+        s.line(x, 62, x + 56, 158, GREY, 2)
+        s.rect(x - 64, 156, 128, 8, "#999", INK, 1.5, r=3)
+        s.rect(x - 38, 112, 76, 44, colour, INK, 1.5, r=5)
+        s.path(f"M{x - 12} 112v-9h24v9", stroke=INK, width=3)
+        s.text(x, 139, name, "#fff", bold=True, size=15)
+        s.text(x, 186, "a" if x < 350 else "b", italic=True, size=18)
+    s.line(290, 197, 410, 197, INK, 3)
+    y = 268
+    s.line(30, y, 350, y, BLUE, 7)
+    s.arrow(362, y, 672, y, ORANGE, 3, dash="7 5")
+    s.dot(350, y, BLUE, 9)
+    s.text(350, y + 30, "b", italic=True, size=18)
+    s.text(190, y + 30, t["less"], size=15)
+    s.text(516, y + 30, t["greater"], size=15)
+    s.text(350, y - 18, t["equal"], size=15)
+    s.path(f"M34 {y + 44}v8h324v-8", stroke=BLUE, width=2.5)
+    s.text(196, y + 72, t["ng"], bold=True)
+    return s
+
+
+def lines(s, x, y, words, **how):
+    for i, part in enumerate(words.split("|")):
+        s.text(x, y + i * 20, part, **({"size": 15} | how | ({"bold": True} if i == 0 else {})))
+
+
+def road(t, num):
+    s = Sheet(700, 416)
+    s.rect(240, 12, 220, 40, SAND, INK, 1.5, r=9)
+    s.text(350, 38, t["parts"], bold=True)
+    at = (120, 350, 580)
+    for x, words, need in zip(at, t["boxes"], t["need"], strict=True):
+        s.arrow(350, 54, x, 90, INK, 2)
+        s.rect(x - 95, 94, 190, 62, BLUE, INK, 1.5, r=9, opacity=.18)
+        s.text(x, 119, words, bold=True)
+        s.text(x, 142, need, size=15)
+        s.arrow(x, 158, x, 188, INK, 2)
+    s.rect(24, 192, 652, 40, SAND, INK, 1.5, r=9)
+    s.text(350, 218, t["table"], bold=True)
+    for (x, w, y), words in zip(((160, 290, 268), (540, 290, 268), (350, 400, 346)), t["made"], strict=True):
+        s.arrow(x, 234, x, y - 4, INK, 2)
+        s.rect(x - w / 2, y, w, 58, "#fff", ORANGE, 2, r=9)
+        lines(s, x, y + 24, words)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (room, wires, tree, cups, scales, road)
+    for n, (picture, title) in enumerate(zip(pictures, t["titles"], strict=True), 1):
+        picture(t, num).save(f"{n:02d}", lang, title)
+
+
+if __name__ == "__main__":
+    both(draw, TEXT)
