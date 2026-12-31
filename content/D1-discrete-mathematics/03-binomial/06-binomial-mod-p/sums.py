@@ -48,4 +48,7 @@ if __name__ == '__main__':
     assert digits(47, 5) == [2, 4, 1] and digits(12, 5) == [2, 2] and comb(47, 12) == 52251400851 and lucas(47, 12, 5) == 1
     assert len(str(comb(100, 37))) == 28 and len(str(comb(31, 15))) == 9
     assert len(THREE) == 6 ** 3 == 216 and 3 ** 10 == 59049 and 1024 * 1025 // 2 == 524800
+    assert parts(11) == [8, 2, 1] and [k for k in range(12) if comb(11, k) % 2] == [0, 1, 2, 3, 8, 9, 10, 11]
+    three = [[comb(n, k) % 3 for k in range(n + 1)] for n in range(9)]
+    assert three[3] == [1, 0, 0, 1] and three[5] == [1, 2, 1, 1, 2, 1] and three[6] == [1, 0, 0, 2, 0, 0, 1] and sum(map(bool, sum(three, []))) == 36
     print('ok')

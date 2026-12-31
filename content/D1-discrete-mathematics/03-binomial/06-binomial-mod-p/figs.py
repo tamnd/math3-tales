@@ -1,25 +1,21 @@
-"""The pictures of tale 3.6: white and dark stones, two copies, 32 steps, two doublings, remainders modulo 3, the road."""
+"""The pictures of tale 3.6: white and dark stones, two copies, 32 steps, two doublings, remainders modulo 3, the parts of 11."""
 from math import comb
 
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import ODD, THREE
+from sums import ODD, THREE, parts
 
 DARK, NIGHT = '#8d99ab', '#26384f'
 TEXT = {
     'en': dict(
         titles=['The first eight steps with white odd stones and dark even stones', 'Steps 4 to 7 as two copies of steps 0 to 3', 'The 243 odd stones of the top 32 steps',
-                'Two doublings for step 10', 'The top 27 steps modulo 3', 'The road: from a tin of paint to one stone'],
-        step='step', top='steps 0 to 3', left='copy', right='copy', even='only even', eight='part 8', two='part 2', here='left: stay', there='right: on by', places='places', one='remainder 1', twos='remainder 2',
-        none='empty: divisible by 3',
-        road=[('Only odd or even', 'no numbers needed'), ('Two copies', 'below each doubling'), ('243 stones', '3 · 3 · 3 · 3 · 3'), ('Parts', '10 = 8 + 2, four stones'),
-              ('Primes', 'step 7 is empty inside')]),
+                'Two doublings for step 10', 'The top 27 steps modulo 3', 'The twelve numbers of step 11 and the sums under its eight odd stones'],
+        step='step', top='steps 0 to 3', left='copy', right='copy', even='only even', eight='with 8?', two='with 2?', places='places', one='remainder 1', twos='remainder 2',
+        none='empty: divisible by 3'),
     'vi': dict(
         titles=['Tám bậc đầu tiên, viên lẻ sơn trắng, viên chẵn để tối', 'Các bậc từ 4 đến 7 là hai bản sao của các bậc từ 0 đến 3', 'Hai trăm bốn mươi ba viên đá lẻ của 32 bậc trên cùng',
-                'Hai lần nhân đôi cho bậc 10', 'Hai mươi bảy bậc trên cùng theo mô-đun 3', 'Con đường: từ một hộp sơn đến một viên đá'],
-        step='bậc', top='bậc 0 đến bậc 3', left='bản sao', right='bản sao', even='toàn số chẵn', eight='phần 8', two='phần 2', here='trái: giữ nguyên', there='phải: thêm', places='vị trí', one='dư 1', twos='dư 2',
-        none='ô trống: chia hết cho 3',
-        road=[('Chỉ cần chẵn lẻ', 'không cần con số'), ('Hai bản sao', 'mỗi lần cao gấp đôi'), ('243 viên đá', '3 · 3 · 3 · 3 · 3'), ('Các phần', '10 = 8 + 2, bốn viên'),
-              ('Số nguyên tố', 'bậc 7 trống ở giữa')]),
+                'Hai lần nhân đôi cho bậc 10', 'Hai mươi bảy bậc trên cùng theo mô-đun 3', 'Mười hai số của bậc 11 và các tổng bên dưới tám viên lẻ'],
+        step='bậc', top='bậc 0 đến bậc 3', left='bản sao', right='bản sao', even='toàn số chẵn', eight='thêm 8?', two='thêm 2?', places='vị trí', one='dư 1', twos='dư 2',
+        none='ô trống: chia hết cho 3'),
 }
 
 
@@ -109,14 +105,21 @@ def three(t, num):
     return s
 
 
-def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+def eleven(t, num):
+    s = Sheet(700, 176)
+    s.text(24, 32, f"{t['step']} 11 = 8 + 2 + 1", at='start', bold=True)
+    for k in range(12):
+        x, odd = 47 + 55.1 * k, comb(11, k) % 2
+        s.rect(x - 25, 56, 50, 36, '#fff' if odd else DARK, INK if odd else DARK, r=6)
+        s.text(x, 80, comb(11, k), INK if odd else '#fff', bold=bool(odd))
+        if odd:
+            for i, part in enumerate(' + '.join(str(p) for p in parts(k)).split(' + ') if k else ['0']):
+                s.text(x, 118 + 20 * i, f'+ {part}' if i else part, ORANGE, bold=True, size=16)
     return s
 
 
 def draw(lang, t, num):
-    for n, picture in enumerate((first, copies, night, doublings, three, road), 1):
+    for n, picture in enumerate((first, copies, night, doublings, three, eleven), 1):
         picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
 
 
