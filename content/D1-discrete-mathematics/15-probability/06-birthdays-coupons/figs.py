@@ -7,19 +7,19 @@ from sums import shared, success
 TEXT = {
     'en': dict(guest=['guest 1', 'guest 2', 'guest 3'], free=['7 of 7 days free', '6 of 7', '5 of 7'], days=['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'],
                guests='guests', chance='chance', pair='some two share a day', mayor='guests divided by 365', one='1 guest: 22 lines', all='all pairs: 253 lines',
-               clouds='mackerel clouds in ten packets', open='number of the packet', must='chance that it must be opened',
+               last='4 or more', clouds='mackerel cards in ten packets', open='number of the packet', must='chance that it must be opened',
                road=[('Free days', 'count without a meeting'), ('253 pairs', 'and not 23 guests'), ('Which question?', 'any day, or a chosen one'),
                      ('Ten packets', 'the binomial distribution'), ('One in ten', 'ten packets on average'), ('A full set', 'the last gap is the slowest')],
                titles=['Three rows of seven days; the days taken by earlier guests are grey, so 7, 6 and 5 are free', 'A rising curve through 0.507 at 23 guests, and far below it the line guests divided by 365',
-                       'Two circles of 23 points: one point joined to 22 others, and all 253 lines', 'Bars 0.349, 0.387, 0.194, 0.057, 0.011 for 0 to 4 mackerel clouds',
+                       'Two circles of 23 points: one point joined to 22 others, and all 253 lines', 'Bars 0.349, 0.387, 0.194, 0.057, 0.013 for 0, 1, 2, 3 and 4 or more mackerel cards',
                        'Bars 1, 0.9, 0.81 and so on for packets 1 to 30', 'Six boxes with arrows: free days, 253 pairs, which question, ten packets, one in ten, a full set']),
     'vi': dict(guest=['khách 1', 'khách 2', 'khách 3'], free=['trống 7 trên 7 ngày', '6 trên 7', '5 trên 7'], days=['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'],
                guests='số khách', chance='xác suất', pair='có hai người trùng ngày', mayor='số khách chia cho 365', one='1 khách: 22 đoạn', all='mọi cặp: 253 đoạn',
-               clouds='số mây vảy cá trong mười gói', open='số thứ tự của gói', must='xác suất phải mở gói ấy',
+               last='4 trở lên', clouds='số thẻ vảy cá trong mười gói', open='số thứ tự của gói', must='xác suất phải mở gói ấy',
                road=[('Ngày trống', 'đếm khi không trùng'), ('253 cặp', 'chứ không phải 23 người'), ('Câu hỏi nào?', 'ngày bất kỳ hay chọn trước'),
                      ('Mười gói trà', 'phân bố nhị thức'), ('Một phần mười', 'trung bình mười gói'), ('Trọn bộ', 'ô cuối cùng lâu nhất')],
                titles=['Ba hàng bảy ngày; những ngày khách trước đã lấy có màu xám, nên còn trống 7, 6 và 5', 'Đường cong đi lên qua 0,507 ở 23 khách, và ở thấp hơn nhiều là đường số khách chia cho 365',
-                       'Hai vòng tròn 23 điểm: một điểm nối với 22 điểm kia, và cả 253 đoạn nối', 'Các cột 0,349, 0,387, 0,194, 0,057, 0,011 cho 0 đến 4 đám mây vảy cá',
+                       'Hai vòng tròn 23 điểm: một điểm nối với 22 điểm kia, và cả 253 đoạn nối', 'Các cột 0,349, 0,387, 0,194, 0,057, 0,013 cho 0, 1, 2, 3 và từ 4 thẻ vảy cá trở lên',
                        'Các cột 1; 0,9; 0,81 và tiếp tục cho gói 1 đến 30', 'Sáu ô nối bằng mũi tên: ngày trống, 253 cặp, câu hỏi nào, mười gói trà, một phần mười, trọn bộ']),
 }
 
@@ -88,11 +88,11 @@ def ten(t, num):
     s = Sheet(700, 310)
     base = 240
     for k in range(5):
-        p = float(success(k))
+        p = float(success(k)) if k < 4 else float(sum(success(i) for i in range(4, 11)))
         x = 100 + k * 115
         s.rect(x, base - p * 480, 74, max(p * 480, 1.5), BLUE, None, opacity=.45, r=2)
         s.text(x + 37, base - p * 480 - 9, num(p, 3), size=15)
-        s.text(x + 37, base + 24, num(k), bold=True)
+        s.text(x + 37, base + 24, num(k) if k < 4 else t['last'], bold=True)
     s.line(70, base, 660, base, INK, 1.5)
     s.text(420, base + 54, t['clouds'], size=15)
     s.text(70, 26, t['chance'], at='start', size=15)
