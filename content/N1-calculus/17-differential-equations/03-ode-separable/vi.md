@@ -5,7 +5,7 @@ quote: "Chẳng ai báo cho tôi cả. Tôi phải tự tính ra đấy."
 by: "Giáo sư Abel, khi được hỏi đã nghe tin chưa"
 ---
 
-Trên cánh cửa nhà giặt treo hai tờ giấy. Phía trên tờ bên trái, giáo sư Abel viết "Phần của tuyết", phía trên tờ bên phải ông viết "Phần của ngày". Trên giấy chưa có gì. Hai tờ giấy có mặt ở đó là vì đống tuyết thứ hai, đống nằm ở sườn nam, và vì một bài tính của Oliver giờ đã thành mấy mảnh vụn trong lò sưởi.
+Trên cánh cửa nhà giặt treo hai tờ giấy. Phía trên tờ bên trái, giáo sư Abel viết "Phần của tuyết", phía trên tờ bên phải ông viết "Phần của ngày". Trên giấy chưa có gì. Có hai tờ giấy ấy là tại đống tuyết thứ hai, đống ở sườn nam, và tại một bài tính của Oliver, nay đã xé vụn nằm trong lò sưởi.
 
 Đống tuyết này cũng nặng 1000 tấn. Nhưng ở sườn nam, ngày 0 mặt trời mới lần đầu ló qua sống núi, rồi từ đó mỗi ngày một lên cao. Dòng nước dưới chân đống cho biết: đến ngày 5, mức hao mỗi ngày bằng một phần mười đống tuyết, đến ngày 10 thì bằng một phần năm. Tỉ lệ hao mỗi ngày bằng số thứ tự của ngày chia cho 50. Với $t$ tính bằng ngày và $y$ tính bằng tấn, ta có
 
@@ -26,7 +26,7 @@ Vào ngày 10, công thức của cậu tính như thể tuyết đã hao một 
 
 ## Hai tờ giấy
 
-Thế là họ bắt đầu xếp. Cái gì thuộc về tuyết thì sang tờ bên trái, cái gì thuộc về ngày thì sang tờ bên phải. Trong chỉ dẫn, $y$ của tuyết đang là một thừa số ở vế phải. Ta chia cho $y$, và được phép chia vì đống tuyết khác 0:
+Thế là họ bắt đầu xếp. Cái gì thuộc về tuyết thì sang tờ bên trái, cái gì thuộc về ngày thì sang tờ bên phải. Trong chỉ dẫn, $y$ của tuyết đang là một thừa số ở vế phải. Ta chia cho $y$, và được phép chia chừng nào còn tuyết:
 
 $$\frac{y'}{y}=-\frac{t}{50}.$$
 
@@ -38,35 +38,39 @@ $$\ln y=\ln1000-\frac{t^2}{100},\qquad\text{tức là}\qquad y=1000\,e^{-t^2/100
 
 ![Hình 2. Hai tờ giấy trên cửa. Mỗi bên là một độ dốc chỉ cần đến chữ của riêng mình.](figs/02-vi.svg)
 
-Giáo sư còn viết gọn hơn: $\frac{dy}{y}=-\frac{t}{50}\,dt$, với dấu tích phân đặt trước mỗi vế. Trông cứ như $dy$ và $dt$ là hai con số có thể bê từ tờ này sang tờ kia. Chúng không phải là số. Dòng ấy chỉ là cách viết tắt của việc ta vừa làm với hàm hợp, và nhờ vậy mà kết quả đúng. Bên trái ta cộng dồn theo tuyết, từ 1000 xuống 368. Bên phải ta cộng dồn theo ngày, từ 0 đến 10.
+Giáo sư còn viết gọn hơn, với dấu tích phân đặt trước mỗi vế:
 
-![Hình 3. Đến ngày 10, cả hai diện tích đều bằng 1. Bên trái cộng theo tuyết, bên phải cộng theo ngày.](figs/03-vi.svg)
+$$\int_{1000}^{368}\frac{dy}{y}=-\int_0^{10}\frac{t}{50}\,dt.$$
+
+Trông cứ như ta đã bê $dy$ và $dt$ từ tờ này sang tờ kia như hai con số. Thật ra đây là cách viết tắt của việc ta vừa làm với hàm hợp. Bên trái ta cộng dồn theo tuyết, bên phải ta cộng dồn theo ngày. Tuyết đi xuống, từ 1000 còn 368, nên mỗi bước nhỏ $dy$ đều âm. Vì thế vế trái bằng $-1$, cũng như vế phải. Hình 3 vẽ hai diện tích, bỏ dấu trừ đi.
+
+![Hình 3. Đến ngày 10, cả hai diện tích đều bằng 1, ở đây vẽ không kèm dấu trừ. Bên trái cộng theo tuyết, bên phải cộng theo ngày.](figs/03-vi.svg)
 
 ## Quả cầu tuyết không có ngày mai
 
-Đã có hai tờ giấy sẵn đó, Oliver muốn biết còn xếp được những gì nữa. Cậu chọn một quả cầu tuyết lăn xuống núi. Quả càng to thì càng rộng, lại càng lăn nhanh, nên vì cả hai lẽ mà cuốn thêm càng nhiều tuyết. Cậu viết $y'=y^2$, với $y$ tính bằng tấn, $t$ tính bằng ngày, và cho quả cầu xuất phát lúc nửa đêm với 1 tấn. Chỉ dẫn này lấy từ trang giấy, không phải từ ngọn núi nào.
+Đã có hai tờ giấy sẵn đó, Oliver muốn biết còn xếp được những gì nữa. Cậu chọn một quả cầu tuyết lăn xuống núi. Quả càng to thì càng rộng và lăn càng nhanh, nên càng cuốn thêm nhiều tuyết. Cậu viết $y'=y^2$, với $y$ tính bằng tấn, $t$ tính bằng ngày, và cho quả cầu xuất phát lúc nửa đêm với 1 tấn. Chỉ dẫn này cậu nghĩ ra trên giấy, chưa ai đo được trên núi.
 
 Chia cho $y^2$ thì được $\frac{y'}{y^2}=1$. Vế trái là độ dốc của $-\frac1y$, vế phải là độ dốc của $t$. Lúc đầu $-\frac1y$ bằng $-1$, nên $-\frac1y=t-1$, và
 
 $$y=\frac{1}{1-t}.$$
 
-Đến trưa quả cầu nặng 2 tấn, sáu giờ tối nặng 4 tấn. Lúc 21 giờ 36 phút là 10 tấn, và một khắc trước nửa đêm thì vượt 100 tấn. Còn đúng nửa đêm? Ở đó là $\frac10$. Càng gần giờ ấy, khối lượng càng vượt qua mọi con số, và nghiệm chấm dứt. Không ai chặn quả cầu lại cả. Chỉ dẫn không hổng ở chỗ nào, vẫn hiền lành như trước, vậy mà cho ngày hôm sau thì không có giá trị nào.
+Đến trưa quả cầu nặng 2 tấn, sáu giờ tối nặng 4 tấn. Lúc 21 giờ 36 phút là 10 tấn, và khoảng 14 phút trước nửa đêm hôm sau thì vượt 100 tấn. Còn đúng nửa đêm ấy, khi $t=1$? Ở đó là $\frac10$. Càng gần giờ ấy, khối lượng càng lớn hơn mọi số cho trước, và nghiệm chấm dứt. Chỉ dẫn $y'=y^2$ chẳng hỏng ở đâu, vậy mà sang ngày hôm sau thì không còn giá trị nào.
 
 ![Hình 4. Chưa hết ngày đầu tiên, quả cầu tuyết đã đạt đến mọi khối lượng. Nếu theo y' = y thì đến nửa đêm chỉ có 2,7 tấn. Phía dưới: quả cầu tuyết không ai lăn.](figs/04-vi.svg)
 
-Nếu xuất phát với 2 tấn thì chỉ nửa ngày là hết, và nói chung thời hạn là 1 chia cho khối lượng ban đầu, tính bằng ngày. Trên một ngọn núi thật, tuyết đã cạn từ lâu trước đó. Chỉ dẫn này sai với núi thật từ rất sớm, và lỗi là ở chỉ dẫn, phép tính thì không có lỗi gì.
+Nếu xuất phát với 2 tấn thì chỉ nửa ngày là hết, và nói chung thời hạn là 1 chia cho khối lượng ban đầu, tính bằng ngày. Trên một ngọn núi thật, tuyết đã cạn từ trước đó, nên chỉ dẫn này sai với núi thật từ lâu trước nửa đêm. Phép tính thì đúng.
 
 Bác Lummane ngồi nghe bên lò sưởi. Bác hỏi thế còn quả cầu tuyết không ai lăn thì sao. Quả ấy nặng 0 tấn và cứ là 0 tấn, nên cũng nghe lời chỉ dẫn $y'=y^2$. Nhưng không công thức nào thuộc loại trên chứa quả ấy. Các chỗ xuất phát khác cho $\frac{1}{C-t}$ với một số $C$ khác, mà phân số có số 1 ở trên thì không bao giờ bằng 0. Ta đã đánh rơi quả cầu ấy lúc chia cho $y^2$, vì khi $y=0$ thì không được chia. Vậy trước khi chia, ta tìm những giá trị làm cho phần của tuyết bằng 0. Mỗi giá trị như thế cho một nghiệm đứng yên, và ta ghi nghiệm ấy ra trước.
 
 ## Tin đồn đi khắp làng
 
-Oliver đã dán tờ giấy của mình ra mặt ngoài cánh cửa. Trên đó có dòng chữ to: CẦU TUYẾT, NỬA ĐÊM NAY LỚN VÔ CÙNG. Đúng trưa, 50 người đi chợ về ngang qua, đọc xong rồi đi tiếp về làng. Làng có 500 người.
+Oliver đã dán tờ giấy của mình ra mặt ngoài cánh cửa. Trên đó có dòng chữ to: QUẢ CẦU TUYẾT, NỬA ĐÊM NAY LỚN VÔ CÙNG. Đúng trưa, 50 người đi chợ về ngang qua, đọc xong rồi đi tiếp về làng. Làng có 500 người.
 
-Giáo sư Abel mừng rỡ, vì tin đồn cũng lớn theo độ lớn của mình. Gọi $y$ là phần dân làng đã biết tin. Nếu mỗi giờ mỗi người biết tin kể được cho một người mới thì chỉ dẫn là $y'=y$, và sau ba giờ sẽ có 1004 người biết trong một làng 500 người. Rắc rối là người biết tin hay gặp phải người cũng biết rồi. Nếu người ta gặp nhau ngẫu nhiên thì chỉ có phần $1-y$ các cuộc gặp là mang đến điều gì mới:
+Giáo sư Abel mừng rỡ, vì tin đồn càng nhiều người biết thì lan càng nhanh. Gọi $y$ là phần dân làng đã biết tin. Nếu mỗi giờ mỗi người biết tin kể được cho một người mới thì chỉ dẫn là $y'=y$, và sau ba giờ sẽ có 1004 người biết trong một làng 500 người. Sau một giờ thì có 136 người chứ không phải 100, vì người vừa nghe xong cũng đi kể ngay. Đó là $50\cdot e\approx136$, cùng một lẽ với số 904,8 tấn ở truyện 17.2. Rắc rối là người biết tin hay gặp phải người cũng biết rồi. Nếu người ta gặp nhau ngẫu nhiên thì chỉ có phần $1-y$ các cuộc gặp là mang đến điều gì mới:
 
 $$y'=y\,(1-y).$$
 
-| Số giờ sau buổi trưa | Theo $y'=y$ | Theo $y'=y(1-y)$ |
+| Số giờ sau buổi trưa | Số người biết theo $y'=y$ | Số người biết theo $y'=y(1-y)$ |
 |---:|---:|---:|
 | 0 | 50 | 50 |
 | 1 | 136 | 116 |
@@ -75,38 +79,40 @@ $$y'=y\,(1-y).$$
 | 4 | 2730 | 429 |
 | 6 | | 489 |
 
-![Hình 5. Nét đứt: tin đồn nếu lần kể nào cũng gặp người chưa biết. Nét liền: trong làng 500 người, đường cong uốn lại rồi phẳng dần.](figs/05-vi.svg)
+![Hình 5. Số người đã biết, tức là $500\cdot y$. Nét đứt: tin đồn nếu lần kể nào cũng gặp người chưa biết. Nét liền: trong làng 500 người, đường cong uốn lại rồi phẳng dần.](figs/05-vi.svg)
 
-Có xếp được không? Ta chia cho $y(1-y)$. Tại 0 và 1 thì không được chia, và đó là hai ngôi làng chẳng có gì xảy ra: chưa ai biết, hoặc ai cũng biết rồi. Ở giữa thì phép tách thành phân thức đơn giản giúp được ta (Chương 12), vì $\frac{1}{y(1-y)}=\frac1y+\frac1{1-y}$. Nhân với $y'$, đó là độ dốc của $\ln y-\ln(1-y)$, gộp lại là $\ln\frac{y}{1-y}$.
+Có xếp được không? Ta chia cho $y(1-y)$. Tại 0 và 1 thì không được chia, và đó là hai ngôi làng chẳng có gì xảy ra: chưa ai biết, hoặc ai cũng biết rồi. Ở giữa thì phép tách thành phân thức đơn giản giúp được ta (Chương 12), vì $\frac{1}{y(1-y)}=\frac1y+\frac1{1-y}$. Nhân với $y'$, đó là độ dốc của $\ln y-\ln(1-y)$, gộp lại là của $\ln\frac{y}{1-y}$. Còn vế phải là 1.
 
-Trong dấu logarit là một thứ đếm được: cứ một người chưa biết thì có mấy người đã biết. Lúc trưa tỉ số này là 50 trên 450, tức là $\frac19$. Logarit của tỉ số có độ dốc 1, vậy tỉ số là $\frac19e^t$. Tỉ số lớn lên như tiền gửi có lãi và không hề uốn lại. Đường cong uốn lại chỉ vì ta nhìn vào phần $y$ mà không nhìn vào tỉ số:
+Trong dấu logarit là một thứ đếm được: cứ một người chưa biết thì có mấy người đã biết. Lúc trưa tỉ số này là 50 trên 450, tức là $\frac19$. Logarit của tỉ số có độ dốc 1, vậy tỉ số là $\frac19e^t$. Tỉ số lớn lên như tiền gửi có lãi và không bao giờ phẳng dần. Để trở lại với $y$, ta nhân với $9(1-y)$ rồi gom những số hạng có $y$:
 
-$$\frac{y}{1-y}=\frac{e^t}{9},\qquad\text{nên}\qquad y=\frac{1}{1+9e^{-t}}.$$
+$$\frac{y}{1-y}=\frac{e^t}{9},\qquad 9y=e^t-y\,e^t,\qquad y=\frac{e^t}{9+e^t}=\frac{1}{1+9e^{-t}}.$$
+
+Ở bước cuối ta chia cả tử và mẫu cho $e^t$.
 
 Đường chữ S này gọi là **đường cong logistic**. Tin đồn chạy nhanh nhất lúc nào? Tốc độ là $y(1-y)$, tích của hai số có tổng bằng 1, và tích lớn nhất khi cả hai đều bằng $\frac12$, vì $(\frac12+d)(\frac12-d)=\frac14-d^2$. Đó là lúc tỉ số bằng 1, sau $\ln9\approx2{,}2$ giờ. Hơn hai giờ chiều một chút, nửa làng đã biết, và tin đồn chạy với tốc độ 125 người mỗi giờ.
 
-![Hình 6. Tốc độ của tin đồn theo phần dân làng đã biết. Ít người biết thì ít người kể, nhiều người biết thì còn ít người để nghe.](figs/06-vi.svg)
+![Hình 6. Tốc độ của tin đồn theo phần dân làng đã biết. Ít người biết thì ít người kể, nhiều người biết thì còn ít người nghe.](figs/06-vi.svg)
 
 ::: {.verse}
 **Tin đồn**
 
-| Trưa còn vài kẻ thì thầm,
-| Một giờ đã thấy ầm ầm giữa sân.
-| Hai giờ đi khắp xa gần,
-| Nửa làng đã biết, nửa phần còn không.
-| Sáu giờ, kể chuyện rã lòng,
-| Gõ nhà nào cũng đã thông lâu rồi.
-| Người nghe ngáp, nhích vào ngồi:
-| "Chuyện này hồi sáng chính tôi kể mà."
+| Trưa đi gõ cửa mười nhà,
+| Chín nhà nghe lạ, hỏi ra hỏi vào.
+| Hai giờ gõ tiếp xem sao,
+| Năm nhà đã biết từ nào, năm chưa.
+| Sáu giờ gõ cửa, xin thưa,
+| Cả mười nhà ngáp: "Chuyện xưa lắm rồi.
+| Anh vào, kéo ghế mà ngồi.
+| Chính anh đã kể cho tôi lúc đầu."
 :::
 
-Giáo sư ngồi tính cho đến tối. Theo đường cong của ông, lúc 20 giờ 24 phút trong làng còn đúng một người chưa biết tin. Ông vừa bắt đầu tự hỏi người ấy là ai thì cậu bé nhà hàng bánh đẩy tung cửa, hét lên rằng có quả cầu tuyết đang lăn tới.
+Giáo sư ngồi tính cho đến tối. Theo đường cong của ông, lúc 20 giờ 24 phút trong làng còn đúng một người chưa biết tin. Ông vừa bắt đầu tự hỏi người ấy là ai thì cậu bé nhà hàng bánh đẩy tung cửa, hét lên rằng quả cầu tuyết đang lăn tới.
 
 ## Con đường đã đi
 
 ![Hình 7. Một cách xếp, ba kiểu kết thúc. Những nghiệm đứng yên phải tìm ra trước khi chia.](figs/07-vi.svg)
 
-Quả cầu không tới, dù nửa đêm ai cũng ngước nhìn lên núi. Thứ kéo tới là một đám mây. Từ trước đến giờ tuyết chỉ có hao đi, theo độ lớn của tuyết và theo nắng, và những thứ ấy xếp riêng ra được. Nhưng mưa rơi xuống đống tuyết là có thêm một phần không cần hỏi trong đống đang có bao nhiêu. Biết treo mưa lên tờ giấy nào đây?
+Quả cầu không tới, dù nửa đêm ai cũng ngước nhìn lên núi. Thứ kéo tới là một đám mây. Từ trước đến giờ tuyết chỉ có hao đi, theo độ lớn của tuyết và theo nắng, và những thứ ấy xếp riêng ra được. Nhưng nếu trời mưa, đống tuyết được thêm một phần, bất kể đống ấy đang to hay nhỏ. Biết treo mưa lên tờ giấy nào đây?
 
 ## Bí mật toán học
 
@@ -154,6 +160,6 @@ Công thức của phương trình logistic suy ra giống như trong làng, tha
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Jacob (Jacques) Bernoulli", MacTutor History of Mathematics, Đại học St Andrews.*
 
-**Một đường cong không ai hỏi đến.** Pierre François Verhulst sinh năm 1804 ở Brussels, công bố phương trình tăng trưởng có giới hạn vào năm 1838. Năm 1844 ông đặt tên cho đường cong là "logistique" mà không nói vì sao. Ông dùng đường cong ấy để tính xem nước Bỉ có thể có nhiều nhất bao nhiêu dân, và ra 9 400 000 người. Năm 1994 nước này có 10 118 000 người. Công trình của ông bị quên lãng cho đến khi Raymond Pearl và Lowell Reed gặp lại đường cong ấy vào năm 1920.
+**Một cái tên không lời giải thích.** Pierre François Verhulst sinh năm 1804 ở Brussels, công bố phương trình tăng trưởng có giới hạn vào năm 1838. Năm 1844 ông đặt tên cho đường cong là "logistique" mà không nói vì sao. Ông dùng đường cong ấy để tính xem nước Bỉ có thể có nhiều nhất bao nhiêu dân, và ra 9 400 000 người. Năm 1994 nước này có 10 118 000 người, nhiều hơn mức tối đa của ông. Công trình của ông bị quên lãng cho đến khi Raymond Pearl và Lowell Reed gặp lại đường cong ấy vào năm 1920.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Pierre François Verhulst", MacTutor History of Mathematics, Đại học St Andrews.*

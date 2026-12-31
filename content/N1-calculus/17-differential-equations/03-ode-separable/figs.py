@@ -22,14 +22,14 @@ TEXT = {
                 'A hill with its top at one half and the height one quarter',
                 'Boxes: before sorting one looks for the solutions that stand still. After sorting three arrows lead to dying away, ending and levelling off']),
     'vi': dict(
-        comma='', y='tuyết (tấn)', day='thời gian (ngày)', oliver='công thức của Oliver', heap='đống tuyết', ten='ngày 10: 368 chứ không phải 135',
+        comma='', y='tuyết (tấn)', day='thời gian (ngày)', oliver='công thức của Oliver', heap='đống tuyết', ten='ngày 10: 368, không phải 135',
         left='Phần của tuyết', right='Phần của ngày', lfun='độ dốc của ln y', rfun='độ dốc của −t²/100', same='cùng độ dốc', rule="chỉ dẫn: y' = −(t/50) · y",
         over='cộng theo tuyết', days='cộng theo ngày', area='diện tích 1', inv='1 / y', part='t / 50',
-        hour='thời gian (số giờ sau nửa đêm)', ball='cầu tuyết (tấn)', wall='nửa đêm', exp="y' = y", sq="y' = y²", none='0 tấn thì mãi là 0 tấn',
+        hour='thời gian (số giờ sau nửa đêm)', ball='quả cầu tuyết (tấn)', wall='nửa đêm', exp="y' = y", sq="y' = y²", none='0 tấn thì mãi là 0 tấn',
         noon='thời gian (số giờ sau buổi trưa)', people='số người biết tin', all='cả làng: 500', half='nửa làng: 250', ear='lần kể nào cũng có người mới', real='y (1 − y)', when='sau khoảng 2,2 giờ',
-        speed='tốc độ (phần làng mỗi giờ)', know='phần dân làng đã biết', few='ít người kể', many='còn ít người để nghe', top='nửa làng: nhanh nhất',
-        rule2=("Phương trình y' = g(t) · h(y)", 'thời gian nhân đại lượng'), sort=('Xếp riêng', 'tuyết bên trái, ngày bên phải'), zero=('Tìm trước: h(y) = 0', 'những nghiệm đứng yên'),
-        outs=[('Tắt dần', 'nắng mỗi ngày một gắt'), ('Chấm dứt sau hữu hạn ngày', "cầu tuyết, y' = y²"), ('Phẳng dần', 'tin đồn trong làng')],
+        speed='tốc độ (phần làng mỗi giờ)', know='phần dân làng đã biết', few='ít người kể', many='còn ít người nghe', top='nửa làng: nhanh nhất',
+        rule2=("Chỉ dẫn y' = g(t) · h(y)", 'thời gian nhân đại lượng'), sort=('Xếp riêng', 'tuyết trái, ngày phải'), zero=('Tìm trước: h(y) = 0', 'những nghiệm đứng yên'),
+        outs=[('Tắt dần', 'nắng mỗi ngày một gắt'), ('Chấm dứt giữa chừng', "quả cầu tuyết, y' = y²"), ('Phẳng dần', 'tin đồn trong làng')],
         titles=['Đồ thị trong 15 ngày. Đường của đống tuyết lúc đầu giảm chậm, đến ngày 10 còn 368. Đường nét đứt giảm nhanh hơn và chỉ còn 135',
                 'Hai tờ giấy đặt cạnh nhau. Tờ bên trái ghi y phẩy chia y, tờ bên phải ghi âm t chia 50, ở giữa có dấu bằng',
                 'Bên trái: diện tích dưới đường 1 chia y, từ 368 đến 1000. Bên phải: tam giác dưới đường t chia 50, từ 0 đến 10. Cả hai diện tích bằng 1',
@@ -74,7 +74,7 @@ def heap(t, num):
     s.line(*at(10, wrong(10)), *at(10, snow(10)), GREY, 1.5, '4 4')
     s.dot(*at(10, snow(10)), BLUE, 7)
     s.dot(*at(10, wrong(10)), ORANGE, 7)
-    s.text(at(10.3, 0)[0], at(0, 400)[1], t['ten'], at='start', size=15)
+    s.text(at(10.2, 0)[0], at(0, 400)[1], t['ten'], at='start', size=15)
     s.text(at(6.4, 0)[0], at(0, 760)[1], t['heap'], BLUE, at='start', bold=True)
     s.text(at(.4, 0)[0], at(0, 300)[1], t['oliver'], ORANGE, at='start', bold=True)
     return s

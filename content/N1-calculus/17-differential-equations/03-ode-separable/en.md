@@ -26,7 +26,7 @@ His formula reckons on day 10 as if the snow had lost a fifth per day since day 
 
 ## Two lists
 
-So they sorted. Everything that has to do with the snow goes to the left sheet, everything that has to do with the day to the right one. In the rule the snow $y$ stands on the right side as a factor. We divide by it, and this is allowed because the heap is not 0:
+So they sorted. Everything that has to do with the snow goes to the left sheet, everything that has to do with the day to the right one. In the rule the snow $y$ stands on the right side as a factor. We divide by it, and this is allowed as long as some snow is left:
 
 $$\frac{y'}{y}=-\frac{t}{50}.$$
 
@@ -38,23 +38,27 @@ On day 10 this is $1000e^{-1}\approx368$. This is called **separating the variab
 
 ![Figure 2. The two sheets on the door. On each side stands a slope that needs only its own letter.](figs/02-en.svg)
 
-The professor also writes it in a shorter way: $\frac{dy}{y}=-\frac{t}{50}\,dt$, with a sum sign in front of each side. That looks as if $dy$ and $dt$ were two numbers that one may carry from one sheet to the other. They are not. The line is a shorthand for what we have just done with the chain rule, and it gives the right result for this reason. On the left one adds up over the snow, from 1,000 down to 368. On the right one adds up over the days, from 0 to 10.
+The professor also writes it in a shorter way, with a sum sign in front of each side:
 
-![Figure 3. On day 10 both areas have the size 1. On the left the sum runs over the snow, on the right over the days.](figs/03-en.svg)
+$$\int_{1000}^{368}\frac{dy}{y}=-\int_0^{10}\frac{t}{50}\,dt.$$
+
+That looks as if one had carried $dy$ and $dt$ like two numbers from one sheet to the other. In fact it is a shorthand for what we have just done with the chain rule. On the left one adds up over the snow, on the right over the days. The snow goes down, from 1,000 to 368, so each little step $dy$ is negative. That is why the left side is $-1$, like the right one. Figure 3 shows the two areas without the sign.
+
+![Figure 3. On day 10 both areas have the size 1, drawn here without the minus sign. On the left the sum runs over the snow, on the right over the days.](figs/03-en.svg)
 
 ## The snowball that has no tomorrow
 
-Now that the door was there, Oliver wanted to know what else could be sorted. He took a snowball that rolls down a mountain. A larger one is wider and it is also faster, so for both reasons it picks up more. He put down $y'=y^2$, with $y$ in tonnes and $t$ in days, and let it start at midnight with 1 tonne. That is a rule from paper, not from a mountain.
+Now that the door was there, Oliver wanted to know what else could be sorted. He took a snowball that rolls down a mountain. A larger one is wider and also faster, so it picks up more. He put down $y'=y^2$, with $y$ in tonnes and $t$ in days, and let it start at midnight with 1 tonne. He had made up this rule on paper, and nobody had measured it on a mountain.
 
 Dividing by $y^2$ gives $\frac{y'}{y^2}=1$. The left side is the slope of $-\frac1y$, the right side the slope of $t$. At the start $-\frac1y$ is $-1$, so $-\frac1y=t-1$, and
 
 $$y=\frac{1}{1-t}.$$
 
-At noon the ball weighs 2 tonnes, at six in the evening 4. At 21:36 it is 10 tonnes, and a quarter of an hour before midnight it passes 100. And at midnight? There stands $\frac10$. As the hour comes closer, the weight goes beyond each number, and the solution ends. It does not end because somebody stops it. The rule has no gap anywhere, it is as harmless as before, and still there is no value for the next day.
+At noon the ball weighs 2 tonnes, at six in the evening 4. At 21:36 it is 10 tonnes, and about 14 minutes before the next midnight it passes 100. And at that midnight, when $t=1$? There stands $\frac10$. As the hour comes closer, the weight goes beyond each number, and the solution ends. The rule $y'=y^2$ has no gap anywhere, and still there is no value for the next day.
 
 ![Figure 4. The snowball reaches each weight before the first day is over. With the rule y' = y it would have 2.7 tonnes at midnight. Below: the snowball that nobody rolls.](figs/04-en.svg)
 
-If it starts with 2 tonnes, the end comes after half a day, and in general after $\frac1{\text{start}}$ days. On a real mountain the snow would run out before that. The rule fails long before midnight, and that is a judgment on the rule. It is not a fault of the calculation.
+If it starts with 2 tonnes, the end comes after half a day, and in general after $\frac1{\text{start}}$ days. On a real mountain the snow would run out before that, so the rule fails there long before midnight. The calculation is correct.
 
 Lummane had listened from the stove. They asked about the snowball that nobody rolls. It weighs 0 tonnes, and it stays at 0, so it obeys the rule $y'=y^2$ too. But no formula of this kind contains it. Other starts give $\frac{1}{C-t}$ with another number $C$, and a fraction with a 1 on top is never 0. It got lost when we divided by $y^2$, for with $y=0$ one must not divide. So before one divides, one looks for the values at which the snow side is 0. Each of them gives a solution that stands still, and one writes it down first.
 
@@ -62,11 +66,11 @@ Lummane had listened from the stove. They asked about the snowball that nobody r
 
 Oliver had fastened his sheet to the outside of the door as well. In large letters it said: SNOWBALL, INFINITE AT MIDNIGHT. At noon 50 people came past from the market, read it and went home to the village. The village has 500 people.
 
-Professor Abel was delighted, because a rumour also grows by its size. Let $y$ be the part of the village that knows. If each knower told a new person per hour, the rule would be $y'=y$, and after three hours 1,004 of the 500 inhabitants would know. The trouble is that a knower often meets somebody who knows it already. If people meet at random, only the part $1-y$ of the meetings brings something new:
+Professor Abel was delighted, because a rumour also grows by its size. Let $y$ be the part of the village that knows. If each knower told a new person per hour, the rule would be $y'=y$, and after three hours 1,004 of the 500 inhabitants would know. After one hour there would be 136 knowers and not 100, because the new ones begin to tell at once. It is $50\cdot e\approx136$, for the same reason as the 904.8 tonnes in 17.2. The trouble is that a knower often meets somebody who knows it already. If people meet at random, only the part $1-y$ of the meetings brings something new:
 
 $$y'=y\,(1-y).$$
 
-| Hours after noon | With $y'=y$ | With $y'=y(1-y)$ |
+| Hours after noon | Knowers with $y'=y$ | Knowers with $y'=y(1-y)$ |
 |---:|---:|---:|
 | 0 | 50 | 50 |
 | 1 | 136 | 116 |
@@ -75,13 +79,15 @@ $$y'=y\,(1-y).$$
 | 4 | 2,730 | 429 |
 | 6 | | 489 |
 
-![Figure 5. Dashed: the rumour if each story found a new ear. Solid: in a village of 500 people it bends and levels off.](figs/05-en.svg)
+![Figure 5. People who know, that is $500\cdot y$. Dashed: the rumour if each story found a new ear. Solid: in a village of 500 people it bends and levels off.](figs/05-en.svg)
 
-Can this be sorted? We divide by $y(1-y)$. At 0 and at 1 this is not allowed, and these are the two villages where nothing happens: nobody knows, or everybody does. In between, partial fractions help (Chapter 12), for $\frac{1}{y(1-y)}=\frac1y+\frac1{1-y}$. That is the slope side of $\ln y-\ln(1-y)$, or in one piece $\ln\frac{y}{1-y}$.
+Can this be sorted? We divide by $y(1-y)$. At 0 and at 1 this is not allowed, and these are the two villages where nothing happens: nobody knows, or everybody does. In between, partial fractions help (Chapter 12), for $\frac{1}{y(1-y)}=\frac1y+\frac1{1-y}$. Multiplied by $y'$, this is the slope of $\ln y-\ln(1-y)$, or in one piece of $\ln\frac{y}{1-y}$. And the right side is 1.
 
-Behind the logarithm stands something that one can count: how many knowers there are for each person who does not know. At noon that was 50 to 450, or $\frac19$. The logarithm of this ratio has the slope 1, so the ratio is $\frac19e^t$. It grows like capital with interest and never bends. The curve bends only because we look at the part $y$ and not at the ratio:
+Behind the logarithm stands something that one can count: how many knowers there are for each person who does not know. At noon that was 50 to 450, or $\frac19$. The logarithm of this ratio has the slope 1, so the ratio is $\frac19e^t$. It grows like capital with interest and never levels off. To get back to $y$, we multiply by $9(1-y)$ and collect what contains $y$:
 
-$$\frac{y}{1-y}=\frac{e^t}{9},\qquad\text{and so}\qquad y=\frac{1}{1+9e^{-t}}.$$
+$$\frac{y}{1-y}=\frac{e^t}{9},\qquad 9y=e^t-y\,e^t,\qquad y=\frac{e^t}{9+e^t}=\frac{1}{1+9e^{-t}}.$$
+
+In the last step we divided above and below by $e^t$.
 
 This S is called the **logistic curve**. When does the rumour run fastest? The speed is $y(1-y)$, a product of two numbers with the sum 1, and it is largest when both are $\frac12$, for $(\frac12+d)(\frac12-d)=\frac14-d^2$. That was the case when the ratio was 1, after $\ln9\approx2.2$ hours. A little after two, half of the village knew it, and the rumour ran at a speed of 125 people per hour.
 
@@ -90,15 +96,15 @@ This S is called the **logistic curve**. When does the rumour run fastest? The s
 ::: {.verse}
 **The Rumour**
 
-| At noon it was a word or two,
-|     At one it filled the square.
-| By two o'clock near half of you
-|     Had heard it everywhere.
+| At noon I knocked at ten front doors,
+|     And nine of them were new.
+| At two I knocked at ten front doors,
+|     And half already knew.
 |
-| At six it ran from door to door
-|     And wore its story thin,
-| For those it told had known before
-|     And yawned, and asked it in.
+| At six I knocked at ten front doors.
+|     They yawned and let me through.
+| "That snowball? Yes, we know of it.
+|     We had the tale from you."
 :::
 
 The professor calculated until the evening. According to his curve, exactly one person would be left at 20:24 who did not know. He had just begun to wonder who that could be when the baker's boy tore open the door and shouted that a snowball was coming.
@@ -155,6 +161,6 @@ The formula of the logistic equation follows as in the village, with the ratio $
 
 *Source: J. J. O'Connor and E. F. Robertson, "Jacob (Jacques) Bernoulli", MacTutor History of Mathematics, University of St Andrews.*
 
-**A curve that nobody asked for.** Pierre François Verhulst, born in Brussels in 1804, published the equation of growth with a limit in 1838. In 1844 he gave the curve the name "logistique" and did not say why. He used it to work out how many people Belgium could have at most, and his answer was 9,400,000. In 1994 there were 10,118,000. His work was forgotten until Raymond Pearl and Lowell Reed came to the same curve in 1920.
+**A name without a reason.** Pierre François Verhulst, born in Brussels in 1804, published the equation of growth with a limit in 1838. In 1844 he gave the curve the name "logistique" and did not say why. He used it to work out how many people Belgium could have at most, and his answer was 9,400,000. In 1994 there were 10,118,000, more than his maximum. His work was forgotten until Raymond Pearl and Lowell Reed came to the same curve in 1920.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Pierre François Verhulst", MacTutor History of Mathematics, University of St Andrews.*
