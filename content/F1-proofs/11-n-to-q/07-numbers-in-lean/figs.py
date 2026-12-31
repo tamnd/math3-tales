@@ -6,19 +6,19 @@ from sums import lowest, words
 GREEN, RED, WORKS = '#4d7c5a', '#b3261e', ('nell', dict(h=146, coat='#5d6672', hair='#4b3a2e'))
 TEXT = {
     'en': dict(yes='yes', no='no', first='the first line', second='the second line', used=['add_succ', 'ih'], same='the same on both sides',
-               family='tickets of one fare, and so on', drawer='the drawer', keep='in lowest terms', right='plus of Tuesday', lost='one word missing', counted='counted, but not walked',
-               planks=[[(60, 580, '0 + n = n, for all n', 'the clerk said "yes"')], [(60, 280, 'The two lines of plus', 'one for zero, one for succ'), (360, 280, 'Induction', 'the first lamp and one step')],
+               family='tickets of one fare, and so on', drawer='the drawer', keep='in lowest terms', right='plus of Tuesday', lost='one word missing', counted='counted, but nobody moved',
+               planks=[[(60, 580, '0 + n = n, for all n', 'the man at the window said "yes"')], [(60, 280, 'The two lines of plus', 'one for zero, one for succ'), (360, 280, 'Induction', 'the lamp of 0 and one step')],
                        [(60, 580, 'The first piece of paper', 'exactly the numbers that the two lines make')]],
-               titles=['A window with a grille and two grey sleeves behind it. In front stand a woman with two pencils, then Alice and Oliver', 'Three receipts for 0, 1 and 2: zero, succ zero, and succ of succ zero. The first comes from the first line, the others from the second line',
+               titles=['A window with a grille and two grey sleeves behind it. In front stand a woman with two pencils, then Alice, Oliver and Professor Abel', 'Three receipts for 0, 1 and 2: zero, succ zero, and succ of succ zero. The first comes from the first line, the others from the second line',
                        'Three equations under each other. The left side is changed twice, by add_succ and by ih. In the last one both sides are the same', 'On the left tickets 3 for 4, 6 for 8, 9 for 12 and 12 for 16. An arrow leads to a drawer with the ticket 3 for 4',
                        'Two streets from 3. Above, two steps lead to 5. Below, two loops stay at house 3', 'Planks: 0 plus n is n lies on the two lines of plus and on induction, and these lie on the first piece of paper']),
     'vi': dict(yes='được', no='không', first='dòng thứ nhất', second='dòng thứ hai', used=['add_succ', 'ih'], same='hai vế như nhau',
-               family='những tấm vé cùng giá, và tiếp nữa', drawer='ngăn kéo', keep='đã rút gọn hết', right='phép cộng hôm thứ Ba', lost='thiếu một từ', counted='có đếm mà không đi',
-               planks=[[(60, 580, '0 + n = n, với mọi n', 'người thư ký nói "được"')], [(60, 280, 'Hai dòng của phép cộng', 'một dòng cho zero, một dòng cho succ'), (360, 280, 'Quy nạp', 'ngọn đèn đầu và một bước truyền')],
+               family='những tấm vé cùng giá, và tiếp nữa', drawer='ngăn kéo', keep='đã tối giản', right='phép cộng hôm thứ Ba', lost='thiếu một từ', counted='đếm đủ mà không đi',
+               planks=[[(60, 580, '0 + n = n, với mọi n', 'người thư ký nói "được"')], [(60, 280, 'Hai dòng của phép cộng', 'một dòng cho zero, một dòng cho succ'), (360, 280, 'Quy nạp', 'ngọn đèn của 0 và một bước truyền')],
                        [(60, 580, 'Tờ giấy đầu tiên', 'đúng những số do hai dòng làm ra')]],
-               titles=['Một ô cửa có song sắt, phía sau là hai ống tay áo màu xám. Phía trước là một bà có hai cây bút chì, rồi đến Alice và Oliver', 'Ba tờ biên lai cho 0, 1 và 2: zero, succ zero, và succ của succ zero. Tờ đầu nhờ dòng thứ nhất, hai tờ sau nhờ dòng thứ hai',
+               titles=['Một ô cửa có song sắt, phía sau là hai ống tay áo màu xám. Phía trước là một bà có hai cây bút chì, rồi đến Alice, Oliver và Giáo sư Abel', 'Ba tờ biên lai cho 0, 1 và 2: zero, succ zero, và succ của succ zero. Tờ đầu nhờ dòng thứ nhất, hai tờ sau nhờ dòng thứ hai',
                        'Ba đẳng thức xếp dưới nhau. Vế trái được thay hai lần, nhờ add_succ và nhờ ih. Ở đẳng thức cuối, hai vế giống nhau', 'Bên trái là các tấm vé 3 trên 4, 6 trên 8, 9 trên 12 và 12 trên 16. Một mũi tên dẫn tới ngăn kéo có tấm vé 3 trên 4',
-                       'Hai con phố bắt đầu từ 3. Ở trên, hai bước dẫn tới 5. Ở dưới, hai vòng tròn ở yên tại nhà số 3', 'Những tấm ván: 0 cộng n bằng n nằm trên hai dòng của phép cộng và trên quy nạp, và hai tấm này nằm trên tờ giấy đầu tiên']),
+                       'Hai con phố bắt đầu từ 3. Ở trên, hai bước dẫn tới 5. Ở dưới, hai vòng tròn ở yên tại nhà số 3', 'Những tấm ván: 0 cộng n bằng n dựa trên hai dòng của phép cộng và trên quy nạp, và hai tấm này dựa trên tờ giấy đầu tiên']),
 }
 
 
@@ -53,7 +53,7 @@ def queue(t, num):
         s.line(372 + tip * 15, 92, 372 + tip * 24, 70, '#c79a2b', 5)
         s.dot(372 + tip * 25, 67, INK, 2.4)
     s.poly([(296, 88), (324, 82), (329, 112), (301, 118)], '#fff', INK, 1.6)
-    s.add(kit.person('alice', 480, 250, 1.15, -1), kit.person('oliver', 580, 250, 1.15, -1))
+    s.add(kit.person('alice', 458, 250, 1.12, -1), kit.person('oliver', 540, 250, 1.12, -1), kit.person('abel', 636, 250, 1.12, -1))
     return s
 
 
