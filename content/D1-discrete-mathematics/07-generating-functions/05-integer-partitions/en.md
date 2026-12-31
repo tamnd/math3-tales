@@ -19,13 +19,13 @@ We say first what a way to pay is. Only the coins count, and not the order in wh
 
 ![Figure 1. The eleven ways to pay 6 pence, with the largest coin first.](figs/01-en.svg)
 
-To write a whole number as a sum of positive whole numbers, without regard to the order, is called a **partition** of the number. At home a partition is a thin wall. Here it is a payment, and the terms of the sum are the coins. The number of partitions of $n$ is written $p(n)$. So $p(6)=11$.
+To write a whole number as a sum of positive whole numbers, without regard to the order, is called a **partition** of the number. One meets partitions wherever a thing is split into parts and only the sizes of the parts matter. Here a partition is a payment, and the terms of the sum are the coins. The number of partitions of $n$ is written $p(n)$. So $p(6)=11$.
 
 How does one know that none is missing? One hangs up a line for each kind of coin. With pennies alone each bill can be paid in exactly one way, so the line of the coin $1$ is the line of ones. With twos alone one can pay $0,2,4,6,\dots$ pence, each in one way. The coin $k$ alone pays $0,k,2k,3k,\dots$, and its line is
 
 $$1+x^k+x^{2k}+x^{3k}+\cdots=\frac1{1-x^k}.$$
 
-A payment with ones and twos is a heap of ones and a heap of twos, and the sizes add up. So the two lines are multiplied, as on Monday. On peg $6$ of the product hangs a $4$, for no, one, two or three twos, and ones for the rest.
+A payment with ones and twos is a heap of ones and a heap of twos, and the sizes add up. So the two lines are multiplied, as on Monday. On peg $6$ of the product hangs a $4$. The payment can have zero, one, two or three twos, and the rest is paid in ones.
 
 ![Figure 2. The line of the coin 1, the line of the coin 2, and their product: the ways to pay with ones and twos.](figs/02-en.svg)
 
@@ -40,17 +40,19 @@ Each further coin brings one more factor. This can be done in a table, and it ta
 | 1 to 5 | 1 | 1 | 2 | 3 | 5 | 7 | 10 |
 | 1 to 6 | 1 | 1 | 2 | 3 | 5 | 7 | 11 |
 
-There is a coin for every number, so there are endlessly many factors. This does no harm. The coin $7$ is too large for a bill of $6$ pence, and its line begins $1+x^7$. It changes nothing on the pegs before $7$. Each peg is finished after a number of steps, and in this sense the line of all payments is
+There is a coin for every number, so there are endlessly many factors. Can one multiply so many lines? The coin $7$ is too large for a bill of $6$ pence, and its line begins $1+x^7$. It changes nothing on the pegs before $7$. So each peg changes only during the first few multiplications, and then its card stays as it is. These final cards make the line of all payments, and one writes it as
 
 $$\frac1{(1-x)(1-x^2)(1-x^3)(1-x^4)\cdots}.$$
 
-No one could write all payments of one pound, $100$ pence, on a list. But a small program fills the table up to there in a moment, and it finds $p(100)=190\,569\,292$.
+A small program fills the table up to $100$ pence in a moment, and it finds $p(100)=190\,569\,292$.
 
 ## A tray of buttons
 
 The soap maker did not want more than two coins, because he had a hole in one pocket. In how many ways can one pay $6$ pence with at most two coins?
 
-The laundress took a tray. For each coin she laid a row of buttons, as many as the coin is worth, with the longest row on top. Then she walked round the tray and read it by columns. The buttons are the same, so the sum is the same. But now each column is a coin. If there were at most two rows, then each column has at most two buttons. So there are as many payments with at most two coins as payments that use only ones and twos, and those are in the table: $4$.
+The laundress took a tray. For each coin she laid a row of buttons, as many as the coin is worth, with the longest row on top. Then she walked round the tray and read it by columns. Now each column is a coin. The buttons are the same, so the sum is the same. If there were at most two rows, then each column has at most two buttons, and only ones and twos are left.
+
+It works in the other direction too. Lay a payment of ones and twos on the tray and read it by columns: then there are at most two coins. And whoever reads by columns twice has the first payment again. So each payment on one side belongs to exactly one on the other side. The payments that use only ones and twos are in the table, and there are $4$.
 
 ![Figure 3. Above: the payments with at most two coins. Below: the same trays, read by columns. Now no coin is larger than 2.](figs/03-en.svg)
 
@@ -77,11 +79,11 @@ Write this for the coins $1$ to $6$ under each other, and multiply. Above stand 
 
 $$(1+x)(1+x^2)\cdots(1+x^6)=\frac{(1-x^8)(1-x^{10})(1-x^{12})}{(1-x)(1-x^3)(1-x^5)}.$$
 
-![Figure 5. The brackets with 2, 4 and 6 stand above and below. Below, only odd ones are left.](figs/05-en.svg)
+![Figure 5. The brackets with a red cross stand above and below, and they cancel. Below, only odd ones are left.](figs/05-en.svg)
 
-The part below is grandfather's line for the coins $1,3,5$. The part above is $1$ and then nothing until peg $8$, so it changes no card before peg $8$. For a bill of at most $6$ pence no coin above $6$ is needed. So for each of these bills both notes allow the same number of ways.
+If one divides $1$ by the part below, one gets grandfather's line for the coins $1,3,5$. The part above is $1$ and then nothing until peg $8$, so multiplying by it changes no card before peg $8$. For a bill of at most $6$ pence no coin above $6$ is needed. So for each of these bills both notes allow the same number of ways.
 
-For a larger bill $n$ one takes the coins $1$ to $n$ in place of $1$ to $6$. Each even bracket below also stands above. The brackets that are left above all have numbers greater than $n$, and they do not touch the pegs up to $n$. So **for each bill the two notes allow the same number of ways**.
+For a larger bill $n$ one takes the coins $1$ to $n$ in place of $1$ to $6$. Each even bracket below also stands above, and the two cancel. This uses up all the even numbers to $n$. So a bracket that is left above has a power of $x$ greater than $n$, and it changes nothing on the pegs from $0$ to $n$. Therefore **for each bill the two notes allow the same number of ways**.
 
 ## The little oven
 
@@ -91,7 +93,7 @@ The laundress opened the oven in which she heats her irons. If two equal coins l
 
 She showed it with $15$ pence in odd coins: $5+3+3+1+1+1+1$. The two threes became a $6$. The four ones became two twos, and the twos became a $4$. The $5$ was alone and stayed cold. In the end $6+5+4$ lay on the plate.
 
-![Figure 6. Equal coins melt in pairs until all are different. Each coin can be cut in halves until all are odd.](figs/06-en.svg)
+![Figure 6. Equal coins melt in pairs until all are different. The coins from the oven are orange. The saw cuts them in halves until all are odd.](figs/06-en.svg)
 
 The way back uses the saw. Cut each even coin into two halves, and cut again until all pieces are odd. The $6$ gives two threes, the $4$ gives four ones, and we have the old payment. That is no luck. Ones become only ones, twos, fours, eights and so on, and threes become only threes, sixes, twelves. Nothing gets mixed. How the ones end is certain too, whatever pairs you choose first. If their number is odd, exactly one $1$ is left over, and if it is even, none is. After that the same holds for the twos, and so on. So sawing and melting undo each other, and each payment of grandfather has exactly one partner at grandmother's.
 
@@ -120,7 +122,7 @@ The soap maker received his $6$ pence as one single coin, and he blew on it befo
 
 | One note says: take the odd alone,
 |     As many as you please.
-| One says: take any coin that's known,
+| One says: take any coin you own,
 |     But never two of these.
 |
 | So different, and yet they tie
@@ -171,6 +173,6 @@ The parts are the coins of the story. To read a factor, open it as a line: $\fra
 
 **Euler on unequal parts.** Leonhard Euler gave the partitions of numbers a chapter of their own in his *Introduction to the Analysis of the Infinite*. There he multiplies the brackets $1+x$, $1+x^2$, $1+x^3$ and so on, and he shows that a number has as many partitions into unequal parts as into odd ones. In the same chapter he asks which weights a merchant needs. With one weight each of $1$, $2$, $4$, $8$ and so on, one can weigh every whole number, and in one way only.
 
-**A long table.** Percy MacMahon, whom his friends in mathematics called Captain, published the numbers of partitions of the first $200$ whole numbers. The table was used. Srinivasa Ramanujan looked at its numbers and guessed new properties of $p(n)$, and he proved some of them. Together with Godfrey Hardy he also found a formula that gives $p(n)$ nearly.
+**A long table.** Percy MacMahon published the numbers of partitions of the first $200$ whole numbers. The table was used. Srinivasa Ramanujan looked at its numbers and guessed new properties of $p(n)$, and he proved some of them. Together with Godfrey Hardy he also found a formula that gives $p(n)$ nearly.
 
 *Source: L. Euler, "Introductio in analysin infinitorum", vol. 1, Chapter 16, translated by Ian Bruce. J. J. O'Connor and E. F. Robertson, "Percy Alexander MacMahon" and "Srinivasa Aiyangar Ramanujan", MacTutor History of Mathematics.*

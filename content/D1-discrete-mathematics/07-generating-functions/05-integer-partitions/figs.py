@@ -14,24 +14,24 @@ TEXT = {
         ones='coin 1', twos='coin 2', both='coins 1, 2', few='at most two coins', low='only ones and twos',
         odd='only odd coins', once='no coin twice', top='above', bottom='below', melt='melt', saw='saw',
         road=[('A payment', 'the order does not count'), ('One line per coin', '1/(1 − x³) for the 3'), ('Fill the table', 'one addition each'),
-              ('The tray', 'rows become columns'), ('The brackets', 'even ones cancel'), ('The oven', 'who belongs to whom')],
+              ('The tray', 'rows become columns'), ('The brackets', 'only odd ones below'), ('The oven', 'who belongs to whom')],
         titles=['Eleven rows of coins with the sum 6, from one coin 6 to six coins 1',
                 'Three lines: 1, 1, 1, 1, 1, 1, 1; then 1, 0, 1, 0, 1, 0, 1; and their product 1, 1, 2, 2, 3, 3, 4',
                 'Four trays of buttons with one or two rows, and below them the same trays with the rows as columns',
                 'Two lists of four payments of 6. Only odd coins: 5+1, 3+3, 3+1+1+1, six ones. No coin twice: 6, 5+1, 4+2, 3+2+1',
-                'Brackets with 2, 4, 6, 8, 10, 12 above a line and with 1 to 6 below it. The brackets with 2, 4 and 6 are crossed out',
+                'Brackets with 2, 4, 6, 8, 10, 12 above a line and with 1 to 6 below it. The brackets with 2, 4 and 6 have a red cross',
                 'The coins 5, 3, 3, 1, 1, 1, 1 melt into 6, 5, 4',
                 'Six steps: a payment, one line per coin, fill the table, the tray, the brackets, the oven']),
     'vi': dict(
         ones='đồng 1', twos='đồng 2', both='đồng 1, 2', few='nhiều nhất hai đồng', low='chỉ có đồng 1 và đồng 2',
-        odd='chỉ xu lẻ', once='không xu nào lặp', top='trên', bottom='dưới', melt='nấu', saw='cưa',
+        odd='chỉ đồng số lẻ', once='không đồng nào lặp', top='trên', bottom='dưới', melt='nấu chảy', saw='cưa',
         road=[('Một cách trả', 'không kể thứ tự'), ('Mỗi loại xu một dây', '1/(1 − x³) cho đồng 3'), ('Điền bảng', 'mỗi thẻ một phép cộng'),
-              ('Cái khay', 'hàng thành cột'), ('Các ngoặc', 'gạch hết số chẵn'), ('Cái lò', 'ai ghép với ai')],
+              ('Cái khay', 'hàng thành cột'), ('Các ngoặc', 'dưới chỉ còn số lẻ'), ('Cái lò', 'ai ghép với ai')],
         titles=['Mười một hàng xu có tổng 6, từ một đồng 6 đến sáu đồng 1',
                 'Ba sợi dây: 1, 1, 1, 1, 1, 1, 1; rồi 1, 0, 1, 0, 1, 0, 1; và tích của chúng 1, 1, 2, 2, 3, 3, 4',
                 'Bốn khay khuy áo có một hoặc hai hàng, bên dưới là các khay ấy với hàng đổi thành cột',
-                'Hai danh sách, mỗi bên bốn cách trả 6 xu. Chỉ xu lẻ: 5+1, 3+3, 3+1+1+1, sáu đồng 1. Không xu nào lặp: 6, 5+1, 4+2, 3+2+1',
-                'Các ngoặc với 2, 4, 6, 8, 10, 12 trên một vạch và với 1 đến 6 dưới vạch. Các ngoặc với 2, 4 và 6 bị gạch',
+                'Hai danh sách, mỗi bên bốn cách trả 6 xu. Chỉ đồng số lẻ: 5+1, 3+3, 3+1+1+1, sáu đồng 1. Không đồng nào lặp: 6, 5+1, 4+2, 3+2+1',
+                'Các ngoặc với 2, 4, 6, 8, 10, 12 trên một vạch và với 1 đến 6 dưới vạch. Các ngoặc với 2, 4 và 6 có dấu nhân đỏ',
                 'Các đồng 5, 3, 3, 1, 1, 1, 1 nấu chảy thành 6, 5, 4',
                 'Sáu bước: một cách trả, mỗi loại xu một dây, điền bảng, cái khay, các ngoặc, cái lò']),
 }
@@ -113,7 +113,7 @@ def notes(t, num):
 
 
 def brackets(t, num):
-    s = Sheet(700, 190)
+    s = Sheet(700, 192)
     sup = str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')
     s.text(64, 62, t['top'], at='end', size=15, italic=True)
     s.text(64, 144, t['bottom'], at='end', size=15, italic=True)
@@ -125,36 +125,36 @@ def brackets(t, num):
             words = '1 − x' + ('' if n == 1 else str(n).translate(sup))
             s.cell(x, y, 92, 38, words, colour, .1 if gone else .3, INK, not gone)
             if gone:
-                s.line(x + 6, y + 34, x + 86, y + 4, RED, 1.8)
+                s.text(x + 46, 28 if y < 96 else 178, '×', RED, size=22, bold=True)
     return s
 
 
 def oven(t, num):
     s = Sheet(700, 330)
     y1, y2, y3 = 48, 160, 276
-    x5, x3, x1 = 70, (196, 266), (410, 470, 530, 590)
-    s.rect(20, 14, 640, 68, SAND, None, 0, 8)
-    s.rect(20, 238, 640, 76, SAND, None, 0, 8)
+    x5, x3, x1 = 70, (176, 246), (370, 430, 490, 550)
+    s.rect(20, 14, 570, 68, SAND, None, 0, 8)
+    s.rect(20, 238, 570, 76, SAND, None, 0, 8)
     coin(s, x5, y1, 5)
     for x in x3:
         coin(s, x, y1, 3)
-        s.arrow(x, y1 + 20, 231 + (6 if x > 231 else -6), y3 - 26, GREY, 1.8, head=9)
+        s.arrow(x, y1 + 20, 211 + (6 if x > 211 else -6), y3 - 26, GREY, 1.8, head=9)
     for x in x1:
         coin(s, x, y1, 1)
     s.arrow(x5, y1 + 24, x5, y3 - 25, GREY, 1.8, '5 5', 9)
-    for a, b, x in ((410, 470, 440), (530, 590, 560)):
+    for a, b, x in ((370, 430, 400), (490, 550, 520)):
         s.arrow(a, y1 + 16, x - 5, y2 - 18, GREY, 1.8, head=9)
         s.arrow(b, y1 + 16, x + 5, y2 - 18, GREY, 1.8, head=9)
         coin(s, x, y2, 2, True)
-        s.arrow(x, y2 + 17, 500 + (6 if x > 500 else -6), y3 - 23, GREY, 1.8, head=9)
+        s.arrow(x, y2 + 17, 460 + (6 if x > 460 else -6), y3 - 23, GREY, 1.8, head=9)
     six, five, four = melt(START)
     coin(s, x5, y3, five)
-    coin(s, 231, y3, six, True)
-    coin(s, 500, y3, four, True)
-    s.arrow(672, 90, 672, 232, INK, 2)
-    s.text(664, 150, t['melt'], at='end', size=15, bold=True)
-    s.arrow(330, 232, 330, 90, INK, 2)
-    s.text(338, 166, t['saw'], at='start', size=15, bold=True)
+    coin(s, 211, y3, six, True)
+    coin(s, 460, y3, four, True)
+    s.arrow(630, 90, 630, 238, INK, 2)
+    s.text(630, 78, t['melt'], size=15, bold=True)
+    s.arrow(670, 238, 670, 90, INK, 2)
+    s.text(670, 258, t['saw'], size=15, bold=True)
     return s
 
 
