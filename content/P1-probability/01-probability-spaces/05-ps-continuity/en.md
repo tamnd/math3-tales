@@ -1,275 +1,169 @@
 ---
 title: A Little More Each Night
+form: 2
+quote: "This side up. If not today, then some other day."
+by: "Label on the trunk of the retired judge"
 ---
 
-::: sofar
-**The story so far.** Alice has given each of the five places one fifth, and written below it that this is what they know and not what the tiger does. The officer wants to have it framed. But one box on the form is still empty. How long do they have to watch until they are sure? Oliver has said five nights, because five fifths are one. That was on Thursday, and it is in the big book. Now it is Friday, and the officer has slept on it.
+The trunk of the retired judge had been travelling after him for eleven years, and one evening, shortly before the gong, it arrived. It was covered with the stamps of many harbours. In it lay forty volumes of law. The porter walked around it twice. Then he put one hand under it, and took the hand away again.
+
+For a suitcase he throws his coin until it shows a head. A trunk like this one, he explained, had to be slept on. So there would be one throw each evening, when the gong sounds. If it is a head, he carries the trunk up to room $3$. If it is a tail, everybody goes to bed.
+
+The judge wanted this in writing. He put a sheet on the counter: *The trunk will go up on some evening.* But in this town nobody signs a sentence like that without a number beside it, and the porter chewed his pencil. What should he write?
+
+## Evening by evening
+
+Alice began with what they knew. The coin is good, and no throw remembers the one before. In three evenings there are eight equally heavy rows of heads and tails, and only one of them, TTT, leaves the trunk in the hall. So it is up after three evenings with the chance $\tfrac78$. In the same way it goes with every number of evenings, because there is always a single row without a head.
+
+| Evenings | It is still in the hall | It is up | What this evening added |
+|---:|---:|---:|---:|
+| 1 | 1/2 | 1/2 | 1/2 |
+| 2 | 1/4 | 3/4 | 1/4 |
+| 3 | 1/8 | 7/8 | 1/8 |
+| 4 | 1/16 | 15/16 | 1/16 |
+| 10 | 1/1024 | 1023/1024 | 1/1024 |
+
+Each night a little more, and on no night is it $1$.
+
+"Then I cannot get a $1$," said the judge, who knew how to read a table. "Name any evening you like. On that evening there is a doubt."
+
+![Figure 1. The chance that the trunk is up. Each evening adds a piece, and no evening reaches the upper line.](figs/01-en.svg)
+
+He was right about each evening. But there was no date on his sheet. *It is up by the tenth evening* is one event, and *it goes up on some evening* is another, and the second is larger than all those with a date. If the trunk is up by the third evening, then it is also up by the fourth, by the fifth and by the tenth. The events grow, each lies in the next. And *some evening* is what one gets when one puts them all together.
+
+So what is the chance of the large one? It contains each of the others, so it is at least $\tfrac12$, at least $\tfrac78$, at least $\tfrac{1023}{1024}$. Is there a number below $1$ that is at least as large as all of these? No, because the doubt halves every evening and gets below any gap that one can name. And a chance is never above $1$. So the porter may write a $1$.
+
+## Can something arrive at the end?
+
+The judge did not take up his pen yet. He had had his experiences with things that go on without end.
+
+This time, he said, the ceiling had helped. The numbers ran to $1$, and there was no room above. But he had one more wish, for on even evenings he plays cards and does not like to be disturbed. How likely is it that the trunk goes up on some evening, and that this evening is an odd one? Alice added the pieces of the odd evenings only. After one evening she had $\tfrac12$, after three $\tfrac58$, after five $\tfrac{21}{32}$, and this runs to $\tfrac23$. Above $\tfrac23$ there is plenty of room. Who can promise that nothing else slips in at the very end, after all the evenings?
+
+The question was not a foolish one. He had seen it happen, at home, with his own slipper. We remember his verdict: for each finite set of rooms $0$. Now let us search the hotel one room after another. *It is in one of the first ten rooms* has the chance $0$, *in one of the first thousand* has the chance $0$. These events grow too. And all of them together are the whole hotel, where the slipper is for sure, with the chance $1$.
+
+![Figure 2. The verdicts of the judge about the first n rooms, and about all rooms. The whole weight comes at the end, from nowhere.](figs/02-en.svg)
+
+That is a jump. The numbers stand still at $0$, and what they run to is $0$, but the large event has a $1$. So it does not go without saying that the chances of growing events run to the chance of all of them together. Something has to forbid the jump.
+
+## Ring by ring
+
+It hangs on the wall, in the third place. Alice drew the growing events as yards, each around the one before, and then she did not look at the yards any more. She looked at what is new in each of them.
+
+![Figure 3. Growing events. The first yard and the rings around it do not overlap, and together they are the whole.](figs/03-en.svg)
+
+The first yard is *up by evening $1$*. The first ring is *up by evening $2$, but not before*, the next one *up by evening $3$, but not before*. No outcome lies in two rings, because the trunk goes up only once. And the first yard with all its rings is *some evening*. The rings are disjoint and they stand in an endless list. That is the case for which the long rule was written:
+
+$$\mathbb P(\text{some evening})=\text{yard}+\text{ring}+\text{ring}+\cdots$$
+
+Now what is an endless sum? One adds one piece after another and looks where this runs to. After the first piece one has the chance of the first yard, after two pieces the chance of the second yard, after ten the chance of the tenth. So the endless sum runs through the very numbers in the table. Nothing can come in at the end, for each piece of weight lies in some ring, and each ring has its evening.
+
+Only one thing was used about the trunk: that each event lies in the next. So this holds for all events that grow. **If events grow, their chances run to the chance that at least one of them happens.** One says that a probability is **continuous**, because it does not jump. The odd evenings get their $\tfrac23$, and nothing on top.
+
+It even goes the other way round. Take away the third rule, keep the short one for two events, and demand instead that growing events never jump. Then for an endless list of disjoint pieces one looks at the first piece, the first two, the first three. These unions grow, by the short rule their chances are the sums, and without a jump they run to the chance of all. That is the third rule again. So the judge had broken one rule, and one may call it by either name.
+
+## The other way: down
+
+"And how likely is it," asked the judge, "that the trunk stays down here for ever?"
+
+*Still in the hall after $n$ evenings* are events that shrink. What do they all have in common? Only the evenings without end on which nothing but tails comes. Here one needs no new reason. The opposites of shrinking events grow, and to each chance belongs $1$ minus the other. If the opposites do not jump, then neither do these: **if events shrink, their chances run to the chance that all of them happen.** So the trunk stays down for ever with the chance $0$.
+
+Oliver had waited for this with his cup of dice. What about a six, if one throws without end?
+
+| Throws of one die | No six so far |
+|---:|---:|
+| 1 | 0.83333 |
+| 4 | 0.48225 |
+| 10 | 0.16151 |
+| 25 | 0.01048 |
+| 50 | 0.00011 |
+
+In each row stands $\tfrac56$ multiplied by itself as many times as there are throws. It is so slow at first that one could lose patience, but it runs to $0$. *Never a six* has the chance $0$, and *a six at some time* has the chance $1$. No single throw gives the last bit to it. There is no last bit. The $1$ belongs to all the throws together, and there is no row of the table for that.
+
+![Figure 4. No six so far. The columns run to 0, and that is the chance of never a six.](figs/04-en.svg)
+
+Is it certain, then? There is an old habit of words here. The row without any six is a possible row, as each of Bodmur's evenings was. It only has the chance $0$. So one does not say *certain* but **almost surely**, and this word means the chance $1$ and nothing less.
+
+Bodmur had listened, and he was troubled. He knew events that shrink, he said, and his do not run to $0$. He counts his rooms: from room $1$ on there are endlessly many, from room $2$ on endlessly many, from room $1000$ on still endlessly many. And which room is in all these sets? None. Room $1000$ is missing as soon as one begins at $1001$.
+
+![Figure 5. The rooms from n on. Each row is endless, and no room is in all the rows.](figs/05-en.svg)
+
+So the number of rooms jumps from endless to $0$. Counting rooms keeps the long rule, and it never gets below $0$. But it does not keep the second rule: all rooms together are not $1$ but endlessly many. And we needed the $1$ on the way down, each time we took *$1$ minus the chance*. Endless minus endless is not a number. The way up holds for counting as well. For the way down we have a reason only when the whole is finite.
+
+::: {.verse}
+**The Judge Asks for a Date**
+
+| *Will it be up by Monday night?*
+|     I could not swear to that.
+| *By Friday, then?* More likely so,
+|     But do not bet your hat.
+|
+| For any night that you can name
+|     A doubt goes up to bed.
+| It halves with every further night,
+|     But it is never dead.
+|
+| *And some night, with no date at all?*
+|     For that I give a one.
+| Just do not ask me on which night
+|     The carrying is done.
 :::
 
-"Five nights," read the officer. "Certain."
+## The road so far
 
-"Certain," said Oliver. Each evening they would sit down at one of the five gates. Each evening the tiger was there with one fifth. He had checked it with his fingers, and one hand had been enough.
+![Figure 6. From the evenings with a date to the evening without one.](figs/06-en.svg)
 
-"Good. Then I have only one question," said the officer. "What if you stay for six nights?"
+The porter wrote a $1$ beside the sentence and signed. When the gong sounded he threw. It was a tail, and everybody went to bed. On the second evening it was a tail too. On the third evening it was a head, and he sighed, spat into his hands and asked for the key of room $3$.
 
-Oliver reached for his other hand. "Six fifths," he said, and heard it himself.
-
-The officer turned round to the board with the three rules. She did it slowly, so that nobody had to feel hurt. *Everything together weighs one.*
-
-"So in six nights you are more than certain," she said. "I haven't got a box for that."
-
-"One stops after five nights," said Oliver. "Because one has seen it."
-
-"And if one hasn't?"
-
-"One *has*. It's certain."
-
-"When did our ship get in on Monday?" asked the professor behind his newspaper. It was the first thing that he had said since breakfast.
-
-"At twenty past seven," said Oliver, and he thought of the board on the landing. *4.10, probably.* At least they had written "probably".
-
-## The same tiger twice
-
-Alice had drawn a square with five columns and five rows. "The columns are the first evening," she said, "and the rows are the second. I always number our gate with a one. In the first column we see it on the first evening. In the first row we see it on the second."
-
-"Five squares and five squares," said Oliver. "Ten of twenty-five. Two fifths."
-
-She put her finger on the corner. "And this one?"
-
-He looked at it. There the tiger came on both evenings. It had been so polite as to come twice, and he had thanked it twice.
-
-"Nine," he said. "It's *always* the corner. Why do I never see the corner?"
-
-"Nine of twenty-five," said Alice. "That's 0.36, and not 0.4. In five nights there are a lot more corners. It can come three times, and then you count it three times."
-
-"I'd be glad about each time."
-
-"But you aren't three times as *sure*."
-
-![Figure 1. Two evenings. The first column and the first row have the corner in common.](figs/5-square.svg)
-
-"With five evenings it's a square with five sides that go in five directions," said Oliver. "I can't draw that."
-
-"No," said Alice. She couldn't either. She got up and walked about, and stopped at last at the window.
-
-## The round window
-
-Over the second bench was a small round window, as on a ship. The kettle had been on since six o'clock, and the glass was white with mist from edge to edge. Euclid sat on the sill, and with his nose he had made a small clear spot in the middle. Through it he was watching a gull that stood outside in the fog.
-
-"That's it," said Alice.
-
-"That's his nose," said Oliver.
-
-"The whole window is everything that can happen. Where it is clear, we have seen the tiger. Now it's evening, and we haven't watched yet, so it's all white. After the first night a fifth is clear." She took her sleeve and wiped a round hole, and she measured it with one eye closed. "And the second night?"
-
-"Another fifth."
-
-"A fifth of *what*?"
-
-Oliver opened his mouth, and then he left it open for a while. The second night had the clear part too. But if they had seen the tiger already, they were done. They were in bed and told each other about it. The second night could only help where the glass was still white.
-
-"A fifth of the mist," he said.
-
-"Yes! What's clear stays clear. We never see it *less*. But the new night can only wipe where there's still something to wipe." She wiped a ring round the hole. It was narrower than she had thought. "So four fifths of the mist stay. And the next night four fifths of that."
-
-![Figure 2. The round window. Each night wipes one fifth of the mist that is still there.](figs/5-window.svg)
-
-They calculated on the edge of the form. After one night four fifths were white, that was 0.8. After two nights 0.64, after three 0.512, after four a little more than 0.4. After five nights there was 0.32768 of mist left on the window.
-
-"So how sure are we?" asked Oliver.
-
-"0.672," said Alice. "Two thirds, about."
-
-Oliver looked at the entry in the big book. He had said it so firmly. "A third of the time," he said, "I would have stood there on Wednesday morning and been certain, and there would have been no tiger."
-
-And now you. Oliver wants at least to be able to say that they will *probably* see it, and "probably" means more than a half in this kingdom. After how many nights may he say that?
-
-He had it at once, because it was already on the paper. After three nights 0.488 is clear, and that is just not enough. After four it is 0.59. "Four nights," he said. "Then I'll paint a sign."
-
-## One more nine
-
-"I don't need 'probably'," said the officer. "The box says *sure*."
-
-So they wiped on. After ten nights 0.893 was clear. After eleven it was more than nine tenths. The rings had become so thin by now that Alice needed her little finger, and then the corner of her handkerchief. After twenty-one nights 0.99 was clear.
-
-"Now it takes ten or eleven nights for each new nine," said Oliver, who had begun to enjoy it. "Thirty-one for 0.999. I'm going to get it all clean."
-
-"You won't," said Alice.
-
-"Who says so?"
-
-"On each night you leave four fifths of the mist where it is. Four fifths of something isn't nothing. After a thousand nights there's still a bit of white somewhere. You can't see it, but you may not say *certain*."
-
-"Then we can never fill in the box!"
-
-"We can," said Alice. "But not like this. There's no night on which it's certain. You can only ask it the other way round." She turned to the officer. "You tell us how sure you want to have it. Then we'll tell you how many nights. But you must want less than one."
-
-The officer had kept this house for nineteen years, and nobody had ever asked *her* for a number. She took a moment for it. She thought of the hill, and of the council, and of the gentleman.
-
-"0.99," she said.
-
-"Twenty-one nights," said Oliver and Alice together.
-
-"And if I had said certain?"
-
-"Then I'd have to write that we stay for ever," said Alice. "And even that would be right. Each spot on the glass that gets clear at all gets clear on some night. You may add up all the rings, one after the other, without an end. It's on your wall. Together they weigh one. And 'never' is only what is still white after *all* the nights, and that weighs less than each of these numbers. So it weighs nought."
-
-![Figure 3. How sure after each night. The steps get smaller, and none of them reaches the line.](figs/5-steps.svg)
-
-The officer calculated it again. She did all twenty-one lines by hand, and at each line she breathed in through her nose. It got to be four o'clock, and it got to be six, and the fog came. On the window a drop ran down through all the rings.
-
-Then she took the big stamp. She breathed on it. The sound was so loud that Euclid fell off the sill.
-
-## All keys alike
-
-A hundred and forty steps go up to the hotel, and they counted them aloud. The professor had said that he would come after them when he had finished the page. Oliver carried the form in front of him with both hands, so that the ink could dry.
-
-*Welcome, probably.*
-
-Behind the door was a hall with a lamp and a lot of dark wood. Along one wall ran a board with hooks. It ran round the corner, and one could not see where it stopped. At the desk stood a thin, sad man. On his shoulder he carried a key ring that was as large as the wheel of a cart, and it clinked as he bowed.
-
-"Bodmur," he said. "Guests! I'm so glad." He really did look a little less sad. "Do sit down. That is, you can't. We've got only one chair."
-
-![Figure 4. The hall of the hotel. There are enough keys.](figs/5-hall.svg)
-
-On the chair sat the gentleman from the third bench, with his hat on his knees.
-
-"But you've been here since Wednesday!" said Alice.
-
-"It's a very good chair," said the gentleman.
-
-Oliver laid the form on the desk. Bodmur read the stamp, and read it again, and stroked it with one finger. "All in order," he said. "Twenty-one nights. A room for two and a gentleman with a newspaper. I have rooms. I have more rooms than anyone. The corridor was cheap by the metre." He lowered his voice. "Room 412 makes its bed each morning. Nobody has ever slept there."
-
-"We'll take that," said Oliver.
-
-"You can't *take* one," said Bodmur unhappily. "That would be unfair to the others. The council has written to me. A key is drawn by lot, and all keys must have the same chance. All of them." He put the ring on the desk, and the desk creaked. "Since then I've been thinking how one does that."
-
-"Since when?" asked Alice.
-
-"Since spring."
-
-"But you've got to give people beds!"
-
-"As soon as it's fair," said Bodmur. "The gentleman has very kindly said that he'll wait."
-
-The gentleman turned his hat round on his knees. He had a line on his forehead. "I've been sitting here for two days with a feeling that I know this from somewhere," he said. "All alike. It will come back to me."
-
-Alice pulled the first key towards her, and it had a 1 on it. The next had a 2. She let them run through her fingers, 30, 31, 32, and they did not stop, and more and more of the ring slid up over the edge of the desk.
-
-"How many are there?" she asked.
-
-"That's a delicate point," said Bodmur.
-
-Then he looked at the clock. It was eleven minutes to nine. After the gong nobody in this town was out in the street. It was not forbidden. People just thought it bad manners towards the tiger.
-
-"I'm so sorry," he said. "No key, no room. No room, no night. If I made an exception, I'd have to make it for all of them."
+Bodmur turned to the board behind him. Endlessly many keys hang there, and on each hangs a small weight of lead. The whole board carries exactly one pound, no more and no less. Oliver would have made all the weights alike, to be fair. Can he?
 
 ## The mathematical secret
 
-Let $A_n$ be the event "we have seen the tiger in the first $n$ nights". Whoever has seen it after three nights has also seen it after four. So these events lie in each other like the clear discs on the window:
+> Let $A_1,A_2,A_3,\dots$ be events.
+>
+> **From below.** If $A_1\subseteq A_2\subseteq A_3\subseteq\cdots$ and $A=A_1\cup A_2\cup\cdots$, then
+>
+> $$\lim_{n\to\infty}\mathbb P(A_n)=\mathbb P(A).$$
+>
+> **From above.** If $A_1\supseteq A_2\supseteq A_3\supseteq\cdots$ and $A=A_1\cap A_2\cap\cdots$, then again
+>
+> $$\lim_{n\to\infty}\mathbb P(A_n)=\mathbb P(A).$$
+>
+> *Why:* the rings $B_1=A_1$ and $B_k=A_k\setminus A_{k-1}$ are disjoint. The first $n$ of them fill $A_n$, and all of them fill $A$. So
+>
+> $$\mathbb P(A)=\mathbb P(B_1)+\mathbb P(B_2)+\cdots=\lim_{n\to\infty}\mathbb P(A_n).$$
+>
+> For shrinking events one uses this for the opposites and takes $1$ minus the chance.
+>
+> **The same rule in another form.** If one has $\mathbb P(\Omega)=1$, no chance below $0$, and the sum rule for two disjoint events, then the third rule holds if and only if the chances of growing events never jump.
 
-$$A_1 \subseteq A_2 \subseteq A_3 \subseteq \cdots$$
+How to read the signs: $\lim$ with $n\to\infty$ below it is the number to which the values run when $n$ grows. $A_1\cup A_2\cup\cdots$ says *at least one happens*, and $A_1\cap A_2\cap\cdots$ says *all happen*. An event with the chance $1$ happens **almost surely**.
 
-Let $A$ be all of them together, that is "some night we see it". Then this is true:
+## Alice's notebook
 
-$$P(A) = \lim_{n \to \infty} P(A_n).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Growing events | The trunk is up by evening 1, 2, 3 | Reach *at some time* through evenings with a date |
+| Rings | Yards around a yard | See why nothing comes in at the end |
+| A jump | The slipper, 0 room after room and then 1 | Notice that the third rule is broken |
+| Shrinking events | No six so far | Reach *never* through finite rows |
+| The whole must be finite | The rooms from n on | Know when the way down fails |
 
-The proof hangs on the window. The first ring is $B_1 = A_1$, and each further ring $B_n$ is what is new in $A_n$. The rings have nothing in common. The first $n$ of them make up $A_n$, and all of them make up $A$. By the third rule the weight of $A$ is the endless sum of the rings, and an endless sum *is* the limit of what one has after $n$ pieces. This is called **continuity from below**. The weight makes no jump at the end.
+## Think about it
 
-What is still white shrinks at the same time. If events get smaller, $C_1 \supseteq C_2 \supseteq \cdots$, then the weight of what lies in *all* of them is also the limit of the weights. This is the same sentence, read on the mist and not on the clear glass, and it is called **continuity from above**.
+1. A crumb falls on the square tray with the area $1$. For each $n$ look at the strip on the left side that is $\tfrac12+\tfrac1{2n}$ wide, with its edge. Do these strips grow or shrink? What do they have in common, and which chance does it have?
+2. How likely is it that the coin shows head and tail in turn for ever, beginning with a head?
+3. On odd evenings Bodmur asks if the crumb lies in the left half of the tray, on even evenings if it lies in the right half. The chance is $\tfrac12$ each time, so it runs to $\tfrac12$. How likely is it that one of the two is true? Why does this not contradict the tale?
 
-If the nights do not ask each other, the mist is multiplied by $\frac45$ each night. So
-
-$$P(A_n) = 1 - \left(\tfrac45\right)^n \qquad \text{and} \qquad P(\text{never}) = \lim_{n \to \infty} \left(\tfrac45\right)^n = 0.$$
-
-| nights | 1 | 2 | 3 | 4 | 5 | 10 | 21 | 31 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| seen | 0.2 | 0.36 | 0.488 | 0.590 | 0.672 | 0.893 | 0.991 | 0.999 |
-
-There is no night with a one below it. The one belongs only to all the nights together.
-
-::: verse
-| One fifth of the mist I wiped away,
-| and one fifth of the rest next day.
-| Each morning there is less to do,
-| and each time I get less of it through.
-|
-| "And when," they ask, "is the window clear?"
-| Not in a month and not in a year.
-| But show me a spot, and I tell you when
-| it was wiped, and I need not wipe it then.
-
-*Alice wrote it with her finger on the glass. By seven it had run.*
+::: {.answers}
+**Answers.** 1. They shrink, for $\tfrac1{2n}$ gets smaller. In all of them lies exactly the left half with the middle line, because each point to the right of it is outside as soon as $\tfrac1{2n}$ is smaller than its distance from the line. The chances $\tfrac12+\tfrac1{2n}$ run to $\tfrac12$, and that is the chance of the left half. 2. The first $n$ throws are right with the chance $\tfrac1{2^n}$. These events shrink, so the answer is $0$. 3. One of the two is always true, with the chance $1$. The events do not grow and do not shrink, so nothing was promised about them.
 :::
 
-## Try it at home: the window
+## History notes
 
-Take a sheet of paper and colour a fifth of it, as well as you can judge. Then colour a fifth of the part that is still white. Go on. After how many times is more than half of it full? When do you stop, and why: because it is finished, or because the pencil is too thick?
+**Five pages.** People like to say that monkeys who type without end will at some time type the works of Shakespeare. In the model this is right: if each key has a fixed chance above $0$ and no stroke remembers the one before, it happens almost surely. In 2003 one computer stood for a month with six macaques in the zoo of Paignton in England. Elmo, Gum, Heather, Holly, Mistletoe and Rowan produced five pages, mainly of the letter s. Towards the end A, J, L and M came too. They also used the machine as a lavatory. The two conditions of the model were not kept, and no word came out.
 
-Then take a die, and call the one "the tiger". Throw until it comes, and write down how many throws you needed. Do this twenty times. How often were six throws enough? Oliver would say each time.
+*Source: "No words to describe monkeys' play", BBC News, 9 May 2003.*
 
-::: {.play #clear-window}
-![](figs/play-still.svg)
+**The sixth axiom.** In his book of 1933 Andrei Kolmogorov did not write the endless sum among his axioms. His first five axioms speak only of finitely many events. The sixth one says: if events shrink and have nothing in common, their chances run to $0$. Given the other five, this says the same as the rule for endless lists. He also remarked that endless cases occur only as idealized models of real things. So the wall in Bodmur's hotel and the book of Kolmogorov have the same third rule in two forms.
 
-**The clear window.** You are told how sure somebody wants to be. Add nights until the clear part of the window is large enough, but do not take one night too many. The last wish cannot be met. *On paper: begin with 1 and multiply by 0.8 again and again. How often do you have to do it until less than 0.1 is left?*
-:::
-
-## Puzzles
-
-1. Alice and Oliver do not sit at one gate together, but at two different ones. So each night one of them sees the tiger with two fifths. How sure are they after three nights that at least one of them has seen it?
-2. They have watched for four nights and seen nothing. "Now it's almost bound to come," says Oliver. "Five nights make 0.672!" How sure may he be for the fifth night?
-3. The porter bets his cap that his coin will go on for ever like this: heads, tails, heads, tails, and so on. What is the chance that this is true for the first ten throws? And for ever?
-
-::: answers
-**1.** After each night three fifths of the mist stay. After three nights that is 27/125, so they are sure with 98/125 = 0.784. **2.** Only with one fifth, as on each night. The 0.672 was for all five nights together, as seen from the first evening. Four of them are over, and the window is still white. **3.** For ten throws it is 1/1024. The events "right up to throw n" get smaller and smaller, and their weights go to nought, so "for ever" has the chance nought. He should keep his cap.
-:::
-
-## Where the story is not quite true
-
-We have multiplied by four fifths each night. That is right if one night does not ask the other. For a die it is a good assumption. For an old tiger we do not know it at all. Perhaps it does not like to go to the same place twice, or perhaps it likes just that. Then all the numbers in the table would be different, but not the sentence about the rings. That one needs no such assumption. We will come back to it when we know the tiger better.
-
-Also, a round hole in the mist does not look like its weight. The disc after the first night has a fifth of the area, but nearly half of the width. Alice measured by area, and she had to close one eye for it.
-
-## On the landing
-
-They ran down the hundred and forty steps faster than they had gone up. Half way down they met the professor, who was going up with his newspaper under his arm. He turned round without a question.
-
-The customs house still had a light in it. The officer had already hung up her coat. She looked at the three of them, and at the form with her own stamp on it, which was quite in order, and she was silent for so long that one could hear the fog drip from the roof.
-
-"He wants all keys alike," said Oliver, out of breath.
-
-"I'm not responsible for the hotel," said the officer. Then she fetched three blankets out of a cupboard on which was written *Not For Blankets*.
-
-The third bench was free. So were the others. The gong sounded, and they lay in the dark and looked at the round window. All the rings had run into each other, and the glass was white again as if nobody had ever wiped it.
-
-"We've got a stamp," said Oliver after a while. "We did everything right."
-
-"Yes," said Alice.
-
-"And we're on the same bench as on Monday."
-
-She did not say anything to this. Something hard was pressing into her side, and she put her hand into her pocket. It was a key. It must have slid off the ring when the desk creaked. She held it against the last light from the lamp, and there was a number on it, and it was a long one.
-
-"Oliver," she said. "How much does a key like this weigh, if they're all alike?"
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Six monkeys and one computer**
-
-People like to say that monkeys with typewriters would write all of Shakespeare at some time, if one gave them for ever. In 2003 students and lecturers from the University of Plymouth tried how it begins. They put one computer into the enclosure of six crested macaques at Paignton Zoo in England. The monkeys were called Elmo, Gum, Heather, Holly, Mistletoe and Rowan. After a month there were five pages. They consisted mainly of the letter s. Towards the end A, J, L and M appeared too, and nothing that looked like a word. The monkeys had also destroyed a part of the machine and used it as a lavatory. The five pages came out as a book: "Notes Towards The Complete Works of Shakespeare".
-
-*Source: BBC News, "No words to describe monkeys' play", 9 May 2003, news.bbc.co.uk.*
-:::
-
-::: links
-**Next tale:** 1.6, *A Weight on Each Thing*, where a board with endlessly many hooks breaks, and a cheap weight helps.
-
-**Look back:** N1 3.1, *The Water That Never Runs Over*. There the water rises each hour and stays below the edge. Here it is the clear part of a window, and we know where the edge is.
-
-**A postcard from the station P4** (Stochastic Processes): *"Dear Oliver, in our town a man walks one step forward or one step back, as a coin tells him. He says that he will be home for supper with certainty. He has not said on which day."*
-
-**In the Math3 Handbook:** P1, section 1.5, theorem `thm:continuity-of-probability` and the examples `ex:ps-head-eventually` and `ex:ps-worked-limit`.
-:::
+*Source: Glenn Shafer and Vladimir Vovk, "The Sources of Kolmogorov's Grundbegriffe", Statistical Science 21 (2006), 70-98, arXiv math/0606533.*
