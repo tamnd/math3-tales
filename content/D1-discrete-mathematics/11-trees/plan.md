@@ -23,7 +23,7 @@ A tale tells again what it needs from this table.
 | 11.1 | A tree hangs together and has no ring. A forest has no ring | A tree has a trunk and a top | The word is explained at the first net |
 | 11.1 | In a tree there is exactly one way between each two islands | There is always another way round | Two ways that part and meet again make a ring |
 | 11.1 | A tree is on the edge from both sides: one cable less and it falls apart, one more and it has a ring | One can save one cable somewhere | A cable is cut, and a cable is added |
-| 11.1 | Of "one piece", "no ring" and "one less" any two give the third, and one alone gives nothing | n - 1 cables are enough | Six cables, seven islands and two dark ones |
+| 11.1 | Of "one piece", "no ring" and "one less" any two give the third, and one alone gives nothing | n - 1 cables are enough | Six cables, seven islands and four dark ones |
 | 11.1 | The cheapest net is not the safest one | A ring is always a mistake | The mayors vote about a storm |
 | 11.2 | A leaf is a dot with one line. Each tree with two or more dots has at least two leaves | A net could have no end | The longest walk stops at both ends |
 | 11.2 | A tree without a leaf is a tree again | One may begin anywhere | Oliver winds up a cable in the middle, and four islands are dark |
@@ -47,7 +47,7 @@ A tale tells again what it needs from this table.
 | 11.5 | A root gives each dot a parent, a depth and children | A tree has its own top | One net held up at two islands |
 | 11.5 | The list of parents is enough to store the tree | One needs a drawing | The list on the wall of the light works |
 | 11.5 | Binary tree: left and right are different places | A left child and a right child are the same drawing | Two plans with two questions |
-| 11.5 | At most 2^d dots at depth d. Twenty questions tell 1 048 576 things apart, and no plan does better | More cleverness beats the count | One island in a register of a million |
+| 11.5 | At most 2^d dots at depth d. Twenty questions tell 1 048 576 things apart, and no plan does better | More cleverness beats the count | Dallisk has a whole number up to a million in her mind |
 | 11.5 | A question is good if it cuts in half | A lucky guess is a plan | Oliver asks for one island after the other |
 | 11.5 | Sorting needs at least as many comparisons as the depth of a tree with n! ends | Three ropes need two comparisons | Three ropes that all look the same |
 | 11.5 | Binary trees with n dots: split at the root, and get 1, 1, 2, 5, 14 | One counts them by drawing | Five plans with three questions |
@@ -89,4 +89,4 @@ The title of 11.6 differs from the plan of the volume: "A Telegram for Each Tree
 
 ## The workshop
 
-Three experiments: peas and sticks (parts, cables, rings), the smallest number of questions, and a game with telegrams for two people. Two plays: the reader buys a net on a new map, and the reader writes a code and sees the net. Then come nine puzzles, one table and one poem.
+Three experiments: a ring game with eight peas and toothpicks (parts, cables, rings), the cheapest net on a new map with thirteen bridges (price 47, 308 nets), and a game with telegrams for two people. Two plays: the reader buys a net on the new map, and the reader writes a telegram for a wish and sees the net. Then come nine puzzles, one table and one poem. The door leads to the dance of Chapter 12, where each person needs one partner.
