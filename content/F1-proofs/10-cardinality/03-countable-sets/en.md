@@ -9,9 +9,9 @@ The fractions came at three o'clock, all of them, and the yard was not large eno
 
 Oliver had offered to line them up. He knew how it is done at school: the smallest in front, the largest at the back, no pushing. The porter gave him a whistle. "First, please, the smallest," called Oliver, and $\frac12$ stepped forward with dignity, since it had been standing near the gate. At once $\frac13$ stood in front of it, for a third is smaller than a half. Then came $\frac14$ and $\frac15$, and then $\frac1{1000}$, which had been overlooked, and which was hardly in place when $\frac1{2000}$ tapped it on the shoulder.
 
-There is no smallest fraction above zero. Whoever claims to be it, half of it is smaller. So nobody could stand in front, and a queue without a front is only a crowd.
+There is no smallest fraction above zero. Whoever claims to be it, half of it is smaller. So nobody could stand in front.
 
-Oliver blew his whistle and gave up the smallest. The queue should simply begin with $\frac12$, he ordered, and the next larger one should stand behind it. $\frac23$ came, but $\frac35$ is between the two. $\frac35$ came, but $\frac47$ is between $\frac12$ and $\frac35$. Between any two fractions there is a third, for example the one exactly in the middle. So nobody may stand next to $\frac12$ at all.
+Oliver blew his whistle and gave up the smallest. The queue should simply begin with $\frac12$, he ordered, and the next larger one should stand behind it. $\frac23$ came, but $\frac35$ is between the two. $\frac35$ came, but $\frac47$ is between $\frac12$ and $\frac35$. Between any two fractions there is a third, for example the one exactly in the middle: add the two and take half, and this is again a fraction. So nobody may stand next to $\frac12$ at all.
 
 ![Figure 1. Three pieces of the line, each drawn larger than the one before. Each fraction that wants to stand next to one half finds another one before it.](figs/01-en.svg)
 
@@ -37,7 +37,7 @@ Professor Abel had watched all this from the bench, with a newspaper over his kn
 
 Nobody had said it. A guest who wants a room needs a number and nothing else. The number may be large, and the neighbour may be a stranger. So we need a queue with a first place, a second place and so on, in which each guest has a place that can be named. It is not necessary that the queue ever comes to an end.
 
-A collection whose members can stand in such a queue is called **countable**. The word means: finite, or of the same size as the numbers 0, 1, 2, 3 and so on. It is not a very lucky word, because nobody can finish the counting. It only says that each member has its turn.
+A collection whose members can stand in such a queue is called **countable**. The word means: finite, or of the same size as the numbers 0, 1, 2, 3 and so on. Nobody can finish the counting. The word only says that each member has its turn.
 
 ## The walk of the cat
 
@@ -75,7 +75,7 @@ Many tiles hold somebody who has been met before, in another coat: $\frac22$ is 
 
 ![Figure 3. The yard with its repeats. On a grey tile stands somebody who has been met before. The dashed line goes through all the tiles of one half.](figs/03-en.svg)
 
-So there are as many positive fractions as there are rooms. Oliver looked at the table for a long time. The gaps on the line had led him astray. How close things stand together on a line, and how many they are, are two different questions.
+So there are as many positive fractions as there are rooms. Oliver looked at the table for a long time. They stand so close together on the line that he had thought them too many. But standing close does not make them more.
 
 ![Figure 4. The first places of the queue, drawn on the line. The queue jumps to and fro. The orange number is the place in the queue.](figs/04-en.svg)
 
@@ -85,7 +85,7 @@ And the negative fractions, and zero? The porter knew this from his round betwee
 
 ## The family tree
 
-$\frac11$, who had turned out to be the first of all the positive ones, asked if one could do without the hats and coats. Is there a list in which nobody appears twice, so that nothing must be struck out?
+$\frac11$, who had turned out to be the first of all the positive ones, asked if one could do without the hats and coats. If you want to know which room $\frac45$ gets from the cat, you must look for repeats on all the tiles before it. Is there a list in which nobody appears twice, so that nothing must be struck out?
 
 There is one, and it is a family tree. $\frac11$ stands on top. Each fraction $\frac ab$ has two children. For the left one you add the top to the bottom, and for the right one you add the bottom to the top:
 
@@ -95,7 +95,7 @@ $$\frac ab\ \text{ has the children }\ \frac a{a+b}\ \text{ and }\ \frac{a+b}b.$
 
 Why does each positive fraction appear, and only once? Ask each one for its parent. Take $\frac57$. Its top is smaller than its bottom, so it is a left child, and one gets the parent if one subtracts again: $7-5=2$, and the parent is $\frac52$. That one is larger than 1, so it is a right child of $\frac{5-2}2=\frac32$. This is a right child of $\frac12$, and this is a left child of $\frac11$.
 
-At each step there is only one possible parent, and the numbers become smaller, so the way up must end. It ends when top and bottom are equal. And if the fraction was in lowest terms at the start, it stays so on the way, because a common divisor of $5$ and $2$ would also divide $5$ and $7$. So the end is $\frac11$ and not $\frac33$. Each fraction in lowest terms has exactly one line of ancestors, and so it has exactly one place in the tree. In Chapter 8 one looks for the longest common rod of two stones by the same subtraction.
+At each step there is only one possible parent, and the numbers become smaller, so the way up must end. It ends when top and bottom are equal. And if the fraction was in lowest terms at the start, it stays so on the way, because a common divisor of $5$ and $2$ would also divide their sum $7$. So the end is $\frac11$ and not $\frac33$. Each fraction in lowest terms has exactly one line of ancestors, and so it has exactly one place in the tree. In Chapter 8 one looks for the longest common rod of two stones by the same subtraction.
 
 What is such a queue good for? Suppose that a lock opens for one fraction, and you do not know which. You cannot try the fractions by size, for you would not know where to begin. But you can try them in the order of the cat, or down the tree, and on some day the lock will open. A program that has to search through all the fractions does just this.
 
@@ -114,8 +114,8 @@ At six o'clock the last fraction had its key, if one may speak of a last one. $\
 | And turn to the next one, and start at the top.
 |
 | One tile, and then two tiles, then three and then four,
-| And nobody waits for you longer than for
-| Some number of steps, be it large, be it small.
+| And each guest has so many before him, no more.
+| You can tell him the number, be it large, be it small.
 | The order is odd, but it comes to them all.
 :::
 
@@ -151,7 +151,7 @@ The rule $\pi$ is a bijection. For the slanting row $d=m+n$ has the places from 
 1. At which place does the cat step on $\frac36$? Does this fraction get a number there?
 2. Which tile has the place 20?
 3. Find all ancestors of $\frac47$ in the family tree.
-4. Why does nobody meet the pair $(1,0)$ who lists the pairs in the order $(0,0),(0,1),(0,2),\dots$ and only then wants to go on?
+4. Oliver lists the pairs in the order $(0,0),(0,1),(0,2),\dots$ and wants to go on with $(1,0)$ after them. Why does he never come to $(1,0)$?
 5. Is the collection of all fractions between 0 and 1 countable?
 
 ::: {.answers}

@@ -25,7 +25,9 @@ Oliver gave each house a number, from 0 for the porter's own up to 99. Then he t
 | house 0, room 1 | 100 |
 | house 99, room 0 | 99 |
 
-Can two guests meet at one door? Read a door backwards. On door 4207 the last two digits are 07, so the guest comes from house 7, and what stands before them is 42, the old room. Each door names exactly one old place, so nobody has to share. And each old place names a door, so nobody is forgotten. The new room is $100n+k$ for the guest from room $n$ of house $k$.
+In the last line he writes 0 and then 99. That is 099, and a door leaves out zeros in front.
+
+Can two guests meet at one door? Read a door backwards. On door 4207 the last two digits are 07, so the guest comes from house 7, and what stands before them is 42, the old room. Door 7 is read as 007, so there sleeps the guest from room 0 of house 7. Each door names exactly one old place, so nobody has to share. And each old place names a door, so nobody is forgotten. The new room is $100n+k$ for the guest from room $n$ of house $k$.
 
 ![Figure 1. A door number is cut into two parts. The front is the old room, and the last two digits are the house.](figs/01-en.svg)
 
@@ -51,7 +53,7 @@ By ten o'clock all the hundred corridors had become one. The porter shook Oliver
 
 At eleven o'clock a boy on a bicycle brought the news from the next valley. Its houses had shut too. They had no use for a last one either. There was a house 1, a house 2, a house 3 and so on, one for each number, and each was full. The porter's own house was number 0.
 
-Oliver took a clean sheet of paper. This time two digits were not enough, and three were not enough. No number of digits is, for behind house 999 there is a house 1000. Well, then one house after the other. All the guests of house 0 get their keys first, then all the guests of house 1.
+Oliver took a clean sheet of paper. This time two digits were not enough, and no other number of digits is, for behind house 999 there is a house 1000. Well, then one house after the other. All the guests of house 0 get their keys first, then all the guests of house 1.
 
 But the first ones have no last guest, so house 1 never gets a key. Yesterday Oliver had walked along the first row of the yard and never come to the second. The same trap was waiting here, and Alice saw it, because she had been standing beside poor $\frac12$ at the time.
 
@@ -64,7 +66,7 @@ And the same way leads out of it. A guest is again a pair of numbers, the house 
 | house 2 | 3 | 7 | 12 | 18 |
 | house 3 | 6 | 11 | 17 | 24 |
 
-![Figure 3. One walk through all the houses. It goes up at a slant, from room 0 of one house to house 0, and then it begins again one house further down.](figs/03-en.svg)
+![Figure 3. One walk through all the houses. It goes up at a slant, from room 0 of one house to house 0, and then it begins again one house further down. The cat walked down each slant. Going up serves as well, because each slant has an end.](figs/03-en.svg)
 
 Where does the guest from house 3, room 2 go? The sum is 5. The rows with the sums 0 to 4 have $1+2+3+4+5=15$ guests, who fill the rooms 0 to 14. Then come the rooms 15, 16 and 17 for the old rooms 0, 1 and 2. So the guest gets room 17, as the table says.
 
@@ -74,17 +76,17 @@ So the guests from all the houses of all the numbers fit into one house. Say it 
 
 "A list for each of them," said Professor Abel to his cup. "Remember to ask for it."
 
-He was right to say so. House 12 had come without a guest book, and the porter could do nothing before somebody had put its guests in some order. For one house, somebody simply does it. For endlessly many houses without a book, an order has to be chosen for each of them at once. The usual rules of mathematics have a rule that allows this. We take it on trust here and look at it in Tale 10.8. When a formula tells the order in each house, nobody has to choose.
+He was right to say so. The guests of house 12 had lost their keys and forgotten their room numbers, and the porter could do nothing before somebody had put them in some order. For one such house, somebody simply does it. For endlessly many such houses, an order has to be chosen for each of them at once. The usual rules of mathematics have a rule that allows this. We take it on trust here and look at it in Tale 10.8. When a formula tells the order in each house, nobody has to choose.
 
 ## Labels with several numbers
 
-At noon came the luggage. On the first trunk stood three numbers: house 1, floor 2, shelf 3. The porter knew only what to do with two. So Alice did it twice. The first two numbers, 1 and 2, have the sum 3, so their place is $6+2=8$. Now there are only two numbers left, 8 and 3. They have the sum 11, so their place is $66+3=69$. From 69 one can go back to 8 and 3, and from 8 to 1 and 2.
+At noon came the luggage. On the first trunk stood three numbers: house 1, floor 2, shelf 3. The porter knew only what to do with two. So Alice did it twice. The first two numbers, 1 and 2, have the sum 3. The slanting rows before have $1+2+3=6$ places, so their place is $6+2=8$. Now there are only two numbers left, 8 and 3. They have the sum 11, and $11\cdot12/2=66$ places come before, so their place is $66+3=69$. From 69 one can go back to 8 and 3, and from 8 to 1 and 2.
 
 ![Figure 4. Three numbers become two, and two become one. The same steps lead back.](figs/04-en.svg)
 
 With four numbers it takes one step more, and with ten numbers nine steps. But the labels were not all of the same length. One trunk had two numbers, one had seventeen, and one label was empty. And a place for a pair must not be mixed up with a place for a row of three. Is there one number for each finite row, however long, so that no two rows get the same?
 
-This is work for the prime numbers. Chapter 9 has shown that each whole number from 2 on is a product of primes in one way only, apart from the order. So let the first number of the row say how many times 2 is taken, the second how many times 3 is taken, the third 5, and so on. The row 2, 0, 1 would give $2^2\cdot3^0\cdot5^1=20$.
+This is work for the prime numbers. Chapter 9 has shown that each whole number from 2 on is a product of primes in one way only, apart from the order. So let the first number of the row say how many times 2 is taken, the second how many times 3 is taken, the third 5, and so on. The row 2, 0, 1 would give $2^2\cdot3^0\cdot5^1=20$, where $3^0$ is 1, because 3 is not taken at all.
 
 But the row 2, 0, 1, 0 gives $2^2\cdot3^0\cdot5^1\cdot7^0=20$ as well. The zero at the end leaves no trace. The repair is small: take each prime once more than the row says. Then a zero leaves one factor behind. The number that comes out is the **key number** of the row.
 
@@ -103,9 +105,9 @@ Take 90 as a test. It is $2\cdot3^2\cdot5$, so the primes 2, 3, 5 are there once
 
 On the wagon in front of the door stood three letters: CAB. If one writes 0 for A, 1 for B and 2 for C, then CAB is the row 2, 0, 1, and the wagon has the key number 600. In the same way the whole alphabet, the blank and the comma get numbers. So each text has a key number, however long it is, for each text comes to an end.
 
-The porter thought about this for the length of one cup of coffee. Each letter from an aunt has a key number, each recipe and each guest book of a house that shut in some year. So has each poem that somebody has written or will write, and each proof. Everything that can ever be written down in letters stands on one endless shelf, one text behind the other, and the shelf is countable. Most of what stands there is nonsense, of course, and the shelf does not say where the good books are.
+The porter thought about this for the length of one cup of coffee. Each letter from an aunt has a key number, and so has each recipe, each guest book, each proof, and each poem that somebody has written or will write. Everything that can ever be written down in letters stands on one endless shelf, one text behind the other, and the shelf is countable. Most of what stands there is nonsense, of course, and the shelf does not say where the good books are.
 
-Such a list is in daily use. A computer that looks for a password or for a proof tries all texts with one letter, then all with two letters, then all with three. It has no idea how long the right one is. But the right one has a place in the list, and so the search comes to it after some time, if there is a right one. The time may be terribly long.
+Such a list is in daily use. A computer that looks for a password or for a proof tries all texts with one letter, then all with two letters, then all with three. If there is a right one, it has a place in the list, and so the search comes to it. The time may be terribly long.
 
 ## The road so far
 
@@ -127,7 +129,7 @@ Two collections, a hundred, or one for each number: if each has its list, all of
 | Goes by every key as a train rushes past.
 :::
 
-There was in fact a drum. A thin man with a drum on his back had stood in the door for some time and had listened to the last words. His patterns never stop, he said. Each has a beat for each number, and still he had a list of them on which not one was missing. The porter looked at the shelf, and then at the man. Can there be such a list?
+There was in fact a drum. A thin man with a drum on his back had stood in the door for some time and had listened to the last words. His patterns never stop, he said. Each has a beat for each number, and still he had a list of them on which not one was missing. Can there be such a list?
 
 ## The mathematical secret
 
@@ -150,7 +152,7 @@ For all pairs $(a,b)$ one takes the two lists. The member $a$ has some place $m$
 |---|---|---|
 | A hundred lists into one | The house in the last two digits | To mix a fixed number of lists |
 | A list for each number | The walk that goes up at a slant | To mix endlessly many lists |
-| A list for each one | House 12 without a guest book | To see what is needed before one begins |
+| A list for each one | House 12, whose guests forgot their numbers | To see what is needed before one begins |
 | Key number | 600 for CAB | One number for a row of any finite length |
 | One more than the row says | A zero that leaves a trace | To tell 2, 0, 1 from 2, 0, 1, 0 |
 
@@ -168,7 +170,7 @@ For all pairs $(a,b)$ one takes the two lists. The member $a$ has some place $m$
 
 ## History notes
 
-**A proof from a friend.** At the end of 1873 Georg Cantor asked Richard Dedekind in a letter if the numbers of the line can be paired with 0, 1, 2, 3 and so on. In his reply Dedekind proved that this is possible for all numbers that solve an equation with whole numbers, such as $x^2=2$. Such an equation is a finite row of numbers. The result stood in Cantor's paper of 1874, and it led to trouble between the two, because Cantor had used ideas of his partner.
+**A proof from a friend.** At the end of 1873 Georg Cantor asked Richard Dedekind in a letter if the numbers of the line can be paired with 0, 1, 2, 3 and so on. In his reply Dedekind proved that this is possible for all numbers that solve an equation with whole numbers, such as $x^2=2$. Such an equation is a finite row of numbers, and it has only finitely many solutions, so the row and the place of the solution among them name each such number. The result stood in Cantor's paper of 1874, and it led to trouble between the two, because Cantor had used ideas of his partner.
 
 *Source: Stanford Encyclopedia of Philosophy, "The Early Development of Set Theory".*
 

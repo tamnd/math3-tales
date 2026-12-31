@@ -22,12 +22,12 @@ TEXT = {
                 'A tree of fractions with four full rows and one fraction in the fifth row',
                 'Boxes: the walk carries the pairs, the pairs carry the fractions, and with two more steps all fractions are countable']),
     'vi': dict(
-        top='tử số', bottom='mẫu số', place='thứ tự trên đường đi', queue='chỗ trong hàng', met='đã gặp rồi', new='mới gặp',
-        a=('Lối đi chéo', 'hàng chéo nào cũng có cuối'), b=('Các cặp số', 'cặp nào cũng có thứ tự'), c=('Phân số dương', 'tử và mẫu là một cặp'),
+        top='tử số', bottom='mẫu số', place='số thứ tự trên đường đi', queue='chỗ trong hàng', met='đã gặp rồi', new='mới gặp',
+        a=('Lối đi chéo', 'hàng chéo nào cũng có cuối'), b=('Các cặp số', 'cặp nào cũng có số thứ tự'), c=('Phân số dương', 'tử và mẫu là một cặp'),
         d=('Gạch chỗ lặp', 'danh sách được phép lặp'), e=('Dấu trừ và số 0', 'ai cũng dắt theo người sinh đôi'), f=('Mọi phân số', 'là đếm được'), g=('Cây gia phả', 'danh sách thứ hai, không lặp'),
         titles=['Ba mẩu của trục số kể từ một phần hai sang phải. Mỗi lần lại có một phân số khác nằm giữa một phần hai và người bên cạnh',
-                'Khoảng sân lát gạch, mỗi viên mang một phân số, có lối đi chéo qua các viên. Con số nhỏ ghi thứ tự của viên gạch',
-                'Vẫn khoảng sân ấy. Viên xám là chỗ lặp, một đường đứt đi qua một phần hai, hai phần tư, ba phần sáu',
+                'Khoảng sân lát gạch, mỗi viên mang một phân số, có lối đi chéo qua các viên. Con số nhỏ ghi số thứ tự của viên gạch',
+                'Vẫn khoảng sân ấy. Viên xám là chỗ lặp, một đường nét đứt đi qua một phần hai, hai phần tư, ba phần sáu',
                 'Trục số từ 0 đến 4 với các vòng cung nối mỗi chỗ trong hàng với chỗ kế tiếp',
                 'Cây phân số có bốn đời đủ mặt và một phân số ở đời thứ năm',
                 'Các ô: lối đi chéo đỡ các cặp số, các cặp số đỡ phân số, thêm hai bước nữa thì mọi phân số đều đếm được']),
@@ -93,9 +93,10 @@ def walk(t, num):
             s.dot(x, y, '#fff', 18)
             s.ring(x, y, 18, colour=BLUE, width=1.8, dash='')
             frac(s, x, y, total - b, b, size=15)
-            s.dot(x + 21, y + 21, SAND, 9)
-            s.text(x + 21, y + 26, tile_of(total - b, b), ORANGE, size=14, bold=True)
-    s.text(540, 180, '4', ORANGE, size=14, bold=True)
+            s.dot(x + 22, y + 22, '#fdeedd', 12)
+            s.text(x + 22, y + 28, tile_of(total - b, b), INK, size=16, bold=True)
+    s.dot(538, 175, '#fdeedd', 12)
+    s.text(538, 181, '4', INK, size=16, bold=True)
     s.text(552, 180, t['place'], at='start', size=14)
     s.add(kit.cat(610, 330, .8))
     return s
@@ -131,6 +132,8 @@ def jumps(t, num):
     for p, q in zip(xs, xs[1:], strict=False):
         h = abs(q - p) * .42 + 14
         s.path(f'M{p} {y}C{p} {y - h} {q} {y - h} {q} {y}', stroke=BLUE, width=1.8)
+        mid, step = (p + q) / 2, 7 if q > p else -7
+        s.arrow(mid - step, y - .75 * h, mid + step, y - .75 * h, BLUE, 1.8, head=9)
     for i, ((a, b), x) in enumerate(zip(eight, xs, strict=True)):
         s.dot(x, y, INK, 5)
         if b > 1:
@@ -169,8 +172,8 @@ def rests(t, num):
     s.arrow(130, 254, 130, 212, GREY, 2)
     s.arrow(130, 140, 130, 92, GREY, 2)
     s.arrow(240, 54, 446, 54, GREY, 2)
-    s.arrow(246, 254, 230, 92, GREY, 2)
-    s.arrow(362, 140, 456, 92, GREY, 2)
+    s.arrow(240, 254, 226, 92, GREY, 2)
+    s.arrow(330, 140, 244, 78, GREY, 2)
     s.arrow(576, 140, 576, 92, GREY, 2)
     box(s, 20, 256, 204, 68, *t['a'], fill='#fdeedd', stroke=ORANGE)
     box(s, 20, 142, 204, 68, *t['b'])
