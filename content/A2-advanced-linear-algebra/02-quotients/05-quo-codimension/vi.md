@@ -1,262 +1,168 @@
 ---
-title: Thêm một điều kiện, bớt một chiều
+title: Gian phòng vô tận, ba ổ khóa
+form: 2
+quote: "Số kệ đã đếm: 41. Số kệ còn lại: vẫn như cũ. Đã cho người đi lấy thêm phấn."
+by: "Oliver viết trên khung cửa kho, thứ sáu"
 ---
 
-::: sofar
-**Chuyện đã qua.** Nồi hơi của Xưởng Tối đã nguội được gần ba ngày. Lệnh cho cái van đi qua hơi nước dưới dạng những cái bóng. Nhưng hơi nước sắp hết. Tối thứ Hai nó mỏng quá không giữ được bóng, mà vẫn nóng quá người không qua được. Bây giờ là tám giờ sáng thứ Ba. Cái van cần lệnh lúc chín giờ, mười giờ, mười một giờ và giữa trưa. Hơi nước chỉ còn chở được hai.
+Cửa thì có tới ba ổ khóa, mà căn phòng sau cửa thì vẫn không có chỗ nào gọi là cuối.
+
+Đó là gian kho của lò hơi, nơi cất mọi công thức đốt lửa. Mỗi công thức là một đa thức, nghĩa là tổng của các lũy thừa của $x$ có số đứng trước, và nó cho biết lúc $x$ giờ lửa phải cao chừng nào. Kệ đầu tiên để công thức $1$, kệ kế bên để $x$, rồi $x^2$, rồi $x^3$, cứ thế mãi không có kệ cuối cùng. Mọi công thức khác đều pha từ những công thức này. Vậy không gian $V$ gồm mọi công thức không có số chiều hữu hạn.
+
+Lúc một giờ, hai giờ và ba giờ, bà Gessolk đốt lò uống trà, và khi ấy bà không muốn có chút lửa nào. Vì thế cửa kho có ba ổ khóa. Ổ thứ nhất chỉ quay khi công thức $p$ có $p(1)=0$, ổ thứ hai đòi $p(2)=0$, ổ thứ ba đòi $p(3)=0$. Những công thức qua được cả ba ổ làm thành một không gian con $W$ của $V$. Công thức $(x-1)(x-2)(x-3)$ qua được. Nhân nó với $x$, với $x^2$, và cứ thế, cũng qua được. Vậy $W$ cũng không có số chiều hữu hạn.
+
+![Hình 1. Gian kho và cánh cửa. Dãy kệ kéo dài không có điểm cuối, còn cửa có ba ổ khóa.](figs/01-vi.svg)
+
+Oliver muốn biết ba ổ khóa giữ lại bao nhiêu. Cậu cầm phấn đi đếm kệ. Vô tận trừ đi vô tận thì còn bao nhiêu?
+
+## Một phép trừ có ba kết quả
+
+Từ một cái kho vô tận, người ta có thể lấy đi một phần vô tận theo nhiều cách.
+
+| Lấy đi | Còn lại |
+|---|---|
+| Tất cả các kệ | $0$ kệ |
+| Mọi kệ từ $x^3$ trở đi | $3$ kệ: $1$, $x$, $x^2$ |
+| Mọi kệ có số mũ chẵn: $1,x^2,x^4,\dots$ | vô số kệ: $x,x^3,x^5,\dots$ |
+
+Hàng nào cũng là "vô tận trừ vô tận", mà kết quả lần lượt là $0$, $3$ và vô tận. Vậy phép trừ ấy không có nghĩa. Oliver bỏ viên phấn xuống ở kệ thứ 41.
+
+Còn một cách khác. Hôm thứ ba ta đã lập không gian thương $V/W$: hai công thức được coi là một nếu hiệu của chúng thuộc $W$. Số chiều của nó cho biết còn thấy được bao nhiêu khi không nhìn $W$. Muốn biết điều đó, chẳng ai cần biết $V$ lớn chừng nào.
+
+## Ba số đọc và ba chìa khóa
+
+Hai công thức $p$ và $q$ hơn kém nhau một phần tử của $W$ khi và chỉ khi $p-q$ bằng $0$ tại $1$, tại $2$ và tại $3$. Nói cách khác, tại ba chỗ ấy chúng có giá trị giống nhau. Vậy ánh xạ cần xét là
+
+$$T(p)=(p(1),\,p(2),\,p(3)).$$
+
+Nó đưa một công thức tới ba số đọc, và hạt nhân của nó là $W$. Định lý hôm thứ tư nói rằng $V/W$ là một bản sao của ảnh của $T$. Những bộ ba nào đạt tới được? Đến đây thì ba chiếc chìa khóa rơi từ túi tạp dề của bà Gessolk trở nên hữu ích. Trên mỗi chìa có khắc một công thức, và chìa nào cũng kẹt ở đúng một ổ.
+
+| Chìa | Công thức | Tại 1 | Tại 2 | Tại 3 |
+|---|---|---:|---:|---:|
+| Thứ nhất | $\tfrac12(x-2)(x-3)$ | 1 | 0 | 0 |
+| Thứ hai | $-(x-1)(x-3)$ | 0 | 1 | 0 |
+| Thứ ba | $\tfrac12(x-1)(x-2)$ | 0 | 0 | 1 |
+
+![Hình 2. Ba chiếc chìa vẽ thành đường cong. Mỗi đường cao 1 tại một trong ba chỗ và cao 0 tại hai chỗ còn lại.](figs/02-vi.svg)
+
+Có ba chìa này thì bộ ba $(a,b,c)$ nào cũng làm được: lấy $a$ lần chìa thứ nhất, $b$ lần chìa thứ hai, $c$ lần chìa thứ ba rồi cộng lại. Vậy ảnh là cả $\mathbb R^3$, và $V/W\cong\mathbb R^3$. Ba ổ khóa giữ lại ba chiều.
+
+Con số này gọi là **đối chiều** của $W$ trong $V$:
+
+$$\operatorname{codim}W=\dim V/W$$
+
+Số chiều nói $W$ lớn chừng nào. Đối chiều nói $W$ còn thiếu bao nhiêu mới bằng cả $V$. Ở đây số thứ nhất không hữu hạn, còn số thứ hai là 3.
+
+::: {.verse}
+**Bốn mươi mốt**
+
+| Đếm từ kệ một, kệ hai,
+| Bốn mươi kệ nữa vẫn dài như xưa.
+| Thôi thì đếm khóa cho vừa:
+| Một, hai, ba ổ, trời chưa kịp chiều.
 :::
 
-Không ai ngủ được, trừ Euclid.
+## Giá của một ổ khóa
 
-Trong đêm hơi nước đã lắng xuống. Nó nằm trên sàn trước bức tường bên kia, như chỗ sữa còn lại dưới đáy cốc, và cao đến cằm Oliver. Dunmirra đưa một cây kim vào ánh đèn. Cái bóng xám xịt, nhưng còn đọc được số. Sau đó chỗ ánh sáng vừa đi qua có một cái lỗ trong hơi nước, và cái lỗ khép lại rất chậm.
+Với không gian có số chiều hữu hạn, từ mới này rất dễ hiểu, vì ở đó ta được phép trừ: $\operatorname{codim}W=\dim V-\dim W$. Trong $\mathbb R^3$, mặt phẳng qua $0$ có đối chiều $3-2=1$, đường thẳng có $3-1=2$, điểm $0$ có $3$. Cả không gian có đối chiều $0$, vì chẳng thiếu gì.
 
-"Hai," bà nói. "Tôi bảo rồi mà. Xong cái thứ hai là hết."
+![Hình 3. Ba không gian con. Mũi tên cam là những hướng còn thiếu. Mặt phẳng thiếu một, đường thẳng thiếu hai, điểm 0 thiếu ba.](figs/03-vi.svg)
 
-Rồi bà áp tai vào tường, nhắm mắt lại, và đứng thế lâu đến nỗi Gilmirk suýt ngủ gật. Khi mở mắt ra, bà lấy phấn viết lên gạch:
+Mặt phẳng cho bằng một phương trình, đường thẳng bằng hai, điểm bằng ba. Có phải phương trình nào cũng lấy đi một chiều không? Oliver bây giờ mê khóa quá rồi, cậu lắp thêm ổ thứ tư. Ổ này đòi $p(1)+p(2)=0$. Nhưng ai đã qua hai ổ đầu thì có $p(1)=0$ và $p(2)=0$, nên ổ thứ tư tự quay. Nó không lấy đi gì. Giá mà cậu đòi $p(4)=0$ thì đã mất thêm một chiều: $(x-1)(x-2)(x-3)$ qua được các ổ cũ, mà tại $4$ có giá trị $3\cdot2\cdot1=6$.
 
-*Chín giờ: 6. Mười giờ: 6. Mười một giờ: 4. Mười hai giờ: 0.*
+Vậy đối chiều đếm các điều kiện **độc lập**, tức những điều kiện không suy ra được từ các điều kiện kia. Ba điều kiện độc lập gộp lại là một ánh xạ tuyến tính lên $\mathbb R^3$, như ta đã thấy. Chiều ngược lại cũng đúng. Cho $W$ có đối chiều $k$ trong một không gian trên trường $F$. Khi đó $V/W$ có một cơ sở gồm $k$ vector, và nhờ nó mỗi lớp kề thành một danh sách $k$ số. Thế là ánh xạ thương trở thành một ánh xạ từ $V$ lên $F^k$ với hạt nhân $W$. Mỗi số trong $k$ số ấy cho một phương trình "số này bằng $0$". Không gian con có đối chiều $k$ là phần còn lại sau $k$ phương trình tuyến tính độc lập, dù $V$ lớn đến đâu. Khi chỉ có một phương trình, tức đối chiều 1, không gian con ấy gọi là một **siêu phẳng**.
 
-"Bà ấy cần thế," bà nói. "Mở sáu vòng, rồi lại sáu vòng. Rồi phải hạ xuống. Không nhanh hơn, không chậm hơn. Giữa trưa thì đóng, và đóng hẳn."
+Ta cũng có thể đi qua từng ổ khóa một. Gọi $W_1$ là các công thức qua ổ thứ nhất, $W_2$ là các công thức qua hai ổ đầu, và $W_3=W$. Ổ thứ nhất đọc một số là $p(1)$, nên giữ lại một chiều của $V$. Ổ thứ hai đọc $p(2)$, và trên $W_1$ số ấy vẫn còn tùy ý, như các bội của chìa thứ hai cho thấy. Nó giữ lại một chiều của $W_1$. Cũng như vậy, ổ thứ ba giữ lại một chiều của $W_2$.
 
-"Thế là bốn con số," Alice nói.
+![Hình 4. Bốn không gian lồng vào nhau. Mỗi ổ khóa lấy đi một chiều, dù không gian nào cũng vô tận.](figs/04-vi.svg)
 
-Ai cũng nhìn chỗ sữa.
+Tổng $1+1+1=3$ không phải tình cờ. Lấy một dãy lồng nhau bất kỳ $U\subseteq W\subseteq V$. Định lý hôm qua nói $(V/U)/(W/U)\cong V/W$. Vậy $\dim V/U$ bằng $\dim V/W$ cộng với $\dim W/U$. Đi theo một dãy lồng nhau thì các đối chiều cộng lại.
 
-## Bộ máy đồng hồ
+Bản thân đối chiều cũng có thể vô hạn. Các công thức chỉ có số mũ chẵn làm thành một không gian con, và một tổng pha từ các kệ $x,x^3,x^5,\dots$ chỉ thuộc về nó khi tổng ấy bằng $0$. Thành ra các kệ này có những lớp kề độc lập, nhiều vô hạn. Không số hữu hạn ổ khóa nào tả được không gian con ấy.
 
-"Có cái máy đồng hồ," mãi Gerdisk mới nói. "Quyển mười hai. Người ta lắp nó để thợ lò được nghỉ một buổi tối. Hồi Tết."
+## Phần dư là một cái tên
 
-"Rồi sao ạ?" Oliver hỏi.
+Công thức $x^3$ cho ba số đọc $1,8,27$. Nhờ các chìa khóa ta tìm được một công thức ngắn hơn cho cùng ba số ấy. Một lần chìa thứ nhất, tám lần chìa thứ hai và 27 lần chìa thứ ba cộng lại là
 
-"Thợ lò không thích."
+$$6x^2-11x+6.$$
 
-Ông tìm ra trang ấy. Trên trang có hình vẽ cái van, và bên hông van có ba cái bánh xe nhỏ có số. Buổi sáng người ta đặt ba cái bánh xe, rồi cả ngày cái van tự lên tự xuống. Dưới mỗi bánh có ghi nó đếm cái gì: *1*, *x* và *x*².
+Tại $1$ nó bằng $6-11+6=1$, tại $2$ bằng $24-22+6=8$, tại $3$ bằng $54-33+6=27$. Ai chỉ đọc lúc một, hai và ba giờ thì không phân biệt được hai công thức này. Hiệu của chúng qua được mọi ổ khóa:
 
-"Cháu biết mấy cái này!" Oliver nói. "Đây là mấy cái lọ của bác Forsolk! Cái đầu nằm ngang, cái thứ hai là con dốc, cái thứ ba là cái bát. Đây là một *công thức*. Còn *x* là số giờ."
+$$x^3-(6x^2-11x+6)=(x-1)(x-2)(x-3)$$
 
-"Tính từ chín giờ," Gerdisk nói. "Chín giờ thì nó là không, giữa trưa thì nó là ba."
+![Hình 5. Đường cong của x³ và đường cong của 6x² − 11x + 6. Chúng gặp nhau tại 1, 2 và 3. Từ 1 đến 3 chúng đi sát bên nhau, ra ngoài thì tách ra.](figs/05-vi.svg)
 
-Giờ thì họ có việc để làm. Họ ngồi xuống sàn đi tìm một công thức cho ra sáu, sáu, bốn và không. Con số đầu thì Oliver có ngay. Lúc chín giờ *x* là không, nên con dốc và cái bát chưa làm gì cả, vậy bánh thứ nhất phải ở số sáu. Hai số kia thì họ thử tới thử lui. Tám giờ hai mươi thì xong:
+Ở trường bạn đã làm việc này với các con số. $17$ chia $5$ được $3$, dư $2$. Ở đây $x^3$ chia cho $m=(x-1)(x-2)(x-3)$ được $1$, dư $6x^2-11x+6$. Công thức $p$ nào cũng chia được cho $m$ như thế:
 
-$$6+x-x^2$$
+$$p=g\cdot m+r,\qquad r=a+bx+cx^2$$
 
-"Chín giờ, sáu," Alice kiểm lại. "Mười giờ, sáu với một, trừ một, là sáu. Mười một giờ, sáu với hai, trừ bốn, là bốn. Giữa trưa, sáu với ba, trừ chín. Không."
+Ta trừ dần các bội của $m$ cho đến khi không còn $x^3$ và các lũy thừa cao hơn. Phần $g\cdot m$ qua được mọi ổ khóa, nên $p$ và phần dư $r$ nằm trong cùng một lớp kề. Mà mỗi lớp kề chỉ có một $r$ như vậy. Thật thế, hiệu của hai phần dư sẽ bằng $0$ tại ba chỗ, trong khi một đường cong $a+bx+cx^2$ không đồng nhất bằng $0$ chỉ chạm sàn nhiều nhất hai lần. Vậy phần dư là một cái tên của lớp kề, và tên ấy gồm ba số $a,b,c$. Ta lại gặp số 3.
 
-"Sáu, một và trừ một," Oliver nói. "Ba tín hiệu thôi chứ không phải bốn! Bớt được một rồi!"
+Bây giờ có thể bỏ các ổ khóa đi. Cho $F$ là một trường bất kỳ và $m$ là một đa thức bậc $d\ge1$ với các hệ số trong $F$. Ta hẹn nhau không nhìn các bội của $m$. Chúng làm thành một không gian con, viết là $(m)$. Phần dư có các lũy thừa $1,x,\dots,x^{d-1}$, tức là $d$ số. Trong lớp kề của nó không có phần dư nào khác: hiệu của hai phần dư sẽ là một bội của $m$ có bậc nhỏ hơn $d$, và chỉ có $0$ là như thế. Vậy
 
-"Ba," Dunmirra nói. "Mà ta có hai."
+$$\operatorname{codim}(m)=\dim F[x]/(m)=d,$$
 
-![Hình 1. Dunmirra vẽ cái van lên tường. Ba bánh xe đếm 1, x và x², còn phía trên cái van treo một điều luật.](figs/1-wheels.svg)
+trong đó $F[x]$ là không gian mọi đa thức trên $F$.
 
-## Tấm biển trên cái van
+## Một số có bình phương bằng âm một
 
-Chính Alice là người hỏi về tấm biển.
+Bỏ ổ khóa đi thì được lợi gì? Lấy $m=x^2+1$ trên các số thực. Nó không bằng $0$ ở đâu cả, nên chẳng có ổ khóa nào ứng với nó. Nhưng ta vẫn có thể hẹn nhau không nhìn các bội của nó. Khi ấy $x^2+1$ được coi là $0$, và $x^2$ với $-1$ có chung một bóng. Các phần dư có dạng $a+bx$.
 
-Trong hình vẽ cũ, phía trên cái van có treo một thứ, một tấm biển nhỏ bắt bốn con vít, trên đó ghi *12* và *0*.
+| Công thức | Rút gọn thế nào | Phần dư |
+|---|---|---|
+| $x^2$ | $x^2=(x^2+1)-1$ | $-1$ |
+| $x^3$ | $x\cdot x^2$, tức $x\cdot(-1)$ | $-x$ |
+| $x^4$ | $x^2\cdot x^2$, tức $(-1)(-1)$ | $1$ |
+| $(1+x)^2$ | $1+2x+x^2$, tức $1+2x-1$ | $2x$ |
 
-"Đấy là luật," Dunmirra nói. "Ai vào đây ngày đầu cũng phải học. *Giữa trưa thì van đóng.* Nó treo ở đấy từ xưa đến giờ. Giữa trưa là giờ ăn súp, mà ăn súp thì ai lại để van mở."
+Ở đây ta đã nhân các lớp kề với nhau. Có được phép không? Lại để hai người cùng thử. Một người lấy $p$, người kia lấy $p+g\cdot m$. Nhân với $q$ thì được $pq$ và $pq+gq\cdot m$. Hai kết quả vẫn hơn kém nhau một bội của $m$, nên cả hai người được cùng một lớp kề.
 
-"Vậy là bác thợ lò biết điều ấy," Alice nói.
+![Hình 6. Các phần dư a + bx vẽ thành điểm. Nhân với x thì 1 thành x, rồi thành −1, rồi thành −x, rồi quay về 1.](figs/06-vi.svg)
 
-"Đứng dưới nó bốn mươi năm rồi còn gì."
+Có thể bạn đã gặp chữ $i$ với $i^2=-1$, và được dặn là cứ tin vào nó. Lớp kề của $x$ làm đúng những gì $i$ làm. $\mathbb R[x]/(x^2+1)$ là một bản sao của các số phức. Không ai phải tin gì cả. Ta chỉ thỏa thuận với nhau sẽ không nhìn thấy khác biệt nào.
 
-"Thế thì mình không cần *nói* nữa. Bên kia đã biết sẵn một điều về hôm nay. Có khi điều ấy cũng đáng giá một cái gì đó."
+## Con đường đã đi
 
-"Chẳng đáng gì cả," Oliver nói.
+![Hình 7. Từ việc đếm những kệ vô tận đến một loại số mới.](figs/07-vi.svg)
 
-Cậu không định nói cho khó nghe. Cậu đang nghĩ về những cái kệ.
+Gần tối, Oliver phát hiện gian kho còn một cửa sau không có khóa. Cửa ấy dẫn vào một phòng nhỏ chẳng có gì bên trong. Sau đó là ba gian phòng lớn liền nhau, rồi lại một phòng nhỏ chẳng có gì bên trong.
 
-"Này nhé," cậu nói. "Anh đến đấy rồi. Anh đi dọc cái kệ ấy cả một ngày. Có vô tận công thức. Bây giờ em đến bảo, chỉ lấy những cái giữa trưa bằng không thôi. Còn bao nhiêu? Vô tận. Trước bữa sáng anh viết cho em cả trăm cái. Vô tận bớt một vẫn là vô tận. Cái kệ còn chẳng hay biết gì."
-
-Câu này không cãi vào đâu được. Giáo sư cũng không cãi. Ông chỉ xin Oliver một trăm công thức ấy.
-
-"Một trăm ạ?"
-
-"Mươi cái là đủ."
-
-## Những cái đống
-
-Họ lấy mặt sau của những phiếu tín hiệu cũ. Oliver viết công thức lên đó, nghĩ ra cái gì thì viết cái ấy, và vẽ đường của nó bên cạnh. *Ba trừ x. Năm trừ x. Một cộng x. Hai.* Alice lấy từng phiếu trên tay cậu rồi đặt xuống sàn. Nhưng cô không xếp thành hàng. Cô tính xem mỗi cái đến giữa trưa ra bao nhiêu, rồi xếp thành đống.
-
-"Đây là những cái giữa trưa bằng không," cô nói. "Đây là những cái giữa trưa bằng hai. Đây là bốn."
-
-"Để làm gì thế?" Oliver hỏi.
-
-"Em chưa biết. Em muốn xem luật kia *vứt đi* cái gì. Anh thì toàn nhìn cái còn lại."
-
-![Hình 2. Ba trong số các đống. Trong mỗi đống là những công thức giống nhau lúc giữa trưa. Trước đó thì chúng muốn làm gì cũng được.](figs/2-heaps.svg)
-
-Oliver ngồi xổm trước đống số hai. Trong đó có *năm trừ x* và *x trừ một*. Trông chẳng giống nhau tí nào. Cái thì đi xuống, cái thì đi lên. Chúng chỉ gặp nhau lúc giữa trưa.
-
-"Nếu anh lấy cái này trừ cái kia," cậu nói chậm rãi, "thì giữa trưa là hai trừ hai." Cậu vẽ nó ra. "Không. Cái hiệu thì giữa trưa bằng không. Vậy là cái *hiệu* giữ đúng luật."
-
-"Giống trên các nan mành," Alice nói.
-
-"Giống trên các nan mành." Cậu ngồi bệt xuống sàn. "Thế thì đây chính là nan mành. Cả đống này là một nan. Và tất cả các nan xếp thành một hàng, mỗi con số lúc giữa trưa có một nan. Muốn nói nan nào thì chỉ cần đúng một con số."
-
-Cậu rút một phiếu trong đống số bốn, nhìn sang đống số không, rồi đưa tờ phiếu bay qua đó. "Còn nếu anh muốn đi từ đây sang kia thì chỉ phải bớt đi bốn. *Một* thứ thôi. Cái kệ dài bao nhiêu cũng mặc."
-
-![Hình 3. Hai công thức cùng bằng hai lúc giữa trưa. Lấy cái này trừ cái kia thì còn một công thức bằng không lúc giữa trưa.](figs/3-difference.svg)
-
-Cậu im một lát. Nhìn là biết cậu đang đi dọc cả cái kệ thêm một lần nữa, và lần này cậu nhìn sang phía kia.
-
-"Anh nói đúng," cậu nói. "Cái kệ vẫn vô tận. Nhưng anh hỏi nhầm. Anh hỏi còn lại bao nhiêu. Đáng ra phải hỏi mất đi cái gì. Mà mất đi đúng *một chiều*. Không phải là chẳng mất gì. Mà cũng không hơn một."
-
-"Tiếc là cái kệ dài quá," Gilmirk nói. "Ở đấy thì không nhìn ra."
-
-"Nhưng *ở đây* thì nhìn ra!" Oliver kêu lên và nhảy dựng dậy. "Cái van làm gì có kệ vô tận! Nó có ba cái bánh xe! Ba bớt một!"
-
-Lúc ấy là chín giờ kém mười lăm.
-
-"Hai," Dunmirra nói. Lần đầu tiên bà nói từ ấy mà không cau mày.
-
-## Bánh xe thứ ba
-
-"Vậy mình gửi bánh thứ nhất và bánh thứ hai," Alice nói. "Sáu, rồi một. Còn bánh thứ ba thì mình không gửi."
-
-"Thế nhỡ thợ lò để nó ở số không thì sao?" Gerdisk hỏi.
-
-"Bác thợ lò có điều luật," Oliver nói. "Và có hai con số. Thế là tính ra được. Để cháu chỉ cho bác xem."
-
-Bánh thứ nhất ở số sáu, bánh thứ hai ở số một. Giữa trưa thì *x* là ba, còn *x*² là chín. Lúc ấy cái van phải ở số không. Bánh thứ ba phải ở số mấy? Có hơn một đáp số không? Bạn làm đi rồi hãy đọc tiếp. Bác thợ lò cũng phải làm bài này.
-
-::: {.play #rule-at-noon}
-![](figs/play-still.svg)
-
-**Điều luật trên cái van.** Bạn đặt ba bánh xe, và đường vẽ cho biết cái van làm gì từ chín giờ đến giữa trưa. Ở việc đầu, hai bánh đã qua được hơi nước. Ở việc thứ hai có hai điều luật. Ở việc thứ ba có ba điều luật, mà vẫn có người muốn cái van động đậy. Làm trên giấy thì viết ba con số, rồi tính số thứ nhất, cộng *x* lần số thứ hai, cộng *x* nhân *x* lần số thứ ba, với *x* = 0, 1, 2 và 3.
-:::
-
-"Sáu với ba là chín," Oliver nói. "Vậy bánh thứ ba phải lấy đi chín, mà giữa trưa nó được tính chín lần. Thế là trừ một. Không còn số nào khác. Thừa hay thiếu một nấc là giữa trưa van không đóng."
-
-::: verse
-| Kệ dài chẳng có điểm dừng,
-| bớt đi một lọ, coi chừng vẫn nguyên.
-| Trưa về bắt đứng cho yên,
-| thế là một số khỏi phiền gửi sang.
-:::
-
-Oliver tự tay cắm kim vào lỗ $(6;0)$. Cái bóng đứng trong làn hơi mỏng, xám như nước rửa bát. Họ đợi, và nó vẫn đứng. Rồi cậu rút kim ra, đếm đến hai mươi và cắm vào $(1;0)$.
-
-Cái bóng này gần như không còn là bóng. Nó giống như chút gì người ta nhớ về một cái bóng. Rồi hơi nước khẽ thở dài một cái, nằm bẹp xuống, và thế là hết. Đằng sau sợi xích là một bức tường. Trên tường có một cánh cửa sắt, và nó đóng.
-
-Chẳng ai biết cái thứ hai có đến nơi hay không.
-
-## Mười giờ
-
-Chín giờ có sáu tiếng gõ. *Coong*, sáu lần, đều và gọn.
-
-"Chưa nói lên điều gì," Gerdisk nói. "Số sáu là mình gửi mà."
-
-"Đến mười giờ thì biết," Alice nói.
-
-"Sao lại mười giờ?" Gilmirk hỏi.
-
-Cô tính cho ông xem trên gạch. Nếu bánh thứ ba ở số không thì mười giờ cái van sẽ ở sáu với một. Tức là bảy. Còn nếu nó ở trừ một thì sẽ là sáu.
-
-Một giờ đồng hồ có thể dài lắm. Gerdisk gọt hết chỗ bút chì của mình. Dunmirra áp lòng bàn tay lên tường. Euclid ngồi trước cánh cửa sắt nhìn cái khe bên dưới.
-
-*Coong.*
-
-Không ai thở. Một, hai, ba. Bốn. Năm. Sáu.
-
-Rồi im lặng. Họ chờ tiếng thứ bảy. Họ chờ bằng cả khuôn mặt, như người ta chờ một cái hắt hơi.
-
-Nó không đến.
-
-"*Sáu!*" Oliver hét lên và ôm chầm lấy người đứng gần nhất, và người ấy là Gerdisk. Gerdisk đứng cứng đờ. Một lát sau ông vỗ lưng Oliver hai cái, vừa vỗ vừa đếm thầm.
-
-Mười một giờ có bốn tiếng gõ.
-
-Giữa trưa không có tiếng nào.
-
-Họ đứng thành nửa vòng tròn trước cái ống. Cái van này lạ ở chỗ ấy: khi mọi chuyện tốt đẹp thì không nghe thấy gì. Mà khi có người ngủ quên, hay ngã thang, thì cũng không nghe thấy gì.
-
-"Đấy là số không ạ?" Oliver thì thầm. "Hay chỉ là không có gì?"
-
-Dunmirra đã nhắm mắt. Bà nghe rất lâu. Rồi bà nhấc tay khỏi tường và nhìn nó, nhìn lòng bàn tay trước rồi đến mu bàn tay, như thể bà vừa mượn nó của ai.
-
-"Bà ấy nguội rồi," bà nói. "Bà ấy lành lặn, và đang ngủ. Đấy là số không."
-
-![Hình 4. Bốn giờ đồng hồ. Các cột là số tiếng gõ. Nếu bánh thứ ba ở số không thì mười giờ đã có bảy tiếng. Giữa trưa là sự im lặng đúng.](figs/4-morning.svg)
+Hai gian phòng hai bên biết được gì về gian phòng ở giữa?
 
 ## Bí mật toán học
 
-Nếu $V$ là một không gian và $W$ là một không gian con thì $V/W$ là cái còn lại khi bạn quên $W$. Số chiều của nó gọi là **đối chiều** của $W$:
+> **Định nghĩa.** Đối chiều của không gian con $W$ trong $V$ là $\operatorname{codim}W=\dim V/W$. Không gian con có đối chiều $1$ gọi là một siêu phẳng.
+>
+> **Phương trình.** Một không gian con có đối chiều $k$ khi và chỉ khi nó là hạt nhân của một ánh xạ tuyến tính từ $V$ lên $F^k$. Với $U\subseteq W\subseteq V$ ta có $\dim V/U=\dim V/W+\dim W/U$.
+>
+> **Phần dư.** Cho $m$ là đa thức bậc $d\ge1$ trên trường $F$. Khi đó các lớp kề của $1,x,\dots,x^{d-1}$ là một cơ sở của $F[x]/(m)$, nên $\operatorname{codim}(m)=d$.
 
-$$\operatorname{codim}W=\dim(V/W)$$
+Ở đây $V$ là một không gian vector trên trường $F$, có số chiều hữu hạn hay không đều được. $F^k$ là không gian các danh sách $k$ số lấy từ $F$, với $k$ là số tự nhiên, kể cả $0$. $F[x]$ là không gian mọi đa thức, và $(m)$ là không gian con gồm mọi bội của $m$.
 
-Nó đếm xem $W$ *thiếu* bao nhiêu chiều. Cách đếm này dùng được cả khi $V$ và $W$ đều vô tận và không trừ được nữa. Cho $V$ là mọi công thức, tức là mọi đa thức, còn $W$ là những cái có $p(3)=0$. Hai công thức nằm chung một đống nếu chúng có cùng $p(3)$. Vậy các đống được đánh số bằng một con số, $V/W\cong\mathbb R$, và đối chiều bằng 1.
+## Sổ tay của Alice
 
-Nếu bản thân $V$ có số chiều hữu hạn thì ta trừ được. Với cái van ba bánh xe thì đó là
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Vô tận trừ vô tận | Ba phép trừ, ba kết quả | Nhớ rằng không trừ được như thế |
+| $\operatorname{codim}W=\dim V/W$ | Ba ổ khóa trên cửa kho | Đo phần còn thiếu |
+| Điều kiện độc lập | Ổ thứ tư tự quay | Biết một phương trình lấy đi bao nhiêu |
+| Siêu phẳng | Một ổ khóa | Một phương trình, trong số chiều nào cũng được |
+| $1+1+1=3$ | Đi qua từng ổ khóa một | Cộng đối chiều dọc theo dãy lồng nhau |
+| Phần dư | $x^3$ và $6x^2-11x+6$ | Đặt tên cho mỗi lớp kề của $(m)$ |
+| $\mathbb R[x]/(x^2+1)$ | $x^2$ và $-1$ chung một bóng | Dựng các số phức |
 
-$$\dim W=\dim V-\operatorname{codim}W=3-1=2$$
+## Thử nghĩ xem
 
-Mỗi điều kiện tuyến tính, kiểu *tổ hợp này phải bằng không*, lấy đi một chiều. Hai điều kiện lấy đi hai chiều, $k$ điều kiện lấy đi $k$ chiều, miễn là không điều kiện nào suy ra được từ những cái kia. Chiều ngược lại cũng đúng: mỗi không gian con có đối chiều $k$ được mô tả bằng $k$ điều kiện như thế, và ít hơn thì không đủ.
+1. Một cánh cửa có ba ổ khóa $p(1)=p(2)$, $p(2)=p(3)$ và $p(1)=p(3)$. Các công thức qua được có đối chiều bao nhiêu?
+2. Tìm phần dư của $x^4+x+1$ khi chia cho $x^2+1$.
+3. Những công thức $a+bx+cx^2+\dots$ nào có đồ thị đi qua $0$ tại $x=0$ và nằm ngang ở đó, tức là $a=0$ và $b=0$? Đối chiều là bao nhiêu?
 
-Vậy có hai cách tả một không gian con. Có thể nói trong nó có gì, hoặc nói trên cái van treo những điều luật nào. Nếu chỉ thiếu một ít thì cách thứ hai ngắn hơn.
-
-## Câu đố
-
-1. Một hôm khác, bánh thứ nhất ở số 3 và bánh thứ ba ở số 1. Tín hiệu cho bánh thứ hai bị lạc, nhưng điều luật giữa trưa vẫn treo trên cái van. Bánh thứ hai ở số mấy?
-2. Có người treo thêm một tấm biển: *Mười giờ thì van đóng.* Tấm cũ vẫn treo ở đó. Bây giờ cần mấy tín hiệu cho ba cái bánh xe? Hãy tìm một công thức giữ cả hai luật mà không phải cả ngày bằng không.
-3. Một người khác treo cạnh tấm đầu tấm biển này: *Giữa trưa, hai lần độ mở của van bằng không.* Nó bớt cho ta mấy tín hiệu?
-
-::: answers
-**1.** Ở số $-4$, vì $3+3\cdot(-4)+9=0$. **2.** Một tín hiệu, vì $3-2=1$. Một công thức là $3-4x+x^2$. Mọi công thức khác đều là bội của nó. **3.** Chẳng bớt được gì. Nó nói đúng điều mà tấm biển đầu đã nói. Một điều kiện chỉ được tính nếu nó nói thêm điều mới.
+::: {.answers}
+**Lời giải.** 1. Đối chiều là 2. Điều kiện thứ ba suy ra từ hai điều kiện đầu. Hai điều kiện đầu thì độc lập: chìa thứ nhất qua được ổ thứ hai mà không qua ổ thứ nhất, còn chìa thứ ba qua được ổ thứ nhất mà không qua ổ thứ hai. 2. $x^4$ có phần dư $1$, nên ta được $1+x+1=2+x$. Thử lại: $(x^2+1)(x^2-1)=x^4-1$, và $x^4-1+2+x=x^4+x+1$. 3. Đó là các bội của $x^2$. Hai số $a$ và $b$ có thể lấy giá trị tùy ý, nên ánh xạ $p\mapsto(a,b)$ đi lên cả $\mathbb R^2$, và đối chiều là 2.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một cái van chạy theo công thức ba bánh xe chắc chưa ai làm bao giờ, và nồi hơi cũng chẳng chịu nghe theo. Nhiệt có luật riêng của nó, N4 sẽ kể thêm cho bạn. Trong hơi nước cũng có một chút may mắn nữa. Bóng của cây kim chỉ nói được số nguyên, và gặp một công thức như $5{,}5+0{,}3x$ thì họ đành chịu. Còn câu của Oliver thì không sai. Cái kệ vô tận bớt đi một lọ vẫn có nhiều lọ như trước. Chỉ là câu ấy không cho bạn biết đã mất cái gì.
+**Chín điểm cho hai đường cong.** Trong cuốn sách về các đường cong in năm 1750, Gabriel Cramer đếm xem cần bao nhiêu điểm để xác định một đường cong bậc $n$. Công thức $\tfrac12n^2+\tfrac32n$ của ông cho 9 điểm với đường cong bậc 3. Nhưng hai đường cong như thế có thể gặp nhau tại 9 điểm, điều ông biết nhờ một định lý của Maclaurin. Vậy 9 điểm phải xác định một đường cong, thế mà lại có hai đường đi qua. Người ta gọi đó là nghịch lý Cramer, và lời giải thích của chính ông không đúng. Nói theo cách của chúng ta: chín điều kiện chưa chắc đã độc lập, và khi ấy có một ổ khóa chẳng lấy đi gì. Cuối năm 1751, Cramer ốm vì làm việc quá sức và vì ngã xe ngựa. Ông rời Geneva đi miền nam nước Pháp và mất ở dọc đường.
 
-## Trên bến tàu
-
-Họ ngồi ăn nốt chỗ bánh mì trên bậc thang bến tàu, vì ở đó mát hơn. Cái bình năm lít đã đầy, từ Chủ nhật đến giờ chưa ai đổ.
-
-"Em muốn biết đó là ai," Alice nói.
-
-"Ai cơ?"
-
-"Người bên kia ấy. Sáng nay có một người nhận được số sáu và số một, một bức tường toàn hơi nước, và chẳng có ai mà hỏi. Thế mà người ấy tìm ra trừ một, và đặt xong trước mười giờ."
-
-"Người khổng lồ," Oliver nói. "Thứ Bảy mình thấy rồi còn gì. Cao đến tận trần." Cậu nhai. "Một người khổng lồ biết làm toán."
-
-Gerdisk và Gilmirk nhìn nhau. Bốn mươi năm nay, ngày cũng như đêm, họ gửi tín hiệu qua làn hơi ấy. Hóa ra cả hai ông chưa ai từng hỏi bên kia là ai nhận.
-
-"Tôi ghi trong sổ là *phía bên kia*," Gerdisk nói khẽ.
-
-Dunmirra đi xuống, tay cầm chùm chìa khóa. Bà cúi đầu chui qua dưới ngọn đèn.
-
-"Sàn khô rồi," bà nói. "Tối nay là đi được." Bà giơ một chiếc chìa lên. Nó ngắn và đen kịt. "Chìa của cánh cửa sắt. Từ hồi lắp cái ống đến giờ chưa ai dùng."
-
-Euclid đã ngồi sẵn trước cửa. Qua khe cửa bay sang một mùi gì đó, và không phải mùi hơi nước. Đó là mùi lúa mạch, có thêm chút hành.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Bí mật chia thành nhiều mảnh**
-
-Năm 1979 Adi Shamir công bố hai trang giấy nhan đề "How to Share a Secret". Bạn giấu một con số vào bánh thứ nhất của một công thức ba bánh xe, đặt hai bánh kia tùy may rủi, rồi trao cho mỗi người giá trị của công thức ở một chỗ. Ba người bất kỳ tính lại được cả ba bánh. Còn hai người gộp lại thì không biết một tí gì về bí mật, vì số nào cũng vẫn có thể. Ví dụ của Shamir là một công ty mà tấm séc nào cũng cần ba chữ ký. Không có toán thì khó hơn. Mười một nhà khoa học, sáu người bất kỳ thì mở được tủ: phải cần 462 ổ khóa, và mỗi người mang 252 chìa.
-
-*Nguồn: A. Shamir, "How to Share a Secret", Communications of the ACM 22 (1979), số 11, trang 612 đến 613.*
-:::
-
-::: card
-**Có thật đấy · Cái điểm không cho ai chọn**
-
-Nước có thể là đá, là nước hay là hơi. Nếu chỉ có một thứ thì ta được chọn cả nhiệt độ lẫn áp suất, gần như tùy ý. Nếu cả ba cùng đứng trong một bình và cân bằng với nhau thì chẳng còn gì để chọn. Chuyện ấy luôn xảy ra ở đúng một nhiệt độ, 273,16 kelvin, tức là một phần trăm độ trên số không của thang Celsius. Nó đáng tin đến mức từ năm 1954 người ta lấy nó để định nghĩa đơn vị nhiệt độ. Từ ngày 20 tháng 5 năm 2019 kelvin có định nghĩa khác. Nước thì chẳng để ý.
-
-*Nguồn: NIST, "Kelvin: Introduction", và NIST Special Publication 330, 2019.*
-:::
-
-::: links
-**Truyện sau:** 2.6, *Dãy phòng nối nhau*, ở đó cánh cửa sắt mở ra và Số Tám đi một nhịp.
-
-**Quay lại:** 1.3, ở đó Oliver đi dọc cái kệ vô tận. Và 2.1, *Chung một nan mành*, vì các đống lại là những nan mành.
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân): *"Oliver thân mến, nghiệm của chúng tôi có hai bánh xe tự do. Nhìn đồng hồ một lần thì còn một. Nhìn lần nữa thì hết. Từ đó cái gì chúng tôi cũng nhìn hai lần. Edmund & Sons, chi nhánh Đồng Hồ."*
-
-**Trong Math3 Handbook:** A2, mục 2.5, định nghĩa `def:quo-codimension`, ví dụ `ex:quo-polys-vanishing`, mệnh đề `prop:quo-polys-mod-p`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Gabriel Cramer", MacTutor History of Mathematics Archive.*
