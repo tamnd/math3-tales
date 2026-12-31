@@ -1,97 +1,225 @@
-"""The pictures of P1 3.7: a height on the wall, twenty Sundays, the ferry in the evening, the stairs of twenty ships, and the play."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
-from sums import BACK, MARKS, clock, home, rope, ship
+"""The eight pictures of P1 3.7, drawn from the curve of the lamp ship, read backwards."""
+from math import cos, pi, sin
+from random import Random
 
-GREY, LAMP, WALL, FOG = '#8b8f98', '#f5cf5b', '#e6d8bd', '#d9dbe0'
-PEGS = [0, 30, 60, 90, 120, 150, 180]
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import SHIPS, STAIR, F, back, clock, mail
 
-
-def ferryman(x, y, s=1.0, look=1, arm=None):
-    """Broad, with a brown beard and a yellow oilskin hat."""
-    return person(('boris', dict(h=146, coat='#56685f', hair='#7a5230')), x, y, s, look, arm) + (
-        f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-17 -136 C-18 -158 14 -160 16 -137 Z" fill="{LAMP}" stroke="{INK}" stroke-width="1.6"/>'
-        f'<path d="M-27 -128 C-20 -139 14 -141 25 -134 C16 -133 -12 -133 -27 -128 Z" fill="{LAMP}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/></g>')
-
-
-def lid(x, y, r, turn, marks=20):
-    """The lid of a herring tin with a needle that turns; turn is 0 to 100."""
-    b = f'<circle cx="{x}" cy="{y}" r="{r}" fill="#cfd4d8" stroke="{INK}" stroke-width="2.6"/><circle cx="{x}" cy="{y}" r="{r*.8:.1f}" fill="#e6e9eb" stroke="{GREY}" stroke-width="1.4"/>'
-    b += ''.join(f'<path d="M{x} {y-r} v{r*.13:.1f}" stroke="{INK}" stroke-width="1.6" transform="rotate({360*k/marks} {x} {y})"/>' for k in range(marks))
-    return b + f'<g transform="rotate({3.6*turn} {x} {y})"><path d="M{x-3} {y+r*.4:.1f} L{x} {y-r*.86:.1f} L{x+3} {y+r*.4:.1f} Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/></g><circle cx="{x}" cy="{y}" r="4" fill="{INK}"/>'
-
-
-def cord(points, c='#a9773c'):
-    d = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in points)
-    return f'<path d="{d}" fill="none" stroke="{INK}" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{c}" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round"/>'
-
-
-def disc(x, y, full):
-    return f'<circle cx="{x}" cy="{y}" r="8" fill="{LAMP if full else PAPER}" stroke="{INK}" stroke-width="2.4"/>'
+GREEN, GOLD = '#7f9a4a', '#f5cf5b'
+TEXT = {
+    'en': dict(
+        wheel='wheel', time='arrival', true='the true curve', made='200 ships from the wheel', upto='the ship is in by {}?', yes='yes', no='no', people='passengers', kettle='kettle', soup='soup',
+        mail='60 mail boats', lamp='60 lamp ships', height='height of the curve at the arrival',
+        road=[('Wheel', 'a fair number u'), ('To the right', 'at the height u'), ('First meeting', 'also at a jump'), ('Down', 'the arrival'), ('Same curve', 'two questions agree'), ('Quantiles', 'median: height 1/2')],
+        titles=["The curve of the lamp ship. From the height 0.7 a line goes right to the curve and down to 5.58, from 0.1 one goes to the jump at 4.10", 'The way back: level at 4.10 from 0 to 1/4, then a straight climb to 7.10',
+                'The true curve and a staircase of 200 steps that stays close to it', 'Two wheels with the needle at 0.7. For 5.10 the dark piece ends at 0.5, for 6.10 at 0.75',
+                'The staircase of the noon ferry and a wheel with pieces of 1/8, 3/8, 3/8 and 1/8', 'The curve of the lamp ship with three heights: 1/2 gives 5.10, 3/4 gives 6.10, 0.9 gives 6.46',
+                'Two rows of dots from 0 to 1. The upper one is spread, the lower one has a pile at 1/4 and nothing to the left of it', 'Six steps: wheel, to the right, first meeting, down, same curve, quantiles']),
+    'vi': dict(
+        wheel='bánh lái', time='giờ vào bến', true='đường cong thật', made='200 tàu từ bánh lái', upto='đến {} tàu đã vào?', yes='rồi', no='chưa', people='số khách', kettle='ấm nước', soup='nồi súp',
+        mail='60 chuyến tàu thư', lamp='60 chuyến tàu dầu đèn', height='độ cao của đường cong tại giờ vào bến',
+        road=[('Bánh lái', 'số công bằng u'), ('Sang phải', 'ở độ cao u'), ('Lần đầu gặp', 'kể cả ở bước nhảy'), ('Đi xuống', 'giờ vào bến'), ('Cùng đường cong', 'hai câu hỏi khớp nhau'), ('Phân vị', 'trung vị: độ cao 1/2')],
+        titles=['Đường cong của tàu dầu đèn. Từ độ cao 0,7 một đường đi sang phải đến đường cong rồi xuống 5 giờ 58, từ 0,1 một đường đi đến bước nhảy tại 4 giờ 10', 'Đường về: nằm ngang ở 4 giờ 10 từ 0 đến 1/4, rồi đi thẳng lên 7 giờ 10',
+                'Đường cong thật và một cầu thang 200 bậc luôn ở sát bên', 'Hai bánh lái có kim ở 0,7. Với 5 giờ 10, cung đậm hết ở 0,5; với 6 giờ 10, hết ở 0,75',
+                'Cầu thang của chuyến đò trưa và một bánh lái có bốn cung 1/8, 3/8, 3/8 và 1/8', 'Đường cong của tàu dầu đèn với ba độ cao: 1/2 cho 5 giờ 10, 3/4 cho 6 giờ 10, 0,9 cho 6 giờ 46',
+                'Hai hàng chấm từ 0 đến 1. Hàng trên rải khắp nơi, hàng dưới có một đống ở 1/4 và không có gì bên trái', 'Sáu bước: bánh lái, sang phải, lần đầu gặp, đi xuống, cùng đường cong, phân vị']),
+}
 
 
-def fog(x, y, w, h, c=FOG, o=.8):
-    return ''.join(f'<ellipse cx="{x+u*w:.1f}" cy="{y+v*h:.1f}" rx="{r*w:.1f}" ry="{.32*h:.1f}" fill="{c}" opacity="{o}"/>' for u, v, r in ((.12, .5, .2), (.36, .32, .24), (.62, .6, .28), (.88, .4, .2), (.3, .75, .3), (.75, .8, .3)))
+def axes(s, x0, y0, u, v, last=3.75, skip=()):
+    p = Plane(x0, y0, u, v)
+    for h, words in ((.25, '1/4'), (.5, '1/2'), (.75, '3/4'), (1, '1')):
+        s.line(*p(-.7, h), *p(3.4, h), PALE, 1)
+        if h not in skip:
+            s.text(p(-.7, h)[0] - 10, p(0, h)[1] + 5, words, at='end', size=15)
+    s.arrow(*p(-.7, 0), *p(last, 0), GREY, 1.5, head=8)
+    s.arrow(*p(-.7, 0), *p(-.7, 1.14), GREY, 1.5, head=8)
+    s.text(p(-.7, 0)[0] - 10, y0 + 5, '0', at='end', size=15)
+    for k in range(4):
+        s.line(*p(k, 0), p(k, 0)[0], y0 + 6, GREY, 1.5)
+        s.text(p(k, 0)[0], y0 + 26, clock(k), size=16)
+    return p
 
 
-def lit(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><circle cx="0" cy="-17" r="34" fill="{LAMP}" opacity=".35"/><circle cx="0" cy="-17" r="22" fill="{LAMP}" opacity=".5"/><path d="M-9 0 L-11 -26 H11 L9 0 Z" fill="#fff3b8" stroke="{INK}" stroke-width="2"/><path d="M-13 -26 L0 -37 L13 -26 Z M-12 0 H12" fill="{INK}" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/></g>'
+def lamp_ship(s, p, end=3.5):
+    s.curve([p(-.7, 0), p(0, 0)], BLUE, 3.5)
+    s.curve([p(0, .25), p(3, 1), p(end, 1)], BLUE, 3.5)
+    x, y = p(0, 0)
+    s.add(f'<circle cx="{x}" cy="{y}" r="6" fill="#fff" stroke="{BLUE}" stroke-width="2.5"/>')
+    s.dot(*p(0, .25), BLUE, 7)
 
 
-if __name__ == '__main__':
-    # ---- 1: the wall
-    def X(m): return 190 + 80 * m / 30
-    def Y(p): return 292 - 230 * float(p)
-    b = [f'<rect width="720" height="470" fill="{WALL}"/>', *(line(0, y, 720, y, '#cdbb97', 1.4) for y in range(38, 440, 38)), '<rect y="440" width="720" height="30" fill="#b9a57d"/>']
-    b += [f'<path d="M112 {Y(k/100):.1f} h{14 if k % 25 == 0 else 9 if k % 5 == 0 else 5}" stroke="#fff" stroke-width="{2.4 if k % 25 == 0 else 1.2}"/>' for k in range(0, 101)] + [text(102, Y(k/100) + 6, k, 17, INK, 'end') for k in (25, 50, 75, 100)]
-    b += [f'<rect x="126" y="{Y(.25)}" width="{X(0)-126}" height="{Y(0)-Y(.25)}" fill="{SOFT}" opacity=".8"/>', cord([(126, Y(0)), (X(0), Y(0)), (X(0), Y(.25)), (X(180), Y(1)), (712, Y(1))])]
-    b += [line(X(m), Y(0) + 3, X(m), Y(0) + 9, INK, 2) + text(X(m), Y(0) + 28, clock(m / 60), 16, INK) for m in PEGS]
-    b += [disc(X(0), Y(.25), True), disc(X(0), Y(0), False)]
-    b += [arrow(128, Y(.7), X(108) - 7, Y(.7), RED, 3.2, 10), arrow(X(108), Y(.7) + 8, X(108), Y(0) - 3, RED, 3.2, 10), text(X(108) + 4, Y(0) + 48, '5.58', 19, RED, extra=' font-weight="700"')]
-    b += [arrow(128, Y(p), X(0) - 7, Y(p), BLUE, 2.6, 9) for p in (.19, .13, .05)]
-    b += [lid(52, 388, 42, 70), person('oliver', 134, 458, .92, -1, 20), person('alice', 270, 458, .92, 1, 60), ferryman(420, 462, .8, -1), cat(560, 456, .8, look=-1)]
-    save('7-wall.svg', 720, 470, b, 'A needle on the lid of a tin points at seventy; on the wall a red arrow goes to the right at the height seventy, meets the rope and falls down to 5.58; three blue arrows at low heights all meet the piece of the rope that goes straight up at 4.10')
+def rim(x, y, r, a, b):
+    """The points of the rim from a to b. 0 is on top, and the numbers run with the clock."""
+    n = max(2, int(60 * (b - a)))
+    return [(x + r * sin(2 * pi * (a + (b - a) * i / n)), y - r * cos(2 * pi * (a + (b - a) * i / n))) for i in range(n + 1)]
 
-    # ---- 2: twenty Sundays
-    def U(t): return 70 + 104 * float(t)
-    b = ['<rect width="720" height="440" fill="#faf8f3"/>', f'<rect x="{U(BACK)}" y="18" width="{706-U(BACK):.1f}" height="376" fill="#f1ddd3"/>']
-    for i, (p, q) in enumerate(MARKS):
-        y = 30 + 18.6 * i
-        s, one, two = ship(p), home(p, q, 2), home(p, q, 4)
-        bad = one > BACK
-        b += [text(46, y + 5, i + 1, 14, RED if bad else INK, 'end'), line(U(s), y, U(one), y, GREY, 1.6), f'<rect x="{U(s)-3:.1f}" y="{y-6:.1f}" width="6" height="12" fill="{INK}"/>']
-        b += [f'<circle cx="{U(one):.1f}" cy="{y:.1f}" r="7.4" fill="{PAPER}" stroke="{RED if bad else INK}" stroke-width="{3 if bad else 2}"/>', f'<circle cx="{U(two):.1f}" cy="{y:.1f}" r="4.2" fill="{BLUE}"/>']
-    b += [line(U(BACK), 18, U(BACK), 402, RED, 3.4), line(60, 402, 706, 402, INK, 2), *(line(U(t), 402, U(t), 408, INK, 2) + text(U(t), 426, clock(t), 16, INK) for t in range(0, 6) if t != 5), text(U(BACK), 426, '9.00', 17, RED, extra=' font-weight="700"')]
-    save('7-evenings.svg', 720, 440, b, 'Twenty lines, one for each rehearsed Sunday: a black mark for the ship, a ring for the last way home without the barge, a blue dot for the way home with the barge; three rings lie to the right of the red line at nine, and no blue dot does')
 
-    # ---- 3: the ferry in the evening
-    b = ['<rect width="720" height="400" fill="#5c6a78"/>', '<rect y="290" width="720" height="110" fill="#46545f"/>', fog(-30, 20, 780, 210, '#8f99a0', .5), fog(60, 120, 480, 190, '#e8cf7f', .28)]
-    b += [f'<path d="M60 286 H410 L388 344 H82 Z" fill="#6f7f74" stroke="{INK}" stroke-width="2.6"/><path d="M60 286 H410" stroke="{INK}" stroke-width="5"/>', *(line(x, 286, x, 128, INK, 5) for x in (78, 392)), f'<path d="M56 130 Q235 84 414 130 Z" fill="{SOFT}" stroke="{INK}" stroke-width="2.4"/>']
-    b += [ferryman(108, 286, .98, -1, 20), lit(154, 284, 1.25), person('oliver', 194, 285, .84, -1), person('alice', 230, 285, .84, 1)]
-    b += [person(('boris', dict(h=134, coat='#e9e6de', hair='#8a5a2b')), 272, 285, .86, 1), f'<path d="M258 176 C246 162 260 154 268 160 C274 150 290 156 286 166 C294 170 288 176 285 177 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', person(('clara', dict(coat='#4f7f9a', hair='#a8492e')), 322, 285, .9, 1), person(('edmund', dict(coat='#55753a')), 370, 285, .86, -1), lit(298, 284, .7), lit(346, 284, .7)]
-    b += [f'<path d="M410 292 Q440 318 472 306" fill="none" stroke="{GOLD}" stroke-width="3.4"/>', f'<path d="M468 304 H704 L690 348 H484 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2.6"/><path d="M468 304 H704" stroke="{INK}" stroke-width="5"/>', cat(588, 302, .8, look=-1)]
-    b += [f'<path d="M{x} {y} q9 -6 18 0 t18 0" fill="none" stroke="{c}" stroke-width="2.2"/>' for x, y, c in ((150, 364, LAMP), (230, 380, LAMP), (320, 362, LAMP), (40, 384, '#8f99a0'), (520, 376, '#8f99a0'), (640, 366, '#8f99a0'))]
-    b += [fog(420, 340, 340, 80, '#8f99a0', .35)]
-    save('7-lamps.svg', 720, 400, b, 'The ferry in the evening fog with three lamps burning; the ferryman steers, and behind on a rope the wide barge carries only the cat')
+def ship_wheel(s, x, y, r, pieces, needle=None):
+    """An old ship's wheel. pieces are (from, to, colour) on the rim."""
+    for k in range(8):
+        (a, b), = rim(x, y, 1, k / 8 + 1 / 16, k / 8 + 1 / 16)[:1]
+        dx, dy = a - x, b - y
+        s.line(x + dx * 12, y + dy * 12, x + dx * (r - 12), y + dy * (r - 12), '#8a6236', 6)
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{INK}" stroke-width="25"/><circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{SAND}" stroke-width="22"/>')
+    for a, b, colour in pieces:
+        s.curve(rim(x, y, r, a, b), colour, 21)
+    s.dot(x, y, '#8a6236', 14)
+    if needle is not None:
+        (a, b) = rim(x, y, r + 14, needle, needle)[0]
+        (c, d) = rim(x, y, r + 46, needle, needle)[0]
+        s.arrow(c, d, a, b, INK, 3, head=11)
 
-    # ---- 4: the stairs of twenty ships
-    def P(t): return 150 + 150 * float(t)
-    def Q(p): return 320 - 260 * float(p)
-    xs = sorted(ship(p) for p, _ in MARKS)
-    path, n = f'M{P(-.45)} {Q(0)} H{P(0)}', 0
-    for x in sorted(set(xs)):
-        n = sum(v <= x for v in xs)
-        path += f' H{P(x):.1f} V{Q(n/20):.1f}'
-    b = ['<rect width="720" height="390" fill="#faf8f3"/>', arrow(60, 320, 706, 320, INK, 2, 9), arrow(100, 336, 100, 34, INK, 2, 9)]
-    b += [line(94, Q(k/4), 106, Q(k/4), INK, 2) + text(86, Q(k/4) + 6, s, 18, INK, 'end') for k, s in ((1, '¼'), (2, '½'), (3, '¾'), (4, '1'))]
-    b += [line(P(t), 314, P(t), 326, INK, 2) + text(P(t), 350, clock(t), 17, INK) for t in range(4)]
-    b += [cord([(P(-.45), Q(0)), (P(0), Q(0)), (P(0), Q(.25)), (P(3), Q(1)), (690, Q(1))], '#d9bd92'), f'<path d="{path} H690" fill="none" stroke="{BLUE}" stroke-width="3.4" stroke-linejoin="round"/>']
-    b += [line(P(x), 304, P(x), 319, BLUE, 2.4) for x in set(xs)] + [disc(P(0), Q(rope(0)), True), text(P(0) + 20, 300, '5', 18, BLUE)]
-    save('7-stairs.svg', 720, 390, b, 'Blue stairs with twenty steps climb close along the rope from 4.10 to 7.10; at 4.10 they jump by five steps at once')
 
-    # ---- the play
-    def V(m): return 260 + 1.75 * m
-    def W(p): return 214 - 172 * float(p)
-    b = ['<rect width="640" height="270" fill="#faf8f3"/>', lid(96, 134, 72, 55), line(204, 214, 204, 36, INK, 2)]
-    b += [cord([(204, W(0)), (V(0), W(0)), (V(0), W(.25)), (V(180), W(1)), (624, W(1))]), disc(V(0), W(.25), True), disc(V(0), W(0), False), arrow(206, W(.55), V(72) - 6, W(.55), RED, 3.2, 10), arrow(V(72), W(.55) + 8, V(72), W(0), RED, 3.2, 10), text(V(72), 242, '?', 28, RED, extra=' font-weight="700"')]
-    b += [text(V(0), 240, '4.10', 17, INK), text(V(180), 240, '7.10', 17, INK)]
-    save('play-still.svg', 640, 270, b, 'A lid with a needle, and beside it the rope; an arrow goes from the height of the needle to the rope and down to a question mark')
+def right_down(t, num):
+    s = Sheet(700, 372)
+    p = axes(s, 210, 320, 125, 240)
+    lamp_ship(s, p)
+    for u, colour, w in ((.7, ORANGE, 3), (.1, GREEN, 3)):
+        x = back(u)
+        s.line(*p(-.7, u), *p(x, u), colour, w)
+        s.arrow(*p(x, u), p(x, 0)[0], 316, colour, w, head=10)
+        s.rect(p(-.7, u)[0] - 80, p(0, u)[1] - 14, 36, 26, colour, opacity=.35, r=5)
+        s.text(p(-.7, u)[0] - 62, p(0, u)[1] + 5, num(u, 1), bold=True, size=16)
+    s.text(p(1.8, 0)[0] + 8, 304, '5.58', at='start', bold=True)
+    s.text(60, 26, t['wheel'], at='start', size=15)
+    s.text(676, 366, t['time'], at='end', size=15)
+    return s
+
+
+def way_back(t, num):
+    s = Sheet(700, 360)
+    p = Plane(130, 300, 480, 78)
+    for k in range(4):
+        s.line(*p(0, k), *p(1, k), PALE, 1)
+        s.text(118, p(0, k)[1] + 5, clock(k), at='end', size=16)
+    s.arrow(130, 316, 660, 316, GREY, 1.5, head=8)
+    s.arrow(130, 316, 130, 24, GREY, 1.5, head=8)
+    for h, w in ((0, '0'), (.25, '1/4'), (.5, '1/2'), (.75, '3/4'), (1, '1')):
+        s.line(p(h, 0)[0], 316, p(h, 0)[0], 322, GREY, 1.5)
+        if h != .75:
+            s.text(p(h, 0)[0], 341, w, size=16)
+    s.curve([p(0, 0), p(.25, 0), p(1, 3)], BLUE, 3.5)
+    s.line(p(.7, 0)[0], 316, *p(.7, 1.8), ORANGE, 2.5)
+    s.arrow(*p(.7, 1.8), 134, p(0, 1.8)[1], ORANGE, 2.5, head=10)
+    s.dot(*p(.7, 1.8), ORANGE, 6)
+    s.text(p(.7, 0)[0], 341, num(.7, 1), size=16, bold=True)
+    s.text(144, p(0, 1.8)[1] - 9, '5.58', at='start', size=16, bold=True)
+    s.text(144, 34, t['time'], at='start', size=15)
+    s.text(676, 306, t['wheel'], at='end', size=15)
+    return s
+
+
+def rehearsal(t, num):
+    s = Sheet(700, 372)
+    p = axes(s, 150, 320, 145, 250, 3.7)
+    xs, pts = sorted(SHIPS), [p(-.7, 0), p(0, 0)]
+    dots = sum(x == 0 for x in xs)
+    pts.append(p(0, dots / 200))
+    for i, x in enumerate(xs[dots:], dots):
+        pts += [p(x, i / 200), p(x, (i + 1) / 200)]
+    lamp_ship(s, p)
+    s.curve(pts + [p(3.5, 1)], ORANGE, 2)
+    s.line(380, 236, 404, 236, BLUE, 3.5)
+    s.text(412, 241, t['true'], at='start', size=16)
+    s.line(380, 262, 404, 262, ORANGE, 2.5)
+    s.text(412, 267, t['made'], at='start', size=16)
+    s.text(676, 366, t['time'], at='end', size=15)
+    return s
+
+
+def two_wheels(t, num):
+    s = Sheet(700, 370)
+    for x, hour, answer in ((190, 1, t['no']), (510, 2, t['yes'])):
+        h = float(F(hour))
+        ship_wheel(s, x, 172, 96, [(0, h, ORANGE)], .7)
+        for u, w in ((0, '0'), (h, num(h, 2 if h > .6 else 1))):
+            a, b = rim(x, 172, 72, u, u)[0]
+            s.text(a - (0 if u != .75 else -8), b + (12 if u == 0 else 5 if u == .75 else 0), w, size=16, bold=True)
+        a, b = rim(x, 172, 158, .7, .7)[0]
+        s.text(a, b + 14, num(.7, 1), size=17, bold=True)
+        s.text(x, 322, t['upto'].format(clock(hour)), size=17)
+        s.text(x, 350, answer, size=18, bold=True)
+    return s
+
+
+def queue(t, num):
+    s = Sheet(700, 340)
+    p, colours, edges = Plane(80, 280, 66, 230), (GOLD, BLUE, ORANGE, GREEN), [0] + [float(h) for h in STAIR]
+    s.arrow(50, 280, 356, 280, GREY, 1.5, head=8)
+    s.line(80, 280, 80, 36, GREY, 1.5)
+    for k in range(4):
+        s.line(*p(k, edges[k]), *p(k, edges[k + 1]), colours[k], 9)
+        s.line(*p(k, edges[k + 1]), *p(k + 1 if k < 3 else 3.9, edges[k + 1]), INK, 3)
+        s.dot(*p(k, edges[k + 1]), INK, 5)
+        s.text(p(k, 0)[0], 304, k, size=16)
+        s.text(66, p(0, edges[k + 1])[1] + 5, ('1/8', '4/8', '7/8', '1')[k], at='end', size=15)
+    s.text(p(3.9, 0)[0], 330, t['people'], at='end', size=15)
+    x, y = 520, 164
+    ship_wheel(s, x, y, 104, [(edges[k], edges[k + 1], colours[k]) for k in range(4)])
+    for k in range(4):
+        a, b = rim(x, y, 104, edges[k], edges[k])[0]
+        c, d = rim(x, y, 72, (edges[k] + edges[k + 1]) / 2, (edges[k] + edges[k + 1]) / 2)[0]
+        e, g = rim(x, y, 1, edges[k], edges[k])[0]
+        s.line(x + (e - x) * 92, y + (g - y) * 92, x + (e - x) * 116, y + (g - y) * 116, INK, 2.5)
+        s.dot(c, d, '#fff', 13)
+        s.text(c, d + 6, k, size=18, bold=True)
+        m, n = rim(x, y, 134, edges[k], edges[k])[0]
+        s.text(m, n + 6, ('0', '1/8', '4/8', '7/8')[k], size=16)
+    return s
+
+
+def quantiles(t, num):
+    s = Sheet(700, 372)
+    p = axes(s, 210, 320, 125, 240, skip=(.5,))
+    lamp_ship(s, p)
+    for u, w, name in ((.5, '1/2', t['kettle']), (.75, '3/4', ''), (.9, num(.9, 1), t['soup'])):
+        x = back(u)
+        s.line(*p(-.7, u), *p(x, u), ORANGE, 2.5)
+        s.arrow(*p(x, u), p(x, 0)[0], 316, ORANGE, 2.5, head=10)
+        s.dot(*p(x, u), ORANGE, 5)
+        if u != .75:
+            s.text(p(-.7, u)[0] - 10, p(0, u)[1] + 5, w, at='end', size=16, bold=True)
+        if name:
+            s.text(p(x, 0)[0] + 9, 250, name, at='start', size=16, bold=True)
+    s.text(p(2.6, 0)[0] + 9, 306, '6.46', at='start', size=16, bold=True)
+    s.text(676, 366, t['time'], at='end', size=15)
+    return s
+
+
+def heights(t, num):
+    s, r = Sheet(700, 384), Random(77)
+    low, high = [], []
+    while len(high) < 60:
+        x, y = r.uniform(-.5, .5), r.uniform(0, 1.5)
+        if y <= mail['f'](x):
+            high.append(float(mail['F'](x)))
+    low = [float(F(back(r.random()))) for _ in range(60)]
+    for y0, hs, colour, words in ((110, high, BLUE, t['mail']), (324, low, ORANGE, t['lamp'])):
+        s.line(60, y0, 640, y0, GREY, 1.5)
+        piles = {}
+        for h in hs:
+            if h == .25:
+                k = piles[h] = piles.get(h, 0) + 1
+                s.dot(60 + 580 * h, y0 - 7 - (k - 1) * 9, colour, 4.5)
+                continue
+            b = int(h * 58)
+            k = piles[b] = piles.get(b, 0) + 1
+            s.dot(60 + (b + .5) * 10, y0 - 7 - (k - 1) * 10, colour, 4.5)
+        for h, w in ((0, '0'), (.25, '1/4'), (.5, '1/2'), (.75, '3/4'), (1, '1')):
+            s.line(60 + 580 * h, y0, 60 + 580 * h, y0 + 6, GREY, 1.5)
+            s.text(60 + 580 * h, y0 + 24, w, size=15)
+        s.text(640, y0 - (78 if y0 < 200 else 88), words, at='end', size=16, bold=True)
+    s.text(640, 376, t['height'], at='end', size=15)
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((right_down, way_back, rehearsal, two_wheels, queue, quantiles, heights)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('08', lang, t['titles'][-1])
+
+
+both(draw, TEXT)

@@ -39,7 +39,7 @@ The tales share the place and these facts. They share no plot, and each tale say
 | 3.6 | Alike delays do not give alike fees | A rule keeps the thickness as it was | Oliver's four boxes for the salt |
 | 3.6 | The safe way: ask when the fee is at most y, and look for the delays | One puts the formula into the density | Two half hours for a quarter sack |
 | 3.6 | Two delays give one fee, and the rule stretches differently at each place | One forgets one side, or the stretching | A strip of fees and its two strips of delays |
-| 3.6 | A stretched loaf is thinner, and bars that meet are added | Only curves can be moved | The harbour clock. The square of a count |
+| 3.6 | A stretched loaf is thinner, and bars that meet are added | Only curves can be moved | The wet watch. The square of a mistake |
 | 3.7 | One fair number and the curve make a ship as late as the real ones | A fair number is already a fair ship | The ship's wheel |
 | 3.7 | The inverse at a jump and at a flat part: the first time at which the curve reaches the height | A curve with jumps cannot be read backwards | The bottom quarter of the wheel. The queue on the wheel |
 | 3.7 | The reason is one line: the time is at most x exactly when the wheel is at most F(x) | A thousand good trials prove it | The table of the two questions |
