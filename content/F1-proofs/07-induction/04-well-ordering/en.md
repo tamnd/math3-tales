@@ -17,7 +17,7 @@ It is not lamp $0$, because Oliver lit that one with his own hand. So there is a
 
 ![Figure 1. The lowest culprit, if there is one. The lamp just below it burns some day, and its arm works.](figs/01-en.svg)
 
-These two cannot both be true. A lamp that never burns and is lit all the same does not exist, so there is no lowest culprit. And if there is no lowest one, there is none at all. The letter is wrong, and nobody had to get up from the table.
+So the culprit never burns, and the culprit is lit. Both cannot be true, so there is no lowest culprit. And if there is no lowest one, there is none at all. The letter is wrong, and nobody had to get up from the table.
 
 ::: {.verse}
 **The Lowest One**
@@ -50,11 +50,11 @@ It is a good question. Alice had used a sentence about the whole numbers here, a
 | the fractions $\frac12,\frac13,\frac14,\frac15,\dots$ | none, after each one there comes a smaller one |
 | the numbers below zero, $-1,-2,-3,\dots$ | none, one can always go lower |
 
-The two last rows have numbers in them and still no smallest one. But they are not sets of whole numbers. The fractions get smaller and smaller above $0$, and the numbers below zero have no ground under them. The whole numbers have a ground, the flat stone with the number $0$.
+The two last rows have numbers in them and still no smallest one. But they are not sets of whole numbers. In this chapter only $0,1,2,3,\dots$ are whole numbers, and a number below zero does not count as one. The fractions get smaller and smaller above $0$, and the numbers below zero have no ground under them. The whole numbers have a ground, the flat stone with the number $0$.
 
 And why does this help? Let somebody bring a set of whole numbers, of which we only know that $14$ is in it. We go up from the stone and ask on each step whether the number is in the set. Is $0$ in it? Is $1$? At step $14$ at the latest the answer is yes. The first yes is the smallest number of the set, because all the steps below have said no. This takes at most $15$ questions, even if the set goes on for ever.
 
-![Figure 2. The questions from step 0 upwards, for the set 14, 9, 3, 10, 6, 5. The first yes is at step 3.](figs/02-en.svg)
+![Figure 2. The questions from step 0 upwards, for the set 14, 9, 3, 10, 6, 5. The orange numbers are in the set, and the first yes is at step 3.](figs/02-en.svg)
 
 ## The same thing from above and from below
 
@@ -64,13 +64,15 @@ Alice laid the two proofs side by side. In both there are only the first lamp an
 
 ![Figure 3. One staircase and two ways to look at it. From below the light goes from lamp to lamp. From above one asks for the lowest dark lamp.](figs/03-en.svg)
 
-So each proof by induction can be told as a detective story. Take the smallest number for which the claim is false. It is not the first number, because there the claim was tested. For the number just before it the claim is true, for otherwise that one would be the smallest. Then the step makes it true for our number too, and the culprit is gone. The other way round, the walk with the questions is a climb from $0$, and what carries it on from each step to the next is induction. Neither of the two principles is stronger. They are one property of the whole numbers, told once upwards and once downwards.
+So each proof by induction can be told as a detective story. Take the smallest number for which the claim is false. It is not the first number, because there the claim was tested. For the number just before it the claim is true, for otherwise that one would be the smallest. Then the step makes it true for our number too, and the culprit is gone.
+
+It works the other way round as well. Suppose we trust only induction, and somebody brings a set of whole numbers and says that it has no smallest one. Then $0$ is not in it, because $0$ would be the smallest. Then $1$ is not in it either, because now $1$ would be the smallest. In the same way, if none of $0,1,\dots,n$ is in it, then $n+1$ is not in it. By strong induction no number is in it, and the set is empty. So a set with a number in it does have a smallest one. Each of the two principles gives the other.
 
 ## Two floors make one
 
 Then why have two ways of telling it? Because at times only one of them comes to mind.
 
-The keeper had two square floors of the same size, laid with small square tiles. He wanted to take up all the tiles and lay them again as *one* large square floor, with nothing left over and nothing missing. How large must the two floors be? Oliver began to try.
+The keeper had two square floors of the same size, laid with small square tiles. He wanted to take up all the tiles and lay them again as *one* large square floor, with nothing left over and nothing missing. How large must the two floors be? Oliver began to try. Most sides were far off. Two floors of side $3$ have $18$ tiles, which is two too many for a floor of $4$ by $4$ and seven too few for $5$ by $5$. He wrote down only the near misses.
 
 | Side of each small floor | Tiles in both together | Side of the large floor | Tiles that it needs | What happens |
 |---:|---:|---:|---:|---|
@@ -80,7 +82,7 @@ The keeper had two square floors of the same size, laid with small square tiles.
 | $12$ | $288$ | $17$ | $289$ | one missing |
 | $29$ | $1682$ | $41$ | $1681$ | one left over |
 
-"One tile! The next one will be right," said Oliver, and began to calculate again. This is a hope, and the table feeds it well.
+"One tile! The next one will be right," said Oliver, and began to calculate again.
 
 Alice put the two floors of $5$ by $5$ *into* the large one, in two opposite corners. They overlap in the middle, and in the two other corners the ground is bare.
 
@@ -88,13 +90,13 @@ Alice put the two floors of $5$ by $5$ *into* the large one, in two opposite cor
 
 The overlap has the side $5+5-7=3$, so $9$ places are covered twice. Each bare corner has the side $7-5=2$, and together they are $8$ places. If one takes the upper tiles away from the middle and fills the corners with them, one is left over. It is the same one as in the table.
 
-Now suppose that somewhere there are floors for which it comes out exactly. Take the *smallest* ones for which it does. Then the tiles that lie double must fill the bare corners exactly. But this means that two small squares together make one larger square, with nothing left over and nothing missing. So there are smaller floors for which it comes out, and we had taken the smallest.
+Now suppose that somewhere there are floors for which it comes out exactly. Take the *smallest* ones for which it does. Then the tiles that lie double must fill the bare corners exactly. But this means that two small squares together make one larger square, with nothing left over and nothing missing. These are real floors, not empty ones, because the large floor is larger than a small one, so each corner has a side of at least $1$. So there are smaller floors for which it comes out, and we had taken the smallest.
 
 ![Figure 5. If the large picture came out exactly, then the middle square would be as large as the two corner squares together. That is the same task with smaller floors.](figs/05-en.svg)
 
 The culprit is caught again: from the smallest one we have made a smaller one. So there are no such floors, and Oliver may stop. He was glad, for he had arrived at $169$.
 
-With letters it is quickly said. If the small floors have the side $b$ and the large one the side $a$, then it comes out exactly when $a^2=2b^2$, that is, when $\frac ab$ times itself is $2$. So no fraction, multiplied by itself, makes $2$. The number $\sqrt2$, which does, is not a fraction.
+What have floors to do with fractions? Let the small floors have the side $b$ and the large one the side $a$. It comes out exactly when $a\cdot a=2\cdot b\cdot b$. Divide both sides by $b\cdot b$, and it says $\frac ab\cdot\frac ab=2$. For the floors with $5$ and $7$ we get $\frac75\cdot\frac75=\frac{49}{25}$, and this is nearly $2$. Since the floors never come out exactly, no fraction multiplied by itself makes $2$. The positive number that does is called $\sqrt2$. So $\sqrt2$ is not a fraction, and one says that it is *irrational*. A pocket calculator shows $1.41421356$. That is a fraction, and so it can only be near.
 
 ::: {.verse}
 **Two Floors**
@@ -122,7 +124,7 @@ It is the line "we could take the smallest". For whole numbers one may say this 
 
 ## The road so far
 
-![Figure 7. What lies on what. The proof by the smallest culprit stands on the same three things as in 7.1.](figs/07-en.svg)
+![Figure 7. What rests on what. The proof by the smallest culprit stands on the same three things as in 7.1.](figs/07-en.svg)
 
 One thing still had to be cleared up. Who writes such a letter, and why? In the evening they went down into the valley and looked back. The lamps stood in a row across the cliff, and there was a gap, as clear as a missing tooth, at lamp $9$.
 

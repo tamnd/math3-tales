@@ -26,4 +26,7 @@ if __name__ == '__main__':
         p = first(n)
         assert all(p % d for d in range(2, p))
     assert Fraction(1, 2) / 2 == Fraction(1, 4)
+    # side 3 is far off, and the number on the calculator is only near
+    assert 2 * 3 * 3 == 18 == 4 * 4 + 2 == 5 * 5 - 7 and Fraction(7, 5) ** 2 == Fraction(49, 25)
+    assert Fraction(141421356, 10 ** 8) ** 2 != 2 and 141421356 ** 2 < 2 * 10 ** 16 < 141421357 ** 2
     print('ok')
