@@ -23,7 +23,7 @@ Oliver used fourteen, moved a ring, and used thirteen. Then again fourteen. He w
 
 ![Figure 2. On the left four round rings with 14 places. On the right four long rings with all 16. White circles: on the left ring 4 crosses the others, on the right rings 3 and 4 cross.](figs/02-en.svg)
 
-It was not bad luck. Two round rings of different size or place cross at two points at most. So the fourth ring meets the other three at six points at most, and these points cut it into at most six pieces. You can see them on the left as white circles on ring 4. Each piece runs through one old place from edge to edge, as a wall runs through a room, and makes two places of it. Eight old places and six new ones are fourteen.
+It was not bad luck. Two round rings of different size or place cross at two points at most. So the fourth ring meets the other three at six points at most, the white circles on the left. These points cut it into at most six pieces. Each piece runs through one old place from edge to edge, as a wall runs through a room, and makes two places of it. Eight old places and six new ones are fourteen.
 
 | Rings | Places that are needed | Most places with round rings |
 |---|---|---|

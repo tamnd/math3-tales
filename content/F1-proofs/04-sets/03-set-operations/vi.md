@@ -177,7 +177,7 @@ Dấu $\cup$ hở miệng như một cái nồi, thứ gì cũng ném vào đư�
 
 ## Ghi chú lịch sử
 
-**Vòng này với vòng kia.** John Venn dạy logic ở Cambridge. Tháng 7 năm 1880, ông giới thiệu các biểu đồ của mình trên tạp chí *Philosophical Magazine*. Trước ông, sách logic đã có những hình tròn, và cách vẽ quen thuộc nhất mang tên Leonhard Euler. Venn cho rằng cách ấy không dùng được cho một môn logic "thật sự tổng quát". Theo cách vẽ của ông, ba vòng chia toàn bộ thành tám miền, và từ tám miền ấy có thể ghép ra $256$ tập hợp khác nhau: mỗi miền hoặc lấy hoặc bỏ, và tám thừa số $2$ nhân với nhau được $256$.
+**Vòng này với vòng kia.** John Venn dạy logic ở Cambridge. Tháng 7 năm 1880, ông giới thiệu các biểu đồ của mình trên tạp chí *Philosophical Magazine*. Trước ông, sách logic đã có những đường tròn, và cách vẽ quen thuộc nhất mang tên Leonhard Euler. Venn cho rằng cách ấy không dùng được cho một môn logic "thật sự tổng quát". Theo cách vẽ của ông, ba vòng chia toàn bộ thành tám miền, và từ tám miền ấy có thể ghép ra $256$ tập hợp khác nhau: mỗi miền hoặc lấy hoặc bỏ, và tám thừa số $2$ nhân với nhau được $256$.
 
 *Nguồn: Earliest Known Uses of Some of the Words of Mathematics (V) và tiểu sử John Venn, MacTutor, Đại học St Andrews.*
 

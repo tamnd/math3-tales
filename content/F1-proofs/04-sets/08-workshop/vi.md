@@ -23,7 +23,7 @@ Oliver dùng mười bốn hạt, xê dịch một vòng, rồi dùng mười ba
 
 ![Hình 2. Bên trái là bốn vòng tròn với 14 chỗ. Bên phải là bốn vòng dài với đủ 16 chỗ. Các vòng trắng nhỏ: bên trái là chỗ vòng 4 cắt ba vòng kia, bên phải là chỗ vòng 3 và vòng 4 cắt nhau.](figs/02-vi.svg)
 
-Chẳng phải tại vận may. Hai vòng tròn khác nhau cắt nhau ở nhiều nhất hai điểm. Vì vậy vòng thứ tư gặp ba vòng kia ở nhiều nhất sáu điểm, và các điểm ấy cắt nó thành nhiều nhất sáu khúc. Ở hình bên trái, đó là những vòng trắng nhỏ trên vòng 4. Mỗi khúc chạy qua một chỗ cũ từ mép này sang mép kia, như bức tường ngăn đôi căn phòng, và chia chỗ ấy làm hai. Tám chỗ cũ thêm sáu chỗ mới là mười bốn.
+Chẳng phải tại vận may. Hai vòng tròn khác nhau cắt nhau ở nhiều nhất hai điểm. Vì vậy vòng thứ tư gặp ba vòng kia ở nhiều nhất sáu điểm, tức là các vòng trắng nhỏ ở hình bên trái. Các điểm ấy cắt nó thành nhiều nhất sáu khúc. Mỗi khúc chạy qua một chỗ cũ từ mép này sang mép kia, như bức tường ngăn đôi căn phòng, và chia chỗ ấy làm hai. Tám chỗ cũ thêm sáu chỗ mới là mười bốn.
 
 | Số vòng | Số chỗ cần có | Nhiều nhất với vòng tròn |
 |---|---|---|
