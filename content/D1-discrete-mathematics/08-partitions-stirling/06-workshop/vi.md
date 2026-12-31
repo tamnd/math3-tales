@@ -36,9 +36,9 @@ Mười đồng xu có $42$ đống. Ta đã thử hết, và đống nào cũng
 
 ### 2. Tám tấm thẻ và một vòng
 
-Xáo tám tấm thẻ rồi xếp thành một dãy, mặt số ngửa lên. Chỗ thứ nhất là của người múa số $1$, chỗ thứ hai của người số $2$, và cứ thế. Tấm thẻ nằm ở một chỗ cho biết người ấy đặt tay lên vai ai, như ở truyện 8.3. Bắt đầu từ người số $1$ và đi theo các tấm thẻ cho đến khi trở về. Vòng này có mấy người? Trước khi xáo thẻ, hãy nói xem bạn chờ độ dài nào hay gặp nhất: ngắn, vừa vừa, hay cả tám người?
+Xáo tám tấm thẻ rồi xếp thành một dãy, mặt số ngửa lên. Chỗ thứ nhất là của người múa số $1$, chỗ thứ hai của người số $2$, và cứ thế. Tấm thẻ nằm ở một chỗ cho biết người ấy nắm tay trái của ai, như ở truyện 8.3. Bắt đầu từ người số $1$ và đi theo các tấm thẻ cho đến khi trở về. Vòng này có mấy người? Trước khi xáo thẻ, hãy nói xem bạn chờ độ dài nào hay gặp nhất: ngắn, vừa vừa, hay cả tám người?
 
-![Hình 1. Một ví dụ. Người 1 đặt tay lên vai 5, người 5 lên vai 4, và người 4 lại lên vai 1. Các vòng khác cũng tìm như thế.](figs/02-vi.svg)
+![Hình 1. Một ví dụ. Người 1 nắm tay người 5, người 5 nắm tay người 4, và người 4 lại nắm tay người 1. Các vòng khác cũng tìm như thế.](figs/02-vi.svg)
 
 Hãy xáo chừng hai mươi lần và gạch một vạch cho mỗi độ dài. Bạn sẽ không thấy độ dài nào được ưu ái. Về lâu dài, cả tám độ dài đều hay gặp như nhau. Trong tám trường hợp thì có một trường hợp tấm thẻ đầu là số $1$, và khi đó vòng có độ dài một. Nếu là thẻ khác, ta đi tiếp đến chỗ của người ấy. Còn bảy tấm thẻ có thể nằm ở đó, và một trong số đó là số $1$. Vậy độ dài hai chiếm $\frac78\cdot\frac17=\frac18$ các trường hợp. Ở chỗ tiếp theo, phép tính là $\frac78\cdot\frac67\cdot\frac16=\frac18$, và cứ thế cho đến hết.
 
@@ -79,7 +79,7 @@ Mấy câu đầu chỉ cần các bảng trong chương. Đến ba câu cuối 
 1. Năm người khách đi trên đúng hai chiếc thuyền. Có bao nhiêu chuyến nếu hai thuyền giống hệt nhau, và bao nhiêu nếu một chiếc sơn đỏ, một chiếc sơn xanh?
 2. Trong một khổ thơ năm câu, câu nào cũng phải vần với ít nhất một câu khác. Có bao nhiêu kiểu gieo vần?
 3. Mười người lên chín chiếc thuyền giống hệt nhau, không thuyền nào trống. Mười người múa thành chín vòng. Vì sao hai số ấy bằng nhau, và đó là số nào?
-4. Bốn người múa muốn rằng sau hai nhịp thì ai cũng về chỗ cũ. Họ có thể đặt tay lên vai nhau theo bao nhiêu cách?
+4. Bốn người múa muốn rằng sau hai tiếng trống thì ai cũng về chỗ cũ. Họ có thể nắm tay theo bao nhiêu cách, nếu như ở truyện 8.3 ai cũng được phép nắm tay chính mình?
 5. Một chuyến giá $12$ đồng, và có các đồng xu $1$, $2$ và $3$ đồng. Có bao nhiêu cách trả tiền, nếu không kể thứ tự?
 6. Đó là ngăn nào, và có bao nhiêu cách? (a) Chọn ba trong tám con tem khác nhau để dán một lá thư. (b) Bỏ sáu chiếc chìa khóa khác nhau vào hai cái bát giống hệt nhau, không bát nào trống. (c) Treo bốn chiếc mũ khác nhau lên sáu cái móc có đánh số, mỗi móc nhiều nhất một chiếc.
 7. Có bao nhiêu đống $12$ thùng gồm ba hàng dài ngắn khác nhau từng đôi một? Hãy lấy hai thùng của hàng dài nhất và một thùng của hàng giữa, rồi xem còn lại gì.

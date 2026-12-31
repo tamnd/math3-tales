@@ -19,7 +19,7 @@ D1, Chapter 8, sections 8.1 to 8.5 and the workshop. This page is for writers. T
 | 8.2 | B(n+1) is the sum of C(n,k) B(k): choose who is not with the last one | The row 1, 1, 2, 5, 15 goes on like powers or like Catalan numbers | The fifth line |
 | 8.2 | The triangle that needs only additions, and the reason that it works | It works because it worked five times | The last line may rhyme with only some of the others |
 | 8.2 | The numbers grow fast: 52, 203, 877, and 190 899 322 for 14 lines | A few more lines make a few more patterns | How long the choir can sing |
-| 8.3 | A permutation falls into cycles, because each hand is taken by exactly one other. The first one that comes back is the first one of all | A walk can end in a loop that it did not start in | Everybody puts the right hand on a shoulder |
+| 8.3 | A permutation falls into cycles, because each hand is taken by exactly one other. The first one that comes back is the first one of all | A walk can end in a loop that it did not start in | Everybody takes a left hand that is still free |
 | 8.3 | The cycles do not depend on where one starts. Direction counts, the start does not | (1 4 3) and (3 1 4) are two dances | Three ways to call the same ring |
 | 8.3 | After as many beats as the least common multiple everybody stands at home again | One must try all beats | The song of the dance lasts six beats |
 | 8.3 | c(n,k) = (n-1) c(n-1,k) + c(n-1,k-1): a new dancer goes in behind one of the others, or turns alone | It is the rule of the boats | A late dancer |

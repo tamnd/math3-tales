@@ -36,7 +36,7 @@ There are $42$ heaps of ten coins. We have tried all of them, and each ends at t
 
 ### 2. Eight cards and a ring
 
-Shuffle the eight cards and lay them in a row, face up. The first place belongs to dancer $1$, the second to dancer $2$, and so on. The card on a place says whom this dancer holds by the shoulder, as in tale 8.3. Start at dancer $1$ and follow the cards until you are back. How many dancers are in this ring? Before you shuffle, say which length you expect most often: a short one, one in the middle, or all eight?
+Shuffle the eight cards and lay them in a row, face up. The first place belongs to dancer $1$, the second to dancer $2$, and so on. The card on a place says whose left hand this dancer holds, as in tale 8.3. Start at dancer $1$ and follow the cards until you are back. How many dancers are in this ring? Before you shuffle, say which length you expect most often: a short one, one in the middle, or all eight?
 
 ![Figure 1. An example. Dancer 1 holds 5, 5 holds 4, and 4 holds 1 again. The other rings are found in the same way.](figs/02-en.svg)
 
@@ -79,7 +79,7 @@ The first ones need only the tables of the chapter. For the last three, take a s
 1. Five passengers go in exactly two boats. How many crossings are there if the boats look alike, and how many if one is red and one is blue?
 2. In a verse of five lines each line shall rhyme with at least one other. How many rhyme patterns are there?
 3. Ten people get into nine boats that look alike, and none is empty. Ten dancers dance in nine rings. Why is it the same number, and which one?
-4. Four dancers want to be at home again after two beats, all of them. In how many ways can they take hold of each other?
+4. Four dancers want to be at home again after two beats, all of them. In how many ways can they join hands, if a dancer may also hold his own left hand, as in tale 8.3?
 5. A crossing costs $12$ coins, and there are coins of $1$, $2$ and $3$. In how many ways can one pay, if the order does not matter?
 6. Which drawer is it, and how many ways are there? (a) Three of eight stamps, all different, are chosen for a letter. (b) Six different keys go into two bowls that look alike, and no bowl stays empty. (c) Four different hats are hung on six numbered hooks, at most one on each.
 7. How many heaps of $12$ crates have three rows that are all of different length? Take two crates from the longest row and one from the middle one, and see what is left.
