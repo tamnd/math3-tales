@@ -1,265 +1,155 @@
 ---
 title: Where Does a Round Table Begin?
+form: 2
+quote: "Five times they stood up, and six times they sat down. In fifty years I have never cooked a soup that had to wait for arithmetic."
+by: "The cook of the signal tower"
 ---
 
-::: sofar
-**The story so far.** Oliver has washed all the flags for the parade in one tub, and now the white ones are as red as the red ones. Of 120 signals only 72 are left, and there are 120 boats. New white cloth comes on Monday, but the parade is tomorrow. Today is Friday. At noon six captains come to the town hall to eat soup. Each of them speaks for twenty boats, and somebody must tell them.
+Six captains were invited to dinner at the signal tower, and each of them answered that he would come if he got the best seat. Fendrisk thought about this for a whole night. In the morning he had the long table carried down the stairs and a round one rolled up. A round table has no end, so nobody can sit at the end of it, and all six said that they would come.
+
+Now one thing was left to settle, and that was who should sit beside whom. Fendrisk does not leave such a thing to chance. He numbered the six chairs, called the captains A, B, C, D, E and F, and calculated: six captains for the first chair, five for the second, and so on, which makes $6!=720$ plans. The captains were to try all of them, and then they were to choose. He began with the plans that are easy to carry out.
+
+The soup came, and he blew his whistle. "EVERYBODY MOVES ONE CHAIR ON!" he shouted. The captains stood up, moved on by one chair and sat down again. Captain A looked to his left, and there sat Captain B. Captain A looked to his right, and there sat Captain F. It had been the same before the whistle. It was the same after the next whistle too, and after the sixth plan the soup was cold.
+
+![Figure 1. The first six plans of Fendrisk. The small numbers belong to the chairs, and Captain A is orange. Everybody faces the table, so the man on the left is always the next one clockwise.](figs/01-en.svg)
+
+::: {.verse}
+**The Captains Move On**
+
+| They rise from their chairs and move on by one place,
+| And each of them looks for a different face.
+| But left sits the same man, and right sits the same,
+| And cold is the soup that was hot when it came.
 :::
 
-A round table is a good idea until somebody wants to sit at the top.
+## What is a dinner?
 
-It was the clerk's idea. Last year the captains had had the long table. It has a top, and six captains had stood there until the soup was cold. So this year he had borrowed a round one. He was so proud of it that he had polished it twice.
+Alice counted what had really changed. All chairs are alike, and their numbers stand only on Fendrisk's paper. What a captain notices is the man on his left and the man on his right. So let us count two plans as the same dinner if every captain has the same neighbour on his left and the same neighbour on his right in both of them. This happens when one plan becomes the other by a turn, that is, if all captains move on by the same number of chairs. It happens in no other case, for once it is known who sits on the left of A, who on the left of that man, and so on round the table, nothing is left open but the chair on which A sits.
 
-At five minutes to twelve they came. There were the captain of the coal boat and the captain of the flower boat, who had not spoken to each other for a year. There were the captain of the bread boat, the captain of the thread boat, and the skipper of the *Banana*, who had slept and looked ten years younger. And last came the captain of the herring boat. One noticed him before he was in the room.
+One dinner is therefore a ring of six captains, and a plan is such a ring read from chair 1. How many plans show the same ring? Captain A can sit on any of the six chairs, and this gives six plans. They are all different, because A sits on another chair in each of them. This is true for every ring, so all the piles are equal, and there are
 
-They walked round the table once. Then they walked round it a second time.
+$$\frac{6!}6=\frac{720}6=120$$
 
-"Where's the top?" asked the captain of the coal boat.
+dinners. For fewer guests the same reason gives smaller numbers. With $n$ guests there are $n!$ plans, and each dinner is shown by $n$ of them.
 
-"There isn't one!" said the clerk, beaming.
+| Guests $n$ | Plans $n!$ | Plans for one dinner | Dinners |
+|---|---|---|---|
+| 1 | 1 | 1 | 1 |
+| 2 | 2 | 2 | 1 |
+| 3 | 6 | 3 | 2 |
+| 4 | 24 | 4 | 6 |
+| 5 | 120 | 5 | 24 |
+| 6 | 720 | 6 | 120 |
 
-It became quiet. Six captains looked at the clerk as if he had sold them a boat without a bottom.
+![Figure 2. All dinners for four guests. Under each table stand its four plans, read from chair 1, 2, 3 and 4.](figs/02-en.svg)
 
-![Figure 1. Friday, five minutes to twelve. Six captains look for the top of a round table.](figs/5-table.svg)
+A crew of four stood on 24 lists, the word BANANA was shown by 12 orders of the flags, and a dinner is shown by 6 plans. The same rule was used each time. **The division rule** says: if a number of lists is sorted into piles, so that each pile stands for one thing and each pile has exactly $d$ lists, then the number of things is the number of lists divided by $d$.
 
-Oliver stood at the door. He had washed his hands eleven times since yesterday, and they were still pink. He had learned a sentence by heart, and it began with "Unfortunately".
+## Captain A sits down first
 
-## The first plan
+Oliver was hungry, and he looked for a way that was over sooner. He asked Captain A to sit down, on any chair he liked. Since all chairs are alike, this changes nothing. But from now on the table has a beginning. There is a first chair, the one on the left of A, then a second, a third, a fourth, and the fifth is the one on the right of A.
 
-"I've got a plan of the seats," said the clerk quickly. Fendrisk had written numbers on the backs of the chairs with chalk, from one to six, and chair number one stood at the window. Each captain got a number, and they sat down.
+For the first of these chairs there are five captains to choose from, for the next four, then three, two and one. This makes $5!=120$ orders, and two different orders are two different dinners, since they differ in some chair counted from A.
 
-"No," said the captain of the thread boat. She held her napkin in front of her nose. On her left sat the herring.
+![Figure 3. Captain A sits, and the other chairs count from him. Each chair shows how many captains are left for it. A faces the table, so his left is on the right side of the drawing.](figs/03-en.svg)
 
-"Then another plan," said the clerk. "There are 720 of them. Fendrisk has worked it out. Six for the first chair, then five, then four. We'll find the right one." He thought for a moment. "Please, everybody move one chair on!"
+So nothing had been counted too often, and nothing had to be divided. For $n$ guests this way gives $(n-1)!$ dinners, and that agrees with the division, for $\frac{n!}n=(n-1)!$.
 
-They stood up, they pushed, they sat down. Now the herring sat at the window, and the thread sat next to him.
+## One pair of glasses
 
-"No!" said the captain of the thread boat through her napkin.
+Captains B and C own one pair of glasses between them, and they wanted to sit side by side because of the menu. In how many of the 120 dinners do they?
 
-"Plan number three," said the clerk. "One chair on, please!"
+Think of the two as one guest, who sits on a bench instead of a chair. Then there are five guests, and they can sit in $4!=24$ ways. On the bench B can sit on the left of C or on the right, and so each of the 24 ways gives two dinners. That makes $24\cdot2=48$.
 
-The soup came. The clerk made a small cross behind each plan that was no good. The captain of the flower boat sat at the window once, and once it was the captain of the bread boat. In every plan the captain of the thread boat said the same word, and each time she said it a little more slowly. When they had moved six times, the coal was sitting on chair number one again, and everybody was sitting where he had been sitting at the beginning.
+![Figure 4. Two captains on a bench are one guest at first. Then the two can sit on the bench in two orders. They too face the table.](figs/04-en.svg)
 
-"That's curious," said the clerk. "We've had this one."
+In the other $120-48=72$ dinners the two do not sit side by side. To count these directly is more work than to count the others and take them away.
 
-"You've had it six times," said Alice.
+## The table in the lid
 
-She had come in with her clock and her list, because in the harbour they were just changing the crew. She had not looked at the chairs at all. She had looked at the captain of the thread boat.
+The soup stood in a silver pot, and in its shining lid one saw the whole table once more. Alice looked into it and was surprised. In the lid B sat on the right of A, and F sat on his left. Everybody had the same two neighbours as before, but on the other sides.
 
-"She always has the herring on her left," said Alice. "And on her right she always has the bread. On every chair! You haven't moved the people. You've only turned the table."
+Is this the same dinner? That depends on what one counts. Up to now left and right were two different things. If one only asks who sits beside whom, a dinner and its mirror image count as one. The 120 dinners then lie in piles of two, and 60 are left.
 
-![Figure 2. The six plans of the clerk. The chair at the window is at the top. Look who sits beside whom.](figs/5-turns.svg)
+![Figure 5. A dinner and its mirror image. Each captain has the same two neighbours, but left and right are exchanged.](figs/05-en.svg)
 
-The clerk looked at his six crosses. One could see that he would have liked to rub out five of them.
+Before dividing one has to ask again whether the piles are equal. Could a dinner be its own mirror image? Then every captain would have the same man on his left and on his right. With two guests this is so, and with three or more it cannot be, because the two neighbours are two different people. So the number of dinners without left and right is $\frac{(n-1)!}2$, but only from $n=3$ on. In Figure 2 each table in the upper row has its mirror image below it, and the 6 dinners become 3.
 
-"Do you mind which chair you have?" Alice asked the captains.
+## Four lamps on a turning tray
 
-They minded a lot of things. But when they had thought about it, it was always a neighbour. The chairs were all alike.
+It had become dark, and the last question was put on the table by the cook. It was a round tray that can be turned, with four lamps on it. Each lamp has a red glass or a white one. If the four places on the tray had numbers, there would be $2^4=16$ patterns. But the tray turns, and patterns that become one another by a turn are the same ring of lamps. "SIXTEEN DIVIDED BY FOUR!" Fendrisk shouted. "FOUR!"
 
-If a turn of the table does not count, how many plans are there then for six captains? You may take six things out of your pocket and lay them round a plate. But perhaps you know already what Alice will ask next.
+Alice drew them all and sorted them, and there were six.
 
-## How often does each one come?
+![Figure 6. The 16 patterns of the four lamps, in six piles. The piles do not have the same size.](figs/06-en.svg)
 
-"How often is each plan in your 720?" asked Alice.
+It was the condition of the division rule that had been forgotten. The captains are six different men, so that each turn changes the plan. Lamps can be alike. If all four are white, no turn changes anything, and this pattern lies in its pile alone. If red and white alternate, there are two patterns in the pile. Only three of the six piles have the full four.
 
-"Six times," said Fendrisk from the wall. He was standing as far away from the table as the room allowed. "Once for each chair."
+One can save the division all the same. A small pile has fewer patterns, but more turns leave them unchanged, so we count these turns as well. For each turn we ask how many of the 16 patterns look the same after it as before. A turn by one place gives each lamp the place of its neighbour, so that nothing changes only if all four are alike, and that is true for 2 patterns. The same holds for a turn by three places, which is a turn by one place backwards. After a turn by two places each lamp stands where the opposite one was. So opposite lamps must be alike, and the two pairs can be coloured in $2\cdot2=4$ ways.
 
-"Really each one?"
+| Turn by | What must be alike | Patterns that stay the same |
+|---|---|---|
+| 0 places | nothing | 16 |
+| 1 place | all four lamps | 2 |
+| 2 places | opposite lamps | 4 |
+| 3 places | all four lamps | 2 |
 
-He thought about it, and one arm went round slowly, like the hand of a clock. "They're six different people. If you turn them, somebody else sits at the window. It's only when I'm all the way round that it's the same person again. So it's always six."
+Make a tick for each pattern and each turn that leaves it unchanged. There are $16+2+4+2=24$ ticks. Now look at them pile by pile. In a pile with four patterns each has one tick, for the turn by 0 places. In the pile with two patterns each has two ticks. A pattern that lies alone has four. Each pile, whether large or small, has four ticks, and so there are $\frac{24}4=6$ piles.
 
-$$\frac{720}{6} = 120$$
+![Figure 7. A tick means that the turn leaves the pattern unchanged. Each pile has four ticks.](figs/07-en.svg)
 
-"One can also do it without dividing," said the skipper of the *Banana*, who knew about bananas and about people. "I'll simply sit down. There. A round table doesn't mind where I sit. The others have five chairs, and I'm not getting up again." And that is 5 · 4 · 3 · 2 · 1, which is 120 too.
+Is it so for every ring? Take the pattern in which red and white alternate. The tray has $n=4$ places, and after $d=2$ places the pattern looks for the first time as at the start. Its pile has 2 patterns, each of them has $\frac42=2$ ticks, and $2\cdot2=4$.
 
-"120," said the clerk faintly. "Like the boats. I can't try that many before the soup is cold."
+Now let $n$ and $d$ be any such numbers. On the way through the $d$ places the pattern looks different each time. For if it looked the same twice, the turn between these two moments would leave it unchanged, and it would have been back before $d$ places. So the pile has $d$ patterns. From the start the pattern needs $d$ places to come back, and then it needs $d$ places again. So it is back after $d$, $2d$, $3d$ places and so on, and never in between. After $n$ places the whole tray is back, so $n$ is a multiple of $d$, and $\frac nd$ of the $n$ turns leave the pattern unchanged. The pile has $d$ patterns with $\frac nd$ ticks each, and $d\cdot\frac nd=n$. So we may divide the number of ticks by $n$, even if the piles are not equal.
 
-"You don't have to," said the skipper. "Who here has a cold?"
+## The road so far
 
-The captain of the coal boat had one. He had had it since the winter. And the captain of the flower boat smelled nothing but flowers any more, wherever she was. So the herring sat down between those two. The captain of the thread boat put her napkin on her knees and breathed in deeply. And as the herring needed a lot of room, the coal and the flowers had to pass each other the salt behind his back, and so they spoke to each other for the first time in a year. The word was "Salt".
+![Figure 8. From the round table to the tray with the lamps.](figs/08-en.svg)
 
-## The top
+A round table begins nowhere. Either one counts all plans and divides by the number of chairs, or one lets one guest sit down and counts from him. With lamps, which can be alike, one first counts what a turn leaves unchanged.
 
-They ate. Nobody spoke, and that was the trouble with it.
-
-"At the long table," said the captain of the bread boat after a while, "the one at the top speaks first."
-
-Everybody looked at the table. It was still round.
-
-"Then something has to lie there," said Professor Abel. "A round table begins where somebody lays something down."
-
-Now all of them looked for something to lay down. And because Oliver was standing at the door and wanted to be gone, he had been holding on to something in his pocket the whole time. He pulled it out. It was the professor's handkerchief. He did not want to lay it anywhere, but the clerk took it out of his hand and laid it on the edge of the table, right where Oliver stood.
-
-"There," said the clerk. "That's the top. Who's there?"
-
-It was Oliver.
-
-He had forgotten the sentence with "Unfortunately". "I've washed the flags," he said. "All of them together. The white ones are red now, and it doesn't come out. It was me."
-
-Nobody ate any more.
-
-"Then we're the flower boat?" said the captain of the coal boat.
-
-"And we're the coal," said the captain of the flower boat.
-
-"There are 48 pairs like you," said Oliver. "I've counted it." He could not look at them, so he looked at the handkerchief. It lay there in four corners, and he turned it a little, and then a little more. A handkerchief is like a table. You turn it by one corner, and nobody notices.
-
-Only with this one you noticed.
-
-He turned it once more. There was the corner with the knot. It was as white as the others, it was as big as the others, and all the same you saw at once where it was.
-
-"Must the white flags be white?" he asked.
-
-"What else should they be?" said the captain of the bread boat.
-
-"Different!" said Oliver. "They only have to be different from the red ones. If I tie a knot in it, then it's a red flag with a knot. And in the book we write that this is white."
-
-## Sixty knots
-
-Everybody turned to Fendrisk. He had already opened the window. "Hoist one," he said, "and I'll go and stand far away." It was what he could do best. He ran across the square, along the harbour and up his 140 steps, and the captains hung two red flags out of the window of the town hall, one with a knot and one without.
-
-The one without a knot blew in the wind. The other one hung there like a sock.
-
-On the tower somebody waved two flags so that one could see it with the naked eye. "*One of each,*" read the skipper. "*Received.*"
-
-![Figure 3. On the left is the coal boat, and on the right is the flower boat. The flag with the knot stands for white.](figs/5-knot.svg)
-
-Then they fetched the washing. "Which ones were the white ones?" asked the clerk, and he had his pencil in his hand.
-
-"It doesn't matter," said Oliver. "Any sixty."
-
-If there is something that captains can do, it is a knot. They sat round the table, each of them tied ten, and nobody asked any more where the top was. The soup was cold. Nobody mentioned it.
-
-"The town hall has to have it in writing," said the clerk when they had finished, "that a knot is white. With a signature." Nobody wanted to sign first, in case it went wrong. So the captains took a clean sheet and wrote their names round the edge, in a circle, and the clerk turned the sheet round and round and did not know where to begin.
-
-## Six rings
-
-At the end the baker came with the dessert. He had baked rings, one for each captain, with four places on top. On each place was a walnut or a cherry. "No two alike," he said. "As ordered." Then he set down four rings, and there were six captains.
-
-"Where are the others?" asked the clerk.
-
-"There aren't any others," said the baker. "I've worked it out, like the young lady. Two ways for each place, that's 2 · 2 · 2 · 2, sixteen. And you can turn a ring to four places. Sixteen divided by four."
-
-It was a clean calculation. Six captains looked at four rings, and the captain of the coal boat put his hand on the nearest one.
-
-Alice looked at the rings, and something bothered her. "On Tuesday," she said slowly, "I was glad that there were no twins in the boat."
-
-She took one ring off the table. It had four walnuts. She turned it to the next place, and to the next one, and to the next. "How often is this one in your sixteen?"
-
-The baker looked. He looked for a long time, because a baker does not like to be wrong with rings. "Once," he said.
-
-"You thought it was four times." She laid cherries in her hand, and walnuts between them. "And cherry, walnut, cherry, walnut? You turn it twice, and there it is again. That's in it only two times."
-
-"Captains don't do that," said Fendrisk, who had come back and was breathing hard. "With captains there's always somebody else at the window."
-
-"But walnuts do," said Oliver.
-
-They sorted all sixteen on the big table. One was all walnuts, one was all cherries, and two were cherry and walnut in turn. The other twelve were in three heaps of four.
-
-$$1 + 1 + 2 + 4 + 4 + 4 = 16$$
-
-There were six heaps. The baker went back to his oven without a word, and he baked the two that were missing.
-
-![Figure 4. All sixteen ways to fill a ring, and six heaps. Only three of the heaps have four rings.](figs/5-rings.svg)
+The captains ate, and the cook had warmed the soup. Fendrisk sat a little apart and wrote on small pieces of paper what had been asked since the morning on which the hay came: things in a row and things in a ring, with order and without it, all different or some of them alike. He has a cabinet with twelve drawers, and he likes it if each thing has its drawer. How many kinds of such questions are there, and are twelve drawers enough?
 
 ## The mathematical secret
 
-You want to count something, and you count it too often. If each of the things comes exactly $d$ times in a list of length $N$, there are $N/d$ of them. This is the **division rule**. The crews were counted with it, the words of the *Banana*, and now a round table: $n$ different people have $n!$ seatings on numbered chairs, and each round seating is in there $n$ times, once for each turn. So there are
+> **The division rule.** If lists are sorted into piles, each pile stands for one thing and each pile has $d$ lists, then
+>
+> $$\text{number of things}=\frac{\text{number of lists}}d$$
+>
+> **Round table.** If a turn of the table changes nothing, $n$ different guests can sit there in $\frac{n!}n=(n-1)!$ ways. If a mirror image counts as the same too, there are $\frac{(n-1)!}2$ ways, for $n\ge3$.
+>
+> **Ring with like things.** The piles can have different sizes. For each of the $n$ turns, by 0 places up to $n-1$ places, count the patterns that it leaves unchanged. Add these $n$ numbers and divide by $n$. The result is the number of rings.
 
-$$\frac{n!}{n} = (n-1)!$$
+*How to read the signs.* $n$ is the number of chairs, of guests or of places on the tray, and $d$ is the size of a pile. The turn by 0 places leaves all patterns unchanged and is counted too.
 
-round seatings.
+*Why it is true.* Different guests have $n$ different plans for each ring, one for each chair on which the first guest can sit. A pattern with like things can have fewer. But a pattern with a small pile is left unchanged by more turns, and in each pile the ticks add up to $n$.
 
-The word "exactly" is the whole rule. Before you divide, look for a thing that comes back too soon. Different people never do that. A ring with four walnuts does it at once.
+## Alice's notebook
 
-::: verse
-| Turn round the table, and everyone goes,
-| still there's the herring right under your nose.
-| Six little turns, and you're back where you sat.
-| Nobody's top at a table like that.
-|
-| Lay down a knot, and it starts at the knot.
-| One flag has got one, the other has not.
-| Turn round a ring that has nuts, and no more:
-| that one comes once, and it doesn't come four.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| The division rule | Six plans and one cold soup | To count things that were counted equally often |
+| One guest sits first | Captain A gives the table a beginning | A second way without division |
+| Two side by side | One bench for one pair of glasses | Guests, books or digits that must stay together |
+| Mirror image | The table in the lid of the pot | Chains and bracelets that one can turn over |
+| Unchanged patterns | Four ticks for each pile | Rings in which things can be alike |
 
-*The first half was written round the edge of the sheet with the names. Nobody knows where it begins, and this is only one proposal.*
+## Think about it
+
+1. Five friends sit at a round table, and two of them want to sit side by side. In how many ways can they do it?
+2. In how many of the 120 dinners does Captain D sit exactly opposite Captain A?
+3. A tray has three places, and each lamp is red or white. Why can the number of rings not be $\frac{2^3}3$? How many rings are there?
+
+::: {.answers}
+**Answers.** 1. The two are one guest at first. Four guests sit in $3!=6$ ways, and the two have 2 orders, so there are 12 ways. 2. Let A sit down first. Then D has only one chair, and the other four captains have $4!=24$ orders. So it is 24 of the 120. 3. $\frac83$ is not a whole number. The piles are not equal, because three red lamps lie alone and three white ones too. The turn by 0 places leaves 8 patterns unchanged, and the turns by 1 and by 2 places leave 2 each. This gives $\frac{8+2+2}3=4$ rings: no red lamp, one, two or three.
 :::
 
-## Try it at home: who has moved?
+## History notes
 
-Lay a round plate on the table and put four different things on its edge, for example a key, a button, a coin and a pencil. Somebody closes the eyes. Now either turn the plate or let two of the things change places. Can the other person tell what you did?
+**Names in a ring.** If names stand below one another on a complaint, one of them is the first, and its owner can be taken for the leader. The "Weekly Journal" of January 1730 describes what sailors did about it. They signed their names round a circle, so that the paper did not give the leader away, and such a paper was called a round robin. A ring has no first place, and here somebody was glad of it. The well-known story that the word comes from a French ribbon has no old document behind it.
 
-Then take four coins that are all alike and turn the plate again. Now lay a scrap of paper under one of them.
+*Source: The Phrase Finder, "Round robin", phrases.org.uk, with the text from The Weekly Journal, January 1730.*
 
-::: {.play #walnut-ring}
-![](figs/play-still.svg)
+**A lemma with the wrong name.** The rule with the unchanged patterns is often called Burnside's lemma. A lemma is a small theorem that helps to prove others. William Burnside printed it in 1897 in his book on groups (all turns of a tray together are a group), and he wrote there that it comes from Georg Frobenius, who published it in 1887. In 1979 Peter Neumann therefore wrote an article with the title "A lemma that is not Burnside's". As a student in Cambridge Burnside had once moved to another college, and the reason was a boat: he was not good enough for the first crew of the old college, but he was for that of the new one.
 
-**A ring for each captain.** Tap on the four places of the ring to choose a walnut or a cherry. Then lay it on the table. If one of the captains has the same ring already, only turned, you hear about it. How many different rings are there? Say when you think that you have all of them. *On paper: draw rings with four places, each of them full or empty, and cross out each one that is only a turn of another one.*
-:::
-
-## Puzzles
-
-1. The coal and the flowers now speak to each other, and they want to sit side by side. In how many ways can the six captains sit at the round table then? A turn does not count.
-2. Dallisk ties the ends of a rope together, so that it is a ring. She hangs three different flags on it, and she chooses them from six kinds. How many different rings of flags can she make? A turn does not count.
-3. The baker makes a smaller ring with only three places, again for walnuts and cherries. Why does one see at once that dividing does not work this time? How many rings are there?
-
-::: answers
-**1.** 48. Push their two chairs together, and then there are five at the table: 4 · 3 · 2 · 1 = 24. The two can also change places, so it is twice that. **2.** 40. In a row there are 6 · 5 · 4 = 120, and each ring is in there three times, because the flags are all different. **3.** There are 2 · 2 · 2 = 8 ways, and 8 cannot be divided by 3. All walnuts and all cherries come once, and the other six are two heaps of three. That makes 4 rings.
-:::
-
-## Where the story is not quite true
-
-With real captains it does matter who sits at the window. Chairs are only alike as long as nobody feels the wind from the door. Whether two seatings are "the same" is not a matter of the table. You decide it before you count.
-
-A thick knot in a wide flag is hard to tie, and the captains must have had strong fingers. There is a card about that.
-
-And that there are 120 seatings and also 120 boats is chance. 5 · 4 · 3 · 2 · 1 and 6 · 5 · 4 are the same number, and there is no secret behind it.
-
-## On the landing
-
-In the evening the flags hung on 119 masts again. When the wind came, two of three danced, and here and there one hung like a sock. The coal boat had sent a bunch of flowers over to the flower boat, and a note was in it. *From the coal boat*, it said. *Really.*
-
-The golden boat came in for the last time. It was the 210th crew, and they pulled in the oars and did not know what to do with their hands. Alice stopped the clock and wrote down the time. She ran her finger up the list, page after page, and then she stopped.
-
-"What is it?" asked Oliver.
-
-"Nothing," said Alice. "I'll look at it again tomorrow." She closed the book, but she kept her finger in it.
-
-Oliver gave the handkerchief back to Professor Abel. It was washed, by itself, in cold water. The knot was still in it.
-
-The professor looked at the knot, and all at once he beamed. "Now I know what it was for!" he said. "I tied it in spring, so that I wouldn't forget the handkerchief."
-
-"And did it help?" asked Alice.
-
-"You can see that it did," said the professor. "It's here."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Round robin**
-
-Sailors who wanted to complain about their captain had to be careful, because whoever signed first was thought to be the leader. So they wrote their names in a circle. A London newspaper explained it in January 1730: "A Round Robin is a Name given by Seamen, to an Instrument on which they sign their Names round a Circle, to prevent the Ring-leader being discover'd by it, if found." Later the word moved on to sport. In 1895 a tennis paper in New York called a tournament in which each player meets every other one a round robin. The bird has nothing to do with it, as far as one knows.
-
-*Source: Gary Martin, The Phrase Finder, "Round robin", phrases.org.uk.*
-:::
-
-::: card
-**How it happened · The flag with a knot**
-
-In old books of the sea a ship "makes a waft". It hoists a flag, but not in the usual way, and that means that something is wrong or that somebody must come. Robinson Crusoe sees an English ship do it in 1719, "as a Signal for the Boat to come on Board". But how did one make a waft? A book about the British fleet of 1894 says that one knots the flag in the middle. A sea dictionary of 1769 says that the flag is rolled up into a long roll. And a later writer doubts the knot, because it would need a long, narrow flag. On this point the books do not agree.
-
-*Source: Murray's New English Dictionary, 1928, the word "waft", wehd.com; the article on the weft in Shipping Wonders of the World, shippingwondersoftheworld.com.*
-:::
-
-::: links
-**Next tale:** 2.6, *Twelve Drawers*, where 120 boats go by, and Fendrisk opens a drawer that ought to be empty.
-
-**Look back:** 2.2, *The Crew Has No Order*, where Alice divided for the first time, and there were no twins in the boat.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, we sell turns here, singly. Six small ones cancel each other, and then the customer has nothing in the bag and is content. With a walnut ring one turn is enough. Edmund & Sons, The Dance of Symmetries."*
-
-**In the Math3 Handbook:** D1, section 2.5, the propositions `prop:sel-division-rule` and `prop:sel-round-table`, the example `ex:sel-dinner`, and the pitfall `pit:sel-symmetric-objects`.
-:::
+*Source: MacTutor, "William Burnside"; W. Burnside, Theory of Groups of Finite Order, Cambridge 1897, sections 118 and 119, Project Gutenberg, book 40395.*

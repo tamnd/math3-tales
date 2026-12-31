@@ -1,282 +1,142 @@
 ---
 title: Twelve Drawers
+form: 2
+quote: "I asked one short question and received four telegrams. I have put them in my hat, for the hats are now the only thing that is settled."
+by: "The mayor, on the platform"
 ---
 
-::: sofar
-**The story so far.** The harbour has 120 boats, and each of them has a signal of its own. Since yesterday a knot in a flag means white. All 210 crews have rowed round the red barrel, and Alice has closed her book with a finger in it. Now it is Saturday, and the parade begins at noon.
+On the morning after the dinner the flags lay in the washing basket, because Fendrisk needed the cabinet for something greater. Each kind of question was to have a drawer of its own, twelve in all, and he had already cut the labels. Only he did not know what to write on them. Then a letter came from the mayor.
+
+The mayor was going on a journey. "I have three hats and two hatboxes," he wrote. "In how many ways can I pack? Kindly answer in one word." Everybody in the tower did the sum, and Professor Abel, who had only come up to borrow the telescope, did it too. The mayor received four telegrams. Fendrisk telegraphed "EIGHT", Alice "four", Oliver "four" as well, and the professor "two".
+
+![Figure 1. Four answers to one question. Each small picture is one way to pack.](figs/01-en.svg)
+
+::: {.verse}
+**Three Hats**
+
+| Three hats for two boxes. The first man counts eight:
+| He names every hat, and he names every crate.
+| If one kind of name goes, then four ways will do,
+| And if both of them go, there are no more than two.
 :::
 
-At seven in the morning there was a queue on the stairs of the signal tower.
+## Four people who are right
 
-It began at the top and went down to the door, a hundred and forty steps, and on each step stood somebody with a slip of paper. Word had gone round. The Office of Flags had worked out the boats, and the crews, and the sweets. So it could surely work out other things as well.
+Nobody had made a mistake. Each of them had only decided, without saying so, when two ways of packing are the same.
 
-"In forty years I've had four visitors," said Fendrisk. He was standing with his back to the railing. "Two of them were looking for the pigeon post."
+For Fendrisk each hat is a hat of its own, and the boxes have names, "left" and "right". The first hat can go into two boxes, the second too, the third too, and that makes $2\cdot2\cdot2=8$.
 
-The baker stood on the top step. *Seven buns for three tables*, said his slip. *A table may stay empty. In how many ways?*
+For Alice a hat was a hat. If the hats are alike, one can only see how many lie in each box. The left one can hold 3, 2, 1 or 0 of them, and the right one holds the rest. That makes four ways.
 
-"One doesn't know that before one has tried it," said Fendrisk. "Have you got the buns with you?"
+Oliver had told the hats apart, but not the boxes, for who looks at a closed hatbox and calls it the left one? If one exchanges the names of the boxes, one of Fendrisk's eight ways becomes another one, because each hat then lies in the other box. So the eight lie in piles of two, and the division rule of Section 2.5 gives $\frac82=4$. Either all hats are together, or one of the three is alone.
 
-"There are a hundred and thirty-nine people behind me," said the baker.
+The professor had told nothing apart. For him there is "three together" and there is "two and one", and that is all.
 
-Fendrisk looked at the queue, and then he looked at the cabinet. It had twelve drawers. The flags lay in the first one, and the other eleven had always been empty. He was a man of order. He took a piece of chalk, wrote *Buns* on the second drawer, and laid the slip in it.
+So there were two questions to be asked first: are the hats different or alike, and do the boxes have names or not?
 
-## Trouser pockets
+## A third question
 
-By eight o'clock there was a drawer for hats, a drawer for herring and a drawer for umbrellas. There was one for cats. At half past eight Fendrisk wrote *Trouser pockets* on the last drawer, and the queue still went down to the door.
+The mayor wrote again. His hats, he said, get crushed if two of them share a box. And he would look foolish on the platform with an empty box. Fendrisk saw at once that this was the third question: how many hats may be in a box? There are three answers that come up again and again. Any number is allowed, or at most one, or at least one.
 
-"They have things in this town," he said, "that I've never even signalled."
+Two answers, two answers and three answers give $2\cdot2\cdot3=12$ cases. It was exactly one for each drawer.
 
-The next slip was about ladders.
+| Hats | Boxes | Any number | At most one | At least one |
+|---|---|---|---|---|
+| different | with names | 8 | 0 | 6 |
+| alike | with names | 4 | 0 | 2 |
+| different | without names | 4 | 0 | 3 |
+| alike | without names | 2 | 0 | 1 |
 
-![Figure 1. Saturday morning. The cabinet has a drawer for everything that people have in this town, and it is full.](figs/6-queue.svg)
+These are the numbers for three hats in two boxes. The last column comes from the first: one takes away the ways in which a box stays empty. With names there are two of them, "all on the left" and "all on the right", so that $8-2=6$ and $4-2=2$. Without names there is only one, "all together", and that gives $4-1=3$ and $2-1=1$. In the middle there are only zeros, because three hats do not fit into two boxes if they are not to touch.
 
-Oliver was reading the slips aloud. He had read so many that he no longer listened to himself. "*Seven umbrellas, all alike, for three shops*," he read, from a slip that did not fit into its drawer any more. "*A shop may get none.* Thirty-six." And he held out his hand for the next one.
+The middle column looks better with two hats and three boxes. If the hats are different and the boxes have names, there are 3 boxes for the first hat and 2 for the second, so 6 ways. If the hats are alike, one only chooses two of the three boxes, and there are $\binom32=3$ ways. If the boxes have no names, then there is one way in both cases: two boxes have a hat, and one has none.
 
-Nobody gave it to him.
+![Figure 2. Two hats in three boxes, at most one in each. The four cases have 6, 3, 1 and 1 ways.](figs/02-en.svg)
 
-"You haven't tried it," said Fendrisk.
+## What is a hat, and what is a box?
 
-"I don't have to. It's the sweets." Oliver looked at the slip again, in case it had changed. "Seven sweets, three children, two matchsticks. That was on Wednesday. It *says* umbrellas. But it's the sweets!"
+Now Fendrisk took the questions of the last days, one after the other, and looked for the drawer. For this one has to know what plays the part of the hats and what plays the part of the boxes. Let there be $k$ things and $n$ boxes. On the first day Oliver had let each of the six kinds of flags be used again and again, and had asked for the signals with three flags.
 
-"And my buns?" asked the baker.
+A flag goes to a place, thought Oliver, so the flags are the things and the places are the boxes. That gives $3^6=729$. But then all six flags must go up the mast, and some of them share a place, while a signal has only three flags. The right way is the other one. Each of the three places on the mast gets exactly one flag, and a flag may be used at several places. So the places are the things, and the flags are the boxes, and there are $6^3=216$ signals.
 
-"Seven buns, three tables." Oliver pulled the second drawer open. "Those are the sweets too! It doesn't matter at all what it's *about*."
+![Figure 3. On the left each place chooses a flag, and this is a signal. On the right each flag chooses a place, and this is something else.](figs/03-en.svg)
 
-Fendrisk looked at his eleven labels. He had written them in his best hand. "Then what does matter?" he asked.
+There is a test for it: **each thing goes into exactly one box**, while a box can stay empty or hold several things. For the crew the four seats in the boat are the things. Each seat gets exactly one person, and a person gets at most one seat. The seats are alike, because in a crew nobody asks who sits where. With this test Oliver filled one drawer after the other.
 
-## What the queue knew
+| The question | Things | Boxes | In each box | Number |
+|---|---|---|---|---|
+| Signals, a flag may be used again (2.1) | 3 places, different | 6 kinds of flags | any number | $n^k=6^3=216$ |
+| Signals, each flag once (2.1) | 3 places, different | 6 flags | at most one | $n(n-1)(n-2)=120$ |
+| Crews (2.2) | 4 seats, alike | 10 people | at most one | $\binom nk=\binom{10}4=210$ |
+| Seven sweets (2.3) | 7 sweets, alike | 3 children | any number | $\binom{n+k-1}k=\binom97=36$ |
+| Seven sweets, nobody without (2.3) | 7 sweets, alike | 3 children | at least one | $\binom{k-1}{n-1}=\binom62=15$ |
 
-Alice had picked up the slip with the ladders. *Four ladders, all alike, for ten streets. No street gets two.*
+In all five the boxes have names, for people and flags can be told apart. Two more drawers were soon filled. If the boxes have no names and hold at most one thing each, then $k$ boxes are full and the others empty, and all these ways look the same. So the answer is 1, or 0 if there are more things than boxes. It makes no difference here whether the things are alike.
 
-"This one looks like the sweets as well," she said. "Ladders that are alike, streets that aren't. But it's the crew! Four seats for ten people, and nobody can sit on two. That's 210." She looked from one slip to the other. "So one has to ask if somebody may get two."
+That makes seven drawers. The word BANANA and the ring of lamps found no drawer, because they ask for something more than these three answers. Fendrisk put them on top of the cabinet.
 
-"Or nothing," said a voice from the third step. It was the small child from Wednesday. "One has to ask if somebody may get *nothing*."
+## Five slips of paper
 
-There was some nodding on the stairs. Everybody had been the small child at some time.
+Five drawers were left. For small numbers one can fill them by drawing everything, as we did with the three hats. But this chapter has no formula for them, so Fendrisk put a slip of paper into each.
 
-"So there are three cases," said Alice. "As it comes. Nobody gets two. Nobody gets nothing."
+One thing can be seen already. If the hats are different and no box is empty, there are 6 ways with names and 3 without. The division rule is at work here: the names "left" and "right" can be put on two full boxes in $2!=2$ ways, and these two ways are different, because different hats lie in the boxes. In the same way $n$ boxes give piles of $n!$. Whoever fills one of these two drawers has therefore filled the other as well. Chapter 5 will fill the one with names, and Chapter 8 will take the names away.
 
-"And the flags?" asked Fendrisk. "The flags were first."
+It would be nice if a division always took the names away. Let us try two different hats in three boxes, with any number in a box. With names there are $3\cdot3=9$ ways. The three names can be given in $3!=6$ ways, and $\frac96$ is no number of ways at all.
 
-"There the things aren't alike. What we hand out are the places on the rope. The top goes to the yellow flag, the middle goes to the blue one, and no flag gets two."
+![Figure 4. Two different hats in three boxes with names. The ways that differ only in the names lie in one pile.](figs/04-en.svg)
 
-"There's only one of each in the drawer," said Fendrisk. That much he knew.
+The piles are not equal. If the two hats are apart, the three boxes are all different, one with the first hat, one with the second, one empty, and there are 6 ways. If the hats are together, two boxes are empty and look the same, and there are only 3. So there are two piles, and without names there are 2 ways. Like hats make trouble in the same way. If two like hats lie apart in three boxes, one only sees which box is empty, and that gives 3 ways with names, not 6.
 
-"And if a flag *could* get two," said Oliver, "it would be 216." Then he stood still. "But that's mine! That's my number from Monday. It wasn't wrong at all. It was only in the wrong drawer!"
+The other three drawers belong to Chapter 8 as well. So all four that are still open for boxes without names wait there, two for any number and two for at least one. There is a link between them too. If any number is allowed, then one box is used, or two, or up to $n$, and the used ones have at least one thing each. So one only has to add. For the three different hats in two boxes this is $1+3=4$, which was Oliver's answer.
 
-He was so happy about it that he shook the baker's hand.
+![Figure 5. The cabinet with its twelve labels. Seven drawers have a rule, and in five there is a slip with the chapter that will fill it.](figs/05-en.svg)
 
-"I've got something else," said the baker. "Yesterday I put six rings into six paper bags. One in each. And now I ask myself in how many ways I could have done it."
+## The road so far
 
-"Six for the first bag," said Oliver, "then five."
+![Figure 6. From one question with four answers to the full cabinet.](figs/06-en.svg)
 
-"Which one is the first bag?" asked the baker. "They're bags. They all look the same."
+If somebody asks in how many ways a thing can be done, one asks three questions back. Are the things different? Do the boxes have names? How many may be in one box? Only then does one count.
 
-Alice laughed. "Then there's only one way," she said. "The rings are different, but nobody can say which bag is which. And if you had only five bags?"
+The mayor meanwhile had to catch his train. He could not wait for the third round of telegrams, and he put on all three hats, one on top of the other, and took both boxes along empty. "NOT PROVIDED FOR!" shouted Fendrisk, who saw it through the telescope.
 
-"Then I couldn't do it."
-
-"None," wrote Alice. "That's an answer too."
-
-So each slip had to answer three questions. Are the things alike, or can one tell them apart? Are those who get them alike, or can one tell them apart? And is it as it comes, or may nobody get two, or may nobody get nothing? Fendrisk wants one drawer for each case, not one more and not one less. How many does he need? Take a pencil and stop here for a moment.
-
-## The cabinet
-
-"Two times two times three," said Oliver.
-
-Nobody said the number. They all turned round and looked at the cabinet.
-
-Fendrisk counted it, although he had dusted it for forty years. It had four rows, and there were three drawers in each row. "It was here when I came," he said. "I always thought that it was too big."
-
-After that it went fast. He wiped off *Trouser pockets* and all the rest. Oliver sorted, Alice worked it out, and Fendrisk called the numbers down the stairs. "THIRTY-SIX!" he called, and "RECEIVED!" came back from below. "TWO HUNDRED AND TEN!" The queue got shorter from the top. People whose drawer already had a rule in it did their sums on the stairs and went home to breakfast.
-
-![Figure 2. The cabinet, with a number of this week in each drawer that has a rule. On the left: are the things alike, and are those who get them alike? At the top: as it comes, nobody gets two, nobody gets nothing.](figs/6-cabinet.svg)
-
-But some people did not go home. "*Seven different hats for three brothers*," read Oliver. "*Each of them wants one, or there will be shouting.*"
-
-"As it comes, that's three times three times three, seven times over," said Alice. "2,187. Then I take away the ones where a brother gets nothing. But some of those I take away twice." She chewed her pencil. "I'd have to give something back. I can't do it yet."
-
-There were four more drawers of that kind, all of them in the two lower rows, where the bags were alike. For a few buns one could try it out, and Fendrisk was glad to. But that was a slip, and not a rule. In the end seven drawers had a rule in them. On the other five Fendrisk wrote *Empty*.
-
-The skipper of the *Banana* had brought a pillowcase. It did not go into any drawer. They laid it on top.
-
-## Nine minutes and forty seconds
-
-At half past eleven the clerk of the town hall came up the stairs, out of breath. "The mayor's boat!" he said. "Who rows it? I've got six letters here, *The mayor regrets*, and I don't know who it is that he regrets."
-
-Everybody looked at Alice. She opened her book at the place where her finger had been.
-
-"The best time is nine minutes and forty seconds," she said. "Brennisk, Dallisk, the baker and Oliver. It was the very first crew."
-
-"I could have stayed with my bread," said the baker.
-
-"And the very last one," said Alice. "The night watch, the pilot and the two clerks from the table. They counted the strokes in different directions, and it was the same number."
-
-The clerk sat down on a step. "Four seats," he said, "and eight people."
-
-"Which drawer is that?" asked Fendrisk hopefully.
-
-"None," said Alice. "It isn't *how many*. It's *who*."
-
-"She goes out to the tower and home again," said Oliver. "So one crew rows out, and the other one rows home."
-
-It was quiet for a moment, because everybody was looking for the mistake.
-
-"Then I need only two letters," said the clerk. He counted on his fingers who was left. "One for Edmund. And one for me."
-
-At noon the first sail came round the pier. Fendrisk stood at the mast. He read three flags, he took three flags out of his drawer, and he hoisted them. Then the clerk called through the trumpet and thanked the boat, for the mayor, who was out for a walk.
-
-Red, blue, black. The clerk looked into his list three times. "Thank you for the COAL!" he called, and all the coal men took off their caps. Each of them had a flower in his buttonhole. The next boat had a knot at the top. "Thank you for the FLOWERS!" Somebody on board waved with both arms and no cloth.
-
-"*Hello*," Fendrisk read aloud. He had to clean his telescope. "They're speaking to us again."
-
-So they went by, one after the other, bread and thread and bananas and herring, and no trousers. Far out, a sailor in a boat as small as a walnut shell stood up and waved. "*Not in my book*," read Fendrisk. "*Please send new book.*"
-
-After the 119th boat there was nothing for a time. Then came a golden one, and for the first time in a hundred years there was somebody in her. Oliver sat at the front. He laid his oar down, took the rope and tied. On Monday he had wanted to do it well, and so he had done it fast. Today he did it slowly. Striped, black, and the one with the knot.
-
-![Figure 3. Boat number 120. The tower answers with the same three flags, and the lowest one is still white there.](figs/6-parade.svg)
-
-Fendrisk hoisted the same three. "A hundred and twenty," said Alice. She drew a line under her list. For the first time in forty years there was nobody in the harbour who was waiting for an answer.
-
-Down at the tower the crews changed places. Fendrisk brought in the last signal. He took off the white flag and the black one, and then somebody called up the stairs, and he let go of the rope. For a moment the striped flag hung on the mast alone.
-
-In the golden boat the pilot saw it, and she forgot to row.
-
-## One doesn't know that
-
-In the evening Fendrisk still had a bundle of slips that nobody could work out. "I'll put them away," he said, "until somebody knows it. Each one into its own drawer."
-
-"They're empty," said Oliver. "It says so."
-
-"I wrote that," said Fendrisk. "But one doesn't know it before one has tried it."
-
-He pulled out the first of the five drawers. It was empty. So was the second, and the third, and the fourth. The last one was at the very bottom on the right, and it was stuck. He took hold of it with both arms and pulled, and for once his arms knew what they were for.
-
-The drawer came out with a bang. On the bottom of it lay a page.
-
-It was yellow, and it had been torn out of a book. At the top was a small striped flag, green and blue and green, with a brown bar. It was the page from the old book, painted by the same hand. But here something was written below it, a single line. Fendrisk read it aloud, because he always reads aloud.
-
-"*The bridge between the banks is shut.*"
-
-"Which bridge?" said Oliver. "There isn't any bridge between the banks. If you want to go from the Upper Bank to the Lower Bank, you must go over one of the islands. I've got the shoes to prove it."
-
-Fendrisk thought about it for a long time.
-
-"Then it's quite right," he said. "It's shut."
-
-He laid the page beside the flag, in the first drawer. Then he turned round, and he came one step nearer. He came another step, and another one. In the end he stood in front of Oliver, so near that he could have whispered. He looked at his right arm as if somebody had lent it to him, and he held it out.
-
-"Thank you," he said. He did not shout.
-
-Oliver took the hand and shook it. It was a whole handshake, with a hand at each end.
-
-"Received," said Oliver.
-
-![Figure 4. The last drawer. Fendrisk has come nearer than he has been to anybody for forty years.](figs/6-page.svg)
+In the evening he looked at his labels once more. The crews, the sweets, and the sweets with nobody left out are three different questions, and the same sign stands on all three drawers, the one with the two numbers in round brackets. $\binom62$ is 15, $\binom97$ is 36, $\binom{10}4$ is 210. Up to now each of them had been calculated alone. Is there a place where all these numbers live together, and are they neighbours there?
 
 ## The mathematical secret
 
-You hand out $k$ things to $n$ places. The things may be different or alike, and so may the places. Then there are three rules: as it comes, at most one for each place, or at least one for each place. That gives $2 \cdot 2 \cdot 3 = 12$ problems, and together they are called the **twelvefold way**.
+> **Twelve cases.** Put $k$ things into $n$ boxes, each thing into exactly one box. The things are different or alike, the boxes have names or have none, and each box holds any number of things, at most one, or at least one. This gives $2\cdot2\cdot3=12$ cases. For $k\ge1$ and $n\ge1$ we can fill seven of them.
+>
+> Different things, boxes with names: $n^k$ ways for any number, and $n(n-1)\cdots(n-k+1)$ ways for at most one.
+>
+> Like things, boxes with names: $\binom{n+k-1}k$ ways for any number, $\binom nk$ for at most one, and $\binom{k-1}{n-1}$ for at least one.
+>
+> Boxes without names, at most one thing in each: 1 way if $k\le n$, and 0 ways if $k>n$. This holds for different things and for like things.
 
-| Things | Places | As it comes | Nobody gets two | Nobody gets nothing |
-|---|---|---|---|---|
-| different | different | $n^k$ | $n(n-1)\cdots(n-k+1)$ | Chapter 5 |
-| alike | different | $\binom{n+k-1}{k}$ | $\binom{n}{k}$ | $\binom{k-1}{n-1}$ |
-| different | alike | Chapter 8 | 1 or 0 | Chapter 8 |
-| alike | alike | Chapter 8 | 1 or 0 | Chapter 8 |
+*How to read the signs.* $k$ counts the things, $n$ the boxes. For the hats, $k=3$ and $n=2$. The product $n(n-1)\cdots(n-k+1)$ has $k$ factors, and it is 0 if $k>n$.
 
-The two drawers with "1 or 0" are the paper bags. If $k \le n$, there is one way, and if there are too few bags, there is none.
+*Why it is true.* The first formula is the product rule, one choice of a box for each thing. The other four with names were shown in Sections 2.1, 2.2 and 2.3. The last two were shown above. The remaining five cases are open in this chapter: one of them waits for Chapter 5 and four for Chapter 8.
 
-So do not start with the sum. First ask what is handed out and who gets it, then ask the three questions, and only then calculate.
+## Alice's notebook
 
-::: verse
-| Are they alike, what you're handing about?
-| Are they alike, those who hold their hands out?
-| May one have plenty, and one go away?
-| Ask these three questions, the rest is just hay.
-|
-| Two times two answers, and three for the last:
-| twelve little drawers, and the sorting goes fast.
-| Seven have numbers, and five have got air.
-| Open them too. Something else may lie there.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| When are two ways the same? | Four telegrams, all correct | To ask before one counts |
+| Three questions | Hats, hatboxes, and how many in a box | To find the right one of twelve cases |
+| Thing or box | Each place on the mast gets one flag | To decide between $6^3$ and $3^6$ |
+| To take away the names | Two empty boxes look the same | Dividing by $n!$ works only if all piles are equal |
+| An open drawer | Five slips of paper | To mark what is still to be found |
 
-*The queue made it, one line on each step, and the baker began. The last line is by Fendrisk.*
+## Think about it
+
+1. A postman has eight equal leaflets for three houses, and a house may get none. What are the things, what are the boxes, which case is it, and how many ways are there?
+2. Six children choose one of three kinds of ice cream each. In how many ways can they choose? In how many ways can the list of the seller look, if he only notes how many of each kind he has sold?
+3. In how many ways can three different hats be put into three boxes without names, if any number may be in a box?
+
+::: {.answers}
+**Answers.** 1. The leaflets are the things, and they are alike. The houses are the boxes with names, and any number is allowed. So there are $\binom{3+8-1}8=\binom{10}8=45$ ways. 2. The children are the things, for each gets exactly one kind, and the kinds are the boxes. The children are different, so there are $3^6=729$ choices. For the seller the children are alike, and his list has $\binom{3+6-1}6=\binom86=28$ forms. 3. All together: 1 way. Two together and one alone: 3 ways, by the hat that is alone. All apart: 1 way. That makes 5.
 :::
 
-## Try it at home: three things and two cups
+## History notes
 
-Take a button, a coin and a walnut, and two cups that look different. Put the three things into the cups in all the ways that there are. A cup may stay empty. You will find eight.
-
-Now take three coins that are alike. How many of the eight can you still tell apart? Then take the button, the coin and the walnut again, but use two cups that are alike, and let somebody move them while you look away. At the end take the like coins *and* the like cups. (You will get four, four and two.)
-
-::: {.play #right-drawer}
-![](figs/play-still.svg)
-
-**The right drawer.** Here are twelve slips, and there is one for each drawer. Read the slip and tap on the drawer where it belongs. If it is the wrong one, you will hear which of the three questions you should ask again. In the dark drawers there is no rule yet, so Fendrisk has tried it out. *On paper: draw four rows of three boxes, and think of a slip of your own for each box.*
-:::
-
-## Puzzles
-
-1. The night watch has eight coins, all alike, and three pockets, on the left, on the right and at the back. A pocket may stay empty. Which drawer is it, and how many ways are there?
-2. Three different cakes go into a red box and a blue one, and neither box stays empty. There are six ways. How many are there if both boxes are white?
-3. Six buns, all alike, go into a red bag and a blue one, and neither bag stays empty. There are five ways. Now both bags are white. Oliver halves the five and gets two and a half. What went wrong, and how many are there?
-
-::: answers
-**1.** The things are alike, the places are different, and it is as it comes. It is the drawer of the sweets, and there are $\binom{10}{2} = 45$ ways. **2.** Three. Each way came twice, once with the colours changed over. **3.** Three: 5 and 1, 4 and 2, 3 and 3. If the bags change places, 3 and 3 stays as it was. So it is in the list only once, like the ring with four walnuts, and one may not halve.
-:::
-
-## Where the story is not quite true
-
-No slip says "all alike" by itself. The baker can tell his buns apart, and the one with the burnt edge goes to nobody. You decide what counts as alike, and you must decide it before you look for the drawer.
-
-And not everything goes into a cabinet. The pillowcases of the *Banana* had some letters that were alike and some that were not, and the round table could be turned. Both of them need a rule of their own.
-
-## On the landing
-
-Oliver had blisters on both hands. "All different," he said, "and no finger went without."
-
-The clerk had read his own letter twice. *The mayor regrets*, it said, and he was touched by it, although he had written it himself. Then he nailed a new notice to the post. *Captain of the harbour wanted*, it said. *Must be able to say who rows.* "This must not happen to me again," he said.
-
-When the lamp was lit, there were already two names on it.
-
-"Two?" said Alice.
-
-"Then there'll be a vote," said the clerk, and he became pale. "The council has ten members. I must have the great stair swept."
-
-"What do you need a stair for, if you want to count ten votes?" asked Oliver.
-
-But the clerk had already gone to look for a broom.
-
-Professor Abel held the yellow page beside the page in the old book. The two flags were as like as two buns. "Somebody tore the first one out," he said, "and then painted it once more, and did not dare to write the line again." He looked out over the dark water, to where the Upper Bank was, and then to where the Lower Bank was. "Did anybody answer," he asked, "when it hung there by itself?"
-
-Nobody had looked.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A name with a model**
-
-In the 1960s the mathematician Gian-Carlo Rota put many well-known counting problems into one table. It had four rows and three columns, like the cabinet of Fendrisk. The name was proposed by Joel Spencer. The Eightfold Way of Buddhism gave him the idea, and so it became "The Twelvefold Way". Richard Stanley, a student of Rota, made the table known in a book. Since then others have built on to it. Kenneth Bogart added two rows, and two more columns came from Chapel Hill in North Carolina. That cabinet has six rows and five columns, and so it has thirty drawers.
+**The twelvefold way.** In the 1960s the mathematician Gian-Carlo Rota put the counting problems of this kind, with their answers, into one table with four rows and three columns. Joel Spencer proposed a name for it, "The Twelvefold Way", after the Eightfold Way of Buddhism. Rota's student Richard Stanley made the table well known. Later others found that more drawers were needed. Kenneth Bogart added two rows, and two columns came from Chapel Hill, so that in 2007 Robert Proctor could show a table with six rows and five columns. That makes thirty cases.
 
 *Source: Robert A. Proctor, Let's Expand Rota's Twelvefold Way for Counting Partitions!, 2007, arXiv math/0606404.*
-:::
-
-::: card
-**Read on · Seven cookies and a wrong answer**
-
-If you would like to go on counting, there is a whole book that costs nothing. It is "Discrete Mathematics: An Open Introduction" by Oscar Levin, in its fourth edition, and you can read it on the web. The third chapter is about counting. In one place you have seven cookies for four kids, and a kid may get none. Before the author solves it, he shows you a wrong answer, 4 to the power of 7, and lets you find out why it is wrong. You know that already: it is in the wrong drawer. Hints and solutions are hidden, and you click on them only if you want to.
-
-*Source: Oscar Levin, Discrete Mathematics: An Open Introduction, 4th edition, discrete.openmathbooks.org.*
-:::
-
-::: links
-**Next tale:** 3.1, *The Number on Each Stone*, where a stair is being swept, and there are numbers under the dust.
-
-**Look back:** 2.1, *Red over Blue Is Not Blue over Red*. There Oliver said 216, and there is a drawer for it now.
-
-**A postcard from the station F7** (Type Theory): *"Dear Oliver, we hear that there was a label 'Empty' on a drawer with a page in it. Our labels look inside first, and if they are wrong, they do not stick. We enclose five. Edmund & Sons, Lock and Label Works."*
-
-**In the Math3 Handbook:** D1, section 2.6, the figure `fig:twelvefold-way`, the example `ex:sel-small-table`, and the pitfall `pit:sel-which-cell`.
-:::

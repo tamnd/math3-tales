@@ -1,243 +1,183 @@
 ---
 title: The Last Stone Is One or Two
+form: 2
+quote: "The way to the station? I laid it myself, madam, but I was walking backwards."
+by: "The paver, to a lady in a hurry"
 ---
 
-::: riddle
-| I look behind me, one door and two,
-| and add up what they say.
-| Tell me the numbers on the first two doors,
-| and I know all the way.
+The paver of the City of Bridges had a bad memory, and he was at peace with it. Of each path that he had ever laid he remembered exactly one stone, and that was the last. What lay before it, he said, was simply a shorter path, he had finished it earlier, and he did not see why he should go on carrying it about in his head.
 
-*Chapter 6. The Paving Branch*
+His yard was called the Paving Branch. There were two heaps of stones in it. A short stone was one metre long, a long stone was two metres long, and all of them were one metre wide. With these he laid garden paths. A path was one metre wide too, it began at the garden gate, and it went straight on until it was as long as the customer had ordered.
+
+One Monday morning a letter came from City Hall. People kept walking into the wrong garden, and so from now on no two paths in the city were allowed to look alike. The city needed paths of ten metres and wished to know how many different ones there were. The answer had to be written in a very small box. Alice, Oliver and Professor Abel, who had only come to ask the way, were still there in the evening.
+
+## A number in ink
+
+First they agreed on what they were counting. A path is given by its stones in their order, read from the gate to the end. Two paths are different if the stones or their order are different. So short, long is one path and long, short is another, although both are made of the same two stones.
+
+![Figure 1. The two stones, and two different paths of three metres. The thick line is the gate.](figs/01-en.svg)
+
+Oliver began with small gardens. For one metre there is one path, a single short stone. For two metres there are two, namely two short stones or one long one. For three metres there are three. One, two, three! He did not need to see more. He took the paver's pen and wrote 10 in the box, in ink.
+
+Meanwhile Alice was drawing the paths of four metres. There were five of them.
+
+![Figure 2. All paths of one, two, three and four metres. The gate is on the left.](figs/02-en.svg)
+
+Oliver examined the five one after the other. But each was four metres long, and no two were alike. The numbers 1, 2, 3 had gone on nicely for three lines, and that had been no reason at all for the fourth.
+
+One could go on drawing up to ten metres. But then somebody would have to be sure that no path was missing in the drawing, and that is hard to see in a heap of paper. So they asked the paver.
+
+## The only thing he knows
+
+What did his last path of five metres look like? The paver thought about it for a long time. The last stone, he said, had been short, or else it had been long. More he could not say.
+
+That is enough. Sort all paths of five metres by their last stone, and lift this stone off the ground.
+
+- If it was short, a path of four metres is left. It can be any of the $5$ paths of four metres, and each of them gives exactly one path of five metres when a short stone is laid at its end.
+- If it was long, a path of three metres is left, and there are $3$ of these.
+
+Each path ends with one of the two stones, so none is forgotten. No path ends with both, so none is counted twice. That makes $5+3=8$ paths.
+
+![Figure 3. The eight paths of five metres, sorted by the last stone. Without the last stone they are the paths of four and of three metres.](figs/03-en.svg)
+
+The five metres did not matter for this. Let $p_n$ be the number of paths of $n$ metres. For each length from three metres on,
+
+$$p_n=p_{n-1}+p_{n-2}.$$
+
+In words: the number for a length is the sum of the numbers for the two lengths before it. A rule like this, which makes each number of a row out of numbers that stand before it, is called a **recurrence relation**, or a recurrence for short.
+
+The rule alone does not know a single number. Somebody has to tell it where to begin, and since it looks back two places, it needs two numbers: $p_1=1$ and $p_2=2$. These are the **initial values**. With other initial values the same rule makes another row. From 1 and 3 it would go on with 4, 7 and 11.
+
+| Length in metres | Last stone short | Last stone long | All paths |
+|---:|---:|---:|---:|
+| 5 | 5 | 3 | 8 |
+| 6 | 8 | 5 | 13 |
+| 7 | 13 | 8 | 21 |
+| 8 | 21 | 13 | 34 |
+| 9 | 34 | 21 | 55 |
+| 10 | 55 | 34 | 89 |
+
+There are eighty-nine paths of ten metres. Oliver turned his 10 into an 89. The paver was pleased. He had always known it, he said, except for the number.
+
+::: {.verse}
+**The Paver's Memory**
+
+| Don't ask me how the path began,
+|     My answer would be wrong.
+| I only know what stone came last:
+|     It's short, or else it's long.
+
+| So lift the last one off the ground:
+|     A shorter path lies there,
+| And just how many can be found
+|     I've written down somewhere.
 :::
 
-::: sofar
-**The story so far.** All the letters are in the right envelopes, and one of them was a complaint. The paths of the Paving Branch all look the same, wrote the laundry, and twice now somebody has gone home to the wrong house. So at midnight Edmund promised two things. By next Saturday the laundry gets a path of its own. And he will never lay the same pattern twice. "How many patterns can there be?" he asked. It is Saturday morning.
+## The largest disc
+
+In a corner of the yard stood three posts, and on one of them lay five round stones with holes, the largest at the bottom. It was the tower that they knew from the Foundations, Chapter 7: only one disc moves at a time, never may a larger one lie on a smaller one, and the whole tower must go to another post. There they had found a way. Bring all discs but the largest to the spare post, move the largest, and bring the others on top of it. So the smaller discs travel twice and the largest one once. For one disc that is 1 move, for two discs $1+1+1=3$, for three $3+1+3=7$, then 15, and for five discs 31. But Alice was not content. So far they knew only that this way works. Perhaps somebody very clever could do it with fewer moves.
+
+Here too it helps to look at a single piece, this time at the largest disc. At some moment it has to move. Just before its first move, nothing may lie on top of it. Nothing may lie on the post where it goes either, for each disc there would be smaller. So all the smaller discs stand on the third post, as a tower. To bring them there takes at least as many moves as the best way for these discs alone.
+
+![Figure 4. The moment just before the largest of four discs moves for the first time. There is only one place where the three others can be.](figs/04-en.svg)
+
+The largest disc may move several times, so look at its last move too. It comes to the post where it will stay. This post had to be empty, and again nothing lay on top of the disc. So once more all the smaller discs stand on the third post. They still have to come on top of the largest one, and that costs at least the best number for them a second time.
+
+Let $T_n$ be the smallest possible number of moves for $n$ discs. The smaller discs need $T_{n-1}$ moves before the first move of the largest and $T_{n-1}$ moves after its last, and in between the largest disc moves at least once. Nobody can do it with fewer, and the way that they knew needs exactly that many:
+
+$$T_n=2T_{n-1}+1,\qquad T_1=1.$$
+
+These numbers have a formula as well. Add 1 to each of them, and you get 2, 4, 8, 16, 32. This goes on for ever, because
+
+$$T_n+1=2T_{n-1}+2=2\,(T_{n-1}+1).$$
+
+So the number with 1 added doubles each time. It is $2^n$, and $T_n=2^n-1$.
+
+## Chalk across the yard
+
+When they wanted to go home, the paver had one more question. He was going to draw straight chalk lines across the whole yard. No two were to be parallel, and no three were to meet in one point, and all the crossings lay inside the yard. Into how many pieces would the lines cut it?
+
+With no line there is one piece, then two, then four. This time Oliver did not say eight. He drew the third line, counted, and got seven.
+
+![Figure 5. The third line meets the two others in two points. So it consists of three parts, and each part cuts one piece in two.](figs/05-en.svg)
+
+Look at the last line. The line number $n$ crosses the $n-1$ others, each at a point of its own. These points divide it into $n$ parts. Each part runs through one piece of the yard and makes two out of it. So the last line adds $n$ pieces. If $L_n$ is the number of pieces for $n$ lines,
+
+$$L_n=L_{n-1}+n,\qquad L_0=1,$$
+
+and the row is 1, 2, 4, 7, 11. Both conditions are needed. If the third line runs through the point where the first two cross, it has only two parts and adds only two pieces, so there are 6. If it is parallel to one of the two, it crosses only the other. Again it has two parts, and again there are 6.
+
+![Figure 6. Twice the third line has only two parts. On the left it runs through the crossing, on the right it is parallel to the first line.](figs/06-en.svg)
+
+| What is counted | The last piece | The rule | Initial values | The row |
+|---|---|---|---|---|
+| Paths of $n$ metres | the last stone | $p_n=p_{n-1}+p_{n-2}$ | $p_1=1,\ p_2=2$ | 1, 2, 3, 5, 8, 13 |
+| Moves for $n$ discs | the largest disc | $T_n=2T_{n-1}+1$ | $T_1=1$ | 1, 3, 7, 15, 31 |
+| Pieces for $n$ lines | the last line | $L_n=L_{n-1}+n$ | $L_0=1$ | 1, 2, 4, 7, 11 |
+
+The letters of Chapter 5, all in wrong envelopes, had a recurrence too. There the number for ten letters was ten times the number for nine, and one more. It can also be made from the numbers for nine and for eight letters, and that is the rule which comes back in the next tale.
+
+## The road so far
+
+![Figure 7. From a letter to three rules.](figs/07-en.svg)
+
+::: {.verse}
+**One Piece Less**
+
+| A path, a tower, a yard with lines:
+|     Too big to count, you say?
+| Then look at nothing but the end,
+|     And take one piece away.
+
+| What's left is of the same old kind,
+|     But smaller than before.
+| Say how its number makes the next,
+|     And where to start. No more.
+
+| And if the list goes one, two, three,
+|     Then put away the ink.
+| The next is four, or it is five:
+|     First find the reason. Think.
 :::
 
-Edmund had made his promise late at night, among friends. That was not the trouble. The trouble was that Fendrisk had been in the room.
-
-At eight o'clock the mail boat left. Fendrisk had got his voice back with honey, and he called good-bye after the boat. When it was behind the lighthouse, he had some voice left over.
-
-"THE PAVING BRANCH," called Fendrisk over the roofs, "NEVER LAYS THE SAME PATTERN TWICE!"
-
-By nine there was a queue in front of the shop. There were a hundred people in it, and Edmund knew them all. He had laid a path for each of them, from the garden gate to the front door, ten steps long. Short, long, short, long, short, long, short. It is a good pattern. He had laid it a hundred times.
-
-"I want one that the others haven't got," said the first in the queue.
-
-"So do I," said the other ninety-nine.
-
-Then the queue moved to one side, because a basket was coming. It was a laundry basket, and it was piled so high with sheets that nobody could see who was carrying it. It walked straight up to Edmund and stopped.
-
-"I'm the one who wrote," said the basket.
-
-Behind it was Lommisk, the head of the laundry. She has carried a basket like that for thirty years. She never sees more of the world than the two stones in front of her feet. "I don't look at the houses," she said. "How should I? I look at the ground, and when it's my ground, I go in. But it's always my ground." She thought about it. "The soup was very good. Still, on weekdays I'd like to find my own house."
-
-The clerk of the town hall had come too, with a form under his arm. "There's a rule for this," he said. "If somebody promises that a thing never happens twice, he has to say how often it can happen once. Otherwise anybody could promise it. One line, one number, Saturday noon."
-
-Then Edmund laughed, and he laughed loudly. "I've got short stones and long stones!" he said. "The short ones are one step long and the long ones are two. That's all there is. I can count that on my fingers." And he held up one hand.
-
-![Figure 1. Saturday, nine o'clock. A hundred people want a path that nobody else has. The basket is Lommisk.](figs/1-queue.svg)
-
-## Number seventeen
-
-He laid them in the yard behind the shop, one beside the other, each ten steps long. By noon he had eleven, and he was still whistling. By evening he had twenty-six.
-
-On Sunday after breakfast he had forty-one, and he had stopped laughing some time ago.
-
-"Is that all of them?" asked the clerk.
-
-"I can't think of another one," said Edmund. He looked at the yard for a while. "Now I can," he said, and he went to get some stones.
-
-Alice was walking up and down over the patterns. She had put a bucket on her arm and held it so that she saw only the stones in front of her feet. She wanted to know how it is when one goes home like that. "Short, short, long, long, short, long, short," she read. Two rows later she stopped. She went back and read it again.
-
-"This is number seventeen," she said. "And that's number thirty-three. They're the same."
-
-Edmund sat down on a long stone. He had been careful. He had looked at all of them each time, but there were a lot of them now, and they looked at him.
-
-"So you have forty," said the clerk. "If there isn't another pair like that. And when will you know that you have them all?"
-
-This was the question. Edmund did not laugh at it. He could lay stones until Christmas, and still somebody could come along the lane and say: *and what about this one?*
-
-## Small gardens
-
-"Ten steps is too much," said Oliver. "Let's do the paths of people with very small gardens."
-
-If the garden is one step long, there is one short stone and that is that. For two steps there are two patterns, two short stones or one long stone. For three steps there are three. Oliver and Alice laid them all and could see all of them at once, and nobody had to think about it for long. For four steps they found five.
-
-| steps | 1 | 2 | 3 | 4 | 5 |
-| --- | --- | --- | --- | --- | --- |
-| patterns | 1 | 2 | 3 | 5 | ? |
-
-"I know these!" said Edmund. He got up from his stone. "One, two, three, five. These are the numbers that nobody can divide. A cousin of mine in the Bell Hills has a whole shop of them. The one isn't really one of them, but they let it stand at the front. After five comes seven. Then eleven, then thirteen."
-
-"I'd have said seven too," said Oliver. "But I've stopped betting before lunch."
-
-"Then I'll bet alone," said Edmund. "If it isn't seven, I'll clean the rabbits by myself for a week."
-
-Before you read on, lay them all for five steps. Use matches, whole ones and halves. Do you get seven? And how do you know that you have not forgotten one?
-
-"Eight," said Oliver.
-
-"One of them is there twice," said Edmund at once. He went along the row three times with his finger, and he compared each one with all the others. Then he went to look for the rabbit broom.
-
-## The foot on the stone
-
-Alice had put the bucket on her arm again. She walked over the eight short paths, and each time she stopped at the end, with one foot on the last stone.
-
-"What do you see?" asked Professor Abel. He was sitting on the wall beside the cat and had been eating an apple.
-
-"Only the last stone. And that's a short one." She took her foot off and put it back again. "If I stand on it, one can't see it. Then there's a path of four steps lying here. It's one of the five from before." She went on to the next one. "This one ends with a long stone. If I stand on that, there are only three steps left. It's one of the three!"
-
-She ran along the row. Then she ran back and began to carry whole paths about, until those with a short stone at the end lay on the left, and those with a long stone at the end lay on the right. On the left there were five, and on the right there were three.
-
-![Figure 2. All the paths of five steps. Cover the last stone. On the left the five paths of four steps are left over, and on the right the three paths of three steps.](figs/1-foot.svg)
-
-"Five and three is eight," said Oliver. "But is that luck?"
-
-"The last stone is short or long," said Alice. "It can't be both. And each path has a last stone. So each path lies on one side, and none of them lies on two. And if you give me any path of four steps, I put a short stone on the end, and it's on the left. If you give me one of three steps, I put a long one on the end, and it's on the right. There can't be one missing. If there was one missing here, there'd already have been one missing there!"
-
-The clerk of the town hall had taken his pen out of its case. That is as near as he gets to clapping.
-
-"Then we don't have to lay any more," said Oliver slowly. "For six steps it's the eight and the five. That's thirteen. And then thirteen and eight."
-
-He sat down on the ground and wrote with chalk on Edmund's best slab. It did not even take as long as the apple.
-
-$$1,\ \ 2,\ \ 3,\ \ 5,\ \ 8,\ \ 13,\ \ 21,\ \ 34,\ \ 55,\ \ 89$$
-
-"Ten steps," he said. "Eighty-nine."
-
-Edmund looked at the forty in his yard. So he had not even had the half of them. Then he counted something on his fingers, and it was not patterns. He walked through the shop to the front door and looked along the queue. People had brought chairs. He looked right to the end of it. "Eighty-nine paths," he said. "And a hundred people."
-
-The last eleven in the queue saw his face. The night watch was one of them. He had been standing there in his blue coat since the evening, and he took off his hat.
-
-"What comes after eighty-nine?" asked Alice.
-
-"A hundred and forty-four," said Oliver. "But that's for eleven steps. The gardens have ten." Then he looked at the gate of the garden next door. It was a small green gate, and it stood on two posts, and the posts stood in the grass. "How heavy is a gate?" he asked.
-
-So it was decided on Sunday, before lunch, that all the garden gates in the City of Bridges move out into the lane by one step. The lanes became a little narrower. Brennisk measured them, and she said that two baskets could still pass if both of them were polite.
-
-## The door of the hutch
-
-Edmund had to go and clean the rabbits. As he had been saved, he did it almost gladly, and the children went with him.
-
-The rabbits live behind the shop, just at the hedge of the laundry. On the door of the hutch there was something in chalk, one number under the other.
-
-$$1,\ \ 1,\ \ 2,\ \ 3,\ \ 5,\ \ 8,\ \ 13,\ \ 21,\ \ 34,\ \ 55$$
-
-"Who has written our numbers here?" asked Oliver.
-
-"Those aren't your numbers," said Edmund. "Those are the rabbits. Once a month I count the pairs, always on the day when I got the first one. There was one small pair, in a hatbox." He leaned on his broom. "I don't know where they all come from. I think there's a hole in the fence. In the night, when nobody is looking, somebody else's rabbits come in."
-
-Alice looked at the door for a long time. Then she looked at the rabbits. "How old are they when they have young ones?"
-
-"Two months. Then it's a small pair each month. But that's only *my* rabbits."
-
-"So everybody who was there last month is still there," said Alice. "And there are new ones, one small pair for each pair that's old enough. Old enough are all those who were there *two* months ago. That's last month and the month before. It's the same rule! It isn't a long stone at the end. It's a mother."
-
-![Figure 3. The rabbits in the first six months. Dark pairs are grown, and light pairs are small. Each month all the pairs of the last month stay, and each grown pair has one small pair more.](figs/1-rabbits.svg)
-
-"That's what they'd like you to think," said Edmund.
-
-"When do you count again?"
-
-"On Friday."
-
-"Then there will be eighty-nine pairs," said Oliver. "Thirty-four more than now. Where will you put them?"
-
-Edmund laughed for the first time since Saturday. "Nonsense," he said. "I've mended the fence."
-
-"A rule that looks back is called a recurrence," said Professor Abel. He held out a carrot over the fence, and a great number of noses came. "It tells you how to go on. It doesn't tell you where to begin. For that you need the first two numbers. But then nobody can stop you any more."
-
-Alice borrowed the chalk. She wrote something under the numbers, and she counted on her fingers as she did it.
-
-::: verse
-| Stone.
-| One.
-| Then two.
-| Each new count
-| adds up the last two.
-| Nobody has told the rabbits.
-
-*It stands on the door of the hutch. The lines have one, one, two, three, five and eight syllables. Edmund says that the last line is not true, because he told them himself.*
-:::
+The next morning there was a second letter. City Hall was grateful for the 89 and now asked about paths of a hundred metres. Oliver looked at the rule. It would lead him there, but only over each number in between. For the tower there was a formula, and one could jump. Is there a formula for the paths too, or does one always have to climb?
 
 ## The mathematical secret
 
-Let $t_n$ be the number of patterns for a path of $n$ steps with stones of length one and two. Look at the last stone only. If it is short, a path of $n-1$ steps lies before it. If it is long, a path of $n-2$ steps lies before it. Each pattern is in exactly one of the two groups, so
+> A **recurrence relation** is a rule that gives each number $a_n$ of a row from one or more numbers before it. The **initial values** are the first numbers, which the rule cannot give. The rule and enough initial values together fix the whole row.
+>
+> **To find a recurrence:** take the last piece away, sort all cases by what this piece was, and count what is left. If each case is in exactly one group, add the groups.
+>
+> $$\begin{gathered}p_n=p_{n-1}+p_{n-2}\\T_n=2T_{n-1}+1=2^n-1\\L_n=L_{n-1}+n\end{gathered}$$
 
-$$t_n = t_{n-1} + t_{n-2} \quad (n \ge 2), \qquad t_0 = 1, \quad t_1 = 1.$$
+Read $p_{n-1}$ as "the number for one metre less". The small letter says which place in the row is meant. It does not multiply anything.
 
-For $n = 0$ there is one pattern, the one without a stone. A rule like this is a **recurrence**, and $t_0$ and $t_1$ are its **initial values**. The rule alone is not enough. If one begins with 1 and 3, the same rule gives 1, 3, 4, 7, 11, 18. But if the rule and the first two numbers are given, then every number is fixed, one after the other.
+## Alice's notebook
 
-These are the **Fibonacci numbers** $F_n$. One counts them from $F_1 = F_2 = 1$, so $t_n = F_{n+1}$, and the rabbits in the month $n$ are $F_n$ pairs. A path of ten steps and the rabbits of the eleventh month have the same number, because they have the same rule and the same beginning. Nothing else about them has to be the same.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Say what is counted | Short, long is not long, short | Before each count |
+| Recurrence relation | The last stone, and a shorter path | To get a number from smaller ones |
+| Initial values | The first two lengths, drawn by hand | Without them the rule cannot begin |
+| No reason in a list | A 10 in ink that became an 89 | To be careful after 1, 2, 3 |
+| Nobody can do better | The largest disc needs an empty post | To show that a way is the shortest |
 
-::: {.play #last-stone}
-![](figs/play-still.svg)
+## Think about it
 
-**Lay them all.** Choose a length and say how many patterns there will be. Then lay them with short and long stones. The board takes each pattern once, and it puts it left or right according to its last stone. When you think that you have them all, cover the last stones. *On paper: do it for five steps with whole and half matches, and then for six steps without laying anything.*
+1. The paver gets a third heap, with stones of three metres. How does the rule change, and how many initial values does it need now?
+2. A customer does not want two long stones next to each other. Can one still say "if the last stone is long, any path of $n-2$ metres can lie before it"? Find the right rule.
+3. Why does the proof that no way is shorter than $2T_{n-1}+1$ need the first and the last move of the largest disc, and not only one of them?
+
+::: {.answers}
+**Answers.** 1. The last stone is short, long or very long, so $p_n=p_{n-1}+p_{n-2}+p_{n-3}$. The rule looks back three places and needs three initial values: 1, 2 and 4. For four metres it gives $4+2+1=7$ paths. 2. No, because that path could end with a long stone. Before a long stone there must be a short one, and before these three metres any allowed path can lie. So from four metres on the number is that for $n-1$ plus that for $n-3$, and the initial values are 1, 2 and 3 for one, two and three metres. For four metres the rule gives $3+1=4$: of the five paths only long, long is forbidden. 3. The way could move the largest disc more than once. Before its first move the small discs have to be built up on one post, and after its last move they have to be built up on top of it. These two pieces of work do not overlap, so both can be counted, whatever happens between them.
 :::
 
-## Puzzles
+## History notes
 
-1. The baker wants a path of eleven steps with a long stone at the end, in front of the door, so that he can put down his baskets. From how many of the 144 patterns can he choose?
-2. Oliver goes up the five steps of the shop. He takes one, two or three at a time. In how many ways can he do it?
-3. In front of the house of the pilot a pipe runs across the garden, just between the fifth and the sixth step of eleven. There must be a joint above it. How many patterns are left?
+**The last syllable.** In India, scholars asked in how many ways a line of verse can be made of short and long syllables, if a long one takes as much time as two short ones. The scholar Hemchandra gave the answer in a text of about 1150. The line ends with a short syllable or with a long one, so the number for a length is the sum of the two numbers before it. That is the argument of the last stone, about fifty years before Fibonacci's book with the famous rabbits. Gopala had studied these numbers in about 1135, and rows with the same rule were known in India as early as the 7th century.
 
-::: answers
-**1.** From 55. Cover the long stone, and any path of nine steps can lie before it. **2.** In 13 ways. The last jump was one, two or three steps, so one adds the last three numbers: 1, 2, 4, 7, 13. **3.** 104. On the one side lies any path of five steps and on the other any path of six, and that makes 8 · 13. In the other 40 a long stone lies right over the pipe.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Hemchandra", MacTutor History of Mathematics.*
 
-## Where the story is not quite true
+**A tower by Mr Claus.** The Tower of Hanoi came out as a puzzle in 1883, under the name of M. Claus. Nobody had to look far for the inventor. If one mixes the letters of Claus, one gets Lucas, and Édouard Lucas was a French mathematician. He also wrote four volumes about mathematical games. The puzzle can be used by everybody who wants to see a recurrence at work: the way for five discs contains the way for four discs twice, with one move in the middle.
 
-Edmund's rabbits do not die, they always come in pairs, and each pair has exactly one new pair in a month. Real rabbits have not heard of this. The old arithmetic book from which the rabbits come needed a rule that is easy to say, and it was not a book about animals.
-
-And if you walk along a pattern from the other end, you see another pattern. Alice counts these two as two. For Lommisk that is right, because she always comes from the gate. Somebody who likes to go home backwards would see a stranger's path in front of him.
-
-## On the landing
-
-On Sunday evening Edmund carried a single short stone through the hedge to the laundry. The path there will be 32 steps long, from the lane to the back door. He put the stone down in the middle, laid a sack over it and would not say one word about it.
-
-On the form of the town hall there was still an empty line. *Patterns for the path to the laundry, 32 steps:* and then nothing.
-
-"But that's only adding," said Oliver. "Two and two together, thirty-two times. I'll do that before breakfast."
-
-"BARGE FROM THE QUARRY!" called Fendrisk from the mole.
-
-It was the new stones for the week, short ones and long ones. The bargeman threw back the cover, and in the last sun they saw the long ones quite well. Half of them were grey.
-
-The other half were red.
-
-![Figure 4. The barge from the quarry on Sunday evening. There are long stones in two colours.](figs/1-barge.svg)
-
-"The red ones were on sale," said Edmund. He looked from Oliver to Alice, and then to the pencil that Oliver was slowly putting back behind his ear. "Why? Does it matter?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Twenty syllables**
-
-In April 2006 Gregory K. Pincus put a small poem on his blog. It had six lines with 1, 1, 2, 3, 5 and 8 syllables, twenty in all, and it began with "One / Small, / Precise". He called it a Fib. At a meeting of writers he had heard that one can warm up each day with a haiku, and he wanted something that asks for more precision. Many of the 393 comments under the text are Fibs too. He did not say that he had invented the form. Such rows, he wrote, were part of poems before Fibonacci's time.
-
-*Source: Gregory K. Pincus, "The Fib", GottaBook, 1 April 2006.*
-:::
-
-::: card
-**Nobody knows yet · A prime that nobody has seen**
-
-Write down only the last digit of each Fibonacci number. After 60 numbers the row begins again. The same happens for the remainders when one divides by any number $m$, and D. D. Wall studied the lengths of these rounds in 1960. For a prime $p$ the round for $p^2$ is as a rule longer than the round for $p$. Can the two ever be the same? Wall asked, and in 1992 Zhi-Hong Sun and Zhi-Wei Sun showed that such primes have to do with Fermat's Last Theorem. In October 2026 none was known, and there was no proof that none exists.
-
-*Source: Eric W. Weisstein, "Wall-Sun-Sun Prime", MathWorld.*
-:::
-
-::: links
-**Next tale:** 6.2, *Guess a Power*, in which two clerks add for a whole morning and do not agree.
-
-**Look back:** 5.6, *Good Enough before the Boat Leaves*, where the promise was made at midnight. And 1.2, for the rule that one may add two groups if nothing is in both.
-
-**A postcard from the station F1** (The Kingdom of Why): *"Dear Alice, our dominoes stand in one long row. We have shown that each one pushes the next. Now everybody is waiting. Nobody has pushed the first. Edmund & Sons, Branch for Reasons."*
-
-**In the Math3 Handbook:** D1, section 6.1, the proposition `prop:rec-square-domino`. The rabbits are in F1, Chapter 7, with the definition `def:fibonacci`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Édouard Lucas", MacTutor History of Mathematics.*

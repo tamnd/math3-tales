@@ -1,241 +1,158 @@
 ---
-title: Lá cờ có chữ lặp lại
+title: Tên thuyền có chữ lặp lại
+form: 2
+quote: "Họ viết đúng từng chữ. Với những từ khác thì tôi không dám chắc, vì tôi có đọc được đâu."
+by: "Bà thuyền trưởng của thuyền Banana"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Tư ba đứa trẻ mang cờ làm việc giỏi đến nỗi 119 chiếc thuyền đã có cờ trên cột buồm, sớm hơn hai ngày. Thứ Bảy mới diễu hành. Suốt đêm có một ngọn đèn cháy trên chiếc thuyền chở hoa quả, và ở đó có người kéo sáu lá cờ lên, hạ xuống, rồi lại kéo lên. Alice nhìn thế nào cũng vẫn thấy từng ấy lá cờ theo đúng thứ tự ấy. Bây giờ là sáng thứ Năm.
+Ngăn kéo thứ ba của chiếc tủ đựng cờ chữ cái, nên có loại đến hai, ba lá. Ông Fendrisk cần chúng để gọi thuyền. Thuyền nào có tin nhắn chờ sẵn thì ông kéo tên thuyền ấy lên, mỗi lá cờ một chữ cái, và thuyền ghé vào. Bà thuyền trưởng của thuyền Banana chỉ đọc được đúng một từ, là tên thuyền của bà. Với bà thế là đủ.
+
+Sáng hôm ấy trên bàn có một tin nhắn cho bà. Oliver lấy trong ngăn kéo ra ba lá chữ A, hai lá chữ N và một lá chữ B. Cậu buộc chúng vào dây, kéo lên, và từ trên xuống dưới người ta đọc được BANANA. Ở cách đó hai dặm, một chiếc thuyền quay mũi.
+
+Ông Fendrisk đứng cách cột cờ ba bước, đưa kính viễn vọng lên ngắm, rồi tái mặt. Mép lá cờ nào cũng có một con số để khỏi thất lạc. Lá treo ở chỗ thứ hai lại là lá A mang số 3. "LÁ A THỨ NHẤT NẰM TẬN DƯỚI CÙNG!" ông hét. "SAI TÊN RỒI!"
+
+![Hình 1. Sợi dây theo ý ông Fendrisk, sợi dây do Oliver buộc, và cái mà thuyền nhìn thấy.](figs/01-vi.svg)
+
+Ông còn tính ra được sai đến mức nào. Sáu lá cờ có $6!=720$ thứ tự, mà chỉ một thứ tự là đúng ý ông. Vậy chiếc thuyền này có tới 719 cái tên sai.
+
+::: {.verse}
+**Nhìn từ ngoài khơi**
+
+| Cờ cùng chữ tráo chỗ nhau,
+| Ngoài khơi chẳng thấy trước sau đổi dời.
+| Tên thuyền đọc vẫn thế thôi,
+| Mười hai cách buộc, một lời gọi tên.
 :::
 
-Chiếc thuyền chở hoa quả tên là *Banana*, và bà thuyền trưởng đã thức trắng đêm.
+## Lá A nào treo ở đâu?
 
-Để diễu hành bà có ba lá cờ như mọi thuyền khác. Nhưng bà là người kiêu hãnh, nên bà còn có sáu cái vỏ gối. Trên mỗi cái bà vẽ một chữ cái, và ghép lại thì thành tên thuyền. Theo bà, một chiếc thuyền phải biết xưng tên. Giờ sáu cái vỏ gối nằm trên sàn thuyền trước mặt bà, và bà nhìn chúng như người ta nhìn sáu con mèo mà một con trong đó vừa ăn vụng cá.
+Chiếc thuyền cứ thẳng đường tiến vào, chẳng chút do dự. Alice đứng nhìn. Người ở ngoài khơi thấy chữ, không thấy số. Vậy trước hết phải quyết định đếm cái gì: đếm thứ tự của sáu lá cờ có đánh số, hay đếm những từ đọc được từ ngoài khơi. Có 720 thứ tự. Thế có bao nhiêu từ?
 
-"Sai rồi," bà gọi vọng lên bến, chỗ Oliver đang xỏ giày. "Sai suốt cả đêm rồi."
+Cô lấy ba lá chữ A, treo lần lượt theo mọi thứ tự vào ba chỗ dành cho chữ A. Từ ngoài khơi nhìn vào, chẳng có gì thay đổi. Ba lá ấy có $3!=6$ thứ tự. Hai lá chữ N cũng đổi chỗ cho nhau được, thêm $2!=2$ thứ tự. Lá chữ B đứng yên.
 
-Oliver ngẩng nhìn cột buồm. "Nó ghi là BANANA mà," cậu nói.
+| Chữ cái | Số lá | Số cách xếp trong nhóm |
+|---|---|---|
+| A | 3 | $3!=6$ |
+| N | 2 | $2!=2$ |
+| B | 1 | $1!=1$ |
 
-"Tôi biết nó ghi gì. Nhưng nó ghi sai!" Bà kéo cờ xuống và giơ lên ba cái. "Tôi có ba chữ A. Cái này có miếng vá. Cái này có vết cháy, tại bàn là. Còn cái này thì một con mòng biển đã ngồi lên. Chúng có thứ tự cả đấy. Mẹ tôi khâu từng cái một, và lần nào bà cũng dặn cái nào đứng trước. Thế mà tôi quên mất."
+Mỗi thứ tự của các lá A đi được với mỗi thứ tự của các lá N, cho nên trong 720 thứ tự có $6\cdot2\cdot1=12$ thứ tự cùng hiện ra từ BANANA.
 
-## Quyển sổ ghi lỗi
+![Hình 2. Mười hai thứ tự cùng hiện ra từ BANANA. Con số nhỏ là số khâu ở mép cờ.](figs/02-vi.svg)
 
-"Chuyện ấy làm rõ được," có người gọi từ đằng xa. Đó là Fendrisk. Ông đi dọc bến tàu, tay cắp một quyển sổ dày như ổ bánh mì, và dừng lại khi còn cách một quãng. "Bà ấy chỉ cần thử hết là xong."
+Đến đây ai cũng muốn chia ngay. Nhưng sau chuyện chia kẹo ở mục 2.3, phải hỏi trước đã: các chồng có bằng nhau không? Lấy một từ khác, chẳng hạn NABANA. Từ ấy cũng có ba chỗ cho chữ A, hai chỗ cho chữ N và một chỗ cho chữ B, và các lá cùng chữ cũng đổi chỗ được cho nhau theo đúng 12 cách như thế. Từ nào ghép từ sáu lá cờ này cũng vậy. Các chồng bằng nhau, và số từ là
 
-"Hết là bao nhiêu?" bà thuyền trưởng hỏi.
+$$\frac{6!}{3!\,2!\,1!}=\frac{720}{12}=60$$
 
-"Chỗ thứ nhất có sáu lá cờ, rồi năm, rồi bốn." Hai cánh tay ông lên xuống theo từng chỗ. "720. Một cái đúng. Còn lại thì ghi vào đây." Ông mở sổ ra. Sổ còn trắng, có kẻ dòng, 720 dòng, đầu mỗi dòng có một con số. Ngoài bìa ghi: *Lỗi*. "Tôi mong có một quyển từ lâu rồi. Có lần người ta kéo lên ABANAN, và tôi đã báo là tìm thấy một nước mới."
+Một trong 60 từ ấy là tên đúng, vậy có 59 tên sai.
 
-Thế là họ bắt đầu. Bà thuyền trưởng kéo cờ, Fendrisk ghi. Bà không đổi gì nhiều. Bà chỉ lấy ba chữ A, xếp chúng theo thứ tự khác rồi kéo lên. Sau đó bà lắc đầu, và ông ghi một dòng.
+Với một tên ngắn hơn, chỉ liếc qua là thấy hết. Chiếc thuyền chèo ANNA cần hai lá chữ A và hai lá chữ N. Có $4!=24$ thứ tự, mỗi từ hiện ra trong $2!\cdot2!=4$ thứ tự, nên có $\frac{24}4=6$ từ.
 
-Oliver đứng trên một cái hòm và làm bờ biển. Việc ấy không nặng nhọc. "BANANA," cậu đọc. "BANANA. BANANA. BANANA."
+![Hình 3. Đủ 24 thứ tự của các lá cờ cho tên ANNA. Chúng nằm thành sáu chồng, mỗi chồng bốn thứ tự.](figs/03-vi.svg)
 
-"Cháu phải nhìn cho kỹ vào," bà thuyền trưởng nói.
+## Chọn chỗ cho từng chữ
 
-"Cháu nhìn kỹ rồi ạ. BANANA."
+Oliver muốn thấy con số 60 mà không phải dùng đến những con số ở mép cờ. Cậu trải sợi dây chưa buộc gì ra bàn, trên dây có sáu chỗ. Ba lá chữ A cần ba chỗ, mà chúng giống hệt nhau, nên cậu chỉ cần chọn ba trong sáu chỗ. Tiếp theo cậu chọn hai trong ba chỗ còn trống cho chữ N. Còn đúng một chỗ cho chữ B.
 
-Sau sáu lần thì bà hết cách xếp các chữ A. Bấy giờ bà nhớ ra mình còn có hai chữ N. Một cái có cúc, cái kia thì không. Bà đổi chỗ hai cái ấy, và mọi thứ lại bắt đầu từ đầu.
+| Chữ cái | Số chỗ trống | Số chỗ cần | Số cách chọn |
+|---|---|---|---|
+| A | 6 | 3 | $\binom63=20$ |
+| N | 3 | 2 | $\binom32=3$ |
+| B | 1 | 1 | $\binom11=1$ |
 
-"BANANA," Oliver nói. "BANANA." Cậu có một viên phấn, và mỗi lần đọc cậu gạch một nét, để ít ra cũng có việc mà làm. Khi bà làm xong và ngồi xuống một hòm hoa quả thì trên ván có mười hai nét phấn.
+![Hình 4. Ghép một từ qua ba bước. Trước hết chọn chỗ cho A, rồi cho N, rồi cho B.](figs/04-vi.svg)
 
-![Hình 1. Sáng thứ Năm. Bà thuyền trưởng vừa kéo tên thuyền lên lần thứ mười hai. Nhìn từ bờ thì cả mười hai lần đều đúng.](figs/4-banana.svg)
+Theo quy tắc nhân, có $20\cdot3\cdot1=60$ từ. Vẫn là con số ấy, mà lần này không có gì bị đếm thừa nên cũng không phải chia.
 
-## Mười hai nét phấn
+Viết bằng giai thừa, cách thứ hai là $\frac{6!}{3!\,3!}\cdot\frac{3!}{2!\,1!}\cdot1$. Giản ước một $3!$ thì còn lại đúng phân số của cách thứ nhất.
 
-"Thế là hết những cái ấy," Fendrisk vui vẻ nói. "Xong mười hai, còn 708. Tiếp theo là gì?"
+Cả hai cách đều dùng được cho mọi sợi dây. Giả sử $n$ lá cờ mang $m$ chữ cái khác nhau. Chữ cái thứ nhất có $k_1$ lá, chữ cái thứ hai có $k_2$ lá, cứ thế tiếp tục. Chữ cái cuối cùng có $k_m$ lá. Gộp lại là đủ số cờ, nên $k_1+k_2+\cdots+k_m=n$. Mỗi từ ghép được, sách giáo khoa gọi là một **hoán vị lặp**. Số từ ấy gọi là **hệ số đa thức**, viết là
 
-Bà thuyền trưởng kéo lên một dây bất kỳ. "NABANA," Oliver đọc.
+$$\binom n{k_1,k_2,\ldots,k_m}=\frac{n!}{k_1!\,k_2!\cdots k_m!}$$
 
-Cậu gạch một nét, rồi cậu dừng lại, viên phấn vẫn trong tay. Từ bữa sáng đến giờ cậu nhìn mấy lá cờ này, và chẳng ai nghe cậu nói. Lúc nào cậu cũng đọc đúng một từ. Bây giờ là một từ khác. Và với từ này bà cũng sẽ lại đổi chỗ ba chữ A. Rồi đổi chỗ hai chữ N.
+Trong số này có những con số ta đã gặp. Nếu mọi lá cờ đều khác nhau thì mỗi $k$ bằng $1$, và ta được $n!$. Nếu chỉ có hai loại, với $k$ và $n-k$ lá, ta được $\binom nk$. Với bảy lá vàng và hai lá đen ở mục 2.3, ta được $\frac{9!}{7!\,2!}=36$, đúng bằng số cách chia bảy viên kẹo.
 
-"Cái này rồi cũng mười hai thôi," cậu nói.
+## Sáu thủy thủ và ba ca trực
 
-"Cái gì cơ?" Fendrisk hỏi.
+Lúc ấy thuyền Banana đã cập bến, và bà thuyền trưởng leo lên tới nơi. Nghe mọi người đang đếm gì, bà bảo trên thuyền bà cũng gặp chuyện y như thế, chỉ khác là với người. Mỗi ngày sáu thủy thủ của bà được chia vào ba ca trực: ba người trực đêm, hai người trực sáng, một người trực trưa. Có bao nhiêu cách phân ca?
 
-"NABANA ạ. Ba chữ A trong ấy đổi chỗ được sáu cách, mà ở đây chẳng ai nhận ra. Mỗi cách ấy lại đổi chỗ hai chữ N được hai cách. Thế là lại mười hai nét phấn. Từ nào thì cũng vậy!" Cậu nhảy xuống khỏi hòm. "Bác Fendrisk ơi, đứng trên tháp bác có nhìn thấy miếng vá không ạ?"
+Thoạt nghe thì đây là một câu hỏi khác. Các lá chữ A giống nhau, còn các thủy thủ thì không. Nhưng ta có thể viết tên sáu người thành một dòng theo một thứ tự cố định, rồi dưới mỗi tên ghi chữ cái của ca trực: A là đêm, N là sáng, B là trưa. Dưới dòng tên sẽ hiện ra một từ có ba chữ A, hai chữ N và một chữ B. Mỗi cách phân ca là một từ như thế, và mỗi từ như thế là một cách phân ca. Vậy có 60 cách.
 
-"Cách ba ki-lô-mét ư?" Fendrisk nói. "Nhìn thấy chiếc thuyền là tôi mừng rồi."
+![Hình 5. Một cách phân ca là một từ. Dưới tên người thứ hai là chữ A, nghĩa là người ấy trực đêm.](figs/05-vi.svg)
 
-"Thế thì sổ của bác dày quá."
+Như vậy hệ số đa thức trả lời được hai câu hỏi: có bao nhiêu thứ tự khi trong các thứ đem xếp có những thứ giống nhau, và có bao nhiêu cách bỏ những thứ khác nhau vào các hộp có số lượng định sẵn.
 
-Fendrisk nhìn quyển sổ. Trang nào cũng nhiều dòng, và ông hình dung ra mình ghi vào đó cùng một từ, hết lần này đến lần khác, đầu dòng có con số ngay ngắn.
+Nhưng các hộp phải có tên. Chủ nhật, sáu thủy thủ lên bờ thành ba cặp, không có cặp nào là cặp thứ nhất, cũng không có cặp nào là cặp cuối. Nếu các cặp mang tên A, N và B thì có $\frac{6!}{2!\,2!\,2!}=90$ cách. Nhưng cùng ba cặp ấy có thể đặt tên theo $3!=6$ cách. Bỏ tên đi, sáu cách ấy chỉ còn là một. Chia cặp thế nào thì điều đó cũng đúng, nên có $\frac{90}6=15$ cách. Có tên hay không, đó mới là điều quyết định. Hộp có tên thì không bao giờ phải chia thêm lần nữa, dù có những hộp cùng cỡ. Các ca trực có tên, nên vẫn là 60 cách. Hộp không tên thì chỉ phải chia khi có những hộp cùng cỡ, vì chỉ những hộp ấy mới đổi cho nhau được.
 
-Nếu treo sáu lá cờ theo mọi thứ tự thì từ trên bờ đọc được bao nhiêu từ khác nhau? Và bao nhiêu từ trong đó là lỗi? Hãy cầm bút chì lên ngay, trước khi Oliver cầm phấn.
+## Sợi dây có bốn chỗ
 
-## Chỉ có sáu mươi
+Còn một câu hỏi nữa, là của ông Fendrisk. Ngăn kéo thứ năm của ông đầy ắp cờ đỏ, cờ xanh và cờ vàng. Nếu dây có bốn chỗ, mỗi chỗ treo một trong ba màu ấy, thì có $3^4=81$ tín hiệu. Ông muốn xếp loại chúng theo thành phần. Thành phần của một tín hiệu cho biết mỗi màu có mấy lá, không kể thứ tự.
 
-"Cháu biết làm thế nào rồi," Oliver nói. "Alice đã làm thế với các đội chèo. Mình cứ đếm thừa ra, rồi hỏi mỗi thứ đến mấy lần. Nó đến mười hai lần, và từ nào cũng vậy." Cậu viết lên hòm hoa quả.
+Ta viết $r$ cho màu đỏ, $b$ cho màu xanh và $y$ cho màu vàng, theo chữ đầu của các từ tiếng Anh "red", "blue", "yellow". Tín hiệu có hai lá đỏ, một lá xanh và một lá vàng thì có thành phần $r^2by$, và có $\frac{4!}{2!\,1!\,1!}=12$ tín hiệu như thế.
 
-$$\frac{6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1}{(3 \cdot 2 \cdot 1) \cdot (2 \cdot 1)} = \frac{720}{12} = 60$$
+![Hình 6. Mười hai tín hiệu có thành phần $r^2by$: hai lá đỏ, một lá xanh và một lá vàng.](figs/06-vi.svg)
 
-"Ở trên thì mọi lá cờ đều khác nhau. Ở dưới là các chữ A, sáu cách, và các chữ N, hai cách. Sáu mươi từ! Một từ đúng, còn năm mươi chín từ thì ghi vào sổ."
+| Thành phần | Có mấy thành phần kiểu này | Số tín hiệu của mỗi thành phần | Tổng |
+|---|---|---|---|
+| bốn lá cùng màu, như $r^4$ | 3 | 1 | 3 |
+| ba lá và một lá, như $r^3b$ | 6 | 4 | 24 |
+| hai lá và hai lá, như $r^2b^2$ | 3 | 6 | 18 |
+| hai, một và một, như $r^2by$ | 3 | 12 | 36 |
 
-Suốt tuần này, đây là lần đầu tiên cậu tự mình tìm ra từ đầu đến cuối mà giữa chừng không phải đi chèo thuyền. Cậu ngoái nhìn tìm Alice. Nhưng Alice đang đứng tít đằng kia bến với chiếc đồng hồ, vì hôm nay trên thuyền có bà hoa tiêu, và bà muốn nhanh hơn những đội khác.
+Cộng cột cuối cùng được $3+24+18+36=81$, vậy là không thiếu tín hiệu nào. Khi khai triển lũy thừa của một tổng, ta gặp lại đúng bảng này:
 
-![Hình 2. Mười hai dây cờ trong đêm. Nhìn gần thì không dây nào giống dây nào. Nhìn từ bờ thì dây nào cũng là BANANA.](figs/4-twelve.svg)
+$$(r+b+y)^4=(r+b+y)(r+b+y)(r+b+y)(r+b+y)$$
 
-Fendrisk đếm số dòng ở trang đầu. Ông không xé trang nào, ông chẳng bao giờ làm thế. Ông chỉ gập sổ lại chậm hơn lúc mở ra một chút. "Thế thì quyển này dùng được lâu đây," ông nói. "Đủ cho mười hai chiếc thuyền ghi lỗi."
+Khai triển nghĩa là lấy từ mỗi ngoặc trong bốn ngoặc ra một chữ, theo mọi cách có thể, rồi cộng tất cả các tích lại. Bốn ngoặc là bốn chỗ trên dây, chữ lấy ra là lá cờ treo ở chỗ ấy. Là tín hiệu thì $rrby$, $rbry$ và $yrbr$ khác nhau. Là tích thì chúng bằng nhau, vì thứ tự các thừa số không quan trọng, và tích nào cũng là $r^2by$. Vì thế $r^2by$ xuất hiện 12 lần, và 12 chính là số đứng trước nó trong kết quả. Đó là lý do con số này mang tên hệ số.
 
-"Còn tôi thì sao?" bà thuyền trưởng gọi. "Cái nào đứng trước?"
+## Con đường đã đi
 
-Oliver nhìn miếng vá, vết cháy và dấu mòng biển. "Từ đây nhìn thì lần nào cũng đúng ạ," cậu nói. "Cháu nghĩ là bác được chọn."
+![Hình 7. Từ lá A treo sai đến lũy thừa của một tổng.](figs/07-vi.svg)
 
-Chưa ai nói với bà điều đó bao giờ. Bà nghĩ một lúc lâu. Rồi bà kéo cái chữ A có dấu mòng biển lên trước, vì mòng biển bao giờ cũng đậu ở phía trước, và bà ngửa mặt nhìn cột buồm đến mỏi cả cổ. Bà cho Oliver một quả chuối. Đó là quả chuối ngon nhất đời cậu.
+Những lá cờ cùng chữ đổi chỗ cho nhau mà ngoài khơi không ai nhận ra. Vì vậy cứ $3!\cdot2!$ thứ tự lại cho cùng một từ, và 720 thứ tự chỉ còn 60 từ.
 
-## Oliver giúp một tay
-
-Một buổi sáng như thế thì nên dừng lại ở đó. Nhưng Oliver có một ý hay trong túi và một quả chuối trên tay, mà đã vậy thì người ta cứ đi tiếp.
-
-Trên cột buồm của 119 chiếc thuyền, cờ đã treo từ hôm qua. Và phía trên cờ thì mòng biển đã đậu suốt đêm, con nọ cạnh con kia.
-
-"Ôi thôi," Brennisk nói, và bà dựng cổ áo lên.
-
-Không phải một lá, cũng không phải mười lá. Ông thợ làm bánh bảo như thế là hên, rồi ông đi vào nhà. Ông thư ký tòa thị chính tra mục "mòng biển" trong tập quy định.
-
-"Cháu giặt cho!" Oliver nói.
-
-Mà sao lại không? Tuần này cả thị trấn chẳng ai được tập giặt rửa nhiều bằng cậu. Ba đứa trẻ gỡ hết cờ trên thuyền mang về, và việc ấy nhanh hơn lúc treo nhiều. Phòng may có một cái chậu gỗ to bằng chiếc thuyền chèo. Oliver làm rất kỹ. Cậu cho tất cả cờ vào, cả 360 lá, kể cả ba lá của thuyền thị trưởng mà chưa con nào ngồi lên, vì cậu không muốn thiên vị. Cậu pha nước nóng, nóng đến mức tay chịu được. Cậu xắn tay áo và lấy mái chèo mà khuấy.
-
-Mọi việc trôi chảy. Dấu mòng biển ra hết. Nước ngả sang màu hồng, và Oliver tưởng đó là nắng chiều.
-
-Rồi cậu phơi cờ lên sợi dây dài nhất của Dallisk, căng ngang cả quảng trường. Cờ xanh vẫn xanh, cờ vàng vẫn vàng. Cờ đen vẫn đen, còn cờ sọc thì sọc y như trước. Bên cạnh là cờ đỏ, và cờ đỏ thì nhiều lắm. Cậu đếm. Mỗi loại có sáu mươi lá. Riêng cờ đỏ có 120 lá.
-
-Cậu tìm cờ trắng khá lâu.
-
-![Hình 3. Cờ phơi trên quảng trường. Lúc cho vào chậu có sáu loại cờ. Bây giờ còn năm.](figs/4-washing.svg)
-
-## Lại mười hai nét phấn
-
-Phòng may có thứ màu đỏ rất tốt. Người ta pha nó để không bao giờ phai. Lần này nó phai, nó ngấm sang vải trắng, và giờ thì nó không chịu ra khỏi đó nữa.
-
-"Giặt lại đi," Brennisk nói.
-
-"Cháu giặt lại rồi ạ," Oliver nói. "Hai lần."
-
-"Thế thì may lá mới," ông thợ làm bánh nói.
-
-"May bằng gì?" Dallisk nói. "Bao nhiêu vải trắng của thị trấn đều treo ở đây cả. Thứ Hai mới có chuyến tàu chở vải."
-
-Họ đứng dưới dây phơi. Nước nhỏ tong tong. "Chỉ mất một loại trong sáu loại thôi mà," ông thư ký nói, vì ông muốn tỏ ra tử tế. "Thế là ta mất một phần sáu."
-
-"Một nửa," ông gác đêm nói. "Năm nhân bốn nhân ba là 60, mà trước kia là 120."
-
-Oliver không nói gì. Cậu lấy viên phấn trong túi ra, vì cậu phải biết cho rõ. Cậu ngồi xuống thành chậu và làm lại đúng việc hồi sáng, chỉ có điều lần này chẳng vui gì.
-
-Có những tín hiệu vốn không có đỏ mà cũng không có trắng. Chúng dùng bốn loại cờ còn lại, 4 · 3 · 2 = 24. Những cái ấy không hề gì.
-
-Có những tín hiệu có đỏ *hoặc* có trắng. Có 72 cái như thế, và chúng đã thành từng cặp. Đỏ, xanh, đen là thuyền chở than. Trắng, xanh, đen là thuyền chở hoa. Bây giờ cả hai cùng là đỏ, xanh, đen. Vậy còn 36.
-
-Và có những tín hiệu có đỏ *và* có trắng, 24 cái. Trong đó giờ có hai lá cờ giống nhau, y như hai chữ N của bà thuyền trưởng. Vậy còn 12.
-
-$$24 + 36 + 12 = 72$$
-
-"Không phải một nửa đâu ạ," cậu nói. "Là 72. Nếu cái nào cũng có một cái sinh đôi thì mới là một nửa. Nhưng có 24 cái chưa bao giờ có." Cậu đặt viên phấn xuống. "72 tín hiệu. Mà có 120 chiếc thuyền."
-
-"Mấy bác chở than," Fendrisk nói khẽ, "lại được tặng hoa rồi."
-
-![Hình 4. Tất cả những tín hiệu còn lại. Bên trái là 24 cái không hề gì. Mỗi cái trong số còn lại đã nuốt hai chiếc thuyền.](figs/4-left.svg)
-
-Không ai mắng Oliver, và khổ nhất là ở chỗ ấy. Trời đã về chiều. Hết thuyền này đến thuyền kia có người sang hỏi bao giờ thì xong cờ, họ nhìn thấy dây phơi, rồi nhón chân đi về.
+Bà thuyền trưởng hỏi tin nhắn cho bà là gì. Ông Fendrisk đưa bà tờ giấy, và vì bà không đọc được nên Alice đọc giúp. Trong giấy báo rằng tên thuyền của bà sắp có bộ cờ mới. Bà thuyền trưởng rất hài lòng. Bà xin những lá cờ cũ, đem buộc quanh buồng lái, đầu dây nối liền với cuối dây. Giờ thì tùy chỗ đứng mà người ta đọc được BANANA, NANABA hay ABANAN. Có bao nhiêu cách xếp các thứ thành vòng tròn, nếu vòng tròn không có chỗ thứ nhất?
 
 ## Bí mật toán học
 
-Bạn có $n$ thứ xếp thành một hàng. Trong đó $k_1$ thứ trông giống nhau, $k_2$ thứ khác trông giống nhau, và cứ thế. Có thể nhìn thấy bao nhiêu hàng khác nhau?
+> **Xếp những thứ có phần giống nhau.** Trong $n$ thứ có $k_1$ thứ thuộc loại thứ nhất, $k_2$ thứ thuộc loại thứ hai, cứ thế cho đến $k_m$ thứ thuộc loại cuối cùng, với $k_1+\cdots+k_m=n$. Những thứ cùng loại thì giống nhau. Số cách xếp chúng thành một dòng là
+>
+> $$\binom n{k_1,\ldots,k_m}=\frac{n!}{k_1!\,k_2!\cdots k_m!}$$
+>
+> Đó cũng là số cách bỏ $n$ thứ khác nhau vào $m$ hộp có tên, hộp thứ nhất $k_1$ thứ, hộp thứ hai $k_2$ thứ, và cứ thế tiếp tục.
+>
+> Số này đứng trước $a_1^{k_1}a_2^{k_2}\cdots a_m^{k_m}$ khi khai triển $(a_1+a_2+\cdots+a_m)^n$.
 
-Trước hết hãy làm như bạn phân biệt được tất cả, nhờ một miếng vá hay một cái cúc. Khi ấy có $n!$ hàng. Bây giờ lùi lại một bước. Mỗi hàng nhìn thấy từ đó đã có mặt nhiều lần: loại thứ nhất đổi chỗ cho nhau được $k_1!$ cách, loại thứ hai được $k_2!$ cách, mà chẳng ai nhận ra. Vậy có
+*Cách đọc các ký hiệu.* Với chiếc thuyền, $n=6$, $m=3$, còn $k_1=3$, $k_2=2$, $k_3=1$ là số lá mang chữ A, N và B. Các chữ $a_1$ đến $a_m$ là các số hạng của tổng, trong chuyện màu cờ là $r$, $b$ và $y$. Loại nào không có mặt thì $k=0$ và chẳng làm thay đổi gì, vì $0!=1$.
 
-$$\frac{n!}{k_1!\;k_2!\cdots k_m!}$$
+*Vì sao đúng.* Trước hết cứ đếm như thể mọi thứ đều khác nhau: có $n!$ thứ tự. Mỗi dòng bị đếm một lần cho mỗi cách đổi chỗ những thứ giống nhau, tức là $k_1!\,k_2!\cdots k_m!$ lần, dòng nào cũng thế. Vì vậy được phép chia.
 
-hàng. Số này gọi là **hệ số đa thức**. Với BANANA thì nó là $\dfrac{6!}{1!\,3!\,2!} = 60$.
+## Sổ tay của Alice
 
-Làm thế được vì trong từ *nào* các dấu riêng cũng có từng ấy thứ tự. Với những tín hiệu sau khi giặt thì không được. Ở đó có cái đến hai lần, có cái chỉ đến một lần, nên phải xếp chúng thành từng đống trước đã, rồi mới được chia riêng trong từng đống.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Những thứ giống nhau | Ba lá A đổi chỗ, thuyền không hay biết | Từ có chữ lặp lại, dãy gạch có viên cùng màu |
+| Chọn chỗ cho từng chữ | Chọn chỗ cho A, rồi cho N, rồi cho B | Cách thứ hai, không cần chia |
+| Hộp có tên | Dưới tên mỗi thủy thủ là chữ cái của ca trực | Chia đội, phân ca, chia bài |
+| Hộp không tên | Ba cặp trong ngày chủ nhật | Chia thêm một lần cho số cách xếp các hộp cùng cỡ |
+| Lũy thừa của một tổng | Lấy từ mỗi ngoặc một chữ | Tìm một hệ số mà không phải khai triển hết |
 
-::: verse
-| B rồi A, N, rồi lại một A,
-| sáng hay chiều thì vẫn từng ấy chữ.
-| Vá đứng trước, hay là vá sau rốt,
-| người trên bờ nào có nhận ra đâu.
-|
-| A sáu cách, nhân với N hai cách,
-| mười hai lần tôi đọc, đúng cả mười hai.
-| Đỏ với trắng, một chậu thành một loại.
-| Chẳng ai bảo tôi. Giờ thì đã rồi.
+## Thử nghĩ xem
 
-*Nửa đầu do bà thuyền trưởng làm. Nửa sau viết bằng phấn, người ta tìm thấy trên thành chậu.*
+1. Từ các chữ cái của LEVEL ghép được bao nhiêu từ, nếu tính cả những từ không có nghĩa?
+2. Tám người xuống hai chiếc thuyền, mỗi thuyền bốn người. Có bao nhiêu cách, nếu hai thuyền là Anna và Banana? Có bao nhiêu cách chia thành hai nhóm bốn người, nếu các nhóm không có tên? Và nếu hai nhóm có năm người và ba người thì có gì thay đổi?
+3. Trong $(r+b+y)^4$, số nào đứng trước $r^2b^2$, và nó đếm những tín hiệu nào?
+
+::: {.answers}
+**Lời giải.** 1. Có hai chữ L, hai chữ E và một chữ V, nên có $\frac{5!}{2!\,2!\,1!}=\frac{120}4=30$ từ. 2. Khi thuyền có tên, có $\frac{8!}{4!\,4!}=70$ cách. Khi nhóm không có tên, mỗi cách chia bị đếm hai lần, nên còn 35 cách. Nhóm năm người và nhóm ba người khác nhau về số người nên không phải chia: $\frac{8!}{5!\,3!}=56$ cách. 3. Đó là $\frac{4!}{2!\,2!}=6$. Nó đếm những tín hiệu có hai lá đỏ và hai lá xanh: hai lá đỏ nằm ở chỗ 1 và 2, 1 và 3, 1 và 4, 2 và 3, 2 và 4, hoặc 3 và 4.
 :::
 
-## Thử tại nhà: tên bạn trên những mảnh giấy
+## Ghi chú lịch sử
 
-Viết tên bạn lên các mảnh giấy, mỗi mảnh một chữ cái. Có hai chữ nào giống nhau không? Hãy chấm một chấm nhỏ lên một chữ để phân biệt. Bây giờ xếp các mảnh giấy theo những thứ tự mới, rồi đọc to cho một người ngồi bên kia bàn, người ấy không nhìn thấy cái chấm. Đến lúc nào thì người ấy nói: "Cái này có rồi mà"?
+**Galileo giấu một phát hiện.** Năm 1610, Galileo thấy một điều mới lạ ở sao Thổ. Ông mô tả nó bằng một dãy 37 chữ cái đã bị đảo thứ tự: "smaismrmilmepoetaleumibunenugttauiras". Johannes Kepler tìm cách xếp lại dãy chữ. Ông ghép được một câu thơ tiếng Latin về hai người bạn đồng hành của sao Hỏa, và về sau tự nhận rằng mình đã ở rất xa ý nghĩa thật. Tháng mười một, Galileo cho lời giải: ông đã quan sát thấy hành tinh xa nhất có hình dạng gồm ba phần. Trong 37 chữ cái ấy có nhiều chữ giống nhau, nhưng số cách xếp vẫn lớn đến mức không ai thử hết được.
 
-Nếu trong tên bạn chữ nào cũng khác nhau thì hãy mượn một cái tên. Anna là một cái tên hợp lắm. Còn nếu xong rồi bạn định giặt thứ gì thì nhớ hỏi trước đã.
+*Nguồn: The Sidereal Messenger of Galileo Galilei and a part of the preface to Kepler's Dioptrics, bản dịch của E. S. Carlos, Project Gutenberg, sách số 46036.*
 
-::: {.play #shore-view}
-![](figs/play-still.svg)
+**Quy tắc trong sách Lilavati.** Trong sách "Lilavati", nhà toán học Ấn Độ Bhaskara hỏi có thể viết bao nhiêu số bằng các chữ số 2, 2, 1, 1. Quy tắc của ông: lấy số cách xếp như khi các chữ số khác nhau, rồi chia cho số cách xếp của những chữ số giống nhau. Tức là lấy 24 chia cho 2 rồi lại chia cho 2, được 6, và ông viết ra đủ sáu số. Với các chữ số 4, 8, 5, 5, 5, ông cũng làm như vậy và được 20. Những chồng của ANNA chính là những chồng của 2, 2, 1, 1.
 
-**Từ bờ nhìn thấy gì.** Trên dây treo cái tên ANNA. Một chữ A có miếng vá, và một chữ N có cúc. Bấm vào hai lá cờ thì chúng đổi chỗ cho nhau. Bên trái bạn nhìn chúng từ gần, còn bên phải là điều tháp đọc được. Trước hết hãy tìm mọi dây cờ mà nhìn từ xa thành ANNA. Sau đó Fendrisk hỏi trong sổ ông cần bao nhiêu từ. *Trên giấy: viết ANNA, chấm một chấm lên một chữ A và một chữ N, rồi tìm cả 24 thứ tự. Nếu bỏ hai cái chấm đi thì những thứ tự nào không còn phân biệt được?*
-:::
-
-## Câu đố
-
-1. Bác Edmund ở cửa tiệm cũng muốn có tên trên cột buồm: E, D, M, U, N, D. Nếu sáu lá cờ treo theo thứ tự nào cũng được thì từ trên bờ đọc được bao nhiêu từ?
-2. Trước khi giặt, Dallisk phơi bốn lá cờ đỏ và bốn lá cờ trắng thành một hàng. Hàng ấy có thể trông ra sao, tất cả bao nhiêu kiểu? Và sau khi giặt thì còn bao nhiêu kiểu?
-3. Đằng sau thuyền *Banana* có một chiếc thuyền từ rất xa tới, tên là *Mississippi*. Tên ấy có một chữ M, bốn chữ I, bốn chữ S và hai chữ P. Có bao nhiêu từ? Bạn có thể chia. Bạn cũng có thể xếp chỗ cho từng loại chữ một.
-
-::: answers
-**1.** 360. Chữ nào cũng chỉ có một, trừ chữ D có hai: 720 : 2. **2.** 70, vì (8 · 7 · 6 · 5) : (4 · 3 · 2 · 1) = 70. Đó là một đội bốn người trên tám chỗ. Sau khi giặt thì còn một. **3.** 34.650. Chữ M có 11 chỗ. Bốn chữ I ngồi vào bốn trong mười chỗ còn lại, 210 cách. Bốn chữ S ngồi vào bốn trong sáu chỗ còn lại, 15 cách. Hai chữ P nhận nốt phần còn thừa. 11 · 210 · 15 = 34.650.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Vải đỏ phai màu thì làm vải trắng thành hồng, chứ không đỏ bằng chính nó. Đặt hồng cạnh đỏ thì ai cũng phân biệt được. Nhưng cách ba ki-lô-mét, vào buổi chiều tối, trên một cột buồm ướt, thì chẳng ai dám đem chiếc thuyền ra mà cược.
-
-Và tàu thuyền thật không xưng tên bằng vỏ gối. Họ có mỗi chữ cái một lá cờ. Tín hiệu có chữ lặp lại cũng từng làm họ vướng, và chuyện ấy có một tấm thẻ trong truyện 2.1.
-
-## Trên bến tàu
-
-Tối ấy không có bát để rửa. Có người đã rửa hết rồi, và không ai chịu nói là ai.
-
-Oliver ngồi trên mép bến, buông thõng hai bàn tay đỏ. Chiếc thuyền vàng đi qua, trên đó có bốn người, và họ chèo khẽ hết mức.
-
-"Sáng nay anh đúng mà," Alice nói. "Cái chỗ sáu mươi ấy. Em thì phải nghĩ lâu hơn."
-
-"Sáng nay anh là người khác," Oliver nói.
-
-Fendrisk đã từ trên tháp xuống. Ông dừng lại ở đằng xa. Rồi ông đến gần hơn, gần hơn nữa, cho tới khi ông đứng ngay cạnh Oliver, chỗ mà người này nghe được người kia thở. Ông không biết làm gì với hai cánh tay. Thế là ông cũng buông thõng chúng xuống, và ông đứng đó.
-
-"Tôi từng báo tin có một nước mới," lát sau ông nói. "Lên cả báo đấy."
-
-Giáo sư Abel đưa cho Oliver chiếc khăn tay của mình. "Cháu cứ dùng cả cái," ông nói, "chỉ chừa góc kia ra. Thầy vẫn chưa biết cái nút thắt ấy để làm gì."
-
-Oliver xì mũi. "Ai sẽ nói với các thuyền trưởng ạ?" cậu hỏi. "Trưa mai họ đến cả."
-
-"Sáu người," ông thư ký nói từ trong bóng tối. "Ngồi một bàn. Mà tôi còn chưa biết xếp họ ngồi thế nào."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Câu đố 37 chữ cái**
-
-Năm 1610, Galileo nhìn thấy một điều mới trên trời, và ông chưa muốn nói đó là gì. Ông bèn gửi tới Praha một hàng chữ cái: *smaismrmilmepoetaleumibunenugttauiras*. Johannes Kepler ngồi vào giải và làm được một câu thơ tiếng Latinh dùng hết mọi chữ. Dịch ra thì đại ý là: "Chào đôi bạn đồng hành, những đứa con của Sao Hỏa", và ông nghĩ đến hai mặt trăng của Sao Hỏa. Rồi hoàng đế muốn biết lời giải, và Galileo nói ra: "Tôi đã quan sát thấy hành tinh xa nhất có hình ba phần." Đó là chuyện về Sao Thổ. Cả hai lần các chữ cái đều đúng. "Tôi đã ở rất xa ý nghĩa của những chữ ấy," Kepler viết.
-
-*Nguồn: bản tiếng Anh của E. S. Carlos dịch cuốn "Sứ giả các vì sao" của Galileo Galilei, kèm một phần lời tựa cuốn "Khúc xạ học" của Kepler, Project Gutenberg.*
-:::
-
-::: card
-**Lời của chính họ · "Nói mau cho ta biết, hỡi nhà toán học"**
-
-*Lilavati* là một cuốn sách số học Ấn Độ cổ của Bhaskara, và các câu đố trong đó nói chuyện với người đọc. Có câu hỏi: "Có bao nhiêu số gồm hai, hai, một và một? Và nói mau cho ta biết, hỡi nhà toán học, tổng của chúng". Quy tắc đứng ngay trước đó. Hãy đếm như thể mọi chữ số đều khác nhau, rồi chia cho số thứ tự của những chữ số giống nhau. Được 24, chia cho 4, và cuốn sách chép ra cả sáu số: 2211, 2121, 2112, 1212, 1221, 1122. Một câu đố khác kể về vị thần mười tay cầm mười vật khác nhau, từ sợi dây thừng đến cây cung. Có bao nhiêu cách cầm? Đáp số là 3.628.800.
-
-*Nguồn: Bhaskara, Lilavati, chương XIII, trong tập đại số, số học và đo lường dịch từ tiếng Phạn sang tiếng Anh của Henry Thomas Colebrooke, Internet Archive.*
-:::
-
-::: links
-**Truyện sau:** 2.5, *Bàn tròn bắt đầu từ đâu?*, ở đó sáu thuyền trưởng ai cũng muốn ngồi đầu bàn, và một chiếc khăn tay giúp được hai lần.
-
-**Quay lại:** 2.1, *Đỏ trên xanh khác xanh trên đỏ*, ở đó cả 120 tín hiệu vẫn còn khác nhau.
-
-**Bưu thiếp từ ga S11** (Biểu thức và phương trình): *"Oliver thân mến, bác nhân (a + b + c) với chính nó, tất cả bốn dấu ngoặc, và không dọn dẹp gì. Rồi bác đếm: a · a · b · c có mặt mười hai lần, lần nào cũng một thứ tự khác. Vì sao thì cháu biết rồi. Edmund & Sons, chi nhánh Hộp Đóng Kín."*
-
-**Trong Math3 Handbook:** D1, mục 2.4, định nghĩa `def:multinomial-coefficient`, định lý `thm:multinomial-count`, ví dụ `ex:sel-mississippi`, và chỗ dễ sai `pit:sel-divide-equal-classes`.
-:::
+*Nguồn: Bhaskara, Lilavati, chương 13, trong: Algebra, with Arithmetic and Mensuration, bản dịch của H. T. Colebrooke, London 1817, archive.org.*

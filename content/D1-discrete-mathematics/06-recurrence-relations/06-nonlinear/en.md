@@ -1,243 +1,193 @@
 ---
 title: The Rule That Runs Away
+form: 2
+quote: "I asked for a small catalogue. He asked me how wide my front door was."
+by: "The first customer to order the book of the paths"
 ---
 
-::: sofar
-**The story so far.** The stones for the path to the laundry lie in a hole, and the ground around the hole is full of front rooms. It will not hold one stone, and Edmund will not send his rabbits away. In the form of the town hall stands a good number, 3,524,578, and it is for stones. It is Friday, a quarter past three. The path must be ready tomorrow at noon, and Brennisk has just said that she has built longer ones over water.
+A catalogue needs a cover, and the paver began with the cover, because that was the easy part. He had decided never to count paths for City Hall again. From now on each customer was to find his path in a book, together with all the others, and point at it with his finger.
+
+The book was about square stones, one metre long, grey ones and blue ones. (The painter had been over the wall again.) On the cover one saw the paths with a single stone, and there are two of them. On each page the paths were to be twice as long as on the page before, so page 1 had paths with two stones, page 2 with four and page 3 with eight. The paver had ten pages in mind, since that is a round number.
+
+He had a rule for the work as well. Cut any path on a new page in the middle. Then each half is a path from the page before. For the front half one may take any of them, and for the back half any of them again. So if the last page had $a$ paths, the new one has $a\cdot a$. Let $a_n$ be the number of paths on page $n$, where the cover is page 0:
+
+$$a_{n+1}=a_n^2,\qquad a_0=2.$$
+
+![Figure 1. The cover, page 1, and one path from page 2. Its two halves both come from page 1.](figs/01-en.svg)
+
+That makes 2, 4, 16, 256. On page 3 the paver ran out of ink. Before he bought more, he wanted to know what was still to come.
+
+## Three tricks that fail
+
+Oliver guessed a power. With the powers of $r$ one always multiplies by the same number to get from one place to the next. But here one multiplies by 2, then by 4, then by 16, that is, each time by the number that one already has. With this beginning no $r$ can keep up.
+
+Then he wanted to mix. In the painter's cellar there was a bucket of orange, and with three colours the cover has 3 paths, page 1 has 9, and page 2 has 81. This row keeps the same rule. So he added the two rows place by place, as he had done since the painted stones, and got 5, 13 and 97. But the rule asks for the square, and $5^2$ is 25 and not 13. The square of a sum is more than the sum of the squares. Here $2\cdot2\cdot3=12$ are missing. Mixing had worked because the earlier numbers were only multiplied by fixed numbers and added.
+
+And there was no extra that one could have taken away.
+
+Alice did not look for a fourth trick. She counted something else. The paver counts paths, but a path has stones, and their number is 1 on the cover, then 2, 4, 8, 16. It only doubles, and so page $n$ has paths with $2^n$ stones. And with each stone one has two choices, so with $k$ stones there are $2^k$ paths. Put together, that is
+
+$$a_n=2^{2^n}.$$
+
+First work out $2^n$, which is the number of stones, and then 2 to that power.
+
+| Page | Stones in a path | Paths |
+|---:|---:|---:|
+| 0 | 1 | 2 |
+| 1 | 2 | 4 |
+| 2 | 4 | 16 |
+| 3 | 8 | 256 |
+| 4 | 16 | 65 536 |
+| 5 | 32 | 4 294 967 296 |
+
+The rule was the same as before, and only the name of its numbers had changed. If one squares $2^k$, one gets $2^k\cdot2^k=2^{2k}$. So squaring above means doubling below.
+
+![Figure 2. The cover and the first three pages, counted twice. Below, the stones double. Above, the paths are squared.](figs/02-en.svg)
+
+## The number on the wall
+
+The paver gave up drawing. If he could not show the paths, he could at least show how many they were, in chalk on the wall of his yard, with ten centimetres for each digit. The wall was twenty-five metres long, and that was plenty. The number for page 5 took up one metre.
+
+Oliver did the multiplying. For page 8 there were 78 digits, and for page 9 there were 155. The last multiplication took him two days, and he does not like to be asked about it. It gave a number of 309 digits. The paver wrote from Saturday noon until it got dark, with his back to the street and one step to the right after each third digit. When he looked up, he was standing in front of the painter's kitchen. The last 59 digits were on the house next door, straight across a window and the front door, and the painter had already begun to colour them in.
+
+![Figure 3. The numbers for the pages 8 to 11, in chalk, with ten centimetres for each digit. The wall ends after 25 metres.](figs/03-en.svg)
+
+::: {.verse}
+**The Guest from the Cover**
+
+| There sat a two upon a book,
+|     As quiet as a mouse.
+| It squared itself ten times, and look,
+|     It's on the painter's house.
+
+| It covers every window pane,
+|     And half the wall, and more.
+| Please do not let it square again.
+|     The baker lives next door.
 :::
 
-A beam that is thirty-two steps long does not go round corners. It took a hundred people to carry it through the town, and they were the same hundred who had stood in the queue on Saturday.
+## Two more new names
 
-"MIND THE LAMP," called Fendrisk, who walked in front. "MIND THE OTHER LAMP."
+The painter had a row of his own. He could not throw paint away, but he could stretch it. In his bucket there had been a litre of pure orange, and every evening he poured in a litre of water. He kept a book about it, in which he wrote the strength, that is, the litres of pure paint in one litre of the mixture. In the book he had found a rule. Divide the strength by one more than itself, and you have the strength of the next evening:
 
-At six the beam lay in the yard of the laundry. One end rested on the kerb of the lane, and the other end rested on the old doorstep. Between them it touched nothing at all. Under it was the grass, and under the grass somebody went from room to room and looked at the ceiling.
+$$x_{n+1}=\frac{x_n}{1+x_n},\qquad x_0=1.$$
 
-"That holds," said Brennisk. "Now it needs planks on top, or she'll slip. What do you take for a plank?"
+Nobody wanted to guess a power for this. Alice asked what was in the bucket. All the time there is one litre of paint in it. When it is spread over 3 litres, the strength is $\frac13$. So with the strength $x$ the bucket holds $\frac1x$ litres, and every evening there is one litre more:
 
-Edmund did not know. He had not sold a plank as long as he could remember. So he pulled out the lowest drawer of the shop, the one with the oldest bills, and right at the back he found one. "*To the Paving Branch,*" he read. "*Planks for eight bridges.*" He held it closer to the lamp. Somebody had made the eight into a seven, with other ink.
+$$\frac1{x_{n+1}}=\frac1{x_n}+1=\frac{1+x_n}{x_n}$$
 
-"There are seven bridges," said Oliver.
+Turn the first and the last fraction upside down, and there is the painter's rule. But the litres are easier to count.
 
-"Then somebody couldn't count," said Brennisk. She said it a little too quickly. She took the bill out of Edmund's hand, looked at the price on it and not at anything else, and put it into her oilskins. "Where's my saw?"
+| Evening | Strength | Litres in the bucket |
+|---:|---:|---:|
+| 0 | 1 | 1 |
+| 1 | $\frac12$ | 2 |
+| 2 | $\frac13$ | 3 |
+| 3 | $\frac14$ | 4 |
 
-## A rope folded once
+After $n$ evenings the strength is $\frac1{n+1}$. After thirty evenings it is $\frac1{31}$, and that was the colour in which the digits on his house were being filled in.
 
-Brennisk does not own a ruler. "Whoever measures is out by a finger," she said. "I've got a rope." She laid it along the first plank, which was as long as the whole beam. Then she folded the rope once, and where the fold was, she made a mark. "That's the middle. A rope can't get that wrong."
+![Figure 4. The bucket on four evenings. The paint stays one litre, and only the water grows.](figs/04-en.svg)
 
-She sawed at the mark, and under the cut she pushed a block of oak, so that both ends lay firm. Then she took one of the halves and folded the rope again.
+The paver had such a rule too. He had eight sample stones with numbers on their backs, and they had fallen down in disorder. If two rows are in order already, he can join them. Say that one row is 1, 3, 6, 8 and the other 2, 4, 5, 7. He compares the two front stones, 1 and 2, and lifts the smaller one, the 1. Now 3 and 2 are in front, so the 2 is next, and after it the 3. At the end each stone has been lifted once. To sort $n$ stones, he sorts one half, then the other, and then he joins them. Let $M(n)$ be the number of times that he lifts a stone. (The place stands in brackets here, and not below.) Then
 
-So that was the whole rule. Each plank stays whole, or it is cut in the middle. If it is cut, then each of the two halves stays whole or is cut in its own middle, and the one half does not ask the other. It stops at planks that are one step long, because a shoe has to fit on them.
+$$M(n)=2M\bigl(\tfrac n2\bigr)+n,\qquad M(1)=0.$$
 
-"Then it isn't short and long any more," said Alice. "How many are there *now*?"
+Here one goes from the half to the whole, and none of the old tricks fits. Now count for one single stone. It is lifted once when it comes into a row of two, once for a row of four and once for the row of eight. That makes three times, and it is the same for each stone. So eight stones need $8\cdot3=24$ lifts. In general a row of $n=2^k$ stones needs $k\cdot2^k$. (If $n$ is not a power of 2, the halves do not always come out even, and one has to look more closely.)
 
-Nobody had an answer, and that was the moment when the clerk of the town hall came round the corner of the house with his form. He looked at the beam, and then he took out his ruler and drew a line through 3,524,578. It had been in the form for six hours, and he had never run for any other number. "I liked that one too," he said. "Tomorrow at noon, please. There's room on the line for one more."
+![Figure 5. Eight stones are put in order. In each round every stone is lifted once, and there are three rounds. The last round joins the two rows 1, 3, 6, 8 and 2, 4, 5, 7.](figs/05-en.svg)
 
-They began with small beams. A beam of one step can only be one step. A beam of two steps can stay whole or be cut, and that makes 2. For a beam of four steps Oliver drew them in the sawdust.
+## One more
 
-![Figure 1. The rope is folded once, and there is the middle. A beam of four steps has five patterns.](figs/6-saw.svg)
+By now they all believed that there is always a new name. Then the stone cutter leaned over the wall. She had slabs of 1, 2, 4, 8 and 16 metres. In her shop a slab either stays whole, or it is cut in the middle, and then each half has the same choice again. Only a slab of one metre is not cut any more. How many ways are there for each slab?
 
-"Five," said Oliver.
+If the half has $b$ ways, then the two halves together have $b\cdot b$. In addition there is the slab that nobody has cut:
 
-"One, two, five," said Edmund. He put his hand into his pocket and took it out again, and on his palm lay one, two and five of the small coins of the town. His face became quite bright. "But I *know* that one! And next comes ten. Then twenty, and then fifty. I've known it since I was a boy. And there I was, afraid of it!"
+$$b_{n+1}=b_n^2+1,\qquad b_0=1.$$
 
-Think about it for a moment before you go on. A beam of eight steps stays whole, or it falls into two beams of four steps. How many patterns does it have?
+That is 1, 2, 5, 26, 677. There is only a 1 more than in the paver's rule. They counted stones, but one slab may give few stones or many. They turned the numbers upside down. They looked for powers of 2, and 5 is not one. That does not prove that there is no new name. But Alice tried until the evening, and she found none. At last the paver said what a tradesman does not like to say. He did not know any trick for this one. Professor Abel nodded. He did not know one either.
 
-"Not ten," said Oliver. "Ten would be five and five. But I can take any of the five on the left, and with *each* of them any of the five on the right." He drew a square in the sawdust with five rows and five columns, and in each field there was room for one beam. "That's twenty-five. And the one that isn't cut at all!"
+But one can put a fence on each side of these numbers. The upper fence is the page with the same number. The claim is that $b_n+1$ is at most $a_n$. On the cover this is right, for $1+1=2$. And if it is right on one page, it is right on the next:
 
-![Figure 2. Five on the left, five on the right, and one that nobody has sawn.](figs/6-square.svg)
+$$\begin{aligned}b_{n+1}+1&=b_n^2+2\\&\le b_n^2+2b_n+1\\&=(b_n+1)^2\\&\le a_n^2=a_{n+1}\end{aligned}$$
 
-"Twenty-six," said Edmund. He looked at his coins as if one of them had said it.
+In the second line the 2 was exchanged for $2b_n+1$, which is at least 3. In the last line the claim for page $n$ was used.
 
-## Four tricks and a saw
+The lower fence is the page before. The number $b_1$ is 2, as on the cover, and from there each number is more than the square of the last one. So $b_n$ is always at least $a_{n-1}$.
 
-Now the rule had a name in the sawdust. If a beam has $b$ patterns, then a beam that is twice as long has
+| $n$ | Page $n-1$ | Ways for the slab, $b_n$ | Page $n$ |
+|---:|---:|---:|---:|
+| 1 | 2 | 2 | 4 |
+| 2 | 4 | 5 | 16 |
+| 3 | 16 | 26 | 256 |
+| 4 | 256 | 677 | 65 536 |
+| 5 | 65 536 | 458 330 | 4 294 967 296 |
 
-$$b \cdot b + 1.$$
+This gives only the rough size, for the fences stand far apart. Since page $n$ is the square of page $n-1$, one learns that $b_n$ has at least half as many digits as page $n$, and at most as many.
 
-"Good," said Edmund, and he sat down on an upturned basket. He was no longer worried. On Saturday he had believed that there are a handful of patterns, but since then he had seen a whole week. "And now the trick, please. Each of them had one."
+![Figure 6. The five ways for a slab of four metres: whole, or in halves, and each half has two ways.](figs/06-en.svg)
 
-Oliver was looking forward to it. He tried Monday first. On Monday each number was the last one times something, and one only had to guess what. So he divided each number by the one before it.
+If one needs the number itself, one climbs, and five steps lead to 458 330. The paver wiped the wall, his own part of it, and in the place of the number he wrote for his customers: *Paths of all kinds. We count while you wait.*
 
-| from | to | times |
-| --- | --- | --- |
-| 1 | 2 | 2 |
-| 2 | 5 | 2.5 |
-| 5 | 26 | 5.2 |
-| 26 | 677 | 26.04 |
+## The road so far
 
-"It doesn't stay the same," he said. "It isn't even trying to! It's always as large as the number itself. Whatever I guess, two turns later it's past me."
+![Figure 7. From a cover with two paths to a rule without a trick.](figs/07-en.svg)
 
-Then he tried Tuesday, and put an $n$ in front. He tried Wednesday, and added the doorstep to every number: 2, 3, 6, 27. It was no doubling, and it was nothing else either. Last he tried to mix. "But it's times itself now," he said. "If I double a number, the next one is nearly four times as large, and not twice. So nothing can be mixed here."
+::: {.verse}
+**Another Name**
 
-"But it's only that silly one," said Alice. "Look what happens if you leave it out." She wrote a row that starts with 2, and each number is the last one times itself.
+| A rule may square, a rule may split,
+|     And mixing fails you then.
+| Look for another name for it,
+|     And start to count again.
 
-$$2, \quad 4, \quad 16, \quad 256, \quad 65{,}536$$
+| The stones of every path will double,
+|     The litres grow by one,
+| And for one stone it is no trouble
+|     To count what has been done.
 
-"Those are all twos," she said. "One two, two of them, four of them, eight, sixteen. How *many* twos there are, that just doubles. That's Monday again! You only have to count the twos and not the number."
-
-"Then we'll do that!" said Edmund.
-
-"We can't. There's the one more. Four and one is five, and how many twos are there in five?"
-
-It was quiet in the yard, except for the saw. Brennisk had not stopped. Edmund held the lamp for her, and each time that she folded the rope she asked him the same question, and he had to say *cut* or *leave it*. They had started with a cut and gone on from the lane. Cut. Leave it. Cut. Leave it.
-
-"Professor," said Edmund at last. "Which trick is it?"
-
-Professor Abel had brought a chair with him, and he sat under the hedge in his coat. "I don't know one," he said.
-
-Edmund let the lamp sink. He had never heard this from him.
-
-"Most rules don't have one," said the professor. "One hears more about the others, because one can show them to people. Oliver has done it quite right. He tried each thing that he knows, and he saw *why* it doesn't fit. More than that nobody can do in an evening."
-
-"So we haven't got a number," said Edmund.
-
-"Haven't we?" said Alice. She counted something on her fingers. "The two clerks added thirty lines, because there was a line for each step. But here each line is *twice* as long. One, two, four, eight, sixteen, thirty-two. That's only five lines! Why do we need a trick? We can simply do it."
-
-Edmund looked at her. "Is that allowed?"
-
-"It always was," said the professor.
-
-$$
-\begin{aligned}
-2 \text{ steps:} \quad & 1 \cdot 1 + 1 = 2 \\
-4 \text{ steps:} \quad & 2 \cdot 2 + 1 = 5 \\
-8 \text{ steps:} \quad & 5 \cdot 5 + 1 = 26 \\
-16 \text{ steps:} \quad & 26 \cdot 26 + 1 = 677 \\
-32 \text{ steps:} \quad & 677 \cdot 677 + 1 = 458{,}330
-\end{aligned}
-$$
-
-The last line was the only one that needed a pencil. Alice did it on the back of the sandpaper, and Oliver did it on the front, and this time they both got the same. "And for sixty-four steps?" asked Edmund.
-
-"One line more," said Oliver. He worked it out at once. "210,066,388,901."
-
-Edmund put the coins back into his pocket one by one. "It runs away," he said. "But it doesn't mind if you walk behind it."
-
-## Five minutes to twelve
-
-On Saturday the walk was ready. It lay a hand above the grass, straight and clean and smelling of the saw, and a hundred people stood along the fence and were satisfied. Edmund was the only one who stood on the other side, at the doorstep, and there he saw it for the first time as one sees it from a basket.
-
-It was brown. All of it was brown. A long plank is brown, and a short plank is brown, and between them is a cut that is as thin as a hair.
-
-"She finds her house by the pattern," he said. "She sees two steps of ground. She won't see *anything*." It was five minutes to twelve. "Paint," he said. "Has anybody got paint?"
-
-But the basket was already coming up the lane. This time there were tablecloths in it, and it was higher than ever. In front of the walk it stopped.
-
-"That's wood," said Lommisk behind the basket. She did not sound pleased. She put one foot on it, and then the other foot.
-
-*Domm*, said the plank.
-
-It was a long one, eight steps from one block to the next, and it lay free between them. She went on. After eight steps came a plank of four, and it said the same thing, only higher. Then came one of two. Then two short ones, *ting* and *ting*, like a spoon on a cup. And then sixteen steps of the deepest voice in the whole yard, until her foot met the hollow in the old doorstep.
-
-Nobody spoke. Lommisk turned round with her basket and went back to the lane. She walked over it a second time, and halfway along something under the ground joined in with its hind feet.
-
-"I've never *heard* where I live," she said.
-
-![Figure 3. Saturday, five minutes to twelve. She cannot see the pattern, and she does not have to.](figs/6-walk.svg)
-
-"Each one has its own tune," said Oliver. "All 458,330 of them! You don't have to look at the ground any more."
-
-"I'll hear it over the sheets," said Lommisk. "I'd hear it with *two* baskets."
-
-Euclid walked over it too, from the lane to the door, and there was not a sound. He looked very pleased with his tune.
-
-The clerk of the town hall wrote 458,330 on the last free piece of the line. "And when are they used up?" he asked. "I have to put in a date."
-
-If Edmund lays one a day, that is a little over 1,254 years. The clerk wrote it down. Then he held out the pen, and as it struck twelve from the town hall, Edmund signed.
-
-::: verse
-| Eight from the lane, and low.
-| Four, and the hedge goes by.
-| Two, and now I'm slow.
-| One, and one, and high.
-| Sixteen more, and then I know:
-| the door, the step, and I.
-
-*Lommisk sings it behind the basket. Add up the numbers, and you have the whole way.*
+| And if no other name is found,
+|     Then climb, and hold on tight.
+| Two fences can be put around
+|     A number out of sight.
 :::
 
-She has never gone to the wrong house again. That is, on Sundays she does. She goes without a basket then, and quite on purpose, because they lay a plate for her there. She still says that the soup is very good.
+Professor Abel had one more row in his pocket. It began with 1, 2, 4, 8, 16. Oliver knew at once how it went on, and the paver knew it, and the painter called it out over the wall. The professor asked for a round plate and some thread. What if five numbers are not enough to know a rule?
 
 ## The mathematical secret
 
-A rule in which a term is multiplied by itself is **nonlinear**. On Monday one could add two sequences, or multiply one by a number, and the rule still held. Here it does not, and so no mixture helps. There is no method that solves every nonlinear rule. But there are three things that are worth a try.
+> A rule is **not linear** if the earlier numbers are not only multiplied by fixed numbers and added, but squared, for example. Then a mixture of two answers is in general no answer, and there is no method that always helps. Sometimes a **new name** (a substitution) helps, so that the new numbers obey an easy rule.
+>
+> $$\begin{aligned}a_{n+1}&=a_n^2,&a_0&=2:&a_n&=2^{2^n}\\x_{n+1}&=\frac{x_n}{1+x_n},&x_0&=1:&x_n&=\frac1{n+1}\\M(n)&=2M\bigl(\tfrac n2\bigr)+n,&M(1)&=0:&M(2^k)&=k\cdot2^k\end{aligned}$$
 
-**Change the sequence.** For $a_{n+1} = a_n^2$ with $a_0 = 2$ one counts the twos, as Alice did. If $a_n = 2^{e_n}$, then $e_{n+1} = 2e_n$ and $e_0 = 1$. That is Monday's rule, and so
+In the first line the new name is the exponent, in the second it is $\frac1{x_n}$, and in the third it is the work for one stone, $M(n):n$. The first doubles, and the two others grow by 1.
 
-$$a_n = 2^{2^n}.$$
+## Alice's notebook
 
-For the rule $a_{n+1} = \frac{a_n}{1 + a_n}$ with $a_0 = 1$ one turns the fractions upside down. Then $\frac{1}{a_{n+1}} = \frac{1}{a_n} + 1$, and so $a_n = \frac{1}{n+1}$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Squares are doublings of the exponent | Paths above, stones below | To tame a rule that squares |
+| Upside down | One litre of paint, more and more water | To tame $\frac x{1+x}$ |
+| Per stone | Each stone is lifted once in each round | To tame a rule with halves |
+| No mixing | $5^2$ is 25 and not 13 | To know when the old tricks end |
+| Two fences | The slab between two pages | To know the size without a formula |
 
-**Change what you count.** Brennisk's rule goes from a beam to one of twice the length. So one counts the foldings and not the steps. With $k$ foldings the beam has $2^k$ steps, and
+## Think about it
 
-$$b_k = b_{k-1}^2 + 1, \qquad b_0 = 1.$$
+1. Another book has a cover with 2 paths, and each new page has the cube of the last number, $a_{n+1}=a_n^3$. What is $a_n$?
+2. The painter pours in two litres of water each evening instead of one. What is the rule for the strength now, and what is the strength after $n$ evenings?
+3. The row 1, 3, 15, 255 has the rule $c_{n+1}=c_n^2+2c_n$. Find a new name for its numbers. A hint: look at the numbers on the pages.
 
-It works in the same way when a computer sorts a list of $n$ things by sorting each half and then merging the two. That needs $M(n) = 2M(n/2) + n$ steps with $M(1) = 0$. If $n = 2^k$, it is a linear rule in $k$, and the answer is $n \cdot k$.
-
-**Put it between two others.** The *one more* spoils the formula, but one still knows how fast the numbers grow. For all $k \ge 1$
-
-$$2^{2^{k-1}} \le b_k < 2^{2^k}.$$
-
-And one thing is worth nothing at all, and that is to look at the first terms and believe them. 1, 2, 5 goes on with 10 in Edmund's pocket and with 26 on Brennisk's beam. A formula that fits the first terms is only a guess until somebody proves it.
-
-::: {.play #middle-saw}
-![](figs/play-still.svg)
-
-**Saw in the middle.** Tap on a plank, and it is cut in its middle. Then walk over the beam and listen. How many different patterns can you find for a beam of four steps, and how many for eight? *On paper: fold a strip of paper once, open it again, and then fold one half or both or none. Draw all patterns for eight steps in which the left half stays whole.*
+::: {.answers}
+**Answers.** 1. The exponent is multiplied by 3 each time, because $(2^k)^3=2^{3k}$. So $a_n=2^{3^n}$, which is 2, 8, 512 and 134 217 728. 2. With the strength $x$ the bucket holds $\frac1x$ litres, and in the evening $\frac1x+2$. So the rule is $x_{n+1}=\frac{x_n}{1+2x_n}$, and after $n$ evenings the strength is $\frac1{2n+1}$. 3. Take $d_n=c_n+1$. Then $d_{n+1}=c_n^2+2c_n+1=(c_n+1)^2=d_n^2$, and $d_0=2$. That is the catalogue, and so $c_n=2^{2^n}-1$. Here an added piece could be hidden in a square. In the rule of the slab, $b^2+1$, this does not work.
 :::
 
-## Puzzles
+## History notes
 
-1. Solve two rules by a change of the sequence. First $a_{n+1} = a_n^3$ with $a_0 = 2$. Then $a_{n+1} = \frac{a_n}{1 + 2a_n}$ with $a_0 = 1$.
-2. Brennisk wants only planks of one step. For a beam of $n$ steps she needs one cut, and then the same again for each half, so $M(n) = 2M(n/2) + 1$ with $M(1) = 0$. How many cuts are needed for 32 steps, and how many for $n$ steps, if $n$ is a power of two? Can you see it without any rule?
-3. Around a round yard stand posts, and from each post a washing line runs to each other post. Never do three lines meet in one point. With 1, 2, 3, 4, 5 posts the lines cut the yard into 1, 2, 4, 8, 16 pieces. How many are there with six posts? Draw it before you answer.
-
-::: answers
-**1.** Count the twos. They become three times as many each time, so $a_n = 2^{3^n}$. For the second rule turn the fractions upside down: $\frac{1}{a_{n+1}} = \frac{1}{a_n} + 2$, so $a_n = \frac{1}{2n+1}$. **2.** 31 cuts, and in general $n - 1$. Each cut makes one plank into two, so there is one plank more each time, and from 1 to $n$ planks it takes $n - 1$ cuts, in whatever order. **3.** 31, and not 32. One starts with one piece. Each line gives one more, and each crossing gives one more. With six posts there are 15 lines and 15 crossings. So it is $1 + \binom{n}{2} + \binom{n}{4}$, and that agrees with the doubling only up to five.
-:::
-
-## Where the story is not quite true
-
-A wooden plank that lies free between two blocks does sound lower when it is longer. But it goes much faster than on a harp. Half the length gives four times the frequency, and that is two octaves. Between Lommisk's plank of one step and her plank of sixteen there would be eight octaves, more than on a piano. The long ones would not hum. They would swing. The play uses kinder notes.
-
-And nobody finds a beam of thirty-two steps in one piece. Brennisk says that she never said where she got it.
-
-## On the landing
-
-When the hundred people had gone home, the children sat on the old doorstep. The beam ended right at their feet. All week they had looked at the ground. Now Alice looked up. Over the yard hung a washing line. It was fastened to a hook over the door, and it ran out across the grass, over the hedge and over the lane, and on between the chimneys. She looked for the other end.
-
-"Don't," said Lommisk. "I've never got there either."
-
-She took the last tablecloth out of the basket, and for the first time one could see her face. It was friendly, and it was looking at the pencil on Oliver's hands.
-
-"You're the ones with the numbers," she said. "Come on Monday. There's something on my line that isn't laundry."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · Stones that sing**
-
-In the Lake District in the north of England there are stones that ring like bells when one strikes them. In 1785 Peter Crosthwaite, who founded the first public museum there, collected some from the River Greta. About forty years later Joseph Richardson began to build a whole instrument out of such stones. It took him thirteen years. He toured with it and his sons, and they played for Queen Victoria. The writer John Ruskin saw musical stones in 1830, when he was eleven, and he wrote: "A kind of a sort of a stoney piano!" An instrument made by the Till family is now in the Metropolitan Museum in New York.
-
-*Source: University of Leeds, Ruskin Rocks, "History of Musical Stones".*
-:::
-
-::: card
-**Whose theorem is it? · A formula after all**
-
-In 1973 Alfred Aho and Neil Sloane of Bell Laboratories wrote about rules like *times itself and one more*. They showed that Brennisk's numbers do have a formula. There is a number $c = 1.502837\ldots$, and $b_k$ is the whole number part of $c$ to the power $2^k$. For four foldings one gets 677.00074. So is there a trick after all? The two authors say it themselves: one can work out $c$ only if one knows the numbers already. So the formula tells how fast they grow, but it does not save a single multiplication. The same numbers count certain trees in computer science.
+**The formula that needs its own answer.** The row 1, 2, 5, 26, 677 has something like a formula after all. In 1973 Alfred Aho and Neil Sloane of Bell Laboratories showed that there is a number $k$, about $1{.}502837$, for which $b_n$ is always the whole part of $k^{2^n}$. But they added how one gets the digits of $k$: the only way that they knew was to calculate the numbers of the row. So one has to climb first, and then one can jump.
 
 *Source: A. V. Aho and N. J. A. Sloane, "Some Doubly Exponential Sequences", The Fibonacci Quarterly 11 (1973).*
-:::
 
-::: links
-**Next tale:** 7.1, *One Number on Each Peg*, in which a washing line has no end, and a whole list of numbers is taken down in one piece.
+**A quarter of an hour.** The exponent as a new name for a number is called its logarithm. One has to say of which number the powers are taken. In this tale it was 2, and for Briggs it was 10. John Napier published a table of logarithms in 1614. In the next summer Henry Briggs travelled for days from London to Edinburgh to see him. When they stood face to face, it is told, they admired each other for almost a quarter of an hour before one of them spoke. Afterwards Briggs calculated for years. His book of 1624 has the logarithms of 30 000 numbers with 14 digits behind the point.
 
-**Look back:** 6.1, *The Last Stone Is One or Two*, where Edmund thought that there were a handful. And 6.2, *Guess a Power*, for the trick that does not work here, and why it worked there.
-
-**A postcard from the station N10** (Dynamical Systems): *"Dear Oliver, we also have a rule that takes a number times itself. Some numbers run away from it, and some stay for ever. We have painted the border. It is taking longer than we thought. Edmund & Sons, Branch for Runaways."*
-
-**In the Math3 Handbook:** D1, Section 6.6, the examples `ex:rec-squaring`, `ex:rec-reciprocal` and `ex:rec-merge`, and the warning `pit:rec-guess` with the posts around the yard. The first two puzzles are from `chk:rec-nonlinear`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Henry Briggs", MacTutor History of Mathematics.*
