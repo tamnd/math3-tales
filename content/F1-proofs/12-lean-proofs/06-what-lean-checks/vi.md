@@ -2,7 +2,7 @@
 title: Điều người thư ký không thể biết
 form: 2
 quote: "Chúng tôi xây đúng y như bản vẽ. Có điều đó là bản vẽ của nhà bên cạnh."
-by: "Một người thợ xây ở Vương quốc Tại Sao"
+by: "Một người thợ xây ở Vương quốc Vì Sao"
 ---
 
 Then cửa thứ hai không có ổ khóa, cũng chẳng có lỗ khóa. Bên cạnh then treo một tấm bảng nhỏ, trên bảng có một dòng để trống, và dưới dòng ấy ghi: *Tôi đã đọc khẳng định này, và đây đúng là điều chúng tôi muốn nói.*

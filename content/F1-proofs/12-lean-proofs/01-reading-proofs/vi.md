@@ -2,10 +2,10 @@
 title: Cách đọc lời giải của người lạ
 form: 2
 quote: "Thời gian đọc: nửa phút, hoặc một buổi sáng."
-by: "Tấm bìa treo cạnh cánh cổng cuối cùng của Vương quốc Tại Sao"
+by: "Tấm bìa treo cạnh cánh cổng cuối cùng của Vương quốc Vì Sao"
 ---
 
-Cánh cổng cuối cùng của Vương quốc Tại Sao không có tay nắm, không có lỗ khóa, cũng không có chuông. Oliver tìm mỗi thứ hai lần, vì cậu không tin có ai lại xây một cánh cổng rồi quên mất phải mở ra bằng cách nào. Cổng làm bằng gỗ sồi đen, cao bằng một ngôi nhà, và đang đóng. Con đường chạy tới chân cổng thì dừng, như một câu văn đánh rơi mất chữ cuối.
+Cánh cổng cuối cùng của Vương quốc Vì Sao không có tay nắm, không có lỗ khóa, cũng không có chuông. Oliver tìm mỗi thứ hai lần, vì cậu không tin có ai lại xây một cánh cổng rồi quên mất phải mở ra bằng cách nào. Cổng làm bằng gỗ sồi đen, cao bằng một ngôi nhà, và đang đóng. Con đường chạy tới chân cổng thì dừng, như một câu văn đánh rơi mất chữ cuối.
 
 Nhưng trên cổng có chữ. Từ trên xuống dưới, ai đó đã viết kín mười dòng phấn, dòng nào cũng đánh số. Một chiếc thang mười bậc dựa vào mặt gỗ, mỗi bậc ngang với một dòng, để người đọc bắt đầu từ trên cùng rồi vừa đọc vừa leo xuống.
 
