@@ -194,7 +194,7 @@ How to read the signs: the braces mean an event, so $\{T_r\le n\}$ is everything
 3. A count has the mean 4 and the variance 4. Oliver says it must be $\operatorname{Poisson}(4)$. Look at $\operatorname{NegBin}(2,\frac12)$ and answer him.
 
 ::: {.answers}
-**Answers.** 1. $\operatorname{Hyp}(52,13,5)$, $\operatorname{Geom}(\frac12)$ and $\operatorname{Bin}(20,\frac12)$. 2. More than five tosses are needed if the first five have at most one head. Of the 32 strips one has no head and five have one, so the chance is $\frac6{32}=\frac3{16}$. 3. For $\operatorname{NegBin}(2,\frac12)$ the mean is $2:\frac12=4$ and the variance is $2\cdot\frac12:\frac14=4$ as well. So these two numbers do not settle it. The smallest value helps: the second success never comes before trial 2, while a Poisson count can be 0.
+**Answers.** 1. $\operatorname{Hyp}(52,13,5)$, $\operatorname{Geom}(\frac12)$ and $\operatorname{Bin}(20,\frac12)$. 2. More than five tosses are needed if the first five have at most one head. Of the 32 strips one has no head and five have one, so the chance is $\frac6{32}=\frac3{16}$. 3. For $\operatorname{NegBin}(2,\frac12)$ we have $\frac1p=2$, so the mean is $2\cdot2=4$ and the variance is $2\cdot\frac12\cdot4=4$ as well. So these two numbers do not settle it. The smallest value helps: the second success never comes before trial 2, while a Poisson count can be 0.
 :::
 
 ## History notes

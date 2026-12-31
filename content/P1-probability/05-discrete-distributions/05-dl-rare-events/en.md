@@ -82,9 +82,9 @@ The upper one is the invention. Oliver had taken care that no star came too clos
 
 At the end of the month there was talk on the market. Bridge Street had been king three times in 30 mornings! For a street the mean is only $0.6$. Somebody had seen a man from Bridge Street near the urn, with a parcel.
 
-We calculate. For one street that was chosen before the month began, three crowns or more have the chance $0.022$, and this happens in one month of 46. That is odd. But nobody had chosen Bridge Street before the month began. It was talked about because it had three crowns, and any other street would have been talked about in the same way.
+We calculate. For one street that was chosen before the month began, three crowns or more have the chance $0.0217$, and this happens in one month of 46. That is odd. But nobody had chosen Bridge Street before the month began. It was talked about because it had three crowns, and any other street would have been talked about in the same way.
 
-There are 50 streets. The mean number of streets with three crowns or more is $50\cdot0.022\approx1.1$ in each month. And the chance that there is at least one such street somewhere in the town is 0.72. (The streets share the same 30 crowns and are not independent. So we may not simply multiply here, and this last number needs a longer count.) In most months some street has its three crowns, and in most months there will be a man with a parcel.
+There are 50 streets. The mean number of streets with three crowns or more is $50\cdot0.0217\approx1.1$ in each month. And the chance that there is at least one such street somewhere in the town is 0.72. (The streets share the same 30 crowns and are not independent. So we may not simply multiply here, and this last number needs a longer count.) In most months some street has its three crowns, and in most months there will be a man with a parcel.
 
 ![Figure 5. One month and 50 streets. Each square is a street with the crowns it had.](figs/05-en.svg)
 
@@ -111,7 +111,7 @@ They wrote to the child: "Dear Sir, in a well stirred cake six or seven pieces o
 
 | Three crowns for one street! How the market did talk!
 |     It must be the parcel, it must be a sign.
-| But there's always some street where three crowns come to walk
+| But there's mostly some street where three crowns come to walk
 |     When you search all the fifty, and stand them in line.
 |
 | So name it beforehand, the street that you mean,

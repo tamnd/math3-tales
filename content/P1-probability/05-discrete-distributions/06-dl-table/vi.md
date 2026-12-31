@@ -190,7 +190,7 @@ Cách đọc các ký hiệu: dấu ngoặc nhọn chỉ một biến cố, vậ
 3. Một con số có trung bình 4 và phương sai 4. Oliver bảo đó chắc chắn là $\operatorname{Poisson}(4)$. Hãy xem $\operatorname{NegBin}(2,\frac12)$ rồi trả lời cậu.
 
 ::: {.answers}
-**Lời giải.** 1. $\operatorname{Hyp}(52,13,5)$, $\operatorname{Geom}(\frac12)$ và $\operatorname{Bin}(20,\frac12)$. 2. Phải tung hơn năm lần nếu năm lần đầu có nhiều nhất một mặt ngửa. Trong 32 dải có một dải không có mặt ngửa nào và năm dải có một mặt ngửa, nên xác suất là $\frac6{32}=\frac3{16}$. 3. Với $\operatorname{NegBin}(2,\frac12)$, trung bình là $2:\frac12=4$ và phương sai là $2\cdot\frac12:\frac14=4$. Vậy hai con số ấy chưa đủ để quyết định. Giá trị nhỏ nhất thì giúp được: lần thành công thứ hai không bao giờ đến trước phép thử thứ 2, còn một con số có phân phối Poisson thì có thể bằng 0.
+**Lời giải.** 1. $\operatorname{Hyp}(52,13,5)$, $\operatorname{Geom}(\frac12)$ và $\operatorname{Bin}(20,\frac12)$. 2. Phải tung hơn năm lần nếu năm lần đầu có nhiều nhất một mặt ngửa. Trong 32 dải có một dải không có mặt ngửa nào và năm dải có một mặt ngửa, nên xác suất là $\frac6{32}=\frac3{16}$. 3. Với $\operatorname{NegBin}(2,\frac12)$, ta có $\frac1p=2$, nên trung bình là $2\cdot2=4$ và phương sai là $2\cdot\frac12\cdot4=4$. Vậy hai con số ấy chưa đủ để quyết định. Giá trị nhỏ nhất thì giúp được: lần thành công thứ hai không bao giờ đến trước phép thử thứ 2, còn một con số có phân phối Poisson thì có thể bằng 0.
 :::
 
 ## Ghi chú lịch sử

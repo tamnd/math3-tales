@@ -77,9 +77,9 @@ Một đêm như thế trông ra sao? Buổi chiều Oliver đã vẽ thử mộ
 
 Cuối tháng, ngoài chợ có lời bàn tán. Trong 30 buổi sáng, phố Cầu được làm vua những ba lần! Mà trung bình mỗi phố chỉ có $0{,}6$ lần. Có người còn trông thấy một ông phố Cầu ở gần chiếc bình, tay ôm một cái gói.
 
-Ta hãy tính. Với một phố được chọn từ trước khi tháng bắt đầu, xác suất có từ ba vương miện trở lên là $0{,}022$, tức là khoảng 46 tháng mới có một tháng. Vậy là lạ. Nhưng trước khi tháng bắt đầu có ai chọn phố Cầu đâu. Người ta bàn tán về phố ấy vì phố ấy có ba vương miện, và phố nào khác được ba lần thì cũng bị bàn tán y như vậy.
+Ta hãy tính. Với một phố được chọn từ trước khi tháng bắt đầu, xác suất có từ ba vương miện trở lên là $0{,}0217$, tức là khoảng 46 tháng mới có một tháng. Vậy là lạ. Nhưng trước khi tháng bắt đầu có ai chọn phố Cầu đâu. Người ta bàn tán về phố ấy vì phố ấy có ba vương miện, và phố nào khác được ba lần thì cũng bị bàn tán y như vậy.
 
-Có tất cả 50 phố. Mỗi tháng, trung bình có $50\cdot0{,}022\approx1{,}1$ phố được từ ba vương miện trở lên. Còn xác suất để ở đâu đó trong thị trấn có ít nhất một phố như thế là 0,72. (Các phố chia nhau cùng 30 vương miện nên không độc lập. Vì vậy ở đây không được cứ thế mà nhân, và con số cuối này cần một phép đếm dài hơn.) Phần lớn các tháng đều có một phố nào đó được ba lần, và phần lớn các tháng sẽ có một ông ôm cái gói.
+Có tất cả 50 phố. Mỗi tháng, trung bình có $50\cdot0{,}0217\approx1{,}1$ phố được từ ba vương miện trở lên. Còn xác suất để ở đâu đó trong thị trấn có ít nhất một phố như thế là 0,72. (Các phố chia nhau cùng 30 vương miện nên không độc lập. Vì vậy ở đây không được cứ thế mà nhân, và con số cuối này cần một phép đếm dài hơn.) Phần lớn các tháng đều có một phố nào đó được ba lần, và phần lớn các tháng sẽ có một ông ôm cái gói.
 
 ![Hình 5. Một tháng và 50 phố. Mỗi ô vuông là một phố, với những vương miện phố ấy được nhận.](figs/05-vi.svg)
 
@@ -107,7 +107,7 @@ Hai bạn viết cho cậu bé: "Thưa quý ông, trong một chiếc bánh khu�
 | Ba lần một phố làm vua,
 | Cả làng xúm lại như mùa hội xuân.
 | Năm mươi phố, tháng xoay vần,
-| Tháng nào chẳng có phố gần phố xa.
+| Thường thì cũng có phố gần phố xa.
 | Muốn hay thì hãy nói ra
 | Tên con phố trước, rồi ta đếm dần.
 :::

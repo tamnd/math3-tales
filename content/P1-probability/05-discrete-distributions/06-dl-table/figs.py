@@ -20,7 +20,7 @@ TEXT = {
         names=['Bernoulli', 'nhị thức', 'hình học', 'nhị thức âm', 'siêu bội', 'Poisson'], mornings='buổi sáng',
         strip=['4 vương miện trong 30 buổi sáng', 'vương miện đầu tiên: sáng thứ 7', 'vương miện thứ ba: sáng thứ 19'],
         ask=['Cái gì đã định trước?', 'Các phép thử có', 'để yên cho nhau?', 'Ta có biết các', 'phép thử không?'],
-        way=['số phép thử', 'số lần thành công', 'có', 'không', 'cả nắm một lúc', 'chỉ biết trung bình'], none='không có thẻ', one='n = 1: Bernoulli',
+        way=['số phép thử', 'số lần thành công', 'có', 'không', 'một nắm', 'chỉ biết trung bình'], none='không có thẻ', one='n = 1: Bernoulli',
         upper='3 mặt sáu trong mười lần gieo', lower='mặt sáu thứ ba đến ở lần gieo thứ 8',
         doors=['n = 1', 'r = 1', 'bình lớn', 'xác suất nhỏ', 'đếm và đợi'], thirty='30 buổi sáng', streets='số phố khác nhau', chance='xác suất',
         road=[('Ba chồng thư', 'xếp theo chữ trong thư'), ('Sáu tấm thẻ', 'và sáu câu hỏi'), ('Ba câu hỏi', 'định trước, độc lập, biết'),
