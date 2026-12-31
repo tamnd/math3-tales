@@ -35,7 +35,7 @@ def bank(x):
 def field(t, num):
     s = Sheet(700, 318)
     g = Graph(s, 66, 252, 74, 180, (0, 8), (0, 1), ('', t['depth']), num, range(9), (0, .5, 1))
-    for (a, b), who, shade in zip(((1, 2), (2, 4), (4, 8)), t['heirs'], (.4, .26, .16)):
+    for (a, b), who, shade in zip(((1, 2), (2, 4), (4, 8)), t['heirs'], (.4, .26, .16), strict=False):
         g.land(bank, a, b, BLUE, shade)
         s.line(*g.at(a, 0), *g.at(a, 1 / a), BLUE, 1.6)
         x = g.at((a + b) / 2, 0)[0]

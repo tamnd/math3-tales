@@ -74,7 +74,7 @@ class Graph:
 
 
 def forked(s, boxes, arrows, w=204, h=66):
-    """The map of a tale whose ideas fork. boxes has (x of the middle, y of the top, title, line). arrows has (from, to), and it goes from the side that is nearer."""
+    """The map of a tale whose ideas fork. boxes has (x of the middle, y of the top, title, line). arrows has (from, to); it starts at the nearer side."""
     for x, y, title, line in boxes:
         s.rect(x - w / 2, y, w, h, SAND, INK, r=9)
         s.text(x, y + 28, title, bold=True)

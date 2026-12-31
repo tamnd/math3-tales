@@ -24,7 +24,7 @@ def page(u):
 
 
 HALVES = [F(k, 2) for k in range(5)]
-PIECES = [(a, b, wall(b) - wall(a), rate((wall(a) + wall(b)) / 2)) for a, b in zip(HALVES, HALVES[1:])]
+PIECES = [(a, b, wall(b) - wall(a), rate((wall(a) + wall(b)) / 2)) for a, b in zip(HALVES, HALVES[1:], strict=False)]
 HOURS = [60 * (sqrt(k + 1) - sqrt(k)) for k in range(4)]
 
 if __name__ == '__main__':

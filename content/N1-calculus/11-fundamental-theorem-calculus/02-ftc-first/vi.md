@@ -55,9 +55,9 @@ Toàn bộ lý do chỉ có thế, và không cần đến đường thẳng nà
 | Phải hỏi nước hôm nay.
 |
 | Sổ Nhanh ghi số hai,
-| Sổ Nhiều hai mà lớn.
+| Sổ Nhiều theo đó lớn.
 | Sổ Nhanh ghi ít lại,
-| Sổ Nhiều bớt leo tợn.
+| Sổ Nhiều leo bớt tợn.
 :::
 
 ## Cả trang giấy

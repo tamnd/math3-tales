@@ -94,7 +94,7 @@ But a contract may also be a bad one. If one takes $u=(1-x)^4$ and $v'=x$, one g
 
 One evening the head of the east room lost his patience. He bought a finished strip, 2 metres wide, and pasted it on in one go, exactly at the end of the first week. That time the map was $1+t$ metres high. It grew again from $1\cdot1$ to $3\cdot3$, by 8. The strips at the top were 1 wide in the first week and 3 wide in the second, so $1+3=4$ square metres. For the right side the rule asks for the slope of the width. Before the jump it is 0 and after it is 0, and so the integral gives 0. But $4+0$ is not 8.
 
-The finished strip is missing, 2 metres wide and 2 metres high. It was pasted in no time, and an integral does not see what happens in no time, as Oliver's 25 has shown us. The rule needs a width and a height that have a slope at each place. If one of them jumps, the jump must be added by hand.
+The finished strip is missing, 2 metres wide and 2 metres high. It was pasted in no time, and an integral does not see what happens in no time, as Oliver's 25 in tale 11.2 has shown us. The rule needs a width and a height that have a slope at each place. If one of them jumps, the jump must be added by hand.
 
 ![Figure 5. At the end of the first week the width jumps from 1 to 3. The grey piece, 2 by 2, is in neither of the two integrals.](figs/05-en.svg)
 

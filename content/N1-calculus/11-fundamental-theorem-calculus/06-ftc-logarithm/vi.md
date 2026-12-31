@@ -47,7 +47,7 @@ Giờ ta đặt ván vào trong từng dải và phủ vải lên trên, như �
 | 100 | 0,691 | 0,696 |
 | 1000 | 0,6929 | 0,6934 |
 
-![Hình 2. Ván dưới phần từ 1 đến 2 và dưới phần từ 2 đến 4. Hai tấm ván mang cùng một số thì có diện tích bằng nhau.](figs/02-vi.svg)
+![Hình 2. Bốn tấm ván dưới phần từ 1 đến 2 và bốn tấm dưới phần từ 2 đến 4. Hai tấm ván mang cùng một số thì có diện tích bằng nhau.](figs/02-vi.svg)
 
 Cắt thành bao nhiêu dải thì cũng vậy. Ván và vải khép dần về một số, và với cả ba người con đó là cùng một số. Oliver nói đúng, bờ sông cong hay thẳng cũng mặc. Mỗi người được khoảng 0,693 của một hình vuông cạnh một trăm bước, tức là 6930 bước vuông.
 
@@ -94,7 +94,7 @@ Không phải thửa ruộng nào nông dần cũng thế. Với $\frac1{x^2}$, 
 
 ![Hình 4. Phần đất từ 1 đến x của hai thửa ruộng. Với một phần x, nó đi qua 1 tại chỗ e rồi cứ tăng mãi. Với một phần x bình phương, nó không bao giờ tới 1.](figs/04-vi.svg)
 
-Thế thửa ruộng của người lái đò có đúng 1 đơn vị ở chỗ nào? Đến 2 thì mới có 0,693, còn thiếu. Đến 3 thì có 1,099, đã thừa. Phần đất có độ dốc ở mọi chỗ nên liên tục, và theo định lý giá trị trung gian ở Chương 5, đâu đó ở giữa nó nhận giá trị 1. Nó chỉ nhận một lần, vì nó luôn tăng. Chỗ ấy gọi là $e$, và bằng khoảng 2,718. Ta đã gặp một số tên như vậy ở truyện 3.2, bên âu nước có tính lãi. Hai số ấy là một, điều này ta cũng tạm tin cho đến Chương 16.
+Thế thửa ruộng của người lái đò có đúng 1 đơn vị ở chỗ nào? Đến 2 thì mới có 0,693, còn thiếu. Đến 3 thì có 1,099, đã thừa. Phần đất có độ dốc ở mọi chỗ nên liên tục, và theo định lý giá trị trung gian ở Chương 5, đâu đó ở giữa nó nhận giá trị 1. Nó chỉ nhận một lần, vì nó luôn tăng. Chỗ ấy gọi là $e$, và bằng khoảng 2,718. Ta đã gặp một con số mang tên ấy ở truyện 3.2, bên âu nước có tính lãi. Hai số ấy là một, điều này ta cũng tạm tin cho đến Chương 16.
 
 Về phía bến đò, thửa ruộng cũng không có điểm dừng, nhưng là theo chiều sâu. Từ 1 về $\frac12$ có 0,693 đơn vị, từ $\frac12$ về $\frac14$ lại có chừng ấy, cứ thế sau mỗi lần chia đôi. Vậy phần đất giữa 0 và 1 không có diện tích, và không trang nào của $\frac1x$ đi qua được số 0. Người lái đò biết vì sao di chúc của mình bắt đầu từ 1.
 

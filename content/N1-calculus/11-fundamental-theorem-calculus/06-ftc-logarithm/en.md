@@ -47,7 +47,7 @@ Now we lay boards inside each strip and cloth over it, as in tale 11.3. Each boa
 | 100 | 0.691 | 0.696 |
 | 1000 | 0.6929 | 0.6934 |
 
-![Figure 2. Boards under the piece from 1 to 2 and under the piece from 2 to 4. Boards of the same number are equal in area.](figs/02-en.svg)
+![Figure 2. Four boards under the piece from 1 to 2 and four under the piece from 2 to 4. Boards of the same number are equal in area.](figs/02-en.svg)
 
 This works for any number of strips. Boards and cloth close in on one number, and it is the same number for all three. Oliver was right, bank or no bank. Each heir gets about 0.693 of a square with sides of a hundred steps, and that is 6,930 square steps.
 

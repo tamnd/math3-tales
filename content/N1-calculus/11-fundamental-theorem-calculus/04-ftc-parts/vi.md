@@ -94,7 +94,7 @@ Nhưng cũng có hợp đồng lỗ. Nếu chọn $u=(1-x)^4$ và $v'=x$ thì th
 
 Một buổi tối, trưởng phòng phía đông mất kiên nhẫn. Ông mua một dải làm sẵn, rộng 2 mét, rồi dán lên một phát, đúng lúc hết tuần đầu. Lần ấy bản đồ cao $1+t$ mét. Nó vẫn lớn từ $1\cdot1$ thành $3\cdot3$, tức là thêm 8. Các dải phía trên rộng 1 trong tuần đầu và rộng 3 trong tuần sau, nên có $1+3=4$ mét vuông. Với bên phải, quy tắc hỏi đến độ dốc của bề rộng. Trước bước nhảy nó bằng 0, sau bước nhảy nó cũng bằng 0, nên tích phân cho 0. Nhưng $4+0$ đâu phải là 8.
 
-Thiếu mất cái dải làm sẵn, rộng 2 mét, cao 2 mét. Dải ấy được dán mà không tốn chút thời gian nào, mà việc gì không tốn thời gian thì tích phân không thấy, như số 25 của Oliver đã cho ta biết. Quy tắc cần bề rộng và chiều cao có độ dốc ở mọi thời điểm. Nếu một trong hai nhảy bậc thì phải tự tay cộng thêm bước nhảy.
+Thiếu mất cái dải làm sẵn, rộng 2 mét, cao 2 mét. Dải ấy được dán mà không tốn chút thời gian nào, mà việc gì không tốn thời gian thì tích phân không thấy, như số 25 của Oliver ở truyện 11.2 đã cho ta biết. Quy tắc cần bề rộng và chiều cao có độ dốc ở mọi thời điểm. Nếu một trong hai nhảy bậc thì phải tự tay cộng thêm bước nhảy.
 
 ![Hình 5. Hết tuần đầu, bề rộng nhảy từ 1 lên 3. Mảnh màu xám, 2 nhân 2, không nằm trong tích phân nào.](figs/05-vi.svg)
 

@@ -5,7 +5,7 @@ from math import cos, pi, sin, sqrt
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from archive import BLUE, GREY, INK, ORANGE, PALE, SAND, SOFT, Graph, forked
+from archive import BLUE, GREY, INK, PALE, SAND, SOFT, Graph, forked
 from sheet import Sheet, both
 
 TEXT = {
@@ -62,7 +62,7 @@ def clocks(t, num):
 def over(t, num):
     s = Sheet(700, 384)
     g = Graph(s, 140, 316, 170, 62, (0, 2), (0, 4), ('', t['u']), num, HALVES, [h * h for h in HALVES], grid=False)
-    for a, b, shade in zip(HALVES, HALVES[1:], SHADES):
+    for a, b, shade in zip(HALVES, HALVES[1:], SHADES, strict=False):
         x, y = g.at(0, b * b)
         s.rect(x, y, 2 * g.ux, (b * b - a * a) * g.uy, BLUE, opacity=shade * .7)
         s.text(g.at(2, 0)[0] + 32, g.at(0, (a * a + b * b) / 2)[1] + 5, '+' + num(b * b - a * a), at='start', bold=True)
@@ -82,7 +82,7 @@ def strips(t, num):
     right = Graph(s, 400, 262, 55, 20, (0, 4), (0, 5), ('', t['right']), num, range(5), (0, 1, 5))
     s.text(left.at(1, 0)[0], 308, t['t'], size=15)
     s.text(right.at(2, 0)[0], 308, t['u'], size=15)
-    for k, (a, b, shade) in enumerate(zip(HALVES, HALVES[1:], SHADES), 1):
+    for k, (a, b, shade) in enumerate(zip(HALVES, HALVES[1:], SHADES, strict=False), 1):
         left.land(lambda x: (1 + x * x) * 2 * x, a, b, BLUE, shade)
         right.land(lambda x: 1 + x, a * a, b * b, BLUE, shade)
         if b < 2:

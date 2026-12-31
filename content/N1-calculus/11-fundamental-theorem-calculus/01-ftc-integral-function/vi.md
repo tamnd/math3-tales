@@ -34,7 +34,7 @@ Bảng mới có hai dòng, Oliver đã chạy trước. Hai ngày được 3 tr
 
 ## Đầu mút có tên riêng
 
-Nhìn lại cái bảng. Chẳng có gì trong đó bắt đầu mút phải rơi vào nửa đêm. Cho đầu mút là một thời điểm $x$ bất kỳ trong bốn ngày ấy. Khi đó mảnh đất rộng $x$, bên trái cao 1, bên phải cao $1+\frac x2$, nên chiều cao trung bình là $1+\frac x4$:
+Nhìn lại cái bảng. Trong đó chẳng có gì buộc đầu mút phải rơi vào nửa đêm. Cho đầu mút là một thời điểm $x$ bất kỳ trong bốn ngày ấy. Khi đó mảnh đất rộng $x$, bên trái cao 1, bên phải cao $1+\frac x2$, nên chiều cao trung bình là $1+\frac x4$:
 
 $$F(x)=\int_0^x f(t)\,dt=x\Bigl(1+\frac x4\Bigr)=x+\frac{x^2}4$$
 

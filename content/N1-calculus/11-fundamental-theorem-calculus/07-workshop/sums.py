@@ -35,7 +35,7 @@ if __name__ == '__main__':
         for d in range(5):
             assert abs(area(FAST[i], 0, d, 1200) - (MUCH[n][0](d) - MUCH[n][0](0))) < 1e-6
     # the jug: 5 seconds between two looks
-    steps = [b - a for a, b in zip(JUG, JUG[1:])]
+    steps = [b - a for a, b in zip(JUG, JUG[1:], strict=False)]
     assert steps == [100, 150, 200, 250] and [s / 5 for s in steps] == [20, 30, 40, 50] and sum(steps) == 700
     assert 20 / 5 == 4 and 20 / 1 == 20 and 20 / 20 == 1
     # the squares

@@ -1,4 +1,4 @@
-"""The numbers of tale 11.2: the last water divided by its time, the lowest and the highest flow of a strip, the page that is written again, the corner, and one wrong entry."""
+"""The numbers of tale 11.2: the last water by its time, the bounds of a strip, the page that is written again, the corner, and one wrong entry."""
 import os
 import sys
 from fractions import Fraction as F
