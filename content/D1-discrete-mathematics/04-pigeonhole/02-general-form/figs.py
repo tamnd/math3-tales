@@ -9,7 +9,7 @@ WOOD, STRAW, FEATHER = '#ead9b5', '#d9b65a', '#8fa3b5'
 GURRISK = ('edmund', dict(h=108, coat='#8a6a4a', hair='#b9b4aa'))
 TEXT = {
     'en': dict(
-        form=('9 bowls', 'How many places?', 'at least two'), guests='100 guests', full='full at 9', tenth='the tenth', average='average', whole='already whole', hole='hole', kg='{} kg',
+        form=('9 bowls', 'How many places?', 'at least two'), guests='100 guests', full='full at 9', tenth='the tenth', average='average', hole='hole', kg='{} kg',
         road=[('Suppose less', 'at most 11 in each hole'), ('Add up', '9 times 11 is only 99'), ('The promise', 'some hole has 12 or more'),
               ('An arrangement', 'dealt out: 12 and 11'), ('Best promise', '13 cannot be promised'), ('Averages', 'one is at least average')],
         titles=['Gurrisk holds an order form for nine bowls. Beside him are a hundred pigeons in ten rows of ten and a wall with nine holes',
@@ -20,7 +20,7 @@ TEXT = {
                 'Ten bags in a ring in the order 10, 1, 4, 9, 5, 3, 7, 8, 2, 6. The bags 4, 9 and 5 are joined and weigh 18 kilos together',
                 'Six boxes: suppose less, add up, the promise, an arrangement, best promise, averages']),
     'vi': dict(
-        form=('9 cái bát', 'Bát mấy chỗ?', 'ít nhất hai'), guests='100 khách', full='chín con là đầy', tenth='con thứ mười', average='trung bình', whole='vốn đã nguyên', hole='ô', kg='{} kg',
+        form=('9 cái bát', 'Bát mấy chỗ?', 'ít nhất hai'), guests='100 khách', full='chín con là đầy', tenth='con thứ mười', average='trung bình', hole='ô', kg='{} kg',
         road=[('Giả sử ít hơn', 'mỗi ô nhiều nhất 11 con'), ('Cộng lại', '9 lần 11 mới được 99'), ('Lời hứa', 'có ô từ 12 con trở lên'),
               ('Một cách xếp', 'chia lần lượt: 12 và 11'), ('Lời hứa tốt nhất', 'không thể hứa 13'), ('Số trung bình', 'có ô ít nhất bằng mức ấy')],
         titles=['Ông Gurrisk cầm phiếu đặt mua chín cái bát. Bên cạnh là một trăm con bồ câu xếp thành mười hàng, mỗi hàng mười con, và bức tường có chín ô',
@@ -65,7 +65,7 @@ def three(t, num):
     for k in range(3):
         x = 22 + k * 170
         s.rect(x, 40, 158, 92, WOOD, INK, 1.5, r=24)
-        s.text(x + 79, 28, 3 + (k == 2), bold=True)
+        s.text(x + 79, 28, '3 + 1 = 4' if k == 2 else 3, bold=True)
         for j in range(3):
             pigeon(s, x + 32 + j * 48, 122, .85)
     pigeon(s, 610, 122, 1, '#e9a15f', -1)
@@ -77,20 +77,22 @@ def three(t, num):
 
 def ceiling(t, num):
     s = Sheet(700, 190)
-    for x0, first, values in ((30, 2, (10 / 3,)), (380, 10, (100 / 9, 11.0))):
+    for x0, first, unit, values in ((30, 2, 120, (10 / 3,)), (380, 11, 240, (100 / 9, 11.0))):
         s.line(x0, 130, x0 + 290, 130)
-        for k in range(3):
-            x = x0 + 25 + k * 120
+        for k in range(240 // unit + 1):
+            x = x0 + 25 + k * unit
             s.line(x, 122, x, 138)
             s.text(x, 162, first + k)
         for v in values:
-            x = x0 + 25 + (v - first) * 120
+            x = x0 + 25 + (v - first) * unit
             s.dot(x, 130, BLUE, 6)
             if v == int(v):
-                s.text(x, 184, t['whole'], size=15)
+                s.text(x, 60, f'⌈{int(v)}⌉ = {int(v)}', bold=True)
+                s.line(x, 72, x, 116, ORANGE, 2.5)
+                s.poly([(x, 122), (x - 6, 109), (x + 6, 109)], ORANGE)
                 continue
-            s.text(x + (4 if first == 10 else 0), 112, num(v), BLUE, bold=True)
-            top = x0 + 25 + (ceil(v) - first) * 120
+            s.text(x + (10 if first == 11 else 0), 112, num(v), BLUE, bold=True)
+            top = x0 + 25 + (ceil(v) - first) * unit
             s.path(f'M{x} 92 Q{(x + top) / 2:.0f} 40 {top - 3} 112', stroke=ORANGE, width=2.5)
             s.poly([(top, 121), (top - 9, 108), (top + 4, 107)], ORANGE)
             s.text(top, 60, f'⌈{num(v)}⌉ = {ceil(v)}', bold=True, at='middle')
@@ -104,7 +106,7 @@ def columns(s, row, t, num, colour):
         s.rect(x, base - n * u, 42, n * u, colour(n), INK, 1.2, r=2, opacity=.85)
         for j in range(1, n):
             s.line(x, base - j * u, x + 42, base - j * u, '#fff', 1)
-        s.text(x + 21, base - n * u - 7, n, bold=True)
+        s.text(x + 21, base - n * u - (12 if n == M // N else 7), n, bold=True)
         s.text(x + 21, base + 21, k + 1)
     s.text(x0 - 14, base + 21, t['hole'], at='end')
     s.line(x0 - 12, base, x0 + 9 * 58 - 4, base)

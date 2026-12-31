@@ -7,9 +7,9 @@ by: "Gurrisk, in the logbook of the pigeon house, after the race"
 
 The hundred pigeons of the race would land on Saturday at sunset, and on Friday morning Gurrisk still sat over the order form for the bowls.
 
-In a pigeon house everybody eats at home. The guests of one hole stand around one bowl, and each needs a place at the rim. The shop sold bowls with ten places, with eleven, with twelve and so on, but it sold them only in sets of nine equal ones, and the bigger sets cost more. *How many places?* asked the form. Gurrisk had written "at least two", because this was what he had learned on Thursday. He looked at it for a while. It was true, and it was of no use to anybody.
+In a pigeon house everybody eats at home. The guests of one hole stand around one bowl, and each needs a place at the rim. The shop sold bowls with ten places, with eleven, with twelve and so on, but it sold them only in sets of nine equal ones, and the bigger sets cost more. *How many places?* asked the form. Gurrisk had written "at least two", because this was what he had learned on Thursday. It was true, but it did not help him to choose a bowl.
 
-![Figure 1. A hundred guests, nine holes and one empty line on the form. How full will the fullest hole be?](figs/01-en.svg)
+![Figure 1. A hundred guests, nine holes and a form that needs a better answer. How full will the fullest hole be?](figs/01-en.svg)
 
 ## First with ten guests
 
@@ -27,9 +27,9 @@ and there are a hundred guests. So some hole has at least twelve pigeons, and a 
 
 ## A division and a small roof
 
-How did Alice hit upon eleven? She shared the pigeons out. A hundred divided by nine is $11.11\ldots$, and this is the **average**: the number that each hole would have if all of them had the same. No hole can have $11.11\ldots$ pigeons, because pigeons come whole. So the promise is the next whole number, which is twelve.
+How did Alice find eleven? She shared the pigeons out. A hundred divided by nine is $11.11\ldots$, and this is the **average**: the number that each hole would have if all of them had the same. No hole can have $11.11\ldots$ pigeons, because pigeons come whole. So the promise is the next whole number, which is twelve. And the eleven that she supposed is one less than the promise.
 
-The number that we get in this way has a sign that looks like a room without a floor. $\lceil x\rceil$ is the smallest whole number that is not below $x$. It is called the **ceiling** of $x$, as if $x$ stood in a room and looked up. This is not the rounding of the shops, where $11.11$ becomes $11$. A ceiling is never under one's head. And if $x$ is whole already, then it touches the ceiling, and $\lceil 11\rceil$ is $11$.
+The number that we get in this way has a sign of its own. $\lceil x\rceil$ is the smallest whole number that is not below $x$. It is called the **ceiling** of $x$, as if $x$ stood in a room and looked up. This is not the rounding of the shops, where $11.11$ becomes $11$. If $x$ is whole already, then it touches the ceiling, and $\lceil 11\rceil$ is $11$.
 
 ![Figure 3. The ceiling is the first whole number that one meets on the way up. A whole number is its own ceiling.](figs/03-en.svg)
 
@@ -41,7 +41,9 @@ The number that we get in this way has a sign that looks like a room without a f
 | 100 pigeons | 9 | 11.11 | 12 |
 | 100 people | 12 months | 8.33 | 9 |
 
-The second line is the pigeonhole principle of Thursday, so the new rule contains the old one. And the reason is the same for each line of the table, also for lines that nobody has written yet. Let $c$ be the ceiling. It is the *smallest* whole number that is not below the quotient, so $c-1$ is below it, as $11$ is below $11.11$. If each hole had at most $c-1$ things, then all the holes together would have fewer things than there are. So some hole has at least $c$.
+The second line is the pigeonhole principle of Thursday, so the new rule contains the old one. The reason is the same for each line of the table. Take the last one. The average is $8.33$, and its ceiling is 9. One less is 8, and 8 is below the average. If each month had at most 8 people, there would be at most $12\cdot8=96$ people, and there are a hundred. So some month has at least 9.
+
+Now with a letter. Let $c$ be the ceiling of the average. The ceiling is the *first* whole number that is not below the average, so the whole number before it, $c-1$, is below the average. If each hole had at most $c-1$ things, then each hole would be below the average, and all together would have fewer things than there are. So some hole has at least $c$.
 
 ## Is twelve the best promise?
 
@@ -99,7 +101,7 @@ There is no wall in this question, and no pigeon either. But there are ten group
 
 ![Figure 6. One order of the ten bags. The three bags that are joined weigh 18 kilos.](figs/06-en.svg)
 
-In the ring of the picture the ten weights are 15, 14, 18, 17, 15, 18, 17, 16, 18 and 17. The heaviest is not 17 but 18. Is there an order in which no group has more than 17? A machine tried all the orders and found none. So the promise of 17 is true, and yet it is not the best one. With the bowls the average gave the best promise. Here it gave one that is a little too modest, and only a separate look can tell the two cases apart. (The third question below shows how to do it without a machine.)
+In the ring of the picture the ten weights are 15, 14, 18, 17, 15, 18, 17, 16, 18 and 17. The heaviest is not 17 but 18. Is there an order in which no group has more than 17? There is none, and the third question below shows why. So the promise of 17 is true, and yet it is not the best one. With the bowls the average gave the best promise. Here it gave one that is a little too modest.
 
 ## The road so far
 
@@ -153,7 +155,7 @@ How to read the signs: $\lceil x\rceil$ is the ceiling of $x$, the smallest whol
 | Best promise | Peas, dealt out one by one | To see that no more can be promised |
 | Average | Nine complaints on the mat | Somebody is at least average, somebody at most |
 | Counting the same thing often | Each bag in three groups | To find an average that nobody has given |
-| Modest promise | 17 was promised, and 18 is true | To know that a bound need not be the best |
+| Modest promise | 17 was promised, and 18 is true | To know that a true promise need not be the best |
 
 ## Think about it
 
@@ -162,11 +164,11 @@ How to read the signs: $\lceil x\rceil$ is the ceiling of $x$, the smallest whol
 3. In the ring of ten bags, two groups that begin at neighbouring bags have two bags in common. Why do they never have the same weight? Use this to show that some group has at least 18 kilos.
 
 ::: {.answers}
-**Answers.** 1. Five, because $30/7$ is $4.28\ldots$, and its ceiling is 5. For five children on one day 29 are enough, since 7 days with four children each make only 28. 2. Four can, for example 21, 21, 21, 21 and 16. Five cannot, because then the sum would be more than 100. 3. The two groups differ in one bag, and no two bags have the same weight. Now suppose that no group has more than 17. Two neighbouring groups cannot both have 17, so at most five of the ten groups have 17, and the others have at most 16. That makes at most $5\cdot17+5\cdot16=165$, and 165 is the true sum. So the weights around the ring must be 17, 16, 17, 16 and so on. From one group to the next, a bag leaves and the bag three places further on comes in. So the bag three places on is one kilo lighter, and the bag three places after that is one kilo heavier again. Then two different bags have the same weight, and this cannot be.
+**Answers.** 1. Five, because $30/7$ is $4.28\ldots$, and its ceiling is 5. For five children on one day 29 are enough, since 7 days with four children each make only 28. 2. Four can, for example 21, 21, 21, 21 and 16. Five cannot, because then the sum would be more than 100. 3. The two groups differ in one bag, and no two bags have the same weight. Now suppose that no group has more than 17. Two neighbouring groups cannot both have 17, so at most five of the ten groups have 17, and the others have at most 16. That makes at most $5\cdot17+5\cdot16=165$, and 165 is the true sum. So the weights around the ring must be 17, 16, 17, 16 and so on, down and up by turns. Start at a group with 17. Its first bag leaves, the bag three places further on comes in, and the next group has 16. So the new bag is one kilo lighter than the old one. The new bag is the first of the group three places on. After three steps, down, up and down, we are at a group with 16, so the step from there goes up. The bag that comes in now, six places from the start, is one kilo heavier than the new bag. So it weighs as much as the bag at the start, and this cannot be.
 :::
 
 ## History notes
 
-**Better than the others.** In 1981 Ola Svenson reported a small experiment. He asked students in the United States and in Sweden how safely they drove, compared with the other people in the room. In the American group 88 percent believed that they were safer than the driver in the middle, and in the Swedish group 77 percent. The driver in the middle is the one that has as many safer drivers on one side as less safe ones on the other. So at most half of a group can be safer than this driver. With the average it is different: there all but one can be above it, as eight of the nine holes can.
+**Better than the others.** In 1981 Ola Svenson reported a small experiment. He asked students in the United States and in Sweden how safely they drove, compared with the other people in the room. In the American group 88 percent believed that they were safer than the driver in the middle, and in the Swedish group 77 percent. Put the drivers in a row, from the least safe to the safest. The driver in the middle, called the **median**, has as many people on one side as on the other. So at most half of a group can be safer than this driver. With the average it is different: there all but one can be above it, as eight of the nine holes can.
 
 *Source: Ola Svenson, "Are we all less risky and more skillful than our fellow drivers?", Acta Psychologica 47 (1981), 143 to 148.*
