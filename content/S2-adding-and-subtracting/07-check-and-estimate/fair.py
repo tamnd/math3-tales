@@ -7,7 +7,7 @@ A function that returns SVG is for s.add(...). A function whose first parameter 
 from math import cos, pi, sin
 
 import kit
-from lane import CREAM, DARK, GOLD, INK, RED, WOOD, digits_of, kip, squares
+from lane import CREAM, DARK, INK, RED, WOOD, digits_of, kip, squares
 from sheet import escape
 
 TICKET, TICKET_EDGE, TEETH = '#f5cf7a', '#8a6420', (0, 9, -5, 8, -9, 4, 0)      # the same teeth on both sides of the tear
@@ -82,10 +82,10 @@ def page(s, x, y, a, b, sign, answer, way, size=48):
 
 
 def note(x, y, words, k=1.0, turn=0, folded=False):
-    """A slip of paper, 150 x 84 times k, with its middle at (x, y). folded: a small closed slip."""
+    """A slip of paper, 150 x 84 times k, with its middle at (x, y). folded: the same slip folded three times, seen as layers of paper."""
     g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round">'
     if folded:
-        return g + '<path d="M-28 -17 H28 V17 H-28 Z" fill="#fffaf0"/><path d="M-28 -17 L0 5 L28 -17" fill="none" stroke-width="1.8"/></g>'
+        return g + '<path d="M-20 -22 L26 -26 L30 18 L-16 22 Z" fill="#e6dcc4"/><path d="M-25 -21 H25 V21 H-25 Z" fill="#fffaf0"/></g>'
     return (g + '<path d="M-75 -42 H75 V42 H-75 Z" fill="#fffaf0"/><path d="M-25 -42 V42 M25 -42 V42 M-75 0 H75" stroke="#c9bfa8" stroke-width="1.4"/>'
             + f'<text y="17" font-size="48" font-weight="600" text-anchor="middle" fill="{INK}" stroke="none">{words}</text></g>')
 
@@ -161,7 +161,10 @@ def grass(s, y):
 
 
 def toffee_apple(x, y, k=1.0):
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-width="2.4"><path d="M0 0 V-46" stroke="{GOLD}" stroke-width="6"/><circle cy="-60" r="21" fill="{RED}"/><path d="M-10 -68 q3 -7 10 -7" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></g>'
+    """A toffee apple, 56 k wide, on a stick that stands in a small block on (x, y)."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-width="2.4" stroke-linejoin="round"><path d="M-3 -6 V-40 H3 V-6 Z" fill="#e8cf9a"/><rect x="-20" y="-12" width="40" height="12" rx="2" fill="{WOOD}"/>'
+            f'<path d="M0 -76 C-8 -88 -29 -84 -28 -60 C-27 -42 -14 -30 -6 -32 Q0 -34 6 -32 C14 -30 27 -42 28 -60 C29 -84 8 -88 0 -76 Z" fill="{RED}"/><path d="M0 -76 Q0 -86 4 -92" fill="none" stroke-width="3.6" stroke-linecap="round"/>'
+            f'<path d="M3 -86 Q10 -99 25 -94 Q17 -83 3 -86 Z" fill="#5f9e4a"/><path d="M-19 -62 q1 -10 8 -12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>')
 
 
 def nut(x, y, k=1.0):

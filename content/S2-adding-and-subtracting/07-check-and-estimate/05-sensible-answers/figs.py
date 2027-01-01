@@ -47,9 +47,7 @@ def draw(lang, t, num):
     s.add(crowd(20, 262, 4, 2, 1.1))
     stall(s, 330, 360, 1.35, SUM)
     top = 360 - 100 * 1.35
-    s.add(toffee_apple(222, top, .95), box(400, top, .72), kip(400, top - 44, .68, -1))
-    for x, y, turn in ((300, top - 12, -14), (330, top - 30, 12)):
-        s.add(note(x, y, '', .6, turn, folded=True))
+    s.add(toffee_apple(232, top, 1.15), box(390, top, .95), f'<clipPath id="slot"><rect x="330" y="{top - 120:.1f}" width="100" height="{120 - 36:.1f}"/></clipPath><g clip-path="url(#slot)">{note(372, top - 42, "", .6, -6, folded=True)}</g>', kip(414, top - 57, .68, -1))
     s.add(kit.person('alice', 640, 372, 1.4, -1, 20), kit.person('oliver', 572, 372, 1.35, -1, -62))
     s.save('01', lang, 'The ticket stall with the board 286 + 315, a toffee apple, folded slips, and Kip on the box')
 
@@ -57,17 +55,21 @@ def draw(lang, t, num):
     scene(602, t, 'laughs', 3).save('03', lang, 'An open slip with 602, and Kip on the box laughs')
     scene(NO_CARRY, t, 'laughs', -2).save('04', lang, 'An open slip with 501, and Kip on the box laughs')
 
-    s = Sheet(700, 230)
-    at = lambda n: 60 + (n - 490) * 4.2                                          # noqa: E731
+    s = Sheet(700, 205)
+    at = lambda n: 62 + (n - 500) * 4.9                                          # noqa: E731
     s.rect(at(600), 84, at(620) - at(600), 62, GOLD, opacity=.75, r=4)
     s.line(20, 115, 680, 115, INK, 4)
-    for n in range(490, 637):
+    for n in range(500, 626):
         if n % 10 == 0:
             big = n % 100 == 0
             s.line(at(n), 115 - (20 if big else 11), at(n), 115 + (20 if big else 11), INK, 5 if big else 2.6)
-    s.text(at(ROUND), 184, ROUND, size=28, bold=True)
-    s.line(at(ROUND), 134, at(ROUND), 158, INK, 2.5)
-    s.text(at(500) - 20, 184, 500, size=24, bold=True)
+    for n in (500, 600, ROUND, 620):
+        s.text(at(n), 178, n, size=23, bold=True)
+    for side in (-1, 1):
+        for i in (0, 1):
+            a, b = at(ROUND + side * 5 * i), at(ROUND + side * 5 * (i + 1))
+            s.add(f'<path d="M{a:.1f} 82 Q{(a + b) / 2:.1f} 48 {b:.1f} 82" fill="none" stroke="#2f66ad" stroke-width="3.4" stroke-linecap="round"/>')
+            s.text((a + b) / 2, 56, 5, '#2f66ad', size=21, bold=True)
     s.add(note(at(NO_CARRY) + 66, 46, NO_CARRY, .8, 4))
     s.arrow(at(NO_CARRY) + 30, 82, at(NO_CARRY) + 2, 112, '#c2410c', 4, head=13)
     s.dot(at(NO_CARRY), 115, '#c2410c', 7)
