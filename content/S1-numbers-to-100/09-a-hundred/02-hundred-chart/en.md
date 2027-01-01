@@ -49,7 +49,9 @@ Alice walks all the way back and goes one step down. Sixty-one! And now across: 
 
 Her finger stands still. Alice holds her breath.
 
-Six steps down and three across. She opens the door, and there lies the whistle.
+Six steps down, but only three across. Alice began on box 1, so one of the four was there already.
+
+She opens the door, and there lies the whistle.
 
 *Toooot!*
 
@@ -59,7 +61,7 @@ All the passengers sit up straight. The ferry leaves, as a polite ferry should.
 **The Way to the Whistle**
 
 | One and eleven and then twenty-one,
-| thirty-one, forty-one, nearly all done.
+| thirty-one, forty-one: down, finger, run!
 | Fifty-one, sixty-one. Turn to the right:
 | three little steps, and a whistle in sight!
 :::
@@ -95,19 +97,21 @@ This cupboard is a **hundred chart**. Its rows go across, and its columns go dow
 3. Somebody brings Flora one more thing, and all one hundred boxes are full. She builds one new box. Where does it go?
 
 ::: {.answers}
-**Answers.** 1. Number 31. It is in the next row, at the left edge. 2. Box 33. Down she says 11, 21, 31, and to the right 32, 33. 3. Below 91, at the left edge. The row of 100 is full, so a new row begins. Flora writes 101 on the box.
+**Answers.** 1. Number 31. It is in the next row, at the left edge. 2. Box 33. Down she says 11, 21, 31, and to the right 32, 33. 3. Below 91, at the left edge. The row of 100 is full, so a new row begins.
+
+**The coin.** To 47 Down takes 4 steps, and Across takes 6. The coin lies on 1 at the start, so Across always takes one step less than the last digit says. Across has nothing to do for 1, 11, 21 and so on, down to 91. And 60? That is 5 steps down and 9 across, because 60 is the last one in its row.
 :::
 
 ## For the grown-up
 
-**The idea.** The chart puts the numbers in rows of ten. So a place in the chart says the same as the digits: how many full rows, and how far into the next one. Your child will use it later to add and take away tens and ones in the head.
+**The idea.** The chart puts the numbers in rows of ten. So 64 has six full rows above it, and it is the fourth in its own row. Only the round tens are different: 60 stands at the end of the row that begins with 51. Your child will use it later to add and take away tens and ones in the head.
 
-**If it goes wrong.** Many children look for 64 in the row that ends with 60. The number 60 is the last one of its row, and 61 opens a new row. Ask: "What comes after sixty? Show me where the numbers go on." Let the finger walk from 58 to 62.
+**If it goes wrong.** Your child may look for 64 in the row that ends with 60. The number 60 is the last one of its row, and 61 opens a new row. Ask: "What comes after sixty? Show me where the numbers go on." Let the finger walk from 58 to 62.
 
 **Tomorrow.** Look for a place with numbers in rows: seats, letter boxes, lockers or a calendar. Ask where a row ends and where the next number is. A calendar has seven in a row, and not ten.
 
 ## History notes
 
-**A one that looked like a J.** How do you find a page in a book? Today the pages have numbers. The first printed books had none. In a library in Oxford lies a small book that was printed in the city of Cologne in 1470. It has eleven numbered leaves. Dennis Duncan writes about old books, and he says that this is the first printed book with such numbers. The number stands at the edge of the page, halfway down. The first 1 is so curly that it looks like a J. It took many years until other printers did the same.
+**A one that looked like a J.** How do you find a page in a book? Today the pages have numbers. The first printed books had none. In a library in Oxford lies a small book that was printed in the city of Cologne in 1470. A leaf is one sheet of a book, with a page on each side. This book has eleven leaves with numbers. Dennis Duncan writes about old books, and he says that this is the first printed book with such numbers. The number stands at the edge of the page, halfway down. The first 1 is so curly that it looks like a J. It took many years until other printers did the same.
 
 *Source: Dennis Duncan, "On the Same Page", Table of Discontents, A History of the English Book Index, indexhistory.wordpress.com, 15 December 2015, opened on 1 January 2027.*

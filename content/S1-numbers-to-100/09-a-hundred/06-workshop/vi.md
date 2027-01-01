@@ -90,7 +90,7 @@ Rồi xếp mỗi dải xuống dưới dải đứng trước, dán tất cả 
 | Nhớ đến | thì nói | Ví dụ |
 |---|---|---|
 | chiếc vòng đầy cúc | Mười chục là một trăm. | 99 thêm một là 100 |
-| cái còi | Xuống một ô là mười, sang một ô là một. | 61, 62, 63, 64 |
+| cái còi | Xuống một ô, thêm mười. Sang một ô, thêm một. | 61, 62, 63, 64 |
 | găng tay | Thêm một chiếc găng, thêm năm cái kẹp. | 5, 10, 15, 20 |
 | giọt nước | Xuống một tầng, thêm mười. | 26, 36, 46 |
 | vòng dây thừng | Đây là mười. Có mấy lần mười? | khoảng 50 |
