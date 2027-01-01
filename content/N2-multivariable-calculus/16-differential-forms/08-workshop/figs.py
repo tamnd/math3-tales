@@ -179,8 +179,8 @@ def fingers(t, num):
     # each part is drawn over the earlier ones, with a white edge, as the string lies
     line = [p for part in string() for p in part]
     for k in range(0, len(line) - 1, 25):
-        pts = line[k:k + 26]
-        s.curve([at(p) for p in pts[6:-6]], '#ffffff', 14)
+        pts = line[max(0, k - 14):k + 26]
+        s.curve([at(p) for p in line[k:k + 26]], '#ffffff', 14)
         for side, colour in ((-1, BLUE), (1, ORANGE)):
             half = [at(p) for p in pts if side * p[0] >= -.02]
             if len(half) > 1:

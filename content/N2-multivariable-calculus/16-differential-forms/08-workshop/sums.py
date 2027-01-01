@@ -105,7 +105,9 @@ def string(n=24):
             if k + 2 < len(line):
                 a, b, c, d = line[k - 1:k + 3]
                 for w in (j / n for j in range(n + 1)):
-                    pts.append(tuple(.5 * (2 * q + (r - p) * w + (2 * p - 5 * q + 4 * r - s) * w**2 + (3 * q - p - 3 * r + s) * w**3) for p, q, r, s in zip(a, b, c, d, strict=True)))
+                    pts.append(tuple(
+                        .5 * (2 * q + (r - p) * w + (2 * p - 5 * q + 4 * r - s) * w**2 + (3 * q - p - 3 * r + s) * w**3)
+                        for p, q, r, s in zip(a, b, c, d, strict=True)))
         out.append(pts)
     return out
 
