@@ -83,7 +83,7 @@ Chiều tối, cô ngỗng lại đứng dậy. Cô rũ lông, rồi đi ra sân
 
 Tấm nhãn chỉ ghi có bao nhiêu ổ thôi. Cô Nora đứng nhìn chiếc khay rất lâu.
 
-"À, thì ra nó dùng để làm *việc này*," cô nói.
+"À, thì ra chiếc khay dùng để làm *việc này*," cô nói.
 
 ## Đến lượt em
 

@@ -41,15 +41,17 @@ Tales.start('two-ways', (box, lang) => {
     else if (left) say.textContent = fill ? (vi ? `Đã xếp ${done} giỏ. Trong đống còn ${left} quả.` : `Baskets so far: ${done}. Eggs in the heap: ${left}.`)
       : (vi ? `Đã chia ${done} vòng, mỗi giỏ có ${done} quả. Trong đống còn ${left} quả.` : `Rounds so far: ${done}. Eggs in each basket: ${done}. Eggs in the heap: ${left}.`);
     else say.textContent = (fill ? (vi ? `Hết trứng. Có ${done} giỏ. ` : `The heap is gone. There are ${done} baskets. `) : (vi ? `Hết trứng. Mỗi giỏ có ${done} quả. ` : `The heap is gone. There are ${done} eggs in each basket. `))
-      + `${sum}. ` + (vi ? `Em đã đoán ${guess}. Bây giờ em thử cách kia với đúng hai số ấy.` : `Your guess was ${guess}. Now try the other way with the same two numbers.`);
-    list.textContent = !past.length ? '' : (vi ? 'Các lượt đã chơi: ' : 'So far: ') + past.map(([e, m, f]) => vi ? `${e} : ${m}, ${f ? `được ${e / m} giỏ` : `mỗi giỏ ${e / m} quả`}` : `${e} ÷ ${m}, ${f ? `${e / m} baskets` : `${e / m} in each basket`}`).join('; ') + '.';
+      + `${sum}. ` + (vi ? `Em đã đoán ${guess}. ` : `Your guess was ${guess}. `)
+      + (past.some(p => p.join() === [eggs, n, !fill].join()) ? (vi ? 'Cách kia cũng ra đúng số ấy. Lần này số ấy đếm cái gì?' : 'The other way gave the same number. What does it count this time?')
+        : (vi ? 'Bây giờ em thử cách kia với đúng hai số ấy.' : 'Now try the other way with the same two numbers.'));
+    list.textContent = !past.length ? '' : (vi ? 'Các lượt đã chơi: ' : 'So far: ') + past.slice(-6).map(([e, m, f]) => vi ? `${e} : ${m}, ${f ? `được ${e / m} giỏ` : `mỗi giỏ ${e / m} quả`}` : `${e} ÷ ${m}, ${f ? `${e / m} baskets` : `${e / m} in each basket`}`).join('; ') + '.';
   }
   const button = (text, label, f) => el('button', { type: 'button', 'aria-label': label, onclick: f }, text);
   const again = () => { guess = 0; done = 0; show(); };
   const go = button('', '', () => {
     if (!guess || done === answer()) return;
     done++;
-    if (done === answer()) past = [...past.filter(p => p.join() !== [eggs, n, fill].join()), [eggs, n, fill]].slice(-4);
+    if (done === answer()) past = [...past.filter(p => p.join() !== [eggs, n, fill].join()), [eggs, n, fill]].slice(-12);
     show();
   });
   const picks = ANSWERS.map(a => button(String(a), vi ? `Em đoán ${a}` : `My guess is ${a}`, () => { if (!done) { guess = a; show(); } }));
