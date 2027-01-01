@@ -1,25 +1,25 @@
 """The pictures of the workshop of D11 8. Floors, boards, jumps and hooks are the data of sums.py."""
 from sheet import BLUE, INK, ORANGE, Sheet, both
-from sums import ASIDE, PAIR, ROOM, STRIPS, black, boards, floor, hooks, jump
+from sums import ASIDE, MORE, PAIR, ROOM, STRIPS, black, boards, floor, hooks, jump
 
 WOOD, DARK, IRON, COIN, NEXT, HOOKS = '#e6c48f', '#b4bcc6', '#59606b', '#f0b429', '#a8642a', ('#e6c48f', '#f3e3c3')
 TEXT = {
     'en': dict(row='row', column='column', helper='helper', strip='strip', free='free', steps=['before', 'jump 1', 'jump 2', 'jump 3'],
-               sizes=['five hooks and a coin', 'eight hooks and a coin'], room='floor C', strips='five strips, in this order', places=['corner', 'edge', 'middle'],
+               sizes=['five hooks and a coin', 'eight hooks and a coin'], room='floor C', strips='five strips, in this order', more='eight strips, in this order', places=['corner', 'edge', 'middle'],
                titles=['Three chessboards of six by six squares: two posts on white squares, two posts side by side, and four posts round a small room in a corner',
                        'A chessboard of six by six squares with two iron posts on wheels in opposite corners',
                        'Four pictures of a strip of three coins with a helper beside its end. After three jumps only the helper is left',
                        'A floor of four by four squares and a floor of five by five squares with a coin in the corner, and a cardboard hook between them',
-                       'On the left the floor with four posts is covered. On the right sixteen coins are divided in five strips, and one coin is left',
+                       'On the left the floor with four posts is covered. On the right sixteen coins are divided in five strips, and below twenty-five coins in eight strips. One coin is left each time',
                        'Three floors of five by five squares, each with eight hooks and a coin',
                        'A wooden knight in the middle of five by five squares, with a string to each of eight squares']),
     'vi': dict(row='hàng', column='cột', helper='đồng phụ', strip='dải', free='trống', steps=['lúc đầu', 'cú nhảy 1', 'cú nhảy 2', 'cú nhảy 3'],
-               sizes=['năm miếng và một đồng xu', 'tám miếng và một đồng xu'], room='sàn C', strips='năm dải, theo thứ tự này', places=['góc', 'mép', 'chính giữa'],
-               titles=['Ba bàn cờ sáu hàng sáu cột: hai cột sắt ở ô trắng, hai cột sắt cạnh nhau, và bốn cột sắt quanh một căn phòng nhỏ trong góc',
-                       'Bàn cờ sáu hàng sáu cột với hai cột sắt có bánh xe ở hai góc đối nhau',
+               sizes=['năm miếng và một đồng xu', 'tám miếng và một đồng xu'], room='sàn C', strips='năm dải, theo thứ tự này', more='tám dải, theo thứ tự này', places=['góc', 'mép', 'chính giữa'],
+               titles=['Ba bàn cờ sáu hàng sáu cột: hai trụ sắt ở ô trắng, hai trụ sắt cạnh nhau, và bốn trụ sắt quanh một căn phòng nhỏ trong góc',
+                       'Bàn cờ sáu hàng sáu cột với hai trụ sắt có bánh xe ở hai góc đối nhau',
                        'Bốn hình vẽ một dải ba đồng xu có đồng phụ bên một đầu. Sau ba cú nhảy chỉ còn đồng phụ',
                        'Mặt sàn bốn hàng bốn cột và mặt sàn năm hàng năm cột có đồng xu ở góc, ở giữa là một miếng hình móc bằng bìa',
-                       'Bên trái là mặt sàn có bốn cột sắt đã lát kín. Bên phải là mười sáu đồng xu chia thành năm dải, còn lại một đồng',
+                       'Bên trái là mặt sàn có bốn trụ sắt đã lát kín. Bên phải là mười sáu đồng xu chia thành năm dải, bên dưới là hai mươi lăm đồng chia thành tám dải. Lần nào cũng còn lại một đồng',
                        'Ba mặt sàn năm hàng năm cột, mỗi sàn có tám miếng hình móc và một đồng xu',
                        'Con mã gỗ ở giữa năm hàng năm cột, có dây nối đến từng ô trong tám ô']),
 }
@@ -80,6 +80,25 @@ def horse(s, x, y, k=1.0):
           f'fill="#a8642a" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><circle cx="-6" cy="-10" r="2" fill="{INK}"/></g>')
 
 
+def strips(s, x, y, u, plan, last):
+    """The strips with the numbers of their order, a ring round each helper, and a line from the helper to its strip."""
+    for k, (strip, _) in enumerate(plan, 1):
+        ends = sorted(strip)
+        (px, py), (qx, qy) = at(x, y, u, ends[0]), at(x, y, u, ends[2])
+        s.rect(px + 4, py + 4, qx - px + u - 8, qy - py + u - 8, '#f5f1e8', INK, 2, r=12)
+        for q in strip:
+            cx, cy = mid(x, y, u, q)
+            coin(s, cx, cy, 17)
+            s.text(cx, cy + 6, k, size=17, bold=True)
+    coin(s, *mid(x, y, u, last), 17, '#fff')
+    for helper in sorted({h for _, h in plan}):
+        px, py = mid(x, y, u, helper)
+        s.add(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="22" fill="none" stroke="{BLUE}" stroke-width="3"/>')
+    for strip, helper in plan:
+        (px, py), (qx, qy) = mid(x, y, u, helper), mid(x, y, u, strip[0])
+        s.line(px + .42 * (qx - px), py + .42 * (qy - py), px + .68 * (qx - px), py + .68 * (qy - py), BLUE, 6)
+
+
 def draw(lang, t, num):
     titles = iter(t['titles'])
     # 1: three floors
@@ -135,8 +154,8 @@ def draw(lang, t, num):
     piece(s, 284, 86, u, [(1, 1), (2, 1), (2, 2)], WOOD)
     s.save('04', lang, next(titles))
 
-    # 5: floor C and the five strips
-    s, u = Sheet(700, 308), 40
+    # 5: floor C, the five strips and the eight strips
+    s, u = Sheet(700, 640), 40
     x, y = 40, 46
     s.text(x + 3 * u, 30, t['room'], size=16, bold=True)
     ground(s, x, y, u, floor(6, 6))
@@ -144,24 +163,10 @@ def draw(lang, t, num):
         board(s, x, y, u, tuple(sorted(b)))
     for q in ROOM:
         post(s, x, y, u, q)
-    u, x, y = 56, 400, 54
-    s.text(x + 2 * u, 30, t['strips'], size=16, bold=True)
-    for k, (strip, _) in enumerate(STRIPS, 1):
-        ends = sorted(strip)
-        px, py = at(x, y, u, ends[0])
-        qx, qy = at(x, y, u, ends[2])
-        s.rect(px + 4, py + 4, qx - px + u - 8, qy - py + u - 8, '#f5f1e8', INK, 2, r=12)
-        for q in strip:
-            coin(s, *mid(x, y, u, q), 17)
-            cx, cy = mid(x, y, u, q)
-            s.text(cx, cy + 6, k, size=17, bold=True)
-    coin(s, *mid(x, y, u, (4, 1)), 17, '#fff')
-    for helper in sorted({h for _, h in STRIPS}):
-        px, py = mid(x, y, u, helper)
-        s.add(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="22" fill="none" stroke="{BLUE}" stroke-width="3"/>')
-    for strip, helper in STRIPS:
-        (px, py), (qx, qy) = mid(x, y, u, helper), mid(x, y, u, strip[0])
-        s.line(px + .42 * (qx - px), py + .42 * (qy - py), px + .68 * (qx - px), py + .68 * (qy - py), BLUE, 6)
+    s.text(512, 30, t['strips'], size=16, bold=True)
+    strips(s, 400, 54, 56, STRIPS, (4, 1))
+    s.text(350, 326, t['more'], size=16, bold=True)
+    strips(s, 210, 346, 56, MORE, (3, 3))
     s.save('05', lang, next(titles))
 
     # 6: hooks on five by five

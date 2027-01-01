@@ -136,6 +136,14 @@ if __name__ == '__main__':
             assert fails == bool(shut_corner(two + other))
             bad += fails
     assert (total, bad) == (23409, 540) and total == (18 * 17 // 2) ** 2 and bad == 4 * (17 * 16 // 2) - 4
+    # the third task: three posts on the neighbours of an edge square, three on the other colour, not on that square, no corner shut in
+    for e in (q for q in floor(6, 6) if len(sides(q)) == 3):
+        good = 0
+        for other in combinations([q for q in floor(6, 6) if black(q) == black(e) and q != e], 3):
+            posts = (*sides(e), *other)
+            assert len(set(posts)) == 6 and sum(map(black, posts)) == 3 and len(boards(posts)) < 15
+            good += not shut_corner(posts)
+        assert good > 500
     # coins
     assert [fewest(n) for n in (2, 3)] == [1, 2]
     for n, strips, last in ((4, STRIPS, (4, 1)), (5, MORE, (3, 3))):
