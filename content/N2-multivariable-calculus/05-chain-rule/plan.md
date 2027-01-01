@@ -11,7 +11,7 @@ The question of the chapter: one thing changes a second thing, and the second ch
 | 5.1 The total form | A function of a function: the clock gives the place, the place gives the cold | If no place becomes colder, nobody becomes colder | The masts keep their numbers, and the thermometer in the cabin falls |
 | 5.1 | Minutes times metres per minute times degrees per metre, for each direction, and then the sum: $-0.6-1.2=-1.8$ | Add the slopes and multiply by the whole speed | Oliver calculates 3.2 degrees per minute |
 | 5.1 | The rate is the gradient here times the velocity now, as in a dot product. Along a line of equal cold it is 0 | Who moves, feels a change | Cabin 2 goes through the same place and its thermometer rests |
-| 5.1 | The mistake is small compared with the step. It has two sources, one from each machine, and nobody divides by the move of the cabin | Small mistakes may be forgotten because they are small | The mistake 0.0001806 is taken apart |
+| 5.1 | The mistake is small compared with the step. It has two sources, one from each machine | Small mistakes may be forgotten because they are small | The mistake 0.0001806 is taken apart |
 | 5.1 | The slopes are taken where the cabin is | Any slope will do | The table of the map |
 | 5.1 | Partial derivatives are not enough, the outer function must be differentiable | Two slopes know all directions | The spring, where east and north say 0 and the way between them loses half a degree |
 | 5.1 | The product rule is a chain rule | A product needs a rule of its own | $xy$ with $x=2t$, $y=3t^2$ |
@@ -27,7 +27,7 @@ The question of the chapter: one thing changes a second thing, and the second ch
 | 5.3 | On a contour line the change is 0, so the gradient is square to it | The path along the slope is found by trying | The level path of the mule |
 | 5.3 | Implicit differentiation: $-F_x/F_y$ where $F_y\ne0$. That the path exists is taken on trust until Chapter 8 | One must first solve for $y$ | The mule path at $(\frac12,0)$, and a place where it runs due north |
 | 5.4 Mean value theorem | On a straight way some place has exactly the mean slope | The mean slope is at the middle | From the hut 1 km to the east: 200 metres per km at 0.577 km |
-| 5.4 | For several values at once there is no such place | Mean velocity 0 means a moment of rest | The great wheel of the cable |
+| 5.4 | For several values at once there is no such place | Mean velocity 0 means a moment of rest | An old wheel that a small motor turns |
 | 5.4 | The inequality stays true: change at most the largest slope times the distance | Without the equation nothing is left | Look at the change in one direction only |
 | 5.4 | The straight way must lie in the region | Near on the map is near in height | The ramp that winds round a tower |
 | 5.4 | Slope 0 everywhere gives a constant height on a connected region, and on two regions it gives two constants | Flat means equally high | Two meadows |
