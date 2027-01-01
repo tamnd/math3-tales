@@ -45,13 +45,13 @@ Now Euclid wakes up after all, because somebody is talking about him. He stretch
 
 "Four hundred and twelve," reads Alice. "Three hundred and eighty-nine."
 
-They want to lift the crate with four hundred and twelve rods onto the cart. Then the professor comes round the corner and pushes a third crate in front of him. He had forgotten it.
+So the cat's crate may go. But who comes round the corner? The professor! He is pushing a third crate. He had forgotten it.
 
 *Open the blue lid first.*
 
-![The third crate stands on the right. Four here, and four there. What now?](figs/06-en.svg)
+![The third crate stands on the left. Four here, and four there. What now?](figs/06-en.svg)
 
-The big bundles cannot say it this time. So the children ask the red ones. In the third crate lie two red bundles, and in the other one there is only one.
+This time the big bundles cannot say which crate has more. So the children open the red lid. In the third crate lie two red bundles, and in the other one only one. Even nine loose rods would not make a second one.
 
 *The hundreds speak first. If they are the same, we ask the tens.*
 
@@ -74,14 +74,14 @@ No, he does not have to. That is lucky, because somebody is asleep on it again.
 
 ## Now you
 
-You need six cups and ten small slips of paper. Write each of the digits 1, 2, 3, 4 and 5 on two slips. Turn the slips over and mix them.
+You need six cups that one cannot see through, and ten small slips of paper. Write each of the digits 1, 2, 3, 4 and 5 on two slips. Turn the slips over and mix them.
 
 Somebody lays three slips in a row and puts a cup on each one. You do the same in a row below. Nobody looks at the digits. Each row is now a secret number with three digits.
 
 ![A 4 is under both cups on the left. Which cups do you lift now?](figs/08-en.svg)
 
-1. Lift the two cups on the left. Do you already know which number is greater?
-2. If you do not know it, go one place to the right. Lift two cups again.
+1. Lift the two cups on the left and turn the slips over. Do you already know which number is greater?
+2. If you do not know it, go one place to the right. Lift two cups again, and turn the slips over.
 3. Stop as soon as you know it. Say why, and only then lift the last cups.
 
 Play it a few times. How many cups have to go up?
@@ -93,6 +93,8 @@ Play it a few times. How many cups have to go up?
 > We compare two numbers with three digits from the left. First the hundreds, then the tens, then the ones. The first place where the digits are different decides.
 
 We write **389 < 412**, and that means: 389 is less than 412. Or we write **412 > 389**: 412 is greater than 389. The open side is at the greater number.
+
+![Where does the sign open?](figs/09-en.svg)
 
 ## Think about it
 
@@ -110,7 +112,7 @@ We write **389 < 412**, and that means: 389 is less than 412. Or we write **412 
 
 **If it goes wrong.** Your child may point to the largest digit, and say that 389 is more because of the eight and the nine. Do not explain the rule. Ask: "Do the eight tens fill a hundred?" Build both numbers, or draw them as large squares, lines and dots, and let your child take away what is the same in both.
 
-**Tomorrow.** Compare numbers that you meet: page numbers in two books, prices without the part after the point, the steps on a phone. Ask each time: "Which digit told you?"
+**Tomorrow.** Compare numbers that you meet: page numbers in two books, or house numbers in two streets. Ask each time: "Which digit told you?"
 
 ## History notes
 

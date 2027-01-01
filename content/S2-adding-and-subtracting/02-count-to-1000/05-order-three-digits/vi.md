@@ -5,7 +5,7 @@ quote: "Ai muốn biết dưới bụng tôi có gì thì ăn tối xong hãy qu
 by: "Mèo Euclid, nằm trên một cái nắp"
 ---
 
-Bà Greta làm nghề đan giỏ, bà cần que liễu, càng nhiều càng tốt. Hôm nay chú lừa Hanno chỉ chở cho bà được một thùng. Phải là thùng có nhiều que hơn.
+Bà Greta làm nghề đan giỏ nên cần nhiều que liễu lắm. Hôm nay chú lừa Hanno chỉ chở cho bà được một thùng. Phải là thùng có nhiều que hơn.
 
 Trước nhà để sẵn hai thùng. Thùng nào cũng có ba cái nắp. Dưới nắp xanh là các bó to, mỗi bó một trăm que. Dưới nắp đỏ là các bó đỏ, mỗi bó một chục que. Dưới nắp trơn là que lẻ.
 
@@ -29,7 +29,7 @@ Rồi cô bé mở luôn nắp xanh ở thùng của Oliver.
 
 Oliver nói: "Phải gọi mèo dậy thôi. Biết đâu dưới bụng mèo chẳng có que nào!"
 
-Alice nghĩ một lúc. Dù không có que nào, thùng của mèo vẫn có bốn trăm. Thùng của Oliver có ba trăm, thêm các bó đỏ và que lẻ. Chừng ấy có đủ làm trăm thứ tư không?
+Alice nghĩ một lúc. Dù dưới bụng mèo chẳng có que nào, thùng ấy vẫn có bốn trăm. Thùng của Oliver có ba trăm, thêm các bó đỏ và que lẻ. Chừng ấy đã gom đủ thêm một trăm chưa?
 
 Oliver làm thử. Cậu quấn một sợi dây xanh quanh các bó đỏ.
 
@@ -45,17 +45,17 @@ Nghe nhắc tới mình mãi, cuối cùng Euclid cũng dậy. Mèo ta vươn va
 
 Alice đọc: "Bốn trăm mười hai. Ba trăm tám mươi chín."
 
-Hai bạn định khiêng thùng bốn trăm mười hai que lên xe. Đúng lúc ấy, giáo sư Abel từ góc nhà đi ra, đẩy theo một thùng nữa. Ông để quên nó từ sáng.
+Vậy là thùng của mèo được đi. Nhưng ai vừa từ góc nhà đi ra thế kia? Giáo sư Abel! Ông đẩy theo thùng thứ ba. Ông để quên nó từ sáng.
 
 *Mở nắp xanh trước đã.*
 
-![Thùng thứ ba ở bên phải. Bên này bốn, bên kia cũng bốn. Làm gì bây giờ?](figs/06-vi.svg)
+![Thùng thứ ba ở bên trái. Bên này bốn, bên kia cũng bốn. Làm gì bây giờ?](figs/06-vi.svg)
 
-Lần này các bó to không trả lời được. Hai bạn hỏi sang bó đỏ. Thùng thứ ba có hai bó đỏ, thùng kia chỉ có một.
+Lần này nhìn bó to thì chưa biết thùng nào nhiều hơn. Hai bạn bèn mở nắp đỏ. Thùng thứ ba có hai bó đỏ, thùng kia chỉ có một. Dù có tới chín que lẻ cũng chẳng buộc thành bó thứ hai được.
 
-*So hàng trăm trước. Hàng trăm bằng nhau thì so hàng chục.*
+*Bó to nói trước. Bó to bằng nhau thì hỏi bó đỏ.*
 
-Vậy là thùng thứ ba được chở tới nhà bà Greta. Oliver cúi xuống, định mở nốt cái nắp cuối cùng.
+Vậy là chọn thùng thứ ba cho bà Greta. Oliver cúi xuống, định mở nốt cái nắp cuối cùng.
 
 ![Vì sao Oliver không mở được? Mà có cần mở không?](figs/07-vi.svg)
 
@@ -64,22 +64,24 @@ Không cần mở nữa. May quá, vì trên nắp lại có kẻ nằm ngủ r�
 ::: {.verse}
 **Xanh, đỏ, trơn**
 
-| Ba cái nắp đậy ba khay,
+| Này ba cái nắp, ba khay,
 | nắp xanh mở trước, đếm ngay bó to.
 | Bằng nhau? Em cũng đừng lo,
-| mở sang nắp đỏ để so chục nào.
+| mở sang nắp đỏ, đếm cho kỹ vào.
+| Vẫn còn bằng nữa thì sao?
+| Nắp trơn nói nốt bên nào nhiều hơn.
 :::
 
 ## Đến lượt em
 
-Em cần sáu cái cốc và mười mảnh giấy nhỏ. Mỗi chữ số 1, 2, 3, 4, 5 em viết lên hai mảnh. Úp các mảnh giấy xuống rồi trộn đều.
+Em cần sáu cái cốc nhựa hoặc cốc giấy, loại không nhìn xuyên qua được, và mười mảnh giấy nhỏ. Mỗi chữ số 1, 2, 3, 4, 5 em viết lên hai mảnh. Úp các mảnh giấy xuống rồi trộn đều.
 
 Một người đặt ba mảnh giấy thành một hàng, trên mỗi mảnh úp một cái cốc. Em làm một hàng giống thế ở bên dưới. Không ai được nhìn chữ số. Mỗi hàng bây giờ là một số bí mật có ba chữ số.
 
 ![Dưới hai cốc bên trái đều là số 4. Bây giờ em nhấc hai cốc nào?](figs/08-vi.svg)
 
-1. Nhấc hai cốc ngoài cùng bên trái. Em đã biết số nào lớn hơn chưa?
-2. Nếu chưa biết, em sang bên phải một chỗ và nhấc hai cốc tiếp theo.
+1. Nhấc hai cốc ngoài cùng bên trái, rồi lật hai mảnh giấy lên. Em đã biết số nào lớn hơn chưa?
+2. Nếu chưa biết, em sang bên phải một chỗ và nhấc hai cốc tiếp theo, rồi lật giấy lên.
 3. Biết rồi thì dừng lại ngay. Nói vì sao em biết, rồi mới nhấc các cốc còn lại.
 
 Em chơi thêm vài lần nhé. Mỗi lần phải nhấc mấy cốc?
@@ -91,6 +93,8 @@ Em chơi thêm vài lần nhé. Mỗi lần phải nhấc mấy cốc?
 > So sánh hai số có ba chữ số, ta đi từ trái sang phải: hàng trăm trước, rồi hàng chục, rồi hàng đơn vị. Gặp hai chữ số khác nhau đầu tiên là biết số nào lớn hơn.
 
 Ta viết **389 < 412**, đọc là 389 bé hơn 412. Ta cũng viết được **412 > 389**, đọc là 412 lớn hơn 389. Phía mở rộng của dấu quay về số lớn hơn.
+
+![Dấu này mở rộng về phía nào?](figs/09-vi.svg)
 
 ## Thử nghĩ xem
 
@@ -104,11 +108,11 @@ Ta viết **389 < 412**, đọc là 389 bé hơn 412. Ta cũng viết được *
 
 ## Dành cho người lớn
 
-**Ý chính.** Hai khay đỏ và trơn nhiều nhất chỉ chứa được 99 que, nên một trăm luôn nhiều hơn tất cả số chục và số đơn vị ấy. Vì vậy chữ số bên trái được hỏi trước, và chữ số tiếp theo chỉ cần đến khi các chữ số trước bằng nhau. Quy tắc này so theo từng hàng, nên hai số phải có cùng số chữ số. Nếu một số ít chữ số hơn, như 98 và 102, thì hàng trăm còn thiếu là một khay trống.
+**Ý chính.** Hai khay đỏ và trơn nhiều nhất chỉ chứa được 99 que, nên một trăm luôn nhiều hơn tất cả số chục và số đơn vị ấy. Vì vậy chữ số bên trái được hỏi trước, các chữ số trước bằng nhau thì mới phải xem chữ số tiếp theo. Quy tắc này so theo từng hàng, nên hai số phải có cùng số chữ số. Nếu một số ít chữ số hơn, như 98 và 102, thì hàng trăm còn thiếu là một khay trống.
 
-**Khi bé nhầm.** Có thể bé chỉ vào chữ số lớn nhất và nói 389 nhiều hơn vì có 8 và 9. Bạn đừng vội giảng quy tắc. Hãy hỏi: "Tám chục đã đủ một trăm chưa?" Cùng bé xếp cả hai số, hoặc vẽ bằng hình vuông to, gạch dài và chấm, rồi để bé bớt đi những phần giống nhau ở hai bên.
+**Khi bé nhầm.** Có thể bé chỉ vào chữ số lớn nhất và nói 389 nhiều hơn vì có 8 và 9. Đừng vội giảng quy tắc. Hãy hỏi: "Tám chục đã đủ một trăm chưa?" Cùng bé xếp cả hai số, hoặc vẽ bằng hình vuông to, gạch dài và chấm, rồi để bé bớt đi những phần giống nhau ở hai bên.
 
-**Ngày mai.** So sánh những số gặp trong ngày: số trang của hai quyển sách, số nhà hai bên phố, số bước chân trên điện thoại. Mỗi lần đều hỏi bé: "Chữ số nào cho con biết?"
+**Ngày mai.** So sánh những số gặp trong ngày: số trang của hai quyển sách, số nhà ở hai con phố. Mỗi lần đều hỏi bé: "Chữ số nào cho con biết?"
 
 ## Ghi chú lịch sử
 
