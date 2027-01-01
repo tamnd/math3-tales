@@ -108,11 +108,11 @@ def draw(lang, t, num):
     cloth(s, '#e2e9cf')
     s.line(350, 28, 350, 302, '#8a8a8a', 2.5, '4 9')
     shades = ('brown', 'white', 'grey')
-    spots = [(72 + 104 * i, 210) for i in range(3)], [(420 + 104 * (i % 3), 146 + 142 * (i // 3)) for i in range(6)]
+    spots = [(64 + 110 * i, 210) for i in range(3)], [(416 + 110 * (i % 3), 146 + 142 * (i // 3)) for i in range(6)]
     for places, (hens, eggs) in zip(spots, (FEW, MANY), strict=True):
         assert len(places) == hens
         for i, (x, y) in enumerate(places):
-            s.add(hen(x, y - 46, .9, 1, shades[i % 3], sit=True), nest(x, y, eggs, .88))
+            s.add(hen(x, y - 46, .9, 1, shades[i % 3], sit=True), nest(x, y, eggs, .84))
     s.save('07', lang, t['hens'])
 
     # 8: at home
