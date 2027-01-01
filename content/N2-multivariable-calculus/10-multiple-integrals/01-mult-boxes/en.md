@@ -38,7 +38,7 @@ $$L=\frac{36}{16}\cdot\frac1{16}=\frac9{64},\qquad U=\frac{100}{16}\cdot\frac1{1
 
 The number $L$ is called a **lower sum**, and $U$ an **upper sum**. A lower sum adds, field by field, the lowest height times the area. An upper sum adds the highest height times the area. A cubic metre has $1000$ litres, so the milkman had boxes for $140.625$ litres and Oliver had boxes for $390.625$. At one glass for ten litres this makes $14$ full glasses against $39$.
 
-Neither number was the volume. But whatever the volume is, it lies between them.
+The volume of the snow lies between these two numbers.
 
 ## The cat loses her place
 
@@ -48,7 +48,9 @@ Then Alice halved every strip. Look at one field, from $\frac12$ to $\frac34$ in
 
 ![Figure 3. One field before and after the cut, seen from the south-east. The lower lids can only rise, and the upper lids can only sink. The heights are in sixty-fourths of a metre.](figs/03-en.svg)
 
-So a finer net never makes the lower sum smaller, and it never makes the upper sum larger. Alice calculated both for several nets. With $n$ strips in each direction the lowest heights are a little multiplication table, and its sum is $(0+1+\dots+(n-1))^2$. This gives the two formulas in the last row.
+A net is called **finer** than another one if it keeps all the old lines and has new ones as well. Then each old field is cut into parts, and the same thought holds for each of them. So a finer net never makes the lower sum smaller, and it never makes the upper sum larger.
+
+Alice calculated both sums for several nets. From $1$ strip to $2$, $4$ and $8$, each net is finer than the one before. The net with $100$ strips does not keep the lines of the net with $8$, but its sums can be calculated all the same. With $n$ strips in each direction the lowest heights are a little multiplication table, and its sum is $(0+1+\dots+(n-1))^2$. This gives the two formulas in the last row.
 
 | Strips in each direction | Lower sum | Upper sum | Room for the cat |
 |---|---:|---:|---:|
@@ -82,11 +84,11 @@ The last column is the difference of the two sums. In the last row it is $\frac{
 
 ## The only number that is left
 
-Which number may stay? It must be at least as large as every lower sum and at most as large as every upper sum. Look at the two formulas: $\frac{n-1}{2n}$ is always below $\frac12$, and $\frac{n+1}{2n}$ is always above it. So their squares have $\frac14$ between them, for every $n$. And no second number can be there too. If another one stood at a distance of one litre from $\frac14$, both would have to fit into every gap, but with $2000$ strips the whole gap is half a litre. For a smaller distance one takes a finer net.
+Which number may stay? It must be at least as large as every lower sum and at most as large as every upper sum. Look at the two formulas: $\frac{n-1}{2n}$ is always below $\frac12$, and $\frac{n+1}{2n}$ is always above it. So their squares have $\frac14$ between them, for every $n$. And no second number can be there too. If another one stood at a distance of one litre from $\frac14$, both would have to fit into every gap, but with $2000$ strips the whole gap is half a litre. For a smaller distance one takes more strips.
 
 ![Figure 4. The lower sums come from the left and the upper sums from the right. Only the number 1/4 is between them on every net.](figs/04-en.svg)
 
-There was one more doubt, and it was the milkman's. He and Oliver had used the same net. What if each of them had drawn his own? Could a lower sum on one net be larger than an upper sum on another? Alice laid both nets on the same floor and kept the lines of both. This common net is finer than each of the two, so the lower sum of the milkman can only have risen on the way to it, and the upper sum of Oliver can only have sunk. On the common net itself each lower lid is under its upper lid. Therefore:
+There was one more doubt, and it was the milkman's. He and Oliver had used the same net. What if each of them had drawn his own? Could a lower sum on one net be larger than an upper sum on another? Alice laid both nets on the same floor and kept the lines of both. This common net keeps all lines of both, so it is finer than each of the two. Therefore the lower sum of the milkman can only have risen on the way to it, and the upper sum of Oliver can only have sunk. On the common net itself each lower lid is under its upper lid. Put together, this says:
 
 $$0.1406\le0.162\le0.357\le0.4444$$
 
@@ -98,7 +100,7 @@ So here is what we mean by the volume under a bent top. If there is exactly one 
 
 $$\iint_Q xy\,dA=\frac14$$
 
-The $dA$ recalls the small areas that the heights were multiplied with. In N1 a curved area was caught between thin boards below and above. The boards have now become boxes.
+The $dA$ recalls the small areas that the heights were multiplied with. In N1, the volume on functions of one variable, a curved area was caught between thin boards below and above. The boards have now become boxes.
 
 To see whether an integral exists, nobody has to know it first. It is enough that the cat can be driven out: for each small amount, however small, there is a net whose upper sum and lower sum differ by less. This is **Riemann's test**. It works in the other direction as well. If one number is the only one between, the lower sums come as near to it as you like, and so do the upper sums, and a common net brings both near at once.
 
@@ -108,11 +110,13 @@ One condition was hidden in all this. The snow had a highest and a lowest depth 
 
 The milkman did not wish to look for the lowest place of every field for the rest of his days. Is it enough to push in one rod anywhere in each field, and to multiply that depth by the area? The depth at any place is at least the lowest one and at most the highest one of its field. So the sum of these products, which is called a **Riemann sum**, lies between $L$ and $U$, wherever the rods go in. On the net with $100$ strips every such sum is within ten litres of the truth.
 
-![Figure 6. One rod in the middle of each of the 16 fields, with the depths in sixty-fourths of a metre. Each depth times the area 1/16, added up, lies between the lower and the upper sum.](figs/06-en.svg)
+Alice tried it with the coarse net of $16$ fields and put her rods into the middles. The depths were $1$, $3$, $5$ and $7$ sixty-fourths of a metre in the south row, and in the four rows together they made $16+48+80+112=256$ sixty-fourths, which is $4$ metres. Times $\frac1{16}$ this gives $\frac14$, exactly the volume. So much luck is rare, and we come back to it in Tale 10.7.
+
+![Figure 6. One rod in the middle of each of the 16 fields. The map shows the depths that the rods measure, in sixty-fourths of a metre. Together they are 256.](figs/06-en.svg)
 
 This is how one finds the water in a reservoir. Nobody lifts the lake out. One rows across it on a net of lines, lets down a weight at each crossing, and adds depth times area.
 
-And nothing forces us to stop at two directions. Cut a chest into small crates, to the east, to the north and upwards. If the snow in it weighs more at the bottom than at the top, take the lowest and the highest weight of one litre in each crate, multiply by the volume of the crate, and add. Between all these sums is the weight of the snow in the chest, and it is a **triple integral**, written with three signs as $\iiint f\,dV$. The function $f$ is now a weight for each litre and no longer a height, but the sums are made in the same way. All such integrals, with two, three or more directions, are called **multiple integrals**.
+And nothing forces us to stop at two directions. Cut a chest into small crates, to the east, to the north and upwards. Near the bottom the snow is pressed together, and there it has a higher density, which means more kilograms per litre. Take the lowest and the highest density in each crate, multiply by the volume of the crate, and add. Between all these sums is the mass of the snow in the chest, and it is a **triple integral**, written with three signs as $\iiint f\,dV$. The function $f$ is now a density and no longer a height, but the sums are made in the same way. All such integrals, with two, three or more directions, are called **multiple integrals**.
 
 ## The road so far
 
@@ -129,7 +133,7 @@ A quarter of a cubic metre is $250$ litres, so Oliver got $25$ glasses. He drank
 | The lower ones climb till they nearly are there.
 | The volume's between them, whoever designed
 | The net on the floor, be it wide, be it small.
-| When one number only is left, have it signed,
+| When only one number is left, have it signed,
 | For that is the snow in the room, wall to wall.
 :::
 
@@ -141,7 +145,7 @@ But the milkman was not happy yet. This heap had been a tame one. Its lowest and
 >
 > **Net:** a net $P$ cuts both sides of $Q$ into finitely many intervals, and so $Q$ into fields $R$. The areas $v(R)$ of all fields add up to $v(Q)$.
 >
-> **Lower and upper sum:** let $m_R$ be the largest number that no value of $f$ on $R$ is below, and $M_R$ the smallest number that no value of $f$ on $R$ is above. Then
+> **Lower and upper sum:** let $m_R$ be the largest number with $m_R\le f(x,y)$ everywhere on $R$, and $M_R$ the smallest number with $f(x,y)\le M_R$ everywhere on $R$. Then
 >
 > $$L(f,P)=\sum_R m_R\,v(R),\qquad U(f,P)=\sum_R M_R\,v(R)$$
 >
@@ -159,7 +163,7 @@ How to read the signs: $[a,b]$ is the piece of a line from $a$ to $b$ with both 
 |---|---|---|
 | Lower sum | The milkman's boxes lie inside the snow | A number that is not too large |
 | Upper sum | Oliver's boxes cover the snow | A number that is not too small |
-| Finer net | Lower lids rise, upper lids sink | Bring the two numbers together |
+| Finer net: old lines stay, new ones are added | Lower lids rise, upper lids sink | Bring the two numbers together |
 | Common net | The lines of both nets on one floor | Compare sums of different nets |
 | Integral | The only number that is left between the lids | Say what the volume is |
 | Riemann's test | The cat is driven out | See that the volume exists before one knows it |

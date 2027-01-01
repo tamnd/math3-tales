@@ -22,7 +22,7 @@ TEXT = {
         before='trước', after='sau', low='nắp dưới', high='nắp trên', strips='n = {}', gap='khe hở', ls='tổng dưới', us='tổng trên',
         a='lưới của ông bán sữa', b='lưới của Oliver', c='lưới chung', fields='{} ô',
         road=[('Chia sàn', 'thành các ô'), ('Thấp nhất, cao nhất', 'của mỗi ô'), ('Hai tổng', 'L và U'), ('Lưới mịn hơn', 'L tăng, U giảm'),
-              ('Lưới chung', 'mọi L không quá mọi U'), ('Còn lại một số', 'tích phân')],
+              ('Lưới chung', 'L nào cũng ≤ U nào'), ('Còn lại một số', 'tích phân')],
         titles=['Tuyết có chiều cao xy và bản đồ sàn phòng', 'Mười sáu hộp nằm trong tuyết và mười sáu hộp trùm lên tuyết',
                 'Một ô trước và sau khi cắt làm bốn', 'Tổng dưới và tổng trên với 1, 2, 4, 8 và 16 dải',
                 'Hai tấm lưới và lưới chung', 'Mỗi ô một que đo', 'Con đường của truyện']),
