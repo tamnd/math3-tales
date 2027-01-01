@@ -1,47 +1,65 @@
-"""Checks each number of N2 1.4: the iron box, the three ropes, the walk around the clock, the reason, the puzzles and the play."""
-from math import asin, cos, degrees, hypot, isclose, radians, sin, sqrt
+"""The numbers of N2 1.4: the washed map, how far it stretches, and where such a number is missing."""
+from math import atan2, cos, degrees, dist, hypot, isclose, pi, radians, sin, sqrt
 
-BOX = ((1, 2), (2, 1))
-
-
-def work(m, p): return tuple(sum(a*b for a, b in zip(r, p, strict=True)) for r in m)
-def pull(deg): return cos(radians(deg)), sin(radians(deg))   # along, down; 0 is three o'clock and 90 is six o'clock
-def rope(deg, m=BOX): return hypot(*work(m, pull(deg)))
+G = (1 + sqrt(5)) / 2
+ANGLES = (0, 45, 58.28, 90, 148.28)
+ROAD = (3, 4)
 
 
-# the tag, and the two main directions
-assert max(max(r) for r in BOX) == 2 and 100*2 == 200
-assert work(BOX, (1, 0)) == (1, 2) and work(BOX, (0, 1)) == (2, 1) and round(100*sqrt(5)) == 224 and 200 < 224 < 250
+def wash(x, y):
+    """The upper bar slides to the east: each place goes east by as much as it lies north."""
+    return x + y, y
 
-# around the clock: half an hour is 15 degrees
-HOURS = {'3': 0, '4': 30, '4:30': 45, '5': 60, '6': 90, '7': 120, '7:30': 135, '8': 150, '9': 180}
-seen = {h: round(rope(d), 2) for h, d in HOURS.items()}
-assert seen == {'3': 2.24, '4': 2.91, '4:30': 3.0, '5': 2.91, '6': 2.24, '7': 1.24, '7:30': 1.0, '8': 1.24, '9': 2.24}, seen
-assert 24*15 == 360 and all(isclose(rope(d), rope(d+180)) for d in range(180))
-assert work(BOX, (1, 1)) == (3, 3) and isclose(rope(45), 3) and isclose(rope(135), 1) and work(BOX, (1, -1)) == (-1, 1)
 
-# the reason: nine times the square, minus something that is never below nought
-for x in range(-7, 8):
-    for y in range(-7, 8):
-        p, q = work(BOX, (x, y))
-        assert p*p+q*q == 9*(x*x+y*y)-4*(x-y)**2
-assert 9*2-0 == 3*3+3*3 and 9*1-4 == 5
+def unwash(x, y):
+    return x - y, y
 
-# the ropes, the list of Edmund, and the cat
-assert round(100*sqrt(1+4+4+1)) == 316 and 300 < 310 < 316 < 320 and 104*3 == 312 > 310 and 103*3 < 310
-edge = degrees(asin((2.5**2-5)/4))/2
-assert 9 < edge < 9.2 and isclose(rope(edge), 2.5) and isclose(rope(90-edge), 2.5)   # nine degrees from straight down are enough
-assert 2*3 == 6 and 10*3 == 30
 
-# the puzzles
-A = ((3, 0), (0, -5))
-assert round(max(rope(d, A) for d in range(360)), 9) == 5 and round(max(rope(d, ((0, -1), (1, 0))) for d in range(360)), 9) == 1
-ONES = ((1, 1), (1, 1))
-assert isclose(max(rope(d, ONES) for d in range(360)), 2) and isclose(rope(45, ONES), 2) and sqrt(4) == 2
+def stretch(deg):
+    return hypot(*wash(cos(radians(deg)), sin(radians(deg))))
 
-# the play: steps of 1 degree. Most, least, the edge of the rope of 250, and the wish that cannot be met
-R = {d: rope(d) for d in range(360)}
-assert max(R, key=R.get) in (45, 225) and min(R, key=R.get) in (135, 315) and max(R.values()) < 3.0001 and 3.16 > 3.1
-assert R[81] < 2.5 < R[80] and R[9] < 2.5 < R[10] and round(100*R[81]) == 250
-assert {d for d in range(180) if R[d] > 2.995} == set(range(42, 49)) and {d for d in range(180) if R[d] < 1.005} == set(range(133, 138))
-print('N2 1.4: all numbers are right')
+
+def huts(load):
+    """Four huts, and each writes down the sum of the four loads."""
+    return (sum(load),) * 4
+
+
+if __name__ == '__main__':
+    assert wash(1, 0) == (1, 0) and wash(0, 1) == (1, 1) and wash(*ROAD) == (7, 4)
+    assert round(hypot(7, 4), 2) == 8.06 and round(hypot(7, 4) / 5, 3) == 1.612
+    assert round(sqrt(2), 3) == 1.414 and round(sqrt(5 / 2), 3) == 1.581 and isclose(stretch(45), sqrt(5 / 2))
+    assert [round(stretch(a), 3) for a in ANGLES] == [1, 1.581, 1.618, 1.414, .618]
+    # the largest is G, by trying and by the two reasons of the tale
+    tried = [stretch(k / 100) for k in range(36000)]
+    assert isclose(max(tried), G, rel_tol=1e-8) and isclose(min(tried), 1 / G, rel_tol=1e-6)
+    assert isclose(1 + G, G * G) and round(G, 3) == 1.618 and round(1 / G, 3) == .618 and round(degrees(atan2(G, 1)), 1) == 58.3
+    assert isclose(dist(wash(1, G), (G * G, G)), 0, abs_tol=1e-12) and isclose(hypot(*wash(1, G)) / hypot(1, G), G)
+    for x in range(-4, 5):
+        for y in range(-4, 5):
+            assert isclose(G**2 * (x * x + y * y) - (x + y)**2 - y * y, G * (x - y / G)**2, abs_tol=1e-9)
+            assert isclose(hypot(*unwash(*wash(x, y))), hypot(x, y))
+    # the cheap number
+    assert round(sqrt(1 + 1 + 0 + 1), 3) == 1.732 and max(tried) < sqrt(3)
+    # back again
+    back = max(hypot(*unwash(cos(k / 1000), sin(k / 1000))) for k in range(6284))
+    assert isclose(back, G, rel_tol=1e-6) and round(G * G, 3) == 2.618
+    assert round(8.06 / G, 2) == 4.98 and round(8.06 * G, 1) == 13.0
+    # the area is kept, and the longest and the shortest stand at a right angle before and after
+    assert isclose(G * (1 / G), 1) and isclose(G**2 - 1, G) and isclose(G**2 - 2, 1 / G)
+    one, two = (1, G), (-G, 1)
+    for a, b in ((one, two), (wash(*one), wash(*two))):
+        assert isclose(a[0] * b[0] + a[1] * b[1], 0, abs_tol=1e-12)
+    assert isclose(hypot(*wash(*two)) / hypot(*two), 1 / G)
+    # four huts
+    assert huts((1, 1, 1, 1)) == (4, 4, 4, 4) and hypot(1, 1, 1, 1) == 2 and hypot(4, 4, 4, 4) == 8 and sqrt(16) == 4
+    # waves of height 1: with k waves on a length of 1 the steepest place is 2 pi k
+    for k in (1, 2, 5):
+        steps = 200000
+        steep = max((sin(2 * pi * k * (i + 1) / steps) - sin(2 * pi * k * i / steps)) * steps for i in range(0, steps, 7))
+        assert isclose(steep, 2 * pi * k, rel_tol=1e-4)
+    assert [round(2 * pi * k, 1) for k in (1, 2, 5)] == [6.3, 12.6, 31.4]
+    # the questions
+    assert max(hypot(3 * cos(k / 1000), 5 * sin(k / 1000)) for k in range(6284)) < 5.0000001
+    a = max(hypot(cos(k / 1000) + 2 * sin(k / 1000), 2 * cos(k / 1000) + sin(k / 1000)) for k in range(6284))
+    assert isclose(a, 3, rel_tol=1e-6) and round(sqrt(1 + 4 + 4 + 1), 2) == 3.16
+    print('ok')
