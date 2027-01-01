@@ -64,7 +64,7 @@ Oliver took the chalk and crossed out the $-1$. The powers of $-1$ are $-1,1,-1,
 |     The yard had none to show.
 | "We're one below," the paver said.
 |     "You'd bring us one, you know."
-
+|
 | He brought a path. They thanked him much
 |     And put it by the door,
 | And now the yard had none at all,
@@ -132,12 +132,12 @@ The rule was good-natured in three ways. It is **linear**: it adds multiples of 
 |     And started much too high.
 | One went from minus one to one
 |     And nobody knew why.
-
+|
 | The rule was pleased with both of them,
 |     It never asked for more,
 | And what two rows can do alone,
 |     Their sum does as before.
-
+|
 | So take two thirds, and take a third,
 |     And set the first two straight:
 | The rule itself will do the rest
