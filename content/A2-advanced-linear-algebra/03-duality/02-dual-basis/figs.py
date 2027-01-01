@@ -131,7 +131,7 @@ def swap(t, num):
     p = panel(s, t, num, 450, H1, t['pair2'], ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (NEW, GREEN, 'new2', 8, -8, 'start')))
     x, y = p(2, 0)
     s.rect(x - 8, y + 4, 16, 17, '#fff')
-    s.text(x, y + 18, num(2), size=15, color=GREY)
+    s.text(x, y + 18, num(2), size=14, colour=GREY)
     return s
 
 
