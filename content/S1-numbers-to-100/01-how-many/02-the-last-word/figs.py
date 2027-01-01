@@ -172,7 +172,7 @@ def draw(lang, t, num):
     s.add(kit.person('oliver', 76, 172, .82, 1, 60), kit.person('alice', 612, 172, .82, -1, 50))
     fleet(s, MIXED, dict(yellow=-7, blue=8, pink=-6, purple=7, white=-9, red=5), cat=True)
     for x, y in ((566, 330), (384, 340), (276, 326), (160, 330)):
-        for k, (dx, dy) in enumerate(((-12, -14), (0, -20), (12, -14))):
+        for dx, dy in ((-12, -14), (0, -20), (12, -14)):
             s.line(x + dx * .5, y + dy * .4, x + dx, y + dy, '#fff', 3.4)
     s.save('04', lang, t['cat'])
 
