@@ -18,19 +18,31 @@ Tales.start('magnus-waits', (box, lang) => {
       g.append(el('rect', { x: -14, y: -28, width: 28, height: 9, rx: 2, fill: RED, stroke: '#8e2f25', 'stroke-width': 1.5 }));
     }
     if (kind === 0) {
-      for (let i = 0; i < 10; i++) g.append(el('path', { d: `M${-25 + 5 * i} 0 V-46 L${-22.5 + 5 * i} -52 L${-20 + 5 * i} -46 V0 Z`, ...line, 'stroke-width': 1.2 }));
-      g.append(el('rect', { x: -26, y: -42, width: 52, height: 6, fill: RED }), el('rect', { x: -28, y: -28, width: 56, height: 13, rx: 2, fill: BLUE, stroke: '#1d4378', 'stroke-width': 1.5 }));
+      // ten bundles, each with its own ends and its own red band
+      for (let i = 0; i < 10; i++) {
+        const a = -26 + 5.2 * i;
+        g.append(el('rect', { x: a + .3, y: -44, width: 4.6, height: 44, ...line, 'stroke-width': .9 }));
+        for (const [b, c] of [[1.5, -45], [3.7, -45], [2.6, -48]]) g.append(el('circle', { cx: a + b, cy: c, r: 1.3, fill: '#eef0c4', stroke: STEM, 'stroke-width': .6 }));
+        g.append(el('rect', { x: a, y: -40, width: 5.2, height: 6, rx: 1, fill: RED, stroke: '#8e2f25', 'stroke-width': .7 }));
+      }
+      g.append(el('rect', { x: -28, y: -28, width: 56, height: 13, rx: 2, fill: BLUE, stroke: '#1d4378', 'stroke-width': 1.5 }));
     }
     return g;
   }
-  function magnus(x) {
-    return el('g', { transform: `translate(${x} 108)` }, el('path', { d: 'M-25 0 V-62 Q-25 -70 -16 -70 H16 Q25 -70 25 -62 V0 Z', fill: '#b94e1d' }), el('circle', { cy: -84, r: 15, fill: '#efcaa6' }),
+  // while nothing waits for him, he sits on his chair with folded arms
+  function magnus(x, sits) {
+    const g = el('g', { transform: `translate(${x} ${sits ? 130 : 108})` }), arm = { fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' };
+    if (sits) g.append(el('path', { d: 'M-34 0 V-66 H34 V0', fill: '#dfc08f', stroke: DARK, 'stroke-width': 6, 'stroke-linejoin': 'round' }));
+    g.append(el('path', { d: 'M-25 0 V-62 Q-25 -70 -16 -70 H16 Q25 -70 25 -62 V0 Z', fill: '#b94e1d' }), el('circle', { cy: -84, r: 15, fill: '#efcaa6' }),
       el('path', { d: 'M-16 -86 Q-16 -102 0 -102 Q16 -102 16 -86 Q0 -96 -16 -86 Z', fill: '#d9b051' }), el('path', { d: 'M-12 -74 Q-6 -84 0 -79 Q6 -84 12 -74 Q5 -76 0 -74 Q-5 -76 -12 -74 Z', fill: '#d9b051', stroke: '#a27d2b' }),
       el('circle', { cx: -5, cy: -87, r: 1.8, fill: INK }), el('circle', { cx: 5, cy: -87, r: 1.8, fill: INK }), el('rect', { x: -26, y: -20, width: 52, height: 10, fill: BLUE }), el('rect', { x: -7, y: -22, width: 14, height: 14, fill: GOLD, stroke: INK }));
+    if (sits) for (const d of ['M-22 -60 L-27 -34 L10 -40', 'M22 -60 L27 -32 L-10 -42']) g.append(el('path', { d, ...arm, stroke: CREAM, 'stroke-width': 14 }), el('path', { d, ...arm, stroke: '#b94e1d', 'stroke-width': 11 }));
+    if (sits) g.append(el('circle', { cx: -12, cy: -42, r: 6, fill: '#efcaa6' }));
+    return g;
   }
   function draw() {
     const wait = s.edge[0] ? 0 : s.edge[1] ? 1 : -1;
-    const kids = [el('rect', { width: 646, height: 606, rx: 10, fill: '#dfeecb' }), magnus(wait < 0 ? 323 : X[wait] + 40), el('rect', { x: 8, y: TOP - 20, width: 630, height: 288, rx: 10, fill: '#c69a68', stroke: DARK, 'stroke-width': 3 })];
+    const kids = [el('rect', { width: 646, height: 606, rx: 10, fill: '#dfeecb' }), magnus(wait < 0 ? 323 : X[wait] + 40, wait < 0), el('rect', { x: 8, y: TOP - 20, width: 630, height: 288, rx: 10, fill: '#c69a68', stroke: DARK, 'stroke-width': 3 })];
     X.forEach((x, t) => {
       kids.push(el('rect', { x, y: TOP - 8, width: WIDE, height: 264, rx: 9, fill: TRAY[t], stroke: SLOT[t], 'stroke-width': 3 }), el('rect', { x: x + 5, y: TOP - 3, width: WIDE - 10, height: 32, rx: 6, fill: '#fff', opacity: .35 }));
       for (let i = 0; i < 9; i++) {
@@ -44,7 +56,7 @@ Tales.start('magnus-waits', (box, lang) => {
     // the things that still wait on the cloth: two rows of at most five in each part
     s.hand.forEach((n, t) => { for (let i = 0; i < n; i++) kids.push(thing(t, [64, 262, 474][t] + [68, 36, 26][t] * (i % 5), 488 + 84 * Math.floor(i / 5))); });
     svg.replaceChildren(...kids);
-    svg.setAttribute('aria-label', vi ? `Khay xanh: ${s.lie[0]} bó to. Khay đỏ: ${s.lie[1]} bó. Khay gỗ: ${s.lie[2]} que lẻ. Trên tấm vải: ${s.hand[0]} bó to, ${s.hand[1]} bó, ${s.hand[2]} que lẻ. Trên mép khay: ${s.edge[0] + s.edge[1]} bó.`
+    svg.setAttribute('aria-label', vi ? `Khay xanh dương: ${s.lie[0]} bó to. Khay đỏ: ${s.lie[1]} bó. Khay gỗ: ${s.lie[2]} que lẻ. Trên tấm vải: ${s.hand[0]} bó to, ${s.hand[1]} bó, ${s.hand[2]} que lẻ. Trên mép khay: ${s.edge[0] + s.edge[1]} bó.`
       : `Blue tray: ${s.lie[0]}. Red tray: ${s.lie[1]}. Plain tray: ${s.lie[2]}. On the cloth: big bundles ${s.hand[0]}, bundles ${s.hand[1]}, loose rods ${s.hand[2]}. Waiting on an edge: ${s.edge[0] + s.edge[1]}.`);
   }
   const ended = () => !s.hand.some(n => n) && !s.edge.some(n => n);
@@ -55,7 +67,7 @@ Tales.start('magnus-waits', (box, lang) => {
     if (!s.hand[t]) { word = vi ? 'Trên tấm vải không còn thứ ấy nữa.' : 'There is none of these left on the cloth.'; return false; }
     if (s.lie[t] > 8) { word = vi ? 'Khay ấy hết rãnh rồi. Làm thế nào bây giờ?' : 'No groove is left in that tray. What now?'; return false; }
     s.lie[t]++; s.hand[t]--;
-    word = vi ? ['Một bó to nằm vào khay xanh.', 'Một bó nằm vào khay đỏ.', 'Một que nằm vào khay gỗ.'][t] : ['A big bundle lies in the blue tray.', 'A bundle lies in the red tray.', 'A rod lies in the plain tray.'][t];
+    word = vi ? ['Một bó to đã nằm trong khay xanh dương.', 'Một bó đã nằm trong khay đỏ.', 'Một que đã nằm trong khay gỗ.'][t] : ['A big bundle lies in the blue tray.', 'A bundle lies in the red tray.', 'A rod lies in the plain tray.'][t];
     return true;
   });
   // ten things of one kind, from the edge, from the cloth and from the tray, become one thing on the edge of the next tray
@@ -65,12 +77,12 @@ Tales.start('magnus-waits', (box, lang) => {
     const hand = Math.min(s.hand[t], 10 - edge);
     s.lie[t] -= 10 - edge - hand; s.hand[t] -= hand; if (t === 1) s.edge[1] = 0;
     s.edge[t - 1]++;
-    word = vi ? (t === 2 ? 'Mười que vào dây đỏ. Bó mới chờ trên mép khay đỏ.' : 'Mười bó vào dây xanh. Bó to chờ trên mép khay xanh.') : (t === 2 ? 'Ten rods are in a red band. The new bundle waits on the edge of the red tray.' : 'Ten bundles are in a blue band. The big bundle waits on the edge of the blue tray.');
+    word = vi ? (t === 2 ? 'Em đã buộc mười que bằng dây đỏ. Bó mới chờ trên mép khay đỏ.' : 'Em đã buộc mười bó bằng dây xanh dương. Bó to chờ trên mép khay xanh dương.') : (t === 2 ? 'Ten rods are in a red band. The new bundle waits on the edge of the red tray.' : 'Ten bundles are in a blue band. The big bundle waits on the edge of the blue tray.');
     return true;
   });
   const give = () => turn(() => {
     const t = s.edge[0] ? 0 : 1;
-    if (!s.edge[t]) { word = vi ? 'Magnus vẫn ngồi chờ. Trên mép khay chưa có bó nào cho ông.' : 'Magnus waits. No edge has a bundle for him.'; return false; }
+    if (!s.edge[t]) { word = vi ? 'Magnus vẫn ngồi chờ. Trên mép khay chưa có bó nào cho ông.' : 'Magnus stays on his chair. No edge has a bundle for him.'; return false; }
     if (s.lie[t] > 8) { word = vi ? 'Magnus nhấc bó que lên, nhìn quanh rồi lại đặt xuống mép khay. Hết rãnh rồi. Em đếm cả bó ấy nữa xem.' : 'Magnus lifts the bundle, looks round and puts it back on the edge. No groove is left. Count this bundle too.'; return false; }
     s.edge[t] = 0; s.lie[t]++;
     word = vi ? 'Magnus đặt bó que vào rãnh.' : 'Magnus lays it in a groove.';

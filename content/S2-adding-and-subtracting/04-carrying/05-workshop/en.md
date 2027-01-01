@@ -5,21 +5,21 @@ quote: "He has dropped me four times. I think it is his way of saying hello."
 by: "a pea"
 ---
 
-Oliver has walked a long way today, and his legs are tired. And there stands Magnus, as tall as a door. The giant carries big bundles round as if they were hats.
+Oliver has walked a long way today, and his legs are tired. And there stands Magnus, as tall as a door. The giant carries big bundles round, one in each hand.
 
-But Magnus carries only what is tied in tens. So Oliver puts a red band round his coat and lifts up his arm.
+But Magnus carries only what is tied in tens. So Oliver puts a red band round his coat and holds up both arms.
 
 Magnus looks at the band for a long time. He is a fair man. Then he shakes his head.
 
-![Why does Magnus not carry Oliver? Who is missing?](figs/01-en.svg)
+![Why does Magnus not carry Oliver?](figs/01-en.svg)
 
-The answer stands at the end of the page. Before that you can play, make something and puzzle. Choose one thing for today.
+The answer stands at the end of the page. Before that you can play, make something and puzzle. Choose one thing for today. Bands and ribbons are for the straws, and not for fingers or necks. Oliver's band is a wide one and lies over his coat.
 
 ## The laboratory
 
 ### Magnus sits and waits
 
-On the screen lies a number on the table, and a second one lies on a cloth. Bring everything into the trays. At the end the cloth is empty, and no bundle waits on an edge.
+One number lies on the table, and a second one lies on a cloth. Bring everything into the trays. At the end the cloth is empty, and no bundle waits on an edge.
 
 Magnus helps, but he takes only what has a band. Will he have to get up? Guess first.
 
@@ -29,30 +29,30 @@ Magnus helps, but he takes only what has a band. Will he have to get up? Guess f
 On the real table: take three plates, straws, rubber bands and a ribbon. Lay the first number on the plates and the second one in front of them. One of you lays and ties. The other one is Magnus: he sits with folded arms and gets up only for something that has just been tied. He puts it on the edge of the next plate, and then beside the others.
 :::
 
-There are four sums on the buttons. This table is for the grown-up, or for playing on paper.
+These are four good sums for it. The table is for the grown-up, who can also see here how many straws a sum needs.
 
-| The sum | Loose ones together | Does Magnus get up? | The number at the end |
+| The sum | Loose ones together | Does Magnus get up? | Straws that you need |
 | --- | --- | --- | --- |
-| 34 + 25 | nine | No, he sits all the time. | 59 |
-| 58 + 24 | twelve | Once, with a bundle. | 82 |
-| 263 + 154 | seven | Once, with a big bundle. | 417 |
-| 452 + 48 | ten | Two times, first with a bundle and then with a big one. | 500 |
+| 34 + 25 | nine | No, he sits all the time. | 5 bundles, 9 loose ones |
+| 58 + 24 | twelve | Once, with a bundle. | 7 bundles, 12 loose ones |
+| 263 + 154 | seven | Once, with a big bundle. | 3 big bundles, 11 bundles, 7 loose ones |
+| 452 + 48 | ten | Two times, first with a bundle and then with a big one. | 4 big bundles, 9 bundles, 10 loose ones |
 
-In the last sum only nine bundles lie in the red tray, and still it is too small. Why?
+For the last two sums the big bundles can be rolls of paper with 100 written on them. A question for you: in the sum 452 + 48 there are only five bundles and four bundles, and that is nine. Still Magnus gets up with a big bundle. Why?
 
 ### Throw and tie, a game for two
 
 You need two dice, a box with about 125 cotton buds, and twelve rubber bands. All the cotton buds lie in the middle.
 
 1. Take turns. The one who throws adds the spots of both dice and takes just as many cotton buds from the middle.
-2. Nobody may have more than nine loose ones. So tie ten, as soon as there are ten. Sometimes one needs two bands at once.
+2. Nobody may have more than nine loose ones. So tie ten, as soon as there are ten. Sometimes you need two bands at once.
 3. Before you throw, say how many more loose ones you need for the next bundle.
-4. The first one with five bundles calls "Magnus!". If that is the one who began, the other one may throw once more.
-5. If only one of you has five bundles then, that one has won. If both have five or more, count everything: who has more wins. If it is the same, both have won.
+4. The first one with five bundles calls "Magnus!". Both must have had the same number of throws. So if the one who began has called, the other one throws once more.
+5. Then count everything. Who has more wins. If it is the same, both have won.
 
 Next time the other one begins.
 
-![Eight are loose, and the dice show four and three. What lies there after this throw?](figs/03-en.svg)
+![One bundle and eight loose ones lie here, and the dice show four and three. What lies there after this throw?](figs/03-en.svg)
 
 For a long evening take about 230 cotton buds and 24 bands, and play to ten bundles. Then the winner ties a ribbon round them.
 
@@ -64,9 +64,9 @@ You need a hundred straws or cotton buds, ten rubber bands and a long blue ribbo
 2. Lay the ten bundles close together. The grown-up holds them tight.
 3. You put the ribbon round and tie a bow.
 
-![Alice has used just such ten bundles and a ribbon. How many straws is she holding now?](figs/04-en.svg)
+![Alice has made one. How many bundles are in her ribbon? How many straws is that?](figs/04-en.svg)
 
-Carry it once round the table. Then put it beside one single straw. So large is the difference between a 1 on the left and a 1 on the right in the number 101.
+Carry it once round the table. Then put one single straw beside it. Together that is 101. The 1 on the left is the big bundle. The 1 on the right is the straw.
 
 ## Puzzles
 
@@ -76,7 +76,7 @@ The answers stand at the end of the page. They can wait.
 
 ![For which cloth does Magnus have to get up?](figs/05-en.svg)
 
-**2. Somebody is sitting there.** Look at the trays, and at their edges too.
+**2. A quick look.** Two trays, and no cloth.
 
 ![How many rods are these?](figs/06-en.svg)
 
@@ -92,15 +92,15 @@ The answers stand at the end of the page. They can wait.
 
 **6. Only two.** 498 rods lie on the table, and two come. How many bands do you need? What is the number?
 
-**7. Four cards.** On four cards stand the digits 3, 5, 7 and 8. Lay two numbers with them, each with two digits, and add them. What is the largest sum that you can get? What is the smallest?
+**7. Four cards, a hard one.** On four cards stand the digits 3, 5, 7 and 8. Lay two numbers with them, each with two digits, and add them. What is the largest sum that you can get? What is the smallest?
 
 ## For the grown-up
 
-**One sitting, one thing.** The page is enough for a week. The game with the dice needs two people, and the big bundle needs your hands, because ten bundles slip away easily. Keep the big bundle. Your child can use it again whenever a number has hundreds.
+**One sitting, one thing.** The page is enough for a week. Ten bundles and a big bundle are quickly made in the evening before. The game with the dice needs two people, and the big bundle needs your hands, because ten bundles slip away easily. Keep the big bundle. Your child can use it again whenever a number has hundreds.
 
-**When it goes wrong.** In the game your child may forget to tie, or may tie nine or eleven. Count the bundle together before the band goes round. If the numbers on the screen are too large, stay with the first two sums. They are the whole idea already.
+**When it goes wrong.** In the game your child may forget to tie, or may tie nine or eleven. Count the bundle together before the band goes round. If the numbers are too large, stay with the first two sums. A hundred is tied only in the last two, and they can wait.
 
-**A question for each sum.** Ask before counting: "Will Magnus have to get up?" To answer it, one needs only the loose ones, and then the bundles. A child who can say it before the sum will later not forget the carried one.
+**A question for each sum.** Ask before counting: "Will Magnus have to get up?" First look at the loose ones: are they ten or more? Then look at the bundles, with the new one: are they ten or more? This is a good habit before every sum, because it says where something will be carried.
 
 ## The notebook of the chapter
 
@@ -116,10 +116,10 @@ The answers stand at the end of the page. They can wait.
 
 | Bring me peas, I let them fall.
 | Bring me pins, I drop them all.
-| Bring me ten in one good band,
-| and they sit well in my hand.
-| Ten of those? The same once more:
-| blue band on, and through the door.
+| Bring me ten in one red band:
+| that is something for my hand.
+| Bring me ten of those, tied blue:
+| one big bundle. That will do!
 :::
 
 ## The next door
@@ -129,7 +129,7 @@ Magnus ties a good knot. In the evening Alice would like to have three loose rod
 Can one open what Magnus has tied?
 
 ::: {.answers}
-**Answers.** *Oliver and the band.* Oliver is only one. In a red band there must be ten, so nine more Olivers are missing. *The last sum of the play.* The ten loose ones have become a bundle, and it waits on the edge. Nine and one are ten. *The dice.* Four and three are seven, and eight and seven are fifteen. Ten go into the band. Then two bundles and five loose ones lie there, 25. *The hundred.* A hundred.
+**Answers.** *Oliver and the band.* Oliver is only one. In a red band there must be ten, so nine more Olivers are missing. *The sum 452 + 48.* The ten loose ones have become a bundle, and it waits on the edge. Nine and one are ten, and the ten get a blue band. *The ends of the four sums.* 59, 82, 417 and 500. *The dice.* Four and three are seven, and eight and seven are fifteen. Ten go into the band. Then two bundles and five loose ones lie there, 25. *The hundred.* Ten bundles, and that is a hundred straws.
 
-**The puzzles.** 1. For the moon. Six and four are ten loose rods. At the sun there are nine, and at the star nine too. With the bundles there are never more than nine: the moon has eight and the new one. 2. 62. Five bundles lie in the tray, one sits on the edge, and there are two rods. 3. Two bands. Six, eight and seven are twenty-one loose rods, and one rod stays loose. There are 81 rods in all. 4. The bundle under the table. With it there are nine bundles and one rod, and that is 91. 5. Seven. Eight and seven are fifteen: ten in the band and five loose. 6. Two, a red one and a blue one. The number is 500. 7. The largest is 158, for example 83 + 75. The large digits are the tens there. The smallest is 95, for example 37 + 58. There the small digits are the tens.
+**The puzzles.** 1. For the moon. Six and four are ten loose rods. At the sun there are nine, and at the star nine too. Nine may lie. The bundles find room on each cloth: at the moon there are eight and the new one, and that is nine. 2. 62. Five bundles lie in the tray, one sits on the edge, and there are two rods. 3. Two bands. Six, eight and seven are twenty-one loose rods, and one rod stays loose. There are 81 rods in all. 4. The bundle under the table. With it there are nine bundles and one rod, and that is 91. 5. Seven. Eight and seven are fifteen: ten in the band and five loose. 6. Two, a red one and a blue one. The number is 500. 7. The largest is 158, for example 83 + 75. The large digits are the tens there. The smallest is 95, for example 37 + 58. There the small digits are the tens.
 :::
