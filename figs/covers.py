@@ -505,7 +505,29 @@ def tortoise(x, y, s):
     return g + f'<circle cx="{x + 68 * s:.1f}" cy="{y - 33 * s:.1f}" r="{2.2 * s:.1f}" fill="{INK}"/>'
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S5': scene_s5, 'S6': scene_s6, 'S7': scene_s7, 'T1': scene_t1}
+def scene_s8(colour):
+    """The Long Fence: red, blue, red, yellow two times and then white boards. Behind it houses and the storehouse with the two baskets, and in front the cat, who has walked through the yellow paint."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#eaf1f4"/>', f'<path d="M0 1010 Q420 900 {W} 800 V1420 H0 Z" fill="#cfdcb4"/>']
+    for x, y, w, h, roof, wall in ((60, 850, 190, 330, GREEN, '#fbf3dc'), (330, 800, 200, 380, colour, '#f6e7d2'), (610, 770, 190, 400, BLUE, '#fbf3dc')):
+        b += [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{wall}" stroke="{INK}" stroke-width="4"/>', f'<path d="M{x - 24} {y} L{x + w / 2} {y - 110} L{x + w + 24} {y} Z" fill="{roof}" stroke="{INK}" stroke-width="4"/>']
+        b += [f'<rect x="{x + d}" y="{y + 50}" width="46" height="62" fill="#bcd6df" stroke="{INK}" stroke-width="3"/><path d="M{x + d + 23} {y + 50} v62 M{x + d} {y + 81} h46" stroke="{INK}" stroke-width="2"/>' for d in (28, w - 74)]
+    b += [f'<rect x="880" y="740" width="250" height="450" fill="#dcb98a" stroke="{INK}" stroke-width="4"/>', f'<path d="M850 740 L1005 650 L1160 740 Z" fill="{RED}" stroke="{INK}" stroke-width="4"/>']
+    b += [f'<path d="M880 {y} H1130" stroke="#b98f5c" stroke-width="3"/>' for y in range(790, 1180, 50)]
+    b += [line(950, 790, 950, 930, INK, 4), line(1060, 790, 1060, 930, INK, 4), f'<circle cx="1005" cy="790" r="55" fill="none" stroke="{INK}" stroke-width="9"/><circle cx="1005" cy="790" r="10" fill="{INK}"/>']
+    b += [f'<path d="M{x - 42} 975 L{x} 925 L{x + 42} 975" fill="none" stroke="{INK}" stroke-width="3"/><path d="M{x - 46} 975 H{x + 46} L{x + 34} 1030 H{x - 34} Z" fill="#d6a562" stroke="{INK}" stroke-width="3"/>' for x in (950, 1060)]
+    b += [f'<circle cx="{x}" cy="965" r="13" fill="#5d6770" stroke="{INK}" stroke-width="2"/>' for x in (928, 952, 976, 1082)] + [f'<path d="M1022 975 Q1020 938 1042 938 Q1064 938 1062 975 Z" fill="{PAPER}" stroke="{INK}" stroke-width="3"/><path d="M1034 938 l-8 -14 M1050 938 l8 -14" stroke="{INK}" stroke-width="4"/>']
+    b += [f'<rect y="1400" width="{W}" height="400" fill="#efe6d0"/>']
+    b += [f'<rect y="{y}" width="{W}" height="26" fill="{WOOD}" stroke="{INK}" stroke-width="3"/>' for y in (1170, 1340)]
+    paint = [RED, BLUE, RED, GOLD] * 2 + ['#fffdf6'] * 5
+    b += [f'<path d="M{18 + 90 * k} 1430 V1140 L{55 + 90 * k} 1085 L{92 + 90 * k} 1140 V1430 Z" fill="{c}" stroke="{INK}" stroke-width="4"/>' for k, c in enumerate(paint)]
+    for x, c in ((590, RED), (790, GOLD)):
+        b += [f'<path d="M{x - 52} 1560 V1660 A52 16 0 0 0 {x + 52} 1660 V1560 Z" fill="#c9d0d4" stroke="{INK}" stroke-width="4"/><ellipse cx="{x}" cy="1560" rx="52" ry="16" fill="{c}" stroke="{INK}" stroke-width="4"/>', f'<path d="M{x - 30} 1573 v44 q7 12 14 0 v-34 q8 8 16 0 v20 q7 12 14 0 v-34 Z" fill="{c}"/>']
+    b += [paw(x, y, 1.9, GOLD) for x, y in ((850, 1700), (905, 1674), (960, 1704), (1015, 1676))]
+    b += [person('oliver', 690, 1665, 2.5, -1, 60), person('alice', 180, 1672, 2.5, 1, 40), person('abel', 400, 1665, 2.4, 1, 10), cat(1110, 1690, 2.1, look=-1)]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S5': scene_s5, 'S6': scene_s6, 'S7': scene_s7, 'S8': scene_s8, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
