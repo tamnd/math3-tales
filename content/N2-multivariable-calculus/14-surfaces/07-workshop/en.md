@@ -118,7 +118,7 @@ Alice wrote the week on one page, and laid a piece of peel between the leaves. B
 | Two Threads on the Cloth | How does one name a place on a bent cloth? | By two numbers: $\mathbf r(u,v)$, and two arrows $\mathbf r_u$, $\mathbf r_v$ | If both arrows lie on one line, the cloth is no surface there |
 | The Pole Square to the Cloth | How does the cloth lean? | $\mathbf r_u\times\mathbf r_v$ is square to it, and its length is the area of the board | At the tip of a hat there is no such pole |
 | How Much Cloth? | How large is a bent skin? | Add up the lengths of the poles: $\iint\lVert\mathbf r_u\times\mathbf r_v\rVert\,du\,dv$ | To touch is not enough, as the lantern shows |
-| A Wet Roof | How much water does the roof hold? | Wetness times area: $\iint f\,dS$ | Skin and solid have different balance points |
+| A Wet Sail | How much water does the sail hold? | Wetness times area: $\iint f\,dS$ | Skin and solid have different balance points |
 | Which Side Is Out? | How much goes through? | $\iint\mathbf F\cdot\mathbf n\,dS$ | Choose the side first. A twisted band has none |
 | Another Tailor, the Same Tent | Does it depend on the threads? | No. The determinant $ad-bc$ takes care of it | If the order changes, the sign changes |
 

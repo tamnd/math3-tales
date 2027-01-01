@@ -118,7 +118,7 @@ Alice ghi cả tuần vào một trang giấy rồi kẹp một mẩu vỏ cam v
 | Hai sợi chỉ trên vải | Gọi tên một chỗ trên tấm vải cong thế nào? | Bằng hai số: $\mathbf r(u;v)$, và hai mũi tên $\mathbf r_u$, $\mathbf r_v$ | Nếu hai mũi tên nằm trên một đường thẳng thì ở đó vải không phải là mặt |
 | Cây sào vuông góc với vải | Tấm vải nghiêng về đâu? | $\mathbf r_u\times\mathbf r_v$ vuông góc với vải, và độ dài là diện tích tấm ván | Ở chóp nón không có cây sào nào như thế |
 | Hết bao nhiêu vải? | Một lớp vỏ cong rộng bao nhiêu? | Cộng độ dài các cây sào: $\iint\lVert\mathbf r_u\times\mathbf r_v\rVert\,du\,dv$ | Chỉ chạm thôi thì chưa đủ, như chiếc đèn lồng đã cho thấy |
-| Mái lều ướt | Mái lều giữ bao nhiêu nước? | Độ ướt nhân diện tích: $\iint f\,dS$ | Lớp vỏ và khối đặc có điểm cân bằng khác nhau |
+| Cánh buồm ướt | Cánh buồm giữ bao nhiêu nước? | Độ ướt nhân diện tích: $\iint f\,dS$ | Lớp vỏ và khối đặc có điểm cân bằng khác nhau |
 | Bên nào là bên ngoài? | Bao nhiêu đi qua? | $\iint\mathbf F\cdot\mathbf n\,dS$ | Hãy chọn phía trước đã. Dải xoắn nửa vòng thì không có phía nào để chọn |
 | Thợ may khác, vẫn chiếc lều ấy | Kết quả có phụ thuộc vào các sợi chỉ không? | Không. Định thức $ad-bc$ lo việc ấy | Đổi thứ tự thì đổi dấu |
 

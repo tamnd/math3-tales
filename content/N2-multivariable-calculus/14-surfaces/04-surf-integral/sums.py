@@ -65,6 +65,13 @@ if __name__ == '__main__':
     ground = sum(1 - (i + 1 / 3) / n - (j + 1 / 3) / n for i in range(n) for j in range(n - i)) / n ** 2 / 2
     ground += sum(1 - (i + 2 / 3) / n - (j + 2 / 3) / n for i in range(n) for j in range(n - i - 1)) / n ** 2 / 2
     assert abs(ground - 1 / 6) < 1e-6 and isclose(sqrt(3) * ground, WATER, rel_tol=1e-5)
+    # dew on the round tent: (1 + s²)/10 kg for each square metre, pole s √(1 + s²)
+    ds = [(i + .5) * 3 / 20000 for i in range(20000)]
+    dew = 2 * pi * sum((1 + s * s) / 10 * s * sqrt(1 + s * s) for s in ds) * 3 / 20000
+    assert isclose(dew, 2 * pi / 10 * (10 ** 2.5 - 1) / 5, rel_tol=1e-6) and round(dew, 1) == 39.6
+    assert round(2 * pi * sum((1 + s * s) / 10 * s for s in ds) * 3 / 20000, 1) == 15.6
+    # the middle of the top piece: two thirds of the way from 1 down to 1/2
+    assert F(1) - F(2, 3) * F(1, 2) == F(2, 3)
     # the cover: slices of equal height
     assert [round(shell(a, a + 5)) for a in LEVELS[:-1]] == [628] * 4 and balance(shell) == 10
     m = 20000
@@ -75,6 +82,7 @@ if __name__ == '__main__':
     assert round(balance(solid), 1) == 7.7 and round((2.5 * 6152 + 7.5 * 5367 + 12.5 * 3796 + 17.5 * 1440) / 16755, 1) == 7.7
     hs = [(i + .5) * 20 / m for i in range(m)]
     assert isclose(sum(h * (400 - h * h) for h in hs) / sum(400 - h * h for h in hs), 7.5, rel_tol=1e-6) and 3 * BALL / 8 == 7.5
+    assert 200 * 400 - 20 ** 4 / 4 == 40000 and isclose(40000 / (16000 / 3), 7.5)
     # Oliver's equal steps of the tilt
     assert round(WRONG, 1) == 12.7 and isclose(sum(BALL * cos(t) for t in tilts) / m, WRONG, rel_tol=1e-6)
     tops = [BALL * cos(radians(t)) for t in TILTS]

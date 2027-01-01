@@ -56,17 +56,21 @@ def soup(t, num):
     s = Sheet(700, 330)
     g = 290
     s.line(20, g, 680, g, INK, 2)
-    k, x0, y0 = 150, 350, 176
+    k, x0, y0 = 196, 350, g
     for z, _ in bands():
         a, b = z - 1 / 60, z + 1 / 60
-        s.poly([(x0 - k * (1 - a) * .8, y0 - k * .87 * a), (x0 + k * (1 - a) * .8, y0 - k * .87 * a), (x0 + k * (1 - b) * .8, y0 - k * .87 * b), (x0 - k * (1 - b) * .8, y0 - k * .87 * b)], colour(z), colour(z), 1)
-    s.poly([(x0 - k * .8, y0), (x0 + k * .8, y0), (x0, y0 - k * .87)], 'none', INK, 2)
-    for x in (x0 - 24, x0, x0 + 24):
-        s.path(f'M{x} 232 q-7 -10 0 -19 q7 -9 0 -19', 'none', GREY, 2)
-    s.path(f'M{x0 - 46} 240 L{x0 - 42} 276 Q{x0 - 40} {g - 4} {x0 - 28} {g - 4} L{x0 + 28} {g - 4} Q{x0 + 40} {g - 4} {x0 + 42} 276 L{x0 + 46} 240 Z', '#5d6670', INK, 2)
-    s.line(x0 - 54, 240, x0 + 54, 240, INK, 5)
-    s.add(kit.person(('clara', dict(coat='#8c9aa6', hair='#6b4a2f')), 170, g, .9, 1, 10), kit.person('oliver', 530, g, .95, -1, 52))
-    s.text(x0 + 84, 72, t['sail'], BLUE, at='start', bold=True), s.text(x0, 318, t['was'], ORANGE, bold=True)
+        s.poly([(x0 - k * (1 - a) * .7, y0 - k * a), (x0 + k * (1 - a) * .7, y0 - k * a), (x0 + k * (1 - b) * .7, y0 - k * b), (x0 - k * (1 - b) * .7, y0 - k * b)], colour(z), colour(z), 1)
+    s.poly([(x0 - k * .7, y0), (x0 + k * .7, y0), (x0, y0 - k)], 'none', INK, 2)
+    s.line(x0, y0 - k - 8, x0, g, '#7a5a3a', 6)
+    for side in (-1, 1):
+        s.line(x0 + side * k * .7, g - 12, x0 + side * (k * .7 + 8), g + 8, INK, 5)
+    x1, y1 = x0 - 46, 246
+    for x in (x1 - 14, x1, x1 + 14):
+        s.path(f'M{x} {y1 - 8} q-7 -10 0 -19 q7 -9 0 -19', 'none', GREY, 2)
+    s.path(f'M{x1 - 30} {y1} L{x1 - 27} 276 Q{x1 - 25} {g - 4} {x1 - 18} {g - 4} L{x1 + 18} {g - 4} Q{x1 + 25} {g - 4} {x1 + 27} 276 L{x1 + 30} {y1} Z', '#5d6670', INK, 2)
+    s.line(x1 - 35, y1, x1 + 35, y1, INK, 5)
+    s.add(kit.person(('clara', dict(coat='#8c9aa6', hair='#6b4a2f')), 130, g, 1.25, 1, 10), kit.person('oliver', 570, g, 1.2, -1, 45))
+    s.text(x0 + 40, 110, t['sail'], BLUE, at='start', bold=True), s.text(x0, 320, t['was'], ORANGE, bold=True)
     return s
 
 
@@ -131,9 +135,9 @@ def above(t, num):
     x, y = p(*(q + .5 for q in c))
     s.text(x + 12, y + 2, t['pole'] + ', √3', GREEN, at='start', bold=True)
     x, y = p(a + h / 2, a, 1 - 2 * a - h / 2)
-    s.text(112, 120, t['piece'], ORANGE, bold=True), s.line(130, 130, x - 2, y, ORANGE, 1.5)
+    s.text(190, 120, t['piece'], ORANGE, at='end', bold=True), s.line(150, 130, x - 2, y, ORANGE, 1.5)
     x, y = p(a + h / 2, a, 0)
-    s.text(100, 262, t['square'], GREEN, bold=True), s.line(182, 264, x - 2, y, GREEN, 1.5)
+    s.text(176, 262, t['square'], GREEN, at='end', bold=True), s.line(182, 260, x - 2, y, GREEN, 1.5)
     return s
 
 
