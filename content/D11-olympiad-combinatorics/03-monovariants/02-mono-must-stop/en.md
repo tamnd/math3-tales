@@ -1,258 +1,180 @@
 ---
-title: It Goes Down for Ever and Stops?
+title: Marbles That Push
+form: 2
+quote: "I have nothing against the others. I only wish that they were somewhere else."
+by: "Marble C, first in the left bowl and then in the right one"
 ---
 
-::: sofar
-**The story so far.** The third hall of the Contest Arcade is full of marbles that run downhill. At midnight the children must say what happens to a bag that one may fill again and again with smaller balls. The champion has already answered two of the three lines. Oliver has calmed the Grumbler, and since then a law of his stands on the wall: *What always goes one way, and has a wall in front of it, must stop.* At the next table an old lady is eating a piece of cherry cake.
+There were seven marbles, and each of them had a magnet inside and somebody whom it could not bear. This is not unusual among marbles, and among people it is the reason why dining tables are made so long.
+
+They lay in two bowls that stood rim to rim, four in the left bowl and three in the right one, and each had a letter scratched into its glass. Some pairs push each other, and others do not mind each other at all. Between the bowls is a little gate, and it has one rule:
+
+**If a marble is pushed by more marbles in its own bowl than in the other bowl, it hops through the gate into the other bowl. The gate lets only one marble through at a time. If several want to hop, any one of them may go first.**
+
+![Figure 1. Seven marbles in two bowls. A line joins two marbles that push each other. An orange line lies inside one bowl, and a grey line goes across from one bowl to the other.](figs/01-en.svg)
+
+It was late. Corbren is the last one in the hall each evening, and he puts out the lamp only when nothing moves any more, for a marble that rolls in the dark is not found again until spring. Now he sat on his stool beside the two bowls with his coat on. Would he get home today? Would he ever get home?
+
+You can play this with seven slips of paper and two plates. Write a letter on each slip. The eleven pairs that push each other are AB, AC, AE, BC, BE, CD, CE, CG, DF, EF and FG. Look for a marble that wants to hop, move it over, and begin again.
+
+## The marble that came back
+
+Alice and Oliver took the marbles one by one. F lay in the right bowl, where D and G pushed it. In the left bowl only E pushed it. Two is more than one, so F hopped.
+
+![Figure 2. The first hop. In the right bowl F is pushed by two marbles, in the left bowl only by one.](figs/02-en.svg)
+
+Let us call a marble **restless** if the rule sends it over. Oliver thought that rest must come when the restless marbles run out, and so he counted them before each hop. At the start there were five. After F had hopped there were four, and after C there were three. Then E went over, and only one was left. He had already taken Corbren's cap from its hook for him when he saw which one it was. It was C. It had hopped to the right a moment ago, E had come after it, and now it wanted to go back.
+
+![Figure 3. The bowls at the start and after each of the five hops F, C, E, C, B. The marble with the dark ring hops next. After the last hop no marble is restless.](figs/03-en.svg)
+
+C hopped back to the left. There it pushed A and B, who had been lying peacefully, and now two marbles were restless instead of one. Oliver hung the cap on its hook again.
+
+This is the place where counting the restless marbles breaks. Each marble that hops looks after itself, and in its new bowl it may disturb marbles that were at rest. Nobody hops for the last time and knows it. A marble can come back, and as far as Oliver could see the whole company could hop round in a ring until spring.
+
+::: {.verse}
+**Good Neighbours**
+
+| "I cannot live with B," said C,
+|     "I cannot live with A."
+| It packed its magnet in its glass
+|     And rolled itself away.
+|
+| But G and D were waiting there,
+|     And E came close behind.
+| So C went home to A and B,
+|     And B made up its mind.
 :::
 
-"Madam," said Oliver, "when will you be finished with that cake?"
+## Count the quarrels and not the marbles
 
-"I won't be," said the old lady.
+"How many of them are angry?" asked Oliver.
 
-She had been eating it for half an hour. The doctor had allowed her one piece of cake in an evening, she said, and not a crumb more. He had not said how she should eat it. So she always ate half of what was left.
+"It takes two to push," said Alice.
 
-She laid the knife on it, cut, ate, and looked at the rest. It was still a piece of cake. It had a cherry on it, or at least a part of one.
+She meant this. A marble alone is not restless. It is restless because of others, so what one ought to count lies between two marbles. Alice looked at the lines instead of the letters. She counted the pushing pairs that lie **inside** a bowl, together, and she called their number $f$. At the start six such pairs lay in the left bowl, AB, AC, AE, BC, BE and CE, and two in the right one, DF and FG. So $f=8$.
 
-"But it gets less!" said Oliver.
+What does one hop do to $f$? Only the lines of the marble that hops can change. Say that it is pushed by $a$ marbles in its old bowl and by $b$ marbles in the other one.
 
-"Each time."
+![Figure 4. The third hop, seen from marble E. Its three orange lines stretch across and turn grey. Its one grey line comes inside and turns orange. D and G are pale, because they have no line to E.](figs/04-en.svg)
 
-"And it can't get less than nothing."
+The $a$ lines that lay inside now go across. The $b$ lines that went across now lie inside. All other lines stay what they were. So
 
-"I should hope not."
+$$f\ \longrightarrow\ f-a+b,$$
 
-Oliver looked at his law. Then he looked at the plate. Which of the two would give way?
+and the rule lets a marble hop only if $a$ is more than $b$. Both are whole numbers, so $f$ falls by at least $1$.
 
-## A law with a hole
+And what about the trouble that a marble makes in its new bowl? It is counted already. When C comes back in the fourth hop, its lines to A and B come inside. These are the $b=2$ new quarrels. But for them $a=3$ old ones are over, with D, E and G.
 
-Alice had taken out her notebook, and she drew the cake. A half. A quarter. An eighth. Beside it she wrote down how much was left each time, and she got as far as one thousand and twenty-fourth. That was only ten cuts.
+| Hop | Marble | Pushed in its old bowl | Pushed in the other bowl | Pairs inside, $f$ |
+|---|---|---:|---:|---:|
+| start | | | | 8 |
+| 1 | F | 2 | 1 | 7 |
+| 2 | C | 3 | 2 | 6 |
+| 3 | E | 3 | 1 | 4 |
+| 4 | C | 3 | 2 | 3 |
+| 5 | B | 2 | 1 | 2 |
 
-"Half of something is always something," she said. "It goes down. It has a floor. And it never gets there."
+Look at the fourth hop in the table. C is back in the bowl where it began, and yet nothing has been undone, because $f$ was $7$ when it left and is $3$ now that it has returned. The marble has come back. The position has not, and it never will.
 
-"Then the law is wrong," said Oliver. He said it so quietly that only the cat heard it.
+![Figure 5. The two counts after each hop. The number of restless marbles goes up once. The number of pairs inside only falls.](figs/05-en.svg)
 
-"It worked for the Grumbler."
+## Why Corbren gets home
 
-"Yes. Why did it?"
+The number $f$ is a **monovariant**, and like the total of the board with the bells it never stands still: it falls at every hop. But does a thing that always falls have to stop?
 
-They looked at the marks on the wall. 2, 4, 16, 20. Then they looked at the plate. On the wall each step was at least one, because there were only whole numbers. On the plate the steps got as thin as paper.
+Here it does, for two reasons together. It is a whole number, and it cannot fall below $0$, since nobody can have fewer than no quarrels. From $8$ a whole number can step down at most eight times. So, from this start, Corbren will see at most eight hops, no matter who goes first. Today there were five.
 
-Above their heads a marble ran out of a gutter and went *tock, tock, tock* down a little wooden stair. At the bottom it lay still. "That's it," said Oliver. "The cake goes down a slide, and the slide gets flatter and flatter. But the Grumbler has a stair. On a stair one can't take half a step."
+The same reason works far away from marbles:
 
-He took the chalk. Behind GOES ONE WAY he squeezed in, a little askew, *BY WHOLE STEPS*.
+**If each move makes a whole number smaller, and this number is never negative, then there are at most as many moves as the number says at the start.**
 
-"On the wall again," said the sweeper.
+Take away one of the two conditions, and the promise is gone. Corbren, who was feeling better, had opened a tin and given Oliver a biscuit. There was only this one, so Oliver wanted it to last. He resolved never to eat more than half of what was there. He ate half, and then half of the rest, and then half of that. What was left was
 
-![Figure 1. On the left what is left of the cake after each cut, on the right a stair of whole numbers. Both go down and both have a floor. Which one gets there?](figs/2-slide.svg)
+$$1,\quad \frac12,\quad \frac14,\quad \frac18,\quad \frac1{16},\ \ldots$$
 
-## Good Neighbours
+![Figure 6. What is left of the biscuit. The number falls at each bite, it is never below 0, and it need not stop, because the steps get smaller and smaller.](figs/06-en.svg)
 
-"If you like things that stop," said a voice, "then come over here and stop this."
+This number falls too, and it is never negative. But it is no whole number, and its steps shrink along with it. There is always another half, so the falling number promises no end, and after six bites Oliver was sitting in front of a sixty-fourth of a biscuit, full of good will. If he had eaten at least one crumb of a fixed size each time, it would have been over long ago. So fractions do no harm in themselves. What we need is a least step that stays the same.
 
-At a round table sat five people. The fat man was one of them, and he had brought his elder son. Beside the son sat the woman with the feather in her hat, then the sailor, then the man with the bag of chips. Each had a saucer in front of him or her, with white marbles or with red ones. On a card in the middle stood the name of the game: *Good Neighbours*.
+| What falls | How it falls | Is there a floor? | Must it stop? |
+|---|---|---|---|
+| The pairs inside the bowls | By at least 1 | Yes, 0 | Yes |
+| The biscuit, eaten by halves | By half of what is left | Yes, 0 | No |
+| The biscuit, eaten by crumbs of one size | By one crumb | Yes, 0 | Yes |
+| 2, 1, 0, −1, −2 and so on | By 1 | No | No |
 
-"A white marble is one that you have," said the sailor. "A red one is one that you owe. If you owe something, you may call *Neighbours!* Then both your neighbours pay the whole of your debt, the one on the left and the one on the right."
+::: {.verse}
+**The Well-Kept Biscuit**
 
-"Both of them the whole?" asked Alice.
+| He ate one half, he kept one half,
+|     And halved the half once more.
+| Each time the piece upon his plate
+|     Was smaller than before.
+|
+| "It's getting less!" "It always is,"
+|     Said Alice, "that is clear.
+| But if the bites grow smaller too,
+|     You'll still be here next year."
+:::
 
-"One lot pays the debt. The other lot you keep."
+## What lies in the bowls at the end
 
-"And if the neighbours haven't got so much?"
+At the end C, A and F lay in the left bowl, and B, D, E and G in the right one. No marble was restless, so each had at least as many pushers in the other bowl as in its own. Add this up over all seven marbles. Each pair is then counted twice, once from each of its two marbles, both for the pairs inside and for the pairs across. So at least as many pairs go across as lie inside, and this means that **at least half of all pairs are kept apart**. In our bowls it is nine of eleven, and only AC and BE still lie together.
 
-"Then they owe it. And then they can call too." He looked into his saucer. "We've been playing since six o'clock."
+The last $f$ need not be the smallest one that the bowls allow. If A hops first, then B and then F, all marbles are at rest after three hops, and $f$ is $3$. The falling number promises rest, and not the best way to divide the marbles.
 
-"And when is it over?" asked the man with the chips. "Mine are getting cold." Nobody took any notice of him.
+This is more than a game with glass. Put in place of the marbles people who cannot stand each other, and in place of the bowls two tables. Or take plants that steal each other's light, and two flower beds. If there are chairs enough at both, one can begin with any seating plan, however foolish, and move one unhappy guest at a time. It must come to an end, and then nobody has more enemies at his own table than at the other one.
 
-They set the marbles out once more, as at the beginning. The fat man owed three. His son had one, the woman with the feather had one, the sailor had two, and the man with the chips had one.
+But "one at a time" is a part of the promise. Alice took two marbles that push each other, laid both into the left bowl, and opened the gate as wide as it would go. Both were restless, so both hopped at the same moment. Now they lay together in the right bowl, were as angry as before, and hopped back.
 
-"Neighbours!" called the fat man. His son paid three and the man with the chips paid three. He had owed three, he had got six, and now he had three. But the other two had each had one, and so each of them now owed two.
+![Figure 7. With a wide gate two marbles hop at the same moment. The pair is inside before and after, so the number of pairs inside stays 1.](figs/07-en.svg)
 
-"That's a shabby game," said the son.
+Here $f$ is $1$ and stays $1$, and they would be hopping still. Each line was going to go across, if only the other end had waited. When Alice closed the gate again, one marble hopped, and there was peace.
 
-![Figure 2. The table at the beginning, and after the first call. White marbles one has, red ones one owes. One person owed something before. How many are there now?](figs/2-table.svg)
+## The road so far
 
-"At first one of them owed something, and now there are two," said Alice. "At first they owed three together, and now it's four."
+So look for such a number wherever a rule is repeated "as long as" something is not in order. Ask what one move does to it, ask whether it is a whole number, and ask where its floor is.
 
-"So nothing goes one way," said Oliver. "Or something does, and one can't see it."
+![Figure 8. From the quarrel to the promise. The third box and the fourth box are both needed.](figs/08-en.svg)
 
-## The two who pay
-
-They let the five of them play, and they wrote it down. The son called. Then the man with the chips. By then the fat man owed something again. "I get rich and then I get poor," he said. "It's like at home."
-
-After three calls Oliver had tried everything that one can add up. All the marbles together: that stayed. The white marbles less the red ones made 2, and it was 2 after each call, because two neighbours pay three each, and one person gets six. "That's something for yesterday," he said. The debts together: three, four, three, two. It went up at the start, and he needed something that never did that.
-
-Then he compared the people who sat side by side. That was worst of all.
-
-"Wait," said Alice. "What does the fat man do to his neighbours?"
-
-"He takes three from each."
-
-"He takes the same from both. So the difference between them stays." She put one finger on the saucer of the son and one on that of the man with the chips. "Side by side is no good. We must look at two who have somebody *between* them."
-
-Oliver did not answer. He was already crawling under the table to look for string. There was always string in this hall, for the buckets. He stretched one from the son to the man with the chips, past the fat man. He stretched the next one from the fat man to the woman with the feather, past the son. From each one to the next but one, all round. When the fifth string was in its place, he got up and hit his head on the table.
-
-"Oh," said the woman with the feather. "It's a star."
-
-Each string had two ends, and at each end lay marbles. Alice wrote on slips of paper how far the two ends were apart, and laid a slip on each string. At the beginning: 0, 4, 1, 0 and 5. That made 10. After the first call: 0, 2, 4, 3 and 1. That made 10 too.
-
-"It stands still," said Oliver. "It mustn't stand still. If it does that once, perhaps it does it for ever."
-
-The professor had been looking for a chair for some time. Now he found one, and he sat down and took a handful of tiles out of a box beside it. "For a string with a difference of two I would not lay two tiles," he said. "I'd lay a square. Two by two."
-
-"Why?"
-
-"So that a large difference makes more noise than a small one."
-
-A difference of 5 now cost 25 tiles, and one of 4 cost 16. They laid it out. At the beginning it was 0, 16, 1, 0 and 25. Forty-two. After the first call it was 0, 4, 16, 9 and 1.
-
-"Thirty," said Alice.
-
-After the second call it was 22. After the third it was 14.
-
-![Figure 3. The star of strings, before the first call and after it. The number on each string says how many tiles lie there. The string that passes the one who calls does not change.](figs/2-star.svg)
-
-## Down the stair
-
-"Forty-two, thirty, twenty-two, fourteen," read Oliver. "Down. In whole steps. And the floor is nought, because there's no square with fewer than no tiles." He was hoarse. "Then it stops! They can call as they like!"
-
-"Slowly," said Alice. "Three times isn't always. That was your sentence yesterday."
-
-"It was yours."
-
-So they worked it out. When somebody calls who owes $y$, four of the strings change, and the one that passes that person stays. Alice wrote, Oliver laid tiles, and for a while one heard only the marbles in the gutters. Much of it went away again. What was left at the end was short. The number of tiles goes down by twice the debt, and that times all the marbles on the table.
-
-"There are two on the table," said Alice. "So it's four times the debt. The fat man owed three. Twelve fewer. Forty-two, thirty." She checked the others with her pencil. "Two owed, eight fewer. Two owed, eight fewer. It's right."
-
-"And whoever owes nothing can't call," said Oliver. "So each call costs at least four. From forty-two one can take four away ten times. After ten calls at most it's over."
-
-"Ten?" said the man with the chips. He put his bag under his jacket to keep it warm.
-
-The fat man called. Ten tiles. The woman with the feather called, for the first time that evening, and she did it like somebody who asks for the salt. Six tiles. The sailor called. Two.
-
-Then nobody called any more. The fat man looked into his saucer. One white marble lay there. The sailor had one too, and the others had nothing, and nobody owed anybody anything.
-
-"It's over," said the son. He seemed to be thinking about whether he liked that.
-
-![Figure 4. The stair of the round table. At each call the number of tiles falls by four times the debt that is paid. Who called first, second, third?](figs/2-stair.svg)
-
-Alice wrote it below yesterday's page. *The star, down, in whole steps.* And Oliver went across to the old lady, because he thought that he owed her something.
-
-"You were right, madam," he said. "Yours never stops."
-
-They looked at the plate. The piece was by now so small that one needed good will to see it. The old lady raised her knife. In that moment a black paw came calmly over the edge of the table, and then the plate was empty.
-
-Euclid licked his whiskers.
-
-"Well," said the old lady. "So it does." And she did not look unhappy, for one cannot stop at half of anything the whole evening.
-
-The clock on the pier struck eight.
+Corbren put out the lamp. In the dark nothing rolled. Beside the door stood another board, which had no end at the bottom and was full of pegs, and at the top of it there was a place that no peg had ever reached. Can a number that only falls also tell us how far one can get?
 
 ## The mathematical secret
 
-To each position of a game let there belong a natural number, that is $0, 1, 2, 3, \dots$ If each move makes it smaller, the game must stop, and from the number $f$ it lasts at most $f$ moves. For there is a smallest one among the numbers that turn up, and after it no move can come.
+> **The rule.** A marble hops if it has $a$ pushers in its own bowl and $b$ in the other one, and $a>b$. Only one marble hops at a time.
+>
+> **The falling number.** Let $f$ be the number of pushing pairs inside the bowls. One hop changes $f$ to $f-(a-b)$, so $f$ falls by at least $1$.
+>
+> **The principle.** If a number $f$ is always whole, never negative, and smaller after each move, then from a start with the value $f_0$ there are at most $f_0$ moves.
+>
+> The principle holds also if $f$ is no whole number but falls each time by at least a fixed $\delta>0$. Then there are at most $f_0/\delta$ moves.
+>
+> **At the end** at least half of all pushing pairs go across from bowl to bowl.
 
-The cake has such a quantity too, but $1, \frac12, \frac14, \frac18, \dots$ are not natural numbers. Such a row can fall for ever. It is enough, though, if each step is at least as large as some fixed size.
+The sign $\delta$ is the Greek letter delta, and it stands here for the least step. The small $0$ in $f_0$ says "at the start".
 
-At the round table let $v, x, y, z, w$ be the numbers in the saucers, one after the other, and let red marbles count below nought. The one with $y < 0$ calls. Then $x$, $y$, $z$ become $x+y$, $-y$, $z+y$. The number of tiles is the sum of the squares over the star:
+## Alice's notebook
 
-$$f = (x-w)^2 + (y-v)^2 + (z-x)^2 + (w-y)^2 + (v-z)^2 .$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Count pairs, not marbles | The lines between the letters | Find a number that no hop makes larger |
+| One hop | $a$ lines go out, $b$ lines come in | See that the number falls by $a-b$ |
+| Whole number with a floor | Eight steps down to 0 | Promise the end, and at most how many moves |
+| Least step | Half a biscuit, and half of the rest | Know when a falling number promises nothing |
+| One at a time | Two marbles in a wide gate | Remember that the promise belongs to the rule |
 
-The term $(z-x)^2$ stays. Together the other four change by
+## Think about it
 
-$$\begin{aligned}
-&2y(x-w)+y^2+4yv+4yw-2y(v-z)+y^2 \\
-&\quad = 2y\,(v+x+y+z+w) = 2yS .
-\end{aligned}$$
+1. At the start five marbles are restless. Would the hall come to rest also if B hops first and not F?
+2. Three marbles all push each other. Can one lay them into the bowls so that no pair lies inside?
+3. Oliver walks to the door, which is ten metres away. Each step is at least $20$ centimetres long and brings him nearer by its full length. How many steps are there at most, and why does the biscuit not disturb this answer?
 
-Here $S$ is the sum of all five, and no call changes it. If $S \geq 1$ and $y \leq -1$, then each call lowers $f$ by at least $2$. So the game must stop, whoever calls and whenever. At our table $S = 2$:
-
-| Who calls | Debt | Tiles afterwards |
-| --- | --- | --- |
-| at first | | $42$ |
-| the fat man | $3$ | $30$ |
-| his son | $2$ | $22$ |
-| the man with the chips | $2$ | $14$ |
-| the fat man | $1$ | $10$ |
-| the woman with the feather | $1$ | $6$ |
-| the sailor | $1$ | $2$ |
-
-::: verse
-| The half of the half of the half of a cake
-| is less than a crumb, and there's more to take.
-| It slides and it slides, and it never is done,
-| for half of a something is never a none.
-|
-| But things that go down by a stair to a floor
-| have so many steps, and they haven't got more.
-| So ask, when it falls, and before you say when:
-| By steps? Or by halves, and by halves again?
+::: {.answers}
+**Answers.** 1. Yes. The number $f$ falls at every hop that the rule allows, and nobody asked who begins. Only the last picture may be another one, and the last $f$ too. 2. No. There are three marbles and two bowls, so two of them lie in the same bowl, and these two push each other. One pair always lies inside. 3. At most $50$, because $1000:20=50$. His distance need not be a whole number, but it falls by at least a fixed amount each time. The bites of the biscuit had no such least size.
 :::
 
-## Try it at home: ten coins, one pile
+## History notes
 
-Lay ten coins in a pile. In each move take any pile and split it into two. You may choose where. Go on until each coin lies alone. Count the moves. Then do it once more, and split quite differently. What do you notice, and which number goes up by a whole step at each move?
+**A net that rolls downhill.** In 1982 the physicist John Hopfield described a net of nodes that can remember patterns. In this first work each node has the value 0 or 1, and the connections between the nodes have different strengths. The net goes through its nodes one by one and asks each time: does a number for the whole net, the energy, get smaller if this node changes its value? If it does, the node changes. Hopfield compared this with a ball that rolls through a landscape of peaks and valleys and stops in a valley. For such work he received the Nobel Prize in Physics in 2024, together with Geoffrey Hinton. Like our marbles, the nodes have their turn one after another.
 
-::: {.play #five-neighbours}
-![](figs/play-still.svg)
-
-**Good Neighbours.** Touch somebody who owes something. Both neighbours pay the debt, and the strings show how many tiles lie on them now. Try to make the game last longer than six calls, or to get done sooner. Then take another table. *On paper: draw five circles in a ring and write the numbers in pencil. Below nought means debt.*
-:::
-
-## Puzzles
-
-1. At a table the five have $-1, 1, 1, 0, 0$. Who calls, again and again, until nobody owes anything? How many tiles lie on the star each time?
-2. Slide or stair? A sheet of 64 stamps is torn into two pieces, then one of the pieces again, until each stamp is alone. Somebody walks half of the way to the door, then half of the rest, and so on.
-3. This time the five have $-1, 1, 0, 0, 0$, and that is nothing together. What does the star do? And what does the debt do?
-
-::: answers
-**1.** The first one calls, and it becomes $1, 0, 1, 0, -1$. Then the fifth calls: $0, 0, 1, -1, 1$. Then the fourth: $0, 0, 0, 1, 0$. After three calls it is over. The tiles are $8$, $6$, $4$ and $2$, for here $S = 1$. **2.** The stamps are a stair: there is one piece more each time, and after exactly 63 tears it is over. The way to the door is a slide. **3.** Here $S = 0$, and so the star stands still at $4$. If it were over, all would have nothing, and the star would have $0$. So it never ends. The debt of one goes round the table, from one saucer to the next, and after five calls all is as it was.
-:::
-
-## Where the story is not quite true
-
-A real cake is no slide. It is made of atoms, and after some 85 cuts there would be less than one atom left. Only the cake in Alice's notebook goes on for ever.
-
-The two of them found the star in a quarter of an hour. At a real contest one has hours for such problems, and most people need them. And the star says only that it is over after ten calls at most. It was six. On this table it is always six, whoever calls first, and in the end the same two have the last marbles. The star knows nothing about that.
-
-## On the landing
-
-They had five minutes, and Oliver wanted to see a real stair. So they went down the one below the pier, as far as it went. The tide was out. After the last step came sand.
-
-"Seventeen steps," said Oliver, content.
-
-"Don't move!" said somebody.
-
-They stood still. In front of them, in the light of a lantern, small pegs were stuck in the sand, row behind row, as far as the light went. Behind them knelt a child with a hat of folded newspaper.
-
-"You," said the child to Oliver, "are standing on my left wing."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Five numbers in Warsaw**
-
-On 9 July 1986 a problem lay in front of 210 young people in Warsaw. They came from 37 countries. At each corner of a regular pentagon stands a whole number, and the sum is above nought. If a number is below nought, it is added to both its neighbours and changes its own sign. Does that have to end? It is the game of the fat man, without the marbles and without the chips. The answer is yes. Three of the 210 had full marks at that olympiad.
-
-*Source: International Mathematical Olympiad 1986, problem 3, official paper and results, imo-official.org.*
-:::
-
-::: card
-**Nobody knows yet · Two lines**
-
-Take a whole number. If it is even, halve it. If it is odd, take it three times and add one. Then do the same with the new number. From 6 one gets 3, 10, 5, 16, 8, 4, 2, 1. Does one always come to 1? It goes up and down, and nobody has found a stair in it. David Barina and his computers have tried all numbers below $2^{71}$, and all of them came down to 1. That is no proof. It is only a great many cakes.
-
-*Source: David Barina, Improved verification limit for the convergence of the Collatz conjecture, The Journal of Supercomputing 81 (2025), article 810, and the page of the project.*
-:::
-
-::: links
-**Next tale:** 3.3, *Soldiers in the Sand*, where the largest army in the world does not get far enough.
-
-**Look back:** 3.1, *One Way Only*, where the law still stood on the wall without the whole steps.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, five people from your hall asked us who will have the last marble. We told them that it is always the same two, whoever calls first. Now they want to know how we knew that. We have wrapped the answer, but it is rather heavy. Edmund & Sons, String and Twine."*
-
-**In the Math3 Handbook:** D11, section 3.2, the theorem `thm:mono-stops`, the example `ex:mono-pentagon` and the proposition `prop:mono-pentagon`.
-:::
+*Source: The Nobel Prize, "They used physics to find patterns in information", popular science background to the prize in physics of 2024.*
