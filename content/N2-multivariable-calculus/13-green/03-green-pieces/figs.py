@@ -14,7 +14,7 @@ TEXT = {
         hedge='the common hedge', wind='the wind', alice='Alice’s field', oliver='Oliver’s field', two='Two books', one='One long field', r='round', legend='walked twice, falls out', left='left over',
         arms=['left arm', 'base', 'right arm'], pond='pond', outer='outer hedge', string='string',
         road=[('Two books', 'plus 1 and minus 1'), ('One hedge', 'it falls out of the sum'), ('A net of fields', 'only the outer edge stays'),
-              ('The horseshoe', 'cut it into pieces'), ('The pond', 'the other way round'), ('Two fences', 'equal if nothing turns')],
+              ('The horseshoe', 'cut it into pieces'), ('The pond', 'the other way round'), ('Two fences', 'equal if the curl is 0')],
         titles=['Alice and Oliver with their wheels on the two sides of one hedge. Alice walks up, Oliver walks down',
                 'Above two fields with the rounds 2 and 4 and plus 1 and minus 1 at the hedge, below one long field with the round 6',
                 'Sixteen small square fields, each with four arrows round it, and a thick blue edge round all of them',
@@ -22,16 +22,16 @@ TEXT = {
                 'A ring of grass round a pond, in four quarters that are a little apart, each with its walk',
                 'Six steps: two books, one hedge, a net of fields, the horseshoe, the pond, two fences']),
     'vi': dict(
-        hedge='hàng giậu chung', wind='gió', alice='ruộng của Alice', oliver='ruộng của Oliver', two='Hai quyển sổ', one='Một thửa ruộng dài', r='cả vòng', legend='đi hai lượt, triệt tiêu', left='còn lại',
+        hedge='hàng giậu chung', wind='gió', alice='ruộng của Alice', oliver='ruộng của Oliver', two='Hai quyển sổ', one='Một thửa ruộng dài', r='số của vòng', legend='đi hai lượt, triệt tiêu', left='còn lại',
         arms=['nhánh trái', 'phần đáy', 'nhánh phải'], pond='ao', outer='hàng giậu ngoài', string='dây',
         road=[('Hai quyển sổ', 'cộng 1 và trừ 1'), ('Một hàng giậu', 'triệt tiêu trong tổng'), ('Lưới các thửa', 'chỉ còn bờ ngoài'),
-              ('Móng ngựa', 'cắt ra từng mảnh'), ('Cái ao', 'đi theo chiều kia'), ('Hai hàng rào', 'bằng nhau nếu rot bằng 0')],
+              ('Móng ngựa', 'cắt ra từng mảnh'), ('Cái ao', 'theo chiều kim đồng hồ'), ('Hai vòng', 'cùng số nếu rot bằng 0')],
         titles=['Alice và Oliver đẩy bánh xe ở hai phía của một hàng giậu. Alice đi lên, Oliver đi xuống',
-                'Phía trên là hai thửa ruộng, mỗi vòng được 2 và 4, ở hàng giậu có cộng 1 và trừ 1. Phía dưới là một thửa dài, cả vòng được 6',
+                'Phía trên là hai thửa ruộng, số của vòng là 2 và 4, ở hàng giậu có cộng 1 và trừ 1. Phía dưới là một thửa dài, số của vòng là 6',
                 'Mười sáu thửa vuông nhỏ, quanh mỗi thửa có bốn mũi tên, và một đường viền xanh đậm bao tất cả',
-                'Cánh đồng móng ngựa gồm nhánh trái, phần đáy và nhánh phải, ở giữa có hai hàng giậu nét đứt',
+                'Thửa ruộng móng ngựa gồm nhánh trái, phần đáy và nhánh phải, ở giữa có hai hàng giậu nét đứt',
                 'Một vành cỏ quanh ao, chia thành bốn phần tư hơi tách nhau, mỗi phần có đường đi riêng',
-                'Sáu bước: hai quyển sổ, một hàng giậu, lưới các thửa, móng ngựa, cái ao, hai hàng rào']),
+                'Sáu bước: hai quyển sổ, một hàng giậu, lưới các thửa, móng ngựa, cái ao, hai vòng']),
 }
 
 
@@ -53,15 +53,16 @@ def first(t, num):
         s.dot(x + (4 if k % 2 else -4), 312 - 23 * k, GREEN, 7)
     walk(s, inner(p, ALICE, 20), BLUE, 3)
     walk(s, inner(p, OLIVER, 20), ORANGE, 3)
-    s.text(p(.45, 0)[0], 306 - 88, t['alice'], size=15)
-    s.text(p(2, 0)[0], 306 - 88, t['oliver'], size=15)
-    s.add(kit.person('alice', 200, 108, .8), kit.person('oliver', 318, 108, .8, look=-1))
-    wheel(s, 232, 108, .8)
-    wheel(s, 292, 108, .8, BLUE)
+    s.text(p(.45, 0)[0], 176, t['alice'], size=15)
+    s.text(p(2, 0)[0], 176, t['oliver'], size=15)
+    s.add(kit.person('alice', 190, 286, .9), kit.person('oliver', 322, 286, .9, look=-1))
+    wheel(s, 228, 284, .8)
+    wheel(s, 288, 284, .8, BLUE)
     s.text(x, 352, t['hedge'], size=15)
-    for y in (1, .5):
-        vane(s, p, turn, 3, y, .15, GREY, 2)
-    s.text(p(3, 0)[0] - 44, 62, t['wind'], GREY, at='end', size=15)
+    for px, y in ((1, .95), (1, .55), (3, .95), (3, .5)):
+        vane(s, p, turn, px, y, .17, INK, 2.6)
+    s.text(x - 12, 78, t['wind'], at='start', size=15)
+    s.text(p(3, 0)[0] - 40, 30, t['wind'], at='end', size=15)
     return s
 
 
@@ -87,13 +88,13 @@ def second(t, num):
     numbered(s, p, ALICE, SIDES[0], num, 1, True)
     q = Plane(150, 150, 110)
     numbered(s, q, OLIVER, SIDES[1], num, 3, False)
-    s.text(530, 90, f"{t['r']}: {num(2)} + {num(4)} = {num(6)}", at='start', bold=True)
-    s.text(530, 114, f'(+1) + ({num(-1)}) = 0', ORANGE_INK, at='start', bold=True)
+    s.text(526, 90, f"{t['r']}: {num(2)} + {num(4)} = {num(6)}", at='start', bold=True, size=14)
+    s.text(526, 114, f'(+1) + ({num(-1)}) = 0', ORANGE_INK, at='start', bold=True, size=14)
     s.arrow(300, 196, 300, 226, GREY, 2)
     s.text(20, 240, t['one'], at='start', bold=True, size=17)
     w = Plane(130, 366, 110)
     numbered(s, w, BOTH, SIDES[2], num, 9, False)
-    s.text(530, 316, f"{t['r']}: {num(6)}", at='start', bold=True)
+    s.text(510, 316, f"{t['r']}: {num(6)}", at='start', bold=True)
     return s
 
 
@@ -133,7 +134,7 @@ def fourth(t, num):
     for k, (x, y) in enumerate(((.5, 1.5), (1.5, .5), (2.5, 1.5))):
         s.text(*p(x, y - .02), t['arms'][k], size=15)
     for k, (x, y) in enumerate(((.5, 1.5), (1.5, .5), (2.5, 1.5))):
-        s.text(p(x, y)[0], p(x, y)[1] + 26, f"{t['r']}: {num((2, 6, 2)[k])}", size=15, bold=True)
+        s.text(p(x, y)[0], p(x, y)[1] + 26, f"{t['r']}: {num((2, 6, 2)[k])}", size=13, bold=True)
     return s
 
 

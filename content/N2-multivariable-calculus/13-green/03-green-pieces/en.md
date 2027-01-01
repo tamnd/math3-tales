@@ -5,7 +5,7 @@ quote: "Two people walked along me this morning, one up and one down. I am told 
 by: "A hawthorn hedge, in flower all the same"
 ---
 
-Since Thursday there have been two measuring wheels on the farm, and this was a mistake. With one wheel there had always been one truth. Now Alice pushed the old wheel round the small square field on the left, and Oliver the new one round the long field on the right, and between the two fields stood one hedge. There they met. Alice went up along it, and Oliver came down along it, on the other side of the same leaves. Both followed the rule of the farm and kept their own field on the left hand. And both said politely that the other one was going backwards.
+Since Thursday there have been two measuring wheels on the farm, and that is how the quarrel began. Alice pushed the old wheel round the small square field on the left, and Oliver the new one round the long field on the right, and between the two fields stood one hedge. There they met. Alice went up along it, and Oliver came down along it, on the other side of the same leaves. Both followed the rule of the farm and kept their own field on the left hand. And both said politely that the other one was going backwards.
 
 The farmer heard them from the pond. She wanted only one number, the round of both fields together. May one add the two books, and what does one do with the hedge that stands in both?
 
@@ -37,10 +37,10 @@ And what is left? Alice's other sides and Oliver's other sides, $0+1+0$ and $0+3
 | And both of them walked with their elbows stuck out,
 |     And each of them thought it was true.
 |
-| She wrote down a one for the wind at her back,
-|     And he wrote the same with a minus.
-| The hedge had been walked, up and down, on one track,
-|     And left not a number behind us.
+| She wrote down a one for the wind from behind,
+|     He wrote minus one for the same.
+| They added the books, and the hedge, you will find,
+|     Went out just as still as it came.
 :::
 
 ## Many hedges
@@ -77,17 +77,17 @@ It works for each field that one can cut into finitely many elementary regions, 
 
 The farmer was still standing at the pond. It is round, with the radius $1$, and round it lies her best meadow, up to a round hedge with the radius $2$. She wanted to have the round of this meadow. Nobody mows a pond.
 
-In the turning wind, the strength at the distance $r$ from the middle is $r$, and the wind blows along the circle. Once round the circle with the radius $r$ is $2\pi r$ long, so the walk gives $r\cdot2\pi r=2\pi r^2$. At the outer hedge this is $8\pi$, and at the pond $2\pi$. Oliver had walked both circles counterclockwise, and he had $8\pi+2\pi=10\pi$. But the meadow has the area $4\pi-\pi=3\pi$, and twice this is $6\pi$.
+Let the middle of the pond be the point $(0,0)$ now, and let the turning wind go round it. At the distance $r$ from the middle its strength is $r$, and the wind blows along the circle. Once round the circle with the radius $r$ is $2\pi r$ long, so the walk gives $r\cdot2\pi r=2\pi r^2$. At the outer hedge this is $8\pi$, and at the pond $2\pi$. Oliver had walked both circles counterclockwise, and he had $8\pi+2\pi=10\pi$. But the meadow has the area $4\pi-\pi=3\pi$, and twice this is $6\pi$.
 
-Alice took the meadow apart. She laid four strings from the pond to the outer hedge, to the east, north, west and south. They cut the meadow into four quarters, and each quarter can be mown in both ways. Now she followed the walk round one quarter with the finger: out along the string, along the outer hedge, back along the next string, and then along the water to the beginning. At the water the quarter lies on the left and the pond on the right. And so one goes round the pond **clockwise**.
+Alice took the meadow apart. She laid four strings from the pond to the outer hedge, to the east, north, west and south. They cut the meadow into four quarters, and each quarter can be mown in both ways. In the north-east quarter, for example, each strip to the north begins at the water or at a string and ends at the outer hedge. Now she followed the walk round one quarter with the finger: out along the string, along the outer hedge, back along the next string, and then along the water to the beginning. At the water the quarter lies on the left and the pond on the right. And so one goes round the pond **clockwise**.
 
 ![Figure 5. The meadow round the pond, a little pulled apart into four quarters. The strings are walked twice, in opposite directions. The outer hedge is walked counterclockwise, the pond clockwise.](figs/05-en.svg)
 
 The four strings fall out. What is left is the outer circle, counterclockwise, and the pond, clockwise: $8\pi-2\pi=6\pi$. The rule of the farm did not have to be changed at all. The field is on the left hand, and at the water the field lies outside the circle.
 
-What happens over the pond? We have not asked. The sum counts the meadow, and the wind needs to be known there and on its edges, and nowhere else. Above the pond there may be a hole in the wind or a heron with an opinion.
+What happens over the pond? We have not asked. The sum counts the meadow, and the wind needs to be known there and on its edges, and nowhere else. Above the pond the wind may even have a hole.
 
-From this comes something that one can use. Suppose the scalar curl is $0$ at each place between two closed fences, one around the other. Then outer round minus inner round is $0$, if both are walked counterclockwise. So both rounds are equal, however long the outer fence is. One may replace a tiresome fence by a comfortable one, as long as nothing in between turns.
+From this comes something that one can use. Suppose the scalar curl is $0$ at each place between two closed fences, one around the other. Then outer round minus inner round is $0$, if both are walked counterclockwise. So both rounds are equal, however long the outer fence is. One may replace a tiresome fence by a comfortable one, as long as the scalar curl in between is $0$.
 
 ## The road so far
 
@@ -105,8 +105,8 @@ That evening the farmer locked the new wheel away again. Alice and Oliver had ea
 |
 | The only steps that count at last
 |     Go round the outer rim,
-| And round the pond, which Oliver passed
-|     With water right of him.
+| And round the pond, which must be passed
+|     Clockwise along the brim.
 :::
 
 The next fence on the farm was built by the farmer's great-grandfather. He had no string and no patience, and he walked round each puddle. What does one do with a fence so crooked that nobody can say at a glance what is inside and what is outside?
