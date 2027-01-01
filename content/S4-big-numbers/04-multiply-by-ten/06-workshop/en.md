@@ -13,13 +13,13 @@ One thing is enough for one evening: the paper shop, the hatch, a round of the g
 
 ### A shop made of paper
 
-You have 36 cards from the first tale of this chapter, nine of each kind. If some are missing, draw them now. Today they get a shop, and you will use it in the next two chapters as well.
+You have 36 cards from the first tale of this chapter, nine of each kind. If some are missing, draw them now. Today they get a shop. Keep it well, because you can use it again in Chapter 6.
 
 ![Which number is this? One column is empty.](figs/01-en.svg)
 
 1. Fold a large sheet of paper down the middle and then once more in the same way. Open it, and there are four columns. Write at the top: crate, tin, roll, single.
 2. Lay a number with the cards, and say it. Let the other one write it with digits. Then change places.
-3. Lay the number of the picture and share it by ten. What does each one get, and what is left over?
+3. Lay the number of the picture and share it among ten people. What does each one get, and what is left over?
 
 ### First forwards, then backwards
 
@@ -101,7 +101,7 @@ Then play a second round, and this time the other one begins.
 
 **The usual mistake.** Your child may push zeros about: 405 becomes 4500, or 4050 becomes 45. Do not give a rule. Lay the number with the cards and ask what each piece becomes. In the game 45 and 4050 look like a family, and they are not one.
 
-**What you prepare.** The 36 cards with pictures come from the first tale. You cut 16 more for the game, and your child writes the numbers on them. Keep everything in the envelope for Chapters 5 and 6. The peppermints in this chapter are all made of paper, and your child does not have to eat any.
+**What you prepare.** The 36 cards with pictures come from the first tale. You cut 16 more for the game, and your child writes the numbers on them. Keep everything in the envelope for Chapter 6. The peppermints in this chapter are all made of paper, and your child does not have to eat any.
 
 ## The notebook of the chapter
 
@@ -131,7 +131,7 @@ Twenty-four boats want peppermints, and each of them wants the same. Two rows of
 Times 10 and times 20 are done. What does one do with times 24? In the next chapter William the builder lays a floor, and he keeps something under his cap.
 
 ::: {.answers}
-**Answers to "A shop made of paper".** It is 2304: two crates, three tins, no roll and four singles. Shared by ten, each one gets two tins and three rolls, 230. Four singles are left over.
+**Answers to "A shop made of paper".** It is 2304: two crates, three tins, no roll and four singles. Shared among ten people, each one gets two tins and three rolls, 230. Four singles are left over.
 
 **Answers to "First forwards, then backwards".** In the picture 360 comes out: three tins and six rolls. In the table: 36 becomes 360, 405 becomes 4050, and 270 becomes 27. If 405 goes forwards and then backwards, it is 405 again. But if it goes backwards first, only 40 comes out. The five singles cannot get smaller, so they stay in front of the hatch. And 40 forwards is 400, not 405. With 270 it is the same which way goes first. There are no singles, so nothing has to stay behind, and it is 270 again both times.
 

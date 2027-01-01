@@ -45,7 +45,7 @@ The guest is Yola, who makes the peppermints behind the door at step 200. A roll
 
 ## 4.6 Workshop
 
-- The thing to make comes first: a shop made of paper, a sheet with four columns for the 36 cards of 4.1. Chapters 5 and 6 use it again.
+- The thing to make comes first: a shop made of paper, a sheet with four columns for the 36 cards of 4.1. Chapter 6 can use it again. Chapter 5 works with tiles and does not need it.
 - The play: a table of rolls, tins and crates goes through the hatch, forwards and backwards. One guesses first.
 - The game for two: "Who belongs to whom?" Sixteen number cards, and two belong together if the hatch makes one from the other. 45 and 4050 look like a family and are not.
 - The door to Chapter 5: times 10 and times 20 are done. What does one do with times 24?

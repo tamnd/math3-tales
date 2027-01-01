@@ -13,7 +13,7 @@ Mỗi tối chỉ cần chơi một thứ: cửa hàng giấy, ô cửa, một v
 
 ### Cửa hàng bằng giấy
 
-Em đã có 36 tấm thẻ từ truyện đầu tiên của chương, mỗi thứ chín thẻ. Thiếu thẻ nào thì bây giờ em vẽ thêm. Hôm nay em mở cửa hàng cho bộ thẻ ấy, và hai chương sau em còn dùng đến.
+Em đã có 36 tấm thẻ từ truyện đầu tiên của chương, mỗi thứ chín thẻ. Thiếu thẻ nào thì bây giờ em vẽ thêm. Hôm nay em mở cửa hàng cho bộ thẻ ấy. Em nhớ giữ cho kỹ, vì đến Chương 6 em còn dùng lại.
 
 ![Đây là số nào? Có một cột để trống.](figs/01-vi.svg)
 
@@ -101,7 +101,7 @@ Chơi ván thứ hai, và lần này người kia đi trước.
 
 **Lỗi hay gặp.** Có thể bé chỉ lo dời mấy số 0: 405 thành 4500, hoặc 4050 thành 45. Bạn đừng đưa ra quy tắc. Hãy đặt thẻ cho số ấy rồi hỏi bé món nào thành món gì. Trong trò chơi, 45 và 4050 trông như người một nhà mà không phải.
 
-**Chuẩn bị.** Đã có sẵn 36 tấm thẻ vẽ từ truyện đầu tiên. Bạn cắt thêm 16 tấm cho trò chơi, còn bé viết số lên thẻ. Cất tất cả vào phong bì để dùng cho Chương 5 và Chương 6. Kẹo bạc hà trong chương này toàn là kẹo giấy, bé không phải ăn viên nào.
+**Chuẩn bị.** Đã có sẵn 36 tấm thẻ vẽ từ truyện đầu tiên. Bạn cắt thêm 16 tấm cho trò chơi, còn bé viết số lên thẻ. Cất tất cả vào phong bì để dùng cho Chương 6. Kẹo bạc hà trong chương này toàn là kẹo giấy, bé không phải ăn viên nào.
 
 ## Sổ tay của cả chương
 

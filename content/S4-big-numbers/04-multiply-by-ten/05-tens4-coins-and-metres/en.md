@@ -56,7 +56,7 @@ Now it must be paid for. In the harbour people pay with shells, and the shop wan
 
 ![Yola could pay with the notes or with the coins. How many shells are at the left, and how many at the right?](figs/05-en.svg)
 
-"I'll take the coins," says Oliver. "They are more!"
+"I'll take the coins," says Oliver. "There are more of them!"
 
 Ten coins are worth as much as one note. So the twenty-five notes are two thousand five hundred shells, and the two hundred and fifty coins are two thousand five hundred shells too. But Oliver has all the coins in a bag already, and the bag is on its way down.
 
@@ -64,7 +64,7 @@ It holds for seven steps.
 
 ![What can everybody in the lighthouse hear now?](figs/06-en.svg)
 
-They pick up coins until the evening. Some have rolled down to the kitchen at the very bottom, and Tibor the cook finds one in the soup. Then Oliver goes to the shop once more, with twenty-five notes in his sleeve.
+They pick up coins until late in the afternoon. Some have rolled down to the kitchen at the very bottom, and Tibor the cook finds one in the soup. Then Oliver goes to the shop once more, with twenty-five notes in his sleeve.
 
 *Small pieces, many. Big pieces, few.* He mutters it at every step.
 
