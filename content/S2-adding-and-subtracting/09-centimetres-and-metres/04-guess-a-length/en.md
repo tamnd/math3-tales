@@ -15,19 +15,19 @@ And he sits down on the grass, because that may take a while.
 
 ![This is how the professor imagines the cat.](figs/02-en.svg)
 
-Oliver comes out. The signs are his! He has hung one on each thing in the house, and he has measured the whole afternoon for them.
+Oliver comes out. The signs are his! He has measured the whole afternoon, and there is one for each thing in the house. The cat's sign stands outside, because the cat goes out a lot.
 
 ![Would you live in this house? What is odd here?](figs/03-en.svg)
 
-The numbers are right. He laid the ruler down with great care. And behind each number he wrote a few letters, because that is what builders do. Some of the letters are cm, and some are m. He shared them out fairly.
+The numbers are right. He measured some things with the ruler, and some with William's metre stick. Only afterwards he did not know which was which. So behind each number he wrote a few letters, as builders do. Some of the letters are cm, and some are m. He shared them out fairly.
 
-Now he looks at the professor on the grass, and then at his sign. Something is not right with it. But how can one find out without measuring it all again?
+Now he looks at the professor on the grass, and then at his sign. Something is not right with it. But how can he find out without measuring it all again?
 
 Oliver looks at himself. He has got something with him that he can use.
 
 *Finger, hand or big step?*
 
-![A finger is so wide. Oliver's hand is so wide. And so far goes a big step, such as a grown-up makes.](figs/04-en.svg)
+![A finger is so wide. Oliver's hand is so wide. And so far goes a big step, such as a grown-up makes. Each of the three pictures has its own size.](figs/04-en.svg)
 
 First the pencil. Its sign says 15 m. That is fifteen big steps. William must walk them, because he has the legs for it. He goes out of the door, and at fifteen he stands at the willow.
 
@@ -39,7 +39,7 @@ Then the door. Its sign says 2 cm, and that is two fingers.
 
 ![Who can walk through this door without bending down?](figs/06-en.svg)
 
-A beetle would be pleased. But William has to go through there too. So it is two metres.
+A beetle would be pleased. But William has to go through there too. Think of a big step that stands upright, and a second one on top of it. That is about as high as the door. So it is two metres.
 
 Now only the cat is left. The cat is called Euclid, and he lies in the kitchen and does not know how long he is. Forty what?
 
@@ -47,7 +47,7 @@ Now only the cat is left. The cat is called Euclid, and he lies in the kitchen a
 
 Oliver takes his hand. Three hands are forty-five centimetres, and that is a little too much. So the cat is forty centimetres, without the tail.
 
-All the numbers stay. Only the letters change. *A number needs the right step: a small one for small things, a big one for big things.*
+All the numbers stay. Only the letters change. *Small steps are handy for small things, and big steps are handy for big things.*
 
 The professor reads the new sign twice. Then he comes in.
 
@@ -57,7 +57,7 @@ The professor reads the new sign twice. Then he comes in.
 | My uncle wrote: "I caught a trout
 | of thirty metres, tail to snout!"
 | We built a pan behind the hall,
-| we brought the salt, the cook, and all.
+| it took a week. It wasn't small.
 | He came. The trout lay in his hat.
 | Two hands were long enough for that.
 | "It's thirty still," I heard him say,
@@ -77,16 +77,16 @@ How long are five things at home? Guess first, and measure after that.
 ![Your guess goes in the first box, and the true length goes in the second.](figs/09-en.svg)
 
 1. Find a spoon, a cup, a book, a door and a table. Draw them one under the other, with two boxes for each.
-2. Look at each thing and ask: finger, hand or big step? Say a number, and say cm or m. Somebody writes your guess in the first box.
+2. Say which way you will measure: the spoon from end to end, the cup and the door from the bottom to the top, the book and the table along the longer side. Look at each thing and ask: finger, hand or big step? Say a number, and say cm or m. Somebody writes your guess in the first box.
 3. Now measure with a ruler or a tape measure. A grown-up holds the tape up at the door. Write this number in the second box.
 
 Which guess was nearest? Guess five other things tomorrow. Do you come nearer?
 
 ## The mathematical secret
 
-> Before you measure, hold the thing in your thoughts against your finger, your hand or a big step. Then you know which unit fits, and about which number must come out.
+> Before you measure, hold the thing in your thoughts against your finger, your hand or a big step. Then you know which unit fits, and roughly which number to expect.
 
-A number that is thought out like this is called an **estimate**. My finger is about **1 cm** wide, and a big step of a grown-up is about **1 m** long.
+A number that is thought out like this is called an **estimate**. My finger is about **1 cm** wide, and a big step of a grown-up is about **1 m** long. The door is 2 m high. You can also say 200 cm, and that is just as high.
 
 ## Think about it
 
@@ -102,7 +102,7 @@ A number that is thought out like this is called an **estimate**. My finger is a
 
 **The idea.** An estimate comes before measuring, because it chooses the unit and the tool. Afterwards it is a test: whoever expects about 20 and reads 200 will look again. For this your child needs a few lengths that are always there, such as the width of a finger, the span of a hand and a big step of yours. These are not exact, and they need not be.
 
-**If it goes wrong.** Your child may write a unit without a picture in the mind: a pencil of 15 m. Do not say that it is wrong. Say: "Show me with your arms how long that is." And if a guess is far away from the true length, it was still a guess. It gets better when one measures soon after it.
+**If it goes wrong.** Your child may write a unit without a picture in the mind: a pencil of 15 m. Do not say that it is wrong. Say: "Show me with your arms how long that is." A guess may be far away from the true length. If you measure soon after it, the next guess may come nearer.
 
 **Tomorrow.** At the bus stop, guess how many of your big steps it is to the next tree. Then walk there and count. Who was nearer?
 

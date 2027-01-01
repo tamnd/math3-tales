@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from building import BOARD_EDGE, CREAM, DARK, INK, RED, SPAN, board, finger, long_cat, pencil, ruler, site, span, spoon
-from lane import cottage, lane, willow
+from lane import cottage, guest, height, lane, willow
 from sheet import Sheet, both
 
 SIGNS = dict(pencil=(15, 'm'), door=(2, 'cm'), cat=(40, 'm'))
@@ -16,13 +16,13 @@ RIGHT = dict(pencil=(15, 'cm'), door=(2, 'm'), cat=(40, 'cm'))
 assert all(SIGNS[a][0] == RIGHT[a][0] and SIGNS[a][1] != RIGHT[a][1] for a in SIGNS)
 CAT, STRETCHED = 40, 52
 assert SPAN['oliver'] == 15 and 2 * SPAN['oliver'] < CAT < 3 * SPAN['oliver']
-SCENE = 1.44
+PEN = '#e08a2c'                                          # the pencil of 9.2 is blue and 6 cm long, and this one is another
 
 TEXT = {
     'en': dict(outside='Professor Abel stands before the new house. Beside the door hangs a sign with a cat and 40 m', long='A house, and a cat so long that his head looks out at one side and his tail at the other', signs='Three signs: a pencil 15 m, a door 2 cm, a cat 40 m', body='A finger on a ruler, a spread hand, and a giant step between two feet',
-               pencil='A pencil that is as long as the way from the house to the willow, and Oliver holds its end', beetle='A door that is as high as two fingers are wide, and a beetle before it', cat='The cat lies above three of Oliver\'s hands', evening='The cat lies stretched on a bench, and he is longer than the line under his sign', home='A spoon, a cup, a book, a door and a table, and two empty boxes beside each of them'),
+               pencil='A pencil that is as long as the way from the door of the house to the willow. Fifteen steps lie beside it, and William stands at the end', beetle='A door that is as high as two fingers are wide, and a beetle before it', cat='The cat, and beside him a finger, a spread hand and a big step, all drawn to the same scale', evening='The cat lies stretched on a bench, and he is longer than the line under his sign', home='A spoon, a cup, a book, a door and a table, and two empty boxes beside each of them'),
     'vi': dict(outside='Giáo sư Abel đứng trước ngôi nhà mới. Cạnh cửa treo một tấm biển vẽ con mèo và ghi 40 m', long='Ngôi nhà và con mèo dài đến nỗi đầu thò ra một bên, đuôi thò ra bên kia', signs='Ba tấm biển: bút chì 15 m, cửa 2 cm, mèo 40 m', body='Ngón tay trên thước, gang tay xòe, và một bước thật dài giữa hai bàn chân',
-               pencil='Cây bút chì dài bằng quãng đường từ ngôi nhà đến cây liễu, Oliver đỡ một đầu bút', beetle='Cánh cửa chỉ cao bằng bề ngang hai ngón tay, trước cửa có con bọ cánh cứng', cat='Con mèo nằm phía trên ba gang tay của Oliver', evening='Con mèo duỗi dài trên ghế, dài hơn cả vạch dưới tấm biển', home='Cái thìa, cái cốc, quyển sách, cánh cửa và cái bàn, cạnh mỗi thứ có hai ô trống'),
+               pencil='Cây bút chì dài bằng quãng đường từ cửa nhà đến cây liễu. Cạnh bút có mười lăm bước chân, bác William đứng ở cuối', beetle='Cánh cửa chỉ cao bằng bề ngang hai ngón tay, trước cửa có con bọ rùa', cat='Con mèo, cạnh đó là một ngón tay, một gang tay và một bước dài, vẽ cùng một tỉ lệ', evening='Con mèo duỗi dài trên ghế, dài hơn cả vạch dưới tấm biển', home='Cái thìa, cái cốc, quyển sách, cánh cửa và cái bàn, cạnh mỗi thứ có hai ô trống'),
 }
 
 
@@ -37,7 +37,7 @@ def label(s, x, y, kind, value, k=1.0):
     s.path(f'M{x - 60 * k} {y - 42 * k} L{x} {y - 66 * k} L{x + 60 * k} {y - 42 * k}', stroke=DARK, width=2.4, opacity=0)
     s.rect(x - 95 * k, y - 42 * k, 190 * k, 84 * k, CREAM, INK, 2.6, r=6)
     if kind == 'pencil':
-        pencil(s, x - 82 * k, x - 14 * k, y, 15 * k)
+        pencil(s, x - 82 * k, x - 14 * k, y, 15 * k, PEN)
     elif kind == 'door':
         s.add(door(x - 50 * k, y + 32 * k, 64 * k))
     else:
@@ -71,35 +71,38 @@ def draw(lang, t, num):
     s.save('03', lang, t['signs'])
 
     s = Sheet(700, 330)                                                          # 4: finger, hand, giant step
-    s.rect(0, 0, 700, 330, '#f3e4c8')
-    at = ruler(s, 46, 190, 34, 0, 3, h=54, size=20, zero=20)
+    s.rect(0, 0, 700, 330, '#fffdf7')
+    for a, b in ((4, 204), (212, 424), (432, 696)):                             # three pictures, because each has its own size
+        s.rect(a, 4, b - a, 322, '#f3e4c8', '#d8bd88', 2.4, r=8)
+    at = ruler(s, 52, 190, 34, 0, 3, h=54, size=20, zero=20)
     s.add(finger((at(1) + at(2)) / 2, 182, 2, 0))
-    s.add(span(230, 120, 150, 'oliver'))
-    s.rect(190, 232, 230, 98, '#f3e4c8')
-    s.line(230, 250, 380, 250, INK, 4)
-    for x in (230, 380):
+    s.add(span(258, 86, 120, 'oliver'))
+    s.line(258, 250, 378, 250, INK, 4)
+    for x in (258, 378):
         s.line(x, 238, x, 262, INK, 4)
-    s.line(442, 250, 672, 250, INK, 4)
-    for x in (442, 672):
+    s.line(464, 250, 662, 250, INK, 4)
+    for x in (464, 662):
         s.line(x, 238, x, 262, INK, 4)
-    for x in (420, 650):
+    for x in (442, 640):
         s.add(f'<g transform="translate({x} 226)" stroke="{INK}" stroke-width="2.4"><path d="M0 0 V-22 Q0 -30 8 -30 H20 L24 -14 Q44 -12 46 0 Z" fill="#8a5a2b"/><path d="M4 -30 V-52 H20 V-30" fill="#4a4a55"/></g>')
-    s.path('M452 156 C490 70 610 70 652 142', stroke=RED, width=5, opacity=0, extra='stroke-linecap="round" stroke-dasharray="3 12"')
-    s.poly([(664, 166), (644, 148), (662, 138)], RED)
-    for x, words in ((at(1.5), '1 cm'), (305, '15 cm'), (557, '1 m')):
+    s.path('M466 156 C500 70 608 70 642 142', stroke=RED, width=5, opacity=0, extra='stroke-linecap="round" stroke-dasharray="3 12"')
+    s.poly([(654, 166), (634, 148), (652, 138)], RED)
+    for x, words in ((at(1.5), '1 cm'), (318, '15 cm'), (563, '1 m')):
         s.text(x, 302, words, size=30, bold=True)
     s.save('04', lang, t['body'])
 
     s = Sheet(700, 300)                                                          # 5: a pencil of fifteen metres
     lane(s, 130, houses=False)
-    s.add(cottage(110, 210, 1.2), willow(640, 214, 1.1))
-    metre = 32
-    a = 176
-    pencil(s, a, a + 15 * metre, 234, 34)
-    s.add(kit.person('oliver', a - 22, 276, metre * 1.31 / 118 * 1.25, 1, 20))
-    for i in range(16):
-        s.line(a + i * metre, 262, a + i * metre, 272 if i % 5 else 282, INK, 2.6)
-    s.line(a, 262, a + 15 * metre, 262, INK, 2.6)
+    metre, steps = 35, SIGNS['pencil'][0]
+    a = 96 - 30 * 1.2                                                            # the middle of the door, and there William begins
+    s.add(cottage(96, 200, 1.2), willow(650, 206, 1.1))
+    for i in range(steps):
+        s.add(f'<ellipse cx="{a + i * metre + 4:.1f}" cy="{212 + 9 * (i % 2)}" rx="7" ry="3.6" fill="#8a6238"/>')
+    s.add(guest('william', a + steps * metre, 222, 1.85 * metre / height('william'), -1, 30))
+    pencil(s, a, a + steps * metre, 246, 30, PEN)
+    for i in range(steps + 1):
+        s.line(a + i * metre, 272, a + i * metre, 282 if i % 5 else 292, INK, 2.6)
+    s.line(a, 272, a + steps * metre, 272, INK, 2.6)
     s.save('05', lang, t['pencil'])
 
     s = Sheet(700, 300)                                                          # 6: a door of two centimetres
@@ -116,15 +119,16 @@ def draw(lang, t, num):
     s.add(beetle(150, 262, 1.5))
     s.save('06', lang, t['beetle'])
 
-    s = Sheet(700, 360)                                                          # 7: the cat and three hands
+    s = Sheet(700, 360)                                                          # 7: the cat, and a finger, a hand and a big step of the same scale
     s.rect(0, 0, 700, 360, '#e9d2a4')
-    unit = 12
-    a = (700 - 45 * unit) / 2
-    s.add(long_cat(a, 150, CAT * unit, 2.9))
-    for i in range(3):
-        s.add(span(a + i * 15 * unit, 236, 15 * unit, 'oliver'))
-    s.line(a, 158, a, 226, '#8a6238', 2.6, dash='6 6')
-    s.line(a + CAT * unit, 158, a + CAT * unit, 226, '#8a6238', 2.6, dash='6 6')
+    unit = 6
+    s.add(long_cat(60, 140, CAT * unit, 1.45))
+    s.add(finger(394, 150, unit / 16), span(510, 54, SPAN['oliver'] * unit, 'oliver'))
+    s.line(50, 320, 50 + 100 * unit, 320, INK, 4)
+    for x in (50, 50 + 100 * unit):
+        s.line(x, 308, x, 332, INK, 4)
+    s.path('M56 290 C190 178 500 178 632 274', stroke=RED, width=5, opacity=0, extra='stroke-linecap="round" stroke-dasharray="3 12"')
+    s.poly([(648, 294), (624, 282), (640, 266)], RED)
     s.save('07', lang, t['cat'])
 
     s = Sheet(700, 380)                                                          # 8: the evening
