@@ -13,13 +13,13 @@ from sums import BILL, CM, COINS, LETTER, METRES, NOTES, OLIVER
 TEXT = {
     'en': dict(
         order="Yola's order", letter="The shop's letter", ribbon='green ribbon', m='m', cm='cm', one='1 metre', things=('a room', 'a bed', 'a string', 'a boat'),
-        t1="Two papers. Yola's order says 25 m. On the shop's letter stands 2500, and a thumb covers what comes after it.", t2='A room with nothing in it but Oliver and a small roll of ribbon. The window and the door are open.',
-        t3="The shop's letter without the thumb: 2500 cm", t4='A strip of one metre with a hundred small squares, and a number at every tenth one', t5='At the left twenty-five notes, at the right two hundred and fifty coins',
+        t1="Two papers. Yola's order says 25 m. On the shop's letter stands 2500, and a thumb covers what comes after it.", t2='An empty room with an open window and an open door. Outside on the stairs stand chairs, a table and the cat. A boy has come in with a small roll of ribbon under his arm, and Oliver stands in front of him.',
+        t3="The shop's letter without the thumb: 2500 cm", t4='A strip of one metre with a hundred small squares, and a number at every tenth one', t5='At the left twenty-five notes, at the right two hundred and fifty coins in twenty-five columns of ten. One note and one column of coins have a red frame.',
         t6='Oliver on the stairs with a torn bag. Coins are jumping down the steps.', t7='Oliver stands against a measuring board. His head is at 130.', t8='A table with lengths in metres and in centimetres. In each row one number is missing.'),
     'vi': dict(
         order='Cô Yola đặt', letter='Cửa hàng ghi', ribbon='ruy băng xanh', m='m', cm='cm', one='1 mét', things=('căn phòng', 'cái giường', 'sợi dây', 'con thuyền'),
-        t1='Hai tờ giấy. Tờ của cô Yola ghi 25 m. Tờ của cửa hàng ghi 2500, phía sau bị một ngón tay cái che mất.', t2='Căn phòng trống không, chỉ có Oliver và một cuộn ruy băng nhỏ. Cửa sổ và cửa ra vào đều mở.',
-        t3='Tờ giấy của cửa hàng khi không còn ngón tay cái: 2500 cm', t4='Một dải dài một mét chia thành một trăm ô nhỏ, cứ mười ô lại ghi một số', t5='Bên trái là hai mươi lăm tờ tiền, bên phải là hai trăm năm mươi đồng xu',
+        t1='Hai tờ giấy. Tờ của cô Yola ghi 25 m. Tờ của cửa hàng ghi 2500, phía sau bị một ngón tay cái che mất.', t2='Căn phòng trống không, cửa sổ và cửa ra vào đều mở. Ngoài cầu thang có ghế, bàn và mèo Euclid. Một anh bán hàng vừa vào, cắp một cuộn ruy băng nhỏ bên nách, và Oliver đứng trước mặt anh.',
+        t3='Tờ giấy của cửa hàng khi không còn ngón tay cái: 2500 cm', t4='Một dải dài một mét chia thành một trăm ô nhỏ, cứ mười ô lại ghi một số', t5='Bên trái là hai mươi lăm tờ tiền, bên phải là hai trăm năm mươi đồng xu xếp thành hai mươi lăm cột, mỗi cột mười đồng. Một tờ tiền và một cột tiền xu có khung đỏ.',
         t6='Oliver đứng trên cầu thang với cái túi bị thủng. Những đồng xu nảy xuống các bậc.', t7='Oliver đứng sát thước đo. Đầu cậu ở vạch 130.', t8='Bảng ghi độ dài bằng mét và bằng xăng-ti-mét. Hàng nào cũng thiếu một số.'),
 }
 
@@ -38,6 +38,37 @@ def letters(s, t, thumb):
         s.text(x + 236, 198, t['cm'], size=44, bold=True, colour=RUST)
 
 
+BOY = ('oliver', dict(coat='#6a4a7c', hair='#26211f', h=130))                # the boy from the shop
+
+
+def emptied(s):
+    """The open window and the open door of the empty room, with the furniture and the cat on the landing outside."""
+    s.rect(448, 62, 104, 116, '#dff0f4', DARK, 5)                            # the opening of the window, with its two wings turned into the room
+    s.rect(450, 132, 100, 44, '#9dcbd8')
+    s.path('M458 148 q8 -6 16 0 M500 160 q8 -6 16 0', stroke='#ffffff', width=2.2)
+    for side, x in ((-1, 448), (1, 552)):
+        s.poly([(x, 62), (x + side * 40, 44), (x + side * 40, 198), (x, 178)], fill='#dff0f4', stroke=DARK, width=4)
+        s.line(x, 120, x + side * 40, 121, DARK, 3)
+    s.rect(440, 178, 120, 11, '#c9925a', DARK, 2, r=3)
+    s.rect(34, 60, 226, 252, '#f5ead2', DARK, 5)                             # the opening of the door: the landing and the stairs that go on up
+    s.path('M36 236 H64 V210 H92 V184 H120 V158 H148 V132 H176 V106 H204 V80 H232 V62 H258 V310 H36 Z', fill='#e6d3ac', stroke='#c9ae7c', width=2)
+    s.rect(36.5, 272, 221, 38, '#c9a06a')
+    for x in (70, 214):                                                      # the table with a chair on it, the cat on the chair, and a chair beside it
+        s.rect(x - 5, 232, 10, 66, '#a97c48', DARK, 2)
+    s.rect(56, 222, 172, 13, '#c9925a', DARK, 2.4, r=4)
+    chair(s, 112, 222, .86)
+    s.add(kit.cat(112, 183, .74))
+    chair(s, 190, 222, .86, -1)
+    s.poly([(260, 60), (300, 84), (300, 352), (260, 312)], fill='#a97c48', stroke=DARK, width=4)
+    s.add('<circle cx="291" cy="222" r="5" fill="#e3b53a" stroke="#5a4632" stroke-width="2"/>')
+
+
+def chair(s, x, y, k, look=1):
+    """A chair of wood, 50 x 92 times k. (x, y) is the floor under the middle of its seat; its back is at the left."""
+    s.add(at(x, y, k, '<path d="M-22 0 V-92 M22 0 V-44 M-10 -44 V-4 M12 -44 V-4" fill="none" stroke="#5a4632" stroke-width="8"/><path d="M-22 0 V-92 M22 0 V-44 M-10 -44 V-4 M12 -44 V-4" fill="none" stroke="#c9925a" stroke-width="4.5"/>'
+                         '<path d="M-22 -86 H-12 M-22 -70 H-12" stroke="#c9925a" stroke-width="4"/><rect x="-27" y="-50" width="54" height="9" rx="3" fill="#c9925a"/>', look=look))
+
+
 def draw(lang, t, num):
     s = Sheet(700, 280)
     s.rect(0, 0, 700, 280, '#dcbb8c')
@@ -51,12 +82,13 @@ def draw(lang, t, num):
     letters(s, t, True)
     s.save('01', lang, t['t1'])
 
-    s = Sheet(700, 380)
-    room(s, 200, 270, (360, 100))
-    s.path('M40 292 V130 Q40 70 100 70 Q160 70 160 130 V284 Z', fill='#8fb0bd', stroke=DARK, width=5)
-    s.path('M160 284 V130 Q160 84 190 66 L214 92 V306 Z', fill='#a97c48', stroke=DARK, width=3)
-    s.add(reel(350, 342, 1))
-    s.add(kit.person('oliver', 560, 356, 1.7, -1, arm=-30))
+    s = Sheet(700, 400)
+    room(s, 200, 290, None)
+    emptied(s)
+    s.add(kit.person(BOY, 376, 374, 1.72, 1, arm=-75))
+    s.add(f'<g transform="translate(376 374) scale(1.72)" stroke-linecap="round" stroke-linejoin="round">{reel(20, -50, .62)}<path d="M5 -92 L22 -79 L36 -62" fill="none" stroke="#ffffff" stroke-width="11"/>'
+          '<path d="M5 -92 L22 -79 L36 -62" fill="none" stroke="#6a4a7c" stroke-width="8"/><circle cx="37" cy="-60" r="4.6" fill="#f0cba8"/><path d="M-18 -117 C-21 -146 15 -147 17 -121 Z" fill="#c2410c" stroke="#5a4632" stroke-width="1.6"/><path d="M-17 -118 L25 -119" stroke="#5a4632" stroke-width="4"/></g>')
+    s.add(kit.person('oliver', 590, 376, 1.72, -1, arm=25))
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 270)
@@ -90,6 +122,8 @@ def draw(lang, t, num):
         s.add(note(44 + 58 * (i % 5), 112 + 36 * (i // 5), .84, ''))
     for i in range(COINS):
         s.add(coin(339 + 14 * (i % 25) + (i % 25) * .04, 104 + 17 * (i // 25), .5, ''))
+    s.rect(44 - 29, 112 - 18, 58, 36, 'none', RUST, 4, r=4)                  # one note, and the column of ten coins that is worth as much
+    s.rect(339 - 8.5, 94, 17, 173, 'none', RUST, 4, r=4)
     s.save('05', lang, t['t5'])
 
     s = Sheet(700, 430)
@@ -116,7 +150,8 @@ def draw(lang, t, num):
         if v in (50, 100):
             s.text(180, y + 9, str(v), size=24, bold=True)
     high = base - k * OLIVER
-    s.add(kit.person('oliver', 300, base, 2.56, 1))
+    high_k = k * OLIVER / 116                                                # his head without the tuft of hair is 116 high in kit.person
+    s.add(kit.person('oliver', 300, base, high_k, 1))
     s.line(150, high, 352, high, RUST, 5)
     s.text(184, high - 8, str(OLIVER), size=28, bold=True, colour=RUST)
     s.add(kit.person('alice', 500, base, 2.56, -1, arm=40))

@@ -4,7 +4,6 @@ captains, sailors, the eraser, the ribbon and the money.
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet. k is a scale.
 No function has a word of a language in it."""
 # ruff: noqa: E501  (the drawings are long lines of SVG, as in the figs.py of each tale)
-from math import cos, pi, sin
 
 from landing import CREAM, DARK, GOLD, INK, WOOD
 from lighthouse import BRASS, LEAF, PAPER, RED
@@ -146,8 +145,9 @@ def reel(x, y, k=1.0):
 
 def note(x, y, k=1.0, words='100'):
     """A paper note, 62 x 36 times k, with its middle at (x, y)."""
-    shell = ''.join(f'<path d="M0 8 L{9 * cos(a):.1f} {2 - 9 * sin(a):.1f}" stroke-width="1.2"/>' for a in (pi / 6 * i for i in range(1, 6)))
-    return at(x, y, k, f'<rect x="-31" y="-18" width="62" height="36" rx="3" fill="#bcd9e6"/><g transform="translate(-19 0)" opacity=".7">{shell}</g><text x="9" y="7" text-anchor="middle" font-size="20" font-weight="600" fill="{INK}" stroke="none">{words}</text>', line=1.8)
+    shell = ('<path d="M-3.5 7 H3.5 L5 11 H-5 Z M0 8 L-4 7 L-10.5 -1 Q-12 -6 -7.6 -6.6 Q-6.6 -10.6 -2.8 -9.4 Q0 -12.6 2.8 -9.4 Q6.6 -10.6 7.6 -6.6 Q12 -6 10.5 -1 L4 7 Z" fill="#f7d3c0" stroke-width="1.5"/>'
+             '<path d="M-1.6 6 L-7 -5.6 M-.6 6 L-2.7 -8.4 M.6 6 L2.7 -8.4 M1.6 6 L7 -5.6" fill="none" stroke-width="1"/>')
+    return at(x, y, k, f'<rect x="-31" y="-18" width="62" height="36" rx="3" fill="#bcd9e6"/><g transform="translate(-20 0) scale(.82)">{shell}</g><text x="10" y="7" text-anchor="middle" font-size="20" font-weight="600" fill="{INK}" stroke="none">{words}</text>', line=1.8)
 
 
 def coin(x, y, k=1.0, words='10'):

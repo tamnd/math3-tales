@@ -15,7 +15,7 @@ Yola makes peppermints in the lighthouse, and the ribbon is for her tins. Alice 
 
 That needs space, so he begins at once. He carries the chairs out to the stairs, then the table, then the cat. He opens the window and the door, so that the ribbon can hang out on both sides.
 
-A boy from the shop comes up the steps. He has the ribbon under his arm.
+A boy from the shop comes up the steps and climbs past the chairs. He has the ribbon under his arm.
 
 ![This is the whole ribbon. Where could all the other metres be?](figs/02-en.svg)
 
@@ -44,12 +44,12 @@ The ribbon has not grown at all. The shop has only measured with pieces that are
 ::: {.verse}
 **What the Ribbon Says**
 
-| They call me long, they call me short.
-| I am the ribbon Yola bought.
-| In metres I am twenty-five.
-| In little bits I seem to thrive:
-| two thousand and five hundred! Grand!
-| And still I fit in Yola's hand.
+| Take metres, and you soon are through:
+| just five and twenty of them do.
+| Take little bits, and you will say
+| "One more, one more!" for half the day.
+| And I? I lie here, rolled up tight,
+| as long as I was late last night.
 :::
 
 Now it must be paid for. In the harbour people pay with shells, and the shop wants one shell for each centimetre. That is two thousand five hundred shells. Yola has notes of a hundred shells and coins of ten shells.
@@ -58,13 +58,13 @@ Now it must be paid for. In the harbour people pay with shells, and the shop wan
 
 "I'll take the coins," says Oliver. "They are more!"
 
-Twenty-five notes are twenty-five hundreds. Two hundred and fifty coins are two hundred and fifty tens. Both times it is two thousand five hundred shells. But Oliver has all the coins in a bag already, and the bag is on its way down.
+Ten coins are worth as much as one note. So the twenty-five notes are two thousand five hundred shells, and the two hundred and fifty coins are two thousand five hundred shells too. But Oliver has all the coins in a bag already, and the bag is on its way down.
 
 It holds for seven steps.
 
 ![What can everybody in the lighthouse hear now?](figs/06-en.svg)
 
-They pick up coins until the evening. Some have rolled as far as Tibor's door at the very bottom. Then Oliver goes to the shop once more, with twenty-five notes in his sleeve.
+They pick up coins until the evening. Some have rolled down to the kitchen at the very bottom, and Tibor the cook finds one in the soup. Then Oliver goes to the shop once more, with twenty-five notes in his sleeve.
 
 *Small pieces, many. Big pieces, few.* He mutters it at every step.
 
@@ -83,9 +83,9 @@ You need a long piece of string, a ruler, paper and a pencil. Ask a grown-up to 
 ![In each row one number is missing. Which one is it?](figs/08-en.svg)
 
 1. Copy the table and fill in what is missing.
-2. Lay the string along the floor of your room, again and again. How many times does all of it fit? Write this number into a new row, under the m.
+2. Lay the string along the floor of your room, again and again. How many times does the whole string fit? If a bit of floor is left at the end, leave it out. Write the number into a new row, under the m.
 3. Now write the number under the cm, and do not measure again.
-4. Hold the string next to you, from the floor up. Are you longer or shorter than a metre?
+4. Stand on one end of the string and pull it straight up beside you. How many centimetres are there from its upper end to the top of your head?
 
 ## The mathematical secret
 
@@ -100,7 +100,7 @@ At school this is called converting units: 25 m = 2500 cm, because 25 × 100 = 2
 3. Alice has written 5 on her paper and Oliver has written 500. Both have measured the same rope, and both are right. How can that be?
 
 ::: {.answers}
-**Answers.** On the first two papers: 2500 is a hundred times 25, and a thumb covers the end of the line. On the stairs one hears coins, 250 of them. Oliver will say a hundred and thirty, and he has not grown by it. In the table: the room is 400 cm long and the bed 200 cm. The string is 1 m long and the boat 7 m. Your own room has a hundred centimetres for each whole string.
+**Answers.** On the first two papers: 2500 is a hundred times 25, and a thumb covers the end of the line. On the stairs one hears coins, 250 of them. Oliver will say a hundred and thirty, and he has not grown by it. In the table: the room is 400 cm long and the bed 200 cm. The string is 1 m long and the boat 7 m. Your own room has a hundred centimetres for each whole string, and the bit of floor at the end comes on top of that. You yourself are a hundred centimetres long, and then as many as you have measured above the string.
 
 1. Nine metres. 900 is nine hundreds.
 
