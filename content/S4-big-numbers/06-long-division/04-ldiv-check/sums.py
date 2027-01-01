@@ -18,6 +18,7 @@ if __name__ == '__main__':
     assert passes(65, 4, 15, 5) == (True, False) and divmod(65, 4) == (16, 1)
     assert 6 * 23 + 4 == 142 and divmod(142, 6) == (23, 4)
     assert {n % 4 for n in range(100)} == {0, 1, 2, 3}
+    assert [[n % d for d in (3, 5, 7)] for n in (23, 128)] == [[2, 3, 2]] * 2
     # only one answer passes both questions
     for d in range(1, 13):
         for n in range(200):

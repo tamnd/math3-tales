@@ -17,10 +17,10 @@ FOUR = tuple(BOATS)[:D]
 
 TEXT = {
     'en': dict(shares='Four equal heaps with one tin, eight rolls and nine single peppermints each; below them lies one more peppermint', notes='Two notes. On the first one stands 189 beside a boat and 1 beside a peppermint, on the second one 188 and 5',
-               sums='Two sheets of paper: 4 times 189 is 756, and 756 plus 1 is an empty box; 4 times 188 is 752, and 752 plus 5 is an empty box', table='Four captains stand round a table, and five peppermints lie on it',
+               sums='Two sheets of paper: 4 times 189 is 756, and 756 plus 1 is an empty box; 4 times 188 is 752, and 752 plus 5 is an empty box', table='Four captains stand round a table, each with a sack marked 188; five peppermints lie on the table',
                log='The written division of 757 by 4 on the page of Alice; the quotient is 188, and 5 stands in the last line', end='In the sunshine the harbour master stands beside the crate; peppermint air comes out of her mouth', home='Four empty cups and fifty buttons'),
     'vi': dict(shares='Bốn phần bằng nhau, mỗi phần một hộp, tám thỏi và chín viên kẹo lẻ; bên dưới còn một viên nữa', notes='Hai tờ giấy. Tờ thứ nhất ghi 189 cạnh hình chiếc thuyền và 1 cạnh hình viên kẹo, tờ thứ hai ghi 188 và 5',
-               sums='Hai tờ giấy: 189 nhân 4 bằng 756, 756 cộng 1 bằng ô trống; 188 nhân 4 bằng 752, 752 cộng 5 bằng ô trống', table='Bốn thuyền trưởng đứng quanh bàn, trên bàn có năm viên kẹo',
+               sums='Hai tờ giấy: 189 nhân 4 bằng 756, 756 cộng 1 bằng ô trống; 188 nhân 4 bằng 752, 752 cộng 5 bằng ô trống', table='Bốn thuyền trưởng đứng quanh bàn, mỗi người có một túi ghi số 188; trên bàn có năm viên kẹo',
                log='Trang giấy của Alice: phép chia 757 cho 4, thương là 188, dòng cuối cùng là số 5', end='Trời nắng, bà trưởng bến đứng cạnh thùng kẹo; hơi bạc hà bay ra từ miệng bà', home='Bốn cái cốc rỗng và năm mươi cái khuy'),
 }
 
@@ -72,7 +72,7 @@ def draw(lang, t, num):
     s.save('03', lang, t['sums'])
 
     # 4: what Alice has left
-    s = Sheet(700, 430)
+    s = Sheet(700, 460)
     room(s, None, 236, (350, 110))
     rain(s)
     for i, name in enumerate(FOUR):
@@ -82,6 +82,10 @@ def draw(lang, t, num):
         s.rect(x, 340, 14, 76, '#b98f5e', '#8a6238', 2.4)
     for i in range(NOTES[1][1]):
         s.add(mint(270 + 40 * i, 318, 1.4))
+    for x in (62, 168, 532, 638):                                   # what each captain has already
+        s.path(f'M{x - 13} 396 Q{x - 48} 412 {x - 38} 446 Q{x} 456 {x + 38} 446 Q{x + 48} 412 {x + 13} 396 Z', fill='#efe2c4', stroke='#8a6238', width=2.4)
+        s.path(f'M{x - 20} 386 Q{x} 396 {x + 20} 386 L{x + 13} 398 H{x - 13} Z', fill='#efe2c4', stroke='#8a6238', width=2.4)
+        s.text(x, 435, NOTES[1][0], size=27, bold=True)
     s.save('04', lang, t['table'])
 
     # 5: the page of Alice. In the last round she gave one too few
