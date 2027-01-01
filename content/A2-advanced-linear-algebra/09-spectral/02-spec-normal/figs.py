@@ -23,7 +23,7 @@ TEXT = {
         machine='cỗ máy', partner='máy bạn', push='cú đẩy', start='lúc đầu', first='cỗ máy đi trước', other='máy bạn đi trước',
         length='độ dài câu trả lời', dial=['mặt số 7', 'mặt số 8', 'cả hai'], normal='chuẩn tắc', bad='không chuẩn tắc',
         dials=['mặt số 1, 2, 3', 'mặt số 4', 'mặt số 5, 6', 'mặt số 7, 8'],
-        knock='Cùng một cú đẩy', knock2='cho máy và máy bạn', ask='Dài bằng nhau?', ask2='từng mặt số, từng cặp', yes='có', no='không',
+        knock='Cùng một cú đẩy', knock2='cho máy và máy bạn', ask='Dài bằng nhau?', ask2='từng mặt số, từng cặp', yes='bằng', no='không bằng',
         good='A*A = AA*', order='thứ tự không ảnh hưởng', wrong='A*A khác AA*', one='một cú không khớp là đủ',
         titles=['Mặt bàn kẻ ô. Cỗ máy để bánh ở ô (1, 0), còn máy bạn chuyển bánh đến ô (1, 1)',
                 'Một hình vuông, hình ấy bị xô sang phải, và hình ấy bị đẩy lên trên',
@@ -102,6 +102,9 @@ def lengths(t, num):
     for k, (colour, word) in enumerate(((BLUE, t['machine']), (ORANGE, t['partner']))):
         s.line(500, 170 + 34 * k, 540, 170 + 34 * k, colour, 3)
         s.text(552, 175 + 34 * k, word, at='start', size=15)
+    for (a, b), at in (((1, 1), 'start'), ((1, -1), 'start'), ((-1, 1), 'end'), ((-1, -1), 'end')):
+        r = size(run(SHEAR, (a, b))) ** .5 / 2
+        s.text(p(a * r, b * r)[0] + 16 * a, p(a * r, b * r)[1] - 6 * b + 5, num(round(r * 2 ** .5, 2)), at=at, size=14, bold=True)
     return s
 
 

@@ -97,9 +97,13 @@ if __name__ == '__main__':
     total = plus(SWAP, [[0, 1], [-1, 0]])
     assert total == [[0, 2], [0, 0]] and normal([[0, 1], [-1, 0]]) and not normal(total)
     assert (size(run(total, (1, 0))), size(run(flip(total), (1, 0)))) == (0, 4)
+    flat = [[1, 0], [0, 0]]
+    assert normal(flat) and times(SWAP, flat) == [[0, 0], [1, 0]] and not normal(times(SWAP, flat))
     # Number Eight, room by room
     assert [normal(plate) for _, plate in BLOCKS] == [False, True, True, False]
     assert not normal(EIGHT) and not knocks(EIGHT)
+    assert [(size(run(QUARTER, v)), size(run(flip(QUARTER), v))) for v in KNOCKS] == [(1, 1), (1, 1), (2, 2)]
+    assert sum(len(d) * (len(d) + 1) // 2 for d, _ in BLOCKS) == 13
     stair, last = BLOCKS[0][1], BLOCKS[3][1]
     assert (size(run(stair, (1, 0, 0))), size(run(flip(stair), (1, 0, 0)))) == (0, 1)
     assert [(size(run(last, v)), size(run(flip(last), v))) for v in KNOCKS] == [(1, 1), (2, 2), (1, 5)]

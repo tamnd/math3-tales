@@ -5,7 +5,7 @@ quote: "I give back everything that I am lent. Whether it comes home in the same
 by: "The partner machine, in its letter of application"
 ---
 
-The turner's bread was the only thing in the shop that ever went for a walk. It lay on the bench, on which somebody had drawn squares with chalk, one hand wide, and beside it two castings were screwed to the wood. Whatever lay on the place $(x,y)$, the first machine moved to $(x+y,\,y)$. It did this with a small steel arm and without being asked.
+The turner's bread was the only thing in the shop that ever went for a walk. It lay on the bench, on which somebody had drawn squares with chalk, one hand wide, and beside it two castings were screwed to the wood. Whatever lay on the place $(x,y)$, the first machine moved to $(x+y,\,y)$ with a small steel arm.
 
 $$A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$$
 
@@ -13,7 +13,7 @@ $$A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$$
 
 ## The partner is no undoer
 
-Chapter 8 gives each machine a **partner**. In the plate the rows become columns, and if there are complex numbers, $i$ becomes $-i$. The partner of $A$ is written $A^{*}$, and its book name is the adjoint. It has one duty: $\langle A^{*}\mathbf u,\mathbf v\rangle=\langle\mathbf u,A\mathbf v\rangle$ for all pushes. So a gauge that listens to the machine from outside can listen to the push instead, if it is sent through the partner first. For the bench this gives
+Chapter 8 gives each machine a **partner**. In the plate the rows become columns, and if there are complex numbers, $i$ becomes $-i$. The partner of $A$ is written $A^{*}$, and its book name is the adjoint. It has one duty: $\langle A^{*}\mathbf u,\mathbf v\rangle=\langle\mathbf u,A\mathbf v\rangle$ for all pushes. So instead of measuring $\mathbf u$ against the answer $A\mathbf v$, one can measure $A^{*}\mathbf u$ against the push $\mathbf v$ itself. For the bench this gives
 
 $$A^{*}=\begin{pmatrix}1&0\\1&1\end{pmatrix}$$
 
@@ -23,7 +23,7 @@ Oliver was sure what a partner is for. One machine takes the bread away, and the
 
 ![Figure 1. The bread lies on (1, 0). The machine leaves it there, and the partner takes it to (1, 1).](figs/01-en.svg)
 
-Something that brings every push back is an inverse, and that is another thing. For this bench the inverse would send $(x,y)$ to $(x-y,\,y)$. A machine whose partner is also its inverse is called unitary, and Chapter 8 showed that these are the machines that keep all lengths. This one is not so careful with bread.
+Something that brings every push back is an inverse, and that is another thing. For this bench the inverse would send $(x,y)$ to $(x-y,\,y)$. A machine whose partner is also its inverse is called unitary, and Chapter 8 showed that these are the machines that keep all lengths. This one does not: it makes $(0,1)$ longer.
 
 ![Figure 2. The machine pushes a square over to the right. Its partner pushes the same square up.](figs/02-en.svg)
 
@@ -41,7 +41,7 @@ With the quarter turn $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ she had less to wr
 
 "Then there are two kinds of castings," said Alice. "Those that don't care which of the two goes first, and those that do."
 
-Professor Abel, who had been looking at the square on its nail, said that the first kind is called **normal**. Oliver thought this was an insult to the others. But the word does not mean "usual" here. It comes from *norma*, which is Latin for the tool on the nail, and the next tale will show what right angles have to do with it.
+Professor Abel, who had been looking at the square on its nail, said that the first kind is called **normal**. Oliver thought this was an insult to the others. But the word does not mean "usual" here. It goes back to *norma*, which is Latin for the tool on the nail. That is only where the word comes from. What these machines do with right angles must be seen from the machines themselves, and the next tale does this.
 
 ## Three knocks
 
@@ -61,25 +61,28 @@ Is the other direction true too? Suppose that all lengths agree. Look at the dif
 
 $$S=A^{*}A-AA^{*}=\begin{pmatrix}-1&0\\0&1\end{pmatrix},$$
 
-and in general, with real numbers, it is some plate with $a$ and $d$ on the diagonal and the same number $b$ in both corners, since each of the two products is its own partner. The push $(1,0)$ tells the difference of the two squared lengths there, and this is $a$. The push $(0,1)$ tells $d$. The push $(1,1)$ tells $a+d+2b$. If the three differences are $0$, then $a$ is $0$, $d$ is $0$, and so is $b$. Nothing is left of the plate, and the two orders agree.
+and in general, with real numbers, it has the form $S=\begin{pmatrix}a&b\\b&d\end{pmatrix}$. The two corners are equal because $A^{*}A$ is its own partner: the partner of a product is the product of the partners in the other order, so $(A^{*}A)^{*}=A^{*}A$, and the same holds for $AA^{*}$.
 
-So with two dials and a real plate three knocks decide everything. With more dials one knocks on each dial alone and on each pair of dials together, because each corner number of $S$ belongs to one pair. (If the plate has complex numbers, each pair also needs a second knock, such as $(1,i)$.) The turner had been knocking in this way for thirty years. He was pleased to hear that it was allowed.
+The difference of the two squared lengths at a push $\mathbf v=(x,y)$ is
+
+$$\langle\mathbf v,S\mathbf v\rangle=ax^2+2bxy+dy^2.$$
+
+The push $(1,0)$ makes $a$ of this, the push $(0,1)$ makes $d$, and $(1,1)$ makes $a+2b+d$. For the bench these are $-1$, $1$ and $0$, as in the table. If all three differences are $0$, then $a$ is $0$, $d$ is $0$, and so is $b$. Nothing is left of the plate, and the two orders agree.
+
+So with two dials and a real plate three knocks decide everything. With more dials one knocks on each dial alone and on each pair of dials together, because each number of $S$ off the diagonal belongs to one pair. (If the plate has complex numbers, each pair also needs a second knock, such as $(1,i)$.) The turner had been knocking in this way for thirty years.
 
 ::: {.verse}
 **One Knock Each**
 
-| Give the machine and its partner a push,
-|     The same for the one and the other,
-| And measure the answers. No hurry, no rush:
-|     Is one of them long as its brother?
+| One knock for the engine, the same for its mate,
+|     Then measure the length of reply.
+| If one answer's short and the other is great,
+|     You've finished; you needn't ask why.
 |
-| Then knock on the next one, and then on the two
-|     Together, and listen again.
-| If each pair of answers is equal all through,
-|     The order won't matter. Amen.
-|
-| But if only one has come short by a hair,
-|     Then order does matter in there.
+| If equal, go on to the next dial, and then
+|     Try two dials together, no less.
+| Each pair must be equal, again and again,
+|     Before you may answer with yes.
 :::
 
 ## Who may have the mark
@@ -92,7 +95,7 @@ The turner wanted to put a mark on the castings that pass. Which are they? Alice
 | skew | $A^{*}=-A$ | $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$ | both orders are $-A$ times $A$ |
 | unitary | $A^{*}A=I$ | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | both orders do nothing |
 
-Then the turner took a casting from the shelf with the plate $B=\begin{pmatrix}1&-1\\1&1\end{pmatrix}$. It is none of the three. Its partner is another machine and not its negative, and it makes the push $(1,0)$ longer, to $(1,1)$. But the three knocks give the squared lengths $2$ and $2$, $2$ and $2$, $4$ and $4$. The machine makes each arrow $\sqrt2$ times as long and turns it by half a right angle, and the partner makes it as long and turns it back. So it is normal, and the list of three kinds was not the full list.
+Then the turner took a casting from the shelf with the plate $B=\begin{pmatrix}1&-1\\1&1\end{pmatrix}$. It is none of the three. Its partner is neither $B$ nor $-B$, and it makes the push $(1,0)$ longer, to $(1,1)$. But the three knocks give the squared lengths $2$ and $2$, $2$ and $2$, $4$ and $4$. The machine makes each arrow $\sqrt2$ times as long and turns it by half a right angle, and the partner makes it as long and turns it back. So it is normal, and the list of three kinds was not the full list.
 
 ![Figure 5. The normal machine B and its partner. The two answers to (1, 0) are equally long, and they are turned by equal angles to the two sides.](figs/05-en.svg)
 
@@ -100,13 +103,17 @@ Alice wanted to know whether a line that is kept by such a machine is kept by it
 
 $$\begin{gathered}B\,(1,-i)=(1+i,\ 1-i)=(1+i)\cdot(1,-i),\\ B^{*}(1,-i)=(1-i,\ -1-i)=(1-i)\cdot(1,-i).\end{gathered}$$
 
-The line is the same, and the number is the conjugate. This is no luck. If $B$ is normal, then $B-\lambda$ is normal too, for any number $\lambda$, because what $\lambda$ adds is the same in both orders, and its partner is $B^{*}-\overline\lambda$. Now if $B$ multiplies a push by $\lambda$, then $B-\lambda$ makes an answer of length $0$ from it. So the partner's answer has length $0$ too, and that means that $B^{*}$ multiplies the push by $\overline\lambda$. The bench cannot do this. It keeps the line of $(1,0)$, and its partner had taken the bread away from there.
+The line is the same, and the number is the conjugate. This is so for every normal machine. Take $\lambda$ times the push away from the answer, which is the machine $B-\lambda$. Its partner is $B^{*}-\overline\lambda$, and the two orders give
 
-Oliver had two normal castings in his hands by now, the swap $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ and the quarter turn to the right, $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. He bolted them side by side so that their answers were added. The sum is $\begin{pmatrix}0&2\\0&0\end{pmatrix}$. On $(1,0)$ it answers with nothing at all, and its partner with $(0,2)$. Two machines with the mark had made one without it.
+$$\begin{gathered}(B^{*}-\overline\lambda)(B-\lambda)=B^{*}B-\lambda B^{*}-\overline\lambda B+|\lambda|^2,\\ (B-\lambda)(B^{*}-\overline\lambda)=BB^{*}-\lambda B^{*}-\overline\lambda B+|\lambda|^2.\end{gathered}$$
+
+Only the first terms could differ, and for a normal $B$ they are equal. So $B-\lambda$ is normal too. Now if $B$ multiplies a push by $\lambda$, then $B-\lambda$ makes an answer of length $0$ from it. So the partner's answer has length $0$ too, and that means that $B^{*}$ multiplies the push by $\overline\lambda$. The bench cannot do this. It keeps the line of $(1,0)$, and its partner had taken the bread away from there.
+
+Oliver had two normal castings in his hands by now, the swap $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ and the quarter turn to the right, $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. He bolted them side by side so that their answers were added. The sum is $\begin{pmatrix}0&2\\0&0\end{pmatrix}$. On $(1,0)$ it answers with nothing at all, and its partner with $(0,2)$, so the sum is not normal. A product can fail too. Let $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ work first and the swap after it. Both are their own partners, but together they are $\begin{pmatrix}0&0\\1&0\end{pmatrix}$, which gives $(0,1)$ on the push $(1,0)$, while its partner gives nothing.
 
 ## The back of the shelf
 
-At the back of the shelf stood **Number Eight**. It is the machine at the bottom of the Dark Works, with eight dials, and nobody can draw what it does. But its plate comes apart into four blocks which leave each other in peace, and so one can knock on each block for itself.
+At the back of the shelf stood a casting of **Number Eight**. That is a big machine with eight dials at the bottom of the Dark Works. A push for it is a list of eight numbers, and nobody can draw what it does. But its plate comes apart into four blocks which leave each other in peace, and so one can knock on each block for itself.
 
 ![Figure 6. The plate of Number Eight. Empty places are 0. The four blocks have nothing to do with each other.](figs/06-en.svg)
 
@@ -114,12 +121,12 @@ At the back of the shelf stood **Number Eight**. It is the machine at the bottom
 |---|---|---|---|---|
 | 1, 2, 3 | a stair: 3 to 2, 2 to 1, 1 is gone | dial 1 | 0 and 1 | no |
 | 4 | what is there is gone | dial 4 | 0 and 0 | yes |
-| 5, 6 | quarter turn | 5; 6; both | 1, 1; 1, 1; 1, 1 | yes |
+| 5, 6 | quarter turn | 5; 6; both | 1, 1; 1, 1; 2, 2 | yes |
 | 7, 8 | plate 0 −1 over 1 −1 | 7; 8; both | 1, 1; 2, 2; **1, 5** | no |
 
-Look at the last line. Dial 7 alone sounds right, dial 8 alone sounds right, and only the two together tell that something is wrong. A lazy man would have put his mark there and gone home. The knock $(1,1)$ gives $(-1,0)$ on one side and $(1,-2)$ on the other.
+Look at the last line. Dial 7 alone sounds right, dial 8 alone sounds right, and only the two together tell that something is wrong. The knock $(1,1)$ gives $(-1,0)$ on one side and $(1,-2)$ on the other.
 
-So Number Eight as a whole is not normal, and one failing knock was enough to know this. To say yes instead, one would have needed all the $8$ single dials and the $28$ pairs, and they would all have had to agree.
+So Number Eight as a whole is not normal, and one failing knock was enough to know this. To say yes instead, one would have needed every knock inside a block: $6$ for the block with three dials, $1$ for dial 4, and $3$ for each block with two, which makes $13$. A plate with eight dials that does not come apart needs more, namely $8$ single dials and $28$ pairs.
 
 ![Figure 7. Squared lengths for the knocks on dials 7, 8 and both. The first two knocks see no difference.](figs/07-en.svg)
 
@@ -145,7 +152,7 @@ The knocks show only that two lengths are always equal. Why should a machine of 
 >
 > **A warning:** the sum and the product of two normal operators need not be normal.
 
-How to read the signs: $T^{*}$ is the adjoint, the partner in the tale. In an orthonormal set-up its matrix is that of $T$ with rows and columns exchanged and each number replaced by its conjugate. The two bars $\|\ \|$ mean the length of a vector, and $\overline\lambda$ is the conjugate of $\lambda$. The first three statements hold over the real and over the complex numbers. The fifth needs $i$, so it is for complex spaces.
+How to read the signs: $T^{*}$ is the adjoint, the partner in the tale. In an orthonormal set-up its matrix is that of $T$ with rows and columns exchanged and each number replaced by its conjugate. The two bars $\|\ \|$ mean the length of a vector, and $\overline\lambda$ is the conjugate of $\lambda$. The first three statements hold over the real and over the complex numbers. The fifth needs $i$, so it is for complex spaces. One sees it by multiplying out: $T^{*}T=(X-iY)(X+iY)$ and $TT^{*}=(X+iY)(X-iY)$ differ by $2i(XY-YX)$.
 
 ## Alice's notebook
 
