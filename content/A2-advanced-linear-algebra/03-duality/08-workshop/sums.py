@@ -44,6 +44,7 @@ def beat(d):
 if __name__ == '__main__':
     # the play
     assert [gauge(*p) for p in PAIRS] == [(-1, 1), (0, Q(1, 2)), None] and read((-1, 1), (2, 0)) == -2
+    assert gauge((0, 1), (2, 1)) == (Q(-1, 2), 1)
     steps = [Q(k, 2) for k in range(-4, 5)]
     for (r, s), many in zip(PAIRS, (1, 1, 0), strict=True):
         assert sum(read(g, r) == 1 and read(g, s) == 0 for g in product(steps, steps)) == many

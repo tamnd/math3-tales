@@ -16,7 +16,7 @@ TEXT = {
     'vi': dict(
         gauge='đồng hồ x', rod='thanh', wanted='cần', worth='đáng', names=['thứ nhất', 'thứ hai', 'thứ ba'], turned='bị lật', shows='chỉ',
         height='độ cao', area='diện tích mặt cắt', pair='(%s; %s)', amounts=['· 1', '· 4', '· 1'],
-        titles=['Hai mũi tên (1; 2) và (1; 1) cùng vạch 0 và vạch 1 thẳng đứng của đồng hồ x. Nó chỉ 1 với cả hai thanh, trong khi cần 1 và 0',
+        titles=['Hai mũi tên (1; 2) và (1; 1) cùng đường số 0 và đường số 1 thẳng đứng của đồng hồ x. Nó chỉ 1 với cả hai thanh, trong khi cần 1 và 0',
                 'Bảy đồng xu 0 1 1 0 1 1 1 với ba hàng dấu bên dưới. Đồng hồ thứ nhất và thứ ba chỉ 1, chiếc thứ hai chỉ 0',
                 'Một quả cam với ba nhát cắt ngang, và một đường cong đi từ 0 lên 50,3 rồi về 0',
                 'Tám vòng tròn với các mũi tên: 1 đến 2, 2 đến 3, 5 đến 6 và ngược lại, 7 đến 8 và ngược lại, 8 đến chính nó. Vòng 4 không có mũi tên']),

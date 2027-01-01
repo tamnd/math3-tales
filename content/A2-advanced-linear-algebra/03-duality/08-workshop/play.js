@@ -3,7 +3,7 @@ Tales.start('spare-gauge', (box, lang) => {
   const PAIRS = [[[1, 2], [1, 1]], [[1, 2], [2, 0]], [[1, 2], [2, 4]]], NAMES = 'ABC';
   let pair = 0, a = 1, b = 0, turns = 0;
   const X = x => 90 + 62 * x, Y = y => 318 - 62 * y, read = ([x, y]) => a * x + b * y;
-  const svg = el('svg', { viewBox: '0 0 640 400', role: 'img', 'aria-label': vi ? 'Hai thanh nối vẽ bằng mũi tên và chồng vạch song song của đồng hồ. Bên phải là số chỉ với từng thanh.' : 'Two rods drawn as arrows and the stack of parallel lines of the gauge. On the right stand its readings for both rods.' });
+  const svg = el('svg', { viewBox: '0 0 640 400', role: 'img', 'aria-label': vi ? 'Hai thanh nối vẽ bằng mũi tên và chồng đường song song của đồng hồ. Bên phải là số chỉ với từng thanh.' : 'Two rods drawn as arrows and the stack of parallel lines of the gauge. On the right stand its readings for both rods.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const line = (x1, y1, x2, y2, c, w) => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, 'stroke-linecap': 'round' });
   const text = (x, y, s, c = INK, size = 16, at = 'middle', bold = false) => el('text', { x, y, fill: c, 'font-size': size, 'text-anchor': at, 'font-weight': bold ? 600 : 400 }, s);
@@ -45,7 +45,7 @@ Tales.start('spare-gauge', (box, lang) => {
     let more = vi ? ' Ta cần 1 và 0.' : ' We want 1 and 0.';
     if (got[0] === 1 && got[1] === 0) more = vi ? ' Xong: từ giờ nó đếm số lần kéo thanh 1 và không thấy thanh 2.' : ' Done: from now on it counts the pulls of rod 1 and is blind to rod 2.';
     else if (pair === 2 && turns >= 5) more = vi ? ' Bạn có để ý không: vặn thế nào, số thứ hai cũng gấp đôi số thứ nhất.' : ' Have you noticed? However you turn the screws, the second number is twice the first.';
-    else if (!a && !b) more = vi ? ' Kim đã bị đóng đinh ở số 0, nên không còn vạch nào.' : ' Its hand is nailed at 0 now, so there are no lines.';
+    else if (!a && !b) more = vi ? ' Kim đã bị đóng đinh ở số 0, nên không còn đường nào.' : ' Its hand is nailed at 0 now, so there are no lines.';
     say.textContent = now + more;
   }
   box.append(svg, say, el('div', { class: 'row' }, ...picks), el('div', { class: 'row' }, ...screws)); draw();

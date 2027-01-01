@@ -11,14 +11,16 @@ For the first time in thirty years the meter reader had an evening off, and he d
 
 ### 1. Set a gauge
 
-A gauge $ax+by$ has two screws, one for $a$ and one for $b$. Here are three pairs of rods. For each pair the gauge shall show 1 for rod 1 and 0 for rod 2. Before you turn a screw, say which of the three pairs will give you trouble, and whether one setting can serve two pairs.
+A gauge $ax+by$ has two screws, one for $a$ and one for $b$. Here are three pairs of rods. For each pair the gauge shall show 1 for rod 1 and 0 for rod 2. At the start it is set to $x$ and shows 1 for both rods of pair A. Before you turn a screw, say which of the three pairs will give you trouble, and whether one setting can serve two pairs.
 
 ::: {.play #spare-gauge}
 ![](figs/01-en.svg)
 
 **Can you set the gauge so that it shows 1 for rod 1 and 0 for rod 2?** The screws move in steps of one half.
 
-On paper it goes like this. Draw the two rods from $(0,0)$ on squared paper. Draw line 0 of your gauge along rod 2 and a parallel line through the tip of rod 1. That one is line 1. Then read off how often the lines are crossed in one step to the right and in one step up. These two numbers are $a$ and $b$.
+On paper it goes like this. Draw the two rods from $(0,0)$ on squared paper. Draw line 0 of your gauge along rod 2 and a parallel line through the tip of rod 1. That one is line 1. From $(0,0)$ go one step to the right and read the gauge there: this is $a$. Go back, make one step up and read again: this is $b$. If a step gets only half way to the next line, it counts $\frac12$. If it goes to the other side of line 0, away from line 1, the number has a minus sign.
+
+An example that is not among the three pairs: rod 1 is $(0,1)$ and rod 2 is $(2,1)$. One step up ends on line 1, so $b=1$. One step to the right ends below line 0, half a line away, so $a=-\frac12$. The gauge is $-\frac12x+y$. It shows 1 for $(0,1)$ and $-1+1=0$ for $(2,1)$.
 
 Rod 1 is always $(1,2)$. Rod 2 is $(1,1)$ in pair A, $(2,0)$ in pair B and $(2,4)$ in pair C.
 :::
@@ -43,23 +45,25 @@ You need seven coins and a friend. Lay the coins in a row and think of the place
 | second | 2, 3, 6, 7 | 2 |
 | third | 1, 3, 5, 7 | 1 |
 
-Lay the coins at 3, 5, 6 and 7 as you like. Then choose the coins at 4, 2 and 1 so that all three gauges show 0, that is, each of them sees an even number of heads. One such row is $0110011$. Now turn your back, and let your friend turn over one single coin. How many coins must you ask about to find it?
+Lay the coins at 3, 5, 6 and 7 as you like. Then choose the coins at 4, 2 and 1 so that all three gauges show 0, that is, each of them sees an even number of heads. One such row is $0110011$. Now turn your back, and let your friend turn over one single coin. You don't look at the row any more. For each gauge your friend only tells you whether the number of heads at its four places is odd or even. Do these three answers give you the place of the coin?
 
-![Figure 1. The coin at place 5 was turned. The first and the third gauge show 1.](figs/02-en.svg)
+![Figure 1. The coin at place 5 was turned. Coloured dots are heads, grey dots are tails. The first and the third gauge see an odd number of heads and show 1.](figs/02-en.svg)
 
-None. Read the three gauges, and add what those are worth that show 1. In the picture the first and the third one show 1, and $4+1=5$. It is the coin at place 5.
+They do. Odd means that the gauge shows 1. Add what those gauges are worth that show 1. In the picture the first and the third one show 1, and $4+1=5$. It is the coin at place 5.
 
-This is no trick of the fingers. The rows for which all three gauges show 0 are a room as in the fourth tale. It has dimension $7-3=4$, so there are $2^4=16$ rows in it. Turning a coin adds to the row a push that has a 1 at one place only. The gauges do not see the row from the room, because for it they show 0. They see only the push. And each place is looked at by a different choice of gauges: place 5 by the first and the third, place 6 by the first and the second, place 7 by all three.
+Why does it work? The rows for which all three gauges show 0 are a room as in the fourth tale. The three gauges are independent, for place 4 is seen only by the first one, place 2 only by the second and place 1 only by the third. So the room has dimension $7-3=4$, so there are $2^4=16$ rows in it. Turning a coin adds to the row a push that has a 1 at one place only. The gauges do not see the row from the room, because for it they show 0. They see only the push. And each place is looked at by a different choice of gauges: place 5 by the first and the third, place 6 by the first and the second, place 7 by all three.
 
 Now let your friend turn two coins. Try it with 5 and 6. The gauges then point to place 3, which nobody has touched. The list is long enough for one error and too short for two.
 
 ### 3. An orange with three cuts
 
-How much is in an orange? You need a piece of string, a ruler and, if the owner agrees, a knife. Lay the string round the orange at its thickest place and measure it. For an orange $8$ centimetres high it is about $25.1$ centimetres, which makes a circle with the radius 4. Now imagine that the orange is cut level at each height. The cuts are circles. At the very bottom the area is 0, in the middle it is $\pi\cdot4^2\approx50.3$, and at the very top it is 0 again.
+How many cubic centimetres has an orange? You need a piece of string, a ruler and, if the owner agrees, a knife. Lay the string round the orange at its thickest place and measure it. For an orange $8$ centimetres high it is about $25.1$ centimetres, which makes a circle with the radius 4. Now imagine that the orange is cut level at each height. The cuts are circles. At the very bottom the area is 0, in the middle it is $\pi\cdot4^2\approx50.3$, and at the very top it is 0 again.
 
-![Figure 2. Left, three level cuts. Right, the area of the cut at each height, and the amounts one, four, one.](figs/03-en.svg)
+![Figure 2. Left, the three cuts. At the top and at the bottom the cut is only a point, in the middle it is a circle. Right, the area of the cut at each height, and the amounts one, four, one.](figs/03-en.svg)
 
-The volume is the area under the curve on the right side. So we can take the paint rule of the last tale. There the wall was 2 long and the rule was one third of "first plus four times the middle plus last". For a height $h$ it is
+The volume is the area under the curve on the right side. To see this, think of the orange as cut into very thin slices. The volume of a slice is nearly the area of its cut times its thickness. On the right, the same slice is a narrow strip: as high as the area of the cut, as broad as the slice is thick. All the strips together fill the area under the curve. Kepler thought of his wine barrels in this way.
+
+So we can take the paint rule of the last tale. There the wall was 2 long and the rule was one third of "first plus four times the middle plus last". For a height $h$ it is
 
 $$\frac h6\,(\text{first}+4\cdot\text{middle}+\text{last})$$
 
@@ -69,7 +73,7 @@ For the orange this gives $\frac86\cdot4\cdot50.3\approx268$ cubic centimetres. 
 |---|---:|---|---:|
 | orange | 8 | 0, 50.3, 0 | 268 |
 | glass, radius 3 below and 4 above | 12 | 28.3, 38.5, 50.3 | 465 |
-| bottle, 20 high, with a neck of 10 | 30 | 40, 40, 5 | 1,025 |
+| bottle, body 20 high and neck 10 high | 30 | 40, 40, 5 | 1,025 |
 
 For a ball and for a glass with straight sides the rule is exact. At the height $x$ the cut through our ball has the area $\pi x(8-x)$, and in the glass the radius grows evenly, so the area has degree 2 as well. The bottle has promised nothing of this kind. It holds $20\cdot40+10\cdot5=850$, and the rule says far too much. But if one takes the body and the neck each for itself, it is right again.
 
@@ -100,7 +104,7 @@ The first ones are easy. For the last two take a bucket and sit down.
 6. $p+q=2x$, so it is $\frac12p+\frac12q$. On the clock with two hours $x-y$ is the same as $x+y$. Both pointers come home as $x+y$, and from that one makes only $x+y$ and 0. There is no such gauge.
 7. Forgotten are $5-3=2$ dimensions, lost are $3-3=0$. With the fourth row the rank is still 3, so 2 dimensions are forgotten as before. But now $4-3=1$ dimension of gauges is lost: first plus second less fourth comes home as 0.
 8. It orders $\frac{2+0+4}3=2$. The edge is $3x^2-5x+2$. Between $x=\frac23$ and $x=1$ it is negative, so there the wall lies under the floor, and the rule has taken this piece off.
-9. Choose a push $v$ with $\varphi(v)=1$. For each push $u$ the push $u-\varphi(u)v$ has the reading 0 at $\varphi$, so also at $\psi$. This means $\psi(u)=\psi(v)\,\varphi(u)$. The factor $\psi(v)$ is the same for all $u$. No basis was needed, and no dimension.
+9. Choose a push $v$ with $\varphi(v)=1$. For each push $u$ the push $u-\varphi(u)v$ has the reading 0 at $\varphi$, so also at $\psi$. This means $\psi(u)=\psi(v)\,\varphi(u)$. The factor $\psi(v)$ is the same for all $u$. The proof uses neither a basis nor a dimension, so it holds on an endless shelf too.
 :::
 
 ## The notebook of the chapter
