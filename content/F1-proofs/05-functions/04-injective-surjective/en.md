@@ -65,7 +65,7 @@ They felt the sleeves, one after the other, and found a coat that nobody had bro
 | six coats to hang with care.
 | Of seven hooks upon the rail
 | not one of them was bare.
-
+|
 | So who had brought the seventh coat?
 | No ticket bore its name.
 | The keeper, who dislikes a gap,
@@ -118,7 +118,7 @@ Whoever sells seats on a train makes the same two wishes. He must promise the fi
 | they name one coat, not two.
 | Point out a hook, whichever one,
 | I name a coat for you.
-
+|
 | The first wish fears a crowded hook,
 | the second fears a gap.
 | You may have both, or one, or none.

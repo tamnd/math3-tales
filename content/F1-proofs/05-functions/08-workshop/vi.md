@@ -113,7 +113,7 @@ Hai con xúc xắc này còn cho thấy vì sao phải cẩn thận với chữ 
 | hàm sau nối bước, đi theo hàm đầu.
 | Móc chung, biết áo ai đâu,
 | móc còn để trống, hỏi lâu cũng hoài.
-
+|
 | Không chung, không trống, cả hai,
 | gỡ từ bước cuối, chẳng ai lạc đường.
 :::

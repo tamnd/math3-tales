@@ -28,12 +28,12 @@ A gentleman asked for a green raincoat. They looked through the list from top to
 | the fur was down for four,
 | so Alice pulled it to the stove
 | and Oliver to the door.
-
+|
 | The raincoat was on no one's list,
 | it lay upon a chair.
 | Its owner asked them for its hook
 | and got no answer there.
-
+|
 | The red coat and the grey one shared
 | hook one, as good friends do,
 | and neither owner had to wait:
@@ -127,7 +127,7 @@ The five coats have gone home, but the test is used all day long. A hospital kee
 | not two of them, not none.
 | But when you look along the rail,
 | a hook may hold just one,
-
+|
 | or two, or five, or none at all,
 | and still the list is right.
 | Ask any coat, and it will name

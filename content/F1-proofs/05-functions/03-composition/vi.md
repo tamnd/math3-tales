@@ -59,7 +59,7 @@ Chiếc áo của vé 3 tới móc 4. Ở đó đã có chiếc ô của vé 2, 
 | cô đem bớt trước, có gì khác đâu?
 | Áo anh vé bốn dầm lâu,
 | vì ô vé trước trên đầu rỏ mưa.
-
+|
 | Áo cô vé một treo chưa?
 | Bên kia móc một chỉ thừa vách ngăn.
 :::
@@ -114,7 +114,7 @@ Những vị khách nào có áo ở móc 5, 6 hoặc 7? Hãy đi ngược lại
 | rồi lên áo ngủ, nhung liền ướt ngay.
 | Ngủ xong mới lội, lạ thay,
 | áo nhung khô ráo, mèo này ướt chân.
-
+|
 | Từ bên phải đọc sang dần,
 | ngoặc dời tùy ý, xoay vần thì sai.
 :::
