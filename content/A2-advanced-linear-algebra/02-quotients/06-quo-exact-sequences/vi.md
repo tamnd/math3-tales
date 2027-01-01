@@ -68,7 +68,7 @@ Xây một căn buồng chẳng có gì bên trong để làm gì? Thật ra tro
 
 Hàng thứ nhất nói rằng không có hai số nào biến thành cùng một cặp, vì nếu có thì hiệu của chúng đã bị quên. Vậy $f$ là đơn ánh. Ở hàng cuối, đường ống dẫn vào buồng nhỏ quên hết mọi thứ trong gian cuối. Thành ra mọi thứ ấy phải do $g$ gửi đến, và $g$ là toàn ánh. Hai cỗ máy của chúng ta qua được cả ba phép thử: máy chép chỉ đưa số $0$ về $(0,0)$, và số $t$ nào ở gian cuối cũng đến được từ $(t,0)$.
 
-Ba không gian đứng giữa hai số không như thế, nếu khớp tại cả ba chỗ, thì gọi là một **dãy khớp ngắn**. Người ta viết nó trên một dòng:
+Ba không gian đứng giữa hai không gian $0$ như thế, nếu khớp tại cả ba chỗ, thì gọi là một **dãy khớp ngắn**. Người ta viết nó trên một dòng:
 
 $$0\to U\xrightarrow{\;f\;}V\xrightarrow{\;g\;}W\to0$$
 
