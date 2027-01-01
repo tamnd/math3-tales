@@ -225,7 +225,7 @@ def ball(x, y, k=1.0, turn=0):
     """A ball of 64 k, red and white, with a light spot at the left and its dark side at the right."""
     r = 32
     g = shadow(x + 9 * k, y - 2 * k, 34 * k, 9 * k) + f'<g transform="translate({x} {y - r * k:.1f}) scale({k})"><g transform="rotate({turn})"><circle r="{r}" fill="#fff"/>'
-    g += f'<path d="M-10 -30.4 Q-34 0 -10 30.4 Q12 0 -10 -30.4 Z M14 -28.8 Q24 0 14 28.8 Q{r + 10} 14 {r} 0 Q{r + 10} -14 14 -28.8 Z" fill="#cf4a3c"/></g>'
+    g += f'<path d="M-10 -30.4 Q-34 0 -10 30.4 Q12 0 -10 -30.4 Z M14 -28.8 Q24 0 14 28.8 A{r} {r} 0 0 0 14 -28.8 Z" fill="#cf4a3c"/></g>'
     g += f'<path d="M{r * sin(.5):.1f} {-r * cos(.5):.1f} A{r} {r} 0 1 1 {-r * cos(.35):.1f} {r * sin(.35):.1f} A{r * 1.25:.0f} {r * 1.25:.0f} 0 0 0 {r * sin(.5):.1f} {-r * cos(.5):.1f} Z" fill="#000" fill-opacity=".20"/>'
     return g + f'<ellipse cx="-12" cy="-15" rx="8" ry="5.5" transform="rotate(-40 -12 -15)" fill="#fff" fill-opacity=".9"/><circle r="{r}" fill="none" stroke="{INK}" stroke-width="2.4"/></g>'
 
@@ -247,8 +247,10 @@ def cone_lying(x, y, k=1.0):
 
 # ---- prints in the sand, seen from above
 def dent(d, extra=''):
-    """A print: dark at its upper left edge and light at the lower right one, so that it looks pressed in."""
-    return (f'<g {extra}><path d="{d}" fill="#f8ecca" transform="translate(3 3)"/><path d="{d}" fill="{PRINT}" stroke="{EDGE}" stroke-width="2.5" stroke-linejoin="round"/></g>')
+    """A print: its upper left edge throws a shadow into it and its lower right edge is light, so that it looks pressed in."""
+    name = 'p' + ''.join(c for c in d if c.isalnum())
+    return (f'<g {extra}><clipPath id="{name}"><path d="{d}"/></clipPath><path d="{d}" fill="#fbf1d6" transform="translate(3.5 3.5)"/><g clip-path="url(#{name})"><path d="{d}" fill="#b0925a"/><path d="{d}" fill="{PRINT}" transform="translate(7 7)"/></g>'
+            f'<path d="{d}" fill="none" stroke="{EDGE}" stroke-width="2" stroke-linejoin="round"/></g>')
 
 
 def round_path(x, y, rx, ry=None):
@@ -261,7 +263,7 @@ def print_square(x, y, a=70, turn=0):
 
 
 def print_circle(x, y, r=32):
-    return dent(round_path(x, y, r)) + f'<circle cx="{x}" cy="{y}" r="{r - 6}" fill="none" stroke="{EDGE}" stroke-width="1.4" stroke-opacity=".6"/>'
+    return dent(round_path(x, y, r))
 
 
 def print_dot(x, y, r=11):
@@ -276,3 +278,18 @@ def paws(x, y, turn=0, k=1.0):
     """One print of a cat's paw that walks to the right when turn is 0."""
     g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" fill="{EDGE}"><ellipse rx="6" ry="7"/>'
     return g + ''.join(f'<circle cx="{9.5 * cos(a * pi / 180):.1f}" cy="{9.5 * sin(a * pi / 180):.1f}" r="2.7"/>' for a in (-60, -20, 20, 60)) + '</g>'
+
+
+def cat_asleep(x, y, k=1.0, paw='#ecd9ac'):
+    """Euclid asleep on his side, with his head at the left. (x, y) is the middle of his base. paw: the colour of the tips of his paws."""
+    g = f'<g transform="translate({x} {y}) scale({k})" fill="#26241f"><path d="M-40 0 C-54 -14 -40 -40 0 -42 C44 -44 62 -18 54 0 Z"/><path d="M50 -4 C74 -6 70 10 44 7 H16" fill="none" stroke="#26241f" stroke-width="8" stroke-linecap="round"/>'
+    g += '<circle cx="-42" cy="-16" r="17"/><path d="M-55 -26 L-57 -45 L-43 -32 Z M-40 -32 L-29 -45 L-27 -25 Z"/><path d="M-53 -15 q4 4 8 0 M-40 -15 q4 4 8 0" fill="none" stroke="#fffaf0" stroke-width="1.8" stroke-linecap="round"/>'
+    for a, b in ((-24, 1), (-2, 2)):
+        g += f'<ellipse cx="{a}" cy="{b - 1}" rx="14" ry="6.5"/><ellipse cx="{a - 9}" cy="{b}" rx="7" ry="5.6" fill="{paw}" stroke="#a98a4c" stroke-width="1"/>'
+    return g + '</g>'
+
+
+def rake(x, y, k=1.0, turn=0):
+    """A wooden rake. (x, y) is the upper end of its stick."""
+    return (f'<g transform="translate({x} {y}) rotate({turn}) scale({k})" stroke="{INK}" stroke-linecap="round"><path d="M0 0 V150" stroke-width="8"/><path d="M0 0 V150" stroke="#b98f5e" stroke-width="5"/>'
+            '<path d="M-26 150 H26" stroke-width="10"/><path d="M-26 150 H26" stroke="#b98f5e" stroke-width="7"/><path d="M-22 156 v9 M-11 156 v9 M0 156 v9 M11 156 v9 M22 156 v9" stroke="#8a6238" stroke-width="3.6"/></g>')
