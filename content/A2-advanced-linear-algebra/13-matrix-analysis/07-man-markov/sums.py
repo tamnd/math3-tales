@@ -56,7 +56,9 @@ def insert(x):
 
 
 def through(n, limit):
-    """The bottom card of n cards: with i cards below it, i + 1 of n places lie below it. The first number of shuffles after which the chance that it is not yet pushed in itself is below the limit."""
+    """The first number of shuffles after which the chance that the bottom card is not yet pushed in itself is below the limit.
+
+    With i cards below it, i + 1 of the n places lie below it."""
     chance, k = [1.0] + [0.0] * n, 0
     while 1 - chance[n] >= limit:
         up = [p * (i + 1) / n for i, p in enumerate(chance[:n])]
