@@ -1,73 +1,80 @@
-"""The numbers of A2 1.6: plates with two rows and three columns, Forsolk's five, the closed box, the home trick, the puzzles and the play."""
-from itertools import combinations, product
+"""The numbers of the tale "Small Machines on a Shelf": plates 3 by 2, their sums, six small ones, and machines on recipes."""
+from fractions import Fraction
+from itertools import product
+
+S = ((1, 0), (2, 1), (0, 3))
+T = ((0, 1), (1, 0), (1, -1))
+PAIR = (1, 2)
+UNITS = {(i, j): tuple(tuple(int((r, c) == (i, j)) for c in (1, 2)) for r in (1, 2, 3)) for i in (1, 2, 3) for j in (1, 2)}
+WISH = (2, 5)
+TURN = ((0, -1), (1, -1))
 
 
-def lin(cs, ps):
-    """The sum of the plates ps, each taken as often as cs says."""
-    return tuple(sum(c*p[i] for c, p in zip(cs, ps, strict=True)) for i in range(len(ps[0])))
+def run(plate, v):
+    return tuple(sum(a * x for a, x in zip(row, v, strict=True)) for row in plate)
 
 
-def rank(rows, p=10007):
-    """The rank, counted with a clock of p hours; the entries are small, so it is the rank with plain numbers."""
-    m = [[x % p for x in r] for r in rows]; k = 0
-    for j in range(len(m[0])):
-        s = next((i for i in range(k, len(m)) if m[i][j]), None)
-        if s is None: continue
-        m[k], m[s] = m[s], m[k]; inv = pow(m[k][j], -1, p); m[k] = [x*inv % p for x in m[k]]
-        for i in range(len(m)):
-            if i != k: m[i] = [(a-m[i][j]*b) % p for a, b in zip(m[i], m[k], strict=True)]
-        k += 1
-    return k
+def add(*plates):
+    return tuple(tuple(sum(c) for c in zip(*rows, strict=True)) for rows in zip(*plates, strict=True))
 
 
-def push(plate, levers):
-    """What the two hands show."""
-    return tuple(sum(plate[3*i+j]*levers[j] for j in range(3)) for i in range(2))
+def times(c, plate):
+    return tuple(tuple(c * a for a in row) for row in plate)
 
 
-# The plate that fell on the foot, the frame, and the sum of two plates.
-A, B = (1, 2, 0, 0, -1, 3), (0, 1, 1, 2, 1, -1)
-assert [push(A, v) for v in ((1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0))] == [(1, 0), (2, -1), (0, 3), (3, -1)]
-S = lin((1, 1), (A, B)); assert S == (1, 3, 1, 2, 0, 2)
-assert all(push(S, v) == tuple(a+b for a, b in zip(push(A, v), push(B, v), strict=True)) for v in product(range(-2, 3), repeat=3))
-
-# Forsolk's five: upper row, lower row, three columns. One of them is a double, and the corner is out of reach.
-FIVE = R1, R2, C1, C2, C3 = (1, 1, 1, 0, 0, 0), (0, 0, 0, 1, 1, 1), (1, 0, 0, 1, 0, 0), (0, 1, 0, 0, 1, 0), (0, 0, 1, 0, 0, 1)
-corner = (1, 0, 0, 0, 0, 0)
-assert lin((1, 1), (R1, C2)) == (1, 2, 1, 0, 1, 0) and lin((1, -1, -1), (R1, C2, C3)) == (1, 0, 0, 0, -1, -1)
-assert lin((1, 1, -1, -1), (R1, R2, C2, C3)) == C1 and lin((1, 1), (R1, R2)) == lin((1, 1, 1), (C1, C2, C3)) == (1,)*6
-assert rank(FIVE) == 4 and rank((*FIVE, corner)) == 5
+def compose(a, b):
+    """First b, then a."""
+    return tuple(zip(*(run(a, col) for col in zip(*b, strict=True)), strict=True))
 
 
-def fits(p):
-    """The test at home: in each rectangle both crosswise sums are the same."""
-    return all(p[a]+p[3+b] == p[b]+p[3+a] for a, b in combinations(range(3), 2))
+def answer(v):
+    """The machine with one drawer that answers 2 to (1, 0) and 5 to (0, 1)."""
+    return run((WISH,), v)[0]
 
 
-assert all(fits(lin(c, FIVE)) for c in product(range(-1, 2), repeat=5)) and not fits(corner)
+def read(rule, n):
+    """What a machine on recipes answers to 1, x, x^2 and so on, n of them. A recipe is the list of its amounts."""
+    return [rule([0] * k + [1]) for k in range(n)]
 
-# The six plain plates.
-E = [tuple(int(k == i) for k in range(6)) for i in range(6)]
-assert rank(E) == 6 and lin(A, E) == A and [i+1 for i, x in enumerate(A) if x] == [1, 2, 5, 6]
 
-# The closed box: 2 and 5 give 7, with the nail 6.
-assert 2+5 == 7 != 6
+def at(x):
+    return lambda f: sum(a * x**k for k, a in enumerate(f))
 
-# Three rows and three columns: the rectangles that differ are the ones with the changed number in them, and they find it.
-row, col = (4, -1, 7), (2, 0, 5)
-for r, c in product(range(3), repeat=2):
-    T = {(i, j): row[i]+col[j]+(3 if (i, j) == (r, c) else 0) for i in range(3) for j in range(3)}
-    rect = [((a, d), (b, e)) for a, b in combinations(range(3), 2) for d, e in combinations(range(3), 2)]
-    wrong = [{(a, d), (b, e), (a, e), (b, d)} for (a, d), (b, e) in rect if T[a, d]+T[b, e] != T[a, e]+T[b, d]]
-    assert len(wrong) == 4 and set.intersection(*wrong) == {(r, c)}
 
-# The puzzles.
-assert 3*4 == 12 and 3+4 == 7 and 2*3+5*(-1) == 1
-assert lin((3, 1, 1, 2), (R1, R2, C2, C3)) == (3, 4, 5, 1, 2, 3) and fits((3, 4, 5, 1, 2, 3))
-assert not fits((3, 4, 5, 1, 2, 4)) and 4+4 == 8 and 5+2 == 7
+def slope(x):
+    return lambda f: sum(k * a * x ** (k - 1) for k, a in enumerate(f) if k)
 
-# The play: job 3 can be done with the five, and job 5 cannot be done with the six.
-assert lin((1, 1, -1, -1, -1), FIVE) == (0,)*6 and rank(E) == len(E)
 
-# The cards: three inputs and two loudspeakers.
-assert 3*2 == 6
+if __name__ == '__main__':
+    assert run(S, PAIR) == (1, 4, 6) and run(T, PAIR) == (2, 1, -1)
+    assert add(S, T) == ((1, 1), (3, 1), (1, 2)) and run(add(S, T), PAIR) == (3, 5, 5)
+    box = list(product(range(-3, 4), repeat=2))
+    for v in box:
+        assert run(add(S, T), v) == tuple(a + b for a, b in zip(run(S, v), run(T, v), strict=True))
+        assert run(times(3, S), v) == tuple(3 * a for a in run(S, v))
+    assert answer((1, 1)) == 7 and answer((3, 2)) == 16
+    assert all(answer((a + c, b + d)) == answer((a, b)) + answer((c, d)) for (a, b), (c, d) in product(box, repeat=2))
+    # each plate from the six, in one way: on a clock with three hours all 729 mixtures are different
+    assert add(*(times(S[i - 1][j - 1], e) for (i, j), e in UNITS.items())) == S
+    assert [(k, S[k[0] - 1][k[1] - 1]) for k in UNITS if S[k[0] - 1][k[1] - 1]] == [((1, 1), 1), ((2, 1), 2), ((2, 2), 1), ((3, 2), 3)]
+    plates = {add(*(times(c, e) for c, e in zip(cs, UNITS.values(), strict=True))) for cs in product(range(3), repeat=6)}
+    assert len(plates) == 3**6
+    for (i, j), e in UNITS.items():
+        for k in (1, 2):
+            v = tuple(int(c == k) for c in (1, 2))
+            assert run(e, v) == tuple(int(r == i and k == j) for r in (1, 2, 3))
+    # recipes
+    assert read(at(1), 6) == [1] * 6 and read(at(0), 6) == [1, 0, 0, 0, 0, 0] and read(slope(1), 7) == [0, 1, 2, 3, 4, 5, 6]
+    # question 1
+    half = Fraction(1, 2)
+    a, b = half * (3 + 1), half * (3 - 1)
+    assert (a, b) == (2, 1) and a + b == 3 and a - b == 1
+    # question 2: undone means that no two of the four pairs get the same answer
+    square = list(product(product((0, 1), repeat=2), repeat=2))
+    assert len(square) == 16
+    good = [m for m in square if len({tuple(x % 2 for x in run(m, v)) for v in product((0, 1), repeat=2)}) == 4]
+    assert len(good) == 6 and all((a * d - b * c) % 2 for (a, b), (c, d) in good)
+    # question 3
+    one = ((1, 0), (0, 1))
+    assert compose(TURN, TURN) == ((-1, 1), (-1, 0)) and add(one, TURN, compose(TURN, TURN)) == ((0, 0), (0, 0))
+    print('ok')
