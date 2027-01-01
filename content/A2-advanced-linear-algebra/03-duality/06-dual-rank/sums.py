@@ -1,62 +1,95 @@
-"""Check the numbers of tale 3.6: the small machine, what it forgets, the labels that come to the front, the heaps and the puzzles."""
-from fractions import Fraction as F
-from itertools import combinations, permutations, product
+"""The numbers of A2 3.6: plates counted by columns in front of the wall and by rows behind it, and Number Eight from both sides."""
+from fractions import Fraction as Q
 
-SMALL = [(1, 2, 1), (2, 4, 2), (1, 1, 0)]
-say = lambda g, v: sum(a*b for a, b in zip(g, v, strict=True))
-run = lambda m, v: [say(r, v) for r in m]
-back = lambda g, m: tuple(sum(g[i]*m[i][j] for i in range(len(m))) for j in range(len(m[0])))
-turn = lambda m: [tuple(c) for c in zip(*m, strict=True)]
+ONE = ((1, 2, 1), (2, 4, 2))
+TWO = ((1, 1, 0), (0, 1, 1))
+THREE = ((1, 0, 2), (0, 1, 3), (1, 1, 5))
+CLOCK = ((1, 1, 0), (0, 1, 1), (1, 0, 1))        # rank 3 over the fractions, rank 2 over the clock with two hours
+LOST = (1, -1, 1)                                # a push that the plate TWO does not notice
+EIGHT = ((0, 1, 0, 0, 0, 0, 0, 0),
+         (0, 0, 1, 0, 0, 0, 0, 0),
+         (0, 0, 0, 0, 0, 0, 0, 0),
+         (0, 0, 0, 0, 0, 0, 0, 0),
+         (0, 0, 0, 0, 0, -1, 0, 0),
+         (0, 0, 0, 0, 1, 0, 0, 0),
+         (0, 0, 0, 0, 0, 0, 0, -1),
+         (0, 0, 0, 0, 0, 0, 1, -1))
+RANKS = [8, 6, 5, 4, 4]
+SHOPS, DAYS = 1000, 365
+COLUMN, ROW = (1, 2), (1, 2, 1)                  # ONE is this column times this row
 
 
-def rank(m):
-    m = [[F(x) for x in r] for r in m]; k = 0
-    for j in range(len(m[0]) if m else 0):
-        p = next((i for i in range(k, len(m)) if m[i][j]), None)
-        if p is None:
+def read(gauge, push):
+    return sum(a * x for a, x in zip(gauge, push, strict=True))
+
+
+def turned(plate):
+    return tuple(zip(*plate, strict=True))
+
+
+def rank(plate, p=0):
+    """The number of independent rows, over the fractions or over the clock with p hours."""
+    rows = [[Q(a) if not p else a % p for a in row] for row in plate]
+    r = 0
+    for c in range(len(rows[0])):
+        k = next((i for i in range(r, len(rows)) if rows[i][c]), None)
+        if k is None:
             continue
-        m[k], m[p] = m[p], m[k]
-        for i in range(k+1, len(m)):
-            q = m[i][j]/m[k][j]; m[i] = [a-q*b for a, b in zip(m[i], m[k], strict=True)]
-        k += 1
-    return k
+        rows[r], rows[k] = rows[k], rows[r]
+        inv = pow(rows[r][c], -1, p) if p else 1 / rows[r][c]
+        for i in range(r + 1, len(rows)):
+            q = rows[i][c] * inv
+            rows[i] = [(a - q * b) % p if p else a - q * b for a, b in zip(rows[i], rows[r], strict=True)]
+        r += 1
+    return r
 
 
-def heap(strips):
-    """The right heap of Isolka: a strip goes there if it says something new."""
-    right = []
-    for s in strips:
-        if rank([*right, s]) > len(right):
-            right.append(s)
-    return right
+def times(a, b):
+    return tuple(tuple(read(row, col) for col in turned(b)) for row in a)
 
 
-BOX = list(product(range(-3, 4), repeat=3))
-# the small machine forgets one direction, and keeps two
-gone = [v for v in BOX if run(SMALL, v) == [0, 0, 0]]
-assert gone == [(t, -t, t) for t in range(-3, 4)] and run(SMALL, (1, -1, 1)) == [0, 0, 0]
-assert rank(SMALL) == rank(turn(SMALL)) == 2 == 3-1
-assert run(SMALL, (3, 1, 2)) == [7, 14, 4] == run(SMALL, (4, 0, 3))
-# a label comes to the front exactly when it shows nought on the forgotten setting
-for g in BOX:
-    assert (rank([*SMALL, g]) == 2) == (say(g, (1, -1, 1)) == 0)
-# the strips of the play
-for g, w in (((0, 1, 1), (1, 0, -1)), ((2, 3, 1), (1, 0, 1)), ((1, 0, -1), (-1, 0, 2))):
-    assert back(w, SMALL) == g and say(g, (1, -1, 1)) == 0
-assert say((1, 0, 0), (1, -1, 1)) == 1 and say((1, 1, 1), (1, -1, 1)) == 1
-# only the first two pots: two directions are forgotten, one strip is new
-TWO = SMALL[:2]
-assert rank(TWO) == rank(turn(TWO)) == 1 and all(run(TWO, v) == [0, 0] for v in ((1, 0, -1), (2, -1, 0))) and rank([(1, 0, -1), (2, -1, 0)]) == 2
-# the numbers of the story
-assert 8-2 == 6 and 8-7 == 1 and 2+3+8 == 13 and 400-1-13 == 386
-# puzzle 1: four pots, six dials, three directions forgotten
-assert 6-3 == 3 and 4-3 == 1
-# puzzle 2
-P = [(1, 0, 1), (0, 1, 1)]
-assert run(P, (1, 1, -1)) == [0, 0] and rank(P) == 2
-assert [say(g, (1, 1, -1)) for g in ((1, -1, 0), (1, 1, 1), (2, 3, 5))] == [0, 1, 0]
-assert back((1, -1), P) == (1, -1, 0) and back((2, 3), P) == (2, 3, 5)
-# puzzle 3: the right heap has two strips in each order, and never the first two together
-heaps = {frozenset(heap(p)) for p in permutations(SMALL)}
-assert heaps == {frozenset(c) for c in combinations(SMALL, 2) if set(c) != set(TWO)}
-print('sums of 3.6: ok')
+def after(k):
+    """The plate of Number Eight after k beats."""
+    m = tuple(tuple(int(i == j) for j in range(8)) for i in range(8))
+    for _ in range(k):
+        m = times(EIGHT, m)
+    return m
+
+
+if __name__ == '__main__':
+    for plate, r in ((ONE, 1), (TWO, 2), (THREE, 2)):
+        assert rank(plate) == rank(turned(plate)) == r
+    assert ONE[1] == tuple(2 * a for a in ONE[0]) and turned(ONE)[1] == tuple(2 * a for a in turned(ONE)[0]) and turned(ONE)[2] == turned(ONE)[0]
+    assert THREE[2] == tuple(a + b for a, b in zip(THREE[0], THREE[1], strict=True))
+    c = turned(THREE)
+    assert c[2] == tuple(2 * a + 3 * b for a, b in zip(c[0], c[1], strict=True))
+    assert turned(TWO)[1] == tuple(a + b for a, b in zip(turned(TWO)[0], turned(TWO)[2], strict=True))
+    # the gauges that come home as nothing
+    assert all(2 * a - b == 0 for a, b in zip(*ONE, strict=True)) and all(a + b - d == 0 for a, b, d in zip(*THREE, strict=True))
+    # rows and columns agree on every plate that we try, over the fractions and over two clocks
+    small = [((a, b, d), (e, f, g)) for a in range(3) for b in range(3) for d in range(3) for e in range(3) for f in range(3) for g in range(3)]
+    assert all(rank(m, p) == rank(turned(m), p) for m in small for p in (0, 2, 3))
+    assert rank(CLOCK) == rank(turned(CLOCK)) == 3 and rank(CLOCK, 2) == rank(turned(CLOCK), 2) == 2
+    # the test with the lost push
+    assert all(read(row, LOST) == 0 for row in TWO) and read((1, -1, 0), LOST) == 2 and read((1, 0, -1), LOST) == 0
+    assert tuple(a - b for a, b in zip(*TWO, strict=True)) == (1, 0, -1)
+    span = range(-3, 4)
+    for g in [(a, b, d) for a in span for b in span for d in span]:
+        assert (read(g, LOST) == 0) == (rank((*TWO, g)) == 2)
+    # Number Eight
+    assert [read(row, (1,) * 8) for row in EIGHT] == [1, 1, 0, 0, -1, 1, -1, 0]
+    assert [rank(after(k)) for k in range(5)] == RANKS == [rank(turned(after(k))) for k in range(5)]
+    assert [j + 1 for j, col in enumerate(turned(EIGHT)) if not any(col)] == [1, 4] and [i + 1 for i, row in enumerate(EIGHT) if not any(row)] == [3, 4]
+    assert after(4) != after(3) and all(not any(row) for row in after(3)[:4])
+    # one column and one row
+    assert tuple(tuple(a * b for b in ROW) for a in COLUMN) == ONE
+    assert (SHOPS * DAYS, SHOPS + DAYS) == (365_000, 1_365)
+    # each two-rowed determinant of the plate ONE is 0
+    assert all(ONE[0][i] * ONE[1][j] - ONE[0][j] * ONE[1][i] == 0 for i in range(3) for j in range(3))
+    # the questions: a plate with 4 rows and 6 columns; a mixture of rows; another plate
+    assert 6 - 3 == 3 and 4 - 3 == 1
+    ask = ((1, 0, 1), (0, 1, 2), (1, 1, 3))
+    assert rank(ask) == 2 == rank(turned(ask)) and all(read(row, (1, 2, -1)) == 0 for row in ask)
+    assert read((3, 1, 5), (1, 2, -1)) == 0 and read((1, 1, 1), (1, 2, -1)) == 2
+    assert (3, 1, 5) == tuple(3 * a + b for a, b in zip(ask[0], ask[1], strict=True))
+    print('ok')
