@@ -61,11 +61,18 @@ LOOKS = [dict(coat='#7c8f9b', hair='#5a4632', h=132), dict(coat='#a8685a', hair=
          dict(coat='#8a7a9b', hair='#3b3a36', h=136), dict(coat='#c98a57', hair='#a8492e', h=124), dict(coat='#5f7f8f', hair='#e9e6de', h=118), dict(coat='#b5626f', hair='#26211f', h=130)]
 
 
-def customer(x, y, number, k=1.0, look=1, arm=-62):
-    """A customer of the market: 1 to 8. Each has a coat and a hat of their own, and nobody has a name. Without the hat they are 116 to 136 high."""
+def mouth(x, y, k, look, high, mood):
+    """Another mouth for kit.person: 'sad' or 'oh'. high is how high this person is (118 for Oliver). It covers the smile, so draw it after the person."""
+    hy = -high + 17
+    form = f'<path d="M3.5 {hy + 10} q4 -4 7.5 0" fill="none" stroke="{INK}" stroke-width="1.8" stroke-linecap="round"/>' if mood == 'sad' else f'<ellipse cx="7.5" cy="{hy + 8}" rx="2.3" ry="3" fill="{INK}"/>'
+    return f'<g transform="translate({x} {y}) scale({k * look} {k})"><ellipse cx="7.5" cy="{hy + 7.5}" rx="5.4" ry="3.6" fill="{SKIN}"/>{form}</g>'
+
+
+def customer(x, y, number, k=1.0, look=1, arm=-62, mood=None):
+    """A customer of the market: 1 to 8. Each has a coat and a hat of their own, and nobody has a name. Without the hat they are 116 to 136 high. mood: see mouth."""
     c, hat = LOOKS[number - 1], HATS[number - 1]
     hy = -c['h'] + 17
-    g = kit.person(('clara', dict(c)), x, y, k, look, arm)
+    g = kit.person(('clara', dict(c)), x, y, k, look, arm) + (mouth(x, y, k, look, c['h'], mood) if mood else '')
     on = {'cap': f'<path d="M-17 {hy - 6} C-19 {hy - 24} 13 {hy - 26} 15 {hy - 7} Z" fill="#3f4a4d"/><path d="M4 {hy - 7} H24" stroke-width="5"/>',
           'straw': f'<path d="M-12 {hy - 9} Q-10 {hy - 26} 0 {hy - 26} Q10 {hy - 26} 12 {hy - 9} Z" fill="#edcf7a"/><ellipse cy="{hy - 9}" rx="26" ry="5" fill="#edcf7a"/>',
           'scarf': f'<path d="M-16 {hy + 12} C-24 {hy - 22} 16 {hy - 28} 14 {hy - 6} C4 {hy - 8} -4 {hy - 4} -6 {hy + 14} Z" fill="#cf4a3c"/><path d="M-12 {hy - 4} h.1 M-4 {hy - 13} h.1 M5 {hy - 13} h.1" stroke="#fff" stroke-width="5"/>',

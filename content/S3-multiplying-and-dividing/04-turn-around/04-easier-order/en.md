@@ -11,7 +11,7 @@ Today it is Oliver who has to be quick. Eight customers stand before him, and al
 
 ![What does each customer think of?](figs/01-en.svg)
 
-Mina is the mistress of the market, and she does not like to go to the rack twice. So first she wants one number: how many eggs are that?
+Mina is the mistress of the market, and she does not like it when somebody walks to the rack twice. So first she wants one number: how many eggs are that?
 
 "Before the bell stops," she whispers, and she shakes it.
 
@@ -21,7 +21,7 @@ Ting! Oliver runs along the row and counts in twos. Two. Four. Six. The sound gr
 
 "Again," whispers Mina. Ting!
 
-This time it is Alice who thinks. She does not run, and she does not even look at the customers. She looks up at the roof. There she sees a tray, and each customer has a row in it with two eggs. That makes eight rows of 2, and it is as slow as Oliver.
+Alice has watched him run. Now it is her turn, and she does not run. She does not even look at the customers. She looks up at the roof. There she sees a tray, and each customer has a row in it with two eggs. That makes eight rows of 2, and it is as slow as Oliver.
 
 ![Alice gives the tray in her head a push. What are its rows after a quarter turn?](figs/03-en.svg)
 
@@ -41,7 +41,11 @@ Six people look at him.
 
 Oliver counts the eggs again. There are sixteen, and sixteen is right. So what has gone wrong? What do *you* say?
 
-Somebody coughs. The last customer in the row turns her basket upside down and looks inside from below.
+Somebody coughs. The last customer in the row turns her basket upside down and looks up into it.
+
+![Does anything fall out?](figs/08-en.svg)
+
+She shakes it a little. Not a single egg.
 
 "*Turn it in your head, not in the basket,*" whispers Mina.
 
@@ -68,11 +72,11 @@ Ask a grown-up for 9 cups and 18 large beans. Put 2 beans in each cup.
 
 ![How many beans are in all the cups together? Which way is quick?](figs/07-en.svg)
 
-1. Somebody hums, as long as one breath lasts. You count the beans in twos, one cup after the other. How far do you get?
-2. Now look at the ceiling. Nine rows of 2 get a push and turn. Which two rows do you see? Say the number before the next breath is over.
+1. Somebody plays the bell and says "ting, ting, ting", three times and not too fast. You count the beans in twos, one cup after the other. How far do you get?
+2. Now look at the ceiling. Nine rows of 2 get a push and turn. Which two rows do you see? Say the number before the third ting.
 3. Were you right? Take one bean out of each cup and lay these beans in a row. Then take the second bean out of each cup and lay another row below.
 
-*Turn it in your head, not in the basket.* So at the end each cup gets its two beans back. Then count all of them into their bag.
+*Turn it in your head, not in the basket.* So at the end each cup gets its two beans back. Then count all of them into their bag. They are not for small mouths.
 
 ## The mathematical secret
 
@@ -80,19 +84,27 @@ Ask a grown-up for 9 cups and 18 large beans. Put 2 beans in each cup.
 
 Eight twos turn into two eights: 8 × 2 = 2 × 8 = 16. The product stays, but in a story each number keeps its own job.
 
+Look first, and then choose. Eight fives are easy when you count in fives. There is no need to turn them.
+
 ## Think about it
 
 1. Ten hens have laid 4 eggs each. Which fact do you take in your head, 10 × 4 or 4 × 10? How many eggs are there?
-2. There are 4 benches, and 5 customers can sit on each. Oliver turns it round and lets 4 customers sit on each of the 4 benches. How many of the 20 customers are left standing?
+2. There are 4 benches, and 5 customers can sit on each. That is room for 20 customers. But Oliver puts only 4 customers on each bench. There are still only 4 benches. How many of the 20 customers must stand?
 3. Alice has to find 6 × 6, and she turns the tray in her head. Does it help her?
 
 ::: {.answers}
-**Answers.** At the table: you see two rows of 9, and 9 + 9 = 18. 1. Both are right. Ten fours are ten steps, and four tens are only four: 10, 20, 30, 40. There are 40 eggs. 2. Only 16 customers sit, so 4 are left standing. With 4 on a bench he needs 5 benches. 3. No. Six rows of 6 are still six rows of 6 after a quarter turn. Such a tray looks the same after each click.
+**Answers.** At the table: you see two rows of 9, and 9 + 9 = 18.
+
+1. Both are right. Ten fours are ten steps, and four tens are only four: 10, 20, 30, 40. There are 40 eggs.
+
+2. Only 16 customers sit, so 4 must stand. With 4 on a bench he needs 5 benches.
+
+3. No. Six rows of 6 are still six rows of 6 after a quarter turn. Such a tray looks the same after each click.
 :::
 
 ## For the grown-up
 
-**The idea.** Your child knows that a turned tray has as many eggs as before. Here it becomes useful: one may count the way that is easier. But the story does not turn with it. So do two things, one after the other. First say what happens in the story: eight customers, 2 eggs for each. Only then turn it round for the counting. We write 8 × 2 here, with the number of customers first. Schools in some other countries, such as Vietnam and Japan, write the 2 first.
+**The idea.** Your child knows that a turned tray has as many eggs as before. Here it becomes useful: one may count the way that is easier. But the story does not turn with it. So do two things, one after the other. First say what happens in the story: eight customers, 2 eggs for each. Only then turn it round for the counting. We write 8 × 2 here, with the number of customers first. In the Vietnamese version of this tale the 2 stands first. The number of eggs is the same.
 
 **If it goes wrong.** Your child may give eight eggs to two people, just as Oliver does. Do not say that 16 is wrong, because it is right. Ask: "What does the third customer say?" If your child turns every task, also one where it does not help, let it be. It costs only a moment.
 
