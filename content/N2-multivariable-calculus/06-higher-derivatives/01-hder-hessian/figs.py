@@ -9,25 +9,25 @@ TEXT = {
     'en': dict(
         east='EAST', north='NORTH', rope='1 rope = 100 m', m='m', to_east='to the east', to_north='to the north', ropes_east='ropes to the east', ropes_north='ropes to the north',
         first='first piece', second='second piece', climbs='climbs', rest='12 cm more', post='post', ten='10 m', bowl='bend +2: bowl', line='bend 0: straight', hat='bend −2: hat', same='the same slope here',
-        slope='slope', old='old board good to within 1', sheet='straight planks', plan='map', level='level', road=[('Height', 'f at each place'), ('Two slopes', 'EAST and NORTH'), ('One step more', 'both slopes change'), ('Four bends', '2 slopes, 2 ways'), ('Hessian matrix', 'four small numbers'), ('New board', 'old + bends × step')],
+        slope='slope', old='old board good to within 1', sheet='straight planks', plan='map', level='level', road=[('Height', 'f at each place'), ('Two slopes', 'EAST and NORTH'), ('One step more', 'both slopes change'), ('Four numbers', '2 slopes, 2 ways'), ('Hessian matrix', 'numbers in a table'), ('New board', 'old + matrix × step')],
         titles=['A signpost with the lines EAST 6 and NORTH 5, and beside it two rising lines: 6 metres on one rope to the east, 5 metres on one rope to the north',
                 'A map with three signposts: EAST 6 NORTH 5 at (1, 2), EAST 24 NORTH 12 at (2, 2), EAST 9 NORTH 7 at (1, 3)',
                 'The ground from ten metres before the post to ten metres behind it. It climbs 0.542 metres and then 0.662 metres, 12 centimetres more',
                 'Three curves with the same slope in the middle: one bends up like a bowl, one is straight, one bends down like a hat',
                 'The twisted ground of height xy, made of straight planks, and its map with the slopes 0, 1 and 2',
                 'A narrow grey field around the post on a map, 17 metres wide from west to east',
-                'Six steps: height, two slopes, one step more, four bends, Hessian matrix, new board']),
+                'Six steps: height, two slopes, one step more, four numbers, Hessian matrix, new board']),
     'vi': dict(
         east='ĐÔNG', north='BẮC', rope='1 dây = 100 m', m='m', to_east='đi về đông', to_north='đi về bắc', ropes_east='số dây về đông', ropes_north='số dây về bắc',
         first='đoạn đầu', second='đoạn sau', climbs='cao thêm', rest='thêm 12 cm', post='cột', ten='10 m', bowl='độ cong +2: lòng bát', line='độ cong 0: thẳng', hat='độ cong −2: chóp mũ', same='độ dốc ở đây như nhau',
-        slope='độ dốc', old='biển cũ sai không quá 1', sheet='những thanh gỗ thẳng', plan='bản đồ', level='nằm ngang', road=[('Độ cao', 'f tại mỗi chỗ'), ('Hai độ dốc', 'ĐÔNG và BẮC'), ('Đi thêm một bước', 'cả hai độ dốc đổi'), ('Bốn độ cong', '2 độ dốc, 2 hướng đi'), ('Ma trận Hesse', 'bốn con số bé'), ('Tấm biển mới', 'cũ + độ cong × bước')],
+        slope='độ dốc', old='biển cũ sai không quá 1', sheet='những thanh gỗ thẳng', plan='bản đồ', level='nằm ngang', road=[('Độ cao', 'f tại mỗi chỗ'), ('Hai độ dốc', 'ĐÔNG và BẮC'), ('Đi thêm một bước', 'cả hai độ dốc đổi'), ('Bốn số nhỏ', '2 độ dốc, 2 hướng đi'), ('Ma trận Hesse', 'xếp thành bảng'), ('Tấm biển mới', 'cũ + ma trận × bước')],
         titles=['Cột biển ghi ĐÔNG 6 và BẮC 5, bên cạnh là hai đường dốc: cao thêm 6 mét trên một dây về đông, cao thêm 5 mét trên một dây về bắc',
                 'Bản đồ với ba tấm biển: ĐÔNG 6 BẮC 5 tại (1; 2), ĐÔNG 24 BẮC 12 tại (2; 2), ĐÔNG 9 BẮC 7 tại (1; 3)',
                 'Mặt đất từ mười mét trước cột đến mười mét sau cột. Đoạn đầu cao thêm 0,542 mét, đoạn sau cao thêm 0,662 mét, hơn 12 xentimét',
                 'Ba đường có cùng độ dốc ở giữa: một đường cong lên như lòng bát, một đường thẳng, một đường cong xuống như chóp mũ',
                 'Mặt đất vặn có độ cao xy dựng bằng những thanh gỗ thẳng, và bản đồ ghi các độ dốc 0, 1 và 2',
                 'Một vùng xám hẹp quanh cột trên bản đồ, rộng 17 mét theo chiều đông tây',
-                'Sáu bước: độ cao, hai độ dốc, đi thêm một bước, bốn độ cong, ma trận Hesse, tấm biển mới']),
+                'Sáu bước: độ cao, hai độ dốc, đi thêm một bước, bốn số nhỏ, ma trận Hesse, tấm biển mới']),
 }
 
 
@@ -175,15 +175,15 @@ def field(t, num):
     s.line(*at(-1.2, 0), *at(1.2, 0), GREY, 1.5)
     s.line(*at(0, -1), *at(0, 1), GREY, 1.5)
     s.size(*at(-.9, -1.06), *at(.1, -1.06), '100 m')
-    s.arrow(*at(1.1, .6), *at(1.1, .95), INK, 2)
-    s.text(at(1.1, .6)[0], at(1.1, .6)[1] + 20, t['to_north'], size=14)
+    s.arrow(476, 110, 476, 40, INK, 2)
+    s.text(486, 106, t['to_north'], at='start', size=14)
     s.dot(*at(0, 0), ORANGE, 7)
     s.text(at(0, 0)[0] + 62, at(0, 0)[1] - 12, t['post'], bold=True)
     a, b, c, d = bends(1, 2)
     s.rect(495, 40, 18, 18, '#bdbdbd', GREY, opacity=.8)
     s.text(520, 55, t['old'], at='start', size=14)
-    s.text(590, 120, 'H(1, 2)' if t['m'] and t['east'] == 'EAST' else 'H(1; 2)', bold=True)
-    s.matrix(530, 140, [[a, b], [c, d]])
+    s.text(590, 145, 'H(1, 2)' if t['m'] and t['east'] == 'EAST' else 'H(1; 2)', bold=True)
+    s.matrix(530, 165, [[a, b], [c, d]])
     return s
 
 
