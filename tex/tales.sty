@@ -146,13 +146,16 @@
 \newcommand\talekey{\tikz[baseline=-.6ex,line width=1.1pt,line cap=round]{\draw(0,0)circle(2.6pt);\draw(2.6pt,0)--(12pt,0)(8.6pt,0)--(8.6pt,-3pt)(11.6pt,0)--(11.6pt,-3.6pt);}}
 \newcommand\taleglass{\tikz[baseline=-.6ex,line width=.9pt,line cap=round,line join=round]{\draw(-3.4pt,5.2pt)--(3.4pt,5.2pt)(-3.4pt,-5.2pt)--(3.4pt,-5.2pt);\draw(-2.5pt,5.2pt)..controls(-2.5pt,1.6pt)..(0,0)..controls(2.5pt,1.6pt)..(2.5pt,5.2pt)(-2.5pt,-5.2pt)..controls(-2.5pt,-1.6pt)..(0,0)..controls(2.5pt,-1.6pt)..(2.5pt,-5.2pt);\fill(-1.9pt,-4.8pt)--(0,-2.4pt)--(1.9pt,-4.8pt)--cycle;}}
 % A verse is a small card: a frame with corners cut out like the label of an old bottle, and the title in the upper line of the frame.
-\newtcolorbox{taleversecard}{enhanced,width=0.86\linewidth,center,frame hidden,boxrule=0pt,colback=paper,coltext=ink,sharp corners,left=16pt,right=16pt,top=17pt,bottom=15pt,before skip=22pt,after skip=20pt,parbox=false,
+% In the large print of the books for young children the card is as wide as the text.
+\newcommand\taleverseshare{0.86}
+\newtcolorbox{taleversecard}{enhanced,width=\taleverseshare\linewidth,center,frame hidden,boxrule=0pt,colback=paper,coltext=ink,sharp corners,left=16pt,right=16pt,top=17pt,bottom=15pt,before skip=22pt,after skip=20pt,parbox=false,
   interior code={},
   underlay={\begin{scope}[line width=.6pt]
     \path[fill=paper,draw=accent!45!white]([xshift=9pt]interior.north west)--([xshift=-9pt]interior.north east)arc[start angle=180,end angle=270,radius=9pt]--([yshift=9pt]interior.south east)arc[start angle=90,end angle=180,radius=9pt]--([xshift=9pt]interior.south west)arc[start angle=0,end angle=90,radius=9pt]--([yshift=-9pt]interior.north west)arc[start angle=270,end angle=360,radius=9pt]--cycle;
     \path[draw=accent!25!white]([shift={(12.5pt,-3.5pt)}]interior.north west)--([shift={(-12.5pt,-3.5pt)}]interior.north east)arc[start angle=180,end angle=270,radius=9pt]--([shift={(-3.5pt,12.5pt)}]interior.south east)arc[start angle=90,end angle=180,radius=9pt]--([shift={(12.5pt,3.5pt)}]interior.south west)arc[start angle=0,end angle=90,radius=9pt]--([shift={(3.5pt,-12.5pt)}]interior.north west)arc[start angle=270,end angle=360,radius=9pt]--cycle;
   \end{scope}}}
-\newenvironment{taleverse}[1]{\begin{taleversecard}\setlength{\parindent}{0pt}\centering\ifblank{#1}{}{{\bfseries\color{accent}#1\par}\vspace{3pt}\talesign{accent!55!white}{1.8em}\par\vspace{7pt}}\begin{varwidth}{\linewidth}\itshape\raggedright}{\end{varwidth}\par\end{taleversecard}}
+% Each line of a verse is a paragraph of its own, so the rest of a line that is too long stands a little to the right.
+\newenvironment{taleverse}[1]{\begin{taleversecard}\setlength{\parindent}{0pt}\centering\ifblank{#1}{}{{\bfseries\color{accent}#1\par}\vspace{3pt}\talesign{accent!55!white}{1.8em}\par\vspace{7pt}}\begin{varwidth}{\linewidth}\itshape\raggedright\def\\{\par}\leftskip=1.4em\parindent=-1.4em\relax}{\end{varwidth}\par\end{taleversecard}}
 % the quotation under the title of a tale: a line of somebody in the story, with the name under it
 \newenvironment{talemotto}{\par\begingroup\leftskip=0.22\linewidth\rightskip=0pt plus 2em\relax\setlength{\parindent}{0pt}\itshape\color{soft}\noindent\llap{\normalfont\fontsize{30}{30}\selectfont\color{accent!45!white}\raisebox{-19pt}[0pt][0pt]{``}\hspace{5pt}}}{\par\endgroup\addvspace{20pt}}
 \newcommand\talemottoby[1]{\par\nopagebreak\vspace{3pt}{\normalfont\footnotesize\sffamily\color{accent}#1\par}}
@@ -164,6 +167,8 @@
 \definecolor{sepia}{HTML}{7A4E24}
 \definecolor{sand}{HTML}{DCC9A3}
 \newtcolorbox{talehistory}[1]{enhanced,breakable,coltext=ink,colback=paper,colframe=sand,boxrule=.7pt,arc=3pt,left=12pt,right=12pt,top=15pt,bottom=8pt,before skip=30pt plus 4pt,after skip=10pt,title={\taleglass\hspace{.6em}#1},fonttitle=\bfseries\large,coltitle=white,attach boxed title to top left={xshift=12pt,yshift=-\tcboxedtitleheight/2},boxed title style={colback=sepia,colframe=sepia,arc=3pt,boxrule=0pt,left=7pt,right=8pt,top=3.5pt,bottom=3.5pt},before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt}},parbox=false}
+% The page for the grown-up: small letters in a quiet frame, so that a child knows that this is not the story.
+\newtcolorbox{talegrownup}[1]{enhanced,breakable,coltext=ink,colback=white,colframe=soft!60!white,boxrule=.5pt,leftrule=4pt,arc=2pt,left=11pt,right=11pt,top=8pt,bottom=8pt,before skip=22pt plus 4pt,after skip=12pt,title={#1},fonttitle=\bfseries\normalsize,coltitle=ink,colbacktitle=white,titlerule=0pt,toptitle=7pt,bottomtitle=0pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}},parbox=false}
 \newcommand\talelead[1]{{\bfseries\color{sepia}#1}}
 % The second \nopagebreak comes after the colour, because TeX may end a page after a change of the colour.
 \newenvironment{talesource}{\par\nopagebreak\begingroup\footnotesize\color{soft}\raggedright\setlength{\parskip}{2pt}\nopagebreak}{\par\endgroup\addvspace{13pt}}

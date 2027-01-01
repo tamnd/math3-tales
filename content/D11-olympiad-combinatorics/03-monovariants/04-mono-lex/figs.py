@@ -1,108 +1,180 @@
-"""The pictures of D11 3.4. The numbers of the evening are the ones of sums.py."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, cat, line, person, save, text
-from sums import LOADS, evening
+"""The seven pictures of D11 3.4, drawn from the runs in sums.py."""
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BALLS, RUN, SMALL_RUN, WORDS, place
 
-WOOD, DARK = '#b98a55', '#6b4526'
-APPLE, NUT, PEA = '#b04a5a', '#a9793f', '#5f8f6b'
-
-
-def sweeper(x, y, s=1.0, look=1):
-    """The woman who sweeps up: broad, in an apron and felt slippers, with a broom that is taller than she is."""
-    g = f'<path d="M34 4 V-168" stroke="{DARK}" stroke-width="5" stroke-linecap="round"/><path d="M20 -2 L26 -30 H42 L50 -2 Z" fill="{GOLD}" stroke="{DARK}" stroke-width="2"/><path d="M29 -4 L31 -26 M36 -4 V-26 M43 -4 L39 -26" stroke="{DARK}" stroke-width="1.6"/>'
-    g += '<path d="M-22 -2 H-2 M4 -2 H24" stroke="#8a8f8a" stroke-width="9" stroke-linecap="round"/>'
-    g += f'<path d="M-20 -98 H20 C34 -70 34 -34 30 -12 H-30 C-34 -34 -34 -70 -20 -98 Z" fill="#6f7f5a" stroke="{INK}" stroke-width="1.6"/><path d="M-6 -92 H20 L26 -22 H-8 Z" fill="#f3ecd9"/>'
-    g += f'<path d="M10 -86 L34 -72" stroke="{PAPER}" stroke-width="14" stroke-linecap="round"/><path d="M10 -86 L34 -72" stroke="#6f7f5a" stroke-width="11" stroke-linecap="round"/><circle cx="35" cy="-72" r="5.4" fill="{SKIN}"/>'
-    g += f'<circle cx="2" cy="-116" r="18" fill="{SKIN}" stroke="{INK}" stroke-width="1.2"/><path d="M-17 -112 C-22 -140 16 -146 21 -122 C8 -128 -6 -128 -17 -112 Z" fill="#b9b3a8"/><circle cx="-8" cy="-138" r="8" fill="#b9b3a8"/><circle cx="7" cy="-116" r="1.9" fill="{INK}"/><circle cx="15" cy="-116" r="1.9" fill="{INK}"/><path d="M7 -106 h8" stroke="{INK}" stroke-width="1.5"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def gutter(x1, y1, x2, y2):
-    return f'<path d="M{x1} {y1} L{x2} {y2}" stroke="{DARK}" stroke-width="13" stroke-linecap="round"/><path d="M{x1} {y1} L{x2} {y2}" stroke="#d9b27a" stroke-width="8" stroke-linecap="round"/>'
-
-
-def ball(x, y, r, c): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="1.6"/><circle cx="{x-r*.3:.1f}" cy="{y-r*.35:.1f}" r="{r*.25:.1f}" fill="#fff" opacity=".8"/>'
-
-
-def bag(x, y, s=1.0):
-    """The leather bag on its hook, with a hole in the bottom."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 -76 V-60" stroke="{INK}" stroke-width="4"/><path d="M-22 -56 C-44 -20 -34 26 -8 34 H8 C34 26 44 -20 22 -56 Z" fill="#a0693a" stroke="{INK}" stroke-width="2.6"/><path d="M-26 -56 C-14 -46 14 -46 26 -56 C14 -66 -14 -66 -26 -56 Z" fill="#5a3a22" stroke="{INK}" stroke-width="2.2"/><path d="M-20 -34 C-8 -28 8 -28 20 -34" fill="none" stroke="#5a3a22" stroke-width="3"/><ellipse cx="0" cy="34" rx="9" ry="4" fill="{INK}"/></g>'
-
-
-def shoes(x, y): return ''.join(f'<path transform="translate({x+26*k} {y})" d="M0 0 V-14 H11 C13 -7 22 -8 23 0 Z" fill="#7a3b2e" stroke="{INK}" stroke-width="1.8"/>' for k in (0, 1))
+LITTLE = '#6b6b6b'
+LOOK = {3: (ORANGE, 17), 2: (BLUE, 14), 1: (LITTLE, 11)}
+TEXT = {
+    'en': dict(
+        out='out', into='in, as many as you like', none='nothing comes in', start='start', move='after move', threes='3s', twos='2s', ones='1s', moves='moves',
+        last3='last 3 goes out', last2='last 2 goes out', ends='empty', front='front of the dictionary', back='back',
+        road=[('The heap grows', 'do not count balls'), ('No prices help', 'sums can be outweighed'), ('Three counts', 'the first place decides'),
+              ('3s, then 2s, then 1s', 'each falls a last time'), ('It will be empty', 'but when?')],
+        titles=['For a ball with a 3 come balls with 2 and 1, for a 2 only balls with 1, for a 1 nothing', 'A bag on a bench that grows from 6 balls to 158, and Professor Abel, who sits beside it and reads, at last on the floor',
+                'Three pairs of lists: (2, 1, 3) and (1, 5, 5), (1, 5, 5) and (1, 4, 14), (1, 4, 14) and (1, 4, 13)', 'Three rows of small boxes: the numbers of 3s, 2s and 1s after each of 23 moves',
+                'Rows of balls: one 2, and then no, one, two, five, twelve or twenty 1s', 'The words b, ab, aab, aaab and so on, each farther to the left on a shelf',
+                'Five steps: the heap grows, no prices help, three counts, 3s then 2s then 1s, it will be empty']),
+    'vi': dict(
+        out='lấy ra', into='bỏ vào, bao nhiêu cũng được', none='không bỏ gì vào', start='lúc đầu', move='sau nước', threes='số quả 3', twos='số quả 2', ones='số quả 1', moves='số nước đi',
+        last3='lấy quả 3 cuối cùng', last2='lấy quả 2 cuối cùng', ends='rỗng', front='đầu từ điển', back='cuối từ điển',
+        road=[('Đống bóng lớn lên', 'đừng đếm số quả'), ('Không có bảng giá', 'cộng lại là thua'), ('Ba số lượng', 'chỗ đầu quyết định'),
+              ('Hết 3, đến 2, đến 1', 'đều có lần giảm cuối'), ('Túi sẽ rỗng', 'nhưng bao giờ?')],
+        titles=['Thay cho quả số 3 là các quả số 2 và số 1, thay cho quả số 2 chỉ có các quả số 1, thay cho quả số 1 không có gì',
+                'Chiếc túi trên ghế lớn từ 6 quả đến 158 quả, và giáo sư Abel ngồi đọc sách bên cạnh, cuối cùng thì ngồi dưới sàn', 'Ba cặp bộ số: (2, 1, 3) và (1, 5, 5), (1, 5, 5) và (1, 4, 14), (1, 4, 14) và (1, 4, 13)',
+                'Ba hàng ô vuông nhỏ: số quả 3, số quả 2 và số quả 1 sau từng nước trong 23 nước đi',
+                'Các hàng bóng: một quả số 2, rồi không, một, hai, năm, mười hai hay hai mươi quả số 1', 'Các từ b, ab, aab, aaab, ..., từ sau đứng xa về bên trái hơn trên kệ',
+                'Năm bước: đống bóng lớn lên, không có bảng giá, ba số lượng, hết 3 đến 2 đến 1, túi sẽ rỗng']),
+}
 
 
-def sitting(x, y, s=1.0):
-    """The sweeper on the bench, with her hands on her knees."""
-    g = f'<path d="M-2 -4 V34 M20 -4 V34" stroke="#5c6a4b" stroke-width="13"/><path d="M-10 40 H8 M14 40 H32" stroke="#8a8f8a" stroke-width="9" stroke-linecap="round"/><path d="M-24 0 C-32 -34 -26 -62 -16 -76 H18 C26 -62 28 -30 34 -4 V8 H-24 Z" fill="#6f7f5a" stroke="{INK}" stroke-width="1.6"/><path d="M-2 -70 H17 L31 4 H-4 Z" fill="#f3ecd9"/>'
-    g += f'<path d="M4 -62 L20 -10" stroke="{PAPER}" stroke-width="13" stroke-linecap="round"/><path d="M4 -62 L20 -10" stroke="#6f7f5a" stroke-width="10" stroke-linecap="round"/><circle cx="21" cy="-7" r="5.4" fill="{SKIN}"/>'
-    g += f'<circle cx="2" cy="-94" r="18" fill="{SKIN}" stroke="{INK}" stroke-width="1.2"/><path d="M-17 -90 C-22 -118 16 -124 21 -100 C8 -106 -6 -106 -17 -90 Z" fill="#b9b3a8"/><circle cx="-8" cy="-116" r="8" fill="#b9b3a8"/><circle cx="7" cy="-92" r="1.9" fill="{INK}"/><circle cx="15" cy="-92" r="1.9" fill="{INK}"/><path d="M7 -82 q4 -3 8 0" fill="none" stroke="{INK}" stroke-width="1.5"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+def ball(s, x, y, n, scale=1.0):
+    colour, r = LOOK[n]
+    s.dot(x, y, colour, r * scale, n if r * scale >= 11 else None)
 
 
-def peas(pts): return ''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.6" fill="{PEA}" stroke="{INK}" stroke-width="1"/>' for x, y in pts)
+def reader(s, x, y, floor=None):
+    """Professor Abel sits at (x, y) with a book. His feet are on the floor, or his legs lie on it when he sits there."""
+    k, legs, coat = .8, '#3b3a36', '#6b5b8c'
+    s.add(person(('abel', dict(h=118, legs='none')), x, y + 16.5 * k - 3, k, arm=-38))
+    knee = x + 24
+    d = f'M{x-4} {y-5}L{knee} {y-5}V{floor-3}h7' if floor else f'M{x-4} {y-4}L{x+52} {y-4}v-7'
+    s.path(d, stroke=legs, width=6.5)
+    s.path(f'M{x-8} {y-6}h{18 if floor else 16}', stroke=coat, width=10)
+    bx, by = x + 32, y - 37    # the open book
+    s.poly([(bx, by + 7), (bx - 11, by + 2), (bx - 11, by - 14), (bx, by - 9)], '#fff', INK, 1.4)
+    s.poly([(bx, by + 7), (bx + 11, by + 2), (bx + 11, by - 14), (bx, by - 9)], '#fff', INK, 1.4)
+    s.add(f'<circle cx="{bx-7}" cy="{by+4}" r="3.7" fill="#f0cba8"/>')
 
 
-def open_bag(x, y, s, inside):
-    """The bag cut open: one sees what lies in it."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 -92 V-62" stroke="{INK}" stroke-width="4"/><path d="M-26 -60 C-54 -20 -42 34 -9 46 H9 C42 34 54 -20 26 -60 Z" fill="#f0dcc0" stroke="#a0693a" stroke-width="7"/>{inside}<path d="M-30 -60 C-14 -50 14 -50 30 -60 C14 -71 -14 -71 -30 -60 Z" fill="#5a3a22" stroke="{INK}" stroke-width="2"/><path d="M-8 47 H8" stroke="{INK}" stroke-width="5"/></g>'
+def rules(t, num):
+    s = Sheet(700, 300)
+    s.text(90, 26, t['out'], bold=True)
+    s.text(440, 26, t['into'], bold=True)
+    for y in (48, 146, 222):
+        s.line(20, y - 6, 680, y - 6, PALE, 1.5)
+    for y, n in ((90, 3), (182, 2), (258, 1)):
+        ball(s, 90, y, n, 1.15)
+        s.arrow(130, y, 196, y, INK, 2.5)
+    for k in range(9):
+        ball(s, 232 + k * 42, 74, 2)
+    for k in range(12):
+        ball(s, 229 + k * 31, 112, 1)
+    for k in range(12):
+        ball(s, 229 + k * 31, 182, 1)
+    for y in (78, 112, 182):
+        s.text(618, y + 3, '. . .', at='start', bold=True, size=20)
+    s.text(229, 264, t['none'], at='start')
+    return s
 
 
-def flaps(x, y, nums, mark, s=1.0):
-    """Three numbers side by side on flaps, as on an old clock. The one with the index mark is gold."""
-    g = ''
-    for i, v in enumerate(nums):
-        w = 62 if i < 2 else 112; a = x+(0, 72, 144)[i]
-        g += f'<rect x="{a}" y="{y}" width="{w}" height="50" rx="7" fill="{"#f4cf63" if i == mark else "#33403c"}" stroke="{INK}" stroke-width="2.4"/><path d="M{a} {y+25} H{a+w}" stroke="{"#b98a12" if i == mark else "#1f2825"}" stroke-width="1.6"/>'+text(a+w/2, y+36, v, 31, INK if i == mark else '#fff')
-    return g
+def bench(t, num):
+    s = Sheet(700, 480)
+    for n, b in enumerate(BALLS):
+        x0, y0 = 22 + n % 3 * 226, 186 + n // 3 * 232
+        s.rect(x0, y0, 204, 9, '#9a6434', r=2)
+        for x in (x0 + 14, x0 + 184):
+            s.rect(x, y0 + 9, 7, 28, '#9a6434')
+        w = 200 * (b / BALLS[-1]) ** .5
+        h = w * .62
+        cx = x0 + 2 + w / 2
+        s.add(f'<ellipse cx="{cx:.1f}" cy="{y0-h/2:.1f}" rx="{w/2:.1f}" ry="{h/2:.1f}" fill="#c9ad7d" stroke="#8a6230" stroke-width="2"/>')
+        s.poly([(cx - 9, y0 - h - 13), (cx + 9, y0 - h - 13), (cx + 4, y0 - h + 2), (cx - 4, y0 - h + 2)], '#c9ad7d', '#8a6230', 2)
+        s.text(cx, y0 - h / 2 - (24 if n == 5 else -6), b, bold=True, size=17)
+        if n < 5:
+            reader(s, x0 + w + (202 - w) / 2 - 12, y0, y0 + 38)
+        else:
+            reader(s, x0 + 78, y0 + 38)
+        s.line(x0 - 6, y0 + 38, x0 + 210, y0 + 38, GREY, 1.5)
+        s.text(x0 + 102, y0 - 158, t['start'] if n == 0 else f"{t['move']} {n}", size=15)
+    return s
 
 
-if __name__ == '__main__':
-    E = evening()
-    # ---- 1: the bag at nine
-    b = ['<rect width="800" height="470" fill="#e9dcc4"/><path d="M0 366 H800 V470 H0 Z" fill="#9a7450"/>', *(line(0, y, 800, y, '#7d5c3e', 1.8) for y in (398, 434)), gutter(20, 40, 250, 66), gutter(560, 60, 790, 34)]
-    b += [ball(90, 36, 11, '#4f7f9b'), ball(180, 50, 7, '#d9a41c'), ball(640, 40, 10, '#8c5a78')]
-    b += [line(318, 40, 318, 60, INK, 5), line(180, 40, 470, 40, '#8a6a48', 11), open_bag(318, 152, 1.62, ball(-14, -26, 13, NUT)+ball(14, -22, 13, NUT)+peas([(-24+8*i+4*(j % 2), -4+8*j) for j in range(5) for i in range(7 if j < 4 else 5) if abs(-24+8*i+4*(j % 2)) < 32-4*max(0, j-2)]))]
-    b += [peas([(318, 246), (318, 290), (318, 340)]), ball(258, 424, 25, APPLE), text(258, 432, 3, 24, '#fff'), ball(368, 412, 15, NUT), text(368, 418, 2, 18, '#fff')]
-    b += [f'<path d="M448 440 L470 90 M500 440 L486 90 M451 390 H497 M454 340 H495 M457 290 H493 M460 240 H491 M463 190 H489" stroke="{DARK}" stroke-width="6" stroke-linecap="round"/>', person('oliver', 476, 246, 1.24, -1, 60)]
-    for x, w, c, lab, n in ((566, 62, APPLE, 3, 4), (642, 62, NUT, 2, 7), (718, 76, PEA, 1, 0)):
-        top = ''.join(ball(x-w*.34+(w*.68)*i/(n-1), 338-(6 if i % 2 else 0), 13 if lab == 3 else 8, c) for i in range(n)) if n else peas([(x-32+7.2*i, 338-(5 if i % 2 else 0)) for i in range(10)])
-        b += [top, f'<path d="M{x-w/2} 342 H{x+w/2} L{x+w/2-7} 412 H{x-w/2+7} Z" fill="{WOOD}" stroke="{DARK}" stroke-width="3"/>', text(x, 390, lab, 32, '#fff')]
-    b += [sweeper(84, 446, 1.2, 1), person('alice', 184, 450, 1.32, 1, 30), cat(560, 456, .85)]
-    save('4-bag.svg', 800, 470, b, 'An open leather bag hangs from a beam. Two balls as large as walnuts lie at the top, many peas below them, and peas fall out of the hole one after the other. On the floor lie a ball as large as an apple with a 3 and one as large as a walnut with a 2. Oliver stands on a ladder. Beside him are three baskets with the numbers 3, 2 and 1. The sweeper, Alice and Euclid look on')
+def lists(t, num):
+    s = Sheet(700, 240)
+    for n, (i, j) in enumerate(((0, 1), (1, 2), (2, 3))):
+        x0 = 30 + n * 228
+        k = place(RUN[i], RUN[j])
+        s.rect(x0 + k * 62 - 2, 42, 58, 150, ORANGE, opacity=.22, r=6)
+        for y, row in ((52, RUN[i]), (132, RUN[j])):
+            for c, v in enumerate(row):
+                colour = INK if c <= k else '#9a9a9a'
+                s.rect(x0 + c * 62 + 4, y, 46, 50, '#fff', colour, 1.6, 5)
+                s.text(x0 + c * 62 + 27, y + 32, v, colour, size=19, bold=c == k)
+        for c, w in enumerate((3, 2, 1)):
+            s.text(x0 + c * 62 + 27, 30, t[('threes', 'twos', 'ones')[3 - w]].replace('số ', ''), size=15)
+        s.text(x0 + k * 62 + 27, 122, '>', bold=True, size=20)
+        for c in range(k):
+            s.text(x0 + c * 62 + 27, 122, '=', size=20)
+        s.text(x0 + 89, 222, f"{RUN[j]} < {RUN[i]}", size=15)
+    return s
 
-    # ---- 2: the three numbers, line by line
-    rows = [(1, 0, 0), *(x for *_, x in E)]; cut = rows.index((0, 1, LOADS[1]))
-    show = [rows[0], rows[1], rows[2], rows[3], rows[4], None, rows[cut-1], rows[cut], rows[cut+1]]
-    b = [f'<rect width="560" height="604" fill="{PAPER}"/>', ball(171, 34, 20, APPLE), ball(243, 34, 13, NUT), peas([(330, 38)])]
-    y, old = 64, None
-    for r in show:
-        if r is None: b += [*(f'<circle cx="280" cy="{y+8+13*i}" r="3" fill="{INK}"/>' for i in range(3))]; y += 48; old = None; continue
-        b += [flaps(140, y, r, -1 if old is None else next(i for i in range(3) if r[i] != old[i]))]; y += 59; old = r
-    save('4-lines.svg', 560, 604, b, 'Three numbers side by side for the apples, the walnuts and the peas, one line for each second: 1, 0, 0, then 0, 3, 0, then 0, 2, 900, then 0, 2, 899, then 0, 2, 898, and later 0, 2, 0, then 0, 1, 2100, then 0, 1, 2099. The first number that changes is gold in each line')
 
-    # ---- 3: the columns of the evening
-    b = ['<rect width="780" height="500" fill="#f7f0df"/>', line(60, 440, 740, 440, INK, 3)]
-    X, U = {3: 130, 2: 300, 1: 470, 0: 640}, 370/LOADS[2]
-    tops = {3: 0, 2: LOADS[0], 1: LOADS[1], 0: LOADS[2]}
-    for w, x in X.items():
-        b += [ball(x+(i-(w-1)/2)*30, 470, 12, NUT) for i in range(w)]
-        if tops[w]: b += [f'<rect x="{x-22}" y="{440-U*tops[w]:.1f}" width="44" height="{U*tops[w]:.1f}" fill="#cfe0c4" stroke="{PEA}" stroke-width="2.6"/>', f'<path d="M{x} {440-U*tops[w]+8:.1f} V432 M{x-8} 421 L{x} 433 L{x+8} 421" fill="none" stroke="{BLUE}" stroke-width="4" stroke-linecap="round"/>', text(x-(18 if w == 1 else 6), 440-U*tops[w]-12, tops[w], 25, INK)]
-        else: b += [f'<circle cx="{x}" cy="440" r="7" fill="{BLUE}"/>']
-        if w: q = 440-U*tops[w-1]; b += [f'<path d="M{x+(0 if w == 3 else 6)} 430 C{x+50} {min(q, 400)-20:.1f} {x+90} {q-6:.1f} {x+138} {q+2:.1f}" fill="none" stroke="{RED}" stroke-width="3.4" stroke-dasharray="9 6"/>', f'<path d="M{x+128} {q-7:.1f} L{x+142} {q+3:.1f} L{x+126} {q+9:.1f}" fill="none" stroke="{RED}" stroke-width="3.4"/>']
-    for w, h in ((3, '9:00'), (2, '9:15'), (1, '9:50'), (0, '0:20')): b += [text(X[w]+(58 if w else 66), 432, h, 21, '#6b5a45')]
-    save('4-stairs.svg', 780, 500, b, 'Four columns for three, two, one and no walnuts. The peas go down in each column, and then a dashed line jumps to the next column on the right side: to 900, to 2100 and to 9000. The changes are at 9:00, 9:15 and 9:50, and the last column ends at 0:20')
+def lanes(t, num):
+    s, u = Sheet(700, 330), 25
+    x0, base = 88, (78, 168, 290)
+    for lane, (y, n, word) in enumerate(zip(base, (3, 2, 1), ('threes', 'twos', 'ones'), strict=True)):
+        s.line(x0 - 4, y, x0 + 24 * u, y, GREY, 1.5)
+        s.text(x0 - 12, y - 4, t[word], at='end', bold=True, size=15)
+        for i, bag in enumerate(SMALL_RUN):
+            for k in range(bag[lane]):
+                s.rect(x0 + i * u + 3, y - 15 * (k + 1), 18, 13, LOOK[n][0], r=2)
+    for i in (0, 5, 10, 15, 20, 23):
+        s.text(x0 + i * u + 12, 308, i, size=14)
+    s.text(x0 + 12 * u, 326, t['moves'], size=15)
+    for lane, word in ((0, 'last3'), (1, 'last2')):
+        i = max(k for k in range(1, 24) if SMALL_RUN[k][lane] < SMALL_RUN[k - 1][lane])
+        x = x0 + i * u + 1
+        s.line(x, 22, x, 290, INK, 1.8, '5 5')
+        s.text(x + (6 if lane == 0 else -6), 32, t[word], at='start' if lane == 0 else 'end', size=15)
+    return s
 
-    # ---- 4: ten o'clock
-    b = ['<rect width="800" height="440" fill="#e2d2b6"/><path d="M0 336 H800 V440 H0 Z" fill="#9a7450"/>', *(line(0, y, 800, y, '#7d5c3e', 1.8) for y in (368, 404)), gutter(300, 40, 560, 74), ball(420, 48, 9, '#4f7f9b')]
-    b += [f'<rect x="28" y="106" width="104" height="230" fill="#7c5a3a" stroke="{INK}" stroke-width="2.4"/><rect x="37" y="116" width="86" height="220" fill="#22304d"/><circle cx="62" cy="152" r="3" fill="#fff"/><circle cx="102" cy="138" r="2" fill="#fff"/><path d="M37 272 C64 264 90 280 123 272 V336 H37 Z" fill="#3f5a7a"/>']
-    b += [f'<circle cx="214" cy="112" r="40" fill="#fffaf0" stroke="{DARK}" stroke-width="6"/><path d="M214 112 V80 M214 112 L195 101" stroke="{INK}" stroke-width="5" stroke-linecap="round"/>', *(f'<path d="M214 78 V84" transform="rotate({30*i} 214 112)" stroke="{INK}" stroke-width="2.4"/>' for i in range(12))]
-    b += [f'<path d="M150 350 H312 M164 352 V396 M298 352 V396" stroke="{DARK}" stroke-width="9" stroke-linecap="round"/>', sitting(262, 352, 1.22), shoes(168, 344)]
-    b += [bag(640, 178, 1.9), peas([(640, 262), (640, 304), (640, 346)]), peas([(572+150*(.7548777*i % 1), 372+54*(.5698403*i % 1)) for i in range(34)]), peas([(410+84*(.7548777*i % 1), 396+34*(.5698403*i % 1)) for i in range(12)])]
-    b += [f'<path d="M518 232 L440 404" stroke="{DARK}" stroke-width="6" stroke-linecap="round"/><path d="M446 386 L418 398 L432 420 L464 408 Z" fill="{GOLD}" stroke="{DARK}" stroke-width="2"/>', person('oliver', 520, 420, 1.35, -1, 20), person('alice', 372, 424, 1.35, -1, 10)]
-    save('4-broom.svg', 800, 440, b, 'Ten o clock. The sweeper sits on a bench beside her shoes. Alice stands in front of her. Oliver sweeps with a broom that is taller than he is. From the fat leather bag one pea falls after the other, and the floor is full of peas')
 
-    # ---- the still picture of the play
-    b = [f'<rect x="4" y="4" width="410" height="304" rx="8" fill="#f7f0df" stroke="{DARK}" stroke-width="3"/>', open_bag(108, 160, 1.7, ball(-14, 6, 13, NUT)+ball(14, 8, 13, NUT)+ball(0, -18, 13, NUT)+peas([(-16+8*i, 28) for i in range(5)]))]
-    b += [ball(250, 62, 22, APPLE), ball(250, 148, 15, NUT), ball(250, 230, 8, PEA)]
-    for i, v in enumerate((0, 3, 5)): b += [f'<rect x="296" y="{34+84*i}" width="100" height="56" rx="7" fill="{"#f4cf63" if i == 0 else "#33403c"}" stroke="{INK}" stroke-width="2.4"/>', text(346, 74+84*i, v, 34, INK if i == 0 else '#fff')]
-    save('play-still.svg', 418, 312, b, 'The open bag with three walnuts and five peas, and beside it the three numbers 0, 3 and 5')
+def runs(t, num):
+    s = Sheet(700, 310)
+    for row, m in enumerate((0, 1, 2, 5, 12, 20)):
+        y = 30 + row * 42
+        ball(s, 36, y, 2)
+        for k in range(m):
+            ball(s, 72 + k * 26, y, 1)
+        x = 72 + m * 26 - (10 if m else 14)
+        s.line(x, y - 13, x, y + 13, INK, 3)
+        s.text(x + 10, y + 5, t['ends'], at='start', size=15)
+    for k in range(3):
+        s.dot(36, 276 + k * 12, GREY, 2.5)
+    return s
+
+
+def shelf(t, num):
+    s = Sheet(700, 190)
+    s.rect(30, 120, 640, 10, '#9a6434', r=2)
+    xs, right = [], 664
+    for w, gap in zip(WORDS, (44, 34, 26, 20, 15, 10), strict=True):
+        xs.append(right - 14 - 5.2 * len(w))
+        right -= 28 + 10.4 * len(w) + gap
+    for n, (x, w) in enumerate(zip(xs, WORDS, strict=True)):
+        half = 14 + 5.2 * len(w)
+        s.rect(x - half, 66, 2 * half, 54, SAND, INK, 1.6, 4)
+        s.text(x, 99, w, bold=True, size=18)
+        if n:
+            s.path(f'M{xs[n-1]} 62Q{(x + xs[n-1]) / 2} 22 {x + 9} 52', stroke=BLUE, width=2.4)
+            s.arrow(x + 15, 47, x + 4, 60, BLUE, 2.4, head=9)
+    s.text(right - 20, 99, '. . .', bold=True, size=18)
+    s.text(30, 160, t['front'], at='start', size=15)
+    s.text(670, 160, t['back'], at='end', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, f in enumerate([rules, bench, lists, lanes, runs, shelf, road]):
+        f(t, num).save(f'{n + 1:02}', lang, t['titles'][n])
+
+
+assert SMALL_RUN[-1] == (0, 0, 0)
+both(draw, TEXT)
