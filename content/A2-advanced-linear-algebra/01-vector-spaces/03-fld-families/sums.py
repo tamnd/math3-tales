@@ -1,50 +1,53 @@
-"""The numbers of A2 1.3: recipes, crossings, the river, the secret recipe and the puzzles."""
+"""The numbers of the tale "An Endless Shelf and a Small Basket": baskets of jars, two bills for one thing, tails of lists."""
+from fractions import Fraction
 from itertools import product
-from math import factorial, pi, sin
+
+ORDER = (3, -1, 0, 0, 2)          # 3 - x + 2x⁴ as the list of its amounts
+STAIRS = [(1,) * (k + 1) for k in range(6)]   # 1, 1 + x, 1 + x + x², ...
 
 
-def value(p, x):
-    return sum(c*x**k for k, c in enumerate(p))
+def pack(amounts, jars):
+    """The sum of the jars, each with its amount. A jar is a list that goes on with zeros."""
+    size = max(len(j) for j in jars)
+    return tuple(sum(a * (j[k] if k < len(j) else 0) for a, j in zip(amounts, jars, strict=True)) for k in range(size))
 
 
-def crossings(p, a=-10.0, b=10.0, n=40001):
-    h = (b-a)/n
-    return sum(value(p, a+h*(i+.37))*value(p, a+h*(i+1.37)) < 0 for i in range(n-1))
+def single(k, size):
+    return tuple(int(i == k) for i in range(size))
 
 
-# The recipe 3, -1, 0, 0, 2 and its line.
-assert [value([3, -1, 0, 0, 2], x) for x in (-1, 0, 1)] == [6, 3, 4]
+def rank(rows):
+    rows, r = [[Fraction(a) for a in row] for row in rows], 0
+    for c in range(len(rows[0])):
+        p = next((i for i in range(r, len(rows)) if rows[i][c]), None)
+        if p is None:
+            continue
+        rows[r], rows[p] = rows[p], rows[r]
+        for i in range(len(rows)):
+            if i != r and rows[i][c]:
+                q = rows[i][c] / rows[r][c]
+                rows[i] = [a - q * b for a, b in zip(rows[i], rows[r], strict=True)]
+        r += 1
+    return r
 
-# One of each up to 3,012: quiet in the middle, high at one and minus one and beyond.
-one = lambda x: (x**3013-1)/(x-1)  # noqa: E731
-assert abs(one(.5)-2) < 1e-9 and .5 < one(-.9) < .6 and one(1.01) > 1e14 and one(-1.01) > 1e12 and 3012 % 2 == 0
-assert 3012*.65 < 2000 and 5*3012/3600 < 5  # two kilometres there; a jar in five seconds is a morning and a bit
 
-# No recipe crosses the middle line more often than its last jar says: all with small numbers.
-for n in (1, 2, 3):
-    assert max(crossings(p, -4, 4, 401) for p in product(range(-2, 3), repeat=n+1) if p[-1]) == n
-for p, k in (([-1, 1], 1), ([-2, 0, 1], 2), ([1, -3, 0, 1], 3), ([4, 0, -5, 0, 1], 4)): assert crossings(p) == k
-assert 212-1 == 211  # the jars 1 to x^211 are two hundred and twelve
-
-# The river: the card with nine jars, the last one x^17, is right to about a hundredth up to the second crossing.
-card = [0 if k % 2 == 0 else (-1)**(k//2)/factorial(k) for k in range(18)]
-assert sum(c != 0 for c in card) == 9 and card[3] == -1/6 and card[5] == 1/120
-assert max(abs(value(card, 2*pi*i/500)-sin(2*pi*i/500)) for i in range(501)) < .013 and value(card, 11) > 50
-
-# Two questions for a secret recipe.
-assert value([2, 0, 5, 1], 1) == 8 and value([2, 0, 5, 1], 10) == 1502
-for p in product(range(4), repeat=4):
-    s = value(p, 1); b = 10 if s < 10 else 100; v = value(p, b)
-    assert s < b and [v//b**k % b for k in range(4)] == list(p)
-
-# Puzzle 1: the mixed jars 1, 1+x, 1+x+x^2, ...
-mixed = [[1]*(k+1)+[0]*(4-k) for k in range(5)]
-combine = lambda c: [sum(a*m[k] for a, m in zip(c, mixed, strict=True)) for k in range(5)]  # noqa: E731
-assert combine([0, -1, 1, 0, 0]) == [0, 0, 1, 0, 0] and combine([4, -1, 0, -2, 2]) == [3, -1, 0, 0, 2]
-
-# The play: each order that can be filled needs at most six spoons of a jar; the fourth one crosses four times and has jars up to x^3.
-for p, jars in (([2, -1], 4), ([-2, 0, 1], 4), ([1, -3, 0, 1], 4), ([4, 0, -5, 0, 1], 5)): assert len(p) <= jars and max(map(abs, p)) <= 6
-assert [crossings(p, -2.5, 2.5, 5001) for p in ([2, -1], [-2, 0, 1], [1, -3, 0, 1], [4, 0, -5, 0, 1])] == [1, 2, 3, 4]
-
-# One without end that has a sum: 1 + 1/2 + 1/4 + ... comes near to 2.
-assert abs(sum(.5**k for k in range(60))-2) < 1e-12
+if __name__ == '__main__':
+    assert pack(ORDER, [single(k, 5) for k in range(5)]) == ORDER
+    assert pack((1,) * 23, [single(k, 30) for k in range(23)]) == (1,) * 23 + (0,) * 7
+    assert pack((0, 1), [(1,), (1, 1)]) == pack((1, 1), [(1,), (0, 1)]) == (1, 1)     # two bills for 1 + x
+    for k in range(1, 6):
+        assert pack((-1, 1), [STAIRS[k - 1], STAIRS[k]]) == single(k, k + 1)          # x^k is one jar less the one before
+    assert rank([s + (0,) * (6 - len(s)) for s in STAIRS]) == 6
+    assert rank([(1, 0), (0, 1), (1, 1)]) == 2
+    # with the list 1, 1, 1, ... as one more jar all lists are constant from some place on, and 1, 2, 3, ... is not
+    for amounts in product(range(-2, 3), repeat=4):
+        tail = pack(amounts, [single(0, 9), single(1, 9), single(2, 9), (1,) * 9])[3:]
+        assert len(set(tail)) == 1
+    # the numbering of the baskets: step n takes the jars 1 to n and fractions with numerator and denominator at most n
+    steps = [{Fraction(p, q) for p in range(-n, n + 1) for q in range(1, n + 1)} for n in (1, 2)]
+    assert sorted(steps[0]) == [-1, 0, 1] and len(steps[1]) == 7 and len(list(product(steps[1], repeat=2))) == 49
+    assert pack((1, -1), [(1, 1, 1), (1, 1)]) == (0, 0, 1)                            # the two bills of x² with the last row
+    # the questions at the end
+    assert pack((1, 2, 4), [(1,), (1, 1), (1, 1, 1)]) == (7, 6, 4)
+    assert pack((1, 1, -1), [(1, -1), (0, 1, -1), (1, 0, -1)]) == (0, 0, 0)
+    print('ok')

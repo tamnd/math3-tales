@@ -1,142 +1,156 @@
-"""The pictures of A2 1.6. A brass plate has two rows and three columns."""
-from math import cos, radians, sin
+"""The seven pictures of A2 1.6: the shelf with the machines, a sum of two, two free answers, six small ones, the desk, endless answers, the road."""
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import PAIR, UNITS, S, T, add, answer, at, read, run
 
-from kit import GREEN, INK, PAPER, RED, SKIN, WOOD, line, person, save, text
-
-NIGHT = '#24262e'
-GLOW = '#f6dd9a'
-CREAM = '#f3ead6'
-
-
-def dark(w, h, lights, ident='g'):
-    """A room without windows: night everywhere, and a circle of light (x, y, radius) for each lamp."""
-    g = ''.join(f'<radialGradient id="{ident}{i}" gradientUnits="userSpaceOnUse" cx="{x}" cy="{y}" r="{r}"><stop offset="0" stop-color="{GLOW}"/><stop offset=".55" stop-color="#b9a06a"/><stop offset=".82" stop-color="#5a5348"/><stop offset="1" stop-color="{NIGHT}"/></radialGradient>' for i, (x, y, r) in enumerate(lights))
-    b = f'<defs>{g}</defs><rect width="{w}" height="{h}" fill="{NIGHT}"/>'
-    return b + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="url(#{ident}{i})"/>' for i, (x, y, r) in enumerate(lights))
-
-
-def lamp(x, y, s=1.0, lit=True):
-    """The one lamp, standing on its base or held at its ring; (x, y) is the middle of the base."""
-    glass = GLOW if lit else '#6b7280'
-    g = f'<path d="M-12 0 H12 L9 -9 H-9 Z M-8 -36 H8 L5 -45 H-5 Z" fill="#6b4a2a" stroke="{INK}" stroke-width="1.2"/><rect x="-9" y="-36" width="18" height="27" rx="4" fill="{glass}" stroke="{INK}" stroke-width="1.4"/>'
-    if lit: g += '<path d="M0 -12 C-7 -18 -2 -23 0 -31 C3 -23 7 -18 0 -12 Z" fill="#e8762c"/>'
-    g += f'<path d="M-6 -45 C-9 -62 9 -62 6 -45" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def forsolk(x, y, s=1.0, look=1, arm=None):
-    """The storekeeper: broad, a felt hat and two scarves. He stands still."""
-    a = radians(-62 if arm is None else arm); ax, ay = 10+44*cos(a), -74-44*sin(a)
-    g = '<path d="M-12 -18 V-3 H-5 M12 -18 V-3 H19" fill="none" stroke="#3b3a36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += '<path d="M-20 -82 H20 L29 -20 H-29 Z" fill="#7d6a4c" stroke="#7d6a4c" stroke-width="10" stroke-linejoin="round"/><path d="M6 -78 L9 -18" stroke="#fff" stroke-width="1.3" opacity=".5"/>'
-    g += f'<path d="M10 -74 L{ax:.1f} {ay:.1f}" stroke="{PAPER}" stroke-width="15" stroke-linecap="round"/><path d="M10 -74 L{ax:.1f} {ay:.1f}" stroke="#7d6a4c" stroke-width="12" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.6" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="-106" r="17" fill="{SKIN}"/><path d="M7 -101 q7 -4 13 1 q-7 4 -13 -1" fill="#8d8a86"/><circle cx="5" cy="-108" r="1.8" fill="{INK}"/><circle cx="12" cy="-108" r="1.8" fill="{INK}"/><path d="M-17 -103 C-21 -112 -17 -119 -9 -119 L-9 -104 Z" fill="#8d8a86"/>'
-    g += f'<path d="M-19 -90 C-8 -82 10 -82 19 -90" fill="none" stroke="{RED}" stroke-width="10" stroke-linecap="round"/><path d="M-20 -81 C-8 -73 10 -73 21 -81" fill="none" stroke="{GREEN}" stroke-width="9" stroke-linecap="round"/><path d="M-11 -78 L-15 -52" stroke="{GREEN}" stroke-width="8"/><path d="M-3 -84 L-4 -58" stroke="{RED}" stroke-width="8"/>'
-    g += f'<path d="M-29 -115 C-14 -120 14 -120 29 -114" fill="none" stroke="#4a4036" stroke-width="6" stroke-linecap="round"/><path d="M-17 -117 C-18 -139 -6 -136 0 -133 C8 -138 18 -136 16 -117 Z" fill="#5a4e42" stroke="{INK}" stroke-width="1.2"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+FORSOLK = ('boris', dict(coat='#5d6b52', hair='#4a4038'))
+TEXT = {
+    'en': dict(
+        crate='one machine from outside', voice='singer', horn='trumpet', speaker='loudspeaker {}', list1='put 1 for x', mix='a mixture of E₀ to E₃', zeros='from here on only 0', chosen='chosen', follows='follows',
+        road=[('One crate', 'two machines, one sum'), ('Eight rules', 'the answers keep them'), ('Free on a basis', '2 and 5, but not 6'),
+              ('Six small ones', 'one hole, one drawer'), ('The number', '2 · 3, and not 2 + 3'), ('Without end', 'the small ones are too few')],
+        titles=['A shelf with five small machines, each with a funnel with two holes and three drawers. The sixth stands on the floor, the professor stands behind it, Oliver points at it and Forsolk sits beside a door with a chalked 5',
+                'The pair (1, 2) goes into S and into T. S gives 1, 4, 6, T gives 2, 1, -1, and together they give 3, 5, 5',
+                'The points of the plane from (0, 0) to (4, 3), each with its answer 2x + 5y. The 2 at (1, 0) and the 5 at (0, 1) are marked, at (1, 1) there is a 7',
+                'Six machines, each with an orange line from one of its two holes to one of its three drawers, and beside each its plate with a single 1 and otherwise 0',
+                'Two microphones with lines down and three loudspeakers with lines across. On the six crossings are knobs with 1 and 0, 2 and 1, 0 and 3',
+                'Two rows of answers to 1, x, x² and so on. Above 1 everywhere, below 3, -1, 2, 5 and then only 0', 'Six steps: one crate, eight rules, free on a basis, six small ones, the number, without end']),
+    'vi': dict(
+        crate='nhìn từ ngoài là một cỗ máy', voice='ca sĩ', horn='trumpet', speaker='loa {}', list1='thay x bằng 1', mix='pha từ E₀ đến E₃', zeros='từ đây trở đi toàn số 0', chosen='tự chọn', follows='suy ra',
+        road=[('Một cái thùng', 'hai máy, một tổng'), ('Tám điều luật', 'câu trả lời tuân theo'), ('Tự do trên cơ sở', '2 và 5, không thêm 6'),
+              ('Sáu máy nhỏ', 'một miệng, một ngăn'), ('Số chiều', '2 · 3, không phải 2 + 3'), ('Không có tận cùng', 'máy nhỏ không đủ')],
+        titles=['Kệ có năm máy nhỏ, mỗi máy có phễu hai miệng và ba ngăn kéo. Máy thứ sáu đứng dưới sàn, giáo sư đứng sau máy, Oliver chỉ tay vào máy, ông Forsolk ngồi cạnh cánh cửa có số 5 viết phấn',
+                'Cặp (1, 2) đi vào S và vào T. S cho 1, 4, 6, T cho 2, 1, -1, cộng lại được 3, 5, 5',
+                'Các điểm của mặt phẳng từ (0, 0) đến (4, 3), mỗi điểm có câu trả lời 2x + 5y. Số 2 ở (1, 0) và số 5 ở (0, 1) được đánh dấu, ở (1, 1) là số 7',
+                'Sáu cỗ máy, mỗi máy có một đường màu cam nối một trong hai miệng với một trong ba ngăn kéo, bên cạnh là tấm biển có một số 1, còn lại là 0',
+                'Hai micro với các đường dọc và ba loa với các đường ngang. Ở sáu chỗ giao nhau là các núm 1 và 0, 2 và 1, 0 và 3',
+                'Hai hàng câu trả lời cho 1, x, x² và cứ thế. Hàng trên toàn số 1, hàng dưới là 3, -1, 2, 5 rồi toàn số 0', 'Sáu bước: một cái thùng, tám điều luật, tự do trên cơ sở, sáu máy nhỏ, số chiều, không có tận cùng']),
+}
 
 
-def dial(x, y, r, a=0.0, dim=False):
-    """A dial of Number Eight; its hand stands at the angle a, measured from the top."""
-    face, rim, ink = ('#4a4844', '#4f463a', '#6a675f') if dim else (CREAM, '#8a6a2a', INK)
-    t = radians(a-90)
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="{face}" stroke="{rim}" stroke-width="{r*.13:.1f}"/>'
-    g += ''.join(line(x+r*.7*cos(radians(k)), y+r*.7*sin(radians(k)), x+r*.82*cos(radians(k)), y+r*.82*sin(radians(k)), ink, 1.3) for k in range(0, 360, 30))
-    return g + line(x-r*.18*cos(t), y-r*.18*sin(t), x+r*.62*cos(t), y+r*.62*sin(t), ink if dim else '#9a6b10', r*.08) + f'<circle cx="{x}" cy="{y}" r="{r*.09:.1f}" fill="{ink}"/>'
+def machine(s, x, y, w=76, h=62, colour=SAND):
+    """A machine whose foot is at y: a funnel with two holes, three drawers."""
+    s.poly([(x - w * .42, y - h - 20), (x + w * .42, y - h - 20), (x + w * .2, y - h), (x - w * .2, y - h)], '#b9b3a6', INK, 1.5)
+    for k in (-1, 1):
+        s.ring(x + k * w * .17, y - h - 20, w * .12, 4, INK, 1.5, '')
+    s.rect(x - w / 2, y - h, w, h, colour, INK, 1.8, 6)
+    for k in range(3):
+        s.rect(x - w * .43 + k * w * .29, y - 24, w * .26, 18, '#fff', INK, 1.2, 2)
 
 
-METAL = '#d9b45a'
+def shelf(t, num):
+    s = Sheet(700, 330)
+    s.rect(0, 0, 700, 330, '#2f3040')
+    s.path('M300 12L40 296H600Z', fill='#fdf6de', opacity=.9)
+    s.rect(0, 296, 700, 34, '#4a4438')
+    for k in range(5):
+        machine(s, 66 + 88 * k, 140)
+    s.rect(20, 140, 444, 10, '#8a6a45', INK, 1.5)
+    s.rect(590, 70, 92, 226, '#8a6a45', INK, 2, 3)
+    s.dot(602, 190, '#f2b632', 5)
+    s.text(636, 150, 5, '#fff', size=34)
+    s.add(person('abel', 88, 322, .92, 1, 20))
+    machine(s, 168, 316)
+    s.add(person('oliver', 276, 314, 1.0, -1, -30), person('alice', 356, 312, 1.0, -1), cat(430, 314, .8, INK, -1))
+    s.rect(500, 284, 60, 7, '#6b4a2c', INK, 1.5, 2)
+    for x in (506, 554):
+        s.line(x, 291, x, 312, '#6b4a2c', 5)
+    s.add(person(FORSOLK, 530, 306, .9, -1))
+    return s
 
 
-def num(v):
-    return f'−{-v}' if v < 0 else str(v)
+def crate(t, num):
+    s = Sheet(700, 330)
+    s.rect(196, 52, 330, 226, PALE, GREY, 2, 8, .45)
+    s.text(361, 310, t['crate'], bold=True)
+    pair = '({}, {})'.format(*PAIR)
+    s.text(70, 171, pair, BLUE, size=22, bold=True)
+    for name, plate, y in (('S', S, 108), ('T', T, 222)):
+        s.arrow(112, 165, 212, y, BLUE, 2.5)
+        s.rect(222, y - 40, 76, 80, SAND, INK, 1.8, 6)
+        s.text(260, y + 9, name, size=26, bold=True)
+        for k, a in enumerate(run(plate, PAIR)):
+            s.cell(332 + 44 * k, y - 18, 40, 36, num(a), BLUE, .15, bold=True)
+        s.line(298, y, 328, y, INK, 2)
+        s.arrow(466, y, 510, 165 + (-14 if y < 165 else 14), INK, 2.5)
+    s.text(511, 173, '+', size=26, bold=True)
+    s.arrow(528, 165, 546, 165, INK, 2.5)
+    for k, a in enumerate(run(add(S, T), PAIR)):
+        s.cell(554 + 46 * k, 145, 42, 40, num(a), ORANGE, .3, bold=True)
+    return s
 
 
-def plate(x, y, w, m, hot=(), rim=INK, faint=False):
-    """A brass plate with its upper left corner at (x, y); m has six numbers, and the places in hot are light."""
-    h, u, v = w*.62, w*.3, w*.27
-    g = f'<rect x="{x}" y="{y}" width="{w}" height="{h:.1f}" rx="{w*.05:.1f}" fill="{METAL}" stroke="{rim}" stroke-width="{max(1.5, w*.018):.1f}"/>'
-    for k, a in enumerate(m):
-        cx, cy = x+w/2+(k % 3-1)*u, y+h/2+(k//3-.5)*v
-        if k in hot: g += f'<rect x="{cx-u*.44:.1f}" y="{cy-v*.44:.1f}" width="{u*.88:.1f}" height="{v*.88:.1f}" rx="3" fill="#fffdf6"/>'
-        g += text(round(cx, 1), round(cy+w*.055, 1), num(a), round(w*.165), INK if a or not faint else '#9c7d35')
-    return g
+def wishes(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(90, 268, 68, (0, 4), (0, 3), names=('x', 'y'), numbers=False)
+    for x in range(5):
+        s.text(p(x, 0)[0], 306, x, GREY, size=14)
+        for y in range(4):
+            if x == 0:
+                s.text(60, p(0, y)[1] + 5, y, GREY, size=14)
+            free = (x, y) in ((1, 0), (0, 1))
+            hit = (x, y) == (1, 1)
+            s.dot(*p(x, y), ORANGE if free else INK if hit else BLUE, 17, answer((x, y)))
+    for y, colour, words in ((120, ORANGE, t['chosen']), (164, BLUE, t['follows'])):
+        s.dot(500, y, colour, 12)
+        s.text(522, y + 5, words, at='start')
+    s.text(488, 218, '2x + 5y', at='start', size=20, bold=True)
+    return s
 
 
-def lever(x, y, on=False, s=1.0):
-    """A lever on its base; (x, y) is the middle of the base."""
-    t = radians(-50 if on else -100); a, b = x+58*s*cos(t), y-8*s+58*s*sin(t)
-    return line(x, y-8*s, a, b, '#a7adb3', 7*s) + f'<circle cx="{a:.1f}" cy="{b:.1f}" r="{9*s:.1f}" fill="{RED if on else WOOD}" stroke="{INK}" stroke-width="1.5"/><rect x="{x-15*s:.1f}" y="{y-12*s:.1f}" width="{30*s:.1f}" height="{14*s:.1f}" rx="3" fill="#5c6169" stroke="{INK}" stroke-width="1.5"/>'
+def six(t, num):
+    s = Sheet(700, 330)
+    for (i, j), plate in UNITS.items():
+        x, y = 54 + 230 * (i - 1), 16 + 160 * (j - 1)
+        machine(s, x, y + 88)
+        s.line(x + (12.9 if j == 2 else -12.9), y + 6, x - 22 + 22 * (i - 1), y + 73, ORANGE, 4)
+        s.dot(x - 22 + 22 * (i - 1), y + 73, ORANGE, 6)
+        s.text(x, y + 116, 'E' + '₁₂₃'[i - 1] + '₁₂'[j - 1], size=20, bold=True)
+        s.matrix(x + 54, y, plate, 46, 40, lambda a, b, u=plate: (ORANGE, .4) if u[a][b] else ('#fff', 1))
+    return s
 
 
-def stand():
-    W, H = 780, 460
-    b = [dark(W, H, [(390, 230, 330)], 's')]
-    b += [f'<rect x="272" y="14" width="236" height="406" rx="8" fill="#5c6169" stroke="{INK}" stroke-width="3"/><rect x="286" y="28" width="208" height="180" rx="5" fill="#7b828b"/><rect x="286" y="312" width="208" height="96" rx="5" fill="#7b828b"/>']
-    for y, a, v in ((73, 60, 2), (163, -30, -1)):
-        b += [dial(344, y, 38, a), text(438, y+14, num(v), 42, '#fffdf6')]
-    b += [f'<rect x="282" y="214" width="216" height="92" fill="{NIGHT}"/>', plate(318, 216, 143, (1, 2, 0, 0, -1, 3), (1, 4))]
-    b += [lever(328+60*k, 398, k == 1, .85) for k in range(3)]
-    b += [person('oliver', 210, 440, 1.35, 1, 16), person('alice', 572, 440, 1.35, -1, 40), lamp(520, 440, 1.2), forsolk(690, 440, 1.25, -1)]
-    b += [plate(16, 330, 116, (0, 1, 1, 2, 1, -1)), plate(28, 366, 116, (1, 0, 0, 4, 0, 5))]
-    save('6-stand.svg', W, H, b, 'An iron frame with three levers below, a brass plate in the middle and two dials above. The second lever is pushed, and the dials show 2 and minus 1')
+def desk(t, num):
+    s = Sheet(700, 330)
+    for j, (x, name) in enumerate(((250, t['voice']), (400, t['horn']))):
+        s.text(x, 22, f'{j + 1}: {name}', bold=True)
+        s.rect(x - 8, 32, 16, 26, GREY, INK, 1.5, 8)
+        s.line(x, 58, x, 300, BLUE, 3)
+    for i, row in enumerate(S):
+        y = 100 + 84 * i
+        s.arrow(180, y, 526, y, GREY, 2.5)
+        s.path(f'M536 {y - 10}h14l18 -14v48l-18 -14h-14z', SAND, INK, 1.8)
+        s.text(580, y + 6, t['speaker'].format(i + 1), at='start', size=15)
+        for x, a in zip((250, 400), row, strict=True):
+            s.dot(x, y, ORANGE if a else '#fff', 24)
+            s.ring(x, y, 24, colour=INK, width=2, dash='')
+            s.text(x, y + 7, a, '#fff' if a else INK, size=20, bold=True)
+    return s
 
 
-R1, R2 = (1, 1, 1, 0, 0, 0), (0, 0, 0, 1, 1, 1)
-COL = [tuple(int(k % 3 == j) for k in range(6)) for j in range(3)]
-ALL = (1,)*6
-hot = lambda m: [k for k, a in enumerate(m) if a]  # noqa: E731
+def endless(t, num):
+    s = Sheet(700, 210)
+    for k, name in enumerate(('1', 'x', 'x²', 'x³', 'x⁴', 'x⁵', 'x⁶', 'x⁷')):
+        s.text(228 + 54 * k, 26, name, GREY, bold=True)
+    for r, (name, row, colour) in enumerate(((t['list1'], read(at(1), 8), BLUE), (t['mix'], [3, -1, 2, 5, 0, 0, 0, 0], ORANGE))):
+        y = 42 + 76 * r
+        s.text(12, y + 30, name, at='start', size=15, bold=True)
+        for k, a in enumerate(row):
+            s.cell(204 + 54 * k, y, 48, 48, num(a), colour if a else PALE, .25 if a else .5, INK if a else GREY, bold=bool(a))
+        s.text(654, y + 30, '...', GREY, size=20, bold=True)
+    s.text(534, 194, t['zeros'], GREY, size=15)
+    return s
 
 
-def five():
-    W, H = 780, 350
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>']
-    for k, (m, s) in enumerate(((R1, '+'), (R2, '='), (ALL, ''))):
-        b += [plate(20+160*k, 24, 122, m, hot(m), faint=True), text(161+160*k, 72, s, 34)]
-    for k, (m, s) in enumerate(((COL[0], '+'), (COL[1], '+'), (COL[2], '='), (ALL, ''))):
-        b += [plate(20+160*k, 134, 122, m, hot(m), faint=True), text(161+160*k, 182, s, 34)]
-    b += [line(20, 232, 760, 232, '#b9ab8a', 2), plate(20, 252, 122, (1, 0, 0, 0, 0, 0), [0], faint=True)]
-    b += [line(14, 246, 148, 334, RED, 7), line(148, 246, 14, 334, RED, 7)]
-    b += [forsolk(690, 336, .98, -1, 10), *[plate(214+90*k, 272, 76, m, hot(m), faint=True) for k, m in enumerate((R1, R2, *COL))]]
-    save('6-five.svg', W, H, b, 'The upper row and the lower row make the full plate. The three columns make the full plate too. The plate with a single 1 in the corner is crossed out')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
 
-def six():
-    W, H = 780, 420
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>']
-    b += [lever(213+228*j, 78, False, .95) for j in range(3)]
-    for k, c in enumerate((1, 2, 0, 0, -1, 3)):
-        x, y = 122+228*(k % 3), 100+160*(k//3)
-        b += [plate(x, y, 182, [int(i == k) for i in range(6)], [k], RED if c else INK, True), text(x+91, y+144, f'{num(c)} ×', 28, RED if c else '#7d745f')]
-    b += [dial(56, 156, 40, 60), dial(56, 316, 40, -30)]
-    save('6-six.svg', W, H, b, 'Six plates in two rows and three columns. Each has a single 1. The levers stand above the columns and the dials beside the rows. Below the plates: 1, 2, 0, 0, minus 1 and 3 times')
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((shelf, crate, wishes, six, desk, endless, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
 
-def box():
-    W, H = 780, 330
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>']
-    for k, (v, a, c) in enumerate(((2, 1, 0), (5, 0, 1), (6, 1, 1))):
-        x = 20+255*k; cx, cy = x+115, 138
-        b += [f'<rect x="{x}" y="14" width="230" height="296" rx="8" fill="#5f5a4e" stroke="{INK}" stroke-width="3"/>', *[f'<circle cx="{x+p}" cy="{q}" r="5" fill="#b9bec4" stroke="{INK}"/>' for p in (13, 217) for q in (27, 297)]]
-        b += [f'<path d="M{x+18} 154 V{cy} A97 97 0 0 1 {x+212} {cy} V154 Z" fill="{CREAM}" stroke="{INK}" stroke-width="2"/>']
-        for n in range(9):
-            t = radians(180-22.5*n); b += [text(round(cx+80*cos(t), 1), round(cy-80*sin(t)+7, 1), n, 20)]
-        t = radians(180-22.5*v); b += [line(cx, cy, cx+60*cos(t), cy-60*sin(t), RED, 6), f'<circle cx="{cx}" cy="{cy}" r="8" fill="{INK}"/>']
-        if k == 2:
-            t = radians(180-22.5*6.45); b += [f'<circle cx="{cx+52*cos(t):.1f}" cy="{cy-52*sin(t):.1f}" r="7.5" fill="#4b5563" stroke="{INK}" stroke-width="2"/>']
-        b += [text(cx, 206, v, 42, '#fffdf6'), lever(x+76, 296, a), lever(x+150, 296, c)]
-    save('6-box.svg', W, H, b, 'The closed box three times. The first lever gives 2, the second lever gives 5, and both levers give 6, where the hand runs into a nail')
-
-
-def still():
-    W, H = 420, 250
-    b = [f'<rect width="{W}" height="{H}" fill="{NIGHT}"/>', plate(112, 16, 196, (1, 2, 1, 0, 1, 0))]
-    b += [plate(12+80*k, 172, 76, m, hot(m), faint=True) for k, m in enumerate((R1, R2, *COL))]
-    save('play-still.svg', W, H, b, 'A brass plate, and below it Forsolk\'s five plates: two full rows and three full columns')
-
-
-stand()
-five()
-six()
-box()
-still()
+both(draw, TEXT)
