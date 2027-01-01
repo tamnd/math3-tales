@@ -187,7 +187,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 10.5 | The Easier Way to Cut | Cắt hướng nào cho đỡ mệt? | A floor with the shape of a triangle can be cut in two ways. For $e^{y^2}$ on $0\le x\le y\le1$ one way ends at once in an integral that nobody can write down, the other gives $(e-1)/2$. First one draws the floor and says from where to where each slice goes. |
 | 10.6 | Heavy Snow and Light Snow | Tuyết nặng và tuyết nhẹ | Old snow is heavier than new snow, so each spot gets its own weight. Where must one support a half round board of radius 1 so that it does not tip? At the height $4/(3\pi)$, about 0.42. And a load far from the axis is much harder to turn than one near it. |
 | 10.7 | Throw the Grain | Ném nắm thóc | Alice throws grain on a map and counts what lies on the lake. To halve the usual mistake she needs four times as many grains, in every number of directions. With a net of middle points one needs twice as many in two directions and 32 times as many in ten. |
-| 10.8 | A Store without an End | Cái kho dài vô tận | Snow of the height $e^{-x^2-y^2}$ lies on an endless floor. One measures in growing discs or in growing squares and comes to the same number, π, because no height is below 0. Where plus and minus lie side by side, this can fail. |
+| 10.8 | A Store without an End | Cái kho rộng vô tận | Snow of the height $e^{-x^2-y^2}$ lies on an endless floor. One measures in growing discs or in growing squares and comes to the same number, π, because no height is below 0. Where plus and minus lie side by side, this can fail. |
 
 ### Chapter 11: The Round Glacier | Sông băng tròn
 
