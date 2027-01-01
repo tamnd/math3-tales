@@ -64,9 +64,9 @@ Mà sức Oliver thì ném chẳng được xa. Chiều tối, giáo sư Abel đ
 
 ![Giáo sư Abel câu được gì? Còn ai đã ăn cá của giáo sư?](figs/06-vi.svg)
 
-"Chắc là ba người với một con mèo?" giáo sư nói. Thư chỉ ghi số. Chuyện thì giáo sư tự kể.
+Giáo sư đoán: chắc là ba người với một con mèo. Thư chỉ ghi số. Chuyện thì giáo sư tự kể.
 
-Lúc nãy trong xô có một con cá. Bây giờ cạnh xô chỉ còn bộ xương, mà Euclid thì nhìn đi chỗ khác.
+Lúc nãy trong xô có một con cá. Bây giờ cạnh xô chỉ còn bộ xương cá, mà Euclid thì nhìn đi chỗ khác.
 
 ## Đến lượt em
 
