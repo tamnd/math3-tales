@@ -66,7 +66,7 @@ def cup(x, y, k=1.0, colour='#3f78b5', things=''):
     """A cup from the kitchen, 74 x 68 times k. One sees the dry bottom of an empty cup. things: SVG that stands in the cup, for example spoons, drawn at its own place."""
     at = f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{INK}" stroke-width="2.3" stroke-linejoin="round">'
     return (at + '<path d="M27 -44 C54 -48 52 -10 23 -14" fill="none" stroke-width="7"/>'
-            f'<ellipse cx="0" cy="-54" rx="30" ry="13" fill="#fffaf0"/><path d="M-25 -54 Q-25 -63 0 -63 Q25 -63 25 -54 L19 -47 Q0 -52 -19 -47 Z" fill="#bfae8e" stroke="none"/>'
+            '<ellipse cx="0" cy="-54" rx="30" ry="13" fill="#fffaf0"/><path d="M-25 -54 Q-25 -63 0 -63 Q25 -63 25 -54 L19 -47 Q0 -52 -19 -47 Z" fill="#bfae8e" stroke="none"/>'
             '<ellipse cx="0" cy="-48" rx="18" ry="4.5" fill="#efe4cd" stroke="#8a7753" stroke-width="1.2"/><ellipse cx="0" cy="-54" rx="25" ry="9.6" fill="none" stroke-width="1.4"/></g>' + things + at
             + f'<path d="M-30 -54 L-24 -3 Q0 5 24 -3 L30 -54 Q28 -41 0 -41 Q-28 -41 -30 -54 Z" fill="{colour}"/></g>')
 

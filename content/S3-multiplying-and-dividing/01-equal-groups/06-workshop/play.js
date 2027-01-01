@@ -1,7 +1,7 @@
 // Even nests: move eggs from nest to nest until there is the same number in each. Then choose the short line that belongs to it.
 Tales.start('move-eggs', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', DARK = '#8a6238', RUST = '#c2410c';
-  const ROUNDS = [[2, 4], [1, 5, 3], [0, 4, 2], [5, 1, 2, 4], [7, 1, 4, 4], [3, 5, 6, 2, 4], [0, 0, 8, 0]];     // the same as in sums.py
+  const ROUNDS = [[2, 4], [1, 5, 3], [0, 4, 2], [4, 0, 1, 3], [7, 1, 4, 4], [3, 5, 6, 2, 4], [0, 10, 0, 0, 0]];     // the same as in sums.py
   // where the eggs lie in a nest: rows of at most four, the last row below
   const ROWS = [[], [1], [2], [3], [2, 2], [2, 3], [3, 3], [3, 4], [4, 4], [2, 3, 4], [3, 3, 4], [3, 4, 4], [4, 4, 4]];
   let round = 0, nests = [], guess = 0, from = -1, moved = 0, line = '', right = false;

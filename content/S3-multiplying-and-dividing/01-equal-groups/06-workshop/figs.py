@@ -6,12 +6,12 @@ from pathlib import Path
 import kit
 from market import CREAM, DARK, GOLD, INK, WOOD, cloth, donkey, egg, hen, nest
 from sheet import Sheet, both
-from sums import BASKETS, CHOICE, FEET, GAME, NESTS, NIGHT, ROUNDS, STEP, WHISPERS
+from sums import BASKETS, CHOICE, FEET, GAME, NESTS, NIGHT, ROUNDS, STEP, WET, WHISPERS
 
 sys.path.append(str(Path(__file__).parents[1]))
-from henhouse import bubble, inside
+from henhouse import bubble, inside, walking_cat
 
-CAT, SAND, RED = '#26241f', '#e6d2a5', '#c2410c'
+SAND, RED = '#e6d2a5', '#c2410c'
 COLOURS = ['brown', 'white', 'grey', 'brown', 'white', 'grey', 'brown', 'white', 'grey']
 
 
@@ -45,21 +45,23 @@ def wicker(x, y, n, k=1.0):
     return g + '</g>'
 
 
-def walking_cat(x, y, k=1.0):
-    return (f'<g transform="translate({x} {y}) scale({k})" fill="{CAT}"><path d="M-74 0 V-52 C-80 -96 -40 -104 10 -98 C50 -96 74 -84 74 -52 V0 H58 V-34 H42 V0 H26 V-42 H-26 V0 H-42 V-34 H-58 V0 Z"/><circle cx="86" cy="-96" r="27"/><path d="M62 -108 L66 -142 L88 -120 Z M90 -120 L110 -138 L108 -104 Z"/>'
-            f'<path d="M-70 -72 C-104 -84 -96 -130 -112 -146" fill="none" stroke="{CAT}" stroke-width="12" stroke-linecap="round"/><circle cx="96" cy="-98" r="3.8" fill="{CREAM}"/></g>')
+def curl(x, y, r, look=1):
+    """A curl of wood from a plane: a thin band that is rolled up, with a loose end."""
+    spots = [(r * (1 - .1 * i / 2.6) * cos(.5 + i * .42), .86 * r * (1 - .1 * i / 2.6) * sin(.5 + i * .42)) for i in range(20)]
+    line = f'M{2.6 * r:.1f} {.62 * r:.1f} Q{1.7 * r:.1f} {1.15 * r:.1f} ' + ' L'.join(f'{u:.1f} {v:.1f}' for u, v in spots)
+    return f'<g transform="translate({x} {y}) scale({look} 1)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="{line}" stroke="#8f5a24" stroke-width="8"/><path d="{line}" stroke="#f7dba6" stroke-width="4.6"/></g>'
 
 
 TEXT = {
-    'en': dict(night='Three perches. One hen sits on the first, two hens sit on the second, and nine hens sit on the third, which bends down', play='Four nests with five eggs, one egg, two eggs and four eggs',
+    'en': dict(night='Three perches. One hen sits on the first, two hens sit on the second, and nine hens sit on the third, which bends down', play='Four nests with four eggs, no egg, one egg and three eggs',
                game='Alice has a piece of paper with 3 circles and 4 strokes in each. Oliver has one with 5 circles and 2 strokes in each', book='An open book. On the left page are three pairs of shoes, and on the right page is a line with three empty places',
-               lost='Five nests with 4, 4, 3, 4 and 4 eggs, and one egg that lies before them', choice='Row A has nests with 2, 2, 3 and 1 eggs. Row B has four nests with 2 eggs. Row C has five nests with 2 eggs',
-               line='The numbers 3, 6, 9, then a hen sits before a number, then 15 and 18', feet='A wall of boards. Under it one sees ten feet of hens', baskets='Four baskets from above. Five eggs lie in one, and three are empty',
+               lost='Five nests with 4, 4, 3, 4 and 4 eggs, and one egg that lies before them', choice='Row A has nests with 2, 2, 3 and 1 eggs. Row B has four nests with 2 eggs. Row C has five nests with 2 eggs. On the slate it says 4 × 2',
+               line='The numbers 3, 6, 9, then a hen sits on a number, then 15 and 18', wet='Six lines on a wet wall, with a spot in the place of each sign: 3 and 3 is 9, 3 and 3 is 6, 1 and 5 is 6, 1 and 5 is 5, 4 and 0 is 4, 4 and 0 is 0', feet='A wall of boards. Under it one sees ten feet of hens', baskets='Four baskets from above. Five eggs lie in one, and three are empty',
                legs='Three hens, a donkey and a black cat walk over the yard', door='A door stands open a little. Light falls out, and curls of wood lie on the floor'),
-    'vi': dict(night='Ba thanh đậu. Một cô gà trên thanh thứ nhất, hai cô trên thanh thứ hai, chín cô trên thanh thứ ba, thanh này cong xuống', play='Bốn cái ổ có năm quả trứng, một quả, hai quả và bốn quả',
+    'vi': dict(night='Ba thanh đậu. Một cô gà trên thanh thứ nhất, hai cô trên thanh thứ hai, chín cô trên thanh thứ ba, thanh này cong xuống', play='Bốn cái ổ: ổ đầu có bốn quả trứng, ổ thứ hai trống, rồi một quả và ba quả',
                game='Alice có tờ giấy vẽ 3 vòng tròn, mỗi vòng 4 vạch. Oliver có tờ giấy vẽ 5 vòng tròn, mỗi vòng 2 vạch', book='Một quyển sổ mở ra. Trang bên trái vẽ ba đôi giày, trang bên phải có một phép tính với ba chỗ trống',
-               lost='Năm cái ổ có 4, 4, 3, 4 và 4 quả trứng, và một quả nằm ở phía trước', choice='Hàng A có các ổ 2, 2, 3 và 1 quả trứng. Hàng B có bốn ổ, mỗi ổ 2 quả. Hàng C có năm ổ, mỗi ổ 2 quả',
-               line='Các số 3, 6, 9, rồi một cô gà ngồi che một số, rồi 15 và 18', feet='Một bức vách gỗ. Phía dưới vách nhìn thấy mười bàn chân gà', baskets='Bốn cái giỏ nhìn từ trên xuống. Một giỏ có năm quả trứng, ba giỏ trống',
+               lost='Năm cái ổ có 4, 4, 3, 4 và 4 quả trứng, và một quả nằm ở phía trước', choice='Hàng A có các ổ 2, 2, 3 và 1 quả trứng. Hàng B có bốn ổ, mỗi ổ 2 quả. Hàng C có năm ổ, mỗi ổ 2 quả. Trên bảng ghi 2 × 4',
+               line='Các số 3, 6, 9, rồi một cô gà ngồi che một số, rồi 15 và 18', wet='Sáu dòng trên bức tường ướt, chỗ dấu nào cũng nhòe: 3 với 3 bằng 9, 3 với 3 bằng 6, 5 với 1 bằng 6, 5 với 1 bằng 5, 4 với 0 bằng 4, 4 với 0 bằng 0', feet='Một bức vách gỗ. Phía dưới vách nhìn thấy mười bàn chân gà', baskets='Bốn cái giỏ nhìn từ trên xuống. Một giỏ có năm quả trứng, ba giỏ trống',
                legs='Ba cô gà, một con lừa và một con mèo đen đi qua sân', door='Một cánh cửa hé mở. Ánh sáng hắt ra, trên sàn có mấy cuộn vỏ bào'),
 }
 
@@ -119,7 +121,10 @@ def draw(lang, t, num):
     for y, (name, nests) in zip((108, 218, 328), CHOICE.items(), strict=True):
         s.text(44, y - 20, name, INK, size=32, bold=True)
         for i, n in enumerate(nests):
-            s.add(nest(140 + 120 * i, y, n, .94))
+            s.add(nest(132 + 112 * i, y, n, .88))
+    s.rect(560, 34, 124, 82, '#c98f4e', DARK, 3, r=8)
+    s.rect(571, 45, 102, 60, '#3d4b52', DARK, 2, r=3)
+    s.text(622, 87, '4 × 2' if lang == 'en' else '2 × 4', '#fffdf7', size=33, bold=True)
     s.save('06', lang, t['choice'])
 
     # 7: a hen sits on the number
@@ -128,12 +133,31 @@ def draw(lang, t, num):
     for i in range(WHISPERS):
         x = 64 + 114 * i
         if i == 3:
-            s.add(hen(x, 138, 1.3, -1, 'brown'))
+            s.add(f'<ellipse cx="{x}" cy="76" rx="50" ry="30" fill="#fff" stroke="{DARK}" stroke-width="2.2"/>', hen(x, 100, 1.22, -1, 'brown', sit=True))
         else:
             bubble(s, x, 76, STEP * (i + 1), 38, INK, 96)
     s.save('07', lang, t['line'])
 
-    # 8: feet under the boards
+    # 8: the signs that the rain took away
+    s = Sheet(700, 320)
+    s.rect(0, 0, 700, 320, '#7d543d')
+    for y in range(46, 320, 46):
+        s.line(0, y, 700, y, '#65422f', 2)
+    for i, (a, b, c) in enumerate(WET):
+        x, y = (54, 404)[i // 3], 76 + 96 * (i % 3)
+        if lang == 'vi' and a < b:
+            a, b = b, a
+        s.add(f'<ellipse cx="{x + 62}" cy="{y - 14}" rx="33" ry="25" fill="#9b7159"/><path d="M{x + 40} {y - 8} Q{x + 62} {y - 32} {x + 86} {y - 18} M{x + 44} {y - 24} Q{x + 66} {y + 2} {x + 84} {y - 8}" fill="none" stroke="#b08a73" stroke-width="5" stroke-linecap="round"/>'
+              f'<path d="M{x + 50} {y + 8} v17 M{x + 62} {y + 10} v28 M{x + 75} {y + 7} v13" stroke="#9b7159" stroke-width="5" stroke-linecap="round"/>')
+        for u, word in ((8, a), (122, b), (172, '='), (222, c)):
+            s.text(x + u, y, word, '#fffdf7', size=44, bold=True)
+    for i in range(90):
+        x, y = (i * 83 + 22) % 700, (i * 57 + 12) % 306
+        if all(y + 15 < 38 + 96 * j or y > 84 + 96 * j for j in range(3)) or 332 < x < 384:
+            s.line(x, y, x - 4, y + 15, '#c5dbe4', 2.2)
+    s.save('08', lang, t['wet'])
+
+    # 9: feet under the boards
     s = Sheet(700, 250)
     s.rect(0, 0, 700, 250, SAND)
     for i in range(FEET):
@@ -143,25 +167,25 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 198, '#d8ab72', DARK, 2.4)
     for y in (50, 99, 148):
         s.line(0, y, 700, y, '#b98a4e', 2)
-    s.save('08', lang, t['feet'])
+    s.save('09', lang, t['feet'])
 
-    # 9: three empty baskets
+    # 10: three empty baskets
     s = Sheet(700, 190)
     cloth(s)
     for x, n in zip((98, 266, 434, 602), BASKETS, strict=True):
         s.add(wicker(x, 95, n, 1.05))
-    s.save('09', lang, t['baskets'])
+    s.save('10', lang, t['baskets'])
 
-    # 10: who walks over the yard
+    # 11: who walks over the yard
     s = Sheet(700, 320)
     s.rect(0, 0, 700, 320, SAND)
     s.rect(0, 0, 700, 60, '#bcd6a0')
     s.add(donkey(208, 190, 1.05, 1), walking_cat(540, 176, .78))
     for i, x in enumerate((130, 350, 570)):
         s.add(hen(x, 300, 1.05, 1, COLOURS[i]))
-    s.save('10', lang, t['legs'])
+    s.save('11', lang, t['legs'])
 
-    # 11: the next door
+    # 12: the next door
     s = Sheet(700, 380)
     s.rect(0, 0, 700, 300, '#b98a5c')
     for x in range(50, 700, 50):
@@ -173,10 +197,10 @@ def draw(lang, t, num):
     for a in (.33, .66):
         s.line(round(270 + 122 * a), round(40 + 26 * a), round(270 + 122 * a), round(300 + 30 * a), DARK, 1.8)
     s.add(f'<circle cx="376" cy="196" r="7" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>')
-    for x, y, r in ((450, 348, 15), (500, 330, 12), (404, 356, 12), (556, 356, 14), (328, 352, 13)):
-        s.add(f'<path d="M{x - r} {y} a{r} {r * .8:.1f} 0 1 1 {r} {r * .8:.1f} a{r * .6:.1f} {r * .5:.1f} 0 1 1 {r * .5:.1f} {-r * .7:.1f}" fill="none" stroke="#a8692f" stroke-width="7" stroke-linecap="round"/><path d="M{x - r} {y} a{r} {r * .8:.1f} 0 1 1 {r} {r * .8:.1f} a{r * .6:.1f} {r * .5:.1f} 0 1 1 {r * .5:.1f} {-r * .7:.1f}" fill="none" stroke="#f0cf96" stroke-width="4" stroke-linecap="round"/>')
+    for x, y, r, look in ((470, 352, 15, 1), (560, 340, 12, 1), (432, 322, 11, -1), (604, 364, 14, -1), (326, 356, 13, -1)):
+        s.add(curl(x, y, r, look))
     s.add(walking_cat(140, 352, .62))
-    s.save('11', lang, t['door'])
+    s.save('12', lang, t['door'])
 
 
 both(draw, TEXT)
