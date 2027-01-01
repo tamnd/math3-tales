@@ -64,7 +64,7 @@ Magnus lays it in the next groove, with one hand.
 
 Four hundreds, two tens and six. Two hundred and fifty-four and one hundred and seventy-two is four hundred and twenty-six.
 
-On the way home everybody waves to Magnus. He does not wave back. He nods.
+All afternoon people go by and wave to Magnus. He does not wave back. He nods.
 
 ## Now you
 

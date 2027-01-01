@@ -64,7 +64,7 @@ Magnus đặt bó to ấy vào rãnh, bằng một tay thôi.
 
 Bốn trăm, hai chục và sáu que. Hai trăm năm mươi tư cộng một trăm bảy mươi hai bằng bốn trăm hai mươi sáu.
 
-Trên đường về, gặp ai người ta cũng vẫy Magnus. Ông không vẫy lại. Ông gật đầu.
+Cả buổi chiều, ai đi ngang qua cũng vẫy Magnus. Ông không vẫy lại. Ông gật đầu.
 
 ## Đến lượt em
 

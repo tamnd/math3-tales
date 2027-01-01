@@ -1,7 +1,6 @@
 """The pictures of the workshop of S2 chapter 4. Each sum is a pair of numbers; asserts work out the bands that it needs."""
 import kit
-from lane import CREAM, DARK, GOLD, INK, band, bundle, guest, heap, heap_width, knot, lane, raft, table, table_width
-from lane import BLUE, BLUE_EDGE, RED, RED_EDGE
+from lane import BLUE, BLUE_EDGE, CREAM, DARK, GOLD, INK, RED, RED_EDGE, band, bundle, guest, heap, heap_width, knot, lane, raft, table, table_width
 from sheet import Sheet, both
 
 
