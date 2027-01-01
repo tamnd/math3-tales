@@ -10,7 +10,7 @@ from landing import CREAM, DARK, GOLD, INK, RUST, ferry, jetty, jump
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from quay import fish, plate, sea_side, seats, sitting, stool, table, water  # noqa: E402
+from quay import fish, plate, sea_side, seats, sitting, stool, water  # noqa: E402
 
 OLD, LAST = 10, 20
 SMALL = list(range(1, 10))
@@ -35,7 +35,7 @@ def draw(lang, t, num):
     sea_side(s, 226)
     at = jetty(s, 32, 210, 31.6, LAST, labels=set(range(OLD + 1)), size=17)
     s.add(sitting(at(10), 210, .78), kit.person('alice', at(3), 210, .8, 1, 10), kit.person('oliver', at(6), 210, .8, 1, -10))
-    s.add(plate(at(8), 196, '10', .32), plate(at(8) + 2, 184, '10', .32), plate(at(8) - 1, 172, '10', .32))
+    s.add(plate(at(8), 198, '', .36, width=92), plate(at(8) + 2, 193, '', .36, width=92), plate(at(8) - 1, 186, '10', .36))
     s.save('01', lang, t['bare'])
 
     # 2: the small plate goes over the 0
@@ -60,7 +60,7 @@ def draw(lang, t, num):
         s.add(kit.person('alice', at(13.5), 168, .95, 1, 40), sitting(at(19), 214, .84))
     else:
         at = jetty(s, 40 - 59 * OLD, 214, 59, LAST, labels=set(range(OLD, 16)), size=25, shore=False)
-        s.add(kit.person('oliver', at(13), 214, 1, 1, 50), kit.cat(at(11), 214, .9, '#26241f'))
+        s.add(kit.person('oliver', at(14) - 12, 214, 1, 1, 50), kit.cat(at(11), 214, .9, '#26241f'))
         s.add(stool(at(15), 214), kit.person('abel', at(15) + 6, 186, 1, 1, 64))
         for dx, dy in ((-34, -150), (-44, -122), (40, -158)):
             s.line(at(15) + dx, 186 + dy, at(15) + dx * 1.45, 186 + dy * 1.1, RUST, 4)
@@ -97,7 +97,9 @@ def draw(lang, t, num):
 
     # 7: now you
     s = Sheet(700, 270)
-    table(s)
+    s.rect(0, 0, 700, 270, '#ecd2a8')
+    for y in (44, 88, 212, 256):
+        s.line(0, y, 700, y, '#dcb98a', 2)
     for n in range(1, 21):
         x = 36 + 33 * (n - 1) - 14 + 14
         s.rect(x - 14, 128, 28, 70, CREAM if n != OLD else '#f6dfae', INK, 1.6, r=3)
