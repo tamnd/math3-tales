@@ -19,8 +19,8 @@ He explained it at the door. At the bottom of the long valley behind the hut the
 |
 | One step, then feel. One step, then feel,
 |     And keep the paces small:
-| A man who jumps from heel to heel
-|     Jumps up the other wall.
+| A man who strides with too much zeal
+|     Climbs up the other wall.
 :::
 
 ## What the stick tells
@@ -43,7 +43,7 @@ How far should one go before feeling again? One takes a number $t$, the **stride
 
 $$\text{new place}=\text{old place}-t\cdot\text{arrow}.$$
 
-So on steep ground one goes far and on gentle ground only a little, and at a level place one stays. With $t=0.1$ the first step leads from $(4,1)$ to $(4-0.4,\ 1-1)=(3.6,\ 0)$. This procedure is called **gradient descent**.
+So on steep ground one goes far and on gentle ground only a little, and at a level place one stays. With $t=0.1$ the first step leads from $(4,1)$ to $(4-0.4,\ 1-1)=(3.6,\ 0)$, where the blue arrow in Figure 1 ends. This procedure is called **gradient descent**.
 
 Each of the three chose a stride and was sure of it. Professor Abel wanted to be careful and took $t=0.01$. Alice took $t=0.1$. Oliver was thirsty and took $t=0.21$.
 
@@ -66,9 +66,9 @@ One step takes $x$ to $x-tx=(1-t)x$, and $y$ to $y-10ty=(1-10t)y$. So each step 
 | 0.01 | 0.99 | 0.9 | both shrink, but slowly |
 | 0.1 | 0.9 | 0 | the wall is gone after one step |
 | 0.2 | 0.8 | −1 | from wall to wall for ever |
-| 0.21 | 0.79 | −1.1 | each jump is higher than the last |
+| 0.21 | 0.79 | −1.1 | each jump lands farther out on the wall |
 
-A negative factor means that one jumps over the floor of the valley to the other side. That does no harm as long as one lands lower. With the factor $-1.1$ one lands a tenth farther out each time, and however small the beginning was, this grows without limit. Only if $y$ were $0$ from the start would one not notice it. So the walk comes to the well from every start only if both factors lie between $-1$ and $1$. The steep direction is the strict one: $1-10t>-1$ gives $t<\frac15$. The number $10$ in this is the bend across the valley. The sharper the bend, the shorter the stride has to be.
+A negative factor means that one jumps over the floor of the valley to the other side. That does no harm as long as one lands lower. With the factor $-1.1$ one lands a tenth farther out each time, and however small the beginning was, this grows without limit. At first Oliver still came down, because his $x$ shrank. But the wall won. Only if $y$ were $0$ from the start would one not notice it. So the walk comes to the well from every start only if both factors lie between $-1$ and $1$. The steep direction is the strict one: $1-10t>-1$ gives $t<\frac15$. The number $10$ in this is the bend across the valley. The sharper the bend, the shorter the stride has to be.
 
 And the gentle direction suffers for it. Which stride is best, if the slower of the two factors counts? If $t$ grows, $1-t$ becomes smaller, which is good for $x$. But above $0.1$ the other factor grows on the negative side. The best is where both are equally large, without the sign:
 
@@ -82,7 +82,11 @@ With it the first step leads to $(\frac{36}{11},-\frac9{11})$. Each step leaves 
 
 ## If one does not know the bends
 
-In the fog nobody knows the bends. But the stick and a height meter are enough for a modest rule. One begins with a large stride, for example $t=1$, and looks where one would land. The slope makes a promise: with the arrow $(4,10)$, whose squares add up to $16+100=116$, a small stride $t$ should bring one down by about $116t$. If the ground really falls by at least a tenth of this, one goes. If not, one halves the stride and looks again.
+In the fog nobody knows the bends. But the stick and a height meter are enough for a modest rule. One begins with a large stride, for example $t=1$, and looks where one would land. The slopes make a promise. With the arrow $(4,10)$ and a small stride $t$, one goes $4t$ against the slope $4$ and $10t$ against the slope $10$. That should bring one down by about
+
+$$4\cdot4t+10\cdot10t=116t.$$
+
+If the ground really falls by at least a tenth of this, one goes. If not, one halves the stride and looks again. The tenth is a free choice, and another part of the whole would do as well.
 
 | Stride $t$ | One would land at | Height there | It must be at most $13-11.6t$ |
 |---|---|---:|---:|
@@ -111,7 +115,7 @@ Is the long valley convex? For the square $x^2$ one can work it out. Between $a$
 
 $$(1-s)a^2+sb^2-\bigl((1-s)a+sb\bigr)^2=s(1-s)(a-b)^2,$$
 
-and this is never negative. Add such grounds, or multiply them by a positive number, and the rope stays above. So the valley $\frac12x^2+5y^2$ is convex, and so is every sum of squared misses, like the one with the nine poles. For grounds with continuous second slopes there is also a test with bends: a ground is convex exactly if at every place no direction has a negative bend. We take this on trust here. It comes from the book of one variable, used on each straight walk.
+and this is never negative. Add such grounds, or multiply them by a positive number, and the rope stays above. So the valley $\frac12x^2+5y^2$ is convex. So is every sum of squared misses, like the one with the nine poles: from one end of the rope to the other each miss changes evenly from some number $a$ to some number $b$, and then the line above holds for its square. For grounds with continuous second slopes there is also a test with bends: a ground is convex exactly if at every place no direction has a negative bend. We take this on trust here. It comes from the book of one variable, used on each straight walk.
 
 One thing should be said. That a convex ground has only good level places does not mean that it has one. The ground $e^x$ is convex and falls to the west for ever. And how fast one comes down is a question of the strides, and there the narrow valleys stay unpleasant.
 
@@ -127,13 +131,13 @@ So three people with the same rule had come to three very different places, and 
 
 > **Gradient descent:** $\mathbf x_{k+1}=\mathbf x_k-t\,\nabla f(\mathbf x_k)$ with a step $t>0$.
 >
-> **Fixed step in a valley:** let $H$ be a positive definite matrix, and let $f(\mathbf x)=\frac12\mathbf x^{\mathsf T}H\mathbf x$. If $\lambda_{\min}$ and $\lambda_{\max}$ are the smallest and the largest eigenvalue of $H$, the walk goes to $\mathbf 0$ from every start exactly if $0<t<2/\lambda_{\max}$. The best fixed step is $t=2/(\lambda_{\min}+\lambda_{\max})$, and its factor is $(\lambda_{\max}-\lambda_{\min})/(\lambda_{\max}+\lambda_{\min})$.
+> **Fixed step in a valley:** let $H$ be a positive definite matrix, and let $f(\mathbf x)=\frac12\mathbf x^{\mathsf T}H\mathbf x$. If $\lambda_{\min}$ and $\lambda_{\max}$ are the smallest and the largest eigenvalue of $H$ (in the long valley the bends $1$ and $10$), the walk goes to $\mathbf 0$ from every start exactly if $0<t<2/\lambda_{\max}$. The best fixed step is $t=2/(\lambda_{\min}+\lambda_{\max})$, and its factor is $(\lambda_{\max}-\lambda_{\min})/(\lambda_{\max}+\lambda_{\min})$.
 >
 > **Convex function:** $f\bigl((1-s)\mathbf a+s\mathbf b\bigr)\le(1-s)f(\mathbf a)+sf(\mathbf b)$ for all $\mathbf a,\mathbf b$ and all $s$ from $0$ to $1$.
 >
 > **Level means lowest:** if a convex function is differentiable and $\nabla f(\mathbf a)=\mathbf 0$, then $f(\mathbf a)$ is the smallest value of $f$.
 
-$\mathbf x_k$ is the place after $k$ steps, and $\nabla f$ is the arrow of the slopes there. The eigenvalues of $H$ are the bends in the directions along and across the valley, here $1$ and $10$. The words of the school are a little unlucky: the "step" in the box is the number $t$, our stride, and the piece of way that one goes is $t$ times the length of the arrow.
+$\mathbf x_k$ is the place after $k$ steps, and $\nabla f$ is the arrow of the slopes there. The eigenvalues of $H$ are the bends along and across the valley. The words of the school are a little unlucky: the "step" in the box is the number $t$, our stride, and the piece of way that one goes is $t$ times the length of the arrow.
 
 ## Alice's notebook
 

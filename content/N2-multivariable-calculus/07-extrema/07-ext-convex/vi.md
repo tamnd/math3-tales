@@ -1,22 +1,22 @@
 ---
 title: Cứ xuống một chút
 form: 2
-quote: "Chân trái tôi lúc nào cũng đúng. Chân phải cũng đúng, chỉ có điều chậm hơn một bước."
-by: "Một người đi bộ chưa từng lạc đường, mà cũng chưa từng tìm ra đường"
+quote: "Tôi chưa bao giờ bị lạc. Chỉ có một lần cái nhà của tôi đi đâu mất ba ngày."
+by: "Một người đi bộ, kể lại ở Nhà Gỗ Tròn"
 ---
 
 Bác giữ Nhà Gỗ Tròn chỉ có một quy tắc để đi trong sương mù, ngắn đến nỗi bác khâu được nó vào lớp lót mũ: cứ xuống một chút.
 
-Bác đứng ở cửa mà giảng. Dưới đáy thung lũng dài sau nhà có một cái giếng, và giếng nằm ở chỗ thấp nhất. Không nhìn thấy gì thì lấy gậy dò xem đất thấp dần về phía nào, đi về phía ấy một chút, rồi lại dò. Đời bác chưa từng giải phương trình để đi lấy nước. Bác đưa cho ba người ba cái xô và một cuộn dây. Thế là Alice, Oliver và Giáo sư Abel bước ra ngoài, nơi trắng xóa đến mức cái mũi của chính mình cũng chỉ còn là lời đồn.
+Bác đứng ở cửa mà giảng. Dưới đáy thung lũng dài sau nhà có một cái giếng, và giếng nằm ở chỗ thấp nhất. Không nhìn thấy gì thì lấy gậy dò xem đất thấp dần về phía nào, đi về phía ấy một chút, rồi lại dò. Đời bác chưa từng giải phương trình để đi lấy nước. Bác đưa cho ba người ba cái xô và một cuộn dây. Thế là Alice, Oliver và giáo sư Abel bước ra ngoài, nơi trắng xóa đến mức cái mũi của chính mình cũng chỉ còn là lời đồn.
 
 ::: {.verse}
-**Quy tắc đi trong mù**
+**Quy tắc đi trong sương**
 
-| Mù dày chẳng thấy chân mình,
+| Sương dày chẳng thấy chân mình,
 | Tay cầm cây gậy, lặng thinh mà dò.
 | Xuống từng bước nhỏ, đừng lo:
 | Bước dài quá trớn lại bò ngược lên.
-| Mù che kín cả hai bên,
+| Sương che kín cả hai bên,
 | Chân còn thấy dốc, chưa nên ngồi chờ.
 :::
 
@@ -26,7 +26,7 @@ Giếng ở điểm $(0;\ 0)$. Ba người xuất phát từ $(4;\ 1)$, tức l�
 
 $$f(x,y)=\tfrac12\bigl(x^2+10y^2\bigr).$$
 
-Ở chỗ xuất phát nó bằng $\frac12(16+10)=13$, vậy giếng nằm thấp hơn họ $130$ mét. Chúng ta biết công thức. Ba người trong mù thì không, và truyện này kể về chuyện đó.
+Ở chỗ xuất phát nó bằng $\frac12(16+10)=13$, vậy giếng nằm thấp hơn họ $130$ mét. Chúng ta biết công thức. Ba người trong sương thì không, và truyện này kể về chuyện đó.
 
 Độ dốc về phía đông là $x$, độ dốc về phía bắc là $10y$. Ở đây, tại $(4;\ 1)$, chúng bằng $4$ và $10$. Vậy mũi tên chỉ hướng lên dốc nhất là $(4;\ 10)$, còn hướng xuống dốc nhất thì ngược lại, $(-4;\ -10)$. Cây gậy dò ra được chừng ấy: bốn phần dốc theo chiều này, mười phần theo chiều kia.
 
@@ -40,7 +40,7 @@ Cái giếng thì nó không dò ra. Từ chỗ xuất phát, giếng nằm theo
 
 $$\text{chỗ mới}=\text{chỗ cũ}-t\cdot\text{mũi tên}.$$
 
-Như thế nơi nào dốc nhiều thì đi xa, nơi nào thoai thoải thì đi ít, nơi nào nằm ngang thì đứng yên. Với $t=0{,}1$, bước thứ nhất đưa từ $(4;\ 1)$ đến $(4-0{,}4;\ 1-1)=(3{,}6;\ 0)$. Cách đi này gọi là **hạ gradient**.
+Như thế nơi nào dốc nhiều thì đi xa, nơi nào thoai thoải thì đi ít, nơi nào nằm ngang thì đứng yên. Với $t=0{,}1$, bước thứ nhất đưa từ $(4;\ 1)$ đến $(4-0{,}4;\ 1-1)=(3{,}6;\ 0)$, đúng chỗ mũi tên xanh trong Hình 1 kết thúc. Cách đi này gọi là **hạ gradient**.
 
 Mỗi người chọn một hệ số và ai cũng chắc là mình đúng. Giáo sư Abel muốn cẩn thận nên lấy $t=0{,}01$. Alice lấy $t=0{,}1$. Oliver đang khát nên lấy $t=0{,}21$.
 
@@ -63,15 +63,15 @@ Một bước đưa $x$ đến $x-tx=(1-t)x$, và đưa $y$ đến $y-10ty=(1-10
 | 0,01 | 0,99 | 0,9 | cả hai đều co lại, nhưng chậm |
 | 0,1 | 0,9 | 0 | một bước là hết sườn dốc |
 | 0,2 | 0,8 | −1 | nhảy từ sườn này sang sườn kia mãi mãi |
-| 0,21 | 0,79 | −1,1 | lần nhảy sau cao hơn lần trước |
+| 0,21 | 0,79 | −1,1 | mỗi lần nhảy lại ra xa hơn trên sườn dốc |
 
-Thừa số âm nghĩa là nhảy qua lòng thung lũng sang phía bên kia. Chuyện ấy không hại gì, miễn là chỗ đặt chân thấp hơn. Với thừa số $-1{,}1$, mỗi lần nhảy lại ra xa thêm một phần mười, và lúc đầu có nhỏ đến mấy thì nó cũng lớn lên mãi. Chỉ khi $y$ bằng $0$ ngay từ đầu thì mới không nhận ra điều đó. Vậy muốn đi từ đâu cũng về đến giếng thì cả hai thừa số phải nằm giữa $-1$ và $1$. Hướng dốc đặt điều kiện ngặt hơn: $1-10t>-1$ cho ta $t<\frac15$. Số $10$ ở đây là độ cong theo chiều ngang thung lũng. Độ cong càng lớn thì hệ số bước càng phải nhỏ.
+Thừa số âm nghĩa là nhảy qua lòng thung lũng sang phía bên kia. Chuyện ấy không hại gì, miễn là chỗ đặt chân thấp hơn. Với thừa số $-1{,}1$, mỗi lần nhảy lại ra xa thêm một phần mười, và lúc đầu có nhỏ đến mấy thì nó cũng lớn lên mãi. Lúc đầu Oliver vẫn xuống được, vì $x$ của cậu co lại. Nhưng rồi sườn dốc thắng. Chỉ khi $y$ bằng $0$ ngay từ đầu thì mới không nhận ra điều đó. Vậy muốn đi từ đâu cũng về đến giếng thì cả hai thừa số phải nằm giữa $-1$ và $1$. Hướng dốc đặt điều kiện ngặt hơn: $1-10t>-1$ cho ta $t<\frac15$. Số $10$ ở đây là độ cong theo chiều ngang thung lũng. Độ cong càng lớn thì hệ số bước càng phải nhỏ.
 
 Hướng thoai thoải phải chịu thiệt vì điều đó. Nếu tính theo thừa số chậm hơn trong hai thừa số thì hệ số nào tốt nhất? Khi $t$ tăng, $1-t$ giảm, có lợi cho $x$. Nhưng quá $0{,}1$ thì thừa số kia lại lớn dần về phía âm. Tốt nhất là khi hai thừa số bằng nhau, không kể dấu:
 
 $$1-t=10t-1,\qquad t=\tfrac2{11},\qquad 1-t=\tfrac9{11}.$$
 
-Với hệ số này, bước thứ nhất đưa đến $(\frac{36}{11};\ -\frac9{11})$. Sau mỗi bước, quãng đường đến giếng còn lại $\frac9{11}$, và sau bốn bước thì còn chưa đến một nửa. Nếu hai độ cong là $1$ và $100$ thay cho $1$ và $10$, tính tương tự được $\frac{99}{101}$, và phải $35$ bước mới bớt được một nửa quãng đường. Vậy điều làm cho việc đi xuống chậm là tỉ số giữa hai độ cong, nói cách khác, là thung lũng hẹp đến đâu so với chiều dài của nó.
+Với hệ số này, bước thứ nhất đưa đến $(\frac{36}{11};\ -\frac9{11})$. Sau mỗi bước chỉ còn $\frac9{11}$ quãng đường đến giếng, và sau bốn bước thì còn chưa đến một nửa. Nếu hai độ cong là $1$ và $100$ thay cho $1$ và $10$, tính tương tự được $\frac{99}{101}$, và phải $35$ bước mới bớt được một nửa quãng đường. Vậy điều làm cho việc đi xuống chậm là tỉ số giữa hai độ cong, nói cách khác, là thung lũng hẹp đến đâu so với chiều dài của nó.
 
 ![Hình 3. Độ cao sau mỗi bước. Mọi hệ số dưới 0,2 đều dẫn đến giếng, và 2/11 là tốt nhất cho thung lũng này.](figs/03-vi.svg)
 
@@ -79,7 +79,11 @@ Với hệ số này, bước thứ nhất đưa đến $(\frac{36}{11};\ -\frac
 
 ## Khi không biết độ cong
 
-Trong mù thì chẳng ai biết độ cong. Nhưng có cây gậy và một cái máy đo độ cao là đủ cho một quy tắc khiêm tốn. Bắt đầu với một hệ số lớn, chẳng hạn $t=1$, rồi xem mình sẽ đặt chân xuống đâu. Độ dốc có một lời hứa: mũi tên là $(4;\ 10)$, tổng bình phương là $16+100=116$, nên một hệ số nhỏ $t$ sẽ đưa ta xuống khoảng $116t$. Nếu đất quả thật thấp đi ít nhất một phần mười chừng ấy thì ta bước. Nếu không, ta chia đôi hệ số rồi xem lại.
+Trong sương thì chẳng ai biết độ cong. Nhưng có cây gậy và một cái máy đo độ cao là đủ cho một quy tắc khiêm tốn. Bắt đầu với một hệ số lớn, chẳng hạn $t=1$, rồi xem mình sẽ đặt chân xuống đâu. Độ dốc hứa với ta một điều. Mũi tên là $(4;\ 10)$, nên với một hệ số nhỏ $t$, ta đi $4t$ ngược với độ dốc $4$ và $10t$ ngược với độ dốc $10$. Như vậy ta phải xuống được khoảng
+
+$$4\cdot4t+10\cdot10t=116t.$$
+
+Nếu đất quả thật thấp đi ít nhất một phần mười chừng ấy thì ta bước. Nếu không, ta chia đôi hệ số rồi xem lại. Một phần mười là do ta tự chọn, lấy một phần khác cũng được.
 
 | Hệ số $t$ | Sẽ đặt chân xuống | Độ cao ở đó | Không được quá $13-11{,}6t$ |
 |---|---|---:|---:|
@@ -88,17 +92,17 @@ Trong mù thì chẳng ai biết độ cong. Nhưng có cây gậy và một cá
 | $\frac14$ | $(3;\ -1{,}5)$ | 15,75 | 10,1 |
 | $\frac18$ | $(3{,}5;\ -0{,}25)$ | 6,44 | 11,55 |
 
-Lần thử thứ tư thì được. Cách này gọi là **quay lui**. Việc chia đôi bao giờ cũng có lúc dừng, trừ ở nơi nằm ngang: với hệ số nhỏ, mặt đất giữ lời hứa gần như trọn vẹn, nên đến một lúc nào đó nó phải giữ được một phần mười. Chữ "độ dốc" có nghĩa như thế.
+Lần thử thứ tư thì được. Cách này gọi là **quay lui**. Việc chia đôi bao giờ cũng có lúc dừng, trừ ở nơi nằm ngang: với hệ số nhỏ, mặt đất giữ lời hứa gần như trọn vẹn, nên đến một lúc nào đó nó phải giữ được một phần mười. Độ dốc vốn nghĩa là vậy.
 
 Còn bao giờ thì đến nơi? Chẳng mấy khi ta đứng đúng chỗ thấp nhất, trừ khi gặp may. Ta dừng khi các độ dốc nhỏ đến mức mình không cần bận tâm nữa, mà chỉ để múc một xô nước thì điều đó đến khá sớm.
 
 ## Ai bảo đó là chỗ thấp nhất?
 
-Quy tắc dừng lại ở nơi đất nằm ngang. Nhưng cả chương này đã cho thấy nằm ngang thì chưa nói lên nhiều. Trên bản đồ quanh nhà gỗ, hai người có thể xuất phát rất gần nhau, một người ở $(0{,}9;\ 0{,}2)$, một người ở $(1{,}1;\ 0{,}2)$. Người thứ nhất đến chỗ trũng. Người thứ hai chạy xuống phía đông rồi ra khỏi bản đồ, nơi đất cứ xuống mãi. Còn ai xuất phát cách nhà gỗ đúng một kilômét về phía đông, ở $(1;\ -0{,}5)$, thì không thấy dốc về đông hay về tây, cứ đi thẳng về nam và đến đèo $(1;\ -1)$. Ở đó tấm ván nằm ngang. Người ấy dừng lại, hai bên đều có đất thấp hơn, và đi tìm một cái giếng.
+Quy tắc dừng lại ở nơi đất nằm ngang. Nhưng cả chương này đã cho thấy nằm ngang thì chưa nói lên nhiều. Trên bản đồ quanh nhà gỗ, hai người có thể xuất phát rất gần nhau, một người ở $(0{,}9;\ 0{,}2)$, một người ở $(1{,}1;\ 0{,}2)$. Người thứ nhất đến chỗ trũng. Người thứ hai chạy xuống phía đông rồi ra khỏi bản đồ, nơi đất cứ xuống mãi. Còn ai xuất phát cách nhà gỗ đúng một kilômét về phía đông, ở $(1;\ -0{,}5)$, thì không thấy dốc về đông hay về tây, cứ đi thẳng về nam và đến đèo $(1;\ -1)$. Ở đó tấm ván nằm ngang. Người ấy dừng lại tìm giếng, trong khi hai bên đều có đất thấp hơn.
 
 ![Hình 5. Ba lối đi xuống trên bản đồ quanh nhà gỗ. Ở các vòng tròn nhỏ, tấm ván nằm ngang.](figs/05-vi.svg)
 
-Trong thung lũng dài thì không thể như vậy, và cuộn dây cho thấy vì sao. Hai người đứng ở hai nơi tùy ý rồi kéo sợi dây căng giữa họ. Nếu hai người đứng đâu thì dây cũng không bao giờ chui xuống dưới mặt đất, ta nói mặt đất ấy **lồi**, và độ cao của nó là một **hàm lồi**. Ngoài đời, chữ lồi làm ta nghĩ đến cái gò. Ở đây thì ngược lại, mặt đất trông như lòng bát.
+Trong thung lũng dài thì không thể như vậy, và cuộn dây cho thấy vì sao. Hai người đứng ở hai nơi tùy ý rồi kéo sợi dây căng giữa họ. Nếu dù hai người đứng ở đâu, dây cũng không bao giờ chui xuống dưới mặt đất, thì ta nói mặt đất ấy **lồi**, và độ cao của nó là một **hàm lồi**. Cẩn thận với chữ này: mặt đất lồi trông như lòng bát, chứ không như cái gò. Có sách phổ thông gọi dáng lòng bát là lõm và dáng cái gò là lồi, ngược hẳn với cách gọi ở đây, cũng là cách gọi ở đại học.
 
 Trên mặt đất lồi, nơi nằm ngang luôn là nơi thấp nhất. Thử giả sử ở đâu đó có chỗ thấp hơn. Hãy căng dây từ nơi nằm ngang đến chỗ thấp hơn ấy. Sợi dây xuống đều ngay từ đầu, mà mặt đất thì phải ở sát dây hoặc ở dưới dây. Vậy đất cũng phải xuống ngay từ quãng đầu tiên, và ít ra cũng dốc bằng dây. Nhưng thế thì ở đầu dây đất đâu còn nằm ngang. Ở đây độ dốc tại một nơi duy nhất quyết định cho cả vùng, chẳng cần đến độ cong, vòng tròn hay hàng rào.
 
@@ -108,7 +112,7 @@ Thung lũng dài có lồi không? Với bình phương $x^2$ thì tính ra đư
 
 $$(1-s)a^2+sb^2-\bigl((1-s)a+sb\bigr)^2=s(1-s)(a-b)^2,$$
 
-mà số này không bao giờ âm. Cộng những mặt đất như vậy lại, hoặc nhân chúng với một số dương, sợi dây vẫn ở phía trên. Vậy thung lũng $\frac12x^2+5y^2$ là lồi, và mọi tổng bình phương các độ lệch cũng lồi, như với chín cây cọc. Khi các đạo hàm cấp hai liên tục, còn có một phép thử bằng độ cong: mặt đất lồi khi và chỉ khi ở mọi nơi không hướng nào có độ cong âm. Ở đây ta tạm tin điều đó. Nó có trong cuốn sách một biến, và ta áp dụng nó cho từng lối đi thẳng.
+mà số này không bao giờ âm. Cộng những mặt đất như vậy lại, hoặc nhân chúng với một số dương, sợi dây vẫn ở phía trên. Vậy thung lũng $\frac12x^2+5y^2$ là lồi. Mọi tổng bình phương các độ lệch cũng lồi, như với chín cây cọc: đi từ đầu dây này đến đầu dây kia, mỗi độ lệch thay đổi đều từ một số $a$ đến một số $b$, nên dòng tính ở trên đúng cho bình phương của nó. Khi các đạo hàm cấp hai liên tục, còn có một phép thử bằng độ cong: mặt đất lồi khi và chỉ khi ở mọi nơi không hướng nào có độ cong âm. Ở đây ta tạm tin điều đó. Cuốn sách một biến có chứng minh cho từng lối đi thẳng.
 
 Cũng phải nói thêm một điều. Trên mặt đất lồi, nơi nằm ngang nào cũng tốt, nhưng chưa chắc đã có nơi nào nằm ngang. Mặt đất $e^x$ là lồi và cứ xuống mãi về phía tây. Còn xuống nhanh hay chậm là chuyện của hệ số bước, và ở đó các thung lũng hẹp vẫn khó chịu như thường.
 
@@ -124,13 +128,13 @@ Thế là ba người theo cùng một quy tắc đã đến ba nơi rất khác
 
 > **Hạ gradient:** $\mathbf x_{k+1}=\mathbf x_k-t\,\nabla f(\mathbf x_k)$ với hệ số bước $t>0$.
 >
-> **Hệ số cố định trong thung lũng:** cho ma trận $H$ xác định dương và $f(\mathbf x)=\frac12\mathbf x^{\mathsf T}H\mathbf x$. Gọi $\lambda_{\min}$ và $\lambda_{\max}$ là trị riêng nhỏ nhất và lớn nhất của $H$. Xuất phát từ đâu cũng đi về $\mathbf 0$ khi và chỉ khi $0<t<2/\lambda_{\max}$. Hệ số cố định tốt nhất là $t=2/(\lambda_{\min}+\lambda_{\max})$, và thừa số của nó là $(\lambda_{\max}-\lambda_{\min})/(\lambda_{\max}+\lambda_{\min})$.
+> **Hệ số cố định trong thung lũng:** cho ma trận $H$ xác định dương và $f(\mathbf x)=\frac12\mathbf x^{\mathsf T}H\mathbf x$. Gọi $\lambda_{\min}$ và $\lambda_{\max}$ là trị riêng nhỏ nhất và lớn nhất của $H$ (trong thung lũng dài là hai độ cong $1$ và $10$). Xuất phát từ đâu cũng đi về $\mathbf 0$ khi và chỉ khi $0<t<2/\lambda_{\max}$. Hệ số cố định tốt nhất là $t=2/(\lambda_{\min}+\lambda_{\max})$, và thừa số của nó là $(\lambda_{\max}-\lambda_{\min})/(\lambda_{\max}+\lambda_{\min})$.
 >
 > **Hàm lồi:** $f\bigl((1-s)\mathbf a+s\mathbf b\bigr)\le(1-s)f(\mathbf a)+sf(\mathbf b)$ với mọi $\mathbf a,\mathbf b$ và mọi $s$ từ $0$ đến $1$.
 >
 > **Nằm ngang là thấp nhất:** nếu hàm lồi $f$ khả vi và $\nabla f(\mathbf a)=\mathbf 0$ thì $f(\mathbf a)$ là giá trị nhỏ nhất của $f$.
 
-$\mathbf x_k$ là chỗ đứng sau $k$ bước, còn $\nabla f$ là mũi tên ghép từ các độ dốc ở đó. Các trị riêng của $H$ là độ cong theo chiều dọc và chiều ngang thung lũng, ở đây là $1$ và $10$. Đừng lẫn hệ số bước với độ dài của bước: quãng đường thật sự đi được là $t$ nhân với độ dài của mũi tên.
+$\mathbf x_k$ là chỗ đứng sau $k$ bước, còn $\nabla f$ là mũi tên ghép từ các độ dốc ở đó. Các trị riêng của $H$ là độ cong theo chiều dọc và chiều ngang thung lũng. Đừng lẫn hệ số bước với độ dài của bước: quãng đường thật sự đi được là $t$ nhân với độ dài của mũi tên.
 
 ## Sổ tay của Alice
 

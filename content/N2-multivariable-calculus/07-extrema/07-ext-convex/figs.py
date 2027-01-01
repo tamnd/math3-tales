@@ -17,9 +17,9 @@ TEXT = {
         titles=['The valley with the start at (4, 1). The steepest way down does not point to the well', 'The walks of Professor Abel, Alice and Oliver on the map', 'The height after each step for four strides', 'Two valleys with the best stride for each', 'A rope over a convex ground and over a ground with a hill', 'Three walks down on the map of the hut', 'The rule for the fog in four steps']),
     'vi': dict(
         map='bản đồ', space='nhìn từ phía nam', x='100 m về đông', y='100 m về bắc', down='xuống', well='giếng', start='xuất phát', who=['Giáo sư Abel, t = 0,01', 'Alice, t = 0,1', 'Oliver, t = 0,21'], steps='số bước', height='độ cao (10 m)', best='tốt nhất', far='sau 10 bước',
-        valley=['độ cong 1 và 10, t = 2/11', 'độ cong 1 và 2, t = 2/3'], factor=['mỗi bước còn lại 9/11 quãng đường', 'mỗi bước còn lại 1/3 quãng đường'], rope='sợi dây', hull=['mặt đất lồi', 'mặt đất không lồi'], low='nằm ngang và thấp nhất', not_low='nằm ngang, chưa thấp nhất', ends=['đến chỗ trũng', 'dừng ở đèo', 'ra khỏi bản đồ'],
+        valley=['độ cong 1 và 10, t = 2/11', 'độ cong 1 và 2, t = 2/3'], factor=['sau mỗi bước còn 9/11 quãng đường', 'sau mỗi bước còn 1/3 quãng đường'], rope='sợi dây', hull=['mặt đất lồi', 'mặt đất không lồi'], low='nằm ngang và thấp nhất', not_low='nằm ngang, chưa thấp nhất', ends=['đến chỗ trũng', 'dừng ở đèo', 'ra khỏi bản đồ'],
         road=[('Dò độ dốc', 'tại đây, bằng cây gậy'), ('Đi ngược lại', 'hệ số nhân độ dốc'), ('Đã xuống đủ?', 'chưa thì chia đôi'), ('Gần nằm ngang?', 'chưa thì dò lại')],
-        titles=['Thung lũng với chỗ xuất phát (4; 1). Hướng xuống dốc nhất không chỉ về phía cái giếng', 'Đường đi của Giáo sư Abel, Alice và Oliver trên bản đồ', 'Độ cao sau mỗi bước với bốn hệ số bước', 'Hai thung lũng, mỗi nơi một hệ số bước tốt nhất', 'Sợi dây trên mặt đất lồi và trên mặt đất có đồi', 'Ba lối đi xuống trên bản đồ nhà gỗ', 'Quy tắc đi trong mù gồm bốn việc']),
+        titles=['Thung lũng với chỗ xuất phát (4; 1). Hướng xuống dốc nhất không chỉ về phía cái giếng', 'Đường đi của giáo sư Abel, Alice và Oliver trên bản đồ', 'Độ cao sau mỗi bước với bốn hệ số bước', 'Hai thung lũng, mỗi nơi một hệ số bước tốt nhất', 'Sợi dây trên mặt đất lồi và trên mặt đất có đồi', 'Ba lối đi xuống trên bản đồ nhà gỗ', 'Quy tắc đi trong sương gồm bốn việc']),
 }
 
 
@@ -43,19 +43,22 @@ def first(t, num, lang):
     s.text(205, 312, t['x'], size=15)
     s.text(6, 52, t['y'], at='start', size=15)
     s.line(*q(4, 1), *q(0, 0), GREY, 2, '6 5')
-    s.arrow(*q(4, 1), *q(4 - .76, 1 - 1.9), BLUE, 4)
+    s.arrow(*q(4, 1), *q(3.6, 0), BLUE, 4)
     s.dot(*q(4, 1), ORANGE, 7)
     s.dot(*q(0, 0), INK, 6)
     s.rect(q(0, 0)[0] - 40, q(0, 0)[1] + 9, 80, 19, '#fff', r=4, opacity=.85)
     s.text(q(0, 0)[0], q(0, 0)[1] + 24, t['well'], size=14)
+    s.rect(q(4, 1)[0] + 4 - (36 if lang == 'vi' else 20), q(4, 1)[1] - 26, 72 if lang == 'vi' else 40, 17, '#fff', r=4, opacity=.85)
     s.text(q(4, 1)[0] + 4, q(4, 1)[1] - 12, t['start'], size=14, bold=True)
     a = 50 if lang == 'vi' else 44
-    s.rect(q(3.3, -.55)[0] - 18 - a, q(0, -.55)[1] - 14, a + 4, 19, '#fff', r=4, opacity=.85)
-    s.text(q(3.3, -.55)[0] - 16, q(0, -.55)[1], t['down'], BLUE, at='end', size=14, bold=True)
+    s.rect(q(3.7, 0)[0] - 18 - a, q(0, .2)[1] - 14, a + 4, 19, '#fff', r=4, opacity=.85)
+    s.text(q(3.7, 0)[0] - 16, q(0, .2)[1], t['down'], BLUE, at='end', size=14, bold=True)
     sp = land['Space'](470, 205, 36, 6.5, -24, 40)
     sp.surface(s, f, (-1, 5, -1.6, 1.6), 24, 0, 25)
     s.curve([sp(4 - 4 * k / 20, 1 - k / 20, f(4 - 4 * k / 20, 1 - k / 20)) for k in range(21)], GREY, 2)
-    s.curve([sp(4 - .4 * k / 10, 1 - k / 10, f(4 - .4 * k / 10, 1 - k / 10)) for k in range(11)], BLUE, 4)
+    way = [sp(4 - .4 * k / 10, 1 - k / 10, f(4 - .4 * k / 10, 1 - k / 10)) for k in range(11)]
+    s.curve(way[:9], BLUE, 4)
+    s.arrow(*way[8], *way[10], BLUE, 4, head=9)
     s.dot(*sp(4, 1, 13), ORANGE, 6)
     s.dot(*sp(0, 0, 0), INK, 5)
     s.save('01', lang, t['titles'][0])
@@ -94,7 +97,7 @@ def heights(t, num, lang):
         s.curve([q(k, z) for k, z in enumerate(way)], colour, 2.5)
         for k, z in enumerate(way):
             s.dot(*q(k, z), colour, 4)
-    for key, dy in (('small', 0), ('good', -4), ('best', 12), ('long', 0)):
+    for key, dy in (('small', 0), ('good', -12), ('best', 6), ('long', 0)):
         colour, word = names[key]
         end = float(f(*walk(STEPS[key], 10)[-1]))
         word = 't = ' + (word.replace('.', ',') if lang == 'vi' else word) + (f' ({t["best"]})' if key == 'best' else '')
