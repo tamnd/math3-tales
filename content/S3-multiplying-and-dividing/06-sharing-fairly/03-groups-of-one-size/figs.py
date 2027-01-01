@@ -3,7 +3,7 @@
 The bubble of Rufus has only the two numbers that one could hear, 15 and 3, and later 18 and 3. Numbers need no language.
 """
 import kit
-from landing import CREAM, DARK, INK, RUST
+from landing import CREAM, INK, RUST
 from market import RIBBONS, STRAW, basket, cloth, egg, guest, hall, hen, market_goose, table
 from sheet import Sheet, both
 
