@@ -133,3 +133,35 @@ def sea_map(s, x, y, wide, high, low, top, step, size=20):
         s.text(at(n)[0], y + high - size * .4, big(n), size=size, bold=True)
     s.line(x + 6, at(low)[1], x + wide - 6, at(low)[1], '#6d98ad', 2, '8 7')
     return at
+
+
+# ---- post and kitchen
+def letter(x, y, k=1.0, turn=0):
+    """A closed letter of 44 x 28, its middle at (x, y)."""
+    return _at(x, y, k, '<path d="M-22 -14 H22 V14 H-22 Z" fill="#fffdf7"/><path d="M-22 -14 L0 4 L22 -14" fill="none"/><circle cx="0" cy="3" r="3.6" fill="#c2410c" stroke="none"/>', turn, line=1.7)
+
+
+def heap(x, y, rows, k=1.0):
+    """A heap of letters that stands on y, with rows letters in the lowest layer. It shows that there are many, and nobody counts them."""
+    out = ''
+    for r in range(rows):
+        for i in range(rows - r):
+            out += letter(round(x + (i - (rows - r - 1) / 2) * 38 * k, 1), round(y - 14 * k - r * 17 * k, 1), k, (i * 37 + r * 53) % 29 - 14)
+    return out
+
+
+def bag(x, y, k=1.0, words='', full=1.0, wide=100, high=110):
+    """A post bag with a strap. It stands on y with its middle at x. words: what is written on it. full: below 1 its upper part sags."""
+    sag = (1 - full) * 26
+    return _at(x, y, k, f'<path d="M{-wide * .3} {-high + sag} Q0 {-high - 46} {wide * .3} {-high + sag}" fill="none" stroke="#6b4423" stroke-width="6"/>'
+               f'<path d="M{-wide / 2 + 6} {-high + sag} Q0 {-high + 2.2 * sag + 6} {wide / 2 - 6} {-high + sag} Q{wide / 2 + 10} {-high * .4} {wide / 2} -6 Q{wide / 2 - 2} 0 {wide / 2 - 10} 0 H{-wide / 2 + 10} Q{-wide / 2 + 2} 0 {-wide / 2} -6 Q{-wide / 2 - 10} {-high * .4} {-wide / 2 + 6} {-high + sag} Z" fill="#c98f4e"/>'
+               + (f'<rect x="{-len(words) * 8 - 7}" y="{-high * .56}" width="{len(words) * 16 + 14}" height="34" rx="4" fill="{CREAM}"/><text x="0" y="{-high * .56 + 25}" font-size="24" font-weight="600" text-anchor="middle" fill="{INK}" stroke="none">{words}</text>' if words else ''))
+
+
+def tune(x, y, k=1.0, turn=0):
+    """One note of a song."""
+    return _at(x, y, k, f'<ellipse cx="0" cy="0" rx="7" ry="5" transform="rotate(-20)" fill="{INK}"/><path d="M6 -2 V-28 q3 9 11 12" fill="none" stroke-width="3"/>', turn)
+
+
+def potato(x, y, k=1.0, turn=0, peeled=True):
+    return _at(x, y, k, f'<ellipse rx="13" ry="9.5" fill="{"#f2dc94" if peeled else "#b98a55"}"/>' + ('' if peeled else '<path d="M-5 -2 h2 M4 2 h2 M2 -5 h1"/>'), turn, line=1.5)
