@@ -35,9 +35,9 @@ It goes quiet in there. One hen puts her head under her wing.
 
 ![What do the hens think of this note?](figs/04-en.svg)
 
-"Four hundred and sixteen?" says Alice. "That is more than four big trays!" The curtain does not even have as many pockets as one big tray, and a big tray has a hundred nests.
+"Four hundred and sixteen?" says Alice. A big tray holds a hundred eggs. "That is more than four big trays!" And the curtain does not even have enough pockets for one.
 
-Something is wrong, but Oliver has calculated with great care. Where is the mistake? What do *you* think?
+Something is wrong, but Oliver has calculated with great care. Where is the mistake? Can *you* find it?
 
 Quin lays twenty-eight eggs on the table. Two racks of ten are full, and eight eggs are loose. Beside them she lays the same again.
 
@@ -45,13 +45,15 @@ Quin lays twenty-eight eggs on the table. Two racks of ten are full, and eight e
 
 Oliver looks at the racks for a long time. "My two was not a two," he says. "It was twenty!"
 
-Twenty and twenty is forty. Eight and eight is sixteen. Forty and sixteen is fifty-six.
+![Ten loose eggs have gone into a rack. How many racks are full now, and how many eggs are loose?](figs/06-en.svg)
+
+Twenty and twenty is forty. Eight and eight is sixteen. Ten of the sixteen fill one more rack, and six are left over. Five full racks and six eggs are fifty-six.
 
 He fetches the eggs that are missing. Now there are eight eggs in each of the seven rows. Seven times eight is fifty-six. Nobody has counted them one by one, and nobody had to.
 
 *An eight is a two, doubled and doubled again.*
 
-![Which line is two columns long? Which one goes along the whole curtain?](figs/06-en.svg)
+![Which line is two columns long? Which one goes along the whole curtain?](figs/07-en.svg)
 
 ::: {.verse}
 **The Curtain**
@@ -66,20 +68,20 @@ He fetches the eggs that are missing. Now there are eight eggs in each of the se
 
 Oliver brings the hens a new note. The head comes out from under the wing.
 
-In front of the wagon the donkey turns round once more before it goes. It looks at the fifty-six eggs, and the fifty-six eggs look at the donkey. After that it goes round each stone, and not over it.
+In front of the wagon the donkey turns round once more before it goes. It looks at the fifty-six eggs, and the fifty-six eggs look at the donkey. All the way to the next town it walks round every single stone.
 
-![How many eggs look at the donkey from the top row?](figs/07-en.svg)
+![How many eggs look at the donkey from the top row?](figs/08-en.svg)
 
 ## Now you
 
 Make a small curtain of paper.
 
-1. Lay the sheet in front of you and fold the right half to the back. Do that once more. Now you see a narrow strip.
+1. Lay the sheet in front of you with a long side at the bottom. Fold the right half to the back. Do that once more. Now you see a narrow strip.
 2. Draw seven rows on it, with two dots in each row. How many dots are there?
 3. Open the sheet once. Say how many dots there will be when the new half is full. Then draw them.
 4. Open it again. Say the number first, and then draw.
 
-![On the last sheet one half is still empty. How many dots will there be at the end?](figs/08-en.svg)
+![On the last sheet one half is still empty. How many dots will there be at the end?](figs/09-en.svg)
 
 Fold it up again when you have finished. Show somebody the narrow strip, and let them guess what is inside.
 
@@ -101,14 +103,14 @@ Fold it up again when you have finished. Show somebody the narrow strip, and let
 
 ## For the grown-up
 
-**The idea.** With the twos and with doubling, your child can get the fours and the eights. That makes seven times eight, a fact that is hard to keep in the head, two small steps: 14, 28, 56. A child who writes 8 × 7 means the same number. Ask which rows or columns it is thinking of.
+**The idea.** With the twos and with doubling, your child can get the fours and the eights. Seven times eight is hard to keep in the head. Here it turns into small steps: 14, 28, 56. If your child writes 8 × 7, the number is the same. Say: "Show me your groups on the curtain."
 
-**If it goes wrong.** Oliver's note shows a slip that can happen to your child too: double 28 is written as 4 and 16. Lay 28 with tens, for example ten beans in a cup. Ask: "How many cups are there, and how many loose beans?" If your child stops one step too early, ask how often the curtain was opened.
+**If it goes wrong.** Oliver's note shows a slip that can happen to your child too: double 28 is written as 4 and 16. Lay 28 with tens, for example ten beans in a cup. Lay the same again beside it. Ask: "How many cups are there, and how many loose beans? Can you fill one more cup?" If your child stops one step too early, ask how often the curtain was opened.
 
 **Tomorrow.** Call out a number from three to nine at breakfast. One of you says two times the number, the next one doubles, and the third one doubles again: nine, eighteen, thirty-six, seventy-two. With two people you take turns.
 
 ## History notes
 
-**The scribe who doubled.** About 3600 years ago a scribe called Ahmes lived in Egypt. He copied a whole roll of sums, and it still exists, in the British Museum in London. In his time people multiplied large numbers like Quin with her curtain. They wrote the number down, doubled it, and doubled the result again. From 59 they came to 118, then to 236, then to 472. When they had enough lines, they picked out the ones that they needed and added them up. So they found 41 times 59 and needed only the twos for it.
+**The scribe who doubled.** About 3600 years ago a scribe called Ahmes lived in Egypt. He copied a whole roll of sums, and it still exists, in the British Museum in London. In his time people multiplied large numbers like Quin with her curtain. They wrote the number down, doubled it, and doubled the result again. You can do it too. How much is six times seven? One seven is 7. Two sevens are 14. Four sevens are 28. Two and four are six, so add the lines for two and for four: 14 and 28 are 42. That is six times seven, and you needed only doubling and adding for it.
 
 *Source: J. J. O'Connor and E. F. Robertson, Mathematics in Egyptian Papyri, MacTutor, University of St Andrews, mathshistory.st-andrews.ac.uk, opened on 1 January 2027.*

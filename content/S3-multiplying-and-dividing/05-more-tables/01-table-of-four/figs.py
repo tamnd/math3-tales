@@ -64,20 +64,28 @@ def can(x, y, k=1.0, turn=0):
             '<path d="M-20 0 V-22 Q-20 -34 0 -38 Q20 -34 20 -22 V0 Z" fill="#9fb0b5"/><path d="M-20 -26 Q-40 -24 -20 -6" fill="none" stroke-width="5"/></g>')
 
 
+def wagon(s, x, y, k, back=0):
+    """Carts from the side, the first one at x and a second one at back. The far wheel looks out behind the near one."""
+    for a in (x, back):
+        if a:
+            s.add(''.join(f'<circle cx="{a + 17 * k:.1f}" cy="{y - 37 * k:.1f}" r="{26 * k:.1f}" fill="none" stroke="{colour}" stroke-width="{w * k:.1f}"/>' for colour, w in ((DARK, 8), ('#8f7a5c', 5))))
+            s.add(cart(a, y, k))
+
+
 TEXT = {
     'en': dict(eeek='Eeek!', times2='9 × 2 = 18', times4='9 × 4 = 36', front='in front', behind='behind',
                t1='Nine carts in a row from above, each with a wheel at the left and a wheel at the right. The cat watches from the roof',
                t2='Quin and her donkey in the yard. A second cart hangs behind the first one',
-               t3='The donkey pulls two carts. A sound comes from the wheel of the cart behind, and the cat sneaks up to it',
+               t3='The donkey pulls two carts, and Oliver stands beside the front one with his oil can. A sound comes from the wheel of the cart behind, and the cat sits there',
                t4='Two rows of nine carts from above. The wheels of the front row have yellow drops of oil, and the wheels behind have none',
-               t5='The two rows again, now with all drops. 18 wheels in front, 18 wheels behind, 36 wheels together',
+               t5='The two rows again, now with all drops. 18 wheels in front, 18 wheels behind, 36 wheels together. Alice points at one pair of carts that has a frame round it',
                t6='The cat sits in front of a wheel and waits', t7='Nine pairs of beans in a row, and below them three pairs'),
     'vi': dict(eeek='Kííít!', times2='2 × 9 = 18', times4='4 × 9 = 36', front='hàng trước', behind='hàng sau',
                t1='Chín chiếc xe xếp một hàng, nhìn từ trên xuống, mỗi xe có một bánh bên trái và một bánh bên phải. Mèo ngồi trên mái nhìn xuống',
                t2='Bác Quin và con lừa trong sân. Sau chiếc xe thứ nhất có thêm một chiếc xe nữa',
-               t3='Con lừa kéo hai chiếc xe. Tiếng kêu phát ra từ bánh của chiếc xe sau, và mèo rón rén lại gần',
+               t3='Con lừa kéo hai chiếc xe, Oliver đứng cạnh xe trước, tay cầm bình dầu. Tiếng kêu phát ra từ bánh của chiếc xe sau, mèo ngồi ngay ở đó',
                t4='Hai hàng xe, mỗi hàng chín chiếc, nhìn từ trên xuống. Bánh xe hàng trước có giọt dầu vàng, bánh xe hàng sau chưa có',
-               t5='Vẫn hai hàng xe ấy, bánh nào cũng có dầu. Hàng trước 18 bánh, hàng sau 18 bánh, tất cả 36 bánh',
+               t5='Vẫn hai hàng xe ấy, bánh nào cũng có dầu. Hàng trước 18 bánh, hàng sau 18 bánh, tất cả 36 bánh. Alice chỉ vào hai chiếc xe nối nhau trong khung đỏ',
                t6='Mèo ngồi chờ trước một bánh xe', t7='Chín đôi hạt đậu xếp thành một hàng, bên dưới mới có ba đôi'),
 }
 
@@ -92,39 +100,42 @@ def draw(lang, t, num):
 
     s = Sheet(700, 360)
     yard(s, 220)
-    s.add(cart(385, 330, .95), cart(160, 330, .95), donkey(560, 330, 1), guest('quin', 290, 346, 1.25, -1, -30))
+    wagon(s, 385, 330, .95, 160)
+    s.add(donkey(560, 330, 1), guest('quin', 278, 346, 1.25, -1, -30))
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 360)
     yard(s, 220, False)
-    s.add(kit.person('oliver', 320, 306, 1.35, -1, 20), can(262, 218, .8, 150))
-    s.add(cart(400, 325, .95), cart(190, 325, .95), donkey(575, 325, 1))
-    s.add(f'<path d="M84 296 C100 260 118 250 128 268 M66 276 C82 232 112 218 132 236" fill="none" stroke="{RUST}" stroke-width="5" stroke-linecap="round"/>')
-    s.text(96, 212, t['eeek'], RUST, size=38, bold=True)
-    s.add(kit.cat(62, 346, 1.15, '#26241f', 1))
+    wagon(s, 400, 318, .95, 190)
+    s.add(donkey(575, 318, 1), kit.person('oliver', 312, 346, 1.35, 1, -50), can(352, 300, .8))
+    s.add(f'<path d="M196 250 L198 222 M222 256 L236 232 M170 254 L158 230" fill="none" stroke="{RUST}" stroke-width="5" stroke-linecap="round"/>')
+    s.text(198, 206, t['eeek'], RUST, size=38, bold=True)
+    s.add(kit.cat(104, 348, 1.15, '#26241f', 1))
     s.save('03', lang, t['t3'])
 
     for name, oiled in (('04', FRONT), ('05', FRONT | BEHIND)):
-        s = Sheet(700, 222 if name == '04' else 332)
+        s = Sheet(700, 222 if name == '04' else 392)
         sand(s)
         top = 0 if name == '04' else 48
         row(s, top + 168, 2, oiled)
         row(s, top + 89, 1, oiled)
         if name == '05':
             label(s, 110, 30, t['times2'], 26)
-            label(s, 110, 288, t['times2'], 26)
+            label(s, 110, 300, t['times2'], 26)
             s.text(300, 39, t['front'], size=24)
-            s.text(300, 297, t['behind'], size=24)
-            label(s, 560, 288, t['times4'], 32)
+            s.text(110, 352, t['behind'], size=24)
+            label(s, 560, 300, t['times4'], 32)
             n = 5
             x = FIRST + PITCH * (n - 1)
-            s.rect(x - 36, top + 30, 72, 174, 'none', CREAM, 9, r=14)
-            s.rect(x - 36, top + 30, 72, 174, 'none', RUST, 5, r=14)
+            s.rect(x - 37, top + 30, 74, 176, 'none', CREAM, 7.5, r=14)
+            s.rect(x - 37, top + 30, 74, 176, 'none', RUST, 4, r=14)
+            s.add(kit.person('alice', x - 44, 384, 1, 1, 48))
         s.save(name, lang, t['t4' if name == '04' else 't5'])
 
     s = Sheet(700, 300)
     yard(s, 150, False)
-    s.add(cart(430, 262, 1.5, 1), kit.cat(250, 276, 1.9, '#26241f', 1))
+    wagon(s, 430, 262, 1.5)
+    s.add(kit.cat(250, 276, 1.9, '#26241f', 1))
     s.save('06', lang, t['t6'])
 
     s = Sheet(700, 200)

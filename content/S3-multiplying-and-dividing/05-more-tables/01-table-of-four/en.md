@@ -7,7 +7,7 @@ by: "The left wheel of the last cart"
 
 Nine carts stand in the yard behind the Egg Market. When one of them rolls, it squeaks.
 
-A cart has two wheels, one at the left and one at the right. Euclid the cat can see them all, because he sits on the roof. He is very interested in these carts. For a cat, a thing that squeaks is a mouse.
+A cart has two wheels, one at the left and one at the right. If you stand beside it, the far one is half hidden. Euclid the cat can see them all, because he sits on the roof. He is very interested in these carts. For a cat, a thing that squeaks is a mouse.
 
 ![The nine carts, seen from the roof. How many wheels are there?](figs/01-en.svg)
 
@@ -15,11 +15,11 @@ The carts belong to Quin the carter. She says little to people and a lot to her 
 
 Oliver counts along the row in twos. Nine times two is eighteen. So he puts eighteen drops of oil into the can. He counts each one aloud, and it takes a long time.
 
-Meanwhile Quin has been behind the hen house, and nine more carts are standing there. She hooks one of them to the first cart. *And the same again behind*, she says to the donkey.
+Meanwhile Quin has been behind the hen house, and nine more carts are standing there. She hooks one of them to the first cart. "*And the same again behind*," she says to the donkey.
 
 ![What has the first cart got now?](figs/02-en.svg)
 
-She goes to the second cart. *And the same again behind.* So it goes on to the end of the row, and no cart is left out.
+She goes to the second cart. "*And the same again behind.*" So it goes on to the end of the row, and no cart is left out.
 
 Now Oliver comes out with his can. He walks along the front. Drip, drip, drip. Each wheel gets its drop, and after the last one the can is empty. Oliver is proud. There is not one drop too many.
 
@@ -43,13 +43,13 @@ Then she turns round. Each cart has one cart behind it, and that one has just as
 
 "*And the same again behind*," says Alice.
 
-Eighteen in front, and eighteen behind. Oliver fetches eighteen drops more, and he needs each one of them. Eighteen and eighteen is thirty-six.
+Eighteen in front, and eighteen behind. Oliver fetches eighteen drops more, and he needs each one of them. Eighteen and eighteen is thirty-six. To take a number and then the same number again is to **double** it. Double eighteen is thirty-six.
 
 Two carts that hang together are a wagon, and a wagon has four wheels. Nine wagons stand in the yard. Nine times four is thirty-six.
 
 ![Put your finger on one whole wagon. Where are two wheels, and where are two more?](figs/05-en.svg)
 
-Oliver is a little surprised. Nobody has taught him the fours, and he knows them.
+Oliver is a little surprised. He has only ever learnt the twos. And now he can do the fours!
 
 *A four is a two and the same two again.*
 
@@ -64,29 +64,29 @@ Oliver is a little surprised. Nobody has taught him the fours, and he knows them
 | Fours are but double the twos that you know.
 :::
 
-Now the donkey pulls the first wagon once round the yard. One hears only its feet.
+Now the donkey pulls the first wagon once round the yard. You can hear nothing but its feet.
 
-Euclid sits down before the last wheel. The mouse was in there, he heard it himself. Some time it must come out.
+Euclid sits down before the last wheel. The mouse was in there, he heard it himself. It must come out one day.
 
 ![What is Euclid waiting for?](figs/06-en.svg)
 
 ## Now you
 
-Take a heap of dry beans or buttons. If a very small child is at the table, take spoons. An adult keeps count of them.
+Take 36 dry beans or buttons. If a very small child is at the table, draw dots on paper instead, because small things end up in small mouths.
 
 1. Lay nine pairs in a row, with a gap after each pair. How many are they? Count in twos.
 2. Below each pair lay the same again. Before you finish, say how many there will be.
-3. Somebody puts a book on some of the columns. Look at the first row that is left, and then say how many there are in both rows.
+3. Somebody lays a book over the whole second row, and a hand over some pairs of the first row. The pairs below the hand do not count now. Look at the pairs that you still see. Say how many beans they are, and then how many they are together with those below them.
 
-![The second row is not ready yet. How many beans will lie there at the end?](figs/07-en.svg)
+![The second row is not ready yet. How many beans will lie in the two rows together at the end?](figs/07-en.svg)
 
-If six columns are left, you see twelve in the first row. And the same again behind.
+If you still see six pairs, they are twelve beans. And the same again below.
 
 ## The mathematical secret
 
 > Each group of four is two and two. So the fours are the twos taken two times: 18 and 18 are 36.
 
-To take a number two times is called to **double** it. You know 9 × 2 = 18. Double it, and you have 9 × 4 = 36.
+You know 9 × 2 = 18. Double it, and you have 9 × 4 = 36.
 
 ## Think about it
 
@@ -95,7 +95,7 @@ To take a number two times is called to **double** it. You know 9 × 2 = 18. Dou
 3. Nine donkeys stand in the yard. Must you count their legs from the start?
 
 ::: {.answers}
-**Answers.** *Nine pairs of beans.* 18 in the first row, and 36 in both. 1. Ten in front, and ten more behind, so 20. 2. The wheels behind. Fourteen are only the front ones. Double 14 is 28. 3. No. Each donkey has two legs in front and the same again behind. Nine donkeys have 36 legs, like the nine wagons.
+**Answers.** *The carts.* Nine carts have 18 wheels. *The beans.* 18 in the first row, and 36 in the two rows together. 1. Ten in front, and ten more behind, so 20. 2. The wheels behind. Fourteen are only the front ones. Double 14 is 28. 3. No. Each donkey has two legs in front and the same again behind. Nine donkeys have 36 legs, like the nine wagons.
 :::
 
 ## For the grown-up
@@ -108,6 +108,6 @@ To take a number two times is called to **double** it. You know 9 × 2 = 18. Dou
 
 ## History notes
 
-**The other Alice and the table of four.** In an old English book a girl called Alice falls down a rabbit hole. Everything is so strange there that she wants to know if she is still herself. So she says the table of four: "four times five is twelve, and four times six is thirteen". Oh dear, she says, she will never get to twenty at that rate. You can help her. Five twos are ten, and the same again is twenty. She was there already.
+**The other Alice and the table of four.** In an old English book a girl called Alice falls down a rabbit hole. Everything is so strange there that she wants to know if she is still herself. So she says the table of four: "four times five is twelve, and four times six is thirteen". Oh dear, she says, she will never get to twenty at that rate. You can help her. Four rows of five are as many as five rows of four. And five fours you can do: five twos are ten, and the same again is twenty. She was there already.
 
 *Source: Lewis Carroll, Alice's Adventures in Wonderland, chapter 2, Project Gutenberg, gutenberg.org, opened on 1 January 2027.*

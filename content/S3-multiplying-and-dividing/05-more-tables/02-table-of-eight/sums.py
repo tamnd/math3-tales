@@ -18,4 +18,4 @@ if __name__ == '__main__':
     assert opened(7, 3) == 7 * 16 == 56 + 56 == 112             # question 3
     assert [opened(9, n) for n in range(3)] == [18, 36, 72]     # the help for the adult
     assert all(n * 8 == 2 * (2 * (n * 2)) for n in range(1, 11))
-    assert [59 * 2 ** i for i in range(4)] == [59, 118, 236, 472] and 59 * (32 + 8 + 1) == 59 * 41 == 2419   # Ahmes
+    assert [7 * 2 ** i for i in range(3)] == [7, 14, 28] and 14 + 28 == 7 * (2 + 4) == 42   # the scribe
