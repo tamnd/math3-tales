@@ -9,7 +9,7 @@ from sums import HAT_WAYS, HOLE, PLACES, arrows, ball, cross, dot
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 from round import LINEN, RoundTent, tent  # noqa: E402
-from space import Space, add, steps  # noqa: E402
+from space import Space, add, small, steps  # noqa: E402
 
 GREEN = '#3f7d4e'
 TEXT = {
@@ -21,7 +21,7 @@ TEXT = {
               ('The length', 'the size of the piece'), ('The board', 'its gap shrinks faster'), ('The nose', 'a tip has no pole')],
         titles=['Two tents from the side with seven spines each: on the left Oliver and a tent whose spines all stand upright, on the right a tent whose spines stand square to the cloth, and a lady from the Friends of the Hedgehog',
                 'On the left the tent with the two thread arrows at the hole and the green pole (2, 2, 1), on the right the thread v = 2 from the side, where the green pole stands at a right angle to the arrow and the upright pole does not',
-                'The tent with three pieces of a board at (0, 0), (1, 2) and (2, 2) and the green pole on each: the steeper the place, the longer the pole',
+                'The tent with three pieces of a board at (0, 0), (1, 2) and (2, 2) and the green pole on each: two sides of each board are the thread arrows, and the steeper the place, the longer the pole',
                 'The three pieces laid flat with their areas 1, 2.45 and 3, and beside each the pole with the same length',
                 'The thread v = 2 from the side near the hole with the board: at a step of 1 the gap is 0.5, at a step of one half it is 0.125',
                 'On the left the ball with spines that all point away from its middle, on the right the pointed hat with four arrows that run down from its tip',
@@ -34,7 +34,7 @@ TEXT = {
               ('Độ dài', 'bằng diện tích mảnh'), ('Tấm ván', 'khe hở nhỏ đi nhanh hơn'), ('Cái mũi', 'đỉnh nhọn không có sào')],
         titles=['Hai chiếc lều nhìn từ bên cạnh, mỗi chiếc bảy cái gai: bên trái là Oliver và chiếc lều có gai đều dựng thẳng đứng, bên phải là chiếc lều có gai vuông góc với vải và một bà của Hội những người yêu nhím',
                 'Bên trái là chiếc lều với hai mũi tên dọc hai sợi chỉ ở lỗ thủng và cây sào xanh lá (2; 2; 1), bên phải là sợi v = 2 nhìn từ bên cạnh, cây sào xanh lá vuông góc với mũi tên còn cây sào thẳng đứng thì không',
-                'Chiếc lều với ba mảnh ván ở (0; 0), (1; 2) và (2; 2) và cây sào xanh lá trên mỗi mảnh: chỗ càng dốc thì sào càng dài',
+                'Chiếc lều với ba mảnh ván ở (0; 0), (1; 2) và (2; 2) và cây sào xanh lá trên mỗi mảnh: hai cạnh của ván là hai mũi tên dọc sợi chỉ, chỗ càng dốc thì sào càng dài',
                 'Ba mảnh được đặt nằm phẳng với diện tích 1, 2,45 và 3, bên cạnh mỗi mảnh là cây sào dài đúng bằng con số ấy',
                 'Sợi v = 2 nhìn từ bên cạnh ở gần lỗ thủng cùng với tấm ván: đi một bước dài 1 thì khe hở là 0,5, đi nửa bước thì khe hở là 0,125',
                 'Bên trái là quả bóng với những cái gai đều chỉ ra xa tâm, bên phải là cái nón nhọn với bốn mũi tên chạy từ đỉnh xuống',
@@ -70,13 +70,13 @@ def brushes(t, num):
 def two(t, num):
     s = Sheet(700, 400)
     s.text(175, 24, t['tent'], bold=True), s.text(500, 24, t['side'], bold=True)
-    p = RoundTent(s, 185, 282, 47, 72)
+    p = RoundTent(s, 160, 282, 47, 72)
     p.skin(), p.threads((2,), 3), p.outline()
     hole = tent(*HOLE)
     a, b = arrows(*HOLE)
     for way, name, dx in ((a, 'u', -8), (b, 'v', 9)):
         tip = add(hole, way, .5)
-        p.arrow(hole, tip, INK, 3, 12), p.text(tip, name, dx, 20, bold=True, italic=True)
+        p.arrow(hole, tip, INK, 3, 12), small(s, p(*tip)[0] + dx, p(*tip)[1] + 20, 'r', name)
     p.arrow(hole, add(hole, cross(a, b), .5), GREEN, 5, 15)
     x, y = p(*add(hole, cross(a, b), .5))
     s.text(x + 4, y - 12, pair(cross(a, b), num), GREEN, bold=True)
@@ -93,16 +93,19 @@ def two(t, num):
 
 def three(t, num):
     s = Sheet(700, 420)
-    p = RoundTent(s, 300, 300, 60, 72)
+    p = RoundTent(s, 270, 304, 62, 110)
     p.skin(), p.threads((-2, -1, 0, 1, 2), 1.1), p.outline()
     for place in PLACES:
         a, b = arrows(*place)
         at, n = tent(*place), cross(a, b)
-        corners = [add(add(at, a, i * .5), b, j * .5) for i, j in ((-.5, -.5), (.5, -.5), (.5, .5), (-.5, .5))]
+        corners = [add(add(at, a, i * .5), b, j * .5) for i, j in ((0, 0), (.5, 0), (.5, .5), (0, .5))]
         s.poly([p(*c) for c in corners], ORANGE, INK, 1.5, .55)
+        p.arrow(at, corners[1], INK, 3, 11), p.arrow(at, corners[3], INK, 3, 11)
         p.arrow(at, add(at, n, .5), GREEN, 5, 14), p.dot(at, INK, 4)
         x, y = p(*add(at, n, .5))
-        s.text(x + (0 if place == (0, 0) else 10), y + (-12 if place == (0, 0) else 4), t['pole'] + ' ' + pair(n, num), GREEN, at='middle' if place == (0, 0) else 'start', size=15, bold=True)
+        s.text(x + 14 if place == (0, 0) else 520, y + 4, t['pole'] + ' ' + pair(n, num), GREEN, at='start', size=15, bold=True)
+        if place != (0, 0):
+            s.line(x + 6, y, 512, y, GREEN, 1.2, '3 4')
     return s
 
 
@@ -161,7 +164,7 @@ def ball_hat(t, num):
         if dot(a, p.eye) >= 0:
             p.line(a, b, GREEN, 4), p.dot(a, INK, 2.5)
     s.text(190, 54, t['top'], GREEN, size=15)
-    h = Space(s, 520, 296, 78, 28, 22)
+    h = Space(s, 520, 282, 80, 45, 12)
     h.cloth(lambda r, th: (r * cos(th), r * sin(th), 2 - r), steps(0, 2, 6), steps(0, 2 * pi, 32), LINEN, edge='none', width=0)
     seen = [th for th in steps(0, 2 * pi, 720) if cos(th) * h.eye[0] + sin(th) * h.eye[1] + h.eye[2] > 0]
     start = next(i for i, th in enumerate(seen) if seen[i - 1] != th and (th - seen[i - 1]) % (2 * pi) > .1)
@@ -169,8 +172,10 @@ def ball_hat(t, num):
     h.curve([(0, 0, 2)] + rim + [(0, 0, 2)], INK, 2)
     for way in HAT_WAYS:
         hidden = way[0] * h.eye[0] + way[1] * h.eye[1] + h.eye[2] < 0
-        h.line((0, 0, 2), add((0, 0, 2), way), GREY if hidden else INK, 2 if hidden else 3.5, '4 5' if hidden else '')
-        if not hidden:
+        if hidden:
+            h.line((0, 0, 2), add((0, 0, 2), way, .93), INK, 3, '6 5')
+            h.arrow(add((0, 0, 2), way, .9), add((0, 0, 2), way), INK, 3, 12)
+        else:
             h.arrow((0, 0, 2), add((0, 0, 2), way), INK, 3.5, 12)
     h.dot((0, 0, 2), ORANGE, 8)
     s.text(520, h(0, 0, 2)[1] - 22, t['tip'], ORANGE, size=15, bold=True)

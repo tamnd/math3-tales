@@ -90,7 +90,11 @@ if __name__ == '__main__':
         n = cross(*ball_arrows(phi, theta))
         place = ball(phi, theta)
         assert all(isclose(x, 2 * sin(phi) * y, abs_tol=1e-12) for x, y in zip(n, place, strict=True)) and isclose(hypot(*n), 4 * sin(phi), abs_tol=1e-12)
-    assert hypot(*cross(*ball_arrows(0, 1))) == 0
+    assert hypot(*cross(*ball_arrows(0, 1))) == 0 and hypot(*cross(*ball_arrows(pi, 1))) < 1e-12
+    # the area of the board is the length of the pole with last number 1, for its shadow on the ground is one square
+    assert all(cross(*arrows(u, v))[2] == 1 for u, v in PLACES)
+    # the gap in every direction
+    assert all(board(2 + h, 2 + k) - height(2 + h, 2 + k) == (h * h + k * k) / 2 for h in BOARD_STEPS for k in BOARD_STEPS)
     assert isclose(hypot(*cross(*ball_arrows(pi / 2, 1))), 4) and isclose(4 * sin(pi / 6), 2)
     # the hat: no pole is square to all four ways
     assert [n for n in found if all(dot(n, w) == 0 for w in HAT_WAYS)] == [(0, 0, 0)]
