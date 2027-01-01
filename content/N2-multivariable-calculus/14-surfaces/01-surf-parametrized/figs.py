@@ -1,6 +1,6 @@
 """The seven pictures of N2 14.1, drawn from the numbers in sums.py."""
 import sys
-from math import pi, sin, sqrt
+from math import pi, sqrt
 from pathlib import Path
 
 import kit
@@ -9,16 +9,16 @@ from sums import HOLE, PROFILES, ball, turned
 
 sys.path.append(str(Path(__file__).resolve().parents[1]))
 from round import LINEN, RoundTent, tent  # noqa: E402
-from space import Space, steps  # noqa: E402
+from space import Space, small, steps  # noqa: E402
 
 TEXT = {
     'en': dict(
-        before='when Oliver measured', after='when he came back', east='east', north='north', up='up', flat='the cloth on the grass', stands='the tent', hole='hole',
+        before='when Oliver measured', after='when he came back', east='east', north='north', up='up', flat='the cloth on the grass', heap='the cloth in the shade', stands='the tent', hole='hole',
         bluekey='u is the same', orangekey='v is the same', cut='the thread v = 2 from the side', high='height', tilt='tilt φ', turn='turn θ', top='the edge φ = 0', seam='the edges θ = 0 and 360°', seamline='the seam',
         names=['ball', 'wall', 'hat', 'tyre'], line='turned', cloth='the cloth', after2='in space', place='both are here',
         road=[('A place in the air', 'the cloth has gone'), ('Two numbers', 'u and v name a thread'), ('A rule', 'from cloth to space'),
               ('Two arrows', 'the speeds on the threads'), ('The edge', 'a point, or a seam'), ('A rope', 'two arrows, one line')],
-        titles=['On the left Nell beside the standing tent with a hole at a height of half a metre, on the right the cloth flat on the grass and Oliver, who holds a patch into the air at the same height',
+        titles=['On the left Nell and Oliver beside the standing tent with a hole at a height of half a metre, on the right the cloth in a heap with its hole, and Oliver, who holds a patch into the air where the hole was',
                 'On the left the round cloth seen from above with threads at each whole number and the hole at (2, 2), on the right the tent with the same threads and the same hole',
                 'On the left the tent with the two threads through the hole and an arrow along each, on the right the thread v = 2 as a curve of the height 2.5 less half of u squared, with a slope of −2 at u = 2',
                 'A rectangle of cloth with the tilt from 0 to 180 degrees and the turn from 0 to 360 degrees, and the ball that it makes: the upper edge becomes one point, the left and the right edge become one line',
@@ -26,12 +26,12 @@ TEXT = {
                 'A square of cloth with the places (1, 2) and (2, 1), and the single line in space on which both come to (3, 3, 0)',
                 'Six boxes: a place in the air, two numbers, a rule, two arrows, the edge, a rope']),
     'vi': dict(
-        before='lúc Oliver đo', after='lúc cậu quay lại', east='đông', north='bắc', up='lên cao', flat='tấm vải trên cỏ', stands='chiếc lều', hole='lỗ thủng',
+        before='lúc Oliver đo', after='lúc cậu quay lại', east='đông', north='bắc', up='lên cao', flat='tấm vải trên cỏ', heap='tấm vải dưới bóng cây', stands='chiếc lều', hole='lỗ thủng',
         bluekey='u không đổi', orangekey='v không đổi', cut='sợi v = 2 nhìn từ bên cạnh', high='độ cao', tilt='góc nghiêng φ', turn='góc quay θ', top='mép φ = 0', seam='hai mép θ = 0 và 360°', seamline='đường may',
         names=['quả bóng', 'bức tường', 'cái nón', 'chiếc lốp'], line='quay', cloth='tấm vải', after2='trong không gian', place='cả hai ở đây',
         road=[('Một chỗ giữa trời', 'vải đã đi mất'), ('Hai con số', 'u và v gọi tên sợi'), ('Một quy tắc', 'từ vải ra không gian'),
               ('Hai mũi tên', 'vận tốc dọc hai sợi'), ('Cái mép', 'một điểm, một đường may'), ('Sợi thừng', 'hai mũi tên một phương')],
-        titles=['Bên trái là Nell bên chiếc lều đang dựng có lỗ thủng ở độ cao nửa mét, bên phải là tấm vải trải trên cỏ và Oliver đang giơ miếng vá giữa không khí ở đúng độ cao ấy',
+        titles=['Bên trái là bà Nell và Oliver bên chiếc lều đang dựng có lỗ thủng ở độ cao nửa mét, bên phải là tấm vải nằm thành đống, lỗ thủng ở trong đó, và Oliver đang giơ miếng vá giữa không khí ở chỗ cũ của lỗ thủng',
                 'Bên trái là tấm vải tròn nhìn từ trên xuống với các sợi ở mỗi số nguyên và lỗ thủng ở (2; 2), bên phải là chiếc lều với cũng những sợi ấy và lỗ thủng ấy',
                 'Bên trái là chiếc lều với hai sợi chỉ đi qua lỗ thủng và một mũi tên dọc mỗi sợi, bên phải là sợi v = 2, một đường cong có độ cao 2,5 trừ nửa u bình phương, độ dốc −2 tại u = 2',
                 'Hình chữ nhật bằng vải với góc nghiêng từ 0 đến 180 độ và góc quay từ 0 đến 360 độ, và quả bóng may từ nó: mép trên thành một điểm, mép trái và mép phải thành một đường',
@@ -56,15 +56,20 @@ def patch(t, num):
     s.line(175, ground, 175, ground - 38 * 4.5, GREY, 2, '6 5')
     x, y = 175 + 38 * sqrt(8), ground - 19
     s.dot(x - 4, y, INK, 5)
-    s.text(x + 20, y - 34, t['hole'], at='start'), s.line(x + 18, y - 32, x + 3, y - 7, INK, 1.3)
-    s.add(kit.person('nell', 52, ground, .9))
-    s.poly([(525 + 38 * u, ground - 5 - 3 * abs(sin(3 * u))) for u in steps(-3, 3, 40)] + [(639, ground - 1), (411, ground - 1)], SAND, INK, 1.5)
-    s.line(525, ground - 6, 525, ground - 150, GREY, 2, '6 5')
+    s.text(x - 2, y - 82, t['hole'], at='start'), s.line(x + 8, y - 76, x - 3, y - 8, INK, 1.3)
+    s.add(kit.person('nell', 42, ground, .47))
+    s.add(kit.person('oliver', x + 18, ground, .42, -1))
+    heap = [(0, 0), (6, 10), (20, 15), (30, 27), (46, 24), (58, 33), (74, 28), (86, 16), (98, 11), (104, 0)]
+    s.poly([(372 + a, ground - b) for a, b in heap], SAND, INK, 2)
+    s.line(402, ground - 27, 412, ground - 6, INK, 1.2), s.line(430, ground - 33, 438, ground - 9, INK, 1.2), s.line(446, ground - 28, 452, ground - 12, INK, 1.2)
+    s.dot(424, ground - 12, INK, 5)
+    s.line(525, ground, 525, ground - 38 * 4.5, GREY, 2, '6 5')
     x = 525 + 38 * sqrt(8)
-    s.add(kit.person('oliver', x - 48, ground - 6, .9, 1, 5))
-    s.rect(x - 10, ground - 70, 24, 24, ORANGE, INK, 1.5)
-    s.line(x + 2, ground - 44, x + 2, ground - 7, GREY, 1.5, '3 5')
-    s.text(175, 272, t['stands']), s.text(525, 272, t['flat'])
+    s.add(kit.person('oliver', x - 15, ground, .42))
+    s.rect(x - 7, y - 7, 14, 14, ORANGE, INK, 1.5)
+    s.line(x + 17, ground, x + 17, y, GREY, 1.3), s.line(x + 13, y, x + 21, y, GREY, 1.3), s.line(x + 13, ground, x + 21, ground, GREY, 1.3)
+    s.text(x + 23, y + 14, num(.5) + ' m', GREY, at='start', size=14)
+    s.text(175, 272, t['stands']), s.text(424, 272, t['heap'])
     return s
 
 
@@ -98,8 +103,11 @@ def arrows(t, num):
     for way, name, dx in (((.5, 0, -1), 'u', -8), ((0, .5, -1), 'v', 9)):
         tip = tuple(a + b for a, b in zip(hole, way, strict=True))
         p.arrow(hole, tip, INK, 3.5, 13)
-        p.text(tip, name, dx, 20, bold=True, italic=True)
-    q = s.plane(525, 250, 42, (-3, 3), (-2, 3), names=('u', t['high']), num=num)
+        x, y = p(*tip)
+        small(s, x + dx, y + 20, 'r', name)
+    q = s.plane(525, 250, 42, (-3, 3), (-2, 3), names=('u', t['high']), numbers=False)
+    for i in (-2, -1, 1, 2):
+        s.text(q(i, 0)[0], 270, num(i), GREY, size=14), s.text(515, q(0, i)[1] + 5, num(i), GREY, at='end', size=14)
     s.text(525, 24, t['cut'], bold=True)
     s.curve([q(u, 2.5 - u * u / 2) for u in steps(-2.9, 2.9, 50)], ORANGE, 3)
     s.arrow(*q(2, .5), *q(3, -1.5), INK, 3.5, head=13)
@@ -181,8 +189,7 @@ def rope(t, num):
         s.line(*q(k, 0), *q(k, 3), BLUE, 2), s.line(*q(0, k), *q(3, k), ORANGE, 2)
     for place, dx, dy, at in (((1, 2), 9, -9, 'start'), ((2, 1), 9, -9, 'start')):
         s.dot(*q(*place), INK, 6)
-        s.rect(q(*place)[0] + 7, q(*place)[1] - 25, 50, 20, '#fff', opacity=.85)
-        s.text(q(*place)[0] + dx, q(*place)[1] + dy, pair(place, num), at=at, size=15)
+        s.text(q(*place)[0] + dx, q(*place)[1] + dy, pair(place, num), at=at, size=14)
     s.arrow(285, 130, 345, 130, INK, 3)
     p = Space(s, 420, 200, 30, 20, 24)
     p.axes((6.5, 7.5, 3), (t['east'], t['north'], t['up']))

@@ -33,6 +33,12 @@ def mix(colour, white):
     return '#' + ''.join(f'{round(c + (255 - c) * min(max(white, 0), 1)):02x}' for c in parts)
 
 
+def small(sheet, x, y, letter, index, size=17, colour=INK):
+    """A bold letter with a small one below it, such as the velocity r_u."""
+    sheet.add(f'<text x="{x:.1f}" y="{y:.1f}" fill="{colour}" text-anchor="middle" font-size="{size}" font-weight="600">{letter}'
+              f'<tspan dy="5" font-size="{size - 4}" font-style="italic">{index}</tspan></text>')
+
+
 class Space:
     def __init__(self, sheet, x0, y0, unit, turn=28, down=24):
         self.s, self.x0, self.y0, self.unit = sheet, x0, y0, unit
