@@ -6,11 +6,11 @@ import runpy
 from pathlib import Path
 
 from landing import bundle
-from market import BED, DARK, INK, WOOD, cart, cloth, donkey, guest, rack, rack_side, yard
+from market import BED, DARK, INK, WOOD, cart, cloth, donkey, guest, rack, yard
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'loading.py'))
-crate, cushion, cook, sailor, loose = (F[n] for n in 'crate cushion cook sailor loose'.split())
+crate, cushion, cook, sailor, loose, stack = (F[n] for n in 'crate cushion cook sailor loose stack'.split())
 
 CRATES, RACKS, CREW, CUSHION = 4, 3, 24, 12
 ALL = CRATES * RACKS
@@ -18,10 +18,10 @@ assert ALL == 12 == CUSHION and ALL * 10 == 120 == 100 + 20 and CREW > CUSHION
 HOME = (4, 3)
 assert HOME[0] * HOME[1] * 10 == 120
 
-TEXT = {'en': dict(t1='A donkey pulls a cart with a red cushion, and eggs lie on the cushion', t2='The crew looks over the rail of the ship, and the cook points at the cushion with the eggs',
+TEXT = {'en': dict(t1='Quin walks beside her donkey. He pulls a cart with a red cushion, and eggs lie on the cushion', t2='The crew looks over the rail of the ship, and the cook points at the cushion with the eggs',
                    t3='The note of the ship: four crates, and 30 eggs for each', t4='An empty crate, and racks with ten eggs each', t5='Four open crates with three racks each', t6='Above twelve eggs, below twelve racks',
                    t7='Ten racks with a line round them, and two more racks', t8='Four plates with three bundles of straws each', hundred='ten racks: 100'),
-        'vi': dict(t1='Chú lừa kéo chiếc xe chở một cái gối đỏ, trên gối có trứng', t2='Cả tàu nhìn qua mạn tàu, chú đầu bếp chỉ vào cái gối có trứng',
+        'vi': dict(t1='Bác Quin đi cạnh chú lừa. Chú kéo chiếc xe chở một cái gối đỏ, trên gối có trứng', t2='Cả tàu nhìn qua mạn tàu, chú đầu bếp chỉ vào cái gối có trứng',
                    t3='Tờ giấy của con tàu: bốn cái thùng, mỗi thùng 30 quả trứng', t4='Một cái thùng rỗng và mấy vỉ, mỗi vỉ mười quả', t5='Bốn cái thùng mở, mỗi thùng ba vỉ', t6='Bên trên là mười hai quả trứng, bên dưới là mười hai vỉ',
                    t7='Mười vỉ có vòng khoanh quanh, và hai vỉ nữa', t8='Bốn cái đĩa, mỗi đĩa ba bó ống hút', hundred='mười vỉ: 100')}
 
@@ -35,7 +35,7 @@ def draw(lang, t, num):
     # 1: the cushion on its way
     s = Sheet(700, 330)
     yard(s, 250)
-    s.add(guest('quin', 90, 300, 1.15, 1), cart(330, 300, 1.15), cushion(330, 300 - BED * 1.15, .74), donkey(545, 300, 1.15))
+    s.add(cart(215, 300, 1.15), cushion(215, 300 - BED * 1.15, .74), donkey(430, 300, 1.15), guest('quin', 612, 300, 1.15, 1, -80))
     s.save('01', lang, t['t1'])
 
     # 2: the crew
@@ -43,6 +43,7 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 430, '#dff0f4')
     s.add(f'<path d="M0 60 V330 H700 V60 Q350 96 0 60 Z" fill="#8f5b35" stroke="{INK}" stroke-width="2.6"/>')
     s.path('M0 196 H700 M0 236 H700 M0 278 H700', stroke='#5d3a20', width=2, opacity=0)
+    s.rect(0, 84, 700, 56, '#4a2f1b')                           # the long opening of the lower deck, so that the second row looks out of the ship
     for i in range(CREW):
         row, column = divmod(i, 12)
         s.add(sailor(42 + 56 * column, 40 + 62 * row, 1.15, i + row))
@@ -70,8 +71,7 @@ def draw(lang, t, num):
     s = Sheet(700, 290)
     yard(s, 110)
     s.add(crate(176, 262, .96, 0, 0, room=3))
-    for i in range(5):
-        s.add(rack_side(522, 262 - 46 * .96 * i, .96))
+    s.add(stack(522, 262, .96, 5))
     s.save('04', lang, t['t4'])
 
     # 5: four full crates
@@ -86,8 +86,7 @@ def draw(lang, t, num):
     cloth(s)
     s.add(cushion(350, 128, 1.0, CUSHION))
     s.line(40, 156, 660, 156, '#fff', 5)
-    for i in range(ALL):
-        s.add(rack_side(182 + 336 * (i % 2), 216 + 46 * (i // 2), .98))
+    s.add(stack(182, 446, .98, ALL // 2), stack(518, 446, .98, ALL // 2))
     s.save('06', lang, t['t6'])
 
     # 7: ten racks and two racks, from above

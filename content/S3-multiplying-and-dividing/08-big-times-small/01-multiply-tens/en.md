@@ -7,11 +7,11 @@ by: "a red cushion"
 
 Something red is travelling through the yard behind the egg market.
 
-Quin, the carter, walks beside it, very slowly. She speaks little to people and much to her donkey. "Light today," she tells him.
+Quin, the carter, walks beside her donkey, very slowly. She speaks little to people and much to him. "Light today," she tells him.
 
 ![How many eggs ride on the cushion?](figs/01-en.svg)
 
-The eggs are for the ship at the landing. This morning a note came from there. Oliver read it quickly. He saw four crates and a 3, and he knew that four times three is twelve. So he took twelve eggs. And because they were going to a ship, he took the best cushion too.
+The eggs are for the ship at the landing. It all began early in the morning, when a note came from there. Oliver read it too quickly. He saw four crates, and he thought that he saw a 3. Four times three is twelve. So he took twelve eggs. And because they were going to a ship, he took the best cushion too.
 
 ![This is the crew. Is there an egg for each of them?](figs/02-en.svg)
 
@@ -31,13 +31,13 @@ In the egg market nobody carries 30 eggs one by one. The eggs travel in racks. A
 
 Oliver lifts in one rack. Ten. He lifts in another one. Twenty. Then one more, and the crate is full.
 
-They fill all four crates like this. Alice puts the eggs from the cushion into the first rack, because nothing is wrong with them.
+Then Alice comes to help, and together they fill all four crates. They use the eggs from the cushion too. Ten of them fill a rack, and the other two go into the next one.
 
 ![How many racks stand in the four crates?](figs/05-en.svg)
 
 Oliver counts, and then he goes red up to his ears. Four times three is twelve! So he was right in the morning. Only nobody had asked him: twelve of what?
 
-Alice puts the twelve eggs and the twelve racks side by side in a drawing.
+Alice draws the twelve eggs, and below them she draws the twelve racks.
 
 ![Twelve above and twelve below. What is different?](figs/06-en.svg)
 
@@ -47,9 +47,9 @@ Above there are twelve ones. Below there are twelve tens. And how many eggs are 
 
 ![How many eggs are in all twelve racks?](figs/07-en.svg)
 
-Oliver puts his finger on the two racks below the line. A hundred, and ten, and ten. One hundred and twenty.
+Oliver puts his finger on the two racks outside the line. A hundred, and ten, and ten. One hundred and twenty.
 
-This time the cart is heavy, and the donkey has to pull. Oliver walks behind it and says the same thing the whole way to the landing.
+This time the cart is heavy, and the donkey has to pull. On top lies the red cushion. Oliver is giving it to the cook as a present. He walks behind the cart and says the same thing the whole way to the landing.
 
 *Twelve racks are not twelve eggs.*
 
@@ -58,49 +58,49 @@ This time the cart is heavy, and the donkey has to pull. Oliver walks behind it 
 
 | Twelve eggs lay on a cushion red,
 | and four and twenty must be fed.
-| Twelve racks are standing by the door,
-| with ten in each, and that is more.
-| Yes, four times three is twelve, it's true.
-| But twelve of what? Say that one too.
+| Twelve racks went after, row by row,
+| with ten in each. The cart was slow.
+| Yes, four times three is twelve. But wait:
+| twelve racks, or twelve eggs on a plate?
 :::
 
-The crew has breakfast now. The cushion comes back the next Friday, and a note lies on it. "Very soft," the cook has written. "But small."
+Now the whole crew has breakfast. But the next Friday the cushion comes back, and a note lies on it. "Very soft," the cook has written. "But small."
 
 ## Now you
 
-You need four plates and twelve bundles of ten straws or cotton buds. A grown-up helps with the rubber bands. If you have not got so many straws, take twelve strips of paper and draw ten dots on each.
+You need four plates and twelve bundles of ten straws or cotton buds. A grown-up helps with the rubber bands. If you do not have that many straws, take twelve strips of paper and draw ten dots on each.
 
-![Each plate has got three bundles. Do you have to count the single straws?](figs/08-en.svg)
+![Each plate has three bundles. Do you have to count the single straws?](figs/08-en.svg)
 
 1. Put three bundles on each plate. These are your four crates.
 2. Count the bundles on all the plates. Say aloud: twelve what?
 3. Push ten of the bundles together. How many straws is that? Which bundles are left?
 
-Say how many straws there are in all. Then put two bundles on each plate, and do it again.
+Say how many straws there are in all. Then put only two bundles on each plate. How many bundles are there now, and how many straws?
 
 ## The mathematical secret
 
 > Four times three racks are twelve racks. So four times three tens are twelve tens.
 
-Numbers with only full tens, such as 30, are called **multiples of ten**. One works out $4\times3=12$ and remembers that these are tens: $4\times30=120$.
+Numbers with only full tens, such as 30, are called **multiples of ten**. You work out $4\times3=12$ and remember that these are tens: $4\times30=120$.
 
 ## Think about it
 
-1. Two crates, and 40 eggs in each. How many racks are that? How many eggs?
+1. Two crates, and 40 eggs in each. How many racks is that? How many eggs?
 2. Five crates, and 40 eggs in each. How do you find out the number of eggs without counting them all?
 3. Oliver says: "Then I just write a 0 behind the 12." What does this 0 tell you about the eggs?
 
 ::: {.answers}
-**Answers.** *Now you.* Ten bundles are 100 straws, and two bundles are left. In all there are 120. With two bundles on each plate there are eight bundles, and that is 80. 1. Eight racks, because two times four is eight. That is 80 eggs. 2. Five times four is twenty, so there are twenty racks. Ten racks are a hundred eggs, and the other ten racks are a hundred too. So there are 200. 3. It tells you that there is no loose egg. The 12 stands in front of it, and that is twelve racks. Without the 0 the number would say twelve eggs.
+**Answers.** *Now you.* Ten bundles are 100 straws, and two bundles are left. In all there are 120. With two bundles on each plate there are eight bundles. Eight tens are 80 straws. 1. Eight racks, because two times four is eight. That is 80 eggs. 2. Five times four is twenty, so there are twenty racks. Ten racks are a hundred eggs, and the other ten racks are a hundred too. So there are 200. 3. It tells you that there is no loose egg. The 12 stands in front of it, and that is twelve racks. Without the 0 the number would say twelve eggs.
 :::
 
 ## For the grown-up
 
-**The idea.** A child who knows $4\times3$ can also work out $4\times30$, because the thing that one counts is now a ten and not a one. Later it is a hundred or a tenth, and the same small fact does the work again. "Write a 0 behind it" gives the right number here, but the reason is the racks.
+**The idea.** A child who knows $4\times3$ can also work out $4\times30$, because your child now counts tens and not ones. Later it will be hundreds or tenths, and the same small fact does the work again. "Write a 0 behind it" gives the right number here, but the reason is the racks.
 
 **If it goes wrong.** Your child may write $4\times30=12$, as Oliver did. Ask: "Twelve of what?" With $5\times40$ one zero may get lost, because 20 already ends in a 0. Then lay out the twenty tens, and put them into two heaps of ten.
 
-**Tomorrow.** Look for things that come in tens: a box of ten pencils, a pack of ten paper tissues. Ask: "If we buy three, how many packs is that? And how many pencils?" It is fine if the two answers come one after the other.
+**Tomorrow.** Look for things that come in tens: a box of ten pencils, a pack of ten paper tissues. Ask: "If we buy three boxes, how many tens of pencils is that? And how many pencils?" It is fine if the two answers come one after the other.
 
 ## History notes
 

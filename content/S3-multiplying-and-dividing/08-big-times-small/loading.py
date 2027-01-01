@@ -16,14 +16,23 @@ def crate_height(racks, loose):
     return 46 * racks + (58 if loose else 12) + 12
 
 
+def stack(x, y, k=1.0, racks=3):
+    """Racks from the side that stand on each other. Each one has two short posts, and these carry the next one, so that no egg breaks. (x, y) is the middle of the base."""
+    g = f'<g transform="translate({x} {y}) scale({k})">'
+    for i in range(racks):
+        if i < racks - 1:
+            g += ''.join(f'<rect x="{side * 133 - 4}" y="{-46 * i - 47}" width="8" height="28" fill="{WOOD}" stroke="{DARK}" stroke-width="2"/>' for side in (-1, 1))
+        g += rack_side(0, -46 * i, 1)
+    return g + '</g>'
+
+
 def crate(x, y, k=1.0, racks=3, loose=0, loose_eggs=True, room=None):
     """An open crate from the front, CRATE * k wide. (x, y) is the middle of its base. The racks lie on each other, and the loose eggs lie on straw above them.
     loose_eggs False: the straw is there and the eggs are gone. room: the height of this many racks, for a crate that is not full."""
     assert 0 <= loose <= 9
     tall = crate_height(room or racks, loose)
     g = f'<g transform="translate({x} {y}) scale({k})"><rect x="{-CRATE / 2}" y="{-tall}" width="{CRATE}" height="{tall}" rx="4" fill="#6b4a2b" stroke="{DARK}" stroke-width="3"/>'
-    for i in range(racks):
-        g += rack_side(0, -10 - 46 * i, 1)
+    g += stack(0, -10, 1, racks)
     if loose:
         top = -12 - 46 * racks
         g += f'<path d="M-158 {top} q10 -13 22 -7 q16 -10 30 -2 q20 -9 36 0 q18 -9 36 0 q18 -9 36 0 q18 -9 36 0 q16 -10 34 0 q18 -10 34 -2 q16 -6 34 11 Z" fill="{STRAW}" stroke="#8d6f26" stroke-width="2"/>'

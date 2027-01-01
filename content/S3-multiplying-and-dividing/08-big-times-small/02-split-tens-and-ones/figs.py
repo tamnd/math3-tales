@@ -1,4 +1,4 @@
-"""The pictures of tale S3 8.2: two crates with 34 eggs each, six racks on the cart, and eight eggs that nobody took.
+"""The pictures of tale S3 8.2: two crates with 34 eggs each, six racks and four loose eggs on the cart, and four eggs that nobody took.
 
 The data of the scene stand below, and the asserts hold the numbers of the text.
 """
@@ -7,31 +7,27 @@ from pathlib import Path
 
 import kit
 from landing import bundle, reed
-from market import BED, INK, basket, cart, cloth, donkey, guest, rack, rack_side, yard
+from market import BED, INK, basket, cart, cloth, donkey, rack, yard
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'loading.py'))
-crate, slate, loose, STRAW = (F[n] for n in 'crate slate loose STRAW'.split())
+crate, slate, loose, stack, STRAW = (F[n] for n in 'crate slate loose stack STRAW'.split())
 egg = F['egg']
 
 CRATES, RACKS, LOOSE = 2, 3, 4
 assert CRATES * RACKS == 6 and CRATES * LOOSE == 8 and CRATES * (10 * RACKS + LOOSE) == 68
-WRONG = CRATES * RACKS * 10 + LOOSE
-assert WRONG == 64
+ON_CART, ROLLING = LOOSE, LOOSE                                # he took the loose eggs of the first crate, and those of the second one fell out
+WRONG = CRATES * RACKS * 10 + ON_CART                         # the slate says what is on the cart
+assert WRONG == 64 and ON_CART + ROLLING == CRATES * LOOSE and WRONG + ROLLING == 68
 HOME = (3, 2, 3)                                              # plates, bundles, single straws
 assert HOME[0] * (10 * HOME[1] + HOME[2]) == 69
 
-TEXT = {'en': dict(t1='An open crate with three racks and four loose eggs, and a slate with 34', t2='Oliver waves to the donkey, six racks lie on the cart, and eggs roll behind him',
-                   t3='Two empty crates stand askew, and eggs roll out of both', t4='Six racks at the left and loose eggs at the right', t5='The cart with six racks, and Alice carries a basket with the loose eggs',
+TEXT = {'en': dict(t1='Two open crates, each with three racks and four loose eggs, and beside each a slate with 34', t2='Six racks and a basket with four eggs are on the cart. Oliver holds a slate with 64, and an egg rolls behind him',
+                   t3='Two empty crates. One stands straight, the other one is tipped, and eggs roll out of it', t4='Six racks at the left and loose eggs at the right', t5='The cart with six racks. Alice has a basket with the loose eggs, and Oliver stands in front of the donkey',
                    t6='Three plates, each with two bundles and three single straws'),
-        'vi': dict(t1='Một cái thùng mở có ba vỉ và bốn quả lẻ, bên cạnh là bảng con ghi 34', t2='Oliver vẫy chú lừa, trên xe có sáu vỉ, sau lưng cậu trứng đang lăn',
-                   t3='Hai cái thùng rỗng nghiêng một bên, trứng lăn ra từ cả hai thùng', t4='Sáu vỉ ở bên trái, trứng lẻ ở bên phải', t5='Chiếc xe chở sáu vỉ, Alice xách giỏ đựng mấy quả lẻ',
+        'vi': dict(t1='Hai cái thùng mở, mỗi thùng có ba vỉ và bốn quả lẻ, cạnh mỗi thùng là bảng con ghi 34', t2='Trên xe có sáu vỉ và một cái giỏ đựng bốn quả. Oliver cầm bảng ghi 64, sau lưng cậu có một quả trứng đang lăn',
+                   t3='Hai cái thùng rỗng. Một thùng đứng thẳng, thùng kia nghiêng một bên, trứng lăn từ trong ra', t4='Sáu vỉ ở bên trái, trứng lẻ ở bên phải', t5='Chiếc xe chở sáu vỉ. Alice có cái giỏ đựng mấy quả lẻ, Oliver đứng trước chú lừa',
                    t6='Ba cái đĩa, mỗi đĩa hai bó và ba ống hút lẻ')}
-
-
-def load(s, x, y, k, n):
-    for i in range(n):
-        s.add(rack_side(x, y - 46 * k * i, k))
 
 
 def straw(x, y, w):
@@ -45,32 +41,36 @@ def rolling(x, y, k, turn, lines):
 
 
 def draw(lang, t, num):
-    # 1: into the crate
-    s = Sheet(700, 330)
-    yard(s, 130)
-    s.add(crate(250, 308, 1.26, RACKS, LOOSE))
-    slate(s, 585, 240, '34', 130, 92, 52)
+    # 1: both crates, each with its slate
+    s = Sheet(700, 300)
+    yard(s, 110)
+    for i in range(CRATES):
+        s.add(crate(133 + 350 * i, 278, .74, RACKS, LOOSE))
+        slate(s, 303 + 350 * i, 240, '34', 72, 56, 36)
     s.save('01', lang, t['t1'])
 
-    # 2: the wave
+    # 2: he is ready. One egg alone looks into the picture, and the next picture says how many there are
     s = Sheet(700, 340)
     yard(s, 250)
-    s.add(cart(405, 310, 1.05), donkey(568, 310, .98))
-    load(s, 405, 310 - BED * 1.05, .58, CRATES * RACKS)
-    s.add(straw(95, 322, 180))
-    places = [(36, 290), (74, 296), (112, 290), (150, 296), (24, 322), (64, 326), (104, 322), (144, 326)]
-    assert len(places) == CRATES * LOOSE
-    s.add(''.join(egg(a, b, .68, 'plain', 90 + 20 * (i % 3)) for i, (a, b) in enumerate(places)))
-    s.add(kit.person('oliver', 226, 312, 1.15, 1, 62))
-    slate(s, 262, 142, str(WRONG), 84, 54, 34)
+    s.add(cart(375, 310, 1.2), donkey(574, 310, 1.02))
+    s.add(stack(336, 310 - BED * 1.2, .5, CRATES * RACKS), basket(446, 310 - BED * 1.2, 'red', ON_CART, .72))
+    s.add(straw(20, 322, 130), rolling(74, 304, .95, 100, False))
+    s.path('M36 296 h-14 M36 308 h-20', stroke=INK, width=2.4, opacity=0, extra='stroke-linecap="round"')
+    s.add(kit.person('oliver', 176, 312, 1.25, 1, -24))
+    slate(s, 228, 232, str(WRONG), 72, 50, 32)
     s.save('02', lang, t['t2'])
 
-    # 3: both crates have lost their loose eggs
-    s = Sheet(700, 330)
+    # 3: the first crate is empty, and the second one has lost its loose eggs
+    s = Sheet(700, 310)
     yard(s, 110)
-    for x in (128, 468):
-        s.add(straw(x + 125, 306, 190), f'<g transform="rotate(13 {x + 100} 292)">' + crate(x, 292, .6, 0, 0, room=4) + '</g>')
-        s.add(''.join(rolling(x + a, b, .9, turn, a > 180) for a, b, turn in ((140, 262, 80), (200, 268, 110), (136, 308, 100), (204, 310, 75))))
+    s.add(crate(124, 284, .6, 0, 0, room=4))
+    slate(s, 268, 252, '34', 66, 50, 32)
+    x = 394
+    s.add(straw(x + 140, 296, 210), f'<g transform="rotate(13 {x + 100} 282)">' + crate(x, 282, .6, 0, 0, room=4) + '</g>')
+    places = ((138, 250, 80), (206, 260, 110), (146, 294, 100), (216, 298, 75))
+    assert len(places) == ROLLING
+    s.add(''.join(rolling(x + a, b, .95, turn, a > 180) for a, b, turn in places))
+    slate(s, 660, 252, '34', 66, 50, 32)
     s.save('03', lang, t['t3'])
 
     # 4: racks left, loose eggs right
@@ -86,8 +86,7 @@ def draw(lang, t, num):
     # 5: now everything goes
     s = Sheet(700, 330)
     yard(s, 250)
-    s.add(cart(345, 300, 1.05), donkey(512, 300, .98), guest('quin', 660, 300, 1.05, -1))
-    load(s, 345, 300 - BED * 1.05, .58, CRATES * RACKS)
+    s.add(cart(345, 300, 1.05), donkey(512, 300, .98), kit.person('oliver', 662, 302, 1.15, -1, -20), stack(345, 300 - BED * 1.05, .58, CRATES * RACKS))
     s.add(kit.person('alice', 196, 302, 1.15, -1, -40), basket(120, 300, 'red', CRATES * LOOSE, 1.05))
     s.save('05', lang, t['t5'])
 
