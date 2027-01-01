@@ -7,18 +7,21 @@ SCARF, PILLOW = (2, 9), (4, 5)             # rows and columns of small cards
 LARGE = (2, 2)                             # the pillow under large cards: 2 rows of 2, and each is as large as 5 small ones
 U = 34                                     # the side of a small card
 EDGE = '#3f6b43'
+CARD = (42, 30)                            # a small card of the home picture
+RED, BLUE = (7, 3), (5, 5)                 # rows and columns of such cards that cover the two books
 
 assert SCARF[0] * SCARF[1] == 18 and PILLOW[0] * PILLOW[1] == 20
 assert LARGE[0] * LARGE[1] == 4 and 4 * 5 == PILLOW[0] * PILLOW[1]
+assert RED[0] * RED[1] == 21 and BLUE[0] * BLUE[1] == 25
 
 TEXT = {
     'en': dict(a='Two felts on a table, one long and thin, one short and wide', b='Oliver with the long felt round his neck and Alice with the wide felt on her head',
                c='The long felt under small cards, the wide felt under large cards', d='A large card beside small cards', e='Both felts under cards of one size',
-               f='Cards laid in three ways: with gaps, on top of each other, and edge to edge', g='Two books from above and a heap of cards', h='The cat on the wide felt and Oliver with the long felt as a scarf',
+               f='Cards laid in three ways: with gaps, on top of each other, and edge to edge', g='Two books from above and a heap of cards', h='Alice, the cat on the wide felt, and Oliver with the long felt as a scarf',
                small='small card', large='large card'),
     'vi': dict(a='Hai miếng nỉ trên bàn, một miếng dài mà hẹp, một miếng ngắn mà rộng', b='Oliver quấn miếng nỉ dài quanh cổ, Alice đội miếng nỉ rộng trên đầu',
                c='Miếng nỉ dài xếp thẻ nhỏ, miếng nỉ rộng xếp thẻ lớn', d='Một tấm thẻ lớn bên cạnh các thẻ nhỏ', e='Cả hai miếng nỉ xếp thẻ cùng một cỡ',
-               f='Ba cách xếp thẻ: để hở, chồng lên nhau, và xếp khít', g='Hai quyển sách nhìn từ trên xuống và một xấp thẻ', h='Mèo ngồi trên miếng nỉ rộng, Oliver quàng miếng nỉ dài',
+               f='Ba cách xếp thẻ: để hở, chồng lên nhau, và xếp khít', g='Hai quyển sách nhìn từ trên xuống và một xấp thẻ', h='Alice, mèo ngồi trên miếng nỉ rộng, và Oliver quàng miếng nỉ dài',
                small='thẻ nhỏ', large='thẻ lớn'),
 }
 
@@ -40,6 +43,17 @@ def pair(s, y=60):
     return (50, y + 34), (450, y)
 
 
+def scarf(s, x, y, w):
+    """The long felt round a neck: w is its width, and it is 4 1/2 times as long, with 50 of it behind and around the neck."""
+    end = (4.5 * w - 50) / 2
+    for side in (-1, 1):
+        a, b = x + side * 3, x + side * (3 + w)
+        s.path(f'M{a} {y + 4} L{a} {y + end:.0f} H{b} L{b - side * 4} {y + 12} Q{x + side * 34} {y - 6} {x + side * 16} {y - 6} Z', fill=FELT, stroke=EDGE, width=3)
+        s.path(f'M{x + side * (w * .55 + 3):.0f} {y + 26} V{y + end - 12:.0f}', stroke=EDGE, width=1.4, opacity=0)
+    s.path(f'M{x - 26} {y - 7} Q{x} {y + 9} {x + 26} {y - 7}', stroke=EDGE, width=19, opacity=0, extra='stroke-linecap="round"')
+    s.path(f'M{x - 26} {y - 7} Q{x} {y + 9} {x + 26} {y - 7}', stroke=FELT, width=14, opacity=0, extra='stroke-linecap="round"')
+
+
 def draw(lang, t, num):
     s = Sheet(700, 250)
     cloth(s, '#ead9bd')
@@ -51,13 +65,9 @@ def draw(lang, t, num):
     s = Sheet(700, 300)
     s.rect(0, 262, 700, 38, '#e9dfcc')
     s.add(kit.person('oliver', 210, 272, 1.7, 1, 40), kit.person('alice', 480, 272, 1.7, -1, 70))
-    # the long felt, round Oliver's neck and down to the floor on both sides
-    for colour, more in ((EDGE, 5), (FELT, 0)):
-        s.path('M182 142 V268 M238 142 V268', stroke=colour, width=24 + more, opacity=0)
-    for colour, more in ((EDGE, 5), (FELT, 0)):
-        s.path('M178 138 Q210 154 242 138', stroke=colour, width=19 + more, opacity=0, extra='stroke-linecap="round"')
-    # the wide felt lies on Alice's head like a hat that is much too large
-    s.path('M410 112 Q418 84 480 82 Q542 84 550 112 Q536 104 520 108 Q500 98 480 100 Q456 98 438 108 Q422 104 410 112 Z', fill=FELT, stroke=EDGE, width=3)
+    scarf(s, 210, 134, 52)
+    # the wide felt lies on Alice's head like a hat that is much too large: 5 x 4 cards, and the long one has 9 x 2 of the same size
+    s.path('M424 150 Q414 120 436 98 Q456 80 486 81 Q522 80 538 102 Q552 126 542 166 Q532 158 524 164 Q515 128 506 110 Q478 96 452 112 Q440 128 438 148 Q431 144 424 150 Z', fill=FELT, stroke=EDGE, width=3)
     s.save('02', lang, t['b'])
 
     s = Sheet(700, 250)
@@ -83,9 +93,12 @@ def draw(lang, t, num):
     for i in range(2):                                # A: gaps
         for j in range(3):
             s.rect(50 + 6 + j * 54, 50 + 10 + i * 60, 40, 40, CREAM, '#5d7f99', 2, r=2)
-    for i in range(3):                                # B: each card lies a bit on the one before it
-        for j in range(5):
-            s.rect(270 + j * 29, 50 + i * 38 + 4 * (j % 2), 44, 40, '#fffaf0' if j % 2 else '#f1dfc0', '#5d7f99', 2.4, r=4)
+    cards(s, 270, 50, 3, 1, 40, 40)                   # B: each card lies 10 over the one before it
+    for i in range(3):
+        for j in range(1, 5):
+            x, y = 270 + j * 30, 50 + i * 40
+            s.rect(x, y, 40, 40, CREAM, '#5d7f99', 2, r=2)
+            s.rect(x, y, 10, 40, '#d9a066', '#5d7f99', 1.4)
     cards(s, 490, 50, 3, 4, 40, 40)                   # C: edge to edge
     for letter, x0 in zip('ABC', (130, 350, 570), strict=True):
         s.text(x0, 214, letter, size=26, bold=True)
@@ -102,25 +115,21 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 300, '#f6efe2')
     s.rect(0, 246, 700, 54, '#b9bcbb')                                    # the cold stones
     s.path('M0 274 H700 M90 246 V274 M230 246 V274 M380 246 V274 M520 246 V274 M640 246 V274 M30 274 V300 M160 274 V300 M310 274 V300 M450 274 V300 M590 274 V300', stroke='#8d9291', width=2)
-    for dx, turn in ((196, -12), (226, 9), (494, 16)):   # the last cards
-        s.add(f'<rect x="{dx}" y="262" width="26" height="9" fill="{CREAM}" stroke="#5d7f99" stroke-width="1.6" transform="rotate({turn} {dx + 13} 266)"/>')
-    s.rect(276, 250, 190, 12, FELT, EDGE, 2.4, r=5)
-    s.add(kit.cat(370, 251, 1.5, look=-1), kit.person('oliver', 560, 272, 1.5, -1, -40))
-    s.path('M527 142 Q560 152 590 140', stroke=EDGE, width=21, opacity=0)
-    s.path('M527 142 Q560 152 590 140', stroke=FELT, width=16, opacity=0)
-    s.path('M586 142 V262', stroke=EDGE, width=21, opacity=0)
-    s.path('M586 142 V262', stroke=FELT, width=16, opacity=0)
+    for dx, turn in ((236, -12), (262, 9), (446, 16)):   # the last cards
+        s.add(f'<rect x="{dx}" y="264" width="23" height="8" fill="{CREAM}" stroke="#5d7f99" stroke-width="1.6" transform="rotate({turn} {dx + 12} 268)"/>')
+    s.rect(300, 250, 115, 11, FELT, EDGE, 2.4, r=5)
+    s.add(kit.cat(354, 251, 1.5, look=-1), kit.person('alice', 140, 272, 1.5, 1, -30), kit.person('oliver', 570, 272, 1.5, -1, -40))
+    scarf(s, 570, 150, 46)
     s.save('07', lang, t['h'])
 
     s = Sheet(700, 270)
     cloth(s)
-    s.rect(60, 40, 110, 190, '#b85c4a', '#5b2a20', 3, r=4)
-    s.rect(60, 40, 14, 190, '#8e4435')
-    s.rect(230, 70, 190, 130, '#4d79a8', '#243f5c', 3, r=4)
-    s.rect(230, 70, 14, 130, '#38597d')
-    for k in range(4):
-        s.rect(500 + 5 * k, 96 - 5 * k, 62, 88, CREAM, '#5d7f99', 2, r=4)
-    s.rect(594, 112, 62, 88, CREAM, '#5d7f99', 2, r=4)
+    for x, y, (rows, columns), fill, line, back in ((40, 30, RED, '#b85c4a', '#5b2a20', '#8e4435'), (212, 60, BLUE, '#4d79a8', '#243f5c', '#38597d')):
+        s.rect(x, y, columns * CARD[0], rows * CARD[1], fill, line, 3, r=3)
+        s.rect(x, y, 12, rows * CARD[1], back)
+    for k in range(5):
+        s.rect(490 + 5 * k, 142 - 5 * k, *CARD, CREAM, '#5d7f99', 2, r=1)
+    s.rect(590, 122, *CARD, CREAM, '#5d7f99', 2, r=1)
     s.save('08', lang, t['g'])
 
 

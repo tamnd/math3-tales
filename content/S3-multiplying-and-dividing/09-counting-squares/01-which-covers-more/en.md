@@ -13,7 +13,7 @@ One piece is long and thin. The other one is short and wide.
 
 ![Guess first. Which piece covers more?](figs/01-en.svg)
 
-"The long one!" says Oliver. He puts it round his neck like a scarf. It hangs down to the floor on both sides.
+"The long one!" says Oliver. He puts it round his neck like a scarf. One end hangs down on the left and one on the right, nearly to his knees.
 
 The wide one does not go round a neck at all. So Alice wears it as a hat.
 
@@ -35,13 +35,13 @@ Nora says nothing. She takes one large card and one small card, and she lays the
 
 ![One card, and one card. What will Oliver notice?](figs/04-en.svg)
 
-Oliver looks at them for a long time. A large card hides much more felt than a small one. Eighteen small ones and four large ones: these numbers do not tell him anything.
+Oliver looks at them for a long time. A large card hides much more felt than a small one. Eighteen small ones here, four large ones there: who has won? He cannot say.
 
 So both felts must have cards of the same size. Luckily there are plenty of small ones. But how should they lie? Nora shows three ways.
 
 ![In one of these pictures you may count the cards. Which one is it?](figs/05-en.svg)
 
-In A some felt looks out between the cards, and nobody counts it. In B the cards lie on top of each other, and there one place is counted twice. Only C is fair.
+In A some felt looks out between the cards. No card lies there, so nobody counts that felt. In B the cards lie on top of each other, and there one place is counted twice. Only C is fair.
 
 *No gap, nothing on top of another, one size.*
 
@@ -51,9 +51,9 @@ Now Oliver begins again with the wide felt. This time he takes small cards, and 
 
 There are still eighteen on the long felt. On the wide felt there are four rows of five, and that is twenty. Twenty is more than eighteen. The short, wide piece covers more, by two small cards.
 
-Euclid does not wait until the cards are back in the box. He sits down in the middle of the wide felt, and the last three cards slide to the floor.
+Euclid does not wait until the cards are back in the box. He sits down in the middle of the wide felt, and the last three cards slide to the floor. So that piece is his pillow now.
 
-And the long piece? It covers less. But try to wind a pillow round your neck!
+Oliver keeps the long piece. It covers less. But try to wind a pillow round your neck!
 
 ![Who has which felt now? Is everybody content?](figs/07-en.svg)
 
@@ -70,15 +70,15 @@ And the long piece? It covers less. But try to wind a pillow round your neck!
 
 ## Now you
 
-You need two books and a pack of playing cards. Other cards are good too, but they must all have the same size.
+You need two books that are smaller than a sheet of paper, and small cards. Somebody grown up folds a sheet of paper in half, five times, and then opens it and cuts along the folds. That makes 32 small cards of one size.
 
 ![Look at the two books. Which one will take more cards?](figs/08-en.svg)
 
 1. Say first which book you think covers more.
-2. Cover the first book with cards, edge to edge. A card may stick out at the side. Count it if more than half of it lies on the book. Then count all the cards.
-3. Do the same with the second book. Which book has more cards?
+2. Cover the first book with cards, edge to edge. If a card sticks out, cut that bit off and lay it on a bare place. How many cards did you need?
+3. Do the same with the second book, with new cards. Which book needed more?
 
-Did both books get the same number? Then the cards are too large to show the difference. Cut smaller cards from paper, all of one size, and try again.
+The smaller the cards, the better the answer. Did both books need the same number, or nearly? Then cut each card in half and begin again.
 
 ## The mathematical secret
 
@@ -93,14 +93,14 @@ The long felt is as large as 18 small cards, and the wide felt is as large as 20
 3. Oliver says now: "Long and thin always covers less." Is he right? Draw a picture for him.
 
 ::: {.answers}
-**Answers.** *In the story.* The wide felt covers more. *Now you.* That depends on your books and on your cards. 1. The red one. The numbers are the same, but each of its cards is larger. 2. Too few. Where there is a gap, some of the book is bare, and no card counts for it. 3. No. If the long felt were a good deal longer still, more small cards would fit on it than on the wide one. Long or short does not decide it. You have to cover both and count.
+**Answers.** *In the story.* The wide felt covers more. *Now you.* In the picture the blue book takes more cards: 5 rows of 5 are 25, and the red one takes 7 rows of 3, that is 21. At home it depends on your books. *Think about it.* 1. The red one. The numbers are the same, but each of its cards is larger. 2. Too few. Where there is a gap, no card counts for that place. 3. No. A long felt with 2 rows of 11 small cards has 22, and that is more than 20.
 :::
 
 ## For the grown-up
 
 **The idea.** How much of the table does a thing cover? That is a different question from "How long is it?" Your child finds the answer by covering and counting, and learns what makes such a count fair. The word area comes in the next tale. It is not needed today.
 
-**If it goes wrong.** Your child may look only at the length, as Oliver does. Do not argue. Put a hand flat on the felt or on the book and ask: "How many such hands does it take to hide it?" If the numbers are too close, or cards stick out on every side, smaller cards give a better answer.
+**If it goes wrong.** Your child may look only at the length, as Oliver does. Do not argue. Put a hand flat on the felt or on the book and ask: "How many such hands does it take to hide it?" And if your child only counts the cards that fit whole, and leaves the edge of the book bare, point to the bare strip and wait.
 
 **Tomorrow.** Take a long envelope and a square one, or two lids from the kitchen. Guess, cover, count.
 
