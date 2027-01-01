@@ -42,14 +42,14 @@ $$A(x;\ y)=\left(\frac{-y}{x^2+y^2};\ \frac{x}{x^2+y^2}\right).$$
 **Chiếc áo len xanh**
 
 | Sách rằng đường thẳng chẳng cong,
-| Người đi đọc sách một vòng lại quanh.
+| Người xem sách ấy đi vòng quanh quanh.
 | Sợi len tuột khỏi áo xanh,
 | Theo chân ông chủ chạy thành vòng len.
 |
 | Mải mê ông bước ngược lên,
 | Vòng kia gỡ lại nằm bên chân người.
-| Đường dài đi hết sách rồi,
-| Tay áo cũng hết, cột thời ấm thêm.
+| Sách xong, ống áo cụt rồi,
+| Có cây cột gỗ mỉm cười ấm thân.
 :::
 
 ## Oliver với lấy cái xẻng
@@ -68,7 +68,7 @@ Alice thì đi một vòng quanh cột. Ở khoảng cách $r$, mũi tên dài $
 | 2 | $\frac12$ | $4\pi$ | $2\pi$ |
 | 5 | $\frac15$ | $10\pi$ | $2\pi$ |
 
-Trong ngọn gió có đồi, đi một vòng về chỗ cũ thì được 0. Ở đây lại được $2\pi$, khoảng $6{,}28$, trên mọi đường tròn quanh cột, dù nhỏ đến đâu. Vậy ngọn gió này không có đồi, tuy rằng ở đâu có gió thì ở đó nó qua được phép thử. Phép thử không nói sai. Nó chỉ hứa có đồi trên khu đất mà một ngọn đèn chiếu sáng được hết, còn khu đất này thiếu mất một chỗ. Đặt đèn ở đâu thì cây cột cũng hắt bóng. Ta từng hỏi lỗ hổng phải to cỡ nào mới làm hỏng quả đồi, và câu trả lời là thiếu một điểm cũng đủ.
+Trong ngọn gió có đồi, đi một vòng về chỗ cũ thì được 0. Ở đây lại được $2\pi$, khoảng $6{,}28$, trên mọi đường tròn quanh cột, dù nhỏ đến đâu. Vậy ngọn gió này không có đồi, tuy rằng nó qua được phép thử ở mọi chỗ có gió. Phép thử không nói sai. Nó chỉ hứa có đồi trên khu đất mà một ngọn đèn chiếu sáng được hết, còn khu đất này thiếu mất một chỗ. Đặt đèn ở đâu thì cây cột cũng hắt bóng. Ta từng hỏi lỗ hổng phải to cỡ nào mới làm hỏng quả đồi, và câu trả lời là thiếu một điểm cũng đủ.
 
 Nếu Oliver cứ đắp thì được cái gì? Cậu bắt đầu ở $(1;\ 0)$ với độ cao 0, rồi sợi len quay được bao nhiêu thì đắp cao bấy nhiêu. Đến phía bắc cây cột, cậu cao $\frac\pi2$, đến phía tây cao $\pi$, đến phía nam cao $\frac{3\pi}2$. Về lại $(1;\ 0)$ thì phải cao $2\pi$, mà ở đó đã có chỗ bắt đầu của chính cậu, với độ cao 0. Cậu đã đắp một cầu thang xoắn, và bậc cuối nằm trên bậc đầu đúng một tầng.
 
@@ -113,15 +113,15 @@ Bác đọc chong chóng cuộn len lại thành một cuộn. Số len ấy v�
 ::: {.verse}
 **Sợi dây nhớ gì**
 
-| Dù đi gần hay xa,
-| Dù nhanh hay thong thả,
-| Dây đung đưa theo ta,
+| Đi gần hoặc rất xa,
+| Dù vội hay thong thả,
+| Dây cứ lắc theo ta,
 | Chuyện nhỏ rồi quên cả.
 |
 | Khi về nơi bước ra,
 | Dây cho một số tròn:
 | Lấy vòng xuôi cộng lại,
-| Trừ vòng ngược, là còn.
+| Trừ vòng ngược, số còn.
 :::
 
 Suốt sáu câu chuyện, ta đã đi xuôi gió rồi lại ngược gió. Với một sợi chỉ trên bàn bếp, ta còn đếm được gì nữa?

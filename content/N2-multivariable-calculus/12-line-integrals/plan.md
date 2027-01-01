@@ -41,7 +41,7 @@ The question of the chapter: what does one add along a path, when the wind now h
 | 12.5 | On star-shaped land the test is enough (proof in the box) | The test is always enough | The lamp that shines on the whole field |
 | 12.6 Winding numbers | The turn seen from the pole is a wind: $(-y,x)/(x^2+y^2)$. It passes the test | If the test holds, there is a hill | The professor reads and walks round the pole |
 | 12.6 | Each circle round the pole gives 2π, so there is no hill on the land without the pole. With a hedge to the west there is one | One missing point does not matter | A spiral stair |
-| 12.6 | For a closed path that avoids the pole the turn is a whole number of rounds | One counts steps | The wool on the button |
+| 12.6 | For a closed path that avoids the pole the turn is a whole number of rounds | One counts steps | The thread of the sleeve |
 | 12.6 | The number belongs to a path and a pole: 2, 1 and 0 for one path and three poles | A path has one number | Oliver's loop in the snow |
 
 ## The doors
