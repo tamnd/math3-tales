@@ -93,13 +93,9 @@ Tối đến, cất ba cái vòng vào ngăn kéo. Sẽ còn lúc em cần.
 | Bánh cho ghế trống | Con đò | Có mười ghế. Biết số này thì biết số kia. |
 | Dưới cánh mẹ | Cái cánh | Bắt đầu từ những con em thấy, rồi đếm tiếp. |
 
-Còn đây là các cặp số gộp lại được 10:
+Còn đây là các cặp số gộp lại được mười. Gọi số này thì số kia lên tiếng.
 
-| 10 | 9 | 8 | 7 | 6 | 5 |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 1 | 2 | 3 | 4 | 5 |
-
-Em lấy một băng giấy che dòng dưới. Nói từng số, rồi mới mở ra xem. Ngày mai thì che dòng trên.
+![Em lấy một băng giấy che dòng dưới. Nói từng số, rồi mới mở ra xem. Ngày mai thì che dòng trên.](figs/12-vi.svg)
 
 ::: {.verse}
 **Tường, bóng, đò, cánh**

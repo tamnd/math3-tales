@@ -93,13 +93,9 @@ At night the rings go into a drawer. You will want them again.
 | Buns for the Empty Seats | The ferry | Ten seats. One number tells you the other. |
 | Under the Wing | The wing | Start with the ones you see, and count on. |
 
-And these are the pairs that make ten:
+And these are the pairs that make ten. One number of a pair always calls the other.
 
-| 10 | 9 | 8 | 7 | 6 | 5 |
-| --- | --- | --- | --- | --- | --- |
-| 0 | 1 | 2 | 3 | 4 | 5 |
-
-Lay a strip of paper over the lower row. Say each number, and then look. Tomorrow cover the upper row.
+![Lay a strip of paper over the lower row. Say each number, and then look. Tomorrow cover the upper row.](figs/12-en.svg)
 
 ::: {.verse}
 **Wall, Shadow, Ferry, Wing**

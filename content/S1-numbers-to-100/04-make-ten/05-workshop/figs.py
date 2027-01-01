@@ -1,4 +1,4 @@
-"""Pictures of the workshop of "Some Here, Some There": the play, the game, the rings of string and eight puzzles."""
+"""Pictures of the workshop of "Some Here, Some There": the play, the game, the rings of string eight puzzles and the pairs of ten."""
 import kit
 from landing import DARK, INK, duck, ferry, goose, meadow, whole_and_parts
 from sheet import Sheet, both
@@ -41,6 +41,7 @@ TEXT = {
         t9='Ducklings in the grass in front of the duck house. The door is shut',
         t10='Three rings of rope. In the large one stands 4, and in the small ones stand 6 and 10',
         t11='Three plates. Buns lie on two of them, and a napkin covers the third one',
+        t12='Two rows of numbers. Above: 10, 9, 8, 7, 6, 5. Below: 0, 1, 2, 3, 4, 5',
         free='free'),
     'vi': dict(
         t1='Mười quả bí thành một hàng. Bóng râm có dấu hỏi che mấy quả đầu, mèo Euclid ngồi trên quả kế tiếp',
@@ -54,6 +55,7 @@ TEXT = {
         t9='Vịt con trên cỏ trước nhà vịt. Cửa đã đóng',
         t10='Ba vòng dây thừng. Vòng lớn ghi 4, hai vòng nhỏ ghi 6 và 10',
         t11='Ba cái đĩa. Hai đĩa có bánh, đĩa thứ ba có khăn che',
+        t12='Hai dòng số. Dòng trên: 10, 9, 8, 7, 6, 5. Dòng dưới: 0, 1, 2, 3, 4, 5',
         free='chỗ trống'),
 }
 
@@ -219,6 +221,14 @@ def draw(lang, t, num):
     s.path('M486 74 Q578 40 668 76 Q680 126 664 176 Q576 206 490 176 Q476 126 486 74 Z', fill='#c9dbe6', stroke=INK, width=2.5)
     s.path('M506 92 Q578 62 648 92 M506 160 Q578 184 646 160', stroke='#fff', width=6, opacity=0)
     s.save('11', lang, t['t11'])
+
+    s = Sheet(700, 250)
+    for i, pair in enumerate(PAIRS):
+        x = 14 + 113 * i
+        for y, n, fill, colour in ((12, pair[0], '#fffdf7', INK), (128, pair[1], '#3f4a4d', '#fffdf7')):
+            s.rect(x, y, 107, 110, fill, INK, 2.5, r=8)
+            s.text(x + 53, y + 78, n, colour, size=64, bold=True)
+    s.save('12', lang, t['t12'])
 
 
 both(draw, TEXT)
