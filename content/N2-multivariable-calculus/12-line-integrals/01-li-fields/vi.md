@@ -114,7 +114,7 @@ Oliver bây giờ rất nể tấm bản đồ và hỏi đủ thứ. Nhưng b�
 | Nhìn nét vẽ có biết giờ không? | Không. Với gió $(-2y;\ 2x)$, chiếc lông vẫn bay trên vòng tròn cũ, nhưng chỉ mất $3{,}14$ phút. |
 | Nếu đang đi mà gió đổi thì sao? | Khi ấy bản đồ này không đủ. Nó chỉ có một mũi tên cho mỗi chỗ, và không có đồng hồ. |
 
-Hai câu trả lời đầu, ta tạm tin mà chưa chứng minh. Lý do thì thấy được một phần: nếu hai đường dòng cắt nhau, một mũi tên sẽ phải đưa cùng một chiếc lông đi hai hướng. Nhưng hai đường cũng có thể chỉ chạm nhẹ vào nhau rồi tách ra, và muốn loại trừ chuyện đó thì cần một định lý về phương trình vi phân. Đó là định lý Picard và Lindelöf, được nhắc đến trong cùng mục này của cuốn handbook.
+Hai câu trả lời đầu, ta tạm tin mà chưa chứng minh. Lý do thì thấy được một phần: nếu hai đường dòng cắt nhau, một mũi tên sẽ phải đưa cùng một chiếc lông đi hai hướng. Nhưng hai đường cũng có thể chỉ chạm nhẹ vào nhau rồi tách ra, và muốn loại trừ chuyện đó thì cần một định lý về phương trình vi phân. Đó là định lý Picard và Lindelöf, và phần chứng minh thì phải tìm trong sách về phương trình vi phân.
 
 Trường vector không phải lúc nào cũng là gió. Ở Chương 4, mỗi chỗ trên núi có một **gradient**: mũi tên $\nabla f$ chỉ hướng lên dốc nhất và vuông góc với đường mức. Vậy ngọn núi $f$ trơn nào cũng cho ta một trường. Chiếc bát tròn có độ cao $\frac12(x^2+y^2)$ dốc $x$ về phía đông và $y$ về phía bắc, và các mũi tên của nó chính là trang sổ thứ hai. Trang thứ ba thuộc về mặt yên ngựa $\frac12(x^2-y^2)$. Chiếc lông nào đi theo những mũi tên như thế thì chỉ có lên, vì ở mọi chỗ mà mũi tên khác vector 0, mũi tên đều chỉ lên dốc.
 

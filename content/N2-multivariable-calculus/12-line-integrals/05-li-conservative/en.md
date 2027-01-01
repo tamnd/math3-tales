@@ -13,7 +13,7 @@ They worked by a simple rule. At the peg the height is 0. Whoever wants to know 
 
 By noon Alice had heaped up the same earth three times, and three times Oliver had carried it off.
 
-Can one build a hill for each wind?
+Can one build a hill for every wind?
 
 ## One place with two heights
 
@@ -30,7 +30,7 @@ On the second page stood the round wind $(-y,x)$. Oliver went straight again. Th
 
 ![Figure 1. The two ways to the place (2, 1), with the winds drawn at a third of their length. On the left both ways want the same height. On the right they do not.](figs/01-en.svg)
 
-Oliver suspected an error in Alice's ledger, and Alice one in his. They went through each line, and both were right. So the fault lay with the hill. A place can have only one height, and this wind asks for two. There is no hill for the round wind, and no better spade will help.
+Oliver suspected an error in Alice's ledger, and Alice one in his. They went through every line, and both were right. So the fault lay with the hill. A place can have only one height, and this wind asks for two. There is no hill for the round wind, and no better spade will help.
 
 What about the first page? There two ways agree, and that alone proves little, since there are many more ways. But this hill we can write down: $xy$. Its slope to the east is $y$, its slope to the north is $x$, and that is the wind. Now by 12.4 all ways agree.
 
@@ -50,11 +50,11 @@ What about the first page? There two ways agree, and that alone proves little, s
 
 ## Three ways to say the same
 
-A wind $F$ that has a hill $f$, with $\nabla f=F$, is called a **conservative field**. The name says that it conserves something: whoever comes back to his place has neither gained nor lost. One can recognise such a wind in three ways, and each one leads to the others. We ask for two things, a wind without jumps, and land in one piece, so that one can walk from each place to each other.
+A wind $F$ that has a hill $f$, with $\nabla f=F$, is called a **conservative field**. The name says that it conserves something: whoever comes back to his place has neither gained nor lost. One can recognise such a wind in three ways, and each one leads to the others. We ask for two things, a wind without jumps, and land in one piece, so that one can walk from any place to any other.
 
 *If there is a hill, only the two ends count.* This was 12.4.
 
-*If only the two ends count, each round trip gives 0.* A round trip has the same ends as the walk of somebody who stays at home, and he gets 0. It also works backwards. Go out on one way and home on another. If the round gives 0, then the first way brings just as much as the second, because on the way home the sign changes.
+*If only the two ends count, every round trip gives 0.* A round trip has the same ends as the walk of somebody who stays at home, and he gets 0. It also works backwards. Go out on one way and home on another. If the round gives 0, then the first way brings just as much as the second, because on the way home the sign changes.
 
 *If only the two ends count, there is a hill.* One builds it by the rule of the spades: the height is the sum along any way from the peg, and now no two people can disagree. Is the slope of this hill really the wind? Make a short step $s$ to the east from the place $(x,y)$. Both heights are sums, and they differ only by this step, so the height grows by about $P\cdot s$, where $P$ is the push to the east. Divided by $s$ that gives $P$, and for a smaller and smaller step it becomes exact, because the wind has no jumps. The same step to the north gives $Q$.
 
@@ -78,7 +78,7 @@ The two sides that run north and south do not quite cancel, because the push $Q$
 
 ![Figure 3. The small square at (2, 1) in both winds. The number at a side is what the wind gives there.](figs/03-en.svg)
 
-There is an even shorter way to see it. If there is a hill $f$, then $P$ is its slope to the east and $Q$ its slope to the north. So $\frac{\partial P}{\partial y}$ is the slope of $f$ first to the east and then to the north, and $\frac{\partial Q}{\partial x}$ is the same in the other order. Schwarz's theorem from Chapter 6 says that the order does not matter if these second slopes have no jumps. So each hill passes the **test**:
+There is an even shorter way to see it. If there is a hill $f$, then $P$ is its slope to the east and $Q$ its slope to the north. So $\frac{\partial P}{\partial y}$ is the slope of $f$ first to the east and then to the north, and $\frac{\partial Q}{\partial x}$ is the same in the other order. Schwarz's theorem from Chapter 6 says that the order does not matter if these second slopes have no jumps. So every hill passes the **test**:
 
 $$\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}.$$
 
@@ -89,15 +89,15 @@ $$\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}.$$
 | $(y,x)$ | $1$ | $1$ | $xy$ |
 | $(2xy,x^2+3y^2)$ | $2x$ | $2x$ | $x^2y+y^3$ |
 
-Two lines of work, and the wind $(y^2,x)$ of Professor Abel's door is found out, without any door. At the places with $y=\frac12$ its two slopes happen to be equal, but the test must hold at each place.
+Two lines of work, and the wind $(y^2,x)$ of Professor Abel's door is found out, without any door. At the places with $y=\frac12$ its two slopes happen to be equal, but the test must hold at every place.
 
 ## The lamp in the middle
 
-The test throws out the bad winds. May one also trust it when it says yes? Here the land itself counts. Say there is a place from which one sees each other place of the land on a straight line that stays in the land. Put a lamp there, and it lights all the land. Such land is called **star-shaped**.
+The test throws out the bad winds. May one also trust it when it says yes? Here the land itself counts. Say there is a place from which one sees every other place of the land on a straight line that stays in the land. Put a lamp there, and it lights all the land. Such land is called **star-shaped**.
 
-Then one can build by rays. From the lamp a straight ray leads to each place, and its height is the sum along this ray. Nobody is asked about other ways. The box at the end shows that the test is just what one needs to give this hill the right slopes. So on star-shaped land we have: **a wind with continuous slopes has a hill exactly if it passes the test.**
+Then one can build by rays. From the lamp a straight ray leads to every place, and its height is the sum along this ray. Nobody is asked about other ways. The box at the end shows that the test is just what one needs to give this hill the right slopes. So on star-shaped land we have: **a wind with continuous slopes has a hill exactly if it passes the test.**
 
-![Figure 4. Three pieces of land. In the first two the lamp reaches each place. In the ring there is a shadow behind the hole, wherever the lamp stands.](figs/04-en.svg)
+![Figure 4. Three pieces of land. In the first two the lamp reaches every place. In the ring there is a shadow behind the hole, wherever the lamp stands.](figs/04-en.svg)
 
 The whole plane is star-shaped, and so is a rectangle or a round field. In a room with the shape of an L the lamp hangs in the corner. But on a field with a pond in the middle there is no place for the lamp. Our proof says nothing there.
 
@@ -135,7 +135,7 @@ One thing would not leave Alice alone. The lamp fails if the land has a hole. Do
 
 ## The mathematical secret
 
-> **Theorem.** Let $U\subset\mathbb R^n$ be open and path-connected and $F$ a continuous vector field on $U$. These three statements are equivalent. (1) $F$ is conservative, that is, $F=\nabla f$ for some $f$ on $U$. (2) $\int F\cdot d\mathbf r$ depends only on the two ends of the path in $U$. (3) $\oint F\cdot d\mathbf r=0$ for each closed path in $U$. Paths are piecewise smooth.
+> **Theorem.** Let $U\subset\mathbb R^n$ be open and path-connected and $F$ a continuous vector field on $U$. These three statements are equivalent. (1) $F$ is conservative, that is, $F=\nabla f$ for some $f$ on $U$. (2) $\int F\cdot d\mathbf r$ depends only on the two ends of the path in $U$. (3) $\oint F\cdot d\mathbf r=0$ for every closed path in $U$. Paths are piecewise smooth.
 >
 > **Test.** Let $F=(F_1,\dots,F_n)$ have continuous partial derivatives. If $F$ is conservative, then $\frac{\partial F_i}{\partial x_j}=\frac{\partial F_j}{\partial x_i}$ for all $i,j$. Such a field is called closed.
 >
@@ -143,7 +143,7 @@ One thing would not leave Alice alone. The lamp fails if the land has a hole. Do
 >
 > **Reason.** Let the lamp be at $0$ and $f(x)=\int_0^1F(tx)\cdot x\,dt$. Differentiate under the integral. The slope of $F(tx)\cdot x$ in the direction $i$ is $F_i(tx)+t\sum_j\frac{\partial F_j}{\partial x_i}(tx)\,x_j$. By the test this is $F_i(tx)+t\sum_j\frac{\partial F_i}{\partial x_j}(tx)\,x_j=\frac{d}{dt}\left(t\,F_i(tx)\right)$. Its integral from 0 to 1 is $F_i(x)$.
 
-Path-connected means that the land is in one piece: each two places are joined by a path in $U$. Here $x=(x_1,\dots,x_n)$ is the place, and $tx$ runs along the ray from the lamp to $x$. That one may differentiate under the integral sign is taken on trust here. The reason lies in Chapter 2: from 0 to 1 a continuous function is uniformly continuous. A closed field has nothing to do with a closed path or a closed set, the three only share the word.
+Path-connected means that the land is in one piece: any two places are joined by a path in $U$. Here $x=(x_1,\dots,x_n)$ is the place, and $tx$ runs along the ray from the lamp to $x$. That one may differentiate under the integral sign is taken on trust here. The reason lies in Chapter 2: from 0 to 1 a continuous function is uniformly continuous. A closed field has nothing to do with a closed path or a closed set, the three only share the word.
 
 ## Alice's notebook
 
@@ -168,6 +168,6 @@ Path-connected means that the land is in one piece: each two places are joined b
 
 ## History notes
 
-**No post for wonderful wheels.** For centuries people built wheels with weights that were to turn for ever. The weights were to fall on one side on a long arm and to rise on the other side on a short one. But weight has a hill, and each full turn brings 0. In 1775 the Academy of Sciences in Paris declared that it would no longer receive plans for perpetual motion. It put them in one class with the duplication of the cube, the trisection of an angle and the quadrature of the circle. Long before, Simon Stevin and Leibniz seem to have taken the impossibility of such a machine for something that needs no proof. Our round trip with the sum 0 gives the reason, and nobody has to follow the weights one by one.
+**No post for wonderful wheels.** For centuries people built wheels with weights that were to turn for ever. The weights were to fall on one side on a long arm and to rise on the other side on a short one. But weight has a hill, and every full turn brings 0. In 1775 the Academy of Sciences in Paris declared that it would no longer receive plans for perpetual motion. It put them in one class with the duplication of the cube, the trisection of an angle and the quadrature of the circle. Long before, Simon Stevin and Leibniz seem to have taken the impossibility of such a machine for something that needs no proof. Our round trip with the sum 0 gives the reason, and nobody has to follow the weights one by one.
 
 *Source: "Perpetual Motion", Encyclopaedia Britannica, 11th edition, 1911.*

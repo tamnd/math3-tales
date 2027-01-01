@@ -72,13 +72,13 @@ Eight hundred pennies for each of them. The second porter had climbed 1200 metre
 
 ## Only two heights are left
 
-Is that luck, or must it be so on each way? Look at one short step. At the hut somebody goes 10 metres east and 20 metres north, the step $(0.01,0.02)$ in kilometres. The arrow gives $300\cdot0.01+300\cdot0.02=9$ metres. The true height there is 1208.9991, and the gain is 8.9991. So on a short step the arrow tells the difference of two heights, with a tiny mistake.
+Is that luck, or must it be so on every way? Look at one short step. At the hut somebody goes 10 metres east and 20 metres north, the step $(0.01,0.02)$ in kilometres. The arrow gives $300\cdot0.01+300\cdot0.02=9$ metres. The true height there is 1208.9991, and the gain is 8.9991. So on a short step the arrow tells the difference of two heights, with a tiny mistake.
 
-Now add many steps. The first brings the second height minus the first. The next brings the third minus the second, and so the second height comes once with plus and once with minus. It is gone. In the same way each height on the way is cancelled by its neighbour, and only the last one and the first one have no partner. On the long way:
+Now add many steps. The first brings the second height minus the first. The next brings the third minus the second, and so the second height comes once with plus and once with minus. It is gone. In the same way every height on the way is cancelled by its neighbour, and only the last one and the first one have no partner. On the long way:
 
 $$(1200-800)+(1400-1200)+\dots+(1600-1200)=1600-800.$$
 
-The tiny mistakes disappear if one works with velocities. Write $h$ for the height and $\nabla h$ for its arrow, the **gradient**, read "nabla h". Somebody walks the path $\mathbf r(t)$, and his height at the time $t$ is $h(\mathbf r(t))$. The chain rule of Chapter 5 says how fast it grows: $\nabla h(\mathbf r(t))\cdot\mathbf r'(t)$. This is exactly the product that the reader adds. She adds a speed of climbing over the whole time, and by the main theorem of N1 that is the height at the end minus the height at the start:
+The tiny mistakes disappear if one works with velocities. Write $h$ for the height and $\nabla h$ for its arrow, the **gradient**, read "nabla h". Somebody walks the path $\mathbf r(t)$, and his height at the time $t$ is $h(\mathbf r(t))$. The chain rule of Chapter 5 says how fast it grows: $\nabla h(\mathbf r(t))\cdot\mathbf r'(t)$. This is exactly the product that the reader adds. She adds a speed of climbing over the whole time, and by the fundamental theorem of calculus in N1 that is the height at the end minus the height at the start:
 
 $$\int\nabla h\cdot d\mathbf r=h(B)-h(A).$$
 
@@ -109,7 +109,7 @@ Oliver had meanwhile begun with a hard one on the same page: the path $(\cos t,t
 
 So the sum is $\pi^2+\pi^6$, about 971.3. Oliver put down what was left of the pencil.
 
-Not each wind has such a hill. In 12.2 the wind $(y^2,x)$ gave $\frac56$ on one way to the vane and $\frac{13}{15}$ on another. With a hill both would be the same difference of heights. So nobody needs to look for a hill there.
+Not every wind has such a hill. In 12.2 the wind $(y^2,x)$ gave $\frac56$ on one way to the vane and $\frac{13}{15}$ on another. With a hill both would be the same difference of heights. So nobody needs to look for a hill there.
 
 ## The trunk and the sledge
 
@@ -141,7 +141,7 @@ The professor paid both bills, 800 pennies each. For the seventh line he paid no
 |     On every path the same.
 :::
 
-So there are winds that forget the path, and they come from hills. The reader turned the pages of her book. Which of these winds have a hill behind them, and how can one see it without trying all ways?
+So there are winds that forget the path, and they come from hills. The reader turned the pages of her book. Which of these winds have a hill behind them, and how can one see it without trying every way?
 
 ## The mathematical secret
 

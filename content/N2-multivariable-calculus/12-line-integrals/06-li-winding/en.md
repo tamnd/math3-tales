@@ -43,13 +43,13 @@ At $(3,4)$ this is $\frac1{25}(-4,3)$, an arrow of length $\frac15$, just as it 
 
 | He read of lines that never bend
 |     And walked around a pole.
-| The sleeve was fastened at one end,
-|     And soon the sleeve was whole
+| A nail had caught one woollen end,
+|     The sleeve became a hole.
 |
-| No more: it ran behind his back,
-|     A thread of blue and thin,
-| And where he turned upon his track,
-|     It took a round back in.
+| The thread ran out behind his back,
+|     And round the pole it wound,
+| And when he turned upon his track,
+|     It took away a round.
 :::
 
 ## Oliver reaches for the spade
@@ -58,7 +58,7 @@ Oliver had learnt something in 12.5, and he put this wind to the test at once. W
 
 $$\frac{\partial P}{\partial y}=\frac{y^2-x^2}{(x^2+y^2)^2}=\frac{\partial Q}{\partial x}.$$
 
-At $(1,2)$ both are $\frac3{25}$, and at each other place they are equal too. Only at the pole nothing can be calculated, for there one would divide by 0. Passed, he called, and went for the spade: this wind must have a hill.
+At $(1,2)$ both are $\frac3{25}$, and at every other place they are equal too. Only at the pole nothing can be calculated, for there one would divide by 0. Passed, he called, and went for the spade: this wind must have a hill.
 
 Alice walked round the pole instead. At the distance $r$ the arrow has the length $\frac1r$ and points along the circle.
 
@@ -68,7 +68,7 @@ Alice walked round the pole instead. At the distance $r$ the arrow has the lengt
 | 2 | $\frac12$ | $4\pi$ | $2\pi$ |
 | 5 | $\frac15$ | $10\pi$ | $2\pi$ |
 
-A round trip in the wind of a hill gives 0. Here it gives $2\pi$, about 6.28, on each circle round the pole, however small. So this wind has no hill, although it passes the test everywhere where there is a wind. The test has not lied. It had promised a hill only on land where a lamp can light everything, and from this land one place is missing. Wherever the lamp stands, the pole throws a shadow. We asked how large a hole must be to spoil the hill, and the answer is that one missing point is enough.
+A round trip in the wind of a hill gives 0. Here it gives $2\pi$, about 6.28, on every circle round the pole, however small. So this wind has no hill, although it passes the test everywhere where there is a wind. The test has not lied. It had promised a hill only on land where a lamp can light everything, and from this land one place is missing. Wherever the lamp stands, the pole throws a shadow. We asked how large a hole must be to spoil the hill, and the answer is that one missing point is enough.
 
 What does Oliver get if he builds all the same? He begins at $(1,0)$ with the height 0 and heaps up as high as the thread has turned. To the north of the pole he comes to $\frac\pi2$, to the west to $\pi$, to the south to $\frac{3\pi}2$. Back at $(1,0)$ the height should be $2\pi$, but there is his own beginning with the height 0. He had built a spiral stair, and it came out one floor above its own first step.
 
@@ -142,9 +142,9 @@ The sign $\theta$ is read "theta". $\mathbf r-p$ is the arrow from the pole to t
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Turn of a small step | Across the thread, divided by the distance | Measure angles without an angle |
+| Turn of a small step | Across the thread, divided by the distance | Measure angles without a protractor |
 | The wind $A$ | Strong near the pole, $\frac1r$ | An example that passes the test and has no hill |
-| $2\pi$ on each circle | The spiral stair | Remember that one missing point counts |
+| $2\pi$ on every circle | The spiral stair | Remember that one missing point counts |
 | The hedge | An angle from $-\pi$ to $\pi$ | Get the hill back on less land |
 | Winding number | The sleeve: two forward, one back | Count rounds with their signs |
 | Line of sight | Three poles and one path | Find the number by looking |

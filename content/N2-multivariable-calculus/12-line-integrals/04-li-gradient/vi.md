@@ -17,7 +17,7 @@ Người ta cho mời người đọc chong chóng gió đến, vì bác có m�
 
 ## Những mũi tên của quả núi
 
-Trên bản đồ của nhà gỗ, $x$ là số cây số về phía đông, $y$ là số cây số về phía bắc. Bác đọc chong chóng chưa đến đây bao giờ, và chẳng ai nói cho bác biết một độ cao nào. Nhưng ở mỗi chỗ trên bản đồ có một mũi tên. Ở chương 5 ta đã vẽ những mũi tên như thế trên sườn dốc: mũi tên chỉ về hướng lên dốc gắt nhất, còn độ dài cho biết đi theo hướng ấy thì mỗi cây số lên được bao nhiêu mét. Trên bản đồ này, mũi tên ở $(x;\ y)$ là
+Trên bản đồ của nhà gỗ, $x$ là số cây số về phía đông, $y$ là số cây số về phía bắc. Bác đọc chong chóng chưa đến đây bao giờ, và chẳng ai nói cho bác biết một độ cao nào. Nhưng ở mỗi chỗ trên bản đồ có một mũi tên. Ở Chương 5 ta đã vẽ những mũi tên như thế trên sườn dốc: mũi tên chỉ về hướng lên dốc gắt nhất, còn độ dài cho biết đi theo hướng ấy thì mỗi cây số lên được bao nhiêu mét. Trên bản đồ này, mũi tên ở $(x;\ y)$ là
 
 $$\left(300(1-x^2);\ 300(1-y^2)\right).$$
 
@@ -73,7 +73,7 @@ Giờ cộng nhiều bước lại. Bước đầu cho độ cao thứ hai trừ
 
 $$(1200-800)+(1400-1200)+\dots+(1600-1200)=1600-800.$$
 
-Muốn mất luôn cả chỗ sai chút xíu kia, ta dùng vận tốc. Gọi $h$ là độ cao, và $\nabla h$ là mũi tên của độ cao, tức là **gradient**, đọc là "nabla h". Một người đi theo đường $\mathbf r(t)$ thì ở thời điểm $t$ đang ở độ cao $h(\mathbf r(t))$. Quy tắc đạo hàm của hàm hợp ở chương 5 cho biết độ cao ấy tăng nhanh đến đâu: $\nabla h(\mathbf r(t))\cdot\mathbf r'(t)$. Đó chính là tích mà bác đem cộng. Cộng tốc độ lên cao trong suốt chuyến đi thì theo định lý cơ bản của giải tích ở N1, ta được độ cao lúc cuối trừ độ cao lúc đầu:
+Muốn mất luôn cả chỗ sai chút xíu kia, ta dùng vận tốc. Gọi $h$ là độ cao, và $\nabla h$ là mũi tên của độ cao, tức là **gradient**, đọc là "nabla h". Một người đi theo đường $\mathbf r(t)$ thì ở thời điểm $t$ đang ở độ cao $h(\mathbf r(t))$. Quy tắc đạo hàm của hàm hợp ở Chương 5 cho biết độ cao ấy tăng nhanh đến đâu: $\nabla h(\mathbf r(t))\cdot\mathbf r'(t)$. Đó chính là tích mà bác đem cộng. Cộng tốc độ lên cao trong suốt chuyến đi thì theo định lý cơ bản của giải tích ở N1, ta được độ cao lúc cuối trừ độ cao lúc đầu:
 
 $$\int\nabla h\cdot d\mathbf r=h(B)-h(A).$$
 

@@ -9,7 +9,7 @@ The goose had nothing against Oliver in particular. She lived at the pole in the
 
 The henhouse stands at the vane $(1,0)$, and the kitchen of the reader at $(-1,0)$. Between them a footpath goes half round the pole, always a hundred metres away from it, because nobody cared to go nearer to the goose. On this morning there were twelve eggs to carry. Alice put ten in her apron and walked so that not one of them touched another. Oliver took one in each hand, saw the goose, and ran.
 
-The wind was the round wind $(-y,x)$, and it pushed both of them along the path. Professor Abel sat on his doorstep, which was a door without a house, and was sure of himself: who stays in the wind longer gets more of it. Oliver thought that the prize should go to him, because he had gone so fast.
+The wind was the round wind $(-y,x)$, and it pushed both of them along the path. Professor Abel sat on his doorstep, which was a door without a house, and was sure of himself: whoever stays in the wind longer gets more of it. Oliver thought that the prize should go to him, because he had gone so fast.
 
 Who got more from the wind, the slow one or the fast one?
 
@@ -33,7 +33,7 @@ Then she looked at the watch. Alice had walked evenly, 25 metres in each minute.
 
 The last column has only one number for both. For the sum one needs the wind at the place and the step that is made there, and the step has no clock in it.
 
-But the professor was also right about something: Alice did stay longer in the wind. What became of her extra minutes? Look at the last piece. Oliver ran it in 0.154 minutes at a speed of about 3.4, and $0.154\cdot3.4$ is about 0.52. Alice was there for 2.09 minutes at the speed 0.25, and $2.09\cdot0.25$ is about 0.52 again. Who goes more slowly is pushed for more minutes, and in each minute he is pushed along a shorter way. The two things cancel exactly, because time multiplied by speed is the way.
+But the professor was also right about something: Alice did stay longer in the wind. What became of her extra minutes? Look at the last piece. Oliver ran it in 0.154 minutes at a speed of about 3.4, and $0.154\cdot3.4$ is about 0.52. Alice was there for 2.09 minutes at the speed 0.25, and $2.09\cdot0.25$ is about 0.52 again. Whoever goes more slowly is pushed for more minutes, and in each minute he is pushed along a shorter way. The two things cancel exactly, because time multiplied by speed is the way.
 
 Once Alice even stood still, to count the eggs. The wind blew at her back for the whole of this pause. Her step was 0, and the ledger got 0.
 
@@ -63,7 +63,7 @@ $$\int_0^{\sqrt\pi}2u\,du=\left(\sqrt\pi\right)^2=\pi.$$
 
 Alice has $t=\frac u4$. Her factor is $\frac14$, her time is $4\pi$, and $\frac14\cdot4\pi=\pi$.
 
-In general a new clock is a function $t=\varphi(u)$, read "phi of u". It tells how far along the old clock one is after $u$ new minutes. Write $g(t)$ for the product of wind and velocity by the old clock. By the new clock the velocity gets the factor $\varphi'(u)$, so one has to add $g(\varphi(u))\,\varphi'(u)\,du$. This is the sum which N1 treats with the substitution $t=\varphi(u)$, $dt=\varphi'(u)\,du$, and the result is the integral of $g(t)\,dt$. Of the wind we used only that it is continuous. So this works for each such wind and each smooth path, as long as the new clock also runs without jumps in its speed.
+In general a new clock is a function $t=\varphi(u)$, read "phi of u". It tells how far along the old clock one is after $u$ new minutes. Write $g(t)$ for the product of wind and velocity by the old clock. By the new clock the velocity gets the factor $\varphi'(u)$, so one has to add $g(\varphi(u))\,\varphi'(u)\,du$. This is the sum which N1 treats with the substitution $t=\varphi(u)$, $dt=\varphi'(u)\,du$, and the result is the integral of $g(t)\,dt$. Of the wind we used only that it is continuous. So this works for every such wind and every smooth path, as long as the new clock also runs without jumps in its speed.
 
 To go by another clock is called **reparametrization**. The word is almost longer than the path. It says that the same road gets new time marks.
 
@@ -97,7 +97,7 @@ On a round walk one need not say where it began. Take the square with the corner
 | to the west, $y=1$ | $(-1,x)$ | $(-1,0)$ | 1 |
 | to the south, $x=0$ | $(-y,0)$ | $(0,-1)$ | 0 |
 
-Who begins at another corner adds the same four numbers in another order, and the sum is 2. For a closed path one writes $\oint F\cdot d\mathbf r$, with a small ring on the sign.
+Whoever begins at another corner adds the same four numbers in another order, and the sum is 2. For a closed path one writes $\oint F\cdot d\mathbf r$, with a small ring on the sign.
 
 ![Figure 4. Left: the square and what each side gets. Right: two rounds, drawn a little apart. On a true map they are one circle.](figs/04-en.svg)
 
@@ -166,6 +166,6 @@ If $\varphi'>0$, the clock $\varphi$ goes from $a$ to $b$. If $\varphi'<0$, it g
 
 ## History notes
 
-**The strength of a horse.** The ledger of this tale does not ask how long something takes. Who buys an engine asks just this. James Watt wanted to say how fast his steam engines do their work, and for that he needed a work per time. He made experiments with strong dray horses and adopted a unit that is still called horse-power: to raise 33,000 pounds by one foot in one minute. He knew that this is more than an average horse can do for a whole day. In electrical units it is 746 watts. By such a measure Oliver was far ahead of Alice, although both got the same $\pi$.
+**The strength of a horse.** The ledger of this tale does not ask how long something takes. Whoever buys an engine asks just this. James Watt wanted to say how fast his steam engines do their work, and for that he needed a work per time. He made experiments with strong dray horses and adopted a unit that is still called horse-power: to raise 33,000 pounds by one foot in one minute. He knew that this is more than an average horse can do for a whole day. In electrical units it is 746 watts. By such a measure Oliver was far ahead of Alice, although both got the same $\pi$.
 
 *Source: "Horse-power", Encyclopaedia Britannica, 11th edition, 1911.*

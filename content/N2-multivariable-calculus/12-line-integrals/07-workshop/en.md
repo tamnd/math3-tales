@@ -11,7 +11,7 @@ On the last evening the ledger lay on the kitchen table, and the goose lay on th
 
 ### First experiment: Walks from vane to vane
 
-You stand at the pole $(0,0)$ and walk in steps of 1, always straight to the east, north, west or south. There are two pages of wind: the wind of the hill $xy$, which is $(y,x)$, and the round wind $(-y,x)$. On such a step the part of the wind along the step stays the same from its beginning to its end. So each step needs only one multiplication. On a step to the east the height $y$ counts, on a step to the north the number $x$.
+You stand at the pole $(0,0)$ and walk in steps of 1, always straight to the east, north, west or south. There are two pages of wind: the wind of the hill $xy$, which is $(y,x)$, and the round wind $(-y,x)$. On such a step the part of the wind along the step stays the same from its beginning to its end. So each step needs only one multiplication. On a step to the east the number $y$ counts, on a step to the north the number $x$.
 
 ::: {.play #wind-walk}
 ![Figure 1. The two pages. On the left the wind (y, x), on the right the wind (−y, x). Arrows are drawn at a fifth of their length.](figs/01-en.svg)
@@ -55,7 +55,7 @@ Calculate first. Then fill a wide bowl with water, stir it round a few times and
 2. What does the wind $(y,x)$ give from $(1,2)$ to $(3,4)$?
 3. A walk of 7 minutes gave 4. Somebody goes the same way back in half the time. What does the same wind give him?
 4. The professor walks three full rounds round the pole, and he chooses the direction of each round freely. Can the thread of his sleeve end with the number 0?
-5. The wind $(2x,2y)$ blows straight away from the pole. What does it give on the half circle from $(1,0)$ over $(0,1)$ to $(-1,0)$? And almost straight across, along the axis? Here the wind at the pole itself is 0, so one may walk there.
+5. The wind $(2x,2y)$ blows straight away from the pole. What does it give on the half circle from $(1,0)$ over $(0,1)$ to $(-1,0)$? And on the straight way along the axis? Here the wind at the pole itself is 0, so one may walk there.
 6. Which of these winds have a hill on the whole plane? $(x,y)$, $(y,-x)$, $(2xy+1,\ x^2)$, $(\cos y,\ -x\sin y)$. Find the hills.
 7. Oliver found a closed way on which the wind $(-y,x)$ gives exactly 0, and it is no way there and back. Find one. Does it show that this wind has a hill?
 8. Walk round a field with the corner $(c,d)$, $a$ long to the east and $b$ long to the north, counterclockwise in the wind $(-y,x)$. Show that the sum does not depend on $c$ and $d$.
@@ -89,7 +89,7 @@ The page $(y,x)$ has the hill $xy$. At $(3,2)$ it is 6 high, and so A, B and C m
 4. No. Each round is $+1$ or $-1$, and three such numbers add up to 3, 1, $-1$ or $-3$.
 5. Both times 0. The hill is $x^2+y^2$, and it is 1 high at both ends. On the half circle the wind is always crosswise. Along the axis it first takes 1, up to the pole, and then gives 1 back.
 6. The second has none, for $\partial P/\partial y=1$ and $\partial Q/\partial x=-1$. The others pass the test, and the plane is star-shaped. The hills are $\frac12(x^2+y^2)$, $x^2y+x$ and $x\cos y$.
-7. For example an eight of two squares: east, north, west, south, and then south, west, north, east. The first square gives 2, the second is walked clockwise and gives $-2$. It shows nothing about a hill. For a hill each closed way must give 0, and the first square alone does not.
+7. For example an eight of two squares: east, north, west, south, and then south, west, north, east. The first square gives 2, the second is walked clockwise and gives $-2$. It shows nothing about a hill. For a hill every closed way must give 0, and the first square alone does not.
 8. The side to the east gives $-da$, the one to the north $(c+a)b$, the one to the west $(d+b)a$, and the one to the south $-cb$. Together that is $2ab$. The terms with $c$ and $d$ cancel.
 9. A swap from "east, north" to "north, east" makes the sum smaller by 2. At the corner $(x,y)$ the first order gives $-y+(x+1)$, the second $x-(y+1)$. From A to B one needs six such swaps, one for each square of the field. So the sums are 6, 4, 2, 0, $-2$, $-4$ and $-6$.
 10. No. On a closed way $\nabla f$ gives 0, whatever the hill looks like. The sum stays as it was.

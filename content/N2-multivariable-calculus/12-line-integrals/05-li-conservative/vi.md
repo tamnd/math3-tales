@@ -73,7 +73,7 @@ Hai cạnh đi về bắc và về nam không khử nhau hết, vì phần gió 
 
 ![Hình 3. Hình vuông nhỏ ở (2; 1) trong hai ngọn gió. Số cạnh mỗi cạnh là phần gió cho trên cạnh ấy.](figs/03-vi.svg)
 
-Còn một cách ngắn hơn để thấy điều này. Nếu có đồi $f$ thì $P$ là độ dốc về đông, $Q$ là độ dốc về bắc. Khi ấy $\frac{\partial P}{\partial y}$ là độ dốc của $f$ lấy theo hướng đông trước, hướng bắc sau, còn $\frac{\partial Q}{\partial x}$ cũng là nó nhưng lấy theo thứ tự ngược lại. Định lý Schwarz ở chương 6 nói rằng thứ tự ấy không quan trọng, nếu các độ dốc cấp hai này liên tục. Vậy quả đồi nào cũng qua được **phép thử**
+Còn một cách ngắn hơn để thấy điều này. Nếu có đồi $f$ thì $P$ là độ dốc về đông, $Q$ là độ dốc về bắc. Khi ấy $\frac{\partial P}{\partial y}$ là độ dốc của $f$ lấy theo hướng đông trước, hướng bắc sau, còn $\frac{\partial Q}{\partial x}$ cũng là nó nhưng lấy theo thứ tự ngược lại. Định lý Schwarz ở Chương 6 nói rằng thứ tự ấy không quan trọng, nếu các độ dốc cấp hai này liên tục. Vậy quả đồi nào cũng qua được **phép thử**
 
 $$\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}.$$
 
@@ -138,7 +138,7 @@ Có một điều cứ làm Alice bận tâm. Khu đất có lỗ hổng thì kh
 >
 > **Lý do.** Đặt đèn ở $0$ và lấy $f(x)=\int_0^1F(tx)\cdot x\,dt$. Lấy đạo hàm dưới dấu tích phân. Đạo hàm riêng của $F(tx)\cdot x$ theo hướng thứ $i$ là $F_i(tx)+t\sum_j\frac{\partial F_j}{\partial x_i}(tx)\,x_j$. Theo phép thử, số này bằng $F_i(tx)+t\sum_j\frac{\partial F_i}{\partial x_j}(tx)\,x_j=\frac{d}{dt}\left(t\,F_i(tx)\right)$. Tích phân từ 0 đến 1 của nó là $F_i(x)$.
 
-"Liên thông đường" nghĩa là đất liền một mảnh: hai chỗ bất kỳ nối được với nhau bằng một đường đi trong $U$. Ở đây $x=(x_1;\dots;x_n)$ là một chỗ trong $U$, còn $tx$ chạy dọc theo tia sáng từ đèn đến $x$. Việc lấy đạo hàm dưới dấu tích phân ở đây ta tạm tin. Lý do nằm ở chương 2: trên đoạn từ 0 đến 1, hàm liên tục thì liên tục đều. Trường đóng không liên quan gì đến đường đóng hay tập đóng, ba thứ chỉ tình cờ dùng chung một chữ.
+"Liên thông đường" nghĩa là đất liền một mảnh: hai chỗ bất kỳ nối được với nhau bằng một đường đi trong $U$. Ở đây $x=(x_1;\dots;x_n)$ là một chỗ trong $U$, còn $tx$ chạy dọc theo tia sáng từ đèn đến $x$. Việc lấy đạo hàm dưới dấu tích phân ở đây ta tạm tin. Lý do nằm ở Chương 2: trên đoạn từ 0 đến 1, hàm liên tục thì liên tục đều. Trường đóng không liên quan gì đến đường đóng hay tập đóng, ba thứ chỉ tình cờ dùng chung một chữ.
 
 ## Sổ tay của Alice
 

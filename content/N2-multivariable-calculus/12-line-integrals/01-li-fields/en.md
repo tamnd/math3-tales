@@ -5,7 +5,7 @@ quote: "I was made to lie under an ear. Nobody said anything about altitude."
 by: "A feather, somewhere above the third vane"
 ---
 
-The reader of the wind vanes hung her pillow on a vane to air it, because a vane was the nearest thing with a point. This is a mistake that one makes once with each pillow. The vane turned, the seam gave way, and the feathers came out one by one and looked at the view.
+The reader of the wind vanes hung her pillow on a vane to air it, because a vane was the nearest thing with a point. This is a mistake that one makes once with every pillow. The vane turned, the seam gave way, and the feathers came out one by one and looked at the view.
 
 She lives on a bare slope above the last fields. Forty-nine vanes stand there in seven straight rows, a hundred metres apart, and every morning she walks from vane to vane and writes down what each of them says. Alice and Oliver had come to see this. Instead they saw a pillow that was getting thinner.
 
@@ -32,9 +32,9 @@ What a vane says she also writes as two numbers, one for the east and one for th
 
 Alice read the page twice and found the rule behind it: the two numbers of the place change their seats, and the new first one changes its sign. At the place $(x,y)$ the wind is $(-y,x)$. The rule also gives an arrow for each place between the vanes.
 
-Such a rule is called a **vector field**: it gives to each place of a region one arrow. Nothing grows in this kind of field. The word only says that the whole region is covered. One writes $F$ for the field and $F(x,y)=(-y,x)$ for the arrow at the place $(x,y)$. At the pole the arrow is $(0,0)$, and that is an arrow too, though it is hard to draw.
+Such a rule is called a **vector field**: it gives one arrow to every place of a region. Nothing grows in this kind of field. The word only says that the whole region is covered. One writes $F$ for the field and $F(x,y)=(-y,x)$ for the arrow at the place $(x,y)$. At the pole the arrow is $(0,0)$, and that is an arrow too, though it is hard to draw.
 
-If one draws all forty-nine arrows in their true length, they lie across each other like spilled matches. So on the map each arrow is drawn at one quarter of its length. The factor is the same for all of them, and one can still see where the wind is twice as strong.
+If one draws all forty-nine arrows in their true length, they lie across each other like spilled matches. So on the map every arrow is drawn at one quarter of its length. The factor is the same for all of them, and one can still see where the wind is twice as strong.
 
 ![Figure 2. The whole map of that morning. All arrows are drawn at one quarter of their length. Far from the pole the wind is strong, and near the pole it is weak.](figs/02-en.svg)
 
@@ -50,7 +50,7 @@ and the product 0 means a right angle (Chapter 1). So the wind pushes the feathe
 
 ![Figure 3. Oliver ran straight on with the first arrow. The feather met a new arrow at each place and went round the pole. The blue arrows are drawn shorter than they are.](figs/03-en.svg)
 
-How fast does it go round? At the distance 2 the arrow has the length 2, and the circle has the length $2\pi\cdot2$. So one round takes $2\pi$ minutes, about 6.28. A feather at the distance 1 has half the speed and half the way. Each feather on this slope, near or far, needs the same time for its round.
+How fast does it go round? At the distance 2 the arrow has the length 2, and the circle has the length $2\pi\cdot2$. So one round takes $2\pi$ minutes, about 6.28. A feather at the distance 1 has half the speed and half the way. Every feather on this slope, near or far, needs the same time for its round.
 
 With the sine and the cosine one can say where the feather is after $t$ minutes. They are the two coordinates of a point that starts in the east and walks the way $t$ on a circle of radius 1. Here the circle is twice as large:
 
@@ -117,11 +117,11 @@ Oliver now had a great respect for the map and wanted to ask it everything. Some
 | Does the drawn line tell the time? | No. With $(-2y,2x)$ a feather runs on the same circle, and the round takes 3.14 minutes. |
 | And if the wind changes during the walk? | Then this map is too small. It knows one arrow for each place and no clock. |
 
-The first two answers we take on trust. One sees a part of the reason: where two flow lines cross, one arrow would have to send the same feather in two directions. But two lines could also touch gently and part again, and it takes a theorem about differential equations to exclude this. It is the theorem of Picard and Lindelöf, and the handbook names it in the same section.
+The first two answers we take on trust. One sees a part of the reason: where two flow lines cross, one arrow would have to send the same feather in two directions. But two lines could also touch gently and part again, and it takes a theorem about differential equations to exclude this. It is the theorem of Picard and Lindelöf, and its proof belongs in a book about such equations.
 
-Not each vector field is a wind. In Chapter 4 each place of a mountain had its **gradient**: an arrow $\nabla f$ that points up the steepest way and stands at a right angle to the contour line. So each smooth mountain $f$ gives a field. The round bowl with the height $\frac12(x^2+y^2)$ has the slopes $x$ to the east and $y$ to the north, and its arrows are those of the second page. The third page belongs to the saddle $\frac12(x^2-y^2)$. A feather that follows such arrows always climbs, because the arrow points uphill at each place where it is not zero.
+Not every vector field is a wind. In Chapter 4 every place of a mountain had its **gradient**: an arrow $\nabla f$ that points up the steepest way and stands at a right angle to the contour line. So every smooth mountain $f$ gives a field. The round bowl with the height $\frac12(x^2+y^2)$ has the slopes $x$ to the east and $y$ to the north, and its arrows are those of the second page. The third page belongs to the saddle $\frac12(x^2-y^2)$. A feather that follows such arrows always climbs, because the arrow points uphill at every place where it is not zero.
 
-![Figure 5. Two hills from above. The thin lines are contour lines, and the arrows are the gradients. At each place the arrow is at a right angle to the contour line.](figs/05-en.svg)
+![Figure 5. Two hills from above. The thin lines are contour lines, and the arrows are the gradients. Everywhere the arrow is at a right angle to the contour line.](figs/05-en.svg)
 
 ## The road so far
 
@@ -143,7 +143,7 @@ In the evening the reader counted her feathers, and one was missing. Alice found
 |     Came out the same again.
 :::
 
-A feather goes where the wind goes. A person has shoes and a will of his own, and he crosses the wind in each direction that he likes. Sometimes it pushes him from behind, sometimes it stands in his way. How much does the wind give him on his whole walk?
+A feather goes where the wind goes. A person has shoes and a will of his own, and he crosses the wind in any direction he likes. Sometimes it pushes him from behind, sometimes it stands in his way. How much does the wind give him on his whole walk?
 
 ## The mathematical secret
 
@@ -151,7 +151,7 @@ A feather goes where the wind goes. A person has shoes and a will of his own, an
 >
 > **Flow line.** A path $\mathbf r(t)$ in $D$ is a flow line of $F$ if $\mathbf r'(t)=F(\mathbf r(t))$ for all its times $t$.
 >
-> **One through each point.** If the partial derivatives of $F$ exist and are continuous, and the region is open, then through each point of $D$ goes exactly one flow line, at least for a short time.
+> **One through each point.** If the partial derivatives of $F$ exist and are continuous, and the region is open, then through every point of $D$ goes exactly one flow line, at least for a short time.
 >
 > **Gradient field.** If $F=\nabla f$, then the arrows are perpendicular to the contour lines of $f$. Along a flow line the height never falls: $\frac{d}{dt}f(\mathbf r(t))=\lVert\nabla f(\mathbf r(t))\rVert^2\ge0$.
 
@@ -175,11 +175,11 @@ The sign $\mathbb R^n$ means all lists of $n$ numbers, and $F:D\to\mathbb R^n$ s
 3. All arrows of a map are made half as long. What happens to the flow lines, and what happens to the time?
 
 ::: {.answers}
-**Answers.** 1. On its way $y$ does not change, so the first goes straight to the east with the speed 1, and the second straight to the west. The third stays where it is, like each feather on the line $y=0$. 2. After $\pi$ minutes each has made half a round. They are at $(-1,0)$ and $(-3,0)$, both exactly in the west. 3. The lines on the map stay the same, because all directions stay the same. Each way takes twice as long.
+**Answers.** 1. On its way $y$ does not change, so the first goes straight to the east with the speed 1, and the second straight to the west. The third stays where it is, like every feather on the line $y=0$. 2. After $\pi$ minutes each has made half a round. They are at $(-1,0)$ and $(-3,0)$, both exactly in the west. 3. The lines on the map stay the same, because all directions stay the same. Each way takes twice as long.
 :::
 
 ## History notes
 
-**A map of the winds.** In 1686 Edmond Halley, whose name is now on a comet, published a map of the world that showed the prevailing winds over the oceans. It was the first weather chart to be published. He was then an editor of the journal of the Royal Society. Twelve years later he went to sea himself. His first voyage ended early, because he had trouble with his crew. The second one, from 1699 to 1700, took him round the shores of the Atlantic, and afterwards he published charts of the compass needle, with lines that join the places where the needle turns away from north by the same angle. In both works each place of the sea has its own direction, as on the slope with the vanes.
+**A map of the winds.** In 1686 Edmond Halley, whose name is now on a comet, published a map of the world that showed the prevailing winds over the oceans. It was the first weather chart to be published. He was then an editor of the journal of the Royal Society. Twelve years later he went to sea himself. His first voyage ended early, because he had trouble with his crew. The second one, from 1699 to 1700, took him round the shores of the Atlantic, and afterwards he published charts of the compass needle, with lines that join the places where the needle turns away from north by the same angle. In both works every place of the sea has its own direction, as on the slope with the vanes.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Edmond Halley", MacTutor.*

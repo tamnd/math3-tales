@@ -9,7 +9,7 @@ Professor Abel had bought a door in the village. It was a good door with a brass
 
 A door is a sail with a handle. Whatever wind came, the professor turned the door until it caught all of it, for he liked to see what was hitting him. Sometimes he was pushed along, so that his boots could hardly follow. Sometimes he leaned on the door with his whole weight and stood still.
 
-The reader of the vanes has a second book for such people, a ledger with two columns. In one she writes what the wind has given on a walk, and in the other what it has taken. "Come in and I shall tell you which," she said to the professor, and she sharpened a pencil.
+The reader of the vanes has a second book for such people, a ledger with two columns. In one she writes what the wind has given on a walk, and in the other what it has taken. "Just walk, and I shall write it down," she said to the professor, and she sharpened a pencil.
 
 How does one add up a wind that now pushes and now holds back?
 
@@ -32,7 +32,7 @@ But the professor does not always go where the wind goes. When he walks east, on
 
 All four walks meet the same wind, and no two of them get the same. On the last one the wind blows exactly across the way. It is as strong as before, and it gives nothing.
 
-Now a slanting walk: $(4,3)$, which is 500 metres long. Alice let the professor go 400 metres east and then 300 north, and she wrote $8+3=11$. Straight across he gets the same. Let the wind cast a shadow on the way, straight down on the line: the shadow is the part of the push that goes along. It has the length 2.2, and $2.2\cdot5=11$.
+Now a slanting walk: $(4,3)$, which is 500 metres long. Alice let the professor go 400 metres east and then 300 north, and she wrote $8+3=11$. On the slanting line itself he gets the same. Let the wind cast a shadow on the way, straight down on the line: the shadow is the part of the push that goes along. It has the length 2.2, and $2.2\cdot5=11$.
 
 ![Figure 2. The walk (4, 3). Only the part of the wind along the way counts, the shadow of the blue arrow. The part across gives nothing.](figs/02-en.svg)
 
@@ -171,7 +171,7 @@ The signs $dx$ and $dy$ stand for $x'(t)\,dt$ and $y'(t)\,dt$, the parts of the 
 3. The sum for a walk is 0. What can you say about the wind on this walk?
 
 ::: {.answers}
-**Answers.** 1. On the way north it gives 0, and on the 200 metres to the east $3\cdot2=6$. Straight across it is $3\cdot2+0\cdot5=6$ too. 2. On the way east $y=0$, so the wind is $(0,x)$, square to the way, and gives 0. On the way north $x=1$, the push to the north is 1, and it gives 1. Together 1, more than on both other ways. 3. Not much. Perhaps there was no wind, perhaps it blew across all the time, and perhaps it gave something and took the same amount later.
+**Answers.** 1. On the way north it gives 0, and on the 200 metres to the east $3\cdot2=6$. On the straight way it is $3\cdot2+0\cdot5=6$ too. 2. On the way east $y=0$, so the wind is $(0,x)$, square to the way, and gives 0. On the way north $x=1$, the push to the north is 1, and it gives 1. Together 1, more than on both other ways. 3. Not much. Perhaps there was no wind, perhaps it blew across all the time, and perhaps it gave something and took the same amount later.
 :::
 
 ## History notes
