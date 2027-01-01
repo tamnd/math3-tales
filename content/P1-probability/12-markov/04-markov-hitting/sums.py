@@ -52,6 +52,7 @@ if __name__ == '__main__':
     assert WAIT[:4] == [F(1, 3), F(2, 9), F(4, 27), F(8, 81)] and [sum(WAIT[:n]) for n in (1, 2, 3, 4)] == [F(1, 3), F(5, 9), F(19, 27), F(65, 81)]
     assert 3 == 1 + F(2, 3) * 3 and 1 + F(1, 2) * 3 == F(5, 2)
     assert abs(sum(n * F(1, 3) * F(2, 3) ** (n - 1) for n in range(1, 200)) - 3) < 1e-9     # the long way: add up all the waits
+    assert all(3 - sum(F(2, 3) ** k for k in range(n)) == 3 * F(2, 3) ** n for n in range(1, 20))     # nights counted one by one: the gap to 3 is 2, 4/3, 8/9
     assert round(float(F(2, 3) ** 10), 3) == .017 and round(float(WAIT[2]), 2) == .15
     out, home = waits(book())
     assert (len(out), sum(out), max(out)) == (730, 2181, 19) and round(sum(out) / len(out), 2) == 2.99
@@ -62,6 +63,7 @@ if __name__ == '__main__':
         x = {'gate': g, 'stairs': s, 'pond': F(c), 'boat': F(c), 'cake': F(1)}
         assert all(x[p] == sum(y * x[q] for q, y in BOARD[p].items()) for p in BOARD)
         assert all(within(n)[p] <= x[p] for n in range(30) for p in BOARD)
+    assert [(within(n)['gate'], within(n)['stairs']) for n in range(4)] == [(0, 0), (0, F(1, 3)), (F(1, 6), F(4, 9)), (F(2, 9), F(29, 54))]
     assert abs(within(80)['gate'] - F(1, 3)) < 1e-12 and within(80)['pond'] == 0 and 36 * solved(0)[0] == 12
     # from the garden to two heads and so on: the third question
     k = 1 + F(1, 2) * 0 + F(1, 2) * 2

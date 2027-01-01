@@ -9,17 +9,17 @@ TEXT = {
     'en': dict(
         places=['garden', 'tea house', 'kite loft', 'orchard', 'ferry'], here='print this morning', wait='how many nights?', night='one night', home='in the garden: done', ring='on the ring: again k', start='k', nights='nights until the garden', mean='mean 3',
         fields=['gate', 'stairs', 'pond', 'boat', 'cake'],
-        road=[('A wait', 'one night after the other'), ('The first step', 'then as before'), ('An equation', 'k = 1 + 2/3 · k'), ('A chance', 'the same with g and s'), ('Many solutions', 'the pond allows any'), ('The smallest one', 'is the true chance')],
+        road=[('A wait', 'one night after the other'), ('The first step', 'then as before'), ('An equation', 'k = 1 + 2/3 · k'), ('A chance', 'to get to the cake'), ('The first step', 'one letter for each field'), ('Many solutions', 'the smallest is true')],
         titles=['The five places. The tiger is at the kite loft, and arrows with 1/3 lead to the garden, the tea house and the orchard', 'A fork after one night: with 1/3 the garden, with 2/3 the ring, where the same wait begins again',
                 'Bars for the chance to wait 1, 2, 3 and more nights, falling by a third each time, with the mean at 3', 'The board of Oliver with the chances 1/3 at the gate, 2/3 on the stairs, 0 in the water and 1 at the cake',
-                'Six steps from a wait to the smallest solution', 'Children around a paw print between benches that have leaves']),
+                'Two rows of three boxes: from a wait to its equation, and from a chance to the smallest solution', 'Children around a paw print between benches that have leaves']),
     'vi': dict(
         places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], here='dấu chân sáng nay', wait='mấy đêm?', night='một đêm', home='ở khu vườn: xong', ring='trên vòng: lại k', start='k', nights='số đêm cho tới khu vườn', mean='trung bình 3',
         fields=['cổng', 'cầu thang', 'ao', 'thuyền', 'bánh'],
-        road=[('Một cuộc chờ', 'từng đêm, từng đêm một'), ('Bước đầu tiên', 'rồi lại y như trước'), ('Một phương trình', 'k = 1 + 2/3 · k'), ('Một xác suất', 'cũng vậy, với g và s'), ('Nhiều nghiệm', 'ô nước đặt số nào cũng khớp'), ('Nghiệm nhỏ nhất', 'là xác suất thật')],
+        road=[('Một cuộc chờ', 'hết đêm này đến đêm khác'), ('Bước đầu tiên', 'rồi lại y như trước'), ('Một phương trình', 'k = 1 + 2/3 · k'), ('Một xác suất', 'tới được cái bánh'), ('Bước đầu tiên', 'mỗi ô một chữ'), ('Nhiều nghiệm', 'lấy nghiệm nhỏ nhất')],
         titles=['Năm nơi. Con cọp ở gác diều, các mũi tên ghi 1/3 dẫn sang khu vườn, quán trà và vườn quả', 'Sau một đêm có hai ngả: 1/3 vào khu vườn, 2/3 ở trên vòng và lại phải đợi y như trước',
                 'Các thanh cho xác suất phải đợi 1, 2, 3 đêm và hơn nữa, mỗi lần giảm một phần ba, trung bình ở 3', 'Bàn cờ của Oliver với xác suất 1/3 ở cổng, 2/3 trên cầu thang, 0 ở ô nước và 1 ở chỗ cái bánh',
-                'Sáu bước từ một cuộc chờ đến nghiệm nhỏ nhất', 'Bọn trẻ đứng quanh một dấu chân, giữa những chiếc ghế băng đã mọc lá']),
+                'Hai hàng, mỗi hàng ba ô: từ một cuộc chờ tới phương trình, và từ một xác suất tới nghiệm nhỏ nhất', 'Bọn trẻ đứng quanh một dấu chân, giữa những chiếc ghế băng đã mọc lá']),
 }
 
 
@@ -70,7 +70,7 @@ def waits(t, num):
     x0, step, base = 62, 50, 236
     for n, p in enumerate(WAIT, 1):
         x, h = x0 + step * (n - 1), float(p) * 570
-        s.rect(x + 7, base - h, step - 14, h, BLUE if n != 3 else ORANGE, r=2)
+        s.rect(x + 7, base - h, step - 14, h, BLUE, r=2)
         s.text(x + step / 2, base - h - 8, num(float(p), 2), size=14)
         s.text(x + step / 2, base + 22, n, size=15)
     s.line(x0 - 6, base, x0 + 12 * step + 6, base, GREY, 1.5)
@@ -106,8 +106,9 @@ def board(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 214)
-    s.road(t['road'], w=204)
+    s = Sheet(700, 190)
+    s.road(t['road'][:3], w=204)
+    s.road(t['road'][3:], w=204, y=106)
     return s
 
 
