@@ -11,16 +11,16 @@ from sums import CENTRE, LID, STRIPS, cans, load, mass
 TEXT = {
     'en': dict(
         east='to the east, x', north='to the north, y', map='The floor of the chest', old='old snow', new='new snow', per='kg on a square metre', kg='{} kg', dens='density, kg on a square metre',
-        at='log at {}', tips='tips', still='lies still', fold='fold', same='the same mass', centre='centre of mass', middle='middle', pin='pin', r='{} m from the pin',
-        share='share of a can', dist='distance from the pin, m',
+        at='log at {}', tips='tips', still='lies still', fold='mirror line', same='the same mass', centre='centre of mass', middle='middle', pin='pin', r='{} m from the pin',
+        share='share of the two cans', dist='distance from the pin, m',
         road=[('Two full cans', 'the density differs'), ('Mass', 'add density times area'), ('Centre of mass', 'distances in balance'), ('Symmetry', 'one integral saved'),
               ('A turning table', 'speed grows with r'), ('Moment of inertia', 'distance squared')],
         titles=['The chest with old and new snow', 'The density and the masses of the strips', 'The log in the middle and the log at 0.8', 'The half lid and its centre of mass', 'The turning table with two cans',
                 'The share grows with the square of the distance', 'The road of the tale']),
     'vi': dict(
         east='về đông, x', north='về bắc, y', map='Đáy rương', old='tuyết cũ', new='tuyết mới', per='kg trên một mét vuông', kg='{} kg', dens='mật độ, kg trên một mét vuông',
-        at='khúc gỗ ở {}', tips='bị đổ', still='nằm yên', fold='nếp gấp', same='nặng bằng nhau', centre='khối tâm', middle='điểm giữa', pin='chốt', r='cách chốt {} m',
-        share='phần của một bình', dist='khoảng cách đến chốt, m',
+        at='khúc gỗ ở {}', tips='bị chúi', still='nằm yên', fold='trục đối xứng', same='nặng bằng nhau', centre='khối tâm', middle='điểm giữa', pin='chốt', r='cách chốt {} m',
+        share='phần của hai bình', dist='khoảng cách đến chốt, m',
         road=[('Hai bình đầy', 'mật độ khác nhau'), ('Khối lượng', 'cộng mật độ × diện tích'), ('Khối tâm', 'các khoảng cách cân nhau'), ('Đối xứng', 'bớt một tích phân'),
               ('Cái bàn quay', 'càng xa càng nhanh'), ('Mômen quán tính', 'bình phương khoảng cách')],
         titles=['Cái rương có tuyết cũ và tuyết mới', 'Mật độ và khối lượng các dải', 'Khúc gỗ ở giữa và khúc gỗ ở 0,8', 'Nửa cái nắp và khối tâm', 'Cái bàn quay với hai bình',
@@ -158,17 +158,17 @@ def table(t, num):
 
 def squares(t, num):
     s = Sheet(700, 320)
-    x0, y0, u, v = 130, 260, 1050, 260
-    curve = [(x0 + u * .44 * k / 50, y0 - v * cans(.44 * k / 50) / 2) for k in range(51)]
+    x0, y0, u, v = 130, 260, 1050, 130
+    curve = [(x0 + u * .44 * k / 50, y0 - v * cans(.44 * k / 50)) for k in range(51)]
     for r in (.1, .2, .3, .4):
-        x, y = x0 + u * r, y0 - v * cans(r) / 2
+        x, y = x0 + u * r, y0 - v * cans(r)
         s.rect(x - 24, y, 48, y0 - y, BLUE, INK, 1.4, opacity=.35)
-        s.text(x - 30, y - 8, num(cans(r) / 2), BLUE, at='end', bold=True)
+        s.text(x - 30, y - 8, num(cans(r)), BLUE, at='end', bold=True)
         s.text(x, y0 + 21, num(r), GREY, size=14)
     s.curve(curve, ORANGE, 2.4)
     s.arrow(x0, y0, x0 + u * .44 + 40, y0, INK, 1.7)
     s.arrow(x0, y0, x0, 26, INK, 1.7)
-    s.text(x0 + 12, 34, t['share'] + ', 5r²', at='start', size=15)
+    s.text(x0 + 12, 34, t['share'] + ', 10r²', at='start', size=15)
     s.text(x0 + u * .22, 307, t['dist'], size=15)
     return s
 

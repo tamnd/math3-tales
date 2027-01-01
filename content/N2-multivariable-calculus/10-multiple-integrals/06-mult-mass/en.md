@@ -21,9 +21,9 @@ That is $200$ at the west end and $50$ at the east end. This is a density too, o
 
 ## What the chest weighs
 
-How can a place have a weight, when a place has no size? It has none. It has a density: one takes a small field around the place, divides the kilograms on it by its area, and lets the field shrink. (Snow is made of grains, and the field should stay much larger than a grain. We count as if the snow could be divided without end.)
+A single place has no size and no weight, and yet Alice had written a number of kilograms beside it. That number is a density. One takes a small field around the place, divides the kilograms on it by its area, and lets the field shrink. (Snow is made of grains, and the field should stay much larger than a grain. We count as if the snow could be divided without end.)
 
-The way back is familiar. On a small field the density hardly changes, so the mass of the field is about density times area. Add all the fields, and make the net finer. This is a Riemann sum, and its limit is an integral:
+From the density one comes back to the mass in a familiar way. On a small field the density hardly changes, so the mass of the field is about density times area. Add all the fields, and make the net finer. This is a Riemann sum, and its limit is an integral:
 
 $$m=\iint_D\rho\,dA$$
 
@@ -66,13 +66,17 @@ For the chest the integral is $\int_0^2x(200-75x)\,dx=400-200=200$, and $\bar x=
 
 ![Figure 3. Above: with the log in the middle the chest tips to the west. Below: at 0.8 metres it lies still. The arrows show the masses of the strips.](figs/03-en.svg)
 
-To the north nothing changes in the chest, so there the balance is in the middle, at $\bar y=\frac12$. The point $(\bar x,\ \bar y)=(0.8,\ 0.5)$ is called the **centre of mass**. It is the average of all places, and each place counts as much as its mass. One point is enough for all logs: under this point the log may also lie slantwise. For the distance of a spot from a slanting line is made of its distance to the east and its distance to the north, each with a fixed factor, and the sums of both are zero.
+To the north nothing changes in the chest, so there the balance is in the middle, at $\bar y=\frac12$. The point $(\bar x,\ \bar y)=(0.8,\ 0.5)$ is called the **centre of mass**. It is the average of all places, and each place counts as much as its mass. One point is enough for all logs: under this point the log may also lie slantwise. The distance of the spot $(x,\ y)$ from a slanting line through the centre is
+
+$$\alpha\,(x-\bar x)+\beta\,(y-\bar y)$$
+
+with two fixed numbers $\alpha$ and $\beta$, and it is negative on one side of the line. (For a line that runs exactly to the north east, for example, they are $0.71$ and $-0.71$.) Multiply by the mass and add over the chest. The first part gives $\alpha\cdot0$ and the second $\beta\cdot0$, so the chest lies still on this log too.
 
 ## The lid on the broomstick
 
 The round room has a wooden lid for its skylight, and it opens in two halves. Each half is a half disc with the radius $1$ metre, and the wood is equally thick everywhere. The milkman wanted to carry one half on the end of a broomstick, as waiters carry a tray. Where must the stick go?
 
-Lay the straight edge along the x axis, with its middle at $(0,\ 0)$. The first coordinate costs nothing. For each spot at $x$ there is a spot at $-x$ with the same mass, and the two products cancel. So $\bar x=0$: the centre lies on the fold. This **symmetry** saves a whole integral each time that a body and its density are their own mirror image.
+Lay the straight edge along the x axis, with its middle at $(0,\ 0)$. The left part of the half lid is the mirror image of the right part. For each spot at $x$ there is a spot at $-x$ with the same mass, and the two products cancel. So $\bar x=0$ without any calculation, and the centre lies on the mirror line, which goes from the middle of the straight edge up to the top of the arc. This **symmetry** saves a whole integral each time that a body and its density are their own mirror image.
 
 Now the height. The lid reaches from $0$ to $1$. Would you try $\frac12$? With equal wood the density cancels in the fraction, and one may put $\rho=1$. The area is half of $\pi$. Cut to the north, a cut at $x$ runs from $0$ to $\sqrt{1-x^2}$:
 
@@ -80,7 +84,7 @@ $$\iint_Dy\,dA=\int_{-1}^1\int_0^{\sqrt{1-x^2}}y\,dy\,dx=\int_{-1}^1\frac{1-x^2}
 
 Therefore $\bar y=\frac23:\frac\pi2=\frac4{3\pi}\approx0.424$. The stick must go below the middle, because the lid is wide at the bottom and narrow at the top, and more wood lies low.
 
-![Figure 4. The half lid. Left: two spots with the same mass on both sides of the fold. Right: the centre of mass is at the height 0.424, below the middle.](figs/04-en.svg)
+![Figure 4. The half lid. Left: two spots with the same mass on both sides of the mirror line. Right: the centre of mass is at the height 0.424, below the middle.](figs/04-en.svg)
 
 The centre need not even lie in the wood. An iron ring has it in the middle of the hole, where no broomstick finds anything to hold.
 
@@ -92,7 +96,13 @@ The reason is the speed. When the table turns, a spot at the distance $r$ from t
 
 $$I=\iint_Dr^2\rho\,dA,\qquad r^2=x^2+y^2$$
 
-For a rectangular board from $-a$ to $a$ and from $-b$ to $b$ with the mass $m$ the integral gives $\frac m3(a^2+b^2)$. Our board has $a=b=\frac12$ and $m=6$, and so $I=\frac63\cdot\frac12=1$. The two cans add $2\cdot5\cdot r^2$:
+Our board reaches from $-\frac12$ to $\frac12$ in both directions, and $6$ kilograms lie on its one square metre, so $\rho=6$. We cut to the north first:
+
+$$I=\int_{-1/2}^{1/2}\int_{-1/2}^{1/2}6\,(x^2+y^2)\,dy\,dx=\int_{-1/2}^{1/2}6\Big(x^2+\frac1{12}\Big)dx=6\Big(\frac1{12}+\frac1{12}\Big)=1$$
+
+Here $\frac1{12}$ is the integral of $y^2$ from $-\frac12$ to $\frac12$, and then that of $x^2$. (In the same way a board from $-a$ to $a$ and from $-b$ to $b$ with the mass $m$ has $I=\frac m3(a^2+b^2)$.)
+
+Each can we count as a point with all its mass in the middle. A real can is as wide as a dinner plate, but this adds the same small amount at every distance, and we leave it out. Then the two cans add $2\cdot5\cdot r^2$:
 
 | Distance of the cans, in metres | 0.1 | 0.2 | 0.3 | 0.4 |
 |---|---:|---:|---:|---:|
@@ -101,7 +111,7 @@ For a rectangular board from $-a$ to $a$ and from $-b$ to $b$ with the mass $m$ 
 
 ![Figure 5. The table from above. The same two cans near the pin and far from the pin. The arrows show how fast each can moves while the table turns equally fast.](figs/05-en.svg)
 
-![Figure 6. Distance and share in the moment of inertia. At twice the distance the share is four times as large, at four times the distance sixteen times.](figs/06-en.svg)
+![Figure 6. Distance and share of the two cans in the moment of inertia. At twice the distance the share is four times as large, at four times the distance sixteen times.](figs/06-en.svg)
 
 The milkman did not believe it before he had sat on the table himself. He held a can in each outstretched hand, and Oliver gave him a push. Then his arms got tired, and he drew the cans to his chest. At once the table whirled round with him like a top. Without a further push the product of $I$ and the speed of turning stays the same. We take this law of mechanics on trust. So when $I$ falls, the speed must rise. (His own share of $I$ he did not wish to have calculated.)
 
@@ -109,7 +119,7 @@ The milkman did not believe it before he had sat on the table himself. He held a
 
 ![Figure 7. The road from two cans on the scales to the turning table.](figs/07-en.svg)
 
-Mass, centre and moment: three times one adds something small over a floor, and only what stands beside $dA$ is different. But each of these floors could be written down, with a wall here and a curve there. When the milkman could stand straight again, he fetched a map of the lake from which his water comes. He wished to know its area. No formula in the world knows that shore. What does one integrate when nobody can write down the floor?
+Mass, centre and moment: three times one adds small parts over a floor. Beside $dA$ stands $\rho$, or $x\rho$, or $r^2\rho$, and for the centre one divides by the mass at the end. But each of these floors could be written down, with a wall here and a curve there. When the milkman could stand straight again, he fetched a map of the lake from which his water comes. He wished to know its area. No formula in the world knows that shore. What does one integrate when nobody can write down the floor?
 
 ## The mathematical secret
 
@@ -138,7 +148,7 @@ How to read the signs: $\rho$ (rho) is the mass on one unit of area, or in space
 | Density | Two full cans, one of them heavy | Give a weight to every place |
 | Mass | Four strips of the chest | Add density times area |
 | Centre of mass | A log at 0.8 and one finger | Support or lift a body |
-| Symmetry | The fold in the lid | Save an integral |
+| Symmetry | The mirror line of the half lid | Save an integral |
 | Moment of inertia | Two cans on the turning table | See how hard a body is to turn |
 
 ## Think about it

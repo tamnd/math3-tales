@@ -1,6 +1,6 @@
 """The numbers of tale 10.6: the chest with old and new snow, its balance point, the half round lid, and the turning table with two cans."""
 from fractions import Fraction as F
-from math import isclose, pi, sqrt
+from math import cos, isclose, pi, sin, sqrt
 
 
 def load(x):
@@ -73,6 +73,16 @@ if __name__ == '__main__':
     assert board(6, .5, .5) == 1 and isclose(board(6, .5, .5, 400), 1, rel_tol=1e-4)
     assert [round(1 + cans(r / 10), 2) for r in (1, 2, 3, 4)] == [1.1, 1.4, 1.9, 2.6]
     assert round(2.6 / 1.1, 1) == 2.4
+    assert 2 * F(1, 2)**3 / 3 == F(1, 12) and 6 * (F(1, 12) + F(1, 12)) == 1
+    # a can with the radius R and the same snow everywhere adds m R²/2 at every distance, here 0.05 for both cans
+    small = [(.1 * sqrt((i + .5) / 60), 2 * pi * j / 60) for i in range(60) for j in range(60)]
+    for r in (.1, .4):
+        ring = [(r + q * cos(w))**2 + (q * sin(w))**2 for q, w in small]
+        assert isclose(10 * sum(ring) / 3600, cans(r) + .05, rel_tol=1e-6)
+    # the slanting log under the centre, to the north east: mass times distance adds up to zero
+    assert round(sqrt(.5), 2) == .71
+    tilt = sum(load((i + .5) / 50) * (sqrt(.5) * ((i + .5) / 50 - .8) - sqrt(.5) * ((j + .5) / 50 - .5)) for i in range(100) for j in range(50)) / 2500
+    assert abs(tilt) < .01
     # the puzzles: the triangle, and the same table with the pin in a corner
     n = 300
     spots = [((i + 1 / 3) / n, (j + 1 / 3) / n) for i in range(n) for j in range(n - i)]
