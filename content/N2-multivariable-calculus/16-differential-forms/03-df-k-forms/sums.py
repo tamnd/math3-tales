@@ -1,5 +1,5 @@
 """The numbers of N2 16.3: the roof in two orders, the piece cut out of its box, three shadows, kinds of forms, brackets."""
-from itertools import combinations, permutations
+from itertools import combinations, permutations, product
 from math import comb, dist, isclose, sqrt
 
 U, V = (2, .5), (.7, 1.5)
@@ -51,7 +51,9 @@ if __name__ == '__main__':
     assert area(both, both) == 0 and isclose(area(U, V) + area(V, U), 0, abs_tol=1e-12)
     # the leaning piece
     assert shadows(A, B) == (6, -3, 1) and sum(shadows(A, B)) == 4 and isclose(sqrt(36 + 9 + 1), 6.78, abs_tol=.005)
-    assert det([(1, 1, 1), A, B]) == 4
+    assert det([(1, 1, 1), A, B]) == 4 == 1 * 6 + 1 * -3 + 1 * 1
+    # four steps in three directions: each answer of the opened brackets has a direction twice
+    assert all(len(set(p)) < 4 for p in product(range(3), repeat=4))
     # its true area from the two lengths and the cosine
     la, lb = dist((0, 0, 0), A), dist((0, 0, 0), B)
     c = sum(p * q for p, q in zip(A, B, strict=True)) / la / lb
@@ -63,6 +65,12 @@ if __name__ == '__main__':
         for y in range(-3, 4):
             assert wedge({(1,): y, (2,): x}, {(1,): 1, (2,): -1}) == ({(1, 2): -(x + y)} if x + y else {})
     assert -(2 + 1) == -3 and area((1, 2), (1, -1)) == -3
+
+    def one(f, s):
+        return f[0] * s[0] + f[1] * s[1]
+    first, second, a, b = (1, 2), (1, -1), (1, 0), (0, 1)
+    assert [one(first, a), one(first, b), one(second, a), one(second, b)] == [1, 2, 1, -1]
+    assert one(first, a) * one(second, b) - one(first, b) * one(second, a) == -3
     twice = {(1, 2): 1, (3, 4): 1}
     assert wedge(twice, twice) == {(1, 2, 3, 4): 2}
     # the order of a pair of two-step pieces does not matter

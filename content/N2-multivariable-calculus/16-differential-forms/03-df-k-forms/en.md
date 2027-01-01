@@ -25,7 +25,7 @@ The eater for two steps does it without scissors. Its name is $dx\wedge dy$, spo
 
 $$(dx\wedge dy)(\mathbf u,\mathbf v)=2\cdot1.5-0.5\cdot0.7=3-0.35=2.65.$$
 
-But Oliver had written $\mathbf v$ down first and $\mathbf u$ after it. Then the same calculation says $0.7\cdot0.5-1.5\cdot2=-2.65$. The eater has read which step comes first. If one has to turn counterclockwise to get from the first step to the second, it says plus, and if clockwise, minus. The size of the number is the area. The sign is the order.
+But Oliver had written $\mathbf v$ down first and $\mathbf u$ after it. Then the same calculation says $0.7\cdot0.5-1.5\cdot2=-2.65$. The eater has read which step comes first. If one has to turn counterclockwise to get from the first step to the second, it says plus, and if clockwise, minus. So the number without its sign is the area, and the sign tells the order.
 
 ![Figure 2. Twice the same piece of roof. On the left one turns from the first step to the second counterclockwise, on the right clockwise.](figs/02-en.svg)
 
@@ -75,33 +75,43 @@ In space there are more directions, and there a piece can lean. Sevlumma drew a 
 
 The minus in the middle comes from the order again. In $dz\wedge dx$ the height is read first, and the other order, $dx\wedge dz$, would say $+3$. One writes it this way because east, north, up and then east again go round in a circle. In this order the three numbers $(6,-3,1)$ are the cross product of the two steps, and this is the arrow that stands at right angles to the piece.
 
-Now let water flow through the net, with the strength $P$ to the east, $Q$ to the north and $R$ upwards. In Chapter 15 one had to find out how much of it goes through a piece. Now this is an eater for two steps that weighs the three shadows:
+Now let water flow through the net, $P$ metres in each second to the east, $Q$ to the north and $R$ upwards. In Chapter 15 one had to find out how much of it goes through a piece. Now this is an eater for two steps that weighs the three shadows:
 
 $$P\,dy\wedge dz+Q\,dz\wedge dx+R\,dx\wedge dy.$$
 
-If the water flows with $(1,1,1)$, it says $6-3+1=4$. So in each second 4 cubic metres go through this piece. Professor Abel, who had been sweeping up crumbs until now, nodded at the line. He called such a thing a **form of degree 2**, or a **2-form**, and the little roof between the letters the **wedge product**.
+If the water flows with $(1,1,1)$, one metre in each second in each of the three directions, it says $6-3+1=4$. So in each second 4 cubic metres go through this piece. Professor Abel, who had been sweeping up crumbs until now, nodded at the line. He called such a thing a **form of degree 2**, or a **2-form**, and the little roof between the letters the **wedge product**.
 
 ## How many kinds there are
 
-"And three steps?" asked Alice. Three steps from one corner span a box that leans, and $dx\wedge dy\wedge dz$ gives its volume, with a sign. One can count the kinds. An eater for $k$ steps, a **form of degree $k$**, chooses $k$ different directions, and the order only makes a sign.
+"And three steps?" asked Alice. Three steps from one corner span a box that leans, and $dx\wedge dy\wedge dz$ gives its volume, with a sign. It multiplies each number of the first step by the shadow that the other two steps throw when that direction is left out. Take as first step $(1,1,1)$, the way of the water in one second, and after it the two steps of the net. The shadows are already in the table:
+
+$$1\cdot6+1\cdot(-3)+1\cdot1=4.$$
+
+That is the 4 from before, and it has to be. The water that goes through the net in one second fills just this leaning box.
+
+Now one can count the kinds. Each **building block** for $k$ steps, such as $dx\wedge dy$ for two, chooses $k$ different directions, and the order only makes a sign. A **form of degree $k$** is a sum of building blocks with a number in front of each, and the numbers may change from place to place, like $P$, $Q$ and $R$ in the stream.
 
 ![Figure 4. The kinds in two, three and four directions. Each box stands for a choice of directions, and the empty box chooses none.](figs/04-en.svg)
 
 In space there are 1, 3, 3 and 1 kinds. Therefore one could think for a long time that turning is an arrow: it has three numbers, one for each pair of directions, and an arrow has three numbers too. In a land with four directions there are six pairs, and an arrow has four numbers. There the turning can no longer be drawn as an arrow, but as a form it can be written down without trouble.
 
-For four steps in space there is no kind at all. Out of three directions nobody can choose four different ones, and any eater for four steps says 0.
+For four steps in space there is no kind at all, because nobody can choose four different directions out of three. Every fair eater for four steps says 0 there. Each of the four steps can be put together from pieces to the east, to the north and up. If one opens all of them up, each answer stands for four pieces in only three directions. So one direction comes twice, and the answer is 0.
 
 ## Brackets, with the order kept
 
-The sign $\wedge$ also multiplies whole lines. One opens the brackets as in school and only has to remember two things: $dx\wedge dx=0$, and $dy\wedge dx=-dx\wedge dy$. For example
+The sign $\wedge$ also multiplies whole lines. If $\alpha$ and $\beta$ are two eaters for one step, then $\alpha\wedge\beta$ takes two steps. It lets $\alpha$ read the first and $\beta$ the second, and subtracts the same with the steps swapped:
+
+$$(\alpha\wedge\beta)(\mathbf u,\mathbf v)=\alpha(\mathbf u)\,\beta(\mathbf v)-\alpha(\mathbf v)\,\beta(\mathbf u).$$
+
+With $dx$ and $dy$ this is the crosswise calculation on the roof. For longer lines one opens the brackets as in school and only has to remember two things: $dx\wedge dx=0$, and $dy\wedge dx=-dx\wedge dy$. For example
 
 $$(y\,dx+x\,dy)\wedge(dx-dy)$$
 
-has four products. Two of them have the same direction twice and are 0. There remain $-y\,dx\wedge dy$ and $x\,dy\wedge dx=-x\,dx\wedge dy$, so together $-(x+y)\,dx\wedge dy$.
+has four products. Two of them have the same direction twice and are 0. There remain $-y\,dx\wedge dy$ and $x\,dy\wedge dx=-x\,dx\wedge dy$, so together $-(x+y)\,dx\wedge dy$. Alice tested it at the place $(2,1)$, where the lines are $dx+2\,dy$ and $dx-dy$, with the steps $(1,0)$ and $(0,1)$. The first line says 1 and 2, the second 1 and $-1$, and $1\cdot(-1)-2\cdot1=-3$. That is $-(2+1)$.
 
-![Figure 5. The four products. On the diagonal is the same direction twice, and there it is 0.](figs/05-en.svg)
+![Figure 5. The four products. On the diagonal is the same direction twice, and there it is 0. Below on the left the two letters are put in order, and that makes a minus.](figs/05-en.svg)
 
-Oliver wanted to note as a rule that anything multiplied by itself is 0. For 1-forms this is true. With four directions Alice found a 2-form that does not obey. Take $\alpha=dx_1\wedge dx_2+dx_3\wedge dx_4$, where the small numbers name the four directions. In $\alpha\wedge\alpha$ the first piece meets the second and the second meets the first. To bring $dx_3\wedge dx_4$ past $dx_1\wedge dx_2$ takes four swaps, and four times minus is plus. So the two do not cancel, and $\alpha\wedge\alpha=2\,dx_1\wedge dx_2\wedge dx_3\wedge dx_4$.
+Oliver wanted to note as a rule that anything multiplied by itself is 0. For 1-forms this is true. With four directions Alice found a 2-form that does not obey. Take $\alpha=dx_1\wedge dx_2+dx_3\wedge dx_4$, where the small numbers name the four directions. Each piece multiplied by itself has a direction twice and is 0. But the first piece times the second remains, and also the second times the first. To bring $dx_3\wedge dx_4$ past $dx_1\wedge dx_2$ takes four swaps, and four times minus is plus. So both products are the same, they do not cancel, and $\alpha\wedge\alpha=2\,dx_1\wedge dx_2\wedge dx_3\wedge dx_4$.
 
 ## The road so far
 
@@ -123,7 +133,7 @@ Sevlumma crossed out the minus, and under it there was room on the receipt:
 |     And one on either wall.
 |
 | You open brackets as in school,
-|     And this is to be said:
+|     But keep this in your head:
 | Whoever swaps two single steps
 |     Turns black ink into red.
 :::
@@ -153,7 +163,7 @@ The sign $\sum_I$ means: add up over all lists $I$ of $k$ directions that grow f
 | $dx\wedge dy$ | The piece of roof with a sign | Measure a piece between two steps |
 | Same step twice | A roof without width | Find the zeros when opening brackets |
 | Three shadows | The leaning piece of net | Say how much goes through it |
-| $k$-form | It waits for $k$ steps | Add up on roads, surfaces and in space |
+| $k$-form | Building blocks with numbers in front | Add up on roads, surfaces and in space |
 | Kinds | $1,3,3,1$ | Know when a form can be drawn as an arrow |
 | Wedge product | Brackets with the order kept | Build larger forms from small ones |
 
@@ -169,6 +179,6 @@ The sign $\sum_I$ means: add up over all lists $I$ of $k$ directions that grow f
 
 ## History notes
 
-**The second step.** Hermann Grassmann was a school teacher, and in 1844 he published a book on the "theory of extension". In it he let elements run through changes: "If two different rules of change are applied", the elements form "a system of the second step", and with a third rule one comes to the third step. Möbius did not understand the significance of this, and declined to write a review. The book was largely ignored, and a new version in 1862 fared no better. Later its methods came to life again, among others with Élie Cartan.
+**The second step.** Hermann Grassmann was a school teacher, and in 1844 he published a book on the "theory of extension", in German *Ausdehnungslehre*. In it he let elements run through changes: "If two different rules of change are applied", the elements form "a system of the second step", and with a third rule one comes to the third step. Möbius did not understand the significance of this, and declined to write a review. The book was largely ignored, and a new version in 1862 fared no better. Later its methods came to life again, among others with Élie Cartan.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Hermann Günter Grassmann", MacTutor History of Mathematics.*
