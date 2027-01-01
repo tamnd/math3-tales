@@ -80,7 +80,7 @@ Tales.start('nearest-perch', (box, lang) => {
         : ` From ${n}: with all the perches he flies ${way[flight.small]}, and with the big ones only he ${same ? 'also ' : ''}flies ${way[flight.big]}.`;
       if (flight.small > 0 && flight.big < 0) more += vi ? ' Số phải tìm đây rồi.' : ' This is a number that you were looking for.';
     }
-    say.textContent = `${count} ${goes} ${vi ? `"Khoảng ${to}!"` : `“About ${to}!”`} ${you}${more}`;
+    say.textContent = `${count} ${goes} ${vi ? `“Khoảng ${to}!”` : `“About ${to}!”`} ${you}${more}`;
   }
   const button = (label, title, f) => el('button', { type: 'button', 'aria-label': title, onclick: f, style: 'font-size:1.15rem;min-width:3.2rem;min-height:3rem' }, label);
   const move = d => () => {
@@ -90,7 +90,7 @@ Tales.start('nearest-perch', (box, lang) => {
   };
   const left = button('', '', () => fly(-1)), right = button('', '', () => fly(1));
   const middle = button(vi ? 'Xa như nhau' : 'Neither', vi ? 'Đoán: hai bên xa như nhau' : 'Guess: neither is nearer', () => fly(0));
-  const number = el('span', { style: 'font-size:1.3rem;font-weight:600;min-width:3.4rem;text-align:center' });
+  const number = el('span', { style: 'font-size:1.2rem;font-weight:600;min-width:2.6rem;text-align:center' });
   const perches = el('button', { type: 'button', onclick: () => { big = !big; ask(); }, style: 'font-size:1.05rem;min-height:3rem' });
   const by = (d, label) => button(label, vi ? `${d < 0 ? 'Bớt' : 'Thêm'} ${Math.abs(d)}` : `${Math.abs(d)} ${d < 0 ? 'less' : 'more'}`, move(d));
   box.append(svg, say, el('div', { class: 'row' }, left, middle, right),

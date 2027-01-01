@@ -8,7 +8,7 @@ Facts of the chapter: a small perch stands at each ten, and a big one with a red
 
 - Numbers: 604 tickets, 278 torn off, 326 left. Mistake: 604 − 278 = 474, each time the smaller digit from the larger one.
 - Hand: put the torn strip back, tooth to tooth. Sentence: Put it back and see what you get. / Ghép lại xem có đủ không. Idea: The rest and the torn piece are the whole roll, to the last ticket. / Phần còn lại ghép với phần bị xé, vừa đủ cả cuộn, chẳng thiếu tấm nào.
-- Pictures: 1 stall (who did it?), 2 roll and strip, 3 two pages with 474, 4 tooth to tooth, 5 604 against 474 and 278, 6 new page, 7 604 against 326 and 278, 8 home strip of 32.
+- Pictures: 1 stall (what has come off the roll?), 2 roll and strip, 3 two pages with 474, 4 tooth to tooth, 5 604 against 474 and 278, 6 new page, 7 604 against 326 and 278, 8 home strip of 32.
 
 ## 7.2 Kip Gets Dizzy / Kip chóng mặt
 

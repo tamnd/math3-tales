@@ -7,7 +7,7 @@ from math import cos, radians, sin
 from pathlib import Path
 
 import kit
-from lane import CREAM, DARK, GOLD, INK, RUST, STRIP, cloud, jump, kip, wall
+from lane import DARK, GOLD, INK, RUST, STRIP, cloud, jump, kip, wall
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'fair.py'))

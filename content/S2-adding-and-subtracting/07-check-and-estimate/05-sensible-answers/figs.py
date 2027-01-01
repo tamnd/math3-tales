@@ -6,7 +6,7 @@ import runpy
 from pathlib import Path
 
 import kit
-from lane import CREAM, DARK, GOLD, INK, WOOD, columns, kip, lane
+from lane import DARK, GOLD, INK, WOOD, columns, kip, lane
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'fair.py'))

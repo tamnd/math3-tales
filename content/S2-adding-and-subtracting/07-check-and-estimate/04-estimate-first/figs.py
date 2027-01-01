@@ -6,7 +6,7 @@ import runpy
 from pathlib import Path
 
 import kit
-from lane import CREAM, DARK, GOLD, INK, WOOD, cart, cloud, columns, kip, lane, room
+from lane import CREAM, DARK, GOLD, INK, WOOD, cart, columns, kip, lane, room
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'fair.py'))
@@ -43,7 +43,7 @@ def table(s, x, y, w, h=62):
 def draw(lang, t, num):
     s = Sheet(700, 350)
     lane(s, 130, houses=False)
-    for row, y in enumerate((196, 250)):
+    for y in (196, 250):
         s.add(crowd(22, y, 8, 1, 1.1))
         bench(s, 14, y, 280)
     s.add(crowd(528, 276, 4, 4, 1.15), gate(506, 292, 1), tag(150, 128, INSIDE, 1.1), tag(606, 130, GATE, 1.1))

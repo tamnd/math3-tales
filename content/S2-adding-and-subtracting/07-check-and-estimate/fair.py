@@ -3,6 +3,7 @@
 A figs.py of the chapter takes them with runpy, because the folder is no package.
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
 """
+# ruff: noqa: E501  (the lines are long for the same reason as in figs.py: they hold SVG)
 from math import cos, pi, sin
 
 import kit
