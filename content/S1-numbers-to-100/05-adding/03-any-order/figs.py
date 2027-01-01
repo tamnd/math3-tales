@@ -56,7 +56,7 @@ def sitter(s, x, y, who, turn):
     hands = ''.join(f'<circle cx="{a}" cy="-56" r="12" fill="{kit.SKIN}" stroke="{INK}" stroke-width="2"/>' for a in (-71, 71))
     stripes = '<path d="M-44 2 V30 M-24 -4 V34 M24 -4 V34 M44 2 V30" stroke="#fff" stroke-width="5" opacity=".75"/>' if who == 'oliver' else ''
     face = f'<ellipse cy="-14" rx="25" ry="24" fill="{kit.SKIN}" stroke="{INK}" stroke-width="2"/><path d="M-5 -36 Q0 -46 5 -36" fill="{kit.SKIN}" stroke="{INK}" stroke-width="2"/>'
-    top = f'<circle r="29" fill="{hair}"/>' + (f'<path d="M-7 -8 L0 -24 L9 -8 Z" fill="#6f4520"/>' if who == 'oliver' else f'<path d="M0 -26 V22" stroke="#5b4741" stroke-width="2.4"/><path d="M8 16 Q24 20 25 34" stroke="{hair}" stroke-width="14"/><circle cx="21" cy="26" r="8" fill="#c8321f"/>')
+    top = f'<circle r="29" fill="{hair}"/>' + ('<path d="M-7 -8 L0 -24 L9 -8 Z" fill="#6f4520"/>' if who == 'oliver' else f'<path d="M0 -26 V22" stroke="#5b4741" stroke-width="2.4"/><path d="M8 16 Q24 20 25 34" stroke="{hair}" stroke-width="14"/><circle cx="21" cy="26" r="8" fill="#c8321f"/>')
     s.add(f'<g transform="translate({x} {y}) rotate({turn})" stroke-linecap="round" fill="none"><ellipse cy="15" rx="62" ry="25" fill="{coat}" stroke="{INK}" stroke-width="2"/>{stripes}{arms}{hands}{face}{top}'
           '<g stroke="#c8321f"><path d="M-79 -38 L-56 -46" stroke-width="7"/><path d="M-76 -38 q-9 5 -7 12 M-76 -38 q-1 8 5 13" stroke-width="3"/></g></g>')
 
