@@ -9,18 +9,18 @@ MILK = '#fdfcf7'
 TEXT = {
     'en': dict(
         mornings='mornings in the book', share='share of the garden', evening=['1st evening', '2nd evening', '3rd evening'], gone='met before', now='meet now', left='under way',
-        forward='forward', backward='backward', names=['garden', 'tea house', 'kite loft'], chance='chance to meet the tiger at least once', best=['three times the garden'], plans='Each point is one plan.',
+        forward='forward', backward='backward', names=['garden', 'tea house', 'kite loft'], chance='chance to meet the tiger at least once', best=['three times the garden'], plans='no evening in the garden',
         road=[('One long walk', 'the shares go to the weights'), ('Beans that drink', '16 + 8 + 16/3'), ('The film backward', 'two beans each way'), ('125 plans', 'only ten chances'), ('Garden three times', '11/15'), ('A bowl of milk', 'white whiskers')],
         titles=['A line of shares over 1,201 mornings, with detours around 0.4, ending at 0.392', 'Three strips of forty beans: 16 meet the bowl first, then 8 more, then 16/3 more',
-                'Two strips of film: garden, tea house, kite loft, and the same backward, each with the chance 1/60', '125 points in ten columns between 0.327 and 0.733, and a single point on the right for three evenings in the garden',
-                'Six steps from one long walk to a bowl of milk', 'Euclid the cat with white whiskers beside an empty bowl, and behind him a large print in the grass']),
+                'Two strips of film: garden, tea house, kite loft, and the same backward, each with the chance 1/60', '125 points in ten columns between 0.327 and 0.733: grey for the plans without the garden, and a single point on the right for three evenings in the garden',
+                'Six steps from one long walk to a bowl of milk', 'Euclid the cat with white whiskers beside an empty bowl, and beside him a large print in the grass']),
     'vi': dict(
-        mornings='buổi sáng trong sổ', share='tỉ lệ của khu vườn', evening=['tối thứ nhất', 'tối thứ hai', 'tối thứ ba'], gone='đã gặp trước đó', now='gặp tối nay', left='còn đang đi',
-        forward='chiếu xuôi', backward='chiếu ngược', names=['khu vườn', 'quán trà', 'gác diều'], chance='xác suất gặp con cọp ít nhất một lần', best=['ba lần khu vườn'], plans='Mỗi chấm là một cách.',
-        road=[('Một cuộc đi dài', 'tỉ lệ tới gần trọng lượng'), ('Đậu uống sữa', '16 + 8 + 16/3'), ('Phim chiếu ngược', 'mỗi chiều hai hạt đậu'), ('125 cách đặt', 'chỉ có mười xác suất'), ('Ba lần khu vườn', '11/15'), ('Một bát sữa', 'bộ râu trắng')],
+        mornings='số buổi sáng trong sổ', share='tỉ lệ của khu vườn', evening=['tối thứ nhất', 'tối thứ hai', 'tối thứ ba'], gone='đã gặp trước đó', now='gặp tối nay', left='còn đang đi',
+        forward='chiếu xuôi', backward='chiếu ngược', names=['khu vườn', 'quán trà', 'gác diều'], chance='xác suất gặp con cọp ít nhất một lần', best=['ba lần khu vườn'], plans='không tối nào ở khu vườn',
+        road=[('Một cuộc đi dài', 'tỉ lệ tới gần trọng số'), ('Đậu uống sữa', '16 + 8 + 16/3'), ('Phim chiếu ngược', 'mỗi chiều hai hạt đậu'), ('125 cách đặt', 'chỉ có mười xác suất'), ('Ba lần khu vườn', '11/15'), ('Một bát sữa', 'bộ râu trắng')],
         titles=['Một đường biểu diễn tỉ lệ qua 1201 buổi sáng, đi vòng vèo quanh 0,4 và kết thúc ở 0,392', 'Ba dải bốn mươi hạt đậu: đầu tiên 16 hạt gặp bát sữa, rồi thêm 8, rồi thêm 16/3',
-                'Hai đoạn phim: khu vườn, quán trà, gác diều, và đoạn ấy chiếu ngược, mỗi đoạn có xác suất 1/60', '125 chấm trong mười cột từ 0,327 đến 0,733, và một chấm đứng riêng bên phải cho ba tối ở khu vườn',
-                'Sáu bước từ một cuộc đi dài đến một bát sữa', 'Con mèo Euclid râu trắng bên cái bát cạn, và sau lưng nó là một dấu chân lớn trên cỏ']),
+                'Hai đoạn phim: khu vườn, quán trà, gác diều, và đoạn ấy chiếu ngược, mỗi đoạn có xác suất 1/60', '125 chấm trong mười cột từ 0,327 đến 0,733: màu xám cho những cách không có khu vườn, và một chấm đứng riêng bên phải cho ba tối ở khu vườn',
+                'Sáu bước từ một cuộc đi dài đến một bát sữa', 'Con mèo Euclid râu trắng bên cái bát cạn, và bên cạnh nó là một dấu chân lớn trên cỏ']),
 }
 
 
@@ -110,15 +110,17 @@ def plans(t, num):
     for v in (.3, .4, .5, .6, .7):
         s.line(x(v), base, x(v), base + 6, GREY, 1.5)
         s.text(x(v), base + 24, num(v, 1), size=14)
+    without = {v for p, v in PLANS.items() if 'garden' not in p}
+    assert without.isdisjoint({v for p, v in PLANS.items() if 'garden' in p})
     for v, k in Counter(PLANS.values()).items():
         for i in range(k):
-            s.dot(x(v), base - 8 - 7.2 * i, ORANGE if k == 1 else BLUE, 6 if k == 1 else 3.3)
+            s.dot(x(v), base - 8 - 7.2 * i, ORANGE if k == 1 else GREY if v in without else BLUE, 6 if k == 1 else 3.3)
     top = x(max(PLANS.values()))
     s.arrow(top, 176, top, base - 22, ORANGE, 2.4, head=9)
-    s.text(694, 164, t['best'][0], ORANGE, at='end', bold=True, size=15)
-    s.text(694, 144, '11/15', ORANGE, at='end', bold=True)
+    s.text(682, 164, t['best'][0], ORANGE, at='end', bold=True, size=15)
+    s.text(682, 144, '11/15', ORANGE, at='end', bold=True)
     s.text(360, base + 52, t['chance'], size=15)
-    s.text(370, 40, t['plans'], size=15)
+    s.text(210, 60, t['plans'], GREY, at='start', bold=True, size=15)
     return s
 
 

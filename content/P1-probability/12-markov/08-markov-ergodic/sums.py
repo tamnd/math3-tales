@@ -77,6 +77,9 @@ if __name__ == '__main__':
     assert take(('kite', 'garden', 'garden'))[0] == [6, 14, F(20, 3)] and take(('garden', 'garden', 'kite'))[0] == [16, 8, F(8, 3)]
     assert meets(('kite', 'garden', 'garden')) == meets(('garden', 'garden', 'kite')) == F(2, 3)
     assert all(PLANS[p] == PLANS[p[::-1]] for p in PLANS) and all(path(*p) == path(*p[::-1]) for p in product(PLACES, repeat=4))
+    assert take(('garden', 'kite', 'garden'))[0] == [16, 4, 8] and PLANS['garden', 'kite', 'garden'] == F(7, 10)
+    assert len([p for p in PLANS if 'garden' not in p]) == 64 and len(set(PLANS.values())) == 10
+    assert path('tea', 'ferry', 'orchard') == path('orchard', 'ferry', 'tea') > 0
     assert path('garden', 'tea', 'kite') == path('kite', 'tea', 'garden') == F(1, 60)
     for p in PLANS:                                                 # the second way: add all paths that meet the bowl
         assert PLANS[p] == sum(path(*w) for w in product(PLACES, repeat=3) if any(a == b for a, b in zip(p, w, strict=False)))
