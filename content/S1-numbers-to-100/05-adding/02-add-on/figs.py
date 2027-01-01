@@ -13,6 +13,8 @@ from sheet import Sheet, both
 A = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'adding.py'))
 lantern, label, word, finger = (A[n] for n in 'lantern label word finger'.split())
 box = partial(A['box'], n=6)
+BIG, LAMP = 1.2, 1.1                                                   # six lanterns have room in the box: four in front and two behind
+assert 4 * 54 * LAMP < 210 * BIG and 82 * LAMP < 112 * BIG
 
 INSIDE, OUTSIDE = 6, 2
 GOOD = [INSIDE + 1 + i for i in range(OUTSIDE)]                         # the words that the lanterns outside get
@@ -55,55 +57,57 @@ def draw(lang, t, num):
     s = Sheet(700, 320)
     place(s)
     s.add(guest('ebba', 150, 290, 1.5, 1, 10))
-    box(s, 250, 290)
-    s.add(kit.person('oliver', 560, 290, 1.5, -1, 40))
+    box(s, 236, 290, BIG)
+    s.add(kit.person('oliver', 580, 290, 1.5, -1, 40))
     s.save('01', lang, t['closed'])
 
     # 2: everything out
     s = Sheet(700, 320)
     place(s)
-    box(s, 30, GROUND, .8, lid=False)
-    s.path(f'M30 {GROUND - 90} L44 {GROUND - 104} H184 L198 {GROUND - 90} Z', fill='#6b4f30', stroke=DARK, width=2)
-    s.rect(206, GROUND - 120, 14, 120, WOOD, DARK, 2.2, r=4)
-    row = [(266 + 76 * i, 300) for i in range(INSIDE)]
+    k, wide, high = .98, 210 * .98, 112 * .98
+    box(s, 22, GROUND, k, lid=False)
+    s.path(f'M22 {GROUND - high:.1f} L38 {GROUND - high - 16:.1f} H{6 + wide:.1f} L{22 + wide:.1f} {GROUND - high:.1f} Z', fill='#6b4f30', stroke=DARK, width=2)
+    s.rect(242, GROUND - 128, 14, 128, WOOD, DARK, 2.2, r=4)
+    row = [(290 + 73 * i, 300) for i in range(INSIDE)]
     assert len(row) == 6
     for x, y in row:
-        s.add(lantern(x, y, 1.15))
+        s.add(lantern(x, y, LAMP * k))
     s.save('02', lang, t['open'])
 
     # 3: the cat on the lid
     s = Sheet(700, 340)
     place(s)
-    box(s, 120, 300)
-    s.add(sleeping_cat(222, 172, 1.25))
+    box(s, 100, 300, BIG)
+    s.add(sleeping_cat(222, 146, 1.25))
     for i in range(OUTSIDE):
-        s.add(lantern(440 + 110 * i, 300, 1.35))
+        s.add(lantern(440 + 110 * i, 300, LAMP))
     s.save('03', lang, t['cat'])
 
     # 4: Oliver says six again
     s = Sheet(700, 360)
     place(s)
-    box(s, 50, 320)
-    s.add(sleeping_cat(152, 192, 1.25))
+    box(s, 24, 320, BIG)
+    s.add(sleeping_cat(146, 166, 1.25))
     for i, n in enumerate(WRONG):
         x = 340 + 100 * i
-        s.add(lantern(x, 320, 1.35))
-        word(s, x, 168, str(n), 32)
+        s.add(lantern(x, 320, LAMP))
+        word(s, x, 188, str(n), 32)
     s.add(kit.person('oliver', 590, 330, 1.6, -1, 4))
     s.save('04', lang, t['wrong'])
 
     # 5: Alice knocks and goes on
     s = Sheet(700, 360)
     place(s)
-    s.add(kit.person('alice', 92, 334, 1.6, 1, 10))
-    box(s, 168, 320)
-    s.add(sleeping_cat(322, 192, 1.05))
+    s.add(kit.person('alice', 68, 334, 1.6, 1, 10))
+    box(s, 144, 320, BIG)
+    s.add(sleeping_cat(212, 166, 1.05))
     for a, b in ((-10, -14), (4, -18), (17, -12)):
-        s.line(160 + a * .9, 218 + b, 160 + a * 1.7, 218 + b * 1.9, INK, 3)
-    xs = [470 + 110 * i for i in range(OUTSIDE)]
+        s.line(136 + a * .9, 218 + b, 136 + a * 1.7, 218 + b * 1.9, INK, 3)
+    STEP = 136
+    stops = [336 + STEP * i for i in range(OUTSIDE + 1)]               # each jump is one word, so all jumps are equally long
+    xs = stops[1:]
     for x in xs:
-        s.add(lantern(x, 320, 1.35))
-    stops = [226, *xs]
+        s.add(lantern(x, 320, LAMP))
     for a, b in zip(stops, stops[1:], strict=False):
         jump(s, a + 26, b - 24, 112, 34)
     for x, n in zip(stops, [INSIDE, *GOOD], strict=True):
@@ -115,10 +119,10 @@ def draw(lang, t, num):
     place(s, night=True)
     for x, y in ((90, 40), (210, 70), (350, 34), (480, 62), (610, 40)):
         s.dot(x, y, '#fff3c4', 2.6)
-    box(s, 120, 300)
-    s.add(sleeping_cat(222, 172, 1.25))
+    box(s, 100, 300, BIG)
+    s.add(sleeping_cat(222, 146, 1.25))
     for i in range(OUTSIDE):
-        s.add(lantern(440 + 136 * i, 300, 1.35, lit=True))
+        s.add(lantern(440 + 136 * i, 300, LAMP, lit=True))
     s.save('06', lang, t['evening'])
 
     # 7: now you

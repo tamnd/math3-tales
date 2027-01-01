@@ -35,7 +35,7 @@ Oliver thinks hard. There are six in the box, he knows that. So he points at the
 
 "So I have seven," says Ebba. She sounds as if one lantern were missing.
 
-Alice looks at the box. Six belongs to the lanterns in there. All six of them have used that word up. The lantern outside needs a new one.
+Alice looks at the box. Six tells how many are in there. The lantern outside is one more, so it gets the next word.
 
 She knocks on the box, very softly.
 
@@ -68,14 +68,14 @@ Two of them shine. The six others have to wait until the cat has finished.
 
 ## Now you
 
-Ask somebody to put five spoons in a pot and to close the lid. Stick a piece of paper with the number 5 on the pot. Four more spoons lie beside it.
+Ask somebody to put five small spoons in an empty pot and to close the lid. Stick a piece of paper with the number 5 on the pot. Four more spoons lie beside it.
 
 ![How many spoons are there? Leave the lid on.](figs/07-en.svg)
 
 1. Knock on the pot and say its number.
 2. Go on with the spoons outside. Touch each one and say the next word.
 3. Now lift the lid and count all the spoons from one. Is it the same number?
-4. Change the spoons inside and write a new number for the pot.
+4. Now put other spoons inside, six at most, and write a new number for the pot.
 
 Look for this: which word does the first spoon outside get?
 
@@ -87,21 +87,21 @@ This is called **counting on**. For 6 + 2 we say: six, then seven, eight. So 6 +
 
 ## Think about it
 
-1. A basket with a cloth over it has the label 4. Three buns lie beside it. How many buns are there? Which words do you say?
+1. There are buns in a basket, and a cloth lies over them. The label says 4. Three more buns lie beside the basket. How many buns are there? Which words do you say?
 2. Oliver knocks on a box and says "five". Outside there is nothing at all. How many lanterns are there?
 3. Somebody has lost the label of the box. Can you still count on?
 
 ::: {.answers}
-**Answers.** 1. Seven. Four for the basket, then five, six, seven. 2. Five. There is nothing to go on with, so the count stops there. 3. No. Somebody must look into the box first. You can only count on from a number that you know.
+**Answers.** 1. Seven. Four for the basket, then five, six, seven. 2. Five. There is nothing to go on with, so the count stops there. 3. No. Somebody must look into the box first. You can only count on from a number that you know. With the pot you get nine.
 :::
 
 ## For the grown-up
 
-**The idea.** A child who adds six and two often counts out six, then two, and then all of them from one. Counting on leaves the first count away. It works because the number already stands for the whole group in the box. Later it helps with 38 + 3, when counting from one would take all evening.
+**The idea.** A child who adds six and two often counts out six, then two, and then all of them from one. Counting on leaves out the first count. It works because the number already stands for the whole group in the box. Later it helps with 38 + 3, when counting from one would take all evening.
 
-**If it goes wrong.** The usual slip is to say "six" while pointing at the first thing outside. The answer is then one too small. Do not correct the number. Ask: "And who is six in the box?" It helps to lay a flat hand on the box for "six" and to use one finger only after that.
+**If it goes wrong.** Your child may say "six" while pointing at the first thing outside. The answer is then one too small. Do not correct the number. Ask: "How many are in the box?" It helps to lay a flat hand on the box for "six" and to use one finger only after that.
 
-**Tomorrow.** At the stairs, stop on the fifth step and say "five". Go on together from there to the top, and do not go back to the bottom.
+**Tomorrow.** When you put the forks away, say: "There are seven in the drawer." Keep the drawer shut and hold up two more. How many will there be? Your child starts from your number. Then open the drawer and look.
 
 ## History notes
 
