@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 import kit
-from market import CREAM, DARK, INK, LIGHT, RUST, cloth, egg, guest, hundred, squares
+from market import CREAM, DARK, INK, LIGHT, RUST, cloth, egg, guest, hand, hundred, label, squares
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
@@ -20,12 +20,12 @@ assert all(len([m for m in STEPS[n] if m % 10 == end]) == 10 for n in STEPS for 
 assert STRAY not in STEPS[2] and STRAY % 10 not in STRIPES[2] and CAT not in STRIPES[10]
 
 TEXT = {
-    'en': dict(near='The upper part of the Hundred Tray from close by, with eggs on 2, 4, 6, 8, 10 and 12, and a hand with the next egg', ladder='Rufus stands high on a ladder in the store and looks down; Oliver and Alice stand beside the tray on the floor',
-               twos='The Hundred Tray from above without numbers: five white stripes, and one egg between two of them', column='The same tray with its numbers, and a frame round the nests from 8 down to 98', both='The tray twice from above: on the left with two stripes, on the right with one',
-               cat='The tray from above with one white stripe and the long black cat in another column', home='A hundred chart on paper; the squares 2, 4 and 6 are yellow, and a yellow crayon lies beside it'),
-    'vi': dict(near='Phần trên của khay một trăm nhìn gần, có trứng ở các số 2, 4, 6, 8, 10, 12 và một bàn tay cầm quả tiếp theo', ladder='Chú Rufus đứng trên thang cao trong kho, nhìn xuống; Oliver và Alice đứng cạnh cái khay dưới sàn',
-               twos='Khay một trăm nhìn từ trên cao, không thấy số: năm vạch trắng và một quả trứng nằm giữa hai vạch', column='Vẫn cái khay ấy, có ghi số, và một khung quanh các ổ từ 8 xuống đến 98', both='Cái khay vẽ hai lần, nhìn từ trên cao: bên trái có hai vạch, bên phải có một vạch',
-               cat='Khay nhìn từ trên cao, có một vạch trắng, và mèo đen nằm duỗi dài trong một cột khác', home='Bảng số từ 1 đến 100 trên giấy; các ô 2, 4, 6 đã tô vàng, bên cạnh có cây bút sáp vàng'),
+    'en': dict(near='The upper part of the Hundred Tray from close by, with eggs on 2, 4, 6, 8, 10 and 12, and a hand with the next egg', ladder='Rufus stands high on a ladder in the store, hangs a label on the shelf and looks down; Oliver and Alice stand beside the tray on the floor',
+               twos='The Hundred Tray from above without numbers: five white stripes, and one egg between two of them', column='The same tray with its numbers, and a frame round the nests from 8 down to 98', both='The tray twice from above: on the left with one stripe, on the right with two',
+               cat='The tray from above with one white stripe and the long black cat in another column', home='A hundred chart on paper; the squares 2, 4 and 6 are yellow, and a yellow and a blue crayon lie beside it'),
+    'vi': dict(near='Phần trên của khay một trăm nhìn gần, có trứng ở các số 2, 4, 6, 8, 10, 12 và một bàn tay cầm quả tiếp theo', ladder='Chú Rufus đứng trên thang cao trong kho, treo nhãn vào kệ và nhìn xuống; Oliver và Alice đứng cạnh cái khay dưới sàn',
+               twos='Khay một trăm nhìn từ trên cao, không thấy số: năm vạch trắng và một quả trứng nằm giữa hai vạch', column='Vẫn cái khay ấy, có ghi số, và một khung quanh các ổ từ 8 xuống đến 98', both='Cái khay vẽ hai lần, nhìn từ trên cao: bên trái có một vạch, bên phải có hai vạch',
+               cat='Khay nhìn từ trên cao, có một vạch trắng, và mèo đen nằm duỗi dài trong một cột khác', home='Bảng số từ 1 đến 100 trên giấy; các ô 2, 4, 6 đã tô vàng, bên cạnh có một cây bút sáp vàng và một cây bút sáp xanh'),
 }
 
 
@@ -66,7 +66,10 @@ def draw(lang, t, num):
     # 2: the ladder
     s = Sheet(700, 470)
     store(s, 360, 92, posts=(60, 400))
-    s.add(ladder(560, 440, 500, 60, 54, 9), guest('rufus', 518, 226, 1.3, -1, -20))
+    s.add(ladder(560, 440, 500, 60, 54, 9), guest('rufus', 518, 226, 1.3, -1, -8))
+    hx, hy = hand('rufus', 518, 226, 1.3, -1, -8)
+    label(s, hx - 26, hy + 18, 60, 24)
+    s.add(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="6.5" fill="#eabf98" stroke="{INK}" stroke-width="1.2"/>')
     flat_tray(s, 290, 428, 330)
     s.add(kit.person('oliver', 70, 436, 1.45, 1, 60), kit.person('alice', 640, 436, 1.45, -1, 62))
     s.save('02', lang, t['ladder'])
@@ -90,7 +93,7 @@ def draw(lang, t, num):
     # 5: the fives and the tens
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#cba97a')
-    for x, n in ((180, 5), (520, 10)):
+    for x, n in ((180, 10), (520, 5)):
         hundred(s, x, 180, .67, eggs=STEPS[n], numbers=False)
     s.save('05', lang, t['both'])
 
@@ -110,7 +113,8 @@ def draw(lang, t, num):
     for n in (2, 4, 6):
         s.rect(298 - 180 + 36 * (n - 1) + 1, 216 - 180 + 1, 34, 34, '#fbdc86')
         s.text(298 - 180 + 36 * (n - .5), 216 - 180 + 18 + 5.4, n, size=15, bold=True)
-    s.add(f'<g transform="translate(590 230) rotate(24)" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><rect x="-13" y="-70" width="26" height="130" rx="4" fill="#f9c62f"/><path d="M-13 -70 L-5 -96 H5 L13 -70 Z" fill="#f9c62f"/><rect x="-13" y="-48" width="26" height="84" fill="#fff3c4"/></g>')
+    for x, colour, paper in ((564, '#f9c62f', '#fff3c4'), (640, '#3f74c4', '#d3e2f7')):
+        s.add(f'<g transform="translate({x} 230) rotate(18)" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><rect x="-13" y="-70" width="26" height="130" rx="4" fill="{colour}"/><path d="M-13 -70 L-5 -96 H5 L13 -70 Z" fill="{colour}"/><rect x="-13" y="-48" width="26" height="84" fill="{paper}"/></g>')
     s.save('07', lang, t['home'])
 
 
