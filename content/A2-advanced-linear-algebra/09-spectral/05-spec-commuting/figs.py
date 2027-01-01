@@ -6,8 +6,8 @@ from sums import RODS, WAVES, A, B, C, D, lines, number, run
 
 TEXT = {
     'en': dict(
-        rod='rod along', end='end of the rod', one='B first, then D', two='D first, then B', stay='D: stays', room='room of E for the number 3', third='third rod', swap='F exchanges the grey pair', bad='good for E only', good='good for E and F',
-        c='c', value='number on the rod', stool='from stool to stool times',
+        rod='rod along', end='end of the rod', one='B first, then D', two='D first, then B', stay='D: stays', room='room of E for the number 3', third='third rod', swap='F exchanges the grey pair', bad='good for E only', more='more pairs for E only', good='good for E and F',
+        c='c', value='number on the rod', stool='at each step to the next stool: times',
         road=[('Common rods', 'one number each'), ('Free order', '3 · 8 = 8 · 3'), ('Rooms are kept', 'E(Fv) = 3 Fv'), ('Look inside', 'fewer dials each time'), ('Common rods again', 'in each room'), ('One mixture', 'shows them at once')],
         titles=['Two rods at a right angle. On the first one the marks B at 1, A at 3 and C at 8, on the second one B at −1, A at 1 and C at 2',
                 'Two paths from (1, 0). The first goes over (0, 1) to (0, 3), the second stays and then goes to (0, 1)',
@@ -16,15 +16,15 @@ TEXT = {
                 'Four rings with four stools and the numbers 1, 1, 1, 1; 1, −1, 1, −1; 1, i, −1, −i; 1, −i, −1, i',
                 'Six steps from common rods to free order and back']),
     'vi': dict(
-        rod='thanh dọc theo', end='đầu thanh', one='B trước, D sau', two='D trước, B sau', stay='D: ở yên', room='phòng của E dành cho số 3', third='thanh thứ ba', swap='F đổi chỗ cặp màu xám', bad='chỉ hợp với E', good='hợp với E và F',
-        c='c', value='số trên thanh', stool='từ ghế sang ghế nhân với',
-        road=[('Thanh chung', 'mỗi máy một con số'), ('Thứ tự tùy ý', '3 · 8 = 8 · 3'), ('Phòng được giữ', 'E(Fv) = 3 Fv'), ('Nhìn vào trong', 'mỗi lần ít mặt số hơn'), ('Lại có thanh chung', 'trong từng phòng'), ('Một máy trộn', 'cho thấy ngay các thanh')],
+        rod='thanh dọc theo', end='đầu thanh', one='B trước, D sau', two='D trước, B sau', stay='D: ở yên', room='phòng của E dành cho số 3', third='thanh thứ ba', swap='F đổi chỗ cặp màu xám đậm', bad='chỉ hợp với E', more='cặp khác, chỉ hợp với E', good='hợp với E và F',
+        c='c', value='số trên thanh', stool='sang mỗi ghế kế tiếp: nhân với',
+        road=[('Thanh chung', 'mỗi máy một con số'), ('Giao hoán', '3 · 8 = 8 · 3'), ('Phòng giữ nguyên', 'E(Fv) = 3 Fv'), ('Nhìn vào trong', 'mỗi lần ít mặt số hơn'), ('Lại có thanh chung', 'trong từng phòng'), ('Một máy trộn', 'cho thấy ngay các thanh')],
         titles=['Hai thanh vuông góc. Trên thanh thứ nhất có dấu B ở 1, A ở 3, C ở 8, trên thanh thứ hai có B ở −1, A ở 1, C ở 2',
                 'Hai lối đi từ (1, 0). Lối thứ nhất qua (0, 1) đến (0, 3), lối thứ hai ở yên rồi đến (0, 1)',
                 'Một đĩa tròn có nhiều cặp thanh vuông góc. Chỉ cặp nằm trên hai đường chéo có màu xanh',
                 'Ba đường thẳng theo giá trị của c. Có hai đường gặp nhau tại 0, tại một phần ba và tại một phần hai',
                 'Bốn vòng, mỗi vòng bốn ghế, với các số 1, 1, 1, 1; 1, −1, 1, −1; 1, i, −1, −i; 1, −i, −1, i',
-                'Sáu bước từ thanh chung đến thứ tự tùy ý rồi quay lại']),
+                'Sáu bước từ thanh chung đến giao hoán rồi quay lại']),
 }
 
 
@@ -85,11 +85,11 @@ def room(t, num):
     s.arrow(x + 122 * sin(1.45), y - 122 * cos(1.45), x + 122, y - 4, ORANGE, 2.5, head=10)
     s.dot(x, y, INK, 8)
     s.text(400, 50, t['room'], at='start', size=15, bold=True)
-    for k, (colour, width, word) in enumerate(((GREY, 4, t['bad']), (BLUE, 6, t['good']), (ORANGE, 2.5, t['swap']))):
+    for k, (colour, width, word) in enumerate(((GREY, 4, t['bad']), (PALE, 4, t['more']), (BLUE, 6, t['good']), (ORANGE, 2.5, t['swap']))):
         s.line(400, 90 + 36 * k, 440, 90 + 36 * k, colour, width)
         s.text(454, 95 + 36 * k, word, at='start', size=15)
-    s.dot(420, 198, INK, 8)
-    s.text(454, 203, t['third'], at='start', size=15)
+    s.dot(420, 234, INK, 8)
+    s.text(454, 239, t['third'], at='start', size=15)
     return s
 
 

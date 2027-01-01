@@ -22,7 +22,7 @@ Alice tried it with chalk before anybody touched the lathe. A push $(1,1)$ becom
 | along (1, 1) | 3 | 1 | 8 |
 | along (1, −1) | 1 | −1 | 2 |
 
-![Figure 1. One pair of rods for three machines. The marks show the place to which each machine brings the end of the rod.](figs/01-en.svg)
+![Figure 1. One pair of rods for three machines. The blue arrow is (1, 1) and the orange one (1, −1). For example, "A: 3" is the place to which A brings (1, 1), three times as far out.](figs/01-en.svg)
 
 The turner clamped once, exchanged only the castings, and drank slowly. The tea was flat three times.
 
@@ -30,11 +30,11 @@ The turner clamped once, exchanged only the castings, and drank slowly. The tea 
 
 $$D=\begin{pmatrix}1&0\\0&3\end{pmatrix}$$
 
-It keeps the lines of the two old dials and has the best manners. But on these rods it made $(1,3)$ out of $(1,1)$, and that is not on the line. The tea got rings at once. The turner saved it by drinking it.
+It keeps the lines of the two old dials. But on these rods it made $(1,3)$ out of $(1,1)$, and that is not on the line. The tea got rings at once. The rods stood at a right angle, but that is only half of what the tea tests: the machine must also keep each rod, and $D$ keeps neither of these two. The turner saved the tea by drinking it.
 
 ## Chalk is cheaper than tea
 
-Now there was no tea left, and they had to know before the clamping whether machines go together. Let two machines have a set-up in common, for example $A$ and $C$. Then on each rod they only multiply by a number. First by $3$ and then by $8$, or first by $8$ and then by $3$: the push becomes $24$ times as long both ways. If this is so on each rod, it is so for each push, since each push is a sum of pieces on the rods. So machines with a common set-up may change places. The order in which one uses them does not matter.
+Now there was no tea left, and they had to know before the clamping whether machines go together. Let two machines have a set-up in common, for example $A$ and $C$. Then on each rod they only multiply by a number. First by $3$ and then by $8$, or first by $8$ and then by $3$: the push becomes $24$ times as long both ways. If this is so on each rod, it is so for each push, since each push is a sum of pieces on the rods. So for machines with a common set-up the order in which one uses them does not matter.
 
 This can be tested on the old dials, without any rods.
 
@@ -47,7 +47,7 @@ This can be tested on the old dials, without any rods.
 
 ![Figure 2. The machine B exchanges the two dials, and D makes the second number three times as large. The order matters.](figs/02-en.svg)
 
-In the last line the ends are different. So $B$ and $D$ have no set-up in common, and nobody has to look for one. For the first three pairs the push $(0,1)$ gives equal ends as well, and then it is so for all pushes. Machines that may change places **commute**, says Professor Abel, who does so each morning on the tram.
+In the last line the ends are different. So $B$ and $D$ have no set-up in common, and nobody has to look for one. For the first three pairs the push $(0,1)$ gives equal ends as well, and then it is so for all pushes. Two machines for which the order does not matter are said to **commute**.
 
 ::: {.verse}
 **The Fourth Casting**
@@ -78,7 +78,7 @@ They commute: whether $F$ exchanges the first two numbers before they become thr
 
 "They fit on paper," he said, "but not on the lathe."
 
-Alice asked why he had chosen these three rods. The machine $E$ makes each push $(a,b,0)$ three times as long, whatever $a$ and $b$ are. The whole plane of the first two dials is its room for the number $3$, and in this room all rods suit it. Oliver had taken the first two that he saw.
+Alice asked why he had chosen these three rods. The machine $E$ makes each push $(a,b,0)$ three times as long, whatever $a$ and $b$ are. The whole plane of the first two dials is its room for the number $3$. Professor Abel calls such a room the **eigenspace** for the number $3$: all pushes that the machine multiplies by $3$, together with the vector $0$. In this room all rods suit $E$, and Oliver had taken the first two that he saw.
 
 And $F$ never leads out of this room. It makes $(b,a,0)$ out of $(a,b,0)$. This has a reason that one can read off from the free order. If $E$ makes the push $\mathbf v$ three times as long, then
 
@@ -88,7 +88,13 @@ So $E$ also makes $F\mathbf v$ three times as long, and $F\mathbf v$ is in the r
 
 ![Figure 3. The room of E for the number 3, seen from above. Each pair of rods suits E here, but only the blue pair suits F as well.](figs/03-en.svg)
 
-It goes like this for each box in which any two of the machines commute. The first machine divides the space into its rooms, one for each of its numbers, and they stand at right angles to each other. All others keep these rooms. So on rods that lie in the rooms their plates fall apart into blocks. The mark survives this: machine and partner give the same in either order, and with blocks this must be true for each block. So in each room there is again a box of marked machines, but with fewer dials. One goes on in the same way. When all machines in a room only multiply by numbers, any rods at right angles will do there, and one is finished. As there are fewer dials each time, this must end, however many machines are in the box.
+It goes like this for each box of marked machines in which any two commute. There are three steps.
+
+First one takes a machine that has more than one number. It divides the space into its rooms, one for each number, and by the spectral theorem the rooms stand at right angles to each other. The rooms of $E$ are the plane for $3$ and the line of $(0,0,1)$ for $1$.
+
+Then one looks at the other machines. By the calculation above they keep these rooms, so on rods that lie in the rooms their plates fall apart into blocks. The plate of $F$ has the block $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ for the plane and the block $5$ for the line. Each block has the mark again. For plates made of blocks are multiplied block by block, and if the whole machine commutes with its partner, each block commutes with its own partner.
+
+So in each room there is again a box of marked machines that commute, but with fewer dials, and one begins again with the first step. If all machines in a room only multiply by numbers, any rods at right angles will do there. As there are fewer dials each time, this must end, however many machines are in the box.
 
 ## One look for all
 
@@ -96,13 +102,13 @@ The turner wanted to know if one could spare even the going from room to room. A
 
 $$E+F=\begin{pmatrix}3&1&0\\1&3&0\\0&0&6\end{pmatrix}$$
 
-On the common rods it has the numbers $3+1=4$, $3-1=2$ and $1+5=6$. They are all different, so the sum has only these three lines and no plane in which one can choose badly. Whoever finds the lines of the sum has the rods for both.
+On the common rods it has the numbers $3+1=4$, $3-1=2$ and $1+5=6$. They are all different, so the sum keeps only these three lines, and one cannot take a wrong pair of rods as Oliver did with $E$. Whoever finds the lines of the sum has the rods for both.
 
-Oliver took the difference of $A$ and $B$, because it has smaller numbers. It was $\begin{pmatrix}2&0\\0&2\end{pmatrix}$. He clamped it in all directions and each time it ran smoothly, and he had never had such a good morning. The rods had shown him nothing. On the first line the numbers $3$ and $1$ have the difference $2$, and on the second line $1$ and $-1$ have it too, and so the two lines had been mixed into a plane.
+Oliver took the difference of $A$ and $B$, because it has smaller numbers. It was $\begin{pmatrix}2&0\\0&2\end{pmatrix}$. He clamped it in all directions, and each time it ran smoothly. So it could not tell him which rods were right for $A$ and $B$. On the first line the numbers $3$ and $1$ have the difference $2$, and on the second line $1$ and $-1$ have it too, and so the two lines had been mixed into a plane.
 
 ![Figure 4. The numbers of E + cF on the three common rods. Where two lines cross, the mixture hides something. That happens for c = 0, 1/3 and 1/2.](figs/04-en.svg)
 
-Such bad mixtures are rare. In the mixture $E+cF$ the three numbers are $3+c$, $3-c$ and $1+5c$, and two of them are equal only for $c=0$, $c=\frac13$ and $c=\frac12$. All other values of $c$ are good.
+Such bad mixtures are rare. Let us add not $F$ itself but $c$ times $F$, where $c$ is any real number. In the mixture $E+cF$ the three numbers are $3+c$, $3-c$ and $1+5c$, and two of them are equal only for $c=0$, $c=\frac13$ and $c=\frac12$. All other values of $c$ are good. It is like this for any two such machines: as $c$ changes, each number moves along a straight line, and two different straight lines meet at most once.
 
 ## A hundred plates and three leaves
 
@@ -110,7 +116,7 @@ Then the big crate came, from a maker of merry-go-rounds. It held a hundred plat
 
 $$R=\begin{pmatrix}1&2&0&0\\0&1&2&0\\0&0&1&2\\2&0&0&1\end{pmatrix}$$
 
-The turner looked at the empty tin. But Alice saw that all hundred were made from one part, the step by one stool. Two steps are this part used twice, and three steps used three times. Uses of one and the same machine commute, and so do their sums. So one set-up is enough for the crate, and the rods are those of the step alone. If it multiplies each number by $z$, then after four stools one is back again, and $z^4=1$. So $z$ is $1$, $-1$, $i$ or $-i$.
+The turner looked at the empty tin. But Alice saw that all hundred were made from one movement, the step by one stool. Two steps are this part used twice, and three steps used three times. Uses of one and the same machine commute, and so do their sums. So one set-up is enough for the crate, and the rods are those of the step alone. If it multiplies each number by $z$, then after four stools one is back again, and $z^4=1$. So $z$ is $1$, $-1$, $i$ or $-i$.
 
 ![Figure 5. The four rods for four stools. From each stool to the next the number is multiplied by z.](figs/05-en.svg)
 
@@ -121,7 +127,9 @@ The turner looked at the empty tin. But Alice saw that all hundred were made fro
 | (1, i, −1, −i) | $i$ | $1+2i$ |
 | (1, −i, −1, i) | $-i$ | $1-2i$ |
 
-The turner clamped once and turned a hundred plates. He had put the three leaves into hot water for it, one for the taste and two for the look of it.
+The rods stand at right angles too. For the last two the ruler conjugates the first list and gives $1\cdot1+(-i)(-i)+(-1)(-1)+i\cdot i=1-1+1-1=0$, and the other pairs are checked in the same way.
+
+The turner clamped once and turned a hundred plates. For this he had put the three leaves into hot water.
 
 ## The road so far
 
@@ -141,7 +149,7 @@ At the bottom of the crate lay an order for one more casting. It should make $(1
 >
 > **Circulant matrices:** a matrix in which each row is the row above, moved one place to the right in a ring, is $c_0I+c_1P+c_2P^2+\dots$ with the step $P$. All circulant matrices of one size have the common eigenvectors $(1,z,z^2,\dots,z^{n-1})$ with $z^n=1$, and there the eigenvalue is $c_0+c_1z+\dots+c_{n-1}z^{n-1}$.
 
-How to read the signs: $\mathcal F$ is the box, and it may contain infinitely many operators. $\lambda$ is an eigenvalue of $S$. In the step $P$ each stool gets the number of the next one. Without the word normal the first statement is false: $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ commutes with itself and has no basis of eigenvectors at all. The two parts of a normal operator $T=A+iB$, with $A$ and $B$ self-adjoint, commute, so one good mixture $A+cB$ is enough to find the axes of $T$.
+How to read the signs: $\mathcal F$ is the box, and it may contain infinitely many operators. $\lambda$ is an eigenvalue of $S$. Sum and product of two commuting normal operators have only diagonal numbers on the common rods, and so they are normal by the spectral theorem. In the step $P$ each stool gets the number of the next one. Without the word normal the first statement is false: $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ commutes with itself and has no basis of eigenvectors at all. The two parts of a normal operator $T=A+iB$, with $A$ and $B$ self-adjoint, commute, so one good mixture $A+cB$ is enough to find the axes of $T$.
 
 ## Alice's notebook
 
@@ -160,11 +168,11 @@ How to read the signs: $\mathcal F$ is the box, and it may contain infinitely ma
 3. In the ring of four stools, each stool gets the sum of its two neighbours. Which numbers does this machine have on the four rods? In which plane has one a free choice?
 
 ::: {.answers}
-**Answers.** 1. Yes, in both orders the product is $\begin{pmatrix}3&3\\3&3\end{pmatrix}$. The rods are $(1,1)$ and $(1,-1)$, each divided by $\sqrt2$. The first plate has the numbers $2$ and $0$, and $A$ has $3$ and $1$. 2. What counts is only that the numbers are different, and $0$ is a number like the others. 3. The neighbours are one step and three steps away, so the number is $z+z^3$. That is $2$, $-2$, $0$ and $0$. In the plane of the last two rods the machine sends all pushes to the **vector 0**, so there one may also take the real rods $(1,0,-1,0)$ and $(0,1,0,-1)$.
+**Answers.** 1. Yes, in both orders the product is $\begin{pmatrix}3&3\\3&3\end{pmatrix}$. The rods are $(1,1)$ and $(1,-1)$, each divided by $\sqrt2$. The first plate has the numbers $2$ and $0$, and $A$ has $3$ and $1$. 2. What counts is only that the numbers are different, and $0$ is a number like the others. 3. The neighbours are one step and three steps away, so the number is $z+z^3$. That is $2$, $-2$, $0$ and $0$. In the plane of the last two rods the machine sends all pushes to the vector $0$, so there one may also take the real rods $(1,0,-1,0)$ and $(0,1,0,-1)$.
 :::
 
 ## History notes
 
-**Each bolt with its own nut.** James Nasmyth, who worked for the engineer Henry Maudslay as a young man, wrote about the time before him. There was no system for the threads of screws. Every bolt and nut was "a speciality in itself", and neither had "any community with its neighbours". So bolts and nuts had to be marked as belonging to each other, and if they were mixed, this "led to endless trouble and expense". Maudslay made his own taps and dies with great care, kept them in drawers near his bench, a place for each one, and cut screws with them by one system. Nasmyth called it almost a revolution. After that, a nut fitted more than one bolt.
+**Each bolt with its own nut.** James Nasmyth, who worked for the engineer Henry Maudslay as a young man, wrote about the time before him. There was no system for the threads of screws. Every bolt and nut was "a speciality in itself", and neither had "any community with its neighbours". So bolts and nuts had to be marked as belonging to each other, and if they were mixed, this "led to endless trouble and expense". Maudslay made his own taps and dies with great care, kept them in drawers near his bench, a place for each one, and cut screws with them by one system. Nasmyth called it almost a revolution.
 
 *Source: James Nasmyth, "James Nasmyth, Engineer: An Autobiography", chapter on his time with Maudslay. Project Gutenberg, text 476.*
