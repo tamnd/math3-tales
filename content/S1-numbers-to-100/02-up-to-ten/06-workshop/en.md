@@ -43,7 +43,7 @@ You need the eleven cards, well mixed. One of you shows, and the other looks.
 
 1. The one who shows keeps the pile on the lap, so that nobody can read the backs.
 2. Hold up one card, with the dots to the front, while the other one breathes in once. Then hide it.
-3. The other one says how many dots there were, and how he saw it. "Front full, and two more" is a good answer. "I just knew" is one too.
+3. The other one says how many dots there were, and how one can see it so fast. "Front full, and two more" is a good answer. "I just knew" is one too.
 4. Look at the back together. If the number was right, the card goes on the table. If not, it goes under the pile and comes again.
 5. When the pile is empty, change jobs. When it is empty for the second time, the game is over.
 

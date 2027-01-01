@@ -38,7 +38,7 @@ Tales.start('fill-ferry', (box, lang) => {
     else s += vi ? `Đổi lại, nếu có ${people(rest)} thì còn ${free(n)}.` : `The other way round, with ${people(rest)}, ${n === 1 ? '1 seat would be' : n + ' seats would be'} free.`;
     return s;
   }
-  const numbers = (name, f) => Array.from({ length: 11 }, (_, k) => el('button', { type: 'button', 'aria-label': name(k), onclick: () => { f(k); show(); } }, String(k)));
+  const numbers = (name, f) => Array.from({ length: 11 }, (_, k) => el('button', { type: 'button', style: 'min-width:48px;font-size:1.15rem', 'aria-label': name(k), onclick: () => { f(k); show(); } }, String(k)));
   const sit = numbers(people, k => { n = k; guess = null; });
   const say10 = numbers(free, k => { guess = k; });
   function show() {
