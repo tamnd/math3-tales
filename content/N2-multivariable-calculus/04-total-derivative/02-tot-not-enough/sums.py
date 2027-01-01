@@ -1,38 +1,53 @@
-"""Checks each number of N2 4.2. The first model of Edmund has the height 20xy/(x*x+y*y) and the second x*x*y/(x*x+y*y), all in centimetres."""
+"""The numbers of tale 4.2: two plaster models with the height 0 in the middle. One unit is 10 cm, to the side and upwards."""
 from fractions import Fraction as F
-from math import cos, isclose, pi, sin, sqrt
+from math import cos, pi, sin
 
 
-def m(x, y): return 0 if x == y == 0 else 20*x*y/(x*x + y*y)
-def k(x, y): return 0 if x == y == 0 else x*x*y/(x*x + y*y)
+def first(x, y):
+    """The first model: level to the east and to the north, and 1/2 on the diagonal."""
+    return x * y / (x * x + y * y) if x or y else F(0)
 
 
-def at(d, r, f): return f(r*cos(d*pi/180), r*sin(d*pi/180))
+def second(x, y):
+    """The second model: a slope along each straight line, and 1/2 on the parabola y = x^2."""
+    return x * x * y / (x ** 4 + y * y) if x or y else F(0)
 
 
-# the first model: level on both strings, ten up in the northeast and southwest, ten down in the other two corners
-for r in (.1, 1, 10, 50):
-    assert m(r, 0) == m(0, r) == m(-r, 0) == m(0, -r) == 0
-    assert isclose(at(45, r, m), 10) and isclose(at(225, r, m), 10) and isclose(at(135, r, m), -10) and isclose(at(315, r, m), -10)
-    assert isclose(at(15, r, m), 5) and isclose(at(30, r, m), 8.66, abs_tol=.01)
-# the table of the northeast way: distance in centimetres, height, height for each centimetre
-for r, s in ((40, '0.25'), (10, '1'), (1, '10'), (F(1, 10), '100')): assert F(10)/r == F(s)
-# the law of Oliver on the shoulder
-assert F('-0.4')+F('0.3') == F('-0.1') and round(-.1/sqrt(2), 2) == -.07
-# the second model
-for r in (.1, 1, 10, 50):
-    assert k(r, 0) == k(0, r) == 0 and round(at(45, r, k)/r, 2) == .35 and round(at(135, r, k)/r, 2) == .35 and round(at(315, r, k)/r, 2) == -.35
-    assert max(abs(at(d, r, k)) for d in range(360)) <= r/2
-assert round(at(45, 10, k), 1) == 3.5
-# puzzle 1: xy/(x*x+y*y) on the line y = 2x is 2/5, also at 0.001
-assert F(1*2, 1+4) == F(2, 5)
-# puzzle 2: the root of |xy| is nought on both strings, and on the diagonal it is |t|, with a step of one 1/sqrt(2)
-assert isclose(sqrt(abs(3*3)), 3) and round(1/sqrt(2), 2) == .71
-# puzzle 3: the slope of the snow of 2.4, x*x*y/(x**4+y*y), in the direction (1,1) is 1, and on y = x*x it is one half
-t = F(1, 10**4)
-assert isclose(float((t*t*t/(t**4+t*t))/t), 1, abs_tol=1e-6) and t*t*t*t/(t**4+t**4) == F(1, 2)
-# the play: heights that the cat can have one millimetre from the middle
-hs = {d: round(at(d, .1, m), 2) for d in range(0, 360, 5)}
-assert [d for d in hs if abs(hs[d]) < .01] == [0, 90, 180, 270]
-assert [d for d in hs if abs(hs[d]-10) < .01] == [45, 225] and [d for d in hs if abs(hs[d]+5) < .01] == [105, 165, 285, 345]
-print('N2 4.2: all numbers are right')
+STEPS = [F(1), F(1, 10), F(1, 100)]
+WAYS = {'E': (1, 0), 'N': (0, 1), 'NE': (1, 1), 'SE': (1, -1)}
+HEIGHTS = {k: [10 * first(s * u, s * v) for s in STEPS] for k, (u, v) in WAYS.items()}  # in cm
+# the rise is 5 cm after each way from the middle along the diagonal
+GROWING = [(way, F(5) / way) for way in (F(1), F(1, 2), F(1, 10))]
+LINE = [(t, second(t, t), second(t, t) / t) for t in STEPS]
+ANT = [(t, second(t, t * t)) for t in STEPS]
+
+
+def slope(u, v):
+    """The slope of the second model at the middle for the step (u, v), by the formula."""
+    return F(u * u, v) if v else F(0)
+
+
+if __name__ == '__main__':
+    assert HEIGHTS == {'E': [0, 0, 0], 'N': [0, 0, 0], 'NE': [5, 5, 5], 'SE': [-5, -5, -5]}
+    assert [q[1] for q in GROWING] == [5, 10, 50]
+    # on each ray the height does not depend on the distance
+    for i in range(16):
+        a = 2 * pi * i / 16
+        assert all(abs(first(r * cos(a), r * sin(a)) - sin(2 * a) / 2) < 1e-12 for r in (1, .1, .001))
+    assert LINE[0][1:] == (F(1, 2), F(1, 2)) and [round(float(q[1]), 6) for q in LINE] == [.5, .09901, .009999]
+    assert [round(float(q[2]), 4) for q in LINE] == [.5, .9901, .9999]
+    assert all(second(t, t) == t / (t * t + 1) for t in STEPS) and all(second(t, 2 * t) == 2 * t / (t * t + 4) for t in STEPS)
+    assert all(q[1] == F(1, 2) for q in ANT)
+    # the slope for the step (u, v) in two ways
+    e = F(1, 10 ** 5)
+    for u, v in ((1, 0), (0, 1), (1, 1), (1, 2), (1, -1), (2, 1), (3, -2)):
+        assert abs(second(e * u, e * v) / e - slope(u, v)) < F(1, 10 ** 6)
+        assert abs(second(-e * u, -e * v) / -e - slope(u, v)) < F(1, 10 ** 6)
+    assert slope(1, 1) == 1 and slope(1, 2) == F(1, 2) and slope(1, 0) == slope(0, 1) == 0 and slope(1, -1) == -1 and slope(2, 1) == 4
+    # a line y = mx has the height mx / (x^2 + m^2), which is largest at x = m, where it crosses the parabola
+    for m in (F(1), F(3, 10), F(1, 10)):
+        assert second(m, m * m) == F(1, 2) and all(second(x, m * x) == m * x / (x * x + m * m) for x in STEPS)
+        assert max(second(m * i / 20, m * m * i / 20) for i in range(1, 200)) == F(1, 2)
+    # the mountain keeps the law for the step (1, 1): 600, and with the length of the step about 424
+    # question 3: the root of |xy|
+    assert all(abs((float(t) * float(t)) ** .5 / float(t) - 1) < 1e-12 for t in STEPS)
