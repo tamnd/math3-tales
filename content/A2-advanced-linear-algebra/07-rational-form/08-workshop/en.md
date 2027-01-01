@@ -27,7 +27,7 @@ All fourteen cases are printed at the end of this page, and so are the results o
 
 ### 2. Peas in a muffin tin
 
-You need a muffin tin with $3$ rows of $4$ cups and a handful of dried peas. Twelve cups drawn on paper will do as well. Put a pea into the cup at the top left. From then on go one cup down and one to the right each time, and put in a pea. Who walks over the edge comes in again on the opposite side. Stop when you get to a cup that already has one.
+You need a muffin tin with $3$ rows of $4$ cups and a handful of dried peas. Twelve cups drawn on paper will do as well. Put a pea into the cup at the top left. From then on go one cup down and one to the right each time, and put in a pea. Whoever walks over the edge comes in again on the opposite side. Stop when you get to a cup that already has one.
 
 How many cups will have a pea? Guess first. After that, cover one row with a tea towel, so that $2$ rows of $4$ cups are left, and do it again. What is your guess this time?
 

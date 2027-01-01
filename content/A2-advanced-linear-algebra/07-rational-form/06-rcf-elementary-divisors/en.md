@@ -100,7 +100,7 @@ For $x^2+1$ divides $x^4-1$, and so four beats leave everything as it was. In th
 
 ## What can be cut depends on the pocket
 
-There is a trap in the word "split". Over the real numbers $x^2+1$ cannot be split, for no real number has the square $-1$. Who has the number $i$ in the pocket writes $x^2+1=(x-i)(x+i)$, and the shears go through. Over $\mathbb C$ Number Eight has six pieces, and all of them are stairs, five of them with a single step.
+There is a trap in the word "split". Over the real numbers $x^2+1$ cannot be split, for no real number has the square $-1$. Whoever has the number $i$ in the pocket writes $x^2+1=(x-i)(x+i)$, and the shears go through. Over $\mathbb C$ Number Eight has six pieces, and all of them are stairs, five of them with a single step.
 
 The label, on the other hand, came from tidying with the four tools, and nothing was split there. So the pieces depend on the numbers that one allows. Whether the label does as well is worth a second look.
 

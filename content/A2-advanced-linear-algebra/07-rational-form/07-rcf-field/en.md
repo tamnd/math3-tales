@@ -75,7 +75,7 @@ Can it happen that no $t$ works at all? The determinant of $S_1+t\,S_2$ is a pol
 
 This is one reason, and it has a weak spot. Oliver found it at once, for he wanted to go on his journey after all. What if there are not enough numbers at home? There are fields with two numbers only, and with two numbers one has soon tried every $t$.
 
-But for this there is the label. How did one get it? One tidied $xI-A$ with plus, minus, times and divided by. Who starts with numbers from home and uses only these four gets numbers from home again. There is no step at which an $i$ could come in. Abroad one may tidy in the same way, move by move, and we know from 7.3 that the result does not depend on the way. So the label abroad is the label at home.
+But for this there is the label. How did one get it? One tidied $xI-A$ with plus, minus, times and divided by. Whoever starts with numbers from home and uses only these four gets numbers from home again. There is no step at which an $i$ could come in. Abroad one may tidy in the same way, move by move, and we know from 7.3 that the result does not depend on the way. So the label abroad is the label at home.
 
 The rest is a short chain. If two plates have a key abroad, they have the same label abroad. Then they have the same label at home. And plates with the same label at home have a key at home, as we saw in 7.5. This holds for each field and each larger field around it, however few numbers there are.
 

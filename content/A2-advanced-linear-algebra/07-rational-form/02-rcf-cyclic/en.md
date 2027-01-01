@@ -117,7 +117,7 @@ After a knock on dial 1 the dials show $(1,0)$, $(0,1)$, $(1,1)$, $(1,2)$, $(2,3
 
 A warning goes with it. On the machine of Alice's first knock the dials show $1024$ and $59049$ after ten beats. The arrows get long, and they all point more and more in the direction of dial 2. In exact numbers any two neighbours still make a basis. In a computer that rounds, late beats are almost one direction, and dividing by almost nothing spoils the result. For theory one takes the beats as they come. For calculations with rounding one straightens them out on the way.
 
-![Figure 7. The directions of the first six beats, all drawn with the same length. They crowd together.](figs/07-en.svg)
+![Figure 7. The directions of the knock and of the first five beats, all drawn with the same length. They crowd together.](figs/07-en.svg)
 
 ## The road so far
 

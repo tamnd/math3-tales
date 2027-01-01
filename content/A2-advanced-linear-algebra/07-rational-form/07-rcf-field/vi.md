@@ -21,7 +21,7 @@ $$A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\qquad B=\begin{pmatrix}1&-2\\1&-1\end{
 | Hai nhịp đưa tới | $(-a,-b)$ | $(-a,-b)$ |
 | Công thức ngắn nhất | $x^2+1$ | $x^2+1$ |
 
-Máy bên trái quay một phần tư vòng. Máy bên phải đi từ $(1,0)$ tới $(1,1)$ rồi tới $(-1,0)$, trông chẳng giống quay chút nào, vậy mà cứ hai nhịp là mọi dấu cũng đổi hết. Công thức của cả hai là $x^2+1$, với số thực thì không phân tích được. Cho nên ở nhà, chẳng tấm nào có cầu thang hay có dạng đường chéo. Ra nước ngoài thì cả hai đều có, với $i$ và $-i$ trên đường chéo chính. Vậy ở ngoài ấy chúng là một máy, Oliver nói, và trên chìa phải có $i$, chứ không thì $i$ ở đâu chui ra?
+Máy bên trái xoay một phần tư vòng. Máy bên phải đi từ $(1,0)$ tới $(1,1)$ rồi tới $(-1,0)$, trông chẳng giống xoay chút nào, vậy mà cứ hai nhịp là mọi dấu cũng đổi hết. Công thức của cả hai là $x^2+1$, với số thực thì không phân tích được. Cho nên ở nhà, chẳng tấm nào có cầu thang hay có dạng đường chéo. Ra nước ngoài thì cả hai đều có, với $i$ và $-i$ trên đường chéo chính. Vậy ở ngoài ấy chúng là một máy, Oliver nói, và trên chìa phải có $i$, chứ không thì $i$ ở đâu chui ra?
 
 ![Hình 2. Hai nhịp của mỗi máy, bắt đầu từ (1, 0). Sau hai nhịp cả hai cùng chỉ (−1, 0).](figs/02-vi.svg)
 

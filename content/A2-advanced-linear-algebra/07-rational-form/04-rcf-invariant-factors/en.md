@@ -75,7 +75,7 @@ The entries that are not $1$ are called the **invariant factors** of the machine
 
 ![Figure 5. The two labels. Each entry divides the next one, the degrees add up to four, and only the last entries agree.](figs/05-en.svg)
 
-The label also contains the old recipes. The product of all entries is the characteristic polynomial, since the moves leave the determinant alone, up to a number: $x^2\cdot x^2=x^4$ and $x\cdot x\cdot x^2=x^4$. The last entry is the minimal polynomial. For each entry is a knock with the recipe that empties its parcels, and as each one divides the last, the last recipe empties them all. Here it is $x^2$ on both sides. So the two old recipes tell what the product is and what stands at the end. What stands in between they do not tell.
+The label also contains the old recipes. The product of all entries is the characteristic polynomial, since the moves leave the determinant alone, up to a number: $x^2\cdot x^2=x^4$ and $x\cdot x\cdot x^2=x^4$. The last entry is the minimal polynomial. Each entry stands for a knock and is the recipe that empties its parcels. All of them divide the last one, so the last one empties everything. Here it is $x^2$ on both sides. So the two old recipes tell what the product is and what stands at the end. What stands in between they do not tell.
 
 ## Is it a rare accident?
 
@@ -110,10 +110,10 @@ And what does it cost, compared with trying keys? For the label one needs to tid
 | Two recipes, both quite the same,
 | Can hang on different brass.
 | The one gives you the last in line,
-| The other all, in mass.
+| The other all, en masse.
 |
 | But write the whole of it in rows,
-| Each one a part of the next,
+| Where each divides the next,
 | Then no two dials, turned about,
 | Will ever change the text.
 :::

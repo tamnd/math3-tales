@@ -89,7 +89,7 @@ Nhãn đã nói đủ rồi thì cần các mảnh làm gì? Nhìn khối cỡ 7
 |---|---|---|
 | $x$ | Mất ngay | 1 |
 | $x^3$ | Con số ở bậc trên cùng rơi dần hết cầu thang | 3 |
-| $x^2+1$ | Quay một phần tư vòng, hết vòng lại về chỗ cũ | 4 |
+| $x^2+1$ | Xoay một phần tư vòng, hết vòng lại về chỗ cũ | 4 |
 | $x^2+x+1$ | Chạy vòng quanh ba chỗ | 3 |
 
 Vì $x^2+1$ là ước của $x^4-1$, nên sau bốn nhịp mọi thứ y như cũ. Tương tự, $x^2+x+1$ là ước của $x^3-1$. Bốn và ba gặp nhau lần đầu ở $12$. Chẳng phải tính gì thêm, Alice nói được Số Tám làm gì với mọi cú gõ: sau ba nhịp các cầu thang trống trơn, và từ đó trở đi cứ $12$ nhịp là mọi thứ lặp lại. Cô xuống tận nơi lắng nghe. Oliver đếm to từng nhịp, đến $12$ thì mặt mày hãnh diện như thể chính cậu vừa quay máy.

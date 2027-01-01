@@ -43,7 +43,7 @@ Trò này hai người chơi. Một người viết lên bảng một bảng s�
 
 Mấy câu đầu thì dễ. Hai câu cuối thì nên tìm cái gì mà ngồi, miễn không phải khay nướng bánh.
 
-1. Trên máy quay một phần tư vòng, phiếu nào có dạng $a+bx$ biến $(1,0)$ thành $(-4,9)$? Hãy tìm thêm một phiếu nữa giao đúng món hàng ấy.
+1. Trên máy xoay một phần tư vòng, phiếu nào có dạng $a+bx$ biến $(1,0)$ thành $(-4,9)$? Hãy tìm thêm một phiếu nữa giao đúng món hàng ấy.
 2. Viết ma trận đồng hành của $(x-1)^3$. Gõ vào mặt số 1 rồi dùng ba nhịp để kiểm tra rằng công thức nằm ngay trên biển.
 3. Ba mặt số đứng thành vòng, cứ mỗi nhịp thì mỗi mặt số chuyền con số của mình cho mặt số kế tiếp. Một cú gõ có đánh thức được máy này không? Có cú gõ nào khác $\mathbf 0$ mà không ra khỏi được một chiều không?
 4. Trong bốn tấm biển sau, những tấm nào thuộc về cùng một ngăn kéo?
@@ -100,7 +100,7 @@ Mấy câu đầu thì dễ. Hai câu cuối thì nên tìm cái gì mà ngồi,
 
 ## Cánh cửa tiếp theo
 
-Sáu giờ, mấy vị khách cuối cùng đã về. Alice nhặt đậu. Dưới gầm bàn, cạnh chiếc va li rỗng của Oliver, cô thấy một mũi tên mà rốt cuộc cậu cũng mang về được, dù chưa hề bước lên tàu. Mũi tên này là của máy quay $A$ trên cánh cửa sắt, hai tọa độ là $1$ và $-i$. Cứ một nhịp, cả mũi tên được nhân với $i$.
+Sáu giờ, mấy vị khách cuối cùng đã về. Alice nhặt đậu. Dưới gầm bàn, cạnh chiếc va li rỗng của Oliver, cô thấy một mũi tên mà rốt cuộc cậu cũng mang về được, dù chưa hề bước lên tàu. Mũi tên này là của máy xoay $A$ trên cánh cửa sắt, hai tọa độ là $1$ và $-i$. Cứ một nhịp, cả mũi tên được nhân với $i$.
 
 Muốn gửi trả mũi tên thì phải có hộp, muốn có hộp thì phải biết độ dài. Alice biết cách tính độ dài từ các tọa độ. Bình phương từng số, cộng lại rồi lấy căn. Cô viết bình phương thứ nhất, rồi bình phương thứ hai. Rồi cô nhìn mũi tên, nhìn bảng, rồi lại nhìn mũi tên.
 
@@ -134,4 +134,4 @@ Với tấm thứ nhất, bỏ qua mặt số 1 cũng được, vì cứ mỗi n
 
 ### Hai con số dưới đống bừa
 
-Ước chung lớn nhất của bốn con số là số thứ nhất. Lấy định thức, bỏ dấu đi rồi chia cho số ấy thì được số thứ hai. Trong hình, cả $8,6,22,18$ đều chia hết cho $2$, và không chia hết cho số nào lớn hơn. Định thức là $8\cdot18-6\cdot22=12$, và $12:2=6$. Chỉ định thức thôi thì chưa đủ, vì $1$ và $12$ cũng cho ra như vậy. Muốn thắng thì phải giấu cho kỹ cái ước chung, mà đó lại đúng là thứ không giấu được bằng những phép được phép làm.
+Ước chung lớn nhất của bốn con số là số thứ nhất. Lấy định thức, bỏ dấu đi rồi chia cho số ấy thì được số thứ hai. Trong hình, cả $8,6,22,18$ cùng chia hết cho $2$, chứ không cùng chia hết cho số nào lớn hơn. Định thức là $8\cdot18-6\cdot22=12$, và $12:2=6$. Chỉ định thức thôi thì chưa đủ, vì $1$ và $12$ cũng cho ra như vậy. Muốn thắng thì phải giấu cho kỹ cái ước chung, mà đó lại đúng là thứ không giấu được bằng những phép được phép làm.

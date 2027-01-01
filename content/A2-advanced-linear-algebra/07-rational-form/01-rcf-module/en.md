@@ -94,7 +94,7 @@ The next customer wanted the same order, $3+2x$, for the arrow $(1,1)$. But in t
 
 On the new machine the second line is quick to check. The first dial only knows the number $2$ and the second one only $3$, so a recipe $p$ sends $(a,b)$ to $(p(2)\,a,\ p(3)\,b)$. With $x-2$ the first dial gets $0$, with $x-3$ the second one does, and with the product both do.
 
-A room is a part of the space that the machine never leaves, an invariant subspace. Who stays in it through beats, copies and sums stays in it for each recipe. In the language of modules it is a **submodule**. The quarter turn has only two rooms, because an arrow and its quarter turn stand at a right angle and together reach the whole plane.
+A room is a part of the space that the machine never leaves, an invariant subspace. Whoever stays in it through beats, copies and sums stays in it for each recipe. In the language of modules it is a **submodule**. The quarter turn has only two rooms, because an arrow and its quarter turn stand at a right angle and together reach the whole plane.
 
 So a slip that does not say which machine it means is worth nothing. The arrows are the same, the recipes are the same, and still each machine makes another module. The pattern maker sighed and printed a fourth line on her slips: *on which machine*.
 
