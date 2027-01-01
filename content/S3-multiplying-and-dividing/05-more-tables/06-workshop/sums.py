@@ -32,7 +32,9 @@ def play(rng):
     eggs = {(r, c) for r, row in enumerate(BOARD) for c, n in enumerate(row) if not n}
     own, arrows, passed, turns = (set(eggs), set(eggs)), None, 0, 0
     for turn in count():
-        pairs = list(combinations_with_replacement(FACTORS, 2)) if arrows is None else [(stay, new) for stay, old in (arrows, arrows[::-1]) for new in FACTORS if new != old]
+        pairs = list(combinations_with_replacement(FACTORS, 2))
+        if arrows:                                                          # one arrow stays, the other one goes to another number
+            pairs = [(stay, new) for stay, old in (arrows, arrows[::-1]) for new in FACTORS if new != old]
         free = [pair for pair in pairs if place[pair[0] * pair[1]] not in own[0] | own[1]]
         if not free:
             passed += 1
