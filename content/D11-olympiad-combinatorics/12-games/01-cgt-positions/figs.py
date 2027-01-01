@@ -169,7 +169,7 @@ def plan(t, num):
         if answer == 7:
             for j, u in zip(TAKE, (180, 300, 400), strict=True):
                 go(x, u, rows[2], rows[3], j, ORANGE)
-                mend = MEND[(7 - j) % 7]
+                mend = 7 - j if 7 - j in TAKE else MEND[7 - j]   # with 3 or 4 left she takes them all
                 go(u, u, rows[3], rows[4], mend, BLUE)
                 box(s, u, rows[3], 7 - j)
                 box(s, u, rows[4], 7 - j - mend)

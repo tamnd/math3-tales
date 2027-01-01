@@ -7,7 +7,7 @@ by: "Notice on the door of the round room"
 
 The pebbles in the round room are counted every evening, because visitors take them home for luck, and luck is the one thing that is not allowed in there. Dice have to stay outside in a box. The room stands at the sea end of the pier. It has windows on all sides and one round table in the middle, and in rough weather the table creaks like a ship.
 
-Somebody in a white suit was waiting at the table. The suit got up when Alice, Oliver and Professor Abel came in, and it sat down again only when all three had a chair. This was the champion of the arcade. They had won in this room for so many years that nobody had asked how many.
+Somebody in a white suit was waiting at the table. The suit got up when Alice, Oliver and Professor Abel came in, and it sat down again only when all three had a chair. This was the champion of the arcade, who had won in this room for so many years that nobody had asked how many.
 
 On the table lay twelve pebbles in a pile, and beside it a card with the rules.
 
@@ -21,7 +21,7 @@ On the table lay twelve pebbles in a pile, and beside it a card with the rules.
 
 ![Figure 1. Twelve pebbles, and the three moves that the card allows.](figs/01-en.svg)
 
-Nobody throws anything, nobody hides anything, and a game can't end in a draw, because somebody always takes the last pebble. Before you read on, put twelve beans on a table and play three games against somebody at home. Is it better to begin or to come second?
+Nothing is left to luck, nothing is hidden, and a game can't end in a draw, because somebody always takes the last pebble. Before you read on, put twelve beans on a table and play three games against somebody at home. Is it better to begin or to come second?
 
 ## The thicket
 
@@ -29,15 +29,15 @@ Oliver began, and he took as much as he could. He took four, and eight were left
 
 ![Figure 2. Oliver's game, read from left to right: 12, 8, 7, 3, 0.](figs/02-en.svg)
 
-There were about thirty people round the table, and all of them knew better. Take one! Take three! Never begin! A man with a fishing rod said that in all his years he had not seen a guest win from twelve, and that this settled the matter. It doesn't. A list of lost games, even a long one, tells us how those games went. About the games that nobody has played it says nothing.
+There were about thirty people round the table, and all of them knew better. Take one! Take three! Never begin! A man with a fishing rod said that in all his years he had not seen a guest win from twelve, and that this settled the matter. It doesn't. A list of lost games tells us how those games went. It says nothing about the games that nobody has played.
 
-So Oliver wanted to know before his next move how each move would end, and he began to write down everything that could happen. From twelve one can leave eleven, nine or eight. From each of these there are again three ways to go on. After two moves his sheet had nine ends, and none of them was the end of a game. By the evening he would have needed the wall, for from twelve pebbles there are 169 different games. (Somebody has gone through all of them.)
+So Oliver wanted to know before his next move how each move would end, and he began to write down everything that could happen. From twelve one can leave eleven, nine or eight. From each of these there are again three ways to go on. After two moves his sheet had nine ends, and at none of them was the game over. From twelve pebbles there are 169 different games. (Somebody has gone through all of them.)
 
 ![Figure 3. Oliver's sheet after two moves. The pile of 8 stands on it three times.](figs/03-en.svg)
 
-It was Alice who saw that the sheet was longer than it had to be. The pile of eight stood on it in three places. Once it came after one big move, and twice after a small one and a middle one. But the eight pebbles that lie there are the same each time. They don't know how they came to be eight, and whoever has to move now can do with them exactly what one could do with any other eight.
+It was Alice who saw that the sheet was longer than it had to be. The pile of eight stood on it in three places: after taking four, after taking one and then three, and after taking three and then one. But the eight pebbles that lie there are the same each time. They don't know how they came to be eight, and whoever has to move now can do with them exactly what one could do with any other eight.
 
-What matters for the rest of a game, then, is only what lies on the table now and whose turn it is. This is called a **position**. In the game with the pile, a position is nothing but a number of pebbles in front of the person who has to move. From twelve pebbles down there are only thirteen of them, from 12 to 0. Thirteen questions are fewer than 169.
+What matters for the rest of a game, then, is only what lies on the table now and whose turn it is. This is called a **position**. In the game with the pile, a position is nothing but a number of pebbles in front of the person who has to move. From twelve pebbles down there are only thirteen of them, from 12 to 0. That leaves thirteen questions in place of 169 games.
 
 ## Beginning at the end
 
@@ -62,7 +62,7 @@ Alice wrote this on a strip of paper, pile after pile, and for each pile she loo
 
 ![Figure 4. How a mark is made. From 2 there is only the way to 1, which is good for the other person. From 5 one of the ways leads to the bad pile 2.](figs/04-en.svg)
 
-For this she needed just two sentences. A position is bad if every move from it leads to a good one, or if there is no move at all. A position is good if at least one move leads to a bad one. One bad pile within reach is enough, for you choose the move yourself. In front of a bad pile there is nothing to choose: whatever you take, the other person gets something good.
+For this she needed two sentences. A position is bad if every move from it leads to a good one, or if there is no move at all. A position is good if at least one move leads to a bad one. One bad pile within reach is enough, for you choose the move yourself.
 
 | Pile | What one can leave | Mark | The move that wins |
 |---|---|---|---|
@@ -83,23 +83,23 @@ Alice sat down and took three pebbles. The champion looked at the nine that were
 
 "Congratulations," they said. "That was a good game."
 
-The people round the table protested. There were still nine pebbles there! The man with the fishing rod wanted his money back, although nobody had paid any. So the champion sat down again and played on, as politely as before. They took one, and Alice took one. They took three, and Alice took the last four.
+The people round the table protested. There were still nine pebbles there! So the champion sat down again and played on, as politely as before. They took one, and Alice took one. They took three, and Alice took the last four.
 
-![Figure 5. Alice's whole plan after the first move. Whatever the champion takes, she has an answer, and she always leaves a bad pile.](figs/05-en.svg)
+![Figure 5. Alice's whole plan after the first move. Whatever the champion takes, she has an answer, and she always leaves a bad pile. From the 2 on the left each of the two can only take one more.](figs/05-en.svg)
 
 The champion had made no mistake in this game. From nine there is no move that helps. But against somebody who doesn't know the strip, one may still hope, and for years that had been enough.
 
-It doesn't follow that Alice plays better than the champion. What was good was the position. To **solve** a game means to know for its positions which ones are good, and with which move. One can do this without having played it once.
+It doesn't follow that Alice plays better than the champion. What was good was the position. To **solve** a game means to know for each position whether it is good, and if so, which move wins. One can do this without having played it once.
 
 ## A wheel for large piles
 
 "And with a hundred?" asked Oliver.
 
-One can write a longer strip. It takes an afternoon. But look at the bad piles first: 0, 2, 7, 9, and then 14. The next ones would be 16, 21 and 23. It looks as if the strip began again every seven piles.
+One can write a longer strip. But look at the bad piles first: 0, 2, 7, 9, and then 14. The next ones would be 16, 21 and 23. It looks as if the strip began again every seven piles.
 
 ![Figure 6. The strip up to 14. The bad piles are dark.](figs/06-en.svg)
 
-It looks so, and up to now that is all. A pattern in the first fifteen piles doesn't promise anything about the hundredth. We need a reason that is good for every pile. To find one, divide the pile by 7 and look only at the remainder. There are seven remainders, and they can sit in a circle like the hours of a small clock.
+A pattern in the first fifteen piles doesn't promise anything about the hundredth. We need a reason that is good for every pile. To find one, divide the pile by 7 and look only at the remainder. There are seven remainders, and they can sit in a circle like the hours of a small clock.
 
 The claim is that a pile is bad exactly when its remainder is 0 or 2. Three things have to be checked.
 
@@ -123,19 +123,19 @@ A hundred is fourteen times seven and two more. So a hundred is bad for the one 
 
 ## When does this work?
 
-Did this depend on pebbles? Look at what Alice used. Two people move in turn. There is no luck, and nothing is hidden. There is no draw, and the game must come to an end. If all this is true, each position is good or bad.
+Did this depend on pebbles? Alice used four things. First, two people move in turn, and no luck comes in. Second, nothing is hidden. Third, there is no draw. Fourth, the game must come to an end. Whenever all four are true, each position is good or bad.
 
 For suppose there were one without a mark. If all the positions that can follow it had marks, it would get its own by the two sentences. So at least one that follows has no mark either, and after that one comes another, and so on, without an end. But the game must end.
 
-These four points are therefore the sign by which you recognise the method. Mark the last positions first, and work back.
+These four things are the sign by which you recognise the method. Mark the last positions first, and work back.
 
-With the dice from the box it gives nothing. If a throw decides how many pebbles you take, then you have no choice, and even the best place at the table can lose. And there are games where the sentence is true and helps nobody. Chess may end in a draw, so one needs a third mark for it. With three marks it can be done in principle. But there are so many positions that nobody has ever written the strip for chess, and nobody knows what mark stands at its beginning.
+With the dice from the box it gives nothing. If a throw decides how many pebbles you take, then even the best place at the table can lose. And there are games for which the method is right and helps nobody. Chess may end in a draw, so one needs a third mark. It is for a position in which you can't force a win, but can keep the other person from winning: no move leads to a bad position, and at least one leads to another position with the third mark. With three marks it can be done in principle. But there are so many positions that nobody has ever written the strip for chess, and nobody knows what mark stands at its beginning.
 
 ## The road so far
 
 ![Figure 8. From the thicket to the wheel.](figs/08-en.svg)
 
-Forward, the game was a thicket with 169 ways. From the end it was a strip with thirteen marks, and each mark needed only a look back at the smaller piles. So with twelve pebbles everything is decided before the first move, if both know the strip. Most people don't, and that's why the round room was open the next day too.
+Forward, the game was a thicket with 169 ways. From the end it was a strip with thirteen marks, and each mark needed only a look back at the smaller piles. So with twelve pebbles everything is decided before the first move, if both know the strip.
 
 In the evening the pebbles were counted. There were twelve, and the champion put them away in a tin. In their place they set down a heavy bag. It was full of coins, all of the same size. A coin may be laid anywhere on the table, they said, a little to the left or a hair to the right. How do you write a strip for a game with more positions than anybody can count?
 
@@ -174,9 +174,9 @@ The sign for this method is a game without luck that must end. Start with the la
 
 ## History notes
 
-**A paper about chess.** In 1913 Ernst Zermelo wrote about the use of set theory for the game of chess. He asked whether one can say, without regard to the players, what a position in a game is worth. His paper is regarded as the first theorem in the theory of games. Thirteen years later Dénes König found a gap in the proof, and Zermelo filled it. He is often said to have worked backwards from the end of the game, but his paper doesn't do that. He himself remarked that with an exact answer chess would lose its character as a game. Nobody has the answer: it isn't known whether White or Black has a perfect plan.
+**A paper about chess.** In 1913 Ernst Zermelo wrote about the use of set theory for the game of chess. He asked whether one can say, without regard to the players, what a position in a game is worth. What he proved there is often called the first theorem in the theory of games. In 1927 Dénes König showed a gap in the proof, and in an appendix to König's paper Zermelo gave a new one. He is often said to have worked backwards from the end of the game, but his paper of 1913 doesn't do that. He himself remarked that with an exact answer chess would lose its character as a game. Nobody has the answer: it isn't known whether White or Black has a perfect plan.
 
-*Source: "Mathematics and Chess", chapter 4, project at the MacTutor History of Mathematics Archive, University of St Andrews.*
+*Source: Ulrich Schwalbe and Paul Walker, "Zermelo and the Early History of Game Theory", Games and Economic Behavior, 2001; "Mathematics and Chess", chapter 4, project at the MacTutor History of Mathematics Archive, University of St Andrews.*
 
 **Stones and prime numbers.** On 2 December 2006 the students in the Putnam competition got a game with a pile of stones. In each move one may take a number of stones that is one less than a prime number, for example 1, 2, 4 or 6, and the last stone wins. Nobody asked them for the list of the bad piles. They had to prove that it has no end. In the published solution one supposes that the list does end, builds a very large pile from its largest number, and finds that this pile would have to be on the list as well.
 
