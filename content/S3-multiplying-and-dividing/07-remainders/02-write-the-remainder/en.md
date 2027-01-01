@@ -15,33 +15,35 @@ He opens his book. Each egg that comes to the market is in this book, for Pim is
 
 ![What does the book say about last night?](figs/02-en.svg)
 
-A box holds six eggs. Three boxes of six are eighteen. Pim runs his finger down the page, and then he looks at the back of the page. Eighteen eggs, and not one more. So what are these five?
+A box holds six eggs. Three boxes of six are eighteen. Pim runs his finger down the page, and then he looks at the back of the page. Eighteen eggs, and not one more. The book does not know the other five. So where do they come from?
 
-There are people whom one can ask about eggs. Pim goes to the hens, one after the other, and asks who has laid eggs on his table in the night. Berta has not. Dora has not. Rosa does not say anything at all. She is hurt.
+If you want to know something about eggs, ask a hen. So Pim goes from one hen to the next and asks who has laid eggs on his table in the night. Berta has not. Dora has not. Rosa does not say anything at all. She is hurt.
 
-Where have the five eggs come from? What do you think?
+What do you think? Who left the five eggs there?
 
 Then Oliver arrives. He looks at the table, and at the open book, and his ears turn red.
 
 "They were there last night," he says.
 
-Last night there were 23 eggs. Oliver filled one box, and then the next one, and then the third one. Each lid shut with a snap. For a fourth box he had only five eggs. He pushed them to one side and wrote down what he was proud of.
+Last night there were 23 eggs. Oliver filled one box, and then the next one, and then the third one.
 
 ![Can Oliver fill another box?](figs/03-en.svg)
+
+For a fourth box he had only five eggs. So he pushed them to one side and shut the lids, snap, snap, snap. Then he wrote down what he was proud of: three full boxes.
 
 Oliver takes the pencil. What must he write, so that nothing is missing?
 
 He writes: 23 eggs, 6 in a box, 3 boxes, 5 left over. It is all there, but it goes right across the page. Pim shows him how to write the same thing in a line as short as a hen's beak.
 
-![Which number is for the five eggs on the table?](figs/04-en.svg)
+![What does the last number count?](figs/04-en.svg)
 
-It reads: twenty-three divided by six is three, remainder five. The letter r is short for remainder, and that is what remains.
+It reads: twenty-three divided by six is three, remainder five. The letter r is short for remainder, and that is what is left over.
 
-Pim does not trust a line until he has tested it. He throws a cloth over the table, over the boxes, the eggs and all. Now he has nothing but the book. Three boxes of six eggs: he counts six, twelve, eighteen.
+Pim does not trust a line until he has tested it. He throws a cloth over the table, over the boxes, the eggs and all. On the page he lays a hen's feather, just over the 23. Now he knows only what comes after it. Three boxes of six eggs: he counts six, twelve, eighteen.
 
 ![Pim has got to eighteen. And now?](figs/05-en.svg)
 
-And five more: twenty-three. He pulls the cloth away. Twenty-three eggs.
+And five more: twenty-three. He pulls the cloth away and counts. Twenty-three eggs! The line has not forgotten a single one.
 
 "*The book must know each egg,*" says Pim. He says it kindly, and Oliver writes it on the first page.
 
@@ -56,8 +58,8 @@ After that Pim puts the straw straight in his hair and goes back to the hen hous
 | that is what he wrote last night.
 | Five more eggs are lying there.
 | Did they fall out of the air?
-| Write the boxes, write the rest,
-| and let Rosa keep her nest!
+| Write the five down, too, and then
+| nobody will blame a hen!
 :::
 
 ## Now you
@@ -68,15 +70,16 @@ You need 23 dry beans or 23 pieces of pasta, some loops of string, a pencil, and
 
 1. Put six beans into a loop, then six into the next one, until no loop can be filled any more.
 2. Write a line in which no bean is missing.
-3. Spread the towel over the beans. A grown-up sees only your line, and has to say how many beans lie under the towel.
 
-Then it is the grown-up's turn to write, with another number of beans. Now you have to say how many there are.
+Now comes a secret. The grown-up looks away. You take another number of beans, as many as you like, fill loops of six again and write the line. Spread the towel over the beans, and lay a slip of paper over the first number. Can the grown-up say how many beans lie under the towel?
+
+Then change places.
 
 ## The mathematical secret
 
 > Full boxes, and what is left over: a line needs both. From both you can get back to the number of all the eggs.
 
-What is left over is called the **remainder**. One writes **23 ÷ 6 = 3 r 5**, and it is right because **3 × 6 + 5 = 23**. If nothing is left over, as with 24 eggs, one writes 24 ÷ 6 = 4.
+What is left over is called the **remainder**. We write **23 ÷ 6 = 3 r 5**. Counting back gives **3 × 6 + 5 = 23**, so no egg has been forgotten. And the packing is finished, because five eggs do not fill another box. If nothing is left over, as with 24 eggs, we write 24 ÷ 6 = 4.
 
 ## Think about it
 
@@ -90,14 +93,14 @@ What is left over is called the **remainder**. One writes **23 ÷ 6 = 3 r 5**, a
 
 ## For the grown-up
 
-**The idea.** A division with a remainder has an answer of two numbers, and the line above holds both. Here one box after another is filled, so the question is how many groups there are. The test goes the other way: multiply the boxes, add the remainder, and the first number must come back. It works for each division that your child will meet, and no one else has to say whether the line is right.
+**The idea.** A division with a remainder has an answer of two numbers, and the line above holds both. Here one box after another is filled, so the question is how many groups there are. The test goes the other way: multiply the boxes, add the remainder, and the first number must come back. This test shows that nothing has been forgotten. It does not show that the packing is finished, because 2 r 11 passes it too. For that there is a second test, and the next tale is about it.
 
-**If it goes wrong.** Your child may write "3" and stop, because the full loops are what one looks at. Do not say that something is missing. Spread the towel and say: "I read three loops of six, so there are eighteen beans under here." Then let your child look. With other numbers, the 5 and the 6 may change places. Ask: "Which number tells me how many go into one loop?"
+**If it goes wrong.** Your child may write "3" and stop, because the full loops catch the eye. Do not say that something is missing. Spread the towel and say: "I read three loops of six, so there are eighteen beans under here." Then let your child look. With other numbers, the 5 and the 6 may change places. Ask: "Which number tells me how many go into one loop?"
 
 **Tomorrow.** Pack something in the house together: socks in pairs, eggs, or building blocks in tens. Write one line about it and hang it on the door. In the evening, somebody who was not there reads it and says how many there were.
 
 ## History notes
 
-**Two clay tablets and one store of barley.** In the land of Sumer, more than 4000 years ago, people wrote on tablets of wet clay. On one of them is this question: a whole store of barley is shared out, and each man gets 7 measures. How many men get some? The writer worked it out: 164 571 men. And under it he wrote that 3 measures are left over. A second tablet has the same question and a wrong answer. It is 411 men too small, and it says nothing of anything left over.
+**Two clay tablets and one store of barley.** In the land of Sumer, more than 4000 years ago, people wrote on tablets of wet clay. On one of them is this question: a whole store of barley is shared out, and each man gets 7 measures. How many men get some? The store was so large that the answer is a number for grown-ups: 1 152 000 measures, and so 164 571 men. The writer got it right. And under it he wrote: 3 measures are left over. A second tablet has the same question and a wrong answer. It is 411 men too small, and it does not say that anything is left over.
 
 *Source: Bradley Burdick, "Active Math History", chapters "TSŠ 50" and "TSŠ 671", saalck.pressbooks.pub, opened on 1 January 2027.*

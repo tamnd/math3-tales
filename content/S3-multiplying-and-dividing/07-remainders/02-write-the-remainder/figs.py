@@ -26,19 +26,25 @@ def pencil(x, y, turn):
             '<rect x="98" y="-7" width="12" height="14" rx="3" fill="#cf4a3c"/></g>')
 
 
+def feather(x, y):
+    """A grey feather of a hen, 96 long, that lies over a number."""
+    return (f'<g transform="translate({x} {y}) rotate(-24)" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M-26 4 C-20 -20 24 -26 52 -2 C44 4 40 6 33 7 L30 13 L22 11 C14 15 8 17 2 17 L-2 11 L-9 16 C-18 14 -23 10 -26 4 Z" fill="#a3a9ad"/>'
+            '<path d="M-54 9 Q-10 4 46 -2" fill="none" stroke-width="3.2"/><path d="M-10 4 L-2 -12 M6 2 L14 -13 M22 0 L30 -11 M-8 5 L2 12 M10 3 L20 8" fill="none" stroke="#6d7377" stroke-width="1.5"/></g>')
+
+
 def bean(x, y, turn):
     return f'<path d="M-15 -3 C-15 -15 15 -15 15 -2 C15 9 5 10 1 5 C-3 1 -15 11 -15 -3 Z" transform="translate({x} {y}) rotate({turn})" fill="#8f3d33" stroke="{INK}" stroke-width="1.8"/>'
 
 
 TEXT = {
-    'en': dict(boxes='3 boxes', night='Last night', line=(('23', 124), ('÷', 208), ('6', 284), ('=', 356), ('3', 426), ('r', 500), ('5', 560)), names=('eggs', 'in a box', 'full boxes', 'left over'), at=(124, 284, 426, 560),
+    'en': dict(boxes='3 boxes', night='Last night', line=(('23', 124), ('÷', 208), ('6', 284), ('=', 356), ('3', 426), ('r', 500), ('5', 560)), names=('eggs', 'in a box', 'full boxes', '?'), at=(124, 284, 426, 560), tail=(('÷', 444), ('6', 484), ('=', 544), ('3', 582), ('r', 620), ('5', 654)),
                p1='Pim stands behind the table with three shut boxes, five eggs and a green book', p2='The open book with one line: 3 boxes', p3='Three full egg boxes from above, and five eggs beside them',
-               p4='The line 23 ÷ 6 = 3 r 5, and under each number what it stands for', p5='Three shut boxes with the numbers 6, 12 and 18, and five eggs with a question mark', p6='Pim stands before a grey hen that looks away from him',
+               p4='The line 23 ÷ 6 = 3 r 5, and under the first three numbers what they stand for', p5='A cloth lies over everything on the table. In the open book beside it a feather covers the first number of the line, and below stand 6, 12, 18 and a question mark', p6='Pim stands before a grey hen that looks away from him',
                p7='Twenty-three beans, four loops of string and a slip of paper with a pencil'),
-    'vi': dict(boxes='3 hộp', night='Tối qua', line=(('23', 112), (':', 188), ('6', 262), ('=', 336), ('3', 402), ('(dư 5)', 548)), names=('quả trứng', 'quả một hộp', 'hộp đầy', 'quả còn lại'), at=(112, 262, 402, 590),
+    'vi': dict(boxes='3 hộp', night='Tối qua', line=(('23', 112), (':', 188), ('6', 262), ('=', 336), ('3', 402), ('(dư 5)', 548)), names=('quả trứng', 'quả mỗi hộp', 'hộp đầy', '?'), at=(112, 262, 402, 590), tail=((':', 444), ('6', 482), ('=', 538), ('3', 569), ('(dư 5)', 634)),
                p1='Ông Pim đứng sau chiếc bàn có ba hộp đậy nắp, năm quả trứng và cuốn sổ xanh', p2='Cuốn sổ mở ra, chỉ có một dòng: 3 hộp', p3='Ba hộp đầy trứng nhìn từ trên xuống, bên dưới là năm quả trứng',
-               p4='Dòng 23 : 6 = 3 (dư 5), dưới mỗi số có ghi số ấy đếm gì', p5='Ba hộp đậy nắp với các số 6, 12, 18, và năm quả trứng với dấu hỏi', p6='Ông Pim đứng trước một cô gà mái xám đang quay mặt đi',
-               p7='Hai mươi ba hạt đậu, bốn vòng dây và một mẩu giấy với chiếc bút chì'),
+               p4='Dòng 23 : 6 = 3 (dư 5), dưới ba số đầu có ghi số ấy đếm gì', p5='Tấm khăn phủ kín mọi thứ trên bàn. Trong cuốn sổ mở bên cạnh, chiếc lông gà che số đầu tiên của dòng tính, bên dưới là 6, 12, 18 và dấu hỏi', p6='Ông Pim đứng trước một cô gà mái xám đang quay mặt đi',
+               p7='Hai mươi ba hạt đậu, bốn khoanh dây và một mẩu giấy với chiếc bút chì'),
 }
 
 
@@ -83,20 +89,24 @@ def draw(lang, t, num):
     s.save('04', lang, t['p4'])
 
     # 5: Pim counts from the book
-    s = Sheet(700, 250)
-    s.rect(0, 0, 700, 250, CREAM)
-    for i in range(FULL):
-        x = 84 + 142 * i
-        s.add(closed_box(x, 130, .84))
-        s.text(x, 192, num(BOX * (i + 1)), size=34, bold=True)
-    s.add(*[egg(484 + 42 * i, 113) for i in range(REST)])
-    s.text(568, 192, '?', RUST, size=38, bold=True)
+    s = Sheet(700, 360)
+    s.rect(0, 0, 700, 360, CREAM)
+    table(s, 166, 340, 310, 130)
+    hem = ''.join(f' q-12 {13 if i % 2 else -13} -24 0' for i in range(13))
+    s.path(f'M8 212 L20 204 L32 116 Q34 104 48 104 H132 Q146 104 148 116 L158 194 {'q14 -32 28 0 ' * 5}L324 212 V246 {hem} L8 246 Z', '#7fa9c9', INK, 2.6)
+    s.path('M10 226 H322 M36 128 H146 M28 160 H152 M24 192 H158 M172 192 H296 M58 106 V240 M90 106 V240 M122 106 V240 M190 184 V240 M232 186 V240 M274 184 V240', stroke='#dbe8f0', width=3, opacity=0)
+    book(s, 518, 60, 340, 150)
+    for word, x in (*t['tail'],):
+        s.text(x, 148, word, size=40 if len(word) < 3 else 31, bold=True)
+    s.add(feather(392, 134))
+    for x, words in ((396, '6'), (468, '12'), (548, '18'), (628, '?')):
+        s.text(x, 290, words, RUST if words == '?' else INK, size=38, bold=True)
     s.save('05', lang, t['p5'])
 
     # 6: Rosa
     s = Sheet(700, 330)
     hall(s, 290)
-    s.add(guest('pim', 250, 312, 1.5, 1, 0), hen(470, 312, 1.5, 1, 'grey'))
+    s.add(guest('pim', 270, 312, 1.5, 1, -38), hen(470, 312, 1.5, 1, 'grey'))
     s.save('06', lang, t['p6'])
 
     # 7: at home
