@@ -8,26 +8,26 @@ from lighthouse import CREAM, DARK, GOLD, INK, bubble, road, stairs, strip, tag,
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from rounding import near, paper_goat, whistle  # noqa: E402
+from rounding import near, panes, paper_goat, whistle  # noqa: E402
 
-HERE, RULER, GOATS, DOOR, LEFT = 3449, 17, (2340, 2660, 3460), 700, range(672, 732)
+HERE, RULER, GOATS, DOOR, LEFT = 3449, 18, (2340, 2660, 3460), 700, range(672, 732)
 assert all(near(n, 100) == DOOR for n in LEFT)
 
 TEXT = {
-    'en': dict(play='Three lines for step 3449. The first goes from window 3440 to window 3450, the second from door 3400 to door 3500, the third from stone 3000 to stone 4000. On each one a goat stands at 3449',
+    'en': dict(play='Three lines for step 3449. The first goes from window 3440 to window 3450, the second from door 3400 to door 3500, the third from stone 3000 to stone 4000. On each one a goat stands at 3449, and a long line marks the middle',
                game='A table with a cup that stands upside down on a card, and twelve buttons. Oliver says: About 600! Alice is on the other side and thinks', says=('About 600!',),
-               make='A paper ruler from 0 to 30. At 5, 15 and 25 there is a red line. A paper goat with a belt stands with its hoof at 17',
+               make='A paper ruler from 0 to 20. At 5 and at 15 there is a red line. A paper goat stands with its front hoof at 18, and its back hooves are glued to a narrow belt around the ruler',
                road='The coast road from stone 2000 to stone 4000. Three goats stand at 2340, at 2660 and at 3460',
                torn='A paper strip with the digits 1, 8, a hole, 5 and 2, and a card: about 19 000', hole='about 19 000',
-               cat='The stairs from door 600 to door 800. Only the steps from 672 to 731 still have chalk. A cat, white with chalk, sits at the side',
-               pair='Two goats stand on two neighbouring steps, back to back'),
-    'vi': dict(play='Ba đoạn tia số cho bậc 3449. Đoạn thứ nhất từ cửa sổ 3440 đến cửa sổ 3450, đoạn thứ hai từ cửa 3400 đến cửa 3500, đoạn thứ ba từ hòn đá 3000 đến hòn đá 4000. Trên mỗi đoạn có một con dê đứng ở 3449',
+               cat='The stairs from door 600 to door 800. Only the steps from 672 to 731 still have chalk. A cat, white with chalk, sits in a dark corner below',
+               pair='Two goats stand on two neighbouring steps, and both look up the stairs'),
+    'vi': dict(play='Ba đoạn tia số cho bậc 3449. Đoạn thứ nhất từ cửa sổ 3440 đến cửa sổ 3450, đoạn thứ hai từ cửa 3400 đến cửa 3500, đoạn thứ ba từ hòn đá 3000 đến hòn đá 4000. Trên mỗi đoạn có một cô dê đứng ở 3449, và một vạch dài ở chính giữa',
                game='Một cái bàn, trên bàn có chiếc cốc úp lên một tấm thẻ và mười hai chiếc cúc. Oliver nói: Khoảng 600! Alice ở bên kia và đang nghĩ', says=('Khoảng 600!',),
-               make='Một chiếc thước giấy từ 0 đến 30. Ở 5, 15 và 25 có một vạch đỏ. Một con dê giấy có đai đặt móng đúng vào số 17',
-               road='Con đường ven biển từ hòn đá 2000 đến hòn đá 4000. Ba con dê đứng ở 2340, ở 2660 và ở 3460',
+               make='Một chiếc thước giấy từ 0 đến 20. Ở 5 và ở 15 có một vạch đỏ. Một cô dê giấy đặt móng trước đúng vào số 18, móng sau dán vào chiếc đai hẹp quấn quanh thước',
+               road='Con đường ven biển từ hòn đá 2000 đến hòn đá 4000. Ba cô dê đứng ở 2340, ở 2660 và ở 3460',
                torn='Một băng giấy có các chữ số 1, 8, một lỗ thủng, 5 và 2, cùng một tấm thẻ: khoảng 19 000', hole='khoảng 19 000',
-               cat='Cầu thang từ cửa 600 đến cửa 800. Chỉ còn các bậc từ 672 đến 731 có vệt phấn. Một con mèo lấm phấn trắng ngồi bên cạnh',
-               pair='Hai con dê đứng quay lưng vào nhau trên hai bậc liền nhau'),
+               cat='Cầu thang từ cửa 600 đến cửa 800. Chỉ còn các bậc từ 672 đến 731 có vệt phấn. Một con mèo lấm phấn trắng ngồi trong góc tối phía dưới',
+               pair='Hai cô dê đứng trên hai bậc liền nhau, cùng nhìn lên phía trên'),
 }
 
 
@@ -60,6 +60,7 @@ def draw(lang, t, num):
         for n in (low, high):
             s.text(place(n), y + 38, str(n), size=23, bold=True)
         s.add(paper_goat(place(HERE), y, .9))
+        s.line(410, y, 410, y + 30, INK, 2.6)
         s.line(place(HERE), y, place(HERE), y + 16, '#c2410c', 3.4)
     s.save('01', lang, t['play'])
 
@@ -85,15 +86,16 @@ def draw(lang, t, num):
     s = Sheet(700, 260)
     s.rect(0, 0, 700, 260, '#eadcc4')
     s.rect(20, 138, 660, 84, '#fffdf7', DARK, 2.4, r=3)
-    place = lambda n: 50 + 20 * n                                                  # noqa: E731
-    for n in range(31):
+    place = lambda n: 50 + 30 * n                                                  # noqa: E731
+    for n in range(21):
         long = n % 10 == 0
         s.line(place(n), 138, place(n), 172 if long else 158 if n % 5 else 138, INK, 3 if long else 1.8)
         if long:
             s.text(place(n), 204, str(n), size=27, bold=True)
-    for n in (5, 15, 25):
+    for n in (5, 15):
         s.line(place(n), 138, place(n), 222, '#c2410c', 4)
-    s.add(paper_goat(place(RULER), 138, 1.25, slot=True))
+    s.add(paper_goat(place(RULER), 138, 1.25))
+    s.rect(place(RULER) - 83, 129, 25, 100, '#edd9a8', DARK, 2, r=3)
     s.save('03', lang, t['make'])
 
     # 4: three goats on the road
@@ -114,20 +116,22 @@ def draw(lang, t, num):
     x, y = at(2)
     edge = [(-25, -38), (-6, -44), (12, -40), (26, -37), (23, 4), (27, 30), (6, 43), (-18, 39), (-27, 14), (-22, -10)]
     s.poly([(x + u, y + v) for u, v in edge], fill='#eadcc4', stroke=DARK, width=2.4)
-    s.arrow(398, 104, 452, 104, INK, 4, head=14)
-    s.rect(466, 72, 214, 64, '#fffdf7', DARK, 2.4, r=6)
-    s.text(573, 114, t['hole'], size=28, bold=True)
+    s.arrow(386, 104, 434, 104, INK, 4, head=14)
+    s.rect(446, 72, 242, 64, '#fffdf7', DARK, 2.4, r=6)
+    s.text(567, 114, t['hole'], size=28, bold=True)
     s.save('05', lang, t['torn'])
 
     # 6: Euclid has slept on the chalk
     s = Sheet(700, 470)
     at = stairs(s, 30, 410, 600, 800, 3.2, 1.32, labels=(600, 700, 800), chalk=LEFT, size=22)
+    panes(s, at, 600, 700, 800)
     for n, side in ((LEFT[0], -1), (LEFT[-1], 1)):
         x, y = at(n)
         s.line(x, y + 8, x + 24 * side if side < 0 else x + 16, y + (46 if side < 0 else 56), DARK, 2)
         s.rect(x - 27 + (-40 if side < 0 else 30), y + (40 if side < 0 else 54), 54, 32, '#ffffff', DARK, 1.8, r=5)
         s.text(x + (-40 if side < 0 else 30), y + (64 if side < 0 else 78), str(n), size=22, bold=True)
-    s.add(kit.cat(560, 452, 1.5, '#dcd8cf'))
+    s.path('M488 455 V380 Q488 326 556 326 Q624 326 624 380 V455 Z', fill='#4d3d30', stroke=DARK, width=2.6)
+    s.add(kit.cat(560, 452, 1.5, '#ffffff'))
     s.save('06', lang, t['cat'])
 
     # 7: two neighbours
@@ -136,7 +140,7 @@ def draw(lang, t, num):
     for i in range(4):
         s.rect(i * 175, 292 - 34 * i, 176, 102 + 34 * i, '#b98a55', DARK, 2.6)
         s.rect(i * 175, 292 - 34 * i, 176, 12, '#d6b384', DARK, 2)
-    s.add(zita(262, 258, 1.5, -1), zita(438, 224, 1.5, 1))
+    s.add(zita(262, 258, 1.5, 1), zita(438, 224, 1.5, 1))
     s.save('07', lang, t['pair'])
 
 

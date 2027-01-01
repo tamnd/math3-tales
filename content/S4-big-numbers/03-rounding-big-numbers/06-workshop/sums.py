@@ -18,9 +18,11 @@ if __name__ == '__main__':
     about = [n for n in range(1000) if near(n, 100) == 600]
     assert (about[0], about[-1], len(about)) == (550, 649, 100) and 617 in about and 612 in about and 2 ** 6 == 64
     assert len([n for n in about if n < 600]) == 50 and 6 * 2 == 12
-    # the ruler: the first mark 1 cm from the end, 30 cm of marks and 1 cm more
-    assert 1 + 30 + 1 == 32 and near(17, 10) == 20 and near(170, 100) == 200 and near(240, 100) == 200
-    assert all(near(10 * n, 100) == 10 * near(n, 10) for n in range(31))         # the red lines may stay
+    assert near(281, 100) == 300 and [n for n in range(1000) if near(n, 100) == 300][::99] == [250, 349]
+    assert [64 // 2 ** k for k in range(7)] == [64, 32, 16, 8, 4, 2, 1]
+    # the ruler: the first mark 1 cm from the end, 20 cm of marks and 1 cm more; the belt is longer than twice the width of the strip
+    assert 1 + 20 + 1 == 22 and 12 > 2 * 5 and near(18, 10) == 20 and near(180, 100) == 200 and near(140, 100) == 100
+    assert all(near(10 * n, 100) == 10 * near(n, 10) for n in range(21))         # the red lines may stay
     # the puzzles
     assert whistles(646)[:2] == [650, 600]
     assert [near(n, 1000) for n in (2340, 2660, 3460)] == [2000, 3000, 3000]
@@ -34,6 +36,9 @@ if __name__ == '__main__':
     pairs = [(n, n + 1) for n in range(1000) if near(n + 1, 10) - near(n, 10) == 10]
     assert all(a % 10 == 4 for a, _ in pairs) and {(4, 5), (64, 65), (374, 375)} <= set(pairs) and len(pairs) == 100
     assert near(39700, 1000) == 40000 == (39 + 1) * 1000
-    assert [n for n in range(10000) if whistles(n) == [4560, 4600, 5000] and n % 10 == 7] == [4557] and near(4567, 10) == 4570
+    clues = (lambda n: near(n, 1000) == 5000, lambda n: near(n, 100) == 4500, lambda n: n % 10 == 7, lambda n: sum(map(int, str(n))) == 20)
+    assert [n for n in range(1000, 10000) if all(c(n) for c in clues)] == [4547]
+    assert all(len([n for n in range(1000, 10000) if all(c(n) for c in clues if c is not out)]) > 1 for out in clues)     # no clue is there for nothing
+    assert [n for n in range(1000, 10000) if all(c(n) for c in clues[1:])] == [4457, 4547]
     assert [n for n in range(300, 401) if near(near(n, 10), 100) != near(n, 100)] == [345, 346, 347, 348, 349]
     assert {near(n, 100) for n in range(345, 350)} == {300} and {near(n, 10) for n in range(345, 350)} == {350} and near(350, 100) == 400

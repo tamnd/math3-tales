@@ -1,11 +1,11 @@
 ---
-title: Buổi tối Zita được nghỉ
+title: Buổi tối cô Zita được nghỉ
 form: 2
 quote: "Tôi nằm dưới cốc cả tiếng đồng hồ rồi mà chẳng ai hỏi tôi có khỏe không."
 by: "Số 617"
 ---
 
-Thư đã đưa xong, Zita đang ngủ sau cánh cửa 400. Ngủ say mà cô dê vẫn nằm đúng ở một số tròn. Vậy tối nay một cô dê giấy làm thay. Cô dê này không ăn cà rốt, và còi bảo sao thì làm vậy.
+Thư đã đưa xong, cô Zita đang ngủ sau cánh cửa 400. Ngủ say mà cô dê vẫn nằm đúng ở một số tròn. Thế nên tối nay một chiếc cúc và một cô dê giấy làm thay. Cả hai đều không ăn cà rốt, và còi bảo sao thì làm vậy.
 
 Em cần những thứ này:
 
@@ -17,14 +17,14 @@ Em cần những thứ này:
 
 ### Một, hai hay ba hồi còi?
 
-Một hồi còi là tới cửa sổ gần nhất, hai hồi còi là tới cửa phòng gần nhất. Tối nay có thêm hồi thứ ba. Ba hồi còi là tới hòn đá trắng gần nhất, cứ một nghìn bậc lại có một hòn. Muốn vậy, ta đã nối cho cầu thang dài ra thật nhiều. Cầu thang trên giấy thì dài bao nhiêu cũng được.
+Một hồi còi là tới cửa sổ gần nhất, ô cửa sổ trên cánh cửa cũng được tính. Hai hồi còi là tới cửa phòng gần nhất. Tối nay có thêm hồi thứ ba. Ba hồi còi là tới hòn đá trắng gần nhất, cứ một nghìn bậc lại có một hòn nằm ngay trước cửa. Vì thế ta phải nối cầu thang dài thêm thật nhiều. Cầu thang trên giấy thì dài bao nhiêu cũng được.
 
 Em chọn một bậc, chọn số hồi còi, rồi đoán xem cô dê đi đâu. Khi cô tới nơi, em hãy tự hỏi: cô còn có thể đi từ những bậc nào tới đây?
 
 ::: {.play #goat-whistle}
-![Lần nào cô dê cũng đứng ở bậc 3449. Nghe một, hai rồi ba hồi còi thì cô đi đâu?](figs/01-vi.svg)
+![Lần nào cô dê cũng đứng ở bậc 3449. Vạch dài là chỗ chính giữa. Nghe một, hai rồi ba hồi còi thì cô đi đâu?](figs/01-vi.svg)
 
-**Chơi trên bàn.** Mỗi kiểu còi em kẻ một đoạn tia số ngắn. Ghi hai số tròn ở hai đầu và kẻ một vạch ở chính giữa. Đặt chiếc cúc vào chỗ bậc thang của cô dê, rồi đẩy cúc tới đầu gần hơn.
+**Chơi trên bàn.** Mỗi kiểu còi em kẻ một đoạn tia số ngắn. Ghi hai số tròn ở hai đầu và kẻ một vạch ở chính giữa. Chiếc cúc đóng vai cô dê. Em đặt cúc vào đúng chỗ bậc thang đã chọn, rồi đẩy tới đầu gần hơn.
 
 | Cô dê đứng ở bậc | Một hồi còi | Hai hồi còi | Ba hồi còi |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Em chọn một bậc, chọn số hồi còi, rồi đoán xem cô dê đi đâ
 | 2950 | ? | ? | ? |
 | 9996 | ? | ? | ? |
 
-Có một bậc mà còi kiểu nào cũng dẫn tới cùng một số. Đó là bậc nào?
+Trong bảng có một bậc mà còi kiểu nào cũng dẫn tới cùng một số. Đó là bậc nào?
 :::
 
 ### Con số dưới cốc, trò chơi cho hai người
@@ -43,21 +43,23 @@ Có một bậc mà còi kiểu nào cũng dẫn tới cùng một số. Đó l�
 - Một người giấu số, người kia đi tìm. Sau mỗi ván thì đổi vai.
 - Người giấu viết một số từ 150 đến 949 ra giấy rồi úp cốc lên. Sau đó người ấy làm tròn số đến hàng trăm và nói to, ví dụ: "Khoảng 600!"
 - Trước hết, người tìm nói số bé nhất và số lớn nhất có thể nằm dưới cốc. Đúng cả hai số thì lấy một chiếc cúc. Nếu chưa đúng, hai người cùng tìm lại cho ra.
-- Bây giờ người tìm hỏi sáu câu, người giấu đáp có hoặc không, ví dụ: "Số ấy có bé hơn 600 không?" Hỏi xong thì nói một số. Trúng thì lấy thêm một chiếc cúc.
-- Nhấc cốc lên. Người giấu làm tròn sai ư? Vậy người tìm lấy cả hai chiếc cúc của ván này.
+- Bây giờ người tìm hỏi sáu câu, người giấu đáp có hoặc không, ví dụ: "Số ấy có chữ số 4 không?" Hỏi xong thì người tìm nói một số. Trúng thì lấy thêm một chiếc cúc.
+- Nhấc cốc lên. Nếu người giấu làm tròn sai thì người tìm lấy cả hai chiếc cúc của ván này.
 - Chơi sáu ván. Ai nhiều cúc hơn thì thắng, còn nếu bằng nhau thì không ai thua.
+
+Một ván diễn ra thế này: Alice giấu số 281 và nói: "Khoảng 300!" Oliver nói 250 và 349. Đúng cả hai, cậu lấy một chiếc cúc. Cậu hỏi đủ sáu câu rồi nói: "279!" Gần lắm rồi, nhưng chưa trúng nên không có cúc. Bây giờ đến lượt cậu giấu số.
 
 Câu hỏi đầu tiên nào là hay, câu nào thì phí?
 
 ### Cô dê trượt trên thước
 
-![Cô dê đứng ở số 17. Cô sẽ trượt tới số tròn chục nào?](figs/03-vi.svg)
+![Cô dê đứng ở số 18. Cô sẽ trượt tới số tròn chục nào?](figs/03-vi.svg)
 
-1. Cắt một băng giấy bìa dài 32 cm, rộng 5 cm. Bắt đầu cách đầu bên trái 1 cm, cứ mỗi xăng-ti-mét kẻ một vạch, từ 0 đến 30. Ghi các số 0, 10, 20 và 30 dưới vạch của chúng.
-2. Kẻ một vạch đỏ ở 5, ở 15 và ở 25.
-3. Vẽ một cô dê nhỏ lên giấy bìa rồi cắt ra. Dán một chiếc đai giấy vào chân dê, quấn đai quanh băng giấy sao cho dê trượt được. Móng trước của dê cho biết đang ở số nào.
+1. Nhờ người lớn cắt một băng giấy bìa dài 22 cm, rộng 5 cm. Bắt đầu cách đầu bên trái 1 cm, cứ mỗi xăng-ti-mét kẻ một vạch, từ 0 đến 20. Ghi các số 0, 10 và 20 dưới vạch của chúng.
+2. Kẻ một vạch đỏ ở 5 và ở 15.
+3. Vẽ một cô dê dài bằng ngón tay lên giấy bìa. Người lớn cắt cô dê ra, rồi cắt thêm một chiếc đai dài 12 cm, hẹp bằng cây bút chì. Quấn đai hơi lỏng quanh băng giấy và dán hai đầu đai lại với nhau. Sau đó dán hai móng sau của dê vào đai. Móng trước để tự do và chỉ vào con số.
 4. Một người đặt dê vào một vạch rồi thổi còi. Người kia đẩy dê trượt tới số tròn chục gần nhất. Đứng đúng vạch đỏ thì dê đi lên.
-5. Bây giờ viết thêm một chữ số 0 nho nhỏ vào sau 10, sau 20 và sau 30, để chúng thành 100, 200 và 300. Từ vạch này sang vạch kia nay là mười bậc. Đặt dê vào 170, rồi vào 240. Dê trượt tới số tròn trăm nào?
+5. Bây giờ viết thêm một chữ số 0 nho nhỏ vào sau 10 và sau 20, để chúng thành 100 và 200. Từ vạch này sang vạch kia nay là mười bậc. Đặt dê vào 180, rồi vào 140. Dê trượt tới số tròn trăm nào?
 
 Với các số lớn này, em có phải kẻ vạch đỏ mới không?
 
@@ -79,11 +81,11 @@ Với các số lớn này, em có phải kẻ vạch đỏ mới không?
 
 **5. Hai cô dê láng giềng.** Hai cô dê đứng ở hai bậc liền nhau. Có người thổi một hồi còi, và cô nào cũng đi tới cửa sổ gần mình nhất. Bây giờ hai cô nằm cách nhau mười bậc. Lúc đầu hai cô có thể đứng ở những bậc nào? Em hãy tìm ba cặp.
 
-![Lúc này hai cô đứng cách nhau một bậc. Nghe còi xong thì sao?](figs/07-vi.svg)
+![Lúc này hai cô đứng ở hai bậc liền nhau. Nghe còi xong thì sao?](figs/07-vi.svg)
 
 **6. Lắm số chín quá.** Em hãy làm tròn 39 700 đến hàng nghìn. Những chữ số nào thay đổi, và vì sao không phải một mà mấy chữ số cùng đổi?
 
-**7. Tôi là số nào?** Làm tròn đến hàng nghìn, tôi là 5000. Làm tròn đến hàng trăm, tôi là 4600. Làm tròn đến hàng chục, tôi là 4560. Chữ số cuối cùng của tôi là 7.
+**7. Bốn lời mách.** Làm tròn đến hàng nghìn, tôi là 5000. Làm tròn đến hàng trăm, tôi là 4500. Chữ số cuối cùng của tôi là 7. Cộng cả bốn chữ số của tôi lại thì được 20. Tôi là số nào?
 
 **8. Hai người thì thầm.** Người thứ nhất làm tròn một số đến hàng chục rồi thì thầm kết quả. Người thứ hai nghe được số nào thì làm tròn số ấy đến hàng trăm. Số ban đầu nằm giữa 300 và 400. Với những số nào thì họ ra một số tròn trăm khác với người làm tròn một lần thôi?
 
@@ -93,13 +95,13 @@ Với các số lớn này, em có phải kẻ vạch đỏ mới không?
 
 **Lỗi hay gặp.** Khi làm tròn, bé có thể nhìn chữ số cuối cùng mà không nhìn chữ số ngay bên phải hàng cần làm tròn. Số 3449 tận cùng là 9, thế mà ba hồi còi vẫn dẫn xuống 3000. Đừng nói "sai rồi". Hãy hỏi: "Chính giữa ở đâu?" và để bé tự kẻ đoạn tia số.
 
-**Cắt và kẻ.** Người lớn cắt băng giấy, bé kẻ vạch và vẽ dê. Đai phải rộng hơn băng giấy một chút, không thì dê bị kẹt. Chơi xong hãy cất cúc đi nếu trong nhà có em nhỏ.
+**Cắt và kẻ.** Ở bước 1 và bước 3, người lớn cắt, còn bé kẻ vạch và vẽ dê. Đai phải quấn hơi lỏng, không thì dê bị kẹt. Chơi xong hãy cất cúc đi nếu trong nhà có em nhỏ.
 
 ## Sổ tay của cả chương
 
 | Hình cần nhớ | Hình ấy nói gì |
 | --- | --- |
-| Zita ở bậc 372 | Một hồi còi dẫn tới 370, hai hồi còi dẫn tới 400. Hãy tới số tròn gần nhất, đứng chính giữa thì đi lên. |
+| Cô Zita ở bậc 372 | Một hồi còi dẫn tới 370, hai hồi còi dẫn tới 400. Hãy tới số tròn gần nhất, đứng chính giữa thì đi lên. |
 | Hai hòn đá trong sương mù | Chữ số ngay bên phải quyết định: từ 0 đến 4 thì xuống, từ 5 đến 9 thì lên. |
 | Một con tàu, bốn chiếc ghim | Một số có nhiều số tròn. Hãy nói rõ làm tròn đến hàng nào. |
 | Chiếc túi quá to | Làm tròn một lần thôi, và bắt đầu từ chính con số ban đầu. |
@@ -110,10 +112,10 @@ Với các số lớn này, em có phải kẻ vạch đỏ mới không?
 
 | Tới ô cửa sổ, cửa phòng,
 | Hay hòn đá trắng? Hỏi xong hãy đi.
-| Hỏi thêm số kế: là gì?
+| Nhìn sang bên phải: số gì?
 | Bốn thì quay xuống, năm thì bước lên.
-| Làm tròn một bận, đừng quên
-| Nhớ cho chữ "khoảng" ngồi bên số tròn.
+| Làm tròn một bận là yên,
+| Rồi cho chữ "khoảng" ngồi bên số tròn.
 :::
 
 ## Cánh cửa tiếp theo
@@ -125,9 +127,9 @@ Sau cánh cửa 200 có mùi bạc hà thơm mát. Trong ấy có một người
 ::: {.answers}
 **Trả lời trò "Một, hai hay ba hồi còi?"** Số 3449 tới 3450, 3400 và 3000. Số 745 tới 750, 700 và 1000. Bậc 2950 đã có sẵn cửa sổ nên cô dê ở yên đó, hai hồi còi thì tới 3000, ba hồi còi cũng tới 3000. Số 9996 thì lần nào cũng tới 10 000, vậy đó là bậc phải tìm.
 
-**Trả lời trò "Con số dưới cốc".** "Khoảng 600" có thể là bất cứ số nào từ 550 đến 649. Câu hỏi hay là câu chia những số còn lại thành hai nửa, ví dụ: "Số ấy có bé hơn 600 không?" Hỏi sáu câu như thế thì phân biệt được 64 số. Ở đây có 100 số, nên em cũng cần một chút may mắn. Câu như "Có phải số 612 không?" thường là phí, vì nghe đáp "không phải" thì em bớt đi được một số thôi.
+**Trả lời trò "Con số dưới cốc".** "Khoảng 600" có thể là bất cứ số nào từ 550 đến 649. Câu hỏi hay là câu chia những số còn lại thành hai nửa, ví dụ: "Số ấy có bé hơn 600 không?" Mỗi câu như thế chỉ để lại một nửa: 64 số còn 32, rồi 16, 8, 4, 2, hỏi hết sáu câu thì còn đúng 1 số. Nhưng ở đây có tới 100 số, nên em cũng cần một chút may mắn. Câu như "Có phải số 612 không?" thường là phí, vì nghe đáp "không phải" thì em bớt đi được một số thôi.
 
-**Trả lời "Cô dê trượt trên thước".** Từ 17 dê trượt tới 20, từ 170 tới 200, từ 240 cũng tới 200. Các vạch đỏ cứ để nguyên. Bây giờ chúng ở 50, 150 và 250, vẫn là chính giữa.
+**Trả lời "Cô dê trượt trên thước".** Từ 18 dê trượt tới 20, từ 180 tới 200, từ 140 tới 100. Các vạch đỏ cứ để nguyên. Bây giờ chúng ở 50 và 150, vẫn là chính giữa.
 
 **Trả lời các câu đố.**
 
@@ -141,9 +143,9 @@ Sau cánh cửa 200 có mùi bạc hà thơm mát. Trong ấy có một người
 
 5. Cô đứng thấp hơn ở một bậc có chữ số cuối là 4, cô kia ở bậc tiếp theo, có chữ số cuối là 5. Ví dụ 4 và 5, 64 và 65, hay 374 và 375.
 
-6. 40 000. Chữ số 7 bảo "đi lên", nên 39 nghìn thêm một nghìn nữa. Thế là 40 nghìn. Chữ số 9 đã đầy, cho nên chữ số 3 đứng trước cũng đổi theo.
+6. 40 000. Chữ số 7 bảo "đi lên", rồi chính chữ số 7 thành 0. 39 nghìn thêm một nghìn nữa là 40 nghìn. Vì thế chữ số 9 cũng thành 0, còn chữ số 3 đứng trước thành 4.
 
-7. 4557. Nếu là 4567 thì làm tròn đến hàng chục phải ra 4570.
+7. 4547. Số 4457 cũng có tổng các chữ số là 20, làm tròn đến hàng trăm cũng ra 4500, nhưng làm tròn đến hàng nghìn thì chỉ được 4000.
 
 8. Với 345, 346, 347, 348 và 349. Lời thì thầm thứ nhất biến chúng thành 350, lời thứ hai thành 400. Làm tròn một lần thì cả năm số đều xuống 300.
 :::
