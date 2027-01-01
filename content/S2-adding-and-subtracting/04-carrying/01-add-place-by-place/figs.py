@@ -40,10 +40,17 @@ def counting(s, red, loose, odd=0):
         s.add(rod(*t.groove('red', red + i + 1), .53 * K))
 
 
+def spread(s, x, y, w, h):
+    """A cloth on the ground: soft edges, a yellow hem, and one corner that is turned over."""
+    s.path(f'M{x} {y} q{w / 4} -7 {w / 2} 0 t{w / 2} 0 q6 {h / 2} 0 {h - 20} l-24 20 q{-w / 4 + 6} 6 {-w / 2 + 12} 0 T{x} {y + h} q-6 {-h / 2} 0 {-h} Z', fill=CREAM, stroke=DARK, width=2.6)
+    s.path(f'M{x + 7} {y + 6} V{y + h - 8} M{x + w - 7} {y + 6} V{y + h - 26} M{x + 13} {y + 6} V{y + h - 8} M{x + w - 13} {y + 6} V{y + h - 24}', stroke='#e0b24e', width=2.4)
+    s.path(f'M{x + w} {y + h - 20} l-24 20 l-3 -21 Z', fill='#e0b24e', stroke=DARK, width=2)
+
+
 def cloth(s, load, y, k=.66):
     """A new load on a cloth on the ground, in front of the table."""
     wide = heap_width(0, *load, k)
-    s.rect(350 - wide / 2 - 26, y - 132 * k - 12, wide + 52, 132 * k + 26, CREAM, DARK, 2.6, r=8)
+    spread(s, 350 - wide / 2 - 30, y - 132 * k - 12, wide + 60, 132 * k + 26)
     s.add(heap(350 - wide / 2, y, 0, *load, k))
 
 
@@ -54,11 +61,11 @@ def fan(x, y, n, k=.5, step=13):
 
 TEXT = {
     'en': dict(start='The counting table: the blue tray is empty, three bundles lie in the red tray and four loose rods in the plain tray. Alice comes with five more rods',
-               odd='Five thin loose rods lie in the grooves of the red tray, beside the three bundles', falls='Magnus holds three bundles in his hand, and five loose rods fall on his shoes',
+               odd='Five thin loose rods lie in the grooves of the red tray, beside the three bundles', falls='Magnus holds three bundles in his hand. Five loose rods fall, and two of them lie on his shoes',
                first='Three bundles lie in the red tray and nine loose rods in the plain tray', load='Three bundles and four rods lie in the trays. Two bundles and five rods lie on a cloth in front of the table',
                second='Five bundles lie in the red tray and nine loose rods in the plain tray', plates='Two plates: one with two bundles of ten straws, one with three loose straws. Four loose straws lie in front'),
     'vi': dict(start='Bàn đếm que: khay xanh để trống, khay đỏ có ba bó, khay gỗ có bốn que lẻ. Alice mang thêm năm que tới',
-               odd='Năm que lẻ mảnh khảnh nằm trong khay đỏ, cạnh ba bó que', falls='Tay Magnus giữ ba bó, còn năm que lẻ rơi xuống giày ông',
+               odd='Năm que lẻ mảnh khảnh nằm trong khay đỏ, cạnh ba bó que', falls='Tay Magnus giữ ba bó. Năm que lẻ rơi xuống, hai que nằm trên giày ông',
                first='Khay đỏ có ba bó, khay gỗ có chín que lẻ', load='Trong khay có ba bó và bốn que lẻ. Trên tấm vải trước bàn có thêm hai bó và năm que',
                second='Khay đỏ có năm bó, khay gỗ có chín que lẻ', plates='Hai cái đĩa: một đĩa có hai bó, mỗi bó mười que, một đĩa có ba que lẻ. Phía trước còn bốn que lẻ'),
 }
@@ -86,7 +93,7 @@ def draw(lang, t, num):
     for i in range(START[0]):
         s.add(bundle(330 + 62 * i, 224, 1.1))
     s.add(f'<path d="M272 176 L478 210" stroke="{kit.PAPER}" stroke-width="32" stroke-linecap="round"/><path d="M272 176 L478 210" stroke="#b8501e" stroke-width="26" stroke-linecap="round"/>', thick_hand(486, 208))
-    falling = [(366, 396, -14), (452, 372, -6), (540, 380, 34), (250, 470, 80), (452, 458, 97)]
+    falling = [(366, 372, -14), (470, 356, 12), (196, 436, 72), (262, 424, 97), (452, 458, 84)]
     assert len(falling) == MORE[1]
     for a, b, turn in falling:
         s.add(rod(a, b, 1.1, turn))
@@ -121,7 +128,7 @@ def draw(lang, t, num):
     for i in range(3):
         s.add(rod(455 + 45 * i, 184, .95))
     for i in range(4):
-        s.add(rod(282 + 60 * i, 262 + 14 * (i % 2), .9, 90))
+        s.add(rod(248 + 44 * i, 318, .7, 8 * (i % 2)))
     s.save('07', lang, t['plates'])
 
 

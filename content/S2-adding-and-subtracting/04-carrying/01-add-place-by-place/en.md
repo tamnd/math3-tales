@@ -9,13 +9,13 @@ Magnus can carry a wardrobe up the stairs. But he cannot pick up a pea. His fing
 
 Today the giant is helping at the counting table.
 
-Willow rods lie on the table. Loose rods lie in the plain tray. Bundles lie in the red tray. A red band goes round each bundle, and there are ten rods in it.
+Willow rods lie on the table. Loose rods lie in the tray of plain wood. Bundles lie in the red tray. Each bundle has a red band and ten rods. The blue tray is for the hundreds. Today it is empty and has a rest.
 
 Alice comes running. She has found more rods in the grass.
 
 ![Which tray would you give Alice's rods to?](figs/01-en.svg)
 
-Alice looks for a free place. There is so much room in the red tray! She puts one rod in each groove, and they look very neat.
+Alice looks at the red tray. Willow rods lie there too, she thinks, and two whole rows are still free! She puts one rod in each groove, and they look very neat.
 
 ![Look into the red tray. What is odd?](figs/02-en.svg)
 
@@ -29,7 +29,7 @@ Now Magnus reaches into the red tray. Tens are heavy, so tens are his work. He p
 
 ![What stays in his arm? What falls down?](figs/03-en.svg)
 
-Clatter, clatter! The bundles stay. The loose rods slip through his fingers and land on his shoes.
+Clatter, clatter! The bundles stay. The loose rods slip through his fingers, and two land on his shoes.
 
 "I carry only bundles," says Magnus to the rods. He says it kindly.
 
@@ -45,11 +45,11 @@ She lays them with the other loose rods. Magnus puts his bundles back.
 
 Oliver puts a finger on each tray and reads slowly. Three tens and nine. Thirty-four and five is thirty-nine.
 
-Then somebody needs five rods for a basket, and they go away again. Thirty-four are left. And here comes a new load, on a cloth.
+Then Greta, who weaves baskets, needs five loose rods and takes them into the house. Thirty-four are left. And here comes a new load, on a cloth.
 
 ![Where do the new bundles go? Where do the new rods go? Show it with your finger.](figs/05-en.svg)
 
-Nobody asks now where there is room. Magnus takes what has a band. Alice takes what has none.
+Nobody asks now where there is room. Magnus lifts the bundles, and Alice takes the rest.
 
 *Rods to rods, bundles to bundles.*
 
@@ -95,12 +95,12 @@ With signs we write $34+25=59$. If no tray gets more than nine things, you can r
 3. Magnus's pocket has a hole. Ten loose rods fall through it, and a bundle does not. Is a bundle more than ten loose rods?
 
 ::: {.answers}
-**Answers.** 1. There are 27. The bundles stay two, and one rod and six rods are seven rods. 2. In the red tray. There each rod counts as ten, and 42 became 72. With the loose rods it is 45. 3. No. It is just as many. It is only thicker, because the band holds the ten together.
+**Answers.** 1. There are 27. The bundles stay two, and one rod and six rods are seven rods. 2. In the red tray. There each rod counts as ten, and 42 became 72. With the loose rods it is 45. 3. No. It is just as many. The ten rods in a bundle stay side by side, and so all ten are too thick for the hole.
 :::
 
 ## For the grown-up
 
-**The idea.** We add ones to ones and tens to tens, because only things of the same size can be counted together. Three tens and two tens are five tens, as three apples and two apples are five apples. All adding on paper rests on this, and later adding with metres and with money too.
+**The idea.** We add ones to ones and tens to tens. Then we count things of one size, and the number of things tells us the sum. Three tens and two tens are five tens, as three apples and two apples are five apples. Adding on paper uses this, and later adding with metres and with money too.
 
 **If it goes wrong.** Your child may add 34 + 5 and say 84, because the 5 was put with the 3. Do not talk about the digits. Lay the number with straws and ask: "Is this one straw, or is it a bundle?" Then ask whether the answer can be so much more, when only five came.
 
@@ -108,6 +108,6 @@ With signs we write $34+25=59$. If no tray gets more than nine things, you can r
 
 ## History notes
 
-**Pennies to pennies.** More than 800 years ago, the king of England had a table for counting money. It was ten feet long and five feet wide, and it had a small edge all round, so that nothing rolled off. On it lay a black cloth with stripes. The space at the right was for the pennies. In the next space lay the shillings, and in the one after that the pounds. A man sat in the middle of the long side, where all could see his hands, and laid down heaps. Pennies to pennies, and pounds to pounds. The table looked like a chess board, so people called it the exchequer. In Britain the minister for money still has that word in his title.
+**Pennies to pennies.** More than 800 years ago, the king of England had a table for counting money. It was ten feet long and five feet wide, and it had a small edge all round, so that nothing rolled off. On it lay a black cloth with stripes. The space at the right was for the pennies. In the next space lay the shillings, and in the one after that the pounds. A man sat in the middle of the long side, where all could see his hands, and laid down heaps. Pennies to pennies, and pounds to pounds. The table looked like a chess board, so people called it the exchequer. In Britain the title of the minister for money still has that word in it.
 
 *Source: The Dialogue Concerning the Exchequer, about 1180, in English at the Avalon Project, Yale Law School, opened on 1 January 2027.*
