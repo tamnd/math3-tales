@@ -79,9 +79,11 @@ if __name__ == '__main__':
         'mười tám triệu không trăm hai mươi nghìn ba trăm năm mươi', 'bảy mươi nghìn không trăm mười lăm', 'tám trăm linh sáu nghìn',
         'hai triệu không nghìn không trăm chín mươi',
         'bốn mươi lăm triệu sáu trăm nghìn bảy trăm', 'mười triệu', 'ba trăm triệu không trăm bốn mươi nghìn không trăm linh năm']
-    assert [by_four(n) for n in ROUNDS] == ['1802 wan 0350', '7 wan 0015', '80 wan 6000', '200 wan 0090', '4560 wan 0700', '1000 wan 0000', '3 yi 0004 wan 0005']
+    assert [by_four(n) for n in ROUNDS] == [
+        '1802 wan 0350', '7 wan 0015', '80 wan 6000', '200 wan 0090', '4560 wan 0700', '1000 wan 0000', '3 yi 0004 wan 0005']
     assert by_four(ROUNDS[6], 'vi') == '3 ức 0004 vạn 0005'
-    assert english(int(STRIP)) == 'twelve million, thirty thousand, four hundred and fifty-six' and vietnamese(int(STRIP)).endswith('triệu không trăm ba mươi nghìn bốn trăm năm mươi sáu')
+    assert english(int(STRIP)) == 'twelve million, thirty thousand, four hundred and fifty-six'
+    assert vietnamese(int(STRIP)).endswith('triệu không trăm ba mươi nghìn bốn trăm năm mươi sáu')
     # the numbers of the tales, read by the same two functions
     assert english(5000207) == 'five million, two hundred and seven' and vietnamese(5000207) == 'năm triệu không nghìn hai trăm linh bảy'
     assert english(2405016) == 'two million, four hundred and five thousand and sixteen' and vietnamese(64012) == 'sáu mươi tư nghìn không trăm mười hai'
