@@ -5,7 +5,7 @@ quote: "I was asked for my own opinion and gave the average of the neighbours. T
 by: "A house in the middle of the village"
 ---
 
-A drop of pea soup has a whole notebook to fall on, and it falls on the one number that nobody has copied. This time it was the notebook of the pond. In the ice above the hut stand 25 poles in five columns and five rows, and at each pole the snow warden had read her thermometer. She writes down how many tenths of a degree the ice is warmer than minus ten. A number below 0 means colder than that.
+A drop of pea soup has a whole notebook to fall on, and it falls on the one number that nobody has copied. This time it was the notebook of the pond. In the ice above the hut stand 25 poles in five columns and five rows, and at each pole the snow warden had read her thermometer. She writes down how many tenths of a degree the ice is warmer than minus three. A number below 0 means colder than that.
 
 The drop sat in the middle, on column 3 and row 2. Oliver, who had held the spoon, was already looking for his boots, for the way to the pond and back takes an hour.
 
@@ -29,7 +29,7 @@ Then just as much heat must come to each inner pole as goes away from it. Otherw
 | north | 0 | −5 | goes out |
 | together | 20 | 0 | nothing remains |
 
-If $m$ is the number in the middle, the four differences together are $12+8+0+0-4m$, and this must be 0. So $m$ is a quarter of the sum. On ice at rest each inner pole has the mean of its four neighbours, whatever the numbers are. For a drop at another place Alice would have calculated in the same way.
+If $m$ is the number in the middle, the four differences together are $12+8+0+0-4m$, and this must be 0. So $m$ is a quarter of the sum. On ice at rest each inner pole has the mean of its four neighbours, whatever the numbers are. For a drop on another inner pole Alice would have calculated in the same way.
 
 ![Figure 2. The pole with the 5. In comes 7 and 3, out goes 5 and 5.](figs/02-en.svg)
 
@@ -47,11 +47,11 @@ Perhaps the poles only stand too far apart? Let us put the neighbours at the dis
 | 1/2 | 5 | 13.25 |
 | 1/10 | 5 | 13.01 |
 
-The mistake becomes small, but so does the distance. If one divides by $s^2$, one gets 1 in each row. Something about this ground does not go away.
+In the last column the mean is too large by 1, by 0.25 and by 0.01. This mistake becomes small, but so does the distance. Divide the mistake by $s^2$, which is 1, 0.25 and 0.01, and the result is 1 each time. So each place of this ground has a number of its own, whatever the distance is.
 
 ## Two bends
 
-If one draws the numbers as heights, one can see it. On the line from west to east stand 0, 5 and 12. Halfway between 0 and 12 is 6, so the middle hangs 1 below the straight string between its neighbours: here the ground bends upwards like a bowl. On the line from south to north stand 8, 5 and 0. Halfway is 4, and the middle rises 1 above the string. Here it bends downwards like a hat. One up, one down, and the mean of all four is right.
+If one draws the numbers as heights, one can see where it comes from. On the line from west to east stand 0, 5 and 12. Halfway between 0 and 12 is 6, so the middle hangs 1 below the straight string between its neighbours: here the ground bends upwards like a bowl. On the line from south to north stand 8, 5 and 0. Halfway is 4, and the middle rises 1 above the string. Here it bends downwards like a hat. The mean of 6 and 4 is 5 again.
 
 ![Figure 3. Two sections through the place with the 5. The string between the neighbours lies 1 above it on the left and 1 below it on the right.](figs/03-en.svg)
 
@@ -65,7 +65,7 @@ $$\frac{\text{sum of the four}-4\cdot\text{middle}}{s^2}\ \longrightarrow\ f_{xx
 
 The sum of the two bends is called the **Laplacian** of $f$ and is written $\Delta f$. The sign is the Greek letter delta. Here it does not mean a difference, as it does in other places. For small $s$ the mean of the four is larger than the middle by about $\frac{s^2}4\,\Delta f$. Oliver's bowl has $\Delta f=2+2=4$, which makes $s^2$, just as we found. For the numbers of the pond we get $2-2=0$.
 
-A function of the class $C^2$ whose Laplacian is 0 everywhere on a region is called **harmonic** there. Such functions describe what is at rest.
+A function of the class $C^2$ whose Laplacian is 0 everywhere on a region is called **harmonic** there. The temperature in ice at rest is such a function.
 
 ## Cancelling is not being flat
 
@@ -81,9 +81,9 @@ One could think that a ground without bend must be a flat board. But only the su
 | $e^x\cos y$ | $e^x\cos y$ | $-e^x\cos y$ | 0 |
 | $x^3+y^3$ | $6x$ | $6y$ | $6x+6y$ |
 
-The fourth one is what Alice had in the drawers of 6.5. At $(0,0)$ it has the value 1. But its four neighbours at the distance 1 have the mean 1.0417. Does the ice rule fail here? The Laplacian speaks of smaller and smaller steps, and with a step of finite length the bends may change on the way. At the distance 0.1 the mean is 1.0000042. By the Taylor polynomial of 6.5 the terms of order one and three cancel, because one neighbour is on each side. If $\Delta f=0$, the first ones that can remain have order four, and so the mistake shrinks like $s^4$. For $x^2-y^2$ there are no terms of order four, and the mean is exact at each distance.
+The fourth one is what Alice had in the drawers of 6.5. At $(0,0)$ it has the value 1. But its four neighbours at the distance 1 have the mean 1.0417. Does the ice rule fail here? The Laplacian speaks of smaller and smaller steps, and with a step of finite length the bends may change on the way. At the distance 0.1 the mean is 1.0000042. By the Taylor polynomial of 6.5 the terms of order one and three cancel, because one neighbour is on each side. The mixed terms are 0, because each neighbour differs from the place in one direction only. If $\Delta f=0$, the first ones that can remain have order four, and so the mistake shrinks like $s^4$. For $x^2-y^2$ there are no terms of order four, and the mean is exact at each distance.
 
-In space there are three bends and six neighbours. The best known example is $\frac1r$, where $r$ is the distance from a point. At $(1,0,0)$ its bends are 2, $-1$ and $-1$. Outside a heavy ball this function describes the force of gravity, and round a small electric charge the electric force.
+In space there are three bends and six neighbours. The best known example is $\frac1r$, where $r$ is the distance from a point. At $(1,0,0)$ its bends are 2, $-1$ and $-1$. Outside a heavy ball the potential of gravity is a fixed number times $\frac1r$, and so is the electric potential round a small charge. The force itself is the slope of the potential and goes like $\frac1{r^2}$.
 
 ## The best place for a bowl of soup
 
@@ -93,11 +93,13 @@ Suppose that an inner pole had the largest number of all. None of its neighbours
 
 ![Figure 6. The warmer, the more orange. The largest number 25 and the smallest number −15 both stand on the edge.](figs/06-en.svg)
 
-Between the poles this needs one thought more. At the highest place of a ground no bend can be upwards, so the sum of the bends is not above 0. Now add the heights of a very shallow bowl to the harmonic ground. Then the sum is above 0 everywhere, and so the highest place of this new ground is on the edge. This remains true however shallow the bowl is, and the shallower it is, the less the new ground differs from the old one. Hence inside no number of the harmonic ground is above the largest one on the edge. This is called the **maximum principle**.
+Between the poles this needs one thought more. At the highest place of a ground no bend can be upwards, so the sum of the bends is not above 0. Now add a very shallow bowl to the harmonic ground, for example $0.001\,(x^2+y^2)$. Its bends are 0.002 each, so the sum is now 0.004 everywhere. This is above 0, and so the highest place of the new ground is on the edge. The same holds with 0.0001 or a still smaller number, and then the new ground hardly differs from the old one. Hence inside no number of the harmonic ground is above the largest one on the edge. This is called the **maximum principle**.
 
-It has a useful consequence. Suppose two ponds have the same numbers on the edge, and both are at rest. Take the difference at each pole. It is also a mean of its neighbours, and on the edge it is 0. So its largest and its smallest number are 0, and the ponds are the same inside. Whoever knows the 16 poles on the edge can therefore find the nine others without a step on the ice. The same is done for the heat in a wall or the electric voltage between two wires.
+It has a useful consequence. Suppose two ponds have the same numbers on the edge, and both are at rest. Take the difference at each pole. It is also a mean of its neighbours, and on the edge it is 0. So its largest and its smallest number are 0, and the ponds are the same inside. So the edge fixes the nine inner numbers. The four corner poles are not even needed, for no inner pole has one of them as a neighbour.
 
-The warmest pole is in the south-east corner, by the spring. When Oliver arrived with his bowl, Euclid had been lying there for some time. The cat had not calculated anything.
+But how does one find nine numbers, if each of them asks for its neighbours? One writes any numbers inside and replaces each by the mean of its four neighbours, again and again. The numbers come closer and closer to the right ones. In the workshop of this chapter you can try it. In the same way one calculates the heat in a wall or the electric potential between two wires.
+
+The warmest pole is in the south-east corner, by the spring. When Oliver arrived with his bowl, Euclid had been lying there for some time and was looking at the soup.
 
 ## The road so far
 
@@ -116,12 +118,12 @@ On the page with the drop there is now a 5 in Alice's handwriting, and under it 
 | The ground goes up to east and west,
 | To north and south goes down.
 | So once the ice has come to rest
-| No place inside wears a crown.
+| The inside has no crown.
 |
-| The warmest place, the coldest place
-| Are at the edge, not in.
-| The cat lies there with peaceful face
-| And warm up to the chin.
+| The warmest and the coldest pole
+| Stand on the edge, not in.
+| And there, beside an empty bowl,
+| The cat sleeps, paws to chin.
 :::
 
 The warden took the notebook back and turned to another page, the big map of the hut. On that mountain the bends need not cancel, and there are tops and hollows and passes. "Suppose you stand in the fog," she said, "and your signpost says 0 to the east and 0 to the north. How do you find out from the other four numbers on which of the three you stand?"
@@ -150,10 +152,10 @@ How to read the signs: $\Delta$ is the sum of the bends in the directions of all
 |---|---|---|
 | Ice at rest | 5 between 12, 0, 0 and 8 | Find a lost number from its neighbours |
 | Laplacian | How far the string lies above the place, east and north together | See whether heat comes or goes |
-| Harmonic | One bend up, one down | Describe what is at rest |
+| Harmonic | One bend up, one down | Describe heat at rest, or the potential round a charge |
 | Shorter steps | 1.0417, then 1.0000042 | Calculate on a net of poles |
 | Maximum principle | The cat at the spring | Look for the warmest place on the edge only |
-| The edge decides | 16 poles know the other nine | Know the inside without going there |
+| The edge decides | 12 poles on the edge fix the nine inside | Know the inside without going there |
 
 ## Think about it
 

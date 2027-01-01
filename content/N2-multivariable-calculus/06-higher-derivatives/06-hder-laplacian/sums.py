@@ -58,6 +58,10 @@ if __name__ == '__main__':
     assert len(GRID) == 25 and len(INSIDE) == 9 and len(EDGE) == 16
     assert max(GRID, key=GRID.get) == (5, 0) and GRID[5, 0] == 25 and min(GRID, key=GRID.get) == (1, 4) and GRID[1, 4] == -15
     assert all(abs(settle(GRID)[p] - GRID[p]) < 1e-9 for p in GRID)
+    # the four corner poles are neighbours of no inner pole, and the tenths above -3 stay below 0 degrees
+    asked = {(x + a, y + b) for x, y in INSIDE for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1))} - set(INSIDE)
+    assert len(asked) == 12 and set(EDGE) - asked == {(1, 0), (5, 0), (1, 4), (5, 4)}
+    assert -3 + max(GRID.values()) / 10 == -.5 and -3 + min(GRID.values()) / 10 == -4.5
     # e^x cos y at (0, 0)
     assert abs(mean(wave, 0, 0, 1.0) - 1.041691) < 1e-6 and abs(mean(wave, 0, 0, .1) - 1.0000041667) < 1e-9
     assert abs(mean(wave, 0, 0, .5) - 1.002604) < 1e-6
