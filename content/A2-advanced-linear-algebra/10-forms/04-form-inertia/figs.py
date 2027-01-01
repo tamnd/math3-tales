@@ -20,7 +20,7 @@ TEXT = {
     'vi': dict(
         day='ngày', night='đêm', plus='cộng', minus='trừ', cone='bên trong là trừ', plane='z = 0', kinds=['cái bát', 'yên ngựa', 'ngọn đồi', 'lòng máng', 'mái nhà', 'phẳng'],
         a='a = {}', count='ký số {}',
-        road=[('Hai dòng phấn', 'một cái nền'), ('Độ lớn', 'chẳng của riêng ai'), ('Hai dấu cộng?', 'một mũi tên nói không'),
+        road=[('Hai dòng phấn', 'một cái nền'), ('Độ lớn', 'đổi được tùy ý'), ('Hai dấu cộng?', 'một mũi tên bác bỏ'),
               ('Đếm chiều', 'không đủ chỗ'), ('Ký số', 'cộng, trừ, số 0'), ('Ba cách đếm', 'bình phương, trị riêng, góc')],
         titles=['Mặt phẳng bị hai đường thẳng chia thành phần cao và phần thấp, cùng bốn cây thước',
                 'Nón đôi quanh trục z và mặt phẳng z = 0 đi qua đỉnh',
@@ -36,16 +36,19 @@ def mix(a, b, t):
     return '#' + ''.join(f'{round(u + (v - u) * t):02x}' for u, v in zip(p, q, strict=True))
 
 
-def surface(s, f, ox, oy, unit, rise, reach=1.0, n=10, high=2.0):
-    """The floor z = f(x, y) over a square, drawn from the back to the front."""
+def surface(s, f, ox, oy, unit, rise, reach=1.0, n=10, high=2.0, turn=45, tilt=.6):
+    """The floor z = f(x, y) over a square, drawn from the back to the front. The eye goes round by the angle turn."""
+    c0, s0 = cos(turn * pi / 180), sin(turn * pi / 180)
+
     def at(x, y):
-        return ox + (x + y) * unit * .87, oy + (x - y) * unit * .42 - f(x, y) * rise
+        return ox + (x * c0 + y * s0) * unit * 1.23, oy + (x * s0 - y * c0) * unit * tilt - f(x, y) * rise
     d = 2 * reach / n
-    for i, j in sorted(((i, j) for i in range(n) for j in range(n)), key=lambda c: c[0] - c[1]):
+    for i, j in sorted(((i, j) for i in range(n) for j in range(n)), key=lambda c: c[0] * s0 - c[1] * c0):
         x, y = -reach + i * d, -reach + j * d
         t = max(0, min(1, f(x + d / 2, y + d / 2) / high / 2 + .5))
         fill = mix('#3f7fbf', '#f4efe6', 2 * t) if t < .5 else mix('#f4efe6', '#e58a2e', 2 * t - 1)
         s.poly([at(x, y), at(x + d, y), at(x + d, y + d), at(x, y + d)], fill, '#8a8a8a', .5)
+    return at
 
 
 def parts(t, num):
@@ -86,10 +89,10 @@ def cone(t, num):
     s.ring(cx, cy - h, r, e, BLUE, 2, dash='')
     for m in (1, -1):
         s.line(cx - r, cy - m * h, cx + r, cy + m * h, BLUE, 2)
-    s.arrow(cx, cy, cx, cy - 100, INK, 3, head=12)
+    s.arrow(cx, cy, cx, cy - 84, INK, 3, head=12)
     s.arrow(cx, cy, cx + 95, cy - 12, INK, 3, head=12)
     s.arrow(cx, cy, cx - 70, cy + 30, INK, 3, head=12)
-    s.text(cx + 14, cy - 92, '−1', bold=True, at='start')
+    s.text(cx + 11, cy - 62, '−1', bold=True, at='start')
     s.text(cx + 108, cy - 8, '1', bold=True, at='start')
     s.text(cx - 84, cy + 40, '1', bold=True)
     s.text(552, cy - 40, t['plane'], at='start', bold=True)
@@ -103,7 +106,7 @@ def six(lang, t, num):
     f = [lambda x, y: x * x + y * y, lambda x, y: x * x - y * y, lambda x, y: -x * x - y * y, lambda x, y: x * x, lambda x, y: -x * x, lambda x, y: 0]
     for k, ((sig, words), g, name) in enumerate(zip(SHEETS, f, t['kinds'], strict=True)):
         x, y = 125 + 225 * (k % 3), 95 + 215 * (k // 3)
-        surface(s, g, x, y + (20 if sig[0] == 2 else -32 if sig[1] == 2 else -22 if sig == (0, 1, 1) else 0), 55, 26)
+        surface(s, g, x, y + (20 if sig[0] == 2 else -32 if sig[1] == 2 else -22 if sig == (0, 1, 1) else 0), 55, 26, turn=22 if sig == (1, 1, 0) else 45)
         s.text(x, y + 80, f'{name}: {words}', bold=True)
         s.text(x, y + 101, '(' + (', ' if lang == 'en' else '; ').join(map(str, sig)) + ')')
     return s
@@ -126,7 +129,11 @@ def frames(t, num):
 def bend(lang, t, num):
     s = Sheet(700, 230)
     for x, a, name in ((125, .5, '1/2'), (350, 1, '1'), (575, 2, '2')):
-        surface(s, lambda u, v, a=a: u * u + 2 * a * u * v + v * v, x, 98, 60, 13, high=5)
+        # u runs along x = y and v along x = -y, so the floor is (1 + a)u^2 + (1 - a)v^2
+        at = surface(s, lambda u, v, a=a: (1 + a) * u * u + (1 - a) * v * v, x, 112, 60, 20, high=3, turn=22, tilt=.72)
+        line = [at(0, k / 10) for k in range(-10, 11)]
+        for p, q in zip(line, line[1:], strict=False):
+            s.line(*p, *q, INK, 3.5)
         s.text(x, 196, t['a'].format(name), bold=True)
         sig = (2, 0, 0) if a < 1 else (1, 0, 1) if a == 1 else (1, 1, 0)
         s.text(x, 217, '(' + (', ' if lang == 'en' else '; ').join(map(str, sig)) + ')')

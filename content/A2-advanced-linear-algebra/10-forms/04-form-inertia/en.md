@@ -16,7 +16,6 @@ $$\tfrac32(x+y)^2-\tfrac12(x-y)^2.$$
 | Rods | (1, 0) and (-2, 1) | (1/2, 1/2) and (1/2, -1/2) |
 | Readings of the rods | 1 and -3 | 3/2 and -1/2 |
 | Rods with each other | 0 | 0 |
-| Product of the readings | -3 | -3/4 |
 
 Oliver took this as good news. The bender charges two pence for a sheet that is bent up and five for one that is bent down, because he must climb on the table for it. If two people get different numbers, a third may get better ones. Why not two sheets that are both bent up? He sharpened a pencil and began to look for rods.
 
@@ -34,7 +33,7 @@ Suppose he had two rods $\mathbf r_1$ and $\mathbf r_2$ that both read a plus an
 
 $$a^2B(\mathbf r_1,\mathbf r_1)+b^2B(\mathbf r_2,\mathbf r_2).$$
 
-Two squares with two pluses: this is positive for every arrow but zero. But the arrow $(-2,1)$ reads $-3$ on this floor. It read that by day and it reads it at night. So two such rods do not exist, today or in a hundred years, and Alice took the pencil out of his hand.
+Two squares with two pluses: this is positive for every arrow but zero. But the arrow $(-2,1)$ reads $-3$ on this floor. It read that by day and it reads it at night. So two such rods do not exist, and Alice took the pencil out of his hand.
 
 Two minuses are out of the question too, because $(1,0)$ reads $1$. What remains is one plus and one minus.
 
@@ -44,15 +43,15 @@ Two minuses are out of the question too, because $(1,0)$ reads $1$. What remains
 
 In the plane one arrow was enough. In space there is more room for doubts. Take the meter with the reading $x^2+y^2-z^2$, two pluses and one minus. Could a cleverer person get one plus and two minuses?
 
-Two rods with a plus span a plane, and in this plane every arrow but zero reads a plus. Here it is the floor $z=0$. The clever person would have two rods with a minus, and they too span a plane, in which every arrow but zero reads a minus. But two planes through the zero of our space always share a line. An arrow on this line would have to read a plus and a minus at the same time. No dial can do that.
+Two rods with a plus span a plane, and in this plane every arrow but zero reads a plus. Here it is the floor $z=0$. The clever person would have two rods with a minus, and they too span a plane, in which every arrow but zero reads a minus. But two planes through the zero of our space always share a line. An arrow on this line would have to read a plus and a minus at the same time, and this cannot be.
 
 ![Figure 2. Arrows inside the double cone read a minus. The plane z = 0 meets the cone only in 0, and each other plane through 0 meets the plane z = 0 in a line.](figs/02-en.svg)
 
-It is the same with $n$ directions. Say one person has $p$ rods with a plus and another has $p'$. The first $p$ rods span a space of dimension $p$ in which each nonzero arrow reads a plus. The other person's rods with a minus or a $0$ span a space of dimension $n-p'$ in which no arrow does. So the two spaces share only the zero. By the count of dimensions from Chapter 1 this needs room for both:
+It is the same with $n$ directions. Say one person has $p$ rods with a plus and another has $p'$. The first $p$ rods span a space of dimension $p$ in which each nonzero arrow reads a plus. The other person's rods with a minus or a $0$ span a space of dimension $n-p'$ in which no arrow reads a plus. So the two spaces share only the zero. By the count of dimensions from Chapter 1 this needs room for both:
 
 $$p+(n-p')\le n,\qquad\text{so}\qquad p\le p'.$$
 
-Now they change roles, and $p'\le p$. The numbers of pluses are equal! For the minuses one argues in the same way, and whatever is left over are the zeros.
+In our space with $n=3$, $p=2$ and $p'=1$ the left side would be $2+2=4$, and there is room only for $3$. Now they change roles, and $p'\le p$. The numbers of pluses are equal! For the minuses one argues in the same way, and whatever is left over are the zeros.
 
 This is the **law of inertia**, and its author chose the word because the signs stay as they are, like a cart that nobody pushes. The three numbers $(n_+,n_-,n_0)$ of pluses, minuses and zeros are called the **signature** of the form. Our floor has the signature $(1,1,0)$.
 
@@ -82,7 +81,7 @@ The count belongs to real numbers. With complex numbers $i\mathbf r$ reads minus
 
 Must one always clear the cross terms to know the signs? No, there are two shortcuts.
 
-The first uses eigenvalues. For rods of length $1$ at right angles the mover and the meter change by one rule, so we may read the plate as a mover for a moment. By the spectral theorem it has such rods made of eigenvectors, and they read the eigenvalues. For $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ these are $3$ and $-1$. One plus, one minus. The night layer had used exactly these directions.
+The first uses eigenvalues. For rods of length $1$ at right angles the mover and the meter change by one rule, so we may read the plate as a mover for a moment. Volume 1 showed that a symmetric plate has such rods which are eigenvectors (the spectral theorem). With them the plate has only the eigenvalues on its diagonal, and these are the readings. For $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ these are $3$ and $-1$. One plus, one minus. The night layer had used exactly these directions.
 
 The second uses the corners of the plate. Write down $1$, then the determinant of the first corner, then that of the first two rows and columns, and so on. If no $0$ comes, each change of sign in this list is one minus.
 
@@ -94,17 +93,21 @@ The second uses the corners of the plate. Write down $1$, then the determinant o
 | $\begin{pmatrix}2&1&0\\1&2&1\\0&1&2\end{pmatrix}$ | $2,\frac32,\frac43$ | $2$ and $2\pm\sqrt2$ | $1,2,3,4$: no change |
 | the plate with three rows from the second tale | $1,-3,\frac13$ | one minus, two pluses | $1,1,0,-1$: no answer |
 
-Why do the corners work? Clearing from above does not change the corner determinants, so each square has as its number one corner divided by the corner before. For the second plate these are $\frac21$, $\frac32$ and $\frac43$. Where a corner is $0$, one would have to divide by it, and one must count in another way.
+Why do the corners work? To clear from above is to subtract a multiple of an upper row from a lower row, and then the same with the columns. Inside a corner this is a step that keeps its determinant, because the upper row lies in the corner too. At the end only the numbers $d_1,d_2,d_3$ of the squares stand on the diagonal, and the corners are $d_1$, $d_1d_2$ and $d_1d_2d_3$. So each $d$ is one corner divided by the corner before. For the second plate these are $\frac21$, $\frac32$ and $\frac43$. Where a corner is $0$, one would have to divide by it, and one must count in another way.
 
 ## A plus becomes a minus
 
 Can one bend the plate itself? Take $x^2+2axy+y^2$ and turn $a$ up slowly from $0$. Its determinant is $1-a^2$. At first there are two pluses. At $a=1$ we have $(x+y)^2$, one plus and one zero. Beyond that there is a plus and a minus.
 
-![Figure 5. The floor for a = 1/2, a = 1 and a = 2. A plus can only become a minus by going through 0.](figs/05-en.svg)
+![Figure 5. The floor for a = 1/2, a = 1 and a = 2. The dark line rises at both ends, then it lies flat, and then it falls.](figs/05-en.svg)
 
-A sign cannot jump. If the plate changes gently and its determinant never gets $0$, then no eigenvalue goes through $0$, and the signature stays.
+An eigenvalue that goes from plus to minus must go through $0$. If the plate changes gently and its determinant never gets $0$, then no eigenvalue goes through $0$, and the signature stays.
 
-Even Number Eight has to obey, the old machine at the bottom of the Works that nobody has seen from outside. It has eight dials, and with each beat it turns eight numbers $\mathbf v$ into eight numbers $T\mathbf v$. The professor put $\mathbf v$ under the left foot of a dot product and $T\mathbf v$ under the right. What the dial shows is $v_2(v_1+v_3)-v_8^2$, and this has the signature $(1,2,5)$. Dials 5 and 6 do a quarter turn, and a quarter turn reads $0$ against its own arrow.
+Even Number Eight has to obey, the old machine at the bottom of the Works that nobody has seen from outside. It has eight dials, and one beat turns the numbers $\mathbf v=(v_1,\dots,v_8)$ on them into
+
+$$T\mathbf v=(v_2,\ v_3,\ 0,\ 0,\ -v_6,\ v_5,\ -v_8,\ v_7-v_8).$$
+
+The professor took the dot product of $\mathbf v$ and $T\mathbf v$. What dials 5 and 6 give is $-v_5v_6+v_6v_5=0$, and in the same way $v_7v_8$ goes away. There remains $v_2(v_1+v_3)-v_8^2$. A product of two free numbers has one plus and one minus, $-v_8^2$ is one more minus, and the other five are zeros. The signature is $(1,2,5)$.
 
 There is one meter which everybody lives in. Physicists put together a time $t$ and three distances, and they read $t^2-x^2-y^2-z^2$ if light travels one unit of distance in one unit of time. A passenger in a fast train uses other rods than the people on the platform and gets other times and distances. But the reading is the same for both, and so is the signature: one plus for the time and three minuses for the space.
 
@@ -114,7 +117,7 @@ There is one meter which everybody lives in. Physicists put together a time $t$ 
 
 Oliver paid seven pence, two for the plus and five for the minus. The floor layer wrote "Agreed. One plus, one minus. Lid on the glue, please" under the chalk.
 
-In the morning the lid was on. Beside it lay a marble and a drawing of a floor that was not made of squares: $x^4-2x^2+y^2$. "Can stay in three places," said the note. "But will it?" Has a floor like this any pluses and minuses to count?
+In the morning the lid was on. Beside it lay a marble and a drawing of a floor that was not a quadratic form: $x^4-2x^2+y^2$. "Can stay in three places," said the note. "But will it?" Has a floor like this any pluses and minuses to count?
 
 ## The mathematical secret
 
@@ -150,6 +153,6 @@ $n_+$ is also the largest dimension of a subspace on which the form is positive 
 
 ## History notes
 
-**An actuary with a law.** James Joseph Sylvester worked for a life assurance company in London and gave private lessons in mathematics, one of them to Florence Nightingale. Then he studied law, and at the law courts he met Arthur Cayley, who was there for the same reason. They talked about mathematics while they walked around the courts, and out of such talks came a good part of the theory of matrices. In 1852 Sylvester published the theorem on the pluses and minuses and called it the law of inertia. He was fond of inventing words, and also of poetry: later he wrote a book on *The Laws of Verse* and signed himself as its author. The word "signature" for the count came in 1895, from Georg Frobenius.
+**An actuary with a law.** James Joseph Sylvester worked for a life assurance company in London and gave private lessons in mathematics, one of them to Florence Nightingale. In the same years he studied law, and at the law courts he met Arthur Cayley, who was a lawyer too. They talked about mathematics while they walked around the courts, and out of such talks came a good part of the theory of matrices. In 1852 Sylvester published the theorem on the pluses and minuses and called it the law of inertia. He was fond of inventing words, and also of poetry: later he wrote a book on *The Laws of Verse* and signed himself as its author. The word "signature" for the count came in 1895, from Georg Frobenius.
 
 *Source: J. J. O'Connor and E. F. Robertson, "James Joseph Sylvester", MacTutor. J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", MacTutor.*

@@ -61,7 +61,6 @@ if __name__ == '__main__':
         assert q == (x + 2 * y) ** 2 - 3 * y * y == F(3, 2) * (x + y) ** 2 - F(1, 2) * (x - y) ** 2 == read(FLOOR, (x, y), (x, y))
     for rods in (DAY, NIGHT):
         assert all(read(FLOOR, v, v) == d for v, d in rods) and read(FLOOR, rods[0][0], rods[1][0]) == 0
-    assert DAY[0][1] * DAY[1][1] == -3 and NIGHT[0][1] * NIGHT[1][1] == F(-3, 4)
     assert signature(FLOOR) == (1, 1, 0) and corners(FLOOR) == [1, 1, -3]
     assert signature(SPACE) == (2, 1, 0) and corners(SPACE) == [1, 1, 0, -1]
     assert signature(BELT) == (3, 0, 0) and corners(BELT) == [1, 2, 3, 4]
@@ -84,7 +83,9 @@ if __name__ == '__main__':
     # Number Eight: v with T v
     two = [[F(EIGHT[i][j] + EIGHT[j][i], 2) for j in range(8)] for i in range(8)]
     assert signature(two) == (1, 2, 5)
+    beat = lambda v: [v[1], v[2], 0, 0, -v[5], v[4], -v[7], v[6] - v[7]]
     for v in product((-1, 0, 1), repeat=8):
+        assert beat(v) == [sum(p * q for p, q in zip(r, v, strict=True)) for r in EIGHT]
         assert read(EIGHT, v, v) == v[1] * (v[0] + v[2]) - v[7] ** 2
     # the questions
     assert signature([[0, 1], [1, 0]]) == (1, 1, 0) and signature([[1, 3], [3, 9]]) == (1, 0, 1)
