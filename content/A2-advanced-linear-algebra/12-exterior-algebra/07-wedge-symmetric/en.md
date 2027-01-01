@@ -167,10 +167,10 @@ The first three hold over every field. For three or more places and $n\geq2$ the
 
 ## History notes
 
-**Four pages to Einstein.** In $1924$ Satyendranath Bose, a physicist in Dacca, had a new way to derive Planck's law for the radiation of hot bodies. His paper had four pages, and he sent it to Albert Einstein. Einstein translated it into German himself and recommended it to a journal. Today we describe what is in it like this: particles of light are counted as rolls in a bag. Nobody asks which is the first, and many of them may be of the same kind. Paul Dirac later called all particles that behave like this *bosons*, after Bose.
+**Four pages to Einstein.** In 1924 Satyendranath Bose, a physicist in Dacca, had a new way to derive Planck's law for the radiation of hot bodies. His paper had four pages, and he sent it to Albert Einstein. Einstein translated it into German himself and recommended it to a journal. Today we describe what is in it like this: particles of light are counted as rolls in a bag. Nobody asks which is the first, and many of them may be of the same kind. Paul Dirac later called all particles that behave like this *bosons*, after Bose.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Satyendranath Bose", MacTutor.*
 
-**No two alike.** One year later Wolfgang Pauli proposed the exclusion principle: no two electrons in an atom can have the same four quantum numbers. In the language of our week electrons are edges and not rolls. If two of them exchange places, the sign turns, and two equal ones give $0$. It is our rule of Monday, and the order of the chemical elements depends on it. Pauli received the Nobel Prize for it in $1945$.
+**No two alike.** One year later Wolfgang Pauli proposed the exclusion principle: no two electrons in an atom can have the same four quantum numbers. In the language of our week electrons are edges and not rolls. If two of them exchange places, the sign turns, and two equal ones give $0$. It is our rule of Monday, and the order of the chemical elements depends on it. Pauli received the Nobel Prize for it in 1945.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Wolfgang Ernst Pauli", MacTutor.*

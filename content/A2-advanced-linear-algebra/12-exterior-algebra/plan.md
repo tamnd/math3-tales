@@ -9,7 +9,7 @@ The chapter has seven sections and a workshop. The place is the parcel room of t
 - The yearly count takes one week. Alice and Oliver help. Tale 1 is on Monday, tale 2 on Tuesday, and so on to tale 7 on Sunday. The workshop is after the count.
 - Two people count each thing, the porter adds the two numbers and halves the sum.
 - The rule in the cover of the book: first edge across times second edge up, minus first edge up times second edge across.
-- Oliver is right in tale 3 (one number for the whole press) and in tale 6 (squares of the shadows). Alice is wrong in tale 5 (each six numbers are a sheet).
+- Oliver is right in tale 3 (one number for the whole press) and in tale 6 (squares of the shadows). Alice is wrong in tale 5 (every label has a sheet) and in tale 7 (three places are like two).
 
 ## The knowledge list
 
@@ -29,11 +29,12 @@ The chapter has seven sections and a workshop. The place is the parcel room of t
 |---|---|---|---|
 | 12.1 | The book says that there is no copper | The porter stands on the copper that is not there | How many sheets does one need for a box with four edges? |
 | 12.2 | The lift brings a box that nobody can put down | The shelf for the plane stays empty but for one place | What does a machine do with a sheet, if there is one kind only? |
-| 12.3 | A press and its first customer, a drawing of Euclid | The foreman has measured 212 sheets, one after the other | How does one make a large parcel out of small ones? |
+| 12.3 | A press and its first customer, a drawing of Euclid | The porter has measured 212 sheets, one after the other | How does one make a large parcel out of small ones? |
 | 12.4 | Two orders for one parcel | Oliver's strings | Can one read the sheet from the label? |
-| 12.5 | A label without a parcel | The porter looks for a sheet that cannot exist | What is on the other side of the sheet? |
-| 12.6 | The label is too small | The porter writes what is not in the box | What if the order does not count at all? |
-| 12.7 | Breakfast on Sunday | A bag of rolls that refuses to be in order | The workshop |
+| 12.5 | A label without a parcel | The porter looks for a sheet that cannot exist, and two sheets have to share one label | What does a small label say that names only the missing edges? |
+| 12.6 | The label is too small | The porter writes on his lunch tin what is not in it, and the empty box needs the large label | What if the order does not count at all? |
+| 12.7 | Breakfast on Sunday | A bag of rolls that refuses to be in order | A whole row of edges is turned round. What is the sign? |
+| Workshop | Visitors' day | A label for each visitor | How much can one arrow grow? (Chapter 13) |
 
 ## The numbers that must agree
 
@@ -47,4 +48,4 @@ The chapter has seven sections and a workshop. The place is the parcel room of t
 | Sheet in four dimensions, tale 5 | edges (1, 0, 1, 2) and (0, 1, 3, 1), label 1, 3, 1, -1, -2, -5 |
 | Label without a sheet | 1, 0, 0, 0, 0, 1, test number 1 |
 | Tale 7 | 9 = 6 + 3 for two places, 27 = 10 + 1 + 16 for three places |
-| Workshop | A square of 3 by 3 with shadows 3, 6, 6 |
+| Workshop | A square of 3 by 3 with shadows 3, 6, 6. Six coins: 32 of 64 throws are labels of a sheet. A row of n edges turned round has n(n-1)/2 crossings. The plate 3 0 over 4 5 of Chapter 13 |

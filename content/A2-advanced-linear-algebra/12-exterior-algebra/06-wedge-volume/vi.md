@@ -161,10 +161,10 @@ Tất cả những điều này cần đến số thực và một tích vô hư
 
 ## Ghi chú lịch sử
 
-**Trung lập có vũ trang.** Năm $1930$, William Hodge công bố một bài báo về tích phân trên các mặt và những không gian nhiều chiều hơn. Solomon Lefschetz, người có phương pháp mà Hodge đã dùng, khẳng định công khai rằng bài ấy sai, và viết thư đòi ông rút lại. Tháng Năm năm $1931$, hai người gặp nhau trong phòng của Max Newman ở Cambridge. Sau một cuộc tranh luận dài, tình hình là "trung lập có vũ trang", còn Hodge thì được mời sang Princeton. Ở đó ông mất trọn một tháng mới thuyết phục được Lefschetz. Lefschetz liền công khai nhận sai và khen ngợi công trình ấy. Ngôi sao trong câu chuyện này mang tên Hodge.
+**Trung lập có vũ trang.** Năm 1930, William Hodge công bố một bài báo về tích phân trên các mặt và những không gian nhiều chiều hơn. Solomon Lefschetz, người có phương pháp mà Hodge đã dùng, khẳng định công khai rằng bài ấy sai, và viết thư đòi ông rút lại. Tháng Năm năm 1931, hai người gặp nhau trong phòng của Max Newman ở Cambridge. Sau một cuộc tranh luận dài, tình hình là "trung lập có vũ trang", còn Hodge thì được mời sang Princeton. Ở đó ông mất trọn một tháng mới thuyết phục được Lefschetz. Lefschetz liền công khai nhận sai và khen ngợi công trình ấy. Ngôi sao trong câu chuyện này mang tên Hodge.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "William Vallance Douglas Hodge", MacTutor.*
 
-**Bên ống bễ.** Élie Cartan là con một người thợ rèn ở làng Dolomieu, vùng núi Alps của Pháp. Ông dùng đại số của Grassmann cho những biểu thức có thể lấy tích phân, gọi là các dạng vi phân, và năm $1899$ ông đưa ra định nghĩa chặt chẽ đầu tiên của chúng. Đó là những quy tắc thay phiên, mỗi điểm của không gian có một quy tắc. Khi đã là giáo sư, ông xây một ngôi nhà ở làng cũ. Kỳ nghỉ ông về đó nghiên cứu, và thỉnh thoảng ông sang lò rèn của gia đình, giúp cha và em trai kéo bễ.
+**Bên ống bễ.** Élie Cartan là con một người thợ rèn ở làng Dolomieu, vùng núi Alps của Pháp. Ông dùng đại số của Grassmann cho những biểu thức có thể lấy tích phân, gọi là các dạng vi phân, và năm 1899 ông đưa ra định nghĩa chặt chẽ đầu tiên của chúng. Đó là những quy tắc thay phiên, mỗi điểm của không gian có một quy tắc. Khi đã là giáo sư, ông xây một ngôi nhà ở làng cũ. Kỳ nghỉ ông về đó nghiên cứu, và thỉnh thoảng ông sang lò rèn của gia đình, giúp cha và em trai kéo bễ.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Élie Joseph Cartan", MacTutor.*

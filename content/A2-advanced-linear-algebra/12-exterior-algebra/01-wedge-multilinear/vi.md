@@ -9,7 +9,7 @@ Tối thứ Hai, bác gác kho của Xưởng Tối cộng sổ và biết đư�
 
 Phòng bưu kiện là chỗ thang máy dừng cuối cùng. Trong phòng có một cái bàn dài, một ngọn đèn, rất nhiều dây buộc, và nền lát gạch vuông. Bác gác kho đã có tuổi, mặc áo khoác xanh xám, tai giắt bút chì, thứ gì đưa xuống đây bác cũng viết cho một cái nhãn. Mỗi năm một lần bác kiểm kê hết thảy. Việc này mất một tuần: món nào cũng phải có hai người đếm, rồi bác cộng hai số lại, chia đôi. Năm nay hai người ấy là cô bé Alice và cậu bạn Oliver.
 
-Hai bạn bắt đầu bằng một món dễ, một tấm đồng nằm phẳng trên nền, bốn cạnh thẳng mà xiên xiên. Alice đo từ bên trái, Oliver đo từ bên phải, và cả hai cùng dùng quy tắc in ở mặt trong bìa sổ. Alice ghi $5$. Oliver ghi $-5$. Cộng lại được $0$, chia đôi vẫn là $0$. Bác gác kho rất tin cuốn sổ của mình. Bác viết lên một cái nhãn mấy chữ *Không có đồng*, rồi nhìn quanh tìm chỗ để buộc.
+Hai bạn bắt đầu bằng một món dễ, một tấm đồng nằm phẳng trên nền, bốn cạnh thẳng mà xiên xiên. Alice đo từ bên phải, Oliver đo từ bên trái, và cả hai cùng dùng quy tắc in ở mặt trong bìa sổ. Alice ghi $5$. Oliver ghi $-5$. Cộng lại được $0$, chia đôi vẫn là $0$. Bác gác kho rất tin cuốn sổ của mình. Bác viết lên một cái nhãn mấy chữ *Không có đồng*, rồi nhìn quanh tìm chỗ để buộc.
 
 Một tấm đồng làm sao mà ít hơn cả không có gì? Và ai lại đi in vào sổ một quy tắc như thế?
 
@@ -118,8 +118,8 @@ Oliver trả lại cây bút chì chưa dùng đến. Cậu đo lại tấm đ�
 ::: {.verse}
 **Thông báo**
 
-| Đếm, gọi cạnh trái trước,
-| Cạnh phải gọi theo sau.
+| Đếm, gọi cạnh thấp trước,
+| Cạnh cao gọi theo sau.
 | Hai người cùng một lối,
 | Hai sổ mới khớp nhau.
 |
@@ -147,7 +147,7 @@ Tất cả những điều này đúng trên mọi trường. Trên một trư�
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Diện tích có dấu | Tấm đồng đo từ bên trái và từ bên phải | Biết một lúc cả độ lớn lẫn chiều xoay |
+| Diện tích có dấu | Tấm đồng đo từ bên phải và từ bên trái | Biết một lúc cả độ lớn lẫn chiều xoay |
 | Đa tuyến tính | Tấm thảm đẩy ra rồi kéo về | Cộng diện tích từng mảnh một |
 | Thay phiên | Một cạnh đưa vào hai lần | Chỉ mong một điều mà dấu tự theo sau |
 | Cạnh phụ thuộc thì cho 0 | Chiếc hộp không có chiều cao | Nhận ra các cạnh cùng nằm trong một mặt phẳng |

@@ -160,10 +160,10 @@ Những điều này đúng trên mọi trường. Với $n$ cạnh thì cứ m�
 
 ## Ghi chú lịch sử
 
-**Một không gian làm từ đường thẳng.** Julius Plücker trở thành giáo sư vật lý ở Bonn năm $1847$, và suốt nhiều năm ông nghiên cứu nam châm cùng những chất khí phát sáng trong ống thủy tinh. Từ năm $1865$, ông quay lại với toán học. Cuốn sách cuối cùng của ông, năm $1868$, có nhan đề dịch ra là "Hình học mới của không gian, xây dựng trên việc coi đường thẳng là phần tử của không gian". Trong đó, đường thẳng đứng vào chỗ của điểm. Bốn con số xác định một đường thẳng trong không gian, và bốn con số cũng xác định một mặt phẳng trong câu chuyện của chúng ta. Không phải tình cờ đâu, vì cả hai cùng tuân theo một hệ thức. Nhà toán học Gindikin cho rằng không gian các đường thẳng của Plücker có lẽ là không gian bốn chiều đầu tiên xuất hiện trong khoa học.
+**Một không gian làm từ đường thẳng.** Julius Plücker trở thành giáo sư vật lý ở Bonn năm 1847, và suốt nhiều năm ông nghiên cứu nam châm cùng những chất khí phát sáng trong ống thủy tinh. Từ năm 1865, ông quay lại với toán học. Cuốn sách cuối cùng của ông, năm 1868, có nhan đề dịch ra là "Hình học mới của không gian, xây dựng trên việc coi đường thẳng là phần tử của không gian". Trong đó, đường thẳng đứng vào chỗ của điểm. Bốn con số xác định một đường thẳng trong không gian, và bốn con số cũng xác định một mặt phẳng trong câu chuyện của chúng ta. Không phải tình cờ đâu, vì cả hai cùng tuân theo một hệ thức. Nhà toán học Gindikin cho rằng không gian các đường thẳng của Plücker có lẽ là không gian bốn chiều đầu tiên xuất hiện trong khoa học.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Julius Plücker", MacTutor.*
 
-**Tập thứ hai.** Plücker mất vào tháng Năm năm $1868$, khi cuốn sách mới ra được phần đầu. Trợ lý của ông là Felix Klein, một sinh viên từng định trở thành nhà vật lý. Plücker đã kể cho anh nghe những điều ông muốn viết trong phần hai. Klein làm đúng theo dự định ấy, và năm $1869$ thì tập thứ hai ra đời. Thế là một tên tuổi lớn của hình học đã bắt đầu từ cuốn sách viết dở của người khác.
+**Tập thứ hai.** Plücker mất vào tháng Năm năm 1868, khi cuốn sách mới ra được phần đầu. Trợ lý của ông là Felix Klein, một sinh viên từng định trở thành nhà vật lý. Plücker đã kể cho anh nghe những điều ông muốn viết trong phần hai. Klein làm đúng theo dự định ấy, và năm 1869 thì tập thứ hai ra đời. Thế là một tên tuổi lớn của hình học đã bắt đầu từ cuốn sách viết dở của người khác.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Felix Klein" và "Julius Plücker", MacTutor.*

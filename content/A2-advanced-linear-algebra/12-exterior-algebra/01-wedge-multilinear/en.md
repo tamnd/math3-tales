@@ -9,7 +9,7 @@ On Monday evening the porter of the Dark Works added up his book and learned tha
 
 The parcel room is the lowest stop of the lift. It has a long table, one lamp, a great deal of string, and a floor of square tiles. The porter is an old man in a grey-green coat, with a pencil behind his ear, and he writes a label for everything that comes down. Once a year he counts it all. The count takes a week, two people must count each thing, and at the end the porter adds the two numbers and halves the sum. This year the two people were Alice and Oliver.
 
-They had begun with an easy one, a single copper sheet flat on the floor, with four straight sides that lean. Alice measured it from the left and Oliver from the right, and both of them used the rule that is printed in the cover of the book. Alice wrote $5$. Oliver wrote $-5$. Together this is $0$, and half of $0$ is $0$. The porter has a high opinion of his book. He wrote *No copper* on a label and looked about for something to tie it to.
+They had begun with an easy one, a single copper sheet flat on the floor, with four straight sides that lean. Alice measured it from the right and Oliver from the left, and both of them used the rule that is printed in the cover of the book. Alice wrote $5$. Oliver wrote $-5$. Together this is $0$, and half of $0$ is $0$. The porter has a high opinion of his book. He wrote *No copper* on a label and looked about for something to tie it to.
 
 How can a sheet have less than nothing? And why would anybody print a rule in a book that says so?
 
@@ -119,9 +119,9 @@ Oliver gave back the pencil, unused. He measured the sheet again with the edges 
 ::: {.verse}
 **Notice**
 
-| Name the edges, left then right,
+| Name the low edge, then the high,
 |     When you count a sheet.
-| Name them so by day and night,
+| Do not ask the porter why,
 |     And our books will meet.
 |
 | Change the two, and you will see
@@ -148,7 +148,7 @@ All this holds over every field. Over a field with $1+1=0$ the change of sign sa
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Signed area | A copper sheet, measured from the left and from the right | Know the size and the turn at once |
+| Signed area | A copper sheet, measured from the right and from the left | Know the size and the turn at once |
 | Multilinear | A rug that is pushed out and pulled back | Areas may be added, piece by piece |
 | Alternating | The same edge handed in twice | One wish from which the sign follows |
 | Dependent edges give 0 | A box without height | See that edges lie in one plane |

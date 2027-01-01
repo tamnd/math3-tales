@@ -160,10 +160,10 @@ This holds over every field. For $n$ edges there is one relation for each choice
 
 ## History notes
 
-**A space made of lines.** Julius Plücker became professor of physics in Bonn in $1847$, and for years he studied magnets and glowing gases in glass tubes. From $1865$ he worked on mathematics again. His last book, of $1868$, is called "New geometry of space, based on the consideration of the straight line as a space element". In it the straight lines take the place of the points. Four numbers fix a line in space, and four numbers fixed our planes in the space with four edges. This is no accident, for both obey the same relation. The mathematician Gindikin thinks that Plücker's space of lines was probably the first space of four dimensions in science.
+**A space made of lines.** Julius Plücker became professor of physics in Bonn in 1847, and for years he studied magnets and glowing gases in glass tubes. From 1865 he worked on mathematics again. His last book, of 1868, is called "New geometry of space, based on the consideration of the straight line as a space element". In it the straight lines take the place of the points. Four numbers fix a line in space, and four numbers fixed our planes in the space with four edges. This is no accident, for both obey the same relation. The mathematician Gindikin thinks that Plücker's space of lines was probably the first space of four dimensions in science.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Julius Plücker", MacTutor.*
 
-**The second volume.** Plücker died in May $1868$, when only the first part of the book was out. His assistant was Felix Klein, a student who had planned to become a physicist. Plücker had talked with him about what he wanted to write in the second part. Klein carried out the plan, and in $1869$ the second volume appeared. So one of the great names of geometry began with the unfinished book of somebody else.
+**The second volume.** Plücker died in May 1868, when only the first part of the book was out. His assistant was Felix Klein, a student who had planned to become a physicist. Plücker had talked with him about what he wanted to write in the second part. Klein carried out the plan, and in 1869 the second volume appeared. So one of the great names of geometry began with the unfinished book of somebody else.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Felix Klein" and "Julius Plücker", MacTutor.*

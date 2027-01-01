@@ -162,10 +162,10 @@ All this needs real numbers and an inner product. The star also needs the orient
 
 ## History notes
 
-**Armed neutrality.** In $1930$ William Hodge published a paper on integrals on surfaces and their higher relatives. Solomon Lefschetz, whose methods he had used, insisted in public that it was wrong, and demanded in a letter that Hodge should withdraw it. In May $1931$ the two met in Max Newman's rooms in Cambridge. After a long discussion the state was "armed neutrality", and Hodge had an invitation to Princeton. There he needed a whole month to convince Lefschetz. Then Lefschetz admitted his error in public and praised the work. The star of our tale bears Hodge's name.
+**Armed neutrality.** In 1930 William Hodge published a paper on integrals on surfaces and their higher relatives. Solomon Lefschetz, whose methods he had used, insisted in public that it was wrong, and demanded in a letter that Hodge should withdraw it. In May 1931 the two met in Max Newman's rooms in Cambridge. After a long discussion the state was "armed neutrality", and Hodge had an invitation to Princeton. There he needed a whole month to convince Lefschetz. Then Lefschetz admitted his error in public and praised the work. The star of our tale bears Hodge's name.
 
 *Source: J. J. O'Connor and E. F. Robertson, "William Vallance Douglas Hodge", MacTutor.*
 
-**At the bellows.** Élie Cartan was the son of a blacksmith from the village of Dolomieu in the French Alps. He used the algebra of Grassmann for expressions that one can integrate, the differential forms, and in $1899$ he gave the first formal definition of them. They are alternating rules, one at each point of a space. When he was a professor he built a house in his village. He did research there in the holidays, and sometimes he went to the family smithy and helped his father and his brother to blow the bellows.
+**At the bellows.** Élie Cartan was the son of a blacksmith from the village of Dolomieu in the French Alps. He used the algebra of Grassmann for expressions that one can integrate, the differential forms, and in 1899 he gave the first formal definition of them. They are alternating rules, one at each point of a space. When he was a professor he built a house in his village. He did research there in the holidays, and sometimes he went to the family smithy and helped his father and his brother to blow the bellows.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Élie Joseph Cartan", MacTutor.*

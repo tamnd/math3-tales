@@ -166,10 +166,10 @@ Ba điều đầu đúng trên mọi trường. Khi có từ ba chỗ trở lên
 
 ## Ghi chú lịch sử
 
-**Bốn trang gửi Einstein.** Năm $1924$, Satyendranath Bose, nhà vật lý ở Dacca, tìm ra một cách mới để suy ra định luật Planck về bức xạ của vật nóng. Bài báo của ông dài bốn trang, và ông gửi nó cho Albert Einstein. Einstein tự tay dịch bài sang tiếng Đức rồi giới thiệu cho một tạp chí. Ngày nay, người ta có thể tả nội dung bài ấy như thế này: các hạt ánh sáng được đếm như bánh trong túi. Không ai hỏi hạt nào là thứ nhất, và bao nhiêu hạt cùng loại cũng được. Về sau Paul Dirac gọi mọi hạt như vậy là *boson*, theo tên của Bose.
+**Bốn trang gửi Einstein.** Năm 1924, Satyendranath Bose, nhà vật lý ở Dacca, tìm ra một cách mới để suy ra định luật Planck về bức xạ của vật nóng. Bài báo của ông dài bốn trang, và ông gửi nó cho Albert Einstein. Einstein tự tay dịch bài sang tiếng Đức rồi giới thiệu cho một tạp chí. Ngày nay, người ta có thể tả nội dung bài ấy như thế này: các hạt ánh sáng được đếm như bánh trong túi. Không ai hỏi hạt nào là thứ nhất, và bao nhiêu hạt cùng loại cũng được. Về sau Paul Dirac gọi mọi hạt như vậy là *boson*, theo tên của Bose.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Satyendranath Bose", MacTutor.*
 
-**Không có hai cái giống nhau.** Một năm sau, Wolfgang Pauli nêu ra nguyên lý loại trừ: trong một nguyên tử, không có hai electron nào có cùng bốn số lượng tử. Nói theo ngôn ngữ của tuần này, electron là cạnh chứ không phải bánh. Hai electron đổi chỗ thì dấu đổi, và hai electron giống hệt nhau thì cho $0$. Đó là quy tắc hôm thứ Hai của chúng ta, và thứ tự của các nguyên tố hóa học phụ thuộc vào nó. Năm $1945$, Pauli nhận giải Nobel nhờ nguyên lý này.
+**Không có hai cái giống nhau.** Một năm sau, Wolfgang Pauli nêu ra nguyên lý loại trừ: trong một nguyên tử, không có hai electron nào có cùng bốn số lượng tử. Nói theo ngôn ngữ của tuần này, electron là cạnh chứ không phải bánh. Hai electron đổi chỗ thì dấu đổi, và hai electron giống hệt nhau thì cho $0$. Đó là quy tắc hôm thứ Hai của chúng ta, và thứ tự của các nguyên tố hóa học phụ thuộc vào nó. Năm 1945, Pauli nhận giải Nobel nhờ nguyên lý này.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Wolfgang Ernst Pauli", MacTutor.*
