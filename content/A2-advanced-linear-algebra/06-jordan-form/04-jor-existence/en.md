@@ -57,11 +57,6 @@ Now Oliver built a stair from the top too, but he took another push, $(2,1,0)$. 
 ::: {.verse}
 **Build Your Own Stair**
 
-| Do not start upon the floor.
-| Choose a low step, two, or more,
-| Then look up, and you may see:
-| Nothing falls there. Let it be.
-|
 | Take a push that lasts for long,
 | Set it high, where tops belong.
 | Let it fall, and every beat
@@ -69,34 +64,44 @@ Now Oliver built a stair from the top too, but he took another push, $(2,1,0)$. 
 |
 | If at last you still have space,
 | Put a single step in place.
-| Left-over screws? Just one or two?
+| Screws left over, one or two?
 | Every builder has a few.
 :::
 
 ## A large set
 
-With three dimensions this was quickly done. In a large box it is not so clear. There may be several stairs, and if one takes the tops as one likes, two of them may fall onto the same step. One needs an order of work that cannot fail.
+In a large box there may be several stairs, and if one takes the tops as one likes, two of them may fall onto the same step. One needs an order of work that cannot fail.
 
-Edmund had one, though he did not know it. When he sends out stairs, he unscrews the top steps first, because they stick out of the box. Then the next ones, and so on, until the box can be closed.
+Edmund had one, though he did not know it. When he sends out stairs, he unscrews the top steps first, because they stick out of the box. Then the next ones, until the box can be closed.
 
-![Figure 4. The set 4, 2 and 1. Each time the top steps (dashed) are taken off, the stairs that are left stand on their own as a smaller set, until there is nothing left.](figs/04-en.svg)
+![Figure 4. The set 4, 2 and 1. Each time the top steps (dashed) are taken off, and the stairs that are left are a smaller set. In the end one step is left, and it goes next.](figs/04-en.svg)
 
-What does this have to do with the machine? On a set of stairs a beat lets everything fall one step, and nothing falls onto a top step. So everything that can come out of the machine lies on the lower steps. In other words, what comes out, the **image** of $N$, is the same set without its top steps.
+On a set of stairs a beat lets everything fall one step, and nothing falls onto a top step. So what can come out of the machine, the **image** of $N$, is the same set without its top steps. In tale 6.3 each stair lost a coin at the bottom. Here it loses a place at the top. That is the same beat: one coin falls out below, all others move down, and the top step is empty.
 
-Now read this backwards. Let $N$ be any nilpotent machine on a space with $n$ dimensions, of which we do not know yet whether it has stairs. Look at its image. It is a smaller space. For if nothing were lost at the first beat, everything would come out again, nothing would be lost at the second beat either, and the machine would never be silent. The machine works inside this smaller space as well, since whatever has come out of it comes out again one step lower. So look at the image of the image, and go on until the space has dimension $0$. There is nothing to build there. From there we go back, one space after the other, and each time we have the stairs of the image already and add two things:
+Now read this backwards. Let $N$ be any nilpotent machine on a space with $n$ dimensions, of which we do not know yet whether it has stairs. Look at its image. It is a smaller space. For if nothing were lost at the first beat, everything would come out again, nothing would be lost at the second beat either, and the machine would never be silent. The machine works inside this smaller space as well, for whatever goes in, the result lies in the image. So look at the image of the image, and go on until the space has dimension $0$. There is nothing to build there. From there we go back, one space after the other, and each time we have the stairs of the image already and add two things:
 
-1. **Top steps.** The highest step $w$ of a stair in the image has come out of the machine. So there is a vector $u$ with $Nu=w$. Put $u$ on top of the stair.
+1. **Top steps.** The highest step $w$ of a stair in the image has come out of the machine. So there is a vector $u$ with $Nu=w$. Put $u$ on top of the stair. Oliver looked upwards too, but nobody had told him that his low steps had come out of the machine, and they had not.
 2. **Single steps.** The lowest steps all fall to $0$. If the vectors that fall to $0$ have more dimensions than there are stairs, add single steps until these dimensions are used up.
 
 ![Figure 5. From the image to the whole space. The image has the stairs 2 and 1 (brown). Each gets a top step (orange), and two single steps (blue) fill what is left of the kernel. That makes 3 + 2 + 2 = 7 steps.](figs/05-en.svg)
 
-Is that enough? Let the image have $r$ dimensions and $s$ stairs. The top steps are $s$ more. What falls to $0$, the kernel, has $n-r$ dimensions, because what a map loses and what it keeps add up to $n$ (A1, Chapter 6). The $s$ lowest steps use up $s$ of them, so $n-r-s$ single steps are added:
+Here is the whole way once, for the machine that makes $(b+d,\ c,\ 0,\ 0)$ of $(a,b,c,d)$. Two beats make $(c,0,0,0)$, and three make $0$.
+
+| Space | What lies in it | What is added | Stairs |
+|---|---|---|---|
+| image of the image | $(p,0,0,0)$ | single step $(1,0,0,0)$ | 1 |
+| image | $(p,q,0,0)$ | top step $(0,1,0,0)$ | 2 |
+| whole space | $(a,b,c,d)$ | top step $(0,0,1,0)$, single step $(0,1,0,-1)$ | 3 and 1 |
+
+So is it "from the top" or not? For one stair it is: take a push that lasts, and the beats lay the rest. For many stairs one begins with what lasts longest, the smallest image, because above its steps there is sure to be something. Then each round puts on the next tops.
+
+Is the number of steps right? Let the image have $r$ dimensions and $s$ stairs. The top steps are $s$ more. What falls to $0$, the kernel, has $n-r$ dimensions, because what a map loses and what it keeps add up to $n$ (A1, Chapter 6). The $s$ lowest steps use up $s$ of them, so $n-r-s$ single steps are added:
 
 $$r+s+(n-r-s)=n.$$
 
-This is the right number. In Oliver's box it is $1+1+1=3$. And no step is a mixture of the others. Suppose that some mixture of all steps gives $0$, and let one beat pass. The lowest and the single steps are gone. Every other step now lies one step lower, on a step of the image, and those were independent. So the numbers in front of all these must have been $0$. What remains is a mixture of the lowest and the single steps, and we have chosen those so that they are independent. So all numbers are $0$.
+In Oliver's box it is $1+1+1=3$. And no step is a mixture of the others. Suppose that some mixture of all steps gives $0$, and let one beat pass. The lowest and the single steps are gone. Every other step now lies one step lower, on a step of the image. Two different steps never meet there, for each stair falls down along itself. And the steps of the image are independent. So the numbers in front of all these must have been $0$. What remains is a mixture of the lowest and the single steps, and we have chosen those so that they are independent. So all numbers are $0$.
 
-This answers the question from the counter. Each nilpotent machine on a space of finite dimension comes apart into stairs, over any field.
+So each nilpotent machine on a space of finite dimension comes apart into stairs, over any field.
 
 ## Put the stretching back
 
@@ -108,7 +113,7 @@ In the plate the falling is a $1$ just above the main diagonal, and the stretchi
 
 $$J_3(\lambda)=\begin{pmatrix}\lambda&1&0\\0&\lambda&1\\0&0&\lambda\end{pmatrix},\qquad J_2(2)=\begin{pmatrix}2&1\\0&2\end{pmatrix}$$
 
-By tale 6.2 the generalized eigenspaces together fill the space, if the characteristic polynomial splits into factors $t-\lambda$ over the field. In each of them stand stairs, as we now know. So there is a basis in which the plate has Jordan blocks along the main diagonal and $0$ everywhere else. This is the **Jordan form** of the machine. Over the complex numbers each polynomial splits, so there each square plate has one. Over the real numbers the quarter turn has none, because it has no real eigenvalue. The machine is not changed by all this. Only the vectors by which we describe it are others.
+By tale 6.2 the generalized eigenspaces together fill the space, if the characteristic polynomial splits into factors $t-\lambda$ over the field. In each of them stand stairs, as we now know. So there is a basis in which the plate has Jordan blocks along the main diagonal and $0$ everywhere else. This is the **Jordan form** of the machine. Over the complex numbers each polynomial splits, so there each square plate has one. Over the real numbers the quarter turn has none, because it has no real eigenvalue. We have only chosen better vectors to describe the same machine.
 
 Often one can read off the form before one has built anything. A customer had lost his plate and still knew two things about it: the characteristic polynomial $\chi=(t-1)^3(t+2)^2$ and the minimal polynomial $m=(t-1)^2(t+2)$. In tale 6.2 we saw what they tell. The exponent in $\chi$ is the dimension of the room, so it counts the steps. The exponent in $m$ says how many weighings empty the room, and that is the longest stair.
 
@@ -121,7 +126,7 @@ Often one can read off the form before one has built anything. A customer had lo
 
 The number of stairs for $\lambda$ stands there as well. Each stair has exactly one lowest step, and the lowest steps span the eigenspace $E_\lambda$. So there are $\dim E_\lambda$ stairs, here two for each number. But the two polynomials do not always settle the matter. With four steps and a longest stair of two it could be 2 and 2, or 2 and 1 and 1.
 
-When the lamps were lit, Professor Abel came back from the stove. He had translated the Latin. It was a single sentence, and it said that one should begin with the top step.
+When the lamps were lit, Professor Abel came back from the stove. He had translated the Latin. Apart from the small print it was a single sentence, and it said that one should begin with the top step.
 
 ## The road so far
 
@@ -148,7 +153,7 @@ $T$ is the machine, $\chi_T$ its characteristic and $m_T$ its minimal polynomial
 | Begin at the top | The beat lays the lower steps itself | It finds a chain without guessing |
 | The image of $N$ | The set without its top steps | It makes the problem smaller, until nothing is left of it |
 | Jordan block $J_k(\lambda)$ | A stair on which each step is also stretched | All that a machine can do in one room is made of such pieces |
-| Jordan form | Stairs side by side along the diagonal | It is the simplest plate for a machine that is not diagonalizable |
+| Jordan form | Stairs side by side along the diagonal | One reads the steps in it, even if the machine is not diagonalizable |
 
 ## Think about it
 

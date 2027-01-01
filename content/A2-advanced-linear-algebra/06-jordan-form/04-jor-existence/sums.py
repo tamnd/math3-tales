@@ -52,6 +52,13 @@ if __name__ == '__main__':
             assert r == sum(shorter(p)) and p.count(1) == n - r - s >= 0
     whole = tuple(k + 1 for k in BUILT) + (1,) * SINGLE
     assert whole == (3, 2, 1, 1) and shorter(whole) == BUILT and (sum(whole), sum(BUILT), len(BUILT)) == (7, 3, 2) and 7 - 3 - 2 == SINGLE
+    # the whole way once: image of the image, image, whole space
+    m = ((0, 1, 0, 1), (0, 0, 1, 0), (0, 0, 0, 0), (0, 0, 0, 0))
+    for v in product(range(-2, 3), repeat=4):
+        assert at(m, v) == (v[1] + v[3], v[2], 0, 0) and at(power(m, 2), v) == (v[2], 0, 0, 0) and not any(at(power(m, 3), v))
+    way = ((1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 1, 0, -1))
+    assert at(m, way[2]) == way[1] and at(m, way[1]) == way[0] and not any(at(m, way[3])) and ranks(m, 3) == [4, 2, 1, 0]
+    assert rank(columns(*way)) == 4 and mul(m, columns(*way)) == mul(columns(*way), beside(block(3), block(1)))
     # the plate of 6.2 with the stretching put back
     assert at(P, (1, 1, 0)) == (2, 2, 0) and at(P, (0, 1, 0)) == (1, 3, 0) == tuple(2 * a + b for a, b in zip((0, 1, 0), (1, 1, 0), strict=True))
     s = columns((1, 1, 0), (0, 1, 0), (1, 1, 1))

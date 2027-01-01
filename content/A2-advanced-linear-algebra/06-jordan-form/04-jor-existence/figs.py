@@ -29,7 +29,7 @@ TEXT = {
         titles=['Ba mặt số bên trái và ba mặt số bên phải. Hai mũi tên đi từ mặt giữa y sang mặt thứ nhất và mặt thứ ba bên phải, hai mặt này chỉ y. Mặt giữa bên phải chỉ 0',
                 'Hai bậc rời mang vector (1; 0; 0) và (0; 0; 1). Phía trên mỗi bậc là một bậc trống nét đứt có dấu hỏi',
                 'Hai bộ cạnh nhau. Alice: cầu thang có (1; 0; 1) và (0; 1; 0), cùng bậc rời (1; 0; 0). Oliver: cầu thang có (1; 0; 1) và (2; 1; 0), cùng bậc rời (0; 0; 1)',
-                'Bộ 4, 2, 1 thành 3, 1, rồi 2, rồi 1. Mỗi lần các bậc trên cùng vẽ nét đứt',
+                'Bộ 4; 2; 1 thành bộ 3; 1, rồi chỉ còn 2, rồi còn 1. Mỗi lần các bậc trên cùng vẽ nét đứt',
                 'Bên trái là các cầu thang 2 và 1. Bên phải là các cầu thang 3 và 2 có bậc trên cùng màu cam, và hai bậc rời màu xanh',
                 'Tấm biển năm hàng có bốn khối màu dọc đường chéo chính: khối 1 1 trên 0 1, khối 1, và hai khối −2',
                 'Sáu bước: từ dưới đất, từ trên cùng, ảnh, quay trở về, khối Jordan, dạng chuẩn Jordan']),
