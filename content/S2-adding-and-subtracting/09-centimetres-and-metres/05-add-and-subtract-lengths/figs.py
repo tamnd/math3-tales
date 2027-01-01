@@ -7,7 +7,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from building import BOARD, BOARD_EDGE, INK, SPAN, STRING, board, long_cat, saw, sawdust, site, span, trestle
+from building import BOARD, BOARD_EDGE, INK, SPAN, STRING, board, long_cat, saw, site, span, trestle
 from lane import guest, hand_of, jump, wall, willow
 from sheet import Sheet, both
 

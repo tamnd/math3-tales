@@ -29,13 +29,13 @@ Oliver nhìn xuống người mình. À, cậu có sẵn đồ đo đây rồi.
 
 ![Ngón tay thì rộng chừng này. Gang tay Oliver thì dài chừng này. Còn đây là một bước dài của người lớn.](figs/04-vi.svg)
 
-Đầu tiên là bút chì. Biển ghi 15 m, tức là mười lăm bước dài. Phải nhờ bác thợ William bước hộ, vì chân bác mới đủ dài. Bác đi ra khỏi cửa, và đến bước thứ mười lăm thì bác đứng cạnh cây liễu.
+Đầu tiên là bút chì. Biển ghi 15 m, tức là mười lăm bước dài. Phải nhờ bác thợ William bước hộ, vì chân bác mới đủ dài. Bác đi ra khỏi cửa, và đến bước thứ mười lăm thì bác đứng cạnh cây liễu.
 
 ![Bút chì dài mười lăm mét. Ai viết được bằng cây bút này?](figs/05-vi.svg)
 
 *Ngón tay, gang tay hay bước dài?* Oliver đặt cây bút thật lên tay. Dài đúng một gang. "Mười lăm xăng-ti-mét!" cậu nói, rồi cậu sửa biển.
 
-Rồi đến cánh cửa. Biển ghi 2 cm, tức là hai ngón tay.
+Rồi đến cánh cửa. Biển ghi 2 cm, tức là hai ngón tay.
 
 ![Ai đi qua cửa này mà không phải cúi?](figs/06-vi.svg)
 
@@ -86,7 +86,7 @@ Lần nào em đoán gần nhất? Mai em đoán năm thứ khác nhé. Xem có 
 
 > Trước khi đo, em nghĩ xem vật ấy so với ngón tay, gang tay hay một bước dài thì thế nào. Thế là em biết nên dùng đơn vị nào, và số đo vào khoảng bao nhiêu.
 
-Nghĩ ra một số gần đúng như thế gọi là **ước lượng**. Ngón tay rộng khoảng **1 cm**, một bước dài của người lớn khoảng **1 m**.
+Nghĩ ra một số gần đúng như thế gọi là **ước lượng**. Ngón tay rộng khoảng **1 cm**, một bước dài của người lớn khoảng **1 m**.
 
 ## Thử nghĩ xem
 
@@ -102,7 +102,7 @@ Nghĩ ra một số gần đúng như thế gọi là **ước lượng**. Ngón
 
 **Ý chính.** Ước lượng đi trước khi đo, vì nhờ nó mà chọn được đơn vị và dụng cụ. Đo xong, nó lại giúp kiểm tra: đã đoán khoảng 20 mà đọc ra 200 thì phải xem lại. Muốn vậy, bé cần vài độ dài lúc nào cũng có sẵn: bề ngang ngón tay, một gang tay, một bước dài của bố hay mẹ. Các độ dài ấy không chính xác, và cũng không cần chính xác.
 
-**Khi bé nhầm.** Có thể bé viết đơn vị mà không hình dung ra độ dài, như cây bút chì 15 m. Đừng vội bảo là sai. Hãy nói: "Con dang tay cho bố mẹ xem dài thế nào." Nếu bé đoán xa số đo thì đó vẫn là một lần đoán. Đoán xong đo ngay thì lần sau sẽ gần hơn.
+**Khi bé nhầm.** Có thể bé viết đơn vị mà không hình dung ra độ dài, như cây bút chì 15 m. Đừng vội bảo là sai. Hãy nói: "Con dang tay cho bố mẹ xem dài thế nào." Nếu bé đoán xa số đo thì đó vẫn là một lần đoán. Đoán xong đo ngay thì lần sau sẽ gần hơn.
 
 **Ngày mai.** Ở bến xe buýt, cùng bé đoán xem đến cái cây gần nhất là mấy bước dài của bạn. Rồi đi ra đó và đếm. Ai đoán gần hơn?
 

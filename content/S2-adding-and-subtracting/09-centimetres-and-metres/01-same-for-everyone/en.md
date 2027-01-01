@@ -107,12 +107,12 @@ Then lay one finger across the ruler. Is it about as wide as one centimetre?
 
 > If two people measure with different hands, they get different numbers for the same table. So we take one small step that is the same for everybody, and we say its name with the number.
 
-This step is called **one centimetre**. We write **1 cm**, and the table is **120 cm** long.
+This step is called **one centimetre**. We write **1 cm**, and the table is **120 cm** long.
 
 ## Think about it
 
-1. Alice's hand reaches 13 cm, and Oliver's hand reaches 15 cm. Which hand reaches further?
-2. Magnus is a giant. His hand reaches 30 cm. He measures the table that is five of William's hands long. Does he count more than five, or fewer? How do you know?
+1. Alice's hand reaches 13 cm, and Oliver's hand reaches 15 cm. Which hand reaches further?
+2. Magnus is a giant. His hand reaches 30 cm. He measures the table that is five of William's hands long. Does he count more than five, or fewer? How do you know?
 3. Euclid measures a carpet with his tail. "Four," he says. What do you have to ask him?
 
 ::: {.answers}
@@ -125,7 +125,7 @@ This step is called **one centimetre**. We write **1 cm**, and the table is **12
 
 **If it goes wrong.** Your child may say that the table with eight hands is longer than the table with five. Do not correct the number, it is right. Ask whose hands they were, and lay the two hands on top of each other.
 
-**Tomorrow.** Look for a thing that is about 1 cm wide, and one that is about 10 cm long. A finger and a toilet roll are good places to start. A thing that one knows helps more than a rule.
+**Tomorrow.** Look for a thing that is about 1 cm wide, and one that is about 10 cm long. A finger and a toilet roll are good places to start. A thing that one knows helps more than a rule.
 
 ## History notes
 

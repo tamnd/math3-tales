@@ -52,10 +52,13 @@ def kid_hand(who, x, y, k=1.0, look=1, arm=-62):
 
 
 def span(x, y, w, who='oliver', below=True):
-    """A hand that is spread as wide as it goes. The tip of the thumb is at (x, y) and the tip of the little finger at (x + w, y). The arm comes from below, or from above."""
+    """A hand that is spread as wide as it goes. The tip of the thumb is at (x, y) and the tip of the little finger at (x + w, y).
+
+    The arm comes from below, or from above."""
     sleeve, k = dict(oliver=OLIVER, william=WILLIAM)[who], w / 100
     flip = 1 if below else -1
-    fingers = [((7, 2), (20, 24), (34, 46)), ((34, -25), (38, 4), (43, 34)), ((54, -31), (54, 2), (54, 32)), ((74, -21), (69, 4), (64, 36)), ((93, 2), (82, 22), (70, 42))]
+    fingers = [((7, 2), (20, 24), (34, 46)), ((34, -25), (38, 4), (43, 34)), ((54, -31), (54, 2), (54, 32)),
+               ((74, -21), (69, 4), (64, 36)), ((93, 2), (82, 22), (70, 42))]
     d = ' '.join(f'M{a[0]} {a[1]} Q{b[0]} {b[1]} {c[0]} {c[1]}' for a, b, c in fingers)
     g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k:.3f} {k * flip:.3f})" stroke-linecap="round" stroke-linejoin="round" fill="none">'
     palm = '<path d="M38 42 H68 L66 78 H42 Z" {}/>'
@@ -82,7 +85,8 @@ def spans(s, x, y, count, w, who, numbers=True, size=20):
 def board(s, x, y, w, h, grain=True):
     s.rect(x, y, w, h, BOARD, BOARD_EDGE, 2.4, r=2)
     if grain:
-        d = ''.join(f'M{a:.0f} {y + h * f:.1f} h{min(46, x + w - a - 6):.0f} ' for f, start in ((.3, 20), (.72, 56)) for a in range(int(x + start), int(x + w - 20), 96))
+        d = ''.join(f'M{a:.0f} {y + h * f:.1f} h{min(46, x + w - a - 6):.0f} ' for f, start in ((.3, 20), (.72, 56))
+                    for a in range(int(x + start), int(x + w - 20), 96))
         if d:
             s.path(d, stroke='#c69a5a', width=1.8, opacity=0, extra='stroke-linecap="round"')
 
@@ -97,14 +101,16 @@ def table(s, x, y, w, high, thick=14):
 
 def trestle(s, x, y, high, k=1.0):
     """A wooden support for a plank; the plank lies at y."""
-    s.path(f'M{x - 7 * k} {y + 6} L{x - 22 * k} {y + high} M{x + 7 * k} {y + 6} L{x + 22 * k} {y + high} M{x - 15 * k} {y + high * .6:.0f} H{x + 15 * k}', stroke=BOARD_EDGE, width=7 * k, opacity=0, extra='stroke-linecap="round"')
+    s.path(f'M{x - 7 * k} {y + 6} L{x - 22 * k} {y + high} M{x + 7 * k} {y + 6} L{x + 22 * k} {y + high} M{x - 15 * k} {y + high * .6:.0f} H{x + 15 * k}',
+           stroke=BOARD_EDGE, width=7 * k, opacity=0, extra='stroke-linecap="round"')
     s.rect(x - 20 * k, y, 40 * k, 9, '#b98a50', BOARD_EDGE, 2)
 
 
 def saw(x, y, k=1.0, turn=0):
     """A hand saw. Its teeth look down and its grip is at (x, y); the blade goes to the left."""
-    teeth = ''.join(f'l-4 6 l-4 -6 ' for _ in range(13))
-    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><path d="M4 -16 L-104 2 V10 L4 10 {teeth}" fill="#cfd8dc"/>'
+    teeth = ''.join('l-4 6 l-4 -6 ' for _ in range(13))
+    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2"'
+            f' stroke-linejoin="round"><path d="M4 -16 L-104 2 V10 L4 10 {teeth}" fill="#cfd8dc"/>'
             f'<path d="M0 -20 H22 Q32 -4 24 14 H2 Z M9 -10 V4 H17 Q20 -4 16 -10 Z" fill="#b5651d" fill-rule="evenodd"/></g>')
 
 
@@ -119,12 +125,14 @@ def card(s, x, y, words, w=96, h=44, size=26, string=False):
 # ---- rulers, pencils, string
 def ruler(s, x, y, unit, first, last, h=62, left=False, right=False, zero=14, size=20, start=0, numbers=True):
     """A ruler with its upper edge at y. It shows the marks from first to last, and the mark n stands at x + (n - start) * unit.
-    left, right: this end is broken off, half a step before the first mark or after the last one. zero: how much wood is beside a mark at a whole end. Returns where the mark n stands."""
+    left, right: this end is broken off, half a step before the first mark or after the last one. zero: how much wood is beside a mark at a whole end.
+    Returns where the mark n stands."""
     at = lambda n: x + (n - start) * unit                                        # noqa: E731
     a, b = at(first) - (unit * .5 if left else zero), at(last) + (unit * .5 if right else zero)
     shape = [(a, y)] if not left else [(a + 5, y), (a - 4, y + h * .22), (a + 6, y + h * .42), (a - 5, y + h * .63), (a + 4, y + h * .82), (a - 2, y + h)]
     shape += [(a, y + h)] if not left else []
-    shape += [(b, y + h), (b, y)] if not right else [(b + 3, y + h), (b - 5, y + h * .8), (b + 5, y + h * .6), (b - 4, y + h * .38), (b + 4, y + h * .2), (b - 2, y)]
+    shape += [(b, y + h), (b, y)] if not right else [
+        (b + 3, y + h), (b - 5, y + h * .8), (b + 5, y + h * .6), (b - 4, y + h * .38), (b + 4, y + h * .2), (b - 2, y)]
     s.poly(shape, RULER, INK, 2.4)
     for n in range(first, last + 1):
         s.line(at(n), y + 1, at(n), y + (20 if n % 5 == 0 else 15), INK, 2.6)
@@ -152,27 +160,39 @@ def spoon(x1, x2, y, k=1.0, colour='#cfd8dc'):
     """A spoon that lies flat: the end of its handle at x1 and the end of its bowl at x2."""
     side = 1 if x2 > x1 else -1
     bowl = 46 * k
-    return (f'<g stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"><path d="M{x1:.1f} {y - 6 * k:.1f} Q{x1 + side * 40 * k:.1f} {y - 9 * k:.1f} {x2 - side * bowl:.1f} {y - 4 * k:.1f} V{y + 4 * k:.1f} Q{x1 + side * 40 * k:.1f} {y + 9 * k:.1f} {x1:.1f} {y + 6 * k:.1f} Z" fill="{colour}"/>'
-            f'<ellipse cx="{x2 - side * bowl / 2:.1f}" cy="{y:.1f}" rx="{bowl / 2:.1f}" ry="{15 * k:.1f}" fill="{colour}"/><ellipse cx="{x2 - side * bowl * .46:.1f}" cy="{y:.1f}" rx="{bowl * .3:.1f}" ry="{9 * k:.1f}" fill="#eef3f5" stroke="none"/></g>')
+    return (f'<g stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"><path d="M{x1:.1f} {y - 6 * k:.1f}'
+            f' Q{x1 + side * 40 * k:.1f} {y - 9 * k:.1f} {x2 - side * bowl:.1f} {y - 4 * k:.1f} V{y + 4 * k:.1f}'
+            f' Q{x1 + side * 40 * k:.1f} {y + 9 * k:.1f} {x1:.1f} {y + 6 * k:.1f} Z" fill="{colour}"/>'
+            f'<ellipse cx="{x2 - side * bowl / 2:.1f}" cy="{y:.1f}" rx="{bowl / 2:.1f}" ry="{15 * k:.1f}" fill="{colour}"/><ellipse'
+            f' cx="{x2 - side * bowl * .46:.1f}" cy="{y:.1f}" rx="{bowl * .3:.1f}" ry="{9 * k:.1f}" fill="#eef3f5" stroke="none"/>'
+            f'</g>')
 
 
 def finger(x, y, k=1.0, turn=0, who='oliver'):
     """A hand with one finger that points down; the tip of the finger is at (x, y), and the finger is 16 k wide."""
     sleeve = dict(oliver=OLIVER, alice='#d9a41c', william=WILLIAM)[who]
-    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M-9 -84 H33 L35 -112 H-11 Z" fill="{sleeve}"/>'
-            f'<path d="M-8 -8 Q-8 0 0 0 Q8 0 8 -8 V-36 Q12 -28 18 -30 Q24 -27 27 -31 Q34 -32 33 -42 V-86 H-8 Z" fill="{kit.SKIN}"/><path d="M8 -36 V-50 M18 -31 V-48 M27 -32 V-46" fill="none"/><path d="M-4 -6 Q0 -11 4 -6" fill="none" stroke-width="1.6"/></g>')
+    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2.2"'
+            f' stroke-linejoin="round"><path d="M-9 -84 H33 L35 -112 H-11 Z" fill="{sleeve}"/>'
+            f'<path d="M-8 -8 Q-8 0 0 0 Q8 0 8 -8 V-36 Q12 -28 18 -30 Q24 -27 27 -31 Q34 -32 33 -42 V-86 H-8 Z" fill="{kit.SKIN}"/>'
+            f'<path d="M8 -36 V-50 M18 -31 V-48 M27 -32 V-46" fill="none"/><path d="M-4 -6 Q0 -11 4 -6" fill="none"'
+            f' stroke-width="1.6"/></g>')
 
 
 # ---- the cat, as long as he is
 def long_cat(x, y, length, k=1.0, awake=True):
-    """Euclid lies on his belly with his nose to the right. From his back to his nose he is length long; the tail does not count. (x, y) is the floor under his back end.
+    """Euclid lies on his belly with his nose to the right. From his back to his nose he is length long; the tail does not count.
+    (x, y) is the floor under his back end.
     k is how thick he is: with the same k a greater length is the same cat, stretched."""
     b = length
     g = f'<g transform="translate({x:.1f} {y:.1f})" fill="{INK}" stroke-linecap="round" stroke-linejoin="round">'
     g += f'<path d="M{6 * k} {-12 * k} C{-18 * k} {-8 * k} {-22 * k} {-30 * k} {-8 * k} {-40 * k}" fill="none" stroke="{INK}" stroke-width="{6.5 * k}"/>'
-    g += f'<path d="M0 0 Q{-2 * k} {-27 * k} {20 * k} {-27 * k} H{b - 30 * k:.1f} Q{b - 12 * k:.1f} {-26 * k} {b - 12 * k:.1f} 0 Z"/><path d="M{b - 26 * k:.1f} {-3.4 * k} H{b - 3 * k:.1f} M{b - 34 * k:.1f} {-2 * k} H{b - 8 * k:.1f}" stroke="{INK}" stroke-width="{6.5 * k}"/>'
+    g += (f'<path d="M0 0 Q{-2 * k} {-27 * k} {20 * k} {-27 * k} H{b - 30 * k:.1f} Q{b - 12 * k:.1f} {-26 * k} {b - 12 * k:.1f} 0'
+          f' Z"/><path d="M{b - 26 * k:.1f} {-3.4 * k} H{b - 3 * k:.1f} M{b - 34 * k:.1f} {-2 * k} H{b - 8 * k:.1f}"'
+          f' stroke="{INK}" stroke-width="{6.5 * k}"/>')
     hx, hy = b - 12 * k, -27 * k
-    g += f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{12 * k}"/><path d="M{hx - 10 * k:.1f} {hy - 5 * k:.1f} L{hx - 9 * k:.1f} {hy - 20 * k:.1f} L{hx:.1f} {hy - 10 * k:.1f} Z M{hx + 1 * k:.1f} {hy - 10 * k:.1f} L{hx + 8 * k:.1f} {hy - 19 * k:.1f} L{hx + 10 * k:.1f} {hy - 5 * k:.1f} Z"/>'
+    g += (f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{12 * k}"/><path d="M{hx - 10 * k:.1f} {hy - 5 * k:.1f} L{hx - 9 * k:.1f}'
+          f' {hy - 20 * k:.1f} L{hx:.1f} {hy - 10 * k:.1f} Z M{hx + 1 * k:.1f} {hy - 10 * k:.1f} L{hx + 8 * k:.1f}'
+          f' {hy - 19 * k:.1f} L{hx + 10 * k:.1f} {hy - 5 * k:.1f} Z"/>')
     if awake:
         g += f'<circle cx="{hx + 4 * k:.1f}" cy="{hy - 1 * k:.1f}" r="{2 * k}" fill="#fffdf7"/>'
     else:
@@ -180,5 +200,6 @@ def long_cat(x, y, length, k=1.0, awake=True):
     return g + '</g>'
 
 
-__all__ = ['BOARD', 'BOARD_EDGE', 'CREAM', 'DARK', 'GOLD', 'INK', 'OLIVER', 'RED', 'RULER', 'SPAN', 'STRING', 'WILLIAM', 'board', 'card', 'finger', 'hand_of', 'kid_hand', 'long_cat', 'pencil', 'ruler', 'saw',
+__all__ = ['BOARD', 'BOARD_EDGE', 'CREAM', 'DARK', 'GOLD', 'INK', 'OLIVER', 'RED', 'RULER', 'SPAN', 'STRING', 'WILLIAM',
+           'board', 'card', 'finger', 'hand_of', 'kid_hand', 'long_cat', 'pencil', 'ruler', 'saw',
            'sawdust', 'site', 'span', 'spans', 'spoon', 'string', 'table', 'trestle']

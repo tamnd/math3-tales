@@ -92,7 +92,7 @@ Did you find the same number both times? If you begin at the 0, the ruler has al
 
 > The number at the end tells the length only if you begin at the 0. If you begin somewhere else, count the steps from the beginning to the end.
 
-One step on the ruler is 1 cm. The pencil goes from 4 to 10, and **10 − 4 = 6**. So it is **6 cm** long.
+One step on the ruler is 1 cm. The pencil goes from 4 to 10, and **10 − 4 = 6**. So it is **6 cm** long.
 
 ## Think about it
 
@@ -101,7 +101,7 @@ One step on the ruler is 1 cm. The pencil goes from 4 to 10, and **10 − 4 = 6*
 3. Two ants meet on a ruler. One has walked from 6 to 11. The other has walked from 11 to 6. Who has walked further?
 
 ::: {.answers}
-**Answers.** 1. It is 9 cm long. 2. No. The ruler had counted five steps already before the ribbon began. From 5 to 12 it is seven steps, so 7 cm. 3. Nobody. Both walked five steps, only the other way round. And the snail in the poem made six steps, and the spoon in the picture is 13 cm long.
+**Answers.** 1. It is 9 cm long. 2. No. The ruler had counted five steps already before the ribbon began. From 5 to 12 it is seven steps, so 7 cm. 3. Nobody. Both walked five steps, only the other way round. And the snail in the poem made six steps, and the spoon in the picture is 13 cm long.
 :::
 
 ## For the grown-up

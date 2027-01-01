@@ -89,7 +89,7 @@ Lay two ribbons end to end. How long are they together?
 
 ![The blue ribbon begins where the red one ends.](figs/07-en.svg)
 
-1. A grown-up cuts two ribbons or strings: one is 1 m long, and the other is 35 cm long.
+1. A grown-up cuts two ribbons or strings: one is 1 m long, and the other is 35 cm long.
 2. Lay them on the floor, end to end, with no hole between them.
 3. Say first how many centimetres they are together. Then measure from one end to the other. Were you right?
 4. Now lay them side by side, so that both begin at the same place. How much longer is the red one?
@@ -100,23 +100,23 @@ When you have finished, the grown-up puts the ribbons away.
 
 > If one length is in metres and the other one is in centimetres, first say both in centimetres. Then you can add them or take one away, as with other numbers.
 
-For the plank we write **200 cm − 85 cm = 115 cm**. The **unit** stands behind each number, in the answer too.
+For the plank we write **200 cm − 85 cm = 115 cm**. The **unit** stands behind each number, in the answer too.
 
 ## Think about it
 
-1. Two boards lie end to end. One is 30 cm long, and the other is 40 cm long. How long are they together?
-2. A rope of 2 m and a rope of 50 cm are tied together, and the knot takes nothing away. Oliver says: "52 centimetres." How do you know that this is wrong, even before you work it out?
+1. Two boards lie end to end. One is 30 cm long, and the other is 40 cm long. How long are they together?
+2. A rope of 2 m and a rope of 50 cm are tied together, and the knot takes nothing away. Oliver says: "52 centimetres." How do you know that this is wrong, even before you work it out?
 3. "One and one is two," says Euclid, and he lays one metre and one centimetre end to end. Two what?
 
 ::: {.answers}
-**Answers.** *Now you:* together they are 135 cm, and the red one is 65 cm longer. 1. 70 cm. 2. The first rope alone is 200 cm long already. Together they are 250 cm. 3. Two pieces, but not two metres and not two centimetres. Together they are 101 cm long.
+**Answers.** *Now you:* together they are 135 cm, and the red one is 65 cm longer. 1. 70 cm. 2. The first rope alone is 200 cm long already. Together they are 250 cm. 3. Two pieces, but not two metres and not two centimetres. Together they are 101 cm long.
 :::
 
 ## For the grown-up
 
-**The idea.** Lengths can be added and taken away like numbers, if both have the same unit. So the first question is not "plus or minus?" but "what are they counted in?" With 1 m = 100 cm your child can do this with the numbers up to 1000 that are known already. Say the unit aloud with the answer, each time.
+**The idea.** Lengths can be added and taken away like numbers, if both have the same unit. So the first question is not "plus or minus?" but "what are they counted in?" With 1 m = 100 cm your child can do this with the numbers up to 1000 that are known already. Say the unit aloud with the answer, each time.
 
-**If it goes wrong.** Your child may add 2 m and 50 cm to 52, or may say that one cannot take 85 cm from 2 m. Do not begin with the rule. Show the two metres with your arms, or on the door, and ask: "Would 85 centimetres fit in there?" The eye sees at once that the number cannot be true.
+**If it goes wrong.** Your child may add 2 m and 50 cm to 52, or may say that one cannot take 85 cm from 2 m. Do not begin with the rule. Show the two metres with your arms, or on the door, and ask: "Would 85 centimetres fit in there?" The eye sees at once that the number cannot be true.
 
 **Tomorrow.** Lay a shoe and a spoon end to end and guess the length of both together. Then measure. Who has shoes that are longer together than one metre?
 

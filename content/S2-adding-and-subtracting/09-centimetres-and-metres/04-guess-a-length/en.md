@@ -29,13 +29,13 @@ Oliver looks at himself. He has got something with him that he can use.
 
 ![A finger is so wide. Oliver's hand is so wide. And so far goes a big step, such as a grown-up makes.](figs/04-en.svg)
 
-First the pencil. Its sign says 15 m. That is fifteen big steps. William must walk them, because he has the legs for it. He goes out of the door, and at fifteen he stands at the willow.
+First the pencil. Its sign says 15 m. That is fifteen big steps. William must walk them, because he has the legs for it. He goes out of the door, and at fifteen he stands at the willow.
 
 ![A pencil of fifteen metres. Who could write with it?](figs/05-en.svg)
 
 *Finger, hand or big step?* Oliver lays the real pencil on his hand. It is just as long. "Fifteen centimetres!" he says, and he changes the sign.
 
-Then the door. Its sign says 2 cm, and that is two fingers.
+Then the door. Its sign says 2 cm, and that is two fingers.
 
 ![Who can walk through this door without bending down?](figs/06-en.svg)
 
@@ -86,7 +86,7 @@ Which guess was nearest? Guess five other things tomorrow. Do you come nearer?
 
 > Before you measure, hold the thing in your thoughts against your finger, your hand or a big step. Then you know which unit fits, and about which number must come out.
 
-A number that is thought out like this is called an **estimate**. My finger is about **1 cm** wide, and a big step of a grown-up is about **1 m** long.
+A number that is thought out like this is called an **estimate**. My finger is about **1 cm** wide, and a big step of a grown-up is about **1 m** long.
 
 ## Think about it
 
@@ -102,7 +102,7 @@ A number that is thought out like this is called an **estimate**. My finger is a
 
 **The idea.** An estimate comes before measuring, because it chooses the unit and the tool. Afterwards it is a test: whoever expects about 20 and reads 200 will look again. For this your child needs a few lengths that are always there, such as the width of a finger, the span of a hand and a big step of yours. These are not exact, and they need not be.
 
-**If it goes wrong.** Your child may write a unit without a picture in the mind: a pencil of 15 m. Do not say that it is wrong. Say: "Show me with your arms how long that is." And if a guess is far away from the true length, it was still a guess. It gets better when one measures soon after it.
+**If it goes wrong.** Your child may write a unit without a picture in the mind: a pencil of 15 m. Do not say that it is wrong. Say: "Show me with your arms how long that is." And if a guess is far away from the true length, it was still a guess. It gets better when one measures soon after it.
 
 **Tomorrow.** At the bus stop, guess how many of your big steps it is to the next tree. Then walk there and count. Who was nearer?
 

@@ -94,7 +94,7 @@ Hai lần có ra cùng một số không? Nếu em bắt đầu từ số 0 thì
 
 > Chỉ khi bắt đầu từ số 0 thì số ở cuối mới cho biết độ dài. Nếu bắt đầu từ chỗ khác, em đếm số bước từ đầu đến cuối.
 
-Mỗi bước trên thước là 1 cm. Bút chì đi từ 4 đến 10, mà **10 − 4 = 6**. Vậy bút chì dài **6 cm**.
+Mỗi bước trên thước là 1 cm. Bút chì đi từ 4 đến 10, mà **10 − 4 = 6**. Vậy bút chì dài **6 cm**.
 
 ## Thử nghĩ xem
 
@@ -103,7 +103,7 @@ Mỗi bước trên thước là 1 cm. Bút chì đi từ 4 đến 10, mà **10 
 3. Hai con kiến gặp nhau trên thước. Một con đã đi từ 6 đến 11. Con kia đã đi từ 11 về 6. Con nào đi được xa hơn?
 
 ::: {.answers}
-**Trả lời.** 1. Dài 9 cm. 2. Không. Trước chỗ ruy băng bắt đầu, thước đã đếm năm bước rồi. Từ 5 đến 12 là bảy bước, vậy ruy băng dài 7 cm. 3. Chẳng con nào. Cả hai cùng đi năm bước, chỉ ngược chiều nhau. Còn ốc sên trong bài thơ đi sáu bước, và cái thìa trong hình dài 13 cm.
+**Trả lời.** 1. Dài 9 cm. 2. Không. Trước chỗ ruy băng bắt đầu, thước đã đếm năm bước rồi. Từ 5 đến 12 là bảy bước, vậy ruy băng dài 7 cm. 3. Chẳng con nào. Cả hai cùng đi năm bước, chỉ ngược chiều nhau. Còn ốc sên trong bài thơ đi sáu bước, và cái thìa trong hình dài 13 cm.
 :::
 
 ## Dành cho người lớn

@@ -108,12 +108,12 @@ Xong rồi, em đặt một ngón tay nằm ngang trên thước. Ngón tay có 
 
 > Hai người đo bằng tay của mình thì cùng một cái bàn mà ra hai số khác nhau. Vì vậy ta chọn một bước nhỏ, ai dùng cũng như nhau, và nói tên bước ấy kèm theo số.
 
-Bước ấy là **một xăng-ti-mét**, viết là **1 cm**. Cái bàn dài **120 cm**.
+Bước ấy là **một xăng-ti-mét**, viết là **1 cm**. Cái bàn dài **120 cm**.
 
 ## Thử nghĩ xem
 
-1. Gang tay của Alice dài 13 cm, gang tay của Oliver dài 15 cm. Gang tay nào dài hơn?
-2. Magnus là người khổng lồ. Gang tay của bác ấy dài 30 cm. Bác ấy đo cái bàn dài năm gang tay bác William. Bác ấy đếm được nhiều hơn năm gang hay ít hơn? Sao em biết?
+1. Gang tay của Alice dài 13 cm, gang tay của Oliver dài 15 cm. Gang tay nào dài hơn?
+2. Magnus là người khổng lồ. Gang tay của bác ấy dài 30 cm. Bác ấy đo cái bàn dài năm gang tay bác William. Bác ấy đếm được nhiều hơn năm gang hay ít hơn? Sao em biết?
 3. Mèo Euclid đo tấm thảm bằng đuôi. "Bốn," mèo ta bảo. Em phải hỏi lại mèo ta câu gì?
 
 ::: {.answers}
@@ -126,7 +126,7 @@ Bước ấy là **một xăng-ti-mét**, viết là **1 cm**. Cái bàn dài **
 
 **Khi bé nhầm.** Có thể bé bảo cái bàn tám gang dài hơn cái bàn năm gang. Đừng sửa con số, vì bé đếm đúng. Hãy hỏi đó là tay của ai, rồi úp hai bàn tay vào nhau mà so.
 
-**Ngày mai.** Cùng bé tìm một thứ rộng chừng 1 cm và một thứ dài chừng 10 cm. Ngón tay và lõi giấy vệ sinh là hai thứ dễ tìm. Nhớ một đồ vật quen thì dễ hơn nhớ một quy tắc.
+**Ngày mai.** Cùng bé tìm một thứ rộng chừng 1 cm và một thứ dài chừng 10 cm. Ngón tay và lõi giấy vệ sinh là hai thứ dễ tìm. Nhớ một đồ vật quen thì dễ hơn nhớ một quy tắc.
 
 ## Ghi chú lịch sử
 

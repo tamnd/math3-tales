@@ -50,9 +50,9 @@ Dùng dây thì em đo được cả những thứ tròn: cái đầu em, thân 
 ![Từ nút này đến nút kia, chỗ nào cũng dài bằng nhau.](figs/04-vi.svg)
 
 1. Người lớn cắt một sợi dây dài bằng hai bước dài. Em thắt một nút gần đầu dây.
-2. Đặt thước bên cạnh, số 0 ở đúng chỗ nút. Đến 10 cm thì thắt nút tiếp theo. Trước khi rút chặt, em đẩy nút vào cho đúng chỗ.
+2. Đặt thước bên cạnh, số 0 ở đúng chỗ nút. Đến 10 cm thì thắt nút tiếp theo. Trước khi rút chặt, em đẩy nút vào cho đúng chỗ.
 3. Bây giờ đặt số 0 vào nút mới. Cứ thế làm tiếp cho đến khi đủ mười đoạn dài. Thế là được một mét.
-4. Đo một thứ gì tròn. Đếm các đoạn từ nút này đến nút kia: mỗi đoạn là 10 cm.
+4. Đo một thứ gì tròn. Đếm các đoạn từ nút này đến nút kia: mỗi đoạn là 10 cm.
 
 Lần nào cũng đo từ nút vừa thắt, đừng đo lại từ đầu dây. Mỗi nút ăn mất một ít dây đấy.
 
@@ -66,29 +66,29 @@ Lần nào cũng đo từ nút vừa thắt, đừng đo lại từ đầu dây.
 
    ![Cái thìa, cánh cửa, xe buýt và ngón tay.](figs/06-vi.svg)
 
-3. Oliver cao 131 cm, Alice cao 118 cm. Oliver cao hơn bao nhiêu?
-4. Cái nào dài hơn: 3 m 20 cm hay 230 cm?
-5. Lòng kệ rộng 100 cm, tấm ván dài 85 cm. Gang tay của ai đặt vừa chỗ còn hở?
+3. Oliver cao 131 cm, Alice cao 118 cm. Oliver cao hơn bao nhiêu?
+4. Cái nào dài hơn: 3 m 20 cm hay 230 cm?
+5. Lòng kệ rộng 100 cm, tấm ván dài 85 cm. Gang tay của ai đặt vừa chỗ còn hở?
 
    ![Bên trái là tay Oliver, bên phải là tay bác William.](figs/07-vi.svg)
 
-6. Trên một sợi dây có một nút ở ngay đầu, rồi cứ 10 cm lại có thêm một nút, cho đến khi đủ 1 m. Có tất cả mấy nút?
-7. Oliver nhảy xa 1 m 18 cm. Euclid nhảy xa 136 cm. Ai nhảy xa hơn, và xa hơn bao nhiêu?
-8. Một cây cọc cắm trong ao, dài 1 m 50 cm. Khúc nằm trong bùn dài 30 cm, khúc nằm trong nước dài 45 cm. Khúc nhô lên khỏi mặt nước dài bao nhiêu?
+6. Trên một sợi dây có một nút ở ngay đầu, rồi cứ 10 cm lại có thêm một nút, cho đến khi đủ 1 m. Có tất cả mấy nút?
+7. Oliver nhảy xa 1 m 18 cm. Euclid nhảy xa 136 cm. Ai nhảy xa hơn, và xa hơn bao nhiêu?
+8. Một cây cọc cắm trong ao, dài 1 m 50 cm. Khúc nằm trong bùn dài 30 cm, khúc nằm trong nước dài 45 cm. Khúc nhô lên khỏi mặt nước dài bao nhiêu?
 
    ![Từ dưới bùn lên tới ngọn.](figs/08-vi.svg)
 
 ::: {.answers}
-**Trả lời.** *Cái hộp:* em thấy bốn cây thước, chẳng cây nào còn nguyên. *Trong bếp:* trong hình, cái thìa gỗ dài nhất, cái cốc ngắn nhất. 1. Dải xanh lá: từ 3 đến 12 là 9 bước. Dải đỏ 7 bước, dải xanh dương 6 bước. 2. Thìa 17 cm, cửa 2 m, xe buýt 11 m, ngón tay 1 cm. 3. 13 cm. Từ 118 đến 120 là 2, từ 120 đến 131 là 11. 4. 3 m 20 cm, tức là 320 cm. 5. Tay Oliver. 100 − 85 = 15, vậy còn hở 15 cm. 6. Mười một nút. Có mười đoạn, mà nút thứ nhất nằm trước đoạn thứ nhất. 7. Euclid. 1 m 18 cm là 118 cm, mà 136 − 118 = 18. Vậy Euclid nhảy xa hơn 18 cm. 8. 75 cm. Cây cọc dài 150 cm. 30 với 45 là 75, và 150 − 75 = 75.
+**Trả lời.** *Cái hộp:* em thấy bốn cây thước, chẳng cây nào còn nguyên. *Trong bếp:* trong hình, cái thìa gỗ dài nhất, cái cốc ngắn nhất. 1. Dải xanh lá: từ 3 đến 12 là 9 bước. Dải đỏ 7 bước, dải xanh dương 6 bước. 2. Thìa 17 cm, cửa 2 m, xe buýt 11 m, ngón tay 1 cm. 3. 13 cm. Từ 118 đến 120 là 2, từ 120 đến 131 là 11. 4. 3 m 20 cm, tức là 320 cm. 5. Tay Oliver. 100 − 85 = 15, vậy còn hở 15 cm. 6. Mười một nút. Có mười đoạn, mà nút thứ nhất nằm trước đoạn thứ nhất. 7. Euclid. 1 m 18 cm là 118 cm, mà 136 − 118 = 18. Vậy Euclid nhảy xa hơn 18 cm. 8. 75 cm. Cây cọc dài 150 cm. 30 với 45 là 75, và 150 − 75 = 75.
 
-*Đẩy cây thước gãy.* Số ở hai đầu thì đổi, còn số bước vẫn thế.
+*Đẩy cây thước gãy.* Số ở hai đầu thì đổi, còn số bước vẫn thế. Sợi dây dài quá, trên thước gãy chỉ có một chỗ đặt vừa.
 
 | Vật | Trên thước gãy | Trên thước lành, từ số 0 | Dài bao nhiêu? |
 |---|---|---|---|
-| bút chì | từ 4 đến 11 | từ 0 đến 7 | 7 cm |
-| chìa khóa | từ 4 đến 9 | từ 0 đến 5 | 5 cm |
-| sợi dây | từ 4 đến 13 | từ 0 đến 9 | 9 cm |
-| cái thìa | từ 4 đến 14 | từ 0 đến 10 | 10 cm |
+| bút chì | từ 4 đến 11 | từ 0 đến 7 | 7 cm |
+| chìa khóa | từ 4 đến 9 | từ 0 đến 5 | 5 cm |
+| sợi dây | từ 3 đến 12 | từ 0 đến 9 | 9 cm |
+| cái thìa | từ 4 đến 12 | từ 0 đến 8 | 8 cm |
 :::
 
 ## Dành cho người lớn
@@ -97,7 +97,7 @@ Lần nào cũng đo từ nút vừa thắt, đừng đo lại từ đầu dây.
 
 **Ai cắt?** Bạn cắt dây, và chơi xong thì bạn cất dây đi. Dây dài hơn một mét thì không quấn lên cổ, cũng không để bé cầm chơi một mình. Nhà có em nhỏ cùng chơi thì để cả nui ngoài tầm tay em.
 
-**Khi bé nhầm.** Có thể bé đọc số ở cuối vật mà không nhìn chỗ bắt đầu. Đừng nói ngay số đúng. Hãy đặt ngón tay vào chỗ bắt đầu và hỏi: "Chỗ này có phải số 0 không con?" Trong trò chơi, có khi một người lúc nào cũng đoán gần hơn hẳn. Khi ấy hai người chơi cùng phe với nhau: cùng chọn một số, và nếu lệch chưa đến 3 cm thì được một sợi nui.
+**Khi bé nhầm.** Có thể bé đọc số ở cuối vật mà không nhìn chỗ bắt đầu. Đừng nói ngay số đúng. Hãy đặt ngón tay vào chỗ bắt đầu và hỏi: "Chỗ này có phải số 0 không con?" Trong trò chơi, có khi một người lúc nào cũng đoán gần hơn hẳn. Khi ấy hai người chơi cùng phe với nhau: cùng chọn một số, và nếu lệch chưa đến 3 cm thì được một sợi nui.
 
 ## Sổ tay của cả chương
 

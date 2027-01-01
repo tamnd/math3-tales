@@ -50,9 +50,9 @@ With a string you can measure round things too: your head, a tree, or a cat that
 ![From one knot to the next it is always the same way.](figs/04-en.svg)
 
 1. A grown-up cuts a string as long as two big steps. Tie a knot near one end.
-2. Lay the ruler beside it, with the 0 at the knot. Tie the next knot at 10 cm. Before you pull it tight, push it to the right place.
+2. Lay the ruler beside it, with the 0 at the knot. Tie the next knot at 10 cm. Before you pull it tight, push it to the right place.
 3. Now lay the 0 at the new knot, and go on like this until you have ten long steps. That is one metre.
-4. Measure something round. Count the steps from knot to knot: each one is 10 cm.
+4. Measure something round. Count the steps from knot to knot: each one is 10 cm.
 
 Measure from the last knot each time, not from the beginning. A knot eats a bit of string.
 
@@ -66,29 +66,29 @@ Measure from the last knot each time, not from the beginning. A knot eats a bit 
 
    ![A spoon, a door, a bus and a finger.](figs/06-en.svg)
 
-3. Oliver is 131 cm tall, and Alice is 118 cm tall. How much taller is Oliver?
-4. Which is longer: 3 m 20 cm or 230 cm?
-5. The shelf is 100 cm wide inside, and the plank is 85 cm long. Whose hand fits in the place that is left?
+3. Oliver is 131 cm tall, and Alice is 118 cm tall. How much taller is Oliver?
+4. Which is longer: 3 m 20 cm or 230 cm?
+5. The shelf is 100 cm wide inside, and the plank is 85 cm long. Whose hand fits in the place that is left?
 
    ![Oliver's hand is on the left, and William's hand is on the right.](figs/07-en.svg)
 
-6. On a string there is a knot at the beginning, and then one more after each 10 cm. The string goes up to 1 m. How many knots are there?
-7. Oliver jumps 1 m 18 cm. Euclid jumps 136 cm. Who jumps further, and by how much?
-8. A pole stands in the pond. It is 1 m 50 cm long. In the mud there are 30 cm of it, and in the water there are 45 cm. How much of it looks out?
+6. On a string there is a knot at the beginning, and then one more after each 10 cm. The string goes up to 1 m. How many knots are there?
+7. Oliver jumps 1 m 18 cm. Euclid jumps 136 cm. Who jumps further, and by how much?
+8. A pole stands in the pond. It is 1 m 50 cm long. In the mud there are 30 cm of it, and in the water there are 45 cm. How much of it looks out?
 
    ![From the mud to the top.](figs/08-en.svg)
 
 ::: {.answers}
-**Answers.** *The box:* you can see four rulers, and not one of them is whole. *The kitchen:* in the picture the wooden spoon is the longest and the cup is the shortest. 1. The green one: from 3 to 12 are 9 steps. The red one has 7 and the blue one has 6. 2. The spoon 17 cm, the door 2 m, the bus 11 m, the finger 1 cm. 3. 13 cm. From 118 to 120 are 2, and from 120 to 131 are 11. 4. 3 m 20 cm. That is 320 cm. 5. Oliver's hand. 100 − 85 = 15, so 15 cm are left. 6. Eleven. There are ten steps, and the first knot stands before the first step. 7. Euclid. 1 m 18 cm are 118 cm, and 136 − 118 = 18. So it is 18 cm further. 8. 75 cm. The pole is 150 cm long. 30 and 45 are 75, and 150 − 75 = 75.
+**Answers.** *The box:* you can see four rulers, and not one of them is whole. *The kitchen:* in the picture the wooden spoon is the longest and the cup is the shortest. 1. The green one: from 3 to 12 are 9 steps. The red one has 7 and the blue one has 6. 2. The spoon 17 cm, the door 2 m, the bus 11 m, the finger 1 cm. 3. 13 cm. From 118 to 120 are 2, and from 120 to 131 are 11. 4. 3 m 20 cm. That is 320 cm. 5. Oliver's hand. 100 − 85 = 15, so 15 cm are left. 6. Eleven. There are ten steps, and the first knot stands before the first step. 7. Euclid. 1 m 18 cm are 118 cm, and 136 − 118 = 18. So it is 18 cm further. 8. 75 cm. The pole is 150 cm long. 30 and 45 are 75, and 150 − 75 = 75.
 
-*Push the broken ruler.* The numbers at the two ends change, and the steps stay.
+*Push the broken ruler.* The numbers at the two ends change, and the steps stay. The string is so long that it fits in only one place on the broken ruler.
 
 | The thing | On the broken ruler | On the whole ruler, from 0 | How long? |
 |---|---|---|---|
-| pencil | from 4 to 11 | from 0 to 7 | 7 cm |
-| key | from 4 to 9 | from 0 to 5 | 5 cm |
-| string | from 4 to 13 | from 0 to 9 | 9 cm |
-| spoon | from 4 to 14 | from 0 to 10 | 10 cm |
+| pencil | from 4 to 11 | from 0 to 7 | 7 cm |
+| key | from 4 to 9 | from 0 to 5 | 5 cm |
+| string | from 3 to 12 | from 0 to 9 | 9 cm |
+| spoon | from 4 to 12 | from 0 to 8 | 8 cm |
 :::
 
 ## For the grown-up
@@ -97,7 +97,7 @@ Measure from the last knot each time, not from the beginning. A knot eats a bit 
 
 **Who cuts.** You cut the string, and you put it away after the game. A string that is longer than a metre does not belong around a neck, nor in the hands of a child who is alone. If a younger child plays with you, keep the noodles out of reach too.
 
-**If it goes wrong.** Your child may read the number at the end of the thing and not look at the beginning. Do not say the right number. Put your finger on the beginning and ask: "Does it start at 0?" And in the game one of you may always be much nearer. Then play together against the ruler: you agree on one guess, and you get a noodle if it is less than 3 cm away.
+**If it goes wrong.** Your child may read the number at the end of the thing and not look at the beginning. Do not say the right number. Put your finger on the beginning and ask: "Does it start at 0?" And in the game one of you may always be much nearer. Then play together against the ruler: you agree on one guess, and you get a noodle if it is less than 3 cm away.
 
 ## The notebook of the chapter
 

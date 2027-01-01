@@ -89,7 +89,7 @@ Em đặt hai dải ruy băng nối nhau. Cả hai dài bao nhiêu?
 
 ![Dải đỏ hết ở đâu thì dải xanh bắt đầu ở đó.](figs/07-vi.svg)
 
-1. Người lớn cắt hai dải ruy băng hoặc hai sợi dây: một dải dài 1 m, một dải dài 35 cm.
+1. Người lớn cắt hai dải ruy băng hoặc hai sợi dây: một dải dài 1 m, một dải dài 35 cm.
 2. Em đặt hai dải nối nhau trên sàn, không để hở.
 3. Em nói trước xem cả hai dài bao nhiêu xăng-ti-mét. Rồi đo từ đầu này đến đầu kia. Em nói đúng không?
 4. Bây giờ em đặt hai dải cạnh nhau, cùng bắt đầu từ một chỗ. Dải đỏ dài hơn bao nhiêu?
@@ -100,23 +100,23 @@ Chơi xong, người lớn cất ruy băng đi.
 
 > Một độ dài tính bằng mét, một độ dài tính bằng xăng-ti-mét thì em đổi cả hai ra xăng-ti-mét trước. Sau đó em cộng hay trừ như với các số khác.
 
-Với tấm ván, ta viết **200 cm − 85 cm = 115 cm**. Sau mỗi số phải có **đơn vị**, ở kết quả cũng vậy.
+Với tấm ván, ta viết **200 cm − 85 cm = 115 cm**. Sau mỗi số phải có **đơn vị**, ở kết quả cũng vậy.
 
 ## Thử nghĩ xem
 
-1. Hai tấm ván đặt nối nhau. Một tấm dài 30 cm, một tấm dài 40 cm. Cả hai dài bao nhiêu?
-2. Một sợi dây dài 2 m nối với một sợi dài 50 cm, coi như chỗ thắt nút không làm dây ngắn đi. Oliver bảo: "52 xăng-ti-mét." Chưa cần tính, làm sao em biết là sai?
+1. Hai tấm ván đặt nối nhau. Một tấm dài 30 cm, một tấm dài 40 cm. Cả hai dài bao nhiêu?
+2. Một sợi dây dài 2 m nối với một sợi dài 50 cm, coi như chỗ thắt nút không làm dây ngắn đi. Oliver bảo: "52 xăng-ti-mét." Chưa cần tính, làm sao em biết là sai?
 3. "Một với một là hai," Euclid nói, rồi đặt một mét nối với một xăng-ti-mét. Hai gì cơ?
 
 ::: {.answers}
-**Trả lời.** *Đến lượt em:* cả hai dài 135 cm, dải đỏ dài hơn 65 cm. 1. 70 cm. 2. Riêng sợi thứ nhất đã dài 200 cm rồi. Cả hai sợi dài 250 cm. 3. Hai đoạn, chứ không phải hai mét, cũng không phải hai xăng-ti-mét. Cả hai đoạn dài 101 cm.
+**Trả lời.** *Đến lượt em:* cả hai dài 135 cm, dải đỏ dài hơn 65 cm. 1. 70 cm. 2. Riêng sợi thứ nhất đã dài 200 cm rồi. Cả hai sợi dài 250 cm. 3. Hai đoạn, chứ không phải hai mét, cũng không phải hai xăng-ti-mét. Cả hai đoạn dài 101 cm.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Độ dài cũng cộng trừ được như các số, miễn là cùng đơn vị. Vì thế câu hỏi đầu tiên không phải là "cộng hay trừ?", mà là "đang tính bằng gì?". Có 1 m = 100 cm rồi, bé làm được với các số trong phạm vi 1000 đã học. Lần nào nói kết quả cũng nói cả đơn vị.
+**Ý chính.** Độ dài cũng cộng trừ được như các số, miễn là cùng đơn vị. Vì thế câu hỏi đầu tiên không phải là "cộng hay trừ?", mà là "đang tính bằng gì?". Có 1 m = 100 cm rồi, bé làm được với các số trong phạm vi 1000 đã học. Lần nào nói kết quả cũng nói cả đơn vị.
 
-**Khi bé nhầm.** Có thể bé cộng 2 m với 50 cm thành 52, hoặc bảo 2 m không bớt được 85 cm. Đừng đọc quy tắc ngay. Hãy dang tay, hoặc chỉ vào cánh cửa, cho bé thấy hai mét dài thế nào, rồi hỏi: "85 xăng-ti-mét có nằm vừa trong này không?" Nhìn là thấy ngay con số kia không thể đúng.
+**Khi bé nhầm.** Có thể bé cộng 2 m với 50 cm thành 52, hoặc bảo 2 m không bớt được 85 cm. Đừng đọc quy tắc ngay. Hãy dang tay, hoặc chỉ vào cánh cửa, cho bé thấy hai mét dài thế nào, rồi hỏi: "85 xăng-ti-mét có nằm vừa trong này không?" Nhìn là thấy ngay con số kia không thể đúng.
 
 **Ngày mai.** Đặt một chiếc giày nối với một cái thìa, đoán xem cả hai dài bao nhiêu, rồi đo. Nhà mình có đôi giày nào mà hai chiếc nối nhau dài hơn một mét không?
 

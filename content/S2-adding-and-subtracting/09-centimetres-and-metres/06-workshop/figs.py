@@ -4,8 +4,8 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from building import BOARD_EDGE, CREAM, DARK, INK, RED, SPAN, STRING, board, finger, long_cat, pencil, ruler, site, span, spoon, string, trestle
-from lane import cottage, guest, lane, money, wall
+from building import BOARD_EDGE, CREAM, INK, RED, SPAN, STRING, board, finger, long_cat, pencil, ruler, site, span, spoon, string, trestle
+from lane import cottage, guest, lane, money
 from sheet import Sheet, both
 
 RIBBONS = (('#c8321e', 0, 7), ('#3f78b5', 5, 11), ('#5f8f3e', 3, 12))
@@ -69,7 +69,7 @@ def draw(lang, t, num):
 
     s = Sheet(700, 240)                                                          # 2: the play, as it begins
     s.rect(0, 0, 700, 240, '#e9d2a4')
-    at = ruler(s, 110, 128, 48, 3, 14, h=72, left=True, size=26, start=3, zero=24)
+    at = ruler(s, 110, 128, 53, 3, 12, h=72, left=True, size=26, start=3, zero=24)
     pencil(s, at(4), at(11), 88, 32)
     s.save('02', lang, t['play'])
 
@@ -116,7 +116,7 @@ def draw(lang, t, num):
     small_door(s, 232, 164, 128)
     bus(s, 352, 164)
     s.add(finger(612, 164, 1.15))
-    for x, (n, _) in zip((96, 262, 440, 612), THINGS):
+    for x, (n, _) in zip((96, 262, 440, 612), THINGS, strict=True):
         s.rect(x - 62, 188, 124, 46, CREAM, INK, 2.4, r=5)
         s.text(x - 28, 222, str(n), size=30, bold=True)
         s.rect(x + 4, 196, 48, 30, 'none', INK, 2, r=4)

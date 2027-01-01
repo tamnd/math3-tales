@@ -106,23 +106,23 @@ When you have finished, the grown-up puts the string away.
 
 > A number alone does not tell how long a thing is. Small steps are good for small things, and big steps are good for long things. One big step has a hundred small ones in it.
 
-The big step is called **one metre**, **1 m**. We write **1 m = 100 cm**. So 2 m = 200 cm, and 5 m 9 cm = 509 cm.
+The big step is called **one metre**, **1 m**. We write **1 m = 100 cm**. So 2 m = 200 cm, and 5 m 9 cm = 509 cm.
 
 ## Think about it
 
-1. Which is longer: 3 m of ribbon or 3 cm of ribbon?
+1. Which is longer: 3 m of ribbon or 3 cm of ribbon?
 2. Oliver says: "150 centimetres are longer than 2 metres, because 150 is more than 2." How do you find out if he is right?
 3. A snail wants to creep one metre. She has crept 99 centimetres, and she is tired. How much is still missing?
 
 ::: {.answers}
-**Answers.** 1. 3 m of ribbon. 2. Say both in centimetres. 2 m are 200 cm, and 200 is more than 150. So the 2 metres are longer, by 50 cm. 3. One centimetre, about as much as your finger is wide. She may sleep first.
+**Answers.** 1. 3 m of ribbon. 2. Say both in centimetres. 2 m are 200 cm, and 200 is more than 150. So the 2 metres are longer, by 50 cm. 3. One centimetre, about as much as your finger is wide. She may sleep first.
 :::
 
 ## For the grown-up
 
-**The idea.** For long things we take a bigger unit, so that the number stays small. One metre is a hundred centimetres, as a big bundle is a hundred rods. Because of this, 5 m 9 cm is written as 509 and the tens stay empty. Your child will need the same thought later for grams and kilograms, and for 5.09 m with a decimal point.
+**The idea.** For long things we take a bigger unit, so that the number stays small. One metre is a hundred centimetres, as a big bundle is a hundred rods. Because of this, 5 m 9 cm is written as 509 and the tens stay empty. Your child will need the same thought later for grams and kilograms, and for 5.09 m with a decimal point.
 
-**If it goes wrong.** Your child may push the two numbers together and write 59, or may think that 150 cm are longer than 2 m. Do not explain. Show one metre on the wall with your hand, and ask: "How many centimetres are in this one alone?"
+**If it goes wrong.** Your child may push the two numbers together and write 59, or may think that 150 cm are longer than 2 m. Do not explain. Show one metre on the wall with your hand, and ask: "How many centimetres are in this one alone?"
 
 **Tomorrow.** Look at the doors on your way. Most doors in a flat are about two metres high. Who can walk through without bending down, and who could stand on whose shoulders?
 

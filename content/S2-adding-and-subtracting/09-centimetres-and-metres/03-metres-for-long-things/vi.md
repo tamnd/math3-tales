@@ -106,23 +106,23 @@ Chơi xong, người lớn cất sợi dây đi.
 
 > Chỉ nói một con số thì chưa biết dài bao nhiêu. Đo vật nhỏ, ta dùng bước nhỏ. Đo vật dài, ta dùng bước lớn. Một bước lớn bằng một trăm bước nhỏ.
 
-Bước lớn ấy là **một mét**, viết là **1 m**. Ta viết **1 m = 100 cm**. Vậy 2 m = 200 cm, và 5 m 9 cm = 509 cm.
+Bước lớn ấy là **một mét**, viết là **1 m**. Ta viết **1 m = 100 cm**. Vậy 2 m = 200 cm, và 5 m 9 cm = 509 cm.
 
 ## Thử nghĩ xem
 
-1. Dải ruy băng 3 m và dải ruy băng 3 cm, dải nào dài hơn?
+1. Dải ruy băng 3 m và dải ruy băng 3 cm, dải nào dài hơn?
 2. Oliver bảo: "150 xăng-ti-mét dài hơn 2 mét, vì 150 lớn hơn 2." Làm sao em biết cậu ấy nói đúng hay sai?
 3. Một con ốc sên muốn bò một mét. Ốc đã bò được 99 xăng-ti-mét thì mệt quá. Còn bao nhiêu nữa mới đủ?
 
 ::: {.answers}
-**Trả lời.** 1. Dải 3 m. 2. Đổi cả hai ra xăng-ti-mét. 2 m là 200 cm, mà 200 lớn hơn 150. Vậy 2 mét dài hơn, dài hơn 50 cm. 3. Một xăng-ti-mét, chừng bằng bề ngang ngón tay em. Ốc cứ ngủ một giấc rồi bò tiếp.
+**Trả lời.** 1. Dải 3 m. 2. Đổi cả hai ra xăng-ti-mét. 2 m là 200 cm, mà 200 lớn hơn 150. Vậy 2 mét dài hơn, dài hơn 50 cm. 3. Một xăng-ti-mét, chừng bằng bề ngang ngón tay em. Ốc cứ ngủ một giấc rồi bò tiếp.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Vật dài thì dùng đơn vị lớn, để con số gọn lại. Một mét là một trăm xăng-ti-mét, cũng như một bó lớn là một trăm que. Vì thế 5 m 9 cm viết thành 509, chữ số hàng chục là 0. Sau này bé gặp lại ý này ở gam và ki-lô-gam, rồi ở số 5,09 m có dấu phẩy.
+**Ý chính.** Vật dài thì dùng đơn vị lớn, để con số gọn lại. Một mét là một trăm xăng-ti-mét, cũng như một bó lớn là một trăm que. Vì thế 5 m 9 cm viết thành 509, chữ số hàng chục là 0. Sau này bé gặp lại ý này ở gam và ki-lô-gam, rồi ở số 5,09 m có dấu phẩy.
 
-**Khi bé nhầm.** Có thể bé ghép hai số lại thành 59, hoặc nghĩ 150 cm dài hơn 2 m. Khoan giảng giải. Hãy lấy tay chỉ một mét trên tường rồi hỏi: "Riêng đoạn này đã là bao nhiêu xăng-ti-mét?"
+**Khi bé nhầm.** Có thể bé ghép hai số lại thành 59, hoặc nghĩ 150 cm dài hơn 2 m. Khoan giảng giải. Hãy lấy tay chỉ một mét trên tường rồi hỏi: "Riêng đoạn này đã là bao nhiêu xăng-ti-mét?"
 
 **Ngày mai.** Trên đường đi, cùng bé ngắm các cánh cửa. Cửa trong nhà thường cao khoảng hai mét. Ai đi qua mà không phải cúi? Ai phải đứng lên vai ai thì mới chạm được khung cửa?
 

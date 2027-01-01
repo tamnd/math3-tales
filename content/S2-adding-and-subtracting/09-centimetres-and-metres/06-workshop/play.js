@@ -1,18 +1,18 @@
 // The ruler without a beginning: the thing lies still, and the ruler goes step by step under it.
 Tales.start('broken-ruler', (box, lang) => {
-  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', RUST = '#c2410c', STEP = 34, LEFT = 110, LAST = 14, TOP = 190;
+  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', RUST = '#c2410c', STEP = 37, LEFT = 133, LAST = 12, TOP = 190;
   const THINGS = [
     { long: 7, colour: '#3f78b5', en: 'pencil', vi: 'bút chì', name: 'Bút chì' },
     { long: 5, colour: '#d9a41c', en: 'key', vi: 'chìa khóa', name: 'Chìa khóa' },
     { long: 9, colour: '#c8321e', en: 'string', vi: 'sợi dây', name: 'Sợi dây' },
-    { long: 10, colour: '#cfd8dc', en: 'spoon', vi: 'cái thìa', name: 'Cái thìa' },
+    { long: 8, colour: '#cfd8dc', en: 'spoon', vi: 'cái thìa', name: 'Cái thìa' },
   ];
   let which = 0, broken = true, place = 2, guess = 8, counted = false;
   const thing = () => THINGS[which], first = () => broken ? 3 : 0;
   const from = () => first() - 1 + place, to = () => from() + thing().long;
   const reaches = () => from() >= first() && to() <= LAST;
   const at = n => LEFT + (n - from()) * STEP;
-  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img' });
+  const svg = el('svg', { viewBox: '0 46 640 236', role: 'img' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const mine = el('strong', {});
 
@@ -24,12 +24,12 @@ Tales.start('broken-ruler', (box, lang) => {
     return [el('path', { d: `M${a} ${y - 7} L${b - 62} ${y - 4} V${y + 4} L${a} ${y + 7} Z`, fill: colour, ...line }), el('ellipse', { cx: b - 34, cy: y, rx: 34, ry: 19, fill: colour, ...line })];
   }
   function drawRuler() {
-    const a = at(first()), b = at(LAST) + 16, low = TOP + 78;
+    const a = at(first()), b = at(LAST) + 19, low = TOP + 78;
     const edge = broken ? `M${a - 12} ${TOP} L${a - 21} ${TOP + 18} L${a - 11} ${TOP + 34} L${a - 22} ${TOP + 52} L${a - 13} ${TOP + 64} L${a - 18} ${low}` : `M${a - 16} ${TOP} V${low}`;
     const kids = [el('path', { d: `${edge} H${b} V${TOP} Z`, fill: '#f6df8f', stroke: INK, 'stroke-width': 3, 'stroke-linejoin': 'round' })];
     for (let n = first(); n <= LAST; n++) kids.push(
       el('line', { x1: at(n), y1: TOP + 1, x2: at(n), y2: TOP + (n % 5 ? 20 : 27), stroke: INK, 'stroke-width': 3 }),
-      el('text', { x: at(n), y: TOP + 56, 'font-size': 25, 'font-weight': 600, 'text-anchor': 'middle', fill: INK }, String(n)));
+      el('text', { x: at(n), y: TOP + 56, 'font-size': 24, 'font-weight': 600, 'text-anchor': 'middle', fill: INK }, String(n)));
     return kids;
   }
   function draw() {
