@@ -17,12 +17,12 @@ Tales.start('fill-ferry', (box, lang) => {
     for (const y of [120, 220]) kids.push(el('rect', { x: 98, y: y - 42, width: 432, height: 84, rx: 14, fill: '#c9a06c', stroke: DARK, 'stroke-width': 2.4 }));
     for (let k = 1; k <= 10; k++) {
       const [x, y] = seat(k);
-      kids.push(el('circle', { cx: x, cy: y, r: 30, fill: '#fffaf0', stroke: DARK, 'stroke-width': 3 }));
+      kids.push(el('circle', { cx: x, cy: y, r: 30, fill: '#a97f4c', stroke: DARK, 'stroke-width': 3 }));
       if (k <= n && guess !== null) kids.push(hat(k));
     }
-    if (guess === null) for (let i = 0; i < 10; i++) {
-      const a = 90 + 45 * i;
-      kids.push(el('path', { d: `M${a} 38 H${a + 45} V296 Q${a + 22.5} 322 ${a} 296 Z`, fill: i % 2 ? '#cf4a3c' : '#f7f3e8', stroke: DARK, 'stroke-width': 2.4 }));
+    if (guess === null) for (let i = 0; i < 18; i++) {
+      const a = 90 + 25 * i;
+      kids.push(el('path', { d: `M${a} 38 H${a + 25} V296 Q${a + 12.5} 314 ${a} 296 Z`, fill: i % 2 ? '#cf4a3c' : '#f7f3e8', stroke: DARK, 'stroke-width': 1.8 }));
     }
     svg.replaceChildren(...kids);
   }
@@ -33,8 +33,8 @@ Tales.start('fill-ferry', (box, lang) => {
     const rest = 10 - n;
     let s = vi ? `Em nói ${guess}. Bạt mở rồi: có ${people(n)}, còn ${free(rest)}. ` : `You said ${guess}. The awning is off: ${people(n)}, and ${free(rest)}. `;
     if (n === 0) s += vi ? 'Bác Carla che mưa cho mười cái ghế.' : 'Carla has kept ten seats dry.';
-    else if (n === 10) s += vi ? 'Cả hai dãy ghế đều đầy.' : 'Both benches are full.';
-    else if (n === 5) s += vi ? 'Ghế trước đầy, ghế sau chẳng có ai.' : 'The front bench is full, and behind it nobody sits.';
+    else if (n === 10) s += vi ? 'Cả hai hàng ghế đều kín.' : 'Both benches are full.';
+    else if (n === 5) s += vi ? 'Kín hàng trước, hàng sau chẳng có ai.' : 'The front bench is full, and behind it nobody sits.';
     else s += vi ? `Đổi lại, nếu có ${people(rest)} thì còn ${free(n)}.` : `The other way round, with ${people(rest)}, ${n === 1 ? '1 seat would be' : n + ' seats would be'} free.`;
     return s;
   }
@@ -49,7 +49,7 @@ Tales.start('fill-ferry', (box, lang) => {
     say10.forEach((b, k) => b.setAttribute('aria-pressed', k === guess));
   }
   box.append(svg, say,
-    el('p', {}, vi ? 'Mấy người khách xuống đò?' : 'How many passengers get on?'), el('div', { class: 'row' }, ...sit),
+    el('p', {}, vi ? 'Mấy người khách lên đò?' : 'How many passengers get on?'), el('div', { class: 'row' }, ...sit),
     el('p', {}, vi ? 'Còn mấy chỗ trống?' : 'How many seats are free?'), el('div', { class: 'row' }, ...say10));
   show();
 });
