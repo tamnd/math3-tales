@@ -58,13 +58,14 @@ def moved(t, num):
     s.arrow(*p(-.12, 0), *p(2.35, 0), GREY, 1.5, head=8)
     s.arrow(*p(0, -.16), *p(0, 2.16), GREY, 1.5, head=8)
     s.text(p(2.35, 0)[0] + 8, 386, t['east'], at='start', size=14)
+    s.text(p(0, 0)[0] + 12, 20, t['north'], at='start', size=14)
     s.line(*p(0, 0), *p(1, 1), INK, 2, '7 6')
     for c, width in ((1, 5), (1.5, 3.5), (2, 3.5)):
         a = min(c + .12, 2.1)
         s.line(*p(c - a, a), *p(a, c - a), ORANGE, width)
         X, Y = p(c / 2, c / 2)
         s.dot(X, Y, INK, 7)
-        s.text(X - 18, Y + 5, num(best(c), 3 if c == 1.5 else 0) + ' m', at='end', bold=True)
+        s.text(X - (11 if c == 1.5 else 18), Y + 5, num(round(best(c), 1), 1 if c == 1.5 else 0) + ' m', at='end', bold=True, size=14 if c == 1.5 else 16)
         s.text(p(c, 0)[0] - 4, 412, f'c = {num(c)}', bold=True, size=15)
     s.text(62, 412, t['hut'], size=14)
     s.add(kit.person(MENDER, 590, 300, 1.25, -1, arm=0))
@@ -177,18 +178,18 @@ def road(t, num):
 
 
 TEXT = {
-    'en': {'sep': ',', 'hut': 'hut', 'east': 'east', 'move': 'the path is moved', 'metres': 'metres', 'bill': "Oliver's bill", 'curve': 'height of the best place', 'bench': 'the bench', 'e': '10 m east', 'n': '10 m north',
+    'en': {'sep': ',', 'hut': 'hut', 'east': 'east', 'north': 'north', 'move': 'the path is moved', 'metres': 'metres', 'bill': "Oliver's bill", 'curve': 'height of the best place', 'bench': 'the bench', 'e': '10 m east', 'n': '10 m north',
            'ne': '5 m and 5 m', 'each': 'each step gains', 'well': 'well', 'corner': 'the corners', 'far': 'farthest, about 11.9 m', 'side': 'the middles of the sides', 'near': 'nearest, 10 m', 'tip': 'here the rule', 'tip2': 'has no arrow',
            'rule': 'arrow of the rule', 'f': 'arrow of f = x',
            'road': [('a letter', 'what does moving bring?'), ('the bill', '225 and only 125'), ('a price', 'for the first small piece'), ('any step', 'the same gain'), ('four steps', 'a rope for the market'), ('the tip', 'an arrow that is 0')],
-           'titles': ['Three parallel paths on the map, with their best places at 1475, 1565.625 and 1600 metres on a dashed line from the hut to the summit', 'A curve of best heights and a straight line that leaves it at c = 1 and ends at 1700',
+           'titles': ['Three parallel paths on the map, with their best places at 1475, 1565.6 and 1600 metres on a dashed line from the hut to the summit', 'A curve of best heights and a straight line that leaves it at c = 1 and ends at 1700',
                       'Two parallel paths and three steps from the bench, each reaching the second path', 'A square with round corners, two circles round its middle and eight places where they touch the edge',
                       'A curve with a sharp tip, arrows square to it that shrink towards the tip, and an arrow to the east at the tip', 'Six boxes with the steps of the tale']},
-    'vi': {'sep': ';', 'hut': 'nhà gỗ', 'east': 'đông', 'move': 'dời con đường', 'metres': 'mét', 'bill': 'hóa đơn của Oliver', 'curve': 'độ cao của chỗ cao nhất', 'bench': 'cái ghế', 'e': '10 m về đông', 'n': '10 m về bắc',
+    'vi': {'sep': ';', 'hut': 'nhà gỗ', 'east': 'đông', 'north': 'bắc', 'move': 'dời con đường', 'metres': 'mét', 'bill': 'hóa đơn của Oliver', 'curve': 'độ cao của chỗ cao nhất', 'bench': 'cái ghế', 'e': '10 m về đông', 'n': '10 m về bắc',
            'ne': '5 m và 5 m', 'each': 'bước nào cũng lên', 'well': 'giếng', 'corner': 'các góc', 'far': 'xa nhất, khoảng 11,9 m', 'side': 'giữa các cạnh', 'near': 'gần nhất, 10 m', 'tip': 'ở đây quy định', 'tip2': 'không có mũi tên',
            'rule': 'mũi tên của quy định', 'f': 'mũi tên của f = x',
-           'road': [('một lá thư', 'dời đường thì được gì?'), ('tờ hóa đơn', '225 mà chỉ có 125'), ('cái giá', 'của mẩu đầu tiên'), ('bước nào cũng thế', 'lên thêm chừng ấy'), ('bốn bước', 'sợi dây cho cái chợ'), ('mũi nhọn', 'mũi tên bằng 0')],
-           'titles': ['Ba con đường song song trên bản đồ, chỗ cao nhất của chúng ở 1475, 1565,625 và 1600 mét, nằm trên đường đứt nét từ nhà gỗ lên đỉnh', 'Đường cong các độ cao tốt nhất và một đường thẳng rời nó ở c = 1, kết thúc ở 1700',
+           'road': [('một lá thư', 'dời đường thì được gì?'), ('tờ hóa đơn', '225 mà chỉ có 125'), ('cái giá', 'của đoạn đầu tiên'), ('bước nào cũng thế', 'lên thêm chừng ấy'), ('bốn bước', 'sợi dây cho cái chợ'), ('mũi nhọn', 'mũi tên bằng 0')],
+           'titles': ['Ba con đường song song trên bản đồ, chỗ cao nhất của chúng ở 1475, 1565,6 và 1600 mét, nằm trên đường đứt nét từ nhà gỗ lên đỉnh', 'Đường cong các độ cao tốt nhất và một đường thẳng rời nó ở c = 1, kết thúc ở 1700',
                       'Hai con đường song song và ba bước từ cái ghế, bước nào cũng sang tới đường thứ hai', 'Hình vuông góc tròn, hai vòng tròn quanh tâm và tám chỗ chúng chạm mép',
                       'Đường cong có mũi nhọn, các mũi tên vuông góc với nó ngắn dần về phía mũi nhọn, và một mũi tên về phía đông tại mũi nhọn', 'Sáu ô ghi các bước của truyện']},
 }

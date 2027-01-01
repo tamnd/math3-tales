@@ -1,7 +1,7 @@
 ---
 title: Giá của một ki-lô-mét
 form: 2
-quote: "Nhận dời đường trong lúc khách chờ. Xin khách đừng đứng chờ trên đường."
+quote: "Nhận dời đường, chờ lấy ngay. Xin khách đừng đứng chờ trên đường."
 by: "Biển treo trên xe của bác sửa đường"
 ---
 
@@ -9,21 +9,21 @@ by: "Biển treo trên xe của bác sửa đường"
 
 Bác sửa đường không ham tính giá. Cậu Oliver thì ham. Từ hôm đặt ghế, cậu cứ mang theo một con số mà không biết nó dùng để làm gì.
 
-Hiện giờ con đường theo quy định $x+y=1$: nó chạy chéo tấm bản đồ quanh nhà gỗ từ tây bắc xuống đông nam, và cắt trục đông ở chỗ cách nhà gỗ $1$ ki-lô-mét. Chỗ cao nhất của nó là $(\frac12;\frac12)$, cao $1475$ mét, và ở đó mũi tên của độ cao bằng $225$ lần mũi tên $(1;1)$ của con đường. Con số của Oliver là số $225$ ấy. Nếu dời đường đi thì quy định trở thành $x+y=c$, và đường cắt trục đông ở chỗ cách nhà gỗ $c$ ki-lô-mét. Với $c=2$, đường đi qua đúng đỉnh núi $(1;1)$.
+Hiện giờ con đường theo quy định $x+y=1$. (Quy định chính là cái mà sách vở gọi là ràng buộc. Trong truyện, ta cứ gọi nôm na là quy định.) Nó chạy chéo tấm bản đồ quanh nhà gỗ từ tây bắc xuống đông nam, và cắt trục đông ở chỗ cách nhà gỗ $1$ ki-lô-mét. Chỗ cao nhất của nó là $(\frac12;\frac12)$, cao $1475$ mét, và ở đó mũi tên của độ cao bằng $225$ lần mũi tên $(1;1)$ của con đường. Con số của Oliver là số $225$ ấy. Nếu dời đường đi thì quy định trở thành $x+y=c$, và đường cắt trục đông ở chỗ cách nhà gỗ $c$ ki-lô-mét. Ta sẽ đo quãng dời đường dọc theo trục này. Nếu đo thẳng từ đường cũ sang đường mới thì ngắn hơn, chừng $0{,}71$ ki-lô-mét cho mỗi ki-lô-mét trên trục. Với $c=2$, đường đi qua đúng đỉnh núi $(1;1)$.
 
 Khi $c$ tăng một chút thì chỗ cao nhất lên thêm được bao nhiêu?
 
 ## Tờ hóa đơn
 
-"Mỗi ki-lô-mét được hai trăm hai mươi lăm mét," Oliver nói. Cậu viết hóa đơn cho trọn một ki-lô-mét dời đường, tính $225$ mét, và Hội trả tiền ngay. Đường được dời tới $c=2$, rồi cả Hội vác thước lên núi đo.
+"Mỗi ki-lô-mét được hai trăm hai mươi lăm mét," Oliver nói. Cậu viết hóa đơn: dời một ki-lô-mét, lên $225$ mét. Hội trả tiền ngay. Đường được dời tới $c=2$, rồi cả Hội vác thước lên núi đo.
 
 Trên đường $x+y=c$, độ cao chỉ phụ thuộc vào tích $x(c-x)$. Thay $y$ bằng $c-x$ thì được
 
 $$h=1200+100\,\big(3c-c^3+3c\,x(c-x)\big)$$
 
-và tích ấy lớn nhất ở chính giữa, khi $x=\frac c2$. Vậy với mỗi $c$ từ $0$ đến $2$, chỗ cao nhất là $(\frac c2;\frac c2)$, và độ cao ở đó là $1200+200\left(3\cdot\frac c2-\left(\frac c2\right)^3\right)$.
+và tích ấy lớn nhất ở chính giữa, khi $x=\frac c2$. Vậy với mỗi $c$ lớn hơn $0$ và không quá $2$, chỗ cao nhất là $(\frac c2;\frac c2)$, và độ cao ở đó là $1200+200\left(3\cdot\frac c2-\left(\frac c2\right)^3\right)$.
 
-| Số $c$ của con đường | Độ cao của chỗ cao nhất | Lên thêm so với $c=1$ | Tính ra trên mỗi ki-lô-mét dời đường |
+| Số $c$ của con đường | Độ cao của chỗ cao nhất | Lên thêm so với $c=1$ | Tính ra trên mỗi ki-lô-mét của trục |
 |---:|---:|---:|---:|
 | 1,01 | 1477,242 | 2,242 | 224,2 |
 | 1,1 | 1496,725 | 21,725 | 217,25 |
@@ -34,7 +34,7 @@ và tích ấy lớn nhất ở chính giữa, khi $x=\frac c2$. Vậy với m�
 
 Dời trọn một ki-lô-mét, Hội chỉ nhận được $125$ mét. Họ đòi lại tiền của $100$ mét, còn Oliver thì im thin thít.
 
-Nhưng hãy đọc cột cuối cùng từ dưới lên. Dời càng ít thì con số càng tới gần $225$ mét trên một ki-lô-mét. Số của Oliver đúng, với tư cách là giá của mẩu dời đường **đầu tiên**. Dời được nửa ki-lô-mét rồi thì ở chỗ cao nhất mới là $(\frac34;\frac34)$, mũi tên chỉ còn bằng $131{,}25$ lần $(1;1)$, và ở đỉnh núi con số ấy là $0$. Một đoàn tàu lúc này đang chạy $100$ ki-lô-mét một giờ, một giờ nữa chưa chắc đã đi được $100$ ki-lô-mét.
+Nhưng hãy đọc cột cuối cùng từ dưới lên. Dời càng ít thì con số càng tới gần $225$ mét trên một ki-lô-mét. Số của Oliver không sai, nhưng đó chỉ là giá của đoạn dời **đầu tiên**, một đoạn rất ngắn. Dời được nửa ki-lô-mét rồi thì ở chỗ cao nhất mới là $(\frac34;\frac34)$, mũi tên chỉ còn bằng $131{,}25$ lần $(1;1)$, và ở đỉnh núi con số ấy là $0$. Một đoàn tàu lúc này đang chạy $100$ ki-lô-mét một giờ, một giờ nữa chưa chắc đã đi được $100$ ki-lô-mét.
 
 ![Hình 2. Độ cao của chỗ cao nhất ứng với từng số c. Đường thẳng là tờ hóa đơn của Oliver, chỉ đúng ở chỗ bắt đầu.](figs/02-vi.svg)
 
@@ -46,7 +46,7 @@ Một con số nằm giữa hai mũi tên mà lại biết việc dời đườn
 
 $$225u+225v=225\,(u+v)=225\cdot0{,}01=2{,}25$$
 
-mét. Cô bước về phía đông cũng được, về phía bắc cũng được, chếch ở giữa cũng được. Miễn là bước chân đưa cô sang tới con đường mới thì độ cao thêm được vẫn chừng ấy, vì mũi tên của ngọn núi là một bội của mũi tên của quy định. Bước chân phải làm cho $x+y$ tăng $0{,}01$, và độ cao tăng theo, gấp $225$ lần.
+mét. Cô bước về phía đông cũng được, về phía bắc cũng được, chếch ở giữa cũng được. Miễn là bước nhỏ ấy đưa cô sang tới con đường mới thì độ cao thêm được vẫn chừng ấy, vì mũi tên của độ cao là một bội của mũi tên quy định. Bước chân phải làm cho $x+y$ tăng $0{,}01$, và độ cao tăng theo, gấp $225$ lần.
 
 ![Hình 3. Ba bước khác nhau từ cái ghế sang con đường đã dời, phóng rất to. Bước nào cũng lên được khoảng 2,25 mét.](figs/03-vi.svg)
 
@@ -64,7 +64,7 @@ và người ta muốn biết sợi dây phải dài bao nhiêu để từ giế
 
 ![Hình 4. Mép chợ và các vòng tròn quanh giếng. Chúng chạm mép chợ ở giữa các cạnh và ở các góc.](figs/04-vi.svg)
 
-Bước một: có chỗ xa nhất thật không? Mép chợ nằm gọn trong một vùng bị chặn và chứa mọi điểm biên của nó. Trên một tập như thế, hàm liên tục nào cũng có giá trị lớn nhất. Ở Chương 2, đó là đồng cỏ không để lọt gì.
+Bước một: có chỗ xa nhất thật không? Mép chợ nằm gọn trong một vùng bị chặn và chứa mọi điểm biên của nó. Trên một tập như thế, hàm liên tục nào cũng có giá trị lớn nhất. Ở Chương 2, một tập như thế gọi là compact: nó giống đồng cỏ tính cả hàng rào.
 
 Bước hai: có chỗ nào mà mũi tên của quy định bằng $0$ không? Mũi tên ấy là $(4x^3;4y^3)$. Nó chỉ bằng $0$ ở cái giếng, mà giếng thì không nằm trên mép chợ.
 
@@ -72,7 +72,7 @@ Bước ba: ở mọi chỗ tốt nhất khác, mũi tên của $f$ phải bằn
 
 $$2x=4\lambda x^3\qquad 2y=4\lambda y^3\qquad x^4+y^4=1$$
 
-Nếu cả $x$ lẫn $y$ đều khác $0$ thì hai phương trình đầu cho $x^2=\frac1{2\lambda}$ và $y^2=\frac1{2\lambda}$. Vậy $x^2=y^2$, và quy định cho $x^4=\frac12$. Nếu một trong hai số bằng $0$ thì phương trình của nó tự đúng, còn số kia bằng $1$ hoặc $-1$.
+Nếu cả $x$ lẫn $y$ đều khác $0$ thì hai phương trình đầu cho $x^2=\frac1{2\lambda}$ và $y^2=\frac1{2\lambda}$. Vậy $x^2=y^2$, và quy định cho $x^4=\frac12$. Nếu $x=0$ thì phương trình đầu chỉ nói $0=0$. Khi ấy quy định cho $y$ bằng $1$ hoặc $-1$, và phương trình thứ hai cho $\lambda=\frac12$. Nếu $y=0$ thì cũng vậy, chỉ đổi vai hai số.
 
 Bước bốn: so sánh.
 
@@ -81,19 +81,19 @@ Bước bốn: so sánh.
 | giữa các cạnh, như $(1;0)$ | $\frac12$ | 1 | 10 m |
 | các góc, như $(0{,}841;\ 0{,}841)$ | $\frac{\sqrt2}2\approx0{,}707$ | $\sqrt2\approx1{,}414$ | khoảng 11,9 m |
 
-Xa nhất là các góc, gần nhất là điểm giữa các cạnh. Một sợi dây $12$ mét là đủ. Ta không cần biết trước nhân tử. Nó là một ẩn như các ẩn khác, nó giúp giải phương trình, và cuối cùng nó ở lại làm cái giá: nếu mép chợ là $x^4+y^4=1{,}01$ thì giá trị lớn nhất của $f$ tăng khoảng $0{,}707\cdot0{,}01$.
+Xa nhất là các góc, gần nhất là điểm giữa các cạnh. Một sợi dây $12$ mét là đủ. Ta không cần biết trước nhân tử. Nhân tử cũng là một ẩn như các ẩn khác, và cuối cùng ta đọc nó như một cái giá: nếu mép chợ là $x^4+y^4=1{,}01$ thì giá trị lớn nhất của $f$ tăng khoảng $0{,}707\cdot0{,}01$.
 
-Nhiều cuốn sách gói cả ba phương trình vào một hàm, gọi là **hàm Lagrange** $L=f-\lambda(g-c)$, trong đó $g=c$ là quy định. Độ dốc của nó theo $x$, theo $y$ và theo $\lambda$ cùng bằng $0$ đúng ở những nghiệm của ta. Nhưng đừng đi tìm chỗ cao nhất của $L$. Các nghiệm của ta chỉ là những chỗ bằng phẳng của $L$, và thường thì đó là những cái đèo.
+Nhiều cuốn sách gói cả ba phương trình vào một hàm, gọi là **hàm Lagrange** $L=f-\lambda(g-c)$, trong đó $g=c$ là quy định. Độ dốc của nó theo $x$, theo $y$ và theo $\lambda$ cùng bằng $0$ đúng ở những nghiệm của ta. Nhưng đừng đi tìm chỗ cao nhất của $L$. Các nghiệm của ta chỉ là những chỗ bằng phẳng của $L$. Từ một chỗ như thế, $L$ thường lên theo hướng này và xuống theo hướng khác, giống mặt đất ở một cái đèo.
 
 ## Con đường có mũi nhọn
 
-Bước hai trông như một thủ tục cho có lệ. Không phải thế. Ngày trước, ngành đường sắt để lại cho bác sửa đường một con đường theo quy định $y^2=x^3$. Nó từ phía đông chạy vào, thu lại thành một mũi nhọn ở $(0;0)$, rồi theo phía bên kia quay về đông. Chỗ nào trên đường nằm xa nhất về phía tây?
+Bước hai để làm gì? Ngày trước, ngành đường sắt để lại cho bác sửa đường một con đường theo quy định $y^2=x^3$. Nó từ phía đông chạy vào, thu lại thành một mũi nhọn ở $(0;0)$, rồi theo phía bên kia quay về đông. Chỗ nào trên đường nằm xa nhất về phía tây?
 
-![Hình 5. Con đường có mũi nhọn. Ở ngoài mũi nhọn, quy định có một mũi tên vuông góc với đường. Tại mũi nhọn thì không có mũi tên nào.](figs/05-vi.svg)
+![Hình 5. Con đường có mũi nhọn. Ở ngoài mũi nhọn, quy định có một mũi tên vuông góc với đường. Tại mũi nhọn, quy định không có mũi tên.](figs/05-vi.svg)
 
-Bình phương không bao giờ âm, nên $x^3$ cũng không âm, và mũi nhọn với $x=0$ là chỗ xa nhất về phía tây. Bây giờ thử các phương trình. Ta đo bằng $f=x$, và mũi tên của nó ở đâu cũng là $(1;0)$. Quy định là $y^2-x^3=0$, với mũi tên $(-3x^2;2y)$. Tại mũi nhọn, mũi tên này là $(0;0)$, mà nhân $(0;0)$ với số nào cũng không ra $(1;0)$. Ở đây hệ phương trình vô nghiệm, dù giá trị nhỏ nhất của $f$ nằm ngay tại đó. Ở một chỗ như thế, quy định không có phương nào để đem ra so. Vì vậy, những chỗ có mũi tên bằng $0$ phải được tự tay ghi thêm vào danh sách, rồi đem so với các chỗ khác.
+Bình phương không bao giờ âm, nên $x^3$ cũng không âm, và mũi nhọn với $x=0$ là chỗ xa nhất về phía tây. Bây giờ thử các phương trình. Ta đo bằng $f=x$, và mũi tên của nó ở đâu cũng là $(1;0)$. Quy định là $y^2-x^3=0$, với mũi tên $(-3x^2;2y)$. Tại mũi nhọn, mũi tên này là $(0;0)$, mà nhân $(0;0)$ với số nào cũng không ra $(1;0)$. Ở đây hệ phương trình vô nghiệm, dù giá trị nhỏ nhất của $f$ nằm ngay tại đó. Ở một chỗ như thế, mũi tên của quy định bằng $0$ nên không có phương, chẳng có gì để so. Vì vậy, những chỗ có mũi tên bằng $0$ phải được tự tay ghi thêm vào danh sách, rồi đem so với các chỗ khác.
 
-Ở những nơi người ta dùng các con số này hằng ngày, chúng thường được gọi là **giá bóng**. Một lò bánh muốn nướng được thật nhiều bánh với số bột, số giờ và cái lò đang có. Mỗi giới hạn ấy có một nhân tử, cho biết thêm một ki-lô-gam bột hay thêm một phút thì được thêm chừng nào bánh. Nếu hàng bên cạnh bán bột rẻ hơn mức đó thì nên mua thêm một ít. Nhưng chỉ một ít, vì mua rồi thì giá đã khác.
+Ở những nơi người ta dùng các con số này hằng ngày, chúng thường được gọi là **giá bóng**. Một lò bánh muốn lãi nhiều nhất với số bột, số giờ và cái lò đang có. Mỗi giới hạn ấy có một nhân tử, cho biết thêm một ki-lô-gam bột hay thêm một phút thì lãi thêm được bao nhiêu tiền. Chẳng hạn một ki-lô-gam bột đem về thêm $3$ đồng. Nếu hàng bên cạnh bán một ki-lô-gam giá $2$ đồng thì nên mua thêm, mua cho tới khi nhân tử giảm còn $2$. (Những giới hạn như thế nói "nhiều nhất là". Truyện thứ năm sẽ kể về chúng.)
 
 ## Con đường đã đi
 
@@ -106,10 +106,10 @@ Hội nhận lại tiền và giữ con đường. Bác sửa đường đóng t
 
 | Bước đầu giá viết ngoài hiên,
 | Khách xem cho kỹ, trả tiền thì đi.
-| Bước sau giá chẳng còn y,
-| Đừng đem giá cũ mà ghi cho mình.
-| Càng lên giá lại giảm nhanh,
-| Đến khi tới đỉnh thì thành số không.
+| Bước sau giá bớt tức thì,
+| Đừng đem giá cũ mà ghi cho tròn.
+| Càng lên, giá lại càng mòn,
+| Tới ngay trên đỉnh chỉ còn số 0.
 :::
 
 Sáng hôm sau, dưới cửa lại có một lá thư thứ hai. Có người đã cưa chéo một cái tháp tròn theo một tấm ván nghiêng, và bây giờ cần biết chỗ cao nhất của mép tháp. Mép tháp ấy phải theo hai quy định cùng một lúc. Vậy con số sẽ thuộc về quy định nào?
@@ -132,7 +132,7 @@ Cách đọc các ký hiệu: $\mathbf a$ là một vị trí có tọa độ $(
 |---|---|---|
 | Nhân tử Lagrange $\lambda$ | Con số giữa hai mũi tên | Biến việc chạm thành phương trình |
 | $\lambda$ là một cái giá | 2,25 mét cho 10 mét dời đường đầu tiên | Biết nới một quy định thì được gì |
-| Giá của mẩu đầu tiên | Tờ hóa đơn của Oliver | Không đem cái giá nhân với cả ki-lô-mét |
+| Giá của đoạn đầu tiên | Tờ hóa đơn của Oliver | Không đem cái giá nhân với cả ki-lô-mét |
 | Bốn bước | Sợi dây từ cái giếng | Tìm chỗ tốt nhất và chứng minh |
 | Hàm Lagrange | Ba phương trình trong một túi | Nhớ các phương trình |
 | Chỗ có mũi tên bằng 0 | Con đường có mũi nhọn | Không bỏ sót một chỗ tốt nhất |
@@ -144,11 +144,11 @@ Cách đọc các ký hiệu: $\mathbf a$ là một vị trí có tọa độ $(
 3. Có người viết quy định $x+y=1$ thành $2x+2y=2$. Chỗ cao nhất vẫn ở nguyên. Còn $\lambda$ thì sao?
 
 ::: {.answers}
-**Lời giải.** 1. Giá ở đó là $131{,}25$ mét trên một ki-lô-mét, nên được khoảng $131{,}25\cdot0{,}02=2{,}625$ mét. Với $0{,}5$ thì phép nhân cho hơn $65$ mét, trong khi từ đó lên đỉnh chỉ còn $1600-1565{,}625=34{,}375$ mét. 2. Đường tròn là compact, và mũi tên $(2x;2y)$ của nó không bằng $0$ ở chỗ nào trên đường tròn. Từ $1=2\lambda x$ và $1=2\lambda y$ suy ra $x=y$. Vậy có hai chỗ: $(1;1)$ với $\lambda=\frac12$ và giá trị $2$, rồi $(-1;-1)$ với $\lambda=-\frac12$ và giá trị $-2$. 3. Mũi tên của quy định trở thành $(2;2)$, nên $\lambda=112{,}5$. Bây giờ nó là giá của việc nâng số ở vế phải từ $2$ lên $3$, mà làm thế thì đường chỉ dời đi được một nửa quãng so với trước.
+**Lời giải.** 1. Giá ở đó là $131{,}25$ mét trên một ki-lô-mét, nên được khoảng $131{,}25\cdot0{,}02=2{,}625$ mét. Với $0{,}5$ thì phép nhân cho hơn $65$ mét, trong khi từ đó lên đỉnh chỉ còn $1600-1565{,}625=34{,}375$ mét. 2. Đường tròn là compact, và mũi tên $(2x;2y)$ của nó không bằng $0$ ở chỗ nào trên đường tròn. Từ $1=2\lambda x$ và $1=2\lambda y$ suy ra $x=y$. Vậy có hai chỗ: $(1;1)$ với $\lambda=\frac12$ và giá trị $2$, rồi $(-1;-1)$ với $\lambda=-\frac12$ và giá trị $-2$. 3. Mũi tên của quy định trở thành $(2;2)$, nên $\lambda=112{,}5$. Bây giờ nó là giá tính cho mỗi đơn vị của vế phải, lúc mới bắt đầu nâng từ $2$. Một đơn vị ở đó chỉ dời đường đi được một nửa quãng so với trước, nên giá cũng chỉ bằng một nửa.
 :::
 
 ## Ghi chú lịch sử
 
-**Cái giá cho một xí nghiệp gỗ dán.** Năm 1938, một xí nghiệp gỗ dán ở Leningrad nhờ nhà toán học Leonid Kantorovich giúp đỡ. Tám cái máy phải làm năm loại gỗ dán theo một tỉ lệ định sẵn, mà phòng thí nghiệm của xí nghiệp không tìm ra lịch chạy máy nào cho được nhiều gỗ nhất. Tháng 7 năm 1939, ông in một cuốn sách mỏng về cách tổ chức và lập kế hoạch sản xuất. Về sau, ông chỉ ra rằng việc phân chia những thứ khan hiếm gắn liền với giá của chúng. Trong những ý tưởng mà người ta nhắc tới khi ca ngợi ông có ý nghĩa kinh tế của các nhân tử: một nhân tử cho biết thêm một giờ chạy máy thì đáng giá bao nhiêu.
+**Cái giá cho một xí nghiệp gỗ dán.** Năm 1938, một xí nghiệp gỗ dán ở Leningrad nhờ nhà toán học Leonid Kantorovich giúp đỡ. Tám cái máy phải làm năm loại gỗ dán theo một tỉ lệ định sẵn, mà phòng thí nghiệm của xí nghiệp không tìm ra lịch chạy máy nào cho được nhiều gỗ nhất. Tháng 7 năm 1939, ông in một cuốn sách mỏng về cách tổ chức và lập kế hoạch sản xuất. Về sau, ông chỉ ra rằng việc phân chia những thứ khan hiếm gắn liền với giá của chúng. Người ta ca ngợi ông vì nhiều ý tưởng, trong đó có ý nghĩa kinh tế của các nhân tử: một nhân tử cho biết thêm một giờ chạy máy thì đáng giá bao nhiêu.
 
 *Nguồn: "Leonid Vitalyevich Kantorovich", MacTutor History of Mathematics Archive.*
