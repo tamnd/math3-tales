@@ -13,7 +13,7 @@ At nine in the evening she struck the gong, and all the doors of the town closed
 
 On this Monday the word was "garden". It was the 1,201st word in the book.
 
-Oliver and Alice had climbed the 112 steps because Oliver had an idea. If you want to know where the tiger will be tonight, you must count. He sat down with the book, and when the tea was cold he had finished. The garden stood there 471 times.
+Oliver and Alice had climbed the 112 steps because Oliver had an idea. If you want to know where the tiger will be tonight, you must count. He sat down with the book, and by the time the tea was cold he had finished. The garden stood there 471 times.
 
 "471 of 1,201," he said. "So tonight it is the garden with that chance, a little less than two fifths. And the same tomorrow night, and every night."
 
@@ -25,7 +25,7 @@ For somebody who has never opened the book, that is a good answer. Alice had ope
 
 ## What comes after the tea house?
 
-So they counted again, and this time they counted pairs. Between 1,201 mornings lie 1,200 nights, and each night leads from one word to the next. Alice made a row for each place. Whenever the print had been there, she looked one line further down in the book and made a mark for the place that came next.
+So they counted again, this time in pairs. Between 1,201 mornings lie 1,200 nights, and each night leads from one word to the next. Alice made a row for each place. Whenever the print had been there, she looked one line further down in the book and made a mark for the place that came next.
 
 | The print was at | then garden | tea house | kite loft | orchard | ferry | nights |
 |---|---:|---:|---:|---:|---:|---:|
@@ -39,7 +39,7 @@ So they counted again, and this time they counted pairs. Between 1,201 mornings 
 
 Read along the first row. After a print in the garden, the next one was in the garden again 235 times out of 470, which is half of the nights. Now read along the second row. After the tea house, the garden came 57 times out of 189, and that is only 30 per cent. The tea house itself never came. The orchard, which lies opposite, never came either. From the tea house the tiger had gone to the garden or to a neighbour on the ring, about equally often.
 
-So the last print matters. The 1,200 nights are not like throws of a coin, where each throw has forgotten the one before. Whoever has read this morning's word knows more about tonight than Oliver's fraction does.
+So the last print matters. A coin has forgotten its last throw, and these nights have not. Whoever has read this morning's word knows more about tonight than Oliver's fraction does.
 
 ![Figure 3. What came next, as a share of the nights. After the garden and after the tea house the shares are different.](figs/03-en.svg)
 
@@ -47,7 +47,7 @@ So the last print matters. The 1,200 nights are not like throws of a coin, where
 
 If the last word helps, thought Oliver, then the last two words must help more, and the last ten more still. And he had a theory. This morning the garden, yesterday morning the garden too: by now the tiger must be thoroughly tired of the garden. He would bet a week of washing-up on it.
 
-This is a question that a book can answer, so they took it seriously. They took all nights that began with a print in the garden and sorted them once more, by the word that stood above the garden. If Oliver was right, the garden should follow less often when the tiger had just been there twice.
+The book could answer this. They took all nights that began with a print in the garden and sorted them once more, by the word that stood above the garden. If Oliver was right, the garden should follow less often when the tiger had just been there twice.
 
 | Two mornings ago, then the garden | nights | garden again | share |
 |---|---:|---:|---:|
@@ -59,11 +59,11 @@ This is a question that a book can answer, so they took it seriously. They took 
 
 ![Figure 4. The share of nights in which the garden follows the garden, sorted by the print before. Each bar ends near one half.](figs/04-en.svg)
 
-The shares are not equal. They cannot be, any more than five people who each throw a coin sixty times will all get the same number of heads. But each of them is near one half, and the ferry, where the tiger had been only once, has the same low share as the garden. The book gives no sign that the tiger is tired, or that it remembers at all. (A book of 1,201 lines cannot prove such a thing. It could only have shown us that we were wrong.)
+The shares are not equal, just as five people who each throw a coin sixty times will hardly all get the same number of heads. But each of them is near one half. After two mornings in the garden the share is 0.48. When the tiger has only just arrived from the ferry, it is 0.48 as well. The book gives no sign that the tiger is tired, or that it remembers at all. (A book of 1,201 lines cannot prove such a thing. It could only have shown that we were wrong.)
 
 Professor Abel had come up the stairs without counting them. He took off his hat and laid it on the open page, so that only the last line looked out from under the brim. Then he raised his eyebrows at Oliver, as if to ask what was missing.
 
-Nothing was missing. As far as the book can tell, that one line says as much about tonight as all the lines above it. This is called the **Markov property**: if you know where the walk stands now, its past tells you nothing more about its next step. The place where it stands is its **state**, and a walk with this property is a **Markov chain**. (Readers of our book on linear algebra have met one in tale 9.1 there. It was a man with a coin, and he went from square to square.)
+Nothing was missing. As far as the book can tell, that one line says as much about tonight as all the lines above it. This is called the **Markov property**: if you know where the walk stands now, its past tells you nothing more about its next step. The place where it stands is its **state**, and a walk with this property is a **Markov chain**. (There is another one in our book on linear algebra, in tale 9.1: a man with a coin walks between three squares of a city. You do not need it here.)
 
 Oliver had lost his bet, and that evening he began his week at the sink of the tea house. It has a cup for each of its guests, he found, and one more for the tiger, just in case.
 
@@ -83,7 +83,7 @@ Oliver had lost his bet, and that evening he began his week at the sink of the t
 | It felt the ground beneath its paw,
 |     And that was all it knew.
 | The garden was the place it saw.
-|     It tossed for what to do.
+|     It took a coin and threw.
 :::
 
 ## The rule of the walk
@@ -100,27 +100,27 @@ Now one can write a rule in place of a list. After the garden: the garden with o
 
 Murloda looked at the table for a long time. She said that this was a supposition, since nobody had asked the tiger. It was a supposition that fitted 1,200 nights, and she would use it until the book complained.
 
-The table is called the **transition matrix**, and its name is $P$. The row says where the walk is, the column says where it goes, and $P(\text{garden},\text{orchard})=\tfrac18$ is read "from the garden to the orchard with one eighth". No number is negative, and each row adds up to $1$, because the tiger must be somewhere tomorrow. (In the book on linear algebra the columns added up to $1$. It is the same table, turned on its side.)
+The table is called the **transition matrix**, and its name is $P$. The row says where the walk is, the column says where it goes, and $P(\text{garden},\text{orchard})=\tfrac18$ is read "from the garden to the orchard with one eighth". No number is negative, and each row adds up to $1$, because the tiger must be somewhere tomorrow.
 
-![Figure 5. The same rule as a map. From the garden the tiger stays with 1/2. From each other place, three arrows with 1/3 each go out.](figs/05-en.svg)
+![Figure 5. The same rule as a map. From the garden the tiger stays with 1/2. Every blue arrow has the chance 1/3, and every orange arrow out of the garden 1/8.](figs/05-en.svg)
 
-With this table one can compute the chance of a whole story. This morning the print is in the garden. How likely is it that the next three words are garden, tea house, kite loft? The first step has the chance $\frac12$. If it has happened, the tiger is in the garden, and the second step has the chance $\frac18$. If this has happened too, it is at the tea house, and the third step has the chance $\frac13$, whatever came before. By the rule for "and then" from Chapter 2 we multiply:
+With this table one can compute the chance of a whole story. This morning the print is in the garden. How likely is it that the next three words are garden, tea house, kite loft? The first step has the chance $\frac12$. If it has happened, the tiger is in the garden, and the second step has the chance $\frac18$. If this has happened too, it is at the tea house, and the third step has the chance $\frac13$, whatever came before. So we take one half, then an eighth of this half, then a third of this eighth. That is the rule for "and then" from Chapter 2, and it says: multiply.
 
 $$\tfrac12\cdot\tfrac18\cdot\tfrac13=\tfrac1{48}$$
 
-It is in the words "whatever came before" that the Markov property does its work. Without it we should need a new row for each past, and there are more pasts than pages.
+The Markov property stands in the words "whatever came before". Without it the table would need a new row for each past.
 
 ## The ferry that remembered
 
-Oliver was now so fond of the hat that he wanted to lay it on everything. He pointed the telescope at the ferry and began a book of his own. Every quarter of an hour he wrote down where the boat was: at the town bank, in the middle of the water, or at the far bank. By noon he had this:
+But that was the evening. In the morning Oliver was so fond of the hat that he wanted to lay it on everything. He went down to the river and began a book of his own. Every quarter of an hour he wrote down where the boat was: at the town bank, in the middle of the water, or at the far bank. By noon he had this:
 
 $$\text{town, middle, far, middle, town, middle, far, middle, town}$$
 
-He covered all lines except one. The line said "middle". Where will the boat be in a quarter of an hour? His table said: at the town bank with one half, at the far bank with one half. But the ferryman knew it, the passengers knew it, and so did the geese on the bank. If the boat has come from the town, it is going to the far bank. Here the line above the last line decides everything, and the hat hides it.
+He covered all lines except one. The line said "middle". Where will the boat be in a quarter of an hour? His table said: at the town bank with one half, at the far bank with one half. The ferryman would have laughed. If the boat has come from the town, it is going to the far bank. Here the line above the last line decides everything, and the hat hides it.
 
 ![Figure 6. The boat stands in the middle both times. Where it goes next depends on where it came from.](figs/06-en.svg)
 
-So not everything that walks is a Markov chain. For the walk of the boat, "middle" says too little. But look what happens if Oliver writes down a little more, "middle, outward bound" and "middle, homeward bound". Now the last line is enough again. The past has not become important. A piece of it has moved into the word that describes the present. So before you ask whether something has a memory, ask what you write down.
+So not everything that walks is a Markov chain. For the walk of the boat, "middle" says too little. But look what happens if Oliver writes down a little more, "middle, outward bound" and "middle, homeward bound". Now the last line is enough again, because the one piece of the past that matters has become a part of the state. So before you ask whether something has a memory, ask what you write down.
 
 ## The road so far
 
@@ -133,15 +133,15 @@ A chain has one more habit that will be useful to us. Tear out all pages up to t
 
 | A thousand mornings, line on line,
 | Lie underneath this hat of mine.
-| One line looks out below the brim,
-| And that will do for me and him:
-| The garden. Good. Then half to stay,
+| One line looks out below the brim.
+| It names a garden, wet and dim.
+| From there the chance is half to stay,
 | And half to share, an eighth each way.
 | So close the book, but leave a crack.
 | The road goes on. It won't look back.
 :::
 
-The fog came back at ten past seven, as it does. Somebody was climbing the stairs, and he was counting aloud and getting it wrong. It was the carter, with a letter from the school. On Wednesday the smallest class wanted to have its breakfast beside a fresh print. For this the benches had to go to one of the five places. There was only one cart, and it was free tomorrow at dawn, before the telescope could see anything, and then not again.
+When Oliver had climbed the tower again, somebody was coming up behind him, counting aloud and getting it wrong. It was the carter, with a letter from the school. On Wednesday the smallest class wanted to have its breakfast beside a fresh print. For this the benches had to go to one of the five places. There was only one cart, and it was free tomorrow at dawn, before the telescope could see anything, and then not again.
 
 Murloda could tell him what this morning's word says about Tuesday. But he had asked about Wednesday. What does a print say when two nights lie in between?
 
@@ -159,7 +159,7 @@ Murloda could tell him what this morning's word says about Tuesday. But he had a
 >
 > **Starting afresh:** if $X_n=i$ is given, then $X_n,X_{n+1},\dots$ is again a Markov chain with the matrix $P$, started at $i$, and what came before $n$ does not matter for it.
 
-How to read the signs: $X_n$ is the place after $n$ nights, and $X_0$ is the place at the start. $\mathbb P(A\mid B)$ is the chance of $A$ if we know $B$. The letters $i$ and $j$ stand for places, and $i_0,i_1,\dots$ are the places of one particular story. The dots between the factors say "and so on". Here the rule $P$ is the same for every night. There are also chains whose rule changes with the time, but we leave them alone.
+How to read the signs: "countable" means that one can number the states 1, 2, 3 and so on, even if the list never ends. Our five places are such a set. $X_n$ is the place after $n$ nights, and $X_0$ is the place at the start. $\mathbb P(A\mid B)$ is the chance of $A$ if we know $B$. The letters $i$ and $j$ stand for places, and $i_0,i_1,\dots$ are the places of one particular story. The dots between the factors say "and so on". Here the rule $P$ is the same for every night. There are also chains whose rule changes with the time, but we leave them alone.
 
 The Markov property does not say that the nights are independent. Tonight's place depends on this morning's. It says that the past works on the future only through the present.
 
@@ -180,7 +180,7 @@ The Markov property does not say that the nights are independent. Tonight's plac
 3. Bodmur writes down each evening how many keys are missing from the wall of his hotel. Is the number of missing keys enough to know the chances for tomorrow? What would you ask him?
 
 ::: {.answers}
-**Answers.** 1. The first story has the chance $\frac13\cdot\frac13=\frac19$. The second one has the chance $0$, because from the kite loft the tiger never stays. 2. The shares are $0.25$, $0.39$ and $0.26$, and the rule says $0.33$. In sixty nights with the chance $\frac13$, twenty are expected, and the standard deviation is $\sqrt{60\cdot\frac13\cdot\frac23}\approx3.7$. So $15$ is about one and a half standard deviations below the mean. The other two are nearer to their means, which are $21.3$ and $21.7$. All this happens often enough, and the book gives no good reason to look further back. 3. It depends on the guests. If each guest stays a fixed week, you must also know how long each one has been there, and the number is not enough. If each guest leaves on any morning with the same chance, whatever came before, and the arrivals do not look at the past either, the number is enough.
+**Answers.** 1. The first story has the chance $\frac13\cdot\frac13=\frac19$. The second one has the chance $0$, because from the kite loft the tiger never stays. 2. The shares are $0.25$, $0.39$ and $0.26$, and the rule says $0.33$. In sixty nights with the chance $\frac13$, twenty are expected, and the standard deviation is $\sqrt{60\cdot\frac13\cdot\frac23}\approx3.7$ (this measure of the usual distance from the mean is explained in Chapters 4 and 5). So $15$ is less than one and a half standard deviations below the mean. The other two are nearer to their means, which are $21.3$ and $21.7$. All this happens often enough, and the book gives no good reason to look further back. 3. It depends on the guests. If each guest stays a fixed week, you must also know how long each one has been there, and the number is not enough. If each guest leaves on any morning with the same chance, whatever came before, and the arrivals do not look at the past either, the number is enough.
 :::
 
 ## History notes

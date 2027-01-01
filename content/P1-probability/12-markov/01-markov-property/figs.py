@@ -14,8 +14,8 @@ TEXT = {
     'vi': dict(
         places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], tower='tháp cồng', monday='sáng nay', after=['Sau khu vườn', 'Sau quán trà'],
         nights='{} đêm', half='một nửa', then='{}, rồi khu vườn', town='bờ phố', far='bờ kia', out='chiều đi', back='chiều về', middle='"giữa sông"',
-        road=[('Cuốn sổ', '1201 buổi sáng'), ('Đếm từng cặp', 'sau mỗi nơi là nơi nào'), ('Nhìn xa hơn nữa', 'không thấy trí nhớ'), ('Úp cái mũ xuống', 'một dòng cuối là đủ'), ('Ma trận P', 'mỗi hàng có tổng bằng 1'), ('Cả câu chuyện', 'nhân dọc theo đường đi')],
-        titles=['Thành phố có một ngọn tháp và năm nơi: khu vườn ở giữa, bốn nơi trên một vòng', 'Hai mươi buổi sáng từ trái sang phải, mỗi sáng một chấm ở một trong năm hàng', 'Các thanh cho nơi đến sau khu vườn và sau quán trà',
+        road=[('Cuốn sổ', '1201 buổi sáng'), ('Đếm từng cặp', 'sau mỗi nơi là nơi nào'), ('Nhìn xa hơn nữa', 'không có dấu hiệu trí nhớ'), ('Úp cái mũ xuống', 'một dòng cuối là đủ'), ('Ma trận P', 'mỗi hàng có tổng bằng 1'), ('Cả câu chuyện', 'nhân dọc theo đường đi')],
+        titles=['Thành phố có một ngọn tháp và năm nơi: khu vườn ở giữa, bốn nơi trên một vòng', 'Hai mươi buổi sáng từ trái sang phải, mỗi sáng một chấm ở một trong năm hàng', 'Các thanh cho nơi kế tiếp sau khu vườn và sau quán trà',
                 'Năm thanh gần một nửa: tỉ lệ khu vườn sau khu vườn, chia theo dấu chân trước đó', 'Năm nơi với các mũi tên và xác suất 1/2, 1/8, 1/3', 'Hai con phà giữa sông. Một chiếc từ bờ phố sang, một chiếc từ bờ kia về',
                 'Sáu bước từ cuốn sổ đến xác suất của một câu chuyện']),
 }

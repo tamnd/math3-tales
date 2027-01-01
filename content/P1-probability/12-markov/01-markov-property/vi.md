@@ -7,7 +7,7 @@ by: "Bà Murloda, người giữ cồng"
 
 Tháp cồng có 112 bậc thang. Bà Murloda biết thế, vậy mà sáng nào leo lên bà cũng đếm lại. Bà bảo, làm nghề giữ cồng thì mỗi ngày cũng nên có một con số chắc chắn đúng.
 
-Chín giờ tối, bà đánh cồng, và mọi cánh cửa trong thành phố khép lại, vì ban đêm là của một con cọp. Nó già, nó lịch sự, và chưa ai từng thấy nó. Sáng hôm sau, chưa kịp ăn sáng, bà lại leo lên tháp và đợi. Khoảng bảy giờ, màn sương hít một hơi thật sâu, và trong vài phút cả thành phố hiện ra bên dưới như một khay đầy tách trà. Bà Murloda bèn ghé mắt vào chiếc ống nhòm bằng đồng, ngắm lần lượt năm nơi: khu vườn ở giữa, rồi quán trà, gác diều, vườn quả và bến phà ở xung quanh. Sáng nào cũng vậy, đúng một trong năm nơi ấy có một dấu chân cọp. Bà cầm bút, ghi ngày tháng và ghi một cái tên.
+Chín giờ tối, bà đánh cồng, và mọi cánh cửa trong thành phố khép lại, vì ban đêm là của một con cọp. Nó già, nó lịch sự, và chưa ai từng thấy nó. Sáng hôm sau, chưa kịp ăn sáng, bà lại leo lên tháp và đợi. Khoảng bảy giờ, màn sương hít một hơi thật sâu, và trong vài phút cả thành phố hiện ra bên dưới như một khay đầy tách trà. Bà Murloda bèn ghé mắt vào chiếc kính viễn vọng bằng đồng, ngắm lần lượt năm nơi: khu vườn ở giữa, rồi quán trà, gác diều, vườn quả và bến phà ở xung quanh. Sáng nào cũng vậy, đúng một trong năm nơi ấy có một dấu chân cọp. Bà cầm bút, ghi ngày tháng và ghi một cái tên.
 
 ![Hình 1. Thành phố nhìn từ trên tháp. Khu vườn nằm ở giữa, bốn nơi kia làm thành một vòng bao quanh.](figs/01-vi.svg)
 
@@ -17,7 +17,7 @@ Oliver và Alice leo 112 bậc thang vì Oliver nảy ra một ý. Muốn biết
 
 "471 trên 1201," cậu nói. "Vậy xác suất đêm nay nó ra khu vườn là chừng ấy, kém hai phần năm một chút. Đêm mai cũng thế, đêm nào cũng thế."
 
-Với người chưa mở sổ ra bao giờ thì đó là một câu trả lời tốt. Nhưng Alice đã mở sổ, và cô bé đang lần ngón tay theo trang cuối cùng.
+Với người chưa mở sổ ra bao giờ thì đó là một câu trả lời tốt. Nhưng Alice đã mở sổ, và cô đang lần ngón tay theo trang cuối cùng.
 
 "Quán trà không lần nào đứng hai sáng liền nhau," cô nói. "Ít ra là ở trang này. Khu vườn thì có, mà có nhiều."
 
@@ -25,7 +25,7 @@ Với người chưa mở sổ ra bao giờ thì đó là một câu trả lời
 
 ## Sau quán trà là nơi nào?
 
-Thế là hai bạn đếm lại, và lần này đếm từng cặp. Giữa 1201 buổi sáng có 1200 đêm, mỗi đêm dẫn từ một cái tên sang cái tên kế tiếp. Alice kẻ cho mỗi nơi một hàng. Cứ gặp nơi ấy trong sổ, cô lại nhìn xuống ngay bên dưới, rồi gạch một vạch cho nơi đến sau.
+Thế là hai bạn đếm lại, và lần này đếm từng cặp. Giữa 1201 buổi sáng có 1200 đêm, mỗi đêm dẫn từ một cái tên sang cái tên kế tiếp. Alice kẻ cho mỗi nơi một hàng. Cứ gặp nơi ấy trong sổ, cô lại nhìn xuống ngay bên dưới, rồi gạch một vạch cho nơi kế tiếp.
 
 | Dấu chân đang ở | rồi khu vườn | quán trà | gác diều | vườn quả | bến phà | số đêm |
 |---|---:|---:|---:|---:|---:|---:|
@@ -37,17 +37,17 @@ Thế là hai bạn đếm lại, và lần này đếm từng cặp. Giữa 120
 
 (Khu vườn có 470 đêm chứ chưa phải 471, vì chưa ai biết sau sáng nay sẽ là nơi nào.)
 
-Hãy đọc hàng đầu. Sau một dấu chân ở khu vườn, dấu chân kế tiếp lại ở khu vườn 235 lần trong 470, tức là đúng một nửa số đêm. Giờ đọc hàng thứ hai. Sau quán trà, khu vườn chỉ đến 57 lần trong 189, tức là 30 phần trăm. Chính quán trà thì không lần nào. Vườn quả nằm đối diện cũng không lần nào. Từ quán trà, con cọp đã sang khu vườn hoặc sang một trong hai nơi bên cạnh trên vòng, số lần xấp xỉ nhau.
+Hãy đọc hàng đầu. Sau một dấu chân ở khu vườn, dấu chân kế tiếp lại ở khu vườn 235 lần trong 470, tức là đúng một nửa số đêm. Giờ đọc hàng thứ hai. Sau quán trà, con cọp về khu vườn chỉ 57 lần trong 189, tức là 30 phần trăm. Nó không lần nào ở lại quán trà, và cũng không lần nào sang vườn quả nằm đối diện. Nó sang khu vườn hoặc sang một trong hai nơi bên cạnh trên vòng, số lần xấp xỉ nhau.
 
-Vậy dấu chân gần nhất có ảnh hưởng. 1200 đêm này không giống những lần tung đồng xu, ở đó lần sau đã quên lần trước. Ai đọc được cái tên sáng nay thì biết về đêm nay nhiều hơn phân số của Oliver.
+Như vậy, dấu chân gần nhất có ảnh hưởng. Những đêm này không như đồng xu: tung lần sau là quên lần trước. Ai đọc được cái tên sáng nay thì đoán đêm nay chắc hơn Oliver với phân số của cậu.
 
-![Hình 3. Nơi đến sau, tính theo tỉ lệ số đêm. Sau khu vườn và sau quán trà, các tỉ lệ khác nhau.](figs/03-vi.svg)
+![Hình 3. Nơi kế tiếp, tính theo tỉ lệ số đêm. Sau khu vườn và sau quán trà, các tỉ lệ khác nhau.](figs/03-vi.svg)
 
 ## Nó có chán khu vườn không?
 
 Nếu cái tên cuối cùng đã có ích, Oliver nghĩ, thì hai cái tên cuối phải có ích hơn, và mười cái tên cuối còn hơn nữa. Cậu còn có cả một giả thuyết. Sáng nay khu vườn, sáng qua cũng khu vườn, thế thì giờ này con cọp hẳn đã chán khu vườn đến tận cổ. Cậu cược một tuần rửa bát.
 
-Đây là câu hỏi mà cuốn sổ trả lời được, nên hai bạn làm rất nghiêm túc. Họ lấy tất cả những đêm bắt đầu bằng một dấu chân ở khu vườn, rồi chia ra theo cái tên đứng ngay trên khu vườn. Nếu Oliver đúng, thì khi con cọp vừa ở khu vườn hai lần liền, khu vườn phải ít đến thêm lần nữa hơn.
+Câu này cuốn sổ trả lời được. Hai bạn lấy tất cả những đêm bắt đầu bằng một dấu chân ở khu vườn, rồi chia ra theo cái tên đứng ngay trên khu vườn. Nếu Oliver đúng, thì sau hai sáng liền ở khu vườn, con cọp phải ít ở lại thêm đêm nữa.
 
 | Hai cái tên cuối | số đêm | lại khu vườn | tỉ lệ |
 |---|---:|---:|---:|
@@ -59,11 +59,11 @@ Nếu cái tên cuối cùng đã có ích, Oliver nghĩ, thì hai cái tên cu�
 
 ![Hình 4. Tỉ lệ số đêm mà sau khu vườn lại là khu vườn, chia theo dấu chân trước đó. Thanh nào cũng dừng gần một nửa.](figs/04-vi.svg)
 
-Các tỉ lệ không bằng nhau. Mà cũng chẳng thể bằng nhau được, cũng như năm người mỗi người tung đồng xu sáu chục lần thì khó mà cùng ra một số mặt ngửa. Nhưng tỉ lệ nào cũng gần một nửa, và bến phà, nơi con cọp chỉ vừa ghé một lần, cũng có tỉ lệ thấp y như khu vườn. Cuốn sổ không có dấu hiệu nào cho thấy con cọp biết chán, hay biết nhớ. (1201 dòng chữ không chứng minh được chuyện ấy. Chúng chỉ có thể cho ta thấy là ta sai, nếu ta sai.)
+Các tỉ lệ không bằng nhau, cũng như năm người mỗi người tung đồng xu sáu chục lần thì khó mà cùng ra một số mặt ngửa. Nhưng tỉ lệ nào cũng gần một nửa. Sau hai sáng liền ở khu vườn, tỉ lệ là 0,48. Khi con cọp chỉ vừa từ bến phà về, tỉ lệ cũng là 0,48. Cuốn sổ không có dấu hiệu nào cho thấy con cọp biết chán, hay biết nhớ. (1201 dòng chữ không chứng minh được chuyện ấy. Chúng chỉ có thể cho ta thấy là ta sai, nếu ta sai.)
 
-Giáo sư Abel đã lên tới nơi mà không đếm bậc thang. Ông bỏ mũ ra, úp lên trang sổ đang mở, sao cho chỉ dòng cuối cùng ló ra dưới vành mũ. Rồi ông nhướng mày nhìn Oliver, như muốn hỏi còn thiếu gì không.
+Giáo sư Abel đã lên tới nơi mà không đếm bậc thang. Ông bỏ mũ ra, úp lên trang sổ đang mở, sao cho chỉ dòng cuối cùng ló ra dưới vành mũ. Rồi ông nhướng mày nhìn Oliver, như muốn hỏi thế thì thiếu mất cái gì.
 
-Chẳng thiếu gì. Theo những gì cuốn sổ cho biết, một dòng ấy nói về đêm nay cũng nhiều bằng tất cả các dòng bên trên cộng lại. Đó là **tính chất Markov**: nếu đã biết cuộc đi đang đứng ở đâu, thì quá khứ không cho biết thêm gì về bước kế tiếp. Nơi nó đang đứng gọi là **trạng thái**, và một cuộc đi có tính chất này gọi là **xích Markov**. (Ai đã đọc cuốn sách về đại số tuyến tính thì từng gặp một xích như thế ở truyện 9.1. Đó là một ông cầm đồng xu đi từ quảng trường này sang quảng trường khác.)
+Chẳng thiếu gì. Theo những gì cuốn sổ cho biết, một dòng ấy nói về đêm nay cũng nhiều bằng tất cả các dòng bên trên cộng lại. Đó là **tính chất Markov**: nếu đã biết cuộc đi đang đứng ở đâu, thì quá khứ không cho biết thêm gì về bước kế tiếp. Nơi nó đang đứng gọi là **trạng thái**, và một cuộc đi có tính chất này gọi là **xích Markov**. (Cuốn sách về đại số tuyến tính của chúng ta cũng có một xích như thế ở truyện 9.1: một ông cầm đồng xu đi giữa ba quảng trường của một thành phố. Ở đây không cần đến nó.)
 
 Oliver thua cược, và ngay tối ấy cậu bắt đầu tuần rửa bát ở quán trà. Cậu phát hiện quán có đủ tách cho từng người khách, và còn dư một cái cho con cọp, phòng khi cần đến.
 
@@ -78,7 +78,7 @@ Oliver thua cược, và ngay tối ấy cậu bắt đầu tuần rửa bát �
 | Nó nhìn quanh quất xa gần:
 | một cây, một ghế, một sân sương mờ.
 | "Nằm đây từ bữa nào? Ờ,
-| chịu. Ta chỉ biết bây giờ dưới chân."
+| chịu. Ta chỉ biết bây giờ ở đây."
 :::
 
 ## Quy tắc của cuộc đi
@@ -95,27 +95,27 @@ Giờ thì có thể thay bảng đếm bằng một quy tắc. Sau khu vườn:
 
 Bà Murloda ngắm cái bảng hồi lâu. Bà nói đây mới là giả định, vì chưa ai hỏi con cọp cả. Nhưng giả định này khớp với 1200 đêm, nên bà sẽ dùng, chừng nào cuốn sổ chưa phàn nàn.
 
-Bảng này gọi là **ma trận chuyển**, ký hiệu là $P$. Hàng cho biết con cọp đang ở đâu, cột cho biết nó đi đâu, và $P(\text{khu vườn},\text{vườn quả})=\tfrac18$ đọc là "từ khu vườn sang vườn quả với xác suất một phần tám". Không số nào âm, và mỗi hàng có tổng bằng $1$, vì ngày mai con cọp phải ở một nơi nào đó. (Trong cuốn sách về đại số tuyến tính thì mỗi cột có tổng bằng $1$. Vẫn là bảng ấy, chỉ đổi hàng thành cột.)
+Bảng này gọi là **ma trận chuyển**, ký hiệu là $P$. Hàng cho biết con cọp đang ở đâu, cột cho biết nó đi đâu, và $P(\text{khu vườn},\text{vườn quả})=\tfrac18$ đọc là "từ khu vườn sang vườn quả với xác suất một phần tám". Không số nào âm, và mỗi hàng có tổng bằng $1$, vì ngày mai con cọp phải ở một nơi nào đó.
 
-![Hình 5. Cũng quy tắc ấy, vẽ thành bản đồ. Ở khu vườn, con cọp ở lại với xác suất 1/2. Từ mỗi nơi kia có ba mũi tên đi ra, mỗi mũi tên 1/3.](figs/05-vi.svg)
+![Hình 5. Cũng quy tắc ấy, vẽ thành bản đồ. Ở khu vườn, con cọp ở lại với xác suất 1/2. Mũi tên xanh nào cũng có xác suất 1/3, mũi tên cam nào rời khu vườn cũng có xác suất 1/8.](figs/05-vi.svg)
 
-Có bảng này, ta tính được xác suất của cả một câu chuyện. Sáng nay dấu chân ở khu vườn. Xác suất để ba cái tên tiếp theo là khu vườn, quán trà, gác diều là bao nhiêu? Bước đầu có xác suất $\frac12$. Nếu bước ấy đã xảy ra, con cọp đang ở khu vườn, và bước thứ hai có xác suất $\frac18$. Nếu cả bước này cũng đã xảy ra, nó đang ở quán trà, và bước thứ ba có xác suất $\frac13$, dù trước đó thế nào đi nữa. Theo quy tắc nhân ở Chương 2:
+Có bảng này, ta tính được xác suất của cả một câu chuyện. Sáng nay dấu chân ở khu vườn. Xác suất để ba cái tên tiếp theo là khu vườn, quán trà, gác diều là bao nhiêu? Bước đầu có xác suất $\frac12$. Nếu bước ấy đã xảy ra, con cọp đang ở khu vườn, và bước thứ hai có xác suất $\frac18$. Nếu cả bước này cũng đã xảy ra, nó đang ở quán trà, và bước thứ ba có xác suất $\frac13$, dù trước đó thế nào đi nữa. Vậy ta lấy một nửa, rồi một phần tám của nửa ấy, rồi một phần ba của phần vừa có. Đó là quy tắc nhân ở Chương 2.
 
 $$\tfrac12\cdot\tfrac18\cdot\tfrac13=\tfrac1{48}$$
 
-Tính chất Markov nằm trong mấy chữ "dù trước đó thế nào đi nữa". Không có nó, mỗi quá khứ lại cần một hàng riêng, mà quá khứ thì nhiều hơn số trang giấy.
+Tính chất Markov nằm trong mấy chữ "dù trước đó thế nào đi nữa". Không có nó, bảng phải thêm một hàng riêng cho mỗi quá khứ.
 
 ## Con phà biết nhớ
 
-Oliver giờ mê cái mũ đến nỗi muốn úp nó lên mọi thứ. Cậu chĩa ống nhòm về phía con phà và mở một cuốn sổ của riêng mình. Cứ mười lăm phút, cậu ghi xem phà ở đâu: bờ phố, giữa sông hay bờ bên kia. Đến trưa cậu có:
+Nhưng đó là chuyện buổi tối. Còn buổi sáng, Oliver mê cái mũ đến nỗi muốn úp nó lên mọi thứ. Cậu xuống bờ sông và mở một cuốn sổ của riêng mình. Cứ mười lăm phút, cậu ghi xem phà ở đâu: bờ phố, giữa sông hay bờ bên kia. Đến trưa cậu có:
 
 $$\begin{gathered}\text{bờ phố, giữa sông, bờ kia, giữa sông, bờ phố,}\\\text{giữa sông, bờ kia, giữa sông, bờ phố}\end{gathered}$$
 
-Cậu che hết, chỉ chừa một dòng. Dòng ấy ghi "giữa sông". Mười lăm phút nữa phà ở đâu? Bảng của cậu nói: bờ phố một nửa, bờ kia một nửa. Nhưng người lái phà biết, khách trên phà biết, đến lũ ngỗng trên bờ cũng biết. Phà vừa rời bờ phố thì đang sang bờ kia. Ở đây, dòng ngay trên dòng cuối quyết định tất cả, mà cái mũ lại che mất.
+Cậu che hết, chỉ chừa một dòng. Dòng ấy ghi "giữa sông". Mười lăm phút nữa phà ở đâu? Bảng của cậu nói: bờ phố một nửa, bờ kia một nửa. Người lái phà mà nghe được thì sẽ bật cười. Phà vừa rời bờ phố thì đang sang bờ kia. Ở đây, dòng ngay trên dòng cuối quyết định tất cả, mà cái mũ lại che mất.
 
 ![Hình 6. Cả hai lần phà đều ở giữa sông. Phà sắp đến đâu là tùy phà từ đâu tới.](figs/06-vi.svg)
 
-Vậy không phải cái gì biết đi cũng là xích Markov. Với con phà, hai chữ "giữa sông" nói quá ít. Nhưng thử xem, nếu Oliver ghi thêm một chút, "giữa sông, chiều đi" và "giữa sông, chiều về", thì một dòng cuối lại đủ. Quá khứ vẫn chẳng cần đến. Chỉ là một mẩu của nó đã dọn vào trong cái tên tả hiện tại. Cho nên trước khi hỏi một thứ có trí nhớ hay không, hãy hỏi mình đang ghi lại điều gì về thứ ấy.
+Không phải cái gì biết đi cũng là xích Markov. Với con phà, hai chữ "giữa sông" nói quá ít. Nhưng thử xem, nếu Oliver ghi thêm một chút, "giữa sông, chiều đi" và "giữa sông, chiều về", thì một dòng cuối lại đủ, vì mẩu quá khứ duy nhất cần đến đã được ghi luôn vào trạng thái. Cho nên trước khi hỏi một thứ có trí nhớ hay không, hãy hỏi mình đang ghi lại điều gì về thứ ấy.
 
 ## Con đường đã đi
 
@@ -134,13 +134,13 @@ Xích Markov còn một thói quen nữa sẽ có ích cho ta. Hãy xé hết c�
 | lối đi phía trước chẳng cần nhìn lui.
 :::
 
-Bảy giờ mười, sương lại xuống, như mọi khi. Có người đang leo cầu thang, vừa leo vừa đếm to và đếm sai. Đó là bác đánh xe, tay cầm lá thư của trường học. Sáng thứ Tư, lớp nhỏ nhất muốn được ăn sáng cạnh một dấu chân còn mới. Muốn vậy thì phải chở ghế băng đến một trong năm nơi. Cả trường chỉ có một chiếc xe, và xe chỉ rảnh lúc tờ mờ sáng mai, khi ống nhòm chưa nhìn thấy gì.
+Khi Oliver đã leo trở lại lên tháp, có người lên theo sau cậu, vừa leo vừa đếm to và đếm sai. Đó là bác đánh xe, tay cầm lá thư của trường học. Sáng thứ Tư, lớp nhỏ nhất muốn được ăn sáng cạnh một dấu chân còn mới. Muốn vậy thì phải chở ghế băng đến một trong năm nơi. Cả trường chỉ có một chiếc xe, và xe chỉ rảnh lúc tờ mờ sáng mai, khi kính viễn vọng chưa nhìn thấy gì.
 
-Bà Murloda có thể nói cho bác biết cái tên sáng nay cho biết gì về sáng thứ Ba. Nhưng bác lại hỏi về sáng thứ Tư. Một dấu chân nói được gì, khi ở giữa có tới hai đêm?
+Cái tên sáng nay nói gì về sáng thứ Ba thì bà Murloda trả lời được. Nhưng bác lại hỏi về sáng thứ Tư. Một dấu chân nói được gì, khi ở giữa có tới hai đêm?
 
 ## Bí mật toán học
 
-> **Xích Markov** là một dãy nơi chốn ngẫu nhiên $X_0,X_1,X_2,\dots$ trong một tập trạng thái đếm được, sao cho với mọi trạng thái và mọi $n$
+> **Xích Markov** là một dãy biến ngẫu nhiên $X_0,X_1,X_2,\dots$ nhận giá trị trong một tập trạng thái đếm được, sao cho với mọi trạng thái và mọi $n$
 >
 > $$\mathbb P(X_{n+1}=j\mid X_n=i,\ X_{n-1}=i_{n-1},\ \dots,\ X_0=i_0)=P(i,j),$$
 >
@@ -152,7 +152,7 @@ Bà Murloda có thể nói cho bác biết cái tên sáng nay cho biết gì v�
 >
 > **Khởi hành lại:** nếu biết $X_n=i$, thì $X_n,X_{n+1},\dots$ lại là một xích Markov với ma trận $P$, xuất phát từ $i$, và những gì xảy ra trước thời điểm $n$ không ảnh hưởng gì đến xích ấy.
 
-Cách đọc các ký hiệu: $X_n$ là nơi con cọp ở sau $n$ đêm, còn $X_0$ là nơi xuất phát. $\mathbb P(A\mid B)$ là xác suất của $A$ khi đã biết $B$. Các chữ $i$ và $j$ chỉ các nơi, còn $i_0,i_1,\dots$ là các nơi trong một câu chuyện cụ thể. Dấu ba chấm giữa các thừa số nghĩa là "cứ thế tiếp tục". Ở đây quy tắc $P$ giống nhau cho mọi đêm. Cũng có những xích mà quy tắc đổi theo thời gian, nhưng ta không bàn đến.
+Cách đọc các ký hiệu: "đếm được" nghĩa là có thể đánh số các trạng thái 1, 2, 3 và cứ thế tiếp tục, dù danh sách có thể không bao giờ hết. Năm nơi của ta là một tập như vậy. $X_n$ là nơi con cọp ở sau $n$ đêm, còn $X_0$ là nơi xuất phát. $\mathbb P(A\mid B)$ là xác suất của $A$ khi đã biết $B$. Các chữ $i$ và $j$ chỉ các nơi, còn $i_0,i_1,\dots$ là các nơi trong một câu chuyện cụ thể. Dấu ba chấm giữa các thừa số nghĩa là "cứ thế tiếp tục". Ở đây quy tắc $P$ giống nhau cho mọi đêm. Cũng có những xích mà quy tắc đổi theo thời gian, nhưng ta không bàn đến.
 
 Tính chất Markov không nói rằng các đêm độc lập với nhau. Nơi con cọp ở đêm nay phụ thuộc vào nơi nó ở sáng nay. Tính chất ấy chỉ nói rằng quá khứ muốn tác động đến tương lai thì phải đi qua hiện tại.
 
@@ -169,11 +169,11 @@ Tính chất Markov không nói rằng các đêm độc lập với nhau. Nơi 
 ## Thử nghĩ xem
 
 1. Sáng nay dấu chân ở gác diều. Xác suất để ngày mai nó ở vườn quả và ngày kia ở khu vườn là bao nhiêu? Còn xác suất để cả hai sáng tới đều ở gác diều?
-2. Trong sổ, sau "khu vườn, quán trà" thì khu vườn đến 15 lần trong 60. Sau "gác diều, quán trà" là 25 lần trong 64, và sau "bến phà, quán trà" là 17 lần trong 65. Hay là con cọp biết nhớ thật?
+2. Trong sổ, sau "khu vườn, quán trà" thì con cọp về khu vườn 15 lần trong 60. Sau "gác diều, quán trà" là 25 lần trong 64, và sau "bến phà, quán trà" là 17 lần trong 65. Hay là con cọp biết nhớ thật?
 3. Mỗi tối ông Bodmur ở khách sạn ghi lại xem tấm bảng treo còn thiếu bao nhiêu chìa khóa. Chỉ biết số chìa khóa thiếu thì đã đủ để tính xác suất cho ngày mai chưa? Bạn sẽ hỏi ông thêm điều gì?
 
 ::: {.answers}
-**Lời giải.** 1. Câu chuyện đầu có xác suất $\frac13\cdot\frac13=\frac19$. Câu chuyện sau có xác suất $0$, vì ở gác diều con cọp không bao giờ nán lại. 2. Các tỉ lệ là $0{,}25$, $0{,}39$ và $0{,}26$, còn quy tắc nói $0{,}33$. Trong sáu mươi đêm với xác suất $\frac13$, trung bình có hai mươi lần, và độ lệch chuẩn là $\sqrt{60\cdot\frac13\cdot\frac23}\approx3{,}7$. Vậy $15$ thấp hơn trung bình chừng một độ lệch chuẩn rưỡi. Hai số kia còn gần trung bình của chúng hơn, tức là $21{,}3$ và $21{,}7$. Những độ lệch như thế xảy ra khá thường xuyên, và cuốn sổ không cho lý do gì đáng kể để nhìn xa hơn về trước. 3. Tùy khách. Nếu người khách nào cũng ở đúng một tuần, bạn còn phải biết từng người đã ở bao lâu, và một con số thì chưa đủ. Nếu mỗi sáng người khách nào cũng rời đi với cùng một xác suất, dù trước đó thế nào, và khách mới đến cũng không phụ thuộc vào quá khứ, thì con số ấy là đủ.
+**Lời giải.** 1. Câu chuyện đầu có xác suất $\frac13\cdot\frac13=\frac19$. Câu chuyện sau có xác suất $0$, vì ở gác diều con cọp không bao giờ nán lại. 2. Các tỉ lệ là $0{,}25$, $0{,}39$ và $0{,}26$, còn quy tắc nói $0{,}33$. Trong sáu mươi đêm với xác suất $\frac13$, trung bình có hai mươi lần, và độ lệch chuẩn là $\sqrt{60\cdot\frac13\cdot\frac23}\approx3{,}7$ (Chương 4 và Chương 5 giải thích số này: nó đo khoảng lệch thường gặp quanh trung bình). Vậy $15$ thấp hơn trung bình chưa tới một độ lệch chuẩn rưỡi. Hai số kia còn gần trung bình của chúng hơn, tức là $21{,}3$ và $21{,}7$. Những độ lệch như thế xảy ra khá thường xuyên, và cuốn sổ không cho lý do gì đáng kể để nhìn xa hơn về trước. 3. Tùy khách. Nếu người khách nào cũng ở đúng một tuần, bạn còn phải biết từng người đã ở bao lâu, và một con số thì chưa đủ. Nếu mỗi sáng người khách nào cũng rời đi với cùng một xác suất, dù trước đó thế nào, và khách mới đến cũng không phụ thuộc vào quá khứ, thì con số ấy là đủ.
 :::
 
 ## Ghi chú lịch sử
