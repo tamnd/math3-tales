@@ -8,9 +8,9 @@ from itertools import accumulate
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from lane import DARK, guest, money
+from lane import DARK, guest
 from sheet import Sheet, both
-from shop import ALICE, backdoor, board, counter, cup, finger, purse, shop_bell, spread
+from shop import ALICE, backdoor, board, counter, cup, finger, money, money_width, purse, shop_bell, spread
 
 ROLLED = [2, 50, 10, 1, 20, 5, 10]
 ROW = sorted(ROLLED, reverse=True)
@@ -33,22 +33,29 @@ def so_far(s, x, y, n):
 
 
 TEXT = {
-    'en': dict(rolled='An open purse, and beside it seven pieces of money: 2, 50, 10, 1, 20, 5 and 10', bell='Edmund is counting at the counter. Behind him the cat pulls the cord of the shop bell',
+    'en': dict(rolled='An open purse. Out of it seven pieces of money have rolled. From left to right: 2, 50, 10, 1, 20, 5 and 10', bell='Edmund is counting at the counter. Behind him the cat pulls the cord of the shop bell',
                row='The seven pieces in a row: 50, 20, 10, 10, 5, 2, 1. Under the first two stand 50 and 70', stop="The same row. Alice's finger lies on the fourth piece",
-               both='Two rows with the same seven pieces. The numbers under them end at 98 in both rows', home='A cup lies on its side, and before it lie seven pieces of paper money'),
-    'vi': dict(rolled='Một cái ví mở toang, bên cạnh là bảy mảnh tiền: 2, 50, 10, 1, 20, 5 và 10', bell='Ông Edmund đang đếm tiền ở quầy. Sau lưng ông, con mèo kéo dây chuông cửa',
+               both='Two rows with the same seven pieces. Above: 2, 50, 10, 1, 20, 5, 10. Below: 50, 20, 10, 10, 5, 2, 1. Under each row three slips of paper are empty', home='A cup lies on its side, and before it lie seven pieces of paper money'),
+    'vi': dict(rolled='Một cái ví mở toang, bảy mảnh tiền đã lăn ra ngoài. Từ trái sang phải: 2, 50, 10, 1, 20, 5 và 10', bell='Ông Edmund đang đếm tiền ở quầy. Sau lưng ông, con mèo kéo dây chuông cửa',
                row='Bảy mảnh tiền xếp thành dãy: 50, 20, 10, 10, 5, 2, 1. Dưới hai mảnh đầu ghi 50 và 70', stop='Vẫn dãy ấy. Ngón tay Alice nằm trên mảnh thứ tư',
-               both='Hai dãy cùng có bảy mảnh tiền ấy. Các số ghi bên dưới đều dừng ở 98', home='Một cái cốc nằm nghiêng, trước miệng cốc là bảy mảnh tiền giấy'),
+               both='Hai dãy cùng có bảy mảnh tiền ấy. Dãy trên: 2, 50, 10, 1, 20, 5, 10. Dãy dưới: 50, 20, 10, 10, 5, 2, 1. Mỗi dãy có ba ô còn trống', home='Một cái cốc nằm nghiêng, trước miệng cốc là bảy mảnh tiền giấy'),
 }
-LIE = ((196, 92, 14), (290, 232, -12), (352, 84, 0), (424, 206, -16), (500, 88, 9), (560, 222, 0), (636, 120, 0))
+LIE = ((-4, 14), (8, -9), (-10, 12), (6, -16), (-8, 8), (10, -14), (-4, 10))                       # how far each piece has rolled up or down, and how it is turned
+SHOWN = ({0, 1, 2, 4}, {0, 1, 2, 4})                                                                  # the slips of picture 5 with a number on them, for both rows
 
 
 def draw(lang, t, num):
     s = Sheet(700, 320)
     board(s)
-    s.add(purse(112, 170, 1.15, 98))
-    for v, (x, y, turn) in zip(ROLLED, LIE, strict=True):
-        s.add(money(v, x, y, 1.1, turn))
+    s.add(purse(190, 84, 1.2, 104))
+    for a, b, turn in ((236, 76, 0), (262, 104, 30), (230, 116, 60)):                                  # the way out of the purse
+        s.path(f'M{a} {b} q14 2 22 12', stroke='#c9a464', width=3, extra=f'transform="rotate({turn} {a} {b})"')
+    x = 34
+    for v, (dy, turn) in zip(ROLLED, LIE, strict=True):
+        wide = money_width(v, 1.05)
+        s.add(money(v, x + wide / 2, 226 + dy, 1.05, turn))
+        x += wide + 17
+    assert x < 700
     s.save('01', lang, t['rolled'])
 
     s = Sheet(700, 440)
@@ -78,9 +85,9 @@ def draw(lang, t, num):
     s = Sheet(700, 380)
     board(s)
     s.line(20, 190, 680, 190, '#c9a464', 3, '2 11')
-    for pieces, y in ((ROLLED, 66), (ROW, 246)):
-        for x, n in zip(spread(s, pieces, y, 30, 670, 1.1), accumulate(pieces), strict=True):
-            so_far(s, x, y + 54, n)
+    for pieces, y, shown in ((ROLLED, 66, SHOWN[0]), (ROW, 246, SHOWN[1])):
+        for i, (x, n) in enumerate(zip(spread(s, pieces, y, 30, 670, 1.1), accumulate(pieces), strict=True)):
+            so_far(s, x, y + 54, n if i in shown else None)
     s.save('05', lang, t['both'])
 
     s = Sheet(700, 300)

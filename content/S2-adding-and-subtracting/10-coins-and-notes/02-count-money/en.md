@@ -37,29 +37,29 @@ Ting!
 
 It is Euclid, the cat. He has found out that the bell has a cord.
 
-Edmund counts everything twice, every day. But now he must begin for the third time. He sits down.
-
 Then Alice pushes the money about. She takes nothing away, and she brings nothing new. She makes a row out of the muddle.
 
 *Big numbers first, small numbers last.*
 
 ![Lay your finger on the blue note and go along the row. Which numbers belong on the empty slips?](figs/03-en.svg)
 
-Alice's finger goes from piece to piece, and she says how much it is up to there. Fifty. Seventy. Eighty ...
+Now her finger goes from piece to piece. Each piece that it touches is counted. Fifty. Seventy. Eighty ...
 
 Ting!
 
-![Alice has stopped. How far has she counted?](figs/04-en.svg)
+![The piece under Alice's finger is counted too. How far has she come?](figs/04-en.svg)
 
-Everybody looks at the cat. Alice looks at her finger. It has not moved. What lies before the finger is counted, and what lies after it is not. She does not have to begin again.
+Everybody looks at the cat. But Alice's finger has not moved. It has kept her place.
 
-"Ninety," she says, and her finger goes on. Ninety-five. Ninety-seven. Ninety-eight.
+"Ninety," she says, and she goes on. Ninety-five. Ninety-seven. Ninety-eight!
+
+Was it just as much in the muddle? Edmund lays the money back as it rolled. This time he uses his finger too, and the cat may ring as much as he likes.
+
+But at every piece Edmund has to stop and think. Fifty-two and ten. Sixty-three and twenty. Alice has gone from fifty to seventy, to eighty, to ninety. That was easier.
 
 *Big numbers first, small numbers last.*
 
-Ninety-eight shells! But was it just as much in the muddle? Edmund wants to know, and he counts both ways to the end. Oliver holds the cat.
-
-![Above, the money lies as it rolled. Below, it lies as Alice put it. Where does each row end?](figs/05-en.svg)
+![Above, Edmund's row. Below, Alice's row. Which numbers are missing? Does Edmund come to ninety-eight as well?](figs/05-en.svg)
 
 *A new order, and still the same money.*
 
@@ -68,10 +68,10 @@ Ninety-eight shells! But was it just as much in the muddle? Edmund wants to know
 
 | Click! The purse is open wide.
 | Out rolls all that was inside.
-| Fifty first, then twenty, ten,
-| Ten again, and five, and then
-| Two, and one. That was the last.
-| Ring the bell! My place holds fast.
+| Fifty goes in front, and then
+| Twenty, ten, another ten.
+| Five, and two, and one to go.
+| Ring the bell! My fingers know.
 :::
 
 The professor puts his ninety-eight shells back into the purse. Edmund ties up the cord, so high that no cat can reach it.
@@ -86,31 +86,31 @@ Write these numbers on seven slips of paper: 20, 20, 10, 5, 2, 2, 1. That is you
 
 ![The cup has fallen over. How much money was in it?](figs/06-en.svg)
 
-1. Tip out the cup. Count the money just as it lies there. In the middle the other one calls "Ting!" and asks what you would like to eat.
-2. Give an answer. Then try to go on counting.
-3. Put the money back and tip it out again. Now lay it in a row, the biggest number first. Count with your finger. Ting! Give an answer, and go on.
+1. Tip out the cup and turn the slips so that you can see the numbers. Count the money just as it lies there, without a finger. In the middle the other one calls "Ting!" and asks what you would like to eat. Answer, and try to go on.
+2. Lay the slips in a row, in any order. Count again, and let your finger go along. Ting! Answer, and go on.
+3. Now lay the biggest number first. Count once more with your finger.
 
-When was it easier to find your place again? And did you get the same number of shells?
+What helped you when the bell rang? What made the counting easier? And did you get the same number of shells each time?
 
 ## The mathematical secret
 
-> You may count money in any order. The same pieces are always worth the same together. It is easiest if the biggest number comes first.
+> You may count money in any order. The same pieces are always worth the same together. It is often easiest if the biggest number comes first.
 
 All the pieces together make the **sum**. The sum in the purse is 98 shells.
 
 ## Think about it
 
-1. In Alice's pocket are 10, 10, 5 and 1. How many shells is that?
-2. Edmund counts Alice's row from the other end: 1, 3, 8 ... He starts with the small coins and ends with the blue note. Where will he come out? How do you know it before he is there?
+1. Edmund's drawer is open. In it lie 100, 100, 100, 50 and 5. A red note is worth 100 shells. How much money is in the drawer?
+2. Edmund counts Alice's row from the other end: 1, 3, 8 ... He starts with the 1 and ends with the blue note. Where will he come out? How do you know it before he is there?
 3. You put your hand into the professor's purse, and it is dark in there. Can you find out with your fingers how much money it is?
 
 ::: {.answers}
-**Answers.** The seven slips are worth 60 shells. In a row: 20, 40, 50, 55, 57, 59, 60. 1. 26 shells: ten, twenty, twenty-five, twenty-six. 2. At 98. He has the same seven pieces, and none has gone away. 3. Partly. You can feel the coins. The 1 is the largest, the 10 is the smallest, the 2 has a hole and the 5 a wavy edge. But the notes feel the same, and to read their numbers you need light.
+**Answers.** In Edmund's row 63, 88 and 98 are missing, and in Alice's row 90, 97 and 98. Both of them come to 98. Your seven slips are worth 60 shells. With the biggest first: 20, 40, 50, 55, 57, 59, 60. 1. 355 shells: a hundred, two hundred, three hundred, three hundred and fifty, three hundred and fifty-five. 2. At 98. He has the same seven pieces, and none has gone away. 3. Partly. You can feel the coins. The 1 is the largest, the 10 is the smallest, the 2 has a hole and the 5 a wavy edge. But the notes feel the same, and to read their numbers you need light.
 :::
 
 ## For the grown-up
 
-**The idea.** When we count money, we add one piece after another and say each time how much it is so far. With the tens at the front, the numbers stay round for a long time, and the small steps come at the end. Your child will use the same trick later to add long lists in the head.
+**The idea.** Two things help here, and they are not the same. The finger keeps the place, in any order. The biggest number first keeps the sums easy: the numbers stay round for a long time, and the small steps come at the end. Your child can use the same trick later to add a long list in the head.
 
 **If it goes wrong.** Your child may count the pieces, one, two, three. Or the 5 is counted like another ten: 70, 80, 90, a hundred. Point at the piece and ask: "What is written on this one?" Then let your child say the last number once more and go on from there.
 
