@@ -19,7 +19,7 @@ Tales.start('turning-line', (box, lang) => {
     const ax = X + UNIT * p / long, ay = Y - UNIT * q / long;
     svg.replaceChildren(
       line(30, Y, 610, Y, PALE, 2), line(X, 8, X, 322, PALE, 2),
-      line(X - 400 * c, Y + 400 * s, X + 400 * c, Y - 400 * s, '#d9a441', 14, { opacity: 0.35 }),
+      line(X - 170 * c, Y + 170 * s, X + 170 * c, Y - 170 * s, '#d9a441', 14, { opacity: 0.35 }),
       Tales.arrow(X, Y, ax, ay, ORANGE, 4), Tales.arrow(X, Y, X + UNIT * c, Y - UNIT * s, BLUE, 5),
       el('circle', { cx: X, cy: Y, r: 5, fill: INK }),
       text(16, 30, `${plate}: ${M.map(r => r.map(v => num(v, 0)).join(' ')).join(' / ')}`, INK, 'start'),
