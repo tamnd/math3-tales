@@ -37,23 +37,25 @@ Alice đi dọc cầu tàu, đếm hết một lượt. Một, hai, ba, bốn, n
 
 "Nhưng cừu cũng ở trong *cả bè* mà," Alice nói.
 
-Ừ nhỉ. Bảy con ấy có cả bốn con cừu rồi. Đã đếm cả bè thì không đếm cừu thêm lần nữa.
+Cô bé đếm to chỗ bắp cải, đếm đến mười một. Mười một cái bắp cải cho bảy con vật! Nói cả bè là đã có cừu trong đó rồi. Oliver tính cừu những hai lần.
 
-Đòi lại một cái bắp cải từ miệng cừu lâu lắm.
+Cừu đã ngậm bắp cải rồi thì đòi lại lâu lắm.
 
-Bác Ebba muốn ghi lại chuyện hôm nay. Bác lấy một tấm bảng. Dưới đàn cừu bác viết số 4, dưới đàn dê bác viết số 3. Còn ở giữa là gì nhỉ?
+Bác Ebba muốn ghi lại chuyện hôm nay. Bác lấy một tấm bảng với viên phấn. Bác viết số 4 dưới đàn cừu, số 3 dưới đàn dê. Còn ở giữa, bác vẽ gì nhỉ?
 
 ![Em tìm hai sợi dây bắt chéo. Trên bảng, hai sợi dây ấy ở đâu?](figs/04-vi.svg)
 
-Bác vẽ dây vào giữa hai số. Dây buộc bốn với ba lại thành một bè.
+Hai sợi dây đã lên bảng, vẽ bằng phấn. Dây buộc bốn với ba lại với nhau.
 
 "Thế gộp lại là mấy con?" bác Ebba hỏi. Rồi bác viết số 7 ở đầu bên kia.
 
-Trước số 7 còn một chỗ trống. Bác Ebba nhìn hai mái chèo. Bác đặt hai mái chèo nằm cạnh nhau. Chẳng mái nào dài hơn mái nào.
+Trước số 7 phải có gì nữa? Bác Ebba đặt hai mái chèo nằm cạnh nhau. Chẳng mái nào dài hơn mái nào. Thế là bác vẽ luôn hai mái chèo, thành hai vạch ngắn.
 
-![Em đếm các con vật phía trên bên trái tấm bảng. Rồi đếm bên phải.](figs/05-vi.svg)
+Trong tranh này, chiếc bè được vẽ hai lần. Ở bên phải, các con vật chỉ đổi chỗ cho nhau thôi.
 
-Bên này bao nhiêu con, bên kia cũng bấy nhiêu con. Hai mái chèo nói đúng như thế đấy.
+![Em đếm các con vật ở bên trái. Rồi đếm các con vật ở bên phải.](figs/05-vi.svg)
+
+Bên này bao nhiêu con, bên kia cũng bấy nhiêu con. Hai vạch phấn nói đúng như thế đấy.
 
 *Không ai lên, không ai xuống.* Bốn với ba gộp lại là bảy.
 
@@ -63,7 +65,7 @@ Bên này bao nhiêu con, bên kia cũng bấy nhiêu con. Hai mái chèo nói �
 | Bốn cừu đứng ở bè này,
 | Ba dê bè nọ, quăng dây buộc liền.
 | Không ai xuống, chẳng ai lên,
-| Đếm xem vừa bảy bạn trên một bè.
+| Đếm xem, bảy bạn ở trên bè này.
 :::
 
 Rồi cả nhà đi ăn trưa. Tấm bảng để lại trên bãi cỏ.
@@ -82,7 +84,7 @@ Em trải hai chiếc khăn bếp lên bàn, để cách nhau một chút. Đó 
 
 1. Em đếm thìa. Rồi đếm khoai tây.
 2. Đẩy hai khăn lại cho chạm vào nhau. Đặt hai sợi dây lên chỗ nối, sợi ngang, sợi dọc.
-3. Đếm tất cả mọi thứ trên chiếc bè lớn.
+3. Đếm tất cả mọi thứ trên chiếc bè lớn. Em viết được bằng dấu + và dấu = không?
 4. Cho các thứ đổi chỗ với nhau. Đếm lại một lần nữa.
 
 Em để ý nhé: có thứ nào thêm vào không, có thứ nào bớt đi không?
@@ -96,18 +98,18 @@ Em để ý nhé: có thứ nào thêm vào không, có thứ nào bớt đi kh�
 ## Thử nghĩ xem
 
 1. Năm con vịt ngồi trên một bè, một con vịt ngồi trên bè khác. Bác Ebba buộc hai bè lại. Bè lớn có mấy con vịt? Em viết thế nào?
-2. Bác Ebba đang buộc dây thì một con dê đi sang chỗ đàn cừu. Bây giờ bè lớn có mấy con vật?
-3. Có tấm bảng viết 2 + 2 = 5. Bác Ebba nhìn hai mái chèo rồi lắc đầu. Vì sao thế?
+2. Trên bè lớn có bốn con cừu và ba con dê. Một con dê đi sang chỗ đàn cừu. Bây giờ bè lớn có mấy con vật?
+3. Có tấm bảng viết 2 + 2 = 5. Viết thế có đúng không? Em đếm ở cả hai bên dấu = nhé.
 
 ::: {.answers}
-**Trả lời.** 1. Sáu con. 5 + 1 = 6. 2. Vẫn bảy con. Con dê chỉ đổi chỗ thôi. 3. Một bên có bốn, một bên có năm. Hai bên không bằng nhau.
+**Trả lời.** 1. Sáu con. 5 + 1 = 6. 2. Vẫn bảy con. Con dê chỉ đổi chỗ thôi. 3. Không đúng. Một bên có bốn, một bên có năm. Trên bàn của em thì có tám thứ: 5 + 3 = 8.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Cộng ở đây là gộp hai nhóm lại rồi hỏi có tất cả bao nhiêu. Lý do rất giản dị: không thêm vật nào, không mất vật nào. Khi đọc dấu =, hãy hiểu là "bên này nhiều bằng bên kia". Bé nào nghĩ dấu = là "sắp đến đáp số" thì sau này sẽ lúng túng khi gặp 7 = 4 + 3 hay □ + 3 = 7.
 
-**Khi bé nhầm.** Nhiều bé đếm nhóm thứ nhất, rồi đếm tất cả, rồi lấy cả hai số đó. Không cần giảng. Hãy hỏi: "Mấy cái thìa có nằm trong nhóm lớn không?" Có bé đếm lại mọi thứ từ một. Thế cũng đúng, truyện sau sẽ có cách nhanh hơn.
+**Khi bé nhầm.** Bé có thể đếm nhóm thứ nhất, rồi đếm tất cả, rồi lại cộng hai số đó với nhau, như Oliver chia bắp cải. Không cần giảng. Hãy hỏi: "Mấy cái thìa có nằm trong nhóm lớn không?" Có bé đếm lại mọi thứ từ một. Thế cũng đúng, truyện sau sẽ có cách nhanh hơn.
 
 **Ngày mai.** Lúc gấp quần áo, để hai đống nhỏ cạnh nhau, chẳng hạn ba chiếc tất và hai cái áo. Dồn lại một đống rồi hỏi bé có tất cả mấy món.
 

@@ -37,23 +37,25 @@ But the goats can see it, and they say so very loudly. Each sheep has two!
 
 "But the sheep *are* in everybody," says Alice.
 
-So they are. Four sheep are in the seven already. They must not be counted again next to it.
+She counts the cabbages aloud and gets to eleven. Eleven cabbages for seven animals! Everybody on the raft means the sheep too. Oliver has counted them twice.
 
 It takes a long time to get a cabbage back from a sheep.
 
-Ebba would like to remember this day. She takes a slate. She writes 4 under the sheep and 3 under the goats. And what stands between them?
+Ebba would like to remember this day. She takes a slate and some chalk. She writes 4 under the sheep and 3 under the goats. And what has she drawn between them?
 
 ![Find the two crossed ropes. Where are they on the slate?](figs/04-en.svg)
 
-Ebba has drawn them in the middle. They tie the four and the three together.
+The two ropes are on the slate now, in chalk. They tie the four and the three together.
 
 "And how many are they all together?" asks Ebba. She writes 7 at the other end.
 
-Now there is a gap in front of the 7. Ebba looks at the two oars. She lays them side by side. Neither of them is longer.
+What belongs in front of the 7? Ebba lays the two oars side by side. Neither of them is longer. So she draws them too, as two short lines.
+
+Here you see the raft twice. On the right, the animals have only changed places.
 
 ![Count the animals over the left side of the slate. Then count them over the right side.](figs/05-en.svg)
 
-There are as many on this side as on that side. That is what the two oars say.
+There are as many on this side as on that side. That is what the two lines say.
 
 *Nobody comes, nobody goes.* Four and three, put together, are seven.
 
@@ -84,7 +86,7 @@ Lay two kitchen cloths on the table, a little apart. They are the rafts. Put fiv
 
 1. Count the spoons. Count the potatoes.
 2. Push the cloths together until they touch. Lay two strings over the edge, one across the other.
-3. Count all the things on the big raft.
+3. Count all the things on the big raft. Can you write it with + and =?
 4. Let the things change places. Count once more.
 
 Look for this: did a thing come, or did a thing go?
@@ -98,18 +100,18 @@ This is **adding**. We write 4 + 3 = 7 and say "four plus three equals seven". T
 ## Think about it
 
 1. Five ducks sit on one raft, and one duck sits on another. Ebba ties the rafts together. How many ducks are on the big raft? How do you write it?
-2. While Ebba ties the knot, a goat walks over to the sheep. How many animals are on the big raft now?
-3. A slate says 2 + 2 = 5. Ebba looks at the two oars and shakes her head. Why?
+2. Four sheep and three goats ride on the big raft. One goat walks over to the sheep. How many animals are on the big raft now?
+3. A slate says 2 + 2 = 5. Is that true? Count on both sides of the =.
 
 ::: {.answers}
-**Answers.** 1. Six. 5 + 1 = 6. 2. Still seven. The goat has only changed its place. 3. On one side there are four, and on the other side there are five. That is not the same number on both sides.
+**Answers.** 1. Six. 5 + 1 = 6. 2. Still seven. The goat has only changed its place. 3. No. On one side there are four, and on the other side there are five. At the table there are eight things: 5 + 3 = 8.
 :::
 
 ## For the grown-up
 
 **The idea.** Adding here means to push two groups together and to ask how many there are in all. The reason is plain: no thing came and no thing left. Read the sign = as "is as many as". A child who reads it as "now comes the answer" gets stuck later, at 7 = 4 + 3 and at □ + 3 = 7.
 
-**If it goes wrong.** Many children count the first group, then count everything, and take both numbers. Do not explain. Ask: "Are the spoons in the big group too?" Some children count all the things from one again. That is right, and a shorter way comes in the next tale.
+**If it goes wrong.** Your child may count the first group, then count everything, and put both numbers together, as Oliver does with the cabbages. Do not explain. Ask: "Are the spoons in the big group too?" Some children count all the things from one again. That is right, and a shorter way comes in the next tale.
 
 **Tomorrow.** Put two small piles of washing together, for example three socks and two shirts. Ask how many things there are, before anybody folds them.
 
