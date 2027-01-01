@@ -19,9 +19,9 @@ Tấm vải nằm trên cỏ, lỗ thủng ở đâu đó trên vải. Làm sao 
 
 "Hỏi sợi chỉ ấy," bà Nell bảo. Vải nào cũng dệt từ hai loại sợi: một loại chạy dọc, một loại chạy ngang, và qua mỗi chỗ trên vải có một sợi dọc và một sợi ngang. Trước khi may, bà Nell đã trải phẳng tấm vải này, chỗ đặt cột nằm chính giữa, rồi cứ mỗi mét luồn vào một sợi màu. Sợi xanh chạy theo hướng bắc và mang số $u$, là khoảng cách từ giữa vải tới sợi ấy về phía đông. Sợi cam chạy theo hướng đông và mang số $v$, là khoảng cách về phía bắc. Giữa hai sợi màu thì ta lấy các số ở giữa.
 
-Lỗ thủng nằm trên sợi xanh số 2 và sợi cam số 2. Vậy địa chỉ của nó trên vải là $(2;2)$, và tấm vải muốn đi đâu thì đi, địa chỉ cứ theo vải mà đi.
+Lỗ thủng nằm trên sợi xanh số 2 và sợi cam số 2. Vậy địa chỉ của lỗ thủng trên vải là $(2;2)$, và tấm vải muốn đi đâu thì đi, địa chỉ cứ theo vải mà đi.
 
-Thế khi lều đã dựng lên? Trong cuốn sổ mẫu của bà Nell có một dòng cho việc này. Mỗi chỗ của tấm vải được kéo thẳng lên phía trên nơi nó đã nằm trên cỏ, tới độ cao $4{,}5-\frac12(u^2+v^2)$. Đếm từ chân cột, lần lượt về đông, về bắc và lên cao, địa chỉ $(u;v)$ đi tới
+Thế khi lều đã dựng lên? Trong cuốn sổ mẫu của bà Nell có một dòng cho việc này. Mỗi chỗ của tấm vải được kéo thẳng lên khỏi nơi đã nằm trên cỏ, tới độ cao $4{,}5-\frac12(u^2+v^2)$. Đếm từ chân cột, lần lượt về đông, về bắc và lên cao, địa chỉ $(u;v)$ đi tới
 
 $$\mathbf r(u;v)=\bigl(u;\ v;\ 4{,}5-\tfrac12(u^2+v^2)\bigr).$$
 
@@ -39,7 +39,7 @@ Tấm vải là một hình tròn bán kính $3$, nên $u^2+v^2$ nhiều nhất 
 
 Vải phẳng mà thành chiếc lều này thì phải giãn ra, và vải của bà Nell được dệt thưa chính là để thế. Giãn bao nhiêu, phải trả tiền cho bao nhiêu vải, đó là chuyện của thứ tư. Hôm nay quy tắc chỉ nói mỗi chỗ đi tới đâu.
 
-Một mảnh vải phẳng, cùng với một quy tắc đưa từng chỗ của nó vào không gian, gọi là một **mặt tham số hóa**. Hai số $u$ và $v$ là các **tham số**. Chữ "mặt" ở đây nghĩa là bề mặt, chỉ riêng lớp vải, coi như không có bề dày, và không kể khoảng trống dưới lều.
+Một mảnh vải phẳng, cùng với một quy tắc đưa từng chỗ của mảnh vải ấy vào không gian, gọi là một **mặt tham số hóa**. Hai số $u$ và $v$ là các **tham số**. Chữ "mặt" ở đây nghĩa là bề mặt, chỉ riêng lớp vải, coi như không có bề dày, và không kể khoảng trống dưới lều.
 
 ## Con bọ rùa trên sợi chỉ
 
@@ -63,7 +63,7 @@ Con bọ nào bò chéo qua tấm vải thì $u$ và $v$ cùng thay đổi. Nế
 
 ## Mười hai chiếc khuy cho quả bóng
 
-Chiếc lều thứ hai dành cho các em bé, hình quả bóng, bán kính $2$. Lần này tấm vải là một hình chữ nhật, và hai con số của nó là hai góc, như trên quả cầu ở Chương 11. Góc nghiêng $\varphi$ (chữ Hy Lạp, đọc là phi) cho biết ta đã ngả ra khỏi hướng thẳng đứng bao nhiêu, từ $0°$ đến $180°$. Góc quay $\theta$ (đọc là têta) cho biết ta đã đi vòng quanh bao nhiêu, từ $0°$ đến $360°$. Ở góc nghiêng $\varphi$, tính từ tâm quả bóng, ta ở độ cao $2\cos\varphi$ và cách đường thẳng của cột một khoảng $2\sin\varphi$. Góc quay chia khoảng ấy ra thành phần phía đông và phần phía bắc:
+Chiếc lều thứ hai dành cho các em bé, hình quả bóng, bán kính $2$. Lần này tấm vải là một hình chữ nhật, và hai con số là hai góc, như trên quả cầu ở Chương 11. Góc nghiêng $\varphi$ (chữ Hy Lạp, đọc là phi) cho biết ta đã ngả ra khỏi hướng thẳng đứng bao nhiêu, từ $0°$ đến $180°$. Góc quay $\theta$ (đọc là têta) cho biết ta đã đi vòng quanh bao nhiêu, từ $0°$ đến $360°$. Ở góc nghiêng $\varphi$, tính từ tâm quả bóng, ta ở độ cao $2\cos\varphi$ và cách đường thẳng của cột một khoảng $2\sin\varphi$. Góc quay chia khoảng ấy ra thành phần phía đông và phần phía bắc:
 
 $$\mathbf r(\varphi;\theta)=(2\sin\varphi\cos\theta;\ 2\sin\varphi\sin\theta;\ 2\cos\varphi).$$
 
@@ -113,7 +113,7 @@ Có, và thế chưa đủ. Hãy nhìn hai mũi tên vận tốc. Cho $u$ chạy
 
 Lỗ thủng ở địa chỉ $(2;2)$ trên tấm vải đang nằm giữa cỏ, và Oliver khâu miếng vá vào đó, lần này kim đâm nặng tay hơn hẳn. Rồi cột dựng lên. Cậu đo lại. Miếng vá ở hai mét đông, hai mét bắc, cao nửa mét, đúng chỗ cậu đã khâu buổi sáng.
 
-Giờ mỗi chỗ trên vải có hai mũi tên, và hai mũi tên ấy cùng nhau cho biết vải nằm thế nào ở đó. Bà Nell thấy hai mũi tên là quá nhiều. Bà muốn chống đúng một cây sào vào vải sao cho nó không trượt về phía nào. Cây sào ấy phải chỉ theo hướng nào?
+Giờ mỗi chỗ trên vải có hai mũi tên, và hai mũi tên ấy cùng nhau cho biết vải nằm thế nào ở đó. Bà Nell thấy hai mũi tên là quá nhiều. Bà muốn chống đúng một cây sào vào vải sao cho sào không trượt về phía nào. Cây sào ấy phải chỉ theo hướng nào?
 
 ## Bí mật toán học
 
@@ -147,11 +147,11 @@ Hãy đọc $\mathbf r(u;v)$ là "nơi mà địa chỉ $(u;v)$ đi tới". Dấ
 3. Vì sao không ai mô tả được cả chiếc lều quả bóng bằng một đồ thị, tức là một độ cao $f(x;y)$ cho mỗi chỗ trên mặt đất?
 
 ::: {.answers}
-**Lời giải.** 1. Tổng các bình phương là $1+4=5$, nên độ cao là $4{,}5-2{,}5=2$, và chỗ ấy là $(-1;2;2)$. Chỗ ở mép phía bắc có địa chỉ $(0;3)$, vì lúc còn nằm trên cỏ nó ở ngay bên dưới chỗ bây giờ. 2. Vẫn bức tường ấy, nhưng mỗi chỗ giờ có hai địa chỉ trở lên, và vải ở đó gấp đôi. Với hình dạng thì không sao. Ai đếm vải thì sẽ đếm hai lần. 3. Phía trên và phía dưới điểm $(1;0)$ của mặt phẳng qua tâm, quả bóng có hai chỗ, ở độ cao $\sqrt3$ và $-\sqrt3$. Đồ thị ở đó chỉ có một độ cao. Phải dùng hai đồ thị, hoặc dùng hai góc.
+**Lời giải.** 1. Tổng các bình phương là $1+4=5$, nên độ cao là $4{,}5-2{,}5=2$, và chỗ ấy là $(-1;2;2)$. Chỗ ở mép phía bắc có địa chỉ $(0;3)$, vì lúc còn nằm trên cỏ chỗ ấy ở ngay bên dưới chỗ bây giờ. 2. Vẫn bức tường ấy, nhưng mỗi chỗ giờ có hai địa chỉ trở lên, và vải ở đó gấp đôi. Với hình dạng thì không sao. Ai đếm vải thì sẽ đếm hai lần. 3. Phía trên và phía dưới điểm $(1;0)$ của mặt phẳng qua tâm, quả bóng có hai chỗ, ở độ cao $\sqrt3$ và $-\sqrt3$. Đồ thị ở đó chỉ có một độ cao. Phải dùng hai đồ thị, hoặc dùng hai góc.
 :::
 
 ## Ghi chú lịch sử
 
-**Lễ vật dâng vì chiếc lốp.** Từ rất lâu đã có người lấy dao phẳng cắt qua hình chiếc lốp của bà Nell. Proclus, một tác giả Hy Lạp viết về hình học, kể về một người tên là Perseus, người tìm ra những đường cong hiện ra khi cắt chiếc lốp song song với trục của nó. Proclus mô tả chính cái mặt ấy đúng như cách bà Nell làm: quay một đường tròn quanh một đường thẳng nằm trong mặt phẳng của nó. Người ta kể Perseus đã viết một bài thơ về phát hiện của mình, trong đó ông dâng lễ vật lên các vị thần. Không ai biết ông sống ở đâu. Các nhà sử học cho rằng ông sống sau Euclid, cách đây hơn hai nghìn năm. Câu thơ "ba đường cong trên năm lát cắt" của ông nghĩa là gì thì đến nay vẫn còn bàn.
+**Lễ vật dâng vì chiếc lốp.** Từ rất lâu đã có người lấy dao phẳng cắt qua hình chiếc lốp của bà Nell. Proclus, một tác giả Hy Lạp viết về hình học, kể về một người tên là Perseus, người tìm ra những đường cong hiện ra khi cắt chiếc lốp song song với trục của lốp. Proclus mô tả chính cái mặt ấy đúng như cách bà Nell làm: quay một đường tròn quanh một đường thẳng nằm trong mặt phẳng của đường tròn ấy. Người ta kể Perseus đã viết một bài thơ về phát hiện của mình, trong đó ông dâng lễ vật lên các vị thần. Không ai biết ông sống ở đâu. Các nhà sử học cho rằng ông sống sau Euclid, cách đây hơn hai nghìn năm. Câu thơ "ba đường cong trên năm lát cắt" của ông nghĩa là gì thì đến nay vẫn còn bàn.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Perseus", MacTutor History of Mathematics.*

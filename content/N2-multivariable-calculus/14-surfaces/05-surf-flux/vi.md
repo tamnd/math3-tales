@@ -19,7 +19,7 @@ Làm sao tính ra một con số như thế? Hãy bắt đầu với một thứ
 
 Nếu lưới vuông góc với gió thì trong một giây có một khối khí dài $2$ mét đi qua, tức $2$ mét khối. Xoay lưới đi thì gió qua ít hơn, còn nếu để lưới nằm dọc theo gió thì chẳng có gì qua cả. Lượng khí đi qua trong một giây lấp đầy một chiếc hộp xiên. Đáy hộp là tấm lưới, các cạnh dài là mũi tên của gió. Thể tích hộp xiên bằng đáy nhân chiều cao, mà chiều cao thì đo dọc theo cây sào của lưới, không đo dọc theo gió.
 
-![Hình 2. Khối khí đi qua lưới trong một giây, nhìn từ bên. Hai hộp dài như nhau, nhưng hộp xiên thấp hơn khi đo từ tấm lưới của nó.](figs/02-vi.svg)
+![Hình 2. Khối khí đi qua lưới trong một giây, nhìn từ bên. Hai hộp dài như nhau, nhưng hộp xiên thấp hơn khi đo thẳng từ tấm lưới.](figs/02-vi.svg)
 
 Gọi $\mathbf n$ là cây sào dài $1$ của lưới và $\mathbf F$ là mũi tên của gió. Chiều cao này chính là tích vô hướng $\mathbf F\cdot\mathbf n$, tức phần gió đi dọc theo cây sào (Chương 1). Bà Nell thử sáu tư thế, với những cây sào mà độ dài kiểm tra được bằng tay, vì $0{,}8^2+0{,}6^2=1$:
 
@@ -112,7 +112,7 @@ Cách chọn một phía mà không có bước nhảy, ở mỗi chỗ một c�
 
 Giáo sư Abel đeo dải khăn vào và thích lắm. Ông bảo ông đã nhiều lần mặc áo trái, nhưng chưa từng có thứ gì không thể mặc trái được.
 
-Đêm khuya, một người thợ may khác tới, tay cắp cuốn sổ của riêng mình. Ông cũng đã đo đúng chiếc lều tròn ấy, nhưng đặt lên đó những sợi chỉ khác hẳn. Chẳng cây sào nào của ông dài bằng sào của chúng ta. Vậy $64{,}1$ mét vuông vải và những lít mưa của chúng ta có còn đáng tin không?
+Đêm khuya, một người thợ may khác tới, tay cắp cuốn sổ của riêng mình. Ông cũng đã đo đúng chiếc lều tròn ấy, nhưng đặt lên đó những sợi chỉ khác hẳn. Hầu như chẳng cây sào nào của ông dài bằng sào của chúng ta. Vậy $64{,}1$ mét vuông vải và những lít mưa của chúng ta có còn đáng tin không?
 
 ## Bí mật toán học
 
@@ -128,7 +128,7 @@ Giáo sư Abel đeo dải khăn vào và thích lắm. Ông bảo ông đã nhi�
 >
 > **Dải Möbius.** Dải không có định hướng, nên không định nghĩa được thông lượng qua cả dải.
 
-Vector pháp tuyến đơn vị là cây sào dài $1$. Mũi tên $d\mathbf S$ là mảnh vải nhỏ kèm theo cây sào của nó. $P$, $Q$, $R$ là ba số của trường tại chỗ đang xét trên mặt. Một lớp vỏ trơn và kín trong không gian luôn có bên trong và bên ngoài; điều này đúng, nhưng chứng minh khó, nên ta tạm tin.
+Vector pháp tuyến đơn vị là cây sào dài $1$. Mũi tên $d\mathbf S$ là mảnh vải nhỏ kèm theo cây sào đứng trên đó. $P$, $Q$, $R$ là ba số của trường tại chỗ đang xét trên mặt. Một lớp vỏ trơn và kín trong không gian luôn có bên trong và bên ngoài; điều này đúng, nhưng chứng minh khó, nên ta tạm tin.
 
 ## Sổ tay của Alice
 

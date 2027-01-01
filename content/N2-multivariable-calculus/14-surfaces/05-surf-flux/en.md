@@ -115,7 +115,7 @@ A choice of sides without a jump, with one pole of length $1$ at each place, is 
 
 Professor Abel put the sash on and was delighted. He had worn clothes inside out before, he said, but never a thing that could not be worn inside out.
 
-Late at night a second tailor arrived, with his own book under his arm. He had measured the same round tent and laid quite different threads on it. None of his poles had the length of one of ours. Are our $64.1$ square metres worth anything then, and our litres of rain?
+Late at night a second tailor arrived, with his own book under his arm. He had measured the same round tent and laid quite different threads on it. Hardly any of his poles was as long as ours. Are our $64.1$ square metres worth anything then, and our litres of rain?
 
 ## The mathematical secret
 

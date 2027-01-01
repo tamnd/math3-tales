@@ -7,7 +7,7 @@ by: "Thư của Hội những người yêu nhím"
 
 Đơn đặt hàng của Hội những người yêu nhím rất ngắn: một chiếc lều tròn có gai để làm thân, và một cái nón nhọn bên cạnh để làm mũi. Cuối thư có câu: "Gai phải vuông góc với da. Chúng tôi sẽ kiểm tra."
 
-Sáng thứ ba, Oliver đem chiếc lều tròn hôm thứ hai ra, cùng với một bó sào mảnh sơn xanh lá. Cậu cắm từng cây xuyên qua vải, cây nào cũng thẳng đứng, vì đã là sào thì phải đứng cho thẳng. Rồi bà chủ tịch hội đi qua đồng cỏ tới. Bà đi quanh lều một vòng, bảo ở nhà bà cũng có một cái giống hệt. Bà dùng nó để chải đầu.
+Sáng thứ ba, Oliver đem chiếc lều tròn hôm thứ hai ra, cùng với một bó sào mảnh sơn xanh lá. Cậu cắm từng cây xuyên qua vải, cây nào cũng thẳng đứng, vì đã là sào thì phải đứng cho thẳng. Rồi bà chủ tịch hội đi qua đồng cỏ tới. Bà đi quanh lều một vòng, bảo ở nhà bà cũng có một cái giống hệt. Bà dùng để chải đầu.
 
 ![Hình 1. Mỗi chiếc lều có bảy cái gai. Bên trái, cái nào cũng dựng đứng. Bên phải, mỗi cái vuông góc với vải ở đúng chỗ của mình.](figs/01-vi.svg)
 
@@ -17,7 +17,7 @@ Chỉ có cái gai trên đỉnh lều là đúng. Ở mọi chỗ khác vải n
 
 Mọi người bắt đầu từ miếng vá, ở chỗ $(2;2;0{,}5)$. Hai sợi chỉ màu gặp nhau tại đó, và từ hôm thứ hai ta đã biết vận tốc trên từng sợi: $(1;0;-2)$ trên sợi cam và $(0;1;-2)$ trên sợi xanh. "Vuông góc với vải" nghĩa là gì thì còn phải bàn, nhưng ít nhất cây sào phải vuông góc với hai mũi tên này.
 
-Hai mũi tên vuông góc với nhau nếu nhân từng cặp số tương ứng rồi cộng lại thì được $0$; đó là phép thử ở Chương 1. Cây sào thẳng đứng của Oliver là $(0;0;1)$, và với sợi cam nó cho $1\cdot0+0\cdot0+(-2)\cdot1=-2$. Vậy là hỏng. Cậu thử cây khác.
+Hai mũi tên vuông góc với nhau nếu nhân từng cặp số tương ứng rồi cộng lại thì được $0$; đó là phép thử ở Chương 1. Cây sào thẳng đứng của Oliver là $(0;0;1)$, và nhân với sợi cam thì được $1\cdot0+0\cdot0+(-2)\cdot1=-2$. Vậy là hỏng. Cậu thử cây khác.
 
 | Cây sào | Với $(1;0;-2)$ | Với $(0;1;-2)$ | Vuông góc với cả hai? |
 |---|---:|---:|---|
@@ -101,7 +101,7 @@ Trên chiếc lều quả bóng của các em bé, công thức cho $2\sin\varph
 
 Không. Công thức làm mất cây sào, nhưng vải thì vẫn có. Ở đỉnh, mười hai chiếc khuy hôm thứ hai chồng lên một điểm, một trong hai sợi chỉ đứng yên tại đó, và sợi chỉ đứng yên thì không trả lời được. Nhưng nhìn là thấy vải ở chỗ ấy nằm ngang, nên cây sào thẳng đứng vừa khớp. Trên tấm vải phẳng cũng có thể xảy ra chuyện này, nếu bà Nell dồn các sợi chỉ vào giữa sao cho địa chỉ $(u;v)$ đi tới $(u^3;v;0)$. Mũi tên $\mathbf r_u=(3u^2;0;0)$ bằng 0 khi $u=0$, và ở đó công thức chẳng nói được gì, dù vải phẳng như mặt bàn.
 
-Cuối cùng là cái nón làm mũi nhím. Oliver cầm một cái gai trèo lên đỉnh nón và không biết phải đặt nó thế nào. Từ đó có bốn lối đi xuống, về đông, tây, bắc và nam, với các vận tốc $(1;0;-1)$, $(-1;0;-1)$, $(0;1;-1)$, $(0;-1;-1)$. Với cây sào $(p;q;r)$, hai lối đầu đòi $p-r=0$ và $-p-r=0$. Cộng lại thì $r=0$, rồi $p=0$. Hai lối sau cho $q=0$. Vậy chẳng còn cây sào nào, dù có vẽ sợi chỉ kiểu gì đi nữa.
+Cuối cùng là cái nón làm mũi nhím. Oliver cầm một cái gai trèo lên đỉnh nón và không biết phải đặt gai thế nào. Từ đó có bốn lối đi xuống, về đông, tây, bắc và nam, với các vận tốc $(1;0;-1)$, $(-1;0;-1)$, $(0;1;-1)$, $(0;-1;-1)$. Với cây sào $(p;q;r)$, hai lối đầu đòi $p-r=0$ và $-p-r=0$. Cộng lại thì $r=0$, rồi $p=0$. Hai lối sau cho $q=0$. Vậy chẳng còn cây sào nào, dù có vẽ sợi chỉ kiểu gì đi nữa.
 
 ![Hình 6. Trên quả bóng, chỗ nào cũng có một cái gai đúng, kể cả ở đỉnh. Từ đỉnh nón có bốn lối đi xuống, hai lối ở phía sau, và không cây sào nào vuông góc với cả bốn.](figs/06-vi.svg)
 
