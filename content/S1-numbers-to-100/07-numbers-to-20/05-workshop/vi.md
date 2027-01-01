@@ -79,7 +79,7 @@ Trò này không ai khôn hơn ai được, vì cái mũ quyết định hết. 
 
 4. Ba trong bốn hình có số người bằng nhau. Hình nào khác?
 
-![Hình nào em cũng nghĩ trong đầu: làm đầy đò trước đã.](figs/07-vi.svg)
+![Hình nào cũng vậy, em thử làm đầy đò trước ở trong đầu nhé.](figs/07-vi.svg)
 
 5. Bác Carla muốn đặt lên mỗi đĩa một quả lê. Ở hình nào phải tháo ruy băng, vì lê bên ngoài không đủ? Ở mỗi hình, còn lại mấy quả lê?
 

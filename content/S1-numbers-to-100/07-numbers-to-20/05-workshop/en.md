@@ -108,7 +108,7 @@ Nobody can be clever in this game, because the hat decides. We have worked out w
 | Ten sit down and the ferry is full,
 | Carla takes hold of the oar for a pull.
 | Some are still there on the second one:
-| ten and those, and the counting is done.
+| ten and the rest, and the counting is done.
 :::
 
 ## The next door

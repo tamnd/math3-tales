@@ -80,7 +80,7 @@ Em xếp lại mười cái vào hộp, ba cái bên ngoài. Lần này có ngư
 
 ## Bí mật toán học
 
-> Khi số lẻ bên ngoài không đủ, hãy mở mười ra. Lấy bớt ở mười, rồi gộp những gì còn lại.
+> Khi những cái lẻ bên ngoài không đủ, hãy mở mười ra. Lấy bớt ở mười, rồi gộp những gì còn lại.
 
 13 − 4 = 9, vì 10 − 4 = 6 và 6 + 3 = 9. Cách này gọi là **tách 10 để trừ**.
 
