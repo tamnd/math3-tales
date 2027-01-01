@@ -43,7 +43,7 @@ def rolling(x, y, k, turn, lines):
 def draw(lang, t, num):
     # 1: both crates, each with its slate
     s = Sheet(700, 300)
-    yard(s, 110)
+    yard(s, 110, False)
     for i in range(CRATES):
         s.add(crate(133 + 350 * i, 278, .74, RACKS, LOOSE))
         slate(s, 303 + 350 * i, 240, '34', 72, 56, 36)
@@ -62,7 +62,7 @@ def draw(lang, t, num):
 
     # 3: the first crate is empty, and the second one has lost its loose eggs
     s = Sheet(700, 310)
-    yard(s, 110)
+    yard(s, 110, False)
     s.add(crate(124, 284, .6, 0, 0, room=4))
     slate(s, 268, 252, '34', 66, 50, 32)
     x = 394

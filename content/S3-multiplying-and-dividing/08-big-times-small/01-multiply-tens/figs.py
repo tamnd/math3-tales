@@ -69,14 +69,14 @@ def draw(lang, t, num):
 
     # 4: one empty crate and the racks that wait (five of them, so that the answer is not there)
     s = Sheet(700, 290)
-    yard(s, 110)
+    yard(s, 110, False)
     s.add(crate(176, 262, .96, 0, 0, room=3))
     s.add(stack(522, 262, .96, 5))
     s.save('04', lang, t['t4'])
 
     # 5: four full crates
     s = Sheet(700, 420)
-    yard(s, 110)
+    yard(s, 110, False)
     for i in range(CRATES):
         s.add(crate(180 + 340 * (i % 2), 224 + 180 * (i // 2), .96, RACKS))
     s.save('05', lang, t['t5'])
