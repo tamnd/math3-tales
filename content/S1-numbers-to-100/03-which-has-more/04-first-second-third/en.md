@@ -29,7 +29,7 @@ Now he does it slowly and with a finger. He goes to the red boat, for there is s
 
 ![Is this the third boat?](figs/03-en.svg)
 
-The man on the yellow boat waves with both arms. Nobody is more surprised than he is.
+The man on the yellow boat shouts for joy. Nobody is more surprised than he is.
 
 At the other end of the line Carla is at work too. She starts where the flag stands. She puts the cup into the boat there. "First," she says. She puts the oars into the next one. "Second."
 

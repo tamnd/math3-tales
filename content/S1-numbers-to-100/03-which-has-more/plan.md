@@ -20,25 +20,25 @@ Four tales on one day: the people get ready, the teams are compared, Oliver buil
 ## 3.3 Planks on the Crates / Tấm ván trên thùng
 
 - First look: two stacks, 7 and 4, with a plank on top and a plank on the ground. Fifi runs down. To which side?
-- The hand: the finger follows both planks to the place where they meet. Mistake: the point of the sign looks at the greater number.
+- The hand: the finger follows both planks to the place where they meet. Mistake: the tip of the sign points to the greater number.
 - Sentence: "Wide at the more, narrow at the less." / "Bên nhiều thì rộng, bên ít thì hẹp."
 - Numbers: 7 > 4, then 4 < 7, then two crates leave the seven and one comes to the four: 5 = 5.
-- Pictures: 1 Fifi above; 2 the planks drawn on to their point, 7 > 4; 3 the stacks change sides, where does Fifi run?; 4 slate and planks do not match; 5 level planks, 5 = 5; 6 two heaps and two long spoons.
+- Pictures: 1 Fifi above; 2 the planks drawn on to their meeting point; 3 the slate with 7 > 4; 4 the stacks change sides, where does Fifi run?; 5 slate and planks do not match; 6 slate and planks match; 7 level planks, 5 = 5; 8 two heaps of potatoes and two long spoons.
 
 ## 3.4 A Ribbon for the Third Boat / Dải ruy băng cho thuyền thứ ba
 
-- First look: six boats come in one behind the other, the pink one in front, a flag at the finish.
+- First look: six boats lie in a line, the pink one beside the flag. Which was the fastest?
 - The hand: the finger starts at the flag. Mistakes: third means three boats, and a count from the wrong end.
-- Sentence: "Count from the flag." / "Đếm từ lá cờ." Idea: three boats are three, and the third boat is one.
-- Numbers: pink 1st, purple 2nd, white 3rd; from the red end yellow is 3rd and white is 4th. Three ribbons, and one stays.
-- Pictures: 1 the line comes in; 2 three ribbons on three boats; 3 the count from the flag; 4 the count from the red end; 5 one ribbon on the white boat; 6 cats in front of a fish shop; 7 toys at a door.
-- Vietnamese: always "chiếc thứ hai", "chiếc thứ tư". The secret says that "thứ nhất" and "thứ tư" have their own words.
+- Sentence: "Count from the flag." / "Đếm từ lá cờ." Idea: "Three boats are three. The third boat is one." / "Ba chiếc là ba. Chiếc thứ ba là một."
+- Numbers: pink 1st, purple 2nd, white 3rd, yellow 4th, blue 5th, red 6th. From the red end yellow is 3rd. Three ribbons, and one stays.
+- Pictures: 1 the line with the flag; 2 three ribbons on three boats; 3 one ribbon on the yellow boat; 4 cup and oars are given out from the flag; 5 the ribbon on the white boat, who is fourth?; 6 four toys at a door.
+- Vietnamese: always "chiếc thứ hai", "chiếc thứ tư". The secret says that "thứ nhất" and "thứ tư" have their own words. The page for the grown-up names the days of the week.
 
 ## 3.5 Workshop: After the Race / Sau cuộc đua
 
-- Play: two stacks and two planks. The child chooses the crates, guesses where Fifi runs, and then lays the planks.
+- Play `two-stacks`: the child chooses the crates, guesses where Fifi runs, and then the upper plank is laid. Cases on paper: 3 and 8, 7 and 4, 6 and 5, 9 and 9, 0 and 2.
 - Game for two: "More or less" with ferry cards 1 to 8. To make: a ribbon with the number 3 for a race of toys.
-- Puzzles in pictures, the notebook, one poem, and the next door: a wall on a meadow, and a honk on both sides of it.
+- Seven puzzles, four of them in pictures, the notebook, one poem, and the next door: a wall on the meadow, and a honk on both sides of it.
 
 ## Sources, opened on 1 January 2027
 

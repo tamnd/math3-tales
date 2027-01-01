@@ -9,7 +9,7 @@ Thuyền hồng chạm vào lá cờ, thế là đua xong. Mấy chiếc kia v�
 
 ![Chiếc thuyền nào nhanh nhất?](figs/01-vi.svg)
 
-Bác Carla đứng ra trao giải. Ngày thường bác lái phà, nên bác gọi một tiếng là hai bờ sông cùng nghe thấy.
+Bác Carla đứng ra trao giải. Ngày thường bác lái đò, nên bác gọi một tiếng là hai bờ sông cùng nghe thấy.
 
 "Chiếc thuyền thứ nhất có cúp bạc! Chiếc thuyền thứ hai có mái chèo mới! Chiếc thuyền thứ ba có ruy băng!"
 
@@ -29,7 +29,7 @@ Lần này cậu làm chậm rãi, lấy ngón tay chỉ từng chiếc. Cậu r
 
 ![Đây có phải chiếc thuyền thứ ba không?](figs/03-vi.svg)
 
-Chú lái thuyền vàng vẫy cả hai tay. Chẳng ai ngạc nhiên bằng chú.
+Chú lái thuyền vàng reo lên. Chẳng ai ngạc nhiên bằng chú.
 
 Ở đầu kia, bác Carla cũng đang trao giải. Bác bắt đầu từ chỗ có lá cờ. Bác đặt chiếc cúp vào chiếc thuyền ở đó. "Thứ nhất," bác nói. Bác đặt đôi mái chèo vào chiếc tiếp theo. "Thứ hai."
 
