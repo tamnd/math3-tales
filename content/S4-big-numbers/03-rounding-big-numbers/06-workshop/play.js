@@ -23,7 +23,7 @@ Tales.start('goat-whistle', (box, lang) => {
     const u = x(m), v = y(m), line = { stroke: DARK, 'stroke-width': 3, 'stroke-linejoin': 'round' };
     if (which === 0) return el('g', {}, el('rect', { x: u - 19, y: v - 104, width: 38, height: 46, rx: 3, fill: '#bfe3ee', ...line }), path(`M${u} ${v - 104} v46 M${u - 19} ${v - 81} h38`, 'none', { stroke: DARK, 'stroke-width': 2 }));
     if (which === 1) return el('g', {}, path(`M${u - 27} ${v} V${v - 72} Q${u - 27} ${v - 100} ${u} ${v - 100} Q${u + 27} ${v - 100} ${u + 27} ${v - 72} V${v} Z`, '#3f78b5', line), el('circle', { cx: u + 17, cy: v - 38, r: 3.6, fill: '#e2b13c' }));
-    return path(`M${u - 30} ${v} Q${u - 32} ${v - 54} ${u} ${v - 56} Q${u + 32} ${v - 54} ${u + 30} ${v} Z`, '#fff', line);
+    return path(`M${u - 30} ${v} Q${u - 32} ${v - 54} ${u} ${v - 56} Q${u + 32} ${v - 54} ${u + 30} ${v} Z`, '#dcd9d0', line);
   }
   // the tip of the front hoof is at 0, 0; a goat that rests has her legs under her
   function goat(u, v, look, lies) {
@@ -55,6 +55,7 @@ Tales.start('goat-whistle', (box, lang) => {
       beast.animate([{ transform: `translate(${x(n)}px, ${y(n)}px)` }, { transform: `translate(${x(rest)}px, ${y(rest)}px)` }], { duration: 900, easing: 'ease-in-out' });
     }
   }
+  const close = shut => { for (const b of [down, up]) { b.disabled = shut; b.style.opacity = shut ? .4 : 1; } };
   function ask() {
     rest = null; chalk = false;
     draw(false);
@@ -66,10 +67,9 @@ Tales.start('goat-whistle', (box, lang) => {
     down.textContent = `↓ ${big(low())}`; up.textContent = `${big(high())} ↑`;
     down.setAttribute('aria-label', vi ? `Đoán: cô dê đi xuống ${big(low())}` : `Guess: she goes down to ${big(low())}`);
     up.setAttribute('aria-label', vi ? `Đoán: cô dê đi lên ${big(high())}` : `Guess: she goes up to ${big(high())}`);
-    down.disabled = up.disabled = there; where.disabled = true;
+    close(there); where.hidden = true;
     number.textContent = big(n);
     calls.forEach((c, i) => c.setAttribute('aria-pressed', String(i === which)));
-    calls.forEach((c, i) => { c.style.outline = i === which ? `3px solid ${INK}` : 'none'; });
   }
   const many = k => (vi ? `${k} bậc` : `${k} step${k === 1 ? '' : 's'}`);
   function go(guess) {
@@ -81,7 +81,7 @@ Tales.start('goat-whistle', (box, lang) => {
     const you = guess === rest ? (vi ? 'Em đoán đúng như thế.' : 'That is what you said.') : (vi ? 'Em đã đoán khác.' : 'You said something else.');
     say.textContent = vi ? `Xuống ${big(low())} là ${many(a)}, lên ${big(high())} là ${many(b)}.${tie} Vậy ${big(n)} ≈ ${big(rest)}. ${you} Cô dê còn có thể đi từ những bậc nào tới đây?`
       : `Down to ${big(low())} it is ${many(a)}, and up to ${big(high())} it is ${many(b)}.${tie} So ${big(n)} ≈ ${big(rest)}. ${you} From which other steps could she have come here?`;
-    down.disabled = up.disabled = true; where.disabled = false;
+    close(true); where.hidden = false;
   }
   function show() {
     chalk = true;
@@ -89,7 +89,7 @@ Tales.start('goat-whistle', (box, lang) => {
     const k = last() - first() + 1;
     say.textContent = vi ? `Từ bậc ${big(first())} đến bậc ${big(last())}. Đó là ${k} bậc, và bậc nào cũng dẫn tới ${big(rest)}.` : `From step ${big(first())} to step ${big(last())}. These are ${k} steps, and each of them leads to ${big(rest)}.`;
     if (!first()) say.textContent += vi ? ' Ở đây chỉ có một nửa dải phấn, vì cầu thang bắt đầu từ 0.' : ' This is only half a band, because the stairs begin at 0.';
-    where.disabled = true;
+    where.hidden = true;
   }
   const button = (label, title, f, size = '1.15rem') => el('button', { type: 'button', 'aria-label': title, onclick: f, style: `font-size:${size};min-width:3.2rem;min-height:3rem` }, label);
   const by = d => button(`${d < 0 ? '−' : '+'}${Math.abs(d)}`, vi ? `${d < 0 ? 'Bớt' : 'Thêm'} ${Math.abs(d)}` : `${Math.abs(d)} ${d < 0 ? 'less' : 'more'}`, () => {
@@ -98,7 +98,7 @@ Tales.start('goat-whistle', (box, lang) => {
     ask();
   });
   const down = button('', '', () => go(low())), up = button('', '', () => go(high()));
-  const where = button(vi ? 'Xem các bậc ấy' : 'Show these steps', vi ? 'Bôi phấn lên mọi bậc dẫn tới chỗ này' : 'Chalk every step that leads here', show);
+  const where = button(vi ? 'Bôi phấn các bậc ấy' : 'Chalk these steps', vi ? 'Bôi phấn lên mọi bậc dẫn tới chỗ này' : 'Chalk every step that leads here', show);
   const number = el('span', { style: 'font-size:1.3rem;font-weight:600;min-width:4rem;text-align:center' });
   const calls = PLACES.map((p, i) => button(`${p.call}: ${p.name}`, vi ? `${p.call}: ${p.name} gần nhất` : `${p.call}: the nearest ${p.name}`, () => { which = i; ask(); }, '1.05rem'));
   box.append(svg, say, el('div', { class: 'row' }, down, up, where), el('div', { class: 'row' }, ...calls),

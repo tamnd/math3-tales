@@ -57,7 +57,7 @@ Which first question is a good one, and which one is a waste?
 2. Draw a red line at 5, at 15 and at 25.
 3. Draw a small goat on strong paper and cut it out. Glue a paper belt to its feet, and lay the belt around the strip so that it can slide. The front hoof shows the number.
 4. One of you puts the goat on a mark and whistles. The other one slides it to the nearest ten. A goat on a red line goes up.
-5. Now write a small zero behind each number, so that 0, 10, 20 and 30 become 0, 100, 200 and 300. From mark to mark it is now ten steps. Put the goat on 170, and then on 240. To which hundred does she slide?
+5. Now write a small zero behind 10, behind 20 and behind 30, so that they become 100, 200 and 300. From mark to mark it is now ten steps. Put the goat on 170, and then on 240. To which hundred does she slide?
 
 Do you have to draw new red lines for the big numbers?
 

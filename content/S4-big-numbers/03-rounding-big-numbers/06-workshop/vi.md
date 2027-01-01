@@ -57,7 +57,7 @@ Câu hỏi đầu tiên nào là hay, câu nào thì phí?
 2. Kẻ một vạch đỏ ở 5, ở 15 và ở 25.
 3. Vẽ một cô dê nhỏ lên giấy bìa rồi cắt ra. Dán một chiếc đai giấy vào chân dê, quấn đai quanh băng giấy sao cho dê trượt được. Móng trước của dê cho biết đang ở số nào.
 4. Một người đặt dê vào một vạch rồi thổi còi. Người kia đẩy dê trượt tới số tròn chục gần nhất. Đứng đúng vạch đỏ thì dê đi lên.
-5. Bây giờ viết thêm một chữ số 0 nho nhỏ vào sau mỗi số, để 0, 10, 20 và 30 thành 0, 100, 200 và 300. Từ vạch này sang vạch kia nay là mười bậc. Đặt dê vào 170, rồi vào 240. Dê trượt tới số tròn trăm nào?
+5. Bây giờ viết thêm một chữ số 0 nho nhỏ vào sau 10, sau 20 và sau 30, để chúng thành 100, 200 và 300. Từ vạch này sang vạch kia nay là mười bậc. Đặt dê vào 170, rồi vào 240. Dê trượt tới số tròn trăm nào?
 
 Với các số lớn này, em có phải kẻ vạch đỏ mới không?
 
