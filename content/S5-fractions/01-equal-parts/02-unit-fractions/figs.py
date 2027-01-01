@@ -60,12 +60,12 @@ def draw(lang, t, num):
     cloth(s)
     at = counter(s, 90, 386, 560, last=1)
     for i, n in enumerate(GUESTS[:4]):
+        point(s, at((1, n)), 86 + 86 * i, 386)
+    for i, n in enumerate(GUESTS[:4]):
         y = 84 + 86 * i
         ends = cake(s, 90, y, 560, n, k=1.05, icing=first(n))
         s.text(48, y - 14, str(n), size=36, bold=True)
         assert abs(ends(1)[2] - at((1, n))) < 1e-6
-    for i, n in enumerate(GUESTS[:4]):
-        point(s, at((1, n)), 86 + 86 * i, 386)
     s.save('03', lang, t['rows'])
 
     # 4 Oliver holds the bell
