@@ -41,7 +41,7 @@ Alice nhìn tay Oliver. Rồi cô bé nhìn tay bác William. Tay bác to như c
 
 À! Vậy là lúc cưa lại, bác William cần tay của Oliver. Nhưng Oliver còn phải về ăn tối, mà cậu về thì tay cậu cũng về theo.
 
-Phải có một thứ cứ ở yên đây. Thứ ấy bác William dùng, Oliver dùng, ai dùng cũng như nhau. Trong ngõ có thứ gì như thế không? Có đấy. Trên bức tường thấp ngoài ngõ có một vạch sơn trắng thật dài. Vạch ấy chia thành từng bước nhỏ, bước nào cũng bằng nhau.
+Phải có một thứ cứ ở yên đây. Thứ ấy bác William dùng, Oliver dùng, ai dùng cũng như nhau. Trong ngõ có thứ gì như thế không? Có đấy. Trên bức tường thấp ngoài ngõ có một đường sơn trắng thật dài. Đường ấy chia thành từng bước nhỏ, bước nào cũng bằng nhau.
 
 ![Hai bàn tay cùng bắt đầu từ số 0. Mỗi bàn tay với tới đâu?](figs/04-vi.svg)
 
