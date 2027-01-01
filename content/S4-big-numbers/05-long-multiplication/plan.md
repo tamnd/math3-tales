@@ -42,9 +42,9 @@ English writes 920 in the second line, and Vietnamese writes 92 one column to th
 
 - First sight: a kitchen with two doors and a soup that waits. Question: 878 or 888, and how does one find out without a tile?
 - The hand: one goes round the house and counts the rows from the other door.
-- Sentence: "Turn round and count again." / "Sang cửa bên kia, đếm lại xem."
+- Sentence: "Go round and count again." / "Sang cửa bên kia, đếm lại xem."
 - Numbers: 37 × 24 = 148 + 740 and 24 × 37 = 168 + 720, both 888. Mistake: Alice carries 1 and not 2, so 138 + 740 = 878. That also lies between 600 and 1200.
-- Pictures: 1 the kitchen and its doors, 2 the rows from each door, 3 two notes, 4 a small and a large floor for the rough check, 5 Alice's line before and after, 6 both sums, 7 paper at home.
+- Pictures: 1 the kitchen and its doors, 2 the rows from each door, 3 a small and a large floor for the rough check, 4 two notes, 5 four groups of seven tiles, 6 both sums, 7 paper at home.
 
 ## The workshop: The Floor on the Table / Sàn nhà trên mặt bàn
 

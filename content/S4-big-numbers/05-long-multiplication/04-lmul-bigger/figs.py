@@ -93,7 +93,7 @@ def draw(lang, t, num):
     # 3: a quay that ends at the first boat
     s = Sheet(700, 330)
     quay(s, 106, TIDY)
-    s.add(above('william', FIRST + 46, 148, .9, 90), above('oliver', 300, 142, .9, 90), above('alice', 372, 150, .9, 90))
+    s.add(above('william', FIRST + 46, 148, .9, 90), above('alice', 300, 146, .9, 90))
     u, v = X + LONG * A - 26, 106 + WIDE * A
     s.line(u + 18, v + 10, u + 18, v + 70, '#a87b4a', 4)
     s.line(u + 18, v + 70, u + 18, v + 96, CREAM, 1.6)

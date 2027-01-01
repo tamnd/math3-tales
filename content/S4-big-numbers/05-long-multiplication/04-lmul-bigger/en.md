@@ -17,7 +17,7 @@ Now William is a tidy man. He has closed gaps all his life, because gaps let the
 
 Thirty-five, he reads. And 35 × 42 is 1470. He fetches one thousand four hundred and seventy tiles and lays them, and it goes suspiciously fast.
 
-![How far does the floor go? And how far should it go?](figs/03-en.svg)
+![How far does the floor go? And how far should it go? Only each tenth joint is drawn.](figs/03-en.svg)
 
 "A very tidy quay," calls Professor Abel, who sits at the far end and fishes. "Is it coming to me as well?"
 

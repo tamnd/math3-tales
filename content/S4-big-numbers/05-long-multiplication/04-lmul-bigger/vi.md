@@ -17,7 +17,7 @@ Khổ nỗi ông William là người ngăn nắp. Cả đời ông trát kín m
 
 Ông đọc: ba mươi lăm. Mà 35 × 42 = 1470. Ông chở về một nghìn bốn trăm bảy mươi viên gạch rồi lát. Lát nhanh đến lạ.
 
-![Gạch lát đến đâu rồi? Đáng lẽ phải lát đến đâu?](figs/03-vi.svg)
+![Gạch lát đến đâu rồi? Đáng lẽ phải lát đến đâu? Cứ mười viên mới vẽ một đường kẻ.](figs/03-vi.svg)
 
 "Bến gọn gàng quá!" Giáo sư Abel ngồi câu cá ở tít đầu kia gọi với sang. "Thế có lát đến chỗ tôi không?"
 
