@@ -1,238 +1,155 @@
 ---
 title: A Rod without Gaps
+form: 2
+quote: "I ordered a board that balances. They sent me a board and a bill, and only the bill came out even."
+by: "Mr Edmund, in a letter to the carpenter"
 ---
 
-::: sofar
-**The story so far.** Edmund of the Branch for Perhaps insures everything that may happen. His prices come from experience, and that is why they are wrong. A lady with a string bag comes at noon and buys the one line that is too cheap. Yesterday Alice hung eight windy days as rings on the curtain rod. It balanced at three, and three is the fair price. Now the whole board is to be weighed. The next line is the brass band of the fire brigade. It begins at six and stops when it likes.
+The ferry company had a simple wish. It wanted 1 penny for each minute by which the ferry is late, paid after the crossing, and it wanted to know the price before the crossing. So Mr Edmund had to put a delay on his brass rod, and here the trouble began. He took the hook for 10 minutes. But the ferry had never been late by 10 minutes. It had been late by 9 minutes and a bit, or by 10 minutes and a bit, and each time the bit was a different one.
+
+A delay can be any number between 0 and 60, and no single number of them has a weight. The chance that the ferry is late by exactly 10 minutes, to the last hair of a second, is 0. If you hang up such weights one by one, the rod stays empty for ever.
+
+## A wedge of wood
+
+What Mr Edmund did have was the log of 36 crossings, in pieces of ten minutes:
+
+| Delay in minutes | 0 to 10 | 10 to 20 | 20 to 30 | 30 to 40 | 40 to 50 | 50 to 60 |
+|---|---:|---:|---:|---:|---:|---:|
+| Crossings | 11 | 9 | 7 | 5 | 3 | 1 |
+
+Each number is smaller by 2 than the one before, and so we choose a simple model. The chance has a **thickness** which is greatest at 0 and falls in a straight line to nothing at 60. A thickness is not a chance. A chance is an area, and the whole area must be 1. A triangle with the length $60$ has the area 1 if its height is $\frac1{30}$, because half of $60\cdot\frac1{30}$ is 1. So the thickness is $\frac1{30}$ at 0, half of that at 30, and at $x$ minutes it is $\frac{60-x}{60}\cdot\frac1{30}=\frac{60-x}{1800}$. The area of the first piece, from 0 to 10, is then $\frac{11}{36}$, just as in the log.
+
+The carpenter made a model of it from wood, as long as an arm, thick at one end and running out to a sharp edge at the other. Such a thing is called a wedge. Now nothing hangs on hooks. The wood itself is the weight, and there is a little of it everywhere.
+
+![Figure 1. The bars of the log and the wedge that replaces them. The area over each piece is the chance of a delay in this piece.](figs/01-en.svg)
+
+Where must the finger stand? Oliver said 30, because the wedge goes from 0 to 60. It fell towards the thick end at once, for three quarters of the wood lie to the left of 30. Then he did something cleverer. He looked for the mark that has just half of the wood on each side, at about $17.6$ minutes, and put his finger there. The wedge fell again, this time towards the thin end.
+
+That surprised everybody. Two halves of the same weight, and yet no balance! But the halves do not lie at the same distance. The left half is short and lies close to the finger. The right half is long, and its last bits lie far away. What the finger feels is how much wood there is, times how far away it lies.
+
+![Figure 2. Three places for the finger. Only at 20 is the wedge level.](figs/02-en.svg)
+
+## Saw it into strips
+
+In 4.1 we knew what to do: value times weight, and add up, with every pull measured from 0. So Alice sawed. She cut the wedge at every ten minutes and got six pieces, with the weights $\frac{11}{36},\frac9{36},\frac7{36},\frac5{36},\frac3{36},\frac1{36}$. Then she hung each piece from a hook at its left edge, at 0, 10, 20 and so on. This means that she rounds each delay down to full tens. Now the rod had hooks, and she could calculate as before:
+
+$$\frac{0\cdot11+10\cdot9+20\cdot7+30\cdot5+40\cdot3+50\cdot1}{36}=\frac{550}{36}\approx15.28$$
+
+This price is too low, because she had shortened every delay. But she had shortened none by more than 10 minutes, so the true price is at most 10 pennies higher. The remedy is a finer saw. The table shows what came out for thinner strips. The sums were done in the same way, by a machine that does not get tired.
+
+| Width of a strip | Price if rounded down | It is too low by at most |
+|---|---:|---:|
+| 10 minutes | 15.28 | 10 |
+| 5 minutes | 17.57 | 5 |
+| 1 minute | 19.50 | 1 |
+| 6 seconds | 19.95 | 0.1 |
+
+![Figure 3. Strips of ten and of five minutes. Each strip hangs from its left edge, so the rod with thinner strips is a better copy of the wedge.](figs/03-en.svg)
+
+The prices climb, and the true price is caught in a gap that shrinks to nothing. But which number is it? For strips of $h$ minutes the price is always $20-\frac h2+\frac{h^2}{360}$. (We take this formula on trust, but you can test it: for $h=10$ it gives $20-5+0.28=15.28$.) When $h$ shrinks to nothing, only 20 is left. This is a third of the way from the thick end to the thin one, and a wedge-shaped piece of cheese will confirm it. (That $17.57$ lies so near to the half point $17.6$ is an accident.)
+
+Now look at one thin strip at the mark $x$. Its weight is thickness times width. Its pull is $x$ times thickness times width. The whole is the sum of all these pulls, for strips that become thinner and thinner. A sum of this sort is called an **integral**. It is an area made of thin boards, and N1, the volume on calculus, tells how to find it without sawing. If $f(x)$ is the thickness at $x$, one writes
+
+$$\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$$
+
+The sign $\int$ is a stretched S, for "sum". The $dx$ is the width of a strip. The two ends say that we go over the whole line, and where there is no wood, $f$ is 0 and nothing is added. For the wedge we have just found $\int_0^{60}x\cdot\frac{60-x}{1800}\,dx=20$. The company pays 20 pennies, and the rule from the rod is still in force: value times weight, all added up.
+
+::: {.verse}
+**The Wedge**
+
+| The wood is thick where delays are small
+| And runs to an edge that is nothing at all.
+| I put my one finger halfway and stood:
+| It fell on the side with the most of the wood.
+|
+| I moved to the mark where the halves weigh the same.
+| It fell on the thin side, and I got the blame.
+| For wood pulls the harder the farther away,
+| And level it lies at a third of the way.
 :::
 
-The night had been windy. The umbrella of the lady with the string bag had come home without a scratch, and so she had paid two coins for nothing. The postman had seen her at the window, and he said that she looked content.
+## Three places that are not the same
 
-"Then she was wrong!" said Edmund.
+So a board has three interesting places: where it is thickest, where half of the wood is on each side, and where it balances. People mix them up when they say "usually". For the wedge they are 0, $17.6$ and 20.
 
-"No," said Alice. "She was right and it didn't rain on her. Those are two things."
+![Figure 4. A flat board, the wedge, and a board with a long tail. The finger marks the mean, and the dashed line cuts the wood into two equal halves.](figs/04-en.svg)
 
-Edmund wrote it down, to think about it later. Then he pushed the grey book across the counter. He had listened to the brass band on thirty-six evenings, at the open window, with a watch in his hand. One could see it in his face.
+If a board is equally thick everywhere from 0 to 60, the half and the balance are both in the middle, at 30. The third board belongs to the post. A letter needs any number of days, and the thickness falls to half of its size in every $6.9$ days, without ever reaching 0. Half of the letters are there after $6.9$ days. But the mean is 10 days, because some letters need two or three weeks, or more. (This board is called **exponential**. We take its two numbers on trust here, because the integral needs a tool from N1.) If the postmaster says "half of our letters need less than a week", and Mr Edmund says "I wait ten days on average", then both of them are right.
 
-"It never plays past nine," he said. "The gong is louder. So it's between nothing and three hours. I take the middle, one and a half." He looked at the children. "I know. How often. But here it doesn't work. Look at it."
+## The lamp and the long wall
 
-## Thirty-six rings
+The last customer of the day was the harbour master. On the quay stands a lamp that turns, and opposite is a straight wall, which runs along the coast in both directions for longer than anyone has walked. The lamp is a hundred paces from the wall. In the evening somebody gives it a push. It stops in any direction, all directions towards the wall alike, and throws a spot of light on the wall. The harbour master wanted a policy on the spot: 1 penny from the office for each hundred paces to the right of the middle, and 1 penny to the office for each hundred paces to the left.
 
-The first evening the band had stopped at 8.17. The second at 7.41. Then came 8.52, 6.38, 8.36. Oliver hung the rings on the rod, and he had made marks from six o'clock to nine. After the tenth ring he needed marks between the marks. After the twentieth there was no gap left between the rings, and they stood on each other's feet.
+"That is free," said Oliver. "Left is like right. It must balance at 0."
 
-"There's a ring everywhere," he said.
+It sounded sensible. The carpenter began to make the board, thick in the middle and thinner on both sides. But a lamp that points almost along the wall throws its spot very far away, and so the board had no end on either side. He stopped when it stood out of both windows.
 
-"And nowhere two," said Alice. "Each one counts one thirty-sixth. But if he listens for another year, each one counts almost nothing."
+![Figure 5. The lamp and the wall, seen from above. Equal steps of the angle make longer and longer steps on the wall.](figs/05-en.svg)
 
-"Then the whole rod counts nothing?"
+Meanwhile Alice asked for the pull of the right half alone. We measure in hundreds of paces. The thickness at $x$ is then $\frac1{\pi(1+x^2)}$, which is a result about angles that we take on trust. With it a machine can add up the strips from 0 to some mark:
 
-"No. The whole rod counts one."
+| Right half up to the mark | 10 | 100 | 1000 | 10,000 |
+|---|---:|---:|---:|---:|
+| Pull | 0.73 | 1.47 | 2.20 | 2.93 |
 
-They both knew this from the mail boat. A single moment has no chance at all, only a stretch has one. So Alice stopped looking at the rings one by one. She pushed them together in heaps, one heap for each half hour. In the first there was one ring. In the second there were three, then five, seven, nine and eleven.
+Each new stretch is ten times as long as the last and adds the same amount again, about $0.73$. The reason is in the thickness. Ten times farther out, the wood is about a hundred times thinner. But the stretch is ten times as wide, and the wood on it is ten times as far from the middle, and that makes up for it. There are endlessly many such stretches, so the pull of the right half grows past every number. The left half does the same.
 
-"They like the music better the longer it goes on," she said.
+And now Oliver's 0 does not hold. Let us saw the endless board off on both sides and add up the pulls that are left, to the right with a plus and to the left with a minus. On the right we can saw at the same distance as on the left, or farther out:
 
-"I don't," said Edmund.
+| Sawn off on the left at | On the right at the same distance | At twice the distance | At ten times the distance |
+|---|---:|---:|---:|
+| 100 | 0 | 0.22 | 0.73 |
+| 1000 | 0 | 0.22 | 0.73 |
 
-Oliver took a step back. The heaps went up from left to right, quite evenly, like a slope. And he had a feeling that he had seen this slope today already. He had stumbled over it.
+You can check the last column with the table before: up to 1000 on the right the pull is $2.20$, up to 100 on the left it is $1.47$, and the difference is $0.73$. More wood does not help, for the three columns stay apart. A number that depends on where somebody saws is not a property of the lamp. So this board has **no mean**, although its two sides look the same.
 
-"Mr Edmund," he said, "may I have your door?"
+![Figure 6. A machine drew 10,000 delays and 10,000 angles at random and took the average after each draw. From one mark to the next there are ten times as many draws. The average delay settles near 20. The average place of the spot jumps whenever a spot falls far out. It ends near 0 here, but the next far spot can carry it away again. This is an illustration and proves nothing.](figs/06-en.svg)
 
-"The door?"
+This is why the condition from 4.1 returns. Make all pulls positive and add them up over the whole line. Only if this is finite does the board have a mean. The harbour master did not get a policy. He got a cup of tea.
 
-"Only the thing that's under it."
+## The road so far
 
-## The wedge
+![Figure 7. The way from the log to the price.](figs/07-en.svg)
 
-Since Monday the new door had not closed properly, and since Monday a wedge of beech wood lay under it. On one side it was as thin as paper, and on the other as thick as a fist, and in between it grew evenly. It was three hands long.
+Thus Mr Edmund had two methods. For things that he can count he takes the rod with hooks, and for things that flow he takes the board, and he had them written on two cards.
 
-Oliver put it on the counter, beside the heaps. "One hand is one hour," he said. "Here at the thin end it's six o'clock, and there's hardly any wood, because the band hardly ever stops then. At the thick end it's nine. Whether I saw it into heaps or not, it's the same slope. But this one has no gaps!"
-
-"And it has a weight," said Alice.
-
-"And I've got a finger."
-
-Now it is your turn, too. The wedge is three hands long, and it gets thicker evenly. Does the finger belong under the middle, at one and a half? Or further to the thick end, and how far?
-
-Edmund wanted to see the one and a half. The wedge fell on his thumb, with the thick end first. Oliver moved his finger to the right, past one and three quarters. At exactly two hands the wedge lay still. He took his other hand away.
-
-"Eight o'clock," he said. "Two hours. Two coins!"
-
-![Figure 1. Thirty-six evenings, in heaps of half an hour, and the wedge that has the same slope. Both balance at eight o'clock.](figs/2-wedge.svg)
-
-"Two thirds of the way," said the professor. He had a slice of cheese in front of him that had also been cut as a wedge, and he had checked it on his fork. "It's the same for every wedge."
-
-Edmund wiped out the one and a half and wrote a two. The clock in the city struck, and the bell over the door rang. The lady in the green hat said good day and read the board from top to bottom. At the brass band she stopped for a moment. She looked at the new two, and then at the wedge on the counter. She nodded to it, as one nods to a neighbour.
-
-"The turning lamp," she said. She put five coins on the counter.
-
-"But that's the dearest line that I have!" said Edmund when she was gone.
-
-Nobody said anything. The door slammed, because nothing was lying under it.
-
-## The lamp that turned too far
-
-Down at the harbour, opposite the long mole, stood a lamp on a post. It turned round and round all day, and it threw one spot of light on the wall of the mole. The wall was exactly one rope away from the lamp. At eight in the evening a clockwork let go, and the lamp stopped, wherever it happened to be. The rules of the harbour said that at night the watchman had to stand in the light. So each evening he walked from the middle of the wall to the spot. For each rope that he had to walk, the paper paid one coin.
-
-"What did he have to walk so far?" asked Alice.
-
-"One rope. Half a rope. Three. Nothing, almost. One rope," read Edmund. "Five is a lot!"
-
-"And how long is the wall?"
-
-Edmund looked at her. "It's the long mole," he said. "It goes into the fog on both sides. Nobody has ever gone to the end."
-
-Professor Abel put his lantern on the counter, one step away from the wall of the office, with a tin around it that had a slit. He turned it slowly. At first the spot moved over the wall like a snail. When the slit stood at half a right angle, the spot was one step from the middle. Then it became quicker. It ran over the price board, it ran over the window, it flew through the open door, and after that they saw it for an instant far away on the roof of the hotel.
-
-"It's got faster," said Oliver.
-
-"You didn't turn any faster," said Alice to the professor.
-
-"I turned like a hand of a clock," said the professor.
-
-"But at least it likes both sides the same," said Alice. She was already holding her finger up. "Left and right look alike. So it balances in the middle. For *where he stands* it's nought, and for *how far* we only take one half."
-
-"Then do the one half," said Oliver.
-
-She began. In order to get further than ten ropes, the lamp had to stop almost beside the wall, in a narrow gap. That happened on one evening in sixteen. In order to get further than a hundred ropes the gap had to be ten times narrower. One evening in a hundred and fifty-seven. She put down the chalk. "That's hardly ever. We can leave it out."
-
-"The wedding cake was hardly ever, too," said Edmund. He said it quite low.
-
-So they didn't leave it out. Oliver wrote it in a row. "From ten to a hundred ropes. Rare, but far. That makes nearly one and a half coins. From a hundred to a thousand. Ten times as rare." He calculated. He frowned and calculated again. "One and a half again. It's ten times as rare, but it's ten times as *far*. It cancels."
-
-"And from a thousand to ten thousand?"
-
-"One and a half." Now he wrote more quickly. "Always one and a half. Every stretch pulls just as much as the one before. And the wall doesn't stop."
-
-![Figure 2. Each stretch of the wall is ten times longer than the last one, and the spot stands in it ten times less often. So they all pull the same.](figs/2-stretches.svg)
-
-Alice looked at her finger. She still held it up in the middle. "On the left it pulls without end," she said slowly. "And on the right it pulls without end. I thought, then nobody wins."
-
-"Move over by one rope," said the professor.
-
-She moved it. "On the left there's still no end. And on the right there isn't one either."
-
-"And by a hundred ropes?"
-
-"The same." She let the finger sink. "If each place is the middle, then none of them is."
-
-Edmund had gone quite grey, and with his coat one hardly noticed it. "So what does it cost?" he asked.
-
-"Nothing," said Oliver. "I mean, not nothing. It has no price. For each price there's a wall that's long enough to make it too cheap."
-
-## Eight o'clock
-
-In the evening they all stood on the mole. The fog was as thick as felt. The lamp went round, and the spot came out of the grey on the left, crept past them, and flew into the grey on the right. The watchman had good boots on.
-
-The lady with the green hat sat on a bollard, and the string bag lay in her lap.
-
-At eight there was a click. The spot stood still, two ropes from the middle. The watchman walked over to it, in less than a minute, and put down his stool.
-
-"Two coins," said Edmund. He gave them to her. He had taken five from her, so he had earned three. He was so pale that Oliver took his arm.
-
-![Figure 3. Tuesday, eight o'clock. The spot has stopped two ropes from the middle.](figs/2-mole.svg)
-
-The lady put the two coins into the bag. "It was worth it," she said. It was the first thing that she had ever said to them that was not on the board. Then she went home.
-
-Edmund walked up the hill to his office with the lantern. He took a brush and painted over the line with the lamp, twice.
+The next morning a lamp maker came in. "My lamps have oil for ten hours," he said. "Some do not light at all. They last exactly 0 hours. Some go out at any moment you like. And some burn to the end, exactly 10 hours. What is a lamp good for, on average?" Mr Edmund looked at the first card, and at the second card, and then at the back of both. What do you do with a number that is of both kinds?
 
 ## The mathematical secret
 
-::: verse
-| Ten times as far, ten times as rare,
-| so each piece pulls the same.
-| There is no end, there is no mean,
-| and nobody to blame.
+> Let the random variable $X$ have the thickness (density) $f$. This means that $\mathbb{P}(a\le X\le b)$ is the area under $f$ from $a$ to $b$.
+>
+> **Mean:** if $\displaystyle\int_{-\infty}^{\infty}\lvert x\rvert\,f(x)\,dx$ is finite, then $\displaystyle\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$. If it is not finite, there is no such number. For $X\ge0$ one then writes $\mathbb{E}[X]=\infty$ and says that the mean is infinite. If both sides of 0 alone have an endless pull, $X$ has no mean at all, not even an infinite one.
+>
+> **Flat board from $a$ to $b$:** the thickness is $\dfrac1{b-a}$, and the mean is $\dfrac{a+b}2$.
+>
+> **Exponential board, $\lambda>0$:** the thickness is $\lambda e^{-\lambda x}$ for $x\ge0$, and the mean is $\dfrac1\lambda$.
+>
+> **The lamp (Cauchy):** the thickness is $\dfrac1{\pi(1+x^2)}$, and there is no mean.
 
-*Edmund said this on Tuesday night while he painted over the line, and he said it twice.*
+The letter $\lambda$, read "lambda", is called the rate. It is the thickness at 0, and the larger it is, the faster the board becomes thin. The letters of the post have $\lambda=\frac1{10}$, and so their mean is 10 days. The number $e\approx2.718$ is the base of the natural logarithm, known from N1.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Mean of a thickness | A finger under a wedge | Find a fair price for a time or a length |
+| Strips | A saw that becomes finer | See that the integral is the old sum |
+| Half point and balance point | The wedge falls on the thin side | Do not mix up "half of them" and "on average" |
+| No mean | The board that stands out of both windows | Test the pull of each side before you trust a symmetry |
+
+## Think about it
+
+1. Turn the wedge round, so that it is thin at 0 and thick at 60. Where does it balance, and why do you not have to calculate?
+2. Why does Alice hang each strip from its left edge? What would happen if she hung all of them from the right edge?
+3. A board begins at 1 and has the thickness $\frac1{x^2}$ for all $x\ge1$. Its area is 1. Does it have a mean?
+
+::: {.answers}
+**Answers.** 1. At 40. The wedge is the same, only seen in a mirror, so the finger is a third of the way from the thick end, 20 before 60. 2. From the left edge every price is too low, and from the right edge every price is too high, by at most one width. The truth is between them. Both ways lead to 20. 3. No finite one. The pull of a strip is $x\cdot\frac1{x^2}=\frac1x$ times its width. From 1 to 10, from 10 to 100 and so on, each stretch adds the same amount, as with the lamp. Here all the wood lies on one side of 0, so one says that the mean is infinite. For the lamp one cannot say even that, because there both sides pull without end.
 :::
 
-Let $X$ have a density $f$. So the chance of a stretch is the area over it, and each single value has the chance nought. The **expectation** of $X$ is
+## History notes
 
-$$E[X] = \int_{-\infty}^{\infty} x \, f(x)\, dx, \quad \text{if} \quad \int_{-\infty}^{\infty} |x|\, f(x)\, dx < \infty.$$
+**A curve with a wrong name.** The outline of the lamp's board is old. Guido Grandi gave a construction for the curve in 1703 and later called it *versiera*, from a Latin word for a rope that turns a sail. Maria Gaetana Agnesi used this name in her Italian textbook of 1748. Her English translator, John Colson, took it for *l'aversiera*, "the witch" or "the she-devil", and in English the curve has been the "witch of Agnesi" since then. In 1824 Poisson used it for chances, and in 1853 Cauchy came back to it. Today the lamp's distribution, the one without a mean, carries Cauchy's name.
 
-It is the sum of tale 4.1. Only the weight $p(x)$ of a ring has become the weight $f(x)\,dx$ of a thin slice.
-
-**The brass band.** For the hours after six, the density is $f(t) = \frac{2t}{9}$ from 0 to 3. So
-
-$$E[T] = \int_0^3 t \cdot \frac{2t}{9}\, dt = \left[ \frac{2t^3}{27} \right]_0^3 = 2.$$
-
-One can see where the integral comes from. Cut the three hours into slices and move each evening to the left end of its slice. With hours as slices this gives $\frac{13}{9}$, which is too little. With the right ends it gives $\frac{22}{9}$, which is too much. With 300 slices the two results are only $\frac{1}{100}$ apart, and 2 lies between them.
-
-**Two boards to remember.** If all values from $a$ to $b$ are alike, the board is flat, and it balances in the middle, at $\frac{a+b}{2}$. If something waits with the density $\lambda e^{-\lambda x}$, for $x \ge 0$, the board becomes thinner and thinner, but it balances, at $\frac{1}{\lambda}$.
-
-**The turning lamp.** The angle is spread evenly, and the spot is at $x = \tan(\text{angle})$. By tale 3.6 this gives the **Cauchy distribution**, with the density
-
-$$f(x) = \frac{1}{\pi(1 + x^2)}.$$
-
-For large $x$ this is about $\frac{1}{\pi x^2}$. So $x f(x)$ is about $\frac{1}{\pi x}$, and that is too thick:
-
-$$\int_0^b \frac{x}{\pi(1+x^2)}\, dx = \frac{1}{2\pi} \ln(1 + b^2) \longrightarrow \infty.$$
-
-Such a random variable has no expectation. The density looks the same on both sides, and still nought is not its mean. **If the mean exists, then a symmetric density has it in the middle. But first one has to check that it exists.**
-
-## Try it at home: a triangle on a pencil
-
-Cut a long triangle with a right angle out of cardboard, 30 centimetres long and 10 centimetres high at one end. Lay a round pencil under it, across, and roll it to and fro until the triangle tips to neither side. Mark the place and measure. It is 20 centimetres from the point.
-
-Then cut any other shape, the outline of a mountain or of a cat, and guess first. What you find is the mean of the density that has this shape.
-
-::: {.play #long-wall}
-![](figs/play-still.svg)
-
-**Three boards and a wall.** Put your finger under three boards, a flat one and two wedges. Then comes the lamp. You name a price, and a hundred evenings go by, and another hundred. Can you find a price that stays right? *On paper: for the lamp, turn a pencil on a dot that lies one centimetre from a long line, with closed eyes. Draw the direction, and measure how far from the middle it meets the line.*
-:::
-
-## Puzzles
-
-1. A cab comes at any moment between two and six minutes from now, all alike. What is the mean waiting time?
-2. Another band gets tired. It stops early more often than late, and its board is the same wedge, but with the thick end at six o'clock. Where does it balance?
-3. A wall is ten ropes long on each side, and if the spot misses it, nothing is paid. Then the fair price is about one and a half coins. What is it for a hundred ropes, and what for a thousand?
-
-::: answers
-**1.** Four minutes. The board is flat. **2.** At seven o'clock. The wedge has only been turned round, and now it is two hands from the thin end at nine. **3.** About 2.9 and 4.4 coins. Each time that the wall becomes ten times longer, about 1.47 coins are added, that is $\frac{2}{\pi} \ln 10$. The five coins that Edmund took would be right for a wall of about 2,600 ropes on each side.
-:::
-
-## Where the story is not quite true
-
-A real wall ends somewhere, and then there is a fair price again. But it depends on where the wall ends, and hardly on what one sees near the lamp. That is the trouble with this distribution also in practice: whoever looks at a hundred evenings has learned very little about the price.
-
-The brass band is also too well behaved. That exactly 1, 3, 5, 7, 9 and 11 evenings come out of 36 is what one expects, not what one gets. A real heap would have a dent somewhere. And the thickness of the wedge has to grow evenly. Otherwise the two thirds are wrong.
-
-## On the landing
-
-"I've lost nothing," said Edmund. He sat in front of the money box and did not open it. "I've earned three coins today. Why do I feel as if I'd fallen off the mole?"
-
-"Because you stood on it all day," said Oliver.
-
-They went down to the hotel. The fog on the hill was grey, and in front of the door of the hotel it should have been yellow. It was not. Bodmur stood under the new lamp and knocked on it with one finger.
-
-"It's gone out," he said. "It went out when the gong sounded. Not a minute later. It got damp on the ship, says the man from the lamp office. One in four does that, and the rest go out during the night, whenever they feel like it."
-
-Alice stopped on the steps. "One in four at the same moment," she said. "And the rest anywhere."
-
-"So a ring," said Oliver, "*and* a board."
-
-"Edmund has it on his list," said Alice. "It costs three candles."
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The witch who was a rope**
-
-The curve of the turning lamp has a strange name in English: the witch of Agnesi. Guido Grandi named it in 1718 after *versoria*, a rope that turns a sail, and in Italian it became *versiera*. In 1748 Maria Gaetana Agnesi wrote about it in her great textbook of analysis. When John Colson translated the book into English, he read *la versiera* as *l'aversiera*, and that is a she-devil. So the rope became a witch, and she has kept the name. It was Poisson who noticed in 1824 what this curve does to means. But today the distribution has the name of Cauchy.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", entries "Witch of Agnesi" and "Cauchy distribution"; "Maria Gaëtana Agnesi", MacTutor, University of St Andrews.*
-:::
-
-::: links
-**Next tale:** 4.3, *One Definition for Both*, where a lamp hangs and lies on the rod at the same time.
-
-**Look back:** 3.5, *Not a Chance but a Thickness*. There a moment had no chance, and the mail boat had a thickness.
-
-**A postcard from the station P3** (Probability Theory): *"Dear Alice, we took the mean of a hundred evenings with your lamp, and then of a million. It was no quieter. Usually many evenings calm each other down. These ones do not."*
-
-**In the Math3 Handbook:** P1, section 4.2, definition `def:expectation-density`, the examples `ex:exp-density-examples`, `ex:exp-cauchy` and `ex:exp-density-worked`, and the pitfall `pit:exp-symmetric-mean`.
-:::
+*Source: MacTutor, University of St Andrews: "Maria Gaëtana Agnesi"; Earliest Known Uses of Some of the Words of Mathematics, entries "Witch of Agnesi" and "Cauchy distribution".*
