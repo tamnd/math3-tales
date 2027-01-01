@@ -5,7 +5,7 @@ quote: "It was not a good graph, but it was chewy."
 by: "Hanno, the donkey"
 ---
 
-Oliver has drawn all afternoon, and his fingers are black up to the knuckles.
+All week Oliver has made marks in a little book. This afternoon he has drawn a graph of them. His fingers are black up to the knuckles.
 
 ![What is on Oliver's paper?](figs/01-en.svg)
 
@@ -17,7 +17,7 @@ Luka comes, who has a pencil behind each ear. Jonas comes with a basket on each 
 
 ![They look at the same paper. What does each one see in it?](figs/02-en.svg)
 
-"The ends of rods," says Luka. "You looked at my bundles from the front."
+"The ends of rods," says Luka. "My bundles look like that from the front."
 
 Jonas shakes his head. He sees apples, baked too long.
 
@@ -25,23 +25,34 @@ Hanno the donkey does not say what he sees.
 
 ![What does Hanno think it is?](figs/03-en.svg)
 
-"But anyone can see what it is!" cries Oliver.
+"But that is not hay! Anyone can see what it is!" cries Oliver. Now a corner of his paper is missing.
 
-Ida, the teacher, chews on her chalk. "I can't," she says. *Say what it is.*
+Ida, the teacher, chews on her chalk. She cannot see it. *Say what it is.*
 
 Oliver looks at his paper. He sees the whole week in it, each day of it. The others see round black things. The week is only in his head, and a head cannot be hung on a wall.
 
-"Come with me," he says. He leads them into the workshop, to the red tray.
+"Come with me," he says. He takes his paper along and leads them into the workshop, to the red tray.
 
 ![What on Oliver's paper looks like this?](figs/04-en.svg)
 
-There lies Euclid the cat, and he is asleep. All week long Oliver has made a picture each time when Euclid fell asleep somewhere. He slept in four places: in the tray, in a basket, on the wall and on the cart.
+There lies Euclid the cat, and he is asleep. All week long Oliver has made a mark each time when Euclid fell asleep somewhere. Euclid slept in four places: in the tray, in a basket, on the wall and on the cart.
 
-"Ah," say Luka and Jonas. Then they look at the paper again.
+Now Luka and Jonas know what the round things are. They look at the paper again.
 
 ![Which row belongs to which place? Can you tell?](figs/05-en.svg)
 
-Nobody can tell. There is still something missing.
+Nobody can tell. So the neighbours say a verse to Oliver.
+
+::: {.verse}
+**Eight Round Spots**
+
+| Eight round spots upon a sheet:
+| are they rods, or good to eat?
+| You who drew them, you may know.
+| We see spots, all in a row.
+| Title, names, and one thing more:
+| tell us what one spot is for.
+:::
 
 *Say what it is.* Oliver draws a tray in front of the first row and writes the word beside it. He draws the basket, the wall and the cart. At the top he writes in large letters what the whole graph is about. Below he writes what one picture stands for.
 
@@ -55,18 +66,7 @@ Now Nell comes round the corner. She was not there all afternoon, and nobody tel
 
 Eight and five are thirteen. Thirteen and four are seventeen. Seventeen and three are twenty. Euclid fell asleep twenty times.
 
-::: {.verse}
-**Eight Round Spots**
-
-| Eight round spots upon a sheet:
-| are they rods, or good to eat?
-| You who drew them, you may know.
-| We see spots, all in a row.
-| Write a title, write each name,
-| then we all can read the same.
-:::
-
-*Say what it is.* Oliver goes to get nails, to hang up the graph. When he comes back, he puts them down again.
+Oliver goes to get nails, to hang up the graph. Three are enough, because the fourth corner is in the donkey. When he comes back, he puts them down again.
 
 ![In which row does Oliver have to draw this nap?](figs/07-en.svg)
 
@@ -87,7 +87,7 @@ Before step 4 the other person can only guess. After it the paper says it by its
 
 ## The mathematical secret
 
-> A graph needs a title, a name for each row, and a line that says what one picture stands for. Then somebody can read it who was not there.
+> A graph needs a title, a name for each row, and a sentence that says what one picture stands for. Then somebody can read it who was not there.
 
 The words at the top are the **title** of the graph. They say what was counted.
 
@@ -95,15 +95,15 @@ The words at the top are the **title** of the graph. They say what was counted.
 
 1. A graph has the title "Our shoes". One row has six pictures and the other has two. The rows have no names. What do you know, and what do you not know?
 2. Oliver wants a row for the sleep on the paper too. How many pictures does it get, and how many naps are there then in all?
-3. In another graph one picture stands for two naps, and the row of the sofa has four pictures. How many naps are that? What would somebody say who does not see the line below?
+3. In another graph one picture stands for two naps, and the row of the sofa has four pictures. How many naps are that? What would somebody say who does not see the sentence below?
 
 ::: {.answers}
-**Answers.** 1. It is about shoes, and there are more of one kind than of the other. You do not know which kinds they are. 2. One picture, and then there are 21 naps. 3. Eight naps: two, four, six, eight. Without the line one would say four.
+**Answers.** 1. It is about shoes, and there are more of one kind than of the other. You do not know which kinds they are. 2. One picture, and then there are 21 naps. 3. Eight naps: two, four, six, eight. Without the sentence one would say four.
 :::
 
 ## For the grown-up
 
-**The idea.** A good graph is made in five steps. Ask one question. Make one mark for each answer, and check the total. Give each answer its own row with a name. Draw pictures of one size in squares. At the end write the title and what one picture stands for. Oliver did all of it but the names and the last step, and so only he could read his graph.
+**The idea.** A good graph is made in five steps. Ask one question. Make one mark for each answer, and check the total. Give each answer its own row with a name. Draw pictures of one size in squares. At the end write the title and what one picture stands for. Oliver left out the names, the title and the sentence below, and so only he could read his graph.
 
 **If it goes wrong.** Your child may say "But I know what it is". That is true, and so a talk does not help much. Show the graph to somebody who was not there, and let the child listen to the guesses without a word.
 
