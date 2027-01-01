@@ -14,7 +14,7 @@ TEXT = {
         titles=['A box, one metre by two by three, with arrows at the east wall, the north wall and the top, and the numbers 6, 24 and 18',
                 'The south half with 15 and the north half with 33, drawn apart. At the wall between them stand +3 and −3',
                 'Six squares as the view from the east, with the numbers 3, 5, 7 in the south and 9, 11, 13 in the north',
-                'A stick from south to north with bars for the speed y³, which grows from 0 to 8',
+                'A stick from south to north with bars for the speed y³, which grows from 0 to 8 in orange steps',
                 'The same stick ends at a straight skin and at two slanting skins with the angles 60 and 75 degrees',
                 'The lid of the pipe with 36π, the bottom with 0 and the round wall with 72π, and beside them the pipe with 108π',
                 'Six boxes: six walls, the wall between, smaller cubes, one stick, slanting skin, the cat in the box']),
@@ -27,7 +27,7 @@ TEXT = {
         titles=['Cái hộp dài một mét, hai mét, cao ba mét, có mũi tên ở mặt đông, mặt bắc và nắp, với các số 6, 24 và 18',
                 'Nửa nam với số 15 và nửa bắc với số 33, vẽ tách ra. Ở vách ngăn giữa hai nửa có +3 và −3',
                 'Sáu ô vuông nhìn từ phía đông, với các số 3, 5, 7 ở phía nam và 9, 11, 13 ở phía bắc',
-                'Một chiếc que từ nam lên bắc với các cột chỉ tốc độ y³, tăng từ 0 tới 8',
+                'Một chiếc que từ nam lên bắc với các cột chỉ tốc độ y³, tăng từ 0 tới 8 theo các bậc màu cam',
                 'Cùng một chiếc que kết thúc ở một lớp vỏ thẳng và hai lớp vỏ nghiêng với góc 60 và 75 độ',
                 'Nắp ống với 36π, đáy với 0 và mặt tròn xung quanh với 72π, bên cạnh là cái ống với 108π',
                 'Sáu ô: sáu mặt hộp, vách ngăn, hình nhỏ dần, một chiếc que, vỏ nghiêng, mèo trong hộp']),
@@ -122,8 +122,9 @@ def stick(t, num):
     for k in range(0, 9, 2):
         s.line(x0 - 5, y0 - k * v, x0 + 2 * u, y0 - k * v, PALE, 1.2), s.text(x0 - 12, y0 - k * v + 5, num(k), at='end', size=15)
     for k in range(20):
-        y = (k + .5) / 10
-        s.rect(x0 + k * u / 10 + 2, y0 - v * y**3, u / 10 - 4, v * y**3, BLUE, None, opacity=.5)
+        low, top = (k / 10)**3, ((k + 1) / 10)**3
+        s.rect(x0 + k * u / 10 + 2, y0 - v * low, u / 10 - 4, v * low, BLUE, None, opacity=.4)
+        s.rect(x0 + k * u / 10 + 2, y0 - v * top, u / 10 - 4, v * (top - low), ORANGE, None, opacity=.75)
     s.curve([(x0 + u * k / 30, y0 - v * (k / 30)**3) for k in range(61)], BLUE, 3)
     s.rect(x0, y0 + 2, 2 * u, 14, SAND, INK, 1.5)
     for k in range(1, 20):
@@ -169,7 +170,7 @@ def pipe(t, num):
     s = Sheet(700, 350)
     x, a, b, top, low = 130, 70, 17, 90, 270
     s.path(f'M{x - a} {top}L{x - a} {low}A{a} {b} 0 0 0 {x + a} {low}L{x + a} {top}', BLUE, INK, 2, .1)
-    s.ring(x, top, a, b, INK, 2, '')
+    s.poly([(x + a * cos(c), top + b * sin(c)) for c in CIRCLE], '#dbe6f4', INK, 2)
     s.text(x, 190, '108π', bold=True, size=24), s.text(x, 330, t['inside'] + '72π + 36π', size=15)
     s.text(250, 190, '=', size=28)
     y = 100
