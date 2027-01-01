@@ -117,7 +117,7 @@ When the last coat was gone, Oliver put the saucers back on the shelf. Alice was
 >
 > **Why.** If a remainder is missing, three of the five have the same remainder $r$, and $r+r+r=3r$. If none is missing, one takes one of each, and $0+1+2=3$.
 >
-> **The general theorem (Erdős, Ginzburg, Ziv).** Among any $2n-1$ whole numbers there are $n$ whose sum is divisible by $n$. With $2n-2$ numbers it can fail.
+> **The general theorem.** Among any $2n-1$ whole numbers there are $n$ whose sum is divisible by $n$. With $2n-2$ numbers it can fail.
 
 How to read the signs: $n$ is the divisor and at the same time the number of tickets that one takes. The letter $r$ is one of the remainders. For $n=3$ one gets $2n-1=5$ and $2n-2=4$.
 

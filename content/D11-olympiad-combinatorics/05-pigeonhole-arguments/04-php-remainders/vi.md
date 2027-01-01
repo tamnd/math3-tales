@@ -122,7 +122,7 @@ Khi chiếc áo cuối cùng đã ra khỏi phòng, Oliver cất mấy cái đĩ
 >
 > **Vì sao.** Nếu thiếu một số dư thì ba trong năm số có cùng số dư $r$, và $r+r+r=3r$. Nếu không thiếu số dư nào thì lấy mỗi loại một số, và $0+1+2=3$.
 >
-> **Định lý tổng quát (Erdős, Ginzburg, Ziv).** Trong $2n-1$ số nguyên bất kỳ luôn có $n$ số có tổng chia hết cho $n$. Với $2n-2$ số thì có khi không được.
+> **Định lý tổng quát.** Trong $2n-1$ số nguyên bất kỳ luôn có $n$ số có tổng chia hết cho $n$. Với $2n-2$ số thì có khi không được.
 
 Cách đọc các ký hiệu: $n$ là số chia, đồng thời cũng là số tấm phiếu lấy ra. Chữ $r$ là một trong các số dư. Với $n=3$ ta được $2n-1=5$ và $2n-2=4$.
 

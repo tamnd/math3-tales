@@ -30,7 +30,7 @@ Cậu xếp lại theo đường rắn bò, sang phải, xuống một viên, r�
 | Như rắn bò | 7 | 9 |
 | Theo đường chéo | 4 | 16 |
 
-Cậu có thể làm thế này lâu lắm. Viên gạch đầu tiên có $16$ phiếu để chọn, viên thứ hai có $15$, cứ vậy mà nhân, và $16\cdot15\cdots2\cdot1$ cho ra $20{,}922{,}789{,}888{,}000$ cách xếp, tức là gần hai mươi mốt triệu triệu. Mỗi giây thử một cách thì phải hơn sáu trăm nghìn năm mới xong, mà Phố Thách Đố mười một giờ đêm đã đóng cửa.
+Cậu có thể làm thế này lâu lắm. Viên gạch đầu tiên có $16$ phiếu để chọn, viên thứ hai có $15$, cứ vậy mà nhân, và $16\cdot15\cdots2\cdot1$ cho ra $20\,922\,789\,888\,000$ cách xếp, tức là gần hai mươi mốt triệu triệu. Mỗi giây thử một cách thì phải hơn sáu trăm nghìn năm mới xong, mà Phố Thách Đố mười một giờ đêm đã đóng cửa.
 
 Vậy nên cậu đi tìm một lý do khiến cãi nhau là chuyện không tránh được. Sàn bốn nhân bốn viên có $24$ cạnh chung, ta gọi là hàng rào: mỗi hàng ngang trong bốn hàng có ba, mỗi cột trong bốn cột cũng có ba. Cậu nghĩ các hàng rào có thể là những cái hộp, còn độ chênh là thứ đem chia vào hộp. Nhưng có bao nhiêu để mà chia? Cậu cộng hết mọi độ chênh lại. Với sàn vừa vớt khỏi xô, tổng là $158$. Với sàn xếp như đọc sách, tổng chỉ là $60$. Chẳng có con số cố định nào. Đã không biết phát ra bao nhiêu thì cũng không nói được ai nhận bao nhiêu, và ý nghĩ của cậu đứt ở chỗ ấy.
 

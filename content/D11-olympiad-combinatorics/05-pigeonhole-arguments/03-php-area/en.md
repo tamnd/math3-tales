@@ -110,7 +110,7 @@ The painter wrote WELCOME on the mat in blue letters and a good deal of blue bes
 
 > **Areas in place of numbers.** If pieces with a total area greater than $A$ lie in a region with the area $A$, then two of the pieces overlap.
 >
-> **Blichfeldt's lemma.** A stain on a floor of tiles with the side $1$ has an area greater than $1$. Then it has two different points $(x,y)$ and $(x',y')$ for which $x-x'$ and $y-y'$ are whole numbers.
+> **The lemma of the stain.** A stain on a floor of tiles with the side $1$ has an area greater than $1$. Then it has two different points $(x,y)$ and $(x',y')$ for which $x-x'$ and $y-y'$ are whole numbers.
 >
 > **The same again.** One can push the stain, without turning it, so that it covers two corners of tiles.
 >

@@ -109,7 +109,7 @@ Người thợ vẽ viết chữ XIN CHÀO màu xanh lên thảm, cùng khá nhi
 
 > **Diện tích thay cho số đếm.** Nếu các mảnh có tổng diện tích lớn hơn $A$ cùng nằm trong một miền có diện tích $A$ thì có hai mảnh đè lên nhau.
 >
-> **Bổ đề Blichfeldt.** Một vết sơn trên sàn lát gạch cạnh $1$ có diện tích lớn hơn $1$. Khi ấy vết sơn có hai điểm khác nhau $(x,y)$ và $(x',y')$ sao cho $x-x'$ và $y-y'$ đều là số nguyên.
+> **Bổ đề vết sơn.** Một vết sơn trên sàn lát gạch cạnh $1$ có diện tích lớn hơn $1$. Khi ấy vết sơn có hai điểm khác nhau $(x,y)$ và $(x',y')$ sao cho $x-x'$ và $y-y'$ đều là số nguyên.
 >
 > **Nói cách khác.** Có thể đẩy vết sơn, không xoay, để che được hai góc gạch.
 >
