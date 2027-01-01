@@ -13,7 +13,7 @@ Nhãn ghi gì thì chú Rufus làm nấy. Thư nằm trong giỏ dấu cộng th
 
 Alice lo việc chia thư, và cô bé vừa nghĩ ra một cách thật nhanh. Chẳng cần đọc hết lá thư. Chỉ cần tìm một chữ thôi. Thư nào có chữ "nhiều hơn" thì bỏ vào giỏ dấu cộng.
 
-Với lá thư đầu tiên, cách ấy đúng: *Anh tôi có 9 quả trứng. Tôi có nhiều hơn anh 4 quả. Hỏi tôi có mấy quả?* Chín cộng bốn bằng mười ba, chú Rufus viết. Rồi đến lá tiếp theo:
+Với lá thư đầu tiên, cách ấy đúng: *Anh tôi có 9 quả trứng. Tôi có nhiều hơn anh 4 quả. Hỏi tôi có bao nhiêu quả?* Chín cộng bốn bằng mười ba, chú Rufus viết. Rồi đến lá tiếp theo:
 
 *Tôi có 12 quả trứng, nhiều hơn em gái tôi 5 quả. Hỏi em gái tôi có mấy quả trứng?*
 
