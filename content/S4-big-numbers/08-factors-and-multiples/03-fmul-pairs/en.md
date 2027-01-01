@@ -5,9 +5,9 @@ quote: "I can play longer than you can dance. But somebody must turn my handle."
 by: "Clara's music box"
 ---
 
-Among the lenses and the lamps in Clara's room stands a music box. In it live 36 dancers of tin. Each one has a number on the front, from 1 to 36, and there is no number twice.
+Among the lenses and the lamps in Clara's room stands a music box. In it live dancers of tin, and each one has a number on the front.
 
-The box has a number too, and Clara can change it. Tonight she puts it on 36. Then she turns the handle, the lid goes up, and the dancers climb out and line up along the edge of the table.
+The box has a number too, and Clara can change it. As many dancers climb out as the box says. They are numbered from 1 up, and no number comes twice. Tonight Clara puts the box on 36. Then she turns the handle, the lid goes up, and 36 dancers climb out and line up along the edge of the table.
 
 Each number on the box has its own dance, and the dance of 36 goes like this: two may dance together if their numbers, multiplied, make 36.
 
@@ -19,21 +19,23 @@ The 1 points to the other end of the line, and 36 comes. The 2 wants 18.
 
 ![Multiply the two numbers of each pair. What do you get?](figs/02-en.svg)
 
-Whom does the 3 ask? And the 4? Say it before you look.
+Whom does the 3 ask? And the 4? Say it before you read on.
+
+![Look for the partner of the 3 and for the partner of the 4.](figs/03-en.svg)
 
 The 3 dances with 12, and the 4 dances with 9. The 5 looks along the whole line. With 7 he would make 35, with 8 he would make 40, and nobody stands between 7 and 8. So the 5 sits down, and Alice brings him a cup of tea.
 
-![Who dances, and who has time for tea?](figs/03-en.svg)
+![Who dances, and who has time for tea?](figs/04-en.svg)
 
 Then comes the 6.
 
-![Whom is he looking for?](figs/04-en.svg)
+![Whom is he looking for?](figs/05-en.svg)
 
-With 5 he would make 30, and with 7 he would make 42. He needs a 6. But there is no number twice in the box, and the only 6 is he himself.
+With 5 he would make 30, and with 7 he would make 42. He needs a 6. But no number comes twice, and the only 6 is he himself.
 
 Clara scratches her head. Then she fetches what she has more of than anything else.
 
-![Now there are two. What is 6 times 6?](figs/05-en.svg)
+![Now there are two. What is 6 times 6?](figs/06-en.svg)
 
 They bow to each other, both at the same time, and off they go.
 
@@ -41,17 +43,17 @@ They bow to each other, both at the same time, and off they go.
 
 Oliver looks at the dancers, and he does not ask the 7. He goes back along the line with his finger. First came 1, then 2, 3, 4 and 6. Their partners came too: 36, 18, 12, 9, and then again 6.
 
-![From each dancer a bridge goes to the partner. Where would the bridge from 7 have to end?](figs/06-en.svg)
+![From each dancer a bridge goes to the partner. Where could a bridge from 7 land?](figs/07-en.svg)
 
 The one who asks gets larger and larger, and the partner gets smaller and smaller. At the 6 they meet.
 
-If the 7 had a partner, it would have to be smaller than 6. But the small ones have all been asked. Four of them are dancing, and the 5 is drinking tea. The same is true for 8, and for everybody behind him who still stands alone.
+And the 7? With a 6 he already makes 42, and that is too much. So his partner would have to be smaller than 6. But the small ones have all been asked. Four of them are dancing with others, and the 5 is drinking tea. The same is true for 8, and for everybody behind him who still stands alone.
 
 "We can stop," says Oliver. "Nobody new will come."
 
 Clara takes her feet off the stool and counts the dancers again. She has turned that handle for thirty years, and up to midnight each time.
 
-![Nine are dancing, and everybody has a partner. How can that be?](figs/07-en.svg)
+![Nine are dancing, and everybody has a partner. How can that be?](figs/08-en.svg)
 
 ::: {.verse}
 **The Dance of Thirty-Six**
@@ -59,7 +61,7 @@ Clara takes her feet off the stool and counts the dancers again. She has turned 
 | One takes the thirty-six to dance,
 | And two takes eighteen by the hand.
 | Three tells the twelve: this is our chance,
-| And four finds nine beside the band.
+| And four finds nine, as they had planned.
 | Then six steps up. Who can it be?
 | Look in the glass: it's six you'll see.
 :::
@@ -70,9 +72,9 @@ The 5 has finished his tea. Tomorrow Clara will put the box on 40. Then the 8 wi
 
 Make the dance list for 28. You need paper and a pencil.
 
-![Who comes next on the list?](figs/08-en.svg)
+![Who comes next on the list?](figs/09-en.svg)
 
-1. Write 1 and 28 beside each other. Then ask 2, then 3, then 4. Who has a partner comes on the list, and who has none goes to tea.
+1. Write 1 and 28 beside each other. Then ask 2, then 3, then 4. Whoever has a partner goes on the list, and whoever has none goes to tea.
 2. Stop when you come to a number that is already dancing. Why may you stop there?
 3. Now make the list for 48. Does anybody need the mirror?
 
@@ -96,6 +98,8 @@ The **factors** of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36. There are nine of the
 2. No. The 6 dances with 5, so everybody larger than 6 would need a partner smaller than 5. But 1, 2 and 3 are dancing with 30, 15 and 10, and the 4 has found nobody.
 
 3. On 1, 4, 9, 16 and 25, because these are 1 × 1, 2 × 2, 3 × 3, 4 × 4 and 5 × 5. When the box is on 1, only one dancer comes out, and he dances with the mirror all evening.
+
+For the history note: with 12 you get 1 + 2 + 3 + 4 + 6 = 16, and that is more than 12.
 :::
 
 ## For the grown-up
@@ -104,7 +108,7 @@ The **factors** of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36. There are nine of the
 
 **If it goes wrong.** Children often stop at the first number that does not fit, here at 5. But the 6 still came after it. Let your child send the 5 to tea and ask on. The sign to stop is not a dancer without a partner. It is a dancer who already has one, or who dances with the mirror.
 
-**Tomorrow.** Say a number at breakfast, 24 or 40, and let the family sit as its dancers. Each one says a partner. Who finds the last pair, and who can say why there is no other?
+**Tomorrow.** Choose a number at breakfast, 24 or 40. One of you says 1, and the next one names the partner. Then it is the turn of 2, then of 3, and a number without a partner is sent to tea. Who finds the last pair, and who can say why there is no other?
 
 ## History notes
 
