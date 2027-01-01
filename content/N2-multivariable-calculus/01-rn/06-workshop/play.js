@@ -1,12 +1,12 @@
 // The play of the workshop: turn an arrow, guess where the cloth stretches most, then pull the bar.
-Tales.start('tea-towel', (box, lang) => {
+Tales.start('old-shirt', (box, lang) => {
   const { el, num, arrow } = Tales, vi = lang === 'vi', INK = '#3b3a36', BLUE = '#2a6fbb', ORANGE = '#d9730d', GREY = '#8a8a8a', PALE = '#e4dfd2';
   const SLIDES = [0.5, 1, 2], U = 62, CY = 150, LEFT = 120, RIGHT = 425;
   let slide = 2, angle = 30, guess = null, top = false, low = false;
   const rad = a => a * Math.PI / 180, at = a => [Math.cos(rad(a)), Math.sin(rad(a))], pull = ([x, y]) => [x + slide * y, y];
   const length = a => Math.hypot(...pull(at(a)));
   const best = () => Math.atan((slide + Math.sqrt(slide * slide + 4)) / 2) * 180 / Math.PI;
-  const svg = el('svg', { viewBox: '0 0 640 300', role: 'img', 'aria-label': vi ? 'Bên trái: hình tròn trên khăn với một mũi tên dài 1. Bên phải: chiếc khăn sau khi kéo.' : 'On the left a circle on the towel with an arrow of length 1, on the right the towel after the pull.' });
+  const svg = el('svg', { viewBox: '0 0 640 300', role: 'img', 'aria-label': vi ? 'Bên trái: hình tròn trên vải với một mũi tên dài 1. Bên phải: tấm vải sau khi kéo.' : 'On the left a circle on the cloth with an arrow of length 1, on the right the cloth after the pull.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, s, size = 18, fill = INK, bold = 400) => el('text', { x, y, 'font-size': size, 'text-anchor': 'middle', fill, 'font-weight': bold }, s);
   const round = (cx, rule) => 'M' + Array.from({ length: 90 }, (_, i) => rule(at(4 * i))).map(([x, y]) => `${(cx + U * x).toFixed(1)} ${(CY - U * y).toFixed(1)}`).join(' L') + ' Z';

@@ -6,23 +6,23 @@ from sums import GLASSES, HUTS, longest, oval, pull
 
 TEXT = {
     'en': dict(
-        pin='pin', string='string, 10 cm', glass='glass {}', allowed='allowed: 6 in all', now='now: 13', hidden='?', before='before', after='after',
+        pin='pin', string='string, 10 cm', glass='glass {}', allowed='6 may stay', now='now: 13', hidden='?', before='before', after='after',
         crow='the crow: 10 cm', mule='the mule: 7', direct='6 cm', out='pour out 7',
-        titles=['A kitchen table with four glasses, a string between two pins, and a towel with a circle on it. A mule looks in at the window',
+        titles=['A kitchen table with four glasses, a string between two pins, and an old shirt with a circle on it. A mule looks in at the window',
                 'Two pins 6 centimetres apart on squared paper, with a slack string of 10 centimetres between them and a pencil that pulls it tight',
-                'A circle on a towel with an arrow of length 1 in it, and beside it an empty frame with a question mark',
-                'Four glasses with 1, 3, 4 and 5 spoonfuls, 13 in all, and a note that 6 are allowed',
+                'A circle on a cloth with an arrow of length 1 in it, and beside it an empty frame with a question mark',
+                'Four glasses with 1, 3, 4 and 5 spoonfuls, 13 in all, and a note that 7 go out and 6 may stay',
                 'Left an oval round two pins, 10 centimetres wide and 8 high. Right a rectangle of 5 times 4 dots between two huts',
                 'A circle with two arrows at a right angle, and a long leaning oval with the same arrows of the lengths 2.414 and 0.414',
                 'A window with a white field behind it. Three posts of a fence are seen, each paler than the one before']),
     'vi': dict(
-        pin='đinh ghim', string='sợi dây, 10 cm', glass='cốc {}', allowed='được phép: tất cả 6', now='đang có: 13', hidden='?', before='trước', after='sau',
+        pin='đinh ghim', string='sợi dây, 10 cm', glass='cốc {}', allowed='được giữ lại: 6', now='đang có: 13', hidden='?', before='trước', after='sau',
         crow='con quạ: 10 cm', mule='con la: 7', direct='6 cm', out='đổ đi 7',
-        titles=['Bàn bếp có bốn cái cốc, một sợi dây giữa hai đinh ghim và chiếc khăn có vẽ hình tròn. Một con la ngó vào qua cửa sổ',
-                'Hai đinh ghim cách nhau 6 xen-ti-mét trên giấy kẻ ô, giữa hai đinh là sợi dây 10 xen-ti-mét và cây bút chì kéo dây căng ra',
-                'Hình tròn trên khăn với một mũi tên dài 1, bên cạnh là khung trống có dấu hỏi',
-                'Bốn cái cốc đựng 1, 3, 4 và 5 thìa nước, tất cả 13 thìa, và lời ghi chỉ được phép 6 thìa',
-                'Bên trái: hình bầu dục quanh hai đinh ghim, rộng 10 và cao 8 xen-ti-mét. Bên phải: hình chữ nhật 5 nhân 4 chấm giữa hai căn nhà gỗ',
+        titles=['Bàn bếp có bốn cái cốc, một sợi dây giữa hai đinh ghim và chiếc áo thun cũ có vẽ hình tròn. Một con la ngó vào qua cửa sổ',
+                'Hai đinh ghim cách nhau 6 xăng-ti-mét trên giấy kẻ ô, giữa hai đinh là sợi dây 10 xăng-ti-mét và cây bút chì kéo dây căng ra',
+                'Hình tròn trên vải với một mũi tên dài 1, bên cạnh là khung trống có dấu hỏi',
+                'Bốn cái cốc đựng 1, 3, 4 và 5 thìa nước, tất cả 13 thìa, và lời ghi: đổ đi 7, được giữ lại 6',
+                'Bên trái: hình bầu dục quanh hai đinh ghim, rộng 10 và cao 8 xăng-ti-mét. Bên phải: hình chữ nhật 5 nhân 4 chấm giữa hai căn nhà gỗ',
                 'Đường tròn với hai mũi tên vuông góc, và hình bầu dục dài, nghiêng, với hai mũi tên ấy dài 2,414 và 0,414',
                 'Cửa sổ nhìn ra cánh đồng trắng xóa. Thấy ba cây cọc rào, cây sau mờ hơn cây trước']),
 }
@@ -58,11 +58,9 @@ def table(t, num):
     for x in (350, 440):
         s.line(x, 200, x, 180, INK, 2), s.dot(x, 177, ORANGE, 6)
     s.path('M350 184 C372 206 418 206 440 184', 'none', ORANGE, 2.5)
-    # the towel hangs over the edge
-    s.poly([(510, 212), (632, 212), (632, 290), (510, 290)], '#ffffff', INK, 2)
-    for y in (222, 280):
-        s.line(511, y, 631, y, BLUE, 3)
-    s.ring(571, 251, 22, 22, ORANGE, 2.5, '')
+    # the shirt hangs over the edge
+    s.path('M540 205 C552 216 578 216 590 205 L612 210 L640 240 L622 256 L609 243 L609 296 L521 296 L521 243 L508 256 L490 240 L518 210 Z', '#ffffff', INK, 2)
+    s.ring(565, 256, 21, 21, ORANGE, 2.5, '')
     return s
 
 
@@ -94,7 +92,7 @@ def string(t, num):
     return s
 
 
-def towel(t, num):
+def cloth(t, num):
     s = Sheet(700, 300)
     cx, cy, u = 165, 160, 92
     s.rect(cx - 125, cy - 115, 250, 230, '#ffffff', GREY, 1.5), s.line(cx - 125, cy - 115, cx + 125, cy - 115, GREY, 6), s.line(cx - 125, cy + 115, cx + 125, cy + 115, GREY, 6)
@@ -126,7 +124,7 @@ def inns(t, num):
     def at(x, y):
         return 92 + u * (x + 2), 176 - u * y
     paper(s, 62, 326 - 30, u, 12, 8)
-    s.poly([at(*oval(a)) for a in range(0, 360, 4)], ORANGE, ORANGE, 3, opacity=.16)
+    s.poly([at(*oval(a)) for a in range(0, 360, 4)], 'none', ORANGE, 3)
     s.line(*at(0, 0), *at(3, 4), INK, 2), s.line(*at(3, 4), *at(6, 0), INK, 2), s.line(*at(3, 0), *at(3, 4), GREY, 2, dash='5 5'), s.line(*at(0, 0), *at(6, 0), GREY, 2)
     for x in (0, 6):
         s.dot(*at(x, 0), INK, 6)
@@ -136,17 +134,17 @@ def inns(t, num):
     v = 46
 
     def to(x, y):
-        return 452 + v * x, 248 - v * y
+        return 464 + v * x, 248 - v * y
     for i in range(5):
         s.line(*to(i, -.6), *to(i, 3.6), PALE, 1.4)
     for j in range(4):
         s.line(*to(-.6, j), *to(4.6, j), PALE, 1.4)
+    for q, dx, dy in zip(HUTS, (-25, 25), (14, -12), strict=True):
+        x, y = to(*q)[0] + dx, to(*q)[1] + dy
+        s.poly([(x - 11, y + 10), (x - 11, y - 5), (x, y - 16), (x + 11, y - 5), (x + 11, y + 10)], SAND, INK, 2)
     for i in range(5):
         for j in range(4):
             s.dot(*to(i, j), BLUE, 6)
-    for q in HUTS:
-        x, y = to(*q)
-        s.poly([(x - 11, y + 10), (x - 11, y - 5), (x, y - 16), (x + 11, y - 5), (x + 11, y + 10)], SAND, INK, 2)
     s.text(to(2, 0)[0], 34, t['mule'], BLUE, bold=True)
     return s
 
@@ -183,7 +181,7 @@ def window(t, num):
 
 
 def draw(lang, t, num):
-    for i, make in enumerate((table, string, towel, glasses, inns, square, window)):
+    for i, make in enumerate((table, string, cloth, glasses, inns, square, window)):
         make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
 
 

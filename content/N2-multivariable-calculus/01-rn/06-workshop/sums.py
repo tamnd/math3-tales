@@ -1,4 +1,4 @@
-"""The numbers of the workshop of N2 Chapter 1: the string, the towel, the glasses and the puzzles."""
+"""The numbers of the workshop of N2 Chapter 1: the string, the shirt, the glasses and the puzzles."""
 from itertools import product
 from math import atan2, cos, degrees, dist, hypot, isclose, radians, sin, sqrt
 
@@ -63,6 +63,12 @@ if __name__ == '__main__':
     assert [round(1 / longest(s)[1], 3) for s in SLIDES] == [.781, .618, .414] and isclose(longest(2)[1], 1 + sqrt(2))
     assert isclose(stretch(2, 45), sqrt(5)) and isclose(stretch(2, 90), sqrt(5)) and round(sqrt(5), 3) == 2.236
     assert round(longest(.01)[0], 1) == 45.1
+    assert [round(stretch(.5, a), 3) for a in (0, 45, 90, 135)] == [1, 1.275, 1.118, .791] and round(stretch(2, 30), 3) == 1.932
+    assert [round(c, 3) for c in (cos(radians(30)), *pull(2, cos(radians(30)), .5))] == [.866, 1.866, .5]
+    for slide in SLIDES:  # the arrow in the dot product points to twice the best angle, and the two lengths have the product 1
+        assert isclose(degrees(atan2(slide, -slide**2 / 2)) / 2, longest(slide)[0])
+        assert isclose((1 + slide**2 / 2)**2 - hypot(slide, slide**2 / 2)**2, 1)
+    assert isclose((sqrt(2) + 1)**2, 3 + sqrt(8)) and isclose((sqrt(2) - 1)**2, 3 - sqrt(8)) and isclose((sqrt(2) + 1) * (sqrt(2) - 1), 1)
     # third experiment
     assert sum(GLASSES) == 13 and sum(GLASSES) - ALLOWED == 7
     assert round(sqrt(29), 2) == 5.39 and size((0, 0, 2, 5))**2 - 29 < 1e-9 and round(size((0, 1, 2, 4)), 2) == 4.58
@@ -72,7 +78,13 @@ if __name__ == '__main__':
     fine = min((sum((x / 4)**2 for x in d), d) for d in product(range(5), range(13), range(17), range(21)) if sum(d) == 28)
     assert fine == (13, (4, 8, 8, 8))
     assert min(max(d) for d in whole) == 2 and [g - 7 / 4 for g in GLASSES] == [-.75, 1.25, 2.25, 3.25]
-    # puzzles
+    # puzzles; the last one: the pins and the string for the oval on the cloth
+    angle, g = longest(2)
+    x, y = pull(2, cos(radians(angle)), sin(radians(angle)))
+    far = sqrt(g * g - 1 / g**2)
+    pins = [(k * far * x / g, k * far * y / g) for k in (-1, 1)]
+    assert all(isclose(over(pull(2, cos(radians(a)), sin(radians(a))), pins), 2 * g) for a in range(360))
+    assert (round(g * g, 3), round(1 / g**2, 3), round(far, 2), round(2 * g, 2)) == (5.828, .172, 2.38, 4.83)
     assert dist((3, 1), (4, 3)) == sqrt(5) and ((3 + 4) / 2, (1 + 3) / 2) == (3.5, 2) and (4 + 2, 3 + 4) == (6, 7)
     assert round(5 * sqrt(2), 2) == 7.07 and round(5 / sqrt(2), 2) == 3.54
     most = max(hypot(cos(k / 1000) + sin(k / 1000), cos(k / 1000) + sin(k / 1000)) for k in range(6284))
