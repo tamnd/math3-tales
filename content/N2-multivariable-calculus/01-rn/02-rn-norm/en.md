@@ -80,7 +80,7 @@ When is the way not longer either? Each pole must lie in its own shadow, and no 
 
 ## The shadow without the light
 
-Nobody can shine a light on the loads of four mules. But the length of a shadow can be calculated. Multiply east by east and north by north, and add. This number is the **dot product**, and it is written with a dot. (In this library it was met before in volume A1, *Linear Algebra*, Chapter 1.) Then divide by the length of the road:
+Nobody can shine a light on the loads of four mules. But the length of a shadow can be calculated. Multiply east by east and north by north, and add. This number is the **dot product**, and it is written with a dot. (In this library it was met before in volume A1, *The Land of Arrows*, Chapter 1.) Then divide by the length of the road:
 
 $$\frac{(1,3)\cdot(3,4)}{5}=\frac{3+12}{5}=3,\qquad\frac{(2,1)\cdot(3,4)}{5}=\frac{6+4}{5}=2$$
 

@@ -2,7 +2,7 @@
 import math
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import BRIDGE, HUT, MESSAGE, MONDAY, PINE, QUARRY, SHED, STOVE, TUESDAY, WELL, add, on_the_way, snow, walk
+from sums import BRIDGE, HUT, MESSAGE, MONDAY, PINE, QUARRY, SHED, STOVE, TUESDAY, WELL, add, on_the_way, walk
 
 TEXT = {
     'en': dict(

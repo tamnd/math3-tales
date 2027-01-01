@@ -7,8 +7,8 @@ from sums import DRIFTS, POINTS, ROAD, crow, mule, no_root, shovels, snow, times
 TEXT = {
     'en': dict(
         east='east', north='north', crow='the crow', mule='the mule', men='two men', hours='{} hours', root='whole road', half='with a stop', sum='Sum', euclid='Euclidean', most='Largest number',
-        one='for 1', two='for 2', snow='snow', high='height 1', up='up',
-        road=[('Three bills', '7, 5 and 4 for one road'), ('Three rules', 'what an honest ruler does'), ('Two that lie', 'the landlord buys one'),
+        one='at most 1', two='at most 2', snow='snow', high='height 1', up='up',
+        road=[('Three bills', '5, 7 and 4 for one road'), ('Three rules', 'what an honest ruler does'), ('Two that lie', 'the landlord buys one'),
               ('One from here', 'disc and two squares'), ('Near is near', 'each lies in the next'), ('Endless directions', 'a thin drift stays high')],
         titles=['The walk (3, 4) as a straight string of length 5, as a way between walls of length 7, and as two bars of 3 and 4 hours',
                 'A square of side 5 with area 25, and two squares of side 2.5 with area 6.25 each',
@@ -19,16 +19,16 @@ TEXT = {
                 'Six boxes: three bills, three rules, two rulers that lie, one from here, near is near, endless directions']),
     'vi': dict(
         east='đông', north='bắc', crow='con quạ', mule='con la', men='hai anh xúc tuyết', hours='{} giờ', root='cả con đường', half='nghỉ chân ở giữa', sum='Tổng', euclid='Euclid', most='Số lớn nhất',
-        one='cho 1', two='cho 2', snow='tuyết', high='cao 1', up='lên cao',
-        road=[('Ba tờ tính tiền', '7, 5 và 4 cho một đường'), ('Ba quy tắc', 'của cái thước thật thà'), ('Hai cái nói dối', 'chủ quán mua một cái'),
-              ('Cách đây một', 'hình tròn, hai hình vuông'), ('Gần vẫn là gần', 'hình này trong hình kia'), ('Vô tận hướng', 'tuyết mỏng mà vẫn cao')],
+        one='không quá 1', two='không quá 2', snow='tuyết', high='cao 1', up='lên cao',
+        road=[('Ba tờ tính tiền', '5, 7 và 4 cho một đường'), ('Ba quy tắc', 'của cái thước thật thà'), ('Hai cái nói dối', 'chủ quán mua một cái'),
+              ('Cách không quá một', 'hình tròn, hai hình vuông'), ('Gần vẫn là gần', 'hình này trong hình kia'), ('Vô số hướng', 'tuyết mỏng mà vẫn cao')],
         titles=['Chuyến đi (3; 4) là sợi dây thẳng dài 5, là lối đi giữa các bức tường dài 7, và là hai thanh 3 giờ và 4 giờ',
                 'Hình vuông cạnh 5 có diện tích 25, và hai hình vuông cạnh 2,5 có diện tích 6,25 mỗi hình',
                 'Ba hình cầu đơn vị trên giấy kẻ ô: hình vuông đứng trên đỉnh, hình tròn và hình vuông ngay ngắn, mỗi hình có các điểm (1; 0), (0,6; 0,8), (0,5; 0,5) và (1; 1)',
                 'Khối tám mặt, khối cầu và khối lập phương',
                 'Hình vuông đứng trên đỉnh nằm trong hình tròn, hình tròn nằm trong hình vuông ngay ngắn, tất cả nằm trong hình vuông đứng trên đỉnh to gấp đôi',
                 'Các đường cong x, x mũ 4 và x mũ 20 từ 0 đến 1, với các diện tích 0,5; 0,2 và 0,048 ở dưới',
-                'Sáu ô: ba tờ tính tiền, ba quy tắc, hai cái thước nói dối, cách đây một, gần vẫn là gần, vô tận hướng']),
+                'Sáu ô: ba tờ tính tiền, ba quy tắc, hai cái thước nói dối, cách không quá một, gần vẫn là gần, vô số hướng']),
 }
 
 
@@ -161,20 +161,18 @@ def nested(t, num):
 
     def at(q):
         return cx + u * q[0], cy - u * q[1]
-    for name, r, colour, op in (('mule', 2, ORANGE, .12), ('men', 1, GREY, .3), ('crow', 1, BLUE, .3), ('mule', 1, ORANGE, .5)):
-        s.poly([at(q) for q in outline(name, r)], colour, colour, 3, opacity=op)
-        s.poly([at(q) for q in outline(name, r)], 'none', colour, 3, )
+    for name, r, colour, fill in (('mule', 2, ORANGE, 'white'), ('men', 1, GREY, '#e9e9e9'), ('crow', 1, BLUE, '#dbe8f7'), ('mule', 1, ORANGE, 'white')):
+        s.poly([at(q) for q in outline(name, r)], fill, colour, 3)
     s.line(cx - 190, cy, cx + 190, cy, INK, 1.2), s.line(cx, 8, cx, 352, INK, 1.2)
     for v in (1, 2):
         s.text(cx + u * v + 10, cy + 20, str(v), size=14)
-    for y, words, q in ((84, f"{t['mule']}, {t['one']}", (.55, .45)), (124, f"{t['crow']}, {t['one']}", (.87, .5)), (34, f"{t['men']}, {t['one']}", (-1, .8)),
+    for y, words, q in ((84, f"{t['mule']}, {t['one']}", (.55, .45)), (124, f"{t['crow']}, {t['one']}", (.87, .5)), (34, f"{t['men']}, {t['one']}", (-1, .75)),
                                 (290, f"{t['mule']}, {t['two']}", (1, -1))):
-        left = q[0] < 0
-        x = 150 if left else 560
-        if left:
+        if q[0] < 0:
             s.text(20, y, words, at='start'), s.line(110, y + 8, *at(q), INK, 1.2)
         else:
-            s.text(x, y, words, at='start'), s.line(x - 6, y - 5, *at(q), INK, 1.2)
+            s.text(536, y, words, at='start'), s.line(530, y - 5, *at(q), INK, 1.2)
+        s.dot(*at(q), INK, 3.5)
     return s
 
 

@@ -74,7 +74,7 @@ Khi nào đi qua quán cũng không dài hơn? Khi mỗi cây sào nằm gọn t
 
 ## Tính cái bóng mà không cần ánh sáng
 
-Không ai chiếu đèn vào số bao của bốn con la được. Nhưng độ dài của bóng thì tính được. Nhân đông với đông, nhân bắc với bắc, rồi cộng lại. Con số ấy là **tích vô hướng**, viết bằng một dấu chấm. (Trong tủ sách này, ta đã gặp nó ở tập A1, *Đại số tuyến tính*, Chương 1.) Sau đó chia cho độ dài con đường:
+Không ai chiếu đèn vào số bao của bốn con la được. Nhưng độ dài của bóng thì tính được. Nhân đông với đông, nhân bắc với bắc, rồi cộng lại. Con số ấy là **tích vô hướng**, viết bằng một dấu chấm. (Trong tủ sách này, ta đã gặp nó ở tập A1, *Xứ sở của những mũi tên*, Chương 1.) Sau đó chia cho độ dài con đường:
 
 $$\frac{(1;3)\cdot(3;4)}{5}=\frac{3+12}{5}=3,\qquad\frac{(2;1)\cdot(3;4)}{5}=\frac{6+4}{5}=2$$
 

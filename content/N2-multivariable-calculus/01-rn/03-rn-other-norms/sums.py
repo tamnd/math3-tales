@@ -56,6 +56,11 @@ if __name__ == '__main__':
     half = times(F(1, 2), ROAD)
     assert no_root(ROAD) == 25 and no_root(half) == F(25, 4) and 2 * no_root(half) == F(25, 2) < 25 and no_root(times(2, ROAD)) == 100
     assert only_east((0, 4)) == 0 and shovels((0, 4)) == crow((0, 4)) == mule((0, 4)) == 4
+    # p = 1/2: a detour over the corner would be shorter, so p must be at least 1
+    def half_norm(x):
+        return sum(sqrt(abs(a)) for a in x) ** 2
+    assert (half_norm((1, 0)), half_norm((0, 1)), half_norm((1, 1))) == (1, 1, 4) and mule((F(1, 2), F(1, 2))) == 1
+    assert all(isclose(mule((1 - w, w)), 1) and crow((1 - w, w)) <= 1 for w in (F(1, 3), F(2, 3)))
     # the shapes
     assert [mule(x) for x in POINTS] == [1, F(7, 5), 1, 2] and [shovels(x) for x in POINTS] == [1, F(4, 5), F(1, 2), 1]
     assert [round(crow(x), 2) for x in POINTS] == [1, 1, .71, 1.41]
