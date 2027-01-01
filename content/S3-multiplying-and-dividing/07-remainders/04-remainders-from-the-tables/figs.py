@@ -1,7 +1,7 @@
 """The pictures of S3 7.4: 44 eggs, eight open boxes, sleeping hens, and the line of sixes on which one goes back to 42."""
 import kit
-from landing import CREAM, GOLD, INK, RUST, WOOD, bucket, jump
-from market import chalk_line, closed_box, cloth, egg, egg_box, frame, hen
+from landing import GOLD, INK, WOOD, bucket, jump
+from market import chalk_line, cloth, egg, egg_box, hen
 from sheet import Sheet, both
 
 EGGS, BOX = 44, 6

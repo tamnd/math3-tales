@@ -76,11 +76,11 @@ Em đếm lấy 26 món đồ nhỏ, ví dụ hạt đậu hay nui khô, rồi �
 
 Em chơi lại với 24 món, rồi 27 món. Khi nào thì lúc bán hàng và lúc trời mưa cần số cốc bằng nhau?
 
+![Số nào trả lời cho câu hỏi nào?](figs/07-vi.svg)
+
 ## Bí mật toán học
 
 > Cứ tính trước đã. Rồi nhìn xem còn dư bao nhiêu, và hỏi lại xem mình đang muốn biết điều gì.
-
-![Số nào trả lời cho câu hỏi nào?](figs/07-vi.svg)
 
 Ta có **26 : 4 = 6 (dư 2)**. Ông Pim bán được mấy túi đầy? **6** túi. Cần mấy túi để mang hết trứng về? **7** túi, vì hai quả còn dư cũng phải có túi. Bữa tối có mấy quả? **2** quả. Nếu không dư quả nào thì không cần thêm túi.
 

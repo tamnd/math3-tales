@@ -52,7 +52,7 @@ Giáo sư Abel đang đứng câu cá dưới trăng, ngay bên bờ nước.
 Oliver ngó vào xô. Trong xô có nước. Cậu có một câu muốn nói lắm. Nhưng đàn gà đang ngủ.
 
 ::: {.verse}
-**Bước nhẹ theo sáu**
+**Mỗi bước là sáu**
 
 | Sáu, mười hai, bước nhẹ thôi,
 | Đàn gà ngủ hết cả rồi, khẽ nha!

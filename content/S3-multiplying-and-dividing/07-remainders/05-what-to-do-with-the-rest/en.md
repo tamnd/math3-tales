@@ -78,11 +78,11 @@ Count out 26 small things, for example beans or pieces of pasta, and put eight c
 
 Do it again with 24 things, and then with 27. When do you need the same number of cups for the shop and for the rain?
 
+![Which number belongs to which question?](figs/07-en.svg)
+
 ## The mathematical secret
 
 > Work it out first. Then look at what is left over, and ask once more what you wanted to know.
-
-![Which number belongs to which question?](figs/07-en.svg)
 
 The line is **26 ÷ 4 = 6 r 2**. How many full bags can Pim sell? **6.** How many bags bring in all the eggs? **7**, because the two that are left need a bag too. How many eggs are there for supper? **2.** If nothing is left over, you need no extra bag.
 

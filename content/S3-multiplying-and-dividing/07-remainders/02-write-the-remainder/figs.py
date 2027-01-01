@@ -1,5 +1,4 @@
 """The pictures of S3 7.2: 23 eggs in boxes of 6, and the book that forgot five of them."""
-import kit
 from landing import CREAM, GOLD, INK, RUST
 from market import closed_box, cloth, egg, egg_box, guest, hall, hen, table
 from sheet import Sheet, both
