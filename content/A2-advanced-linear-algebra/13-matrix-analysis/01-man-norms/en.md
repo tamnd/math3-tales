@@ -25,7 +25,7 @@ A plate can answer as loudly as you like, if you only push hard enough. So the t
 
 ## Three rulers
 
-How large is the answer $(3,4)$? The first of the three added up the entries and said $7$. The second looked for the largest entry and said $4$. The third drew the arrow, asked Pythagoras, and said $\sqrt{3^2+4^2}=5$. In the other volumes size mostly meant this length. Here it is one ruler of three.
+How large is the answer $(3,4)$? The first of the three added up the entries and said $7$. The second looked for the largest entry and said $4$. The third drew the arrow, asked Pythagoras, and said $\sqrt{3^2+4^2}=5$.
 
 | Ruler | How one measures $(x,y)$ | Sign | Size of $(3,4)$ | Whose notice |
 |---|---|---|---:|---|
@@ -50,8 +50,6 @@ Alice tried a push that uses a little of both dials, and measured with the lengt
 The largest number on the plate is only the largest thing one dial can do to one dial. But an answer collects from all dials at the same time, and here the $4$ and the $5$ help each other. So one has to look for the **worst push**: among all pushes of size $1$, the one with the largest answer. The size of its answer is called the **operator norm** of the plate:
 
 $$\lVert A\rVert=\text{the largest }\lVert A\mathbf x\rVert\text{ among all }\mathbf x\text{ with }\lVert\mathbf x\rVert=1$$
-
-Each ruler has its own worst push.
 
 ## The worst push for each ruler
 
@@ -97,7 +95,7 @@ It also works for two plates in a row. In the product $AB$ the plate $B$ works f
 
 $$\lVert AB\rVert\le\lVert A\rVert\,\lVert B\rVert$$
 
-Send the push through our plate two times, and the promise for the sum is $7\cdot7=49$. The plate of both beats together has the rows $9$, $0$ and $32$, $25$, and its largest column sum is $41$. The worst push of the first beat comes out as $(3,4)$, and this is not the worst push for the second beat. So there is room under the ceiling.
+Send the push through our plate two times, and the promise for the sum is $7\cdot7=49$. The plate of both beats together has the rows $9$, $0$ and $32$, $25$, and its largest column sum is $41$. The worst push of the first beat comes out as $(3,4)$, and this is not the worst push for the second beat.
 
 This is what an engineer reads from the number: how much a small tremble at the entrance can be at the exit, in the worst case. If $0.01$ may be wrong in each dial, then after this plate at most $0.09$ is wrong.
 
@@ -107,9 +105,7 @@ One can also measure a plate without pushing it. Square all its entries, add, an
 
 But no ruler for pushes stands behind it, and here is how one can tell. The plate that does nothing, with the rows $1$, $0$ and $0$, $1$, gives back each push as it is. A largest answer to a push of size $1$ must then be $1$, whatever the ruler. The Frobenius norm says $\sqrt2$.
 
-For the length it is a safe upper bound. Each entry of the answer is the dot product of a row with the push. If the push has length $1$, this is at most the length of the row. So the square of the length of the answer is at most $9+41=50$, the squares of all entries added. The same argument, used for each column of a second plate, shows that the Frobenius norm obeys the rule for two plates in a row.
-
-And the largest entry of the plate, on which Oliver had put his hat? It has the three habits as well. It fails at two plates in a row: the plate with four ones has the largest entry $1$, and used two times it has the entry $2$, which is more than $1\cdot1$.
+For the length it is a safe upper bound. Each entry of the answer is the dot product of a row with the push. If the push has length $1$, this is at most the length of the row. So the square of the length of the answer is at most $9+41=50$, the squares of all entries added.
 
 ## Do the three rulers ever quarrel?
 
@@ -117,9 +113,7 @@ They give different numbers. But look at Figure 2 again: the diamond lies in the
 
 $$\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert_2\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty$$
 
-So if a row of pushes dies away for one ruler, it dies away for all three, and that means that each single entry goes to $0$. Any two norms agree in this way about what dies away, as long as the number of dials is finite. We take this on trust. The proof needs a little analysis, and it stands in the Math 3.0 handbook, the textbook behind these tales, in section 1.3 of the volume on multivariable calculus. With endlessly many dials the three rulers no longer agree. A push that sets $n$ dials to $\frac1n$ has the sum $1$ for each $n$, and its largest entry sinks to $0$.
-
-So one may choose the ruler that makes the work easy, but one must write its name beside the number. The three notices had not done that.
+So if a row of pushes dies away for one ruler, it dies away for all three, and that means that each single entry goes to $0$. Any two norms agree in this way about what dies away, as long as the number of dials is finite. We take this on trust. The proof needs a little analysis, and it stands in the Math 3.0 handbook, the textbook behind these tales, in section 1.3 of the volume on multivariable calculus.So one may choose the ruler that makes the work easy, but one must write its name beside the number.
 
 ## The road so far
 

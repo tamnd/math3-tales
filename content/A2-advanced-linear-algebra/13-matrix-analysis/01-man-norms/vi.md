@@ -5,7 +5,7 @@ quote: "Tôi đã đo tiếng ồn ba lần, và lần nào tôi cũng đúng."
 by: "Tờ thông báo thứ ba trên cửa"
 ---
 
-Trên cửa căn phòng dội tiếng có ba tờ thông báo dán chồng từ trên xuống, và chẳng tờ nào đồng ý với tờ nào. Tờ thứ nhất viết rằng trong phòng không có tiếng gì to quá $7$. Tờ thứ hai viết là $9$. Tờ thứ ba, chữ nhỏ và nắn nót, ghi $6{,}71$, lại còn gạch chân hai chữ số sau dấu phẩy.
+Trên cửa căn phòng có tiếng vọng, người ta dán ba tờ thông báo chồng từ trên xuống, và chẳng tờ nào đồng ý với tờ nào. Tờ thứ nhất viết rằng trong phòng không có tiếng gì to quá $7$. Tờ thứ hai viết là $9$. Tờ thứ ba, chữ nhỏ và nắn nót, ghi $6{,}71$, lại còn gạch chân hai chữ số sau dấu phẩy.
 
 Căn phòng ấy thuộc Xưởng Tối, nằm sâu dưới Thung lũng Cỗ Máy, nơi người ta chỉ thấy mặt trời trên bưu thiếp. Hôm nay có khách. Cô bé Alice, gặp gì cũng hỏi tại sao, và Oliver, việc gì cũng muốn mình là người đầu tiên, theo giáo sư Abel đi thang máy xuống thăm phòng. Đốc công của xưởng là bà Dunmirra đã đứng chờ ở cửa. Nghe máy chạy, bà luôn nhắm mắt, thành ra chỉ hôm nào buồn chán lắm bà mới nhìn đến mấy tờ giấy trên cửa.
 
@@ -25,7 +25,7 @@ $$A=\begin{pmatrix}3&0\\4&5\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix
 
 ## Ba cây thước
 
-Câu trả lời $(3;4)$ lớn cỡ nào? Người thứ nhất cộng hai số lại, được $7$. Người thứ hai nhìn số lớn nhất và nói $4$. Người thứ ba vẽ mũi tên ra, nhờ Pythagoras tính hộ, được $\sqrt{3^2+4^2}=5$. Trong các tập khác, nói đến cỡ của một vector thường là nói độ dài này. Ở đây độ dài chỉ là một trong ba cây thước.
+Câu trả lời $(3;4)$ lớn cỡ nào? Người thứ nhất cộng hai số lại, được $7$. Người thứ hai nhìn số lớn nhất và nói $4$. Người thứ ba vẽ mũi tên ra, nhờ Pythagoras tính hộ, được $\sqrt{3^2+4^2}=5$.
 
 | Cây thước | Đo $(x;y)$ thế nào | Ký hiệu | Cỡ của $(3;4)$ | Của tờ nào |
 |---|---|---|---:|---|
@@ -50,8 +50,6 @@ Alice thử một cú đẩy dùng cả hai mặt số, mỗi bên một ít, v�
 Số lớn nhất trên tấm biển chỉ cho biết một mặt số tác động đến một mặt số mạnh nhất là bao nhiêu. Nhưng câu trả lời gom từ mọi mặt số cùng một lúc, và ở đây số $4$ với số $5$ tiếp sức cho nhau. Vì thế phải đi tìm **cú đẩy tệ nhất**: trong tất cả các cú đẩy cỡ $1$, đó là cú có câu trả lời lớn nhất. Cỡ của câu trả lời ấy gọi là **chuẩn toán tử** của tấm biển:
 
 $$\lVert A\rVert=\text{giá trị lớn nhất của }\lVert A\mathbf x\rVert\text{ khi }\lVert\mathbf x\rVert=1$$
-
-Mỗi cây thước có cú đẩy tệ nhất riêng.
 
 ## Cú đẩy tệ nhất của từng cây thước
 
@@ -97,7 +95,7 @@ Hai tấm biển nối nhau cũng có trần. Trong tích $AB$, tấm $B$ tác �
 
 $$\lVert AB\rVert\le\lVert A\rVert\,\lVert B\rVert$$
 
-Cho cú đẩy đi qua tấm biển của ta hai lượt, đo bằng tổng, thì trần là $7\cdot7=49$. Tấm biển của cả hai nhịp có hai hàng $9$, $0$ và $32$, $25$, tổng cột lớn nhất là $41$. Cú đẩy tệ nhất của nhịp đầu cho câu trả lời $(3;4)$, mà $(3;4)$ không phải là cú đẩy tệ nhất cho nhịp sau. Vì thế dưới trần vẫn còn khoảng trống.
+Cho cú đẩy đi qua tấm biển của ta hai lượt, đo bằng tổng, thì trần là $7\cdot7=49$. Tấm biển của cả hai nhịp có hai hàng $9$, $0$ và $32$, $25$, tổng cột lớn nhất là $41$. Cú đẩy tệ nhất của nhịp đầu cho câu trả lời $(3;4)$, mà $(3;4)$ không phải là cú đẩy tệ nhất cho nhịp sau.
 
 Người kỹ sư đọc con số này như sau: một cái rung nhẹ ở lối vào thì đến lối ra, trong trường hợp xấu nhất, lớn bằng chừng nào. Nếu mỗi mặt số có thể sai $0{,}01$ thì sau tấm biển này sai nhiều nhất $0{,}09$.
 
@@ -107,9 +105,7 @@ Cũng có thể đo tấm biển mà không cần đẩy. Bình phương mọi c
 
 Nhưng sau lưng con số ấy chẳng có cây thước nào cho cú đẩy, và có một cách để nhận ra. Tấm biển chẳng làm gì cả, với hai hàng $1$, $0$ và $0$, $1$, trả lại nguyên vẹn mọi cú đẩy. Vậy câu trả lời lớn nhất cho một cú đẩy cỡ $1$ phải là $1$, dù đo bằng thước nào. Chuẩn Frobenius lại nói $\sqrt2$.
 
-Với độ dài thì đây là một cái trần an toàn. Mỗi số của câu trả lời là tích vô hướng của một hàng với cú đẩy. Khi cú đẩy dài $1$, tích ấy không vượt quá độ dài của hàng. Vậy bình phương độ dài của câu trả lời nhiều nhất là $9+41=50$, tức là tổng bình phương của mọi số trên tấm biển. Dùng lý lẽ ấy cho từng cột của một tấm biển thứ hai, ta thấy chuẩn Frobenius cũng giữ đúng quy tắc cho hai tấm biển nối nhau.
-
-Còn số lớn nhất trên tấm biển, con số Oliver đã đem mũ ra cược? Cách đo ấy cũng đủ ba nết. Đến khi hai tấm biển nối nhau thì hỏng: tấm biển gồm bốn số $1$ có số lớn nhất là $1$, dùng hai lượt lại ra số $2$, lớn hơn $1\cdot1$.
+Với độ dài thì đây là một cái trần an toàn. Mỗi số của câu trả lời là tích vô hướng của một hàng với cú đẩy. Khi cú đẩy dài $1$, tích ấy không vượt quá độ dài của hàng. Vậy bình phương độ dài của câu trả lời nhiều nhất là $9+41=50$, tức là tổng bình phương của mọi số trên tấm biển.
 
 ## Ba cây thước có bao giờ trái nhau?
 
@@ -117,9 +113,7 @@ Chúng cho những con số khác nhau. Nhưng hãy nhìn lại Hình 2: hình t
 
 $$\lVert\mathbf x\rVert_\infty\le\lVert\mathbf x\rVert_2\le\lVert\mathbf x\rVert_1\le n\,\lVert\mathbf x\rVert_\infty$$
 
-Thế nên nếu một dãy cú đẩy tắt dần theo một cây thước thì cũng tắt dần theo cả ba, nghĩa là từng con số một đều tiến về $0$. Với hai chuẩn bất kỳ cũng vậy, miễn là chỉ có hữu hạn mặt số. Điều này ta tạm tin. Chứng minh cần một chút giải tích và nằm trong Math 3.0, bộ giáo trình làm nền cho các truyện này, ở mục 1.3 của tập về giải tích nhiều biến. Khi có vô hạn mặt số thì ba cây thước không còn đồng ý với nhau nữa. Cú đẩy đặt $n$ mặt số ở mức $\frac1n$ luôn có tổng bằng $1$, vậy mà số lớn nhất của nó cứ tụt dần về $0$.
-
-Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất, nhưng phải ghi tên cây thước bên cạnh con số. Cả ba tờ thông báo đều quên việc ấy.
+Thế nên nếu một dãy cú đẩy tắt dần theo một cây thước thì cũng tắt dần theo cả ba, nghĩa là từng con số một đều tiến về $0$. Với hai chuẩn bất kỳ cũng vậy, miễn là chỉ có hữu hạn mặt số. Điều này ta tạm tin. Chứng minh cần một chút giải tích và nằm trong Math 3.0, bộ giáo trình làm nền cho các truyện này, ở mục 1.3 của tập về giải tích nhiều biến.Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất, nhưng phải ghi tên cây thước bên cạnh con số.
 
 ## Con đường đã đi
 
@@ -141,7 +135,7 @@ Vậy cứ chọn cây thước nào làm cho việc tính dễ nhất, nhưng p
 |     Giấu tên cây thước, cãi dài bao năm.
 :::
 
-Trước khi mọi người rời cửa, bà Dunmirra đẩy tấm biển thêm một cái rồi nhắm mắt lại. Căn phòng này dội tiếng. Câu trả lời bay đến bức tường cuối phòng, bật về, và lại đi vào tấm biển như một cú đẩy mới. Alice nhìn số $7$, số $9$ và số $6{,}71$. Con số nào cũng bảo rằng cú đẩy có thể lớn lên. Vậy nhịp nào cú đẩy cũng lớn lên sao?
+Trước khi mọi người rời cửa, bà Dunmirra đẩy tấm biển thêm một cái rồi nhắm mắt lại. Căn phòng này có tiếng vọng. Câu trả lời bay đến bức tường cuối phòng, bật về, và lại đi vào tấm biển như một cú đẩy mới. Alice nhìn số $7$, số $9$ và số $6{,}71$. Con số nào cũng bảo rằng cú đẩy có thể lớn lên. Vậy nhịp nào cú đẩy cũng lớn lên sao?
 
 ## Bí mật toán học
 
