@@ -13,13 +13,13 @@ Trong sân còn một chiếc xe nữa. Nhưng có hai xe mà chỉ có một kh
 
 Mọi người khiêng khay xuống, đứng nhìn từ trên. Khay có sáu hàng ngang, mỗi hàng mười bảy quả. Thế là bao nhiêu quả? Alice không thuộc phép nhân 17 với 6. Oliver cũng không. Chú lừa quay mặt đi chỗ khác.
 
-Cái khay này do cô thợ mộc Nora ghép từ nhiều thanh hẹp, chốt lại bằng những cái chốt gỗ. Vì thế, muốn tháo sau cột dọc nào cũng được.
+Trứng cũng xếp thành từng cột, từ trên xuống dưới. Khay này là cô thợ mộc Nora đóng. Mỗi cột là một thanh gỗ hẹp, thanh nọ gài vào thanh kia bằng mấy cái chốt nhỏ. Rút chốt ra là khay rời thành hai khúc.
 
 *"Cột thứ mười ở đâu?"* bác Quin hỏi nhỏ vào tai lừa.
 
 ![Em đặt ngón tay lên cột thứ mười. Bên phải nó còn mấy cột nữa?](figs/02-vi.svg)
 
-Alice lần ngón tay theo mép trên: một, hai, ba, đếm mãi đến mười. Bác Quin rút chốt ở đúng chỗ ấy. Cạch. Một cái khay thành hai khúc.
+Alice lần ngón tay theo mép trên: một, hai, ba, đếm mãi đến mười. Bác Quin rút chốt ở ngay bên phải cột thứ mười. Cạch. Một cái khay thành hai khúc.
 
 ![Có mất quả nào không? Ở khúc bên trái, một hàng trông thế nào? Còn bên phải?](figs/03-vi.svg)
 
@@ -39,6 +39,8 @@ Nhưng khúc to thế kia mà có 6 quả thôi ư? Alice chẳng nói gì. Cô 
 
 Mỗi hàng mười quả, có sáu hàng: sáu mươi quả. Oliver xóa bảng, viết lại $10\times6=60$. Khúc này sáu mươi, khúc kia bốn mươi hai, cộng lại là một trăm linh hai.
 
+"Thảo nào bác hỏi cột thứ mười," Alice nói. "10 nhân 6 thì dễ ợt."
+
 Giờ thì mỗi khúc nằm gọn trên một xe, chẳng thò ra chỗ nào. Xe có hai chiếc. Nhưng lừa thì có một.
 
 Bác Quin nhìn chiếc xe thứ hai. Rồi bác tự cầm lấy càng xe.
@@ -51,9 +53,9 @@ Hai xe nối nhau rẽ qua góc sân, êm ru. Chốc chốc chú lừa lại ngo
 **Chiếc khay dài**
 
 | Khay dài chẳng rẽ được đâu,
-| đếm mười cột trước, cột sau để riêng.
-| Sáu mươi lừa kéo nghiêng nghiêng,
-| bốn hai bác kéo đi liền phía sau.
+| đếm mười cột trước, phần sau tháo rời.
+| Xe lừa chở sáu chục rồi,
+| bốn mươi hai quả, bác cười: "Để tôi!"
 :::
 
 ## Đến lượt em
@@ -63,7 +65,7 @@ Em cần giấy kẻ ô, bút chì và kéo cắt giấy. Em vẽ một cái kha
 ![Trên cái khay này, cột thứ mười ở đâu?](figs/07-vi.svg)
 
 1. Đếm cột từ bên trái sang, chấm một chấm phía trên cột thứ mười.
-2. Gấp giấy ở ngay sau cột thứ mười, rồi cắt theo nếp gấp.
+2. Gấp giấy ở ngay bên phải cột thứ mười, rồi cắt theo nếp gấp.
 3. Tính xem mỗi mảnh có bao nhiêu ô, rồi viết số lên mảnh đó.
 
 Em ghép hai mảnh lại như cũ. Cả cái khay có bao nhiêu ô?
@@ -72,21 +74,23 @@ Em ghép hai mảnh lại như cũ. Cả cái khay có bao nhiêu ô?
 
 > Mỗi hàng 17 quả là 10 quả và 7 quả. Sáu hàng thì 10 lấy 6 lần, 7 cũng lấy 6 lần.
 
-Người lớn gọi đó là **tách số rồi nhân**: $17\times6=10\times6+7\times6=60+42=102$.
+Ta tách 17 thành 10 và 7, rồi nhân từng phần: $17\times6=10\times6+7\times6=60+42=102$. Em có thể vẽ cái khay thành một khung có hai ô, mỗi ô là một khúc. Số cột ghi ở trên, số hàng ghi ở bên cạnh.
+
+![Ô nào là phần chú lừa chở?](figs/08-vi.svg)
 
 ## Thử nghĩ xem
 
 1. Lúc đầu Oliver ghi 6 cho khúc bên trái. Nếu tính như thế, cả khay sẽ thiếu mất bao nhiêu quả?
-2. Giả sử bác Quin rút chốt sau cột thứ chín. Số trứng có thay đổi không? Em tính thử xem.
+2. Giả sử bác Quin rút chốt ở bên phải cột thứ chín. Số trứng có thay đổi không? Em tính thử xem.
 3. Một cái khay khác có ba hàng, mỗi hàng 24 quả. Em sẽ tháo nó ở đâu?
 
 ::: {.answers}
-**Trả lời.** *Các bức tranh.* Hàng ngoài cùng có 17 quả. Bên phải cột thứ mười còn bảy cột. Chú lừa kéo nhiều hơn: 60 quả, còn bác Quin kéo 42 quả. *Đến lượt em.* Một mảnh có 40 ô, mảnh kia có 24 ô. Cả khay có 64 ô. 1. Khi đó 6 cộng 42 bằng 48, không phải 102. Thiếu mất 54 quả. 2. Không thay đổi. 9 nhân 6 bằng 54, 8 nhân 6 bằng 48, cộng lại vẫn là 102. Tách ở mười thì dễ nhẩm hơn thôi. 3. Sau cột thứ hai mươi. 20 nhân 3 bằng 60, 4 nhân 3 bằng 12, cộng lại là 72. Em cũng có thể tháo thành ba khúc: mười cột, mười cột và bốn cột.
+**Trả lời.** *Các bức tranh.* Hàng ngoài cùng có 17 quả. Bên phải cột thứ mười còn bảy cột. Bảng có số 6 là bảng sai. Hàng khoanh tròn có mười quả. Chú lừa kéo nhiều hơn: 60 quả, còn bác Quin kéo 42 quả. Vậy ô ghi số 60 là phần của chú lừa. *Đến lượt em.* Một mảnh có 40 ô, mảnh kia có 24 ô. Cả khay có 64 ô. 1. Khi đó 6 cộng 42 bằng 48, không phải 102. Thiếu mất 54 quả. 2. Không thay đổi. 9 nhân 6 bằng 54, 8 nhân 6 bằng 48, cộng lại vẫn là 102. Tách ở mười thì dễ nhẩm hơn thôi. 3. Ở bên phải cột thứ hai mươi. 20 nhân 3 bằng 60, 4 nhân 3 bằng 12, cộng lại là 72. Em cũng có thể tháo thành ba khúc: mười cột, mười cột và bốn cột.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Một hình chữ nhật cắt ở đâu thì tổng số ô vẫn thế. Cắt ngay sau số tròn chục thì hai phần dễ tính nhất. Lên trung học cơ sở, bé sẽ gặp lại đúng hình này khi học nhân một số với một tổng.
+**Ý chính.** Một hình chữ nhật cắt ở đâu thì tổng số ô vẫn thế. Cắt ở cột thứ mười hay hai mươi thì hai phần dễ tính nhất. Lên lớp 4, bé gặp lại hình này khi nhân một số với một tổng. Lên lớp 8, bé lại gặp khi nhân đa thức.
 
 **Khi bé nhầm.** Bé có thể coi chữ số 1 trong số 17 là một đơn vị, rồi viết $1\times6=6$. Anh chị khoan giảng về hàng chục. Hãy chỉ vào một hàng của mảnh bên trái và hỏi bé hàng ấy có mấy ô.
 
@@ -94,6 +98,6 @@ Người lớn gọi đó là **tách số rồi nhân**: $17\times6=10\times6+7
 
 ## Ghi chú lịch sử
 
-**Một đoạn thẳng, cắt mấy khúc cũng được.** Khoảng 2300 năm trước, ở Hy Lạp có một người tên là Euclid viết sách về các đường và các hình. Trong sách, ông vẽ hai đoạn thẳng. Ông cắt một đoạn ra, muốn mấy khúc thì cắt mấy khúc. Rồi ông so hình chữ nhật lớn của hai đoạn nguyên với những hình chữ nhật nhỏ của từng khúc. Các hình nhỏ gộp lại to đúng bằng hình lớn. Ông không vẽ quả trứng nào, cũng không viết số nào. Nhưng đó chính là cái khay của chúng ta. Con mèo trong sách này cũng tên là Euclid, mà chưa ai hỏi mèo ta về chuyện ấy.
+**Một đoạn thẳng, cắt mấy khúc cũng được.** Khoảng 2300 năm trước, có một người Hy Lạp tên là Euclid dạy học ở Alexandria, nước Ai Cập. Ông viết sách về các đường và các hình. Trong sách, ông lấy hai đoạn thẳng làm chiều dài và chiều rộng của một hình chữ nhật. Rồi ông cắt chiều dài ra, muốn mấy khúc thì cắt mấy khúc. Thế là hình lớn cũng chia ra bấy nhiêu hình nhỏ, và các hình nhỏ gộp lại to đúng bằng hình lớn. Cái khay của bác Quin cũng vậy.
 
-*Nguồn: David E. Joyce, Đại học Clark, "Euclid's Elements, Book II, Proposition 1", mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: David E. Joyce, Đại học Clark, "Euclid's Elements, Book II, Proposition 1"; MacTutor History of Mathematics, Đại học St Andrews, "Euclid". Mở ngày 1 tháng 1 năm 2027.*

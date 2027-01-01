@@ -1,8 +1,8 @@
-"""The numbers of tale S3 8.3: a tray of 6 rows with 17 eggs in a row, taken apart behind a column, and the tasks for the reader."""
+"""The numbers of tale S3 8.3: a tray of 6 rows with 17 eggs in a row, taken apart beside a column, and the tasks for the reader."""
 
 
 def parts(rows, columns, cut):
-    """The eggs on the two pieces, if one takes the tray apart behind the column cut."""
+    """The eggs on the two pieces, if one takes the tray apart to the right of the column cut."""
     return rows * cut, rows * (columns - cut)
 
 
