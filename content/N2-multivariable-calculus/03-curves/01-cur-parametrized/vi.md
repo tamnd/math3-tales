@@ -1,261 +1,170 @@
 ---
-title: Ba giờ con la ở đâu?
+title: Ba giờ thì con la ở đâu?
+form: 2
+quote: "Tôi không bao giờ trễ. Lúc ấy tôi chỉ đang ở chỗ khác thôi."
+by: "Perhaps, theo lời dịch của người dắt la"
 ---
 
-::: riddle
-| Lên non chẳng bước bao giờ,
-| xuống khe chẳng chạy, nằm chờ đã lâu.
-| Ai qua thì trước thì sau,
-| riêng tôi đủ cả từ đầu đến đuôi.
+Yến mạch phải đến đúng giờ. Có một con la tên là Perhaps, do bác Barsev dắt, ngày nào cũng ăn yến mạch lúc ba giờ chiều, lúc ấy đang ở đâu thì ăn ở đấy. Ba giờ mà chưa có gì ăn là Perhaps ngồi xuống. Một lần Perhaps ngồi xuống giữa cầu, và suốt hai ngày xe thư phải đi vòng dưới thung lũng.
 
-*Chương 3. Đường đi của con la*
+Bác Barsev chở muối và bột từ nhà ga cuối cùng lên các nhà gỗ trên núi, và bác không phải người thích lập kế hoạch. Bác bảo mỗi bước bác đều bắt đầu từ chỗ mình đang đứng. "Ba giờ thì con la ở đâu ạ?" Alice hỏi, vì hôm ấy cô bé được giao mang yến mạch. Bác chỉ tay lên con đường mòn. Nó nằm trên sườn núi như một dải ruy băng ai đánh rơi, có một chỗ tự cắt qua mình.
+
+"Ở trên đường," Oliver nói. Câu ấy đúng hoàn toàn, và chẳng ai làm được gì với nó.
+
+## Con đường và giờ giấc
+
+Bác Barsev có một thói quen tốt. Cứ đồng hồ nhà ga điểm nửa giờ một lần là bác cúi xuống, lấy phấn ghi giờ lên hòn đá gần nhất. Thế nên chuyến đi hôm qua vẫn còn nằm nguyên trên sườn núi. Ngày nào Perhaps cũng đi đúng đường ấy, vào đúng những giờ ấy. Alice cầm tấm bản đồ kẻ ô, đi từ hòn đá này sang hòn đá kia. Trên bản đồ, điểm $(0;0)$ là một mạch nước. Bên phải là hướng đông, phía trên là hướng bắc, mỗi ô dài một trăm bước chân.
+
+Cô đếm thời gian $t$ bằng giờ, kể từ hai giờ chiều. Như thế mười hai giờ rưỡi là $t=-1{,}5$, một giờ là $t=-1$, còn ba giờ là $t=1$.
+
+| Phấn trên đá | 12:30 | 1:00 | 1:30 | 2:00 | 2:30 | 3:00 | 3:30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Thời gian $t$ | −1,5 | −1 | −0,5 | 0 | 0,5 | 1 | 1,5 |
+| Về phía đông | 2,25 | 1 | 0,25 | 0 | 0,25 | 1 | 2,25 |
+| Về phía bắc | −1,875 | 0 | 0,375 | 0 | −0,375 | 0 | 1,875 |
+
+![Hình 1. Bên trái là con đường không ghi giờ. Bên phải vẫn con đường ấy, có thêm vết phấn. Một hòn đá mang hai giờ.](figs/01-vi.svg)
+
+Bản đồ bên trái cho biết Perhaps đã đi qua những đâu. Chỉ bản đồ bên phải mới cho biết Perhaps đang ở đâu. Một giờ, Perhaps qua một tảng đá cao, vòng quanh bụi cây gai, hai giờ thì uống nước ở mạch nước, và ba giờ lại đến đúng tảng đá cao. Vì thế tảng đá ấy có hai vết phấn, một số 1 và một số 3.
+
+Ở giữa hai vết phấn, mỗi lúc con la cũng có một chỗ của mình, và Alice tìm được hai quy tắc cho ra cả bảy cột: số phía đông là $t\cdot t$, số phía bắc là $t\cdot t\cdot t-t$. Thử với hai giờ rưỡi. Phía đông là $0{,}5\cdot0{,}5=0{,}25$, phía bắc là $0{,}125-0{,}5=-0{,}375$. Hai hàm số bình thường chạy theo cùng một chiếc đồng hồ, viết cạnh nhau, là đủ cho một con đường mà không đồ thị đơn lẻ nào vẽ nổi. Ở chỗ $x=0{,}25$ trên trục đông, con đường này đi qua đến hai lần.
+
+Một quy tắc cho mỗi thời điểm một vị trí, không có bước nhảy, được gọi là **đường cong tham số hóa**. Thời gian là tham số. Tất cả những chỗ đường cong đi qua, gộp lại và bỏ hết giờ giấc, là **vết** của nó.
+
+Lúc một giờ, khi Perhaps đi ngang, Oliver đang ngồi cạnh tảng đá cao, yến mạch đựng trong chiếc mũ rơm. Cậu không đứng dậy. Alice gọi với theo rằng con la đi mất rồi kìa. Cậu bảo đi đâu thì cứ đi, ba giờ sẽ quay lại đây, trên đá viết thế. Hôm trước cậu đoán mà không nhìn, hôm nay thì cậu đã nhìn. Và cậu đúng.
+
+::: {.verse}
+**Oliver ngồi đợi**
+
+| Con la qua lúc một giờ,
+|     Oliver vẫn ngồi chờ, chẳng đi.
+| "Mũ đầy yến mạch, vội chi?
+|     Ba giờ quay lại, việc gì phải lo!"
+|
+| Ba giờ khách đến ăn no,
+|     Hết phần yến mạch, ăn cho hết vành.
+| Còn đâu chiếc mũ rơm lành,
+|     Đoán thì đoán đúng mà đành đầu không.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đàn cừu ở các lán dưới đã về chuồng, và cột đá số hai đã vào sổ. Giờ đến lượt cột đá số ba, mà nó đứng tận bên kia núi. Chỉ có một con đường tới đó. Phần đầu leo lên theo hình chữ chi. Phần sau đi ngang, men quanh một lòng chảo sâu, và ở đó ngày trước có một sợi dây để vịn. Sợi dây không còn nữa. Hiện nay chỉ có một nhân vật dùng con đường này, và đó là một con la.
+## Một vết, nhiều chuyến đi
+
+Vết quên đi khá nhiều thứ. Thử nghĩ đến vành của một mặt đồng hồ. Kim phút đi hết một vòng trong một giờ. Một con bọ nhiều tham vọng hơn đi hai vòng trong một giờ, còn một con bọ không ưa đồng hồ thì đi một vòng theo chiều ngược lại. Cả ba để lại cùng một đường tròn. Đó là ba đường cong có chung một vết, và sau mười lăm phút thì chúng ở ba nơi khác nhau.
+
+![Hình 2. Ba chuyến đi quanh một đường tròn, đều bắt đầu từ trên đỉnh. Sau mười lăm phút, mỗi bên đến một chỗ.](figs/02-vi.svg)
+
+Dưới đây là bốn quy tắc sẽ còn gặp nhiều lần. Trong mỗi quy tắc, $t$ là đồng hồ.
+
+| Con đường | Vị trí lúc $t$ | Nhìn thấy gì |
+|---|---|---|
+| Đi thẳng | $(1+3t;\ 2-4t)$ | Mỗi giờ thêm đúng một bước $(3;-4)$ |
+| Quanh cái cọc, bán kính $r$ | $(r\cos t;\ r\sin t)$ | Một vòng mất thời gian $2\pi$ |
+| Lên tháp tròn | $(r\cos t;\ r\sin t;\ ct)$ | Vẫn vòng ấy, còn độ cao $c\,t$ tăng theo đồng hồ |
+| Đồ thị của $f$ | $(t;\ f(t))$ | Đi đều về phía đông, $f$ cho biết lên bắc bao nhiêu |
+
+Quy tắc thứ ba có ba số, vì nó rời tấm bản đồ mà leo lên cao. Ngoài ra không có gì khác.
+
+## Con la đang quay mặt về đâu?
+
+Lúc một giờ và lúc ba giờ, Perhaps đứng ở cùng một tảng đá. Thế thì có phải cùng một chuyện xảy ra hai lần không? Alice muốn biết ngay sau đó con la sẽ làm gì. Cô lấy vị trí lúc một giờ, $(1;0)$, rồi một vị trí muộn hơn một chút. Hiệu của hai vị trí là một mũi tên. Đem chia cho thời gian, mũi tên cho biết trong chuyến ngắn ấy con la đi được mấy ô một giờ.
+
+| Chuyến đi từ một giờ | Vị trí mới | Thêm về đông | Thêm về bắc | Số ô một giờ |
+|---|---|---:|---:|---|
+| Nửa giờ | $(0{,}25;\ 0{,}375)$ | −0,75 | 0,375 | $(-1{,}5;\ 0{,}75)$ |
+| Một phần mười giờ | $(0{,}81;\ 0{,}171)$ | −0,19 | 0,171 | $(-1{,}9;\ 1{,}71)$ |
+| Một phần trăm giờ | $(0{,}9801;\ 0{,}019701)$ | −0,0199 | 0,019701 | $(-1{,}99;\ 1{,}9701)$ |
+
+Chuyến đi càng ngắn, cột cuối càng gần $(-2;2)$. Mũi tên này là **vận tốc** lúc một giờ. Độ dài của mũi tên là **tốc độ**: theo Pythagoras, $\sqrt{(-2)^2+2^2}\approx2{,}83$ ô một giờ.
+
+![Hình 3. Ba chuyến đi cùng bắt đầu lúc một giờ. Mỗi mũi tên xám là phần đi thêm chia cho thời gian. Chúng xoay dần về mũi tên cam (−2; 2).](figs/03-vi.svg)
+
+Có một lối đi ngắn hơn. Phần thêm về phía đông chẳng bao giờ hỏi xem phần thêm về phía bắc ra sao. Cho nên mỗi tọa độ có đạo hàm riêng của mình, như ở N1 Chương 7, và vận tốc là cặp hai đạo hàm ấy. Với $t^2$ và $t^3-t$, ta được mũi tên $(2t;\ 3t^2-1)$. Lúc $t=-1$ đó là $(-2;2)$. Lúc $t=1$ đó là $(2;2)$.
+
+![Hình 4. Tảng đá cao ở (1; 0) lúc một giờ và lúc ba giờ. Chỗ thì một, mũi tên thì hai.](figs/04-vi.svg)
+
+Vậy là không có chuyện gì lặp lại cả. Lúc một giờ Perhaps hướng về tây bắc, để vòng qua bụi gai. Lúc ba giờ Perhaps hướng về đông bắc, lên phía các nhà gỗ. Vận tốc thuộc về thời điểm chứ không thuộc về hòn đá, và ai hỏi "mũi tên ở tảng đá cao" thì phải nói rõ là lúc mấy giờ.
+
+## Con la và sợi dây
+
+Hai mũi tên $(a;b)$ và $(c;d)$ vuông góc với nhau khi $ac+bd=0$. Đó là tích vô hướng ở A1 Chương 1. Thỉnh thoảng bác Barsev buộc Perhaps vào một cái cọc bằng sợi dây dài $5$, và khi dây căng thì con la đi theo đường tròn. Giả sử tính từ cái cọc, Perhaps đang ở $(3;4)$. Từ đó có thể đi về phía nào? Chỉ cần nhích ra thêm chút nào theo hướng sợi dây là dây phải dài ra. Vì thế con la đi vuông góc với dây, chẳng hạn theo mũi tên $(-4;3)$, và quả thật $3\cdot(-4)+4\cdot3=0$.
+
+![Hình 5. Dây căng nên khoảng cách đến cọc không đổi, và vận tốc vuông góc với dây.](figs/05-vi.svg)
+
+Điều này đúng với mọi con đường giữ nguyên khoảng cách đến một điểm, kể cả trong không gian, khi con đường chạy trên một mặt cầu. Quy tắc đạo hàm của tích ở N1 cũng dùng được cho tích vô hướng: tốc độ thay đổi của (vị trí · vị trí) bằng hai lần (vị trí · vận tốc). Khoảng cách không đổi thì tốc độ thay đổi này bằng $0$, nên vị trí và vận tốc vuông góc. Ta sẽ còn cần đến điều này cho những mũi tên khác có độ dài không đổi.
+
+## Hôm cánh cổng bị đóng
+
+Hôm sau có ai đó đóng mất cánh cổng cạnh mạch nước. Perhaps đi xuống tận nơi, nhìn cánh cổng, rồi quay đi ở phía bên kia của chính bức tường ấy. Lần này các vết phấn theo quy tắc $(t^2;\ t^3)$.
+
+| Thời gian $t$ | −1 | −0,5 | 0 | 0,5 | 1 |
+|---|---|---|---|---|---|
+| Vị trí | $(1;-1)$ | $(0{,}25;\ -0{,}125)$ | $(0;0)$ | $(0{,}25;\ 0{,}125)$ | $(1;1)$ |
+| Vận tốc $(2t;3t^2)$ | $(-2;3)$ | $(-1;\ 0{,}75)$ | $(0;0)$ | $(1;\ 0{,}75)$ | $(2;3)$ |
+
+![Hình 6. Con đường hôm cổng đóng. Các mũi tên ngắn dần, bằng 0 ở mũi nhọn, rồi lại dài ra theo phía kia.](figs/06-vi.svg)
+
+Con đường có một mũi nhọn như gai. Oliver đi tìm lỗi trong quy tắc, một bước nhảy hay một chỗ đứt nào đó, mà không thấy. $t^2$ và $t^3$ là những hàm số ngoan hết mức. Câu trả lời nằm ở dòng thứ ba: lúc hai giờ vận tốc là $(0;0)$. Ai đã đứng yên, dù chỉ một khoảnh khắc, thì có thể đi tiếp theo hướng bất kỳ, và vận tốc không cần một bước nhảy nào để làm việc đó.
+
+Đường cong có vận tốc không bao giờ bằng $0$ được gọi là **chính quy**. Đường cong như vậy không thể tạo ra gai. Ở mỗi thời điểm, ít nhất một trong hai tốc độ, về đông hoặc về bắc, khác $0$. Vận tốc không có bước nhảy, nên tốc độ ấy giữ nguyên dấu trong một lúc (đó là chuyện của Chương 2). Trong lúc ấy con la chỉ đi về đông, hoặc chỉ về tây, hoặc chỉ về bắc hay chỉ về nam, và đường đi là một mẩu của đồ thị bình thường, với một tiếp tuyến bình thường theo hướng mũi tên.
+
+Quy tắc này chỉ đúng một chiều. Trên đường cong chính quy thì không có gai. Nhưng đứng nghỉ chưa chắc đã để lại gai. Theo quy tắc $(t^3;t^3)$, con la đi trên một con đường thẳng tắp, và lúc $t=0$ thì đứng yên trên đó một khoảnh khắc. Cái vết cũng không cho ta biết điều ấy. Vết phấn thì có.
+
+## Con đường đã đi
+
+![Hình 7. Từ quy tắc cho vị trí đến mũi tên, rồi đến câu hỏi mũi tên có lúc nào bằng 0 không.](figs/07-vi.svg)
+
+::: {.verse}
+**Phấn và mũi tên**
+
+| Nhìn đường biết chỗ đi qua,
+|     Phấn ghi trên đá mới ra giờ nào.
+| Hai lần đến tảng đá cao:
+|     Mũi tên hai hướng, hướng vào, hướng đi.
+| Dừng chân một thoáng, có khi
+|     Con đường gập lại nhọn y lưỡi liềm.
 :::
 
-Chủ nhật, lúc hai giờ rưỡi, Barsev bỏ một ổ bánh mì vào chiếc túi đỏ của con la rồi cài khóa. Xong ông mở cổng và vào nhà uống trà. Còn Có Lẽ thì đi, qua cột đá số hai, lên núi. Chẳng ai dắt.
-
-Tối nó về. Cái túi rỗng không và có mùi cá hun khói.
-
-"Bánh ấy cho ai ạ?" Alice đã hỏi.
-
-"Cho con la," Barsev đáp.
-
-"La có biết hun cá đâu ạ," Alice nói.
-
-Barsev nhìn vào chén trà một lúc. "Mùa đông dài mà," ông nói, rồi đi ngủ.
-
-Vậy là sáng thứ Hai có một lá thư. Alice viết, vì chữ cô đẹp, còn Oliver đọc cho cô viết. *Bạn là ai? Bạn cần gì?* Chỉ còn việc bỏ thư vào túi, sao cho Barsev không nhìn thấy. Ông to lớn lắm, và ông không thích bị hỏi cùng một chuyện đến hai lần.
-
-"Bác ấy đứng ở cổng nhìn theo nó đến tận cây thông trụi lá," Oliver nói. "Anh thấy rồi. Sau đó thì vướng tảng đá, mà trà cũng nguội. Vậy mình đón nó ở trên cao hơn."
-
-"Ở chỗ nào?" Alice hỏi.
-
-Oliver đi hỏi, làm như tiện miệng thôi. Cậu mang về hai con số.
-
-"Ba giờ kém mười lăm, lần nào nó cũng ở cây thông trụi lá. Ba giờ mười lăm, lần nào nó cũng ở tảng đá phẳng. Bao năm nay bác ấy lấy nó để chỉnh đồng hồ. Đường trên ấy bị tuyết phủ, nhưng nó thuộc rồi. Cây thông ở phía đông cột đá số hai tám đoạn, về bắc bốn đoạn. Tảng đá phẳng thì đông tám, bắc mười hai."
-
-Một đoạn là một trăm mét. Cả xứ của Sevlumma được đo bằng đoạn.
-
-"Thế lúc ba giờ?" Alice hỏi.
-
-"Anh cũng hỏi đúng câu ấy. Bác ấy bảo: *Đang đi.*"
-
-![Hình 1. Hai giờ rưỡi. Con la lên đường, và con mèo đã quyết định đi cùng.](figs/1-mule.svg)
-
-## Những giọt đỏ
-
-Họ đi từ một giờ, trước con la khá lâu. Giáo sư cũng đi. Ông bảo ông muốn ngắm cảnh. Cảnh thì toàn sương mù.
-
-Đoạn đầu con đường rất dễ tìm. Hôm Chủ nhật có cái gì đã nhỏ xuống suốt dọc đường, màu đỏ.
-
-Oliver nếm thử trước khi có ai kịp cản. "Anh đào," cậu nói. "Trong túi có một lọ mứt. Mà lọ bị rỉ."
-
-"Một giọt, rồi một giọt, rồi lại một giọt," Alice nói. Ở nhà cô cũng có một lọ mứt như thế. "Bao lâu thì được một giọt nhỉ?"
-
-Họ có một cái nắp lọ, một thìa mứt còn từ bữa sáng và chiếc đồng hồ của giáo sư, nên cột đá số hai chưa khuất thì họ đã biết. Cứ mười giây một giọt, như một chiếc đồng hồ nhỏ màu đỏ. Và tuyết giữ từng giọt đúng ở chỗ nó rơi.
-
-Có những người đi ngang qua một thứ như thế rồi đi luôn. Alice thì đếm. Mười tám giọt là ba phút. Oliver bước để đo xem ba phút dài bao nhiêu, và cậu đã cược xong từ trước bước đầu tiên.
-
-"Từ đây đến cây thông là chín đoạn đường. Nó đi hết mười lăm phút. Thế là mỗi phút sáu mươi mét. Vậy mười tám giọt là một trăm tám mươi mét, lần nào cũng thế."
-
-Mười tám giọt đầu dài chín mươi tư mét.
-
-"Lúc ấy chân nó còn lạnh," Oliver nói.
-
-Mười tám giọt tiếp theo dài hai trăm hai mươi ba mét. Rồi hai trăm sáu mươi sáu. Ở quãng này giọt nọ cách giọt kia mười lăm mét, phải đi tìm từng giọt. Rồi lại hai trăm hai mươi ba, rồi lại chín mươi tư. Đến cây thông thì chúng nằm sát nhau như chuỗi hạt. Hai giọt cuối chỉ cách nhau một phần ba mét.
-
-![Hình 2. Chặng đầu của con đường và những giọt mứt hôm Chủ nhật. Chặng này dài chín trăm mét.](figs/2-drops.svg)
-
-"Chín mươi tư, hai trăm hai mươi ba, hai trăm sáu mươi sáu, rồi y như thế theo chiều ngược lại," Alice nói và ghi vào sổ vẽ. "Lạ thật. Đến cây thông thì nó mệt à?"
-
-"Cộng lại đúng chín trăm," Oliver nói. "Vậy tính cả chặng thì anh đúng. Chỉ có từng chỗ là không đúng chỗ nào."
-
-Cây thông trụi lá đứng cong cong một mình, và phía bên kia nó, sườn núi đi thẳng lên sương mù. Tuyết mới đã phủ hết. Không còn giọt nào, cũng chẳng thấy đường đâu.
-
-"Không sao," Oliver nói. "Ba giờ kém mười lăm nó ở đây. Ba giờ mười lăm nó ở kia, thẳng phía trên. Ba giờ là chính giữa hai lúc ấy. Vậy lúc ba giờ nó ở chính giữa hai chỗ ấy. Lên bốn đoạn nữa. Anh lo cái túi, em lo cái đầu nó."
-
-$$\frac{(8,4)+(8,12)}{2}=(8,8)$$
-
-Phép tính ấy đẹp, và chẳng sai chỗ nào. Giáo sư lấy kính ra lau. Ông vẫn lau kính những lúc muốn nói một điều gì đó.
-
-## Ba giờ
-
-Ba giờ, họ đứng ở chính giữa, tuyết đến đầu gối.
-
-Chỗ ấy cũng xinh, bốn bề trắng xóa. Có điều không có đường, và không có la. Oliver nhìn đồng hồ của giáo sư, rồi áp nó vào tai.
-
-"Nó đến muộn," cậu nói.
-
-Đúng lúc ấy sương mù phía tây rách ra, và Alice nhìn thấy nó. Có Lẽ đứng cao ngang với họ. Chỉ có điều nó cách họ tám trăm mét. Trông nó bé tí, và trên lưng nó có một vật đen còn bé hơn.
-
-"*Euclid* đấy à?" Oliver nói.
-
-Đúng là Euclid. Tối Chủ nhật, khi cái túi rỗng, nó đã thò đầu vào xem, và nó đã suy nghĩ về việc này.
-
-"Nó làm gì ở tận đằng ấy?" Oliver kêu lên. "Chỗ ấy có ở giữa cái gì đâu!"
-
-Con la không nhúc nhích. Nó đứng nhìn vách đá trước mặt. Rồi nó từ từ quay lại và đi xiên sườn núi về phía họ, mỗi bước một cao hơn. Alice hiểu ra cả con đường trong một thoáng. Đường không đi thẳng lên. Có con la nào đi thẳng lên đâu. Nó đi ngang tám đoạn và lên bốn đoạn, rồi ngang trở lại tám đoạn và lên bốn đoạn, rồi lại thế nữa.
-
-"Nó sẽ đi *phía trên* mình!" Oliver nói, và cậu đã chạy rồi.
-
-Cậu nhanh, chỗ này phải công nhận. Cậu đi đường ngắn nhất, ba trăm năm mươi tám mét ngược dốc, tuyết ngập đến gối, thế mà cậu gặp được nó thật. Ba giờ mười một, cậu đã ở bên cạnh nó. Cậu còn chạy song song được chừng hai mươi bước, một tay nắm cái khóa. Cái khóa thì nhảy lên nhảy xuống, còn tuyết thì không, và thế là Oliver nằm úp mặt xuống tuyết. Euclid nhìn xuống cậu. Có Lẽ thì chẳng buồn quay đầu.
-
-Lúc ấy nó đang ở quãng giữa chặng, và ở quãng giữa thì mỗi giây nó đi hơn một mét.
-
-Nếu là bạn, bạn sẽ đợi ở đâu để đón một con la không dừng lại vì ai cả?
-
-## Mũi tên co lại
-
-Alice không chạy. Cô nhìn sổ vẽ, nhìn những giọt mứt, rồi nhìn sang phía tây, chỗ con la vừa đứng.
-
-"Lúc nãy nó đứng yên," cô nói. "Ngay chỗ ngoặt. Mà ở cây thông thì các giọt gần như chồng lên nhau. Cây thông cũng là chỗ ngoặt."
-
-"Biết đâu la thích ngắm chỗ ngoặt," giáo sư nói. Ông đang ngồi trên tuyết, ngồi lên cái mũ của mình. "Nó có buộc phải thế không?"
-
-"Buộc phải gì ạ?"
-
-"Phải đứng yên ấy. Hay chỉ vì nó thích?"
-
-Ông hỏi thật. Khi hỏi thật, mặt ông trông khác hẳn. Alice vẽ một mũi tên nhỏ cạnh con đường. "Đây là lúc này nó đang đi về đâu, và nhanh bao nhiêu," cô nói. "Một phút thì được chừng này về đông, chừng này về bắc. Trước chỗ ngoặt nó chỉ về tây. Về tây và lên." Cô vẽ một mũi tên nữa ở chặng sau. "Sau chỗ ngoặt là về đông và lên."
-
-"Còn ở giữa?"
-
-"Ở giữa thì nó phải xoay." Cô đặt bút vào chỗ ngoặt, và cây bút đứng im ở đó. "Không. Xoay không được. Trên đường chỉ có hai hướng thôi. Có đường nào đi thẳng lên đâu. Mũi tên mà xoay thì có một lúc con la phải đi trên không khí."
-
-Cô tính ra, phần đông trước. Trước ba giờ, số thứ nhất nhỏ hơn không, sau đó thì lớn hơn không. Một con la nặng như thế không thể nhảy phắt từ số này sang số kia. Vậy phải có một lúc số ấy bằng không. "Mà trên đường này hai số đi liền với nhau. Ngang tám, lên bốn. Bên này được hai thì bên kia luôn được một. Số thứ nhất bằng không thì số thứ hai cũng bằng không."
-
-"Thế thì mũi tên còn lại gì?" giáo sư hỏi.
-
-"Chẳng còn gì ạ," Alice nói. "Một cái chấm. Nó ngắn dần, ngắn dần, *rồi* mới xoay được, vì cái chấm có chỉ về đâu đâu. Con la phải đứng yên. Nó không có cách nào khác."
-
-![Hình 3. Con đường nhìn từ trên xuống, và mũi tên của con la trước và sau ba giờ.](figs/3-arrow.svg)
-
-Rồi cô bật dậy, vì đã ba giờ sáu phút. "Tảng đá phẳng là chỗ ngoặt!" cô kêu lên và đi thẳng lên dốc. Cô không chạy. Cô có chín phút cho bốn trăm mét tuyết cứng, còn con la thì buộc phải đến đúng giờ.
-
-Cô đến trước nó một phút. Tảng đá to bằng cái bàn. Alice tựa vào đó, và dưới lớp tuyết, tay cô chạm phải một đường rãnh, như thể có ai đã khắc chữ. Nhưng tiếng chuông đã tới gần.
-
-Con la đi nhanh, rồi bớt nhanh. Mỗi giây một mét, rồi nửa mét, rồi một bước, rồi một bước ngắn. Chuông im. Có Lẽ đứng đó, mũi ở ngay trên tảng đá phẳng, và thở ra một hơi.
-
-Bốn bề im ắng.
-
-Alice mở khóa. Trong túi có một ổ bánh bọc vải, vẫn còn thơm mùi bếp. Cô đặt lá thư lên trên rồi cài khóa lại. Cô còn kịp giơ hai tay ra với con mèo.
-
-"Xuống đi," cô nói. "Mày có biết nó đi đâu đâu."
-
-Euclid đặt một chân lên cái túi. Nó biết cái túi có mùi gì, và với nó thế là đủ.
-
-Rồi mũi tên lại bắt đầu dài ra, về phía tây và lên cao. Chuông kêu một tiếng, và sương mù khép lại sau lưng con la.
-
-![Hình 4. Ba giờ mười lăm. Mũi tên bằng không, và khóa túi đã mở.](figs/4-bag.svg)
-
-::: {.play #mule-clock}
-![](figs/play-still.svg)
-
-**Giờ nó ở đâu?** Bạn chỉnh đồng hồ, và con la đi trên đường. Mũi tên cho biết nó đang đi về đâu và nhanh bao nhiêu. Có bốn việc, và ở việc cuối có người đứng đợi nhầm chỗ. Nếu chơi trên giấy, bạn vẽ một đường chữ chi có bốn chặng, mỗi chặng 9 xăng-ti-mét. Trên mỗi chặng, bạn đánh dấu chỗ của con la sau 3, 6, 9 và 12 phút: ở 0,9, 3,2, 5,8 và 8,1 xăng-ti-mét. Rồi bạn nói xem sau 15, 24 và 36 phút nó ở đâu, và nó đứng yên ở những chỗ nào.
-:::
+Oliver, giờ đã không còn mũ, nhìn dọc cái vòng từ số 1 đến số 3. Rốt cuộc cậu cũng phải đi hết vòng ấy để nhặt lại cái vành. Một con đường không có lấy một đoạn thẳng thì dài bao nhiêu, khi mọi cây thước trên đời đều thẳng?
 
 ## Bí mật toán học
 
-Con đường trên bản đồ là một đường kẻ. Chuyến đi của con la thì nhiều hơn thế. Với mỗi thời điểm $t$ nó cho ta một chỗ, vậy nó là một hàm số mà giá trị là một điểm:
+> Một **đường cong tham số hóa** trong $\mathbb R^n$ là một ánh xạ liên tục $\boldsymbol\gamma:[a;b]\to\mathbb R^n$, $\boldsymbol\gamma(t)=(\gamma_1(t),\dots,\gamma_n(t))$. **Vết** của nó là tập hợp mọi điểm của nó.
+>
+> **Vận tốc và tốc độ.** Nếu mỗi $\gamma_i$ có đạo hàm thì
+>
+> $$\begin{gathered}\boldsymbol\gamma'(t)=\lim_{h\to0}\frac{\boldsymbol\gamma(t+h)-\boldsymbol\gamma(t)}h\\=(\gamma_1'(t),\dots,\gamma_n'(t))\end{gathered}$$
+>
+> là vận tốc, và $\lVert\boldsymbol\gamma'(t)\rVert$ là tốc độ.
+>
+> **Khoảng cách không đổi.** Nếu $\lVert\boldsymbol\gamma(t)\rVert$ không đổi thì $\boldsymbol\gamma(t)\cdot\boldsymbol\gamma'(t)=0$ với mỗi $t$.
+>
+> **Chính quy.** Một đường cong có vận tốc liên tục là chính quy nếu $\boldsymbol\gamma'(t)\ne\mathbf 0$ với mỗi $t$. Khi đó ở mỗi thời điểm nó có tiếp tuyến đi qua $\boldsymbol\gamma(t)$ theo hướng của **vector tiếp tuyến đơn vị** $\mathbf T(t)=\boldsymbol\gamma'(t)/\lVert\boldsymbol\gamma'(t)\rVert$.
 
-$$\gamma(t)=(x(t),y(t))$$
+Cách đọc các ký hiệu: $\boldsymbol\gamma$ là chữ cái Hy Lạp gamma, ở đây chỉ cả quy tắc của chuyến đi. $\boldsymbol\gamma(t)$ là một vị trí, tức là một danh sách $n$ số, với $n=2$ trên bản đồ và $n=3$ trong không gian. Dấu phẩy nhỏ trên cao là đạo hàm, mỗi tọa độ một cái. Hai vạch đôi là độ dài của mũi tên, tức là chuẩn ở Chương 1. $\mathbf T$ là vận tốc chia cho độ dài của chính mình, nên chỉ còn cho biết hướng và có độ dài $1$.
 
-Đó là một **đường cong tham số**. Đường kẻ còn lại trên tuyết chỉ là **vết** của nó. Nếu con la đi lại đường ấy với một chuyến sắt trên lưng thì vết vẫn thế, còn đường cong thì đã khác.
+## Sổ tay của Alice
 
-Muốn tìm mũi tên, ta nhìn hai chỗ cách nhau một khoảng thời gian ngắn $h$, rồi chia bước đi giữa hai chỗ ấy cho $h$. Lấy giới hạn thì được đạo hàm của N1, tính riêng cho từng tọa độ. Đó là **vận tốc**, còn độ dài của nó là **tốc độ**:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đường cong tham số hóa | Mỗi thời điểm một vết phấn | Nói một vật ở đâu, và vào lúc nào |
+| Vết | Dải ruy băng không có phấn | Xem hình dạng, quên đồng hồ |
+| Vận tốc | Những chuyến ngắn dần, chia cho thời gian | Biết hướng và nhịp đi ở một thời điểm |
+| Tốc độ | Độ dài của mũi tên | Biết nhanh bao nhiêu, bất kể hướng nào |
+| Dây căng | Mũi tên vuông góc với dây | Dùng việc một độ dài không đổi |
+| Đường cong chính quy | Không đứng nghỉ nên không có gai | Yên tâm là có tiếp tuyến |
 
-$$\gamma'(t)=(x'(t),y'(t))\qquad\lVert\gamma'(t)\rVert=\sqrt{x'(t)^2+y'(t)^2}$$
+## Thử nghĩ xem
 
-Đường cong gọi là **chính quy** nếu mũi tên này không lúc nào bằng không. Khi ấy lúc nào nó cũng có một hướng, và trên vết không có chỗ nào nhọn. Chỗ nào mũi tên bằng không thì chuyện gì cũng có thể xảy ra. Bạn lấy $\gamma(t)=(t^2,t^3)$. Cả hai tọa độ đều trơn tru, không chê được, và vận tốc là $(2t,3t^2)$. Chỉ ở $t=0$ nó mới bằng không, và đúng ở đó vết có một mũi nhọn. Vậy một chuyến đi trơn tru vẫn có thể để lại một đường nhọn, nhưng chỉ ở chỗ người đi đứng yên.
+1. Một con ốc sên bò theo quy tắc $(1+3t;\ 2-4t)$. Tốc độ của ốc sên là bao nhiêu? Khi nào và ở đâu nó đi qua đường thẳng có số phía bắc bằng $0$?
+2. Một con bọ đi vòng theo $(\cos 2t;\ \sin 2t)$, con kia theo $(\cos t;\ \sin t)$. Hai con để lại cùng một vết. Chúng khác nhau ở điểm nào?
+3. Một con la đi theo $(t^2;\ t^4)$ với $t$ từ $-1$ đến $1$. Con la đi trên đường nào, và làm gì lúc $t=0$?
 
-Còn điểm chính giữa hai chỗ? Nó đúng khi người ta đi thẳng và đi đều. Con la không làm việc nào trong hai việc ấy.
-
-## Thử tại nhà: cuốn phim của một ngón tay
-
-Bạn đặt một tờ giấy lên bàn, bên cạnh là một chiếc đồng hồ kêu tích tắc. Vẽ một chữ Z thật to, không nhấc bút, và cứ mỗi tiếng tích lại chấm một chấm nhỏ. Làm một lần chậm, một lần nhanh hơn. Rồi nhìn vào hai góc. Lần nào các chấm cũng chen nhau ở đó, mà bạn có định thế đâu. Giờ bạn thử đi qua góc chữ Z mà không chậm lại. Lần nào góc cũng thành tròn.
-
-## Câu đố
-
-1. Một con quạ bay sao cho sau $t$ giờ nó ở chỗ $(3t,4t)$, tính bằng ki-lô-mét. Nó bay đi lúc chín giờ. Mười hai giờ trưa nó ở đâu, và nó bay nhanh bao nhiêu?
-2. Hai con kiến đi trên cùng một đường. Con thứ nhất ở $(t,t^2)$, con thứ hai ở $(t^3,t^6)$, cả hai từ $t=-1$ đến $t=1$. Chúng có để lại cùng một vết không? Con nào có lúc đứng yên, và ở đâu?
-3. Sau $t$ giây, một quả cầu tuyết ở chỗ $(t^2-6t,\ 2t^2-12t)$, tính bằng mét. Lúc nào nó đứng yên? Sau sáu giây nó ở đâu?
-
-::: answers
-**1.** Ở $(9,12)$. Vận tốc là $(3,4)$, vậy mỗi giờ nó bay 5 ki-lô-mét. **2.** Cùng một vết, vì $(t^3)^2=t^6$. Vận tốc của con thứ nhất là $(1,2t)$, không lúc nào bằng không. Con thứ hai đứng yên lúc $t=0$, tại điểm $(0,0)$. Ở đó đường vẫn trơn tru, nên nhìn trên tuyết thì không ai biết. **3.** Vận tốc là $(2t-6,4t-12)$, và cả hai số bằng không lúc $t=3$, tại $(-9,-18)$. Sau sáu giây nó về đúng chỗ ban đầu. Có người đã ném nó ngược dốc.
+::: {.answers}
+**Lời giải.** 1. Vận tốc lúc nào cũng là $(3;-4)$, nên tốc độ là $\sqrt{9+16}=5$. Số phía bắc bằng $0$ khi $2-4t=0$, tức là lúc $t=\frac12$, và vị trí là $(2{,}5;\ 0)$. 2. Vận tốc của con thứ nhất là $(-2\sin2t;\ 2\cos2t)$, dài $2$, còn tốc độ của con thứ hai là $1$. Con thứ nhất đi hết vòng trong thời gian $\pi$, con thứ hai trong $2\pi$. 3. Số phía bắc là bình phương của số phía đông, nên con la ở trên đường cong $y=x^2$, và chỉ ở nửa bên phải, vì $t^2$ không bao giờ âm. Con la đi xuống đến $(0;0)$, đứng yên một khoảnh khắc, rồi đi ngược lên theo đúng lối cũ.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Con la thật không đi theo công thức, và không có hai chặng nào của nó giống hệt nhau. Con la thật cũng có thể đi qua chỗ ngoặt mà không đứng lại. Nó có bốn chân, và nó đặt chân theo một khúc cong nhỏ mà trên bản đồ ta không thấy. Con đường trong truyện thì ngoặt mà không cong chút nào, và ở đó việc dừng lại không phải là thói quen. Chuyến đi nào có vận tốc ở mọi lúc thì đến một chỗ ngoặt như thế, vận tốc phải bằng không.
+**Điểm nằm giữa hai đường đang chạy.** Tháng Mười năm 1666, Isaac Newton viết một tập nhỏ về chuyển động và đường cong. Trong đó đường cong được vẽ bởi một điểm đang chuyển động. Có hai đường thẳng chạy, một đường cho vị trí theo chiều ngang, đường kia cho vị trí theo chiều lên, và điểm là chỗ chúng gặp nhau. Những đại lượng trôi theo thời gian ông gọi là fluent, tốc độ của chúng ông gọi là fluxion. Lấy tốc độ đi lên chia cho tốc độ đi ngang, ông được hướng của tiếp tuyến. Nhiều nhà toán học đã đọc tập giấy này, nhưng hồi đó nó không được in. Như vậy chuyện hai tọa độ dùng chung một chiếc đồng hồ cũng lâu đời như chính phép tính vi phân và tích phân.
 
-Còn một điều nữa. Lọ mứt rỉ không nhỏ giọt đều suốt một tiếng đồng hồ. Lọ càng vơi thì giọt càng thưa.
-
-## Trên bến tàu
-
-Buổi tối, hai anh em ngồi trên một cái thùng trong chuồng la và nghe ngóng tiếng chuông. Alice viết bốn dòng vào sổ vẽ, bên dưới những giọt mứt.
-
-::: verse
-| Rẽ tây rồi lại rẽ đông,
-| giữa hai ngả ấy là không có gì.
-| Cho nên dù có vội đi,
-| chỗ nào đường ngoặt, chân thì đứng yên.
-:::
-
-Bảy giờ mười lăm con la về, trong bóng tối, cùng với con mèo. Cái túi rỗng. À không, không hẳn là rỗng. Trong túi có lá thư, gấp thêm một lần nữa, và nó có mùi cá hun khói. Euclid cũng thế.
-
-*Bạn là ai? Bạn cần gì?* nét chữ đẹp của Alice hỏi. Bên dưới có người đã viết bằng một mẩu than. Chữ to, và chữ nào trông cũng như được nện vào chỗ bằng búa.
-
-*DÂY. D.*
-
-"Đây là trả lời câu thứ hai," Oliver nói.
-
-"Cả hai câu chứ," Alice nói. "D."
-
-Hai người chỉ thì thầm, nhưng ban đêm chuồng la yên tĩnh lắm. Barsev đứng ở cửa, tay cầm đèn. Ông chìa tay ra, và Alice đưa lá thư cho ông. Ông đọc ba chữ cái, rồi một chữ cái, mà đọc rất lâu.
-
-"Con la viết chữ rõ thật ạ," Oliver dè dặt nói.
-
-Barsev gấp tờ giấy lại, cất vào trong mũ. "Trên lòng chảo, đường chỉ rộng bằng con la," ông nói. "Ngày trước có một sợi dây để vịn. Ba năm trước nó rơi xuống, và chẳng ai mắc lại." Ông treo đèn lên và bắt đầu chải lông cho con la, dù nó đang sạch. "Nó không cần dây. Ta thì cần. Nên nó đi, còn ta thì không."
-
-"Thế D. là ai ạ?" Alice hỏi.
-
-"Ngủ ngon," Barsev nói.
-
-Hai người gần ra đến cửa thì ông còn nói thêm một câu. Ông nói với con la. "Edmund ở ngay lán bên, có cả xe trượt," ông nói. "Ông ta có dây. Bán theo mét."
-
-"Phải cần bao nhiêu mét ạ?" Oliver hỏi.
-
-Cái bàn chải ngừng lại một thoáng. "Hết cả vòng ấy," Barsev nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đang làm việc hôm nay · Cái máy phải đi qua chỗ ngoặt**
-
-Máy phay cắt kim loại thành chi tiết, và những động cơ nhỏ đưa mũi dao đi theo từng đoạn thẳng. Ở chỗ hai đoạn gặp nhau, hướng đi đổi tức thì, mà không máy thật nào làm được thế khi đang chạy hết tốc độ. Động cơ có thể bị trượt mất vài bước, và chi tiết hỏng. Năm 2011, Sonny Jeon viết về chuyện này cho Grbl, một chương trình miễn phí điều khiển loại máy ấy. Ông so sánh với một chiếc xe đua trên con đường chỉ rộng bằng chiếc xe: đến mỗi chỗ ngoặt nó gần như phải dừng hẳn. Theo cách của ông, máy tưởng tượng một vòng tròn nhỏ đặt vào chỗ ngoặt, và vòng tròn ấy cho biết được phép đi nhanh bao nhiêu.
-
-*Nguồn: bài viết của S. Jeon về cách Grbl xử lý chỗ ngoặt, trang One Hoss Shay, ngày 24 tháng 9 năm 2011.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào · Cái điểm giữa hai đường đang chạy**
-
-Tháng Mười năm 1666, Isaac Newton viết một tập nhỏ về chuyển động. Ở đó, đường cong không phải là một vật nằm sẵn. Có một điểm vẽ ra nó. Hai đường thẳng cùng chạy, một đường cho biết chỗ theo chiều ngang, một đường cho biết chỗ theo chiều dọc, và điểm nằm ở nơi chúng gặp nhau. Các đại lượng thay đổi gọi là "fluent", tức là thứ đang chảy. Tốc độ của chúng gọi là "fluxion", một theo chiều ngang, một theo chiều dọc, và cả hai cùng cho biết hướng của đường cong. Nhiều nhà toán học được xem tập giấy ấy, nhưng hồi đó nó không được in. Nhà xuất bản của Isaac Barrow đã phá sản, và từ đấy các nhà xuất bản ngại sách toán.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, bài về lịch sử của giải tích, MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 3.2, *Cần bao nhiêu dây?*. Edmund bán theo mét và không nhận hàng trả lại, mà cứ thêm một cái cọc thì đường lại dài ra.
-
-**Quay lại:** N1 7.1, nơi tốc độ là con số mà nhiều bước ngắn dẫn tới. Ở đây nó có thêm một hướng. Và trong N2 1.1, *Một nơi không phải một bước*, chính Barsev là người đứng nhầm mái nhà.
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân thường): *"Oliver thân mến, ở đây người ta chỉ được phát mũi tên, mỗi chỗ một cái, rồi phải tự tìm ra ba giờ con la ở đâu. Nhiều người đến muộn. Edmund & Sons, chi nhánh Lát Nữa."*
-
-**Trong Math3 Handbook:** N2, mục 3.1, các định nghĩa `def:parametrized-curve`, `def:cur-velocity`, `def:regular-curve` và lời cảnh báo `pit:cur-smooth-corner`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "A history of the calculus", MacTutor History of Mathematics Archive.*

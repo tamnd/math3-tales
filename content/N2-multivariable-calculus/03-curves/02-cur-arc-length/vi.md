@@ -1,212 +1,165 @@
 ---
-title: Cần bao nhiêu dây?
+title: Sợi dây và vệt phấn
+form: 2
+quote: "Bảy mét rưỡi thì ai dùng cũng đủ."
+by: "Oliver, lần đầu đến cửa hàng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Có ai đó ở phía bên kia núi đã trả lời lá thư trong túi con la. Trả lời đúng một chữ, "Dây", và một chữ cái, D. Sợi dây ấy là của phần đường thứ hai, phần đi ngang quanh một lòng chảo sâu và chỉ rộng bằng con la. Không có gì để vịn thì Barsev không đi qua đó. Ở lán bên có Edmund với chiếc xe trượt, và ông ta bán dây theo mét.
+Trên bánh xe bên trái có một cái đinh nhô ra, ngay ở vành, và cái đinh ấy biết vẽ lên tường. Bác Barsev, người dắt la mà bước nào cũng bắt đầu từ chỗ mình đang đứng, biết chuyện này từ nhiều năm nay và chẳng để tâm. Nhưng hôm nay chiếc xe lăn qua dãy chuồng dài vừa quét vôi trắng, và khi xe đi khỏi thì trên tường còn lại một hình vòm màu xám, đẹp như cửa nhà thờ lớn.
+
+Perhaps, con la của bác, ngoái lại nhìn một lần rồi đi tiếp. Bác Barsev nhìn lâu hơn. Bác bảo cái vòm này phải giữ lại, phải đóng một sợi dây màu cam dọc theo nét vẽ, từ chân này sang chân kia. "Thế thì phải mua bao nhiêu dây?"
+
+Bánh xe có bán kính đúng một mét. Vậy sau một vòng nó lăn được $2\pi\approx6{,}28$ mét trên mặt đất, và hai chân vòm cách nhau chừng ấy. Đỉnh vòm cao hai mét. Oliver muốn về trước bữa trưa nên đóng ba cái đinh, mỗi chân một cái, trên đỉnh một cái, rồi kéo một sợi chỉ thật căng từ đinh này sang đinh kia.
+
+![Hình 1. Cái đinh trên bánh xe vẽ nên hình vòm. Với ba cái đinh, hai ở chân và một ở đỉnh, sợi chỉ thẳng rời khỏi nét vẽ hai lần.](figs/01-vi.svg)
+
+Mỗi nửa đi ngang $\pi$ mét và đi lên $2$ mét, nên dài $\sqrt{\pi^2+2^2}\approx3{,}72$ mét. Cả hai nửa là $7{,}45$ mét. Oliver mua về, đóng dây vào ba cái đinh. Ở hai bên đỉnh, sợi dây thẳng đuột. Nét vẽ bên cạnh thì không.
+
+## Oliver đi mua dây
+
+Thế là cậu đóng thêm hai cái đinh, mỗi bên một cái, ở chỗ bánh xe quay được một phần tư vòng và ba phần tư vòng. Bây giờ dây phải đi qua cả hai chỗ ấy, và dây bị thiếu. Cậu quay lại cửa hàng.
+
+Vì sao dây nhất định phải thiếu? Giữa hai cái đinh, sợi dây đi thẳng. Đóng thêm một cái đinh thứ ba vào giữa, lệch sang bên một chút, thì dây phải đi vòng qua đó. Mà đi vòng thì không bao giờ ngắn hơn đi thẳng. Đó là bất đẳng thức tam giác ở Chương 1. Cho nên mỗi cái đinh mới chỉ có thể đòi thêm dây, không bao giờ trả lại dây.
+
+| Số đoạn thẳng | Số mét dây | Thêm so với trước |
+|---:|---:|---:|
+| 1 | 6,283 | |
+| 2 | 7,448 | 1,165 |
+| 4 | 7,820 | 0,371 |
+| 8 | 7,951 | 0,131 |
+| 16 | 7,987 | 0,037 |
+| 32 | 7,997 | 0,010 |
+
+Các cái đinh đứng ở những phần bằng nhau của vòng quay. Các số trong bảng đều được tính bằng định lý Pythagoras, như cách vừa tính dòng thứ hai.
+
+![Hình 2. Vẫn hình vòm ấy với 1, 2, 4 và 8 đoạn thẳng. Khe hở giữa dây và nét vẽ hẹp lại rất nhanh.](figs/02-vi.svg)
+
+Đến lần thứ tư, ông chủ cửa hàng hỏi Oliver có muốn ngồi nghỉ một lát không. Oliver nói cậu không hiểu. Lần nào dây cũng dài thêm. Tại sao cậu không phải mua hết cả cửa hàng?
+
+Hãy nhìn cột cuối. Mỗi lần thêm đều ít hơn lần trước, chẳng mấy chốc chỉ còn khoảng một phần tư. Giáo sư Abel, vừa đến xem bức tường, hỏi bao nhiêu mét thì đủ cho mọi sợi dây mà Oliver có thể đóng được. Mười, Oliver đáp. Chín có đủ không? Tám rưỡi thì sao? Hai thầy trò cứ thế hạ dần, và hình như đến 8 thì phải dừng. Có 8 mét thì sợi dây nào trong bảng cũng làm được. Có 7,99 mét thì sợi cuối cùng không làm được.
+
+Từ đó từ "dài" có nghĩa rõ ràng. **Độ dài** của một con đường cong là số nhỏ nhất mà không sợi dây nào, kéo thẳng từ chỗ này sang chỗ kia dọc theo con đường, vượt qua được. Dây thì thẳng, thước nào cũng đo được. Con đường thì không thẳng, và nó nhận độ dài của mình từ những sợi dây.
+
+::: {.verse}
+**Sợi dây**
+
+| Oliver vác dây về,
+|     Đóng thêm đinh nữa lại chê ngắn rồi.
+| Mua thêm cho đủ dây thôi,
+|     Đóng thêm đinh nữa lại ngồi thở ra.
+|
+| Chủ hàng hỏi nhỏ: "Bao xa?"
+|     Thầy cười: "Tám mét chắc là đủ dây.
+| Bao nhiêu đinh nữa vào đây,
+|     Dây căng đến mấy chẳng đầy tám đâu."
 :::
 
-Sáng thứ Ba, họ đứng ở đỉnh con dốc chữ chi và người nọ níu người kia.
+## Cũng con số ấy, tính từ tốc độ
 
-Trước mặt họ, ngọn núi thiếu mất một miếng. Trông như có ai cắn một miếng thật to, mà cắn rất gọn. Vách núi trắng và nhẵn đi xuống mãi, cho đến khi nó thành màu xanh, còn dưới màu xanh thì chẳng thấy gì nữa. Con đường men theo vách ấy. Nó đi về bên trái, nhỏ dần, vòng qua tận trong cùng, rồi kết thúc ở phía bên kia, ngay trước mặt họ.
+Đến lúc này mới chỉ là hình như bằng 8. Để cho chắc, Alice không hỏi bức tường nữa mà hỏi cái đinh. Cái đinh đi nhanh bao nhiêu?
 
-"Có xa đâu," Oliver nói. "Anh nhìn thấy đầu kia rồi." Cậu ném một quả cầu tuyết sang đó. Quả cầu tuyết bay rất đẹp, rồi nó rơi rất lâu, và chẳng ai nghe thấy nó tới nơi.
+Cho thời gian $t$ là góc mà bánh xe đã quay, như vậy cả vòng là $t=2\pi$. Khi vòng quay bắt đầu, đinh ở dưới cùng. Vị trí của đinh là $(t-\sin t;\ 1-\cos t)$: trục bánh xe đã lăn đi một đoạn $t$ và cao một mét, còn cái đinh thì đi quanh trục. Theo bài trước, mỗi tọa độ của vận tốc là một đạo hàm. Vận tốc là $(1-\cos t;\ \sin t)$.
 
-Giáo sư mang theo tấm bản đồ của Sevlumma. "Từ đầu này sang đầu kia là bốn trăm mét," ông nói.
+| Bánh xe quay | chưa quay | 1/4 vòng | 1/2 vòng | 3/4 vòng | cả vòng |
+|---|---:|---:|---:|---:|---:|
+| Vận tốc | $(0;0)$ | $(1;1)$ | $(2;0)$ | $(1;-1)$ | $(0;0)$ |
+| Tốc độ | 0 | 1,41 | 2 | 1,41 | 0 |
 
-"Vậy là bốn trăm mét dây," Oliver nói.
+Cái đinh trên bánh xe đang lăn đứng yên đúng lúc chạm đất, và ở trên đỉnh thì đi nhanh gấp đôi chiếc xe. Độ dài của vận tốc là $\sqrt{(1-\cos t)^2+\sin^2t}=\sqrt{2-2\cos t}$, và cũng chính là $2\sin\frac t2$, theo công thức góc nhân đôi ở N1.
 
-Alice đang vẽ vách đá. Trong đá, bên cạnh đường, vẫn còn những cái lỗ của hàng cọc cũ. "Dây của anh treo ở đâu?" cô hỏi.
+Tốc độ thì liên quan gì đến độ dài? Trong một khoảng thời gian ngắn $\Delta t$, cái đinh đi được khoảng tốc độ nhân với $\Delta t$. Đó là diện tích của một tấm ván mỏng, cao bằng tốc độ và rộng bằng $\Delta t$. Xếp mọi tấm ván cạnh nhau thì được diện tích dưới đường cong tốc độ, tức là một tích phân, như ở N1 Chương 9. Ở đây tính được chính xác:
 
-"Từ đây sang kia." Oliver giơ tay chỉ. Cánh tay cậu thẳng băng, đúng như một sợi dây được kéo căng. Nó chỉ vào đầu kia của con đường. Nó cũng chỉ ra giữa lòng chảo, nơi không có đường mà cũng không có núi.
+$$\int_0^{2\pi}2\sin\frac t2\,dt=\Bigl[-4\cos\frac t2\Bigr]_0^{2\pi}=4+4=8.$$
 
-"À," Oliver nói. Cậu hạ tay xuống. "Thì... lũ chim sẽ có cái để vịn."
+![Hình 3. Tốc độ của cái đinh trong một vòng, với những tấm ván bên dưới. Mỗi tấm rộng Δt và cao bằng tốc độ. Cả diện tích dưới đường cong là 8.](figs/03-vi.svg)
 
-![Hình 1. Khúc Cua Dài. Đầu kia của con đường cách bốn trăm mét, nhưng không phải với người đi bộ.](figs/1-bowl.svg)
+Đúng tám mét, bằng bốn lần chiều cao bánh xe. Đường cong do một đường tròn vẽ ra, thế mà chẳng thấy $\pi$ ở đâu.
 
-## Những ô vuông của Edmund
+## Vì sao hai con số bằng nhau
 
-*Edmund & Sons, chi nhánh Vách Đá. Dây, Cọc, Lòng Can Đảm.* Trên xe trượt viết như thế. "Lòng can đảm hết hàng rồi," Edmund nói.
+Các sợi dây cho biết độ dài nghĩa là gì. Tốc độ cho biết phải tính thế nào. Cần có ai kiểm tra rằng cả hai cùng nói về một con số, và việc ấy gồm hai nửa.
 
-Dây nằm trên xe, cuộn lại cao bằng Alice. Mười mét nặng một ki-lô-gam. Phía trên treo một tấm biển in hẳn hoi. *Đã cắt là cắt. Không nhận lại hàng.*
+**Không sợi dây nào dài hơn tích phân.** Lấy một đoạn dây thẳng, từ đinh này sang đinh kia. Cái đinh trên bánh xe cũng đi từ chỗ này sang chỗ kia, bằng rất nhiều bước nhỏ. Nối mọi bước nhỏ ấy lại thì cũng đến đúng nơi mà đoạn thẳng đến, chỉ là có gấp khúc. Vì thế đoạn thẳng dài nhất cũng chỉ bằng tất cả các bước nhỏ cộng lại, mà đó chính là thứ tích phân cộng.
 
-"Đi đường thường thì nó chở được một trăm ki-lô-gam," Barsev nói và nhìn con la của mình. "Đường trên lòng chảo không phải đường thường. Thừa mét nào là nó chở không công mét ấy."
+**Dây khéo thì sát đến đâu cũng được.** Bây giờ hãy chia thời gian thành những khoảng ngắn đến mức trong mỗi khoảng, vận tốc thay đổi không quá một số rất nhỏ $\varepsilon$. Có thể chọn một độ ngắn dùng được cho cả con đường cùng lúc, đó là tính liên tục đều ở Chương 2. Trong mỗi khoảng như vậy, cái đinh đi gần như thẳng. Vì thế đoạn dây thẳng hụt nhiều nhất khoảng $2\varepsilon$ trên mỗi đơn vị thời gian, một phần do vận tốc thay đổi, một phần do tốc độ thay đổi. Cả vòng, dây hụt nhiều nhất $2\varepsilon\cdot2\pi$. Bạn chọn $\varepsilon$ nhỏ bao nhiêu thì phần hụt cũng nhỏ theo bấy nhiêu.
 
-"Thế thiếu một mét ạ?" Alice hỏi.
+![Hình 4. Ba mẩu của cùng một con đường, trong thời gian ngắn dần. Mẩu càng ngắn, các mũi tên càng ít xoay, và sợi dây thẳng càng ít bị hụt.](figs/04-vi.svg)
 
-"Là một cái hố," Barsev nói.
+Ta đã dùng hai điều kiện: có vận tốc, và vận tốc không có bước nhảy, kể cả ở hai đầu. Nếu con đường có vài góc gãy, ta đo từng mẩu giữa các góc rồi cộng lại.
 
-Vậy là phải có con số đúng. Edmund thì đã biết rồi. Ông ta trải bản đồ lên một cái thùng và đặt cây bút chì vàng lên trên. "Bản đồ có ô vuông," ông ta nói. "Mỗi ô một trăm mét. Đường đi sang trái ba ô, rồi quay lại ba ô, và đi lên bốn ô. Ba, ba và bốn. Một nghìn mét."
+## Những ngọn đồi là đồ thị
 
-"Nhưng nó đi xiên mà," Alice nói. "Nó có đi theo cạnh ô vuông đâu."
+Nếu con đường là đồ thị của một hàm số $f$, ta đi về đông với tốc độ $1$ và đi lên với tốc độ $f'(x)$. Vì thế dưới dấu tích phân là $\sqrt{1+f'(x)^2}$. Sau chuồng la, bác Barsev có một con dốc như vậy, cao $\frac23x^{3/2}$ ở khoảng cách $x$, từ $0$ đến $3$ mét. Độ dốc của nó là $\sqrt x$, nên độ dài là tích phân của $\sqrt{1+x}$:
 
-"Vậy ta lấy ô nhỏ hơn." Edmund vẽ những bậc thang dọc theo đường, trái rồi lên, trái rồi lên, sau đó phải rồi lên. Những bậc tiếp theo nhỏ hơn, rồi nhỏ đến mức người ta tưởng chúng chính là con đường. "Sang trái cả thảy ba. Quay lại ba. Lên bốn. Một nghìn. Cô cậu làm bậc nhỏ bằng con bọ chét cũng được, vẫn cứ một nghìn. Tôi gọi đó là một con số vững vàng. Mà một nghìn mét nặng một trăm ki-lô-gam, đúng bằng sức chở của một con la. Tôi gọi đó là điềm lành."
+$$\int_0^3\sqrt{1+x}\,dx=\tfrac23\bigl(4^{3/2}-1\bigr)=\tfrac{14}3\approx4{,}67.$$
 
-Trông nó vững vàng thật. Giáo sư bỏ kính ra rồi lại đeo kính vào. "Cầu thang này đẹp lắm," ông nói.
+Sợi chỉ kéo thẳng từ chân dốc lên đỉnh dốc dài $\sqrt{3^2+(2\sqrt3)^2}=\sqrt{21}\approx4{,}58$ mét. Nó ngắn hơn, đúng như phải thế, nhưng không ngắn hơn nhiều.
 
-## Thêm một cái cọc
+Đừng quen với sự may mắn này. Dưới dấu căn thường là một biểu thức mà người ta không viết nổi nguyên hàm bằng những hàm số đã biết. Đường đua hình bầu dục $(2\cos t;\ \sin t)$ là như vậy, và một vòng của nó dài khoảng $9{,}69$. Con số ấy do máy cộng những tấm ván mỏng mà ra.
 
-Alice làm bằng kim và chỉ đỏ. Mỗi cái cọc là một cây kim cô cắm lên bản đồ, đúng trên con đường, và giữa hai cây kim cô kéo sợi chỉ cho căng. Cô cũng không phải trông vào thước. Cạnh mỗi đường khó trên bản đồ, Sevlumma đều ghi một quy tắc, phòng khi bản đồ bị ướt. Cạnh Khúc Cua Dài có quy tắc này, tính bằng trăm mét:
+## Con đường không cửa hàng nào đủ dây
 
-$$x=3t^2,\qquad y=3t-t^3,\qquad\text{với } t \text{ từ } -1 \text{ đến } 1$$
+"Vậy con đường nào cũng có độ dài," Oliver nói. Cậu đã bắt đầu thấy mến số 8. Giáo sư vẽ một thứ gì đó vào giữa hai thanh gỗ chụm đầu, và không nói một lời.
 
-Đưa vào một số $t$, ta nhận được một chỗ trên đường. Ở $-1$ là đầu đường, ở $1$ là cuối đường, còn ở $0$ là trong cùng khúc cua. Phần còn lại là việc của Pythagoras, hết đoạn chỉ này đến đoạn chỉ khác.
+![Hình 5. Con đường t·sin(1/t) lên xuống giữa hai đường thẳng. Hình được kéo ngang ra nhiều lần. Gần số 0, hình vẽ không đủ chỗ cho tất cả các đỉnh của nó.](figs/05-vi.svg)
 
-Mỗi đầu một cây kim: bốn trăm mét. Thêm một cây ở trong cùng khúc cua, và sợi chỉ đi vào rồi đi ra. "Bảy trăm hai mươi mốt," Alice nói. "Mà ở giữa mỗi đoạn, dây vẫn còn cách đường bảy mươi ba mét."
+Đó là đồ thị của $t\sin\frac1t$ với $t$ từ $0$ đến $1$, và có giá trị $0$ tại $0$. Nó không có bước nhảy, cả hình nằm gọn trên một tờ giấy. Nó chạm vào hai thanh gỗ hết lần này đến lần khác. Lần chạm thứ $k$ ở chỗ $t=\frac2{(2k+1)\pi}$, và ở đó con đường cách đường giữa đúng bằng chừng ấy. Đi từ đường giữa ra thanh gỗ rồi quay về, con đường phải dài hơn hai lần độ cao này. Vì thế cả con đường dài hơn tổng của mọi độ cao. Mà các độ cao ấy giống như $\frac13+\frac15+\frac17+\dots$, tổng mà N1 Chương 3 đã cho thấy là vượt qua mọi số.
 
-"Tay phải dài lắm mới vịn được," Oliver nói.
+| Tổng các độ cao vượt quá | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| sau bấy nhiêu lần chạm | 23 | 555 | 12 852 | 297 408 |
 
-"Phải có cọc," Edmund nói. Cọc ông ta cũng bán.
+Tổng lớn lên rất chậm, nhưng không dừng lại. Ai nêu ra một số nào thì dọc theo hình vẽ bé nhỏ này cũng có một sợi dây dài hơn số ấy. Con đường như vậy không có độ dài. Khi $t$ về $0$, vận tốc của nó không có giới hạn, nên điều kiện ở mục trước bị hỏng, chỉ ở đúng một đầu này thôi.
 
-Với bốn đoạn thì được 780 mét, và chỗ tệ nhất dây cách đường mười chín mét. Với tám đoạn thì được 795 mét, và chỉ còn cách năm mét. Sợi chỉ nằm lên con đường mỗi lúc một khéo hơn, và lần nào Alice cũng phải nhả thêm ra một ít.
+## Con đường đã đi
 
-![Hình 2. Sợi dây khi có hai, bốn và tám đoạn.](figs/2-pegs.svg)
+![Hình 6. Dây thẳng cho biết ý nghĩa, tốc độ cho biết cách tính.](figs/06-vi.svg)
 
-Rồi cô đặt cuộn chỉ xuống.
-
-"Nó lại dài ra," cô nói. "Mà nó *buộc phải* dài ra. Thêm một cọc thì một cạnh thành hai cạnh, và đi qua một chỗ thứ ba có bao giờ ngắn hơn đâu. Vậy mỗi mét một cọc thì dài hơn nữa. Rồi mỗi xăng-ti-mét một cọc. Nó không dừng lại bao giờ!" Mặt cô hơi tái đi. "Cái gì lần nào cũng dài ra thì muốn dài bao nhiêu cũng được. Phải lấy hết dây trên đời, mà con la phải chở."
-
-Edmund đẩy cuộn dây thứ hai ra phía trước. "Trong kho tôi vẫn còn," ông ta nói rất ân cần.
-
-Alice có đúng không? Mỗi cái cọc mới làm dây dài thêm, và lúc nào cũng còn chỗ cho một cọc nữa. Vậy có phải rồi nó sẽ dài hơn mọi con số không?
-
-## Quãng đường của con la
-
-Oliver không nghe hết. Cậu vừa đứng ở cổng với Barsev, vì giờ này người ta nhìn thấy một vật đen và một vật nâu đi lên núi.
-
-"Khúc Cua Dài thì nó đi mất bao lâu ạ?" cậu hỏi.
-
-"Ba rưỡi nó vào," Barsev nói. "Bốn giờ kém mười sáu nó ra. Đường bằng thì mỗi giây một mét. Hơn thế thì nó chẳng làm cho ai."
-
-"Mười bốn phút," Oliver nói. Cậu đếm ngón tay. Rồi cậu quay lại, nhìn tấm bản đồ, nhìn những cây kim, và nhìn Alice. "Nhưng mà nó có dừng chứ," cậu nói.
-
-"Sao lại thế?"
-
-"Vì nó ra được! Em xem này." Cậu đặt một ngón tay lên một cây kim, ngón khác lên cây kim tiếp theo. "Dây đi từ cọc này sang cọc kia. Nó cũng đi từ cọc này sang cọc kia. Có điều dây thì đi thẳng, còn nó đi vòng. Vậy trên đoạn này, quãng đường nó đi ít ra cũng bằng đoạn dây. Đoạn sau cũng thế. Đoạn *nào* cũng thế. Vậy cộng hết lại cũng thế, và ông ấy bán cho em bao nhiêu cọc anh cũng mặc. Dây không thể dài hơn quãng đường con la đi. Mà nó đi hết mười bốn phút, thế là nhiều nhất tám trăm bốn mươi mét. Anh chưa thấy con la nào dài vô tận cả."
-
-Không ai nói gì. Tay Edmund vẫn đặt trên cuộn dây thứ hai.
-
-"Nó cứ dài ra mãi," Alice nói chậm rãi, "mà không bao giờ vượt qua. Như nước trong âu thuyền." Mặt cô hồng trở lại. "Thế thì phải có một số nhỏ nhất mà nó không vượt qua được. Đóng bao nhiêu cọc cũng không vượt."
-
-"Vậy cháu gọi con số ấy là gì?" giáo sư hỏi.
-
-Cô nhìn sợi chỉ đỏ. Nó nằm trên con đường khéo đến nỗi gần như chẳng thấy đường đâu nữa.
-
-"Độ dài," cô nói. "*Chính nó* là độ dài. Cháu cứ thắc mắc mãi, một thứ cong queo thì độ dài nghĩa là gì. Đâu có đặt thước lên được. Chỉ đặt được nhiều cái thước nhỏ, rồi xem chúng không vượt qua được số nào."
-
-"Tôi không bán 'một số nhỏ nhất'," Edmund nói. "Tôi bán mét. Bao nhiêu mét?"
-
-Chỗ này thì ông ta đúng. Nhưng trong sổ vẽ của Alice còn những giọt mứt hôm qua, và cả mũi tên. Trong một khoảng thời gian ngắn, quãng đường đi được là độ dài mũi tên nhân với thời gian. Vậy chỉ cần cộng độ dài của các mũi tên lại, cho mọi lúc từ $-1$ đến $1$. Mũi tên thì dễ tìm, nó là $(6t,\ 3-3t^2)$. Độ dài của nó là một cái căn, và cô thở dài vì có nhiều bình phương quá. Rồi cái căn biến mất.
-
-$$\sqrt{36t^2+(3-3t^2)^2}=\sqrt{(3+3t^2)^2}=3+3t^2$$
-
-"Bà ấy cũng không thích căn," Oliver nói. Cậu nói về Sevlumma.
-
-$$\int_{-1}^{1}(3+3t^2)\,dt=\bigl[\,3t+t^3\,\bigr]_{-1}^{1}=4-(-4)=8$$
-
-"Tám trăm mét," Alice nói. "Không hơn một mét nào. Mà với 32 đoạn thì đã được bảy trăm chín mươi chín mét bảy mươi, và chỗ tệ nhất dây chỉ cách đường ba mươi xăng-ti-mét. Tay bác Barsev dài hơn thế."
-
-"Tám trăm," Oliver nói với Edmund. "Còn cọc thì mai chúng cháu mới bảo, vì bao nhiêu cũng thế thôi. Đóng mấy cọc cũng đủ dây."
-
-Edmund vẫn chưa nhấc bút khỏi số một nghìn. "Nhưng bậc thang của tôi nằm trên đường khéo có kém gì sợi chỉ của cô đâu," ông ta nói. "Còn khéo hơn."
-
-Đúng là thế, và cả bọn lại cúi xuống tấm bản đồ. Alice phải nghĩ một lúc. "Mấy cái góc của bác thò ra ngoài," cô nói. "Cứ hai góc thì có một góc chẳng nằm trên đường. Đường đi xiên, còn bác thì đi ngang rồi đi lên, thế bao giờ cũng dài hơn, nhỏ bằng con bọ chét cũng vẫn dài hơn. Bác nằm *gần* con đường. Nhưng không lúc nào bác đi theo hướng nó đi."
-
-"Đó là cách đi của người ngăn nắp," Edmund nói.
-
-"Ngăn nắp tốn hai trăm mét," Oliver nói.
-
-![Hình 3. Hai cái cầu thang dọc theo đường. Cái nào cũng dài một nghìn mét, và bậc có nhỏ hơn nữa cũng không ngắn đi.](figs/3-stairs.svg)
-
-::: {.play #long-rope}
-![](figs/play-still.svg)
-
-**Cọc cho Khúc Cua Dài.** Bạn đóng cọc vào đá, và dây đi thẳng từ cọc này sang cọc kia. Bạn thấy dây dài bao nhiêu, và ở chỗ tệ nhất nó cách đường bao xa. Có bốn việc, và việc cuối là của Edmund. Nếu chơi trên giấy, bạn vẽ Khúc Cua Dài qua các điểm $(3,\pm2)$, $(1{,}69,\pm1{,}83)$, $(0{,}75,\pm1{,}38)$, $(0{,}19,\pm0{,}73)$ và $(0,0)$. Rồi bạn đặt một sợi chỉ qua vài điểm trong số đó và đo: lần đầu qua ba điểm, lần sau năm điểm, rồi chín điểm.
-:::
+Đến trưa, sợi dây màu cam đã nằm trên tường, tám mét cả thảy, với nhiều đinh đến mức bức tường trông như có một dải lông nhím. Bác Barsev đi chậm rãi dọc theo sợi dây và muốn biết sau đúng một mét thì mình ở đâu. Rồi sau hai mét. Có thể đặt cột cây số lên một con đường không mang theo giờ giấc nào không?
 
 ## Bí mật toán học
 
-Với đường cong $\gamma$ trên $[a,b]$, ta chọn vài thời điểm $a=t_0<t_1<\dots<t_m=b$ rồi nối các chỗ ấy bằng những đoạn thẳng. Thêm một thời điểm không bao giờ làm sợi dây này ngắn đi, đó là nhờ bất đẳng thức tam giác. **Độ dài cung** là số nhỏ nhất mà không sợi dây nào như thế vượt qua được:
+> Cho đường cong $\boldsymbol\gamma:[a;b]\to\mathbb R^n$. Với các thời điểm $a=t_0<t_1<\dots<t_m=b$, sợi dây đi qua các vị trí tương ứng dài
+>
+> $$\sum_{k=1}^m\lVert\boldsymbol\gamma(t_k)-\boldsymbol\gamma(t_{k-1})\rVert.$$
+>
+> **Độ dài** $L(\boldsymbol\gamma)$ là số nhỏ nhất không bé hơn bất kỳ tổng nào như vậy, với mọi cách chọn các thời điểm. Nếu không có số nào như thế thì độ dài là vô hạn.
+>
+> **Định lý.** Nếu vận tốc $\boldsymbol\gamma'$ tồn tại và liên tục trên cả đoạn $[a;b]$ thì độ dài hữu hạn và
+>
+> $$L(\boldsymbol\gamma)=\int_a^b\lVert\boldsymbol\gamma'(t)\rVert\,dt.$$
+>
+> **Với đồ thị** $y=f(x)$ trên $[a;b]$ mà $f'$ liên tục, độ dài là $\int_a^b\sqrt{1+f'(x)^2}\,dx$.
 
-$$L=\sup\ \sum_{i=1}^{m}\lVert\gamma(t_i)-\gamma(t_{i-1})\rVert$$
+Cách đọc các ký hiệu: $t_0$ đến $t_m$ là thời điểm của các cái đinh, và $m$ là số đoạn thẳng. Hai vạch đôi bao quanh hiệu của hai vị trí là khoảng cách thẳng giữa chúng. $\sum$ cộng các khoảng cách ấy lại. Trong tích phân, hai vạch đôi bao quanh vận tốc nên ở đó chúng là tốc độ, và $\lVert\boldsymbol\gamma'(t)\rVert\,dt$ là diện tích của một tấm ván rất mỏng.
 
-Nếu $\gamma$ có vận tốc liên tục thì có một số như thế, và nó là tích phân của tốc độ:
+## Sổ tay của Alice
 
-$$L=\int_a^b\lVert\gamma'(t)\rVert\,dt$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Dây trên đinh | Thêm một đinh là đòi thêm dây | Có những con số chắc chắn không quá lớn |
+| Độ dài | Số nhỏ nhất mà không sợi dây nào vượt qua | Nói rõ độ dài của đường cong nghĩa là gì |
+| Cộng tốc độ | Những tấm ván mỏng dưới đường cong tốc độ | Tính ra độ dài |
+| Liên tục đều | Một độ ngắn cho cả con đường | Yên tâm rằng hai con số là một |
+| Đồ thị | Về đông tốc độ 1, đi lên tốc độ $f'$ | Đo một ngọn đồi |
+| $t\sin\frac1t$ | Con đường giữa hai thanh gỗ chụm đầu | Nhớ rằng có khi không có độ dài |
 
-Lý lẽ của Oliver là nửa đầu của chứng minh. Từ cọc này sang cọc kia, đường thẳng không bao giờ dài hơn tích phân của tốc độ. Nửa sau thì cần những cái cọc đứng gần nhau. Khi ấy vận tốc giữa hai cọc hầu như không đổi, và đoạn dây gần bằng tốc độ nhân với thời gian.
+## Thử nghĩ xem
 
-Muốn có một số nhỏ nhất như thế thì phải có ai đó đi được hết đường. Đường cong $(t,\ t\sin\frac1t)$ lên xuống không ngừng khi $t$ tiến về không. Nó nằm vừa trong trang giấy này, mà dây của nó dài hơn mọi con số. Ở đó thì Alice đã đúng.
+1. Một con đường thẳng đi theo $(3t;\ 4t)$ với $t$ từ $0$ đến $2$. Hãy tìm độ dài từ tốc độ, rồi kiểm tra bằng định lý Pythagoras.
+2. Oliver nói: "Đóng thêm đinh mà đóng vụng thì dây cũng có thể ngắn đi chứ." Cậu nói có đúng không?
+3. Con đường có gai $(t^2;\ t^3)$ với $t$ từ $0$ đến $1$ có tốc độ $t\sqrt{4+9t^2}$. Nó dài bao nhiêu, và sợi chỉ kéo thẳng từ đầu đến cuối dài bao nhiêu?
 
-## Thử tại nhà: sợi chỉ và con rắn
-
-Bạn vẽ một con rắn lên tờ giấy, có ít nhất ba khúc uốn. Cắm ghim vào mũi, vào đuôi và vào đâu đó ở giữa mình nó, rồi kéo một sợi chỉ vòng qua các ghim. Đo sợi chỉ. Sau đó cắm thêm ghim, mỗi lần hai cái, và ghi lại các độ dài. Trước khi dừng, bạn đoán xem sợi chỉ sẽ không vượt qua số nào. Rồi bạn đặt sợi chỉ lên cả con rắn, không cần ghim, kéo thẳng ra và đo.
-
-## Câu đố
-
-1. Oliver kéo một sợi chỉ dọc theo đường $y=x^2$ từ $(0,0)$ đến $(2,4)$, với một cái ghim ở $(1,1)$. Sợi chỉ dài bao nhiêu? Thêm hai ghim nữa, ở $x=0{,}5$ và ở $x=1{,}5$, thì dài bao nhiêu? Vì sao nó không bao giờ dài hơn 6?
-2. Tại thời điểm $t$, một con kiến ở chỗ $(3t^2,\ 2t^3)$, từ $t=0$ đến $t=1$. Nó đi được bao xa?
-3. Một khu vườn hình vuông, mỗi cạnh 100 mét. Edmund muốn đi từ góc này sang góc đối diện, theo một cầu thang có một trăm bậc, rồi một nghìn, rồi một triệu. Mỗi lần ông ta đi bao xa? Đi chéo thẳng qua vườn thì bao xa? Trong hai đường ấy, đường nào là sợi dây có cọc đóng trên lối đi chéo?
-
-::: answers
-**1.** $\sqrt2+\sqrt{10}\approx4{,}58$, và sau đó khoảng 4,63. Một đoạn xiên không bao giờ dài hơn phần đi ngang cộng phần đi lên, mà cộng hết các đoạn thì được $2+4=6$. **2.** Tốc độ là $\sqrt{36t^2+36t^4}=6t\sqrt{1+t^2}$, và tích phân là $2\,(2\sqrt2-1)\approx3{,}66$. **3.** Lần nào cũng 200 mét, còn đi chéo thì khoảng 141. Lối đi chéo mới là sợi dây. Ở cầu thang, cứ hai góc mới có một góc nằm trên lối ấy.
+::: {.answers}
+**Lời giải.** 1. Vận tốc là $(3;4)$, nên tốc độ luôn là $5$, và $5\cdot2=10$. Điểm cuối là $(6;8)$, và $\sqrt{36+64}=10$. 2. Không. Nếu đóng thêm một cái đinh mà không nhổ cái nào, dây phải đi qua thêm một chỗ nữa, và đi vòng thì không bao giờ ngắn hơn. Nếu đinh mới nằm sẵn trên sợi dây thẳng thì độ dài giữ nguyên. 3. Một nguyên hàm của $t\sqrt{4+9t^2}$ là $\frac1{27}(4+9t^2)^{3/2}$. Vậy độ dài là $\frac1{27}(13\sqrt{13}-8)\approx1{,}44$. Sợi chỉ dài $\sqrt2\approx1{,}41$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không sợi dây thật nào thẳng cả. Giữa hai cọc nó võng xuống một chút, và mỗi nút buộc ăn mất một mẩu. Cửa hàng tử tế sẽ bán dư cho bạn vài mét, và chỗ này thì Edmund đã đúng được một lần. Cũng không có đường núi nào mang một quy tắc có chữ $t$. Sevlumma đã tìm ra một quy tắc hợp với khúc cua, và 800 mét là độ dài của quy tắc ấy. Nếu đo vòng quanh từng hòn đá thì đường sẽ dài ra. Dài ra bao nhiêu thì còn tùy cái thước, và có một tấm thẻ kể chuyện này.
+**Đem đường cong lên cân.** Hình vòm do cái đinh vẽ ra có tên là đường cycloid. Galileo đặt cái tên ấy năm 1599, và bốn mươi năm sau ông vẫn còn nghĩ về nó. Ông không tính được diện tích bên dưới, nên ông cắt hình ấy bằng kim loại rồi đem cân so với hình tròn sinh ra nó. Tỉ số gần bằng 3 và 1, và ông đoán rằng đó không phải là một phân số. Năm 1634 Roberval chứng minh tỉ số ấy đúng bằng 3. Độ dài của vòm do Christopher Wren tìm ra năm 1658: tám lần bán kính.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Cycloid", MacTutor History of Mathematics Archive.*
 
-Buổi tối, Barsev đặt cuộn dây lên cân. Nó nặng tám mươi ki-lô-gam. "Nó chở được," ông nói. "Nhưng một tiếng thì không xong." Ông lấy bút chì và một miếng bìa, ngồi vào bàn cùng họ, và không ai được nói chuyện với ông.
+**Một sinh viên về đích trước.** Năm 1657 William Neile, lúc ấy còn là sinh viên ở Oxford, tìm được độ dài của đường cong $y^3=ax^2$, đường có một cái gai ở $0$. Ông là người đầu tiên tìm được độ dài của một đường cong thuộc loại này, loại được cho bằng một phương trình giữa các lũy thừa của $x$ và $y$. John Wallis in công trình ấy năm 1659, trong một cuốn sách về đường cycloid. Cũng khoảng thời gian đó, Hendrik van Heuraet ở Hà Lan tự tìm được một phương pháp của riêng mình. Xoay nghiêng đi, đường cong của Neile chính là đường cong trong câu hỏi thứ ba.
 
-Alice còn một mẩu chỉ đỏ, và Oliver thì nghĩ ra câu đầu.
-
-::: verse
-| Thêm cọc thì dây lại dài,
-| đóng thêm trăm cọc, chẳng ai thấy vừa.
-| Nhưng dài sao quá đường xưa
-| con la vẫn bước nắng mưa mọi chiều.
-:::
-
-Cùng với dây, Oliver còn mua một thứ khác. Nó nằm trên xe trượt, giữa đám cọc: một chiếc đồng hồ có quai để đeo vào chân, giá một nửa. Cậu lắc thì nó kêu tích tắc. Cậu đặt xuống thì nó đứng im.
-
-![Hình 4. Cửa hàng trên vách đá, ngay trước giờ đóng cửa. Con mèo không phải để bán.](figs/4-sledge.svg)
-
-"Hỏng rồi," Edmund nói. "Mình đứng thì nó cũng đứng. Tôi gửi trả nhà máy hai lần rồi."
-
-"Rồi sao ạ?"
-
-Edmund nhìn tấm biển của mình. "Họ cũng không nhận lại hàng," ông ta nói.
-
-Mười giờ, đèn trên bàn vẫn sáng. Hai anh em ngó tấm bìa qua vai Barsev. Đó là một bản danh sách. *Sau hai mươi phút, cúi đầu,* trên đó viết.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đó là ai? · Cậu sinh viên đo một khúc cong**
-
-Năm 1657, William Neile là sinh viên ở Oxford, và gần hết năm ấy cậu mười chín tuổi. Cậu tìm ra độ dài của một khúc đường cong, đường $9y^2=4kx^3$. Trước cậu chưa ai làm được điều đó với một đường cong đại số. Cậu cộng những mẩu nhỏ vô hạn lại, bằng thứ hình học của thời ấy. Cậu kể cho Christopher Wren và William Brouncker, và John Wallis cho in ra năm 1659. Cũng khoảng thời gian đó, Hendrick van Heuraet ở Hà Lan tự mình tìm ra một phương pháp tổng quát. Về sau Wallis cho mọi người biết rằng tất cả những người ấy đều được gợi ý từ một cuốn sách của John Wallis.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, bài về William Neile, MacTutor.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào · Bờ biển cứ dài ra**
-
-Bờ biển của một nước dài bao nhiêu? Lewis Fry Richardson (1881 đến 1953) là người đầu tiên xem xét câu hỏi này. Thước dài thì đi thẳng qua các vịnh nhỏ. Thước ngắn hơn thì đi vào trong vịnh, nên nó tìm thấy một bờ biển dài hơn. Với bờ biển thật, chuyện này không chịu dừng như ở Khúc Cua Dài. Thước càng ngắn, bờ càng dài. Nếu vẽ hai con số ấy cho đúng cách, trên giấy có thang logarit, ta được một đường thẳng, và độ dốc của nó cho biết bờ biển gồ ghề đến đâu. Vậy nói độ dài một bờ biển mà không nói độ dài cái thước thì mới trả lời được một nửa.
-
-*Nguồn: E. W. Weisstein, bài về nghịch lý bờ biển, MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 3.3, *Đồng hồ đếm bước chân*. Danh sách của Barsev tính bằng phút, mà mỗi người lại đi nhanh chậm một kiểu.
-
-**Quay lại:** N1 3.1, *Mực nước không bao giờ tràn*, nơi có một thứ dâng lên mãi mà vẫn có một vạch cao nhất. Và N2 1.2, *Cạnh thứ ba chẳng bao giờ dài hơn*. Nhờ nó mà mỗi cái cọc mới làm dây dài thêm.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Alice thân mến, có 780 và 795 là đủ rồi. Cứ gấp đôi số đoạn thì cái sai nhỏ đi bốn lần, nên chúng tôi biết nó muốn đi đến đâu: 800. Chúng tôi bán được hai cái cọc và một cây bút chì. Một ngày ế ẩm. Edmund & Sons, chi nhánh Gần Đúng."*
-
-**Trong Math3 Handbook:** N2, mục 3.2, định nghĩa `def:arc-length`, định lý `thm:arc-length-integral`, và đường cong không có độ dài trong `ex:cur-non-rectifiable`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "William Neile", MacTutor History of Mathematics Archive.*

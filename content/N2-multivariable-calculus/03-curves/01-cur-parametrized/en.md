@@ -1,261 +1,177 @@
 ---
 title: Where Is the Mule at Three?
+form: 2
+quote: "I am never late. I am only somewhere else at the time."
+by: "Perhaps, as her driver translates her"
 ---
 
-::: riddle
-| I climb to the summit and never arrive.
-| I run down the valley and never have run.
-| Whoever is on me is somewhere at five,
-| but I was all there before they had begun.
+Oats have to be punctual. Perhaps, the mule of the driver Barsev, ate hers at three in the afternoon, wherever she happened to be, and if there were no oats at three she sat down. Once she had sat down on a bridge, and the post had gone round by the valley for two days.
 
-*Chapter 3. The Path of the Mule*
+Barsev carried salt and flour from the last station up to the huts, and he was not a man for plans. He started each step, he said, from where he was. "Where will she be at three?" asked Alice, who was to bring the oats. Barsev pointed at the path. It lay on the slope like a dropped ribbon, and it crossed itself once.
+
+"On the path," said Oliver. That was perfectly true, and nobody could do anything with it.
+
+## The line and the hours
+
+Barsev had one good habit. Whenever the station clock struck the half hour, he bent down and chalked the time on the nearest stone. So yesterday's walk was still lying about on the slope. The mule went the same way every day at the same hours, and Alice took a map with squares and went from stone to stone. The place $(0,0)$ on her map was a spring. East was to the right, north was up, and one square was a hundred steps.
+
+She counted the time $t$ in hours from two o'clock. Then half past twelve is $t=-1.5$, one o'clock is $t=-1$, and three o'clock is $t=1$.
+
+| Chalk on the stone | 12:30 | 1:00 | 1:30 | 2:00 | 2:30 | 3:00 | 3:30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Time $t$ | −1.5 | −1 | −0.5 | 0 | 0.5 | 1 | 1.5 |
+| East | 2.25 | 1 | 0.25 | 0 | 0.25 | 1 | 2.25 |
+| North | −1.875 | 0 | 0.375 | 0 | −0.375 | 0 | 1.875 |
+
+![Figure 1. On the left the path without its hours. On the right the same path with the chalk. One stone has two times.](figs/01-en.svg)
+
+The left map tells you where the mule has been. Only the right one tells you where she is. At one o'clock she passed a tall stone, went round a patch of thistles, drank at the spring at two, and at three she was at the tall stone again. So that stone had two chalk marks, a 1 and a 3.
+
+Between the marks there is a place for each time too, and Alice found two rules that gave all seven columns: east is $t\cdot t$, and north is $t\cdot t\cdot t-t$. Try half past two. East is $0.5\cdot0.5=0.25$, and north is $0.125-0.5=-0.375$. Two ordinary functions of the same clock, written side by side, are enough for a path that no single graph can draw. Over the one place $x=0.25$ on the east line this path passes twice.
+
+A rule that gives a place for each time, without a jump, is called a **parametrized curve**. The time is the parameter. The places that it visits, all together and without the hours, are its **trace**.
+
+Oliver was sitting beside the tall stone with the oats in his straw hat when the mule went by at one. He did not get up. Alice called that she was walking away. He said that she could walk where she liked, she would be back here at three, it was written on the stone. He had guessed the day before without looking, and today he had looked. He was right.
+
+::: {.verse}
+**Oliver Waits**
+
+| The mule went by at one o'clock.
+|     She did not stop to chat.
+| And Oliver sat by the rock,
+|     The oats inside his hat.
+|
+| "Run after her!" the others cried.
+|     He said, "I won't. You'll see.
+| The slope is steep, the slope is wide,
+|     But she'll be here at three."
+|
+| She came at three, and came from where
+|     She had not gone at one,
+| And ate the oats with time to spare,
+|     And half the hat, for fun.
 :::
 
-::: sofar
-**The story so far.** The sheep of the lower huts are back in their fold, and stone two is in the rim book. Now stone three is waiting, and it stands on the far side of the mountain. There is one path to it. The first part climbs in a zigzag. The second part goes level around a deep bowl, and there used to be a rope there to hold on to. The rope is gone. At present the path is used by one person only, and she is a mule.
+## One line, many walks
+
+A trace forgets a good deal. Think of the rim of a clock face. The minute hand goes round it once in an hour. A beetle with more ambition goes round twice in an hour, and a beetle that dislikes clocks goes round once the other way. All three leave the same circle behind them. They are three curves with one trace, and after a quarter of an hour they are in three different places.
+
+![Figure 2. Three walks round one circle, all from the top. After a quarter of an hour each walker has reached another place.](figs/02-en.svg)
+
+Here are four rules that one meets again and again. In each of them $t$ is the clock.
+
+| The path | Place at the time $t$ | What one sees |
+|---|---|---|
+| Straight on | $(1+3t,\ 2-4t)$ | Each hour adds the same step $(3,-4)$ |
+| Round a post, radius $r$ | $(r\cos t,\ r\sin t)$ | One round takes the time $2\pi$ |
+| Up a round tower | $(r\cos t,\ r\sin t,\ ct)$ | The same round, and the height $c\,t$ grows with the clock |
+| The graph of $f$ | $(t,\ f(t))$ | One walks east evenly, and $f$ says how far north |
+
+The third rule has three numbers, because it leaves the map and climbs. Nothing else changes.
+
+## Which way is she facing?
+
+At one o'clock and at three the mule stood at the same stone. Was it, then, the same thing happening twice? Alice asked what the mule would do next. She took the place at one o'clock, $(1,0)$, and a place a little later. The difference of two places is an arrow. Divided by the time, it says how many squares an hour the mule made on this short trip.
+
+| Trip from one o'clock | New place | Gain east | Gain north | Gain in squares an hour |
+|---|---|---:|---:|---|
+| Half an hour | $(0.25,\ 0.375)$ | −0.75 | 0.375 | $(-1.5,\ 0.75)$ |
+| A tenth of an hour | $(0.81,\ 0.171)$ | −0.19 | 0.171 | $(-1.9,\ 1.71)$ |
+| A hundredth | $(0.9801,\ 0.019701)$ | −0.0199 | 0.019701 | $(-1.99,\ 1.9701)$ |
+
+The shorter the trip, the closer the last column comes to $(-2,2)$. This arrow is called the **velocity** at one o'clock. Its length is the **speed**: $\sqrt{(-2)^2+2^2}\approx2.83$ squares an hour, by Pythagoras.
+
+![Figure 3. Three trips that start at one o'clock. Each grey arrow is the gain divided by the time. They turn towards the orange arrow (−2, 2).](figs/03-en.svg)
+
+There is a shorter way to it. The gain to the east never asks what the gain to the north is doing. So each coordinate has its own derivative, as in N1 Chapter 7, and the velocity is the pair of them. For $t^2$ and $t^3-t$ this gives the arrow $(2t,\ 3t^2-1)$. At $t=-1$ it is $(-2,2)$. At $t=1$ it is $(2,2)$.
+
+![Figure 4. The tall stone at (1, 0) at one o'clock and at three. The place is the same, the arrows are not.](figs/04-en.svg)
+
+So it was not the same thing twice. At one she faced north-west, to go round the thistles. At three she faced north-east, towards the huts. A velocity belongs to a time and not to a stone, and whoever asks for "the arrow at the tall stone" must say at which hour.
+
+## A mule on a rope
+
+Two arrows $(a,b)$ and $(c,d)$ stand at a right angle when $ac+bd=0$. That is the dot product of A1 Chapter 1. Barsev sometimes tied Perhaps to a post with a rope of length $5$, and when she walked with the rope tight she went round a circle. Suppose that she is at $(3,4)$, seen from the post. Which way can she go? If she gained anything in the direction of the rope, the rope would have to be longer. So she goes square to it, for example with the arrow $(-4,3)$, and indeed $3\cdot(-4)+4\cdot3=0$.
+
+![Figure 5. The rope is tight, so the distance from the post does not change, and the velocity is square to the rope.](figs/05-en.svg)
+
+This is true for each path that keeps one distance from a point, also in space, where it runs on a ball. The product rule of N1 works for the dot product: the change of (place · place) is twice (place · velocity). If the distance stays the same, this change is $0$, and so the place and the velocity stand square. We shall need it for other arrows that keep their length.
+
+## The day the gate was shut
+
+On the next day somebody had shut the gate beside the spring. Perhaps came down to it, looked at it, and went away again on the other side of the same wall. This time the chalk marks followed the rule $(t^2,\ t^3)$.
+
+| Time $t$ | −1 | −0.5 | 0 | 0.5 | 1 |
+|---|---|---|---|---|---|
+| Place | $(1,-1)$ | $(0.25,-0.125)$ | $(0,0)$ | $(0.25,\ 0.125)$ | $(1,1)$ |
+| Velocity $(2t,3t^2)$ | $(-2,3)$ | $(-1,\ 0.75)$ | $(0,0)$ | $(1,\ 0.75)$ | $(2,3)$ |
+
+![Figure 6. The path of the shut gate. The arrows get shorter and shorter, are 0 at the tip, and grow again the other way.](figs/06-en.svg)
+
+The path has a tip as sharp as a thorn. Oliver looked for the mistake in the rule, for some jump or break, and there is none. $t^2$ and $t^3$ are as well behaved as functions can be. The secret is in the third line: at two o'clock the velocity is $(0,0)$. Who stands still, if only for a moment, may leave in any direction, and no jump in the velocity gives it away.
+
+A curve whose velocity is never $0$ is called **regular**. Such a curve cannot make a thorn. At each time at least one of the two speeds, east or north, is not $0$. The velocity has no jumps, so this speed keeps its sign for a while (that was Chapter 2). For that while the mule goes strictly east, or strictly west, or strictly north or south, and her path is a piece of an ordinary graph with an ordinary tangent line in the direction of the arrow.
+
+The rule works in one direction only. On a regular curve there is no thorn. But a rest need not leave one. By $(t^3,t^3)$ a mule goes along a perfectly straight path, and at $t=0$ she stands still on it for a moment. The trace does not show that either. The chalk would.
+
+## The road so far
+
+![Figure 7. From a rule for the places to the arrow, and to the question whether the arrow is ever 0.](figs/07-en.svg)
+
+::: {.verse}
+**Chalk and Arrow**
+
+| The line says where, the chalk says when,
+| The arrow, how she hurries then.
+| One stone may see the mule twice over,
+| Once bound for huts and once for clover.
+| The arrow goes with hour, not stone,
+| So do not name the stone alone.
+| And where the arrow shrinks to nought,
+| A path may turn as sharp as thought.
 :::
 
-On Sunday, at half past two, Barsev had put a loaf of bread into the red bag of the mule and had shut the buckle. Then he had opened the gate and gone in to his tea. And Perhaps had walked off, past stone two and up the mountain. Nobody led her.
-
-At night she came back. The bag was empty, and it smelled of smoked fish.
-
-"Who gets the loaf?" Alice had asked.
-
-"That's for the mule," said Barsev.
-
-"Mules don't smoke fish," said Alice.
-
-Barsev had looked into his cup for a while. "It's a long winter," he said, and then he went to bed.
-
-So on Monday morning there was a letter. Alice had written it, because of her neat hand, and Oliver had told her what to put in it. *Who are you? What do you need?* It only had to get into the bag, and in such a way that Barsev did not see it. He is a big man, and he does not like to be asked things twice.
-
-"He stands at the gate and watches her up to the larch," said Oliver. "I saw him. After that there's a rock in the way, and his tea gets cold. So we'll wait for her higher up."
-
-"Where?" asked Alice.
-
-Oliver went and asked, quite by the way. He came back with two numbers.
-
-"At a quarter to three she's always at the larch. At a quarter past three she's always at the flat stone. He has set his watch by her for years. The path is under the snow there, but she knows it. The larch is eight lengths east and four north of stone two. The flat stone is eight east and twelve north."
-
-A length is a hundred metres. Sevlumma's whole country is measured in them.
-
-"And at three?" asked Alice.
-
-"That's what I asked. He said, 'On the way.'"
-
-![Figure 1. Half past two. The mule sets out, and the cat has decided to come along.](figs/1-mule.svg)
-
-## Red drops
-
-They left at one o'clock, long before the mule. The professor came too. He said that he wanted to see the view. There was fog in the view.
-
-The first part of the path was easy to find. Something had dripped onto it on Sunday, something red.
-
-Oliver tasted it before anybody could stop him. "Cherry," he said. "There was a jar of jam in the bag. And it leaked."
-
-"One drop, and then one drop, and then one drop," said Alice. She had a jam jar at home that did the same thing. "How long does it take?"
-
-They had the lid of a jar, a spoon of jam from breakfast and the professor's watch, and so they knew it before stone two was out of sight. It dripped every ten seconds, like a small red clock. The snow had kept each drop just where it fell.
-
-Now there are people who walk past such a thing. Alice counted. Eighteen drops are three minutes. Oliver paced out how far that was, and he had a bet on it before he took the first step.
-
-"From here to the larch it's nine lengths of path. She takes a quarter of an hour. That's sixty metres in a minute. So eighteen drops are a hundred and eighty metres, every time."
-
-The first eighteen were ninety-four metres.
-
-"She was still cold," said Oliver.
-
-The next eighteen were two hundred and twenty-three. Then came two hundred and sixty-six. There the drops lay fifteen metres apart, and one had to look for each of them. Then it was two hundred and twenty-three again, and then ninety-four. At the larch they lay as close together as beads. The last two were only a third of a metre apart.
-
-![Figure 2. The first leg of the path, and the drops of Sunday. It is nine hundred metres long.](figs/2-drops.svg)
-
-"Ninety-four, two hundred and twenty-three, two hundred and sixty-six, and then the same thing backwards," said Alice. She wrote it into her sketchbook. "How odd. Is she tired at the larch?"
-
-"Nine hundred together," said Oliver. "So I was right on the whole. Only not anywhere in particular."
-
-The larch was a bare tree with a bend in it, and on its other side the slope went up into the fog. New snow had blown over everything. There were no more drops, and there was no path to be seen.
-
-"Doesn't matter," said Oliver. "A quarter to three she's here. A quarter past she's there, straight up. Three o'clock is in the middle between the two. So at three she's in the middle between the two. Four lengths up. I'll take her bag, and you'll take her head."
-
-$$\frac{(8,4)+(8,12)}{2}=(8,8)$$
-
-It was a good calculation, and there was nothing wrong with it. The professor cleaned his spectacles. He did that when he would have liked to say something.
-
-## Three o'clock
-
-At three o'clock they stood in the middle, up to their knees.
-
-It was a nice place, white on all sides. It had no path and no mule. Oliver looked at the professor's watch, and then he held it to his ear.
-
-"She's late," he said.
-
-Then the fog tore open to the west, and Alice saw her. Perhaps stood just as high on the slope as they did. She was only eight hundred metres away from them. She was very small, and on top of her sat something black that was even smaller.
-
-"Is that *Euclid*?" said Oliver.
-
-It was Euclid. He had looked into the bag on Sunday night, when it was empty, and he had thought about the matter.
-
-"What's she doing over there?" shouted Oliver. "That isn't in the middle of anything!"
-
-The mule did not move. She stood there and looked at the wall of rock in front of her. Then she turned around, slowly, and came back along the slope towards them, and higher with every step. Alice understood the path all at once. It did not go straight up. No mule goes straight up. It went eight lengths over and four up, and then eight back and four up, and again.
-
-"It's going to pass *above* us!" said Oliver, and he was already on his way.
-
-He was fast, that has to be said. He went by the shortest way, three hundred and fifty-eight metres uphill, in snow up to his knees, and he really did meet her. At eleven minutes past three he was beside her. For about twenty steps he even ran along next to her with one hand on the buckle. The buckle jumped up and down and the snow did not, and then Oliver lay in it on his face. Euclid looked down at him. Perhaps had not even turned her head.
-
-She was in the middle of the leg, more or less, and there she makes more than a metre in a second.
-
-Where would you wait for a mule who does not stop for anybody?
-
-## The arrow that shrinks
-
-Alice had not run. She was looking at her sketchbook, at the drops, and then at the place in the west where the mule had stood.
-
-"She stood still," she said. "At the corner. And at the larch the drops were lying almost on top of each other. The larch is a corner too."
-
-"Mules look at corners, perhaps," said the professor. He was sitting in the snow, on his hat. "Must she?"
-
-"Must she what?"
-
-"Stand still. Or does she only like to?"
-
-It was a real question. He had the face that he has when he asks a real one. Alice drew a small arrow next to the path. "That's where she's going just now, and how fast," she said. "In one minute so far to the east, so far to the north. Before the corner it goes to the west. West and up." She drew one on the next leg. "After it, east and up."
-
-"And in between?"
-
-"In between it has to turn." She put the pencil down on the corner, and it stayed there. "No. It can't. On the path there are only two directions. There's no path that goes straight up. If the arrow was turning, she'd be walking on air for a bit."
-
-She counted it out, east first. Before three o'clock the first number is below nought, and afterwards it is above. A heavy mule cannot jump from one to the other. So at some moment it is nought. "And on this path the two numbers belong together. Eight over, four up. For every two of the one there's always one of the other. When the first one's nought, the second one is too."
-
-"Then what is left of the arrow?" asked the professor.
-
-"Nothing," said Alice. "A dot. It gets shorter and shorter, and *then* it can turn, because a dot points nowhere. She has to stand still. She can't do it any other way."
-
-![Figure 3. The path from above, and the arrow of the mule before and after three o'clock.](figs/3-arrow.svg)
-
-Then she jumped up, because it was six minutes past three. "The flat stone's a corner!" she called, and she went straight up the slope. She did not run. She had nine minutes for four hundred metres on hard snow, and the mule had to be there on time.
-
-She was there one minute before her. The stone was as large as a table. Alice leaned against it, and under the snow on it she felt something with her glove, a groove, as if somebody had cut letters there. But the bell was already coming.
-
-The mule came fast, and then she came less fast. She made a metre in a second, and then half a metre, and then a step, and then a small step. The bell stopped. Perhaps stood with her nose above the flat stone and breathed out.
-
-It was quite quiet.
-
-Alice opened the buckle. There was a loaf in the bag, wrapped in a cloth, and it still smelled of the stove. She put the letter on top and shut the buckle again. She even had time to hold out her arms to the cat.
-
-"Come down," she said. "You don't even know where she's going."
-
-Euclid put one paw on the bag. He knew what it smelled of, and that was enough for him.
-
-Then the arrow began to grow again, to the west and up. The bell rang once, and then the fog closed behind it.
-
-![Figure 4. A quarter past three. The arrow is nought, and the buckle is open.](figs/4-bag.svg)
-
-::: {.play #mule-clock}
-![](figs/play-still.svg)
-
-**Where is she now?** You move the clock, and the mule moves along the path. The arrow shows where she is going and how fast. There are four jobs, and in the last one somebody waits at the wrong place. On paper, draw a zigzag of four legs, each 9 centimetres long. On each leg mark where the mule is after 3, 6, 9 and 12 minutes: at 0.9, 3.2, 5.8 and 8.1 centimetres. Then say where she is after 15, 24 and 36 minutes, and where she stands still.
-:::
+Oliver, without a hat, was looking along the loop from the 1 to the 3. He had walked it after all, to fetch the brim. How long is a path that has not a single straight piece in it, when every ruler in the world is straight?
 
 ## The mathematical secret
 
-A path on a map is a line. The walk of a mule is more than that. It gives a place for each time $t$, so it is a function with a point as its value:
+> A **parametrized curve** in $\mathbb R^n$ is a continuous map $\boldsymbol\gamma:[a,b]\to\mathbb R^n$, $\boldsymbol\gamma(t)=(\gamma_1(t),\dots,\gamma_n(t))$. Its **trace** is the set of all its points.
+>
+> **Velocity and speed.** If each $\gamma_i$ is differentiable, then
+>
+> $$\begin{gathered}\boldsymbol\gamma'(t)=\lim_{h\to0}\frac{\boldsymbol\gamma(t+h)-\boldsymbol\gamma(t)}h\\=(\gamma_1'(t),\dots,\gamma_n'(t))\end{gathered}$$
+>
+> is the velocity, and $\lVert\boldsymbol\gamma'(t)\rVert$ is the speed.
+>
+> **Constant distance.** If $\lVert\boldsymbol\gamma(t)\rVert$ does not change, then $\boldsymbol\gamma(t)\cdot\boldsymbol\gamma'(t)=0$ for each $t$.
+>
+> **Regular.** A curve with a continuous velocity is regular if $\boldsymbol\gamma'(t)\ne\mathbf 0$ for each $t$. Then it has at each time the tangent line through $\boldsymbol\gamma(t)$ in the direction of the **unit tangent** $\mathbf T(t)=\boldsymbol\gamma'(t)/\lVert\boldsymbol\gamma'(t)\rVert$.
 
-$$\gamma(t)=(x(t),y(t))$$
+How to read the signs: $\boldsymbol\gamma$ is the Greek letter gamma, and here it is the whole rule of the walk. $\boldsymbol\gamma(t)$ is one place, a list of $n$ numbers, with $n=2$ on the map and $n=3$ in space. The little stroke means the derivative, one for each coordinate. The double bars are the length of an arrow, the norm of Chapter 1. $\mathbf T$ is the velocity divided by its own length, so it shows only the direction and has the length $1$.
 
-It is called a **parametrized curve**. The line that stays in the snow is only its **trace**. If the mule walks the same path with a load of iron, the trace is the same, and the curve is another one.
+## Alice's notebook
 
-To find the arrow one looks at two places a short time $h$ apart, and divides the step between them by $h$. In the limit this is the derivative of N1, one coordinate at a time. It is the **velocity**, and its length is the **speed**:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Parametrized curve | A chalk mark for each time | Say where something is, and when |
+| Trace | The ribbon without the chalk | See the shape, and forget the clock |
+| Velocity | Shorter and shorter trips, divided by their time | Know the direction and the pace at one time |
+| Speed | The length of the arrow | Know how fast, whatever the direction |
+| Tight rope | The arrow square to the rope | Use that a length does not change |
+| Regular curve | No rest, and so no thorn | Be sure that there is a tangent line |
 
-$$\gamma'(t)=(x'(t),y'(t))\qquad\lVert\gamma'(t)\rVert=\sqrt{x'(t)^2+y'(t)^2}$$
+## Think about it
 
-A curve is **regular** if this arrow is never nought. Then it has a direction at each moment, and there is no sharp corner anywhere on the trace. Where the arrow is nought, everything is possible. Take $\gamma(t)=(t^2,t^3)$. Both coordinates are as smooth as one could wish, and the velocity is $(2t,3t^2)$. Only at $t=0$ is it nought, and just there the trace has a sharp point. So a smooth walk can leave a sharp line, but only at a place where the walker stands still.
+1. A snail goes by the rule $(1+3t,\ 2-4t)$. What is its speed? When and where does it cross the line on which north is $0$?
+2. A beetle goes round by $(\cos 2t,\ \sin 2t)$, another by $(\cos t,\ \sin t)$. They have the same trace. What is different?
+3. A mule walks by $(t^2,\ t^4)$ for $t$ from $-1$ to $1$. Which line does she walk on, and what does she do at $t=0$?
 
-And the mean of two places? It is right when the walker goes straight and evenly. The mule did neither.
-
-## Try it at home: a film of one finger
-
-Lay a strip of paper on the table, and beside it a clock that ticks. Draw a large Z on the paper without lifting the pencil, and make a small dot at each tick. Do it once slowly and once a little faster. Then look at the corners. The dots crowd there both times, and you did not plan it. Now try to go around a corner of the Z without getting slower. It becomes round, every time.
-
-## Puzzles
-
-1. A crow flies so that after $t$ hours it is at $(3t,4t)$, in kilometres. Where is it at noon, if it left at nine? How fast is it?
-2. Two ants walk on the same line. The first one is at $(t,t^2)$ and the second one at $(t^3,t^6)$, each from $t=-1$ to $t=1$. Do they leave the same trace? Which of them stands still, and where?
-3. A snowball is at $(t^2-6t,\ 2t^2-12t)$ after $t$ seconds, in metres. When does it stand still? Where is it after six seconds?
-
-::: answers
-**1.** At $(9,12)$. The velocity is $(3,4)$, so it makes 5 kilometres in an hour. **2.** The same trace, because $(t^3)^2=t^6$. The velocity of the first is $(1,2t)$ and never nought. The second one stands still at $t=0$, at the point $(0,0)$. The line is quite smooth there, so nobody can see it in the snow. **3.** The velocity is $(2t-6,4t-12)$, and both are nought at $t=3$, at $(-9,-18)$. After six seconds it is back where it began. Somebody threw it up a slope.
+::: {.answers}
+**Answers.** 1. The velocity is $(3,-4)$ at each time, so the speed is $\sqrt{9+16}=5$. North is $0$ when $2-4t=0$, that is at $t=\frac12$, and the place is $(2.5,\ 0)$. 2. The velocity of the first is $(-2\sin2t,\ 2\cos2t)$ with the length $2$, the speed of the second is $1$. The first is round in the time $\pi$, the second in $2\pi$. 3. North is the square of east, so she is on the curve $y=x^2$, and only on its right half, because $t^2$ is never negative. She comes down to $(0,0)$, stands still there for a moment, and goes back up on her own track.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real mule does not walk by a formula, and no two of her legs are the same. A real mule can also go around a corner without standing still. She has four feet, and she puts them on a small bend that we do not see on the map. The path in the tale has corners without any bend, and there the stop is not a habit. Any walk that has a velocity at each moment must have the velocity nought at such a corner.
+**The point between two moving lines.** In October 1666 Isaac Newton wrote a small work about motion and curves. In it a curve is drawn by a point that moves. Two lines move, one gives the place across and the other the place up, and the point is where they meet. The quantities that flow along he called fluents, and their speeds fluxions. The speed up divided by the speed across gave him the direction of the tangent. Many mathematicians saw the work, but it was not published at the time. So the two coordinates that share one clock are as old as the calculus itself.
 
-One more thing. A leaking jar does not drip evenly for an hour. When it gets emptier, it drips more slowly.
-
-## On the landing
-
-In the evening they sat in the stable, on a box, and listened for the bell. Alice wrote four lines under the drops in her sketchbook.
-
-::: verse
-| The way goes left, the way goes right,
-| and nothing lies between.
-| So at the corner, day or night,
-| she stands. I know. I've seen.
-:::
-
-At a quarter past seven the mule came home, in the dark, with the cat. The bag was empty. No, it was not quite empty. In it lay the letter, folded once more than before, and it smelled of smoked fish. So did Euclid.
-
-*Who are you? What do you need?* it said, in the neat hand of Alice. Below it somebody had written with a piece of coal. The letters were large, and each of them looked as if it had been hit into place with a hammer.
-
-*ROPE. D.*
-
-"That's an answer to the second question," said Oliver.
-
-"To both," said Alice. "D."
-
-They had whispered, but a stable is a quiet place at night. Barsev was standing in the door with the lamp. He held out his hand, and Alice gave him the letter. He read four letters, and then one, and it took him a long time.
-
-"The mule writes a good hand," said Oliver carefully.
-
-Barsev folded the paper and put it into his hat. "Over the bowl the path is as wide as a mule," he said. "There was a rope once, to hold on to. Three years ago it came down, and nobody has put it up again." He hung up the lamp and began to brush the mule, although she was clean. "She doesn't need one. I do. So she goes, and I don't."
-
-"And who is D.?" asked Alice.
-
-"Good night," said Barsev.
-
-They were nearly at the door when he said something more. He said it to the mule. "Edmund's next door with his sledge," he said. "He's got rope. By the metre."
-
-"How many metres does one need?" asked Oliver.
-
-The brush stopped for a moment. "All the way round," said Barsev.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The machine that must turn a corner**
-
-A milling machine cuts parts out of metal, and small motors move the tool along straight pieces. Where two pieces meet, the direction changes at once, and no real machine can do that at full speed. The motors can lose steps, and then the part is ruined. In 2011 Sonny Jeon wrote about this for Grbl, a free program that controls such machines. He compared it with a race car on a track that is only as wide as the car. It must almost stop at each corner. His method lets the machine think of a small circle in the corner, and the circle says how fast it may go.
-
-*Source: S. Jeon, "Improving Grbl: Cornering Algorithm", One Hoss Shay, 24 September 2011.*
-:::
-
-::: card
-**How it happened · The point between two moving lines**
-
-In October 1666 Isaac Newton wrote a small work about motion. In it a curve is not a thing that lies there. A point draws it. Two lines move, one gives the place across and the other the place up, and the point is where they are. The quantities that change are the fluents, the "flowing" ones. Their speeds are the fluxions, one across and one up, and the two together give the direction of the curve. Many mathematicians saw the work, but it was not printed at the time. The publisher of Isaac Barrow had gone bankrupt, and after that publishers were wary of mathematical books.
-
-*Source: J. J. O'Connor and E. F. Robertson, "A history of the calculus", MacTutor.*
-:::
-
-::: links
-**Next tale:** 3.2, *How Much Rope?*. Edmund sells by the metre and takes nothing back, and each new peg makes the way longer.
-
-**Look back:** N1 7.1, where a speed was the number to which many short steps lead. Here it has got a direction. And in N2 1.1, *A Place Is Not a Step*, Barsev was the one who stood on the wrong roof.
-
-**A postcard from the station N4** (Ordinary Differential Equations): *"Dear Oliver, here one gets only the arrows, one at each place, and must find out where the mule will be at three. People are often late. Edmund & Sons, Branch for Later."*
-
-**In the Math3 Handbook:** N2, section 3.1, definitions `def:parametrized-curve`, `def:cur-velocity` and `def:regular-curve`, and the pitfall `pit:cur-smooth-corner`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "A history of the calculus", MacTutor History of Mathematics Archive.*
