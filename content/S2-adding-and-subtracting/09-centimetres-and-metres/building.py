@@ -52,18 +52,19 @@ def kid_hand(who, x, y, k=1.0, look=1, arm=-62):
 
 
 def span(x, y, w, who='oliver', below=True):
-    """A hand that is spread as wide as it goes. The tip of the thumb is at (x, y) and the tip of the little finger at (x + w, y).
+    """A hand that is spread as wide as it goes. The thumb begins at x, a little lower, and the tip of the little finger is at (x + w, y).
 
     The arm comes from below, or from above."""
     sleeve, k = dict(oliver=OLIVER, william=WILLIAM)[who], w / 100
     flip = 1 if below else -1
-    fingers = [((7, 2), (20, 24), (34, 46)), ((34, -25), (38, 4), (43, 34)), ((54, -31), (54, 2), (54, 32)),
-               ((74, -21), (69, 4), (64, 36)), ((93, 2), (82, 22), (70, 42))]
+    fingers = [((38, -25), (41, 4), (44, 36)), ((56, -31), (56, 2), (55, 34)), ((76, -21), (71, 4), (65, 38)), ((93, 2), (84, 22), (71, 46))]
     d = ' '.join(f'M{a[0]} {a[1]} Q{b[0]} {b[1]} {c[0]} {c[1]}' for a, b, c in fingers)
+    thumb = 'M10 23 Q20 35 27 51 T46 76'                                         # short and thick, and it begins low at the palm
     g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k:.3f} {k * flip:.3f})" stroke-linecap="round" stroke-linejoin="round" fill="none">'
     palm = '<path d="M38 42 H68 L66 78 H42 Z" {}/>'
-    g += f'<path d="{d}" stroke="{INK}" stroke-width="14"/>' + palm.format(f'stroke="{INK}" stroke-width="18"')
-    g += f'<path d="{d}" stroke="{kit.SKIN}" stroke-width="9.6"/>' + palm.format(f'stroke="{kit.SKIN}" stroke-width="13.4" fill="{kit.SKIN}"')
+    g += f'<path d="{d}" stroke="{INK}" stroke-width="14"/><path d="{thumb}" stroke="{INK}" stroke-width="20"/>' + palm.format(f'stroke="{INK}" stroke-width="18"')
+    g += f'<path d="{d}" stroke="{kit.SKIN}" stroke-width="9.6"/><path d="{thumb}" stroke="{kit.SKIN}" stroke-width="15.6"/>' + palm.format(f'stroke="{kit.SKIN}" stroke-width="13.4" fill="{kit.SKIN}"')
+    g += f'<path d="M5.5 25 Q5 18.5 11 18.5 Q15 19 16 24" stroke="{INK}" stroke-width="1.6"/>'
     g += f'<path d="M36 86 H72 L75 116 H33 Z" fill="{sleeve}" stroke="{INK}" stroke-width="3"/>'
     if who == 'oliver':
         g += '<path d="M36 97 H72 M35 108 H73" stroke="#fff" stroke-width="4"/>'

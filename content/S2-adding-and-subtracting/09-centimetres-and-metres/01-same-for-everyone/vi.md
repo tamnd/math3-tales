@@ -1,5 +1,5 @@
 ---
-title: Chiếc bàn không vừa ai
+title: Cái bàn không lọt vào bếp
 form: 2
 quote: "Tay cháu đây, bác cứ mượn. Nhưng đến bữa tối bác nhớ trả cháu nhé."
 by: "Oliver dặn bác thợ William"
@@ -15,13 +15,13 @@ Oliver đặt tay vào khoảng trống, xòe ra thật rộng. Đặt một gan
 
 ![Em đếm có ra tám gang không?](figs/01-vi.svg)
 
-Tám gang! Thế thì khỏi cần bút, cứ để trong đầu cũng được. Bác William về bàn thợ, lấy một tấm ván dài, rồi đặt tay mình lên, xòe ra thật rộng.
+Tám gang! Thế thì khỏi cần bút, cứ để trong đầu cũng được. Bác William về chỗ cưa gỗ, lấy một tấm ván dài, rồi đặt tay mình lên, xòe ra thật rộng.
 
 Một, hai, ba, bốn, năm, sáu, bảy, tám. Bác cưa đúng chỗ ấy.
 
 ![Bác William đếm có đúng không?](figs/02-vi.svg)
 
-Bác đóng bàn suốt buổi chiều. Đến tối, cả nhà xúm lại đẩy bàn vào bếp.
+Bác đóng bàn suốt buổi chiều. Đến tối, mọi người xúm lại đẩy bàn vào bếp.
 
 Cộp!
 
@@ -39,13 +39,13 @@ Alice nhìn tay Oliver. Rồi cô bé nhìn tay bác William. Tay bác to như c
 
 *"Tay của ai?"* cô bé hỏi.
 
-À! Vậy là bác William cần tay của Oliver. Mai bác cưa, bác lại cần. Ngày kia cũng cần. Nhưng Oliver còn phải về nhà, mà cậu về thì tay cậu cũng về theo.
+À! Vậy là lúc cưa lại, bác William cần tay của Oliver. Nhưng Oliver còn phải về ăn tối, mà cậu về thì tay cậu cũng về theo.
 
-Phải có một thứ cứ ở yên đây. Thứ ấy bác William dùng, Oliver dùng, ai dùng cũng như nhau. Trong ngõ có thứ gì như thế không? Em nhớ bức tường thấp ngoài kia xem.
+Phải có một thứ cứ ở yên đây. Thứ ấy bác William dùng, Oliver dùng, ai dùng cũng như nhau. Trong ngõ có thứ gì như thế không? Có đấy. Trên bức tường thấp ngoài ngõ có một vạch sơn trắng thật dài. Vạch ấy chia thành từng bước nhỏ, bước nào cũng bằng nhau.
 
 ![Hai bàn tay cùng bắt đầu từ số 0. Mỗi bàn tay với tới đâu?](figs/04-vi.svg)
 
-Trên tường có vạch sơn trắng, chia thành từng bước nhỏ. Tay Oliver dài mười lăm bước. Tay bác William dài hai mươi tư bước.
+Gang tay Oliver dài mười lăm bước. Gang tay bác William dài hai mươi tư bước.
 
 Tay thì mỗi người một khác. Còn các bước nhỏ thì ai đến cũng vẫn thế.
 
@@ -75,15 +75,15 @@ Bác William vẫn phải thử lại bằng tay mình. "Năm," bác nói.
 
 *Đo bằng gang tay thì phải hỏi: tay của ai? Còn xăng-ti-mét thì của ai cũng như nhau.*
 
-Cái bàn dài cưa ra, còn thừa một mẩu ván. Euclid nằm ngủ trên đó rồi, nên chẳng ai dùng được nữa.
+Cưa bàn xong, còn thừa một khúc ván. Euclid nằm ngủ trên đó rồi, nên chẳng ai dùng được nữa.
 
 ::: {.verse}
 **Chiếc khăn của bà**
 
-| Năm ngoái bà đan khăn
-| Dài bảy cánh tay bà.
-| Em quấn năm vòng cổ,
-| Đuôi khăn còn quét nhà.
+| "Khăn hai cánh tay nhé!"
+| Năm ngoái em dặn bà.
+| Tay em ngắn, bà dài,
+| Đuôi khăn quét khắp nhà.
 |
 | Năm nay bà hỏi kỹ:
 | "Mấy xăng-ti-mét nào?"
@@ -100,7 +100,7 @@ Bàn bếp nhà em dài bao nhiêu? Em đo bằng hai bàn tay khác nhau, một
 1. Em xòe tay thật rộng, đặt vào đầu bàn. Một người đặt mẩu giấy nhỏ ở chỗ ngón út của em.
 2. Em đặt ngón cái vào chỗ mẩu giấy. Cứ thế đi đến hết bàn, vừa đi vừa đếm. Nếu còn thừa một đoạn ngắn, em nói "và một chút nữa".
 3. Bây giờ đến lượt bàn tay to.
-4. Áp từng bàn tay vào thước kẻ. Mỗi gang dài mấy xăng-ti-mét?
+4. Áp từng bàn tay vào một cây thước dài hoặc thước dây. Mỗi gang dài mấy xăng-ti-mét?
 
 Xong rồi, em đặt một ngón tay nằm ngang trên thước. Ngón tay có rộng chừng một xăng-ti-mét không?
 
@@ -113,16 +113,16 @@ Bước ấy là **một xăng-ti-mét**, viết là **1 cm**. Cái bàn dài *
 ## Thử nghĩ xem
 
 1. Gang tay của Alice dài 13 cm, gang tay của Oliver dài 15 cm. Gang tay nào dài hơn?
-2. Magnus là người khổng lồ. Gang tay của bác ấy dài 30 cm. Bác ấy đo cái bàn dài năm gang tay bác William. Bác ấy đếm được nhiều hơn năm gang hay ít hơn? Sao em biết?
+2. Magnus là người khổng lồ. Gang tay Magnus dài 30 cm. Magnus đo cái bàn của bác William, cái bàn dài năm gang tay bác William. Magnus đếm được nhiều hơn năm gang hay ít hơn? Sao em biết?
 3. Mèo Euclid đo tấm thảm bằng đuôi. "Bốn," mèo ta bảo. Em phải hỏi lại mèo ta câu gì?
 
 ::: {.answers}
-**Trả lời.** 1. Gang tay của Oliver. Cả hai đều đo bằng xăng-ti-mét nên so được hai số với nhau. 2. Ít hơn. Tay to hơn thì đặt ít lần hơn. Bác ấy đếm được bốn gang: 30, 60, 90, 120. 3. "Đuôi của ai?" Mà tốt nhất là hỏi mấy xăng-ti-mét, vì đuôi Euclid có bao giờ chịu nằm yên đâu.
+**Trả lời.** 1. Gang tay của Oliver. Cả hai đều đo bằng xăng-ti-mét nên so được hai số với nhau. 2. Ít hơn. Tay to hơn thì đặt ít lần hơn. Magnus đếm được bốn gang: 30, 60, 90, 120. 3. "Đuôi của ai?" Mà tốt nhất là hỏi mấy xăng-ti-mét, vì đuôi Euclid có bao giờ chịu nằm yên đâu.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Một con số chỉ nói được độ dài khi có đơn vị đi kèm. Có thể bé đã từng đo bằng chiếc giày hay cái thìa. Cái mới ở đây là một đơn vị chẳng ai phải mang theo, vì ở đâu cũng giống nhau. Nhờ thế, hai người chưa gặp nhau bao giờ vẫn làm được cái bàn và căn bếp vừa nhau. Đơn vị nhỏ thì số đo lớn: tám gang tay nhỏ và năm gang tay to là cùng một độ dài.
+**Ý chính.** Một con số chỉ nói được độ dài khi có đơn vị đi kèm. Có thể bé đã từng đo bằng chiếc giày hay cái thìa. Cái mới ở đây là một đơn vị chẳng ai phải mang theo, vì ở đâu cũng giống nhau. Nhờ thế, hai người chưa gặp nhau bao giờ vẫn làm được cái bàn và căn bếp vừa nhau. Nếu chỉ đóng một cái bàn thì cắt một sợi dây vừa khoảng trống cũng đủ. Nhưng một con số kèm đơn vị thì ghi lên mũ được, chẳng ai phải cầm sợi dây đi theo. Đơn vị nhỏ thì số đo lớn: tám gang tay nhỏ và năm gang tay to là cùng một độ dài.
 
 **Khi bé nhầm.** Có thể bé bảo cái bàn tám gang dài hơn cái bàn năm gang. Đừng sửa con số, vì bé đếm đúng. Hãy hỏi đó là tay của ai, rồi úp hai bàn tay vào nhau mà so.
 
@@ -130,6 +130,6 @@ Bước ấy là **một xăng-ti-mét**, viết là **1 cm**. Cái bàn dài *
 
 ## Ghi chú lịch sử
 
-**Cây cầu đo bằng Oliver.** Đây là chuyện có thật về một Oliver khác. Anh là sinh viên ở Mỹ, tên là Oliver Smoot. Một đêm năm 1958, các bạn anh muốn biết một cây cầu dài bao nhiêu. Họ không mang thước. Họ mang Oliver! Anh nằm xuống, họ vạch một vạch ở chỗ đầu anh, rồi anh lại nằm xuống từ vạch ấy. Nằm xuống, đứng lên mãi, anh mệt quá, các bạn phải kéo anh đi. Cây cầu dài 364 Smoot, một chút nữa, và một cái tai. Các vạch ấy vẫn được sơn trên cầu. Nhưng nếu em muốn đo cây cầu gần nhà em bằng Smoot thì hơi khó: phải mời cả anh Oliver Smoot đến.
+**Cây cầu đo bằng Oliver.** Đây là chuyện có thật về một Oliver khác. Anh là sinh viên ở Mỹ, tên là Oliver Smoot. Một đêm năm 1958, các bạn anh muốn biết một cây cầu dài bao nhiêu. Họ không mang thước. Họ mang Oliver! Anh nằm xuống, họ vạch một vạch ở chỗ đầu anh, rồi anh lại nằm xuống từ vạch ấy. Nằm xuống, đứng lên mãi, anh mệt quá, các bạn phải kéo anh đi. Cây cầu dài 364 Smoot, một chút nữa, và một cái tai. Các vạch ấy vẫn được sơn trên cầu. Em có đo được cây cầu gần nhà em bằng Smoot không? Được, nếu em biết anh Oliver này dài bao nhiêu: chừng 170 cm. Biết rồi thì anh ấy cứ việc ngủ ở nhà.
 
 *Nguồn: Andy Kostoulas, "This Month in MIT History", The Tech, tập 119, số 49, ngày 12 tháng 10 năm 1999, tech.mit.edu, và "Smoot in stone", MIT News, ngày 4 tháng 6 năm 2009, news.mit.edu, đều mở ngày 1 tháng 1 năm 2027.*

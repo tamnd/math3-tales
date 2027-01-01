@@ -18,7 +18,7 @@ assert HANDS * SPAN['oliver'] == GAP == 5 * SPAN['william'] and WRONG == 192
 TEXT = {
     'en': dict(gap="Oliver's hands lie one behind the other in the gap between two walls", plank="William's hands lie one behind the other on a long plank, and a saw waits at the end", bump='The table is longer than the gap, and the cat sleeps on the end that is left over',
                two='Two hands on the white line, both begin at 0', line="Oliver's hands lie along the white line from 0", fits='The table stands in the gap, and the cat is on it', rows='The same table with small hands on one edge and big hands on the other', home='A spread hand on a table, with a small paper at the thumb and one at the little finger'),
-    'vi': dict(gap='Những gang tay của Oliver đặt nối nhau trong khoảng trống giữa hai bức tường', plank='Những gang tay của William đặt nối nhau trên một tấm ván dài, cái cưa chờ ở cuối', bump='Cái bàn dài hơn khoảng trống, con mèo ngủ trên đầu bàn thừa ra',
+    'vi': dict(gap='Những gang tay của Oliver đặt nối nhau trong khoảng trống giữa hai bức tường', plank='Những gang tay của William đặt nối nhau trên một tấm ván dài, cái cưa chờ ở cuối', bump='Cái bàn dài hơn khoảng trống trong bếp, con mèo ngủ trên đầu bàn thừa ra',
                two='Hai bàn tay xòe trên vạch sơn trắng, cùng bắt đầu từ số 0', line='Những gang tay của Oliver đặt nối nhau trên vạch sơn trắng từ số 0', fits='Cái bàn đứng vừa trong khoảng trống, con mèo ở trên bàn', rows='Vẫn cái bàn ấy, một mép có gang tay nhỏ, mép kia có gang tay to', home='Một bàn tay xòe trên bàn, có mẩu giấy ở đầu ngón cái và ở đầu ngón út'),
 }
 CLOSE = 3.3                                              # one centimetre in the pictures with hands on wood
@@ -68,16 +68,15 @@ def draw(lang, t, num):
         s.line(x + 6 + dx * .4, 340 - high - 14, x + 6 + dx, 340 - high + dy, INK, 3)
     s.save('03', lang, t['bump'])
 
-    s = Sheet(700, 530)                                                          # 4: one hand of each at the same white line
-    unit, x0, y = 11, 60, 200
-    s.rect(0, 0, 700, 200, '#b7cf96')
-    s.rect(0, 200, 700, 330, '#ecdcb4')
-    at = wall(s, x0, y, 50 * unit, 0, 50, numbers=range(10, 51, 10))
-    s.text(at(0) - 16, y + 44, '0', '#ffffff', size=20, bold=True)
+    s = Sheet(700, 560)                                                          # 4: one hand of each at the same white line
+    unit, x0, y = 7.5, 90, 222
+    s.rect(0, 0, 700, y, '#b7cf96')
+    s.rect(0, y, 700, 560 - y, '#ecdcb4')
+    at = wall(s, x0, y, 70 * unit, 0, 70, numbers=range(0, 71, 10))
     for who, tip, down in (('oliver', y - 42 - 7 - .38 * SPAN['oliver'] * unit, False), ('william', y + 64 + 8 + .38 * SPAN['william'] * unit, True)):
         s.add(span(at(0), tip, SPAN[who] * unit, who, below=down))
         for n in (0, SPAN[who]):
-            s.line(at(n), tip + (12 if not down else -12), at(n), y + (-9 if not down else 9), INK if not down else '#7d1c10', 3, dash='7 6')
+            s.line(at(n), tip + (12 if not down else -12) - (0 if n else (1 if not down else -1) * .2 * SPAN[who] * unit), at(n), y + (-9 if not down else 9 if n else 52), INK if not down else '#7d1c10', 3, dash='7 6')
     s.save('04', lang, t['two'])
 
     s = Sheet(700, 250)                                                          # 5: eight small hands along the line
