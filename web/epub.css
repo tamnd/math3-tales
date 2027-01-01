@@ -21,6 +21,8 @@ ol>li::marker{color:#1d4ed8;font-weight:bold}
 .part.history h3{margin:0 -.9em .9em;padding:.45em .8em;background:#7a4e24;color:#fff;border-radius:.4em .4em 0 0;page-break-after:avoid;break-after:avoid}
 .part.history p>strong:first-child{color:#7a4e24}
 .part.history .source{color:#5c5648}
+.part.grownup{margin-top:2.2em;padding:.6em .9em;border:1px solid #bbb;border-left:4px solid #777;border-radius:.4em;font-size:.88em}
+.part.grownup h3{margin:0 0 .4em;color:inherit}
 .part.notebook td:first-child{font-weight:bold}
 .source{margin:.2em 0 1.5em;font-size:.82em}
 .source p{margin:0}
