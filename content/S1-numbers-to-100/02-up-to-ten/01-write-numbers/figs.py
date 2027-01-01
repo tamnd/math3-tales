@@ -7,23 +7,29 @@ from landing import CREAM, DARK, INK, RUST, WOOD, boat, cloud, foam, harbour, wa
 from sheet import Sheet, both
 
 LANTERNS = [7, 3, 9, 5]                                                            # the crates on the landing, from the left
-SIGNS = [5, 9, 3, 7]                                                               # the same crates in the picture with the signs, in another order
+LEFT = [n for n in LANTERNS if n != 9]                                             # Alice has painted the nine, and these three are left
+PAPERS = [5, 7, 3]                                                                 # her papers on the line, in another order
 PAINT = '#1f5f8b'
 
 # loose places for the dots in a square of 100 x 100
 DOTS = {
+    1: [(50, 50)],
+    2: [(28, 34), (72, 66)],
+    4: [(26, 28), (74, 24), (28, 76), (72, 74)],
+    6: [(22, 22), (52, 32), (82, 20), (20, 74), (50, 80), (80, 72)],
+    8: [(18, 20), (50, 16), (82, 24), (34, 50), (68, 52), (16, 80), (48, 84), (82, 80)],
     7: [(20, 22), (52, 16), (82, 28), (34, 50), (66, 54), (22, 80), (74, 84)],
     3: [(28, 30), (70, 46), (40, 78)],
     9: [(16, 18), (48, 14), (82, 20), (30, 44), (62, 42), (86, 52), (16, 72), (46, 76), (78, 84)],
     5: [(24, 22), (70, 18), (48, 50), (20, 78), (80, 74)],
 }
 
-# a digit in a box of 60 x 100: the ways of the brush, the first of them begins at the starting point
+# a digit in a box of 60 x 100: the ways of the brush. 4 and 5 need two goes, and both of them begin at the same point
 DIGITS = {
     1: ['M14 26 L36 4 V98'],
     2: ['M8 28 C8 -6 56 -4 54 28 C52 54 22 74 6 97 H56'],
     3: ['M8 15 C18 -4 54 0 52 25 C50 43 36 47 24 47 C42 46 58 55 56 74 C53 102 14 106 4 82'],
-    4: ['M38 3 L5 66 H58', 'M42 40 V98'],
+    4: ['M42 3 L5 68 H58', 'M42 3 V98'],
     5: ['M14 4 L11 46 C26 34 56 38 56 68 C56 102 16 106 4 84', 'M14 4 H52'],
     6: ['M46 4 C20 14 5 42 6 68 C7 108 56 108 56 72 C56 42 14 40 7 66'],
     7: ['M6 5 H56 L24 98'],
@@ -31,10 +37,11 @@ DIGITS = {
     9: ['M54 24 C48 -6 6 -3 6 30 C6 62 50 58 54 24 C57 54 52 82 32 98'],
 }
 
-assert len(LANTERNS) == 4 and sorted(LANTERNS) == sorted(SIGNS) == [3, 5, 7, 9]
-assert all(len(DOTS[n]) == len(set(DOTS[n])) == n for n in LANTERNS)
-assert all(abs(a[0] - b[0]) + abs(a[1] - b[1]) > 24 for n in LANTERNS for a in DOTS[n] for b in DOTS[n] if a != b)
-assert sorted(DIGITS) == list(range(1, 10))
+assert len(LANTERNS) == 4 and sorted(LANTERNS) == [3, 5, 7, 9] and sorted(PAPERS) == sorted(LEFT) and all(a != b for a, b in zip(PAPERS, LEFT, strict=True))
+assert all(len(DOTS[n]) == len(set(DOTS[n])) == n for n in DOTS)
+assert all(abs(a[0] - b[0]) + abs(a[1] - b[1]) > 24 for n in DOTS for a in DOTS[n] for b in DOTS[n] if a != b)
+assert sorted(DIGITS) == sorted(DOTS) == list(range(1, 10))
+assert all(len({way.split(' ')[0] + way.split(' ')[1] for way in ways}) == 1 for ways in DIGITS.values())
 
 
 def start(n):
@@ -91,11 +98,13 @@ def pot(x, y, k=1.0):
 
 
 TEXT = {
-    'en': dict(dab='An open crate with lanterns, a lid with dots of paint beside it, and Oliver with a brush', far='Professor Abel sits in a boat and looks up at four crates with dots on the landing',
-               nine='A board with nine dots, and Alice, who paints one large sign on a crate', match='Four boards with dots above, and four crates with one sign each below', lean='A crate with a wet 3, and Oliver, whose shirt shows the 3 the wrong way round',
+    'en': dict(dab='An open crate with lanterns, a board with dots of paint beside it, and Oliver with a brush', far='Professor Abel sits in a boat and looks up at four crates with dots on the landing',
+               nine='One crate with two sides to be seen: dots on the one side, and on the other a large sign that Alice is painting', table='A long board with the signs from 1 to 9, and under each sign as many dots',
+               match='Three papers with a sign each on a line, and below them three crates with dots', lean='A crate with a wet 3, and Oliver, whose shirt shows the 3 the wrong way round',
                mirror='Oliver stands before a tall mirror with the print on his shirt', flour='A tray with flour in which the signs from 1 to 9 are written, each with a red point where the finger begins'),
-    'vi': dict(dab='Một thùng mở nắp có đèn lồng, bên cạnh là chiếc nắp có những chấm sơn, Oliver cầm chổi', far='Giáo sư Abel ngồi trong thuyền, nhìn lên bốn chiếc thùng có chấm sơn trên bến',
-               nine='Một tấm ván có chín chấm, bên cạnh Alice đang sơn một chữ số lớn lên thùng', match='Bên trên là bốn tấm ván có chấm, bên dưới là bốn chiếc thùng, mỗi thùng một chữ số', lean='Một chiếc thùng có số 3 còn ướt, áo Oliver in số 3 bị ngược',
+    'vi': dict(dab='Một chiếc thùng còn mở có đèn lồng, bên cạnh là tấm ván có những chấm sơn, Oliver cầm chổi', far='Giáo sư Abel ngồi trong thuyền, nhìn lên bốn chiếc thùng có chấm sơn trên bến',
+               nine='Một chiếc thùng nhìn thấy hai mặt: một mặt có chấm, mặt kia Alice đang sơn một chữ số lớn', table='Một tấm bảng dài có các chữ số từ 1 đến 9, dưới mỗi chữ số là bấy nhiêu chấm',
+               match='Trên dây kẹp ba tờ giấy, mỗi tờ một chữ số, bên dưới là ba chiếc thùng có chấm', lean='Một chiếc thùng có số 3 còn ướt, áo Oliver in số 3 bị ngược',
                mirror='Oliver đứng trước tấm gương cao, trên áo có hình in', flour='Một khay bột viết các chữ số từ 1 đến 9, mỗi chữ số có một chấm đỏ ở chỗ bắt đầu'),
 }
 
@@ -137,36 +146,51 @@ def draw(lang, t, num):
         s.path(f'M{x} 318 q-8 18 0 36 M{x + 14} 326 q-6 12 0 22', stroke='#fff', width=3.4, opacity=0, extra='stroke-linecap="round"')
     s.save('02', lang, t['far'])
 
-    # 3: one sign for nine dots
+    # 3: one crate, turned so that a clean side looks at the water. The dots are on the side that goes back to the left
     s = Sheet(700, 400)
     quay(s, 250)
-    s.add(board(40, 130, 210), dots(9, 40, 130, 210, 11), board(300, 90, 260), digit(9, 385, 120, 1.9, PAINT, 12))
+    size, x, y, far, up = 262, 236, 96, 128, 46
+    s.poly([(x, y), (x - far, y - up), (x + size - far, y - up), (x + size, y)], fill='#e9cf9f', stroke=DARK, width=3)
+    s.add(f'<g transform="matrix({far / size:.4f} {up / size:.4f} 0 1 {x - far} {y - up})">{board(0, 0, size, "#cfa873")}{dots(9, 0, 0, size, 15)}</g>', board(x, y, size), digit(9, x + 74, y + 34, 1.9, PAINT, 12))
     a, b = start(9)
-    s.dot(385 + 1.9 * a, 120 + 1.9 * b, RUST, 13)
-    s.arrow(385 + 1.9 * a, 120 + 1.9 * b, 385 + 1.9 * (a - 13), 120 + 1.9 * (b - 20), RUST, 6, head=20)
-    s.add(kit.person('alice', 626, 372, 1.5, -1, 8), brush(447, 306, 76, 1.5), pot(592, 388, .9))
+    px, py = x + 74 + 1.9 * a, y + 34 + 1.9 * b
+    s.dot(px, py, RUST, 13)
+    s.arrow(px, py, px - 1.9 * 13, py - 1.9 * 20, RUST, 6, head=20)
+    s.add(kit.person('alice', 622, 376, 1.5, -1, 8), brush(x + 74 + 1.9 * 32, y + 34 + 1.9 * 98, 71, 2.0), pot(560, 392, .9))
     s.save('03', lang, t['nine'])
 
-    # 4: which sign belongs to which dots
-    s = Sheet(700, 420)
-    s.rect(0, 0, 700, 420, '#eef5ee')
-    s.rect(0, 352, 700, 68, WOOD)
-    s.line(0, 352, 700, 352, DARK, 2.5)
-    for i, (up, down) in enumerate(zip(LANTERNS, SIGNS, strict=True)):
-        x = 42 + 164 * i
-        s.add(board(x, 24, 124), dots(up, x, 24, 124, 7.5), board(x, 230, 124), digit(down, x + 35, 246, .9, PAINT, 12))
-    s.save('04', lang, t['match'])
+    # 4: Alice's board with all the signs, each over its dots
+    s = Sheet(700, 430)
+    s.rect(0, 0, 700, 430, '#eef5ee')
+    s.rect(16, 16, 668, 398, WOOD, DARK, 4, r=14)
+    for n in range(1, 10):
+        row, column = (0, n - 1) if n <= 5 else (1, n - 6)
+        x, y = (36 if row == 0 else 100) + 127 * column, 32 + 189 * row
+        s.rect(x, y, 120, 178, CREAM, DARK, 1.6, r=8)
+        s.add(digit(n, x + 36, y + 11, .8, PAINT, 12), dots(n, x + 23, y + 99, 74, 6.4))
+    s.save('04', lang, t['table'])
 
-    # 5: Oliver has leaned on the wet three
+    # 5: which sign belongs to which crate
+    s = Sheet(700, 430)
+    quay(s, 318)
+    s.path('M0 34 Q350 62 700 34', stroke=INK, width=2.5, opacity=0)
+    for i, (up, down) in enumerate(zip(PAPERS, LEFT, strict=True)):
+        x = 88 + 208 * i
+        s.add(f'<g transform="rotate({(-3, 1, 3)[i]} {x + 54} 46)"><rect x="{x}" y="46" width="108" height="130" fill="#fff" stroke="{INK}" stroke-width="1.6"/>{digit(up, x + 24, 60, 1.0, PAINT, 12)}'
+              f'<rect x="{x + 12}" y="36" width="8" height="22" rx="2" fill="{RUST}"/><rect x="{x + 88}" y="36" width="8" height="22" rx="2" fill="{RUST}"/></g>')
+        s.add(board(x - 20, 234, 148), dots(down, x - 20, 234, 148, 8.6))
+    s.save('05', lang, t['match'])
+
+    # 6: Oliver has leaned on the wet three
     s = Sheet(700, 440)
     quay(s, 300)
     s.add(board(60, 130, 260), digit(3, 136, 168, 1.85, PAINT, 12))
     for x, y, h in ((240, 334, 26), (164, 348, 18)):
         s.line(x, y, x, y + h, PAINT, 5)
     s.add(oliver_with_print(520, 420, 3.1))
-    s.save('05', lang, t['lean'])
+    s.save('06', lang, t['lean'])
 
-    # 6: the mirror turns the print round
+    # 7: the mirror turns the print round
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#f6ead2')
     for x in range(35, 700, 70):
@@ -178,14 +202,14 @@ def draw(lang, t, num):
     me = oliver_with_print(0, 0, 2.5)
     s.add(f'<g transform="translate(200 404)">{me}</g>', f'<g transform="translate(526 372) scale(-.95 .95)">{me}</g>')
     s.path('M444 92 L484 52 M444 124 L516 52', stroke='#fff', width=6, opacity=0, extra='stroke-linecap="round" opacity=".7"')
-    s.save('06', lang, t['mirror'])
+    s.save('07', lang, t['mirror'])
 
-    # 7: the tray with flour
+    # 8: the tray with flour. The red arrow goes first; 4 and 5 have a blue one for the second go
     s = Sheet(700, 420)
     s.rect(0, 0, 700, 420, '#ecd2a8')
     s.rect(20, 18, 660, 384, '#8fa3ad', INK, 2.5, r=26)
     s.rect(38, 36, 624, 348, '#fdf8ec', '#6f808a', 1.5, r=16)
-    head = {1: (16, -16), 2: (5, -18), 3: (12, -12), 4: (-9, 18), 5: (-1.5, 21), 6: (-17, 11), 7: (22, 0), 8: (-9, -15), 9: (-7, -17)}
+    head = {1: (16, -16), 2: (5, -18), 3: (12, -12), 4: (-11, 19), 5: (-1.5, 21), 6: (-17, 11), 7: (22, 0), 8: (-9, -15), 9: (-7, -17)}
     for n in range(1, 10):
         row, column = (0, n - 1) if n <= 5 else (1, n - 6)
         x, y, k = (74 if row == 0 else 134) + 122 * column, 60 + 172 * row, 1.28
@@ -193,8 +217,11 @@ def draw(lang, t, num):
         a, b = start(n)
         px, py, (dx, dy) = x + k * a, y + k * b, head[n]
         s.arrow(px, py, px + 1.55 * dx, py + 1.55 * dy, RUST, 4, head=12)
+        if len(DIGITS[n]) == 2:
+            dx, dy = {4: (0, 30), 5: (30, 0)}[n]
+            s.arrow(px, py, px + 1.3 * dx, py + 1.3 * dy, PAINT, 4, head=12)
         s.dot(px, py, RUST, 9)
-    s.save('07', lang, t['flour'])
+    s.save('08', lang, t['flour'])
 
 
 both(draw, TEXT)
