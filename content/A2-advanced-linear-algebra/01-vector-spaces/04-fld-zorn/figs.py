@@ -17,19 +17,19 @@ TEXT = {
                 'A flat plane with two arrows in it and a third arrow w in the plane. An arrow v sticks out upwards',
                 'Four boxes, one inside the other, with the jars e1 to e6. Three marked jars lie in the third box. A dashed box lies round all',
                 'Two collections as large frames. On the left the box round the chain lies inside the frame, on the right it lies outside',
-                'Alice and Oliver before a large card: This shelf has a basis. The rest of the card is white',
+                'Alice and Oliver before a large card with the headline Jars for this shelf. Below it: This shelf has a basis. The rest is white',
                 '81 points with the price from −4 to 4 on nine levels, far from the straight line of the proportional price',
                 'Six steps: put one more in, boxes in boxes, the large box, Zorn’s lemma, nothing can join, a white card']),
     'vi': dict(
         cards=[('phiếu', '(1, 0), (0, 1)'), ('công thức', '1, x, x², x³, ...'), ('dãy số vô tận', '')], head='Các lọ của kệ này', reach='mọi thứ pha được', joins='được vào', no='không được', out='gom tất cả lại',
-        fault='có lỗi?', yes='mọi họ độc lập tuyến tính', finite='chỉ các họ hữu hạn', inside='ở bên trong', outside='không ở bên trong', card=['Kệ này', 'có cơ sở.'], length='độ dài tính ra mét', price='giá', fair='tỉ lệ',
+        fault='có lỗi?', yes='mọi họ độc lập tuyến tính', finite='chỉ các họ hữu hạn', inside='nằm trong', outside='nằm ngoài', card=['Kệ này', 'có cơ sở.'], length='độ dài tính ra mét', price='giá', fair='tỉ lệ',
         road=[('Cho thêm một lọ', 'nếu không pha được'), ('Hộp trong hộp', 'một xích'), ('Hộp lớn', 'hóa đơn hữu hạn dòng'),
               ('Bổ đề Zorn', 'ta tạm tin'), ('Không thêm được', 'đó là cơ sở'), ('Tấm thẻ trắng', 'chỉ ghi chữ "có"')],
         titles=['Ông Forsolk ngồi trên ghế đẩu trước ba tấm thẻ. Tấm thứ nhất ghi (1, 0), (0, 1), tấm thứ hai ghi 1, x, x², x³ và cứ thế, tấm thứ ba chỉ có đầu đề',
                 'Một mặt phẳng có hai mũi tên, và mũi tên thứ ba w cũng nằm trong mặt phẳng. Mũi tên v chĩa lên trên, ra ngoài mặt phẳng',
                 'Bốn cái hộp lồng nhau với các lọ từ e1 đến e6. Ba lọ được đánh dấu nằm trong hộp thứ ba. Một hộp nét đứt bọc ngoài tất cả',
                 'Hai bộ sưu tập vẽ thành hai khung lớn. Bên trái, hộp bọc cả xích nằm trong khung, bên phải thì nằm ngoài khung',
-                'Alice và Oliver đứng trước một tấm thẻ lớn ghi: Kệ này có cơ sở. Phần còn lại của tấm thẻ để trắng',
+                'Alice và Oliver đứng trước một tấm thẻ lớn có đầu đề Các lọ của kệ này. Bên dưới ghi: Kệ này có cơ sở. Phần còn lại để trắng',
                 '81 điểm có giá từ −4 đến 4 trên chín mức, nằm xa đường thẳng của giá tỉ lệ',
                 'Sáu bước: cho thêm một lọ, hộp trong hộp, hộp lớn, bổ đề Zorn, không thêm được, tấm thẻ trắng']),
 }
@@ -77,9 +77,9 @@ def joins(t, num):
 def chain(t, num):
     s = Sheet(700, 300)
     y = 134
-    for w, h in ((84, 56), (166, 82), (330, 160), (496, 200)):
-        s.rect(40, y - h / 2, w, h, BLUE, INK, 1.8, 10, .07)
-    s.rect(26, y - 114, 648, 228, 'none', ORANGE, 2.5, 12)
+    for left, right, h in ((58, 120, 56), (50, 200, 90), (42, 366, 162), (34, 532, 200)):
+        s.rect(left, y - h / 2, right - left, h, BLUE, INK, 1.8, 10, .07)
+    s.rect(20, y - 114, 660, 228, 'none', ORANGE, 2.5, 12)
     for k, x in enumerate((82, 162, 246, 328, 412, 494)):
         mark = k in (0, 2, 3)
         s.dot(x, y, ORANGE if mark else GREY, 19)
@@ -114,9 +114,10 @@ def white(t, num):
     s.dot(350, 16, INK, 4)
     s.rect(200, 22, 300, 262, '#fff', INK, 2.5, 5)
     s.rect(208, 30, 284, 246, 'none', PALE_LINE, 1, 3)
-    s.text(350, 62, t['card'][0], size=22, bold=True)
-    s.text(350, 90, t['card'][1], size=22, bold=True)
-    s.line(230, 106, 470, 106, GREY, 1.2)
+    s.text(350, 58, t['head'], size=17, bold=True)
+    s.line(230, 70, 470, 70, GREY, 1.2)
+    s.text(350, 104, t['card'][0], BLUE, size=22)
+    s.text(350, 132, t['card'][1], BLUE, size=22)
     s.add(person('oliver', 150, 296, 1.05, 1, 50), person('alice', 560, 296, 1.05, -1))
     return s
 

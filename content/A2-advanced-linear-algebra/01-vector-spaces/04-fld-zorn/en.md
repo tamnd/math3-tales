@@ -21,7 +21,7 @@ When may a jar $v$ join? If $v$ can be mixed from the others, it may not, becaus
 
 $$a\,v+(\text{some of the old jars})=\mathbf 0$$
 
-If $a$ is not 0, one divides by $a$, and $v$ comes out as a mixture of the old jars. That was excluded. So $a=0$, and then only old jars are left on the bill, and they are independent, so all their amounts are 0 too.
+If $a$ is not 0, one divides by $a$, and $v$ comes out as a mixture of the old jars. But we supposed that it cannot be mixed from them. So $a=0$, and then only old jars are left on the bill, and they are independent, so all their amounts are 0 too.
 
 ![Figure 2. Two independent arrows reach a whole plane. An arrow v that sticks out of the plane may join them, and an arrow w in the plane may not.](figs/02-en.svg)
 
@@ -29,13 +29,15 @@ So there is a plan. As long as something on the shelf cannot be mixed, put it in
 
 "Then we go on until we are finished," said Oliver. He put $e_1$ in front, then $e_2$, then $e_3$, and because he had learned something the day before, he did not go to the end himself. He imagined that he had been there. All $e_1,e_2,e_3,\dots$ were standing in a row. Was it finished?
 
-It was not. The list $(1,1,1,\dots)$ could still join. After it came others, and after endlessly many of these there were still others. One could go on "endlessly often, and then endlessly often again", and nobody could say on which evening one would be home.
+It was not. The list $(1,1,1,\dots)$ could still join, and that would be the first step of a second day. But after a second day, and after a hundredth, all jars in front can still be numbered, and tale 1.3 has shown that such a row is too short for this shelf. So "go on for ever" is not a proof. It gives a larger family after each step, and it never gives a reason why one of them should be the last.
 
 ## Boxes in boxes
 
 The professor had been listening with his eyes closed. He asked what they had in their hands at the end of such a day, when endlessly many steps were behind them.
 
-Alice drew each stage as a box: the box with $e_1$, round it the box with $e_1,e_2$, round it the box with $e_1,e_2,e_3$, and so on. A collection of sets in which of any two one lies inside the other is called a **chain**. At the end of the day one puts everything together that was in any of the boxes. Is this large family still independent? Each single box was. But it is not a member of the chain, it is something new, and perhaps a fault has crept in at the last moment.
+Alice drew each stage as a box: the box with $e_1$, round it the box with $e_1,e_2$, round it the box with $e_1,e_2,e_3$, and so on. Take any two of these boxes: one of them lies inside the other. A collection of sets with this property is called a **chain**. A chain need not stop after one day. If the boxes of the second day are added, each round all boxes of the first, it is still a chain.
+
+At the end one puts everything together that was in any of the boxes. Is this large family still independent? Each single box was. But the large family need not be one of the boxes, and perhaps a fault has crept in at the last moment.
 
 ![Figure 3. Some boxes of a chain, and one large box round all of them. A fault would need only a few jars, here three, and these already lie together in one of the inner boxes.](figs/03-en.svg)
 
@@ -55,36 +57,36 @@ It has not, and the basket is the reason. A fault would be a bill for $\mathbf 0
 |     And it was faultless too.
 :::
 
-So one never gets stuck at the end of a day. Whatever chain of independent families one has built, there is an independent family that contains them all, and from there one can go on. The only thing that is still missing is the word "finished".
+So whatever chain of independent families one has built, there is an independent family that contains them all, and from there one can go on. What is still missing is the word "finished".
 
 ## The sentence that does the rest
 
 This word is supplied by a sentence that carries the name of Max Zorn.
 
-**Zorn's lemma.** Let a collection of sets be given that is not empty. If each chain in it lies inside one member of the collection, then the collection has a **maximal** member: one that lies inside no larger member.
+**Zorn's lemma.** Let a collection of sets be given that is not empty. Suppose that for each chain in it the collection has a member that contains all sets of the chain. Then the collection has a **maximal** member: one that lies inside no larger member.
 
 | Word | In the store |
 |---|---|
 | The collection | all independent families of jars for this shelf |
 | A chain | boxes, each inside the next |
-| One member round the chain | the large box, which is still independent |
+| A member that contains the chain | the large box, which is still independent |
 | A maximal member | an independent family that nothing more can join: a basis |
 
 "Maximal" does not mean "the largest of all". For the recipes with powers up to $x$ the families $\{1,x\}$ and $\{1,1+x\}$ are both maximal, and neither lies inside the other.
 
-The condition about the chains is not decoration. Take the collection of all **finite** independent families of recipes. The boxes $\{1\}$, $\{1,x\}$, $\{1,x,x^2\}$ and so on are a chain, but the large box round them has endlessly many jars, so it does not belong to the collection. And indeed there is no maximal member here: to each finite family one can add a power that is higher than all in it.
+The condition about the chains is necessary. Take the collection of all **finite** independent families of recipes. The boxes $\{1\}$, $\{1,x\}$, $\{1,x,x^2\}$ and so on are a chain, but the large box round them has endlessly many jars, so it does not belong to the collection. And indeed there is no maximal member here: to each finite family one can add a power that is higher than all in it.
 
 ![Figure 4. On the left, a member of the collection lies round each chain. On the right, only finite families are allowed, and nothing in the collection lies round the whole chain.](figs/04-en.svg)
 
-Why is Zorn's lemma true? Here we must be honest. It is not proved in this tale, and it does not follow from the other ground rules for sets. Mathematicians accept it as a ground rule of its own. It says the same as another ground rule, the axiom of choice: if there are ever so many boxes, and none of them is empty, one may take one thing out of each, also without a rule that says which one. Volume F1 has met this rule in its last pages about infinite sets, and the handbook shows in Section 1.4 of this volume where it is used.
+Why is Zorn's lemma true? Here we must be honest. This tale does not prove it, and it does not follow from the other axioms, the ground rules for sets. Mathematicians accept it as an axiom of its own. It says the same as another axiom, the **axiom of choice**: if there are ever so many boxes, and none of them is empty, one may take one thing out of each, also without a rule that says which one. That the two say the same is a theorem, and we take it on trust too. Volume F1 has met the axiom of choice in its last pages about infinite sets.
 
-For this price one gets much. **Each vector space has a basis**, whatever lies on its shelf. More than that: one can start the boxes with any independent family, so each independent family can be enlarged to a basis. And if one looks only at jars from a family that reaches all, one finds a basis inside it. If only finitely many jars are needed, all this comes to an end by itself after a few steps, and one needs no lemma.
+For this price one gets much. **Each vector space has a basis**, whatever lies on its shelf. More than that: one can start the boxes with any independent family, so each independent family can be enlarged to a basis. And if a family reaches all, one can allow only jars from this family. A maximal independent choice among them is a basis: each other jar of the family can be mixed from the chosen ones, and so everything can. If finitely many jars reach all, one needs no lemma. Tale 1.5 will show that then no independent family is larger than these, so the plan "put one more in" must come to an end.
 
 ## What is on the card
 
-So Forsolk could write after all. He wrote with a firm hand: *This shelf has a basis.*
+So Forsolk could write after all. Under the headline he wrote with a firm hand: *This shelf has a basis.*
 
-Oliver bent over the card. "And which one?" The space below stayed white. The proof says that there is a maximal family, and it says nothing about how to name a single jar beyond the first few. It is like a sealed letter from an honest man who states that somewhere there is a key.
+Oliver bent over the card. "And which one?" The space below stayed white. The proof says that there is a maximal family, and it says nothing about how to name a single jar beyond the first few.
 
 ![Figure 5. The card as it hangs there today.](figs/05-en.svg)
 
@@ -96,13 +98,13 @@ Oliver bent over the card. "And which one?" The space below stayed white. The pr
 | So Oliver looked long and hard
 |     And tried the other side.
 |
-| The other side was just as white.
-|     "And where?" he asked. "And which?"
-| The card was true. The card was right.
-|     It did not scratch his itch.
+| The other side was white as snow.
+|     "Which jars?" he asked. "And where?"
+| The card says only what we know:
+|     There is a basis there.
 :::
 
-Can one do anything with a basis that nobody has seen? A ribbon seller could. Her rule is that two pieces together cost what the pieces cost one by one: $f(s+t)=f(s)+f(t)$. Everybody would think that then a ribbon twice as long costs twice as much, and that the price is simply proportional to the length. She has 1 coin for 1 metre and, as a special offer, 0 coins for $\sqrt2$ metres.
+Can one do anything with a basis that nobody has seen? A ribbon seller could. Her rule is that two pieces together cost what the pieces cost one by one: $f(s+t)=f(s)+f(t)$. So a ribbon twice as long costs twice as much, because it is two equal pieces. Half a ribbon costs half, and $\frac34$ of it costs $\frac34$. Everybody would think that then the price is proportional for every length. But she asks 1 coin for 1 metre and, as a special offer, 0 coins for $\sqrt2$ metres.
 
 Is she allowed to? The real numbers are a vector space over the fractions, because one can add lengths and stretch them by fractions. In it $1$ and $\sqrt2$ are independent, since $\sqrt2$ is not a fraction. So each length $a+b\sqrt2$ with fractions $a$ and $b$ has one bill only, and she may charge $a$ for it. No customer can ever catch her in a contradiction.
 
