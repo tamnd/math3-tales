@@ -1,235 +1,168 @@
 ---
-title: Những người lính trên cát
+title: Những chiếc chốt đòi leo cao
+form: 2
+quote: "Từ dưới này nhìn lên, viên kẹo trông gần lắm. Nghe nói từ trên kia nhìn lên, trông vẫn gần như thế."
+by: "Một chiếc chốt ở hàng thứ bảy dưới vạch"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đây là buổi tối thứ ba ở Phố Thách Đố. Alice có một trang sổ mang đầu đề "Cái gì đi một chiều". Đến giờ trên đó có hai thứ, tổng của tất cả và một ngôi sao bằng dây, và cả hai đều đã cho thấy một trò chơi phải dừng. Cái túi của câu hỏi nửa đêm bắt đầu lúc chín giờ. Bây giờ là tám giờ năm phút. Alice và Oliver đã đi xuống cầu thang dưới cầu cảng, và Oliver đang đứng lên cánh trái của ai đó.
+Trên bức tường cuối phòng máng lăn bi treo một viên kẹo bạc hà chưa ai được ăn. Viên kẹo ngày xưa màu xanh, lủng lẳng trên một sợi chỉ trước tấm bảng đục đầy lỗ. Chỗ treo kẹo cao hơn vạch trắng trên bảng đúng năm hàng.
+
+Dưới vạch, lỗ nào cũng cắm một chiếc chốt gỗ. Trên vạch, lỗ nào cũng trống. Tấm bảng chạy xuống qua một khe ở sàn nhà, về phía mặt biển, và ở dưới ấy chẳng thấy đâu là cuối, hay ít ra chưa nghe ai nói là có. Bác Corbren là người khó mở miệng từ chối, nên đã trót hứa: ai cần thêm một hàng lỗ có cắm chốt thì sẽ có, ở phía dưới hay ở hai bên, xin bao nhiêu cũng được. Mỗi chiếc chốt mới, bác kẹp giữa hai ngón tay mang ra, nâng niu như mang một quả trứng.
+
+Chỉ được làm một việc. Một chiếc chốt được **nhảy** qua đầu chiếc chốt ngay cạnh, sang trái, sang phải, lên hay xuống, vào cái lỗ liền sau, miễn là lỗ ấy trống. Chiếc chốt vừa bị nhảy qua thì phải rút ra khỏi bảng. Ai đưa được một chiếc chốt vào cái lỗ sau viên kẹo thì được ăn viên kẹo.
+
+![Hình 1. Tấm bảng. Dưới vạch, lỗ nào cũng có chốt, kéo dài vô tận. Đích là cái lỗ ở hàng 5.](figs/01-vi.svg)
+
+Có làm được không? Bạn hãy kẻ ô trên giấy, vạch một đường ngang, rồi xếp những đồng xu ở phía dưới. Cần mấy đồng xu để đưa được một đồng lên hàng 1? Còn hàng 2?
+
+## Hai, bốn, tám, hai mươi
+
+Muốn lên hàng 1, hai chiếc chốt là đủ, chiếc này ở dưới chiếc kia. Chiếc dưới nhảy qua chiếc trên là tới nơi. Hàng 2 cần bốn chiếc.
+
+![Hình 2. Bốn chiếc chốt đưa một chiếc lên hàng 2. Mỗi cú nhảy tốn một chiếc, nên sau ba cú nhảy còn lại một chiếc.](figs/02-vi.svg)
+
+Hàng 3 làm cả bọn mất nửa giờ và tám chiếc chốt. Alice ghi lên tường các số 2, 4, 8 và tưởng mình đã biết số tiếp theo. Nhưng với mười sáu chiếc thì mãi không lên được hàng 4, phải đến hai mươi chiếc mới tìm ra cách. Lát nữa bạn sẽ thấy cách ấy.
+
+| Muốn lên hàng | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Số chốt cần có | 2 | 4 | 8 | 20 | ? |
+
+"Thế thì năm mươi," Oliver nói. "Hay một trăm cho chắc."
+
+Bác Corbren gật đầu rồi đi lấy chốt. Những chiếc chốt cùng lên đường, Oliver gọi là một **đội quân**. Đội quân năm mươi chiếc không tới nơi. Trong đội quân một trăm chiếc, bác vẫn kẹp từng chiếc giữa hai ngón tay mang ra, có một chiếc lên được hàng 4 với ba chiếc khác ở gần, rồi kẹt lại. Oliver xin đến hàng thứ mười dưới vạch, rồi hàng thứ hai mươi. Nhưng chốt ở dưới sâu muốn lên thì phải nhảy, mỗi cú nhảy lại tốn một chiếc, nên đường càng dài thì số đi được tới nơi càng ít.
+
+Trên tường lúc này đã có mười bốn bức vẽ những đội quân không tới đích. Trông chúng giống một lời chứng minh, mà thật ra chẳng chứng minh được gì. Mười bốn lần hỏng chỉ nói về mười bốn lần thử ấy, trong khi còn vô số cách khác. Muốn nói "không thể làm được", phải có một lý do đúng cho cả những cách chưa ai thử.
+
+## Một chiếc chốt đáng giá bao nhiêu
+
+"Sao lại đếm chiếc nào cũng như chiếc nào?" Alice hỏi. "Chiếc ở gần đỉnh phải đáng giá hơn chiếc ở dưới hầm chứ."
+
+Thế là cô bé thôi đếm chốt mà đem cân. Mỗi cái lỗ có một trọng lượng, tùy theo **khoảng cách** tới đích, tức là số bước đi từ lỗ này sang lỗ kề bên, theo chiều ngang và chiều dọc. Chính cái đích nặng $1$. Cách đích một bước thì trọng lượng là một số $x$ nhỏ hơn $1$. Cách hai bước là $x\cdot x=x^2$, cách ba bước là $x^3$, cứ như vậy. Trọng lượng của cả thế là tổng trọng lượng của những lỗ đang có chốt.
+
+Chọn $x$ bằng bao nhiêu? Ta muốn một con số mà không cú nhảy nào làm lớn lên được. Cú nhảy đáng lo nhất là cú nhảy thẳng về phía đích. Hai chiếc chốt cách đích $2$ bước và $1$ bước biến mất, một chiếc hiện ra đúng ở đích. Trước cú nhảy, hai chiếc nặng $x^2+x$. Sau cú nhảy, ta có $1$.
+
+| Ta thử | Lúc trước, $x+x^2$ | Lúc sau | Cú nhảy làm trọng lượng |
+|---|---|---:|---|
+| $x=0{,}5$ | $0{,}5+0{,}25=0{,}75$ | $1$ | tăng, vậy là vô dụng |
+| $x=0{,}6$ | $0{,}6+0{,}36=0{,}96$ | $1$ | vẫn còn tăng một chút |
+| $x=0{,}62$ | $0{,}62+0{,}3844=1{,}0044$ | $1$ | giảm một chút |
+
+Ở giữa $0{,}6$ và $0{,}62$ có một số làm cho hai bên bằng nhau tuyệt đối:
+
+$$x+x^2=1,\qquad x=\frac{\sqrt5-1}2\approx0{,}618$$
+
+Ta lấy đúng số ấy. Khi đó cú nhảy tốt nhất không mất gì, cũng không được thêm gì.
+
+![Hình 3. Trọng lượng của từng lỗ ở gần đích, với x = 0,618, làm tròn đến ba chữ số. Các lỗ cách đích bằng nhau thì nặng bằng nhau. Hàng dưới cùng là hàng chốt cao nhất của tấm bảng đầy, ngay dưới vạch trắng.](figs/03-vi.svg)
+
+Ở xa đích hơn, điều này vẫn đúng, vì mọi trọng lượng chỉ cùng nhau nhỏ đi. Nhân $x^2+x=1$ với $x$ ta được $x^3+x^2=x$, và cứ thế cho mọi khoảng cách. Nhìn vào Hình 3 có thể thử lại: $0{,}236+0{,}382=0{,}618$.
+
+Nhưng không phải cú nhảy nào cũng hướng thẳng về đích. Một chiếc chốt khi nhảy đi hai bước trên một đường thẳng, và mỗi bước đưa chốt lại gần đích thêm một hoặc ra xa thêm một. Có thể cả hai bước cùng lại gần, có thể cả hai cùng ra xa, và cũng có thể bước đầu lại gần, bước sau ra xa, vì chốt băng qua cột hay hàng có đích. Còn ra xa trước rồi mới lại gần thì trên một đường thẳng không thể có. Vậy có ba loại cú nhảy, không hơn.
+
+![Hình 4. Ba loại cú nhảy. Hai chiếc chốt nhạt biến mất, chiếc chốt đậm là chiếc vừa tới. Trọng lượng không lần nào tăng.](figs/04-vi.svg)
+
+Chốt nhảy về phía đích thì trọng lượng giữ nguyên. Chốt nhảy ra xa đích thì hai chiếc biến mất đều ở gần đích hơn chiếc mới, nên trọng lượng giảm. Còn nếu chốt nhảy ngang qua cột có đích, chiếc chốt sẽ đáp xuống chỗ cách đích đúng bằng lúc trước, và ta mất đi trọng lượng của chiếc ở giữa. Nhảy qua hàng có đích thì cũng vậy. Thế là trọng lượng của cả thế có thể giữ nguyên hoặc giảm, nhưng **không cú nhảy nào làm trọng lượng tăng**. Đó là một nửa bất biến.
+
+Tổng của tấm bảng có chuông và số cặp bi cùng bát thay đổi sau mọi nước đi, nên hứa được là sẽ dừng. Trọng lượng là nửa bất biến thuộc loại kia. Ở những cú nhảy tốt nhất, trọng lượng đứng yên, nên không cho ta biết việc nhảy có dừng hay không. Nhưng ta đâu có hỏi chuyện ấy. Ta hỏi có tới được đích không, và chỉ cần trọng lượng không bao giờ tăng là đủ trả lời. Một chiếc chốt ở đích nặng $1$. Vậy đội quân nào lúc đầu nhẹ hơn $1$ thì không bao giờ tới nơi, dù nhảy cách nào.
+
+::: {.verse}
+**Chốt tính sổ**
+
+| Đôi ta đi, một người về,
+| Thay cho cả cặp, chẳng hề nhẹ hơn.
+| Có người giận dỗi từng cơn,
+| Nhảy lui ngắm biển, sóng vờn dưới chân.
+| Nhảy rồi mới biết hụt cân:
+| Mười phần, giữ được hai phần hơn thôi.
 :::
 
-"Cánh trái của ai?" Oliver hỏi.
+## Đội quân vô tận nặng bao nhiêu?
 
-"Của em. Em là tướng."
+Các đội quân của Oliver lần nào cũng khác, nhưng đội nào cũng là một phần của một đội duy nhất: tấm bảng đầy. Vì vậy Alice cân luôn cả tấm bảng. Ở đó có vô số chốt. Cộng vô số số hạng lại thì chẳng phải sẽ lớn vô cùng hay sao?
 
-Vị tướng bảy tuổi. Đầu đội cái mũ gấp bằng giấy báo, trên mũ vẫn đọc được một nửa bản tin thời tiết. Trước mặt vị tướng có một sợi dây thừng nằm trên cát. Bên này dây là những ô vuông vẽ bằng ngón tay, và trong các ô có những cái chốt gỗ đứng. Bên kia dây cũng có ô, nhưng không có chốt. Cách dây năm hàng có một lá cờ cắm trên que.
+Cô lấy một thanh gỗ và coi chiều dài của thanh gỗ là $1$. Vì $1=x^2+x$, cô cưa được một khúc dài $x^2$, còn lại $x$. Vì $x=x^3+x^2$, từ phần còn lại cô cưa được một khúc $x^3$, còn lại $x^2$. Từ đó lại cưa được một khúc $x^4$, còn lại $x^3$, và cứ thế tiếp tục. Mỗi lần, phần còn lại chỉ bằng $0{,}618$ phần còn lại lần trước, nên muốn nhỏ bao nhiêu cũng được. Không mẩu gỗ nào bị bỏ sót mãi.
 
-"Quân của em đấy," vị tướng nói. "Còn kia là chỗ nó phải tới."
+![Hình 5. Một thanh gỗ cưa đi cưa lại. Các khúc màu xanh là x², x³, x⁴, ..., phần còn lại màu xám nhỏ dần đến hết. Vậy tất cả các khúc cộng lại dài đúng 1.](figs/05-vi.svg)
 
-"Muộn thế này em còn làm gì ở đây?" Alice hỏi.
+$$x^2+x^3+x^4+x^5+\cdots=1$$
 
-"Em chờ bà. Bà đang quét dọn." Vị tướng chỉ ngón cái lên trên. Trên đầu, những viên bi lăn ầm ầm trong gian. "Bi rơi xuống hết thì bà mới được về. Thế bao giờ thì xong?"
+Vô số khúc gỗ, mà tất cả đều từ một thanh gỗ mà ra. Nếu bắt đầu muộn hơn thì mọi khúc cùng nhỏ đi theo một tỉ lệ: $x^3+x^4+\cdots=x$, rồi $x^4+x^5+\cdots=x^2$, rồi $x^5+x^6+\cdots=x^3$. Tổng bao giờ cũng là lũy thừa có số mũ **kém số mũ đầu tiên hai đơn vị**.
 
-Alice không biết. Cô chỉ lùi lại một bước, ra khỏi cánh trái.
+Giờ trở lại tấm bảng. Thẳng dưới đích là cột giữa. Chiếc chốt trên cùng của cột này cách đích $5$ bước, chiếc tiếp theo $6$ bước, rồi $7$ bước. Vậy cột giữa nặng $x^5+x^6+\cdots=x^3$. Ở cột bên cạnh, chiếc nào cũng xa thêm một bước, nên cột ấy nặng $x^4$, cột kế nữa nặng $x^5$, cứ như vậy.
 
-## Hàng thứ năm
+![Hình 6. Trọng lượng của từng cột ghi ở phía trên cột. Tất cả các cột bên phải cộng lại nặng x⁴ + x⁵ + ... = x², các cột bên trái cũng thế.](figs/06-vi.svg)
 
-Đội quân chỉ có một cách đi. Một người lính nhảy thẳng qua đầu người đứng cạnh, tiến, lùi hoặc sang ngang, rồi đáp xuống ô ngay sau người đó, nếu ô ấy trống. Không bao giờ được nhảy chéo. Còn người bị nhảy qua thì về nhà.
+Tất cả các cột bên phải cột giữa cộng lại nặng $x^4+x^5+x^6+\cdots=x^2$. Tất cả các cột bên trái cũng nặng $x^2$. Vậy cả đội quân nặng
 
-"Về ăn tối," vị tướng nói và bỏ cái chốt vào xô. Vị tướng không thích mất lính.
+$$x^3+x^2+x^2=(x^3+x^2)+x^2=x+x^2=1$$
 
-Rồi vị tướng làm cho xem. Muốn tới hàng thứ nhất thì cần hai người: một người đứng trước, một người đứng sau, và người đứng sau nhảy qua sợi dây. Muốn tới hàng thứ hai thì cần bốn. Hàng thứ ba thì tám.
+Alice đặt bút xuống. Đội quân vô tận nặng đúng $1$, mà cái đích cũng nặng đúng $1$.
 
-"Còn hàng thứ tư thì hai mươi," vị tướng nói. "Ít nhất là thế. Em tìm ra hồi nghỉ hè."
+"Thế là vừa khít!" Oliver reo lên.
 
-"Thế hàng thứ năm?" Oliver hỏi.
+Thiếu đúng một chút. Ai tới được đích thì cũng tới sau một số cú nhảy nào đó, và trong ngần ấy cú nhảy chỉ có hữu hạn chiếc chốt tham gia. Những chiếc còn lại cứ đứng yên trong lỗ mà xem. Vậy thế nào cũng có chốt đứng ngoài, thật ra là vô số, và chiếc nào đứng ngoài cũng mang theo phần trọng lượng của mình. **Mỗi phần hữu hạn của đội quân đều nhẹ hơn $1$.** Không cú nhảy nào bù lại được. Một chiếc chốt ở đích lại nặng $1$. Cho nên không chiếc nào tới được đó, dù có một trăm chiếc hay một triệu chiếc.
 
-Vị tướng sửa lại cái mũ. "Ở đấy em có lá cờ," vị tướng nói.
+## Điều mà trọng lượng không cấm
 
-![Hình 1. Dưới cầu cảng lúc tám giờ năm phút. Sợi dây nằm trên cát, đội quân đứng bên này dây, và cách dây năm hàng là lá cờ.](figs/3-sand.svg)
+Nếu đích thấp xuống một hàng, chiếc chốt nào cũng gần đích hơn một bước, và mọi trọng lượng đều được chia cho $x$. Nhờ vậy ta tính được cả đội quân nặng bao nhiêu khi đích ở các hàng khác.
 
-Oliver quỳ xuống. Hai, bốn, tám, hai mươi. Vậy hàng sau có lẽ là năm mươi. Họ lấy năm mươi. Đội quân tới được hàng thứ tư, và ở đó có một người lính đứng một mình, không còn ai để nhảy qua. Họ lấy một trăm. Vị tướng có cả một xô đầy. Alice cầm đèn, Oliver nhảy, vị tướng nói "Về ăn tối", và sau mười lăm phút lại có một người lính ở hàng thứ tư, đứng một mình.
+| Đích ở hàng | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Trọng lượng cả đội quân | 6,854 | 4,236 | 2,618 | 1,618 | 1 |
 
-"Em còn nữa," vị tướng nói.
+Với hàng 4 ta có $1{,}618$, lớn hơn $1$. Như thế đã đủ để nói là lên được hàng 4 chưa? Chưa. Như thế chỉ có nghĩa là trọng lượng không cấm. Ai bảo "làm được" thì phải làm cho xem, và đây là cách làm.
 
-Đúng là còn. Nhưng có nên cứ lấy thêm mãi không? Nhỡ có một số lính nào đó là đủ, mà lần nào họ cũng dừng ngay trước số ấy? Và nhỡ không có số nào cả?
+![Hình 7. Hai mươi chiếc chốt đưa một chiếc lên hàng 4. Mỗi hình vẽ các chốt trước những cú nhảy của hình ấy, và các con số cho biết thứ tự nhảy. Sau cú thứ 19 chỉ còn một chiếc, đứng đúng ở đích.](figs/07-vi.svg)
 
-![Hình 2. Những đội quân nhỏ nhất cho hàng thứ nhất, thứ hai, thứ ba và thứ tư. Cần 2, 4, 8 và 20 người lính. Bạn đoán số tiếp theo là bao nhiêu?](figs/3-rows.svg)
+Với đích ở hàng 4, hai mươi chiếc chốt này nặng vừa đúng $1$, nên trong mười chín cú nhảy không cú nào được phép đánh rơi chút gì. Và quả thật không cú nào đánh rơi. Còn có thể dùng ít hơn hai mươi chiếc hay không lại là chuyện khác. Câu trả lời là không, nhưng điều này ở đây ta tin theo sách. Phần ghi chú lịch sử nói rõ đọc ở đâu.
 
-## Một người lính nặng bao nhiêu?
+## Con đường đã đi
 
-"Mấy người ở phía sau chẳng được việc gì," Oliver nói. "Cái cậu ở kia kìa, cậu ta lên được đến đằng trước thì một nửa đội đã về ăn tối rồi."
+Dấu hiệu của loại bài này là: trên đường tới đích, có cái gì đó bị hao đi. Khi ấy hãy cho mỗi chỗ một trọng lượng, càng nhỏ càng tốt, miễn là không nước đi nào làm cả thế nặng thêm, rồi đem cân lúc ban đầu.
 
-Alice nhìn cậu lính ở kia. Cậu ta đứng tít ngoài chỗ tối, cạnh cái cột cuối cùng của cầu cảng. "Cậu ấy được việc một chút," cô nói chậm rãi. "Nhưng ít hơn. Càng ở xa thì càng được tính ít." Cô lấy sổ tay ra. "Em cho mỗi người một cân nặng. Người đứng ở lá cờ nặng một. Người đứng cạnh đó nặng ít hơn, và cứ thế. Ai đứng cách lá cờ mười bước thì gần như không nặng gì."
+![Hình 8. Con đường từ những lần thử hỏng đến lý do. Mỗi ô ghi điều cần kiểm tra ở bước ấy.](figs/08-vi.svg)
 
-"Để làm gì?"
+Bác Corbren ngẫm nghĩ một hồi. Rồi bác trèo lên ghế, gỡ viên kẹo bạc hà khỏi sợi chỉ và bẻ làm ba, vì viên kẹo chẳng còn phải chờ ai nữa. Kẹo có vị bụi, thoảng một chút vị biển.
 
-"Em muốn đội quân không bao giờ nặng thêm. Dù em ấy nhảy thế nào. Khi đó mình cân nó trước lúc bắt đầu, và mình biết cái gì có thể tới nơi."
-
-Đó là một kế hoạch hay, và nó có một chỗ trống. Ít hơn là bao nhiêu?
-
-Oliver thử mỗi bước giảm một nửa. Hai người lính đứng trước sau, cách lá cờ một bước và hai bước. Người đứng sau nhảy và đáp xuống chỗ lá cờ. "Lúc trước là một nửa và một phần tư," cậu nói. "Ba phần tư. Lúc sau là một. Nó nặng thêm rồi!"
-
-"Vậy một nửa là ít quá. Hai người đi phải nặng bằng một người đến." Alice lấy sáu phần mười. 0,6 và, cho hai bước, 0,36. Cộng lại là 0,96. Vẫn nhẹ quá. Cô lấy 0,62, và thế là hơn một một tí xíu. Cô tẩy đi, lấy 0,618, và được 0,999924.
-
-"Không phải số nào trong mấy số này," cô nói. "Nhưng nó phải ở đó, ở giữa."
-
-"Nó ở đó đấy," có ai nói. Giáo sư đã đi xuống cầu thang và dừng ở bậc cuối cùng, vì đôi giày của ông. "Đó là một số nổi tiếng. Cộng với bình phương của chính nó thì được đúng một. Người ta đã xây đền theo nó, hay ít ra xây xong thì người ta nói thế."
-
-"Nó tên là gì ạ?"
-
-"Tỉ số vàng, hay đúng ra là em trai của tỉ số vàng. Các cháu tìm ra nó khi cân mấy người lính. Thế thật thà hơn."
-
-Alice ghi vào mỗi ô xem nó cách lá cờ mấy bước, và ghi cân nặng ở dưới. Một: 0,618. Hai: 0,382. Ba: 0,236. Số nào cũng nặng đúng bằng hai số tiếp theo cộng lại.
-
-"Nhảy về phía lá cờ thì cân nặng giữ nguyên," cô nói. "Còn nhảy ra xa?"
-
-Oliver nhảy ra xa. Một người nhẹ đến, và hai người nặng hơn đi mất. Nhẹ đi. Cậu nhảy sang ngang, vượt qua cột có lá cờ. Người đến nặng bằng người vừa nhảy, còn người ở giữa thì mất. Cũng nhẹ đi.
-
-"Nó không bao giờ nặng thêm," Oliver nói. "Không bao giờ!"
-
-*Cân nặng, không bao giờ lên*, Alice viết.
-
-![Hình 3. Các con số cho biết mỗi ô cách lá cờ mấy bước. Ba mũi tên là ba kiểu nhảy: về phía lá cờ, sang ngang qua cột của lá cờ, và ra xa lá cờ. Với kiểu nào thì đội quân vẫn nặng như cũ? Trong bảng bên phải, dấu chấm là dấu phẩy thập phân.](figs/3-weights.svg)
-
-## Cả bãi biển
-
-"Thế thì cân đi," vị tướng nói. Nãy giờ vị tướng vẫn im lặng. "Cân quân của em đi."
-
-"Em có bao nhiêu người?"
-
-"Tất cả," vị tướng nói. Cánh tay vung một vòng, gom cả bãi biển, cái xô và bóng đêm.
-
-Thế là họ cân tất cả. Mỗi ô bên này sợi dây có một người lính, sang trái đến hết tầm mắt, sang phải đến hết tầm mắt, còn phía sau thì xuống biển, qua biển, đến tận chân trời. Oliver nuốt nước bọt. Nhiều vô tận. Một thứ như thế thì cộng làm sao được?
-
-"Một hàng dọc trước đã," Alice nói. "Một hàng lính, người nọ sau người kia. Người đầu cách lá cờ hai bước, người sau ba bước, và cứ thế, đến chân trời."
-
-Oliver ngắt một cọng cỏ khô dài. "Đây là một," cậu nói. "Một thì bằng chỗ một và chỗ hai. Chỗ hai là người đầu hàng của mình, vậy anh đặt đoạn ấy xuống." Cậu bẻ nó ra. "Còn lại chỗ một. Nó bằng chỗ hai và chỗ ba. Anh đặt chỗ ba xuống, còn lại chỗ hai. Nó bằng chỗ ba và chỗ bốn. Anh đặt chỗ bốn xuống." Cậu dừng lại. Trên tay cậu còn một mẩu cỏ dài bằng cái móng tay. "Miếng bánh! Lúc nào cũng còn một mẩu, và nó cứ nhỏ dần."
-
-"Vậy cả hàng nặng một," Alice nói. "Đúng một, nếu nó đi đến chân trời. Còn nếu nó dừng ở bất cứ đâu thì nó nặng ít hơn một chút."
-
-"Hàng bắt đầu ở chỗ hai thì nặng bằng chỗ không. Lúc nào cũng gần hơn hai chỗ!"
-
-Sau đó chỉ mất vài phút. Người lính ngay dưới lá cờ, sát sợi dây, đứng cách năm bước. Cột dọc từ người ấy trở ra sau nặng bằng một người lính ở chỗ ba. Hai cột bên cạnh bắt đầu ở chỗ sáu và mỗi cột nặng bằng một người ở chỗ bốn. Cột tiếp theo nặng bằng chỗ năm, rồi chỗ sáu, và cứ thế sang trái đến chân trời. Mà đó lại là một hàng! Hàng ấy bắt đầu từ chỗ bốn, nên nặng bằng chỗ hai. Bên phải cũng vậy.
-
-Alice viết ra những gì còn lại. Chỗ ba, cho cột ở giữa. Chỗ hai, cho tất cả bên trái. Chỗ hai, cho tất cả bên phải.
-
-"Ba với hai là chỗ một," Oliver nói. "Còn chỗ một với chỗ hai là," và cậu không nói tiếp.
-
-"Một," Alice nói.
-
-![Hình 4. Cọng cỏ được bẻ hết lần này đến lần khác, và cả một hàng lính vừa đúng bằng một cọng cỏ. Bên dưới là bãi biển: ở giữa, bên trái và bên phải.](figs/3-bars.svg)
-
-Tất cả cùng nhìn lá cờ. Toàn bộ lính trên bãi, đến tận chân trời và nhiều hàng vô tận, nặng đúng bằng một người lính duy nhất đứng ở đó.
-
-"Vậy là vừa đủ," Oliver nói nhỏ.
-
-"Nếu không thiếu ai," Alice nói. "Và nếu tất cả về ăn tối, trừ một người. Mà thế là vô tận lần nhảy." Cô nhìn vào cái xô. "Đội quân nào em xếp ra được thì cũng dừng ở đâu đó. Khi ấy nó nặng ít hơn một. Mà nó không bao giờ nặng thêm. Còn ở lá cờ thì cậu lính phải nặng một."
-
-Biển lại gần thêm một chút. Một lúc lâu không ai nói gì.
-
-"Vậy một nghìn người cũng không được," vị tướng nói.
-
-"Không được."
-
-"Một triệu người cũng không được."
-
-"Không," Oliver nói. "Tất cả lính trên đời cũng không được. Anh rất tiếc."
-
-Vị tướng nghĩ. Từ mùa hè đến giờ, tối nào vị tướng cũng xuống bãi này, và tối nào cũng thiếu một hàng. Oliver đã bắt đầu tìm một câu gì để an ủi. Rồi vị tướng bước qua sợi dây, đi những bước dài đến hàng thứ năm, nhổ cái que lên khỏi cát, và cắm lá cờ vào hàng thứ tư.
-
-"Cờ *của em* mà," vị tướng nói.
-
-Rồi vị tướng xếp hai mươi người lính. Nhìn là biết đã tập nhiều. Không nghĩ, và không đi lại bước nào. Mười chín lần vị tướng nói "Về ăn tối", và sau lần thứ mười chín, một người lính gỗ nhỏ đứng trong ánh đèn, bên một lá cờ bằng vải đỏ.
-
-"Đấy," vị tướng nói. "Giờ thì mọi người cũng về nhà hết rồi."
-
-Trên đầu họ, đồng hồ đánh chín tiếng.
+Alice thả chiếc chốt cuối cùng vào xô. Trên tấm bảng này, cú nhảy nào cũng phải trả giá. Nhưng thử nghĩ xem, nếu cứ cho đi một thứ lại nhận về cả nắm, thì chuyện ấy có bao giờ kết thúc được không?
 
 ## Bí mật toán học
 
-Gọi $x$ là số dương thỏa mãn $x^2 + x = 1$, tức là $x = \frac{\sqrt5 - 1}{2} \approx 0{,}618$. Ô cách lá cờ $n$ bước có cân nặng $x^n$. Bước được đếm theo hàng dọc và hàng ngang, không đếm chéo. Cân nặng $W$ của một đội quân là tổng cân nặng các ô của nó.
+> **Trọng lượng.** Đặt $x=\dfrac{\sqrt5-1}2$, khi đó $x+x^2=1$. Cái lỗ cách đích $d$ bước có trọng lượng $x^d$.
+>
+> **Mỗi cú nhảy.** Về phía đích: $x^{d+2}+x^{d+1}=x^d$, tổng trọng lượng giữ nguyên. Ra xa đích, hoặc ngang qua hàng hay cột có đích: tổng trọng lượng giảm.
+>
+> **Tổng vô hạn.** $x^n+x^{n+1}+x^{n+2}+\cdots=x^{n-2}$.
+>
+> **Hàng 5.** Tất cả các chốt dưới vạch nặng đúng $1$, nên hữu hạn chiếc thì nhẹ hơn $1$. Đích nặng $1$. Vậy sau hữu hạn cú nhảy, không chiếc chốt nào lên được hàng 5.
+>
+> **Các hàng từ 1 đến 4** đều lên được, với 2, 4, 8 và 20 chiếc chốt.
 
-Một bước nhảy về phía lá cờ lấy đi $x^{n+2}$ và $x^{n+1}$ rồi đem đến $x^n$. Mà
+Ba dấu chấm sau dấu cộng cuối cùng nghĩa là tổng cứ kéo dài không dứt. Giá trị của tổng là chiều dài mà các khúc gỗ lấp dần cho đầy, khi ta cộng thêm mãi.
 
-$$x^{n+2} + x^{n+1} = x^n\,(x^2 + x) = x^n .$$
+## Sổ tay của Alice
 
-Vậy $W$ giữ nguyên. Với bước nhảy ra xa lá cờ hoặc qua cột của lá cờ thì $W$ nhỏ đi. Vậy $W$ là một đơn biến: nó không bao giờ tăng. Lần này nó không cho thấy trò chơi phải dừng. Nó cho thấy người ta đi được bao xa.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Trọng lượng cho từng chỗ | Chiếc chốt gần đỉnh và chiếc chốt dưới hầm | Biến cả thế thành một con số |
+| Cách chọn $x$ | Cú nhảy tốt nhất không mất gì | Để chặn được sát nhất |
+| Ba loại cú nhảy | Lại gần, ra xa, băng ngang | Biết chắc là không bỏ sót loại nào |
+| Tổng vô hạn | Thanh gỗ cưa đi cưa lại | Cân được vô số chiếc chốt |
+| Chiếc chốt đứng ngoài | Đội quân kiễng chân, còn thiếu một chút mới đến 1 | Chứng tỏ một việc không thể làm được bằng bất cứ cách nào |
+| Không cấm | Hai mươi chiếc chốt, mười chín mũi tên | Nhớ rằng muốn nói "làm được" thì phải chỉ ra các nước đi |
 
-Với một hàng ô từ $n$ bước đến chân trời ta có
+## Thử nghĩ xem
 
-$$x^n + x^{n+1} + x^{n+2} + \cdots = \frac{x^n}{1-x} = \frac{x^n}{x^2} = x^{n-2} .$$
+1. Vì sao chỉ kiểm tra cú nhảy về phía đích thì chưa đủ?
+2. Lời chứng minh hỏng ở đâu nếu lấy $x=0{,}5$? Còn nếu lấy $x=0{,}9$?
+3. Viên kẹo treo ở hàng 5, phía trên chỗ giữa bảng. Nếu treo lệch sang phải, vẫn ở hàng 5, thì có dễ hơn không?
 
-Cột dưới lá cờ bắt đầu ở $5$ bước và nặng $x^3$. Các cột ở một bên nặng $x^4 + x^5 + \cdots = x^2$. Tất cả các ô dưới sợi dây cộng lại nặng
-
-$$x^3 + x^2 + x^2 = x + x^2 = 1 .$$
-
-Một đội quân thật chỉ có hữu hạn người lính. Vì thế nó nặng ít hơn $1$, và nó không bao giờ đưa được ai tới lá cờ, vì một mình người ấy đã nặng $1$. Nếu lá cờ ở hàng thứ tư thì mỗi ô gần hơn một bước, và cả bãi nặng $\frac1x \approx 1{,}618$. Ở đó cái cân không cấm gì cả.
-
-::: verse
-| Hàng đầu chỉ cần hai người,
-| hàng hai bốn lính, tám thời hàng ba.
-| Hàng tư hai chục kéo ra,
-| hàng năm thì hỏi cả nhà cũng không.
-|
-| Gọi quân kín bãi, kín sông,
-| gọi cho đến chỗ trời trông giáp bờ.
-| Cả đoàn nặng đúng bằng cờ,
-| mà cờ đứng đó, còn chờ một ai.
+::: {.answers}
+**Lời giải.** 1. Lời hứa là "không cú nhảy nào làm trọng lượng tăng". Nếu còn một loại chưa kiểm tra, biết đâu có người dùng đúng loại ấy để kiếm thêm trọng lượng, và cả lý do sẽ thủng một lỗ. 2. Với $x=0{,}5$, cú nhảy về phía đích nâng trọng lượng từ $0{,}75$ lên $1$, nên trọng lượng lúc đầu chẳng cấm được gì. Với $x=0{,}9$, không cú nhảy nào làm trọng lượng tăng, nhưng đội quân lại quá nặng: riêng ba chiếc chốt cách đích $5$, $6$ và $6$ bước đã nặng $0{,}59+0{,}53+0{,}53$, lớn hơn $1$. Khi ấy trọng lượng cho phép quá nhiều. 3. Không. Tấm bảng kéo dài vô tận về cả hai bên, nên nhìn từ chỗ treo mới, đội quân bên dưới vẫn y như cũ.
 :::
 
-## Thử tại nhà: tám đồng xu
+## Ghi chú lịch sử
 
-Bạn vẽ các ô vuông lên một tờ giấy và một đường đậm cắt ngang. Dưới đường ấy, đặt năm đồng xu cạnh nhau ở hàng đầu, và ba đồng nữa thành cột dưới đồng ở giữa. Đồng xu nhảy như lính của vị tướng. Bạn có đưa được một đồng lên hàng thứ ba phía trên đường không? Nếu không được, hãy đếm xem những đồng nào chưa bị ai nhảy qua. Cần đủ cả tám đồng.
+**Đội quân của Conway.** Nhà toán học John Conway, sinh ở Liverpool năm 1937, nghĩ ra bài toán này vào năm 1961. Ông tìm ra những trọng lượng giống như trong truyện và dùng chúng chứng minh rằng không đội quân nào tiến được quá bốn hàng, nếu chỉ nhảy dọc và nhảy ngang. Năm 2007, George Bell, Daniel Hirschberg và Pablo Guerrero-García ghi lại đội quân nhỏ nhất cho bốn hàng là 2, 4, 8 và 20 chiếc, dẫn theo một cuốn sách của John Beasley. Các tác giả còn hỏi cần ít nhất bao nhiêu chốt khi được phép nhảy cả theo đường chéo, và những đội quân như thế tiến được xa hơn.
 
-::: {.play #sand-army}
-![](figs/play-still.svg)
-
-**Đội quân trên cát.** Hãy chạm vào một người lính, rồi chạm vào ô mà cậu ta sẽ đáp xuống. Ở trên có ghi đội quân nặng bao nhiêu. Một người ở lá cờ thì nặng 1. Có các đội quân cho hàng thứ hai, thứ ba và thứ tư. Nếu bị kẹt thì vị tướng sẽ chỉ cho bạn một bước. *Trên giấy: làm như với tám đồng xu.*
-:::
-
-## Câu đố
-
-1. Bốn người lính: ba người đứng cạnh nhau sát sợi dây, người thứ tư đứng sau người ở đầu bên phải. Làm thế nào để một người lên được hàng thứ hai?
-2. Có người nhảy ra xa lá cờ, từ 5 bước qua 6 đến 7. Đội quân nhẹ đi bao nhiêu? Cân nặng của 5, 6 và 7 bước vào khoảng $0{,}090$, $0{,}056$ và $0{,}034$.
-3. Hai mươi người lính của vị tướng nặng $0{,}618$ nếu lá cờ ở hàng thứ năm. Sau mười chín lần nhảy có một người đứng ở hàng thứ tư. Người ấy nặng bao nhiêu? Điều đó nói gì về các bước nhảy?
-
-::: answers
-**1.** Người thứ tư nhảy lên qua người đứng trước và đứng ở hàng thứ nhất. Trong hai người còn lại, người ở ngoài nhảy qua người bên cạnh và đáp xuống ngay sau lưng người thứ tư. Rồi cậu ta nhảy qua người ấy lên hàng thứ hai. **2.** $0{,}090 + 0{,}056$ đi mất, và $0{,}034$ đến. Đội quân nhẹ đi khoảng $0{,}112$, nhiều hơn cả một người lính ở 5 bước. **3.** Người ấy cách lá cờ một bước nên cũng nặng $0{,}618$. Vậy suốt cả đường đi không mất chút cân nặng nào. Cả mười chín lần nhảy đều về phía lá cờ.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Cái cân chỉ cho thấy điều gì không thể. Hàng thứ tư đi được là vì có người làm được. Còn chuyện mười chín người thì không đủ, vị tướng mới chỉ thử thôi. Điều ấy đúng, nhưng cần một chứng minh dài hơn.
-
-Và 0,618 chỉ là phần đầu của con số. Nó có vô tận chữ số, và chúng không bao giờ bắt đầu lặp lại. Quy tắc với bình phương thì chính xác, nên mọi tổng trên bãi biển cũng chính xác.
-
-## Trên bến tàu
-
-"Anh chị phải lên đi," vị tướng nói. "Chín giờ rồi. Cái túi bắt đầu đấy."
-
-"Em không lên à?" Alice hỏi.
-
-"Em phải ở đây. Không thì bà không tìm thấy em." Vị tướng bỏ từng cái chốt vào xô, và ai cũng thấy là vừa bỏ vừa đếm. Rồi vị tướng ngẩng lên. "Chị hỏi bà hộ em xem bao giờ thì về nhé? Bà chẳng bao giờ biết."
-
-Oliver đã lên đến giữa cầu thang. Cậu đang nghĩ đến cái túi, đến tấm bảng, và đến ba điểm. "Chỉ cần bỏ vào cho đủ," cậu tự nói. "Tướng thì có ít quá. Còn mình có cả một gian đầy bi."
-
-Alice nghe thấy, và cô không thích câu ấy chút nào.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Đội quân không có chiến tranh**
-
-John Conway nghĩ về đội quân này năm 1961. Ông cũng tìm ra các cân nặng, và nhờ đó biết rằng không thể tới hàng thứ năm. Có lẽ mãi năm 1976 nó mới được in lần đầu. Về sau có người cho máy tính đi tìm các đội quân. Muốn tới hàng thứ tư thì cần 20 người, và có đúng bốn cách xếp họ, nếu không tính các hình đối xứng. Câu đố này còn xuất hiện trong một cuốn tiểu thuyết của Mark Haddon, *The Curious Incident of the Dog in the Night-Time*.
-
-*Nguồn: G. I. Bell, D. S. Hirschberg và P. Guerrero-García, The minimum size required of a solitaire army, Integers 7 (2007), G07.*
-:::
-
-::: card
-**Có thật đấy · Cuối cùng vẫn tới hàng thứ năm**
-
-Simon Tatham không chịu để yên như thế. Nếu tất cả lính đến tận chân trời nặng đúng một, sao không dùng tất cả? Vậy là có một luật mới. Bước nhảy đầu tiên làm ngay, bước thứ hai sau nửa phút, bước thứ ba sau một phần tư phút nữa, bước tiếp theo sau một phần tám. Hết một phút thì vô tận bước nhảy đã xong, và ta được đi tiếp. Cùng với Gareth Taylor, Tatham đã tìm ra một cách như vậy. Cuối cùng có một người lính đứng ở hàng thứ năm, và cả bãi biển trống không.
-
-*Nguồn: Simon Tatham, Reaching row 5 in Solitaire Army, chiark.greenend.org.uk.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Chiếc túi rồi sẽ rỗng*, nơi Oliver đánh cuộc và có cả một gian đầy hạt đậu.
-
-**Quay lại:** 3.2, *Xuống mãi mà có dừng không?*, nơi có miếng bánh không bao giờ ăn xong. Cọng cỏ cũng biết chuyện ấy.
-
-**Bưu thiếp từ ga G1** (Tô pô): *"Oliver thân mến, chúng tôi đã bán cho một ông khách bãi biển đến tận chân trời, nhưng không kèm chân trời. Bây giờ ông ấy phàn nàn. Ông ấy muốn nhìn thấy hạt cát cuối cùng của mình, mà không có hạt nào như thế. Chúng tôi đã đề nghị bán thêm một sợi dây. Edmund & Sons, Hàng rào và Biên giới."*
-
-**Trong Math3 Handbook:** D11, mục 3.3, mệnh đề `prop:mono-conway` và hình `fig:mono-conway`.
-:::
+*Nguồn: G. I. Bell, D. S. Hirschberg và P. Guerrero-García, "The minimum size required of a solitaire army", Integers 7 (2007), G07; MacTutor History of Mathematics, "John Horton Conway".*

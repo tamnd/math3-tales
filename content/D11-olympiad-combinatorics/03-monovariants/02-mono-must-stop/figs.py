@@ -1,98 +1,161 @@
-"""The pictures of D11 3.2. The table, the strings and the stair are computed in sums.py."""
-from math import cos, pi, sin
+"""The eight pictures of D11 3.2, drawn from the run in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import INSIDE, LEFT, MOVES, PAIRS, RESTLESS, RUN, hop, inside, restless
 
-from kit import BLUE, GOLD, INK, RED, SKIN, arrow, line, save, text
-from sums import START, WAY, star, states
-
-WOOD, DARK = '#b98a55', '#6b4526'
-WHO = ('fat', 'son', 'feather', 'sailor', 'chips')
-
-
-def m(v): return f'−{-v}' if v < 0 else str(v)
-
-
-def head(x, y, who, s=1.0):
-    """The five of the round table: the fat man, his elder son, the woman with the feather, the sailor, the man with the chips."""
-    c, r, hat = {'fat': ('#5f8f6b', 21, '<path d="M-22 -10 H22 M-13 -11 V-26 H13 V-11" fill="#3b3a36" stroke="#3b3a36" stroke-width="4" stroke-linejoin="round"/>'),
-                 'son': (RED, 14, f'<path d="M-14 -5 A14 14 0 0 1 14 -5 H21" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'),
-                 'feather': ('#8c5a78', 15, '<path d="M-17 2 C-22 -20 22 -20 17 2 L20 12 M-17 2 L-20 12" fill="none" stroke="#7a5230" stroke-width="5"/><path d="M-22 -7 C-14 -24 14 -24 22 -7 Z" fill="#5c3a56"/><path d="M12 -16 C16 -36 28 -40 32 -34 C30 -24 22 -18 12 -16 Z" fill="#d9a41c"/>'),
-                 'sailor': ('#e9e6de', 16, '<path d="M-15 -6 H15 L10 -19 H-10 Z" fill="#35506e"/><path d="M-10 9 C-6 18 6 18 10 9" fill="none" stroke="#7a5230" stroke-width="4"/>'),
-                 'chips': ('#a98a5b', 16, '<path d="M-15 -4 C-14 -20 14 -20 15 -4 L8 -8 L2 -5 L-5 -9 Z" fill="#b8501e"/>')}[who]
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M{-r-7} {r+22} C{-r-7} {r} {r+7} {r} {r+7} {r+22} Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/><circle r="{r}" fill="{SKIN}" stroke="{INK}" stroke-width="1.4"/>{hat}<circle cx="-5" cy="1" r="1.8" fill="{INK}"/><circle cx="5" cy="1" r="1.8" fill="{INK}"/><path d="M-4 {r*.5:.1f} q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.5" stroke-linecap="round"/></g>'
-
-
-def seat(i, cx, cy, r): return cx+r*sin(2*pi*i/5), cy-r*cos(2*pi*i/5)
-
-
-def saucer(x, y, v, r=24):
-    """A saucer with its marbles: white ones one has, red ones one owes."""
-    g, n = f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#dfe7ea" stroke="{INK}" stroke-width="1.8"/>', abs(v)
-    for k in range(n):
-        a = 2*pi*k/n if n > 1 else 0; d = 0 if n == 1 else r*.42
-        g += f'<circle cx="{x+d*sin(a):.1f}" cy="{y-d*cos(a):.1f}" r="{r*.34:.1f}" fill="{RED if v < 0 else "#fff"}" stroke="{INK}" stroke-width="1.6"/>'
-    return g
-
-
-def table(cx, cy, x, s=1.0, call=None):
-    g = f'<circle cx="{cx}" cy="{cy}" r="{112*s:.1f}" fill="{WOOD}" stroke="{DARK}" stroke-width="5"/><circle cx="{cx}" cy="{cy}" r="{100*s:.1f}" fill="none" stroke="{DARK}" stroke-width="1.4" opacity=".5"/>'
-    for i in range(5):
-        a, b = seat(i, cx, cy, 152*s); g += head(a, b-6, WHO[i], 1.12*s)
-    for i in range(5): g += saucer(*seat(i, cx, cy, 72*s), x[i], 26*s)
-    if call is not None:
-        a, b = seat(call, cx, cy, 72*s)
-        for j in ((call-1) % 5, (call+1) % 5):
-            c, d = seat(j, cx, cy, 72*s); g += arrow(c+(a-c)*.36, d+(b-d)*.36, c+(a-c)*.66, d+(b-d)*.66, INK, 3, 10)
-    return g
+TEXT = {
+    'en': dict(
+        lb='left bowl', rb='right bowl', inside='both in one bowl', across='from bowl to bowl', start='start', hop='hop', gone='after hop', own='pushed here by 2', other='pushed here by 1',
+        before='before', after='after', rest='at rest', f='pairs inside one bowl', r='restless marbles', x='hops', bite='bites', left='what is left',
+        e1='3 inside, 1 across', e2='1 inside, 3 across', pair='1 pair inside',
+        road=[('Something repeats', 'while it is not in order'), ('One number f', 'the pairs inside'), ('Each move', 'f falls by 1 or more'),
+              ('A floor', 'f is never below 0'), ('So it stops', 'after 8 moves at most')],
+        titles=['Two bowls with the marbles A, B, C, E and D, F, G; lines join the eleven pairs that push each other',
+                'Marble F is pushed by D and G in its own bowl and by E in the other one', 'Six small pictures of the two bowls, from the start to the last hop',
+                'The lines of marble E before and after its hop', 'Two lines over the hops: the restless marbles 5, 4, 3, 1, 2, 0 and the pairs inside 8, 7, 6, 4, 3, 2',
+                'Bars for 1, 1/2, 1/4, 1/8, 1/16, 1/32, 1/64', 'Two marbles hop together from the left bowl to the right one and back again',
+                'Five steps: something repeats, one number, each move, a floor, so it stops']),
+    'vi': dict(
+        lb='bát trái', rb='bát phải', inside='cùng một bát', across='khác bát', start='lúc đầu', hop='cú nhảy', gone='sau cú nhảy', own='ở đây 2 viên đẩy F', other='ở đây 1 viên đẩy F',
+        before='trước', after='sau', rest='đã yên', f='số cặp cùng bát', r='số viên bồn chồn', x='số cú nhảy', bite='số lần ăn', left='phần còn lại',
+        e1='3 cùng bát, 1 khác bát', e2='1 cùng bát, 3 khác bát', pair='1 cặp cùng bát',
+        road=[('Luật lặp lại', 'chừng nào còn chưa ổn'), ('Một con số f', 'số cặp cùng bát'), ('Mỗi nước đi', 'f giảm ít nhất 1'),
+              ('Cái sàn', 'f không xuống dưới 0'), ('Vậy phải dừng', 'sau nhiều nhất 8 nước')],
+        titles=['Hai bát với các viên bi A, B, C, E và D, F, G; các đoạn nối là mười một cặp đẩy nhau',
+                'Viên F bị D và G đẩy trong bát mình, bị E đẩy từ bát kia', 'Sáu hình nhỏ của hai bát, từ lúc đầu đến cú nhảy cuối cùng',
+                'Các đoạn nối của viên E trước và sau cú nhảy', 'Hai đường theo số cú nhảy: số viên bồn chồn 5, 4, 3, 1, 2, 0 và số cặp cùng bát 8, 7, 6, 4, 3, 2',
+                'Các cột 1, 1/2, 1/4, 1/8, 1/16, 1/32, 1/64', 'Hai viên bi cùng nhảy từ bát trái sang bát phải rồi lại nhảy về',
+                'Năm bước: luật lặp lại, một con số, mỗi nước đi, cái sàn, phải dừng']),
+}
+# each marble has one place in each bowl, so that the eye can follow it; the unit is the half width of a bowl
+LSPOT = {'A': (-.45, -.55), 'B': (-.62, .25), 'C': (.28, -.55), 'E': (.5, .1), 'F': (.02, .72)}
+RSPOT = {'D': (.1, -.74), 'G': (.55, -.15), 'F': (-.05, .70), 'C': (-.6, -.38), 'E': (.35, .55), 'B': (-.5, -.06)}
+GLASS = '#3a6ea5'
 
 
-def strings(cx, cy, x, r, stay=None, size=25):
-    """The star: a string from each one to the next but one, with the square of the difference on it. String i passes player i."""
-    g, sq = '', star(x)
-    for i in range(5):
-        (a, b), (c, d) = seat((i-1) % 5, cx, cy, r), seat((i+1) % 5, cx, cy, r); g += line(a, b, c, d, GOLD if i == stay else BLUE, 4)
-    for i in range(5):
-        (a, b), (c, d) = seat((i-1) % 5, cx, cy, r), seat((i+1) % 5, cx, cy, r); mx, my = (a+c)/2, (b+d)/2
-        g += f'<rect x="{mx-19:.1f}" y="{my-15:.1f}" width="38" height="30" rx="5" fill="#fff8ea" stroke="{GOLD if i == stay else BLUE}" stroke-width="2.4"/>'+text(mx, my+size*.33, sq[i], size, INK)
-    for i in range(5):
-        a, b = seat(i, cx, cy, r); v = x[i]
-        g += f'<circle cx="{a:.1f}" cy="{b:.1f}" r="22" fill="{RED if v < 0 else "#fff"}" stroke="{INK}" stroke-width="2"/>'+text(a, b+9, m(v), 25, '#fff' if v < 0 else INK)
-    return g
+def place(m, left, cx, cy, rx, ry, gap):
+    if m in left:
+        u, v = LSPOT[m]
+        return cx - gap + u * rx, cy + v * ry
+    u, v = RSPOT[m]
+    return cx + gap + u * rx, cy + v * ry
 
 
-if __name__ == '__main__':
-    S = states(); f = [sum(star(x)) for x in S]
-    # ---- 1: the slide of the cake and the stair
-    b = ['<rect width="760" height="380" fill="#f3ead6"/>', line(30, 330, 360, 330, DARK, 6), line(400, 330, 734, 330, DARK, 6)]
-    for k in range(7):
-        h = 256/2**k; x = 40+45*k
-        b += [f'<rect x="{x}" y="{327-h:.1f}" width="38" height="{h:.1f}" fill="#efc989" stroke="{DARK}" stroke-width="2"/><rect x="{x}" y="{327-h:.1f}" width="38" height="{min(h*.24, 22):.1f}" fill="#b0304a" stroke="{DARK}" stroke-width="1.4"/>']
-        if k < 5: b += [text(x+19, 318-h, ('1', '1/2', '1/4', '1/8', '1/16')[k], 21, INK)]
-    b += [f'<circle cx="59" cy="50" r="10" fill="#c1121f" stroke="{INK}" stroke-width="1.4"/><path d="M59 40 C60 30 66 26 72 26" fill="none" stroke="#4d7a3a" stroke-width="2.4"/>']
-    n = 7
-    for k in range(n):
-        x, h = 408+45*k, 42*(n-1-k)
-        b += [f'<rect x="{x}" y="{327-h}" width="45" height="{h}" fill="{WOOD}" stroke="{DARK}" stroke-width="2"/>' if h else '', text(x+22, 318-h, n-1-k, 21, INK)]
-        if k < n-1: b += [arrow(x+34, 318-h-24, x+58, 318-h+10, RED, 3, 9)]
-    save('2-slide.svg', 760, 380, b, 'On the left seven pieces of cake: 1, a half, a quarter, an eighth, a sixteenth and two smaller ones, and none of them is nothing. On the right a stair with the numbers 6, 5, 4, 3, 2, 1, 0 that ends on the floor')
+def bowls(s, cx, cy, rx, ry, gap, left, r=14, nxt=None, only=None, names='ABCDEFG', fade=True):
+    for side in (-1, 1):
+        s.add(f'<ellipse cx="{cx+side*gap}" cy="{cy}" rx="{rx}" ry="{ry}" fill="{SAND}" stroke="{GREY}" stroke-width="2"/>')
+    at = {m: place(m, left, cx, cy, rx, ry, gap) for m in names}
+    both_in = inside(left)
+    for p in sorted(PAIRS, key=lambda p: p in both_in):
+        if only and only not in p:
+            continue
+        colour = ORANGE if p in both_in else '#9a9a9a'
+        s.line(*at[p[0]], *at[p[1]], colour, 3.2 if p in both_in else 1.8)
+    for m, (x, y) in at.items():
+        if only and not any(only in p and m in p for p in PAIRS):
+            s.dot(x, y, '#c9d3de', r, m)
+            continue
+        if m == nxt:
+            s.ring(x, y, r + 4, colour=INK, width=3, dash='')
+        s.dot(x, y, GLASS, r, m)
+    return at
 
-    # ---- 2: the round table
-    b = ['<rect width="800" height="420" fill="#efe3cc"/>', table(204, 218, S[0], 1, 0), table(596, 218, S[1], 1), arrow(382, 214, 418, 214, INK, 5, 14)]
-    save('2-table.svg', 800, 420, b, 'A round table with five people, before and after the first call. Before: the fat man has three red marbles, his son one white, the woman with the feather one white, the sailor two white and the man with the chips one white. After: the fat man has three white marbles, the son and the man with the chips have two red ones each, and the other two have what they had')
 
-    # ---- 3: the star
-    b = ['<rect width="760" height="404" fill="#f7f0df"/>', strings(190, 196, S[0], 154, 0), strings(570, 196, S[1], 154, 0), arrow(362, 200, 398, 200, INK, 5, 14)]
-    b += [text(190, 392, '42', 32, BLUE), text(570, 392, '30', 32, BLUE)]
-    save('2-star.svg', 760, 404, b, 'The star of five strings, before and after the first call. Before: −3, 1, 1, 2, 1 at the points and the squares 0, 16, 1, 0, 25 on the strings, together 42. After: 3, −2, 1, 2, −2 and the squares 0, 4, 16, 9, 1, together 30. The string beside the one who calls keeps its 0')
+def legend(s, x, y, t):
+    for dx, colour, w, word in ((0, ORANGE, 3.2, t['inside']), (230, '#9a9a9a', 2, t['across'])):
+        s.line(x + dx, y, x + dx + 34, y, colour, w)
+        s.text(x + dx + 44, y + 5, word, at='start')
 
-    # ---- 4: the stair of the table
-    b = ['<rect width="780" height="400" fill="#efe3cc"/>']
-    for k, v in enumerate(f):
-        x, h = 24+94*k, 6.4*v
-        b += [f'<rect x="{x}" y="{360-h:.1f}" width="94" height="{h:.1f}" fill="{WOOD}" stroke="{DARK}" stroke-width="2.4"/>', text(x+(47 if k < 1 else 62), 350-h, v, 29, INK)]
-        if k: b += [head(x+6, 360-6.4*f[k-1]+(-34 if k < 7 else 0), WHO[WAY[k-1]], .84)]
-    b += [line(10, 360, 770, 360, DARK, 7), text(730, 388, '0', 22, INK)]
-    save('2-stair.svg', 780, 400, b, 'A stair with the heights 42, 30, 22, 14, 10, 6 and 2. Between the steps stand the heads of those who call: the fat man, his son, the man with the chips, the fat man, the woman with the feather, the sailor')
 
-    # ---- the still picture of the play
-    b = ['<rect x="4" y="4" width="410" height="344" rx="8" fill="#f7f0df" stroke="#6b4526" stroke-width="3"/>', strings(209, 190, START, 142), text(24, 40, '42', 30, BLUE, 'start')]
-    save('play-still.svg', 418, 352, b, 'The star of the round table with the numbers −3, 1, 1, 2, 1 at its points. On the strings lie 0, 16, 1, 0 and 25 tiles, together 42')
+def table(t, num):
+    s = Sheet(700, 350)
+    bowls(s, 350, 165, 145, 128, 155, LEFT, 16)
+    s.text(195, 24, t['lb'])
+    s.text(505, 24, t['rb'])
+    legend(s, 160, 325, t)
+    return s
+
+
+def first(t, num):
+    s = Sheet(700, 300)
+    bowls(s, 350, 150, 145, 118, 155, LEFT, 16, nxt='F', only='F')
+    s.text(195, 292, t['other'])
+    s.text(505, 292, t['own'], bold=True)
+    s.text(195, 22, t['lb'])
+    s.text(505, 22, t['rb'])
+    return s
+
+
+def film(t, num):
+    s = Sheet(700, 690)
+    for n, left in enumerate(RUN):
+        cx, cy = 176 + n % 2 * 348, 128 + n // 2 * 230
+        s.text(cx, cy - 98, t['start'] if n == 0 else f"{t['gone']} {n} ({MOVES[n-1]})", size=15, bold=n > 0)
+        bowls(s, cx, cy, 76, 84, 79, left, 12, nxt=MOVES[n] if n < 5 else None)
+    return s
+
+
+def focus(t, num):
+    s = Sheet(700, 290)
+    for cx, left, word, note in ((172, RUN[2], t['before'], t['e1']), (528, RUN[3], t['after'], t['e2'])):
+        bowls(s, cx, 138, 76, 92, 78, left, 13, nxt='E', only='E')
+        s.text(cx, 26, word, bold=True)
+        s.text(cx, 264, note)
+    s.arrow(337, 138, 363, 138, BLUE, 3)
+    return s
+
+
+def chart(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(70, 272, 88, (0, 5), (0, 8), unit_y=27, grid=True, names=(t['x'], ''), numbers=True, num=num)
+    for data, colour, word in ((INSIDE, BLUE, t['f']), (RESTLESS, ORANGE, t['r'])):
+        pts = [p(i, v) for i, v in enumerate(data)]
+        s.curve(pts, colour, 3)
+        for x, y in pts:
+            s.dot(x, y, colour, 5)
+        x, y = p(1.15, 7.3) if data is INSIDE else p(.25, 2.3)
+        s.text(x, y, word, at='start', bold=True)
+    return s
+
+
+def biscuit(t, num):
+    s, x0, y0, h = Sheet(700, 290), 80, 238, 200
+    s.line(x0 - 10, y0, 660, y0, GREY, 1.5)
+    for n in range(7):
+        v, x = 2.0 ** -n, x0 + n * 82
+        s.rect(x, y0 - v * h, 54, v * h, '#d9a860', '#8a6230', 1.2, 2)
+        s.text(x + 27, y0 - v * h - 9, '1' if n == 0 else f'1/{2**n}', bold=True)
+        s.text(x + 27, y0 + 20, n, size=15)
+    s.text(370, y0 + 42, t['bite'], size=15)
+    s.text(300, 60, t['left'], size=17, at='start')
+    return s
+
+
+def wide(t, num):
+    s = Sheet(700, 200)
+    for n, x in enumerate((110, 350, 590)):
+        for side in (-1, 1):
+            s.add(f'<ellipse cx="{x+side*48}" cy="92" rx="44" ry="56" fill="{SAND}" stroke="{GREY}" stroke-width="2"/>')
+        cx = x + (48 if n == 1 else -48)
+        s.line(cx, 66, cx, 118, ORANGE, 3.5)
+        s.dot(cx, 66, GLASS, 13, 'X')
+        s.dot(cx, 118, GLASS, 13, 'Y')
+        s.text(x, 176, t['pair'])
+        s.text(x, 24, t['start'] if n == 0 else f"{t['hop']} {n}", size=15)
+        if n < 2:
+            s.arrow(x + 100, 92, x + 140, 92, INK, 2.5)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, f in enumerate([table, first, film, focus, chart, biscuit, wide, road]):
+        f(t, num).save(f'{n + 1:02}', lang, t['titles'][n])
+
+
+assert hop(LEFT, 'F') == RUN[1] and not restless(RUN[-1])
+both(draw, TEXT)
