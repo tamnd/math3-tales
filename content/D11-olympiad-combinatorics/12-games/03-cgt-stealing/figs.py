@@ -1,31 +1,31 @@
 """The seven pictures of D11 12.3, drawn from the numbers of sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import AFTER, ANSWER, BAD, BAR, OPEN, bite, pieces
+from sums import AFTER, ANSWER, BAD, BAR, OPEN, bite, pieces, winning
 
 CHOC, LIGHT, BITTER = '#8a5a3c', '#c99b74', '#3f4a2c'
 TEXT = {
     'en': dict(
         row='row {}', column='column {}', bitter='bitter', square='3 rows, 3 columns', wide='3 rows, 4 columns', equal='two arms of 2', unequal='arms of 3 and 2', next='the next bite',
-        small='the small bite', strong='the strong bite', once='the strong bite at once', same='the same rest', take='take 1', gone='no such move: take 2', one='first move', two='answer',
+        small='the small bite', strong='the winning answer', once='the same bite at once', same='the same rest', take='take 1', gone='no such move: take 2', one='first move', two='answer',
         road=[('Equal arms', 'only on square bars'), ('The smallest bite', 'it wins, or it loses'), ('A borrowed answer', 'the first person can win'), ('Which bite?', 'the proof is silent'), ('All 34 shapes', 'row 2, column 3'), ('The sign', 'one move inside all others')],
         titles=['A bar with three rows and four columns, the bitter piece at the lower left, and the two pieces that the choice of row 2, column 4 eats',
                 'After the bite at row 2, column 2 the square bar has two arms of two pieces, and the bar with four columns has arms of three and two',
                 'Two ways from the whole bar to the same rest: the corner first and then a larger bite, or the larger bite at once',
-                'The seven bad shapes of the bar, from the bitter piece alone to the rows 4, 2 and 2',
+                'The seven bad shapes of the bar with the lengths of their rows, among them the shape with the rows 4, 2 and 2',
                 'The rest of the bar with rows of 4, 2 and 2, and on each good piece the row and the column of the answer',
                 'Two pebbles: one may take one and then one, but the arrow that takes both at once is crossed out',
                 'The steps of the tale: equal arms, the smallest bite, a borrowed answer, which bite, all 34 shapes, the sign']),
     'vi': dict(
         row='dòng {}', column='cột {}', bitter='đắng', square='3 dòng, 3 cột', wide='3 dòng, 4 cột', equal='hai cánh tay 2 miếng', unequal='cánh tay 3 và 2 miếng', next='miếng cắn tiếp theo',
-        small='miếng cắn nhỏ', strong='miếng cắn mạnh', once='cắn miếng mạnh ngay từ đầu', same='còn lại như nhau', take='lấy 1', gone='luật không cho lấy 2', one='nước đầu', two='đáp lại',
-        road=[('Hai tay bằng nhau', 'chỉ có ở thanh vuông'), ('Miếng nhỏ nhất', 'hoặc thắng, hoặc thua'), ('Nước đi mượn', 'người đi trước có thể thắng'), ('Miếng nào?', 'chứng minh không nói'), ('Cả 34 hình', 'dòng 2, cột 3'), ('Dấu hiệu', 'nước nằm trong mọi nước')],
+        small='miếng cắn nhỏ', strong='nước đáp thắng', once='cắn miếng ấy ngay từ đầu', same='còn lại như nhau', take='lấy 1', gone='luật không cho lấy 2', one='nước đầu', two='nước đáp',
+        road=[('Hai cánh tay', 'bằng nhau ở thanh vuông'), ('Miếng nhỏ nhất', 'hoặc thắng, hoặc thua'), ('Nước đi mượn', 'người đi trước có thể thắng'), ('Miếng nào?', 'chứng minh không nói'), ('Cả 34 hình', 'dòng 2, cột 3'), ('Dấu hiệu', 'nước nhỏ có trong mọi nước')],
         titles=['Thanh kẹo ba dòng bốn cột, miếng đắng ở góc dưới bên trái, và hai miếng bị ăn khi chọn dòng 2, cột 4',
                 'Sau miếng cắn ở dòng 2, cột 2, thanh vuông còn hai cánh tay hai miếng, thanh bốn cột còn cánh tay ba miếng và hai miếng',
                 'Hai lối từ thanh kẹo nguyên tới cùng một phần còn lại: cắn góc trước rồi cắn miếng lớn, hoặc cắn ngay miếng lớn',
-                'Bảy thế thua của thanh kẹo, từ hình chỉ còn miếng đắng tới hình có các dòng 4, 2 và 2',
-                'Phần còn lại với các dòng 4, 2 và 2, trên mỗi miếng ngon ghi dòng và cột của câu đáp lại',
+                'Bảy thế thua của thanh kẹo cùng độ dài các dòng, trong đó có hình với các dòng 4, 2 và 2',
+                'Phần còn lại với các dòng 4, 2 và 2, trên mỗi miếng ngon ghi dòng và cột của nước đáp',
                 'Hai viên sỏi: được lấy một rồi lại một, còn mũi tên lấy cả hai cùng lúc bị gạch chéo',
-                'Các bước của truyện: hai tay bằng nhau, miếng nhỏ nhất, nước đi mượn, miếng nào, cả 34 hình, dấu hiệu']),
+                'Các bước của truyện: hai cánh tay, miếng nhỏ nhất, nước đi mượn, miếng nào, cả 34 hình, dấu hiệu']),
 }
 
 
@@ -78,7 +78,7 @@ def arms(t, num):
 def two_ways(t, num):
     s = Sheet(700, 372)
     u = 32
-    strong = (2, 2)
+    strong = winning(bite(BAR, 3, 4))[0]
     first, rest = bite(BAR, 3, 4), bite(BAR, *strong)
     assert bite(first, *strong) == rest
     bar(s, 20, 228, BAR, u)
@@ -86,14 +86,11 @@ def two_ways(t, num):
     bar(s, 552, 228, rest, u, was=BAR)
     s.arrow(160, 150, 274, 92, BLUE, 2.6)
     s.text(196, 88, t['small'], size=15, bold=True)
-    s.text(196, 108, '3, 4', size=15)
     s.arrow(426, 92, 540, 150, ORANGE, 2.6)
     s.text(510, 88, t['strong'], size=15, bold=True)
-    s.text(510, 108, '2, 2', size=15)
     s.path('M84 240C110 340 560 340 612 246', 'none', ORANGE, 2.6)
     s.poly([(615, 236), (605, 248), (619, 250)], fill=ORANGE)
     s.text(350, 338, t['once'], size=15, bold=True)
-    s.text(350, 358, '2, 2', size=15)
     s.text(616, 118, t['same'], BLUE, size=15, bold=True)
     return s
 
