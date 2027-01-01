@@ -147,7 +147,7 @@ def draw(lang, t, num):
     # 10: three parts
     s = paper_sheet(210)
     _, *ends = strips(s, 35, 76, [NELL, WILL, ALICE], 7, labels=[str(NELL), '?', '?'], h=66, whole=ALL, size=32, colours=(0, 2, 1))
-    for who, x0, x1 in zip(('Nell', 'William', 'Alice'), (35, *ends), ends):
+    for who, x0, x1 in zip(('Nell', 'William', 'Alice'), (35, *ends), ends, strict=False):
         s.text((x0 + x1) / 2, 176, who, size=24)
     s.save('10', lang, t['parts'])
 
