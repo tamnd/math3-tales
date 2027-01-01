@@ -40,7 +40,7 @@ def draw(lang, t, num):
     # 1: too long
     s = Sheet(700, 320)
     yard(s, 240)
-    s.add(cart(440, 296, 1.05), donkey(606, 296, .9), tray_side(290, 296 - BED * 1.05, .6, COLUMNS), kit.person('oliver', 32, 306, 1.0, 1, -28))
+    s.add(cart(430, 296, 1.05), donkey(594, 296, .9), tray_side(286, 296 - BED * 1.05, .6, COLUMNS), kit.person('oliver', 32, 306, 1.0, 1, -28))
     s.save('01', lang, t['t1'])
 
     # 2: from above
