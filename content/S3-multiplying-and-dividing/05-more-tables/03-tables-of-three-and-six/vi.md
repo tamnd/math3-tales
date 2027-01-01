@@ -41,7 +41,7 @@ Rồi bác Quin mở toang cửa kho, đẩy ra tám chiếc ghế cũ sơn xanh
 
 Làng bên sắp có hội, tất cả ghế đều được chở sang đó. Để đỡ tốn chỗ, ghế xanh nằm úp lên trên ghế nâu.
 
-![Mấy cái chân chỉ xuống đất, mấy cái chân chỉ lên trời?](figs/05-vi.svg)
+![Mấy cái chân chạm đất, mấy cái chân chổng lên trời?](figs/05-vi.svg)
 
 Xe chạy thì gỗ va vào gỗ lộc cộc, con lừa không chịu nổi. Vì thế cái chân ghế nào cũng được đi một chiếc tất.
 

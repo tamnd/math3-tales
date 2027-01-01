@@ -7,7 +7,7 @@ by: "Bánh xe bên trái của chiếc xe cuối hàng"
 
 Trong sân sau chợ trứng có chín chiếc xe kéo đỗ thành một hàng. Chiếc nào lăn cũng kêu kít kít.
 
-Mỗi xe có hai bánh, một bánh bên trái, một bánh bên phải. Mèo Euclid ngồi trên mái chợ nên nhìn thấy hết. Mèo ta để ý mấy chiếc xe này lắm. Xe kêu "kít", chuột kêu "chít". Với mèo thì hai tiếng ấy là một.
+Mỗi xe có hai bánh, một bánh bên trái, một bánh bên phải. Mèo Euclid ngồi trên mái chợ nên nhìn thấy hết. Mèo ta để ý mấy chiếc xe này lắm. Xe kêu "kít", chuột kêu "chít". Mèo nghe thì cái nào cũng như cái nào.
 
 ![Chín chiếc xe nhìn từ trên mái xuống. Có tất cả mấy bánh xe?](figs/01-vi.svg)
 

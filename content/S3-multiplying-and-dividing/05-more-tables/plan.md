@@ -25,16 +25,16 @@ Order of the factors: English says the number of groups first (9 × 4), Vietname
 - First sight: Alice on the ground beside a stool with two legs. Trouble: one leg more makes only one stool stand.
 - Numbers: 8 × 2 = 16, 8 × 3 = 24, 8 × 6 = 48. Mistake: one leg more and not one leg for each stool (17).
 - The hand lays eight pairs, and one more to each; then the same again below.
-- Sentence: One more in each group is one whole group more, as big as the number of groups. Said in the tale with legs.
-- Pictures: the two-legged stool; eight of them; one stands; new legs; upside-down stools on top; down and up; the home task.
+- Sentence: One more for each makes the twos into threes. The threes, doubled, are the sixes. | Mỗi nhóm hai thêm một thì thành nhóm ba. Nhóm ba gấp đôi thì thành nhóm sáu.
+- Pictures: the two-legged stool; eight of them; one stands; new legs; upside-down stools on top; the socks, down and up; Quin looks below the seat; the home task.
 
 ## 5.4 The Egg That Never Hatches | Quả trứng chẳng bao giờ nở
 
 - First sight: a proud white hen on an egg of china. Quin puts a china egg at the end of each row of ten.
 - Numbers: 6 × 10 = 60, 6 × 9 = 54, 7 × 9 = 63, 8 × 9 = 72. Mistake: to take away one only (59).
-- The hand lays rows of ten spoons and turns one round in each.
+- The hand lays rows of nine beans with a button at the end of each.
 - Sentence: A nine is a ten that lacks one. | Chín là mười thiếu một.
-- Pictures: the hen; one row; six rows; the wrong 59; the last column; row seven comes; the spoons.
+- Pictures: the hen; one row; six rows; the wrong 59; the last column; the two new rows; the warm egg; the beans.
 
 ## 5.5 Crosses on the Calendar | Dấu chéo trên tờ lịch
 
@@ -47,4 +47,6 @@ Order of the factors: English says the number of groups first (9 × 4), Vietname
 ## Workshop: A Word in the Donkey's Ear | Nói nhỏ vào tai lừa
 
 - Play `build-fact`: make a forgotten fact from a tray that you know. On the table: a sheet of dots with a cover.
-- Game "Four in a row" with the products of the chapter. To make: a paper curtain with facts. Puzzles, notebook, next door.
+- Game "Four in a row" with the 23 products of the chapter and two china eggs on the board. To make: a paper curtain with the twos, fours and eights.
+- Eight puzzles: lost wheel 27, curtain 20, 10 and 40, wrong label 56, torn calendar 39, stools 33, 6 × 6 = 36, two ways to 7 × 8, the egg that never hatches. Notebook with a table to check the game.
+- Next door: six empty baskets, a goose with four goslings, cabbage leaves. Can one also go back, from the whole tray to the row?

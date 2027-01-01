@@ -94,7 +94,7 @@ If six rows are left, that is thirty-five and seven more.
 
 ## For the grown-up
 
-**The idea.** A hard fact can be put together from two easy ones. Five rows are easy, two rows are easy, and together they are seven. That works with every number of rows: eight weeks are five weeks and three weeks. In 7 × 7 both numbers are the same, so the order does not matter. If your child writes 7 × 5 for the five weeks, let it show you the rows.
+**The idea.** A hard fact can be put together from two easy ones. Five rows are easy, two rows are easy, and together they are seven. It works with other numbers of rows too: eight weeks are five weeks and three weeks. In 7 × 7 both numbers are the same, so the order does not matter. If your child writes 7 × 5 for the five weeks, let it show you the rows.
 
 **If it goes wrong.** Your child may slip into the next line, as Alice does, and say 56. Do not say "wrong". Ask: "How many weeks are that?" Then lay a book below the fifth row and go on from 35. With 35 and 14, add the ten first: 45, and then the four.
 

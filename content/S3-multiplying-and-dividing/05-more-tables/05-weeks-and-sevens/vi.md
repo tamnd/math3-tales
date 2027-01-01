@@ -94,7 +94,7 @@ Nếu còn sáu hàng thì đó là ba mươi lăm thêm bảy.
 
 ## Dành cho người lớn
 
-**Ý chính.** Một phép nhân khó có thể ghép từ hai phép nhân dễ. Năm hàng thì dễ, hai hàng cũng dễ, ghép lại thành bảy hàng. Cách này dùng được với mấy hàng cũng được: tám tuần là năm tuần với ba tuần. Trong 7 × 7 hai thừa số giống nhau nên viết thứ tự nào cũng vậy. Nếu bé viết 5 × 7 cho năm tuần thì hãy để bé chỉ các hàng cho xem.
+**Ý chính.** Một phép nhân khó có thể ghép từ hai phép nhân dễ. Năm hàng thì dễ, hai hàng cũng dễ, ghép lại thành bảy hàng. Với những số hàng khác cũng làm như thế: tám tuần là năm tuần với ba tuần. Trong 7 × 7 hai thừa số giống nhau nên viết thứ tự nào cũng vậy. Nếu bé viết 5 × 7 cho năm tuần thì hãy để bé chỉ các hàng cho xem.
 
 **Khi bé nhầm.** Có thể bé nhảy sang dòng sau giống Alice và bảo là 56. Đừng nói "sai". Hãy hỏi: "Thế là mấy tuần?" Rồi đặt quyển sách dưới hàng thứ năm và đi tiếp từ 35. Khi cộng 35 với 14, hãy cộng mười trước: 45, rồi cộng bốn.
 
