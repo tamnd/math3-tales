@@ -64,10 +64,10 @@ From everywhere.
 
 You need paper, a pencil and a yellow crayon. In a newspaper stands: "About 4400 people came to the harbour." Somebody has counted them and then rounded the number to the nearest hundred.
 
-![Where could the true number be? Color all the places.](figs/07-en.svg)
+![Where could the true number be? Colour all the places.](figs/07-en.svg)
 
 1. Draw the line from 4300 to 4500 with a mark for each ten.
-2. Color with the crayon where the true number can be. Where does the yellow begin, and where does it end?
+2. Colour with the crayon where the true number can be. Where does the yellow begin, and where does it end?
 3. Somebody in your family says a number, and you say whether it can be the true one. Begin with 4360, 4449 and 4450.
 4. Now one without a line: a village has about 3000 people, rounded to the nearest thousand. What is the smallest number that it can be, and what is the greatest?
 
