@@ -33,8 +33,6 @@ def good(words):
 
 def reach(start, n):
     """All pictures that one reaches from start if exactly n switches are turned at each step."""
-from itertools import pairwise
-
     seen, todo = {start}, [start]
     for w in todo:
         for v in COUNT:
