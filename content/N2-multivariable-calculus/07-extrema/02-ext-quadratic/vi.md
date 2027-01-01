@@ -5,7 +5,7 @@ quote: "Hỏi bốn hướng thì cả bốn hướng đều giữ được canh
 by: "Oliver, đang quỳ gối lau sàn"
 ---
 
-Canh là canh đậu, dép là chiếc dép trái, còn cái bát thì được coi là vô can cho đến khi có người đem nó ra đo.
+Canh là canh đậu lăng, dép là chiếc dép trái, còn cái bát thì được coi là vô can cho đến khi có người đem nó ra đo.
 
 Bác giữ nhà gỗ đẽo bát vào mùa đông, lúc chẳng có khách nào để mời canh. Cái nào cũng bắt đầu từ một tấm gỗ tròn. Dưới đáy bát, bác ghi công thức dùng để đẽo, lỡ mất cái nào thì đẽo lại được đúng cái ấy. Tối hôm đó trên giá có ba cái. Chúng cùng cỡ, cùng loại gỗ, và công thức chỉ khác nhau con số ở giữa.
 
@@ -25,7 +25,7 @@ Oliver tin chắc mình đã thử đủ cả ba. Từ điểm giữa, cậu đ�
 | Bát thứ hai | 1 | 1 | 5 | −1 |
 | Bát thứ ba | 1 | 1 | 4 | 0 |
 
-Chẳng hạn với bát thứ hai và hướng đông nam, ta có $1^2+3\cdot1\cdot(-1)+(-1)^2=-1$. Các hướng ngược lại không cần thêm cột. Khi cả $x$ và $y$ cùng đổi dấu thì $x^2$, $xy$ và $y^2$ vẫn như cũ, nên hướng tây nam có đúng những con số của hướng đông bắc.
+Chẳng hạn với bát thứ hai và hướng đông nam, ta có $1^2+3\cdot1\cdot(-1)+(-1)^2=-1$. Các hướng ngược lại không cần thêm cột. Khi cả $x$ và $y$ cùng đổi dấu thì $x^2$, $xy$ và $y^2$ vẫn như cũ, nên hướng tây nam có đúng những con số của hướng đông bắc. Hai điểm $(1;\ 1)$ và $(1;\ -1)$ nằm hơi ra ngoài miệng bát, nhưng không sao: ở đây ta chỉ cần biết dấu, mà lát nữa sẽ thấy dấu không đổi suốt dọc một hướng.
 
 Hai cột đầu là những hướng Oliver đã thử, và ở đó ba cái bát giống hệt nhau. Cột cuối mới nói hết sự thật: về phía đông nam, bát thứ hai đi xuống. Canh đã theo lối ấy mà chảy.
 
@@ -39,11 +39,11 @@ Hai cột đầu là những hướng Oliver đã thử, và ở đó ba cái b�
 **Cái bát phân trần**
 
 | Đông, tây, nam, bắc cậu dò,
-| Bốn nơi đều vững, chẳng lo canh tràn.
+| Bốn bên đều vững, chẳng lo canh tràn.
 | Nhưng canh chẳng học la bàn,
-| Tìm ra một lối chảy ngang xuống nền.
+| Tìm ra một lối, chảy lan xuống nền.
 | Hướng đông nam, cậu bỏ quên,
-| Cho nên chiếc dép nằm bên vũng lầy.
+| Cho nên dép ướt, đôi bên ngậm ngùi.
 :::
 
 ## Một đường tròn là đủ
@@ -54,15 +54,23 @@ Mà $t^2$ không bao giờ âm. Vậy theo một hướng cố định, độ ca
 
 ![Hình 3. Độ cao trên đường tròn bán kính 1, đi một vòng từ hướng đông về lại hướng đông. Đường nào luôn nằm phía trên số 0?](figs/03-vi.svg)
 
-Bây giờ cả cái bát hiện ra thành một đường cong. Trên đường tròn, bát thứ nhất có giá trị từ $0{,}5$ đến $1{,}5$, tất cả đều dương. Bát thứ hai có giá trị từ $-0{,}5$ đến $2{,}5$, tức là có cả hai dấu. Bát thứ ba xuống tới $0$ rồi lại lên.
+Bây giờ cả cái bát hiện ra thành một đường cong, và có thể tính được giá trị thấp nhất, cao nhất của nó. Trên đường tròn này $x^2+y^2=1$, nên bát thứ nhất có độ cao $1+xy$. Theo hướng ứng với góc $u$ thì $x=\cos u$, $y=\sin u$, vậy $xy=\cos u\sin u=\frac12\sin2u$ nằm trong khoảng từ $-\frac12$ đến $\frac12$.
 
-Đường cong của bát thứ nhất còn cho biết thêm một điều. Giá trị thấp nhất là $0{,}5$, nên ở cách điểm giữa một khoảng $r$, mặt gỗ cao ít nhất $0{,}5\,r^2$, dù đi theo hướng nào. Truyện sau sẽ cần đến điều này. Ở đó gió sẽ lay cái bát một chút, và ta muốn biết cái bát chịu được đến đâu.
+| Bát | Độ cao trên đường tròn | Thấp nhất | Cao nhất |
+|---|---|---:|---:|
+| Thứ nhất | $1+xy$ | 0,5 | 1,5 |
+| Thứ hai | $1+3xy$ | −0,5 | 2,5 |
+| Thứ ba | $1+2xy$ | 0 | 2 |
+
+Trên đường tròn, bát thứ nhất chỉ có giá trị dương. Bát thứ hai có cả hai dấu. Bát thứ ba xuống tới $0$ rồi lại lên.
+
+Đường cong của bát thứ nhất còn cho biết thêm một điều. Giá trị thấp nhất là $0{,}5$, nên ở cách điểm giữa một khoảng $r$, mặt gỗ cao ít nhất $0{,}5\,r^2$, dù đi theo hướng nào. Truyện sau sẽ cần đến điều này. Ở đó mặt đất là một cái bát cộng thêm một sai số nhỏ, và con số này cho biết sai số được phép lớn đến đâu.
 
 ## Trong mỗi bát có hai hình vuông
 
 Vẽ đường cong cho từng cái bát thì lâu. Alice muốn tìm trong công thức một thứ cho thấy dấu ngay lập tức. Về dấu thì cô biết chắc một điều: bình phương không bao giờ âm. Vậy cô thử ghép các mảnh của $x^2+xy+y^2$ thành hình vuông.
 
-![Hình 4. Một phần tư của hình vuông y² được đem lắp vào góc hình vuông lớn. Còn lại ba phần tư.](figs/04-vi.svg)
+![Hình 4. Phần tư để trắng của hình vuông y² đã được lắp vào góc hình vuông lớn. Còn lại ba phần tư.](figs/04-vi.svg)
 
 Hình vuông lớn có cạnh $x+\frac12y$. Trong đó có $x^2$, hai dải $\frac12xy$ và một góc $\frac14y^2$. Cái góc ấy lấy từ $y^2$, nên $y^2$ còn lại $\frac34y^2$. Với hai bát kia cô cũng làm như vậy, lấy cạnh là $x+\frac32y$ và $x+y$:
 
@@ -74,7 +82,7 @@ x^2+2xy+y^2&=(x+y)^2.
 
 Giờ thì đọc ra được rồi. Ở dòng đầu, hai bình phương cộng với nhau, và tổng chỉ bằng $0$ khi cả hai bằng $0$. Lúc ấy $y=0$, kéo theo $x=0$. Vậy ra khỏi điểm giữa thì độ cao luôn dương.
 
-Ở dòng thứ hai, hai bình phương chống lại nhau. Khi $y=0$ thì chỉ còn bình phương thứ nhất, và độ cao dương. Nhưng cũng có thể làm cho bình phương thứ nhất biến mất. Tại $(3;\ -2)$ nó bằng $(3-3)^2=0$, và độ cao là $-\frac54\cdot4=-5$. Nơi này nằm ngoài miệng bát, nhưng trong bát vẫn có hướng ấy, và dấu thì theo hướng.
+Ở dòng thứ hai, hai bình phương chống lại nhau. Khi $y=0$ thì chỉ còn bình phương thứ nhất, và độ cao dương. Nhưng cũng có thể làm cho bình phương thứ nhất biến mất. Tại $(3;\ -2)$ nó bằng $(3-3)^2=0$, và độ cao là $-\frac54\cdot4=-5$. Nơi này nằm ngoài miệng bát, nhưng hướng ấy trong bát cũng có, mà dấu thì chỉ phụ thuộc vào hướng.
 
 Ở dòng thứ ba chỉ có một bình phương. Nó bằng $0$ dọc cả đường $y=-x$. Bát này có một cái rãnh nằm ngang từ tây bắc sang đông nam, canh cứ thong thả theo rãnh mà ra, rồi nhỏ giọt ở miệng bát.
 
@@ -91,9 +99,9 @@ Hãy úp cái bát thứ nhất xuống. Mọi độ cao đổi dấu, và cái 
 | Cái bát | toàn số dương | xác định dương |
 | Cái mũ | toàn số âm | xác định âm |
 | Cái yên | có cả số dương và số âm | không xác định dấu |
-| Máng nước | chỉ một dấu, nhưng có chỗ bằng 0 | nửa xác định |
+| Máng nước | chỉ một dấu, nhưng có chỗ bằng 0 | nửa xác định, không phải xác định |
 
-Cũng có thể biết hình dạng mà chẳng cần vẽ gì. Viết dạng toàn phương thành $ax^2+2bxy+cy^2$. Có số $2$ là vì $xy$ chia cho hai dải, mỗi dải được $b$. Nếu $a$ khác $0$ thì vẫn cách ghép hình vuông ấy cho ta
+Cũng có thể biết hình dạng mà chẳng cần vẽ gì. Viết dạng toàn phương thành $ax^2+2bxy+cy^2$. Ta gọi con số ở giữa là $2b$, vì số hạng ấy được cắt thành hai dải bằng nhau, mỗi dải là $bxy$. Nếu $a$ khác $0$ thì vẫn cách ghép hình vuông ấy cho ta
 
 $$ax^2+2bxy+cy^2=a\Bigl(x+\frac bay\Bigr)^2+\frac{ac-b^2}a\,y^2.$$
 
@@ -107,9 +115,9 @@ Với ba cái bát, $a=c=1$, còn $b$ bằng một nửa con số ở giữa:
 | Thứ hai | $\frac32$ | $-\frac54$ | cái yên |
 | Thứ ba | $1$ | $0$ | máng nước |
 
-Còn nếu $a=0$? Khi đó $ac-b^2=-b^2$. Nếu $b$ khác $0$ thì dạng toàn phương là $y(2bx+cy)$. Giữ $y>0$ cố định, biểu thức trong ngoặc dương với một số $x$ và âm với một số $x$ khác, nên đó là cái yên, đúng như dấu đã báo. Nếu cả $b$ cũng bằng $0$ thì chỉ còn $cy^2$: một cái máng nước, hoặc chẳng còn gì.
+Còn nếu $a=0$? Khi đó $ac$ cũng bằng $0$, và $ac-b^2=-b^2$. Nếu $b$ khác $0$ thì dạng toàn phương là $y(2bx+cy)$. Giữ $y>0$ cố định, biểu thức trong ngoặc dương với một số $x$ và âm với một số $x$ khác, nên đó là cái yên, đúng như dấu đã báo. Nếu cả $b$ cũng bằng $0$ thì chỉ còn $cy^2$: một cái máng nước, hoặc chẳng còn gì.
 
-Số $ac-b^2$ là chỗ quen cũ. Xếp các hệ số vào một bảng có hai số bằng nhau ở hai bên đường chéo chính, thì $ac-b^2$ chính là định thức của ma trận ấy:
+Số $ac-b^2$ rất dễ nhớ. Đặt $a$ và $c$ lên đường chéo chính của một ma trận, đặt $b$ vào hai chỗ còn lại, thì $ac-b^2$ chính là định thức của ma trận ấy (Quyển A1):
 
 $$\begin{pmatrix}a&b\\b&c\end{pmatrix}.$$
 
@@ -125,11 +133,11 @@ Bác giữ nhà gỗ giặt chiếc dép, và ước gì có một cái bát mà
 >
 > **Các loại:** $Q$ xác định dương nếu $Q(\mathbf h)>0$ với mọi $\mathbf h\ne\mathbf 0$, xác định âm nếu $Q(\mathbf h)<0$ với mọi $\mathbf h\neq\mathbf 0$, không xác định dấu nếu có cả giá trị dương và giá trị âm, nửa xác định nếu có ít nhất một trong hai dấu không bao giờ xuất hiện. Dạng xác định cũng là nửa xác định.
 >
-> **Tiêu chuẩn cho hai ẩn:** nếu $ac-b^2>0$ thì $Q$ xác định dương khi $a>0$ và xác định âm khi $a<0$. Nếu $ac-b^2<0$ thì $Q$ không xác định dấu. Nếu $ac-b^2=0$ thì $Q$ nửa xác định mà không xác định.
+> **Tiêu chuẩn cho hai ẩn:** nếu $ac-b^2>0$ thì $Q$ xác định dương khi $a>0$ và xác định âm khi $a<0$. Nếu $ac-b^2<0$ thì $Q$ không xác định dấu. Nếu $ac-b^2=0$ thì $Q$ chỉ là nửa xác định: nó không xác định dương, cũng không xác định âm.
 >
 > **Chặn dưới:** nếu $Q$ xác định dương thì có số $m>0$ sao cho $Q(\mathbf h)\ge m\lVert\mathbf h\rVert^2$ với mọi $\mathbf h$.
 
-Ký hiệu $\mathbf h^{\mathsf T}$ là bước đi $\mathbf h$ viết thành một hàng, còn $\lVert\mathbf h\rVert$ là độ dài của nó. Số $m$ là điểm thấp nhất của đường cong trong Hình 3, và cũng là trị riêng nhỏ nhất của $S$ (Quyển A1, Chương 12). Đường cong nào như thế cũng có điểm thấp nhất, kể cả khi nhiều ẩn hơn: điều này ta tạm tin cho đến truyện thứ năm. Khi có nhiều ẩn, ta ghép nhiều bình phương hơn. $Q$ xác định dương khi và chỉ khi mọi định thức con chính góc trái của $S$, tức là định thức của các ô vuông ở góc trên bên trái gồm một hàng, hai hàng, và cứ thế, đều dương. Với dạng xác định âm, dấu của chúng lần lượt là $-,+,-$ và cứ thế đổi. Với hai ẩn, lý do đã có trong truyện; với nhiều ẩn hơn, ở đây ta tạm tin.
+Thay cho "không xác định dấu", nhiều sách viết gọn là "không xác định". Ký hiệu $\mathbf h^{\mathsf T}$ là bước đi $\mathbf h$ viết thành một hàng, còn $\lVert\mathbf h\rVert$ là độ dài của nó. Số $m$ là điểm thấp nhất của đường cong trong Hình 3, và cũng là trị riêng nhỏ nhất của $S$ (Quyển A1, Chương 12). Đường cong nào như thế cũng có điểm thấp nhất, kể cả khi nhiều ẩn hơn: điều này ta tạm tin cho đến truyện thứ năm. Khi có nhiều ẩn, ta ghép nhiều bình phương hơn. Lấy các ô vuông ở góc trên bên trái của $S$: ô có một hàng, ô có hai hàng, và cứ thế. Định thức của chúng gọi là các định thức con chính góc trái. $Q$ xác định dương khi và chỉ khi các định thức ấy đều dương. Với dạng xác định âm, dấu của chúng lần lượt là $-,+,-$ và cứ thế đổi. Với hai ẩn, lý do đã có trong truyện; với nhiều ẩn hơn, ở đây ta tạm tin.
 
 ## Sổ tay của Alice
 
@@ -139,7 +147,7 @@ Ký hiệu $\mathbf h^{\mathsf T}$ là bước đi $\mathbf h$ viết thành m�
 | $Q(t\mathbf h)=t^2Q(\mathbf h)$ | Cái bát không đổi ý | Chỉ cần hỏi trên một đường tròn |
 | Hai bình phương | Hoặc cộng nhau, hoặc chống nhau | Thấy dấu theo mọi hướng |
 | $a$ và $ac-b^2$ | Cái nhãn dán trên giá | Gọi tên hình dạng mà không cần vẽ |
-| $Q\ge m\lVert\mathbf h\rVert^2$ | Điểm thấp nhất của đường cong | Biết cái bát chịu được đến đâu |
+| $Q\ge m\lVert\mathbf h\rVert^2$ | Điểm thấp nhất của đường cong | Biết sai số được phép lớn đến đâu |
 
 ## Thử nghĩ xem
 
@@ -153,6 +161,6 @@ Ký hiệu $\mathbf h^{\mathsf T}$ là bước đi $\mathbf h$ viết thành m�
 
 ## Ghi chú lịch sử
 
-**Một định luật được bảo là dễ.** Mỗi cái bát của ta có thể viết bằng hai bình phương theo nhiều cách. Năm 1852, James Joseph Sylvester nhận xét rằng cách nào cũng cho cùng số dấu cộng và cùng số dấu trừ. Ngày nay đó là định luật quán tính mang tên ông. Ông viết rằng điều này chứng minh dễ thôi, nhưng một năm sau mới đưa ra chứng minh. Trước ông đã có người đi qua lối ấy: chứng minh của Carl Jacobi mãi đến năm 1857 mới được in, khi ông đã mất, còn Bernhard Riemann được nghe định luật này trong bài giảng của Gauss năm 1846. Vậy cái yên vẫn là cái yên, dù ghép hình vuông kiểu nào.
+**Một định luật được bảo là dễ.** Mỗi cái bát của ta có thể viết bằng các bình phương theo nhiều cách. Các bình phương ấy phải độc lập: không dấu ngoặc nào ghép được từ những dấu ngoặc khác, nên $2(x+y)^2-(x+y)^2$ không được tính. Năm 1852, James Joseph Sylvester nhận xét rằng cách nào cũng cho cùng số dấu cộng và cùng số dấu trừ. Ngày nay đó là định luật quán tính mang tên ông. Ông viết rằng điều này chứng minh dễ thôi, nhưng một năm sau mới đưa ra chứng minh. Trước ông đã có người đi qua lối ấy: chứng minh của Carl Jacobi mãi đến năm 1857 mới được in, khi ông đã mất, còn Bernhard Riemann được nghe định luật này trong bài giảng của Gauss năm 1846. Vậy cái yên vẫn là cái yên, dù ghép hình vuông kiểu nào.
 
 *Nguồn: É. Ghys và A. Ranicki, "Signatures in algebra, topology and dynamics", 2015, arXiv 1512.09258.*

@@ -12,14 +12,14 @@ BOX = (-1, 1, -1, 1)
 TEXT = {
     'en': dict(
         first='first bowl', second='second bowl', third='third bowl', e='E', n='N', wa='walk from west to east', wb='walk from northwest to southeast', h='height', way='steps', ring='direction', names=['E', 'NE', 'N', 'NW', 'W', 'SW', 'S', 'SE', 'E'],
-        add='¼y² added', rest='¾y² left over', total='x² + xy + y²', bowl='bowl', cap='cap', saddle='saddle', gutter='gutter',
+        moved='moved to the corner', total='x² + xy + y²', bowl='bowl', cap='cap', saddle='saddle', gutter='gutter',
         signs=['only +', 'only −', '+ and −', '+ and 0'],
         road=[('Level place', 'what shape is it?'), ('One circle', 'its values decide'), ('Two squares', 'do they help or fight?'), ('Two signs', 'of a and of ac − b²')],
         titles=['Three bowls in space and their contour maps. The second goes down to the southeast', 'Two cuts through the second bowl: one goes up on both sides, the other goes down', 'The heights of the three bowls on a circle of radius 1, for each direction',
                 'The pieces of x² + xy + y² are laid together to one square, and three quarters of y² are left', 'A bowl, a cap, a saddle and a gutter in space, each with the signs of its heights', 'Four steps: level place, one circle, two squares, two signs']),
     'vi': dict(
         first='bát thứ nhất', second='bát thứ hai', third='bát thứ ba', e='Đ', n='B', wa='đi từ tây sang đông', wb='đi từ tây bắc xuống đông nam', h='độ cao', way='quãng đường', ring='hướng', names=['Đ', 'ĐB', 'B', 'TB', 'T', 'TN', 'N', 'ĐN', 'Đ'],
-        add='thêm ¼y²', rest='còn lại ¾y²', total='x² + xy + y²', bowl='cái bát', cap='cái mũ', saddle='cái yên', gutter='máng nước',
+        moved='đã lắp vào góc', total='x² + xy + y²', bowl='cái bát', cap='cái mũ', saddle='cái yên', gutter='máng nước',
         signs=['chỉ có +', 'chỉ có −', 'có + và −', 'có + và 0'],
         road=[('Chỗ nằm ngang', 'hình dạng ra sao?'), ('Một đường tròn', 'giá trị trên đó quyết định'), ('Hai bình phương', 'cùng dấu hay trái dấu?'), ('Hai dấu', 'của a và của ac − b²')],
         titles=['Ba cái bát trong không gian và bản đồ đường mức. Bát thứ hai đi xuống về phía đông nam', 'Hai lát cắt của bát thứ hai: một lát đi lên ở cả hai bên, lát kia đi xuống', 'Độ cao của ba cái bát trên đường tròn bán kính 1, theo từng hướng',
@@ -132,14 +132,17 @@ def pieces(t, num, lang):
     s.text(a + x + half / 2, b + x + half / 2 + 5, '¼y²', size=14)
     s.text(a + (x + half) / 2, b - 14, 'x + ½y')
     s.text(a + (x + half) / 2, b + x + half + 30, '(x + ½y)²', bold=True)
-    s.text(290, b + 92, '+', size=26)
+    s.text(280, b + 92, '+', size=26)
     a = 360
     s.rect(a, b + half, y, y, BLUE, INK, opacity=.35)
     s.rect(a + half, b + half, half, half, '#fff', INK)
+    s.text(a + half * 1.5, b + half * 1.5 + 5, '¼y²', GREY, size=14)
+    s.arrow(a + half * 1.5, b + half - 4, a + half * 1.5, b + half - 26, GREY, 1.5)
+    s.text(a + half * 1.5, b + half - 34, t['moved'], size=14)
     s.line(a + half, b + 2 * half, a + half, b + 3 * half, INK, 1)
     s.line(a, b + 2 * half, a + half, b + 2 * half, INK, 1)
     s.text(a + y / 2, b + x + half + 30, '¾y²', bold=True)
-    s.text(a + y / 2, b + half - 14, 'y')
+    s.text(a - 14, b + 92, 'y')
     s.text(a + y + 22, b + 92, '=', size=22)
     s.text(a + y + 44, b + 90, t['total'], at='start', bold=True)
     s.save('04', lang, t['titles'][3])

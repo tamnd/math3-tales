@@ -25,7 +25,7 @@ Oliver was sure that he had tested them all. From the middle he had gone with hi
 | Second bowl | 1 | 1 | 5 | −1 |
 | Third bowl | 1 | 1 | 4 | 0 |
 
-For the second bowl and the southeast, for example, one gets $1^2+3\cdot1\cdot(-1)+(-1)^2=-1$. The opposite directions need no new columns. If $x$ and $y$ both change their sign, then $x^2$, $xy$ and $y^2$ stay as they were, so the southwest has the numbers of the northeast.
+For the second bowl and the southeast, for example, one gets $1^2+3\cdot1\cdot(-1)+(-1)^2=-1$. The opposite directions need no new columns. If $x$ and $y$ both change their sign, then $x^2$, $xy$ and $y^2$ stay as they were, so the southwest has the numbers of the northeast. The points $(1,1)$ and $(1,-1)$ lie a little outside the edge of the bowls. That does no harm, because only the sign of the number matters here, and we shall soon see that it stays the same all along one direction.
 
 The first two columns are the ones that Oliver had tested, and there the three bowls cannot be told apart. The last column tells everything: to the southeast the second bowl goes down. That was the way of the soup.
 
@@ -38,15 +38,15 @@ The middle of the second bowl is the lowest place for somebody who walks from we
 ::: {.verse}
 **The Bowl Explains Itself**
 
-| You tried me east, you tried me west,
-|     You tried me south and north.
+| You tried me south, you tried me west,
+|     You tried me north and east.
 | Four times I passed your little test
-|     And let no drop run forth.
+|     And did not leak the least.
 |
 | But soup goes where it finds a way,
 |     And no one has to show it.
 | Between your south and east it lay,
-|     And now your slippers know it.
+|     And now a slipper knows it.
 :::
 
 ## One circle is enough
@@ -57,15 +57,23 @@ Now $t^2$ is never negative. So along one direction the height keeps its sign, f
 
 ![Figure 3. The heights on the circle with the radius 1, once round from east to east. Which curve stays above 0?](figs/03-en.svg)
 
-Here one sees the whole bowl as one curve. The first bowl has values between $0.5$ and $1.5$ on the circle, and all of them are positive. The second has values between $-0.5$ and $2.5$, so it has both signs. The third comes down to $0$ and does not go below.
+Here one sees the whole bowl as one curve, and its lowest and highest values can be calculated. On this circle $x^2+y^2=1$, so the first bowl has the height $1+xy$. In the direction of the angle $u$ one has $x=\cos u$ and $y=\sin u$, and $xy=\cos u\sin u=\frac12\sin2u$ lies between $-\frac12$ and $\frac12$.
 
-The curve of the first bowl says even more. Its lowest value is $0.5$, so at the distance $r$ from the middle the wood is at least $0.5\,r^2$ high, whichever way one goes. We shall need this in the next tale. There the wind will shake the bowl a little, and we shall want to know how much it can bear.
+| Bowl | Height on the circle | Lowest | Highest |
+|---|---|---:|---:|
+| First | $1+xy$ | 0.5 | 1.5 |
+| Second | $1+3xy$ | −0.5 | 2.5 |
+| Third | $1+2xy$ | 0 | 2 |
+
+The first bowl has only positive values on the circle. The second has both signs. The third comes down to $0$ and does not go below.
+
+The curve of the first bowl says even more. Its lowest value is $0.5$, so at the distance $r$ from the middle the wood is at least $0.5\,r^2$ high, whichever way one goes. We shall need this in the next tale. There the ground is a bowl plus a small mistake, and this number will tell us how large the mistake may be.
 
 ## Two squares in each bowl
 
 To draw a circle for each bowl is slow work. Alice looked for something in the formula that shows the signs at once. She knew one thing about signs: a square is never negative. So she tried to lay the pieces of $x^2+xy+y^2$ together to squares.
 
-![Figure 4. One quarter of the square y² goes into the corner of the large square. Three quarters are left.](figs/04-en.svg)
+![Figure 4. The white quarter of the square y² has gone into the corner of the large square. Three quarters are left.](figs/04-en.svg)
 
 The large square has the side $x+\frac12y$. In its area are $x^2$, two strips of $\frac12xy$, and a corner of $\frac14y^2$. The corner was borrowed from $y^2$, so $\frac34y^2$ is left. With the other two bowls she did the same, with the sides $x+\frac32y$ and $x+y$:
 
@@ -94,9 +102,9 @@ In the school such a formula, in which each term has exactly two letters, is cal
 | Bowl | all positive | positive definite |
 | Cap | all negative | negative definite |
 | Saddle | some positive, some negative | indefinite |
-| Gutter | one sign, but also 0 away from the middle | semidefinite |
+| Gutter | one sign, but also 0 away from the middle | semidefinite, but not definite |
 
-One can also find the shape without drawing anything. Write the form as $ax^2+2bxy+cy^2$. The $2$ is there because $xy$ is shared by two strips, and each strip gets $b$. If $a$ is not $0$, then the same work with the square gives
+One can also find the shape without drawing anything. Write the form as $ax^2+2bxy+cy^2$. The middle number is called $2b$ because its term is cut into two equal strips, and each strip is $bxy$. If $a$ is not $0$, then the same work with the square gives
 
 $$ax^2+2bxy+cy^2=a\Bigl(x+\frac bay\Bigr)^2+\frac{ac-b^2}a\,y^2.$$
 
@@ -110,9 +118,9 @@ For the three bowls $a=c=1$, and $b$ is half of the middle number:
 | Second | $\frac32$ | $-\frac54$ | saddle |
 | Third | $1$ | $0$ | gutter |
 
-And if $a=0$? Then $b^2$ cannot be beaten, and $ac-b^2=-b^2$. If $b$ is not $0$, the form is $y(2bx+cy)$. For a fixed $y>0$ the bracket is positive for some $x$ and negative for others, so it is a saddle, as the sign says. If $b=0$ too, only $cy^2$ is left, which is a gutter, or nothing at all.
+And if $a=0$? Then $ac=0$ too, and $ac-b^2=-b^2$. If $b$ is not $0$, the form is $y(2bx+cy)$. For a fixed $y>0$ the bracket is positive for some $x$ and negative for others, so it is a saddle, as the sign says. If $b=0$ too, only $cy^2$ is left, which is a gutter, or nothing at all.
 
-The number $ac-b^2$ is an old friend. Put the form into a table with equal numbers on both sides of the diagonal. Then $ac-b^2$ is the determinant of this matrix:
+The number $ac-b^2$ is easy to remember. Put $a$ and $c$ on the diagonal of a matrix and $b$ in the two other places. Then $ac-b^2$ is its determinant (Volume A1):
 
 $$\begin{pmatrix}a&b\\b&c\end{pmatrix}.$$
 
@@ -142,7 +150,7 @@ The sign $\mathbf h^{\mathsf T}$ means the step $\mathbf h$ written as a row, an
 | $Q(t\mathbf h)=t^2Q(\mathbf h)$ | The bowl does not change its mind | Ask on one circle only |
 | Two squares | They add, or they fight | See the sign in all directions |
 | $a$ and $ac-b^2$ | The label on the shelf | Name the shape without a drawing |
-| $Q\ge m\lVert\mathbf h\rVert^2$ | The lowest point of the curve | Know how much the bowl can bear |
+| $Q\ge m\lVert\mathbf h\rVert^2$ | The lowest point of the curve | Know how large a mistake may be |
 
 ## Think about it
 
@@ -156,6 +164,6 @@ The sign $\mathbf h^{\mathsf T}$ means the step $\mathbf h$ written as a row, an
 
 ## History notes
 
-**A law that was called easy.** Each of our bowls can be written with two squares in many ways. In 1852 James Joseph Sylvester remarked that in all these ways the number of plus signs and the number of minus signs is the same. Today this is his law of inertia. He wrote that it was easily proved, and he gave the proof a year later. Others had been there before him: Carl Jacobi had a proof that was printed only in 1857, after his death, and Bernhard Riemann heard the law in the lectures of Gauss in 1846. So a saddle stays a saddle, whichever way one lays the squares.
+**A law that was called easy.** Each of our bowls can be written with squares in many ways. The squares have to be independent: no bracket may be put together from the others, so $2(x+y)^2-(x+y)^2$ does not count. In 1852 James Joseph Sylvester remarked that in all these ways the number of plus signs is the same, and the number of minus signs too. Today this is his law of inertia. He wrote that it was easily proved, and he gave the proof a year later. Others had been there before him: Carl Jacobi had a proof that was printed only in 1857, after his death, and Bernhard Riemann heard the law in the lectures of Gauss in 1846. So a saddle stays a saddle, whichever way one lays the squares.
 
 *Source: É. Ghys and A. Ranicki, "Signatures in algebra, topology and dynamics", 2015, arXiv 1512.09258.*
