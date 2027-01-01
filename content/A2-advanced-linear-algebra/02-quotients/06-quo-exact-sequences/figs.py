@@ -1,101 +1,211 @@
-"""The pictures of A2 2.6: the giant from the side, the row of halls, two starts that end as one, and the row of Number Eight."""
-from math import cos, radians, sin
+"""The pictures of A2 2.6: the row of halls, three second machines, sizes as bars, Number Eight, two ways back, three clocks."""
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import LONG, alice, f, g, oliver, passes, split
 
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, arrow, line, person, save, text
-
-DARK, FLOOR, STEAM, SHADE = '#3f454d', '#2f343b', '#eef2f3', '#7b828a'
-GESSOLK = ('clara', dict(h=112, coat='#6b4a5a', hair='#d9d4c7'))
-AIR = '#e6ebed'
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def halls(x0, y0, w, h, row, go, gap=22, shown=None, still=False):
-    """Halls in a row. Squares have come in from the left, circles go on through the next door. On the still of the play nothing is known yet."""
-    b, come = [], 0
-    for i, n in enumerate(row):
-        x = x0+i*(w+gap)
-        b += [rect(x, y0, w, h, AIR, f'stroke="{INK}" stroke-width="3"'), text(x+w/2, y0-14, str(n) if shown is None else shown[i], 30, GOLD, 'middle', 'font-weight="700"')]
-        step = min(28, (h-24)/max(n, 1))
-        for k in range(n):
-            if still:
-                if shown[i] != '?':
-                    b.append(dot(x+w*.5, y0+h-20-step*k, 9.5, 'none', f'stroke="{INK}" stroke-width="2" stroke-dasharray="3 3"'))
-                continue
-            y = y0+h-20-step*k
-            b.append(rect(x+w*.25-9, y-9, 18, 18, BLUE) if k < come else dot(x+w*.72, y+step*come, 9.5, '#dfb95a', f'stroke="{INK}" stroke-width="2"'))
-        if i < len(row)-1:
-            b += [rect(x+w-4, y0+h*.32, gap+8, h*.3, WOOD, f'stroke="{INK}" stroke-width="1.6"'), text(x+w+gap/2, y0+h*.32+h*.15+7, '?' if still else str(go[i]), 20, PAPER, 'middle', 'font-weight="700"')]
-            b += [arrow(x+w-14, y0+h+24, x+w+gap+16, y0+h+24, PAPER, 3, 10)]
-        come = go[i] if i < len(go) else 0
-    return b
+GREEN, SKY, PEACH = '#4d7c5a', '#a9c3ef', '#f3c9a5'
+TEXT = {
+    'en': dict(halls=('first hall', 'middle hall', 'last hall'), small='small room', zero='always 0', gone='gone', turn='in pairs',
+               sizes='dimension', twins='twins', came='brought', goes='goes on', clocks=('two hours', 'four hours', 'two hours'),
+               doubles='double', parity='even or odd',
+               road=[('A dial at 0', 'nothing is broken'), ('Exact', 'im f = ker g'), ('Small rooms', 'injective, surjective'),
+                     ('Stuck door', '5 = 2 + 3'), ('Longer row', '1 − 3 + 4 − 2 = 0'), ('Way back', 'a choice')],
+               titles=['A small room, three halls with one, two and one dial, and again a small room. The dials show 3, then 3 and 3, then 0',
+                       'The plane of pairs, three times, with the line of twins in blue and what the second machine forgets in orange',
+                       'Three bars of the heights 2, 5 and 3. The bar in the middle has a part of 2 and a part of 3',
+                       'Eight dials in a row. 3 goes to 2, 2 goes to 1, 1 and 4 are gone, 5 with 6 and 7 with 8 work in pairs',
+                       'Four bars of the heights 1, 3, 4 and 2, joined by bands of the heights 1, 2 and 2',
+                       'The pair (5, 2), reached from the twin (2, 2) with (3, 0) and from the twin (5, 5) with (0, −3)',
+                       'Clocks with two, four and two hours and arrows from hour to hour',
+                       'Six steps from a dial at 0 to the choice of a way back']),
+    'vi': dict(halls=('phòng đầu', 'phòng giữa', 'phòng cuối'), small='phòng nhỏ', zero='luôn cho 0', gone='mất', turn='từng đôi',
+               sizes='số chiều', twins='sinh đôi', came='gửi đến', goes='đi tiếp', clocks=('hai giờ', 'bốn giờ', 'hai giờ'),
+               doubles='nhân đôi', parity='chẵn hay lẻ',
+               road=[('Mặt số chỉ 0', 'chẳng có gì hỏng'), ('Khớp', 'im f = ker g'), ('Hai phòng nhỏ', 'đơn ánh, toàn ánh'),
+                     ('Cửa bị kẹt', '5 = 2 + 3'), ('Dãy dài hơn', '1 − 3 + 4 − 2 = 0'), ('Đường về', 'một lựa chọn')],
+               titles=['Một phòng nhỏ, ba gian phòng có một, hai và một mặt số, rồi lại một phòng nhỏ. Các mặt số chỉ 3, rồi 3 và 3, rồi 0',
+                       'Mặt phẳng các cặp số, vẽ ba lần, với đường các cặp sinh đôi màu xanh và những gì máy thứ hai quên màu cam',
+                       'Ba thanh cao 2, 5 và 3. Thanh ở giữa có một phần cao 2 và một phần cao 3',
+                       'Tám mặt số xếp hàng. Số ở 3 sang 2, ở 2 sang 1, ở 1 và 4 thì mất, 5 với 6 và 7 với 8 chạy từng đôi',
+                       'Bốn thanh cao 1, 3, 4 và 2, nối với nhau bằng các dải cao 1, 2 và 2',
+                       'Cặp (5, 2), tới được từ cặp sinh đôi (2, 2) cùng với (3, 0) và từ cặp sinh đôi (5, 5) cùng với (0, −3)',
+                       'Các đồng hồ hai, bốn và hai giờ với những mũi tên từ giờ này sang giờ kia',
+                       'Sáu bước từ một mặt số chỉ 0 đến việc chọn một đường về']),
+}
 
 
-def dials(x0, y, r, turns, c):
-    b = []
-    for i, a in enumerate(turns):
-        x = x0+i*(2*r+14)
-        b += [dot(x, y, r, '#fffdf7', f'stroke="{c}" stroke-width="3"')]+[line(x+(r-5)*sin(radians(36*k)), y-(r-5)*cos(radians(36*k)), x+(r-1)*sin(radians(36*k)), y-(r-1)*cos(radians(36*k)), INK, 1.2) for k in range(10)]
-        b += [line(x, y, x+(r-8)*sin(radians(a)), y-(r-8)*cos(radians(a)), INK, 3), dot(x, y, 3, INK)]
-    return b
+def dial(s, x, y, n, fill='#fffdf7'):
+    s.ring(x, y, 24, colour=INK, width=2, dash='')
+    s.dot(x, y, fill, 23)
+    s.text(x, y + 8, n, size=22, bold=True)
 
 
-if __name__ == '__main__':
-    # ---- 1: the giant from the side. The lamp is the centre, and the shadow is seven times as large
-    W, H, FL = 760, 420, 372
-    lamp, foot, hat, near, far = (676, 340), 372, 318, 600, 144
-    s = (lamp[0]-far)/(lamp[0]-near)
-    top = lamp[1]-(lamp[1]-hat)*s
-    b = [rect(0, 0, W, H, DARK), rect(0, FL, W, H-FL, FLOOR), rect(0, 30, far, FL-30, STEAM)]
-    b += [f'<path d="M0 {y} C40 {y-12} 100 {y+12} {far} {y}" fill="none" stroke="#dde4e6" stroke-width="5"/>' for y in (76, 124, 300, 344)]
-    b += [poly([lamp, (far, top), (far, FL)], '#ffe9a8', 'opacity=".28"')]
-    mid = far/2
-    b += [rect(mid-24, top, 48, 34, SHADE), rect(mid-38, top+30, 76, 7, SHADE), dot(mid, top+54, 25, SHADE)]
-    b += [f'<path d="M{mid-18} {top+72:.1f} L{mid+18} {top+72:.1f} L{mid+40} {FL} L{mid-40} {FL} Z" fill="{SHADE}"/>', line(mid+12, top+92, mid+54, top+44, SHADE, 13)]
-    b += [line(lamp[0], lamp[1], far, top, '#e8c45a', 2, 'stroke-dasharray="8 6"')]
-    b += [rect(520, 60, 10, FL-60, '#a9c3cc', f'stroke="{INK}" stroke-width="1.6"'), rect(512, 30, 26, 32, '#5b463e')]
-    b += [person(GESSOLK, near, FL+4, .42, -1, 60), rect(near-9, hat, 18, 15, INK), rect(near-14, hat+13, 28, 4, INK)]
-    b += [line(lamp[0], 300, lamp[0], 332, INK, 3), line(lamp[0], 300, 720, 300, INK, 3), rect(720, 30, 40, FL-30, '#5b463e'), dot(*lamp, 9, '#ffd95e', f'stroke="{INK}" stroke-width="2"')]
-    b += [arrow(lamp[0], 398, near, 398, PAPER, 2.6, 9), text((lamp[0]+near)/2, 416, '1', 17, PAPER), arrow(lamp[0], 388, far, 388, PAPER, 2.6, 9), text(330, 410, '7', 19, PAPER)]
-    save('1-giant.svg', W, H, b, 'A small person with a tall hat stands between a lamp and a window. The lamp is one step behind the person. The rays go through the window to a bank of steam, seven steps from the lamp, and there stands a large shadow with the same hat')
+def halls(t, num):
+    s, x, edges = Sheet(700, 280), 12, []
+    for w in (62, 124, 168, 124, 62):
+        s.rect(x, 62, w, 150, SAND if w > 62 else '#fffdf7', INK, 2.2, r=3)
+        edges.append((x, x + w))
+        x += w + 34
+    for a, b in zip(edges, edges[1:], strict=False):
+        s.arrow(a[1] + 3, 102, b[0] - 3, 102, GREY, 4, head=12)
+    for k, (a, b) in enumerate(edges):
+        if k in (0, 4):
+            s.text((a + b) / 2, 145, 0, size=22, bold=True)
+            s.text((a + b) / 2 + (8 if k == 0 else -8), 238, t['small'], size=15)
+        else:
+            s.text((a + b) / 2, 46, t['halls'][k - 1], size=17, bold=True)
+    mid = [(a + b) / 2 for a, b in edges]
+    dial(s, mid[1], 102, 3)
+    for dx, n in zip((-38, 38), f(3), strict=True):
+        dial(s, mid[2] + dx, 102, n)
+    dial(s, mid[3], 102, g(f(3)))
+    s.text((edges[1][1] + edges[2][0]) / 2, 252, 'x \u21a6 (x, x)', BLUE, size=17, bold=True)
+    s.text((edges[2][1] + edges[3][0]) / 2, 252, '(x, y) \u21a6 x \u2212 y', BLUE, size=17, bold=True)
+    for k in (1, 2):
+        m = (edges[k][1] + edges[k + 1][0]) / 2
+        s.line(m, 110, m, 234, BLUE, 1.4, '3 4')
+    s.add(person('oliver', mid[3] + 14, 209, .6, -1), person('alice', mid[2], 209, .68, 1))
+    return s
 
-    # ---- 2: the four halls
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, FLOOR), rect(30, 62, 12, 184, '#8c4a3f'), rect(718, 62, 12, 184, '#8c4a3f')]
-    b += halls(48, 62, 148, 184, (2, 5, 4, 1), (2, 3, 1), 24, ('2', '5', '4', '?'))
-    b += [rect(690, 134, 26, 34, '#dfb95a', f'rx="4" stroke="{INK}" stroke-width="2"')]
-    save('2-halls.svg', W, H, b, 'Four halls in a row with the numbers 2, 5, 4 and a question mark. Two draughts go through the first door, three through the second and one through the third. In each hall the squares have come in from the left, and the circles go on to the right')
 
-    # ---- 3: two starts, one end
-    W, H = 760, 380
-    r, x0 = 30, 122
-    one, two = (40, 200, 310, 75, 150, 260, 20, 340), (112, 164, 238, 183, 150, 332, 92, 268)
-    end = (225, 60, 130, 290, 15, 170, 100, 205)
-    b = [rect(0, 0, W, H, DARK)]
-    b += [text(52, 67, '1', 26, PAPER, 'middle', 'font-weight="700"'), text(52, 157, '2', 26, PAPER, 'middle', 'font-weight="700"')]
-    b += dials(x0, 58, r, one, BLUE)+dials(x0, 148, r, two, RED)
-    b += [arrow(x0+3.5*(2*r+14), 192, x0+3.5*(2*r+14), 260, GOLD, 7, 20)]
-    b += dials(x0, 312, r, end, GOLD)+[text(52, 321, '1 = 2', 22, PAPER, 'middle', 'font-weight="700"')]
-    save('3-two-starts.svg', W, H, b, 'Two rows of eight dials. The hands in the first row and in the second row stand differently. An arrow goes down to one single row of eight dials, which belongs to both')
+def planes(t, num):
+    s, u = Sheet(700, 275), 18
+    for k, word in enumerate(('x \u2212 y', t['zero'], 'x')):
+        p = Plane(118 + 232 * k, 135, u)
+        r = 5.6
+        s.rect(*p(-r, r), 2 * r * u, 2 * r * u, PEACH if k == 1 else '#fffdf7', GREY, 1.2)
+        s.line(*p(-r, 0), *p(r, 0), GREY, 1.2)
+        s.line(*p(0, -r), *p(0, r), GREY, 1.2)
+        if k == 0:
+            s.line(*p(-5.2, -5.2), *p(5.2, 5.2), PEACH, 15)
+        if k == 2:
+            s.line(*p(0, -5.3), *p(0, 5.3), PEACH, 15)
+        s.line(*p(-5.2, -5.2), *p(5.2, 5.2), BLUE, 3.5)
+        if k == 1:
+            s.dot(*p(5, 2), INK, 5)
+            s.text(p(5, 2)[0] - 4, p(5, 2)[1] + 22, '(5, 2)', at='end', size=16)
+        if k == 2:
+            s.dot(*p(3, 3), INK, 5)
+            s.text(p(3, 3)[0] + 4, p(3, 3)[1] + 24, '(3, 3)', at='middle', size=16)
+        s.text(p(0, 0)[0], 264, word, size=18, bold=True)
+    return s
 
-    # ---- 4: Number Eight as three halls
-    W, H = 760, 340
-    b = [rect(0, 0, W, H, DARK), rect(126, 62, 12, 210, '#8c4a3f'), rect(622, 62, 12, 210, '#8c4a3f')]
-    b += halls(144, 62, 140, 210, (2, 8, 6), (2, 6), 26)
-    b += [person('oliver', 66, 330, 1.15, 1, 45), person('alice', 696, 330, 1.15, -1, 30)]
-    save('4-eight.svg', W, H, b, 'Three halls in a row with the numbers 2, 8 and 6. Two go through the first door and six through the second one')
 
-    # ---- the play
-    W, H = 460, 230
-    b = [rect(0, 0, W, H, FLOOR)]+halls(14, 50, 92, 140, (2, 5, 4, 1), (2, 3, 1), 21, ('2', '5', '4', '?'), True)
-    save('play-still.svg', W, H, b, 'Four halls with the numbers 2, 5, 4 and a question mark. Each of the three doors between them has a question mark, too')
+def bars(s, row, left, step, unit, base, t, width=74, tints=(BLUE, ORANGE, GREEN)):
+    """Bars of an exact row: below what was brought, above what goes on; bands join the equal parts."""
+    out = passes(row)
+    for k, n in enumerate(row):
+        x, came = left + step * k, out[k - 1] if k else 0
+        if k + 1 < len(row):
+            y, c, x2 = base - unit * came, out[k], left + step * (k + 1)
+            s.poly([(x + width, y), (x + width, y - unit * c), (x2, base - unit * c), (x2, base)], tints[k], opacity=.16)
+            s.rect(x, y - unit * c, width, unit * c, tints[k], INK, 1.5, opacity=.55)
+        if came:
+            s.rect(x, base - unit * came, width, unit * came, tints[k - 1], INK, 1.5, opacity=.55)
+        for i in range(1, n):
+            s.line(x, base - unit * i, x + width, base - unit * i, INK, .8)
+        s.text(x + width / 2, base + 26, n, size=20, bold=True)
+    return out
+
+
+def three(t, num):
+    s = Sheet(700, 290)
+    bars(s, (2, 5, 3), 150, 180, 40, 235, t, 90)
+    for k, word in enumerate(t['halls']):
+        s.text(195 + 180 * k, 283, word, size=16)
+    s.text(112, 261, t['sizes'], at='end', size=16)
+    s.text(375, 181, t['came'], size=16, bold=True)
+    s.text(375, 100, t['goes'], size=16, bold=True)
+    return s
+
+
+def eight(t, num):
+    s, xs = Sheet(700, 210), [50 + 86 * k for k in range(8)]
+    for k, x in enumerate(xs):
+        lost = k in (0, 3)
+        s.rect(x - 30, 70, 60, 60, PEACH if lost else SAND, INK, 2, r=30)
+        s.text(x, 108, k + 1, size=22, bold=True)
+        if lost:
+            s.arrow(x, 134, x, 172, ORANGE, 3)
+            s.text(x, 196, t['gone'], ORANGE, size=17, bold=True)
+    for a, b in ((2, 1), (1, 0)):
+        s.arrow(xs[a] - 31, 100, xs[b] + 32, 100, BLUE, 3)
+    for a in (4, 6):
+        s.arrow(xs[a] + 31, 92, xs[a + 1] - 32, 92, BLUE, 3)
+        s.arrow(xs[a + 1] - 31, 110, xs[a] + 32, 110, BLUE, 3)
+        s.text((xs[a] + xs[a + 1]) / 2, 50, t['turn'], size=16)
+    return s
+
+
+def four(t, num):
+    s = Sheet(700, 250)
+    bars(s, LONG, 112, 155, 42, 205, t, 76)
+    s.text(96, 231, t['sizes'], at='end', size=15)
+    return s
+
+
+def ways(t, num):
+    s, p = Sheet(700, 440), Plane(260, 285, 43)
+    for k in range(-3, 7):
+        s.line(*p(-3.3, k), *p(6.6, k), PALE, 1) if k > -4 else None
+        s.line(*p(k, -3.4), *p(k, 6.3), PALE, 1)
+    s.line(*p(-3.3, 0), *p(6.6, 0), PEACH, 7)
+    s.line(*p(0, -3.4), *p(0, 6.3), PEACH, 7)
+    s.line(*p(-3.2, -3.2), *p(6.1, 6.1), SKY, 7)
+    v = (5, 2)
+    for back, dx, dy, at in ((oliver, -12, -12, 'end'), (alice, -12, -8, 'end')):
+        twin, way = split(v, back)
+        s.arrow(*p(0, 0), *p(*twin), BLUE, 3.4)
+        s.arrow(*p(*twin), *p(*v), ORANGE, 3.4)
+        s.dot(*p(*way), ORANGE, 6)
+        s.text(p(*twin)[0] + dx, p(*twin)[1] + dy, f'({twin[0]}, {twin[1]})', BLUE, at, 18, bold=True)
+    s.dot(*p(0, 0), INK, 5)
+    s.dot(*p(*v), INK, 7)
+    s.text(p(*v)[0] + 14, p(*v)[1] + 6, '(5, 2)', at='start', size=19, bold=True)
+    s.text(p(3, 0)[0], p(3, 0)[1] + 27, '(3, 0)', ORANGE, size=18, bold=True)
+    s.text(p(0, -3)[0] - 12, p(0, -3)[1] + 6, '(0, \u22123)', ORANGE, 'end', 18, bold=True)
+    s.text(p(6.2, 6.1)[0] + 2, p(6.2, 6.1)[1] + 12, t['twins'], BLUE, 'start', 17, bold=True)
+    s.text(p(6.6, 0)[0] + 10, p(0, 0)[1] + 6, 's', ORANGE, 'start', 20, bold=True, italic=True)
+    s.text(p(0, 6.3)[0] - 10, p(0, 6.3)[1] + 16, 'r', ORANGE, 'end', 20, bold=True, italic=True)
+    return s
+
+
+def clocks(t, num):
+    s = Sheet(700, 330)
+    spots = [[(100, 110), (100, 210)], [(350, 70), (440, 160), (350, 250), (260, 160)], [(600, 110), (600, 210)]]
+    for (x, y, r), word in zip(((100, 160, 50), (350, 160, 90), (600, 160, 50)), t['clocks'], strict=True):
+        s.ring(x, y, r, colour=GREY, width=2, dash='')
+        s.text(x, 312, word, size=17, bold=True)
+
+    def go(a, b, colour):
+        (x, y), (u, v) = a, b
+        d = ((u - x) ** 2 + (v - y) ** 2) ** .5
+        c, e = (u - x) / d, (v - y) / d
+        s.arrow(x + 21 * c, y + 21 * e, u - 22 * c, v - 22 * e, colour, 2.6)
+
+    for h in range(2):
+        go(spots[0][h], spots[1][2 * h % 4], BLUE)
+    for h in (3, 1, 0, 2):
+        go(spots[1][h], spots[2][h % 2], GREY if h % 2 else BLUE)
+    for k, hours in enumerate(spots):
+        for h, (x, y) in enumerate(hours):
+            s.dot(x, y, INK, 19)
+            s.dot(x, y, SKY if k == 1 and h % 2 == 0 else '#fffdf7', 17.4)
+            s.text(x, y + 7, h, size=20, bold=True)
+    s.text(205, 40, t['doubles'], size=17)
+    s.text(495, 40, t['parity'], size=17)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((halls, planes, three, eight, four, ways, clocks, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
