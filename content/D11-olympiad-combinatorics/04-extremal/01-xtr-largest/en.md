@@ -1,236 +1,154 @@
 ---
-title: Somebody Is the Tallest
+title: Sweets round the Table
+form: 2
+quote: "It is no use sharing fairly if nobody is watching."
+by: "Professor Abel, to the cat"
 ---
 
-::: riddle
-| In every crowd there's one of me,
-| and over me there's only air.
-| You need not know who I may be.
-| Just say my name, and I am there.
+At the far end of the arcade, where the pier stops and the sea begins, there is a hall with a mast in it. The mast goes up through a hole in the glass roof and comes out among the gulls. There is no ship. The sailor who looks after the mast says that the ship was only there to hold it up, and that the floor does this just as well.
 
-*Chapter 4. Take the Longest*
+Beside the mast stands a round table with eight chairs. On its edge somebody has painted one sentence: *Each child shall have the mean of its two neighbours.* This means that you add what the child on your left has to what the child on your right has, and you take half of it. If your neighbours have $2$ and $4$ sweets, you must have $3$.
+
+Six children from the beach were already sitting there. Alice and Oliver took the last two chairs. The sailor put a sack of sweets in the middle and a big knife beside it, since he had nothing against half a sweet. Tea would be served, he said, as soon as the sentence was true at all eight chairs at once.
+
+![Figure 1. The table with the eight chairs. The sentence asks for the same thing at each chair.](figs/01-en.svg)
+
+So how many sweets can each child have? And can one child have more than another? If you want to try it before you read on, put eight cups in a ring and share out dry beans. Check all eight cups at the end, also the one with which you began.
+
+## Oliver builds a stair
+
+Oliver began at his own chair and went round to the right. He gave out one sweet, then two, then three, and so on up to eight. It looked good. The child with $4$ sat between $3$ and $5$, and half of $8$ is $4$. The child with $7$ sat between $6$ and $8$, and that was right too. Then he came back to his own chair. He had $1$ sweet, and his neighbours had $8$ and $2$, so he should have had $5$.
+
+A stair that is bent into a ring has one step from the top straight down to the bottom. So he built a hill, up on one side and down on the other. Then he made the top of the hill flat.
+
+| Sweets, once round the table | Where it fails | What the sentence asks for there |
+|---|---|---|
+| 1, 2, 3, 4, 5, 6, 7, 8 | at the 1 and at the 8 | 5 and 4 |
+| 1, 2, 3, 4, 5, 4, 3, 2 | at the 1 and at the 5 | 2 and 4 |
+| 1, 2, 3, 4, 4, 4, 3, 2 | at the 1 and at the two outer 4s | 2, and 3½ twice |
+
+![Figure 2. Oliver's stair, his hill and his flat hill. The chairs at which the sentence fails have a thick ring.](figs/02-en.svg)
+
+Each repair left trouble at the $1$ and put new trouble somewhere else. Oliver could have gone on until supper, and three failures do not show that a fourth try must fail. But Alice had been looking at the places where it went wrong, and they had something in common. There was always trouble at a biggest heap, and there was always trouble at a smallest heap. In the middle of the slope everybody was happy.
+
+## Whom to ask first
+
+So Alice did not begin at chair one. She asked all eight children who had the most.
+
+This is a question that always has an answer here. Go once round the table and remember the biggest heap so far, and after eight chairs you have it. Perhaps two children have the same number and nobody has more. Then take either of them.
+
+Suppose that the child with the most has $12$ sweets. The sentence on the table says that its two neighbours have $24$ together. And now look at what these two neighbours can have.
+
+| Left | Right | Together | Is it possible? |
+|---:|---:|---:|---|
+| 10 | 14 | 24 | No, 14 is more than the most |
+| 11 | 13 | 24 | No, 13 is more than the most |
+| 12 | 12 | 24 | Yes |
+| 13 | 11 | 24 | No, 13 is more than the most |
+
+If one neighbour had even a quarter of a sweet less than $12$, the other one would need a quarter more than $12$, and nobody has that. So both neighbours have exactly $12$.
+
+![Figure 3. The child with the most and its two neighbours. Together the two need 24, and no heap goes above the line at 12.](figs/03-en.svg)
+
+But then each of these neighbours is a child with the most as well. So we can ask it the same question, and its neighbours have $12$ too. From chair to chair the $12$ goes round the whole table until it meets itself on the other side. All eight children have the same number.
+
+![Figure 4. From one child with the most, the same number spreads to both sides. After four steps it has reached all eight chairs.](figs/04-en.svg)
+
+The number $12$ was not important. Whatever the biggest heap is, its neighbours must have just as much. And the other half of the answer is quickly checked: if all have the same, then each child has the mean of its neighbours. Three sweets each will do, which makes $24$ for the table, or five each, or half a sweet each. Oliver had been looking for a clever arrangement, and there is none.
+
+::: {.verse}
+**The Heap That None Could Beat**
+
+| I asked a middle heap to say
+|     What either side had got.
+| "One side has more. The other way
+|     Has less. And that's the lot."
+|
+| I asked the heap that none could beat
+|     What either side could hold.
+| "If one had less, the other seat
+|     Would beat me," I was told.
+|
+| "So both have just as much as I.
+|     Now ask the next in turn."
+| And round I went, and by and by
+|     There was no more to learn.
 :::
 
-::: sofar
-**The story so far.** It is the fourth evening at the Contest Arcade on the pier. Over its door hang twelve lamps, and whoever lights all of them wins the arcade. Each evening one hall is open, and only the winner of the hall may pull one lever. Yesterday that was Oliver and Alice, for the first time. They pulled lever ten, and it became darker than before. Two lamps are lit now, and it stands fourteen to nineteen for the champion, who says one word at the beginning of each evening and is always right.
-:::
+While the kettle was being fetched, Oliver wrote the trick on the empty sack, in three lines. First choose something that you can compare, for example the number of sweets. Then say why there is a largest one or a smallest one. Then look at that one, and see what the rule forces there. The professor added the name that this has in books, the **extremal principle**. "Extremal" means: at the far end, where nothing goes beyond.
 
-A ship's mast stood in the middle of the fourth hall. It came up through the floor and went out through the glass roof, and it did not seem to belong to anybody.
+## When nobody has the most
 
-"Did they build the pier round it?" asked Oliver.
+The second line on the sack is the one that people forget. Is there always a largest one? For eight heaps yes. But outside the hall, along the whole front of the sea, runs a bench, and the sailor maintains that it has no end on either side. Put a child on it at each place, and let each child have one sweet more than the child on its left. Somewhere the heaps are $1$, $2$, $3$, $4$, and the child with $3$ is happy, for it sits between $2$ and $4$. All are happy, as far as one can see. To the left of the $1$ sits a child with $0$, and then come children who owe sweets, first one, then two. A debt is a number below $0$: the child who owes two sweets has the number $-2$.
 
-"Or is there a ship below?" asked Alice.
+![Figure 5. A piece of the endless bench. Each child has the mean of its neighbours, and no two have the same.](figs/05-en.svg)
 
-Talbrisk did not know. Nobody had ever looked. People tied ropes to it, that was all, and all of them said that theirs was the longest on the pier. Round the foot of the mast ran a bench, a perfect ring with ten places. Round the bench ran a rail, and on the rail stood a camera on wheels, as large as a wardrobe. A black cloth hung down behind it. Under the cloth stood two boots.
+The sentence is true at each place, and yet no two children have the same. What has become of the proof? It began with the child who has the most. On the bench each child has a neighbour who has more, so nobody has the most, and the proof fails at the first step.
 
-"Ten round the mast!" cried Talbrisk. "Ten round the mast! Ten round the mast, and nobody beside somebody they have quarrelled with!"
+Alice then made a list of the places where you may ask for a largest or a smallest one.
 
-"Because of the faces," said the cloth.
+| Numbers | Is there a largest? | Is there a smallest? |
+|---|---|---|
+| Finitely many, such as eight heaps | Yes | Yes |
+| All whole numbers from 0 up | No | Yes, it is 0 |
+| 1, ½, ¼, ⅛ and so on without end | Yes, it is 1 | No, each has a half |
+| All whole numbers, also those below 0 | No | No |
 
-Out of it came a tall woman with ink on her nose. She was the photographer. On the last stroke of eleven, she said, the camera would run once round the bench, and what it took was a strip of ten people that had no beginning and no end. For one year it would hang over the door. "And whoever sits beside an enemy pulls a face. They can't help it. For twenty years I've had a face on each photograph. Once I had four."
+The second row is the most useful one. Take any collection of whole numbers from $0$ up, also an endless one, as long as it is not empty. It has a smallest member. To see this, pick one of them, say $1000$. Only the numbers from $0$ to $999$ can be smaller, and these are finitely many. So start at $0$ and go up, and stop at the first number that belongs to the collection.
 
-Ten people were to sit there, and they had all been here before. There was the fat man with his two sons, and the man with the chips. There were the sailor, the woman with two plaits, and the woman with the feather hat, though the feather was new. The old lady had come, and the old man who turns cups, and the lizard keeper with her lizard. They had spent three evenings together in crowded halls, and it had not done them good. On a slate stood who had quarrelled with whom. There were twenty lines.
+## The floor that has no wall
 
-*He sat on my hat*, it said there. *Her lizard ate my feather. He laughed when the gull took my chips. He is my brother.*
+We can use this at once. Think of a floor of square tiles that goes on for ever on all sides. On each tile lies a whole number of sweets, $0$ or more, and no debts are allowed. Each tile has the mean of its four neighbours, those with a common side. May the numbers differ?
 
-The champion had come in without a sound. The champion looked at the slate for as long as one looks at a bill, and then at the ten people. The stick tapped once on the floor.
+Here we cannot ask for the largest, for perhaps there is none. But there is a smallest, as we have just seen. Say it is $7$. The four neighbours have $28$ together, and none of them has less than $7$. If one had more, another would have less. So all four have $7$, and then their neighbours have $7$, and by steps from tile to tile we come to each tile of the floor. All tiles carry the same number.
 
-*Tap.* It was one minute past six.
+![Figure 6. The smallest number on the endless floor. First the four neighbours must have it, and then the neighbours of these.](figs/06-en.svg)
 
-The champion whispered ten names into Talbrisk's ear. Talbrisk wrote them down, folded the paper, climbed up the mast and hung it on a nail. "Seven points!" he cried from above. "Seven points! Seven points, and nobody opens it before eleven!"
+If debts are allowed, the tiles can carry different numbers. Number the columns of the floor as the bench was numbered, and give each tile the number of its column. Then the tiles on the left and on the right add up to twice the number in the middle, and the tiles above and below are equal to it. The sentence is true at each tile, and the tiles are not all equal.
 
-![Figure 1. The fourth hall at one minute past six. The camera runs on the rail round the bench. High on the mast hangs the paper of the champion.](figs/1-mast.svg)
+## The road so far
 
-## Exactly halfway
+![Figure 7. The three steps of the extremal principle, and what they gave at the table.](figs/07-en.svg)
 
-"The quarrels can wait," said the photographer. "First the heads."
+You recognise such a puzzle by two signs. There is a rule that compares each thing with its neighbours. And there is a reason for a largest or a smallest one. In the middle of a row such a rule says little, because one neighbour may have less if the other has more. At the largest heap no neighbour can have more, and so none can have less.
 
-She had let the ten sit down as they had come in, and she was not pleased. The fat man was the tallest, and three places on sat his small son, whose nose came just over the edge of the picture. "Up, down, up," she said. "It looks like a bad row of teeth. I want it smooth."
-
-"What's smooth?" asked Alice.
-
-"Each head exactly halfway between the two beside it. Not above and not below. Then nothing jumps." She pointed at a pile beside the stove. "There are forty cushions. All the same thickness. Do it with those."
-
-"That's easy," said Oliver.
-
-He measured with a cushion. The fat man was twenty cushions tall, from the bench to the top of his head. The old lady had fourteen. On her left sat the woman with the hat, who had seventeen, and on her right the cup turner, who had fifteen. Halfway between them is sixteen. So the old lady got two cushions, and thanked him, and was right. Then the lizard keeper got four, and the cup turner got one.
-
-But now the old lady was wrong again.
-
-Oliver took everything away and began properly. He went once round the whole bench. Fourteen cushions were gone, and four heads of ten were right. After the second time it was eighteen cushions, and four were right. After the third time it was twenty, and it was four again, and he had begun to sweat.
-
-![Figure 2. The bench as a strip, the way the camera sees it. Above, how they sat down. Below, after Oliver has gone round three times. A green mark stands over each head that is exactly halfway.](figs/1-strip.svg)
-
-"I put one right and I put another one wrong," he said. "They all hang together."
-
-"You begin with whoever is next," said Alice. "Perhaps one has to begin with somebody special."
-
-"Who's special? They all want to be halfway."
-
-How must ten heads stand in a ring, so that each of them is exactly halfway between its two neighbours? Whom would you look at first?
-
-## The tallest has a problem
-
-Oliver sat down on the pile, and because he was tired he looked only at the one who was easiest to see. That was the fat man.
-
-"*He* can't be halfway," he said. "Look. Halfway means that one neighbour is taller and one is smaller. Or that both are the same. But nobody's taller than he is."
-
-"Then lift the others," said Alice.
-
-"How far?" He stood up again. "If his son is one cushion below him, then the other neighbour must be one cushion *above* him. And there isn't anybody above him, because he's the tallest. So they can't be below. Neither of them! They must be exactly as tall as he is."
-
-"Good. And then?"
-
-"Then they are the tallest too." Oliver turned his head slowly to the next place, as one follows a mouse. "And then it's the same for them. *Their* neighbours must be as tall. And so on, and so on, right round the mast."
-
-It was quiet for a moment. The ten people looked at each other.
-
-"All the same?" asked the photographer. "I say smooth, and what I get is flat?"
-
-"It's the only way there is," said Oliver. "It doesn't matter who sits here. It could be a hundred people. One of them is the tallest, and I just ask that one."
-
-They did it. The elder son got three cushions, and the sailor needed only one. The lizard keeper got seven. The small son got nine, and he sat on them like a king and was exactly as tall as his father. The last cushion went under the old lady, and nothing was left on the floor beside the stove. It had been forty.
-
-"In twenty years I've never needed all of them," said the photographer, and she looked at her forty cushions as if they had kept something from her.
-
-![Figure 3. All ten heads are equally tall. Each is exactly halfway now, and there is no other way.](figs/1-flat.svg)
-
-"May I see how you began that?" asked the professor. He had tied a rope to the mast like everybody else, and it was much too short. "You didn't know who the tallest would be."
-
-"I didn't need to," said Oliver. "Somebody is the tallest."
-
-"That's the whole trick. One takes the thing that is the most, or the least, of all. One doesn't have to find it. It's enough that it's there. And then one asks it a question that it can't bear." He looked at the bench. "It has a name. People call it the extremal principle."
-
-"But it's got to be there," said Alice.
-
-"Yes," said the professor. "Most people forget that."
-
-## A set that is never finished
-
-Beside the stove Edmund had opened his case. This evening, he said, he had something for people who buy only once.
-
-"A set of weights," he said. "Of the best brass. Each one weighs exactly as much as two others in the set. So if you ever lose one, you take two others in its place. You'll never have to buy a weight again!"
-
-He laid them out on velvet. There was a sixteen, and two eights. There were two fours, two twos and two ones. "Sixteen is eight and eight. Eight is four and four. I've weighed it twice."
-
-Oliver reached for the sixteen, because it was the largest, and it had worked with the largest. But the sixteen had nothing against it. It was eight and eight.
-
-Alice had her chin on the edge of the table. "Which is the smallest?" she asked.
-
-"These. The ones."
-
-"And which two weigh as much as one of them?"
-
-"The halves," said Edmund at once. "They're not quite ready. I'm making them tonight."
-
-"And then the smallest is a half. And which two weigh as much as that?"
-
-"The quarters," said Edmund, and stopped. One could see him go down a staircase in his head. He went down quite a long way, and then he came up again and shut the case.
-
-![Figure 4. Edmund's set. Each weight is as heavy as the two below it. Which two belong below the last ones?](figs/1-weights.svg)
-
-"Two weights together are heavier than each of the two," said Alice. "So the smallest can't be made of two others, because these would have to be smaller than the smallest. If the set's finished, then one of them is the smallest. So it can't ever be finished."
-
-"I did wonder," said Edmund, "why I've been working on it since April."
-
-"The tallest for the heads," said Oliver, "and the smallest for the weights."
-
-Alice was already writing. She had taken a new page, and over it stood: *Ask for the most*. The first line was: *the tallest: look at the neighbours.* She thought, and added in small letters: *or the smallest. But it has to be there.*
+Then the tea came, and it was shared out quite equally, by a method that the sailor did not explain. Alice leaned back and looked up into the glass roof. From the mast ropes ran to all sides, and she followed one with her eyes as far as the next post, and from there another one. If at least three ropes end at each post, can one always find a round trip that comes home without using a post twice?
 
 ## The mathematical secret
 
-The numbers $x_1, x_2, \dots, x_n$ stand in a ring, with $n \ge 3$, and each of them is the average of its two neighbours:
+> **The extremal principle.** (1) Choose a quantity that can be compared. (2) Say why a largest or a smallest one exists. (3) Look at this extreme one, and use that nothing goes beyond it.
+>
+> **Why it exists.** A finite collection of numbers that is not empty has a largest and a smallest member. A collection of whole numbers from $0$ up that is not empty has a smallest member, even if it is endless.
+>
+> **At the table.** Let $M$ be the largest number, and let $a$ and $b$ be its neighbours. Then
+>
+> $$\frac{a+b}2=M,\qquad a\le M,\qquad b\le M,$$
+>
+> so $a=b=M$. Step by step all numbers are equal to $M$.
 
-$$x_i = \frac{x_{i-1} + x_{i+1}}{2}.$$
+How to read the signs: $a\le M$ says that $a$ is at most $M$. If $a$ were smaller than $M$, then $b=2M-a$ would be larger than $M$, and this is not allowed. For the smallest number $m$ we turn the signs round. Then the neighbours are at least $m$, and so they are equal to $m$.
 
-Then all of them are equal. For there are finitely many, and so one of them is the largest. Call it $M$. Its neighbours are at most $M$, and their average is $M$. If one of them were less, the other one would have to be more. So both are $M$. Then they are largest numbers themselves, and the same holds for their neighbours, and so on round the ring.
+## Alice's notebook
 
-This is the **extremal principle**, and it has three steps:
+| What I know | What I ask | Take care |
+|---|---|---|
+| Finitely many things | The largest or the smallest, as I like | Two can share the first place. Take either |
+| Whole numbers from 0 up, also endlessly many | Only the smallest | There need not be a largest |
+| An endless row with debts, or with ever smaller parts | First whether there is an extreme one at all | If there is none, the proof fails at the first step |
+| A rule about neighbours | What it says at the extreme place | Go on from neighbour to neighbour, and check that you come everywhere |
 
-1. Choose something that can be compared: a height, a weight, a length, a number of quarrels.
-2. Make sure that there is a largest one, or a smallest one.
-3. Look at this one, and ask what is around it.
+## Think about it
 
-Step 2 is where Edmund fell. Finitely many numbers always have a largest one and a smallest one. Whole numbers from $0$ on have a smallest one, even if there is no end of them. Fractions need not have one. With $1, \frac12, \frac14, \frac18, \dots$ each weight is as heavy as two of the next kind, and nothing is wrong with the set, except that it has no end. With finitely many weights it is impossible.
+1. Eight children sit in a row and not in a ring. The sentence holds for the six in the middle, and the two at the ends have no rule. Must all have the same? Where can the child with the most sit?
+2. In a bag there are some whole numbers, at least one and only finitely many, and all are larger than $0$. Somebody says that each number in the bag is the sum of two numbers from the bag, and the two may be equal. Can that be true? And what if numbers below $0$ may be in the bag?
+3. Ten lighthouses are joined by paths, and you can walk from each to each. Each lighthouse has the mean of the lamps of all its neighbours. Must all have the same number of lamps? Where do you need the word "ten", and where the sentence about walking?
 
-::: verse
-| Don't walk around from head to head
-| with cushions, one by one.
-| Go to the tallest one instead
-| and ask, and you are done.
-|
-| But if a thing goes down and down
-| and never finds a floor,
-| don't ask who's smallest in the town.
-| There's always someone more.
+::: {.answers}
+**Answers.** 1. No. Heaps of $1$, $2$, $3$ and so on up to $8$ are allowed now. But a child with the most always sits at an end as well. For if it sits in the middle, its neighbours have the same, and so on until you reach an end. 2. It cannot be true. Look at the smallest number in the bag. The two numbers that add up to it are at least as large as it is. So their sum is at least twice the smallest number, and this is too much. With numbers below $0$ it is possible: take $-2$, $-1$, $1$ and $2$. Then $-2=(-1)+(-1)$, $-1=(-2)+1$, $1=2+(-1)$ and $2=1+1$. 3. Yes. Because there are ten, a largest number exists. Its neighbours cannot have more, so they have the same. Because you can walk from each to each, this reaches all ten. If the lighthouses fell into two groups without a path between them, each group could have a number of its own.
 :::
 
-## Try it at home: a ring of numbers
+## History notes
 
-Write six numbers on slips of paper and lay them in a ring. Go round and round, and put in the place of each number the average of its two neighbours. The numbers come closer and closer together, and the largest one never grows. Then lay six others in a row, and never change the first and the last. What do you get this time?
+**A stair that must end.** In Book VII of his *Elements*, Euclid shows that each composite number is measured by some prime number, which means that a prime divides it. He takes a divisor. If it is not prime, he takes a divisor of this divisor, and so on. If no prime ever came, he says, there would be an endless sequence of numbers, each less than the one before, "which is impossible in numbers". David Joyce writes in his edition that Euclid uses a principle here without stating it: a decreasing sequence of numbers is finite. This is the reason why Alice may always ask for the smallest whole number.
 
-::: {.play #halfway-heads}
-![](figs/play-still.svg)
-
-**Halfway heads.** Touch a head, and it gets a cushion. With the button you can take cushions away again. First the six sit in a ring, and the pale heads at the edges are the neighbours round the corner. Put each head exactly halfway. Then the same six sit on a straight bench, and the two at the ends have only one neighbour, so they may be as they like. Now you need far fewer cushions. How few? *On paper: the heights are 4, 2, 5, 5, 8 and 7.*
-:::
-
-## Puzzles
-
-1. On a straight bench sit five people. Each of the three in the middle is exactly halfway between their two neighbours. The first head is at 10 cushions and the last one at 18. How tall are the three others? And what became of Oliver's proof?
-2. On a floor of endless square tiles a whole number from 1 upwards stands on each tile. Each number is the average of the four numbers beside it. Is there anything to say about them? Whom do you ask, the largest or the smallest?
-3. Edmund has a new set with only four weights: $-2$, $-1$, $1$ and $2$. Two of them are balloons and pull upwards. Is each of the four as heavy as two others, if one may take the same one twice?
-
-::: answers
-**1.** 12, 14 and 16. The tallest sits at the end and has only one neighbour, so it does not have to be halfway, and Oliver's question does not trouble it. **2.** They are all equal. There need not be a largest one, because there are infinitely many tiles. But there is a smallest one. Its four neighbours are not smaller, and on average they are equal to it, so all four are the same, and so it goes on from tile to tile. **3.** Yes: $-2 = (-1) + (-1)$, $-1 = (-2) + 1$, $1 = 2 + (-1)$ and $2 = 1 + 1$. The smallest one is $-2$, but now two weights together can be lighter than each of them.
-:::
-
-## Where the story is not quite true
-
-Heads are not numbers. The fat man breathes, and then he is a little taller, and a feather hat has no exact height at all. For a photograph it is enough if it is nearly right. For the proof it is not: "nearly halfway" allows a ring in which the heads are quite different, if only it is long enough.
-
-And one can also find the answer without the trick, by computing. If each head is halfway, then the step from one head to the next is always the same. Going round, one must come back to the beginning, so the step is nought. That is a good proof as well. But it works only on a ring, and Oliver's question also works on a floor of tiles.
-
-## On the landing
-
-There was no landing yet. There was only the clock, and it struck seven.
-
-"First trial!" cried the photographer, and she was gone under the cloth. The camera began to hum. It rolled past the fat man and past his sons, all round the mast and back to where it had begun. Ten heads were in one line, as if drawn with a ruler.
-
-She pulled out the wet strip and held it against the light. Nobody said anything.
-
-The brothers pulled a face at each other. The sailor had the man with the chips on one side and the woman with the plaits on the other, and all three pulled one. The feather was in somebody's eyes. The old lady and the cup turner looked in opposite directions. And the lizard keeper had both hands over her lizard and stared at the fat man.
-
-"Six quarrels," said Alice. "But they're all the same height."
-
-Oliver looked at the ends of the ropes that hung down round the mast. "Perhaps we shouldn't ask who *doesn't* like each other," he said slowly.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The camera that turns round**
-
-In 1904 William J. Johnston took out a patent for a camera that turns. Clockwork moved it along a toothed ring on its stand, and at the same speed it pulled a long film past a narrow slit. So a whole town or a whole regiment came onto one strip, up to a full circle of 360 degrees. From 1905 on it was made in Rochester in New York and was called the Cirkut. The photographer had to walk round behind it, under the cloth. David Firman, who still works with such cameras, says that he has often run into his own picture.
-
-*Source: David Firman, "Camera Tales: The Cirkut Panoramic Camera", walkclickmake.com, 2017.*
-:::
-
-::: card
-**Who was it? · The tallest of all who were measured**
-
-Somebody is the tallest. Among all people whose height has been measured without any doubt it is Robert Wadlow, born on 22 February 1918 in Alton in the state of Illinois. On 27 June 1940 he was measured for the last time, and he was 2.72 metres tall. He died less than three weeks later, at the age of 22. At the age of nine he could carry his father up the stairs of their house, and his father was 1.80 metres tall.
-
-*Source: Guinness World Records, "Tallest man ever", guinnessworldrecords.com, opened on 29 December 2026.*
-:::
-
-::: links
-**Next tale:** 4.2, *The Longest Rope Has an End*. A rope goes from friend to friend, and somebody holds the end of it and cannot let go.
-
-**Look back:** 3.1, *One Way Only*. There Oliver watched a number go up until it could not go on. Here he goes to the top at once.
-
-**A postcard from the station G1** (Topology): *"Dear Alice, we sell hills. With the fence included, each hill has a highest point, guaranteed. Last week a customer wanted one without the fence. He is still climbing. Edmund & Sons, Closed and Bounded."*
-
-**In the Math3 Handbook:** D11, section 4.1, about the extremal principle in `def:xtr-extremal-principle`, with the numbers on a circle in `ex:xtr-circle`.
-:::
+*Source: Euclid, Elements, Book VII, Proposition 31, with the guide of David E. Joyce, Clark University, opened on 1 January 2027.*

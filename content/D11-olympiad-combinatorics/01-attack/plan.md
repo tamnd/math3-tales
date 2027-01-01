@@ -1,90 +1,37 @@
-# Plan: The Wall of Problems
+# Knowledge list: A Wall Full of Puzzles
 
-D11, Chapter 1, sections 1.1 to 1.6. This page is for writers. It tells the end.
+This page is for writers. It has one line for each idea that a reader can explain after a tale. The place is the ticket hall of the Contest Arcade: a wall with puzzle cards, a hoop with pegs, a ring of stools, a table with two chairs, a shelf and a balance. The people are Alice, Oliver, Professor Abel and Talbrisk, the host of the arcade. The ticket seller and his wife are the people of the first puzzle.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | A wall with forty problems on slips of paper. Each team takes three. A team gets ten sheets of paper and no more, and whoever starts to compute at once has none left by nine |
-| Clock | The first evening of the arcade, from six to midnight. One tale is one hour, and the clock on the pier strikes at the end of each tale. The sheets go into the box at eleven |
-| Mystery | Twelve lamps, ten levers, and a stripe of fresh paint behind the words "LIGHT ALL TWELVE" |
-| Low point | 1.3 ends at nine o'clock with the last sheet of paper. In 1.4 Oliver wears three paper hats because he has lost three games |
-| Rescue | There is none this evening. In 1.6 the children have all three answers, and the public asks four questions that Alice cannot answer on the stage. That costs four points of seven |
-| Tool | Read it again, try it small, let the guess pay, turn it around, claim more, and write it for a stranger |
-| Door riddle | It is printed over 1.1. The answer is a question. People bring it the right answer to another one |
-| Way out | The ticket seller, who has never understood a solution, reads what Alice has written at midnight and has no question left. From the next hall one hears cups |
+The chapter is about the moment in which one has no idea yet. Each tale has one puzzle and one thing that one can do in this moment.
 
-## The rules of the hall
-
-- Talbrisk says each rule three times. The third time he says it more quietly, and there is a little more of it. Nobody listens to the third time. This is planted in 1.1 and costs four points in 1.6: "A right answer gets seven. A right answer *with a reason* gets seven. For an answer without a reason the public may ask, and each question without an answer costs one."
-- Own paper stays at the ticket window, so Alice has no notebook until 1.6. A team gets ten sheets, and the paper is so thin that ink goes through it. A sheet has one side.
-- At the window one may show a sheet at any time. The ticket seller does not say if it is right. She has two stamps, TO THIS QUESTION and TO ANOTHER QUESTION.
-- At the bottom of each slip is a line for the answer. It costs no sheet.
-
-## The three slips
-
-| Slip | Problem | Answer | Tales |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| 1 | Five couples at a supper. Nobody shakes hands with his or her own partner. The host asks the nine others how many hands they have shaken and gets nine different answers. How many did the partner of the host shake? | 4 | 1.1 |
-| 2 | A hundred people stand in a circle with numbers from 1 to 100. Number 2 leaves, then number 4, and so on, each second one, round and round. Who stays? | 73 | 1.2, 1.3 |
-| 3 | Weights of 1, 2, 3 and so on up to n pounds. For which n can one put all of them on the two pans so that the beam hangs level? | n leaves 0 or 3 when divided by 4 | 1.4, 1.5, 1.6 |
+| 1.1 | Write down what is given, what is asked, and which answers are possible, before you calculate | The card has too little in it, so nobody can know | The clinking glasses: nine people, and only the nine numbers 0 to 8 |
+| 1.1 | The largest and the smallest number belong to one couple. Without this couple the same problem stands there, one size smaller | One must look for the answer of the wife directly | The couples go home one after the other |
+| 1.1 | After the answer one looks back: does such a party exist, and what if there are more couples? | The work ends with the answer | The drawing of the party with 20 clinks, and the table for 1 to 4 couples |
+| 1.1 | If the nine answers are not all different, the card may leave the answer open | The trick works for each party | Two guest couples with the answers 1, 2, 2, 3, 4 |
+| 1.2 | A large number in the question may be made small, and the small cases go into a table | One must begin with the number that is asked | The hoop with ten pegs, and then with 1 to 5 |
+| 1.2 | A table gives a guess and no proof | Five right rows prove the sixth | 1, 2, 4, 8, 16, and then 31 |
+| 1.2 | More columns show where a number comes from: parts are 1 and the strings and the crossings | One column is enough | A new string cuts one part more than it has crossings |
+| 1.2 | Each word of the card counts | It does not matter where the pegs stand | Six even pegs give 30 parts |
+| 1.3 | The reason for a pattern is often the same problem, smaller, inside the problem | A pattern that holds 16 times needs no reason | One round on the stools leaves five children out of ten |
+| 1.3 | A translation between the small problem and the large one gives a rule, and induction carries it to all sizes | Induction is a form that one fills in | The new numbers on the backs of the children |
+| 1.3 | The rule is lost if one round does not halve the ring | The rule belongs to all such games | Each third child leaves |
+| 1.4 | One can begin at the end: 50, 43, 36 and so on down to 1 | One must think from the first move on | Talbrisk at the table with two chairs |
+| 1.4 | A winning strategy answers each move of the other player | A good player feels the right number | Whatever he adds, the two steps together make 7 |
+| 1.4 | Sometimes the opposite is shorter to count | One must count what the card asks for | Five lamps, and the rows without two lit neighbours |
+| 1.5 | A step can fail because the claim knows too little | A claim that says less is always easier to prove | The shelf of two metres |
+| 1.5 | A larger claim gives the next step something to stand on | To claim more is only boasting | After book n at least 1/n metre is free |
+| 1.5 | A claim can be too large | The more one claims, the better | The shelf of a metre and a half, and the books 1, 1/2, 1/3, 1/4 |
+| 1.6 | An answer to "find all" has three parts: the list, a way for each number on the list, a reason against each number that is not on it | A right answer is a complete answer | Two cards on the wall, and only one has a tick |
+| 1.6 | Necessary and sufficient are two different things | An even total is enough | The weights 1, 1, 4 |
+| 1.6 | One writes for a reader who does not believe | The draft is the answer | Professor Abel puts on the hat of Talbrisk and doubts |
+| 1.7 | The six ways to start stand side by side, and each one has its sign | There is one best way to start | Coins, beans and a plate at home |
 
-## The chain
+## Facts that all tales of the chapter share
 
-| Hour | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Six | 1.1 Read It Again | The token opens the door. Oliver has 18 after two minutes and three sheets, and it answers another question. They play the supper with salt and pepper and chips, and Euclid eats one chip from each place | so slip 1 is done, and seven sheets are left |
-| Seven | 1.2 First with Three | Oliver does the circle of a hundred by hand, twice, and gets two different people. Four sheets are gone. They do it with one, two, three, up to sixteen, and see a pattern: 73 | but on the wall hangs a table that began with 1, 2, 4, 8, 16, and somebody has written 32 under it. It is crossed out |
-| Eight | 1.3 The Guess Has to Pay | String around nails gives 31 and not 32. So a pattern may break. Oliver finds the round circle inside the large one: after 36 people have gone, 64 are left, and it is the turn of number 73 | so slip 2 is done, but the last sheet is gone |
-| Nine | 1.4 Turn It Around | No paper. The hat folder gives a sheet to whoever wins the race to a hundred. Oliver loses three times and must wear three hats. Alice begins at the end and wins. A hat is a sheet too. Then they turn slip 3 around: which numbers can never work, and can one take away half? | so half of the slip is done, but "half" does not go from one number to the next |
-| Ten | 1.5 More Is Sometimes Easier | They try to go from n to n + 1 with "half", and it breaks each time. Alice claims more: with the weights one can make every whole number up to the sum. Then the step is short | so all three answers are in Alice's head, and it strikes eleven |
-| Eleven | 1.6 So That a Stranger Believes It | On the sheets stands "as before", "and so on" and "Alice knows". The public asks four questions. Three points. The champion has seven, and nobody asks. Lever one. Alice writes the solution again, for the ticket seller | but now four lamps are dark, and in the hall next door somebody turns two cups at a time |
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 1.1 | Alice, and Euclid does it | Oliver, who answers another question |
-| 1.2 | Both, with ten coins | Oliver, who begins with a hundred |
-| 1.3 | Oliver | Whoever wrote 32, and for a moment Alice |
-| 1.4 | Alice, with Oliver on the turn of slip 3 | Oliver, three times |
-| 1.5 | Alice | Oliver, who claims too much |
-| 1.6 | Alice, too late | Both. They know it and cannot say it |
-
-## Things that must agree
-
-- Before the first pull the lamps 1 to 4 and 6 to 12 are lit. After lever 1 the lamps 4, 6, 7, 8, 9, 10, 11 and 12 are lit, and 1, 2, 3 and 5 are dark. The score is 3 to 7. The letter on the ticket is O, in Vietnamese H.
-- Sheets of paper: ten at six o'clock, seven at seven, three at eight, none at nine. In 1.4 they win three hats and one flat sheet.
-- The sum of the nine answers is 36. The host has shaken 4 hands too, so there were 20 handshakes and not 18.
-- For n people in the circle the one who stays is 1, 1, 3, 1, 3, 5, 7, 1, 3, 5, 7, 9, 11, 13, 15, 1 for n from 1 to 16, and 73 for 100.
-- The pieces of the circle with strings are 1, 2, 4, 8, 16, 31.
-- In the race to a hundred one adds 1 to 10. The numbers to say are 1, 12, 23, 34, 45, 56, 67, 78, 89, 100.
-- The champion reads each slip twice, writes nothing, and has put all three back on the wall at five past six. That is the only slow thing about them.
-- The handbook has the lamps in Sections 2.2 and 2.6. No tale of this chapter makes a problem of them.
-
-## New people
-
-They have trades and no names. Talbrisk and the champion belong to the volume.
-
-| Person | Who |
-| --- | --- |
-| The ticket seller | A round person with a grey knot of hair and two stamps. She has read each solution of thirty years and has understood none, because the writers knew too much |
-| The hat folder | Folds hats from paper at the end of the hall. Whoever loses must wear one |
-
-## The verse for the long song
-
-> Read it twice and try it small, / with one and two and three. / You only have it when a stranger / reads it and can see.
-
-In Vietnamese:
-
-> Đọc xong, đọc lại lần hai, / thử từ số nhỏ, chớ hoài tính to. / Viết sao người lạ khỏi lo, / tự tay kiểm lại, chẳng dò hỏi ai.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 1.1 | The half hour for questions at the International Mathematical Olympiad; the pier at Southend with its own railway |
-| 1.2 | The thirty children in a circle, a problem of Japan |
-| 1.3 | A guess of Pólya that held for a long time; too few small numbers |
-| 1.4 | The game of checkers, worked out from its end |
-| 1.5 | The paradox of the inventor in the words of Pólya; the weights of Bachet |
-| 1.6 | The small box at the end of a proof |
+- Nothing costs anything in the arcade. The ticket seller sells tickets for nothing.
+- A wrong try is pinned to the wall, with a note that says where it broke. Nobody is laughed at.
+- Talbrisk is long and thin, has a red coat with brass buttons, and holds his hat with one finger because it is too large. He says everything three times, and the tales print it once.
+- The word "position" is not used for a stool or a peg, because the last chapter needs it for a game.
+- Numbers of the chapter: 4 clinks; 1, 2, 4, 8, 16, 31, 57 parts and 256 for ten pegs; stool 5 of 10 and stool 73 of 100; 1, 8, 15, 22, 29, 36, 43, 50; 19 of 32 rows of lamps; weights for 3, 4, 7, 8, 11, 12, 15, 16.

@@ -1,101 +1,56 @@
-# Plan: What the Cups Keep
+# Knowledge list: Under the Cups
 
-D11, Chapter 2, sections 2.1 to 2.6. This page is for writers. It tells the end.
+D11, Chapter 2, sections 2.1 to 2.6, and the workshop. This page is for writers. The question of the chapter: what is the difference between "I did not manage it" and "nobody can"?
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Seven cups as large as buckets stand upside down. At midnight all of them must stand upright, and one turns two at a time. The champion says "impossible" at five past six and is right. Nobody asks why, but Alice does |
-| Clock | The second evening of the arcade, from six to midnight. One tale is one hour, and the clock on the pier strikes at the end of each tale |
-| Mystery | The father of the cup turner used to say: "Let them turn. The cups keep it." The son has said it for thirty years and does not know what they keep |
-| Low point | The end of 2.5. In five games one after the other the answer is no, and Edmund learns that his prize will hang there for ever |
-| Rescue | A shelf of boxes that customers have sent back. Half of them can be solved, and Oliver shows how |
-| Tool | A list in Alice's notebook with the heading "What stays". Each tale adds one line to it |
-| Door riddle | It is printed over 2.1. The answer is the thing that no move can change. It can say no, and it cannot show the way |
-| Way out | At midnight Alice can say why it is impossible. Then the public asks for three cups at a time, and for five, and she has no answer. Five points. One hears marbles in the hall next door |
+The place is the second hall of the old arcade on the pier, with the long table of the man with the cups, and at the end the large door with the lamps over it. The man with the cups has no name. There is no plot. Each tale is one game at one table.
 
-## The rules of the hall
+An invariant can only forbid. Each tale therefore has two parts: a reason why something can never come, and a place where the reason says nothing and somebody must show the moves.
 
-- The hall of cups was a tea room once. It has a long table in the middle with the seven large cups, a stove with an urn, and small tables along the walls. Each small table has a game, and over each hangs a lamp of Edmund & Sons as a prize. All five lamps have hung there for years.
-- A team may play at the small tables as often as it likes. It must speak at the long table when the clock strikes twelve.
-- Talbrisk says each rule three times, and the third time has a little more: "Two at a time. Two at a time. Two at a time, and whoever speaks at midnight may be asked."
-- The champion looks at a game, the stick taps once on the floor, and the answer comes. It is the first evening on which one hears the stick. The champion then sits at the window with a cup of tea and does not drink it.
-- No money is won. A try costs a copper, and the prizes are lamps.
+## The list
 
-## The one small thing
-
-In each game only one small thing seems to be wrong, and somebody says so: seven and nine are easy, so eight must be too (2.1). Only one cup is upside down (2.2). Only the three must become a six (2.4). Only two tiles have changed places (2.5). It is an echo of Oliver's "one lamp" in 1.1, and no tale of this chapter says that aloud.
-
-## The chain
-
-| Hour | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Six | 2.1 Can Eight Be Left? | The champion says "impossible" about the large cups, and only Alice asks why. In the queue is a slate with the numbers 1 to 10. Oliver leaves a seven and a nine and cannot leave an eight. With sugar lumps he sees that they vanish in pairs, and 55 is odd | so there are things that no move changes, and Alice begins a list. But the champion has said "impossible" about cups and not about sugar |
-| Seven | 2.2 Two Cups at a Time | The cup turner does his trick with three cups, and all of them stand. Then he turns one cup, and nobody can do it after him. Alice sees that he does not begin where they begin. The cups keep the odd | so she knows why the seven cups cannot stand. But an odd number helps only when things go by twos |
-| Eight | 2.3 Three Colours of Lizard | Behind the stove live 45 lizards in three colours. Two of different colours take the third colour when they meet. Their keeper has waited for years to see them all alike. Oliver lays them out in threes. The three remainders go round together like three cups on one tray | so it can never happen, and then an egg opens, and with one lizard more it can. But what if there is nothing to count? |
-| Nine | 2.4 The Hidden Sum | A box with a crank takes two numbers and gives two others, also with fractions and below nought. Nothing seems to stay. Alice draws dots, and they lie on the rim of her saucer. The squares have the same sum | so the way from 3, 4, 12 to 4, 6, 12 does not exist: 169 is not 196. But at the last table there is nothing to add |
-| Ten | 2.5 Fourteen and Fifteen | Edmund has hung his best lamp over a box in which only two tiles have changed places. The hole comes home after an even number of steps, and each step is one exchange. One exchange is not an even number of them | so nobody will ever win the lamp, and Edmund sits down on his scales. He gives them the small box with eight tiles, and says that half of these come back too |
-| Eleven | 2.6 If It Tells All | Alice sorts the boxes that came back, and Oliver solves each one that she has not refused. So here the count says no and Oliver's hands say yes. At midnight she can refuse two, four and six cups, and she has no way for three and for five. Five points, and seven for the champion, whom nobody asks | but on the landing three turns are enough. The champion has pulled lever seven, and marbles roll next door |
+| 2.1 | Many tries without success prove nothing | After enough bad tries one knows that it cannot be done | Oliver ends with 1, 5 and 7. There are 2,571,912,000 games |
+| 2.1 | One thing stays the same in each move: the sum is odd | The numbers jump too much, so nothing stays | Alice adds up the board after each move: 55, 37, 23, 13, 7 |
+| 2.1 | The sum falls by twice the smaller number, so by an even number | It was an accident of this one game | Seven beans and four beans leave the table in pairs, and three stay |
+| 2.1 | To prove a "never" one makes three tests: the start, each kind of move, and the goal. One tests no whole game | One must go through all games | The map of the games with 1, 2, 3, and two rooms without a door between them |
+| 2.1 | What is not forbidden is not yet possible. A way is necessary | The sum is odd, so each odd number comes | Keep 10 and 1, let the other eight numbers go to 0, and get 9 |
+| 2.1 | The sign: a few kinds of move in any order, more games than one can try, and a question with "ever" | One has to look for clever moves | The note on the wall, and the numbers 1 to 8, which can end with 0 |
+| 2.2 | Two cups at a time change the number of upright cups by 2, 0 or -2 | The last cup needs only more speed or another end | Oliver has six cups upright again and again, and one is always left |
+| 2.2 | To be near the goal says nothing about the way to the goal | Six of seven is almost done | Stones in a stream, and each jump is two stones long |
+| 2.2 | The start decides which half of the positions one can reach | One cup more or less makes no difference | The trick of the man: he begins with one cup upright. The map of three cups has two parts |
+| 2.2 | The number of people with an odd number of handshakes is even | This depends on who comes to the party | Each guest holds a cup and turns it at each handshake |
+| 2.2 | With three cups at a time the number changes its kind each time and forbids nothing | The same "never" is true for three hands | 1, 2, 3, then 1, 4, 5, then 1, 6, 7. Seven cups stand after three moves |
+| 2.2 | Parity can also tell how many moves are necessary | A count that forbids nothing is of no use | Eight cups need four moves of three cups |
+| 2.3 | Even and odd can be too coarse | If parity does not forbid it, it is possible | After one meeting the lizards have the kind of the painter's picture, and it still never comes |
+| 2.3 | In remainders by 3, one less and two more are the same step | The three colours do different things in a meeting | Three chairs in a ring. All three colours move back by one chair |
+| 2.3 | The chairs change, but three different chairs stay three different chairs | An invariant is always a number that stands still | The picture needs all colours on chair 0, and they sit on three chairs |
+| 2.3 | Two equal remainders permit an end, and then one must show the meetings | One lizard more cannot change much | An egg opens: 14, 15, 17 goes to 16, 14, 16 and then to 46 yellow ones |
+| 2.3 | The divisor comes from the differences between the possible changes | One has to guess the divisor | The changes -1 and +2 differ by 3. Paper torn into four pieces gives 100 pieces and never 50 |
+| 2.4 | If each order gives the same end, some quantity stands still on each way | The order decides the price | The till of the tea stall gives 4 crowns for the order of Alice and for the order of Oliver |
+| 2.4 | The sum with the product is a rectangle with one corner missing: $(a+1)(b+1)-1$ | The rule is strange and has no form | Three strips of paper and a small square |
+| 2.4 | Each number wears a dress, and in the dress the rule is a plain sum or product | The invariant must be visible in the numbers themselves | Each bill borrows one crown. The product of the bills with the borrowed crown is always 5 |
+| 2.4 | If two orders give two ends, there is no such invariant | Each rule has a hidden sum | The fair till gives the mean, and 1, 2, 3 end with three results |
+| 2.4 | The number that changes nothing helps to find the dress | One has to guess the dress | The bill of 0 crowns. It must become the 1 of multiplication |
+| 2.4 | Hours do not add up, but parts of a bath do | Two taps of 3 and 6 hours need 9 hours or 4½ hours | Two taps and one bath, full after 2 hours |
+| 2.5 | The disorder of a row is a number: the wrong pairs | Only two tiles are wrong, so it needs only a little patience | The eleven people in the queue who nearly did it |
+| 2.5 | Each swap changes the number of wrong pairs by an odd number, also from far away | A swap over a large distance can be even | Cup 5 walks three steps, cup 1 walks two steps back |
+| 2.5 | The gap comes home only after an even number of steps | The gap can come home in any number of steps | The walk of the gap over white and grey squares |
+| 2.5 | Two counts together are the invariant: the steps and the wrong pairs | One count alone decides it | The table of even and odd steps. With the gap at home the number stays odd |
+| 2.5 | With two wrong pairs nothing is forbidden. That it can be done is a second theorem, and the tale says that we trust it | The count also proves that the other boxes can be solved | The box with 1 and 2 exchanged too, and the two rings of 12 positions of the smallest box |
+| 2.6 | A simple count can forbid nothing. Another way to count can help | The number of lit lamps must decide it | Oliver moves the dark place from 5 to 8 and to 11. The plain count says nothing |
+| 2.6 | Colours in turn make all moves alike | The ten levers are ten different things | The lamps are painted red, yellow and blue. Each lever changes one of each |
+| 2.6 | The three counts change together, so twelve lit lamps never come, and eleven are the best | With enough levers each picture is possible | The table of the counts: even, odd, even |
+| 2.6 | An invariant is complete if all that it permits can be reached. A way proves it | If one reason is found, the work is done | The wish "only number 2", made from left to right. The last two lamps follow |
+| 2.6 | Count both sides: what the rule permits, and what the moves make | One must try all pictures | 1,024 choices of levers, and four families of 1,024 pictures |
+| 2.6 | A true invariant need not be complete | True and complete are the same | Lever 10 is rusty: 512 pictures, and lamp 12 always burns |
+| 2.7 | The reader finds a "never" and a way with his own hands, and learns to choose the count from the moves | One must know the answer before one can look for the reason | Coins for cups, beans in a paper bag, four wishes for the lamps, eight puzzles |
 
-## Who finds what
+## Facts that must agree
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 2.1 | Oliver with the sugar, after Alice has seen that all ends are odd | Oliver, who is sure of the eight |
-| 2.2 | Alice | Oliver, and each customer for thirty years |
-| 2.3 | Oliver | The keeper, who waits |
-| 2.4 | Alice with the saucer, Oliver with the squares | Oliver, for whom only the three is wrong |
-| 2.5 | Both. Alice has the hole, Oliver has the exchanges | Edmund |
-| 2.6 | Oliver has the yes, and Alice sees too late what a no does not say | Alice, at midnight |
-
-## Alice's list
-
-It has the heading "What stays". 2.1: *the odd number*. 2.2: *the odd number of cups upside down*. 2.3: *three different remainders*. 2.4: *thirteen*. 2.5: *odd, with the hole at home*. 2.6: *it says no. For yes one needs a way.*
-
-Below the list, in 2.6, she writes the pulls of the levers so far, 1 and 7. She adds: "The order does not matter. Twice is nothing." She has it from the cups.
-
-## Things that must agree
-
-- Before this evening the lamps 4, 6, 7, 8, 9, 10, 11 and 12 are lit. The champion pulls lever 7. After it the lamps 4, 6, 10, 11 and 12 are lit. The score of the evening is 5 to 7, and after two evenings it is 8 to 14. The letter on the ticket is R, in Vietnamese O.
-- The slate: the sum of 1 to 10 is 55. The last number is 1, 3, 5, 7 or 9, and each of these can be left.
-- The three cups: the cup turner begins with two upside down and one upright, and the customer with one upside down and two upright.
-- The lizards: 13 grey, 15 brown and 17 crimson. After the egg there are 14 grey ones, and all can be brown after 17 meetings.
-- The box with the crank gives 0.6 a - 0.8 b and 0.8 a + 0.6 b. The squares of 3, 4 and 12 have the sum 169, and those of 4, 6 and 12 have 196.
-- The box with fifteen tiles: only 14 and 15 have changed places, and the hole is in the corner on the right below.
-- The box with eight tiles: 181,440 positions can be reached and 181,440 cannot. No position needs more than 31 steps.
-- Seven cups with three at a time: 1, 2, 3, then 1, 4, 5, then 1, 6, 7. With five at a time three turns are enough too, and this is a puzzle for the reader.
-- The handbook has a row of lamps in Sections 2.2 and 2.6. No tale of this chapter makes a problem of the lamps. That is for 8.2.
-
-## New people
-
-They have trades and no names. Talbrisk, the champion and Edmund of the arcade belong to the volume.
-
-| Person | Who |
-| --- | --- |
-| The cup turner | An old man in a brown waistcoat with rolled sleeves. He has turned cups for thirty years, as his father did, and has never lost. He is honest about it: he does not know why |
-| The lizard keeper | A small woman in a green shawl, always with a lizard on her shoulder. She wants to see them all in one colour, once |
-| The changer | A man with half-moon spectacles and a box with a crank. He is proud that nothing stays as it was |
-
-## The verse for the long song
-
-> With seven cups turned upside down / and two at every go, / you may turn cups all round the town: / the odd one tells you no.
-
-In Vietnamese:
-
-> Bảy chiếc cốc úp trên bàn, / mỗi lần lật cả hai chàng một phen. / Lật từ chập tối, lên đèn, / số cốc úp vẫn lẻ nguyên như thường.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 2.1 | The first sugar cube, from Dačice; the word "invariant", from Sylvester |
-| 2.2 | Seneca on the cups of the jugglers; the winter in which parity fell |
-| 2.3 | How a chameleon changes its colour; a problem of the USA olympiad of 2011 with a pentagon |
-| 2.4 | Huygens on balls that meet, and what stays; the box that nobody has found |
-| 2.5 | The editors of a journal excuse themselves for a puzzle; who invented the fifteen puzzle and who said so |
-| 2.6 | A number that nobody can beat, for the small box and the large one; a knot and its polynomial |
-
-## For the next chapter
-
-- Oliver keeps the box with eight tiles in his pocket.
-- Alice asked the champion "How do you know?" at midnight. The champion looked at her, and the stick did not tap, and they left.
-- The marbles in the next hall roll all night.
+- The lamps of 2.6: twelve lamps, all lit but number 5. Ten levers, and lever $k$ changes the lamps $k$, $k+1$ and $k+2$. Lamp 1 is red, lamp 2 is yellow, lamp 3 is blue, and so on in turn. The workshop uses the same row.
+- The cups: there are seven, and one spare cup. In 2.5 the cups have numbers and stand in the queue for the people.
+- The bills of 2.4 are in crowns. In the Vietnamese edition they are in "đồng".
+- The story of 2.5 says "wrong pair" ("cặp ngược"). The word "inversion" ("nghịch thế") comes only in the box and after it.
+- The box with the fifteen tiles: the gap is at home in the last place and counts as number 16.
+- The workshop leads to Chapter 3 with the biscuit tin: 40, 31, 12, and 1. This number changes, but only downwards.

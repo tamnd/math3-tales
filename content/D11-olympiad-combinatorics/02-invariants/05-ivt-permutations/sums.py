@@ -1,70 +1,101 @@
-"""The numbers of D11 2.5: wrong pairs, the walk of the hole, the queue, and the small boxes of the play."""
-from collections import deque
+"""The numbers of D11 2.5: the box with fifteen tiles. A box is a list read row by row, and the gap counts as the largest number."""
 from itertools import permutations
-from random import Random
+from math import factorial
 
-BOX = [*range(1, 14), 15, 14, 16]                  # the box of Edmund; 16 is the hole
-WALK = [(3, 3), (3, 2), (2, 2), (1, 2), (1, 1), (2, 1), (2, 0), (3, 0), (3, 1), (3, 2), (3, 3)]  # a walk of the hole that comes home
-# small boxes with 5 tiles, and the fewest pushes
-PLAY = [((1, 3, 5, 4, 2, 6), 4), ((1, 2, 3, 5, 4, 6), None), ((2, 3, 6, 1, 4, 5), 5), ((4, 1, 6, 2, 3, 5), None)]
-
-
-def wrong(s):
-    """How many pairs stand in the wrong order."""
-    return sum(s[i] > s[j] for i in range(len(s)) for j in range(i+1, len(s)))
+GOAL = list(range(1, 17))
+PRIZE = GOAL[:13] + [15, 14, 16]                    # only 14 and 15 stand wrong
+BOTH = [2, 1] + PRIZE[2:]                           # 1 and 2 as well
+OLIVER = GOAL[:10] + [12, 11] + GOAL[12:]           # 14 and 15 are right, and now 11 and 12 are not
+SLID = PRIZE[:11] + [16] + PRIZE[12:15] + [12]      # from PRIZE the 12 has slid down
+CUPS = [2, 5, 3, 6, 1, 4]
 
 
-def home(s, w):
-    """How many steps the hole is away from the last corner of a box of width w."""
-    i = s.index(len(s))
-    return (len(s)//w-1-i//w)+(w-1-i % w)
+def wrong(row):
+    """The pairs that stand in the wrong order."""
+    return [(a, b) for i, a in enumerate(row) for b in row[i + 1:] if a > b]
 
 
-def pushes(s, w):
-    """All boxes after one push."""
-    i, h = s.index(len(s)), len(s)//w
-    for r, c in ((i//w+1, i % w), (i//w-1, i % w), (i//w, i % w+1), (i//w, i % w-1)):
-        if 0 <= r < h and 0 <= c < w:
-            t = list(s); t[i], t[r*w+c] = t[r*w+c], t[i]; yield tuple(t)
+def walk(row, a, b):
+    """Swap a and b (a stands first) by steps of neighbours: a walks to the place of b, then b walks back. All rows."""
+    rows, i, j = [list(row)], row.index(a), row.index(b)
+    for k in [*range(i, j), *range(j - 2, i - 1, -1)]:
+        new = list(rows[-1])
+        new[k], new[k + 1] = new[k + 1], new[k]
+        rows.append(new)
+    return rows
 
 
-def near(s, i, j):
-    """Exchange the places i < j by exchanges of neighbours only; gives all lists on the way."""
-    s, way = list(s), [list(s)]
-    for k in [*range(i, j), *range(j-2, i-1, -1)]: s[k], s[k+1] = s[k+1], s[k]; way.append(list(s))
-    return way
+def near(box, wide):
+    """All boxes after one step of the gap."""
+    gap = max(box)
+    at = box.index(gap)
+    for to in (at - 1, at + 1, at - wide, at + wide):
+        if 0 <= to < len(box) and (abs(to - at) == wide or to // wide == at // wide):
+            new = list(box)
+            new[at], new[to] = new[to], new[at]
+            yield tuple(new)
 
 
-QUEUE = near([5, 2, 3, 4, 1], 0, 4)
+def reach(box, wide):
+    """Each box that can come, with the least number of steps."""
+    found, edge = {tuple(box): 0}, [tuple(box)]
+    while edge:
+        new = []
+        for now in edge:
+            for after in near(now, wide):
+                if after not in found:
+                    found[after] = found[now] + 1
+                    new.append(after)
+        edge = new
+    return found
+
+
+def ring(start):
+    """The boxes of two by two with three tiles, in the order in which the gap walks round."""
+    row, last = [tuple(start)], None
+    while True:
+        now = row[-1]
+        new = [b for b in near(now, 2) if b != last][0] if last else next(near(now, 2))
+        if new == row[0]:
+            return row
+        last = now
+        row.append(new)
+
 
 if __name__ == '__main__':
-    assert wrong(BOX) == 1 and home(BOX, 4) == 0
-    # The hole comes home after an even number of steps, and each step goes from dark to light or back.
-    assert len(WALK)-1 == 10 and all(abs(a-c)+abs(b-d) == 1 for (a, b), (c, d) in zip(WALK, WALK[1:], strict=False)) and len(set(WALK[1:-1])) == 8
-    # The queue: four exchanges for the father, three for the son; each changes the number of wrong pairs by exactly 1.
-    assert len(QUEUE)-1 == 7 and QUEUE[-1] == [1, 2, 3, 4, 5] and [wrong(q) for q in QUEUE] == [7, 6, 5, 4, 3, 2, 1, 0]
-    assert all(len(near(range(n), 0, n-1))-1 == 2*(n-2)+1 for n in range(2, 12))
-    # Any exchange changes the number of wrong pairs by an odd number (all lists of 6, all pairs).
-    for p in permutations(range(1, 7)):
-        for i in range(6):
-            for j in range(i+1, 6):
-                q = list(p); q[i], q[j] = q[j], q[i]; assert (wrong(q)-wrong(p)) % 2
-    # Each push keeps the parity of both together; and Oliver ends with 11 and 12, with 1 and 2, or with 3 and 8.
-    rng, s = Random(1), tuple(BOX)
-    for _ in range(20000):
-        s = rng.choice(list(pushes(s, 4))); assert (wrong(s)+home(s, 4)) % 2 == 1
-    for a, b in ((11, 12), (1, 2), (3, 8)):
-        t = [*range(1, 17)]; t[a-1], t[b-1] = b, a; assert wrong(t) % 2 == 1
-    ring = [*range(1, 13), 14, 15, 13, 16]; assert wrong(ring) == 2
-    # Puzzles: all backwards, the hole in front, and 6 and 9 alike
-    assert wrong([*range(15, 0, -1), 16]) == 105
-    front = [16, *range(1, 16)]; assert wrong(front) == 15 and home(front, 4) == 6 and (15+6) % 2 == 1
-    two = list(BOX); two[5], two[8] = 9, 6; assert wrong(two) % 2 == 0
-    # The small box of the play: half of all 720 boxes can be reached, and the sum tells which half.
-    goal, far = tuple(range(1, 7)), {tuple(range(1, 7)): 0}; q = deque([goal])
-    while q:
-        a = q.popleft()
-        for b in pushes(a, 3):
-            if b not in far: far[b] = far[a]+1; q.append(b)
-    assert len(far) == 360 and all((p in far) == ((wrong(p)+home(p, 3)) % 2 == 0) for p in permutations(range(1, 7)))
-    assert all(far.get(p) == n for p, n in PLAY)
+    assert wrong(PRIZE) == [(15, 14)] and len(wrong(GOAL)) == 0
+    assert len(wrong(BOTH)) == 2 and len(wrong(OLIVER)) == 1
+    assert len(wrong(SLID)) == 8 and len(wrong(GOAL[:11] + [16, 13, 14, 15, 12])) == 7
+    assert [len(wrong(r)) for r in walk(CUPS, 5, 1)] == [7, 6, 7, 6, 5, 4]
+    assert walk(CUPS, 5, 1)[3] == [2, 3, 6, 1, 5, 4] and walk(CUPS, 5, 1)[-1] == [2, 1, 3, 6, 5, 4]
+    # each swap of two things changes the number of wrong pairs by an odd number: all rows of up to 6 things
+    for n in range(2, 7):
+        for row in permutations(range(n)):
+            for i in range(n):
+                for j in range(i + 1, n):
+                    new = list(row)
+                    new[i], new[j] = new[j], new[i]
+                    steps = walk(row, row[i], row[j])
+                    assert steps[-1] == new and len(steps) - 1 == 2 * (j - i) - 1
+                    assert (len(wrong(new)) - len(wrong(row))) % 2 == 1
+    # a part of the prize box: the last two rows without the first column
+    part = reach((10, 11, 12, 15, 14, 16), 3)
+    assert len(part) == 360 and (10, 11, 12, 14, 15, 16) not in part
+    assert part[(10, 12, 11, 14, 15, 16)] == 16
+    # small boxes: half of all
+    for high, wide, half in ((2, 2, 12), (2, 3, 360), (3, 3, 181440)):
+        n = high * wide
+        found = reach(range(1, n + 1), wide)
+        assert len(found) == half == factorial(n) // 2
+        assert tuple([*range(1, n - 2), n - 1, n - 2, n]) not in found
+    one, two = ring((1, 2, 3, 4)), ring((1, 3, 2, 4))
+    assert len(one) == len(two) == 12 and not set(one) & set(two)
+    # in every box that can come, wrong pairs and way home of the gap are both even or both odd
+    for box in reach(range(1, 10), 3):
+        at = box.index(9)
+        assert (len(wrong(box)) + 2 - at // 3 + 2 - at % 3) % 2 == 0
+    # questions
+    assert len(wrong(list(range(15, 0, -1)) + [16])) == 105
+    first = [16] + GOAL[:15]
+    assert len(wrong(first)) == 15 and len(wrong(PRIZE)) == 1
+    print('ok')
