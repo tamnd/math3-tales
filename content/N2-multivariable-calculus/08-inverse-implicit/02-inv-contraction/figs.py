@@ -12,7 +12,7 @@ TEXT = {
         alice='Alice', oliver='Oliver', cat='Euclid', never='8.06 metres', walk='walk', rest='all the others',
         ruler='the finger never rests', hole='the goal is a hole', disc='nobody leaves the disc', big='radius r', small='at most L · r', move='at most (1 − L) · r',
         road=[('Halve lengths', 'factor L below 1'), ('At most one', 'd = d/2 gives d = 0'), ('Short walks', '1 + 1/2 + 1/4 + … = 2'),
-              ('A goal', 'no gap in the floor'), ('It is fixed', 'two places, no distance'), ('A test', 'the centre moves little')],
+              ('A goal', 'no gap in the floor'), ('It is fixed', 'p and its drawing are one'), ('A test', 'the centre moves little')],
         titles=['A floor with stove, table and window, and on it a plan with the same things, half as large and turned by a quarter',
                 'A path with straight walks from the corner (0, 0), which turns round the cross at (3, 2) and comes nearer',
                 'Three paths from three starts, which all run to the cross at (3, 2)',
@@ -24,7 +24,7 @@ TEXT = {
         alice='Alice', oliver='Oliver', cat='Euclid', never='8,06 mét', walk='lượt', rest='mọi lượt khác',
         ruler='ngón tay không bao giờ nghỉ', hole='đích là một lỗ thủng', disc='không ai ra khỏi hình tròn', big='bán kính r', small='nhiều nhất L · r', move='nhiều nhất (1 − L) · r',
         road=[('Chia đôi độ dài', 'hệ số L nhỏ hơn 1'), ('Nhiều nhất một', 'd = d/2 thì d = 0'), ('Lượt đi ngắn dần', '1 + 1/2 + 1/4 + … = 2'),
-              ('Một cái đích', 'sàn không có kẽ hở'), ('Đích bất động', 'hai chỗ, không cách nhau'), ('Cách kiểm tra', 'tâm dời đi ít')],
+              ('Một cái đích', 'sàn không có kẽ hở'), ('Đích bất động', 'hai chỗ trùng nhau'), ('Cách kiểm tra', 'tâm dời đi ít')],
         titles=['Sàn nhà có bếp lò, bàn và cửa sổ, trên đó là bản vẽ cùng những thứ ấy, nhỏ bằng nửa và quay một phần tư vòng',
                 'Đường đi gồm những đoạn thẳng từ góc (0; 0), vòng quanh dấu thập ở (3; 2) và tiến lại gần',
                 'Ba đường đi từ ba chỗ xuất phát, đều chạy về dấu thập ở (3; 2)',
@@ -46,7 +46,7 @@ def room(s, unit=92, x0=74, y0=396, t=None, paper=.55):
     s.poly([p(0, 0), p(6, 0), p(6, 4), p(0, 4)], '#f1e6d2', INK, 4)
     for k in range(1, 8):
         s.line(*p(0, k / 2), *p(6, k / 2), '#e2d3b8', 1)
-    things = {'stove': ((.2, 2.6), (1.5, 3.7), '#d98c7c'), 'table': ((.4, .5), (1.8, 1.6), '#a9c5a0'), 'window': ((2, 3.86), (4.4, 4), '#9cc3e8')}
+    things = {'stove': ((.2, 2.6), (1.5, 3.7), '#d98c7c'), 'table': ((.4, .35), (1.8, 1.35), '#a9c5a0'), 'window': ((2, 3.86), (4.4, 4), '#9cc3e8')}
 
     def furniture(q, scale):
         for name, ((a, b), (c, d), colour) in things.items():
@@ -60,7 +60,7 @@ def room(s, unit=92, x0=74, y0=396, t=None, paper=.55):
     if t:
         furniture(lambda x, y: p(*plan(x, y)), .5)
         s.text(p(.85, 0)[0], p(0, 2.36)[1], t['stove'], size=15)
-        s.text(p(1.1, 0)[0], p(0, .2)[1], t['table'], size=15)
+        s.text(p(1.1, 0)[0], p(0, .09)[1], t['table'], size=15)
         s.text(p(5.1, 0)[0], p(0, 3.72)[1], t['window'], size=15)
     for i in range(7):
         s.text(p(i, 0)[0], y0 + 22, i, GREY, size=14)
@@ -94,7 +94,7 @@ def walks(t, num):
     cross(s, *p(*POINT))
     route(s, p, PATH, INK, 5)
     semi = ', ' if t['alice'] and t['east'] == 'east' else '; '
-    for i, (dx, dy, at) in enumerate(((12, -10, 'start'), (8, 24, 'start'), (10, -6, 'start'), (-10, -8, 'end'))):
+    for i, (dx, dy, at) in enumerate(((12, -10, 'start'), (8, 24, 'start'), (16, -12, 'end'), (20, -16, 'end'))):
         x, y = PATH[i]
         s.text(p(x, y)[0] + dx, p(x, y)[1] + dy, f'({num(float(x))}{semi}{num(float(y), 3) if i == 3 else num(float(y))})', at=at, size=15)
     s.text(p(3, 2)[0] + 14, p(3, 2)[1] + 30, f'(3{semi}2)', at='start', bold=True)
@@ -144,18 +144,20 @@ def fails(t, num):
         h = (b - a) * .9
         s.path(f'M{a:.1f} {y - 3}Q{(a + b) / 2:.1f} {y - 3 - 2 * h:.1f} {b:.1f} {y - 3}', stroke=BLUE, width=2.5)
         s.dot(a, y - 3, BLUE, 3.5)
+    for k in range(3):
+        s.dot(x0 + 196 + 8 * k, y - 4, BLUE, 2)
     s.text(122, 256, t['ruler'], size=15, bold=True)
     # the hole
-    cx, cy, u = 352, 148, 62
-    s.rect(cx - 82, cy - 88, 164, 166, '#f1e6d2', INK, 2)
+    s.rect(270, 60, 164, 166, '#f1e6d2', INK, 2)
+    cx, cy, u = 322, 146, 120
 
     def p(x, y):
         return cx + (float(x) - 3) * u, cy - (float(y) - 2) * u
-    for a, b in zip(PATH[2:9], PATH[3:10], strict=False):
+    for a, b in zip(PATH[2:7], PATH[3:8], strict=False):
         s.arrow(*p(*a), *p(*b), INK, 1.8, head=8)
         s.dot(*p(*a), INK, 3.5)
-    s.add(f'<circle cx="{cx}" cy="{cy}" r="8" fill="#fff" stroke="{ORANGE}" stroke-width="3"/>')
-    s.text(cx, 256, t['hole'], size=15, bold=True)
+    s.add(f'<circle cx="{cx}" cy="{cy}" r="5" fill="#fff" stroke="{ORANGE}" stroke-width="3"/>')
+    s.text(352, 256, t['hole'], size=15, bold=True)
     # the disc
     cx, cy, r = 578, 142, 96
     s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')

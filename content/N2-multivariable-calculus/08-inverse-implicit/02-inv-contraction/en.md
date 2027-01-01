@@ -7,7 +7,7 @@ by: "A doormat, about the map that was spread over it"
 
 Oliver stood on the stove with both feet and did not burn himself, because the stove was made of pencil.
 
-Sevlumma the mapmaker had begun with a map of the whole country. It lay on the floor of the hut, in the country, and Alice had asked whether some point of the paper lies exactly on its own place. But on that sheet the hut is smaller than a grain of sand, and nobody could look into it. So Sevlumma rolled the map up again and fetched her plan of the floor. She does not like to leave things out, and therefore she had drawn the floor half as large as it is. The floor is $6$ metres by $4$, the plan $3$ metres by $2$. She threw it down, and it came to lie a quarter turn askew. Now the stove on the paper was beside the real table, and the window on the paper was in the middle of the room.
+Sevlumma the mapmaker had begun with a map of the whole country. It lay on the floor of the hut, in the country, and Alice had asked whether some point of the paper lies exactly on its own place. But on that sheet the hut is smaller than a grain of sand, and nobody could look into it. So Sevlumma rolled the map up again and fetched her plan of the floor. She does not like to leave things out, and therefore she had drawn the floor half as large as it is. The floor is $6$ metres by $4$, the plan $3$ metres by $2$. She threw it down, and it came to lie a quarter turn askew. Now the stove on the paper was beside the real table, and the window of the north wall was, on the paper, in the west.
 
 Oliver looked at the disorder under his feet and was sure of one thing. Each pencil line lay in a wrong place, and if one single point was in the right place, this would be a strange piece of luck. Was it luck? And how does one find such a point, when all points look alike?
 
@@ -19,7 +19,7 @@ Measure from the corner on the left below, in metres to the east and to the nort
 
 $$g(x,y)=\Bigl(4-\frac y2,\ \frac12+\frac x2\Bigr).$$
 
-Alice had no plan for finding the point, and so she did the nearest thing. She stood in the corner $(0,0)$ and asked where on the paper her corner is. It is at $(4,\ 0.5)$. She went there. Now she stood at $(4,\ 0.5)$, and she asked again where on the paper this spot is, and went there too. And so on.
+Alice did not know how to find the point, and so she did the nearest thing. She crept under the table into the corner $(0,0)$ and asked where on the paper this corner is. It is at $(4,\ 0.5)$. She went there. Now she stood at $(4,\ 0.5)$, and she asked again where on the paper this spot is, and went there too. And so on.
 
 | Walk | Alice arrives at | Length of the walk in metres |
 |---|---|---|
@@ -29,7 +29,7 @@ Alice had no plan for finding the point, and so she did the nearest thing. She s
 | 4 | $(2.8125,\ 1.875)$ | about $0.50$ |
 | 5 | $(3.0625,\ 1.90625)$ | about $0.25$ |
 
-Each walk is half as long as the one before. After the tenth she only moved her toes. Then she put a cross there and did the sum: $g(3,2)=(4-1,\ \frac12+\frac32)=(3,2)$. The spot $(3,2)$ of the floor is drawn exactly at $(3,2)$. A place which a rule sends to itself is called a **fixed point** of the rule.
+Each walk is half as long as the one before. After the tenth she only moved her toes, and she stood near $(3,2)$. Is this the point? A spot that is drawn at itself must have $x=4-\frac y2$ and $y=\frac12+\frac x2$. Put the second into the first: $x=\frac{15}4-\frac x4$, so $x=3$ and $y=2$. Alice put a cross there. The spot $(3,2)$ of the floor is drawn exactly at $(3,2)$. A place which a rule sends to itself is called a **fixed point** of the rule.
 
 ![Figure 2. Alice's walks from the corner (0, 0). They turn round the cross at (3, 2) and come nearer to it.](figs/02-en.svg)
 
@@ -43,7 +43,7 @@ Why does this happen? The plan does only one thing with lengths: it halves them.
 
 Suppose that two different points were both in the right place. On the floor they are $d$ apart. Their drawings lie on them, so these are $d$ apart too. But they must be $d/2$ apart. Then $d=d/2$, and this is true only for $d=0$. So there is at most one right point.
 
-The factor does not have to be $\frac12$. A rule $g$ which brings any two places nearer to each other, at least by a fixed factor $L<1$, is called a **contraction**. The word is known from muscles, but here nothing is pulled: the floor keeps its size, and only its picture is small. The same reason says that a contraction has at most one fixed point.
+The factor does not have to be $\frac12$. Let a rule $g$ have a fixed number $L<1$ such that the new distance of two places is always at most $L$ times their old distance. Then $g$ is called a **contraction**. The same reason says that a contraction has at most one fixed point.
 
 ## Why there is one
 
@@ -55,19 +55,19 @@ The sum never passes this number. So from some walk on, all the walks that are s
 
 ![Figure 4. The walks laid end to end. Each fills half of what is left, and together they never get farther than 8.06 metres.](figs/04-en.svg)
 
-And does $p$ lie on its own drawing? If Alice stands very near to $p$, then the next dot is very near to the drawing of $p$, because the plan halves distances. But the next dot is also very near to $p$ itself. There is only room for both if $p$ and its drawing are the same point.
+And does $p$ lie on its own drawing? If Alice stands very near to $p$, then the next dot is very near to the drawing of $p$, because the plan halves distances. But the next dot is also very near to $p$ itself. So $p$ and its drawing are as near to each other as one likes, and this is possible only if they are the same point.
 
 The sum also tells how far Alice can still be from the goal, though she does not know the goal. After $k$ walks the rest is at most
 
 $$\frac{L^k}{1-L}\cdot(\text{length of the first walk}).$$
 
-With $L=\frac12$, a first walk of $4.03$ metres and $k=10$ this is $0.0079$ metres, about $8$ millimetres. In truth she is about $3.5$ millimetres away. The bound is safe and not exact, and one can calculate it before the tenth walk.
+With $L=\frac12$, a first walk of $4.03$ metres and $k=10$ this is $0.0079$ metres, about $8$ millimetres. In truth she is about $3.5$ millimetres away. One can calculate this bound right after the first walk.
 
 Now the map of the whole country is easy. It shows $4$ kilometres by $4$ on a sheet of $40$ centimetres, so its factor is $\frac1{10\,000}$. From the farthest corner of the country the first look leads to a place on the sheet, and the sheet is $57$ centimetres from corner to corner. After the second look the mistake is less than a tenth of a millimetre, and no pencil is so fine.
 
 ## Three ways to have no such point
 
-Each word in "a contraction of the floor into itself" has its work to do. Sevlumma tried to be rid of them, one after the other.
+The plan gives a contraction of the floor into itself. Sevlumma left out one word of this after the other.
 
 **The factor must be fixed.** Put your finger on a ruler at $x\ge1$ and go to $x+\frac1x$. Two fingers always come nearer to each other, because the one that is farther out makes the shorter step. From $1$ one comes to $2$, then to $2.5$, $2.9$ and $3.24$. The steps become shorter for ever, but the finger never rests, since each step is $\frac1x$ and not $0$. It does not even stay on a ruler, for the square grows by more than $2$ with each step: $(x+\frac1x)^2=x^2+2+\frac1{x^2}$. Far out the fingers hardly come nearer, and no single number $L<1$ serves for all places.
 
@@ -83,13 +83,13 @@ What is all this for, when nobody throws plans on the floor? Here are two equati
 
 $$x=\tfrac12\sin(x+y),\qquad y=\tfrac12\cos(x-y).$$
 
-One cannot free the letters. But one can read the two lines as a plan: whoever stands at $(x,y)$ looks at the right side and goes there. A solution is a place from which one is not sent away, a fixed point.
+One cannot free the letters. But one can read the two lines as a rule for walking: whoever stands at $(x,y)$ looks at the right side and goes there. A solution is a place from which one is not sent away, a fixed point.
 
 Is this rule a contraction? Take two places that differ by $h$ to the east and by $k$ to the north. Then $x+y$ differs by $h+k$ and $x-y$ by $h-k$. A sine or a cosine never changes by more than the number inside it. So the new places differ by at most $\frac12\lvert h+k\rvert$ and $\frac12\lvert h-k\rvert$, and by Pythagoras the square of their distance is at most
 
 $$\tfrac14(h+k)^2+\tfrac14(h-k)^2=\tfrac12(h^2+k^2).$$
 
-The distance itself shrinks at least by the factor $L=\sqrt{1/2}\approx0.71$. The whole plane has no gap and no door, so there is exactly one solution. Begin at $(0,0)$:
+So the new distance is at most $\sqrt{1/2}\approx0.71$ times the old one, and this is our $L$. The whole plane has no gap and no door, so there is exactly one solution. Begin at $(0,0)$:
 
 | Walk | $x$ | $y$ |
 |---|---|---|
@@ -100,7 +100,7 @@ The distance itself shrinks at least by the factor $L=\sqrt{1/2}\approx0.71$. Th
 | 5 | $0.376$ | $0.496$ |
 | after many | $0.386$ | $0.497$ |
 
-Whoever puts the last line into the right sides gets the last line back. Many equations that nobody can take apart are solved in this way, with a pencil, patience and a rule for the next place.
+Whoever puts the last line into the right sides gets the last line back. Many equations that nobody can take apart are solved in this way.
 
 ## The road so far
 
@@ -116,8 +116,8 @@ Whoever puts the last line into the right sides gets the last line back. Many eq
 |
 | The walks grow short, the walks grow small,
 | until you hardly walk at all.
-| The spot you want is where you'd be
-| if you had walked eternally.
+| You come as near as near can be
+| to where the floor and sheet agree.
 :::
 
 While they rolled up the plan, somebody shouted outside. Oliver had gone back to the moor for his scarf, and the mist had come back too. "Here!" he shouted. "$0.8$ and $1.1$!" These were the two numbers chalked on the small stone beside him, and it could not be far from the rock on which the hat had been. Can one make out of two shouted numbers a rule that says "look and go there", and that ends at Oliver?
@@ -132,7 +132,7 @@ While they rolled up the plan, somebody shouted outside. Oliver had gone back to
 >
 > **A test:** if $\lVert D\mathbf g\rVert\le L<1$ on the closed ball with the centre $\mathbf c$ and the radius $r$, and $\lVert\mathbf g(\mathbf c)-\mathbf c\rVert\le(1-L)\,r$, then $\mathbf g$ is a contraction of this ball into itself.
 
-The double bars mean a length, so $\lVert\mathbf x-\mathbf y\rVert$ is the distance of two places. $\lVert D\mathbf g\rVert$ is the norm of the table of slopes: the largest factor by which it stretches an arrow (Chapter 1). If this factor is at most $L$ at each place of a ball, then two places of the ball come nearer by the factor $L$, because the straight way between them lies in the ball and each small piece of it is shortened. Chapter 5 proved this.
+The double bars mean a length, so $\lVert\mathbf x-\mathbf y\rVert$ is the distance of two places. $\lVert D\mathbf g\rVert$ is the norm of the table of slopes: the largest factor by which it stretches an arrow (Chapter 1). Suppose that this factor is at most $L$ at each place of a ball. The straight way between two places of the ball lies in the ball, and each small piece of it becomes at most $L$ times as long. So the new distance is at most $L$ times the old one. Chapter 5 proved this.
 
 ## Alice's notebook
 
@@ -151,7 +151,7 @@ The double bars mean a length, so $\lVert\mathbf x-\mathbf y\rVert$ is the dista
 3. On a pocket calculator set to radians Oliver types any number and presses the key for the cosine again and again. The display comes to rest at $0.739$ and a few more figures. Which equation has he solved?
 
 ::: {.answers}
-**Answers.** 1. After $12$. The rest is at most $4\cdot(\frac12)^k$ metres. For $k=11$ this is $0.00195$, for $k=12$ it is $0.00098$. 2. Yes, exactly one, if the whole ball lies inside the hut. The plan halves distances, and neither the crumpling nor the look straight down makes them larger again, so the rule is still a contraction with $L=\frac12$. 3. The equation $x=\cos x$. After the first two times the numbers lie between $0$ and $1$, and there the cosine brings numbers nearer by the factor $0.85$ at least.
+**Answers.** 1. After $12$. The rest is at most $4\cdot(\frac12)^k$ metres. For $k=11$ this is $0.00195$, for $k=12$ it is $0.00098$. 2. Yes, exactly one, if the whole ball lies inside the hut. The plan halves distances, and neither the crumpling nor the look straight down makes them larger again, so the rule is still a contraction with $L=\frac12$. 3. The equation $x=\cos x$. After the first two times the numbers lie between $0$ and $1$, and there the cosine makes each distance at most $0.85$ times as long.
 :::
 
 ## History notes

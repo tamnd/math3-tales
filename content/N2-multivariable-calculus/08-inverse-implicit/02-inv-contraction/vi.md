@@ -2,24 +2,24 @@
 title: Tấm bản đồ trên sàn nhà
 form: 2
 quote: "Tôi đã được thấy cả vùng, mà chưa hề bước ra khỏi nhà."
-by: "Tấm thảm chùi chân, về bản đồ trải trên lưng nó"
+by: "Tấm thảm chùi chân, nói về tấm bản đồ trải trên lưng mình"
 ---
 
 Oliver đứng hẳn hai chân lên bếp lò mà không bị bỏng, vì bếp lò được vẽ bằng bút chì.
 
-Lúc đầu cô Sevlumma, người vẽ bản đồ, trải ra tấm bản đồ của cả vùng. Nó nằm trên sàn nhà gỗ, nhà gỗ nằm trong vùng, và cô bé Alice đã hỏi có điểm nào của tờ giấy nằm đúng vào chỗ của mình không. Nhưng trên tờ ấy, nhà gỗ còn nhỏ hơn một hạt cát, chẳng ai nhìn được vào trong. Thế là Sevlumma cuộn bản đồ lại và lấy ra bản vẽ mặt sàn. Cô không thích bỏ sót thứ gì, nên cô đã vẽ cái sàn to bằng nửa sàn thật. Sàn dài $6$ mét, rộng $4$ mét, bản vẽ dài $3$ mét, rộng $2$ mét. Cô quăng nó xuống, và nó nằm lệch đi một phần tư vòng. Giờ thì bếp lò trên giấy ở cạnh cái bàn thật, còn cửa sổ trên giấy nằm giữa phòng.
+Lúc đầu cô Sevlumma, người vẽ bản đồ, trải ra tấm bản đồ của cả vùng. Nó nằm trên sàn nhà gỗ, nhà gỗ nằm trong vùng, và cô bé Alice đã hỏi có điểm nào của tờ giấy nằm đúng vào chỗ của mình không. Nhưng trên tờ ấy, nhà gỗ còn nhỏ hơn một hạt cát, chẳng ai nhìn được vào trong. Thế là cô Sevlumma cuộn bản đồ lại và lấy ra bản vẽ mặt sàn. Cô không thích bỏ sót thứ gì, nên cô vẽ mỗi chiều dài bằng nửa chiều thật. Sàn dài $6$ mét, rộng $4$ mét, bản vẽ dài $3$ mét, rộng $2$ mét. Cô quăng nó xuống, và nó nằm xoay đi một phần tư vòng. Giờ thì bếp lò trên giấy ở cạnh cái bàn thật, còn cửa sổ của bức tường phía bắc thì trên giấy lại ở phía tây.
 
-Oliver nhìn cảnh lộn xộn dưới chân và chắc chắn một điều. Nét chì nào cũng nằm sai chỗ, nên nếu có một điểm nằm đúng chỗ thì đó là một sự may mắn lạ lùng. Có phải may mắn không? Và làm sao tìm ra điểm ấy, khi điểm nào trông cũng như điểm nào?
+Oliver nhìn cảnh lộn xộn dưới chân và chắc chắn một điều. Nét chì nào cũng nằm sai chỗ, nên nếu có một điểm nằm đúng chỗ thì quả là may lạ lùng. Có phải nhờ may không? Và làm sao tìm ra điểm ấy, khi điểm nào trông cũng như điểm nào?
 
 ## Nhìn, đi tới, rồi nhìn lại
 
-![Hình 1. Sàn nhà gỗ nhìn từ trên xuống, trên sàn là bản vẽ nhỏ bằng nửa và lệch đi một phần tư vòng. Trong bản vẽ ta gặp lại bếp lò, cái bàn và cửa sổ. Điểm nào của tờ giấy nằm đúng chỗ mà nó vẽ?](figs/01-vi.svg)
+![Hình 1. Sàn nhà gỗ nhìn từ trên xuống, trên sàn là bản vẽ, mỗi chiều bằng nửa, nằm xoay đi một phần tư vòng. Trong bản vẽ ta gặp lại bếp lò, cái bàn và cửa sổ. Điểm nào của tờ giấy nằm đúng chỗ mà nó vẽ?](figs/01-vi.svg)
 
 Ta đo từ góc dưới bên trái, bằng mét, về phía đông và phía bắc. Với bản vẽ đang nằm như thế, góc này được vẽ tại $(4;\ 0{,}5)$. Trên sàn đi một mét về đông thì trên giấy đi nửa mét về bắc. Trên sàn đi một mét về bắc thì trên giấy đi nửa mét về tây. Vậy chỗ $(x;\ y)$ của sàn được vẽ tại
 
 $$g(x,y)=\Bigl(4-\frac y2;\ \frac12+\frac x2\Bigr).$$
 
-Alice không có cách nào để tìm điểm ấy, nên cô làm việc dễ nghĩ ra nhất. Cô đứng vào góc $(0;\ 0)$ và hỏi: góc này ở đâu trên giấy? Ở $(4;\ 0{,}5)$. Cô đi tới đó. Bây giờ cô đứng tại $(4;\ 0{,}5)$, và cô lại hỏi chỗ này ở đâu trên giấy, rồi lại đi tới. Cứ thế mãi.
+Alice không có cách nào để tìm điểm ấy, nên cô làm việc dễ nghĩ ra nhất. Cô chui xuống gầm bàn, vào tận góc $(0;\ 0)$, rồi hỏi: góc này ở đâu trên giấy? Ở $(4;\ 0{,}5)$. Cô đi tới đó. Bây giờ cô đứng tại $(4;\ 0{,}5)$, và cô lại hỏi chỗ này ở đâu trên giấy, rồi lại đi tới. Cứ thế mãi.
 
 | Lượt đi | Alice tới | Quãng đi, bằng mét |
 |---|---|---|
@@ -29,7 +29,7 @@ Alice không có cách nào để tìm điểm ấy, nên cô làm việc dễ n
 | 4 | $(2{,}8125;\ 1{,}875)$ | khoảng $0{,}50$ |
 | 5 | $(3{,}0625;\ 1{,}90625)$ | khoảng $0{,}25$ |
 
-Lượt sau dài bằng nửa lượt trước. Sau lượt thứ mười, cô chỉ còn nhích mấy ngón chân. Cô đánh một dấu thập ở đó rồi tính: $g(3,2)=(4-1;\ \frac12+\frac32)=(3;\ 2)$. Chỗ $(3;\ 2)$ của sàn được vẽ ngay tại $(3;\ 2)$. Chỗ mà một quy tắc đưa về chính nó gọi là **điểm bất động** của quy tắc ấy.
+Lượt sau dài bằng nửa lượt trước. Sau lượt thứ mười, cô chỉ còn nhích mấy ngón chân, và cô đứng sát chỗ $(3;\ 2)$. Có phải điểm ấy đây không? Chỗ nào được vẽ ngay tại chính nó thì phải có $x=4-\frac y2$ và $y=\frac12+\frac x2$. Thế dòng sau vào dòng trước: $x=\frac{15}4-\frac x4$, vậy $x=3$ và $y=2$. Alice đánh một dấu thập ở đó. Chỗ $(3;\ 2)$ của sàn được vẽ ngay tại $(3;\ 2)$. Chỗ mà một quy tắc đưa về chính nó gọi là **điểm bất động** của quy tắc ấy.
 
 ![Hình 2. Các lượt đi của Alice từ góc (0; 0). Chúng vòng quanh dấu thập ở (3; 2) và mỗi lúc một gần hơn.](figs/02-vi.svg)
 
@@ -39,11 +39,11 @@ Oliver ngờ rằng đó là nhờ cái góc. Cậu xuất phát từ $(6;\ 0)$.
 
 ## Vì sao không có hai điểm
 
-Vì sao lại như vậy? Với các độ dài, bản vẽ chỉ làm mỗi một việc: chia đôi chúng. Lấy hai chỗ trên sàn cách nhau $d$ mét. Hình vẽ của chúng cách nhau $d/2$, dù tờ giấy nằm lệch đến đâu.
+Vì sao lại như vậy? Với độ dài, bản vẽ chỉ làm một việc: chia đôi. Lấy hai chỗ trên sàn cách nhau $d$ mét. Hình vẽ của chúng cách nhau $d/2$, dù tờ giấy nằm xoay thế nào.
 
 Giả sử có hai điểm khác nhau đều nằm đúng chỗ. Trên sàn chúng cách nhau $d$. Hình vẽ của chúng nằm ngay trên chúng, nên cũng cách nhau $d$. Thế nhưng hình vẽ thì phải cách nhau $d/2$. Vậy $d=d/2$, mà điều này chỉ đúng khi $d=0$. Do đó có nhiều nhất một điểm nằm đúng chỗ.
 
-Hệ số không nhất thiết là $\frac12$. Một quy tắc $g$ đưa hai chỗ bất kỳ lại gần nhau, ít nhất theo một hệ số cố định $L<1$, được gọi là **ánh xạ co**. Chữ "co" ở đây không có nghĩa là sàn bị rút lại: sàn vẫn rộng như cũ, chỉ có hình của nó là nhỏ. Cũng với lý do trên, một ánh xạ co có nhiều nhất một điểm bất động.
+Hệ số không nhất thiết là $\frac12$. Giả sử quy tắc $g$ có một số cố định $L<1$ sao cho khoảng cách mới của hai chỗ bất kỳ luôn không quá $L$ lần khoảng cách cũ. Khi đó $g$ được gọi là **ánh xạ co**. Cũng với lý do trên, một ánh xạ co có nhiều nhất một điểm bất động.
 
 ## Vì sao có một điểm
 
@@ -51,25 +51,25 @@ Các lượt đi ngắn dần. Như thế đã đủ để chúng dừng lại �
 
 $$4{,}03+2{,}02+1{,}01+0{,}50+\cdots\approx4{,}03\cdot\Bigl(1+\frac12+\frac14+\frac18+\cdots\Bigr)=8{,}06.$$
 
-Tổng này có giới hạn. Vì vậy, từ một lượt nào đó trở đi, tất cả những lượt còn lại gộp vào cũng ngắn hơn bề dày một sợi tóc. Từ đó các chấm nằm gọn trong một vết nhỏ bằng sợi tóc, về sau thì trong một vết còn nhỏ hơn. Thế nên chúng tiến sát mãi đến một chỗ $p$. Muốn vậy, sàn nhà không được thiếu điểm nào. Mặt phẳng không có kẽ hở, điều ấy ta đã biết từ Chương 2, khi nói về những hàng rào trong sương.
+Cộng thêm bao nhiêu lượt nữa cũng không vượt quá số này. Vì vậy, từ một lượt nào đó trở đi, tất cả những lượt còn lại gộp vào cũng ngắn hơn bề dày một sợi tóc. Từ đó các chấm nằm gọn trong một vết nhỏ bằng sợi tóc, về sau thì trong một vết còn nhỏ hơn. Thế nên chúng tiến sát mãi đến một chỗ $p$. Muốn vậy, sàn nhà không được thiếu điểm nào. Mặt phẳng không có kẽ hở, điều ấy ta đã biết từ Chương 2, khi nói về những hàng rào trong sương.
 
 ![Hình 4. Các lượt đi đặt nối đuôi nhau. Mỗi lượt lấp đầy một nửa phần còn trống, và gộp cả lại chúng không bao giờ vượt quá 8,06 mét.](figs/04-vi.svg)
 
-Thế $p$ có nằm đúng trên hình vẽ của nó không? Khi Alice đứng rất gần $p$, chấm tiếp theo rất gần hình vẽ của $p$, vì bản vẽ chia đôi khoảng cách. Nhưng chấm tiếp theo cũng rất gần chính $p$. Cả hai điều chỉ cùng đúng khi $p$ và hình vẽ của nó là một.
+Thế $p$ có nằm đúng trên hình vẽ của nó không? Khi Alice đứng rất gần $p$, chấm tiếp theo rất gần hình vẽ của $p$, vì bản vẽ chia đôi khoảng cách. Nhưng chấm tiếp theo cũng rất gần chính $p$. Thế thì $p$ và hình vẽ của nó gần nhau đến mức nào cũng được, mà điều đó chỉ xảy ra khi hai điểm ấy là một.
 
 Tổng ấy còn cho biết Alice có thể cách đích bao xa, dù cô chưa biết đích ở đâu. Sau $k$ lượt, phần còn lại nhiều nhất là
 
 $$\frac{L^k}{1-L}\cdot(\text{độ dài lượt đầu}).$$
 
-Với $L=\frac12$, lượt đầu $4{,}03$ mét và $k=10$, ta được $0{,}0079$ mét, khoảng $8$ milimét. Thật ra cô cách đích chừng $3{,}5$ milimét. Con số chặn trên này không sát, nhưng chắc chắn, và ta tính được nó trước khi đi lượt thứ mười.
+Với $L=\frac12$, lượt đầu $4{,}03$ mét và $k=10$, ta được $0{,}0079$ mét, khoảng $8$ milimét. Thật ra cô cách đích chừng $3{,}5$ milimét. Số chặn trên này tính được ngay sau lượt đầu tiên.
 
 Giờ thì tấm bản đồ của cả vùng trở nên dễ. Nó vẽ một vùng $4$ kilômét nhân $4$ kilômét trên tờ giấy vuông cạnh $40$ xentimét, nên hệ số là $\frac1{10\,000}$. Dù xuất phát từ góc xa nhất của vùng, nhìn một lần là ta đã đến một chỗ trên tờ giấy, mà đường chéo tờ giấy chỉ dài $57$ xentimét. Nhìn lần thứ hai thì sai số không đến một phần mười milimét, chẳng đầu bút chì nào nhọn đến thế.
 
 ## Ba cách làm mất điểm ấy
 
-Trong cụm "ánh xạ co từ sàn nhà vào chính sàn nhà", chữ nào cũng có việc của nó. Sevlumma thử bỏ đi từng chữ một.
+Bản vẽ cho ta một ánh xạ co từ sàn nhà vào chính sàn nhà. Cô Sevlumma thử bỏ đi từng chữ một.
 
-**Hệ số phải cố định.** Đặt ngón tay lên thước, ở vạch $x\ge1$, rồi đi tới $x+\frac1x$. Hai ngón tay bao giờ cũng lại gần nhau, vì ngón ở xa hơn bước ngắn hơn. Từ $1$ ta tới $2$, rồi $2{,}5$, $2{,}9$ và $3{,}24$. Bước cứ ngắn mãi, nhưng ngón tay không bao giờ nghỉ, vì mỗi bước là $\frac1x$, khác $0$. Nó còn trượt khỏi mọi cây thước, bởi sau mỗi bước, bình phương tăng hơn $2$: $(x+\frac1x)^2=x^2+2+\frac1{x^2}$. Ở quãng xa, hai ngón tay gần như không lại gần nhau nữa, và không có số $L<1$ nào dùng được cho mọi chỗ.
+**Hệ số phải cố định.** Đặt ngón tay lên thước, ở vạch $x\ge1$, rồi đi tới $x+\frac1x$. Nếu đặt hai ngón ở hai vạch khác nhau thì chúng bao giờ cũng lại gần nhau, vì ngón ở xa hơn bước ngắn hơn. Từ $1$ ta tới $2$, rồi $2{,}5$, $2{,}9$ và $3{,}24$. Bước cứ ngắn mãi, nhưng ngón tay không bao giờ nghỉ, vì mỗi bước là $\frac1x$, khác $0$. Nó còn trượt khỏi mọi cây thước, bởi sau mỗi bước, bình phương tăng hơn $2$: $(x+\frac1x)^2=x^2+2+\frac1{x^2}$. Ở quãng xa, hai ngón tay gần như không lại gần nhau nữa, và không có số $L<1$ nào dùng được cho mọi chỗ.
 
 **Không được thiếu điểm nào.** Ban đêm, một con chuột gặm thủng sàn, và lỗ thủng chỉ là một điểm, đúng ngay $(3;\ 2)$. Các lượt đi vẫn tiến về đó như trước. Nhưng đích đến không còn thuộc về sàn nữa. Vì thế tập hợp phải đóng: chỗ nào mà các điểm của nó tiến sát tới thì chỗ ấy cũng phải thuộc về nó.
 
@@ -83,13 +83,13 @@ Nhưng có ai ném bản vẽ xuống sàn đâu, vậy tất cả chuyện này
 
 $$x=\tfrac12\sin(x+y),\qquad y=\tfrac12\cos(x-y).$$
 
-Ta không gỡ các chữ ấy ra được. Nhưng ta có thể đọc hai dòng này như một bản vẽ: ai đứng ở $(x;\ y)$ thì nhìn vế phải rồi đi tới đó. Nghiệm là chỗ mà từ đó ta không bị đưa đi đâu nữa, tức là một điểm bất động.
+Ta không gỡ các chữ ấy ra được. Nhưng ta có thể đọc hai dòng này như một quy tắc đi: ai đứng ở $(x;\ y)$ thì nhìn vế phải rồi đi tới đó. Nghiệm là chỗ mà từ đó ta không bị đưa đi đâu nữa, tức là một điểm bất động.
 
 Quy tắc này có phải ánh xạ co không? Lấy hai chỗ lệch nhau $h$ về phía đông và $k$ về phía bắc. Khi đó $x+y$ lệch $h+k$, còn $x-y$ lệch $h-k$. Sin hay cosin không bao giờ thay đổi nhiều hơn con số nằm bên trong nó. Vậy hai chỗ mới lệch nhau nhiều nhất $\frac12\lvert h+k\rvert$ và $\frac12\lvert h-k\rvert$, và theo định lý Pythagoras, bình phương khoảng cách của chúng nhiều nhất là
 
 $$\tfrac14(h+k)^2+\tfrac14(h-k)^2=\tfrac12(h^2+k^2).$$
 
-Bản thân khoảng cách thì co lại ít nhất theo hệ số $L=\sqrt{1/2}\approx0{,}71$. Cả mặt phẳng không có kẽ hở, cũng chẳng có cửa ra, nên có đúng một nghiệm. Ta bắt đầu từ $(0;\ 0)$:
+Vậy khoảng cách mới không quá $\sqrt{1/2}\approx0{,}71$ lần khoảng cách cũ, và đó là số $L$ của ta. Cả mặt phẳng không có kẽ hở, cũng chẳng có cửa ra, nên có đúng một nghiệm. Ta bắt đầu từ $(0;\ 0)$:
 
 | Lượt đi | $x$ | $y$ |
 |---|---|---|
@@ -100,7 +100,7 @@ Bản thân khoảng cách thì co lại ít nhất theo hệ số $L=\sqrt{1/2}
 | 5 | $0{,}376$ | $0{,}496$ |
 | sau nhiều lượt | $0{,}386$ | $0{,}497$ |
 
-Đem dòng cuối thay vào vế phải thì được lại chính dòng cuối. Nhiều phương trình không ai gỡ nổi vẫn giải được theo cách này, với một cây bút chì, chút kiên nhẫn và một quy tắc cho biết chỗ kế tiếp.
+Đem dòng cuối thay vào vế phải thì được lại chính dòng cuối. Nhiều phương trình không ai gỡ nổi vẫn giải được theo cách này.
 
 ## Con đường đã đi
 
@@ -112,15 +112,15 @@ Bản thân khoảng cách thì co lại ít nhất theo hệ số $L=\sqrt{1/2}
 | Mình đang đứng ở chỗ nào,
 | Tìm ra trên giấy, bước vào đứng ngay.
 | Đứng rồi lại ngó tờ này,
-| Lại tìm, lại bước, bước nay ngắn dần.
+| Lại tìm, bước tới, mỗi giây mỗi gần.
 |
 | Nửa, rồi nửa nữa bàn chân,
-| Sau cùng chỉ khẽ nhích gần chút thôi.
-| Bước đầu dẫu tận xa xôi,
-| Cộng muôn bước nhỏ cũng rồi tới nơi.
+| Sau cùng chỉ nhích một phần ngón thôi.
+| Bước đầu dẫu tít xa xôi,
+| Cộng muôn quãng ngắn, tới nơi cần tìm.
 :::
 
-Họ đang cuộn bản vẽ thì nghe tiếng gọi ngoài kia. Oliver đã quay lại bãi đá tìm cái khăn quàng, mà sương mù cũng quay lại. "Ở đây!" cậu gọi. "$0{,}8$ và $1{,}1$!" Đó là hai số ghi bằng phấn trên hòn đá nhỏ cạnh cậu, và hòn đá ấy không thể xa tảng đá có cái mũ hôm trước. Từ hai con số gọi vọng về, liệu có làm được một quy tắc "nhìn, rồi đi tới" mà đi mãi thì gặp Oliver không?
+Họ đang cuộn bản vẽ thì nghe tiếng gọi ngoài kia. Oliver đã quay lại bãi đá tìm cái khăn quàng, mà sương mù cũng quay lại. "Ở đây!" cậu gọi. "$0{,}8$ và $1{,}1$!" Đó là hai số ghi bằng phấn trên hòn đá nhỏ cạnh cậu, và hòn đá ấy không thể xa tảng đá có cái mũ hôm trước. Từ hai số gọi vọng về, liệu có làm được một quy tắc "nhìn, rồi đi tới" mà đi mãi thì gặp Oliver không?
 
 ## Bí mật toán học
 
@@ -132,16 +132,16 @@ Họ đang cuộn bản vẽ thì nghe tiếng gọi ngoài kia. Oliver đã qua
 >
 > **Một cách kiểm tra:** nếu $\lVert D\mathbf g\rVert\le L<1$ trên hình cầu đóng tâm $\mathbf c$, bán kính $r$, và $\lVert\mathbf g(\mathbf c)-\mathbf c\rVert\le(1-L)\,r$, thì $\mathbf g$ là ánh xạ co từ hình cầu ấy vào chính nó.
 
-Hai gạch đứng đôi chỉ độ dài, nên $\lVert\mathbf x-\mathbf y\rVert$ là khoảng cách giữa hai chỗ. $\lVert D\mathbf g\rVert$ là chuẩn của bảng độ dốc, tức hệ số lớn nhất mà bảng ấy kéo dài một mũi tên (Chương 1). Nếu tại mọi chỗ của hình cầu, hệ số này không quá $L$, thì hai chỗ trong hình cầu lại gần nhau theo hệ số $L$, bởi đoạn thẳng nối chúng nằm trong hình cầu và mỗi khúc nhỏ của đoạn ấy đều ngắn lại. Chương 5 đã chứng minh điều này.
+Hai gạch đứng đôi chỉ độ dài, nên $\lVert\mathbf x-\mathbf y\rVert$ là khoảng cách giữa hai chỗ. $\lVert D\mathbf g\rVert$ là chuẩn của bảng độ dốc, tức hệ số lớn nhất mà bảng ấy kéo dài một mũi tên (Chương 1). Giả sử tại mọi chỗ của hình cầu, hệ số này không quá $L$. Đoạn thẳng nối hai chỗ trong hình cầu cũng nằm trong hình cầu, và mỗi khúc nhỏ của nó biến thành một khúc dài không quá $L$ lần. Vậy khoảng cách mới không quá $L$ lần khoảng cách cũ. Chương 5 đã chứng minh điều này.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Điểm bất động | Dấu thập nằm ngay trên hình vẽ của nó | Viết một nghiệm thành chỗ mà từ đó ta không bị đưa đi nữa |
-| Ánh xạ co | Bản vẽ to bằng nửa cái sàn | Chắc chắn rằng chỉ có một |
+| Ánh xạ co | Bản vẽ, mỗi chiều bằng nửa cái sàn | Chắc chắn rằng chỉ có một |
 | Lặp lại | Nhìn, đi tới, rồi nhìn lại | Tìm ra chỗ ấy mà không cần biết trước |
-| $\frac{L^k}{1-L}$ lần lượt đi đầu | Mọi lượt đi còn lại, đặt nối đuôi nhau | Biết trước lúc nào dừng được |
+| $\frac{L^k}{1-L}$ nhân với độ dài lượt đầu | Mọi lượt đi còn lại, đặt nối đuôi nhau | Biết trước lúc nào dừng được |
 | Tập đóng, và đưa vào chính nó | Lỗ chuột gặm, và bãi cỏ ướt | Nhận ra lúc nào nguyên lý không nói gì |
 
 ## Thử nghĩ xem
@@ -151,7 +151,7 @@ Hai gạch đứng đôi chỉ độ dài, nên $\lVert\mathbf x-\mathbf y\rVert
 3. Oliver để máy tính bỏ túi ở chế độ radian, bấm một số bất kỳ rồi bấm phím cosin hết lần này đến lần khác. Cuối cùng màn hình đứng yên ở $0{,}739$ và vài chữ số nữa. Cậu đã giải phương trình nào?
 
 ::: {.answers}
-**Lời giải.** 1. Sau $12$ lượt. Phần còn lại nhiều nhất là $4\cdot(\frac12)^k$ mét. Với $k=11$ là $0{,}00195$, với $k=12$ là $0{,}00098$. 2. Có, đúng một điểm, nếu cả viên giấy nằm trong nhà. Bản vẽ chia đôi các khoảng cách. Vo viên lại hay nhìn thẳng xuống sàn đều không làm chúng lớn trở lại, nên quy tắc vẫn là ánh xạ co với $L=\frac12$. 3. Phương trình $x=\cos x$. Sau hai lần bấm đầu, các số nằm giữa $0$ và $1$, mà ở đó cosin đưa các số lại gần nhau ít nhất theo hệ số $0{,}85$.
+**Lời giải.** 1. Sau $12$ lượt. Phần còn lại nhiều nhất là $4\cdot(\frac12)^k$ mét. Với $k=11$ là $0{,}00195$, với $k=12$ là $0{,}00098$. 2. Có, đúng một điểm, nếu cả viên giấy nằm trong nhà. Bản vẽ chia đôi các khoảng cách. Vo viên lại hay nhìn thẳng xuống sàn đều không làm chúng lớn trở lại, nên quy tắc vẫn là ánh xạ co với $L=\frac12$. 3. Phương trình $x=\cos x$. Sau hai lần bấm đầu, các số nằm giữa $0$ và $1$, mà ở đó qua cosin, khoảng cách nào cũng chỉ còn không quá $0{,}85$ lần.
 :::
 
 ## Ghi chú lịch sử
