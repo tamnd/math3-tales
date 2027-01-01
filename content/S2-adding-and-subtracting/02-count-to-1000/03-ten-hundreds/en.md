@@ -17,15 +17,15 @@ Hanno does not move one hoof.
 
 Alice brings him an apple. Hanno eats it and stays where he is. Oliver says please. Hanno turns one ear, and he stays where he is.
 
-Then Alice sees that he is looking back at his cart. There is room on it for ten big bundles, and one place is empty. Hanno does not go with a cart that is nearly full.
+Then Alice sees that both his ears point back at the cart. There is room on it for ten big bundles, and one place is empty. Hanno does not go with a cart that is nearly full.
 
 "Is there nothing left?" asks Alice.
 
-There is something left. On the table in front of the house stand two trays. Nine red bundles lie in one, and nine loose rods lie in the other.
+There is something left. On the table in front of the house stand the three trays. The blue one is empty. Nine red bundles lie in the red one, and nine loose rods lie in the plain one.
 
-![How many rods do we still need to fill the last place?](figs/02-en.svg)
+![Take everything that you see here. How many more rods must they find?](figs/02-en.svg)
 
-Alice thinks that they need a lot. A whole big bundle is missing!
+"Nine hundred and ninety-nine," says Alice. She thinks that they need a lot more. A whole big bundle is missing!
 
 Oliver does not say anything. Something has scratched his neck all day.
 
@@ -35,7 +35,7 @@ He puts his hand behind his neck and pulls out a willow rod. It is only one. He 
 
 *One more.*
 
-Ten! Alice ties a red band round them, and now it is a red bundle. Nine red bundles lie in the tray beside it.
+Ten! Alice ties a red band round them, and now it is a red bundle. Nine red bundles lie in the red tray.
 
 *One more.*
 
@@ -45,9 +45,9 @@ Ten! Oliver ties a blue band round them, and now it is a big bundle. They carry 
 
 Ten!
 
-![Begin at the top. Follow the thing on the golden patch. Where is it in the next row?](figs/04-en.svg)
+![Begin at the top. A new bundle is tied in each row. Where does it lie in the next row?](figs/04-en.svg)
 
-The cart is full, and both trays are empty. So much can one rod do.
+The cart is full, and all three trays are empty. So much can one rod do.
 
 "How many is that?" asks the professor.
 
@@ -55,7 +55,7 @@ The cart is full, and both trays are empty. So much can one rod do.
 
 Alice looks at the professor. Surely that is not a number?
 
-But Professor Abel counts the big bundles on the cart, and he nods. Ten hundreds lie there. Oliver is right. And because this number is so large, it has a name of its own: a thousand.
+But Professor Abel counts the big bundles on the cart, and he nods. Ten hundreds lie there. Oliver is right. But most people use another name for this number: a thousand.
 
 *Ten hundreds are a thousand.*
 
@@ -71,20 +71,22 @@ Hanno stops.
 
 ![How many rods are on the cart now?](figs/07-en.svg)
 
+"Nine hundred and ninety-nine!" call both children.
+
 This time nobody brings an apple. They all look for the rod.
 
 ::: {.verse}
 **One More**
 
-| Nine rods and one more: tie them in red.
-| Nine reds and one more: blue band instead.
+| Nine rods and one more: the red band is tied.
+| Nine reds and one more: a blue one, and wide.
 | Nine blues and one more: now it is done.
 | A thousand can go, and it waited for one.
 :::
 
 ## Now you
 
-You need three plates, a large bowl and paper. A grown-up helps you to tear thirty paper strips. Ten stay plain. Ten get a thick red line, and ten get a thick blue line.
+You need three plates, a large bowl and paper. A grown-up helps you to tear thirty paper strips. Ten stay plain, and they are the loose rods. Ten get a thick red line, and they are the red bundles. Ten get a thick blue line, and they are the big bundles.
 
 Lay nine blue strips on the left plate, nine red strips on the middle plate and nine plain strips on the right plate. A plate holds nine strips and no more. The bowl is the cart.
 
@@ -124,6 +126,6 @@ We write **1000**. The 1 is the full cart, and the three zeros are the three emp
 
 ## History notes
 
-**A thousand paces.** The old Romans built long roads, and beside the roads they set up pillars of stone with a number. The number told how many miles it was. A Roman mile was mille passuum, and that means a thousand paces. One pace was five Roman feet long. On a pillar there were often only two letters for it, M and P. So nobody had to count all the paces. One walked to the next pillar, and there was one thousand more.
+**A thousand paces.** The old Romans built long roads, and beside the roads they set up pillars of stone with a number. The number told how many miles it was. A Roman mile was mille passuum, and that means a thousand paces. One pace was a double step, left and right, and it was five Roman feet long. On a pillar the words "a thousand paces" were often only two letters, M and P. So nobody had to count all the paces. One walked to the next pillar, and there was one thousand more.
 
-*Source: Philip Smith, "Milliare", in William Smith, A Dictionary of Greek and Roman Antiquities, 1875, on the site LacusCurtius, University of Chicago, opened on 1 January 2027.*
+*Source: Philip Smith, "Milliare" and "Passus", in William Smith, A Dictionary of Greek and Roman Antiquities, 1875, on the site LacusCurtius, University of Chicago, opened on 1 January 2027.*

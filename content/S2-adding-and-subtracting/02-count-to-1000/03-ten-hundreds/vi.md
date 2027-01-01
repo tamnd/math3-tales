@@ -17,15 +17,15 @@ Bốn cái chân của Hanno vẫn đứng nguyên một chỗ.
 
 Alice đưa cho Hanno một quả táo. Hanno ăn hết, rồi đứng nguyên. Oliver nói khẽ: "Đi nhé?" Hanno xoay một bên tai, rồi vẫn đứng nguyên.
 
-Lúc ấy Alice mới để ý: Hanno cứ ngoái nhìn chiếc xe. Xe chở vừa mười bó to, mà còn trống một chỗ. Xe mới gần đầy thì Hanno không đi.
+Lúc ấy Alice mới để ý: hai tai Hanno cứ chĩa về phía chiếc xe. Xe chở vừa mười bó to, mà còn trống một chỗ. Xe mới gần đầy thì Hanno không đi.
 
 "Hết que rồi hả ông?" Alice hỏi.
 
-Vẫn còn một ít. Trên cái bàn trước nhà có hai khay. Một khay có chín bó đỏ, khay kia có chín que lẻ.
+Vẫn còn một ít. Trên cái bàn trước nhà có ba khay. Khay xanh trống. Khay đỏ có chín bó đỏ, khay trơn có chín que lẻ.
 
-![Muốn lấp đầy chỗ trống trên xe thì còn thiếu mấy que?](figs/02-vi.svg)
+![Dùng hết que trên bàn rồi thì còn phải tìm thêm mấy que nữa?](figs/02-vi.svg)
 
-Alice nghĩ chắc thiếu nhiều lắm. Thiếu hẳn một bó to cơ mà!
+"Chín trăm chín mươi chín," Alice đọc. Cô bé nghĩ chắc còn thiếu nhiều lắm. Thiếu hẳn một bó to cơ mà!
 
 Oliver chẳng nói gì. Từ sáng đến giờ, cứ có cái gì cào vào gáy cậu.
 
@@ -35,7 +35,7 @@ Cậu thò tay ra sau gáy, rút ra một que liễu. Chỉ có một que. Cậu
 
 *Thêm một nữa.*
 
-Mười! Alice buộc dây đỏ, thế là thành một bó đỏ. Khay bên cạnh có chín bó đỏ.
+Mười! Alice buộc dây đỏ, thế là thành một bó đỏ. Khay đỏ có chín bó đỏ.
 
 *Thêm một nữa.*
 
@@ -45,9 +45,9 @@ Mười! Oliver buộc dây xanh, thế là thành một bó to. Hai bạn cùng
 
 Mười!
 
-![Em nhìn từ hàng trên cùng. Thứ nằm trên ô vàng đi đâu ở hàng dưới?](figs/04-vi.svg)
+![Em nhìn từ trên xuống. Bó vừa buộc xong ở hàng trên thì nằm ở đâu trong hàng dưới?](figs/04-vi.svg)
 
-Xe đầy, hai khay trống trơn. Một que mà làm được bao nhiêu là việc.
+Xe đầy, cả ba khay trống không. Một que mà làm được bao nhiêu là việc.
 
 "Thế là bao nhiêu que?" giáo sư hỏi.
 
@@ -55,7 +55,7 @@ Xe đầy, hai khay trống trơn. Một que mà làm được bao nhiêu là vi
 
 Alice liếc nhìn giáo sư. Làm gì có số nào đọc như thế?
 
-Nhưng giáo sư đếm từng bó to trên xe, rồi gật đầu. Đúng là có mười trăm. Oliver nói không sai. Có điều số này to quá, nên được đặt hẳn một cái tên riêng: một nghìn.
+Nhưng giáo sư đếm từng bó to trên xe, rồi gật đầu. Đúng là có mười trăm. Oliver nói không sai. Nhưng mọi người thường gọi số này bằng một cái tên khác: một nghìn.
 
 *Mười trăm là một nghìn.*
 
@@ -71,20 +71,22 @@ Hanno đứng lại.
 
 ![Bây giờ trên xe còn bao nhiêu que?](figs/07-vi.svg)
 
+"Chín trăm chín mươi chín!" hai bạn cùng kêu lên.
+
 Lần này chẳng ai đi lấy táo nữa. Cả ba người cùng đi tìm que.
 
 ::: {.verse}
 **Một que nữa**
 
 | Chín que, một nữa là mười,
-| Buộc dây đỏ, bó đỏ tươi xếp cao.
-| Chín bó, một nữa xếp vào,
-| Dây xanh. Mười bó to nào, Hanno!
+| Buộc dây đỏ lại, bó tươi đẹp sao.
+| Chín thêm một bó, buộc nào:
+| Mười trăm, đúng một nghìn, chào Hanno!
 :::
 
 ## Đến lượt em
 
-Em cần ba cái đĩa, một cái bát to và giấy. Người lớn giúp em xé ba mươi băng giấy nhỏ. Mười băng để trắng. Mười băng vẽ một vạch đỏ đậm, mười băng vẽ một vạch xanh đậm.
+Em cần ba cái đĩa, một cái bát to và giấy. Người lớn giúp em xé ba mươi băng giấy nhỏ. Mười băng để trắng, đó là que lẻ. Mười băng có một nét đỏ thật đậm, đó là bó đỏ. Mười băng có một nét xanh thật đậm, đó là bó to.
 
 Em đặt chín băng xanh vào đĩa bên trái, chín băng đỏ vào đĩa ở giữa, chín băng trắng vào đĩa bên phải. Mỗi đĩa chỉ chứa được chín băng, không hơn. Cái bát là xe của Hanno.
 
@@ -116,7 +118,7 @@ Ta viết **1000**. Chữ số 1 là chiếc xe đầy, ba chữ số 0 là ba c
 
 ## Dành cho người lớn
 
-**Ý chính.** Số 1000 không phải là thêm một từ phải học thuộc. Cùng một việc xảy ra ba lần: chín thêm một là mười, và mười cái loại này thành một cái loại tiếp theo. Vì thế chỉ một que cũng làm trống cả các khay. Bé cần thấy hai điều ở số một nghìn: đó là số liền sau của 999, và đó cũng là mười trăm. Người ta quen nói "một nghìn", nhưng nghĩ "mười trăm" thì rất tiện khi tính với các số tròn trăm.
+**Ý chính.** Số 1000 không phải là thêm một từ phải học thuộc. Cùng một việc xảy ra ba lần: chín thêm một là mười, và cứ đủ mười thì buộc lại thành một bó lớn hơn. Vì thế chỉ thêm một que là mọi khay đều trống. Bé cần thấy hai điều ở số một nghìn: đó là số liền sau của 999, và đó cũng là mười trăm. Người ta quen nói "một nghìn", ở miền Nam là "một ngàn", nhưng nghĩ "mười trăm" thì rất tiện khi tính với các số tròn trăm.
 
 **Khi bé nhầm.** Bé có thể đọc "chín trăm chín mươi mười" hoặc viết 9910. Thế là mười que lẻ chưa buộc. Đừng đọc số đúng ngay. Hãy hỏi: "Đĩa này có mấy băng? Để mười băng trên đĩa có được không?" Rồi hỏi tiếp như thế ở đĩa bên cạnh, cho đến khi không còn gì phải buộc.
 
@@ -124,6 +126,6 @@ Ta viết **1000**. Chữ số 1 là chiếc xe đầy, ba chữ số 0 là ba c
 
 ## Ghi chú lịch sử
 
-**Một nghìn bước.** Người La Mã xưa làm những con đường rất dài, bên đường dựng những cột đá có ghi số. Số ấy cho biết đã đi được mấy dặm. Một dặm La Mã là mille passuum, nghĩa là một nghìn bước. Mỗi bước dài bằng năm bàn chân La Mã. Trên cột đá thường chỉ khắc hai chữ cái, M và P. Nhờ thế chẳng ai phải đếm từng bước. Cứ đi đến cột tiếp theo là thêm được một nghìn.
+**Một nghìn bước.** Người La Mã xưa làm những con đường rất dài, bên đường dựng những cột đá có ghi số. Số ấy cho biết đã đi được mấy dặm. Một dặm La Mã là mille passuum, nghĩa là một nghìn bước. Bước ở đây là bước đôi, gồm một bước chân trái và một bước chân phải, dài bằng năm bàn chân La Mã. Cụm từ "một nghìn bước" thường được khắc tắt bằng hai chữ cái, M và P. Nhờ thế chẳng ai phải đếm từng bước. Cứ đi đến cột tiếp theo là thêm được một nghìn.
 
-*Nguồn: Philip Smith, "Milliare", trong sách của William Smith, A Dictionary of Greek and Roman Antiquities, 1875, trên trang LacusCurtius, Đại học Chicago, mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: Philip Smith, "Milliare" và "Passus", trong sách của William Smith, A Dictionary of Greek and Roman Antiquities, 1875, trên trang LacusCurtius, Đại học Chicago, mở ngày 1 tháng 1 năm 2027.*

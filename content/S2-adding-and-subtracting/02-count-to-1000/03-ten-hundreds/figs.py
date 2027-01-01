@@ -3,7 +3,7 @@
 ROWS has for each of the three rows how many things lie there before the last one comes. The asserts compare the sums with the words of the tale.
 """
 import kit
-from lane import DARK, GOLD, INK, RUST, TINT, TRAY, WOOD, bundle, cart, cottage, lane, raft, rod, table
+from lane import DARK, GOLD, INK, RUST, TINT, TRAY, WOOD, bundle, cart, cart_place, cottage, lane, raft, rod, table
 from sheet import Sheet, both
 
 ROWS = (9, 9, 9)                                                                 # big bundles on the cart, red bundles, loose rods
@@ -27,6 +27,12 @@ def glow(s, x, y, w, h):
     s.rect(x - w / 2, y - h, w, h, '#f6dc8a', GOLD, 3, r=12)
 
 
+def gap(x, y, k=1.0):
+    """A big bundle from which one rod has slipped out: a dark slot between its neighbours, and the bands still go round."""
+    slot = ''.join(f'<rect x="4.2" y="{a}" width="4.6" height="{h}" fill="{INK}"/>' for a, h in ((-113, 23), (-77, 15), (-32, 32)))
+    return raft(x, y, k) + f'<g transform="translate({x} {y}) scale({k})">{slot}</g>'
+
+
 def plate(s, x, y, r=100):
     s.add(f'<ellipse cx="{x}" cy="{y + 8}" rx="{r}" ry="{r * .8}" fill="#b98f5a" opacity=".5"/><ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * .8}" fill="#ffffff" stroke="#8c9197" stroke-width="3"/><ellipse cx="{x}" cy="{y}" rx="{r * .84}" ry="{r * .65}" fill="none" stroke="#c9ced3" stroke-width="2.4"/>')
 
@@ -37,14 +43,14 @@ def slip(s, x, y, colour=None, h=66, turn=0):
 
 
 TEXT = {
-    'en': dict(stands='Hanno the donkey stands still with his ears back, and on the cart behind him lie nine big bundles, five below and four above', left='Nine big bundles lie on the cart, and nine red bundles and nine loose rods lie in two trays on the table',
+    'en': dict(stands='Hanno the donkey stands still with his ears back, and on the cart behind him lie nine big bundles, five below and four above', left='Nine big bundles lie on the cart, and on the table stand an empty blue tray, a red tray with nine red bundles and a plain tray with nine loose rods',
                collar='A willow rod sticks out of the back of the collar of Oliver, and Alice looks at it', rows='Three rows: nine rods and one more become a red bundle, nine red bundles and one more become a big bundle, nine big bundles and one more fill the cart',
                thousand='A full cart with the digit 1, and three empty trays with the digit 0 each', goes='Hanno walks with ten big bundles on the cart, and Alice and Oliver run behind it',
-               stops='Hanno stands still again, and behind the cart a rod lies in the grass', home='Nine plain strips, nine strips with a red mark and nine with a blue mark lie on three plates, and one more plain strip comes'),
-    'vi': dict(stands='Chú lừa Hanno đứng yên, tai cụp ra sau, trên chiếc xe phía sau có chín bó to, năm bó ở dưới, bốn bó ở trên', left='Trên xe có chín bó to, trên bàn có hai khay, một khay chín bó đỏ, một khay chín que lẻ',
+               stops='Hanno stands still again, one of the ten big bundles has a gap, and behind the cart a rod lies in the grass', home='Nine plain strips, nine strips with a red mark and nine with a blue mark lie on three plates, and one more plain strip comes'),
+    'vi': dict(stands='Chú lừa Hanno đứng yên, tai cụp ra sau, trên chiếc xe phía sau có chín bó to, năm bó ở dưới, bốn bó ở trên', left='Trên xe có chín bó to, trên bàn có ba khay: khay xanh trống, khay đỏ có chín bó đỏ, khay trơn có chín que lẻ',
                collar='Một que liễu thò ra sau cổ áo Oliver, Alice đứng nhìn', rows='Ba hàng: chín que thêm một que thành một bó đỏ, chín bó đỏ thêm một bó thành một bó to, chín bó to thêm một bó thì đầy xe',
                thousand='Chiếc xe đầy mang chữ số 1, ba khay trống, mỗi khay mang chữ số 0', goes='Hanno kéo chiếc xe có mười bó to, Alice và Oliver chạy theo sau',
-               stops='Hanno lại đứng yên, phía sau xe có một que nằm trong cỏ', home='Trên ba cái đĩa có chín băng giấy trắng, chín băng có vạch đỏ, chín băng có vạch xanh, và một băng trắng nữa đang tới'),
+               stops='Hanno lại đứng yên, một trong mười bó to hở một khe, phía sau xe có một que nằm trong cỏ', home='Trên ba cái đĩa có chín băng giấy trắng, chín băng có nét đỏ, chín băng có nét xanh, và một băng trắng nữa đang tới'),
 }
 
 
@@ -61,7 +67,7 @@ def draw(lang, t, num):
     lane(s, 90, houses=False)
     s.add(cottage(560, 104, .8))
     s.add(cart(172, 318, .96, ROWS[0], 1, donkey=False))
-    table(s, 366, 112, .66, 0, ROWS[1], ROWS[2], trays=('red', 'plain'), legs=20)
+    table(s, 362, 136, .47, 0, ROWS[1], ROWS[2], legs=36)
     s.save('02', lang, t['left'])
 
     # 3: a rod in the collar
@@ -120,8 +126,11 @@ def draw(lang, t, num):
     lane(s, 130, houses=False)
     s.add(f'<ellipse cx="196" cy="334" rx="17" ry="11" fill="#a9a39a" stroke="{DARK}" stroke-width="2.4"/>')
     s.add(cart(330, 330, .98, PLACES, 1))
+    hx, hy = cart_place(330, 330, .98, 1)
+    s.poly([(hx - 26, hy - 34), (hx - 14, hy - 14), (112, 204), (168, 150)], fill='#fffdf7')
+    s.add(f'<circle cx="98" cy="112" r="92" fill="#fffdf7" stroke="{DARK}" stroke-width="3"/>', gap(98, 170, 1.12))
     s.add('<ellipse cx="100" cy="352" rx="84" ry="20" fill="#b7cf96"/><path d="M40 352 q-2 -14 -8 -20 M50 354 q0 -16 4 -24 M150 352 q0 -14 6 -22 M160 354 q4 -10 10 -14" fill="none" stroke="#5f8f3a" stroke-width="4" stroke-linecap="round"/>')
-    s.add(rod(44, 356, .96, 84))
+    s.add(rod(70, 354, .48, 84))
     s.save('07', lang, t['stops'])
 
     # 8: three plates at home
