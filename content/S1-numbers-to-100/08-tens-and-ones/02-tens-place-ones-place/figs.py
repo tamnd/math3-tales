@@ -20,26 +20,34 @@ LANES = worth(WISH)
 
 
 def roof_house(s, x, y, reeds, duck_at=238, rain=False):
-    """The duck house from the front, 420 wide, with its lower left corner at (x, y). The roof has 42 places, and `reeds` of them are full, from the left."""
-    pitch = 10
-    s.rect(x, y - 150, 420, 150, '#8a6b47')
-    for a in range(0, 421, 70):
-        s.line(x + a, y - 150, x + a, y, '#7a5c3b', 1.5)
+    """The duck house of 8.1 from the front, 420 wide, with its lower left corner at (x, y). The roof slopes towards the reader.
+    It has 42 places for reeds, and `reeds` of them are full, from the left. Each reed has its own round end at the eaves."""
+    ridge, eaves = y - 268, y - 146
+    top = lambda i: x + 34 + 352 * i / LANES              # noqa: E731
+    foot = lambda i: x - 14 + 448 * i / LANES             # noqa: E731
+    s.rect(x, y - 92, 420, 92, '#a98355', DARK, 2)
+    for b in (30, 61):
+        s.line(x, y - b, x + 420, y - b, DARK, 1.4)
     s.add(duck(x + duck_at, y - 4, 1.95, -1))
-    for a in (0, 406):
-        s.rect(x + a, y - 158, 14, 158, WOOD, DARK, 2)
-    s.rect(x - 8, y - 262, 436, 10, WOOD, DARK, 2)
-    s.rect(x - 8, y - 164, 436, 12, WOOD, DARK, 2)
-    for a in range(5, 420, 80):
-        s.line(x + a, y - 254, x + a, y - 164, DARK, 4)
-    s.add(*(reed(x + pitch * (i + .5), y - 150, 1.0) for i in range(reeds)))
-    assert reeds <= LANES == 420 // pitch
+    for a in (0, 404):
+        s.rect(x + a, y - 158, 16, 158, WOOD, DARK, 2)
+    s.rect(x - 8, y - 166, 436, 13, WOOD, DARK, 2)
+    s.rect(x + 24, ridge - 2, 372, 11, WOOD, DARK, 2)
+    for a in range(0, LANES + 1, 6):                       # the bare rafters
+        s.line(top(a), ridge + 6, foot(a) + (12 if a == 0 else -12 if a == LANES else 0), y - 160, DARK, 9)
+        s.line(top(a), ridge + 6, foot(a) + (12 if a == 0 else -12 if a == LANES else 0), y - 160, WOOD, 5.5)
+    for i in range(reeds):
+        down = eaves + 7 * (i % 2)
+        fill = ('#dcc177', '#ead596')[i % 2]
+        s.poly([(top(i), ridge - 6), (top(i + 1), ridge - 6), (foot(i + 1), down), (foot(i), down)], fill, '#8d7434', 1.3)
+        s.dot((foot(i) + foot(i + 1)) / 2, down, '#f4e6b4', 5.2)
+        s.add(f'<circle cx="{(foot(i) + foot(i + 1)) / 2:.1f}" cy="{down}" r="5.2" fill="none" stroke="#8d7434" stroke-width="1.5"/>')
+    assert reeds <= LANES
     if rain:
-        pour(s, y - 288, x - 20, x + 435)
-        for i in range(26):                               # the rain falls through the part without reeds
-            a, b = x + pitch * reeds + 16 + (i * 71) % (pitch * (LANES - reeds) - 34), y - 244 + (i * 43) % 228
-            if not y - 182 < b < y - 150:
-                s.line(a, b, a - 4, b + 13, '#d6ebf3', 3.4)
+        pour(s, ridge - 14, x - 26, x + 446)
+        for i in range(40):                               # the rain falls through the part without reeds
+            a, b = foot(reeds) + 8 + (i * 71) % (foot(LANES) - foot(reeds) - 24), ridge + 14 + (i * 43) % 236
+            s.line(a, b, a - 4, b + 13, '#5f93ad', 3)
 
 
 def pour(s, top, left, right):
@@ -58,20 +66,27 @@ def sign(s, x, y, k):
 
 
 def inside(s, x, y, k, slates):
-    """The open shed and what stands in its rooms. Nothing touches."""
+    """The open shed: the doors are folded back with their slates, and one sees what stands in the two rooms. Nothing touches."""
     shed(s, x, y, k=k, open_left=True, open_right=True)
     sign(s, x, y, k)
+    for hinge, way, digit in ((24, -1, slates[0]), (376, 1, slates[1])):
+        point = lambda a, b, hinge=hinge, way=way: (x + k * (hinge + way * a), y - k * (b - a * .1))       # noqa: E731
+        s.poly([point(0, 184), point(86, 184), point(86, 0), point(0, 0)], '#cba06b', DARK, 2.5)
+        for a in (21, 43, 65):
+            s.line(*point(a, 184), *point(a, 0), DARK, 1.3)
+        s.poly([point(11, 166), point(75, 166), point(75, 92), point(11, 92)], '#3f4a4d', DARK, 4)
+        s.text(*point(43, 105), digit, colour='#fffdf7', size=round(54 * k), bold=True)
     tens, ones = slates
-    s.add(*(bundle(x + k * (21 + 160 * (i + .5) / tens), y - 4 * k, min(.9, 1.8 / tens) * k) for i in range(tens)))
+    s.add(*(bundle(x + k * (16 + 158 * (i + .5) / tens), y - 4 * k, min(.84, 1.68 / tens) * k) for i in range(tens)))
     s.add(*(reed(x + k * (212 + 164 * (i + .5) / ones), y - 4 * k, 1.15 * k) for i in range(ones)))
 
 
 TEXT = {
-    'en': dict(doors='A reed shed with two closed doors. Over the left door is a picture of a bundle, and over the right door a picture of one reed', slates='Oliver stands beside the shed with chalk. The left slate says 2 and the right slate says 4',
-               open='The doors are open. Bundles stand in the left room and loose reeds in the right room', short='It rains. The roof of the duck house covers the head of the duck and not its tail',
+    'en': dict(doors='A reed shed with two closed doors. Over the left door is a picture of a bundle, and over the right door a picture of one reed. The two slates are empty', slates='Oliver stands beside the shed with chalk. The left slate says 2 and the right slate says 4',
+               open='The doors are folded back, with the slates 2 and 4 on them. Two bundles stand in the left room and four loose reeds in the right room', short='It rains. The roof of the duck house covers the head of the duck and not its tail',
                two='Two sheds side by side with the slates 2 and 4, and 4 and 2. Under each slate lie as many bundles or reeds as it says', whole='The roof of the duck house is full, and the duck stands in the dry', table='Two sheets of paper lie side by side, one with a bundle of straws and the number 1, one with loose straws and the number 3'),
-    'vi': dict(doors='Kho sậy có hai cánh cửa đóng. Trên cửa trái vẽ một bó sậy, trên cửa phải vẽ một cây sậy', slates='Oliver cầm phấn đứng cạnh kho sậy. Bảng bên trái ghi số 2, bảng bên phải ghi số 4',
-               open='Hai cánh cửa mở. Ngăn bên trái có các bó sậy, ngăn bên phải có những cây sậy lẻ', short='Trời mưa. Mái nhà che được đầu vịt mà không che được đuôi vịt',
+    'vi': dict(doors='Kho sậy có hai cánh cửa đóng. Trên cửa trái vẽ một bó sậy, trên cửa phải vẽ một cây sậy. Hai tấm bảng còn trống', slates='Oliver cầm phấn đứng cạnh kho sậy. Bảng bên trái ghi số 2, bảng bên phải ghi số 4',
+               open='Hai cánh cửa mở ra hai bên, trên cửa vẫn thấy bảng ghi số 2 và số 4. Ngăn bên trái có hai bó sậy, ngăn bên phải có bốn cây sậy lẻ', short='Trời mưa. Mái nhà che được đầu vịt mà không che được đuôi vịt',
                two='Hai kho sậy cạnh nhau, một kho ghi 2 và 4, một kho ghi 4 và 2. Dưới mỗi bảng có đúng từng ấy bó sậy hoặc cây sậy', whole='Mái nhà vịt đã lợp kín, vịt đứng khô ráo', table='Hai tờ giấy đặt cạnh nhau, một tờ có một bó ống hút và số 1, một tờ có mấy ống hút lẻ và số 3'),
 }
 
@@ -81,15 +96,10 @@ def chalk(s, x, y):
 
 
 def draw(lang, t, num):
-    # 1: two doors and no slate yet
+    # 1: two doors, and nothing on the slates yet
     s = Sheet(700, 420)
     meadow(s)
     shed(s, 150, 380, k=1.1)
-    for a in (66, 254):                                   # the slates wait inside, so the doors are bare
-        s.rect(150 + 1.1 * (a - 4), 380 - 1.1 * 170, 1.1 * 88, 1.1 * 82, '#cba06b')
-        s.line(150 + 1.1 * (a + 40), 380 - 1.1 * 170, 150 + 1.1 * (a + 40), 380 - 1.1 * 88, DARK, 1.4)
-    for a in (65, 147, 253, 335):
-        s.line(150 + 1.1 * a, 380 - 1.1 * 170, 150 + 1.1 * a, 380 - 1.1 * 88, DARK, 1.4)
     sign(s, 150, 380, 1.1)
     s.add(kit.cat(74, 384, 1.25, '#26241f'), duck(648, 388, 1.0, -1))
     s.save('01', lang, t['doors'])
@@ -106,16 +116,16 @@ def draw(lang, t, num):
     # 3: what Alice has brought
     s = Sheet(700, 420)
     meadow(s)
-    inside(s, 90, 380, 1.1, WRITTEN)
-    s.add(kit.person('alice', 612, 388, 1.5, -1, -40))
+    inside(s, 104, 380, 1.03, WRITTEN)
+    s.add(kit.person('alice', 652, 392, 1.4, -1, -40))
     s.save('03', lang, t['open'])
 
     # 4: the roof is too short
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#c3d2d8')
     s.rect(0, 330, 700, 100, '#98b87d')
-    roof_house(s, 70, 392, worth(WRITTEN), rain=True)
-    s.add(guest('benno', 596, 396, 1.3, -1, 40))
+    roof_house(s, 52, 392, worth(WRITTEN), rain=True)
+    s.add(guest('benno', 604, 396, 1.3, -1, 40))
     s.save('04', lang, t['short'])
 
     # 5: the same two digits
@@ -125,7 +135,7 @@ def draw(lang, t, num):
         shed(s, x, 216, *slates, k=.69)
         sign(s, x, 216, .69)
         tens, ones = slates
-        s.add(*(bundle(x + .69 * 106 + 36 * (i - (tens - 1) / 2) - 8, 392, .44) for i in range(tens)))
+        s.add(*(bundle(x + .69 * 106 + 32 * (i - (tens - 1) / 2) - 12, 392, .41) for i in range(tens)))
         s.add(*(reed(x + .69 * 294 + 22 * (i - (ones - 1) / 2), 392, .62) for i in range(ones)))
         s.rect(x - 18, 296, .69 * 400 + 36, 112, 'none', DARK, 2.5, r=10)
         s.line(x + .69 * 200, 296, x + .69 * 200, 408, DARK, 2.5)
@@ -137,9 +147,9 @@ def draw(lang, t, num):
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#c3d2d8')
     s.rect(0, 330, 700, 100, '#98b87d')
-    roof_house(s, 70, 392, worth(WISH))
-    pour(s, 104, 50, 505)
-    s.add(guest('benno', 596, 396, 1.3, -1, -30))
+    roof_house(s, 52, 392, worth(WISH))
+    pour(s, 110, 26, 498)
+    s.add(guest('benno', 604, 396, 1.3, -1, -30))
     s.save('06', lang, t['whole'])
 
     # 7: now you
