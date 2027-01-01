@@ -7,7 +7,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from building import BOARD_EDGE, CREAM, INK, board, long_cat, pencil, ruler, site, string
+from building import BOARD_EDGE, CREAM, INK, long_cat, pencil, ruler, site, string
 from lane import guest, heap, heap_width, wall
 from sheet import Sheet, both
 
@@ -20,9 +20,9 @@ OLIVER, ALICE = 131, 118
 
 TEXT = {
     'en': dict(call='Two!', hole='Alice and Oliver stand before a wall, and a voice comes out of a hole', short='A red string lies on a ruler from 0 to 2', beard='William from near, with a very short red string in his beard', line='A red string lies along the white line from 0 to 200',
-               door='The red string with a stone hangs in the doorway from the top to the floor', rods='Two heaps of rods: five bundles of ten and nine rods, and five bundles of a hundred and nine rods', shake='William shakes his beard, and a short string and a pencil fall out', home='Alice stands beside a string that hangs from the height of her eyes to the floor'),
+               door='The red string with a stone hangs in the doorway, and the stone is just above the floor', rods='Two heaps of rods: five bundles of ten and nine rods, and five bundles of a hundred and nine rods', shake='William shakes his beard, and a short string and a pencil fall out', home='Two hands hold a red string beside Alice, one end on the floor and the knot at the height of her eyes'),
     'vi': dict(call='Hai!', hole='Alice và Oliver đứng trước bức tường, có tiếng gọi vọng ra từ một cái lỗ', short='Sợi dây đỏ nằm trên thước từ số 0 đến số 2', beard='Bác William nhìn gần, trong râu có một mẩu dây đỏ ngắn tí', line='Sợi dây đỏ nằm dọc vạch sơn trắng từ 0 đến 200',
-               door='Sợi dây đỏ buộc hòn đá treo trong khung cửa, từ trên xuống sát sàn', rods='Hai đống que: năm bó mười với chín que, và năm bó một trăm với chín que', shake='Bác William giũ râu, một mẩu dây và một cây bút chì rơi ra', home='Alice đứng cạnh sợi dây, sợi dây dài từ sàn lên ngang mắt cô bé'),
+               door='Sợi dây đỏ buộc hòn đá treo trong khung cửa, từ trên xuống sát sàn', rods='Hai đống que: năm bó mười với chín que, và năm bó một trăm với chín que', shake='Bác William giũ râu, một mẩu dây và một cây bút chì rơi ra', home='Hai bàn tay giữ sợi dây đỏ cạnh Alice, một đầu dây ở sàn, nút thắt ở ngang mắt cô bé'),
 }
 
 
@@ -80,8 +80,10 @@ def draw(lang, t, num):
     s.path(f'M{x} 262 q40 -28 76 -6 t{w - 76:.0f} -8 V{floor} H{x} Z', fill='#b7cf96')
     for a, b, c, d in ((x - 16, top - 16, 16, floor - top + 16), (x + w, top - 16, 16, floor - top + 16), (x - 16, top - 16, w + 32, 16)):
         s.rect(a, b, c, d, '#e0b878', BOARD_EDGE, 2.4)
-    string(s, f'M{x + 60} {top} V{floor - 16}')
-    s.add(f'<ellipse cx="{x + 60}" cy="{floor - 10}" rx="15" ry="10" fill="#9aa0a0" stroke="{INK}" stroke-width="2.4"/>')
+    string(s, f'M{x + 60} {top - 8} V{floor - 42}')                          # some of the string goes round the nail and round the stone
+    s.add(f'<circle cx="{x + 60}" cy="{top - 8}" r="6" fill="#c8321e" stroke="#7d1c10" stroke-width="2"/>')
+    s.add(f'<ellipse cx="{x + 60}" cy="{floor - 32}" rx="15" ry="11" fill="#9aa0a0" stroke="{INK}" stroke-width="2.4"/>')
+    string(s, f'M{x + 60} {floor - 44} V{floor - 20}', .8)
     s.add(guest('william', 180, 366, 1.6, 1, 50), kit.person('oliver', 530, 366, 1.6, -1, 10), kit.person('alice', 620, 366, 1.6, -1, -30))
     s.save('05', lang, t['door'])
 
@@ -107,13 +109,21 @@ def draw(lang, t, num):
 
     s = Sheet(700, 360)                                                          # 8: at home
     s.rect(0, 0, 700, 310, '#f3e4c8')
+    for a in range(50, 700, 100):
+        s.line(a, 0, a, 300, '#e4cfa6', 2.4)
     s.rect(0, 310, 700, 50, '#cfa673')
+    s.rect(0, 296, 700, 14, '#b98a50', BOARD_EDGE, 2)
     k, floor = 2.35, 330
     unit = k * 104 / ALICE
-    board(s, 250, floor - METRE * unit - 4, 24, 8, grain=False)
-    string(s, f'M262 {floor - METRE * unit} V{floor - 2}', 1.3)
-    s.add(kit.person('alice', 380, floor, k, -1, 28))
-    s.line(262, floor - METRE * unit, 340, floor - METRE * unit, '#8a6238', 2.4, dash='7 6')
+    knot = floor - METRE * unit
+    s.line(262, knot, 340, knot, '#8a6238', 2.4, dash='7 6')
+    string(s, f'M262 {knot - 22} V{floor - 4}', 1.3)
+    s.add(f'<circle cx="262" cy="{knot}" r="10" fill="#c8321e" stroke="#7d1c10" stroke-width="2.6"/>')
+    for hand, start in ((knot - 26, 172), (floor - 4, 214)):                      # the two hands of the one who helps
+        s.path(f'M-20 {start} L238 {hand:.0f}', stroke=INK, width=33, opacity=0)
+        s.path(f'M-20 {start} L238 {hand:.0f}', stroke='#8a5a83', width=28, opacity=0)
+        s.add(f'<circle cx="254" cy="{hand}" r="17" fill="{kit.SKIN}" stroke="{INK}" stroke-width="2.6"/>')
+    s.add(kit.person('alice', 380, floor, k, -1, -62))
     s.save('08', lang, t['home'])
 
 both(draw, TEXT)

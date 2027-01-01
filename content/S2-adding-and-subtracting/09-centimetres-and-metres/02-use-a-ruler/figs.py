@@ -47,7 +47,7 @@ def crayon(s, x1, x2, y, h=34):
     """A green crayon that lies flat, with its blunt end at x1 and its tip at x2."""
     s.poly([(x2 - 34, y - h * .36), (x2 - 4, y - 7), (x2, y), (x2 - 4, y + 7), (x2 - 34, y + h * .36)], '#4f9a56', INK, 2.4)
     s.rect(x1, y - h / 2, x2 - x1 - 34, h, '#5fb067', INK, 2.4, r=3)
-    s.rect(x1 + 26, y - h / 2 + 1.2, x2 - x1 - 86, h - 2.4, '#f4f0df', INK, 1.6)
+    s.rect(x1 + 26, y - h / 2 + 1.2, x2 - x1 - 86, h - 2.4, '#d3ebcb', INK, 1.6)
 
 
 def draw(lang, t, num):
@@ -127,7 +127,7 @@ def draw(lang, t, num):
 
     s = Sheet(700, 210)                                                          # 9: at home
     s.rect(0, 0, 700, 210, '#f3e4c8')
-    at = ruler(s, 50, 106, 40, 0, 15, h=66, size=22)
+    at = ruler(s, 50, 106, 40, 0, 15, h=66, size=22, zero=24)
     crayon(s, at(CRAYON[0]), at(CRAYON[1]), 80)
     s.save('09', lang, t['home'])
 
