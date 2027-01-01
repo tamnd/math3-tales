@@ -11,7 +11,7 @@ Now the tray lies on the long table in the hall, and the goose of the market lie
 
 ![What can you still see of the tray?](figs/01-en.svg)
 
-Only the column at the left is free. There are five nests in it. A label hangs on a string, and on it stands 35. That is how many nests the whole tray has.
+Only the column at the left is free. There are five nests in it. That is what Nora calls the round hollows. A label hangs on a string, and on it stands 35. That is how many nests the whole tray has.
 
 "And how many columns?" asks Alice.
 
@@ -21,7 +21,7 @@ Nobody looks under the goose. Oliver holds out a cabbage leaf to her. She eats i
 
 Can one find out how many columns there are, and leave the goose in peace?
 
-All columns of a tray have the same number of nests. So there are five in the first column, and five in each column that nobody can see. Oliver counts, and for each column he puts up one finger. Five, ten, fifteen, twenty, twenty-five. Now the hand is full.
+All columns of a tray have the same number of nests. So there are five in the first column, and five in each column that nobody can see. Oliver counts the nests aloud, and for each column he puts up one finger. Five, ten, fifteen, twenty, twenty-five. Now the hand is full.
 
 ![Has Oliver counted all the columns?](figs/02-en.svg)
 
@@ -39,7 +39,7 @@ The goose gets up. Perhaps she has waited for this, and perhaps her foot has gon
 
 ![Count the columns. Was Oliver right?](figs/04-en.svg)
 
-There are seven columns. The goose walks once round the whole tray. Then she sits down again, but the other way round.
+There are seven columns. The goose walks once round the whole tray. Then she sits down again, but the other way round. The tray has not moved. Its red dot is still in the same corner.
 
 ![Now you see only the row at the top. How many rows does the whole tray have?](figs/05-en.svg)
 
@@ -51,20 +51,19 @@ Alice goes on all the same. Twenty-one, twenty-eight, thirty-five. That makes fi
 
 "It is the same tray," says Oliver.
 
-It is the same tray, and it has the same three numbers. The goose can sit on it as she likes. She can hide only one of them, and the other two give it away.
+It is the same tray, and it has the same three numbers. The goose can sit on it as she likes. As long as she hides only one of them, the other two give it away.
 
 Alice cuts a card with three corners. At the top she writes the whole tray, and below she writes the five and the seven.
 
 ![Put your thumb on one of the numbers. Can the other two tell you what it is?](figs/06-en.svg)
 
-There are four facts on this small card.
+Then they read the card aloud, by turns. Alice says 7 × 5 = 35 and points at the seven columns. Oliver says 5 × 7 = 35 and points at the five rows.
 
-| The fact | What it says about the tray |
-| --- | --- |
-| 7 × 5 = 35 | seven columns with five nests in each |
-| 5 × 7 = 35 | five rows with seven nests in each |
-| 35 ÷ 5 = 7 | five in each column, so there are seven columns |
-| 35 ÷ 7 = 5 | seven in each row, so there are five rows |
+"Thirty-five divided by five is seven," says Alice.
+
+"Thirty-five divided by seven is five," says Oliver.
+
+That makes four facts, and only three numbers are on the card.
 
 ::: {.verse}
 **Under the Goose**
@@ -79,15 +78,15 @@ There are four facts on this small card.
 
 In the evening the goose gets up once more. She shakes herself and walks out to her goslings. But the tray is not as empty as before.
 
-![What does the label say about this?](figs/07-en.svg)
+![What is new on the tray?](figs/07-en.svg)
 
-The label says only how many nests there are. Nora looks at the tray for a long time.
+The label says nothing about an egg. It says only how many nests there are. Nora looks at the tray for a long time.
 
 "So *that* is what it is for," she says.
 
 ## Now you
 
-You need beans, a cloth and a piece of paper. And you need somebody who hides the beans for you.
+You need about 30 beans, a cloth and a piece of paper. And you need somebody who hides the beans for you.
 
 ![What do you know, and what are you looking for?](figs/08-en.svg)
 
@@ -102,6 +101,13 @@ You need beans, a cloth and a piece of paper. And you need somebody who hides th
 > Each division is a question about a multiplication. 35 ÷ 5 asks: how many fives make 35? Look for it in the table of five.
 
 The three numbers 5, 7 and 35 belong together, and their four facts are a **fact family**.
+
+| The fact | What it says about the tray |
+| --- | --- |
+| 7 × 5 = 35 | seven columns with five nests in each |
+| 5 × 7 = 35 | five rows with seven nests in each |
+| 35 ÷ 5 = 7 | five in each column, so there are seven columns |
+| 35 ÷ 7 = 5 | seven in each row, so there are five rows |
 
 ## Think about it
 

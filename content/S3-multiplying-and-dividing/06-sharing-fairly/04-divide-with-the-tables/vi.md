@@ -7,11 +7,11 @@ by: "Cô Nora, thợ mộc"
 
 Cô thợ mộc Nora bao giờ cũng hỏi món đồ dùng để làm gì rồi mới làm. Thế mà sáng nay cô lại đóng một chiếc khay chẳng ai đặt.
 
-Bây giờ chiếc khay nằm trên cái bàn dài trong chợ, còn cô ngỗng của chợ thì nằm trên chiếc khay. Cô xòe rộng cả hai cánh.
+Bây giờ chiếc khay nằm trên cái bàn dài trong chợ, còn cô ngỗng của chợ thì nằm trên chiếc khay. Ngỗng ta xòe rộng cả hai cánh.
 
 ![Em còn nhìn thấy những gì của chiếc khay?](figs/01-vi.svg)
 
-Chỉ có cột dọc bên trái là chưa bị che. Cột ấy có năm ổ. Một tấm nhãn buộc bằng dây, trên nhãn ghi 35. Đó là số ổ của cả chiếc khay.
+Chỉ có cột dọc bên trái là chưa bị che. Cột ấy có năm ổ. Cô Nora gọi những chỗ tròn lõm xuống như thế là ổ. Có một tấm nhãn buộc dây, trên ghi số 35. Đó là số ổ của cả chiếc khay.
 
 "Thế có mấy cột ạ?" Alice hỏi.
 
@@ -21,13 +21,13 @@ Chẳng ai dám nhìn dưới bụng ngỗng. Oliver chìa ra một lá bắp c�
 
 Có cách nào biết được số cột mà không phải làm phiền cô ngỗng không?
 
-Trên một chiếc khay, cột nào cũng có số ổ bằng nhau. Cột đầu có năm ổ thì mỗi cột đang bị che cũng có năm ổ. Oliver đếm, cứ thêm một cột cậu lại giơ một ngón tay. Năm, mười, mười lăm, hai mươi, hai mươi lăm. Một bàn tay đã giơ hết ngón.
+Trên một chiếc khay, cột nào cũng có số ổ bằng nhau. Cột đầu có năm ổ thì mỗi cột đang bị che cũng có năm ổ. Oliver đếm to số ổ, cứ thêm một cột cậu lại giơ một ngón tay. Năm, mười, mười lăm, hai mươi, hai mươi lăm. Một bàn tay đã giơ hết ngón.
 
 ![Oliver đã đếm hết các cột chưa?](figs/02-vi.svg)
 
 "Năm cột," cậu nói. Rồi cậu nhìn lại tấm nhãn. Hai mươi lăm chưa phải là ba mươi lăm. Dưới bụng ngỗng vẫn còn khay, mà bàn tay bên kia của cậu cũng vẫn còn ngón.
 
-*Mỗi cột năm, cho đến ba mươi lăm.*
+*Mỗi cột năm ổ, đếm đến ba mươi lăm.*
 
 Ba mươi. Ba mươi lăm.
 
@@ -39,7 +39,7 @@ Cô ngỗng đứng dậy. Có thể cô đợi đúng lúc này. Cũng có th�
 
 ![Em đếm số cột đi. Oliver nói có đúng không?](figs/04-vi.svg)
 
-Đúng là bảy cột. Cô ngỗng đi một vòng quanh chiếc khay. Rồi cô lại ngồi xuống, nhưng lần này ngồi xoay ngang.
+Đúng là bảy cột. Cô ngỗng đi một vòng quanh chiếc khay. Rồi cô lại ngồi xuống, nhưng lần này quay đầu về phía ngược lại. Chiếc khay vẫn nằm yên, chấm đỏ vẫn ở góc cũ.
 
 ![Bây giờ em chỉ thấy hàng ngang trên cùng. Cả chiếc khay có mấy hàng ngang?](figs/05-vi.svg)
 
@@ -51,43 +51,42 @@ Alice vẫn cứ đếm tiếp. Hai mươi mốt, hai mươi tám, ba mươi lă
 
 "Vẫn là cái khay ấy mà," Oliver nói.
 
-Vẫn là chiếc khay ấy, và vẫn là ba con số ấy. Cô ngỗng thích ngồi kiểu nào cũng được. Cô chỉ che được một số, còn hai số kia sẽ mách cho ta biết.
+Vẫn là chiếc khay ấy, và vẫn là ba con số ấy. Cô ngỗng thích ngồi kiểu nào cũng được. Cô che mất một số thì hai số kia sẽ mách cho ta biết.
 
 Alice cắt một tấm thẻ ba góc. Góc trên cô bé ghi số ổ của cả khay, hai góc dưới ghi số năm và số bảy.
 
 ![Em lấy ngón tay cái che một số. Hai số còn lại có mách được số ấy không?](figs/06-vi.svg)
 
-Trên tấm thẻ nhỏ này có tới bốn phép tính.
+Rồi hai bạn thay nhau đọc tấm thẻ. Alice đọc 5 × 7 = 35 và chỉ vào bảy cột dọc. Oliver đọc 7 × 5 = 35 và chỉ vào năm hàng ngang.
 
-| Phép tính | Nói gì về chiếc khay |
-| --- | --- |
-| 5 × 7 = 35 | mỗi cột năm ổ, có bảy cột |
-| 7 × 5 = 35 | mỗi hàng bảy ổ, có năm hàng |
-| 35 : 5 = 7 | mỗi cột năm ổ thì có bảy cột |
-| 35 : 7 = 5 | mỗi hàng bảy ổ thì có năm hàng |
+"Ba mươi lăm chia cho năm bằng bảy," Alice nói.
+
+"Ba mươi lăm chia cho bảy bằng năm," Oliver nói.
+
+Trên tấm thẻ chỉ có ba số, thế mà đọc ra được bốn phép tính.
 
 ::: {.verse}
 **Dưới bụng ngỗng**
 
 | Ngỗng ngồi kín cả chiếc khay,
-| Hở ra một cột, đếm ngay năm lần.
-| Mỗi cột năm ổ, đếm dần,
-| Ba mươi lăm đến thì dừng lại thôi.
-| Bảy ngón tay đã giơ rồi:
-| Khay này bảy cột, ngỗng ngồi cứ ngồi.
+| Hở ra một cột, thấy ngay năm rồi.
+| Thêm năm, cứ thế thêm thôi,
+| Ba mươi lăm đúng, tay tôi dừng liền.
+| Nhìn tay, bảy ngón giơ lên:
+| Khay này bảy cột, chớ quên, ngỗng à!
 :::
 
 Chiều tối, cô ngỗng lại đứng dậy. Cô rũ lông, rồi đi ra sân với đàn con. Nhưng chiếc khay không còn trống như trước.
 
-![Tấm nhãn có nói gì về thứ này không?](figs/07-vi.svg)
+![Trên khay vừa có thêm cái gì?](figs/07-vi.svg)
 
-Tấm nhãn chỉ ghi có bao nhiêu ổ thôi. Cô Nora đứng nhìn chiếc khay rất lâu.
+Tấm nhãn chỉ ghi có bao nhiêu ổ, chẳng nói gì đến trứng. Cô Nora đứng nhìn chiếc khay rất lâu.
 
 "À, thì ra chiếc khay dùng để làm *việc này*," cô nói.
 
 ## Đến lượt em
 
-Em cần một ít hạt đậu, một tấm khăn và một mẩu giấy. Em cần thêm một người giấu đậu cho em.
+Em cần khoảng 30 hạt đậu, một tấm khăn và một mẩu giấy. Em cần thêm một người giấu đậu cho em.
 
 ![Em đã biết những gì, và em phải tìm cái gì?](figs/08-vi.svg)
 
@@ -103,6 +102,13 @@ Em cần một ít hạt đậu, một tấm khăn và một mẩu giấy. Em c�
 
 Ba số 5, 7 và 35 đi với nhau, và bốn phép tính của chúng là bốn **phép tính cùng nhà**.
 
+| Phép tính | Nói gì về chiếc khay |
+| --- | --- |
+| 5 × 7 = 35 | mỗi cột năm ổ, có bảy cột |
+| 7 × 5 = 35 | mỗi hàng bảy ổ, có năm hàng |
+| 35 : 5 = 7 | mỗi cột năm ổ thì có bảy cột |
+| 35 : 7 = 5 | mỗi hàng bảy ổ thì có năm hàng |
+
 ## Thử nghĩ xem
 
 1. Một chiếc khay có 20 ổ, mỗi cột 4 ổ. Khay ấy có mấy cột?
@@ -115,7 +121,7 @@ Ba số 5, 7 và 35 đi với nhau, và bốn phép tính của chúng là bốn
 
 ## Dành cho người lớn
 
-**Ý chính.** Gặp phép chia, bé không cần lần nào cũng chia lại từ đầu. Đáp số đã nằm sẵn trong bảng nhân. 35 : 5 là đi tìm thừa số còn thiếu: 5 được lấy mấy lần thì được 35. Vậy học một phép nhân là được thêm luôn hai phép chia, và số thứ phải học ít hơn ta tưởng.
+**Ý chính.** Gặp phép chia, bé không cần lần nào cũng chia lại từ đầu. Đáp số đã nằm sẵn trong bảng nhân. 35 : 5 là đi tìm thừa số chưa biết: 5 được lấy mấy lần thì được 35. Vậy học một phép nhân là được thêm luôn hai phép chia, và phải học ít hơn ta tưởng. "Phép tính cùng nhà" là tên gọi riêng của bộ sách này, ở trường thầy cô có thể gọi khác.
 
 **Khi bé nhầm.** Có thể bé dừng lại khi giơ hết một bàn tay, hoặc trả lời 25 vì đó là số vừa đọc. Hãy hỏi: "Trên nhãn ghi bao nhiêu? Đã đến số ấy chưa?" Cũng có thể bé lẫn hai thứ với nhau. Số ngón tay là số cột, còn số đọc lên là số ổ.
 

@@ -59,10 +59,10 @@ def bean(x, y, turn=0):
 
 TEXT = {
     'en': dict(sits='The goose sits on a tray, seen from above, with both wings spread. One sees only the column at the left, five nests, and a label with 35', hand='Five fingers, and above them the numbers 5, 10, 15, 20 and 25. Beside the hand lies the label 35', hands='Five fingers and two more fingers, with the numbers from 5 to 35 above them',
-               open='The tray without the goose: five rows with seven nests in each', turned='The goose sits across the tray. One sees only the row at the top, seven nests, and the label 35', card='A card with three corners: 35 at the top, 5 and 7 below', egg='One large egg lies in a nest of the tray, and the other nests are empty',
+               open='The tray without the goose: five rows with seven nests in each', turned='The goose sits on the tray the other way round. One sees only the row at the top, seven nests, and the label 35', card='A card with three corners: 35 at the top, 5 and 7 below', egg='One large egg lies in a nest of the tray, and the other nests are empty',
                home='A cloth lies over rows of beans. One sees a column of four beans, and a paper with the number 24'),
     'vi': dict(sits='Cô ngỗng ngồi trên chiếc khay, nhìn từ trên xuống, hai cánh xòe rộng. Chỉ còn thấy cột dọc bên trái có năm ổ và tấm nhãn ghi 35', hand='Năm ngón tay, bên trên ghi các số 5, 10, 15, 20, 25. Cạnh bàn tay có tấm nhãn ghi 35', hands='Năm ngón tay và thêm hai ngón tay nữa, bên trên ghi các số từ 5 đến 35',
-               open='Chiếc khay không có cô ngỗng: năm hàng ngang, mỗi hàng bảy ổ', turned='Cô ngỗng ngồi xoay ngang khay. Chỉ còn thấy hàng ngang trên cùng có bảy ổ và tấm nhãn ghi 35', card='Tấm thẻ ba góc: số 35 ở trên, số 5 và số 7 ở dưới', egg='Một quả trứng to nằm trong một ổ của chiếc khay, các ổ khác không có gì',
+               open='Chiếc khay không có cô ngỗng: năm hàng ngang, mỗi hàng bảy ổ', turned='Cô ngỗng ngồi quay đầu về phía ngược lại. Chỉ còn thấy hàng ngang trên cùng có bảy ổ và tấm nhãn ghi 35', card='Tấm thẻ ba góc: số 35 ở trên, số 5 và số 7 ở dưới', egg='Một quả trứng to nằm trong một ổ của chiếc khay, các ổ khác không có gì',
                home='Tấm khăn phủ lên mấy hàng đậu. Chỉ còn thấy một cột bốn hạt đậu và mẩu giấy ghi số 24'),
 }
 
@@ -113,7 +113,7 @@ def draw(lang, t, num):
     board(s)
     s.save('04', lang, t['open'])
 
-    # 5: now she sits across the tray, and only the first row can be seen
+    # 5: now she sits the other way round, and only the first row can be seen
     s = Sheet(700, 530)
     cloth(s)
     at = board(s)
