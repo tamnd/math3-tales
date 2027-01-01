@@ -91,7 +91,7 @@ Kim dài ở số 3 là **15 phút**, ở số 6 là **30 phút**, hay **rưỡi
 
 ## Dành cho người lớn
 
-**Ý chính.** "3 giờ 15 phút" gọi tên giờ đã bắt đầu, còn "4 giờ kém 15 phút" gọi tên giờ sắp tới. Vì vậy bé nghe thấy số 4 trong khi đồng hồ vẫn chưa tới 4 giờ. Muốn biết chắc thì nhìn kim ngắn: nó đứng ngay trước số 4. Lúc ấy cũng là 3 giờ 45 phút.
+**Ý chính.** "3 giờ 15 phút" gọi tên giờ đã bắt đầu, còn "4 giờ kém 15 phút" gọi tên giờ sắp tới. Vì vậy bé nghe thấy số 4 trong khi đồng hồ vẫn chưa tới 4 giờ. Muốn biết chắc thì nhìn kim ngắn: kim ấy đứng ngay trước số 4. Lúc ấy cũng là 3 giờ 45 phút.
 
 **Khi bé nhầm.** Nghe 4 giờ kém 15, bé có thể xếp thành 4 giờ 45 phút. Kim dài đã đúng, nên hãy khen số 9 trước rồi hỏi về kim ngắn: "Kim ngắn đã qua số 4, hay còn đang đi tới?"
 
