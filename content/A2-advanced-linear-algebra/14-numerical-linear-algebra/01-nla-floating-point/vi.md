@@ -17,34 +17,34 @@ Các bánh răng quay, máy nghĩ một lát rồi hiện ra $0{,}333$. Cô nhâ
 
 Trong ô kính có ba bánh số cho ba chữ số, và một bánh thứ tư nhỏ hơn cho biết dấu phẩy nằm ở đâu. Nhờ vậy máy hiện được $1230$, $12{,}3$ và $0{,}0123$, nhưng không hiện được $1234$. Lúc nào cũng chỉ có ba chữ số, còn dấu phẩy thì trôi lên trôi xuống giữa chúng. Vì thế người ta gọi những số như vậy là số **dấu phẩy động**. Trên mặt đồng có khắc một quy tắc, và Alice đọc khe khẽ, vì ở dưới ấy ai cũng nói khẽ. *Hãy tính thật đúng. Rồi hiện số gần nhất vừa ô kính. Nếu hai số ở hai bên cách đều, hãy hiện số lớn hơn.* Cứ mỗi lần quay tay, máy làm tròn như thế một lần.
 
-![Hình 1. Số 1234 trong ô kính. Ba chữ số ở lại, bánh nhỏ cho biết chúng đếm hàng chục, còn chữ số 4 bị rơi mất.](figs/01-vi.svg)
+![Hình 1. Số 1234 trong ô kính. Ba chữ số ở lại, bánh nhỏ cho biết đang đếm bằng chục, còn chữ số 4 bị rơi mất.](figs/01-vi.svg)
 
-| Số thật | Ô kính hiện | Phần bị mất | Phần bị mất so với số thật |
+| Số thật | Ô kính hiện | Lệch đi | So với số thật |
 |---|---:|---:|---:|
 | $\frac13$ | 0,333 | 0,00033 | 0,10 % |
 | $\frac23$ | 0,667 | 0,00033 | 0,05 % |
 | 1234 | 1230 | 4 | 0,32 % |
 | 0,04567 | 0,0457 | 0,00003 | 0,07 % |
 
-Có số mất bốn ki-lô-gam, có số chỉ mất ba phần trăm nghìn. Vậy mà ở cột cuối, số nào cũng khiêm tốn: chưa số nào mất tới nửa phần trăm. Có phải nhờ may không?
+Có số lệch hẳn bốn ki-lô-gam, có số chỉ lệch $0{,}00003$. Vậy mà ở cột cuối, số nào cũng khiêm tốn: chưa số nào lệch tới nửa phần trăm. Có phải nhờ may không?
 
 ## Vẫn cây thước ấy, dài ngắn khác nhau
 
 Giữa $1$ và $10$, máy biết $1{,}00$, $1{,}01$, $1{,}02$ và cứ thế, mỗi vạch cách nhau $0{,}01$. Giữa $10$ và $100$, các vạch cách nhau $0{,}1$. Giữa $100$ và $1000$, chúng cách nhau $1$, còn trên $1000$ là $10$. Vẫn là một cây thước, chỉ những con số ghi trên đó thay đổi.
 
-![Hình 2. Ba lần cùng một cây thước. Số càng lớn thì hai vạch cạnh nhau càng cách xa.](figs/02-vi.svg)
+![Hình 2. Một cây thước, ba lần ghi số. Bên trái là đoạn đầu của mỗi cây, nhìn qua kính lúp: mỗi vạch ở đó là một số mà máy có.](figs/02-vi.svg)
 
-Một số thật rơi vào giữa hai vạch thì cách vạch gần nhất nhiều lắm là nửa khoảng. Ở đầu mỗi cây thước, khoảng ấy bằng một phần trăm của số đang đo, càng về cuối thì càng nhỏ hơn một phần trăm. Vậy máy làm mất nhiều nhất là nửa phần trăm của con số, dù nó đang cân cả cái thang máy hay chỉ một con bọ chét. Chẳng có gì là may ở đây.
+Số thật rơi vào giữa hai vạch thì cách vạch gần nhất nhiều lắm là một nửa khoảng cách giữa hai vạch. Ở đầu mỗi cây thước, hai vạch cách nhau đúng một phần trăm của số đang đo. Càng về cuối, khoảng cách ấy so với số đang đo càng nhỏ. Vậy máy làm con số lệch đi nhiều nhất là nửa phần trăm, dù nó đang cân cả cái thang máy hay chỉ một con bọ chét. May rủi chẳng dính gì vào đây.
 
 Khoảng cách từ $1$ đến số kế tiếp mà máy có gọi là **epsilon máy**, ký hiệu $\varepsilon$. Ở đây $\varepsilon=0{,}01$. Một nửa của nó là **đơn vị làm tròn** $u$, và ở đây $u=0{,}005$. Nếu kết quả đúng của một lần quay là $x$ thì ô kính hiện
 
 $$x\,(1+\delta),\qquad \lvert\delta\rvert\le u.$$
 
-Số $\delta$ nhỏ xíu ấy là phần bị mất. Với một phần ba, nó bằng $-0{,}001$, vì $\frac13\cdot0{,}999=0{,}333$. Máy tính điện tử cũng làm như vậy, chỉ có ô kính dài hơn. Thường nó giữ $53$ chữ số $0$ và $1$, tức là gần bằng $16$ chữ số của ta. Epsilon của nó là $2^{-52}$, vào khoảng $2{,}2\cdot10^{-16}$.
+Số $\delta$ nhỏ xíu ấy cho biết con số đã lệch đi mấy phần. Với một phần ba, nó bằng $-0{,}001$, vì $\frac13\cdot0{,}999=0{,}333$. Máy tính điện tử cũng làm gần như vậy, chỉ có ô kính dài hơn. Thường nó giữ $53$ chữ số $0$ và $1$, tức là gần bằng $16$ chữ số của ta. Gặp hai số ở hai bên cách đều, nó thường lấy số tận cùng bằng $0$ chứ không lấy số lớn hơn như cỗ máy ở đây. Epsilon của nó là $2^{-52}$, vào khoảng $2{,}2\cdot10^{-16}$.
 
 ## Một trăm hộp chẳng nặng gì
 
-Giờ đến chuyện cái thang. Oliver được quay tay quay. Cậu bắt đầu bằng chiếc bánh xe, vì ở đó nó to nhất. Ô kính hiện $1000$. Cậu cộng một hộp. Tổng đúng là $1004$. Trong ô kính, hai số ở hai bên nó là $1000$ và $1010$, mà $1000$ thì gần hơn. Thế là máy hiện $1000$. Cậu cộng hộp tiếp theo.
+Giờ đến chuyện cái thang. Oliver được quay tay quay. Cậu bắt đầu bằng chiếc bánh xe, vì trong đám hàng trên sàn, nó to nhất. Ô kính hiện $1000$. Cậu cộng một hộp. Tổng đúng là $1004$. Trong ô kính, hai số ở hai bên nó là $1000$ và $1010$, mà $1000$ thì gần hơn. Thế là máy hiện $1000$. Cậu cộng hộp tiếp theo.
 
 ![Hình 3. Sau chiếc bánh xe, máy chỉ còn biết hàng chục. Số 1004 lùi về 1000.](figs/03-vi.svg)
 
@@ -56,9 +56,9 @@ Giờ đến chuyện cái thang. Oliver được quay tay quay. Cậu bắt đ�
 | 50 | 1200 | 1000 | 4 |
 | 100 | 1400 | 1000 | 4 |
 
-Lần nào máy cũng giữ đúng lời hứa: nó làm mất $4$ trong $1004$, tức là $0{,}4$ phần trăm. Chỉ có điều nó làm mất như thế một trăm lần, và lần nào cũng mất về cùng một phía. Bác Gilmirk nhìn ô kính, thấy $1000$ nhỏ hơn $1200$, bèn rung chuông. Thang máy đứng yên. Bác rung thêm một hồi to hơn chút nữa, phòng khi thang nghe chưa rõ.
+Lần nào máy cũng giữ đúng lời hứa: nó chỉ hụt $4$ trên $1004$, tức là $0{,}4$ phần trăm. Khổ nỗi nó hụt như thế một trăm lần, mà lần nào cũng hụt, chẳng lần nào dôi để bù lại. Bác Gilmirk nhìn ô kính, thấy $1000$ nhỏ hơn $1200$, bèn rung chuông. Thang máy đứng yên. Bác rung thêm một hồi to hơn chút nữa, phòng khi thang nghe chưa rõ.
 
-Oliver suy nghĩ rất cẩn thận. Thứ gì thêm vào mà chẳng thêm gì thì không nặng. Máy bảo thêm một hộp vào chẳng thêm gì cả. Vậy cậu sẽ tự vác các hộp lên cầu thang cho thang máy đỡ mệt. Cậu ôm một lần mười hộp.
+Oliver ngẫm nghĩ kỹ lắm. Thứ gì thêm vào mà chẳng thêm gì thì không nặng. Máy bảo thêm một hộp vào chẳng thêm gì cả. Vậy cậu sẽ tự vác các hộp lên cầu thang cho thang máy đỡ mệt. Cậu ôm một lần mười hộp.
 
 ::: {.verse}
 **Mười hộp nhẹ tênh**
@@ -69,9 +69,9 @@ Oliver suy nghĩ rất cẩn thận. Thứ gì thêm vào mà chẳng thêm gì 
 | Vẫn một nghìn, lạ sao!
 |
 | Oliver ôm mười hộp
-| Định leo hết cầu thang.
-| Mới lên được hai bậc
-| Đã ngồi phịch giữa đàng.
+| Hăm hở lên cầu thang.
+| Mới leo được hai bậc
+| Đã ngồi phịch, ngỡ ngàng.
 |
 | Bốn cân thì máy bỏ,
 | Bỏ một trăm lần liền.
@@ -83,7 +83,7 @@ Trong lúc đó, Alice đã xóa ô kính và cộng các hộp trước. $4$, $
 
 ![Hình 4. Cũng một trăm hộp ấy, cộng sau bánh xe và cộng trước bánh xe. Đường đứt nét là mức mà thang chở được.](figs/04-vi.svg)
 
-Máy làm mất một phần của con số đang nằm trong ô kính. Vậy ô kính còn thấp thì mất còn ít. Nếu các số đều dương, hãy cho những số nhỏ vào trước. Đó là một thói quen tốt chứ chưa phải lời bảo đảm, nhưng nó chẳng tốn gì cả.
+Mỗi lần quay, máy chỉ có thể làm mất một phần của con số đang nằm trong ô kính. Con số ấy còn nhỏ thì phần mất cũng nhỏ. Nếu các số đều dương, hãy cho những số nhỏ vào trước. Đó là một thói quen tốt, tuy chưa phải lời bảo đảm.
 
 ## Mỗi cửa một con dấu
 
@@ -91,7 +91,7 @@ Tệ nhất thì có thể tệ đến đâu? Hãy coi mỗi phép cộng là m�
 
 ![Hình 5. Bốn số và ba cửa. Mỗi cửa đóng dấu lên tất cả những gì đi qua nó.](figs/05-vi.svg)
 
-Sau $n$ con dấu, con số đã bị nhân với $n$ thừa số như vậy. Tích của chúng lệch khỏi $1$ được bao xa? Xét phía dưới trước: mỗi con dấu lấy đi nhiều nhất phần $u$ của cái đang còn, mà phần ấy không lớn hơn $u$ của số ban đầu. Vậy ít nhất còn lại $1-nu$. Giờ đến phía trên: $(1+u)(1-u)=1-u^2$ nhỏ hơn $1$, nên $1+u$ nhỏ hơn $\frac1{1-u}$. Vậy $n$ con dấu làm tăng nhiều nhất là $\frac1{(1-u)^n}$ lần, và số này không quá $\frac1{1-nu}$. Miễn là $nu$ nhỏ hơn $1$, tích ấy bằng $1+\theta$ với
+Sau $n$ con dấu, con số đã bị nhân với $n$ thừa số như vậy. Tích của chúng lệch khỏi $1$ được bao xa? Xét phía dưới trước: mỗi con dấu lấy đi nhiều nhất $u$ lần số đang còn, tức là không quá $u$ lần số ban đầu. Vậy ít nhất còn lại $1-nu$. Giờ đến phía trên: $(1+u)(1-u)=1-u^2$ nhỏ hơn $1$, nên $1+u$ nhỏ hơn $\frac1{1-u}$. Vậy $n$ con dấu làm tăng nhiều nhất là $\frac1{(1-u)^n}$ lần, và số này không quá $\frac1{1-nu}$. Miễn là $nu$ nhỏ hơn $1$, tích ấy bằng $1+\theta$ với
 
 $$\lvert\theta\rvert\le\frac{nu}{1-nu}.$$
 
@@ -103,27 +103,27 @@ $$\lvert\theta\rvert\le\frac{nu}{1-nu}.$$
 
 Với $n=10$, đó là $0{,}05$ chia cho $0{,}95$. Với $n=100$, đó là $0{,}5$ chia cho $0{,}5$, nghĩa là tổng có thể sai một lượng lớn bằng chính nó. Tức là $29$ phần trăm mà bác Gilmirk vừa bị mất vẫn còn nằm trong mức cho phép.
 
-Khi một tấm biển tác dụng lên một cú đẩy, mỗi số trong đáp án cũng là một tổng như vậy: một hàng nhân với một cột. Mỗi tích bị đóng một con dấu lúc được nhân ra, rồi nhiều nhất $n-1$ con dấu nữa lúc cộng. Vậy với $n$ số hạng, chặn cũ vẫn dùng được: sai số không quá $\frac{nu}{1-nu}$ lần tổng độ lớn của các tích, tất cả đều tính không kể dấu.
+Các cỗ máy ở Xưởng Tối sống nhờ những tổng như vậy. Máy nào cũng có một tấm biển, tức là một bảng số. **Cú đẩy** là dãy số ta đặt lên các mặt số của máy. Muốn có một con số của kết quả, ta lấy một hàng trên tấm biển, nhân từng số trong hàng với số ở mặt số tương ứng, rồi cộng các tích lại. Mỗi tích bị đóng một con dấu lúc được nhân ra, rồi nhiều nhất $n-1$ con dấu nữa lúc cộng. Vậy với $n$ số hạng, chặn trên vừa rồi vẫn dùng được: sai số không quá $\frac{nu}{1-nu}$ lần tổng độ lớn của các tích, tất cả đều tính không kể dấu.
 
 ## Phép trừ hay mách lẻo
 
-Vì sao phải bỏ dấu đi? Trong góc còn hai chiếc bánh xe nữa đang đợi, một chiếc $1234$ ki-lô-gam, một chiếc $1226$. Chiếc thứ nhất nặng hơn bao nhiêu? Máy ghi cả hai là $1230$, trừ đi, rồi hiện $0$. Đáp án đúng là $8$.
+Vì sao phải bỏ dấu đi? Trong góc còn hai chiếc bánh xe nữa đang đợi, một chiếc $1234$ ki-lô-gam, một chiếc $1226$. Chiếc thứ nhất nặng hơn bao nhiêu? Máy ghi cả hai là $1230$, trừ đi, rồi hiện $0$. Hiệu đúng phải là $8$.
 
 ![Hình 6. Phép trừ bỏ đi những chữ số giống nhau. Phần còn lại thì đã mất từ trước.](figs/06-vi.svg)
 
-Bản thân phép trừ chẳng có tội gì, vì $1230-1230$ đúng bằng $0$. Con số $8$ đã mất từ lúc hai chiếc bánh xe được ghi vào ô kính. Phép trừ chỉ dọn đi mọi thứ giống nhau và chắc chắn, để lộ ra phần còn lại. Người ta gọi đó là sự **triệt tiêu**. Một mẩu nhỏ của số lớn, đến lúc ấy, bỗng là toàn bộ một số nhỏ.
+Bản thân phép trừ chẳng có tội gì, vì $1230-1230$ đúng bằng $0$. Con số $8$ đã mất từ lúc hai chiếc bánh xe được ghi vào ô kính. Phép trừ chỉ dọn đi mọi thứ giống nhau và chắc chắn, để lộ ra phần còn lại. Người ta gọi đó là sự **triệt tiêu**. Sai $4$ thì nhỏ so với $1230$, nhưng so với hiệu đúng là $8$ thì lớn lắm.
 
-Đôi khi có đường khác để đi. Với $101^2-100^2$, máy làm tròn $10201$ thành $10200$, trừ $10000$, rồi hiện $200$. Nhưng số ấy cũng là $(101-100)(101+100)=1\cdot201$, và cách này thì máy hiện đúng, chẳng mất gì. Hai cách tính bằng nhau trên giấy chưa chắc đã bằng nhau trong ô kính.
+Đôi khi có đường khác để đi. Với $101^2-100^2$, máy làm tròn $10201$ thành $10200$, trừ $10000$, rồi hiện $200$. Nhưng số ấy cũng là $(101-100)(101+100)=1\cdot201$, và tính theo cách này thì máy hiện đúng, chẳng mất gì.
 
 ## Chiếc bánh xe 996 ki-lô-gam
 
 "Thế là nó tính sai rồi," bác Gilmirk nói và vỗ vỗ cỗ máy, vì lỗi có phải của nó đâu.
 
-Giáo sư Abel gấp tờ báo lại. Ông hỏi: đáp án đầu tiên, con số $1000$ sau khi cộng một hộp, sẽ là đúng nếu bánh xe nặng bao nhiêu? Alice làm phép trừ. Bánh xe nặng $996$ ki-lô-gam thì máy đúng đến từng gam, vì $996+4=1000$. Mà có ai cân chiếc bánh xe kỹ đến thế đâu. Xưởng đúc viết số $1000$ lên đó bằng phấn, và cục phấn cũng khá to.
+Giáo sư Abel gấp tờ báo lại. Ông hỏi: muốn cho kết quả đầu tiên, con số $1000$ sau khi cộng một hộp, là đúng thì bánh xe phải nặng bao nhiêu? Alice làm phép trừ. Bánh xe nặng $996$ ki-lô-gam thì máy đúng đến từng gam, vì $996+4=1000$. Mà có ai cân chiếc bánh xe kỹ đến thế đâu. Xưởng đúc viết số $1000$ lên đó bằng phấn, và cục phấn cũng khá to.
 
-Sau một trăm hộp thì chuyện đã khác. Muốn đáp án ấy đúng, bánh xe chỉ được nặng $600$ ki-lô-gam, mà chẳng cục phấn nào to đến vậy.
+Sau một trăm hộp thì chuyện đã khác. Muốn kết quả ấy đúng, bánh xe chỉ được nặng $600$ ki-lô-gam, mà chẳng cục phấn nào to đến vậy.
 
-Alice hà hơi lên ô cửa của buồng báo hiệu rồi lấy ngón tay viết lên đó một câu hỏi. Một đáp án sai với câu hỏi của mình, nhưng lại đúng hoàn toàn với câu hỏi ngay bên cạnh, thì sai đến mức nào?
+Alice hà hơi lên ô cửa của buồng báo hiệu rồi lấy ngón tay viết lên đó một câu hỏi. Một câu trả lời sai với câu hỏi của mình, nhưng lại đúng hoàn toàn với câu hỏi ngay bên cạnh, thì sai đến mức nào?
 
 ## Con đường đã đi
 
@@ -136,8 +136,8 @@ Máy giữ ba chữ số, nên mỗi lần quay tay, kết quả lệch đi nhi�
 
 | Số bé vào trước nhé,
 | Lúc tổng còn chưa cao.
-| Đợi số to ngồi sẵn,
-| Số bé mất lúc nào.
+| Số to ngồi vào trước
+| Thì số bé chen sao?
 |
 | Hai số gần như một,
 | Trừ nhau, nhớ coi chừng:
@@ -159,7 +159,7 @@ Máy giữ ba chữ số, nên mỗi lần quay tay, kết quả lệch đi nhi�
 >
 > $$\lvert\hat s-s\rvert\le\frac{nu}{1-nu}\,\bigl(\lvert x_1y_1\rvert+\cdots+\lvert x_ny_n\rvert\bigr).$$
 
-Chiếc mũ trên $\hat s$ có nghĩa là "theo như máy hiện", còn $s$ là tổng đúng $x_1y_1+\cdots+x_ny_n$. Số $\delta$ nhỏ là phần mà một lần quay tay làm mất đi hay thêm vào, còn $\theta$ là phần tích lại sau nhiều lần. Nếu các tích không triệt tiêu nhau thì ngoặc lớn chẳng lớn hơn $s$ bao nhiêu, và kết quả tốt. Nếu chúng triệt tiêu nhau thì ngoặc lớn hơn $s$ rất nhiều, và chặn này có thể chẳng còn giá trị gì.
+Chiếc mũ trên $\hat s$ có nghĩa là "theo như máy hiện", còn $s$ là tổng đúng $x_1y_1+\cdots+x_ny_n$. Số $\delta$ nhỏ là phần mà một lần quay tay làm mất đi hay thêm vào, còn $\theta$ là phần tích lại sau nhiều lần. Nếu các tích không triệt tiêu nhau thì ngoặc lớn chẳng lớn hơn $s$ bao nhiêu, và kết quả tốt. Nếu chúng triệt tiêu nhau thì ngoặc lớn hơn $s$ rất nhiều, và chặn trên này có thể chẳng còn giá trị gì.
 
 Còn một cách đọc nữa. Hãy trao thừa số $1+\theta$ của mỗi tích cho số $y$ trong tích ấy. Khi đó $\hat s$ là tổng đúng hoàn toàn của những số $y$ đã xê dịch một chút. Chiếc bánh xe $996$ ki-lô-gam chính là như vậy.
 
@@ -168,8 +168,8 @@ Còn một cách đọc nữa. Hãy trao thừa số $1+\theta$ của mỗi tíc
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Dấu phẩy động | Ba bánh số và một bánh nhỏ cho dấu phẩy | Chứa số khổng lồ và số tí hon trong cùng một ô kính |
-| $\varepsilon$ và $u$ | Một cây thước, ghi những con số khác nhau | Nói được một phép tính làm mất nhiều nhất bao nhiêu |
-| $1+\delta$ | Con dấu ở mỗi cửa | Theo dõi sai số qua một tổng dài |
+| $\varepsilon$ và $u$ | Một cây thước, ghi những con số khác nhau | Biết một phép tính làm con số lệch đi nhiều nhất bao nhiêu |
+| $1+\delta$ | Con dấu ở mỗi cửa | Lần theo sai số qua một tổng dài |
 | Số nhỏ vào trước | Các hộp đi trước bánh xe | Bớt mất mát khi cộng các số dương |
 | Triệt tiêu | Hai bánh xe cùng ghi 1230 | Biết một sai số cũ lộ ra ở đâu |
 
@@ -179,10 +179,10 @@ Máy tính điện tử có ô kính dài hơn. Nhưng để dự báo thời ti
 
 1. Mỗi hộp nặng $6$ ki-lô-gam chứ không phải $4$, và Oliver lại bắt đầu bằng chiếc bánh xe. Sau một trăm hộp, ô kính hiện bao nhiêu, và tổng đúng là bao nhiêu?
 2. Một cỗ máy giữ hai chữ số. $\varepsilon$ và $u$ của nó bằng bao nhiêu? Nó hiện gì cho $\frac23\cdot3$, nếu nó tính $\frac23$ trước?
-3. Một chương trình cần tính $1-0{,}998$, trong đó $0{,}998$ là một kết quả của cỗ máy ba chữ số. Phép trừ này không mất gì. Vậy hiệu ấy vẫn có thể sai bao nhiêu phần trăm?
+3. Một chương trình cần tính $1-0{,}998$, trong đó $0{,}998$ là một kết quả của cỗ máy ba chữ số. Phép trừ này không mất gì. Vậy mà sai số vẫn có thể lớn đến bao nhiêu phần trăm của hiệu mà máy hiện?
 
 ::: {.answers}
-**Lời giải.** 1. $1006$ gần $1010$ hơn, rồi $1016$ thành $1020$, và cứ thế: mỗi hộp được tính là $10$. Ô kính hiện $2000$, còn tổng đúng là $1600$. Lần này máy hiện nhiều quá. 2. Sau $1$ là $1{,}1$, nên $\varepsilon=0{,}1$ và $u=0{,}05$. Máy ghi $\frac23$ là $0{,}67$. Ba lần số ấy là $2{,}01$, và máy hiện $2{,}0$. Hai sai số bù cho nhau, đó là nhờ may. 3. Số thật đứng sau $0{,}998$ có thể lệch đến $0{,}0005$, vì ở đó hai vạch cách nhau $0{,}001$. Hiệu là $0{,}002$, mà $0{,}0005$ là $25$ phần trăm của số ấy.
+**Lời giải.** 1. $1006$ gần $1010$ hơn, rồi $1016$ thành $1020$, và cứ thế: mỗi hộp được tính là $10$. Ô kính hiện $2000$, còn tổng đúng là $1600$. Lần này máy hiện nhiều quá. 2. Sau $1$ là $1{,}1$, nên $\varepsilon=0{,}1$ và $u=0{,}05$. Máy ghi $\frac23$ là $0{,}67$. Ba lần số ấy là $2{,}01$, và máy hiện $2{,}0$. Hai sai số bù cho nhau, đó là nhờ may. 3. Số thật đứng sau $0{,}998$ có thể lệch đến $0{,}0005$, vì ở đó hai vạch cách nhau $0{,}001$. Máy hiện $0{,}002$, mà $0{,}0005$ là $25$ phần trăm của hiệu được hiện ấy.
 :::
 
 ## Ghi chú lịch sử

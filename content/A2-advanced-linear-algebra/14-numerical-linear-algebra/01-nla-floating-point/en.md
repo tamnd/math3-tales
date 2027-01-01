@@ -19,28 +19,28 @@ The window has three wheels for the digits and a fourth, smaller one, which says
 
 ![Figure 1. The number 1234 in the window. Three digits stay, the small wheel says that they are tens, and the 4 is lost.](figs/01-en.svg)
 
-| Number | The window shows | Lost | Lost, as a part of the number |
+| Number | The window shows | Changed by | As a part of the number |
 |---|---:|---:|---:|
 | $\frac13$ | 0.333 | 0.00033 | 0.10 % |
 | $\frac23$ | 0.667 | 0.00033 | 0.05 % |
 | 1234 | 1230 | 4 | 0.32 % |
 | 0.04567 | 0.0457 | 0.00003 | 0.07 % |
 
-One number has lost four kilograms, and another one three hundred-thousandths. But in the last column all of them are modest. None has lost as much as half a per cent. Is that luck?
+One number has changed by four kilograms, and another one by three hundred-thousandths. But in the last column all of them are modest. None has changed by as much as half a per cent. Is that luck?
 
 ## The same ruler again and again
 
 Between $1$ and $10$ the engine knows $1.00$, $1.01$, $1.02$ and so on, in steps of $0.01$. Between $10$ and $100$ the steps are $0.1$. Between $100$ and $1000$ they are $1$, and above $1000$ they are $10$. It is one ruler, and only the numbers written on it change.
 
-![Figure 2. Three times the same ruler. The gap between two neighbours grows with the numbers.](figs/02-en.svg)
+![Figure 2. Three times the same ruler. On the left the beginning of each one is enlarged, and there one sees the numbers that the engine has.](figs/02-en.svg)
 
-A true number is never farther from the window than half a gap. At the beginning of each ruler the gap is a hundredth of the number, and farther along it is less than a hundredth. So the engine loses at most half a hundredth of a number, $0.5$ per cent, whether it weighs a lift or a flea. This is no luck.
+A true number is never farther from the window than half a gap. At the beginning of each ruler the gap is a hundredth of the number, and farther along it is less than a hundredth. So the engine changes a number by at most half a hundredth, $0.5$ per cent, whether it weighs a lift or a flea. Luck has nothing to do with it.
 
 The distance from $1$ to the next number that the engine has is its **machine epsilon**, written $\varepsilon$. Here $\varepsilon=0.01$. Half of it is the **unit roundoff** $u$, and here $u=0.005$. If the true result of one turn is $x$, the window shows
 
 $$x\,(1+\delta),\qquad \lvert\delta\rvert\le u.$$
 
-The small $\delta$ is the lost part. For one third it is $-0.001$, since $\frac13\cdot0.999=0.333$. A computer does the same, with a longer window. It usually keeps $53$ digits of zeros and ones, and that is almost $16$ of our digits. Its $\varepsilon$ is $2^{-52}$, about $2.2\cdot10^{-16}$.
+The small $\delta$ says by what part the number has changed. For one third it is $-0.001$, since $\frac13\cdot0.999=0.333$. A computer does nearly the same, with a longer window. It usually keeps $53$ digits of zeros and ones, and that is almost $16$ of our digits. If two numbers are equally near, it usually takes the one that ends in $0$, and not the larger one as our engine does. Its $\varepsilon$ is $2^{-52}$, about $2.2\cdot10^{-16}$.
 
 ## A hundred boxes of nothing
 
@@ -65,8 +65,8 @@ Oliver thought about it with great care. A thing that adds nothing weighs nothin
 
 | The engine says, and it should know,
 |     That boxes have no weight.
-| It added one, it added two,
-|     It added ninety-eight,
+| It added one, and one, and one,
+|     As far as ninety-eight,
 |
 | And still the window said the same.
 |     So Oliver took ten,
@@ -83,7 +83,7 @@ In the meantime Alice had cleared the window and begun with the boxes. $4$, $8$,
 
 ![Figure 4. The same hundred boxes, added after the wheel and before it. The dashed line is what the lift can carry.](figs/04-en.svg)
 
-The engine loses a part of what is in its window. So it loses little as long as the window is low. If all numbers are positive, let the small ones go first. This is a good habit and no guarantee. But it costs nothing.
+What one turn can lose is a part of the number in the window. So it is little as long as this number is small. If all numbers are positive, let the small ones go first. This is a good habit and no guarantee.
 
 ## A stamp at each gate
 
@@ -103,7 +103,7 @@ $$\lvert\theta\rvert\le\frac{nu}{1-nu}.$$
 
 For $n=10$ this is $0.05$ divided by $0.95$. For $n=100$ it is $0.5$ divided by $0.5$, and then the sum may be wrong by as much as the sum itself. The $29$ per cent that Gilmirk had lost were still allowed.
 
-If a plate works on a push, each entry of the answer is such a sum, a row times a column. Each product gets one stamp when it is made and at most $n-1$ more in the additions. So with $n$ terms the same bound holds: the error is at most $\frac{nu}{1-nu}$ times the sum of the sizes of the products, all counted without their signs.
+The machines of the Dark Works live on such sums. Each has a plate, which is a table of numbers. The **push** is the list of numbers that one sets on its dials. To get one number of the answer, one takes a row of the plate, multiplies each number in it by the number of its dial, and adds the products. Each product gets one stamp when it is made and at most $n-1$ more in the additions. So with $n$ terms the same bound holds: the error is at most $\frac{nu}{1-nu}$ times the sum of the sizes of the products, all counted without their signs.
 
 ## Subtraction tells tales
 
@@ -111,9 +111,9 @@ Why without the signs? Two more wheels waited in the corner, one of $1234$ kilog
 
 ![Figure 6. Subtraction takes away the digits that agree. What is left was lost before.](figs/06-en.svg)
 
-The subtraction itself is innocent, because $1230-1230$ is exactly $0$. The $8$ had been lost when the wheels came into the window. The subtraction only took away all that was the same and sure, and let one see the rest. This is called **cancellation**. Then a small part of a large number becomes the whole of a small one.
+The subtraction itself is innocent, because $1230-1230$ is exactly $0$. The $8$ had been lost when the wheels came into the window. The subtraction only took away all that was the same and sure, and let one see the rest. This is called **cancellation**. An error of $4$ is small beside $1230$. Beside the difference $8$ it is large.
 
-Sometimes another way helps. For $101^2-100^2$ the engine turns $10201$ into $10200$, subtracts $10000$, and shows $200$. But the same number is $(101-100)(101+100)=1\cdot201$, and this it shows without any loss. Two ways that are equal on paper need not be equal in the window.
+Sometimes another way helps. For $101^2-100^2$ the engine turns $10201$ into $10200$, subtracts $10000$, and shows $200$. But the same number is $(101-100)(101+100)=1\cdot201$, and this it shows without any loss.
 
 ## A wheel of 996 kilograms
 
@@ -129,7 +129,7 @@ Alice breathed on the glass of the cabin and wrote a question on it with her fin
 
 ![Figure 7. The way of the tale, with the number that each step left behind.](figs/07-en.svg)
 
-The engine keeps three digits, so each turn of the handle changes the result by at most half a per cent. One such change is harmless. A hundred of them can hide four hundred kilograms, or bring nothing at all, and this depends on the order. With a longer window the same things happen, only later and smaller.
+The engine keeps three digits, so each turn of the handle changes the result by at most half a per cent. One such change does little harm. A hundred of them can hide four hundred kilograms, or nothing at all, and this depends on the order. With a longer window the same things happen, only later and smaller.
 
 ::: {.verse}
 **Small Ones First**
@@ -173,16 +173,16 @@ There is a second way to read this. Give the factor $1+\theta$ of each product t
 | Small ones first | The boxes before the wheel | To lose less in a sum of positive numbers |
 | Cancellation | Two wheels of 1230 | To find out where an old error shows itself |
 
-A computer has a longer window. But climate models, bridges and bank accounts make many millions of turns, and so the same questions are asked there every day.
+A computer has a longer window. But to forecast the weather or to calculate a bridge it makes many millions of turns, and so the same questions are asked there every day.
 
 ## Think about it
 
 1. The boxes weigh $6$ kilograms instead of $4$, and Oliver again begins with the wheel. What does the window show after a hundred boxes, and what is true?
 2. An engine keeps two digits. What are its $\varepsilon$ and its $u$? What does it show for $\frac23\cdot3$, if it calculates $\frac23$ first?
-3. A program wants $1-0.998$, where $0.998$ is itself a result of the three-digit engine. The subtraction is exact. By how many per cent can the difference still be wrong?
+3. A program wants $1-0.998$, where $0.998$ is itself a result of the three-digit engine. The subtraction is exact. How large can the error still be, as a part of the difference that the engine shows?
 
 ::: {.answers}
-**Answers.** 1. $1006$ is nearer to $1010$, then $1016$ goes to $1020$, and so on: each box counts as $10$. The window shows $2000$, and the truth is $1600$. This time the engine shows too much. 2. After $1$ comes $1.1$, so $\varepsilon=0.1$ and $u=0.05$. It holds $\frac23$ as $0.67$. Three times this is $2.01$, and it shows $2.0$. The two errors cancel by luck. 3. The true value behind $0.998$ can lie up to $0.0005$ away, because the gap there is $0.001$. The difference is $0.002$, and $0.0005$ of it is $25$ per cent.
+**Answers.** 1. $1006$ is nearer to $1010$, then $1016$ goes to $1020$, and so on: each box counts as $10$. The window shows $2000$, and the truth is $1600$. This time the engine shows too much. 2. After $1$ comes $1.1$, so $\varepsilon=0.1$ and $u=0.05$. It holds $\frac23$ as $0.67$. Three times this is $2.01$, and it shows $2.0$. The two errors cancel by luck. 3. The true value behind $0.998$ can lie up to $0.0005$ away, because the gap there is $0.001$. The engine shows $0.002$, and $0.0005$ is $25$ per cent of this shown difference.
 :::
 
 ## History notes

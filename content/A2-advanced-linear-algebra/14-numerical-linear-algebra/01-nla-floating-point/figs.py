@@ -6,30 +6,30 @@ from sums import BOX, BOXES, LIMIT, SMALL_FIRST, WHEEL, WHEEL_FIRST, fl
 BRASS = '#c9a24a'
 TEXT = {
     'en': dict(
-        true='true number', shown='in the window', lost='lost', tens='tens', gap='gap', after='next number after',
-        half='1005 is half-way', here='true sum 1004', boxes='boxes', weight='kilograms', real='true load', big='wheel first', small='boxes first',
+        true='true number', shown='in the window', lost='lost', tens='tens', gap='gap', 
+        was='was', half='1005 is half-way', here='true sum 1004', boxes='boxes', weight='kilograms', real='true load', big='wheel first', small='boxes first',
         limit='the lift carries 1200', gate='gate', stamps=['1 stamp', '2 stamps', '3 stamps'], sum='sum',
         paper='On paper', engine='In the engine', same='equal digits', differ='where they differ', diff='difference',
-        road=[('Three digits', '1234 becomes 1230'), ('One turn', 'at most 0.5 % lost'), ('Large first', '1000 for ever'),
+        road=[('Three digits', '1234 becomes 1230'), ('One turn', 'at most 0.5 % off'), ('Large first', '1000 for ever'),
               ('Small first', '1400, all right'), ('n stamps', '10 stamps: 5.3 %'), ('Subtraction', '8 becomes 0')],
         titles=['Alice at the counting engine: the window shows 1, 2 and 3, a small wheel says tens, and the digit 4 falls off',
-                'Three rulers with the same marks, from 1 to 10, from 10 to 100 and from 100 to 1000, with the gaps 0.01, 0.1 and 1',
+                'Three rulers from 1 to 10, from 10 to 100 and from 100 to 1000. The beginning of each is enlarged: marks with the gaps 0.01, 0.1 and 1',
                 'The number line near 1000: marks at every whole number below 1000 and at every ten above. 1004 goes back to 1000',
                 'The true load rises to 1400. With the wheel first the window stays at 1000, with the boxes first it reaches 1400',
                 'Four numbers a, b, c and d go through three gates. a and b pass three, c two and d one',
                 'The wheels 1234 and 1226 on paper with the difference 8, and both as 1230 in the engine with the difference 0',
                 'Six steps: three digits, one turn, large first, small first, n stamps, subtraction']),
     'vi': dict(
-        true='số thật', shown='trong ô kính', lost='bị mất', tens='chục', gap='khoảng', after='số kế tiếp sau',
-        half='1005 ở chính giữa', here='tổng đúng 1004', boxes='số hộp', weight='ki-lô-gam', real='tải thật', big='bánh xe trước', small='hộp trước',
+        true='số thật', shown='trong ô kính', lost='bị mất', tens='chục', gap='khoảng', 
+        was='vốn là', half='1005 ở chính giữa', here='tổng đúng 1004', boxes='số hộp', weight='ki-lô-gam', real='tải trọng thật', big='bánh xe trước', small='hộp trước',
         limit='thang chở được 1200', gate='cửa', stamps=['1 con dấu', '2 con dấu', '3 con dấu'], sum='tổng',
         paper='Trên giấy', engine='Trong máy', same='chữ số giống nhau', differ='chỗ khác nhau', diff='hiệu',
-        road=[('Ba chữ số', '1234 thành 1230'), ('Một lần quay', 'mất tối đa 0,5 %'), ('Số lớn trước', 'mãi vẫn 1000'),
+        road=[('Ba chữ số', '1234 thành 1230'), ('Một lần quay', 'lệch tối đa 0,5 %'), ('Số lớn trước', 'mãi vẫn 1000'),
               ('Số nhỏ trước', '1400, đúng cả'), ('n con dấu', '10 con dấu: 5,3 %'), ('Phép trừ', '8 thành 0')],
         titles=['Alice bên cỗ máy tính: ô kính hiện 1, 2 và 3, bánh nhỏ ghi hàng chục, còn chữ số 4 rơi ra ngoài',
-                'Ba cây thước có vạch giống nhau, từ 1 đến 10, từ 10 đến 100 và từ 100 đến 1000, với các khoảng 0,01, 0,1 và 1',
+                'Ba cây thước từ 1 đến 10, từ 10 đến 100 và từ 100 đến 1000. Đoạn đầu mỗi cây được phóng to: các vạch cách nhau 0,01, 0,1 và 1',
                 'Trục số gần 1000: dưới 1000 mỗi đơn vị một vạch, trên 1000 mỗi chục một vạch. Số 1004 lùi về 1000',
-                'Tải thật tăng đến 1400. Cộng bánh xe trước thì ô kính đứng ở 1000, cộng hộp trước thì lên đến 1400',
+                'Tải trọng thật tăng đến 1400. Cộng bánh xe trước thì ô kính đứng ở 1000, cộng hộp trước thì lên đến 1400',
                 'Bốn số a, b, c và d đi qua ba cửa. a và b qua ba cửa, c qua hai, d qua một',
                 'Hai bánh xe 1234 và 1226 trên giấy có hiệu 8, còn trong máy cả hai là 1230 và hiệu là 0',
                 'Sáu chặng: ba chữ số, một lần quay, số lớn trước, số nhỏ trước, n con dấu, phép trừ']),
@@ -63,18 +63,21 @@ def draw(lang, t, num):
     # 2 three rulers
     s = Sheet(700, 330)
     for k, (unit, gap) in enumerate(((1, .01), (10, .1), (100, 1))):
-        y = 34 + k * 100
-        s.rect(30, y, 440, 46, SAND, INK, r=4)
+        y = 44 + k * 106
+        s.rect(316, y, 364, 46, SAND, INK, r=4)
         for i in range(1, 11):
-            x = 50 + (i - 1) * 400 / 9
+            x = 336 + (i - 1) * 36
             s.line(x, y, x, y + 16, INK, 2)
             s.text(x, y + 36, i * unit, size=14)
-            if i < 10:
-                for j in range(1, 10):
-                    s.line(x + j * 400 / 90, y, x + j * 400 / 90, y + (10 if j == 5 else 6), GREY, 1)
-        s.text(490, y + 18, f"{t['after']} {unit}:", at='start')
-        s.text(490, y + 42, num(unit + gap, {1: 2, 10: 1, 100: 0}[unit]), at='start', bold=True)
-        s.text(556, y + 42, f"({t['gap']} {num(gap)})", at='start')
+        # the beginning of the ruler, enlarged: these marks are the numbers of the engine
+        s.line(264, y - 8, 332, y, GREY, 1.2)
+        s.line(264, y + 54, 332, y + 18, GREY, 1.2)
+        s.rect(20, y - 8, 244, 62, '#fff', INK, r=10)
+        for j in range(4):
+            x = 52 + j * 60
+            s.line(x, y - 8, x, y + 14, INK, 2)
+            s.text(x, y + 36, num(unit + j * gap, {1: 2, 10: 1, 100: 0}[unit]), size=15, bold=j == 0)
+        s.text(142, y - 16, f"{t['gap']} {num(gap)}", size=15)
     s.save('02', lang, next(title))
 
     # 3 the line near 1000
@@ -137,12 +140,14 @@ def draw(lang, t, num):
 
     # 6 cancellation
     s = Sheet(700, 290)
-    for x, head, pair, low in ((70, 'paper', ('1234', '1226'), 8), (410, 'engine', ('1230', '1230'), 0)):
+    for x, head, pair, low in ((50, 'paper', ('1234', '1226'), 8), (370, 'engine', ('1230', '1230'), 0)):
         s.text(x + 104, 30, t[head], bold=True)
         for r, number in enumerate(pair):
             for j, d in enumerate(number):
                 equal = pair[0][j] == pair[1][j]
                 s.cell(x + j * 54, 48 + r * 50, 48, 42, d, BLUE if equal else ORANGE, .15 if equal else .4, bold=True)
+            if head == 'engine':
+                s.text(x + 222, 75 + r * 50, f"{t['was']} {(1234, 1226)[r]}", GREY, 'start', 15)
         s.text(x - 20, 100 + 27, '\u2212', size=24)
         s.line(x - 28, 152, x + 214, 152, INK, 2)
         s.rect(x + 162, 164, 48, 42, SAND, INK, r=4)
