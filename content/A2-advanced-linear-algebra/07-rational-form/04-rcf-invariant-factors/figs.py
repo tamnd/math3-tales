@@ -6,28 +6,28 @@ BRASS, IRON = '#d9b36c', '#8d949c'
 TEXT = {
     'en': dict(
         left='left plate', right='right plate', before='before', after='after a beat', gone='gone', key='the key', forget='dial 3 is forgotten',
-        free='any number', nought='must be 0', cols='columns of S', line='columns 1 and 3: one line',
-        product='product', last='last', steps=['2 steps', '3 steps', '4 steps'], same='equally long first stair',
-        road=[('Two plates', 'both recipes agree'), ('The key', 'SA = BS'), ('It turns', 'but dial 3 is lost'), ('Two columns', 'on one line'), ('The label', 'invariant factors'), ('Four dials', 'm and χ are too few')],
+        free=['r and t stand twice:', 'column 1 copies from column 2,', 'column 3 copies from column 4', '?  any number'], cols='columns of S', line='columns 1 and 3: one line',
+        product='product', last='last', steps=['2 steps', '3 steps', '4 steps'], same='the longest stairs are equal',
+        road=[('Both recipes agree', 'm = x²,  χ = x⁴'), ('The key', 'SA = BS, invertible'), ('It turns and forgets', '(a, b, c, d) to (a, b, d, 0)'), ('On one line', '(r, 0, 0, 0), (t, 0, 0, 0)'), ('Invariant factors', 'x², x²  and  x, x, x²'), ('Four dials', '2 + 2  and  2 + 1 + 1')],
         titles=['An iron door with two plates on hooks, a keyhole between them and a black cat on the mat',
                 'Left, the numbers of dials 2 and 4 move to dials 1 and 3, right only the number of dial 2 moves to dial 1',
                 'The key takes dials 1 and 2 to 1 and 2, dial 4 to dial 3, and dial 3 nowhere',
-                'A table of four columns, in which columns 1 and 3 have only their first place free',
+                'A table of four columns. Columns 1 and 3 are r, 0, 0, 0 and t, 0, 0, 0, and r and t stand again in row 2 of columns 2 and 4',
                 'Two labels: x², x² for the left plate and x, x, x² for the right plate',
                 'Stairs as rows of boxes: 2 and 1+1, 3, 2+1 and 1+1+1, 4, 3+1, 2+2, 2+1+1 and 1+1+1+1, with 2+2 and 2+1+1 marked',
-                'The steps of the tale: two plates, the key, it turns, two columns, the label, four dials']),
+                'The steps of the tale, each with its formula: both recipes agree, the key, it turns and forgets, on one line, invariant factors, four dials']),
     'vi': dict(
         left='biển trái', right='biển phải', before='lúc đầu', after='sau một nhịp', gone='mất', key='chiếc chìa', forget='mặt số 3 bị bỏ quên',
-        free='số nào cũng được', nought='phải là 0', cols='các cột của S', line='cột 1 và cột 3: một đường thẳng',
-        product='tích', last='cuối', steps=['2 bậc', '3 bậc', '4 bậc'], same='cầu thang đầu dài bằng nhau',
-        road=[('Hai tấm biển', 'hai đa thức giống nhau'), ('Chìa khóa', 'SA = BS'), ('Chìa xoay', 'mà rơi mặt số 3'), ('Hai cột', 'chung một đường thẳng'), ('Tấm nhãn', 'nhân tử bất biến'), ('Bốn mặt số', 'm và χ chưa đủ')],
+        free=['r và t có mặt hai lần:', 'cột 1 chép từ cột 2,', 'cột 3 chép từ cột 4', '?  số nào cũng được'], cols='các cột của S', line='cột 1 và cột 3: một đường thẳng',
+        product='tích', last='cuối', steps=['2 nấc', '3 nấc', '4 nấc'], same='cầu thang dài nhất bằng nhau',
+        road=[('Chung hai đa thức', 'm = x²,  χ = x⁴'), ('Chìa khóa', 'SA = BS, khả nghịch'), ('Xoay mà quên', '(a, b, c, d) thành (a, b, d, 0)'), ('Một đường thẳng', '(r, 0, 0, 0), (t, 0, 0, 0)'), ('Nhân tử bất biến', 'x², x²  và  x, x, x²'), ('Bốn mặt số', '2 + 2  và  2 + 1 + 1')],
         titles=['Cánh cửa sắt có hai tấm biển treo trên móc, ổ khóa ở giữa và một con mèo đen trên thảm',
                 'Bên trái, số ở mặt số 2 và 4 sang mặt số 1 và 3, bên phải chỉ có số ở mặt số 2 sang mặt số 1',
                 'Chìa đưa mặt số 1, 2 sang 1, 2, đưa mặt số 4 sang mặt số 3, còn mặt số 3 chẳng đi đâu',
-                'Bảng bốn cột, trong đó cột 1 và cột 3 chỉ có ô đầu tiên được để tự do',
+                'Bảng bốn cột. Cột 1 và cột 3 là r, 0, 0, 0 và t, 0, 0, 0, còn r và t có mặt lần nữa ở hàng 2 của cột 2 và cột 4',
                 'Hai tấm nhãn: x², x² của biển trái và x, x, x² của biển phải',
                 'Cầu thang vẽ bằng các hàng ô: 2 và 1+1, 3, 2+1 và 1+1+1, 4, 3+1, 2+2, 2+1+1 và 1+1+1+1, trong đó 2+2 và 2+1+1 được đánh dấu',
-                'Các bước của truyện: hai tấm biển, chìa khóa, chìa xoay, hai cột, tấm nhãn, bốn mặt số']),
+                'Các bước của truyện, mỗi bước một công thức: chung hai đa thức, chìa khóa, xoay mà quên, một đường thẳng, nhân tử bất biến, bốn mặt số']),
 }
 
 
@@ -107,13 +107,13 @@ def bits(t, num):
         s.text(94 + 80 * j, 56, f's{"₁₂₃₄"[j]}', ORANGE if j in (0, 2) else GREY, size=18, bold=True)
         for i in range(4):
             tied = j in (0, 2)
-            star = not tied or i == 0
-            s.rect(58 + 80 * j, 66 + 52 * i, 72, 46, ORANGE if tied else SAND, INK, 1.2, r=6, opacity=.35 if tied else 1)
-            s.text(94 + 80 * j, 96 + 52 * i, {0: 'r', 2: 't'}.get(j, '?') if star else '0', size=20, bold=tied)
-    s.text(430, 110, f"r, t, ?   {t['free']}", at='start', size=17)
-    s.text(430, 142, f"0   {t['nought']}", at='start', size=17)
-    s.text(430, 214, t['line'], ORANGE, at='start', size=16, bold=True)
-    s.text(430, 240, '(r, 0, 0, 0),  (t, 0, 0, 0)', ORANGE, at='start', size=17, bold=True)
+            copied = i == (0 if tied else 1)
+            s.rect(58 + 80 * j, 66 + 52 * i, 72, 46, ORANGE if tied else BLUE if copied else SAND, INK, 1.2, r=6, opacity=.35 if tied or copied else 1)
+            s.text(94 + 80 * j, 96 + 52 * i, 'rt'[j // 2] if copied else '0' if tied else '?', size=20, bold=tied or copied)
+    for i, line in enumerate(t['free']):
+        s.text(410, 82 + 24 * i + 10 * (i == 3), line, BLUE if i < 3 else INK, at='start', size=16)
+    s.text(410, 222, t['line'], ORANGE, at='start', size=16, bold=True)
+    s.text(410, 248, '(r, 0, 0, 0),  (t, 0, 0, 0)', ORANGE, at='start', size=17, bold=True)
     return s
 
 

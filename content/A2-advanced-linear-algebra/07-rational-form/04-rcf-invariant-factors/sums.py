@@ -118,6 +118,7 @@ if __name__ == '__main__':
             continue  # these cannot turn, as the next assert shows for the whole pattern
         if mul(s, LEFT) == mul(RIGHT, s):
             turning += 1
+            assert (s[0][0], s[0][2]) == (s[1][1], s[1][3])  # r and t are copied from columns 2 and 4
             assert pdet([tuple(trim((x,)) for x in row) for row in s]) == ()
     assert turning > 1
     # columns 1 and 3 of a key that turns: S LEFT has the columns 0, s1, 0, s3, and RIGHT S has only a first row
