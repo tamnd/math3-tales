@@ -5,7 +5,7 @@ quote: "My tape is right. It is the tent that changes its size whenever she meas
 by: "The second tailor, at breakfast"
 ---
 
-At breakfast two books lay on the table, and they agreed about nothing.
+At breakfast two books lay on the table, and hardly any number in them was the same.
 
 One was Nell's. The other belonged to the tailor who had come in the night. Both spoke about the same round tent, and both had a line for the patch, the place $2$ metres east and $2$ metres north of the mast. In Nell's book the pole there is $3$ metres long. In his book it is $8.49$ metres long. He looked at Nell's pole and asked whether it was for olives.
 
@@ -15,11 +15,11 @@ The tailor does not use squares. His blue threads run as rings round the mast, a
 
 $$\tilde{\mathbf r}(s,t)=\bigl(s\cos t,\ s\sin t,\ 4.5-\tfrac12s^2\bigr).$$
 
-The little wave over the $\mathbf r$ says "his book" and nothing more. The patch has the address $s=\sqrt8\approx2.83$ and $t=45°$. Each of his two threads has a velocity, and the cross product of the two is $s$ times $(s\cos t,s\sin t,1)$. At the patch this is $2.83$ times $(2,2,1)$.
+The little wave over the $\mathbf r$ says "his book" and nothing more. The patch has the address $s=\sqrt8\approx2.83$ and $t=\frac\pi4$, which is $45°$. Each of his two threads has a velocity, and the cross product of the two is $s$ times $(s\cos t,s\sin t,1)$. At the patch this is $2.83$ times $(2,2,1)$.
 
 ![Figure 1. The same tent in two books. On the left Nell's threads, on the right the tailor's. At the patch his pole points the same way as hers and is 2.83 times as long. Both poles are drawn at a third of their length.](figs/01-en.svg)
 
-So his pole stands in the same line as Nell's. A pole must be square to the cloth, and the cloth does not care who is writing. Only the length is another.
+So his pole stands in the same line as Nell's. That had to be so, because both are square to the same cloth at the same place. Only the length is different.
 
 ## Who counts in larger steps
 
@@ -37,7 +37,7 @@ The tailor's ground in the last line is not a square with Nell's sides. If $s$ g
 
 ![Figure 2. The three pieces of ground that belong to the patch, seen from above, all at the same scale. Each has the patch as its corner and the two arrows of the book as its sides.](figs/02-en.svg)
 
-Does this fit for every book and at every place? One step in another book is always a mixture of steps in Nell's book. Say his first arrow is $a\,\mathbf r_u+b\,\mathbf r_v$ and his second one $c\,\mathbf r_u+d\,\mathbf r_v$. That is the chain rule of Chapter 5: $a$ and $b$ say how fast Nell's two numbers grow while his first number grows. Now multiply the two arrows with the cross. An arrow with itself makes a flat board without area, so $\mathbf r_u\times\mathbf r_u$ and $\mathbf r_v\times\mathbf r_v$ are zero. Two products are left, and the order of the second one is the wrong way round, which gives a minus:
+Does this fit for every book and at every place? One step in another book is always a mixture of steps in Nell's book. Say his first arrow is $a\,\mathbf r_u+b\,\mathbf r_v$ and his second one $c\,\mathbf r_u+d\,\mathbf r_v$. That is the chain rule of Chapter 5: $a$ and $b$ say how fast Nell's two numbers grow while his first number grows. Now multiply the two arrows with the cross. A cross product of sums can be multiplied out piece by piece, like brackets; only the order of the two arrows must be kept. An arrow with itself makes a flat board without area, so $\mathbf r_u\times\mathbf r_u$ and $\mathbf r_v\times\mathbf r_v$ are zero. Two products are left, and the order of the second one is the wrong way round, which gives a minus:
 
 $$\tilde{\mathbf r}_s\times\tilde{\mathbf r}_t=(ad-bc)\,(\mathbf r_u\times\mathbf r_v).$$
 
@@ -61,7 +61,7 @@ With the poles from the middle of each ring the two books say this:
 
 The inner ring is the strange one. There his pole is shorter than Nell's, because near the mast a whole turn leads over very little grass. In the outer rings it is longer, and only at the distance $1$ from the mast are the two equal. Where his strip is too large, the pole is too short by the same factor.
 
-With finer and finer rings both sums become integrals, and the theorem of Chapter 11 on the change of variables says that the two integrals are equal: the factor $|ad-bc|$ in his pole is just the one that the theorem asks for. So both tailors get $64.1$. The same holds for the water in a wet roof, because the wetness belongs to the place and is the same number in both books.
+With finer and finer rings both sums become integrals, and the theorem of Chapter 11 on the change of variables says that the two integrals are equal: the factor $|ad-bc|$ in his pole is just the one that the theorem asks for. So both tailors get $64.1$. The same holds for the water in a wet sail, because the wetness belongs to the place and is the same number in both books.
 
 ::: {.verse}
 **Two Books**
@@ -81,13 +81,13 @@ With finer and finer rings both sums become integrals, and the theorem of Chapte
 
 Half of the three hundred labels were still to be sewn on, and Oliver was to do it by the tailor's book. Soup had fallen on it, so he first made a clean copy. He thought that the turn sounded better than the distance, and he wrote it in front. Then he sewed. At eleven o'clock Alice looked for the labels OUT on the round tent and found all hundred and fifty of them inside.
 
-The numbers in his copy were all right. But the cross product depends on the order. The first finger now lay on the ring and the second on the thread that runs down, so by the right hand rule the thumb pointed into the tent. In the formula $a$ and $b$ change places with $c$ and $d$, and $ad-bc$ becomes $-2.83$.
+The numbers in his copy were all right. But the cross product depends on the order. If the fingers of the right hand curl from the thread that runs down to the ring, the thumb points out of the tent. In his copy the ring came first, so they had to curl the other way, and the thumb pointed into the tent. In the formula $a$ and $b$ change places with $c$ and $d$, and $ad-bc$ becomes $-2.83$.
 
-![Figure 5. The tailor's two threads at the patch. If the distance comes first, the pole stands outside. If the turn comes first, it stands inside, and it is just as long.](figs/05-en.svg)
+![Figure 5. The tailor's two threads at the patch. If the distance comes first, the pole stands outside. If the turn comes first, it stands inside, and it is just as long. The numbers 1 and 2 say which arrow is the first and which the second.](figs/05-en.svg)
 
-For the area this does not matter, for it asks only for the length. For the rain it does. With the tailor's own poles the rain $(0,0,-1)$ gives $-s$ at each place, and over his rectangle the sum is $-9\pi\approx-28.27$ litres per minute, as on Friday. With Oliver's copy it is $+28.27$. The book says correctly that so much comes in, if "in" is the side with the labels.
+For the area this does not matter, for it asks only for the length. For the rain it does. With the tailor's own poles the rain $(0,0,-1)$ gives $-s$ at each place, and over his rectangle the sum is $-9\pi\approx-28.27$ litres per minute, as on Friday. With Oliver's copy it is $+28.27$. Both numbers tell of the same rain. Plus means: towards the side with the labels. And now the labels are inside.
 
-Why were all labels wrong, and not every second one? Because the determinant cannot turn round on the way. It changes without a jump, and to get from plus to minus it would have to be $0$ somewhere. There the pole would have no length, and a good book has no such place away from the edge of its flat cloth. So two books for a tent in one piece agree about its outside everywhere, or nowhere.
+Why were all labels wrong, and not every second one? Because the determinant cannot turn round on the way. It changes without a jump, and to get from plus to minus it would have to be $0$ somewhere. There the pole would have no length, and a good book has no such place away from the edge of its flat cloth. So if a tent is in one piece, the poles of two good books point to the same side at every place, or to opposite sides at every place.
 
 ## Bad places
 
@@ -100,7 +100,7 @@ Worse is the half ball of radius $2$, if one describes it by its height over the
 | Length of the pole at its edge | $1.2$ | $3.2$ | $10.0$ | $31.6$ |
 | Cloth over the disc, in m² | $3.37$ | $17.29$ | $22.62$ | $24.34$ |
 
-The cloth is $4\pi(2-\sqrt{4-b^2})$, and it approaches $8\pi\approx25.13$, half of the ball that we know. The book gives the right answer, but only as a limit.
+The last line comes from Wednesday, when a slice of the ball needed $2\pi\cdot2$ times its height. The cloth over the disc reaches from the height $\sqrt{4-b^2}$ up to the height $2$, so it is $4\pi(2-\sqrt{4-b^2})$. This approaches $8\pi\approx25.13$, half of the ball that we know. The book gives the right answer, but only as a limit.
 
 ![Figure 6. The half ball cut through the middle, over strips of ground that are all equally wide. Each pole is drawn at a third of its length. The last one belongs to the radius 1.9, and at 2 there is none.](figs/06-en.svg)
 
@@ -108,7 +108,7 @@ The merchant had listened to all this and now offered a third book. It was the t
 
 ## The road so far
 
-![Figure 7. From two books to one tent, with one book too many.](figs/07-en.svg)
+![Figure 7. From two books to a third one, which counts the tent twice.](figs/07-en.svg)
 
 At noon the tent was full, and nobody at the tables asked for the address of his chair. The two tailors sat side by side. They had agreed that the distance comes first and that OUT is outside.
 
@@ -142,10 +142,10 @@ $u_s$, $v_s$, $u_t$, $v_t$ are the numbers $a$, $b$, $c$, $d$ of the story. On a
 
 1. A round wall has the radius $2$ and the height $2$. Nell counts the turn so that a full turn is $2\pi$, and her poles are all $2$ long. Another tailor counts the turn in degrees, from $0$ to $360$. How long are his poles, and what area does he find?
 2. Somebody uses the tailor's book but counts the turn clockwise. On which side do his poles stand? And if he also writes the turn before the distance?
-3. A flat cloth of one square metre lies on the grass. Somebody gives the address $(s,t)$ the place $(s^2,t,0)$, with $s$ from $-1$ to $1$ and $t$ from $0$ to $1$. What area does he find, and what flux for the rain $(0,0,-1)$? Which condition is missing?
+3. A flat cloth of one square metre lies on the grass. Somebody gives the address $(s,t)$ the place $(s^2,t,0)$, with $s$ from $-1$ to $1$ and $t$ from $0$ to $1$. What area does he find, and what flux for the rain $(0,0,-1)$? Which conditions are missing?
 
 ::: {.answers}
-**Answers.** 1. One degree is $\frac{2\pi}{360}$ of her unit, so his arrow along the ring and his pole are shorter by this factor: $2\cdot\frac{2\pi}{360}\approx0.035$. His flat cloth has the size $360\cdot2=720$, and $720\cdot2\cdot\frac{2\pi}{360}=8\pi$, as with Nell. 2. Clockwise turns the sign round, so the poles stand inside. The other order turns it round once more, and they stand outside again. 3. The arrows are $(2s,0,0)$ and $(0,1,0)$, so the pole is $(0,0,2s)$. Its length is $2|s|$, and the sum over $s$ from $-1$ to $1$ is $2$, twice the cloth. The rain gives $-2s$, and there the two halves cancel to $0$. The cloth is folded back at $s=0$: each place has two addresses, and the book is not one to one.
+**Answers.** 1. One degree is $\frac{2\pi}{360}$ of her unit, so his arrow along the ring and his pole are shorter by this factor: $2\cdot\frac{2\pi}{360}\approx0.035$. His flat cloth has the size $360\cdot2=720$, and $720\cdot2\cdot\frac{2\pi}{360}=8\pi$, as with Nell. 2. Clockwise turns the sign round, so the poles stand inside. The other order turns it round once more, and they stand outside again. 3. The arrows are $(2s,0,0)$ and $(0,1,0)$, so the pole is $(0,0,2s)$. Its length is $2|s|$, and the sum over $s$ from $-1$ to $1$ is $2$, twice the cloth. The rain gives $-2s$, and there the two halves cancel to $0$. Two conditions are missing. The cloth is folded back at $s=0$, so almost each place has two addresses, and the book is not one to one. And the determinant of the change $u=s^2$, $v=t$ is $2s$. It is $0$ at $s=0$, in the middle of the region, and changes its sign there. That is why the two halves of the rain cancel.
 :::
 
 ## History notes

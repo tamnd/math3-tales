@@ -27,7 +27,7 @@ TEXT = {
                 'The cross cut of a half ball with equal strips of ground under it. The poles get longer and longer towards the edge',
                 'Six boxes: two books, larger steps, the determinant, three rings, the labels, bad places']),
     'vi': dict(
-        nell='sổ của bà Nell', his='sổ của ông thợ may', lazy='hai sợi xanh tính một', length='sào', ground='đất', mast='cột', patch='miếng vá', cloth='tấm vải phẳng của ông thợ may', grass='mặt đất nhìn từ trên',
+        nell='sổ của bà Nell', his='sổ của ông thợ may', lazy='hai sợi xanh dương tính một', length='sào', ground='đất', mast='cột', patch='miếng vá', cloth='tấm vải phẳng của ông thợ may', grass='mặt đất nhìn từ trên',
         s='khoảng cách s', t='góc quay t', full='2π', names=('0 tới 1', '1 tới 2', '2 tới 3'), first='khoảng cách đứng trước', second='góc quay đứng trước', out='NGOÀI', one='1', two='2', edge='2', at='1,9', ball='nửa quả bóng, bán kính 2',
         road=[('Hai cuốn sổ', 'sào dài 3 và 8,49'), ('Bước dài hơn', 'đất cũng gấp đôi'), ('Định thức', 'phần đất dưới tấm ván'),
               ('Ba vòng', 'vẫn từng ấy vải'), ('Những cái nhãn', 'thứ tự định phía'), ('Chỗ xấu', 'đỉnh, mép, đi hai vòng')],
@@ -81,7 +81,7 @@ def pieces(t, num):
         s.dot(*q(2, 2), INK, 5), s.dot(*q(0, 0), INK, 4)
         s.text(x0 + 2 * k + 6, 26, t[name], bold=True, size=15)
         s.text(x0 + 6, y0 + 18, t['mast'], at='start', size=14)
-        s.text(*(q(1.65, .55) if name == 'his' else (x0 + 2 * k + 30, y0 - 2 * k + 20)), t['patch'], size=14)
+        s.text(*(q(3, 1.75) if name == 'his' else (x0 + 2 * k + 30, y0 - 2 * k + 20)), t['patch'], size=14)
         s.text(x0 + 2 * k + 6, 314, t['ground'] + ' ' + num(size, 0 if size < 2.5 else 2), GREEN, bold=True)
     return s
 
@@ -174,7 +174,8 @@ def half(t, num):
         n = (mid / f, 1)
         at = (x0 + k * mid, y0 - k * f)
         s.arrow(*at, at[0] + k * n[0] / 3, at[1] - k * n[1] / 3, GREEN, 3, head=9)
-    s.text(x0 - 90, y0 - 60, t['ball'], bold=True, size=15)
+    for i, part in enumerate(t['ball'].split(', ')):
+        s.text(x0 - 95, y0 - 76 + 22 * i, part, bold=True, size=15)
     s.text(x0 + 192, y0 + 26, t['at'], at='end', size=15), s.text(x0 + 200, y0 + 26, t['edge'], at='start', size=15), s.text(x0, y0 + 26, '0', size=15)
     for x in (0, 190, 200):
         s.line(x0 + x, y0 - 6, x0 + x, y0 + 9, INK, 2)
