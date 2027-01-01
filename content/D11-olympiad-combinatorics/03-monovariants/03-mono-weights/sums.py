@@ -75,6 +75,10 @@ if __name__ == '__main__':
                     kinds.add('across')
                     assert da == db == dm + 1 and isclose(change, -X ** dm)
     assert kinds == {'nearer', 'farther', 'across'}
+    # a jump straight away from the goal keeps x³ of the weight of its two pegs, so about three quarters are lost
+    for d in range(1, 6):
+        assert isclose(X ** (d + 2) / (X ** d + X ** (d + 1)), X ** 3)
+    assert round(X ** 3, 3) == .236
     # the endless sums
     assert isclose(sum(X ** d for d in range(2, 200)), 1)
     for n in range(2, 9):

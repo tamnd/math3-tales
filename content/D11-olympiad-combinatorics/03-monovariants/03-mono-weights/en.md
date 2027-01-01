@@ -29,7 +29,7 @@ Row 3 took them half an hour and eight pegs. Alice wrote the numbers 2, 4 and 8 
 
 "Fifty, then," said Oliver. "Or a hundred, to be safe."
 
-Corbren nodded and went for pegs. He brought fifty, and it did not work. He brought a hundred, between two fingers, and a peg came into row 4 with three others near it, and there it stuck. Oliver asked for the tenth row below the line, and for the twentieth. But a peg down there must jump to come up, each jump costs a peg, and the longer the way is, the less is left of those who set out.
+Corbren nodded and went for pegs. Oliver called the pegs that set out together an **army**. The army of fifty did not get there. From the army of a hundred, which Corbren had brought between two fingers, a peg came into row 4 with three others near it, and there it stuck. Oliver asked for the tenth row below the line, and for the twentieth. But a peg down there must jump to come up, each jump costs a peg, and the longer the way is, the less is left of those who set out.
 
 On the wall there were now fourteen pictures of armies that had not arrived. They look like a proof, and they prove nothing. Fourteen failures tell us about fourteen attempts, and there are endlessly many others. To say "it cannot be done", one needs a reason that also covers the attempts that nobody has made.
 
@@ -53,30 +53,30 @@ $$x+x^2=1,\qquad x=\frac{\sqrt5-1}2\approx0.618$$
 
 We take this one. Then nothing is lost in the best jump, and nothing is gained.
 
-![Figure 3. The weight of each hole near the goal, for x = 0.618, rounded to three places. Holes at the same distance have the same weight.](figs/03-en.svg)
+![Figure 3. The weight of each hole near the goal, for x = 0.618, rounded to three places. Holes at the same distance have the same weight. The lowest row shows the topmost pegs of the full board, just below the white line.](figs/03-en.svg)
 
 Further away from the goal this stays as it is, because all weights only shrink together. If one multiplies $x^2+x=1$ by $x$, one gets $x^3+x^2=x$, and so on for each distance. In Figure 3 one can check it: $0.236+0.382=0.618$.
 
-But not each jump goes towards the goal, and a reason for one kind of jump is a reason for one kind of jump. There are three kinds.
+But not each jump goes straight towards the goal. A peg that jumps takes two steps in a straight line, and each step leads one nearer to the goal or one farther away. Either both steps lead nearer, or both lead away, or the first leads nearer and the second away, because the peg passes the column or the row of the goal. First away and then nearer is not possible in a straight line. So there are three kinds of jumps, and no more.
 
 ![Figure 4. The three kinds of jumps. The pale pegs vanish, and the dark peg is the one that arrives. The weight never becomes larger.](figs/04-en.svg)
 
-If a peg jumps towards the goal, the weight stays the same. If it jumps away from the goal, two pegs vanish that are both nearer than the new one, so the weight falls. And if it jumps across the column of the goal, it comes down just as far from the goal as it was before, and the weight of the peg in the middle is lost. The same happens when it jumps across the row of the goal. So the weight of the whole position can stay or fall, but **no jump can make it larger**. It is a monovariant, a number that moves in one direction only.
+If a peg jumps towards the goal, the weight stays the same. If it jumps away from the goal, two pegs vanish that are both nearer than the new one, so the weight falls. And if it jumps across the column of the goal, it comes down just as far from the goal as it was before, and the weight of the peg in the middle is lost. The same happens when it jumps across the row of the goal. So the weight of the whole position can stay or fall, but **no jump can make it larger**. It is a monovariant.
 
-Now the matter is simple to say. A peg in the goal weighs $1$. So an army that weighs less than $1$ at the start will never get there, by any sequence of jumps, clever or stupid, tried or untried.
+The total of the bells and the pairs of the marbles changed at every move, and so they could promise an end. The weight is a monovariant of the other sort. In the best jumps it stands still, so it does not tell us that the jumping stops. But that is not our question. We want to know whether the goal can be reached, and for this it is enough that the weight never grows. A peg in the goal weighs $1$. So an army that weighs less than $1$ at the start will never get there, whatever jumps it makes.
 
 ::: {.verse}
 **The Peg's Arithmetic**
 
-| Two of us went, and one came back,
-|     And stood where two had been.
-| It weighed as much as both of us,
-|     Though it was just as thin.
+| Two of us went, and one arrived,
+|     A single peg of wood.
+| It weighs as much as both of us
+|     Together, where we stood.
 |
 | Another jumped the other way
-|     To have a look at the sea.
-| It lost the weight of half the crew,
-|     And it is lost to me.
+|     To look down at the sea.
+| Three quarters of the weight is gone,
+|     As far as I can see.
 :::
 
 ## How much does an endless army weigh?
@@ -103,7 +103,7 @@ Alice put down her pencil. The endless army weighs exactly $1$, and the goal wei
 
 "Then it just fits!" cried Oliver.
 
-It just does not. Whoever makes jumps, makes a first one, a second one and some last one, and in so many jumps only finitely many pegs can take part. All the others stand in their holes and watch. So somewhere a peg is left out, in fact endlessly many, and each of them had a weight that is missing from the sum. **Each finite part of the army weighs less than $1$.** No jump makes up for it. A peg in the goal would weigh $1$. So none ever gets there, not with a hundred pegs and not with a million.
+It just does not. Whoever gets to the goal gets there after some number of jumps, and in so many jumps only finitely many pegs can take part. All the others stand in their holes and watch. So somewhere a peg is left out, in fact endlessly many, and each of them had a weight that is missing from the sum. **Each finite part of the army weighs less than $1$.** No jump makes up for it. A peg in the goal would weigh $1$. So none ever gets there, not with a hundred pegs and not with a million.
 
 ## What the weight does not forbid
 
@@ -113,9 +113,9 @@ If the goal is one row lower, each peg is one step nearer to it, and each weight
 |---|---:|---:|---:|---:|---:|
 | Weight of the whole army | 6.854 | 4.236 | 2.618 | 1.618 | 1 |
 
-For row 4 there is $1.618$, and that is more than $1$. Does this show that row 4 can be reached? No. It shows only that the weight does not forbid it. A gate that is not locked has not yet carried anybody through. Whoever says "it can be done" must do it, and here it is done.
+For row 4 there is $1.618$, and that is more than $1$. Does this show that row 4 can be reached? No. It shows only that the weight does not forbid it. Whoever says "it can be done" must do it, and here it is done.
 
-![Figure 7. Twenty pegs bring one peg into row 4. The arrows show the next jumps in their order, and the last picture shows what is left.](figs/07-en.svg)
+![Figure 7. Twenty pegs bring one peg into row 4. Each picture shows the pegs before its jumps, and the numbers give the order of the jumps. After jump 19 one peg is left, and it stands in the goal.](figs/07-en.svg)
 
 These twenty pegs weigh exactly $1$ together, for the goal in row 4, so not one of the nineteen jumps may lose anything. None does. Whether fewer than twenty could be enough is another question. The answer is no, but this we take on trust here. The history notes say where it stands.
 
@@ -166,6 +166,6 @@ The three points after the last plus sign mean that the sum goes on without end.
 
 ## History notes
 
-**Conway's soldiers.** The mathematician John Conway, who was born in Liverpool in 1937, thought of this problem in 1961. He found weights like those of our story and proved with them that no army gets farther than four rows, if it jumps only along rows and columns. In 2007 George Bell, Daniel Hirschberg and Pablo Guerrero-García gave the smallest armies for the four rows, 2, 4, 8 and 20, and named a book by John Beasley for them. They ask the same question, how small an army can be, also for armies that may jump along the diagonals, and those get farther.
+**Conway's soldiers.** The mathematician John Conway, who was born in Liverpool in 1937, thought of this problem in 1961. He found weights like those of our story and proved with them that no army gets farther than four rows, if it jumps only along rows and columns. In 2007 George Bell, Daniel Hirschberg and Pablo Guerrero-García gave the sizes of the smallest armies for the four rows, 2, 4, 8 and 20 pegs, with a book by John Beasley as their source. They ask the same question, how small an army can be, also for armies that may jump along the diagonals, and those get farther.
 
 *Source: G. I. Bell, D. S. Hirschberg and P. Guerrero-García, "The minimum size required of a solitaire army", Integers 7 (2007), G07; MacTutor History of Mathematics, "John Horton Conway".*

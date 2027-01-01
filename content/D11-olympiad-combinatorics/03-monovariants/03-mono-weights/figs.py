@@ -7,22 +7,22 @@ TEXT = {
     'en': dict(
         goal='goal', row='row', line='white line', more='and so on without end', start='start', jump='jump', end='end', after='before jumps', middle='middle column', total='all together',
         near='towards the goal', far='away from the goal', over='across the column', same='stays the same', less='falls', before='before', then='after', rest='rest', sum='x³ + x² + x² = 1', side='x⁴ + x⁵ + x⁶ + ... = x²',
-        dist='distance', done='row 4 is reached', lath='the whole lath = 1',
+        dist='distance', jumps='jumps', top='top pegs', lath='the whole lath = 1',
         road=[('Many tries', 'they prove nothing'), ('Weigh the holes', 'near is heavy'), ('Check each jump', 'three kinds'),
               ('Weigh all pegs', 'exactly 1'), ('Each part is less', 'so row 5 is too far')],
         titles=['A board with pegs in all holes below a line, and a goal in row 5 above it', 'Four pegs and three jumps into row 2',
                 'The weights of the holes near the goal: 1, 0.618, 0.382, 0.236 and so on', 'A jump towards the goal, a jump away from it and a jump across its column, with the weights',
-                'A lath of length 1 that is cut into x squared, x cubed and so on', 'The endless army with the weight of each column', 'The twenty pegs for row 4 and their nineteen jumps in seven pictures',
+                'A lath of length 1 that is cut into x squared, x cubed and so on', 'The endless army with the weight of each column', 'The twenty pegs for row 4 and their nineteen jumps in six pictures',
                 'Five steps: many tries, weigh the holes, check each jump, weigh all pegs, each part is less']),
     'vi': dict(
         goal='đích', row='hàng', line='vạch trắng', more='cứ thế đến vô tận', start='lúc đầu', jump='cú nhảy', end='cuối cùng', after='trước các cú', middle='cột giữa', total='tất cả cộng lại',
         near='về phía đích', far='ra xa đích', over='ngang qua cột có đích', same='giữ nguyên', less='giảm', before='trước', then='sau', rest='còn lại', sum='x³ + x² + x² = 1', side='x⁴ + x⁵ + x⁶ + ... = x²',
-        dist='khoảng cách', done='đã lên hàng 4', lath='cả thanh gỗ = 1',
+        dist='khoảng cách', jumps='cú nhảy', top='chốt cao nhất', lath='cả thanh gỗ = 1',
         road=[('Thử nhiều lần', 'chưa chứng minh gì'), ('Cân từng lỗ', 'gần đích thì nặng'), ('Xét mọi cú nhảy', 'có ba loại'),
               ('Cân cả đội quân', 'đúng bằng 1'), ('Mỗi phần nhẹ hơn', 'nên hàng 5 quá xa')],
         titles=['Tấm bảng có chốt ở mọi lỗ dưới vạch, và đích ở hàng 5 phía trên', 'Bốn chiếc chốt và ba cú nhảy lên hàng 2',
                 'Trọng lượng các lỗ gần đích: 1; 0,618; 0,382; 0,236 ...', 'Một cú nhảy về phía đích, một cú ra xa đích và một cú ngang qua cột có đích, kèm trọng lượng',
-                'Thanh gỗ dài 1 được cưa thành x bình phương, x lập phương ...', 'Đội quân vô tận với trọng lượng từng cột', 'Hai mươi chiếc chốt lên hàng 4 và mười chín cú nhảy trong bảy hình',
+                'Thanh gỗ dài 1 được cưa thành x bình phương, x lập phương ...', 'Đội quân vô tận với trọng lượng từng cột', 'Hai mươi chiếc chốt lên hàng 4 và mười chín cú nhảy trong sáu hình',
                 'Năm bước: thử nhiều lần, cân từng lỗ, xét mọi cú nhảy, cân cả đội quân, mỗi phần nhẹ hơn']),
 }
 
@@ -31,13 +31,19 @@ def hole(s, x, y, r=5):
     s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#fff" stroke="{GREY}" stroke-width="1.3"/>')
 
 
+def white_line(s, x1, x2, y):
+    """The white line of the board, with a dark edge so that one sees it on white paper."""
+    s.line(x1, y, x2, y, '#6b6b6b', 7)
+    s.line(x1, y, x2, y, '#fff', 3.6)
+
+
 def board(s, x0, y0, u, cols, rows, pegs, goal=None, r=7, v=None):
     """(x0, y0) is the hole (0, 0). Rows go up on the sheet."""
     v = v or u
 
     def at(h):
         return x0 + h[0] * u, y0 - h[1] * v
-    s.line(x0 + (cols[0] - .6) * u, y0 - .5 * v, x0 + (cols[1] + .6) * u, y0 - .5 * v, INK, 2)
+    white_line(s, x0 + (cols[0] - .6) * u, x0 + (cols[1] + .6) * u, y0 - .5 * v)
     for c in range(cols[0], cols[1] + 1):
         for y in range(rows[0], rows[1] + 1):
             p = at((c, y))
@@ -77,7 +83,7 @@ def whole(t, num):
     at = board(s, 350, 250, 34, (-7, 7), (-4, 5), full, (0, 5), 8)
     x, y = at((0, 5))
     s.line(x, 8, x, y - 11, GREY, 1.5)
-    s.text(x + 24, y + 6, t['goal'], at='start', bold=True)
+    s.text(x + 14, y - 20, t['goal'], at='start', bold=True)
     for k in range(1, 6):
         s.text(at((-7, k))[0] - 24, at((0, k))[1] + 5, f"{t['row']} {k}", at='end', size=15)
     s.text(at((7, 0))[0] + 26, at((0, .5))[1] + 5, t['line'], at='start', size=14)
@@ -101,14 +107,20 @@ def four(t, num):
 
 
 def weights(t, num):
-    s, u = Sheet(700, 400), 72
-    x0, y0 = 350, 60
+    """The rows 5 to 1 above the white line, and the first row of pegs below it."""
+    s, u, v = Sheet(700, 412), 64, 64
+    x0, y0 = 404, 42
+    for k in range(6):
+        y = y0 + k * v + (18 if k == 5 else 0)
+        s.text(122, y + 5, t['top'] if k == 5 else f"{t['row']} {5 - k}", at='end', size=15)
+    white_line(s, 138, 670, y0 + 4.5 * v + 9)
+    s.text(122, y0 + 4.5 * v + 14, t['line'], at='end', size=15)
     for c in range(-4, 5):
-        for k in range(-0, 5):
+        for k in range(6):
             d = abs(c) + k
-            x, y = x0 + c * u, y0 + k * u
+            x, y = x0 + c * u, y0 + k * v + (18 if k == 5 else 0)
             w = X ** d
-            s.rect(x - 33, y - 30, 66, 60, GOLD if d == 0 else BLUE, '#fff', 2, 6, .85 if d == 0 else .08 + .55 * w)
+            s.rect(x - 30, y - 28, 60, 56, GOLD if d == 0 else PEG if k == 5 else BLUE, '#fff', 2, 6, .85 if d == 0 else .22 if k == 5 else .08 + .55 * w)
             s.text(x, y + 1, num(w, 3) if d else '1', '#fff' if d == 0 else INK, size=17, bold=True)
             s.text(x, y + 20, t['goal'] if d == 0 else ('x' if d == 1 else 'x' + ''.join('⁰¹²³⁴⁵⁶⁷⁸⁹'[int(k)] for k in str(d))), '#fff' if d == 0 else INK, size=14)
     return s
@@ -135,7 +147,8 @@ def kinds(t, num):
         cx = [110, 350, 590][n]
         s.text(cx, 24, word, bold=True)
         w = [X ** distance(h, 5) for h in (a, m, b)]
-        s.text(cx, 236, f"{t['before']}: {num(w[0], 3)} + {num(w[1], 3)} = {num(w[0] + w[1], 3) if n else num(1)}", size=15)
+        both_before = num(w[0] + w[1], 3) if w[0] + w[1] < .999 else num(1)
+        s.text(cx, 236, f"{t['before']}: {num(w[0], 3)} + {num(w[1], 3)} = {both_before}", size=15)
         s.text(cx, 260, f"{t['then']}: {num(w[2], 3) if w[2] < 1 else num(1)}", size=15)
         s.text(cx, 292, res, bold=True)
     return s
@@ -196,20 +209,21 @@ def army(t, num):
     return s
 
 
-CUTS = [(0, 3), (3, 6), (6, 9), (9, 12), (12, 15), (15, 19), (19, 19)]
+# the jumps of each picture, and its lowest and highest row: rows without a peg and without a jump are left out
+CUTS = [(0, 3, -3, 1), (3, 6, -3, 2), (6, 9, -3, 3), (9, 12, -3, 3), (12, 15, -2, 3), (15, 19, -2, 4)]
 
 
 def twenty(t, num):
-    s, u = Sheet(700, 896), 34
+    s, u, v = Sheet(700, 924), 37, 37
     steps = positions(ROW4)
-    for n, (a, b) in enumerate(CUTS):
-        x0 = (172, 524)[n % 2] if n < 6 else 348
-        y0 = 148 + n // 2 * 246
-        at = board(s, x0, y0, u, (-4, 4), (-3, 4) if n < 6 else (0, 4), steps[a], (0, 4), 7, v=27)
-        word = f"{t['jump']} {a+1}-{b}" if a < b else t['done']
-        s.text(at((-4, 4))[0] - 8, at((0, 4))[1] - 20, word.replace('-', ', ' if b - a == 2 else ' → '), at='start', size=15, bold=True)
+    for n, (a, b, low, high) in enumerate(CUTS):
+        x0, y0 = (174, 526)[n % 2], (132, 440, 790)[n // 2]
+        assert all(low <= y <= high for p in steps[a:b + 1] for _, y in p)
+        at = board(s, x0, y0, u, (-4, 4), (low, high), steps[a], (0, 4) if high == 4 else None, 8, v=v)
+        s.text(at((-4, 0))[0] - 8, at((0, max(high, CUTS[n ^ 1][3])))[1] - 24, f"{t['jumps']} {', '.join(str(k + 1) for k in range(a, b))}", at='start', bold=True)
         for k in range(a, b):
-            leap(s, *map(at, ROW4[1][k]), 7, label=k + 1, bend=.3)
+            leap(s, *map(at, ROW4[1][k]), 8, label=k + 1, bend=.3)
+    assert steps[-1] == {(0, 4)}
     return s
 
 
