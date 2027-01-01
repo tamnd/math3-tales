@@ -20,7 +20,7 @@ TEXT = {
                 'A grid of pairs from -4 to 4. Full dots where the sum of the two numbers can be divided by 3, and two arrows to (2, 1) and (1, 2)',
                 'The water falls from 1 litre in one, two and four steps and along a smooth curve. At the end 0, 0.25, 0.32 and 0.37 are left',
                 'Two rows of dials that go on to the right. In the first each number moves to the right, in the second to the left',
-                'A grid of pairs with the arrows (1, 1) and (1, -1). Full dots where the sum is even, and the pair (1, 0) as a ring between the halves of the arrows',
+                'A grid of pairs with the arrows (1, 1) and (1, \u22121). Full dots where the sum is even, and the pair (1, 0) as a ring between the halves of the arrows',
                 'Six steps: the card, door A6, door N4, door N7, the back, the axes']),
     'vi': dict(
         doors=[('A6', 'Xưởng Mũi Tên', 'Không Phép Chia'), ('N4', 'Cối Xay', 'Tự Chạy'), ('N7', 'Đại Dương', 'Hàm Số')],
@@ -28,14 +28,14 @@ TEXT = {
         litres='lít', minute='phút', beats=['1 nhịp', '2 nhịp', '4 nhịp', 'không nhịp'],
         right='sang phải', left='sang trái', before='trước', after='sau', gone='{} rơi mất', zero='chỉ có 0',
         half='mỗi trục một nửa',
-        road=[('Tấm thẻ', 'từ Chương 2'), ('Cửa A6', 'không có một nửa'), ('Cửa N4', 'không có nhịp'),
+        road=[('Tấm thẻ', 'từ Chương 2'), ('Cửa A6', 'không bán nửa mũi tên'), ('Cửa N4', 'không có nhịp'),
               ('Cửa N7', 'không có điểm cuối'), ('Mặt sau', 'lý do cần những gì'), ('Hai trục', 'đơn giản, nếu được')],
         titles=['Giếng thang máy với buồng thang chở Alice, Oliver và Giáo sư Abel, phía trên có ba cánh cửa: A6, N4 và N7',
-                'Hàng trên là các giờ từ 0 đến 4 với mũi tên tới giờ gấp đôi, giờ nào cũng trúng. Hàng dưới là các số từ 0 đến 4 với mũi tên tới 0, 2, 4, 6, 8, còn các số lẻ thì trống',
+                'Hàng trên là các giờ từ 0 đến 4 với mũi tên tới giờ gấp đôi, giờ nào cũng có mũi tên tới. Hàng dưới là các số từ 0 đến 4 với mũi tên tới 0, 2, 4, 6, 8, còn các số lẻ thì trống',
                 'Lưới các cặp số từ -4 đến 4. Chấm đặc ở nơi tổng hai số chia hết cho 3, và hai mũi tên tới (2; 1) và (1; 2)',
                 'Nước giảm từ 1 lít theo một, hai, bốn bậc và theo một đường trơn. Cuối cùng còn 0; 0,25; 0,32 và 0,37',
                 'Hai hàng mặt số kéo dài mãi sang phải. Ở hàng đầu các con số dời sang phải, ở hàng sau dời sang trái',
-                'Lưới các cặp số với hai mũi tên (1; 1) và (1; -1). Chấm đặc ở nơi tổng là số chẵn, còn cặp (1; 0) là một vòng tròn nằm giữa nửa của hai mũi tên',
+                'Lưới các cặp số với hai mũi tên (1; 1) và (1; \u22121). Chấm đặc ở nơi tổng là số chẵn, còn cặp (1; 0) là một vòng tròn nằm giữa nửa của hai mũi tên',
                 'Sáu chặng: tấm thẻ, cửa A6, cửa N4, cửa N7, mặt sau, hai trục']),
 }
 
@@ -111,7 +111,11 @@ def draw(lang, t, num):
             pts.append(p((k + 1) / n, left))
             left *= 1 - 1 / n
             pts.append(p((k + 1) / n, left))
-        s.curve(pts, colour, width)
+        if n == 1:
+            for a, b in zip(pts, pts[1:], strict=False):
+                s.line(*a, *b, colour, 2.5, '8 6')
+        else:
+            s.curve(pts, colour, width)
         assert abs(left - steps(n)) < 1e-12
     s.curve([p(i / 50, exp(-i / 50)) for i in range(51)], ORANGE, 3.5)
     for v, name, colour, dy in ((0, 0, GREY, -6), (.25, 1, INK, 8), (steps(4), 2, BLUE, 5), (exp(-1), 3, ORANGE, -2)):
@@ -153,7 +157,7 @@ def draw(lang, t, num):
         s.add(f'<circle cx="{p(*v)[0]}" cy="{p(*v)[1]}" r="{6 if even else 4}" fill="{BLUE if even else "#fff"}" stroke="{BLUE if even else GREY}" stroke-width="1.5"/>')
     for v, dy in (((1, 1), -12), ((1, -1), 24)):
         s.arrow(*p(0, 0), *p(*v), BLUE, 3)
-        s.text(p(*v)[0] + 10, p(*v)[1] + dy, f'({v[0]}{c} {v[1]})', BLUE, 'start', 15, True)
+        s.text(p(*v)[0] + 10, p(*v)[1] + dy, f'({v[0]}{c} {v[1]})'.replace('-', '\u2212'), BLUE, 'start', 15, True)
     s.line(*p(.5, .5), *p(1, 0), ORANGE, 2, '5 4')
     s.line(*p(.5, -.5), *p(1, 0), ORANGE, 2, '5 4')
     for v in ((.5, .5), (.5, -.5)):

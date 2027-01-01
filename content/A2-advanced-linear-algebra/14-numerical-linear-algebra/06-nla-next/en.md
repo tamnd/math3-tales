@@ -7,7 +7,7 @@ by: "Professor Abel, behind his newspaper"
 
 Oliver had packed one sentence. More would not fit into his pocket, he said, since the dice were in there already. While Gilmirk was setting the lever to UP, he took out the card and read it to the others once more: *A machine that forgets nothing reaches everything.*
 
-It was the best thing that he had found in the Dark Works, the halls deep under the valley. To **forget** means that two different pushes give the same answer. What a machine **reaches** is all that can come out of it. And his machines take $n$ numbers and give $n$ numbers back. For them one half of the sentence brings the other half for nothing, and the reason is a count from Chapter 2. The directions that the machine forgets and the directions that come out are together $n$. If it forgets $0$, then $n$ come out, and there are no more.
+It was the best thing that he had found in the Dark Works, the halls deep under the valley. To **forget** means that two different pushes give the same answer. What a machine **reaches** is all that can come out of it. And his machines take $n$ numbers and give $n$ numbers back. The sentence has two halves: the machine *forgets nothing*, and it *reaches everything*. For his machines each half brings the other one with it. The reason is a count from Chapter 2. The directions that the machine forgets and the directions that come out are together $n$. If it forgets $0$, then $n$ come out, and there are no more. If $n$ come out, it has forgotten $0$.
 
 Gilmirk, who rings the bell for the lift, had nothing against it. He gave them a jar of soup to take along, mostly onions, and rang. The cage shook and rose. On the way down crates had stood at its back wall. Now the crates were gone, and one saw that the shaft had doors on that side too. Beside each of them was a name, and a letter with a number.
 
@@ -19,7 +19,7 @@ Would the card be good for anything behind those doors? Alice wished to see it a
 |---|---:|---:|---:|---:|---:|
 | Doubled | 0 | 2 | 4 | 1 | 3 |
 
-Five different hours come out, so nothing is forgotten. And all five are there. The card was right. Then the lift stopped.
+Five different hours come out, so nothing is forgotten. And all five are there. The card was right. On this clock even $1$ has a half, the $3$. Then the lift stopped.
 
 ## No halves
 
@@ -29,7 +29,7 @@ Oliver tried the doubling again. Here $0,1,2,3$ become $0,2,4,6$. Two different 
 
 ![Figure 2. Doubling on the clock with five hours, and doubling with whole numbers. On the clock each hour is hit, below it each second number is left out.](figs/02-en.svg)
 
-Oliver looked at his card as if it had got wet. With two dials it was no better. Alice took the plate that turns $(a,b)$ into $(2a+b,\,a+2b)$. Its two dials together show $3a+3b$, so their sum can always be divided by $3$. The pair $(1,0)$ has the sum $1$, and it never comes out. Another plate turns $(a,b)$ into $(2a+b,\,a+b)$, and this one reaches every pair: $(x,y)$ comes from $(x-y,\,2y-x)$.
+With two dials it was no better. Alice took the plate that turns $(a,b)$ into $(2a+b,\,a+2b)$. Its two dials together show $3a+3b$, so their sum can always be divided by $3$. The pair $(1,0)$ has the sum $1$, and it never comes out. Another plate turns $(a,b)$ into $(2a+b,\,a+b)$, and this one reaches every pair: $(x,y)$ comes from $(x-y,\,2y-x)$.
 
 | Plate | Determinant | It forgets | It reaches |
 |---|---:|---|---|
@@ -39,25 +39,27 @@ Oliver looked at his card as if it had got wet. With two dials it was no better.
 
 ![Figure 3. What the first plate reaches: each third pair of whole numbers. Both directions are there, and still most pairs are missing.](figs/03-en.svg)
 
-The second column says where the trouble sits. To run a plate backwards, one divides by its determinant at the end. Behind this door one may do so only with $1$ and $-1$. So the sentence falls apart into two. Nothing is forgotten if the determinant is not $0$. Everything is reached if it is $1$ or $-1$. And what about the count? It is still right: two directions go in, and two come out. But here a direction is no longer the same as all the points in it.
+The second column says where the trouble sits. To run a plate backwards, one multiplies and subtracts whole numbers, and at the end one divides by the determinant. Behind this door one may divide only by $1$ and $-1$. So each half of the sentence now has its own condition. Nothing is forgotten if the determinant is not $0$. Everything is reached if it is $1$ or $-1$.
+
+And what about the count? It is still right, but it counts directions. The doubling machine has one direction, and $2,4,6$ lie in it, so by the count nothing is missing. Where one may divide, one arrow of a direction brings all the others, because it can be stretched by each factor. Here only whole factors are sold. From the $2$ one gets $4$ and $6$, and the $1$ and the $3$ in the same direction are left out.
 
 ## No beats
 
 At the next door one heard the machine before one read the name: *The Mill That Runs by Itself*, N4. It had no button. Downstairs a machine makes a beat, and then it waits. This one ran all the time. Its plate said how fast each dial moves at this moment.
 
-In front of the mill stood a barrel with $1$ litre of water and a tap. The more water there is, the faster it runs: with $x$ litres in the barrel, $x$ litres flow out per minute. In a works with beats this would be quickly done. In one beat of a minute, $1-1=0$ litres are left. The barrel is empty, and nobody can say any more how much was in it. Two beats of half a minute each take away half of what is there, so $\frac14$ litre is left.
+In front of the mill stood a barrel with $1$ litre of water and a tap. The more water there is, the faster it runs: with $x$ litres in the barrel, $x$ litres flow out per minute. So the barrel is a mill with one dial, and its plate is the single number $-1$. In a works with beats this would be quickly done. In one beat of a minute, $1-1=0$ litres are left. The barrel is empty, and nobody can say any more how much was in it. Two beats of half a minute each take away half of what is there, so $\frac14$ litre is left.
 
 | Beats in one minute | 1 | 2 | 4 | 10 | 100 |
 |---|---:|---:|---:|---:|---:|
 | Litres left | 0 | 0.250 | 0.316 | 0.349 | 0.366 |
 
-![Figure 4. The barrel during one minute, with one, two and four beats, and with the tap that runs without beats.](figs/04-en.svg)
+![Figure 4. The barrel during one minute, with one beat (dashed), with two and four beats, and with the tap that runs without beats.](figs/04-en.svg)
 
 The smaller the beats, the nearer one comes to $e^{-1}$, about $0.368$. This is what is left with a tap that runs all the time. After $t$ minutes, $x$ litres have become $e^{-t}x$. This is never $0$, and if one multiplies by $e^t$, one knows what was there. The tap forgets nothing.
 
 Is it so with every plate? Oliver looked for the most forgetful one that he knew, a stair of two steps: $A$ turns $(x,y)$ into $(y,0)$. Downstairs it has forgotten everything after two beats. In the mill it says: the first dial moves with the speed $y$, and the second one stands still. After $t$ minutes the dials show $(x+ty,\,y)$. Whoever wants to go back takes away $ty$ again. Nothing is lost.
 
-One writes $e^{tA}$ for what the mill with the plate $A$ does in $t$ minutes. It is the series of the number $e$, with plates in it, $I+tA+\frac12t^2A^2+\cdots$. For Oliver's plate it ends after $tA$, because $A^2=0$. The mill can always be run backwards, and $e^{-tA}$ does it. That this holds for each plate we take on trust until N4. So behind this door the first half of the card is always fulfilled, and the second half with it. Oliver stroked his card flat again.
+One writes $e^{tA}$ for what the mill with the plate $A$ does in $t$ minutes. It is the series of the number $e$, with plates in it, $I+tA+\frac12t^2A^2+\cdots$. For Oliver's plate it ends after $tA$, because $A^2=0$. The mill can always be run backwards, and $e^{-tA}$ does it. That this holds for each plate we take on trust until N4. So behind this door nothing is ever forgotten, and by the count everything is reached. Oliver stroked his card flat again.
 
 ::: {.verse}
 **Three Doors**
@@ -68,9 +70,9 @@ One writes $e^{tA}$ for what the mill with the plate $A$ does in $t$ minutes. It
 |     And back again can run.
 |
 | Behind the third the row of dials
-|     Goes on and has no end.
-| So turn the card before you trust
-|     What it may say, my friend.
+|     Goes on without a last.
+| One half is true, the other not:
+|     Do not believe too fast.
 :::
 
 ## No end
@@ -85,32 +87,30 @@ Nothing is forgotten, for one can still read all numbers, one place farther on. 
 
 ![Figure 5. The endless row. To the right nothing is forgotten, and the first dial can only show 0. To the left everything is reached, and the first number falls out.](figs/05-en.svg)
 
-So the two halves of the sentence no longer have anything to do with each other. Where does the reason fail this time? One may divide here as much as one likes. But the count was: $n$ less what is forgotten is what comes out. An endless row less one dial is an endless row, and from this nobody can conclude that the one is missing. Downstairs even a machine that keeps all lengths can be run backwards, because it forgets nothing. The shift to the right keeps the length too, $(3,4,0,0,\dots)$ and $(0,3,4,0,\dots)$ both have the length $5$, and still it misses a dial.
+So the two halves of the sentence no longer have anything to do with each other. Where does the reason fail this time? One may divide here as much as one likes. But the count was: $n$ less what is forgotten is what comes out. An endless row less one dial is an endless row, and from this nobody can conclude that the one is missing. Downstairs a machine that keeps all lengths can always be run backwards, because it forgets nothing. The shift to the right keeps the length too, $(3,4,0,0,\dots)$ and $(0,3,4,0,\dots)$ both have the length $5$, and still it misses a dial.
 
 ## The back of the card
 
 In the lift it was quiet for a while. Oliver said that he would throw the card away. Alice took it out of his hand, turned it over, and wrote on the back: *If one may divide, and if the dials have an end.*
 
-These are the two places where the reason leans on something. At the first door the first support was missing, at the third door the second one. In the mill both were there. The front of the card had become no worse by this. It only says now when one may believe it. And whoever knows the reason for a sentence does not need to try every door. He reads the back and knows where to look.
+These are the two places where the reason leans on something. At the first door the first support was missing, at the third door the second one. In the mill both were there. With both the front of the card is always true. If one is missing, it can be wrong, and one has to look again.
 
 One more thing belongs in the luggage: choose the axes so that the machine becomes simple. The plate of the first door, with the rows $2,1$ and $1,2$, multiplies the arrow $(1,1)$ by $3$ and the arrow $(1,-1)$ by $1$. In the mill these two axes are a gift. Each runs by itself, one with $e^{3t}$ and the other with $e^t$. In the Arrow Workshops they are of no use, because
 
 $$(1,0)=\tfrac12(1,1)+\tfrac12(1,-1),$$
 
-and halves are not sold there. Good advice has a back too.
+and halves are not sold there.
 
-![Figure 6. The axes (1, 1) and (1, -1). With whole numbers they reach only the full dots. The pair (1, 0) would need halves.](figs/06-en.svg)
+![Figure 6. The axes (1, 1) and (1, −1). With whole numbers they reach only the full dots. The pair (1, 0) would need halves.](figs/06-en.svg)
 
-The lift passed the other doors without stopping. Alice wrote down what she could read.
+The lift passed the other doors without stopping. Alice wrote down four of them.
 
 | Door | Volume | What goes on there |
 |---|---|---|
-| A17 | Matrix Analysis | One compares machines by their singular values |
 | N12 | Spectral Theory | Endless machines, some without any eigenvector |
-| G3, G4 | Curves and Surfaces, Manifolds | The forms of Chapter 10 measure a hill, Chapter 12 measures areas on it |
-| P2, D3 | Statistics, Graph Theory | Shadows of data, and the eigenvalues of a net of roads |
-| C1, C3, C4 | Numerical Analysis, Numerical Linear Algebra, Optimization | The engine with few digits, with proofs, and the way to the bottom of a bowl |
-| F4 | Formal Mathematics | A computer reads each line of a proof |
+| G3 | Curves and Surfaces | The forms of Chapter 10 measure a hill |
+| P2 | Statistics | Shadows of data |
+| C3 | Numerical Linear Algebra | The engine with few digits, this time with the proofs |
 
 Then the grating opened. Upstairs it was so bright that one could see much farther than three steps, and for a moment nobody knew where to look. Professor Abel bought a new newspaper. Oliver put the card into his pocket, with the back to the front.
 
@@ -120,20 +120,20 @@ Far below somebody knocked on a machine, once, and waited.
 
 ![Figure 7. The way of the tale. Three doors, and what is different behind each.](figs/07-en.svg)
 
-One sentence went up with the lift. Where one cannot divide, it is wrong, and two different conditions take its place. Where a machine runs without beats, it holds, and its first half is a present. Where the dials have no end, each half can be true without the other. The reason of the sentence had told all this in advance, if one asked it what it needs.
+One sentence went up with the lift. Where one cannot divide, it can be wrong, and with whole numbers each half has its own condition. Where a machine runs without beats, it holds, because nothing is ever forgotten there. Where the dials have no end, each half can be true without the other. One could see this in advance from the reason: it needs division, and it needs a last dial.
 
 ::: {.verse}
 **What One Takes Upstairs**
 
 | We leave the lamps, we leave the stairs,
-| The counter that served only pairs,
-| The soup, the steam, the echoing hall,
+| The engine nobody repairs,
+| The knocks, the steam, the echoing hall,
 | The gauges on their patient wall.
 |
 | We take one card, and that is light.
 | The front says what we know is right.
 | The back says, in a smaller hand,
-| On which two floors the words can stand.
+| What must be there to let it stand.
 :::
 
 ## The mathematical secret
@@ -176,7 +176,7 @@ Whoever learns something new can ask the same with each sentence: what did the r
 
 ## History notes
 
-**A woman asks what the reason needs.** In 1921 Emmy Noether published a paper on ideal theory in rings. A ring is a set of numbers, or of things like numbers, in which one can add, subtract and multiply, and dividing is not promised. One theorem in it cuts an ideal, a certain part of a ring, into simpler ones. Emanuel Lasker, who became world chess champion, had proved this before for polynomials. She proved it for each commutative ring in which a growing chain of ideals must come to an end. Until 1919 she had no post in Göttingen. A course of hers in the winter of 1916 was announced under the name of Hilbert, "with the assistance of Dr E Noether".
+**A woman asks what the reason needs.** In 1921 Emmy Noether published a paper on ideal theory in rings. A ring is a set of numbers, or of things like numbers, in which one can add, subtract and multiply, and dividing is not promised. One theorem in it cuts an ideal, a certain part of a ring, into simpler ones. The world chess champion Emanuel Lasker had proved this before for polynomials. She proved it for each commutative ring in which a growing chain of ideals must come to an end. Until 1919 she had no post in Göttingen. A course of hers in the winter of 1916 was announced under the name of Hilbert, "with the assistance of Dr E Noether".
 
 *Source: J. J. O'Connor and E. F. Robertson, Emmy Amalie Noether, MacTutor History of Mathematics, University of St Andrews.*
 
