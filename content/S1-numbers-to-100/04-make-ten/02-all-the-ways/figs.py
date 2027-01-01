@@ -16,8 +16,8 @@ CAT_ROW = 4                                          # the cat sits on the fifth
 assert WAYS[CAT_ROW] == (2, 4)
 LEMONS, COVERED = 6, 2
 
-SUNNY = ('#f0a13a', '#b8661c')
-SHADY = ('#8b7a6c', '#55483f')
+SUNNY = ('#f8cf78', '#bd7a22')                       # still pale: they came here to turn orange
+SHADY = ('#a85a24', '#5c2f12')
 
 TEXT = {
     'en': dict(
@@ -42,7 +42,7 @@ TEXT = {
 
 
 def pumpkin(x, y, k=1.0, shade=False):
-    """A pumpkin that lies on (x, y); it is 72 k wide and 50 k high. In the shade it is grey and has no light spot."""
+    """A pumpkin that lies on (x, y); it is 72 k wide and 50 k high. In the shade it is dark and has no light spot."""
     fill, edge = SHADY if shade else SUNNY
     g = (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{edge}" stroke-width="2.4" stroke-linejoin="round"><path d="M-3 -46 Q-4 -58 6 -60 L10 -54 Q4 -52 5 -45 Z" fill="{"#4c5a48" if shade else "#5f8f5b"}"/>'
          f'<ellipse cx="-20" cy="-24" rx="16" ry="21" fill="{fill}"/><ellipse cx="20" cy="-24" rx="16" ry="21" fill="{fill}"/><ellipse cx="0" cy="-24" rx="17" ry="24" fill="{fill}"/>')
@@ -50,7 +50,8 @@ def pumpkin(x, y, k=1.0, shade=False):
 
 
 def scene(shade):
-    """The wall, the sun on the line that goes over the wall to the end of the shadow, and the six pumpkins."""
+    """The wall, the sun on the line that goes over the wall to the end of the shadow, and the six pumpkins.
+    At the end the picture is turned over, so that the wall is at the right: from left to right the row reads sun, then shade, as the words do."""
     s = Sheet(700, 400)
     meadow(s, 130, sea=False)
     left, right, top = WALL
@@ -74,24 +75,25 @@ def scene(shade):
         s.add(kit.cat(ROW[shade], GROUND - 40, .95, '#26241f', 1))
     else:
         s.add(kit.cat(106, top - 10, .95, '#26241f', -1))
+    s.body = ['<g transform="translate(700 0) scale(-1 1)">', *s.body, '</g>']
     return s
 
 
 def sheet_of_ways(s, t, digits, cat=None):
-    """Alice's paper: a row for each way, the dark ones at the left as in the meadow."""
+    """Alice's paper: a row for each way, the dark ones at the right as in the meadow."""
     x0, y0, dy, k = 185, 94, 52, .72
     s.rect(0, 0, s.w, s.h, '#abc98d')
     s.rect(60, 14, 580, s.h - 28, '#fffdf7', '#8a8a8a', 2, r=4)
     if digits:
-        s.text(116, 52, t['shade'], size=22)
-        s.text(590, 52, t['sun'], size=22)
+        s.text(116, 52, t['sun'], size=24)
+        s.text(590, 52, t['shade'], size=24)
     for i, (sun, shade) in enumerate(WAYS):
         y = y0 + i * dy
         for j in range(PUMPKINS):
-            s.add(pumpkin(x0 + j * 66, y + 20, k, j < shade))
+            s.add(pumpkin(x0 + j * 66, y + 20, k, j >= sun))
         if digits:
-            s.text(116, y + 13, shade, size=34, bold=True)
-            s.text(590, y + 13, sun, size=34, bold=True)
+            s.text(116, y + 13, sun, size=34, bold=True)
+            s.text(590, y + 13, shade, size=34, bold=True)
     if cat is not None:
         y = y0 + cat * dy + 22
         s.rect(x0 - 34, y - 46, 6 * 66 + 2, 48, '#26241f', r=22)
@@ -123,14 +125,14 @@ def draw(lang, t, num):
         s.line(0, y, 700, y, '#c9a06c', 2)
     places = [100 + i * 100 for i in range(LEMONS)]
     s.add(*(lemon(x, 132) for x in places))
-    edge = (places[COVERED - 1] + places[COVERED]) / 2
-    assert sum(x < edge for x in places) == COVERED
-    s.path(f'M-10 70 H{edge} Q{edge - 8} 130 {edge} 196 H-10 Z', fill='#f4f1ea', stroke=DARK, width=2.5)
+    edge = (places[-COVERED - 1] + places[-COVERED]) / 2
+    assert sum(x > edge for x in places) == COVERED
+    s.path(f'M710 70 H{edge} Q{edge + 8} 130 {edge} 196 H710 Z', fill='#f4f1ea', stroke=DARK, width=2.5)
     for a in (22, 36):
-        s.line(edge - a, 72, edge - a, 194, '#cf4a3c', 5)
-    for x in places[:COVERED]:
+        s.line(edge + a, 72, edge + a, 194, '#cf4a3c', 5)
+    for x in places[-COVERED:]:
         s.path(f'M{x - 34} 136 Q{x} 84 {x + 30} 136', stroke='#bdb7a8', width=3, opacity=0)
-    s.arrow(edge + 6, 226, edge + 92, 226, INK, 4, head=18)
+    s.arrow(edge - 6, 226, edge - 92, 226, INK, 4, head=18)
     s.save('07', lang, t['t7'])
 
 

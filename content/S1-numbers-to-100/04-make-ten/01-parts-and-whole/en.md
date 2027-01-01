@@ -17,7 +17,7 @@ Alice stands on the other side.
 
 Euclid the cat sits on top of the wall. He sees both sides. He could say something now. But he is a cat, and he does not.
 
-An old man with a long rope comes over the meadow. This is Enzo. The geese are his, and he wants to take them home.
+An old man comes over the meadow, with a long rope and a bag of corn. This is Enzo. The geese are his, and he wants to take them home.
 
 "How many are there?" he calls.
 
@@ -27,35 +27,35 @@ An old man with a long rope comes over the meadow. This is Enzo. The geese are h
 
 Oliver counts again, with his finger. Five. Alice counts again too. Two. That does not take her long.
 
-"That is odd," says Enzo. "I have seven."
+"That is odd," says Enzo. "I know my geese. They are not five, and they are not two."
 
-Five, two and seven. Three people, and three numbers.
+One meadow, and two numbers. Somebody must be wrong. Who is it? What do *you* say?
 
-One of them must be wrong. Who is it? What do *you* say?
-
-Enzo scratches his beard. Then he walks along the wall, past the ivy and past the loose stone, until the wall stops. Each wall stops somewhere.
+Enzo scratches his beard. Then he walks along the wall, past the ivy and past the loose stone. It is a long wall, but it does stop.
 
 ![Here the wall ends. Put your finger on Oliver's side and count. Count Alice's side. Then count all the geese.](figs/03-en.svg)
 
 Oliver looks round the corner. Alice looks round the corner. They nearly bump their noses.
 
+"Seven!" they both call. And Enzo nods, for seven is his number.
+
 Oliver had five. Alice had two. Nobody was wrong. There was only a wall in the way.
 
 *Some here, some there, all together seven.*
 
-Enzo puts his rope down in the grass. He makes one large ring and two small rings below it. Then he rattles his bag of corn over the large ring.
+Enzo puts his rope down in the grass. He makes one ring above and two rings below, and some rope joins them. Then he rattles his bag of corn over the upper ring.
 
-![Who stands in the large ring? What is in the two small rings?](figs/04-en.svg)
+![Who stands in the upper ring? What is in the two lower rings?](figs/04-en.svg)
 
 "Back to your places!" says Enzo. He rattles the bag again, lower down.
 
 The geese know their places. Five run to the left, and two run to the right.
 
-![Who is still in the large ring?](figs/05-en.svg)
+![Who is still in the upper ring?](figs/05-en.svg)
 
-Oliver walks round it once, to be sure. Nobody is in it. And no goose stands in two rings. For that it must be a very long goose.
+Oliver walks round the upper ring once, to be sure. Nobody is in it. And no goose stands in two rings. It would have to be a very long goose.
 
-Enzo rattles at the top, and seven geese run up. He rattles below, and five run here, and two run there. Up and down they go, until the bag is empty. No goose came, and no goose left.
+Enzo rattles at the top, and seven geese run up. He rattles below, and five run here, and two run there. So it goes on, until the bag is empty. No goose came, and no goose left.
 
 *Some here, some there, all together seven.*
 
@@ -66,10 +66,10 @@ Enzo rattles at the top, and seven geese run up. He rattles below, and five run 
 
 | Five geese here and two geese there,
 | and a wall that does not care.
-| Sit with five, and five you see.
-| Sit with two, and two there'll be.
-| At the end, where walls are done,
-| there are seven, every one.
+| Five, says one side of the wall.
+| Two, the other. Is that all?
+| Walk along it to the end:
+| count to seven there, my friend.
 :::
 
 Then the geese go home to their supper.
@@ -80,9 +80,9 @@ Only Euclid is still on the wall. No geese on this side. No geese on that side. 
 
 ## Now you
 
-You need a cereal box, seven spoons and two people.
+You need a cereal box, seven spoons and one other person.
 
-Stand the box on the table like a wall. Put some spoons on your side and some on the other side. Sit down, one person on each side, with your chins on the table.
+Stand the box on the table like a wall. Put some spoons on your side and some on the other side, all close to the box. Sit down, one person on each side, with your chins on the table.
 
 ![Who sees more spoons?](figs/08-en.svg)
 
@@ -99,7 +99,7 @@ Five and two are the **parts**. Seven is the **whole**. Five and two make seven,
 
 ## Think about it
 
-1. There are six ducks on a pond. Four swim on the left, and the others swim on the right. How many swim on the right?
+1. There are six ducks on a pond. Four swim on the left, and the others swim on the right. Lay six spoons for the ducks, and try it. How many swim on the right?
 2. One goose walks round the wall, from Oliver to Alice. How many geese does each of them see now? How many geese are there?
 3. Oliver sees three geese on his side. He has looked nowhere else. Does he know how many geese there are?
 
@@ -111,12 +111,12 @@ Five and two are the **parts**. Seven is the **whole**. Five and two make seven,
 
 **The idea.** A number can be taken apart and put together again, and nothing gets lost on the way. Seven is a thing with an inside: five and two are in it. Adding and taking away both rest on this. In the next chapter the two parts go together with a plus sign.
 
-**If it goes wrong.** Some children say that there are seven spoons, then five, then two, and add up all of them. Ask: "Can you show me the seven?" The hand then goes round the same spoons. If your child cannot believe in the spoons behind the box, take the box away and put it back.
+**If it goes wrong.** Your child may count seven spoons, then five, then two, and take all three numbers together. Ask: "Can you show me the seven?" The hand then goes round the same spoons. If your child cannot believe in the spoons behind the box, take the box away and put it back.
 
 **Tomorrow.** Put some potatoes into two bowls. Ask how many are here, how many are there, and how many there are all together. Then pour one bowl into the other and ask again.
 
 ## History notes
 
-**A stick for two.** In old England there was a receipt made of wood. Somebody cut notches into a stick, and the notches told how much money it was. Then the stick was split into two long pieces. The one who gave the money got one piece, and the one who took it got the other. The longer piece was called the stock, and the shorter one was called the foil. So each person had only a part, and both parts belonged to one stick. The Bank of England Museum in London has such a stick from 1824. It was for 6,000 pounds, and both its parts are still there.
+**A stick for two.** In old England there was a receipt made of wood. Somebody cut notches into a stick, and the notches told how much money it was. Then the stick was split from end to end, right through the notches. The one who gave the money got one piece, and the one who took it got the other. Why two pieces? If somebody later cut one more notch into his own piece, the other piece did not have it, and everybody could see that. So nobody could cheat alone. Only both parts together were the whole stick. The Bank of England Museum in London has such a stick from 1824, and both its parts are still there.
 
 *Source: Bank of England Museum, "Exchequer tally stick", Google Arts and Culture, artsandculture.google.com, opened on 1 January 2027.*
