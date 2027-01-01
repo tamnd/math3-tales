@@ -79,12 +79,11 @@ def table(t, num):
     s.ring(350, 175, 180, 78, INK, 2, dash='')
     s.add(f'<ellipse cx="350" cy="175" rx="180" ry="78" fill="{SAND}" stroke="{INK}" stroke-width="2"/>')
     spots = [(216, 66, 'a'), (350, 46, 'a'), (484, 66, 'a'), (580, 175, 'b')]
-    for k, (x, y, way) in enumerate(spots):
+    for x, y, way in spots:
         for d in (-22, 22):
             px, py = (x + d, y) if way == 'a' else (x, y + d)
             s.dot(px, py, BLUE, 17)
         s.ring(x, y, 50, 27, turn=0 if way == 'a' else 90)
-    s.text(350, 105, '')
     for x, y in ((240, 140), (290, 126), (330, 120), (372, 120), (412, 126), (460, 140), (492, 162), (492, 196), (322, 236), (378, 236)):
         glass(s, x, y)
     s.dot(322, 288, INK, 17)
@@ -154,7 +153,7 @@ def supper(t, num):
 
 def same(t, num):
     s = Sheet(700, 330)
-    for side, (wife, party) in enumerate(SAME.items()):
+    for side, party in enumerate(SAME.values()):
         at = ring_places(6, 190 + 340 * side, 158, 108, 120)
         have = count(party, range(6))
         for a, b in party:
