@@ -41,13 +41,13 @@ That is where his thought breaks. A shape can be larger than a tile and still be
 
 Alice asked herself what goes into which box. The things should be the points of the stain. And two points are good if one comes from the one to the other by whole tiles, so many to the side and so many up or down. When does that happen? When both points lie at the same place in their tiles, for example both $11$ cm from the left side and $7$ cm from the upper side. So the box of a point is its **place in its tile**. It does not matter which tile.
 
-These are good boxes as in 5.1: each point has one, and two points in one box are what one wants. A point on a joint counts to the tile on the right of it or below it, so that nobody has two places. But now comes the question whether there are more things than boxes. The stain has endlessly many points. A tile has endlessly many places. And a stain as small as a button has endlessly many points too, though nobody would promise anything about it. Counting does not help here.
+These are good boxes, like the six hooks for the seven tickets: each point has one, and two points in one box are what one wants. A point on a joint would have two places, one at the right side of its tile and one at the left side of the next. So it counts only to the tile on its right or below it. But now comes the question whether there are more things than boxes. The stain has endlessly many points. A tile has endlessly many places. And a stain as small as a button has endlessly many points too, though nobody would promise anything about it. Counting does not help here.
 
 What one has instead of a number is the **area**. Alice cut the pattern along the joints. Four pieces came out, one from each tile. Then she took a frame of the size of one tile and laid the pieces in it, one on the other, each just as it had lain in its own tile, without turning it.
 
 ![Figure 4. The pattern cut along the joints: four pieces, each in the frame of its tile.](figs/04-en.svg)
 
-All four pieces lie in one frame of $400$ square centimetres. Together they have at least $436$. If no two of them lay on one another anywhere, they would lie side by side, and then their areas together would be at most the area of the frame. They are not. So somewhere paper lies on paper. This is the pigeonhole principle with areas: what is larger than the box cannot lie in it in a single layer.
+All four pieces lie in one frame of $400$ square centimetres. Together they have at least $436$. If no two of them lay on one another anywhere, they would lie side by side, and then their areas together would be at most the area of the frame. They are not. So somewhere paper lies on paper. This is the pigeonhole principle with areas: if the pieces together are larger than the box, they cannot lie in it in a single layer.
 
 She held the frame to the window. Where one sheet lay, the light was yellow. Where two lay, it was brown, and there she put a needle through.
 
@@ -69,7 +69,7 @@ She held the frame to the window. Where one sheet lay, the light was yellow. Whe
 
 Then the pieces went back to their places. One hole is now in the upper left tile, $11$ cm from its left side and $7$ cm from its top. The other is in the lower right tile, and there too it is $11$ cm from the left side and $7$ cm from the top. So from one hole to the other it is exactly $20$ cm to the side and $20$ cm down: one tile and one tile.
 
-![Figure 6. The pattern laid out again. The two holes have the same place in their tiles, so whole tiles lie between them.](figs/06-en.svg)
+![Figure 6. The pattern laid out again. Both holes are 11 cm from the left side of their tile and 7 cm from its top, so whole tiles lie between them.](figs/06-en.svg)
 
 ## Two holes, two tacks
 
@@ -79,7 +79,7 @@ The mat was as good as fixed. One pushes it until the first hole lies over a cor
 
 The argument never asked what the stain looked like. It may be a star, a snake or a heap of splashes that do not touch each other. It may lie across four tiles or across forty. Only one thing was used: its pieces are together larger than one tile.
 
-What one knows at once and what one has to look for are two different things here too. That there is a double place follows from $436>400$, before anybody lays the pieces on one another. Where it is, only the frame at the window shows.
+That there is a double place follows from $436>400$, before anybody lays the pieces on one another. Where it is, only the frame at the window shows.
 
 | | Coats | Stain |
 |---|---|---|
@@ -88,7 +88,7 @@ What one knows at once and what one has to look for are two different things her
 | How one measures | by counting | by area |
 | What follows | two coats on one hook | two points at the same place in their tiles |
 
-With more paint one gets more. If the stain is larger than two tiles, at most two layers everywhere would not be enough, and so some place has three. Three points of the stain then lie whole tiles apart from each other, and the mat can have three tacks.
+With more paint one gets more. Suppose that no place in the frame had more than two layers. Two full layers cover the area of two tiles, so all pieces together would be at most as large as two tiles. If the stain is larger than that, some place has three layers. Three points of the stain then lie whole tiles apart from each other, and the mat can have three tacks.
 
 ## When nothing is promised
 
@@ -98,7 +98,7 @@ And if it is exactly one tile? Take the tile itself, but leave out the right sid
 
 ![Figure 8. Left: a tile without its right and its lower side has the area of one tile and covers one corner only. Right: a thin streak with a small area covers two.](figs/08-en.svg)
 
-The sign for this kind of boxes: a puzzle speaks of endlessly many points and only of their *place up to whole steps*, and it says something about a size. Then one lays everything on one box and compares areas. With lengths it works as well, on a line in place of a floor.
+The sign for this kind of boxes: a puzzle speaks of endlessly many points, *whole steps make no difference* to it, and it says something about a size. Then one lays everything on one box and compares areas. With lengths it works as well, on a line in place of a floor.
 
 ## The road so far
 
@@ -110,13 +110,13 @@ The painter wrote WELCOME on the mat in blue letters and a good deal of blue bes
 
 > **Areas in place of numbers.** If pieces with a total area greater than $A$ lie in a region with the area $A$, then two of the pieces overlap.
 >
-> **The lemma of the stain.** A stain on a floor of tiles with the side $1$ has an area greater than $1$. Then it has two different points $(x,y)$ and $(x',y')$ for which $x-x'$ and $y-y'$ are whole numbers.
+> **The lemma of the stain.** If a stain on a floor of tiles with the side $1$ has an area greater than $1$, then it has two different points $(x,y)$ and $(x',y')$ for which $x-x'$ and $y-y'$ are whole numbers.
 >
 > **The same again.** One can push the stain, without turning it, so that it covers two corners of tiles.
 >
 > **The bound is exact.** With the area $1$ it can fail: the tile without its right and its lower side.
 
-How to read the signs: $x$ says how far a point lies to the right, and $y$ how far down, measured in tiles. In the story the two holes were $x-x'=1$ and $y-y'=1$ apart. Corners of tiles are the points for which $x$ and $y$ are both whole numbers; they are called **lattice points**. The letter $A$ is the area of the region in which everything has to find room.
+How to read the signs: $x$ says how far a point lies to the right, and $y$ how far down, measured in tiles. The stroke in $x'$ and $y'$ is no calculation. It only marks the second point, so that one can tell the two apart. In the story one hole is at $x=1.55$ and $y=1.35$, the other at $x'=0.55$ and $y'=0.35$, because $11$ cm are $0.55$ of a tile and $7$ cm are $0.35$. So $x-x'=1$ and $y-y'=1$. Corners of tiles are the points for which $x$ and $y$ are both whole numbers; they are called **lattice points**. The letter $A$ is the area of the region in which everything has to find room.
 
 ## Alice's notebook
 
@@ -140,7 +140,7 @@ How to read the signs: $x$ says how far a point lies to the right, and $y$ how f
 
 ## History notes
 
-**A mathematician from the sawmill.** The lemma about the stain is named after Hans Blichfeldt. He was born in Denmark in 1873 and came to America at fifteen. For four years he worked as a labourer on farms and in sawmills, and later as a surveyor, and his colleagues marvelled at the sums that he could do in his head. They talked him into studying mathematics. He began at Stanford in 1894, and there he later became a professor. In 1914 he published the principle under the title "A New Principle in the Geometry of Numbers". It uses only what one can also do with a saw: cut a shape along straight lines and lay the pieces on one another.
+**A mathematician from the sawmill.** The lemma about the stain is named after Hans Blichfeldt. He was born in Denmark in 1873 and came to America at fifteen. For four years he worked as a labourer on farms and in sawmills, and later as a surveyor, and his colleagues marvelled at the sums that he could do in his head. They talked him into studying mathematics. He began at Stanford in 1894, and there he later became a professor. In 1914 he published the principle under the title "A New Principle in the Geometry of Numbers". The proof in this tale needs only two things: cut a shape along straight lines and lay the pieces on one another.
 
 *Source: MacTutor, University of St Andrews, [Hans Frederick Blichfeldt](https://mathshistory.st-andrews.ac.uk/Biographies/Blichfeldt/); for the title of the paper [Wolfram MathWorld, Blichfeldt's Theorem](https://mathworld.wolfram.com/BlichfeldtsTheorem.html).*
 

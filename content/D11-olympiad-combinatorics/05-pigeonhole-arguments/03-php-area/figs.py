@@ -1,8 +1,11 @@
 """The nine pictures of D11 5.3, drawn from the stain of sums.py."""
+from itertools import combinations
+
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import NEEDLE, PARTS, PIECES, STAIN, TILES, whole_squares, widest
 
 TILE, PAINT, TEAL = '#efe6d6', '#6f9fd0', '#2f7f6f'
+YELLOW, BROWN = '#f2dc8c', '#b07f45'  # one layer of paper against the light, and two
 TEXT = {
     'en': dict(corner=['a corner', 'of four tiles'], one='1 tile = 20 cm', wide='18 cm', high='19 cm', side='20 cm', places=['upper left', 'upper right', 'lower left', 'lower right'], single='one layer', double='two layers', bare='no paper', needle='needle',
                left='11 cm', top='7 cm', right='20 cm', down='20 cm', word='WELCOME', hole='hole and tack', leave='without these sides', thin='a thin streak', area=['area: 1 tile', 'area: almost 0'], covers=['covers 1 corner', 'covers 2 corners'],
@@ -116,7 +119,15 @@ def fourth(s, t):
 def stack(s, x0, y0, u):
     s.rect(x0, y0, u, u, '#fff')
     for c, r in PIECES:
-        shape(s, x0 - u * c, y0 - u * r, u, PIECES[c, r], '#d9a520', .5, 1.6)
+        shape(s, x0 - u * c, y0 - u * r, u, PIECES[c, r], YELLOW, 1, 1.6)
+    # where two pieces overlap: the one seen through the outline of the other
+    for k, (a, b) in enumerate(combinations(PIECES, 2)):
+        way = 'M' + 'L'.join(f'{x0 + u * (x - a[0]):.1f} {y0 + u * (y - a[1]):.1f}' for x, y in PIECES[a]) + 'Z'
+        s.add(f'<clipPath id="stain-pair-{k}"><path d="{way}"/></clipPath><g clip-path="url(#stain-pair-{k})">')
+        s.poly([(x0 + u * (x - b[0]), y0 + u * (y - b[1])) for x, y in PIECES[b]], BROWN)
+        s.add('</g>')
+    for c, r in PIECES:
+        shape(s, x0 - u * c, y0 - u * r, u, PIECES[c, r], 'none', 1, 1.6)
     s.rect(x0, y0, u, u, stroke=INK, width=2.8)
 
 
@@ -132,28 +143,29 @@ def fifth(s, t):
     hole(s, x, y)
     s.line(x + 5, y - 5, 500, 30, GREY, 3)
     s.text(508, 32, t['needle'], at='start')
-    for k, (fill, w) in enumerate((('#fff', t['bare']), ('#ecd28f', t['single']), ('#d6a94a', t['double']))):
+    for k, (fill, w) in enumerate((('#fff', t['bare']), (YELLOW, t['single']), (BROWN, t['double']))):
         s.rect(490, 130 + 42 * k, 28, 28, fill, INK, 1.6, r=3)
         s.text(530, 150 + 42 * k, w, at='start')
 
 
 def sixth(s, t):
-    x0, y0, u = 210, 16, 140
+    x0, y0, u = 190, 16, 160
     grid(s, x0, y0, u, 2, 2, dots=False)
     shape(s, x0, y0, u, STAIN, opacity=.55)
     a, b = NEEDLE[0] / PARTS, NEEDLE[1] / PARTS
+    p, q = (x0 + u * a, y0 + u * b), (x0 + u * (1 + a), y0 + u * (1 + b))
+    s.line(*p, q[0], p[1], ORANGE, 3.5)
+    s.line(q[0], p[1], *q, ORANGE, 3.5)
     for c, r in ((0, 0), (1, 1)):
         x, y = x0 + u * (c + a), y0 + u * (r + b)
         s.line(x0 + u * c, y, x, y, INK, 2, dash='5 4')
         s.line(x, y0 + u * r, x, y, INK, 2, dash='5 4')
-    p, q = (x0 + u * a, y0 + u * b), (x0 + u * (1 + a), y0 + u * (1 + b))
-    s.line(*p, q[0], p[1], ORANGE, 3.5)
-    s.line(q[0], p[1], *q, ORANGE, 3.5)
     hole(s, *p)
     hole(s, *q)
-    for x, y, w in (((p[0] + q[0]) / 2 + 24, p[1] - 20, t['right']), (q[0] + 38, (p[1] + q[1]) / 2 - 22, t['down'])):
-        s.rect(x - 30, y - 14, 60, 26, '#fff', r=6, opacity=.92)
-        s.text(x, y + 5, w, ORANGE, bold=True)
+    for x, y, w, colour in ((p[0] + 104, p[1] - 21, t['right'], ORANGE), (q[0] - 38, q[1] - 92, t['down'], ORANGE),
+                            (x0 + 42, p[1] + 20, t['left'], INK), (x0 + u + 42, q[1] + 20, t['left'], INK), (p[0] + 31, y0 + 26, t['top'], INK), (q[0] + 33, y0 + u + 26, t['top'], INK)):
+        s.rect(x - 27, y - 13, 54, 24, '#fff', r=6, opacity=.92)
+        s.text(x, y + 5, w, colour, size=15, bold=True)
 
 
 def seventh(s, t):
@@ -202,7 +214,7 @@ def split(words):
 
 
 def draw(lang, t, num):
-    for k, (paint, high) in enumerate(((first, 306), (second, 348), (third, 318), (fourth, 186), (fifth, 296), (sixth, 312), (seventh, 360), (eighth, 284), (lambda s, t: s.road(t['road'], w=212), 214))):
+    for k, (paint, high) in enumerate(((first, 306), (second, 348), (third, 318), (fourth, 186), (fifth, 296), (sixth, 352), (seventh, 360), (eighth, 284), (lambda s, t: s.road(t['road'], w=212), 214))):
         s = Sheet(700, high)
         paint(s, t)
         s.save(f'0{k + 1}', lang, t['titles'][k])
