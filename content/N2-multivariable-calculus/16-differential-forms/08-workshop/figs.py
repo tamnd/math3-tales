@@ -1,32 +1,34 @@
-"""The eight pictures of the workshop of N2 Chapter 16, drawn from the numbers in sums.py."""
+"""The nine pictures of the workshop of N2 Chapter 16, drawn from the numbers in sums.py."""
 import math
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import BOTTOM, CASES, FRONT, MUG, NET, RIGHT, RODS, TOP, WAYS, add, corners, kept, turns, walk
+from sums import BOTTOM, CASES, FINGER, FRONT, MUG, NET, RIGHT, RODS, TOP, WAYS, add, corners, kept, string, turns, walk
 
 TEXT = {
     'en': dict(
         tea='TEA', front='front', top='top', right='right', drawn='8 arrows drawn', keep='kept', hidden='?',
         cases=dict(one='the front', neighbours='front and right', opposite='front and back', corner='front, right, top', bow='front, top, back', open='all except the top'),
-        lamp='lamp', dark='dark', square='one lamp here', two='two lamps', mug='mug', hut='HUT',
+        lamp='lamp', dark='dark', square='one lamp here', two='two lamps', mug='mug', hut='HUT', left='left', knot='knot',
         titles=['A table with bread, a tea box, a pen, a mug, a spoon, a lamp and three books; Alice, Professor Abel and Oliver stand behind it, and the black cat lies on it',
                 'A box seen from the front, the right and the top; only on the front run four arrows, counterclockwise',
                 'A box one can look through, with the front and the right side coloured; the number of arrows that are kept is covered by a question mark',
                 'Four closed ways A, B, C and D round or beside a mug, each with a spoon at its start that points at the mug',
                 'Three lands from above: an L and a U with walls of books, and a table with a mug in the middle',
+                'A string round two fingers, seen from above: four rounds with numbers, 1 and 3 round the left finger, 2 and 4 round the right one, and a knot below',
                 'Six small boxes with coloured sides and the arrows that are kept: 4, 6, 8, 6, 8 and 4',
                 'An L with an orange square at its corner, a U with a lamp in the left bar and a dark place in the right one, and a mug between two lamps with two dark corners',
                 'A wooden hut in the snow below a mountain with closed shutters and one open window, through which an empty table can be seen; a mule looks in']),
     'vi': dict(
         tea='TRÀ', front='trước', top='trên', right='phải', drawn='đã vẽ 8 mũi tên', keep='còn lại', hidden='?',
         cases=dict(one='mặt trước', neighbours='trước và phải', opposite='trước và sau', corner='trước, phải, trên', bow='trước, trên, sau', open='mọi mặt trừ mặt trên'),
-        lamp='đèn', dark='tối', square='một ngọn ở đây', two='hai ngọn đèn', mug='cốc', hut='NHÀ GỖ',
+        lamp='đèn', dark='tối', square='một ngọn ở đây', two='hai ngọn đèn', mug='cốc', hut='NHÀ GỖ', left='trái', knot='nút buộc',
         titles=['Một chiếc bàn có bánh mì, hộp trà, cây bút, cái cốc, cái thìa, ngọn đèn và ba quyển sách; Alice, giáo sư Abel và Oliver đứng phía sau, con mèo đen nằm trên bàn',
                 'Một cái hộp thấy được mặt trước, mặt phải và mặt trên; chỉ trên mặt trước có bốn mũi tên chạy ngược chiều kim đồng hồ',
                 'Một cái hộp nhìn xuyên qua được, mặt trước và mặt phải được tô màu; số mũi tên còn lại bị che bằng dấu hỏi',
                 'Bốn đường khép kín A, B, C và D đi quanh hoặc đi bên cạnh một cái cốc, ở đầu mỗi đường có một cái thìa chỉ vào cốc',
                 'Ba vùng đất nhìn từ trên xuống: chữ L và chữ U có tường bằng sách, và một mặt bàn có cái cốc ở giữa',
+                'Sợi dây quanh hai ngón tay, nhìn từ trên xuống: bốn vòng có đánh số, 1 và 3 quanh ngón trái, 2 và 4 quanh ngón phải, nút buộc ở dưới',
                 'Sáu cái hộp nhỏ với các mặt được tô màu và những mũi tên còn lại: 4, 6, 8, 6, 8 và 4',
                 'Chữ L với một ô vuông màu cam ở góc, chữ U với ngọn đèn trong thanh trái và chỗ tối trong thanh phải, và cái cốc giữa hai ngọn đèn với hai góc tối',
                 'Một nhà gỗ trong tuyết dưới chân núi, cửa chớp đóng kín, chỉ một ô cửa sổ còn mở, qua đó thấy một chiếc bàn trống; một con la đang ngó vào']),
@@ -134,7 +136,9 @@ def ways(t, num):
         pts = [(x + u * p, y - u * q) for p, q in (way(k / 240) for k in range(241))]
         s.curve(pts, BLUE, 3.5)
         for k in ((60, 180) if name != 'D' else (40, 100, 160, 215)):
-            s.arrow(*pts[k], *pts[k + 9], BLUE, 3.5, head=15)
+            (p, q), (v, w) = pts[k], pts[k + 2]
+            far = 24 / math.hypot(v - p, w - q)
+            s.arrow(p, q, p + far * (v - p), q + far * (w - q), BLUE, 3.5, head=19)
         s.add(f'<circle cx="{x}" cy="{y}" r="{MUG * u:.1f}" fill="#cfe0f0" stroke="{INK}" stroke-width="2"/><circle cx="{x}" cy="{y}" r="{MUG * u * .72:.1f}" fill="#7a4a2b"/>')
         p, q = way(0)
         spoon(s, *pts[0], math.degrees(math.atan2(-q, -p)), .85)
@@ -159,6 +163,35 @@ def lands(t, num):
     s.rect(495, 45, 180, 170, '#fffdf5', GREY, 1.5)
     s.add(f'<circle cx="585" cy="130" r="26" fill="#cfe0f0" stroke="{INK}" stroke-width="2"/><circle cx="585" cy="130" r="19" fill="#7a4a2b"/>')
     s.text(585, 180, t['mug'], size=16)
+    return s
+
+
+def fingers(t, num):
+    s = Sheet(700, 400)
+    x0, y0, u = 350, 172, 128
+
+    def at(p):
+        return x0 + u * p[0], y0 - u * p[1]
+    for side, word in ((-1, 'left'), (1, 'right')):
+        x, y = at((side * FINGER, 0))
+        s.add(f'<circle cx="{x}" cy="{y}" r="27" fill="#f0c9a4" stroke="{INK}" stroke-width="2"/>')
+        s.text(x, y + 6, t[word], bold=True, size=16)
+    # each part is drawn over the earlier ones, with a white edge, as the string lies
+    line = [p for part in string() for p in part]
+    for k in range(0, len(line) - 1, 25):
+        pts = line[k:k + 26]
+        s.curve([at(p) for p in pts[6:-6]], '#ffffff', 14)
+        for side, colour in ((-1, BLUE), (1, ORANGE)):
+            half = [at(p) for p in pts if side * p[0] >= -.02]
+            if len(half) > 1:
+                s.curve(half, colour, 5)
+    for k, (side, high) in enumerate(((-1, .5), (1, .5), (-1, .86), (1, .86))):
+        x, y = at((side * FINGER, high))
+        way = -1 if k < 2 else 1
+        s.arrow(x + 4 * way, y, x + 34 * way, y, (BLUE, ORANGE)[k % 2], 5, head=19)
+        s.dot(x - 12 * way, y, INK, 12, str(k + 1))
+    a, b = at(line[0]), at(line[-1])
+    s.line(*a, *b, INK, 5), s.dot((a[0] + b[0]) / 2, a[1], INK, 9), s.text(b[0] + 16, b[1] + 6, t['knot'], at='start', size=17)
     return s
 
 
@@ -234,7 +267,7 @@ def noon(t, num):
 
 def draw(lang, t, num):
     assert [round(turns(WAYS[k])) for k in 'ABCD'] == [1, 0, 1, 2] and add((1, 0, 0), (0, 1, 0)) in corners(FRONT) and len(NET) == 6
-    for i, make in enumerate((breakfast, first, riddle, ways, lands, cases, shadows, noon)):
+    for i, make in enumerate((breakfast, first, riddle, ways, lands, fingers, cases, shadows, noon)):
         make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
 
 

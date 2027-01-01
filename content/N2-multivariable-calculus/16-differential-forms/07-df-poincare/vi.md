@@ -111,7 +111,7 @@ Mọi người ngồi xuống bên chiếc bàn trống. Hai câu hỏi đã đ�
 **Chiếc bàn đã trống**
 
 | Chuông đồng, phấn trắng cất xong,
-| Bát kia nằm ngửa ở trong tủ tường.
+| Bát tròn nằm ngửa ở trong tủ tường.
 | Núi kia vẫn đứng trong sương,
 | Chẳng ngăn kéo nhỏ nào nhường chỗ cho.
 |
@@ -120,10 +120,10 @@ Mọi người ngồi xuống bên chiếc bàn trống. Hai câu hỏi đã đ�
 | Rồi đem bước nhỏ cộng vào,
 | Tổng nằm ngay ở hàng rào ngoài biên.
 |
-| Trong vùng đất có gì riêng
-| Cứ đi một lượt quanh triền là hay.
-| Chỉ khi có lỗ nơi này,
-| Xin tìm lối khác, nhãn đây chưa bàn.
+| Trong vùng gió xoáy liên miên,
+| Đi men theo mép một phen là tường.
+| Nhưng nơi có lỗ giữa đường,
+| Phải tìm cách khác mà lường phía trong.
 :::
 
 Ngoài trời đang sáng dần. Đêm vừa rồi đủ dài cho cả một chương, và đến trưa mới có người phải đi. Biết làm gì với một chiếc bàn mà lần đầu tiên trong năm nay có chỗ trống?

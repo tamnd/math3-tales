@@ -9,7 +9,7 @@ Tales.start('twelve-rods', (box, lang) => {
   const walk = s => ring(s).map((p, k, c) => [p, c[(k + 1) % 4]]), key = (p, q) => p.join('') + '>' + q.join('');
   const A = 35 * Math.PI / 180, E = 26 * Math.PI / 180, U = 128;
   const at = ([x, y, z]) => { const right = y * Math.cos(A) - x * Math.sin(A), near = x * Math.cos(A) + y * Math.sin(A); return [200 + U * right, 192 - U * (z * Math.cos(E) - near * Math.sin(E))]; };
-  const svg = el('svg', { viewBox: '0 0 640 320', role: 'img', 'aria-label': vi ? 'Cái hộp nhìn xuyên qua được. Những mặt được đi vòng thì tô màu.' : 'The box, drawn as if one could look through it. The sides that are walked round are coloured.' });
+  const svg = el('svg', { viewBox: '0 0 640 320', role: 'img', 'aria-label': vi ? 'Cái hộp nhìn xuyên qua được. Những mặt có vẽ mũi tên thì tô màu.' : 'The box, drawn as if one could look through it. The sides that are walked round are coloured.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, s, size = 18, fill = INK, bold = 400) => el('text', { x, y, 'font-size': size, 'text-anchor': 'middle', fill, 'font-weight': bold }, s);
   function show() {
@@ -30,7 +30,7 @@ Tales.start('twelve-rods', (box, lang) => {
     svg.replaceChildren(...kids);
     buttons.forEach((b, i) => b.setAttribute('aria-pressed', String(chosen[i])));
     range.value = guess; out.textContent = num(guess, 0); go.disabled = open;
-    if (!open) say.textContent = vi ? 'Chọn những mặt được đi vòng. Bao nhiêu mũi tên sẽ còn lại? Đặt số bạn đoán rồi bấm "Gạch từng cặp".' : 'Choose the sides that are walked round. How many arrows will be kept? Set your guess, then press "Cross out the pairs".';
+    if (!open) say.textContent = vi ? 'Chọn những mặt có vẽ mũi tên. Bao nhiêu mũi tên sẽ còn lại? Đặt số bạn đoán rồi bấm "Gạch từng cặp".' : 'Choose the sides that are walked round. How many arrows will be kept? Set your guess, then press "Cross out the pairs".';
     else {
       const pairs = (drawn - n) / 2;
       say.textContent = (vi ? `Bạn đoán ${guess}. Có ${pairs} cạnh bị gạch, còn lại ${n} mũi tên. ` : `Your guess was ${guess}. The pairs on ${pairs} rods were crossed out, and ${n} arrows are kept. `)

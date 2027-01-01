@@ -84,6 +84,32 @@ def strip(word, gone=''):
     return ''.join(out)
 
 
+FINGER = 1.15  # the two fingers stand at (-1.15, 0) and (1.15, 0)
+
+
+def string(n=24):
+    """The string of puzzle 9 in four parts: left, right, left backwards, right backwards. A smooth line through a few places."""
+    def spot(side, a, r):
+        return side * FINGER + r * cos(radians(a)), r * sin(radians(a))
+    parts = [
+        [(-.25, -1.5), (-.38, -.95), (-.48, -.3), *(spot(-1, a, .5) for a in (45, 90, 135, 180, 225, 270)), (0, -.5)],
+        [*(spot(1, a, .5) for a in (270, 315, 360, 405, 450, 495)), (.45, .1), (0, -.5), (-.5, -.78)],
+        [*(spot(-1, a, .86) for a in (270, 225, 180, 135, 90)), (0, .86)],
+        [*(spot(1, a, .86) for a in (90, 45, 0, -45, -90)), (.3, -1.05), (0, -1.5)]]
+    knots = [p for part in parts for p in part]
+    line, out, k = [knots[0], *knots, knots[-1]], [], 0
+    for part in parts:
+        pts = []
+        for _ in part:
+            k += 1
+            if k + 2 < len(line):
+                a, b, c, d = line[k - 1:k + 3]
+                for w in (j / n for j in range(n + 1)):
+                    pts.append(tuple(.5 * (2 * q + (r - p) * w + (2 * p - 5 * q + 4 * r - s) * w**2 + (3 * q - p - 3 * r + s) * w**3) for p, q, r, s in zip(a, b, c, d, strict=True)))
+        out.append(pts)
+    return out
+
+
 def mid(f, a=0., b=1., n=400):
     return (b - a) * sum(f(a + (b - a) * (k + .5) / n) for k in range(n)) / n
 
@@ -122,4 +148,12 @@ if __name__ == '__main__':
     assert isclose(2 * pi, 3 * (2 * pi / 3))
     # puzzle 9: left, right, left back, right back
     assert strip('lrLR') == 'lrLR' and strip('lrLR', 'l') == strip('lrLR', 'r') == '' and strip('lr', 'l') == 'r'
+    line = [p for part in string() for p in part]
+    word = ''
+    for (x, y), (z, w) in zip(line, line[1:], strict=False):  # each crossing of the line straight up from a finger
+        for name, c in (('l', -FINGER), ('r', FINGER)):
+            if (x - c) * (z - c) < 0 or (x - c != 0 and z == c):
+                if y > 0 and w > 0:
+                    word += name if z < x else name.upper()
+    assert word == 'lrLR' and all(hypot(x - c, y) > .3 for x, y in line for c in (-FINGER, FINGER))
     print('ok')
