@@ -14,7 +14,7 @@ This time there are four who want to play: Alice, Oliver, Professor Abel and the
 
 She writes only the first letters: A, O, P and C. There are $15$ possible teams, four with one person, six with two, four with three, and one with all.
 
-![Figure 1. The fifteen teams. A line leads from a team to each team that has one person more. Whatever can be reached upwards along lines contains the lower team.](figs/01-en.svg)
+![Figure 1. The fifteen teams. A line leads from a team to each team that has one person more. Whatever can be reached upwards along lines contains the lower team. The six pairs are blue.](figs/01-en.svg)
 
 Four people who like coins want as many teams as possible. Write the fifteen teams on slips of paper, choose some, and take away whatever lies inside another. How many can stay?
 
@@ -30,9 +30,9 @@ One could count, but count what? The teams have different sizes, and it is not c
 
 ## They stand in a queue
 
-The cashier wanted to pay out, and for this people stand in a queue at her desk. There are $24$ orders in which the four can stand.
+The cashier found a scale in her daily work. She pays out to a queue. Go along a queue from its front: the first person, the first two, the first three. This group grows by one person at a time, and so it meets only teams that lie one inside the other. Just such teams may not be in the book together. And there are $24$ orders in which the four can stand.
 
-Take any queue, and look at its front end. Let us say that a team **stands in front** if its members hold the first places, in any order among themselves, and nobody else stands between them. In the queue O, A, C, P the team O stands in front. So does AO, for these two hold the first two places. So do AOC and all four. The pair AC does not, for Oliver is there before Alice.
+Take any queue, and look at its front end. Let us say that a team **stands in front** if its members hold the first places, in any order among themselves. In the queue O, A, C, P the team O stands in front. So does AO, for these two hold the first two places. So do AOC and all four. The pair AC does not, for Oliver is there before Alice.
 
 ![Figure 2. The queue O, A, C, P. Four teams stand in front of it, and each lies inside the next longer one.](figs/02-en.svg)
 
@@ -54,7 +54,7 @@ For the pair AO there are two ways to hold the first two places, AO and OA. The 
 | Orders behind | 6 | 2 | 1 | 1 |
 | Queues that the team takes | 6 | 4 | 6 | 24 |
 
-It was the professor who remarked that a team now has a price. The pair is the cheapest team, and it costs four queues. There are $24$ queues, and none is sold twice. So the book has at most $24:4=6$ teams, whatever their sizes may be. The bound has been found, and the six pairs reach it.
+It was the professor who remarked that a team now has a price. The pair is the cheapest team, and it costs four queues. There are $24$ queues, and none is sold twice. So the book has at most $\frac{24}4=6$ teams, whatever their sizes may be. The bound has been found, and the six pairs reach it.
 
 It says even more. With six teams everything is spent, so each of them must be of the cheapest sort. The six pairs are the only book with six teams.
 
@@ -68,19 +68,19 @@ It says even more. With six teams everything is spent, so each of them must be o
 |
 | For one on top, who is the last
 |     And was in all before.
-| Kindly pay quickly, pay us fast,
+| Please count the coins, and count them fast,
 |     Or we shall be one more.
 :::
 
 ## The sheet once more
 
-The cashier wanted to see it with strokes, for she trusts nothing else. She makes one row for each thing of the first sort and one column for each of the second. Here the rows are the teams of a book and the columns are the $24$ queues. A stroke says: this team stands in front of this queue.
+The cashier wanted to see it with strokes. She makes one row for each thing of the first sort and one column for each of the second. Here the rows are the teams of a book and the columns are the $24$ queues. A stroke says: this team stands in front of this queue.
 
-![Figure 4. The sheet of the six pairs. Each row has four strokes, and each of the 24 columns has one. Nothing is left over.](figs/04-en.svg)
+![Figure 4. The sheet of the six pairs. Above each column stands its queue, read downwards, with the front at the top. Each row has four strokes, and each of the 24 columns has one. Nothing is left over.](figs/04-en.svg)
 
 Across stand the prices. Downwards no column may have more than one stroke. This is the whole rule of the book, in the language of the sheet. Alice then drew a book with mixed sizes: herself alone, and the three pairs that can be made without her.
 
-![Figure 5. The sheet of the mixed book A, OP, OC, PC. It uses 18 queues. Six columns are empty, and still no further team fits.](figs/05-en.svg)
+![Figure 5. The sheet of the mixed book A, OP, OC, PC. It uses 18 queues. Six columns are empty, the queues that begin with O, P or C and then have Alice, and still no further team fits.](figs/05-en.svg)
 
 This book uses $6+4+4+4=18$ queues, and six are left over. They would pay for one more pair. But no team can be added. A team with Alice in it contains A, and each team without her lies inside a pair, or contains one. So the bound says only how many teams are possible at most. It does not say that every book can be filled up to it.
 
@@ -102,7 +102,7 @@ Another sheet helps here, and it is a short one. Put each team beside the team o
 
 ![Figure 6. Each team beside its rest. The dark one of each couple has Alice in it. Two teams of one couple share nobody.](figs/06-en.svg)
 
-If one adds the empty team, which stands beside AOPC, there are $16$ teams in eight couples. The two teams of a couple have no common member, so at most one of them is in the book. So there are at most eight teams. And eight are possible: all teams with Alice in them. She found this rule much better than the first one.
+If one adds the empty team, which stands beside AOPC, there are $16$ teams in eight couples. The two teams of a couple have no common member, so at most one of them is in the book. So there are at most eight teams. And eight are possible: all teams with Alice in them. Alice found this rule much better than the first one.
 
 ## The road so far
 
@@ -115,8 +115,8 @@ The cashier paid six coins for six pairs, three of them to teams in which she pl
 
 | Let all the queues be in a store,
 |     And every team take some.
-| The team of half takes less, no more
-|     Than four, when four have come.
+| A pair takes four, the rest take more,
+|     However they may come.
 |
 | No queue is ever given twice,
 |     And so you quickly see:
@@ -147,7 +147,7 @@ Here $n!$ is the number of queues of $n$ people, and $k!\,(n-k)!$ is the price o
 | A common store | 24 queues | Compare things of different sizes |
 | Standing in front | O, then AO, then AOC | Tie each team to some queues |
 | No queue goes to two teams | Two teams in front are nested | Know that no column has two strokes |
-| The cheapest price | A pair takes only four queues | Get at most $24:4$ teams |
+| The cheapest price | A pair takes only four queues | Get at most $\frac{24}4$ teams |
 | Everything is spent | Six pairs, and no empty column | Know that there is only one best book |
 | A team and its rest | Eight couples | Help when the queues say nothing |
 
@@ -158,11 +158,11 @@ Here $n!$ is the number of queues of $n$ people, and $k!\,(n-k)!$ is the price o
 3. Ten people make teams, but a team may have at most three members, and again none may lie inside another. How many teams can there be?
 
 ::: {.answers}
-**Answers.** 1. The prices are $24$, $12$, $12$, $24$ and $120$. So there are at most $120:12=10$ teams. All pairs reach this number, and all teams of three do as well. 2. They take $6+6=12$ queues, and twelve are left. But no team can be added: with Alice in it, it would contain A, and without her it would lie inside OPC. So a book can be full and still be far from the largest one. 3. The prices are $1\cdot9!$, $2\cdot8!$ and $6\cdot7!$, that is $362{,}880$, $80{,}640$ and $30{,}240$. The team of three is the cheapest of the allowed ones. So there are at most $\frac{10!}{30{,}240}=120$ teams, and these are all the teams of three.
+**Answers.** 1. The prices are $24$, $12$, $12$, $24$ and $120$. So there are at most $\frac{120}{12}=10$ teams. All pairs reach this number, and all teams of three do as well. A mixture does not. With ten teams each queue is taken. If a pair is missing, look at the queues that begin with these two and then a third person. Only the team of these three can take them, so it is in the book, whoever the third is. Then each pair inside such a team is missing too, and for these pairs the same is true. In this way one missing pair makes all pairs missing. 2. They take $6+6=12$ queues, and twelve are left. But no team can be added: with Alice in it, it would contain A, and without her it would lie inside OPC. So a book can be full and still be far from the largest one. 3. The prices are $1\cdot9!$, $2\cdot8!$ and $6\cdot7!$, that is $362{,}880$, $80{,}640$ and $30{,}240$. The team of three is the cheapest of the allowed ones. So there are at most $\frac{10!}{30{,}240}=120$ teams, and these are all the teams of three.
 :::
 
 ## History notes
 
-**A short paper by a student.** Emanuel Sperner was born in 1905 in Waltdorf in Silesia, and he had learnt six languages when he left school. In February 1927, while he was a student in Hamburg, he sent a paper to the Mathematische Zeitschrift. Its title means "A theorem on subsets of a finite set", and it was printed early in 1928. It contains the answer to the question of the cashier for any number of people. He became a doctor on 15 November of the same year, and later he worked above all on the foundations of geometry.
+**A short paper by a student.** Emanuel Sperner was born in 1905 in Waltdorf in Silesia, and he had learnt six languages when he left school. In February 1927, while he was a student in Hamburg, he sent a paper to the Mathematische Zeitschrift. Its title means "A theorem on subsets of a finite set", and it was printed early in 1928. It contains the answer to the question of the cashier for any number of people. He became a doctor on 15 November 1928, and later he worked above all on the foundations of geometry.
 
 *Source: J. J. O'Connor and E. F. Robertson, [Emanuel Sperner](https://mathshistory.st-andrews.ac.uk/Biographies/Sperner/), MacTutor History of Mathematics.*

@@ -43,7 +43,7 @@ The cashier got up from her knees and fetched her pencils. She draws sheets with
 
 ![Figure 4. A plan with seven ropes and its sheet. There are 13 strokes in ten columns. The column AD has three, for B, C and E are all tied to A and to D.](figs/04-en.svg)
 
-A column with two strokes is a ring of four. And there are only ten columns, because five posts make ten pairs.
+A column with two strokes or more means a ring of four. And there are only ten columns, because five posts make ten pairs.
 
 ## How many elbows must there be?
 
@@ -56,7 +56,7 @@ Any two ropes at a post make one elbow there. So a post with $d$ ropes has as ma
 | Elbows at this post | 0 | 0 | 1 | 3 | 6 |
 | Twice the ropes, less three | -3 | -1 | 1 | 3 | 5 |
 
-The last row is the cashier's own idea, and for a moment nobody understood it. Compare it with the row above. It is never larger. With two or three ropes it is equal, and otherwise it is smaller. So each post has at least as many elbows as the last row says.
+The last row is the cashier's own idea, and for a moment nobody understood it. Compare it with the row of the elbows. With two or three ropes the two numbers are equal, and otherwise the last row has the smaller one. So each post has at least as many elbows as the last row says.
 
 ![Figure 6. The elbows at a post with 0 to 4 ropes, and the straight line "twice the ropes, less three". No point lies below the line.](figs/06-en.svg)
 
@@ -64,7 +64,9 @@ Now add the last row over all five posts. Each rope has two ends, so seven ropes
 
 $$2\cdot14-5\cdot3=13.$$
 
-So seven ropes make at least $13$ elbows, whatever way they are tied. It does not matter whether one post has four ropes and another only one. We have asked each post alone, and we have needed nothing but the sum. And why twice, and why three? Because $14$ ends on five posts are two or three for each post, if one spreads them evenly, and the line was laid so that it touches there.
+So seven ropes make at least $13$ elbows, whatever way they are tied. It does not matter whether one post has four ropes and another only one. We have asked each post alone, and we have needed nothing but the sum.
+
+How did she find this line? Fourteen ends on five posts are $2.8$ for each post on average, between two and three. So she took these two posts from the table. Two ropes have one elbow, and three ropes have three. One more rope gives two more elbows, hence the "twice". And twice two is four, so one must take away three to get one. Near the mean such a line gives nothing away.
 
 The rest is short. There are at least $13$ strokes and only ten columns. So some column has two strokes or more. It is a pair of outer posts with two elbows, and that is a ring of four. Seven ropes are too many, in all $120$ ways.
 
@@ -82,7 +84,7 @@ The rest is short. There are at least $13$ strokes and only ten columns. So some
 |     Is common in a queue.
 :::
 
-Oliver checked it on three plans of seven ropes that he tied himself. This time he was content that he could not find a hole.
+Oliver checked it on three plans of seven ropes that he tied himself. This time he looked for a gap in the reason, and he was glad to find none.
 
 | Ropes at the five posts | Elbows | Together |
 |---|---|---:|
@@ -100,7 +102,7 @@ Ten strokes and ten columns: here the count forces nothing. It does not say that
 
 The count can also be too generous. Six posts have $15$ pairs. Eight ropes have $16$ ends there, and spread evenly they make $14$ elbows, which would fit into $15$ columns. So the count does not object to eight ropes. Yet there is no such plan. With six posts seven ropes are the most, and here we only report what a computer found when it tried all plans. (A reason without a computer is among the puzzles of the workshop.)
 
-How does one recognize a puzzle for elbows? Something is forbidden, and the forbidden thing says that two have two common friends. Here two posts may not have two common neighbours. In another puzzle two children may not go to two clubs together. Then one counts each friend with every pair of his friends, and compares with the number of all pairs.
+How does one recognize a puzzle for elbows? Something is forbidden, and the forbidden thing is that two people have two common friends. Here no two posts may have two common neighbours. In another puzzle no two children may be together in two clubs. Then count for each person the pairs of his friends, or for each club the pairs of its children. Add these numbers, and compare the sum with the number of all pairs.
 
 ## The road so far
 
@@ -112,13 +114,13 @@ The six ropes hang in the hall to this day. On post A, where four ropes meet, th
 **Behind the Brass Plate**
 
 | Two ropes that at a post have met
-|     Are bent as elbows are.
-| Count every elbow that you get,
-|     And look not near nor far
+|     Are bent, as elbows bend.
+| Count every elbow you can get,
+|     And look where each will end.
 |
-| For rings. Ten pairs of posts there are.
-|     Thirteen must go in ten,
-| So two must share one pair, and there
+| There are ten pairs of posts, no more.
+|     Hang thirteen on these ten:
+| Two share a pair, and as before
 |     He walks his round again.
 :::
 
@@ -134,7 +136,7 @@ There was one more sheet on her desk. Four people want to play in teams, and the
 >
 > $$e\le\frac n4\left(1+\sqrt{4n-3}\right).$$
 
-On the left are the elbows, sorted by their middle points, and on the right are all pairs of outer points. A drawing of points and lines is called a **graph**, the points are its vertices, the lines are its edges, and $d_i$ is the degree. The second line comes from the first. The degrees have the sum $2e$, so their mean is $D=\frac{2e}n$. The sum on the left is smallest when the degrees are all equal, and then it is $n\cdot\frac{D(D-1)}2$. So $D(D-1)\le n-1$, which gives $D\le\frac{1+\sqrt{4n-3}}2$, and $e=\frac{nD}2$. For $n=5$ the bound is about $6.4$, hence six lines.
+On the left are the elbows, sorted by their middle points, and on the right are all pairs of outer points. A drawing of points and lines is called a **graph**, the points are its vertices, the lines are its edges, and $d_i$ is the degree. The second line comes from the first. The degrees have the sum $2e$, so their mean is $D=\frac{2e}n$. A line like that of the cashier helps again: for each degree $d$ we have $\frac{d(d-1)}2\ge\frac{D(D-1)}2+\left(D-\frac12\right)(d-D)$, for the difference is $\frac{(d-D)^2}2$. Add this over all points. The parts with $d-D$ add up to zero, so the sum on the left is at least $n\cdot\frac{D(D-1)}2$. So $D(D-1)\le n-1$, which gives $D\le\frac{1+\sqrt{4n-3}}2$, and $e=\frac{nD}2$. For $n=5$ the bound is about $6.4$, hence six lines.
 
 ## Alice's notebook
 

@@ -1,7 +1,7 @@
 ---
 title: Bảy sợi dây, năm cây cọc
 form: 2
-quote: "Chưa bao giờ tôi thấy hàng nào đi đều đến thế. Riêng cái chậu cọ tôi đi qua bốn mươi lần."
+quote: "Chưa bao giờ tôi thấy hàng nào đi đều đến thế. Riêng chậu cây cọ tôi đi qua bốn mươi lần."
 by: "Một ông khách kể về buổi tối ở cầu tàu"
 ---
 
@@ -27,7 +27,7 @@ Càng nhiều dây thì cái sảnh trông càng quan trọng, nên chị muốn
 
 Oliver đi tìm chỗ cho sợi thứ bảy. Giữa năm cọc có mười chỗ mắc dây, sáu chỗ đã dùng. Vậy còn trống bốn chỗ: từ B đến D, từ B đến E, từ C đến D và từ C đến E. Cậu thử từng chỗ một. Lần nào cũng hiện ra một vòng bốn cọc, mà B, D, E, A là vòng đầu tiên. Cậu bảo thế thì bảy sợi là không thể, vì cậu đã thử hết rồi.
 
-Cậu đã thử hết với cách mắc *này*. Nhưng một cách mắc bảy sợi đâu có buộc phải chứa sáu sợi ấy. Có thể tháo ra hai sợi, hay tháo tất cả, rồi bắt đầu kiểu khác. Có $120$ cách mắc bảy sợi dây, mà Oliver mới xem bốn cách. Cách mắc của cậu đã đầy. Còn một cách mắc khác có chứa được nhiều hơn không thì cậu chưa biết.
+Cậu đã thử hết với cách mắc *này*. Nhưng một cách mắc bảy sợi đâu có buộc phải chứa sáu sợi ấy. Có thể tháo ra hai sợi, hay tháo tất cả, rồi bắt đầu kiểu khác. Có $120$ cách mắc bảy sợi dây, mà Oliver mới xem bốn cách. Cách mắc của cậu đã đầy, nghĩa là không thêm được sợi nào. Còn một cách mắc khác có chứa được nhiều hơn không thì cậu chưa biết.
 
 ## Một vòng bốn cọc gồm những gì
 
@@ -43,7 +43,7 @@ Chị thu ngân đứng dậy đi lấy bút chì. Hễ có thứ này nối v�
 
 ![Hình 4. Một cách mắc bảy sợi dây và tờ bảng của cách mắc ấy. Có 13 nét gạch trong mười cột. Cột AD có ba nét, vì cả B, C và E đều có dây nối đến A và đến D.](figs/04-vi.svg)
 
-Cột nào có hai nét gạch là có một vòng bốn cọc. Mà chỉ có mười cột, vì năm cọc tạo thành mười cặp.
+Cột nào có từ hai nét gạch trở lên là có vòng bốn cọc. Mà chỉ có mười cột, vì năm cọc tạo thành mười cặp.
 
 ## Phải có bao nhiêu khuỷu?
 
@@ -56,15 +56,17 @@ Cột nào có hai nét gạch là có một vòng bốn cọc. Mà chỉ có m�
 | Số khuỷu ở cọc ấy | 0 | 0 | 1 | 3 | 6 |
 | Hai lần số dây, trừ ba | -3 | -1 | 1 | 3 | 5 |
 
-Hàng cuối là sáng kiến riêng của chị thu ngân, và lúc đầu chẳng ai hiểu. Hãy so với hàng ngay bên trên. Số ở hàng cuối không bao giờ lớn hơn. Với hai hoặc ba sợi dây thì hai số bằng nhau, còn lại thì số ở hàng cuối nhỏ hơn. Vậy số khuỷu ở mỗi cọc ít nhất bằng số ghi ở hàng cuối.
+Hàng cuối là sáng kiến riêng của chị thu ngân, và lúc đầu chẳng ai hiểu. Hãy so với hàng số khuỷu. Với hai hoặc ba sợi dây thì hai số bằng nhau, còn lại thì số ở hàng cuối nhỏ hơn. Vậy số khuỷu ở mỗi cọc ít nhất bằng số ghi ở hàng cuối.
 
 ![Hình 6. Số khuỷu ở một cọc có từ 0 đến 4 sợi dây, và đường thẳng "hai lần số dây, trừ ba". Không có điểm nào nằm dưới đường thẳng.](figs/06-vi.svg)
 
-Bây giờ cộng hàng cuối ấy cho cả năm cọc. Mỗi sợi dây có hai đầu, nên bảy sợi có $14$ đầu dây, và số dây ở năm cọc cộng lại bằng $14$. Hàng cuối thì cộng lại bằng hai lần $14$, trừ đi năm lần ba:
+Bây giờ cộng hàng cuối ấy cho cả năm cọc. Mỗi sợi dây có hai đầu, nên bảy sợi có $14$ đầu dây, và số dây ở năm cọc cộng lại bằng $14$. Cộng cả hàng cuối thì được hai lần $14$, trừ đi năm lần ba:
 
 $$2\cdot14-5\cdot3=13.$$
 
-Vậy bảy sợi dây tạo ra ít nhất $13$ khuỷu, mắc kiểu gì cũng thế. Một cọc có bốn sợi và cọc khác chỉ có một sợi cũng không sao. Ta đã hỏi từng cọc riêng rẽ, rồi chỉ cần biết tổng. Thế vì sao lại là hai lần, vì sao lại trừ ba? Vì $14$ đầu dây chia đều cho năm cọc thì mỗi cọc có hai hoặc ba, và đường thẳng được đặt sao cho chạm đúng ở hai chỗ ấy.
+Vậy bảy sợi dây tạo ra ít nhất $13$ khuỷu, mắc kiểu gì cũng thế. Một cọc có bốn sợi và cọc khác chỉ có một sợi cũng không sao. Ta đã hỏi từng cọc riêng rẽ, rồi chỉ cần biết tổng.
+
+Chị tìm ra đường thẳng ấy bằng cách nào? Có $14$ đầu dây ở năm cọc, trung bình mỗi cọc $2{,}8$, nằm giữa hai và ba. Vậy chị lấy hai cọc ấy trong bảng. Hai sợi thì có một khuỷu, ba sợi thì có ba khuỷu. Thêm một sợi là thêm hai khuỷu, nên phải nhân hai. Mà hai lần hai là bốn, nên phải trừ ba mới còn một. Gần chỗ trung bình, một đường thẳng như thế không để mất gì cả.
 
 Phần còn lại rất ngắn. Có ít nhất $13$ nét gạch mà chỉ có mười cột. Vậy có một cột mang từ hai nét trở lên. Đó là một cặp cọc ngoài có hai khuỷu, tức là một vòng bốn cọc. Bảy sợi là quá nhiều, trong cả $120$ cách mắc.
 
@@ -73,15 +75,15 @@ Phần còn lại rất ngắn. Có ít nhất $13$ nét gạch mà chỉ có m�
 
 | Tối nay tôi đã vào hàng,
 | Hàng đi đều đặn, nhẹ nhàng, khoan thai.
-| Hết vòng một đến vòng hai,
+| Qua từng góc, một rồi hai,
 | Tôi luôn đúng chỗ, chẳng ai lấn mình.
 | Người đi phía trước lặng thinh,
 | Mũ kia, áo nọ in hình của tôi.
-| Chưa hề thấy mặt người thôi,
+| Chỉ nhìn thấy gáy mà thôi,
 | Xếp hàng thì vậy, biết rồi, lạ chi.
 :::
 
-Oliver kiểm tra lại trên ba cách mắc bảy sợi dây do chính cậu buộc. Lần này cậu hài lòng vì không tìm được lỗ hổng nào.
+Oliver kiểm tra lại trên ba cách mắc bảy sợi dây do chính cậu buộc. Lần này cậu cố tìm một lỗ hổng trong lý do ấy, và mừng vì không tìm được.
 
 | Số dây ở năm cọc | Số khuỷu | Cộng lại |
 |---|---|---:|
@@ -97,9 +99,9 @@ Với sáu sợi dây thì phép đếm nói gì? Sáu sợi có $12$ đầu dâ
 
 Mười nét gạch và mười cột: ở đây phép đếm không buộc điều gì phải xảy ra. Kết quả ấy không cho biết là có vòng, cũng không cho biết là không có. Phải nhìn vào chính cách mắc, và ở cách mắc này không có vòng, vì mỗi cột chỉ có một nét. Vậy sáu sợi là được, vì đã có người mắc được, còn bảy sợi là không thể, vì các nét gạch. Có cả hai điều ấy mới nói được rằng sáu là số lớn nhất.
 
-Phép đếm cũng có lúc rộng rãi quá. Sáu cọc có $15$ cặp. Ở đó tám sợi dây có $16$ đầu dây, chia thật đều thì được $14$ khuỷu, vẫn vừa trong $15$ cột. Vậy phép đếm không phản đối tám sợi. Thế mà không có cách mắc nào như vậy. Với sáu cọc thì bảy sợi là nhiều nhất, và điều này ta chỉ kể lại theo kết quả của một máy tính đã thử hết mọi cách. (Một lý do không cần máy tính nằm trong các câu đố của buổi thí nghiệm cuối chương.)
+Cũng có lúc phép đếm dễ dãi quá. Sáu cọc có $15$ cặp. Ở đó tám sợi dây có $16$ đầu dây, chia thật đều thì được $14$ khuỷu, vẫn vừa trong $15$ cột. Vậy cứ theo phép đếm thì tám sợi vẫn được. Thế mà không có cách mắc nào như vậy. Với sáu cọc thì bảy sợi là nhiều nhất, và điều này ta chỉ kể lại theo kết quả của một máy tính đã thử hết mọi cách. (Một lý do không cần máy tính nằm trong các câu đố của buổi thí nghiệm cuối chương.)
 
-Làm sao nhận ra một câu đố về khuỷu? Có một thứ bị cấm, và thứ bị cấm ấy nói rằng hai đối tượng có chung hai người bạn. Ở đây hai cọc không được có chung hai cọc láng giềng. Ở một câu đố khác, hai đứa trẻ không được cùng đi hai câu lạc bộ. Khi đó ta đếm mỗi người bạn cùng với từng cặp bạn của người ấy, rồi so với số tất cả các cặp.
+Làm sao nhận ra một câu đố về khuỷu? Có một điều bị cấm, và điều bị cấm ấy là hai người có chung hai người bạn. Ở đây hai cọc không được có chung hai cọc láng giềng. Ở một câu đố khác, hai đứa trẻ không được cùng ở trong hai câu lạc bộ. Khi đó, với mỗi người ta đếm số cặp bạn của người ấy, hoặc với mỗi câu lạc bộ ta đếm số cặp trẻ em trong đó. Cộng tất cả lại, rồi so với số cặp có thể có.
 
 ## Con đường đã đi
 
@@ -121,11 +123,11 @@ Sáu sợi dây ấy đến giờ vẫn mắc trong sảnh. Trên cọc A, chỗ
 | Đến khuya mới chịu về nhà.
 :::
 
-Trên bàn chị còn một tờ bảng nữa. Bốn người muốn chơi theo đội, và mỗi đội được nhà tổ chức trả tiền. Nhưng đội nào nằm gọn trong một đội khác thì không được trả, vì như thế là trả hai lần cho cùng những người ấy. Vậy có thể lập được nhiều nhất mấy đội? Lần này đến cả số người của mỗi đội cũng chưa biết. Các thứ to nhỏ khác nhau thì cộng cái gì bây giờ?
+Trên bàn chị còn một tờ bảng nữa. Bốn người muốn chơi theo đội, và mỗi đội được nhà hát trả tiền. Nhưng đội nào nằm gọn trong một đội khác thì không được trả, vì như thế là trả hai lần cho cùng những người ấy. Vậy có thể lập được nhiều nhất mấy đội? Lần này đến cả số người của mỗi đội cũng chưa biết. Các thứ to nhỏ khác nhau thì cộng cái gì bây giờ?
 
 ## Bí mật toán học
 
-> **Đồ thị không có vòng bốn điểm.** Cho $n$ điểm nối với nhau bằng $e$ đoạn, hai điểm bất kỳ được nối bằng nhiều nhất một đoạn, và điểm thứ $i$ có $d_i$ đoạn. Nếu không có vòng bốn điểm thì không có hai điểm nào có chung hai láng giềng. Vì vậy
+> **Đồ thị không có vòng bốn điểm.** Cho $n$ điểm nối với nhau bằng $e$ đoạn, hai điểm bất kỳ được nối bằng nhiều nhất một đoạn, và điểm thứ $i$ có $d_i$ đoạn. Nếu không có vòng bốn điểm thì không có hai điểm nào có chung hai láng giềng (còn gọi là đỉnh kề). Vì vậy
 >
 > $$\sum_{i=1}^n\frac{d_i(d_i-1)}2\le\frac{n(n-1)}2,$$
 >
@@ -133,7 +135,7 @@ Trên bàn chị còn một tờ bảng nữa. Bốn người muốn chơi theo 
 >
 > $$e\le\frac n4\left(1+\sqrt{4n-3}\right).$$
 
-Vế trái là số khuỷu, xếp theo điểm giữa, còn vế phải là số tất cả các cặp điểm ngoài. Một hình gồm các điểm và các đoạn nối gọi là **đồ thị**, các điểm gọi là đỉnh, các đoạn gọi là cạnh, và $d_i$ gọi là bậc của đỉnh. Vòng bốn điểm gọi là chu trình độ dài bốn. Dòng thứ hai suy ra từ dòng thứ nhất như sau. Các bậc có tổng $2e$, nên trung bình của chúng là $D=\frac{2e}n$. Tổng ở vế trái nhỏ nhất khi các bậc bằng nhau cả, và khi đó tổng ấy bằng $n\cdot\frac{D(D-1)}2$. Vậy $D(D-1)\le n-1$, suy ra $D\le\frac{1+\sqrt{4n-3}}2$, mà $e=\frac{nD}2$. Với $n=5$ thì chặn trên vào khoảng $6{,}4$, tức là sáu đoạn.
+Vế trái là số khuỷu, xếp theo điểm giữa, còn vế phải là số tất cả các cặp điểm ngoài. Một hình gồm các điểm và các đoạn nối gọi là **đồ thị**, các điểm gọi là đỉnh, các đoạn gọi là cạnh, và $d_i$ gọi là bậc của đỉnh. Vòng bốn điểm gọi là chu trình độ dài bốn. Dòng thứ hai suy ra từ dòng thứ nhất như sau. Các bậc có tổng $2e$, nên trung bình của chúng là $D=\frac{2e}n$. Một đường thẳng như của chị thu ngân lại giúp ta: với mỗi bậc $d$ thì $\frac{d(d-1)}2\ge\frac{D(D-1)}2+\left(D-\frac12\right)(d-D)$, vì hiệu hai vế là $\frac{(d-D)^2}2$. Cộng lại trên mọi điểm. Các phần có $d-D$ cộng lại bằng 0, nên tổng ở vế trái ít nhất bằng $n\cdot\frac{D(D-1)}2$. Vậy $D(D-1)\le n-1$, suy ra $D\le\frac{1+\sqrt{4n-3}}2$, mà $e=\frac{nD}2$. Với $n=5$ thì chặn trên vào khoảng $6{,}4$, tức là sáu đoạn.
 
 ## Sổ tay của Alice
 

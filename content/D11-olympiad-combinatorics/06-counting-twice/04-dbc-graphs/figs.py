@@ -84,10 +84,11 @@ def three_rings(t):
 
 
 def full(t):
-    s = Sheet(700, 290)
-    at = posts(s, 300, 150, 118, SIX, [(0, 1), (0, 4), (3, 4)], [(1, 3)])
-    s.line(at[1][0] + 24, at[1][1] + 34, 452, 168, GREY, 1.5)
-    s.text(460, 174, t['seventh'], at='start', bold=True)
+    s = Sheet(700, 302)
+    at = posts(s, 350, 142, 118, SIX, [(0, 1), (0, 4), (3, 4)], [(1, 3)])
+    (bx, by), (dx, dy) = at[1], at[3]
+    s.arrow(350, 268, bx + .6 * (dx - bx), by + .6 * (dy - by) + 6, GREY, 1.5)  # up to the dashed rope
+    s.text(350, 288, t['seventh'], bold=True)
     return s
 
 
@@ -108,7 +109,8 @@ def halves(t):
         for at, name in ((p, 'P'), (q, mid), (r, 'R')):
             s.dot(*at, INK, 15, name)
         s.text(q[0] + 24, q[1] + 5, t['middle'], at='start', size=15)
-    s.text(606, 145, t['outer'], at='start', size=15)
+    for x in (376, 604):
+        s.text(x, 92, t['outer'], size=15)
     s.text(490, 276, t['cut'], bold=True)
     return s
 

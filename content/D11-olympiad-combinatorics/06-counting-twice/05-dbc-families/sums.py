@@ -53,6 +53,8 @@ if __name__ == '__main__':
     down = [sum(c) for c in zip(*sheet(MIXED), strict=True)]
     assert sum(down) == 18 == 6 + 3 * 4 and max(down) == 1 and down.count(0) == 6
 
+    assert all(q[1] == 0 for q, c in zip(QUEUES, down, strict=True) if c == 0)  # Alice is second in the six free queues
+
     # Oliver's exchange: a team of three costs the three pairs in it.
     for k, left in ((1, 4), (2, 3), (3, 3), (4, 4)):
         for threes in combinations([t for t in TEAMS if len(t) == 3], k):
@@ -68,6 +70,9 @@ if __name__ == '__main__':
 
     # Questions: five people; Alice and the other three; ten people with teams of at most three.
     assert [price(k, 5) for k in range(1, 6)] == [24, 12, 12, 24, 120] and 120 // 12 == 10
+    five = [frozenset(c) for k in (2, 3) for c in combinations(range(5), k)]
+    best, sizes = books(five, lambda a, b: not (a <= b or b <= a))
+    assert best == 10 and sizes[10] == 2  # all pairs, or all teams of three, and no mixture
     pair = [frozenset((0,)), frozenset((1, 2, 3))]
     assert all(any(t <= b or b <= t for b in pair) for t in TEAMS)
     assert [factorial(10) // price(k, 10) for k in (1, 2, 3)] == [10, 45, 120]
