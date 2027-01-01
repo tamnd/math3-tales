@@ -148,7 +148,7 @@ Sáng hôm sau, cái nền $x^2+4xy+y^2$ ở sảnh bên kín đặc vết phấ
 3. Đem bình phương của các số nguyên chia cho $4$. Từ đó suy ra những số nào không bao giờ là tổng của hai bình phương số nguyên?
 
 ::: {.answers}
-**Lời giải.** 1. Tấm biển là $\begin{pmatrix}3&-4\\-4&1\end{pmatrix}$. Với cặp đã cho, nó chỉ $3-4=-1$. Đọc ba lần: $Q(2;\ 1)=12-16+1=-3$, $Q(1;\ 0)=3$, $Q(1;\ 1)=-4$, nên $\frac12(-3-3+4)=-1$. 2. Chẳng hạn $\bigl(\frac75;\ \frac15\bigr)$, vì $\frac{49}{25}+\frac1{25}=2$. 3. Một bình phương chia cho $4$ dư $0$ hoặc $1$, nên hai bình phương cộng lại dư $0$, $1$ hoặc $2$. Các số chia cho $4$ dư $3$, tức là $3,7,11,15,\dots$, không bao giờ xuất hiện.
+**Lời giải.** 1. Tấm biển là $\begin{pmatrix}3&-4\\-4&1\end{pmatrix}$. Với cặp đã cho, nó chỉ $3-4=-1$. Đọc ba lần: $Q(2;\ 1)=12-16+1=-3$, $Q(1;\ 0)=3$, $Q(1;\ 1)=-4$, nên $\frac12(-3-3+4)=-1$. 2. Chẳng hạn $\bigl(\frac75;\ \frac15\bigr)$, vì $\frac{49}{25}+\frac1{25}=2$. 3. Một bình phương chia cho $4$ dư $0$ hoặc $1$, nên hai bình phương cộng lại dư $0$, $1$ hoặc $2$. Các số chia cho $4$ dư $3$, tức là $3;\ 7;\ 11;\ 15;\ \dots$, không bao giờ xuất hiện.
 :::
 
 ## Ghi chú lịch sử

@@ -36,7 +36,7 @@ Tales.start('two-pluses', (box, lang) => {
     // no rod is laid down before the reader has made a guess for this floor
     if (rod < 0) {
       svg.replaceChildren(...kids);
-      say.textContent = vi ? `Bạn đoán nền ${NAMES[floor]} có cho được hai dấu cộng không? Đoán xong hãy chọn cây thước thứ nhất.` : `Do you expect two pluses on the floor ${NAMES[floor]}? Make your guess, then choose a first rod.`;
+      say.textContent = vi ? `Bạn đoán nền ${NAMES[floor]} có ra được hai dấu cộng không? Đoán xong hãy chọn cây thước thứ nhất.` : `Do you expect two pluses on the floor ${NAMES[floor]}? Make your guess, then choose a first rod.`;
       return;
     }
     const v = RODS[rod], w = partner(f, v), a = height(f, v), b = height(f, w);
@@ -46,10 +46,10 @@ Tales.start('two-pluses', (box, lang) => {
     });
     svg.replaceChildren(...kids);
     const flat = f[1] * v[0] + 2 * f[2] * v[1] === 0 && 2 * f[0] * v[0] + f[1] * v[1] === 0;
-    const one = vi ? `Cây thứ nhất ${name(v)} cho ${minus(a)}. ` : `The first rod ${name(v)} reads ${minus(a)}. `;
+    const one = vi ? `Cây thứ nhất ${name(v)} đo với chính nó được ${minus(a)}. ` : `The first rod ${name(v)} reads ${minus(a)}. `;
     const two = flat
-      ? (vi ? `Nó cho 0 với mọi mũi tên, nên ta lấy ${name(w)} làm cây thứ hai, cây này cho ${minus(b)}. ` : `It reads 0 with every arrow, so we take ${name(w)} as the second one, which reads ${minus(b)}. `)
-      : (vi ? `Cây thứ hai ${name(w)} cho 0 với cây thứ nhất và ${minus(b)} với chính nó. ` : `The second rod ${name(w)} reads 0 with the first one and ${minus(b)} with itself. `);
+      ? (vi ? `Nó đo với mũi tên nào cũng được 0, nên ta lấy ${name(w)} làm cây thứ hai, cây này đo với chính nó được ${minus(b)}. ` : `It reads 0 with every arrow, so we take ${name(w)} as the second one, which reads ${minus(b)}. `)
+      : (vi ? `Cây thứ hai ${name(w)} đo với cây thứ nhất được 0, đo với chính nó được ${minus(b)}. ` : `The second rod ${name(w)} reads 0 with the first one and ${minus(b)} with itself. `);
     const good = a > 0 && b > 0, n = tried[floor].size;
     const end = good ? (vi ? 'Hai dấu cộng!' : 'Two pluses!') : (vi ? 'Chưa được hai dấu cộng.' : 'These are not two pluses.');
     const count = vi ? ` Trên nền này bạn đã thử ${n} trong số 8 cây thứ nhất.` : ` On this floor you have tried ${n} of the 8 first rods.`;

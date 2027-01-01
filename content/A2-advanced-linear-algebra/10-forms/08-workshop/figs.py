@@ -7,19 +7,19 @@ from sums import PRODUCTS, RODS, clock
 TEXT = {
     'en': dict(
         floors='three floors', sep=',', crisp='crisp', bowl='bowl', depth=['a little', 'deeper', 'deeper still'], tea='wet',
-        clocks=['11 hours', '13 hours'], on='first number on the left', rules=['dot product', 'signed area', 'floor meter'],
+        clocks=['clock with 11 hours', 'clock with 13 hours'], on='first number on the left', rules=['dot product', 'signed area', 'floor meter'],
         sums=['3 + 8 = 11', '4 − 6 = −2', '2·3 + 4 + 6 + 2·8 = 32'],
         titles=['Eight rods with whole numbers in the upper half of the plane, and the formulas of three floors',
                 'Where a crisp and a bowl get wet, seen from above, at three depths',
-                'Two square tables of remainders with the places that have the remainder 0',
+                'Two square tables of remainders with the places that have the remainder 0, for 13 in two colours',
                 'A counter with four products and three rules that use them']),
     'vi': dict(
         floors='ba cái nền', sep=';', crisp='lát khoai', bowl='cái bát', depth=['một chút', 'sâu hơn', 'sâu hơn nữa'], tea='ướt',
-        clocks=['11 giờ', '13 giờ'], on='số thứ nhất ở bên trái', rules=['tích vô hướng', 'diện tích có dấu', 'máy đo của nền'],
+        clocks=['đồng hồ 11 giờ', 'đồng hồ 13 giờ'], on='số thứ nhất ở bên trái', rules=['tích vô hướng', 'diện tích có dấu', 'máy đo của nền'],
         sums=['3 + 8 = 11', '4 − 6 = −2', '2·3 + 4 + 6 + 2·8 = 32'],
         titles=['Tám cây thước ghi bằng số nguyên ở nửa trên của mặt phẳng, và công thức của ba cái nền',
                 'Chỗ bị ướt của lát khoai và của cái bát, nhìn từ trên xuống, ở ba độ sâu',
-                'Hai bảng ô vuông các số dư, tô những ô có số dư 0',
+                'Hai bảng ô vuông các số dư, tô những ô có số dư 0, bảng 13 dùng hai màu',
                 'Một quầy bày bốn tích và ba quy tắc lấy hàng ở đó']),
 }
 
@@ -88,7 +88,12 @@ def paper(t, num):
             s.text(x0 + u * (x + .5), y0 + 19, str(x), size=14)
             s.text(x0 - 7, y0 - u * (x + .5) + 5, str(x), size=14, at='end')
             for y in range(n):
-                s.rect(x0 + u * x, y0 - u * (y + 1), u, u, ORANGE if (x, y) in zero else 'white', GREY, .8)
+                left, top = x0 + u * x, y0 - u * (y + 1)
+                first = n == 11 or y == 5 * x % n
+                s.rect(left, top, u, u, (ORANGE if first else BLUE) if (x, y) in zero else 'white', GREY, .8)
+                if n == 13 and (x, y) == (0, 0):
+                    s.poly([(left, top), (left + u, top), (left + u, top + u)], BLUE)
+                assert (x, y) not in zero or first or y == 8 * x % n
     return s
 
 
