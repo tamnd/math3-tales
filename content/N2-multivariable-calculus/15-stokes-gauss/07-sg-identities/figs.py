@@ -8,11 +8,11 @@ from sums import CORNERS, HEIGHTS, RISES, arrow
 GRASS = '#e4ecd6'
 TEXT = {
     'en': dict(
-        east='east, hundreds of metres', north='north', walls=('south', 'east', 'top'), fields=('height', 'wind', 'turnings', 'springs'), kinds=('a number', 'an arrow', 'an arrow', 'a number'),
+        east='east, hundreds of metres', north='north, hundreds of metres', above='from above', walls=('south', 'east', 'top'), fields=('height', 'wind', 'turnings', 'springs'), kinds=('a number', 'an arrow', 'an arrow', 'a number'),
         steps=('gradient', 'curl', 'divergence'), land='land with a place A', stair='round the hole', hole='hole', plates=('like a plate', 'west in layers', 'north in layers'),
         road=[('The still pinwheel', 'in a strong wind'), ('Once round on a slope', '3 + 4 − 6 − 1 = 0'), ('The cage', 'each edge twice'),
               ('Is there a hill?', 'yes, if A sees everything'), ('Is it a turning?', 'yes, in a box'), ('Round the holes', '2π and 4π say no')],
-        titles=['Oliver lies in the grass and blows at a pinwheel, which turns. Further up the slope another pinwheel stands still in the wind, and Euclid sits beside it',
+        titles=['Oliver lies in the grass and blows at a pinwheel, which turns. Further up the slope another pinwheel stands still in the wind, and Euclid sits beside it. A frame shows from above that the breath passes the stick on one side only',
                 'A map with lines of equal height, the wind as blue arrows, and a square with the heights 1, 4, 8, 2 at its corners and the climbs +3, +4, −6, −1 on its sides',
                 'A cube with a walk on its south wall, its east wall and its top. Along the common edge of two walls the walks go in opposite directions',
                 'Four boxes from left to right: height, wind, turnings, springs. Between them gradient, curl and divergence. Two bows below join every second box, each with 0',
@@ -20,14 +20,14 @@ TEXT = {
                 'Three fields of arrows: one goes round, one goes west and faster further north, one goes north and faster further east',
                 'Six boxes: the still pinwheel, once round on a slope, the cage, is there a hill, is it a turning, round the holes']),
     'vi': dict(
-        east='đông, trăm mét', north='bắc', walls=('nam', 'đông', 'trên'), fields=('độ cao', 'gió', 'chỗ xoáy', 'mạch nước'), kinds=('một số', 'một mũi tên', 'một mũi tên', 'một số'),
+        east='đông, trăm mét', north='bắc, trăm mét', above='nhìn từ trên', walls=('nam', 'đông', 'nắp'), fields=('độ cao', 'gió', 'trường rot', 'mạch nước'), kinds=('một số', 'một mũi tên', 'một mũi tên', 'một số'),
         steps=('gradient', 'rot', 'div'), land='vùng đất có chỗ A', stair='quanh cái lỗ', hole='lỗ', plates=('như cái đĩa', 'về tây, từng lớp', 'về bắc, từng lớp'),
         road=[('Chong chóng đứng yên', 'giữa gió mạnh'), ('Đi vòng trên sườn dốc', '3 + 4 − 6 − 1 = 0'), ('Cái lồng', 'mỗi cạnh đi hai lần'),
               ('Có ngọn đồi không?', 'có, nếu từ A thấy hết'), ('Có phải là rot không?', 'phải, trong một cái hộp'), ('Quanh chỗ thiếu', '2π và 4π bảo là không')],
-        titles=['Oliver nằm trên cỏ và thổi một chiếc chong chóng, nó quay. Phía trên dốc, một chiếc khác đứng yên trong gió, Euclid ngồi bên cạnh',
-                'Bản đồ có các đường cùng độ cao, gió là các mũi tên xanh, và một hình vuông có độ cao 1, 4, 8, 2 ở các góc, phần leo được +3, +4, −6, −1 trên các cạnh',
-                'Hình lập phương có lối đi trên mặt nam, mặt đông và mặt trên. Dọc cạnh chung của hai mặt, hai lối đi ngược chiều nhau',
-                'Bốn ô từ trái sang phải: độ cao, gió, chỗ xoáy, mạch nước. Ở giữa là gradient, rot và div. Hai đường cong phía dưới nối các ô cách nhau một ô, mỗi đường có số 0',
+        titles=['Oliver nằm trên cỏ và thổi một chiếc chong chóng, nó quay. Phía trên dốc, một chiếc khác đứng yên trong gió, Euclid ngồi bên cạnh. Một khung nhỏ nhìn từ trên cho thấy hơi thở chỉ đi qua một bên que',
+                'Bản đồ có các đường cùng độ cao, gió là các mũi tên xanh, và một hình vuông có độ cao 1, 4, 8, 2 ở các đỉnh, phần leo được +3, +4, −6, −1 trên các cạnh',
+                'Hình lập phương có lối đi trên mặt nam, mặt đông và nắp. Dọc cạnh chung của hai mặt, hai lối đi ngược chiều nhau',
+                'Bốn ô từ trái sang phải: độ cao, gió, trường rot, mạch nước. Ở giữa là gradient, rot và div. Hai đường cong phía dưới nối các ô cách nhau một ô, mỗi đường có số 0',
                 'Bên trái là vùng đất có tam giác từ chỗ A tới hai chỗ p và q cạnh nhau. Bên phải là một đường leo lên 2π trong một vòng quanh lỗ',
                 'Ba trường mũi tên: một trường đi vòng, một trường về tây và càng lên bắc càng nhanh, một trường về bắc và càng sang đông càng nhanh',
                 'Sáu ô: chong chóng đứng yên, đi vòng trên sườn dốc, cái lồng, có ngọn đồi không, có phải là rot không, quanh chỗ thiếu']),
@@ -85,6 +85,15 @@ def scene(t, num):
     for x, up in ((370, 50), (380, 100), (390, 150), (590, 102), (590, 152)):
         s.arrow(x, ground(x) - up, x + 84, ground(x + 84) - up, BLUE, 3.5, head=13)
     s.add(kit.cat(660, ground(660) + 3, .95, INK, -1))
+    s.rect(24, 14, 296, 150, '#ffffff', GREY, 1.5, r=8), s.text(38, 38, t['above'], at='start', size=15)
+    x, y = 214, 92
+    for k in range(4):
+        a = radians(25 + 90 * k)
+        s.line(x, y, x + 38 * cos(a), y - 38 * sin(a), ORANGE, 6)
+    s.dot(x, y, INK, 5)
+    for k in range(3):
+        s.arrow(58, y + 13 + 10 * k, x - 42, y + 13 + 10 * k, GREY, 2, head=8)
+    way(s, [(x + 54 * cos(a), y - 54 * sin(a)) for a in (radians(-60 + 3 * k) for k in range(70))], ORANGE, 3, 12)
     return s
 
 
@@ -92,7 +101,7 @@ def chart(t, num):
     s = Sheet(700, 480)
     u = 146
     p = s.plane(150, 424, u, (0, 3), (0, 2), True, 1, None, ('', ''), True, num)
-    s.text(150, 424 - 2.6 * u - 2, t['north'], size=15)
+    s.text(24, 424 - 2.2 * u - 4, t['north'], at='start', size=15)
     s.text(150 + 3.1 * u, 470, t['east'], at='end', size=15)
     for c in (1, 2, 4, 8, 12):
         low, high = (c / 2.45)**.5, min(3, (c / .12)**.5)

@@ -11,7 +11,7 @@ It was not one of those with bent blades, which go round in every wind from the 
 
 The wind was of a special kind. When the morning sun warms this slope, the air climbs it. At each place it goes straight up where the slope is steepest, and the steeper the slope, the stronger it blows. Let us take it that the wind keeps to this exactly. A real one does so only roughly.
 
-![Figure 1. Two kinds of wind. Oliver blows past one side of the stick, and the pinwheel turns. In the wind of the slope the other one stands still.](figs/01-en.svg)
+![Figure 1. Two kinds of wind. Oliver blows past one side of the stick, and the pinwheel turns. In the wind of the slope the other one stands still. The frame shows Oliver's pinwheel from above.](figs/01-en.svg)
 
 ## Once round on a slope
 
@@ -29,9 +29,11 @@ To learn what a wheel does, one goes round and counts the wind along the way, as
 
 ![Figure 2. The slope from above. On each thin line the height is the same, and the blue arrows are the wind. The bold numbers in the corners are heights, and those on the orange arrows are the climbs.](figs/02-en.svg)
 
-Whoever comes back to the same place stands at the same height again. So each walk that closes gives $0$, on this hill and on any other, and a small walk gives $0$ per area. However one holds the stick, the wheel stands still. Oliver's breath blew on one side of the stick and not on the other, and no hill has such a wind.
+Whoever comes back to the same place stands at the same height again. So each walk that closes gives $0$, on this hill and on any other, and a small walk gives $0$ per area. However one holds the stick, the wheel stands still.
 
-One also sees it in the three numbers of the curl. Let $f$ depend on $x$, $y$ and $z$, like the temperature in a wall. The first number of $\operatorname{curl}\nabla f$ is
+The wind of a hill may well be stronger on one side than on the other. In our square it is $6$ along the north side and only $3$ along the south side, but the two other sides make up for the difference. With Oliver's breath nothing makes up for it. Go once round his stick. On one side you have the breath behind you, on the other side the air is still, and on the two ways across it blows from the side. So the sum is not $0$, and this breath is not the wind of any hill.
+
+One also sees it in the three numbers of the curl. In space a hill is a number $f$ at each place $(x,y,z)$, like the temperature in a wall, and its wind is the arrow $\nabla f$. The first number of $\operatorname{curl}\nabla f$ is
 
 $$\frac{\partial}{\partial y}\,\frac{\partial f}{\partial z}-\frac{\partial}{\partial z}\,\frac{\partial f}{\partial y}=0.$$
 
@@ -50,7 +52,7 @@ Take water that runs only north, with the speed $xyz$, so $\mathbf F=(0,xyz,0)$.
 | west, north, south and bottom | $0$ | $0$ |
 | all six | | $0$ |
 
-That is no accident. By Stokes the number of each wall is the round sum of $\mathbf F$ along its four sides, walked against the clock as seen from outside. Six walls have $24$ sides, but a cube has only $12$ edges. So each edge is walked twice, for the wall on its one side and for the wall on its other side, once there and once back. It is Oliver's bag again, this time with corners.
+The $0$ has a reason. By Stokes the number of each wall is the round sum of $\mathbf F$ along its four sides, walked against the clock as seen from outside. Six walls have $24$ sides, but a cube has only $12$ edges. So each edge is walked twice, for the wall on its one side and for the wall on its other side, once there and once back. It is Oliver's bag again, this time with corners.
 
 ![Figure 3. The cube and three of its walls. Each orange walk goes against the clock as seen from outside. Along the blue edge the walk on the south wall goes up and the walk on the east wall goes down.](figs/03-en.svg)
 
@@ -71,9 +73,9 @@ With the letters one gets six second derivatives, and by Schwarz they fall out i
 |     Will lose it coming back.
 |
 | The wheel stood still and did not care
-|     How hard the wind had blown.
-| It gave each side an equal share
-|     And left the wheel alone.
+|     How hard the wind might blow.
+| What drove it here was held back there,
+|     And so it did not go.
 :::
 
 ## Is there always a hill?
@@ -84,13 +86,13 @@ In many lands he would have been right. Suppose that there is a place $A$ from w
 
 ![Figure 5. Left a land in which A sees every place. The walk from A to p, on to q and back to A gives 0. Right the height one collects round the hole. After one round it is larger by 2π at the same place.](figs/05-en.svg)
 
-Round the hole of the pond there is no such place $A$, for behind the hole lies what one does not see. And one trip round it gives $2\pi$. After each round one would be $2\pi$ higher at the same place. That is a spiral stair, and a spiral stair is not a hill.
+Round the hole of the pond there is no such place $A$, for behind the hole lies what one does not see. And one trip round it gives $2\pi$. After each round one would be $2\pi$ higher at the same place, as on a spiral stair. But a hill has only one height at each place.
 
-In space the hole of the pond counts as a whole upright pole. If only one point is missing, one can pull a net past it. The light of the candle $\frac1{r^3}(x,y,z)$ is bad only at the flame, its curl is $0$, and it has a hill: the height $-\frac1r$.
+In space the hole of the pond counts as a whole upright pole. If only one point is missing, there is still a hill. For a net in any hoop round the point can be pulled past it, and so every round sum is $0$. The light of the candle $\frac1{r^3}(x,y,z)$ is bad only at the flame, its curl is $0$, and it has a hill: the height $-\frac1r$.
 
 ## Is it always a turning?
 
-The second question back: if the cage finds nothing anywhere, is the field then the curl of some other field? In a box without gaps it always is. For $(0,0,1)$ one finds at once more than one answer.
+From the stick that stands still we went back to a hill. Can one go back from the empty cage too? If the cage finds nothing anywhere, is the field then the curl of some other field? In a box without gaps it always is. For $(0,0,1)$ one finds at once more than one answer.
 
 | Field | What it does | Curl |
 |---|---|---|
@@ -129,7 +131,7 @@ With the reply there was a second pinwheel, one with bent blades, "for winds wit
 > **Back to the turning:** let $\mathbf G=(G_1,G_2,G_3)$ have continuous second partial derivatives and $\operatorname{div}\mathbf G=0$ in an open box, and let $(x_0,y_0,z_0)$ lie in it. Then $\operatorname{curl}\mathbf A=\mathbf G$ for $\mathbf A=(A_1,A_2,0)$ with
 > $$\begin{gathered}A_1=\int_{z_0}^zG_2(x,y,t)\,dt-\int_{y_0}^yG_3(x,s,z_0)\,ds,\\A_2=-\int_{z_0}^zG_1(x,y,t)\,dt.\end{gathered}$$
 
-The letters $t$ and $s$ only run along the way from $z_0$ to $z$ and from $y_0$ to $y$. Why the recipe works: the first number of the curl of $\mathbf A$ is $-\partial A_2/\partial z=G_1$, and the second is $\partial A_1/\partial z=G_2$. The third is $G_3(x,y,z_0)$ minus the integral of $\partial G_1/\partial x+\partial G_2/\partial y$ from $z_0$ to $z$. Because $\operatorname{div}\mathbf G=0$, that sum is $-\partial G_3/\partial z$, and so the third number becomes $G_3(x,y,z)$. Here too one takes a rate of change under the integral sign, as in the last tale. Such a field $\mathbf A$ is called a **vector potential** of $\mathbf G$.
+The letters $t$ and $s$ only run along the way from $z_0$ to $z$ and from $y_0$ to $y$. One finds the recipe if one tries a field whose third part is $0$. Then the first number of its curl is only $-\partial A_2/\partial z$, and the second is only $\partial A_1/\partial z$. They have to be $G_1$ and $G_2$, so one adds these up along $z$. The integral with $G_3$ is put in so that the third number is right at the height $z_0$. At other heights the third number is $G_3(x,y,z_0)$ minus the integral of $\partial G_1/\partial x+\partial G_2/\partial y$ from $z_0$ to $z$. Because $\operatorname{div}\mathbf G=0$, that sum is $-\partial G_3/\partial z$, and so the third number becomes $G_3(x,y,z)$. Here too one takes a rate of change under the integral sign, as in the last tale. Such a field $\mathbf A$ is called a **vector potential** of $\mathbf G$.
 
 ## Alice's notebook
 
@@ -153,6 +155,6 @@ The letters $t$ and $s$ only run along the way from $z_0$ to $z$ and from $y_0$ 
 
 ## History notes
 
-**Tubes without ends.** In 1858 Hermann von Helmholtz, then a professor of anatomy and physiology, published a paper on the motion of a perfect fluid in Crelle's Journal. He drew lines along the axis about which the fluid turns at each place, and bundles of such lines, which he called vortex tubes. He showed that such tubes must close up. He also described two rings on one axis that turn the same way. The rear one shrinks, moves faster and slips through the front one, and then the game is repeated with the parts exchanged. At first the paper got little attention. Later it marked the work of Tait and Thomson.
+**Tubes that do not stop in the water.** In 1858 Hermann von Helmholtz, then a professor of anatomy and physiology, published a paper on the motion of a perfect fluid in Crelle's Journal. He drew lines along the axis about which the fluid turns at each place, and bundles of such lines, which he called vortex tubes. He showed that such a tube must close up or run to the edge of the fluid. He also described two rings on one axis that turn the same way. The rear one shrinks, moves faster and slips through the front one, and then the game is repeated with the parts exchanged. At first the paper got little attention. Later it marked the work of Tait and Thomson.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Hermann Ludwig Ferdinand von Helmholtz", MacTutor History of Mathematics.*
