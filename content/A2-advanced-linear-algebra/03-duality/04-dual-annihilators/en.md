@@ -5,7 +5,7 @@ quote: "To let: a room. No door, no window, no height to speak of. Visits are no
 by: "Notice board at the lift"
 ---
 
-For weeks Oliver had been looking for a cheap room for his collection of bottles, and in the Dark Works he found one. The price was good. The professor went with him to see it. In the last cellar, in a corner of the floor, there is a hole as wide as a pencil. That is the room. It is a shaft, and it runs through the rock in a straight line: always one metre to the right, one metre back and one metre up. Under the floor it goes on in the opposite direction. Nobody knows where it ends.
+For weeks Oliver had been looking for a cheap room for his collection of bottles, and in the Dark Works he found one. The price was good. The professor went with him to see it. The back wall of the last cellar is bare rock. Low down in its left corner, just above the floor, there is a hole as wide as a pencil. That is the room. It is a shaft, and it runs through the rock in a straight line: for each metre to the right it goes one metre deeper into the rock and one metre up. From the corner it also goes on the opposite way, down under the floor. Nobody knows where it ends.
 
 Oliver put a finger into it to feel whether it was dry. It was dry. Then he could not get the finger out again. While the professor looked for soap, Alice asked the meter reader who had ever seen this room from inside.
 
@@ -15,11 +15,11 @@ And that is enough? How can a list of zeros describe a room?
 
 ## The gauges that show 0
 
-Measure from the corner. A place in the rock has three numbers: $x$ metres to the right, $y$ metres back, $z$ metres up. All places together form the space $\mathbb{R}^3$. The shaft consists of all multiples of $(1,1,1)$, the negative ones too. So it is a subspace, a line through the origin.
+Measure from the corner. A place in the rock has three numbers: $x$ metres to the right, $y$ metres into the rock, $z$ metres up. All places together form the space $\mathbb{R}^3$. The shaft consists of all multiples of $(1,1,1)$, the negative ones too. So it is a subspace, a line through the origin.
 
-![Figure 1. The shaft passes through the corner and runs along (1, 1, 1). Each step goes one metre right, one metre back and one metre up.](figs/01-en.svg)
+![Figure 1. The shaft passes through the corner and runs along (1, 1, 1). Each step goes one metre right, one metre into the rock and one metre up.](figs/01-en.svg)
 
-On a thin wire one can let a small ball run through the shaft. The gauges on the wall follow the ball, and each of them shows a number for its place, for example $x-y$ or $x+y$.
+One can push a small ball on a thin wire through the shaft. The gauges on the wall follow the ball, and each of them shows a number for its place, for example $x-y$ or $x+y$.
 
 | Gauge | Ball at $(1,1,1)$ | Ball at $(2,2,2)$ | On the list? |
 |---|---:|---:|---|
@@ -34,17 +34,17 @@ $$a+b+c=0$$
 
 ![Figure 2. The ball is at (1, 1, 1). Three hands stay at 0 and one does not.](figs/02-en.svg)
 
-The list has no end, for there are endlessly many such rows $(a\ \ b\ \ c)$. But it is not a disorder. If two gauges show 0 in the room, so does their sum, and so does each multiple. So the list is itself a space, a subspace of the dual space. It is called the **annihilator** of the room. The word comes from the Latin *nihil*, "nothing": these gauges make nothing out of each place in the room. For a subspace $W$ one writes $W^0$.
+The list has no end, for there are endlessly many such rows $(a\ \ b\ \ c)$. But it is not a disorder. If two gauges show 0 in the room, so does their sum, and so does each multiple. So the list is itself a space, a subspace of the dual space. It is called the **annihilator** of the room. The word comes from the Latin *nihil*, "nothing": for these gauges, each place in the room counts as nothing. For a subspace $W$ one writes $W^0$.
 
 How large is this list? Two gauges are enough to make all of it. From $a+b+c=0$ follows $c=-a-b$, and then
 
 $$ax+by+cz=a\,(x-y)+(a+b)\,(y-z)$$
 
-For $3x-y-2z$ this gives $3(x-y)+2(y-z)$. So the list has dimension 2. The room has dimension 1.
+For $3x-y-2z$ this gives $3(x-y)+2(y-z)$. And neither of the two can be spared. Suppose that $p\,(x-y)+q\,(y-z)$ shows 0 everywhere. At $(1,0,0)$ it shows $p$, and at $(0,0,1)$ it shows $-q$, so $p$ and $q$ are both 0. The two gauges are independent, and the list has dimension 2. The room has dimension 1.
 
 ## Small room, long list
 
-"A bigger room must have a longer list," said Oliver, who had one hand free again and soap up to the elbow. In all advertisements it is like that. The more rooms a flat has, the longer is its description.
+"A bigger room must have a longer list," said Oliver. His finger was still in the hole, and he had soap up to the elbow. In all advertisements it is like that. The more rooms a flat has, the longer is its description.
 
 They thought of other rooms in the same rock. The smallest one is the corner alone, $\{0\}$. Each gauge shows 0 there, so *all* gauges are on its list. The plane $x=y$ stands upright and cuts the rock in two. On its list are only $x-y$ and its multiples. And if the room is the whole rock, the list has only the nailed gauge on it.
 
@@ -57,7 +57,7 @@ They thought of other rooms in the same rock. The smallest one is the corner alo
 
 It is just the other way round. A large room has many places, and a gauge has to keep silent at all of them. Only few can do that.
 
-![Figure 3. What the room gains, the list loses. Together it is always 3.](figs/03-en.svg)
+![Figure 3. The dimensions of the room and of its list. Together they are always 3.](figs/03-en.svg)
 
 Why is the sum always the same? Take rods, that is, a basis that starts with the room. For the shaft this is $(1,1,1)$, and we add $(0,1,1)$ and $(0,0,1)$. The dual basis is $x$, $y-x$ and $z-y$. Each gauge is a mixture of these three, and the amounts are its readings on the three rods. If a gauge is on the list, it shows 0 on the first rod. So the first amount is 0, and only the other two gauges are used. In general the room has $k$ of the $n$ rods, and the list has the $n-k$ gauges of the others:
 
@@ -68,19 +68,23 @@ $$\dim W+\dim W^0=\dim V$$
 
 | A cupboard wants a hundred lines
 | To say what it is not.
-| A palace has a single one,
-| And that is all it's got.
+| A palace has a single line
+| And calls it quite a lot.
 :::
 
 ## Back from the list to the room
 
-A description is good if one can find the room again from it. So let us forget the shaft and keep only the list. At which places do all its gauges show 0? The gauge $x-y$ shows 0 on the upright plane $x=y$, and $y-z$ shows 0 on the slanting plane $y=z$. Both planes meet in one line, and there $x=y=z$. That is the shaft again, with not one place too many.
+A description is good if one can find the room again from it. So let us forget the shaft and keep only the list. At which places do all its gauges show 0? The gauge $x-y$ shows 0 on the upright plane $x=y$, and $y-z$ shows 0 on the slanting plane $y=z$. Both planes meet in one line, and there $x=y=z$. That is the shaft again.
 
 ![Figure 4. Two gauges of the list, two planes. Only the shaft lies in both.](figs/04-en.svg)
 
 A place beside the shaft is caught by some gauge of the list. Take $(1,1,2)$. The gauge $x-y$ notices nothing there, but $y-z$ shows $-1$. It works for each room $W$ and for each place $v$ outside. For then one can choose a basis which starts with rods in the room and has $v$ as its next rod. The gauge that belongs to $v$ shows 0 on all other rods, so also in the whole room, and 1 at $v$.
 
-So in a space of finite dimension a room and its list are two descriptions of one thing. Rooms and lists match one to one, and the match turns everything round. The shaft is the common part of the two planes, and its list is made of both lists: one takes a gauge from each and adds them. If on the other hand one takes the places of both planes and all their sums, one gets the whole rock, and on both lists at once stands only the nailed gauge.
+Now go the other way. Somebody brings a few gauges, together with all their mixtures. Is this always the complete list of some room? In finite dimension it is. Let the brought gauges be made from $\psi_1,\dots,\psi_r$, independent of each other. Add more gauges until there is a basis $\psi_1,\dots,\psi_n$ of $V^{*}$. In the last tale we saw that each inspector has a push in his pocket. So there are rods $b_1,\dots,b_n$ on which these gauges show one and nought: $\psi_i$ shows 1 on $b_i$ and 0 on the others. Take as the room all mixtures of $b_{r+1},\dots,b_n$. A gauge that shows 0 on these rods has the amounts 0 for $\psi_{r+1},\dots,\psi_n$, so it is a mixture of $\psi_1,\dots,\psi_r$. That is just what was brought. So in finite dimension rooms and lists match one to one.
+
+The larger the room, the smaller is its list. The two planes show what this does. The places that lie in both planes form the shaft, and its list is *larger* than both lists: it has $x-y$ from one, $y-z$ from the other, and all their sums.
+
+Now take the places of both planes and all sums of such places. They fill the whole rock. A gauge that shows 0 at all of them must stand on both lists at once, and only the nailed gauge does.
 
 ## Which gauge can read a shadow?
 
@@ -96,13 +100,13 @@ $$(V/W)^{*}\cong W^0$$
 
 Alice knew something similar from ordinary space. All arrows perpendicular to $(1,1,1)$ form a plane, and its points also have $a+b+c=0$. Isn't $W^0$ just this plane?
 
-The numbers are the same. But the plane lies in the rock, and the list hangs on the wall. On a clock with two hours this makes a difference. There $1+1=0$, and in the space of the pairs the room $\{(0,0),(1,1)\}$ has $1\cdot1+1\cdot1=0$: the arrow $(1,1)$ is perpendicular to itself. The room and its perpendicular arrows are the same line, and they don't fill the space together. The list has no trouble with this. It consists of the nailed gauge and $x+y$, so its dimension is 1, and $1+1=2$ is true again. An annihilator needs no angles, and it works over every field.
+The numbers are the same. But the plane is made of arrows, and the list is made of gauges. On a clock with two hours this makes a difference. There $1+1=0$, and in the space of the pairs the room $\{(0,0),(1,1)\}$ has $1\cdot1+1\cdot1=0$: the arrow $(1,1)$ is perpendicular to itself. The room and its perpendicular arrows are the same line, and they don't fill the space together. The list has no trouble with this. It consists of the nailed gauge and $x+y$, so its dimension is 1, and $1+1=2$ is true again. An annihilator needs no angles, and it works over every field.
 
-There is one more warning. On the endless shelf of the polynomials one also gets each room back from its list. But not each space of gauges is the full list of a room. Take all mixtures of the coefficient gauges. Only the polynomial 0 gets 0 from all of them. But the list of this tiny room contains *all* gauges, also $\sigma$, the sum of all coefficients, and $\sigma$ was not among the mixtures.
+On the endless shelf one half of the match fails. Each room still comes back from its list, but the mixtures of the coefficient gauges are not the list of any room. Only the polynomial 0 gets 0 from all of them, and on *its* list stands every gauge, also $\sigma$.
 
 ## A letter with one wrong digit
 
-A list of zeros guards each message that is sent as a row of digits 0 and 1. The simplest rule says: of three digits $x,y,z$ the last one is chosen so that $x+y+z=0$ on the clock with two hours. The allowed rows $000,011,101,110$ form a room of dimension 2, and its list has one gauge that is not nailed, $x+y+z$.
+Many messages that are sent as rows of digits 0 and 1 are guarded by a list of zeros. The simplest rule says: of three digits $x,y,z$ the last one is chosen so that $x+y+z=0$ on the clock with two hours. The allowed rows are $000,011,101,110$. One may choose $x$ and $y$, and then $z$ is fixed, so they form a room of dimension 2. Its list has dimension $3-2=1$, and its only gauge that is not nailed is $x+y+z$.
 
 The machine sends 101, and on the way the middle digit is spoiled. 111 arrives. The gauge shows $1+1+1=1$, and the letter is asked for again. The receiver doesn't look through a list of all allowed rows. With long messages there are more of those than one can write down, but a few gauges check them all. If two digits are spoiled, this one gauge says nothing. Then one needs a longer list, that is, a smaller room.
 
@@ -143,7 +147,7 @@ Read $W^0$ as "the annihilator of $W$". The 0 is no exponent. $W_1+W_2$ is the s
 | Dimensions add up | Small room, long list | To know how many equations are needed |
 | Common zeros | Two planes meet in the shaft | To get the room back from the list |
 | Gauges on the quotient | Two people read one shadow | To know what may be read from a coset |
-| Not perpendicular | The room is in the rock, the list hangs on the wall | To work without angles, over every field |
+| Not perpendicular | Arrows in the rock, gauges on the wall | To work without angles, over every field |
 | Check digits | 111 is caught | To find errors in messages |
 
 ## Think about it
