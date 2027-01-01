@@ -1,4 +1,4 @@
-"""The pictures of the workshop of S1 Chapter 3: the bench for the play, two ferry cards, a prize, and four puzzles."""
+"""The pictures of the workshop of S1 Chapter 3: the bench for the play, two cards with dots, a prize, and four puzzles."""
 from math import hypot
 
 import kit
@@ -36,23 +36,22 @@ def hat(x, y, colour, k=1.0):
 
 
 def card(s, x, y, n, k=1.0):
-    """A ferry card: two benches of five seats, and n of them are taken. (x, y) is its upper left corner; it is 250 x 170 times k."""
+    """A card with the number n above n large dots, five in a row. (x, y) is its upper left corner; it is 250 x 170 times k."""
     s.rect(x, y, 250 * k, 170 * k, CREAM, DARK, 3, r=14)
-    s.path(f'M{x + 14 * k} {y + 62 * k} q0 -12 12 -12 H{x + 196 * k} q40 14 40 47 q0 33 -40 47 H{x + 26 * k} q-12 0 -12 -12 Z', fill='#d6b384', stroke=DARK, width=2)
-    for i in range(10):
+    for i in range(n):
         row, column = divmod(i, 5)
-        s.add(f'<circle cx="{x + k * (40 + 38 * column)}" cy="{y + k * (76 + 42 * row)}" r="{15 * k}" fill="{"#cf4a3c" if i < n else CREAM}" stroke="{DARK}" stroke-width="2"/>')
+        s.add(f'<circle cx="{x + k * (41 + 42 * column)}" cy="{y + k * (82 + 46 * row)}" r="{17 * k}" fill="#cf4a3c" stroke="{DARK}" stroke-width="2"/>')
     s.text(x + 125 * k, y + 38 * k, str(n), size=round(32 * k), bold=True)
 
 
 TEXT = {
-    'en': dict(bench='A low stack of crates on the left and a high stack on the right. The upper plank still lies in the grass, and Fifi stands between the stacks', cards='Two cards with a ferry on each. On one ferry four seats are red, and on the other one seven',
+    'en': dict(bench='A low stack of crates on the left and a high stack on the right. The upper plank still lies in the grass, and Fifi stands between the stacks', cards='Two cards with red dots. One has four dots and the other one has seven',
                prize='A toy car with a green ribbon on its roof, and on the ribbon stands the number three', hats='Ducks stand close together in one row, and below them hats lie in a longer row with much room between them',
-               cloth='Three benches, each with a cloth over its crates. At A the upper plank slopes down to the right, at B it is level, and at C it slopes down to the left', slate='A slate with three pairs of numbers, 8 and 3, 2 and 6, 4 and 4, and an empty box between the two numbers of each pair',
+               cloth='Three benches, each with a red cloth that hangs over its two stacks, so that only the lowest crates can be seen. At A the upper plank slopes down to the right, at B it is level, and at C it slopes down to the left', slate='A slate with three pairs of numbers, 8 and 3, 2 and 6, 4 and 4, and an empty box between the two numbers of each pair',
                line='A duck, Alice, Euclid, a goose and Fifi stand in a line on the landing between the lighthouse and the oak'),
-    'vi': dict(bench='Bên trái là chồng thùng thấp, bên phải là chồng thùng cao. Tấm ván trên còn nằm dưới cỏ, dê Fifi đứng giữa hai chồng', cards='Hai tấm thẻ, mỗi thẻ vẽ một con đò. Đò này có bốn ghế màu đỏ, đò kia có bảy ghế',
+    'vi': dict(bench='Bên trái là chồng thùng thấp, bên phải là chồng thùng cao. Tấm ván trên còn nằm dưới cỏ, dê Fifi đứng giữa hai chồng', cards='Hai tấm thẻ vẽ chấm tròn đỏ. Thẻ này có bốn chấm, thẻ kia có bảy chấm',
                prize='Ô tô đồ chơi buộc dải ruy băng xanh trên nóc, trên ruy băng có số ba', hats='Đàn vịt đứng sát nhau thành một hàng, phía dưới là những chiếc mũ xếp thành hàng dài hơn, cái nọ cách cái kia một quãng',
-               cloth='Ba cái ghế dài, thùng nào cũng phủ khăn. Ở A tấm ván trên dốc xuống bên phải, ở B tấm ván nằm ngang, ở C tấm ván dốc xuống bên trái', slate='Bảng con có ba cặp số, 8 và 3, 2 và 6, 4 và 4, giữa hai số của mỗi cặp là một ô trống',
+               cloth='Ba cái ghế dài, khăn đỏ phủ lên hai chồng thùng, chỉ nhìn thấy chiếc thùng dưới cùng. Ở A tấm ván trên dốc xuống bên phải, ở B tấm ván nằm ngang, ở C tấm ván dốc xuống bên trái', slate='Bảng con có ba cặp số, 8 và 3, 2 và 6, 4 và 4, giữa hai số của mỗi cặp là một ô trống',
                line='Vịt, Alice, Euclid, ngỗng và dê Fifi đứng thành hàng trên bến, giữa ngọn hải đăng và cây sồi'),
 }
 
@@ -104,10 +103,14 @@ def draw(lang, t, num):
         (x1, y1), (x2, y2), *_ = plank(s, x, x + 118, n, low, a, over=22, thick=9)
         at = lambda u: y1 + (y2 - y1) * (u - x1) / (x2 - x1)                       # noqa: E731, B023
         p, q = x - 5, x + 149
-        s.poly([(p, at(p) + 2), (q, at(q) + 2), (q, low - 2), (p, low - 2)], fill='#c65d4a', stroke=INK, width=2)
-        for j in range(1, 6):
-            u = p + (q - p) * j / 6
-            s.line(u, at(u) + 4, u, low - 4, '#f3d9b0', 4)
+        s.add(stack(x, low, 1, a / 46), stack(x + 118, low, 1, a / 46))
+        hem, step = low - 17, (q - p) / 6
+        wave = ''.join(f' q{-step / 2:.1f} {11 if j % 2 else -7} {-step:.1f} 0' for j in range(6))
+        s.path(f'M{p} {at(p) + 2:.1f} L{q} {at(q) + 2:.1f} Q{q + 7} {(at(q) + hem) / 2:.1f} {q + 3} {hem} {wave} Q{p - 5} {(at(p) + hem) / 2:.1f} {p} {at(p) + 2:.1f} Z', fill='#c65d4a', stroke=INK, width=2)
+        for j in range(1, 6):                                                      # soft folds
+            u = p + 3 + step * j
+            top = at(u) + 9 + 7 * (j % 2)
+            s.path(f'M{u:.1f} {top:.1f} Q{u + (5 if j % 2 else -5):.1f} {(top + hem) / 2:.1f} {u:.1f} {hem - 3}', stroke='#8f3b2e', width=2)
         s.text(x + 72, 278, letter, size=32, bold=True)
     s.save('05', lang, t['cloth'])
 
