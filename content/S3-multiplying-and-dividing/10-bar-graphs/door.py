@@ -106,7 +106,8 @@ def holder(kind, x, y, eggs, k=1.0):
     """What the last four customers had: a hat, a boot, a teapot or a flower pot, 110 wide times k, and it stands at (x, y). eggs: SVG of the eggs, drawn from the opening."""
     ink = f'stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"'
     behind, front, mouth = dict(
-        hat=('<ellipse cx="0" cy="-50" rx="46" ry="13" fill="#3a3340"/>', '<path d="M-46 -50 L-38 -6 Q0 8 38 -6 L46 -50 Q0 -26 -46 -50 Z" fill="#6d5a86"/><path d="M-45 -46 Q-62 -44 -66 -56 Q-56 -62 -46 -54 M45 -46 Q62 -44 66 -56 Q56 -62 46 -54" fill="#6d5a86"/><path d="M-42 -28 Q0 -8 42 -28" fill="none" stroke="#f2c230" stroke-width="7"/>', -54),
+        hat=('<path d="M-44 -46 L-37 -4 Q0 9 37 -4 L44 -46 Z" fill="#6d5a86"/><path d="M-41 -25 Q0 -6 41 -25" fill="none" stroke="#f2c230" stroke-width="8"/><ellipse cx="0" cy="-50" rx="74" ry="17" fill="#7d699a"/><ellipse cx="0" cy="-50" rx="44" ry="10" fill="#3a3340"/>',
+             '<path d="M-74 -50 A74 17 0 0 0 74 -50 L44 -50 A44 10 0 0 1 -44 -50 Z" fill="#7d699a"/>', -56),
         boot=('<ellipse cx="-4" cy="-66" rx="42" ry="11" fill="#33261a"/>', '<path d="M-46 -66 L-42 -4 H56 Q62 -32 36 -36 L38 -66 Q-4 -46 -46 -66 Z" fill="#8a5a33"/><path d="M-43 -6 H58 V4 H-43 Z" fill="#33261a"/>', -70),
         pot=('<ellipse cx="0" cy="-56" rx="46" ry="12" fill="#5b2f1c"/>', '<path d="M-38 -44 L-28 0 H28 L38 -44 Z" fill="#c8693f"/><path d="M-50 -58 L-46 -38 H46 L50 -58 Q0 -34 -50 -58 Z" fill="#d9794c"/>', -60),
         teapot=('<ellipse cx="0" cy="-54" rx="40" ry="11" fill="#1e3b38"/>', '<path d="M-40 -54 Q-58 -22 -32 0 H32 Q58 -22 40 -54 Q0 -34 -40 -54 Z" fill="#4c9a8f"/><path d="M44 -40 Q62 -40 70 -62 L80 -58 Q74 -18 48 -18 Z" fill="#4c9a8f"/><path d="M-46 -42 Q-74 -46 -70 -22 Q-66 -6 -44 -12" fill="none" stroke-width="8"/>', -58))[kind]
@@ -116,5 +117,5 @@ def holder(kind, x, y, eggs, k=1.0):
 def pot(x, y, k=1.0, colour=HENS):
     """An empty pot of paint that lies on its side, with the brush beside it, 190 x 90 times k. (x, y) is the middle below it."""
     return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-84 -66 H-20 V0 H-84 Z" fill="#b9c2c6"/><ellipse cx="-84" cy="-33" rx="13" ry="33" fill="#b9c2c6"/>'
-            f'<ellipse cx="-20" cy="-33" rx="15" ry="33" fill="#69747a"/><ellipse cx="-17" cy="-33" rx="9" ry="24" fill="#4c565b"/><path d="M-20 -66 Q28 -60 8 -6" fill="none"/><path d="M-9 -12 q20 2 22 12 h-26 q-6 -8 4 -12 Z" fill="{colour}"/>'
+            f'<ellipse cx="-20" cy="-33" rx="15" ry="33" fill="#69747a"/><ellipse cx="-17" cy="-33" rx="9" ry="24" fill="#4c565b"/><path d="M-20 -66 Q28 -60 8 -6" fill="none"/>'
             f'<path d="M30 -10 L88 -26 l3 9 L33 0 Z" fill="#c79a63"/><path d="M88 -28 l14 -5 l6 16 l-14 6 Z" fill="#8d979c"/><path d="M102 -33 Q128 -42 132 -24 Q124 -14 108 -17 Z" fill="{colour}"/></g>')
