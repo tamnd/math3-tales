@@ -112,6 +112,6 @@ To find answers in a graph is called **reading the graph**.
 
 ## History notes
 
-**Who stays secret.** In Great Britain all people are counted on one day, as a rule each ten years. This is called a census. Everybody writes down a name, an age and some other things. Soon everybody may know how many people there are. But the sheets with the names stay closed for a hundred years. Nobody may tell before that what one person wrote. For England and Wales the sheets of 1931 are lost for ever, because they burned in a fire in 1942. What would you like better on a graph at school: your name, or only a picture?
+**Who stays secret.** In Great Britain all people are counted on one day, as a rule every ten years. This is called a census. Everybody writes down a name, an age and some other things. Soon everybody may know how many people there are. But the sheets with the names stay closed for a hundred years. Nobody may tell before that what one person wrote. For England and Wales the sheets of 1931 are lost for ever, because they burned in a fire in 1942. What would you like better on a graph at school: your name, or only a picture?
 
 *Source: The National Archives, guide to census records, nationalarchives.gov.uk, opened on 1 January 2027.*

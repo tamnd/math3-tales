@@ -5,7 +5,7 @@ quote: "I voted with both front feet and both back feet. That should be clear en
 by: "Hanno, the donkey"
 ---
 
-On the last day of school the blackboard stands out in the lane. Ida, the teacher, has one more question for everyone: Which fruit shall we take to the picnic?
+On the last day of school the blackboard lies flat in the lane, so that everyone can reach it. Ida, the teacher, has one more question for everyone: Which fruit shall we take to the picnic?
 
 Each child draws one line. Jonas may draw one too, and so may Nell. Then Hanno walks across the blackboard, and for the banana there are now four prints of hooves.
 

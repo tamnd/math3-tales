@@ -45,7 +45,7 @@ Tales.start('tap-votes', (box, lang) => {
       ? `${votes.map((n, i) => `${n} bạn chọn ${NAMES[i]}`).join(', ')}. Tất cả là ${all} bạn.`
       : `${votes.map((n, i) => `${n} for the ${NAMES[i]}`).join(', ')}. That is ${all} in all.`;
     else if (out) say.textContent = vi ? `Hết chỗ rồi! Còn ${out} hình không vừa tờ giấy. Em làm thế nào?` : `The paper is full! ${out} more ${out === 1 ? 'picture has' : 'pictures have'} no room. What can you do?`;
-    else say.textContent = vi ? 'Mỗi loại quả có mấy bạn chọn? Em đếm đi, rồi bấm "Tất cả là mấy bạn?"' : 'How many children chose each fruit? Count them, and then tap "How many children?"';
+    else say.textContent = vi ? 'Mỗi loại quả có mấy bạn chọn? Em đếm đi, rồi bấm “Tất cả là mấy bạn?”' : 'How many children chose each fruit? Count them, and then tap “How many children?”';
   }
   const change = f => () => { f(); draw(); tell(); };
   const button = (label, name, f) => el('button', { type: 'button', 'aria-label': name, onclick: f }, label);

@@ -9,7 +9,7 @@ Oliver vẽ cả buổi chiều, mười ngón tay đen nhẻm.
 
 ![Trên giấy của Oliver có gì?](figs/01-vi.svg)
 
-"Biểu đồ tranh cháu tự vẽ, mọi người xem đẹp chưa này!" cậu gọi vang cả đường làng.
+"Biểu đồ tranh cháu tự vẽ, mọi người xem đẹp chưa này!" cậu gọi vang cả ngõ.
 
 Đẹp thật. Ô nào cũng bằng nhau, dãy nào cũng bắt đầu từ cùng một vạch. Tám, năm, bốn rồi ba hình, hình nào cũng tròn và đen.
 

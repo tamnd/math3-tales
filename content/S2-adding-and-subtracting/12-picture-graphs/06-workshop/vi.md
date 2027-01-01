@@ -5,9 +5,9 @@ quote: "Tôi chọn bằng cả hai chân trước lẫn hai chân sau, cho th�
 by: "Chú lừa Hanno"
 ---
 
-Ngày cuối năm học, tấm bảng được khiêng ra đường làng. Cô giáo Ida còn một câu muốn hỏi mọi người: Đi dã ngoại thì mang quả gì?
+Ngày cuối năm học, tấm bảng được khiêng ra, đặt nằm giữa ngõ cho ai cũng với tới. Cô giáo Ida còn một câu muốn hỏi mọi người: Đi dã ngoại thì mang quả gì?
 
-Mỗi bạn vạch một vạch. Bác Jonas cũng được vạch, cô Nell cũng thế. Rồi Hanno đi ngang qua tấm bảng. Thế là cạnh quả chuối có bốn dấu móng.
+Mỗi bạn vạch một vạch. Bác Jonas cũng được vạch, cô Nell cũng thế. Rồi Hanno giẫm qua tấm bảng mà đi. Thế là cạnh quả chuối có bốn dấu móng.
 
 "Dấu móng có tính không nhỉ?" Oliver hỏi.
 
@@ -129,7 +129,7 @@ Em chỉ nhìn năm hình nhỏ rồi nói câu của từng hình. Người kh�
 | Kip hô "khoảng chục", lừa kề bên xe.
 | Tháp cao chuông điểm, lắng nghe,
 | mai qua chợ trứng, nhớ khe khẽ cười.
-| Vẫy tay một cái, bạn ơi,
+| Mỗi người vẫy một cái thôi,
 | cô ghi từng vạch, đủ rồi, mình đi.
 :::
 
