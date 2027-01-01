@@ -57,7 +57,7 @@ Công thức thì cắt được, và công thức này tách thành $x^2-4x+3=(
 
 $$A-I=\begin{pmatrix}1&1\\1&1\end{pmatrix}\qquad A-3I=\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$$
 
-Với các con số, tích bằng 0 thì phải có một thừa số bằng 0. Ở đây chẳng ma trận nào trong hai ma trận là ma trận 0. Thế mà nối tiếp nhau thì cú đẩy nào cũng im. Alice theo dõi cú đẩy $(5,1)$. Máy biến nó thành $(11,7)$, vậy $A-I$ cho $(11,7)-(5,1)=(6,6)$. Máy biến $(6,6)$ thành $(18,18)$, vậy $A-3I$ cho $(18,18)-(18,18)=(0,0)$.
+Với các con số, tích bằng 0 thì phải có một thừa số bằng 0. Ở đây chẳng ma trận nào trong hai ma trận là ma trận 0. Thế mà nối tiếp nhau thì cú đẩy nào cũng im. Alice theo dõi cú đẩy $(5,1)$. Máy biến cú này thành $(11,7)$, vậy $A-I$ cho $(11,7)-(5,1)=(6,6)$. Máy biến $(6,6)$ thành $(18,18)$, vậy $A-3I$ cho $(18,18)-(18,18)=(0,0)$.
 
 ![Hình 3. Cú đẩy (5, 1) đi qua cả hai nhân tử. Nhân tử thứ nhất đưa cú này về đường thẳng của (1, 1), nhân tử thứ hai đưa cả đường thẳng ấy về 0.](figs/03-vi.svg)
 

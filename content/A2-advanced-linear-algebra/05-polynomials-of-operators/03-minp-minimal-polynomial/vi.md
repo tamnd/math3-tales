@@ -33,7 +33,7 @@ Alice theo dõi ba cú đẩy đơn giản nhất đi qua từng nhân tử. Cô
 | $e_2$ | $e_1$ | $-e_1$ | $0$ |
 | $e_3$ | $e_3$ | $0$ | $0$ |
 
-Tại con số 1 nằm trên đường chéo chính cả. $J-2I$ không dập được $e_2$ mà chỉ dời sang $e_1$, phải thêm một lần nữa mới xong với $e_1$. Vì thế nhân tử $x-2$ phải dùng hai lần. Công thức $(x-2)^2(x-3)$ làm $J$ im lặng, còn trà thì đã nguội.
+Tại con số 1 nằm phía trên đường chéo chính cả. $J-2I$ không dập được $e_2$ mà chỉ dời sang $e_1$, phải thêm một lần nữa mới xong với $e_1$. Vì thế nhân tử $x-2$ phải dùng hai lần. Công thức $(x-2)^2(x-3)$ làm $J$ im lặng, còn trà thì đã nguội.
 
 ![Hình 2. Ba cú đẩy trong hai cỗ máy. Bên trái, sau hai nhân tử thì cả ba đều im. Bên phải, cú đẩy thứ hai cần đến x − 2 hai lần.](figs/02-vi.svg)
 
@@ -138,7 +138,7 @@ Viết $p(T)=0$ nghĩa là $p(T)$ đưa mọi vector về vector 0. Hai ma trậ
 | $m_T$ chia hết $p$ | Tấm thẻ cũ của bác thợ lò | Chỉ phải thử vài công thức |
 | Số dư | Vừa im vừa quá ngắn nên bằng 0 | Bước chính của chứng minh |
 | Nghiệm | Số $-1$ còn sót là một vector riêng | Tìm trị riêng |
-| Số mũ của nhân tử | $e_2$ sang $e_1$ rồi mới về 0 | Nhận ra số 1 trên đường chéo chính |
+| Số mũ của nhân tử | $e_2$ sang $e_1$ rồi mới về 0 | Nhận ra số 1 ở phía trên đường chéo chính |
 
 ## Thử nghĩ xem
 
