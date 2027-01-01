@@ -1,8 +1,8 @@
 """The numbers of the workshop of S4 Chapter 2. play.js has the same ROUNDS, and it reads them in the same words."""
 from itertools import combinations
 
-ROUNDS = [12030456, 70015, 806000, 2000090, 45600700, 10000000, 300040005]
-STRIP = str(ROUNDS[0])                                      # the strip under the cat, which covers the first two digits
+ROUNDS = [18020350, 70015, 806000, 2000090, 45600700, 10000000, 300040005]
+STRIP = '12030456'                                          # the strip under the cat, which covers the first two digits. The play does not show it
 GAME = (('87 204', ' 87420'), (4, 7, 0, 8, 2))              # the sheets of Alice and of Oliver with one free field, and the cards so far
 SAID = 30004020                                             # the number for the paper strip
 WRONG_FOLDS = dict(A=('123', '456', '7'), B=('1', '234', '567'), C=('12', '345', '67'))
@@ -64,22 +64,24 @@ def vietnamese(n):
     return ' '.join(out)
 
 
-def by_four(n):
-    """The number with the signs of China and Japan at its folds."""
+def by_four(n, lang='en'):
+    """The number with the names of the Chinese signs at its folds."""
     g = groups(n, 4)
-    return ''.join(a + b for a, b in zip(g, ('億', '万', '')[-len(g):], strict=True))
+    return ' '.join(f'{a} {b}'.strip() for a, b in zip(g, (('yi', 'wan', '') if lang == 'en' else ('ức', 'vạn', ''))[-len(g):], strict=True))
 
 
 if __name__ == '__main__':
     assert [english(n) for n in ROUNDS] == [
-        'twelve million, thirty thousand, four hundred and fifty-six', 'seventy thousand and fifteen', 'eight hundred and six thousand',
+        'eighteen million, twenty thousand, three hundred and fifty', 'seventy thousand and fifteen', 'eight hundred and six thousand',
         'two million and ninety',
         'forty-five million, six hundred thousand, seven hundred', 'ten million', 'three hundred million, forty thousand and five']
     assert [vietnamese(n) for n in ROUNDS] == [
-        'mười hai triệu không trăm ba mươi nghìn bốn trăm năm mươi sáu', 'bảy mươi nghìn không trăm mười lăm', 'tám trăm linh sáu nghìn',
+        'mười tám triệu không trăm hai mươi nghìn ba trăm năm mươi', 'bảy mươi nghìn không trăm mười lăm', 'tám trăm linh sáu nghìn',
         'hai triệu không nghìn không trăm chín mươi',
         'bốn mươi lăm triệu sáu trăm nghìn bảy trăm', 'mười triệu', 'ba trăm triệu không trăm bốn mươi nghìn không trăm linh năm']
-    assert [by_four(n) for n in ROUNDS] == ['1203万0456', '7万0015', '80万6000', '200万0090', '4560万0700', '1000万0000', '3億0004万0005']
+    assert [by_four(n) for n in ROUNDS] == ['1802 wan 0350', '7 wan 0015', '80 wan 6000', '200 wan 0090', '4560 wan 0700', '1000 wan 0000', '3 yi 0004 wan 0005']
+    assert by_four(ROUNDS[6], 'vi') == '3 ức 0004 vạn 0005'
+    assert english(int(STRIP)) == 'twelve million, thirty thousand, four hundred and fifty-six' and vietnamese(int(STRIP)).endswith('triệu không trăm ba mươi nghìn bốn trăm năm mươi sáu')
     # the numbers of the tales, read by the same two functions
     assert english(5000207) == 'five million, two hundred and seven' and vietnamese(5000207) == 'năm triệu không nghìn hai trăm linh bảy'
     assert english(2405016) == 'two million, four hundred and five thousand and sixteen' and vietnamese(64012) == 'sáu mươi tư nghìn không trăm mười hai'

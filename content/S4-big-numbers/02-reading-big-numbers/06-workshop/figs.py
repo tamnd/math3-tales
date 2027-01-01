@@ -2,32 +2,25 @@ import sys
 from pathlib import Path
 
 import kit
-from lighthouse import CREAM, DARK, INK, WOOD, door, guest, mint, room, strip, zita
+from lighthouse import CREAM, DARK, INK, WOOD, door, mint, room, strip, zita
 from sheet import Sheet, both
-from sums import BUTTONS, COVERED, CRATES, GAME, LABELS, OTHER, SEVENS, SNIP, STRIP, WRONG_FOLDS
+from sums import BUTTONS, COVERED, CRATES, GAME, LABELS, OTHER, ROUNDS, SEVENS, SNIP, STRIP, WRONG_FOLDS
 
 sys.path.append(str(Path(__file__).parents[1]))
-from labels import big, digit_card, fields, groups  # noqa: E402
+from labels import big, digit_card, fields, groups, sleeper, ulla  # noqa: E402
 
 TEXT = {
-    'en': dict(cat='Ulla stands at her table with a teapot, and a black cat sleeps on the left end of a long flat strip. At the right one reads 030456', flat='The flat strip 12030456', game='Two sheets with six fields each and one free field on each of them, five open cards and one card face down',
-               make='A folded strip with nine empty fields, and the same strip from the back with the names of its pieces', names=('ones', 'thousands', 'millions'), sides=('front', 'back'),
+    'en': dict(cat='Ulla stands at her table with a teapot, and a black cat sleeps on the left end of a long flat strip. At the right one reads 030456', flat='The flat strip 18020350', game='Two sheets with six fields each and one free field on each of them, five open cards and one card face down',
+               make='A folded strip with nine empty fields, an arrow that turns it over like a page, and the same strip from the back with the names of its pieces', names=('ones', 'thousands', 'millions'), sides=('front', 'back'),
                folds='Three strips with the digits 1234567, each with two folds in other places', push='The board with seven fields and three buttons', sevens='Three flat strips with sevens and zeros',
-               crates='Three crates with the labels 99 899, 103 000 and 80 999', covered='The strip 45 210 with a peppermint on its third digit, and the strip 456 999', pairs='Four labels: 120 000, 1万2000, 12 000 and 12万',
-               snip='The strip 507294 and a pair of scissors', door='A white goat with a post bag on each side stands before the open door 100'),
-    'vi': dict(cat='Cô Ulla đứng bên bàn có ấm trà, mèo đen ngủ trên đầu bên trái của dải giấy dài, phần bên phải còn đọc được 030456', flat='Dải giấy phẳng ghi 12030456', game='Hai tờ giấy, mỗi tờ sáu ô và còn một ô trống, năm tấm thẻ lật ngửa và một tấm còn úp',
-               make='Băng giấy gấp có chín ô trống, và mặt sau của băng giấy ấy ghi tên từng mảnh', names=('đơn vị', 'nghìn', 'triệu'), sides=('mặt trước', 'mặt sau'),
+               crates='Three crates with the labels 99 899, 103 000 and 80 999', covered='The strip 45 210 with a peppermint on its third digit, and the strip 456 999', pairs='Four labels: 120 000, then 1 with the sign and 2000 behind it, then 12 000, and 12 with the sign',
+               snip='The strip 507294 and a pair of scissors', door='A white goat with a post bag stands outside the closed door 100 and lifts a hoof'),
+    'vi': dict(cat='Cô Ulla đứng bên bàn có ấm trà, mèo đen ngủ trên đầu bên trái của dải giấy dài, phần bên phải còn đọc được 030456', flat='Dải giấy phẳng ghi 18020350', game='Hai tờ giấy, mỗi tờ sáu ô và còn một ô trống, năm tấm thẻ lật ngửa và một tấm còn úp',
+               make='Băng giấy gấp có chín ô trống, mũi tên lật băng giấy như lật trang sách, và mặt sau của băng giấy ấy ghi tên từng mảnh', names=('đơn vị', 'nghìn', 'triệu'), sides=('mặt trước', 'mặt sau'),
                folds='Ba dải giấy có các chữ số 1234567, mỗi dải gấp hai chỗ khác nhau', push='Tấm bảng bảy ô có ba chiếc cúc', sevens='Ba dải giấy phẳng có chữ số 7 và chữ số 0',
-               crates='Ba chiếc thùng có nhãn 99 899, 103 000 và 80 999', covered='Dải giấy 45 210 có viên kẹo bạc hà che chữ số thứ ba, và dải giấy 456 999', pairs='Bốn chiếc nhãn: 120 000, 1万2000, 12 000 và 12万',
-               snip='Dải giấy 507294 và một cái kéo', door='Một cô dê trắng đeo hai túi thư đứng trước cánh cửa số 100 đang mở'),
+               crates='Ba chiếc thùng có nhãn 99 899, 103 000 và 80 999', covered='Dải giấy 45 210 có viên kẹo bạc hà che chữ số thứ ba, và dải giấy 456 999', pairs='Bốn chiếc nhãn: 120 000, rồi 1 kèm chữ lạ và 2000, rồi 12 000, và 12 kèm chữ lạ',
+               snip='Dải giấy 507294 và một cái kéo', door='Một cô dê trắng đeo túi thư đứng bên ngoài cánh cửa số 100 đóng kín và giơ một chân trước lên'),
 }
-
-
-def sleeper(x, y, k=1.0):
-    """The cat Euclid asleep, seen from the front side: 210 k long, its head at the left. (x, y) is the middle of its belly."""
-    return (f'<g transform="translate({x} {y}) scale({k})" stroke-linecap="round" stroke-linejoin="round"><path d="M66 -12 C116 -16 112 40 62 40 H4 Z" fill="{INK}" stroke="{INK}" stroke-width="15"/>'
-            f'<path d="M-64 38 C-84 -18 -30 -52 24 -48 C78 -44 96 2 78 38 Z" fill="{INK}"/><path d="M-100 -12 L-97 -44 L-72 -26 Z M-62 -27 L-40 -45 L-34 -10 Z" fill="{INK}"/><ellipse cx="-66" cy="4" rx="37" ry="33" fill="{INK}"/>'
-            f'<path d="M-88 4 q7 7 14 0 M-62 4 q7 7 14 0 M-72 15 l4 4 l4 -4" fill="none" stroke="{CREAM}" stroke-width="2.6"/><path d="M78 -6 C98 -4 92 30 62 31 H6" fill="none" stroke="#6b6862" stroke-width="2.4"/><path d="M-56 38 H-22" stroke="{INK}" stroke-width="16"/></g>')
 
 
 def teapot(x, y):
@@ -50,7 +43,7 @@ def sheet_of(s, x, y, digits, w=47):
 def draw(lang, t, num):
     s = Sheet(700, 350)
     room(s, 100, floor=190, window=(110, 80))
-    s.add(guest('ulla', 590, 262, 1.5, look=-1, arm=-20))
+    s.add(ulla(590, 262, 1.5, look=-1, arm=-20))
     s.poly([(60, 168), (640, 168), (700, 312), (0, 312)], fill=WOOD, stroke=DARK, width=3)
     s.rect(0, 312, 700, 26, '#9a6b3c', DARK, 2.6)
     strip(s, 672, 206, [STRIP], size=62, folded=False)
@@ -58,7 +51,7 @@ def draw(lang, t, num):
     s.save('01', lang, t['cat'])
 
     s = Sheet(700, 150)
-    strip(s, 640, 18, [STRIP], size=76, folded=False)
+    strip(s, 640, 18, [str(ROUNDS[0])], size=76, folded=False)
     s.save('02', lang, t['flat'])
 
     s = Sheet(700, 370)
@@ -74,8 +67,9 @@ def draw(lang, t, num):
     sheet_of(s, 368, 268, oliver)
     s.save('03', lang, t['game'])
 
-    s = Sheet(700, 300)
-    for y, words, side in ((40, None, 0), (186, t['names'], 1)):
+    s = Sheet(700, 356)
+    s.path('M600 222 C560 158 190 158 128 212 M130 184 L126 214 L156 212', stroke='#c2410c', width=5)
+    for y, words, side in ((40, None, 0), (240, t['names'], 1)):
         s.text(16, y - 12, t['sides'][side], at='start', size=22, italic=True)
         for i in range(3):
             a, b = (y + 12, y) if i % 2 == side else (y, y + 12)
@@ -140,7 +134,10 @@ def draw(lang, t, num):
             s.line(140 * c - 70 * (r % 2), 46 * r + 46, 140 * c - 70 * (r % 2) + 140, 46 * r + 46, '#c3cfcf', 2)
             s.line(140 * c + 70 * (r % 2), 46 * r, 140 * c + 70 * (r % 2), 46 * r + 46, '#c3cfcf', 2)
     s.rect(0, 284, 700, 56, '#cbbfa9', DARK, 2.6)
-    s.add(door(100, 190, 292, 2.35, open=True), zita(460, 306, 2.0, look=-1))
+    goat = zita(414, 306, 2.0, look=-1)
+    assert goat.count('M22 -26 V-2') == 2                       # the leg and its outline: this one knocks
+    s.add(door(100, 190, 292, 2.35, open=False), goat.replace('M22 -26 V-2', 'M22 -28 L44 -28 L58 -38'))
+    s.path('M281 212 L272 200 M276 228 L268 226 M281 244 L272 256', stroke='#c2410c', width=3.6)
     s.save('12', lang, t['door'])
 
 

@@ -1,11 +1,11 @@
 // One strip, two folds: guess how a long number begins, fold it after three digits and after four, and see that no digit moves.
 Tales.start('fold-strip', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', DARK = '#8a6238', RUST = '#c2410c', GOLD = '#f2b632', CREAM = '#fffaf0', SHADE = '#eadfc6';
-  const ROUNDS = [12030456, 70015, 806000, 2000090, 45600700, 10000000, 300040005];                     // the same as in sums.py
+  const ROUNDS = [18020350, 70015, 806000, 2000090, 45600700, 10000000, 300040005];                     // the same as in sums.py
   const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
   const TENS = '- - twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
   const CHU = 'không một hai ba bốn năm sáu bảy tám chín'.split(' ');
-  const NAMES = vi ? ['triệu', 'nghìn', ''] : ['million', 'thousand', ''], SIGNS = ['億', '万', ''];
+  const NAMES = vi ? ['triệu', 'nghìn', ''] : ['million', 'thousand', ''], SIGNS = ['億', '万', ''], SAID = vi ? ['ức', 'vạn', ''] : ['yi', 'wan', ''];        // the signs stand on the cards, and the words in the text
   let round = 0, size = 0, guess = 0;                          // size: 0 is the flat strip, else the digits between two folds
   const groups = (n, k) => { const d = String(n), first = d.length % k, out = first ? [d.slice(0, first)] : []; for (let i = first; i < d.length; i += k) out.push(d.slice(i, i + k)); return out; };
   const named = (g, names) => g.map((t, i) => [Number(t), names.slice(-g.length)[i]]);
@@ -34,7 +34,7 @@ Tales.start('fold-strip', (box, lang) => {
   const spaced = n => groups(n, 3).join('\u202f');
   // how the number begins: the left group, and its name
   const left = n => groups(n, 3)[0], unit = n => NAMES.slice(-groups(n, 3).length)[0];
-  const signed = n => named(groups(n, 4), SIGNS).map(([, sign], i) => groups(n, 4)[i] + sign).join('');
+  const signed = n => named(groups(n, 4), SAID).map(([, word], i) => `${groups(n, 4)[i]} ${word}`.trim()).join(' ');
   function byFour(n) {
     const words = vi ? { '億': v => `${v} trăm triệu`, '万': v => `${v} vạn`, '': String } : { '億': v => `${v} times a hundred million`, '万': v => `${v} times ten thousand`, '': String };
     const said = named(groups(n, 4), SIGNS).filter(p => p[0]).map(([v, sign]) => words[sign](v));
@@ -68,7 +68,7 @@ Tales.start('fold-strip', (box, lang) => {
   }
   function tell() {
     const n = ROUNDS[round], g = left(n), u = unit(n), k = g.length;
-    if (!guess) { say.textContent = vi ? 'Dải giấy chưa gấp. Nếu đọc to số này, em bắt đầu thế nào? Em đoán trước đi.' : 'The strip is flat. How does this number begin when you read it aloud? Guess first.'; return; }
+    if (!guess) { say.textContent = vi ? 'Dải giấy chưa gấp. Đọc số này, em nói gì trước tiên? Em đoán trước đi.' : 'The strip is flat. How does this number begin when you read it aloud? Guess first.'; return; }
     if (!size) { say.textContent = vi ? `Dải giấy lại phẳng: ${n}. Em gấp cách nào?` : `The strip is flat again: ${n}. Which fold do you choose?`; return; }
     if (size === 4) {
       say.textContent = vi ? `Gấp theo bốn chữ số, như ở Trung Quốc và Nhật Bản: ${signed(n)}. Nghĩa là ${byFour(n)}. Nếp gấp dời chỗ. Có chữ số nào đổi chỗ không?`
