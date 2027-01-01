@@ -21,7 +21,7 @@ The question of the chapter: on a path there is one slope, so what is the slope 
 | 4.3 | A board gives continuity. Continuity does not give a board | No jump is enough | The tip of a tent |
 | 4.3 | Two layers of snow: the boards add. Several numbers: one board for each | Each new ground needs a new test | Fresh snow on the slope |
 | 4.4 Jacobian matrix | A map takes a place to a place. Each step on the cloth goes to a step on the table, and for small steps this is a matrix | A square stays a square | The rubber cloth on the round table |
-| 4.4 | A column says where one step goes. A row belongs to one number that comes out | Rows and columns can be exchanged | The four numbers at (1, 0.6) |
+| 4.4 | A column says where one step goes. A row belongs to one number that comes out | Rows and columns can be exchanged | The four numbers at (1.5, 0.6) |
 | 4.4 | The determinant says how areas grow here. For the rings and rays it is $r$ | Each square has the same area on the table | Edmund sells the cloth by the square |
 | 4.4 | The shape of the matrix: a hill has one row, a path has one column. The matrix can be written down without a board | If there is a matrix, there is a derivative | A table of shapes, and the plaster terrace once more |
 | 4.5 Continuous partial derivatives | If both partial derivatives exist around the place and have no jump there, a board fits | One must test the gap in each direction | 41 posts and one afternoon |
@@ -41,7 +41,7 @@ The question of the chapter: on a path there is one slope, so what is the slope 
 | 4.1 | A mountain that is for sale by the slice | Oliver finds a slope of 2100 | Do two slopes always know all the others? |
 | 4.2 | A parcel that was tested twice | A thimble of tea tips over on level ground | What must one lay on the ground to ask all ways at once? |
 | 4.3 | Edmund sells boards to sit on | Professor Abel slides away in the middle of a sentence | How does one write down the board if a place goes to a place? |
-| 4.4 | A square cloth for a round table | The price of a square | When can one save the test of the gap? |
+| 4.4 | A cloth with straight edges for a round table | The price of a square | When can one save the test of the gap? |
 | 4.5 | 41 certificates | A certificate that refuses a pond on which people already sit | If two slopes are enough, can they become one sign? |
 | 4.6 | 41 arrows that all point the same way | Professor Abel follows an arrow down to the edge of the map | Try it at the kitchen table |
 | Workshop | The counter at night | The hidden arrow in the fog | How fast does the cold change for a person who moves? |
