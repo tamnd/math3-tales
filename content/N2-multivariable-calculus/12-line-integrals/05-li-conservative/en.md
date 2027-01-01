@@ -7,7 +7,7 @@ by: "A hill that was never delivered"
 
 Professor Abel had ordered a hill.
 
-Since the affair with the two porters he was of the opinion that everybody should own one. To have the heights is to be rid of the integrals, he said, and the reader of the vanes had whole pages of winds without any heights. So Alice and Oliver got two spades and the field behind the kitchen. One pace on the field stood for a hundred metres on the slope, and in the middle a peg stood for the pole.
+Since the affair with the two porters he thought that everybody should own one. Whoever has the heights is rid of the integrals, he said, and the reader of the vanes had whole pages of winds without heights. So Alice and Oliver got two spades and the field behind the kitchen. One pace on the field stood for a hundred metres on the slope, and in the middle a peg stood for the pole.
 
 They worked by a simple rule. At the peg the height is 0. Whoever wants to know the height at some other place goes there from the peg, adds up the wind on the way, and heaps up the earth as many hands high as the ledger says. They worked at the same place, each with a way of his own, so as to check each other.
 
@@ -21,18 +21,18 @@ The morning had begun well. On the first page stood the wind $(y,x)$, and the pl
 
 Oliver went straight there, $\mathbf r(t)=(2t,t)$ with $t$ from 0 to 1. His velocity is $(2,1)$, the wind is $(t,2t)$, the product is $2t+2t=4t$, and the sum is 2. Alice went round the corner. On the way east the wind was across and gave 0. On the way north $x=2$, the push to the north was 2 all the time, and one pace brought 2. Both said: two hands high.
 
-On the second page stood the round wind $(-y,x)$. Oliver went straight again. The wind on his line is $(-t,2t)$, and the product is $-2t+2t=0$. He had the wind exactly from the side all the way, so he wanted the ground flat. For Alice the way east gave 0 and the way north gave 2, just as before. She wanted two hands of earth.
+On the second page stood the round wind $(-y,x)$. Oliver went straight again. The wind on his line is $(-t,2t)$, and the product is $-2t+2t=0$. The wind came from the side all the way, so he wanted the ground flat. For Alice the way east gave 0 and the way north gave 2, just as before. She wanted two hands of earth.
 
 | Wind | Oliver, straight | Alice, east then north | The heap at $(2,1)$ |
 |---|---:|---:|---|
 | $(y,x)$ | 2 | 2 | two hands |
 | $(-y,x)$ | 0 | 2 | heaped up and carried off |
 
-![Figure 1. The two ways to the place (2, 1), with the winds drawn at a third of their length. On the left both ways want the same height. On the right they do not.](figs/01-en.svg)
+![Figure 1. The two ways to the place (2, 1), with the winds drawn at a third of their length. Every wind begins at its dot, and on Alice's second leg it is drawn beside the way. On the left both ways want the same height. On the right they do not.](figs/01-en.svg)
 
-Oliver suspected an error in Alice's ledger, and Alice one in his. They went through every line, and both were right. So the fault lay with the hill. A place can have only one height, and this wind asks for two. There is no hill for the round wind, and no better spade will help.
+They went through both ledgers line by line, and both were right. So the fault lay with the hill. A place can have only one height, and this wind asks for two. There is no hill for the round wind.
 
-What about the first page? There two ways agree, and that alone proves little, since there are many more ways. But this hill we can write down: $xy$. Its slope to the east is $y$, its slope to the north is $x$, and that is the wind. Now by 12.4 all ways agree.
+On the first page two ways agree, and that alone proves little, since there are many more ways. But this hill we can write down: $xy$. Its slope to the east is $y$, its slope to the north is $x$, and that is the wind. Now by 12.4 all ways agree.
 
 ::: {.verse}
 **Two Spades**
@@ -40,7 +40,7 @@ What about the first page? There two ways agree, and that alone proves little, s
 | She heaped it up with all her might,
 |     He carried it away.
 | For both had added, both were right,
-|     And that was half the day.
+|     And neither would give way.
 |
 | You cannot build, with all your skill,
 |     One place both low and high.
@@ -74,9 +74,9 @@ Alice took the smallest round that one can think of, a square with the side 0.1 
 | south, $x=2$ | $-0.20$ | $-0.20$ |
 | together | $+0.02$ | $0$ |
 
-The two sides that run north and south do not quite cancel, because the push $Q$ to the north is a little different at $x=2$ and at $x=2.1$. That brings $0.21-0.20=0.01$. The two others do not cancel because the push $P$ to the east changes when one goes north. What matters for a small round is thus how $Q$ grows to the east and how $P$ grows to the north. In the good wind the two changes eat each other up, and in the bad wind they add.
+Opposite sides are walked in opposite directions. The push $Q$ to the north is added on the right, where Alice goes north, and taken away on the left, where she goes south. So these two sides bring only the change of $Q$, in both winds $0.21-0.20=0.01$. With the push $P$ to the east it is the other way round: it is added below, at $y=1$, and taken away above, at $y=1.1$. If $P$ grows to the north, that brings a minus. So a small round shows how much $Q$ grows to the east, minus how much $P$ grows to the north. In the wind $(y,x)$ both grow equally, and the difference is 0. In the round wind $P=-y$ falls, and taking away something negative gives a plus.
 
-![Figure 3. The small square at (2, 1) in both winds. The number at a side is what the wind gives there.](figs/03-en.svg)
+![Figure 3. The small square at (2, 1) in both winds. The bold number at a side is what the wind gives there, and the blue one is its push to the east, P, or to the north, Q.](figs/03-en.svg)
 
 There is an even shorter way to see it. If there is a hill $f$, then $P$ is its slope to the east and $Q$ its slope to the north. So $\frac{\partial P}{\partial y}$ is the slope of $f$ first to the east and then to the north, and $\frac{\partial Q}{\partial x}$ is the same in the other order. Schwarz's theorem from Chapter 6 says that the order does not matter if these second slopes have no jumps. So every hill passes the **test**:
 
@@ -89,13 +89,13 @@ $$\frac{\partial P}{\partial y}=\frac{\partial Q}{\partial x}.$$
 | $(y,x)$ | $1$ | $1$ | $xy$ |
 | $(2xy,x^2+3y^2)$ | $2x$ | $2x$ | $x^2y+y^3$ |
 
-Two lines of work, and the wind $(y^2,x)$ of Professor Abel's door is found out, without any door. At the places with $y=\frac12$ its two slopes happen to be equal, but the test must hold at every place.
+For the wind $(y^2,x)$ of Professor Abel's door two short sums are enough to see that it has no hill. At the places with $y=\frac12$ its two slopes happen to be equal, but the test must hold at every place.
 
 ## The lamp in the middle
 
-The test throws out the bad winds. May one also trust it when it says yes? Here the land itself counts. Say there is a place from which one sees every other place of the land on a straight line that stays in the land. Put a lamp there, and it lights all the land. Such land is called **star-shaped**.
+The test throws out the bad winds. May one also trust it when it says yes? Here the shape of the land matters. Say there is a place from which one sees every other place of the land on a straight line that stays in the land. Put a lamp there, and it lights all the land. Such land is called **star-shaped**.
 
-Then one can build by rays. From the lamp a straight ray leads to every place, and its height is the sum along this ray. Nobody is asked about other ways. The box at the end shows that the test is just what one needs to give this hill the right slopes. So on star-shaped land we have: **a wind with continuous slopes has a hill exactly if it passes the test.**
+Then one can build by rays. From the lamp a straight ray leads to every place, and its height is the sum along this ray. Does this hill have the right slopes? Two neighbouring rays and the short step between their ends make a thin triangle. It is filled with tiny rounds, and by the test these bring as good as nothing. So the two rays differ only by the wind on the short step, and that is the right slope. The box at the end does this exactly, by a calculation. So on star-shaped land we have: **a wind with continuous slopes has a hill exactly if it passes the test.**
 
 ![Figure 4. Three pieces of land. In the first two the lamp reaches every place. In the ring there is a shadow behind the hole, wherever the lamp stands.](figs/04-en.svg)
 
@@ -103,19 +103,19 @@ The whole plane is star-shaped, and so is a rectangle or a round field. In a roo
 
 ## The wind at one's back
 
-The reader had one more page, without formulas. Beyond the east shoulder of the mountain with the hut a round path runs along a ridge, past eight stones. That is the rim. Inside it the cranes breed, so nobody goes in, and nobody has measured the wind there. At the stones, counterclockwise from the first, the wind blows to the east, northeast, north, northwest, west, southwest, south and southeast.
+The reader had one more page, without formulas. Beyond the mountain with the hut a closed path runs along a ridge, straight from stone to stone, past eight stones. That is the rim. Cranes breed inside, so nobody has measured the wind there. At the stones, counterclockwise from the first, the wind blows to the east, northeast, north, northwest, west, southwest, south and southeast.
 
 ![Figure 5. The rim with its eight stones, the unit is a kilometre. The way round is orange. The blue wind at the stones shows only its direction.](figs/05-en.svg)
 
-Oliver wanted to know how strong it was, for how should one add without numbers? Alice walked round with one finger. From each stone to the next, the wind of the first stone and the wind of the second both blow forward. If the wind between them turns evenly from one to the other, it blows forward there too. So each piece of the round brings a plus. How large it is, nobody knows. But eight plus numbers do not make 0, so the wind on the land with this path in it has no hill.
+How should one add without numbers, Oliver asked. Alice walked round on the map with one finger. From each stone to the next, the wind of the first stone and the wind of the second both blow forward, as Figure 5 shows. If the wind between them turns evenly from one to the other, it blows forward there too. So each piece of the round brings a plus. Nobody knows how large, but eight plus numbers do not make 0, so the wind on the land with this path in it has no hill.
 
-One may be glad of that. A wheel that is to turn for ever with the wind must get something on each round. In a wind with a hill, and the weight of things is one, it gets back on the way down what it has paid on the way up, and not a bit more. What keeps a wheel turning, round after round, is always a push without a hill.
+A wheel rubs on its axle, and this friction soon stops it if nothing pushes. To go on turning, it must get something on every round. Can its own weight give that? Weight has a hill too, only with the other sign: our wind blows up its hill, and weight pulls down. So on every round weight gives on the way down just what it takes on the way up, and together that is 0. Only a push without a hill can keep a wheel turning against its friction.
 
 ## The road so far
 
 ![Figure 6. From two heaps to one test.](figs/06-en.svg)
 
-On Tuesday the hill $xy$ was finished after all. To the northeast and the southwest it rose, and to the northwest and the southeast they had to dig, for there $xy$ is less than 0. The earth from the two pits was just enough for the two heaps. Professor Abel had expected something with a view. He stood in one of the pits and looked at the kitchen wall.
+On Tuesday the hill $xy$ was finished after all. To the northeast and the southwest it rose, and to the northwest and the southeast they had to dig, for there $xy$ is less than 0. The earth from the two pits was just enough for the two heaps. Professor Abel had hoped for a view. He stood in one of the pits and looked at the kitchen wall.
 
 ::: {.verse}
 **The Rim**
@@ -125,10 +125,10 @@ On Tuesday the hill $xy$ was finished after all. To the northeast and the southw
 | To where you started, and the ground
 |     Lies as it lay before.
 |
-| A hill that helped you all the way
-|     Would have to climb and climb,
-| And where you started, it must stay
-|     Two heights at the same time.
+| A hill for such a wind would need
+|     To climb and only climb,
+| And where you started, it would lead
+|     To two heights at one time.
 :::
 
 One thing would not leave Alice alone. The lamp fails if the land has a hole. Does that only spoil our proof, or does it spoil the hill? And how large must such a hole be? On the slope there is a place that nobody can stand on, and it is as thin as a pole.

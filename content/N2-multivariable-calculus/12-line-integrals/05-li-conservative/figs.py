@@ -56,7 +56,10 @@ def draw(lang, t, num):
             for k in range(2):
                 u, v = wind(i, k)
                 if u or v:
-                    s.arrow(*p(i, k), *p(i + u / 3, k + v / 3), BLUE, 2.2)
+                    # on the leg north the wind stands beside the way, or the way would hide it
+                    a, b = (2.1, .04) if (i, k) == (2, 0) else (i, k)
+                    s.dot(*p(a, b), BLUE, 3)
+                    s.arrow(*p(a, b), *p(a + u / 3, b + v / 3), BLUE, 2.2)
         s.arrow(*p(0, 0), *p(1.97, 0), INK, 3.5)
         s.arrow(*p(2, 0), *p(2, .95), INK, 3.5)
         s.arrow(*p(0, 0), *p(1.94, .97), ORANGE, 4)
@@ -107,6 +110,8 @@ def draw(lang, t, num):
             mx, my = q((a + c) / 2, (b + d) / 2)
             dx, dy = ((0, 28), (38, 6), (0, -14), (-38, 6))[k]
             s.text(mx + dx, my + dy, num(gains[k], 2, sign=True), bold=True)
+            # the push along the side, one line farther out
+            s.text(mx + dx, my + dy + (-18 if k == 2 else 18), f"{'Q' if k % 2 else 'P'} = {num(wind(a, b)[k % 2], 1)}", BLUE, size=14)
             wx, wy = ((0, -22), (-20, 0), (0, 22), (20, 0))[k]
             u, v = wind((a + c) / 2, (b + d) / 2)
             s.arrow(mx + wx - u * 9, my + wy + v * 9, mx + wx + u * 9, my + wy - v * 9, BLUE, 2.2, head=9)
@@ -171,7 +176,7 @@ def draw(lang, t, num):
         size = (u * u + v * v) ** .5
         s.dot(*p(a, b), INK, 7)
         s.arrow(*p(a, b), *p(a + 1.25 * u / size, b + 1.25 * v / size), BLUE, 3)
-    s.text(p(4, 0)[0], 466, t["start"], size=14)
+    s.text(p(4.3, 0)[0], p(4, .8)[1], t["start"], size=14)
     s.add(kit.person("oliver", 90, 440, 1, look=1), kit.person("alice", 648, 440, 1, look=-1))
     s.save("05", lang, t["t5"])
 
