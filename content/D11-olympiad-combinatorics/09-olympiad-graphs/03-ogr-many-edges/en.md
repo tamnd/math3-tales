@@ -79,7 +79,7 @@ For an even number $n$ this is half of $n$ times half of $n$, or $\frac{n^2}4$. 
 
 The carpenter tied his nine ropes, three posts against three. In his bag there was a tenth. He was sorry for it, and asked what could happen with one small triangle.
 
-Post 1, 2 and 3 stood on one side and 4, 5 and 6 on the other. All pairs across were taken, so the tenth rope had to join two posts of the same side. He tied it between 1 and 2. But post 4 was a neighbour of both, and post 5, and post 6. So the net got three triangles at once, and not one. Magnus, who had leaned on the new rope to try it, went through all three.
+Posts 1, 2 and 3 stood on one side and 4, 5 and 6 on the other. All pairs across were taken, so the tenth rope had to join two posts of the same side. He tied it between 1 and 2. But post 4 was a neighbour of both, and post 5, and post 6. So the net got three triangles at once, and not one. Magnus, who had leaned on the new rope to try it, went through all three.
 
 ![Figure 5. Left nine ropes, three posts against three. Right the tenth rope from 1 to 2. The triangles 1, 2, 4 and 1, 2, 5 and 1, 2, 6 are closed.](figs/05-en.svg)
 

@@ -71,7 +71,7 @@ def box(t, num):
     s.text(138, 34, t['start'], size=16, bold=True)
     s.text(562, 34, t['goal'], size=16, bold=True)
     b, x0, y0 = 44, 284, 92
-    for n, (c, r) in PLACE.items():
+    for c, r in PLACE.values():
         s.rect(x0 + c * b, y0 + r * b, b, b, '#fff', GREY, 1)
     for n in NEXT[1]:
         s.arrow(*middle(x0, y0, b, 1), *middle(x0, y0, b, n), ORANGE, 3)
@@ -84,7 +84,7 @@ def box(t, num):
 
 def translation(t, num):
     s, a, x0, y0 = Sheet(700, 340), 88, 30, 46
-    for n, (c, r) in PLACE.items():
+    for c, r in PLACE.values():
         s.rect(x0 + c * a, y0 + r * a, a, a, SAND if (c + r) % 2 == 0 else '#dfe7ee', '#b9b9b9', 1)
     for p, q in STRINGS:
         s.line(*middle(x0, y0, a, p), *middle(x0, y0, a, q), ROPE, 3)
