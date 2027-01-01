@@ -22,6 +22,8 @@ if __name__ == '__main__':
     assert rounds(LEAVES, BROOD) == ([5] * 4, 5, 0)
     assert rounds(4 * BROOD, BROOD)[0][3] == 4          # question 1
     assert rounds(LEAVES, 1) == ([20], 20, 0)           # question 3
+    assert LEAVES - 2 == 6 + 5 + 4 + 3 and LEAVES - 3 * BROOD == 4 + 3 + 1   # the leaves on Alice's board, pictures 4 and 5
+    assert [4 + 1, 6 - 1] * 2 == [5] * 4                # the good idea of a child, for the grown-up
     for things in range(3, 61):                         # the last task at home, and the secret: true for each number of beans
         for people in range(1, 11):
             plates, full, left = rounds(things, people)

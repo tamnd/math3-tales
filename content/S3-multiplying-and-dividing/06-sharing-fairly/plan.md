@@ -18,7 +18,7 @@ Each tale has its own machine: two attempts and then the rounds (6.1), a note th
 
 ## The sentence of each tale
 
-- 6.1: "One for each, and round again." / "Mỗi đứa một lá, rồi lại một vòng."
+- 6.1: "One for each, and round again." / "Mỗi đứa một lá, rồi thêm một vòng."
 - 6.2: "First the heap, then the baskets." / "Trước là cả đống, sau là số giỏ."
 - 6.3: "Is the answer in the basket, or is it the baskets?" / "Đáp số nằm trong giỏ, hay là số giỏ?"
 - 6.4: "Five in each, until thirty-five." / "Mỗi cột năm, cho đến ba mươi lăm."

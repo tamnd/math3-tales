@@ -7,7 +7,7 @@ by: "Ngỗng út"
 
 Trên bàn có một đống lá bắp cải, đúng hai mươi lá.
 
-Trước bàn là bốn chú ngỗng con. Một chú có chỏm lông xoăn. Một chú lốm đốm. Một chú vàng trơn. Chú cuối cùng bé nhất, gọi là ngỗng út. Đứng cạnh là mẹ của chúng, cô ngỗng của chợ, cổ thắt nơ xanh dương. Ai làm gì, cô ngỗng cũng nhìn tận tay.
+Trước bàn là bốn chú ngỗng con. Một chú có chỏm lông xoăn. Một chú lốm đốm. Một chú vàng trơn. Chú cuối cùng bé nhất, gọi là ngỗng út. Đứng cạnh là mẹ của chúng, cô ngỗng của chợ, cổ thắt nơ xanh dương. Ai làm gì, cô cũng để mắt tới.
 
 ![Có mấy chú ngỗng con đang đợi ăn sáng?](figs/01-vi.svg)
 
@@ -19,7 +19,7 @@ Cô ngỗng vươn dài cổ ra. Xììì!
 
 "Ơ, chú nào cũng có lá rồi mà!" Oliver nói.
 
-Chú nào cũng có thật. Nhưng vốc này chẳng bằng vốc kia. Chú lông xoăn được bảy lá, còn ngỗng út chỉ được ba.
+Chú nào cũng có thật. Nhưng vốc này chẳng bằng vốc kia. Chú lông xoăn được bảy lá, chú lốm đốm sáu lá, chú vàng trơn bốn lá, còn ngỗng út chỉ được ba.
 
 Oliver bèn nhặt ba lá của chú lông xoăn, mang sang cho ngỗng út. Rồi cậu lùi lại ngắm.
 
@@ -27,13 +27,15 @@ Xììì!
 
 ![Bây giờ đã được chưa?](figs/03-vi.svg)
 
-Chưa được. Hai chú có bốn lá, hai chú kia lại có sáu lá. Oliver lấy hai lá của chú lốm đốm, đặt sang cho chú vàng trơn. Thế là chú vàng trơn có sáu lá, chú lốm đốm còn bốn lá. Chỗ vừa thiếu thì bây giờ lại thừa. Cô ngỗng kêu to đến nỗi một chị gà mái giật mình tỉnh giấc.
+Chưa được. Bốn, sáu, bốn, sáu.
+
+Chú lốm đốm có sáu lá, chú vàng trơn bên cạnh có bốn. Oliver bèn chuyển hai lá của chú lốm đốm sang cho chú vàng trơn, rồi đếm lại. Bốn, bốn, sáu, sáu! Bây giờ chú vàng trơn có sáu lá, chú lốm đốm lại chỉ còn bốn. Cô ngỗng kêu to đến nỗi một chị gà mái giật mình tỉnh giấc.
 
 Alice nhặt hết lá, để lại lên bàn. Lại là một đống hai mươi lá như lúc đầu.
 
-Rồi cô bé ôm đống lá, đi dọc hàng ngỗng, đặt trước mỗi chú một lá.
+Rồi cô bé xếp đống lá lên một tấm ván nhỏ, bưng đi dọc hàng ngỗng, đặt trước mỗi chú một lá.
 
-*Mỗi đứa một lá, rồi lại một vòng.*
+*Mỗi đứa một lá, rồi thêm một vòng.*
 
 ![Alice đang đi giữa hàng. Chú nào còn phải đợi?](figs/04-vi.svg)
 
@@ -43,15 +45,15 @@ Alice đi tiếp, đến chú vàng trơn, rồi đến ngỗng út. Bây giờ 
 
 Sang vòng mới. Đặt lá đầu tiên, cổ cô ngỗng vươn ra. Đặt đến lá thứ tư, cổ lại rụt vào.
 
-*Mỗi đứa một lá, rồi lại một vòng.*
+*Mỗi đứa một lá, rồi thêm một vòng.*
 
 ![Alice đã đi mấy vòng rồi?](figs/05-vi.svg)
 
-Ba vòng. Vậy mỗi chú có ba lá. Alice chẳng đếm đống nào cả. Cô bé chỉ để ý hai việc: không bỏ sót chú nào, và trong một vòng không cho chú nào hai lá.
+Ba vòng. Vậy mỗi chú có ba lá. Alice chẳng đếm đống nào cả. Cô bé không bỏ sót chú nào, và trong một vòng không cho chú nào hai lá.
 
-Theo em, Alice phải đi mấy vòng thì hết lá?
+Em nhìn những lá còn trên tấm ván của Alice xem. Cô bé còn đi được mấy vòng nữa?
 
-Alice đi thêm một vòng. Lại thêm một vòng nữa. Rồi cô bé sờ tìm lá tiếp theo, mà trong tay chẳng còn lá nào.
+Alice đi thêm một vòng. Lại thêm một vòng nữa. Rồi cô bé sờ tìm lá tiếp theo, mà trên tấm ván chẳng còn lá nào.
 
 ![Em đưa ngón tay dọc theo một hàng ngang. Rồi từ một chú ngỗng, em đưa ngón tay thẳng xuống.](figs/06-vi.svg)
 
@@ -59,19 +61,19 @@ Mỗi hàng ngang có bốn lá. Đó là một vòng, mỗi chú ngỗng một 
 
 Từ một chú ngỗng thẳng xuống có năm lá, mỗi vòng góp một lá. Trước chú nào cũng vậy. Mỗi chú năm lá, và lá vừa hết.
 
-*Cứ hết một vòng, chú nào cũng có số lá như nhau.*
+*Cứ hết một vòng, các chú lại có số lá bằng nhau.*
 
 ::: {.verse}
 **Chia lá**
 
 | Mỗi đứa một lá,
 | Chưa vội ăn đâu!
-| Hết vòng, quay đầu,
-| Lại thêm mỗi đứa.
-| Còn lá, vòng nữa,
-| Hết lá thì thôi.
-| Đếm thử mà coi:
-| Ai cũng như ai.
+| Ngỗng còn vươn cổ:
+| Chưa hết vòng đầu.
+| Lá cuối đặt xuống,
+| Cổ ngỗng rụt vào.
+| Thêm một vòng nữa,
+| Chẳng sót chú nào.
 :::
 
 Bầy ngỗng con ăn sáng, và trong chợ im ắng hẳn.
@@ -88,7 +90,7 @@ Em lấy 20 hạt đậu to hoặc 20 chiếc cúc, bốn cái đĩa và một c
 
 ![Tiếp theo phải làm gì?](figs/08-vi.svg)
 
-1. Đặt vào mỗi đĩa một hạt, vừa đặt vừa nói: "Mỗi đứa một hạt, rồi lại một vòng."
+1. Đặt vào mỗi đĩa một hạt, vừa đặt vừa nói: "Mỗi đứa một hạt, rồi thêm một vòng."
 2. Cứ đi hết vòng này đến vòng khác, cho đến khi bát không còn hạt nào. Lắng nghe cô ngỗng nhé. Lúc nào cô ngỗng kêu, lúc nào im?
 3. Em đã đi mấy vòng? Mỗi đĩa có mấy hạt?
 4. Bây giờ em lấy ba cái đĩa và một ít đậu, không cần đếm trước. Nếu đang đi dở một vòng mà hết đậu, em nhặt những hạt của vòng dở ấy bỏ lại vào bát.
@@ -97,7 +99,7 @@ Cuối cùng cô ngỗng có im không?
 
 ## Bí mật toán học
 
-> Cho mỗi người một cái, rồi lại đi một vòng nữa. Cứ hết một vòng thì ai cũng có số cái bằng nhau, và số ấy đúng bằng số vòng đã đi.
+> Cho mỗi người một cái, rồi lại đi một vòng nữa. Cứ hết một vòng thì ai cũng có bằng nhau. Đi mấy vòng, mỗi người được bấy nhiêu cái.
 
 Chia cho ai cũng được bằng nhau, như thế gọi là **chia đều**.
 
@@ -108,16 +110,18 @@ Chia cho ai cũng được bằng nhau, như thế gọi là **chia đều**.
 3. Có hai mươi lá mà chỉ có một chú ngỗng con. Alice phải đi mấy vòng?
 
 ::: {.answers}
-**Trả lời.** *Chia đậu.* Năm vòng, mỗi đĩa năm hạt. Cô ngỗng kêu lúc đang dở vòng, và im khi hết vòng. Với chỗ đậu em tự lấy, cuối cùng cô ngỗng cũng im, vì em đã bỏ lại vòng dở. 1. Bốn lá, mỗi vòng một lá. 2. Chưa. Chú lông xoăn và chú lốm đốm hơn hai chú kia một lá, vì vòng ấy chưa đi hết. 3. Hai mươi vòng. Mỗi vòng chỉ dài một bước, và chú ngỗng ấy được cả hai mươi lá.
+**Trả lời.** *Hình bốn cái đĩa.* Đặt thêm vào mỗi đĩa một hạt. Đó là vòng thứ ba. *Chia đậu.* Năm vòng, mỗi đĩa năm hạt. Cô ngỗng kêu lúc đang dở vòng, và im khi hết vòng. Với chỗ đậu em tự lấy, cuối cùng cô ngỗng cũng im, vì em đã nhặt những hạt của vòng dở bỏ lại vào bát. 1. Bốn lá, mỗi vòng một lá. 2. Chưa. Chú lông xoăn và chú lốm đốm hơn hai chú kia một lá, vì vòng ấy chưa đi hết. 3. Hai mươi vòng. Mỗi vòng Alice chỉ phải đặt một lá, và chú ngỗng ấy được cả hai mươi lá.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Muốn chia đều, bé chưa cần bảng nhân, cũng chưa cần ký hiệu nào, chỉ cần một bàn tay đi vòng. Đáp số lớn dần trên từng đĩa, mỗi vòng thêm một. Dấu của phép chia sẽ có ở truyện sau. Nếu bé thấy thêm rằng mỗi vòng dùng hết bốn lá, vì có bốn chú ngỗng, thì sau này sẽ rất đỡ: 20 lá đủ cho năm vòng, mỗi vòng bốn lá.
 
-**Khi bé nhầm.** Có thể bé vốc cho mỗi đĩa một vốc rồi chuyển đậu từ đĩa này sang đĩa kia. Làm thế vẫn ra, miễn là chuyển xong lại đếm, nhưng lâu. Hãy hỏi: "Vòng này ai chưa có?" Nếu chỗ đậu cuối cùng không đủ cho một vòng thì để lại trong bát. Đó không phải là lỗi. Phải làm gì với chỗ còn lại, chương sau sẽ kể.
+**Khi bé nhầm.** Có thể bé vốc cho mỗi đĩa một vốc rồi chuyển đậu từ đĩa này sang đĩa kia. Làm thế vẫn ra. Gặp 4, 6, 4, 6, bé có thể nói: "Chú nào có sáu thì cho đi một lá, thế là ai cũng có năm." Bé nói đúng, và ý ấy rất hay. Còn đi từng vòng thì chẳng cần đếm gì cả. Hãy hỏi: "Vòng này ai chưa có?" Nếu chỗ đậu cuối cùng không đủ cho một vòng thì để lại trong bát. Đó không phải là lỗi. Phải làm gì với chỗ còn lại, chương sau sẽ kể.
 
-**Ngày mai.** Đến bữa, nhờ bé chia một món cho cả nhà, mỗi người một cái, rồi lại một vòng. Hết vòng thứ hai thì dừng và hỏi: "Bây giờ mỗi người có mấy cái?"
+**Nhà có em nhỏ.** Hạt đậu và chiếc cúc rất dễ nuốt phải. Nếu có em nhỏ ngồi cùng bàn, hãy dùng thìa hoặc khối gỗ.
+
+**Ngày mai.** Đến bữa, nhờ bé chia một món cho cả nhà, mỗi người một cái, rồi thêm một vòng. Hết vòng thứ hai thì dừng và hỏi: "Bây giờ mỗi người có mấy cái?"
 
 ## Ghi chú lịch sử
 

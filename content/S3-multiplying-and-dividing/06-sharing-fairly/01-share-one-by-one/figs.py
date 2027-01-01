@@ -40,10 +40,13 @@ def column(s, x, y, n, step=42, k=.95):
         s.add(leaf(x, y + step * j, k, (-7, 6, -4, 8, -6, 5, -8)[j]))
 
 
-def armful(x, y, k, look, n):
-    """The leaves that Alice carries. It is a heap, and nobody has to count it."""
-    places = [(4, -40), (17, -43), (9, -54), (21, -33), (0, -30)][:n]
-    return ''.join(leaf(x + k * look * a, y + k * b, .62 * k, 50 * i - 80) for i, (a, b) in enumerate(places))
+def armful(x, y, k, look, rows):
+    """The leaves that Alice still has, in rows on a board, so that a child can count them. rows: how many leaves in each row, from below."""
+    wide = 18 * (rows[0] if rows else 4) + 10
+    g = f'<path d="M{x + k * look * 3} {y - 45 * k} h{look * k * wide}" fill="none" stroke="{DARK}" stroke-width="{9 * k}" stroke-linecap="round"/><path d="M{x + k * look * 3} {y - 45 * k} h{look * k * wide}" fill="none" stroke="{WOOD}" stroke-width="{5.5 * k}" stroke-linecap="round"/>'
+    for j, n in reversed(list(enumerate(rows))):
+        g += ''.join(leaf(x + k * look * (16 + 18 * (i + (rows[0] - n) / 2)), y - k * (58 + 18 * j), .48 * k, (-8, 6)[(i + j) % 2]) for i in range(n))
+    return g
 
 
 def floor(s, ground):
@@ -52,12 +55,12 @@ def floor(s, ground):
 
 TEXT = {
     'en': dict(wait='Four goslings stand before a table with a heap of cabbage leaves, and the goose stands beside them', given='Before the goslings lie seven, six, four and three leaves, and the goose hisses at Oliver',
-               moved='Before the goslings lie four, six, four and six leaves, and the goose hisses', middle='Alice walks along the row. Two goslings have one leaf and two have none. The goose has her neck out',
-               three='Three rows of leaves lie before the four goslings, and the goose is quiet', all='Five rows of four leaves lie before the goslings, in straight rows', stalk='The goslings eat, and the goose has a cabbage stalk in her beak',
+               moved='Before the goslings lie four, six, four and six leaves, and the goose hisses', middle='Alice walks along the row. Two goslings have one leaf and two have none, and eighteen leaves still lie on Alice\'s board. The goose has her neck out',
+               three='Three rows of leaves lie before the four goslings, the goose is quiet, and eight leaves still lie on Alice\'s board', all='Five rows of four leaves lie before the goslings, in straight rows', stalk='The goslings eat, and the goose has a cabbage stalk in her beak',
                home='Four plates stand on a cloth with two beans on each, and a bowl with the other beans'),
     'vi': dict(wait='Bốn chú ngỗng con đứng trước chiếc bàn có đống lá bắp cải, cô ngỗng đứng bên cạnh', given='Trước bốn chú ngỗng con có bảy lá, sáu lá, bốn lá và ba lá, cô ngỗng vươn cổ kêu Oliver',
-               moved='Trước bốn chú ngỗng con có bốn lá, sáu lá, bốn lá và sáu lá, cô ngỗng vẫn kêu', middle='Alice đi dọc hàng ngỗng. Hai chú đã có một lá, hai chú chưa có lá nào. Cô ngỗng vươn cổ',
-               three='Ba hàng lá nằm trước bốn chú ngỗng con, cô ngỗng im lặng', all='Năm hàng lá, mỗi hàng bốn lá, nằm thẳng trước bốn chú ngỗng con', stalk='Bốn chú ngỗng con đang ăn, cô ngỗng ngậm chiếc cuống bắp cải',
+               moved='Trước bốn chú ngỗng con có bốn lá, sáu lá, bốn lá và sáu lá, cô ngỗng vẫn kêu', middle='Alice đi dọc hàng ngỗng. Hai chú đã có một lá, hai chú chưa có lá nào. Trên tấm ván của Alice còn mười tám lá. Cô ngỗng vươn cổ',
+               three='Ba hàng lá nằm trước bốn chú ngỗng con, cô ngỗng im lặng, trên tấm ván của Alice còn tám lá', all='Năm hàng lá, mỗi hàng bốn lá, nằm thẳng trước bốn chú ngỗng con', stalk='Bốn chú ngỗng con đang ăn, cô ngỗng ngậm chiếc cuống bắp cải',
                home='Trên khăn có bốn chiếc đĩa, mỗi đĩa hai hạt đậu, và một cái bát đựng chỗ đậu còn lại'),
 }
 
@@ -96,13 +99,15 @@ def draw(lang, t, num):
         s.save(name, lang, words)
 
     # 4: in the middle of the first round
-    s = Sheet(700, 340)
-    floor(s, 190)
+    s = Sheet(700, 400)
+    floor(s, 170)
     for i, x in enumerate(PLACES):
-        s.add(child(i, x, 222, 1.05))
-    s.add(leaf(PLACES[0] - 8, 262), leaf(PLACES[1] - 8, 262))
-    s.add(kit.person('alice', 392, 322, 1.25, 1, -12), armful(392, 322, 1.25, 1, 5), leaf(392 + 1.25 * (7 + 38), 322 - 1.25 * 54, .92, 60))
-    s.add(market_goose(76, 228, 1.1, 1, hiss=True))
+        s.add(child(i, x, 200, 1.05))
+    s.add(leaf(PLACES[0] - 8, 240), leaf(PLACES[1] - 8, 240))
+    rows = (6, 5, 4, 3)
+    assert sum(rows) + 2 == LEAVES   # two goslings have a leaf
+    s.add(kit.person('alice', 372, 386, 1.25, 1, -62), armful(372, 386, 1.25, 1, rows))
+    s.add(market_goose(76, 206, 1.1, 1, hiss=True))
     s.save('04', lang, t['middle'])
 
     # 5 and 6: after three rounds, and after all five
@@ -111,12 +116,14 @@ def draw(lang, t, num):
         floor(s, 170)
         for i, x in enumerate(PLACES):
             s.add(child(i, x, 196, 1))
+        rest = (4, 3, 1) if rounds < ROUNDS else ()
+        assert sum(rest) + rounds * BROOD == LEAVES
         for j in range(rounds):
             y = 238 + 48 * j
             s.rect(150, y - 21, 460, 42, '#f3e3c0' if j % 2 else CREAM, opacity=.75, r=18)
             for i, x in enumerate(PLACES):
                 s.add(leaf(x - 8, y, .95, (-7, 6, -4, 8, -6)[(i + j) % 5]))
-        s.add(market_goose(78, 200, 1.05, 1), kit.person('alice', 645, 196, 1, -1, -62), armful(645, 196, 1, -1, 3 if rounds < ROUNDS else 0))
+        s.add(market_goose(78, 200, 1.05, 1), kit.person('alice', 645, 196, 1, -1, -62), armful(645, 196, 1, -1, rest))
         assert rounds * BROOD == (12 if name == '05' else LEAVES)
         s.save(name, lang, words)
 
