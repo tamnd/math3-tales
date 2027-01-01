@@ -3,7 +3,9 @@ body{--tint:color-mix(in srgb,var(--accent) 6%,var(--card));--band:color-mix(in 
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.68 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 main{max-width:41rem;margin:0 auto;padding:3rem 1.25rem 5rem}
-html[lang=vi] body{font-family:Georgia,"Noto Serif","Times New Roman",serif}
+@font-face{font-family:"Lining Digits";src:local("Charter Roman"),local("Charter-Roman"),local("Times New Roman"),local("TimesNewRomanPSMT");unicode-range:U+30-39}
+@font-face{font-family:"Lining Digits";font-weight:bold;src:local("Charter Bold"),local("Charter-Bold"),local("Times New Roman Bold"),local("TimesNewRomanPS-BoldMT");unicode-range:U+30-39}
+html[lang=vi] body{font-family:"Lining Digits",Georgia,"Noto Serif","Times New Roman",serif}
 body.elementary{font-size:25px;line-height:1.6}
 header .kicker{color:var(--accent);font-size:.85rem;margin:0}
 h1{font-size:2.15rem;line-height:1.15;margin:.3rem 0 2rem;font-weight:600}
@@ -71,6 +73,7 @@ math[display=block]{margin:1rem 0;font-size:1.1em}
 .motto p{margin:0}
 .motto p+p{margin-top:.25rem;font-size:.82rem;font-style:normal;color:var(--accent)}
 .line-block{white-space:normal}
+.line-block+.line-block{margin-top:1em}
 .card{margin:1.2rem 0;padding:.7rem 1.1rem .8rem;background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--red);border-radius:4px;box-shadow:0 2px 5px #0001;font-size:.92rem;line-height:1.6rem}
 .card p{margin:0 0 .6rem}
 .card p:last-child{font-size:.78rem;color:var(--soft);margin:0}

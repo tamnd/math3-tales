@@ -59,7 +59,7 @@ The coat of ticket 3 came to hook 4. There the umbrella of ticket 2 was hanging 
 | was what the old man said.
 | But Alice took one off at first
 | and doubled that instead.
-
+|
 | Umbrella one dripped on coat two,
 | and two dripped on coat three.
 | And coat one looked for number nought,
@@ -116,7 +116,7 @@ Which guests have coats on hooks 5, 6 or 7? Walk back, and undo the last step fi
 | the velvet cape stays dry.
 | The puddle first, and then the cape:
 | the paw prints tell you why.
-
+|
 | The rule that stands beside the n
 | is always first to go.
 | You may put brackets where you like.

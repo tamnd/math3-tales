@@ -130,7 +130,7 @@ Tấm bảng không kể hết mọi điều đúng. Nó là chỗ xuất phát 
 | Ngắn hơn một đốt mà tròn đốt cơ!
 | Nếu kho có thật, bây giờ
 | Tìm viên ngắn nhất, ta chờ xem sao.
-
+|
 | Đem nhân với chính nó vào,
 | Ra viên ngắn nữa, viên nào nhất đây?
 | Kho đành trả lại đơn này,

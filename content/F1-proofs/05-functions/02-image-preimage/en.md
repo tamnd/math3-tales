@@ -26,7 +26,7 @@ The stove stood below hooks 3 and 4. Oliver sat down behind it, looked up at hoo
 | and blew a trumpet too.
 | Nine times the clock above him rang,
 | and no such man came through.
-
+|
 | Then down the staircase, side by side,
 | two cheerful fellows came.
 | Their coats were two, one slim, one wide.
@@ -115,7 +115,7 @@ Whoever searches in a computer asks for a preimage. Each photograph has one day 
 | one hook upon two lists,
 | although no coat belongs to both
 | and no such man exists.
-
+|
 | Ask hooks for coats, and you can trust
 | the "and", the "or", the "not",
 | because one hook is all the hooks
