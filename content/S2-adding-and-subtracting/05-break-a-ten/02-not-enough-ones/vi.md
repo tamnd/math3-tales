@@ -1,7 +1,7 @@
 ---
-title: Dây đỏ bật tách một cái
+title: Tách! Dây đỏ bay rồi
 form: 2
-quote: "Xưa nay ai đếm ông thì đếm theo đôi giày. Hôm nay có người đếm theo cái mũi."
+quote: "Bao nhiêu năm nay chưa ai đếm mũi của tôi. Hôm nay thì có rồi."
 by: "Giáo sư Abel"
 ---
 
@@ -11,7 +11,7 @@ Trên bàn có năm bó đỏ, mỗi bó mười que. Cạnh đó là hai que l�
 
 ![Bà Greta cần bảy que lẻ và một bó. Em có tìm được bảy que lẻ không?](figs/01-vi.svg)
 
-Một que. Hai que. Rồi khay trống trơn.
+Một que. Hai que. Hết rồi.
 
 "Bảy trừ hai bằng năm," Alice nói. "Vậy còn năm que lẻ."
 
@@ -35,7 +35,7 @@ Sợi dây bay qua bàn, bay qua mèo Euclid, rồi đậu lên mũi giáo sư A
 
 Chẳng ai kịp trả lời. Trên bàn, mười que liễu từ trong bó lăn ra, nằm xuống cạnh hai que kia.
 
-![Phía trên là lúc chưa tháo dây, phía dưới là lúc tháo rồi. Bên nào nhiều que hơn?](figs/03-vi.svg)
+![Phía trên là lúc chưa tháo dây, phía dưới là lúc tháo rồi. Hàng nào nhiều que hơn?](figs/03-vi.svg)
 
 Oliver đếm que lẻ. Mười hai! Lúc nãy chỉ có hai. Alice đếm bó. Bốn. Lúc nãy có năm.
 
@@ -67,7 +67,7 @@ Bà Greta lại đan tiếp. Từ đầu đến cuối bà chẳng ngẩng lên 
 | Vẫn năm mươi hai!
 :::
 
-Alice đi một vòng quanh giáo sư Abel, đếm mũi của ông. Một cái mũi, y như lúc trước.
+Alice đi một vòng quanh giáo sư Abel, đếm mũi ông. Một cái mũi, y như lúc trước.
 
 *Nhìn thì khác, đếm vẫn thế.*
 
@@ -75,7 +75,7 @@ Chiều tối, ông ra cầu tàu câu cá, sợi dây đỏ vẫn ở trên mũ
 
 "Có dây này, kính của ông đỡ tuột," ông nói.
 
-![Con cá sẽ nhìn thấy gì trước tiên?](figs/05-vi.svg)
+![Con cá ngước lên, thấy hai thứ màu đỏ. Hai thứ gì thế nhỉ?](figs/05-vi.svg)
 
 ## Đến lượt em
 
@@ -84,7 +84,7 @@ Em cần 41 cái ống hút: bốn bó buộc dây chun, mỗi bó mười ống
 ![Bà Greta cần mười lăm ống. Em làm gì trước tiên?](figs/06-vi.svg)
 
 1. Nhìn ống lẻ trước. Có đủ năm ống không?
-2. Nhờ người lớn cùng em tháo một bó. Lăn dây chun ra từ từ rồi bỏ vào cốc, để dây không bật đi.
+2. Nhờ người lớn cùng em tháo một bó. Lăn dây chun ra từ từ rồi bỏ vào cốc. Đừng bao giờ bắn dây chun vào mặt ai nhé.
 3. Khoan đã! Đếm lại tất cả ống hút, chưa lấy đi ống nào. Nhiều hơn hay ít hơn lúc trước?
 4. Bây giờ lấy năm ống lẻ và một bó. Nói xem còn lại bao nhiêu.
 
@@ -103,19 +103,19 @@ Làm như thế gọi là **mở một chục**. 52 là 50 + 2, mà cũng là 40
 3. Bà Greta cần thêm mấy que lẻ, từ một đến chín que. Bác Boris tháo một sợi dây. Liệu có còn thiếu que lẻ không?
 
 ::: {.answers}
-**Trả lời.** Đến lượt em: tháo dây xong vẫn là 41 ống, gồm ba bó và mười một ống lẻ. Cuối cùng còn 26 ống: hai bó và sáu ống lẻ. 1. Số bó đã bớt đi một. Mười que lẻ ấy chính là từ bó đó mà ra. 2. Bác tháo một bó. Lúc đó có sáu bó và mười que lẻ. Lấy đi ba que và một bó, còn 57 que. 3. Không thiếu. Có thêm mười que, mà bà chỉ cần nhiều nhất là chín.
+**Trả lời.** Con cá thấy cái phao đỏ và sợi dây đỏ trên mũi giáo sư. Đến lượt em: tháo dây xong vẫn là 41 ống, gồm ba bó và mười một ống lẻ. Cuối cùng còn 26 ống: hai bó và sáu ống lẻ. 1. Số bó đã bớt đi một. Mười que lẻ ấy chính là từ bó đó mà ra. 2. Bác tháo một bó. Lúc đó có sáu bó và mười que lẻ. Lấy đi ba que và một bó, còn 57 que. 3. Không thiếu. Có thêm mười que, mà bà chỉ cần nhiều nhất là chín.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Không có gì thêm vào, cũng chẳng vay mượn của ai. Một chục đổi thành mười đơn vị, nên 52 thành 40 + 12. Vì thế cũng không phải trả lại gì cả. Tháo dây xong, hãy để bé đếm lại tất cả. Trông có vẻ mất thời gian, nhưng nhờ bước này mà sau này bé hiểu vì sao khi đặt tính lại phải "nhớ 1".
+**Ý chính.** Một chục đổi thành mười đơn vị, nên 52 thành 40 + 12, và vẫn là 52. Tháo dây xong, hãy để bé đếm lại tất cả, dù hơi lâu. Ở trường, đây là **phép trừ có nhớ**. Bé có thể học thế này: "12 trừ 7 bằng 5, viết 5 nhớ 1; 1 thêm 1 bằng 2, 5 trừ 2 bằng 3". Có nhà gọi là "mượn 1, trả 1". Trong truyện, ta bớt một bó vì đã tháo, rồi lấy thêm một bó: 5 − 1 − 1. Ở trường, ta gộp hai bó ấy lại rồi lấy một lần: 5 − 2. Cách nào cũng còn ba bó.
 
 **Khi bé nhầm.** Có thể bé lấy chữ số lớn trừ chữ số bé như Alice: 7 trừ 2 bằng 5, 5 trừ 1 bằng 4, ra 45. Hãy bảo: "Con đưa bảy que cho bà Greta xem nào." Bé chỉ thấy có hai que và sẽ tự đi tìm thêm. Không cần nói là bé sai.
 
-**Ngày mai.** Lấy năm tờ mười nghìn và hai tờ một nghìn, hoặc vẽ ra giấy. Hỏi bé cách đưa mười bảy nghìn. Phải có người đổi một tờ mười nghìn. Trước và sau khi đổi, hãy hỏi: "Có tất cả bao nhiêu tiền?"
+**Ngày mai.** Lấy năm tờ mười nghìn và hai tờ một nghìn, hoặc vẽ ra giấy. Người lớn cầm sẵn mười tờ một nghìn để đổi. Hỏi bé cách đưa mười bảy nghìn. Bé phải đổi một tờ mười nghìn. Trước và sau khi đổi, hãy hỏi: "Có tất cả bao nhiêu tiền?"
 
 ## Ghi chú lịch sử
 
-**Mượn rồi có phải trả không?** Khoảng hai trăm năm trước, sách học ở Mỹ bắt đầu dạy cách làm của bác Boris. Một cuốn sách kể về thời ấy có phép trừ 53 trừ 18. Một chục trong năm chục được chuyển sang chỗ ba đơn vị, thế là thành 4 chục và 13 đơn vị. Người Mỹ gọi đó là "mượn" một chục, và bây giờ nhiều người vẫn gọi thế. Hai cô giáo Susan Ross và Mary Pratt-Cotter đọc lại sách cũ và thấy chữ ấy lạ quá. Mượn ô thì phải trả ô. Ở đây chẳng phải trả lại gì. Mười que ấy vốn vẫn nằm trong bó.
+**Mượn rồi có phải trả không?** Cách làm của bác Boris có từ lâu rồi. Chẳng hạn ở Mỹ, khoảng hai trăm năm trước, trẻ em đã học như thế. Một cuốn sách toán in năm 1938 kể lại chuyện ấy bằng phép trừ 53 trừ 18. Một chục trong năm chục được chuyển sang chỗ ba đơn vị, thế là thành 4 chục và 13 đơn vị. Người Mỹ gọi đó là "mượn" một chục. Ở ta cũng có người nói "mượn". Hai cô giáo Susan Ross và Mary Pratt-Cotter đọc lại sách cũ và thấy chữ ấy lạ quá. Mượn ô thì phải trả ô. Ở đây chẳng phải trả lại gì. Mười que ấy vốn vẫn nằm trong bó.
 
 *Nguồn: Susan Ross và Mary Pratt-Cotter, "Subtraction in the United States: An Historical Perspective", The Mathematics Educator, tập 8, số 1, mở ngày 1 tháng 1 năm 2027.*
