@@ -1,10 +1,10 @@
 """The pictures of S4 9.1: seven patches from seven shirts, the twelve of yesterday, the tries, the scarf, one single patch, and the seven children.
 
-Each of the seven patches has its own look, and keeps it in all pictures. Each group is drawn from (rows, patches in a row).
+Each of the seven patches has its own look, and keeps it in all pictures. The patches of picture 5 are out of the box of Nell, so they look different. Each group is drawn from (rows, patches in a row).
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, GOLD, INK, WOOD, guest, rectangle, room
+from lighthouse import CREAM, DARK, GOLD, INK, WOOD, guest, rectangle, room, square
 from sheet import BLUE, Sheet, both
 
 SHIRTS = ('#d98a8a', '#7fa8c9', '#e6c774', '#8fbf9f', '#b39ac6', '#e3a46b', '#c9c2b2')   # one colour for each of the seven
@@ -15,31 +15,43 @@ assert [divmod(COUNT, r) for r in range(2, 7)] == [(3, 1), (2, 1), (1, 3), (1, 2
 
 TEXT = {
     'en': dict(first='Nell stands at a table with seven patches of seven different shirts; Oliver and Alice look at them', twelve='Twelve patches laid in three ways: two rows of six, three rows of four, and one row of twelve',
-               tries='Seven patches in two rows with one patch beside them, and seven patches in three rows with one patch beside them', turned='The seven patches as one lying row, and as seven rows with one patch in each',
-               seams='One patch, two patches with a seam between them, and three patches with two seams', end='Seven children stand side by side and hold the long scarf in front of them, one patch for each', six='A sheet of squared paper with one row of six squares and two rows of three squares; there is free space for five'),
+               tries='Seven patches in two rows with one patch beside them, and seven patches in three rows with one patch beside them', turned='The seven patches as one lying row, and as seven rows with one patch in each; the stripes and the pocket lie on their side there',
+               seams='One patch, two patches with a seam between them, and three patches with two seams', end='Seven children stand side by side and all wear the same long scarf round their necks, one patch for each; the smallest child has the patch with the pocket', six='A sheet of squared paper with one row of six squares and two rows of three squares; there is free space for five'),
     'vi': dict(first='Cô Nell đứng bên bàn có bảy ô vải cắt từ bảy chiếc áo; Oliver và Alice đứng nhìn', twelve='Mười hai ô vải xếp theo ba cách: hai hàng, mỗi hàng sáu ô; ba hàng, mỗi hàng bốn ô; và một hàng mười hai ô',
-               tries='Bảy ô vải xếp thành hai hàng, bên cạnh còn một ô; bảy ô vải xếp thành ba hàng, bên cạnh còn một ô', turned='Bảy ô vải nằm thành một hàng dài, và bảy ô vải xếp thành bảy hàng, mỗi hàng một ô',
-               seams='Một ô vải, hai ô vải có một đường khâu ở giữa, và ba ô vải có hai đường khâu', end='Bảy anh chị em đứng cạnh nhau, giơ chiếc khăn quàng dài trước ngực, mỗi người một ô', six='Tờ giấy kẻ ô có một hàng sáu ô tô màu và hai hàng, mỗi hàng ba ô tô màu; còn chỗ trống cho số năm'),
+               tries='Bảy ô vải xếp thành hai hàng, bên cạnh còn một ô; bảy ô vải xếp thành ba hàng, bên cạnh còn một ô', turned='Bảy ô vải nằm thành một hàng dài, và bảy ô vải xếp thành bảy hàng, mỗi hàng một ô; ở đó các sọc và cái túi áo nằm nghiêng',
+               seams='Một ô vải, hai ô vải có một đường khâu ở giữa, và ba ô vải có hai đường khâu', end='Bảy anh chị em đứng cạnh nhau, cùng quàng một chiếc khăn dài, mỗi người một ô; em nhỏ nhất có ô vải với cái túi áo', six='Tờ giấy kẻ ô có một hàng sáu ô tô màu và hai hàng, mỗi hàng ba ô tô màu; còn chỗ trống cho số năm'),
 }
 
 
-def patch(x, y, a, i):
-    """The patch of child i: its colour, a seam round it, and its own sign. The last one is from the youngest child and has a pocket."""
-    u = a / 40
-    mark = ('<path d="M10 20 H30 M10 13 H30 M10 27 H30" stroke="#fff" stroke-width="2.4"/>', '<circle cx="20" cy="20" r="5" fill="#fff"/>', '<path d="M12 12 L28 28 M28 12 L12 28" stroke="#fff" stroke-width="2.6"/>',
+def nell(x, y, k, arm):
+    """Nell with a pencil behind each ear. One of them looks out on the far side of her head."""
+    hy = -119
+    pencil = lambda a, b, c, d: f'<path d="M{a} {b} L{c} {d}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><path d="M{a} {b} L{c} {d}" stroke="{GOLD}" stroke-width="3.6" stroke-linecap="round"/>'  # noqa: E731
+    at = lambda g: f'<g transform="translate({x} {y}) scale({k})">{g}</g>'                                                                                                                                    # noqa: E731
+    return at(pencil(12, hy - 2, 25, hy - 15)) + guest('nell', x, y, k, 1, arm) + at(pencil(-22, hy + 6, 1, hy - 7))
+
+
+def sign(i):
+    """The own sign of patch i, for a patch of 40 by 40."""
+    return ('<path d="M10 20 H30 M10 13 H30 M10 27 H30" stroke="#fff" stroke-width="2.4"/>', '<circle cx="20" cy="20" r="5" fill="#fff"/>', '<path d="M12 12 L28 28 M28 12 L12 28" stroke="#fff" stroke-width="2.6"/>',
             '<path d="M13 10 V30 M20 10 V30 M27 10 V30" stroke="#fff" stroke-width="2.4"/>', '<path d="M20 11 L29 20 L20 29 L11 20 Z" fill="#fff"/>',
             '<circle cx="14" cy="14" r="3" fill="#fff"/><circle cx="26" cy="14" r="3" fill="#fff"/><circle cx="14" cy="26" r="3" fill="#fff"/><circle cx="26" cy="26" r="3" fill="#fff"/>',
             f'<path d="M11 13 H29 V24 L20 30 L11 24 Z" fill="#fffdf7" stroke="{INK}" stroke-width="1.6"/><path d="M11 17 H29" stroke="{INK}" stroke-width="1.4"/>')[i]
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({u:.3f})"><rect x=".8" y=".8" width="38.4" height="38.4" fill="{SHIRTS[i]}" stroke="{INK}" stroke-width="1.6"/>{mark}'
+
+
+def patch(x, y, a, i, turn=0):
+    """The patch of child i: its colour, a seam round it, and its own sign. The last one is from the youngest child and has a pocket."""
+    u = a / 40
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({u:.3f}) rotate({turn} 20 20)"><rect x=".8" y=".8" width="38.4" height="38.4" fill="{SHIRTS[i]}" stroke="{INK}" stroke-width="1.6"/>{sign(i)}'
             f'<rect x="4.5" y="4.5" width="31" height="31" fill="none" stroke="{CREAM}" stroke-width="1.5" stroke-dasharray="5 3"/></g>')
 
 
-def lay(s, x, y, rows, a, start=0):
+def lay(s, x, y, rows, a, start=0, turn=0):
     """Put patches down from the left, full rows of the same length. Returns the number of the next patch."""
     i = start
     for r, n in enumerate(rows):
         for c in range(n):
-            s.add(patch(x + c * a, y + r * a, a, i))
+            s.add(patch(x + c * a, y + r * a, a, i, turn))
             i += 1
     return i
 
@@ -65,7 +77,7 @@ def draw(lang, t, num):
     # 1: seven patches on the table
     s = Sheet(700, 400)
     room(s, 600, floor=262, window=(586, 120))
-    s.add(guest('nell', 92, 372, 1.5, 1, -28))
+    s.add(nell(92, 372, 1.5, -28))
     table(s, 160, 296, 340)
     for i in range(COUNT):
         s.add(patch(176 + 44 * i, 246 + (4 if i % 2 else 0) - (0 if i % 3 else 3), 42, i))
@@ -96,9 +108,7 @@ def draw(lang, t, num):
     s = Sheet(700, 440)
     cloth_top(s)
     a = 56
-    assert lay(s, 40, 190, [COUNT], a) == lay(s, 560, 24, [1] * COUNT, a) == COUNT
-    s.path('M452 176 Q500 96 540 108', stroke='#c03d0a', width=6, opacity=0, extra='stroke-linecap="round"')
-    s.poly([(554, 112), (534, 96), (532, 120)], fill='#c03d0a')
+    assert lay(s, 40, 190, [COUNT], a) == lay(s, 560, 24, [1] * COUNT, a, turn=90) == COUNT   # the row stands on its end: its left end is on top
     s.save('04', lang, t['turned'])
 
     # 5: one patch, two patches, three patches
@@ -106,7 +116,8 @@ def draw(lang, t, num):
     cloth_top(s)
     a = 84
     for x, n in ((44, 1), (192, 2), (424, 3)):
-        lay(s, x, 62, [n], a, 2)
+        for c in range(n):
+            s.add(square('cloth', x + c * a, 62, a, c + 5 * n))
         for k in range(1, n):
             seam(s, x + k * a, 62, a)
     s.save('05', lang, t['seams'])
@@ -115,17 +126,24 @@ def draw(lang, t, num):
     s = Sheet(700, 372)
     room(s, 600, floor=250, window=None)
     a, look = 88, ('oliver', 'alice', 'oliver', 'alice', 'alice', 'oliver', 'alice')
-    size, hair = (1.72, 1.84, 1.56, 1.74, 1.66, 1.4, 1.62), ('#4a2f1d', '#c08a3a', '#2b211c', '#8a3b1e', '#2b211c', '#c08a3a', '#4a2f1d')
+    size, hair = (1.72, 1.84, 1.56, 1.74, 1.66, 1.5, 1.34), ('#4a2f1d', '#c08a3a', '#2b211c', '#8a3b1e', '#2b211c', '#c08a3a', '#4a2f1d')
     coats = ('#4d7c5a', '#3f78b5', '#8161ab', '#b0524a', '#5b7f86', '#a8702f', '#7a4a72')
     x0 = (700 - COUNT * a) / 2
+    assert min(size) == size[-1]                                              # the youngest child has the patch with the pocket
+    chin = [352 - z * (69.5 if w == 'alice' else 83.5) for z, w in zip(size, look, strict=True)]
+    joint = [chin[0] - 8] + [(p + q) / 2 - 8 for p, q in zip(chin, chin[1:], strict=False)] + [chin[-1] - 8]
     for i in range(COUNT):
-        s.add(kit.person((look[i], dict(coat=coats[i], hair=hair[i])), x0 + (i + .5) * a, 352, size[i], 1 if i < 4 else -1, -80))
-    lay(s, x0, 236, [COUNT], a)
+        m, y = x0 + (i + .5) * a, chin[i]
+        s.path(f'M{m - 42} {joint[i] + 6:.1f} Q{m} {y - 44:.1f} {m + 42} {joint[i + 1] + 6:.1f} V{y + 16:.1f} H{m - 42} Z', fill=SHIRTS[i], stroke=INK, width=2, opacity=1)   # the part behind the neck
+        s.add(kit.person((look[i], dict(coat=coats[i], hair=hair[i])), m, 352, size[i], 1 if i < 4 else -1, -80))
+    high = 46
+    for i in range(COUNT):                                                   # the patch under each chin, from one shoulder to the other
+        m, y, p, q = x0 + (i + .5) * a, chin[i] + 3, joint[i], joint[i + 1]
+        s.path(f'M{m - a / 2} {p:.1f} C{m - 26} {p + 2:.1f} {m - 24} {y:.1f} {m} {y:.1f} C{m + 24} {y:.1f} {m + 26} {q + 2:.1f} {m + a / 2} {q:.1f} V{q + high:.1f} C{m + 24} {q + high + 6:.1f} {m + 18} {y + high + 6:.1f} {m} {y + high + 6:.1f} C{m - 18} {y + high + 6:.1f} {m - 24} {p + high + 6:.1f} {m - a / 2} {p + high:.1f} Z',
+               fill=SHIRTS[i], stroke=INK, width=2, opacity=1, extra='stroke-linejoin="round"')
+        s.add(f'<g transform="translate({m - 23:.1f} {y + 3:.1f}) scale(1.15)">{sign(i)}</g>')
     for k in range(1, COUNT):
-        seam(s, x0 + k * a, 236, a)
-    for i in range(COUNT):
-        for d in (.24, .76):
-            s.add(f'<circle cx="{x0 + (i + d) * a:.1f}" cy="238" r="7.5" fill="{kit.SKIN}" stroke="{DARK}" stroke-width="1.2"/>')
+        seam(s, x0 + k * a, joint[k], high)
     s.save('06', lang, t['end'])
 
     # 7: six squares on paper

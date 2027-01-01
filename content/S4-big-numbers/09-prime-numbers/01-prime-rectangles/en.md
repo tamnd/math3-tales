@@ -27,13 +27,13 @@ Yesterday it went well. Twelve sailors had sent her twelve patches, and she coul
 
 Oliver says nothing. He bends his head to the side, more and more, until his ear lies on his shoulder.
 
-![Left: how Nell would lay it. Right: how Alice has laid it. What does Oliver see?](figs/04-en.svg)
+![Left: how Nell would lay seven patches. Right: how Alice has laid them. What does Oliver see with his head on his shoulder?](figs/04-en.svg)
 
 It is the long row again. Alice has only stood it on its end.
 
 So seven patches make a scarf, whatever one does, and nobody has ordered a scarf.
 
-Are there more numbers like that? They take patches out of Nell's box and try. Two patches make a row of 2, and nothing else. Three patches are a scarf, too, a short one. Four patches are not, because they also make 2 rows of 2.
+Are there more numbers like that? They take patches out of Nell's box and try. Two patches make one long row, and that is all. Three patches are a scarf, too, a short one. Four patches are not, because they also make 2 rows of 2.
 
 Now Oliver puts one single patch in the middle of the table.
 
@@ -47,11 +47,11 @@ Three patches have two seams. Two patches have one seam. But one patch? There is
 
 "This is no blanket, and it is no scarf," says Nell. "It is a patch." And she puts the needle away.
 
-In the evening the seven children come for their blanket. Nell has sewn all seven patches together, in the only way that there is. She lays the thing in their arms and waits.
+In the evening the seven children come for their blanket. Nell has sewn all seven patches together, in the only way that there is. She lays the thing in their arms, and they begin to unroll it.
 
-![What did they get?](figs/06-en.svg)
+![What did they get? And where is the patch with the pocket?](figs/06-en.svg)
 
-They stand side by side. The scarf reaches from the first child to the seventh, and each child has the patch from the old shirt in front. They do not want to take it off again. So they go down the six hundred steps like this, and in each turn of the stairs the first one must wait for the last.
+It goes round the first neck, and it goes on to the next one, and it does not stop before the seventh. Under each chin lies the patch from that child's own shirt. They do not want to take it off again. So they go down the six hundred steps like this, and in each turn of the stairs the first one must wait for the last.
 
 Nell looks for her pencil, and under "blanket" she writes: "scarf, for seven".
 
@@ -78,9 +78,9 @@ Which numbers have a ring? And which number gives you two different blankets? A 
 
 ## The mathematical secret
 
-> With some numbers of patches you always get one long row, whatever you try. With other numbers you can make a blanket, too.
+> Take two patches or more. With some numbers you always get one long row, whatever you try. With all the others you can make a blanket, too.
 
-A number such as 7 is a **prime number**, or a prime: it can be divided by exactly two numbers, by 1 and by itself.
+A number such as 7 is a **prime number**, or a prime: it can be divided by exactly two numbers, by 1 and by itself. The number 1 does not belong to them, because there only one number is left: 1 is already itself.
 
 ## Think about it
 
@@ -93,9 +93,9 @@ A number such as 7 is a **prime number**, or a prime: it can be divided by exact
 
 1. From the bag with 9: 3 rows of 3. With 11 there is only the long row.
 
-2. Not yet. With 2 and 3 rows he knows nothing about 5 rows. So he also tries 4, 5 and 6 rows, and there is always a rest. With 7 rows or more, no row can get two patches. Now he knows it: 13 is a scarf.
+2. Not yet. With 2 and 3 rows he knows nothing about 5 rows. So he also tries 4, 5 and 6 rows, and something is left over each time. And 7 rows? For two patches in each row he would need 14, and he has only 13. With more rows he would need even more. Now he knows it: 13 is a scarf.
 
-3. It stays 1 row of 1. To a scarf belong two different numbers, 1 and its length. To a single patch belongs only the number 1, twice. That is the reason why 1 is not a prime.
+3. It stays 1 row of 1. A scarf has two different numbers, for example 1 and 7. The single patch has only the 1, in both directions. That is the reason why 1 is not a prime.
 :::
 
 ## For the grown-up
@@ -104,10 +104,10 @@ A number such as 7 is a **prime number**, or a prime: it can be divided by exact
 
 **If it goes wrong.** Your child may colour 7 squares as 4 and 3 and call this a blanket. Put a finger on the short row and ask where the wind comes in. Your child may also take 7 rows of 1 for something new. Then turn the sheet by a quarter.
 
-**Tomorrow.** When you set the table, count the spoons or the nuts and ask: "One long row, or more?" Take a number up to 20, and let your child lay it out before anybody answers.
+**Tomorrow.** When you set the table, count the spoons or the clothes pegs on the line and ask: "One long row, or more?" Take a number up to 20, and let your child lay it out before anybody answers.
 
 ## History notes
 
-**One was not a number.** About 2300 years ago a man called Euclid wrote a famous book of mathematics in Greek. In its seventh part he says what a number is: a number is put together from ones. So the one itself was something else for him. He called it the unit, and the numbers began only after it. Nell, who finds nothing to sew on a single patch, would have liked him.
+**One was not a number.** About 2300 years ago a man called Euclid wrote a famous book of mathematics in Greek. In its seventh part he says what a number is: a number is put together from ones. So the one itself was something else for him. He called it the unit, and the numbers began only after it. The cat in our tales is named after him, but the cat has not written anything yet.
 
 *Source: Euclid, "Elements", Book VII, Definitions 1 and 2, with a guide by D. E. Joyce, Clark University, aleph0.clarku.edu/~djoyce, opened on 1 January 2027.*

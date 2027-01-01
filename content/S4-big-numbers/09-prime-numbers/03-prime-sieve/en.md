@@ -25,34 +25,34 @@ The second moth takes the bed with the next number, the 3. It jumps to 6. There 
 
 There is no 4. And a moth of 4 would have starved, because wherever it jumps, the moth of 2 has been before.
 
-So the third moth sleeps on 5. Its way goes straight down, 10, 15, 20, and it gets six patches.
+So the third moth sleeps on 5. Ten? A hole. Fifteen? A hole. Twenty? A hole. Only at 25 does it find cloth, and then at 35, 55, 65, 85 and 95. That makes six patches.
 
 ::: {.verse}
 **The Song of the Moths**
 
 | This is my patch, and here I sleep.
 | I count my number, then I leap.
-| I land, I eat, I count once more,
-| and leap as far as just before.
+| I land, I eat, I wipe my feet,
+| I leap again, I land, I eat.
 | I never nibble my own bed.
 | I eat the patches on ahead.
 :::
 
-The fourth moth comes late, and it is very hungry. The 6 is a hole. It takes the 7, and off it goes. Fourteen? A hole. Twenty-one? A hole. Twenty-eight? It begins to count its jumps, so as not to think of its stomach.
+The fourth moth comes late, and it is very hungry. The 6 is a hole. It takes the 7, and off it goes: 14, 21, 28, and not a thread. It begins to count, so as not to think of its stomach.
 
 ![The moth of 7 always jumps seven patches on. How many patches will it still find?](figs/04-en.svg)
 
-The first moth has eaten two sevens, and the second one three sevens. Four, five and six sevens are gone as well. But seven sevens? At 49 it gets its first bite, and then only two more, at 77 and 91.
+The moth of 2 has eaten two sevens, and the moth of 3 has eaten three sevens. Four, five and six sevens are gone as well. But seven sevens? At 49 it gets its first bite, and then only two more, at 77 and 91.
 
 And a fifth moth? It would have to sleep on 11. Up to nine elevens all patches have been eaten already, and ten elevens are more than a hundred. It turns round in the keyhole.
 
 ![All four are asleep. How many patches are still whole?](figs/05-en.svg)
 
-In the morning Nell stands before her washing line with Alice and Oliver. The blanket is now mostly seams, and behind it one sees the sea.
+In the morning Nell stands before her washing line with Alice and Oliver. The blanket is now mostly seams, one sees the sea through it, and four small guests are still asleep.
 
-Alice reads aloud what is left. "Two, three, five, seven, eleven, thirteen." Then she stops. "But those are the primes!" With so many patches you can lay one long row, and nothing else.
+Alice reads aloud what is left. "Two, three, five, seven, eleven, thirteen." Then she stops. "But those are the primes!" With 13 patches you can lay one long row, and that is all.
 
-Now Oliver sees it, too. Fifteen is a hole, because one gets there with five jumps of 3. So 15 patches also lie in five rows of three. But 13? No moth gets there with equal jumps.
+Now Oliver sees it, too. Fifteen is a hole, because five threes are 15. So 15 patches also lie in five rows of three. But 13? No moth of the night gets there.
 
 "Unless somebody jumps only one patch each time," says Alice. She looks at the corner that is missing.
 
@@ -77,7 +77,7 @@ How many numbers have a ring? And how many patches did the fourth pencil get?
 
 ## The mathematical secret
 
-> Start on a patch from 2 on, and always jump as far as its number says. Each patch on which you land has a number that can be taken apart. The primes are the patches on which nobody ever lands.
+> Start on a patch from 2 on, and always jump as far as its number says. Each patch on which you land has a number that can be taken apart. The primes are the patches from 2 on where nobody ever lands.
 
 This way of finding all **prime numbers** is called a sieve: the others fall through, and the primes stay.
 
@@ -88,18 +88,18 @@ This way of finding all **prime numbers** is called a sieve: the others fall thr
 3. Nell sews a blanket with 200 patches. Four moths come, and they sleep on 2, 3, 5 and 7. Are only primes left now?
 
 ::: {.answers}
-**Answers.** On your sheet 15 numbers have a ring: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 and 47. The fourth pencil got a single patch, the 49. On the big blanket 25 patches are whole. A moth on 1 would have eaten them all, one after the other, because it jumps only one patch each time.
+**Answers.** On your sheet 15 numbers have a ring: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43 and 47. The fourth pencil got a single patch, the 49. On the big blanket 25 patches are whole. A moth on 1 would have eaten everything except its own bed, one patch after the other, because it jumps only one patch each time.
 
 1. The moth of 3, with jumps of 3: from 3 to 27 it jumps eight times. The moth of 2 lands only on even numbers.
 
 2. The moths of 2, 3 and 5, because 60 = 30 × 2 = 20 × 3 = 12 × 5. With seven you come to 56 and then to 63.
 
-3. No. The patch 121 is still there, and it is 11 × 11. Here a fifth moth and a sixth moth would get something to eat, on the beds 11 and 13. The moth of 13 finds the patch 169, because that is 13 × 13.
+3. No. The patch 121 is still there, and it is 11 × 11. Here a moth of 11 and a moth of 13 would still get something to eat. The moth of 13 finds the patch 169, because that is 13 × 13.
 :::
 
 ## For the grown-up
 
-**The idea.** One does not test each number by itself, but crosses out the multiples of the small primes. Whatever is composite and not larger than 100 has a factor that is not larger than 10, so the primes 2, 3, 5 and 7 are enough. The moth of 1 shows why 1 has to be taken out before the work begins: every number is a multiple of 1, and nothing would be left.
+**The idea.** One does not test each number by itself, but crosses out the multiples of the small primes. Whatever is composite and not larger than 100 has a factor that is not larger than 10, so the primes 2, 3, 5 and 7 are enough. The moth of 1 shows why 1 has to be taken out before the work begins: every number is a multiple of 1, and nothing would be left. About real moths, by the way: it is not the moth that eats the cloth, but its caterpillar. The grown moth of our wardrobes eats nothing at all.
 
 **If it goes wrong.** Your child may count the patch on which the moth sleeps as the first step, and land on 3 in place of 4. Let your finger sit on the bed and say "one" only at the next patch. Your child may also leave 27, 39 or 49 white because they look like primes. Then go back to the moth of 3 or of 7 and jump once more.
 
@@ -107,6 +107,6 @@ This way of finding all **prime numbers** is called a sieve: the others fall thr
 
 ## History notes
 
-**The man who was called Beta.** The moths have a teacher. His name was Eratosthenes, and from about 240 BC he was the head of the great library of Alexandria in Egypt. He was good at many things, at mathematics, poems, maps and stars. People are said to have called him Beta. That is the second letter of the Greek alphabet, because in each subject there was somebody who was a little better. But the sieve for the primes still has his name, and nobody calls it the second best.
+**The man who was called Beta.** The moths have a teacher. His name was Eratosthenes, and from about 240 BC he was the head of the great library of Alexandria in Egypt. He was good at many things, at mathematics, poems, maps and stars. People are said to have called him Beta. Beta is the second letter of the Greek alphabet, and they thought that he was second in everything: in each subject somebody was a little better. But the sieve for the primes has his name to this day.
 
 *Source: MacTutor History of Mathematics, University of St Andrews, "Eratosthenes of Cyrene", mathshistory.st-andrews.ac.uk, opened on 1 January 2027.*

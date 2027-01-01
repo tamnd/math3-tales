@@ -13,8 +13,9 @@ if __name__ == '__main__':
     assert [divmod(29, r) for r in (2, 3, 5)] == [(14, 1), (9, 2), (5, 4)] and 5 * 5 < 29 < 6 * 6 == 36
     assert [37 % r for r in (2, 3, 5)] == [1, 1, 2] and 39 == 3 * 13 and 45 == 3 * 15 == 5 * 9
     assert [91 % r for r in (2, 3, 5)] == [1, 1, 1] and 91 == 7 * 13 and 49 == 7 * 7
-    for n in range(2, 49):  # the rule: three tries are enough below 49. One patch in a row does not count
-        assert prime(n) == all(n % r or n == r for r in (2, 3, 5))
+    for n in range(2, 49):  # the rule: three tries are enough from 2 to 48. A scarf that stands on its end, with one patch in a row, does not count
+        assert prime(n) == all(n % r or n // r == 1 for r in (2, 3, 5))
+    assert 7 * 4 == 4 * 7 == 28 and all(29 // r < 6 for r in range(6, 30))
     for n in range(2, 121):
         assert prime(n) == all(n % r or n == r for r in (2, 3, 5, 7))
     assert all(not prime(n) and n // 2 > 1 for n in range(4, 200, 2)) and prime(2)

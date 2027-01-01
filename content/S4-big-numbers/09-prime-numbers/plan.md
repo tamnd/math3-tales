@@ -16,8 +16,8 @@ Nell always looks for a pencil and has one behind each ear. Euclid is the cat. I
 
 - First sight: a brown button is bet. Question: is each odd number a prime?
 - Sentence: "Try two, try three, try five." / "Thử hai, thử ba, thử năm."
-- Numbers: 3, 5, 7, 9, 51, 29, 2. At home 37 and 39. The three tries are enough below 49.
-- Pictures: 8. Who is wrong: Oliver, and then Alice with the 2.
+- Numbers: 3, 5, 7, 9, 51, 29, 2. At home 37 and 39. The three tries are enough below 49. Why one may stop: a blanket of 7 rows of 4, turned, has 4 rows.
+- Pictures: 9. Who is wrong: Oliver, and then Alice with the 2.
 
 ## 9.3 Four Moths on a Blanket / Bốn con nhậy trên tấm chăn
 

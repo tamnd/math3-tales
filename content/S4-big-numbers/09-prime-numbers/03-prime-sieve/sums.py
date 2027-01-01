@@ -26,7 +26,8 @@ if __name__ == '__main__':
     before = gone2 | set(meals[3]) | set(meals[5])
     assert {14, 21, 28, 35, 42} <= before and 14 in meals[2] and 21 in meals[3] and 7 * 7 == 49
     assert {11 * k for k in range(2, 10)} <= before | set(meals[7]) and 11 * 10 == 110 > 100 and 11 * 11 == 121
-    assert (15 - 0) // 3 == 5 and not any(13 % m == 0 for m in range(2, 13))
+    assert meals[5] == [25, 35, 55, 65, 85, 95] and {10, 15, 20} <= gone2 | set(meals[3])
+    assert 5 * 3 == 15 and not any(13 % m == 0 for m in range(2, 13))
     small, fifty = feed(50, (2, 3, 5, 7))
     assert fifty == [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47] and len(fifty) == 15 and small[7] == [49]
     assert 27 in meals[3] and (27 - 3) // 3 == 8 and [m for m in (2, 3, 5, 7) if 60 % m == 0] == [2, 3, 5] and 56 % 7 == 63 % 7 == 0
