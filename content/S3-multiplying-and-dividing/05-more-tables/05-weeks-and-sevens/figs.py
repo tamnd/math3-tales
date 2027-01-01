@@ -3,7 +3,7 @@
 ROWS, WEEK, KNOWN and the signs are the data. A box is (row, day).
 """
 import kit
-from landing import CREAM, DARK, GOLD, INK, RUST, WOOD, duck
+from landing import CREAM, DARK, INK, duck
 from market import cloth, donkey, guest, label
 from sheet import Sheet, both
 

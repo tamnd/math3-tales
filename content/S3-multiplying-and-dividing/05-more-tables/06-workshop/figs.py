@@ -2,7 +2,6 @@
 
 Each number in a picture comes from the data here, and sums.py tests the same numbers.
 """
-import kit
 from landing import CREAM, DARK, GOLD, INK, WOOD
 from market import LIGHT, cloth, donkey, egg, gosling, guest, hooks, label, market_goose, tray, yard
 from sheet import Sheet, both

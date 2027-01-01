@@ -4,7 +4,7 @@ ROWS, START and the set of full pockets are the data. A pocket is (row, column),
 """
 import kit
 from landing import CREAM, DARK, GOLD, INK, RUST, WOOD
-from market import LIGHT, cart, cloth, donkey, egg, guest, hen, label, nest, rack, yard
+from market import cart, cloth, donkey, egg, guest, hen, label, nest, rack, yard
 from sheet import Sheet, both
 
 ROWS, START = 7, 2

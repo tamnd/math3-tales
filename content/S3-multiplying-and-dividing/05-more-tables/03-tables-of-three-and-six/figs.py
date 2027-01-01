@@ -3,7 +3,7 @@
 STOOLS, OLD and NEW are the data: how many stools, legs at first, and legs that come to each one.
 """
 import kit
-from landing import CREAM, DARK, INK, RUST, WOOD
+from landing import DARK, INK, WOOD
 from market import cloth, donkey, guest, label, yard
 from sheet import Sheet, both
 
