@@ -5,7 +5,7 @@ quote: "Hôm nay tôi lên đứng đầu hàng bốn lần, mà chẳng lần n
 by: "Một đồng xu bạc, vừa nói vừa thở"
 ---
 
-Chiếc máy sô-cô-la trong góc phòng không nhận tiền. Máy chỉ đòi được thấy một chút ngăn nắp.
+Chiếc máy sô-cô-la trong góc phòng không nhận tiền. Máy chỉ đòi mọi thứ phải ngăn nắp.
 
 Sau tấm kính là một máng gỗ, trong máng có sáu đồng xu to bằng thiếc, ba đồng sơn vàng (V) và ba đồng sơn bạc (B). Một ngón tay sắt chỉ vào đồng thứ tư tính từ trái sang. Dưới máng là một ngăn kéo đựng sô-cô-la. Bao giờ các đồng vàng nằm liền nhau, các đồng bạc cũng nằm liền nhau, thì ngăn kéo mới mở. Ai đói cứ việc kéo tay nắm, và một bàn tay gỗ trong máy sẽ làm như sau:
 
@@ -32,13 +32,15 @@ Ngăn kéo trượt ra, và giáo sư có bữa sáng.
 
 Oliver tin chắc rằng phải như vậy. Có hai loại xu thì có ít nhất hai khối, mà đúng hai khối là ngăn kéo mở. Một số nguyên cứ giảm mà không thể xuống dưới $2$ thì sẽ có lúc bằng $2$.
 
-Cậu nói đúng, nếu lần kéo nào số khối cũng giảm. Trong lượt chơi này thì có giảm thật. Lượt nào cũng thế chăng? Muốn biết, phải xem bàn tay gỗ gây ra chuyện gì, dù nó thò vào chỗ nào.
+Cậu nói đúng, nếu lần kéo nào số khối cũng giảm. Trong lượt chơi này thì có giảm thật. Lượt nào cũng thế chăng? Muốn biết, phải xem bàn tay gỗ gây ra chuyện gì, dù thò vào chỗ nào.
 
 ## Đầu, giữa, cuối
 
 Hai khối nằm cạnh nhau thì khác loại, vì nếu cùng loại thì chúng đã là một khối. Vậy dọc theo hàng xu, vàng và bạc cứ xen kẽ nhau. Nhấc một khối ở giữa ra thì hai khối hai bên cùng loại với nhau. Chúng bị dồn lại và nhập làm một.
 
-![Hình 2. Năm trường hợp có thể xảy ra. Khối đóng khung chuyển sang đầu bên trái. Hai số ở bên phải là số khối trước và sau.](figs/02-vi.svg)
+![Hình 2. Năm trường hợp có thể xảy ra. Khối đóng khung là khối dưới ngón tay sắt, và khối ấy chuyển sang đầu bên trái. Hai số ở bên phải là số khối trước và sau.](figs/02-vi.svg)
+
+Hãy nhìn dòng thứ hai trong hình, hàng BVBVVB có năm khối. Bàn tay gỗ nhấc VV ra, còn lại B, V, B, B. Hai khối sau cùng nhập làm một, nên chỉ còn ba khối, bớt hai. Rồi VV được đặt vào đầu bên trái, cạnh một đồng B, thành một khối riêng, thêm một. Vậy là bốn khối. Ở dòng thứ ba, hàng VVBVBB, đồng V lẻ bị nhấc ra, còn lại VV và BBB. Lần này V được đặt cạnh VV và nhập luôn vào đó, nên không thêm khối nào, và chỉ còn hai khối.
 
 | Khối dưới ngón tay sắt | Ở chỗ cũ | Ở đầu bên trái | Số khối |
 |---|---|---|---|
@@ -49,9 +51,9 @@ Hai khối nằm cạnh nhau thì khác loại, vì nếu cùng loại thì chú
 
 Hai dòng cuối lại dựa vào chuyện vàng bạc xen kẽ. Số khối lẻ thì khối đầu và khối cuối cùng loại, số khối chẵn thì khối đầu và khối cuối khác loại.
 
-Vậy số khối không bao giờ tăng. Số khối là một **nửa bất biến**, tức là một con số tính cho cả hàng xu và chỉ đi theo một chiều. Nhưng ở hai dòng trong bảng, con số ấy đứng yên, và lý lẽ của Oliver hỏng đúng ở đó. Một số nguyên không bao giờ tăng mà lại có sàn thì đến một lúc nào đó phải nằm yên. Nhưng chẳng có gì bảo đảm là nó nằm yên trên sàn. Quả bóng lăn xuống cầu thang có thể đứng lại ở bất cứ bậc nào.
+Vậy số khối không bao giờ tăng. Số khối là một **nửa bất biến**, như trong chuyện những chiếc chuông: không bao giờ quay lui, nhưng được phép đứng yên. Ở hai dòng trong bảng, số khối đứng yên thật, và lý lẽ của Oliver hỏng đúng ở đó. Tổng của tấm bảng có những tấm lật thì lần kéo nào cũng tăng. Còn số khối chỉ giảm ở một số lần kéo, mà quả bóng lăn xuống cầu thang có thể đứng lại ở bất cứ bậc nào.
 
-Thế là cả nhóm lật ngược câu hỏi. Lúc trước hỏi "Con số có giảm không?", bây giờ hỏi "Con số có thể nằm yên ở đâu?".
+Vậy có một câu hỏi mới: số khối có thể đứng yên ở đâu?
 
 ## Ngón tay chỉ vào đồng thứ tư
 
@@ -65,7 +67,7 @@ Vậy chừng nào ngăn kéo còn đóng, ngón tay sắt còn chỉ vào một
 
 ![Hình 3. Cả hai mươi hàng xu, khi ngón tay sắt chỉ vào đồng thứ tư. Mỗi tầng gồm những hàng có cùng số khối. Mỗi mũi tên xanh là một lần kéo, và mũi tên xanh nào cũng đi xuống. Mũi tên cam là những lần kéo khi ngăn kéo đã mở.](figs/03-vi.svg)
 
-Xuống đến tầng dưới cùng thì số khối mới nằm yên. Ở đó VVVBBB và BBBVVV cứ mỗi lần kéo lại đổi chỗ cho nhau, mãi mãi, và ngăn kéo lúc nào cũng mở.
+Xuống đến tầng dưới cùng thì số khối mới đứng yên. Ở đó VVVBBB và BBBVVV cứ mỗi lần kéo lại đổi chỗ cho nhau, mãi mãi, và ngăn kéo lúc nào cũng mở.
 
 ## Ngón tay trượt đi
 
@@ -84,11 +86,11 @@ Giáo sư xếp một hàng mới rồi kéo. Lần này số khối đứng yê
 
 Sau đó số khối giảm tiếp, có phải là nhờ may không? Ta hãy giả sử số khối đứng yên mãi mãi trong khi ngăn kéo vẫn đóng. Khối đầu không thể nằm dưới ngón tay sắt, vì như thế phải có năm đồng. Vậy lần kéo nào cũng là khối cuối lên đầu, và số khối là số chẵn, tức là $4$ hoặc $6$. Không khối nào nhập với khối nào. Chúng chỉ đi vòng: khối cuối lên đầu, rồi đến khối áp cuối, cứ thế. Nếu có bốn khối thì sau bốn lần kéo, khối nào cũng đã có lần đứng cuối.
 
-Nhưng khối cuối phải thế nào thì ngón tay sắt ở đồng thứ năm mới chỉ vào nó? Nó phải chiếm ít nhất vị trí 5 và vị trí 6. Vậy nó có ít nhất hai đồng. Suy ra cả bốn khối, khối nào cũng có ít nhất hai đồng, cộng lại là ít nhất
+Nhưng khối cuối phải thế nào thì mới nằm dưới ngón tay sắt ở đồng thứ năm? Khối ấy phải chiếm ít nhất vị trí 5 và vị trí 6, tức là có ít nhất hai đồng. Suy ra cả bốn khối, khối nào cũng có ít nhất hai đồng, cộng lại là ít nhất
 
 $$4\cdot2=8>6.$$
 
-Trong máng không có nhiều xu đến thế. Nếu có sáu khối thì cần $6\cdot2=12$ đồng, lại càng thiếu. Vậy số khối không thể đứng yên mãi. Chậm nhất là ở lần kéo thứ tư, khối đứng cuối chỉ có một đồng, ngón tay sắt chỉ vào khối ngay trước đó, và số khối giảm.
+Trong máng không có nhiều xu đến thế. Nếu có sáu khối thì cần $6\cdot2=12$ đồng, lại càng thiếu. Vậy số khối không thể đứng yên mãi. Chậm nhất là ở lần kéo thứ tư, khối đứng cuối chỉ có một đồng, ngón tay sắt chỉ vào khối ngay trước đó, và số khối giảm. Thật ra số khối không bao giờ đứng yên quá hai lần kéo liền nhau, thử cả hai mươi hàng thì thấy.
 
 ![Hình 4. Muốn đứng yên mãi mãi khi ngón tay sắt chỉ vào đồng thứ năm, bốn khối phải có mỗi khối hai đồng. Còn hai chỗ bỏ trống.](figs/04-vi.svg)
 
@@ -105,7 +107,7 @@ Khối cuối lúc nào cũng chứa đồng thứ sáu, dù khối ấy chỉ c
 | Ngón tay ở đồng thứ | Khối cuối cần ít nhất | Bốn khối như thế cần | Khi ngăn kéo còn đóng, số khối có thể đứng yên |
 |---:|---:|---:|---|
 | 4 | 3 đồng | 12 đồng | không lần nào |
-| 5 | 2 đồng | 8 đồng | nhiều nhất ba lần kéo |
+| 5 | 2 đồng | 8 đồng | nhiều nhất hai lần kéo |
 | 6 | 1 đồng | 4 đồng | mãi mãi |
 
 Khi ngón tay sắt chỉ vào đồng thứ sáu, hàng xu nào có bốn hay sáu khối thì ngăn kéo đóng mãi. Năm khối thì thành bốn, rồi cũng kẹt ở đó. Chỉ có sáu hàng gồm hai hoặc ba khối là mở được ngăn kéo.
@@ -119,8 +121,8 @@ Khi ngón tay sắt chỉ vào đồng thứ sáu, hàng xu nào có bốn hay s
 | Cả hàng nhường chỗ, nối nhau lùi dần.
 | Bốn lần tôi kéo, bốn lần,
 | Vẫn nguyên bốn khối, vẫn ngần ấy thôi.
-| Con số biết nghỉ một hồi
-| Có khi nghỉ mãi, ai ngồi đợi cho?
+| Số này biết nghỉ một hồi,
+| Có khi nghỉ mãi, uổng ngồi đợi trông.
 :::
 
 ## Con đường đã đi
@@ -129,7 +131,7 @@ Dấu hiệu của loại bài này là một con số không bao giờ tăng nh
 
 ![Hình 7. Con đường đã đi khi ngón tay sắt chỉ vào đồng thứ năm. Nếu ngón tay chỉ vào đồng thứ sáu thì ô cuối cùng hỏng.](figs/07-vi.svg)
 
-Trường hợp sau cùng là trường hợp con số chẳng giúp được gì. Khi ngón tay sắt chỉ vào đồng thứ sáu, số khối vẫn không bao giờ tăng. Có điều, người đang đói thì chẳng được nhờ gì ở câu ấy.
+Trường hợp sau cùng là trường hợp con số chẳng giúp được gì. Khi ngón tay sắt chỉ vào đồng thứ sáu, số khối vẫn không bao giờ tăng. Có điều, câu ấy chẳng giúp gì được cho người đang đói.
 
 "Bây giờ làm sao lấy sô-cô-la ra đây?" giáo sư hỏi.
 
@@ -143,7 +145,7 @@ Thế là cả nhóm ngồi bệt xuống sàn sau lưng máy mà ăn. Tấm l�
 >
 > **Con số một chiều.** Gọi $c$ là số khối. $c$ không bao giờ tăng. $c$ chỉ giữ nguyên khi ta chuyển khối đầu, hoặc chuyển khối cuối trong lúc $c$ chẵn.
 >
-> **Chỗ nằm yên.** Từ một nước đi nào đó trở đi, $c$ giữ nguyên mãi mãi. Nếu lúc ấy $c>2$ và ta luôn chuyển khối cuối thì $c\ge4$, và các khối lần lượt đứng cuối, không sót khối nào. Khi đứng cuối, mỗi khối chiếm các vị trí từ $k$ đến $6$, nên có ít nhất $7-k$ đồng.
+> **Lúc đứng yên.** Từ một nước đi nào đó trở đi, $c$ giữ nguyên mãi mãi. Nếu lúc ấy $c>2$ và ta luôn chuyển khối cuối thì $c\ge4$, và các khối lần lượt đứng cuối, không sót khối nào. Khi đứng cuối, mỗi khối chiếm các vị trí từ $k$ đến $6$, nên có ít nhất $7-k$ đồng.
 >
 > **Đếm xu.** Với $k=4$ và $k=5$, khối đầu không bao giờ chứa đồng ở vị trí $k$, còn $4(7-k)$ bằng $12$ hoặc $8$, nhiều hơn $6$ đồng xu. Vậy bắt đầu kiểu nào $c$ cũng xuống $2$. Với $k=6$, hàng VVBVBB quay vòng mãi với $c=4$.
 
@@ -153,7 +155,7 @@ Thế là cả nhóm ngồi bệt xuống sàn sau lưng máy mà ăn. Tấm l�
 |---|---|---|
 | Con số không tăng vẫn có thể đứng yên | Quả bóng trên bậc cầu thang | Đừng tưởng lần đứng yên đầu tiên là đã xong |
 | Hỏi xem khối nằm ở đâu | Đầu, giữa, cuối | Kiểm tra mọi nước đi bằng một danh sách ngắn |
-| Tìm những chỗ con số nằm yên | Ngón tay sắt chỉ vào khối cuối | Biết lúc kết thúc có thể trông ra sao |
+| Tìm những chỗ con số đứng yên | Ngón tay sắt chỉ vào khối cuối | Biết lúc kết thúc có thể trông ra sao |
 | Giả sử con số đứng yên mãi | Bốn khối đi vòng | Biết mỗi khối phải có những gì |
 | Đếm xu | Tám chỗ mà chỉ có sáu đồng | Chứng tỏ sự đứng yên phải chấm dứt |
 | Sự đứng yên không bao giờ hết | Vòng tròn bốn hàng xu | Thấy khi nào con số không giúp được |
@@ -170,6 +172,6 @@ Thế là cả nhóm ngồi bệt xuống sàn sau lưng máy mà ăn. Tấm l�
 
 ## Ghi chú lịch sử
 
-**Ngân hàng Oslo.** Những đồng xu trong truyện đến từ kỳ thi Olympic Toán học Quốc tế năm 2022, tổ chức ở thành phố Oslo nước Na Uy. Trong đề, Ngân hàng Oslo đúc hai loại xu, bằng nhôm (A) và bằng đồng (B). Marianne có mỗi loại $n$ đồng xếp thành một hàng, và cô cứ lặp đi lặp lại việc chuyển khối dài nhất chứa đồng thứ $k$ tính từ trái sang đầu bên trái. Đề bài cho xem bốn hàng với $n=4$ và $k=4$: AABBBABA, BBBAAABA, AAABBBBA, BBBBAAAA. Yêu cầu là tìm mọi cặp $n$ và $k$ sao cho bắt đầu kiểu nào cũng có lúc $n$ đồng đầu tiên cùng một loại. Chiếc máy của chúng ta có $n=3$.
+**Ngân hàng Oslo.** Những đồng xu trong truyện đến từ kỳ thi Olympic Toán học Quốc tế năm 2022, tổ chức ở thành phố Oslo nước Na Uy. Trong đề, Ngân hàng Oslo đúc hai loại xu, bằng nhôm (A) và bằng đồng (B). Marianne có mỗi loại $n$ đồng xếp thành một hàng, và cô cứ lặp đi lặp lại việc chuyển khối dài nhất chứa đồng thứ $k$ tính từ trái sang đầu bên trái. Đề bài cho xem bốn hàng với $n=4$ và $k=4$: AABBBABA, BBBAAABA, AAABBBBA, BBBBAAAA. Yêu cầu là tìm mọi cặp $n$ và $k$ sao cho bắt đầu kiểu nào cũng có lúc $n$ đồng đầu tiên cùng một loại. Vàng và bạc của chúng ta ứng với A và B trong đề. Vậy chữ B trong đề là đồng, còn chữ B trong truyện là bạc. Chiếc máy của chúng ta có $n=3$.
 
 *Nguồn: Olympic Toán học Quốc tế, đề thi ngày thứ nhất, 11 tháng 7 năm 2022, Bài 1, imo-official.org.*

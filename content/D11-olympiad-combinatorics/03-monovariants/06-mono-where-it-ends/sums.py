@@ -68,4 +68,5 @@ if __name__ == '__main__':
         while count(r) > 2 and count(move(r, p)) == count(r) and n < 50:
             r, n = move(r, p), n + 1
         return n
+    assert [max(rest(r, p) for r in ROWS) for p in (4, 5)] == [0, 2]
     print({p: max((rest(r, p), r) for r in ROWS) for p in (3, 4, 5, 6)}, [r for r in ROWS if ends(r, 6) is not None])

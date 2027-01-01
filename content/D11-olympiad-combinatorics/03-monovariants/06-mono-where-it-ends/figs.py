@@ -5,21 +5,21 @@ from sums import ROWS, RUN4, RUN5, RUN6, block_at, blocks, count, move
 GOLD, RIM, TIN = '#e8b64c', '#8f6a17', '#cfd3d6'
 TEXT = {
     'en': dict(
-        G='G', S='S', pull='one pull', drawer='drawer', n='blocks', kinds=['first block', 'in the middle', 'in the middle', 'last block, odd', 'last block, even'], need='places for four such blocks: 8', have='coins: 6',
+        G='G', S='S', pull='one pull', drawer='drawer', n='blocks', kinds=['first block', 'in the middle', 'in the middle', 'last, odd number', 'last, even number'], need='four such blocks need 8 places', have='there are only 6 coins',
         finger='finger on coin', pulls='pulls', number='number of blocks', open='2 blocks: the drawer is open', all4='4 blocks each time',
-        road=[('Count the blocks', 'never more'), ('Look at each move', 'first, middle, last'), ('Where can it rest?', 'last block, even'), ('Let it rest for ever', 'each block comes last'), ('Count the coins', 'there are too few')],
+        road=[('Count the blocks', 'never more'), ('Look at each move', 'first, middle, last'), ('Where can it rest?', 'last, even number'), ('Let it rest for ever', 'each block comes last'), ('Count the coins', 'there are too few')],
         titles=['A machine with the row S G S G G S; the two gold coins under the finger go to the left end', 'Five pairs of rows: the framed block goes to the left end, and the number of blocks before and after',
                 'The twenty rows on five floors with 6, 5, 4, 3 and 2 blocks; every arrow leads down', 'Four boxes with two places each, and only six coins, so that two places are empty',
                 'Four rows in a ring: GGSGSS, SSGGSG, GSSGGS, SGSSGG', 'Three lines: 6, 5, 4, 2, then 4, 4, 4, 2, and then 4 for ever',
                 'Five steps: count the blocks, look at each move, where can it rest, let it rest for ever, count the coins']),
     'vi': dict(
-        G='V', S='B', pull='một lần kéo', drawer='ngăn kéo', n='khối', kinds=['khối đầu', 'khối ở giữa', 'khối ở giữa', 'khối cuối, số lẻ', 'khối cuối, số chẵn'], need='chỗ cho bốn khối như thế: 8', have='số đồng xu: 6',
+        G='V', S='B', pull='một lần kéo', drawer='ngăn kéo', n='khối', kinds=['khối đầu', 'khối ở giữa', 'khối ở giữa', 'cuối, số khối lẻ', 'cuối, số khối chẵn'], need='bốn khối như thế cần 8 chỗ', have='mà chỉ có 6 đồng xu',
         finger='ngón tay ở đồng thứ', pulls='lần kéo', number='số khối', open='2 khối: ngăn kéo mở', all4='lúc nào cũng 4 khối',
-        road=[('Đếm số khối', 'không bao giờ tăng'), ('Xét từng nước đi', 'đầu, giữa, cuối'), ('Nằm yên ở đâu?', 'khối cuối, số chẵn'), ('Cho nằm yên mãi', 'khối nào cũng tới cuối'), ('Đếm đồng xu', 'không đủ')],
+        road=[('Đếm số khối', 'không bao giờ tăng'), ('Xét từng nước đi', 'đầu, giữa, cuối'), ('Đứng yên ở đâu?', 'cuối, số khối chẵn'), ('Cho đứng yên mãi', 'khối nào cũng tới cuối'), ('Đếm đồng xu', 'không đủ')],
         titles=['Chiếc máy với hàng xu B V B V V B; hai đồng vàng dưới ngón tay sắt chuyển sang đầu bên trái', 'Năm cặp hàng xu: khối đóng khung chuyển sang đầu bên trái, kèm số khối trước và sau',
                 'Hai mươi hàng xu trên năm tầng có 6, 5, 4, 3 và 2 khối; mũi tên nào cũng đi xuống', 'Bốn ô, mỗi ô hai chỗ, mà chỉ có sáu đồng xu, nên hai chỗ bỏ trống',
                 'Bốn hàng xu thành vòng: VVBVBB, BBVVBV, VBBVVB, BVBBVV', 'Ba đường: 6, 5, 4, 2, rồi 4, 4, 4, 2, rồi 4 mãi mãi',
-                'Năm bước: đếm số khối, xét từng nước đi, nằm yên ở đâu, cho nằm yên mãi, đếm đồng xu']),
+                'Năm bước: đếm số khối, xét từng nước đi, đứng yên ở đâu, cho đứng yên mãi, đếm đồng xu']),
 }
 
 
@@ -79,23 +79,27 @@ def kinds(t, num):
 
 def floors(t, num):
     s = Sheet(700, 430)
-    left = {6: (['GSGSGS'], [290]), 5: (['SGSGGS', 'GSSGSG'], [290, 40]), 4: (['GGSGSS', 'GSGGSS', 'GSSGGS', 'GGSSGS'], [297, 212, 127, 42]),
-            3: (['SGGGSS', 'SSGGGS'], [290, 40]), 2: (['GGGSSS'], [170])}
+    u, h, mid = 12.8, 21, 362    # a coin is drawn as a small tile with its letter
+    left = {6: (['GSGSGS'], [291]), 5: (['SGSGGS', 'GSSGSG'], [291, 42]), 4: (['GGSGSS', 'GSGGSS', 'GSSGGS', 'GGSSGS'], [292, 208.5, 125, 41.5]),
+            3: (['SGGGSS', 'SSGGGS'], [291, 42]), 2: (['GGGSSS'], [170])}
     at = {}
     for c, (words, far) in left.items():
         y = 36 + (6 - c) * 88
-        s.rect(34, y - 19, 660, 38, PALE, None, r=8, opacity=.8)
-        s.text(18, y + 6, c, bold=True, size=18)
+        s.rect(25, y - 19, 674, 38, PALE, None, r=8, opacity=.7)
+        s.text(12, y + 6, c, bold=True, size=18)
         for w, d in zip(words, far, strict=False):
             # the right half is the left half with gold and silver exchanged
-            at[w], at[w.translate(str.maketrans('GS', 'SG'))] = (364 - d, y), (364 + d, y)
+            at[w], at[w.translate(str.maketrans('GS', 'SG'))] = (mid - d, y), (mid + d, y)
     assert sorted(at) == sorted(ROWS)
     for w, (x, y) in at.items():
         if count(w) > 2:
             x2, y2 = at[move(w, 4)]
-            s.arrow(x, y + 11, x2 + (x - x2) * .06, y2 - 12, BLUE, 1.9, head=8)
+            s.arrow(x, y + 11, x2 + (x - x2) * .06, y2 - 13, BLUE, 1.9, head=8)
     for w, (x, y) in at.items():
-        line_of(s, t, x - 27.5, y, w, 5.2, 11)
+        for i, c in enumerate(w):
+            s.rect(x + (i - 3) * u, y - h / 2, u, h, GOLD if c == 'G' else TIN, '#fff', .8)
+            s.text(x + (i - 2.5) * u, y + 4.6, t[c], size=13, bold=c == 'G')
+        s.rect(x - 3 * u, y - h / 2, 6 * u, h, 'none', INK, 1.2, r=3)
     s.text(18, 424, t['n'], at='start', size=14)
     (x1, y1), (x2, _) = at['GGGSSS'], at['SSSGGG']
     s.arrow(x1 + 42, y1 - 5, x2 - 42, y1 - 5, ORANGE, 2.2, head=9)

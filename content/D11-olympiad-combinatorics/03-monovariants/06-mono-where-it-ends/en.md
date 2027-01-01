@@ -38,7 +38,9 @@ That would be right if the number fell at each pull. In this run it did. Does it
 
 Two blocks that lie next to each other have different metals, for otherwise they would be one block. So along the row the metals take turns. If one takes a block out of the middle, then its two neighbours have the same metal. They are pushed together and become one block.
 
-![Figure 2. The five things that can happen. The framed block goes to the left end. The numbers on the right count the blocks before and after.](figs/02-en.svg)
+![Figure 2. The five things that can happen. The framed block is the one under the finger, and it goes to the left end. The numbers on the right count the blocks before and after.](figs/02-en.svg)
+
+Look at the second line of the picture, SGSGGS with five blocks. The hand takes GG out, and S, G, S, S are left. The last two join, so there are only three blocks, two fewer. Then GG comes to the left end beside an S and is a block of its own, one more. That makes four. In the third line, GGSGSS, the single G goes out, and GG and SSS are left. Here G comes to the left end beside GG and melts into it, so there is none more, and two blocks remain.
 
 | The block under the finger is | At its old place | At the left end | Number of blocks |
 |---|---|---|---|
@@ -49,9 +51,9 @@ Two blocks that lie next to each other have different metals, for otherwise they
 
 In the last two lines the metals take turns again. If the number of blocks is odd, the first and the last block have the same metal, and if it is even, they have different ones.
 
-So the number of blocks never rises. It is a **monovariant**, a number for the whole row that goes one way only. But in two lines of the table it stands still, and there Oliver's reason breaks. A whole number that never rises and has a floor must come to rest at some time. Nobody has promised that it rests on the floor. A ball that rolls down the stairs can lie still on any stair.
+So the number of blocks never rises. It is a **monovariant**, as on the day of the bells: it never goes back, but it is allowed to stand still. In two lines of the table it does so, and there Oliver's reason breaks. The total of the board with the flaps rose at each pull. This number falls at some pulls only, and a ball that rolls down the stairs can lie still on any stair.
 
-So they turned the question round. It was no longer "Does the number fall?" but "Where can it rest?"
+So there is a new question: where can the number rest?
 
 ## The finger on the fourth coin
 
@@ -82,13 +84,13 @@ The professor laid a new row and pulled. This time the number stood still, twice
 | 2 | GGSSGS | G, the third block | 4 |
 | 3 | GGGSSS | SSS, the last block | 2 |
 
-Was it luck that the number moved on? Let us suppose that it rests for ever while the drawer is shut. The first block cannot lie under the finger, because it would need five coins. So at each pull the last block goes to the front, and the number is even, that is, $4$ or $6$. No blocks join. They only go round: the last comes to the front, then the last but one, and so on. If there are four blocks, each of them has been the last one after four pulls.
+Was it luck that the number moved on? Let us suppose that it rests for ever while the drawer is shut. The first block cannot lie under the finger, because it would need five coins. So at each pull the last block goes to the front, and the number is even, that is, $4$ or $6$. No blocks join. They only go round: the last comes to the front, then the last but one, and so on. If there are four blocks, each of them is the last one at some time within four pulls.
 
 But what does the last block need, so that the finger on the fifth coin points at it? It must reach at least from place 5 to place 6. So it has at least two coins. Then each of the four blocks has at least two coins, and together that makes
 
 $$4\cdot2=8>6.$$
 
-There are not so many coins in the gutter. With six blocks it would be $6\cdot2=12$, which is worse. So the number cannot rest for ever. At the latest at the fourth pull a block with a single coin lies at the end, the finger points at the block before it, and the number falls.
+There are not so many coins in the gutter. With six blocks it would be $6\cdot2=12$, which is worse. So the number cannot rest for ever. At the latest at the fourth pull a block with a single coin lies at the end, the finger points at the block before it, and the number falls. In fact it never rests for more than two pulls in a row, as one sees if one tries all twenty rows.
 
 ![Figure 4. To rest for ever with the finger on the fifth coin, four blocks would need two coins each. Two places stay empty.](figs/04-en.svg)
 
@@ -105,7 +107,7 @@ The last block always holds the sixth coin, even if it is only one coin long. So
 | Finger on coin | The last block needs at least | Four such blocks need | With the drawer shut, the number can rest |
 |---:|---:|---:|---|
 | 4 | 3 coins | 12 coins | never |
-| 5 | 2 coins | 8 coins | for at most three pulls |
+| 5 | 2 coins | 8 coins | for two pulls at most |
 | 6 | 1 coin | 4 coins | for ever |
 
 With the finger on the sixth coin each row with four or six blocks stays shut for ever. Five blocks become four, and then that is the end of it too. Only the six rows with two or three blocks open the drawer.
@@ -120,10 +122,10 @@ With the finger on the sixth coin each row with four or six blocks stays shut fo
 | I pulled four times with all my might
 |     And had the old row back.
 |
-| Four blocks before, four blocks behind,
-|     I counted them again.
-| A number that may take a rest
-|     May rest till who knows when.
+| Four blocks before, four blocks again,
+|     I counted them with care.
+| A number that may stop to rest
+|     Can rest for ever there.
 :::
 
 ## The road so far
@@ -173,6 +175,6 @@ So they sat on the floor behind the machine and ate. Flaps, marbles, pegs, a bag
 
 ## History notes
 
-**The Bank of Oslo.** The coins of this tale come from the International Mathematical Olympiad of 2022, which was held in Oslo in Norway. In the paper the Bank of Oslo makes coins of aluminium (A) and of bronze (B). Marianne has $n$ coins of each kind in a row, and she moves the longest block that holds the $k$-th coin from the left to the left end, again and again. The paper shows four rows for $n=4$ and $k=4$: AABBBABA, BBBAAABA, AAABBBBA, BBBBAAAA. The task was to find all pairs $n$ and $k$ for which, from each start, the first $n$ coins are at some moment all of one kind. Our machine has $n=3$.
+**The Bank of Oslo.** The coins of this tale come from the International Mathematical Olympiad of 2022, which was held in Oslo in Norway. In the paper the Bank of Oslo makes coins of aluminium (A) and of bronze (B). Marianne has $n$ coins of each kind in a row, and she moves the longest block that holds the $k$-th coin from the left to the left end, again and again. The paper shows four rows for $n=4$ and $k=4$: AABBBABA, BBBAAABA, AAABBBBA, BBBBAAAA. The task was to find all pairs $n$ and $k$ for which, from each start, the first $n$ coins are at some moment all of one kind. Our gold and silver stand for A and B, and our machine has $n=3$.
 
 *Source: International Mathematical Olympiad, paper of the first day, 11 July 2022, Problem 1, imo-official.org.*
