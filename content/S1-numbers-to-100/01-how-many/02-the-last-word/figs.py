@@ -2,13 +2,10 @@
 
 The boats are data: BOATS has each boat once, and each count is a list of their names. The asserts compare them with the words of the tale.
 """
-from math import cos, pi, sin
-
 import kit
+from landing import BOATS, CREAM, DARK, INK, MAST, WOOD, boat, crown, foam, harbour
 from sheet import Sheet, both
 
-INK, CREAM, GOLD, WOOD, DARK = '#3b3a36', '#fffaf0', '#f2c230', '#b98f5e', '#8a6238'
-BOATS = dict(red='#cf4a3c', blue='#3f78b5', yellow='#edc03e', white='#ffffff', purple='#8161ab', pink='#ee9dba')
 NUMBER_WORDS = 'one two three four five six'.split()
 
 ROW = {name: (100 + 100 * i, 322) for i, name in enumerate(BOATS)}                 # at the landing, from the lighthouse to the oak
@@ -22,77 +19,6 @@ for count in (OLIVER, ALICE, MIDDLE):
     assert sorted(count) == sorted(BOATS)                                          # one word for each boat, no boat left out
 assert (OLIVER[-1], ALICE[-1], MIDDLE[-1]) == ('pink', 'red', 'yellow')            # the last word lands on three different boats
 assert set(ROW) == set(MIXED) == set(BOATS) and not set(ROW.values()) & set(MIXED.values())
-
-MAST = 84
-
-
-def emblem(name):
-    """Each sail has a sign, so that a child who mixes up two colours can still tell the boats apart."""
-    c = '#7d8790' if name == 'white' else BOATS[name]
-    return {
-        'red': f'<path d="M0 8 C-16 -4 -8 -14 0 -6 C8 -14 16 -4 0 8 Z" fill="{c}"/>',
-        'blue': f'<path d="M-11 0 C-5 -8 5 -8 9 0 C5 8 -5 8 -11 0 Z M7 0 L15 -6 V6 Z" fill="{c}"/><circle cx="-5" cy="-1.5" r="1.5" fill="#fff"/>',
-        'yellow': f'<circle r="6" fill="{c}"/>' + ''.join(f'<line x1="{8.5 * cos(k * pi / 4):.1f}" y1="{8.5 * sin(k * pi / 4):.1f}" x2="{12 * cos(k * pi / 4):.1f}" y2="{12 * sin(k * pi / 4):.1f}" '
-                                                          f'stroke="{c}" stroke-width="2.6" stroke-linecap="round"/>' for k in range(8)),
-        'white': f'<path d="M-11 -4 Q-5 -11 0 -2 Q5 -11 11 -4 Q5 -6 0 4 Q-5 -6 -11 -4 Z" fill="{c}"/>',
-        'purple': f'<path d="M3 -11 A11 11 0 1 0 9 7 A9 9 0 0 1 3 -11 Z" fill="{c}"/>',
-        'pink': ''.join(f'<circle cx="{6.5 * cos(k * 2 * pi / 5 - pi / 2):.1f}" cy="{6.5 * sin(k * 2 * pi / 5 - pi / 2):.1f}" r="4.6" fill="{c}"/>' for k in range(5)) + f'<circle r="3.4" fill="{GOLD}"/>',
-    }[name]
-
-
-def boat(name, x, y, turn=0):
-    """A boat with its water line at y. The top of the mast is at (x, y - MAST)."""
-    c, edge = BOATS[name], DARK if name != 'white' else '#7d8790'
-    return (f'<g transform="translate({x} {y}) rotate({turn})"><path d="M0 4 V{-MAST}" stroke="{DARK}" stroke-width="4" stroke-linecap="round"/>'
-            f'<path d="M4 -76 Q46 -46 36 -12 H4 Z" fill="{CREAM}" stroke="{edge}" stroke-width="1.5" stroke-linejoin="round"/>'
-            f'<path d="M-4 -66 Q-24 -36 -26 -12 H-4 Z" fill="{c}" stroke="{edge}" stroke-width="1.5" stroke-linejoin="round" opacity=".85"/>'
-            f'<g transform="translate(20 -33)">{emblem(name)}</g>'
-            f'<path d="M-42 -4 H42 Q36 22 22 22 H-22 Q-36 22 -42 -4 Z" fill="{c}" stroke="{edge}" stroke-width="2" stroke-linejoin="round"/>'
-            f'<path d="M-40 3 H40" stroke="#fff" stroke-width="2.5" opacity=".65"/></g>')
-
-
-def foam(x, y, w=52):
-    """A little water in front of a hull."""
-    return f'<path d="M{x - w} {y + 20} q{w / 4} -7 {w / 2} 0 t{w / 2} 0 t{w / 2} 0 t{w / 2} 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>'
-
-
-def crown(x, y, s=1.0, turn=0):
-    """The paper crown; (x, y) is the middle of its lower edge."""
-    return (f'<g transform="translate({x} {y}) rotate({turn}) scale({s})"><path d="M-19 0 L-23 -24 L-11 -12 L0 -30 L11 -12 L23 -24 L19 0 Z" fill="{GOLD}" stroke="{DARK}" stroke-width="2.4" stroke-linejoin="round"/>'
-            f'<path d="M-17 -5 H17" stroke="{DARK}" stroke-width="1.6" stroke-dasharray="4 3"/></g>')
-
-
-def harbour(s, sun=(590, 60), ends=True):
-    """Sky, hills, water and the landing. ends: the lighthouse at the left end and the oak at the right end."""
-    s.rect(0, 0, s.w, s.h, '#dff0f4')
-    s.add(f'<circle cx="{sun[0]}" cy="{sun[1]}" r="26" fill="#fbdc86"/>')
-    for x, y, k in ((250, 48, 1), (430, 76, .7)):
-        s.add(f'<g transform="translate({x} {y}) scale({k})" fill="#fff"><ellipse rx="44" ry="13"/><ellipse cx="-12" cy="-11" rx="20" ry="14"/><ellipse cx="14" cy="-9" rx="17" ry="11"/></g>')
-    s.path('M150 150 Q230 104 310 138 T470 132 T620 150 V160 H150 Z', fill='#c6d9c0')
-    s.rect(0, 148, s.w, s.h - 148, '#9dcbd8')
-    s.rect(0, 250, s.w, s.h - 250, '#8cc0d0')
-    for x, y in ((180, 208), (300, 222), (420, 206), (530, 224), (40, 236), (640, 232), (20, 380), (330, 404), (560, 410), (150, 408)):
-        if y < s.h - 6:
-            s.path(f'M{x} {y} q8 -6 16 0 t16 0', stroke='#fff', width=2.2, opacity=0, extra='stroke-linecap="round" stroke-opacity=".7"')
-    if ends:
-        s.path('M0 180 V122 Q60 104 118 160 L124 180 Z', fill='#a9c58f')
-        s.path('M700 180 V116 Q630 104 580 160 L574 180 Z', fill='#a9c58f')
-        s.path('M14 134 L20 44 H44 L50 134 Z', fill='#fff', stroke=INK, width=2)
-        s.path('M17.5 82 H46.5 L48 104 H16 Z', fill='#cf4a3c')
-        s.rect(20, 24, 24, 20, '#fbdc86', INK, 2)
-        s.path('M14 24 L32 6 L50 24 Z', fill='#cf4a3c', stroke=INK, width=2)
-        s.path('M652 138 Q658 100 650 78 H668 Q662 100 672 138 Z', fill=DARK)
-        for x, y, r in ((632, 62, 22), (684, 62, 24), (658, 38, 28), (658, 66, 22)):
-            s.dot(x, y, '#5f8f5b', r)
-        for x, y in ((640, 50), (672, 42), (660, 64), (684, 66)):
-            s.dot(x, y, '#7aa86f', 6)
-    s.rect(0, 172, s.w, 14, WOOD)
-    s.line(0, 172, s.w, 172, DARK, 2)
-    for x in range(20, s.w, 60):
-        s.line(x, 173, x, 186, DARK, 1.2)
-    for x in range(50, s.w, 150):
-        s.rect(x - 5, 186, 10, 20, DARK)
-
 
 def top(place):
     return place[0], place[1] - MAST
