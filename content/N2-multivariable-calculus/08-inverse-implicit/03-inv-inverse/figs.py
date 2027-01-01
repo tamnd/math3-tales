@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         semi=', ', onmoor='on the moor', numbers='the two numbers', hat='hat rock', stone='small stone', east='4 paces east', north='3 paces north', five='5 paces',
         first='first', second='second', table='table of slopes', back='turned round', disc='56 paces', big='at most 0.625', eastaxis='east', northaxis='north',
-        factor='factor', away='paces from the hat rock', pole='the pole', half='one half', magnify='10 times as large', bent='in the picture', straight='calculated back',
+        factor='factor', away='paces from the hat rock', pole='the pole', half='one half', magnify='40 times as large', bent='in the picture', straight='calculated back',
         loop=[('Stand', 'at a place'), ('Read', 'its numbers'), ('Compare', 'with the wanted ones'), ('Turn round', 'always the same table'), ('Go', 'and begin again')],
         end='difference 0: this is the place',
         titles=['Left a step of 4 paces east and 3 paces north, right the change 0.05 and 0.1 of the two numbers, with arrows between them',
@@ -20,9 +20,9 @@ TEXT = {
                 'Left a square grid with bent lines like a barrel, right a straight grid',
                 'A ring of five steps: stand, read, compare, turn round, go']),
     'vi': dict(
-        semi='; ', onmoor='trên bãi đá', numbers='hai con số', hat='đá có mũ', stone='hòn đá nhỏ', east='4 bước về đông', north='3 bước về bắc', five='5 bước',
+        semi='; ', onmoor='trên bãi đá', numbers='hai số ấy', hat='đá có mũ', stone='hòn đá nhỏ', east='4 bước về đông', north='3 bước về bắc', five='5 bước',
         first='số thứ nhất', second='số thứ hai', table='bảng độ dốc', back='lật ngược lại', disc='56 bước', big='nhiều nhất 0,625', eastaxis='đông', northaxis='bắc',
-        factor='hệ số', away='số bước từ đá có mũ', pole='cái cọc', half='một nửa', magnify='phóng to 10 lần', bent='trong ảnh', straight='tính ngược lại',
+        factor='hệ số', away='số bước từ đá có mũ', pole='cái cọc', half='một nửa', magnify='phóng to 40 lần', bent='trong ảnh', straight='tính ngược lại',
         loop=[('Đứng', 'ở một chỗ'), ('Đọc', 'hai số ở đó'), ('So', 'với hai số mình muốn'), ('Lật ngược', 'luôn cùng một bảng'), ('Đi', 'rồi làm lại từ đầu')],
         end='chênh lệch bằng 0: đúng chỗ rồi',
         titles=['Bên trái đoạn đi 4 bước về đông và 3 bước về bắc, bên phải độ thay đổi 0,05 và 0,1 của hai số, có mũi tên nối hai bên',
@@ -81,8 +81,12 @@ def steps(t, num):
     s = Sheet(700, 400)
     s.text(170, 28, t['onmoor'], bold=True)
     s.text(530, 28, t['numbers'], bold=True)
-    p = s.plane(64, 356, 180, (0, 1), (0, 1), num=num, names=('', ''), step=1)
-    w = s.plane(400, 356, 180, (0, 1), (0, 1), num=num, names=('', ''), step=1)
+    p = s.plane(64, 356, 180, (0, 1), (0, 1), num=num, names=('', ''), step=1, numbers=False)
+    w = s.plane(400, 356, 180, (0, 1), (0, 1), num=num, names=('', ''), step=1, numbers=False)
+    for x in (64, 400):
+        s.text(x, 388, 0, GREY, size=15)
+        s.text(x + 180, 388, 1, GREY, size=15)
+        s.text(x - 12, 181, 1, GREY, at='end', size=15)
     for q, c, r in ((p, (1, .5), RADIUS), (w, (.75, 1), WIDE)):
         x, y = q(*c)
         s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 180:.1f}" fill="{BLUE}" fill-opacity=".12" stroke="{BLUE}" stroke-width="2"/>')
@@ -97,15 +101,15 @@ def steps(t, num):
         for a in path[:3]:
             s.dot(*q(*a), INK, 4)
     s.text(p(1, .5)[0] + 10, p(1, .5)[1] + 20, t['hat'], at='start', size=15)
-    s.rect(20, 46, 150, 116, '#fff', ORANGE, 1.5, 4)
-    zoom = [(38 + (float(x) - .993) * 2400, 142 - (float(y) - .7275) * 2400) for x, y in TRY[1:5]]
+    s.rect(20, 38, 150, 110, '#fff', ORANGE, 1.5, 4)
+    zoom = [(38 + (float(x) - .995) * 3400, 128 - (float(y) - .73) * 3400) for x, y in TRY[1:4]]
     for a, b in zip(zoom, zoom[1:], strict=False):
         s.arrow(*a, *b, INK, 2, head=8)
     for a in zoom[:3]:
         s.dot(*a, INK, 4)
-    cross(s, 38 + (goal[0] - .993) * 2400, 142 - (goal[1] - .7275) * 2400, 5)
-    s.line(170, 162, *p(.99, .77), ORANGE, 1.2, '4 4')
-    s.text(160, 64, '13 ×', ORANGE, at='end', size=14)
+    cross(s, 38 + (goal[0] - .995) * 3400, 128 - (goal[1] - .73) * 3400, 5)
+    s.line(170, 148, *p(.99, .77), ORANGE, 1.2, '4 4')
+    s.text(160, 56, '19 ×', ORANGE, at='end', size=14)
     a = -2.5
     for q, c, r, word in ((p, (1, .5), RADIUS, t['disc']), (w, (.75, 1), WIDE, t['big'])):
         e = (c[0] + r * cos(a), c[1] + r * sin(a))
@@ -145,29 +149,35 @@ def grows(t, num):
 
 def trembling(t, num):
     s = Sheet(700, 330)
-    for x0, unit, k in ((200, 470, .1), (530, 4700, .01)):
-        y0, n = 168, 1500
-        if k == .01:
-            s.rect(x0 - 150, 30, 300, 276, '#fbf7ee', PALE, 1)
-        s.line(x0 - 146, y0, x0 + 146, y0, GREY, 1.5)
-        s.line(x0, 34, x0, 302, GREY, 1.5)
-        reach = 134 / unit
-        points = [(-reach + 2 * reach * i / n) for i in range(n + 1)]
-        s.curve([(x0 + a * unit, y0 - wobble(a) * unit) for a in points if abs(wobble(a) * unit) < 134], BLUE, 2.2)
-        for a in (-2 * k, 2 * k):
-            s.line(x0 + a * unit, y0 - 4, x0 + a * unit, y0 + 4, GREY, 1.5)
-            s.text(x0 + a * unit, y0 + 20, num(a), GREY, size=14)
-            s.line(x0 - 4, y0 - a * unit, x0 + 4, y0 - a * unit, GREY, 1.5)
-        s.dot(x0, y0, INK, 4)
-    level, x0, unit = .15, 200, 470
-    s.line(x0 + .07 * unit, 168 - level * unit, x0 + .3 * unit, 168 - level * unit, ORANGE, 2.5, '5 3')
+    x0, y0, unit, n = 200, 168, 470, 1500
+    s.line(x0 - 146, y0, x0 + 146, y0, GREY, 1.5)
+    s.line(x0, 34, x0, 302, GREY, 1.5)
+    reach = 134 / unit
+    points = [(-reach + 2 * reach * i / n) for i in range(n + 1)]
+    s.curve([(x0 + a * unit, y0 - wobble(a) * unit) for a in points if abs(wobble(a) * unit) < 134], BLUE, 2.2)
+    for a in (-.2, .2):
+        s.line(x0 + a * unit, y0 - 4, x0 + a * unit, y0 + 4, GREY, 1.5)
+        s.text(x0 + a * unit, y0 + 20, num(a), GREY, size=14)
+        s.line(x0 - 4, y0 - a * unit, x0 + 4, y0 - a * unit, GREY, 1.5)
+    s.dot(x0, y0, INK, 4)
+    level = .15
+    s.line(x0 + .07 * unit, y0 - level * unit, x0 + .3 * unit, y0 - level * unit, ORANGE, 2.5, '5 3')
     at = [a / 1e4 for a in range(700, 3000) if (wobble(a / 1e4) - level) * (wobble((a + 1) / 1e4) - level) < 0]
     for a in at:
-        s.dot(x0 + a * unit, 168 - level * unit, ORANGE, 4.5)
+        s.dot(x0 + a * unit, y0 - level * unit, ORANGE, 4.5)
     assert len(at) == 3, at
-    s.rect(200 - 15, 168 - 14, 30, 28, 'none', ORANGE, 2)
-    s.line(215, 154, 380, 30, ORANGE, 1.2, '4 4')
-    s.line(215, 182, 380, 306, ORANGE, 1.2, '4 4')
+    # the piece from 0.0205 to 0.0345, forty times as large
+    mid, big, half = .0275, 40 * unit, 132
+    c, d, r = x0 + mid * unit, y0 - mid * unit, half / 40 + 1.5
+    s.rect(c - r, d - r, 2 * r, 2 * r, 'none', ORANGE, 2)
+    s.rect(530 - half, 30, 2 * half, 2 * half, '#fbf7ee', ORANGE, 1.5)
+    s.line(c + r, d - r, 530 - half, 30, ORANGE, 1.2, '4 4')
+    s.line(c + r, d + r, 530 - half, 30 + 2 * half, ORANGE, 1.2, '4 4')
+    points = [mid + (2 * i / n - 1) * half / big for i in range(n + 1)]
+    s.curve([(530 + (a - mid) * big, 162 - (wobble(a) - mid) * big) for a in points if abs(wobble(a) - mid) * big < half], BLUE, 2.5)
+    for a in (.022, .028, .034):
+        s.line(530 + (a - mid) * big, 290, 530 + (a - mid) * big, 298, GREY, 1.5)
+        s.text(530 + (a - mid) * big, 316, num(a, 3), GREY, size=14)
     s.text(530, 22, t['magnify'], ORANGE, size=15)
     return s
 
