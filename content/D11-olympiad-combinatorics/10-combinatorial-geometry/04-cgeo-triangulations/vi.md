@@ -108,7 +108,7 @@ Dấu hiệu để nhận ra cách này là một hình có nhiều góc và m�
 | Phòng kia ngoặt lắm góc tường,
 | Dây căng chín sợi, đủ đường cắt ngang.
 | Mười hình ba góc xếp hàng,
-| Không thừa một mảnh, không mang mảnh nào.
+| Không thừa, không thiếu, rõ ràng biết bao.
 |
 | Đỏ xanh vàng, ba lọ cao,
 | Mỗi hình đủ cả, góc nào màu riêng.
