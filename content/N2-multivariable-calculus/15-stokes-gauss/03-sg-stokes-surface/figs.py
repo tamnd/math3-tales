@@ -8,7 +8,7 @@ from sums import PIECES, TOGETHER, band, half
 TEXT = {
     'en': dict(
         seam='seam', flat='flat', bell='bell', sock='bell, hanging', half='half ball', hoop='hoop', each='through each net: π', east='east', north='north', west='west', south='south', unit='in quarters of π',
-        up='half ball', down='flat net', out='both arrows point outwards', plain='no twist', twist='half twist', again='square 1 again', fits='opposite: it fits', fails='the same way: it does not fit', two='two edges', one='one edge, twice round', hole='hole',
+        up='half ball', down='flat net', out='both arrows point outwards', plain='no twist', twist='half twist', again='square 1 again', over='square 1 again, back up', fits='opposite: it fits', fails='the same way: it does not fit', two='two edges', one='one edge, twice round', hole='hole',
         road=[('Four nets', 'one hoop, one number'), ('Four pieces', 'each seam twice'), ('The closed bag', 'no hoop, so 0'),
               ('The last seam', 'a half twist'), ('Two belts', '0 and 4π round the hole'), ('The skin', 'what does it tell?')],
         titles=['Oliver stands in a bag of a half ball and a flat net, with the seam along the old hoop. The cat sits outside',
@@ -19,9 +19,9 @@ TEXT = {
                 'A flat belt round the hole with two edges walked in opposite directions, and a belt with a half twist with one edge',
                 'Six boxes: four nets, four pieces, the closed bag, the last seam, two belts, the skin']),
     'vi': dict(
-        seam='đường khâu', flat='phẳng', bell='chuông', sock='chuông thõng xuống', half='nửa quả cầu', hoop='vành', each='qua mỗi tấm lưới: π', east='đông', north='bắc', west='tây', south='nam', unit='đơn vị: một phần tư của π',
-        up='nửa quả cầu', down='tấm phẳng', out='cả hai mũi tên đều chỉ ra ngoài', plain='không xoắn', twist='xoắn nửa vòng', again='lại là ô 1', fits='ngược chiều: khớp', fails='cùng chiều: không khớp', two='hai mép', one='một mép, đi hai vòng', hole='lỗ',
-        road=[('Bốn tấm lưới', 'một vành, một con số'), ('Bốn mảnh', 'đường khâu nào cũng hai lần'), ('Cái túi kín', 'không có vành nên bằng 0'),
+        seam='đường khâu', flat='tấm phẳng', bell='chuông', sock='chuông thõng xuống', half='nửa quả cầu', hoop='vành', each='qua mỗi tấm lưới: π', east='đông', north='bắc', west='tây', south='nam', unit='đơn vị: một phần tư của π',
+        up='nửa quả cầu', down='tấm phẳng', out='cả hai mũi tên đều chỉ ra ngoài', plain='không xoắn', twist='xoắn nửa vòng', again='lại là ô 1', over='lại là ô 1, mặt sau', fits='ngược chiều: khớp', fails='cùng chiều: không khớp', two='hai mép', one='một mép, đi hai vòng', hole='lỗ',
+        road=[('Bốn tấm lưới', 'một vành, một con số'), ('Bốn mảnh', 'mỗi đường khâu hai lần'), ('Cái túi kín', 'không có vành nên bằng 0'),
               ('Đường khâu cuối', 'xoắn nửa vòng'), ('Hai thắt lưng', '0 và 4π quanh lỗ'), ('Lớp vỏ', 'nó nói được gì?')],
         titles=['Oliver đứng trong cái túi gồm nửa quả cầu và tấm lưới phẳng, đường khâu chạy theo cái vành cũ. Con mèo ngồi ở ngoài',
                 'Nhìn từ bên cạnh: tấm phẳng, quả chuông dựng đứng, quả chuông thõng xuống và nửa quả cầu cùng kết thúc ở một cái vành. Qua mỗi tấm đều là π',
@@ -69,8 +69,11 @@ def globe(s, q, colour=GREY, width=1.3, lift=0):
 
 def sewn(t, num):
     s = Sheet(700, 330)
-    s.line(20, 306, 680, 306, INK, 2)
     x0, y0, R = 300, 290, 190
+    s.add(kit.person('oliver', x0 - 20, 362, 1.7, 1, 62)), s.rect(x0 - 70, 288, 100, 42, '#ffffff', None)
+    for a, b in ((-1, 1), (1, -1)):
+        s.curve([(x0 - 20 + 12 * a, 284), (x0 - 20 + 52 * a, 290), (x0 - 20 + 14 * b, 299)], '#4a4a55', 12)
+    s.line(20, 306, 680, 306, INK, 2)
     for f in (-1, -.72, -.38, 0, .38, .72, 1):
         s.curve([(x0 + f * R * sin(k * pi / 40), y0 - R * cos(k * pi / 40)) for k in range(21)], GREY, 1.3 if abs(f) < 1 else 2)
     for a in (25, 48, 70):
@@ -81,10 +84,10 @@ def sewn(t, num):
     for a in CIRCLE[:-1:2]:
         x, y = x0 + R * cos(a), y0 - R * .1 * sin(a)
         s.line(x - 4, y - 6, x + 4, y + 6, ORANGE, 2.5)
-    s.add(kit.person('oliver', x0 - 20, 296, 1.15, 1, 70), kit.cat(590, 306, 1, INK, -1))
+    s.add(kit.cat(590, 306, 1, INK, -1))
     s.text(530, 226, t['seam'], at='start', bold=True), s.line(526, 230, x0 + R + 4, y0 - 6, GREY, 1.3)
     s.text(478, 126, t['half'], at='start', size=15), s.line(474, 126, x0 + R * sin(radians(52)) + 6, y0 - R * cos(radians(52)), GREY, 1.3)
-    s.text(60, 250, t['flat'], at='start', size=15), s.line(108, 254, x0 - R + 50, y0 + 2, GREY, 1.3)
+    s.text(30, 240, t['down'], at='start', size=15), s.line(84, 248, x0 - R + 40, y0 + 2, GREY, 1.3)
     return s
 
 
@@ -171,10 +174,10 @@ def strips(t, num):
         s.text(x0, y0 - 16, word, at='start', bold=True)
         for k in range(6):
             x = x0 + k * w
-            s.rect(x, y0, w, w, SAND if k < 5 else '#ffffff', GREY, 1.5, opacity=1)
+            s.rect(x, y0, w, w, SAND if k < 5 else '#dbe6f1' if row else '#ffffff', GREY, 1.5, opacity=1)
             loop(s, x, y0, w, k < 5 or not row, BLUE if k < 5 else GREY)
             s.text(x + w / 2, y0 + w / 2 + 6, k % 5 + 1, bold=True)
-        s.text(x0 + 5.5 * w, y0 - 16, t['again'], size=14)
+        s.text(x0 + 5 * w, y0 - 16, t['over'] if row else t['again'], at='start', size=14)
         x = x0 + 5 * w
         s.line(x, y0 - 4, x, y0 + w + 4, ORANGE, 5)
         s.line(x, y0 + w + 8, x, y0 + w + 16, ORANGE, 2), s.text(x, y0 + w + 34, t['fails'] if row else t['fits'], size=15, bold=bool(row))
@@ -184,7 +187,7 @@ def strips(t, num):
 def belts(t, num):
     s = Sheet(700, 320)
     for k, (x0, word, edge) in enumerate(((180, t['plain'], t['two']), (520, t['twist'], t['one']))):
-        q = Space(x0, 172, 58, az=28, el=32)
+        q = Space(x0, 180, 58, az=28, el=32)
         s.text(x0, 24, word, bold=True), s.text(x0, 306, edge, size=15)
 
         def near(p, q=q):
@@ -195,7 +198,7 @@ def belts(t, num):
             a, b = 2 * pi * i / n, 2 * pi * (i + 1) / n
             quad = [band(a, -.5, k), band(b, -.5, k), band(b, .5, k), band(a, .5, k)]
             parts.append((sum(map(near, quad)) / 4, [q(*p) for p in quad], [(q(*quad[0]), q(*quad[1])), (q(*quad[3]), q(*quad[2]))], i))
-        pole = [(near((0, 0, z)), q(0, 0, z), q(0, 0, z + .1)) for z in (c / 10 for c in range(-16, 18))]
+        pole = [(near((0, 0, z)), q(0, 0, z), q(0, 0, z + .1)) for z in (c / 10 for c in range(-16, 26))]
         items = [(d, 0, (quad, edges, i)) for d, quad, edges, i in parts] + [(d, 1, (u, v, j)) for j, (d, u, v) in enumerate(pole)]
         for _, kind, what in sorted(items, key=lambda item: item[0]):
             if kind:
@@ -203,7 +206,8 @@ def belts(t, num):
                     s.line(*what[0], *what[1], INK, 2.5)
                 continue
             quad, edges, i = what
-            s.poly(quad, SAND, PALE, .8)
+            side = sum(quad[c][0] * quad[(c + 1) % 4][1] - quad[(c + 1) % 4][0] * quad[c][1] for c in range(4))
+            s.poly(quad, SAND if side > 0 else '#dbe6f1', PALE, .8)
             for j, (u, v) in enumerate(edges):
                 colour = ORANGE if k or j else BLUE
                 s.line(*u, *v, colour, 3.5)
@@ -214,7 +218,7 @@ def belts(t, num):
                 size = hypot(w[0] - u[0], w[1] - u[1])
                 c, d = (w[0] - u[0]) / size * 15, (w[1] - u[1]) / size * 15
                 s.poly([(u[0] + c, u[1] + d), (u[0] - .5 * d, u[1] + .5 * c), (u[0] + .5 * d, u[1] - .5 * c)], ORANGE if k or v > 0 else BLUE)
-        s.text(q(0, 0, 1.7)[0] + 10, q(0, 0, 1.7)[1] + 6, t['hole'], at='start', size=14)
+        s.text(q(0, 0, 2.4)[0] + 10, q(0, 0, 2.4)[1] + 6, t['hole'], at='start', size=14)
     return s
 
 

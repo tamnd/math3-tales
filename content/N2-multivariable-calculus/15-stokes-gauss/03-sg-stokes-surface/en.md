@@ -9,17 +9,17 @@ Oliver had sewn himself into a bag, and he had done it carefully.
 
 He had found two nets in the hut of the stream warden. One was flat, and the other was a half ball, and both fitted the same hoop. So he laid the flat one on the kitchen floor, pulled the half ball over his head, and sewed the two together all along the hoop. He did it from the inside, because there one can hold the needle better. The seam was small and even. When he had tied the last knot, he looked for the way out.
 
-While he waited for somebody to find the scissors, he asked how much the water would turn through his bag if one hung it in the stream. He thought that he knew. Through the half ball it is $\pi$, through the flat net it is $\pi$, so through the bag it must be $2\pi$.
+While he waited for somebody to find the scissors, he thought about labels. In the last tale the labels of all meshes together gave the flow of the curl through a net. How large would this sum be for his bag, if one hung it in the stream? The warden had found $\pi$ for the half ball and $\pi$ for the flat net. So for the bag, he thought, it must be $2\pi$.
 
-![Figure 1. Oliver's bag. The half ball is above him, the flat net is under him, and the seam runs along the old hoop.](figs/01-en.svg)
+![Figure 1. Oliver sits in his bag. The half ball is above him, the flat net is under him, and the seam runs along the old hoop.](figs/01-en.svg)
 
 To see what was wrong with this, we go back to the evening before.
 
 ## Four nets for one hoop
 
-It had begun with the bell net, which had slipped through its hoop and hung down like a sock. The warden had then tried everything that fits on a hoop of one metre, always at the same place of the stream, in the field $\mathbf F=(z,x,y)$ with the curl $(1,1,1)$. She chose the upper side each time, so the arrow $\mathbf n$ pointed upwards. That means on each of these nets a walk round the hoop against the clock, as seen from above. The curl through each net was taken from the labels at the meshes, for very fine nets.
+It had begun with the bell net of the last tale, when the knot gave way and it hung down through its hoop like a sock. The warden had then tried everything that fits on a hoop of one metre, always at the same place of the stream, in the field $\mathbf F=(z,x,y)$ with the curl $(1,1,1)$. She chose the upper side each time, so the arrow $\mathbf n$ pointed upwards. That means on each of these nets a walk round the hoop against the clock, as seen from above. The curl through each net was taken from the labels at the meshes, for very fine nets.
 
-| Net on the hoop | Area in square metres | Lowest and highest place | Curl through the net |
+| Net on the hoop | Area in square metres | Lowest and highest place | Flow of the curl |
 |---|---:|---:|---:|
 | flat | $3.14$ | $0$ and $0$ | $\pi$ |
 | bell, standing | $5.33$ | $0$ and $1$ | $\pi$ |
@@ -34,13 +34,15 @@ This is useful when the net that one has is difficult and another net on the sam
 
 $$(x-x,\ y-y,\ (z+1)-z)=(0,0,1).$$
 
-How much of it goes through the half ball? Nobody has to calculate on a ball. Through the flat net it is $1$ times the area, $\pi$, so through the half ball it is $\pi$ too. But look first whether the field is good on both nets. In the pond with the hole it is not, and there this exchange is not allowed.
+How large is its flow through the half ball? Nobody has to calculate on a ball. Through the flat net it is $1$ times the area, $\pi$, so through the half ball it is $\pi$ too. But look first whether the field is good on both nets. In the pond with the hole it is not, and there this exchange is not allowed.
 
 ## Four pieces from an envelope
 
 There is a gap in this. In the last tale the law was for one piece of net that can be laid out as one rectangle. The half ball had come from Edmund & Sons by post, in an envelope, as four pieces with the remark that assembling them was a pleasure. Each piece is a quarter of it and has three threads as its edge: a quarter of the hoop, one seam up to the top, and another seam down again.
 
-The water along each thread can be worked out as in the last tale. We count in quarters of $\pi$, so $1$ means $\frac\pi4$. Each quarter of the hoop gives $1$. Walking up from the hoop to the top, the seam in the east gives $-1$, the seam in the north $+1$, the seam in the west $+1$ and the seam in the south $-1$. Walking down, it is the opposite number.
+Take the seam in the east and walk it up from the hoop to the top. It is a quarter of a circle. At the angle $a$ above the hoop the place is $(\cos a,0,\sin a)$, and one walks in the direction $(-\sin a,0,\cos a)$. The water there is $(z,x,y)=(\sin a,\cos a,0)$, so along the way it is $-\sin^2a$. From $0$ to a right angle the average of $\sin^2a$ is $\frac12$, and the way is $\frac\pi2$ long. So this seam gives $-\frac12\cdot\frac\pi2=-\frac\pi4$.
+
+The other threads go the same way. We count in quarters of $\pi$, so the seam in the east is $-1$. The seams in the north and in the west give $+1$ on the way up, the seam in the south gives $-1$, and each quarter of the hoop gives $+1$. Walking down, a seam gives the opposite number.
 
 | Piece | Hoop | Seam up | Seam down | Together |
 |---|---:|---:|---:|---:|
@@ -54,7 +56,7 @@ The water along each thread can be worked out as in the last tale. We count in q
 
 The last line says it. Every seam stands in the table twice, with opposite signs, and only the hoop is left: $4$ quarters of $\pi$, which is $\pi$.
 
-Alice did not quite believe a table that came out so well, and looked for a second way to the numbers $3,1,-1,1$. For the curl $(1,1,1)$ one only has to add the shadows of a piece as seen from the east, from the north and from above, with a minus where the light falls on the back. Each of the four pieces has the same three shadows, quarters of a disc with the area $\frac\pi4$. Piece 1 looks to the east, to the north and upwards, so it gets $1+1+1=3$. Piece 3 looks to the west, to the south and upwards, so it gets $-1-1+1=-1$. It agreed.
+Alice did not quite believe a table that came out so well, and looked for a second way to the numbers $3,1,-1,1$. Here the curl is $(1,1,1)$ at every place. So one only has to look at a piece from the east, from the north and from above, and add the areas of the three shadows. A shadow counts plus if the arrows $\mathbf n$ point towards the one who looks, and minus if they point away. Each shadow is a quarter of a disc, with the area $\frac\pi4$. The arrows of piece 1 point to the east, to the north and upwards, which makes $1+1+1=3$. Those of piece 3 point to the west, to the south and upwards, which makes $-1-1+1=-1$. It agreed. With a curl that changes from place to place, this short way is not open.
 
 So the law holds for every net that is sewn from such pieces, if on each seam the two walks run in opposite directions. That means that the arrows $\mathbf n$ of neighbours stand on the same side of the cloth. Can every decent net be cut into such pieces? For the nets in this chapter we can see the cuts. For all others we take it on trust here. The proof needs the tools of a later volume, G4.
 
@@ -66,7 +68,7 @@ Now to Oliver. In his bag the hoop is a seam as well. For the half ball with $\m
 
 The half ball gives $\pi$ and the flat net gives $-\pi$. Together that is $0$. When Oliver had added $\pi+\pi$, he had counted one net from outside and the other from inside.
 
-And it does not depend on his bag. A closed bag has seams only, whatever pieces it is made of, and each seam falls out. So the curl of every good field through every closed bag is $0$. A mesh may give much, but the other meshes take it back.
+And it does not depend on his bag. A closed bag has seams only, whatever pieces it is made of, and each seam falls out. So for every good field the flow of its curl through a closed bag is $0$.
 
 ::: {.verse}
 **No Way Out**
@@ -74,7 +76,7 @@ And it does not depend on his bag. A closed bag has seams only, whatever pieces 
 | He sewed the net from end to end,
 |     He sewed it tight and neat,
 | And when the final knot was tied,
-|     He could not move his feet.
+|     His work was quite complete.
 |
 | He looked about him for an edge,
 |     And then he looked once more.
@@ -84,7 +86,7 @@ And it does not depend on his bag. A closed bag has seams only, whatever pieces 
 
 ## The last seam
 
-When he was free again, Oliver wanted to make something without any danger. There were five square nets left. He sewed them one after the other into a strip and closed the strip to a belt for Euclid. Euclid turned round once while he did it, and so the strip was closed with a half twist.
+When he was free again, Oliver wanted to make something without any danger. There were five square nets left. He sewed them one after the other into a strip, which was to be a belt for Euclid. While he threaded the needle for the last seam, Euclid lay down on the end of the strip, rolled over on his other side and took the net with him. So the last square lay with its back up, and the belt was closed with a half twist.
 
 Alice drew the walks on it. She began with one square, against the clock, and gave each next square the walk that is opposite on the common seam. That went well four times. At the fifth seam, where the last square meets the first, both walks ran in the same direction.
 
@@ -99,15 +101,15 @@ That this is more than a question of words, one can see at the pond with the hol
 | no twist | two | $2\pi-2\pi=0$ | $0$ |
 | half twist | one, twice round | $4\pi$ | $0$ |
 
-![Figure 6. The two belts round the hole. With a half twist there is only one edge, and one comes back to the start after two rounds.](figs/06-en.svg)
+![Figure 6. The two belts round the hole. Where the belt is blue, we see its back. With a half twist there is only one edge, and one comes back to the start after two rounds.](figs/06-en.svg)
 
-If one used the law without looking for two sides, it would say here that $4\pi$ is $0$.
+Somebody who used the theorem here without looking for two sides would get $4\pi=0$.
 
 ## The road so far
 
 ![Figure 7. From four nets on one hoop to a belt without sides.](figs/07-en.svg)
 
-Euclid did not wear the belt. But he liked the bag, and so the warden mended it, this time from outside. Then she hung it in the stream to see whether the seam would hold. The curl has nothing to say about it, because for a closed bag the sum is always $0$. Yet the water itself goes in and out through all the meshes. If the bag has no hoop any more, what can its skin tell about what is inside?
+Euclid did not wear the belt. But he liked the bag, and so the warden mended it, this time from outside. Then she hung it in the stream to see whether the seam would hold. Of the curl one knew the answer before, for through a closed bag its flow is $0$. But the water itself goes in and out through all the meshes. What can such a skin tell about the inside?
 
 ## The mathematical secret
 
@@ -115,7 +117,7 @@ Euclid did not wear the belt. But he liked the bag, and so the warden mended it,
 >
 > **Stokes's theorem:** $$\oint_{\partial S}\mathbf F\cdot d\mathbf r=\iint_S\operatorname{curl}\mathbf F\cdot\mathbf n\,dS.$$
 >
-> **Same edge, same number:** two nets with the same edge, walked in the same direction, have the same curl through them.
+> **Same edge, same number:** if two such nets have the same edge, walked in the same direction, and $\mathbf F$ is good in this way on both of them, then the flow of its curl is the same through both.
 >
 > **No edge, no sum:** for a closed net, $\iint_S\operatorname{curl}\mathbf F\cdot\mathbf n\,dS=0$.
 >
@@ -135,7 +137,7 @@ The edge $\partial S$ may consist of several closed curves, as in the belt. Then
 ## Think about it
 
 1. Somebody bends the hoop. Its height is now sometimes above $0$ and sometimes below, but seen from straight above it is still the round circle with radius $1$. What is the sum along it in the field below the mill, whose curl is $(0,0,1)$?
-2. From a closed bag in some good field one cuts out a small lid. The curl through the lid, counted outwards, is $0.3$. How much goes outwards through the rest of the bag, and how do the two walks round the cut belong to it?
+2. From a closed bag in some good field one cuts out a small lid. The flow of the curl through the lid, counted outwards, is $0.3$. What is it through the rest of the bag, and in which directions does one walk round the cut for the two parts?
 3. Oliver closes a strip of five squares after turning its end by a whole turn, so two half twists. Do all five seams fit?
 
 ::: {.answers}
@@ -144,6 +146,6 @@ The edge $\partial S$ may consist of several closed curves, as in the belt. Then
 
 ## History notes
 
-**Twice in one year.** In 1858 August Möbius studied a question about solids with flat faces, which the Academy in Paris had asked. On the way he found surfaces with only one side. He wrote about them for the Academy, but the text was discovered only after his death. In the same year, and without knowing of it, Johann Benedict Listing in Göttingen found the same band. Listing was first by the date of the discovery as well as of the printing. Still the band is named after Möbius. Another word of Listing's has stayed: in a letter of 1836 he called his new subject "topology".
+**Twice in one year.** In 1858 August Möbius studied a question about solids with flat faces, which the Academy in Paris had asked. On the way he found surfaces with only one side. He wrote about them for the Academy, but the text was discovered only after his death. In the same year Johann Benedict Listing in Göttingen found the band as well, and neither of them knew of the other. Listing was a little earlier, and he was also the first to print it. Still it is named after Möbius. Another word of Listing's has stayed: in a letter of 1836 he called his new subject "topology".
 
 *Source: J. J. O'Connor and E. F. Robertson, "August Ferdinand Möbius" and "Johann Benedict Listing", MacTutor History of Mathematics.*
