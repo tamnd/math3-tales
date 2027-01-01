@@ -21,11 +21,11 @@ $$A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\qquad B=\begin{pmatrix}1&-2\\1&-1\end{
 | Two beats make | $(-a,-b)$ | $(-a,-b)$ |
 | Shortest recipe | $x^2+1$ | $x^2+1$ |
 
-The left machine is the quarter turn. The right one goes from $(1,0)$ to $(1,1)$ and on to $(-1,0)$. That does not look like a turn, and yet two beats change every sign here, too. For both $x^2+1$ is the recipe, and with real numbers it cannot be split. So at home neither of them has a stair or a diagonal plate. Abroad both have one, with $i$ and $-i$ on the diagonal. Therefore, said Oliver, they are one machine abroad, and the key must contain $i$, or else where would the $i$ come from?
+The left machine is the quarter turn. The right one goes from $(1,0)$ to $(1,1)$ and on to $(-1,0)$. That does not look like a turn, and yet two beats change every sign here, too. For both $x^2+1$ is the recipe, and with real numbers it cannot be split. So at home neither of them has a stair or a diagonal plate. Abroad both have one, and it is the same for both, with $i$ and $-i$ on the diagonal. Two machines with the same plate are one machine, said Oliver, so these two are one machine abroad, and the key must contain $i$, or else where would the $i$ come from?
 
 ![Figure 2. Two beats of each machine, starting from (1, 0). After two beats both show (−1, 0).](figs/02-en.svg)
 
-His key had the columns $(1,\,i)$ and $(1-2i,\,1-i)$. The second is what the right machine makes out of the first in one beat. We recall the rule of the door: a key $S$ turns if $SA=BS$, and it opens if in addition it loses nothing, so if its determinant is not $0$. Oliver's key turns, and its determinant is $(1-i)-i\,(1-2i)=-1-2i$. That is not $0$. Abroad there is nothing wrong with it.
+The rule of the door is the old one. A key $S$ turns if $SA=BS$, and it opens if in addition it loses nothing, so if its determinant is not $0$. Oliver's key had the columns $(1,\,i)$ and $(1-2i,\,1-i)$. The second is what the right machine makes out of the first in one beat. This key turns, and its determinant is $(1-i)-i\,(1-2i)=-1-2i$. That is not $0$. Abroad there is nothing wrong with it.
 
 ## The key in two halves
 
@@ -63,13 +63,13 @@ A fair question. Take a machine that doubles dial 1 and triples dial 2, and hang
 
 $$S_1=\begin{pmatrix}1&0\\0&0\end{pmatrix}\qquad S_2=\begin{pmatrix}0&0\\0&1\end{pmatrix}$$
 
-Both of them turn. But the first forgets dial 2, and the second forgets dial 1. Two halves, both broken. What would you do with them?
+Both of them turn. But the first forgets dial 2, and the second forgets dial 1. So neither of them opens the door. What would you do with them?
 
 Alice put them together again, but without the $i$. She took the first half and added $t$ times the second, with a real number $t$. Since each half turns, such a mixture turns too. Its determinant is $t$. So with $t=1$ one gets the key with $1$ and $1$, and any other $t$ will do as well, but not $0$.
 
 Can it happen that no $t$ works at all? The determinant of $S_1+t\,S_2$ is a polynomial in $t$. For $t=i$ it is not $0$, for there it is the determinant of the foreign key. So it is not the polynomial $0$, and a polynomial that is not $0$ has only a few roots, at most as many as its degree. The real numbers are many more. So some real $t$ is left, and it gives a key for home. For the plates on the door the polynomial is $(1-t)^2+t^2$, and it has no real root at all.
 
-![Figure 4. The determinant of the mixture for the pair on the door and for the broken halves. On the second curve only t = 0 gives a bad key.](figs/04-en.svg)
+![Figure 4. The determinant of the mixture for the pair on the door and for the broken halves. For the broken halves it is a straight line, and only t = 0 gives a bad key.](figs/04-en.svg)
 
 ## The list stays at home
 
@@ -84,10 +84,10 @@ The rest is a short chain. If two plates have a key abroad, they have the same l
 | Label of $A$ and of $B$ | $x^2+1$ | $x^2+1$ |
 | Shortest recipe | $x^2+1$ | $x^2+1$ |
 | Pieces under the shears | $x^2+1$ | $x-i,\ x+i$ |
-| Arrows that stay on their line | none | such as $(1,-i)$ for $A$ |
+| Arrows that stay on their line | none | such as $(1,-i)$ for $A$, $(1+i,1)$ for $B$ |
 | Are $A$ and $B$ one machine? | yes | yes |
 
-So a journey does show something new. Abroad one can cut $x^2+1$, and one finds eigenvectors. But whether two plates are one machine, one knows before one has left.
+So a journey does show something new. Abroad one can cut $x^2+1$, and one finds eigenvectors. To decide whether two plates are one machine, nobody has to leave.
 
 ![Figure 5. What changes at the border and what does not.](figs/05-en.svg)
 
@@ -97,9 +97,11 @@ This is useful when one calculates. If there are only fractions on two plates, o
 
 Home must be a field, a place where one may divide. Oliver asked about a smaller home, with whole numbers only. There he was right at last.
 
-Take the plate with $1$ and $-1$ on the diagonal. It changes the sign of dial 2. And take the plate that exchanges the two dials. Both have the recipe $x^2-1$, and with fractions both are one machine. A key must have the columns $(a,a)$ and $(b,-b)$, since the exchange has to leave the first one as it is and turn the sign of the second. Its determinant is $-2ab$. For a way back with whole numbers it would have to be $1$ or $-1$, and $-2ab$ is even. So no key of this kind has a way back without fractions. With $a=b=1$ the reading $(1,0)$ on the right would be half and half on the left.
+Take the plate with $1$ and $-1$ on the diagonal. It changes the sign of dial 2. And take the plate that exchanges the two dials. Both have the recipe $x^2-1$, and with fractions both are one machine. A key must have the columns $(a,a)$ and $(b,-b)$, since the exchange has to leave the first one as it is and turn the sign of the second. Its determinant is $-2ab$. If the way back $S^{-1}$ had whole numbers only, both determinants would be whole numbers, and their product is $1$. So each would be $1$ or $-1$, but $-2ab$ is even. No key of this kind has a way back without fractions. With $a=b=1$ the reading $(1,0)$ on the right would be $(\tfrac12,\tfrac12)$ on the left.
 
 ![Figure 6. The key with a = b = 1 turns whole readings into whole readings, but it reaches only every second point.](figs/06-en.svg)
+
+But in 7.3 we tidied tables of whole numbers, and it worked. Why not here? There each entry was a number, and one whole number can be divided by another with a smaller remainder. In $xI-A$ the entries are recipes. To divide $x^2$ by $2x$ with a shorter remainder one needs $\tfrac12$, and that is not at home here.
 
 ## The road so far
 
@@ -110,13 +112,13 @@ Take the plate with $1$ and $-1$ on the diagonal. It changes the sign of dial 2.
 
 | The list is made with plus and times,
 | With minus and divide.
-| Whoever starts with numbers here
-| Will never stand outside.
+| Start out with numbers found at home:
+| No others get inside.
 |
-| Abroad you cut what here is whole,
-| You find a line or two.
-| But if a key can open there,
-| One here can do it too.
+| Abroad the shears cut what was whole,
+| And eigenlines come through.
+| But if a key will open there,
+| One here will open too.
 :::
 
 Oliver set the four bits to $1,1,0,1$. The key turned, and the iron door swung open. They all went through it, with the suitcase.
@@ -162,6 +164,6 @@ How to read the signs: $F$ is home and $K$ is abroad, for example $\mathbb R$ an
 
 ## History notes
 
-**Abroad and back.** Rafael Bombelli lived in Italy in the sixteenth century. He wrote down the rules for calculating with square roots of negative numbers. At first he did not trust them himself. To many it would seem an extravagant thing, he wrote, and to him, too, it had once appeared "more sophistic than true". But then he showed what they are good for. The formula for equations of degree three sometimes gives an expression with such roots, and with his rules one still gets the right real solution out of it. So one went abroad and came home with a real number. For our keys one can save the fare.
+**Abroad and back.** Rafael Bombelli lived in Italy in the sixteenth century. He wrote down the rules for calculating with square roots of negative numbers. At first he did not trust them himself. To many it would seem an extravagant thing, he wrote, and to him, too, it had once appeared "more sophistic than true". But then he showed what they are good for. The formula for equations of degree three sometimes gives an expression with such roots, and with his rules one still gets the right real solution out of it. The calculation leaves the real numbers and comes back to them.
 
 *Source: MacTutor History of Mathematics, "Rafael Bombelli".*

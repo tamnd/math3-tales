@@ -11,29 +11,29 @@ TEXT = {
         names=['stand still', 'one beat', 'two beats', 'three beats'], back='each beat: one place on', short=['x¹⁰ + 3x', 'is the same order as', '−1 + 3x'], why='x² does what −1 does',
         turn='quarter turn', spread='dial 1 times 2, dial 2 times 3', order='(3 + 2x) · (1, 1)',
         beat='beat', swap='swap', old='old dials', new='swapped dials',
-        road=[('Slip', 'x is one beat'), ('Rules', 'product, sum, one'), ('Module', 'recipes multiply'), ('Empty parcel', 'x² + 1 gives 0'), ('Which machine?', 'rooms are submodules'), ('Swapped dials', 'similar plates')],
+        road=[('Slip', '(3 + 2x) · (1, 0) = (3, 2)'), ('Rules', '(pq) v = p (q v)'), ('Module', 'multiply by p, not only by 3'), ('Empty parcel', '(x² + 1) · (3, 2) = (0, 0)'), ('Which machine?', '(1, 5) or (7, 9)'), ('Swapped dials', 'SA = BS: one machine')],
         titles=['An order slip with the lines (1, 0), 3 + 2x and soon, and beside it three arrows to the right and two arrows upwards that lead to (3, 2)',
                 'Two roads from (1, 0) to (0, 2): over (1, 1) with two slips, or straight with the slip 1 + 2x + x²',
                 'The arrow (3, 2) and its half turn (−3, −2) lie opposite each other and cancel',
                 'Four places on a ring, 1, x, −1 and −x, and the long slip x¹⁰ + 3x that becomes −1 + 3x',
                 'The slip 3 + 2x for the arrow (1, 1) gives (1, 5) on the quarter turn and (7, 9) on the other machine',
                 'A square of arrows: (3, 2) goes to (−2, 3) by a beat, and both are swapped to (2, 3) and (3, −2)',
-                'The steps of the tale: slip, rules, module, empty parcel, which machine, swapped dials']),
+                'The steps of the tale, each with its formula: slip, rules, module, empty parcel, which machine, swapped dials']),
     'vi': dict(
         slip=['cái gì', 'nhân với mấy', 'bao giờ lấy'], soon='càng sớm càng tốt', store='phiếu đặt hàng', copies='ba bản, không nhịp nào', beats='hai bản sau một nhịp', sum='cộng lại',
         first='phiếu thứ nhất', second='phiếu thứ hai', one='một phiếu ghi tích', start='bắt đầu', both='hai đường',
         arrow='mũi tên', half='sau hai nhịp', nought='cộng lại: (0, 0)',
-        names=['đứng yên', 'một nhịp', 'hai nhịp', 'ba nhịp'], back='mỗi nhịp đi thêm một chỗ', short=['x¹⁰ + 3x', 'cũng là đơn hàng', '−1 + 3x'], why='x² làm việc của −1',
+        names=['đứng yên', 'một nhịp', 'hai nhịp', 'ba nhịp'], back='mỗi nhịp đi thêm một chỗ', short=['x¹⁰ + 3x', 'làm đúng việc của', '−1 + 3x'], why='x² làm việc của −1',
         turn='xoay một phần tư vòng', spread='mặt số 1 nhân 2, mặt số 2 nhân 3', order='(3 + 2x) · (1, 1)',
         beat='một nhịp', swap='đổi chỗ', old='mặt số cũ', new='mặt số đã đổi',
-        road=[('Tờ phiếu', 'x là một nhịp'), ('Quy tắc', 'tích, tổng, số 1'), ('Môđun', 'nhân với công thức'), ('Gói hàng rỗng', 'x² + 1 cho vector 0'), ('Trên máy nào?', 'căn phòng: môđun con'), ('Lắp nhầm mặt số', 'biển đồng dạng')],
+        road=[('Tờ phiếu', '(3 + 2x) · (1, 0) = (3, 2)'), ('Quy tắc', '(pq) v = p (q v)'), ('Môđun', 'nhân với p, không chỉ với 3'), ('Gói hàng rỗng', '(x² + 1) · (3, 2) = (0, 0)'), ('Trên máy nào?', '(1, 5) hay (7, 9)'), ('Lắp nhầm mặt số', 'SA = BS: cùng một máy')],
         titles=['Tờ phiếu ghi (1, 0), 3 + 2x và càng sớm càng tốt, bên cạnh là ba mũi tên sang phải và hai mũi tên lên trên dẫn tới (3, 2)',
                 'Hai đường từ (1, 0) tới (0, 2): qua (1, 1) với hai phiếu, hoặc đi thẳng với phiếu 1 + 2x + x²',
                 'Mũi tên (3, 2) và mũi tên sau nửa vòng (−3, −2) nằm ngược chiều, cộng lại là hết',
                 'Bốn chỗ trên một vòng tròn, 1, x, −1 và −x, cùng phiếu dài x¹⁰ + 3x rút lại thành −1 + 3x',
                 'Phiếu 3 + 2x cho mũi tên (1, 1): máy xoay giao (1, 5), máy kia giao (7, 9)',
                 'Bốn mũi tên trên một hình vuông: một nhịp đưa (3, 2) tới (−2, 3), đổi chỗ thì thành (2, 3) và (3, −2)',
-                'Các bước của truyện: tờ phiếu, quy tắc, môđun, gói hàng rỗng, trên máy nào, lắp nhầm mặt số']),
+                'Các bước của truyện, mỗi bước một công thức: tờ phiếu, quy tắc, môđun, gói hàng rỗng, trên máy nào, lắp nhầm mặt số']),
 }
 
 
@@ -72,12 +72,11 @@ def roads(t, num):
     s.arrow(*p(0, 0), *p(0, 2), ORANGE, 4.5, head=14)
     s.arrow(p(1, 0)[0] + 10, p(1, 0)[1] - 6, p(1, 1)[0] + 10, p(1, 1)[1] + 10, BLUE, 2, dash='6 5')
     s.arrow(p(1, 1)[0], p(1, 1)[1] - 12, p(0, 2)[0] + 14, p(0, 2)[1] + 2, BLUE, 2, dash='6 5')
-    s.path(f'M{p(1, 0)[0] - 20} 240C120 200 180 90 {p(0, 2)[0] - 20} {p(0, 2)[1]}', stroke=ORANGE, width=2, extra='stroke-dasharray="6 5"')
-    s.poly([(p(0, 2)[0] - 8, p(0, 2)[1]), (p(0, 2)[0] - 22, p(0, 2)[1] - 6), (p(0, 2)[0] - 22, p(0, 2)[1] + 6)], fill=ORANGE)
+    s.arrow(p(1, 0)[0] - 8, p(1, 0)[1] - 12, p(0, 2)[0] + 10, p(0, 2)[1] + 16, ORANGE, 2, dash='6 5')
     s.text(p(1, 0)[0] + 20, p(0, .5)[1] + 5, f"{t['first']}: 1 + x", BLUE, at='start', size=15, bold=True)
     s.text(p(1, 1.55)[0] - 24, p(0, 1.6)[1], f"{t['second']}: 1 + x", BLUE, at='start', size=15, bold=True)
-    s.text(108, 110, t['one'], ORANGE, size=15, bold=True)
-    s.text(108, 132, '1 + 2x + x²', ORANGE, size=16, bold=True)
+    s.text(p(0, 0)[0] - 18, 140, t['one'], ORANGE, at='end', size=15, bold=True)
+    s.text(p(0, 0)[0] - 18, 163, '1 + 2x + x²', ORANGE, at='end', size=16, bold=True)
     s.text(p(1, 0)[0] + 28, p(0, 0)[1] - 8, '(1, 0)', at='start', size=16, bold=True)
     s.text(p(1, 1)[0] + 20, p(1, 1)[1] + 5, '(1, 1)', at='start', size=16, bold=True)
     s.text(p(0, 2)[0] + 14, p(0, 2)[1] - 10, '(0, 2)', at='start', size=16, bold=True)

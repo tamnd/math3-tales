@@ -15,7 +15,7 @@ What do you get if you multiply an arrow by a recipe?
 
 The machine on the bench has two dials, and the numbers on them are its arrow. One use of a machine is called a beat, and at each beat this machine gives its arrow a quarter turn to the left. So $(a,b)$ becomes $(-b,a)$.
 
-The pattern maker had to find a meaning for the letter, and she took the only thing on the bench that was waiting for work. An $x$ on a slip is one beat. So $x$ times $(1,0)$ is the arrow after one beat, $(0,1)$, and $x^2$ times it is the arrow after two beats, $(-1,0)$. A plain number does what it has done since school: $3$ times an arrow is three copies of it, and the machine stands still. A whole recipe is worked off jar by jar, and the results are added. For Oliver's slip that is three copies of the arrow, and two copies of what it is after one beat:
+The pattern maker had to find a meaning for the letter, and she took the only thing on the bench that was waiting for work. An $x$ on a slip is one beat. So $x$ times $(1,0)$ is the arrow after one beat, $(0,1)$, and $x^2$ times it is the arrow after two beats, $(-1,0)$. A plain number does what it has done since school: $3$ times an arrow is three copies of it, and the machine stands still. A whole recipe is worked off term by term, and the results are added. For Oliver's slip that is three copies of the arrow, and two copies of what it is after one beat:
 
 $$(3+2x)\cdot(1,0)=3\,(1,0)+2\,(0,1)=(3,2)$$
 
@@ -41,11 +41,11 @@ Alice's first slip made $(1,1)$ out of $(1,0)$. Her second one took $(1,1)$ and 
 
 This was no luck. Three beats after two beats are five beats, just as $x^3\cdot x^2=x^5$. And the machine is linear, so a beat of a sum is the sum of the beats. When you multiply two recipes out, you use nothing more than these two facts. So the old rules hold for each pair of recipes and each machine that is linear. It does not matter whether you add before or after, or multiply in one step or in two.
 
-A space of arrows that you multiply by the numbers of a field is a vector space. A space that you multiply by recipes in this way has a name of its own: it is a **module** over the polynomials. At home a module is a piece of a kitchen, and that does not help here. The word only says that the multipliers may be added and multiplied, but that you cannot count on dividing by them. Why not? Oliver was about to find out.
+A space of arrows that you multiply by the numbers of a field is a vector space. A space that you multiply by recipes in this way has a name of its own: it is a **module** over the polynomials. The word only says that the multipliers may be added and multiplied, but that you cannot count on dividing by them. Why not? Oliver was about to find out.
 
 ## The parcel
 
-It behaves like multiplying, said Oliver, so I shall treat it like multiplying. With numbers, something times something is never nothing. He wrote $x^2+1$ on a slip, took the arrow $(3,2)$ from the last delivery, and wrote "today" on the third line.
+It behaves like multiplying, said Oliver, so I shall treat it like multiplying. With numbers, a product is $0$ only if one of the factors is $0$. He wrote $x^2+1$ on a slip, took the arrow $(3,2)$ from the last delivery, and wrote "today" on the third line.
 
 The parcel came with a ribbon round it. Inside the paper was a box, inside the box was tissue paper, and inside the tissue paper was $(0,0)$.
 
@@ -78,13 +78,15 @@ There is a good side to it. On this machine $x^2$ does the same as $-1$, and lon
 
 ![Figure 4. The powers of x on the quarter turn. After four of them one is back at 1, so each long slip can be shortened.](figs/04-en.svg)
 
-For each machine this is a division. One divides the long recipe by the shortest recipe that empties every parcel, here $x^2+1$, and only the remainder has to be done. The shortest one was called the **minimal polynomial** in Chapter 5, and a recipe empties every parcel exactly when it is a multiple of that one.
+For each machine this is a division. One divides the long recipe by the shortest recipe that empties every parcel, here $x^2+1$, and only the remainder has to be done. The shortest one was called the **minimal polynomial** in Chapter 5. A recipe empties every parcel exactly when it is a multiple of that one. For otherwise a remainder is left, and if the remainder emptied every parcel, it would be a shorter recipe still.
 
 ## The fourth line
 
 The next customer wanted the same order, $3+2x$, for the arrow $(1,1)$. But in the meantime the pattern maker had changed the plate. Now each beat doubles the first dial and triples the second one. So one beat makes $(2,3)$ out of $(1,1)$, and the delivery is $3\,(1,1)+2\,(2,3)=(7,9)$. On the quarter turn it would have been $3\,(1,1)+2\,(-1,1)=(1,5)$.
 
 ![Figure 5. One slip and one arrow, but two machines. The deliveries differ.](figs/05-en.svg)
+
+The pattern maker compared the two machines in a table. In its last line, a room is a part of the space that the machine never leaves, an invariant subspace.
 
 | | The quarter turn | Dial 1 times 2, dial 2 times 3 |
 |---|---|---|
@@ -94,9 +96,9 @@ The next customer wanted the same order, $3+2x$, for the arrow $(1,1)$. But in t
 
 On the new machine the second line is quick to check. The first dial only knows the number $2$ and the second one only $3$, so a recipe $p$ sends $(a,b)$ to $(p(2)\,a,\ p(3)\,b)$. With $x-2$ the first dial gets $0$, with $x-3$ the second one does, and with the product both do.
 
-A room is a part of the space that the machine never leaves, an invariant subspace. Whoever stays in it through beats, copies and sums stays in it for each recipe. In the language of modules it is a **submodule**. The quarter turn has only two rooms, because an arrow and its quarter turn stand at a right angle and together reach the whole plane.
+And the rooms? Beats, copies and sums do not lead out of a room, so no recipe does. In the language of modules it is a **submodule**. The quarter turn has only two rooms, because an arrow and its quarter turn stand at a right angle and together reach the whole plane. On the new machine $(a,b)$ becomes $(2a,3b)$. If neither number is $0$, that is a new direction, and the two arrows reach the whole plane as well. So there only the axes are added.
 
-So a slip that does not say which machine it means is worth nothing. The arrows are the same, the recipes are the same, and still each machine makes another module. The pattern maker sighed and printed a fourth line on her slips: *on which machine*.
+A slip has to say which machine it means. With the same arrows and the same recipes each machine makes another module. The pattern maker sighed and printed a fourth line on her slips: *on which machine*.
 
 ## The dials on the wrong side
 
@@ -106,7 +108,7 @@ They tried the slip $3+2x$ once more. The old arrow $(1,0)$ now read $(0,1)$. On
 
 ![Figure 6. First the beat and then the swap, or first the swap and then the beat. Both roads meet, so the two plates show one machine.](figs/06-en.svg)
 
-Swapping is a translation $S$ from old arrows to new ones. It is linear and loses nothing. It also keeps step with the machine: translating after a beat gives the same as a beat after translating. If that is right for one beat, it is right for two and for ten, and for copies and sums, so for each recipe. The two modules then differ only in what their arrows are called, and one says that they are **isomorphic**. The two plates are called **similar**. In Chapter 6 of A1 this meant one map in two bases.
+Swapping is a translation $S$ from old arrows to new ones. It is linear and loses nothing. It also keeps step with the machine: translating after a beat gives the same as a beat after translating. If that is right for one beat, it is right for two and for ten, and for copies and sums, so for each recipe. The two modules then differ only in what their arrows are called, and one says that they are **isomorphic**. The other way round, each translation between two modules keeps step with the slip $x$, and that slip is one beat. So isomorphic modules come from plates of one machine. Such plates are called **similar**. In Chapter 6 of A1 this meant one map in two bases.
 
 ## The road so far
 
@@ -117,16 +119,16 @@ Swapping is a translation $S$ from old arrows to new ones. It is linear and lose
 
 | A number makes copies, an x makes a beat.
 | Then add what you have, and the job is complete.
-| Two slips in a row make one slip, their product,
-| On any machine that is linear in conduct.
+| Two slips in a row are but one in the end:
+| Their product is all that you needed to send.
 |
 | But do not divide, though the rules look the same:
 | A parcel with nothing was all that once came.
-| And state the machine, for the same words can bring
-| Quite different goods from a different thing.
+| And name the machine: for one slip, on one day,
+| Two plates sent two different arrows our way.
 :::
 
-And Chapter 6 had left a question. Its stairs needed roots, and what do you do if the numbers in your pocket have no root of $x^2+1$? On these slips nobody asked for one. Copies, beats and sums were enough. This is how the whole chapter will work.
+And Chapter 6 had left a question. Each of its stairs belongs to a root of the characteristic polynomial. What do you do with the quarter turn, if no number in your pocket is a root of $x^2+1$? On these slips nobody asked for one. Copies, beats and sums were enough. This is how the whole chapter will work.
 
 Oliver looked at his first delivery again. With $3+2x$ he had got $(3,2)$ out of $(1,0)$, and with $5-4x$ he would get $(5,-4)$. So from the one arrow $(1,0)$ the slips reach every arrow of the plane. Has each machine such an arrow, one that is enough for everything?
 
@@ -167,6 +169,6 @@ How to read the signs: $F[x]$ is the collection of all polynomials with coeffici
 
 ## History notes
 
-**Too many calculators.** In 1933 the Nazis dismissed Emmy Noether from the university in Göttingen because she was Jewish. In February 1934 she began to lecture every week in Princeton. In a letter to Helmut Hasse of 6 March 1934 she wrote that she had started with representation modules. The audience, she added, was used to calculating with explicit things, and she had already driven a few of them away with her approach. In the pattern store it is the other way round. There one starts with a parcel and an arrow $(3,2)$, and the word "module" comes when the box is already open.
+**Too many calculators.** In 1933 the Nazis dismissed Emmy Noether from the university in Göttingen because she was Jewish. In February 1934 she began to lecture every week in Princeton. In a letter to Helmut Hasse of 6 March 1934 she wrote that she had started with representation modules. The audience, she added, was used to calculating with explicit things, and she had already driven a few of them away with her approach.
 
 *Source: MacTutor History of Mathematics, "Emmy Noether".*

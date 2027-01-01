@@ -7,29 +7,29 @@ TEXT = {
     'en': dict(
         left='left plate', right='right plate', start='start', beat='beat', whole="Oliver's key", half=['half without i', 'half with i'], det='determinant',
         det_of='determinant of S₁ + t S₂', door='the pair on the door', broken='two broken halves', bad='bad key',
-        home='at home: real numbers', abroad='abroad: complex numbers', label='label', pieces='pieces', lines='lines kept', none='none', same='the same',
+        home='at home: real numbers', abroad='abroad: complex numbers', label='label', pieces='pieces', lines='eigenvectors', none='none', same='the same',
         reached='reached', missed='only with halves', frame='both axes: dials of the right machine',
-        road=[('The suitcase', 'a key with i'), ('Two halves', 'both of them turn'), ('Broken halves', 'some t repairs them'), ('The label', 'made at home'), ('The border', 'pieces change'), ('Whole numbers', 'here it can fail')],
+        road=[('The suitcase', 'det S = −1 − 2i, not 0'), ('Two halves', 'S = S₁ + i S₂'), ('Broken halves', 'S₁ + t S₂ with t = 1'), ('The label', 'x² + 1, here and abroad'), ('The border', 'x² + 1 = (x − i)(x + i)'), ('Whole numbers', 'det S = −2ab, not 1 or −1')],
         titles=['An iron door with two plates of four numbers, a black cat on the mat and a suitcase with the letter i',
                 'Left, the arrows (1, 0), (0, 1), (−1, 0); right, the arrows (1, 0), (1, 1), (−1, 0)',
                 'The key with the rows 1, 1−2i and i, 1−i is a real plate plus i times another real plate',
-                'Two curves over t: the parabola 1 − 2t + 2t² stays above the axis, the line t crosses it at 0',
+                'Two graphs over t: the parabola 1 − 2t + 2t² stays above the axis, the line t crosses it at 0',
                 'At home and abroad the label is x² + 1; the pieces are x² + 1 at home, x − i and x + i abroad',
                 'Points with whole numbers; the key reaches every second one, like a chessboard',
-                'The steps of the tale: the suitcase, two halves, broken halves, the label, the border, whole numbers']),
+                'The steps of the tale, each with its formula: the suitcase, two halves, broken halves, the label, the border, whole numbers']),
     'vi': dict(
         left='biển trái', right='biển phải', start='lúc đầu', beat='nhịp', whole='chìa của Oliver', half=['nửa không có i', 'nửa đi với i'], det='định thức',
         det_of='định thức của S₁ + t S₂', door='cặp biển trên cửa', broken='hai nửa hỏng', bad='chìa hỏng',
-        home='ở nhà: số thực', abroad='ở nước ngoài: số phức', label='nhãn', pieces='các mảnh', lines='đường giữ nguyên', none='không có', same='như nhau',
-        reached='tới được', missed='phải dùng một nửa', frame='hai trục: các mặt số của máy bên phải',
-        road=[('Chiếc va li', 'chìa có số i'), ('Hai nửa chìa', 'nửa nào cũng xoay'), ('Hai nửa hỏng', 'có số t chữa được'), ('Tấm nhãn', 'làm ngay ở nhà'), ('Biên giới', 'các mảnh thì đổi'), ('Số nguyên', 'ở đây có thể hỏng')],
+        home='ở nhà: số thực', abroad='ở nước ngoài: số phức', label='nhãn', pieces='các mảnh', lines='vector riêng', none='không có', same='như nhau',
+        reached='tới được', missed='phải dùng phân số ½', frame='hai trục: các mặt số của máy bên phải',
+        road=[('Chiếc va li', 'det S = −1 − 2i, khác 0'), ('Hai nửa chìa', 'S = S₁ + i S₂'), ('Hai nửa hỏng', 'S₁ + t S₂ với t = 1'), ('Tấm nhãn', 'ở đâu cũng là x² + 1'), ('Biên giới', 'x² + 1 = (x − i)(x + i)'), ('Số nguyên', 'det S = −2ab, khác 1 và −1')],
         titles=['Cánh cửa sắt có hai tấm biển bốn con số, một con mèo đen trên thảm và một chiếc va li ghi chữ i',
                 'Bên trái là các mũi tên (1, 0), (0, 1), (−1, 0), bên phải là (1, 0), (1, 1), (−1, 0)',
                 'Chìa có hai hàng 1, 1−2i và i, 1−i là tổng của một tấm thực và i lần một tấm thực khác',
-                'Hai đường theo t: parabol 1 − 2t + 2t² nằm trên trục, đường thẳng t cắt trục tại 0',
+                'Hai đồ thị theo t: parabol 1 − 2t + 2t² nằm trên trục, đường thẳng t cắt trục tại 0',
                 'Ở nhà và ở nước ngoài nhãn đều là x² + 1, các mảnh ở nhà là x² + 1, ở nước ngoài là x − i và x + i',
                 'Các điểm có tọa độ nguyên, chìa tới được một nửa số điểm, xen kẽ như bàn cờ',
-                'Các bước của truyện: chiếc va li, hai nửa chìa, hai nửa hỏng, tấm nhãn, biên giới, số nguyên']),
+                'Các bước của truyện, mỗi bước một công thức: chiếc va li, hai nửa chìa, hai nửa hỏng, tấm nhãn, biên giới, số nguyên']),
 }
 
 
@@ -123,12 +123,7 @@ def border(t, num):
     s.text(258, 42, t['home'], BLUE, size=16, bold=True)
     s.text(554, 42, t['abroad'], ORANGE, size=16, bold=True)
     for y, name in ((92, t['label']), (172, t['pieces']), (252, t['lines'])):
-        words = name.split(' ')
-        if len(words) > 2:
-            s.text(14, y - 4, ' '.join(words[:2]), at='start', size=15, bold=True)
-            s.text(14, y + 15, ' '.join(words[2:]), at='start', size=15, bold=True)
-        else:
-            s.text(14, y + 6, name, at='start', size=15, bold=True)
+        s.text(14, y + 6, name, at='start', size=15, bold=True)
     for x in (258, 554):
         s.rect(x - 90, 66, 180, 50, BRASS, INK, 2, r=7)
         s.text(x, 99, 'x² + 1', size=21, bold=True)
@@ -138,7 +133,8 @@ def border(t, num):
         s.rect(x - 43, 146, 86, 50, ORANGE, INK, 1.5, r=7, opacity=.35)
         s.text(x, 179, w, size=21, bold=True)
     s.text(258, 258, t['none'], BLUE, size=17, bold=True)
-    s.text(554, 258, 'A: (1, −i)   B: (1 + i, 1)', ORANGE, size=17, bold=True)
+    s.text(554, 246, 'A: (1, −i)', ORANGE, size=17, bold=True)
+    s.text(554, 270, 'B: (1 + i, 1)', ORANGE, size=17, bold=True)
     return s
 
 

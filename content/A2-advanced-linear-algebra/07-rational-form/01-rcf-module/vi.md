@@ -29,7 +29,7 @@ $$(3+2x)\cdot(1,0)=3\,(1,0)+2\,(0,1)=(3,2)$$
 | $1+x$ | một bản ngay, một bản sau một nhịp | $(1,1)$ |
 | $3+2x$ | ba bản ngay, hai bản sau một nhịp | $(3,2)$ |
 
-Trong sách, công thức kiểu này gọi là **đa thức**. Ở Chương 5 người ta đặt một cỗ máy vào chỗ chữ $x$ của công thức và nhận được một cỗ máy khác. Tờ phiếu cũng làm thế, rồi cho mũi tên chạy qua.
+Trong sách, công thức kiểu này gọi là **đa thức**. Ở Chương 5, ta từng thay chữ $x$ bằng một cỗ máy, và công thức cho ra một cỗ máy khác. Tờ phiếu cũng làm thế, rồi cho mũi tên chạy qua.
 
 ## Dấu nhân ấy có xứng đáng không?
 
@@ -41,11 +41,11 @@ Phiếu đầu của Alice biến $(1,0)$ thành $(1,1)$. Phiếu sau lấy $(1,
 
 Đây không phải chuyện may rủi. Hai nhịp rồi thêm ba nhịp là năm nhịp, y như $x^3\cdot x^2=x^5$. Máy lại tuyến tính, nên nhịp của một tổng bằng tổng các nhịp. Khi nhân hai đa thức với nhau, bạn chỉ dùng đúng hai điều đó. Nhờ thế các quy tắc cũ vẫn giữ nguyên với mọi cặp công thức và mọi cỗ máy tuyến tính. Cộng trước hay cộng sau, nhân một lượt hay nhân hai lượt, kết quả đều như nhau.
 
-Nếu các mũi tên được nhân với những con số của một trường, ta có một không gian vector. Nếu chúng được nhân với công thức theo cách trên, ta có một **môđun** trên các đa thức. Ở ngoài đời người ta nói môđun của một căn bếp hay một con tàu vũ trụ, ở đây chẳng dính gì tới bếp hay tàu. Từ này chỉ báo rằng những thứ đem nhân có thể cộng với nhau, nhân với nhau, nhưng chưa chắc chia được. Vì sao không chia được? Oliver sắp biết đây.
+Nếu các mũi tên được nhân với những con số của một trường, ta có một không gian vector. Nếu chúng được nhân với công thức theo cách trên, ta có một **môđun** trên các đa thức. Từ này chỉ nói: các công thức cộng được, nhân được với nhau, còn chia thì chưa chắc. Vì sao không chia được? Oliver sắp biết đây.
 
 ## Gói hàng
 
-Đã cư xử như phép nhân thì tớ cứ coi là phép nhân, Oliver bảo. Với con số, có nhân với có thì không bao giờ ra không. Cậu ghi $x^2+1$ lên phiếu, lấy luôn mũi tên $(3,2)$ vừa được giao, và ở dòng thứ ba cậu ghi "hôm nay".
+Đã cư xử như phép nhân thì tớ cứ coi là phép nhân, Oliver bảo. Với con số, tích chỉ bằng $0$ khi có một thừa số bằng $0$. Cậu ghi $x^2+1$ lên phiếu, lấy luôn mũi tên $(3,2)$ vừa được giao, và ở dòng thứ ba cậu ghi "hôm nay".
 
 Hàng đến, thắt nơ đàng hoàng. Trong lớp giấy là một cái hộp, trong hộp là giấy lụa, trong giấy lụa là $(0,0)$.
 
@@ -59,27 +59,29 @@ Bà thợ khuôn không nhận trả hàng. Bà viết phép tính lên nắp h�
 | Gói hàng đến, thắt nơ hồng
 | Oliver mở, tay không chịu rời
 | Lụa này lụa nữa chào mời
-| Dưới cùng chỉ có một đôi số tròn
+| Dưới cùng chỉ có một đôi số không
 |
-| "Ba và hai có đâu còn?"
-| "Nửa vòng xoay lại, vừa tròn đối nhau
+| "Ba và hai, thế là xong?"
+| "Xoay thêm hai nhịp, nửa vòng, đối nhau
 | Đem xuôi bù ngược cho mau
 | Cộng vào là hết, còn đâu mà tìm!"
 :::
 
 Giả sử $5v=\mathbf 0$. Nhân hai bên với $\frac15$, ta thấy $v$ vốn đã là $\mathbf 0$. Với $x^2+1$ thì không phiếu nào làm được như thế, vì công thức nào nhân $\mathbf 0$ cũng ra $\mathbf 0$, chẳng ra lại $(3,2)$. Từ đó còn suy ra thêm một điều: nếu đem nhân bằng công thức thì các mũi tên này không có cơ sở. Trong một cơ sở, muốn tổ hợp bằng $\mathbf 0$ thì mọi hệ số phải bằng $0$. Ở đây chỉ một mũi tên thôi cũng đã ra $\mathbf 0$ với hệ số $x^2+1$.
 
-Chuyện này cũng có mặt lợi. Trên cỗ máy này $x^2$ làm đúng việc của $-1$, nên đơn dài hóa ngắn. Lấy $x^{10}+3x$, một phiếu đòi tới mười nhịp. Ta có $x^{10}=(x^2)^5$, nó làm việc như $(-1)^5=-1$. Cả tờ phiếu rút lại còn $-1+3x$, chạy một nhịp là xong. Mũi tên $(1,0)$ thành $(-1,3)$.
+Được cái, trên cỗ máy này $x^2$ làm đúng việc của $-1$, nên đơn dài hóa ngắn. Lấy $x^{10}+3x$, một phiếu đòi tới mười nhịp. Ta có $x^{10}=(x^2)^5$, nó làm việc như $(-1)^5=-1$. Cả tờ phiếu rút lại còn $-1+3x$, chạy một nhịp là xong. Mũi tên $(1,0)$ thành $(-1,3)$.
 
 ![Hình 4. Các lũy thừa của x trên máy xoay một phần tư vòng. Cứ bốn lũy thừa lại về 1, nên phiếu dài nào cũng rút ngắn được.](figs/04-vi.svg)
 
-Với máy nào cũng rút ngắn được bằng một phép chia. Ta chia công thức dài cho công thức ngắn nhất làm rỗng mọi gói hàng, ở đây là $x^2+1$, rồi chỉ việc làm theo phần dư. Công thức ngắn nhất ấy ở Chương 5 mang tên **đa thức tối tiểu**. Một công thức làm rỗng mọi gói hàng khi và chỉ khi nó là bội của đa thức tối tiểu.
+Với máy nào cũng rút ngắn được bằng một phép chia. Ta chia công thức dài cho công thức ngắn nhất làm rỗng mọi gói hàng, ở đây là $x^2+1$, rồi chỉ việc làm theo phần dư. Công thức ngắn nhất ấy ở Chương 5 mang tên **đa thức tối tiểu**. Một công thức làm rỗng mọi gói hàng khi và chỉ khi nó là bội của đa thức tối tiểu. Nếu không là bội thì phép chia còn dư, mà phần dư nếu cũng làm rỗng mọi gói hàng thì hóa ra lại có một công thức ngắn hơn nữa.
 
 ## Dòng thứ tư
 
 Người khách tiếp theo cũng đặt $3+2x$, cho mũi tên $(1,1)$. Nhưng trong lúc đó bà thợ khuôn đã thay tấm biển trên máy. Bây giờ mỗi nhịp nhân đôi mặt số thứ nhất và nhân ba mặt số thứ hai. Một nhịp biến $(1,1)$ thành $(2,3)$, nên hàng giao là $3\,(1,1)+2\,(2,3)=(7,9)$. Nếu còn máy cũ thì hàng phải là $3\,(1,1)+2\,(-1,1)=(1,5)$.
 
 ![Hình 5. Cùng một phiếu, cùng một mũi tên, nhưng hai cỗ máy. Hàng giao ra khác nhau.](figs/05-vi.svg)
+
+Bà thợ khuôn kẻ bảng so hai cỗ máy. Ở dòng cuối, căn phòng là phần không gian mà máy không bao giờ bước ra khỏi, tức một không gian con bất biến.
 
 | | Máy xoay một phần tư vòng | Mặt số 1 nhân 2, mặt số 2 nhân 3 |
 |---|---|---|
@@ -89,9 +91,9 @@ Người khách tiếp theo cũng đặt $3+2x$, cho mũi tên $(1,1)$. Nhưng t
 
 Dòng giữa của bảng, phần máy mới, kiểm tra rất nhanh. Mặt số thứ nhất chỉ biết số $2$, mặt số thứ hai chỉ biết số $3$, nên công thức $p$ đưa $(a,b)$ tới $(p(2)\,a,\ p(3)\,b)$. Dùng $x-2$ thì mặt số thứ nhất về $0$, dùng $x-3$ thì mặt số thứ hai về $0$, dùng tích của chúng thì cả hai cùng về $0$.
 
-Căn phòng là phần không gian mà máy không bao giờ bước ra khỏi, tức một không gian con bất biến. Chạy máy, nhân bản hay cộng mà vẫn ở trong phòng thì công thức nào cũng không đưa ta ra được. Nói theo ngôn ngữ môđun, đó là một **môđun con**. Máy xoay chỉ có hai căn phòng, vì một mũi tên và chính nó sau một phần tư vòng vuông góc với nhau, và hai mũi tên như vậy đủ để tới khắp mặt phẳng.
+Còn các căn phòng? Đã ở trong phòng thì chạy máy, nhân bản hay cộng cũng không ra khỏi phòng, nên công thức nào cũng chịu. Nói theo ngôn ngữ môđun, đó là một **môđun con**. Máy xoay chỉ có hai căn phòng, vì một mũi tên và chính nó sau một phần tư vòng vuông góc với nhau, và hai mũi tên như vậy đủ để tới khắp mặt phẳng. Ở máy mới, $(a,b)$ thành $(2a,3b)$. Nếu cả hai số đều khác $0$ thì đó là một hướng mới, và hai mũi tên cũng tới được khắp mặt phẳng. Vậy máy mới chỉ thêm được hai trục.
 
-Tờ phiếu không ghi dùng máy nào thì chẳng có giá trị gì. Mũi tên vẫn thế, công thức vẫn thế, nhưng mỗi cỗ máy tạo ra một môđun khác. Bà thợ khuôn thở dài và cho in thêm dòng thứ tư: *trên máy nào*.
+Phiếu nào cũng phải ghi dùng máy nào. Vẫn mũi tên ấy, vẫn công thức ấy, nhưng mỗi cỗ máy tạo ra một môđun khác. Bà thợ khuôn thở dài và cho in thêm dòng thứ tư: *trên máy nào*.
 
 ## Lắp nhầm hai mặt số
 
@@ -101,7 +103,7 @@ Hai bạn thử lại phiếu $3+2x$. Mũi tên $(1,0)$ ngày trước giờ đ�
 
 ![Hình 6. Chạy một nhịp rồi đổi chỗ, hoặc đổi chỗ rồi chạy một nhịp. Hai đường gặp nhau, nên hai tấm biển nói về cùng một cỗ máy.](figs/06-vi.svg)
 
-Đổi chỗ là một phép phiên dịch $S$ từ mũi tên cũ sang mũi tên mới. Phép ấy tuyến tính và không đánh mất gì. Nó lại đi đều bước với máy: chạy rồi dịch hay dịch rồi chạy đều ra một kết quả. Đúng với một nhịp thì cũng đúng với hai nhịp, mười nhịp, với các bản sao và các tổng, nghĩa là đúng với mọi công thức. Khi đó hai môđun chỉ khác nhau ở cách gọi tên mũi tên, và người ta nói chúng **đẳng cấu**. Hai tấm biển thì gọi là hai ma trận **đồng dạng**. Ở Chương 6 của A1, từ ấy có nghĩa là một ánh xạ viết trong hai cơ sở.
+Đổi chỗ là một phép phiên dịch $S$ từ mũi tên cũ sang mũi tên mới. Phép ấy tuyến tính và không đánh mất gì. Nó lại đi đều bước với máy: chạy rồi dịch hay dịch rồi chạy đều ra một kết quả. Đúng với một nhịp thì cũng đúng với hai nhịp, mười nhịp, với các bản sao và các tổng, nghĩa là đúng với mọi công thức. Khi đó hai môđun chỉ khác nhau ở cách gọi tên mũi tên, và người ta nói chúng **đẳng cấu**. Ngược lại, mọi phép phiên dịch giữa hai môđun đều đi đều bước với tờ phiếu $x$, mà phiếu ấy chính là một nhịp. Vậy môđun đẳng cấu thì hai tấm biển là của cùng một máy. Hai tấm biển như thế gọi là hai ma trận **đồng dạng**. Ở Chương 6 của A1, từ ấy có nghĩa là một ánh xạ viết trong hai cơ sở.
 
 ## Con đường đã đi
 
@@ -117,13 +119,13 @@ Hai bạn thử lại phiếu $3+2x$. Mũi tên $(1,0)$ ngày trước giờ đ�
 |
 | Phép chia thì chớ có mơ
 | Có nhân với có, bất ngờ ra không
-| Quên ghi tên máy là xong
-| Phiếu như nhau, máy khác lòng khác tay
+| Nhớ ghi tên máy vào trong
+| Phiếu như nhau cả, đừng mong cùng hàng
 :::
 
-Chương 6 còn để lại một câu hỏi. Cầu thang ở đó cần có nghiệm, mà $x^2+1$ thì chẳng có nghiệm nào trong những con số ta mang theo. Biết làm sao? Trên các tờ phiếu này không ai đòi nghiệm cả. Chép, chạy và cộng là đủ. Cả chương sẽ làm việc theo cách ấy.
+Chương 6 còn để lại một câu hỏi. Cầu thang nào ở đó cũng ứng với một nghiệm của đa thức đặc trưng, mà với máy xoay thì $x^2+1$ chẳng có nghiệm nào trong những con số ta mang theo. Biết làm sao? Trên các tờ phiếu này không ai đòi nghiệm cả. Chép, chạy và cộng là đủ. Cả chương sẽ làm việc theo cách ấy.
 
-Oliver xem lại món hàng đầu tiên. Với $3+2x$, cậu đã nhận $(3,2)$ từ mũi tên $(1,0)$. Với $5-4x$, cậu sẽ nhận $(5,-4)$. Hóa ra chỉ từ một mũi tên $(1,0)$, các tờ phiếu tới được mọi mũi tên của mặt phẳng. Liệu cỗ máy nào cũng có một mũi tên như thế, một mình lo được tất cả?
+Oliver xem lại món hàng đầu tiên. Với $3+2x$, cậu đã nhận $(3,2)$ từ mũi tên $(1,0)$. Với $5-4x$, cậu sẽ nhận $(5,-4)$. Hóa ra chỉ từ một mũi tên $(1,0)$, các tờ phiếu tới được mọi mũi tên của mặt phẳng. Có phải cỗ máy nào cũng có một mũi tên như thế, một mình lo được tất cả?
 
 ## Bí mật toán học
 
@@ -162,6 +164,6 @@ Cách đọc các ký hiệu: $F[x]$ là tập hợp mọi đa thức có hệ s
 
 ## Ghi chú lịch sử
 
-**Thính giả quen tính toán.** Năm 1933, chính quyền Quốc xã đuổi Emmy Noether khỏi trường đại học ở Göttingen vì bà là người Do Thái. Từ tháng 2 năm 1934, mỗi tuần bà giảng một buổi ở Princeton. Trong lá thư ngày 6 tháng 3 năm 1934 gửi Helmut Hasse, bà kể rằng mình đã bắt đầu từ môđun biểu diễn. Bà viết thêm rằng người nghe vốn quen tính toán trên những thứ cụ thể, và cách dạy của bà đã khiến vài người bỏ đi. Ở kho khuôn thì đi ngược lại. Ta bắt đầu từ một gói hàng và mũi tên $(3,2)$, mở hộp xong mới nhắc tới hai chữ "môđun".
+**Thính giả quen tính toán.** Năm 1933, chính quyền Quốc xã đuổi Emmy Noether khỏi trường đại học ở Göttingen vì bà là người Do Thái. Từ tháng 2 năm 1934, mỗi tuần bà giảng một buổi ở Princeton. Trong lá thư ngày 6 tháng 3 năm 1934 gửi Helmut Hasse, bà kể rằng mình đã bắt đầu từ môđun biểu diễn. Bà viết thêm rằng người nghe vốn quen tính toán trên những thứ cụ thể, và cách dạy của bà đã khiến vài người bỏ đi.
 
 *Nguồn: MacTutor History of Mathematics, "Emmy Noether".*

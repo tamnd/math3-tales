@@ -80,6 +80,9 @@ if __name__ == '__main__':
     # the tin
     assert len(walk(3, 4)) == 12 and len(set(walk(3, 4))) == 12 and len(walk(2, 4)) == 4
     assert tidy(((3, 0), (0, 4))) == (1, 12) and tidy(((2, 0), (0, 4))) == (2, 4)
+    assert tidy(((4, 0), (0, 6))) == (2, 12) and len(walk(4, 6)) == 12
+    for r, c in product(range(4), range(6)):  # no step is longer than 12 in the tin with 4 rows of 6
+        assert (12 * r % 4, 12 * c % 6) == (0, 0)
     for r, c in product(range(2), range(4)):  # any equal steps in the small tin are back after four at the latest
         assert (4 * r % 2, 4 * c % 4) == (0, 0)
     # the messed up table
