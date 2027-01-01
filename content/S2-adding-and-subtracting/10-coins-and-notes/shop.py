@@ -128,6 +128,22 @@ def purse(x, y, k=1.0, turn=0):
     return _g(x, y, k, '<path d="M-46 0 Q-66 60 -34 70 H34 Q66 60 46 0 Q0 20 -46 0 Z" fill="#8a4a2e"/><path d="M-46 0 Q0 -26 46 0 Q0 20 -46 0 Z" fill="#4d2517"/><path d="M-46 0 Q0 20 46 0" fill="none" stroke="#f0c536" stroke-width="5"/><path d="M-46 0 Q0 -26 46 0" fill="none" stroke="#f0c536" stroke-width="5"/><circle cx="-5" cy="-15" r="5" fill="#f0c536"/><circle cx="5" cy="11" r="5" fill="#f0c536"/>', turn)
 
 
+# ---- things from the kitchen, for the shop at home
+def cup(x, y, k=1.0, turn=0):
+    """A blue cup, 104 x 102 times k, with its middle at (x, y)."""
+    return _g(x, y, k, '<path d="M34 -30 q34 -2 28 26 q-5 20 -32 18" fill="none" stroke-width="7"/><path d="M-40 -46 H40 L32 46 H-32 Z" fill="#7fb0d8"/><ellipse cy="-46" rx="40" ry="11" fill="#3d5f80"/>', turn)
+
+
+def spoon(x, y, k=1.0, turn=0):
+    """A wooden spoon, 36 x 130 times k, with its middle at (x, y)."""
+    return _g(x, y, k, '<path d="M-5 -18 H5 L7 62 Q0 68 -7 62 Z" fill="#c79a62"/><ellipse cy="-42" rx="18" ry="25" fill="#c79a62"/><ellipse cy="-43" rx="11" ry="17" fill="#b08148" stroke-width="1.4"/>', turn)
+
+
+def sock(x, y, k=1.0, turn=0):
+    """A striped sock, 80 x 108 times k, with its middle at (x, y)."""
+    return _g(x, y, k, '<path d="M-24 -54 H10 V4 Q12 14 30 18 Q46 24 42 40 Q38 54 20 54 H-6 Q-26 52 -26 30 Z" fill="#fff"/><path d="M-24 -54 H10 V-40 H-24 Z M-25 -26 H10 V-12 H-25 Z M-25 2 H10 Q12 12 22 16 H-26 Z" fill="#cf4a3c" stroke-width="1.6"/><path d="M24 54 Q20 34 38 23 Q46 30 42 40 Q38 54 24 54 Z" fill="#cf4a3c" stroke-width="1.6"/>', turn)
+
+
 def tagged(s, thing, x, y, n, k=1.0, tag=.9, dx=0, dy=14):
     """A thing that stands at (x, y), and under it the label with its price."""
     s.add(thing(x, y, k), price(x - 48 * tag + dx, y + dy + 22 * tag, n, tag))

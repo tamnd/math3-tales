@@ -8,9 +8,9 @@ from itertools import accumulate
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from lane import DARK, INK, guest, money
+from lane import DARK, guest, money
 from sheet import Sheet, both
-from shop import ALICE, backdoor, board, counter, finger, purse, shop_bell, spread
+from shop import ALICE, backdoor, board, counter, cup, finger, purse, shop_bell, spread
 
 ROLLED = [2, 50, 10, 1, 20, 5, 10]
 ROW = sorted(ROLLED, reverse=True)
@@ -30,11 +30,6 @@ def so_far(s, x, y, n):
     """How much it is up to this piece, on a slip of paper."""
     s.rect(x - 22, y, 44, 36, '#fffdf7', DARK, 2, 5)
     s.text(x, y + 26, n if n is not None else '', size=24, bold=True)
-
-
-def cup(x, y, turn=0):
-    return (f'<g transform="translate({x} {y}) rotate({turn})" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"><path d="M34 -30 q34 -2 28 26 q-5 20 -32 18" fill="none" stroke-width="7"/>'
-            '<path d="M-40 -46 H40 L32 46 H-32 Z" fill="#7fb0d8"/><ellipse cy="-46" rx="40" ry="11" fill="#3d5f80"/></g>')
 
 
 TEXT = {
@@ -90,7 +85,7 @@ def draw(lang, t, num):
 
     s = Sheet(700, 300)
     board(s)
-    s.add(cup(96, 158, 82))
+    s.add(cup(96, 158, 1, 82))
     for v, x, y, turn in zip([10, 2, 20, 1, 20, 5, 2], (206, 268, 352, 418, 548, 500, 640), (96, 220, 90, 222, 92, 226, 216), (0, 16, -8, 0, 12, 0, -14), strict=True):
         s.add(money(v, x, y, 1.1, turn))
     s.save('06', lang, t['home'])
