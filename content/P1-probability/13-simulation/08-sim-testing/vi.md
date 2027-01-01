@@ -119,7 +119,7 @@ Tiếng cồng đã vang từ lâu. Trong sảnh có con chim trĩ, mấy cái �
 
 Có $k$ ô với các xác suất $p_1,\dots,p_k$, số nào cũng lớn hơn $0$, và $n$ giá trị độc lập. Trong ô thứ $i$ ta đếm được $O_i$ giá trị, còn dự kiến có $E_i=n\,p_i$.
 
-> **Có ô** (kiểm định khi bình phương, chi-square test): số đo
+> **Có ô** (kiểm định chi bình phương, chi-square test): số đo
 >
 > $$ X^2=\frac{(O_1-E_1)^2}{E_1}+\dots+\frac{(O_k-E_k)^2}{E_k} $$
 >
