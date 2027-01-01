@@ -11,7 +11,7 @@ from sums import FAR, FENCE, GOAT, GOAT_TURNS, SCARECROW, SCARECROW_TURNS, cross
 WOOD = '#8a5a2b'
 TEXT = {
     'en': dict(
-        goat='goat', scarecrow='scarecrow', puddle='old puddle', corners='100 corners', out='crossings on the way out', simple='no crossing: one inside', eight='crosses itself', left='field on the left', right='field on the right',
+        goat='goat', scarecrow='scarecrow', puddle='old puddle', corners='100 corners', out='a crossing on the way out', simple='no crossing: one inside', eight='crosses itself', left='field on the left', right='field on the right',
         pieces='98 triangles', pole='pole', strength='strength', walk='fence, counterclockwise', hole='small circle, clockwise', curl='scalar curl 0', turns='turns of the string', walked='corners passed',
         road=[('In or out?', 'the goat does not say'), ('A straight way out', 'odd means inside'), ('One inside', 'if nothing crosses'),
               ('98 triangles', 'so the law holds'), ('The pole wind', 'the test fails at one point'), ('Once round', 'the walk finds the pole')],
@@ -24,11 +24,11 @@ TEXT = {
                 'Two lines over the number of corners. One rises to one and a half turns and ends at 1, the other ends at 0',
                 'Six steps: in or out, a straight way out, one inside, 98 triangles, the pole wind, once round']),
     'vi': dict(
-        goat='dê', scarecrow='bù nhìn', puddle='vũng nước cũ', corners='100 góc', out='số lần cắt hàng rào', simple='không tự cắt: một phía trong', eight='tự cắt mình', left='ruộng bên trái', right='ruộng bên phải',
+        goat='dê', scarecrow='bù nhìn', puddle='vũng nước cũ', corners='100 góc', out='chỗ cắt hàng rào', simple='không tự cắt: một phía trong', eight='tự cắt mình', left='ruộng bên trái', right='ruộng bên phải',
         pieces='98 tam giác', pole='cột', strength='độ mạnh', walk='hàng rào, ngược chiều kim đồng hồ', hole='đường tròn nhỏ, theo chiều kim đồng hồ', curl='rot bằng 0', turns='số vòng quay của dây', walked='số góc đã qua',
         road=[('Trong hay ngoài?', 'con dê không nói'), ('Đi thẳng ra ngoài', 'số lẻ là ở trong'), ('Một phía trong', 'khi không tự cắt'),
               ('98 tam giác', 'nên định lý đúng'), ('Gió quanh cột', 'thiếu một điểm là hỏng'), ('Đúng một vòng', 'đi quanh rào thấy cột')],
-        titles=['Hàng rào như một hành lang ngoằn ngoèo có một trăm góc, nhìn từ trên xuống. Có con dê và người bù nhìn, không rõ ở trong hay ở ngoài',
+        titles=['Hàng rào như một hành lang ngoằn ngoèo có một trăm góc, nhìn từ trên xuống. Có con dê và một bù nhìn, không rõ ở trong hay ở ngoài',
                 'Hai bản của hàng rào. Bốn đường thẳng đi ra từ chỗ con dê cắt rào 3, 5, 1 và 3 lần, từ chỗ bù nhìn 2, 6, 2 và 2 lần',
                 'Một đường cong kín ngoằn ngoèo không tự cắt, và hình số tám tự cắt ở giữa',
                 'Thửa ruộng trong hàng rào, được các đoạn thẳng cắt thành 98 tam giác',
@@ -100,7 +100,7 @@ def second(t, num):
             s.arrow(*a, *b, BLUE, 2, head=9)
             cuts = crossings(FENCE, place, (place[0] + u, place[1] + v))
             for q in cuts:
-                s.dot(*p(place[0] + q * u, place[1] + q * v), ORANGE, 4.5)
+                s.dot(*p(place[0] + q * u, place[1] + q * v), ORANGE, 3.6)
             dx, dy = {'north': (12, 8), 'east': (4, 20), 'south': (12, 0), 'west': (-2, -10)}[d]
             s.text(b[0] + dx, b[1] + dy, num(len(cuts)), bold=True, size=18)
         s.dot(*p(*place), INK, 5)

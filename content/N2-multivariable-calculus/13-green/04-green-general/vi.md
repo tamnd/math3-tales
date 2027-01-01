@@ -5,17 +5,17 @@ quote: "Tôi đứng ở một phía suốt cả đời. Chưa ai nói cho tôi 
 by: "Cây cọc thứ ba tính từ góc rào"
 ---
 
-Mùa xuân nào ông hàng xóm cũng gửi sang một tờ hóa đơn về con dê. Con dê được buộc vào một cái cột sau nhà kho. Cỏ ở trong hàng rào cũ là của nông trại, còn cỏ ở ngoài là của ông hàng xóm, nên nếu con dê đứng ở ngoài thì hóa đơn ấy đúng. Khổ nỗi là cái hàng rào. Cụ cố của bác trồng cỏ dựng hàng rào vào một năm mưa nhiều, không có dây mà cũng chẳng có kiên nhẫn, hễ gặp vũng nước là cụ đi vòng. Các vũng nước đã khô từ lâu. Hàng rào thì vẫn còn đủ một trăm góc.
+Mùa xuân nào ông hàng xóm cũng gửi sang một tờ hóa đơn về con dê. Con dê được buộc vào một cái cột sau nhà kho. Cỏ ở trong hàng rào cũ là của nông trại, còn cỏ ở ngoài là của ông hàng xóm, nên nếu con dê đứng ở ngoài thì hóa đơn ấy đúng. Rắc rối là ở cái hàng rào. Cụ cố của bác trồng cỏ dựng hàng rào vào một năm mưa nhiều, không có dây mà cũng chẳng có kiên nhẫn, hễ gặp vũng nước là cụ đi vòng. Các vũng nước đã khô từ lâu. Hàng rào thì vẫn còn đủ một trăm góc.
 
 "Trong hay ngoài?" bác trồng cỏ hỏi. Con dê đang ăn, và xem ra ở phía nào cũng hài lòng như nhau.
 
-![Hình 1. Hàng rào của cụ cố nhìn từ trên xuống, có một trăm góc, có con dê và một người bù nhìn.](figs/01-vi.svg)
+![Hình 1. Hàng rào của cụ cố nhìn từ trên xuống, có một trăm góc, có con dê và một bù nhìn.](figs/01-vi.svg)
 
 ## Đếm trên đường đi ra
 
-Cậu Oliver thấy chuyện này dễ. Con dê nhìn về phía nào cũng có hàng rào, vậy là ở trong. Cô bé Alice chỉ sang người bù nhìn ở bên kia khúc quanh. Bù nhìn nhìn về phía nào cũng thấy hàng rào. Nếu đó là lý do thì cả hai đều ở trong. Nhưng giữa hai chỗ ấy chỉ có đúng một lớp rào, nên phải có một bên sai.
+Cậu Oliver thấy chuyện này dễ. Con dê nhìn về phía nào cũng có hàng rào, vậy là ở trong. Cô bé Alice chỉ sang con bù nhìn ở bên kia khúc quanh. Bù nhìn ngó về phía nào cũng gặp rào. Nhưng giữa dê và bù nhìn chỉ có đúng một lớp rào, mà cứ trèo qua rào là đổi phía. Vậy một bên ở trong, một bên ở ngoài, tuy cả hai nhìn thấy y như nhau.
 
-Muốn biết bên nào thì không cần lần theo hàng rào. Từ chỗ con dê, ta cứ đi thẳng ra đến tận đồng trống, và đếm xem phải trèo qua rào mấy lần. Mỗi lần trèo qua là một lần đổi phía. Đến cuối thì chắc chắn ta ở ngoài. Bây giờ nghĩ ngược lại: trước lần trèo cuối cùng ta ở trong, trước lần áp chót ta ở ngoài, cứ thế lùi dần. Trèo một số lẻ lần thì lúc đầu ở trong, trèo một số chẵn lần thì lúc đầu ở ngoài.
+Muốn biết ai ở đâu thì không cần lần theo hàng rào. Từ chỗ con dê, ta cứ đi thẳng ra đến tận đồng trống, và đếm xem phải trèo qua rào mấy lần. Đến cuối thì chắc chắn ta ở ngoài. Bây giờ nghĩ ngược lại: trước lần trèo cuối cùng ta ở trong, trước lần áp chót ta ở ngoài, cứ thế lùi dần. Trèo một số lẻ lần thì lúc đầu ở trong, trèo một số chẵn lần thì lúc đầu ở ngoài.
 
 | Đi thẳng ra ngoài | Bắc | Đông | Nam | Tây |
 |---|---:|---:|---:|---:|
@@ -24,21 +24,21 @@ Muốn biết bên nào thì không cần lần theo hàng rào. Từ chỗ con 
 
 ![Hình 2. Từ mỗi chỗ có bốn đường thẳng đi ra. Từ chỗ con dê, số lần cắt rào luôn lẻ, từ chỗ bù nhìn thì luôn chẵn.](figs/02-vi.svg)
 
-Con dê ở trong. Đi đường khác thì số lần có thể khác, nhưng lẻ vẫn là lẻ, chẵn vẫn là chẵn. Còn nếu đường đi chỉ chạm vào một góc, mà hàng rào vẫn nằm nguyên ở một phía, thì không tính là trèo qua.
+Con dê ở trong. Đi đường khác thì số lần có thể khác, nhưng lẻ vẫn là lẻ, chẵn vẫn là chẵn. Còn nếu đường đi chỉ chạm vào một góc, mà hàng rào vẫn nằm nguyên ở một phía, thì không tính là trèo qua. Đường nào chạy dọc theo một đoạn rào thì bỏ, chọn đường khác ngay bên cạnh.
 
 ## Chỉ có một phía trong
 
-Cách đếm ấy dựa vào một điều mà ở sân chưa ai nói ra: hàng rào có đúng hai phía, một phía trong và một phía ngoài. Hàng rào khép kín, nghĩa là quay về đúng cây cọc đầu tiên. Và không chỗ nào hàng rào tự cắt mình. Một đường cong kín như thế gọi là **đường cong đơn đóng**. Hình số tám cũng khép kín, nhưng tự cắt ở giữa. Đi dọc theo số tám thì một vòng nằm bên tay trái, vòng kia nằm bên tay phải. Khi ấy câu "ruộng ở bên tay trái" không còn nghĩa cho cả hình.
+Cách đếm ấy dựa vào một điều mà ở sân chưa ai nói ra: hàng rào có đúng hai phía, một phía trong và một phía ngoài. Hàng rào khép kín, nghĩa là quay về đúng cây cọc đầu tiên. Và không chỗ nào hàng rào tự cắt mình. Một đường cong kín như thế gọi là **đường cong kín đơn**. Hình số tám cũng khép kín, nhưng tự cắt ở giữa. Đi dọc theo số tám thì một vòng nằm bên tay trái, vòng kia nằm bên tay phải. Khi ấy câu "ruộng ở bên tay trái" không còn nghĩa cho cả hình.
 
 ![Hình 3. Bên trái là một đường cong kín không tự cắt. Bên phải là hình số tám: một vòng nằm bên tay trái người đi, vòng kia nằm bên tay phải.](figs/03-vi.svg)
 
-Mỗi đường cong đơn đóng trong mặt phẳng có đúng một phía trong và một phía ngoài. Đó là **định lý Jordan**. Với hàng rào gồm những đoạn thẳng, cách đếm ở trên đã gần thành một chứng minh. Nhưng một đường cong còn có thể uốn lượn trong từng khúc uốn, cứ thế mãi, không có lấy một đoạn thẳng, và khi ấy chứng minh vừa dài vừa khó. Ở đây ta tạm tin định lý này mà không chứng minh.
+Mỗi đường cong kín đơn trong mặt phẳng có đúng một phía trong và một phía ngoài. Đó là **định lý Jordan**. Với hàng rào gồm những đoạn thẳng, cách đếm ở trên đã gần thành một chứng minh. Nhưng cũng có những đường cong mà trong mỗi khúc uốn lại có những khúc uốn nhỏ hơn, không bao giờ hết, chẳng có lấy một đoạn thẳng. Khi ấy chứng minh vừa dài vừa khó. Ở đây ta tạm tin định lý này mà không chứng minh.
 
-Vậy định lý Green có đúng cho thửa ruộng như thế không? Riêng với hàng rào này thì ta đã có đủ mọi thứ. Ta cắt từ góc này sang góc kia, lúc nào cũng cắt qua phía trong, cho đến khi chỉ còn toàn tam giác. Thửa ruộng có một trăm góc cho $98$ tam giác, vì mỗi nhát cắt lấy đi một tam giác và một góc, còn ba góc cuối cùng cũng làm thành một tam giác. Dải lên bắc nào đi qua tam giác cũng liền một mảnh, dải sang đông cũng vậy. Thế nên định lý đúng cho từng tam giác, theo Chương 13.2, và ở các hàng giậu chung thì đường đi triệt tiêu, như ở Chương 13.3.
+Vậy định lý Green có đúng cho thửa ruộng như thế không? Riêng với hàng rào này thì ta đã có đủ mọi thứ. Ở Hình 4, thửa ruộng được cắt từ góc này sang góc kia, lúc nào cũng cắt qua phía trong, cho đến khi chỉ còn toàn tam giác. Ruộng nào có cạnh thẳng cũng tìm được những nhát cắt như thế, và điều này ta tạm tin. Thửa ruộng có một trăm góc cho $98$ tam giác, vì mỗi nhát cắt lấy đi một tam giác và một góc, còn ba góc cuối cùng cũng làm thành một tam giác. Dải lên bắc nào đi qua tam giác cũng liền một mảnh, dải sang đông cũng vậy. Thế nên định lý đúng cho từng tam giác, theo Chương 13.2, và ở các hàng giậu chung thì đường đi triệt tiêu, như ở Chương 13.3.
 
 ![Hình 4. Thửa ruộng trong hàng rào, cắt thành 98 tam giác.](figs/04-vi.svg)
 
-Hàng rào cong ở khắp nơi thì không phải lúc nào cũng cắt được như thế. Ta đặt một lưới ô vuông nhỏ lên thửa ruộng. Định lý đúng cho các ô nguyên vẹn, phần còn lại là một dải mẩu vụn mỏng dọc theo rào. Ô vuông càng nhỏ thì phần góp của mẩu vụn càng ít, ít đến mức nào cũng được, nhưng chứng minh điều này thì dài hơn, và ta cũng tạm tin như vậy. Tóm lại, định lý Green đúng ở phía trong mọi hàng rào đơn đóng ghép từ hữu hạn đoạn trơn.
+Hàng rào cong ở khắp nơi thì không phải lúc nào cũng cắt được như thế. Ta đặt một lưới ô vuông nhỏ lên thửa ruộng. Định lý đúng cho các ô nguyên vẹn, phần còn lại là một dải mẩu vụn mỏng dọc theo rào. Ô vuông càng nhỏ thì phần góp của mẩu vụn càng ít, ít đến mức nào cũng được, nhưng chứng minh điều này thì dài hơn, và ta cũng tạm tin như vậy. Tóm lại, định lý Green đúng ở phía trong mọi hàng rào kín, không tự cắt, ghép từ hữu hạn đoạn trơn.
 
 ::: {.verse}
 **Hàng rào của cụ cố**
@@ -64,7 +64,7 @@ Oliver chẳng muốn đẩy bánh xe dọc theo một trăm cạnh. Cậu thử
 
 Alice đi quanh cột theo ba đường tròn rồi ghi lại:
 
-| Cách cột | Độ mạnh | Độ dài đường tròn | Cả vòng |
+| Cách cột | Độ mạnh | Độ dài đường tròn | Số của vòng |
 |---:|---:|---:|---:|
 | $2$ | $\frac12$ | $4\pi$ | $2\pi$ |
 | $1$ | $1$ | $2\pi$ | $2\pi$ |
@@ -72,19 +72,19 @@ Alice đi quanh cột theo ba đường tròn rồi ghi lại:
 
 ![Hình 5. Gió quanh cột. Ở khoảng cách 2, gió chỉ mạnh bằng một nửa so với ở khoảng cách 1.](figs/05-vi.svg)
 
-Không lần nào được $0$, mà lần nào cũng ra cùng một số. Định lý sai chăng? Không, chỉ là Oliver dùng định lý ở chỗ không dùng được. Định lý cần một ngọn gió có độ dốc không nhảy ở *toàn bộ* phía trong. Ngay tại cột thì ngọn gió này không tồn tại, vì ở đó $1/r$ là phép chia cho $0$. Oliver đã thử mọi chỗ, trừ đúng một chỗ, và cả con số $2\pi$ đến từ chỗ ấy.
+Không lần nào được $0$, mà lần nào cũng ra cùng một số. Định lý sai chăng? Không, chỉ là Oliver dùng định lý ở chỗ không dùng được. Định lý cần một ngọn gió có độ dốc không nhảy ở *toàn bộ* phía trong. Ngay tại cột thì ngọn gió này không tồn tại, vì ở đó $1/r$ là phép chia cho $0$. Công thức độ dốc của Oliver đúng ở mọi chỗ khác. Cậu chỉ bỏ sót đúng một chỗ này, và cả con số $2\pi$ đến từ đây.
 
-Chương 13.3 đã chỉ cách làm. Ta coi cái cột như một cái ao. Vẽ một đường tròn nhỏ quanh cột, nhỏ đến mức nằm gọn trong hàng rào. Giữa hàng rào và đường tròn, gió tốt ở mọi nơi và rot bằng $0$. Vậy hai vòng bằng nhau, nếu cả hai đều đi ngược chiều kim đồng hồ, mà vòng nhỏ là $2\pi$. Một trăm cái góc không hề ảnh hưởng đến kết quả.
+Chương 13.3 đã chỉ cách làm. Ta coi cái cột như một cái ao. Vẽ một đường tròn nhỏ quanh cột, nhỏ đến mức nằm gọn trong hàng rào. Ở phần ruộng giữa hàng rào và đường tròn, gió không hỏng ở chỗ nào, và rot bằng $0$. Vậy đi hết mép của phần ruộng ấy thì được $0$. Mép này có hai phần: hàng rào đi ngược chiều kim đồng hồ, còn đường tròn nhỏ thì đi theo chiều kim đồng hồ, giống như ở cái ao. Đi theo chiều kim đồng hồ, đường tròn cho $-2\pi$. Vậy hàng rào cho $2\pi$, bằng đúng số của đường tròn khi cả hai cùng đi ngược chiều kim đồng hồ. Một trăm cái góc không hề ảnh hưởng đến kết quả.
 
-![Hình 6. Cái cột được khoét ra bằng một đường tròn nhỏ. Ở phần ruộng giữa hai đường đi, rot bằng 0, nên hai vòng lớn bằng nhau.](figs/06-vi.svg)
+![Hình 6. Cái cột được khoét ra bằng một đường tròn nhỏ. Là mép của phần ruộng ở giữa, đường tròn được đi theo chiều kim đồng hồ để cỏ ở bên tay trái. Ở phần ruộng ấy rot bằng 0, nên hai đường đi cộng lại được 0.](figs/06-vi.svg)
 
-Còn nếu cột đứng ngoài hàng rào? Khi ấy gió tốt ở toàn bộ phía trong, phép thử của Oliver là đủ, và cả vòng bằng $0$. Vậy bánh xe chỉ có thể cho một trong hai số, $2\pi$ hoặc $0$, và số ấy cho biết cột ở trong hay ở ngoài. Bánh xe chẳng đếm lần trèo nào, cũng chẳng nhìn vào đám cỏ.
+Còn nếu cột đứng ngoài hàng rào? Khi ấy ở toàn bộ phía trong, gió không hỏng ở chỗ nào, phép thử của Oliver là đủ, và số của vòng bằng $0$. Vậy bánh xe chỉ có thể cho một trong hai số, $2\pi$ hoặc $0$, và số ấy cho biết cột ở trong hay ở ngoài.
 
 ## Sợi dây cũng nói như thế
 
-Số $2\pi$ ấy từ đâu ra thì có thể thấy tận mắt. Buộc một sợi dây vào cột, đưa đầu kia cho người đi cầm. Gió thổi vuông góc với dây, mạnh $1/r$. Một bước sang ngang làm dây quay một góc nhỏ thì dài bằng $r$ nhân góc ấy, và cứ mỗi đơn vị độ dài, gió cho $1/r$. Nhân lại thì được đúng góc quay. Còn bước thẳng ra xa cột thì không được gì. Vậy tổng dọc đường đi chính là góc mà sợi dây đã quay.
+Số $2\pi$ ấy từ đâu ra thì có thể thấy tận mắt. Buộc một sợi dây vào đầu cột, cao đến mức dây vắt qua được trên các lớp rào, rồi đưa đầu kia cho người đi cầm. Gió thổi vuông góc với dây, mạnh $1/r$. Bây giờ bước sang ngang một bước. Dây quay một góc nhỏ, ta đo góc ấy bằng radian. Bước chân dài bằng $r$ nhân với góc ấy, và cứ mỗi đơn vị độ dài, gió cho $1/r$. Nhân lại thì được đúng góc quay. Còn bước thẳng ra xa cột thì không được gì. Vậy tổng dọc đường đi chính là góc mà sợi dây đã quay.
 
-Alice cầm dây đi hết hàng rào. Đến góc thứ năm mươi, dây đã quay khoảng một vòng rưỡi quanh cái cột của con dê. Rồi hàng rào đưa cô quay lại ở mặt bên kia, và dây cũng quay ngược về. Đến góc cuối cùng, dây dừng ở đúng một vòng, $2\pi$. Sau đó cô buộc dây vào người bù nhìn. Dây đưa qua đưa lại, và rốt cuộc quay được $0$ vòng.
+Alice cầm dây đi hết hàng rào. Đến góc thứ năm mươi, dây đã quay khoảng một vòng rưỡi quanh cái cột của con dê. Rồi hàng rào đưa cô quay lại theo mặt trong, và dây cũng quay ngược về. Đến góc cuối cùng, dây dừng ở đúng một vòng, $2\pi$. Sau đó cô buộc dây vào bù nhìn. Dây đưa qua đưa lại, và rốt cuộc quay được $0$ vòng.
 
 ![Hình 7. Số vòng quay của dây dọc theo một trăm góc. Quanh con dê còn lại một vòng, quanh bù nhìn không còn vòng nào.](figs/07-vi.svg)
 
@@ -92,38 +92,38 @@ Alice cầm dây đi hết hàng rào. Đến góc thứ năm mươi, dây đã 
 
 ![Hình 8. Từ con dê không chịu nói đến một vòng đi biết trả lời.](figs/08-vi.svg)
 
-Tờ hóa đơn được gửi trả ông hàng xóm, kèm một hình vẽ. Nhưng bác trồng cỏ không viết thêm lời chào nào. Con dê đã ở trong thì bù nhìn phải ở ngoài, tức là suốt sáu mươi năm nay bù nhìn của bác canh lúa mạch cho ông hàng xóm, mà chưa ai trả công.
+Tờ hóa đơn được gửi trả ông hàng xóm, kèm một hình vẽ. Nhưng bác trồng cỏ không viết thêm lời chào nào. Con dê đã ở trong thì bù nhìn phải ở ngoài, tức là suốt sáu mươi năm nay bù nhìn của bác canh yến mạch cho ông hàng xóm, mà chưa ai trả công.
 
 ::: {.verse}
 **Sợi dây ở cột**
 
-| Sợi dây quay một vòng trời,
-| Quay thêm nửa nữa rồi thôi, quay về.
+| Sợi dây quay trọn một vòng,
+| Quay thêm nửa nữa, thong dong quay về.
 | Đến nơi cọc cũ, ngồi nghe:
 | Một vòng, dây nói, chẳng hề dối ai.
 | Dê trong rào, chớ cãi hoài,
-| Hóa đơn xin trả ra ngoài cổng kia.
+| Hóa đơn gửi trả tận tay láng giềng.
 :::
 
-Vậy là đi một vòng thì biết ai đang ở trong ruộng. Nhưng thư trả lời của ông hàng xóm đến ngay chuyến sau: ông đòi tiền thuê thửa ruộng nằm cạnh đám lúa mạch, mà tiền thuê thì tính theo diện tích. Liệu có thể đi quanh một thửa ruộng rồi về nhà với diện tích của nó, mà không đặt bàn chân nào lên cỏ?
+Vậy là đi một vòng thì biết ai đang ở trong ruộng. Nhưng thư trả lời của ông hàng xóm đến ngay chuyến thư sau: ông đòi tiền thuê một thửa ruộng khác, nằm cạnh đám yến mạch và là của ông, mà tiền thuê thì tính theo diện tích. Liệu có thể chỉ đi vòng quanh một thửa ruộng mà biết được diện tích, không đặt một bàn chân nào lên cỏ?
 
 ## Bí mật toán học
 
-> **Định lý Jordan (tạm tin):** một đường cong đơn đóng trong mặt phẳng chia phần còn lại của mặt phẳng thành đúng hai phần: phía trong, bị chặn, và phía ngoài, không bị chặn.
+> **Định lý Jordan (tạm tin):** một đường cong kín đơn trong mặt phẳng chia phần còn lại của mặt phẳng thành đúng hai phần: phía trong, bị chặn, và phía ngoài, không bị chặn.
 >
 > **Lẻ và chẵn:** cho một hàng rào kín gồm các đoạn thẳng, không tự cắt. Đường thẳng đi từ một điểm ra thật xa cắt hàng rào một số lẻ lần nếu điểm ấy ở trong, một số chẵn lần nếu điểm ấy ở ngoài.
 >
-> **Định lý Green:** cho $D$ là phía trong của một đường cong đơn đóng trơn từng khúc $C_0$, bỏ đi phía trong của các đường cong cùng loại $C_1,\dots,C_k$ nằm rời nhau trong đó. Nếu $P$ và $Q$ có các đạo hàm riêng liên tục trên một tập mở chứa $D$ và biên của $D$, thì $\oint_{\partial D}P\,dx+Q\,dy=\iint_D\Bigl(\dfrac{\partial Q}{\partial x}-\dfrac{\partial P}{\partial y}\Bigr)\,dA$, trong đó $C_0$ đi ngược chiều kim đồng hồ, còn $C_1,\dots,C_k$ đi theo chiều kim đồng hồ.
+> **Định lý Green:** cho $D$ là phía trong của một đường cong kín đơn trơn từng khúc $C_0$, bỏ đi phía trong của các đường cong cùng loại $C_1,\dots,C_k$ nằm rời nhau trong đó. Nếu $P$ và $Q$ có các đạo hàm riêng liên tục trên một tập mở chứa $D$ và biên của $D$, thì $\oint_{\partial D}P\,dx+Q\,dy=\iint_D\Bigl(\dfrac{\partial Q}{\partial x}-\dfrac{\partial P}{\partial y}\Bigr)\,dA$, trong đó $C_0$ đi ngược chiều kim đồng hồ, còn $C_1,\dots,C_k$ đi theo chiều kim đồng hồ.
 >
-> **Gió quanh cột:** dọc theo một đường cong đơn đóng đi ngược chiều kim đồng hồ và không qua cột, cả vòng bằng $2\pi$ nếu cột ở trong, bằng $0$ nếu cột ở ngoài.
+> **Gió quanh cột:** dọc theo một đường cong kín đơn đi ngược chiều kim đồng hồ và không qua cột, số của vòng bằng $2\pi$ nếu cột ở trong, bằng $0$ nếu cột ở ngoài.
 
-Ở đây định lý Green được chứng minh cho những miền cắt được thành hữu hạn miền cơ bản, còn với các miền khác thì ta tạm tin. Dòng cuối suy ra từ định lý, nhờ đường tròn nhỏ quanh cột. Ngọn gió này có rot bằng $0$ ở mọi nơi có gió. Nhưng vùng có gió bị thủng một lỗ ở chỗ cột, nên đây không phải gió của một quả đồi.
+Ở đây định lý Green được chứng minh cho những miền cắt được thành hữu hạn miền đơn giản, còn với các miền khác thì ta tạm tin. Ruộng nào có cạnh thẳng cũng cắt được thành tam giác từ góc này sang góc kia: điều này ta cũng tạm tin. Dòng cuối suy ra từ định lý, nhờ đường tròn nhỏ quanh cột. Ngọn gió này có rot bằng $0$ ở mọi nơi có gió, vậy mà vẫn không phải gió của một quả đồi, vì một vòng quanh cột cho $2\pi$, còn gió của quả đồi thì vòng nào cũng cho $0$. Cái lỗ ở chỗ cột không phải là lý do: ngọn gió thổi thẳng từ cột ra, mạnh $1/r$, cũng có cái lỗ ấy, mà lại là gió của một quả đồi.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đường cong đơn đóng | Một hàng rào, chứ không phải số tám | Để nói được trong và ngoài |
+| Đường cong kín đơn | Một hàng rào, chứ không phải số tám | Để nói được trong và ngoài |
 | Lẻ hay chẵn | Trèo qua rào trên đường đi ra | Chỉ cần một đường thẳng là biết |
 | Cắt thành tam giác | 100 góc cho 98 tam giác | Đưa định lý đến mọi thửa ruộng có cạnh thẳng |
 | Điểm bị thiếu | Phép thử đúng ở mọi nơi, trừ chỗ cột | Xem xét toàn bộ phía trong trước khi dùng định lý |

@@ -13,9 +13,9 @@ Each spring the neighbour sends a bill for the goat. She is tied to a pole behin
 
 ## Count on the way out
 
-Oliver found it easy. Wherever the goat looks, there is fence, so she is inside. Alice pointed to the scarecrow on the other side of the bend. He too sees fence in each direction. If this were a reason, then both of them would be inside. But between the two runs just one line of fence, so one of them is wrong.
+Oliver found it easy. Wherever the goat looks, there is fence, so she is inside. Alice pointed to the scarecrow on the other side of the bend. He too sees fence in each direction. But only one line of fence runs between the two, and whoever climbs over a fence changes the side. So one of the two is inside and the other is outside, although both see the same.
 
-One does not have to follow the fence to find out which. Go out from the goat in a straight line, as far as the open country, and count how often you climb over the fence. Each time you climb over it you change the side. At the end you are outside for sure. So go back in thought: before the last climb you were inside, before the one before it outside, and so on. After an odd number of climbs one comes from the inside, after an even number from the outside.
+One does not have to follow the fence to find out who is where. Go out from the goat in a straight line, as far as the open country, and count how often you climb over the fence. At the end you are outside for sure. So go back in thought: before the last climb you were inside, before the one before it outside, and so on. After an odd number of climbs one comes from the inside, after an even number from the outside.
 
 | Straight way out | North | East | South | West |
 |---|---:|---:|---:|---:|
@@ -24,7 +24,7 @@ One does not have to follow the fence to find out which. Go out from the goat in
 
 ![Figure 2. Four straight ways out from each of the two. From the goat the number of crossings is always odd, from the scarecrow always even.](figs/02-en.svg)
 
-The goat is inside. The numbers themselves depend on the way one takes, but not whether they are odd or even. If only a corner is touched and the fence stays on the same side, this does not count as a climb.
+The goat is inside. The numbers themselves depend on the way one takes, but not whether they are odd or even. If only a corner is touched and the fence stays on the same side, this does not count as a climb. A way that runs along a piece of the fence is of no use: choose one beside it.
 
 ## One inside
 
@@ -34,7 +34,7 @@ This counting rests on something that nobody in the yard had said aloud: that th
 
 That each simple closed curve in the plane has exactly one inside and one outside is the **theorem of Jordan**. For a fence with straight sides our counting is close to a proof. But a curve may also have bends within bends without end, and no straight piece anywhere, and then the proof is long and hard. Here we take the theorem on trust.
 
-And does Green's theorem hold for such a field? For this fence we have all we need. One can cut from corner to corner, always through the inside, until only triangles are left. A field with a hundred corners gives $98$ of them, because each cut takes away one triangle and one corner, and the last three corners are a triangle too. A strip to the north through a triangle is always one piece, and so is a strip to the east. So the law holds for each triangle, by Chapter 13.2, and at the common hedges the walks fall out, as in Chapter 13.3.
+And does Green's theorem hold for such a field? For this fence we have all we need. In Figure 4 it is cut from corner to corner, always through the inside, until only triangles are left. That one finds such cuts in each field with straight sides is true too, and we take it on trust. A field with a hundred corners gives $98$ of them, because each cut takes away one triangle and one corner, and the last three corners are a triangle too. A strip to the north through a triangle is always one piece, and so is a strip to the east. So the law holds for each triangle, by Chapter 13.2, and at the common hedges the walks fall out, as in Chapter 13.3.
 
 ![Figure 4. The field inside the fence, cut into 98 triangles.](figs/04-en.svg)
 
@@ -48,10 +48,10 @@ A fence that is bent everywhere cannot always be cut like this. One lays a net o
 | He came to another. He stood in a muddle
 |     And hammered the opposite way.
 |
-| The puddles dried up, but the posts are still standing.
-|     The goat stands between them and chews.
-| Ask her, in or out? She is not understanding
-|     Why anyone wants her to choose.
+| The puddles dried up, but the posts did not follow.
+|     They still go on winding about.
+| The goat pulls a tuft from the edge of the hollow
+|     And will not say in, or say out.
 :::
 
 ## The wind round the pole
@@ -72,17 +72,17 @@ Alice walked round the pole in three circles and wrote down what she got:
 
 ![Figure 5. The wind round the pole. At the distance 2 it is half as strong as at the distance 1.](figs/05-en.svg)
 
-Never $0$, and always the same number. Is the law wrong? No, but Oliver used it where it does not hold. It asks for a wind with slopes that do not jump, in the *whole* inside. At the pole itself this wind does not exist, for there $1/r$ is a division by $0$. Oliver had tested each place with one exception, and the whole $2\pi$ comes from there.
+Never $0$, and always the same number. Is the law wrong? No, but Oliver used it where it does not hold. It asks for a wind with slopes that do not jump, in the *whole* inside. At the pole itself this wind does not exist, for there $1/r$ is a division by $0$. Oliver's formula for the slopes holds at each other place. This one place he had left out, and the whole $2\pi$ comes from there.
 
-Chapter 13.3 says what to do. We treat the pole like a pond. Draw a small circle round it, so small that it lies inside the fence. Between the fence and the circle the wind is good everywhere and its scalar curl is $0$. So both rounds are equal, if we walk both counterclockwise, and the small one is $2\pi$. The hundred corners have no say in it.
+Chapter 13.3 says what to do. We treat the pole like a pond. Draw a small circle round it, so small that it lies inside the fence. In the field between the fence and the circle the wind has its slopes everywhere, and the scalar curl is $0$. So its whole edge gives $0$. This edge has two parts: the fence counterclockwise and, as at the pond, the small circle clockwise. Clockwise the circle gives $-2\pi$. So the fence gives $2\pi$, as much as the circle if one walks both counterclockwise. The hundred corners have no say in it.
 
-![Figure 6. The pole is cut out with a small circle. In the field between the two walks the scalar curl is 0, so both rounds have the same size.](figs/06-en.svg)
+![Figure 6. The pole is cut out with a small circle. As an edge of the field between, the circle is walked clockwise, with the grass on the left. The scalar curl is 0 there, so the two walks together give 0.](figs/06-en.svg)
 
-And if the pole stands outside the fence? Then the wind is good in the whole inside, Oliver's test is enough, and the round is $0$. So the wheel gives one of two numbers, $2\pi$ or $0$, and it tells whether the pole is inside. It has counted no climbs and looked at no grass.
+And if the pole stands outside the fence? Then the slopes exist in the whole inside, Oliver's test is enough, and the round is $0$. So the wheel gives one of two numbers, $2\pi$ or $0$, and it tells whether the pole is inside.
 
 ## The string tells it too
 
-One can see where this $2\pi$ comes from. Tie a string to the pole and let the walker hold the other end. The wind blows at a right angle to the string, with the strength $1/r$. A step sideways that turns the string by a small angle is $r$ times this angle long, and the wind gives $1/r$ for each unit of length. The product is the angle. A step straight away from the pole gives nothing. So the sum along the walk is the angle by which the string has turned.
+One can see where this $2\pi$ comes from. Tie a string to the top of the pole, so that it passes over the fence, and let the walker hold the other end. The wind blows at a right angle to the string, with the strength $1/r$. Now take a step sideways. It turns the string by a small angle, which we measure in radians, and its length is $r$ times this angle. For each unit of length the wind gives $1/r$. The product is the angle. A step straight away from the pole gives nothing. So the sum along the walk is the angle by which the string has turned.
 
 Alice took the string along the whole fence. At the fiftieth corner it had turned about one and a half times round the goat's pole. Then the fence led her back on its inner side, and the string turned back too. At the last corner it stood at exactly one turn, $2\pi$. Then she tied it to the scarecrow. It swung here and there, and at the end it had turned by $0$.
 
@@ -104,11 +104,11 @@ The bill went back to the neighbour with a drawing. But the farmer added no gree
 |
 | We came to the post where we started to walk.
 |     Once round, said the string, and no more.
-| So inside's the goat, and an end to the talk,
+| The goat is inside, and an end to the talk,
 |     And the bill can go under the door.
 :::
 
-The walk now knows who is in the field. But the neighbour's answer came by return of post: he wanted rent for the field that lies beside his oats, and the rent goes by the size. Can one walk round a field and come home with its size, without a single foot on the grass?
+The walk now knows who is in the field. But the neighbour's answer came by return of post: he wanted rent for another field, which lies beside his oats and belongs to him, and the rent goes by the size. Can one walk round a field and know its size, without a single foot on the grass?
 
 ## The mathematical secret
 
@@ -120,7 +120,7 @@ The walk now knows who is in the field. But the neighbour's answer came by retur
 >
 > **The wind round a pole:** along a simple closed curve that is walked counterclockwise and does not pass through the pole, the round is $2\pi$ if the pole is inside, and $0$ if it is outside.
 
-Green's theorem is proved here for the fields that can be cut into finitely many elementary regions, and taken on trust for the others. The last line follows from it with a small circle round the pole. In this wind the scalar curl is $0$ wherever it blows. The set where it blows has a hole at the pole, and so it is not the wind of a hill.
+Green's theorem is proved here for the fields that can be cut into finitely many elementary regions, and taken on trust for the others. That each field with straight sides can be cut into triangles from corner to corner is taken on trust too. The last line follows with a small circle round the pole. In this wind the scalar curl is $0$ wherever it blows, and still it is not the wind of a hill, because a round about the pole gives $2\pi$ and in the wind of a hill each round gives $0$. The hole at the pole is not the reason: the wind that blows straight away from the pole with the strength $1/r$ has the same hole, and it is the wind of a hill.
 
 ## Alice's notebook
 
