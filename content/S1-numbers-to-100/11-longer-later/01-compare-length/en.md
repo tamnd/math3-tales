@@ -7,7 +7,7 @@ by: "The crate at the landing"
 
 Oliver can see the top of Alice's head.
 
-He has never seen it before. It has a parting, as straight as a string.
+He has never seen it before. It is black and round.
 
 ![Who is taller today?](figs/01-en.svg)
 
@@ -25,7 +25,7 @@ Walk round the boat with Alice. What does she find?
 
 "You are standing on a crate!" says Alice.
 
-Oliver looks down. So he is.
+Oliver looks down. It is true.
 
 He jumps off. Now they stand back to back on the same boards, heel to heel.
 
@@ -35,7 +35,7 @@ He jumps off. Now they stand back to back on the same boards, heel to heel.
 
 Oliver is still taller. But only a little, about as much as his hand is long.
 
-On the wall of the ticket hut hang two oars, a blue one and a red one. They belong to Carla, who steers the ferry. The water is deep today, and she needs the longer one.
+On the wall of the ticket hut hang two oars, a blue one and a red one. They belong to Carla, who steers the ferry. The water is deep today, and she needs the longer one to reach the bottom.
 
 Oliver wants to help. He looks up. The blue oar sticks out further at the top.
 
@@ -47,7 +47,7 @@ Alice says nothing. She looks at the other ends, down by the floor.
 
 The red oar hangs low. The blue oar hangs on a higher hook. Its top is higher, and its foot is higher too.
 
-It has no crate. But it has a hook.
+The crate lifted Oliver up. The hook lifts the blue oar up.
 
 Carla takes both oars down. She stands them on the boards, side by side.
 
@@ -55,7 +55,7 @@ Carla takes both oars down. She stands them on the boards, side by side.
 
 ![And now? Which one is longer?](figs/05-en.svg)
 
-It is the red one. It was the longer one all the time, even on its low hook.
+It is the red one. It was the longer one before too. It only hung lower.
 
 Carla puts it on her shoulder and goes to the ferry. Oliver carries the blue oar back. He looks at its foot first and then at its top, to be sure.
 
@@ -64,8 +64,8 @@ Carla puts it on her shoulder and goes to the ferry. Oliver carries the blue oar
 
 | Stand on a crate and you look tall.
 | Jump off again, and you look small.
-| The crate is there, just where it stood,
-| and all you lost was only wood.
+| You did not shrink, you did not grow.
+| The crate has stayed behind, below.
 | So put your feet along one line
 | and set your back up close to mine.
 :::
@@ -84,31 +84,31 @@ Take two spoons from the kitchen, a long one and a short one.
 
 1. Hold both spoons in your fist, so that the short one sticks out more at the top.
 2. Show your fist to somebody at home. Ask: "Which spoon is longer?"
-3. Now stand both spoons on the table, side by side. Ask again.
+3. Now hold both spoons upright on the table, side by side. Ask again.
 
-Then change places. Somebody else holds the spoons, and you say what you must see before you answer.
+Then change places. Somebody else holds the spoons, and you say where you must look before you answer.
 
 ## The mathematical secret
 
-> Put the lower ends on one line. Then the one that reaches further is the longer one.
+> Lay both things straight, with one end of each on one line. Then the one that reaches further is the longer one.
 
 That is how we compare the **length** of two things. The red oar is **longer** than the blue oar, and the blue oar is **shorter** than the red one.
 
 ## Think about it
 
 1. Two ribbons start at the same edge of the table. The green one ends first. Which one is longer?
-2. A string is longer than a spoon. The spoon is longer than a fork. You do not see the string and the fork side by side. Which of them is longer? How do you know?
+2. Find a string that is longer than a spoon, and a fork that is shorter than the spoon. Do not lay the string beside the fork. Which of these two is longer? How do you know?
 3. A long rope lies on the floor. Carla rolls it up into a small ring. Is the rope shorter now?
 
 ::: {.answers}
-**Answers.** 1. The other one. It goes on where the green one has stopped. 2. The string. It reaches further than the spoon, and the spoon already reaches further than the fork. 3. No. Carla cut nothing off. Roll it out, and it is as long as before.
+**Answers.** 1. The other one. It goes on where the green one has stopped. 2. The string. It reaches further than the spoon, and the spoon already reaches further than the fork. 3. No. Carla cut nothing off. Pull it straight again, and it is as long as before.
 :::
 
 ## For the grown-up
 
 **The idea.** A length goes from one end to the other, so a look at one end is not enough. If the two things start on one line, the other ends give the answer. Measuring with shoes, hands or a ruler starts with the same line.
 
-**If it goes wrong.** Many children look only at the end that sticks out. Do not say that it is wrong. Ask: "And where does it begin?" Let the child push the two things into place with the hand, and ask again.
+**If it goes wrong.** Your child may look only at the end that sticks out. Do not say that it is wrong. Ask: "And where does it begin?" Let the child push the two things into place with the hand, and ask again.
 
 **Tomorrow.** Compare two things that cannot stand side by side, such as the door and the table. Take a string as the messenger. Ask before you carry it over: "What will the string tell us?"
 

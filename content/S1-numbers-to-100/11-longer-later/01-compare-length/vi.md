@@ -7,7 +7,7 @@ by: "Chiếc thùng gỗ trên bến"
 
 Oliver nhìn thấy đỉnh đầu của Alice.
 
-Trước giờ cậu chưa nhìn thấy bao giờ. Trên đó có một đường rẽ ngôi, thẳng như sợi chỉ.
+Trước giờ cậu chưa nhìn thấy bao giờ. Đỉnh đầu đen nhánh, tròn xoe.
 
 ![Hôm nay ai cao hơn?](figs/01-vi.svg)
 
@@ -25,7 +25,7 @@ Em đi vòng ra sau thuyền cùng Alice nhé. Cô bé thấy gì?
 
 "Cậu đứng trên thùng gỗ kìa!" Alice kêu lên.
 
-Oliver nhìn xuống. Ừ nhỉ.
+Oliver nhìn xuống. Đúng thật.
 
 Cậu nhảy xuống đất. Bây giờ hai bạn áp lưng vào nhau, cùng đứng trên sàn gỗ, gót chân chạm gót chân.
 
@@ -35,7 +35,7 @@ Cậu nhảy xuống đất. Bây giờ hai bạn áp lưng vào nhau, cùng đ�
 
 Oliver vẫn cao hơn. Nhưng chỉ hơn một chút, chừng một bàn tay của cậu.
 
-Trên vách nhà bán vé treo hai mái chèo, một mái màu xanh, một mái màu đỏ. Đó là mái chèo của bác Carla lái đò. Hôm nay nước sâu, bác cần mái chèo dài hơn.
+Trên vách nhà bán vé treo hai mái chèo, một mái màu xanh, một mái màu đỏ. Đó là mái chèo của bác Carla lái đò. Hôm nay nước sâu, bác cần mái chèo dài hơn để chống tới đáy.
 
 Oliver muốn giúp bác. Cậu ngẩng lên nhìn. Đầu trên của mái chèo xanh nhô cao hơn.
 
@@ -47,7 +47,7 @@ Alice chưa nói gì. Cô bé nhìn hai đầu bên dưới, gần sàn nhà.
 
 Mái chèo đỏ treo thấp. Mái chèo xanh treo ở cái móc cao hơn. Đầu trên cao hơn, mà đầu dưới cũng cao hơn.
 
-Mái chèo xanh không đứng trên thùng gỗ. Nhưng có cái móc.
+Thùng gỗ nâng Oliver lên. Còn cái móc thì nâng mái chèo xanh lên.
 
 Bác Carla gỡ cả hai mái chèo xuống. Bác dựng hai mái chèo trên sàn, sát bên nhau.
 
@@ -55,7 +55,7 @@ Bác Carla gỡ cả hai mái chèo xuống. Bác dựng hai mái chèo trên s�
 
 ![Còn bây giờ? Mái chèo nào dài hơn?](figs/05-vi.svg)
 
-Mái chèo đỏ! Từ đầu vẫn là mái chèo đỏ dài hơn, chỉ tại cái móc thấp quá.
+Mái chèo đỏ! Lúc nãy mái chèo đỏ cũng đã dài hơn rồi. Chỉ vì treo thấp nên mình tưởng ngắn.
 
 Bác Carla vác mái chèo đỏ lên vai, đi ra đò. Oliver mang mái chèo xanh đi cất. Cậu nhìn đầu dưới trước, rồi mới nhìn đầu trên, cho chắc.
 
@@ -67,16 +67,16 @@ Bác Carla vác mái chèo đỏ lên vai, đi ra đò. Oliver mang mái chèo x
 | Nhảy xuống đất xem nào:
 | Cái thùng còn ở đó.
 | Hai lưng áp vào nhau,
-| Chân đứng ngang một vạch.
+| Chân ngang hàng, đứng yên.
 | Nhìn chân xong, nhìn đầu,
-| Ai cao hơn, rành mạch.
+| Ai cao hơn, biết liền.
 :::
 
 Thùng gỗ bây giờ bỏ trống. Mà chỉ một lát là lại có kẻ trèo lên.
 
 ![Hôm nay ai cao hơn mấy con vịt?](figs/06-vi.svg)
 
-Euclid nhìn đàn vịt từ trên cao. Còn chuyện cái thùng thì chú chẳng kể.
+Euclid nhìn hai con vịt từ trên cao. Còn chuyện cái thùng thì chú chẳng kể.
 
 ## Đến lượt em
 
@@ -86,31 +86,31 @@ Em lấy trong bếp hai chiếc thìa, một chiếc dài, một chiếc ngắn
 
 1. Nắm cả hai chiếc thìa trong tay, sao cho chiếc ngắn nhô lên cao hơn.
 2. Giơ nắm tay cho một người trong nhà xem. Hỏi: "Thìa nào dài hơn?"
-3. Bây giờ dựng cả hai chiếc thìa trên mặt bàn, sát bên nhau. Hỏi lại lần nữa.
+3. Bây giờ giữ cả hai chiếc thìa đứng thẳng trên mặt bàn, sát bên nhau. Hỏi lại lần nữa.
 
-Rồi đổi vai. Người kia cầm thìa, còn em nói xem phải nhìn thấy chỗ nào thì mới trả lời được.
+Rồi đổi vai. Người kia cầm thìa, còn em nói: phải nhìn chỗ nào thì mới biết?
 
 ## Bí mật toán học
 
-> Đặt đầu dưới của hai vật ngang nhau. Vật nào vươn xa hơn thì vật ấy dài hơn.
+> Đặt hai vật cho thẳng, một đầu của hai vật ngang nhau. Vật nào vươn xa hơn thì vật ấy dài hơn.
 
 Đó là cách so sánh **độ dài**. Mái chèo đỏ **dài hơn** mái chèo xanh, còn mái chèo xanh **ngắn hơn** mái chèo đỏ.
 
 ## Thử nghĩ xem
 
-1. Hai dải ruy băng cùng bắt đầu từ một mép bàn. Dải màu xanh hết trước. Dải nào dài hơn?
-2. Sợi dây dài hơn chiếc thìa. Chiếc thìa dài hơn chiếc dĩa. Em không được đặt sợi dây cạnh chiếc dĩa. Thứ nào dài hơn? Sao em biết?
+1. Hai dải ruy băng cùng bắt đầu từ một mép bàn. Dải màu xanh lá hết trước. Dải nào dài hơn?
+2. Em tìm một sợi dây dài hơn chiếc thìa, và một chiếc dĩa (có nơi gọi là nĩa) ngắn hơn chiếc thìa. Sợi dây với chiếc dĩa không nằm cạnh nhau. Trong hai thứ ấy, thứ nào dài hơn? Sao em biết?
 3. Một sợi dây dài nằm trên sàn. Bác Carla cuộn lại thành một vòng nhỏ. Sợi dây có ngắn đi không?
 
 ::: {.answers}
-**Trả lời.** 1. Dải kia. Dải xanh dừng lại thì dải kia vẫn còn đi tiếp. 2. Sợi dây. Sợi dây vươn xa hơn chiếc thìa, mà chiếc thìa đã vươn xa hơn chiếc dĩa. 3. Không. Bác Carla có cắt đi khúc nào đâu. Trải ra, sợi dây vẫn dài như trước.
+**Trả lời.** 1. Dải kia. Dải xanh lá dừng lại thì dải kia vẫn còn đi tiếp. 2. Sợi dây. Sợi dây vươn xa hơn chiếc thìa, mà chiếc thìa đã vươn xa hơn chiếc dĩa. 3. Không. Bác Carla có cắt đi khúc nào đâu. Kéo thẳng ra, sợi dây vẫn dài như trước.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Độ dài tính từ đầu này đến đầu kia, nên chỉ nhìn một đầu thì chưa đủ. Khi hai vật cùng bắt đầu từ một vạch, đầu còn lại sẽ cho câu trả lời. Sau này bé đo bằng chiếc giày, bằng gang tay hay bằng thước thì cũng bắt đầu từ một vạch như thế.
 
-**Khi bé nhầm.** Nhiều bé chỉ nhìn đầu nào nhô ra. Đừng bảo bé là sai. Hãy hỏi: "Thế bắt đầu từ chỗ nào nhỉ?" Để bé tự đẩy hai vật cho ngang nhau rồi hỏi lại.
+**Khi bé nhầm.** Bé có thể chỉ nhìn đầu nào nhô ra. Đừng bảo bé là sai. Hãy hỏi: "Thế bắt đầu từ chỗ nào nhỉ?" Để bé tự đẩy hai vật cho ngang nhau rồi hỏi lại.
 
 **Ngày mai.** Cùng bé so sánh hai vật không đặt cạnh nhau được, như cái cửa và cái bàn. Lấy một sợi dây làm người đưa tin. Trước khi mang dây sang, hãy hỏi: "Con đoán sợi dây sẽ bảo gì?"
 

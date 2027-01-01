@@ -48,9 +48,9 @@ def oar(x, foot, length, colour):
 
 def wall(s, floor):
     """The blue wall of the ticket hut from near, with its window, and the boards in front of it."""
-    s.rect(0, 0, s.w, s.h, '#5b8dc0')
+    s.rect(0, 0, s.w, s.h, '#b9d3e8')                                              # light, so that the blue oar stands out
     for x in range(0, s.w, 50):
-        s.line(x, 0, x, floor, '#3f78b5', 2)
+        s.line(x, 0, x, floor, '#9dbdd8', 2)
     s.rect(0, floor, s.w, s.h - floor, WOOD)
     s.line(0, floor, s.w, floor, DARK, 2.5)
 
@@ -63,11 +63,11 @@ def spoon(x, bowl_top, length, w, colour):
 
 
 TEXT = {
-    'en': dict(hidden='Oliver and Alice look over a boat that lies upside down, and his head is far above hers', feet='The same two children without the boat: Oliver stands on a crate',
-               back='Oliver and Alice stand back to back on the boards, and he is a little taller', hooks='A blue and a red oar hang on a blue wall. The blue one hangs higher at both ends', floor='The two oars stand on the boards, and the red one is longer',
+    'en': dict(hidden='Oliver and Alice look over a boat that lies upside down, and his head is far above hers', feet='The two children from the other side, with the boat behind them: Oliver stands on a crate',
+               back='Oliver and Alice stand back to back on the boards, and he is a little taller', hooks='A blue and a red oar hang on a light blue wall. The blue one hangs higher at both ends. Alice looks on', floor='The two oars stand on the boards, and the red one is longer',
                cat='The cat sits on the crate beside a duck', home='A fist holds two spoons, and beside it the same spoons stand on a table'),
-    'vi': dict(hidden='Oliver và Alice nhìn qua một chiếc thuyền úp, đầu Oliver cao hơn hẳn đầu Alice', feet='Vẫn hai bạn ấy, không còn chiếc thuyền che: Oliver đứng trên thùng gỗ',
-               back='Oliver và Alice đứng áp lưng trên sàn gỗ, Oliver cao hơn một chút', hooks='Mái chèo xanh và mái chèo đỏ treo trên vách xanh. Cả hai đầu mái chèo xanh đều ở cao hơn', floor='Hai mái chèo đứng trên sàn gỗ, mái chèo đỏ dài hơn',
+    'vi': dict(hidden='Oliver và Alice nhìn qua một chiếc thuyền úp, đầu Oliver cao hơn hẳn đầu Alice', feet='Hai bạn nhìn từ phía bên kia, chiếc thuyền ở sau lưng: Oliver đứng trên thùng gỗ',
+               back='Oliver và Alice đứng áp lưng trên sàn gỗ, Oliver cao hơn một chút', hooks='Mái chèo xanh và mái chèo đỏ treo trên vách xanh nhạt. Cả hai đầu mái chèo xanh đều ở cao hơn. Alice đứng nhìn', floor='Hai mái chèo đứng trên sàn gỗ, mái chèo đỏ dài hơn',
                cat='Chú mèo ngồi trên thùng gỗ, bên cạnh một con vịt', home='Một nắm tay cầm hai chiếc thìa, bên cạnh vẫn hai chiếc thìa ấy đứng trên mặt bàn'),
 }
 
@@ -76,11 +76,15 @@ def draw(lang, t, num):
     k, floor = 1.62, 322
 
     # 1 and 2: with the boat in front, and without it
-    for name, title, covered in (('01', 'hidden', True), ('02', 'feet', False)):
+    for name, title, covered in (('01', 'hidden', True), ('02', 'feet', False)):   # in the second picture we have walked round: the boat is behind them, and left and right have changed
         s = Sheet(700, 380)
         landing(s, floor)
-        s.add(crate(270 - CRATE * BOX * k / CRATE / 2, floor + 4, BOX * k / CRATE))
-        s.add(kit.person('oliver', 270, floor + 4 - BOX * k, k, 1, -60), kit.person('alice', 420, floor + 4, k, -1, -60))
+        foot, look = (floor + 4, 1) if covered else (floor + 36, -1)
+        boy, girl = 350 - 80 * look, 350 + 70 * look
+        if not covered:
+            s.add(hull(350, floor + 10, 290, 118, BOATS['yellow']))
+        s.add(crate(boy - BOX * k / 2, foot, BOX * k / CRATE))
+        s.add(kit.person('oliver', boy, foot - BOX * k, k, look, -60), kit.person('alice', girl, foot, k, -look, -60))
         if covered:
             s.add(hull(350, 372, 290, 118, BOATS['yellow']))
         s.save(name, lang, t[title])
@@ -101,9 +105,12 @@ def draw(lang, t, num):
     wall(s, floor)
     low = 318
     for x, foot, length, colour in ((310, low - BLUE_FOOT, BLUE, BOATS['blue']), (400, low - RED_FOOT, RED, BOATS['red'])):
+        top = foot - length
+        s.path(f'M{x} {top - 17} L{x - 9} {top + 12} V{top + 29} H{x + 9} V{top + 12} Z', stroke='#7a5a2c', width=3.5, opacity=0, extra='stroke-linejoin="round"')
         s.add(oar(x, foot, length, colour))
-        s.path(f'M{x - 15} {foot - length + 52} h30 v-9 M{x - 15} {foot - length + 52} v-9', stroke=INK, width=5, opacity=0, extra='stroke-linecap="round"')
-    s.add(guest('carla', 560, 372, 1.5, -1, 12), kit.person('oliver', 150, 372, 1.5, 1, 20))
+        s.line(x - 9, top + 29, x + 9, top + 29, '#7a5a2c', 3.5)
+        s.dot(x, top - 17, INK, 6.5)
+    s.add(guest('carla', 560, 372, 1.5, -1, 12), kit.person('oliver', 190, 372, 1.5, 1, 20), kit.person('alice', 90, 372, 1.5, 1))
     s.save('04', lang, t['hooks'])
 
     # 5: both on the boards
@@ -119,7 +126,8 @@ def draw(lang, t, num):
     # 6: the cat is tall now
     s = Sheet(700, 300)
     landing(s, 230, 110)
-    s.add(crate(300, 262, 1.9), kit.cat(344, 262 - 1.9 * CRATE + 4, 1.5, '#26241f'), duck(510, 266, 1.25, -1), duck(600, 262, 1.05, -1))
+    box = BOX * k * 1.5 / 1.25                                                     # as in picture 3, where the cat is drawn 1.25 times as large
+    s.add(crate(344 - box / 2, 262, box / CRATE), kit.cat(344, 262 - box + 3, 1.5, '#26241f'), duck(510, 266, 1.25, -1), duck(600, 262, 1.05, -1))
     s.save('06', lang, t['cat'])
 
     # 7: two spoons in a fist, and on the table
