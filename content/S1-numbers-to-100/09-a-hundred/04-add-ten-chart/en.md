@@ -7,7 +7,7 @@ by: "The drop"
 
 Somebody in Flora's room says *drip*.
 
-It is not Alice. It is not Oliver. Euclid never says such things.
+It is not Alice. It is not Oliver. And it is not Euclid, for he is a cat, and a cat says other things.
 
 It is the cupboard. There is a small hole in the roof, and all night the rain has come in. It runs down behind the boards and into box 26.
 
@@ -23,7 +23,7 @@ It is only a sponge. It is quite dry, and it is not pleased. Nobody knocked.
 
 *Drip.*
 
-A drop cannot count. It does not care what comes after twenty-six. A drop can only do one thing, and that is down.
+A drop cannot count. It does not care what comes after twenty-six. A drop can do only one thing: it can fall.
 
 So Alice looks at the box under 26. But what is its number? She puts a finger on 26 and walks on, box by box. She goes to the wall, and then along the next row, until she stands under the water.
 
@@ -52,17 +52,17 @@ Twenty-six, thirty-six, forty-six, fifty-six. The six at the end has come along 
 
 | Drip goes the drop, and it falls by a floor:
 | twenty-six first, and then ten boxes more.
-| Thirty-six, forty-six. Look at the end:
-| six comes along with it, just like a friend.
+| Thirty-six, forty-six. Look to the right:
+| there is the six, and it sits very tight.
 :::
 
-Only one box is warm and dry, and it is taken. It is the one just over the water. Water does not fall up, and Euclid knows that.
+One box is the warmest of all, and it is taken. It is the one just over the water. Water does not fall up, and Euclid knows that.
 
 ![The box is too small, and he sits on the number. Which number is it?](figs/05-en.svg)
 
 He looks down at the drops. He has no wish to move.
 
-And under box 56 stands Professor Abel. He has heard that something is coming down.
+The water falls on, for the next boxes are empty: sixty-six, seventy-six, eighty-six. But in box 96, at the very bottom, there is a bucket. And beside it stands Professor Abel. He has heard that something is coming down.
 
 ![What does the professor get? What is he hoping for?](figs/06-en.svg)
 
@@ -74,7 +74,7 @@ Tear a drop out of paper, as small as your thumb nail. Lay the chart on the tabl
 
 ![Where shall the drop begin?](figs/07-en.svg)
 
-1. Put the drop on a number near the top, for example 23. Say what stands one floor down. Then let the drop fall and look.
+1. Put the drop on a number near the top, for example 23. Lay a coin on the box under it, so that nobody can read the number. Say the number. Then take the coin away and let the drop fall.
 2. Now one of you chooses the first box and the number of floors, for example three. The other says where the drop will stop. Only then may it fall.
 3. Let the drop climb back. Say the numbers on the way up.
 
@@ -82,9 +82,9 @@ Look at the two digits while the drop falls. Which one changes? Which one stays?
 
 ## The mathematical secret
 
-> One row down is ten more, because there are ten steps along the rows. One row up is ten less.
+> One floor down is one row down. That is ten more, because there are ten steps along the rows. One row up is ten less.
 
-The last digit tells the **ones**, and it stays the same. The first digit tells the **tens**, and it goes up by one.
+The last digit tells the **ones**, and it stays the same. The first digit tells the **tens**, and it goes up by one. The numbers from 1 to 9 have no ten yet, so 4 becomes 14. And under the last row there is no box at all.
 
 ## Think about it
 
@@ -94,13 +94,15 @@ The last digit tells the **ones**, and it stays the same. The first digit tells 
 
 ::: {.answers}
 **Answers.** The cat sits on 16, because that is ten less than 26. 1. Box 68. 2. Box 62. 3. It is in box 65. That is ten and ten more, so twenty more.
+
+**The bucket.** The professor gets water. He hopes for a fish. He always does.
 :::
 
 ## For the grown-up
 
 **The idea.** To add ten, a child need not count ten steps. The ones stay, and there is one more ten. Later this turns 26 + 30 into three short steps: 36, 46, 56.
 
-**If it goes wrong.** Some children say 27 for the box under 26, because for them "next" is always one more. Others count ten steps each time and lose one on the way. Ask: "How many boxes does the drop jump over, all the way along the row?" Let them walk it once with a finger and then fall.
+**If it goes wrong.** Your child may say 27 for the box under 26, because "next" has always been one more. Or it counts ten steps each time and loses one on the way. Ask: "How many steps is it to the box under the drop, if we walk along the row?" Let them walk it once with a finger and then fall.
 
 **Tomorrow.** Say a number on the way, and your child says the one that is ten more. Then change over. Take a turn with ten less as well. Stop while it is still fun.
 
