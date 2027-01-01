@@ -52,7 +52,7 @@ def draw(lang, t, num):
     s.save('01', lang, t['pile'])
 
     # 2: the cat walks through it
-    s = Sheet(700, 430)
+    s = Sheet(700, 452)
     lane(s, 110, houses=False)
     rest, n = pile(540, 250, 22)
     assert n == RODS - COUNTED
@@ -107,9 +107,10 @@ def draw(lang, t, num):
     s = Sheet(700, 380)
     sand(s)
     for n, x in ((1, 120), (2, 350), (3, 580)):
-        for i, (a, b) in enumerate({1: [(0, 0)], 2: [(-52, 0), (52, 0)], 3: [(0, -108), (-52, 0), (52, 0)]}[n], 1):
+        places = {1: [(0, 0)], 2: [(-52, 0), (52, 0)], 3: [(0, -108), (-52, 0), (52, 0)]}[n]
+        assert len(places) == n
+        for a, b in places:
             s.add(raft(x + a, 248 + b, .76))
-        assert i == n
         s.add(slate(x, 356, str(100 * n) if n < 3 else '', .94))
     s.save('07', lang, t['slates'])
 

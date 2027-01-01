@@ -19,7 +19,7 @@ But Oliver is a tidy boy. He looks at the red tray. Nothing is in it, and what h
 
 ![What can you read on the table now, from left to right?](figs/02-en.svg)
 
-Three, five. Oliver writes it on a slip just like that. He lays the slip on Greta's knee, because she is always looking down.
+Oliver finds a slip of paper in his left sock. Then he writes down what he can read: three, five. He lays the slip on Greta's knee, because she is always looking down.
 
 Greta reads it and takes some rods from her heap. Her tea is still hot when the basket is ready.
 
@@ -45,7 +45,7 @@ While Oliver is still thinking, somebody climbs into the red tray. He turns roun
 
 ![What does Euclid look like from above?](figs/06-en.svg)
 
-Like a 0! So Oliver writes a 0 on the card. Three, zero, five. That is three hundred and five again.
+Oliver climbs on a stool and looks again. Like a 0! So he writes a 0 on the card. Three, zero, five. That is three hundred and five again.
 
 *Nothing is in it, and it stays.*
 

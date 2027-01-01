@@ -17,7 +17,7 @@ She pulls at the 8.
 
 ![Who was sitting under the 8?](figs/02-en.svg)
 
-A zero! It has been sitting there in the dark the whole time.
+Somebody blinks, for the light is bright out here. It is a zero! It has been sitting there in the dark the whole time.
 
 Now Alice pulls at the 5. The zero comes along with it, for it belongs to the 5. The card does not say five at all. It says fifty.
 
@@ -35,13 +35,13 @@ Now the label has to go back. Alice lays the cards on the ground, nicely side by
 
 ![How many digits do you see? And how many trays has the counting table?](figs/04-en.svg)
 
-Six digits, and only three trays! That cannot be the heap.
+Alice walks along it from one end to the other, and that takes a while. Six digits, and only three trays! That cannot be the heap.
 
-Oliver picks up the 50. He remembers how thick the label was. So he lays the 50 on the 300 and pushes.
+Oliver picks up the 50. He remembers how thick the label was. So he lays the 50 on the 300.
 
 ![He pushes until the two right edges meet. What can you read then?](figs/05-en.svg)
 
-Three hundred and fifty. The 50 has covered two zeros.
+Oliver pushes, and two zeros go in under the 50. Three hundred and fifty.
 
 Now the 8 goes on top, right edge on right edge, and it covers the last zero. Three, five, eight.
 

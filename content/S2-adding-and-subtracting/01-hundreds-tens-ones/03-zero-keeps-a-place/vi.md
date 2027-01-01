@@ -19,7 +19,7 @@ Nhưng Oliver là cậu bé ngăn nắp. Cậu nhìn khay đỏ. Khay chẳng đ
 
 ![Bây giờ nhìn từ trái sang phải, em đọc được gì?](figs/02-vi.svg)
 
-Ba, năm. Oliver viết y như thế lên tờ giấy. Cậu đặt tờ giấy lên đầu gối bà Greta, vì bà toàn nhìn xuống.
+Oliver lục tất bên trái, thấy một tờ giấy. Trên bàn có gì, cậu viết y như thế: ba, năm. Cậu đặt tờ giấy lên đầu gối bà Greta, vì bà toàn nhìn xuống.
 
 Bà Greta đọc, rồi rút que trong đống của bà ra đan. Chén trà của bà còn nóng mà giỏ đã xong.
 
@@ -45,7 +45,7 @@ Oliver còn đang nghĩ thì có ai đó trèo vào khay đỏ. Ai đó quay hai
 
 ![Nhìn từ trên xuống, Euclid giống cái gì?](figs/06-vi.svg)
 
-Giống số 0! Thế là Oliver viết số 0 lên thẻ. Ba, không, năm. Lại là ba trăm linh năm.
+Oliver trèo lên ghế nhìn lại lần nữa. Giống số 0! Thế là cậu viết số 0 lên thẻ. Ba, không, năm. Lại là ba trăm linh năm.
 
 *Khay không có gì, nhưng khay vẫn ở đó.*
 

@@ -99,7 +99,7 @@ The numbers 0 to 9 are written with one **digit**. In 246 the 2 is in the **hund
 
 **The idea.** We write all numbers with ten digits, and that works because the place has a meaning too. The same 2 can be two, twenty or two hundred. Each written sum that your child will learn leans on this, and so does each look at a price.
 
-**If it goes wrong.** Your child may read 246 digit by digit, "two, four, six", and not hear a number in it. Ask of one digit only: "Two of what?" Some children begin on the right, as Oliver did with his light rods. Then let them lay the digits under the plates from left to right before they fetch anything.
+**If it goes wrong.** Your child may read 246 digit by digit, "two, four, six", and not hear a number in it. Ask of one digit only: "Two of what?" Your child may also begin on the right, as Oliver did with his light rods. Then let your child lay the digits under the plates from left to right before fetching anything.
 
 **Tomorrow.** Read the house numbers and the bus numbers on your way. Choose one with three digits and ask which of its digits is worth the most. It is often not the biggest digit.
 

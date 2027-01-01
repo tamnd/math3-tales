@@ -9,7 +9,7 @@ Sau quảng trường Làng Mái Đỏ có một con ngõ. Đầu ngõ treo tấ
 
 Nhà đầu tiên là nhà bà Greta. Bà đan giỏ suốt ngày. Ghế của bà cao quá, chân bà không chạm đất. Mà bà thì chẳng ngẩng lên bao giờ.
 
-"Ai để que liễu ngoài cửa nhà bà ấy nhỉ?" bà hỏi. "Có bao nhiêu que?"
+"Ngoài cửa nhà bà có đống que liễu," bà nói. "Có bao nhiêu que nhỉ?"
 
 ![Em đoán xem đống này có bao nhiêu que? Cứ nói một số đi.](figs/01-vi.svg)
 

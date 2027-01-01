@@ -17,7 +17,7 @@ Cô bé kéo thử số 8.
 
 ![Ai nấp dưới số 8 thế?](figs/02-vi.svg)
 
-Một số 0! Nãy giờ số 0 ngồi trong bóng tối, im thin thít.
+Có ai đó chớp chớp mắt, vì ngoài này sáng quá. Một số 0! Nãy giờ số 0 ngồi trong bóng tối, im thin thít.
 
 Alice kéo tiếp số 5. Số 0 đi theo luôn, vì số 0 ấy là của số 5. Thẻ này có phải là năm đâu. Thẻ này là năm mươi.
 
@@ -35,13 +35,13 @@ Giờ phải trả cái nhãn về chỗ cũ. Alice đặt ba thẻ xuống đ�
 
 ![Em thấy mấy chữ số? Còn bàn đếm que có mấy khay?](figs/04-vi.svg)
 
-Sáu chữ số, mà chỉ có ba khay! Đống que này làm sao ghi như thế được.
+Alice đi từ đầu này sang đầu kia, đi mãi mới hết. Sáu chữ số, mà chỉ có ba khay! Đống que này làm sao ghi như thế được.
 
-Oliver cầm thẻ 50 lên. Cậu nhớ cái nhãn lúc nãy dày lắm. Thế là cậu đặt thẻ 50 lên thẻ 300 rồi đẩy.
+Oliver cầm thẻ 50 lên. Cậu nhớ cái nhãn lúc nãy dày lắm. Thế là cậu đặt thẻ 50 lên thẻ 300.
 
 ![Oliver đẩy tới khi hai mép phải trùng nhau. Lúc ấy em đọc được số nào?](figs/05-vi.svg)
 
-Ba trăm năm mươi. Thẻ 50 che mất hai số 0 rồi.
+Oliver đẩy, hai số 0 chui tọt xuống dưới thẻ 50. Ba trăm năm mươi.
 
 Đến lượt thẻ 8 nằm lên trên cùng, mép phải trùng mép phải, che nốt số 0 cuối. Ba, năm, tám.
 

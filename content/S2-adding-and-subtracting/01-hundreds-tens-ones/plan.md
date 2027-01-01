@@ -2,7 +2,7 @@
 
 A number up to 999 is rods, bundles and big bundles here, in each tale. Greta (bà Greta) weaves on her high stool and does not look up. So the children count, lay and write for her. The counting table comes in 1.2, after the bands of 1.1. The things that the chapter draws for itself are in `door.py`: the pile with the ends of its rods, the slate, the cards, the woven tub, the plates and the cotton buds.
 
-Who is wrong: Alice in 1.1, Oliver in 1.2 and 1.3, both in 1.4. Who finds the way out: Oliver in 1.1, 1.2 and 1.3, Alice in 1.4.
+Who is wrong: Alice in 1.1, Oliver in 1.2 and 1.3, Alice in 1.4. Who finds the way out: both in 1.1, Alice in 1.2, Euclid and Oliver in 1.3, Oliver in 1.4.
 
 ## 1.1 The Heap by the Door / Đống que bên cửa
 
@@ -14,11 +14,11 @@ Who is wrong: Alice in 1.1, Oliver in 1.2 and 1.3, both in 1.4. Who finds the wa
 
 ## 1.2 A Bread Basket as Big as a Bath / Giỏ bánh mì to bằng cái bồn tắm
 
-- First picture: Alice sits in a basket. Question: what is the basket for?
+- First picture: the table with 6, 4 and 2, and the slip with 246. Question: what is in each tray?
 - The hand: the three digits of the order go under the three trays, one card each. Then each tray gets as many things as its card says.
 - Sentence: The tray says what the digit is worth. / Nằm ở khay nào, đáng giá khay ấy. At the end: Two rods are two, and two big bundles are two hundred. / Hai que lẻ là hai, hai bó to là hai trăm.
 - Numbers: 246, and the wrong 642. Mistake: the digits are right and the trays are wrong.
-- Pictures: 1 the basket, 2 the table with 6, 4, 2 and the order (what is wrong?), 3 the digits under the empty trays, 4 246 on the table, 5 two rods and two big bundles (what is the same?), 6 Alice without a basket, 7 both baskets (which one is for the baker?), 8 three plates.
+- Pictures: 1 the table with 6, 4, 2 and the order, 2 Alice in the basket (who else would fit in?), 3 two rods and two big bundles (what is not the same?), 4 Greta undoes the basket, 5 the digits under the empty trays (how many big bundles?), 6 246 on the table, 7 the basket with twelve rolls, 8 three plates.
 
 ## 1.3 The Cat in the Red Tray / Mèo nằm khay đỏ
 
@@ -38,4 +38,4 @@ Who is wrong: Alice in 1.1, Oliver in 1.2 and 1.3, both in 1.4. Who finds the wa
 
 ## 1.5 The workshop
 
-The play has the three trays. A tenth thing is refused until it is tied, and the child says first which number will stand under the trays. The game for two is "Biggest number": one throw at a time, and a digit never moves. The thing to make is nine cards that slide over each other. The next door: what comes when all three trays are full?
+The play has the three trays. One more rod comes, the child says first which number it will be, and a tenth thing has no groove until it is tied. The game for two is "Once Down, It Stays": one slip at a time, and a digit never moves. The thing to make is nine cards that slide over each other. The next door: what comes when all three trays are full?
