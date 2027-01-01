@@ -14,7 +14,7 @@ Thank you for helping. A short issue is enough for an error, for a sentence that
 
 ## Before you write a tale
 
-Read [how to write a tale](docs/writing.md), [how to write a chapter](docs/chapter.md) and [when a tale is done](docs/quality.md). The other pages in [docs](docs) are about the [history notes](docs/history.md), the [poems](docs/verses.md), the [plays](docs/plays.md), the [world](docs/world.md) and the [plan](docs/plan.md). The [atlas](docs/atlas.md) shows all volumes as places on one map.
+Read [how to write a tale](docs/writing.md), [how to write a tale for a child](docs/young.md), [how to write a chapter](docs/chapter.md) and [when a tale is done](docs/quality.md). The other pages in [docs](docs) are about the [history notes](docs/history.md), the [poems](docs/verses.md), the [plays](docs/plays.md), the [world](docs/world.md) and the [plan](docs/plan.md). The [atlas](docs/atlas.md) shows all volumes as places on one map.
 
 ## The language of this repository
 
