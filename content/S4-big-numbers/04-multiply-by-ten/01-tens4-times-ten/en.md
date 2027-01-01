@@ -33,15 +33,15 @@ Ten peppermints roll into her hand. The single has become a roll! And where a ro
 
 Oliver lifts the nightcap a little and says that he is sorry. The machine goes on sleeping.
 
-Then they sort. Each kind of pack has its own place.
+Then they sort. Crates, tins, rolls and singles each get a place of their own.
 
-![The evening is above, the morning is below. Which place has nothing in it now?](figs/04-en.svg)
+![The evening is above, the morning is below. Which place was full in the evening, and is empty now?](figs/04-en.svg)
 
-The three rolls have become three tins, and that is three hundred. The six singles have become six rolls, and that is sixty. And the singles? There are none left, because each of them is a roll now. So Alice writes a 0 in the last place.
+The three rolls have become three tins, and that is three hundred. The six singles have become six rolls, and that is sixty. And the singles? There are none left, because each of them is a roll now. Alice writes the number down, one digit for each place: 3, then 6, and a 0 for the empty place at the end.
 
 Three hundred and sixty. Ten times thirty-six is three hundred and sixty.
 
-On the second evening they lay four tins and seven singles on the table. That is four hundred and seven. This time Alice wants to know the number before the machine does. First comes the 4, she thinks, then comes the 7, and then it is filled up with zeros. She writes 4700 on a piece of paper.
+On the second evening they lay four tins and seven singles on the table. That is four hundred and seven. This time Alice wants to know the number before the machine does. Ten times four hundred is four thousand, she thinks, so I need four digits. First the 4, then the 7, and zeros in the two places that are left. She writes 4700.
 
 ![It is the second evening. Is Alice right? Look at each piece, and think what it will be in the morning.](figs/05-en.svg)
 
@@ -55,9 +55,9 @@ The seven singles are seven rolls now. Seven rolls are seventy, not seven hundre
 
 *Each piece becomes the next bigger one.* And where there was none, none comes.
 
-On the third evening Yola looks under the table, behind the machine and into the sugar box. She is looking for Euclid. The cat has to go outside before it gets dark, and he must wait on the stairs until morning.
+And what happens to a crate? "It becomes ten crates," says Yola. "There is nothing bigger." Then she stops. She looks under the table, behind the machine and into the sugar box. Where is Euclid? Before it gets dark, the cat has to go out.
 
-![What is Yola afraid of?](figs/07-en.svg)
+![Why must Euclid sleep on the stairs?](figs/07-en.svg)
 
 ::: {.verse}
 **The Machine at Night**
@@ -72,12 +72,12 @@ On the third evening Yola looks under the table, behind the machine and into the
 
 ## Now you
 
-You need paper, scissors and a pencil. Ask a grown-up to cut twenty small cards with you. On five cards you draw a peppermint, on five a roll, on five a tin and on five a crate.
+You need paper, scissors and a pencil. Ask a grown-up to cut 36 small cards with you. Draw nine cards of each kind: a peppermint, a roll, a tin and a crate. Keep them in an envelope. You need the same cards in the whole chapter.
 
 ![It is evening above. Which cards will lie below in the morning?](figs/08-en.svg)
 
 1. Lay two rolls and three singles in a row. That is the evening. Say how many peppermints it is.
-2. Now you are the machine. Change each card for the next bigger one.
+2. Now you are the machine. Below each card you lay the next bigger one.
 3. Say the number of the morning, and say it all in one sentence: ten times twenty-three is ...
 4. Play a second evening with two tins and four singles, and a third evening with one tin and five rolls.
 
@@ -96,7 +96,7 @@ At school this is called multiplying by 10: 36 × 10 = 360.
 3. One morning there are exactly as many peppermints on the table as the evening before. And the machine has not made a mistake. What lay on the table?
 
 ::: {.answers}
-**Answers.** On the stairs: Yola is afraid of ten cats. At the table: 23 becomes 230, 204 becomes 2040 and 150 becomes 1500. There are always as many cards in the morning as in the evening. On the second morning there is no tin, because there was no roll in the evening.
+**Answers.** At the places: the last place, for the singles. On the stairs: there is nothing bigger than a cat. So the machine would make ten cats out of one. At the table: 23 becomes 230, 204 becomes 2040 and 150 becomes 1500. There are always as many cards in the morning as in the evening. On the second morning there is no tin, because there was no roll in the evening.
 
 1. Five tins and two rolls. That is 520.
 
@@ -107,7 +107,9 @@ At school this is called multiplying by 10: 36 × 10 = 360.
 
 ## For the grown-up
 
-**The idea.** Times 10 does not change how many pieces there are. It changes what each piece is: ones become tens, tens become hundreds, hundreds become thousands. So each digit moves one place to the left. The new 0 is not an ornament. It says that there are no ones.
+**The idea.** Times 10 does not change how many pieces there are. It changes what each piece is: ones become tens, tens become hundreds, hundreds become thousands. So each digit moves one place to the left. The new 0 says that there are no ones left.
+
+**The cards.** You cut, and your child draws. A circle is enough for a peppermint, and a long box for a roll. For today five or six of each kind will do, and the others can wait. At the end of the chapter you need all 36.
 
 **If it goes wrong.** Your child may say: "I just add a zero." On the paper that gives the right number here, but 36 + 0 is 36. Ask which piece has become which. If your child writes 4700 for ten times 407, do not correct the number. Lay four tins and seven singles, change the cards together and look for the seven tins.
 

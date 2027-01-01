@@ -6,8 +6,8 @@ sys.path.append(str(Path(__file__).parents[1]))
 
 import kit
 from landing import INK
-from lighthouse import BRASS, CREAM, NIGHT, RUST, bubble, card, crate, door, guest, mint, opened, roll, room, tin, wall
-from peppermint import desk, machine, paper
+from lighthouse import BRASS, CREAM, NIGHT, RUST, card, crate, guest, mint, opened, roll, room, stairs, tin
+from peppermint import desk, machine, paper, thought
 from sheet import Sheet, both
 from sums import ALICE, FIRST, SECOND, night, pieces
 
@@ -20,13 +20,13 @@ TEXT = {
         t2='The same table in the morning, with three tins and six rolls', t3='On the left one single and one roll in the evening. On the right an open roll with ten peppermints and an open tin with ten rolls.',
         t4='Four places for crates, tins, rolls and singles. Three rolls and six singles above, three tins and six rolls below, and the last place below is empty.',
         t5='Four tins and seven singles on the table. Alice has a paper with 4700.', t6='Four crates and seven rolls on the table. Alice has her paper with 4700.',
-        t7='The cat sits outside the door 200 and thinks of ten cats', t8='Cards: two rolls and three singles in the evening, and five empty cards for the morning'),
+        t7='The cat sits on the stairs outside the door 200. Yola stands at the door and thinks of ten cats.', t8='Cards: two rolls and three singles in the evening, and five empty cards for the morning'),
     'vi': dict(
         evening='buổi tối', morning='buổi sáng', t1='Chiếc máy đội mũ ngủ. Trên bàn có ba thỏi và sáu viên kẹo bạc hà rời.',
         t2='Vẫn chiếc bàn ấy vào buổi sáng, với ba hộp và sáu thỏi', t3='Bên trái là một viên và một thỏi lúc buổi tối. Bên phải là một thỏi mở ra có mười viên và một hộp mở ra có mười thỏi.',
-        t4='Bốn chỗ dành cho thùng, hộp, thỏi và viên rời. Hàng trên có ba thỏi và sáu viên, hàng dưới có ba hộp và sáu thỏi, chỗ cuối cùng bỏ trống.',
+        t4='Bốn chỗ dành cho thùng, hộp, thỏi và viên rời. Dãy trên có ba thỏi và sáu viên, dãy dưới có ba hộp và sáu thỏi, chỗ cuối cùng bỏ trống.',
         t5='Trên bàn có bốn hộp và bảy viên rời. Alice cầm tờ giấy ghi 4700.', t6='Trên bàn có bốn thùng và bảy thỏi. Alice cầm tờ giấy ghi 4700.',
-        t7='Mèo Euclid ngồi ngoài cánh cửa 200 và nghĩ đến mười con mèo', t8='Các tấm thẻ: buổi tối có hai thỏi và ba viên, buổi sáng có năm thẻ trống'),
+        t7='Mèo Euclid ngồi ở cầu thang, ngoài cánh cửa 200. Cô Yola đứng ở cửa và nghĩ đến mười con mèo.', t8='Các tấm thẻ: buổi tối có hai thỏi và ba viên, buổi sáng có năm thẻ trống'),
 }
 
 
@@ -89,15 +89,16 @@ def draw(lang, t, num):
         s.add(f'<text x="0" y="0" transform="translate(44 {y + 92}) rotate(-90)" text-anchor="middle" font-size="22" font-weight="600" fill="{INK}">{words}</text>')
         for i, x in enumerate(columns):
             n, kind = things[i], NAMES[i]
-            empty = not n and not known and i == 3
-            s.rect(x - 70, y, 140, 136, '#fff8e6' if empty else CREAM, RUST if empty else BRASS, 3 if empty else 1.6, r=8)
+            s.rect(x - 70, y, 140, 136, CREAM, BRASS, 1.6, r=8)
             k, dx, dy = dict(tin=(.62, 0, 42), roll=(.68, 66, 30), mint=(1.1, 32, 32), crate=(1, 0, 0))[kind]
             wide = 2 if n == 6 else 1
             for j in range(n):
                 s.add(THING[kind](x + (j % wide - (wide - 1) / 2) * dx, y + 128 - j // wide * dy, k))
-            if n or empty:
+            if n and known:
                 s.rect(x - 22, y + 142, 44, 42, '#fff', INK, 2, r=6)
-                s.text(x, y + 172, str(n) if known else '?', size=28, bold=True)
+                s.text(x, y + 172, str(n), size=28, bold=True)
+            elif not known:                                  # each place has its box, so no box gives the empty place away
+                s.rect(x - 22, y + 142, 44, 42, '#fff', INK, 2, r=6)
     s.save('04', lang, t['t4'])
 
     for name, things, dark in (('05', second, True), ('06', night(second), False)):
@@ -109,14 +110,13 @@ def draw(lang, t, num):
         spread(s, things, 340, 418, .8)
         s.save(name, lang, t['t5' if dark else 't6'])
 
-    s = Sheet(700, 360)
-    wall(s, '#8b93a8', '#747c92')
-    s.rect(0, 300, 700, 60, '#6d7386', INK, 2)
-    s.add(door(200, 130, 300, 2.1))
-    s.add(kit.cat(330, 322, 1.5))
-    bubble(s, 400, 60, 280, 170, (372, 236), [])
+    s = Sheet(700, 400)
+    step = stairs(s, 6, 340, 200, 207, 86, 13, labels=[200], windows=False)
+    s.add(guest('yola', *step(201), 1.2))
+    s.add(kit.cat(*step(205), 1.2, look=-1))
+    thought(s, 244, 14, 430, 158, (150, 168))
     for i in range(10):
-        s.add(kit.cat(436 + 52 * (i % 5), 140 + 76 * (i // 5), .9))
+        s.add(kit.cat(305 + 77 * (i % 5), 84 + 74 * (i // 5), .85))
     s.save('07', lang, t['t7'])
 
     s = Sheet(700, 360)

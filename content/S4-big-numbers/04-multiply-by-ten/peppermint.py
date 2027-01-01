@@ -130,6 +130,15 @@ def desk(s, y, h=170, inset=60):
     s.rect(12, y + h, s.w - 24, 18, '#a97c48', DARK, 2.6, r=3)
 
 
+def thought(s, x, y, w, h, head):
+    """What somebody thinks: a round cloud with its upper left corner at (x, y), and two small circles on the way to the head."""
+    cx, cy = max(x + 40, min(x + w - 40, head[0])), y + h if head[1] > y + h else y + h / 2
+    edge = (x if head[0] < x else x + w if head[0] > x + w else cx, cy)
+    for t, r in ((.35, 7), (.72, 11)):
+        s.add(f'<circle cx="{head[0] + (edge[0] - head[0]) * t:.1f}" cy="{head[1] + (edge[1] - head[1]) * t:.1f}" r="{r}" fill="#fff" stroke="{INK}" stroke-width="2.4"/>')
+    s.rect(x, y, w, h, '#fff', INK, 2.6, r=min(w, h) / 3)
+
+
 def tiny_boat(x, y, k=1.0, colour=RED):
     """A boat of the harbour seen from far away, 30 x 34 times k. (x, y) is the middle of its water line."""
     return at(x, y, k, f'<path d="M0 -6 V-34" stroke-width="2"/><path d="M2 -32 L14 -9 H2 Z" fill="#fffdf7"/><path d="M-2 -28 L-11 -9 H-2 Z" fill="{colour}"/><path d="M-15 -6 H15 L10 2 H-10 Z" fill="{WOOD}"/>', line=1.5)
