@@ -18,7 +18,7 @@ Oliver bảo rằng một đống như thế bao giờ cũng kéo đến ba ngư
 
 ![Hình 1. Hai cách xếp sáu viên bi lên đĩa. Mỗi cách được luật này cho phép nhưng luật kia thì không.](figs/01-vi.svg)
 
-**Mỗi luật cho phép bao nhiêu cách? Và nếu hai số ấy bằng nhau thì có lý do nào đúng cho cả bảy viên, hay một trăm viên, hay không?**
+**Mỗi luật cho phép bao nhiêu cách? Và nếu hai số ấy bằng nhau thì có lý do nào đúng cho cả bảy viên, thậm chí một trăm viên không?**
 
 Bạn hãy lấy sáu hạt đậu khô và một tờ giấy, rồi viết ra cả hai danh sách. Sau đó thử tìm cho mỗi cách của Oliver một bạn trong danh sách của Alice.
 
@@ -38,13 +38,13 @@ Cô cần một quy tắc chỉ nhìn vào một cách xếp, không cần danh 
 
 Oliver vừa xếp $2+2+2$, nên đang dùng ba chiếc đĩa. Cô lau gương hỏi xin lại một chiếc để đặt tách trà. Cậu dồn cả ba đống vào một đĩa, trả cô hai chiếc kia, rồi nhìn xem còn gì. Còn một đống 6 viên. Luật của cậu không cho phép đống ấy, nhưng luật của Alice thì cho.
 
-Cậu bèn thử làm vậy với những cách khác: **gom ba đống bằng nhau thành một**. Cách $2+1+1+1+1$ có bốn đống 1 viên. Ba đống trong đó gom lại thành đống 3 viên, và cậu được $3+2+1$, một cách có trong danh sách của Alice. Cách gồm sáu đống 1 viên thì thành $3+1+1+1$. Lần này cậu thất vọng, vì cách ấy chẳng có trong danh sách nào. Nó có một đống 3 viên, lại có cả ba đống bằng nhau.
+Cậu bèn thử làm vậy với những cách khác: **gom ba đống bằng nhau thành một**. (Ta gọi tắt đống có 3 viên là *đống 3*, đống có 1 viên là *đống 1*, cứ thế.) Cách $2+1+1+1+1$ có bốn đống 1. Ba đống trong đó gom lại thành một đống 3, và cậu được $3+2+1$, một cách có trong danh sách của Alice. Cách gồm sáu đống 1 thì thành $3+1+1+1$. Lần này cậu thất vọng, vì cách ấy chẳng có trong danh sách nào. Nó có một đống 3, lại có cả ba đống bằng nhau.
 
 Nhưng có ba đống bằng nhau thì lại gom được lần nữa. Khi ấy ta được $3+3$, và cách này có trong danh sách của Alice.
 
 ![Hình 3. Cái máy làm việc với ba cách của Oliver. Vòng tròn khoanh ba đống bằng nhau sắp được gom lại.](figs/03-vi.svg)
 
-Cái máy là như thế: chừng nào còn ba đống bằng nhau thì gom ba đống bằng nhau thành một. Máy phải có lúc dừng, vì mỗi lần gom là số đống giảm đi hai. Khi máy dừng thì không cỡ nào có mặt ba lần, nên nó luôn dừng trong danh sách của Alice. Bốn cách còn lại của Oliver không hề có ba đống bằng nhau. Chúng có trong cả hai danh sách, và máy để chúng y nguyên.
+Cái máy là như thế: chừng nào còn ba đống bằng nhau thì gom chúng thành một. Máy phải có lúc dừng, vì mỗi lần gom là số đống giảm đi hai. Khi máy dừng thì không cỡ nào có mặt ba lần, nên nó luôn dừng trong danh sách của Alice. Bốn cách còn lại của Oliver không hề có ba đống bằng nhau. Chúng có trong cả hai danh sách, và máy để chúng y nguyên.
 
 ::: {.verse}
 **Cái máy gom ba**
@@ -59,7 +59,7 @@ Cái máy là như thế: chừng nào còn ba đống bằng nhau thì gom ba �
 
 ## Cho máy chạy lùi
 
-Nửa sau bài thơ đã nói ra lối về. Hãy lấy một cách của Alice. Chừng nào còn một đống mà ba người chia đều được thì **chia đống ấy thành ba đống bằng nhau**. Từ $3+3$ ta đến $3+1+1+1$, rồi đến sáu đống 1 viên. Khi không còn đống nào chia ba được nữa, ta đang ở trong danh sách của Oliver.
+Nửa sau bài thơ đã nói ra lối về. Hãy lấy một cách của Alice. Chừng nào còn một đống mà ba người chia đều được thì **chia đống ấy thành ba đống bằng nhau**. Từ $3+3$ ta đến $3+1+1+1$, rồi đến sáu đống 1. Việc này cũng phải dừng: mỗi lần chia là thêm hai đống, mà sáu viên bi thì không thể nằm trong nhiều hơn sáu đống. Khi không còn đống nào chia ba được nữa, ta đang ở trong danh sách của Oliver.
 
 | Cách của Oliver | Gom lại | Cách của Alice | Chia ra |
 |---|---|---|---|
@@ -92,7 +92,11 @@ Khi nhiều bi hơn thì có một điều đáng ngờ. Hãy xếp $2+2+2+1+1+1
 
 Ba đống bằng nhau thì cùng một họ, và đống mới cũng thuộc họ ấy. Vì vậy các họ không bao giờ lẫn vào nhau, và số bi của mỗi họ giữ nguyên từ đầu đến cuối.
 
-Giả sử họ của đống 1 có 14 viên bi. Lúc máy dừng, không cỡ nào được có mặt ba lần. Khi ấy có mấy đống 1? Số bi trong các đống 3, 9, 27 thì chia hết cho ba. Vậy số đống 1 phải là phần dư khi chia 14 cho 3, tức là 2. Còn 12 viên, bằng bốn lần 3. Mỗi đống 9 dùng hết ba lần 3, nên số đống 3 là phần dư khi chia 4 cho 3, tức là 1. Phần còn lại là một đống 9. Vậy kết quả là $9+3+1+1$, không có kết quả nào khác. Với số bi nào cũng làm được từng bước như thế, còn trong họ của đống 2 thì ta đếm từng hai viên thay vì từng viên. **Ở mỗi bước, không có gì để chọn cả.** Vậy kết quả không phụ thuộc vào việc ai gom trước.
+Giả sử họ của đống 1 có 14 viên bi. Lúc máy dừng, không cỡ nào được có mặt ba lần. Khi ấy có mấy đống 1? Số bi trong các đống khác của họ, tức là đống 3, 9, 27, thì chia hết cho ba, mà đống 1 thì có nhiều nhất hai. Vậy số đống 1 phải là phần dư khi chia 14 cho 3, tức là 2.
+
+![Hình 6. Mười bốn viên bi của họ đống 1. Phải còn lại hai đống 1, vì có nhiều nhất hai đống như thế. Trong bốn nhóm ba viên, một nhóm ở lại làm đống 3, ba nhóm kia thành đống 9.](figs/06-vi.svg)
+
+Còn 12 viên, làm thành bốn nhóm ba viên. Mỗi đống 9 dùng hết ba nhóm, mà đống 3 thì có nhiều nhất hai. Vậy số đống 3 là phần dư khi chia 4 cho 3, tức là 1. Phần còn lại là một đống 9. Vậy kết quả là $9+3+1+1$, không có kết quả nào khác. Với số bi nào cũng làm được từng bước như thế, còn trong họ của đống 2 thì ta đếm theo đôi, cứ hai viên là một. **Ở mỗi bước, không có gì để chọn cả.** Vậy kết quả không phụ thuộc vào việc ai gom trước.
 
 Điều này cũng cho thấy cả hai chuyến đi và về đều về đúng nhà, với mọi số bi. Bắt đầu từ một cách của Oliver, gom lại, rồi chia ra. Mỗi họ vẫn có số bi như cũ, và bi lại nằm trong những đống nhỏ nhất của họ, như lúc đầu. Bắt đầu từ một cách của Alice, chia ra, rồi gom lại. Mỗi họ vẫn có số bi như cũ, mà chỉ có một kết quả không có ba đống bằng nhau. Vậy đó chính là cách ban đầu. Hai danh sách luôn dài bằng nhau.
 
@@ -105,39 +109,39 @@ Những số này đếm từ các danh sách viết ra đầy đủ. Cái máy 
 
 ## Một cái máy cần có gì
 
-Bạn hãy nghĩ đến một cái máy như vậy khi hai danh sách có luật khác hẳn nhau mà cứ dài bằng nhau hết lần này đến lần khác. D1 7.5 đã có một trường hợp như thế: số cách chỉ dùng đồng xu lẻ bằng số cách dùng những đồng xu khác nhau. Ở đó người ta gom hai đồng bằng nhau, thay vì ba.
+Bạn hãy nghĩ đến một cái máy như vậy khi hai danh sách có luật khác hẳn nhau mà cứ dài bằng nhau hết lần này đến lần khác. Truyện 7.5 của tập D1, "Chỉ đồng số lẻ, hay không đồng nào lặp", đã có một trường hợp như thế: có bao nhiêu cách trả tiền chỉ dùng các đồng có mệnh giá lẻ thì có bấy nhiêu cách trả dùng các đồng có mệnh giá đôi một khác nhau. Ở đó người ta gom hai đồng bằng nhau, thay vì ba.
 
 Nhưng "hết lần này đến lần khác" mới chỉ là dấu hiệu. Giả sử Oliver lười và chỉ nói: không được có đống 3, không được có đống 6. Cho đến tám viên bi, luật này giống hệt luật thật của cậu, và hai danh sách bằng nhau liền tám lần. Đến chín viên thì đống 9 lọt qua. Khi ấy cậu có 17 cách, còn Alice có 16.
 
 Cũng không phải máy nào cũng có lối về. Ta thử gom **hai** đống bằng nhau thành một, chừng nào còn hai đống bằng nhau, và bắt đầu từ bảy cách của Oliver.
 
-![Hình 6. Cái máy gom hai đống bằng nhau. Sáu trong bảy cách kết thúc ở 4 + 2, và từ đó không ai biết chúng đã đến từ đâu.](figs/06-vi.svg)
+![Hình 7. Cái máy gom hai đống bằng nhau. Sáu trong bảy cách kết thúc ở 4 + 2, và từ đó không ai biết chúng đã đến từ đâu.](figs/07-vi.svg)
 
-Máy này chạy cũng êm, và lần nào cũng dừng. Nhưng bây giờ 1, 2 và 4 thuộc cùng một họ, mà danh sách của Oliver không chỉ dùng những đống nhỏ nhất của họ ấy. Vì thế lối về bị mất. Ta chỉ còn nói được rằng số kết quả **nhiều nhất** là bằng số cách ban đầu: ở đây là 2 kết quả từ 7 cách.
+Máy này chạy cũng êm, và lần nào cũng dừng. Nhưng bây giờ 1, 2 và 4 thuộc cùng một họ, mà danh sách của Oliver không chỉ dùng những đống nhỏ nhất của họ ấy. Vì thế lối về bị mất. Ta chỉ còn nói được rằng số kết quả **không vượt quá** số cách ban đầu: ở đây là 2 kết quả từ 7 cách.
 
 ## Con đường đã đi
 
-![Hình 7. Chuyến đi và về của truyện này, cùng ba điều giữ cho nó đứng vững.](figs/07-vi.svg)
+![Hình 8. Chuyến đi và về của truyện này, cùng ba điều làm chỗ dựa.](figs/08-vi.svg)
 
 ::: {.verse}
 **Ai gom trước?**
 
 | Hai trước hay một trước,
-| Kết quả chỉ một thôi,
+| Cuối cùng vẫn thế thôi,
 | Vì họ nào họ nấy,
 | Chẳng lẫn lộn bao đời.
 |
 | Còn gom từng hai đống,
 | Sáu cách dồn một nơi.
 | Hỏi xưa từ đâu đến,
-| Bốn cộng hai chịu lời.
+| Bốn cộng hai cạn lời.
 :::
 
 Cô lau gương uống xong trà và thu đĩa về. Có hai cặp đôi đứng thành hàng trước tấm gương lớn nhất để ngắm mình. Rồi họ đổi chỗ và ngắm lại, định bụng sẽ thử cho hết mọi thứ tự. Số lần có một cặp đứng sát bên nhau nhiều hơn, hay số lần không có cặp nào nhiều hơn? Lần này chỉ có một bước đi một chiều, không có cái máy nào đưa được tất cả về nhà. Ghép được một nửa thì có ích gì không?
 
 ## Bí mật toán học
 
-> **Phân hoạch.** Một **phân hoạch của số nguyên** dương $n$ là một cách viết $n$ thành tổng các số nguyên dương, gọi là các **phần**. Thứ tự các phần không quan trọng.
+> **Phân hoạch.** Một **phân hoạch** của số nguyên dương $n$ là một cách viết $n$ thành tổng các số nguyên dương, gọi là các **phần**. Thứ tự các phần không quan trọng.
 >
 > **Định lý Glaisher.** Cho $k\ge2$. Số phân hoạch của $n$ mà không phần nào chia hết cho $k$ bằng số phân hoạch của $n$ mà không phần nào có mặt từ $k$ lần trở lên.
 
@@ -169,10 +173,10 @@ $$m=d_0+d_1k+d_2k^2+\cdots,\quad 0\le d_j<k$$
 
 ## Ghi chú lịch sử
 
-**Một người sưu tầm.** Định lý trên mang tên James Whitbread Lee Glaisher, người đã viết hơn 400 bài báo về toán học, thiên văn và lịch sử của chúng. Ông còn sưu tầm đồ gốm cổ, lúc đầu là gốm Delft, về sau là gốm Anh. Forsyth, người viết về cuộc đời ông, kể rằng đồ gốm chất đầy các phòng của ông, kể cả phòng ngủ, rồi đầy thêm mấy căn phòng trên đầu cầu thang, rồi đầy nốt một chỗ giống như nhà kho mà ông thuê.
+**Một người sưu tầm.** Định lý trên mang tên James Whitbread Lee Glaisher, người đã viết hơn 400 bài báo về toán học, thiên văn và lịch sử hai ngành ấy. Ông còn sưu tầm đồ gốm cổ, lúc đầu là gốm Delft, về sau là gốm Anh. Forsyth, người viết về cuộc đời ông, kể rằng đồ gốm chất đầy các phòng của ông, kể cả phòng ngủ, rồi đầy thêm mấy căn phòng ở đầu cầu thang, rồi đầy nốt một chỗ giống như nhà kho mà ông thuê.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "James Whitbread Lee Glaisher", MacTutor, Đại học St Andrews.*
 
-**Hai cách ghép cho cùng hai danh sách.** Với các phần lẻ và các phần khác nhau, có hai cách ghép cặp nổi tiếng. Một cách là của Glaisher, chính là cái máy của chúng ta với $k=2$. Cách kia là của James Joseph Sylvester, và nó làm việc với hình vẽ các đống. Hai cách ghép ra những cặp khác hẳn nhau. Sylvester nhận xét rằng một phép ghép như thế do trí óc tạo ra, hơn là một tính chất nằm sẵn trong những thứ được ghép.
+**Hai cách ghép cho cùng hai danh sách.** Với các phần lẻ và các phần khác nhau, có hai cách ghép cặp nổi tiếng. Một cách là của Glaisher, chính là cái máy của chúng ta với $k=2$. Cách kia là của James Joseph Sylvester, và nó làm việc với hình vẽ các đống. Hai cách ghép ra những cặp khác hẳn nhau. Sylvester nhận xét rằng phép ghép như thế là thứ trí óc tạo ra, hơn là tính chất có sẵn trong những thứ được ghép.
 
 *Nguồn: I. Pak, "Partition Bijections, a Survey", phần ghi chú ở cuối, có trích lời Sylvester.*

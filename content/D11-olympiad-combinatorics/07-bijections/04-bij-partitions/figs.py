@@ -1,4 +1,4 @@
-"""The seven pictures of D11 7.4: heaps of marbles on saucers, and a machine with a way back, all from sums.py."""
+"""The eight pictures of D11 7.4: heaps of marbles on saucers, and a machine with a way back, all from sums.py."""
 from collections import Counter
 from math import cos, pi, sin
 
@@ -12,41 +12,47 @@ TEXT = {
     'en': dict(
         oliver='Oliver', alice='Alice', yes='allowed', no='not allowed', by=['three people can share it', 'a size three times'], ol="Oliver's list", al="Alice's list", push='push three together', back='share out in three', self='its own partner', same='three equal heaps',
         twos='twos first', ones='ones first', start="Oliver's seven ways", stop='where the machine stops',
+        steps=['fourteen 1s: four threes and 2 over', 'four 3s: one three of them and 1 over', 'the end: 9 + 3 + 1 + 1'], stay='must stay',
         loop=["Oliver's list", 'only the smallest', 'heaps of a family', "Alice's list", 'no size', 'three times', 'push three equal heaps', 'share out in three'],
         facts=['It stops: each push', 'takes two heaps away', 'Families keep their', 'number of marbles', 'In each family only', 'one end is possible'],
         titles=['3 + 3 breaks the rule of Oliver, 2 + 2 + 2 breaks the rule of Alice', 'Two lists of seven ways, joined straight across',
                 'Three chains: 2+2+2 to 6, 2+1+1+1+1 to 3+2+1, and six ones over 3+1+1+1 to 3+3',
                 'Seven ways on the left, seven on the right, joined by the machine. Four are joined to themselves',
                 'From 2+2+2+1+1+1 two roads lead over 6+1+1+1 and over 3+2+2+2 to 6+3',
+                'Fourteen heaps of 1 with four rings around three each, then four heaps of 3 with one ring around three, then one heap of 9, one of 3 and two of 1',
                 'Seven ways on the left. Six arrows end at 4+2 and one at 5+1', 'A round trip between the two lists, and three facts below it']),
     'vi': dict(
-        oliver='Oliver', alice='Alice', yes='được phép', no='không được', by=['ba người chia đều được', 'một cỡ có mặt ba lần'], ol='Danh sách của Oliver', al='Danh sách của Alice', push='gom ba đống thành một', back='chia một đống thành ba', self='bạn của chính mình', same='ba đống bằng nhau',
+        oliver='Oliver', alice='Alice', yes='được phép', no='không được phép', by=['ba người chia đều được', 'một cỡ có mặt ba lần'], ol='Danh sách của Oliver', al='Danh sách của Alice', push='gom ba đống thành một', back='chia một đống thành ba', self='bạn của chính mình', same='ba đống bằng nhau',
         twos='đống 2 trước', ones='đống 1 trước', start='Bảy cách của Oliver', stop='chỗ máy dừng',
-        loop=['Danh sách Oliver', 'chỉ có đống nhỏ nhất', 'của mỗi họ', 'Danh sách Alice', 'không cỡ nào', 'có mặt ba lần', 'gom ba đống bằng nhau', 'chia một đống thành ba'],
+        steps=['mười bốn đống 1: bốn nhóm ba, dư 2', 'bốn đống 3: một nhóm ba, dư 1', 'kết quả: 9 + 3 + 1 + 1'], stay='phải ở lại',
+        loop=['Danh sách của Oliver', 'chỉ có đống nhỏ nhất', 'của mỗi họ', 'Danh sách của Alice', 'không cỡ nào', 'có mặt ba lần', 'gom ba đống bằng nhau', 'chia một đống thành ba'],
         facts=['Máy dừng: mỗi lần gom', 'số đống giảm đi hai', 'Mỗi họ giữ nguyên', 'số bi của mình', 'Trong mỗi họ chỉ có', 'một kết quả'],
         titles=['3 + 3 phạm luật của Oliver, 2 + 2 + 2 phạm luật của Alice', 'Hai danh sách bảy cách, nối thẳng ngang',
                 'Ba dãy: 2+2+2 đến 6, 2+1+1+1+1 đến 3+2+1, và sáu đống 1 qua 3+1+1+1 đến 3+3',
                 'Bảy cách bên trái, bảy cách bên phải, nối bằng cái máy. Bốn cách nối với chính mình',
                 'Từ 2+2+2+1+1+1 có hai đường, qua 6+1+1+1 và qua 3+2+2+2, cùng đến 6+3',
+                'Mười bốn đống 1, cứ ba đống khoanh một vòng, được bốn vòng. Rồi bốn đống 3 với một vòng khoanh ba đống. Cuối cùng là một đống 9, một đống 3 và hai đống 1',
                 'Bảy cách bên trái. Sáu mũi tên đến 4+2 và một mũi tên đến 5+1', 'Chuyến đi và về giữa hai danh sách, bên dưới là ba điều']),
 }
 
 
 def spots(n, d):
-    """Places for n marbles in one heap: up to six, in a small cluster."""
+    """Places for n marbles in one heap: up to six or nine, in a small cluster."""
     if n == 1:
         return [(0, 0)]
     if n == 5:
         return [(0, 0)] + [(d * 1.18 * cos(pi / 4 + i * pi / 2), d * 1.18 * sin(pi / 4 + i * pi / 2)) for i in range(4)]
     if n == 6:
-        return [(0, 0)] + [(d * 1.25 * cos(-pi / 2 + i * 2 * pi / 5), d * 1.25 * sin(-pi / 2 + i * 2 * pi / 5)) for i in range(5)]
+        return [(x * d, y * d * .55) for y in (-1, 1) for x in (-1, 0, 1)]
+    if n == 9:
+        return [(x * d, y * d) for y in (-1, 0, 1) for x in (-1, 0, 1)]
     r = {2: 0.55, 3: 0.64, 4: 0.78}[n] * d
     turn = {2: 0, 3: -pi / 2, 4: pi / 4}[n]
     return [(r * cos(turn + i * 2 * pi / n), r * sin(turn + i * 2 * pi / n)) for i in range(n)]
 
 
 def plate(n, b):
-    return b * {1: 1.9, 2: 2.6, 3: 2.8, 4: 3.1, 5: 3.8, 6: 3.9}[n]
+    return b * {1: 1.9, 2: 2.6, 3: 2.8, 4: 3.1, 5: 3.8, 6: 3.9, 9: 4.4}[n]
 
 
 def heaps(s, x, y, way, b=5, gap=5, at='start', mark=None):
@@ -95,9 +101,9 @@ def lists(s, t, left, right, dy=46, y0=62):
     s.text(545, 26, t['al'], size=16, bold=True)
     for i, (a, b) in enumerate(zip(left, right, strict=True)):
         y = y0 + i * dy
-        for way, x, at, tx, tat in ((a, 304, 'end', 10, 'start'), (b, 420, 'start', 680, 'end')):
-            heaps(s, x, y, way, 5, 4, at)
-            s.text(tx, y + 5, named(way), at=tat, size=15)
+        for way, x, at, side in ((a, 304, 'end', -1), (b, 420, 'start', 1)):
+            width = heaps(s, x, y, way, 5, 4, at)
+            s.text(x + side * (width + 12), y + 5, named(way), at=at, size=15)
 
 
 def straight(t, num):
@@ -163,6 +169,25 @@ def doubt(t, num):
     return s
 
 
+def fourteen(t, num):
+    s, gap = Sheet(700, 312), 8
+    rows = (((1,) * 14, (0, 3, 6, 9), 12), ((3, 3, 3, 3, 1, 1), (0,), 3), (end((1,) * 14), (), None))
+    for i, (way, rings, stay) in enumerate(rows):
+        y, x, at = (66, 158, 264)[i], 30, []
+        s.text(30, y - (40 if i == 2 else 34), t['steps'][i], at='start', size=15, bold=True)
+        for h in way:
+            r = plate(h, 7)
+            at.append((x, x + 2 * r, r))
+            x += 2 * r + gap
+        heaps(s, 30, y, way, 7, gap)
+        for k in rings:
+            (a, _, r), (_, b, _) = at[k], at[k + 2]
+            s.rect(a - 2, y - r - 4, b - a + 4, 2 * r + 8, None, ORANGE, 2.4, r=r + 4)
+        if stay is not None:
+            s.text(at[-1][1] + 12, y + 5, '← ' + t['stay'] + (': 1 + 1' if i == 0 else ': 3 + 1 + 1'), NO, 'start', 15)
+    return s
+
+
 def lost(t, num):
     s = Sheet(700, 384)
     s.text(160, 26, t['start'], size=16, bold=True)
@@ -170,8 +195,8 @@ def lost(t, num):
     goal = {(5, 1): 62, (4, 2): 246}
     for i, w in enumerate(OLIVER):
         y = 62 + i * 46
-        heaps(s, 304, y, w, 5, 4, 'end')
-        s.text(10, y + 5, named(w), at='start', size=15)
+        width = heaps(s, 304, y, w, 5, 4, 'end')
+        s.text(292 - width, y + 5, named(w), at='end', size=15)
         s.arrow(314, y, 470, goal[TWOS[w]] + (i - 3.5) * 3 * (TWOS[w] == (4, 2)), NO if TWOS[w] == (4, 2) else GREY, 2)
     for w, y in goal.items():
         heaps(s, 486, y, w, 7, 5)
@@ -198,7 +223,7 @@ def trip(t, num):
     return s
 
 
-PICTURES = [rules, straight, machine, pairs, doubt, lost, trip]
+PICTURES = [rules, straight, machine, pairs, doubt, fourteen, lost, trip]
 
 
 def draw(lang, t, num):

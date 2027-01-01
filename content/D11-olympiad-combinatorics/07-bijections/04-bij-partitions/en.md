@@ -38,7 +38,7 @@ She needed a rule that looks at one way alone, without any list, and finds its p
 
 Oliver had just laid $2+2+2$, and so three saucers were in use. The mirror cleaner asked whether she could have one for her cup. He pushed the three heaps together on one saucer, gave her the other two, and looked at what was left. It was a heap of 6. His own rule did not allow it, and Alice's rule did.
 
-So he tried this with his other ways: **push three equal heaps together**. The way $2+1+1+1+1$ has four heaps of one. Three of them became a heap of 3, and the result was $3+2+1$, which is in Alice's list. The way with six heaps of one became $3+1+1+1$. That was a disappointment, for this way is in neither list. It has a heap of 3 and three equal heaps as well.
+So he tried this with his other ways: **push three equal heaps together**. (For short, a heap of 3 is called a 3, and a heap of 1 is called a 1.) The way $2+1+1+1+1$ has four heaps of one. Three of them became a heap of 3, and the result was $3+2+1$, which is in Alice's list. The way with six heaps of one became $3+1+1+1$. That was a disappointment, for this way is in neither list. It has a heap of 3 and three equal heaps as well.
 
 But there are three equal heaps in it, so one can push again. Then it is $3+3$, and that is in Alice's list.
 
@@ -51,8 +51,8 @@ So this is the machine: as long as three heaps are equal, push three equal heaps
 
 | Three heaps alike? Then make them one,
 |     And look for three once more.
-| Each push will take two heaps away,
-|     So there are fewer than before.
+| Each push will leave two fewer heaps
+|     Than there had been before.
 |
 | And if you want to travel back,
 |     Then share in three each heap
@@ -62,7 +62,7 @@ So this is the machine: as long as three heaps are equal, push three equal heaps
 
 ## The machine runs backwards
 
-The second verse has already told the way back. Take a way of Alice's. As long as there is a heap that three people can share, **share it out into three equal heaps**. From $3+3$ one comes to $3+1+1+1$ and then to six heaps of one. When no heap can be shared by three any more, one is in Oliver's list.
+The second verse has already told the way back. Take a way of Alice's. As long as there is a heap that three people can share, **share it out into three equal heaps**. From $3+3$ one comes to $3+1+1+1$ and then to six heaps of one. This stops too: each sharing makes two heaps more, and six marbles cannot lie in more than six heaps. When no heap can be shared by three any more, one is in Oliver's list.
 
 | Oliver's way | Pushing | Alice's way | Sharing out again |
 |---|---|---|---|
@@ -95,7 +95,11 @@ Here both came to the same end. To see that it is always so, look at what can be
 
 Three equal heaps are of the same family, and the new heap is of this family again. So the families never mix, and each family keeps its number of marbles from the beginning to the end.
 
-Suppose that the family of 1 has 14 marbles. At the end it may have no size three times. How many heaps of 1 are there then? The 3s, 9s and 27s hold a number of marbles that three can share. So the 1s must be what is left over when 14 is shared by three, and that is 2. The other 12 marbles make four times 3. A heap of 9 uses up three of these threes, so the number of 3s is what is left over when 4 is shared by three, and that is 1. What remains is one heap of 9. So the end is $9+3+1+1$, and there is no other. Any number of marbles can be treated in the same way, step by step, and in the family of 2 one counts in twos instead of ones. **At each step there is nothing to choose.** So the end does not depend on who pushes first.
+Suppose that the family of 1 has 14 marbles. At the end it may have no size three times. How many 1s are there then? All other heaps of the family, the 3s, 9s and 27s, hold a number of marbles that three can share, and there are at most two 1s. So the 1s must be what is left over when 14 is shared by three, and that is 2.
+
+![Figure 6. Fourteen marbles in the family of 1. Two 1s must stay, because there are at most two. Of the four threes one must stay, and the other three make a 9.](figs/06-en.svg)
+
+The other 12 marbles make four threes. A heap of 9 uses up three of these threes, and there are at most two 3s. So the number of 3s is what is left over when 4 is shared by three, and that is 1. What remains is one heap of 9. So the end is $9+3+1+1$, and there is no other. Any number of marbles can be treated in the same way, step by step, and in the family of 2 one counts in twos instead of ones. **At each step there is nothing to choose.** So the end does not depend on who pushes first.
 
 This also shows that both round trips come home, for any number of marbles. Begin with a way of Oliver's, push, and share out again. Each family has its old marbles, and they lie in the smallest heaps of the family, as they did at the beginning. Begin with a way of Alice's, share out, and push. Each family has its old marbles, and there is only one end without three equal heaps. So it is the way from which one began. The two lists are equally long, always.
 
@@ -108,19 +112,19 @@ These numbers come from lists that were written out in full. The machine does no
 
 ## What a machine must have
 
-You may look for such a machine if two lists with quite different rules turn out equally long again and again. D1 7.5 had such a case: as many ways with odd coins only as with coins that are all different. There one pushes two equal coins together instead of three.
+You may look for such a machine if two lists with quite different rules turn out equally long again and again. Tale 7.5 of volume D1, "Only Odd Coins, or No Coin Twice", had such a case: as many ways with odd coins only as with coins that are all different. There one pushes two equal coins together instead of three.
 
 But "again and again" is only a hint. Suppose that Oliver had been lazy and had said: no heap of 3, and no heap of 6. Up to eight marbles this is the same as his real rule, and the lists agree eight times in a row. With nine marbles the heap of 9 gets through. Then he has 17 ways, and Alice has 16.
 
 And not each machine has a way back. Let us push **two** equal heaps together, as long as there are two, and begin with Oliver's seven ways.
 
-![Figure 6. The machine that pushes two equal heaps together. Six of the seven ways end at 4 + 2, and from there nobody can tell where they came from.](figs/06-en.svg)
+![Figure 7. The machine that pushes two equal heaps together. Six of the seven ways end at 4 + 2, and from there nobody can tell where they came from.](figs/07-en.svg)
 
 It runs just as well and always stops. But 1, 2 and 4 are now one family, and Oliver's list does not only have the smallest heaps of it. So the way back is lost. All one can still say is that there are **at most** as many ends as beginnings: here 2 ends from 7 ways.
 
 ## The road so far
 
-![Figure 7. The round trip of the tale, with the three facts that it stands on.](figs/07-en.svg)
+![Figure 8. The round trip of the tale, with the three facts that it stands on.](figs/08-en.svg)
 
 ::: {.verse}
 **Who Goes First?**
@@ -172,10 +176,10 @@ Here $d_j$ is the number of heaps of the size $pk^j$ at the end. For $14$ and $k
 
 ## History notes
 
-**A collector.** James Whitbread Lee Glaisher, whose name the theorem has, wrote over 400 articles on mathematics, astronomy and their history. He also collected old pottery, first from Delft and then from England. Forsyth, who wrote about his life, tells how it filled his rooms, even the bedroom, then some more rooms at the top of his staircase, and then a sort of warehouse that he had hired.
+**A collector.** James Whitbread Lee Glaisher, after whom the theorem is named, wrote over 400 articles on mathematics, astronomy and their history. He also collected old pottery, first from Delft and then from England. Forsyth, who wrote about his life, tells how it filled his rooms, even the bedroom, then some more rooms at the top of his staircase, and then a sort of warehouse that he had hired.
 
 *Source: J. J. O'Connor and E. F. Robertson, "James Whitbread Lee Glaisher", MacTutor, University of St Andrews.*
 
-**Two ways to pair the same lists.** For odd parts and different parts there are two well-known pairings. One is by Glaisher, and it is our machine for $k=2$. The other one is by James Joseph Sylvester, and it works with a drawing of the heaps. It joins quite other partners. Sylvester remarked that a pairing is "rather a creation of the mind than a property inherent in the things associated".
+**Two ways to pair the same lists.** For odd parts and different parts there are two well-known pairings. One is by Glaisher, and it is our machine for $k=2$. The other one is by James Joseph Sylvester, and it works with a drawing of the heaps. The two do not make the same pairs. Sylvester remarked that a pairing is "rather a creation of the mind than a property inherent in the things associated".
 
 *Source: I. Pak, "Partition Bijections, a Survey", in the notes at the end, where Sylvester is quoted.*
