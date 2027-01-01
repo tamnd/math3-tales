@@ -98,7 +98,7 @@ Quy tắc tấm ván chỉ đọc được theo một chiều. Ở đỉnh thì 
 
 Bây giờ có thể gọi tên theo sách. Một hàm số có **cực đại địa phương** tại một điểm nếu trong một vùng nhỏ quanh điểm ấy không nơi nào có giá trị lớn hơn, và có **cực tiểu địa phương** nếu không nơi nào có giá trị nhỏ hơn. Nếu mọi nơi khác ở gần đều thật sự nhỏ hơn, hoặc thật sự lớn hơn, ta thêm chữ *chặt*. Chữ "địa phương" nghĩa là chỉ so với hàng xóm: gò đất chuột chũi đùn lên cũng là một cực đại địa phương. Gọi chung cả hai là **cực trị địa phương**. Đèo thì không phải cực đại, cũng không phải cực tiểu.
 
-Nhưng xem bốn người hàng xóm đã đủ để dựng biển chưa? Nói chung là chưa. Riêng với bản đồ này, ta có một lý do chắc hơn. Độ dốc của $p$ là $3-3t^2$, dương ở khoảng giữa $-1$ và $1$, âm ở bên ngoài. Vậy khi $t$ đi từ $-2$ đến $2$, giá trị $p$ xuống từ $2$ đến $-2$, lên tới $2$ tại $t=1$, rồi lại xuống. Không bao giờ $p$ vượt quá $2$. Vì thế trên bản đồ không nơi nào cao hơn $1200+100(2+2)=1600$, và quanh $(1;\ 1)$ mọi nơi khác đều thấp hơn. Oliver nhổ hai cái đinh, vác biển leo lên $800$ mét, và dựng nó vào đúng chỗ.
+Nhưng xem bốn người hàng xóm đã đủ để dựng biển chưa? Người hỏi là giáo sư Abel, nãy giờ vẫn ngồi sau cánh cửa trông bánh pho mát. Nói chung là chưa. Riêng với bản đồ này, ta có một lý do chắc hơn. Độ dốc của $p$ là $3-3t^2$, dương ở khoảng giữa $-1$ và $1$, âm ở bên ngoài. Vậy khi $t$ đi từ $-2$ đến $2$, giá trị $p$ xuống từ $2$ đến $-2$, lên tới $2$ tại $t=1$, rồi lại xuống. Không bao giờ $p$ vượt quá $2$. Vì thế trên bản đồ không nơi nào cao hơn $1200+100(2+2)=1600$, và quanh $(1;\ 1)$ mọi nơi khác đều thấp hơn. Oliver nhổ hai cái đinh, vác biển leo lên $800$ mét, và dựng nó vào đúng chỗ.
 
 ## Chóp lều và mép giấy
 

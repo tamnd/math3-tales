@@ -101,7 +101,7 @@ The rule of the board can be read in one direction only. At a top the board is l
 
 Now the words of the school can be said. A function has a **local maximum** at a point if no place in some small region around it has a larger value, and a **local minimum** if none there has a smaller one. If all others nearby are truly smaller, or truly larger, one adds the word *strict*. "Local" says that only the neighbours count: a molehill is a local maximum too. Both together are called **local extrema**. A pass is neither.
 
-But are four neighbours enough for the sign? In general they are not. On this map there is a better reason. The slope of $p$, which is $3-3t^2$, is positive between $-1$ and $1$ and negative outside. So on the way from $-2$ to $2$ the value $p$ falls from $2$ to $-2$, climbs to $2$ at $t=1$, and falls again. It is never more than $2$. So no height on the map is more than $1200+100(2+2)=1600$, and near $(1,1)$ every other place is lower. Oliver pulled out both nails, climbed $800$ metres with the sign on his back, and put it where it belonged.
+But are four neighbours enough for the sign? It was Professor Abel who asked this, from behind the door, where he was looking after the cheese. In general they are not. On this map there is a better reason. The slope of $p$, which is $3-3t^2$, is positive between $-1$ and $1$ and negative outside. So on the way from $-2$ to $2$ the value $p$ falls from $2$ to $-2$, climbs to $2$ at $t=1$, and falls again. It is never more than $2$. So no height on the map is more than $1200+100(2+2)=1600$, and near $(1,1)$ every other place is lower. Oliver pulled out both nails, climbed $800$ metres with the sign on his back, and put it where it belonged.
 
 ## A tent and the edge of the paper
 
