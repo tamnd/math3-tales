@@ -92,6 +92,13 @@ if __name__ == '__main__':
     assert near(both, (4, 0, 6 * pi), .01)
     flat = blind(lambda s: .16, lambda s: 0, 2 * pi * 6.25, frame=((0, 1, 0), (-1, 0, 0), (0, 0, 1)))
     assert near(flat[-1], flat[0], .02) and max(abs(p[2]) for p in flat) == 0 and isclose(min(p[0] for p in flat), 4 - 12.5, abs_tol=.01)
+    # the steps exactly as the tale tells them: change all sticks by the table, and go one centimetre along the first stick
+    place, (t, n, b) = (R, 0, 0), sticks(0)
+    for _ in range(3142):
+        t, n, b = plus((1, t), (.0016, n)), plus((1, n), (-.0016, t), (.0012, b)), plus((1, b), (-.0012, n))
+        place = plus((1, place), (.01, t))
+    print(place)
+    assert [round(v, 2) + 0 for v in place] == [4.03, 0, 18.85]
     # the other way round the tower: a screw with a minus
     t, n, b = sticks(0, 4, -3)
     d = plus((1 / (2 * h), sticks(h, 4, -3)[2]), (-1 / (2 * h), sticks(-h, 4, -3)[2]))

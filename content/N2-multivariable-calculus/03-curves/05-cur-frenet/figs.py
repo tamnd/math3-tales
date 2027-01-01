@@ -11,10 +11,10 @@ TEXT = {
                takes=['first', 'second', 'third'], m='m', steps=[('three sticks', 'they travel along'), ('two numbers', 'bend κ and torsion τ'), ('one path', 'the whole shape')],
                titles=['A flat circle and the stairs, both with the bend number 0.16', 'The three sticks at three places of a flat path', 'The three sticks on the stairs and on the map',
                        'The circles of the tips of the three sticks', 'What the sticks give to each other in one metre', 'The road of the section']),
-    'vi': dict(meadow='bãi cỏ nhìn từ trên', stairs='cầu thang', start='đi và đến', begin='đi', end='sau một vòng', bend='0,16 trong mỗi mét', round='39,3 mét', up='31,4 mét, lên cao 18,8',
+    'vi': dict(meadow='bãi cỏ nhìn từ trên', stairs='cầu thang', start='xuất phát và về đích', begin='xuất phát', end='sau một vòng', bend='0,16 trong mỗi mét', round='39,3 mét', up='31,4 mét, lên cao 18,8',
                names=['thứ nhất', 'thứ hai', 'thứ ba'], eye='que thứ ba chỉ vào bạn', map='bản đồ', side='tòa tháp',
                tips=['thứ nhất: bán kính 0,8', 'thứ hai: bán kính 1', 'thứ ba: bán kính 0,6'], gives=['theo con đường', 'về phía rẽ', 'vuông góc với cả hai'],
-               takes=['thứ nhất', 'thứ hai', 'thứ ba'], m='m', steps=[('ba chiếc que', 'đi dọc con đường'), ('hai con số', 'độ cong κ, độ xoắn τ'), ('một con đường', 'cả hình dạng')],
+               takes=['thứ nhất', 'thứ hai', 'thứ ba'], m='m', steps=[('ba chiếc que', 'đi dọc con đường'), ('hai con số', 'số cong κ, độ xoắn τ'), ('một con đường', 'cả hình dạng')],
                titles=['Một đường tròn phẳng và cầu thang, cùng số cong 0,16', 'Ba chiếc que ở ba chỗ trên một con đường phẳng', 'Ba chiếc que trên cầu thang và trên bản đồ',
                        'Vòng tròn của ba đầu que', 'Các que cho nhau bao nhiêu trong một mét', 'Con đường của bài']),
 }
@@ -52,7 +52,7 @@ def walk(t, num):
     s.dot(*p(0, 0), GREY, 4)
     s.text(p(0, 0)[0] - 52, p(0, 0)[1] + 20, num(6.25, 2) + ' ' + t['m'], at='end', size=15)
     s.dot(*p(r, 0), INK, 7)
-    s.text(p(r, 0)[0] - 14, p(r, 0)[1] + 22, t['start'], at='end', size=15)
+    s.text(p(r, 0)[0] - 14, p(r, 0)[1] - 14, t['start'], at='end', size=15)
     s.text(200, 345, t['meadow'], bold=True)
     s.text(200, 372, t['round'], size=15)
     page = tower(s, 530, 305, 11.5)
@@ -95,7 +95,8 @@ def climb(t, num):
         x, y, z = R * cos(a), R * sin(a), C * a
         for j, (v, colour) in enumerate(zip(sticks(5 * a), COLOURS, strict=True), 1):
             s.arrow(*page(x, y, z), *page(x + 3.6 * v[0], y + 3.6 * v[1], z + 3.6 * v[2]), colour, 4)
-            s.text(page(x + 4.5 * v[0], 0, 0)[0], page(0, y + 4.5 * v[1], z + 4.5 * v[2])[1] + 5, j, size=15, bold=True)
+            aside = 13 if (name, j) == ('A', 1) else 0  # so that the 1 does not lie on the stairs
+            s.text(page(x + 4.5 * v[0], 0, 0)[0] - aside, page(0, y + 4.5 * v[1], z + 4.5 * v[2])[1] + 5 - aside, j, size=15, bold=True)
             q = p(x + 2.6 * v[0], y + 2.6 * v[1])
             s.arrow(*p(x, y), *q, colour, 4)
             s.text(p(x + 3.2 * v[0], 0)[0], p(0, y + 3.2 * v[1])[1] + 5, j, size=15, bold=True)
@@ -140,8 +141,9 @@ def account(t, num):
         x = 175 + 255 * k
         s.arrow(x + 89, 58, x + 6, 58, INK, 2.5)
         s.arrow(x + 6, 94, x + 89, 94, INK, 2.5)
-        s.text(x + 47, 46, right, bold=True, size=18)
-        s.text(x + 47, 118, left, bold=True, size=18)
+        for y, letter in ((46, right), (118, left)):
+            # thin and slanted letters with feet, so that kappa and tau do not look like K and T
+            s.add(f'<text x="{x + 47}" y="{y}" fill="{INK}" text-anchor="middle" font-size="22" font-style="italic" font-family="Times New Roman, Times, serif">{letter}</text>')
     return s
 
 

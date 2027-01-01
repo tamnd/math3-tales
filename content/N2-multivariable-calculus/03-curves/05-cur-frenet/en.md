@@ -5,9 +5,9 @@ quote: "It was the finest view I have ever had with my eyes shut."
 by: "Oliver, on his climb of the watchtower"
 ---
 
-Oliver tied a scarf over his eyes and asked Barsev to read to him. He wanted to climb the round watchtower by numbers alone. Barsev, the mule driver who starts each step from where he is, held a slip of paper. On it Alice had written how much the outside stairs bend in each metre. (How she found that, we shall see soon.) It was the same number everywhere, so there was not much to read. "0.16," said Barsev. One metre later he said it again.
+Oliver tied a scarf over his eyes and asked Barsev to read to him. He wanted to climb the round watchtower by numbers alone. Barsev held a slip of paper. On it Alice had written how much the outside stairs bend in each metre. (How she found that, we shall see soon.) It was the same number everywhere, so there was not much to read. "0.16," said Barsev. One metre later he said it again.
 
-They did it on the meadow in front of the tower, so that nobody could fall off anything. In each metre Oliver turned to the left by $0.16$. A flat path with the same bend number everywhere is a circle, as we saw in 3.4, and the radius of this one is $\frac1{0.16}=6.25$ metres. Once round makes $2\pi\cdot6.25\approx39.3$ metres. After thirty-nine metres he stopped, spread his arms and announced that the view from the top was splendid. He stood where he had started. What he held for the railing was the ear of Perhaps, Barsev's mule.
+They did it on the meadow in front of the tower, so that nobody could fall off anything. In each metre Oliver turned to the left by $0.16$. A flat path with the same bend number everywhere is a circle, as we saw in 3.4, and the radius of this one is $\frac1{0.16}=6.25$ metres. Once round makes $2\pi\cdot6.25\approx39.3$ metres. After thirty-nine metres he stopped, spread his arms and announced that the view from the top was splendid. He stood where he had started. What he held for the railing was the ear of the mule Perhaps.
 
 On the real stairs one has climbed $6\pi\approx18.8$ metres after $10\pi\approx31.4$ metres of walking. That was in 3.3. So the number on the slip was correct, and it was not enough.
 
@@ -23,9 +23,9 @@ The first stick pointed forward along the path. It is the arrow of length $1$ th
 
 The second stick pointed to the side to which the path bends just now. Is that side always square to the first stick? It is. An arrow that keeps its length cannot change in its own direction, because then it would get longer or shorter. So every change of it is square to it.
 
-The third stick stood square to both. Two directions do that, and they are opposite to each other. So we agree on the right hand: the thumb is the first stick, the forefinger the second, and the middle finger, held square to both, the third.
+The third stick stood square to both. Two opposite directions do that. So we agree on the right hand: the thumb is the first stick, the forefinger the second, and the middle finger, held square to both, the third.
 
-Perhaps carried the sticks along the bend below the gate, which is the curve $y=x^2$. Here are their three coordinates: two on the ground, and the last one upward.
+The mule carried the sticks along the bend below the gate, which is the curve $y=x^2$. Here are their three coordinates: two on the ground, and the last one upward.
 
 | Place on the flat bend | First stick | Second stick | Third stick |
 |---|---:|---:|---:|
@@ -41,7 +41,7 @@ Only a straight road makes trouble. It bends to no side, and the second stick do
 
 ## Up the stairs
 
-Then Perhaps climbed the tower, with the sticks on her back. After the angle $t$ she was at $(4\cos t,\ 4\sin t,\ 3t)$, and her velocity $(-4\sin t,\ 4\cos t,\ 3)$ had the length $5$. We divide by $5$ and have the first stick. Its height is always $0.6$. So it can only change in the level directions, and there it turns as on a circle. The second stick therefore lies level and points to the middle of the tower. The third follows by the hand. Alice noted all three at each quarter of a round.
+Then the mule climbed the tower, with the sticks on her back. After the angle $t$ she was at $(4\cos t,\ 4\sin t,\ 3t)$, and her velocity $(-4\sin t,\ 4\cos t,\ 3)$ had the length $5$. We divide by $5$ and have the first stick. Its height is always $0.6$. So it can only change in the level directions, and there it turns as on a circle. The second stick therefore lies level and points to the middle of the tower. The third follows by the hand. Alice noted all three at each quarter of a round.
 
 | Round the tower | 0 | 1/4 | 1/2 | 3/4 |
 |---|---:|---:|---:|---:|
@@ -49,7 +49,7 @@ Then Perhaps climbed the tower, with the sticks on her back. After the angle $t$
 | Second stick | (−1, 0, 0) | (0, −1, 0) | (1, 0, 0) | (0, 1, 0) |
 | Third stick | (0, −0.6, 0.8) | (0.6, 0, 0.8) | (0, 0.6, 0.8) | (−0.6, 0, 0.8) |
 
-![Figure 3. The sticks on the stairs at two places, A and B, and the same places on the map. On the map one sees the first and the third stick shortened, because they also point upward.](figs/03-en.svg)
+![Figure 3. The sticks on the stairs at two places, A and B, and the same places on the map. On the map one sees the first and the third stick shortened, because they also point upward. The second points level through the wall to the middle.](figs/03-en.svg)
 
 Now the third stick moves. It leans back from the stairs, always by the same amount, but it leans to another side at each place.
 
@@ -63,9 +63,9 @@ How much do the sticks move in a metre? Read the table row by row. In each row t
 
 ![Figure 4. The circles of the three tips in one round of the stairs, seen from above, all to the same scale. The dot is the place at the start.](figs/04-en.svg)
 
-There is the $0.16$ of the slip. And there is the number that was missing. On the meadow the third stick moves by $0$ in each metre, and on the stairs by $0.12$. The bend number $\kappa$ says how the path turns. The new number says how fast it leaves the flat board on which the first two sticks lie at this moment. It is called the **torsion**, in plain words the twist, and it is written $\tau$.
+There is the $0.16$ of the slip. And there is the number that was missing. On the meadow the third stick moves by $0$ in each metre, and on the stairs by $0.12$. Think of a flat board on which the first two sticks lie. The new number says how fast this board tips while the path goes on. It is called the **torsion**, in plain words the twist, and it is written $\tau$.
 
-Nothing in this depends on $4$ and $3$. If a path winds round at the distance $r$ and rises by $c$ for the angle $1$, then the angle $1$ costs $w=\sqrt{r^2+c^2}$ metres. The tips have circles of radius $\frac rw$ and $\frac cw$, and one round has $2\pi w$ metres. So
+Nothing in this depends on $4$ and $3$. If a path winds round at the distance $r$ and rises by $c$ for each radian, then a radian costs $w=\sqrt{r^2+c^2}$ metres. The tips have circles of radius $\frac rw$ and $\frac cw$, and one round has $2\pi w$ metres. So
 
 $$\kappa=\frac{r}{r^2+c^2},\qquad\tau=\frac{c}{r^2+c^2}.$$
 
@@ -87,33 +87,47 @@ With $c=0$ it is a flat circle again, with $\kappa=\frac1r$ and $\tau=0$.
 
 ## What one gives, the other pays back
 
-To which side does the third stick move? It keeps its length, so not along itself. And not forward or back either. The first stick turns only toward the second, which is square to the third, so the first stick does nothing that could spoil its right angle with the third. Then the third must not spoil it either. What remains is the direction of the second stick. That is why one number is enough.
+Alice took the frame off the saddle, held it by its corner, and tried how it can move at all. The sticks are fastened to each other, so she could only turn the whole frame. Each time she kept one stick still, and the other two went round it.
 
-On the stairs the third stick moves away from the second. In the first two columns of the table, its first coordinate goes from $0$ to $0.6$, while the second stick points to the minus side. These stairs wind like a common screw, and for such a screw the torsion shall be positive. That is agreed, and so the change of the third stick in one metre is $-\tau$ times the second stick. Stairs that wind the other way round, like these in a mirror, have a negative torsion.
+First she kept the third stick still and turned the first a little toward the second. That is what a bend does. The second stick had to go too. It went away from the first, and by the same amount.
 
-The second stick has to obey both neighbours. The first turns toward it by $\kappa$. If the right angle is to stay, the second must turn the same way round, and so it moves away from the first, by the same $\kappa$. The third moves away from it by $\tau$, and so it follows the third by $\tau$. The whole account of one metre fits into nine boxes.
+Then she kept the first stick still and tipped the third away from the second. That is what the stairs do. The second stick went after the third, and again by the same amount.
 
-| Change in one metre | of the first stick | of the second stick | of the third stick |
+"And now round the second one," said Oliver, and reached for the frame. Then the first stick would lean toward the third. "That never happens on a path," said Professor Abel. "The second stick always points where the first one turns. So the first cannot turn toward the third." Two ways to turn are left, and so two numbers are enough. The first is $\kappa$, and the second is $\tau$.
+
+Only the sign of $\tau$ must still be agreed. The stairs of the tower wind like a common screw. For them $\tau$ shall be positive, and there the third stick tips away from the second. In the first two columns of the table its first coordinate grows from $0$ to $0.6$, but the second stick begins as $(-1,0,0)$ and points the other way. On stairs that wind like these in a mirror, the third stick tips toward the second, and $\tau$ is negative.
+
+This is the whole account, for each metre:
+
+- The first stick changes by $\kappa$ times the second.
+- The second stick changes by $-\kappa$ times the first and by $\tau$ times the third.
+- The third stick changes by $-\tau$ times the second.
+
+The table says the same. Each row belongs to the stick that changes.
+
+| This stick changes by | times the first | times the second | times the third |
 |---|---:|---:|---:|
-| First gets | 0 | $\kappa$ | 0 |
-| Second gets | $-\kappa$ | 0 | $\tau$ |
-| Third gets | 0 | $-\tau$ | 0 |
+| First stick | 0 | $\kappa$ | 0 |
+| Second stick | $-\kappa$ | 0 | $\tau$ |
+| Third stick | 0 | $-\tau$ | 0 |
 
-![Figure 5. The account of the sticks. What one gives to its neighbour comes back with a minus. The first and the third have no business with each other.](figs/05-en.svg)
+![Figure 5. The account of the sticks. An arrow shows which stick acts on which. What one gives to its neighbour comes back with a minus.](figs/05-en.svg)
+
+Now one also sees where the $0.20$ of the second stick comes from. Its change has the part $0.16$ along the first stick and the part $0.12$ along the third. These two are square to each other, and so Pythagoras gives $\sqrt{0.16^2+0.12^2}=0.20$.
 
 Try it on the first metre of the stairs. The second stick becomes about
 
 $$\begin{gathered}(-1,0,0)-0.16\cdot(0,0.8,0.6)+0.12\cdot(0,-0.6,0.8)\\=(-1,\,-0.2,\,0).\end{gathered}$$
 
-The true one, calculated from $t=\frac15$, is $(-0.98,-0.20,0)$. The small fault is there because the sticks turn already during the metre. With centimetres in place of metres it almost goes away.
+The true one, calculated from $t=\frac15$, is $(-0.98,-0.20,0)$.
 
 ## Up with closed eyes
 
-So Alice let Oliver climb once more, on paper. She began at the foot of the stairs with the sticks of the first column. For each centimetre she changed the sticks by the table with $0.16$ and $0.12$, and went one centimetre along the first stick. That is 3,142 little steps, and she left them to a calculating machine. At the end one stands at $(4.00,\,0.00,\,18.85)$, straight above the start. With $0$ in place of $0.12$ one goes round the circle on the meadow.
+So Alice let Oliver climb once more, on paper. She began at the foot of the stairs with the sticks of the first column. For each centimetre she changed the sticks by the table with $0.16$ and $0.12$, and went one centimetre along the first stick. That is 3,142 little steps, and she left them to a calculating machine. At the end Oliver stood at about $(4.03,\,0.00,\,18.85)$. The true place is straight above the start, at $(4,\,0,\,18.85)$. The fault of two and a half centimetres is there because the sticks turn already during each little step. With shorter steps it goes away. With $0$ in place of $0.12$ one goes round the circle on the meadow.
 
 This holds for every path on which the sticks exist. Whoever knows the start, the sticks at the start, and both numbers at each metre, knows the whole path. We take this on trust here. The reason is a theorem about differential equations, and it is not proved in this volume.
 
-One part we can see ourselves. If the torsion is $0$ everywhere, the third stick never moves. Then the path never gains height in the direction of the third stick, because each of its steps is square to it. So the path lies in a plane. But the sticks must exist all the way. Think of a road that bends on the meadow, then runs straight, and then goes over a hill in front of it. At each bend the third stick rests, and still the road lies in no single plane. On the straight piece, where there were no sticks, nobody was watching.
+One part we can see ourselves. If the torsion is $0$ everywhere, the third stick never moves. Each step of the path is square to it, and so the path lies in a plane. But the sticks must exist all the way. Think of a road that bends on the meadow, then runs straight, and then bends upward to climb a hill. At each bend the third stick rests, and still the road lies in no single plane. On the straight piece there were no sticks, and so they could not tell of the change.
 
 ## The road so far
 
@@ -150,7 +164,7 @@ How to read the signs: $\mathbf T$, $\mathbf N$, $\mathbf B$ are the first, seco
 
 ## Think about it
 
-1. A path winds at the distance $1$ round a pole and rises by $1$ for the angle $1$. Find $\kappa$, $\tau$ and the three sticks at the start $(1,0,0)$.
+1. A path winds at the distance $1$ round a pole and rises by $1$ for each radian. Find $\kappa$, $\tau$ and the three sticks at the start $(1,0,0)$.
 2. On a path the third stick always points straight up, and the bend number is $\frac13$ everywhere. What does the path look like?
 3. Barsev walks down the stairs of the tower that he has just come up. What are $\kappa$ and $\tau$ for him now?
 
