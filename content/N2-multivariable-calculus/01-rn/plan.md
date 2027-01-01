@@ -27,10 +27,10 @@ The chapter opens the volume, so tale 1.1 has two more tasks. It welcomes a read
 | 1.3 | A norm keeps three rules. A rule that fails shows a ruler that lies | Any sum of the parts is a length | Oliver's two rulers. For one of them the inn is a short cut |
 | 1.3 | The shape of all places at most one from here shows the ruler | "One from here" is a circle | Disc, tilted square, level square, and three solids |
 | 1.3 | Each shape, drawn larger, holds each other one, so nearer and nearer means the same to all | Each ruler has its own idea of near | A walk towards the hut, measured in three ways |
-| 1.3 | All norms on $\mathbb R^n$ are like this, but the factor grows with $n$, and with endlessly many directions it fails | It is true everywhere | The hump that gets thinner and stays as high |
-| 1.4 Linear maps | A matrix moves each arrow, and its columns show where the unit walks go | | The washed map on its frame |
+| 1.3 | All norms on $\mathbb R^n$ are like this, but the factor grows with $n$, and with endlessly many directions it fails | It is true everywhere | The snow drift that gets thinner and stays as high |
+| 1.4 Linear maps | A matrix moves each arrow, and its columns show where the unit walks go | | The washed map between two bars, one of which slides with the cat |
 | 1.4 | The largest stretch is not the stretch of the columns | It is enough to test east and north | 1.414 for the columns, 1.581 between them |
-| 1.4 | $\lVert A\rVert$ is the longest radius of the ellipse, about 1.618. It promises $\lVert A\mathbf x\rVert\le\lVert A\rVert\lVert\mathbf x\rVert$ for each arrow | One needs a test for each arrow | A circle that becomes an ellipse |
+| 1.4 | $\lVert A\rVert$ is the longest radius of the ellipse, about 1.618. It promises $\lVert A\mathbf x\rVert\le\lVert A\rVert\lVert\mathbf x\rVert$ for each arrow | One needs a test for each arrow | The round soup spot that becomes an oval |
 | 1.4 | A promise that costs little: the root of the sum of all squares, about 1.732 | The largest entry says it | Sixteen ones and a stretch of 4 |
 | 1.4 | Two pulls: the numbers are multiplied, and that is a bound only | The product is the true value | Pulled back, the map is as before |
 | 1.4 | So near places stay near places. A rule that is not linear can have no such number | Each rule has a largest stretch | The square of a number |
@@ -47,8 +47,8 @@ The chapter opens the volume, so tale 1.1 has two more tasks. It welcomes a read
 | 1.1 | The railway looks at the mountains and stops | One message, two people, one bowl of soup | How long is a walk that nobody can draw? |
 | 1.2 | An inn on runners with the sign "The Short Cut" | The inn has tried many places, and is proud when it is not longer | Who says that it is five? |
 | 1.3 | Three bills for the same road | The landlord buys the one ruler for which his inn is a short cut | If a machine pulls at all the arrows, how far can it stretch them? |
-| 1.4 | It is not wise to wash a map | Oliver pulls the map straight and proves that two promises are too much | How does one write down a whole slope? |
-| 1.5 | Oliver puts a leaning pole upright | A terrace that is level in the book only | All that is known is far and near. What is left for the kitchen table? |
+| 1.4 | It is not wise to wash a map | The cat sleeps on the upper bar, the bar slides, and the soup spot is round no more | How does one write down a whole slope, if the book has only one line for it? |
+| 1.5 | Oliver puts a leaning pole upright | A terrace that is level in the book only | Four glasses and a tea towel: what can one find out with them that no one has told us? |
 | Workshop | A tea towel, four glasses, a string | A string finds all the inns that cost the same | How near is "near", at a fence that nobody can see? |
 
 ## What the tales share
@@ -58,5 +58,5 @@ The chapter opens the volume, so tale 1.1 has two more tasks. It welcomes a read
 - The pine is at $\mathbf p=(2,3,2)$ and the quarry at $\mathbf q=(1,1,3)$.
 - The loads of the four mules: $(1,2,3,4)$ sacks on Monday, $(2,0,3,6)$ on Tuesday. The change $(1,-2,0,2)$ has length 3.
 - The road of 1.2 and 1.3 goes from the well $(1,2)$ to the customs hut $(4,6)$, so it is the walk $(3,4)$.
-- The washed map of 1.4 is $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$, and the slope of 1.5 is $x+2y+2z=6$ with the pole at $(2,1,1)$.
+- The washed map of 1.4 is $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$, and the slope of 1.5 is $x+2y+2z=6$ with the pole at $(2,1,1)$. In 1.5 the unit is one metre, and the origin is a cheese in a cellar under the slope.
 - What is taken on trust: the lower half of "all norms on $\mathbb R^n$ agree about near" (1.3), and that the longest radius is a singular value (1.4, A1 Chapter 13). Both tales say so.

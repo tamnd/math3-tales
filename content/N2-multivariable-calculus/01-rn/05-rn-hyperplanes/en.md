@@ -1,258 +1,190 @@
 ---
-title: One Arrow for a Whole Slope
+title: One Pole for a Whole Slope
+form: 2
+quote: "It was leaning when I found it. I have never had so little thanks for a kindness."
+by: "Oliver, in the book of complaints"
 ---
 
-::: sofar
-**The story so far.** Eleven loads hang dry under the roof of the Third Hut. Sevlumma, the professor, Alice, Oliver and Euclid have come up on foot, and Oliver has two poles that were left over. Now they only need the first of the eight stones on the rim. Sevlumma knows its place to the metre, but it is lying under two metres of snow, or more. "Snow has no lid," she said. "One has to know where to knock."
+Somebody had left a pole leaning in the snow, and Oliver put it straight.
+
+He did it in passing, as one puts a picture straight in a strange house. Alice went on with Sevlumma, the mapmaker, who wanted to stand beside the upper slopes before she drew them. At noon they sat in the hut and had tea. Then a bench came past the window, downhill, and nobody was sitting on it. Behind it came a second one.
+
+In these mountains each slope has its pole, and there is a register of slopes. The clerk who keeps it does not climb about. He goes to the pole, reads how it stands, and fills in one line. That morning he had found a pole standing upright. He had written that the slope was level, and he had sent up two benches for people who like the view.
+
+How can one pole say how a whole slope lies? And what had Oliver said with it, without opening his mouth?
+
+## Too many ways to say it
+
+For a single slope Sevlumma counts in metres: so many to the east, so many to the north, so many up. Here she counted from a cheese. It lies in a cellar that somebody has dug into the mountain below this slope, and it is $(0,0,0)$. The pole was stuck in the snow at the place $\mathbf p=(2,1,1)$. The slope is flat like a roof, and it goes on to all sides.
+
+One can write down such a slope by saying where to begin and which ways one can go. Begin at $\mathbf p$. The arrow $\mathbf u=(-2,1,0)$ lies in the slope, and so does $\mathbf v=(0,1,-1)$. With $s$ times the one and $t$ times the other one comes to each place of the slope:
+
+$$\mathbf p+s\,\mathbf u+t\,\mathbf v.$$
+
+That is good for walking. But it is bad for a register. Alice had chosen $(-2,2,-1)$ and $(-2,0,1)$ for the same slope, and that is right too. Oliver would have begun somewhere else. So each of them would have another line in the book for the same snow, and the clerk would believe in three slopes.
+
+Now look at the pole. Before Oliver came, it stood square to the snow, like a nail in a roof. From $\mathbf p$ to its tip it was the arrow $\mathbf a=(1,2,2)$, with the length $\sqrt{1+4+4}=3$.
+
+![Figure 1. The slope with its pole in space, and the same places on the flat map. The thin lines on the map join places of equal height.](figs/01-en.svg)
+
+There are endlessly many arrows in the slope, but they have one thing in common: they are all at a right angle to the pole. Two walks are at a right angle when their dot product is $0$; that was the work of the inn on runners. For $\mathbf u$ it is $-2+2+0=0$, and for $\mathbf v$ it is $0+2-2=0$. And there are no others. A place $\mathbf x$ lies in the slope exactly when the way from $\mathbf p$ to $\mathbf x$ is at a right angle to the pole:
+
+$$\mathbf a\cdot(\mathbf x-\mathbf p)=0.$$
+
+If one multiplies out, $\mathbf a\cdot\mathbf p=2+2+2=6$ goes to the other side, and there stands the line of the register. It has one pole and one number:
+
+$$x+2y+2z=6.$$
+
+Such a flat thing, with one equation of this kind, is called a **hyperplane**, and the pole is called its **normal vector**. "Normal" has nothing to do with "usual" here. It means "square to it".
+
+## What Oliver had said
+
+An upright pole is the arrow $(0,0,1)$. In the same place the line of the register then says $0\cdot x+0\cdot y+1\cdot z=1$, and so $z=1$. That is a floor at the height $1$, as level as a lake.
+
+![Figure 2. The slope cut through from the side. Left the pole as it was, and right the pole after Oliver's help, with the ground that the clerk read from it.](figs/02-en.svg)
+
+The clerk had made no mistake in reading. The mountain had not read the register.
+
+::: {.verse}
+**The Kindness**
+
+| A pole was leaning in the snow,
+|     And Oliver was kind.
+| He set it straight, and went to tea
+|     With nothing on his mind.
+|
+| The clerk came by and read the pole
+|     And wrote, as clerks must do:
+| "This slope is level as a lake.
+|     Send up a bench or two."
+|
+| The benches went up one by one
+|     And came down in one go.
+| Some things are leaning for a cause,
+|     As now the benches know.
 :::
 
-On Friday the fog had a day off from having holes.
+What may one change on a pole, then, without changing the slope? Oliver was careful now and asked first. If one takes a pole twice as long, $(2,4,4)$, then the number becomes $12$, and $2x+4y+4z=12$ has the same places as before. If one sticks the pole into the snow from the other side, $(-1,-2,-2)$ with the number $-6$, it is again the same slope. What counts is how the pole lies, and not how long it is or which of its ends is up. One thing is forbidden. The pole must not be $\mathbf 0$. A pole of length $0$ stands square to everything and says nothing.
 
-On Saturday at one o'clock the smoke over the Third Hut suddenly went straight up, like a string that somebody pulls tight. Nobody said a word. Five minutes later they were all outside: Sevlumma with the roll on her back, the professor with bread and cheese, the two snow clearers with their shovels, Euclid on the second rucksack, and Alice and Oliver with one pole each.
+If one carries the pole to another slope without turning it, the left side stays and the number changes. So $\mathbf a$ says how the slope lies, and $b=6$ says which of all the slopes that lie like this is meant.
 
-"Until four," said Sevlumma. "An hour to get there. After that you'll see."
+## Sky or rock
 
-They walked twenty-three lengths to the east and seven to the south, and now and then they sank in up to the knee. On the left was the ridge, and behind it lay a cloud, flat and white like the skin on warm milk. That was the patch. Everybody looked across, and nobody said so.
+What does one get if one puts a place that is not in the slope into the line?
 
-Then the ground stopped having anything on it. Before them a slope went up, even as a table that has lost two of its legs. There was no rock on it, no bush, no track. The one thing in all that white was a red rag, and it was lying on the snow like a stamp on an envelope.
+| Place | $x+2y+2z$ | Less $6$ | Where it is |
+|---|---:|---:|---|
+| $(0,0,0)$, the cheese | $0$ | $-6$ | in the rock |
+| $(1,1,1)$ | $5$ | $-1$ | in the rock |
+| $(2,1,1)$, foot of the pole | $6$ | $0$ | on the snow |
+| $(3,3,3)$, tip of the pole | $15$ | $9$ | in the air |
 
-"Here," said Sevlumma.
 
-"That's the stone?" asked Oliver.
+The sign tells the side. Whoever goes from the snow along the pole adds $\mathbf a\cdot\mathbf a=9$ for each length of the pole, and so the larger numbers lie on the side to which the pole points. This is why the clerk insists that all poles point to the sky. If one turned this pole round, all signs would turn with it.
 
-"That's the tip of my pole. In November I hammered it into a crack in the rock. It was the only crack." She pulled a slip of paper out of her glove. "From the tip to the top of the stone it is ten metres east, four metres north and one metre up. In November I could still see both."
+On the tip of the pole sat the crow that carries the letters. It wished to know how far it was from there to the snow.
 
-They all looked at the place. There was exactly as much there as everywhere else.
+Oliver let a string with a stone hang down from the tip. Below the crow, at $(3,3)$, the snow has the height $3-1.5-3=-1.5$, and the string needed $4.5$ metres. "So it is $4.5$," he said. "Straight down is the shortest way to the ground. Ask any apple."
 
-## Straight down
+The crow looked along the pole on which it was sitting. That was $3$ long.
 
-Oliver took over. He was good at places now. Barsev had taught him that a step starts where one stands, so he started at the rag. Sevlumma had a brass tube with a bubble in it, which says when a thing is level. With the tube and the string they went ten metres east and four north, and there Oliver put his pole on the snow. He held the bubble against it, until it stood as straight as a candle.
+![Figure 3. Two ways from the crow to the snow, seen from the side. The string hangs straight down and needs 4.5. The pole needs 3.](figs/03-en.svg)
 
-"Ten, four," he said. "It has to be straight below me."
+On a level floor Oliver is right, and there the two ways are one. On a slope, the shortest way is the one square to the slope. This can be seen for all ways at once, with the shadows of the second tale. Take any place $\mathbf x$ in the snow, and the arrow $\mathbf q-\mathbf x$ from there to the crow at $\mathbf q$. Its dot product with the pole is $\mathbf a\cdot\mathbf q-\mathbf a\cdot\mathbf x=15-6=9$, whichever place one has taken. Divided by the length of the pole, that is the shadow on the pole, and so the shadow is $9/3=3$ each time. No arrow is shorter than its shadow. Only the arrow that lies along the pole is as long as it. So the distance is
 
-He was right about that. He pushed. The pole went down as if into flour. It went down one metre, and two, and then his glove was in the snow and the pole was at its end. It was two metres and ten long.
+$$\frac{\lvert\mathbf a\cdot\mathbf q-b\rvert}{\lVert\mathbf a\rVert}=\frac{\lvert15-6\rvert}3=3.$$
 
-It had not touched anything.
+One must not forget to divide. The remainder $9$ is no distance as yet, and with a pole twice as long it would be $18$. Divided by $6$, it is $3$ again.
 
-"Perhaps a hand's width to the side," said Oliver. He made a second hole and a third one. He made them neatly, all around the first one, and each time he held the bubble against the pole. After the ninth hole he sat down in the snow.
+On a flat map, with two numbers, a hyperplane is a straight line. Take the wall $3x+4y=12$ and a hut at $(4,3)$. The remainder is $12+12-12=12$, the pole $(3,4)$ has the length $5$, and the hut is $12/5=2.4$ from the wall. To find the nearest place of the wall, go back from the hut against the pole: $(4,3)-\frac{12}{25}(3,4)=(2.56,1.08)$.
 
-"It's not here," he said. "Somebody's taken it."
+![Figure 4. A wall on the flat map and three ways from it to the hut. The wall is square to the pole, and so all three have the same shadow on it, 2.4 long.](figs/04-en.svg)
 
-"Half a ton of stone," said Sevlumma.
+## Four mules and one condition
 
-"Shall we dig?" asked the one clearer. He could dig along. The other one could dig down.
+With four numbers there is no snow and no pole to look at. But the line in the register can be written all the same. The customs officer allows the four mules to carry altogether exactly $2$ sacks more than usual:
 
-"Where?" asked Sevlumma. "And how deep? A hole in the snow eats an hour. We've got one, and Oliver has eaten a third of it."
+$$x_1+x_2+x_3+x_4=2.$$
 
-![Figure 1. The slope at twenty past two. The bubble says that the pole of Oliver stands straight.](figs/5-slope.svg)
+This is a hyperplane too, in $\mathbb R^4$, with the normal vector $(1,1,1,1)$ of the length $2$. One can choose what the first three mules carry more, and then there is no choice for the fourth. So one condition takes away one direction and leaves three. In $\mathbb R^n$ it leaves $n-1$.
 
-The professor had sat down on his rucksack, and he was cutting bread. He was not doing it well. The first slice was thick at one end and thin at the other. For the second one he held the knife askew, and it came out as large as the sole of a boot.
+Now the drivers had planned $(1,2,3,4)$ more, which is $10$ altogether. What is the smallest change, by the crow's ruler, that makes the officer content? The remainder is $10-2=8$, the distance $8/2=4$. One goes back against the pole, and this pole has the same number for each mule. So each mule gets $2$ sacks less: $(-1,0,1,2)$. If all $8$ were taken from the last mule, the change would have the length $8$.
 
-"That's not a slice, that's half a loaf," said Alice.
+![Figure 5. The plan, and the nearest plan that the officer allows. Each of the four mules gives up two sacks.](figs/05-en.svg)
 
-"It's the same loaf," said the professor sadly. "I only came at it from the side."
+| Where | One equation is | What is left free |
+|---|---|---|
+| $\mathbb R^2$, the map | a line, like the wall | $1$ direction |
+| $\mathbb R^3$, the mountains | a plane, like the slope | $2$ directions |
+| $\mathbb R^4$, four loads | all plans with the right sum | $3$ directions |
+| $\mathbb R^n$ | a hyperplane | $n-1$ directions |
 
-Alice took the slice. She laid it on the crust, and it stuck out over the edge. She looked at it for longer than one usually looks at bread. Then she looked at the pole of Oliver, which was still standing in its ninth hole.
+One often meets a slope in another dress, as a rule for the height. If one solves the line of the register for $z$, it says $z=3-\frac12x-y$: one metre to the east costs half a metre of height, one metre to the north a whole one. From such a rule one can read off a pole. Put everything on one side, and there stands $-\frac12x-y-z=-3$, with the pole $(-\frac12,-1,-1)$. Times $-2$ it is the old one. With two numbers it is the same: the line $y=2x-1$, which in N1 touched the curve $y=x^2$ at $(1,1)$, is $2x-y=1$, and its pole is $(2,-1)$.
 
-"Your pole's crooked," she said.
+## The road so far
 
-"It is not!" said Oliver. "Look at the bubble!"
+![Figure 6. From a pole in the snow to a condition for any number of directions.](figs/06-en.svg)
 
-"It's straight for the sky," said Alice. "I did that with a mast once. The snow doesn't ask the sky. For the *snow* it's crooked. Look. On the uphill side there's hardly any room between the pole and the slope, and on the downhill side I can lie down in it."
+Oliver went up himself and put the pole back. He needed a carpenter's square and a good while for it. The clerk wrote the line anew, and the benches were set up where they had stopped by themselves. There they stand well. On one of them Professor Abel had left a sheet of paper:
 
-The stone is under the snow, and the pole is too short to reach it from here. In which direction would you push it?
+::: {.verse}
+**What the Pole Says**
 
-## A star with seven rays
-
-"Square to the snow," said Alice. "Like a knife that goes straight through a loaf. That must be the shortest way through."
-
-"Then we need the corner of a book, and two lines in the snow," said Oliver at once. He got up. He had also been there when the mast fell over with him. "One isn't enough, then it still swings. Three are for sale." He walked out a star into the snow all the same, with seven rays, because it is nice to know what one does not need.
-
-Alice looked at the star. "With the mast we only pulled and tried," she said slowly. "But how *deep* it is, the corner of a book won't tell us. I want to calculate it. If I know two of your rays, then I get to every place on this slope. *So many times this one, and so many times that one.* So two rays are enough for the calculation too."
-
-They measured two, with the string and the bubble. To the east the slope climbed one metre in eight. To the north it was steeper, one metre in two. Alice wrote both steps on the back of the slip of paper, east first, then north, then up.
-
-$$(8,0,1)\qquad(0,2,1)$$
-
-"And now an arrow that's square to both," she said. "East times east, north times north, up times up, everything together. It has to come to nought."
-
-They knew that from a man who had once pulled at a cart for a whole morning and had done no work at all. Where the sum is nought, there is a right angle.
-
-Oliver looked at the first step. "Eight times something and one times something is nothing. If up is eight, then east has to be *minus one*. Minus eight plus eight." He looked at the second. "Two times something, plus eight. Minus four!"
-
-$$a=(-1,-4,8)$$
-
-"One west, four south, eight up," said Alice. "It leans down the slope a little, like someone who is leaning out of a window. And it's square to every ray of your star. Whichever one you walk, it's so many times nought plus so many times nought."
-
-"And how long?" asked the professor, with his mouth full.
-
-"One and sixteen and sixty-four," said Oliver. "Eighty-one. *Nine!*" He wrote it into the snow, he was so pleased.
-
-![Figure 2. Two ways in the snow, and the arrow that is square to both. The arrow is then square to every other way on this slope too.](figs/5-arrow.svg)
-
-Sevlumma had unrolled her map. She did not say anything. She only put her finger on it. On the map there were slopes everywhere, large ones and small ones, and on each of them stood one single small arrow. On Monday the children had taken them for birds.
-
-"One slope, one arrow," she said. "Here, ink is dear."
-
-## Minus eighteen
-
-"Then the arrow has to know how deep the stone is," said Alice. She took the step from the rag to the stone, ten and four and one, and did the same with it. "Minus ten. Minus sixteen. Plus eight."
-
-"Minus eighteen," said Oliver at once. "And what does it mean?"
-
-"If it were nought, the stone would be lying on the snow. The arrow points out of the snow. Minus is the other way. So it's *under* it." She thought. "And we count with an arrow that is nine long. Each metre in its direction makes nine. So eighteen is two metres."
-
-"Two metres," said Oliver. "Two metres!" He grabbed his pole. "I've got two metres ten!" Then he stopped. "But I pushed two metres ten in. Nine times."
-
-"Straight down," said Alice. "Straight down only the *up* of the arrow helps, and that's eight and not nine. Eighteen by eight."
-
-Oliver's lips moved. One could see how it came to him, and that he did not like it. "Two and a quarter," he said. He went to his first hole and looked into it. "I was at the right place. Fifteen centimetres above it. And then I went away."
-
-"That happens to the best," said the professor. "Mostly just before noon."
-
-![Figure 3. The slope from the side. The pole is the same one both times. Straight down it stops 15 centimetres above the stone.](figs/5-section.svg)
-
-Euclid had sat down in the snow a little further on. Alice did him too, because he was sitting there, and then a crow that was standing in the wind above the rag.
-
-| Who | East, north, up from the rag | Sum | Where |
-|---|---|---|---|
-| the crow | (2, 1, 3) | 18 | 2 metres above the snow |
-| Euclid | (8, 2, 2) | 0 | on it |
-| the stone | (10, 4, 1) | −18 | 2 metres below it |
-
-"The cat comes to nought," said Oliver. "He'll be offended."
-
-## Clack
-
-Where does the square way come out? Not at the first hole. Oliver made a snowball, put it on the edge of the hole and let go. It rolled south and a little to the west, four south for one west, exactly as the arrow leans. After a metre he put his boot in front of it.
-
-"Here," he said, and he noticed that he had begun to talk like Sevlumma.
-
-Then they needed a corner. Sevlumma pulled a thin brown book out of her coat. It was new, and its corners were still sharp. Alice laid one edge of the book on the snow towards the east, and Oliver tilted the pole until it lay against the other edge. Then she laid it towards the north. He had to tilt a little more. Then again towards the east. Now it was right both times, and so it was right for the whole star.
-
-The pole looked like a pole that has given up. Oliver took it in both hands and closed his eyes.
-
-One metre. One and a half. Two.
-
-*Clack.*
-
-It was a small sound. It is hard to say how a sound can be grey and square, but this one was. Ten centimetres of pole were still looking out of the snow.
-
-Oliver pulled the pole up a little and knocked once more, because it was so nice.
-
-*Clack.*
-
-"That," said the one clearer to the other, "is down."
-
-"And along," said the other one. They spat into their hands and began at the same moment.
-
-::: {.play #clack-pole}
-![](figs/play-still.svg)
-
-**The pole that says clack.** The pole always points at the stone. You move the place where it goes into the snow. In four jobs the pole gets shorter, the numbers disappear, and once somebody asks you for too much. On paper, draw a slanted line and a point two centimetres below it. Measure from the point to ten places on the line, and write down the shortest way and its angle.
+| "I do not say which way to go.
+|     I say which way is not.
+| Turn square to me, and every road
+|     Will keep you on the spot
+|
+| Of snow that lies as I have said,
+|     And never lead you off.
+| One number more will tell you where.
+|     That ought to be enough.
+|
+| And are you high above the snow,
+|     Or in the rock below?
+| Then measure all along my side.
+|     The string is far too slow."
 :::
+
+They could now say where a thing was, how long a way was by three rulers, how much a cloth can stretch and how a slope lies. Sevlumma packed up her pens. At home in her kitchen stood four glasses, and there was a tea towel that nobody would miss. What can one find out with them that no one has told us?
 
 ## The mathematical secret
 
-All places $x$ on such a slope satisfy one single equation. With its arrow $a$ and one place $p$ on it, that is
+> **Hyperplane** of $\mathbb R^n$: for a vector $\mathbf a\ne\mathbf 0$ and a number $b$, the set of all $\mathbf x$ with $\mathbf a\cdot\mathbf x=b$. The vector $\mathbf a$ is called a **normal vector** of the hyperplane.
+>
+> **Through a point:** if $\mathbf p$ lies in the hyperplane, then $\mathbf x$ lies in it exactly when $\mathbf a\cdot(\mathbf x-\mathbf p)=0$.
+>
+> **Two sides:** where $\mathbf a\cdot\mathbf x>b$ is the side to which $\mathbf a$ points, and where $\mathbf a\cdot\mathbf x<b$ is the other side. The two are called half-spaces.
+>
+> **Distance** of a point $\mathbf q$ from the hyperplane: $\dfrac{\lvert\mathbf a\cdot\mathbf q-b\rvert}{\lVert\mathbf a\rVert}$. The only nearest point, the foot, is $\mathbf q-\dfrac{\mathbf a\cdot\mathbf q-b}{\lVert\mathbf a\rVert^2}\,\mathbf a$.
+>
+> **Height rule:** $z=c+m_1x+m_2y$ is a hyperplane in $\mathbb R^3$ with the normal vector $(m_1,m_2,-1)$.
 
-$$a\cdot(x-p)=0\qquad\text{or}\qquad a\cdot x=b\quad\text{with}\quad b=a\cdot p$$
+The dot in $\mathbf a\cdot\mathbf x$ means: multiply place by place and add. A hyperplane is a line in $\mathbb R^2$, a plane in $\mathbb R^3$, and in $\mathbb R^n$ it has the dimension $n-1$, which is the number of directions that stay free. In $c+m_1x+m_2y$ the number $c$ is the height at $(0,0)$, and $m_1$ and $m_2$ tell how much one step to the east and one to the north add to it.
 
-The set of these places is called a **hyperplane**, and $a$ is its **normal**. In a plane it is a line, in space it is a plane. With four numbers or a hundred the equation looks the same, and nobody has to imagine it. It cuts the space into two halves. Where $a\cdot q-b$ is positive, $q$ lies on the side to which the arrow points. Where it is negative, $q$ lies on the other one.
+## Alice's notebook
 
-The same number also gives the distance from $q$ to the hyperplane:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Start and directions | Each of us has another line for the same snow | Walk about in the slope |
+| Normal vector | A nail in a roof | Write down a slope with one pole |
+| The number $b$ | The pole is moved and not turned | Tell apart slopes that lie in the same way |
+| The sign | Sky or rock | Know on which side one is |
+| Distance | The crow on the tip of the pole | Find the nearest allowed place |
+| Hyperplane | Four mules, one sum | Use one condition in any number of directions |
 
-$$\frac{|a\cdot q-b|}{\lVert a\rVert}\qquad\text{here}\quad\frac{18}{9}=2$$
+## Think about it
 
-Why is no way shorter? Go from the stone along the arrow up to the snow. Any other place on the snow lies one more step away, and that step runs in the snow. So it is square to the arrow. The way there is the long side of a triangle with a right angle, and that side is longer than each of the other two. For Oliver's first hole the triangle has the sides 2 and 1.03, and the long side is 2.25.
+1. How far is the cheese at $(0,0,0)$ from the slope $x+2y+2z=6$, and on which side is $(6,1,0)$?
+2. The clerk finds two lines in his register: $x+2y+2z=6$ and $-3x-6y-6z=12$. Are they the same slope?
+3. Two slopes have the poles $(1,2,2)$ and $(2,1,-2)$. What can you say about the poles, and what does it tell you about the slopes?
 
-The arrow is not the only one. Twice the arrow does the same, for then the sum and the length both double. If one turns it around, only above and below change places.
-
-## Try it at home: the crooked banana
-
-Cut a banana once straight across. Measure how wide the cut is. Next to it make a second cut, askew, so that the knife goes one centimetre to the side for each two centimetres down. This cut is longer, and you can say beforehand by how much. If the straight one is 3 centimetres, it is about 3.4. No crooked cut is ever shorter than the straight one, and nobody has to try them all. Then eat the evidence.
-
-## Puzzles
-
-1. A marmot is asleep three metres east and six metres north of the rag, just as high as the rag. Is it asleep above the snow or below it, and how far away from it?
-2. On another slope the arrow is $(-2,-1,2)$. From the rag there to a lost ski it is $(3,2,1)$. How long must a pole be that goes in square, and how long one that goes straight down?
-3. For Sevlumma's slope Edmund sells an arrow $(-2,-8,16)$, "twice as strong". What sum does it give for the stone, and which depth?
-
-::: answers
-**1.** $-3-24+0=-27$, so below, and $27/9=3$ metres. It has chosen well. **2.** The sum is $-6-2+2=-6$, and the arrow is $\sqrt{4+1+4}=3$ long. Square it takes 2 metres. Straight down only the 2 counts, so $6/2=3$ metres. **3.** Minus thirty-six, and the arrow is 18 long. The depth is 2 metres, as before. The arrow is only heavier.
+::: {.answers}
+**Answers.** 1. The remainder is $-6$, and $6/3=2$. So the cheese is $2$ metres from the slope, although the snow is $3$ metres straight above it. For $(6,1,0)$ the sum is $8$, more than $6$: it is in the air. 2. No. Divided by $-3$ the second line is $x+2y+2z=-4$. The poles have one direction, so the slopes lie alike, but they are two different ones. 3. The dot product is $2+2-4=0$. The poles are at a right angle, and so the slopes meet at a right angle, like a wall and a floor.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No slope of snow is as flat as this one. A real one has bumps, and then each spot has an arrow of its own. That is Chapter 4, and people there say "here" even more often. On a small piece of snow the flat slope is a good answer.
+**A carpenter's square.** In Latin *norma* was the square with which carpenters and masons find a right angle, and it was also the word for a right angle and for a standard. Both meanings have come into mathematics. A "Normal Line" stands in an English book about Euclid by Edmund Scarburgh, from about 1696, and there it is a line at a right angle. The other meaning, the standard by which one measures, is in the word "norm". So the two words of this chapter, the norm that says how long a thing is and the normal that stands square to it, come out of the same toolbox. Oliver had borrowed the right tool.
 
-Snow on a slope can also slide, and one does not see it coming. On a real mountain one first asks the avalanche service, then the slope. And whoever is really looking for something does not trust to a slip of paper from November. One makes many holes close together, each of them square to the snow, as on the card.
-
-## On the landing
-
-At a quarter past three they had it. In a pit with blue walls stood a grey stone, square, with a flat top not larger than a big plate. A one was carved into its side. The First Surveyors had written nothing else.
-
-Sevlumma climbed down to it. She laid her hand on the stone and left it there for a while. Then she knelt in the snow, unrolled the map and drew: one small square, on the edge of the white. She looked at it and blew on it. A finger's width further in she drew nothing.
-
-![Figure 4. Stone one in its pit, the brown book, and the wind that blows to the east.](figs/5-stone.svg)
-
-"There's a lot of room next to it," said Oliver carefully.
-
-"Yes," said Sevlumma. "Here I was. There I wasn't."
-
-She gave the brown book to Alice. "You have the neatest hand. One line for each stone. And look around you before you write, because we won't come by again so soon."
-
-Thirty steps further along the ridge, water came out from under the snow, on its way down and in a hurry. It was one metre wide and twenty centimetres deep. Oliver threw in a crust, and the crust made half a metre in a second. "A hundred litres each second," he said, when his lips had stopped moving. And the wind took the loose snow from the edge of the pit and carried it off to the east.
-
-| Stone | Where | Stream after it | The wind blows towards |
-|---|---|---|---|
-| 1 | 4 km east, 0 north | 100 litres a second, comes out | East |
-
-"To the next stone it's further that way," said Oliver, and he held his nose into it. "Then we'll have the wind at our back. We're lucky!"
-
-They put the second pole beside the stone, so that nobody would ever have to look for it again. Then they went, in a row, with the wind from the front this time, and Sevlumma sang so that nobody got lost. It was the song of the First Surveyors, she said. It has a refrain, *We may not walk where cranes are born. We walk around and write*, and after that comes a bit that nobody knows any more. One hums it. The verses one makes oneself, one for each stone. Alice took ten minutes for hers.
-
-::: verse
-| The map is white where no one went,
-| and white it has to be.
-| Stone one is in the book tonight,
-| because we came to see.
-:::
-
-They hummed the end. At four o'clock the fog came down. The ridge was gone, and then Oliver's boots were gone. They stopped, each with a hand on the coat of the next.
-
-In the white, quite near, something hummed on. It was not one of them. It was a wire in the wind.
-
-"A fence," said Sevlumma.
-
-"Good," said Oliver. "And on which side of it are we?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The probe at a right angle**
-
-When someone lies under an avalanche, the others look for them with a device that receives signals and shows a distance. At the point with the smallest number the probe goes in, a long thin pole. Avalanche Canada teaches it like this: insert it at 90 degrees to the slope, at least as deep as the number says, and keep this angle during the whole search. If it hits nothing, go on in a spiral or a square, with about 25 centimetres between the holes. If it hits, leave the probe in the snow. It then shows the others where to dig.
-
-*Source: Avalanche Canada, "Probing", in AvySavvy, its course on avalanches.*
-:::
-
-::: card
-**Where the word comes from · The square of the carpenter**
-
-Why is an arrow that stands square called a "normal"? In Latin *norma* was a tool, the square with which carpenters and masons made their right angles. The word could also mean the right angle itself, and a standard for how something should be. So one thing is "normal" because it is as things usually are, and another because it stands at a right angle. The phrase "normal line" was printed about 1696, in an English book of geometry. The norm, our word for a length, comes from there too. Stefan Banach used it for his spaces in 1922.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (N)", MacTutor.*
-:::
-
-::: links
-**Next tale:** 2.1, *Inside, Outside or On the Fence*. A herd, a wire and thick fog, and nobody can say who is where.
-
-**Look back:** A1 1.4, *The Man Who Pulled for Nothing*. There the sum was nought for the first time, and somebody was tired of it all the same. And in A1 10.3, *The World outside a World*, a mast had to stand square on a sloping floor, and Edmund had thirty-six boards for it.
-
-**A postcard from the station G3** (Curves and Surfaces): *"Dear Alice, on our hills one arrow is not enough for the whole slope. Each spot has its own. We walk around with a pole and look at how much it tips. That is our whole work, and it is about everything. Edmund & Sons, Branch for Bent Things."*
-
-**In the Math3 Handbook:** N2, section 1.5, definition `def:hyperplane`, example `ex:rn-graph-hyperplane` and proposition `prop:rn-distance-hyperplane`.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (N)", MacTutor History of Mathematics.*
