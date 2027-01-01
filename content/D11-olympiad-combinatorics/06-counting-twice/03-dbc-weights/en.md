@@ -27,13 +27,13 @@ Alice tried it with three, without the coat stand. There are only six queues the
 
 ![Figure 2. All six queues of three, with the front on the left. A dark bar can be seen, a pale one is hidden. The numbers of heads are 3, 2, 2, 2, 1 and 1.](figs/02-en.svg)
 
-Together these are $3+2+2+2+1+1=11$ heads, and not $12$. The mean is $\frac{11}6$, a little less than two. Oliver's reason breaks at the word "so". The middle between the smallest and the largest number is the mean only if the numbers are spread evenly around it. But three heads come once, and one head comes twice.
+Together these are $3+2+2+2+1+1=11$ heads, and not $12$. The mean is $\frac{11}6$, a little less than two. Oliver's reason breaks at the word "so". If the numbers were spread evenly around the middle, the middle would be the mean. Here nobody has promised that, and it is not so: one queue shows three heads, and two queues show one.
 
 ## Ask the places
 
 One may write down all $24$ queues. That is honest work and takes one evening. With ten people it would be $3{,}628{,}800$ queues, and the cashier would be dead before the peppermints came.
 
-So she took a sheet. The columns are the queues, and a stroke says: in this queue the head at this place can be seen. What are the rows? Alice would have taken the four persons. The cashier took the four places, the first, the second, the third and the fourth, and we shall see that this is a good choice. Here is her sheet for the six queues of three.
+So she took a sheet. The columns are the queues, and a stroke says: in this queue the head at this place can be seen. What are the rows? Alice would have taken the four persons. The cashier took the four places, the first, the second, the third and the fourth. Here is her sheet for the six queues of three.
 
 ![Figure 3. The sheet for three. The rows are the places, the columns are the six queues of Figure 2. Downwards one finds the heads of each queue, and across 6, 3 and 2.](figs/03-en.svg)
 
@@ -41,9 +41,9 @@ Downwards stand the heads of one evening, and these are mixed up. Across stands 
 
 At the first place the head can always be seen. For the third place, let the first three people walk in a circle: the one in front goes to the third place, and the others move up by one. After three such steps all stand as before.
 
-![Figure 4. The first three walk in a circle, and the fourth stays. Each of the three comes to the third place once. Only the tallest of them can be seen there.](figs/04-en.svg)
+![Figure 4. The first three walk in a circle, and the fourth stays. Each of the three comes to the third place once. Blue shows a head that can be seen there. The other places are not coloured.](figs/04-en.svg)
 
-In these three queues each of the three people stands once at the third place. Whoever stands there has the two others in front of him. So he can be seen if he is the tallest of the three, and otherwise not. Exactly one of the three queues has a stroke at the third place. In this way all queues fall into groups of three, and each group has one stroke in this row.
+In these three queues each of the three people stands once at the third place. Whoever stands there has the two others in front of him. So he can be seen if he is the tallest of the three, and otherwise not. Exactly one of the three queues has a stroke at the third place. In this way all queues fall into groups of three. No queue is in two groups, because the walk comes back to where it began. And each group has one stroke in this row.
 
 The same works for every place. Let the first two change places, and the second place has one stroke in each group of two queues. Let all four walk in a circle, and the fourth place has one stroke in each group of four. Who stands behind does not matter, because he hides nobody in front of him.
 
@@ -57,12 +57,14 @@ The same works for every place. Let the first two change places, and the second 
 
 She needs $50$ peppermints. On average this is $\frac{50}{24}=\frac{25}{12}$ heads for one evening, or about $2.08$. She has not looked at a single queue of four.
 
+Rows of persons would have served her too. Alice can be seen only if she stands in front of the three others, and this happens in $6$ queues. Oliver must stand in front of the professor and the coat stand, which gives $8$. The professor must only stand in front of the coat stand, $12$, and the coat stand can be seen in all $24$. These are the same four numbers.
+
 ::: {.verse}
 **The Coat Stand**
 
 | I do not push, I do not cough,
 |     I never ask the price.
-| I took my hat, and not once, off,
+| My hat I never yet took off,
 |     And still they find me nice.
 |
 | They say good evening. I say none.
@@ -75,7 +77,7 @@ She needs $50$ peppermints. On average this is $\frac{50}{24}=\frac{25}{12}$ hea
 
 Oliver does not like to lose ten peppermints without seeing where they have gone. So he drew the $24$ queues after all.
 
-![Figure 5. The 24 queues of four, with the front on the left. Dark bars can be seen. Under each queue stands its number of heads.](figs/05-en.svg)
+![Figure 5. The 24 queues of four, with the front on the left. Dark bars can be seen. Under each queue stands its number of heads, in a darker box if it is two.](figs/05-en.svg)
 
 The bars agree with the cashier. Six queues show one head, eleven show two, six show three, and one shows four. That makes $6+22+18+4=50$.
 
@@ -84,7 +86,7 @@ The bars agree with the cashier. Six queues show one head, eleven show two, six 
 | Number of queues | 6 | 11 | 6 | 1 |
 | Peppermints | 6 | 22 | 18 | 4 |
 
-![Figure 6. The sheet of all 24 queues. Across it has four orderly sums, and downwards it has a muddle. Both make 50.](figs/06-en.svg)
+![Figure 6. The sheet of all 24 queues. They have the numbers 1 to 24, as they stand in Figure 5, row by row. Across it has four orderly sums, and downwards it has a muddle. Both make 50.](figs/06-en.svg)
 
 There is nobody who has ever seen $\frac{25}{12}$ of a head in a queue, and nobody will. The mean is a number about all queues together. It tells how many peppermints to buy, and it does not tell what will be on the sill tomorrow.
 
@@ -104,9 +106,9 @@ If a fifth person comes, a fifth row comes too, with one stroke in each group of
 
 ![Figure 8. The mean number of heads for queues of up to a hundred people. It grows more and more slowly.](figs/08-en.svg)
 
-With a hundred people in the queue the cashier sees about five of them. Does the number stop somewhere? It never does. If a queue becomes twice as long, from $n$ to $2n$ people, then $n$ new rows come, and each of them adds at least $\frac1{2n}$. Together they add at least one half. But one must be able to wait: the mean reaches ten heads only when $12{,}367$ people stand in the queue. (A computer added the fractions.)
+With a hundred people in the queue the cashier sees on average about five of them. Does the number stop somewhere? It never does. If a queue becomes twice as long, from $n$ to $2n$ people, then $n$ new rows come, and each of them adds at least $\frac1{2n}$. Together they add at least one half. But one must be able to wait: the mean reaches ten heads only when $12{,}367$ people stand in the queue. (A computer added the fractions.)
 
-The sign of this kind of puzzle is a mean or a total over all cases, where the cases are many and the single case is a muddle. Then one cuts the thing that is counted into strokes, and adds them in the direction in which they lie in good order. The counting gives a mean. It gives neither the most frequent case nor the next one.
+The sign of this kind of puzzle is a mean or a total over all cases, where the cases are many and the single case is a muddle. Then one cuts the thing that is counted into strokes, and adds them in the direction in which they lie in good order.
 
 ## The road so far
 
@@ -117,15 +119,15 @@ The cashier bought fifty peppermints. Then she had a word with the coat stand, a
 ::: {.verse}
 **Label for a Jar**
 
-| The first is seen on every day,
-|     On one of two, the second,
-| On one of three, the third, they say,
-|     On one of four, the fourth, I've reckoned.
+| The first is there on every day,
+|     The next on half, no more,
+| The third, one day in three, they say,
+|     The fourth, one day in four.
 |
-| Now add a half, a third, a quarter
-|     To one, and buy no more.
-| For queues still longer and still shorter
-|     Ask me, or ask the door.
+| So take a one, a half, a third,
+|     A quarter, add, and buy.
+| But if the queue grows long, my word!
+|     There is no jar so high.
 :::
 
 Queues need posts and ropes, and five posts are standing in the hall now. One can hang ropes between them in many ways, but some ways are a nuisance: in a ring of four posts people have been known to walk round for two hours. Six ropes were hung without such a ring. Is there room for a seventh?

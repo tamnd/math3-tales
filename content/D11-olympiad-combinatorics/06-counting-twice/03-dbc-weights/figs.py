@@ -20,7 +20,7 @@ TEXT = {
     'vi': dict(
         names=['Alice', 'Oliver', 'giáo sư', 'giá treo áo'], window='ô cửa', hidden='bị che', place=['chỗ 1', 'chỗ 2', 'chỗ 3', 'chỗ 4'], queue='hàng người',
         head='số đầu', step=['lúc đầu', 'sau một bước', 'sau hai bước'], third='chỗ 3', true='các hàng người thật', pushed='dồn sang trái', people='người', mean='trung bình',
-        road=[('Ô cửa', 'đầu nhô trên đầu'), ('Số ở giữa', 'không phải trung bình'), ('Từng chỗ', 'một trong k hàng người'),
+        road=[('Ô cửa', 'đầu cao che đầu thấp'), ('Số ở giữa', 'không phải trung bình'), ('Từng chỗ', 'một trong k hàng người'),
               ('Bốn hàng của bảng', '24 + 12 + 8 + 6 = 50'), ('Trung bình', '25/12 cái đầu'), ('Đúng hai cái đầu', 'là một câu hỏi khác')],
         titles=['Bốn hình đứng xếp hàng trước ô cửa: Alice, giáo sư, Oliver, giá treo áo. Tia nhìn đến được ba cái đầu, Oliver bị che',
                 'Sáu hàng ba thanh, thấy được 3, 2, 2, 2, 1 và 1 cái đầu',

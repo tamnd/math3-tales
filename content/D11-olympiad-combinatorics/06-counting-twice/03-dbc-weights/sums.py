@@ -24,6 +24,7 @@ if __name__ == '__main__':
     assert Fraction(11, 6) == mean(3) and [sum(c) for c in zip(*OTHER3, strict=True)] == [3, 3, 2, 1, 1, 1]
     assert [sum(r) for r in SHEET4] == [24, 12, 8, 6] and sum(map(sum, SHEET4)) == 50 and mean(4) == Fraction(50, 24) == Fraction(25, 12)
     assert Counter(sum(seen(q)) for q in ALL4) == {1: 6, 2: 11, 3: 6, 4: 1} and 6 + 2 * 11 + 3 * 6 + 4 == 50
+    assert [sum(seen(q)[q.index(h)] for q in ALL4) for h in range(1, 5)] == [6, 8, 12, 24]  # rows of persons, from the shortest
     for k in range(1, 5):  # the first k walk round: in each group of k queues exactly one shows the head at place k
         for q in ALL4:
             assert sum(seen(q[i:k] + q[:i] + q[k:])[k - 1] for i in range(k)) == 1
