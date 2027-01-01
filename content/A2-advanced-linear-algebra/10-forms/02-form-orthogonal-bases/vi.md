@@ -48,13 +48,13 @@ Cách làm này gọi là **ghép thành bình phương**. Ta gom mọi số h�
 
 ## Vậy phải dùng đôi thước nào?
 
-Cái máy đo ở chuyện trước đọc được độ cao này. Tấm biển của nó ghi $1,2$ trên $2,1$, và nếu đặt cùng một mũi tên dưới cả hai chân thì nó chỉ $x^2+4xy+y^2$. Số $2$ có mặt hai lần, gộp lại thành số $4$. Mà tấm biển thì thay đổi theo thước. Đôi thước nào dọn được số $2$ ấy đi?
+Cái máy đo ở chuyện trước đọc được độ cao này. Tấm biển của nó ghi $\begin{pmatrix}1&2\\2&1\end{pmatrix}$, và nếu đặt cùng một mũi tên dưới cả hai chân thì nó chỉ $x^2+4xy+y^2$. Số $2$ có mặt hai lần, gộp lại thành số $4$. Mà tấm biển thì thay đổi theo thước. Đôi thước nào dọn được số $2$ ấy đi?
 
 Cây thước mới thứ nhất phải nằm ở chỗ tấm thứ hai bằng phẳng, tức là $y=0$, còn $x+2y=1$ thì cho biết nó dài bao nhiêu. Đó là $\mathbf r_1=(1;\ 0)$. Cây thứ hai nằm trong lòng máng của tấm thứ nhất, nơi $x+2y=0$, và có $y=1$. Đó là $\mathbf r_2=(-2;\ 1)$. Alice lại đặt chúng xuống dưới chân, từng cặp một. Cây $\mathbf r_1$ là người quen cũ, với chính nó vẫn cho $1$. Rồi đến
 
 $$B(\mathbf r_1,\mathbf r_2)=1\cdot(-2)+2\cdot1=0,\qquad B(\mathbf r_2,\mathbf r_2)=4-8+1=-3.$$
 
-Tấm biển mới là $1,0$ trên $0,-3$. Ngoài đường chéo chính không còn gì, còn trên đường chéo chính là hai con số của hai tấm tôn.
+Tấm biển mới là $\begin{pmatrix}1&0\\0&-3\end{pmatrix}$. Ngoài đường chéo chính không còn gì, còn trên đường chéo chính là hai con số của hai tấm tôn.
 
 Hai vector có $B(\mathbf u,\mathbf v)=0$ gọi là **trực giao đối với dạng** $B$. Một cơ sở mà hai vector nào cũng như thế gọi là **cơ sở trực giao** của dạng ấy. Oliver áp ê-ke vào bản vẽ và phản đối ngay: góc giữa $(1;\ 0)$ và $(-2;\ 1)$ những khoảng $153$ độ! Nhưng ai bảo ở đây ê-ke được làm trọng tài? Ê-ke thuộc về một máy đo thôi, đó là tích vô hướng. Máy đo khác thì có những cặp khác cho số $0$.
 
@@ -117,7 +117,7 @@ Người đo đất hay người tính cầu có những tấm biển đối x�
 |---|---|---|
 | Có sẵn bình phương | $x^2+4xy+y^2$ | Ghép cho trọn |
 | Không có bình phương, chỉ có số hạng chéo | $4xy$ | Bắt đầu bằng $x+y$ và $x-y$ |
-| Không đối xứng | $1,2$ trên $0,1$ | Không đôi thước nào dọn được |
+| Không đối xứng | $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | Không đôi thước nào dọn được |
 | $1+1=0$ | $u_1v_2+u_2v_1$ | Không đôi thước nào dọn được |
 
 ## Con đường đã đi

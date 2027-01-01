@@ -9,7 +9,7 @@ On the meter hung a label with the word "Broken". Below it hung a second label, 
 
 Oliver wished to know who was right, and he stood on it. He pushed both soles one step forward, and the hand stayed at $0$. He pushed both to the right, both back, both askew: $0$. He tried long pushes and short ones. The hand lay there like a cat on a stove. "Broken," said Oliver, and he underlined the word on the first label.
 
-The plate of this meter is $0,1$ over $-1,0$. For the arrows $\mathbf u=(u_1,u_2)$ on the left and $\mathbf v=(v_1,v_2)$ on the right it shows
+The plate of this meter is $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. For the arrows $\mathbf u=(u_1,u_2)$ on the left and $\mathbf v=(v_1,v_2)$ on the right it shows
 
 $$B(\mathbf u,\mathbf v)=u_1v_2-u_2v_1.$$
 
@@ -86,7 +86,7 @@ If more arrows are left, one looks for the next pair among them, and so on, unti
 
 ![Figure 4. A plate with four rows, before and after the sorting. Two pairs, and beside them only zeros.](figs/04-en.svg)
 
-So each alternating meter has a plate of small blocks $0,1$ over $-1,0$, and after them zeros. The rank counts the rods that found a partner, and pairs make an even number.
+So each alternating meter has a plate of small blocks $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, and after them zeros. The rank counts the rods that found a partner, and pairs make an even number.
 
 | Dimension | Possible ranks | At least lost |
 |---|---|---|

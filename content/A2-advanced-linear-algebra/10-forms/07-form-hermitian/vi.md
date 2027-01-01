@@ -99,7 +99,7 @@ $$2\,\bigl|x+\tfrac i2\,y\bigr|^2+\tfrac32\,|y|^2.$$
 
 ![Hình 4. Một dạng, ba bộ thước. Các tấm biển khác nhau, nhưng hai tấm đã dọn xong đều có hai dấu cộng.](figs/04-vi.svg)
 
-Có cái nền nào mang dấu trừ không? Hãy lấy tấm biển $0,i$ trên $-i,0$. Cả hai cây thước đều cho $0$, nên chẳng có bình phương nào để bắt đầu. Ở chuyện thứ hai, ta đã lấy tổng hai cây thước để gỡ thế bí, nhưng ở đây $(1;\ 1)$ cho $i-i=0$. Alice bèn xoay cây thước thứ hai một phần tư vòng rồi mới cộng. Lúc ấy $(1;\ i)$ cho $-2$, $(1;\ -i)$ cho $2$, và đo với nhau thì chúng cho $0$. Một dấu cộng, một dấu trừ.
+Có cái nền nào mang dấu trừ không? Hãy lấy tấm biển $\begin{pmatrix}0&i\\-i&0\end{pmatrix}$. Cả hai cây thước đều cho $0$, nên chẳng có bình phương nào để bắt đầu. Ở chuyện thứ hai, ta đã lấy tổng hai cây thước để gỡ thế bí, nhưng ở đây $(1;\ 1)$ cho $i-i=0$. Alice bèn xoay cây thước thứ hai một phần tư vòng rồi mới cộng. Lúc ấy $(1;\ i)$ cho $-2$, $(1;\ -i)$ cho $2$, và đo với nhau thì chúng cho $0$. Một dấu cộng, một dấu trừ.
 
 ![Hình 5. Số chỉ của (1; c) khi cái que c quay hết một vòng. Ở nền thứ nhất, nó luôn nằm giữa 2 và 6. Ở nền thứ hai, nó đi qua 0 và mang cả hai dấu.](figs/05-vi.svg)
 
@@ -149,7 +149,7 @@ Dấu sao nghĩa là chuyển vị rồi lấy liên hợp. Số dấu cộng, s
 
 ## Thử nghĩ xem
 
-1. Một cái nền có tấm biển $1,2i$ trên $-2i,1$. Các mũi tên $(1;\ 1)$, $(1;\ i)$ và $(1;\ -i)$ đo với chính mình được bao nhiêu? Ký số là gì?
+1. Một cái nền có tấm biển $\begin{pmatrix}1&2i\\-2i&1\end{pmatrix}$. Các mũi tên $(1;\ 1)$, $(1;\ i)$ và $(1;\ -i)$ đo với chính mình được bao nhiêu? Ký số là gì?
 2. Tính $\overline u\,v$ với $u=1+2i$ và $v=3+i$. Bạn thấy tích vô hướng nào và diện tích nào?
 3. Oliver nhặt được một tấm biển có $1$ và $i$ trên đường chéo chính, hai chỗ còn lại là số $0$. Nó có thể là tấm biển của một dạng Hermite không?
 

@@ -17,7 +17,7 @@ TEXT = {
                 'The way of the numbers through a mover with a dictionary in and out, and through a meter with two dictionaries in and none out',
                 'Six steps from two soles and a dial to what stays']),
     'vi': dict(
-        mover='Máy chuyển', meter='Máy đo', arrow1='một mũi tên vào', arrow2='một mũi tên ra', left='mũi tên trái', right='mũi tên phải', number='một con số ra',
+        mover='Máy chuyển', meter='Máy đo', arrow1='vào một mũi tên', arrow2='ra một mũi tên', left='mũi tên trái', right='mũi tên phải', number='ra một con số',
         held='giữ yên bên trái', reading='số chỉ', old='Thước cũ', new='Thước mới', olds='hai số là 2 và 1', news='hai số là 1 và 1',
         lf='chân trái', rf='chân phải', enter='vào', exit='ra', none='không cần dịch', back='ngược', d='từ điển P',
         nn='số mới', numb='con số',
@@ -42,7 +42,7 @@ def dial(s, x, y, r, words):
 
 
 def trades(t, num):
-    s = Sheet(700, 330)
+    s = Sheet(700, 345)
     for y, name in ((20, t['mover']), (180, t['meter'])):
         s.rect(270, y, 160, 130, SAND, INK, r=10)
         s.text(350, y + 27, name, bold=True, size=17)
@@ -55,13 +55,13 @@ def trades(t, num):
     s.text(570, 38, t['arrow2'])
     s.arrow(140, 222, 190, 222, ORANGE, 4, head=14)
     s.text(130, 204, t['left'])
-    s.arrow(140, 298, 190, 262, BLUE, 4, head=14)
-    s.text(130, 322, t['right'])
+    s.arrow(140, 308, 190, 258, BLUE, 4, head=14)
+    s.text(130, 332, t['right'])
     s.arrow(222, 222, 262, 232, GREY)
     s.arrow(222, 276, 262, 266, GREY)
     s.arrow(438, 249, 478, 249, GREY)
     dial(s, 530, 249, 30, num(3))
-    s.text(580, 310, t['number'])
+    s.text(530, 304, t['number'])
     return s
 
 

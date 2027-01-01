@@ -99,7 +99,7 @@ Here the rod $(1,0)$ reads $2$, and the rod $(-\tfrac i2,1)$, for which the firs
 
 ![Figure 4. One form with three pairs of rods. The plates differ, but the two cleared ones both have two pluses.](figs/04-en.svg)
 
-Is there also a floor with a minus? Take the plate $0,i$ over $-i,0$. Both rods read $0$, so there is no square to begin with. In the second tale the sum of the two rods helped, but $(1,1)$ reads $i-i=0$. Alice turned the second rod by a quarter before she added it. Then $(1,i)$ reads $-2$, and $(1,-i)$ reads $2$, and with each other they read $0$. One plus, one minus.
+Is there also a floor with a minus? Take the plate $\begin{pmatrix}0&i\\-i&0\end{pmatrix}$. Both rods read $0$, so there is no square to begin with. In the second tale the sum of the two rods helped, but $(1,1)$ reads $i-i=0$. Alice turned the second rod by a quarter before she added it. Then $(1,i)$ reads $-2$, and $(1,-i)$ reads $2$, and with each other they read $0$. One plus, one minus.
 
 ![Figure 5. The reading of (1, c) while the pointer c goes once around. On the first floor it stays between 2 and 6. On the second it crosses 0 and takes both signs.](figs/05-en.svg)
 
@@ -149,7 +149,7 @@ The star means transpose and conjugate. The numbers of plus, minus and zero toge
 
 ## Think about it
 
-1. A floor has the plate $1,2i$ over $-2i,1$. What do $(1,1)$, $(1,i)$ and $(1,-i)$ read with themselves? What is the signature?
+1. A floor has the plate $\begin{pmatrix}1&2i\\-2i&1\end{pmatrix}$. What do $(1,1)$, $(1,i)$ and $(1,-i)$ read with themselves? What is the signature?
 2. Calculate $\overline u\,v$ for $u=1+2i$ and $v=3+i$. Which dot product and which area do you see?
 3. Oliver finds a plate with $1$ and $i$ on the diagonal and zeros beside it. Can it be the plate of a Hermitian form?
 

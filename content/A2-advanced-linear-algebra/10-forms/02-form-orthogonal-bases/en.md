@@ -48,13 +48,13 @@ At $(1,1)$ the two sheets give $9-3=6$, and at $(1,-1)$ they give $1-3=-2$. Two 
 
 ## Which rods are these?
 
-The meter of the last tale can show the height. Its plate is $1,2$ over $2,1$, and if you push the same arrow under both feet, it reads $x^2+4xy+y^2$. The plate has the $2$ twice, and together they make the $4$. Now the plate depends on the rods. Which rods clear the $2$?
+The meter of the last tale can show the height. Its plate is $\begin{pmatrix}1&2\\2&1\end{pmatrix}$, and if you push the same arrow under both feet, it reads $x^2+4xy+y^2$. The plate has the $2$ twice, and together they make the $4$. Now the plate depends on the rods. Which rods clear the $2$?
 
 The first new rod should be flat for the second sheet, so it needs $y=0$, and $x+2y=1$ gives it its length. It is $\mathbf r_1=(1,0)$. The second one lies in the gutter of the first sheet, where $x+2y=0$, and it has $y=1$. It is $\mathbf r_2=(-2,1)$. Alice put them under her feet, two at a time:
 
 $$B(\mathbf r_1,\mathbf r_2)=1\cdot(-2)+2\cdot1=0,\qquad B(\mathbf r_2,\mathbf r_2)=4-8+1=-3.$$
 
-The rod $\mathbf r_1$ is an old friend and still reads $1$ with itself. So the new plate is $1,0$ over $0,-3$. Nothing stands beside the diagonal, and on it are the numbers of the two sheets.
+The rod $\mathbf r_1$ is an old friend and still reads $1$ with itself. So the new plate is $\begin{pmatrix}1&0\\0&-3\end{pmatrix}$. Nothing stands beside the diagonal, and on it are the numbers of the two sheets.
 
 Two vectors with $B(\mathbf u,\mathbf v)=0$ are called **orthogonal for the form**, and a basis in which any two are so is an **orthogonal basis** for it. Oliver held a set square against the drawing and protested. Between $(1,0)$ and $(-2,1)$ there is an angle of about $153$ degrees! But who says that the set square is the judge here? It belongs to one meter, the dot product. Another meter has other pairs that read $0$.
 
@@ -118,7 +118,7 @@ People who measure land and people who calculate bridges have huge symmetric pla
 |---|---|---|
 | A square is there | $x^2+4xy+y^2$ | Complete it |
 | No square, but a cross term | $4xy$ | Begin with $x+y$ and $x-y$ |
-| Not symmetric | $1,2$ over $0,1$ | No rods clear it |
+| Not symmetric | $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | No rods clear it |
 | $1+1=0$ | $u_1v_2+u_2v_1$ | No rods clear it |
 
 ## The road so far

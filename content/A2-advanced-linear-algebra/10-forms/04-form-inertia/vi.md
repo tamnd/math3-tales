@@ -81,7 +81,7 @@ Cách đếm này là của riêng số thực. Với số phức, $i\mathbf r$ 
 
 Muốn biết dấu thì cứ phải dọn hết số hạng chéo sao? Không, có hai lối tắt.
 
-Lối thứ nhất dùng trị riêng. Với những cây thước dài $1$ và vuông góc với nhau, máy chuyển và máy đo theo cùng một luật, nên ta được phép tạm đọc tấm biển như của máy chuyển. Theo định lý phổ, có những cây thước như thế làm từ vector riêng, và số chỉ của chúng chính là trị riêng. Với $1,2$ trên $2,1$, các trị riêng là $3$ và $-1$. Một cộng, một trừ. Người thợ ca đêm đã đặt thước theo đúng hai hướng ấy.
+Lối thứ nhất dùng trị riêng. Với những cây thước dài $1$ và vuông góc với nhau, máy chuyển và máy đo theo cùng một luật, nên ta được phép tạm đọc tấm biển như của máy chuyển. Theo định lý phổ, có những cây thước như thế làm từ vector riêng, và số chỉ của chúng chính là trị riêng. Với $\begin{pmatrix}1&2\\2&1\end{pmatrix}$, các trị riêng là $3$ và $-1$. Một cộng, một trừ. Người thợ ca đêm đã đặt thước theo đúng hai hướng ấy.
 
 Lối thứ hai dùng các góc của tấm biển. Viết số $1$, rồi định thức của góc trên cùng bên trái, rồi định thức của hai hàng hai cột đầu, và tiếp tục như vậy cho đến cả tấm biển. Nếu trong dãy không có số $0$ thì mỗi lần đổi dấu ứng với một dấu trừ.
 
@@ -89,8 +89,8 @@ Lối thứ hai dùng các góc của tấm biển. Viết số $1$, rồi đị
 
 | Tấm biển | Các bình phương | Các trị riêng | Các góc |
 |---|---|---|---|
-| $1,2$ trên $2,1$ | $1;\ -3$ | $3;\ -1$ | $1;\ 1;\ -3$, đổi dấu một lần |
-| $2,1,0$ trên $1,2,1$ trên $0,1,2$ | $2;\ \frac32;\ \frac43$ | $2$ và $2\pm\sqrt2$ | $1;\ 2;\ 3;\ 4$, không đổi dấu |
+| $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ | $1;\ -3$ | $3;\ -1$ | $1;\ 1;\ -3$, đổi dấu một lần |
+| $\begin{pmatrix}2&1&0\\1&2&1\\0&1&2\end{pmatrix}$ | $2;\ \frac32;\ \frac43$ | $2$ và $2\pm\sqrt2$ | $1;\ 2;\ 3;\ 4$, không đổi dấu |
 | tấm biển ba hàng ở chuyện thứ hai | $1;\ -3;\ \frac13$ | một âm, hai dương | $1;\ 1;\ 0;\ -1$, không trả lời |
 
 Vì sao nhìn góc mà biết được? Dọn từ trên xuống thì định thức của các góc không thay đổi, nên hệ số của mỗi bình phương bằng một góc chia cho góc ngay trước đó. Với tấm biển thứ hai, đó là $\frac21$, $\frac32$ và $\frac43$. Góc nào bằng $0$ thì phải chia cho $0$, nên ở đó đành đếm bằng cách khác.

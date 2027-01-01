@@ -140,7 +140,7 @@ Chữ "chặt" có nghĩa là ở gần $\mathbf a$ không có chỗ nào khác 
 3. $x^2-y^2-z^2=1$ là mặt gì? Hãy đổi hết các dấu để đưa về một hàng trong bảng.
 
 ::: {.answers}
-**Lời giải.** 1. Độ dốc theo $x$ là $3x^2-3$, bằng $0$ tại $1$ và $-1$, còn $y$ phải bằng $0$. Gần $(1;\ 0)$ cái nền là $-2+3h^2+y^2$ và chút vụn thừa $h^3$, vậy đó là cái bát. Gần $(-1;\ 0)$ nó là $2-3h^2+y^2$ và chút vụn thừa $h^3$, vậy đó là yên ngựa. 2. Tấm biển là $3,1$ trên $1,3$, các trị riêng là $4$ và $2$. Hai dấu cộng, độ cao $1$: đường elip. 3. Đổi hết các dấu thì được $y^2+z^2-x^2=-1$. Hai cộng, một trừ, độ cao $-1$: hypeboloit hai tầng, mỗi phía của trục $x$ có một mảnh.
+**Lời giải.** 1. Độ dốc theo $x$ là $3x^2-3$, bằng $0$ tại $1$ và $-1$, còn $y$ phải bằng $0$. Gần $(1;\ 0)$ cái nền là $-2+3h^2+y^2$ và chút vụn thừa $h^3$, vậy đó là cái bát. Gần $(-1;\ 0)$ nó là $2-3h^2+y^2$ và chút vụn thừa $h^3$, vậy đó là yên ngựa. 2. Tấm biển là $\begin{pmatrix}3&1\\1&3\end{pmatrix}$, các trị riêng là $4$ và $2$. Hai dấu cộng, độ cao $1$: đường elip. 3. Đổi hết các dấu thì được $y^2+z^2-x^2=-1$. Hai cộng, một trừ, độ cao $-1$: hypeboloit hai tầng, mỗi phía của trục $x$ có một mảnh.
 :::
 
 ## Ghi chú lịch sử

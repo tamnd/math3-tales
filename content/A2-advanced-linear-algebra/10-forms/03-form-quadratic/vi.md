@@ -33,7 +33,7 @@ $$B(\mathbf u,\mathbf v)=\tfrac12\bigl(Q(\mathbf u+\mathbf v)-Q(\mathbf u)-Q(\ma
 
 ![Hình 2. Ba lần đọc trên cái nền x² + 4xy + y². Từ 1, 1 và 6 tính ra được số chỉ của cả cặp.](figs/02-vi.svg)
 
-Trên cái nền ở chuyện trước, hai cây thước cho $1$ và $1$, tổng của chúng cho $6$. Vậy hai cây thước cho $\frac12(6-1-1)=2$ với nhau, và đó là con số nằm ngoài đường chéo chính. Số hạng chéo là $4xy$. Số $4$ ấy chia đều cho hai chỗ trên tấm biển, mỗi chỗ một nửa. Với $x^2+6xy+5y^2$, tấm biển là $1,3$ trên $3,5$. Còn trên chiếc đồng hồ có hai giờ thì chẳng ai chia đôi được, nên ở đó $xy$ không có tấm biển đối xứng nào cả.
+Trên cái nền ở chuyện trước, hai cây thước cho $1$ và $1$, tổng của chúng cho $6$. Vậy hai cây thước cho $\frac12(6-1-1)=2$ với nhau, và đó là con số nằm ngoài đường chéo chính. Số hạng chéo là $4xy$. Số $4$ ấy chia đều cho hai chỗ trên tấm biển, mỗi chỗ một nửa. Với $x^2+6xy+5y^2$, tấm biển là $\begin{pmatrix}1&3\\3&5\end{pmatrix}$. Còn trên chiếc đồng hồ có hai giờ thì chẳng ai chia đôi được, nên ở đó $xy$ không có tấm biển đối xứng nào cả.
 
 ## Giáo sư đếm phần thừa
 
@@ -74,7 +74,7 @@ Nếu khách mang đến một cây thước tốt hơn thì sao? Dùng số th�
 
 ## Vẫn tấm biển ấy trên hai chiếc đồng hồ
 
-Mỗi dạng sống trên một trường, nên Alice mang tấm biển $1,0$ trên $0,1$ sang thử trên các đồng hồ. Đồng hồ có năm giờ chỉ có $25$ điểm, viết hết mọi độ cao ra cũng được. Đồng hồ có bảy giờ thì có $49$ điểm.
+Mỗi dạng sống trên một trường, nên Alice mang tấm biển $\begin{pmatrix}1&0\\0&1\end{pmatrix}$ sang thử trên các đồng hồ. Đồng hồ có năm giờ chỉ có $25$ điểm, viết hết mọi độ cao ra cũng được. Đồng hồ có bảy giờ thì có $49$ điểm.
 
 ![Hình 4. Mọi độ cao x² + y² trên đồng hồ có năm giờ và trên đồng hồ có bảy giờ. Những chỗ cao 0 được khoanh tròn.](figs/04-vi.svg)
 
@@ -93,7 +93,7 @@ Thật ra, trên đồng hồ có số giờ nguyên tố thì số nào cũng x
 
 Trong kho còn máy đo thứ hai, đọc ra $x^2+3y^2$. Đó là một máy khác hẳn, hay vẫn là máy thứ nhất ghi theo đôi thước khác? Nếu đổi thước mà biến được dạng toàn phương này thành dạng kia thì hai dạng gọi là **tương đương**. Nói bằng tấm biển, đó chính là $P^{\mathsf T}AP$ ở chuyện đầu.
 
-Với số thực thì đúng là một. Rút ngắn cây thước thứ hai thành $\bigl(0;\ \frac1{\sqrt3}\bigr)$, nó cho $1$, và tấm biển trở thành $1,0$ trên $0,1$.
+Với số thực thì đúng là một. Rút ngắn cây thước thứ hai thành $\bigl(0;\ \frac1{\sqrt3}\bigr)$, nó cho $1$, và tấm biển trở thành $\begin{pmatrix}1&0\\0&1\end{pmatrix}$.
 
 Với phân số thì không được làm thế, nhưng biết đâu có đôi thước nào khôn hơn? Đến đây cái đinh giúp ta. Hai dạng tương đương thì có cùng danh sách các số chỉ, vì chúng là một máy đo, chỉ có các mũi tên được ghi bằng những con số khác. Máy $x^2+3y^2$ chỉ $3$ ở $(0;\ 1)$. Máy $x^2+y^2$ thì không bao giờ. Vậy không đôi thước phân số nào biến được cái này thành cái kia, và chẳng ai phải mất công đi thử.
 
@@ -146,7 +146,7 @@ Sáng hôm sau, cái nền $x^2+4xy+y^2$ ở sảnh bên kín đặc vết phấ
 3. Đem bình phương của các số nguyên chia cho $4$. Từ đó suy ra những số nào không bao giờ là tổng của hai bình phương số nguyên?
 
 ::: {.answers}
-**Lời giải.** 1. Tấm biển là $3,-4$ trên $-4,1$. Với cặp đã cho, nó chỉ $3-4=-1$. Đọc ba lần: $Q(2;\ 1)=12-16+1=-3$, $Q(1;\ 0)=3$, $Q(1;\ 1)=-4$, nên $\frac12(-3-3+4)=-1$. 2. Chẳng hạn $\bigl(\frac75;\ \frac15\bigr)$, vì $\frac{49}{25}+\frac1{25}=2$. 3. Một bình phương chia cho $4$ dư $0$ hoặc $1$, nên hai bình phương cộng lại dư $0$, $1$ hoặc $2$. Các số chia cho $4$ dư $3$, tức là $3,7,11,15,\dots$, không bao giờ xuất hiện.
+**Lời giải.** 1. Tấm biển là $\begin{pmatrix}3&-4\\-4&1\end{pmatrix}$. Với cặp đã cho, nó chỉ $3-4=-1$. Đọc ba lần: $Q(2;\ 1)=12-16+1=-3$, $Q(1;\ 0)=3$, $Q(1;\ 1)=-4$, nên $\frac12(-3-3+4)=-1$. 2. Chẳng hạn $\bigl(\frac75;\ \frac15\bigr)$, vì $\frac{49}{25}+\frac1{25}=2$. 3. Một bình phương chia cho $4$ dư $0$ hoặc $1$, nên hai bình phương cộng lại dư $0$, $1$ hoặc $2$. Các số chia cho $4$ dư $3$, tức là $3,7,11,15,\dots$, không bao giờ xuất hiện.
 :::
 
 ## Ghi chú lịch sử

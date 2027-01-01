@@ -46,21 +46,21 @@ The first ones are easy. The last three want a pencil and a quiet table.
 1. A meter reads $x_1y_1+3x_1y_2+x_2y_1+2x_2y_2$. What is its plate? What is the plate for the rods $(1,1)$ and $(1,-1)$? Compare the two determinants.
 2. Clear the floor $xy+yz+zx$ in space. There is no square to begin with. How many pluses and minuses are there?
 3. Which whole numbers can be written as $x^2-y^2$ with whole numbers $x$ and $y$? Look at the remainders by $4$. And which ones with fractions?
-4. Find the signature of the plate with the rows $2,1,0$ and $1,-1,1$ and $0,1,3$. The three corner determinants are enough.
+4. Find the signature of the plate with the rows $\begin{pmatrix}2&1&0\\1&-1&1\\0&1&3\end{pmatrix}$. The three corner determinants are enough.
 5. Which curve is $x^2-4xy+4y^2=1$? Which surface is $xy+yz+zx=1$?
 6. Find the places of rest of $f(x,y)=x^3+y^3-3xy$. Is there a bowl among them, or a saddle?
-7. An alternating meter has the plate with the rows $0,1,0,1$ and $-1,0,1,0$ and $0,-1,0,1$ and $-1,0,-1,0$. Sort the four rods into pairs. What is the rank? And what is it on the clock with two hours?
-8. A Hermitian plate has the rows $t+x,\ y-iz$ and $y+iz,\ t-x$, with four real numbers $t,x,y,z$. Calculate its determinant. It is a quadratic form in these four numbers. Which signature does it have?
+7. An alternating meter has the plate with the rows $\begin{pmatrix}0&1&0&1\\-1&0&1&0\\0&-1&0&1\\-1&0&-1&0\end{pmatrix}$. Sort the four rods into pairs. What is the rank? And what is it on the clock with two hours?
+8. A Hermitian plate has the rows $\begin{pmatrix}t+x&y-iz\\y+iz&t-x\end{pmatrix}$, with four real numbers $t,x,y,z$. Calculate its determinant. It is a quadratic form in these four numbers. Which signature does it have?
 
 ::: {.answers}
 **Answers.**
 
-1. The plate is $1,3$ over $1,2$. With the new rods it is $7,-3$ over $1,-1$. The determinants are $-1$ and $-4$. The matrix $P$ has the determinant $-2$, and $(-2)^2\cdot(-1)=-4$.
+1. The plate is $\begin{pmatrix}1&3\\1&2\end{pmatrix}$. With the new rods it is $\begin{pmatrix}7&-3\\1&-1\end{pmatrix}$. The determinants are $-1$ and $-4$. The matrix $P$ has the determinant $-2$, and $(-2)^2\cdot(-1)=-4$.
 2. Begin with the sum of two rods. The rods $(1,1,0)$, $(-1,1,0)$ and $(-1,-1,1)$ read $1$, $-1$ and $-1$ with themselves and $0$ with each other. So there are one plus and two minuses: $\frac14(x+y+2z)^2-\frac14(x-y)^2-z^2$.
 3. A square leaves $0$ or $1$ when it is divided by $4$, so a difference of two squares leaves $0$, $1$ or $3$. The numbers $2,6,10,\dots$ never come. All others do: $2k-1=k^2-(k-1)^2$ and $4k=(k+1)^2-(k-1)^2$. With fractions each number $c$ comes. Take $x+y=c$ and $x-y=1$. For $c=2$ this is $\frac94-\frac14$.
 4. The corner determinants are $2$, $-3$ and $-11$. In $1,2,-3,-11$ the sign changes once, and no corner is $0$. So there is one minus, and the signature is $(2,1,0)$.
 5. The left side is $(x-2y)^2$, and so the curve is two parallel lines, $x-2y=1$ and $x-2y=-1$. The surface has one plus and two minuses at the height $1$. With all signs changed, it has two pluses and one minus at the height $-1$: a hyperboloid of two sheets.
-6. The slopes are $3x^2-3y$ and $3y^2-3x$. Both are $0$ only at $(0,0)$ and at $(1,1)$. Near $(0,0)$ the form is $-3xy$, a saddle. Near $(1,1)$ it is $3h^2-3hk+3k^2$, where $h$ and $k$ are the steps along $x$ and $y$. Its plate $3,-\frac32$ over $-\frac32,3$ has the corner determinants $3$ and $\frac{27}4$, so it is a bowl.
+6. The slopes are $3x^2-3y$ and $3y^2-3x$. Both are $0$ only at $(0,0)$ and at $(1,1)$. Near $(0,0)$ the form is $-3xy$, a saddle. Near $(1,1)$ it is $3h^2-3hk+3k^2$, where $h$ and $k$ are the steps along $x$ and $y$. Its plate $\begin{pmatrix}3&-\frac32\\-\frac32&3\end{pmatrix}$ has the corner determinants $3$ and $\frac{27}4$, so it is a bowl.
 7. The first two rods read $1$ and are a pair. The third one becomes $(1,0,1,0)$ and the fourth one $(0,-1,0,1)$. These two read $2$ with each other, so they are a pair after one of them is halved, and the rank is $4$. On the clock with two hours $2=0$. There the last two rods are left without a partner, and the rank is $2$.
 8. $(t+x)(t-x)-(y-iz)(y+iz)=t^2-x^2-y^2-z^2$, with the signature $(1,3,0)$. Physicists use this form to measure in space and time together.
 :::
@@ -130,7 +130,7 @@ Of the numbers $3$, $5$, $7$ and $17$, the first and the third have only the cor
 
 ## The next door
 
-On the last page of her book the floor layer had left some room. Alice used it to compare. She took two arrows, $\mathbf u=(1,2)$ and $\mathbf v=(3,4)$, and tried three rules on them that take two arrows and give one number. The dot product is $3+8=11$. The signed area is $4-6=-2$. The first meter of the chapter, with the plate $2,1$ over $1,2$, shows $2\cdot3+4+6+2\cdot8=32$.
+On the last page of her book the floor layer had left some room. Alice used it to compare. She took two arrows, $\mathbf u=(1,2)$ and $\mathbf v=(3,4)$, and tried three rules on them that take two arrows and give one number. The dot product is $3+8=11$. The signed area is $4-6=-2$. The first meter of the chapter, with the plate $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, shows $2\cdot3+4+6+2\cdot8=32$.
 
 They are three rules with three results. But again and again the same four numbers turned up: $1\cdot3=3$, $1\cdot4=4$, $2\cdot3=6$ and $2\cdot4=8$, each number of the left arrow times each number of the right one. A bilinear form takes these products, multiplies them by the numbers of its plate and adds. Nothing else goes into it.
 

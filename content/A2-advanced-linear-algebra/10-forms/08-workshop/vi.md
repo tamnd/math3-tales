@@ -46,21 +46,21 @@ Mấy câu đầu dễ. Ba câu cuối cần bút chì và một cái bàn yên 
 1. Một máy đo chỉ $x_1y_1+3x_1y_2+x_2y_1+2x_2y_2$. Tấm biển của nó là gì? Với hai cây thước $(1;\ 1)$ và $(1;\ -1)$ thì tấm biển thành gì? So sánh hai định thức.
 2. Dọn cái nền $xy+yz+zx$ trong không gian. Không có sẵn bình phương nào để bắt đầu. Có bao nhiêu dấu cộng, bao nhiêu dấu trừ?
 3. Những số nguyên nào viết được thành $x^2-y^2$ với $x$ và $y$ là số nguyên? Hãy nhìn số dư khi chia cho $4$. Còn nếu được dùng phân số thì sao?
-4. Tìm ký số của tấm biển có các hàng $2,1,0$ rồi $1,-1,1$ rồi $0,1,3$. Chỉ cần ba định thức con chính góc trái.
+4. Tìm ký số của tấm biển có các hàng $\begin{pmatrix}2&1&0\\1&-1&1\\0&1&3\end{pmatrix}$. Chỉ cần ba định thức con chính góc trái.
 5. $x^2-4xy+4y^2=1$ là đường gì? $xy+yz+zx=1$ là mặt gì?
 6. Tìm các điểm dừng của $f(x,y)=x^3+y^3-3xy$. Trong đó có cái bát nào không, có yên ngựa nào không?
-7. Một máy đo thay phiên có tấm biển với các hàng $0,1,0,1$ rồi $-1,0,1,0$ rồi $0,-1,0,1$ rồi $-1,0,-1,0$. Hãy xếp bốn cây thước thành từng đôi. Hạng bằng bao nhiêu? Còn trên đồng hồ có hai giờ thì hạng bằng bao nhiêu?
+7. Một máy đo thay phiên có tấm biển với các hàng $\begin{pmatrix}0&1&0&1\\-1&0&1&0\\0&-1&0&1\\-1&0&-1&0\end{pmatrix}$. Hãy xếp bốn cây thước thành từng đôi. Hạng bằng bao nhiêu? Còn trên đồng hồ có hai giờ thì hạng bằng bao nhiêu?
 8. Một tấm biển Hermite có hai hàng $t+x,\ y-iz$ và $y+iz,\ t-x$, với bốn số thực $t,x,y,z$. Tính định thức của nó. Đó là một dạng toàn phương của bốn số ấy. Ký số của dạng này là gì?
 
 ::: {.answers}
 **Lời giải.**
 
-1. Tấm biển là $1,3$ trên $1,2$. Với bộ thước mới, nó là $7,-3$ trên $1,-1$. Hai định thức là $-1$ và $-4$. Ma trận $P$ có định thức $-2$, và $(-2)^2\cdot(-1)=-4$.
+1. Tấm biển là $\begin{pmatrix}1&3\\1&2\end{pmatrix}$. Với bộ thước mới, nó là $\begin{pmatrix}7&-3\\1&-1\end{pmatrix}$. Hai định thức là $-1$ và $-4$. Ma trận $P$ có định thức $-2$, và $(-2)^2\cdot(-1)=-4$.
 2. Bắt đầu bằng tổng của hai cây thước. Ba cây $(1;\ 1;\ 0)$, $(-1;\ 1;\ 0)$ và $(-1;\ -1;\ 1)$ đo với chính mình được $1$, $-1$ và $-1$, đo với nhau được $0$. Vậy có một dấu cộng và hai dấu trừ: $\frac14(x+y+2z)^2-\frac14(x-y)^2-z^2$.
 3. Số chính phương chia cho $4$ dư $0$ hoặc $1$, nên hiệu của hai số chính phương chia cho $4$ chỉ dư $0$, $1$ hoặc $3$. Các số $2,6,10,\dots$ không bao giờ hiện. Mọi số khác đều viết được: $2k-1=k^2-(k-1)^2$ và $4k=(k+1)^2-(k-1)^2$. Nếu được dùng phân số thì số $c$ nào cũng được. Lấy $x+y=c$ và $x-y=1$. Với $c=2$ ta có $\frac94-\frac14$.
 4. Ba định thức ấy là $2$, $-3$ và $-11$. Trong dãy $1,2,-3,-11$ dấu đổi một lần, và không có số $0$ nào. Vậy có một dấu trừ, ký số là $(2;\ 1;\ 0)$.
 5. Vế trái là $(x-2y)^2$, nên đó là hai đường thẳng song song $x-2y=1$ và $x-2y=-1$. Còn mặt kia có một dấu cộng, hai dấu trừ, ở độ cao $1$. Đổi mọi dấu thì được hai dấu cộng, một dấu trừ, ở độ cao $-1$: hypeboloit hai tầng.
-6. Hai độ dốc là $3x^2-3y$ và $3y^2-3x$. Cả hai cùng bằng $0$ chỉ tại $(0;\ 0)$ và $(1;\ 1)$. Gần $(0;\ 0)$, dạng toàn phương là $-3xy$, một yên ngựa. Gần $(1;\ 1)$ là $3h^2-3hk+3k^2$, với $h$ và $k$ là các bước đi theo $x$ và theo $y$. Tấm biển $3,-\frac32$ trên $-\frac32,3$ có hai định thức con chính $3$ và $\frac{27}4$, vậy đây là cái bát.
+6. Hai độ dốc là $3x^2-3y$ và $3y^2-3x$. Cả hai cùng bằng $0$ chỉ tại $(0;\ 0)$ và $(1;\ 1)$. Gần $(0;\ 0)$, dạng toàn phương là $-3xy$, một yên ngựa. Gần $(1;\ 1)$ là $3h^2-3hk+3k^2$, với $h$ và $k$ là các bước đi theo $x$ và theo $y$. Tấm biển $\begin{pmatrix}3&-\frac32\\-\frac32&3\end{pmatrix}$ có hai định thức con chính $3$ và $\frac{27}4$, vậy đây là cái bát.
 7. Hai cây đầu cho $1$, thế là một đôi. Cây thứ ba trở thành $(1;\ 0;\ 1;\ 0)$, cây thứ tư trở thành $(0;\ -1;\ 0;\ 1)$. Hai cây này đo với nhau được $2$, rút một cây còn một nửa thì chúng cũng thành đôi, nên hạng bằng $4$. Trên đồng hồ có hai giờ thì $2=0$. Ở đó hai cây cuối không có bạn, và hạng bằng $2$.
 8. $(t+x)(t-x)-(y-iz)(y+iz)=t^2-x^2-y^2-z^2$, ký số là $(1;\ 3;\ 0)$. Các nhà vật lý dùng dạng này để đo không gian và thời gian cùng một lúc.
 :::
@@ -130,7 +130,7 @@ Trong bốn số $3$, $5$, $7$ và $17$, chỉ $3$ và $7$ là có mỗi ô góc
 
 ## Cánh cửa tiếp theo
 
-Trang cuối cuốn sổ của bà thợ còn chỗ trống. Alice dùng chỗ ấy để so sánh. Cô lấy hai mũi tên $\mathbf u=(1;\ 2)$ và $\mathbf v=(3;\ 4)$ rồi thử ba quy tắc nhận hai mũi tên và cho một số. Tích vô hướng là $3+8=11$. Diện tích có dấu là $4-6=-2$. Máy đo đầu tiên của chương, có tấm biển $2,1$ trên $1,2$, chỉ $2\cdot3+4+6+2\cdot8=32$.
+Trang cuối cuốn sổ của bà thợ còn chỗ trống. Alice dùng chỗ ấy để so sánh. Cô lấy hai mũi tên $\mathbf u=(1;\ 2)$ và $\mathbf v=(3;\ 4)$ rồi thử ba quy tắc nhận hai mũi tên và cho một số. Tích vô hướng là $3+8=11$. Diện tích có dấu là $4-6=-2$. Máy đo đầu tiên của chương, có tấm biển $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, chỉ $2\cdot3+4+6+2\cdot8=32$.
 
 Ba quy tắc, ba kết quả. Thế mà lần nào cũng gặp lại bốn con số ấy: $1\cdot3=3$, $1\cdot4=4$, $2\cdot3=6$ và $2\cdot4=8$, mỗi số của mũi tên bên trái nhân với mỗi số của mũi tên bên phải. Dạng song tuyến tính nào cũng chỉ lấy bốn tích này, nhân với các số trên tấm biển của mình rồi cộng lại. Ngoài ra nó chẳng cần gì nữa.
 

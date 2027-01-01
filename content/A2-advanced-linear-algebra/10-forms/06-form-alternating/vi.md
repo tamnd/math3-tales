@@ -9,7 +9,7 @@ Trên máy đo treo một mẩu giấy ghi "Hỏng". Ngay bên dưới là mẩu
 
 Oliver muốn biết ai đúng, bèn đứng lên máy. Cậu đẩy cả hai đế đồng tới trước một bước, kim vẫn ở số $0$. Cậu đẩy cả hai sang phải, cả hai lùi lại, cả hai đi chéo: vẫn $0$. Đẩy dài cũng vậy, đẩy ngắn cũng vậy. Cái kim nằm ườn ra như con mèo nằm bếp. "Hỏng," Oliver nói, rồi gạch chân luôn chữ ấy trên mẩu giấy thứ nhất.
 
-Tấm biển của máy này là $0,1$ trên $-1,0$. Chân trái đặt mũi tên $\mathbf u=(u_1;\ u_2)$, chân phải đặt mũi tên $\mathbf v=(v_1;\ v_2)$ thì máy chỉ
+Tấm biển của máy này là $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. Chân trái đặt mũi tên $\mathbf u=(u_1;\ u_2)$, chân phải đặt mũi tên $\mathbf v=(v_1;\ v_2)$ thì máy chỉ
 
 $$B(\mathbf u,\mathbf v)=u_1v_2-u_2v_1.$$
 
@@ -86,7 +86,7 @@ Nếu còn lại nhiều mũi tên hơn thì ta tìm đôi tiếp theo trong s�
 
 ![Hình 4. Một tấm biển bốn hàng, trước và sau khi xếp đôi. Có hai đôi, ngoài ra toàn số 0.](figs/04-vi.svg)
 
-Vậy máy đo thay phiên nào cũng có một tấm biển gồm những khối nhỏ $0,1$ trên $-1,0$, sau đó toàn số $0$. Hạng chính là số cây thước tìm được bạn, mà đã đi từng đôi thì tổng cộng là số chẵn.
+Vậy máy đo thay phiên nào cũng có một tấm biển gồm những khối nhỏ $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, sau đó toàn số $0$. Hạng chính là số cây thước tìm được bạn, mà đã đi từng đôi thì tổng cộng là số chẵn.
 
 | Số chiều | Hạng có thể là | Ít nhất bị mất |
 |---|---|---|

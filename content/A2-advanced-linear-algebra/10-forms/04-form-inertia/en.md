@@ -82,7 +82,7 @@ The count belongs to real numbers. With complex numbers $i\mathbf r$ reads minus
 
 Must one always clear the cross terms to know the signs? No, there are two shortcuts.
 
-The first uses eigenvalues. For rods of length $1$ at right angles the mover and the meter change by one rule, so we may read the plate as a mover for a moment. By the spectral theorem it has such rods made of eigenvectors, and they read the eigenvalues. For $1,2$ over $2,1$ these are $3$ and $-1$. One plus, one minus. The night layer had used exactly these directions.
+The first uses eigenvalues. For rods of length $1$ at right angles the mover and the meter change by one rule, so we may read the plate as a mover for a moment. By the spectral theorem it has such rods made of eigenvectors, and they read the eigenvalues. For $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ these are $3$ and $-1$. One plus, one minus. The night layer had used exactly these directions.
 
 The second uses the corners of the plate. Write down $1$, then the determinant of the first corner, then that of the first two rows and columns, and so on. If no $0$ comes, each change of sign in this list is one minus.
 
@@ -90,8 +90,8 @@ The second uses the corners of the plate. Write down $1$, then the determinant o
 
 | Plate | Squares | Eigenvalues | Corners |
 |---|---|---|---|
-| $1,2$ over $2,1$ | $1,-3$ | $3,-1$ | $1,1,-3$: one change |
-| $2,1,0$ over $1,2,1$ over $0,1,2$ | $2,\frac32,\frac43$ | $2$ and $2\pm\sqrt2$ | $1,2,3,4$: no change |
+| $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ | $1,-3$ | $3,-1$ | $1,1,-3$: one change |
+| $\begin{pmatrix}2&1&0\\1&2&1\\0&1&2\end{pmatrix}$ | $2,\frac32,\frac43$ | $2$ and $2\pm\sqrt2$ | $1,2,3,4$: no change |
 | the plate with three rows from the second tale | $1,-3,\frac13$ | one minus, two pluses | $1,1,0,-1$: no answer |
 
 Why do the corners work? Clearing from above does not change the corner determinants, so each square has as its number one corner divided by the corner before. For the second plate these are $\frac21$, $\frac32$ and $\frac43$. Where a corner is $0$, one would have to divide by it, and one must count in another way.

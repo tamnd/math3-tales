@@ -33,7 +33,7 @@ $$B(\mathbf u,\mathbf v)=\tfrac12\bigl(Q(\mathbf u+\mathbf v)-Q(\mathbf u)-Q(\ma
 
 ![Figure 2. Three readings of the floor x² + 4xy + y². From 1, 1 and 6 comes the reading for the pair.](figs/02-en.svg)
 
-On the floor of the last tale the two rods read $1$ and $1$, and their sum reads $6$. So the rods read $\frac12(6-1-1)=2$ with each other, and this is the number beside the diagonal. The cross term was $4xy$. Its $4$ is shared by two places of the plate, and each gets half. For $x^2+6xy+5y^2$ the plate is $1,3$ over $3,5$. On the clock with two hours nobody can halve, and there $xy$ has no symmetric plate at all.
+On the floor of the last tale the two rods read $1$ and $1$, and their sum reads $6$. So the rods read $\frac12(6-1-1)=2$ with each other, and this is the number beside the diagonal. The cross term was $4xy$. Its $4$ is shared by two places of the plate, and each gets half. For $x^2+6xy+5y^2$ the plate is $\begin{pmatrix}1&3\\3&5\end{pmatrix}$. On the clock with two hours nobody can halve, and there $xy$ has no symmetric plate at all.
 
 ## The professor counts what is left
 
@@ -69,7 +69,7 @@ And if the customer had brought a better rule? With real numbers the nail is in 
 
 ## The same plate on two clocks
 
-A form lives over a field, so Alice tried the plate $1,0$ over $0,1$ on the clocks. On the clock with five hours there are only $25$ places, and one can write all heights down. On the clock with seven hours there are $49$.
+A form lives over a field, so Alice tried the plate $\begin{pmatrix}1&0\\0&1\end{pmatrix}$ on the clocks. On the clock with five hours there are only $25$ places, and one can write all heights down. On the clock with seven hours there are $49$.
 
 ![Figure 4. All heights x² + y² on the clock with five hours and on the clock with seven hours. The places with height 0 have a ring.](figs/04-en.svg)
 
@@ -88,7 +88,7 @@ In fact each number occurs on a clock with a prime number of hours. Take seven. 
 
 In the store lay a second meter with the reading $x^2+3y^2$. Is it a meter of its own, or only the first one in other rods? If a change of rods turns one quadratic form into the other, they are called **equivalent**. In plates this is the $P^{\mathsf T}AP$ from the first tale.
 
-With real numbers the answer is yes. Shorten the second rod to $\bigl(0,\frac1{\sqrt3}\bigr)$. It then reads $1$, and the plate is $1,0$ over $0,1$.
+With real numbers the answer is yes. Shorten the second rod to $\bigl(0,\frac1{\sqrt3}\bigr)$. It then reads $1$, and the plate is $\begin{pmatrix}1&0\\0&1\end{pmatrix}$.
 
 With fractions one may not do this, but perhaps there are cleverer rods? Here the nail helps. Equivalent forms have the same list of readings, because they are one meter and only its arrows are written with other numbers. The meter $x^2+3y^2$ reads $3$ at $(0,1)$. The meter $x^2+y^2$ never does. So no rods with fractions will turn one into the other, and nobody has to try them.
 
@@ -141,7 +141,7 @@ Next morning the floor $x^2+4xy+y^2$ from the other hall was covered with chalk.
 3. Divide squares of whole numbers by $4$. Which numbers can therefore never be the sum of two squares of whole numbers?
 
 ::: {.answers}
-**Answers.** 1. The plate is $3,-4$ over $-4,1$. It gives $3-4=-1$ for the pair. With three readings: $Q(2,1)=12-16+1=-3$, $Q(1,0)=3$, $Q(1,1)=-4$, so $\frac12(-3-3+4)=-1$. 2. For example $\bigl(\frac75,\frac15\bigr)$, for $\frac{49}{25}+\frac1{25}=2$. 3. A square leaves $0$ or $1$, so two squares leave $0$, $1$ or $2$. The numbers $3,7,11,15,\dots$ that leave $3$ never come.
+**Answers.** 1. The plate is $\begin{pmatrix}3&-4\\-4&1\end{pmatrix}$. It gives $3-4=-1$ for the pair. With three readings: $Q(2,1)=12-16+1=-3$, $Q(1,0)=3$, $Q(1,1)=-4$, so $\frac12(-3-3+4)=-1$. 2. For example $\bigl(\frac75,\frac15\bigr)$, for $\frac{49}{25}+\frac1{25}=2$. 3. A square leaves $0$ or $1$, so two squares leave $0$, $1$ or $2$. The numbers $3,7,11,15,\dots$ that leave $3$ never come.
 :::
 
 ## History notes

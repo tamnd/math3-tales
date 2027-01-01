@@ -21,7 +21,7 @@ The plate on the machine is known from the first chapter of this book. A push $\
 
 ![Figure 1. Above, one arrow goes in and one arrow comes out. Below, two arrows go in and one number comes out. Both plates have the same four numbers.](figs/01-en.svg)
 
-Professor Abel lifted the brass lid. Under each sole were three gauges. The first reads the first number of the push, the second reads the second number, and the third, which lies across a corner, reads their sum. The meter multiplies each left gauge by its partner on the right and adds the three products. Take $\mathbf u=(1,0)$ on the left and $\mathbf v=(1,1)$ on the right:
+Professor Abel lifted the brass lid. Under each sole were three gauges. The first reads the first number of the push, the second reads the second number, and the third reads the sum of both. The meter multiplies each left gauge by its partner on the right and adds the three products. Take $\mathbf u=(1,0)$ on the left and $\mathbf v=(1,1)$ on the right:
 
 | Gauge | Left, for (1, 0) | Right, for (1, 1) | Product |
 |---|---:|---:|---:|
@@ -30,7 +30,7 @@ Professor Abel lifted the brass lid. Under each sole were three gauges. The firs
 | Sum of both | 1 | 2 | 2 |
 | **The dial** | | | **3** |
 
-So the dial says how well two pushes agree in the eyes of three gauges. Now do it with letters. The three products are $u_1v_1$, $u_2v_2$ and $(u_1+u_2)(v_1+v_2)$, and together they make
+So the dial weighs the left push against the right one, gauge by gauge. Now do it with letters. The three products are $u_1v_1$, $u_2v_2$ and $(u_1+u_2)(v_1+v_2)$, and together they make
 
 $$2u_1v_1+u_1v_2+u_2v_1+2u_2v_2.$$
 
@@ -40,13 +40,13 @@ What kind of rule is it? Alice held the left sole at $(1,0)$ and moved only the 
 
 ![Figure 2. The left arrow is held at (1, 0). Right arrows that end on one line give the same reading, and the lines have equal distances.](figs/02-en.svg)
 
-A rule $B(\mathbf u,\mathbf v)$ that takes two vectors, gives a number of the field and is linear in each place while the other is held is called a **bilinear form**. At home a form is a sheet of paper with blanks to fill in, and that helps for once: this one has two blanks. But it is not linear in both together. From $(1,0)$ and $(1,1)$ came $3$. If both arrows are doubled, the dial shows $12$, because each doubling counts for itself.
+A rule $B(\mathbf u,\mathbf v)$ that takes two vectors, gives a number of the field and is linear in each place while the other is held is called a **bilinear form**. At home a form is a sheet of paper with blanks to fill in, and this one has two. It is not linear in both together. From $(1,0)$ and $(1,1)$ came $3$. If both arrows are doubled, the dial shows $12$, because each doubling counts for itself.
 
 ## Oliver saves a walk
 
 Now the bed was finished, and it lay slantwise. So the workshop decided to measure with new **rods**. The old ones were $(1,0)$ and $(0,1)$. The new ones, written in old numbers, are $\mathbf r_1=(1,0)$ and $\mathbf r_2=(1,1)$. They are a basis, and a basis is a choice: no push changes because somebody else measures it, only its two numbers do.
 
-The mechanic made the new plate for the machine, as in Chapter 6 of A1. He sent each rod through the machine and wrote the result with the new rods. The first rod comes out as $(2,1)$, which is $\mathbf r_1+\mathbf r_2$. The second comes out as $(3,3)$, which is $3\mathbf r_2$. These are the columns:
+The machine had its own mechanic, and he made its new plate as in Chapter 6 of A1. He sent each rod through the machine and wrote the result with the new rods. The first rod comes out as $(2,1)$, which is $\mathbf r_1+\mathbf r_2$. The second comes out as $(3,3)$, which is $3\mathbf r_2$. These are the columns:
 
 $$\text{the mover, with new rods:}\quad\begin{pmatrix}1&0\\1&3\end{pmatrix}.$$
 
@@ -76,7 +76,7 @@ With long rods every arrow gets half the numbers. For the mover this makes no di
 
 $$\begin{pmatrix}2&1\\1&2\end{pmatrix}\ \text{stays, or becomes}\ \begin{pmatrix}8&4\\4&8\end{pmatrix}.$$
 
-That is the whole secret. The mover speaks the language of the rods at its entrance and at its exit. The meter has two entrances, and at its exit stands a number that belongs to no language.
+The difference is at the exit. The mover gives out an arrow, and an arrow is written down with rods. The meter gives out a reading, and it takes in two arrows instead of one.
 
 Any new rods work in this way. Write them as columns into a matrix $P$. It is the dictionary of A1: if $\mathbf u'$ holds the new numbers of an arrow, then $P\mathbf u'$ gives the old ones. The mover needs the dictionary once going in and once, turned back, going out:
 
@@ -86,7 +86,7 @@ The meter needs it for the left arrow and for the right one:
 
 $$(P\mathbf u')^{\mathsf T}A\,(P\mathbf v')=\mathbf u'^{\,\mathsf T}\bigl(P^{\mathsf T}AP\bigr)\mathbf v'.$$
 
-A product that is laid down as a row changes its order, so the $P$ on the left becomes $P^{\mathsf T}$ and stands beside $A$. The new plate is
+On the left we have used that a product changes its order when it is transposed: $(P\mathbf u')^{\mathsf T}=\mathbf u'^{\,\mathsf T}P^{\mathsf T}$. So the new plate is
 
 $$\text{meter:}\qquad P^{\mathsf T}AP.$$
 
@@ -109,7 +109,7 @@ Two matrices that are joined by $P^{\mathsf T}AP$ with an invertible $P$ are cal
 | I weigh two arrows, day and night,
 | The left one up against the right.
 | Translate them both, and you are through:
-| A number means the same to you.
+| The reading needs no help from you.
 :::
 
 ## What stays
@@ -125,11 +125,13 @@ Whoever changes rods should know what can be relied on. The professor drew a lin
 | Rank | stays | stays |
 | Equal numbers on both sides of the diagonal | can get lost | stay |
 
-A square of a real number is never negative, so with real numbers the sign of the determinant stays too. If $B(\mathbf u,\mathbf v)=B(\mathbf v,\mathbf u)$ for all pairs, the form is **symmetric**. This is a fact about the meter and not about its rods, and the plate shows it in each basis by its mirror image.
+With real numbers $(\det P)^2$ is positive, so the sign of the determinant stays too. And why does the rank stay? Some right arrows read $0$ with each left arrow. They do so in any rods, for a reading does not depend on rods. They form a space, and the rank is the number of rods minus the dimension of this space.
 
-Why did nobody warn us in A1? There, in Chapter 12, all rods had the length $1$ and stood at right angles. For such rods $P^{\mathsf T}=P^{-1}$, and the two rules are one. Turn the old rods by a quarter turn to $(0,1)$ and $(-1,0)$, and both trades get the plate with $2,-1$ over $-1,2$. Oliver's shortcut is allowed for exactly such rods, and he made a note of it at once.
+If $B(\mathbf u,\mathbf v)=B(\mathbf v,\mathbf u)$ for all pairs, the form is **symmetric**. This is a fact about the meter and not about its rods, and the plate shows it in each basis by its mirror image.
 
-Even the good old dot product needs the new rule. It is the meter with the plate $1,0$ over $0,1$. In the rods $(1,0)$ and $(1,1)$ its plate becomes $1,1$ over $1,2$. People who study crystals work with such plates every day. They measure along the edges of a crystal, which often do not meet at right angles, and they keep the dot products of the edges on a plate. With it they get true lengths out of slanted numbers. The arrow with the new numbers $3$ and $-1$ has the squared length $9-3-3+2=5$, and in old numbers it is $(2,-1)$ with $4+1=5$.
+Why did nobody warn us in A1? There, in Chapter 12, all rods had the length $1$ and stood at right angles. For such rods $P^{\mathsf T}=P^{-1}$, and the two rules are one. Turn the old rods by a quarter turn to $\mathbf r_1=(0,1)$ and $\mathbf r_2=(-1,0)$. On the meter each of them reads $2$ with itself, and the two read $-1$ with each other. The machine sends $\mathbf r_1$ to $(1,2)=2\mathbf r_1-\mathbf r_2$ and $\mathbf r_2$ to $(-2,-1)=-\mathbf r_1+2\mathbf r_2$. So both trades get $\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$. Oliver's shortcut is allowed for exactly such rods, and he made a note of it at once.
+
+The dot product is a meter too, with the plate $\begin{pmatrix}1&0\\0&1\end{pmatrix}$. In the rods $(1,0)$ and $(1,1)$ its plate becomes $\begin{pmatrix}1&1\\1&2\end{pmatrix}$. People who study crystals use such plates, because the edges of a crystal often do not meet at right angles. With the plate they get true lengths out of slanted numbers. The arrow with the new numbers $3$ and $-1$ has the squared length $9-3-3+2=5$, and in old numbers it is $(2,-1)$ with $4+1=5$.
 
 ## A sole that nobody feels
 
@@ -137,11 +139,11 @@ In the store lay three more meters.
 
 | Plate | Reading | What is odd about it |
 |---|---|---|
-| $1,0$ over $0,0$ | $u_1v_1$ | $(0,1)$ gives $0$ with every arrow |
-| $1,0$ over $0,-1$ | $u_1v_1-u_2v_2$ | $(1,1)$ gives $0$ with itself, but $1$ with $(1,0)$ |
-| $1,2$ over $0,1$ | $u_1v_1+2u_1v_2+u_2v_2$ | $(1,0)$ and $(0,1)$ give $2$, in the other order $0$ |
+| $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $u_1v_1$ | $(0,1)$ gives $0$ with every arrow |
+| $\begin{pmatrix}1&0\\0&-1\end{pmatrix}$ | $u_1v_1-u_2v_2$ | $(1,1)$ gives $0$ with itself, but $1$ with $(1,0)$ |
+| $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | $u_1v_1+2u_1v_2+u_2v_2$ | $(1,0)$ and $(0,1)$ give $2$, in the other order $0$ |
 
-The first one has gone numb in one direction. A form for which some nonzero vector gives $0$ with every vector is called **degenerate**, which at home would be an insult. For a square plate this happens if and only if the determinant is $0$, because the arrow $\mathbf v$ must have $A\mathbf v=\mathbf 0$. The second meter is not degenerate. An arrow may well read $0$ with itself and still be noticed by others. The third is not symmetric, so one has to say which foot is the left one.
+The first one has gone numb in one direction. A form for which some nonzero vector gives $0$ with every vector is called **degenerate**. This happens if and only if the determinant is $0$. For let $\mathbf v$ be the right arrow with $\mathbf u^{\mathsf T}A\mathbf v=0$ for every $\mathbf u$. With the first rod as $\mathbf u$ we read the first number of $A\mathbf v$, with the second rod the second number, so both are $0$ and $A\mathbf v=\mathbf 0$. On the left it is the same with $A^{\mathsf T}$, which has the same determinant. The second meter is not degenerate. An arrow may well read $0$ with itself and still be noticed by others. The third is not symmetric, so one has to say which foot is the left one.
 
 ## The road so far
 
@@ -177,11 +179,11 @@ Read $a_{ij}$ as "rod $i$ on the left, rod $j$ on the right". The dimension must
 ## Think about it
 
 1. The new rods are three times as long as the old ones. What happens to the plate of the mover, and what to the plate of the meter?
-2. Somebody swaps the two rods, so that $\mathbf r_1=(0,1)$ and $\mathbf r_2=(1,0)$. Which of our two plates $2,1$ over $1,2$ changes?
+2. Somebody swaps the two rods, so that $\mathbf r_1=(0,1)$ and $\mathbf r_2=(1,0)$. Which of our two plates $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ changes?
 3. Why can no choice of rods turn a degenerate meter into one that is not degenerate? Answer once without any matrix.
 
 ::: {.answers}
-**Answers.** 1. The mover keeps $2,1$ over $1,2$. The meter gets nine times each number: $18,9$ over $9,18$. 2. Neither. For the meter, both rods read $2$ with themselves and $1$ with each other, in whatever order they are named. For the mover, each rod is sent to twice itself plus the other. 3. If an arrow gives $0$ with every arrow, it does so whatever it is measured with, because readings do not depend on rods. With the matrix: $\det$ is multiplied by $(\det P)^2$, and $0$ stays $0$.
+**Answers.** 1. The mover keeps $\begin{pmatrix}2&1\\1&2\end{pmatrix}$. The meter gets nine times each number: $\begin{pmatrix}18&9\\9&18\end{pmatrix}$. 2. Neither. For the meter, both rods read $2$ with themselves and $1$ with each other, in whatever order they are named. For the mover, each rod is sent to twice itself plus the other. 3. If an arrow gives $0$ with every arrow, it does so whatever it is measured with, because readings do not depend on rods. With the matrix: $\det$ is multiplied by $(\det P)^2$, and $0$ stays $0$.
 :::
 
 ## History notes

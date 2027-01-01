@@ -140,7 +140,7 @@ The first formula is taken from calculus, where it is called Taylor's theorem. T
 3. Which surface is $x^2-y^2-z^2=1$? Turn it into a line of the table by changing all signs.
 
 ::: {.answers}
-**Answers.** 1. The slope along $x$ is $3x^2-3$, zero at $1$ and $-1$, and $y$ must be $0$. Near $(1,0)$ the floor is $-2+3h^2+y^2$ and a crumb $h^3$, so it is a bowl. Near $(-1,0)$ it is $2-3h^2+y^2$ and a crumb $h^3$, so it is a saddle. 2. The plate is $3,1$ over $1,3$, with the eigenvalues $4$ and $2$. Two pluses and height $1$: an ellipse. 3. With all signs changed it says $y^2+z^2-x^2=-1$. Two pluses, one minus, height $-1$: a hyperboloid of two sheets, one on each side along the $x$ axis.
+**Answers.** 1. The slope along $x$ is $3x^2-3$, zero at $1$ and $-1$, and $y$ must be $0$. Near $(1,0)$ the floor is $-2+3h^2+y^2$ and a crumb $h^3$, so it is a bowl. Near $(-1,0)$ it is $2-3h^2+y^2$ and a crumb $h^3$, so it is a saddle. 2. The plate is $\begin{pmatrix}3&1\\1&3\end{pmatrix}$, with the eigenvalues $4$ and $2$. Two pluses and height $1$: an ellipse. 3. With all signs changed it says $y^2+z^2-x^2=-1$. Two pluses, one minus, height $-1$: a hyperboloid of two sheets, one on each side along the $x$ axis.
 :::
 
 ## History notes
