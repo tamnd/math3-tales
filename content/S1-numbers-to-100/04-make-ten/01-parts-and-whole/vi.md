@@ -53,7 +53,7 @@ Ngỗng nhớ chỗ của mình lắm. Năm con chạy sang trái, hai con chạ
 
 ![Trong vòng lớn còn ai không?](figs/05-vi.svg)
 
-Chẳng còn ai. Cũng chẳng con nào đứng được ở cả hai vòng. Muốn thế thì phải là một con ngỗng dài ơi là dài.
+Oliver đi một vòng quanh đó cho chắc. Chẳng còn ai. Cũng chẳng con nào đứng được ở cả hai vòng. Muốn thế thì phải là một con ngỗng dài ơi là dài.
 
 Bác lắc túi ở trên, bảy con chạy lên. Bác lắc túi ở dưới, năm con sang đây, hai con sang đó. Cứ thế chạy lên chạy xuống, đến khi túi ngô rỗng không. Chẳng con nào mới đến, chẳng con nào bỏ đi.
 

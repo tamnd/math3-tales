@@ -53,7 +53,7 @@ The geese know their places. Five run to the left, and two run to the right.
 
 ![Who is still in the large ring?](figs/05-en.svg)
 
-Nobody. And no goose stands in two rings. For that it must be a very long goose.
+Oliver walks round it once, to be sure. Nobody is in it. And no goose stands in two rings. For that it must be a very long goose.
 
 Enzo rattles at the top, and seven geese run up. He rattles below, and five run here, and two run there. Up and down they go, until the bag is empty. No goose came, and no goose left.
 
