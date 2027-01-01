@@ -1,217 +1,149 @@
 ---
-title: The Closest Two
+title: Throw at the Nearest
+form: 2
+quote: "I have never been hit by anything that was not meant kindly."
+by: "Professor Abel, in a wet hat"
 ---
 
-::: sofar
-**The story so far.** Ten people must sit round the mast by eleven o'clock, and nobody beside an enemy. The champion wrote down an order in one minute, and it hangs folded on a nail. Oliver and Alice have looked at the tallest head and at the end of a rope, and at ten to eight seven people sat in a ring without a single quarrel. Three were left over. But now it is eight, and that is the hour of the pies.
+The notice on the barrel had been written for people who like to be told everything twice. *Five take part. Each one takes one sponge and stands where he likes. At the bell, and not before the bell, all throw at the same moment. Each one throws at the person nearest to him, and at nobody else. Whoever is dry after that makes the tea.*
+
+The sponges were as large as cushions and as soft as porridge, so nobody could miss. To be sure that each one had a single nearest person, the sailor went about with a cord and measured. If two distances between people were equal, somebody had to take a small step aside. So in the end **all distances were different**, and these are all the rules.
+
+Five took part: Alice, Oliver, the professor, the sailor, and Euclid the cat. Euclid sat on a box with a sponge in front of him, which he would push over the edge in the right direction. The distances were counted in steps.
+
+![Figure 1. The floor of the hall from above, with one square for each step. At whom will each of them throw?](figs/01-en.svg)
+
+Nobody likes to make tea for five, and if all are wet, nobody has to. Can five stand in such a way that each of them is hit? If you want to try it, lay five coins on a table, measure with a strip of paper, and put a match from each coin towards its nearest coin. Then look for a coin to which no match points.
+
+## Oliver arranges a ring
+
+Five sponges and five people, said Oliver, so each must be hit exactly once. He thought of a ring. The cat hits Alice, Alice hits him, he hits the professor, the professor hits the sailor, and the sailor hits the cat. He placed everybody with care, and the first four throws of his ring were already right.
+
+| Who throws | At whom | Distance in steps |
+|---|---|---:|
+| the cat | Alice | 5.4 |
+| Alice | Oliver | 4.1 |
+| Oliver | the professor | 3.2 |
+| the professor | the sailor | 2.0 |
+| the sailor | the professor, and not the cat | 2.0 |
+
+![Figure 2. The five throws. An arrow goes from each one to the nearest one. No arrow goes to the cat.](figs/02-en.svg)
+
+The distances follow from the squares of the floor. From the cat to Alice it is $5$ steps to the right and $2$ steps up, and $\sqrt{5^2+2^2}=\sqrt{29}$ is about $5.4$. The last line of the table is the place where the plan broke. The sailor should have hit the cat, but the cat was twelve steps away and the professor only two.
+
+This was no bad luck. Alice throws at Oliver although the cat throws at her. So Oliver is nearer to her than the cat is, and $4.1$ is less than $5.4$. In the same way each throw in the chain is shorter than the one before it. In a ring of five one would come round to the first throw again, and it would have to be shorter than itself.
+
+Oliver carried the cat, box and all, to the other side of the sailor, one step away from him. Now the sailor and the cat hit each other. But now nobody threw at Alice. Two failures do not say that it cannot be done, and there are endlessly many ways to stand on a floor.
+
+## The two nearest
+
+Whom does one ask first? Alice did not follow anybody from throw to throw. She asked for the shortest of all distances. Among five people there are ten distances, so there is a shortest one, and there is only one, because all are different. Here it is the one between the professor and the sailor.
+
+These two throw at each other, wherever the others stand. For nobody is nearer to the professor than the sailor, and nobody is nearer to the sailor than the professor. So two of the five sponges are spoken for. Now there are two cases, and no third.
+
+**First case: somebody else throws at one of the two.** Then at least three sponges fly at these two people. For the other three people at most two sponges are left. So one of the three stays dry. This was so in Figure 2, where Oliver threw at the professor.
+
+**Second case: nobody else throws at the two.** Then one can send the two out of the hall, and for the other three nothing changes, because they throw at each other anyway. Among these three there is again a shortest distance. Two of them hit each other, and the third one hits one of these two. Nobody is left to throw at the third one. He is dry.
+
+![Figure 3. The second case. P and Q keep to themselves, and the other three are a small puzzle of the same kind. T stays dry.](figs/03-en.svg)
+
+So with five people somebody always stays dry, wherever they stand, as long as all distances are different. And the same step works for seven. In the first case the other five have at most four sponges for themselves. In the second case two go out, and five are left, for whom we know it already.
+
+| People | Somebody else throws at the two | Nobody else throws at the two |
+|---:|---|---|
+| 3 | always so, and the third stays dry | cannot happen |
+| 5 | 3 others, at most 2 sponges | 3 others, the same question |
+| 7 | 5 others, at most 4 sponges | 5 others, the same question |
+| $n$, odd | $n-2$ others, at most $n-3$ sponges | $n-2$ others, the same question |
+
+From each odd number one goes down by two, and the stair ends at $3$. To prove a claim for a number from the smaller numbers is called **induction**. The proof says that somebody is dry. It does not say who, for that depends on where they stand.
+
+::: {.verse}
+**The Shortest Distance**
+
+| The two who stood the nearest threw,
+|     And each one hit the other.
+| No aunt could come between those two,
+|     No uncle and no brother.
+|
+| If someone else had wet them more,
+|     Then others went without.
+| If not, we led them to the door
+|     And shut the couple out.
+|
+| And those who stayed to play the game
+|     Were fewer, and were odd.
+| We asked again, it went the same,
+|     And one stood dry and awed.
 :::
 
-"Is that a rule?" asked Oliver.
+## When all are wet
 
-"It's older than the rules," said Talbrisk. "Everybody stands where they like. At the bell everybody takes a pie and throws at the one who's nearest. At the *nearest*! One pie each, and then we wipe our faces and are friends."
+With six people the sentence is false. Let them stand in three pairs, each pair close together and far from the other pairs. Then the two of each pair hit each other, and all six are wet. The proof tries to send pair after pair out of the hall, and in the end the hall is empty. No third one is left over.
 
-"Is that so?" asked Alice.
+![Figure 4. Six people in three pairs. Everybody throws and everybody is hit.](figs/04-en.svg)
 
-"No," said Talbrisk. "But it's a lovely quarter of an hour."
+The rule about the distances is needed as well. Put three people on the corners of a triangle with three equal sides. Now each of them has two nearest people and may choose. If each one chooses the one on his right, all three are wet, although three is odd.
 
-There were eleven pies. Ten were for the bench, and one was for the champion, who had come in without a sound. The champion's suit was white. The champion's gloves were white, and so were the shoes. Edmund went round and sold umbrellas.
+## Seven pegs and a cord
 
-The photographer ran about with a tape measure. She had a tidy mind, and she wanted no two distances alike, so that nobody would have to think whom to throw at. When two were the same, somebody had to take half a step. It took her ten minutes. Then eleven people stood in the hall with a pie on the flat of their hand, and the brothers stood closest of all and grinned at each other.
+After the bell, the sponges were hung up to dry. On the wall beside the mast are seven pegs: three in the corners of a triangle, three in the middles of its sides, and one inside. The sailor wanted to stretch a cord that touches exactly two of them. But the first cords that he tried all met a third peg.
 
-The champion looked at the floor, and not at the people. The stick tapped once.
+![Figure 5. The seven pegs. Six lines hold three pegs each. The three dashed lines hold exactly two.](figs/05-en.svg)
 
-"Somebody," said the champion, "will stay clean."
+On this wall there are three such cords. But is there one for every wall with finitely many pegs, if the pegs are not all on one line? The two nearest pegs do not help. On this wall they are the inner peg and the middle of the lower side, and their line goes on to the corner at the top.
 
-*Tap.*
+Another distance does it. Measure from a peg to a line, for each line through two pegs or more and for each peg that is not on it. These are finitely many distances, and there is at least one, because the pegs are not all on one line. Take a shortest one, from the peg $P$ to the line $g$. Then $g$ has exactly two pegs.
 
-## Eleven pies
+For suppose that $g$ had three pegs. Let $F$ be the point of $g$ straight below $P$. Two of the three pegs lie on the same side of $F$, or one of them lies at $F$ itself. Call the farther one $C$ and the nearer one $B$. Now look at the slanted line from $P$ to $C$, which goes through two pegs as well. The triangle with its corners at $P$, $F$ and $C$ has a right angle at $F$. The small triangle from $B$ straight across to the slanted line has a right angle too, and both have the same angle at $C$. So they have the same shape. The side $BC$ opposite the right angle in the small one is shorter than the side $PC$ opposite the right angle in the large one. So the small one is smaller in all its sides, and $B$ is nearer to the slanted line than $P$ is to $g$. But no distance was shorter.
 
-"Who?" asked Oliver.
+![Figure 6. If the line g had three pegs, the short thick distance from B would be less than the distance from P.](figs/06-en.svg)
 
-But the champion never gives a reason.
+If the pegs are endlessly many, the sentence can fail. Take all crossing points of an endless sheet of squared paper. A line through two of them always meets a third: go on from the second one as far as it was from the first to the second. And there is no shortest distance. Draw lines from one crossing to the crossing one square to the right and $10$ up, then $100$ up, then $1000$ up. They pass the crossing straight above the start at less than a tenth, a hundredth, a thousandth of a square. So the proof does not begin.
 
-"Two of you may come out and tell the public why," said Talbrisk. "Until the bell. That's five minutes, and it goes by in no time, I've got some on my sleeve already!"
+## The road so far
 
-"I don't see it," said Oliver. "There are eleven pies and eleven people. That's one for each. If they stand cleverly, everybody gets one."
+![Figure 7. From the shortest distance to the dry person.](figs/07-en.svg)
 
-"Then let's try to make it come out," said Alice. She had drawn eleven dots in her notebook, and she drew an arrow from each dot to the nearest one. Two dots got nothing. She rubbed out a dot and put it somewhere else. Now it was only one, but a different one. She moved that one, and then it was three.
+The sign of such a puzzle is a finite number of points and a question about near and far. Then the shortest distance is a good witness, because nothing can come between its two ends. If the first distance that one tries says nothing, as with the pegs, one looks for another distance.
 
-"It's as it was with the cushions," said Oliver. "You mend one place, and it breaks in another." He looked at the page, and then he looked up at the hall, where the pies were beginning to drip.
-
-Why can it never come out, though there are as many pies as people? If you may ask only two of the eleven, which two?
-
-![Figure 1. The hall at the bell, seen from the glass roof. Who will throw at whom? Look for the two who stand closest.](figs/3-field.svg)
-
-## The two who have eyes only for each other
-
-"With the cushions I asked the tallest," said Oliver slowly. "Here nobody is the most of anything. They only stand there."
-
-"They stand *apart*," said Alice.
-
-"Then I take the two who are the least apart. The brothers." He was already standing between them. "Nobody's nearer to him than he is. And nobody's nearer to *him* than *he* is. So they throw at each other. It doesn't matter what the others do. These two are finished with the world."
-
-"Good," said Alice. "That's two pies for two people. And if a third one throws at them?"
-
-"Then it's three pies for two. Then two get three, and nine have only eight left between them, and one gets nothing!"
-
-"And if nobody else throws at them?"
-
-Oliver thought. Then he took both brothers by the sleeve and led them out of the door. "Then nobody here will miss them," he said when he came back. "Nine people, nine pies, and each of them still throws at the same one as before. It's the same again, only smaller. Now I take the closest two of *these*."
-
-"And then it's seven," said Alice.
-
-"And five, and three. And at the end there's one, and round that one there's nobody left who'd throw." He was out of breath. "It's because eleven is odd! They go out in pairs. And if they don't go out in pairs, somebody's got three pies' worth, and that's no better."
-
-Talbrisk looked at the clock. "That's *why*," he said to the public, a little moved. "In all these years nobody's ever told us why." He let the brothers in again and rang the bell.
-
-I shall not describe it. Oliver and Alice saw it from under the photographer's black cloth. It lasted for four seconds, and afterwards ten people stood there and had only eyes. The brothers had hit each other, and so had the sailor and the lizard keeper, and the old lady and the cup turner, and the woman with the hat and the one with the plaits. The man with the chips had given his to the fat man, who had got it from two sides and was licking his moustache.
-
-In the corner by the door stood the eleventh. Not one drop was on the white suit. The champion bowed, put down the empty plate, and looked for a moment at Oliver, as one looks at a clock that has begun to go.
-
-![Figure 2. The same moment with all the throws. The closest two throw at each other. If one sends them out, the next two are the closest, and so on. At the end one is left.](figs/3-throws.svg)
-
-Alice wrote it down. But she got no further than *the closest*, because behind the stove somebody was swearing in Latin.
-
-## Seven nails
-
-It was the professor. He had a hammer in his hand and a nail between his teeth. Ten coats had to be washed, and they had to dry somewhere, so he was nailing up washing lines on an old board.
-
-"My strings must lie over three nails," he said through the nail. "A string over only two nails sags. I began with three nails, in a triangle. That made three strings, with two nails each. So I put another nail in the middle of each side. Now the sides are good! But suddenly there were new strings, from the corners to the middles, and across from middle to middle. Six of them, with two nails each."
-
-"And then?"
-
-"Then I put one into the centre, and that was three good ones at one blow. There are only three left that have two." He took the nail out of his mouth. "One more, I think. Or two. This is number eight."
-
-"May I look first?" asked Alice. She had the feeling that she knew this. "I think you'll always have a string with only two. However many you put in."
-
-"Unless I put all of them in one row."
-
-"Yes. Then not."
-
-"Which string, then?" asked the professor. He had folded his arms, and that was a good sign.
-
-Alice did not think long. She had just written it down. "The closest two!" she said. "I take the two nails that are closest to each other, and I pull a string through them. Then nothing can be between them." It was the one in the centre and the one in the middle of the lowest side. She pulled the string tight.
-
-It went over a third nail. It was the one right at the top.
-
-"There's nothing *between* them," said Oliver. "But it doesn't stop there. It's a string."
-
-Alice turned red. Then she wound the string round her finger and looked at the board for a long time.
-
-"So it isn't two nails that must be close," she said. "It's a nail and a *string*. I take a string, and a nail that isn't on it. And of all these I take the two that are closest."
-
-She measured, and Oliver wrote. It took them longer than the pies. The closest were the nail in the centre and the string across, which joined the middles of the two upper sides. She counted the nails under it. It was two.
-
-![Figure 3. The professor's board with seven nails. Six strings lie over three nails, and three strings over two. The red nail and the red string are closer to each other than any other nail and string.](figs/3-nails.svg)
-
-"That's one board," said the professor. "Now why?"
-
-Alice took a piece of chalk and drew a string on the floor and a nail beside it. "Say they're the closest," she said. "And say there *were* three nails under this string. I go straight across from my nail to the string and make a cross there. To the left of the cross there's one side, and to the right there's the other. Three nails, but only two sides."
-
-"Then two are on the same side," said Oliver.
-
-"Or one's on the cross. That doesn't matter. Two on the same side, a near one and a far one. And now I pull a new string, from my nail to the *far* one." She drew it. "Look how close it goes past the near one!"
-
-Oliver bent down. The new string was long and slanting, and the near nail lay very close to it. It was closer than the first nail had ever been to the first string.
-
-"But closer than the closest is impossible," he said.
-
-"So there weren't three nails," said Alice. "There were two."
-
-![Figure 4. If there were three nails under the string, two of them would be on the same side of the cross. Then the near one would be closer to the slanting string than the red nail is to the first one.](figs/3-kelly.svg)
-
-The professor looked at nail number eight and put it back into the tin. "Some things sag," he said. "It's good to know that it isn't my fault."
-
-Alice wrote on her page: *the closest: nothing fits between.*
+At the bell they had all stood as in Figure 2, so it was the cat who made the tea, and this took some time. Meanwhile the sailor told them about his last ship. She had two square sails, one of $30$ hands along each side and one of $8$, and when they were worn out he cut them up, and they came out as exactly four equal packets of cloth. Why did nothing remain? And is it an accident that four is a square number?
 
 ## The mathematical secret
 
-Finitely many points have finitely many distances, so there is a smallest one. If all distances are different, the closest two, $A$ and $B$, are each the nearest for the other. Now let $n$ people throw, with $n$ odd. Either a third pie flies at $A$ or $B$. Then at most $n-3$ pies are left for the other $n-2$, and one of these stays clean. Or no third pie flies there. Then the others play among themselves, $n - 2$ of them, and that is again an odd number. In the end one is left. With an even number everybody can be hit: they stand in pairs, far away from each other.
+> **The dry one.** Let $n$ be an odd number, $n\ge3$. If $n$ people stand so that all distances between two of them are different, and each throws at the nearest, then somebody is not hit.
+>
+> **Why.** The two people with the shortest distance hit each other. If somebody else hits one of them, then
+>
+> $$n-2 \text{ others get at most } n-3 \text{ sponges}.$$
+>
+> If not, leave out the two. The same question remains for $n-2$ people, and at $3$ people it has an answer.
+>
+> **Two pegs on a line.** If finitely many points are not all on one line, then some line goes through exactly two of them. One finds it at the shortest distance from a point to a line through others.
 
-The nails are a famous theorem of **Sylvester and Gallai**: if finitely many points of the plane do not all lie on one line, then there is a line through exactly two of them. The proof is due to Kelly. Take a point $P$ and a line $\ell$ through at least two of the points, with $P$ not on $\ell$, so that their distance is the smallest of all. Let $Q$ be the foot of the perpendicular from $P$. With three points on $\ell$, two of them, $B$ and $A$, lie on the same side of $Q$, with $B$ nearer to $Q$ or on it. The line $m$ from $P$ to $A$ is a line of the same kind, and
+How to read the signs: $n$ is the number of people and also the number of sponges. Three sponges at least go to the two nearest people in the first case, so $n-3$ are left at most. An odd number stays odd if one takes away $2$, and this is why one always comes to $3$ and never to $2$.
 
-$$d(B, m) \;\le\; d(Q, m) \;<\; |PQ|.$$
+## Alice's notebook
 
-The first step holds because one comes closer to $m$ when one walks from $Q$ to $A$. The second one holds because the triangle $PQA$ has its right angle at $Q$, and there the height on the long side is shorter than each of the other two sides. So $B$ and $m$ would be closer than the closest.
+| What I ask for | What it gives | Take care |
+|---|---|---|
+| The shortest of all distances between two people | These two hit each other | All distances must be different |
+| What the others do to these two | More than two sponges at them, or a smaller puzzle | There must be an odd number |
+| The shortest distance from a peg to a line | A line with exactly two pegs | Finitely many pegs, not all on one line |
+| The two nearest pegs | Nothing for the cord | Not every extreme thing helps |
 
-::: verse
-| Look for the two who stand the nearest:
-| they only look at one another.
-| Whatever others hold the dearest,
-| these two will throw it at each other.
-|
-| And when you've found the nail and string
-| with least of all the space between,
-| then under it no third can cling,
-| or something closer would be seen.
+## Think about it
+
+1. Four people stand at the corners of a long thin rectangle and then each moves a little, so that all distances are different. Who throws at whom? Is anybody dry?
+2. Seven people stand with all distances different. Go from one of them to the one at whom he throws, from there to the one at whom this one throws, and so on. Why does one always end with two people who hit each other?
+3. Mark the four corners of a square and its centre on paper. How many lines go through two or more of the five points? How many of them hold exactly two?
+
+::: {.answers}
+**Answers.** 1. The two at each short side hit each other, because the moves are small and the long sides stay longer. Nobody is dry. Four is an even number, so this does not contradict the proof. 2. In such a chain each throw is shorter than the one before, as long as nobody throws back. Since there are finitely many distances, the chain cannot go on getting shorter, so at some place somebody throws back. 3. Six lines. The four sides hold exactly two points each. The two diagonals hold three each, two corners and the centre.
 :::
 
-## Try it at home: arrows on the table
+## History notes
 
-Lay seven coins on a table, so that no two distances are the same. Put a matchstick before each coin, and let it point to the nearest other coin. Find two coins whose matches point at each other. Is there always such a pair? Then look for a coin at which nobody points. Move the coins as you like. Can you get rid of it?
+**A question that waited forty years.** In 1893 James Joseph Sylvester printed a problem in the *Educational Times*. He asked for a proof that finitely many points cannot be arranged so that "a straight line through every two of them shall pass through a third, unless they all lie in the same straight line". In 1933 Paul Erdős came to the same guess while he was reading a book by Hilbert and Cohn-Vossen. He could not prove it, and he told Tibor Gallai about it, who soon found a proof. About ten years later L. M. Kelly noticed that the question was not new. It is the question of the sailor's cord, and the word "finitely" stood in it from the beginning.
 
-::: {.play #pie-throwers}
-![](figs/play-still.svg)
-
-**Pie throwers.** Touch somebody, and then touch the place where that one shall stand. Each arrow goes to the nearest one, and whoever gets no pie has a green ring. Can you hit all seven? How many can stay clean at most? Then take six, and try again. *On paper: put seven dots on a page, and from each dot draw an arrow to the nearest one.*
-:::
-
-## Puzzles
-
-1. Can somebody be hit by six pies, if all distances are different? What is the largest number?
-2. Nine nails stand in a square, in three rows of three. A string over exactly two of them must exist. Find one. How many are there?
-3. An odd number of frogs sit in a pond, with all distances different. Each looks at the nearest other frog. Show that no three frogs look at each other in a ring, the first at the second, the second at the third and the third at the first.
-
-::: answers
-**1.** No, five is the most. If six threw at one person, two of the six would stand at an angle of at most 60 degrees, seen from there. Then these two would be closer to each other than one of them is to the person in the middle, and that one would throw elsewhere. **2.** From each corner go two long slanting ones, to the middles of the two sides that do not touch it. That makes eight. The four from the middle of one side to the middle of the next side have two nails as well. So there are 12. **3.** Look at the longest of the three distances. The frog that looks along it has another one of the three nearer, so it would look at that one. This works for each ring of three or more, and it does not matter if the number is odd.
-:::
-
-## Where the story is not quite true
-
-Pies do not always hit. We have taken it that everybody throws at the nearest and hits, and that they are all quick enough to throw before the cream is in their eyes.
-
-And strings are not lines. With a thick string one can lie over anything. One more thing is strange. The theorem speaks only of points and lines, but the proof measures. That is no accident. There is another geometry, with complex numbers, and there one can lay nine points, not all on one line, so that each line through two of them goes through a third.
-
-## On the landing
-
-They had to wash, and they had to dry. Everybody was so sticky that nobody wanted to sit where they had sat, and three times the whole bench changed places. The man with the chips stuck to the woman with the plaits, and it took two people to part them. When the clock struck nine, there was no ring of seven any more. But all ten sat there, and they smelled of vanilla.
-
-"Third trial!" cried the photographer, and the camera hummed round.
-
-This time only one place looked bad, but it looked very bad. The lizard keeper had the woman with the feather hat on one side and the small son on the other, and her lizard did not know where to look.
-
-"Two quarrels," said Alice. "We had six."
-
-"Two is as bad as twenty," said the voice under the cloth. "It hangs over the *door*." Then the voice was silent for a moment. "And there's cream in my camera."
-
-Something rattled inside the box. She opened the back, and a square plate of glass slid out, and after it a strut in two pieces.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · A question of 1893**
-
-On 1 March 1893 the Educational Times, a magazine with puzzles for teachers, printed a question by James Joseph Sylvester. It is the one with the nails. In May the magazine printed a solution by a reader named Woodall. It had four lines, and the editor added a note that there were two holes in it. Then it was quiet for a long time. In 1943 Paul Erdős asked the same question again, and he did not know about Sylvester. Tibor Gallai found a proof. The short one with the smallest distance is by Leroy Kelly, and it was printed in 1948.
-
-*Source: Eric W. Weisstein, "Sylvester's Line Problem", MathWorld; J. J. O'Connor and E. F. Robertson, "Tibor Gallai", MacTutor. Both opened on 29 December 2026.*
-:::
-
-::: card
-**How it happened · The pie fight to end all pie fights**
-
-In 1927 Stan Laurel and Oliver Hardy made the short film *The Battle of the Century*. According to their biographer John McCabe, it was to have "the pie fight to end all pie fights". For many years only three minutes of the pies were known, from another film that had used them. Then the collector and pianist Jon Mirsalis found the whole second reel among films that he had bought from an estate, with four more minutes of pies. The essay of 2016 that tells this says it happened "last summer".
-
-*Source: Leonard Maltin, essay on "The Battle of the Century", San Francisco Silent Film Festival, silentfilm.org, 2016.*
-:::
-
-::: links
-**Next tale:** 4.4, *Smaller, and Smaller Again*. Five rulers are not good enough for a square plate, and no sixth one will be.
-
-**Look back:** 4.1, *Somebody Is the Tallest*. There Edmund had no smallest weight. Here there is a smallest distance, because the nails are finitely many.
-
-**A postcard from the station C7** (Combinatorial Optimization): *"Dear Alice, we look for the shortest way round all our customers. We have found one. We have found one that is shorter. Please do not write to us before we have finished. Edmund & Sons, Almost There."*
-
-**In the Math3 Handbook:** D11, section 4.3, with the pies in `ex:xtr-pie` and the nails in `thm:xtr-sylvester-gallai`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, MacTutor History of Mathematics, "Tibor Gallai", opened on 1 January 2027.*

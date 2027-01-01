@@ -1,217 +1,143 @@
 ---
-title: Hai điểm gần nhau nhất
+title: Ném người gần nhất
+form: 2
+quote: "Tôi chưa từng bị ném trúng bởi thứ gì mà người ném không có ý tốt."
+by: "Giáo sư Abel, đầu đội chiếc mũ sũng nước"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trước mười một giờ, mười người phải ngồi được quanh cột buồm mà không ai cạnh người mình giận. Nhà vô địch đã viết xong một thứ tự trong một phút, và tờ giấy gấp lại đang treo trên đinh. Oliver và Alice đã hỏi người cao nhất, đã hỏi đầu sợi dây, và lúc tám giờ kém mười thì bảy người ngồi thành vòng, không một đôi nào giận nhau. Còn thừa ba người. Nhưng giờ đã tám giờ, và đó là giờ ném bánh.
+Tờ giấy dán trên thùng viết cho những người thích được dặn hai lần. *Năm người cùng chơi. Mỗi người cầm một miếng mút và đứng đâu tùy ý. Khi chuông reo, và không phải trước khi chuông reo, tất cả cùng ném một lúc. Ai cũng ném vào người đứng gần mình nhất, và không ném vào người nào khác. Xong xuôi, ai còn khô thì đi pha trà.*
+
+Mỗi miếng mút to bằng cái gối và mềm như cháo, nên không ai ném trượt được. Để người nào cũng có đúng một người gần mình nhất, bác thủy thủ cầm sợi dây đi đo một lượt. Hễ hai khoảng cách bằng nhau thì phải có người xê dịch một chút. Vậy là cuối cùng **mọi khoảng cách đều khác nhau**, và luật chơi chỉ có chừng ấy.
+
+Năm người chơi là Alice, Oliver, giáo sư, bác thủy thủ và con mèo Euclid. Euclid ngồi trên một chiếc hộp, trước mặt đặt sẵn miếng mút. Đến lúc, con mèo sẽ đẩy nó rơi về đúng hướng. Khoảng cách được đếm bằng bước chân.
+
+![Hình 1. Sàn nhà nhìn từ trên xuống, mỗi ô vuông dài một bước. Ai sẽ ném vào ai?](figs/01-vi.svg)
+
+Chẳng ai thích pha trà cho cả năm người, mà nếu ai cũng ướt thì không ai phải pha. Liệu năm người có cách đứng nào để ai cũng bị ném trúng không? Muốn thử, bạn hãy đặt năm đồng xu lên bàn, đo bằng một dải giấy, rồi từ mỗi đồng xu đặt một que diêm chỉ về đồng xu gần nó nhất. Sau đó hãy tìm xem có đồng xu nào không được que diêm nào chỉ tới.
+
+## Oliver xếp một vòng tròn
+
+Năm miếng mút, năm người, Oliver bảo, vậy mỗi người phải trúng đúng một lần. Cậu nghĩ đến một vòng tròn. Mèo ném Alice, Alice ném cậu, cậu ném giáo sư, giáo sư ném bác thủy thủ, rồi bác thủy thủ ném mèo. Cậu xếp chỗ cho từng người rất cẩn thận, và bốn cú ném đầu của vòng tròn đã đúng như ý.
+
+| Người ném | Ném vào | Khoảng cách, tính bằng bước |
+|---|---|---:|
+| con mèo | Alice | 5,4 |
+| Alice | Oliver | 4,1 |
+| Oliver | giáo sư | 3,2 |
+| giáo sư | bác thủy thủ | 2,0 |
+| bác thủy thủ | giáo sư, chứ không phải con mèo | 2,0 |
+
+![Hình 2. Năm cú ném. Mũi tên đi từ mỗi người đến người gần nhất. Không có mũi tên nào đến chỗ con mèo.](figs/02-vi.svg)
+
+Các khoảng cách tính được từ những ô vuông trên sàn. Từ con mèo đến Alice là $5$ bước sang phải và $2$ bước lên trên, mà $\sqrt{5^2+2^2}=\sqrt{29}$ vào khoảng $5{,}4$. Hàng cuối của bảng là chỗ kế hoạch đổ vỡ. Lẽ ra bác thủy thủ phải ném con mèo, nhưng mèo ở cách bác mười hai bước, còn giáo sư chỉ cách hai bước.
+
+Đây không phải chuyện xui. Con mèo ném Alice, vậy mà Alice lại ném Oliver. Nghĩa là với Alice, Oliver ở gần hơn con mèo, và $4{,}1$ nhỏ hơn $5{,}4$. Cứ như thế, mỗi cú ném trong chuỗi đều ngắn hơn cú trước. Nếu năm cú ném nối thành vòng tròn thì đi hết vòng ta gặp lại cú đầu tiên, và cú ấy phải ngắn hơn chính nó.
+
+Oliver bèn bê con mèo cùng cả chiếc hộp sang phía bên kia bác thủy thủ, cách bác một bước. Bây giờ bác và con mèo ném trúng nhau. Nhưng lại chẳng còn ai ném Alice. Hai lần hỏng chưa nói lên rằng việc này không làm được, mà cách đứng trên sàn thì có vô hạn.
+
+## Hai người gần nhau nhất
+
+Nên hỏi ai trước? Alice không lần theo ai từ cú ném này sang cú ném khác nữa. Cô bé hỏi khoảng cách ngắn nhất trong tất cả. Giữa năm người có mười khoảng cách, nên phải có khoảng cách ngắn nhất, và chỉ có một, vì chúng đều khác nhau. Ở đây đó là khoảng cách giữa giáo sư và bác thủy thủ.
+
+Hai người ấy chắc chắn ném vào nhau, dù những người khác đứng đâu đi nữa. Bởi vì không ai gần giáo sư hơn bác thủy thủ, và cũng không ai gần bác thủy thủ hơn giáo sư. Thế là hai trong năm miếng mút đã có chủ. Còn lại đúng hai trường hợp.
+
+**Trường hợp một: có người khác ném vào một trong hai người ấy.** Khi đó ít nhất ba miếng mút bay về phía họ. Phần ba người còn lại nhiều nhất là hai miếng. Vậy trong ba người này có một người khô. Hình 2 chính là trường hợp này, vì Oliver ném giáo sư.
+
+**Trường hợp hai: không ai khác ném vào hai người ấy.** Khi đó cứ mời hai người ra khỏi phòng. Với ba người còn lại thì chẳng có gì thay đổi, vì đằng nào họ cũng chỉ ném lẫn nhau. Trong ba người này lại có một khoảng cách ngắn nhất. Hai người ở hai đầu khoảng cách ấy ném trúng nhau, và người thứ ba ném vào một trong hai. Chẳng còn ai để ném người thứ ba. Người ấy khô.
+
+![Hình 3. Trường hợp hai. P và Q chỉ ném lẫn nhau, còn ba người kia là một câu đố nhỏ cùng loại. T còn khô.](figs/03-vi.svg)
+
+Như vậy, hễ có năm người thì luôn có người còn khô, họ đứng đâu cũng thế, miễn là mọi khoảng cách đều khác nhau. Với bảy người cũng dùng đúng bước ấy. Ở trường hợp một, năm người kia chia nhau nhiều nhất bốn miếng mút. Ở trường hợp hai, hai người đi ra, còn lại năm, mà chuyện của năm người thì ta vừa biết xong.
+
+| Số người | Có người khác ném vào hai người ấy | Không ai khác ném vào hai người ấy |
+|---:|---|---|
+| 3 | luôn thế, và người thứ ba khô | không xảy ra |
+| 5 | còn 3 người, nhiều nhất 2 miếng mút | còn 3 người, vẫn câu hỏi cũ |
+| 7 | còn 5 người, nhiều nhất 4 miếng mút | còn 5 người, vẫn câu hỏi cũ |
+| $n$ lẻ | còn $n-2$ người, nhiều nhất $n-3$ miếng mút | còn $n-2$ người, vẫn câu hỏi cũ |
+
+Từ một số lẻ bất kỳ, cứ mỗi lần bớt hai thì cuối cùng sẽ về đến $3$. Cách chứng minh một điều cho một số bằng cách dựa vào những số nhỏ hơn gọi là **quy nạp**. Phép chứng minh này cho biết có người khô. Nó không cho biết đó là ai, vì điều ấy còn tùy mọi người đứng ở đâu.
+
+::: {.verse}
+**Khoảng cách ngắn nhất**
+
+| Hai người đứng sát bên nhau,
+| Ném qua ném lại, ướt đầu cả hai.
+| Nếu còn ai ném thêm vài,
+| Mút bay về kẻ bên ngoài sẽ thưa.
+| Bằng không, ra cửa tiễn đưa,
+| Bớt đi một cặp, vẫn chưa xong bài.
+| Số còn vẫn lẻ, hỏi hoài,
+| Sau cùng có bạn đứng ngoài còn khô.
 :::
 
-"Đấy là luật ạ?" Oliver hỏi.
+## Khi ai cũng ướt
 
-"Nó còn già hơn luật," Talbrisk nói. "Ai thích đứng đâu thì đứng. Chuông reo là mỗi người cầm một cái bánh, ném vào người gần mình nhất. Người *gần nhất*! Mỗi người một cái, rồi lau mặt, rồi làm lành."
+Với sáu người thì điều vừa nói không còn đúng. Hãy để họ đứng thành ba cặp, hai người trong một cặp ở sát nhau, cặp nọ cách xa cặp kia. Khi đó hai người trong mỗi cặp ném trúng nhau, và cả sáu đều ướt. Phép chứng minh cứ mời từng cặp ra khỏi phòng, và cuối cùng căn phòng trống trơn. Không có người thứ ba nào lẻ lại.
 
-"Có làm lành thật không ạ?" Alice hỏi.
+![Hình 4. Sáu người đứng thành ba cặp. Ai cũng ném và ai cũng bị ném trúng.](figs/04-vi.svg)
 
-"Không," Talbrisk nói. "Nhưng được mười lăm phút vui lắm."
+Luật về khoảng cách cũng không thể bỏ. Cho ba người đứng ở ba góc của một tam giác có ba cạnh bằng nhau. Bây giờ mỗi người có hai người cùng gần mình nhất, và được chọn. Nếu ai cũng chọn người đứng bên phải mình thì cả ba đều ướt, dù ba là số lẻ.
 
-Có mười một cái bánh. Mười cái cho băng ghế, một cái cho nhà vô địch, vừa bước vào không một tiếng động. Bộ đồ của nhà vô địch màu trắng. Găng tay trắng, giày cũng trắng. Ông Edmund đi một vòng bán ô.
+## Bảy cái chốt và một sợi dây
 
-Bà thợ ảnh cầm thước dây chạy tới chạy lui. Bà tính ngăn nắp, bà muốn không có hai khoảng cách nào bằng nhau, để khỏi ai phải nghĩ xem ném vào người nào. Hễ có hai khoảng bằng nhau là một người phải nhích nửa bước. Bà mất mười phút. Rồi mười một người đứng trong nhà, mỗi người một cái bánh trên lòng bàn tay, và hai anh em đứng gần nhau hơn cả, nhìn nhau cười.
+Chơi xong thì phải treo mút lên cho khô. Trên bức tường cạnh cột buồm có bảy cái chốt gỗ: ba cái ở ba góc của một tam giác, ba cái ở giữa ba cạnh, và một cái nằm bên trong. Bác thủy thủ muốn căng một sợi dây thẳng chạm đúng hai cái chốt. Nhưng mấy lần đầu bác căng, sợi dây nào cũng vướng một cái chốt thứ ba.
 
-Nhà vô địch nhìn sàn nhà, không nhìn người. Cây gậy gõ một tiếng.
+![Hình 5. Bảy cái chốt. Sáu đường thẳng đi qua ba chốt. Ba đường nét đứt đi qua đúng hai chốt.](figs/05-vi.svg)
 
-"Sẽ có người," nhà vô địch nói, "còn sạch."
+Trên bức tường này có ba đường như bác muốn. Nhưng với mọi bức tường có hữu hạn chốt, miễn là các chốt không cùng nằm trên một đường thẳng, có phải lúc nào cũng có một đường như thế không? Hai cái chốt gần nhau nhất chẳng giúp được gì. Trên bức tường này, đó là cái chốt bên trong và cái chốt ở giữa cạnh dưới, mà đường thẳng qua hai chốt ấy lại đi tiếp lên góc trên cùng.
 
-*Cạch.*
+Phải dùng một khoảng cách khác. Hãy đo từ một cái chốt đến một đường thẳng, lần lượt với mỗi đường đi qua ít nhất hai chốt và với mỗi chốt không nằm trên đường ấy. Có hữu hạn khoảng cách như vậy, và có ít nhất một, vì các chốt không cùng nằm trên một đường thẳng. Lấy một khoảng cách ngắn nhất, từ chốt $P$ đến đường thẳng $g$. Khi đó $g$ đi qua đúng hai chốt.
 
-## Mười một cái bánh
+Thật vậy, giả sử trên $g$ có ba cái chốt. Gọi $F$ là chân đường vuông góc hạ từ $P$ xuống $g$. Trong ba chốt ấy có hai chốt nằm cùng một phía của $F$, hoặc một chốt nằm đúng tại $F$. Gọi chốt ở xa hơn là $C$, chốt ở gần hơn là $B$. Giờ hãy nhìn đường xiên đi qua $P$ và $C$, đường này cũng đi qua ít nhất hai chốt. Tam giác có ba góc ở $P$, $F$ và $C$ vuông tại $F$. Từ $B$ kẻ vuông góc sang đường xiên, ta được một tam giác nhỏ cũng có góc vuông, và hai tam giác có chung góc ở $C$. Vậy chúng cùng hình dạng, tức là đồng dạng. Cạnh huyền $BC$ của tam giác nhỏ ngắn hơn cạnh huyền $PC$ của tam giác lớn. Vì thế mọi cạnh của tam giác nhỏ đều ngắn hơn, và $B$ gần đường xiên hơn là $P$ gần $g$. Thế mà ta đã lấy khoảng cách ngắn nhất rồi.
 
-"Ai cơ ạ?" Oliver hỏi.
+![Hình 6. Nếu đường g có ba chốt thì đoạn ngắn nét đậm kẻ từ B sẽ nhỏ hơn khoảng cách kẻ từ P.](figs/06-vi.svg)
 
-Nhưng nhà vô địch không bao giờ nói lý do.
+Nếu có vô hạn chốt thì điều này có thể sai. Lấy mọi giao điểm trên một tờ giấy kẻ ô vô tận. Đường thẳng qua hai giao điểm bao giờ cũng gặp giao điểm thứ ba: từ điểm thứ hai cứ đi tiếp một đoạn đúng bằng đoạn vừa đi. Và ở đây không có khoảng cách ngắn nhất. Từ một giao điểm, hãy kẻ đường thẳng đến giao điểm ở bên phải một ô và lên trên $10$ ô, rồi $100$ ô, rồi $1000$ ô. Các đường ấy đi cách giao điểm ngay phía trên chỗ xuất phát chưa đầy một phần mười, một phần trăm, một phần nghìn của một ô. Vì vậy phép chứng minh không bắt đầu được.
 
-"Hai cháu được ra kể cho bà con nghe vì sao," Talbrisk nói. "Cho đến lúc chuông reo. Năm phút thôi, mà năm phút trôi nhanh lắm, tay áo ông dính kem rồi đây này!"
+## Con đường đã đi
 
-"Anh không hiểu," Oliver nói. "Mười một cái bánh, mười một người. Mỗi người vừa một cái. Đứng cho khéo thì ai cũng có phần."
+![Hình 7. Từ khoảng cách ngắn nhất đến người còn khô.](figs/07-vi.svg)
 
-"Thế thì mình thử xếp cho vừa xem," Alice nói. Cô chấm mười một chấm vào vở, rồi từ mỗi chấm vẽ một mũi tên đến chấm gần nhất. Có hai chấm không được gì. Cô tẩy một chấm, đặt sang chỗ khác. Giờ chỉ còn một, nhưng lại là chấm khác. Cô dời chấm ấy, thế là thành ba.
+Dấu hiệu của loại câu đố này là có hữu hạn điểm và một câu hỏi về xa gần. Khi đó khoảng cách ngắn nhất là một nhân chứng tốt, vì không gì chen được vào giữa hai đầu của nó. Nếu khoảng cách đầu tiên ta thử chẳng cho biết gì, như với mấy cái chốt, thì hãy tìm một khoảng cách khác.
 
-"Y như hồi xếp đệm," Oliver nói. "Vá chỗ này thì thủng chỗ kia." Cậu nhìn trang giấy, rồi ngẩng lên nhìn gian nhà, ở đó bánh đã bắt đầu nhỏ giọt.
-
-Bánh nhiều đúng bằng người, sao không bao giờ chia vừa? Nếu chỉ được hỏi hai trong số mười một người, bạn sẽ hỏi hai người nào?
-
-![Hình 1. Gian nhà lúc chuông sắp reo, nhìn từ mái kính xuống. Ai sẽ ném ai? Hãy tìm hai người đứng gần nhau nhất.](figs/3-field.svg)
-
-## Hai người chỉ nhìn thấy nhau
-
-"Hồi xếp đệm anh hỏi người cao nhất," Oliver nói chậm rãi. "Ở đây chẳng ai nhất cái gì. Họ chỉ đứng thôi."
-
-"Họ đứng *cách* nhau," Alice nói.
-
-"Thế thì anh chọn hai người cách nhau ít nhất. Hai anh em kia." Cậu đã đứng vào giữa hai người. "Không ai gần cậu lớn hơn cậu nhỏ. Mà cũng không ai gần cậu nhỏ hơn cậu lớn. Thế là họ ném nhau. Những người khác làm gì cũng mặc. Hai người này xong việc với cả thế giới rồi."
-
-"Được," Alice nói. "Hai cái bánh cho hai người. Thế nếu có người thứ ba ném vào họ?"
-
-"Thì ba cái bánh cho hai người. Hai người ăn mất ba, chín người còn lại chỉ có tám, thế là một người không có gì!"
-
-"Còn nếu không ai khác ném vào họ?"
-
-Oliver nghĩ. Rồi cậu nắm tay áo hai anh em, dắt cả hai ra khỏi cửa. "Thì ở đây chẳng ai nhớ họ cả," cậu quay vào nói. "Chín người, chín cái bánh, và ai vẫn ném vào đúng người lúc nãy. Lại y như cũ, chỉ nhỏ hơn. Giờ anh lấy hai người gần nhau nhất trong *chín người này*."
-
-"Rồi còn bảy," Alice nói.
-
-"Rồi năm, rồi ba. Cuối cùng còn một, mà quanh người ấy chẳng còn ai để ném." Cậu thở hổn hển. "Tại mười một là số lẻ! Họ đi ra từng đôi. Mà nếu không ra được từng đôi thì có hai người ăn ba cái bánh, cũng chẳng khá hơn."
-
-Talbrisk nhìn đồng hồ. "*Vì thế* đấy," ông nói với bà con, giọng hơi run. "Bao nhiêu năm nay chưa ai nói cho chúng tôi biết vì sao." Ông gọi hai anh em vào rồi rung chuông.
-
-Tôi sẽ không tả đâu. Oliver và Alice đứng xem dưới tấm vải đen của bà thợ ảnh. Chuyện chỉ kéo dài bốn giây, và sau đó có mười người đứng đấy mà chỉ còn thấy mắt. Hai anh em ném trúng nhau, anh thủy thủ và bà nuôi thằn lằn cũng thế, rồi bà cụ và ông cụ lật cốc, rồi bà đội mũ và cô tết bím. Ông khoai rán tặng bánh cho ông béo, còn ông béo thì lãnh bánh từ hai phía và đang liếm ria.
-
-Trong góc cạnh cửa là người thứ mười một. Trên bộ đồ trắng không một giọt kem. Nhà vô địch cúi chào, đặt cái đĩa không xuống, rồi nhìn Oliver một lúc, như người ta nhìn một chiếc đồng hồ vừa bắt đầu chạy.
-
-![Hình 2. Vẫn lúc ấy, với tất cả các cú ném. Hai người gần nhau nhất ném nhau. Cho họ ra ngoài thì hai người tiếp theo lại là gần nhất, cứ thế mãi. Cuối cùng còn một người.](figs/3-throws.svg)
-
-Alice ghi lại. Nhưng cô mới viết đến *cái gần nhất* thì sau bếp lò có ai đó đang mắng bằng tiếng La-tinh.
-
-## Bảy cái đinh
-
-Đó là giáo sư. Tay ông cầm búa, răng ông cắn một cái đinh. Mười cái áo khoác phải giặt, giặt xong phải phơi, nên ông đang căng dây phơi trên một tấm ván cũ.
-
-"Dây của ông phải nằm qua ba cái đinh," ông nói qua cái đinh. "Dây chỉ qua hai đinh thì võng. Ông bắt đầu bằng ba đinh, thành một tam giác. Được ba dây, mỗi dây hai đinh. Ông bèn đóng thêm một đinh vào giữa mỗi cạnh. Thế là các cạnh tốt rồi! Nhưng tự dưng lại có dây mới, từ góc sang giữa cạnh, và ngang từ giữa cạnh này sang giữa cạnh kia. Sáu dây, mỗi dây hai đinh."
-
-"Rồi sao ạ?"
-
-"Rồi ông đóng một cái vào chính giữa, và một nhát búa được ba dây tốt. Chỉ còn ba dây là có hai đinh." Ông lấy cái đinh ra khỏi miệng. "Chắc thêm một cái nữa. Hoặc hai. Cái này là số tám."
-
-"Cho cháu xem trước được không ạ?" Alice hỏi. Cô có cảm giác mình đã gặp chuyện này. "Cháu nghĩ lúc nào ông cũng sẽ có một dây chỉ qua hai đinh. Ông đóng bao nhiêu cũng thế."
-
-"Trừ khi ông đóng tất cả thành một hàng."
-
-"Vâng. Lúc ấy thì không ạ."
-
-"Thế là dây nào?" giáo sư hỏi. Ông khoanh tay lại, và đó là dấu hiệu tốt.
-
-Alice không nghĩ lâu. Cô vừa mới ghi xong mà. "Hai cái gần nhau nhất ạ!" cô nói. "Cháu lấy hai cái đinh gần nhau nhất rồi căng dây qua. Thế thì ở giữa không thể có gì." Đó là cái đinh chính giữa và cái đinh giữa cạnh dưới. Cô kéo dây cho căng.
-
-Dây đi qua một cái đinh thứ ba. Đó là cái ở tít trên đỉnh.
-
-"Ở *giữa* thì không có gì thật," Oliver nói. "Nhưng nó đâu có dừng ở đó. Nó là sợi dây mà."
-
-Alice đỏ mặt. Rồi cô quấn sợi dây quanh ngón tay, nhìn tấm ván rất lâu.
-
-"Thế thì không phải hai cái đinh gần nhau," cô nói. "Mà là một cái đinh và một *sợi dây*. Cháu lấy một sợi dây, và một cái đinh không nằm trên nó. Trong tất cả các cặp như thế, cháu chọn cặp gần nhau nhất."
-
-Cô đo, Oliver ghi. Lâu hơn cả vụ ném bánh. Gần nhau nhất là cái đinh chính giữa và sợi dây ngang, nối giữa hai cạnh bên. Cô đếm số đinh dưới dây ấy. Hai cái.
-
-![Hình 3. Tấm ván của giáo sư với bảy cái đinh. Sáu dây nằm qua ba đinh, ba dây nằm qua hai đinh. Cái đinh đỏ và sợi dây đỏ gần nhau hơn mọi cặp đinh và dây khác.](figs/3-nails.svg)
-
-"Đấy là một tấm ván," giáo sư nói. "Còn vì sao?"
-
-Alice lấy phấn vẽ xuống sàn một sợi dây, và một cái đinh bên cạnh. "Cứ cho đây là cặp gần nhau nhất," cô nói. "Và cứ cho là dưới dây này *có* ba cái đinh. Cháu đi thẳng góc từ cái đinh của cháu đến sợi dây, rồi đánh dấu chéo ở đó. Bên trái dấu là một phía, bên phải là một phía. Ba cái đinh mà chỉ có hai phía."
-
-"Vậy có hai cái cùng phía," Oliver nói.
-
-"Hoặc một cái đúng ngay dấu chéo. Cũng không sao. Hai cái cùng phía, một cái gần, một cái xa. Giờ cháu căng một dây mới, từ cái đinh của cháu đến cái *xa*." Cô vẽ. "Nhìn xem nó đi sát cái gần đến thế nào!"
-
-Oliver cúi xuống. Sợi dây mới dài và xiên, còn cái đinh gần thì nằm ngay sát nó. Sát hơn cả cái đinh đầu tiên với sợi dây đầu tiên.
-
-"Nhưng gần hơn cái gần nhất thì không thể có," cậu nói.
-
-"Nên không có ba cái đinh," Alice nói. "Chỉ có hai."
-
-![Hình 4. Nếu dưới dây có ba cái đinh thì hai cái nằm cùng một phía của dấu chéo. Khi ấy cái gần sẽ gần dây xiên hơn cái đinh đỏ gần dây đầu tiên.](figs/3-kelly.svg)
-
-Giáo sư nhìn cái đinh số tám rồi bỏ nó lại vào hộp. "Có những thứ nó cứ võng," ông nói. "Biết là không phải lỗi của mình cũng hay."
-
-Alice viết vào trang của mình: *cái gần nhất: không gì chen vào giữa được.*
+Lúc chuông reo, mọi người đứng đúng như ở Hình 2, nên con mèo phải đi pha trà, và việc ấy khá lâu. Trong lúc chờ, bác thủy thủ kể về con tàu cuối cùng của bác. Tàu có hai cánh buồm hình vuông, một cánh mỗi cạnh dài $30$ gang tay, một cánh mỗi cạnh dài $8$ gang. Khi buồm đã cũ, bác đem cắt ra, và được vừa đúng bốn gói vải bằng nhau. Sao lại không thừa mảnh nào? Và bốn là một số chính phương, đó có phải chuyện tình cờ không?
 
 ## Bí mật toán học
 
-Hữu hạn điểm thì chỉ có hữu hạn khoảng cách, nên có một khoảng cách nhỏ nhất. Nếu mọi khoảng cách đều khác nhau thì trong hai điểm gần nhau nhất, $A$ và $B$, mỗi điểm là điểm gần nhất của điểm kia. Giờ cho $n$ người ném, với $n$ lẻ. Hoặc có cái bánh thứ ba bay vào $A$ hay $B$. Khi ấy còn nhiều nhất $n-3$ cái bánh cho $n-2$ người kia, và một người còn sạch. Hoặc không có cái thứ ba nào. Khi ấy những người kia chơi riêng với nhau, $n-2$ người, và đó lại là số lẻ. Cuối cùng còn một người. Với số chẵn thì có thể ai cũng dính bánh: họ đứng thành từng đôi, đôi nọ xa đôi kia.
+> **Người còn khô.** Cho $n$ là số lẻ, $n\ge3$. Nếu $n$ người đứng sao cho mọi khoảng cách giữa hai người đều khác nhau, và ai cũng ném vào người gần mình nhất, thì có người không bị ném trúng.
+>
+> **Vì sao.** Hai người có khoảng cách ngắn nhất ném trúng nhau. Nếu có người khác ném vào một trong hai, thì
+>
+> $$n-2 \text{ người còn lại nhận nhiều nhất } n-3 \text{ miếng}.$$
+>
+> Nếu không, hãy bỏ hai người ấy ra. Câu hỏi vẫn như cũ cho $n-2$ người, và khi còn $3$ người thì có lời đáp.
+>
+> **Đường thẳng qua đúng hai chốt.** Nếu hữu hạn điểm không cùng nằm trên một đường thẳng thì có một đường thẳng đi qua đúng hai điểm trong số đó. Ta tìm thấy nó ở khoảng cách ngắn nhất từ một điểm đến một đường thẳng qua những điểm khác.
 
-Chuyện mấy cái đinh là một định lý nổi tiếng của **Sylvester và Gallai**: nếu hữu hạn điểm trên mặt phẳng không cùng nằm trên một đường thẳng thì có một đường thẳng đi qua đúng hai điểm trong số đó. Chứng minh này là của Kelly. Lấy một điểm $P$ và một đường thẳng $\ell$ đi qua ít nhất hai điểm, $P$ không nằm trên $\ell$, sao cho khoảng cách giữa chúng nhỏ nhất. Gọi $Q$ là chân đường vuông góc hạ từ $P$. Nếu trên $\ell$ có ba điểm thì hai điểm trong đó, $B$ và $A$, nằm cùng phía với $Q$, trong đó $B$ gần $Q$ hơn hoặc trùng với $Q$. Đường thẳng $m$ từ $P$ đến $A$ cũng là một đường như thế, và
+Cách đọc các ký hiệu: $n$ là số người, và cũng là số miếng mút. Ở trường hợp một, ít nhất ba miếng bay về phía hai người gần nhau nhất, nên còn lại nhiều nhất $n-3$ miếng. Số lẻ bớt đi $2$ vẫn là số lẻ, vì thế ta luôn về đến $3$ mà không bao giờ về $2$.
 
-$$d(B, m) \;\le\; d(Q, m) \;<\; |PQ|.$$
+## Sổ tay của Alice
 
-Bước đầu đúng vì đi từ $Q$ đến $A$ thì càng lúc càng gần $m$. Bước sau đúng vì tam giác $PQA$ vuông tại $Q$, mà đường cao ứng với cạnh huyền thì ngắn hơn mỗi cạnh góc vuông. Vậy $B$ và $m$ gần nhau hơn cả cặp gần nhất.
+| Tôi hỏi cái gì | Nhờ đó tôi biết | Cẩn thận |
+|---|---|---|
+| Khoảng cách ngắn nhất giữa hai người | Hai người ấy ném trúng nhau | Mọi khoảng cách phải khác nhau |
+| Những người khác có ném vào hai người ấy không | Có thì họ nhận hơn hai miếng, không thì câu đố nhỏ lại | Số người phải là số lẻ |
+| Khoảng cách ngắn nhất từ một chốt đến một đường thẳng | Một đường thẳng qua đúng hai chốt | Số chốt hữu hạn, và không cùng nằm trên một đường thẳng |
+| Hai cái chốt gần nhau nhất | Không giúp gì cho việc căng dây | Không phải cứ cực hạn là dùng được |
 
-::: verse
-| Hãy tìm hai kẻ đứng gần nhau,
-| họ chỉ nhìn nhau, chẳng ngó đâu.
-| Thiên hạ quanh mình ai mặc kệ,
-| hai chiếc bánh kem trả lễ nhau.
-|
-| Tìm đinh với sợi dây gần nhất,
-| khoảng hở nào đâu bé thế này.
-| Đinh thứ ba kia mà lọt được,
-| thì còn khoảng khác bé hơn ngay.
+## Thử nghĩ xem
+
+1. Bốn người đứng ở bốn góc của một hình chữ nhật dài và hẹp, rồi mỗi người nhích đi một chút để mọi khoảng cách đều khác nhau. Ai ném vào ai? Có người nào khô không?
+2. Bảy người đứng sao cho mọi khoảng cách đều khác nhau. Từ một người, hãy đi sang người bị người ấy ném, từ đó lại sang người mà người này ném, cứ thế mãi. Vì sao cuối cùng ta luôn gặp hai người ném trúng nhau?
+3. Chấm bốn góc và tâm của một hình vuông lên giấy. Có bao nhiêu đường thẳng đi qua ít nhất hai trong năm điểm ấy? Bao nhiêu đường đi qua đúng hai điểm?
+
+::: {.answers}
+**Lời giải.** 1. Hai người ở mỗi cạnh ngắn ném trúng nhau, vì nhích rất ít nên các cạnh dài vẫn dài hơn. Không ai khô cả. Bốn là số chẵn, nên điều này không trái với phép chứng minh. 2. Trong một chuỗi như thế, chừng nào chưa có ai ném trả lại thì mỗi cú ném ngắn hơn cú trước. Chỉ có hữu hạn khoảng cách nên không thể ngắn lại mãi, vậy đến một chỗ nào đó phải có người ném trả lại. 3. Sáu đường. Bốn cạnh, mỗi cạnh đi qua đúng hai điểm. Hai đường chéo, mỗi đường đi qua ba điểm: hai góc và tâm.
 :::
 
-## Thử tại nhà: mũi tên trên bàn
+## Ghi chú lịch sử
 
-Đặt bảy đồng xu lên bàn, sao cho không có hai khoảng cách nào bằng nhau. Trước mỗi đồng xu đặt một que diêm, chỉ về đồng xu gần nó nhất. Hãy tìm hai đồng xu có que diêm chỉ vào nhau. Lúc nào cũng có một đôi như thế chứ? Rồi tìm một đồng xu không que nào chỉ đến. Cứ dời các đồng xu tùy thích. Bạn có làm nó biến mất được không?
+**Câu hỏi chờ bốn mươi năm.** Năm 1893, James Joseph Sylvester đăng một bài toán trên tờ *Educational Times*. Ông yêu cầu chứng minh rằng không thể xếp hữu hạn điểm sao cho đường thẳng qua hai điểm bất kỳ trong số đó đều đi qua một điểm thứ ba, trừ khi tất cả cùng nằm trên một đường thẳng. Năm 1933, trong lúc đọc một cuốn sách của Hilbert và Cohn-Vossen, Paul Erdős cũng nghĩ ra điều ấy. Ông không chứng minh được, bèn kể cho Tibor Gallai, và Gallai sớm tìm ra một cách chứng minh. Khoảng mười năm sau, L. M. Kelly nhận ra rằng câu hỏi này không mới. Đó chính là câu hỏi về sợi dây của bác thủy thủ, và chữ "hữu hạn" đã có ở đó ngay từ đầu.
 
-::: {.play #pie-throwers}
-![](figs/play-still.svg)
-
-**Những người ném bánh.** Hãy chạm vào một người, rồi chạm vào chỗ người ấy sẽ đứng. Mỗi mũi tên chỉ đến người gần nhất, và ai không bị ném thì có vòng xanh. Bạn có làm cho cả bảy người dính bánh được không? Nhiều nhất thì bao nhiêu người còn sạch? Rồi thử lại với sáu người. *Trên giấy: chấm bảy chấm lên một trang, rồi từ mỗi chấm vẽ một mũi tên đến chấm gần nhất.*
-:::
-
-## Câu đố
-
-1. Nếu mọi khoảng cách đều khác nhau, có ai bị ném sáu cái bánh được không? Nhiều nhất là mấy cái?
-2. Chín cái đinh đóng thành hình vuông, ba hàng, mỗi hàng ba cái. Phải có một dây đi qua đúng hai đinh. Hãy tìm một dây. Có tất cả bao nhiêu dây như thế?
-3. Một số lẻ con ếch ngồi trong ao, mọi khoảng cách đều khác nhau. Con nào cũng nhìn con ếch gần nó nhất. Hãy chứng tỏ rằng không có ba con nhìn nhau thành vòng: con thứ nhất nhìn con thứ hai, con thứ hai nhìn con thứ ba, con thứ ba nhìn con thứ nhất.
-
-::: answers
-**1.** Không, nhiều nhất là năm. Nếu sáu người cùng ném một người, thì từ người ấy nhìn ra, có hai trong sáu người tạo một góc không quá 60 độ. Khi ấy hai người này gần nhau hơn khoảng cách từ một trong hai đến người ở giữa, và người đó đã ném chỗ khác. **2.** Từ mỗi góc có hai dây xiên dài, đến giữa hai cạnh không chạm góc ấy. Vậy là tám. Bốn dây nối giữa hai cạnh kề nhau cũng chỉ có hai đinh. Tất cả là 12. **3.** Xét khoảng dài nhất trong ba khoảng cách. Con ếch nhìn dọc theo khoảng ấy lại có một con khác trong ba con ở gần hơn, nên nó phải nhìn con kia. Cách này dùng được cho mọi vòng từ ba con trở lên, và số ếch lẻ hay chẵn cũng không sao.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bánh không phải lúc nào cũng trúng. Ta đã coi như ai cũng ném vào người gần nhất và ném trúng, và ai cũng kịp ném trước khi kem bay vào mắt.
-
-Dây cũng không phải là đường thẳng. Dây mà to thì nằm qua đinh nào cũng được. Còn một điều lạ nữa. Định lý chỉ nói về điểm và đường thẳng, vậy mà chứng minh lại đo đạc. Không phải tình cờ đâu. Có một hình học khác, dùng số phức, ở đó người ta đặt được chín điểm, không cùng trên một đường thẳng, sao cho đường nào qua hai điểm cũng đi qua một điểm thứ ba.
-
-## Trên bến tàu
-
-Ai cũng phải rửa, rồi phải hong khô. Người nào cũng dính đến mức không ai muốn ngồi lại chỗ cũ, và cả băng ghế đổi chỗ ba lần. Ông khoai rán dính vào cô tết bím, phải hai người mới gỡ ra được. Khi đồng hồ điểm chín tiếng thì vòng bảy người đã không còn nữa. Nhưng cả mười người đều ngồi đó, thơm mùi va-ni.
-
-"Chụp thử lần ba!" bà thợ ảnh gọi, và máy ảnh kêu ro ro quay một vòng.
-
-Lần này chỉ có một chỗ trông không ổn, nhưng không ổn chút nào. Bà nuôi thằn lằn ngồi giữa bà đội mũ và cậu con nhỏ, còn con thằn lằn của bà thì không biết nhìn đi đâu.
-
-"Hai đôi giận nhau," Alice nói. "Lúc đầu là sáu."
-
-"Hai cũng tệ như hai mươi," tiếng nói dưới tấm vải đáp. "Ảnh này treo ngay trên *cửa*." Rồi tiếng nói im một lúc. "Mà có kem trong máy ảnh của tôi."
-
-Trong hộp máy có cái gì lách cách. Bà mở nắp sau, và một tấm kính vuông trượt ra, theo sau là một thanh chống gãy đôi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Một câu hỏi năm 1893**
-
-Ngày 1 tháng 3 năm 1893, một tờ báo giáo dục ở London, có mục toán đố cho thầy cô giáo, đăng một câu hỏi của James Joseph Sylvester. Đó chính là câu hỏi về mấy cái đinh. Tháng Năm, báo đăng lời giải của một bạn đọc tên Woodall. Lời giải dài bốn dòng, và ban biên tập ghi thêm rằng nó có hai lỗ hổng. Rồi im ắng rất lâu. Năm 1943 Paul Erdős hỏi lại đúng câu ấy mà không biết đến Sylvester. Tibor Gallai tìm được một chứng minh. Chứng minh ngắn dùng khoảng cách nhỏ nhất là của Leroy Kelly, in năm 1948.
-
-*Nguồn: Eric W. Weisstein, bài về bài toán đường thẳng của Sylvester, MathWorld; J. J. O'Connor và E. F. Robertson, bài về Tibor Gallai, MacTutor. Cả hai mở ngày 29 tháng 12 năm 2026.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Trận ném bánh cuối cùng của mọi trận ném bánh**
-
-Năm 1927 Stan Laurel và Oliver Hardy đóng một phim ngắn tên là "Trận chiến của thế kỷ". Theo John McCabe, người viết tiểu sử của họ, phim được làm để có "trận ném bánh chấm dứt mọi trận ném bánh". Nhiều năm liền người ta chỉ biết ba phút ném bánh, nhờ một phim khác đã dùng lại. Rồi Jon Mirsalis, nhà sưu tầm và nghệ sĩ dương cầm, tìm thấy trọn cuộn phim thứ hai trong số phim ông mua lại từ một gia sản, có thêm bốn phút ném bánh. Bài viết năm 2016 kể chuyện này nói việc ấy xảy ra "mùa hè năm ngoái".
-
-*Nguồn: Leonard Maltin, bài viết về phim này cho Liên hoan phim câm San Francisco, silentfilm.org, 2016.*
-:::
-
-::: links
-**Truyện sau:** 4.4, *Nhỏ hơn rồi lại nhỏ hơn*. Năm cây thước không đủ đúng cho một tấm kính vuông, và cây thứ sáu cũng thế thôi.
-
-**Quay lại:** 4.1, *Phải có người cao nhất*. Ở đó Edmund không có quả cân nhỏ nhất. Ở đây có khoảng cách nhỏ nhất, vì số đinh là hữu hạn.
-
-**Bưu thiếp từ ga C7** (Tối ưu tổ hợp): *"Alice thân mến, chúng tôi đang tìm đường ngắn nhất đi qua mọi khách hàng. Đã tìm được một đường. Lại tìm được đường ngắn hơn. Xin đừng viết thư trước khi chúng tôi xong việc. Edmund & Sons, chi nhánh Sắp Xong."*
-
-**Trong Math3 Handbook:** D11, mục 4.3, với bánh ở `ex:xtr-pie` và đinh ở `thm:xtr-sylvester-gallai`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, MacTutor History of Mathematics, "Tibor Gallai", mở ngày 1 tháng 1 năm 2027.*
