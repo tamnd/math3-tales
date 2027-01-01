@@ -42,6 +42,9 @@ if __name__ == '__main__':
     assert full(NINE) and len(NINE) == 9 and not triangles(NINE)
     assert triangles(FIRST) == [(1, 2, 3)]
     assert [most(n) for n in range(2, 9)] == [1, 2, 4, 6, 9, 12, 16] and all(most(n) == n * n // 4 for n in range(2, 50))
+    for n in range(3, 60):
+        steps = list(range(n - 1, 0, -2))
+        assert sum(steps) == (n * n if n % 2 == 0 else n * n - 1) // 4 and len(steps) == n // 2 and steps[-1] == 1 + n % 2
     ten = NINE + [TENTH]
     assert triangles(ten) == [(1, 2, 4), (1, 2, 5), (1, 2, 6)]
     t = table(ten)

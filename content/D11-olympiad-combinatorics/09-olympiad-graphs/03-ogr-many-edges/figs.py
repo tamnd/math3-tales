@@ -7,26 +7,26 @@ from sums import FIRST, NINE, PRISM, SEVEN, STAR, TENTH, triangles
 
 ROPE, WOOD = '#a8763e', '#c9a574'
 TEXT = {
-    'en': dict(ring='the ring', net='the net', star='5 ropes and full', seven='7 ropes and full', fits='3 + 3: six places are enough', over='3 + 4: one post counted twice',
-               six='6 posts', four='4 posts', two='2 posts', away='at most {}', nine='nine ropes', ten='the tenth rope', none='no triangle', pair='two triangles',
+    'en': dict(ring='the ring', net='the net', apart='its three triangles', star='5 ropes and full', seven='7 ropes and full', fits='3 + 3: six places are enough', over='3 + 4: one post counted twice',
+               six='6 posts', four='4 posts', two='2 posts', away='at most {}', ten='the tenth rope', none='no triangle', pair='two triangles',
                road=[('A full net', 'but not the best one'), ('The two ends', 'six places for both'), ('Two posts away', '5 + 3 + 1 = 9'),
-                     ('Three against three', 'nine ropes, no triangle'), ('The tenth rope', 'at least three triangles'), ('Nine or fewer', 'the count is silent')],
+                     ('Three against three', 'nine ropes, no triangle'), ('The tenth rope', 'at least three triangles'), ('Nine or fewer', 'the count can be silent')],
                titles=['Left a ring with six posts and a man between three ropes. Right six numbered points with seven lines, and the triangle 1, 2, 3 is shaded',
                        'Left a star: post 1 joined to five others. Right a loop of five posts, and a sixth post joined to posts 1 and 4',
                        'Left a rope between u and v, and two more posts at each end. Right v has three more posts, and one of them is joined to u too',
                        'Six posts, then four posts, then two. At each step one rope and its two ends are marked',
-                       'Left posts 1, 2, 3 above and 4, 5, 6 below with nine ropes. Right a tenth rope between 1 and 2, and three shaded triangles',
+                       'Left posts 1, 2, 3 above and 4, 5, 6 below with nine ropes and a tenth one between 1 and 2. Right the same net three times, with one shaded triangle each: 1, 2, 4, then 1, 2, 5, then 1, 2, 6',
                        'Two nets with nine ropes. Left three against three. Right two triangles, one in the other, joined by three ropes',
                        'Six steps: a full net, the two ends, two posts away, three against three, the tenth rope, nine or fewer']),
-    'vi': dict(ring='võ đài', net='tấm lưới', star='5 sợi dây, đã đầy', seven='7 sợi dây, đã đầy', fits='3 + 3: sáu chỗ là đủ', over='3 + 4: một cọc bị đếm hai lần',
-               six='6 cọc', four='4 cọc', two='2 cọc', away='nhiều nhất {}', nine='chín sợi dây', ten='sợi dây thứ mười', none='không có tam giác', pair='hai tam giác',
+    'vi': dict(ring='võ đài', net='tấm lưới', apart='ba tam giác của nó', star='5 sợi dây, đã đầy', seven='7 sợi dây, đã đầy', fits='3 + 3: sáu chỗ là đủ', over='3 + 4: một cọc bị đếm hai lần',
+               six='6 cọc', four='4 cọc', two='2 cọc', away='nhiều nhất {}', ten='sợi dây thứ mười', none='không có tam giác', pair='hai tam giác',
                road=[('Tấm lưới đầy', 'chưa phải tốt nhất'), ('Hai đầu dây', 'sáu chỗ cho cả hai'), ('Nhổ hai cọc', '5 + 3 + 1 = 9'),
-                     ('Ba đối ba', 'chín sợi, không tam giác'), ('Sợi thứ mười', 'ít nhất ba tam giác'), ('Chín sợi trở xuống', 'phép đếm im lặng')],
+                     ('Ba đối ba', 'chín sợi, không tam giác'), ('Sợi thứ mười', 'ít nhất ba tam giác'), ('Chín sợi trở xuống', 'phép đếm có thể bó tay')],
                titles=['Bên trái là võ đài sáu cọc, một người kẹt giữa ba sợi dây. Bên phải là sáu điểm đánh số với bảy đoạn nối, tam giác 1, 2, 3 được tô màu',
                        'Bên trái là ngôi sao: cọc 1 nối với năm cọc kia. Bên phải là vòng năm cọc, cọc thứ sáu nối với cọc 1 và cọc 4',
                        'Bên trái là sợi dây nối u và v, mỗi đầu có thêm hai cọc. Bên phải v có thêm ba cọc, và một trong số đó cũng nối với u',
                        'Sáu cọc, rồi bốn cọc, rồi hai cọc. Ở mỗi bước, một sợi dây và hai đầu của nó được đánh dấu',
-                       'Bên trái là các cọc 1, 2, 3 ở trên, 4, 5, 6 ở dưới với chín sợi dây. Bên phải thêm sợi thứ mười giữa 1 và 2, và ba tam giác được tô màu',
+                       'Bên trái là các cọc 1, 2, 3 ở trên, 4, 5, 6 ở dưới với chín sợi dây và sợi thứ mười giữa 1 và 2. Bên phải là tấm lưới ấy vẽ ba lần, mỗi lần tô màu một tam giác: 1, 2, 4, rồi 1, 2, 5, rồi 1, 2, 6',
                        'Hai tấm lưới chín sợi dây. Bên trái ba đối ba. Bên phải hai tam giác lồng nhau, nối bằng ba sợi dây',
                        'Sáu bước: tấm lưới đầy, hai đầu dây, nhổ hai cọc, ba đối ba, sợi thứ mười, chín sợi trở xuống']),
 }
@@ -133,19 +133,20 @@ def rows(x, y, dx=84, dy=120):
 
 def tenth(t, num):
     s = Sheet(700, 250)
-    net(s, rows(80, 86), NINE)
-    s.text(164, 32, t['nine'], size=16, bold=True)
-    at = rows(430, 86, 100)
-    for tri, colour in zip(triangles(NINE + [TENTH]), (ORANGE, BLUE, '#398d76'), strict=False):
-        s.poly([at[n] for n in tri], colour, None, 0, .3)
-    net(s, at, NINE, '#cdb08c', 2)
-    for v in (4, 5, 6):
-        for u in TENTH:
-            s.line(*at[u], *at[v], ROPE, 3)
+    at = rows(36, 86)
     s.line(*at[1], *at[2], ORANGE, 6)
-    for n, p in at.items():
-        s.dot(*p, INK, 13, n)
-    s.text(530, 32, t['ten'], size=16, bold=True)
+    net(s, at, NINE)
+    s.text(120, 32, t['ten'], size=16, bold=True)
+    for k, tri in enumerate(triangles(NINE + [TENTH])):
+        at = rows(284 + 145 * k, 86, 52)
+        s.poly([at[n] for n in tri], ORANGE, None, 0, .35)
+        for a, b in NINE:
+            s.line(*at[a], *at[b], '#e3d5c3', 1.5)
+        for a, b in (tri[:2], tri[1:], tri[::2]):
+            s.line(*at[a], *at[b], ORANGE if (a, b) == TENTH else ROPE, 4)
+        for n, p in at.items():
+            s.dot(*p, INK if n in tri else GREY, 12, n)
+    s.text(481, 32, t['apart'], size=16, bold=True)
     return s
 
 

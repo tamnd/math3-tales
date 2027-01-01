@@ -5,7 +5,7 @@ quote: "I have been between a rock and a hard place. It was quiet there, and one
 by: "Magnus, rubbing both elbows"
 ---
 
-The carpenter paid attention to three things: that his posts stood upright, that his pencil was behind his ear, and that nobody fell into a triangle. He had seen it once. If three posts are joined by three ropes, each to each, and a heavy person falls in, the first rope throws him into the second, the second into the third, and the third into the first. Magnus had been so kind as to test it again. He came out after the soup.
+The carpenter did not want anybody to fall into a triangle. He had seen it once. If three posts are joined by three ropes, each to each, and a heavy person falls in, the first rope throws him into the second, the second into the third, and the third into the first. Magnus had been so kind as to test it again. He came out after the soup.
 
 Now there was to be a new ring with six posts, and the carpenter was paid by the rope. So he wanted as many ropes as possible, and these were his rules:
 
@@ -21,9 +21,9 @@ The net on the right leaves out how high the posts are, how long the ropes are a
 
 ## Full is not the same as most
 
-Oliver began with post 1, because one must begin somewhere, and joined it to all the others. That made five ropes. Then he looked for a place for the sixth. Each two other posts are joined to post 1 already, so a rope between them would close a triangle. The net was full. Nothing more could be added, and he had tried it with every pair. So he bet the washing-up on five.
+Oliver began with post 1 and joined it to all the others. That made five ropes. Then he looked for a place for the sixth. Each two other posts are joined to post 1 already, so a rope between them would close a triangle. The net was full. Nothing more could be added, and he had tried it with every pair. So he bet the washing-up on five.
 
-All that he said about his net was true. But Alice had drawn another one: a loop of five posts, and the sixth post joined to two of them. It has seven ropes, and it is full too. So "full" says only that *this* net cannot grow any further. It says nothing about a net that began in another way. Whoever adds ropes as long as one fits comes to an end, and the end depends on the beginning.
+All that he said about his net was true. But Alice had drawn another one: a loop of five posts, and the sixth post joined to two posts of the loop that are not neighbours. It has seven ropes, and it is full too. So "full" says only that *this* net cannot grow any further. It says nothing about a net that began in another way. Whoever adds ropes as long as one fits comes to an end, and the end depends on the beginning.
 
 ![Figure 2. Two full nets. To the left one cannot add a sixth rope, to the right no eighth, without a triangle.](figs/02-en.svg)
 
@@ -31,7 +31,7 @@ And what about more than seven? Trying goes on for a long time, because there ar
 
 ## The two ends of one rope
 
-Look for triangles and you must watch three posts at a time. Alice watched only two, the two ends of one rope. Posts that are joined are neighbours. Let the rope go from $u$ to $v$. If there were a post that is a neighbour of both, then this post, $u$ and $v$ would be a triangle. So in a net without triangles the neighbours of $u$ and the neighbours of $v$ are all different posts.
+Look for triangles and you must watch three posts at a time. Alice watched only two, the two ends of one rope. Let the rope go from $u$ to $v$. If there were a post that is a neighbour of both, then this post, $u$ and $v$ would be a triangle. So in a net without triangles the neighbours of $u$ and the neighbours of $v$ are all different posts.
 
 But there are only six posts to choose from. Count at each end, and the two numbers together are at most six. ($u$ itself is counted at the end $v$, and $v$ at the end $u$.) With the **degree**, the number of ropes at a post, this is a short line:
 
@@ -41,7 +41,7 @@ Take numbers. If one end has 3 ropes and the other has 4, one needs seven places
 
 ![Figure 3. The ends of one rope. Left 3 and 3: everybody has a place. Right 3 and 4: one post is counted twice, and a triangle is there.](figs/03-en.svg)
 
-Now let the carpenter have any net without triangles. Take one of its ropes and carry its two posts away, with all ropes that hang on them. How many ropes go away? At most $6-1=5$, because the rope between the two was counted at both ends. Four posts stay. Choose a rope among them, if there is still one. Now there are only four posts, so the two ends have at most 4 together, and at most 3 ropes go away. Two posts stay, with at most one rope.
+Now let the carpenter have any net without triangles. Take one of its ropes and carry its two posts away, with all ropes that hang on them. How many ropes go away? At most $6-1=5$, because the rope between the two was counted at both ends. Four posts stay, and what is left of the net has no triangle either. So do the same again with one of its ropes. Now there are only four posts, so the two ends have at most 4 together, and at most 3 ropes go away. Two posts stay, with at most one rope. And if no rope is left before the end, the total is only smaller.
 
 $$5+3+1=9$$
 
@@ -53,9 +53,9 @@ So there are never more than nine ropes, whatever net one begins with. This is t
 **The Man in the Triangle**
 
 | He leaned on one, it threw him back,
-|     The second did the same.
-| The third one answered with a smack
-|     And sent him whence he came.
+|     The second threw him too.
+| The third one answered with a smack,
+|     And round again he flew.
 |
 | "One rope," he said, "is good to lean,
 |     With two I still get out.
@@ -63,7 +63,7 @@ So there are never more than nine ropes, whatever net one begins with. This is t
 |     Just pass a man about."
 :::
 
-It works like this for each number of posts. One takes two posts away at a time, and adds up every second number: $n-1$, $n-3$ and so on. The best net puts one half of the posts against the other.
+It works like this for each number $n$ of posts. One takes two posts away at a time, and the steps are $n-1$, $n-3$ and so on. The best net puts one half of the posts against the other. If $n$ is odd, one side has one post more.
 
 | Posts | The steps | Most ropes | Best net |
 |:-:|---|:-:|:-:|
@@ -73,17 +73,17 @@ It works like this for each number of posts. One takes two posts away at a time,
 | 7 | $6+4+2$ | 12 | 3 against 4 |
 | 8 | $7+5+3+1$ | 16 | 4 against 4 |
 
-For an even number $n$ this is half of $n$ times half of $n$, or $\frac{n^2}4$. For an odd $n$ one rounds $\frac{n^2}4$ down.
+Look at the row for 8 posts. There are four steps, and $7+1$ and $5+3$ both make 8. So a step is 4 on the average, and the sum is $4\cdot4$. For each even $n$ there are $\frac n2$ steps, they are $\frac n2$ on the average, and the sum is $\frac n2\cdot\frac n2=\frac{n^2}4$. For an odd $n$ the last step is 2, and one post is left alone. Then the sum is $\frac{n^2-1}4$, and this is $\frac{n^2}4$ rounded down.
 
 ## One rope too many
 
 The carpenter tied his nine ropes, three posts against three. In his bag there was a tenth. He was sorry for it, and asked what could happen with one small triangle.
 
-Posts 1, 2 and 3 stood on one side and 4, 5 and 6 on the other. All pairs across were taken, so the tenth rope had to join two posts of the same side. He tied it between 1 and 2. But post 4 was a neighbour of both, and post 5, and post 6. So the net got three triangles at once, and not one. Magnus, who had leaned on the new rope to try it, went through all three.
+Posts 1, 2 and 3 stood on one side and 4, 5 and 6 on the other. All pairs across were taken, so the tenth rope had to join two posts of the same side. He tied it between 1 and 2. But post 4 was a neighbour of both, and post 5, and post 6. So the net got three triangles at once. Magnus, who had leaned on the new rope to try it, went through all three.
 
-![Figure 5. Left nine ropes, three posts against three. Right the tenth rope from 1 to 2. The triangles 1, 2, 4 and 1, 2, 5 and 1, 2, 6 are closed.](figs/05-en.svg)
+![Figure 5. Left the net with the tenth rope from 1 to 2. Right its three triangles, drawn one at a time: 1, 2, 4 and 1, 2, 5 and 1, 2, 6.](figs/05-en.svg)
 
-Is this only bad luck with this one net? With ten ropes one could begin in some other way. Oliver bet that a clever person gets by with a single triangle. The count at the two ends can answer this too, if one does it for every rope and adds. At a rope whose ends have together 7 ropes, at least one neighbour is counted twice. If they have 8, at least two are, and so on: what is beyond six gives a number of common neighbours. In the carpenter's net it looks like this:
+Is this only bad luck with this one net? With ten ropes one could begin in some other way. Oliver bet that a clever person gets by with a single triangle. The count at the two ends can answer this too, if one does it for every rope and adds. At a rope whose ends have together 7 ropes, at least one neighbour is counted twice. If they have 8, at least two are, and so on. There are at least as many common neighbours as the sum goes beyond six. In the carpenter's net it looks like this:
 
 | Ropes | Ropes at the two ends | Beyond six | Common neighbours |
 |---|:-:|:-:|:-:|
@@ -94,17 +94,17 @@ Is this only bad luck with this one net? With ten ropes one could begin in some 
 
 Each common neighbour is a triangle on this rope. Each triangle has three ropes, so the last column counts it three times: $9=3\cdot3$ triangles.
 
-And now any net with ten ropes. What do we get if we add the numbers at both ends, over all ropes? A post with $d$ ropes brings its number $d$ once for each of its ropes, so it brings $d\cdot d$ in all. The ten ropes have 20 ends, and these are shared among six posts. The squares add up to the least if the ends are shared as equally as possible: if one post has two or more ropes than another, move one end over, and the sum of the squares gets smaller. (Here one thinks of the numbers only. From 5 and 3 to 4 and 4 the sum goes from $25+9=34$ to $16+16=32$.) The most equal way is 4, 4, 3, 3, 3, 3, and this gives
+And now any net with ten ropes. Do the same for each rope: add the numbers at its two ends. Then add the ten results. What do we get? A post with $d$ ropes brings its number $d$ once for each of its ropes, so it brings $d\cdot d$ in all. The ten ropes have 20 ends, and these are shared among six posts. The squares add up to the least if the ends are shared as equally as possible: if one post has two or more ropes than another, move one end over, and the sum of the squares gets smaller. (Here one thinks of the numbers only. From 5 and 3 to 4 and 4 the sum goes from $25+9=34$ to $16+16=32$.) The most equal way is 4, 4, 3, 3, 3, 3, and this gives
 
 $$16+16+9+9+9+9=68.$$
 
-Ten times six is 60. So at least $68-60=8$ is beyond six in each net with ten ropes. Triangles counted three times make at least 8, so there are at least 3 triangles, as two would make only 6. Oliver looked for a hole in it until the water was hot.
+Ten times six is 60. So in each net with ten ropes the third column of such a table adds up to at least $68-60=8$. (A rope whose ends have only 5 together enters it with $-1$. This does no harm: it has at least 0 common neighbours, and 0 is more than $-1$.) So the last column adds up to at least 8 as well. It counts each triangle three times. Two triangles would make only 6, so there are at least 3. Oliver looked for a hole in it until the water was hot.
 
 ## When the count is silent
 
 One can use this when something has many joined pairs and the question is about three that are all joined to each other. Do not look for the three. Take one joined pair and add the neighbours at both ends. If there are more than there are places, a triangle is there.
 
-With nine ropes or fewer the count is silent. The most equal way is then 3 ropes at each post, the squares make $6\cdot9=54$, and nine times six is 54 as well. Nothing is left over, and both can happen. Three against three has no triangle. But one can also take two triangles and join them by three ropes. That makes nine ropes too, three at each post, and two triangles. If a net has few ropes, one has to look at it.
+If one knows only that there are nine ropes, the count is silent. With 3 ropes at each post the squares make $6\cdot9=54$, and nine times six is 54 as well. Nothing is left over, and both can happen. Three against three has no triangle. But one can also take two triangles and join them by three ropes. That makes nine ropes too, three at each post, and two triangles. So one has to look at the net. If one rope has 4 ropes at one end and 3 at the other, the count speaks again.
 
 ![Figure 6. Nine ropes and three at each post, twice. Left there is no triangle, right there are two.](figs/06-en.svg)
 
@@ -138,9 +138,9 @@ Magnus was given a chair and the tenth rope to sit on. The carpenter packed up a
 >
 > **Reason:** take the two ends of an edge away, and at most $n-1$ edges go with them. Then $n-2$ vertices are left, and one goes on in the same way.
 >
-> **More edges:** with $m$ edges there are at least $\dfrac{m(4m-n^2)}{3n}$ triangles.
+> **More edges:** with $m$ edges there are at least $\dfrac{m(4m-n^2)}{3n}$ triangles. If $m\le\frac{n^2}4$, this number is zero or less and says nothing.
 
-Here $\deg u$ is the number of ropes at $u$. The last line is the count of the tale with letters. The sum of the squares is at least as large as if each vertex had the same degree $\frac{2m}n$, and that is $n\cdot\bigl(\frac{2m}n\bigr)^2=\frac{4m^2}n$. From this one takes $n$ for each of the $m$ edges, and divides by 3. For $n=6$ and $m=10$ it gives $\frac{10\cdot4}{18}\approx2.2$, so at least 3.
+Here $\deg u$ is the number of ropes at $u$. The last line is the count of the tale with letters. The average degree is $a=\frac{2m}n$, and it need not be a whole number. If one adds $(d-a)^2$ for all degrees $d$, the result is not negative, and it is the sum of the squares $d^2$ less $n\cdot a^2$. So the sum of the squares is at least $n\cdot a^2=\frac{4m^2}n$. From this one takes $n$ for each of the $m$ edges, and divides by 3. For $n=6$ and $m=10$ it gives $\frac{10\cdot4}{18}\approx2.2$, so at least 3.
 
 ## Alice's notebook
 
