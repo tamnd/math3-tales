@@ -1,33 +1,31 @@
-"""The seven pictures of A2 1.3: jars and a basket, lists of ones, two bills, stairs of powers, four curves, tails of lists, the road."""
+"""The seven pictures of A2 1.3: jars and a basket, lists of ones, two bills, stairs of powers, tails of lists, the road."""
 from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import ORDER, STAIRS, four, pack
+from sums import ORDER, STAIRS, pack
 
 POWERS = ['1', 'x', 'x²', 'x³', 'x⁴', 'x⁵', 'x⁶', 'x⁷']
 WOOD = '#8a6a45'
 TEXT = {
     'en': dict(
         order='the order', basket='the basket', jars='{} jars', bill='bill', amounts='amounts of', less='less the row above',
-        value='value', mix=['2 of the ones, some e₁, e₂', '−1 of the ones, some e₁'], wanted='the next order',
+        mix=['3 of e₁, −2 of e₂ and 2 of the ones', '4 of e₁ and −1 of the ones'], wanted='the next order',
         road=[('A small basket', 'finitely many jars'), ('One of each', 'then only zeros'), ('Reach all', 'the span'),
               ('One bill only', 'independent'), ('A basis', 'both, and a choice'), ('One more jar?', 'never enough of them')],
         titles=['Eight jars on a shelf with the labels 1, x, x² to x⁷, the shelf goes on. Below a basket with three jars and the amounts 3, −1 and 2, and Oliver beside it',
                 'Four rows of cells. In the first all are full. In the others the first 3, 23 and 43 are full, and the rest is empty',
                 'A basket with 1 + x. On the left a bill with one jar 1 and one jar x, on the right a bill with one jar 1 + x',
                 'A table of rows 1; 1, 1; 1, 1, 1; 1, 1, 1, 1, and beside it the differences, each with a single 1',
-                'Four curves between x = 0 and x = 1: one falls from 1 to 0, two have a hill in the middle, one rises from 0 to 1',
                 'Three rows of numbers: 5, 0, 2, 2, 2, 2, 2; then 3, −1, −1, −1, −1, −1, −1; then 1, 2, 3, 4, 5, 6, 7',
                 'Six steps: a small basket, one of each, reach all, one bill only, a basis, one more jar']),
     'vi': dict(
         order='đơn đặt', basket='cái giỏ', jars='{} lọ', bill='hóa đơn', amounts='lượng của', less='trừ hàng ngay trên',
-        value='giá trị', mix=['2 phần toàn số 1, thêm e₁, e₂', '−1 phần toàn số 1, thêm e₁'], wanted='đơn kế tiếp',
+        mix=['3 phần e₁, −2 phần e₂ và 2 phần lọ toàn số 1', '4 phần e₁ và −1 phần lọ toàn số 1'], wanted='đơn kế tiếp',
         road=[('Giỏ nhỏ xíu', 'hữu hạn lọ'), ('Mỗi thứ một lọ', 'sau đó toàn số 0'), ('Với tới tất cả', 'không gian sinh'),
               ('Chỉ một hóa đơn', 'độc lập tuyến tính'), ('Cơ sở', 'cả hai, và tùy ta chọn'), ('Thêm lọ nữa?', 'chẳng bao giờ đủ')],
         titles=['Tám cái lọ trên kệ, nhãn ghi 1, x, x² tới x⁷, kệ còn kéo dài. Bên dưới là cái giỏ có ba lọ với các lượng 3, −1 và 2, cạnh đó là Oliver',
                 'Bốn hàng ô. Hàng đầu mọi ô đều tô kín. Ở các hàng sau chỉ 3, 23 và 43 ô đầu được tô, phần còn lại để trống',
                 'Cái giỏ đựng 1 + x. Bên trái là hóa đơn gồm một lọ 1 và một lọ x, bên phải là hóa đơn gồm một lọ 1 + x',
                 'Bảng gồm các hàng 1; 1, 1; 1, 1, 1; 1, 1, 1, 1, bên cạnh là các hiệu, mỗi hiệu chỉ có một số 1',
-                'Bốn đường cong giữa x = 0 và x = 1: một đường đi từ 1 xuống 0, hai đường nhô lên ở giữa, một đường đi từ 0 lên 1',
                 'Ba hàng số: 5, 0, 2, 2, 2, 2, 2; rồi 3, −1, −1, −1, −1, −1, −1; rồi 1, 2, 3, 4, 5, 6, 7',
                 'Sáu bước: giỏ nhỏ xíu, mỗi thứ một lọ, với tới tất cả, chỉ một hóa đơn, cơ sở, thêm lọ nữa']),
 }
@@ -115,21 +113,6 @@ def stairs(t, num):
     return s
 
 
-def curves(t, num):
-    s = Sheet(700, 330)
-    p = s.plane(110, 280, 500, (0, 1), (0, 1), unit_y=230, names=('x', t['value']))
-    for k in range(1, 10):
-        s.line(*p(k / 10, 0), *p(k / 10, 1), PALE, 1)
-    s.text(p(.5, 0)[0], 300, num(.5), GREY, size=14)
-    xs = [k / 50 for k in range(51)]
-    names = (('(1 − x)³', .21, .7), ('3x(1 − x)²', .34, .52), ('3x²(1 − x)', .66, .52), ('x³', .87, .8))
-    for k, (name, x, y) in enumerate(names):
-        colour = (BLUE, ORANGE)[k % 2]
-        s.curve([p(x, four(x)[k]) for x in xs], colour, 3)
-        s.text(*p(x, y), name, colour, bold=True)
-    return s
-
-
 def tails(t, num):
     s = Sheet(700, 262)
     size = 7
@@ -152,7 +135,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((shelf, ones, bills, stairs, curves, tails, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((shelf, ones, bills, stairs, tails, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

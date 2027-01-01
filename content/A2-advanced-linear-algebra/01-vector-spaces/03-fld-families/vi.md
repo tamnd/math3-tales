@@ -5,13 +5,13 @@ quote: "Tớ sắp tới nơi rồi. Từ sáng đến giờ lúc nào tớ cũn
 by: "Oliver, đâu đó dọc theo kệ hàng"
 ---
 
-Cái giỏ cho khách của kho to cỡ chiếc mũ đội cho ngựa. Kệ công thức thì không có điểm cuối. Đứng giữa hai sự thật ấy là ông Forsolk, nói đúng ra là ngồi, và ông đã buộc vào quai giỏ một mẩu giấy: *Lọ nào cũng được. Bao nhiêu cũng được. Hữu hạn lọ.*
+Cái giỏ cho khách của kho chỉ đựng được chừng một người xách nổi. Kệ công thức thì không có điểm cuối. Ở giữa hai thứ ấy là ông Forsolk, không đứng mà ngồi, và ông đã buộc vào quai giỏ một mẩu giấy: *Lấy lọ nào cũng được. Mỗi lọ bao nhiêu cũng được. Nhưng chỉ hữu hạn lọ.*
 
-Bởi ông không trữ công thức pha sẵn. Ai mà đoán được khách sẽ đặt gì? Trên kệ là những cái lọ, lọ nọ sau lọ kia, hết tầm đèn vẫn còn, nhãn ghi $1$, $x$, $x^2$, $x^3$ và cứ thế. Khách mang đơn đến, lấy ở vài lọ phần mình cần rồi về nhà tự pha. Mỗi đơn là một công thức như ở truyện 1.2, tức là một đa thức: các số nhân với lũy thừa của $x$, cộng lại. Các số lấy trong một trường đã thống nhất, ở đây là các phân số, và lượng lấy có thể là số âm.
+Ông có trữ công thức pha sẵn đâu. Ai mà đoán được khách sẽ đặt gì? Trên kệ là những cái lọ, lọ nọ sau lọ kia, hết tầm đèn vẫn còn, nhãn ghi $1$, $x$, $x^2$, $x^3$ và cứ thế. Khách mang đơn đến, lấy ở vài lọ phần mình cần rồi về nhà tự pha. Mỗi đơn là một công thức như ở truyện 1.2, tức là một đa thức: các số nhân với lũy thừa của $x$, cộng lại. Các số lấy trong một trường đã thống nhất, ở đây là các số hữu tỉ, và lượng lấy có thể là số âm.
 
 ![Hình 1. Dãy lọ trên kệ và cái giỏ cho đơn 3 − x + 2x⁴. Lọ thứ nhất lấy 3, lọ thứ hai lấy −1, lọ thứ năm lấy 2. Mọi lọ khác ở lại trên kệ.](figs/01-vi.svg)
 
-Đơn $3-x+2x^4$ cần ba lọ. Đơn có một nghìn hạng tử cần một nghìn lọ, giỏ ấy nặng thật, nhưng vẫn là một cái giỏ. Vậy là kệ làm tròn việc: công thức nào cũng có một lũy thừa cao nhất, và sau lũy thừa ấy không phải đụng tới lọ nào nữa.
+Đơn $3-x+2x^4$ cần ba lọ. Đơn có một nghìn hạng tử cần một nghìn lọ, giỏ ấy nặng thật, nhưng vẫn là một cái giỏ. Vậy là những lọ này đủ dùng: công thức nào cũng có một lũy thừa cao nhất, và sau lũy thừa ấy không phải đụng tới lọ nào nữa.
 
 Rồi có người đem đến một đơn cho kệ bên cạnh, trông như đơn dễ nhất trong ngày. Liệu cái giỏ ấy có đủ cho cả đơn này không?
 
@@ -31,17 +31,17 @@ Lúc Oliver quay về, cậu có 23 lọ và không nhấc thêm được lọ n
 **Mỗi thứ một lọ**
 
 | Đi qua từng lọ, từng hàng,
-| Mỗi nơi một chiếc, nhẹ nhàng bỏ vô.
-| Hai mươi ba lọ lô nhô,
-| Ngó sau lọ cuối, cơ đồ: toàn không.
+| Mỗi nơi một lọ, khẽ khàng lấy ra.
+| Đếm hai mươi lọ thêm ba,
+| Phía sau lọ cuối vẫn là số không.
 |
-| Cắn răng đi nốt một vòng,
-| Hai mươi số một chất chồng dài thêm.
-| Phía sau, một dải êm đềm,
-| Số không xếp lớp, ngày đêm vẫn chờ.
+| Lại đi, lọ nặng chất chồng,
+| Hai mươi số một thẳng dòng thêm ngay.
+| Ngó sau lọ cuối, ô hay,
+| Số không nguyên đó, vẫn bày như xưa.
 :::
 
-Cậu chẳng sắp tới nơi chút nào. Với 23 lọ, có vô số chỗ sai, và với 43 lọ, số chỗ sai vẫn vô tận như thế. Lỗi không phải ở cánh tay. Một cái giỏ đựng hữu hạn lọ, nên có một lọ đứng xa nhất trên kệ, và sau vị trí của lọ ấy, thứ pha ra chỉ còn số 0. Dùng những lọ này, ta lấy được đúng những dãy số kết thúc bằng toàn số 0.
+Với 23 lọ, có vô số chỗ sai, và với 43 lọ, số chỗ sai vẫn vô tận như thế. Tay khỏe hơn cũng chẳng ích gì. Một cái giỏ đựng hữu hạn lọ, nên có một lọ đứng xa nhất trên kệ, và sau vị trí của lọ ấy, thứ pha ra chỉ còn số 0. Dùng những lọ này, ta lấy được đúng những dãy số kết thúc bằng toàn số 0.
 
 Mà đó lại là người quen. Cứ viết lần lượt các lượng trong một công thức ra, ta được đúng một dãy số như thế.
 
@@ -51,9 +51,9 @@ Mà đó lại là người quen. Cứ viết lần lượt các lượng trong 
 | $1+x$ | $(1,1,0,0,0,0,0,\dots)$ |
 | không có công thức nào | $(1,1,1,1,1,1,1,\dots)$ |
 
-Sao không cho phép giỏ đựng vô hạn lọ? Ở những phần khác của toán học, người ta có cộng vô hạn thứ thật. Nhưng khi ấy phải nói rõ thế nào là một tổng tiến mỗi lúc một gần tới cái gì, mà muốn vậy phải có thước đo. Tám điều luật của truyện 1.2 không có thước. Chúng biết cộng hai thứ, vậy là cộng được ba thứ, vậy là cộng được một nghìn thứ.
+Sao không cho phép giỏ đựng vô hạn lọ? Ở những phần khác của toán học, người ta có cộng vô hạn thứ thật. Nhưng khi ấy phải nói rõ thế nào là một tổng ngày càng gần tới một vector nào đó, mà muốn vậy thì phải đo được khoảng cách. Tám điều luật của truyện 1.2 không nói gì về khoảng cách. Theo những luật ấy, ta cộng được hai thứ, rồi thêm thứ ba, và cứ thế cộng được hữu hạn thứ, bao nhiêu cũng được.
 
-Việc mà một cái giỏ làm được có tên riêng. **Tổ hợp tuyến tính** của một số vector là tổng của hữu hạn vector trong đó, mỗi vector nhân với một số của trường. Tất cả những gì pha được từ một họ các lọ gọi là **không gian sinh** bởi họ ấy.
+Những gì pha được trong một cái giỏ có tên riêng. **Tổ hợp tuyến tính** của một số vector là tổng của hữu hạn vector trong đó, mỗi vector nhân với một số của trường. Những số ấy, tức là các lượng lấy ở mỗi lọ, gọi là **hệ số**. Tất cả những gì pha được từ một họ các lọ gọi là **không gian sinh** bởi họ ấy. Nếu pha được mọi thứ trên kệ, ta nói họ ấy **sinh ra** cả không gian, và gọi đó là một **hệ sinh**.
 
 ## Một món hàng, hai hóa đơn
 
@@ -61,9 +61,9 @@ Với mỗi giỏ, ông Forsolk viết một hóa đơn, ghi lấy bao nhiêu �
 
 ![Hình 3. Cùng một thứ pha ra là 1 + x mà có hai hóa đơn. Đó là vì lọ thứ ba pha được từ hai lọ kia.](figs/03-vi.svg)
 
-Một họ vector là **độc lập tuyến tính** nếu thứ gì pha được từ họ ấy cũng chỉ có một hóa đơn. Muốn thử, chỉ cần xét riêng $\mathbf 0$. Nếu một món nào đó có hai hóa đơn khác nhau, hãy lấy hóa đơn này trừ hóa đơn kia. Còn lại là một hóa đơn có lượng khác 0, thế mà pha ra lại được $\mathbf 0$. Vậy một họ là độc lập tuyến tính khi và chỉ khi $\mathbf 0$ chỉ có một hóa đơn duy nhất là giỏ không. Với ba lọ của người phụ việc thì còn hóa đơn nữa: 1 phần lọ $1$, 1 phần lọ $x$ và $-1$ phần lọ $1+x$. Cùng một lọ bày hai lần cũng bị tính là lặp, vì khi ấy lấy ở lọ nào trong hai lọ cũng như nhau.
+Một họ vector là **độc lập tuyến tính** nếu thứ gì pha được từ họ ấy cũng chỉ có một hóa đơn. Muốn thử, chỉ cần xét riêng $\mathbf 0$. Nếu một món nào đó có hai hóa đơn khác nhau, hãy lấy hóa đơn này trừ hóa đơn kia. Còn lại là một hóa đơn có lượng khác 0, thế mà pha ra lại được $\mathbf 0$. Vậy một họ là độc lập tuyến tính khi và chỉ khi $\mathbf 0$ chỉ có một hóa đơn duy nhất là giỏ không. Với ba lọ của người phụ việc thì còn hóa đơn nữa: 1 phần lọ $1$, 1 phần lọ $x$ và $-1$ phần lọ $1+x$. Bày hai lần cùng một lọ cũng làm mất tính độc lập: lấy 1 phần ở lọ này và $-1$ phần ở lọ kia là ra $\mathbf 0$.
 
-Một họ độc lập tuyến tính mà không gian sinh là cả không gian thì gọi là một **cơ sở**. Khi ấy mỗi thứ trên kệ đều đóng gói được, và chỉ theo một cách. Ở tập A1, một cơ sở có hai hoặc ba phần tử. Bây giờ có thể có vô hạn phần tử, nhưng mỗi đơn hàng chỉ dùng tới vài phần tử.
+Một họ vừa độc lập tuyến tính vừa sinh ra cả không gian thì gọi là một **cơ sở**. Khi ấy mỗi thứ trên kệ đều đóng gói được, và chỉ theo một cách. Ở tập A1, một cơ sở có hai hoặc ba phần tử. Bây giờ có thể có vô hạn phần tử, nhưng mỗi đơn hàng chỉ dùng tới vài phần tử.
 
 | Các lọ cho kệ công thức | Đơn nào cũng pha được? | Chỉ một hóa đơn? | Cơ sở? |
 |---|---|---|---|
@@ -73,13 +73,11 @@ Một họ độc lập tuyến tính mà không gian sinh là cả không gian 
 | $1,\ x,\ x^2,\dots$ và thêm $1+x$ | có | không | không |
 | $1,\ 1+x,\ 1+x+x^2,\dots$ | có | có | có |
 
-Dòng cuối làm ta ngạc nhiên. Trừ lọ đầu tiên, chẳng lọ nào là một lũy thừa đứng riêng. Nhưng lấy lọ thứ ba trừ lọ thứ hai thì được $x^2$, và cứ thế, mỗi lũy thừa hiện ra khi lấy một lọ trừ đi lọ đứng ngay trước. Hóa đơn cũng chỉ có một: lọ lớn nhất trong giỏ có một lũy thừa mà các lọ khác không có, nên không gì khử đi được.
+Dòng cuối mới lạ. Trừ lọ đầu tiên, chẳng lọ nào là một lũy thừa đứng riêng. Nhưng lấy lọ thứ ba trừ lọ thứ hai thì được $x^2$, và cứ thế, mỗi lũy thừa hiện ra khi lấy một lọ trừ đi lọ đứng ngay trước. Hóa đơn cũng chỉ có một: lọ lớn nhất trong giỏ có một lũy thừa mà các lọ khác không có, nên không gì khử đi được.
 
 ![Hình 4. Các lọ 1, 1 + x, 1 + x + x², ... viết thành hàng ghi lượng. Lấy một hàng trừ hàng ngay trên thì còn đúng một lũy thừa.](figs/04-vi.svg)
 
-Vậy cơ sở là thứ ta chọn. Đó không chỉ là trò chơi. Nhiều chữ cái bạn đọc trên trang in được vẽ từ những công thức có lũy thừa tới $x^3$. Dùng bốn lọ $1,x,x^2,x^3$ cũng được. Nhưng các chương trình vẽ chữ thích bốn lọ khác hơn, vì lượng của chúng có thể kéo như kéo bốn góc của một tấm lưới.
-
-![Hình 5. Bốn lọ khác cho các công thức có lũy thừa tới x³: giá trị của chúng khi x đi từ 0 đến 1. Tại mỗi x, bốn giá trị cộng lại bằng 1.](figs/05-vi.svg)
+Vậy cơ sở là thứ ta chọn. Không gian vẫn thế, chỉ hóa đơn thay đổi: với các lọ ở dòng đầu của bảng, $x^2$ cần một lọ, còn với các lọ ở dòng cuối thì cần hai lọ, 1 phần lọ $1+x+x^2$ và $-1$ phần lọ $1+x$.
 
 ## Thêm một lọ nữa có đủ không?
 
@@ -87,29 +85,29 @@ Kệ công thức có thể chỉ cần hữu hạn lọ không? Giả sử có 
 
 Còn kệ kia, kệ chứa mọi dãy số vô tận? Oliver có một kế. Nếu $(1,1,1,\dots)$ không pha được thì cứ đặt luôn dãy số ấy lên kệ thành một lọ. Alice pha thử vài giỏ với lọ ấy. Bây giờ dãy số có thể kết thúc bằng toàn số 5, hoặc toàn một phần hai, nhưng sau một vị trí nào đó, dãy số nào cũng chỉ lặp lại một số. Người khách kế tiếp đặt $(1,2,3,4,\dots)$, và cậu đứng ngẩn ra.
 
-![Hình 6. Thêm lọ toàn số 1, thứ pha ra vẫn không đổi kể từ một vị trí nào đó. Dãy số 1, 2, 3, 4, ... thì không bao giờ như vậy.](figs/06-vi.svg)
+![Hình 5. Thêm lọ toàn số 1, thứ pha ra vẫn không đổi kể từ một vị trí nào đó. Dãy số 1, 2, 3, 4, ... thì không bao giờ như vậy.](figs/05-vi.svg)
 
-Cứ đặt cả dãy số này lên kệ. Khi ấy khách lại hỏi mua $(1,4,9,16,\dots)$. Nếu cho phép có lọ số 1, lọ số 2, lọ số 3, cứ thế mãi không hết, thì chuyện này có hồi kết không? Khi lượng là phân số, ta trả lời được là không. Có đếm được lọ thì cũng chỉ có đếm được giỏ: có thể đánh số tất cả các giỏ. Nhưng các dãy số vô tận thì không liệt kê hết thành dòng 1, dòng 2, dòng 3 được, dù chỉ xét những dãy số gồm toàn 0 và 1. Tập F1 đã chỉ ra điều này ở chương về tập vô hạn: đưa ra bảng liệt kê nào, ta cũng viết được một dãy số khác dòng thứ nhất ở vị trí thứ nhất, khác dòng thứ hai ở vị trí thứ hai, và cứ thế, nên không có mặt trong bảng. Vậy có khéo chọn đến mấy, những lọ đánh số được cũng không phục vụ nổi kệ này.
+Cứ đặt cả dãy số này lên kệ. Khi ấy khách lại hỏi mua $(1,4,9,16,\dots)$. Nếu cho phép có lọ số 1, lọ số 2, lọ số 3, cứ thế mãi không hết, thì chuyện này có hồi kết không? Khi lượng là số hữu tỉ, ta trả lời được là không, vì lúc ấy có thể đánh số tất cả các giỏ. Trước hết là những giỏ chỉ dùng lọ số 1, với lượng $-1$, 0 hoặc 1. Kế đó là những giỏ dùng lọ số 1 và số 2, với lượng là những phân số có tử và mẫu không quá 2, tức là 7 lượng và $7\cdot7=49$ giỏ. Rồi tới các lọ từ số 1 đến số 3 với tử và mẫu không quá 3, và cứ thế. Mỗi bước chỉ có hữu hạn giỏ, và giỏ nào rồi cũng tới lượt. Nhưng các dãy số vô tận thì không liệt kê hết thành dòng 1, dòng 2, dòng 3 được, dù chỉ xét những dãy số gồm toàn 0 và 1. Tập F1 đã chỉ ra điều này ở chương về tập vô hạn: đưa ra bảng liệt kê nào, ta cũng viết được một dãy số khác dòng thứ nhất ở vị trí thứ nhất, khác dòng thứ hai ở vị trí thứ hai, và cứ thế, nên không có mặt trong bảng. Vậy khi lượng là số hữu tỉ, một dãy lọ đánh số được không đủ cho kệ này, dù khéo chọn đến mấy. (Khi lượng là số thực thì điều này vẫn đúng. Nhưng số thực không đánh số hết được, nên phải chứng minh cách khác, và ta không làm ở đây.)
 
 ## Con đường đã đi
 
-![Hình 7. Con đường của truyện này. Hai câu hỏi về cơ sở có câu trả lời khác nhau khi các lọ khác nhau.](figs/07-vi.svg)
+![Hình 6. Con đường của truyện này. Hai câu hỏi về cơ sở có câu trả lời khác nhau khi các lọ khác nhau.](figs/06-vi.svg)
 
 ::: {.verse}
 **Luật của cái giỏ**
 
-| Cơ sở lo hai việc.
-| Một: đơn nào cũng pha.
-| Hai: món nào cũng chỉ
-| Một hóa đơn viết ra.
+| Cơ sở lo hai việc:
+| Pha mọi đơn ngắn, dài,
+| Mà món nào cũng chỉ
+| Một hóa đơn, không hai.
 |
 | Kệ dài không thấy cuối,
-| Đơn nào cũng nhẹ tay.
+| Mỗi đơn chẳng là bao.
 | Đếm, trả tiền, xách giỏ,
-| Kệ còn đứng chờ đây.
+| Kệ không vơi chút nào.
 :::
 
-Oliver trả 43 cái lọ về đúng chỗ, mất đến tận bữa tối. Ông Forsolk lấy ra một tấm thẻ trắng cho kệ chứa mọi dãy số vô tận. Trên tấm thẻ như thế, ông vẫn ghi tên các lọ. Lần này cây bút cứ dừng giữa chừng. Những lọ đánh số được là chưa đủ. Liệu kệ này có cơ sở không?
+Oliver trả 43 cái lọ về đúng chỗ, mất đến tận bữa tối. Ông Forsolk lấy ra một tấm thẻ trắng cho kệ chứa mọi dãy số vô tận. Trên tấm thẻ như thế, ông vẫn ghi tên các lọ. Lần này cây bút cứ dừng giữa chừng. Một dãy lọ đánh số được là chưa đủ. Liệu kệ này có cơ sở không?
 
 ## Bí mật toán học
 
@@ -151,6 +149,6 @@ Cách đọc các ký hiệu: $v_{i_1}$ là phần tử đầu tiên được l�
 
 ## Ghi chú lịch sử
 
-**Tính toán với cái chưa biết.** Al-Samawal lớn lên ở Baghdad vào thế kỷ 12 và bắt đầu học toán khi khoảng mười ba tuổi. Trong cuốn al-Bahir, ông làm việc với $x$, $x^2$, $x^3$ và các lũy thừa tiếp theo, cả với các lũy thừa của một chia cho $x$. Ông cộng, trừ, nhân, chia những biểu thức ấy. Ông viết rằng ta có thể tính trên những cái chưa biết bằng mọi công cụ của số học, hệt như người làm số học tính trên những số đã biết. Ông cũng tính với số 0 và số âm. Theo ông, lấy một lượng dương ra khỏi một lũy thừa trống thì còn lại chính lượng ấy, nhưng âm. Đó chính là kệ hàng của ông Forsolk: mỗi lọ một lượng.
+**Tính toán với cái chưa biết.** Al-Samawal lớn lên ở Baghdad vào thế kỷ 12 và bắt đầu học toán khi khoảng mười ba tuổi. Trong cuốn al-Bahir, ông làm việc với $x$, $x^2$, $x^3$ và các lũy thừa tiếp theo, cả với các lũy thừa của một chia cho $x$. Ông cộng, trừ, nhân, chia những biểu thức ấy. Ông viết rằng ta có thể tính trên những cái chưa biết bằng mọi công cụ của số học, hệt như người làm số học tính trên những số đã biết. Ông cũng tính với số 0 và số âm. Theo ông, lấy một lượng dương ra khỏi một lũy thừa trống thì còn lại chính lượng ấy, nhưng âm.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Ibn Yahya al-Maghribi Al-Samawal", MacTutor, University of St Andrews.*

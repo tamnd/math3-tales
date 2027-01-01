@@ -1,7 +1,6 @@
 """The numbers of the tale "An Endless Shelf and a Small Basket": baskets of jars, two bills for one thing, tails of lists."""
 from fractions import Fraction
 from itertools import product
-from math import comb
 
 ORDER = (3, -1, 0, 0, 2)          # 3 - x + 2x⁴ as the list of its amounts
 STAIRS = [(1,) * (k + 1) for k in range(6)]   # 1, 1 + x, 1 + x + x², ...
@@ -15,11 +14,6 @@ def pack(amounts, jars):
 
 def single(k, size):
     return tuple(int(i == k) for i in range(size))
-
-
-def four(x):
-    """The four recipes with highest power 3 from which programs draw letters."""
-    return [comb(3, k) * x ** k * (1 - x) ** (3 - k) for k in range(4)]
 
 
 def rank(rows):
@@ -49,10 +43,10 @@ if __name__ == '__main__':
     for amounts in product(range(-2, 3), repeat=4):
         tail = pack(amounts, [single(0, 9), single(1, 9), single(2, 9), (1,) * 9])[3:]
         assert len(set(tail)) == 1
-    cubes = [(1, -3, 3, -1), (0, 3, -6, 3), (0, 0, 3, -3), (0, 0, 0, 1)]
-    assert rank(cubes) == 4 and pack((1,) * 4, cubes) == (1, 0, 0, 0)
-    for x in (Fraction(1, 3), Fraction(4, 5)):
-        assert four(x) == [sum(a * x ** k for k, a in enumerate(c)) for c in cubes] and sum(four(x)) == 1
+    # the numbering of the baskets: step n takes the jars 1 to n and fractions with numerator and denominator at most n
+    steps = [{Fraction(p, q) for p in range(-n, n + 1) for q in range(1, n + 1)} for n in (1, 2)]
+    assert sorted(steps[0]) == [-1, 0, 1] and len(steps[1]) == 7 and len(list(product(steps[1], repeat=2))) == 49
+    assert pack((1, -1), [(1, 1, 1), (1, 1)]) == (0, 0, 1)                            # the two bills of x² with the last row
     # the questions at the end
     assert pack((1, 2, 4), [(1,), (1, 1), (1, 1, 1)]) == (7, 6, 4)
     assert pack((1, 1, -1), [(1, -1), (0, 1, -1), (1, 0, -1)]) == (0, 0, 0)
