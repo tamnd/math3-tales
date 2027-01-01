@@ -7,11 +7,11 @@ import sys
 from pathlib import Path
 
 import kit
-from market import CREAM, DARK, INK, RUST, cloth, guest, hall, table
+from market import CREAM, DARK, INK, RUST, cloth, guest, hall
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from turning import above  # noqa: E402
+from turning import above, round_table  # noqa: E402
 
 N = 10
 CELLS = {(r, c): r * c for r in range(1, N + 1) for c in range(1, N + 1)}
@@ -28,11 +28,11 @@ HOME = 5
 
 TEXT = {
     'en': dict(all='A cloth from above with ten rows of ten squares, and in each square a product; Alice, Oliver and Mina stand round it', pairs='The same cloth with a dotted line from the top left corner to the bottom right corner; the squares with 15, 28 and 54 have a colour on both sides of the line',
-               fold='The lower left corner of the cloth has been lifted over the line, and its coloured squares come down on the coloured squares of the same number', crease='The open cloth; the ten squares through which the crease runs are coloured', left='The ten squares on the crease and the forty-five squares on one side of it have a colour, and the other side is pale',
-               shawl='In the hall Mina wears the folded cloth round her shoulders, and Oliver and Alice stand beside the bare table with the cat', home='A sheet of paper with five rows of five squares, two rows of numbers already written, and a dotted line from corner to corner'),
+               fold='The lower left corner of the cloth has been lifted over the line, and three coloured squares with 15, 28 and 54 come over with it', crease='The open cloth; the ten squares through which the crease runs are coloured', left='The ten squares on the crease and the forty-five squares on one side of it have a colour, and the other side is pale',
+               shawl='In the hall Mina wears the folded cloth round her shoulders, and Oliver and Alice stand beside the bare round table with the cat', home='A sheet of paper with five rows of five squares, two rows of numbers already written, and a dotted line from corner to corner'),
     'vi': dict(all='Chiếc khăn nhìn từ trên xuống, có mười hàng, mỗi hàng mười ô, mỗi ô một tích; Alice, Oliver và bà Mina đứng quanh', pairs='Vẫn chiếc khăn ấy, có đường chấm từ góc trên bên trái xuống góc dưới bên phải; các ô số 15, 28 và 54 được tô màu ở cả hai phía',
-               fold='Góc dưới bên trái của khăn được nhấc qua đường chấm, các ô màu úp xuống những ô cùng màu cùng số', crease='Chiếc khăn mở ra; mười ô có nếp gấp chạy qua được tô màu', left='Mười ô trên nếp gấp và bốn mươi lăm ô ở một phía được tô màu, phía kia để nhạt',
-               shawl='Trong chợ, bà Mina quàng chiếc khăn đã gấp lên vai, Oliver và Alice đứng cạnh chiếc bàn trống cùng chú mèo', home='Tờ giấy có năm hàng, mỗi hàng năm ô, hai hàng đầu đã viết số, và một đường chấm nối hai góc'),
+               fold='Góc dưới bên trái của khăn được nhấc qua đường chấm, ba ô màu số 15, 28 và 54 cũng lật theo', crease='Chiếc khăn mở ra; mười ô có nếp gấp chạy qua được tô màu', left='Mười ô trên nếp gấp và bốn mươi lăm ô ở một phía được tô màu, phía kia để nhạt',
+               shawl='Trong chợ, bà Mina quàng chiếc khăn đã gấp lên vai, Oliver và Alice đứng cạnh chiếc bàn tròn đã bỏ khăn cùng chú mèo', home='Tờ giấy có năm hàng, mỗi hàng năm ô, hai hàng đầu đã viết số, và một đường chấm nối hai góc'),
 }
 
 
@@ -84,7 +84,7 @@ def draw(lang, t, num):
     # 3: the corner comes over
     s = Sheet(700, 530)
     cloth(s, '#cfe2e3')
-    woven(s, X, Y, C, both_sides(TWINS), show=PAIRS | CREASE)
+    woven(s, X, Y, C, show=PAIRS | CREASE)                                         # no colour there: the child has to find the place
     s.poly([(X - 1, Y - 1), (X - 9, Y - 1), (X - 9, Y + side + 17), (X + side - 1, Y + side + 17), (X + side - 1, Y + side - 1)], fill='#cfe2e3')
     for i in range(1, N + 1):
         s.text(X - 21, Y + (i - .5) * C + 7, i, '#7a4520', size=19, bold=True)
@@ -127,11 +127,9 @@ def draw(lang, t, num):
     # 6: a cool evening
     s = Sheet(700, 420)
     hall(s, 290)
-    table(s, 250, 384, 300, 96)
-    s.add(kit.cat(206, 288, 1.15, '#26241f'), kit.person('alice', 452, 392, 1.5, 1, 15), kit.person('oliver', 60, 392, 1.5, 1, -62), guest('mina', 586, 392, 1.5, -1, -62, False))
+    round_table(s, 256, 296, 150, flat=.25, high=92)
+    s.add(kit.cat(226, 302, 1.25, '#26241f'), kit.person('alice', 452, 392, 1.5, 1, 15), kit.person('oliver', 60, 392, 1.5, 1, -62), guest('mina', 586, 392, 1.5, -1, -62, False))
     s.path('M552 268 Q586 284 618 262 L640 292 Q600 316 585 372 Q562 312 534 294 Z', fill=BACK, stroke=DARK, width=2.4)
-    for a, b, colour in ((566, 290, '#f2c230'), (588, 306, '#e2604f'), (606, 288, '#5b8fd0')):
-        s.rect(a - 6, b - 6, 12, 12, colour, INK, 1.4)
     s.save('06', lang, t['shawl'])
 
     # 7: at home

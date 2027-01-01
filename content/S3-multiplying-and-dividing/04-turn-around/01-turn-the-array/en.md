@@ -112,7 +112,13 @@ In a multiplication the two numbers may change places, and the product stays the
 3. Take 3 eggs away from 7 eggs. Now turn it round, and take 7 eggs away from 3 eggs. What happens?
 
 ::: {.answers}
-**Answers.** At the table: you have 4 rows of 3 beans, and there are still 12. The peg is at another corner. 1. There are 8 rows of 5, and still 40 eggs. 2. She sees what she saw at the start. Four quarter turns are one full turn, so the red dot is back at its first corner. 3. From 7 eggs you can take 3, and 4 are left. From 3 eggs you cannot take 7. Times can be turned round, and plus can be turned round, but minus cannot.
+**Answers.** At the table: you have 4 rows of 3 beans, and there are still 12. The peg is at another corner.
+
+1. There are 8 rows of 5, and still 40 eggs.
+
+2. She sees what she saw at the start. Four quarter turns are one full turn, so the red dot is back at its first corner.
+
+3. From 7 eggs you can take 3, and 4 are left. From 3 eggs you cannot take 7. Times can be turned round, and plus can be turned round, but minus cannot.
 :::
 
 ## For the grown-up

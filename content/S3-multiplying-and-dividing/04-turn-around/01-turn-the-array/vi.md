@@ -112,7 +112,13 @@ Trong phép nhân, đổi chỗ hai số cho nhau thì tích không đổi: 7 ×
 3. Có 7 quả trứng, em lấy đi 3 quả. Bây giờ đổi ngược lại: có 3 quả trứng, em lấy đi 7 quả. Chuyện gì xảy ra?
 
 ::: {.answers}
-**Trả lời.** Ở bàn của em: có 4 hàng, mỗi hàng 3 hạt, và vẫn là 12 hạt. Chiếc kẹp sang góc khác. 1. Có 8 hàng, mỗi hàng 5 quả, và vẫn là 40 quả. 2. Bà nhìn thấy y như lúc đầu. Bốn lần một phần tư vòng là tròn một vòng, nên chấm đỏ về đúng góc cũ. 3. Có 7 quả, lấy đi 3 quả thì còn 4 quả. Có 3 quả thì không lấy đi 7 quả được. Phép nhân và phép cộng đổi chỗ hai số được, phép trừ thì không.
+**Trả lời.** Ở bàn của em: có 4 hàng, mỗi hàng 3 hạt, và vẫn là 12 hạt. Chiếc kẹp sang góc khác.
+
+1. Có 8 hàng, mỗi hàng 5 quả, và vẫn là 40 quả.
+
+2. Bà nhìn thấy y như lúc đầu. Bốn lần một phần tư vòng là tròn một vòng, nên chấm đỏ về đúng góc cũ.
+
+3. Có 7 quả, lấy đi 3 quả thì còn 4 quả. Có 3 quả thì không lấy đi 7 quả được. Phép nhân và phép cộng đổi chỗ hai số được, phép trừ thì không.
 :::
 
 ## Dành cho người lớn
