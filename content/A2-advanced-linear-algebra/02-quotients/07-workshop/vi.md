@@ -151,9 +151,9 @@ Thí nghiệm 3. Một đồng luôn đủ. Nếu tổng là 6 thì khi lật đ
 
 ## Cánh cửa tiếp theo
 
-Buổi chiều, trước khi đóng lò, bà Gessolk cho hai bạn ngó vào bên trong. Sau cửa lò là một cái sàng, một cái phễu và vô khối bồ hóng. Ở đây hai bạn thấy tận mắt than cứng với than mềm cùng rơi vào một cái phễu, và hiểu vì sao mặt số sau cửa lò không phân biệt nổi chúng. Nó chỉ đếm số xẻng. Sau bước $(1,-1)$, tức là thêm một xẻng than cứng và bớt một xẻng than mềm, kim của nó vẫn đứng ở chỗ cũ.
+Buổi chiều, trước khi đóng lò, bà Gessolk cho hai bạn ngó vào bên trong. Sau cửa lò là một cái sàng, một cái phễu và vô khối bồ hóng. Ở đây hai bạn thấy tận mắt than cứng với than mềm cùng rơi vào một cái phễu, và hiểu vì sao mặt số có ghi chữ "sau cửa lò" không phân biệt nổi chúng. Nó chỉ đếm số xẻng. Sau bước $(1,-1)$, tức là thêm một xẻng than cứng và bớt một xẻng than mềm, kim của nó vẫn đứng ở chỗ cũ.
 
-Rồi cửa lò sập lại, và làn hơi nước đầu tiên bay ra. Đứng bên ngoài thì chỉ còn các mặt số. Alice ghi lại xem với bước ấy mỗi mặt số chỉ gì, kể cả mặt số giờ đã khuất sau cửa lò.
+Rồi cửa lò sập lại, và làn hơi nước đầu tiên bay ra. Đứng bên ngoài thì chỉ còn các mặt số. Alice ghi lại xem với bước ấy mỗi mặt số chỉ gì.
 
 | Mặt số | Nó chỉ gì | Với bước $(1,-1)$ nó chỉ |
 |---|---|---:|

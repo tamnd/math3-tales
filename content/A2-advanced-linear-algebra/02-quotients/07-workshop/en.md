@@ -157,9 +157,9 @@ Experiment 3. One coin is always enough. If the sum is 6, then turning coin 6 ch
 
 ## The next door
 
-In the afternoon Gessolk let the two look into the open boiler before she closed it again. Behind the hatch were a sieve, a funnel and a great deal of soot. Here one could see with one's own eyes how hard and soft coal fell into the same funnel, and why the dial behind the hatch cannot tell them apart. It counts the shovels. After the step $(1,-1)$, one shovel more of the hard coal and one less of the soft, its needle stands where it stood before.
+In the afternoon Gessolk let the two look into the open boiler before she closed it again. Behind the hatch were a sieve, a funnel and a great deal of soot. Here one could see with one's own eyes how hard and soft coal fell into the same funnel, and why the dial with the label "behind the hatch" cannot tell them apart. It counts the shovels. After the step $(1,-1)$, one shovel more of the hard coal and one less of the soft, its needle stands where it stood before.
 
-Then the hatch fell shut, and the first steam came. From the outside there are only the dials on the wall. Alice wrote down what each of them shows of this step, also the one that is now hidden behind the hatch.
+Then the hatch fell shut, and the first steam came. From the outside there are only the dials on the wall. Alice wrote down what each of them shows of this step.
 
 | Dial | What it shows | Of the step $(1,-1)$ it shows |
 |---|---|---:|
