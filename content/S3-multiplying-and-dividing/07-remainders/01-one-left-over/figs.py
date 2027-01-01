@@ -42,10 +42,11 @@ def from_above(s, t, done):
         s.add(*[egg(350 + 46 * (i - (n - 1) / 2), 208 + 50 * (j - (len(rows) - 1) / 2)) for i in range(n)])
 
 
-def helpers(s, look, arm=None):
+def helpers(s, look, arm=None, stern=False):
     """Four helpers behind the table, from left to right: Oliver, Alice, the professor and Pim."""
     arm = arm or {}
-    s.add(kit.person('oliver', 110, 330, 1.45, look['oliver'], arm.get('oliver', -62)), kit.person('alice', 262, 330, 1.45, look['alice'], arm.get('alice', -62)),
+    mouth = lambda g: g.replace('q4 3.5 7 0', 'h7') if stern else g                 # nobody smiles at the last egg
+    s.add(mouth(kit.person('oliver', 110 - (52 if stern else 0), 330, 1.45, look['oliver'], arm.get('oliver', -62))), mouth(kit.person('alice', 262, 330, 1.45, look['alice'], arm.get('alice', -62))),
           kit.person('abel', 432, 330, 1.35, look['abel'], arm.get('abel', -62)), guest('pim', 590, 330, 1.35, look['pim'], arm.get('pim', -62)))
 
 
@@ -60,11 +61,11 @@ def cup(x, y, colour):
 
 
 TEXT = {
-    'en': dict(pim='Pim', abel='Professor Abel', alice='Alice', oliver='Oliver', round='Round {}', more='One more?',
+    'en': dict(pim='Pim', abel='Professor Abel', alice='Alice', oliver='Oliver', round='Round {}', more='One more?', short='Abel',
                p1='Oliver, Alice, Professor Abel and Pim stand behind a table with thirteen eggs', p2='The table from above: one egg on each of four plates, and nine eggs in the middle',
                p3='The table from above: three eggs on each plate, and one egg in the middle', p4='Oliver holds an egg over his own plate, and Alice, the professor and Pim look at it',
                p5='Three rows with an egg for each of the four, and a fourth row with one egg and three empty places', p6='The black cat sits on the table beside one egg, between the four plates', p7='Four cups, and thirteen spoons in a row'),
-    'vi': dict(pim='Ông Pim', abel='Giáo sư Abel', alice='Alice', oliver='Oliver', round='Vòng {}', more='Vòng nữa?',
+    'vi': dict(pim='Ông Pim', abel='Giáo sư Abel', alice='Alice', oliver='Oliver', round='Vòng {}', more='Một vòng nữa?', short='Giáo sư Abel',
                p1='Oliver, Alice, giáo sư Abel và ông Pim đứng sau chiếc bàn có mười ba quả trứng', p2='Mặt bàn nhìn từ trên xuống: bốn đĩa, mỗi đĩa một quả trứng, giữa bàn còn chín quả',
                p3='Mặt bàn nhìn từ trên xuống: mỗi đĩa ba quả trứng, giữa bàn còn một quả', p4='Oliver cầm quả trứng ngay trên đĩa của mình, Alice, giáo sư và ông Pim cùng nhìn',
                p5='Ba hàng, hàng nào cũng đủ trứng cho bốn người, hàng thứ tư có một quả và ba chỗ trống', p6='Chú mèo đen ngồi trên bàn cạnh một quả trứng, giữa bốn chiếc đĩa', p7='Bốn chiếc cốc và mười ba chiếc thìa xếp thành hàng'),
@@ -93,11 +94,11 @@ def draw(lang, t, num):
     # 4: the egg that Oliver gives to himself
     s = Sheet(700, 390)
     hall(s, 340)
-    helpers(s, dict(oliver=1, alice=-1, abel=-1, pim=-1), dict(oliver=0))
+    helpers(s, dict(oliver=1, alice=-1, abel=-1, pim=-1), dict(oliver=0), stern=True)
     table(s, 350, 372, 670, 112)
-    for who, x in zip(('oliver', 'alice', 'abel', 'pim'), (110, 262, 432, 590), strict=True):
+    for who, x in zip(('oliver', 'alice', 'abel', 'pim'), (128, 262, 432, 590), strict=True):
         side_plate(s, x, 262, who, 3)
-    s.add(egg(110 + 1.45 * 41 + 8, 330 - 1.45 * 76 - 18))                            # in the hand of Oliver, whose arm is level
+    s.add(egg(58 + 1.45 * 41 + 8, 330 - 1.45 * 76 - 18))                             # in the hand of Oliver, whose arm is level, over his own plate
     s.add(kit.cat(510, 352, 1.0, look=-1))
     s.save('04', lang, t['p4'])
 
@@ -106,7 +107,7 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 430, CREAM)
     for i, who in enumerate(PEOPLE):
         x = 232 + 124 * i
-        s.text(x, 42, t[who] if who != 'abel' else 'Abel', size=20, bold=True)
+        s.text(x, 42, t[who] if who != 'abel' else t['short'], size=20 if lang == 'en' else 18, bold=True)
         s.line(x - 46, 56, x + 46, 56, RIM[who], 8)
         for j in range(3):
             s.add(egg(x, 112 + 78 * j, 1.15))

@@ -1,8 +1,8 @@
 ---
 title: Quả trứng chẳng về tay ai
 form: 2
-quote: "Ai cũng đếm đến tôi mà chẳng ai lấy tôi. Chưa đêm nào tôi được ngủ yên như thế."
-by: "Quả trứng thứ mười ba"
+quote: "Bốn chiếc đĩa, chẳng cái nào là của tôi. Mà tôi biết đếm đến năm cơ đấy."
+by: "Mèo Euclid, dưới gầm bàn"
 ---
 
 Mười ba quả trứng nằm trên bàn, cả ngày chẳng ai mua.
@@ -19,19 +19,19 @@ Mèo Euclid ngồi dưới gầm bàn. Chẳng ai đưa đĩa cho mèo. Mèo ta 
 
 ![Xong một vòng rồi. Giữa bàn còn mấy quả trứng?](figs/02-vi.svg)
 
-Trước khi đi tiếp, Oliver nhìn vào giữa bàn. *Có đủ cho một vòng nữa không?* Còn chín quả, mà một vòng chỉ cần bốn. Cậu đi một vòng nữa, còn năm quả. *Có đủ cho một vòng nữa không?* Đủ, lại còn dư ra một.
+Trước khi đi tiếp, Oliver nhìn vào giữa bàn. *Có đủ cho một vòng nữa không?* Còn chín quả, mà một vòng chỉ cần bốn. Cậu đi một vòng nữa, còn năm quả. *Có đủ cho một vòng nữa không?* Đủ.
 
-Hết vòng thứ ba, Oliver thấy mình chia trứng giỏi quá. Cậu cầm quả tiếp theo, bước đi luôn. Được hai bước thì cậu đứng sững lại.
+Hết vòng thứ ba, Oliver thấy mình chia trứng giỏi quá. Cậu chưa đánh rơi quả nào. Cậu định đi luôn một vòng nữa, và thò tay vào giữa bàn. Rồi cậu đứng sững lại.
 
 ![Lúc này Oliver thấy gì ở giữa bàn?](figs/03-vi.svg)
 
 Một quả trứng. Bốn chiếc đĩa.
 
-Là em thì em làm thế nào?
+Nếu là em, em sẽ làm gì?
 
-Oliver đưa quả trứng đến đĩa ông Pim. Alice nhìn theo. Cậu đưa sang đĩa Alice. Giáo sư nhìn theo. Cậu cầm quả trứng đi hết một vòng bàn, đứng ở đâu cũng có ba người nhìn.
+Oliver cầm quả trứng lên, đưa đến đĩa ông Pim. Alice nhìn theo. Cậu đưa sang đĩa Alice. Giáo sư nhìn theo. Cậu cầm quả trứng đi hết một vòng bàn, đứng ở đâu cũng có ba người nhìn.
 
-Thế là cậu cho luôn mình.
+Thế là cậu lấy luôn cho mình.
 
 Bây giờ thì ai cũng nhìn chằm chằm. Im đến nỗi nghe được cả một cô gà mái trở mình.
 
@@ -41,13 +41,13 @@ Bây giờ thì ai cũng nhìn chằm chằm. Im đến nỗi nghe được cả
 
 "Bốn ạ." Oliver nhìn xuống tay mình. "Mà cháu chỉ có một."
 
-Cậu đem quả trứng đặt lại giữa bàn. Vòng này không phải bỏ dở. Vòng này chưa hề bắt đầu, vì có đi cũng không tới được tất cả mọi người.
+Cậu đem quả trứng đặt lại giữa bàn. Một quả thì làm sao đủ cho bốn người. Vậy là không có vòng thứ tư.
 
 ![Ba vòng đã đủ. Hàng cuối còn thiếu gì?](figs/05-vi.svg)
 
-Mười ba quả trứng chia cho bốn người: mỗi người ba quả, còn thừa một.
+Mười ba quả trứng chia cho bốn người: mỗi người ba quả, còn thừa một. Trên các đĩa có 12 quả, giữa bàn 1 quả, đủ cả 13.
 
-Đĩa nào cũng đúng rồi. Chỉ có một quả trứng chẳng của riêng ai. Làm gì với quả trứng ấy bây giờ? Alice muốn đem làm bánh, một chiếc bánh cho cả bốn người. Ông Pim bảo cứ để đến sáng mai. Nhưng đêm nay phải có ai trông trứng chứ.
+Bốn chiếc đĩa bằng nhau rồi. Chỉ có một quả trứng chưa có đĩa. Làm gì với quả trứng ấy bây giờ? Alice muốn đem làm bánh, một chiếc bánh cho cả bốn người. Ông Pim bảo cứ để đến sáng mai. Nhưng đêm nay phải có ai trông trứng chứ.
 
 Bịch. Có ai vừa nhảy lên bàn, êm ru.
 
@@ -64,9 +64,9 @@ Không ai nhờ Euclid cả. Mèo ta ngồi cạnh quả trứng, mắt nhìn th
 | Chưa đủ bốn thì không.
 |
 | Quả cuối nằm ở lại,
-| Chẳng về đĩa ai cả.
-| Có mèo ngồi canh cho,
-| Đêm nay đừng lo quá.
+| Một mình giữa mặt bàn.
+| Đừng lo nhé, trứng ơi,
+| Có mèo canh rất ngoan.
 :::
 
 ## Đến lượt em
@@ -83,7 +83,7 @@ Rồi em chia 16 chiếc, hoặc nhà có bao nhiêu thì chia bấy nhiêu. L�
 
 ## Bí mật toán học
 
-> Khi chia từng vòng, ta chỉ bắt đầu một vòng nếu đủ cho tất cả mọi người. Phần không đủ một vòng là phần còn thừa. Phần ấy cũng phải kể đến.
+> Trước mỗi vòng, ta nhìn xem: có đủ cho tất cả mọi người không? Không đủ thì dừng lại. Chỗ còn ở giữa là phần còn thừa.
 
 Ta nói: **13 chia đều cho 4, mỗi phần được 3, còn thừa 1.**
 
@@ -94,19 +94,19 @@ Ta nói: **13 chia đều cho 4, mỗi phần được 3, còn thừa 1.**
 3. Có cách nào dùng quả trứng cuối cùng mà cả bốn người đều thấy công bằng không?
 
 ::: {.answers}
-**Trả lời.** 1. Mỗi bạn 3 củ, còn thừa 1 củ. 2. Chưa xong. Một vòng cần bốn quả, mà giữa bàn còn năm. Cậu đi thêm được một vòng, rồi còn thừa 1 quả. 3. Có, miễn là đừng đưa cho riêng một người. Cả bốn có thể làm một chiếc bánh rồi ăn chung. Nhưng không ai lấy được cả quả mà vẫn bằng những người kia.
+**Trả lời.** 1. Mỗi bạn 3 củ, còn thừa 1 củ. 2. Chưa xong. Một vòng cần bốn quả, mà giữa bàn còn năm. Cậu đi thêm được một vòng, rồi còn thừa 1 quả. 3. Có, miễn là đừng đưa cho riêng một người. Cả bốn có thể làm một chiếc bánh rồi ăn chung. Nhưng ai lấy cả quả thì người ấy nhiều hơn ba người kia. Với 16 chiếc thìa và bốn cốc, mỗi cốc được 4 chiếc, không thừa chiếc nào. Với 3 chiếc thìa và bốn cốc thì chưa đủ nổi một vòng: mỗi cốc được 0 chiếc, còn thừa 3.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Ở chương trước, lần chia nào cũng vừa hết. Lần này thì không, và như thế không phải là sai. Muốn kể đủ câu chuyện phải có hai số: mỗi phần được bao nhiêu, và còn thừa bao nhiêu. Truyện này chia theo từng vòng. Câu hỏi trước mỗi vòng cũng là câu bé sẽ tự hỏi khi học đặt tính chia sau này.
 
-**Khi bé nhầm.** Có thể bé bỏ luôn chiếc thìa cuối vào một cốc nào đó, vì để thìa nằm trơ ra thì kỳ quá. Đừng lấy ra hộ bé. Hãy hỏi: "Các cốc đã bằng nhau chưa?" Nếu bé đã bắt đầu một vòng mà không đi hết được, hãy để bé thu thìa của vòng ấy lại rồi đếm: "Vòng này con cần mấy chiếc?"
+**Khi bé nhầm.** Có thể bé bỏ luôn chiếc thìa cuối vào một cốc nào đó, vì để thìa nằm trơ ra thì kỳ quá. Bạn đừng lấy ra hộ bé. Bạn hỏi: "Các cốc đã bằng nhau chưa?" Nếu bé chia những chiếc cuối mà không đủ cho các cốc, bạn để bé đặt lại chúng vào giữa rồi đếm. Sau đó bạn hỏi: "Vòng này con cần mấy chiếc?"
 
-**Ngày mai.** Trong bữa ăn, nhà mình chia một món không vừa hết: mấy lát bánh mì, mấy quả dâu, những miếng đậu cuối cùng. Cho bé đoán trước xem có thừa không. Phần thừa ra thì làm gì là tùy cả nhà quyết định.
+**Ngày mai.** Trong bữa ăn, nhà mình chia một món không vừa hết: mấy lát bánh mì, mấy quả dâu, những miếng đậu cuối cùng. Bạn cho bé đoán trước xem có thừa không. Phần thừa ra thì làm gì là tùy cả nhà quyết định.
 
 ## Ghi chú lịch sử
 
-**Một tá của người làm bánh là mười ba.** Một tá là 12. Thế mà trong tiếng Anh, mười ba thứ gì đó lại gọi là "một tá của người làm bánh". Ở nước Anh thời Trung cổ, luật định sẵn cả giá lẫn cân nặng của bánh mì. Ổ bánh nhẹ quá có thể làm người làm bánh gặp rắc rối. Người ta kể rằng vì thế cứ bán một tá, họ cho thêm một ổ. Cũng có thể ổ ấy dành cho người bán rong: họ không được bán bánh đắt hơn, nên sống nhờ ổ bánh cho thêm. Chẳng ai biết chắc cách gọi này từ đâu mà có. Dù sao thì ổ thứ mười ba cũng đã về tay một người nào đó.
+**Một tá của người làm bánh là mười ba.** Một tá là 12. Thế mà trong tiếng Anh, mười ba cái gì đó lại gọi là "một tá của người làm bánh". Ở nước Anh thời Trung cổ, luật định sẵn cả giá lẫn cân nặng của bánh mì. Ổ bánh nhẹ quá có thể làm người làm bánh gặp rắc rối. Người ta kể rằng vì thế cứ bán một tá, họ cho thêm một ổ. Cũng có thể ổ ấy dành cho người bán rong: họ không được bán bánh đắt hơn giá đã định, nên sống nhờ ổ bánh cho thêm. Chẳng ai biết chắc cách gọi này từ đâu mà có. Dù sao thì ổ thứ mười ba cũng đã về tay một người nào đó.
 
 *Nguồn: Dave Wilton, "baker's dozen", Wordorigins.org, mở ngày 1 tháng 1 năm 2027.*
