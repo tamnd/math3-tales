@@ -53,7 +53,7 @@ The five tales are the five steps of one graph: collect, draw, let one picture s
 
 - **Scene:** the last question of the year is the fruit for the picnic. Hanno walks over the blackboard. His four prints are one vote.
 - **Play:** votes on a sheet with seven squares in each row. Nine apples do not fit, so the child changes the key to two. The table stands with the answers.
-- **Game for two:** Twenty throws. Each one bets on a number of the die, and both keep the marks. The total is the check.
+- **Game for two:** Twenty throws. Each one bets on one side of the die, and both keep the marks. The total is the check.
 - **To make:** a graph of the sky for the kitchen door, one square each morning.
 - **Notebook:** five small pictures, one for each sentence. The verse says goodbye to the lane.
 - **Next door:** all people of the lane wave. Then comes the long hall with the red roof (S3, the Egg Market): one picture for five eggs, and six pictures. The question stays open.
