@@ -33,7 +33,7 @@ Alice sat down on the doorstep to find one. Oliver already had one. He took the 
 
 ## Why the board must be level
 
-His rule is good. It is called **Fermat's rule**, after Pierre de Fermat, a judge in Toulouse, who hunted for largest and smallest values in the 1630s. And it is easy to see why it is true. A board laid on the ground at one point is the picture of Chapter 4: it touches there and has the slope of the ground in each direction, so for small steps it is as good as the ground. Now let the point be a summit, which means that no place nearby is higher.
+His rule is good. It is called **Fermat's rule**, after Pierre de Fermat, a judge in Toulouse, who hunted for largest and smallest values in the 1630s. Why is it true? A board laid on the ground at one point is the picture of Chapter 4: it touches there and has the slope of the ground in each direction, so for small steps it is as good as the ground. Now let the point be a summit, which means that no place nearby is higher.
 
 ![Figure 2. Three boards, seen from the south, with east to the right. In which of the three pictures can the blue point be a top?](figs/02-en.svg)
 

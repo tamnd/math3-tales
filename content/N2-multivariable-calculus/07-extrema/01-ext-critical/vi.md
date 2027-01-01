@@ -33,7 +33,7 @@ Alice ngồi xuống bậc cửa để nghĩ quy tắc ấy. Oliver thì nghĩ x
 
 ## Vì sao tấm ván phải nằm ngang
 
-Quy tắc của Oliver đúng. Trong sách, đó là **định lý Fermat**, gọi theo tên Pierre de Fermat, một quan tòa ở Toulouse, người đã đi tìm các giá trị lớn nhất và nhỏ nhất từ những năm 1630. Vì sao quy tắc ấy đúng thì cũng dễ thấy. Tấm ván đặt xuống đất tại một điểm chính là hình ảnh ở Chương 4: ván chạm đất ở điểm ấy, và theo hướng nào thì cũng dốc đúng như mặt đất, nên trong những bước ngắn có thể coi ván là đất. Giả sử điểm ấy là đỉnh, nghĩa là quanh đó không có chỗ nào cao hơn.
+Quy tắc của Oliver đúng. Trong sách, đó là **định lý Fermat**, gọi theo tên Pierre de Fermat, một quan tòa ở Toulouse, người đã đi tìm các giá trị lớn nhất và nhỏ nhất từ những năm 1630. Vì sao nó đúng? Tấm ván đặt xuống đất tại một điểm chính là hình ảnh ở Chương 4: ván chạm đất ở điểm ấy, và theo hướng nào thì cũng dốc đúng như mặt đất, nên trong những bước ngắn có thể coi ván là đất. Giả sử điểm ấy là đỉnh, nghĩa là quanh đó không có chỗ nào cao hơn.
 
 ![Hình 2. Ba tấm ván nhìn từ phía nam, hướng đông ở bên phải. Ở hình nào thì chấm xanh có thể là đỉnh?](figs/02-vi.svg)
 
