@@ -81,14 +81,16 @@ if __name__ == '__main__':
     assert eight((1,) * 8) == (1, 1, 0, 0, -1, 1, -1, 0)
     # the puzzles
     assert times([1, 1, 1], [1, 0, 1]) == [1, 1, 2, 1, 1] and times([1, 1, 1], [-1, 1]) == [-1, 0, 0, 1]
-    assert [sum(x ** k for k in (0, 1, 3)) % 2 for x in (0, 1)] == [1, 1] and times([1, 1, 1], [1, 1, 1], 2) == [1, 0, 1, 0, 1]
+    assert times([1, 1, 1], [1, 1, 1]) == [1, 2, 3, 2, 1] and times([1, 1, 1], [1, 1, 1], 2) == [1, 0, 1, 0, 1]
+    assert [(x ** 4 + x ** 2 + 1) % 2 for x in (0, 1)] == [1, 1]
     m = [[0, 1], [-2, 3]]
     ten = [[int(i == j) for j in range(2)] for i in range(2)]
     for _ in range(10):
         ten = mul(ten, m)
     assert ten == [[-1022, 1023], [-2046, 2047]] and silent(fed(m, [1, 2]))
-    ones = [[1] * 3] * 3
-    assert silent(fed(ones, [0, 3])) and not silent(fed(ones, [0])) and go(ones, (1, 1, 1)) == (3, 3, 3)
+    one = [[1, 1, 0], [0, -1, 1], [0, 0, 2]]
+    assert silent(fed(one, [1, -1, 2])) and not any(silent(fed(one, r)) for r in ([1, -1], [1, 2], [-1, 2]))
+    assert silent(fed(mul(one, one), [1, 4])) and not silent(fed(mul(one, one), [1])) and not silent(fed(mul(one, one), [4]))
     two = [[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1], [0, 0, -2, 3]]
     assert silent(fed(two, [1, -1, 2])) and not any(silent(fed(two, r)) for r in ([1, -1], [1, 2], [-1, 2]))
     cut = [[5, 4], [-1, 1]]

@@ -62,7 +62,7 @@ Tales.start('number-eight', (box, lang) => {
     for (let n = from; n < rows.length; n++) row(rows[n], n, 88 + 46 * (n - from));
     svg.replaceChildren(...kids);
     const n = rows.length - 1, now = rows[n], first = rows.findIndex((d, k) => k && same(d, push));
-    let s = vi ? `Nhịp ${n}: ${now.map(v => num(v, 0)).join('; ')}. ` : `Beat ${n}: ${now.map(v => num(v, 0)).join(', ')}. `;
+    let s = vi ? `Nhịp ${n}: ${now.map(v => num(v, 0)).join(', ')}. ` : `Beat ${n}: ${now.map(v => num(v, 0)).join(', ')}. `;
     if (!push.some(Boolean)) s += vi ? 'Mọi mặt số đều là 0. Hãy bấm vào một mặt số để đặt số 1.' : 'All dials show 0. Press a dial to put a 1 on it.';
     else if (first > 0) s += vi ? `Cú đẩy trở lại lần đầu sau ${first} nhịp.` : `The push was back for the first time after ${first} beats.`;
     else if (!now.some(Boolean)) s += vi ? `Im lặng. Cú đẩy này không trở lại nữa.` : 'Silence. This push does not come back.';
