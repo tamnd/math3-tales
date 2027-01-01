@@ -39,7 +39,7 @@ Oliver nhìn số 200, rồi nhìn số 85. Cả hai đều là xăng-ti-mét. X
 
 *Cùng một đơn vị rồi mới tính.*
 
-Ba bác cháu khiêng tấm ván ra chỗ vạch sơn trắng trên bức tường thấp. Cái kệ sẽ hết ở số 85. Từ đó Oliver nhảy đến đầu ván bên kia.
+Ba bác cháu khiêng tấm ván ra chỗ đường sơn trắng trên bức tường thấp. Cái kệ sẽ hết ở số 85. Từ đó Oliver nhảy đến đầu ván bên kia.
 
 ![Phần màu xám để làm kệ. Bước nhảy thứ nhất dài bao nhiêu? Bước nhảy thứ hai dài bao nhiêu?](figs/04-vi.svg)
 
