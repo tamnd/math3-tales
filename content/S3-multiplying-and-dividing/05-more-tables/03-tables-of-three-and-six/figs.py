@@ -61,7 +61,7 @@ TEXT = {
                t4='All eight stools stand. Each one has two brown legs and one pale leg',
                t5='Eight green stools with three legs lie upside down on the eight brown ones. All legs are bare',
                t6='The same stools with a red sock on each leg: 24 legs above, 24 legs below, 48 together',
-               t7='Quin bends her head over a stool and points at it, and the donkey watches',
+               t7='Quin stands beside a stool with three bare legs and points at it, and the donkey watches',
                t8='Eight pieces of paper in a row with two beans each. Three of them have a third bean already'),
     'vi': dict(two='2 × 8 = 16', more='thêm 8', three='3 × 8 = 24', six='6 × 8 = 48',
                t1='Alice ngã ngửa khỏi chiếc ghế hai chân. Bác Quin đứng bên cạnh',
@@ -70,7 +70,7 @@ TEXT = {
                t4='Cả tám chiếc ghế đều đứng. Chiếc nào cũng có hai chân nâu và một chân màu nhạt',
                t5='Tám chiếc ghế xanh ba chân nằm úp trên tám chiếc ghế nâu. Chân ghế chưa đi tất',
                t6='Vẫn những chiếc ghế ấy, chân nào cũng đi tất đỏ: phía trên 24 chân, phía dưới 24 chân, tất cả 48',
-               t7='Bác Quin đứng bên một chiếc ghế, chỉ tay vào nó, con lừa đứng nhìn',
+               t7='Bác Quin đứng bên một chiếc ghế ba chân không đi tất, chỉ tay vào nó, con lừa đứng nhìn',
                t8='Tám mảnh giấy xếp một hàng, mỗi mảnh có hai hạt đậu. Ba mảnh đã có hạt thứ ba'),
 }
 

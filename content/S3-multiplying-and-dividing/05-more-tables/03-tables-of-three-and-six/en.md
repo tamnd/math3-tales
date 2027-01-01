@@ -13,13 +13,13 @@ Quin the carter has made the stool herself. She has made eight of them for the E
 
 Eight times two is sixteen. Sixteen legs, and not one stool stands. They lie on their seats in the yard with their legs in the air.
 
-![Put a finger on each stool. Where could a third leg go?](figs/02-en.svg)
+![Put a finger on each stool. How many legs does it have? Why does it not stand?](figs/02-en.svg)
 
 Quin thinks for a while. Then she says something to her donkey, and Alice hears it. "*One more leg for each.*"
 
 Alice runs to the shed, because she wants to help. One more leg! She finds a long pale one, brings it back, and Quin knocks it in.
 
-Alice sits down, but carefully. The stool stands, and it does not even rock.
+Alice sits down, but carefully. With two legs a stool can tip over to the front or to the back. Now the third leg stops it. The stool stands, and it does not even rock.
 
 "Now there is a seat for everybody," says Oliver. He picks up the stool beside her and sets it on its legs. Then Oliver sits on the ground.
 
@@ -27,15 +27,17 @@ Alice sits down, but carefully. The stool stands, and it does not even rock.
 
 Quin looks at Alice, and she looks at the seven stools that are still lying there. "*One more leg for **each**,*" she says.
 
-How many more legs does that take? And how many legs will there be then? What do *you* think?
+How many new legs do the eight stools need altogether? How many of them must Alice still fetch? And how many legs will there be at the end, old and new?
 
-Alice goes back to the shed. This time she walks along the stools first and touches every one. One leg for this one, and one for this one. Each stool needs one, so she needs as many legs as there are stools: eight.
+Alice walks along the stools and touches every one. One leg for this one, and one for this one. Each stool needs one new leg, so there are as many new legs as stools: eight.
 
-She has brought one already. She comes back with seven under her arm.
+One of them is in its place already. So Alice goes back to the shed and fetches seven.
 
 ![Two brown legs and one pale leg. Is there a stool that has no pale leg?](figs/04-en.svg)
 
 Sixteen legs were there, and eight are new. Sixteen and eight is twenty-four. Eight times three is twenty-four.
+
+*One more for each, and the twos are threes.*
 
 Then Quin opens the shed wide and pushes out the eight old stools, the green ones. They have always had three legs. Not one of them has ever fallen over. Quin does not like to talk about it.
 
@@ -49,7 +51,7 @@ On a wagon, wood knocks against wood, and the donkey cannot bear that. So every 
 
 Oliver holds his hand flat in the air, at the height of the seats. Below his hand there are twenty-four legs. Above it is the same again. Twenty-four and twenty-four is forty-eight. Each pile has six legs, and there are eight piles. Eight times six is forty-eight.
 
-*One more for each makes the twos into threes. The threes, doubled, are the sixes.*
+*Double the threes, and you have the sixes.*
 
 ![Hold your hand in the middle. What is below it, and what is above it?](figs/06-en.svg)
 
@@ -64,7 +66,7 @@ Oliver holds his hand flat in the air, at the height of the seats. Below his han
 | forty-eight socks, and the rattling can stop.
 :::
 
-In the evening Quin is tired. She goes to a brown stool and wants to sit down. But then she stands up again, bends down, and looks below the seat.
+After the feast the stools come home. Forty-eight socks hang on the line to dry, and Quin is tired. She goes to a brown stool and wants to sit down. But then she bends down and looks below the seat.
 
 She points, and she counts aloud to three. After that she sits.
 
@@ -72,7 +74,7 @@ She points, and she counts aloud to three. After that she sits.
 
 ## Now you
 
-You need eight small pieces of paper and some beans or buttons of two colours. If a very small child is at the table, use spoons and forks. An adult keeps count of them.
+You need eight small pieces of paper and some beans or buttons of two colours. If a very small child is at the table, draw dots in two colours instead.
 
 1. Lay the pieces of paper in a row. Each one is a stool. Put two beans on each, for two legs. How many beans are there?
 2. Say how many beans you still need if each stool is to get one more. Then lay them, in the other colour.
@@ -90,11 +92,11 @@ So from 8 × 2 = 16 you get 8 × 3 = 16 + 8 = 24. Double it, and you have 8 × 6
 ## Think about it
 
 1. Five stools have two legs each. How many legs are there? Then each one gets one more. How many are there now?
-2. Somebody says that 8 × 3 is 17. Which stools can one sit on with seventeen legs? How do you know?
+2. Somebody says that 8 × 3 is 17. Suppose there are only seventeen legs for the eight stools. How many of the stools can stand? How do you know?
 3. What if Quin wanted to be quite safe and gave each of the eight brown stools a fourth leg? How many legs would they have?
 
 ::: {.answers}
-**Answers.** *The beans.* 16 beans at first. Eight more are needed, and then there are 24. In the picture five are still missing. Both rows together have 48 legs. 1. First 10, and then 10 and 5, so 15. 2. Only on one. Sixteen legs are two for each stool, and the seventeenth is the third leg of one stool. 3. Eight more, so 24 and 8 are 32. It is also double 16, because four is two doubled.
+**Answers.** *Alice's legs.* Eight new legs altogether, and seven of them she must still fetch. *The beans.* 16 beans at first. Eight more are needed, and then there are 24. In the picture five are still missing. Both rows together have 48 legs. 1. First 10, and then 10 and 5, so 15. 2. Only one. Sixteen legs are two for each stool, and the seventeenth is the third leg of one stool. 3. Eight more, so 24 and 8 are 32. It is also double 16, because four is two doubled.
 :::
 
 ## For the grown-up
@@ -107,6 +109,6 @@ So from 8 × 2 = 16 you get 8 × 3 = 16 + 8 = 24. Double it, and you have 8 × 6
 
 ## History notes
 
-**A stool that is two thousand years old.** In the north of England there was a Roman fort called Vindolanda. People who dig there found the seat of a small wooden stool, forty centimetres long and twenty-five centimetres wide. The legs are gone. The seat had places for three of them, and that was a clever choice. Three feet touch the ground on any floor, even on a bumpy one. A stool with four legs can rock there. So the Romans sat safely a long time before Quin had her plan.
+**A stool that is almost two thousand years old.** In the north of England there was a Roman fort called Vindolanda. People who dig there found the seat of a small wooden stool, forty centimetres long and twenty-five centimetres wide. The legs are gone. The seat had places for three of them, and that was a clever choice. Three feet touch the ground on any floor, even on a bumpy one. A stool with four legs can rock there. We do not know who had the idea. Perhaps it was a Roman who had just sat on the ground.
 
 *Source: The Vindolanda Trust, Milking Stool, vindolanda.com, opened on 1 January 2027.*

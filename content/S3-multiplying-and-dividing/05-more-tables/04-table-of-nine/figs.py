@@ -60,15 +60,15 @@ TEXT = {
                t2='A row of ten nests. The last egg in the row has a blue stripe', t3='Six rows of ten nests, each with an egg. The last egg of each row has a blue stripe',
                t4='Oliver points up at a slate with the number 59. Beside him are the six rows of nests',
                t5='The six rows again with a frame round the last column. Beside them stands 6 times 10 is 60, 60 minus 6 is 54, 6 times 9 is 54',
-               t6='Eight rows of ten nests. Beside the sixth, the seventh and the eighth row stand 54, 63 and 72',
-               t7='Quin holds the egg with the blue stripe, and the donkey watches', t8='Four rows with nine beans and a blue button each'),
+               t6='Eight rows of ten nests, and a red line above the last two. Beside the sixth, the seventh and the eighth row stand 54, 63 and 72, and 72 is on the slate',
+               t7='Quin holds the egg with the blue stripe between her two hands, and the donkey watches', t8='Four rows with nine beans and a blue button each'),
     'vi': dict(ten='10 × 6 = 60', less='60 \u2212 6 = 54', nine='9 × 6 = 54',
                t1='Cô gà mái trắng đứng cạnh ổ. Trong ổ có một quả trứng vằn xanh, hai ổ bên cạnh có trứng thường',
                t2='Một hàng mười ổ. Quả trứng cuối hàng có vằn xanh', t3='Sáu hàng, mỗi hàng mười ổ, ổ nào cũng có một quả trứng. Quả cuối mỗi hàng có vằn xanh',
                t4='Oliver chỉ lên tấm bảng ghi số 59. Bên cạnh là sáu hàng ổ gà',
                t5='Vẫn sáu hàng ấy, cột cuối được khoanh lại. Bên cạnh ghi 10 nhân 6 bằng 60, 60 trừ 6 bằng 54, 9 nhân 6 bằng 54',
-               t6='Tám hàng, mỗi hàng mười ổ. Cạnh hàng thứ sáu, thứ bảy, thứ tám ghi 54, 63 và 72',
-               t7='Bác Quin cầm quả trứng vằn xanh, con lừa đứng nhìn', t8='Bốn hàng, mỗi hàng có chín hạt đậu và một chiếc cúc xanh'),
+               t6='Tám hàng, mỗi hàng mười ổ, có vạch đỏ phía trên hai hàng cuối. Cạnh hàng thứ sáu, thứ bảy, thứ tám ghi 54, 63 và 72, trên bảng cũng ghi 72',
+               t7='Bác Quin ủ quả trứng vằn xanh giữa hai bàn tay, con lừa đứng nhìn', t8='Bốn hàng, mỗi hàng có chín hạt đậu và một chiếc cúc xanh'),
 }
 
 
@@ -116,13 +116,18 @@ def draw(lang, t, num):
         label(s, x + 112, y, str(REAL[row]), 27)
     x, y = at(ROWS, 1)
     s.line(20, y + 25, 530, y + 25, RUST, 3, '9 6')
+    s.add(slate(622, 92, str(REAL[MORE]), .9))
     s.save('06', lang, t['t6'])
 
     s = Sheet(700, 350)
     yard(s, 220)
-    s.add(donkey(500, 330, 1.2, -1), guest('quin', 250, 338, 1.5, 1, 0))
-    a, b = hand('quin', 250, 338, 1.5, 1, 0)
-    s.add(egg(a + 4, b - 14, 1.05, 'china'))
+    s.add(donkey(500, 330, 1.2, -1), guest('quin', 250, 338, 1.5, 1, -48))
+    a, b = hand('quin', 250, 338, 1.5, 1, -48)
+    s.add(egg(a + 3, b - 23, 1.05, 'china'))
+    s.path(f'M262 190 Q{a - 16:.1f} {b - 62:.1f} {a + 2:.1f} {b - 43:.1f}', stroke=CREAM, width=16, opacity=0, extra='stroke-linecap="round"')
+    s.path(f'M262 190 Q{a - 16:.1f} {b - 62:.1f} {a + 2:.1f} {b - 43:.1f}', stroke='#5f7f86', width=12, opacity=0, extra='stroke-linecap="round"')
+    for c in (b - 43, b - 2):
+        s.add(f'<ellipse cx="{a + 3:.1f}" cy="{c:.1f}" rx="11" ry="7" fill="{kit.SKIN}" stroke="#d9a98a" stroke-width="1.5"/>')
     s.save('07', lang, t['t7'])
 
     s = Sheet(700, 210)

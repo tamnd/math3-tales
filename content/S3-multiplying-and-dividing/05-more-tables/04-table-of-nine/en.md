@@ -5,7 +5,7 @@ quote: "It takes its time. The best ones do."
 by: "The white hen"
 ---
 
-The white hen has an egg, and she has been sitting on it since spring. She is proud of it. No other egg in the hen house is so white, so smooth and so cold.
+The white hen has an egg, and she has been sitting on it since spring. She is proud of it. It is whiter and smoother than the other eggs, and it has a blue stripe. There is just one thing that she does not understand. Each time she comes back from the yard, it is cold.
 
 ![Which egg is hers? What is different about it?](figs/01-en.svg)
 
@@ -13,11 +13,11 @@ It is made of china, but nobody has told her. Quin the carter has put it there. 
 
 "*Ten, but one is china*," says Quin to her donkey.
 
-![Nine of these eggs can go into a pan. Which one had better not?](figs/02-en.svg)
+![Nine of these eggs can go into a pan. Which one has to stay in its nest?](figs/02-en.svg)
 
 It is Friday, and the eggs must go to the market. The china eggs stay here, of course. Quin wants to know how many eggs she has to load, and Oliver is to write the number on the slate. Alice will collect them afterwards.
 
-The hens are out in the yard. In the hen house there are six rows, with ten nests in each. There is an egg in every nest.
+The hens have been out in the yard since early morning. In the hen house there are six rows, with ten nests in each. There is an egg in every nest.
 
 ![How many nests are in each row? How many rows are there?](figs/03-en.svg)
 
@@ -45,11 +45,11 @@ Six rows, and so six cold eggs. He takes away six and not one. Sixty less six is
 
 *A nine is a ten that lacks one.*
 
-Then Alice finds two more rows, low down behind the straw. Oliver does not start again from the beginning. He has fifty-four. The seventh row brings ten, and he gives one back: sixty-three. The eighth row brings ten, and he gives one back: seventy-two.
+Then Alice pushes some straw aside and finds two more rows, low down by the floor. Oliver does not start again from the beginning. He has fifty-four. The seventh row brings ten, and he gives one back: sixty-three. The eighth row brings ten, and he gives one back: seventy-two.
 
-"*Ten, but one is china*," he says each time, and puts his cold hand into his pocket.
+"*Ten, but one is china*," he says each time, and puts his cold hand into his pocket. Then he wipes the slate for the last time and writes 72. So many eggs ride to the market, and eight cold ones stay here.
 
-![What does each new row bring? What does it take back?](figs/06-en.svg)
+![The rows below the red line are new. What does each of them bring, and what does he give back?](figs/06-en.svg)
 
 ::: {.verse}
 **Ten, but One**
@@ -62,11 +62,11 @@ Then Alice finds two more rows, low down behind the straw. Oliver does not start
 | Lay one more row, and it brings you nine more.
 :::
 
-While the white hen is out in the yard for her corn, Quin takes the egg with the blue stripe out of her nest. She holds it between her hands for a long time and tells the donkey something. Then she puts it back.
+While the white hen is out in the yard for her corn, Quin takes the egg with the blue stripe out of her nest. She holds it between her two hands for a long time and tells the donkey something. Then she puts it back.
 
 The hen returns and sits down. She sits quite still, and then she stretches her neck.
 
-It is warm. Now it cannot be long.
+Today it is warm. Now it cannot be long.
 
 ![What might Quin be telling the donkey?](figs/07-en.svg)
 
@@ -106,6 +106,6 @@ You need beans and a few buttons or coins. If a very small child is at the table
 
 ## History notes
 
-**An egg of glass.** In a park in California stands an old farmhouse called the Sikes Adobe. Visitors can see glass eggs there, from the time of Queen Victoria. People laid such eggs in their hens' nests, and they have used false eggs for hundreds of years. A hen that sees an egg thinks that another hen was there before her. So the place must be safe, and she lays hers beside it. The false eggs were of wood, of china or of glass. Today some people take a golf ball, and the hens do not complain.
+**An egg of glass.** In a park in California stands an old farmhouse called the Sikes Adobe. Visitors can see glass eggs there that are more than a hundred years old. People laid such eggs in their hens' nests, and they have used false eggs for hundreds of years. A hen that sees an egg thinks that another hen was there before her. So the place must be safe, and she lays hers beside it. The false eggs were of wood, of china or of glass. Today some people take a golf ball, and the hens do not complain.
 
 *Source: San Dieguito River Park, Encouraging a Hen to Lay an Egg, sdrp.org, opened on 1 January 2027.*
