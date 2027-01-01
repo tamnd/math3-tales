@@ -1,49 +1,84 @@
-"""Checks each number of N2 1.3: the rock, the place where the mule sits, the three shapes, the puzzles, the chess board and the play."""
+"""The numbers of N2 1.3: three honest rulers, two that lie, their shapes, and how far they can disagree."""
+from fractions import Fraction as F
 from itertools import product
-from math import hypot, isclose, sqrt
+from math import cos, isclose, radians, sin, sqrt
+
+ROAD = (3, 4)
+POINTS = ((1, 0), (F(3, 5), F(4, 5)), (F(1, 2), F(1, 2)), (1, 1))
+NEARER = ((3, 4), (1, 1), (F(1, 2), 0), (F(1, 10), F(1, 10)))
+DRIFTS = (1, 4, 20)
 
 
-def mule(p): return sum(abs(a) for a in p)
-def crow(p): return hypot(*p)
-def clear(p): return max(abs(a) for a in p)
+def mule(x):
+    return sum(abs(a) for a in x)
 
 
-ROCK, MEAL = (4, 3), 5
-assert (mule(ROCK), crow(ROCK), clear(ROCK)) == (7, 5, 4)
-way = [(i, 0) for i in range(5)]+[(4, j) for j in range(1, 4)]
-sits = way[MEAL]
-assert sits == (4, 1) and mule(sits) == 5 and round(crow(sits), 1) == 4.1 and isclose(crow(sits), sqrt(17)) and ROCK[1]-sits[1] == 2 == mule(ROCK)-MEAL
-# the morning: 9 o'clock, one hour of shovels, a mule with ten minutes for a length, the argument until half past eleven
-assert 4*15 == 60 and 3*15 == 45 and 7*15 == 105 < 120 and 10*60+5*10 == 10*60+50 < 11*60+30 < 9*60+180 == 12*60
-
-# the shapes, and that they lie in each other
-GRID = list(product(range(-60, 61), repeat=2))
-for p in GRID:
-    assert clear(p) <= crow(p)+1e-9 <= mule(p)+2e-9 <= 2*clear(p)+3e-9
-assert all(mule(p) == 5 for p in ((5, 0), (4, 1), (3, 2), (2, 3), (1, 4))) and clear((5, 5)) == clear((5, 2)) == 5
-assert mule((2.5, 2.5)) == 5 and all(mule((a/10, b/10)) <= 5+1e-9 for a in range(-25, 26) for b in range(-25, 26))
-assert (clear((3, 2)), round(crow((3, 2)), 1), mule((3, 2))) == (3, 3.6, 5)
-for p in ((1, -2, 0, 2), (3, 3, 3), (0, 0, 7, 1, 1)): assert clear(p) <= crow(p) <= mule(p) <= len(p)*clear(p)
-
-# the king: the numbers of moves on the board are found by a search
-def moves(steps, to):
-    seen, now, n = {(0, 0)}, {(0, 0)}, 0
-    while to not in seen:
-        now = {(a+u, b+v) for a, b in now for u, v in steps if 0 <= a+u < 8 and 0 <= b+v < 8}-seen
-        seen |= now
-        n += 1
-    return n
-KING = [s for s in product((-1, 0, 1), repeat=2) if any(s)]
-assert moves(KING, (7, 0)) == 7 == moves(KING, (7, 7)) and moves([s for s in KING if mule(s) == 1], (7, 7)) == 14
+def crow(x):
+    return sqrt(sum(a * a for a in x))
 
 
-# the puzzles
-assert (mule((-2, -1)), round(crow((-2, -1)), 2), clear((-2, -1))) == (3, 2.24, 2)
-assert all((mule(p) == clear(p)) == (0 in p) for p in GRID)
+def shovels(x):
+    return max(abs(a) for a in x)
 
-# the play
-G = list(product(range(-5, 6), repeat=2))
-assert sorted(p for p in G if crow(p) == 5 and mule(p) > 5) == sorted((a*s, b*t) for a, b in ((3, 4), (4, 3)) for s in (1, -1) for t in (1, -1))
-assert len([p for p in G if mule(p) == 5]) == 20 and max(mule(p) for p in G if clear(p) == 5) == 10
-assert not [p for p in G if crow(p) > mule(p)+1e-9]
-print('N2 1.3: all numbers are right')
+
+def add(x, y):
+    return tuple(a + b for a, b in zip(x, y, strict=True))
+
+
+def times(c, x):
+    return tuple(c * a for a in x)
+
+
+def no_root(x):
+    return sum(a * a for a in x)
+
+
+def only_east(x):
+    return abs(x[0])
+
+
+def snow(k, parts=2000):
+    """The area under x^k from 0 to 1, by thin boards."""
+    return sum(((i + .5) / parts) ** k for i in range(parts)) / parts
+
+
+if __name__ == '__main__':
+    assert (mule(ROAD), crow(ROAD), shovels(ROAD)) == (7, 5, 4)
+    # the family of rulers between them
+    assert round((3**10 + 4**10) ** .1, 2) == 4.02 and (3 + 4, sqrt(3**2 + 4**2)) == (7, 5)
+    # the rules, on a net of walks
+    net = list(product(range(-3, 4), repeat=2))
+    for ruler in (mule, crow, shovels):
+        assert all((ruler(x) == 0) == (x == (0, 0)) for x in net)
+        assert all(isclose(ruler(times(-3, x)), 3 * ruler(x)) for x in net)
+        assert all(ruler(add(x, y)) <= ruler(x) + ruler(y) + 1e-12 for x in net for y in net)
+    # two rulers that lie
+    half = times(F(1, 2), ROAD)
+    assert no_root(ROAD) == 25 and no_root(half) == F(25, 4) and 2 * no_root(half) == F(25, 2) < 25 and no_root(times(2, ROAD)) == 100
+    assert only_east((0, 4)) == 0 and shovels((0, 4)) == crow((0, 4)) == mule((0, 4)) == 4
+    # the shapes
+    assert [mule(x) for x in POINTS] == [1, F(7, 5), 1, 2] and [shovels(x) for x in POINTS] == [1, F(4, 5), F(1, 2), 1]
+    assert [round(crow(x), 2) for x in POINTS] == [1, 1, .71, 1.41]
+    # the turned map: the walk (3, 4) becomes (5, 0)
+    c, s = F(3, 5), F(4, 5)
+    turned = (c * 3 + s * 4, -s * 3 + c * 4)
+    assert turned == (5, 0) and (mule(turned), crow(turned), shovels(turned)) == (5, 5, 5)
+    # the chain
+    assert shovels(ROAD) <= crow(ROAD) <= mule(ROAD) <= 2 * shovels(ROAD) == 8 and round(sqrt(2) * 5, 2) == 7.07
+    for n in (2, 3, 4):
+        for x in product(range(-2, 3), repeat=n):
+            assert shovels(x) <= crow(x) + 1e-12 and crow(x) <= mule(x) + 1e-12
+            assert mule(x) <= sqrt(n) * crow(x) + 1e-12 and crow(x) <= sqrt(n) * shovels(x) + 1e-12
+    assert [round(crow(x), 2) for x in NEARER] == [5, 1.41, .5, .14]
+    assert [mule(x) for x in NEARER] == [7, 2, F(1, 2), F(1, 5)] and [shovels(x) for x in NEARER] == [4, 1, F(1, 2), F(1, 10)]
+    ones = (1,) * 1000
+    assert mule(ones) == 1000 and round(crow(ones), 1) == 31.6 and shovels(ones) == 1
+    # the drifts: the height stays 1, the snow is 1/(k + 1)
+    assert [F(1, k + 1) for k in DRIFTS] == [F(1, 2), F(1, 5), F(1, 21)] and round(1 / 21, 3) == .048
+    assert all(isclose(snow(k), 1 / (k + 1), abs_tol=1e-5) for k in DRIFTS)
+    # the questions
+    w = (2, -1, 0, 2)
+    assert (shovels(w), crow(w), mule(w)) == (2, 3, 5)
+    q = [(cos(radians(t)), sin(radians(t))) for t in range(360)]
+    assert all(max(2 * abs(a), abs(b)) > 0 for a, b in q) and max(2 * 3, 4) == 6
+    print('ok')
