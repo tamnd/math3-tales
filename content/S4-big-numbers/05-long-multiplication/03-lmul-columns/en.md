@@ -9,7 +9,7 @@ The wheel of William's barrow squeaks. The more tiles there are in the barrow, t
 
 That is a lot to multiply in one go. Oliver takes the 5 first and then the 2.
 
-Five times forty-six is two hundred and thirty. William has brought these tiles already, and they are on the floor.
+Ten tiles with a string round them are a stick. Five times six tiles are thirty. So Oliver writes 0, and three sticks wait. Five times four sticks are twenty, and with the three that is twenty-three. He writes them before the 0, and there it is: two hundred and thirty. William has brought these tiles already, and they are on the floor.
 
 ![How many rows have their tiles? How many rows are still missing?](figs/01-en.svg)
 
@@ -17,7 +17,7 @@ Now it is the turn of the 2. Two times forty-six is ninety-two. Oliver writes 92
 
 "Three hundred and twenty-two," he says. "So ninety-two more, and we are done."
 
-William goes and fetches them. Ten tiles with a string round them are a stick. He takes nine sticks and two single tiles, and on the way back the wheel does not squeak at all.
+William goes and fetches them. He takes nine sticks and two single tiles, and on the way back the wheel does not squeak at all.
 
 ![This is Oliver's sum, and this is what he has ordered. How far will it go?](figs/02-en.svg)
 
@@ -41,13 +41,17 @@ So there must be twenty rows, and a barrow with ninety-two tiles is good for two
 
 ![Each strip is one such barrow. How many barrows does William need for the twenty rows?](figs/04-en.svg)
 
-Alice goes through it in her head. She takes the first tile from each of the ten strips and ties them together, and that is a stick. She does the same with the second tiles, and then with the third. Each tile of Oliver's ninety-two turns into a whole stick, and not one single tile is left over.
+Ten barrows. Alice takes the first tile from each of the ten strips and ties them together.
 
-Ninety-two sticks are nine hundred and twenty tiles. Oliver writes it down. In the column of the single tiles he writes a 0, because there are none. Now the 92 stands one place further to the left, with the tens, where sticks belong.
+![The first tiles of all ten strips make the first stick. Which tiles make the second one?](figs/05-en.svg)
+
+Then she takes the second tiles, and then the third. Each tile of Oliver's ninety-two turns into a whole stick. So ten times ninety-two tiles are ninety-two sticks, and that is nine hundred and twenty tiles.
+
+Oliver writes 920. There are no single tiles in it, so a 0 stands in their column. Now the 2 is with the tens, and the 9 is with the hundreds. Each of them has moved one place to the left.
 
 *Two tens, and not two.*
 
-![Which line of the sum is which part of the floor?](figs/05-en.svg)
+![Which line of the sum is which part of the floor?](figs/06-en.svg)
 
 Two hundred and thirty, and nine hundred and twenty: that is one thousand one hundred and fifty tiles.
 
@@ -66,14 +70,14 @@ Now William loads his barrow as it ought to be loaded. He sets off, and at the v
 
 How much is 13 × 34? Take squared paper, scissors and a pencil.
 
-![Each strip is 13 squares wide. Here is the sum too, and two lines are still missing in it.](figs/06-en.svg)
+![Each strip is 13 squares wide. Of the sum, only the two numbers at the top are written so far.](figs/07-en.svg)
 
 1. Cut out one strip with 4 rows and one with 30 rows. Each row has 13 squares.
 2. Write the sum as in the picture. First comes the 4: how many squares does the short strip have? That is your first line.
 3. Now comes the 3. Calculate 3 × 13. How many rows of the long strip are that? Draw a line under these rows, and go on like this to the end. How many such pieces are there?
 4. Write the second line and add the two lines.
 
-Cut each strip into rows if you do not believe it. And what would a quiet barrow have brought, 52 + 39?
+Cut the long strip along your lines, and lay the pieces one on top of the other. Are they all the same? Then think of somebody who forgets the 0 and adds 52 and 39. What does he get?
 
 ## The mathematical secret
 
@@ -88,7 +92,7 @@ This way of writing is called long multiplication: 46 × 25 = 230 + 920 = 1150.
 3. May Oliver lay the twenty rows first and the five rows afterwards? What does his sum look like then?
 
 ::: {.answers}
-**Answers.** At home: the first line is 4 × 13 = 52. Three rows are 39 squares, and ten such pieces make the long strip, so the second line is 390. Together that is 442. The quiet barrow would have brought only 91 squares. Put the long strip beside them, and you see at once that this is too little.
+**Answers.** At home: the first line is 4 × 13 = 52. Three rows are 39 squares, and ten such pieces make the long strip, so the second line is 390. Together that is 442. Whoever forgets the 0 gets only 91 squares, and 351 are missing. That is nine of your ten pieces.
 
 1. Forty. In each row lie four sticks and six single tiles.
 
@@ -107,6 +111,6 @@ This way of writing is called long multiplication: 46 × 25 = 230 + 920 = 1150.
 
 ## History notes
 
-**Calculating with bones.** In 1617 a book by John Napier, a Scot, was printed. In it he shows how to multiply with rods. On each rod stands the table of one digit. Whoever wants to know how much 5 times 46 is lays the rod of the 4 beside the rod of the 6 and reads the fifth line. The rods were made of ivory and looked like bones, and so people called them Napier's bones. But no bone says that the 2 in 25 is twenty. One has to know that oneself.
+**Calculating with bones.** In 1617 a book by John Napier, a Scot, was printed. In it he shows how to multiply with rods. On each rod stands the table of one digit. Whoever wants to know how much 5 times 46 is lays the rod of the 4 beside the rod of the 6 and looks at the fifth line. There stand 20 and 30, side by side. The 0 of the 20 and the 3 of the 30 are neighbours, so one adds them and reads 230. The rods were made of ivory and looked like bones, and so people called them Napier's bones. But no bone says that the 2 in 25 is twenty. One has to know that oneself.
 
 *Source: J. J. O'Connor and E. F. Robertson, MacTutor History of Mathematics, "John Napier", mathshistory.st-andrews.ac.uk, opened on 1 January 2027.*
