@@ -17,9 +17,9 @@ The question of the chapter: two coats share a hook as soon as there are more co
 | 5.2 | The boxes are the steps of one walk from the 1 to the 16: at most six steps, 15 to climb | All 24 edges of the floor are equally useful | Oliver steps from ticket to ticket |
 | 5.2 | A short walk gives a strong bound, and a long walk a weak one | Any walk will do | The walk through all tiles gives only 1 |
 | 5.2 | The mean gives 3, the truth is 4. The mean is a bound and not the best number | What the mean gives is exact | The floor that is numbered row by row. The proof of 4 is puzzle 9 of the workshop |
-| 5.3 Area | If shapes inside a tile have together more area than the tile, two of them overlap | Boxes need things that one can count | The floor is sawn up and stacked |
-| 5.3 | A stain with an area greater than 1 has two points that differ by whole numbers (Blichfeldt) | The stain must be wide or round | The pinprick through the pile |
-| 5.3 | The same said in another way: a large stain can be moved so that it covers two corners of the tiles | These are two theorems | A sheet of glass with the stain on it |
+| 5.3 Area | If shapes inside a tile have together more area than the tile, two of them overlap | Boxes need things that one can count | The paper pattern of the stain is cut along the joints and stacked |
+| 5.3 | A stain with an area greater than 1 has two points that differ by whole numbers (Blichfeldt) | The stain must be wide or round | The needle through the pile of pattern paper |
+| 5.3 | The same said in another way: a large stain can be moved so that it covers two corners of the tiles | These are two theorems | A mat of the shape of the stain, and two tacks |
 | 5.3 | With the area 1 it can fail: the tile without two of its sides | The bound can be made a little better | A pancake of exactly one tile |
 | 5.4 Remainders and sums | If only divisibility counts, a number is its remainder. Three boxes: 0, 1, 2 | One must add up ten triples each time | Oliver adds, and the tickets grow |
 | 5.4 | Three of one kind are good, and one of each kind is good. With five tickets one of the two must come | The first good kind is the only one | Three saucers |
@@ -40,7 +40,7 @@ The question of the chapter: two coats share a hook as soon as there are more co
 | --- | --- | --- | --- |
 | 5.1 | Jorlisk tells two people that they share a hook | Oliver bets with seven tickets and has to carry an umbrella indoors | Sixteen wet tickets lie on the floor: can the neighbours be peaceful? |
 | 5.2 | The bowl falls into the bucket | Jorlisk forbids a large quarrel between neighbours, and it happens each time | There is a stain of paint on the same floor |
-| 5.3 | The sign painter says that he has spilt nothing worth a word | The floor is taken up with the mats still on it | Does one need to know a number, or only what is left of it? |
+| 5.3 | The sign painter says that he has spilt nothing worth a word | A mat with one tack turns a gentleman round and sends him home | Does one need to know a number, or only what is left of it? |
 | 5.4 | A man pays with three tickets, or not at all | Oliver wants a day for a hundred sums | What if one has to use the boxes again? |
 | 5.5 | The cellar has three crates and a rule on the wall | Oliver is sent back with a tag to the crate from which he comes | What if nobody gives any boxes, and there is only a board? |
 | 5.6 | Five new nails and a picture that nobody has hung yet | Oliver moves the fifth nail for a quarter of an hour | The workshop: a bowl, dots and a guess |
