@@ -141,7 +141,7 @@ It does not always fit so well. Let the host send away each *third* child. With 
 
 ![Figure 7. From a stool that wins once to the stool that wins each time.](figs/07-en.svg)
 
-Oliver rang the bell for a long time. When he had finished, a man at a small table nodded to him. There were two chairs, and the other one was free. "We only count up to fifty," said the man, "and you may begin." Here nobody left the room for an ice cream, and nothing became half as large. From fifty one cannot send anybody home. Where does one begin if the beginning shows nothing?
+Oliver rang the bell for a long time. When he had finished, Talbrisk was sitting at a small table by the window and took his hat off the second chair. "We only count up to fifty," he said, and this time he said it in a low voice. "My guest may begin." Here nobody would leave the room for an ice cream, and nothing would become half as large. From fifty one cannot send anybody home. Where does one begin if the beginning shows nothing?
 
 ## The mathematical secret
 

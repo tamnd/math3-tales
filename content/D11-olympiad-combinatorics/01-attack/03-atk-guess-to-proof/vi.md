@@ -141,7 +141,7 @@ Không phải lúc nào cũng khớp đẹp như vậy. Giả sử ông chủ ph
 
 ![Hình 7. Từ chiếc ghế thắng một lần đến chiếc ghế ván nào cũng thắng.](figs/07-vi.svg)
 
-Oliver rung chuông rất lâu. Cậu vừa rung xong thì một người đàn ông ngồi bên cái bàn nhỏ gật đầu với cậu. Bàn có hai ghế, một ghế còn trống. "Chúng ta chỉ đếm đến năm mươi," người ấy nói, "và cậu được đi trước." Ở đây không ai bỏ đi mua kem, cũng chẳng có gì giảm đi một nửa. Không thể mời ai trong con số năm mươi ra về. Nếu nhìn vào chỗ bắt đầu mà chẳng thấy gì, thì biết bắt đầu từ đâu?
+Oliver rung chuông rất lâu. Cậu rung xong thì ông Talbrisk đã ngồi bên cái bàn nhỏ cạnh cửa sổ, và nhấc chiếc mũ khỏi cái ghế thứ hai. "Ta chỉ đếm đến năm mươi," ông nói, lần này nói rất khẽ. "Mời khách đi trước." Ở đây không ai bỏ đi mua kem, cũng chẳng có gì giảm đi một nửa. Không thể mời ai trong con số năm mươi ra về. Nếu nhìn vào chỗ bắt đầu mà chẳng thấy gì, thì biết bắt đầu từ đâu?
 
 ## Bí mật toán học
 
