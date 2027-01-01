@@ -1,249 +1,179 @@
 ---
-title: Tổng số giấu kín
+title: Phép cộng có kèm phép nhân
+form: 2
+quote: "Tôi không bao giờ tính đắt. Tôi chỉ tạo dịp cho các hóa đơn làm quen với nhau."
+by: "Chiếc máy tính tiền ở quán trà"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đây là buổi tối thứ hai ở Phố Thách Đố, và phòng trà cũ đông nghịt người. Alice có một danh sách tên là *Cái gì ở lại*. Những chiếc cốc đi từng đôi, những con tắc kè đi từng bộ ba, và từ lúc đó Oliver cứ bảo là cái gì cũng đếm được. Trên bến tàu, một người đeo kính nửa vành trăng đã nghe thấy câu ấy. Ông có một cái hộp gỗ với cái cần quay, và ông nói là không ai thấy lại được số của mình.
+Chiếc máy tính tiền vốn được làm cho một ngân hàng, và chẳng ai báo cho máy biết rằng bây giờ máy làm việc cho một quán trà. Máy bằng đồng thau, có cái cần dài bằng cánh tay, và mỗi lần chỉ nhận đúng hai tờ hóa đơn. Vì thế Alice và Oliver cầm bốn tờ hóa đơn đứng trước máy, nghĩ rất lung. Trà và bánh mì nướng hết $1$ đồng, nửa đồng, một phần ba đồng và một phần tư đồng. Người giữ cốc là chủ quán, chủ chiếc ấm, và khổ một nỗi, cũng là chủ chiếc máy. Ông lấy làm tiếc lắm. "Máy cộng trước," ông nói, "rồi máy tự thưởng cho mình. Nhưng hai cháu được chọn đưa tờ nào vào trước."
+
+Thứ tự nào rẻ nhất?
+
+## Chiếc máy tự thưởng
+
+Đưa hai tờ hóa đơn $a$ và $b$ vào máy rồi kéo cần. Một tờ mới chui ra, ghi tổng của hai số, cộng thêm cả tích của chúng:
+
+$$
+a+b+ab
+$$
+
+Hai tờ $1$ và $\frac12$ trở thành $1+\frac12+\frac12=2$. Tờ mới nằm vào chỗ các tờ còn lại, rồi máy lại nhận hai tờ, hai tờ nào cũng được. Sau ba lần kéo còn lại một tờ, và đó là số tiền phải trả. Nếu không có máy thì bốn tờ cộng lại chỉ là $\frac{25}{12}$ đồng, hơn hai đồng một chút.
+
+![Hình 1. Máy nhận hai tờ a và b, trả lại một tờ ghi cả tổng lẫn tích.](figs/01-vi.svg)
+
+Lần kéo thứ nhất có $6$ cặp để chọn, lần thứ hai có $3$, lần thứ ba có $1$, tất cả là $18$ thứ tự. Bạn hãy lấy bút chì và thử hai thứ tự thật khác nhau. Thứ tự nào rẻ hơn?
+
+Oliver đã suy nghĩ kỹ. Hóa đơn đắt lên là do cái tích, mà tích thì nhỏ khi cả hai tờ đều nhỏ. Vậy theo cậu nên đưa những tờ nhỏ vào trước. Alice chọn cách ngược lại, những tờ lớn vào trước, để phần đắt nhất qua cho nhanh.
+
+| Thứ tự | Phần thêm lần 1 | Phần thêm lần 2 | Phần thêm lần 3 | Tờ cuối |
+|---|---:|---:|---:|---:|
+| Alice: $1$ với $\frac12$, rồi $\frac13$, rồi $\frac14$ | $\frac12$ | $\frac23$ | $\frac34$ | $4$ |
+| Oliver: $\frac13$ với $\frac14$, rồi $\frac12$, rồi $1$ | $\frac1{12}$ | $\frac13$ | $\frac32$ | $4$ |
+
+Oliver mở đầu tuyệt vời, phần thêm chỉ có một phần mười hai. Nhưng đến lần kéo thứ ba, máy đòi lại đủ những gì đã bỏ sót ở lần thứ nhất. Trong cả hai hàng, các phần thêm cộng lại đều là $\frac{23}{12}$, và $\frac{25}{12}+\frac{23}{12}=4$. Một ông khách đang xếp hàng bảo họ đưa hóa đơn vào lộn ngược. Họ cũng thử luôn, và vẫn là $4$.
+
+![Hình 2. Hai thứ tự. Các tờ trên đường đi thì khác nhau, còn tờ cuối lần nào cũng là 4.](figs/02-vi.svg)
+
+## Cái góc còn thiếu
+
+Nếu những con đường khác nhau luôn dẫn đến cùng một chỗ, thì trên mọi con đường ấy phải có một điều gì đó đứng yên. Nhưng là điều gì? Tổng các hóa đơn không đứng yên, vì tổng đi từ $\frac{25}{12}$ đến $4$. Tích cũng không, vì lúc đầu tích là $\frac1{24}$.
+
+Alice vẽ tờ hóa đơn mới. Một tích là diện tích của một hình chữ nhật, vậy $ab$ là hình chữ nhật có hai cạnh $a$ và $b$. Số $a$ là một dải dài $a$ và rộng $1$, và $b$ cũng là một dải như thế. Cô đẩy ba mảnh lại gần nhau. Chúng gần như làm thành một hình chữ nhật lớn, có hai cạnh $a+1$ và $b+1$. Chỉ thiếu một góc, là hình vuông cạnh $1$.
+
+![Hình 3. Ba mảnh a, b và ab, vẽ cho hai tờ 2 và 1/3. Thêm góc 1 thì được hình chữ nhật có hai cạnh 3 và 4/3. Hình ấy có diện tích 4, và khi bỏ góc ra thì còn 3.](figs/03-vi.svg)
+
+Vậy ta bù cái góc ấy vào:
+
+$$
+a+b+ab+1=(a+1)(b+1)
+$$
+
+Chiếc máy kỳ quặc làm việc ấy suốt cả ngày. Máy cho mỗi tờ hóa đơn vay một đồng rồi nhân hai số lại. Sau đó máy bớt một đồng ở kết quả, phần còn lại in thành tờ mới. Vậy tờ mới không còn đồng vay nào, và đến lần kéo sau lại phải vay. Nếu ta nhìn mỗi tờ hóa đơn cùng với đồng vay của tờ ấy, thì máy chỉ làm phép nhân. Mà trong một tích, thứ tự không ảnh hưởng gì.
+
+Ta kiểm tra điều đó trên thứ tự của Alice. Ở cột cuối, mỗi tờ trên quầy được cộng một đồng vay, rồi ta nhân tất cả lại.
+
+| Trên quầy | Tổng | Tích | Tích khi mỗi tờ vay thêm một đồng |
+|---|---:|---:|---|
+| $1;\frac12;\frac13;\frac14$ | $\frac{25}{12}$ | $\frac1{24}$ | $2\cdot\frac32\cdot\frac43\cdot\frac54=5$ |
+| $2;\frac13;\frac14$ | $\frac{31}{12}$ | $\frac16$ | $3\cdot\frac43\cdot\frac54=5$ |
+| $3;\frac14$ | $\frac{13}4$ | $\frac34$ | $4\cdot\frac54=5$ |
+| $4$ | $4$ | $4$ | $5$ |
+
+Chỉ có cột cuối đứng yên. Một đại lượng mà không nước đi hợp lệ nào làm thay đổi được gọi là một **bất biến**. Bất biến này bị ẩn đi, vì chẳng ai ghi đồng tiền vay lên hóa đơn. Cuối cùng còn lại một tờ $x$, và $x+1=5$. Vậy tờ ấy là $4$, trong cả $18$ thứ tự, và không có thứ tự rẻ hơn nào đang chờ ở đâu cả.
+
+::: {.verse}
+**Chiếc máy tham lam**
+
+| Hai tờ vào, một tờ ra,
+| Cộng thêm cả tích, thế là tờ to.
+| Đổi đi đổi lại thử dò,
+| Vẫn là bốn chẵn, nào cho bớt gì.
+| Mỗi tờ vay một đồng đi,
+| Nhân vào ra tích, tích thì đứng yên.
+| Xong xuôi trả một đồng tiền,
+| Năm còn đúng bốn, khỏi phiền tính thêm.
 :::
 
-Ông bê cái hộp vào phòng và đặt nó lên chiếc bàn trống cuối cùng, dưới cây đèn chụp vàng. Bên cạnh hộp, ông bày một cái giá nhỏ với ba lá bài: *3*, *4* và *12*.
+## Mười tờ hóa đơn, không cần bút chì
 
-"Tôi là người đổi số," ông nói. "Hai lá bài bỏ vào phía trên, một lá bên trái, một lá bên phải. Tôi quay cần một vòng. Hai lá khác rơi ra ở phía dưới, và cậu đặt chúng lại lên giá. Mỗi người trả một đồng xu, rồi muốn chơi bao lâu thì chơi."
+Bây giờ hãy nhìn lại tích $2\cdot\frac32\cdot\frac43\cdot\frac54$. Ở mỗi phân số, tử số giản ước với mẫu số của phân số đứng sau. Chỉ còn lại tử số cuối cùng, là $5$. Nếu có thêm các tờ $\frac15$, $\frac16$, cứ thế đến $\frac1{10}$, thì tích leo lên đến $11$, và tờ cuối cùng là $10$.
 
-"Thế cháu phải làm gì ạ?" Oliver hỏi.
+![Hình 4. Ta bắt đầu từ 1, khi chưa có tờ nào. Mỗi tờ hóa đơn cùng với đồng vay đưa tích lên một bậc: 2, rồi 3, 4 và 5.](figs/04-vi.svg)
 
-Người đổi số xoay cái nhãn ố nâu trên sợi dây của nó. Trên nhãn ghi *4, 6, 12*.
+Vậy ai đưa vào $1;\frac12;\frac13;\dots;\frac1n$ thì phải trả $n$ đồng. Với mười tờ thì có hơn hai tỉ rưỡi thứ tự, và ta chưa phải thử một thứ tự nào.
 
-"Số bốn thì cậu có rồi," ông nói. "Số mười hai cậu cũng có rồi."
+## Khi thứ tự quan trọng
 
-"Vậy chỉ cần số ba biến thành số sáu!" Oliver trả một đồng xu. Cậu bỏ số 3 vào bên trái, số 4 vào bên phải, và người đổi số quay cần. Cái hộp kêu cót két, nghĩ ngợi một lúc, rồi hai lá bài rơi ra.
+Với máy nào cũng thế ư? Quán bên cạnh có một chiếc máy công bằng. Máy nhận hai tờ và trả lại số nằm chính giữa, tức là nửa tổng của chúng. Ta đưa vào $1$, $2$ và $3$.
 
-*−1,4* và *4,8*.
+| Lần kéo thứ nhất | Tờ mới | Lần thứ hai gộp với | Tờ cuối |
+|---|---:|---:|---:|
+| $1$ và $2$ | $1\frac12$ | $3$ | $2\frac14$ |
+| $1$ và $3$ | $2$ | $2$ | $2$ |
+| $2$ và $3$ | $2\frac12$ | $1$ | $1\frac34$ |
 
-"Số bốn của cháu đâu rồi?" Oliver hỏi.
+![Hình 5. Chiếc máy công bằng với ba tờ 1, 2, 3. Ba thứ tự dẫn đến ba kết quả khác nhau.](figs/05-vi.svg)
 
-"Mất rồi," người đổi số vui vẻ nói.
+Ở đây có ba kết quả. Vậy chẳng có đại lượng ẩn nào định sẵn tờ cuối cùng, và ta khỏi cần đi tìm. Đó là một phép thử đầu tiên rất tốt: lấy một trường hợp nhỏ và chơi theo hai thứ tự. Nếu hai kết quả khác nhau thì thứ tự quan trọng, và ta phải nghĩ xem thứ tự nào tốt nhất. Nếu hai kết quả giống nhau thì chưa chứng minh được gì, nhưng đó là dấu hiệu cho thấy có thể có một tổng hoặc một tích ẩn.
 
-![Hình 1. Bàn của người đổi số. Hai lá bài bỏ vào phía trên cái hộp, hai lá khác rơi ra phía dưới. Lá thứ ba vẫn ở trên giá.](figs/4-box.svg)
+Làm sao tìm ra đại lượng ấy? Đồng vay đã biến mỗi tờ $x$ thành $x+1$. Với một chiếc máy khác thì có thể phải biến đổi cách khác, nên ta đặt cho việc ấy một cái tên: mỗi số $x$ mặc một chiếc *áo*. Khi đã mặc áo thì các số chỉ làm một việc đơn giản: cộng lại hoặc nhân với nhau. Có một gợi ý là con số không làm thay đổi gì. Ở chiếc máy của ta, tờ ghi số $0$ không làm thay đổi gì, vì $a+0+0=a$. Trong phép nhân, số không làm thay đổi gì là $1$. Vậy chiếc áo phải biến số $0$ thành số $1$, và $x+1$ là chiếc áo đơn giản nhất làm được việc ấy.
 
-Oliver lấy ba lá bài mới và làm ngược lại, số 4 bên trái, số 3 bên phải. Ra *0* và *5*. Cậu lại lấy ba lá mới và thử số 3 với số 12. Ra *−7,8* và *9,6*.
+| Quy tắc biến $a$ và $b$ thành | Áo của $x$ | Các áo được |
+|---|---|---|
+| $a+b$ | không cần | cộng lại |
+| $ab$ | không cần | nhân với nhau |
+| $a+b+ab$ | $x+1$ | nhân với nhau |
+| $\frac{ab}{a+b}$ | $\frac1x$ | cộng lại |
 
-"Anh đếm đi," Alice nói. "Cái gì cũng đếm được mà."
+Hàng cuối có mặt trong mọi phòng tắm. Một vòi làm đầy bồn trong $3$ giờ, một vòi khác trong $6$ giờ. Mở cả hai vòi thì mất bao lâu? Ta không cộng được số giờ. Nhưng trong một giờ, vòi thứ nhất làm đầy $\frac13$ bồn, vòi thứ hai làm đầy $\frac16$ bồn. Cộng lại là $\frac12$ bồn, vậy hai vòi cần $2$ giờ, và đúng là $\frac{3\cdot6}{3+6}=2$. Số giờ thì khó gộp, còn phần bồn đầy trong một giờ thì chỉ việc cộng. Vì thế áo của $x$ là $\frac1x$, và chiếc áo ấy vừa với mọi $a$ và $b$, vì $\frac1a+\frac1b=\frac{a+b}{ab}$. Gợi ý lúc nãy không giúp được ở đây, vì với quy tắc này, con số nào gộp vào cũng làm thay đổi. Điều giúp được là hỏi xem các con số có nghĩa là gì.
 
-"Anh đang đếm đây." Oliver nhìn hai số đầu tiên. "Trừ một phẩy tư thì chẵn hay lẻ?"
+![Hình 6. Hai vòi nước. Phần bồn đầy trong một giờ thì cộng được: một phần ba với một phần sáu là một nửa.](figs/06-vi.svg)
 
-"Em trông nó lẻ lắm," Alice nói. "Lẻ tận sau dấu phẩy."
+## Con đường đã đi
 
-Lần nào cậu cũng cộng ba số trên giá lại. Lúc đầu là 19. Rồi là 15,4, rồi 17, rồi 5,8. Cậu chia cho ba. Cậu chia cho hai. Sau đó cậu có nhiều số hơn lúc trước, mà chẳng số nào giúp được gì.
+Họ trả bốn đồng, chiếc máy rung chuông và thò ngăn kéo ra như thè lưỡi. Oliver hỏi đã bao giờ máy bớt cho ai một đồng chưa. Chỉ một lần, người giữ cốc đáp, khi có người đưa vào một tờ hóa đơn ghi số $0$, và máy giận cả tuần.
 
-"Hai mươi sáu năm rồi," người đổi số nói và lau cặp kính. "Chẳng có gì giữ nguyên cả, cậu ạ. Ở đời chỉ tin được mỗi điều ấy."
+![Hình 7. Từ chiếc máy tham lam đến chiếc áo vừa vặn.](figs/07-vi.svg)
 
-## Chỗ không nên đặt tách trà
+::: {.verse}
+**Hai vòi nước**
 
-Oliver ra chỗ ấm đun nước mua một tách trà, vì cậu cần nghỉ. Alice thì không đếm. Có hỏi thì cô cũng chẳng biết ở đây phải đếm cái gì. Cô mở sổ tay ở một trang kẻ ô vuông, vẽ một đường ngang và một đường dọc.
+| Vòi này ba tiếng đầy bồn,
+| Vòi kia sáu tiếng, nước dồn nhẩn nha.
+| Cộng giờ ra chín đấy à?
+| Hai vòi cùng mở phải là bớt lâu.
+| Một giờ nước đổ bao sâu?
+| Phần ba, phần sáu, gộp nhau nửa phần.
+| Hai giờ nước ngập trong ngần,
+| Mỗi giờ được nửa, hai lần là xong.
+:::
 
-"Cho cháu xin một số năm và một số không ạ," cô nói. "Để cháu xem thôi."
-
-Cô bỏ số 5 vào bên trái, số 0 vào bên phải, và ra 3 với 4. Cô không lấy bài mới. Cô bỏ số 3 vào bên trái, số 4 vào bên phải, rồi cứ thế mà làm tiếp, lần nào cũng dùng hai lá vừa rơi ra. Và vì các lá bài đi từng cặp, cô vẽ mỗi cặp thành một chấm: lá bên trái cho biết đi sang phải mấy ô, lá bên phải cho biết đi lên mấy ô. Có dấu trừ thì đi ngược lại.
-
-| | lá bên trái | lá bên phải |
-| --- | --- | --- |
-| 1 | $5$ | $0$ |
-| 2 | $3$ | $4$ |
-| 3 | $-1{,}4$ | $4{,}8$ |
-| 4 | $-4{,}68$ | $1{,}76$ |
-| 5 | $-4{,}216$ | $-2{,}688$ |
-
-"Mỗi lúc một tệ," ông cầm túi khoai rán nói, mắt nhìn qua vai cô. "Sắp không viết vừa lá bài nữa rồi."
-
-Các con số thì mỗi lúc một tệ thật. Nhưng bạn đừng nhìn các con số, hãy nhìn những cái chấm. Bạn hãy tự vẽ năm chấm ấy lên giấy kẻ ô. Chấm thứ sáu sẽ nằm ở đâu?
-
-Alice vừa vẽ xong chấm thứ năm. Cô nghiêng đầu ngắm. Đúng lúc ấy Oliver mang tách trà về và tìm chỗ để đặt xuống. Chẳng còn chỗ nào, thế là cậu đặt luôn lên cuốn sổ.
-
-"Anh Oliver! Anh đặt lên mấy cái chấm của em rồi!"
-
-"Đâu có," Oliver nói. "Em nhìn xem, chúng ở ngoài hết mà."
-
-Hai anh em cùng nhìn. Những cái chấm không ở ngoài. Chúng cũng không ở dưới cái đĩa lót tách. Cả năm chấm nằm ngay sát vành đĩa, chấm nọ sau chấm kia, như năm vụn bánh được ai đó lấy dao gạt vào.
-
-Không ai nhấc tách trà đi. Người đổi số quay cần thêm một lần, và bây giờ ông không còn vui như trước. *−0,3792* và *−4,9856*. Alice đếm ô, sang trái một chút và xuống gần năm ô, rồi cô vẽ một chấm. Nó chạm vào cái đĩa.
-
-"Nó đi vòng tròn," cô nói. "Các con số thì lên xuống lung tung, thế mà nó chỉ đi vòng quanh trang giấy của em thôi."
-
-![Hình 2. Sáu cặp số và những cái chấm của chúng. Cái đĩa được vẽ như thể bằng thủy tinh, và dấu chấm trên lá bài là dấu phẩy thập phân. Hãy nhìn hai lá bài xấu nhất, cặp số 6, rồi nhìn cái chấm của nó.](figs/4-dots.svg)
-
-## Trong hộp có gì
-
-Oliver uống trà thật nhanh, vì bây giờ cậu cần cuốn sổ. Cậu rút một sợi chỉ ở tay áo ra và căng nó từ giữa trang đến chấm thứ hai. Rồi cậu xoay nó đến chấm thứ ba, rồi chấm thứ tư.
-
-"Lúc nào cũng dài bằng nhau," cậu nói. "Năm ô. Lần nào cũng thế."
-
-"Nhưng trên bài có số năm nào đâu," Alice nói. "Chỉ lúc đầu mới có."
-
-"Không có. Nó giấu đi." Cậu đặt ngón tay lên chấm thứ hai. "Sang phải ba, lên bốn, còn sợi chỉ thì đi chéo. Đó là một tam giác vuông. Ba lần ba cộng bốn lần bốn là hai mươi lăm, mà đó là năm lần năm." Cậu viết vội. "Còn đây! Một phẩy tư nhân một phẩy tư là một phẩy chín sáu. Bốn phẩy tám nhân bốn phẩy tám là hai mươi ba phẩy không bốn. Cộng hai số lại là bao nhiêu?"
-
-"Hai mươi lăm," Alice nói.
-
-Mọi người nhìn cái hộp. Người đổi số thở dài. Ông tháo hai cái móc và mở mặt trước ra, vẻ mặt như thể người ta bắt ông khoe đôi tất.
-
-Trong hộp có một tấm gỗ tròn gắn trên một cái trục. Trên tấm gỗ có một cái ghim, và từ cái ghim có một sợi chỉ nối vào giữa. Khi bỏ hai lá bài vào thì cái ghim đi đến chỗ của nó. Khi quay cần thì tấm gỗ xoay đi một chút, lần nào cũng xoay bằng ấy, rồi cái hộp đọc chỗ mới. Ngoài ra trong hộp chẳng còn gì.
-
-"Một cái bánh xe," Oliver nói.
-
-"Chứ cậu tưởng gì?" người đổi số nói. "Đã có cần quay thì phải có cái gì đó quay chứ."
-
-![Hình 3. Cái hộp mở ra, trước và sau một lần quay cần. Hai số là hai cạnh của tam giác, còn sợi chỉ là cạnh dài nhất. Dấu chấm trong hình là dấu phẩy thập phân.](figs/4-wheel.svg)
-
-## Mười ba
-
-"Thế còn lá thứ ba?" Alice hỏi. "Số mười hai chỉ đứng ngoài nhìn."
-
-"Thì nó cũng không đổi," Oliver nói. "Hai lá đi vào, và hai bình phương của chúng cộng lại vẫn như cũ. Một lá đứng ngoài, bình phương của nó cũng như cũ. Vậy cộng cả ba lại vẫn như cũ! Muốn lấy hai lá nào cũng được." Cậu tính. "Chín, mười sáu và một trăm bốn mươi tư. Một trăm sáu mươi chín."
-
-"Mười ba lần mười ba," Alice nói, vì cô thích những chuyện như thế.
-
-Để cho chắc, họ thử với cái giá tệ nhất trong buổi tối, có −7,8 với 4 và 9,6. Được 60,84 với 16 và 92,16, và Alice cộng đi cộng lại hai lần. Một trăm sáu mươi chín.
-
-Rồi Oliver xoay cái nhãn ra chỗ sáng. "Bốn, sáu, mười hai. Mười sáu, ba mươi sáu và một trăm bốn mươi tư." Cậu dừng lại.
-
-"Sao?" người đổi số hỏi. Ông đã bước ra khỏi chỗ đứng sau bàn.
-
-"Một trăm chín mươi sáu. Đó là mười bốn lần mười bốn." Oliver đặt bút chì xuống. "Không bao giờ được đâu ạ. Có quay đến gãy cần cũng không được."
-
-"Một trăm sáu mươi chín," ông cầm túi khoai rán nói. "Một trăm chín mươi sáu. Nhưng thế là gần như nhau rồi! Chỉ có số sáu với số chín đổi chỗ thôi mà."
-
-"Gần như," Alice nói.
-
-![Hình 4. Mỗi hình vuông là của một lá bài, và phía dưới, tất cả các ô nhỏ được xếp lại thành một hình. Bên trái là cái giá, bên phải là cái nhãn.](figs/4-squares.svg)
-
-Người đổi số đã bỏ kính ra. "Cái nhãn đi kèm cây đèn," ông nói. "Tôi chưa bao giờ hỏi gì cả." Ông nhìn vào hộp, nhìn sợi chỉ và cái ghim. "Vậy là có một thứ ở lại. Suốt hai mươi sáu năm, mà lại ở ngay trong đó. Thế mà gặp ai tôi cũng nói ngược lại."
-
-"Còn lại thì bác đổi hết rồi mà," Alice nói vội. "Không ai đổi được nhiều hơn thế đâu ạ."
-
-Có vẻ câu ấy làm ông khuây khỏa. Ông lật cái nhãn lại. "Thế tôi được viết gì lên đây?"
-
-"Viết cái gì có cùng tổng ạ," Oliver nói.
-
-"Và phải là cái đã có lần rơi ra thật," Alice nói. "Cái tổng chỉ cho biết khi nào *không* làm được thôi."
-
-Người đổi số lục trong ngăn kéo đựng bài cũ. Ông tìm thấy một số 2 và một số 11, rơi ra hôm thứ Ba. Ông đặt 5, 10 và 12 lên giá, rồi viết lên nhãn *2, 11, 12*. Oliver tính trên cổ tay áo. Hai mươi lăm với một trăm là một trăm hai mươi lăm. Bốn với một trăm hai mươi mốt cũng là một trăm hai mươi lăm.
-
-Lập tức người ta xếp hàng. Ông cầm túi khoai rán bỏ số 5 vào bên trái, số 10 vào bên phải, đúng như chúng đang đứng, và ra −5 với 10. "Số mười của tôi quay về rồi!" ông reo lên, nhưng thế thì chẳng ích gì. Ông béo cũng bỏ vào như thế, và hai cậu con trai của ông cũng vậy.
-
-Rồi đến lượt bà đội mũ cắm lông chim. "Ai cũng bỏ số năm vào trước," bà nói. Cả đời bà chưa làm việc gì giống người khác. Bà bỏ số 10 vào, rồi mới đến số 5.
-
-*2* và *11*.
-
-Đó là cây đèn đầu tiên có người mang được ra khỏi căn phòng này, và bà giơ nó cao đến nỗi cái lông chim bắt đầu bốc khói. Người đổi số giữ cửa cho bà.
-
-"Thế cũng là một thay đổi," ông nói.
+Trên đường ra, họ đi ngang quầy của Edmund & Sons, nơi người ta tặng đèn làm giải thưởng. Trên mặt quầy có một chiếc hộp dẹt với mười lăm viên vuông đánh số và một ô trống. Mọi thứ trong hộp đều đúng thứ tự, trừ viên $14$ và viên $15$ đã đổi chỗ cho nhau. Ai xếp lại đúng thì được một chiếc đèn, tấm bảng ghi như vậy. Chỉ có hai viên! Việc đó thì mất bao lâu?
 
 ## Bí mật toán học
 
-Gọi $a$ là lá bên trái và $b$ là lá bên phải. Một lần quay cần cho ta
+> **Nếu một quy tắc cho hai số trở thành phép cộng hoặc phép nhân ngay khi mỗi số mặc đúng chiếc áo của mình, thì tổng hoặc tích của mọi chiếc áo là một bất biến. Nếu thêm nữa, hai số khác nhau không bao giờ mặc áo giống nhau, thì nhìn áo là biết số cuối cùng, và kết quả không phụ thuộc vào thứ tự.**
 
-$$a' = \tfrac35a - \tfrac45b, \qquad b' = \tfrac45a + \tfrac35b.$$
+Với chiếc máy tham lam, chiếc áo là $x+1$, và ai biết $x+1$ thì biết $x$. Gọi các tờ hóa đơn là $x_1,x_2,\dots,x_n$ và tờ cuối cùng là $x$. Khi ấy
 
-Cả $a$ lẫn $b$ đều không ở lại, và tổng của chúng cũng không. Nhưng hãy bình phương hai số mới rồi cộng lại. Trong bình phương thứ nhất có $-\tfrac{24}{25}ab$, trong bình phương thứ hai có $+\tfrac{24}{25}ab$. Chúng triệt tiêu nhau, và vì $\tfrac{9}{25} + \tfrac{16}{25} = 1$ nên còn lại đúng thế này:
+$$
+x+1=(x_1+1)(x_2+1)\cdots(x_n+1)
+$$
 
-$$a'^2 + b'^2 = a^2 + b^2.$$
+Ta đọc như sau: cho mỗi tờ thêm một đồng, nhân tất cả lại, rồi cuối cùng lấy về một đồng. Dấu ba chấm nghĩa là tích cứ tiếp tục như thế cho đến tờ cuối. Với $1;\frac12;\dots;\frac1n$, cả tích là
 
-Đó là bất biến. Nó không viết trên lá bài nào cả. Phải biết làm gì với các lá bài rồi mới nhìn thấy nó.
+$$
+\frac21\cdot\frac32\cdot\frac43\cdots\frac{n+1}n=n+1
+$$
 
-| trên giá | tổng | tổng các bình phương |
-| --- | --- | --- |
-| $3;\ 4;\ 12$ | $19$ | $169$ |
-| $-1{,}4;\ 4{,}8;\ 12$ | $15{,}4$ | $169$ |
-| $0;\ 5;\ 12$ | $17$ | $169$ |
-| $-7{,}8;\ 4;\ 9{,}6$ | $5{,}8$ | $169$ |
-| $4;\ 6;\ 12$ | $22$ | $196$ |
+Mỗi tử số được giản ước với mẫu số bằng nó ở phân số sau, và chỉ còn lại $n+1$.
 
-Với hai lá bài, đó là một khoảng cách trên giấy, theo định lý Pythagoras. Với ba lá bài thì đó cũng là một khoảng cách. Hãy lấy một cái hộp cao 3, sâu 4, dài 12, rồi căng một sợi chỉ xuyên qua nó từ góc này sang góc kia. Sợi chỉ dài 13. Người đổi số có làm gì đi nữa thì ba con số vẫn luôn là một chỗ trong không gian cách điểm giữa 13, còn cái nhãn thì cách 14.
+## Sổ tay của Alice
 
-![Hình 5. Sợi chỉ xuyên qua cái hộp. Hãy đi chéo qua đáy hộp trước, rồi mới đi lên.](figs/4-room.svg)
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tích ẩn | Hình chữ nhật thiếu một góc | Nhận ra phép nhân ẩn trong $a+b+ab$ |
+| Áo của một số | Mỗi tờ hóa đơn vay một đồng | Biến một quy tắc lạ thành quy tắc đơn giản |
+| Số không làm thay đổi gì | Tờ hóa đơn ghi số $0$ | Đoán ra chiếc áo |
+| Thử hai thứ tự | Chiếc máy công bằng với ba kết quả | Sớm biết thứ tự có quan trọng hay không |
+| Tính phần thay vì tính giờ | Hai vòi nước và một chiếc bồn | Gộp những thứ không cộng trực tiếp được |
 
-::: verse
-| Bỏ ba với bốn vào đây,
-| quay xong chẳng thấy mặt mày cũ đâu.
-| Lúc nguyên lúc vụn, nông sâu,
-| mà vành đĩa nhỏ trước sau vẫn vừa.
-|
-| Tổng kia nắng sớm mưa trưa,
-| bình phương cộng lại vẫn chưa đổi gì.
-| Chấm tròn cứ thế mà đi,
-| một vòng quanh đĩa, li ti nối hàng.
+## Thử nghĩ xem
+
+1. Chiếc máy tham lam nhận ba tờ $1$, $2$ và $3$. Tờ cuối cùng ghi bao nhiêu? Hãy nói trước khi kéo cần.
+2. Cứ đến thứ Hai hằng tuần, máy vui tính hơn và trả lại $a+b-ab$. Bây giờ chiếc áo nào vừa? Và $\frac12$, $\frac13$, $\frac14$ trở thành bao nhiêu?
+3. Trên một mẩu giấy có ba số $3$, $4$ và $12$. Mỗi nước đi, ta xóa hai số $a$ và $b$ rồi viết thay vào $\frac35a-\frac45b$ và $\frac45a+\frac35b$. Có bao giờ được $4$, $6$ và $12$ không? Hãy bình phương các số rồi cộng lại.
+
+::: {.answers}
+**Lời giải.**
+
+1. $2\cdot3\cdot4=24$, bỏ đồng vay đi thì còn $23$.
+2. Chiếc áo là $1-x$, vì $1-(a+b-ab)=(1-a)(1-b)$. Vậy $\frac12\cdot\frac23\cdot\frac34=\frac14$, và tờ cuối cùng ghi $1-\frac14=\frac34$.
+3. Không. Hai bình phương mới có tổng bằng tổng hai bình phương cũ. Với $3$ và $4$, hai số mới là $-\frac75$ và $\frac{24}5$, và $\frac{49}{25}+\frac{576}{25}=25=9+16$. Trong trường hợp tổng quát, các số hạng chứa $ab$ triệt tiêu, và $\frac9{25}+\frac{16}{25}=1$. Vậy tổng ba bình phương luôn là $9+16+144=169$. Với $4$, $6$, $12$ thì tổng ấy phải là $16+36+144=196$.
 :::
 
-## Thử tại nhà: cái cần quay bằng giấy
+## Ghi chú lịch sử
 
-Hãy lấy giấy kẻ ô vuông và vẽ một dấu thập lên đó. Đặt một tờ giấy nến lên trên, để vẫn nhìn thấy các ô, rồi ghim xuyên qua cả hai tờ ở giữa dấu thập. Vẽ một chấm lên giấy nến, sang phải 3 ô và lên 4 ô. Đọc hai số, xoay tờ giấy ở trên một chút, rồi đọc lại. Lần nào các số cũng đổi. Bây giờ hãy căng một sợi chỉ từ cái ghim đến cái chấm và xoay bao nhiêu tùy thích.
+**Chiếc áo cho phép nhân.** Năm 1614, John Napier cho in một cuốn sách có nhan đề *Mirifici logarithmorum canonis descriptio*. Trong lời tựa, ông than rằng không có gì phiền cho người tính toán bằng những phép nhân và phép chia các số lớn. Vì vậy ông đặt vào chỗ của chúng những số khác, làm được cùng một việc mà chỉ cần cộng và trừ. Ông gọi chúng là lôgarit. Năm 1616, cuốn sách ra bản tiếng Anh do Edward Wright dịch. Ở đây mỗi số cũng mặc một chiếc áo, và phép nhân trở thành phép cộng.
 
-::: {.play #two-cards}
-![](figs/play-still.svg)
-
-**Một lần quay cần.** Hãy chạm vào hai lá bài. Lá thứ nhất vào bên trái, lá thứ hai vào bên phải, và cái hộp quay một lần. Hãy thử làm ra các số trên nhãn, thứ tự nào cũng được. Nếu bạn nghĩ là không làm được thì hãy nói ra, và nói vì sao. *Trên giấy: từ 3, 4 và 12, bạn muốn có 0, 5 và 12. Lá nào phải vào trước?*
-:::
-
-## Câu đố
-
-1. Người đổi số bảo là không ai thấy lại được số của mình. Hãy bỏ số 15 vào bên trái và số 5 vào bên phải. Cái gì rơi ra?
-2. Trên giá có 3, 4 và 12. Trong các nhãn sau, nhãn nào chắc chắn không làm được: 1, 5, 12 hay 2, 6, 11 hay 0, 5, 12?
-3. Ở một cái hộp khác, hai số $a$ và $b$ đi vào, và chỉ một số đi ra, là $a + b + ab$. Bạn bắt đầu với 1, 2, 3 và 4, rồi quay đến khi chỉ còn một số. Đó là số nào, và làm theo thứ tự khác thì có khác không?
-
-::: answers
-**1.** Bên trái ra $9 - 4 = 5$, bên phải ra $12 + 3 = 15$. Ông thấy lại đúng số của mình, chỉ có điều chúng đổi chỗ cho nhau. **2.** Tổng các bình phương là 170 ở nhãn thứ nhất và 161 ở nhãn thứ hai, nên cả hai đều không làm được. Nhãn thứ ba cho 169, và ta đã biết đường: số 4 vào trước, rồi đến số 3. **3.** Lúc nào cũng là 119. Hãy cộng 1 vào số đi ra: $1 + a + b + ab = (1+a)(1+b)$. Vậy nếu cộng 1 vào mỗi số rồi nhân tất cả với nhau thì tích ấy ở lại. Nó là $2 \cdot 3 \cdot 4 \cdot 5 = 120$.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Những lá bài của người đổi số sẽ phải mỗi lúc một dài. Bắt đầu từ 5 và 0, cứ thêm một lần quay thì thêm một chữ số sau dấu phẩy, và sau hai mươi lần thì chẳng ai đọc nổi.
-
-Cái đĩa rộng đúng năm ô từ giữa ra đến vành là do may mắn. Sợi chỉ dài khác đi thì phải có cái đĩa khác.
-
-Và hai tổng bình phương bằng nhau không hứa là có đường đi. Chúng chỉ không cấm. Alice đã đúng khi đòi những lá bài từng có lần rơi ra thật.
-
-## Trên bến tàu
-
-"*Mười ba*," Alice ghi vào danh sách, vì viết thế ngắn hơn viết cả lý do.
-
-"Không phải cái gì cũng đếm được," Oliver nói. Cậu nói trước khi có ai kịp nói.
-
-"Đúng thế," giáo sư nói. "Lần này các cháu phải làm gì đó với các con số trước đã. Sau đó mới có cái để cộng." Ông đang tìm chiếc khăn tay, và ông tìm thấy một cái thìa trà. "Điều đó ít khi được viết sẵn trên bài."
-
-Đồng hồ đánh mười tiếng. Sau lưng họ, cánh cửa bật mở. Đó là Edmund, người trông nom đèn ở đây, và mặt ông trắng như nến.
-
-"Có người *thắng* được một cây rồi," ông nói. "Chuyện ấy chưa từng xảy ra với chúng tôi. Tôi phải treo cây đèn tốt nhất của tôi vào chỗ đó." Ông hít một hơi thật sâu, và mặt ông từ từ hồng trở lại. "Nhưng tôi treo nó trên cái hộp dẹt. Trong hộp có mười lăm miếng gỗ, và chỉ có hai miếng nằm sai chỗ."
-
-"Trên đó có gì ạ?" Alice hỏi. "Có số không ạ?"
-
-"Có tên," Edmund nói. "Chúng chỉ trông giống số thôi. Cô cứ cộng đến nửa đêm cũng được."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Trước và sau**
-
-Năm 1669, Christiaan Huygens gửi cho Hội Hoàng gia ở London các quy tắc của ông về sự va chạm của những vật cứng. Quy tắc thứ 6 nói: tổng các tích của khối lượng mỗi vật cứng với bình phương tốc độ của nó luôn như nhau, trước và sau khi chúng gặp nhau. Các vật đổi tốc độ, và tổng thường của các tốc độ không ở lại. Nhưng các bình phương, mỗi cái nhân với khối lượng của vật ấy, thì có một tổng ở lại. Ngày nay chúng ta lấy một nửa tổng ấy và gọi nó là động năng.
-
-*Nguồn: C. Huygens, bài tóm tắt các định luật chuyển động, tạp chí Philosophical Transactions, tập 4, số 46, 1669 (tiếng Latinh, chúng tôi dịch).*
-:::
-
-::: card
-**Chưa ai biết · Cái hộp hoàn hảo**
-
-Cái hộp có các cạnh 3, 4 và 12 có một số nguyên, 13, từ góc này sang góc kia. Trên các mặt thì không may như thế: chỉ mặt có cạnh 3 và 4 mới có đường chéo nguyên, là 5. Năm 1719, Paul Halcke tìm ra một cái hộp mà cả ba mặt đều được. Các cạnh của nó là 44, 117 và 240, và đường chéo các mặt là 125, 244 và 267. Nhưng ở đó, đường dài từ góc này sang góc kia lại không phải số nguyên. Có cái hộp nào mà cả bảy độ dài đều nguyên không? Chưa ai tìm ra một cái, và cũng chưa ai chứng minh được là không có.
-
-*Nguồn: E. Weisstein, hai mục về hộp Euler và hộp hoàn hảo, Wolfram MathWorld, mathworld.wolfram.com.*
-:::
-
-::: links
-**Truyện sau:** 2.5, *Mười bốn và mười lăm*. Hai miếng gỗ nằm sai chỗ, và có một ô trống để đẩy chúng.
-
-**Quay lại:** 2.3, *Tắc kè ba màu*, nơi chỉ cần đếm là đủ. Và D1 1.6, *Chín người và số bàn tay lẻ*, nơi một cái tổng cấm cả một bữa tiệc.
-
-**Bưu thiếp từ ga D3** (Lý thuyết đồ thị): *"Alice thân mến, trên bản đồ của chúng tôi, chỉ được đi từ chấm này sang chấm kia nếu đã có người vẽ một đường nối. Chấm của cháu đi vòng quanh mà chẳng có đường nào. Xin gửi nó trở lại đường ray. Edmund & Sons, Đường nối và đường ray."*
-
-**Trong Math3 Handbook:** D11, mục 2.4, nói về bất biến đại số, có bài nhân các số ở `prop:ivt-product-board` và các câu hỏi `chk:ivt-algebraic`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "John Napier", MacTutor History of Mathematics Archive, Đại học St Andrews.*

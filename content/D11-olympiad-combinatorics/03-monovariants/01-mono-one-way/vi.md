@@ -1,276 +1,174 @@
 ---
-title: Chỉ một chiều
+title: Đâu cũng thấy dấu trừ
+form: 2
+quote: "Cộng lại ra âm mười ba, thế mà còn hỏi sao tôi kêu to."
+by: "Chuông của cột 3, khi có người hỏi thăm"
 ---
 
-::: riddle
-| Đã đi thì chẳng quay đầu,
-| bước nào cũng trọn, không đâu nửa vời.
-| Dưới kia sàn đã đợi tôi,
-| bao giờ thì chịu, nhưng rồi cũng thôi.
+Chuông thường kêu để báo có khách. Chuông trên tường phòng máng lăn bi thì kêu để than phiền. Trong sáu cái, hai cái đã kêu từ giữa trưa, mỗi cái một nhịp, và chẳng có cánh cửa nào để ra mở cho chúng chịu im.
 
-*Chương 3. Lúc nào cũng xuống dốc*
+Người khổ nhất là bác Corbren, người trông coi máng lăn bi. Mỗi lần thả một viên bi, bác bỏ mũ ra và lắng tai cho đến khi viên bi nằm yên dưới đáy, bấy giờ mới đội mũ lại. Từ trưa đến giờ bác chưa nghe thấy viên nào tới nơi. Thế là bác đứng đó từ trưa, mũ cầm trên tay, hai tai đã bắt đầu lạnh.
+
+Dưới dãy chuông treo một tấm bảng có chín ô, xếp thành ba hàng ba cột. Mỗi ô là một tấm lật: mặt trước ghi một số, mặt sau ghi đúng số ấy nhưng đổi dấu. Sau lưng $3$ là $-3$, sau lưng $-6$ là $6$. Mỗi hàng và mỗi cột có một cái chuông và một cần gạt riêng. Chuông cộng ba số trong hàng hay cột của mình, thấy tổng âm thì kêu. Cần gạt lật cùng lúc cả ba tấm, nhưng khi chuông im thì cần bị khóa. Chỉ chuông nào đang kêu mới mở khóa cho cần của mình.
+
+![Hình 1. Tấm bảng lúc giữa trưa. Hai chuông màu cam đang kêu: hàng 2 có tổng −1, cột 3 có tổng −13. Cần có núm màu cam là cần đang mở khóa.](figs/01-vi.svg)
+
+Dù trên bảng ghi những số nào, có phải lúc nào ta cũng làm cho cả sáu chuông im được không? Hay có thể gạt vụng đến mức chúng kêu mãi mãi?
+
+Khoan đọc tiếp, bạn hãy thử đã. Viết chín số ấy lên chín mảnh giấy, mặt sau ghi số đổi dấu. Thấy hàng nào hay cột nào có tổng âm thì lật cả hàng hay cả cột ấy.
+
+## Oliver chạy
+
+Oliver vớ ngay cái cần gần nhất đang mở khóa, cần của hàng 2. Ba tấm lật kêu lách cách. Chỗ cũ là $-1$, $6$, $-6$ thì nay là $1$, $-6$, $6$. Tổng của hàng trước là $-1$, giờ là $1$.
+
+![Hình 2. Một lần gạt cần của hàng 2. Ba tấm lật qua mặt kia, và tổng của hàng cũng đổi dấu theo.](figs/02-vi.svg)
+
+Chuông hàng 2 im bặt. Oliver vừa kịp đắc ý thì chuông cột 2 kêu lên. Cột này nãy giờ ngoan ngoãn lắm, tổng những $11$. Nhưng cột 2 có một ô nằm trên hàng 2, số $6$ ở đó vừa thành $-6$, mà $3-6+2$ là $-1$.
+
+Cậu gạt cột 2, thì hàng 1 và hàng 3 cùng kêu. Cậu gạt hàng 1, rồi gạt hàng 3, thì đến lượt cột 1, cái chuông cả ngày chưa hé một lời. Sửa được hàng thì dễ làm hỏng cột, vì ô nào cũng thuộc về một hàng và một cột, chiều bên này có khi mất lòng bên kia.
+
+![Hình 3. Tấm bảng lúc đầu và sau từng lần gạt của Oliver. Hàng hay cột có khung xanh là chỗ cậu sắp gạt, dấu màu cam là chuông đang kêu. Sau lần thứ năm, không còn chuông nào kêu.](figs/03-vi.svg)
+
+Sau lần gạt thứ năm, cả phòng yên lặng. Bác Corbren giơ một ngón tay. Xa xa có tiếng bi chạm đáy, và bác đội mũ lên.
+
+Nhưng như thế có phải là may không? Ngày mai bảng lại mang những số khác, mà sức một cậu bé thì có hạn. Oliver muốn biết chắc là sẽ xong ngay từ trước khi bắt tay vào gạt. Cậu đi tìm một thứ gì đó cứ mỗi lần gạt lại khá hơn. Thoạt tiên cậu đếm số chuông đang kêu, sau đó đếm số dấu trừ.
+
+| Sau lần gạt | Cần | Số chuông kêu | Số dấu trừ |
+|---|---|---:|---:|
+| lúc đầu | | 2 | 4 |
+| 1 | hàng 2 | 2 | 3 |
+| 2 | cột 2 | 3 | 4 |
+| 3 | hàng 1 | 1 | 3 |
+| 4 | hàng 3 | 1 | 2 |
+| 5 | cột 1 | 0 | 1 |
+
+Lần gạt thứ hai làm hỏng cả hai cách đếm: chuông kêu nhiều hơn, dấu trừ cũng nhiều hơn. Vậy cả hai con số ấy đều chẳng hứa được điều gì. Một con số đã có lần xấu đi thì còn có thể xấu đi lần nữa, và biết đâu cứ thế quay vòng mãi.
+
+::: {.verse}
+**Người đi dỗ chuông**
+
+| Dỗ xong hàng dưới vừa im,
+| Cột bên đã réo như chim đòi mồi.
+| Cột kia dỗ mãi mới thôi,
+| Hai hàng hai phía tức thời kêu vang.
+|
+| "Mới vừa dỗ đấy, hỡi hàng!"
+| "Vừa im lại hỏng, mời sang dỗ nhờ!"
+| Chạy từ trưa đến bây giờ,
+| Mồ hôi ướt áo, mệt phờ đôi chân.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đây là buổi tối thứ ba ở Phố Thách Đố trên cầu cảng. Ai thắp sáng được cả mười hai ngọn đèn trên cửa thì thắng cả khu phố, nhưng chỉ người thắng gian của tối ấy mới được gạt một cái cần. Hai lần rồi người ấy là nhà vô địch, người chỉ nói một câu lúc sáu giờ năm phút và lần nào cũng đúng. Bây giờ có năm ngọn đèn sáng, và tỉ số là tám với mười bốn. Đêm qua Oliver và Alice nằm thao thức trong quán trọ và nghe có cái gì đang lăn.
+## Một con số cho cả tấm bảng
+
+Alice thì đã thôi nhìn từng hàng từng cột. Hàng nào, cột nào cũng chỉ lo cho mình, có hỏi một cái chuông đang dỗi xem cả tấm bảng ra sao thì cũng bằng thừa. Cô bé muốn một con số chung cho cả chín ô, và cô làm cách giản dị nhất: cộng hết lại. Giữa trưa, **tổng của cả bảng** là $T=4$.
+
+Một lần gạt làm gì với $T$? Có ba tấm lật, sáu tấm còn lại chẳng hay biết gì. Vậy tổng của hàng hay cột vừa gạt thay đổi bao nhiêu thì $T$ thay đổi bấy nhiêu. Mà về tổng ấy, ta biết hai điều. Trước khi gạt, tổng ấy âm, vì nếu không thì cần đã bị khóa. Sau khi gạt, tổng ấy đổi dấu, vì cả ba số đều đổi dấu. Một hàng có tổng $-3$ thành một hàng có tổng $3$, và $T$ tăng thêm $6$. Nói chung:
+
+$$-s\ \longrightarrow\ s,\qquad T\ \longrightarrow\ T+2s\qquad(s>0)$$
+
+![Hình 4. Lần gạt thứ tư, ở hàng 3. Sáu ô không bị lật vẫn có tổng 15. Trước khi gạt, hàng 3 bớt đi 3. Sau khi gạt, hàng 3 thêm vào 3. Vì thế tổng cả bảng đi từ 12 lên 18.](figs/04-vi.svg)
+
+Gạt hàng hay gạt cột, cũng vậy. Ở chỗ khác có bao nhiêu chuông thức dậy, cũng vậy. Đây vẫn là năm lần gạt khi nãy, có thêm tổng cả bảng ở cột cuối.
+
+| Lần gạt | Cần | Tổng của hàng (cột) lúc trước | và lúc sau | Tổng cả bảng $T$ |
+|---|---|---:|---:|---:|
+| lúc đầu | | | | 4 |
+| 1 | hàng 2 | −1 | 1 | 6 |
+| 2 | cột 2 | −1 | 1 | 8 |
+| 3 | hàng 1 | −2 | 2 | 12 |
+| 4 | hàng 3 | −3 | 3 | 18 |
+| 5 | cột 1 | −6 | 6 | 30 |
+
+Mấy cái chuông lúc thì bảo "khá hơn", lúc thì bảo "tệ hơn". Tổng cả bảng chỉ nói một câu "khá hơn". Một con số như vậy, tính cho cả tấm bảng ở mỗi lúc và không bao giờ đổi chiều, dù ta đi nước nào, miễn là đúng luật, gọi là một **nửa bất biến**. Có sách gọi là đơn biến. Ở Chương 2 ta đi tìm những con số giữ nguyên sau mỗi nước đi, gọi là bất biến. Nửa bất biến thì được phép thay đổi, nhưng chỉ theo một chiều. Cũng có nước đi mà nửa bất biến đứng yên, và trong chương này ta sẽ gặp hai con số như thế. Tổng cả bảng thì hơn mức ấy: lần gạt nào cũng tăng, và bây giờ ta cần đúng điều này.
+
+## Vì sao không thể kéo dài mãi
+
+"Cứ tăng mãi thì phải dừng chứ," Oliver nói.
+
+Mới đúng một nửa. Số giây kể từ giữa trưa cũng cứ tăng, mà có chịu dừng bao giờ. Phải có cái gì chắn lại. Ở đây cái chắn lại là một trần nhà. Dù lật thế nào, một ô có số $6$ cũng chỉ góp được nhiều nhất là $6$. Nếu cả chín ô đều quay mặt dương ra, tổng sẽ là
+
+$$2+3+1+1+6+6+5+2+6=32$$
+
+và không bao giờ vượt quá $32$ được. Tổng cũng không thể nhích dần lên trần bằng những đoạn mỗi lúc một ngắn. Các tổng đều là số nguyên, nên $s$ ít nhất là $1$, và mỗi lần gạt nâng $T$ lên ít nhất $2$. Từ $4$ đến $32$ còn $28$, chỉ đủ chỗ cho nhiều nhất $28:2=14$ lần gạt. Oliver có chạy vụng đến đâu, thì chậm nhất là sau lần thứ mười bốn, cậu cũng hết cần để gạt.
+
+![Hình 5. Tổng cả bảng sau mỗi lần gạt. Mỗi lần tăng ít nhất 2, và không lần nào chui qua được trần 32.](figs/05-vi.svg)
+
+Còn một lý do thứ hai, chẳng cần đến số nguyên. Mỗi ô chỉ có hai mặt, nên tấm bảng có cả thảy $2^9=512$ kiểu. Nếu lần gạt nào $T$ cũng tăng, thì không kiểu nào quay lại được, vì quay lại tức là mang theo cái tổng cũ nhỏ hơn. Vậy sau nhiều nhất $511$ lần gạt thì chẳng còn kiểu nào chưa gặp. Con số này kém xa $14$, nhưng dùng được cho cả tấm bảng ghi toàn phân số.
+
+Khi mọi thứ dừng lại, ta biết được gì? Chỉ dừng khi không còn cần nào mở khóa. Nghĩa là không chuông nào kêu, tức là không hàng nào, cột nào có tổng âm. Thế là ta biết thêm một điều về các bảng số, chẳng dính gì đến chuông. **Với bảng số nào cũng chọn được một số hàng và một số cột, đem đổi dấu cả hàng, cả cột, để cuối cùng không hàng nào, cột nào có tổng âm.** Bảng có bao nhiêu hàng, bao nhiêu cột cũng vậy. Với $m$ hàng và $n$ cột, gạt vào đâu thì tổng ở đó vẫn đổi từ $-s$ thành $s$, và tấm bảng vẫn chỉ có hữu hạn kiểu, cả thảy $2^{mn}$. Không ai phải đoán là những hàng nào, cột nào. Cứ gạt cho đến khi im, còn con số đang tăng thì bảo đảm là sẽ có lúc im.
+
+## Điều mà tổng không nói
+
+Alice lật chín tấm trở lại như lúc giữa trưa, rồi chỉ gạt đúng một cần, cần của cột 3. Cả sáu chuông im bặt. Tấm bảng lúc này giống hệt tấm bảng mà Oliver có được sau năm lần gạt. Cậu đứng nhìn cái cần ấy một lúc lâu, như người vừa bơi qua sông thì nhìn thấy cây cầu.
+
+Tổng cả bảng không biết đường nào ngắn nhất. Ngay cả đường ấy dẫn đến đâu, tổng cũng không biết. Thử gạt hàng 2 trước, rồi cột 3, rồi cột 2: chuông cũng im hết, nhưng trên một tấm bảng khác.
+
+![Hình 6. Hai tấm bảng yên lặng, cùng đi từ một chỗ. Ở tấm bên phải, tổng cả bảng chỉ là 10, còn hàng 1 có tổng đúng bằng 0, chẳng xúc phạm ai. Tổng từng hàng, từng cột ghi ở rìa.](figs/06-vi.svg)
+
+Tổng của tấm bên phải đáng lẽ còn lớn hơn được, vì tấm bên trái có những $30$. Nhưng không cần nào mở khóa, nên chẳng ai gạt thêm được gì. Nửa bất biến hứa rằng ta sẽ dừng. Còn dừng ở chỗ tốt nhất hay không thì chẳng thấy hứa.
+
+Lời hứa ấy còn phải dựa vào luật chơi. Bác Corbren nghe thấy chữ "khóa" thì không thích. Bác chậm rãi xách bình dầu đi từ cần này sang cần khác, và sau đó muốn gạt cần nào lúc nào cũng được. Oliver gạt hàng 1 trên tấm bảng đang yên. Tổng của hàng là $6$, nên tổng cả bảng tụt từ $30$ xuống $18$. Cậu gạt lần nữa, lại lên $30$. Cứ thế cậu có thể gạt đến bữa tối. Hễ được lật cả những hàng, những cột có tổng dương thì $T$ lên rồi lại xuống, và chẳng cho ta biết điều gì.
+
+## Con đường đã đi
+
+Vậy dấu hiệu để nhận ra loại bài này là: sửa chỗ này thì có khi hỏng chỗ kia. Khi ấy đừng chạy theo chỗ hỏng quanh tấm bảng. Hãy tìm một con số chung cho tất cả, xem mỗi nước đi đúng luật làm gì với con số ấy, rồi tìm cái trần hoặc cái sàn.
+
+![Hình 7. Những việc phải làm, và mỗi việc cho ta điều gì.](figs/07-vi.svg)
+
+::: {.verse}
+**Lời của trần nhà**
+
+| Cứ leo dọc, leo ngang,
+| Ít ra cũng hai nấc,
+| Mặc cho chuông kêu vang,
+| Ta không hề nhúc nhắc.
+|
+| Bạn chẳng bao giờ xuống,
+| Ta thì mãi đứng yên,
+| Nên dù leo luống cuống
+| Cũng hết chỗ mà lên.
 :::
 
-Gian thứ ba thì nghe thấy trước, rồi mới nhìn thấy. Nó lạch cạch, lộc cộc, tí tách, và tít trên mái có cái gì cứ chạy vòng quanh mãi mà không quyết định được.
-
-Đó là một đường lăn bi. Nó bắt đầu từ xà nhà, kết thúc dưới sàn, và ở giữa thì nó chẳng vội. Những cái máng gỗ chạy dọc tường, chui qua nhau rồi mất hút trong những vòng xoắn. Bi thì từ to như quả táo cho đến nhỏ như hạt đậu. Xen vào giữa, trên giá và trên những cái bàn con, là những cỗ máy tự chạy lấy khi đã có người đẩy một cái.
-
-"Nửa đêm đóng cửa!" Talbrisk kêu từ trên thang. "Nửa đêm đóng cửa! Nửa đêm đóng cửa, nếu đến lúc ấy thứ cuối cùng đã dừng."
-
-Chẳng ai nghe câu thứ ba. Alice đang nhìn một đôi giày.
-
-Đôi giày để cạnh cửa, chiếc nọ bên chiếc kia, mũi quay ra phố. Một bà to ngang đi dép nỉ vừa đặt chúng xuống đó. Bà cầm một cây chổi cao hơn cả bà, và bà ngước nhìn những viên bi như người ta nhìn trời mưa.
-
-"Tôi quét dọn," bà nói, khi thấy Alice nhìn. "Khi nào chúng xuống hết. Đôi giày để sẵn đấy, nhỡ hôm nay được về sớm." Bà nghĩ một lát. "Chưa hôm nào sớm cả. Tối nay bao giờ thì xong?"
-
-Nhưng bà hỏi mà không quay đầu lại, và đúng lúc ấy nhà vô địch bước vào.
-
-## Hai tiếng gõ
-
-Bên lối vào có một cái túi da treo trên móc, đáy túi có một lỗ thủng. Trước cái túi dựng một tấm bảng, và trên bảng là câu hỏi cho nửa đêm.
-
-> **CÁI TÚI. MỖI GIÂY RƠI RA MỘT VIÊN.**
->
-> *Khi một viên đã rơi ra, bạn được bỏ vào bao nhiêu viên nhỏ hơn tùy thích.*
->
-> Nó có dừng không, và vì sao? *(3 điểm)*
->
-> Lâu nhất là bao lâu? *(2 điểm)*
->
-> Lúc cuối trông nó thế nào? *(2 điểm)*
-
-Nhà vô địch nhìn vào cái túi, lâu bằng người ta nhìn vào một thùng thư. Rồi cây gậy gõ hai lần. *Cạch. Cạch.*
-
-"Nó dừng," nhà vô địch nói. "Cuối cùng nó rỗng."
-
-"Ồ ồ ồ," đám đông nói. "Ba điểm! Và hai điểm! Là năm!" Talbrisk kêu từ trên thang, và ông viết lên bảng. Nhà vô địch đi về phía cửa sổ, nơi tách trà đã chờ sẵn.
-
-Alice đếm lại những tiếng gõ trong đầu. Hai. Cô đếm số dòng trên bảng. Ba. Ở dòng giữa chẳng có gì.
-
-![Hình 1. Gian phòng của những viên bi lúc sáu giờ năm phút. Trên bảng có ba dòng, và một dòng còn trống.](figs/1-hall.svg)
-
-"Còn hai điểm nữa," cô nói với Oliver.
-
-"Trước hết phải biết vì sao nó dừng đã," Oliver nói. Trên cái túi có buộc một mẩu giấy: *Từ chín giờ.* "Vậy từ giờ đến chín giờ làm gì?"
-
-Có cái gì gầm gừ ngay bên cạnh cậu.
-
-## Cái Khung Càu Nhàu
-
-Đó là một cái khung gỗ có mười hai cái đĩa, ba hàng, mỗi hàng bốn cái. Hai mặt đĩa có cùng một số, mặt này dấu cộng, mặt kia dấu trừ. Cuối mỗi hàng và dưới mỗi cột có một cái núm. Vặn núm thì cả hàng hay cả cột ấy lật. Và đâu đó bên trong có một cái kèn sậy, kêu như một ông chú vừa ăn trưa xong.
-
-"Nó khó tính lắm," ông béo nói. Hai cậu con trai của ông ngồi dưới sàn, tay bịt tai. "Nó cộng. Hàng nào cũng cộng, cột nào cũng cộng. Tổng nào ra số âm thì nó càu nhàu, và ta được lật chỗ ấy. Chỉ chỗ ấy thôi. Khi không còn tổng nào âm nữa thì nó im." Ông lau trán. "Người ta bảo thế."
-
-"Dễ thôi ạ," Oliver nói.
-
-"Tôi cũng đã nói thế đấy."
-
-![Hình 2. Cái Khung Càu Nhàu. Cuối mỗi hàng và dưới mỗi cột là tổng của nó. Chỉ có một tổng âm. Nếu lật hàng ấy thì chuyện gì xảy ra?](figs/1-grumbler.svg)
-
-Chỉ hàng thứ hai có tổng âm. Các đĩa của nó ghi 3, 1, 1 và trừ 6, cộng lại là trừ 1. Oliver vặn núm. Các đĩa lật lách cách, và bây giờ hàng ấy được cộng 1 và hài lòng. Im được nửa giây.
-
-Rồi cái khung càu nhàu ở ba chỗ cùng một lúc.
-
-"Anh chữa một chỗ," Oliver nói, "mà hỏng ba chỗ!"
-
-"Mời cháu nhập hội," ông béo nói.
-
-Bây giờ cột thứ nhất là trừ 6, cột thứ hai trừ 2, cột thứ ba trừ 1. Oliver lật cột thứ nhất. Rồi cột thứ hai. Rồi cột thứ ba. Cậu làm nhanh, và sau mỗi lần lật Alice chép lại cả cái khung, vì cái gì cô cũng chép. Rồi chỉ còn hàng thứ ba càu nhàu. Cậu lật nó. Thế là cột thứ ba lại âm, tệ hơn lúc trước.
-
-"Nhưng cột ấy anh làm rồi mà!" Oliver nói.
-
-"Tôi cũng gặp nó hai lần," ông béo nói. "Rồi tôi thôi. Chữa trên thì hỏng bên cạnh, chữa bên cạnh thì hỏng trên. Cứ thế mà chạy vòng quanh."
-
-"Thế bao giờ thì xong?" bà quét dọn hỏi, đúng lúc bà cầm chổi đi ngang qua. Không ai trả lời bà.
-
-Oliver đặt tay lên núm mà không vặn. Trông thì đúng là một vòng tròn. Nhưng có phải thế không? Làm sao biết được cái khung này trước đó chưa từng xuất hiện?
-
-## Những vạch trên tường
-
-"Em có đủ cả đây," Alice nói, và cô giơ quyển sổ trước mũi cậu. "Sáu cái khung. Không có hai cái nào giống nhau."
-
-"Mới có sáu cái. Vòng tròn có thể dài hơn."
-
-Cậu nói đúng, và cô không thích thế. Vậy là hai anh em tìm trong sáu cái khung xem có gì mách cho họ không. Trước hết Alice đếm số chỗ càu nhàu. Một, ba, ba, hai, một, một. Số ấy lúc lên lúc xuống, chẳng dùng được việc gì.
-
-"Tất cả," Oliver nói. "Cộng tất cả lại. Cả mười hai cái."
-
-Cô cộng. Lúc đầu cả mười hai cái đĩa cộng lại là 2. Sau lần lật thứ nhất là 4. Rồi 16. Rồi 20, rồi 22, rồi 24.
-
-Oliver lấy viên phấn cạnh tấm bảng. Trên khoảng tường giữa hai cái máng, cậu vạch cho mỗi số một vạch, vạch sau cao hơn vạch trước.
-
-"Ôi, đừng vẽ lên tường," bà quét dọn nói.
-
-"Nó chỉ có lên!" Oliver nói.
-
-"Nó mới lên năm lần thôi," Alice nói. "Vì sao?"
-
-Cậu nhìn cột thứ nhất. "Cột này là trừ sáu. Anh lật nó, và nó thành cộng sáu. Những chỗ khác vẫn thế. Vậy là cả khung được thêm mười hai. Từ bốn lên mười sáu!" Cậu đặt ngón tay lên hai vạch ấy. "Anh chỉ được lật chỗ nào âm. Nên lần nào cũng thêm. Nó *không thể* bớt được."
-
-"Vậy thì không thể là vòng tròn," Alice nói chậm rãi. "Nếu anh quay về một cái khung cũ thì tổng cũng phải là tổng cũ. Mà anh không xuống lại được chỗ ấy nữa."
-
-Ông béo nhìn những vạch phấn. "Thế ra lần nào tôi cũng ở một chỗ khác à?" ông hỏi. "Trông thì y như nhau."
-
-"Lúc nào bác cũng ở cao hơn ạ," Oliver nói.
-
-"Nhưng thế vẫn chưa đủ," Alice nói.
-
-"Sao lại chưa?"
-
-"Còn nhiều tường lắm." Cô chỉ lên xà nhà. "Biết đâu nó cứ lên mãi, và càu nhàu suốt dọc đường."
-
-Cả hai nhìn cái khung. Đĩa nào cũng có mặt cộng và mặt trừ. Tổng cao nhất có thể có là bao nhiêu?
-
-Alice chép lại mười hai số một lần nữa, và lần này cô bỏ hết dấu trừ. 5, 5, 4, 6. Rồi 3, 1, 1, 6. Rồi 2, 4, 4, 1. "Nếu cái nào cũng ngửa mặt cộng thì được bốn mươi hai," cô nói. "Không lần lật nào biến hai thành bảy được. Các số ở nguyên, chỉ có dấu là thay đổi. Trong này không có nhiều hơn bốn mươi hai." Cô lấy viên phấn, kiễng chân lên và kẻ một vạch thật đậm ngang bức tường. Bà quét dọn nhắm mắt lại.
-
-"Nó đi lên," Oliver nói, "bằng những số nguyên, và trên đầu có một cái nắp. Vậy nó phải dừng. Mà nó chỉ dừng khi không còn gì để lật."
-
-"Và chỉ không còn gì để lật," Alice nói, "khi không còn ai càu nhàu."
-
-Họ chưa thấy chỗ kết thúc, mà đã biết là nó sẽ đến. Cột thứ ba vẫn là trừ 7. Oliver đặt tay lên núm và nhìn quanh xem mọi người có đang nhìn không.
-
-"Thêm mười bốn nữa," Alice nói. "Ba mươi tám."
-
-Cậu vặn.
-
-Cái khung không nói gì. Nó không nói gì suốt một giây, rồi suốt một giây nữa, và hai cậu bé bỏ ngón tay ra khỏi tai. Có cái gì trong khung kêu tách một tiếng nhỏ, như ai đặt một tách trà xuống.
-
-Alice cộng cả mười hai cái. "Ba mươi tám," cô nói giữa im lặng.
-
-![Hình 3. Những vạch trên tường. Mỗi lần lật nâng tổng của cả mười hai cái đĩa lên. Vạch đậm trên cùng là của Alice.](figs/1-wall.svg)
-
-## Điều luật
-
-"Có một từ cho chuyện ấy," giáo sư nói. Ông ngồi trên ghế dài dưới cái máng thấp nhất, và những viên bi chạy qua sau đầu ông như những ý nghĩ. "Hôm qua các cháu tìm một thứ ở lại. Hôm nay các cháu có một thứ chỉ đi về một phía. Người ta gọi nó là đơn biến."
-
-"Nghe như tên một thứ thuốc ho," Oliver nói.
-
-"Dùng cũng như thuốc ho đấy. Tìm được rồi thì lúc nào cũng nên mang theo."
-
-Alice giở sang trang mới. *Cái gì đi một chiều*, cô viết ở trên cùng và gạch chân. Bên dưới cô viết: *tổng của tất cả, đi lên*. Rồi cô nhìn chữ *ở lại* ở trang trước. "Số bốn mươi hai thì ở lại," cô nói. "Em cần cả hai. Một thứ đi, và một thứ không đi."
-
-Oliver đang ở vào tâm trạng mà người ta hay làm ra luật. Dưới những vạch phấn, cậu viết thật to:
-
-*CÁI GÌ LÚC NÀO CŨNG ĐI MỘT CHIỀU, VÀ CÓ BỨC TƯỜNG TRƯỚC MẶT, THÌ PHẢI DỪNG.*
-
-"Cái túi cũng dùng được luật này," cậu nói. "Nó vơi dần, và nó có đáy. Xong! Ba điểm."
-
-"Phải dừng thật à?" có ai hỏi.
-
-Ở bàn bên cạnh là bà cụ hôm qua, trước mặt bà là một miếng bánh anh đào trên đĩa. Bà đọc điều luật của Oliver từ chữ đầu đến chữ cuối. Rồi bà cắt miếng bánh ra đúng một nửa, ăn một nửa, hài lòng nhìn phần còn lại, và lại cắt nó ra làm đôi.
-
-Đồng hồ trên cầu cảng đánh bảy tiếng.
+Bác Corbren vặn khóa lại như cũ. Trong yên lặng, nghe được một viên bi lăn trong cái máng dài nhất, rồi hai viên, rồi một tiếng cạch, như thể viên này vừa đẩy viên kia. Những thứ cứ xô đẩy nhau, viên này nhường chỗ lại làm phiền viên khác, thì có bao giờ nằm yên được không?
 
 ## Bí mật toán học
 
-Hãy viết các số nguyên vào một cái bảng. Bạn được chọn một hàng hoặc một cột có tổng âm và đổi dấu mọi số trong đó. Có phải lần nào việc ấy cũng kết thúc?
+> **Nửa bất biến** của một quá trình là một con số tính được ở mỗi thế và không bao giờ đổi chiều: sau mỗi nước đi đúng luật, con số ấy thay đổi theo một chiều đã định hoặc đứng yên.
+>
+> **Để chứng minh là quá trình phải dừng** thì như thế chưa đủ. Con số phải thay đổi sau mọi nước đi, hoặc ít ra không thể đứng yên mãi. Lại phải có lý do khiến sự thay đổi không kéo dài vô tận.
+>
+> **Bảng số.** Một nước đi đổi dấu tất cả các số trong một hàng hay một cột có tổng âm $-s$. Khi ấy tổng $T$ của cả bảng tăng thêm $2s$, nên không lúc nào đứng yên.
+>
+> **Vì sao phải dừng.** $T$ không bao giờ lớn hơn $A$, tổng của các số sau khi bỏ dấu trừ. Nếu mọi số đều nguyên thì mỗi nước đi tăng ít nhất $2$, nên từ một bảng có tổng $T$ chỉ đi được nhiều nhất $\dfrac{A-T}2$ nước.
+>
+> **Khi các số không nguyên.** Tấm bảng chỉ có hữu hạn kiểu, và không kiểu nào quay lại, nên quá trình cũng phải dừng.
+>
+> **Lúc dừng** không còn hàng nào hay cột nào có tổng âm. Vậy bảng số nào cũng có một cách đổi dấu như thế.
 
-Hãy nhìn tổng $T$ của mọi số trong bảng. Một hàng có tổng $r < 0$ góp vào đó $r$. Lật xong thì nó góp $-r$, còn những hàng khác vẫn góp như cũ. Vậy
+Mũi tên trong truyện đọc là "trở thành". Số sau khi bỏ dấu trừ gọi là giá trị tuyệt đối, nên $A$ là tổng các giá trị tuyệt đối. Khi lật các ô, $A$ không đổi. Vậy $A$ là một bất biến, và chính $A$ làm trần nhà cho nửa bất biến $T$.
 
-$$T_{\text{new}} = T_{\text{old}} - 2r > T_{\text{old}} .$$
+## Sổ tay của Alice
 
-Ở đây $T_{\text{old}}$ là tổng trước khi lật và $T_{\text{new}}$ là tổng sau khi lật. Lần lật nào cũng nâng $T$ lên. Vì thế không cái bảng nào quay lại.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nửa bất biến | Tổng cả bảng, dưới sáu cái chuông | Thấy được sự tiến bộ mà từng hàng, từng cột không cho thấy |
+| Kiểm tra nước đi | Sáu ô chẳng hay biết gì | Biết chắc lần nào cũng tăng, không chỉ trong ví dụ |
+| Cái trần và mức tăng ít nhất | Cầu thang dưới trần nhà | Bảo đảm sẽ dừng, và chặn được số nước đi |
+| Thế cũ không trở lại | 512 kiểu của một tấm bảng | Bảo đảm sẽ dừng, kể cả với phân số |
+| Điều con số không nói | Hai tấm bảng yên lặng, 30 và 10 | Đừng tưởng chỗ dừng là chỗ tốt nhất |
 
-Bây giờ hãy lấy tổng $A$ của mọi số khi bỏ dấu trừ. Không lần lật nào thay đổi nó, và $T$ không bao giờ lớn hơn $A$. Trong gian phòng thì $A = 42$. Những số nguyên lần nào cũng tăng mà không bao giờ vượt quá $42$ thì phải hết. Và chỗ kết thúc chỉ có thể là một cái bảng không còn hàng nào, cột nào âm.
+## Thử nghĩ xem
 
-Một đại lượng mà bước nào cũng đẩy về cùng một phía, hoặc để yên, thì gọi là một **đơn biến**. Nếu bước nào cũng làm nó thay đổi thì nó là đơn biến ngặt. Đây là sáu lần lật của Oliver:
+1. Vì sao hàng có tổng $0$ thì chuông không kêu? Nếu cho phép lật cả những hàng như thế, lời hứa sẽ hỏng ở đâu?
+2. Một tấm bảng khác có hàng trên là $-1$, $2$ và hàng dưới là $3$, $-5$. Có thể gạt nhiều nhất mấy lần?
+3. Giả sử các số đều là bội của $0{,}5$, như $1{,}5$ hay $-0{,}5$. Mỗi lần gạt, tổng cả bảng tăng ít nhất bao nhiêu?
 
-| Đã lật | Tổng của nó | Tổng của tất cả |
-| --- | --- | --- |
-| lúc đầu | | $2$ |
-| hàng 2 | $-1$ | $4$ |
-| cột 1 | $-6$ | $16$ |
-| cột 2 | $-2$ | $20$ |
-| cột 3 | $-1$ | $22$ |
-| hàng 3 | $-1$ | $24$ |
-| cột 3 | $-7$ | $38$ |
-
-Ở đây ta còn được cho không một điều. Cái bảng số nguyên *nào* cũng làm cho im được bằng cách lật hàng và lật cột. Chỉ cần cứ chữa mãi chỗ đang càu nhàu.
-
-::: verse
-| Chữa trên thì dưới lại kêu,
-| chữa ngang thì dọc càng nhiều tiếng than.
-| Ngỡ mình cứ chạy quanh bàn,
-| chạy từ sáu giờ, gian nan một vòng.
-|
-| Thì cầm viên phấn thử xong,
-| mỗi lần một vạch, bạn trông lên tường.
-| Có đâu quanh quẩn một đường,
-| mỗi lần lại đứng cao hơn chỗ vừa.
+::: {.answers}
+**Lời giải.** 1. Số $0$ không phải là số âm, nên chuông không có cớ gì để kêu. Nếu lật một hàng như thế, tổng của hàng vẫn là $0$ và tổng cả bảng không tăng. Khi ấy có thể lật đi lật lại mãi, và không ai dám hứa là sẽ dừng. 2. Tổng cả bảng là $-1$, còn trần là $1+2+3+5=11$. Khoảng cách là $12$, nên nhiều nhất là $6$ lần. 3. Lúc này tổng của mỗi hàng là một bội của $0{,}5$. Nếu âm thì tổng ấy nhiều nhất là $-0{,}5$, và tổng cả bảng tăng ít nhất $1$. Vậy lý do cũ vẫn dùng được, chỉ khác mức tăng ít nhất.
 :::
 
-## Thử tại nhà: cái khung bằng đồng xu
+## Ghi chú lịch sử
 
-Hãy xếp chín đồng xu thành ba hàng, mỗi hàng ba đồng. Hàng nào hoặc cột nào có nhiều mặt sấp hơn mặt ngửa thì lật cả ba đồng của nó. Cứ làm cho đến khi không còn hàng nào, cột nào như thế. Sau mỗi lần lật, hãy đếm số mặt ngửa. Số ấy chỉ có tăng, và chậm nhất là đến chín thì phải xong.
+**Một hình ngũ giác ở Warsaw.** Ngày 9 tháng 7 năm 1986, tại Warsaw, kỳ thi Olympic Toán học Quốc tế ra một bài có cùng cốt lõi. Ở mỗi đỉnh của một ngũ giác đều có một số nguyên, và tổng năm số là số dương. Nếu ba số $x$, $y$, $z$ đứng liền nhau mà số ở giữa âm, ta được thay chúng bằng $x+y$, $-y$ và $z+y$. Cứ làm như thế chừng nào trong năm số còn một số âm. Câu hỏi là quá trình ấy có nhất định phải dừng không. Ở đây tổng chẳng giúp được gì, vì sau mỗi nước đi tổng vẫn như cũ. Phải tìm một con số khác khéo hơn, và trong phòng thí nghiệm ở cuối chương, bạn sẽ được xem một con số như thế đi xuống.
 
-::: {.play #one-grumbler}
-![](figs/play-still.svg)
-
-**Cái Khung Càu Nhàu.** Những tổng màu đỏ là tổng âm. Hãy chạm vào một tổng như thế, và hàng hoặc cột của nó lật. Sau mỗi lần lật, hãy nhìn cái vạch trên tường. Có thể xong sau ba lần. Còn nếu bạn muốn nó càu nhàu càng lâu càng tốt? Không ai được quá sáu lần. *Trên giấy: viết mười hai số của hình thứ hai lên những mẩu giấy, mặt trước dấu cộng, mặt sau dấu trừ, rồi lật chúng.*
-:::
-
-## Câu đố
-
-1. Một cái khung nhỏ có hai hàng là $-5, 4$ và $2, -2$. Lúc đầu được lật hàng nào, cột nào, và sau mỗi lần lật thì tổng của tất cả là bao nhiêu?
-2. Có người đưa cho bạn một cái khung mà đĩa nào cũng ngửa mặt cộng. Nó có bao giờ càu nhàu không?
-3. Bà quét dọn đã hỏi hai lần rằng bao giờ thì xong. Với cái khung trong phòng, lúc đầu tổng là $2$ và không bao giờ vượt quá $42$. Mỗi lần lật nâng nó lên ít nhất $2$. Có thể nói gì với bà?
-
-::: answers
-**1.** Hàng 1 có tổng $-1$, cột 1 có tổng $-3$. Những tổng khác không âm. Lật hàng 1 trước thì tổng đi từ $-1$ lên $1$, rồi cột 2 thành $-6$ và đưa tổng lên $13$. Lật cột 1 trước thì tổng lên $5$, rồi hàng 2 thành $-4$ và cũng đưa tổng lên $13$. Đến đó thì im. **2.** Không. Tổng nào cũng dương, và chẳng ai được lật gì cả. **3.** "Nhiều nhất là 20 lần lật ạ." Từ $2$ đến $42$ là $40$, tức là $20$ bước, mỗi bước $2$. Với những số của cái khung này thì không ai đi được quá sáu lần, nhưng muốn nói số 20 thì chẳng cần thử gì cả.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Điều luật của Oliver trên tường là sai. Với cái khung thì nó đúng, vì ở đó tổng tăng theo số nguyên. Không có số nguyên thì sao? Đó chính là điều bà cụ đang chỉ cho cậu thấy bằng miếng bánh của mình.
-
-Một đơn biến cũng có thể đứng yên một lúc, và khi ấy người ta vẫn có thể trở về một thế cũ. Muốn chống lại cái vòng tròn của ông béo thì phải có một đơn biến ngặt.
-
-Và không ai mách trước là nên cộng cái gì. Alice đã thử đếm số chỗ càu nhàu trước, và ý ấy không hề tệ hơn.
-
-## Trên bến tàu
-
-Họ có năm phút, và Oliver ngồi hết năm phút ấy ở bậc thang thấp nhất, cằm tì lên hai nắm tay. Dưới cầu cảng, nước biển vào, rồi ra, rồi lại vào.
-
-"Cái đó thì không đi một chiều," Alice nói.
-
-"Anh có nói chuyện biển đâu. Anh nói chuyện bánh." Cậu lấy ngón tay ướt vẽ lên gỗ. "Lần nào nó cũng nhỏ đi. Mà nó không thể ít hơn không có gì. Vậy là có tường. Vậy là phải dừng."
-
-"Bà ấy vẫn đang ăn," Alice nói.
-
-Họ lắng nghe. Qua những tấm ván nghe thấy tiếng bi lăn, rồi, nhỏ mà rõ, tiếng dao chạm đĩa. Rồi im. Rồi lại tiếng dao.
-
-"Chắc miếng bánh to," Oliver nói. Nhưng chính cậu cũng không tin.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Cái đồng hồ biết lăn**
-
-Phần lớn đồng hồ cũ chạy bằng quả lắc hoặc bánh lắc. Năm 1808 William Congreve lấy bằng sáng chế cho một cái đồng hồ chạy bằng viên bi thép. Viên bi chạy xuống theo một đường zích zắc trên cái bàn nghiêng. Đến cuối đường nó chạm vào một cái cần, và cái cần làm bàn nghiêng sang phía kia, thế là viên bi chạy ngược lại. Ở một bản làm lại, nay ở Greenwich, mỗi lượt mất khoảng mười lăm giây. Lúc nào viên bi cũng chạy xuống dốc, thế mà nó không bao giờ xuống hẳn, chừng nào còn có người lên dây cót. Congreve nổi tiếng hơn nhờ những quả tên lửa dùng trong chiến tranh.
-
-*Nguồn: Royal Museums Greenwich, hiện vật ZAA0176; Science Museum Group, hiện vật 1976-353.*
-:::
-
-::: card
-**Nguyên văn lời họ · Xin mang cái máy đến**
-
-Ai muốn có bằng sáng chế ở Hoa Kỳ thì gửi bản mô tả và bản vẽ. Không cần gửi cái máy. Có một ngoại lệ, ghi trong sách hướng dẫn của người xét đơn: trừ những hồ sơ có dính đến chuyển động vĩnh cửu, thông thường cơ quan này không đòi một mô hình để chứng tỏ rằng thiết bị chạy được. Vậy ai nói rằng máy của mình chạy mãi mãi mà chẳng cần gì đẩy, người ấy có thể được yêu cầu cho xem máy.
-
-*Nguồn: Manual of Patent Examining Procedure, mục 608.03, Cơ quan Sáng chế và Nhãn hiệu Hoa Kỳ, uspto.gov.*
-:::
-
-::: links
-**Truyện sau:** 3.2, *Xuống mãi mà có dừng không?*, nơi một miếng bánh phá một điều luật, và năm người trả nợ cho nhau.
-
-**Quay lại:** 2.1, *Còn lại số tám được không?*, nơi Alice mở trang sổ có tên "Cái gì ở lại". Hôm nay cô cần cả một dòng ở trang ấy.
-
-**Bưu thiếp từ ga C7** (Tối ưu tổ hợp): *"Oliver thân mến, người đánh xe của chúng tôi mỗi ngày sửa vòng đường của mình cho tốt hơn một chút. Anh ta chắc rằng một ngày nào đó sẽ có vòng tốt nhất. Chúng tôi đã xem: một ngày nào đó anh ta sẽ có một vòng không sửa thêm được nữa. Chúng tôi chưa nói với anh ta rằng hai điều ấy không giống nhau. Edmund & Sons, Mỡ bôi trục xe."*
-
-**Trong Math3 Handbook:** D11, mục 3.1, mệnh đề `prop:mono-signs`, định nghĩa `def:mono-monovariant`, và một cái bảng thứ hai ở `fig:mono-signs`.
-:::
+*Nguồn: Olympic Toán học Quốc tế, đề thi chính thức năm 1986, bài 3.*

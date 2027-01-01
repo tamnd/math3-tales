@@ -1,228 +1,156 @@
 ---
-title: Mỗi lần lật hai cốc
+title: Bảy chiếc cốc, hai bàn tay
+form: 2
+quote: "Hôm nay tôi bị lật hơn bốn mươi lần, và đến giờ vẫn chưa biết đầu nào của mình là mái nhà."
+by: "Chiếc cốc thứ bảy, đếm từ bên trái"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đây là buổi tối thứ hai ở Phố Thách Đố, và gian này ngày xưa là phòng trà. Trên bàn dài có bảy chiếc cốc to bằng cái xô, chiếc nào cũng úp. Đến nửa đêm chúng phải ngửa hết, mà mỗi lần chỉ được lật hai chiếc. Lúc sáu giờ năm phút nhà vô địch nói "không thể được" và không nói vì sao. Bên một tấm bảng đá, Oliver đã tìm ra một thứ mà không bước đi nào thay đổi được: số lẻ của những viên đường. Alice đã ghi nó vào một danh sách. Bây giờ là bảy giờ.
+Muốn bưng hai cốc trà cho đúng cách thì mỗi tay một cốc. Muốn chơi trò chơi trên chiếc bàn dài này, bạn cũng chỉ cần biết có vậy. Chủ bàn là một người đàn ông mặc áo gi-lê xám, tay áo đầy vụn bánh, cả cầu tàu gọi ông là người giữ cốc. Ông biểu diễn trò ấy cho một đám đông xem, và ở hàng đầu có cô bé Alice cùng bạn của cô là Oliver. Bảy chiếc cốc đứng thành hàng. Sáu chiếc úp, riêng chiếc thứ nhất đứng ngửa. Mỗi lần, ông cầm hai chiếc và lật cả hai. Cạch, cạch, cạch, ba nước, và cả bảy chiếc đều ngửa. Mọi người vỗ tay. Sau đó ông úp cả bảy chiếc xuống rồi mời đám đông làm lại. Chỉ khác có một chiếc cốc, ông bảo, ai lại bận tâm vì một chiếc cốc?
+
+Chẳng ai bận tâm. Nhưng bây giờ có còn làm được nữa không?
+
+## Luật của hai bàn tay
+
+Bảy chiếc cốc đang úp. Mỗi nước đi, người chơi lật đúng hai chiếc, hai chiếc nào cũng được: chiếc đang úp thành ngửa, chiếc đang ngửa thành úp. Được đi bao nhiêu nước tùy thích, và một chiếc cốc được lật nhiều lần. Đích đến là cả bảy chiếc cùng ngửa.
+
+![Hình 1. Lúc đầu và đích đến. Mỗi nước đi lật đúng hai chiếc cốc. N là cốc ngửa, U là cốc úp.](figs/01-vi.svg)
+
+Bạn hãy thử xem. Có bảy chiếc cốc thì tốt nhất, nhưng bảy đồng xu cũng được, mặt ngửa thay cho cốc ngửa. Chơi năm phút, và sau mỗi nước hãy ghi lại có bao nhiêu chiếc đang ngửa.
+
+Oliver lật cốc $1$ và $2$, rồi $3$ và $4$, rồi $5$ và $6$. Sáu chiếc đã ngửa, chỉ còn chiếc thứ bảy đang úp. Gần quá rồi! Cậu lật chiếc thứ bảy, và vì tay kia cũng phải có một chiếc, cậu lật luôn chiếc thứ sáu. Chiếc thứ bảy ngửa lên thì chiếc thứ sáu úp xuống. Cậu lật chiếc thứ sáu cùng với chiếc thứ hai, và bây giờ đến lượt chiếc thứ hai úp.
+
+![Hình 2. Năm nước đi của Oliver. Hai chiếc được khoanh tròn là hai chiếc cậu sắp lật. Từ nước thứ ba trở đi, lúc nào cũng còn sót một chiếc.](figs/02-vi.svg)
+
+"Nhanh tay lên!" có người gọi. "Bắt đầu từ đầu bên kia ấy!" người khác gọi. Một ông khách xin được trò chuyện với chiếc cốc cuối cùng, đến khi chiếc cốc ấy lơ đễnh mà ngửa lên thì thôi. Oliver thử làm nhanh, rồi thử từ đầu bên kia. Chiếc cốc cuối cùng cứ đổi chỗ, nhưng lúc nào cũng có một chiếc cốc cuối cùng.
+
+## Hai bàn tay làm được gì với một con số
+
+Oliver đã ghi được $0;2;4;6;6;6$. Alice không nhìn những chiếc cốc nữa. Cô nhìn các số này và tự hỏi một nước đi làm được gì với số cốc ngửa. Dù cầm hai chiếc nào trong bảy chiếc thì cũng chỉ có ba trường hợp.
+
+| Hai chiếc cốc lúc trước | Hai chiếc cốc lúc sau | Số cốc ngửa |
+|---|---|---|
+| cùng úp | cùng ngửa | tăng $2$ |
+| một úp, một ngửa | một ngửa, một úp | giữ nguyên |
+| cùng ngửa | cùng úp | giảm $2$ |
+
+![Hình 3. Ba loại nước đi, lúc trước và lúc sau.](figs/03-vi.svg)
+
+Vậy mỗi nước đi làm số cốc ngửa tăng hoặc giảm một số chẵn, hoặc để nguyên. Lúc đầu số ấy là $0$, một số chẵn. Sau nước thứ nhất, số cốc ngửa chẵn, sau nước thứ hai cũng chẵn, sau nước thứ một nghìn vẫn chẵn. Còn $7$ là số lẻ.
+
+![Hình 4. Các số từ 0 đến 7 như những phiến đá để bước qua suối. Mỗi bước nhảy dài đúng hai phiến, nên từ 0 không bao giờ đến được 7.](figs/04-vi.svg)
+
+Một điều mà không nước đi hợp lệ nào làm thay đổi được gọi là một **bất biến**. Ở đây, bất biến là **tính chẵn lẻ** của số cốc ngửa, tức là số ấy chẵn hay lẻ. Lật nhanh hay chậm, bắt đầu từ đầu nào, đều chẳng thay đổi được điều ấy. Khi sáu chiếc đã ngửa, Oliver chỉ còn thiếu một chiếc, nhưng hai bàn tay không đem về cho cậu chiếc ấy được.
+
+::: {.verse}
+**Giấc ngủ của những chiếc cốc**
+
+| Hai người ngủ, dậy cả đôi,
+| Hai người đang thức, ngủ rồi cả hai.
+| Một người thức, một ngủ dài,
+| Đổi vai cho bạn, chẳng ai thêm phần.
+| Từng đôi tăng giảm bao lần,
+| Lên hai, lên bốn, chẳng cần số ba.
+| Sáu người dậy, bảy còn xa,
+| Nghìn lần lật cốc vẫn là chẵn thôi.
 :::
 
-Oliver có mười hai đồng xu để tiêu cả tháng Mười. Lúc bảy giờ mười phút, cậu còn mười một.
+## Chiếc cốc chẳng ai bận tâm
 
-Ông cụ mặc áo gi-lê nâu đã đặt ba chiếc cốc của mình lên một cái bàn nhỏ. "Mỗi lần hai chiếc," ông nói. "Không hơn, không kém. Cuối cùng cả ba phải ngửa. Nhìn này, tôi làm mẫu cho."
+Thế thì người giữ cốc làm cách nào? Hai bàn tay ông không hề gian lận. Lúc ông bắt đầu, đã có sẵn một chiếc cốc ngửa, và $1$ là số lẻ. Từ $1$, hai bàn tay đi lên $3$, lên $5$, lên $7$. Ông theo đúng luật như mọi người, nhưng ông xuất phát trên những phiến đá khác.
 
-Tay ông nhanh, nhưng không giấu giếm gì. Ai cũng nhìn thấy hết. Chiếc thứ nhất và chiếc thứ ba đang úp, chiếc ở giữa thì ngửa. *Lách cách*, ông lật chiếc thứ nhất và chiếc thứ hai. *Lách cách*, chiếc thứ nhất và chiếc thứ ba. *Lách cách*, lại chiếc thứ nhất và chiếc thứ hai.
+Với ba chiếc cốc thì nhìn rõ nhất. Ba chiếc có thể đứng theo tám cách khác nhau, mỗi cách là một trạng thái. Nếu một nước đi đưa trạng thái này sang trạng thái kia, hãy vẽ một đoạn thẳng nối chúng lại.
 
-Thế là cả ba đứng đó, ngửa miệng lên, như ba vị khách đang đợi trà.
+![Hình 5. Cả tám trạng thái của ba chiếc cốc, N là ngửa, U là úp. Các đoạn thẳng là các nước đi. Bản đồ có hai phần, và không đoạn thẳng nào nối hai phần với nhau.](figs/05-vi.svg)
 
-"Ba lần lật," ông cụ nói. "Giờ đến cậu." Ông đặt một ngón tay lên chiếc cốc ở giữa và lật úp nó xuống, chỉ mình nó thôi. "Đấy. Tôi để lại cho cậu có một chiếc. Cậu chẳng cần lật nhiều như tôi đâu."
+Bên trái là các trạng thái có số cốc ngửa chẵn, bên phải là các trạng thái có số cốc ngửa lẻ. Trong mỗi phần, từ trạng thái nào cũng đến được mọi trạng thái khác, ở đây thậm chí chỉ cần một nước. Giữa hai phần thì chẳng có gì. Vậy câu "chỉ khác có một chiếc cốc" là hoàn toàn đúng, và chính chiếc cốc ấy đặt ông vào nửa bên phải của bản đồ.
 
-"Có một chiếc thôi ạ?" Oliver nói. Cậu ngước nhìn cây đèn treo trên bàn, cây đèn chụp xanh dương với cái nhãn ố nâu. "Ông thì có hai mà."
+## Những cái bắt tay
 
-"Tôi già hơn," ông cụ nói. "Tôi phải tập tay."
+Cách đếm này dùng được cả ở những nơi chẳng ai bày cốc. Ở cửa phòng có năm người khách. Ada bắt tay Ben, Cleo và Dan, còn Ben bắt tay cả Cleo. Emil chẳng bắt tay ai. Hỏi từng người đã bắt tay mấy lần thì được $3;2;2;1;0$. Trong đó có hai số lẻ. Liệu có khi nào đúng ba người, hoặc đúng một người, bắt tay một số lẻ lần không?
 
-![Hình 1. Bàn của ông lật cốc. Chỉ có chiếc cốc ở giữa đang úp, nên trông ván này gần như đã xong.](figs/2-table.svg)
+Hãy tưởng tượng mỗi người khách cầm một chiếc cốc đang úp. Ai bắt tay thì lật cốc của mình. Cốc ngửa nghĩa là "đến lúc này, số lần bắt tay của tôi là lẻ". Nhưng bắt tay bao giờ cũng cần hai người, nên mỗi lần bắt tay có đúng hai chiếc cốc bị lật.
 
-## Vẫn ba lần lật ấy
+![Hình 6. Bốn lần bắt tay giữa năm người khách, vẽ thành các đoạn thẳng. Cạnh mỗi người là số lần bắt tay. Hai chiếc cốc ngửa, ghi chữ N, là của Ada và Dan.](figs/06-vi.svg)
 
-Oliver lật chiếc ở giữa và chiếc bên trái. Bây giờ chiếc bên trái úp. Cậu lật chiếc bên trái và chiếc bên phải. Bây giờ đến lượt chiếc bên phải. Chiếc cốc úp cứ đi qua đi lại trên bàn như một ông già tìm kính, nhưng nó không chịu biến mất.
+Đó chính là trò chơi của chúng ta. Số cốc ngửa bắt đầu từ $0$ và luôn là số chẵn. Vậy trong mọi buổi gặp mặt trên đời, số khách đã bắt tay một số lẻ lần bao giờ cũng chẵn. Đến muộn hay bắt tay nhau hai lần cũng không thay đổi được điều ấy.
 
-"Chiếc kia kìa!" đám đông hét. "Lấy chiếc kia! Không, chiếc kia *kia* cơ!"
+## Khi số đếm chẳng có gì để nói
 
-Thế là hết đồng xu thứ hai, và chẳng mấy chốc là đồng thứ ba.
+Bây giờ ta sửa luật một chút. Mỗi nước đi lật đúng *ba* chiếc cốc. Oliver chờ nghe thêm một lần "không bao giờ", vì câu trả lời lần trước đẹp quá. Vậy hãy xét lại các loại nước đi.
 
-"Mình ngốc thật," Oliver nói. "Ông ấy đã chỉ cho mình cách làm rồi. Mình chỉ cần làm y như ông ấy." Cậu xin được xem lại lần nữa, và ông cụ làm lại lần nữa, chậm đến mức không thể chậm hơn. Một và hai. Một và ba. Một và hai. Rồi ông lật úp chiếc ở giữa cho Oliver, lịch sự như lúc trước.
+| Số cốc từ úp thành ngửa | Số cốc từ ngửa thành úp | Số cốc ngửa |
+|---:|---:|---|
+| $3$ | $0$ | tăng $3$ |
+| $2$ | $1$ | tăng $1$ |
+| $1$ | $2$ | giảm $1$ |
+| $0$ | $3$ | giảm $3$ |
 
-Oliver đặt đồng xu thứ tư xuống. Một và hai, *lách cách*. Một và ba, *lách cách*. Một và hai, *lách cách*. Cậu không sai một lần nào.
+Lần này mỗi nước đi làm số cốc ngửa tăng hoặc giảm một số lẻ. Số ấy lần lượt chẵn, lẻ, rồi lại chẵn. Tính chẵn lẻ không đứng yên, và sau một số lẻ nước thì bảy chiếc cùng ngửa không bị cấm. Như thế chưa phải là chứng minh rằng làm được. Vẫn phải làm thật. Một nước cho ba chiếc ngửa, sau hai nước thì số cốc ngửa chẵn, nên cần ít nhất ba nước. Ba nước là đủ: lật $1;2;3$, rồi $1;4;5$, rồi $1;6;7$. Chiếc thứ nhất bị lật ba lần, mỗi chiếc khác một lần.
 
-Bây giờ cả ba chiếc cốc giống hệt nhau. Cả ba cùng cắm đầu xuống bàn.
+![Hình 7. Bảy chiếc cốc, mỗi nước lật ba chiếc. Sau ba nước, tất cả đều ngửa.](figs/07-vi.svg)
 
-Im lặng một lát, rồi cả gian phòng cười ồ. Đến ông cầm túi khoai rán cũng cười, mà chính ông đã mất sáu đồng ở đây.
+Vậy tính chẵn lẻ vẫn cho biết đôi điều về số nước đi. Với tám chiếc cốc, số nước đi phải chẵn. Hai nước chỉ lật được nhiều nhất sáu chiếc, chưa đủ, nên tám chiếc cần ít nhất bốn nước. Bốn nước là đủ: $1;2;3$, rồi $1;2;4$, rồi $1;2;5$, rồi $6;7;8$.
 
-"Nhưng cháu làm *y hệt* mà!" Oliver nói.
+Làm sao nhận ra loại bài toán này? Ta đếm một thứ gì đó, và mỗi nước đi làm số đếm tăng hoặc giảm một số chẵn. Khi ấy chỉ cần hỏi hai câu: lúc đầu số đếm có chẵn không, và ở đích số đếm có chẵn không?
 
-"Đúng thế," ông cụ nói. Ông không cười. "Tôi nhìn cảnh này ba mươi năm rồi, và cha tôi nhìn bốn mươi năm trước tôi. Ai cũng làm y như tôi. *Cứ để họ lật*, cha tôi hay bảo thế. *Những chiếc cốc giữ lại nó.*"
+## Con đường đã đi
 
-"Giữ lại cái gì ạ?" Alice hỏi.
+Alice ghim lên tường chiếc bảng có ba loại nước đi. Người giữ cốc đọc xong thì thở dài. Ông bảo mình đã sống nhờ trò này mười một năm, bây giờ lại phải học một trò khác. Nhưng nghe giọng ông thì giống một người đã chờ khách rất lâu, và cuối cùng khách đã đến.
 
-Ông cụ xoa cằm. "Cô biết không," ông nói, "cha tôi chưa bao giờ nói cho tôi. Tôi không tin là ông ấy biết."
+![Hình 8. Từ một chiếc cốc thừa ra đến một bất biến, rồi đến hai nơi: nơi bất biến giúp được và nơi bất biến im lặng.](figs/08-vi.svg)
 
-![Hình 2. Hàng trên là ba lần lật của ông cụ. Hàng dưới là đúng ba lần lật ấy, do Oliver làm. Đường cong cho biết hai chiếc nào sắp được lật.](figs/2-turns.svg)
+::: {.verse}
+**Chiếc cuối cùng**
 
-## Alice đếm đầu
-
-Alice có một cây bút chì và không có đồng xu nào. Vì thế cô không chơi. Cô ngồi xuống sàn, tựa lưng vào cái lò ấm, và ngồi thế thì mặt bàn cao đúng ngang mắt cô.
-
-Từ chỗ ấy người ta không thấy chiếc cốc nào nằm ở đâu. Người ta chỉ thấy có bao nhiêu chiếc đang cắm đầu.
-
-"Anh làm lại đi," cô nói với Oliver.
-
-"Anh còn tám," Oliver nói. "Tám đồng xu ấy, không phải con số đâu. Anh có để lại được số tám đâu." Nhưng cậu vẫn đặt một đồng xuống.
-
-Cậu lật, và cô ghi.
-
-> 1, 1, 3, 1, 1, 1, 3, 1, 1
-
-"Bây giờ đến ông ạ," cô nói với ông cụ. "Ông làm như ông vẫn làm ấy."
-
-> 2, 2, 2, 0
-
-Oliver cúi nhìn qua vai cô. Một lúc lâu cả hai chẳng nói gì.
-
-Bạn hãy nhìn hai hàng số. Khi hiện ra số 0 là thắng. Cái gì Oliver không bao giờ có?
-
-"Số hai," Oliver nói. "Anh chưa lần nào có số hai. Có số hai thì chỉ một lần lật nữa là xong."
-
-"Còn ông ấy thì toàn số hai," Alice nói. "Ông ấy có làm gì giỏi hơn anh đâu. Ông ấy *bắt đầu* ở chỗ khác." Cô chỉ bằng bút chì. "Khi làm xong, ông ấy lật một chiếc cho anh. Ông làm trước mặt mọi người, lại còn nói ra nữa. Mà ai cũng nhìn tay ông suốt, đến đúng lúc ấy thì họ lại không nhìn, vì ông tử tế quá."
-
-Ông cụ đã thôi lật cốc.
-
-"Nhưng sao từ một anh không lên hai được?" Oliver hỏi. "Có *thêm một* thôi mà."
-
-"Vì anh có hai bàn tay," Alice nói. Cô đứng dậy, vì bây giờ cô cần đến mấy chiếc cốc. "Anh lấy hai chiếc đang úp. Thế thì bớt đi hai chiếc úp. Anh lấy hai chiếc đang ngửa thì thêm hai chiếc úp. Bây giờ lấy mỗi thứ một chiếc."
-
-Cô không nói tiếp. Cô lật mỗi thứ một chiếc. Một chiếc đứng dậy, còn chiếc kia nằm xuống.
-
-"Chúng đổi chỗ cho nhau," Oliver nói. "Vẫn ngần ấy chiếc." Cậu nhìn hai bàn tay mình. "Bớt hai, hoặc thêm hai, hoặc không thay đổi. Không bao giờ thêm một, không bao giờ bớt một. Đúng là chuyện mấy viên đường!"
-
-"Đúng là chuyện mấy viên đường," Alice nói. "Ở kia anh *lấy đi* từng đôi. Ở đây anh *lật* từng đôi."
-
-::: verse
-| Bảy chiếc cốc úp trên bàn,
-| mỗi lần lật cả hai chàng một phen.
-| Lật từ chập tối, lên đèn,
-| số cốc úp vẫn lẻ nguyên như thường.
-
-*Đây là một khổ trong bài hát của cây đàn thùng. Bao nhiêu năm nay người ta vẫn hát nó trên cầu cảng, và chưa ai để ý đến câu cuối.*
+| Sáu anh đứng, một anh chờ,
+| Tưởng gần lắm, hóa ra bờ còn xa.
+| Ban đầu một chiếc ngửa ra,
+| Ba lần lật nữa, thế là đủ hàng.
+| Úp từ đầu cả bảy chàng,
+| Hai tay lật mãi chẳng sang được bờ.
 :::
 
-## Bảy là số lẻ
-
-Hai anh em cùng nghĩ đến một điều, và cùng quay về phía cái bàn dài.
-
-Một ông béo và hai cậu con trai đang đẩy những chiếc cốc lớn. *Bùm, bùm.* Bốn chiếc đã ngửa, và đám đông reo lên, vì chỉ còn ba chiếc úp. Rồi chỉ còn một. Đám đông đếm to: "Còn một thôi! Còn một thôi!", và ông béo lau cổ rồi nhổ nước bọt vào lòng bàn tay.
-
-"Bảy," Alice nói nhỏ. "Rồi năm, ba, một. Rồi lại ba. Lúc đầu là bảy, mà bảy là số lẻ, nên nó không bao giờ thành không được."
-
-![Hình 3. Bậc thang của bảy chiếc cốc. Mỗi lần lật thì lên hai bậc, xuống hai bậc, hoặc đứng yên. Vì thế không bao giờ đứng được ở bậc cuối cùng.](figs/2-seven.svg)
-
-"Họ sẽ đẩy đến nửa đêm mất," Oliver nói.
-
-"Nhà vô địch nói đúng," Alice nói. Cô không thích điều đó, và ai nghe cũng biết. "Bọn mình mất cả tiếng đồng hồ, còn người ấy chỉ mất quãng đường từ cửa vào đến cửa sổ."
-
-"Nhưng *mình* thì nói được vì sao."
-
-Bên cửa sổ, nhà vô địch ngồi sau tách trà nguội và nhìn sang phía họ. Hoặc biết đâu chỉ nhìn cái đồng hồ treo phía trên họ.
-
-"Giá mà được lật ba chiếc!" ông béo thở dài. "Ba chiếc một lần thì tôi làm được ngay."
-
-"Nhưng có được đâu," Oliver nói, và chẳng ai nghĩ đến chuyện ấy nữa.
-
-Ông cụ đã kéo ghế ngồi xuống. Ông lật một chiếc cốc, rồi ông lật nó trở lại.
-
-"Vậy là tôi đã lừa họ," ông nói. "Suốt ba mươi năm."
-
-Alice nghĩ một lúc. "Không đâu ạ," cô nói. "Ông lật nó ngay trước mắt họ, và ông nói cho họ biết. Chính ông cũng không biết. Nhưng bây giờ thì ông biết rồi."
-
-Nghe thế ông có vẻ còn buồn hơn. Ông ngồi một lúc, hai tay đặt trên đầu gối. Rồi một bà đội mũ cắm lông chim đến và đặt xuống một đồng xu. Ông làm cho bà xem ba lần lật của mình. Và rồi ông làm một điều mà ba mươi năm nay ông chưa làm. Ông giơ một ngón tay lên và nói to, chậm rãi: "Bây giờ tôi úp xuống *một* chiếc. Một. Bà hãy nhìn cho kỹ. Đó là điều duy nhất đáng kể."
-
-"Rồi, rồi," bà ấy nói. "Đưa đây tôi làm."
-
-Ông nhìn Alice và giơ hai tay lên trời. Rồi ông trả lại Oliver năm đồng xu.
+Khi ông cất chiếc cốc cuối cùng, dưới cốc có một con thằn lằn đỏ. Rồi một con vàng chui ra từ sau ấm trà, hai con gặp nhau cạnh lọ đường, và lúc chia tay thì cả hai đều màu xanh lam. Ông bảo trong chiếc hộp kính dưới gầm bàn còn nhiều con nữa. Nếu chúng cứ gặp nhau như thế, liệu có ngày tất cả cùng một màu không?
 
 ## Bí mật toán học
 
-Đừng hỏi những chiếc nào đang úp. Hãy chỉ hỏi có bao nhiêu chiếc úp, và gọi số ấy là $d$. Mỗi lần lật động đến hai chiếc, nên có ba trường hợp.
+> **Nếu mỗi nước đi làm một số đếm tăng hoặc giảm một số chẵn, hoặc để nguyên, thì số đếm ấy mãi mãi chẵn hoặc mãi mãi lẻ. Vì vậy, từ một số chẵn không bao giờ đến được một số lẻ.**
 
-| Hai chiếc lúc trước | Lúc sau | $d$ thay đổi |
-| --- | --- | --- |
-| cùng úp | cùng ngửa | $-2$ |
-| một úp, một ngửa | một úp, một ngửa | $0$ |
-| cùng ngửa | cùng úp | $+2$ |
+Gọi $u$ là số cốc ngửa trước nước đi. Giả sử trong hai chiếc sắp lật có $k$ chiếc đang ngửa, với $k$ là $0$, $1$ hoặc $2$. Sau nước đi, $k$ chiếc này úp xuống, còn $2-k$ chiếc kia ngửa lên:
 
-Vậy $d$ có thể thay đổi, nhưng đang lẻ thì vẫn lẻ, đang chẵn thì vẫn chẵn. Tính chẵn lẻ của $d$ chính là bất biến ở đây. Khi mọi chiếc cốc đều ngửa thì $d$ bằng $0$, một số chẵn. Từ một $d$ lẻ không có đường nào đến đó, và có bao nhiêu chiếc cốc cũng thế thôi.
+$$
+u_{\text{mới}}=u-k+(2-k)=u+2-2k
+$$
 
-Ba chiếc cốc có tám cách đứng. Các lần lật nối chúng lại thành hai căn phòng, và giữa hai căn phòng không có cửa. Ông cụ chơi ở phòng này và mời khách vào phòng kia.
+Công thức này đọc như sau: lấy số cũ cộng thêm $2-2k$, tức là thêm $2$, thêm $0$ hoặc bớt $2$. Vì vậy tính chẵn lẻ không đổi. Với ba bàn tay, cũng phép tính ấy cho $u+3-2k$, và tính chẵn lẻ đổi sau mỗi nước.
 
-![Hình 4. Cả tám cách đứng của ba chiếc cốc. Mỗi nét nối là một lần lật. Ai bắt đầu ở phòng bên phải thì ở mãi phòng bên phải.](figs/2-rooms.svg)
+Câu trong khung chỉ nói về chữ "không bao giờ". Nếu cả hai số đếm đều chẵn thì vẫn phải đi tìm các nước đi.
 
-Nếu mỗi lần lật $k$ chiếc thì sao? Nếu trước đó có $j$ chiếc trong số ấy đang úp, thì $j$ chiếc này đứng dậy và $k - j$ chiếc kia nằm xuống. Số $d$ thay đổi
+## Sổ tay của Alice
 
-$$(k - j) - j = k - 2j.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tính chẵn lẻ là bất biến | Những phiến đá, mỗi bước nhảy dài hai phiến | Chứng tỏ bảy chiếc cốc không bao giờ cùng ngửa |
+| Các loại nước đi | Hai người ngủ, hai người thức, hoặc mỗi loại một người | Kiểm tra mọi nước đi mà không cần chơi |
+| Điểm xuất phát quyết định | Một chiếc cốc đã ngửa từ trước | Hiểu vì sao cùng một luật mà lúc được, lúc không |
+| Mỗi cái bắt tay có hai người | Những người khách cầm cốc | Số khách đã bắt tay một số lẻ lần bao giờ cũng chẵn |
 
-Nếu $k$ chẵn thì đây là số chẵn, và tính chẵn lẻ ở lại. Vậy lật bốn hay sáu chiếc một lần thì một $d$ lẻ cũng không bao giờ thành $0$. Nếu $k$ lẻ thì mỗi lần lật tính chẵn lẻ lại đổi. Khi ấy lý do này chẳng nói được điều gì cả.
+## Thử nghĩ xem
 
-## Thử tại nhà: làm ông lật cốc
+1. Năm chiếc cốc đang úp, và mỗi nước đi lật đúng bốn chiếc. Cuối cùng cả năm chiếc có thể cùng ngửa không? Còn sáu chiếc cốc, mỗi nước lật bốn chiếc thì sao?
+2. Mười chiếc cốc đứng thành hàng, xen kẽ một ngửa, một úp, bắt đầu bằng một chiếc ngửa. Mỗi nước đi lật hai chiếc. Có thể làm cho cả mười chiếc cùng ngửa không? Có thể làm cho cả mười chiếc cùng úp không?
+3. Một buổi gặp mặt có bảy người khách. Ai cũng nói mình đã bắt tay đúng ba lần. Bạn nghĩ gì về điều đó?
 
-Hãy lấy ba chiếc cốc và làm như ông cụ. Lúc đầu chiếc thứ nhất và chiếc thứ ba úp. Lật 1 và 2, rồi 1 và 3, rồi 1 và 2. Sau đó úp chiếc ở giữa xuống và nói: "Giờ đến bạn." Bạn làm mẫu bao nhiêu lần cũng được. Khi úp chiếc ở giữa, bạn đừng nhìn nó, kẻo người khác cũng nhìn theo.
+::: {.answers}
+**Lời giải.**
 
-Rồi sau đó hãy nói cho họ biết. Trò này hay hơn khi người ta đã hiểu.
-
-::: {.play #cup-man}
-![](figs/play-still.svg)
-
-**Phía bên kia bàn.** Bây giờ bạn là người lật cốc. Hãy chạm vào những chiếc cốc và đặt chúng sao cho khách không bao giờ làm cho tất cả cùng ngửa được. Cẩn thận nhé, vì vị khách này không bao giờ lật nhầm. Có một bàn đặt thế nào cũng không xong, và bạn phải đóng bàn ấy lại. *Trên giấy: vẽ năm chiếc cốc và lật mỗi lần bốn chiếc. Phải có bao nhiêu chiếc úp thì không ai làm được?*
+1. Năm chiếc: không thể. Nếu trong bốn chiếc sắp lật có $k$ chiếc đang ngửa thì số cốc ngửa thay đổi $4-2k$, một số chẵn, mà $5$ là số lẻ. Sáu chiếc: có thể, trong ba nước. Lật $1;2;3;4$, rồi $1;2;3;5$, rồi $1;2;3;6$. Ba chiếc đầu bị lật ba lần, mỗi chiếc còn lại một lần.
+2. Cả hai đều không thể. Lúc đầu có năm chiếc ngửa, và $5$ là số lẻ. Hai cái đích $10$ và $0$ đều chẵn.
+3. Có người đã đếm nhầm. Nếu ai cũng nói đúng thì có bảy số lẻ, tức là có đúng bảy khách đã bắt tay một số lẻ lần. Mà số khách ấy bao giờ cũng phải chẵn.
 :::
 
-## Câu đố
+## Ghi chú lịch sử
 
-1. Sáu chiếc cốc đứng thành hàng, cứ một chiếc ngửa lại một chiếc úp. Mỗi lần lật hai chiếc. Cuối cùng tất cả có ngửa được không? Còn nếu lúc đầu cả sáu chiếc đều úp thì phải lật ít nhất mấy lần?
-2. Ông béo hỏi liệu ông có thể mỗi lần lật bốn trong bảy chiếc cốc lớn không. Như thế có giúp được ông không?
-3. Viết các số từ 1 đến 10 thành hàng, và trước mỗi số đặt dấu cộng hoặc dấu trừ. Kết quả có thể là 0 không? Có thể là 1 không?
+**Một triết gia nói về những chiếc cốc.** Vào thế kỷ thứ nhất, nhà văn La Mã Seneca viết thư cho bạn là Lucilius, bàn về những trò chơi chữ nghe cứ như một chứng minh. Ông so sánh chúng với cốc và xúc xắc của người làm trò, những thứ làm ông thích thú chính vì mánh khóe. Rồi ông viết tiếp: hễ có người chỉ cho ông biết trò ấy làm thế nào thì ông hết hứng thú. Vậy là gần hai nghìn năm trước đã có người làm trò với những chiếc cốc. Với trò chơi của chúng ta thì có thể nghĩ ngược lại. Trò khéo tay thì ở đâu cũng có. Còn trò của ta chỉ đáng kể thành chuyện khi có người chỉ ra vì sao không ai làm được.
 
-::: answers
-**1.** Không, vì có ba chiếc úp, mà ba là số lẻ. Nếu cả sáu đều úp thì ba lần lật là đủ, và ít hơn thì không được, vì mỗi lần chỉ dựng dậy nhiều nhất hai chiếc. **2.** Không. Trong bốn chiếc có $j$ chiếc úp, và số cốc úp thay đổi $4 - 2j$. Đó là số chẵn, nên bảy vẫn là lẻ. **3.** Không thể là 0. Với mười dấu cộng thì kết quả là 55. Nếu đổi dấu trước số $n$ thì kết quả thay đổi $2n$, và nó vẫn lẻ. Nhưng 1 thì được: đặt dấu trừ trước 8, 9 và 10, vì ba số này có tổng 27, và $55 - 2 \cdot 27 = 1$.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Alice ngồi trúng chỗ ngay từ lần đầu, và từ đó cô chỉ thấy được số chiếc cốc đang cắm đầu. Ngoài đời, nhiều khi người ta mất mấy ngày chỉ để nhìn xem chiếc nào nằm ở đâu. Ý hay ở đây không phải là nhìn được nhiều hơn. Đó là nhìn ít đi, và bỏ hết mọi thứ, trừ một điều đáng kể.
-
-Còn một chiếc cốc to bằng cái xô mà bị lật thì nó không kêu *bùm*. Nó vỡ.
-
-## Trên bến tàu
-
-Giáo sư đặt chân lên bậc thang khô cuối cùng. Oliver đếm những đồng xu của mình dưới ánh đèn cầu cảng. Có mười một đồng, vì cậu đã mua cái gì đó để ăn.
-
-"Trong danh sách của cháu có gì rồi?" giáo sư hỏi.
-
-"*Số cốc úp là số lẻ*," Alice đọc. "Nó nằm dưới dòng *số lẻ*. Hai dòng gần như một."
-
-"Lúc nào cũng vẫn dòng ấy à?"
-
-Alice mở miệng, rồi cô ngậm lại.
-
-"Khi mọi thứ đi từng đôi thì thế ạ," Oliver nói. "Đường đi từng đôi, cốc cũng đi từng đôi. Nếu có thứ gì đi từng *bộ ba* thì cháu cũng chịu."
-
-Phía trên họ, đồng hồ đánh tám tiếng. Alice định cất sổ tay mà không cất được, vì có con gì đang ngồi trên đó. Nó dài bằng ngón tay, mắt tròn xoe, miệng hơi cười, và đỏ thẫm từ mũi đến đuôi.
-
-"Con này ở sau cái lò," Oliver nói. "Trong đó còn nhiều con nữa." Cậu nhìn gần hơn. "Alice này? Lúc nãy nó màu nâu mà."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Ông không muốn biết**
-
-Trò chơi với những chiếc cốc đã có từ xưa. Ở thế kỷ thứ nhất, nhà văn La Mã Seneca viết cho bạn là Lucilius về những người thích đánh đố bằng chữ. Ông nói những mẹo như thế không hại gì người không biết chúng. Chúng cũng vô hại như chiếc cốc và con xúc xắc của người làm trò, mà ở đó chính cái mẹo làm ông thích. "Nhưng hãy chỉ cho tôi cách làm trò ấy," ông viết, "thế là tôi hết thích." Ông cụ ở cái bàn nhỏ đã thấy rằng không phải ai cũng như vậy.
-
-*Nguồn: Seneca, Những bức thư đạo đức gửi Lucilius, thư 45, dịch theo bản tiếng Anh của Richard M. Gummere.*
-:::
-
-::: card
-**Có người đã nhầm · Mùa đông tính chẵn lẻ sụp đổ**
-
-Các nhà vật lý cũng nói đến "tính chẵn lẻ". Nó cho biết một quá trình và hình của nó trong gương có ngang nhau hay không. Suốt một thời gian dài người ta tin chắc là thiên nhiên không phân biệt hai thứ ấy. Quanh năm mới 1957, Chien-Shiung Wu, Ernest Ambler và ba người nữa thử điều đó ở Washington. Họ làm coban lạnh vô cùng, xếp các nguyên tử cùng một hướng, rồi đếm những electron bay ra. Một phía có nhiều hơn phía kia. Vậy thiên nhiên có phân biệt trái và phải. Với một bất biến mà người ta chỉ tin thôi, phải hỏi vì sao.
-
-*Nguồn: Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ, trang về sự sụp đổ của tính chẵn lẻ, nist.gov.*
-:::
-
-::: links
-**Truyện sau:** 2.3, *Tắc kè ba màu*. Ở đó không nói chẵn hay lẻ được, vì mọi thứ quay vòng theo ba.
-
-**Quay lại:** 2.1, *Còn lại số tám được không?*, nơi đường đi từng đôi. Và ở F1 3.2, *Hai chồng ván lẻ*, hai chồng lẻ gộp lại thành một chồng chẵn. Vì thế hai bàn tay không bao giờ đổi lẻ thành chẵn.
-
-**Bưu thiếp từ ga G1** (Tô pô): *"Alice thân mến, chỗ chúng tôi có một đất nước gồm hai phần mà không có cây cầu nào. Người ở đó hay hỏi chúng tôi nên đi đường nào. Chúng tôi bảo họ: cứ đi đường nào tùy thích, nhưng trước hết hãy hỏi xem mình đang sống ở phần nào. Edmund & Sons, Giày cho mọi bờ biển."*
-
-**Trong Math3 Handbook:** D11, mục 2.2, nói về tính chẵn lẻ, và các câu hỏi `chk:ivt-parity` ở cuối mục.
-:::
+*Nguồn: Seneca, Moral Letters to Lucilius, thư 45, bản dịch tiếng Anh của Richard M. Gummere, en.wikisource.org.*
