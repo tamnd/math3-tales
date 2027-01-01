@@ -58,7 +58,7 @@ def moor(t, num):
         s.text(q[0], q[1] + 31, f'{num(u)} ; {num(v)}' if t['pole'] != 'pole' else f'{num(u)}, {num(v)}', size=16, bold=(x, y) in (ALICE, OLIVER))
     x, y = p(1, .5)
     s.path(f'M{x - 17} {y - 14}h34M{x - 10} {y - 15}v-13h20v13z', ORANGE, ORANGE, 4)
-    s.add(kit.person('alice', x + 48, y + 14, .62, -1), kit.person('oliver', *(a + b for a, b in zip(p(-1, -.5), (-50, 14))), .62, 1))
+    s.add(kit.person('alice', x + 48, y + 14, .62, -1), kit.person('oliver', *(a + b for a, b in zip(p(-1, -.5), (-50, 14), strict=False)), .62, 1))
     s.text(x - 24, y - 20, t['hat'], at='end', size=15)
     x, y = p(-1, -.5)
     s.path(f'M{x - 15} {y - 13}h26q6 0 6 -9', stroke=BLUE, width=4)
