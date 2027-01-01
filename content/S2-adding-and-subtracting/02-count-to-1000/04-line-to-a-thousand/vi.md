@@ -7,7 +7,7 @@ by: "Ốc sên trên bức tường thấp"
 
 Alice mới quen một con ốc sên. Mai cô bé muốn tới thăm nó lần nữa, nên phải biết nhà nó ở đâu.
 
-Ốc sên đang bò trên bức tường thấp, mà dọc bức tường có vạch sơn trắng ghi số từ 0 tới 1000. Cứ mỗi trăm là một vạch to. Giữa hai vạch to có các vạch nhỏ, mỗi vạch nhỏ là thêm mười. Còn những vạch bé tí thì đếm từng một.
+Ốc sên đang nằm im trên bức tường thấp, mà dọc bức tường có đường sơn trắng ghi số từ 0 tới 1000. Cứ mỗi trăm là một vạch to. Giữa hai vạch to có các vạch nhỏ, mỗi vạch nhỏ là thêm mười. Còn những vạch bé tí thì đếm từng một.
 
 Nhưng chỗ này dây thường xuân mọc trùm lên tường. Lá che hết các vạch nhỏ. Chỉ còn thấy một vạch to bên trái và một vạch to bên phải.
 
@@ -23,15 +23,15 @@ Alice bảo: "Để tớ nhảy bằng ngón tay là biết." Cô bé đặt ng�
 
 Thế là có tới hai số năm trăm, trong đó một số nằm trên lá.
 
-Alice nói: "Các bước của tớ đều nhau mà." Đúng vậy. Nhưng bước của cô bé không rộng bằng bước của vạch sơn trắng.
+Alice nói: "Các bước của tớ đều nhau mà." Đúng vậy. Nhưng bước của cô bé có rộng bằng bước của đường sơn trắng không?
 
-Một bước của vạch sơn rộng bao nhiêu? Dưới lá thì chẳng ai nhìn thấy. Oliver đi dọc bức tường tới chỗ hết lá. Ở đó có một vạch nhỏ hiện ra rõ ràng. Cậu lấy trong túi ra một cành liễu, bẻ cho vừa đúng từ số năm trăm tới vạch nhỏ ấy.
+Dưới lá thì chẳng ai nhìn thấy đường sơn có bước rộng chừng nào. Oliver đi dọc bức tường tới chỗ hết lá. Ở đó có một vạch nhỏ hiện ra rõ ràng. Cậu lấy trong túi ra một mẩu cành liễu, bẻ cho vừa đúng từ số năm trăm tới vạch nhỏ ấy.
 
 ![Một cành liễu là thêm mấy?](figs/03-vi.svg)
 
 Alice lấy đầu ngón tay dò từng vạch bé tí dọc theo cành liễu, thật chậm. Mười!
 
-Cành liễu ấy đặt vào đâu trên vạch sơn trắng cũng vừa, kể cả chỗ mắt không nhìn thấy.
+Cành liễu ấy đặt vào đâu trên đường sơn trắng cũng vừa, kể cả chỗ mắt không nhìn thấy.
 
 *Bước nào cũng rộng bằng bước trước.*
 
@@ -51,13 +51,11 @@ Thế nên tới chỗ ốc sên hai bạn chưa dừng. Hai bạn đặt cành 
 
 Lần này ngón tay và bức tường cùng nói năm trăm ở một chỗ.
 
-Phía sau tường, chú lừa Hanno đi tới. Chú dúi mũi vào đám lá, lá làm chú nhột mũi. Hanno hắt hơi một cái, cả đám lá tung lên như tấm chăn.
+Phía sau tường, chú lừa Hanno đi tới. Chú dúi mũi vào đám lá, bị lá cù cho nhột quá. Hanno hắt hơi một cái, cả đám lá tung lên như ai giũ chăn.
 
 ![Bây giờ thấy hết vạch rồi. Em đếm các vạch nhỏ tới chỗ ốc sên nhé.](figs/06-vi.svg)
 
-Ốc sên đã rụt vào vỏ. Đợi lá rủ xuống hết, nó mới thò một mắt ra, thò nốt mắt kia, rồi bò tiếp.
-
-Alice cầm bút chì, cúi xuống nhìn.
+Ốc sên đã rụt vào vỏ. Giờ nó thò một mắt ra, thò nốt mắt kia, rồi bò thêm đúng một vạch bé tí. Alice nhìn kịp, ngay trước khi đám lá lại rủ xuống.
 
 "Bốn trăm ba mươi mốt," cô bé viết.
 
@@ -67,7 +65,7 @@ Alice cầm bút chì, cúi xuống nhìn.
 | Mười cành liễu bằng nhau
 | đặt nối đuôi trên lá,
 | cành cuối dừng ở đâu?
-| Tới năm trăm, đúng cả!
+| Năm trăm, vừa khít quá!
 :::
 
 ## Đến lượt em
@@ -76,7 +74,7 @@ Em cần mười thứ to bằng nhau, ví dụ mười lá bài, và một băn
 
 ![Trên băng giấy này, số ba mươi ở chỗ nào?](figs/07-vi.svg)
 
-1. Xếp mười lá bài thành một hàng, lá nọ sát lá kia. Nhờ người lớn cắt băng giấy dài bằng cả hàng. Viết số 0 ở đầu bên trái, số 100 ở đầu bên phải.
+1. Xếp mười lá bài thành một hàng, lá nọ sát lá kia. Nhờ người lớn cắt băng giấy dài bằng cả hàng. Mỗi lá bài là mười. Viết số 0 ở đầu bên trái băng giấy, số 100 ở đầu bên phải.
 2. Cất các lá bài đi. Số ba mươi ở đâu nhỉ? Em nghĩ ở đâu thì lấy bút chì chấm vào đó.
 3. Gấp đôi băng giấy rồi mở ra. Nếp gấp là số mấy?
 4. Bây giờ em đo bằng một lá bài, bắt đầu từ số 0. Đặt ba lần, lần sau nối tiếp lần trước. Chỗ ấy cách dấu chấm của em bao xa?
@@ -87,15 +85,15 @@ Em nhìn lại nếp gấp. Số ba mươi ở trước hay ở sau nếp gấp?
 
 ## Bí mật toán học
 
-> Trên một hàng số, bước nào cũng rộng bằng bước trước. Đi mười bước, mỗi bước mười, là từ số tròn trăm này tới số tròn trăm kế tiếp.
+> Trên một đường có ghi số, bước nào cũng rộng bằng bước trước. Từ một số tròn trăm, đi mười bước, mỗi bước là mười, thì tới số tròn trăm liền sau.
 
 Một đường như thế gọi là **tia số**. Từ 400 đi ba bước, mỗi bước mười, thì tới **430**.
 
 ## Thử nghĩ xem
 
-1. Trên vạch sơn trắng, số nào nằm chính giữa 400 và 500?
-2. Một con bọ cánh cứng đậu trên tường. Từ chỗ nó tới 500 là bốn cành liễu. Nó đậu ở số nào? Làm sao em biết?
-3. Có người sơn thêm một vạch nữa lên tường. Vạch ấy cũng bắt đầu từ chỗ cũ, nhưng mỗi bước rộng hơn. Ở vạch mới, số của ốc sên lớn hơn hay bé hơn?
+1. Trên đường sơn trắng, số nào nằm chính giữa 400 và 500?
+2. Một con bọ cánh cứng đậu trên tường, ở bên trái số 500. Từ chỗ nó tới 500 là bốn cành liễu. Nó đậu ở số nào? Làm sao em biết?
+3. Có người sơn thêm một đường số nữa lên tường. Đường ấy cũng bắt đầu từ chỗ cũ, nhưng mỗi bước rộng hơn. Trên đường mới, số của ốc sên lớn hơn hay bé hơn?
 
 ::: {.answers}
 **Trả lời.** 1. Số 450. Bên trái có năm cành liễu, bên phải cũng có năm cành. 2. Số 460. Từ 500 em đếm lùi từng chục: 490, 480, 470, 460. 3. Bé hơn. Bước rộng hơn thì đi ít bước hơn đã tới chỗ ốc sên.
@@ -105,12 +103,12 @@ Một đường như thế gọi là **tia số**. Từ 400 đi ba bước, mỗ
 
 **Ý chính.** Trên tia số, mỗi số là một chỗ, và chỗ ấy có được nhờ các bước đều nhau. Mười bước, mỗi bước mười, phải lấp vừa khít khoảng giữa hai số tròn trăm. Nhờ vậy bé tự kiểm tra được: đếm tiếp tới số tròn trăm sau xem có tới đúng vạch không. Sau này tia số còn giúp bé cộng, làm tròn số và dùng thước kẻ.
 
-**Khi bé nhầm.** Có thể bé nhảy bước nào cũng được, miễn đọc tới đúng số thì dừng. Bạn đừng nói là sai. Hãy bảo: "Con đếm tiếp tới năm trăm xem có tới vạch không?" Nếu các bước đầu ngắn mà mấy bước cuối dài hẳn ra, bạn đặt một lá bài hoặc ngón tay vào giữa hai vạch và hỏi bé lần nào cũng vừa chứ.
+**Khi bé nhầm.** Có thể bé nhảy bước nào cũng được, miễn đọc tới đúng số thì dừng. Đừng nói là sai. Hãy bảo: "Con đếm tiếp tới năm trăm xem có tới vạch không?" Nếu các bước đầu ngắn mà mấy bước cuối dài hẳn ra, hãy đặt một lá bài hoặc ngón tay vào giữa hai vạch. Ở mỗi chỗ lại hỏi: "Chỗ này đã vừa chưa con?"
 
 **Ngày mai.** Hai bố con hay hai mẹ con cùng tìm những thứ đứng cách đều nhau: cọc rào, cột đèn, gạch lát vỉa hè. Chọn hai cái ở xa nhau rồi hỏi: "Cái nào ở chính giữa?" Sau đó đếm từ cả hai đầu vào.
 
 ## Ghi chú lịch sử
 
-**Một người đi trên hàng số.** Em có thể đi từ số này sang số khác ở trong đầu. Nhưng phải có ai đó nghĩ ra chuyện ấy trước. Năm 1685, một người Anh tên là John Wallis viết điều đó vào sách. Trong sách có một người đi tới mấy bước, rồi lùi lại mấy bước, và Wallis hỏi bây giờ người ấy đang ở đâu. Người đọc sách ông toàn là người học rộng, giỏi toán. Vậy mà ông vẫn giảng thật chậm, từng chút một. Hồi ấy, một đường thẳng có ghi số còn là chuyện mới lạ.
+**Một người đi trên đường số.** Em có thể đi từ số này sang số khác ở trong đầu. Năm 1685, một người Anh tên là John Wallis viết về chuyện ấy trong một cuốn sách. Trong sách có một người đi tới mấy bước, rồi lùi lại mấy bước, và Wallis hỏi bây giờ người ấy đang ở đâu. Người đọc sách ông toàn là người học rộng, giỏi toán. Vậy mà ông vẫn giảng thật chậm, từng chút một. Có lẽ với họ, chuyện ấy không dễ như với em bây giờ.
 
 *Nguồn: Rafael Núñez, "No Innate Number Line in the Human Brain", Journal of Cross-Cultural Psychology 42 (2011), pages.ucsd.edu, mở ngày 1 tháng 1 năm 2027.*

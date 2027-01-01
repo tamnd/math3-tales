@@ -77,6 +77,22 @@ def twig(s, a, b, y, dark=False):
     s.line(at(a) + 14, y - 2, at(b) - 16, y - 2, CREAM, 1.6)
 
 
+def beside(s):
+    """From near by: the end of the ivy, the thick mark 500, and the twig under the ten tiny ticks up to the next thin mark."""
+    x, unit = 196, 28
+    s.rect(0, 0, s.w, Y, '#dff0f4')
+    s.path(f'M0 {Y - 130} Q{s.w * .4} {Y - 170} {s.w} {Y - 120} V{Y} H0 Z', fill='#c6d9c0')
+    s.add(kit.person('oliver', 540, Y + 70, 2.3, -1, -34))
+    there = wall(s, x, Y, RIGHT * unit, TO, TO + RIGHT, numbers=[TO], size=26)
+    s.rect(0, Y + 62, s.w, s.h - Y - 62, '#b7cf96')
+    a, b = there(TO), there(TO + RIGHT)
+    s.rect(a + 1, Y + 9, b - a - 2, 15, WILLOW, WILLOW_EDGE, 2.4, r=6)
+    s.line(a + 16, Y + 14, b - 18, Y + 14, CREAM, 1.8)
+    for row in range(5):
+        for i in range(5):
+            s.add(leaf(6 + 34 * i - 12 * (row % 2), Y - 46 + 30 * row, 1.5, 34 * sin(5 * i + 3 * row), ('#4f8a4b', '#5f9a55', '#437a45', '#6ba35c')[(i * 3 + row) % 4]))
+
+
 def pointer(s, n, y1, y2):
     s.line(at(n), y1, at(n), y2, GOLD, 4, '5 6')
     s.poly([(at(n), y2 + 11), (at(n) - 9, y2 - 5), (at(n) + 9, y2 - 5)], fill=GOLD, stroke=DARK, width=1.5)
@@ -89,13 +105,13 @@ def tag(s, x, y, word, w=58):
 
 TEXT = {
     'en': dict(where='Ivy covers a wall with a white line between the thick marks 400 and 500, and a snail sits on top, nearer to 400', small='Ten small hops over the ivy start at 400, the sixth ends under the snail and the tenth in the middle of the ivy',
-               twig='Oliver holds a twig on the white line, and it reaches from 500 exactly to the next thin mark', three='Three equal twigs lie end to end from 400 to the place under the snail',
+               twig='From near by: a twig lies under the white line beside the ivy, and it reaches from 500 over ten tiny ticks to the next thin mark', three='Three equal twigs lie end to end from 400 to the place under the snail',
                ten='Ten equal twigs lie end to end over the ivy, from 400 to 500', sneeze='Hanno the donkey sneezes, the ivy flies up, and under the snail is the third thin mark after 400',
-               home='Ten equal cards lie in a row above a strip of paper with the numbers 0 and 100 at its ends'),
-    'vi': dict(where='Dây thường xuân phủ kín đoạn tường có vạch sơn trắng giữa hai vạch to 400 và 500, một con ốc sên bò ở trên, gần 400 hơn', small='Mười bước nhảy ngắn trên lá bắt đầu từ 400, bước thứ sáu tới chỗ ốc sên, bước thứ mười mới tới giữa đám lá',
-               twig='Oliver đặt một cành liễu nhỏ lên vạch sơn trắng, cành dài vừa đúng từ 500 tới vạch nhỏ kế tiếp', three='Ba cành liễu bằng nhau đặt nối nhau từ 400 tới chỗ ốc sên',
+               home='A strip of paper has the numbers 0 and 100 at its ends, and below it lie a pencil and a pile of ten cards'),
+    'vi': dict(where='Dây thường xuân phủ kín đoạn tường có đường sơn trắng giữa hai vạch to 400 và 500, một con ốc sên nằm ở trên, gần 400 hơn', small='Mười bước nhảy ngắn trên lá bắt đầu từ 400, bước thứ sáu tới chỗ ốc sên, bước thứ mười mới tới giữa đám lá',
+               twig='Nhìn gần: một mẩu cành liễu nằm dưới đường sơn trắng, cạnh đám lá, dài đúng từ 500 qua mười vạch bé tí tới vạch nhỏ kế tiếp', three='Ba cành liễu bằng nhau đặt nối nhau từ 400 tới chỗ ốc sên',
                ten='Mười cành liễu bằng nhau đặt nối nhau trên đám lá, từ 400 tới 500', sneeze='Chú lừa Hanno hắt hơi, lá thường xuân bay lên, dưới chỗ ốc sên là vạch nhỏ thứ ba sau số 400',
-               home='Mười tấm thẻ bằng nhau xếp thành hàng, bên dưới là một băng giấy có số 0 và số 100 ở hai đầu'),
+               home='Một băng giấy có số 0 và số 100 ở hai đầu, bên dưới là một cái bút chì và một chồng mười lá bài'),
 }
 
 
@@ -118,8 +134,7 @@ def draw(lang, t, num):
 
     # 3: a twig as wide as a step
     s = Sheet(700, 360)
-    scene(s, people=(('oliver', 560, 1, -22),))
-    twig(s, TO, TO + RIGHT, Y - 2)
+    beside(s)
     s.save('03', lang, t['twig'])
 
     # 4: three twigs
@@ -152,14 +167,15 @@ def draw(lang, t, num):
     # 7: a strip at home
     s = Sheet(700, 250)
     s.rect(0, 0, 700, 250, '#e9d3ac')
+    s.rect(40, 54, 620, 50, '#fff7dc', DARK, 2.4)
+    s.text(50, 88, '0', at='start', size=26, bold=True)
+    s.text(650, 88, '100', at='end', size=26, bold=True)
     for i in range(10):
-        x = 40 + 62 * i
-        s.rect(x + 1, 32, 60, 88, '#fffdf7', DARK, 2, r=6)
-        s.rect(x + 9, 40, 44, 72, ('#9cc3d8', '#e2a08c')[i % 2], r=4)
-        s.poly([(x + 31, 52), (x + 45, 76), (x + 31, 100), (x + 17, 76)], fill='#fffdf7')
-    s.rect(40, 150, 620, 46, '#fff7dc', DARK, 2.4)
-    s.text(50, 182, '0', at='start', size=26, bold=True)
-    s.text(650, 182, '100', at='end', size=26, bold=True)
+        s.rect(552 + 1.6 * i, 140 - 1.6 * i, 60, 88, '#fffdf7', DARK, 1.6, r=6)
+    x, y = 552 + 1.6 * 9, 140 - 1.6 * 9
+    s.rect(x + 8, y + 8, 44, 72, '#9cc3d8', r=4)
+    s.poly([(x + 30, y + 20), (x + 44, y + 44), (x + 30, y + 68), (x + 16, y + 44)], fill='#fffdf7')
+    s.add(f'<g transform="translate(330 168) rotate(-16)" stroke="{DARK}" stroke-width="2" stroke-linejoin="round"><path d="M-80 -8 H66 L90 0 L66 8 H-80 Z" fill="{GOLD}"/><path d="M66 -8 L90 0 L66 8 Z" fill="#f0d9b0"/><path d="M82 -3 L90 0 L82 3 Z" fill="{INK}"/></g>')
     s.save('07', lang, t['home'])
 
 

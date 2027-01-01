@@ -23,9 +23,9 @@ She hops on, because it is fun. Seventy, eighty, ninety, five hundred. There her
 
 Now there are two five hundreds, and one of them is made of leaves.
 
-"My hops are all the same," says Alice. That is true. But they are not as wide as the steps of the white line.
+"My hops are all the same," says Alice. That is true. But are they as wide as the steps of the white line?
 
-How wide are its steps? Under the ivy nobody can see that. Oliver walks along the wall until the ivy ends. There he finds a thin mark that one can see. He has a willow twig in his pocket, and he breaks it off so that it reaches from five hundred just to that mark.
+Under the ivy nobody can see how wide those steps are. Oliver walks along the wall until the ivy ends. There he finds a thin mark that one can see. He has a willow twig in his pocket, and he breaks it off so that it reaches from five hundred exactly to that mark.
 
 ![How many more is one twig?](figs/03-en.svg)
 
@@ -55,19 +55,17 @@ Behind the wall comes Hanno the donkey. He puts his nose into the ivy, and the l
 
 ![Now the line is free. Count the thin marks up to the snail.](figs/06-en.svg)
 
-The snail has gone into its shell. When the ivy has come down again, it puts out one eye, and the other eye, and creeps on.
-
-Alice bends over it with the pencil in her hand.
+The snail has gone into its shell. Now it puts out one eye, and the other eye, and creeps one tiny tick further. Alice sees it just before the ivy comes down again.
 
 "Four hundred and thirty-one," she writes.
 
 ::: {.verse}
-**From Thick to Thick**
+**From Mark to Mark**
 
-| Ten equal steps from thick to thick:
-| we measured each one with a stick.
-| Take tiny hops, or take them wide,
-| and you will miss the other side.
+| Ten steps from mark to mark, no more,
+| each one as wide as the one before.
+| Take tiny hops, or take them wide:
+| you miss the mark on the other side.
 :::
 
 ## Now you
@@ -76,7 +74,7 @@ You need ten things of the same size, for example ten playing cards, and a long 
 
 ![Where is thirty on this strip?](figs/07-en.svg)
 
-1. Lay the ten cards side by side without gaps. A grown-up cuts the strip as long as the row. Write 0 at the left end and 100 at the right end.
+1. Lay the ten cards side by side without gaps. A grown-up cuts the strip as long as the row. Each card is ten. Write 0 at the left end of the strip and 100 at the right end.
 2. Take the cards away. Where is thirty? Make a dot with the pencil where you think that it is.
 3. Fold the strip in the middle and open it again. Which number belongs to the fold?
 4. Now measure with one card, from the 0. Three cards, one after the other. How far is your dot from there?
@@ -94,7 +92,7 @@ Such a line is called a **number line**. From 400 three steps of ten lead to **4
 ## Think about it
 
 1. Which number stands on the white line in the middle between 400 and 500?
-2. A beetle sits on the wall. From the beetle to 500 it is four twigs. What is its number, and how do you know?
+2. A beetle sits on the wall, to the left of 500. From the beetle to 500 it is four twigs. What is its number, and how do you know?
 3. Somebody paints a second line on the wall. It starts at the same place, but its steps are wider. Does the snail get a larger number there, or a smaller one?
 
 ::: {.answers}
@@ -111,6 +109,6 @@ Such a line is called a **number line**. From 400 three steps of ten lead to **4
 
 ## History notes
 
-**A man walks along the numbers.** You can walk from number to number in your head. Somebody had to have this idea first. In the year 1685 the Englishman John Wallis put it into a book. In it a man walks some yards forward and then some yards back, and Wallis asks where he is now. His readers were learned people who knew a lot of mathematics. Even so, he explained it to them slowly, step by step. A line with numbers was something new.
+**A man walks along the numbers.** You can walk from number to number in your head. In the year 1685 the Englishman John Wallis wrote about this in a book. In it a man walks some yards forward and then some yards back, and Wallis asks where he is now. His readers were learned people who knew a lot of mathematics. Even so, he explained it to them slowly, step by step. So perhaps it was not as easy for them as it is for you.
 
 *Source: Rafael Núñez, "No Innate Number Line in the Human Brain", Journal of Cross-Cultural Psychology 42 (2011), pages.ucsd.edu, opened on 1 January 2027.*
