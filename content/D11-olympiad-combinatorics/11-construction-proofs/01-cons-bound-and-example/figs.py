@@ -149,10 +149,10 @@ def draw(lang, t, num):
     s.text(x + u, 222, t['frame'], bold=True)
     x = 320
     board(s, x, y, u, 2, 4)
-    for letter, pair, colour, dash in zip('ABCD', PAIRS, (ORANGE, BLUE, ORANGE, BLUE), ('', '', '7 6', '7 6')):
+    for pair, colour, dash in zip(PAIRS, (ORANGE, BLUE, ORANGE, BLUE), ('', '', '7 6', '7 6'), strict=True):
         a, b = (at(x, y, u, q) for q in pair)
         s.line(*a, *b, colour, 3, dash)
-    for letter, pair in zip('ABCD', PAIRS):
+    for letter, pair in zip('ABCD', PAIRS, strict=True):
         for q in pair:
             s.dot(*at(x, y, u, q), INK, 15, letter)
     s.text(x + 2 * u, 222, t['plank'], bold=True)

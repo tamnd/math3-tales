@@ -1,4 +1,6 @@
 """The numbers of tale 11.2: lists of lamp pictures in which one switch is turned at each step."""
+from itertools import pairwise
+
 LETTERS = 'abcdefghij'  # the lamp at the right is a, and each new lamp stands at the left
 
 
@@ -10,12 +12,12 @@ def gray(d):
 
 def turned(a, b):
     """The switches between two pictures, from right to left."""
-    return [LETTERS[i] for i, (x, y) in enumerate(zip(reversed(a), reversed(b))) if x != y]
+    return [LETTERS[i] for i, (x, y) in enumerate(zip(reversed(a), reversed(b), strict=True)) if x != y]
 
 
 def steps(words):
     """The switches for each step, and at the end those from the last picture to the first."""
-    return [turned(a, b) for a, b in zip(words, words[1:] + words[:1])]
+    return [turned(a, b) for a, b in zip(words, words[1:] + words[:1], strict=True)]
 
 
 COUNT = [f'{n:03b}' for n in range(8)]
@@ -31,6 +33,8 @@ def good(words):
 
 def reach(start, n):
     """All pictures that one reaches from start if exactly n switches are turned at each step."""
+from itertools import pairwise
+
     seen, todo = {start}, [start]
     for w in todo:
         for v in COUNT:
@@ -45,7 +49,7 @@ if __name__ == '__main__':
     assert gray(3) == ['000', '001', '011', '010', '110', '111', '101', '100']
     assert all(good(gray(d)) for d in range(1, 11)) and len(gray(10)) == 1024 and len(gray(4)) == 16
     assert [len(s) for s in steps(COUNT)] == [1, 2, 1, 3, 1, 2, 1, 3]
-    assert [int(w, 2) for w in BETWEEN] == [3, 7, 5, 4] and all(len(turned(a, b)) == 1 for a, b in zip(BETWEEN, BETWEEN[1:]))
+    assert [int(w, 2) for w in BETWEEN] == [3, 7, 5, 4] and all(len(turned(a, b)) == 1 for a, b in pairwise(BETWEEN))
     assert len(set(OLIVER)) == 8 and [len(s) for s in steps(OLIVER)] == [1] * 7 + [3]
     assert ''.join(s[0] for s in steps(gray(3))) == 'abacabac'
     assert ''.join(s[0] for s in steps(gray(4))) == 'abacabadabacabad'
