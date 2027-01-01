@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 import kit
-from landing import CREAM, DARK, INK, cloud, ferry, ferry_side, foam, guest, harbour, jump, rope, rope_ring, seat, waves
+from landing import CREAM, DARK, INK, cloud, ferry, ferry_side, guest, harbour, jump, rope, rope_ring, seat, waves
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))

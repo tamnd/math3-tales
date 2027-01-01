@@ -2,6 +2,7 @@
 
 A passenger has one number. The hat from above and the same person from the side have the same colour and the same sign, so a child can find them again.
 """
+# ruff: noqa: E501
 import kit
 from landing import CREAM, DARK, GOLD, INK, RUST, WOOD, cloud, waves
 
