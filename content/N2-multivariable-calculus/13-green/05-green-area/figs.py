@@ -11,30 +11,30 @@ from sums import ARM, FENCED, FIELD, RIM, books
 TEXT = {
     'en': dict(
         fence='fence', area='area', wall='wall, x = 0', up='up: x dy is added', down='down: taken away', left='left: the strip inside', sum='sum: 20', cranes='cranes', km='55 km²',
-        push=['straight on', 'sideways', 'slanting'], counts='counts', ruler='ruler', elbow='elbow', stick='stick, 10 cm', pointer='pointer with wheel',
-        road=[('One fence, three fields', 'areas 9, 16 and 25'), ('A wind that counts 1', 'its round is the area'), ('Five corners', 'middle of x times rise'),
-              ('Shoelaces', 'from the corners alone'), ('The boot', 'rolls one way, slides'), ('The wheel', 'a tenth of the area')],
+        push=['straight on', 'sideways', 'slanting'], counts='counts', ruler='ruler', elbow='elbow', stick='stick, 10 cm', pointer='pointer with wheel', along='1 along the stick', turned='a quarter turn: the wind', rise='y/10 up', west='y/10 west',
+        road=[('One fence, three fields', 'areas 9, 16 and 25'), ('A wind of curl 1', 'its round is the area'), ('Five corners', 'middle of x times rise'),
+              ('Shoelaces', 'from the corners alone'), ('The boot', 'no print when it slides'), ('The wheel', 'a tenth of the area')],
         titles=['Three rectangles of 9 by 1, 8 by 2 and 5 by 5, each with a fence of 20',
                 'A field with five corners and a wall at x = 0. Left the strip from the wall to the eastern fence, in the middle the part up to the western fence, right the strip inside',
                 'The field with five corners on a grid. At the sides stand 0, 13 and a half, 7, minus 1 and a half, and 1',
                 'The same field cut into three triangles from the corner (0, 0), with the areas 6, 9 and a half, and 4 and a half',
                 'Eight stones joined by straight lines on a grid of kilometres, with two cranes in the middle',
                 'A wheel seen from above and three pushes: straight on counts 5, sideways 0, slanting 3',
-                'A stick of length 10. Its elbow lies on a ruler, its pointer on the edge of the field with five corners',
-                'Six steps: one fence, a wind that counts one, five corners, shoelaces, the boot, the wheel']),
+                'A stick of length 10. Its elbow lies on a ruler, its pointer on the edge of the field with five corners, at the height y. Below, a step of 1 along the stick that goes up by y/10, and the same step turned, which goes west by y/10',
+                'Six steps: one fence, a wind of curl one, five corners, shoelaces, the boot, the wheel']),
     'vi': dict(
         fence='hàng rào', area='diện tích', wall='tường, x = 0', up='đi lên: cộng x dy', down='đi xuống: trừ bớt', left='còn lại: dải bên trong', sum='tổng: 20', cranes='sếu', km='55 km²',
-        push=['đẩy thẳng', 'đẩy ngang', 'đẩy chéo'], counts='đếm được', ruler='thước', elbow='khuỷu', stick='que, 10 cm', pointer='đầu dò và bánh xe',
-        road=[('Ba thửa, rào dài 20', 'diện tích 9, 16 và 25'), ('Gió đếm 1', 'cả vòng là diện tích'), ('Năm góc', 'x ở giữa nhân độ lên'),
-              ('Buộc dây giày', 'chỉ cần tọa độ các góc'), ('Chiếc ủng', 'lăn một hướng, rồi trượt'), ('Bánh xe', 'một phần mười diện tích')],
+        push=['đẩy thẳng', 'đẩy ngang', 'đẩy chéo'], counts='đếm được', ruler='thước', elbow='khuỷu', stick='que, 10 cm', pointer='đầu dò và bánh xe', along='đi 1 dọc theo que', turned='xoay một phần tư vòng: gió', rise='lên y/10', west='sang tây y/10',
+        road=[('Ba thửa, rào dài 20', 'diện tích 9, 16 và 25'), ('Gió có rot bằng 1', 'số của vòng là diện tích'), ('Năm góc', 'x giữa nhân độ tăng của y'),
+              ('Buộc dây giày', 'chỉ cần tọa độ các góc'), ('Chiếc ủng', 'trượt ngang thì không có dấu'), ('Bánh xe', 'một phần mười diện tích')],
         titles=['Ba hình chữ nhật 9 nhân 1, 8 nhân 2 và 5 nhân 5, hình nào cũng có hàng rào dài 20',
                 'Thửa ruộng năm góc và bức tường x = 0. Bên trái là dải từ tường đến rào phía đông, ở giữa là phần từ tường đến rào phía tây, bên phải là dải nằm trong ruộng',
                 'Thửa ruộng năm góc trên lưới ô vuông. Ở các cạnh ghi 0, 13 rưỡi, 7, trừ 1 rưỡi và 1',
                 'Cũng thửa ruộng ấy chia thành ba tam giác từ góc (0; 0), diện tích 6, 9 rưỡi và 4 rưỡi',
                 'Tám tảng đá nối với nhau bằng đoạn thẳng trên lưới ki lô mét, ở giữa có hai con sếu',
                 'Bánh xe nhìn từ trên xuống và ba lần đẩy: đẩy thẳng đếm được 5, đẩy ngang 0, đẩy chéo 3',
-                'Một cái que dài 10. Khuỷu nằm trên thước, đầu dò nằm trên bờ của thửa ruộng năm góc',
-                'Sáu bước: ba ruộng một độ dài rào, gió đếm 1, năm góc, buộc dây giày, chiếc ủng, bánh xe']),
+                'Một cái que dài 10. Khuỷu nằm trên thước, đầu dò nằm trên bờ của thửa ruộng năm góc, ở độ cao y. Bên dưới là một bước dài 1 dọc theo que, lên được y/10, và cũng bước ấy sau khi xoay, sang tây y/10',
+                'Sáu bước: ba ruộng một độ dài rào, gió có rot bằng 1, năm góc, buộc dây giày, chiếc ủng, bánh xe']),
 }
 
 
@@ -165,7 +165,7 @@ def sixth(t, num):
 
 
 def seventh(t, num):
-    s = Sheet(700, 282)
+    s = Sheet(700, 452)
     p = Plane(410, 222, 36)
     s.rect(20, 222, 640, 18, '#f0e2b8', INK, 1.2)
     for k in range(-10, 7):
@@ -181,12 +181,29 @@ def seventh(t, num):
         c, d = (b[0] - a[0]) / n, (b[1] - a[1]) / n
         s.dot(*a, INK if strong else GREY, 7 if strong else 5)
         if strong:
+            s.line(*b, b[0], 222, INK, 2, '4 4')
+            s.poly([(b[0], 210), (b[0] - 12, 210), (b[0] - 12, 222)], stroke=INK, width=1.5, closed=False)
+            s.text(b[0] + 10, 150, 'y', at='start', bold=True)
             s.poly([(b[0] + i * 5 * c + j * 15 * d, b[1] + i * 5 * d - j * 15 * c) for i, j in ((-1, -1), (1, -1), (1, 1), (-1, 1))], fill='#555', stroke=INK, width=1)
             s.arrow(b[0] + 18 * d, b[1] - 18 * c, b[0] + 46 * d, b[1] - 46 * c, ORANGE, 3)
             s.arrow(b[0] - 18 * d, b[1] + 18 * c, b[0] - 46 * d, b[1] + 46 * c, ORANGE, 3)
             s.text((a[0] + b[0]) / 2 - 14, (a[1] + b[1]) / 2 - 16, t['stick'], at='end')
             s.text(a[0], 264, t['elbow'], size=15)
             s.text(b[0] + 30, b[1] - 20, t['pointer'], at='start', size=15)
+    # one step of length 1 along the stick, and the same step after a quarter turn to the left
+    up, east, k = 4.4 / ARM, sqrt(1 - (4.4 / ARM) ** 2), 120
+    x, y = 90, 404
+    s.line(x, y, x + k * east, y, GREY, 2)
+    s.line(x + k * east, y, x + k * east, y - k * up, '#4d7c5a', 3)
+    s.arrow(x, y, x + k * east, y - k * up, '#8a5a2b', 4)
+    s.text(x + k * east + 10, y - k * up / 2 + 5, t['rise'], at='start', size=15)
+    s.text(x + k / 2, 438, t['along'], bold=True, size=15)
+    x = 480
+    s.line(x, y, x, y - k * east, GREY, 2)
+    s.line(x, y - k * east, x - k * up, y - k * east, '#4d7c5a', 3)
+    s.arrow(x, y, x - k * up, y - k * east, ORANGE, 4)
+    s.text(x - k * up - 12, y - k * east + 5, t['west'], at='end', size=15)
+    s.text(x, 438, t['turned'], bold=True, size=15)
     return s
 
 
