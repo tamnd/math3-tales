@@ -7,9 +7,9 @@ import sys
 from itertools import combinations_with_replacement
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-from lane import CREAM, DARK, INK, euclid_asleep, money, money_width, pay, price, shell
+from lane import DARK, INK, euclid_asleep, price
 from sheet import Sheet, both
-from shop import MARK, TOP_EDGE, ball, board, book, bucket, cap, cup, empty, fewest, kite, lamp, purse, spinning_top, tagged
+from shop import MARK, TOP_EDGE, ball, board, boat, book, bucket, cap, cup, empty, fewest, kite, lamp, money, money_width, pay, purse, spinning_top, tagged, wide_price
 
 KIT = [100, 50, 20, 20, 10, 10, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1]
 SHELF = dict(top=10, cap=29, kite=36, book=38, ball=46, lamp=87, bucket=100)
@@ -17,6 +17,7 @@ GAME = [11, 12, 22, 25, 28, 31, 37, 42]
 HEAPS = ([2, 2, 2, 1, 1, 1], [10, 5], [5, 5, 2])
 WRONG = [20, 10, 1]
 CATS = [20, 5, 2]
+BOAT, NOTES = 365, [100] * 4
 STAIRS = {2: [(10, 10)], 3: [(5, 5, 10)], 4: [(5, 5, 5, 5)], 5: [(1, 2, 2, 5, 10)]}
 
 heaps = lambda n, k: [h for h in combinations_with_replacement((1, 2, 5, 10), k) if sum(h) == n]                       # noqa: E731
@@ -24,6 +25,8 @@ assert len(KIT) == 16 and sum(KIT) == 232
 assert {n: len(fewest(p)) for n, p in SHELF.items()} == dict(top=1, cap=4, kite=4, book=5, ball=4, lamp=5, bucket=1)
 assert [len(fewest(50 - p)) for p in GAME] == [5, 5, 4, 2, 2, 4, 3, 3]
 assert all(not [v for v in set(fewest(50 - p)) if fewest(50 - p).count(v) > KIT.count(v)] for p in GAME)                 # the paper money is enough for each change
+assert sum(len(fewest(50 - p)) for p in GAME) == 28                                                                      # all strokes together
+assert fewest(BOAT) == [100, 100, 100, 50, 10, 5] and sum(NOTES) - BOAT == 35 == sum([5, 10, 20])
 assert [sum(h) for h in HEAPS] == [9, 15, 12]
 assert heaps(17, 4) == [(1, 1, 5, 10), (2, 5, 5, 5)]
 assert 29 + sum(WRONG) == 60 and sum(WRONG) - 10 == 50 - 29
@@ -33,13 +36,13 @@ assert [n for n in range(1, 200) if not any((n - 5 * a) % 2 == 0 for a in range(
 
 TEXT = {
     'en': dict(shelf='Seven things with their prices: a top 10, a cap 29, a kite 36, a book 38, a ball 46, a lamp 87, a bucket 100', game='A note of 50 shells, and around it eight labels: 11, 12, 22, 25, 28, 31, 37 and 42',
-               make='At the left a sheet of paper with sixteen fields, a coin or a note in each one. At the right a paper purse with tape on two sides and a flap', heaps='Three purses. A: 2, 2, 2, 1, 1, 1. B: 10 and 5. C: 5, 5, 2',
+               make='At the left a sheet of paper with sixteen fields, a coin or a note in each one. At the right two drawings. First a sheet with a fold line and an arrow from the lower edge upwards. Then the folded sheet with tape on two sides and a strip that stands out at the top', heaps='Three purses. A: 2, 2, 2, 1, 1, 1. B: 10 and 5. C: 5, 5, 2',
                four='Four covered coins and a label with 17 shells', wrong='The cap for 29 shells. Alice has paid with a note of 50, and the change is 20, 10 and 1', cat='Euclid sleeps on the label of a cup. Beside it a note of 50, and the change: 20, 5 and 2',
-               stairs='At the left a note of 20. At the right four rows of empty places, for two, three, four and five coins', paid='paid', back='change'),
+               stairs='At the left a note of 20. At the right four rows of empty places, for two, three, four and five coins', boat='A rowing boat with the price 365, and four red notes of 100', paid='paid', back='change'),
     'vi': dict(shelf='Bảy món có ghi giá: con quay 10, cái mũ 29, cái diều 36, quyển sách 38, quả bóng 46, cái đèn 87, cái xô 100', game='Một tờ 50 vỏ sò, xung quanh là tám nhãn giá: 11, 12, 22, 25, 28, 31, 37 và 42',
-               make='Bên trái là tờ giấy chia mười sáu ô, mỗi ô vẽ một đồng xu hoặc một tờ tiền. Bên phải là cái ví giấy, dán hai bên, có nắp gập', heaps='Ba cái ví. A: 2, 2, 2, 1, 1, 1. B: 10 và 5. C: 5, 5, 2',
+               make='Bên trái là tờ giấy chia mười sáu ô, mỗi ô vẽ một đồng xu hoặc một tờ tiền. Bên phải là hai hình. Hình đầu là tờ giấy có đường gấp và mũi tên từ mép dưới lên. Hình sau là tờ giấy đã gấp, dán hai bên, phía trên thừa một dải làm nắp', heaps='Ba cái ví. A: 2, 2, 2, 1, 1, 1. B: 10 và 5. C: 5, 5, 2',
                four='Bốn đồng xu bị che và một nhãn ghi 17 vỏ sò', wrong='Cái mũ giá 29 vỏ sò. Alice đưa tờ 50, tiền trả lại là 20, 10 và 1', cat='Mèo Euclid ngủ trên nhãn giá của cái cốc. Bên cạnh là tờ 50, và tiền trả lại: 20, 5 và 2',
-               stairs='Bên trái là một tờ 20. Bên phải là bốn hàng chỗ trống cho hai, ba, bốn và năm đồng xu', paid='đưa', back='trả lại'),
+               stairs='Bên trái là một tờ 20. Bên phải là bốn hàng chỗ trống cho hai, ba, bốn và năm đồng xu', boat='Một cái thuyền chèo giá 365 và bốn tờ tiền đỏ ghi 100', paid='đưa', back='trả lại'),
 }
 
 
@@ -53,9 +56,7 @@ def draw(lang, t, num):
             tagged(s, thing, x, y, SHELF[name], k, 1.15)
         else:
             s.add(thing(x, y, k))
-            s.path(f'M{x - 78} {y + 39} l21 -25 h124 v50 h-124 Z', fill=CREAM, stroke=DARK, width=3)                  # a label that is wide enough for three digits
-            s.add(f'<circle cx="{x - 62}" cy="{y + 39}" r="4" fill="{DARK}"/>', shell(x + 45, y + 39, .92))
-            s.text(x - 14, y + 52, SHELF[name], INK, size=34, bold=True)
+            s.add(wide_price(x - 64, y + 39, SHELF[name], 1.15))
     s.save('01', lang, t['shelf'])
 
     s = Sheet(700, 380)
@@ -65,19 +66,25 @@ def draw(lang, t, num):
     s.add(money(50, 350, 190, 1.25))
     s.save('02', lang, t['game'])
 
-    s = Sheet(700, 400)
-    s.rect(0, 0, 700, 400, '#f6ead2')
+    s = Sheet(700, 470)
+    s.rect(0, 0, 700, 470, '#f6ead2')
     s.rect(24, 30, 400, 340, '#fff', DARK, 2.6)
     for i, v in enumerate(KIT):
         s.add(money(v, 74 + 100 * (i % 4), 72.5 + 85 * (i // 4), .62 if v > 10 else .95))
     for i in (1, 2, 3):
         s.line(24 + 100 * i, 30, 24 + 100 * i, 370, '#8a8f93', 2.4, '9 7')
         s.line(24, 30 + 85 * i, 424, 30 + 85 * i, '#8a8f93', 2.4, '9 7')
-    s.path('M466 150 L490 84 H644 L668 150 Z', '#f4cfa6', DARK, 2.6)
-    s.rect(466, 150, 202, 190, '#f7ddbb', DARK, 2.6)
-    for x in (456, 648):
-        s.rect(x, 172, 30, 146, '#bcd9ea', '#6f97ad', 1.8, 3)
-    s.path('M567 54 V126 M567 132 l-12 -20 M567 132 l12 -20', stroke=MARK, width=5)
+    s.rect(512, 30, 130, 184, '#f7ddbb', DARK, 2.6)                                                     # the whole sheet, with the line where one folds it
+    s.line(512, 138, 642, 138, '#8a6238', 2.6, '9 7')
+    s.path('M577 196 C540 176 540 104 570 76 M574 72 l-19 5 M574 72 l-3 19', stroke=MARK, width=5)
+    s.path('M577 232 V258 M577 264 l-11 -13 M577 264 l11 -13', stroke=DARK, width=4)
+    s.rect(512, 322, 130, 108, '#f7ddbb', DARK, 2.6)                                                    # folded up, with tape on both sides
+    s.path('M512 322 V290 H642 V322', '#f4cfa6', DARK, 2.6)
+    for x in (499, 629):
+        s.rect(x, 334, 26, 84, '#bcd9ea', '#6f97ad', 1.8, 3)
+    for y, n in ((52, 1), (312, 2)):
+        s.add(f'<circle cx="474" cy="{y}" r="20" fill="#fffdf7" stroke="{DARK}" stroke-width="2.4"/>')
+        s.text(474, y + 9, n, size=26, bold=True)
     s.save('03', lang, t['make'])
 
     s = Sheet(700, 340)
@@ -134,6 +141,14 @@ def draw(lang, t, num):
         for i in range(n):
             s.add(empty(306 + 84 * i, y, 35))
     s.save('08', lang, t['stairs'])
+
+    s = Sheet(700, 300)
+    board(s)
+    s.add(boat(164, 168, 1.15), wide_price(90, 226, BOAT, 1.25))
+    s.line(330, 24, 330, 276, '#c9a464', 3, '2 11')
+    for i, v in enumerate(NOTES):
+        s.add(money(v, 430 + 164 * (i % 2), 100 + 100 * (i // 2), 1.1))
+    s.save('09', lang, t['boat'])
 
 
 both(draw, TEXT)
