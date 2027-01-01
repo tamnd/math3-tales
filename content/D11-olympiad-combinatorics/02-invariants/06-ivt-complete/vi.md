@@ -7,7 +7,7 @@ by: "Bóng đèn ở ngọn đèn số 5"
 
 Ai muốn về nhà cũng phải đi dưới dãy đèn, và vì thế ai cũng về muộn. Trên cánh cửa lớn của tòa nhà trên cầu tàu treo mười hai ngọn đèn thành một hàng, bên dưới có mười cái cần gạt bằng sắt thò ra khỏi tường. Mười một ngọn đang sáng. Người thợ đèn ngồi trên đỉnh thang, đang lắp bóng mới vào ngọn số $5$, chiếc bóng thứ bảy trong năm. Chiếc bóng cũ lắp vào ngọn nào khác cũng sáng rất tốt. Cạnh cửa treo một tấm bảng: "THẮP SÁNG CẢ MƯỜI HAI, HOẶC CHỈ RA VÌ SAO KHÔNG."
 
-Những người đã mặc áo khoác gạt hết cần này đến cần khác và gọi to các con số. Cô bé Alice và cậu bạn Oliver đặt ô xuống. Họ sẽ cần đến nửa nào của tấm bảng, nửa đầu hay nửa sau?
+Khách đã mặc sẵn áo khoác, thi nhau gạt cần và gọi to các con số. Alice và Oliver đặt ô xuống. Họ sẽ cần đến nửa nào của tấm bảng, nửa đầu hay nửa sau?
 
 ## Mười hai ngọn đèn và mười cái cần
 
@@ -27,11 +27,11 @@ Oliver có một kế hoạch gọn gàng. Cậu đi từ trái sang phải, và
 
 ## Một số đếm im lặng
 
-Chẵn lẻ có giúp được không? Mười hai là số chẵn, và lúc đầu có $11$ ngọn sáng. Một cái cần có thể gặp ba ngọn tắt, hai ngọn, một ngọn hoặc không ngọn nào. Vậy số ngọn sáng thay đổi $+3$, $+1$, $-1$ hoặc $-3$. Lần nào đó cũng là một số lẻ, nên số ngọn sáng đổi kiểu sau mỗi lần gạt: lẻ, chẵn, lẻ, chẵn. Sau một số lẻ lần gạt, số ấy chẵn, mà mười hai cũng chẵn.
+Chẵn lẻ có giúp được không? Mười hai là số chẵn, và lúc đầu có $11$ ngọn sáng. Một cái cần có thể gặp ba ngọn tắt, hai ngọn, một ngọn hoặc không ngọn nào. Vậy số ngọn sáng thay đổi $+3$, $+1$, $-1$ hoặc $-3$. Lần nào đó cũng là một số lẻ, nên số ngọn sáng đổi chẵn lẻ sau mỗi lần gạt: lẻ, chẵn, lẻ, chẵn. Sau một số lẻ lần gạt, số ấy chẵn, mà mười hai cũng chẵn.
 
 Vậy số đếm này không phản đối gì. Ta chỉ biết thêm rằng số lần gạt sẽ phải là số lẻ. Phải đếm các ngọn đèn theo cách khác.
 
-Ta hãy sơn màu cho chúng. Ngọn $1$ màu đỏ, ngọn $2$ màu vàng, ngọn $3$ màu xanh lam, rồi lại đỏ, vàng, xanh lam, cứ thế đến hết.
+Mỗi cần tác động lên ba ngọn cạnh nhau, nên ta hãy lấy ba màu và lần lượt sơn cho chúng. Ngọn $1$ màu đỏ, ngọn $2$ màu vàng, ngọn $3$ màu xanh lam, rồi lại đỏ, vàng, xanh lam, cứ thế đến hết.
 
 ![Hình 3. Các ngọn đèn có ba màu. Mỗi cần, dù ở đâu, đều có một ngọn đỏ, một ngọn vàng và một ngọn xanh lam. Trong hình là cần số 6.](figs/03-vi.svg)
 
@@ -43,9 +43,9 @@ Ba ngọn cạnh nhau luôn có ba màu khác nhau. Vậy mỗi cần làm đổ
 | $1;3;5;\dots$ | lẻ | chẵn | lẻ |
 | $2;4;6;\dots$ | chẵn | lẻ | chẵn |
 
-Vàng luôn khác kiểu với đỏ và với xanh lam. Nhưng nếu cả mười hai ngọn cùng sáng thì có $4$ ngọn đỏ, $4$ ngọn vàng và $4$ ngọn xanh lam, tất cả đều chẵn. Điều đó không bao giờ xảy ra. Cũng không thể làm cho tất cả cùng tắt, vì khi ấy ba số là $0$, $0$ và $0$, lại cùng chẵn. Đây là một **bất biến**, một điều mà không nước đi hợp lệ nào làm thay đổi: vàng khác đỏ, và vàng khác xanh lam.
+Ta nói hai số *cùng kiểu* nếu chúng cùng chẵn hoặc cùng lẻ, và *khác kiểu* nếu một số chẵn còn một số lẻ. Đỏ và xanh lam luôn cùng kiểu, còn vàng luôn khác kiểu với cả hai. Nhưng nếu cả mười hai ngọn cùng sáng thì có $4$ ngọn đỏ, $4$ ngọn vàng và $4$ ngọn xanh lam, tất cả đều chẵn. Điều đó không bao giờ xảy ra. Cũng không thể làm cho tất cả cùng tắt, vì khi ấy ba số là $0$, $0$ và $0$, lại cùng chẵn. Đây là một **bất biến**, một điều mà không nước đi hợp lệ nào làm thay đổi: vàng khác đỏ, và vàng khác xanh lam.
 
-Vậy tốt nhất là mười một ngọn. Ngọn nào được phép tắt? Nếu là một ngọn đỏ thì có $3$ ngọn đỏ, $4$ ngọn vàng và $4$ ngọn xanh lam đang sáng, và vàng cùng kiểu với xanh lam. Với một ngọn xanh lam thì cũng hỏng như thế. Chỉ một ngọn vàng mới có thể là ngọn tắt. Số $5$ vốn màu vàng, và Oliver đã đưa chỗ tối đi tiếp đến $8$ rồi đến $11$. Với cần $2$ và cần $3$, cậu có thể đưa chỗ tối về số $2$.
+Vậy tốt nhất là mười một ngọn. Ngọn nào được phép tắt? Nếu là một ngọn đỏ thì có $3$ ngọn đỏ, $4$ ngọn vàng và $4$ ngọn xanh lam đang sáng, và vàng cùng kiểu với xanh lam. Với một ngọn xanh lam thì cũng hỏng như thế. Chỉ một ngọn vàng mới có thể là ngọn tắt. Số $5$ vốn màu vàng, và Oliver đã đưa chỗ tối đi tiếp đến $8$ rồi đến $11$. Nếu ngay từ đầu cậu gạt cần $2$ và cần $3$ thì chỗ tối đã về số $2$.
 
 ::: {.verse}
 **Mười hai ngọn đèn**
@@ -56,7 +56,7 @@ Vậy tốt nhất là mười một ngọn. Ngọn nào được phép tắt? N
 | Số nào đang chẵn hóa ra lẻ liền.
 | Vàng luôn một kiểu đứng riêng,
 | Đỏ, lam cùng kiểu một bên với nhau.
-| Muốn cho cả dãy sáng mau,
+| Mười hai đèn sáng? Còn lâu!
 | Ba màu cùng chẵn, tìm đâu bây giờ?
 :::
 
@@ -70,11 +70,11 @@ Vậy hãy để ai đó ước một hình bất kỳ mà các màu cho phép. 
 
 Với mười cái cần, lúc nào cũng chỉnh được các ngọn từ $1$ đến $10$ theo ý muốn. Nhưng ai lo cho ngọn $11$ và $12$? Chính là các màu. Bây giờ mọi ngọn đỏ đều đúng, vì ngọn đỏ cuối cùng là số $10$. Vậy số ngọn đỏ sáng bằng đúng số trong điều ước. Vàng luôn khác kiểu với đỏ, cả trong dãy đèn của ta lẫn trong điều ước. Vậy số ngọn vàng sáng đã đúng về chẵn lẻ, mà chỉ còn một ngọn vàng chưa kiểm tra là số $11$. Nếu riêng ngọn ấy sai thì chẵn lẻ cũng sai. Vậy ngọn ấy đúng. Với màu xanh lam và số $12$ cũng như thế.
 
-Mọi hình mà các màu cho phép đều đến được. Một bất biến như vậy gọi là **bất biến đầy đủ**: nó cấm đúng những gì không thể, và không cấm gì hơn.
+Mọi hình mà các màu cho phép đều đến được. Một bất biến như vậy gọi là **bất biến đầy đủ**: điều gì không bị cấm thì thật sự làm được.
 
 ## Đếm cả hai phía
 
-Ta có thể kiểm tra điều đó bằng cách đếm. Mỗi ngọn đèn sáng hoặc tắt, nên có $2^{12}=4096$ hình. Mỗi cái cần được gạt hoặc không, nên có $2^{10}=1024$ cách chọn. Hai cách chọn khác nhau không bao giờ cho cùng một hình, vì tại cái cần đầu tiên mà hai cách khác nhau, tính từ trái, ngọn đèn mang số ấy sáng ở cách này và tắt ở cách kia. Vậy các cần tạo ra $1024$ hình. Các màu cũng cho phép đúng $1024$ hình: mười ngọn đầu được tự do, và khi ấy hai ngọn cuối chỉ còn một khả năng.
+Ta có thể kiểm tra điều đó bằng cách đếm. Mỗi ngọn đèn sáng hoặc tắt, nên có $2^{12}=4096$ hình. Mỗi cái cần được gạt hoặc không, nên có $2^{10}=1024$ cách chọn. Hai cách chọn khác nhau không bao giờ cho cùng một hình. Hãy đi từ trái sang, tìm cái cần đầu tiên được gạt ở cách này mà để yên ở cách kia, chẳng hạn cần $4$. Trước đó hai dãy đèn giống hệt nhau. Bây giờ ngọn $4$ đổi ở dãy này mà không đổi ở dãy kia, và không cái cần nào về sau đụng đến ngọn $4$ nữa. Vậy hai hình khác nhau ở ngọn ấy. Vậy các cần tạo ra $1024$ hình. Các màu cũng cho phép đúng $1024$ hình: mười ngọn đầu được tự do, và khi ấy hai ngọn cuối chỉ còn một khả năng.
 
 Còn $3072$ hình kia thì sao? Chúng thuộc về những họ khác, và không cái cần nào dẫn từ họ này sang họ kia.
 
@@ -93,33 +93,33 @@ Vậy sau mỗi câu "không làm được", ta nên hỏi: mọi thứ khác c�
 
 ## Con đường đã đi
 
-Alice viết xuống dưới tấm bảng: "Vàng luôn khác kiểu. Mười một là tốt nhất, và mọi hình khác mà các màu cho phép đều làm được." Người thợ đèn ngồi trên cao đọc. Ông vặn chiếc bóng tốt trở lại, rồi nhờ mọi người cứ để ngọn số $11$ tắt, vì từ chỗ ấy đến bữa tối của ông không xa.
+Alice viết xuống dưới tấm bảng: "Hãy lần lượt sơn các ngọn đèn đỏ, vàng, xanh lam. Vàng luôn khác kiểu. Mười một là tốt nhất, và mọi hình khác mà các màu cho phép đều làm được." Người thợ đèn ngồi trên cao đọc. Ông vặn chiếc bóng tốt trở lại, rồi nhờ mọi người cứ để ngọn số $11$ tắt, vì từ chỗ ấy đến bữa tối của ông không xa.
 
 ![Hình 6. Từ một ngọn đèn tắt đến một bất biến nói hết mọi điều.](figs/06-vi.svg)
 
 ::: {.verse}
 **Nửa còn lại**
 
-| "Không ai làm được", nửa lời,
-| Nửa kia: tới được những nơi thế nào?
-| Từ đầu bên trái bước vào,
-| Từng đèn một gạt, đèn nào cũng ngoan.
+| Điều không làm được, biết rồi,
+| Hỏi thêm làm được, ai ơi, những gì?
+| Từ bên trái, bước đều đi,
+| Gặp đèn sai ý, gạt thì đèn ngoan.
 | Hai đèn cuối chẳng phải bàn,
 | Ba màu đã định, vẹn toàn cả hai.
-| Hình nào màu nhận thì ai
-| Ước xong cũng có một bài gạt ra.
+| Hình nào màu chẳng chê sai,
+| Cứ đi như thế, gạt hoài cũng ra.
 :::
 
-Người giữ cốc đứng trong đám đông từ lúc nào, những chiếc cốc nằm trong một hộp mũ. Ông nhìn dãy đèn rất lâu. Dưới dãy đèn này chẳng có gì, cuối cùng ông nói, không bí mật, không giải thưởng, và đó là trò hay nhất buổi tối. Rồi ông giữ cửa cho hai bạn. Bên ngoài nghe thấy tiếng biển. Ông nói thêm rằng ngày mai, từ mười giờ, những chiếc cốc của ông sẽ bày trên bàn, và ai cũng có thể đến để gạt, lật, xé bất cứ thứ gì mình thích. Ta thử trò nào trước?
+Người giữ cốc đứng trong đám đông từ lúc nào, những chiếc cốc nằm trong một hộp mũ. Ông nhìn dãy đèn rất lâu. Dưới dãy đèn này chẳng giấu gì cả, cuối cùng ông nói, và ông thích trò ấy nhất. Rồi ông giữ cửa cho hai bạn. Bên ngoài nghe thấy tiếng biển. Ông nói thêm rằng ngày mai, từ mười giờ, những chiếc cốc của ông sẽ bày trên bàn, và ai cũng có thể đến để gạt, lật, xé bất cứ thứ gì mình thích. Ta thử trò nào trước?
 
 ## Bí mật toán học
 
-> **Một bất biến là đầy đủ nếu hai hình có cùng giá trị luôn biến được thành nhau. Để chứng minh đó là bất biến, ta xét từng loại nước đi. Để chứng minh bất biến ấy đầy đủ, ta phải chỉ ra một đường đi.**
+> **Một bất biến là đầy đủ nếu hai hình có cùng giá trị luôn biến được thành nhau. Muốn biết đó có phải là bất biến không, ta xét từng loại nước đi. Muốn biết bất biến ấy đã đầy đủ chưa, ta phải chỉ ra một đường đi.**
 
-Gọi $r$, $y$ và $b$ là số ngọn đỏ, vàng và xanh lam đang sáng. Mỗi cần làm cả ba số thay đổi $1$, tăng hoặc giảm. Vậy $r+y$ và $y+b$ thay đổi $-2$, $0$ hoặc $2$, và mãi mãi là số lẻ:
+Gọi $d$, $v$ và $x$ là số ngọn đỏ, vàng và xanh lam đang sáng. Mỗi cần làm cả ba số thay đổi $1$, tăng hoặc giảm. Vậy $d+v$ và $v+x$ thay đổi $-2$, $0$ hoặc $2$, và mãi mãi là số lẻ:
 
 $$
-r+y\equiv1,\qquad y+b\equiv1\pmod 2
+d+v\equiv1,\qquad v+x\equiv1\pmod 2
 $$
 
 Ta đọc như sau: trong hai số đỏ và vàng có đúng một số chẵn, trong hai số vàng và xanh lam cũng vậy. Với một hàng $n$ ngọn đèn và $n-2$ cái cần, mỗi cần ba ngọn cạnh nhau, có $2^n$ hình, và các cần đến được
@@ -135,7 +135,7 @@ hình, tức là một phần tư. Với $n=12$, đó là $1024$. Cách chứng 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Sơn màu lần lượt | Ba ngọn cạnh nhau, ba màu | Làm cho mọi nước đi giống nhau |
-| Các số cùng đổi | Ba người luôn đứng lên và ngồi xuống cùng lúc | Thấy rằng chúng không bao giờ cùng kiểu |
+| Các số cùng đổi | Ba người luôn cùng lúc đổi từ ngồi sang đứng hoặc từ đứng sang ngồi | Thấy rằng cùng kiểu thì mãi cùng kiểu, khác kiểu thì mãi khác kiểu |
 | Từ trái sang phải | Chỗ tối dời dần đến cuối hàng | Chỉ ra cách đến được một hình |
 | Bất biến đầy đủ | Mười ngọn được chỉnh, hai ngọn đi theo | Biết rằng không thiếu luật thứ hai nào |
 | Đếm cả hai phía | Bốn họ, mỗi họ $1024$ hình | Kiểm tra xem bất biến đã đầy đủ chưa |
@@ -156,6 +156,6 @@ hình, tức là một phần tư. Với $n=12$, đó là $1024$. Cách chứng 
 
 ## Ghi chú lịch sử
 
-**Cả một bức tường đèn.** Trong trò chơi có tên Lights Out, các ngọn đèn không treo thành hàng mà lấp đầy một hình chữ nhật, và mỗi công tắc làm đổi ngọn đèn của mình cùng các ngọn kề bên trái, bên phải, bên trên và bên dưới. Ở đó thứ tự cũng không có vai trò gì, và mỗi công tắc được bấm một lần hoặc không bấm. Có người hỏi liệu lúc nào cũng đi được từ "tất cả sáng" đến "tất cả tắt" không. Năm 1989, K. Sutner chứng minh rằng với mọi bảng hình vuông, dù lớn đến đâu, điều đó đều làm được. Nhưng trên một số bảng vuông, chẳng hạn bảng bốn nhân bốn ngọn, lại có những hình khác không bao giờ tắt hết được. Vậy ở đó cũng cần cả hai câu hỏi: điều gì không thể, và mọi thứ còn lại có làm được không?
+**Cả một bức tường đèn.** Trong trò chơi có tên Lights Out, các ngọn đèn không treo thành hàng mà lấp đầy một hình chữ nhật, và mỗi công tắc làm đổi ngọn đèn của mình cùng các ngọn kề bên trái, bên phải, bên trên và bên dưới. Ở đó thứ tự cũng không quan trọng, và mỗi công tắc được bấm một lần hoặc không bấm. Có người hỏi liệu lúc nào cũng đi được từ "tất cả sáng" đến "tất cả tắt" không. Năm 1989, K. Sutner chứng minh rằng với mọi bảng hình vuông, dù lớn đến đâu, điều đó đều làm được. Nhưng trên một số bảng vuông, chẳng hạn bảng bốn nhân bốn ngọn, lại có những hình khác không bao giờ tắt hết được. Vậy ở đó cũng cần cả hai câu hỏi: điều gì không thể, và mọi thứ còn lại có làm được không?
 
 *Nguồn: Eric W. Weisstein, cùng Margherita Barile, "Lights Out Puzzle", MathWorld.*

@@ -1,7 +1,7 @@
 """The six pictures of D11 2.6, drawn from the lamps of sums.py."""
 from math import cos, pi, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import ALONE, START, SWEEP, N, after, colours, sweep
 
 TEXT = {
@@ -9,7 +9,7 @@ TEXT = {
         letters='RYB', lever='lever', start='start', lit='lit', dark='dark', count=['red', 'yellow', 'blue'], wish='wish',
         families=['yellow is different', 'red is different', 'blue is different', 'all alike'], each='1,024 pictures', here='over the door',
         road=[('One dark lamp', 'it wanders to 11'), ('Lit lamps', 'the count is silent'), ('Three colours', 'one of each per lever'),
-              ('Eleven', 'twelve never come'), ('Left to right', 'all else is reached'), ('Count both', '1,024 and 1,024')],
+              ('Eleven', 'twelve never come'), ('Left to right', 'all the colours allow'), ('Count both', '1,024 and 1,024')],
         titles=['Twelve lamps in a row, number 5 is dark. Below are ten levers, each under three neighbouring lamps',
                 'Five rows of twelve lamps. Dark are 5, then 6 and 7, then 8, then 9 and 10, then 11',
                 'Twelve lamps with the letters R, Y, B in turn. Lever 6 works on the lamps 6, 7 and 8, which are blue, red and yellow',
@@ -20,7 +20,7 @@ TEXT = {
         letters='ĐVX', lever='cần', start='lúc đầu', lit='sáng', dark='tắt', count=['đỏ', 'vàng', 'xanh lam'], wish='điều ước',
         families=['vàng khác kiểu', 'đỏ khác kiểu', 'xanh lam khác kiểu', 'cả ba cùng kiểu'], each='1024 hình', here='trên cửa',
         road=[('Một ngọn tắt', 'chỗ tối dời đến 11'), ('Số ngọn sáng', 'số đếm im lặng'), ('Ba màu', 'mỗi cần một ngọn mỗi màu'),
-              ('Mười một', 'không bao giờ mười hai'), ('Từ trái sang phải', 'mọi hình khác đều được'), ('Đếm cả hai phía', '1024 và 1024')],
+              ('Mười một', 'không bao giờ mười hai'), ('Từ trái sang phải', 'hình màu cho phép'), ('Đếm cả hai phía', '1024 và 1024')],
         titles=['Mười hai ngọn đèn thành hàng, số 5 tắt. Bên dưới là mười cái cần, mỗi cần dưới ba ngọn cạnh nhau',
                 'Năm hàng, mỗi hàng mười hai ngọn đèn. Các ngọn tắt là 5, rồi 6 và 7, rồi 8, rồi 9 và 10, rồi 11',
                 'Mười hai ngọn đèn với các chữ Đ, V, X lần lượt. Cần 6 tác động lên các ngọn 6, 7 và 8, là xanh lam, đỏ và vàng',
@@ -28,7 +28,8 @@ TEXT = {
                 'Bốn khung, mỗi khung một hàng đèn: tắt là số 5, số 4, số 6, hoặc không ngọn nào',
                 'Sáu bước: một ngọn tắt, số ngọn sáng, ba màu, mười một, từ trái sang phải, đếm cả hai phía']),
 }
-FILL = ((ORANGE, .75), (SAND, 1), (BLUE, .4))
+RED, YELLOW = '#d11f2b', '#f5c400'  # only for the three colours of the story; a letter always stands beside them
+FILL = ((RED, .62), (YELLOW, .7), (BLUE, .45))
 
 
 def lamp(s, x, y, lit, name=None, r=15):
@@ -106,8 +107,10 @@ def painted(t, num):
 
 def wish(t, num):
     levers, _ = sweep(START, ALONE)
-    s = Sheet(700, 52 * 7 + 36)
-    rows(s, t, levers, 56, 52)
+    s = Sheet(700, 52 * 7 + 68)
+    at = rows(s, t, levers, 88, 52)
+    for k in range(1, N + 1):
+        tag(s, at(k), 46, (k - 1) % 3, t)
     return s
 
 

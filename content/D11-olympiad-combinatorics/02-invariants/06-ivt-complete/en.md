@@ -7,7 +7,7 @@ by: "The bulb in lamp number 5"
 
 Whoever wanted to go home had to pass under the lamps, and so everybody went home late. Over the big door of the arcade hung twelve of them in a row, and below them ten iron levers stuck out of the wall. Eleven lamps were burning. On top of a ladder sat the lamplighter, who was putting a new bulb into number $5$, the seventh one that year. The old bulb burned very well in every other lamp. Beside the door hung a board: "LIGHT ALL TWELVE, OR SHOW WHY NOT."
 
-The people in their coats pulled one lever after the other and shouted numbers. Alice and her friend Oliver put down their umbrellas. Which half of the board would they need, the first or the second?
+The people in their coats pulled one lever after the other and shouted numbers. Alice and Oliver put down their umbrellas. Which half of the board would they need, the first or the second?
 
 ## Twelve lamps and ten levers
 
@@ -27,11 +27,11 @@ Oliver had a tidy plan. He went from left to right, and under the first dark lam
 
 ## A count that says nothing
 
-Does even and odd help? Twelve is even, and at the start $11$ lamps are lit. A lever can find three dark lamps, or two, or one, or none. So the number of lit lamps changes by $+3$, $+1$, $-1$ or $-3$. Each time that is an odd number, so the kind changes with each pull: odd, even, odd, even. After an odd number of pulls it is even, and twelve is even too.
+Does even and odd help? Twelve is even, and at the start $11$ lamps are lit. A lever can find three dark lamps, or two, or one, or none. So the number of lit lamps changes by $+3$, $+1$, $-1$ or $-3$. Each time that is an odd number, so it changes with each pull: odd, even, odd, even. After an odd number of pulls it is even, and twelve is even too.
 
 So this count has no objection. One only learns that the number of pulls would have to be odd. The lamps must be counted in another way.
 
-Let us paint them. Lamp $1$ is red, lamp $2$ yellow, lamp $3$ blue, and then again red, yellow, blue, up to the end.
+A lever works on three neighbours, so let us take three colours and paint the lamps in turn. Lamp $1$ is red, lamp $2$ yellow, lamp $3$ blue, and then again red, yellow, blue, up to the end.
 
 ![Figure 3. The lamps in three colours. Each lever, wherever it is, has one red, one yellow and one blue lamp. Here it is lever 6.](figs/03-en.svg)
 
@@ -43,27 +43,27 @@ Three neighbours always have three different colours. So each lever changes exac
 | $1,3,5,\dots$ | odd | even | odd |
 | $2,4,6,\dots$ | even | odd | even |
 
-Yellow is always of the other kind than red and blue. But if all twelve burn, then there are $4$ red, $4$ yellow and $4$ blue ones, all even. That never comes. Nor can one make it quite dark, for then it would be $0$, $0$ and $0$, and all three are even again. This is an **invariant**, something that no allowed move changes: yellow differs from red, and yellow differs from blue.
+Let us say that two numbers are of the same kind if both are even or both are odd. Red and blue are always of the same kind, and yellow is always of the other kind. But if all twelve burn, then there are $4$ red, $4$ yellow and $4$ blue ones, all even. That never comes. Nor can one make it quite dark, for then it would be $0$, $0$ and $0$, and all three are even again. This is an **invariant**, something that no allowed move changes: yellow differs from red, and yellow differs from blue.
 
-So eleven is the best. And which lamp may stay dark? If it were a red one, then $3$ red, $4$ yellow and $4$ blue lamps would be lit, and yellow would be of the same kind as blue. With a blue one it goes wrong in the same way. Only a yellow lamp can be the dark one. Number $5$ was yellow from the beginning, and Oliver sent the dark place along to $8$ and to $11$. With the levers $2$ and $3$ he could have sent it to $2$.
+So eleven is the best. And which lamp may stay dark? If it were a red one, then $3$ red, $4$ yellow and $4$ blue lamps would be lit, and yellow would be of the same kind as blue. With a blue one it goes wrong in the same way. Only a yellow lamp can be the dark one. Number $5$ was yellow from the beginning, and Oliver sent the dark place along to $8$ and to $11$. If he had pulled the levers $2$ and $3$ at the start instead, it would have gone to $2$.
 
 ::: {.verse}
 **Twelve Lamps**
 
 | Red, yellow, blue, red, yellow, blue,
-|     The lamps stand in a row,
-| And there's no lever, old or new,
-|     That lets a colour go.
+|     The lamps stand in a row.
+| One red, one yellow, one blue too
+|     Will change at every throw.
 |
-| Red even, yellow odd tonight,
+| Red even, yellow odd at first,
 |     And blue of red's own kind.
-| Pull what you like, pull left or right,
+| Pull any lever, best or worst,
 |     All three will change their mind.
 |
 | So yellow will not fall in line
-|     With red, by day or night.
+|     With red, pull as you may.
 | Eleven lamps at most can shine.
-|     The twelfth one has no light.
+|     One dark one has to stay.
 :::
 
 ## And everything else?
@@ -76,11 +76,11 @@ So let somebody wish for any picture that the colours allow. The lamplighter wis
 
 With ten levers the lamps $1$ to $10$ can always be set as one likes. But who takes care of $11$ and $12$? The colours do. All red lamps are right now, for the last red one is number $10$. So the number of lit red lamps is the one in the wish. Yellow is always of the other kind, in our row and in the wish. So yellow is right about even and odd, and only one yellow lamp is not yet checked, number $11$. If it alone were wrong, the kind would be wrong too. So it is right. For blue and number $12$ it goes the same way.
 
-Every picture that the colours allow can be reached. Such an invariant is called **complete**: it forbids exactly what is impossible, and nothing else.
+Every picture that the colours allow can be reached. Such an invariant is called **complete**: whatever it does not forbid can really be done.
 
 ## Count both sides
 
-One can check this by counting. Each lamp is lit or dark, which makes $2^{12}=4{,}096$ pictures. Each lever is pulled or not, which makes $2^{10}=1{,}024$ choices. Two different choices never give the same picture, for at the first lever in which they differ, going from the left, they set the lamp with its number differently. So the levers make $1{,}024$ pictures. And the colours allow $1{,}024$ as well: the first ten lamps are free, and for the last two there is then only one way.
+One can check this by counting. Each lamp is lit or dark, which makes $2^{12}=4{,}096$ pictures. Each lever is pulled or not, which makes $2^{10}=1{,}024$ choices. Two different choices never give the same picture. Go from the left to the first lever that is pulled in one choice and not in the other, say lever $4$. Up to there both rows look the same. Now lamp $4$ changes in one row and not in the other, and no later lever touches lamp $4$. So the two pictures differ there. So the levers make $1{,}024$ pictures. And the colours allow $1{,}024$ as well: the first ten lamps are free, and for the last two there is then only one way.
 
 What about the other $3{,}072$? They belong to other families, and no lever leads from one family to another.
 
@@ -99,7 +99,7 @@ So after each "it cannot be done" one should ask: can everything else be done? C
 
 ## The road so far
 
-Alice wrote under the board: "Yellow is always of the other kind. Eleven is the best, and everything else that the colours allow can be had." The lamplighter read it from above. He screwed the good bulb back in, and then he asked the crowd to leave number $11$ dark, for from there it was not far to his supper.
+Alice wrote under the board: "Paint the lamps red, yellow, blue in turn. Yellow is always of the other kind. Eleven is the best, and everything else that the colours allow can be had." The lamplighter read it from above. He screwed the good bulb back in, and then he asked the crowd to leave number $11$ dark, for from there it was not far to his supper.
 
 ![Figure 6. From one dark lamp to an invariant that says everything.](figs/06-en.svg)
 
@@ -117,7 +117,7 @@ Alice wrote under the board: "Yellow is always of the other kind. Eleven is the 
 |     One thousand twenty-four.
 :::
 
-The man with the cups had been standing in the crowd with his cups in a hatbox. He looked at the lamps for a long time. There was nothing under them, he said at last, no secret and no prize, and that was the finest trick of the evening. Then he held the door open for them. Outside one could hear the sea. He added that on the next day his cups would stand on the table from ten o'clock on, and that anybody could come and pull, turn and tear whatever he liked. What does one try first?
+The man with the cups had been standing in the crowd with his cups in a hatbox. He looked at the lamps for a long time. There was nothing under them, he said at last, and he had liked that trick best of all. Then he held the door open for them. Outside one could hear the sea. He added that on the next day his cups would stand on the table from ten o'clock on, and that anybody could come and pull, turn and tear whatever he liked. What does one try first?
 
 ## The mathematical secret
 
@@ -142,7 +142,7 @@ of them, a quarter. For $n=12$ this is $1{,}024$. The proof from left to right w
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Colours in turn | Three neighbours, three colours | To make all moves alike |
-| Counts that change together | Three people who always stand up or sit down at the same moment | To see that they never become alike |
+| Counts that change together | Three people who all change at the same moment, from sitting to standing or back | To see that alike stays alike, and different stays different |
 | From left to right | The dark place that wanders to the end | To show how to reach a picture |
 | Complete invariant | Ten lamps are set, two follow | To know that no second law is missing |
 | Count both sides | Four families of $1{,}024$ | To test whether an invariant is complete |
