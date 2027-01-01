@@ -39,6 +39,13 @@ def tray(x, y, cups=4, k=1.0, full=True, gap=38):
         x, y, k, f'<path d="M{-w / 2 - 9} -15 L{-w / 2 + 2} 0 H{w / 2 - 2} L{w / 2 + 9} -15 L{w / 2 + 4} -8 H{-w / 2 - 4} Z" fill="{WOOD}"/>')
 
 
+def bare_tray(x, y, places=6, k=1.0, gap=38):
+    """The same tray without cups, as wide as if it had some."""
+    w = gap * places + 22
+    return at(x, y, k, f'<path d="M{-w / 2 - 9} -15 q0 -7 9 -7 M{w / 2 + 9} -15 q0 -7 -9 -7" fill="none" stroke-width="4"/>'
+              f'<path d="M{-w / 2 - 9} -15 L{-w / 2 + 2} 0 H{w / 2 - 2} L{w / 2 + 9} -15 L{w / 2 + 4} -8 H{-w / 2 - 4} Z" fill="{WOOD}"/>')
+
+
 def table(s, x, y, w, h=70, cloth=None):
     """A table from the side. (x, y) is the middle of the edge on which things stand, and h is its height."""
     for side in (-1, 1):

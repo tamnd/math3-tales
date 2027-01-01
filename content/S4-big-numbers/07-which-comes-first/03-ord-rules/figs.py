@@ -8,7 +8,7 @@ from lighthouse import CREAM, DARK, INK, ROOMS, RUST, guest, room
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from kitchen import flat, pancake, slate, table, tray  # noqa: E402
+from kitchen import at, bare_tray, cook, cup, flat, pancake, slate, table  # noqa: E402
 
 BAKED, OLIVER, ALICE, CAT = 20, 5, 3, 1
 LEFT = BAKED - OLIVER - ALICE
@@ -22,16 +22,16 @@ TEXT = {
                again='Twenty pancakes from above, in four rows of five.',
                two='Two stories. In the first one, five pancakes go from the plate to Oliver, and then three go from the plate to Alice. In the second one, five go to Oliver, and three come back to the plate.',
                queue='A queue before the plate with 20 pancakes. Oliver stands first and holds a card with − 5. Alice stands behind him and holds a card with − 3.',
-               trays='Four trays with six cups each. Two of them stand beside Vesta, the keeper of the lighthouse.',
-               end='Euclid sits before a small plate with a pancake. On the slate stands 20 − 5 − 3 − 1.',
-               steps='Three steps of paper. On the highest one stand brackets, on the next one times and divided by, and on the lowest one plus and minus.'),
-    'vi': dict(cat='Trong bếp có một đĩa bánh kếp, chồng mười hai chiếc. Mèo đen Euclid ngồi bên cạnh, mắt nhìn đi chỗ khác. Bác Tibor chỉ tay vào mèo. Trên bảng đen ghi 20 − 5 − 3.',
+               trays='Twenty-four empty cups stand on two shelves. Under them are four empty trays. Two of them stand beside Vesta, the keeper of the lighthouse.',
+               end='On the table stands the large plate with a stack of eleven pancakes. On the floor Euclid sits before a small plate with one pancake. On the slate stands 20 − 5 − 3 − 1.',
+               steps='Three steps of paper. On the highest one stand brackets, on the next one times and divided by, and on the lowest one plus and minus. A button lies on the highest step.'),
+    'vi': dict(cat='Trong bếp có một đĩa bánh kếp, chồng mười hai chiếc. Mèo đen Euclid ngồi bên cạnh, mắt nhìn đi chỗ khác. Bác Tibor chỉ tay vào mèo. Trên bảng con ghi 20 − 5 − 3.',
                again='Hai mươi chiếc bánh kếp nhìn từ trên xuống, xếp thành bốn hàng, mỗi hàng năm chiếc.',
                two='Hai câu chuyện. Ở câu chuyện thứ nhất, năm chiếc bánh đi từ đĩa sang Oliver, rồi ba chiếc đi từ đĩa sang Alice. Ở câu chuyện thứ hai, năm chiếc sang Oliver, rồi ba chiếc quay lại đĩa.',
                queue='Mọi người xếp hàng trước đĩa 20 chiếc bánh. Oliver đứng đầu, cầm tấm thẻ − 5. Alice đứng sau cậu, cầm tấm thẻ − 3.',
-               trays='Bốn khay, mỗi khay sáu cái chén. Hai khay đặt cạnh bác Vesta, người gác hải đăng.',
-               end='Mèo Euclid ngồi trước một chiếc đĩa nhỏ có một chiếc bánh kếp. Trên bảng đen ghi 20 − 5 − 3 − 1.',
-               steps='Ba bậc thang bằng giấy. Bậc cao nhất có dấu ngoặc, bậc giữa có dấu nhân và dấu chia, bậc thấp nhất có dấu cộng và dấu trừ.'),
+               trays='Hai mươi tư cái chén không trên hai tầng giá. Phía dưới là bốn chiếc khay trống. Hai khay đặt cạnh bác Vesta, người gác hải đăng.',
+               end='Trên bàn là đĩa lớn có chồng mười một chiếc bánh kếp. Dưới sàn, mèo Euclid ngồi trước một chiếc đĩa nhỏ có một chiếc bánh. Trên bảng con ghi 20 − 5 − 3 − 1.',
+               steps='Ba bậc thang bằng giấy. Bậc cao nhất có dấu ngoặc, bậc giữa có dấu nhân và dấu chia, bậc thấp nhất có dấu cộng và dấu trừ. Trên bậc cao nhất có một cái cúc áo.'),
 }
 
 
@@ -48,7 +48,7 @@ def suspect(lang, t):
         s.add(pancake(180, 268 - i * 14, 1.28))
     s.add(kit.cat(372, 276, 1.75, '#26241f', 1))
     slate(s, 440, 24, 224, 80, (LINE,), 38)
-    s.add(guest('tibor', 566, 388, 1.3, -1, 24))
+    s.add(cook(566, 388, 1.3, -1, 24))
     s.save('01', lang, t['cat'])
 
 
@@ -100,38 +100,44 @@ def queue(lang, t):
 
 
 def cups(lang, t):
-    s = Sheet(700, 360)
-    s.rect(0, 0, 700, 360, ROOMS[0])
-    s.rect(0, 300, 700, 60, '#dcbb8c', DARK, 2)
-    each = CUPS // TRAYS
-    for y in (92, 176):
-        s.rect(18, y, 290, 11, '#b98a55', DARK, 2, r=3)
-        s.add(tray(163, y, each, 1.04))
-    for i in range(WANTED):
-        s.add(tray(526, 92 + i * 84, each, 1.04))
-        s.rect(381, 92 + i * 84, 290, 11, '#b98a55', DARK, 2, r=3)
-    s.line(344, 26, 344, 200, DARK, 3, '8 8')
-    s.add(guest('vesta', 526, 350, .96, 1, 60))
+    s = Sheet(700, 420)
+    s.rect(0, 0, 700, 420, ROOMS[0])
+    s.rect(0, 352, 700, 68, '#dcbb8c', DARK, 2)
+    for row in range(2):
+        y = 62 + row * 68
+        s.rect(18, y, 664, 11, '#b98a55', DARK, 2, r=3)
+        for i in range(CUPS // 2):
+            s.add(cup(48 + i * 54, y, 1.3, full=False))
+    for i in range(TRAYS):
+        s.rect((16, 300)[i // WANTED], 232 + (i % WANTED) * 74, 260, 11, '#b98a55', DARK, 2, r=3)
+        s.add(bare_tray((146, 430)[i // WANTED], 232 + (i % WANTED) * 74, k=.96))
+    s.add(guest('vesta', 634, 406, 1.35, -1, 20))
     s.save('05', lang, t['trays'])
 
 
 def cats_share(lang, t):
-    s = Sheet(700, 360)
-    room(s, 0, 286, None)
-    slate(s, 56, 24, 300, 80, (f'{LINE} − {CAT}',), 40)
-    plate(s, 540, 322, 170, 32)
-    s.add(pancake(540, 323, 1.28))
-    s.add(kit.cat(424, 330, 1.75, '#26241f', 1))
-    s.add(guest('tibor', 200, 350, 1.15, 1, -8))
+    s = Sheet(700, 400)
+    room(s, 0, 300, None)
+    slate(s, 40, 24, 300, 80, (f'{LINE} − {CAT}',), 40)
+    table(s, 528, 250, 300, 110)
+    plate(s, 528, 242, 170, 26)
+    for i in range(LEFT - CAT):
+        s.add(pancake(528, 242 - i * 14, 1.28))
+    plate(s, 384, 372, 124, 26)
+    s.add(pancake(384, 373, .9))
+    s.add(kit.cat(254, 382, 1.6, '#26241f', 1))
+    s.add(cook(100, 388, 1.15, 1, 52))
     s.save('06', lang, t['end'])
 
 
 def paper_steps(lang, t):
-    s = Sheet(700, 370)
-    s.rect(0, 0, 700, 370, '#eef3ee')
+    s = Sheet(700, 400)
+    s.rect(0, 0, 700, 400, '#eef3ee')
     for i, (signs, colour) in enumerate((('( )', '#f3d9a4'), ('×  ÷' if lang == 'en' else '×  :', '#bcd9e6'), ('+  −', '#cfe0b4'))):
-        s.rect(50 + i * 200, 40 + i * 90, 200, 290 - i * 90, colour, DARK, 2.4)
-        s.text(150 + i * 200, 110 + i * 90, signs, size=54, bold=True)
+        s.rect(50 + i * 200, 70 + i * 90, 200, 290 - i * 90, colour, DARK, 2.4)
+        s.text(150 + i * 200, 140 + i * 90, signs, size=54, bold=True)
+    holes = ''.join(f'<circle cx="{a}" cy="{b}" r="3" fill="#fff" stroke-width="1.2"/>' for a in (-5, 5) for b in (-5, 5))
+    s.add(at(94, 47, 1, f'<circle r="21" fill="#cf4a3c"/><circle r="15" fill="none" stroke="#fff" stroke-width="1.6"/>{holes}'))
     s.save('07', lang, t['steps'])
 
 
