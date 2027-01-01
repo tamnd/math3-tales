@@ -27,7 +27,7 @@ TEXT = {
                 'Sáu hàng, mỗi hàng bảy chiếc cốc: sau 0, 1, 2, 3, 4 và 5 nước có 0, 2, 4, 6, 6 và 6 chiếc ngửa',
                 'Ba cặp cốc trước và sau một nước đi: số cốc ngửa tăng 2, giữ nguyên, giảm 2',
                 'Tám phiến đá từ 0 đến 7. Các bước nhảy nối 0, 2, 4 và 6, còn số 7 đứng một mình',
-                'Tám thế của ba chiếc cốc chia thành hai nhóm bốn thế. Mọi thế trong cùng nhóm được nối với nhau, hai nhóm không nối với nhau',
+                'Tám trạng thái của ba chiếc cốc chia thành hai nhóm bốn. Mọi trạng thái trong cùng nhóm được nối với nhau, hai nhóm không nối với nhau',
                 'Năm người khách đứng vòng tròn với bốn lần bắt tay. Các số là 3, 2, 2, 1, 0, và có hai chiếc cốc ngửa',
                 'Bốn hàng, mỗi hàng bảy chiếc cốc: khi lật mỗi lần ba chiếc thì có 0, 3, 4 và 7 chiếc ngửa',
                 'Sáu bước: còn sót một chiếc, ba loại nước đi, bất biến, xuất phát khác, bắt tay, mỗi lần ba chiếc']),
