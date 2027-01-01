@@ -10,13 +10,13 @@ WOOD = '#8a6d46'
 TEXT = {
     'en': dict(
         map='the map', space='from the south', east='east', north='north', heights='heights in spans', best='best: 3', touch='touches two: 1', m='height m of the board', e='sum of squares', greedy='touches five', good='also touches five', sum='sum of the squares: ', above='the pole sticks out', below='there is a gap under the board',
-        q='slope to the east, q', r='slope to the north, r', nine='nine poles', three='three poles in a line', flat='the level board', one='the best board', all='each board on this line is a best one',
+        q='slope to the east, q', r='slope to the north, r', nine='nine poles', three='three poles in a line', flat='the level board: 34', costs='The numbers on the lines are the sums of the squares.', one='the best board: 4', all='each board on this line is a best one',
         road=[('A board', 'three numbers p, q, r'), ('The misses', 'squared and added'), ('Three slopes 0', 'the misses balance'), ('Any change costs', 'one only adds')],
         titles=['Nine poles of different heights, on the map and seen from the south', 'Three poles and a level board: the sum of the squares is smallest at the height 3', 'Two boards that both touch five poles. The squares show the squared misses',
                 'The best board with the misses at the four corners', 'The sum of squares as ground: a bowl for nine poles, a gutter for three poles in a line', 'The road from a board to the best board']),
     'vi': dict(
         map='bản đồ', space='nhìn từ phía nam', east='đông', north='bắc', heights='độ cao tính bằng gang tay', best='tốt nhất: 3', touch='chạm hai cọc: 1', m='độ cao m của tấm ván', e='tổng bình phương', greedy='chạm năm cọc', good='cũng chạm năm cọc', sum='tổng bình phương: ', above='cọc nhô lên khỏi ván', below='dưới ván còn khe hở',
-        q='độ dốc về phía đông, q', r='độ dốc về phía bắc, r', nine='chín cọc', three='ba cọc thẳng hàng', flat='ván nằm ngang', one='tấm ván tốt nhất', all='tấm ván nào trên đường này cũng tốt nhất',
+        q='độ dốc về phía đông, q', r='độ dốc về phía bắc, r', nine='chín cọc', three='ba cọc thẳng hàng', flat='ván nằm ngang: 34', costs='Số ghi trên các đường là tổng bình phương.', one='tấm ván tốt nhất: 4', all='tấm ván nào trên đường này cũng tốt nhất',
         road=[('Một tấm ván', 'ba số p, q, r'), ('Các độ lệch', 'bình phương rồi cộng'), ('Ba độ dốc bằng 0', 'độ lệch cân nhau'), ('Hễ đổi là tăng', 'chỉ có cộng thêm')],
         titles=['Chín cây cọc cao thấp khác nhau, trên bản đồ và nhìn từ phía nam', 'Ba cọc và một tấm ván nằm ngang: tổng bình phương nhỏ nhất ở độ cao 3', 'Hai tấm ván cùng chạm năm cọc. Các hình vuông cho thấy bình phương độ lệch',
                 'Tấm ván tốt nhất và các độ lệch ở bốn góc', 'Tổng bình phương như một mặt đất: cái bát với chín cọc, cái máng với ba cọc thẳng hàng', 'Đường đi từ một tấm ván đến tấm ván tốt nhất']),
@@ -132,8 +132,15 @@ def best(t, num, lang):
     s.save('04', lang, t['titles'][3])
 
 
+def mark(s, x, y, value):
+    """The height of a contour line, on a white ground."""
+    w = 10 + 8 * len(str(value))
+    s.rect(x - w / 2, y - 9, w, 18, '#fff', r=4)
+    s.text(x, y + 5, str(value), size=14)
+
+
 def ground(t, num, lang):
-    s = Sheet(700, 400)
+    s = Sheet(700, 462)
     for k in range(2):
         cx, cy, u = 100 + 350 * k, 300, 52
 
@@ -159,21 +166,25 @@ def ground(t, num, lang):
                         piece = []
                 if piece:
                     s.curve(piece, '#c9a27c', 1.8)
+            for r in (1, 2):
+                mark(s, *q(2, 1 + r), total((3, 2, 1 + r)))
             s.dot(*q(0, 0), ORANGE, 6)
-            s.rect(q(0, 0)[0] - 48, q(0, 0)[1] + 9, 104, 19, '#fff', r=4, opacity=.85)
-            s.text(q(0, 0)[0] + 4, q(0, 0)[1] + 24, t['flat'], size=14)
             s.dot(*q(2, 1), BLUE, 7)
-            s.rect(q(2, 1)[0] - 54, q(2, 1)[1] - 30, 108, 19, '#fff', r=4, opacity=.85)
-            s.text(q(2, 1)[0], q(2, 1)[1] - 15, t['one'], size=14)
         else:
             for d in (.5, 1, 1.5, 2, 2.5):
                 for a in (2 - d, 2 + d):
                     if -1 <= a <= 4:
                         s.line(*q(a, -1), *q(a, 4), '#c9a27c', 1.8)
             s.line(*q(2, -1), *q(2, 4), BLUE, 5)
+            for a in (0, 1, 2, 3, 4):
+                mark(s, *q(a, 2.5), total((3, a, 1), {p: POLES[p] for p in SPOTS if p[1] == 0}))
         s.text(cx + 75, 394, t['q'], size=15)
         s.text(cx - 80, 70, t['r'], at='start', size=15)
-    s.text(525, 48, t['all'], BLUE, size=14)
+    s.text(525, 48, t['all'], size=14)
+    for x, colour, words in ((40, BLUE, t['one']), (250, ORANGE, t['flat'])):
+        s.dot(x, 420, colour, 6)
+        s.text(x + 14, 425, words, at='start', size=14)
+    s.text(34, 449, t['costs'], at='start', size=14)
     s.save('05', lang, t['titles'][4])
 
 

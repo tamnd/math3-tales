@@ -15,9 +15,9 @@ So the poles stayed, and the board had to give way.
 **The Board**
 
 | Nine poles, and each one wants me near,
-|     And none will bend or bow.
+|     And none will give an inch.
 | As soon as I please one, I hear
-|     The others make a row.
+|     The others feel the pinch.
 |
 | So now I lie between them all,
 |     A bit too high or low,
@@ -39,7 +39,7 @@ Each line from west to east climbs evenly, and that looks hopeful. But the north
 
 ![Figure 1. Nine poles behind the hut. The map shows how far each of them sticks out.](figs/01-en.svg)
 
-A flat board is given by three numbers: its height $p$ above the middle pole, its slope $q$ to the east, and its slope $r$ to the north. At the place $(x,y)$ it has the height $p+qx+ry$. The **miss** of a pole is the height of the pole minus the height of the board there. If the miss is positive the pole sticks out, and if it is negative there is a gap under the board.
+A flat board is given by three numbers: its height $p$ above the middle pole, its slope $q$ to the east, and its slope $r$ to the north. At the place $(x,y)$ it has the height $p+qx+ry$. The **miss** of a pole is the height of the pole minus the height of the board there. Books also call it the **residual**. If the miss is positive the pole sticks out, and if it is negative there is a gap under the board.
 
 Oliver, without his saw, had another idea at once: the best board is the one that touches the most poles.
 
@@ -47,7 +47,7 @@ Oliver, without his saw, had another idea at once: the best board is the one tha
 
 Alice first tried it with three poles, of the heights $1$, $1$ and $7$, and with a board that stays level. Then only one number is free, the height $m$. If the board touches as many poles as possible, it lies at $1$, touches two of them, and misses the third by $6$.
 
-What is a fair price for a miss? One cannot simply add the misses, because a gap would pay for a pole that sticks out. So one squares them. Then every miss costs something, and a large one costs a lot. This is a choice and no law of nature. Whoever adds the misses without their signs gets another best board, and here it would even be Oliver's. But the squares have slopes everywhere, and with slopes we can search.
+What is a fair price for a miss? One cannot simply add the misses, because a gap would pay for a pole that sticks out. So one squares them. Then every miss costs something, and a large one costs a lot. This is a choice. Whoever adds the misses without their signs gets another best board, and here it would even be Oliver's. But the squares have slopes everywhere, and with slopes we can search.
 
 $$E(m)=(1-m)^2+(1-m)^2+(7-m)^2$$
 
@@ -71,7 +71,9 @@ His second board, $3+2x+y$, touches five poles as well, those in the middle line
 
 But how does one find the best of all boards, when there are endlessly many? Alice remembered the map. A place on a map is two numbers, and each place has a height. A board is three numbers $(p,q,r)$, and each board has its $E$. So the boards are the places of a new country, and $E$ is the height there. One looks for the lowest place, and there every slope is $0$.
 
-There are three slopes, because one can move a board in three ways. Professor Abel lay down in the snow under the board and did it on command. If he lifts the board a little, all nine misses become smaller by the same amount. If he tilts it to the east, a miss changes by $x$ times as much, so the poles in the west get the opposite sign. If he tilts it to the north, it is the same with $y$. The square of a miss has the slope $2$ times the miss times its change. So the three slopes are
+There are three slopes, because one can move a board in three ways. Professor Abel lay down in the snow under the board and did it on command. If he lifts the board by a small $d$, each miss becomes smaller by $d$. Then he makes the slope $q$ larger by $d$. The east side of the board goes up by $d$, the west side goes down by $d$, and the line in the middle stays. So at each pole the miss becomes smaller by $dx$. With the slope $r$ it is the same from south to north, and the miss becomes smaller by $dy$.
+
+And the squares? If a miss $m$ becomes $m-d$, its square becomes $m^2-2md+d^2$. For a small $d$ the last part hardly counts, and the square changes by $-2md$. So $-2m$ is the slope for lifting. For the other two it is $-2mx$ and $-2my$. Added over all nine poles, the three slopes are
 
 $$\begin{gathered}-2\cdot(\text{sum of the misses}),\\ -2\cdot(\text{sum of } x \text{ times the miss}),\\ -2\cdot(\text{sum of } y \text{ times the miss}).\end{gathered}$$
 
@@ -79,13 +81,15 @@ Lowest place, in words: the misses add up to $0$, those in the east weigh as muc
 
 ## Three equations
 
-The heights of the poles add up to $27$. Over nine poles the board $p+qx+ry$ adds up to $9p$, because the parts with $x$ and with $y$ cancel between west and east and between south and north. So the first equation is $9p=27$.
+If the misses add up to $0$, poles and board have the same sum. The heights of the poles add up to $27$. The board $p+qx+ry$ adds up to $9p$, because the parts with $x$ and with $y$ cancel between west and east and between south and north. So the first equation is $9p=27$.
 
-For the second one multiplies by $x$ before adding. Of the poles this leaves the east minus the west, $(7+5+3)-(1+1+1)=12$. Of the board it leaves $6q$, because $x^2$ is $1$ at six poles and $0$ at the others. For the third, the north minus the south gives $12-6=6$, and the board gives $6r$.
+For the second one multiplies by $x$ before adding. That counts the east with $1$, the middle with $0$ and the west with $-1$, so it is the east minus the west. The poles give $(7+5+3)-(1+1+1)=12$. The three places of the board in the east add up to $3p+3q$, those in the west to $3p-3q$, and the difference is $6q$. For the third, the north minus the south gives $12-6=6$, and the board gives $6r$ in the same way.
 
 $$9p=27,\qquad 6q=12,\qquad 6r=6.$$
 
 So $p=3$, $q=2$, $r=1$: Oliver's second board, which he had found by luck, fulfils all three. These equations are called the **normal equations**. Each has only one unknown here because the poles stand so evenly around the middle. Usually all unknowns stand in all equations, and one solves them as in Volume A1.
+
+The method does not care whether the numbers come from poles. One of the keeper's potatoes had sprouted on the window sill, and Alice had measured the sprout on three days: $2$, $3$ and $7$ centimetres. No straight line goes through these three points. If she counts the days from the middle one, $x=-1,0,1$, and looks for the best line $p+qx$, the same sums give $3p=12$ and $2q=7-2$. So $p=4$ and $q=2.5$: the sprout grows by about $2.5$ centimetres a day, and for the next day, $x=2$, she can expect about $9$. This is how people draw a line through measurements of all kinds.
 
 ![Figure 4. The best board. Two corners stick out by one span and two stay below it by one span. At the black points it touches.](figs/04-en.svg)
 
@@ -97,9 +101,9 @@ $$E(3+a,2+b,1+c)=4+9a^2+6b^2+6c^2.$$
 
 So every other board costs more, near or far. The question that the goat left us is answered: there is a best board, and only one. We did not need a fence, because this ground is a bowl as far as it goes.
 
-The first two parts come out like this for any poles. So a board with three slopes $0$ is always a best one. But is it always the only one? The third part is $0$ only if the change is $0$ at each pole. If all poles stand in one line, a change can manage that: one tilts the board around this line, and no pole notices. Then the bowl becomes a gutter. In the gutter every board is a best one, and the normal equations have endlessly many solutions.
+The first two parts come out like this for any poles. So a board with three slopes $0$ is always a best one. But is it always the only one? The third part is $0$ only if the change is $0$ at each pole. If all poles stand in one line, there is such a change: one turns the board around this line, and no pole notices. Then the bowl becomes a gutter. Every board on the lowest line of the gutter is a best one, and the normal equations have endlessly many solutions.
 
-![Figure 5. The land of the boards with p = 3. On the left nine poles, on the right only the three in the middle line from west to east.](figs/05-en.svg)
+![Figure 5. The land of the boards with p = 3. On the left nine poles, on the right only the three in the middle line from west to east. The best boards there are the blue line.](figs/05-en.svg)
 
 For three poles that do not stand in a line there is a board that touches all of them, and then the smallest $E$ is $0$. That is why three-legged stools do not rock. And one should know a weakness of the squares: a single pole that was measured wrongly by much pulls the whole board towards it, because its square is so large.
 
@@ -107,7 +111,7 @@ For three poles that do not stand in a line there is a board that touches all of
 
 ![Figure 6. From a board to the best board.](figs/06-en.svg)
 
-The keeper nailed the board down, a bit too high here and a bit too low there, and called the goat. It looked at the roof for a while. Then it climbed on top, went to the northeast corner, which is the highest, and laid itself down. Alice was still thinking about the equations. They had been kind, each with one letter only. On other ground the slopes contain sines, or sixth powers, or nobody knows a formula at all. What does one do if one wants to get down and cannot solve a single equation?
+Two poles were too long for the board. So the keeper bored two holes in it for them, nailed it down and called the goat. It looked at the roof for a while. Then it climbed on top, went to the northeast corner, which is the highest, and laid its chin on the pole that stuck out there. Alice was still thinking about the equations. They had been kind, each with one letter only. On other ground the slopes contain sines, or sixth powers, or nobody knows a formula at all. What does one do if one wants to get down and cannot solve a single equation?
 
 ## The mathematical secret
 
@@ -119,7 +123,15 @@ The keeper nailed the board down, a bit too high here and a bit too low there, a
 >
 > **Only one:** if the columns of $A$ are linearly independent, $A^{\mathsf T}A$ is positive definite and there is exactly one solution.
 
-For our poles $\mathbf u=(p,q,r)$, and the row of the pole at $(x,y)$ is $(1,x,y)$. So $A\mathbf u$ lists the nine heights of the board. $A^{\mathsf T}$ is $A$ with rows and columns exchanged, and $\|\;\|^2$ is the sum of the squares of all entries. The reason for the box is the sum of three parts from the tale: if $\mathbf u$ solves the equations, then $E(\mathbf u+\mathbf k)=E(\mathbf u)+\|A\mathbf k\|^2$. The columns are independent when $A\mathbf k=\mathbf 0$ happens only for $\mathbf k=\mathbf 0$, so when every change is noticed by some pole.
+For our poles $\mathbf u=(p,q,r)$, and the row of the pole at $(x,y)$ is $(1,x,y)$. So $A\mathbf u$ lists the nine heights of the board. From the northwest to the southeast, and with the three sums of the tale, this is
+
+$$A=\begin{pmatrix}1&-1&1\\1&0&1\\1&1&1\\1&-1&0\\1&0&0\\1&1&0\\1&-1&-1\\1&0&-1\\1&1&-1\end{pmatrix},\quad \mathbf h=\begin{pmatrix}1\\4\\7\\1\\3\\5\\1\\2\\3\end{pmatrix}$$
+
+and
+
+$$A^{\mathsf T}A=\begin{pmatrix}9&0&0\\0&6&0\\0&0&6\end{pmatrix},\quad A^{\mathsf T}\mathbf h=\begin{pmatrix}27\\12\\6\end{pmatrix}.$$
+
+The equations say that each column of $A$, multiplied place by place with the misses, adds up to $0$. So the list of the misses is at a right angle to each column, and "normal" is an old word for "at a right angle". $A^{\mathsf T}$ is $A$ with rows and columns exchanged, and $\|\;\|^2$ is the sum of the squares of all entries. The reason for the box is the sum of three parts from the tale: if $\mathbf u$ solves the equations, then $E(\mathbf u+\mathbf k)=E(\mathbf u)+\|A\mathbf k\|^2$. The columns are independent when $A\mathbf k=\mathbf 0$ happens only for $\mathbf k=\mathbf 0$, so when every change is noticed by some pole.
 
 ## Alice's notebook
 

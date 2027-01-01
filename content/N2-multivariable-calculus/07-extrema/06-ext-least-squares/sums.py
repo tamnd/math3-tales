@@ -68,6 +68,19 @@ if __name__ == '__main__':
     # no board touches more than five of the poles
     assert max(sum(not m for m in misses(solve({q: POLES[q] for q in t})).values()) for t in combinations(SPOTS, 3)
                if (t[1][0] - t[0][0]) * (t[2][1] - t[0][1]) != (t[2][0] - t[0][0]) * (t[1][1] - t[0][1])) == 5
+    # the matrix of the box
+    rows = [(1, x, y) for x, y in SPOTS]
+    assert [[sum(r[i] * r[j] for r in rows) for j in range(3)] for i in range(3)] == [[9, 0, 0], [0, 6, 0], [0, 0, 6]]
+    assert [sum(r[i] * h for r, h in zip(rows, POLES.values(), strict=True)) for i in range(3)] == [27, 12, 6]
+    # Figure 5: the heights on the contour lines
+    assert [total((3, 2, 1 + r)) for r in (0, 1, 2)] == [4, 10, 28] and total((3, 0, 0)) == 34
+    assert [total((3, q, 1), line) for q in range(5)] == [8, 2, 0, 2, 8]
+    # the sprout of the potato
+    days = {-1: 2, 0: 3, 1: 7}
+    p, q = F(sum(days.values()), 3), F(sum(x * h for x, h in days.items()), 2)
+    assert (p, q, p + 2 * q) == (4, F(5, 2), 9)
+    price = sum((h - p - q * x) ** 2 for x, h in days.items())
+    assert all(sum((h - p - a - (q + b) * x) ** 2 for x, h in days.items()) > price for a in (-e, 0, e) for b in (-e, 0, e) if a or b)
     # the questions
     assert solve({(-1, -1): 1, (1, -1): 1, (-1, 1): 1, (1, 1): 5}) == (2, 1, 1)
     four = {(-1, -1): 1, (1, -1): 1, (-1, 1): 1, (1, 1): 5}
