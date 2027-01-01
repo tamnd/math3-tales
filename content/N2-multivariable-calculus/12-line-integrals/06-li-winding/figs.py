@@ -138,7 +138,7 @@ def draw(lang, t, num):
             s.line(a, b, a, b + up, colour, 1.6)
         # the crossings that one sees along this line, with their signs
         ring = [m(*loop(2 * pi * (k + .5) / 960)) for k in range(961)]
-        for (u0, v0), (u1, v1) in zip(ring, ring[1:], strict=False):
+        for (u0, v0), (_u1, v1) in zip(ring, ring[1:], strict=False):
             if (v0 - b - up) * (v1 - b - up) < 0 and u0 > a:
                 left = v1 > v0
                 s.dot(u0, b + up, colour, 4)
