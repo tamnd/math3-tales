@@ -11,7 +11,11 @@ Hôm trước cậu còn băn khoăn không biết có công thức im lặng n�
 
 $$A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$$
 
-Ta lấy định thức của $xI-A$. Với hai mặt số, đó là tích trên đường chéo này trừ đi tích trên đường chéo kia:
+Ma trận $xI$ có hai chữ $x$ trên đường chéo chính, ngoài ra là 0. Đem trừ đi $A$:
+
+$$xI-A=\begin{pmatrix}x-1&-2\\-3&x-4\end{pmatrix}$$
+
+Công thức cần tìm là định thức của ma trận này. Với hai mặt số, đó là tích trên đường chéo này trừ đi tích trên đường chéo kia:
 
 $$\det(xI-A)=(x-1)(x-4)-(-2)(-3)=x^2-5x-2$$
 
@@ -24,7 +28,7 @@ Alice thả máy vào. Hai nhịp là $A^2$. Nếu công thức im lặng thì $
 | hàng 2, cột 1 | $3\cdot1+4\cdot3=15$ | $5\cdot3=15$ |
 | hàng 2, cột 2 | $3\cdot2+4\cdot4=22$ | $5\cdot4+2=22$ |
 
-Hộp ù im. Chẳng ai phải xếp cả một dãy ma trận, cũng chẳng ai phải đẩy cú nào. Còn Oliver thì tin chắc rằng với ma trận nào cũng thế, vì chứng minh đã nằm trên bảng.
+Hộp ù im. Chẳng ai phải xếp năm ma trận ra mà tìm tổ hợp, cũng chẳng ai phải đẩy cú nào. Còn Oliver thì tin chắc rằng với ma trận nào cũng thế, vì chứng minh đã nằm trên bảng.
 
 ![Hình 1. Oliver với dòng chứng minh đóng khung, và bà họa viên cầm chiếc đinh. Cỗ máy trên bàn chính là cỗ máy mà chứng minh nói tới.](figs/01-vi.svg)
 
@@ -34,7 +38,7 @@ Trên bảng viết: trong $\det(xI-A)$, thế $A$ vào chỗ $x$. Ta được $
 
 Bà họa viên cầm đinh. Giáo sư Abel giơ tấm bảng ra xa hết tầm tay mà ngắm. "Số 0 ở cuối dòng," ông hỏi, "là một con số hay một ma trận?"
 
-Là một con số. Định thức của cả một ma trận chỉ là một con số. Trong khi đó, thả máy vào công thức thì được $A^2-5A-2I$, một ma trận có bốn ô. Dòng chữ nói một đằng, hộp ù nghe một nẻo.
+Là một con số. Định thức của cả một ma trận chỉ là một con số. Trong khi đó, thả máy vào công thức thì được $A^2-5A-2I$, một ma trận có bốn ô. Về bốn ô ấy, dòng chữ trong khung chẳng nói gì.
 
 ![Hình 2. Dòng chữ trên bảng cho ra một con số. Hộp ù thì nghe một ma trận bốn ô.](figs/02-vi.svg)
 
@@ -48,30 +52,32 @@ $$2A-5I=\begin{pmatrix}2-5&4\\6&8-5\end{pmatrix}=\begin{pmatrix}-3&4\\6&3\end{pm
 
 Hộp kêu to đến mức ngoài hành lang cũng nghe thấy. Cùng một dòng chữ mà vừa chứng minh được điều đúng, vừa chứng minh được điều sai, thì chẳng chứng minh được điều nào.
 
-Chỗ hỏng nằm ở góc ma trận. Ô đầu tiên của $xI-A$ là $x-1$, chỉ đủ chỗ cho một con số, không nhét vừa cả một ma trận bốn ô. Trong $\det(xI-A)$, chữ $x$ phải là một con số cho đến khi tính xong định thức.
+Chỗ hỏng nằm ở góc ma trận. Ô đầu tiên của $xI-A$ là $x-1$, chỉ đủ chỗ cho một con số, không nhét vừa cả một ma trận bốn ô. Trong $\det(xI-A)$, chữ $x$ đứng thay cho một con số, và phải cứ như thế cho đến khi tính xong định thức.
 
 ::: {.verse}
 **Trong khung**
 
-| Số 0 một chữ cuối dòng,
-| Máy kia bốn số còn mong được dò.
-| Khung treo càng đẹp càng to,
-| Một con số lẻ vẫn cho một lời.
+| Trong khung một số 0 tròn,
+| Biển kia bốn số vẫn còn chưa tra.
+| Khung vàng có đẹp như hoa,
+| Một con số vẫn không là bốn con.
 :::
 
 ## Ba dòng khử nhau
 
 Oliver nhìn chiếc đinh. Nhưng công thức vẫn làm máy im lặng đấy thôi, vậy phải có một lý do tử tế. Lý do ấy có thật, và cũng không dài hơn bao nhiêu.
 
-Trước hết ta tìm cho ma trận một người bạn đồng hành. Với hai mặt số, hãy đổi chỗ hai số trên đường chéo chính và đổi dấu hai số còn lại. Chương 7 của tập A1 đã dùng điều này: một ma trận nhân với bạn đồng hành của mình thì bằng định thức nhân với $I$. Bạn đồng hành của $xI-A$ là
+Trước hết ta cần một ma trận thứ hai. Chương 7 của tập A1 đã dùng nó và gọi là **ma trận phụ hợp**. Với hai mặt số, hãy đổi chỗ hai ô trên đường chéo chính và đổi dấu hai ô còn lại. Một ma trận nhân với ma trận phụ hợp của nó thì bằng định thức nhân với $I$. Ma trận phụ hợp của $xI-A$ là
 
 $$B(x)=\begin{pmatrix}x-4&2\\3&x-1\end{pmatrix}=xI+B_0,\qquad B_0=\begin{pmatrix}-4&2\\3&-1\end{pmatrix}$$
 
-Khi $x$ còn là một con số thì đây chỉ là phép tính bình thường: ô góc đầu tiên là $(x-1)(x-4)-2\cdot3$, ô bên cạnh là $(x-1)\cdot2-2\,(x-1)=0$. Vậy với mọi $x$:
+Ta nhân hai ma trận và cứ để $x$ là một chữ. Ô góc đầu tiên là $(x-1)(x-4)-2\cdot3$, ô bên cạnh là $(x-1)\cdot2-2\,(x-1)=0$. Hai ô kia cũng tính như thế, và ta được
 
 $$(xI-A)(xI+B_0)=(x^2-5x-2)\,I$$
 
-Khai triển vế trái thì được $x^2I+x\,(B_0-A)-AB_0$. Hai vế bằng nhau với tư cách là công thức của $x$, nên theo mục 5.1 chúng có cùng hệ số. Chỉ khác là lần này các hệ số lại là ma trận. Thế là mỗi lũy thừa cho ta một dòng, và không dòng nào còn chữ $x$. Đến lúc này $A$ mới bước vào. Ta nhân dòng của $x^2$ với $A^2$, dòng của $x$ với $A$, dòng cuối với $I$, lần nào cũng nhân từ bên trái.
+Khai triển vế trái thì được $x^2I+x\,(B_0-A)-AB_0$. Từ đầu đến giờ chưa ai thay số nào vào $x$, nó vẫn là một chữ. Vậy ở mỗi ô trong bốn ô, hai vế là cùng một công thức theo $x$, mà cùng một công thức thì các hệ số phải giống nhau. Với mỗi lũy thừa, ta gom bốn hệ số ở bốn ô thành một ma trận. Thế là mỗi lũy thừa cho ta một dòng, và không dòng nào còn chữ $x$.
+
+Mỗi dòng bây giờ là một đẳng thức giữa các ma trận, nên hai vế cùng nhân với một ma trận thì vẫn bằng nhau. Ta nhân dòng của $x^2$ với $A^2$, dòng của $x$ với $A$, dòng cuối với $I$, lần nào cũng nhân từ bên trái.
 
 | Lũy thừa | Dòng | Nhân với | Vế trái | Vế phải |
 | --- | --- | --- | --- | --- |
@@ -88,22 +94,22 @@ Khai triển vế trái thì được $x^2I+x\,(B_0-A)-AB_0$. Hai vế bằng nh
 **Ba dòng**
 
 | Dòng trên vừa mới cộng vào,
-| Dòng sau trừ hết, chẳng hao chẳng thừa.
+| Dòng sau trừ hết, làm sao còn thừa.
 | Vế bên trái trống như chưa
 | Viết gì, vế phải cũng vừa bằng 0.
 :::
 
-Với $n$ mặt số, bảng có $n+1$ dòng, và cứ dòng trước lại khử với dòng sau như vậy. Khi ấy bạn đồng hành được ghép từ những định thức nhỏ hơn. Cỡ nào cũng có một bạn đồng hành làm được việc ấy, điều này ở đây ta tạm tin. Chứng minh nằm ở mục 5.4 của sách toán. Cả lý luận chỉ dùng phép cộng và phép nhân, nên đúng trên mọi trường, kể cả trên các đồng hồ.
+Với $n$ mặt số, bảng có $n+1$ dòng, và ở vế trái, thứ gì dòng trên cộng vào thì dòng ngay dưới lại trừ đi. Khi ấy ma trận phụ hợp được ghép từ những định thức nhỏ hơn. Cỡ nào nó cũng làm được việc như ở cỡ hai, điều này ở đây ta tạm tin. Chứng minh nằm ở mục 5.4 của sách toán. Cả lý luận chỉ dùng phép cộng và phép nhân, nên đúng trên mọi trường, kể cả trên các đồng hồ.
 
-Đây là **định lý Cayley-Hamilton**: mọi ma trận vuông cỡ hữu hạn đều im lặng trước đa thức đặc trưng $\det(xI-A)$ của chính mình. Sách toán ký hiệu đa thức ấy là $\chi_A$, dùng chữ Hy Lạp khi.
+Đây là **định lý Cayley-Hamilton**: mọi ma trận vuông cỡ hữu hạn đều im lặng trước đa thức đặc trưng $\det(xI-A)$ của chính mình. Sách toán ký hiệu đa thức ấy là $\chi_A$, bằng chữ Hy Lạp $\chi$, đọc là "khi".
 
 ## Được lợi những gì
 
 Máy có $n$ mặt số thì đa thức đặc trưng có bậc $n$. Vậy công thức ngắn nhất có bậc không quá $n$. Ở mục 5.3 ta chỉ biết rằng có $n^2+1$ ma trận thì chắc chắn tìm được một tổ hợp bằng 0. Với mười mặt số, lúc ấy cần 101 ma trận, còn bây giờ 11 là đủ.
 
-![Hình 4. Nhiều nhất phải cần bao nhiêu ma trận mới có công thức: theo mục 5.3 và theo mục này.](figs/04-vi.svg)
+![Hình 4. Có bao nhiêu ma trận thì chắc chắn tìm được công thức: theo mục 5.3 và theo mục này.](figs/04-vi.svg)
 
-Công thức ngắn nhất chia hết mọi công thức im lặng, nên cũng chia hết đa thức đặc trưng. Hai đa thức ấy có cùng các nghiệm, vì nghiệm của bên nào cũng là các trị riêng. Nhưng không nhất thiết phải bằng nhau. Hai cỗ máy hôm trà nguội cho thấy điều đó, và cả một cỗ máy chỉ biết nhân 2 nữa.
+Công thức ngắn nhất là ước của mọi công thức làm máy im lặng, nên cũng là ước của đa thức đặc trưng. Hai đa thức ấy có cùng các nghiệm, vì nghiệm của bên nào cũng là các trị riêng. Nhưng không nhất thiết phải bằng nhau. Hai cỗ máy hôm trà nguội cho thấy điều đó, và cả một cỗ máy chỉ biết nhân 2 nữa.
 
 | Ma trận ba mặt số | Đa thức đặc trưng | Công thức ngắn nhất |
 | --- | --- | --- |
@@ -111,7 +117,7 @@ Công thức ngắn nhất chia hết mọi công thức im lặng, nên cũng c
 | $J$: như trên, thêm số 1 phía trên đường chéo | $(x-2)^2(x-3)$ | $(x-2)^2(x-3)$ |
 | $2I$ | $(x-2)^3$ | $x-2$ |
 
-Nghiệm nào có ở cột giữa thì cũng có ở cột cuối, có điều số mũ có thể nhỏ hơn. Vì vậy, hễ đa thức đặc trưng đã được tách thành nhân tử thì chỉ còn vài tấm thẻ phải thử.
+Mọi nghiệm ở cột giữa đều xuất hiện ở cột cuối, chỉ số mũ là có thể nhỏ hơn. Vì vậy, hễ đa thức đặc trưng đã được tách thành nhân tử thì chỉ còn vài tấm thẻ phải thử.
 
 Bác thợ lò lại thích chuyện khác. Đêm nào bác cũng phải bấm nút một trăm lần. Mà từ $A^2=5A+2I$, ta tính được ba nhịp mà chẳng phải nhân hai ma trận nào với nhau:
 
@@ -121,7 +127,7 @@ Thêm nhịp nữa thì lại làm như thế. Vậy lũy thừa nào của $A$ 
 
 $$A^{-1}=\tfrac12\,(A-5I)=\begin{pmatrix}-2&1\\\tfrac32&-\tfrac12\end{pmatrix}$$
 
-Muốn thế thì số hạng tự do phải khác 0. Ma trận $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ có công thức $x^2-5x$, chẳng có số nào để mà chia. Ma trận này không có nghịch đảo, vì hàng thứ hai gấp đôi hàng thứ nhất và định thức bằng 0.
+Muốn thế thì số hạng tự do phải khác 0. Cho $x$ bằng 0 thì thấy số hạng ấy là $\det(-A)$, tức là $\det A$ hoặc $-\det A$. Với hai mặt số thì đó là $\det A$, ở đây là $1\cdot4-2\cdot3=-2$. Ma trận $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ có định thức bằng 0 và công thức $x^2-5x$. Chẳng có số nào để mà chia, và ma trận này không có nghịch đảo.
 
 ![Hình 5. Lũy thừa nào của A cũng là một tổ hợp của A và I, chỉ cần hai con số là tả được.](figs/05-vi.svg)
 
@@ -129,7 +135,7 @@ Muốn thế thì số hạng tự do phải khác 0. Ma trận $\begin{pmatrix}
 
 ![Hình 6. Dòng chữ của Oliver đi thẳng tới kết quả rồi gãy giữa chừng. Con đường vòng thì vững.](figs/06-vi.svg)
 
-Nhìn tấm biển là đọc ra được một công thức làm máy im lặng, và công thức ấy chỉ có bậc $n$. Kết quả của Oliver thì đúng, nhưng dòng chữ của cậu không đỡ nổi kết quả ấy. Đỡ được là những đẳng thức giữa các ma trận, trong đó thứ gì cũng có mặt một lần với dấu cộng, một lần với dấu trừ.
+Nhìn tấm biển là đọc ra được một công thức làm máy im lặng, và công thức ấy chỉ có bậc $n$. Kết quả của Oliver đúng, nhưng dòng chữ của cậu chưa chứng minh được kết quả ấy. Chứng minh là cái bảng ba dòng, ở đó mỗi ma trận bên vế trái có mặt một lần với dấu cộng, một lần với dấu trừ.
 
 Oliver lau dòng chữ đi rồi viết cái bảng ba dòng vào. Viết kín cả mặt bảng, cậu viết lấn sang một phần khung mạ vàng. Trong lúc ấy bà họa viên chép công thức của $D$ lên một tấm thẻ rồi cắt đôi ngay chỗ hai dấu ngoặc, thành $x-2$ và $x-3$. Đứng một mình thì mảnh nào cũng để hộp kêu ù ù. Vậy mỗi mảnh làm gì với các cú đẩy?
 
@@ -139,11 +145,11 @@ Oliver lau dòng chữ đi rồi viết cái bảng ba dòng vào. Viết kín c
 >
 > **Định lý (Cayley-Hamilton).** $\chi_A(A)=0$. Điều này cũng đúng với toán tử trên không gian hữu hạn chiều.
 >
-> **Hệ quả.** Đa thức tối tiểu $m_A$ chia hết $\chi_A$, có bậc không quá $n$, và hai đa thức có cùng các nghiệm trong $F$.
+> **Hệ quả.** Đa thức tối tiểu $m_A$ là ước của $\chi_A$, có bậc không quá $n$, và hai đa thức có cùng các nghiệm trong $F$.
 >
 > **Nghịch đảo.** Nếu $\det A\neq0$ thì $A^{-1}$ là một đa thức của $A$.
 
-Số 0 trong định lý là một ma trận. Khi viết $\chi_A(A)$, ta tính các hệ số với $x$ là một con số trước, rồi mới thả ma trận vào đa thức đã tính xong.
+Số 0 trong định lý là một ma trận. Khi viết $\chi_A(A)$, ta tính các hệ số với $x$ là một chữ trước, rồi mới thả ma trận vào đa thức đã tính xong.
 
 ## Sổ tay của Alice
 
@@ -153,7 +159,7 @@ Số 0 trong định lý là một ma trận. Khi viết $\chi_A(A)$, ta tính c
 | Dòng chữ sai | Một con số và một ma trận bốn ô | Hỏi xem số 0 này là loại số 0 nào |
 | Phép thử bằng vết | $2A-5I$ vẫn kêu ù ù | Xem một chứng minh có chứng minh quá tay không |
 | Lý do thật | Ma trận nào cũng một cộng một trừ | Đưa định lý lên mọi cỡ |
-| $m_A$ chia hết $\chi_A$ | 2, 2, 3 | Chỉ phải thử vài tấm thẻ |
+| $m_A$ là ước của $\chi_A$ | 2, 2, 3 | Chỉ phải thử vài tấm thẻ |
 | Lũy thừa và nghịch đảo | $27A+10I$ | Khỏi phải nhân ma trận |
 
 ## Thử nghĩ xem
@@ -168,6 +174,6 @@ Số 0 trong định lý là một ma trận. Khi viết $\chi_A(A)$, ta tính c
 
 ## Ghi chú lịch sử
 
-**Công sức của một chứng minh.** Năm 1858, Arthur Cayley công bố một bài khảo cứu về ma trận. Ông chứng minh rằng ma trận hai hàng thỏa mãn phương trình đặc trưng của chính mình, và cho biết đã kiểm tra cả trường hợp ba hàng. Còn trường hợp tổng quát thì ông thấy không cần bỏ công viết một chứng minh đầy đủ. Trước đó vài năm, William Rowan Hamilton đã gặp một trường hợp riêng khi nghiên cứu các quaternion. Người đầu tiên chứng minh cho mọi cỡ là Georg Frobenius, năm 1878, và lúc ấy ông không biết đến bài của Cayley. Về sau đọc được bài ấy, ông vẫn gắn tên Cayley cho định lý. Ngày nay ta dám dùng định lý cho mọi cỡ, vì Frobenius đã bỏ công ra chứng minh.
+**Công sức của một chứng minh.** Năm 1858, Arthur Cayley công bố một bài khảo cứu về ma trận. Ông chứng minh rằng ma trận hai hàng thỏa mãn phương trình đặc trưng của chính mình, và cho biết đã kiểm tra cả trường hợp ba hàng. Còn trường hợp tổng quát thì ông thấy không cần bỏ công viết một chứng minh đầy đủ. Trước đó vài năm, William Rowan Hamilton đã gặp một trường hợp riêng khi nghiên cứu các quaternion. Người đầu tiên chứng minh cho mọi cỡ là Georg Frobenius, năm 1878, và lúc ấy ông không biết đến bài của Cayley. Về sau đọc được bài ấy, ông vẫn gắn tên Cayley cho định lý.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Matrices and determinants", MacTutor History of Mathematics Archive.*

@@ -11,7 +11,11 @@ The day before, he had wondered if a recipe that silences a machine can be read 
 
 $$A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$$
 
-One takes the determinant of $xI-A$, which for two dials is one diagonal product minus the other:
+The plate $xI$ has $x$ twice on the main diagonal and 0 beside it. Take $A$ away from it:
+
+$$xI-A=\begin{pmatrix}x-1&-2\\-3&x-4\end{pmatrix}$$
+
+The recipe is the determinant of this plate. For two dials that is one diagonal product minus the other:
 
 $$\det(xI-A)=(x-1)(x-4)-(-2)(-3)=x^2-5x-2$$
 
@@ -24,7 +28,7 @@ Alice put the machine in. Two beats are $A^2$. If the recipe is silent, $A^2$ mu
 | row 2, column 1 | $3\cdot1+4\cdot3=15$ | $5\cdot3=15$ |
 | row 2, column 2 | $3\cdot2+4\cdot4=22$ | $5\cdot4+2=22$ |
 
-The hummer was silent. Nobody had written down a row of plates or given a single push. And Oliver had no doubt that it works for each plate, because the proof was on the blackboard.
+The hummer was silent. Nobody had looked for a mixture among five plates, and nobody had given a single push. And Oliver had no doubt that it works for each plate, because the proof was on the blackboard.
 
 ![Figure 1. Oliver with his framed proof, and the draughtswoman with the nail. The machine on the table is the one that the proof is about.](figs/01-en.svg)
 
@@ -34,7 +38,7 @@ On the blackboard it said: in $\det(xI-A)$ put $A$ in the place of $x$. We get $
 
 The draughtswoman held the nail. Professor Abel held the blackboard, at arm's length. "This 0 at the end," he asked, "is it a number or a plate?"
 
-It is a number. A determinant gives one number for a whole plate. But the recipe with the machine in it is $A^2-5A-2I$, and this is a plate with four entries. The line speaks about one thing, and the hummer listens to another.
+It is a number. A determinant gives one number for a whole plate. But the recipe with the machine in it is $A^2-5A-2I$, and this is a plate with four entries. The line in the frame says nothing about these four.
 
 ![Figure 2. The line on the blackboard gives one number. What the hummer hears is a plate with four entries.](figs/02-en.svg)
 
@@ -48,7 +52,7 @@ $$2A-5I=\begin{pmatrix}2-5&4\\6&8-5\end{pmatrix}=\begin{pmatrix}-3&4\\6&3\end{pm
 
 and the hummer could be heard in the corridor. The same line proves a true sentence and a false one, and so it proves neither.
 
-The fault sits in the corner of the plate. The first entry of $xI-A$ is $x-1$, one place for one number. A plate with four entries does not go into it. In $\det(xI-A)$ the letter $x$ must stay a number until the determinant is finished.
+The fault sits in the corner of the plate. The first entry of $xI-A$ is $x-1$, one place for one number. A plate with four entries does not go into it. In $\det(xI-A)$ the letter $x$ stands for a number, and it must do so until the determinant is finished.
 
 ::: {.verse}
 **In the Frame**
@@ -63,15 +67,17 @@ The fault sits in the corner of the plate. The first entry of $xI-A$ is $x-1$, o
 
 Oliver looked at the nail. The recipe is silent all the same, so there must be an honest reason, and it is not much longer.
 
-It begins with a partner. For a plate of two dials one exchanges the two numbers on the main diagonal and changes the sign of the other two. A1 used this in Chapter 7: a plate times its partner is the determinant times $I$. The partner of $xI-A$ is
+It begins with a second plate, which A1 used in Chapter 7 and called the **adjugate**. For two dials one exchanges the two entries on the main diagonal and changes the sign of the other two. A plate times its adjugate is the determinant times $I$. The adjugate of $xI-A$ is
 
 $$B(x)=\begin{pmatrix}x-4&2\\3&x-1\end{pmatrix}=xI+B_0,\qquad B_0=\begin{pmatrix}-4&2\\3&-1\end{pmatrix}$$
 
-As long as $x$ is a number, this is a plain calculation: in the first corner stands $(x-1)(x-4)-2\cdot3$, and beside it $(x-1)\cdot2-2\,(x-1)=0$. So for each $x$
+We multiply the two plates and keep $x$ as a letter. In the first corner stands $(x-1)(x-4)-2\cdot3$, and beside it $(x-1)\cdot2-2\,(x-1)=0$. The other two entries come in the same way, and so
 
 $$(xI-A)(xI+B_0)=(x^2-5x-2)\,I$$
 
-On the left stands $x^2I+x\,(B_0-A)-AB_0$. Both sides are equal as recipes in $x$, and so, as in 5.1, they have the same coefficients. The only difference is that here the coefficients are plates. This gives one line for each power, and there is no $x$ in any of them any more. Only now does $A$ come in. We multiply the line of $x^2$ by $A^2$, the line of $x$ by $A$ and the last line by $I$, each time from the left.
+Multiplied out, the left side is $x^2I+x\,(B_0-A)-AB_0$. No value was put in for $x$, it was a letter all the time. So in each of the four places the same recipe in $x$ stands on both sides, and the same recipe has the same coefficients. We write the four coefficients of a power together as one plate. This gives one line for each power, and there is no $x$ in any of them any more.
+
+Now we may multiply each line by a plate, as we may with any equation between plates. We multiply the line of $x^2$ by $A^2$, the line of $x$ by $A$ and the last line by $I$, each time from the left.
 
 | Power | The line | times | Left side | Right side |
 | --- | --- | --- | --- | --- |
@@ -89,11 +95,11 @@ On the left $A^2$ comes once with plus and once with minus, and so does $AB_0$. 
 
 | Three lines, and each is given A.
 | What one brings in, one takes away.
-| The left side comes to nought. What then?
-| The right side comes to nought again.
+| The left side cancels bit by bit.
+| The right side has to equal it.
 :::
 
-With $n$ dials the table has $n+1$ lines and cancels in the same way, each line with the next. The partner is then built from smaller determinants. That it does its work for each size we take on trust here. The proof is in the handbook, section 5.4. It uses only adding and multiplying, so it holds over each field, and also on the clocks.
+With $n$ dials the table has $n+1$ lines and cancels in the same way, each line with the next. The adjugate is then built from smaller determinants. That it does its work for each size we take on trust here. The proof is in the handbook, section 5.4. It uses only adding and multiplying, so it holds over each field, and also on the clocks.
 
 This is the **Cayley-Hamilton theorem**: each plate of finite size is silenced by its own characteristic polynomial, $\det(xI-A)$. The handbook writes $\chi_A$ for it, with the Greek letter chi.
 
@@ -121,7 +127,7 @@ Each further beat goes the same way, and so each power of $A$ is some number of 
 
 $$A^{-1}=\tfrac12\,(A-5I)=\begin{pmatrix}-2&1\\\tfrac32&-\tfrac12\end{pmatrix}$$
 
-This needs a constant term that is not 0. The plate $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ has the recipe $x^2-5x$, and there is nothing to divide by. It has no inverse, because its second row is twice the first and the determinant is 0.
+This needs a constant term that is not 0. One finds this term with 0 in the place of $x$: it is $\det(-A)$, and that is $\det A$ or $-\det A$. For two dials it is $\det A$, here $1\cdot4-2\cdot3=-2$. The plate $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ has determinant 0 and the recipe $x^2-5x$. There is nothing to divide by, and this plate has no inverse.
 
 ![Figure 5. Each power of A is a mixture of A and I. Two numbers describe it.](figs/05-en.svg)
 
@@ -129,7 +135,7 @@ This needs a constant term that is not 0. The plate $\begin{pmatrix}1&2\\2&4\end
 
 ![Figure 6. Oliver's line goes straight to the result and breaks. The long way holds.](figs/06-en.svg)
 
-A recipe that silences the machine can be read off the plate, and it has only the degree $n$. Oliver had the right result and a line that did not carry it. What carries it are equations between plates in which each thing comes once with plus and once with minus.
+A recipe that silences the machine can be read off the plate, and it has only the degree $n$. Oliver's result was right, but his line did not prove it. The proof is the table, where each plate on the left comes once with plus and once with minus.
 
 Oliver wiped his line away and wrote the table in its place. It needed the whole blackboard and a part of the golden frame. Meanwhile the draughtswoman wrote the recipe of $D$ on a card and cut it at the bracket, into $x-2$ and $x-3$. Each piece alone makes the hummer hum. But what does a piece do with the pushes?
 
@@ -143,7 +149,7 @@ Oliver wiped his line away and wrote the table in its place. It needed the whole
 >
 > **The inverse.** If $\det A\neq0$, then $A^{-1}$ is a polynomial in $A$.
 
-The 0 in the theorem is a matrix. In $\chi_A(A)$ one first computes the coefficients with a number $x$ and then puts the matrix into the finished polynomial.
+The 0 in the theorem is a matrix. In $\chi_A(A)$ one first computes the coefficients with the letter $x$ and then puts the matrix into the finished polynomial.
 
 ## Alice's notebook
 
@@ -168,6 +174,6 @@ The 0 in the theorem is a matrix. In $\chi_A(A)$ one first computes the coeffici
 
 ## History notes
 
-**The labour of a formal proof.** In 1858 Arthur Cayley published a memoir on matrices. In it he showed that a matrix of two rows satisfies its own characteristic equation, and he wrote that he had checked it for three rows. For the general case he had "not thought it necessary to undertake the labour of a formal proof". William Rowan Hamilton had found a special case a few years before, with his quaternions. The first proof for all sizes came from Georg Frobenius in 1878, and he did not know Cayley's memoir. When he had read it, he named the theorem after Cayley. The theorem holds for all sizes because Frobenius did undertake the labour.
+**The labour of a formal proof.** In 1858 Arthur Cayley published a memoir on matrices. In it he showed that a matrix of two rows satisfies its own characteristic equation, and he wrote that he had checked it for three rows. For the general case he had "not thought it necessary to undertake the labour of a formal proof". William Rowan Hamilton had found a special case a few years before, with his quaternions. The first proof for all sizes came from Georg Frobenius in 1878, and he did not know Cayley's memoir. When he had read it, he named the theorem after Cayley.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Matrices and determinants", MacTutor History of Mathematics Archive.*

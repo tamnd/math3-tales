@@ -5,10 +5,10 @@ from sums import PLATES, RECIPE, SQUARE, TRACE_LINE, A
 
 TEXT = {
     'en': dict(
-        line='det(AI − A) = det 0 = 0', number='one number', plate='a plate with four entries', says='the line', hears='the hummer', trace='the second line, with the trace', hum='hums',
+        line='det(AI − A) = det 0 = 0', number='one number', plate='A² − 5A − 2I, four entries', says='the line', hears='the hummer', trace='the second line, with the trace', hum='2A − 5I hums',
         lines=['x² line', 'x line', 'last line'], total='sum', before='in 5.3', now='now', dials='dials', need='plates at most',
         powers='power', na='times A', ni='times I', back='one beat back', forward='more beats',
-        start='the plate A', frame='put A into the determinant', breaks='number, not plate', partner='partner plate', match='compare the powers', cancel='multiply by A², A, I and add', end='χ(A) = 0',
+        start='the plate A', frame='put A into the determinant', breaks='number, not plate', partner='adjugate', match='compare the powers', cancel='multiply by A², A, I and add', end='(A) = 0',
         titles=['Oliver holds a framed blackboard with one line on it. The draughtswoman stands beside a table with a machine',
                 'On the left one cell with 0. On the right a plate with four entries 0. Below, the plate −3, 4, 6, 3, which hums',
                 'Three lines with A squared and A times B nought, each once with plus and once with minus, and the sum 0',
@@ -16,10 +16,10 @@ TEXT = {
                 'A table: the powers of A from minus one to three as numbers of A and of I',
                 'Two ways from the plate A to the result. The short one is broken, the long one goes through three boxes']),
     'vi': dict(
-        line='det(AI − A) = det 0 = 0', number='một con số', plate='một ma trận bốn ô', says='dòng chữ', hears='hộp ù', trace='dòng thứ hai, dùng vết', hum='kêu ù ù',
-        lines=['dòng của x²', 'dòng của x', 'dòng cuối'], total='tổng', before='theo mục 5.3', now='bây giờ', dials='mặt số', need='số ma trận nhiều nhất phải cần',
+        line='det(AI − A) = det 0 = 0', number='một con số', plate='A² − 5A − 2I, bốn ô', says='dòng chữ', hears='hộp ù', trace='dòng thứ hai, dùng vết', hum='2A − 5I kêu ù ù',
+        lines=['dòng của x²', 'dòng của x', 'dòng cuối'], total='tổng', before='theo mục 5.3', now='bây giờ', dials='mặt số', need='số ma trận chắc chắn là đủ',
         powers='lũy thừa', na='số lần A', ni='số lần I', back='lùi một nhịp', forward='thêm nhịp',
-        start='ma trận A', frame='thế A vào định thức', breaks='ra số, không ra ma trận', partner='bạn đồng hành', match='so từng lũy thừa', cancel='nhân với A², A, I rồi cộng', end='χ(A) = 0',
+        start='ma trận A', frame='thế A vào định thức', breaks='ra số, không ra ma trận', partner='ma trận phụ hợp', match='so từng lũy thừa', cancel='nhân với A², A, I rồi cộng', end='(A) = 0',
         titles=['Oliver cầm tấm bảng đóng khung có một dòng chữ. Bà họa viên đứng cạnh chiếc bàn có cỗ máy',
                 'Bên trái là một ô số 0. Bên phải là ma trận bốn ô đều bằng 0. Bên dưới là ma trận −3, 4, 6, 3 còn kêu ù ù',
                 'Ba dòng có A bình phương và A nhân B không, mỗi thứ một lần cộng một lần trừ, tổng bằng 0',
@@ -44,8 +44,8 @@ def scene(t, num):
     s.dot(192, 126, '#f0c8a0', 5)
     s.dot(238, 126, '#f0c8a0', 5)
     s.add(kit.person(('clara', dict(coat='#446', hair='#222')), 420, 280, 1.1, -1, 20))
-    s.line(366, 196, 350, 191, INK, 3)
-    s.line(350, 186, 350, 196, INK, 3)
+    s.line(368, 176, 368, 148, INK, 3)
+    s.line(362, 148, 374, 148, INK, 3)
     s.rect(490, 206, 180, 12, '#b58a5a', INK, 1.5)
     for x in (502, 646):
         s.rect(x, 218, 11, 62, '#b58a5a', INK, 1.5)
@@ -139,7 +139,10 @@ def ways(t, num):
         s.rect(x, y, w, 56, fill, stroke, 2, 8)
         s.text(x + w / 2, y + 34, word, size=15, bold=True)
     box(20, 122, 130, t['start'])
-    box(570, 122, 110, t['end'])
+    box(570, 122, 110, '')
+    s.text(590, 156, 'χ', at='start', size=15, bold=True)
+    s.text(599, 160, 'A', at='start', size=10, bold=True)
+    s.text(608, 156, t['end'], at='start', size=15, bold=True)
     s.line(150, 138, 264, 74, ORANGE, 3, '8 7')
     s.line(466, 74, 566, 138, ORANGE, 3, '8 7')
     s.text(365, 34, t['frame'], size=16)
