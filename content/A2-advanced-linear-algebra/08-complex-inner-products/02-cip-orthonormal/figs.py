@@ -8,14 +8,14 @@ TEXT = {
     'en': dict(
         whole='a₂ = (0, 1, 1)', curl='shaving', rest='rest', t1='The second box is the shaving plus the rest', before='before', right='right order', wrong='wrong order', t2='What the ruler shows between the clamped arrow and the other arrow',
         clamp='with a₂ itself', w1='with the rest', w2='with Oliver’s rest', lcurl='shaving √(1/2) ≈ 0.71', lrest='rest √(3/2) ≈ 1.22', lwhole='a₂: √2 ≈ 1.41', sq='1/2 + 3/2 = 2', t3='The triangle of the three lengths',
-        turns=['u = 1', 'u = i', 'u = −1', 'u = −i'], sums=['1 + i', '2i', '−1 + i', '0'], v='v = i', square='square of the length', t4='The arrow u is turned by quarter turns and added to v',
+        turns=['u = 1', 'iu = i', '−u = −1', '−iu = −i'], sums=['1 + i', '2i', '−1 + i', '0'], v='v = i', square='square of the length', t4='The arrow u is turned by quarter turns and added to v',
         dials='on its two dials', rods='with two rods', d1='9', d2='1', r1='5', r2='5', ten='together 10', t5='The square of the length of (3, 1) counted in two ways',
         p='p', x='x', v2='v', plane='the plane of the two rods', near='rest v − p', sketch='sketch', t6='The projection is the nearest point of the plane',
         road=[('Take off a shaving', 'the rest: right angle'), ('Mind the order', 'clamped arrow left'), ('Lengths', 'no shaving is longer'), ('Four lengths', 'give the ruler back'), ('Rods', 'one look, one number'), ('Projection', 'the nearest point')], t7='The steps of the tale'),
     'vi': dict(
         whole='a₂ = (0, 1, 1)', curl='lớp phoi', rest='phần còn lại', t1='Chiếc hộp thứ hai bằng lớp phoi cộng với phần còn lại', before='trước khi bào', right='đúng thứ tự', wrong='sai thứ tự', t2='Số chỉ của thước giữa mũi tên trong kẹp và mũi tên kia',
-        clamp='đo với chính a₂', w1='đo với phần còn lại', w2='đo với phần của Oliver', lcurl='lớp phoi √(1/2) ≈ 0,71', lrest='phần còn lại √(3/2) ≈ 1,22', lwhole='a₂: √2 ≈ 1,41', sq='1/2 + 3/2 = 2', t3='Tam giác tạo bởi ba độ dài',
-        turns=['u = 1', 'u = i', 'u = −1', 'u = −i'], sums=['1 + i', '2i', '−1 + i', '0'], v='v = i', square='bình phương độ dài', t4='Mũi tên u được quay từng phần tư vòng rồi cộng với v',
+        clamp='đo với chính a₂', w1='đo với phần còn lại', w2='đo với phần còn lại của Oliver', lcurl='lớp phoi √(1/2) ≈ 0,71', lrest='phần còn lại √(3/2) ≈ 1,22', lwhole='a₂: √2 ≈ 1,41', sq='1/2 + 3/2 = 2', t3='Tam giác tạo bởi ba độ dài',
+        turns=['u = 1', 'iu = i', '−u = −1', '−iu = −i'], sums=['1 + i', '2i', '−1 + i', '0'], v='v = i', square='bình phương độ dài', t4='Mũi tên u được quay từng phần tư vòng rồi cộng với v',
         dials='trên hai mặt số', rods='bằng hai thanh đo', d1='9', d2='1', r1='5', r2='5', ten='tổng: 10', t5='Bình phương độ dài của (3, 1) tính bằng hai cách',
         p='p', x='x', v2='v', plane='mặt phẳng của hai thanh đo', near='phần còn lại v − p', sketch='hình vẽ phác', t6='Hình chiếu là điểm gần nhất của mặt phẳng',
         road=[('Bào đi một lớp', 'còn lại: góc vuông'), ('Giữ đúng thứ tự', 'trong kẹp: bên trái'), ('Độ dài', 'phoi không dài hơn gỗ'), ('Bốn độ dài', 'tìm lại số chỉ'), ('Các thanh đo', 'mỗi lần đo, một số'), ('Hình chiếu', 'điểm gần nhất')], t7='Các bước của câu chuyện'),
@@ -31,15 +31,6 @@ def dial(s, x, y, r, z, unit, colour=ORANGE):
     s.dot(x, y, INK, 3.5)
 
 
-def box(s, x, y, hands, r=40, unit=28, colour=ORANGE):
-    """The flat box with its dials. (x, y) is the left upper corner. It returns the width."""
-    wide = len(hands) * (2 * r + 14) + 14
-    s.rect(x, y, wide, 2 * r + 28, SAND, INK, 2, r=8)
-    for k, z in enumerate(hands):
-        dial(s, x + 14 + r + k * (2 * r + 14), y + 14 + r, r, z, unit, colour)
-    return wide
-
-
 def says(z):
     """2 - 6i as words with a real minus sign."""
     re, im = z.re, z.im
@@ -51,15 +42,29 @@ def says(z):
     return f'{re} {"+" if im > 0 else "−"} {part.lstrip("−")}'.replace('-', '−')
 
 
+def half(z):
+    """0, 1, 1/2 or i/2 as words."""
+    return {(0, 0): '0', (1, 0): '1', (.5, 0): '1/2', (0, .5): 'i/2', (0, -.5): '−i/2'}[float(z.re), float(z.im)]
+
+
 def draw(lang, t, num):
     # 1: the box = shaving + rest
-    s = Sheet(700, 134)
-    x = 12
+    s = Sheet(700, 150)
+    x, r = 12, 28
     for hands, label, sign, colour in ((A2, t['whole'], '=', INK), (CURL, t['curl'], '+', BLUE), (REST, t['rest'], '', ORANGE)):
-        wide = box(s, x, 40, hands, 24, 21, colour)
+        wide = 3 * (2 * r + 8) + 8
+        s.rect(x, 40, wide, 2 * r + 40, SAND, INK, 2, r=8)
+        for k, z in enumerate(hands):
+            cx = x + 8 + r + k * (2 * r + 8)
+            s.add(f'<circle cx="{cx}" cy="{50 + r}" r="{r}" fill="#fff" stroke="{INK}" stroke-width="2"/>')
+            s.line(cx - r, 50 + r, cx + r, 50 + r, PALE, 1.5)
+            s.line(cx, 50, cx, 50 + 2 * r, PALE, 1.5)
+            s.arrow(cx, 50 + r, cx + float(z.re) * 25, 50 + r - float(z.im) * 25, colour, 3.5, head=8)
+            s.dot(cx, 50 + r, INK, 3)
+            s.text(cx, 74 + 2 * r, half(z), size=14)
         s.text(x + wide / 2, 28, label, bold=True)
         if sign:
-            s.text(x + wide + 19, 86, sign, size=24)
+            s.text(x + wide + 19, 90, sign, size=24)
         x += wide + 38
     s.save('01', lang, t['t1'])
 

@@ -17,7 +17,11 @@ A shaving that lies along $a_1$ is a multiple of $a_1$, so it is $c\,a_1$ with s
 
 $$\langle a_1,\,a_2-c\,a_1\rangle=\langle a_1,a_2\rangle-c\,\langle a_1,a_1\rangle=-i-2c.$$
 
-This is $0$ for one number only, $c=-\frac i2$. Oliver had never seen a shaving that is minus half an $i$ thick, but the plane took it off without a sound.
+This is $0$ for one number only, $c=-\frac i2$. The same line works for each $u\ne0$ in the clamp and each $v$ that comes to the plane. From $\langle u,v\rangle-c\,\langle u,u\rangle=0$ one gets
+
+$$c=\frac{\langle u,v\rangle}{\langle u,u\rangle}.$$
+
+Oliver had never seen a shaving that is minus half an $i$ thick, but the plane took it off without a sound.
 
 $$\begin{aligned}\text{shaving}&=-\tfrac i2\,(1,i,0)=\left(-\tfrac i2,\ \tfrac12,\ 0\right)\\\text{rest}&=(0,1,1)-\left(-\tfrac i2,\ \tfrac12,\ 0\right)=\left(\tfrac i2,\ \tfrac12,\ 1\right)\end{aligned}$$
 
@@ -34,7 +38,7 @@ Then Oliver wanted to plane a box himself. He took a second copy of $a_2$ and as
 
 Before the planing the ruler had shown $-i$. Now it showed twice as much.
 
-He had added a layer, where he wanted to take one off. With real numbers nobody would have noticed, because there the two orders give the same. Here they give mirror images, and one of them is wrong. So the arrow that stays in the clamp stands on the left of the ruler, and the wood that comes to the plane stands on the right.
+He had added a layer, where he wanted to take one off. With real numbers nobody would have noticed, because there the two orders give the same. Here they give mirror images, and only one of them is the thickness of the shaving. So the arrow that stays in the clamp stands on the left of the ruler, and the wood that comes to the plane stands on the right.
 
 ![Figure 2. What the ruler shows between the clamped arrow and the other one: before, after the right shaving, and after the wrong one.](figs/02-en.svg)
 
@@ -43,8 +47,8 @@ He had added a layer, where he wanted to take one off. With real numbers nobody 
 
 | One arrow is clamped, and it stays as it lay,
 | The other one comes to the plane.
-| Whatever it had of the first goes away,
-| And falls to the floor like a chain.
+| Whatever it had of the first comes away,
+| One curl, taken off with the grain.
 |
 | So measure the curl, and then measure the rest,
 | And add up the squares of the pair:
@@ -62,32 +66,48 @@ The two products in the middle are mirror images. If one adds them, the parts wi
 
 ![Figure 3. The lengths of the shaving, of the rest and of the whole arrow are the sides of a triangle with a right angle.](figs/03-en.svg)
 
-Two famous rules are lying in the same heap of shavings. The square of the rest is never negative, so a shaving is never longer than the arrow from which it comes. A factor $c$ makes an arrow $|c|$ times as long. So a shaving from $v$ along $u$ has the length $\frac{|\langle u,v\rangle|}{\lVert u\rVert}$, and this is at most $\lVert v\rVert$. That is the inequality of **Cauchy and Schwarz**:
+Two famous rules are lying in the same heap of shavings. The square of the rest is never negative, so a shaving is never longer than the arrow from which it comes. A factor $c$ makes an arrow $|c|$ times as long, so the shaving $cu$ has the length
+
+$$|c|\,\lVert u\rVert=\frac{|\langle u,v\rangle|}{\lVert u\rVert^2}\,\lVert u\rVert=\frac{|\langle u,v\rangle|}{\lVert u\rVert}.$$
+
+This is at most $\lVert v\rVert$. Multiply by $\lVert u\rVert$, and there is the inequality of **Cauchy and Schwarz**:
 
 $$|\langle u,v\rangle|\le\lVert u\rVert\,\lVert v\rVert.$$
 
-For the two boxes it says $1\le\sqrt2\cdot\sqrt2=2$. Both sides are equal only if nothing is left after planing, that is, if one arrow is a multiple of the other. The second rule follows from the first. A real part is never larger than the size of its number, so $\lVert u+v\rVert^2$ is at most $(\lVert u\rVert+\lVert v\rVert)^2$. The way over a corner is never shorter than the straight way, with turning numbers too.
+For the two boxes it says $1\le\sqrt2\cdot\sqrt2=2$. Both sides are equal only if nothing is left after planing, that is, if one arrow is a multiple of the other. The second rule follows from the first. A real part is never larger than the size of its number, so $\lVert u+v\rVert^2$ is at most $(\lVert u\rVert+\lVert v\rVert)^2$. This is the **triangle inequality**, $\lVert u+v\rVert\le\lVert u\rVert+\lVert v\rVert$: the way over a corner is never shorter than the straight way, with turning numbers too.
 
 ## A right angle must not be guessed
 
 For real arrows Pythagoras also works backwards: if the squares add up, the angle is right. Oliver tried this with the two smallest boxes on the shelf, which had one dial each. In one stood $1$, in the other $i$. The sum $1+i$ has the length $\sqrt2$, and $2=1+1$. "A right angle," said Oliver. The ruler showed $\bar1\cdot i=i$.
 
-The ruler is right, because $i$ is a multiple of $1$. The squares hear only the real part of $\langle u,v\rangle$, and the real part of $i$ is $0$. One length is not enough here. Four are. Before one adds $v$, one turns $u$ by $0$, $1$, $2$ and $3$ quarter turns:
+The ruler is right, because $i$ is a multiple of $1$. The squares hear only the real part of $\langle u,v\rangle$, and the real part of $i$ is $0$. One length is too little here, and so one takes four. Before one adds $v$, one multiplies $u$ by $1$, $i$, $-1$ and $-i$, which turns it by $0$, $1$, $2$ and $3$ quarter turns:
 
-| Turn $u$ by | Sum of $u=1$ and $v=i$ | Square of its length | Factor in front |
+| $u=1$ times | Sum with $v=i$ | Square of its length | Factor in front |
 |---|---|---|---|
 | $1$ | $1+i$ | $2$ | $1$ |
 | $i$ | $i+i=2i$ | $4$ | $i$ |
 | $-1$ | $-1+i$ | $2$ | $-1$ |
 | $-i$ | $-i+i=0$ | $0$ | $-i$ |
 
-Multiply each square by its factor, add, and divide by $4$: $\frac14(2+4i-2-0)=i$. That is $\langle u,v\rangle$, and it is no accident. In the middle of each square $\langle u,v\rangle$ stands, turned back by as much as $u$ was turned forward. The factor in front undoes this, so four equal copies are added. All other terms go round the dial and cancel. This is called **polarization**, and it says: whoever knows all lengths knows all answers of the ruler.
+Multiply each square by its factor, add, and divide by $4$: $\frac14(2+4i-2-0)=i$. That is $\langle u,v\rangle$, and it is no accident. Write $p$ for the factor, one of the four numbers $1$, $i$, $-1$, $-i$. A factor on the left of the ruler comes out mirrored, so $\langle pu,v\rangle=\bar p\,\langle u,v\rangle$, and $pu$ is as long as $u$. Multiply out the square and then multiply it by $p$:
 
-![Figure 4. The arrow 1 is turned by quarter turns and added to i. The squares of the four lengths are 2, 4, 2 and 0.](figs/04-en.svg)
+$$\begin{aligned}p\,\lVert pu+v\rVert^2&=p\,\bigl(\lVert u\rVert^2+\lVert v\rVert^2\bigr)\\&\quad+p\,\bar p\,\langle u,v\rangle+p\,p\,\langle v,u\rangle.\end{aligned}$$
+
+Now add the four lines, one term after the other.
+
+| In front of | The four factors | Their sum |
+|---|---|---|
+| $\lVert u\rVert^2+\lVert v\rVert^2$ | $p$: $\ 1,\ i,\ -1,\ -i$ | $0$ |
+| $\langle u,v\rangle$ | $p\bar p$: $\ 1,\ 1,\ 1,\ 1$ | $4$ |
+| $\langle v,u\rangle$ | $pp$: $\ 1,\ -1,\ 1,\ -1$ | $0$ |
+
+Only $4\langle u,v\rangle$ is left, for each two arrows $u$ and $v$. This is called **polarization**, and it says: whoever knows all lengths knows all answers of the ruler.
+
+![Figure 4. The arrow 1 is turned by quarter turns and added to i. Blue is the turned u, orange is v, and black is their sum. The squares of the four lengths are 2, 4, 2 and 0.](figs/04-en.svg)
 
 ## Rods
 
-The ruler maker cut both arrows to length $1$. The first has the length $\sqrt2$, and $(i,1,2)$ has $\sqrt{1+1+4}=\sqrt6$. So the customer got $\frac1{\sqrt2}(1,i,0)$ and $\frac1{\sqrt6}(i,1,2)$. Arrows of length $1$ at right angles to each other are called rods at this bench. In books a list of them is **orthonormal**. If a third arrow comes, one takes off its part along the first rod and its part along the second, and cuts the rest to length $1$. In this way each independent list of arrows becomes a list of rods. This is the process of **Gram and Schmidt**, which A1 has used with real numbers in its Chapter 10. If one keeps the thickness of each shaving and the length before each cut, one can build the old arrows again.
+The ruler maker cut both arrows to length $1$. The first has the length $\sqrt2$, and $(i,1,2)$ has $\sqrt{1+1+4}=\sqrt6$. So the customer got $\frac1{\sqrt2}(1,i,0)$ and $\frac1{\sqrt6}(i,1,2)$. Arrows of length $1$ at right angles to each other are called rods at this bench. In books a list of them is **orthonormal**. If a third arrow comes, one takes off its part along the first rod and its part along the second, and cuts the rest to length $1$. In this way each independent list of arrows becomes a list of rods. This is the process of **Gram and Schmidt**, which Chapter 10 of A1, the first volume, has used with real numbers. If one keeps the thickness of each shaving and the length before each cut, one can build the old arrows again.
 
 What does one gain from rods? On the shelf stood a box with two dials, $v=(3,1)$, and $\sqrt{10}$ had been written on its lid since yesterday. The ruler maker laid two rods beside it, $e_1=\frac1{\sqrt2}(1,i)$ and $e_2=\frac1{\sqrt2}(1,-i)$. How much of each rod is in the box? We look for two numbers with $v=c_1e_1+c_2e_2$, and that sounds like two equations with two unknown numbers. But put $e_1$ on the left of the ruler. From $c_1e_1$ it shows $c_1$, from $c_2e_2$ it shows $0$. One measurement gives one coordinate:
 
@@ -109,7 +129,7 @@ No other point that the two rods can reach is nearer to $v$. From $v$ to such a 
 
 ![Figure 7. From one shaving to the nearest point.](figs/07-en.svg)
 
-One idea has done all the work. Take off what lies along the arrow in the clamp, and the rest has a right angle to it. The cat got up, with a curl of $-\frac i2a_1$ on his back, and carried it out of the light.
+Nearly everything on this bench came from one idea: take off what lies along the arrow in the clamp, and the rest is at a right angle to it. Only the four lengths needed another one, a quarter turn. The cat got up, with a curl of $-\frac i2a_1$ on his back, and carried it out of the light.
 
 ::: {.verse}
 **Two Rods**
@@ -119,10 +139,10 @@ One idea has done all the work. Take off what lies along the arrow in the clamp,
 | They do not push each other round,
 | For neither's in the way.
 |
-| Then square their sizes, add the two:
-| The sum is, as before,
-| The square of length the arrow knew
-| When it came through the door.
+| Now square both sizes, add, and then
+| Look at the lid once more.
+| For five and five together are ten,
+| And ten it was before.
 :::
 
 Oliver kept one rod in his hand. Put it on the left of the ruler, and each arrow on the right gives one number. In the Works there is a whole wall of things that do this, one number for each arrow, and they are called gauges. What is in a gauge?
@@ -166,10 +186,10 @@ Orthonormal means that $\langle e_j,e_k\rangle$ is $1$ for $j=k$ and $0$ otherwi
 
 ## History notes
 
-**A process with three fathers.** Erhard Schmidt described the way to orthonormal functions in a paper on integral equations in 1907, and a year later he used it for endless lists of complex numbers. Jørgen Pedersen Gram's name stands first, but Cauchy had used the process in 1836, and it seems to be a result of Laplace. The plane is older than its two names.
+**One process and four names.** Erhard Schmidt described the way to orthonormal functions in a paper on integral equations in 1907, and a year later he used it for endless lists of complex numbers. Jørgen Pedersen Gram's name stands first, but Cauchy had used the process in 1836, and it seems to be a result of Laplace. Only two of the four men stand in its name.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Erhard Schmidt" and "Jørgen Pedersen Gram", MacTutor History of Mathematics Archive.*
 
-**The length with a mirror in it.** In 1908 Schmidt studied lists of complex numbers with infinitely many entries. He defined the norm of such a list as the square root of the inner product of the list with its complex conjugate. This is the rule of the brass tag above the bench, for a box with endlessly many dials.
+**The length with a mirror in it.** In 1908 Schmidt studied lists of complex numbers with infinitely many entries. His inner product simply multiplied entry by entry and added, without a mirror. So he put the mirror into the length: its square is the product of the list with its conjugate. The result is the same as on the brass tag above the bench, for a box with endlessly many dials.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Erhard Schmidt", MacTutor History of Mathematics Archive.*

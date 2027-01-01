@@ -95,6 +95,8 @@ if __name__ == '__main__':
                 assert dot(add(u, v), add(u, v)).re == dot(u, u).re + 2 * dot(u, v).re + dot(v, v).re
                 back = total(p * dot(add(times(p, u), v), add(times(p, u), v)) for p in POWERS)
                 assert back == Z(4) * dot(u, v)
+    # the three columns of polarization
+    assert total(POWERS) == Z(0) and [p * p.conj() for p in POWERS] == [ONE] * 4 and [p * p for p in POWERS] == [ONE, Z(-1), ONE, Z(-1)]
     # the trap: 1 and i
     assert size2(ONE + I) == 2 and ONE.conj() * I == I and FOUR == [2, 4, 2, 0]
     assert total(p * Z(q) for p, q in zip(POWERS, FOUR, strict=True)) == Z(0, 4)
