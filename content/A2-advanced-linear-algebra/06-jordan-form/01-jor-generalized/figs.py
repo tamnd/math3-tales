@@ -12,7 +12,7 @@ from stairs import at, less, stair
 TEXT = {
     'en': dict(
         x='first dial', y='second dial', shelf='on the shelf', basket='in the basket', twice='doubled: (0, 2)', rest='added: (1, 0)', out='out: (1, 2)',
-        beats=['before', 'after 1 weighing', 'after 2 weighings'], steps=['shelf', 'basket'], gone='gone',
+        beats=['before', 'after 1 weighing', 'after 2 weighings', 'after 3 weighings'], steps=['shelf', 'basket'], gone='gone',
         k='weighings', d='free numbers that are gone', long='three twos on the diagonal', b='plate B, number 3', stop='one weighing more brings nothing',
         after='after {} beats', at0='at the start', one='after 1 beat', line='the line of (1, 0)',
         road=[('Turned?', 'then in the basket'), ('Less the doubling', 'S = A - 2I'), ('Weigh again', 'until it is gone'),
@@ -20,13 +20,13 @@ TEXT = {
         titles=['Two arrows on squared paper: (1, 0) becomes (2, 0) and keeps its direction, (0, 1) becomes (1, 2) and turns',
                 'The arrow (1, 2) as the sum of the arrow (0, 2) and the arrow (1, 0)',
                 'A stair of two steps three times: the arrow (0, 1) on step 2, then (1, 0) on step 1, then the stair is empty',
-                'A stair of three steps with the numbers 5, 7, 4. After one weighing 7, 4 are left, after two only 4',
+                'A stair of three steps with the numbers 5, 7, 4. After one weighing 7, 4 are left, after two only 4, after three the stair is empty',
                 'Two rows of points over 0 to 4 weighings: 0, 1, 2, 3, 3 and 0, 1, 2, 2, 2',
                 'Five arrows of the same length that turn from upright towards the horizontal line',
                 'Six steps: turned, less the doubling, weigh again, the kernels grow, a room, the use']),
     'vi': dict(
         x='mặt số thứ nhất', y='mặt số thứ hai', shelf='lên giá', basket='vào giỏ', twice='gấp đôi: (0; 2)', rest='thêm vào: (1; 0)', out='đi ra: (1; 2)',
-        beats=['lúc đầu', 'sau 1 lần cân', 'sau 2 lần cân'], steps=['giá', 'giỏ'], gone='đã mất',
+        beats=['lúc đầu', 'sau 1 lần cân', 'sau 2 lần cân', 'sau 3 lần cân'], steps=['giá', 'giỏ'], gone='đã mất',
         k='số lần cân', d='số chiều đã mất', long='ba số 2 trên đường chéo chính', b='tấm biển B, số 3', stop='cân thêm cũng không được gì mới',
         after='sau {} nhịp', at0='lúc đầu', one='sau 1 nhịp', line='đường của (1; 0)',
         road=[('Bị xoay?', 'thì vào giỏ'), ('Bớt phần gấp đôi', 'S = A - 2I'), ('Cân lần nữa', 'đến khi mất hẳn'),
@@ -34,8 +34,8 @@ TEXT = {
         titles=['Hai mũi tên trên giấy kẻ ô: (1; 0) thành (2; 0) và giữ nguyên hướng, (0; 1) thành (1; 2) và bị xoay',
                 'Mũi tên (1; 2) là tổng của mũi tên (0; 2) và mũi tên (1; 0)',
                 'Ba lần vẽ một cầu thang hai bậc: mũi tên (0; 1) ở bậc 2, rồi (1; 0) ở bậc 1, rồi cầu thang trống',
-                'Cầu thang ba bậc với các số 5, 7, 4. Sau một lần cân còn 7 và 4, sau hai lần chỉ còn 4',
-                'Hai dãy điểm ứng với 0 đến 4 lần cân: 0, 1, 2, 3, 3 và 0, 1, 2, 2, 2',
+                'Cầu thang ba bậc với các số 5; 7; 4. Sau một lần cân còn 7 và 4, sau hai lần chỉ còn 4, sau ba lần cầu thang trống',
+                'Hai dãy điểm ứng với 0 đến 4 lần cân: dãy thứ nhất là 0; 1; 2; 3; 3, dãy thứ hai là 0; 1; 2; 2; 2',
                 'Năm mũi tên dài bằng nhau, xoay dần từ hướng thẳng đứng về phía đường nằm ngang',
                 'Sáu bước: bị xoay, bớt phần gấp đôi, cân lần nữa, hạt nhân lớn dần, căn phòng, công dụng']),
 }
@@ -90,27 +90,28 @@ def two_steps(lang, t, num):
 
 def three_steps(lang, t, num):
     s, v, low = Sheet(700, 210), (5, 7, 4), less(LONG, 2)
-    for i in range(3):
-        x = 50 + i * 226
+    for i in range(4):
+        x = 24 + i * 176
         balls = [str(c) if c else None for c in v]
-        stair(s, x, 160, 3, 50, 32, balls, r=13)
-        s.text(x + 75, 194, [t['at0'], *t['beats'][1:]][i], bold=True)
-        if i < 2:
-            s.arrow(x + 162, 130, x + 208, 130)
+        stair(s, x, 160, 3, 40, 32, balls, r=13)
+        s.text(x + 60, 194, [t['at0'], *t['beats'][1:]][i], size=15, bold=True)
+        if i < 3:
+            s.arrow(x + 128, 140, x + 168, 140)
         v = at(low, v)
+    s.text(24 + 3 * 176 + 34, 80, t['gone'], GREY, italic=True)
     return s
 
 
 def growth(lang, t, num):
     s = Sheet(700, 290)
-    p = s.plane(110, 230, 90, (0, 4), (0, 3), unit_y=56, names=(t['k'], t['d']))
-    for a, c, colour, word in ((LONG, 2, ORANGE, t['long']), (B, 3, BLUE, t['b'])):
+    p = s.plane(112, 230, 82, (0, 4), (0, 3), unit_y=56, names=(t['k'], t['d']))
+    for a, c, colour, word, wide in ((LONG, 2, ORANGE, t['long'], 3), (B, 3, BLUE, t['b'], 0)):
         points = [p(k, v) for k, v in enumerate(vanished(a, c))]
-        s.poly(points, stroke=colour, width=2.5, closed=False)
+        s.poly(points, stroke=colour, width=2.5 + 2 * wide, closed=False)
         for q in points:
-            s.dot(*q, colour, 6)
+            s.dot(*q, colour, 6 + wide)
         s.text(points[-1][0] + 14, points[-1][1] + 5, word, at='start', size=15)
-    s.text(p(3, 2)[0], p(3, 2)[1] + 28, t['stop'], size=14)
+    s.text(p(3, 2)[0] + 24, p(3, 2)[1] + 28, t['stop'], size=14)
     return s
 
 
