@@ -38,7 +38,8 @@ Tales.start('two-doors', (box, lang) => {
   };
   const draw = () => {
     svg.replaceChildren(el('rect', { x: 0, y: 0, width: 420, height: 316, rx: 10, fill: '#bcd6a0' }), el('rect', { x: 14, y: 8, width: 392, height: 298, fill: '#b98f5e', stroke: '#8a6238', 'stroke-width': 2.5 }),
-      ...[26, 216].map(x => el('rect', { x, y: 88, width: 178, height: 212, fill: '#5b4327', stroke: '#8a6238', 'stroke-width': 2.5 })), slate(115, tens), slate(305, ones));
+      ...[26, 216].map(x => el('rect', { x, y: 88, width: 178, height: 212, fill: '#5b4327', stroke: '#8a6238', 'stroke-width': 2.5 })), slate(115, tens), slate(305, ones),
+      ...[30, 220].map(x => el('rect', { x, y: 20, width: 44, height: 58, rx: 4, fill: '#fffaf0', stroke: '#8a6238', 'stroke-width': 2 })), el('g', { transform: 'translate(52 74) scale(.78)' }, bundle(0, 0)), el('g', { transform: 'translate(242 74) scale(.33)' }, reed(0, 0)));
     for (let i = 0; i < tens; i++) svg.append(bundle(63 + 52 * (i % 3), 156 + 69 * Math.floor(i / 3)));
     for (let i = 0; i < ones; i++) svg.append(reed(233 + 18 * i, 286));
     svg.setAttribute('aria-label', `${W.shed}: ${move === null ? `${tens}, ${ones}` : W.turned}`);

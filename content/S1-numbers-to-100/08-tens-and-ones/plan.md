@@ -16,11 +16,12 @@ The guest is Benno, who cuts the reeds and lays the roofs. The reed shed has one
 
 - First sight: a shed with a bundle painted over one door and one reed over the other.
 - Question: a four and a two are on the slates. So why is the roof too short?
-- The hand: two bundles go in at the left door, and two reeds come out at the right door.
+- The hand: the shed is empty at first. Alice carries two bundles and four loose reeds in, as the slates say, and later two more bundles in and two reeds out.
+- The slates have one job: they say how many belong behind each door.
 - Sentence: "Bundles left, loose ones right." / "Bó bên trái, lẻ bên phải."
 - Numbers: 42 and 24. The roof has 42 places.
 - Mistake: Oliver thinks that the place of a digit does not matter.
-- Pictures: 1 the two doors (what goes in where?), 2 the slates 2 and 4 (what does Alice bring?), 3 the open doors, 4 the short roof (who gets wet?), 5 both sheds side by side (which one makes the longer roof?), 6 the full roof, 7 paper doors at home.
+- Pictures: 1 the two doors with empty slates (what goes in where?), 2 the slates 2 and 4 (what must go behind each door?), 3 the open doors with the slates on them (is it right?), 4 the short roof with 42 places (who gets wet?), 5 both sheds side by side (which one makes the longer roof?), 6 the full roof, 7 paper doors at home.
 - The empty room and the 0 come in "Think about it" and in the workshop.
 
 ## 8.3 Nine for One? / Chín đổi một?
@@ -31,7 +32,7 @@ The guest is Benno, who cuts the reeds and lays the roofs. The reed shed has one
 - Sentence: "First the bundles, then the loose ones." / "Xem bó trước, xem lẻ sau."
 - Numbers: 29, 31, and Benno's 35. After the trade both would have 30.
 - Mistake: the large digit wins.
-- Pictures: 1 the two fists (how many loose reeds?), 2 bundle against bundle (which one has no partner?), 3 the loose band (what is it doing?), 4 Alice and Benno (who has more now?), 5 Oliver looks for one more reed (where could it be?), 6 straws and a kitchen towel at home.
+- Pictures: 1 the two fists, with the bundles in the grass (how many loose reeds?), 2 bundle against bundle (which one has no partner?), 3 nine reeds with one empty place in the band (what is the band doing?), 4 Alice and Benno (who has more now?), 5 Oliver looks for one more reed (where could it be?), 6 straws and a kitchen towel at home.
 
 ## 8.4 A Spider on the Door / Con nhện trên cửa
 
@@ -41,10 +42,11 @@ The guest is Benno, who cuts the reeds and lays the roofs. The reed shed has one
 - Sentence: "The spider stays at three." / "Nhện vẫn ngồi ở số ba."
 - Numbers: 43, 63, 83, and 43 again. The wrong way gives 45.
 - Mistake: Oliver adds the two bundles to the three reeds.
-- Pictures: 1 the shed at breakfast, 2 two bundles arrive (which slate changes?), 3 the chalk before the web (who went through this door?), 4 two more bundles (what does the left slate say?), 5 four bundles leave (what is on the slates now?), 6 a paper shed at home.
+- The rule holds while the number stays below 100. One line for the grown-up says so.
+- Pictures: 1 the shed at breakfast (how many behind each door?), 2 Benno comes (what is he bringing?), 3 the chalk before the web (who went through this door?), 4 the slates 6 and 3 and two more bundles (what must go on the left slate?), 5 the slates 8 and 3 and four bundles that leave (what will the slates say tonight?), 6 a paper shed at home.
 
 ## The workshop
 
 - Play: two-doors. Bundles and reeds come and go. The child guesses which slate changes, and the slates turn after the guess.
-- Game: race to fifty. Make: a shed from one sheet of paper. Puzzles: eight, and five of them are pictures.
+- Game: race to twenty, and to fifty on another day. Make: a shed from one sheet of paper. A part for the grown-up. Puzzles: eight, and seven of them have a picture.
 - The next door: one more reed than 99 needs a third door.
