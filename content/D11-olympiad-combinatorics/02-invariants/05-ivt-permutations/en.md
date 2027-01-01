@@ -1,250 +1,158 @@
 ---
-title: Fourteen and Fifteen
+title: A Prize for 14 and 15
+form: 2
+quote: "I had it on Thursday. Then somebody sneezed."
+by: "The ninth person in the queue"
 ---
 
-::: sofar
-**The story so far.** It is the second evening of the Contest Arcade. In the old tea room Alice and Oliver have looked at one game after the other, and in each of them something stays, whatever one does. Alice's list *What stays* already has four lines. An hour ago a guest won a lamp there for the first time in 26 years. Edmund, who looks after the lamps, was so shocked that he hung up his best one in its place. It hangs over a box with fifteen tiles, and only two of them are wrong.
+Everybody in the queue had nearly done it. Alice and her friend Oliver heard it from eleven people in turn while they were waiting at the stand of Edmund & Sons. One gentleman had even done it completely, last Thursday, but he had been alone and could not say any more how. So that nobody had to stand all day, the man with the cups had put a cup with a number on the counter for each of those waiting, and the cups stood in line in their place. He had drawn a cup himself, for he wanted the prize as well. It was a lamp with a blue glass, and for the lamp one only had to slide two small tiles into the right order.
+
+Why, then, was the lamp still standing there?
+
+## Two tiles and one gap
+
+In a flat box lie fifteen square tiles in four rows of four. One place is empty, the last one. In each step one slides a tile into the gap from the left, from the right, from above or from below. The tiles cannot be lifted out. Tile $14$ and tile $15$ stand in each other's places, and all the others are right. Whoever brings them all in order, with the gap in its corner again, gets the lamp.
+
+![Figure 1. On the left the box as it lies on the counter. On the right the box that wins the lamp.](figs/01-en.svg)
+
+You can play this at home. Draw four rows of four squares, write the numbers from $1$ to $15$ on slips of paper, and slide them as they slide in the box. Ten minutes are enough for a first meeting.
+
+Oliver's number came up. He did not touch the upper rows at all, and after $16$ steps the $14$ lay in front of the $15$. The queue held its breath. Then he looked one row higher. There lay the $12$ in front of the $11$.
+
+![Figure 2. Oliver's box after 16 steps. Now 14 and 15 are right, and 11 and 12 are not.](figs/02-en.svg)
+
+"Breathe on the tiles," advised a lady, and somebody else knew that it only worked from the left. Oliver put $11$ and $12$ right, and then $14$ and $15$ had changed back. It was as if the box always kept one wrong pair in reserve. Is this clumsiness, or is it a law?
+
+## The pairs in the wrong order
+
+To find out one needs a number that says how untidy a box is. Read the tiles row by row like a book, as one long line. Then take every possible pair of tiles. If the larger one comes first, the pair is a wrong one. In the box on the counter there is exactly one wrong pair, $15$ before $14$. The gap is counted too, as if it were a tile with the number $16$. In the winning box it stands at the very end, so nothing is wrong there, and the number of wrong pairs is $0$.
+
+What does one step do? The gap changes places with one tile. That is a **swap**: two things change places, and all the others stay. If the gap moves sideways, the two stand side by side in the line. If it moves up or down, three other tiles lie between them. So we must know what a swap does to the number of wrong pairs, even if the two things are far apart.
+
+Here the cups on the counter helped. Six of them stood in the order $2,5,3,6,1,4$, for people had been pushing. The wrong pairs are $2$ and $1$, $5$ and $3$, $5$ and $1$, $5$ and $4$, $3$ and $1$, $6$ and $1$, $6$ and $4$, so there are $7$. Now cup $5$ and cup $1$ shall change places. Let them walk, in such a way that only neighbours ever pass each other.
+
+![Figure 3. Cup 5 walks to the place of cup 1, and then cup 1 walks back. On the right stands the number of wrong pairs in each row.](figs/03-en.svg)
+
+When two neighbours pass each other, only this one pair changes, for everybody else still sees both of them on the same side as before. So the number of wrong pairs goes up by $1$ or down by $1$, and it changes from odd to even or from even to odd. Cup $5$ needs three such steps. Cup $1$ needs only two for its way back, for the $5$ has already passed it. Together these are five changes, and after five changes odd has become even. And so it is for all distances:
+
+| Things in between | Steps there | Steps back | Together |
+|---:|---:|---:|---:|
+| $0$ | $1$ | $0$ | $1$ |
+| $1$ | $2$ | $1$ | $3$ |
+| $2$ | $3$ | $2$ | $5$ |
+| $3$ | $4$ | $3$ | $7$ |
+
+The way there is always one step longer than the way back. So the total is always odd. Each swap, near or far, turns an even number of wrong pairs into an odd one, and an odd one into an even one.
+
+## The gap comes home
+
+Now we only need to watch the gap. It starts in its corner, walks about, and at the end it must be in its corner again. For each step to the left it has to make one to the right, and for each step up one down. So when it is home, it has made an even number of steps.
+
+![Figure 4. A walk of the gap. Each step leads from a white square to a grey one or back, and so the gap is home only after an even number of steps.](figs/04-en.svg)
+
+Put the two things together. The box starts with one wrong pair.
+
+| Steps so far | Number of wrong pairs | Can the gap be at home? |
+|---|---|---|
+| $0$ | $1$, odd | yes |
+| $1,3,5,\dots$ | even | no |
+| $2,4,6,\dots$ | odd | yes |
+
+Whenever the gap is at home, the number of wrong pairs is odd. But the winning box has $0$ wrong pairs, and $0$ is even. So nobody will win the lamp, neither with patience nor from the left. Such a fact that no step can change is called an **invariant**. Here it ties two things together: the number of wrong pairs and the number of steps that the gap is away from home are never both even, and never both odd.
+
+::: {.verse}
+**The Gap**
+
+| The gap goes up, the gap goes down,
+|     Goes left, goes right, goes round.
+| When home at last from out of town,
+|     An even count is found.
+|
+| Each step it makes, two things change place,
+|     So even swaps are made.
+| An odd count keeps its odd old face,
+|     Whatever game is played.
+|
+| One wrong pair stood there at the start.
+|     None wrong? That's even, so
+| The box keeps those two worlds apart,
+|     However tiles may go.
 :::
 
-The flat box had room for sixteen tiles, but there were only fifteen in it. In the last corner was a hole. If you pushed a tile into the hole, there was a new hole where the tile had been, and so one could push all of them about. One could not take them out. Edmund's grandfather had nailed down the rim.
+## What if two pairs are wrong?
 
-The tiles stood in order, from 1 to 13. Then came the 15, and then the 14.
+Alice wanted to help the gentleman from Thursday. Perhaps his box had been a little different. Suppose $1$ and $2$ have changed places as well. Then there are two wrong pairs, and two is an even number. Our count has no objection any more.
 
-"Put these two right," said Edmund, "and the hole must be back in its corner at the end. Then it's yours." He looked up. Over the box hung a lamp with panes of five colours. It was so heavy that it needed two chains. "I weigh it twice, every Monday. It has never lost a gram."
+![Figure 5. Here 1 and 2 are swapped as well. Two wrong pairs are an even number, and the invariant forbids nothing.](figs/05-en.svg)
 
-"Only these two?" asked Oliver.
+But is the way there as well? Our count cannot say that, for it knows only how to forbid. For this one needs somebody who shows how to slide. It has been done: every box with the gap at home and an even number of wrong pairs can be put in order. We take it on trust here, for the proof is a longer piece of work; the history note tells whose it is. For small boxes one can go through all positions, and somebody has done so.
 
-"Only these two. Everything else is in order."
+| Box | All positions | Can be reached from the ordered box |
+|---|---:|---:|
+| $2$ rows of $2$, three tiles | $24$ | $12$ |
+| $2$ rows of $3$, five tiles | $720$ | $360$ |
+| $3$ rows of $3$, eight tiles | $362{,}880$ | $181{,}440$ |
 
-In the corner by the window a stick tapped on the floor, once. Alice turned round. The champion was looking into the cold tea, and nobody else had heard it.
+Each time it is exactly half, and in the other half $0$ wrong pairs never come. In the smallest box one can see it with the eye. There the gap can only go round and round, and each half is a ring of twelve.
 
-![Figure 1. The flat box and Edmund's best lamp. Everything is in order except the two tiles with the red edges.](figs/5-box.svg)
+![Figure 6. All 24 positions of the smallest box, in two rings. Each step leads to the next box of the same ring, and no step leads to the other one.](figs/06-en.svg)
 
-## Always two
+How do we recognise such problems? Each move swaps two things, and at the end an order is wanted. Then count the moves and the wrong pairs. This also helps with the cups. They stand in the order $2,5,3,6,1,4$, with $7$ wrong pairs, and somebody wants to sort them with exactly ten swaps of any two cups. He may save himself the trouble: ten swaps leave the number odd. With an odd number of swaps it can be done.
 
-Oliver paid his copper and pushed. It rattled like a tram. After ten minutes the 14 stood before the 15, and the hole was in its corner. He raised both arms.
+## The road so far
 
-"The eleven," said Alice.
+Alice wrote the reason on a card, and the young salesman read it twice. He was pale at first, and then he was very much relieved, for they had only this one lamp, and it was borrowed. He put the card next to the box. The queue stayed where it was. After all, everybody in it had nearly done it.
 
-He looked. In the third row stood 9, 10, 12, 11.
+![Figure 7. From one wrong pair to a box that keeps two worlds apart.](figs/07-en.svg)
 
-"You've mended it here," said Edmund, "and so it has broken there. That's quite usual."
-
-Oliver pushed on. This time the 11 and the 12 came right, and the 14 and the 15 stayed right, and in the first row stood 2, 1, 3, 4. He pushed again. Now it was the 3 and the 8, which were not even neighbours.
-
-"It's a mouse," said Oliver. "It's always somewhere else."
-
-"Sometimes there are more of them," said the man with the chips. "Four or so. But then you go on until there are two, and there you stop."
-
-"Never three?" asked Alice.
-
-He thought about it, and a chip went cold in his hand. "No," he said. "It's odd, now that you say it. If the hole's at home, it's never three."
-
-"I don't mind which two they are," said Edmund. "People are always so surprised. I tell them: it's only *two* tiles."
-
-"How many times did you push?" the professor asked Oliver.
-
-"I didn't count. A hundred, perhaps. Or a hundred and one."
-
-"Not a hundred and one," said Alice.
-
-They all looked at her.
-
-## What one sees through the hole
-
-She had not been counting. She had been looking at the hole. If you look through a hole, you see what is under it, and under the tiles was the bottom of the box. The grandfather had been a thrifty man, and he had made it out of an old chessboard.
-
-"Now it's dark," said Alice. "Push one."
-
-Oliver pushed the 14 to the right. Through the new hole one saw a light square. He pushed again, and the next one was dark. Light. Dark. Light.
-
-At the beginning the hole is in its corner, and the square under it is dark. Oliver pushes as long as he likes, and at the end the hole is in its corner again. He has not counted. What can you tell him, all the same, about the number of his pushes?
-
-"Each push takes the hole to the next square," said Alice. "And next to a dark one there are only light ones. So after one push it's light, and after two it's dark, and after three it's light again. If it's dark at the end, you've pushed an even number of times. It can't be a hundred and one. It can't ever be an odd number."
-
-![Figure 2. The box, and beside it the bottom without the tiles. The yellow line is one walk of the hole, there and back. Look at the numbers on the dark squares.](figs/5-hole.svg)
-
-"All right, it's even," said Oliver. "But what is it that I do an even number of times?" He pushed the 12 down, very slowly, and watched it. "The tile goes into the hole. And the hole goes where the tile was." He stopped. "They change places! If the hole were a tile as well, a sixteenth one that nobody can see, then I wouldn't be pushing at all. I'd only be exchanging. Each time I take two of them and exchange them."
-
-"And you do that an even number of times," said Alice.
-
-"And Edmund wants the fourteen and the fifteen exchanged, and all the rest as before. That's *one* exchange." Oliver looked at the box, and then at Alice. "Can I do with an even number of exchanges what one exchange does?"
-
-"With sixteen tiles you can exchange a lot of things," said Alice. "Perhaps there's a long way round."
-
-They did not know. It was the first time that evening that they knew exactly what they did not know.
-
-## The queue
-
-Behind Oliver a queue had formed. The fat man stood in front, because he had been quick. After him came a woman with two plaits, a sailor and an old lady, and at the end stood the smaller of his sons and was bored.
-
-"Let the boy go first," said the fat man. "He has the patience, and at the back there's a chair."
-
-"But nobody pushes in here," said the old lady.
-
-That was so. In this queue nobody could walk past the others, or there would have been trouble. One could only ask one's neighbour to change places. So the fat man changed places with the woman, then with the sailor and then with the old lady, and then he stood in front of his son and changed places with him. That was the fourth time. Now he had his chair. The boy went on. He changed with the old lady, with the sailor and with the woman, and he was at the front.
-
-"Four there," said Alice, "and three back. Seven."
-
-Oliver had turned round. He had forgotten his box. "Why isn't it four back?"
-
-"Because they've met already. The father and the son only have to change with each other once. But everybody who stands between them has to change twice, once with him and once with him."
-
-"Then it doesn't matter how many stand between them!" said Oliver. "Each of those counts twice, and then there's one more. It's always odd!"
-
-![Figure 3. The queue before and after. Each ring is one exchange of neighbours. The thick line is the father, the dashed one is the son.](figs/5-queue.svg)
-
-"And if two neighbours change places," said Alice slowly, "what happens then?"
-
-She tore a page into slips, wrote numbers on them and laid them in a row. Sometimes a larger number stood before a smaller one. She called that a wrong pair, wherever the two of them were. When she exchanged two neighbours, the others noticed nothing of it. Only this one pair changed. If it had been wrong, it was right now, and if it had been right, it was wrong.
-
-"One wrong pair more, or one fewer," she said. "It's never anything else."
-
-Now they had everything, and it went back and forth between them so quickly that the man with the chips had to turn his head like somebody at a tennis match. The sixteen tiles are one long queue, with the hole as number sixteen. Each push exchanges two of them. That is worth an odd number of exchanges of neighbours, and so it changes the number of wrong pairs by an odd number. After an even number of pushes the number has changed by an even one.
-
-"And how many wrong pairs are there at the beginning?" said Alice.
-
-"One. The fifteen before the fourteen."
-
-"And how many does he want?"
-
-"None," said Oliver.
-
-It was quiet for a moment. One could hear the box tick, because the wood was cooling down.
-
-"From one to none," said Alice, "is an odd step."
-
-## Edmund on the scales
-
-"But it's only *two* tiles," said Edmund.
-
-"That's just it," said Oliver. "If three were wrong, going round in a ring, it could be done. I'm sorry. Two is worse than three."
-
-Edmund let his arms hang. In the corner stood the large scales on which he weighed the prizes. He climbed on them, as other people sit down on a chair, and the needle swung out and came to rest. He got down, and got up again, because he weighed everything twice.
-
-"The same," he said sadly. "I thought I'd be lighter." Then he said nothing for a while. "I'm the Branch for Winners. I hang up prizes. If nobody can win it, what have I been hanging up there every Monday?"
-
-"A lamp," said the man with the chips.
-
-"I knew that nobody had done it. I always said so, and I was proud of it. But I thought that somebody would come. Somebody with a lot of patience." He looked up at the five colours. "It will hang there for ever."
-
-![Figure 4. Edmund on his scales. The needle shows the same as the first time.](figs/5-scales.svg)
-
-Alice wanted to say something kind, but nothing came to her that was also true. So she said, "It gives a very good light."
-
-"Yes," said Edmund, "it does that." He got down and felt in his coat. "Here. You've been honest with me." He gave Oliver a small box, as flat as a slice of bread. Eight tiles were in it, and a hole. "We sell these. The tiles come out of a bag, as they come, and I push them in. I can't sell them any more, either. People send them back and write that they are broken."
-
-"All of them?" asked Oliver.
-
-"No," said Edmund. "About half."
-
-Oliver had already taken hold of the first tile. He let it go again.
-
-"*Half?*" he said.
+The man with the cups collected his cups, for it was getting dark. Behind the stand is the big door that leads out of the arcade, and over the door hangs a row of twelve lamps, which are not borrowed. Eleven of them were burning. Oliver counted them twice, and then he saw the levers.
 
 ## The mathematical secret
 
-Write down the order of the tiles as a list, row by row, with the hole as number 16. A pair in which the larger number stands before the smaller one is called an inversion. Let $\operatorname{inv}$ be the number of all inversions.
+> **Each swap of two things in a row changes the number of wrong pairs by an odd number. So if the order must be right after an even number of swaps, the number of wrong pairs must be even at the start.**
 
-If you exchange two neighbours, $\operatorname{inv}$ changes by exactly $1$. If you exchange two numbers with $k$ others between them, you can do it with exchanges of neighbours only: $k + 1$ to take the first one to the back, and $k$ to bring the other one to the front. Together that is
+An arrangement of things in a row is called a permutation, and a wrong pair is called an inversion. Let $I$ be the number of inversions, and let $s$ be the number of swaps that have been made. If $I_0$ is the number at the start, then always
 
-$$(k+1) + k = 2k + 1,$$
+$$
+I\equiv I_0+s\pmod 2
+$$
 
-which is always odd. So each exchange changes the parity of $\operatorname{inv}$. This is the theorem of the queue, and it holds for all lists, not only for tiles.
+One reads it so: $I$ and $I_0+s$ are both even or both odd. In the box on the counter $I_0=1$, and $s$ is even when the gap is at home. So $I$ is odd, and $I=0$ is impossible. The number of steps in a swap with $k$ things in between is
 
-A push exchanges the hole with a tile, and so it changes the parity. It also takes the hole one step. Let $d$ be the number of steps from the hole to its corner. Then $d$ changes its parity at each push as well, and the sum $\operatorname{inv} + d$ keeps it.
+$$
+(k+1)+k=2k+1
+$$
 
-| box | $\operatorname{inv}$ | $d$ | sum |
-| --- | --- | --- | --- |
-| all in order | $0$ | $0$ | $0$ |
-| Edmund's box | $1$ | $0$ | $1$ |
-| 13, 14, 15 in a ring: 14, 15, 13 | $2$ | $0$ | $2$ |
-| one push from the end | $1$ | $1$ | $2$ |
+and this is odd for every $k$, also for $k=0$.
 
-If the sum is odd, the box can never be put in order. In 1879 William Story also proved the other half: if the sum is even, there is always a way. For our big box we only needed the first half. For half a shop full of small boxes one needs both.
+## Alice's notebook
 
-::: verse
-| The hole sets out by dark and light,
-| it goes by four, it goes by ten.
-| You push and push for half the night,
-| and two are wrong when it's home again.
-|
-| One change is odd, be it near or far,
-| and even walks can't make it right.
-| The lamp may hang there like a star,
-| the box will last another night.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Wrong pairs | The $5$ stands before the $3$ | To say with a number how untidy a row is |
+| A swap is odd | Three steps there, two steps back | To follow odd and even through each move |
+| The gap as number $16$ | A tile that nobody can see | To make each step a swap |
+| The gap comes home | White square, grey square | To know that the number of steps is even |
+| Two halves | Two rings of twelve | To see that an order can be out of reach for ever |
+
+## Think about it
+
+1. Somebody has put the tiles in backwards: $15,14,13$ and so on down to $1$, and the gap is at the end. Can this box be put in order?
+2. Four cups stand in the order $2,3,4,1$. In how few swaps can you sort them? Can it be done in exactly four swaps, or in exactly five?
+3. For the box on the counter somebody proposes another goal. The gap is to be in the first place, top left, and after it come $1,2,3$ and so on to $15$. Does our count forbid that?
+
+::: {.answers}
+**Answers.**
+
+1. Each pair is wrong, and there are $\frac{15\cdot14}2=105$ pairs. This is odd, and the gap is at home. So it cannot be done.
+2. The wrong pairs are $2$ and $1$, $3$ and $1$, $4$ and $1$, so there are three. Three swaps do it: swap the $1$ with the $4$, then with the $3$, then with the $2$. One swap is not enough, since no cup stands in its right place and one swap moves only two. Two and four are even and never fit. Five do it: swap any two cups, swap them back, and then make the three.
+3. No. The gap is $3$ columns and $3$ rows away from home, so it has made an even number of steps, and the number of wrong pairs must still be odd. At the goal the $16$ stands before all $15$ tiles, which makes $15$ wrong pairs, an odd number. So nothing is forbidden. By the half of the theorem that we took on trust it can really be done.
 :::
 
-## Try it at home: a very orderly queue
+## History notes
 
-Write the numbers 1 to 5 on slips of paper and lay them in a row. You may only exchange neighbours. Exchange the 1 and the 5, so that all the others are back in their old places at the end, and count. Seven is enough. Now try to do it in six or in eight. You can waste as many exchanges as you like, but you always waste two at a time.
+**Two halves of a paper.** In 1879 the *American Journal of Mathematics* printed two notes about the box with fifteen tiles. In the first one W. W. Johnson showed why the odd positions cannot be put in order. In the second one W. E. Story showed that all the even ones can. The editors added an excuse for treating a game: it had been before the American public for some weeks, and had taken the attention of nine out of ten persons of both sexes and of all ages and conditions. The two notes belong together, for the first closes one half of the box for ever, and the second opens all doors in the other half.
 
-::: {.play #small-box}
-![](figs/play-still.svg)
+**Who had the idea?** For a long time the puzzle was believed to be the work of Sam Loyd, who told of a prize of a thousand dollars for $14$ and $15$. He first claimed it as his own in 1891. Later research found that he had not invented it. It was Noyes Chapman, the postmaster of Canastota in the state of New York, who applied for a patent in March 1880, and by July of that year the great craze was over. Loyd's thousand dollars were never in danger. One wrong pair kept watch over them.
 
-**The small box.** Tap a tile beside the hole, and it slides in. Put 1, 2, 3 and 4, 5 in order, with the hole in the last corner. Below the box you see the number of wrong pairs, and the steps from the hole to its corner. If you think that a box can never be put in order, say so. *On paper: five slips on six squares. In the first row lie 1, 2 and 3, and in the second row 5 and 4. How many wrong pairs are there?*
-:::
-
-## Puzzles
-
-1. In a flat box all fifteen tiles stand backwards, from 15 down to 1, and the hole is in its corner. Can one put it in order?
-2. Edmund could change the rule and ask for the hole in the *first* corner. After it come 1, 2, 3 and so on up to 15. Can one get there from his box?
-3. A careless painter has painted the 6 and the 9 exactly alike. Who gets the lamp now?
-
-::: answers
-**1.** No. Every pair is wrong, and there are $\frac{15 \cdot 14}{2} = 105$ of them. The hole is at home, and 105 is odd. **2.** Yes. The hole is number 16 and stands before all 15 others, which makes 15 wrong pairs, and it is 6 steps from home. The sum 21 is odd, and that of Edmund's box is 1, which is odd too. By the theorem of Story there is a way. **3.** The first one with enough patience. Exchange the two tiles that look alike, and nobody sees it. But it is an exchange. Together with 14 and 15 that makes two, and two is even.
-:::
-
-## Where the story is not quite true
-
-The box did not need a chessboard for a bottom. You can also paint the squares in your head, and that is how it is usually done.
-
-And Oliver was lucky with his mouse. A box of this kind may just as well end with four tiles wrong in a ring, or with a pair and a ring of three. It is only never one tile, and with the hole at home it is never a single ring of three.
-
-## On the landing
-
-*Odd, with the hole at home*, Alice wrote on her list.
-
-"At ten past ten there was a tap," she said. "With the stick. Just once, before Oliver had even paid. Whoever sits at that window knew it."
-
-"Yes," said the professor.
-
-"And didn't say a word to Edmund."
-
-"Did anybody ask?"
-
-Alice shut her notebook. No, nobody had asked. Nobody ever did. She looked at the lit window, and behind it stood something white and did not move.
-
-The clock struck eleven. Oliver was sitting on the bottom step with the small box on his knees, and he had not yet pushed a single tile. "One hour until the cups," said Alice. "Are you coming?"
-
-"I'm counting," said Oliver.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Nine out of ten**
-
-In its volume for 1879 a serious journal, the American Journal of Mathematics, printed two notes about the box with fifteen tiles. In the first one William Woolsey Johnson showed that half of all orders can never be reached. In the second one William Story showed that all the others can. The editors felt that they had to explain why such a thing was in their journal. The puzzle, they wrote, "may safely be said to have engaged the attention of nine out of ten persons of both sexes and of all ages and conditions of the community."
-
-*Source: W. W. Johnson and W. E. Story, Notes on the "15" Puzzle, American Journal of Mathematics 2, 1879, with a note of the editors.*
-:::
-
-::: card
-**Somebody was wrong · A thousand dollars for two tiles**
-
-For a long time people read that Sam Loyd, a famous maker of puzzles, had invented the box with the fifteen tiles. He said so himself from 1891 on, for about twenty years. A prize of 1,000 dollars was offered to anybody who could exchange the 14 and the 15, and that money was safe. But the box came from Noyes Chapman, the postmaster of Canastota in the state of New York, who applied for a patent in March 1880. By then the craze was at its height, and by July it was over. Two researchers sorted this out more than a hundred years later.
-
-*Source: E. Weisstein, 15 Puzzle, Wolfram MathWorld, after J. Slocum and D. Sonneveld, 2006. The prize: A. Bogomolny, Sam Loyd's Fifteen, History, www.cut-the-knot.org.*
-:::
-
-::: links
-**Next tale:** 2.6, *If It Tells All*. Half the boxes come back, and at midnight somebody has to speak about the cups.
-
-**Look back:** 2.2, *Two Cups at a Time*, where one could see the odd number. Here it hides in the pairs.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, here one exchanges all day long. Those who have done it an even number of times may go in by the front door. The others must exchange once more. Edmund & Sons, Doors and Hinges."*
-
-**In the Math3 Handbook:** D11, section 2.5, on the parity of a permutation, with the queue in `thm:ivt-swap-parity` and the box in `thm:ivt-fifteen`.
-:::
+*Source: Aaron F. Archer, "A Modern Treatment of the 15 Puzzle", American Mathematical Monthly, 1999; Eric W. Weisstein, "15 Puzzle", MathWorld.*
