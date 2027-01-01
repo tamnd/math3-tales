@@ -49,10 +49,11 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 400, '#f6ead0')
     a, x, y = 20, 126, 62
     rectangle(s, x, y, 24, 15, a, across=[14, 10], down=[5, 10], tints=TINTS)
-    s.line(x + 14 * a, y - 18, x + 14 * a, y + 15 * a + 18, RED, 6)
+    s.line(x + 14 * a, y - 8, x + 14 * a, y + 15 * a + 18, RED, 6)
     s.line(x - 18, y + 5 * a, x + 24 * a + 18, y + 5 * a, RED, 6)
     s.text(x + 24 * a + 14, y + 15 * a / 2 + 11, 15, at='start', size=30, bold=True)
-    s.text(x + 12 * a, y - 16, 24, size=30, bold=True)
+    s.path(f'M{x + 2} {y - 10} v-10 h{24 * a - 4} v10', stroke=DARK, width=3, opacity=0)
+    s.text(x + 12 * a, y - 27, 24, size=30, bold=True)
     s.save('01', lang, t['play'])
 
     # 2: the game

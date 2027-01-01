@@ -14,7 +14,7 @@ Tales.start('cut-the-floor', (box, lang) => {
     tens: (low, high) => `You have cut at the tens. The two lower parts make ${low}, and the two upper parts make ${high}. These are the two lines of the written sum.`, more: 'Where must you cut so that all four numbers are easy in your head?', parts: 'The four parts',
   };
   const FLOORS = [{ a: 24, b: 15, cut: [14, 5], tens: [20, 10] }, { a: 37, b: 24, cut: [17, 9], tens: [30, 20] }, { a: 46, b: 25, cut: [23, 12], tens: [40, 20] }];
-  const TINTS = ['#f3d9a4', '#a9cfe0', '#bcd8a4', '#eab9a4'], INK = '#2b2b2b', WIDE = 400, LEFT = 50, TOP = 42;
+  const TINTS = ['#f3d9a4', '#a9cfe0', '#bcd8a4', '#eab9a4'], INK = '#2b2b2b', WIDE = 400, LEFT = 50, TOP = 50;
   let floor = FLOORS[0], shown = false;
   const svg = el('svg', { viewBox: '0 0 470 440', role: 'img' }), say = el('p', { class: 'say', 'aria-live': 'polite' });
   const range = words => el('input', { type: 'range', min: 1, 'aria-label': words, oninput: () => { shown = false; draw(); say.textContent = W.ask(big(floor.a * floor.b)); } });
@@ -33,8 +33,8 @@ Tales.start('cut-the-floor', (box, lang) => {
     for (let i = 1; i < a; i++) d += `M${LEFT + i * u} ${TOP}v${b * u}`;
     for (let i = 1; i < b; i++) d += `M${LEFT} ${TOP + i * u}h${WIDE}`;
     all.push(el('path', { d, stroke: '#8a6a3c', 'stroke-width': .7, fill: 'none' }), el('rect', { x: LEFT, y: TOP, width: WIDE, height: b * u, fill: 'none', stroke: INK, 'stroke-width': 3 }));
-    all.push(el('path', { d: `M${LEFT + x * u} ${TOP - 8}v${b * u + 16}M${LEFT - 8} ${TOP + y * u}h${WIDE + 16}`, stroke: '#b3261e', 'stroke-width': 4, fill: 'none' }));
-    all.push(text(LEFT + WIDE / 2, 26, a, 24), text(LEFT - 14, TOP + b * u / 2 + 8, b, 24, 'end'));
+    all.push(el('path', { d: `M${LEFT + x * u} ${TOP - 6}v${b * u + 14}M${LEFT - 8} ${TOP + y * u}h${WIDE + 16}`, stroke: '#b3261e', 'stroke-width': 4, fill: 'none' }));
+    all.push(el('path', { d: `M${LEFT + 1} ${TOP - 9}v-8h${WIDE - 2}v8`, stroke: '#6b4a2b', 'stroke-width': 2.5, fill: 'none' }), text(LEFT + WIDE / 2, 27, a, 24), text(LEFT - 14, TOP + b * u / 2 + 8, b, 24, 'end'));
     parts().forEach(([, , w, h], i) => {                      // the four labels lie as the parts lie
       const px = LEFT + (i % 2) * 204, py = 326 + (i > 1 ? 54 : 0);
       all.push(el('rect', { x: px, y: py, width: 196, height: 44, rx: 6, fill: TINTS[i], stroke: '#6b4a2b', 'stroke-width': 1.5 }), text(px + 98, py + 30, shown ? `${w} × ${h} = ${w * h}` : `${w} × ${h}`, 22));
@@ -57,6 +57,6 @@ Tales.start('cut-the-floor', (box, lang) => {
     picks.replaceChildren(...W.picks(n).map((words, i) => button(words, () => answer(i))));
     say.textContent = W.ask(n); draw();
   };
-  box.append(svg, say, row(W.across, across, at[0]), row(W.down, down, at[1]), picks, row(W.floors, ...FLOORS.map(f => button(W.floor(f.a, f.b), () => take(f)))));
+  box.append(svg, say, row(W.across, at[0], across), row(W.down, at[1], down), picks, row(W.floors, ...FLOORS.map(f => button(W.floor(f.a, f.b), () => take(f)))));
   take(FLOORS[0]);
 });

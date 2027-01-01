@@ -7,9 +7,9 @@ import sys
 from pathlib import Path
 
 import kit
-from landing import CREAM, DARK, INK, RUST
-from lighthouse import BRASS, GOLD, RED, bubble, cap, guest, room
-from sheet import BLUE, Sheet, both
+from landing import CREAM, DARK, RUST
+from lighthouse import GOLD, cap, guest, room
+from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
 from flooring import PACKET, STICK, button, packet, paper, stick, tiles, written  # noqa: E402

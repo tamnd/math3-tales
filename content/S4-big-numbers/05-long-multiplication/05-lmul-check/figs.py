@@ -38,7 +38,7 @@ def turned(column, row):
 
 def pot(x, y, k=1.0, steam=True):
     """A soup pot from the side. (x, y) is the middle of its bottom."""
-    g = f'<path d="M-46 -56 h-16 v16 h16 M46 -56 h16 v16 h-16" fill="none" stroke-width="7"/><path d="M-50 -74 H50 V-12 Q50 0 38 0 H-38 Q-50 0 -50 -12 Z" fill="#b5482f"/><path d="M-54 -76 H54" stroke-width="9"/>'
+    g = '<path d="M-46 -56 h-16 v16 h16 M46 -56 h16 v16 h-16" fill="none" stroke-width="7"/><path d="M-50 -74 H50 V-12 Q50 0 38 0 H-38 Q-50 0 -50 -12 Z" fill="#b5482f"/><path d="M-54 -76 H54" stroke-width="9"/>'
     if steam:
         g += '<path d="M-24 -96 q-10 -12 0 -24 t0 -24 M4 -96 q-10 -12 0 -24 t0 -24 M30 -96 q-10 -12 0 -24 t0 -24" fill="none" stroke="#9aa4a8" stroke-width="4"/>'
     return _at(x, y, k, g)
