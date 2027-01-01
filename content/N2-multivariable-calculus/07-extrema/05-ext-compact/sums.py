@@ -16,9 +16,17 @@ TOP = (-.5, sqrt(3) / 2)
 ROUND = [F(-1), F(-1, 2), F(0), F(1, 2), F(1)]
 
 
-def wall(x, y):
-    """Question 3: the height on a square pasture."""
-    return x * y
+QUARTERS = {(-1, 1): F(9, 4), (1, 1): F(2), (-1, -1): F(9, 4), (1, -1): F(2)}  # west or east, south or north: the largest height there
+
+
+def shrink(times):
+    """The square around the pasture and the good parts: (west edge, south edge, side). Each part holds the northern highest place."""
+    boxes = [(-1., -1., 2.)]
+    for _ in range(times):
+        a, b, side = boxes[-1]
+        half = side / 2
+        boxes.append((a + half if TOP[0] >= a + half else a, b + half if TOP[1] >= b + half else b, half))
+    return boxes
 
 
 if __name__ == '__main__':
@@ -34,6 +42,11 @@ if __name__ == '__main__':
     # the highest and the lowest value, a second time, on a fine net of the whole pasture
     net = [(r / 100 * cos(k * pi / 180), r / 100 * sin(k * pi / 180)) for r in range(101) for k in range(360)]
     assert abs(max(f(*q) for q in net) - 2.25) < 1e-9 and abs(min(f(*q) for q in net) + .25) < 1e-9
+    for (a, b), z in QUARTERS.items():
+        assert abs(max(f(*q) for q in net if q[0] * a >= -1e-12 and q[1] * b >= -1e-12) - z) < 1e-9
+    for a, b, side in shrink(9):
+        assert a <= TOP[0] <= a + side and b <= TOP[1] <= b + side
+    assert shrink(1)[1] == (-1, 0, 1)
     assert abs(max(net, key=lambda q: f(*q))[0] + .5) < 1e-9
     assert round(TOP[1], 2) == .87 and abs(f(*TOP) - 2.25) < 1e-12
     # the arrow at the top is four times the way from the middle

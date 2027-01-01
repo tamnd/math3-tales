@@ -1,26 +1,26 @@
-"""The six pictures of N2 7.5: a round pasture, its fence and a goat."""
+"""The seven pictures of N2 7.5: a round pasture, its fence and a goat."""
 import runpy
 from math import cos, hypot, pi, sin
 from pathlib import Path
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import TOP, f
+from sums import QUARTERS, TOP, f, shrink
 
 land = runpy.run_path(str(Path(__file__).parent.with_name('01-ext-critical') / 'land.py'))
 dish, contour = land['dish'], land['contour']
 WOOD = '#8a6d46'
 TEXT = {
     'en': dict(
-        x='100 m east', y='100 m north', map='the map', space='from the south', low='level board', angle='direction from the middle', height='height (10 m)', names=['E', 'N', 'W', 'S', 'E'], two='the two highest places', board='the board', outside='outside', middle='middle', fence='fence', way='from the middle (100 m)',
+        x='100 m east', y='100 m north', map='the map', space='from the south', low='level board', angle='direction from the middle', height='height (10 m)', names=['E', 'N', 'W', 'S', 'E'], two='the two highest places', board='the board', outside='outside', cut='the first cut', again='the good quarter, cut again', middle='middle', fence='fence', way='from the middle (100 m)',
         fail=['no fence', 'the fence does not count', 'a ditch along the fence'], why=['up without end', 'near 2.25, never there', 'the jump spoils it'], circle='circle around (½, 0)', far='out here higher than 0.75', here='(0, 0), height 0', deep='(½, 0), height ',
-        road=[('Level boards', 'put them on the list'), ('No board', 'tips and edges of rock'), ('The fence', 'one letter is enough'), ('Compare the heights', 'largest and smallest')],
-        titles=['A round pasture with contour lines and in space. The only level board is at the blue point', 'The height on a walk once round the fence, with two equal highest places', 'The goat at the fence: the board rises straight outward',
+        road=[('Level boards', 'put them on the list'), ('No board', 'the tip of a tent'), ('The fence', 'one letter is enough'), ('Compare the heights', 'largest and smallest')],
+        titles=['A round pasture with contour lines and in space. The only level board is at the blue point', 'The height on a walk once round the fence, with two equal highest places', 'The goat at the fence: the board rises straight outward', 'A square around the pasture is cut into quarters. The good quarter is cut again and again, and the squares shrink to one place',
                 'Three grounds without a highest place: one without end, one without its edge, one with a jump', 'A large circle: outside it everything is higher than at the place (0, 0)', 'Three lists and one comparison']),
     'vi': dict(
-        x='100 m về đông', y='100 m về bắc', map='bản đồ', space='nhìn từ phía nam', low='ván nằm ngang', angle='hướng nhìn từ điểm giữa', height='độ cao (10 m)', names=['Đ', 'B', 'T', 'N', 'Đ'], two='hai chỗ cao nhất', board='tấm ván', outside='bên ngoài', middle='giữa', fence='hàng rào', way='tính từ điểm giữa (100 m)',
+        x='100 m về đông', y='100 m về bắc', map='bản đồ', space='nhìn từ phía nam', low='ván nằm ngang', angle='hướng nhìn từ điểm giữa', height='độ cao (10 m)', names=['Đ', 'B', 'T', 'N', 'Đ'], two='hai chỗ cao nhất', board='tấm ván', outside='bên ngoài', cut='lần chia thứ nhất', again='phần tốt, chia tiếp', middle='điểm giữa', fence='hàng rào', way='tính từ điểm giữa (100 m)',
         fail=['không có rào', 'không tính hàng rào', 'có mương dọc hàng rào'], why=['lên mãi không hết', 'gần 2,25 mà không tới', 'bước nhảy làm hỏng'], circle='đường tròn quanh (½; 0)', far='ngoài này cao hơn 0,75', here='(0; 0), độ cao 0', deep='(½; 0), độ cao ',
-        road=[('Ván nằm ngang', 'ghi vào danh sách'), ('Không có ván', 'chỗ nhọn, gờ đá'), ('Hàng rào', 'chỉ cần một ẩn'), ('So các độ cao', 'lớn nhất và nhỏ nhất')],
-        titles=['Đồng cỏ tròn với các đường mức và trong không gian. Chỉ ở chấm xanh tấm ván nằm ngang', 'Độ cao khi đi một vòng quanh hàng rào, có hai chỗ cao nhất bằng nhau', 'Con dê bên hàng rào: tấm ván dốc lên thẳng ra ngoài',
+        road=[('Ván nằm ngang', 'ghi vào danh sách'), ('Không có ván', 'như ở chóp lều'), ('Hàng rào', 'chỉ cần một ẩn'), ('So các độ cao', 'lớn nhất và nhỏ nhất')],
+        titles=['Bãi chăn tròn với các đường mức và trong không gian. Chỉ ở chấm xanh tấm ván nằm ngang', 'Độ cao khi đi một vòng quanh hàng rào, có hai chỗ cao nhất bằng nhau', 'Con dê bên hàng rào: tấm ván dốc lên thẳng ra ngoài', 'Hình vuông bao quanh bãi chăn được chia làm bốn phần. Phần tốt lại được chia tiếp, và các hình vuông co về một điểm',
                 'Ba mặt đất không có chỗ cao nhất: một nơi không có bờ, một nơi thiếu bờ, một nơi có bước nhảy', 'Một đường tròn lớn: ở ngoài nó mọi chỗ đều cao hơn điểm (0; 0)', 'Ba danh sách và một lần so sánh']),
 }
 
@@ -72,14 +72,13 @@ def pasture(t, num, lang):
     for k in range(24):
         s.dot(*q(cos(k * pi / 12), sin(k * pi / 12)), WOOD, 5)
     s.dot(*q(.5, 0), BLUE, 6)
-    a, b = q(.5, 0)
-    s.rect(a - 48, b + 9, 96, 19, '#fff', r=4, opacity=.85)
-    s.text(a, b + 24, t['low'], size=14)
     s.text(185, 368, t['x'], size=15)
     s.text(20, 50, t['y'], at='start', size=15)
-    sp = dish(s, f, 530, 240, 130, 42, -.25, 2.25, tilt=34)
+    sp = dish(s, f, 530, 240, 130, 42, -.25, 2.25, tilt=34, bare=2)
     s.curve([sp(cos(k * pi / 60), sin(k * pi / 60), f(cos(k * pi / 60), sin(k * pi / 60))) for k in range(121)], WOOD, 3.5)
     s.dot(*sp(.5, 0, -.25), BLUE, 6)
+    s.dot(440, 362, BLUE, 6)
+    s.text(454, 367, t['low'], at='start', size=15)
     s.save('01', lang, t['titles'][0])
 
 
@@ -134,9 +133,36 @@ def chin(t, num, lang):
     for r in (0, .5, 1):
         s.text(p(r, 0)[0], 338, num(r), GREY, size=14)
     s.text(p(.6, 0)[0], 362, t['way'], size=15)
-    s.text(a + 30, b + 50, t['fence'], size=14)
+    s.text(a + 4, b - 70, t['fence'], size=14)
     s.text(p(.72, 0)[0] + 6, p(0, 1.13)[1] + 24, t['board'], at='start', size=14)
     s.save('03', lang, t['titles'][2])
+
+
+def quarters(t, num, lang):
+    """The square around the pasture, and the good quarter three times larger."""
+    s = Sheet(700, 360)
+    for x0, y0, unit, key in ((175, 185, 125, 'cut'), (655, 335, 250, 'again')):
+        def q(x, y, x0=x0, y0=y0, unit=unit):
+            return x0 + unit * x, y0 - unit * y
+        whole = key == 'cut'
+        s.text(q(0 if whole else -.5, 0)[0], 30, t[key], bold=True)
+        boxes = shrink(5)[0 if whole else 1:2 if whole else 6]
+        for k, (a, b, side) in enumerate(boxes):
+            if k or not whole:
+                s.rect(*q(a, b + side), unit * side, unit * side, ORANGE, opacity=.16)
+            if k + 1 < len(boxes):
+                s.line(*q(a, b + side / 2), *q(a + side, b + side / 2), INK, 1.5)
+                s.line(*q(a + side / 2, b), *q(a + side / 2, b + side), INK, 1.5)
+        a, b, side = boxes[0]
+        s.rect(*q(a, b + side), unit * side, unit * side, stroke=INK, width=2)
+        s.curve([q(cos(k * pi / 180), sin(k * pi / 180)) for k in (range(361) if whole else range(90, 181))], WOOD, 4)
+        s.dot(*q(*TOP), ORANGE, 6)
+        if whole:
+            for (a, b), z in QUARTERS.items():
+                x, y = q(.42 * a, .42 * b)
+                s.text(x, y + 6, num(z), size=18, bold=True)
+    s.arrow(310, 110, 392, 110, INK, 2)
+    s.save('04', lang, t['titles'][3])
 
 
 def fails(t, num, lang):
@@ -165,8 +191,9 @@ def fails(t, num, lang):
             s.dot(*p(1, 0), INK, 6)
         s.text(p(0, 0)[0], 240, '0', GREY, size=14)
         s.text(p(1, 0)[0], 240, num(1), GREY, size=14)
+        s.text(x0 + 184, 225, 's', size=15, italic=True)
         s.text(x0 + 88, 270, t['why'][k], size=15)
-    s.save('04', lang, t['titles'][3])
+    s.save('05', lang, t['titles'][4])
 
 
 def far(t, num, lang):
@@ -191,13 +218,14 @@ def far(t, num, lang):
     s.text(x + 34, 190, t['here'], at='start', size=15)
     s.dot(x + 12, 224, BLUE, 6)
     s.text(x + 34, 230, t['deep'] + num(-.25), at='start', size=15)
-    s.save('05', lang, t['titles'][4])
+    s.save('06', lang, t['titles'][5])
 
 
 def draw(lang, t, num):
     pasture(t, num, lang)
     walk(t, num, lang)
     chin(t, num, lang)
+    quarters(t, num, lang)
     fails(t, num, lang)
     far(t, num, lang)
     s = Sheet(700, 210)
@@ -210,7 +238,7 @@ def draw(lang, t, num):
     s.rect(226, 130, 248, 68, SAND, INK, r=9)
     s.text(350, 159, t['road'][3][0], bold=True)
     s.text(350, 181, t['road'][3][1], size=14)
-    s.save('06', lang, t['titles'][5])
+    s.save('07', lang, t['titles'][6])
 
 
 both(draw, TEXT)
