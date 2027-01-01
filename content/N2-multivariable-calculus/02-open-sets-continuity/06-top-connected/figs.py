@@ -1,4 +1,4 @@
-"""The seven pictures of N2 2.6: the ring of grass, the two ways with their heights, the goat on the ridge, the brook and the hats, from sums.py."""
+"""The eight pictures of N2 2.6: the ring of grass, the two ways with their heights, the goat on the ridge, the brook, the hats and the swinging curve, from sums.py."""
 from math import cos, hypot, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, Plane, Sheet, both
@@ -6,14 +6,14 @@ from sums import slope, south, way
 
 GRASS, WOOD, THORN, WATER = '#dcebd0', '#8a6237', '#c9b3d6', '#cfe0f3'
 TEXT = {
-    'en': dict(thistles='thistles', closed='straight ahead', height='height', time='time t', zero='height 0', ridge='the ridge', plane='the meadow', water='water', brook='x = 0', hats='hats everywhere', bare='no hats', kinds=['convex', 'path-connected', 'two pieces'], free=['straight way free', 'only ways round', 'no way at all'],
-               road=[('A path', 'no jumps, all on grass'), ('Straight way free?', 'then the set is convex'), ('Some way free?', 'path-connected'), ('On the way', 'every value between'), ('A skipped value', 'proves: no way'), ('Hats', 'pieces without walking')],
+    'en': dict(thistles='thistles', closed='straight ahead', height='height', time='time t', zero='height 0', ridge='the ridge', plane='the meadow', water='water', brook='x = 0', hats='a 1 gets a hat', bare='a 0 gets none', post='the post', kinds=['convex', 'path-connected', 'two pieces'], free=['straight way free', 'only ways round', 'no way at all'],
+               road=[('A path', 'no jumps, all on grass'), ('Straight way free?', 'then the set is convex'), ('Some way free?', 'path-connected'), ('On the way', 'every value between'), ('A skipped value', 'proves: no way'), ('Hats', '0 and 1 show two pieces')],
                titles=['A ring of grass round a disc of thistles, a closed straight way and a half circle with five times', 'Map with a way round the north and a way round the south, and the heights of both over the time', 'A goat divides the sheep on a ridge, and on a meadow a sheep walks round the goat',
-                       'The meadow with a strip of water from north to south, and a path that has to cross it', 'Sheep with hats in the west and sheep without hats in the east, with the brook between them', 'Three meadows with two places each: one straight way is free, one is not but a way round is, and one has no way', 'Six steps from the path to the hats']),
-    'vi': dict(thistles='cây kế', closed='lối thẳng', height='độ cao', time='lúc t', zero='độ cao 0', ridge='sống núi', plane='đồng cỏ', water='nước', brook='x = 0', hats='con nào cũng đội mũ', bare='không con nào đội', kinds=['lồi', 'liên thông đường', 'hai mảnh'], free=['lối thẳng đi được', 'chỉ có lối vòng', 'không có lối nào'],
-               road=[('Đường đi', 'không nhảy, luôn trên cỏ'), ('Lối thẳng đi được?', 'thì tập hợp lồi'), ('Có lối nào không?', 'liên thông đường'), ('Dọc đường', 'đủ mọi giá trị ở giữa'), ('Giá trị bị bỏ sót', 'chứng tỏ: không có lối'), ('Những chiếc mũ', 'thấy mảnh rời, khỏi đi')],
-               titles=['Vành cỏ quanh một hình tròn đầy cây kế, lối thẳng bị chặn và nửa đường tròn với năm thời điểm', 'Bản đồ với lối vòng phía bắc và lối vòng phía nam, cùng độ cao của chúng theo thời gian', 'Con dê chia đôi đàn cừu trên sống núi, còn trên đồng cỏ con cừu đi vòng qua con dê',
-                       'Đồng cỏ có một dải nước từ bắc xuống nam, và một đường đi buộc phải cắt ngang dải nước', 'Cừu đội mũ ở phía tây, cừu để đầu trần ở phía đông, giữa là con suối', 'Ba đồng cỏ, mỗi đồng cỏ có hai chỗ: lối thẳng đi được, chỉ lối vòng đi được, và không có lối nào', 'Sáu bước từ đường đi đến những chiếc mũ']),
+                       'The meadow with a strip of water from north to south, and a path that has to cross it', 'Numbers 1 on the grass in the west and 0 in the east, sheep with hats on the 1 and sheep without hats on the 0, with the brook between them', 'A curve that swings up and down faster and faster towards a post', 'Three meadows with two places each: one straight way is free, one is not but a way round is, and one has no way', 'Six steps from the path to the hats']),
+    'vi': dict(thistles='cây kế', closed='lối thẳng', height='độ cao', time='lúc t', zero='độ cao 0', ridge='sống núi', plane='đồng cỏ', water='nước', brook='x = 0', hats='chỗ ghi 1: có mũ', bare='chỗ ghi 0: không mũ', post='cây cọc', kinds=['lồi', 'liên thông đường', 'hai mảnh'], free=['lối thẳng đi được', 'chỉ có lối vòng', 'không có lối nào'],
+               road=[('Đường đi', 'liền mạch, luôn ở trên cỏ'), ('Lối thẳng đi được?', 'thì tập hợp lồi'), ('Có lối nào không?', 'liên thông đường'), ('Dọc đường', 'đủ mọi giá trị ở giữa'), ('Giá trị bị bỏ sót', 'biết là không có lối'), ('Những chiếc mũ', '0 và 1 cho thấy hai mảnh')],
+               titles=['Vành cỏ quanh một hình tròn đầy cây kế, lối thẳng vướng cây kế và nửa đường tròn với năm thời điểm', 'Bản đồ với lối vòng phía bắc và lối vòng phía nam, cùng độ cao của chúng theo thời gian', 'Con dê chia đôi đàn cừu trên sống núi, còn trên đồng cỏ con cừu đi vòng qua con dê',
+                       'Đồng cỏ có một dải nước từ bắc xuống nam, và một đường đi buộc phải cắt ngang dải nước', 'Số 1 ghi trên cỏ phía tây, số 0 phía đông, cừu ở chỗ số 1 đội mũ, cừu ở chỗ số 0 để đầu trần, giữa là con suối', 'Một đường cong lên xuống càng lúc càng nhanh khi lại gần cây cọc', 'Ba đồng cỏ, mỗi đồng cỏ có hai chỗ: lối thẳng đi được, chỉ lối vòng đi được, và không có lối nào', 'Sáu bước từ đường đi đến những chiếc mũ']),
 }
 
 
@@ -166,20 +166,42 @@ def hats(t, num):
     s.rect(305, 20, 90, 215, WATER, r=0)
     s.line(305, 20, 305, 235, BLUE, 2)
     s.line(395, 20, 395, 235, BLUE, 2)
-    for x, y, r in ((75, 75, 0), (150, 150, 52), (70, 195, 0), (235, 65, 38), (262, 188, 34), (128, 52, 0)):
-        if r:
-            s.ring(x, y, r, colour=INK, width=1.8, dash='5 4')
-        for dx, dy in (((0, 0), (22, 24)) if r == 52 else ((0, 0),)):
-            sheep(s, x + dx - 3, y + dy, .9)
-            hat(s, x + dx - 3, y + dy, .9)
-    for x, y, r in ((440, 70, 38), (520, 165, 50), (620, 80, 0), (600, 200, 0), (440, 195, 0), (545, 60, 0)):
-        if r:
-            s.ring(x, y, r, colour=INK, width=1.8, dash='5 4')
-        for dx, dy in (((-10, -12), (16, 18)) if r == 50 else ((0, 0),)):
-            sheep(s, x + dx - 3, y + dy, .9)
-    s.text(162, 268, f'1: {t["hats"]}', ORANGE, bold=True)
-    s.text(538, 268, f'0: {t["bare"]}', bold=True)
+    flock = {0: ((74, 112), (235, 69)), 1: ((468, 69), (629, 155))}
+    for x0, n, colour in ((54, '1', ORANGE), (448, '0', GREY)):
+        for i in range(5):
+            for j in range(4):
+                x, y = x0 + 52 * i, 50 + 50 * j
+                if not any(hypot(x - a, y - b) < 36 for side in flock.values() for a, b in side):
+                    s.text(x, y + 6, n, colour, bold=True)
+    for x, y in ((158, 125), (500, 175)):
+        s.ring(x, y, 44, colour=INK, width=1.8, dash='5 4')
+    for side, places in flock.items():
+        for x, y in places:
+            sheep(s, x - 3, y, .9)
+            if side == 0:
+                hat(s, x - 3, y, .9)
+    s.text(162, 268, t['hats'], ORANGE, bold=True)
+    s.text(538, 268, t['bare'], bold=True)
     s.text(350, 133, t['water'], BLUE, bold=True)
+    return s
+
+
+def swinging(t, num):
+    s = Sheet(700, 270)
+    p = Plane(75, 130, 1500, 95)
+    for h in (-1, 0, 1):
+        s.line(75, p(0, h)[1], 675, p(0, h)[1], '#e0e0e0' if h else GREY, 1.3)
+        s.text(50, p(0, h)[1] + 5, num(h), at='end', size=14)
+    # equal steps of 1/x give smooth swings; the last ones melt into one band
+    ends = [1 / (2.5 + .05 * k) for k in range(7000)]
+    s.curve([p(x, sin(1 / x)) for x in ends if .0035 < x], BLUE, 1.6)
+    s.dot(75, 130, ORANGE, 7)
+    s.line(68, 138, 40, 176, GREY, 1.2)
+    s.text(12, 194, t['post'], ORANGE, at='start', bold=True, size=15)
+    for x in (.1, .2, .3, .4):
+        s.line(p(x, 0)[0], 130, p(x, 0)[0], 135, GREY, 1.3)
+        s.text(p(x, 0)[0], 256, num(x, 1), size=14)
+    s.text(688, 135, 'x', italic=True, size=15)
     return s
 
 
@@ -213,7 +235,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    pictures = (ring, two_ways, ridge, rain, hats, kinds, road)
+    pictures = (ring, two_ways, ridge, rain, hats, swinging, kinds, road)
     for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 

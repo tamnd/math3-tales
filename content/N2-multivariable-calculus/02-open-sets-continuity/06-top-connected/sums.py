@@ -33,6 +33,11 @@ if __name__ == '__main__':
     # height 0 on both ways, in whole numbers, and a part of the circle is enough for the way
     assert hypot(-40, 30) == ROUND == hypot(40, -30) and F(6 * -40 + 8 * 30, 100) == 0 == F(6 * 40 - 8 * 30, 100)
     assert min(slope(*south(k / 1000)) for k in range(1001)) < -4.99
+    # the example of Stevin
+    assert 324 ** 3 == 300 * 324 + 33915024 and [x ** 3 > 300 * x + 33915024 for x in (100, 200, 300, 400, 1000)] == [False, False, False, True, True]
+    # the swinging curve takes 1 and -1 as near to the post as you like
+    for k in range(1, 50):
+        assert round(sin(1 / (1 / (2 * pi * k + pi / 2))), 9) == 1 and round(sin(1 / (1 / (2 * pi * k - pi / 2))), 9) == -1
     # a round meadow is convex
     for a, b in (((60, 80), (-100, 0)), ((0, 100), (99, 1)), ((-30, 40), (64, -48))):
         assert all(hypot(*straight(k / 20, a, b)) <= 100 + 1e-9 for k in range(21))

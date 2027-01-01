@@ -5,17 +5,17 @@ quote: "Ba ngày liền chúng tôi không trông thấy nhau. Từ hôm trông 
 by: "Con cừu phía tây, nói về con cừu phía đông"
 ---
 
-Cừu chỉ biết một từ, và suốt ba ngày có hai con cừu thay phiên nhau nói từ ấy. Một con nằm ở phía tây đồng cỏ tròn, tại $(-50;\ 0)$. Con kia nằm ở phía đông, tại $(50;\ 0)$. Các con số ở đây là số bước về phía đông và số bước về phía bắc, tính từ cọc giữa, còn hàng rào cách cọc giữa $100$ bước.
+Cừu chỉ biết một từ, và suốt ba ngày, hai con cừu cứ gọi qua gọi lại mỗi từ ấy. Một con nằm ở phía tây đồng cỏ tròn, tại $(-50;\ 0)$. Con kia nằm ở phía đông, tại $(50;\ 0)$. Các con số ở đây là số bước về phía đông và số bước về phía bắc, tính từ cọc giữa, còn hàng rào cách cọc giữa $100$ bước.
 
-Cứ nghe tiếng bạn, con cừu phía tây lại đứng dậy, nhìn về hướng có tiếng kêu rồi đi thẳng tới. Lần nào nó cũng quay về với bộ lông dính đầy gai. Quanh cọc giữa toàn là cây kế, mọc ra đến khoảng cách $20$ bước, mà không con cừu nào đi xuyên qua cây kế.
+Cứ nghe tiếng bạn, con cừu phía tây lại đứng dậy, nhìn về hướng có tiếng kêu rồi đi thẳng tới. Lần nào nó cũng quay về với bộ lông dính đầy gai. Quanh cọc giữa toàn là cây kế, mọc ra đến khoảng cách $20$ bước, mà không con cừu nào đi xuyên qua được đám ấy.
 
-"Mình có nên bảo nó không?" cậu bạn Oliver hỏi.
+"Mình có nên bảo nó không bác?" Oliver hỏi.
 
-Bác chăn cừu cho rằng có những điều cừu phải tự tìm ra. Nhưng bác để cô bé Alice vẽ một tấm bản đồ, trên đó đám cây kế không thuộc về đồng cỏ. Phần còn lại là một vành cỏ.
+Bác chăn cừu cho rằng có những điều cừu phải tự tìm ra. Nhưng bác để Alice vẽ một tấm bản đồ, trên đó đám cây kế không thuộc về đồng cỏ. Phần còn lại là một vành cỏ.
 
-![Hình 1. Vành cỏ quanh đám cây kế. Lối thẳng bị chặn, lối vòng phía bắc thì đi được.](figs/01-vi.svg)
+![Hình 1. Vành cỏ quanh đám cây kế. Lối thẳng vướng đám cây kế, lối vòng phía bắc thì đi được.](figs/01-vi.svg)
 
-## Một lối đi là gì
+## Đường đi là gì
 
 Alice viết ra một lối đi cho con cừu ở mặt sau tấm bản đồ. Một lối đi cho biết ở mỗi lúc con cừu đang ở đâu. Gọi thời gian là $t=0$ khi nó lên đường và $t=1$ khi nó tới nơi. Khi đó một **đường đi** trong tập hợp $A$ là một hàm liên tục $\gamma$, đọc là gam-ma, cho một chỗ $\gamma(t)$ thuộc $A$ ứng với mỗi lúc $t$ từ $0$ đến $1$. "Liên tục" ở đây nghĩa là con cừu không nhảy cóc ở đâu cả, còn "trong $A$" nghĩa là lúc nào nó cũng đứng trên cỏ. Alice chọn nửa đường tròn bán kính $50$ vòng qua phía bắc:
 
@@ -41,15 +41,15 @@ Lúc $0$ ta ở $a$, lúc $1$ ta ở $b$, còn lúc $\frac12$ ta ở chính gi�
 
 $$\lVert(1-t)a+tb\rVert\le(1-t)\cdot100+t\cdot100=100$$
 
-Tập lồi nào cũng liên thông đường, vì lối thẳng là một đường đi. Vành cỏ cho thấy điều ngược lại thì sai. Một đồng cỏ vẫn có thể là một mảnh liền, dù không cho mọi người đi thẳng.
+Tập lồi nào cũng liên thông đường, vì lối thẳng là một đường đi. Vành cỏ cho thấy chiều ngược lại không đúng: nó liên thông đường nhưng không lồi.
 
 ## Độ cao dọc đường
 
-Chiều thứ hai, cuối cùng hai con cừu cũng đứng cạnh nhau. Chúng nhìn nhau một lúc, rồi con nào về chỗ cỏ của con nấy.
+Chiều hôm ấy, cuối cùng hai con cừu cũng đứng cạnh nhau. Chúng nhìn nhau một lúc, rồi con nào về chỗ cỏ của con nấy.
 
 Oliver đã cầm gậy đo đi theo sau con cừu phía tây. Nó khởi hành ở độ cao $-3$ và tới nơi ở độ cao $3$. "Dọc đường có chỗ nào độ cao bằng $0$ không nhỉ?" cậu hỏi. Lúc đi, cậu chẳng để ý thấy chỗ nào.
 
-Nhất định phải có. Độ cao ở lúc $t$ là $h(\gamma(t))$. Đây là hàm số của một con số duy nhất, và nó liên tục, vì là hàm hợp của hai hàm liên tục. Trong tập N1, một hàm số liên tục trên một đoạn nhận mọi giá trị nằm giữa hai giá trị của nó. Đó là **định lý giá trị trung gian**. Vậy có lúc độ cao bằng $0$, có lúc bằng $1$, có lúc bằng $-\frac12$. Trên nửa đường tròn, độ cao $0$ nằm ở $(-40;\ 30)$, vì $0{,}6\cdot(-40)+0{,}8\cdot30=-24+24=0$.
+Nhất định phải có. Độ cao ở lúc $t$ là $h(\gamma(t))$. Đây là hàm số một biến, biến là thời gian, và hàm này liên tục, vì là hàm hợp của hai hàm liên tục. Theo tập N1, một hàm số liên tục trên một đoạn thì nhận mọi giá trị nằm giữa hai giá trị bất kỳ của nó. Đó là **định lý giá trị trung gian**. Vậy có lúc độ cao bằng $0$, có lúc bằng $1$, có lúc bằng $-\frac12$. Trên nửa đường tròn, độ cao $0$ nằm ở $(-40;\ 30)$, vì $0{,}6\cdot(-40)+0{,}8\cdot30=-24+24=0$.
 
 Giả sử con cừu vòng qua phía nam thì nó gặp độ cao $0$ ở $(40;\ -30)$. Một lối đi có một trăm vòng lượn cũng sẽ gặp. Thế nên ta không cần biết lối đi. Trong một tập liên thông đường, hàm số liên tục đã nhận hai giá trị thì nhận cả mọi giá trị nằm giữa chúng.
 
@@ -61,9 +61,9 @@ Phía sau đồng cỏ có một lối mòn chạy dọc sống núi, hẹp đ�
 
 Còn khi con dê nằm giữa đồng cỏ thì chẳng ai để ý. Ai đi qua cũng chỉ cần bước tránh sang một bên.
 
-![Hình 3. Trên một đường thẳng, thiếu một chỗ là chia đôi tất cả. Trong mặt phẳng, người ta đi vòng qua chỗ ấy.](figs/03-vi.svg)
+![Hình 3. Trên một đường thẳng, chỉ cần thiếu một chỗ, ở đây là chỗ con dê nằm, là tất cả bị chia đôi. Đàn cừu chỉ tới được chỗ các mũi tên. Trong mặt phẳng, cừu đi vòng qua chỗ ấy.](figs/03-vi.svg)
 
-Đường thẳng $\mathbb R$ bỏ đi số $0$ không liên thông đường. Theo định lý vừa rồi, một đường đi từ $-1$ đến $1$ buộc phải nhận giá trị $0$. Nhưng với $n\ge2$, không gian $\mathbb R^n$ bỏ đi một chỗ thì liên thông đường: nếu lối thẳng chạy qua chỗ bị bỏ, ta đi tránh qua một chỗ thứ ba nằm lệch sang bên. Vậy chính cái hướng thứ hai đã cho ta chỗ để tránh.
+Đường thẳng $\mathbb R$ bỏ đi số $0$ không liên thông đường. Theo định lý vừa rồi, một đường đi từ $-1$ đến $1$ buộc phải nhận giá trị $0$. Nhưng với $n\ge2$, không gian $\mathbb R^n$ bỏ đi một chỗ thì liên thông đường: nếu lối thẳng chạy qua chỗ bị bỏ, ta đi tránh qua một chỗ thứ ba nằm lệch sang bên.
 
 ::: {.verse}
 **Hai con cừu**
@@ -75,8 +75,8 @@ Còn khi con dê nằm giữa đồng cỏ thì chẳng ai để ý. Ai đi qua 
 |
 | Vòng qua miền gai góc
 | Đến được trước mặt nhau,
-| Hai bên nhìn một lúc
-| Rồi cùng cúi gặm rau.
+| Hai bên nhìn một lúc,
+| Rồi ngượng ngập cúi đầu.
 |
 | "Nghe xa thì tha thiết,"
 | Cừu tây bảo cừu đông,
@@ -86,9 +86,9 @@ Còn khi con dê nằm giữa đồng cỏ thì chẳng ai để ý. Ai đi qua 
 
 ## Con suối
 
-Đêm hôm sau trời mưa. Con suối chảy qua đồng cỏ, từ hàng rào phía bắc đến hàng rào phía nam, ngày thường nhỏ đến mức cừu lội qua không ướt đầu gối. Sáng ra, mọi chỗ có $\lvert x\rvert<10$ đều nằm dưới nước, trong đó có một phần đám cây kế và cả cọc giữa. Con cừu phía tây lại nói từ của nó, con cừu phía đông lại nói từ của mình.
+Đêm hôm sau trời mưa. Con suối chảy qua đồng cỏ, từ hàng rào phía bắc đến hàng rào phía nam, ngày thường nhỏ đến mức cừu lội qua không ướt đầu gối. Sáng ra, mọi chỗ có $\lvert x\rvert<10$ đều nằm dưới nước, trong đó có một phần đám cây kế và cả cọc giữa. Con cừu phía tây lại be một tiếng, con cừu phía đông lại be đáp.
 
-Bây giờ chúng có gặp được nhau không? Oliver đi tìm lối dọc hàng rào phía bắc, rồi dọc hàng rào phía nam, và không thấy lối nào. Nhưng một người không tìm thấy lối thì chưa chứng minh được là không có lối. Alice chứng minh điều đó chỉ bằng một hàm số. Lấy $f(x,y)=x$, số bước về phía đông. Ở chỗ con cừu phía tây $f=-50$, ở chỗ con cừu phía đông $f=50$. Trên mọi đường đi từ con này đến con kia, $f$ buộc phải nhận giá trị $0$. Nhưng nơi $x=0$ là nước. Vậy không có đường đi nào cả.
+Bây giờ chúng có gặp được nhau không? Oliver đi tìm lối dọc hàng rào phía bắc, rồi dọc hàng rào phía nam, và không thấy lối nào. Nhưng biết đâu cậu bỏ sót một lối. Alice chứng minh được là không có lối nào, chỉ bằng một hàm số. Lấy $f(x,y)=x$, số bước về phía đông. Ở chỗ con cừu phía tây $f=-50$, ở chỗ con cừu phía đông $f=50$. Trên mọi đường đi từ con này đến con kia, $f$ buộc phải nhận giá trị $0$. Nhưng nơi $x=0$ là nước. Vậy không có đường đi nào cả.
 
 ![Hình 4. Đồng cỏ sau cơn mưa. Đường đi nào từ tây sang đông cũng phải cắt đường x = 0, mà đường ấy nằm dưới nước.](figs/04-vi.svg)
 
@@ -104,23 +104,34 @@ Muốn chứng tỏ một tập hợp liên thông đường, ta chỉ ra các l
 
 ## Cừu đội mũ
 
-Để che mưa cho cừu, bác chăn cừu có sẵn một chồng mũ. Bác phát mũ theo quy tắc riêng: con nào thấy quanh mình ai cũng đội mũ thì được phát mũ, con nào thấy quanh mình chẳng ai đội thì không được. Vậy quanh mỗi chỗ trên cỏ đều có một vòng tròn nhỏ mà trong đó mọi con đều giống nhau, hoặc cùng đội mũ, hoặc cùng để đầu trần.
+Để che mưa cho cừu, bác chăn cừu có sẵn một chồng mũ. Trước khi phát mũ, bác ghi cho mỗi chỗ trên cỏ một con số, $1$ hoặc $0$. Con cừu nào đứng ở chỗ ghi số $1$ thì được một cái mũ, con nào đứng ở chỗ ghi số $0$ thì để đầu trần. Bác muốn ghi sao cũng được, chỉ giữ một quy tắc: quanh mỗi chỗ phải có một vòng tròn nhỏ mà trong đó cả mảng cỏ mang cùng một số.
 
-Viết $1$ cho có mũ, $0$ cho không có mũ. Khi ấy quy tắc trên nói rằng hàm số này liên tục, vì ở gần mỗi chỗ nó không hề thay đổi. Trên một đồng cỏ liên thông đường, nó bằng $1$ ở khắp nơi hoặc bằng $0$ ở khắp nơi. Nếu có cả hai thì trên một đường đi nối chúng phải có giá trị $\frac12$, mà không ai đội nửa cái mũ.
+Theo quy tắc ấy, hàm số nhận các giá trị $0$ và $1$ này liên tục, vì ở gần mỗi chỗ nó không hề thay đổi. Trên một đồng cỏ liên thông đường, nó bằng $1$ ở khắp nơi hoặc bằng $0$ ở khắp nơi. Nếu có cả hai số thì trên một đường đi nối hai chỗ ấy phải gặp giá trị $\frac12$, mà bác không bao giờ ghi số này.
 
-Sau cơn mưa thì khác. Phía tây con nào cũng đội mũ, phía đông không con nào đội. Chẳng ai thấy có chỗ nhảy bậc nào, vì chỗ duy nhất có thể nhảy bậc đã nằm dưới nước.
+Sau cơn mưa, bác có thể ghi số $1$ cho cả phía tây và số $0$ cho cả phía đông. Quanh mỗi chỗ trên cỏ có một vòng tròn nhỏ nằm trọn bên này suối hoặc bên kia suối, nên quy tắc vẫn được giữ.
 
-![Hình 5. Mũ sau cơn mưa. Quanh mỗi chỗ trên cỏ, mọi con cừu đều giống nhau, vậy mà hai bên vẫn khác nhau.](figs/05-vi.svg)
+![Hình 5. Các con số ghi trên cỏ sau cơn mưa, và những chiếc mũ phát theo số. Trong mỗi vòng tròn nhỏ, các số đều giống nhau, vậy mà hai bên suối vẫn khác nhau.](figs/05-vi.svg)
 
-Một tập hợp gọi là **liên thông** nếu mọi hàm số liên tục trên đó chỉ nhận các giá trị $0$ và $1$ đều là hàm hằng. Vậy tập liên thông đường nào cũng liên thông. Với các tập mở thì điều ngược lại cũng đúng, và lý do là một trò đùa với mũ. Hãy đội mũ cho mỗi chỗ có thể đi đến được từ một chỗ $a$ cố định. Mỗi chỗ của một tập mở có một sợi dây, như ở truyện 2.1, và trong hình tròn mà sợi dây quét được, từ chỗ nào cũng đi được đến chỗ nào. Vậy trong hình tròn ấy, hoặc mọi chỗ đều đến được từ $a$, hoặc không chỗ nào đến được, và quy tắc của bác chăn cừu được giữ đúng. Nếu tập hợp liên thông thì mọi chỗ đều đội mũ, vì $a$ đội mũ. Với tập không mở, điều này có thể sai. Có những đường cong liên thông mà trên đó có hai chỗ không nối được bằng đường đi nào, và chuyện này thì bạn đành tin lời chúng tôi.
+Một tập hợp gọi là **liên thông** nếu mọi hàm số liên tục trên đó chỉ nhận các giá trị $0$ và $1$ đều là hàm hằng. Vậy tập liên thông đường nào cũng liên thông, còn đồng cỏ sau cơn mưa thì không.
 
-![Hình 6. Đồng cỏ tròn, vành cỏ, đồng cỏ sau cơn mưa: lồi, chỉ liên thông đường, không lồi cũng không liên thông đường.](figs/06-vi.svg)
+Với các tập mở, chiều ngược lại cũng đúng: tập mở nào liên thông thì liên thông đường. Để thấy điều đó, ta chọn một chỗ $a$ trong tập hợp. Chỗ nào có đường đi từ $a$ đến được thì ghi số $1$, mọi chỗ còn lại ghi số $0$. Bây giờ ta kiểm tra quy tắc của bác chăn cừu.
+
+- Lấy một chỗ ghi số $1$. Theo truyện 2.1, có một hình tròn nhỏ quanh chỗ ấy nằm trong tập hợp. Từ chỗ ấy đi thẳng được đến mọi chỗ khác trong hình tròn, nên tất cả đều ghi số $1$.
+- Lấy một chỗ ghi số $0$, và cũng lấy một hình tròn như thế quanh nó. Nếu có đường đi đến được một chỗ nào đó trong hình tròn thì từ đấy đi thẳng tiếp được vào tâm, và tâm phải ghi số $1$. Vậy cả hình tròn ghi số $0$.
+
+Quy tắc được giữ. Vì tập hợp liên thông, mọi số đều giống nhau, mà chính $a$ ghi số $1$. Vậy chỗ nào cũng đến được.
+
+Với tập không mở, điều này có thể sai. Hãy lấy đường cong $y=\sin\frac1x$ với $x>0$, kèm thêm cây cọc ở $(0;\ 0)$. Càng gần cọc, đường cong càng lên tới $1$ rồi xuống tới $-1$ nhiều lần, không bao giờ dứt. Riêng đường cong thì liên thông đường, nên mọi chỗ trên đó ghi cùng một số. Vòng tròn nào quanh cọc cũng chứa những chỗ của đường cong, nên cây cọc cũng mang số ấy, và cả tập hợp liên thông. Nhưng không có đường đi nào theo đường cong đến được cọc. Ngay trước khi tới nơi, độ cao của đường đi phải ở sát $0$, vậy mà đường cong cứ đưa nó lên $1$ rồi xuống $-1$ hết lần này đến lần khác.
+
+![Hình 6. Đường cong kèm thêm cây cọc là một tập liên thông, nhưng trên đó không có đường đi nào dẫn đến cọc.](figs/06-vi.svg)
+
+![Hình 7. Đồng cỏ tròn, vành cỏ, đồng cỏ sau cơn mưa: lồi, chỉ liên thông đường, không lồi cũng không liên thông đường.](figs/07-vi.svg)
 
 ## Con đường đã đi
 
-![Hình 7. Cần hỏi gì về hai con cừu, và lấy gì để trả lời.](figs/07-vi.svg)
+![Hình 8. Cần hỏi gì về hai con cừu, và lấy gì để trả lời.](figs/08-vi.svg)
 
-Đến chiều thì nước đã rút. Hai con cừu không tận dụng cơ hội ấy. Chúng gọi nhau qua đám cây kế, mỗi con ở phía của mình, và bác chăn cừu bảo chúng thích như vậy.
+Đến chiều thì nước đã rút. Hai con cừu vẫn nằm yên tại chỗ. Chúng gọi nhau qua đám cây kế, mỗi con ở phía của mình, và bác chăn cừu bảo chúng thích như vậy.
 
 Ngày mai là ngày cuối cùng trên núi. Alice và Oliver giờ đã biết đồng cỏ qua những sợi dây, tiếng chuông, nếp gấp và bước chân, mà chưa một lần nhìn thấy nó. Khi sương tan, những điều ấy sẽ còn lại gì?
 
@@ -128,15 +139,15 @@ Ngày mai là ngày cuối cùng trên núi. Alice và Oliver giờ đã biết 
 
 > **Đường đi:** một đường đi trong $A\subseteq\mathbb R^n$ là một ánh xạ liên tục $\gamma:[0,1]\to A$. Nó nối $\gamma(0)$ với $\gamma(1)$.
 >
-> **Liên thông đường:** hai chỗ bất kỳ của $A$ được nối bằng một đường đi trong $A$.
+> **Liên thông đường:** hai điểm bất kỳ của $A$ được nối bằng một đường đi trong $A$.
 >
-> **Lồi:** với mọi $a$ và $b$ trong $A$ và $0\le t\le1$, chỗ $(1-t)a+tb$ thuộc $A$. Tập lồi thì liên thông đường, điều ngược lại không phải lúc nào cũng đúng.
+> **Lồi:** với mọi $a$ và $b$ trong $A$ và $0\le t\le1$, điểm $(1-t)a+tb$ thuộc $A$. Tập lồi thì liên thông đường, chiều ngược lại không phải lúc nào cũng đúng.
 >
 > **Giá trị trung gian:** nếu $A$ liên thông đường, $f:A\to\mathbb R$ liên tục và $c$ nằm giữa $f(a)$ và $f(b)$ thì $f(x)=c$ với một $x$ nào đó trong $A$.
 >
 > **Liên thông:** mọi hàm số liên tục từ $A$ vào $\{0,1\}$ đều là hàm hằng. Tập liên thông đường thì liên thông. Với các tập mở trong $\mathbb R^n$, hai từ này có cùng nghĩa.
 
-Cách đọc các ký hiệu: $[0,1]$ là tập hợp mọi lúc từ $0$ đến $1$, kể cả hai đầu. Mũi tên trong $\gamma:[0,1]\to A$ nói rằng mỗi lúc ứng với một chỗ của $A$. Dấu ngoặc $\{0,1\}$ chỉ chứa hai số $0$ và $1$.
+Cách đọc các ký hiệu: $[0,1]$ là tập hợp mọi lúc từ $0$ đến $1$, kể cả hai đầu. Mũi tên trong $\gamma:[0,1]\to A$ nói rằng mỗi lúc ứng với một điểm của $A$. Dấu ngoặc $\{0,1\}$ chỉ chứa hai số $0$ và $1$.
 
 ## Sổ tay của Alice
 
@@ -146,7 +157,7 @@ Cách đọc các ký hiệu: $[0,1]$ là tập hợp mọi lúc từ $0$ đến
 | Liên thông đường, lồi | Vành cỏ, cả đồng cỏ tròn | Biết có lối đi không, và lối thẳng có được không |
 | Giá trị trung gian | Độ cao 0 trên mọi lối đi | Tìm ra một giá trị mà không cần biết lối đi |
 | Giá trị bị bỏ sót | Con suối ở $x=0$ | Chứng minh rằng không có lối nào |
-| Những chiếc mũ | Phía tây là 1, phía đông là 0 | Nhận ra các mảnh rời mà không phải đi |
+| Những chiếc mũ | Phía tây là 1, phía đông là 0 | Chứng tỏ một tập hợp tách thành nhiều mảnh |
 
 ## Thử nghĩ xem
 
@@ -160,9 +171,9 @@ Cách đọc các ký hiệu: $[0,1]$ là tập hợp mọi lúc từ $0$ đến
 
 ## Ghi chú lịch sử
 
-**Ai đi chứng minh điều ai cũng thấy?** Một đường liền nét đi từ dưới lên trên thì phải cắt mọi độ cao ở giữa. Điều ấy nhìn là thấy, nên suốt một thời gian dài không ai đòi chứng minh. Bernard Bolzano, một linh mục kiêm giáo sư, đưa ra chứng minh năm 1817, trong một bài viết mà ngay tên gọi đã nói là "thuần túy giải tích". Ông không muốn lấy lý do từ hình vẽ một đường cong, mà muốn lấy từ chính các con số. Cũng trong bài này, ông định nghĩa cái mà ngày nay ta gọi là dãy Cauchy, trước Cauchy bốn năm.
+**Từng chữ số một.** Năm 1594, Simon Stevin in một tập sách mỏng sáu trang về cách giải phương trình bằng phép thử. Một ví dụ của ông là $x^3=300x+33\,915\,024$. Với $x=100$ thì vế trái nhỏ hơn vế phải, với $x=1000$ thì vế trái lớn hơn. Ông thử tiếp $200$, $300$, $400$ và thấy chỗ đổi chiều nằm giữa $300$ và $400$. Rồi ông thử đến hàng chục, hàng đơn vị, và tìm ra $324$. Hai vế liên tục thì phải bằng nhau ở đâu đó giữa "nhỏ hơn" và "lớn hơn": đó là định lý giá trị trung gian. Bản in cuối cùng còn được biết đến đã cháy cùng thư viện Louvain năm 1914, nhưng trước đó nội dung đã được in lại trong một ấn bản các tác phẩm của ông.
 
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor.*
+*Nguồn: D. J. Struik (chủ biên), "The Principal Works of Simon Stevin", tập II, Amsterdam 1958, tr. 475-476.*
 
 **Một ngôi làng ba mươi mảnh.** Ở Baarle, biên giới giữa Bỉ và Hà Lan không phải là một đường có hai phía. Hai mươi hai mảnh đất của Bỉ nằm ở đó như những hòn đảo trên cạn, và có cả tám mảnh của Hà Lan nữa. Có chỗ biên giới còn chạy xuyên qua nhà. Vì vậy không thể đi từ mảnh nào của Bỉ cũng đến được mọi mảnh khác mà không ra khỏi nước Bỉ. Tập hợp ấy không liên thông đường, và người dân ở đó bước qua biên của nó mỗi khi đi mua bánh mì.
 

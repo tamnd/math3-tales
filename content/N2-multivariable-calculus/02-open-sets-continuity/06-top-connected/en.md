@@ -7,7 +7,7 @@ by: "The sheep of the west, about the sheep of the east"
 
 A sheep knows only one word, and for three days two of them had been saying it in turns. One lay in the west of the round meadow, at $(-50,\ 0)$. The other lay in the east, at $(50,\ 0)$. Here the numbers count steps to the east and to the north from the middle post, and the fence stands $100$ steps away from it.
 
-Whenever the sheep in the west heard her friend, she got up, looked in the direction of the word, and walked straight ahead. And each time she came back with thistles in her wool. Round the middle post everything is thistles, out to a distance of $20$ steps, and no sheep goes through thistles.
+Whenever the sheep in the west heard her friend, she got up, looked in the direction of the word, and walked straight ahead. And each time she came back with thistles in her wool. Round the middle post everything is thistles, out to a distance of $20$ steps, and no sheep goes right through them.
 
 "Shouldn't we tell her?" asked Oliver.
 
@@ -41,15 +41,15 @@ At the time $0$ this is $a$, at the time $1$ it is $b$, and at the time $\frac12
 
 $$\lVert(1-t)a+tb\rVert\le(1-t)\cdot100+t\cdot100=100$$
 
-Each convex set is path-connected, for the straight way is a path. The ring shows that the reverse is wrong. To be in one piece, a meadow need not let everybody walk straight ahead.
+Each convex set is path-connected, for the straight way is a path. The ring shows that the reverse is wrong: it is path-connected, but not convex.
 
 ## The height on the way
 
-On the second evening the two sheep stood side by side at last. They looked at each other for some time, and then each went home to her own grass.
+That evening the two sheep stood side by side at last. They looked at each other for some time, and then each went home to her own grass.
 
 Oliver had walked behind the sheep of the west with his measuring stick. She starts at the height $-3$ and arrives at the height $3$. "Is there a place on the way where the height is $0$?" he asked. He had not noticed one.
 
-There must be one. The height after the time $t$ is $h(\gamma(t))$. This is a function of a single number, and it is continuous, because it is a chain of two continuous functions. In N1 a continuous function on an interval takes each value between two of its values. That was the **intermediate value theorem**. So at some time the height is $0$, and at some time it is $1$, and at some time it is $-\frac12$. On the half circle the height $0$ is at $(-40,\ 30)$, since $0.6\cdot(-40)+0.8\cdot30=-24+24=0$.
+There must be one. The height after the time $t$ is $h(\gamma(t))$. This is a function of one number, the time, and it is continuous, because it is a chain of two continuous functions. In N1 a continuous function on an interval takes each value between two of its values. That was the **intermediate value theorem**. So at some time the height is $0$, and at some time it is $1$, and at some time it is $-\frac12$. On the half circle the height $0$ is at $(-40,\ 30)$, since $0.6\cdot(-40)+0.8\cdot30=-24+24=0$.
 
 If she had gone round the south, she would have met the height $0$ at $(40,\ -30)$. A way with a hundred loops would meet it too. So we need not know the way. In a path-connected set a continuous function that has two values also has all values between them.
 
@@ -61,15 +61,15 @@ Behind the meadow a path runs along a ridge, so narrow that it has only two dire
 
 When she lies down in the meadow, nobody even notices. One takes a step to the side.
 
-![Figure 3. On a line one missing place divides everything. In the plane one walks round it.](figs/03-en.svg)
+![Figure 3. On a line one missing place, here the place of the goat, divides everything. The sheep come no nearer than the arrows show. In the plane one walks round it.](figs/03-en.svg)
 
-The line $\mathbb R$ without the number $0$ is not path-connected. A path from $-1$ to $1$ would have to take the value $0$, by the theorem just now. But for $n\ge2$ the space $\mathbb R^n$ without one place is path-connected: if the straight way runs through the missing place, take a detour over some third place beside it. So it is the extra direction that makes room.
+The line $\mathbb R$ without the number $0$ is not path-connected. A path from $-1$ to $1$ would have to take the value $0$, by the theorem just now. But for $n\ge2$ the space $\mathbb R^n$ without one place is path-connected: if the straight way runs through the missing place, take a detour over some third place beside it.
 
 ::: {.verse}
 **Two Sheep**
 
 | A sheep in the west and a sheep in the east
-|     Had called for a week at the least, at the least,
+|     Had called for three days, and the word never ceased,
 | And neither could see through the thistle and dew
 |     The friend that was there, and was calling her too.
 |
@@ -81,9 +81,9 @@ The line $\mathbb R$ without the number $0$ is not path-connected. A path from $
 
 ## The brook
 
-In the next night it rained. The brook that runs through the meadow from the north fence to the south fence is otherwise so thin that a sheep walks through it without wetting her knees. In the morning all places with $\lvert x\rvert<10$ lay under water, some of the thistles and the middle post among them. The sheep in the west said her word, and the sheep in the east said hers.
+In the next night it rained. The brook that runs through the meadow from the north fence to the south fence is otherwise so thin that a sheep walks through it without wetting her knees. In the morning all places with $\lvert x\rvert<10$ lay under water, some of the thistles and the middle post among them. The sheep in the west called, and the sheep in the east answered.
 
-Can they meet now? Oliver looked for a way along the north fence and then along the south fence, and found none. But that somebody finds no way does not prove that there is none. Alice proved it with one function. Let $f(x,y)=x$, the steps to the east. In the west $f=-50$, and in the east $f=50$. On each path from one sheep to the other $f$ would have to take the value $0$. But where $x=0$ there is water. So there is no path at all.
+Can they meet now? Oliver looked for a way along the north fence and then along the south fence, and found none. But perhaps he had missed one. Alice proved it with one function. Let $f(x,y)=x$, the steps to the east. In the west $f=-50$, and in the east $f=50$. On each path from one sheep to the other $f$ would have to take the value $0$. But where $x=0$ there is water. So there is no path at all.
 
 ![Figure 4. The meadow after the rain. Each path from the west to the east would have to cross the line x = 0, and it is under water.](figs/04-en.svg)
 
@@ -99,23 +99,34 @@ To show that a set is path-connected, one gives the ways. To show that it is not
 
 ## Sheep with hats
 
-Against the rain the shepherd has hats. He hands them out by a rule of his own: a sheep gets a hat if, near her, all the others wear hats, and she gets none if near her nobody does. So round each place in the grass there is a small circle in which the hats are all alike.
+Against the rain the shepherd has hats. Before he hands them out, he gives each place of the grass a number, $1$ or $0$. A sheep that stands on a $1$ gets a hat, and a sheep that stands on a $0$ gets none. He chooses the numbers as he likes, but he keeps one rule: round each place there is a small circle in which all the grass has the same number.
 
-Write $1$ for a hat and $0$ for none. Then the rule says that this function is continuous, for near each place it does not change at all. In a path-connected meadow it is everywhere $1$ or everywhere $0$. If both occurred, then on a path between them the value $\frac12$ would occur too, and nobody wears half a hat.
+The rule says that the function with the values $0$ and $1$ is continuous, for near each place it does not change at all. In a path-connected meadow it is everywhere $1$ or everywhere $0$. If both occurred, then on a path between them the value $\frac12$ would occur too, and this number the shepherd never gives.
 
-After the rain it is different. In the west all sheep wore hats, and in the east none did. Nobody saw a jump, because the only place for a jump is under water.
+After the rain he can give a $1$ to the whole west and a $0$ to the whole east. Round each place of the grass a small circle stays on its own side of the brook, so the rule is kept.
 
-![Figure 5. Hats after the rain. Round each place in the grass the hats are all alike, and still the two sides differ.](figs/05-en.svg)
+![Figure 5. The numbers of the grass after the rain, and the hats that follow from them. In each small circle the numbers are all alike, and still the two sides differ.](figs/05-en.svg)
 
-A set is called **connected** if each continuous function on it that has only the values $0$ and $1$ is constant. So each path-connected set is connected. For open sets the reverse is true as well, and the reason is a joke with hats. Give a hat to each place that one can reach from a fixed place $a$ by a path. Each place of an open set has a rope, as in tale 2.1, and inside the disc of the rope everybody can walk to everybody. So in such a disc either all can be reached from $a$ or none, and the rule of the shepherd is kept. If the set is connected, all wear hats, for $a$ wears one. For sets that are not open this can fail. There are connected curves with two places that no path joins, and for these you have to take our word.
+A set is called **connected** if each continuous function on it that has only the values $0$ and $1$ is constant. So each path-connected set is connected, and the meadow after the rain is not.
 
-![Figure 6. Round meadow, ring, meadow after the rain: convex, only path-connected, neither of them.](figs/06-en.svg)
+For open sets the reverse is true as well: if an open set is connected, it is path-connected. To see this, choose a place $a$ in the set. Each place that a path from $a$ can reach gets a $1$, and each other place gets a $0$. Now look at the rule of the shepherd.
+
+- Take a place with a $1$. By tale 2.1 a small disc round it lies in the set. One can walk from the place straight to all others in the disc, so they all have a $1$.
+- Take a place with a $0$, and again a disc round it in the set. If a path reached some place of the disc, one could walk on straight to the middle, and the middle would have a $1$. So the whole disc has a $0$.
+
+The rule is kept. Since the set is connected, all the numbers are the same, and $a$ itself has a $1$. So every place can be reached.
+
+For sets that are not open this can fail. Take the curve $y=\sin\frac1x$ for $x>0$, together with the post at $(0,0)$. Near the post the curve goes up to $1$ and down to $-1$ endlessly often. The curve alone is path-connected, so all its places have the same number. Each circle round the post contains places of the curve, so the post has this number too, and the set is connected. But no path leads along the curve to the post. Just before its arrival the height of the path would have to stay close to $0$, and the curve would still send it up to $1$ and down to $-1$ again and again.
+
+![Figure 6. The curve together with the post is connected, but no path on it leads to the post.](figs/06-en.svg)
+
+![Figure 7. Round meadow, ring, meadow after the rain: convex, only path-connected, neither of them.](figs/07-en.svg)
 
 ## The road so far
 
-![Figure 7. What one asks about two sheep, and what answers it.](figs/07-en.svg)
+![Figure 8. What one asks about two sheep, and what answers it.](figs/08-en.svg)
 
-By the evening the water had gone down again. The two sheep did not use the opportunity. They called to each other across the thistles, each from her own side, and the shepherd said that this was how they liked it.
+By the evening the water had gone down again. The two sheep stayed where they were. They called to each other across the thistles, each from her own side, and the shepherd said that this was how they liked it.
 
 Tomorrow is the last day on the mountain. Alice and Oliver now know the meadow by ropes, bells, folds and steps, and they have never seen it. What will be left of all this when the fog lifts?
 
@@ -123,15 +134,15 @@ Tomorrow is the last day on the mountain. Alice and Oliver now know the meadow b
 
 > **Path:** a path in $A\subseteq\mathbb R^n$ is a continuous $\gamma:[0,1]\to A$. It joins $\gamma(0)$ and $\gamma(1)$.
 >
-> **Path-connected:** any two places of $A$ are joined by a path in $A$.
+> **Path-connected:** any two points of $A$ are joined by a path in $A$.
 >
-> **Convex:** for all $a$ and $b$ in $A$ and $0\le t\le1$ the place $(1-t)a+tb$ is in $A$. A convex set is path-connected, and the reverse is not always true.
+> **Convex:** for all $a$ and $b$ in $A$ and $0\le t\le1$ the point $(1-t)a+tb$ is in $A$. A convex set is path-connected, and the reverse is not always true.
 >
 > **Intermediate values:** if $A$ is path-connected, $f:A\to\mathbb R$ is continuous, and $c$ lies between $f(a)$ and $f(b)$, then $f(x)=c$ for some $x$ in $A$.
 >
 > **Connected:** each continuous function from $A$ to $\{0,1\}$ is constant. Path-connected sets are connected. For open sets in $\mathbb R^n$ the two words mean the same.
 
-How to read the signs: $[0,1]$ is the set of all times from $0$ to $1$, with both ends. The arrow in $\gamma:[0,1]\to A$ says that each time gets a place of $A$. The braces $\{0,1\}$ hold only the two numbers $0$ and $1$.
+How to read the signs: $[0,1]$ is the set of all times from $0$ to $1$, with both ends. The arrow in $\gamma:[0,1]\to A$ says that each time gets a point of $A$. The braces $\{0,1\}$ hold only the two numbers $0$ and $1$.
 
 ## Alice's notebook
 
@@ -141,7 +152,7 @@ How to read the signs: $[0,1]$ is the set of all times from $0$ to $1$, with bot
 | Path-connected, convex | The ring of grass, the whole round meadow | Know if there is a way, and if it is the straight one |
 | Intermediate values | The height 0 on every way | Find a value without knowing the way |
 | A skipped value | The brook at $x=0$ | Prove that there is no way |
-| Hats | 1 in the west, 0 in the east | Recognise pieces without walking |
+| Hats | 1 in the west, 0 in the east | Show that a set falls into pieces |
 
 ## Think about it
 
@@ -155,9 +166,9 @@ How to read the signs: $[0,1]$ is the set of all times from $0$ to $1$, with bot
 
 ## History notes
 
-**Who proves what everybody sees?** That a continuous line from below to above must cross the height between them looks so plain that for a long time nobody asked for a proof. Bernard Bolzano, a priest and professor, gave one in 1817, in a paper whose title calls it "purely analytic". He did not want to take the reason from a picture of a curve, but from the numbers themselves. In the same work he defined what we call a Cauchy sequence today, four years before Cauchy.
+**Digit by digit.** In 1594 Simon Stevin published a pamphlet of six pages with a way to solve equations by trials. One of his examples is $x^3=300x+33\,915\,024$. For $x=100$ the left side is smaller than the right side, and for $x=1000$ it is larger. So he tries $200$, $300$ and $400$, and finds that the change lies between $300$ and $400$. Then he tries the tens and the ones, and comes to $324$. That two continuous sides are equal somewhere between "smaller" and "larger" is the intermediate value theorem. The last known copy of the pamphlet burned with the library of Louvain in 1914, but the text had been printed again in an edition of his works.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Bernard Bolzano", MacTutor.*
+*Source: D. J. Struik (editor), "The Principal Works of Simon Stevin", volume II, Amsterdam 1958, pp. 475-476.*
 
 **A village in thirty pieces.** In Baarle the border between Belgium and the Netherlands is not a line with two sides. Twenty-two pieces of Belgium lie there as islands on dry land, and eight Dutch ones as well. Sometimes the border even runs through houses. So nobody can walk from every piece of Belgium to every other without leaving Belgium. The set is not path-connected, and the people who live there cross its edge on the way to the baker.
 
