@@ -143,7 +143,7 @@ Cách đọc các ký hiệu: $k$ là số bộ võng cắt được. Nói $a$ v
 
 ## Sổ tay của Alice
 
-| Việc tớ làm | Với hai cánh buồm | Cẩn thận |
+| Việc tôi làm | Với hai cánh buồm | Cẩn thận |
 |---|---|---|
 | Giữ lại vài số và hỏi về số còn lại | Giữ 4 và 8, cho 30 thay đổi | Hỏi mọi nghiệm, đừng chỉ hỏi nghiệm đã biết |
 | Tìm bạn cặp | Tổng là 32, tích là 60 | Phải cùng loại: nguyên và không âm |

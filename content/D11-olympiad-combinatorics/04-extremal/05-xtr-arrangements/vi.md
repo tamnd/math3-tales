@@ -117,7 +117,7 @@ Cách đọc các ký hiệu: $RP$ là độ dài đoạn thẳng từ $R$ đế
 
 ## Sổ tay của Alice
 
-| Việc tớ làm | Với những cái móc | Với mấy cuộn dây |
+| Việc tôi làm | Với những cái móc | Với mấy cuộn dây |
 |---|---|---|
 | Chọn một đại lượng | Tổng độ dài của dây | Cân nặng nhân độ cao, rồi cộng lại |
 | Nói vì sao có cách tốt nhất | Chỉ có hữu hạn cách | Chỉ có hữu hạn cách |
