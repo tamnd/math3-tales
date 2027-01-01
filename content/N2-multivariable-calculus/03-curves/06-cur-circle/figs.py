@@ -5,16 +5,16 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
 from sums import CORNERS, inside, outside, stair
 
 TEXT = {
-    'en': dict(floor=['the floor', '¼ of the wall'], ground=['the ground inside the rope', '¼ of the rope'], nails=['6 nails, 6 posts', '12 nails, 12 posts'], lengths=['3 and 3.4641', '3.1058 and 3.2154'], inner='string inside', outer='rope outside', corners='corners',
+    'en': dict(floor=['the floor', '¼ of the wall'], ground=['the ground inside the rope', '¼ of the rope'], nails=['6 nails, 6 posts', 'one sixth, enlarged'], lengths=['3 and 3.4641', '30° = 180° : 6'], nail='nail', post='post', high='16 times as high', inner='string inside', outer='rope outside', corners='corners',
                pushes=['a square', 'pushed once', 'pushed three times'], length='length 4', arc='arc 0.927', angle='angle 0.927',
                steps=[('two ropes', 'too short and too long'), ('speed', 'the length of a round: π'), ('angles', 'lengths on a circle')],
-               titles=['The hut between a string inside and a rope outside, with 6 and with 12 corners', 'The floor of the hut and the ground inside the rope, both cut from the middle',
+               titles=['The hut between a string inside and a rope outside with 6 corners, and one sixth of it enlarged', 'The floor of the hut and the ground inside the rope, both cut from the middle',
                        'The two lengths for 6, 12, 24, 48 and 96 corners',
                        'A rope in steps comes close to the wall and stays 4 long', 'The angle between two arrows is the length of an arc', 'The road of the section']),
-    'vi': dict(floor=['nền nhà', '¼ độ dài tường'], ground=['phần đất trong sợi dây', '¼ độ dài dây'], nails=['6 đinh, 6 cọc', '12 đinh, 12 cọc'], lengths=['3 và 3,4641', '3,1058 và 3,2154'], inner='dây trong', outer='dây ngoài', corners='góc',
+    'vi': dict(floor=['nền nhà', '¼ độ dài tường'], ground=['phần đất trong sợi dây', '¼ độ dài dây'], nails=['6 đinh, 6 cọc', 'một phần sáu, phóng to'], lengths=['3 và 3,4641', '30° = 180° : 6'], nail='đinh', post='cọc', high='kéo cao gấp 16 lần', inner='dây trong', outer='dây ngoài', corners='góc',
                pushes=['hình vuông', 'ấn một lượt', 'ấn ba lượt'], length='dài 4', arc='cung 0,927', angle='góc 0,927',
                steps=[('hai sợi dây', 'quá ngắn và quá dài'), ('tốc độ', 'độ dài một vòng: π'), ('góc', 'độ dài trên đường tròn')],
-               titles=['Ngôi nhà giữa sợi dây trong và sợi dây ngoài, với 6 góc và 12 góc', 'Nền nhà và phần đất trong sợi dây, cùng cắt từ tâm',
+               titles=['Ngôi nhà giữa sợi dây trong và sợi dây ngoài có 6 góc, và một phần sáu của nó phóng to', 'Nền nhà và phần đất trong sợi dây, cùng cắt từ tâm',
                        'Hai độ dài với 6, 12, 24, 48 và 96 góc',
                        'Sợi dây bậc thang sát dần vào tường mà vẫn dài 4', 'Góc giữa hai mũi tên là độ dài một cung', 'Con đường của bài']),
 }
@@ -27,22 +27,44 @@ def wall(s, p, width=5):
 def ropes(t, num):
     s = Sheet(700, 395)
     u = 265
-    for n, x0, name, both_lengths in zip((6, 12), (175, 525), t['nails'], t['lengths'], strict=True):
-        p = Plane(x0, 165, u)
-        wall(s, p)
-        nails = [p(cos(2 * pi * k / n) / 2, sin(2 * pi * k / n) / 2) for k in range(n)]
-        far = .5 / cos(pi / n)
-        posts = [p(far * cos((2 * k + 1) * pi / n), far * sin((2 * k + 1) * pi / n)) for k in range(n)]
-        for dots, colour, r, dash in ((nails, BLUE, 5, '7 4'), (posts, ORANGE, 6, '')):
-            for a, b in zip(dots, dots[1:] + dots[:1], strict=True):
-                s.line(*a, *b, colour, 3, dash)
-            for a in dots:
-                s.dot(*a, colour, r)
-        s.dot(*p(0, 0), GREY, 4)
-        if n == 6:
-            s.line(*p(0, 0), *nails[0], GREY, 1.3, '4 4')
-            s.line(*p(0, 0), *nails[1], GREY, 1.3, '4 4')
-            s.text(p(0, 0)[0] + 24, p(0, 0)[1] - 10, '60°', at='start', size=15)
+    n, far = 6, .5 / cos(pi / 6)
+    p = Plane(175, 165, u)
+    wall(s, p)
+    nails = [p(cos(2 * pi * k / n) / 2, sin(2 * pi * k / n) / 2) for k in range(n)]
+    posts = [p(far * cos((2 * k + 1) * pi / n), far * sin((2 * k + 1) * pi / n)) for k in range(n)]
+    for dots, colour, r, dash in ((nails, BLUE, 5, '7 4'), (posts, ORANGE, 6, '')):
+        for a, b in zip(dots, dots[1:] + dots[:1], strict=True):
+            s.line(*a, *b, colour, 3, dash)
+        for a in dots:
+            s.dot(*a, colour, r)
+    s.dot(*p(0, 0), GREY, 4)
+    for a in nails[:2]:
+        s.line(*p(0, 0), *a, GREY, 1.3, '4 4')
+    s.text(p(0, 0)[0] + 24, p(0, 0)[1] - 10, '60°', at='start', size=15)
+    # one of the six parts, turned upright: the post stands above the middle, the nails 30 degrees to both sides
+    q = Plane(525, 315, 470)
+    middle, post, half = q(0, 0), q(0, far), q(0, cos(pi / 6) / 2)
+    left, right = (q(side * .25, cos(pi / 6) / 2) for side in (-1, 1))
+    s.poly([middle, half, right], SAND, 'none', 0, closed=True)
+    for a in (left, right, post):
+        s.line(*middle, *a, GREY, 1.3, '4 4')
+    s.curve([q(sin(k * pi / 180) / 2, cos(k * pi / 180) / 2) for k in range(-30, 31)], GREY, 5)
+    s.line(*left, *right, BLUE, 3, '7 4')
+    s.line(*left, *post, ORANGE, 3)
+    s.line(*right, *post, ORANGE, 3)
+    s.curve([(half[0], half[1] + 13), (half[0] + 13, half[1] + 13), (half[0] + 13, half[1])], GREY, 1.3)
+    s.curve([q(.13 * sin(k * pi / 60), .13 * cos(k * pi / 60)) for k in range(11)], INK, 1.5)
+    s.text(middle[0] + 21, middle[1] - 72, '30°', size=15)
+    s.text((middle[0] + left[0]) / 2 - 10, (middle[1] + left[1]) / 2, '½', at='end', size=18)
+    s.text((half[0] + right[0]) / 2, half[1] + 32, '½ sin 30°', BLUE, size=15, bold=True)
+    s.text((post[0] + right[0]) / 2 + 12, (post[1] + right[1]) / 2 - 6, '½ tan 30°', ORANGE, 'start', 15, True)
+    s.text(left[0] - 10, left[1] + 5, t['nail'], at='end', size=15)
+    s.text(post[0] - 12, post[1] - 4, t['post'], at='end', size=15)
+    for a in (left, right):
+        s.dot(*a, BLUE, 6)
+    s.dot(*post, ORANGE, 7)
+    s.dot(*middle, GREY, 4)
+    for x0, name, both_lengths in zip((175, 525), t['nails'], t['lengths'], strict=True):
         s.text(x0, 350, name, bold=True)
         s.text(x0, 376, both_lengths, size=15)
     return s
@@ -71,24 +93,26 @@ def cake(t, num):
 
 
 def closing(t, num):
-    s = Sheet(700, 330)
-    low, high = 2.95, 3.5
-    y = lambda v: 285 - (v - low) / (high - low) * 250
-    for v in (3, 3.1, 3.2, 3.3, 3.4, 3.5):
-        s.line(85, y(v), 560, y(v), PALE, 1)
-        s.text(75, y(v) + 5, num(v, 1), at='end', size=15)
-    s.line(85, y(pi), 560, y(pi), INK, 1.8, '7 5')
-    s.text(572, y(pi) + 6, 'π', at='start', size=20, bold=True)
-    places = [130 + 95 * k for k in range(5)]
-    for f, colour in ((outside, ORANGE), (inside, BLUE)):
-        s.curve([(x, y(f(n))) for x, n in zip(places, CORNERS, strict=True)], colour, 2)
-        for x, n in zip(places, CORNERS, strict=True):
-            s.dot(x, y(f(n)), colour, 6)
-    s.text(150, y(outside(6)) + 2, t['outer'], at='start', bold=True)
-    s.text(155, y(inside(6)) + 8, t['inner'], at='start', bold=True)
-    for x, n in zip(places, CORNERS, strict=True):
-        s.text(x, 314, n, size=15)
-    s.text(572, 314, t['corners'], at='start', size=15)
+    s = Sheet(700, 365)
+    for x0, low, size, ticks, digits, many in ((65, 2.95, .55, (3, 3.1, 3.2, 3.3, 3.4, 3.5), 1, CORNERS[:3]), (420, 3.13, .55 / 16, (3.13, 3.14, 3.15, 3.16), 2, CORNERS[2:])):
+        y = lambda v, low=low, size=size: 285 - (v - low) / size * 250
+        for v in ticks:
+            s.line(x0, y(v), x0 + 235, y(v), PALE, 1)
+            s.text(x0 - 9, y(v) + 5, num(v, digits), at='end', size=15)
+        s.line(x0, y(pi), x0 + 235, y(pi), INK, 1.8, '7 5')
+        s.text(x0 + 243, y(pi) + 6, 'π', at='start', size=20, bold=True)
+        places = [x0 + 30 + 85 * k for k in range(3)]
+        for f, colour in ((outside, ORANGE), (inside, BLUE)):
+            s.curve([(x, y(f(n))) for x, n in zip(places, many, strict=True)], colour, 2)
+            for x, n in zip(places, many, strict=True):
+                s.dot(x, y(f(n)), colour, 6)
+        for x, n in zip(places, many, strict=True):
+            s.text(x, 314, n, size=15)
+        s.text(x0 + 117, 341, t['corners'], size=15)
+        if low < 3:
+            s.text(places[0] + 16, y(outside(6)) + 2, t['outer'], at='start', bold=True)
+            s.text(places[0] + 14, y(inside(6)) + 18, t['inner'], at='start', bold=True)
+    s.text(537, 22, t['high'], size=15, bold=True)
     return s
 
 

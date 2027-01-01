@@ -5,9 +5,9 @@ quote: "Tôi thích nhà tròn. Chẳng ai bắt mình ra đứng góc được.
 by: "Con la Perhaps, bản dịch thoáng"
 ---
 
-Ngôi nhà gỗ tròn cạnh tháp không có lấy một góc, kể cả một góc để dựng chổi. Bác Barsev, người dắt la mà bước nào cũng bắt đầu từ chỗ mình đang đứng, hay ngủ lại trong nhà ấy. Chiếc đòn gánh của bác đặt ngang qua giữa nhà thì vừa khít từ tường này sang tường kia. Vậy hôm nay chiếc đòn gánh sẽ là thước đo của chúng ta. Ngôi nhà rộng $1$, và tường cách tâm nhà $\frac12$. Đi hết một vòng thì bức tường dài bao nhiêu?
+Ngôi nhà gỗ tròn cạnh tháp không có lấy một góc, kể cả một góc để dựng chổi. Bác Barsev, người dắt la, hay ngủ lại trong nhà ấy. Chiếc đòn gánh của bác đặt ngang qua giữa nhà thì vừa khít từ tường này sang tường kia. Vậy hôm nay chiếc đòn gánh sẽ là thước đo của chúng ta. Ngôi nhà rộng $1$, và tường cách tâm nhà $\frac12$. Đi hết một vòng thì bức tường dài bao nhiêu?
 
-Oliver chẳng cần nhìn cũng biết: ba. Một để đi sang, một để đi về, và một cho phần cong. Hai người kia quấn dây của bác Barsev quanh tường rồi lấy đòn gánh đo sợi dây. Được ba đòn và một mẩu. Bác Barsev kéo mạnh hơn, mẩu ấy ngắn lại. Perhaps, con la của bác, dựa lưng vào dây, mẩu ấy lại dài ra. Dây quấn quanh đường cong thì co giãn, mà con số thì không nên co giãn. Alice nhớ đến bài 3.2: phải đo bằng những đoạn thẳng.
+Oliver chẳng cần nhìn cũng biết: ba. Một để đi sang, một để đi về, và một cho phần cong. Hai người kia quấn dây của bác Barsev quanh tường rồi lấy đòn gánh đo sợi dây. Được ba đòn và một mẩu. Bác Barsev kéo mạnh hơn, mẩu ấy ngắn lại. Con la Perhaps của bác dựa lưng vào dây, mẩu ấy lại dài ra. Mẩu nào mới là mẩu đúng? Sợi dây không trả lời được. Alice nhớ đến bài 3.2: phải đo bằng những đoạn thẳng.
 
 ## Sợi dây bên trong
 
@@ -15,15 +15,19 @@ Cô bé cử Oliver vào nhà với sáu cái đinh và một cuộn dây mảnh
 
 "Ba nhé!" Oliver gọi qua cửa sổ. Cậu bảo mình đã nói đúng, về sợi dây.
 
-Về bức tường thì cậu sai. Mỗi đoạn dây là một lối đi tắt, còn bức tường thì đi vòng. Cho nên tường dài hơn $3$. Khi có $n$ cái đinh, ta cắt đôi mỗi tam giác để có góc vuông. Nửa đoạn dây khi ấy là $\frac12\sin\frac{180^\circ}n$, và cả sợi dây dài $n\cdot\sin\frac{180^\circ}n$.
+Về bức tường thì cậu sai. Mỗi đoạn dây là một lối đi tắt, còn bức tường thì đi vòng. Cho nên tường dài hơn $3$.
+
+Muốn dùng nhiều đinh hơn thì phải xét nửa tam giác. Hình 1 vẽ nó ở bên phải. Một đường kẻ từ tâm nhà cắt đôi một trong sáu tam giác, và mỗi nửa có một góc vuông. Góc ở tâm của nửa ấy là $30^\circ$, cạnh huyền là $\frac12$. Nửa đoạn dây vì thế dài $\frac12\sin30^\circ=\frac14$. Với $n$ cái đinh, góc ở tâm là $360^\circ:n$, và một nửa góc ấy là $\frac{180^\circ}n$. Khi đó nửa đoạn dây dài $\frac12\sin\frac{180^\circ}n$. Sợi dây có $2n$ nửa đoạn như vậy, nên cả sợi dài $n\cdot\sin\frac{180^\circ}n$.
 
 ## Sợi dây bên ngoài
 
-Bây giờ cần một sợi dây chắc chắn quá dài. Bác Barsev đóng sáu cái cọc xuống đất quanh nhà, sao cho sợi dây kéo căng từ cọc này sang cọc kia vừa chạm vào tường ở chính giữa mỗi đoạn. Từ tâm nhà đến chỗ chạm là $\frac12$, và từ chỗ chạm đi sang bên đến cái cọc là $\frac12\tan30^\circ$. Một đoạn vì thế dài $\tan30^\circ\approx0{,}5774$, và sáu đoạn dài $3{,}4641$.
+Bây giờ cần một sợi dây chắc chắn quá dài. Bác Barsev đóng sáu cái cọc xuống đất quanh nhà, sao cho sợi dây kéo căng từ cọc này sang cọc kia vừa chạm vào tường ở chính giữa mỗi đoạn. Từ tâm nhà đến chỗ chạm là $\frac12$, và từ chỗ chạm men theo dây đến cọc là $\frac12\tan30^\circ$. Một đoạn vì thế dài $\tan30^\circ\approx0{,}5774$, và sáu đoạn dài $3{,}4641$.
 
-![Hình 1. Ngôi nhà nhìn từ trên. Bên trong, sợi dây qua sáu cái đinh cắt bỏ những chỗ cong. Bên ngoài, sợi dây quanh sáu cái cọc chạm tường sáu lần.](figs/01-vi.svg)
+![Hình 1. Bên trái là ngôi nhà nhìn từ trên, với sợi dây qua sáu cái đinh và sợi dây quanh sáu cái cọc. Bên phải là một phần sáu của nó, phóng to. Nửa đoạn dây trong và nửa đoạn dây ngoài ứng với cùng một góc 30°.](figs/01-vi.svg)
 
-Sợi dây ngoài có thật sự dài hơn không? Nói "vì nó ở ngoài" thì chưa phải lý do, bởi một bức tường gấp khúc nhiều có thể dài hơn cả hàng rào bao quanh nó. Nhưng hãy nhìn xuống nền. Cắt nền nhà thành những lát thật mỏng như cắt bánh. Mỗi lát gần như một tam giác có đáy nằm trên tường và chiều cao $\frac12$, cắt càng mỏng thì sai lệch càng mất dần. Diện tích nền nhà vì vậy bằng $\frac14$ độ dài bức tường. Phần đất bên trong sợi dây gồm sáu tam giác cũng có chiều cao $\frac12$, nên diện tích của nó bằng đúng $\frac14$ độ dài sợi dây. Nền nhà nằm trong phần đất ấy và không lấp kín nó. Cho nên bức tường ngắn hơn sợi dây.
+Sợi dây ngoài có thật sự dài hơn không? Nói "vì dây ở ngoài" thì chưa đủ, bởi một bức tường gấp khúc nhiều có thể dài hơn cả hàng rào bao quanh nó. Nhưng hãy nhìn xuống nền. Sợi dây của Oliver cắt nền nhà thành những tam giác, như cắt bánh. Gộp lại, chúng có diện tích bằng $\frac12$ nhân chiều cao nhân độ dài sợi dây. Bây giờ cứ thêm đinh mãi. Độ dài sợi dây tiến tới độ dài bức tường, vì bài 3.2 gọi đúng cái đó là độ dài. Chiều cao tiến tới $\frac12$. Dải nền giữa dây và tường mỏng đến đâu cũng được, nên các tam giác lấp dần hết nền nhà. Vì vậy diện tích nền nhà bằng $\frac12\cdot\frac12=\frac14$ lần độ dài bức tường.
+
+Phần đất bên trong sợi dây ngoài gồm sáu tam giác có chiều cao $\frac12$. Diện tích của nó vì thế bằng $\frac14$ lần độ dài sợi dây ấy. Nền nhà nằm trong phần đất này và không lấp kín nó. Cho nên bức tường ngắn hơn sợi dây ngoài.
 
 ![Hình 2. Bên trái là nền nhà cắt thành lát, mỗi lát gần như một tam giác cao 1/2. Bên phải là phần đất trong sợi dây, gồm sáu tam giác thật sự, cũng cao 1/2.](figs/02-vi.svg)
 
@@ -31,11 +35,11 @@ Thế là bức tường bị kẹp giữa $3$ và $3{,}4641$. Oliver cũng bị
 
 ## Gấp đôi số cọc
 
-Cậu hỏi chuyện này còn lâu không. "Đến khi hai sợi dây bằng nhau," bác Barsev đáp, và câu ấy không tử tế cho lắm. Họ dùng mười hai cái đinh và mười hai cái cọc. Lần này cần $\sin15^\circ$ và $\tan15^\circ$, mà không ai mang theo. Nhưng có một quy tắc tính hai độ dài mới từ hai độ dài cũ, và chỉ cần một phép căn bậc hai. Gọi $I$ là độ dài dây trong và $O$ là độ dài dây ngoài.
+Cậu hỏi chuyện này còn lâu không. "Đến khi hai sợi dây bằng nhau," bác Barsev đáp, nghe chẳng an ủi chút nào. Họ dùng mười hai cái đinh và mười hai cái cọc. Lần này cần $\sin15^\circ$ và $\tan15^\circ$, mà không ai mang theo. Nhưng có một quy tắc tính hai độ dài mới từ hai độ dài cũ, và chỉ cần một phép căn bậc hai. Gọi $a_n$ là độ dài dây trong khi có $n$ cái đinh, $b_n$ là độ dài dây ngoài khi có $n$ cái cọc.
 
-$$O_{\text{new}}=\frac{2\cdot I\cdot O}{I+O},\qquad I_{\text{new}}=\sqrt{I\cdot O_{\text{new}}}.$$
+$$b_{2n}=\frac{2\cdot a_n\cdot b_n}{a_n+b_n},\qquad a_{2n}=\sqrt{a_n\cdot b_{2n}}.$$
 
-(Chữ nhỏ "new" đánh dấu độ dài mới.) Quy tắc này lấy từ công thức góc chia đôi, và ở đây ta tạm tin nó. Với sáu góc, ta đã có $3$ và $3{,}4641$. Với mười hai góc, dây ngoài là $\frac{2\cdot3\cdot3{,}4641}{6{,}4641}\approx3{,}2154$, và dây trong là $\sqrt{3\cdot3{,}2154}\approx3{,}1058$. Họ cứ làm tiếp như vậy, Oliver lo dây trong, bác Barsev lo dây ngoài.
+Quy tắc này lấy từ công thức góc chia đôi, và ở đây ta tạm tin nó. Với sáu góc, ta đã có $a_6=3$ và $b_6\approx3{,}4641$. Với mười hai góc, dây ngoài là $\frac{2\cdot3\cdot3{,}4641}{6{,}4641}\approx3{,}2154$, và dây trong là $\sqrt{3\cdot3{,}2154}\approx3{,}1058$. Họ cứ làm tiếp như vậy, Oliver lo dây trong, bác Barsev lo dây ngoài.
 
 | Số góc | Dây trong | Dây ngoài | Khoảng hở |
 |---:|---:|---:|---:|
@@ -45,9 +49,9 @@ $$O_{\text{new}}=\frac{2\cdot I\cdot O}{I+O},\qquad I_{\text{new}}=\sqrt{I\cdot 
 | 48 | 3,1394 | 3,1461 | 0,0067 |
 | 96 | 3,1410 | 3,1427 | 0,0017 |
 
-![Hình 3. Hai độ dài ứng với mỗi số góc. Từ dưới lên và từ trên xuống, chúng khép dần về một con số.](figs/03-vi.svg)
+![Hình 3. Hai độ dài ứng với mỗi số góc. Bên phải cũng là chúng, từ 24 góc trở đi, kéo cao gấp 16 lần. Từ dưới lên và từ trên xuống, chúng khép dần về một con số.](figs/03-vi.svg)
 
-Mỗi lần gấp đôi, khoảng hở chỉ còn khoảng một phần tư. Hai sợi dây không bao giờ bằng nhau, có một nghìn góc cũng không, vì dây trong lúc nào cũng cắt đi một chút, còn dây ngoài lúc nào cũng thò ra một chút. Nhưng chỉ có một con số đứng lọt giữa tất cả các cặp ấy. Nó được gọi là $\pi$, và bắt đầu bằng $3{,}14159$. Đó là độ dài của bức tường. Oliver được phép chui qua dưới dây để ra ngoài.
+Mỗi lần gấp đôi, khoảng hở chỉ còn khoảng một phần tư. Hai sợi dây không bao giờ bằng nhau, có một nghìn góc cũng không, vì dây trong lúc nào cũng cắt đi một chút, còn dây ngoài lúc nào cũng thò ra một chút. Nhưng chỉ có một con số đứng lọt giữa tất cả các cặp ấy. Đó là độ dài của bức tường, và nó được gọi là $\pi$. Gấp đôi thêm bốn lần nữa, đến $1536$ góc, thì cả hai độ dài đều bắt đầu bằng $3{,}14159$, nên $\pi$ cũng bắt đầu như thế. Chẳng ai phải đóng $1536$ cái đinh, chỉ cần tính theo quy tắc. Oliver được phép chui qua dưới dây để ra ngoài.
 
 ::: {.verse}
 **Hai sợi dây**
@@ -55,12 +59,12 @@ Mỗi lần gấp đôi, khoảng hở chỉ còn khoảng một phần tư. Hai
 | Dây trong đi tắt mọi bề,
 |     Tường cong bao chỗ, chẳng hề đi theo.
 | Dây ngoài sáu cọc vòng vèo,
-|     Ôm thừa một chút, vẫn treo ngoài tường.
+|     Đi thừa ở góc, vì neo ngoài tường.
 |
 | Thêm đinh, thêm cọc bốn phương,
-|     Bên trong nhích tới, bên nhường lui ra.
-| Giữa hai sợi ấy, tường nhà,
-|     Chỉ còn một số lọt qua khe này.
+|     Dây trong dài nữa, ngoài nhường ngắn đi.
+| Giữa hai sợi, lọt được gì?
+|     Chỉ duy một số, tên thì gọi pi.
 :::
 
 ## Sợi dây bậc thang
@@ -69,13 +73,13 @@ Ra đến ngoài, Oliver có một ý của riêng mình. Cậu căng dây thàn
 
 ![Hình 4. Sợi dây dài 4, lúc chưa ấn, sau một lượt ấn và sau ba lượt. Nó sát tường đến đâu cũng được, mà độ dài vẫn là 4.](figs/04-vi.svg)
 
-Cuối cùng sợi dây nằm sát tường đến nỗi một tờ giấy cũng không lách vào được. Vậy bức tường dài $4$ chăng? Alice nhìn vào một đoạn dây duy nhất. Nó chạy theo hướng bắc nam, hoặc theo hướng đông tây, mà bức tường thì hầu như chẳng ở đâu chạy theo hướng ấy. Ở gần thôi chưa đủ. Sợi dây chỉ cho biết độ dài nếu các đoạn của nó cũng theo sát hướng của tường. Với $96$ cái cọc, không đoạn nào lệch hướng so với tường quá $180^\circ:96\approx1{,}9^\circ$. Ở dây bậc thang, một đoạn đi lên phía bắc thì đoạn kế tiếp đi sang phía tây, và ít nhất một trong hai đoạn lệch từ $45^\circ$ trở lên, dù bậc có nhỏ đến đâu.
+Cuối cùng sợi dây nằm sát tường đến nỗi một tờ giấy cũng không lách vào được. Vậy bức tường dài $4$ chăng? Alice nhìn vào một đoạn dây duy nhất. Nó chạy theo hướng bắc nam, hoặc theo hướng đông tây, mà bức tường thì hầu như chẳng ở đâu chạy theo hướng ấy. Sợi dây chỉ cho biết độ dài nếu các đoạn của nó cũng theo sát hướng của tường. Với $96$ cái cọc, không đoạn nào lệch hướng so với tường quá $180^\circ:96\approx1{,}9^\circ$. Ở dây bậc thang, một đoạn đi lên phía bắc thì đoạn kế tiếp đi sang phía tây, và ít nhất một trong hai đoạn lệch từ $45^\circ$ trở lên, dù bậc có nhỏ đến đâu. So với chính đoạn dây, chỗ sai vì thế vẫn lớn như cũ, và những chỗ sai nhỏ cộng lại thành $4-3{,}14159\approx0{,}86$.
 
 ## Đi bộ một vòng
 
-Có một cách chẳng cần dây, và lại là cách của bài 3.2: cộng tốc độ lại. Perhaps đi dọc theo tường với đồng hồ $t$, và lúc $t$ cô la ở $(\frac12\cos t;\ \frac12\sin t)$. Vận tốc là $(-\frac12\sin t;\ \frac12\cos t)$, và độ dài của nó lúc nào cũng là $\frac12$, vì $\sin^2t+\cos^2t=1$. Ở N1 Chương 16 ta đã thấy đồng hồ này cần đúng $2\pi$ để đi hết một vòng. Bức tường vì thế dài $\frac12\cdot2\pi=\pi$.
+Có một cách chẳng cần dây, và lại là cách của bài 3.2: cộng tốc độ lại. Con la đi dọc theo tường với đồng hồ $t$, và lúc $t$ nó ở $(\frac12\cos t;\ \frac12\sin t)$. Vận tốc là $(-\frac12\sin t;\ \frac12\cos t)$, và độ dài của nó lúc nào cũng là $\frac12$, vì $\sin^2t+\cos^2t=1$. Ở N1 Chương 16 ta đã thấy đồng hồ này cần đúng $2\pi$ để đi hết một vòng. Bức tường vì thế dài $\frac12\cdot2\pi=\pi$.
 
-Câu này không lặp lại câu trước đâu. Ở N1, số $\pi$ chẳng dính dáng gì đến nhà gỗ. Sin và cosin ở đó là những tổng vô hạn, và $\pi$ là hai lần số dương đầu tiên làm cho cosin bằng $0$. Đến bây giờ ta mới biết con số ấy và con số nằm giữa hai sợi dây là một.
+Đây không phải chuyện cũ nói lại. Ở N1, số $\pi$ chẳng dính dáng gì đến nhà gỗ. Cosin ở đó là một tổng vô hạn, $\cos t=1-\frac{t^2}2+\frac{t^4}{24}-\dots$, và $\pi$ là hai lần số dương đầu tiên làm cho tổng ấy bằng $0$. Đến bây giờ ta mới biết con số ấy và con số nằm giữa hai sợi dây là một.
 
 ## Góc là một độ dài
 
@@ -95,11 +99,11 @@ Còn trên đường tròn bán kính $r$? Ở đó ai cũng đi nhanh gấp $r$
 
 ![Hình 6. Hai sợi dây kẹp lấy bức tường, tốc độ cho biết độ dài chính xác, rồi góc cũng hóa thành độ dài.](figs/06-vi.svg)
 
-Bác Barsev treo cuộn dây lên yên và vác đòn gánh lên vai. "Tường tròn hay ở chỗ đó," bác nói. "Cứ rẽ hoài, rẽ đủ một vòng là về tới nhà." Oliver ngẫm nghĩ. Cậu đã đi nhiều con đường phải rẽ rất nhiều mà chẳng về đến nhà. Giả sử có người đưa cho bạn một con đường đã cắt thành từng đoạn, đoạn thì thẳng, đoạn thì cong. Nhìn các đoạn ấy, bạn có biết được con đường có dẫn về nhà không?
+Bác Barsev treo cuộn dây lên yên và vác đòn gánh lên vai. "Tường tròn hay ở chỗ đó," bác nói. "Cứ rẽ mãi, rẽ đủ một vòng là về tới nhà." Oliver ngẫm nghĩ. Cậu đã đi nhiều con đường phải rẽ rất nhiều mà chẳng về đến nhà. Giả sử có người đưa cho bạn một con đường đã cắt thành từng đoạn, đoạn thì thẳng, đoạn thì cong. Nhìn các đoạn ấy, bạn có biết được con đường có dẫn về nhà không?
 
 ## Bí mật toán học
 
-> **Độ dài của một cung.** Với $0\le\theta\le2\pi$, cung $(\cos t,\ \sin t)$, $0\le t\le\theta$, có độ dài $\theta$. Vì thế đường tròn bán kính $1$ dài $2\pi$, trong đó $\pi$ là hai lần số dương đầu tiên làm cho cosin bằng $0$.
+> **Độ dài của một cung.** Với $0\le\theta\le2\pi$, cung $(\cos t;\ \sin t)$, $0\le t\le\theta$, có độ dài $\theta$. Vì thế đường tròn bán kính $1$ dài $2\pi$, trong đó $\pi$ là hai lần số dương đầu tiên làm cho cosin bằng $0$.
 >
 > **Đường tròn bán kính $r$.** Cung ứng với góc $\theta$ dài $r\theta$, cả đường tròn dài $2\pi r$. Chia cho đường kính $2r$ thì được $\pi$, với mọi đường tròn.
 >
@@ -118,7 +122,7 @@ Cách đọc các ký hiệu: $\theta$ là chữ cái Hy Lạp theta, ở đây 
 | Dây trong | Đi tắt qua mỗi chỗ cong | Có một số chắc chắn quá nhỏ |
 | Dây ngoài | Chạm tường ở giữa mỗi đoạn | Có một số chắc chắn quá lớn |
 | Gấp đôi | Khoảng hở còn chừng một phần tư | Biết con số chính xác đến đâu |
-| Dây bậc thang | Ở gần, nhưng sai hướng | Đừng chỉ tin vào chuyện ở gần |
+| Dây bậc thang | Sát tường, nhưng sai hướng | So hướng trước khi so độ dài |
 | Đi với tốc độ $1$ | Đồng hồ chỉ số mét | Đo góc như đo độ dài |
 | $2\pi r$ | Nhanh gấp $r$ lần, trong cùng thời gian | Đo mọi đường tròn |
 

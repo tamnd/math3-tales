@@ -47,6 +47,13 @@ if __name__ == '__main__':
         assert isclose(i, inside(n)) and isclose(o, outside(n)) and i < pi < o
         i, o = doubled(i, o)
     assert round(2 * 3 * 3.4641 / 6.4641, 4) == 3.2154 and round(sqrt(3 * 3.2154), 4) == 3.1058
+    # four more doublings after 96: with 1536 corners both lengths begin with 3.14159, with 768 not yet
+    begin = lambda n: [f'{v:.9f}'[:7] for v in (inside(n), outside(n))]
+    assert 96 * 2**4 == 1536 and begin(1536) == ['3.14159'] * 2 and begin(768) != ['3.14159'] * 2
+    # the triangles over the string: half the height times the string, and this comes to the floor
+    triangles = lambda n: n * sin(2 * pi / n) / 8
+    assert all(isclose(triangles(n), cos(pi / n) / 2 * inside(n) / 2) for n in CORNERS) and isclose(triangles(10**6), pi / 4)
+    assert isclose(sin(radians(30)) / 2, 1 / 4) and round(4 - 3.14159, 2) == .86
     assert round(tan(radians(30)), 4) == .5774
     assert F(223, 71) == 3 + F(10, 71) and F(223, 71) < inside(96) and outside(96) < F(22, 7)
     assert round(223 / 71, 4) == 3.1408 and round(22 / 7, 4) == 3.1429
