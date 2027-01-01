@@ -36,7 +36,7 @@ Oliver's sum is right for each step alone. What lies on a step does lose a tenth
 | 35 | $0.97$ | $0.03$ |
 | 50 | $0.29$ | $0.01$ |
 
-Numbers with two digits after the point are rounded from the third line on. The noise grows up to nine beats, stays for one beat where it is, and then goes down. Only after 35 beats is it quieter than it was at the first. So the guarantee and the neighbour are both right. There will be silence. It takes its time, and before that it gets worse.
+Numbers with two digits after the point are rounded from the third line on. The noise grows up to nine beats, stays for one beat where it is, and then goes down. Only after 35 beats is it quieter than it was at the first. So the guarantee and the neighbour are both right. There will be silence, but first it gets worse.
 
 ![Figure 2. The noise on step 1, beat by beat. It rises to almost four times the first value. After 35 beats it is below the dashed line, at which it began.](figs/02-en.svg)
 
@@ -63,13 +63,13 @@ For $m=1$ that is $1.8$. For $m=9$ it is $0.9\cdot\frac{10}{9}=1$, and this is w
 
 | One beat: one. I turned to sleep.
 | Nine beats: nearly four.
-| Then I tried with counting sheep,
+| Then I started counting sheep,
 | And I heard them snore.
 |
-| Thirty-five: below the one.
+| Thirty-five: the worst is done.
 | Fifty: hardly there.
-| Now that all the noise is gone,
-| I can hear the stair.
+| Ninety: not a sound, not one.
+| Now I miss the stair.
 :::
 
 ## More steps, more noise
@@ -80,13 +80,13 @@ Let us see first. On three steps the $1$ must fall twice before it is on step 1.
 
 ![Figure 4. The noise with two steps (blue) and with three steps (orange), both with the number 0.9. Both end in silence.](figs/04-en.svg)
 
-For each block the same count holds. If something is to move up in the plate by $j$ places, it must fall $j$ times, and one chooses $j$ beats out of $m$. So with any number $\lambda$ in place of $0.9$:
+For each block the same count holds. The entry $j$ places to the right of the diagonal tells how much comes down from a step to the one that lies $j$ steps lower. For that the push must fall $j$ times, and one chooses $j$ beats out of $m$. So with any number $\lambda$ in place of $0.9$:
 
 $$J_3(\lambda)^m=\begin{pmatrix}\lambda^m&m\lambda^{m-1}&\binom m2\lambda^{m-2}\\0&\lambda^m&m\lambda^{m-1}\\0&0&\lambda^m\end{pmatrix}$$
 
 If $m$ is smaller than $j$, there is no way to choose, and the entry is $0$.
 
-Now we can judge a whole machine, whatever basis it is written in. Its Jordan form is a set of stairs, and each stair goes its own way. If all eigenvalues have $|\lambda|<1$, then the powers of $\lambda$ win on each stair, as they did for $0.9$: $m$, or $\binom m2$, or any other such count grows by a factor that comes as near to $1$ as you like. So everything goes to $0$. In A1, Chapter 9, this could only be shown for machines with a whole basis of eigenvectors. With the stairs it holds for all.
+Now we can judge a whole machine, whatever basis it is written in. Its Jordan form is a set of stairs, and each stair goes its own way. If all eigenvalues have $|\lambda|<1$, then the powers of $\lambda$ win on each stair, as they did for $0.9$. The counts $m$ and $\binom m2$ and all the others grow, but more and more slowly for their size. From beat 100 to beat 101 the number $m$ gains only a hundredth, and the power of $0.9$ still loses a tenth. So everything goes to $0$. In A1, Chapter 9, this could only be shown for machines with a whole basis of eigenvectors. With the stairs it holds for all.
 
 And if one eigenvalue has $|\lambda|\geq1$? Then its eigenvector is multiplied by $\lambda$ at each beat and does not go to $0$.
 
@@ -94,21 +94,21 @@ And if one eigenvalue has $|\lambda|\geq1$? Then its eigenvector is multiplied b
 
 Between silence and uproar there is the number $1$. Here it is not enough to know the eigenvalue. A single step with the number $1$ keeps what it has, for ever. On a stair with two steps the corner is $m\cdot1^{m-1}=m$, so it shows $1,2,3,4$ and never stops growing. For $-1$ it is $1,-2,3,-4$.
 
-| Size of $\lambda$ | Single step | Stair with two or more steps |
+| $\lvert\lambda\rvert$ | Single step | Stair with two or more steps |
 |---|---|---|
 | less than $1$ | goes to $0$, less at each beat | goes to $0$, but it can grow first |
 | exactly $1$ | keeps its size | grows without end |
 | more than $1$ | grows without end | grows without end |
 
+The table is for a push that fills the top step. If a stair with the number $1$ has something only on its lowest step, nothing falls, and nothing grows.
+
 ![Figure 5. Two stairs with the number 1, each with a 1 on its top step at the start. Above, a single step: it keeps its 1. Below, a stair with two steps: step 1 gets one more at each beat.](figs/05-en.svg)
 
 The neighbour asked what the stair with the number $1$ costs. He wanted to be sure that he would never get it.
 
-Some machines do not beat but run without a break, like the professor's old clock in A1, Chapter 9. There one does not count beats but measures the time $t$, and in place of the powers stands the matrix exponential $e^{tJ}$. The picture stays the same. The corner of a stair with two steps is then $t\,e^{\lambda t}$. For $\lambda=-0.1$ it rises until $t=10$, where it is about $3.68$, and then falls to $0$. For silence one now needs that the real part of each $\lambda$ is negative.
+Some machines do not beat but run without a break, like the professor's old clock in A1, Chapter 9. There one does not count beats but measures the time $t$, and in place of the powers stands the matrix exponential $e^{tJ}$. Again a push must fall once to come from step 2 to step 1. It can do so at any moment between $0$ and $t$, and these moments fill the length $t$. Before the fall and after it the push shrinks in the same way, and together that is the factor $e^{\lambda t}$. So the corner is $t\,e^{\lambda t}$. For $\lambda=-0.1$ it rises until $t=10$, where it is about $3.68$, and then falls to $0$. For silence one now needs that the real part of each $\lambda$ is negative.
 
-And a real machine whose eigenvalues are not real, one that turns while it shrinks? It has stairs too. In place of the number there stands on each step a small plate with two rows that turns and stretches, and in place of each $1$ above the diagonal stands the unit plate. This is called the **real Jordan form**.
-
-Edmund took the guarantee out of its frame. He crossed nothing out. He only wrote two words in front of the last sentence, "In the end", and then, because he is honest, he wrapped up the stair carpet of the Thursday show and sent it down with it. It went by post and arrived two weeks later, on the roof.
+Edmund took the guarantee out of its frame. He crossed nothing out. He only wrote three words in front of the last sentence, "In the end", and then, because he is honest, he wrapped up the stair carpet of the Thursday show and sent it down with it. It went by post and arrived two weeks later, on the roof.
 
 ## The road so far
 
@@ -127,6 +127,8 @@ That was the last stair in the catalogue. Alice took one of them home with her, 
 > **Without beats.** The entry of $e^{tJ_k(\lambda)}$ that lies $j$ places to the right of the diagonal is $e^{\lambda t}\,t^j/j!$. We have $e^{tA}\to0$ for large $t$ if and only if each complex eigenvalue has a negative real part.
 
 $\binom mj$ is the number of ways to choose $j$ beats out of $m$. The arrow in $A^m\to0$ says that each entry comes as near to $0$ as you like and stays there. Bounded means that no entry ever goes beyond some fixed size. $j!$ is the product $1\cdot2\cdots j$, and $0!$ is $1$. The change of basis, $A^m=SJ^mS^{-1}$, only mixes the entries of $J^m$ with fixed numbers, so it does not alter what goes to $0$ or stays bounded.
+
+A real matrix can have eigenvalues that are not real. The quarter turn $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ has $i$ and $-i$. To stay with real numbers, one puts a turn and stretch $\begin{pmatrix}a&-b\\b&a\end{pmatrix}$ on each step for the pair $a+bi$ and $a-bi$, and the unit matrix with two rows in place of each $1$ above the diagonal. This is the **real Jordan form**.
 
 ## Alice's notebook
 
