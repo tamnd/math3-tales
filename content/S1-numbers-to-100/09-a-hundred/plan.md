@@ -34,4 +34,4 @@ Pictures: 1 the sack (why is it lighter?), 2 the floor (say a number), 3 the loo
 
 ## 6. One Hundred Doors (`06-workshop`)
 
-Play `falling-drop`: move the drop one floor or one door, say the number first, then open the box. On paper: a cross of five boxes. Game: the hidden box, with the answers "further down", "further up", "further right", "further left". Thing to make: a hundred chart out of ten strips. Seven puzzles, four with a picture. Poem. Next door: a piece of cloth with three corners.
+Play `falling-drop`: move the drop one floor or one door, say the number first, then open the box. The goal is the pen of Flora's book, in box 64, because the whistle left that box in tale 2. On paper: a cross of five boxes. Game: the hidden box, with the answers "further down", "further up", "further right", "further left", and a smaller game up to 20 with only "more" and "less". Thing to make: a hundred chart out of ten strips, two strips a day; the grown-up cuts and draws the boxes. Seven puzzles, four with a picture. Poem. Next door: a piece of cloth with three corners.

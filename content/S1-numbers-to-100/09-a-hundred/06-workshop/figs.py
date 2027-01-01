@@ -5,7 +5,7 @@ Each puzzle is data, and the asserts compare it with the answers at the end of t
 from math import hypot
 from random import Random
 
-from landing import CREAM, DARK, INK, WOOD, rope_ring
+from landing import CREAM, DARK, INK, WOOD
 from sheet import Sheet, both
 
 WALL, WATER, DEEP, OPEN = '#f6ecd8', '#8cc4e0', '#2f6f95', '#fbdc86'
@@ -27,10 +27,17 @@ def drop(x, y, k=1.0):
             f'<circle cx="-5" cy="4" r="2" fill="{INK}"/><circle cx="5" cy="4" r="2" fill="{INK}"/><path d="M-4 11 Q0 14 4 11" fill="none" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/></g>')
 
 
-def whistle(x, y, k=1.0):
-    """The whistle of 9.2."""
-    return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M-14 -16 H40 V2 H10 A20 20 0 1 1 -14 -16 Z" fill="#f2c230"/><circle cx="-10" cy="4" r="8" fill="#fffaf0"/>'
-            f'<path d="M12 -16 V-4 H20 V-16" fill="{INK}"/><circle cx="-34" cy="-6" r="6" fill="none"/></g>')
+def pen(x, y, k=1.0):
+    """The pen of Flora's book, 78 k long. The play draws the same one."""
+    return (f'<g transform="translate({x} {y}) scale({k}) rotate(-18)" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"><path d="M-12 -9 H34 Q41 -9 41 0 Q41 9 34 9 H-12 Z" fill="#3f78b5"/><path d="M-12 -9 L-22 -6 V6 L-12 9 Z" fill="{INK}"/>'
+            '<path d="M-22 -6 L-40 0 L-22 6 Z" fill="#f2c230"/><path d="M2 -9 V9 M8 -9 V9" stroke="#f2c230" stroke-width="3"/></g>')
+
+
+def loop(s, x, y, r):
+    """The loop of red string of 9.5."""
+    knot = y - r
+    s.add(f'<g fill="none" stroke-linecap="round"><circle cx="{x}" cy="{y}" r="{r}" stroke="#fffaf0" stroke-width="8"/><circle cx="{x}" cy="{y}" r="{r}" stroke="#cf4a3c" stroke-width="5"/>'
+          f'<path d="M{x - 7} {knot} Q{x + 6} {knot} {x + 20} {knot - 15} M{x + 7} {knot} Q{x - 6} {knot} {x - 20} {knot - 15}" stroke="#cf4a3c" stroke-width="5"/></g>')
 
 
 def shoe(x, y, k, colour):
@@ -50,7 +57,7 @@ def potato(x, y, turn):
 
 
 def heap():
-    """The places of the potatoes: a grid that is pushed a little, and ten of them lie in the ring."""
+    """The places of the potatoes: a grid that is pushed a little, and ten of them lie in the loop."""
     r, (cx, cy, radius) = Random(22), RING
     out = []
     for i in range(4):
@@ -69,10 +76,10 @@ assert min(hypot(a[0] - b[0], a[1] - b[1]) for i, a in enumerate(PLACES) for b i
 
 
 TEXT = {
-    'en': dict(play='The cupboard with a hundred shut doors. Only box 26 is open, and the drop sits in it. Above the cupboard one sees the whistle and the number 64', strips='Three strips of ten boxes lie one after another: 1 to 10, 11 to 20 and 21 to 30. Below, the same three strips lie under one another',
-               cross='Five boxes in the shape of a cross. The box in the middle has the number 45, and the four boxes around it are empty', shoes='Seven pairs of shoes in seven colours', strings='Seven strings with ten buttons each, and beside them two loose buttons', potatoes='Many potatoes lie on the floor, and a ring of rope lies round some of them'),
-    'vi': dict(play='Chiếc tủ có một trăm cánh cửa đóng. Chỉ ngăn 26 mở, giọt nước ngồi trong ấy. Phía trên tủ có hình cái còi và số 64', strips='Ba dải giấy, mỗi dải mười ô, nối đuôi nhau: 1 đến 10, 11 đến 20, 21 đến 30. Bên dưới, vẫn ba dải ấy xếp dải nọ dưới dải kia',
-               cross='Năm ngăn xếp thành hình chữ thập. Ngăn ở giữa ghi số 45, bốn ngăn xung quanh còn trống', shoes='Bảy đôi giày bảy màu', strings='Bảy xâu, mỗi xâu mười chiếc cúc, bên cạnh là hai chiếc cúc rời', potatoes='Rất nhiều củ khoai tây nằm trên sàn, một vòng dây thừng nằm quanh mấy củ'),
+    'en': dict(play='The cupboard with a hundred shut doors. Only box 26 is open, and the drop sits in it. Above the cupboard one sees a pen and the number 64', strips='Strips of ten boxes lie one after another: 1 to 10, 11 to 20, and the third one goes on past the edge. Below, three strips lie under one another: 1 to 10, 11 to 20 and 21 to 30',
+               cross='Five boxes in the shape of a cross. The box in the middle has the number 45, and the four boxes around it are empty', shoes='Seven pairs of shoes in seven colours', strings='Seven strings with ten buttons each, and beside them two loose buttons', potatoes='Many potatoes lie on the floor, and a loop of red string lies round some of them'),
+    'vi': dict(play='Chiếc tủ có một trăm cánh cửa đóng. Chỉ ngăn 26 mở, giọt nước ngồi trong ấy. Phía trên tủ có hình cái bút và số 64', strips='Các dải giấy mười ô nối đuôi nhau: 1 đến 10, 11 đến 20, dải thứ ba chạy ra ngoài mép tranh. Bên dưới, ba dải xếp dải nọ dưới dải kia: 1 đến 10, 11 đến 20, 21 đến 30',
+               cross='Năm ngăn xếp thành hình chữ thập. Ngăn ở giữa ghi số 45, bốn ngăn xung quanh còn trống', shoes='Bảy đôi giày bảy màu', strings='Bảy xâu, mỗi xâu mười chiếc cúc, bên cạnh là hai chiếc cúc rời', potatoes='Rất nhiều củ khoai tây nằm trên sàn, một vòng dây đỏ nằm quanh mấy củ'),
 }
 
 
@@ -88,7 +95,7 @@ def draw(lang, t, num):
     # 1: the still picture of the play
     s = Sheet(640, 720)
     s.rect(0, 0, 640, 720, WALL)
-    s.add(whistle(285, 36, 1))
+    s.add(pen(285, 38, 1))
     s.text(372, 48, '64', size=40, bold=True)
     s.rect(13, 73, 614, 634, WOOD, DARK, 2.5, r=6)
     for n in range(1, 101):
@@ -105,8 +112,8 @@ def draw(lang, t, num):
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#fbf3e2')
     for i in range(3):
-        strip(s, 12 + 226 * i, 24, 10 * i + 1, 22.4, 13)
-    s.arrow(350, 62, 350, 106, '#c2410c', 4, head=16)
+        strip(s, 10 + 324 * i, 18, 10 * i + 1, 32, 19)
+    s.arrow(350, 62, 350, 108, '#c2410c', 4, head=16)
     for i in range(3):
         strip(s, 50, 124 + 64 * i, 10 * i + 1, 60, 27)
     s.save('02', lang, t['strips'])
@@ -147,7 +154,7 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 350, '#e9dcc0')
     for x, y, turn in PLACES:
         s.add(potato(x, y, turn))
-    rope_ring(s, RING[0], RING[1], RING[2], RING[2], 1)
+    loop(s, *RING)
     s.save('06', lang, t['potatoes'])
 
 
