@@ -5,7 +5,7 @@ quote: "The rolls are to be eaten in the order in which they were put in."
 by: "The porter, holding a torn paper bag"
 ---
 
-Two rolls fell out of the bag at breakfast, and the porter wanted to know which of them had been the first. He had numbered them at the baker's, with a pencil, on the underside. But Alice had shaken the bag to hear what was in it, and then Euclid had sat on it, and now one roll said $1$ and the other said nothing that one could read.
+Two rolls fell out of the bag at breakfast, and the porter wanted to know which of them had been the first. He had numbered them at the baker's, with a pencil, on the underside. But Alice had shaken the bag to hear what was in it, and then Euclid had sat on it, and now each roll had a grey smudge on its underside, and no number that one could read.
 
 The baker sells three kinds: plain, salt and sesame. "One salt and one sesame," said Oliver, who was nearest. The porter asked whether it might not have been one sesame and one salt. For six days this question had been worth a plus or a minus. On Sunday the whole table looked at him, and Alice passed the butter.
 
@@ -34,7 +34,11 @@ For numbers we have always done it like this. In $3\cdot5=5\cdot3$ nobody asks w
 
 $$(e_1+e_2)^2=e_1^2+2\,e_1e_2+e_2^2.$$
 
-The mixtures of all bags with $k$ rolls form a space, the **symmetric power** $S^kV$. It does for symmetric rules what the exterior power does for alternating ones. A rule is symmetric if it does not change when two places change places. Each symmetric rule with $k$ places can read the bag, and it reads it in a linear way.
+The mixtures of all bags with $k$ rolls form a space, the **symmetric power** $S^kV$. It does for symmetric rules what the exterior power does for alternating ones. A rule is symmetric if it does not change when two places change places. Here is one with two places:
+
+$$b(u,v)=u_1v_1+2\,u_1v_2+2\,u_2v_1+3\,u_2v_2.$$
+
+It gives a number to each bag with plain and salt rolls. Two plain rolls have $b(e_1,e_1)=1$, a plain and a salt one have $b(e_1,e_2)=2$ in either order, and two salt rolls have $b(e_2,e_2)=3$. A mixture is read kind by kind, so $(e_1+e_2)^2$ has the number $1+2\cdot2+3=8$. In the same way each symmetric rule with $k$ places can read the bags with $k$ rolls, and it reads them in a linear way.
 
 It is an old acquaintance. Write $x,y,z$ in place of $e_1,e_2,e_3$. Then the bag with two plain rolls and a sesame roll is $x^2z$, and a mixture of bags with three rolls is a polynomial in which each term has the degree $3$. One has multiplied in the symmetric power since one could multiply $x$ by $y$.
 
@@ -61,7 +65,7 @@ The rack of Tuesday ended at the full box. The bags never end, because one may a
 **In the Bag**
 
 | You put in the salt roll, then plain, and then sesame.
-| I put in the plain, then the sesame, then salt.
+| I put in the sesame, plain, and then salt.
 | We shake, and no court in the land can say, "Let us see
 | Whose bag is the first one, and whose is the fault."
 |
@@ -73,15 +77,15 @@ The rack of Tuesday ended at the full box. The bags never end, because one may a
 
 ## It is enough to know the diagonal
 
-For a symmetric rule one can do something that is impossible with sheets. Give it the same vector twice. For an alternating rule this is always $0$. For a symmetric rule $b$ it is a **quadratic form**, $q(v)=b(v,v)$, for example
+For a symmetric rule one can do something that is impossible with sheets. Give it the same vector twice. For an alternating rule this is always $0$. For a symmetric rule $b$ it is a **quadratic form**, $q(v)=b(v,v)$. With $v=(x,y)$ the rule that has read our bags gives
 
 $$q(x,y)=x^2+4xy+3y^2.$$
 
-Does one get the whole rule $b$ back from its diagonal? One looks at $q(u+v)$. By the school formula, $q(u)$, $q(v)$ and twice $b(u,v)$ are in it. So
+These are the values on the diagonal, where both places hold the same vector. Does one get the whole rule $b$ back from them? One looks at $q(u+v)$. By the school formula, $q(u)$, $q(v)$ and twice $b(u,v)$ are in it. So
 
 $$b(u,v)=\tfrac12\bigl(q(u+v)-q(u)-q(v)\bigr).$$
 
-For $u=(1,0)$ and $v=(0,1)$ this is $\frac12(8-1-3)=2$. So the table of the rule has $1$ and $3$ on the diagonal, and the $4$ of $4xy$ is divided fairly, $2$ above and $2$ below. One must be able to halve for this. On the clock with two hours, where $1+1=0$, it fails: the rule $x_1y_2+x_2y_1$ there has the diagonal $2x_1x_2=0$, the same as the rule that is always $0$.
+For $u=(1,0)$ and $v=(0,1)$ this is $\frac12(8-1-3)=2$, as before. A rule with two places also has a table: the number $b(e_i,e_j)$ stands in row $i$ and column $j$. The table of our rule has $1$ and $3$ on the diagonal, and the $4$ of $4xy$ is divided fairly, $2$ above and $2$ below. One must be able to halve for this. On the clock with two hours, where $1+1=0$, it fails: the rule $u_1v_2+u_2v_1$ there gives $2u_1u_2=0$ whenever $v=u$, and so does the rule that is always $0$.
 
 ## What the table is made of
 
@@ -89,11 +93,11 @@ After the second roll they came back to the $9$. Oliver had a table of numbers t
 
 $$M=\begin{pmatrix}1&2\\0&3\end{pmatrix}$$
 
-But an alternating table has zeros on the diagonal, and across the diagonal the sign turns. $M$ does neither. It is no fault of $M$. Most tables are neither one nor the other, and yet they are made of nothing else. Take $M$ and its mirror image across the diagonal. Their mean is symmetric. What is left over is alternating:
+But an alternating table has zeros on the diagonal, and across the diagonal the sign turns. $M$ does neither. Most tables are neither symmetric nor alternating, but if one may halve, each of them is a sum of two that are. Take $M$ and its mirror image across the diagonal. Their mean is symmetric. What is left over is alternating:
 
 $$\begin{pmatrix}1&2\\0&3\end{pmatrix}=\begin{pmatrix}1&1\\1&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}.$$
 
-It works for each square table, if one may halve, and there is only one way. That is why $6+3=9$ was no accident. For three kinds each table with two places is the sum of one part from the bags, which has $6$ numbers, and one part from the sheets, which has $3$. In signs, $n^2=\binom{n+1}2+\binom n2$.
+It works for each square table, and there is only one way. If $M=S+A$, with $S$ symmetric and $A$ alternating, then the mirror image of $M$ is $S-A$. So $S$ has to be the mean of the two, and $A$ is the rest. That is why $6+3=9$ was no accident. For three kinds each table with two places is the sum of one part from the bags, which has $6$ numbers, and one part from the sheets, which has $3$. In signs, $n^2=\binom{n+1}2+\binom n2$.
 
 ![Figure 5. The table M is the sum of its symmetric part and its alternating part.](figs/05-en.svg)
 
@@ -103,15 +107,15 @@ It works for each square table, if one may halve, and there is only one way. Tha
 
 $$27=10+1+16$$
 
-Sixteen are missing, more than half. Two things can only be exchanged or left alone. Three things can stand in $6$ orders, and there is a third way to behave, which is neither "always the same" nor "always the sign". Here is an example. Write a $1$ at the place $(1,1,2)$, a $-1$ at the place $(1,2,1)$, and $0$ everywhere else. If one takes the mean over all six orders, both numbers cancel, and the symmetric part is $0$. If one takes the mean with signs, the two equal $1$s make everything $0$, and the alternating part is $0$, too. Yet the table is not $0$. Neither the bag nor the parcel has seen it.
+Sixteen are missing, more than half. Two things can only be exchanged or left alone. Three things can stand in $6$ orders, and besides the symmetric and the alternating tables there is a third kind, with **mixed symmetry**. Here is an example. Each square of the table has an address of three numbers. At the address $(1,1,2)$ we write the value $5$, at $(1,2,1)$ the value $-5$, and everywhere else the value $0$. For the symmetric part one takes the mean over all six orders of the address. Then $5$ and $-5$ cancel, and this part is $0$. For the alternating part one takes the mean with signs. But each address here has the number $1$ twice. If these two are exchanged, the address stays the same and the sign turns, so this part is $0$, too. The table itself is not $0$. It belongs to the sixteen.
 
 ![Figure 6. Two places: bags and sheets fill the table. Three places: sixteen squares remain.](figs/06-en.svg)
 
-The porter proposed to write *Various* on them. There is a theory of this third way, but it is not for this week, and we leave the sixteen where they are.
+The porter proposed to write *Various* on them. Whoever wants to know more can look up *mixed symmetry* or *Young symmetrizer*. For this week we leave the sixteen where they are.
 
 ## The road so far
 
-![Figure 7. From a torn bag to sixteen squares without a name.](figs/07-en.svg)
+![Figure 7. From a torn bag to the sixteen squares of mixed symmetry.](figs/07-en.svg)
 
 So the count was finished. The porter wrote the last line into the book: *Rolls: two received, none found.* Then he locked the book away for a year.
 
@@ -119,7 +123,7 @@ So the count was finished. The porter wrote the last line into the book: *Rolls:
 **End of the Count**
 
 | The week was for edges, with plus and with minus,
-| For threads and for shadows, a press and a pin.
+| And which had come first was the place to begin.
 | On Sunday there's nothing of that to confine us:
 | The bag does not care how the rolls were put in.
 |
@@ -137,13 +141,13 @@ On Monday the parcel room was open to visitors. There was string on the table, a
 >
 > **Dimension:** the products of $k$ basis vectors, without regard to order and with repetition, form a basis of $S^kV$. So $\dim S^kV=\binom{n+k-1}{k}$. This is never $0$ for $n\geq1$.
 >
-> **Polynomials:** $S^kV$ is the space of polynomials in $n$ letters in which all terms have degree $k$.
+> **Polynomials:** if one chooses a basis of $V$ and writes a letter for each of its $n$ vectors, $S^kV$ becomes the space of polynomials in these letters in which all terms have degree $k$.
 >
 > **Quadratic forms:** if $1+1\neq0$, a symmetric rule $b$ with two places is fixed by $q(v)=b(v,v)$, and $b(u,v)=\frac12(q(u+v)-q(u)-q(v))$.
 >
 > **Two places:** if $1+1\neq0$, each element of $V\otimes V$ is in exactly one way a symmetric one plus an alternating one, and $n^2=\binom{n+1}2+\binom n2$.
 
-The first three hold over every field. For three or more places and $n\geq2$ the symmetric and the alternating elements do not fill the whole tensor power.
+The first three hold over every field. For three or more places and $n\geq2$ the symmetric and the alternating elements do not fill the whole tensor power. The rest has mixed symmetry.
 
 ## Alice's notebook
 

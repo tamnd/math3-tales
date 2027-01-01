@@ -6,33 +6,33 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import M, bags, parts, row, sheets, split
 
-COPPER, GREEN, RED = '#d98a5b', '#398d76', '#b5482e'
+YELLOW = '#f3df8f'
 PORTER = ('edmund', dict(coat='#5f7565', hair='#8c8c8c'))
 TEXT = {
     'en': dict(
         kinds=['plain', 'salt', 'sesame'], first='first roll', second='second roll', bags='bags', parcels='parcels', rolls='rolls or edges',
-        sym='symmetric', alt='alternating', two='two places: 9', three='three places: 27', sheets='sheets', box='box', rest='neither',
+        sym='symmetric', alt='alternating', two='two places: 9', three='three places: 27', sheets='sheets', box='box', rest='mixed symmetry',
         road=[('Two rolls', 'salt, sesame = sesame, salt'), ('Nine pairs', '9 = 6 + 3'), ('Rolls and papers', '5 places, choose 3: 10'),
-              ('The diagonal', 'q gives b back'), ('Halve the table', 'symmetric + alternating'), ('Three places', '27 = 10 + 1 + 16')],
+              ('The diagonal', 'q gives b back'), ('Split the table', 'symmetric + alternating'), ('Three places', '27 = 10 + 1 + 16')],
         titles=['Alice, Oliver and the porter at the breakfast table with a torn paper bag and two rolls, and Euclid beside it',
-                'A table of nine pairs of rolls: the three pairs above the diagonal and the diagonal itself are orange, the three below are blue',
+                'A table of nine pairs of rolls: the diagonal is yellow, the three pairs above it are orange, the three below are blue',
                 'The ten bags with three rolls, each drawn as a row of three rolls and two pieces of paper',
                 'Bars for the kinds of bags, 1, 3, 6, 10, 15, 21, and for the kinds of parcels, 1, 3, 3, 1, 0, 0',
                 'The table 1 2 over 0 3 is the sum of 1 1 over 1 3 and 0 1 over minus 1 0',
                 'Nine squares made of 6 and 3, and twenty-seven squares made of 10, 1 and 16',
-                'Six steps: two rolls, nine pairs, rolls and papers, the diagonal, halving the table, three places']),
+                'Six steps: two rolls, nine pairs, rolls and papers, the diagonal, splitting the table, three places']),
     'vi': dict(
         kinds=['trơn', 'muối', 'mè'], first='chiếc thứ nhất', second='chiếc thứ hai', bags='túi', parcels='kiện', rolls='số bánh hoặc số cạnh',
-        sym='đối xứng', alt='thay phiên', two='hai chỗ: 9', three='ba chỗ: 27', sheets='tấm', box='hộp', rest='không loại nào',
+        sym='đối xứng', alt='thay phiên', two='hai chỗ: 9', three='ba chỗ: 27', sheets='tấm', box='hộp', rest='đối xứng hỗn hợp',
         road=[('Hai chiếc bánh', 'muối, mè = mè, muối'), ('Chín cặp', '9 = 6 + 3'), ('Bánh và vách giấy', '5 chỗ, chọn 3: 10'),
-              ('Đường chéo', 'q trả lại b'), ('Chia đôi cái bảng', 'đối xứng + thay phiên'), ('Ba chỗ', '27 = 10 + 1 + 16')],
+              ('Đường chéo', 'q trả lại b'), ('Tách cái bảng', 'đối xứng + thay phiên'), ('Ba chỗ', '27 = 10 + 1 + 16')],
         titles=['Alice, Oliver và bác gác kho bên bàn ăn sáng có chiếc túi giấy rách và hai chiếc bánh, Euclid ở bên cạnh',
-                'Bảng chín cặp bánh: ba cặp phía trên đường chéo và đường chéo có màu cam, ba cặp phía dưới màu xanh',
+                'Bảng chín cặp bánh: đường chéo màu vàng, ba cặp phía trên màu cam, ba cặp phía dưới màu xanh',
                 'Mười loại túi đựng ba chiếc bánh, mỗi túi vẽ thành một hàng ba chiếc bánh và hai tờ giấy',
                 'Các cột cho số loại túi 1, 3, 6, 10, 15, 21 và số loại kiện 1, 3, 3, 1, 0, 0',
                 'Bảng có hai hàng 1 2 và 0 3 là tổng của bảng 1 1, 1 3 và bảng 0 1, trừ 1 0',
                 'Chín ô gồm 6 và 3, và hai mươi bảy ô gồm 10, 1 và 16',
-                'Sáu bước: hai chiếc bánh, chín cặp, bánh và vách giấy, đường chéo, chia đôi cái bảng, ba chỗ']),
+                'Sáu bước: hai chiếc bánh, chín cặp, bánh và vách giấy, đường chéo, tách cái bảng, ba chỗ']),
 }
 
 
@@ -64,7 +64,8 @@ def breakfast(t, num):
     s.path('M362 158 L346 164 L366 176', stroke=INK, width=1.5)
     roll(s, 408, 175, 2)
     roll(s, 448, 175, 3)
-    s.text(428, 145, '?', size=24, bold=True)
+    for x in (408, 448):
+        s.text(x, 150, '?', size=22, bold=True)
     s.add(kit.cat(440, 266, 1.1, look=1))
     return s
 
@@ -75,9 +76,9 @@ def table(t, num):
     s.text(x0 + 1.5 * w, 20, t['second'], size=16, bold=True)
     s.text(x0 - 118, y0 + 1.5 * h + 6, t['first'], size=16, bold=True, at='end')
     for i, j in product(range(3), repeat=2):
-        fill = COPPER if i == j else ORANGE if i < j else BLUE
+        fill = YELLOW if i == j else ORANGE if i < j else BLUE
         x, y = x0 + w * j, y0 + h * i
-        s.rect(x, y, w, h, fill, INK, 1.5, 0, .55 if i == j else .4)
+        s.rect(x, y, w, h, fill, INK, 1.5, 0, .9 if i == j else .4)
         if i == j:
             s.line(x, y, x + w, y + h, INK, 2, '7 6')
         roll(s, x + w / 2 - 20, y + h / 2, i + 1)

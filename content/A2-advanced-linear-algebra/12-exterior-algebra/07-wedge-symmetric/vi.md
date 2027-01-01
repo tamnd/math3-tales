@@ -5,11 +5,11 @@ quote: "Bánh bỏ vào túi theo thứ tự nào thì phải ăn đúng theo th
 by: "Bác gác kho, tay cầm chiếc túi giấy rách"
 ---
 
-Bữa sáng Chủ nhật, hai chiếc bánh mì tròn rơi ra khỏi túi, và bác gác kho muốn biết chiếc nào là chiếc thứ nhất. Ở tiệm bánh, bác đã lấy bút chì đánh số vào mặt dưới từng chiếc. Nhưng rồi Alice lắc túi để nghe xem bên trong có gì, rồi Euclid ngồi lên túi, và bây giờ một chiếc ghi số $1$, còn chiếc kia thì chẳng đọc ra chữ gì.
+Bữa sáng Chủ nhật, hai chiếc bánh mì tròn rơi ra khỏi túi, và bác gác kho muốn biết chiếc nào là chiếc thứ nhất. Ở tiệm bánh, bác đã lấy bút chì đánh số vào mặt dưới từng chiếc. Nhưng rồi Alice lắc túi để nghe xem bên trong có gì, rồi Euclid ngồi lên túi, và bây giờ mặt dưới chiếc nào cũng chỉ còn một vệt chì nhòe, chẳng đọc ra số mấy.
 
-Tiệm bánh bán ba loại: bánh trơn, bánh muối và bánh mè. "Một muối một mè," Oliver bảo, vì cậu ngồi gần nhất. Bác gác kho hỏi hay là một mè một muối. Suốt sáu ngày qua, câu hỏi ấy đáng giá cả một dấu cộng hay dấu trừ. Còn hôm nay thì cả bàn ngẩng lên nhìn bác, và Alice đưa bơ sang cho bác.
+Tiệm bánh bán ba loại: bánh trơn, bánh muối và bánh mè. "Một muối một mè," Oliver bảo, vì cậu ngồi gần nhất. Bác gác kho hỏi hay là một mè một muối. Suốt sáu ngày qua, hỏi thế là động đến dấu cộng, dấu trừ ngay. Còn hôm nay thì cả bàn ngẩng lên nhìn bác, và Alice đưa bơ sang cho bác.
 
-Dù sao câu hỏi ấy cũng xứng đáng được trả lời. Có bao nhiêu túi khác nhau đựng hai chiếc bánh, và cái thứ tự mà chúng không có đã biến đi đâu?
+Dù sao hỏi thế cũng đáng trả lời lắm. Có bao nhiêu loại túi đựng hai chiếc bánh, còn thứ tự thì biến đi đâu mất?
 
 ![Hình 1. Bữa sáng trong phòng bưu kiện. Hai chiếc bánh, chẳng ai biết chiếc nào là chiếc thứ nhất.](figs/01-vi.svg)
 
@@ -34,7 +34,11 @@ Với các con số thì xưa nay ta vẫn làm thế. Trong $3\cdot5=5\cdot3$ c
 
 $$(e_1+e_2)^2=e_1^2+2\,e_1e_2+e_2^2.$$
 
-Các pha trộn của mọi loại túi đựng $k$ chiếc bánh làm thành một không gian, gọi là **lũy thừa đối xứng** $S^kV$. Lũy thừa ngoài giúp gì cho các quy tắc thay phiên thì lũy thừa đối xứng giúp đúng như thế cho các quy tắc đối xứng. Một quy tắc là đối xứng nếu đổi hai chỗ cho nhau mà nó không thay đổi. Mọi quy tắc đối xứng có $k$ chỗ đều đọc được cái túi, và đọc một cách tuyến tính.
+Các pha trộn của mọi loại túi đựng $k$ chiếc bánh làm thành một không gian, gọi là **lũy thừa đối xứng** $S^kV$. Lũy thừa ngoài giúp gì cho các quy tắc thay phiên thì lũy thừa đối xứng giúp đúng như thế cho các quy tắc đối xứng. Một quy tắc là đối xứng nếu đổi hai chỗ cho nhau mà nó không thay đổi. Đây là một quy tắc như thế, có hai chỗ:
+
+$$b(u,v)=u_1v_1+2\,u_1v_2+2\,u_2v_1+3\,u_2v_2.$$
+
+Nó cho mỗi túi đựng bánh trơn và bánh muối một con số. Hai bánh trơn được $b(e_1,e_1)=1$, một trơn một muối được $b(e_1,e_2)=2$ dù theo thứ tự nào, còn hai bánh muối được $b(e_2,e_2)=3$. Một pha trộn thì đọc theo từng loại, nên $(e_1+e_2)^2$ được $1+2\cdot2+3=8$. Cũng như vậy, mọi quy tắc đối xứng có $k$ chỗ đều đọc được các túi đựng $k$ chiếc bánh, và đọc theo lối tuyến tính.
 
 Đây là người quen cũ. Hãy viết $x,y,z$ thay cho $e_1,e_2,e_3$. Khi đó túi đựng hai bánh trơn và một bánh mè là $x^2z$, còn một pha trộn của những túi đựng ba chiếc là một đa thức mà số hạng nào cũng có bậc $3$. Từ ngày biết nhân $x$ với $y$, ta đã nhân trong lũy thừa đối xứng rồi.
 
@@ -53,46 +57,44 @@ $$\binom{n+k-1}{k}.$$
 | Số loại túi | 1 | 3 | 6 | 10 | 15 | 21 |
 | Số loại kiện | 1 | 3 | 3 | 1 | 0 | 0 |
 
-Cái giá hôm thứ Ba dừng ở chiếc hộp đầy đủ. Các túi thì không bao giờ hết, vì lúc nào cũng bỏ thêm được một chiếc bánh trơn nữa. Bác gác kho là người phải đóng giá, nên bác mừng vì hôm nay là Chủ nhật.
+Cái kệ hôm thứ Ba dừng ở chiếc hộp đầy đủ. Các túi thì không bao giờ hết, vì lúc nào cũng bỏ thêm được một chiếc bánh trơn nữa. Bác gác kho là người phải đóng kệ, nên bác mừng vì hôm nay là Chủ nhật.
 
 ![Hình 4. Ba loại bánh và ba cạnh. Số loại túi tăng mãi, còn số loại kiện dừng ở chiếc hộp đầy đủ.](figs/04-vi.svg)
 
 ::: {.verse}
 **Trong túi**
 
-| Bánh trơn bỏ trước, mè sau,
-| Hay mè vào trước, có đâu khác gì.
-| Lắc lên một lượt rồi thì
-| Ai mà phân xử chiếc gì trước sau.
-| Cạnh mà trùng cạnh, còn đâu,
-| Bánh mà trùng bánh, càng mau no lòng.
-| Bác ngồi chép sổ đã xong:
-| "Nhận hai chiếc bánh, mà không thấy gì."
+| Bánh mè trước, bánh trơn sau,
+| Trơn vào trước cũng như nhau thôi mà.
+| Lắc lên một cái, mở ra,
+| Chiếc nào vào trước, ai mà biết đâu.
+| Kiện mà có cạnh trùng nhau
+| Hóa không. Bánh giống, càng mau no lòng.
 :::
 
 ## Chỉ cần biết đường chéo
 
-Với một quy tắc đối xứng, ta làm được một việc không làm được với các tấm. Hãy đưa cho nó hai lần cùng một vector. Quy tắc thay phiên thì luôn cho $0$. Còn với quy tắc đối xứng $b$, kết quả là một **dạng toàn phương**, $q(v)=b(v,v)$, ví dụ
+Với một quy tắc đối xứng, ta làm được một việc không làm được với các tấm. Hãy đưa cho nó hai lần cùng một vector. Quy tắc thay phiên thì luôn cho $0$. Còn với quy tắc đối xứng $b$, kết quả là một **dạng toàn phương**, $q(v)=b(v,v)$. Với $v=(x,y)$, quy tắc vừa đọc các túi của ta cho
 
 $$q(x,y)=x^2+4xy+3y^2.$$
 
-Từ đường chéo có lấy lại được cả quy tắc $b$ không? Hãy nhìn $q(u+v)$. Theo công thức hồi đi học, trong đó có $q(u)$, $q(v)$ và hai lần $b(u,v)$. Vậy
+Đó là những giá trị trên đường chéo, nơi hai chỗ nhận cùng một vector. Từ đó có lấy lại được cả quy tắc $b$ không? Hãy nhìn $q(u+v)$. Theo công thức hồi đi học, trong đó có $q(u)$, $q(v)$ và hai lần $b(u,v)$. Vậy
 
 $$b(u,v)=\tfrac12\bigl(q(u+v)-q(u)-q(v)\bigr).$$
 
-Với $u=(1,0)$ và $v=(0,1)$, ta được $\frac12(8-1-3)=2$. Vậy bảng của quy tắc có $1$ và $3$ trên đường chéo, còn số $4$ của $4xy$ thì chia đều, trên $2$ dưới $2$. Muốn thế thì phải chia đôi được. Trên chiếc đồng hồ hai giờ, nơi $1+1=0$, cách này hỏng: ở đó quy tắc $x_1y_2+x_2y_1$ có đường chéo $2x_1x_2=0$, giống hệt quy tắc lúc nào cũng bằng $0$.
+Với $u=(1,0)$ và $v=(0,1)$, ta được $\frac12(8-1-3)=2$, đúng như trước. Quy tắc có hai chỗ thì còn có một cái bảng: số $b(e_i,e_j)$ đứng ở hàng $i$, cột $j$. Bảng của quy tắc này có $1$ và $3$ trên đường chéo, còn số $4$ của $4xy$ thì chia đều, trên $2$ dưới $2$. Muốn thế thì phải chia đôi được. Trên chiếc đồng hồ hai giờ, nơi $1+1=0$, cách này hỏng: ở đó quy tắc $u_1v_2+u_2v_1$ cho $2u_1u_2=0$ mỗi khi $v=u$, giống hệt quy tắc lúc nào cũng bằng $0$.
 
 ## Cái bảng làm từ những gì
 
-Ăn xong chiếc thứ hai, cả nhóm quay lại với con số $9$. Oliver có một bảng số không đối xứng, và cậu bảo, vậy thì nó thay phiên.
+Ăn xong chiếc thứ hai, cả nhóm quay lại với con số $9$. Oliver có một bảng số không đối xứng, và cậu bảo, vậy thì nó thay phiên. Sách thường gọi loại bảng ấy là phản đối xứng.
 
 $$M=\begin{pmatrix}1&2\\0&3\end{pmatrix}$$
 
-Nhưng bảng thay phiên thì có toàn số $0$ trên đường chéo, và hai số đối nhau qua đường chéo thì ngược dấu. Bảng $M$ không được cả hai điều ấy. Đó không phải lỗi của $M$. Hầu hết các bảng đều chẳng thuộc loại nào, thế mà chúng lại chỉ làm từ hai loại ấy. Hãy lấy $M$ và ảnh của nó qua tấm gương là đường chéo. Trung bình cộng của hai bảng thì đối xứng. Phần dư ra thì thay phiên:
+Nhưng bảng thay phiên thì có toàn số $0$ trên đường chéo, và hai số đối nhau qua đường chéo thì ngược dấu. Bảng $M$ chẳng đạt điều nào. Hầu hết các bảng đều không đối xứng mà cũng không thay phiên, nhưng nếu chia đôi được thì bảng nào cũng là tổng của hai bảng như thế. Hãy lấy $M$ và ảnh của nó qua tấm gương là đường chéo. Trung bình cộng của hai bảng thì đối xứng. Phần dư ra thì thay phiên:
 
 $$\begin{pmatrix}1&2\\0&3\end{pmatrix}=\begin{pmatrix}1&1\\1&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}.$$
 
-Bảng vuông nào cũng làm được thế, miễn là chia đôi được, và chỉ có đúng một cách. Vì vậy $6+3=9$ không phải là tình cờ. Với ba loại, mỗi bảng có hai chỗ là tổng của một phần thuộc về các túi, gồm $6$ con số, và một phần thuộc về các tấm, gồm $3$ con số. Viết bằng ký hiệu thì $n^2=\binom{n+1}2+\binom n2$.
+Bảng vuông nào cũng làm được thế, và chỉ có đúng một cách. Nếu $M=S+A$, với $S$ đối xứng và $A$ thay phiên, thì ảnh trong gương của $M$ là $S-A$. Vậy $S$ buộc phải là trung bình cộng của hai bảng, còn $A$ là phần dư ra. Vì vậy $6+3=9$ không phải là tình cờ. Với ba loại, mỗi bảng có hai chỗ là tổng của một phần thuộc về các túi, gồm $6$ con số, và một phần thuộc về các tấm, gồm $3$ con số. Viết bằng ký hiệu thì $n^2=\binom{n+1}2+\binom n2$.
 
 ![Hình 5. Bảng M là tổng của phần đối xứng và phần thay phiên.](figs/05-vi.svg)
 
@@ -102,15 +104,15 @@ Bảng vuông nào cũng làm được thế, miễn là chia đôi được, v�
 
 $$27=10+1+16$$
 
-Thiếu mất mười sáu, quá nửa. Với hai thứ thì chỉ có đổi chỗ hoặc để yên. Ba thứ thì đứng được theo $6$ thứ tự, và có thêm một kiểu ứng xử thứ ba, không phải "lúc nào cũng như nhau", cũng không phải "lúc nào cũng theo dấu". Đây là một ví dụ. Viết số $1$ vào chỗ $(1,1,2)$, số $-1$ vào chỗ $(1,2,1)$, và $0$ vào mọi chỗ khác. Lấy trung bình cộng theo cả sáu thứ tự thì hai số triệt tiêu nhau, nên phần đối xứng bằng $0$. Lấy trung bình có kèm dấu thì hai số $1$ bằng nhau làm cho tất cả thành $0$, nên phần thay phiên cũng bằng $0$. Thế mà cái bảng thì khác $0$. Cả túi lẫn kiện đều không nhìn thấy nó.
+Thiếu mất mười sáu, quá nửa. Với hai thứ thì chỉ có đổi chỗ hoặc để yên. Ba thứ thì đứng được theo $6$ thứ tự, và ngoài bảng đối xứng với bảng thay phiên còn có loại thứ ba, mang **đối xứng hỗn hợp**. Đây là một ví dụ. Mỗi ô của bảng có một địa chỉ gồm ba số. Ở địa chỉ $(1,1,2)$ ta viết giá trị $5$, ở $(1,2,1)$ viết giá trị $-5$, còn mọi ô khác viết giá trị $0$. Muốn có phần đối xứng thì lấy trung bình cộng theo cả sáu thứ tự của địa chỉ. Khi đó $5$ và $-5$ triệt tiêu nhau, nên phần này bằng $0$. Muốn có phần thay phiên thì lấy trung bình có kèm dấu. Nhưng địa chỉ nào ở đây cũng có hai lần số $1$. Đổi chỗ hai số ấy thì địa chỉ vẫn thế mà dấu lại đổi, nên phần này cũng bằng $0$. Còn chính cái bảng thì khác $0$. Nó thuộc về mười sáu ô kia.
 
 ![Hình 6. Hai chỗ: túi và tấm lấp đầy cái bảng. Ba chỗ: còn lại mười sáu ô.](figs/06-vi.svg)
 
-Bác gác kho đề nghị ghi lên đó chữ *Linh tinh*. Kiểu ứng xử thứ ba này có hẳn một lý thuyết riêng, nhưng không phải của tuần này, nên mười sáu ô ấy ta cứ để nguyên chỗ cũ.
+Bác gác kho đề nghị ghi lên đó chữ *Linh tinh*. Ai muốn biết thêm thì hãy tìm theo tên *đối xứng hỗn hợp* hoặc *toán tử đối xứng hóa Young*. Còn tuần này, mười sáu ô ấy ta cứ để nguyên chỗ cũ.
 
 ## Con đường đã đi
 
-![Hình 7. Từ chiếc túi rách đến mười sáu ô chưa có tên.](figs/07-vi.svg)
+![Hình 7. Từ chiếc túi rách đến mười sáu ô đối xứng hỗn hợp.](figs/07-vi.svg)
 
 Thế là kiểm kê xong. Bác gác kho viết dòng cuối cùng vào sổ: *Bánh: nhận hai chiếc, không thấy chiếc nào.* Rồi bác khóa cuốn sổ vào ngăn tủ cho đến năm sau.
 
@@ -128,7 +130,7 @@ Thế là kiểm kê xong. Bác gác kho viết dòng cuối cùng vào sổ: *B
 | Để dành cho năm sau.
 :::
 
-Thứ Hai, phòng bưu kiện mở cửa đón khách. Trên bàn có dây, có bìa cứng, có một ngọn đèn, và một tờ giấy ghi: *Xin cứ sờ vào mọi thứ.* Nếu có người xoay ngược cả một hàng cạnh, cho cạnh cuối lên đầu, thì bạn có nói được ngay là dấu gì, trước cả khi đếm số chỗ cắt không?
+Thứ Hai, phòng bưu kiện mở cửa đón khách. Trên bàn có dây, có bìa cứng, có một ngọn đèn, và một tờ giấy ghi: *Xin cứ sờ vào mọi thứ.* Nếu có người đảo ngược cả hàng cạnh, từ cuối lên đầu, thì bạn có nói được ngay là dấu gì, trước cả khi đếm số chỗ cắt không?
 
 ## Bí mật toán học
 
@@ -136,23 +138,23 @@ Thứ Hai, phòng bưu kiện mở cửa đón khách. Trên bàn có dây, có 
 >
 > **Số chiều:** các tích của $k$ vector cơ sở, không kể thứ tự và được phép lặp lại, làm thành một cơ sở của $S^kV$. Vậy $\dim S^kV=\binom{n+k-1}{k}$. Số này không bao giờ bằng $0$ khi $n\geq1$.
 >
-> **Đa thức:** $S^kV$ là không gian các đa thức của $n$ chữ mà mọi số hạng đều có bậc $k$.
+> **Đa thức:** nếu chọn một cơ sở của $V$ và viết một chữ cho mỗi vector trong $n$ vector ấy thì $S^kV$ trở thành không gian các đa thức của những chữ này mà mọi số hạng đều có bậc $k$.
 >
 > **Dạng toàn phương:** nếu $1+1\neq0$ thì một quy tắc đối xứng $b$ có hai chỗ được xác định bởi $q(v)=b(v,v)$, và $b(u,v)=\frac12(q(u+v)-q(u)-q(v))$.
 >
 > **Hai chỗ:** nếu $1+1\neq0$ thì mỗi phần tử của $V\otimes V$ viết được theo đúng một cách thành một phần đối xứng cộng một phần thay phiên, và $n^2=\binom{n+1}2+\binom n2$.
 
-Ba điều đầu đúng trên mọi trường. Khi có từ ba chỗ trở lên và $n\geq2$, các phần tử đối xứng và thay phiên không lấp đầy lũy thừa tensor.
+Ba điều đầu đúng trên mọi trường. Khi có từ ba chỗ trở lên và $n\geq2$, các phần tử đối xứng và thay phiên không lấp đầy lũy thừa tensor. Phần còn lại mang đối xứng hỗn hợp.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| $S^kV$ | Túi giấy đựng $k$ chiếc bánh | Đọc mọi quy tắc đối xứng một cách tuyến tính |
+| $S^kV$ | Túi giấy đựng $k$ chiếc bánh | Đọc mọi quy tắc đối xứng theo lối tuyến tính |
 | $\binom{n+k-1}{k}$ | Bánh xếp hàng, có giấy ngăn | Đếm số loại túi mà không cần kê ra |
 | $q$ trả lại $b$ | Chỉ có đường chéo của cái bảng | Đi từ dạng toàn phương về bảng của nó |
 | $6+3=9$ | Khăn ăn gấp theo đường chéo | Tách một bảng thành hai phần |
-| $27=10+1+16$ | Ngăn giá ghi chữ *Linh tinh* | Đừng trông chờ điều tương tự với ba chỗ |
+| $27=10+1+16$ | Ngăn kệ ghi chữ *Linh tinh* | Đừng trông chờ điều tương tự với ba chỗ |
 
 ## Thử nghĩ xem
 
@@ -170,6 +172,6 @@ Ba điều đầu đúng trên mọi trường. Khi có từ ba chỗ trở lên
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Satyendranath Bose", MacTutor.*
 
-**Không có hai cái giống nhau.** Một năm sau, Wolfgang Pauli nêu ra nguyên lý loại trừ: trong một nguyên tử, không có hai electron nào có cùng bốn số lượng tử. Nói theo ngôn ngữ của tuần này, electron là cạnh chứ không phải bánh. Hai electron đổi chỗ thì dấu đổi, và hai electron giống hệt nhau thì cho $0$. Đó là quy tắc hôm thứ Hai của chúng ta, và thứ tự của các nguyên tố hóa học phụ thuộc vào nó. Năm 1945, Pauli nhận giải Nobel nhờ nguyên lý này.
+**Không có hai cái giống nhau.** Một năm sau, Wolfgang Pauli nêu ra nguyên lý loại trừ: trong một nguyên tử, không có hai electron nào có cùng bốn số lượng tử. Nói theo ngôn ngữ của tuần này, electron là cạnh chứ không phải bánh. Hai electron đổi chỗ thì dấu đổi, và hai electron giống hệt nhau thì cho $0$. Đó là quy tắc hôm thứ Hai của chúng ta, và cách sắp xếp các nguyên tố trong bảng tuần hoàn phụ thuộc vào nó. Năm 1945, Pauli nhận giải Nobel nhờ nguyên lý này.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Wolfgang Ernst Pauli", MacTutor.*

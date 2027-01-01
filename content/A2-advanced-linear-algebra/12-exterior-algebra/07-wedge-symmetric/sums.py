@@ -73,7 +73,7 @@ def parts(n, k):
     return ranks[0], ranks[1], len(places) - sum(ranks)
 
 
-NOT_SEEN = {(1, 1, 2): 1, (1, 2, 1): -1}
+NOT_SEEN = {(1, 1, 2): 5, (1, 2, 1): -5}
 
 if __name__ == '__main__':
     assert len(bags(3, 2)) == 6 and len(sheets(3, 2)) == 3 and len(bags(3, 3)) == 10
@@ -91,6 +91,8 @@ if __name__ == '__main__':
     assert q(1, 0) == 1 and q(0, 1) == 3 and q(1, 1) == 8 and b((1, 0), (0, 1)) == 2
     for s, t in product(product(range(-3, 4), repeat=2), repeat=2):
         assert b(s, t) == s[0] * t[0] + 2 * (s[0] * t[1] + s[1] * t[0]) + 3 * s[1] * t[1] and b(s, s) == q(*s)
+    # the rule of the story reads the bags, and a mixture kind by kind
+    assert (b((1, 0), (1, 0)), b((1, 0), (0, 1)), b((0, 1), (0, 1))) == (1, 2, 3) and 1 + 2 * 2 + 3 == q(1, 1)
     # on the clock with two hours two rules have one diagonal
     assert all((x[0] * x[1] + x[1] * x[0]) % 2 == 0 for x in product(range(2), repeat=2))
     # two places
