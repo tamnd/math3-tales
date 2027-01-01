@@ -10,7 +10,7 @@ TEXT = {
         qs=['What is the bill?', 'And with the trays exchanged?', 'What was on the left?'], two='two answers: not well defined', ledger='pages of the ledger', tickets='tickets', slip3='slip 3', slip4='slip 4', slip1='slip 1',
         pair='pairs (v, w)', tick='tickets v ⊗ w', ans='answers, here 58', direct='direct: bilinear', first='make the ticket', then='exactly one linear map', card='lay the card on the ticket',
         counter='counter: a table', office='office: a column', up='one linear map up', down='and its inverse down', the='pair (v, w)',
-        road=[('One ticket', 'two different pairs'), ('A number crosses', 'from bag to bag'), ('Good questions', 'linear in each half'),
+        road=[('One ticket', 'two different pairs'), ('A number crosses', 'from bag to bag'), ('Safe questions', 'linear in each half'),
               ('The ledger', 'a page for each pair'), ('The slips', 'glue pages together'), ('The promise', 'one linear map for each rule')],
         titles=['Two pairs of open bags with bolts and nuts, and from each pair an arrow to the same table 6, 2, 12, 4',
                 'An orange 2 stands on the left tray, before both trays, or on the right tray, and each time the table is 6, 2, 12, 4',
@@ -21,10 +21,10 @@ TEXT = {
                 'The road of the tale in six boxes']),
     'vi': dict(
         ol='Oliver', al='Alice', ticket='một tấm phiếu', left='trái', right='phải',
-        qs=['Hóa đơn hết bao nhiêu?', 'Đổi chỗ hai khay thì sao?', 'Bên trái đã có gì?'], two='hai câu trả lời: không định nghĩa tốt', ledger='các trang sổ cái', tickets='tấm phiếu', slip3='giấy loại 3', slip4='giấy loại 4', slip1='giấy loại 1',
-        pair='cặp (v; w)', tick='tấm phiếu v ⊗ w', ans='kết quả, ở đây là 58', direct='đi thẳng: song tuyến tính', first='lập phiếu', then='đúng một ánh xạ tuyến tính', card='đặt tờ biểu lên tấm phiếu',
-        counter='ở quầy: một bảng', office='tầng trên: một cột', up='một ánh xạ tuyến tính đi lên', down='và ánh xạ ngược đi xuống', the='cặp (v; w)',
-        road=[('Một tấm phiếu', 'hai cặp túi khác nhau'), ('Số bước qua quầy', 'từ túi này sang túi kia'), ('Câu hỏi hợp lệ', 'tuyến tính theo từng nửa'),
+        qs=['Hóa đơn hết bao nhiêu?', 'Đổi chỗ hai khay thì sao?', 'Bên trái có gì?'], two='hai câu trả lời: không được định nghĩa tốt', ledger='các trang sổ cái', tickets='tấm phiếu', slip3='giấy loại 3', slip4='giấy loại 4', slip1='giấy loại 1',
+        pair='cặp (v, w)', tick='tấm phiếu v ⊗ w', ans='kết quả, ở đây là 58', direct='đi thẳng: song tuyến tính', first='lập phiếu', then='đúng một ánh xạ tuyến tính', card='đặt tờ phí lên tấm phiếu',
+        counter='ở quầy: một bảng', office='tầng trên: một cột', up='một ánh xạ tuyến tính đi lên', down='và ánh xạ ngược đi xuống', the='cặp (v, w)',
+        road=[('Một tấm phiếu', 'hai cặp túi khác nhau'), ('Số bước qua quầy', 'từ túi này sang túi kia'), ('Chắc chắn hỏi được', 'tuyến tính từng nửa'),
               ('Cuốn sổ cái', 'mỗi cặp một trang'), ('Giấy xóa nợ', 'dán các trang lại'), ('Lời hứa', 'mỗi quy tắc, một ánh xạ')],
         titles=['Hai cặp túi mở đựng bu lông và đai ốc, từ mỗi cặp có mũi tên tới cùng một bảng 6, 2, 12, 4',
                 'Số 2 màu cam nằm ở khay trái, trước cả hai khay hoặc ở khay phải, lần nào bảng cũng là 6, 2, 12, 4',
@@ -120,7 +120,7 @@ def questions(t, num):
     for k, who in enumerate((OLIVER, ALICE)):
         s.cell(472 + 104 * k, 262, 90, 42, pair(num, *who)[0], ORANGE, .2)
     s.line(474, 304, 664, 262, ORANGE, 3)
-    s.text(567, 330, t['two'], ORANGE, size=15)
+    s.text(690, 330, t['two'], ORANGE, 'end', 15)
     return s
 
 
@@ -129,8 +129,7 @@ def ledger(t, num):
     s.text(170, 28, t['ledger'], bold=True)
     s.text(600, 28, t['tickets'], bold=True)
     p = [pair(num, *q) for q in (OLIVER, ((1, 2), (3, 1)), ALICE, ((1, 1), (1, 2)), ((1, 0), (1, 2)), ((0, 1), (1, 2)))]
-    c = '; ' if num(.5) == '0,5' else ', '
-    words = [('2 ' if k == 1 else '') + f'[{a}{c}{b}]' for k, (a, b) in enumerate(p)]
+    words = [('2 ' if k == 1 else '') + f'[{a}, {b}]' for k, (a, b) in enumerate(p)]
     words[4] = words[4] + ' +'
     for k, y in enumerate((46, 98, 150, 228, 280)):
         w = 178 if k < 4 else 330
