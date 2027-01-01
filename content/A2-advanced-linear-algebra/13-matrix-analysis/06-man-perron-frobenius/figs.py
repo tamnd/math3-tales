@@ -10,27 +10,27 @@ TEXT = {
         keeps='the direction (1, 2)', first='after one beat', second='after two beats', q='quotient', mark='the mark', both='the quotient of both is 5',
         maps=('the swap', 'the street with one direction', 'the loop'),
         road=[('No minus signs', 'two starts'), ('One direction', 'both come to (1, 2)'), ('Two quotients', 'they close in on 5'),
-              ('The best mark', 'the surplus spreads'), ('Zeros', 'a map of arrows'), ('Moles and prices', 'the share in the long run')],
+              ('The best mark', 'the surplus spreads'), ('Zeros', 'a map of arrows'), ('Young and grown', 'the share in the long run')],
         titles=['Two zigzag lines over the beats 0 to 4, one from 1 and one from 0, that close in on one third',
                 'The corner between two axes with a wide wedge and a narrow wedge in it, and the direction (1, 2) inside both',
-                'Four bars round the number 5: from 3 to 7, from 4 to 9, from 4.56 to 5.25, from 4.95 to 5.10',
+                'Three bars that close in on the number 5: from 4 to 9, from 4.56 to 5.25, from 4.95 to 5.10. Below them, apart, a bar from 3 to 7',
                 'Two curves over the share of the first dial, one falling and one rising. They cross at one third and height 5',
                 'Three maps with two dots each. Swap: arrows both ways. Street: one arrow from 2 to 1 and a loop at each dot. Loop: arrows both ways and a loop at 2',
                 'Three small charts. The lines swing for ever, or go to 1, or come together near 0.38',
-                'Six steps: no minus signs, one direction, two quotients, the best mark, zeros, moles and prices']),
+                'Six steps: no minus signs, one direction, two quotients, the best mark, zeros, young and grown moles']),
     'vi': dict(
         share='tỉ lệ mặt số thứ nhất', beats='nhịp', starts=('Oliver bắt đầu từ (1; 0)', 'Alice bắt đầu từ (0; 1)'), third='một phần ba', dial=('mặt số thứ nhất', 'mặt số thứ hai'),
         keeps='hướng (1; 2)', first='sau một nhịp', second='sau hai nhịp', q='thương', mark='điểm của cú đẩy', both='cả hai thương bằng 5',
         maps=('đổi chỗ', 'phố một chiều', 'có vòng'),
         road=[('Không có dấu trừ', 'hai chỗ xuất phát'), ('Một hướng', 'cả hai về (1; 2)'), ('Hai thương số', 'khép dần quanh số 5'),
-              ('Điểm cao nhất', 'phần dôi lan ra'), ('Số 0', 'sơ đồ mũi tên'), ('Chuột chũi, giá cả', 'tỉ lệ về lâu dài')],
+              ('Điểm cao nhất', 'phần dôi lan ra'), ('Số 0', 'sơ đồ mũi tên'), ('Con non, con lớn', 'tỉ lệ về lâu dài')],
         titles=['Hai đường gấp khúc theo các nhịp từ 0 đến 4, một đường từ 1, một đường từ 0, khép dần quanh một phần ba',
                 'Góc giữa hai trục, trong đó có một hình quạt rộng và một hình quạt hẹp, hướng (1; 2) nằm trong cả hai',
-                'Bốn thanh quanh số 5: từ 3 đến 7, từ 4 đến 9, từ 4,56 đến 5,25, từ 4,95 đến 5,10',
+                'Ba thanh khép dần quanh số 5: từ 4 đến 9, từ 4,56 đến 5,25, từ 4,95 đến 5,10. Bên dưới, tách riêng, là một thanh từ 3 đến 7',
                 'Hai đường cong theo tỉ lệ mặt số thứ nhất, một đường đi xuống, một đường đi lên. Chúng cắt nhau ở tỉ lệ một phần ba, độ cao 5',
                 'Ba sơ đồ, mỗi sơ đồ hai chấm. Đổi chỗ: mũi tên cả hai chiều. Phố một chiều: một mũi tên từ 2 đến 1, mỗi chấm một vòng. Có vòng: mũi tên cả hai chiều và một vòng ở chấm 2',
                 'Ba biểu đồ nhỏ. Hai đường dao động mãi, hoặc đi về 1, hoặc gặp nhau gần 0,38',
-                'Sáu bước: không có dấu trừ, một hướng, hai thương số, điểm cao nhất, số 0, chuột chũi và giá cả']),
+                'Sáu bước: không có dấu trừ, một hướng, hai thương số, điểm cao nhất, số 0, chuột chũi non và trưởng thành']),
 }
 
 
@@ -86,18 +86,19 @@ def wedges(t, num):
 
 
 def bars(t, num):
-    s, x0, u, y0 = Sheet(700, 290), 130, 58, 236
+    s, x0, u, y0 = Sheet(700, 310), 130, 58, 256
     for x in range(10):
         s.line(x0 + x * u, 34, x0 + x * u, y0, PALE, 1)
         s.text(x0 + x * u, y0 + 22, num(x), GREY, size=14)
     s.line(x0, y0, x0 + 9 * u, y0, GREY, 1.5)
     s.line(x0 + 5 * u, 26, x0 + 5 * u, y0, ORANGE, 2.5, '7 5')
-    for k, w in enumerate([(1, 1), *OLIVER[1:4]]):
-        y, q = 58 + 46 * k, [float(x) for x in quotients(A, w)]
+    s.line(24, 184, x0 + 9 * u, 184, GREY, 1, '3 5')
+    for k, w in enumerate([*OLIVER[1:4], (1, 1)]):
+        y, q = 52 + 46 * k + (30 if k == 3 else 0), [float(x) for x in quotients(A, w)]
         lo, hi = min(q), max(q)
         s.text(x0 - 14, y + 5, pair(num, w), at='end', size=15)
         s.line(x0 + lo * u, y, x0 + hi * u, y, BLUE, 10)
-        digits = None if k < 2 else 2
+        digits = 2 if k in (1, 2) else None
         s.text(x0 + lo * u - 12, y + 5, num(lo, digits), at='end', size=15, bold=True)
         s.text(x0 + hi * u + 12, y + 5, num(hi, digits), at='start', size=15, bold=True)
     s.text(x0 + 4.5 * u, y0 + 46, t['q'], size=15)
@@ -128,7 +129,7 @@ def tent(t, num):
     s.curve([at(x, q2(x)) for x in grid if x <= 1 / 3] + [at(x, q1(x)) for x in grid if x > 1 / 3], INK, 5)
     s.line(*at(1 / 3, 0), *at(1 / 3, 5), GREY, 1.5, '5 5')
     s.dot(*at(1 / 3, 5), ORANGE, 8)
-    s.text(at(1 / 3, 0)[0], y0 + 22, '⅓', size=16, bold=True)
+    s.text(at(1 / 3, 0)[0] - 9, y0 - 9, '⅓', at='end', size=16, bold=True)
     s.text(at(.215, 8.4)[0] + 14, at(0, 8.55)[1], t['dial'][0], ORANGE, 'start', 16, True)
     s.text(at(.6, 8.55)[0] + 12, at(0, 8.55)[1], t['dial'][1], BLUE, 'start', 16, True)
     s.text(*at(.56, 3.3), t['mark'], at='start', size=16, bold=True)

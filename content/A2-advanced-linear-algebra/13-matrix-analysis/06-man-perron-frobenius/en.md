@@ -29,7 +29,7 @@ The share is the first number divided by the sum of both, for example $9/25=0.36
 
 ![Figure 1. The share of the first dial, for both starts. The two lines swing round one third and come nearer at each beat.](figs/01-en.svg)
 
-A push with the share one third is $(1,2)$. The plate makes $(5,10)$ of it, which is $5$ times the same push. So $(1,2)$ is an eigenvector, a push that keeps its direction, and its eigenvalue is $5$. Both numbers in it are positive. Such a direction, and the number that belongs to it, is what a plate without minus signs promises. It is the subject of the **theorem of Perron**: a plate with positive entries has exactly one direction with positive entries that it keeps, and every start comes to it in the end.
+A push with the share one third is $(1,2)$. The plate makes $(5,10)$ of it, which is $5$ times the same push. So $(1,2)$ is an eigenvector, a push that keeps its direction, and its eigenvalue is $5$. Both numbers in it are positive. Such a direction, and the number that belongs to it, is what a plate without minus signs promises. It is the subject of the **theorem of Perron**: a plate with positive entries has exactly one direction with positive entries that it keeps. Every start without minus signs comes to it in the end, except the push $(0,0)$.
 
 For this plate one can look behind the curtain, since the other eigenvector is $(1,-1)$ with the eigenvalue $-1$. Oliver's start is $\frac13(1,2)+\frac23(1,-1)$. The first part grows by $5$ at each beat, and the second only changes its sign. After four beats the push is $\frac{625}3(1,2)+\frac23(1,-1)=(209,416)$. But for a plate with a thousand dials nobody knows the eigenvectors. Why should there be a positive one at all?
 
@@ -37,26 +37,26 @@ For this plate one can look behind the curtain, since the other eigenvector is $
 
 ## Two numbers that close in
 
-Alice divided instead. Take a push with positive numbers, let the plate answer, and divide the answer by the push, each dial for itself. For $(1,4)$ the answer is $(9,16)$. The first dial has become $9$ times as large, and the second $4$ times.
+Alice divided instead. Take a push with positive numbers, let the plate answer, and divide the answer by the push, each dial for itself. She followed Oliver's pushes from beat 1 on. For $(1,4)$ the answer is $(9,16)$. The first dial has become $9$ times as large, and the second $4$ times.
 
 | Push | Answer | Least quotient | Largest quotient |
 |---|---|---:|---:|
-| $(1,\,1)$ | $(3,\,7)$ | 3 | 7 |
 | $(1,\,4)$ | $(9,\,16)$ | 4 | 9 |
 | $(9,\,16)$ | $(41,\,84)$ | 4.56 | 5.25 |
 | $(41,\,84)$ | $(209,\,416)$ | 4.95 | 5.10 |
+| *another start:* $(1,\,1)$ | $(3,\,7)$ | 3 | 7 |
 
-The $5$ always lies between the two quotients, and there is a reason. If each dial becomes at least $4$ times as large, the answer is at least $4$ times the push, dial by dial. Now send both in again. The plate only multiplies by positive numbers and adds, so the larger push gives the larger answer, and there are at least $4$ times $4$ after two beats, and $4^k$ after $k$ beats. So the long run cannot grow by less than $4$ for each beat. In the same way it cannot grow by more than $9$.
+From beat to beat the quotients close in on $5$, and the $5$ always lies between them. There is a reason. If each dial becomes at least $4$ times as large, the answer is at least $4$ times the push, dial by dial. Now send both in again. The plate only multiplies by positive numbers and adds, so the larger push gives the larger answer, and there are at least $4$ times $4$ after two beats, and $4^k$ after $k$ beats. So the long run cannot grow by less than $4$ for each beat. In the same way it cannot grow by more than $9$.
 
 A single minus sign would spoil this, for it turns "larger" into "smaller". That is what the umbrella stand is for.
 
-![Figure 3. The least and the largest quotient for the four pushes of the table. Each bar holds the 5.](figs/03-en.svg)
+![Figure 3. The least and the largest quotient. The three upper bars belong to Oliver's pushes after beats 1, 2 and 3. The bar below belongs to another start, (1, 1). Each bar holds the 5.](figs/03-en.svg)
 
-These are the **bounds of Collatz and Wielandt**. They are a gift to anybody who calculates, because they say at each beat how much one can still be wrong. For the push $(1,1)$ the quotients are the sums of the rows, here $3$ and $7$. So the number lies between the least and the largest row sum, and one sees that much without a single beat.
+These are the **bounds of Collatz and Wielandt**. They say at each beat how much one can still be wrong. The last row of the table is a start of its own. For the push $(1,1)$ the quotients are the sums of the rows, here $3$ and $7$. So the number lies between the least and the largest row sum, and one sees that much without a single beat.
 
 ## The push that cannot be improved
 
-Now the reason for the positive direction. Give each push a mark, its least quotient. (A dial at $0$ is left out, since one cannot divide by it.) Which push has the best mark?
+Now the reason for the positive direction. Give each push a mark, its least quotient. (A dial at $0$ is left out, since one cannot divide by it. So $(1,0)$ with the answer $(1,4)$ has the mark $1$, and $(0,1)$ with the answer $(2,3)$ has the mark $3$.) Which push has the best mark?
 
 ![Figure 4. The quotients of both dials over the share of the first dial. The thick line is the smaller of the two, the mark of the push. Its top lies at one third, where both quotients are 5.](figs/04-en.svg)
 
@@ -64,17 +64,17 @@ Take $(1,1)$ with the mark $3$. The answer is $(3,7)$. Three times the push woul
 
 This works for each size of a positive plate. As long as there is a surplus on any dial, one beat spreads it over all dials and the mark goes up. So the push with the best mark $s$ has no surplus at all. Its answer is exactly $s$ times itself, and it is an eigenvector. And its numbers are all positive, because a positive plate makes a positive answer of each push that is not the vector 0.
 
-What about the other eigenvectors? Let $\mathbf w$ be a push with plus signs and minus signs, and let the plate multiply it by $\lambda$. In each row something cancels. If one takes all minus signs away from $\mathbf w$, nothing cancels any more, and each dial of the answer becomes larger in size. So the push without its signs has all quotients above $\lvert\lambda\rvert$, and its mark is at most $s$. Hence $\lvert\lambda\rvert<s$. With complex numbers it is the same, since arrows that point in different directions add up to less than their lengths. So the other parts of a start fall behind, and the positive direction is left.
+What about the other eigenvectors? Let $\mathbf w$ be a push with plus signs and minus signs, and let the plate multiply it by $\lambda$. In each row something cancels. Now take all minus signs away from $\mathbf w$. Nothing cancels any more, and each dial of the answer becomes larger in size than before. Before, it was $\lvert\lambda\rvert$ times as large as the dial of the push. So now all quotients are above $\lvert\lambda\rvert$, and the mark, which is one of them, is above $\lvert\lambda\rvert$ too. But no mark is above $s$. Hence $\lvert\lambda\rvert<s$. With complex numbers it is the same, since arrows that point in different directions add up to less than their lengths. So the other parts of a start fall behind, and the positive direction is left.
 
 ## When a 0 is in the plate
 
-Oliver looked at the card again. It spoke of minus signs. It said nothing of a $0$, and $0$ is no minus sign. He tried three plates:
+Oliver looked at the card again. It said nothing of a $0$. He tried three plates:
 
 $$\begin{pmatrix}0&1\\1&0\end{pmatrix}\qquad\begin{pmatrix}1&1\\0&1\end{pmatrix}\qquad\begin{pmatrix}0&1\\1&1\end{pmatrix}$$
 
-The first exchanges the two dials. His $(1,0)$ became $(0,1)$, then $(1,0)$, and so on until tea. It has the positive eigenvector $(1,1)$ with the eigenvalue $1$, but $(1,-1)$ belongs to $-1$, and this is just as large in size. Nobody falls behind.
+The first exchanges the two dials. His $(1,0)$ became $(0,1)$, then $(1,0)$, and so on until tea. It has the positive eigenvector $(1,1)$ with the eigenvalue $1$, but $(1,-1)$ belongs to $-1$, and this is just as large in size. So no part falls behind.
 
-With a $0$ in the plate one needs a map. Draw a dot for each dial, and an arrow from dial $j$ to dial $i$ if the entry $a_{ij}$ is positive, so if dial $j$ feeds dial $i$.
+With a $0$ in the plate one needs a map, which books call a directed graph. Draw a dot for each dial, and an arrow from dial $j$ to dial $i$ if the entry $a_{ij}$ is positive, so if dial $j$ feeds dial $i$.
 
 ![Figure 5. The maps of the three plates. An arrow goes from a dial to each dial that it feeds.](figs/05-en.svg)
 
@@ -84,19 +84,18 @@ With a $0$ in the plate one needs a map. Draw a dot for each dial, and an arrow 
 | The street with one direction | no, never from 1 to 2 | no | the share of the second dial fades away |
 | The loop | yes | yes, in two beats | one positive direction |
 
-If each dial can be reached from each dial, the plate is called **irreducible**. Then there is still one positive direction and no second one, for the surplus reaches all dials if it is given time. But another eigenvalue can be just as large in size. If some number of beats is enough for all pairs at once, so if some power of the plate has positive entries only, the plate is called **primitive**. Then everything holds as for a positive plate. The loop on the second dial makes the difference: there a push may wait for one beat and get out of step.
+If each dial can be reached from each dial, the plate is called **irreducible**. Then there is still one positive direction and no second one, for in time the surplus visits every dial, though perhaps not all at the same time. (The notes below say how the proof gets round this.) But another eigenvalue can be just as large in size. If some number of beats is enough for all pairs at once, so if some power of the plate has positive entries only, the plate is called **primitive**. Then everything holds as for a positive plate. The loop on the second dial makes the difference, for there a part of the push may wait for one beat.
 
 ![Figure 6. The share of the first dial for both starts, under each of the three plates. Orange starts with (1, 0), blue with (0, 1). Only the last plate brings the two lines together at a share between 0 and 1.](figs/06-en.svg)
 
 ## What people count with it
 
-Very many things in the world are not negative: animals, visitors, prices. The last plate is a family of moles, who live under the Valley of Engines too. The first dial counts the young ones and the second the grown ones. Each grown mole has one young one in a year and lives on, and each young one grows up. The numbers run $(1,0)$, $(0,1)$, $(1,1)$, $(1,2)$, $(2,3)$, $(3,5)$. In the long run they grow by the factor $1.618$ a year, the positive solution of $\lambda^2=\lambda+1$, and $38$ of a hundred are young, whatever the family looked like at the start.
+Many things that people count are never negative, such as animals and visitors. The last plate is a family of moles, who live under the Valley of Engines too. The first dial counts the young ones and the second the grown ones. Each grown mole has one young one in a year and lives on, and each young one grows up. The numbers run $(1,0)$, $(0,1)$, $(1,1)$, $(1,2)$, $(2,3)$, $(3,5)$. In the long run they grow by the factor $1.618$ a year, the positive solution of $\lambda^2=\lambda+1$, and $38$ of a hundred are young, whatever the family looked like at the start.
 
 | What the dials count | What the plate says | What the positive direction tells |
 |---|---|---|
 | Animals of each age | Who has young ones, who lives on | The share of each age in the long run |
-| Visitors of web pages | Where the links lead | An order of the pages, for a search |
-| Prices of goods | How much of each good goes into another | Prices for which each trade gains the same share |
+| Visitors of web pages | Where the links lead | The share of the visitors on each page, by which a search can order the pages |
 
 ## The road so far
 
@@ -131,9 +130,11 @@ Oliver counted back in the table. Four beats had been enough to forget who had s
 
 How to read the signs: $(A\mathbf x)_i$ is dial $i$ of the answer, $x_i$ is dial $i$ of the push, and $\min_i$ means the least of these quotients. For $n=1$ one counts a way from dial 1 to itself only if the single entry is positive.
 
-Three things are still owed. That a push with the best mark exists is taken here on trust, and the proof is in section 13.6 of the handbook. Why is there no second positive direction $\mathbf y$? By the bounds it would belong to $s$ too. Take away from $\mathbf x$ as much of $\mathbf y$ as one can without a minus sign. Then a push with a $0$ on some dial is left. It belongs to $s$ as well, but the plate makes a positive answer of it, and this does not fit.
+Three things are still owed. That a push with the best mark exists is taken here on trust. The proof is in section 13.6 of the volume on advanced linear algebra in the Math 3.0 handbook. Why is there no second positive direction $\mathbf y$? By the bounds it would belong to $s$ too. Take away from $\mathbf x$ as much of $\mathbf y$ as one can without a minus sign. Then a push with a $0$ on some dial is left. It belongs to $s$ as well, but the plate makes a positive answer of it, and this does not fit.
 
-And why is the multiplicity 1, without a second copy of $s$ hidden in a stair? A stair, a Jordan block with $s$ on it, would make some push grow like $k\,s^k$. But each push is smaller in size, dial by dial, than some multiple $c\,\mathbf x$, and that grows like $c\,s^k$ only. For an irreducible plate one repeats the proof with $(I+A)^{n-1}$ in the place of the one beat that spreads the surplus. In this plate a push may wait on its way, and no way needs more than $n-1$ steps.
+And why is the multiplicity 1? Since there is only one direction for $s$, a second copy of $s$ would have to stand in a Jordan block with $s$ twice on the diagonal and a $1$ beside it. The powers of such a block have the entry $k\,s^{k-1}$, so for some push the answer after $k$ beats, divided by $s^k$, would grow without end. But each push is smaller in size, dial by dial, than some multiple $c\,\mathbf x$. After $k$ beats it is still smaller than $c\,s^k\,\mathbf x$, so it cannot grow like that.
+
+For an irreducible plate one sends the surplus through $(I+A)^{n-1}$ in the place of $A$. The $I$ lets a part of the surplus wait on each dial, and no way needs more than $n-1$ steps, so now it stands on all dials at the same time.
 
 ## Alice's notebook
 
@@ -144,7 +145,7 @@ And why is the multiplicity 1, without a second copy of $s$ hidden in a stair? A
 | The best mark | A surplus that spreads over all dials | See why a positive eigenvector exists |
 | Irreducible | A map with a way from everywhere to everywhere | Check a plate that has zeros |
 | Primitive | A loop where a push may wait | Be sure that nothing swings for ever |
-| The swap | Two dials that take turns | Remember what zeros can do |
+| The swap | Two dials that take turns | Know a plate that never settles |
 
 ## Think about it
 

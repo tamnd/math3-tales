@@ -88,6 +88,7 @@ if __name__ == '__main__':
     assert tuple(a - 3 * b for a, b in zip((17, 33), (3, 7), strict=True)) == (8, 12) and min(quotients(A, (3, 7))) == F(33, 7) > 3
     assert round(33 / 7, 2) == 4.71 and round(17 / 3, 2) == 5.67
     assert max(least(F(k, 300)) for k in range(301)) == 5 == least(F(1, 3))
+    assert least(F(1)) == 1 and least(F(0)) == 3
     # signs cancel: (1, -1) without signs is (1, 1), and each row gives less than 3 and 7
     assert all(abs(a) < b for a, b in zip(push(A, (1, -1)), push(A, (1, 1)), strict=True))
     # zeros
@@ -95,6 +96,8 @@ if __name__ == '__main__':
     assert push(SWAP, (1, 1)) == (1, 1) and push(SWAP, (1, -1)) == (-1, 1)
     assert walk(ONEWAY, (0, 1), 4) == [(0, 1), (1, 1), (2, 1), (3, 1), (4, 1)] and walk(ONEWAY, (1, 0), 3)[-1] == (1, 0)
     assert product_of(LOOP, LOOP) == ((1, 1), (1, 2))
+    # the swap: the surplus visits both dials but never stands on both, and I + SWAP puts it on both
+    assert all(min(v) == 0 for v in walk(SWAP, (0, 4), 6)) and min(push(((1, 1), (1, 1)), (0, 4))) > 0
     assert [(irreducible(m), primitive(m)) for m in (SWAP, ONEWAY, LOOP, A)] == [(True, False), (False, False), (True, True), (True, True)]
     fib = walk(LOOP, (1, 0), 6)
     assert fib == [(1, 0), (0, 1), (1, 1), (1, 2), (2, 3), (3, 5), (5, 8)]
