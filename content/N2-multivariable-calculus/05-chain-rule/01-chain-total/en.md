@@ -5,7 +5,7 @@ quote: "Passengers are asked not to shout at the mountain. It has not moved."
 by: "Notice in cabin number 2"
 ---
 
-All afternoon no place on the mountain grew colder, and still Oliver had to put on a second jumper.
+That afternoon no place on the mountain grew colder, and yet Oliver put on a second jumper after a minute and a half in the cable.
 
 He rode with Alice and Professor Abel in cabin number 1 of the cable, and he sat in front. Beside the cable stood masts, and each mast had a thermometer. The keeper of the cable, a woman who owned two cabins, one clock and a great many thermometers, had copied their numbers into her book at noon. By evening not one of them had changed. But the cabin had a thermometer too, at its window, and that one was falling. The keeper wanted to know how fast, in degrees per minute, because at 2 degrees per minute she has to give out blankets.
 
@@ -17,7 +17,7 @@ How can it get colder for the traveller when it gets colder nowhere?
 
 The keeper unrolled her map. The lower station is at $(0,0)$. The first number of a place counts the way to the east and the second the way to the north, and the unit is 100 metres. In the north-east lies a glacier, so it is colder the farther one goes to the east and to the north. From her thermometers she had found a rule: at the place $(x,y)$ it is $12-\frac{1}{10}xy$ degrees.
 
-The engine has a rule as well. After $t$ minutes the cabin is at the place $(2t,\,3t^2)$. It goes east at a steady pace, and to the north it becomes faster and faster.
+The engine has a rule as well. After $t$ minutes the cabin is at the place $(2t,\,3t^2)$. It goes east at a steady pace, and to the north it becomes faster and faster. On the map its rope makes a bend, which is unusual for a cable.
 
 | Minute $t$ | Place of the cabin | Degrees at this place |
 |---:|---|---:|
@@ -46,7 +46,7 @@ But he had counted each metre twice. The 0.3 belongs to the metres to the east, 
 | through the north | 6 | $-0.2$ | $-1.2$ |
 | both ways together | | | $-1.8$ |
 
-Along one way the numbers are multiplied: so many metres in a minute, so many degrees for each metre. The ways themselves are added, because the cold at the window loses a little through each of them. Here and now it falls by 1.8 degrees per minute, and there is no blanket yet.
+Along one way the numbers are multiplied: so many hundreds of metres in a minute, so many degrees for each hundred metres. The ways themselves are added, because the cold at the window loses a little through each of them. Here and now it falls by 1.8 degrees per minute, and there is no blanket yet.
 
 ![Figure 3. From the clock to the thermometer there are two ways. Multiply along each way, then add.](figs/03-en.svg)
 
@@ -72,9 +72,9 @@ The two slopes form an arrow on the map, the gradient (Chapter 4). At $(2,3)$ it
 
 $$(-0.3,\,-0.2)\cdot(2,\,6)=-0.6-1.2=-1.8$$
 
-From A1 Chapter 10 we know the picture of it: the length of one arrow times the shadow that the other throws on it. So for the cold only the part of the velocity counts that lies along the gradient. If the cabin went back with the velocity $(-2,-6)$, it would get warmer by 1.8 degrees per minute.
+The picture of it is in the volume on linear algebra (A1, Chapter 10): the length of one arrow times the length of the shadow that the other throws on its line. If the shadow falls in the opposite direction, the product gets a minus sign. So it is here: the gradient points to the valley, the cabin goes towards the glacier, and the shadow of the velocity falls backwards. If the cabin went back with the velocity $(-2,-6)$, the shadow would fall forwards, and it would get warmer by 1.8 degrees per minute.
 
-And then there was cabin number 2, which crossed the same place a little later on the other rope, with the velocity $(2,-3)$. Its thermometer stood still, since $(-0.3)\cdot2+(-0.2)\cdot(-3)=-0.6+0.6=0$. At that moment it was moving exactly along a line of equal cold. Nobody in it noticed anything, and they played cards.
+And then there was cabin number 2, which crossed the same place a little later on a second rope, with the velocity $(2,-3)$. The number on its thermometer stood still, since $(-0.3)\cdot2+(-0.2)\cdot(-3)=-0.6+0.6=0$. At that moment it was moving exactly along a line of equal cold.
 
 ![Figure 4. The place (2, 3) with the gradient and the velocities of both cabins. The gradient is drawn ten times as long. Cabin 2 touches the line of 11.4 degrees.](figs/04-en.svg)
 
@@ -90,13 +90,19 @@ The rate $-1.8$ speaks about one moment. In the next half minute the cabin gets 
 
 The last mistake is less than two hundredths of its step of 0.01. That is what counts: the mistake becomes small even when one divides it by the step. But why must it?
 
-Alice took the last mistake apart. In 0.01 minutes the cabin should go $0.06$ to the north. In truth it goes $3\cdot1.01^2-3=0.0603$. The first machine makes a mistake of $0.0003$, and the slope $-0.2$ turns it into $-0.00006$ degrees. The second machine makes its own mistake, because the slopes change a little under way: the cold really falls by a further $\frac1{10}\cdot0.02\cdot0.0603=0.0001206$ degrees. Together that is $0.0001806$, and nothing is left over.
+Alice took the last mistake apart. In 0.01 minutes the engine should bring the cabin $0.06$ to the north. In truth it brings it $3\cdot1.01^2-3=0.0603$. That is the mistake of the first machine. The second machine makes its own mistake, because the slopes change a little under way.
 
-It is the same for other machines. The mistake of the first one is small compared with the step, and the slopes of the second one only multiply it by a fixed number. The mistake of the second one is small compared with the move of the cabin, and for short steps this move is at most a fixed number of times as long as the step. So both are small compared with the step. In this argument nobody divides by the move of the cabin, and therefore the cabin is even allowed to stand still.
+| Whose mistake | How it arises | Degrees lost in addition |
+|---|---|---:|
+| the engine | $0.0003$ too far north, times the slope $0.2$ | $0.00006$ |
+| the mountain | $\frac1{10}$ times both moves, $\frac1{10}\cdot0.02\cdot0.0603$ | $0.0001206$ |
+| together | | $0.0001806$ |
+
+It is the same for other machines. The mistake of the first one is small compared with the step, and the slopes of the second one only multiply it by a fixed number. The mistake of the second one is small compared with the move of the cabin: here it is $0.00012$ for a move of about $0.064$. And the move is not much longer than the step, here about 6.4 times as long. So both mistakes are small compared with the step.
 
 There is one condition. At the place of the cabin a flat board must fit the cold in all directions at once, with a mistake that is small compared with the distance. This is what "differentiable" meant in Chapter 4.
 
-## The spring where two slopes knew nothing
+## The spring where two slopes were not enough
 
 On a meadow above the cable there is a spring, and we count the places from there. Due east of it, due west, north and south it is 12 degrees everywhere. So both slopes at the spring are 0, and Oliver concluded that a walker loses nothing at the spring, whichever way he goes.
 
@@ -106,15 +112,15 @@ Alice walked to the north-east, equally far to the east and to the north, and re
 |---|---:|---:|---:|---:|
 | Degrees | 12 | 11.995 | 11.95 | 11.5 |
 
-At $(t,t)$ it is $\frac t2$ degrees colder. The cooling starts at once, at the rate $\frac12$, while the rule of the two ways says $0\cdot1+0\cdot1=0$. (The formula of this odd meadow is $12-\frac{x^2y}{x^2+y^2}$, with 12 at the spring.) The chain rule is not to blame. At the spring no flat board fits. The level board of the two slopes is wrong by $\frac t2$ at $(t,t)$, and that is not small compared with the distance. Two slopes speak about two directions. Only if the cold is differentiable here do they speak for all the others.
+At $(t,t)$ it is $\frac t2$ degrees colder. The cooling starts at once, at the rate $\frac12$, while the rule of the two ways says $0\cdot1+0\cdot1=0$. (The formula of this odd meadow is $12-\frac{x^2y}{x^2+y^2}$, with 12 at the spring.) At the spring no flat board fits, so the condition of the chain rule is missing. The level board of the two slopes is wrong by $\frac t2$ at $(t,t)$, and that is not small compared with the distance. Two slopes speak about two directions. Only if the cold is differentiable here do they speak for all the others.
 
-![Figure 5. Left, three walks from the spring. Right, the thermometer on each walk: two stay at 12, and the one between them falls at once.](figs/05-en.svg)
+![Figure 5. Left, three walks from the spring. Right, the thermometer at the places of each walk: two walks stay at 12, and the one between them falls at once.](figs/05-en.svg)
 
 ## What the keeper does with it
 
 Since then the keeper no longer rides along to measure. She keeps one list of slopes, which belongs to the mountain, and one list of speeds, which belongs to the engine. If she gets a new engine, she changes the second list only.
 
-Oliver discovered that he had received an old rule as a present. How fast does the product $xy$ grow when both factors change? Multiplying is a machine too. Its slope for $x$ is $y$, and its slope for $y$ is $x$. So the rate is $y$ times the speed of $x$ plus $x$ times the speed of $y$, and at minute 1 that is $3\cdot2+2\cdot6=18$. This is the product rule of N1.
+Oliver discovered that he had received an old rule as a present. How fast does the product $xy$ grow when both factors change? Multiplying is a machine too. Its slope for $x$ is $y$, and its slope for $y$ is $x$. So the rate is $y$ times the speed of $x$ plus $x$ times the speed of $y$, and at minute 1 that is $3\cdot2+2\cdot6=18$. This is the product rule for one variable. It is also the sum from the table once more, because the cold is $12-\frac1{10}xy$, and a tenth of 18 is 1.8.
 
 ## The road so far
 
@@ -129,9 +135,9 @@ Oliver discovered that he had received an old rule as a present. How fast does t
 | Along one way is lost.
 |
 | But east and north are two such ways,
-| So add them when you're through,
-| And take the slopes from where you are,
-| Not where you're going to.
+| Add both, and you are through.
+| And take the slopes from where you are:
+| The old ones will not do.
 :::
 
 At the upper station the keeper unlocked her engine house. In it stood a machine with two handles in place of one clock, and each handle turned each wheel. How many ways are there now from a handle to the last dial, and who is going to keep count of them?
@@ -146,7 +152,7 @@ At the upper station the keeper unlocked her engine house. In it stood a machine
 >
 > **Condition.** The partial derivatives of $g$ alone are not enough.
 
-The sign $\circ$ is read from right to left: $g\circ f$ means first $f$, then $g$. In the tale $\gamma(t)=(2t,3t^2)$ is the cabin and $g$ is the cold. $\nabla g$ is the gradient, the arrow of the two slopes. The letter $D$ stands for the total derivative, the linear machine that belongs to the flat board at a place. So the second line says: the board of the whole is the board of the first machine followed by the board of the second one, and the second board is taken at the place where the first machine has put us.
+The sign $\circ$ is read from right to left: $g\circ f$ means first $f$, then $g$. In the tale $\gamma(t)=(2t,3t^2)$ is the cabin and $g$ is the cold. $\nabla g$ is the gradient, the arrow of the two slopes. The letter $D$ stands for the total derivative, the linear machine that belongs to the flat board at a place. So the second line says: the board of the whole is the board of the first machine followed by the board of the second one, and the second board is taken at the place where the first machine has put us. In the next tale the boards become tables of numbers.
 
 ## Alice's notebook
 
@@ -154,7 +160,7 @@ The sign $\circ$ is read from right to left: $g\circ f$ means first $f$, then $g
 |---|---|---|
 | A function of a function | The thermometer hears of the clock through the place | See which machine comes first |
 | Multiply along a way, add the ways | $-0.6$ through the east, $-1.2$ through the north | The rate for somebody who moves |
-| Gradient times velocity | Cabin 2 plays cards on a line of equal cold | See when nothing changes |
+| Gradient times velocity | Cabin 2 moves along a line of equal cold | See when nothing changes |
 | Two small mistakes | $0.00006$ and $0.0001206$ | Why the rule is exact for a moment |
 | Differentiable, not only two slopes | The walk from the spring to the north-east | Know when the rule may be used |
 

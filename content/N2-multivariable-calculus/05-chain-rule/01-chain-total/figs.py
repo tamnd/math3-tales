@@ -10,7 +10,7 @@ TEXT = {
         window='at the window', masts='on the masts', east='east', north='north', unit='unit: 100 metres', station='lower station', degrees='degrees', minute='min',
         clock='clock', place='place', warm='cold', box=['one minute', 'more'], out=['thermometer', 'per minute'], times='multiply', add='add',
         grad=['gradient', '10 times as long'], one='cabin 1', two='cabin 2', line='degrees here',
-        walks=['to the east', 'to the north-east', 'to the north'], spring='spring', thermo='thermometer', way='way to the east or the north',
+        walks=['to the east', 'to the north-east', 'to the north'], spring='spring', thermo='thermometer', way='t', both=['(t, 0), (0, t)', '(t, t)'],
         road=[('Two machines', 'clock, place, cold'), ('One way', 'multiply'), ('All ways', 'add'),
               ('Two arrows', 'gradient · velocity'), ('Take care 1', 'slopes from this place'), ('Take care 2', 'a flat board must fit')],
         titles=['A cable over a slope with four masts. The thermometers on them show 12, 11.9, 11.4 and 10.0 degrees. In the cabin Oliver sits in front of Alice and Abel. Below stands the keeper with her book',
@@ -23,8 +23,8 @@ TEXT = {
         window='ở cửa sổ', masts='trên các cột', east='đông', north='bắc', unit='đơn vị: 100 mét', station='ga dưới', degrees='độ', minute='phút',
         clock='đồng hồ', place='vị trí', warm='nhiệt độ', box=['thêm', 'một phút'], out=['nhiệt kế', 'mỗi phút'], times='nhân', add='cộng',
         grad=['gradient', 'vẽ dài gấp 10 lần'], one='cabin 1', two='cabin 2', line='độ ở đây',
-        walks=['về phía đông', 'về đông bắc', 'về phía bắc'], spring='mạch nước', thermo='nhiệt kế', way='quãng đường về phía đông hoặc bắc',
-        road=[('Hai cỗ máy', 'giờ, chỗ, nhiệt độ'), ('Một đường', 'nhân'), ('Mọi đường', 'cộng'),
+        walks=['về phía đông', 'về đông bắc', 'về phía bắc'], spring='mạch nước', thermo='nhiệt kế', way='t', both=['(t; 0), (0; t)', '(t; t)'],
+        road=[('Hai cỗ máy', 'thời gian, chỗ, độ'), ('Một đường', 'nhân'), ('Mọi đường', 'cộng'),
               ('Hai mũi tên', 'gradient · vận tốc'), ('Cẩn thận 1', 'độ dốc tại chỗ này'), ('Cẩn thận 2', 'tấm ván phải áp sát')],
         titles=['Đường cáp trên sườn núi có bốn cột. Nhiệt kế trên cột chỉ 12; 11,9; 11,4 và 10,0 độ. Trong cabin, Oliver ngồi trước Alice và giáo sư Abel. Phía dưới là bác giữ cáp cầm cuốn sổ',
                 'Bản đồ với các đường xám, trên mỗi đường nhiệt độ như nhau, và đường đi của cabin với bốn chấm (0; 0), (1; 0,75), (2; 3) và (3; 6,75)',
@@ -88,10 +88,11 @@ def chart(t, num):
         x, y = pts[-1]
         s.text(x + 8, y + 5, num(deg) + '°', at='start', size=15)
     s.curve([p(*map(float, place(k / 50))) for k in range(77)], BLUE, 3)
-    for when, (dx, dy, at) in zip(TIMES, ((12, -12, 'start'), (14, 6, 'start'), (14, 6, 'start'), (14, 2, 'start')), strict=True):
+    for when, (dx, dy, at) in zip(TIMES, ((-12, -16, 'end'), (14, 6, 'start'), (14, 6, 'start'), (14, 2, 'start')), strict=True):
         x, y = p(*map(float, place(when)))
         s.dot(x, y, ORANGE, 7)
-        s.rect(x + dx - 3, y + dy - 15, 66 if when != 1 else 50, 20, '#fff', opacity=.85)
+        if when:
+            s.rect(x + dx - 3, y + dy - 15, 66 if when != 1 else 50, 20, '#fff', opacity=.85)
         s.text(x + dx, y + dy, num(when) + ' ' + t['minute'], at=at, size=15, bold=True)
     s.text(150, 462, t['station'], size=14)
     s.text(590, 462, t['unit'], size=14)
@@ -110,14 +111,16 @@ def flow(t, num):
         s.text(332, y - 6, t[name], bold=True)
         s.text(332, y + 18, f'{num(MOVE[k] * 100)} m', size=15)
         s.arrow(148, 138 + 24 * k, 258, y + (12 if k == 0 else -12), colour, 3)
-        s.arrow(406, y + (12 if k == 0 else -12), 540, 138 + 24 * k, colour, 3)
+        s.arrow(406, y + (12 if k == 0 else -12), 540, 121 + 27 * k, colour, 3)
         s.text(184, y + (22 if k == 0 else -12), num(MOVE[k]), size=19, bold=True)
         s.text(492, y + (20 if k == 0 else -10), '· ' + num(GRAD[k], 1), size=19, bold=True)
-        s.text(600, y + (4 if k == 0 else 6), num(MOVE[k] * GRAD[k], 1), size=20, bold=True)
-    s.rect(544, 104, 142, 92, SAND, INK, 2, 9)
-    s.text(615, 130, t['out'][0], bold=True)
-    s.text(615, 158, num(RATE, 1) + '°', size=22, bold=True)
-    s.text(615, 184, t['out'][1], size=15)
+    s.rect(544, 72, 142, 156, SAND, INK, 2, 9)
+    s.text(615, 96, t['out'][0], bold=True)
+    for k, colour in enumerate((BLUE, ORANGE)):
+        s.text(640, 127 + 27 * k, num(MOVE[k] * GRAD[k], 1), colour, at='end', size=19, bold=True)
+    s.line(580, 163, 650, 163, INK, 2)
+    s.text(640, 188, num(RATE, 1) + '°', at='end', size=21, bold=True)
+    s.text(615, 215, t['out'][1], size=15)
     s.text(332, 146, t['times'] + ' →', size=15)
     s.text(332, 168, t['add'] + ' ↓', size=15)
     return s
@@ -171,9 +174,9 @@ def meadow(t, num):
     s.text(420, top - 30, t['thermo'], size=15, bold=True)
     s.text(420, 282, '0', size=14)
     s.text(630, 282, '1', size=14)
-    s.text(690, 312, t['way'], at='end', size=14)
-    s.text(q(.62, 0)[0], top - 10, f"{t['walks'][0]}, {t['walks'][2]}", size=14)
-    s.text(q(.35, 0)[0], 205, t['walks'][1], size=15)
+    s.text(668, 267, t['way'], size=17, italic=True)
+    s.text(q(.62, 0)[0], top - 12, t['both'][0], size=16, italic=True)
+    s.text(q(.4, 0)[0], 205, t['both'][1], size=16, italic=True)
     return s
 
 

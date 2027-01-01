@@ -61,6 +61,9 @@ if __name__ == '__main__':
     first, second = F('-0.2') * (dy - F('0.06')), -dx * dy / 10
     assert first == F('-0.00006') and second == F('-0.0001206') and first + second == STEPS[2][3]
     assert warmth(x, y) - warmth(*HERE) == dot(GRAD, (dx, dy)) + second
+    # the two mistakes beside the move and the step
+    move = float(dx * dx + dy * dy) ** .5
+    assert round(move, 3) == .064 and round(move / .01, 1) == 6.4 and round(float(-second) / move, 4) == .0019
     # the spring
     assert all(spring(F(k, 10), 0) == spring(0, F(k, 10)) == 12 for k in range(6))
     assert [spring(F(1, n), F(1, n)) for n in (1, 10, 100)] == [F('11.5'), F('11.95'), F('11.995')]
