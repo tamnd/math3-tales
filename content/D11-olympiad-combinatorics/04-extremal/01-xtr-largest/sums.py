@@ -1,50 +1,54 @@
-"""The numbers of D11 4.1: ten heads round the mast, Oliver's cushions, Edmund's weights, and the two benches of the play."""
+"""The numbers of D11 4.1: eight heaps round a table, the endless bench and the floor of tiles."""
+from fractions import Fraction
 from itertools import product
 
-RING = 'FESCMPHOTL'                     # the order on the bench at six o'clock; the letters are in the plan of the chapter
-TALL = dict(F=20, E=17, S=11, C=18, M=19, P=16, H=17, O=14, T=15, L=13)   # the height of each head, in cushions
-QUARRELS = 'FC FP FH FL ES EH EO ET SO ST SL CM CP CL MP MO MT PH HL OT'.split()
+STAIR = [1, 2, 3, 4, 5, 6, 7, 8]
+HILL = [1, 2, 3, 4, 5, 4, 3, 2]
+FLAT_HILL = [1, 2, 3, 4, 4, 4, 3, 2]
+BENCH = list(range(-3, 6))          # a part of the endless bench
+MOST = 12
 
 
-def halfway(h):
-    """For a ring of heads: who is exactly halfway between the two neighbours?"""
-    n = len(h)
-    return [2*h[i] == h[i-1]+h[(i+1) % n] for i in range(n)]
+def wanted(heaps):
+    """What the rule asks of each chair: half of what the two neighbours have together."""
+    n = len(heaps)
+    return [Fraction(heaps[i - 1] + heaps[(i + 1) % n], 2) for i in range(n)]
 
 
-def round_once(h):
-    """Oliver goes round once. Whoever sits too low gets as many cushions as the middle allows."""
-    h, n = list(h), len(h)
-    for i in range(1, n): h[i] = max(h[i], (h[i-1]+h[(i+1) % n]) // 2)
-    return h
-
-
-def quarrels(order):
-    return [a+b for a, b in zip(order, order[1:]+order[:1], strict=True) if a+b in QUARRELS or b+a in QUARRELS]
-
-
-START = [TALL[c] for c in RING]
-ROUNDS = [START]
-for _ in range(3): ROUNDS.append(round_once(ROUNDS[-1]))
-NEED = {c: max(START)-TALL[c] for c in RING}
-
-# the play: six heads on a round bench, and the same six on a straight one
-SIX = (4, 2, 5, 5, 8, 7)
-
-
-def best_bench(h):
-    """The straight bench: the heads lie on a stair a, a+d, a+2d ... and nobody can be lowered. The fewest cushions."""
-    n, out = len(h), []
-    for a, d in product(range(0, 30), range(-5, 6)):
-        s = [a+d*i for i in range(n)]
-        if all(x >= y for x, y in zip(s, h, strict=True)): out.append((sum(s)-sum(h), s))
-    return min(out)
+def unhappy(heaps):
+    """The chairs at which the rule fails, as (chair, sweets, wanted). Chairs count from 1."""
+    return [(i + 1, h, w) for i, (h, w) in enumerate(zip(heaps, wanted(heaps))) if h != w]
 
 
 if __name__ == '__main__':
-    print(START, [sum(r)-sum(START) for r in ROUNDS], [sum(halfway(r)) for r in ROUNDS])
-    for r in ROUNDS: print(r)
-    print(NEED, sum(NEED.values()))
-    assert sum(NEED.values()) == 40 and NEED['S'] == 9 and all(halfway([20]*10))
-    print(quarrels(RING)); assert len(quarrels(RING)) == 6
-    print([6*max(SIX)-sum(SIX), best_bench(SIX)]); assert best_bench(SIX) == (8, [4, 5, 6, 7, 8, 9])
+    half = Fraction(1, 2)
+    assert unhappy(STAIR) == [(1, 1, 5), (8, 8, 4)]
+    assert unhappy(HILL) == [(1, 1, 2), (5, 5, 4)]
+    assert unhappy(FLAT_HILL) == [(1, 1, 2), (4, 4, 3 + half), (6, 4, 3 + half)]
+    assert not unhappy([3] * 8) and sum([3] * 8) == 24
+    assert all(unhappy(h) for h in (STAIR, HILL, FLAT_HILL))
+
+    # all ways for eight chairs with 0 to 4 sweets, and for three to six chairs with 0 to 6 sweets
+    for chairs, top in ((8, 4), (3, 6), (4, 6), (5, 6), (6, 6)):
+        good = [h for h in product(range(top + 1), repeat=chairs) if not unhappy(h)]
+        assert good == [(k,) * chairs for k in range(top + 1)]
+
+    # two neighbours with 24 together, and nobody above 12
+    assert [(a, 24 - a) for a in range(25) if a <= MOST and 24 - a <= MOST] == [(12, 12)]
+
+    # the bench: each child has one more than the child on its left, and the rule holds everywhere
+    assert all(2 * b == a + c for a, b, c in zip(BENCH, BENCH[1:], BENCH[2:]))
+    # the same numbers on a floor, each tile carries the number of its column
+    assert all(4 * x == (x - 1) + (x + 1) + x + x for x in range(-50, 50))
+
+    # a row of eight chairs in which the two ends have no rule: with 0 to 4 sweets the most is always at an end too
+    for h in product(range(4), repeat=6):
+        if all(2 * h[i] == h[i - 1] + h[i + 1] for i in range(1, 5)):
+            assert max(h) in (h[0], h[-1])
+
+    # question 2: no finite bag of positive numbers, but one with debts
+    def closed(bag):
+        return all(any(a + b == c for a in bag - {c} for b in bag - {c}) for c in bag)
+    for bits in range(1, 2 ** 12):
+        assert not closed({k + 1 for k in range(12) if bits >> k & 1})
+    assert closed({-2, -1, 1, 2})

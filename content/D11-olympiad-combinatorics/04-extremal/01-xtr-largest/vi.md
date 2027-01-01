@@ -1,236 +1,148 @@
 ---
-title: Phải có người cao nhất
+title: Kẹo chia quanh bàn
+form: 2
+quote: "Không có ai nhìn thì chia đều cũng phí."
+by: "Giáo sư Abel, nói với con mèo"
 ---
 
-::: riddle
-| Đám đông nào cũng có ta,
-| trên đầu ta chỉ còn là trời cao.
-| Chẳng cần biết mặt ra sao,
-| gọi tên một tiếng, ta vào ngay thôi.
+Ở cuối khu trò chơi, chỗ cầu tàu chấm dứt và biển bắt đầu, có một gian phòng mọc lên một cây cột buồm. Cây cột chui qua lỗ hổng trên mái kính rồi nhô ra giữa đám hải âu. Chẳng thấy con tàu nào. Bác thủy thủ trông cột bảo rằng ngày trước có con tàu cũng chỉ để đỡ cái cột, mà việc ấy thì sàn nhà làm cũng được.
 
-*Chương 4. Hãy lấy cái dài nhất*
+Cạnh cột là một chiếc bàn tròn với tám cái ghế. Quanh mép bàn, chỗ người ta hay chạm hoa lá, ai đó đã sơn một câu: *Số kẹo của mỗi đứa trẻ bằng trung bình cộng số kẹo của hai đứa ngồi cạnh.* Nghĩa là lấy số kẹo của bạn bên trái cộng với số kẹo của bạn bên phải, rồi chia đôi. Hai bên có $2$ và $4$ chiếc thì bạn phải có $3$ chiếc.
+
+Sáu đứa trẻ từ bãi biển đã ngồi sẵn ở đó. Alice và Oliver ngồi vào hai ghế cuối. Bác thủy thủ đặt giữa bàn một bao kẹo, kèm một con dao to, vì bác không có gì phản đối nửa chiếc kẹo. Bác hẹn: bao giờ câu viết trên bàn đúng cùng một lúc ở cả tám ghế thì bác dọn trà.
+
+![Hình 1. Chiếc bàn với tám cái ghế. Câu viết trên mép bàn đòi hỏi ở ghế nào cũng như nhau.](figs/01-vi.svg)
+
+Vậy mỗi đứa trẻ có thể có bao nhiêu chiếc kẹo? Có thể có đứa nhiều hơn đứa khác không? Nếu muốn thử trước khi đọc tiếp, bạn hãy xếp tám cái cốc thành vòng tròn rồi chia đậu khô vào. Chia xong nhớ soát lại đủ tám cốc, kể cả chiếc cốc đầu tiên.
+
+## Oliver xây bậc thang
+
+Oliver bắt đầu từ ghế của mình rồi đi vòng sang phải. Cậu phát một chiếc, rồi hai chiếc, rồi ba chiếc, cứ thế cho đến tám. Trông ổn lắm. Đứa có $4$ chiếc ngồi giữa $3$ và $5$, mà một nửa của $8$ là $4$. Đứa có $7$ chiếc ngồi giữa $6$ và $8$, cũng đúng. Rồi cậu về đến ghế mình. Cậu có $1$ chiếc, hai bên là $8$ và $2$, nên đáng lẽ cậu phải có $5$.
+
+Uốn một cầu thang thành vòng tròn thì thế nào cũng có một chỗ rơi thẳng từ bậc cao nhất xuống bậc thấp nhất. Oliver bèn đắp một quả đồi, lên ở bên này và xuống ở bên kia. Sau đó cậu san phẳng đỉnh đồi.
+
+| Số kẹo, đi một vòng quanh bàn | Sai ở đâu | Chỗ ấy phải là |
+|---|---|---|
+| 1; 2; 3; 4; 5; 6; 7; 8 | ở số 1 và số 8 | 5 và 4 |
+| 1; 2; 3; 4; 5; 4; 3; 2 | ở số 1 và số 5 | 2 và 4 |
+| 1; 2; 3; 4; 4; 4; 3; 2 | ở số 1 và hai số 4 phía ngoài | 2, và hai lần 3½ |
+
+![Hình 2. Cầu thang và quả đồi của Oliver. Những ghế bị sai có vòng đậm bao quanh.](figs/02-vi.svg)
+
+Sửa chỗ này thì hỏng chỗ khác. Oliver có thể cứ thế làm đến bữa tối. Mà ba lần hỏng cũng chưa chứng tỏ rằng lần thứ tư phải hỏng. Nhưng Alice thì nhìn vào những chỗ bị sai, và cô bé thấy chúng có một điểm chung. Rắc rối lúc nào cũng nằm ở đống nhiều nhất và đống ít nhất. Còn lưng chừng sườn đồi thì ai cũng yên ổn.
+
+## Hỏi ai trước?
+
+Vì thế Alice không bắt đầu từ ghế số một. Cô hỏi cả tám đứa: ai nhiều kẹo nhất?
+
+Ở đây câu hỏi ấy luôn có lời đáp. Cứ đi một vòng quanh bàn, nhớ lấy đống nhiều nhất đã gặp, qua đủ tám ghế là biết. Có khi hai đứa bằng nhau và không ai hơn hai đứa ấy. Khi đó chọn đứa nào cũng được.
+
+Giả sử đứa nhiều nhất có $12$ chiếc. Theo câu viết trên bàn, hai bạn ngồi cạnh có tổng cộng $24$ chiếc. Giờ hãy xem hai bạn ấy có thể có bao nhiêu.
+
+| Bên trái | Bên phải | Tổng | Được không? |
+|---:|---:|---:|---|
+| 10 | 14 | 24 | Không, 14 lớn hơn số lớn nhất |
+| 11 | 13 | 24 | Không, 13 lớn hơn số lớn nhất |
+| 12 | 12 | 24 | Được |
+| 13 | 11 | 24 | Không, 13 lớn hơn số lớn nhất |
+
+Chỉ cần một bên kém $12$ một phần tư chiếc kẹo, bên kia đã phải hơn $12$ một phần tư chiếc, mà không ai có nhiều đến thế. Vậy hai bên đều có đúng $12$ chiếc.
+
+![Hình 3. Đứa trẻ nhiều kẹo nhất và hai bạn ngồi cạnh. Hai bạn phải có tổng cộng 24, còn vạch 12 là trần nhà chung cho tất cả.](figs/03-vi.svg)
+
+Nhưng như thế thì mỗi bạn ngồi cạnh cũng là một đứa nhiều kẹo nhất. Lại hỏi bạn ấy đúng câu vừa rồi, và những người ngồi cạnh bạn ấy cũng có $12$ chiếc. Cứ từ ghế này sang ghế kia, số $12$ đi quanh bàn cho đến khi gặp lại chính mình ở phía đối diện. Cả tám đứa có cùng một số kẹo.
+
+![Hình 4. Từ một đứa nhiều kẹo nhất, cùng một con số lan sang hai phía. Sau bốn bước thì đủ cả tám ghế.](figs/04-vi.svg)
+
+Con số $12$ không có gì đặc biệt. Đống nhiều nhất là bao nhiêu thì hai bên cũng phải bấy nhiêu. Nửa còn lại của câu trả lời thì kiểm tra rất nhanh: nếu ai cũng có như nhau thì số kẹo của mỗi người đúng bằng trung bình cộng của hai bên. Mỗi đứa ba chiếc cũng được, cả bàn hết $24$ chiếc. Năm chiếc cũng được, nửa chiếc cũng xong. Oliver mải tìm một cách chia thật khéo, hóa ra chỉ có mỗi cách chia chán nhất.
+
+::: {.verse}
+**Hỏi đống nhiều nhất**
+
+| Hỏi ngay đống kẹo lưng chừng:
+| "Bên hơn bên kém, xin đừng hỏi tôi."
+| Tìm người nhiều nhất ra ngồi:
+| "Hai bên nhiều nhất cũng thôi bằng mình.
+| Kém đi, luật cũng bất bình,"
+| Đếm ra ba đống thật tình như nhau.
+| Bằng rồi lại hỏi người sau,
+| Vòng quanh tám ghế, đâu đâu cũng bằng.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đây là buổi tối thứ tư ở Phố Thách Đố trên cầu cảng. Trên cửa có mười hai ngọn đèn, và ai thắp sáng được cả mười hai thì thắng cả khu phố. Mỗi tối mở một gian, và chỉ người thắng ở gian ấy mới được kéo một cái cần. Hôm qua, lần đầu tiên, người thắng là Oliver và Alice. Họ kéo cần số mười, và trời lại tối hơn trước. Bây giờ chỉ còn hai ngọn sáng, và tỉ số là mười bốn với mười chín, nghiêng về nhà vô địch, người mỗi tối chỉ nói một câu lúc đầu giờ và lần nào cũng đúng.
-:::
+Trong lúc chờ ấm nước, Oliver ghi mẹo này lên chiếc bao đã rỗng, gọn trong ba dòng. Một, chọn một thứ so sánh được, chẳng hạn số kẹo. Hai, nói rõ vì sao có cái lớn nhất hoặc cái nhỏ nhất. Ba, nhìn vào đúng cái ấy, xem luật buộc nó phải thế nào. Giáo sư viết thêm cái tên mà sách vở vẫn dùng: **nguyên lý cực hạn**. "Cực hạn" nghĩa là ở tận cùng, không còn gì vượt quá được nữa.
 
-Giữa gian thứ tư có một cây cột buồm. Nó chui từ dưới sàn lên, xuyên qua mái kính ra ngoài, và có vẻ chẳng là của ai cả.
+## Khi không ai nhiều nhất
 
-"Người ta xây cầu cảng quanh nó ạ?" Oliver hỏi.
+Dòng thứ hai trên bao là dòng hay bị quên. Có phải lúc nào cũng có cái lớn nhất không? Với tám đống kẹo thì có. Nhưng ngoài kia, dọc theo bờ biển, có một chiếc ghế dài mà bác thủy thủ quả quyết là không có đầu nào cả. Cứ mỗi chỗ cho một đứa trẻ ngồi, đứa nào cũng hơn đứa bên trái mình đúng một chiếc kẹo. Ở một quãng nào đó, số kẹo là $1$, $2$, $3$, $4$. Đứa có $3$ chiếc hài lòng, vì hai bên là $2$ và $4$. Nhìn đến đâu cũng thấy ai nấy hài lòng. Bên trái số $1$ là một đứa có $0$ chiếc, rồi đến những đứa nợ kẹo, đứa nợ một chiếc, đứa nợ hai chiếc.
 
-"Hay là bên dưới có một con tàu?" Alice hỏi.
+![Hình 5. Một quãng của chiếc ghế dài vô tận. Ai cũng bằng trung bình cộng của hai bên, vậy mà không có hai đứa nào bằng nhau.](figs/05-vi.svg)
 
-Talbrisk không biết. Chưa ai xuống xem bao giờ. Người ta chỉ buộc dây thừng vào nó, và ai cũng bảo dây của mình dài nhất cầu cảng. Quanh chân cột là một cái ghế dài uốn thành vòng tròn, có mười chỗ. Quanh cái ghế là đường ray, và trên đường ray là một cái máy ảnh có bánh xe, to bằng cái tủ áo. Phía sau máy buông xuống một tấm vải đen. Dưới tấm vải là hai chiếc ủng.
+Câu viết trên bàn đúng ở mọi chỗ, thế mà chẳng có hai đứa nào bằng nhau. Phép chứng minh lúc nãy biến đi đâu? Nó không bắt đầu được. Cạnh đứa nào cũng có một đứa nhiều hơn, nên không có ai nhiều nhất.
 
-"Mười người quanh cột buồm!" Talbrisk kêu. "Mười người quanh cột buồm! Mười người quanh cột buồm, và không ai ngồi cạnh người mình đang giận!"
+Alice bèn lập một bảng, ghi xem ở đâu thì được phép hỏi cái lớn nhất hay cái nhỏ nhất.
 
-"Vì mấy cái mặt," tấm vải nói.
+| Các số | Có số lớn nhất không? | Có số nhỏ nhất không? |
+|---|---|---|
+| Hữu hạn số, như tám đống kẹo | Có | Có |
+| Mọi số nguyên từ 0 trở lên | Không | Có, là số 0 |
+| 1; ½; ¼; ⅛ và cứ thế mãi | Có, là số 1 | Không, số nào cũng còn chia đôi được |
+| Mọi số nguyên, kể cả số nợ | Không | Không |
 
-Từ trong đó chui ra một người đàn bà cao, mũi dính mực. Bà là thợ ảnh. Đúng tiếng chuông cuối cùng của mười một giờ, bà bảo, cái máy sẽ chạy một vòng quanh ghế, và nó chụp ra một dải ảnh mười người, không có đầu cũng không có cuối. Dải ảnh ấy sẽ treo trên cửa suốt một năm. "Mà ai ngồi cạnh người mình giận thì cũng nhăn mặt. Họ không nhịn được. Hai mươi năm nay, tấm nào của tôi cũng có một cái mặt nhăn. Có lần tận bốn cái."
+Hàng thứ hai quý hơn ta tưởng. Lấy một tập hợp số nguyên từ $0$ trở lên, có vô hạn số cũng không sao, miễn là không rỗng. Tập hợp ấy có số nhỏ nhất. Thật vậy, cứ bốc ra một số, chẳng hạn $1000$. Những số nhỏ hơn chỉ có thể là từ $0$ đến $999$, và chừng ấy số thì đếm được hết. Vậy hãy đi từ $0$ lên, gặp số đầu tiên thuộc tập hợp thì dừng.
 
-Mười người phải ngồi vào đó, và ai cũng là người quen cũ. Có ông béo với hai cậu con trai, và ông cầm túi khoai rán. Có anh thủy thủ, cô tết hai bím tóc, và bà đội mũ cắm lông chim, tuy cái lông thì mới. Bà cụ cũng đến, cả ông cụ lật cốc và bà nuôi thằn lằn. Họ đã chen chúc với nhau suốt ba buổi tối, và điều đó chẳng tốt cho ai. Trên một tấm bảng có ghi ai đang giận ai. Có hai mươi dòng.
+## Nền nhà không có tường
 
-*Ông ấy ngồi lên mũ tôi*, trên bảng viết. *Thằn lằn của bà ấy ăn lông chim của tôi. Mòng biển tha mất khoai của tôi mà anh ta cười. Nó là em cháu.*
+Điều này dùng được ngay. Hãy hình dung một nền nhà lát gạch vuông, trải ra mãi về bốn phía. Trên mỗi viên gạch có một số nguyên chiếc kẹo, $0$ chiếc cũng được, nhưng không ai được nợ. Số kẹo ở mỗi viên bằng trung bình cộng của bốn viên có chung cạnh với viên ấy. Các viên gạch có thể khác nhau không?
 
-Nhà vô địch đã vào từ lúc nào, không một tiếng động. Nhà vô địch nhìn tấm bảng lâu bằng người ta nhìn một tờ hóa đơn, rồi nhìn mười người kia. Cây gậy gõ một cái xuống sàn.
+Ở đây không hỏi số lớn nhất được, vì có khi chẳng có số nào như thế. Nhưng số nhỏ nhất thì có, ta vừa thấy xong. Giả sử đó là $7$. Bốn viên chung quanh có tổng cộng $28$ chiếc, và không viên nào dưới $7$. Nếu một viên hơn $7$ thì phải có viên khác kém $7$. Vậy cả bốn viên đều là $7$, rồi những viên cạnh chúng cũng là $7$, và cứ từng bước từ viên này sang viên bên cạnh, ta tới được mọi viên gạch trên nền. Viên nào cũng mang cùng một số.
 
-*Cạch.* Lúc ấy là sáu giờ một phút.
+![Hình 6. Số nhỏ nhất trên nền nhà vô tận. Trước hết bốn viên chung quanh phải bằng số ấy, rồi đến những viên kế tiếp.](figs/06-vi.svg)
 
-Nhà vô địch ghé tai Talbrisk nói nhỏ mười cái tên. Talbrisk viết ra giấy, gấp lại, trèo lên cột buồm và treo nó vào một cái đinh. "Bảy điểm!" ông kêu từ trên cao. "Bảy điểm! Bảy điểm, và trước mười một giờ không ai được mở ra!"
+Nếu cho phép nợ thì kết luận này cũng sụp. Đánh số các cột gạch như đánh số chỗ ngồi trên chiếc ghế dài, rồi ghi lên mỗi viên số của cột chứa viên ấy. Khi đó bên trái cộng bên phải được gấp đôi, phía trên và phía dưới thì bằng đúng số ấy. Luật vẫn đúng ở mọi viên, mà các viên không bằng nhau.
 
-![Hình 1. Gian thứ tư lúc sáu giờ một phút. Cái máy ảnh chạy trên đường ray quanh ghế. Tít trên cột buồm là tờ giấy của nhà vô địch.](figs/1-mast.svg)
+## Con đường đã đi
 
-## Đúng ở giữa
+![Hình 7. Ba bước của nguyên lý cực hạn, và kết quả của từng bước ở bàn kẹo.](figs/07-vi.svg)
 
-"Chuyện giận nhau để sau," bà thợ ảnh nói. "Mấy cái đầu trước đã."
+Có hai dấu hiệu để nhận ra loại câu đố này. Một là có luật so sánh mỗi vật với những vật ở cạnh. Hai là có lý do để tồn tại cái lớn nhất hoặc cái nhỏ nhất. Ở giữa hàng, luật kiểu ấy nói được rất ít, vì bên này thiếu thì bên kia bù. Ra tới tận cùng thì một trong hai phía đã bị chặn.
 
-Bà đã để mười người ngồi xuống đúng thứ tự lúc họ vào, và bà không vừa ý. Ông béo cao nhất, mà cách ông hai chỗ là cậu con nhỏ, mũi vừa chạm mép dưới tấm ảnh. "Lên, xuống, lên," bà nói. "Trông như hàm răng khấp khểnh. Tôi muốn nó êm."
-
-"Êm là thế nào ạ?" Alice hỏi.
-
-"Mỗi cái đầu ở đúng chính giữa hai cái đầu bên cạnh. Không cao hơn, không thấp hơn. Thế thì chẳng có gì nhảy lên cả." Bà chỉ vào một đống cạnh lò sưởi. "Có bốn mươi cái đệm. Cái nào cũng dày như nhau. Các cháu làm bằng mấy cái đó nhé."
-
-"Dễ thôi ạ," Oliver nói.
-
-Cậu lấy đệm làm thước. Từ mặt ghế đến đỉnh đầu, ông béo cao hai mươi đệm. Bà cụ cao mười bốn. Bên trái bà là bà đội mũ, cao mười bảy, bên phải là ông cụ lật cốc, cao mười lăm. Chính giữa hai người là mười sáu. Thế là bà cụ được hai cái đệm, bà cảm ơn, và bà đã đúng chỗ. Rồi bà nuôi thằn lằn được bốn cái, còn ông cụ lật cốc được một.
-
-Nhưng bây giờ bà cụ lại sai.
-
-Oliver bỏ hết ra và làm lại cho cẩn thận. Cậu đi một vòng quanh ghế. Hết mười bốn cái đệm, và trong mười cái đầu có bốn cái đúng. Sau vòng thứ hai là mười tám cái đệm, và bốn cái đầu đúng. Sau vòng thứ ba là hai mươi cái, vẫn bốn cái đầu, và cậu bắt đầu đổ mồ hôi.
-
-![Hình 2. Cái ghế trải thành một dải, như máy ảnh nhìn thấy. Bên trên là lúc họ mới ngồi xuống. Bên dưới là sau khi Oliver đi ba vòng. Trên mỗi cái đầu nằm đúng chính giữa có một dấu xanh.](figs/1-strip.svg)
-
-"Anh chữa được người này thì hỏng người kia," cậu nói. "Họ dính hết vào nhau."
-
-"Anh toàn bắt đầu từ người ngay bên cạnh," Alice nói. "Có khi phải bắt đầu từ một người đặc biệt."
-
-"Ai đặc biệt? Người nào cũng muốn ở giữa."
-
-Mười cái đầu quanh vòng tròn phải cao thế nào thì cái nào cũng nằm đúng giữa hai cái bên cạnh? Bạn sẽ nhìn ai trước tiên?
-
-## Người cao nhất gặp rắc rối
-
-Oliver ngồi xuống đống đệm, và vì mệt nên cậu chỉ nhìn người dễ thấy nhất. Đó là ông béo.
-
-"*Ông ấy* không thể ở giữa được," cậu nói. "Em xem này. Ở giữa nghĩa là bên này có người cao hơn, bên kia có người thấp hơn. Hoặc cả hai bên đều bằng mình. Nhưng có ai cao hơn ông ấy đâu."
-
-"Thì nâng mấy người kia lên," Alice nói.
-
-"Lên đến đâu?" Cậu lại đứng dậy. "Nếu con ông ấy thấp hơn một cái đệm thì người bên kia phải *cao hơn* một cái đệm. Mà chẳng có ai cao hơn, vì ông ấy cao nhất. Vậy thì họ không được thấp hơn. Cả hai người! Họ phải cao đúng bằng ông ấy."
-
-"Được. Rồi sao nữa?"
-
-"Rồi họ cũng thành người cao nhất." Oliver từ từ quay đầu sang chỗ tiếp theo, như người ta nhìn theo một con chuột. "Và đến lượt họ cũng thế. Hai người bên cạnh *họ* cũng phải cao bằng. Cứ thế, cứ thế, hết một vòng cột buồm."
-
-Mọi người im lặng một lúc. Mười người nhìn nhau.
-
-"Bằng nhau hết à?" bà thợ ảnh hỏi. "Tôi bảo êm, mà lại được phẳng?"
-
-"Chỉ có mỗi cách ấy thôi ạ," Oliver nói. "Ai ngồi đây cũng thế. Một trăm người cũng thế. Phải có người cao nhất, và cháu chỉ cần hỏi người ấy."
-
-Họ làm thật. Cậu con lớn được ba cái đệm, còn anh thủy thủ chỉ cần một. Bà nuôi thằn lằn được bảy. Cậu con nhỏ được chín, cậu ngồi trên đó như một ông vua và cao đúng bằng bố. Cái đệm cuối cùng chui xuống dưới bà cụ, và cạnh lò sưởi không còn gì trên sàn.
-
-"Hai mươi năm nay tôi chưa bao giờ dùng hết," bà thợ ảnh nói, và bà nhìn bốn mươi cái đệm như thể chúng đã giấu bà điều gì.
-
-![Hình 3. Cả mười cái đầu cao bằng nhau. Bây giờ cái nào cũng ở đúng chính giữa, và không có cách nào khác.](figs/1-flat.svg)
-
-"Cho ông xem lại lúc cháu bắt đầu được không?" giáo sư hỏi. Ông cũng buộc một sợi dây vào cột buồm như mọi người, và sợi của ông ngắn quá. "Lúc ấy cháu có biết ai sẽ là người cao nhất đâu."
-
-"Cháu đâu cần biết ạ," Oliver nói. "Phải có người cao nhất chứ."
-
-"Tất cả bí quyết là ở đó. Trong mọi thứ, người ta lấy cái nhất: nhiều nhất hoặc ít nhất. Chẳng cần tìm ra nó. Chỉ cần nó có đấy. Rồi hỏi nó một câu mà nó không chịu nổi. Người ta gọi đó là nguyên lý cực hạn."
-
-"Nhưng nó phải có đấy đã," Alice nói.
-
-"Đúng," giáo sư nói. "Nhiều người quên chỗ này."
-
-## Bộ quả cân không bao giờ xong
-
-Bên lò sưởi, Edmund đã mở va li. Tối nay, ông bảo, ông có món cho những ai chỉ muốn mua một lần.
-
-"Một bộ quả cân," ông nói. "Đồng thau loại tốt. Quả nào cũng nặng đúng bằng hai quả khác trong bộ. Mất một quả thì lấy hai quả khác thay vào. Cả đời không phải mua quả cân nữa!"
-
-Ông bày chúng ra trên nhung. Có một quả mười sáu và hai quả tám. Có hai quả bốn, hai quả hai và hai quả một. "Mười sáu là tám với tám. Tám là bốn với bốn. Tôi cân hai lần rồi."
-
-Oliver với lấy quả mười sáu, vì nó lớn nhất, và lúc nãy hỏi cái lớn nhất thì được. Nhưng quả mười sáu chẳng phản đối gì. Nó là tám với tám.
-
-Alice tì cằm lên mép bàn. "Quả nào nhỏ nhất ạ?" cô hỏi.
-
-"Mấy quả này. Quả một."
-
-"Thế hai quả nào nặng bằng một quả ấy?"
-
-"Hai quả nửa," Edmund đáp ngay. "Chưa làm xong hẳn. Tối nay tôi làm."
-
-"Vậy là quả nhỏ nhất nặng một nửa. Thế hai quả nào nặng bằng nó?"
-
-"Hai quả một phần tư," Edmund nói, rồi ông dừng lại. Nhìn mặt thì thấy ông đang đi xuống một cái cầu thang trong đầu. Ông đi khá xa, rồi quay lên và đóng va li lại.
-
-![Hình 4. Bộ quả cân của Edmund. Quả nào cũng nặng bằng hai quả bên dưới. Dưới những quả cuối cùng thì phải là hai quả nào?](figs/1-weights.svg)
-
-"Hai quả gộp lại thì nặng hơn từng quả," Alice nói. "Vậy quả nhỏ nhất không thể bằng hai quả khác, vì hai quả ấy phải nhỏ hơn quả nhỏ nhất. Mà bộ nào đã làm xong thì phải có một quả nhỏ nhất. Vậy bộ này không bao giờ xong được."
-
-"Thảo nào," Edmund nói, "tôi làm từ tháng Tư đến giờ."
-
-"Với mấy cái đầu thì hỏi người cao nhất," Oliver nói, "còn với quả cân thì hỏi quả nhỏ nhất."
-
-Alice đã viết rồi. Cô mở một trang mới, và trên cùng là: *Hãy hỏi cái nhất*. Dòng đầu tiên là: *người cao nhất: nhìn hai người bên cạnh.* Cô nghĩ một chút rồi thêm bằng chữ nhỏ: *hoặc cái nhỏ nhất. Nhưng nó phải có đấy.*
+Rồi trà cũng đến, và được rót đều cho mọi người, theo một cách mà bác thủy thủ không giải thích. Alice ngả người ra sau, ngước nhìn lên mái kính. Từ cây cột buồm, dây chằng tỏa ra khắp phía. Cô đưa mắt lần theo một sợi dây đến cây cột kế bên, rồi từ đó lần theo sợi khác. Nếu cột nào cũng có ít nhất ba sợi dây, liệu có phải lúc nào cũng đi được một vòng về chỗ cũ mà không qua cột nào hai lần?
 
 ## Bí mật toán học
 
-Các số $x_1, x_2, \dots, x_n$ đứng thành vòng tròn, với $n \ge 3$, và mỗi số là trung bình cộng của hai số bên cạnh:
+> **Nguyên lý cực hạn.** (1) Chọn một đại lượng so sánh được. (2) Nói rõ vì sao có giá trị lớn nhất hoặc nhỏ nhất. (3) Xét đúng chỗ đạt giá trị ấy, và dùng điều này: không gì vượt quá được.
+>
+> **Vì sao tồn tại.** Một tập hợp hữu hạn và không rỗng các số luôn có số lớn nhất và số nhỏ nhất. Một tập hợp không rỗng các số nguyên từ $0$ trở lên luôn có số nhỏ nhất, kể cả khi tập hợp ấy vô hạn.
+>
+> **Ở bàn kẹo.** Gọi $M$ là số lớn nhất, $a$ và $b$ là hai số ở cạnh. Khi đó
+>
+> $$\frac{a+b}2=M,\qquad a\le M,\qquad b\le M,$$
+>
+> nên $a=b=M$. Đi từng bước một, ta được mọi số đều bằng $M$.
 
-$$x_i = \frac{x_{i-1} + x_{i+1}}{2}.$$
+Cách đọc các ký hiệu: $a\le M$ nghĩa là $a$ nhiều nhất là $M$. Nếu $a$ nhỏ hơn $M$ thì $b=2M-a$ sẽ lớn hơn $M$, mà điều đó không được phép. Với số nhỏ nhất $m$, ta chỉ việc đổi chiều các dấu: các số ở cạnh ít nhất là $m$, và vì thế bằng đúng $m$.
 
-Khi ấy tất cả đều bằng nhau. Vì có hữu hạn số, nên phải có một số lớn nhất. Gọi nó là $M$. Hai số bên cạnh nó không lớn hơn $M$, mà trung bình của chúng là $M$. Nếu một số nhỏ hơn thì số kia phải lớn hơn. Vậy cả hai đều bằng $M$. Thế thì chúng cũng là số lớn nhất, và điều ấy lại đúng cho các số bên cạnh chúng, cứ thế hết vòng.
+## Sổ tay của Alice
 
-Đó là **nguyên lý cực hạn**, và nó có ba bước:
+| Tôi biết gì | Tôi hỏi gì | Cẩn thận |
+|---|---|---|
+| Có hữu hạn vật | Cái lớn nhất hay cái nhỏ nhất, tùy ý | Có thể có hai cái cùng đứng đầu, lấy cái nào cũng được |
+| Các số nguyên từ 0 trở lên, kể cả khi vô hạn | Chỉ hỏi số nhỏ nhất | Chưa chắc có số lớn nhất |
+| Hàng vô hạn có nợ, hoặc những phần nhỏ dần mãi | Chưa chắc có cái nào ở tận cùng | Phép chứng minh không bắt đầu được, kết luận có thể sai |
+| Một luật về những vật cạnh nhau | Ở chỗ tận cùng, luật ấy buộc điều gì | Đi tiếp sang bên cạnh, và kiểm tra rằng đi được tới mọi chỗ |
 
-1. Chọn một thứ so sánh được: chiều cao, cân nặng, độ dài, số chỗ giận nhau.
-2. Kiểm tra rằng có cái lớn nhất, hoặc cái nhỏ nhất.
-3. Nhìn vào chính cái ấy, và hỏi xem quanh nó có gì.
+## Thử nghĩ xem
 
-Edmund vấp ở bước 2. Hữu hạn số thì luôn có số lớn nhất và số nhỏ nhất. Các số nguyên từ $0$ trở lên thì luôn có số nhỏ nhất, dù kéo dài mãi. Phân số thì chưa chắc. Với $1, \frac12, \frac14, \frac18, \dots$ thì quả nào cũng nặng bằng hai quả loại tiếp theo, và bộ ấy chẳng có gì sai, chỉ là nó không có chỗ hết. Với hữu hạn quả cân thì không thể được.
+1. Tám đứa trẻ ngồi thành hàng ngang chứ không thành vòng. Câu viết trên bàn đúng với sáu đứa ở giữa, còn hai đứa ngoài cùng không phải theo luật nào. Có chắc cả tám đứa bằng nhau không? Đứa nhiều kẹo nhất có thể ngồi ở đâu?
+2. Trong một cái túi có hữu hạn số nguyên, số nào cũng lớn hơn $0$. Có người bảo: số nào trong túi cũng là tổng của hai số khác cũng ở trong túi, và được phép lấy một số hai lần. Có thể như thế không? Nếu trong túi được có cả số nhỏ hơn $0$ thì sao?
+3. Mười ngọn hải đăng nối với nhau bằng những con đường, từ ngọn nào cũng đi bộ được tới mọi ngọn khác. Số đèn của mỗi ngọn bằng trung bình cộng số đèn của tất cả các ngọn ở đầu kia những con đường của nó. Mọi ngọn có cùng số đèn không? Chữ "mười" cần cho chỗ nào, và câu nói về việc đi bộ cần cho chỗ nào?
 
-::: verse
-| Đừng kê từng cái đệm vào,
-| người này vừa đúng, người nào lại sai.
-| Hỏi người không dưới một ai,
-| hai bên phải thế, kéo dài cả vòng.
-|
-| Còn như cứ xuống, xuống thêm,
-| xuống hoài chẳng gặp bậc thềm cuối đâu,
-| thì xin đừng hỏi cho lâu:
-| bé hơn vẫn đứng đằng sau, vẫn còn.
+::: {.answers}
+**Lời giải.** 1. Không. Bây giờ chia $1$, $2$, $3$ rồi cứ thế đến $8$ là đúng luật. Nhưng ở đầu hàng hoặc cuối hàng luôn có một đứa nhiều kẹo nhất. Vì nếu đứa nhiều nhất ngồi ở giữa thì hai bên cũng có chừng ấy, và cứ thế cho đến tận đầu hàng. 2. Không thể. Hãy nhìn vào số nhỏ nhất trong túi. Mỗi số khác đều lớn hơn số ấy, nên tổng của hai số khác, hay của một số lấy hai lần, lại càng lớn hơn. Nếu có số nhỏ hơn $0$ thì được: lấy $-2$; $-1$; $1$ và $2$. Khi đó $-2=(-1)+(-1)$, $-1=(-2)+1$, $1=2+(-1)$ và $2=1+1$. 3. Có. Vì chỉ có mười ngọn nên có một số lớn nhất. Các ngọn ở cạnh không thể nhiều hơn, nên phải bằng. Vì từ ngọn nào cũng đi bộ được tới mọi ngọn khác, điều này lan ra cả mười ngọn. Nếu các ngọn hải đăng tách thành hai nhóm không có đường nối, mỗi nhóm có thể có một con số riêng.
 :::
 
-## Thử tại nhà: vòng tròn các con số
+## Ghi chú lịch sử
 
-Hãy viết sáu số lên sáu mẩu giấy và xếp thành vòng tròn. Cứ đi vòng quanh, và đặt vào chỗ mỗi số trung bình cộng của hai số bên cạnh. Các số xích lại gần nhau, và số lớn nhất không bao giờ tăng. Rồi hãy xếp sáu số khác thành một hàng, và đừng bao giờ đổi số đầu với số cuối. Lần này bạn được gì?
+**Cầu thang phải hết.** Trong quyển VII của bộ *Cơ sở*, Euclid chứng minh rằng hợp số nào cũng chia hết cho một số nguyên tố nào đó. Ông lấy một ước số. Nếu ước ấy chưa phải là số nguyên tố, ông lấy tiếp một ước của nó, rồi cứ thế. Ông viết: nếu mãi không gặp số nguyên tố nào thì sẽ có một dãy số vô tận, số sau nhỏ hơn số trước, và điều đó "không thể xảy ra với các số". Trong bản in do ông biên tập, David Joyce nhận xét rằng ở đây Euclid dùng một nguyên lý mà không phát biểu ra: dãy số giảm dần thì hữu hạn. Cũng vì lẽ ấy mà Alice lúc nào cũng được phép hỏi số nguyên nhỏ nhất kể từ $0$ trở lên.
 
-::: {.play #halfway-heads}
-![](figs/play-still.svg)
-
-**Những cái đầu ở giữa.** Chạm vào một người thì người ấy được thêm một cái đệm. Có một nút để bớt đệm đi. Lúc đầu sáu người ngồi thành vòng tròn, và những cái đầu mờ ở hai mép là người ngồi vòng bên kia. Hãy đặt mỗi cái đầu đúng ở giữa. Sau đó vẫn sáu người ấy ngồi trên một cái ghế thẳng, và hai người ở hai đầu chỉ có một người bên cạnh, nên họ thế nào cũng được. Bây giờ cần ít đệm hơn nhiều. Ít đến mức nào? *Trên giấy: các chiều cao là 4, 2, 5, 5, 8 và 7.*
-:::
-
-## Câu đố
-
-1. Trên một cái ghế thẳng có năm người. Mỗi người trong ba người ở giữa cao đúng chính giữa hai người bên cạnh. Người đầu cao 10 đệm và người cuối cao 18 đệm. Ba người kia cao bao nhiêu? Và chứng minh của Oliver biến đi đâu mất?
-2. Một cái sàn lát gạch vuông kéo dài vô tận, trên mỗi viên có một số nguyên từ 1 trở lên. Số nào cũng là trung bình cộng của bốn số bên cạnh. Có nói được gì về chúng không? Bạn hỏi số lớn nhất hay số nhỏ nhất?
-3. Edmund có một bộ mới chỉ gồm bốn quả cân: $-2$, $-1$, $1$ và $2$. Hai trong số đó là bóng bay và kéo lên trên. Có phải quả nào cũng nặng bằng hai quả khác không, nếu được lấy một quả hai lần?
-
-::: answers
-**1.** 12, 14 và 16. Người cao nhất ngồi ở đầu ghế và chỉ có một người bên cạnh, nên không bắt buộc phải ở giữa, và câu hỏi của Oliver chẳng làm phiền được người ấy. **2.** Chúng bằng nhau hết. Chưa chắc có số lớn nhất, vì có vô hạn viên gạch. Nhưng phải có số nhỏ nhất. Bốn số bên cạnh nó không nhỏ hơn, mà trung bình của chúng lại bằng nó, nên cả bốn đều bằng nó, và cứ thế lan từ viên này sang viên khác. **3.** Phải: $-2 = (-1) + (-1)$, $-1 = (-2) + 1$, $1 = 2 + (-1)$ và $2 = 1 + 1$. Số nhỏ nhất là $-2$, nhưng bây giờ hai quả gộp lại có thể nhẹ hơn từng quả.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Cái đầu không phải là con số. Mỗi lần hít vào, ông béo lại cao thêm một chút. Chụp ảnh thì gần đúng là đủ. Chứng minh thì không: nếu chỉ cần "gần như ở giữa" thì trên một vòng đủ dài, các cái đầu có thể khác nhau rất nhiều.
-
-Và cũng có thể tìm ra đáp số bằng cách tính. Nếu cái đầu nào cũng ở giữa thì bước từ đầu này sang đầu kế tiếp lúc nào cũng như nhau. Đi hết vòng thì phải về đúng chỗ cũ, nên bước ấy bằng không. Đó cũng là một chứng minh tốt. Nhưng nó chỉ dùng được cho vòng tròn, còn câu hỏi của Oliver thì dùng được cả cho cái sàn lát gạch.
-
-## Trên bến tàu
-
-Chưa đến lúc ra bến. Mới chỉ có cái đồng hồ, và nó đánh bảy tiếng.
-
-"Chụp thử lần một!" bà thợ ảnh kêu, và bà biến mất dưới tấm vải. Cái máy bắt đầu kêu ro ro. Nó lăn qua ông béo, qua hai cậu con trai, hết một vòng cột buồm rồi về chỗ cũ. Mười cái đầu nằm trên một đường, thẳng như kẻ bằng thước.
-
-Bà rút dải ảnh còn ướt ra và giơ lên trước đèn. Không ai nói gì.
-
-Hai anh em nhăn mặt với nhau. Anh thủy thủ có ông khoai rán ở một bên và cô tết bím ở bên kia, và cả ba cùng nhăn. Cái lông chim chọc vào mắt ai đó. Bà cụ và ông cụ lật cốc mỗi người nhìn một phía. Còn bà nuôi thằn lằn thì ôm con thằn lằn bằng cả hai tay và trừng mắt nhìn ông béo.
-
-"Sáu chỗ giận nhau," Alice nói. "Nhưng mà họ cao bằng nhau hết rồi."
-
-Oliver nhìn những đầu dây thừng buông xuống quanh cột buồm. "Có khi mình đừng hỏi ai *không ưa* ai," cậu nói chậm rãi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Cái máy ảnh biết quay vòng**
-
-Năm 1904 William J. Johnston được cấp bằng sáng chế cho một cái máy ảnh biết quay. Bộ máy đồng hồ đưa nó chạy theo một vòng răng cưa trên chân máy, và cùng tốc độ ấy nó kéo một cuộn phim dài đi qua một khe hẹp. Thế là cả một thị trấn hay cả một trung đoàn nằm gọn trên một dải ảnh, có thể đủ một vòng 360 độ. Từ năm 1905 máy được làm ở Rochester, bang New York, và mang tên Cirkut. Người chụp phải đi vòng theo sau máy, dưới tấm vải. David Firman, người đến nay vẫn dùng loại máy này, kể rằng ông thường lọt vào chính tấm ảnh của mình.
-
-*Nguồn: David Firman, bài viết về máy ảnh toàn cảnh Cirkut trên trang walkclickmake.com, 2017.*
-:::
-
-::: card
-**Người ấy là ai? · Người cao nhất từng được đo**
-
-Phải có người cao nhất. Trong những người đã được đo chắc chắn, đó là Robert Wadlow, sinh ngày 22 tháng 2 năm 1918 ở Alton, bang Illinois. Ngày 27 tháng 6 năm 1940 người ta đo ông lần cuối, và ông cao 2,72 mét. Chưa đầy ba tuần sau ông mất. Năm lên chín, ông đã bế được bố lên cầu thang trong nhà, mà bố ông cao 1,80 mét.
-
-*Nguồn: Guinness World Records, mục về người đàn ông cao nhất, guinnessworldrecords.com, xem ngày 29 tháng 12 năm 2026.*
-:::
-
-::: links
-**Truyện sau:** 4.2, *Sợi dây dài nhất cũng có đầu*. Một sợi dây đi từ người quen này sang người quen khác, và có một người cầm đầu dây mà không trao được cho ai.
-
-**Quay lại:** 3.1, *Chỉ một chiều*. Ở đó Oliver nhìn một con số lên mãi đến khi không lên được nữa. Ở đây cậu đi thẳng đến chỗ cao nhất.
-
-**Bưu thiếp từ ga G1** (Tô pô): *"Alice thân mến, chúng tôi bán đồi. Đồi nào mua kèm hàng rào thì chắc chắn có một điểm cao nhất. Tuần trước có người mua đồi không lấy rào. Đến giờ ông ấy vẫn còn đang trèo. Edmund & Sons, Đóng và Bị chặn."*
-
-**Trong Math3 Handbook:** D11, mục 4.1, về nguyên lý cực hạn ở `def:xtr-extremal-principle`, với các số trên vòng tròn ở `ex:xtr-circle`.
-:::
+*Nguồn: Euclid, Cơ sở, quyển VII, mệnh đề 31, kèm lời dẫn của David E. Joyce, Đại học Clark, mở ngày 1 tháng 1 năm 2027.*
