@@ -4,7 +4,7 @@ An animal of a graph fills a square of 60 x 60 times k. The votes of the school 
 """
 import kit
 from landing import CREAM, DARK, INK, WOOD
-from lane import RED
+from lane import RED, basket, cart
 
 VOTES = dict(cat=13, donkey=10, parrot=6, snail=2)
 CHILDREN = 31
@@ -133,6 +133,38 @@ assert all(len(LOOKS[a]) == VOTES[a] for a in VOTES)
 def voter(kind, j, x, y, k=1.0, **more):
     """The child j, from 0 on, of those who chose this animal."""
     return kid(x, y, k, LOOKS[kind][j], hat=kind == 'donkey' and j == HAT, **more)
+
+
+# ---- where Euclid slept: the graph of Oliver, one picture for one nap
+NAPS = dict(tray=8, basket=5, wall=4, cart=3)
+assert sum(NAPS.values()) == 20
+PLACES = {'en': dict(tray='tray', basket='basket', wall='wall', cart='cart'), 'vi': dict(tray='khay', basket='giỏ', wall='tường', cart='xe')}
+
+
+def spot(x, y, k=1.0):
+    """What Oliver draws for the cat asleep: a round black thing, 36 k wide, that could be many things."""
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})"><ellipse rx="18" ry="15.5" fill="#26241f"/><path d="M4 9 Q12 8 13 1" fill="none" stroke="#8d867a" stroke-width="2.4" stroke-linecap="round"/></g>'
+
+
+def place(kind, x, y, k=1.0):
+    """A small picture of a place where Euclid sleeps, about 56 x 44 times k with its middle at (x, y)."""
+    if kind == 'tray':
+        g = f'<rect x="-27" y="-18" width="54" height="36" rx="4" fill="{RED}" stroke="{DARK}" stroke-width="2.5"/><rect x="-20" y="-11" width="40" height="22" rx="2" fill="#e8897d"/>'
+    elif kind == 'basket':
+        g = basket(0, 20, .27)
+    elif kind == 'wall':
+        g = ''.join(f'<rect x="{a}" y="{b}" width="18" height="12" rx="2" fill="#c9c2b4" stroke="{DARK}" stroke-width="1.8"/>' for a, b in ((-27, 6), (-9, 6), (9, 6), (-18, -6), (0, -6), (-27, -18), (-9, -18), (9, -18)))
+    else:
+        g = cart(0, 21, .17, donkey=False)
+    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{g}</g>'
+
+
+def naps(s, x, y, cell, columns=8):
+    """Oliver's graph without a word: eight, five, four and three round things in squares of one size."""
+    squares(s, x, y, columns, len(NAPS), cell)
+    for i, n in enumerate(NAPS.values()):
+        for j in range(n):
+            s.add(spot(x + (j + .5) * cell, y + (i + .5) * cell, cell / 50))
 
 
 # ---- the school
