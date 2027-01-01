@@ -21,7 +21,7 @@ The bills $1$ and $\frac12$ become $1+\frac12+\frac12=2$. The new bill goes back
 
 ![Figure 1. The till takes two bills, a and b, and gives back one, with the sum and the product.](figs/01-en.svg)
 
-For the first pull there are $6$ pairs to choose from, for the second $3$ and for the third $1$, which makes $18$ orders. Take a pencil and try two of them that are as different as possible. Who can find a bill of less than four crowns?
+For the first pull there are $6$ pairs to choose from, for the second $3$ and for the third $1$, which makes $18$ orders. Take a pencil and try two of them that are as different as possible. Who finds the cheaper one?
 
 Oliver had thought about it. The product is what makes it dear, and a product is small when both bills are small. So he said that one should feed the small bills first. Alice took the other way, the big ones first, so that the worst would soon be over.
 
@@ -48,7 +48,7 @@ $$
 a+b+ab+1=(a+1)(b+1)
 $$
 
-This is what the strange till does all day. It lends each of the two bills a crown, multiplies, and takes one crown back. If we look at every bill together with a borrowed crown, the till only multiplies. And in a product the order makes no difference.
+This is what the strange till does all day. It lends each of the two bills a crown and multiplies. Then it takes one crown off the result and prints the rest as the new bill. So the new bill has no crown, and for the next pull it must borrow one again. If we look at every bill together with its borrowed crown, the till only multiplies. And in a product the order makes no difference.
 
 Let us test that on Alice's order. In the last column each bill on the counter gets its borrowed crown, and then we multiply them all.
 
@@ -59,7 +59,7 @@ Let us test that on Alice's order. In the last column each bill on the counter g
 | $3,\frac14$ | $\frac{13}4$ | $\frac34$ | $4\cdot\frac54=5$ |
 | $4$ | $4$ | $4$ | $5$ |
 
-The sum changes, the product changes, and the last column stays. A quantity that no allowed move changes is called an **invariant**. This one was hidden, because nobody had written the borrowed crowns on the bills. At the end one bill $x$ is left, and $x+1=5$. So it is $4$, in all $18$ orders, and no cheaper order is waiting anywhere.
+Only the last column stays the same. A quantity that no allowed move changes is called an **invariant**. This one was hidden, because nobody had written the borrowed crowns on the bills. At the end one bill $x$ is left, and $x+1=5$. So it is $4$, in all $18$ orders, and no cheaper order is waiting anywhere.
 
 ::: {.verse}
 **The Greedy Till**
@@ -70,9 +70,9 @@ The sum changes, the product changes, and the last column stays. A quantity that
 |     And every time paid four.
 |
 | Now lend each bill one crown to wear
-|     And multiply, and five
-| Is what you get. No order there
-|     Can make it sink or thrive.
+|     And multiply, my friend.
+| It comes to five, and you may swear
+|     It's five until the end.
 |
 | When only one bill's left to pay,
 |     Take back the crown you lent.
@@ -84,7 +84,7 @@ The sum changes, the product changes, and the last column stays. A quantity that
 
 Now look at the product $2\cdot\frac32\cdot\frac43\cdot\frac54$ once more. In each fraction the number above is cancelled by the number below in the next one. Only the last number above is left, the $5$. If the bills went on with $\frac15$, $\frac16$ and so on to $\frac1{10}$, the product would climb to $11$, and the last bill would be $10$.
 
-![Figure 4. From 1 the product climbs to 2, to 3, to 4 and to 5. Each bill with its crown takes it just one step higher.](figs/04-en.svg)
+![Figure 4. We begin with 1, before any bill is there. Each bill with its crown then takes the product one step higher, to 2, 3, 4 and 5.](figs/04-en.svg)
 
 So whoever feeds in $1,\frac12,\frac13,\dots,\frac1n$ pays $n$ crowns. For ten bills there would be more than two and a half billion orders, and we have not tried a single one of them.
 
@@ -102,7 +102,7 @@ Would that go with every till? At the next stall stood a fair one. It takes two 
 
 Here there are three ends. So there cannot be any hidden quantity that fixes the last bill, and we do not need to look for one. That is a good first test. Take a small case and play it in two orders. If the ends differ, the order matters, and one has to think about the best order. If they agree, that proves nothing yet, but it is a sign that a hidden sum or a hidden product may be there.
 
-And how does one find it? One looks for a dress. Each number $x$ puts on a dress, here $x+1$, and in their dresses the numbers do something simple: they are added or multiplied. A hint is the number that changes nothing. In our till a bill of $0$ changes nothing, since $a+0+0=a$. In a multiplication it is $1$ that changes nothing. So the dress must make a $1$ out of a $0$, and $x+1$ is the simplest dress that does it.
+And how does one find it? The borrowed crown made $x+1$ out of each bill $x$. For another till it may be something else, so let us have a name for it: each number $x$ puts on a *dress*. In their dresses the numbers do something simple, they are added or multiplied. A hint is the number that changes nothing. In our till a bill of $0$ changes nothing, since $a+0+0=a$. In a multiplication it is $1$ that changes nothing. So the dress must make a $1$ out of a $0$, and $x+1$ is the simplest dress that does it.
 
 | The rule makes of $a$ and $b$ | Dress of $x$ | The dresses are |
 |---|---|---|
@@ -111,7 +111,7 @@ And how does one find it? One looks for a dress. Each number $x$ puts on a dress
 | $a+b+ab$ | $x+1$ | multiplied |
 | $\frac{ab}{a+b}$ | $\frac1x$ | added |
 
-The last row is at work in every bathroom. One tap fills the tub in $3$ hours and another one in $6$ hours. How long do both need together? One cannot add the hours. But in one hour the first tap fills $\frac13$ of the tub, and the second $\frac16$. Together that is $\frac12$, so they need $2$ hours, and $\frac{3\cdot6}{3+6}=2$. Hours are hard to join, and shares for one hour are simply added. That is why the dress of $x$ is $\frac1x$.
+The last row is at work in every bathroom. One tap fills the tub in $3$ hours and another one in $6$ hours. How long do both need together? One cannot add the hours. But in one hour the first tap fills $\frac13$ of the tub, and the second $\frac16$. Together that is $\frac12$, so they need $2$ hours, and $\frac{3\cdot6}{3+6}=2$. Hours are hard to join, and shares for one hour are simply added. That is why the dress of $x$ is $\frac1x$, and it fits for all $a$ and $b$, since $\frac1a+\frac1b=\frac{a+b}{ab}$. Here the hint from above would not have helped, for this rule has no number that changes nothing. What helped was to ask what the numbers mean.
 
 ![Figure 6. Two taps. The shares of one hour can be added: a third and a sixth make a half.](figs/06-en.svg)
 
@@ -129,19 +129,19 @@ They paid four crowns, and the till rang its bell and put out its drawer like a 
 | To add the hours, there's the rub,
 |     Would get you in a fix.
 |
-| But ask how much an hour brings:
-|     A third, a sixth, that's half.
-| So in two hours the bather sings,
-|     And both the taps may laugh.
+| But add what every hour brings:
+|     It's half the tub, no more.
+| So in two hours the bather sings
+|     And shuts the bathroom door.
 :::
 
 On the way out they passed the stand of Edmund & Sons, where lamps are given away as prizes. On the counter lay a flat box with fifteen numbered tiles and one empty place. Everything in it was in order, except that $14$ and $15$ had changed places. Who puts them right gets a lamp, said the card. Two tiles! How long can that take?
 
 ## The mathematical secret
 
-> **If a rule for two numbers becomes an addition or a multiplication as soon as every number puts on the right dress, then the sum or the product of all the dresses is an invariant, and the end does not depend on the order.**
+> **If a rule for two numbers becomes an addition or a multiplication as soon as every number puts on the right dress, then the sum or the product of all the dresses is an invariant. If, besides, two different numbers never wear the same dress, one can read the last number from its dress, and the end does not depend on the order.**
 
-For the greedy till the dress is $x+1$. Let the bills be $x_1,x_2,\dots,x_n$, and let $x$ be the last bill. Then
+For the greedy till the dress is $x+1$, and whoever knows $x+1$ knows $x$. Let the bills be $x_1,x_2,\dots,x_n$, and let $x$ be the last bill. Then
 
 $$
 x+1=(x_1+1)(x_2+1)\cdots(x_n+1)
@@ -181,6 +181,6 @@ Each number above the line is cancelled by the same number below the next line, 
 
 ## History notes
 
-**A dress for multiplication.** In 1614 John Napier published a book with the title *Mirifici logarithmorum canonis descriptio*. In the preface he complains that nothing is so troublesome to those who calculate as the multiplications and divisions of great numbers. So he sets other numbers in their place, which do the same work by addition and subtraction alone. He called them logarithms. In 1616 the book appeared in the English translation of Edward Wright. Here too each number puts on a dress, and a hard rule becomes a simple one. Our crown turns a strange rule into a multiplication, and Napier's logarithm turns a multiplication into an addition.
+**A dress for multiplication.** In 1614 John Napier published a book with the title *Mirifici logarithmorum canonis descriptio*. In the preface he complains that nothing is so troublesome to those who calculate as the multiplications and divisions of great numbers. So he sets other numbers in their place, which do the same work by addition and subtraction alone. He called them logarithms. In 1616 the book appeared in the English translation of Edward Wright. Here too each number puts on a dress, and a multiplication becomes an addition.
 
 *Source: J. J. O'Connor and E. F. Robertson, "John Napier", MacTutor History of Mathematics Archive, University of St Andrews.*
