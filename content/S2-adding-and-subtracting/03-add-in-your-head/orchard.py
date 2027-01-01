@@ -72,7 +72,8 @@ def jonas(x, y, k, look=1, labels=('', ''), apples=(3, 2), mood='smile', yellow=
         return re.sub(r'<path d="M-?15 -97 L[^>]*/>|<circle cx="-?5[34]" cy="-(?:96|110)"[^>]*/>', '', body)
     g += basket(x + 53 * k, y - 16 * k, .46 * k, 'tall', heaped=apples[1], label=labels[1], colour=GOLD)
     for hx, hy in ((-53, -97), (53, -110)):                 # the fingers round the handles
-        g += ''.join(f'<path d="M{x + (hx + d) * k:.1f} {y + (hy - 4) * k:.1f} v{8 * k:.1f}" stroke="{kit.SKIN}" stroke-width="{3.6 * k:.1f}" stroke-linecap="round"/>'
+        g += ''.join(f'<path d="M{x + (hx + d) * k:.1f} {y + (hy - 4) * k:.1f} v{8 * k:.1f}" '
+                     f'stroke="{kit.SKIN}" stroke-width="{3.6 * k:.1f}" stroke-linecap="round"/>'
                      for d in (-5, 0, 5))
     return g
 
@@ -142,7 +143,9 @@ def tag(s, x, y, words, size=34, wide=None):
 
 
 def board(s, x, y, words, w=380, h=116, size=92, shift=0):
-    """The board with the number of apples; (x, y) is its upper left corner. shift: how far the number stands right of the middle. Returns the middle of each digit."""
+    """The board with the number of apples; (x, y) is its upper left corner. shift: how far the number stands right of the middle.
+
+    Returns the middle of each digit."""
     s.rect(x, y, w, h, '#c99a5c', DARK, 4, r=10)
     s.rect(x + 9, y + 9, w - 18, h - 18, CREAM, DARK, 2, r=6)
     step = size * .74
@@ -161,10 +164,14 @@ def thumb(s, x, y, k=1.0, side=1, length=100):
 
 
 def grip(s, x, y, edge, side=1):
-    """A hand that holds a board at its edge: the fingers are behind it, and the broad thumb lies on it with its tip at (x, y). side: 1 for the right edge, -1 for the left one."""
+    """A hand that holds a board at its edge: the fingers are behind it, and the broad thumb lies on it with its tip at (x, y).
+
+    side: 1 for the right edge, -1 for the left one."""
     e = abs(edge - x)
     s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({side} 1)" stroke-linejoin="round" stroke-linecap="round">'
-          f'<path d="M{e - 6} -34 L8 -36 Q-40 -34 -40 0 Q-40 34 8 36 L{e - 6} 36 Q{e} 46 {e + 14} 46 Q{e + 36} 44 {e + 37} 14 L{e + 37} -16 Q{e + 36} -44 {e + 14} -46 Q{e} -46 {e - 6} -34 Z" fill="{kit.SKIN}" stroke="{SKIN_EDGE}" stroke-width="3"/>'
+          f'<path d="M{e - 6} -34 L8 -36 Q-40 -34 -40 0 Q-40 34 8 36 L{e - 6} 36 Q{e} 46 {e + 14} 46 '
+          f'Q{e + 36} 44 {e + 37} 14 L{e + 37} -16 Q{e + 36} -44 {e + 14} -46 Q{e} -46 {e - 6} -34 Z" '
+          f'fill="{kit.SKIN}" stroke="{SKIN_EDGE}" stroke-width="3"/>'
           f'<path d="M-8 -22 Q-32 -20 -32 0 Q-32 20 -8 22 Q-1 0 -8 -22 Z" fill="#f9e6d4" stroke="{SKIN_EDGE}" stroke-width="2"/>'
           f'<path d="M26 -12 q6 12 0 24 M37 -10 q5 10 0 20" fill="none" stroke="{SKIN_EDGE}" stroke-width="2.4"/></g>')
 
@@ -221,7 +228,8 @@ def bow(s, start, bend, end, colour=INK, width=4, head=15):
     d = hypot(dx, dy)
     dx, dy = dx / d, dy / d
     a, b = end[0] - head * dx, end[1] - head * dy
-    s.path(f'M{start[0]:.1f} {start[1]:.1f} Q{bend[0]:.1f} {bend[1]:.1f} {a:.1f} {b:.1f}', stroke=colour, width=width, opacity=0, extra='stroke-linecap="round"')
+    s.path(f'M{start[0]:.1f} {start[1]:.1f} Q{bend[0]:.1f} {bend[1]:.1f} {a:.1f} {b:.1f}', stroke=colour, width=width, opacity=0,
+           extra='stroke-linecap="round"')
     s.poly([end, (a - dy * head * .6, b + dx * head * .6), (a + dy * head * .6, b - dx * head * .6)], fill=colour)
 
 
@@ -233,4 +241,5 @@ def puff(s, x, y, k=1.0):
 
 
 __all__ = ['GRASS', 'CLOTH', 'RED', 'GOLD', 'INK', 'RUST', 'WOOD', 'apple_tree', 'grove', 'grass',
-           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'grip', 'crate', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'bow', 'puff']
+           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'grip', 'crate', 'peg', 'plate', 'grid',
+           'table_top', 'ribbon', 'bow', 'puff']
