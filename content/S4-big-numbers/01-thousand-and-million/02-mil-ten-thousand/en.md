@@ -72,7 +72,7 @@ Oliver looks at the wheel at the very left. It still has its 0. When does *that*
 
 That takes a while. Ninety thousand more visitors have to come first.
 
-Nobody has to be the next one now, and so it goes quickly. The woman goes in, then the tall man, then the man with the hat, and then Oliver and Alice. 10 001, 10 002, 10 003, 10 004, 10 005.
+Nobody has to be the next one now, and so it goes quickly. The woman goes in, then the tall man, then the man with the hat, and then Oliver and Alice. 10 001, 10 002, 10 003, 10 004, 10 005.
 
 Euclid does not go up to tea. A thousand steps are a lot for a cat, and the mat is warm. He lies down on it. Each time he rolls over in his sleep, it clicks.
 
@@ -94,31 +94,31 @@ You need five strips of paper. Write the digits from 0 to 9 on each strip, one b
 
 > When a place is full, ten of it become one of the next place. The full place goes back to 0.
 
-Ten thousands are one ten thousand: 10 000. Ten ten thousands are one hundred thousand: 100 000.
+Ten thousands are one ten thousand: 10 000. Ten ten thousands are one hundred thousand: 100 000.
 
-From 10 000 on we leave a small gap before the last three digits. So the eye does not get lost among the 0s.
+From 10 000 on we leave a small gap before the last three digits. So the eye does not get lost among the 0s.
 
 ## Think about it
 
 1. A counter shows 9099. One more visitor comes. What does it show then, and how many wheels have moved?
-2. After Euclid's paw, five people went in. In the evening the counter shows 10 046. How often did Euclid roll over?
+2. After Euclid's paw, five people went in. In the evening the counter shows 10 046. How often did Euclid roll over?
 3. What is the largest number that six wheels can show? What happens if one more visitor comes?
 
 ::: {.answers}
-**Answers.** Above the door: after 99 999 the six windows show 100000. That is one hundred thousand, 100 000. The red window shows 98. At the table: after 98 comes 99, and only one strip moves. For 100 three strips move. After 999 comes 1000, and after 9999 comes 10 000. Three strips move, for example, from 199 to 200 or from 4099 to 4100.
+**Answers.** Above the door: after 99 999 the six windows show 100000. That is one hundred thousand, 100 000. The red window shows 98. At the table: after 98 comes 99, and only one strip moves. For 100 three strips move. After 999 comes 1000, and after 9999 comes 10 000. Three strips move, for example, from 199 to 200 or from 4099 to 4100.
 
 1. It shows 9100. Three wheels have moved: the ones and the tens went back to 0, and the hundreds went from 0 to 1.
 
-2. He rolled over 41 times. The paw made 10 000, the five people made 10 005, and from there to 10 046 there are 41 more.
+2. He rolled over 41 times. The paw made 10 000, the five people made 10 005, and from there to 10 046 there are 41 more.
 
-3. It is 999 999. After that all six wheels go back to 0, and the last push finds no neighbour. Here one needs a seventh wheel.
+3. It is 999 999. After that all six wheels go back to 0, and the last push finds no neighbour. Here one needs a seventh wheel.
 :::
 
 ## For the grown-up
 
-**The idea.** Your child knows that after 9 comes 10 and after 99 comes 100. It is the same step each time: ten of one place are bundled and handed on as one of the next. At 9999 this happens four times in a row. Whoever sees why does not have to learn 10 000 and 100 000 as new words with many noughts.
+**The idea.** Your child knows that after 9 comes 10 and after 99 comes 100. It is the same step each time: ten of one place are bundled and handed on as one of the next. At 9999 this happens four times in a row. Whoever sees why does not have to learn 10 000 and 100 000 as new words with many noughts.
 
-**If it goes wrong.** After 9999 your child may say "ninety-ten", as Alice does, or jump to 100 000. Do not give the answer. Lay out the strips and begin at the right: "This one is full. What does it do now?" One wheel after the other, and the song helps.
+**If it goes wrong.** After 9999 your child may say "ninety-ten", as Alice does, or jump to 100 000. Do not give the answer. Lay out the strips and begin at the right: "This one is full. What does it do now?" One wheel after the other, and the song helps.
 
 **Tomorrow.** Look for a counter in the house or on the road: the kilometres in a car, a water meter, the page numbers of a thick book. Ask beforehand which digits will change next time.
 

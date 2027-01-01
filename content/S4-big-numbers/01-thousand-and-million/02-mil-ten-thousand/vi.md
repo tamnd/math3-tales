@@ -72,7 +72,7 @@ Oliver nhìn bánh xe ngoài cùng bên trái. Ở đó vẫn là số 0. Bao gi
 
 Còn lâu mới đến lúc đó. Phải có thêm chín mươi nghìn người khách nữa.
 
-Bây giờ thì chẳng ai cần làm người tiếp theo nữa, nên mọi việc nhanh hẳn. Người phụ nữ vào, rồi người đàn ông cao lớn, rồi người đàn ông đội mũ, rồi Oliver và Alice. 10 001, 10 002, 10 003, 10 004, 10 005.
+Bây giờ thì chẳng ai cần làm người tiếp theo nữa, nên mọi việc nhanh hẳn. Người phụ nữ vào, rồi người đàn ông cao lớn, rồi người đàn ông đội mũ, rồi Oliver và Alice. 10 001, 10 002, 10 003, 10 004, 10 005.
 
 Euclid không lên uống trà. Với một con mèo thì một nghìn bậc là nhiều lắm, mà thảm lại ấm. Mèo ta nằm luôn xuống đó. Cứ mỗi lần mèo ta trở mình trong giấc ngủ, máy đếm lại kêu tách.
 
@@ -94,31 +94,31 @@ Em cần năm dải giấy. Trên mỗi dải, em viết các chữ số từ 0 
 
 > Khi một hàng đã đầy, mười của hàng ấy thành một của hàng bên trái. Hàng đã đầy trở lại số 0.
 
-Mười lần một nghìn là mười nghìn: 10 000. Mười lần mười nghìn là một trăm nghìn: 100 000.
+Mười lần một nghìn là mười nghìn: 10 000. Mười lần mười nghìn là một trăm nghìn: 100 000.
 
-Từ 10 000 trở đi, ta chừa một khoảng nhỏ trước ba chữ số cuối, để mắt khỏi lạc giữa các số 0.
+Từ 10 000 trở đi, ta chừa một khoảng nhỏ trước ba chữ số cuối, để mắt khỏi lạc giữa các số 0.
 
 ## Thử nghĩ xem
 
 1. Máy đếm hiện 9099. Có thêm một người khách. Lúc ấy máy hiện số nào, và mấy bánh xe đã quay?
-2. Sau cái chân của Euclid thì có năm người vào cửa. Buổi tối máy đếm hiện 10 046. Euclid đã trở mình mấy lần?
+2. Sau cái chân của Euclid thì có năm người vào cửa. Buổi tối máy đếm hiện 10 046. Euclid đã trở mình mấy lần?
 3. Số lớn nhất mà sáu bánh xe hiện được là số nào? Nếu có thêm một người khách nữa thì sao?
 
 ::: {.answers}
-**Trả lời.** Ở trên cửa: sau 99 999, sáu ô cửa hiện 100000. Đó là một trăm nghìn, 100 000. Trong ô cửa đỏ là số 98. Ở bàn của em: sau 98 là 99, chỉ kéo một dải giấy. Lên 100 thì phải kéo ba dải. Sau 999 là 1000, sau 9999 là 10 000. Chẳng hạn từ 199 lên 200, hay từ 4099 lên 4100, thì phải kéo đúng ba dải.
+**Trả lời.** Ở trên cửa: sau 99 999, sáu ô cửa hiện 100000. Đó là một trăm nghìn, 100 000. Trong ô cửa đỏ là số 98. Ở bàn của em: sau 98 là 99, chỉ kéo một dải giấy. Lên 100 thì phải kéo ba dải. Sau 999 là 1000, sau 9999 là 10 000. Chẳng hạn từ 199 lên 200, hay từ 4099 lên 4100, thì phải kéo đúng ba dải.
 
 1. Máy hiện 9100. Có ba bánh xe đã quay: hàng đơn vị và hàng chục trở lại số 0, hàng trăm từ 0 lên 1.
 
-2. Euclid đã trở mình 41 lần. Cái chân mèo làm thành 10 000, năm người khách làm thành 10 005, từ đó đến 10 046 còn thiếu 41.
+2. Euclid đã trở mình 41 lần. Cái chân mèo làm thành 10 000, năm người khách làm thành 10 005, từ đó đến 10 046 còn thiếu 41.
 
-3. Đó là số 999 999. Sau số ấy, cả sáu bánh xe trở lại số 0, còn cái đẩy cuối cùng thì chẳng gặp ai bên cạnh. Lúc này phải có bánh xe thứ bảy.
+3. Đó là số 999 999. Sau số ấy, cả sáu bánh xe trở lại số 0, còn cái đẩy cuối cùng thì chẳng gặp ai bên cạnh. Lúc này phải có bánh xe thứ bảy.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Bé biết sau 9 là 10, sau 99 là 100. Lần nào cũng là một việc ấy: đủ mười ở hàng này thì gộp lại, chuyển sang hàng bên trái thành một. Ở số 9999, việc ấy xảy ra bốn lần liền. Hiểu vì sao như thế rồi, bé không phải học thuộc 10 000 và 100 000 như những từ mới có thật nhiều số 0.
+**Ý chính.** Bé biết sau 9 là 10, sau 99 là 100. Lần nào cũng là một việc ấy: đủ mười ở hàng này thì gộp lại, chuyển sang hàng bên trái thành một. Ở số 9999, việc ấy xảy ra bốn lần liền. Hiểu vì sao như thế rồi, bé không phải học thuộc 10 000 và 100 000 như những từ mới có thật nhiều số 0.
 
-**Khi bé nhầm.** Sau 9999, bé có thể nói "chín mươi mười" như Alice, hoặc nhảy luôn đến 100 000. Đừng đọc đáp số cho bé. Hãy bày các dải giấy ra, bắt đầu từ bên phải: "Dải này đầy rồi. Bây giờ phải làm gì?" Cứ lần lượt từng dải, vừa kéo vừa hát.
+**Khi bé nhầm.** Sau 9999, bé có thể nói "chín mươi mười" như Alice, hoặc nhảy luôn đến 100 000. Đừng đọc đáp số cho bé. Hãy bày các dải giấy ra, bắt đầu từ bên phải: "Dải này đầy rồi. Bây giờ phải làm gì?" Cứ lần lượt từng dải, vừa kéo vừa hát.
 
 **Ngày mai.** Cùng bé tìm một chiếc đồng hồ đếm số trong nhà hay ngoài đường: số ki-lô-mét trên xe máy, đồng hồ nước, số trang của một cuốn sách dày. Hãy đố bé trước: lần tới, những chữ số nào sẽ thay đổi?
 
