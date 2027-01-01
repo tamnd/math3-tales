@@ -10,28 +10,28 @@ TEXT = {
         winter='winter: the stove is (0, 0)', summer='summer: the well is (0, 0)', cold='winter', warm='summer', walk='walk', space='In space', flat='The flat map',
         pine='pine', quarry='quarry', wayup='1 up', both_orders='first one, then the other', stretch='stretched', total='together',
         monday='Monday', tuesday='Tuesday', change='Change', mule='mule', step='one square east', hands=['+1', '+3'], depth=['snow', 'in hands'],
-        road=[('A list of numbers', '(3, 1)'), ('From the origin', 'it is a place'), ('From anywhere', 'it is a walk'),
+        road=[('A list of numbers', '(3, 1)'), ('Read as a place', 'from the origin'), ('Or as a walk', 'from anywhere'),
               ('There minus here', 'walk between two places'), ('Add and stretch', 'number by number'), ('n numbers', 'no picture, same sums')],
         titles=['A map with a stove, a well, a bridge, a hut and a hay shed. Three equal arrows, each three east and one north, start at the stove, the well and the bridge',
                 'The same map with two pairs of axes. One pair goes through the stove, the other through the well',
                 'A box in space with an arrow from the pine to the quarry, and beside it the flat map with the same arrow and the heights 2 and 3',
                 'On the left two arrows in both orders make a parallelogram. On the right the arrow (3, 1), twice as long, half as long, and reversed',
                 'Bars for the sacks of four mules on Monday and on Tuesday, and the change: plus 1, minus 2, 0, plus 2',
-                'Contour lines of the snow depth xy for 2, 4, 6 and 9, with the same step east at two places',
+                'Contour lines of the snow depth xy for 1, 2, 3 and so on up to 9, with the same step east at two places',
                 'Six boxes: a list of numbers, a place, a walk, there minus here, add and stretch, n numbers']),
     'vi': dict(
         stove='lò sưởi', well='giếng', bridge='cầu', hut='nhà gỗ (có súp)', shed='kho cỏ', hut2='nhà gỗ', east='đông', north='bắc', up='lên cao',
         winter='mùa đông: lò sưởi là (0; 0)', summer='mùa hè: giếng là (0; 0)', cold='mùa đông', warm='mùa hè', walk='bước đi', space='Trong không gian',
         flat='Bản đồ phẳng', pine='cây thông', quarry='mỏ đá', wayup='lên 1', both_orders='đi chuyến này rồi chuyến kia', stretch='kéo giãn', total='gộp lại',
         monday='Thứ Hai', tuesday='Thứ Ba', change='Thay đổi', mule='con la', step='một ô về phía đông', hands=['+1', '+3'], depth=['tuyết', '(gang tay)'],
-        road=[('Một bộ số', '(3; 1)'), ('Kể từ gốc', 'là một địa điểm'), ('Kể từ nơi tùy ý', 'là một chuyến đi'),
+        road=[('Một bộ số', '(3; 1)'), ('Đọc là địa điểm', 'kể từ gốc'), ('Hoặc là chuyến đi', 'từ đâu cũng được'),
               ('Đó trừ đây', 'chuyến đi giữa hai nơi'), ('Cộng và kéo giãn', 'làm với từng số'), ('n con số', 'hết hình, vẫn tính được')],
         titles=['Bản đồ có lò sưởi, giếng, cầu, nhà gỗ và kho cỏ. Ba mũi tên bằng nhau, mũi nào cũng ba ô đông một ô bắc, xuất phát từ lò sưởi, giếng và cầu',
                 'Vẫn bản đồ ấy với hai cặp trục. Một cặp đi qua lò sưởi, cặp kia đi qua giếng',
                 'Một chiếc hộp trong không gian với mũi tên từ cây thông đến mỏ đá, bên cạnh là bản đồ phẳng với cùng mũi tên và các độ cao 2, 3',
                 'Bên trái, hai mũi tên theo hai thứ tự tạo thành hình bình hành. Bên phải, mũi tên (3; 1) dài gấp đôi, còn một nửa, và quay ngược',
                 'Các cột cho số bao trên lưng bốn con la hôm thứ Hai và thứ Ba, và phần thay đổi: cộng 1, trừ 2, 0, cộng 2',
-                'Các đường mức của độ sâu tuyết xy ứng với 2, 4, 6 và 9, cùng một bước sang đông ở hai chỗ',
+                'Các đường mức của độ dày tuyết xy ứng với 1, 2, 3 và cứ thế tới 9, cùng một bước sang đông ở hai chỗ',
                 'Sáu ô: bộ số, địa điểm, chuyến đi, đó trừ đây, cộng và kéo giãn, n con số']),
 }
 
@@ -145,7 +145,7 @@ def space(t, num):
     s.text(at(*a)[0] + 18, at(*a)[1] + 6, t['pine'], at='start')
     s.text(at(*b)[0] - 12, at(*b)[1] - 18, t['quarry'])
     s.text(550, 26, t['flat'], bold=True)
-    p = s.plane(464, 330, 58, (0, 3), (0, 3), names=(t['east'], t['north']), num=num)
+    p = s.plane(446, 330, 58, (0, 3), (0, 3), names=(t['east'], t['north']), num=num)
     s.arrow(*short(p(*a[:2]), p(*b[:2]), 0, 14), ORANGE, 4)
     for q, name, side in ((a, 'p', 1), (b, 'q', 1)):
         x, y = p(*q[:2])
@@ -202,25 +202,22 @@ def mules(t, num):
 
 def meadow(t, num):
     s = Sheet(700, 420)
-    u = 72
-    p = s.plane(110, 360, u, (0, 5), (0, 4), names=(t['east'], t['north']), num=num)
-    for c, shade in ((2, .45), (4, .6), (6, .8), (9, 1)):
+    p = s.plane(110, 364, 78, (0, 5), (0, 4), names=(t['east'], t['north']), num=num)
+    for c in range(1, 10):
         xs = [c / 4 + (5 - c / 4) * k / 80 for k in range(81)]
-        s.add(f'<g opacity="{shade}">')
-        s.curve([p(x, c / x) for x in xs], BLUE, 3)
+        s.add(f'<g opacity="{.35 + .07 * c:.2f}">')
+        s.curve([p(x, c / x) for x in xs], BLUE, 2.5)
         s.add('</g>')
-        s.text(p(5, 0)[0] + 12, p(0, c / 5)[1] + 5, num(c), at='start', bold=True)
+        s.text(p(5, 0)[0] + 12, p(0, c / 5)[1] + 5, num(c), at='start', bold=True, size=14)
     for y, words in ((1, t['hands'][0]), (3, t['hands'][1])):
         a, b = p(1, y), p(2, y)
         s.arrow(*a, *b, ORANGE, 4)
         s.dot(*a, INK, 4)
-        s.text(a[0] - 8, a[1] - 8, num(snow(1, y)), at='end', size=15)
-        s.text(b[0] + 8, b[1] - 8, num(snow(2, y)), at='start', size=15)
-        s.text(p(1.56, 0)[0], a[1] + (22 if y == 1 else -10), words, at='middle', bold=True, size=15)
-    s.text(p(5, 0)[0] + 12, p(0, 9 / 5)[1] - 48, t['depth'][0], at='start', size=15)
-    s.text(p(5, 0)[0] + 12, p(0, 9 / 5)[1] - 28, t['depth'][1], at='start', size=15)
-    s.arrow(540, 80, 590, 80, ORANGE, 4)
-    s.text(565, 106, t['step'], size=15)
+        s.text(p(1.56, 0)[0], a[1] + (22 if y == 1 else -12), words, at='middle', bold=True, size=15)
+    s.text(p(5, 0)[0] + 12, p(0, 9 / 5)[1] - 44, t['depth'][0], at='start', size=15)
+    s.text(p(5, 0)[0] + 12, p(0, 9 / 5)[1] - 24, t['depth'][1], at='start', size=15)
+    s.arrow(570, 80, 620, 80, ORANGE, 4)
+    s.text(595, 106, t['step'], size=15)
     return s
 
 

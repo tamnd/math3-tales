@@ -5,11 +5,11 @@ quote: "I was not lost. The station was no longer where I had left it."
 by: "Oliver, on a slip of paper pinned to a hay shed"
 ---
 
-The railway came as far as the mountains, looked up at them, and decided that it had gone far enough. So the last station stands where it stands. The rails end at two wooden buffers, and behind the buffers there is slope, light and wind.
+The railway came as far as the mountains, looked up at them, and decided that it had gone far enough. So the last station stands where it stands. The rails end at two wooden buffers, and behind the buffers the mountain begins.
 
 Alice and Oliver climbed down from the train with Professor Abel, two bags, and the black cat Euclid, who does not speak and has never been asked why. They had been invited by Sevlumma the mapmaker. She draws a thing only after she has stood beside it, and that is why her maps have a lot of white.
 
-In the waiting room there was a stove, a bench, and a hatch in the wall with a sign over it: *Left luggage. Passengers who are afraid of formulas may leave their fear here. It is kept in a dry place and handed back at the evening train.* Oliver asked what it cost. It cost nothing, and so he pushed a rather large parcel through the hatch. If you have one too, there is still room on the shelf. In these mountains you are shown the thing first and the formula afterwards, and a formula is only a short way of writing down what you have already seen. Most of the parcels, said the man behind the hatch, are never collected.
+In the waiting room there was a stove, a bench, and a hatch in the wall with a sign over it: *Left luggage. Passengers who are afraid of formulas may leave their fear here. It is kept in a dry place and handed back at the evening train.* Oliver asked what it cost. It cost nothing, and so he pushed a rather large parcel through the hatch. In these mountains you are shown the thing first and the formula afterwards, and a formula is only a short way of writing down what you have already seen. Most of the parcels, said the man behind the hatch, are never collected.
 
 Sevlumma was waiting at the end of the platform, where one can see the whole country.
 
@@ -47,13 +47,13 @@ A list of numbers can be read in two ways.
 
 Read as a place, $(3,1)$ is one spot on the map, the spot with the soup. Then we call it a **point**.
 
-Read as a walk, $(3,1)$ is "three to the east and one to the north", wherever one happens to be. Then we call it a **vector**, and we draw it as an arrow. The arrow has a length and a direction, but it has no home. The three arrows in Figure 1 are one and the same vector, drawn from three starts.
+Read as a walk, $(3,1)$ is "three to the east and one to the north", wherever one happens to be. Then we call it a **vector**, and we draw it as an arrow. The arrow says how far to go and in which direction, and it may begin anywhere. The three arrows in Figure 1 are one and the same vector, drawn from three starts.
 
 Both times the two numbers are called the **coordinates**. The paper does not say which of the two is meant, so the reader has to ask: from where?
 
 An address is a walk too. It is a walk from a start on which everybody has agreed for so long that nobody mentions it any more. This start, with the address $(0,0)$, is called the **origin**. In this village even the origin is not quite settled. In winter people count from the stove. In summer nobody wants to be near a stove, and they count from the well.
 
-![Figure 2. The same three places with two origins. The dashed lines are the winter axes through the stove, the solid lines are the summer axes through the well.](figs/02-en.svg)
+![Figure 2. The same four places with two origins. The dashed lines are the winter axes through the stove, the solid lines are the summer axes through the well.](figs/02-en.svg)
 
 | | In winter, from the stove | In summer, from the well |
 |---|---:|---:|
@@ -61,7 +61,7 @@ An address is a walk too. It is a walk from a start on which everybody has agree
 | Address of the hay shed | $(4,3)$ | $(3,1)$ |
 | Walk from the hut to the shed | $(1,2)$ | $(1,2)$ |
 
-To get a summer address, take the well $(1,2)$ away from the winter address: for the hut, $3-1=2$ and $1-2=-1$. In summer the calf lives at $(3,1)$, and whoever reads the message on the door in July will be given hay. Here is the difference between the two readings. Move the origin, and each place gets new numbers. The walk from one place to another keeps its numbers, because the ground between them has not moved.
+To get a summer address, take the well $(1,2)$ away from the winter address: for the hut, $3-1=2$ and $1-2=-1$. In summer the calf lives at $(3,1)$, and whoever reads the message on the door in July will be given hay. Here is the difference between the two readings. Move the origin, and each place gets new numbers. The walk from one place to another keeps its numbers, because the same $(1,2)$ has been taken away at both ends. Only the start of the counting may move. If east pointed another way, or if the squares were larger, the walk would get new numbers too.
 
 ::: {.verse}
 **Three East, One North**
@@ -72,9 +72,9 @@ To get a summer address, take the well $(1,2)$ away from the winter address: for
 |     Was never housed before."
 |
 | "And where do you begin?" they asked.
-|     "Wherever I am sent."
-| "And where do you arrive?" "Why, three
-|     And one from there." It went.
+|     "Wherever I may be."
+| "And where do you arrive?" "One north
+|     Of there, and east by three."
 |
 | They tried it at the stove, the well,
 |     The bridge, the mountain stair.
@@ -110,11 +110,11 @@ Put another part $t$ in the place of $\frac12$, and you are at another place of 
 
 ## The fourth mule
 
-At the door stood four mules with sacks. On Monday they had carried $(1,2,3,4)$ sacks, the first mule one, the second two, and so on. On Tuesday they carried $(2,0,3,6)$. What had changed? There minus here: $(1,-2,0,2)$. The first mule had one sack more, the second two fewer, the third had noticed nothing, and the fourth had noticed a good deal.
+At the door stood four mules with sacks. On Monday they had carried $(1,2,3,4)$ sacks, the first mule one, the second two, and so on. On Tuesday they carried $(2,0,3,6)$. What had changed? There minus here: $(1,-2,0,2)$. The first mule had one sack more, the second two fewer, the third as many as before, and the fourth two more.
 
 ![Figure 5. The loads of the four mules on two days, and the change. The change is a walk with four numbers.](figs/05-en.svg)
 
-Oliver wanted to draw this walk as an arrow. He gave east to the first mule, north to the second, and up to the third. Then he had no direction left, and the fourth mule looked at him. Nobody can draw this arrow. But since the soup we have added, taken away and stretched number by number, and not once did we need the picture for it. So the sums do not mind how long the list is. All lists with two numbers together are called $\mathbb R^2$, and all lists with $n$ numbers are called $\mathbb R^n$. The mules live in $\mathbb R^4$, and they seem to be comfortable there.
+Oliver wanted to draw this walk as an arrow. He gave east to the first mule, north to the second, and up to the third. Then he had no direction left, and the fourth mule looked at him. Nobody can draw this arrow. But since the soup we have added, taken away and stretched number by number, and not once did we need the picture for it. So the sums do not mind how long the list is. The set of all lists of two numbers is called $\mathbb R^2$, and the set of all lists of $n$ numbers is called $\mathbb R^n$. The mules live in $\mathbb R^4$, and they seem to be comfortable there.
 
 Each load can be put together from the smallest ones. Let $\mathbf e_1$ be one sack on the first mule and nothing on the others, $\mathbf e_2$ one sack on the second, and so on. Then Monday is $1\mathbf e_1+2\mathbf e_2+3\mathbf e_3+4\mathbf e_4$. On the map $\mathbf e_1=(1,0)$ is one square east and $\mathbf e_2=(0,1)$ is one square north.
 
@@ -130,9 +130,9 @@ Now that we can say where "here" is, Sevlumma could come back to her question. A
 
 How much deeper is the snow one square farther east? Oliver looked at the bottom row and said one hand. Alice looked at the top row and said three. This time nobody quarrelled. They both asked: from where? And there is a second question, which nobody has to ask on the rails: in which direction?
 
-![Figure 6. The meadow from above. Each line joins places with equally deep snow. The two arrows are the same walk, one square east, at two places.](figs/06-en.svg)
+![Figure 6. The meadow from above. Each line joins places with equally deep snow, and from one line to the next the snow is one hand deeper. The two arrows are the same walk, one square east, at two places.](figs/06-en.svg)
 
-The lines in Figure 6 are **contour lines**. On each of them the function has one value, so a flat sheet can show a thing that goes up and down. A place can also answer with more than one number. If you ask it for the wind, it gives you two, how much to the east and how much to the north, and then there is an arrow at each place.
+The lines in Figure 6 are **contour lines**. Follow the lower arrow, and you get from line 1 to line 2. Follow the upper one, and you get from line 3 to line 6. On each line the function has one value, so a flat sheet can show a thing that goes up and down. A place can also answer with more than one number. If you ask it for the wind, it gives you two, how much to the east and how much to the north, and then there is an arrow at each place.
 
 ## The road so far
 
@@ -166,11 +166,11 @@ Alice was still thinking of the fourth mule. The way from the well to the hay sh
 >
 > **The segment from $\mathbf p$ to $\mathbf q$** consists of the points $\mathbf p+t(\mathbf q-\mathbf p)$ with $0\le t\le1$. For $t=\frac12$ this is the midpoint $\frac12(\mathbf p+\mathbf q)$.
 >
-> **Standard basis:** $\mathbf e_i$ has the number $1$ in place $i$ and $0$ in all other places. Each $\mathbf x$ is $x_1\mathbf e_1+\dots+x_n\mathbf e_n$, and there is no other way to build it from the $\mathbf e_i$.
+> **Standard basis:** $\mathbf e_i$ has the number $1$ in place $i$ and $0$ in all other places. Each $\mathbf x$ is $x_1\mathbf e_1+\dots+x_n\mathbf e_n$, and there is no other way to build it from the $\mathbf e_i$, because only $\mathbf e_i$ puts anything in place $i$.
 >
-> **Function of several variables:** a rule $f:\mathbb R^n\to\mathbb R$ gives one number $f(\mathbf x)$ for each point $\mathbf x$. All points with $f(\mathbf x)=c$ together form a **level set**. In the plane it is often a contour line. A rule $F:\mathbb R^n\to\mathbb R^m$ gives a list of $m$ numbers, and each of them is a function of its own, a component of $F$.
+> **Function of several variables:** a rule $f:\mathbb R^n\to\mathbb R$ gives one number $f(\mathbf x)$ for each point $\mathbf x$. All points with $f(\mathbf x)=c$ together form a **level set**. In the plane it is as a rule a contour line, but on a summit it can be a single point. A rule $F:\mathbb R^n\to\mathbb R^m$ gives a list of $m$ numbers, and each of them is a function of its own, a component of $F$.
 
-How to read the signs: $\mathbb R$ stands for the real numbers, and the small $n$ says how many of them are in a list. The arrow in $f:\mathbb R^n\to\mathbb R$ says what goes in and what comes out: a list goes in, a number comes out. A sum of points such as $\mathbf p+\mathbf q$ depends on the origin, so by itself it is not a place on the ground. Half of it is one: the midpoint is the same for the stove and for the well.
+How to read the signs: $\mathbb R$ stands for the real numbers, and the small $n$ says how many of them are in a list. The arrow in $f:\mathbb R^n\to\mathbb R$ says what goes in and what comes out: a list goes in, a number comes out. A sum of points such as $\mathbf p+\mathbf q$ depends on the origin, so by itself it is not a place on the ground, but half of it is one. Try it with the hut and the shed. From the stove the sum is $(3,1)+(4,3)=(7,4)$, and half of it is $\left(3\frac12,2\right)$. From the well the sum is $(2,-1)+(3,1)=(5,0)$, and half of it is $\left(2\frac12,0\right)$. Add the well $(1,2)$ to go back to winter addresses: the halves are the same place, the sums are not.
 
 ## Alice's notebook
 
@@ -190,12 +190,12 @@ How to read the signs: $\mathbb R$ stands for the real numbers, and the small $n
 3. Is there a place on the segment from the pine to the quarry that is $2\frac14$ squares above the stove? And does the place $(0,-1,4)$ lie on this segment?
 
 ::: {.answers}
-**Answers.** 1. $(3,1)-(-2,1)=(5,0)$, five squares due east. In summer it is the same, because a walk does not depend on the origin. 2. $(2,0,3,6)+(1,-2,0,2)=(3,-2,3,8)$. It is a good list of $\mathbb R^4$, but the second mule would have to carry two sacks fewer than none. The mathematics allows it, and the mule does not. 3. The height is $2+t$, so $t=\frac14$, and the place is $\left(1\frac34,2\frac12,2\frac14\right)$. The place $(0,-1,4)$ belongs to $t=2$. It is on the same straight line, but as far behind the quarry as the pine is before it, so it is not on the segment.
+**Answers.** 1. $(3,1)-(-2,1)=(5,0)$, five squares due east. In summer it is the same, because a walk does not depend on the origin. 2. $(2,0,3,6)+(1,-2,0,2)=(3,-2,3,8)$. It is a good list of $\mathbb R^4$, but as a load it is impossible: the second mule would have to carry two sacks fewer than none. 3. The height is $2+t$, so $t=\frac14$, and the place is $\left(1\frac34,2\frac12,2\frac14\right)$. The place $(0,-1,4)$ belongs to $t=2$. It is on the same straight line, but as far behind the quarry as the pine is before it, so it is not on the segment.
 :::
 
 ## History notes
 
-**Two hundred pages about the tides.** In 1840 Hermann Grassmann took an examination as a schoolteacher in Prussia, and he had to write an essay on the ebb and flow of the sea. It became 200 pages long. In it he added and subtracted vectors, as we have done today, and it was the first work of that kind. The examiners accepted the essay and did not see what was new in it. In 1844 he published a book in which the number of directions could go on after three. It was hardly noticed. Later he turned to the study of languages, and there he was honoured. The load of the fourth mule is written in his way.
+**Two hundred pages about the tides.** In 1840 Hermann Grassmann took an examination as a schoolteacher in Prussia, and he had to write an essay on the ebb and flow of the sea. It became 200 pages long. In it he added and subtracted vectors, as we have done today. Our source says that it was the first time that somebody calculated with vectors in this way. The examiners accepted the essay and did not see what was new in it. In 1844 he published a book in which the number of directions could go on after three. It was hardly noticed. Later he turned to the study of languages, and there he was honoured. The load of the fourth mule is written in his way.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Hermann Günter Grassmann", MacTutor History of Mathematics.*
 

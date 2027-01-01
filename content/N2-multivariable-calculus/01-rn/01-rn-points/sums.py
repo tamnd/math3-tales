@@ -44,7 +44,7 @@ if __name__ == '__main__':
     assert add(HUT, SHED) == (7, 4) and add(summer(HUT), summer(SHED)) == (5, 0)
     assert add((5, 0), WELL) == (6, 2) != (7, 4)
     middle = times(F(1, 2), add(HUT, SHED))
-    assert middle == (F(7, 2), 2) and add(times(F(1, 2), (5, 0)), WELL) == middle
+    assert middle == (F(7, 2), 2) and times(F(1, 2), (5, 0)) == (F(5, 2), 0) and add(times(F(1, 2), (5, 0)), WELL) == middle
     # the pine and the quarry
     way = walk(PINE, QUARRY)
     assert way == (-1, -2, 1) and add(PINE, way) == QUARRY and walk(QUARRY, PINE) == (1, 2, -1)
@@ -66,6 +66,8 @@ if __name__ == '__main__':
     assert [snow(x, 1) for x in (1, 2, 3)] == [1, 2, 3] and [snow(x, 3) for x in (1, 2, 3)] == [3, 6, 9]
     assert all(snow(x + 1, y) - snow(x, y) == y for x in range(5) for y in range(5))
     assert snow(1, 4) == snow(2, 2) == snow(4, 1) == 4
+    # the contour lines of Figure 6: the lower arrow goes from line 1 to 2, the upper from line 3 to 6
+    assert (snow(1, 1), snow(2, 1), snow(1, 3), snow(2, 3)) == (1, 2, 3, 6)
     # the questions
     assert walk(BRIDGE, HUT) == (5, 0) == walk(summer(BRIDGE), summer(HUT))
     assert add(TUESDAY, change) == (3, -2, 3, 8)

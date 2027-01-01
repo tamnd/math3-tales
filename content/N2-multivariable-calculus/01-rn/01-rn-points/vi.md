@@ -5,11 +5,11 @@ quote: "Cháu có lạc đâu. Chỉ tại nhà ga không còn ở chỗ lúc ch
 by: "Oliver, mẩu giấy ghim trên vách kho cỏ"
 ---
 
-Đường sắt chạy đến chân núi, ngước lên nhìn một cái, rồi quyết định rằng đi thế là đủ xa. Bởi vậy nhà ga cuối cùng nằm đúng ở chỗ ấy. Hai thanh ray dừng lại trước một thanh gỗ chắn, còn phía sau thanh gỗ chỉ có sườn dốc, nắng và gió.
+Đường sắt chạy đến chân núi, ngước lên nhìn một cái, rồi quyết định rằng đi thế là đủ xa. Thế là nhà ga cuối cùng nằm ở đó. Đường ray dừng lại trước hai thanh gỗ chắn, và ngay sau hai thanh gỗ là núi.
 
-Alice và Oliver xuống tàu cùng giáo sư Abel, hai chiếc túi và con mèo đen Euclid. Con mèo ấy không nói bao giờ, mà cũng chưa ai hỏi nó vì sao. Người mời họ tới đây là bà Sevlumma, người vẽ bản đồ. Bà chỉ vẽ một vật sau khi đã đến đứng tận bên cạnh vật ấy, cho nên bản đồ của bà còn trắng rất nhiều chỗ.
+Alice và Oliver xuống tàu cùng giáo sư Abel, hai chiếc túi và con mèo đen Euclid. Con mèo ấy không nói bao giờ, mà cũng chưa ai hỏi nó vì sao. Người mời họ tới đây là bà Sevlumma, người vẽ bản đồ. Chưa đến đứng tận nơi thì bà chưa vẽ, nên bản đồ của bà còn trắng rất nhiều chỗ.
 
-Trong phòng đợi có một lò sưởi, một chiếc ghế dài và một ô cửa nhỏ, phía trên treo tấm biển: *Nhận giữ hành lý. Hành khách nào sợ công thức, xin gửi nỗi sợ tại đây. Chúng tôi cất nơi khô ráo và trả lại vào giờ tàu tối.* Oliver hỏi giá bao nhiêu. Không mất đồng nào cả, thế là cậu đẩy một bọc khá to qua ô cửa. Nếu bạn cũng có một bọc như vậy thì trên kệ vẫn còn chỗ. Ở vùng núi này, người ta cho bạn xem sự vật trước, công thức đến sau, mà công thức chẳng qua là cách viết ngắn lại điều bạn đã nhìn thấy. Người giữ đồ bảo rằng phần lớn các bọc ấy chẳng ai quay lại lấy.
+Trong phòng đợi có một lò sưởi, một chiếc ghế dài và một ô cửa nhỏ, phía trên treo tấm biển: *Nhận giữ hành lý. Hành khách nào sợ công thức, xin gửi nỗi sợ tại đây. Chúng tôi cất nơi khô ráo và trả lại khi có chuyến tàu tối.* Oliver hỏi giá bao nhiêu. Không mất đồng nào cả, thế là cậu đẩy một bọc khá to qua ô cửa. Ở vùng núi này, người ta cho bạn xem sự vật trước, công thức đến sau, mà công thức chẳng qua là cách viết ngắn lại điều bạn đã nhìn thấy. Người giữ đồ bảo rằng phần lớn các bọc ấy chẳng ai quay lại lấy.
 
 Bà Sevlumma đợi ở cuối sân ga, chỗ nhìn được khắp cả vùng.
 
@@ -25,9 +25,9 @@ Các con số ấy đếm ô vuông trên bản đồ của bà, mỗi ô rộng
 
 ## Một lời nhắn, hai người đọc
 
-Oliver đọc đó là một địa chỉ. Ở làng này, mọi thứ được đếm từ lò sưởi trong phòng đợi. Vậy là từ lò sưởi, cậu đi ba ô về phía đông, một ô về phía bắc, và đứng trước một ngôi nhà gỗ có khói bay trên ống khói.
+Oliver đọc đó là một địa chỉ. Ở làng này, người ta đếm gì cũng bắt đầu từ lò sưởi trong phòng đợi. Vậy là từ lò sưởi, cậu đi ba ô về phía đông, một ô về phía bắc, và đứng trước một ngôi nhà gỗ có khói bay trên ống khói.
 
-Alice thì ra giếng rửa tay trước đã, mang theo lời nhắn trong đầu. Cô bé cũng đi ba ô đông, một ô bắc, chỉ có điều cô bắt đầu từ giếng. Cô đứng trước một kho đầy cỏ khô. Trong kho có một con bê, và con bê đã ăn xong.
+Alice thì ra giếng rửa tay trước đã, mang theo lời nhắn trong đầu. Cô cũng đi ba ô đông, một ô bắc, chỉ có điều cô bắt đầu từ giếng. Cô đứng trước một kho đầy cỏ khô. Trong kho có một con bê, và con bê đã ăn xong.
 
 ![Hình 1. Cùng một lời nhắn, đi từ lò sưởi, từ giếng và từ cầu. Cả ba mũi tên đều dài ba ô về phía đông và một ô về phía bắc.](figs/01-vi.svg)
 
@@ -47,13 +47,13 @@ Một bộ số có thể đọc theo hai cách.
 
 Đọc như một địa điểm, $(3;1)$ là một chỗ trên bản đồ, chỗ có súp. Khi ấy ta gọi nó là một **điểm**.
 
-Đọc như một chuyến đi, $(3;1)$ là "sang đông ba ô, lên bắc một ô", đang đứng ở đâu thì đi từ đó. Khi ấy ta gọi nó là một **vector**, và vẽ thành mũi tên. Mũi tên có độ dài, có hướng, nhưng không có nhà. Ba mũi tên trong Hình 1 là cùng một vector, vẽ từ ba chỗ xuất phát.
+Đọc như một chuyến đi, $(3;1)$ là "sang đông ba ô, lên bắc một ô", đang đứng ở đâu thì đi từ đó. Khi ấy ta gọi nó là một **vector**, và vẽ thành mũi tên. Mũi tên cho biết đi bao xa và về hướng nào, còn bắt đầu ở đâu cũng được. Ba mũi tên trong Hình 1 là cùng một vector, vẽ từ ba chỗ xuất phát.
 
-Cả hai lần, hai con số ấy đều gọi là **tọa độ**. Trên giấy không ghi đang nói theo cách nào, nên người đọc phải tự hỏi: kể từ đâu?
+Cả hai lần, hai con số ấy đều gọi là **tọa độ**. Tờ giấy không cho biết phải đọc theo cách nào, nên người đọc phải tự hỏi: kể từ đâu?
 
 Địa chỉ cũng là một chuyến đi. Đó là chuyến đi từ một chỗ xuất phát mà mọi người đã thống nhất từ lâu, lâu đến mức chẳng ai buồn nhắc nữa. Chỗ xuất phát ấy, có địa chỉ $(0;0)$, gọi là **gốc tọa độ**. Mà ở làng này, đến cái gốc cũng chưa ngã ngũ. Mùa đông, người ta đếm từ lò sưởi. Mùa hè chẳng ai muốn lại gần lò sưởi, nên người ta đếm từ giếng.
 
-![Hình 2. Vẫn ba nơi ấy với hai gốc tọa độ. Nét đứt là cặp trục mùa đông đi qua lò sưởi, nét liền là cặp trục mùa hè đi qua giếng.](figs/02-vi.svg)
+![Hình 2. Vẫn bốn nơi ấy với hai gốc tọa độ. Nét đứt là cặp trục mùa đông đi qua lò sưởi, nét liền là cặp trục mùa hè đi qua giếng.](figs/02-vi.svg)
 
 | | Mùa đông, đếm từ lò sưởi | Mùa hè, đếm từ giếng |
 |---|---:|---:|
@@ -61,18 +61,18 @@ Cả hai lần, hai con số ấy đều gọi là **tọa độ**. Trên giấy
 | Địa chỉ kho cỏ | $(4;3)$ | $(3;1)$ |
 | Chuyến đi từ nhà gỗ tới kho cỏ | $(1;2)$ | $(1;2)$ |
 
-Muốn có địa chỉ mùa hè, hãy lấy địa chỉ mùa đông trừ đi $(1;2)$, tức là trừ đi cái giếng: với nhà gỗ, $3-1=2$ và $1-2=-1$. Mùa hè, con bê ở số $(3;1)$, và ai đọc lời nhắn trên cửa vào tháng Bảy sẽ được mời ăn cỏ. Hai cách đọc khác nhau chính ở chỗ này. Dời gốc đi thì địa điểm nào cũng mang số mới. Còn chuyến đi từ nơi này sang nơi kia vẫn giữ nguyên số cũ, vì mặt đất nằm giữa có xê dịch gì đâu.
+Muốn có địa chỉ mùa hè, hãy lấy địa chỉ mùa đông trừ đi $(1;2)$, tức là trừ đi cái giếng: với nhà gỗ, $3-1=2$ và $1-2=-1$. Mùa hè, con bê ở số $(3;1)$, và ai đọc lời nhắn trên cửa vào tháng Bảy sẽ được mời ăn cỏ. Hai cách đọc khác nhau chính ở chỗ này. Dời gốc đi thì địa điểm nào cũng mang số mới. Còn chuyến đi từ nơi này sang nơi kia vẫn giữ nguyên số cũ, vì hai đầu cùng bị trừ đi $(1;2)$ như nhau. Chỉ chỗ bắt đầu đếm là được dời thôi. Nếu hướng đông xoay đi, hoặc ô vuông to ra, thì số của chuyến đi cũng đổi.
 
 ::: {.verse}
 **Ba đông một bắc**
 
 | Ba đông một bắc ra đi,
 | Gõ từng cánh cửa thầm thì hỏi thuê.
-| "Nhà anh ở xóm hay quê?"
+| "Nhà anh chắc cũng gần kề?"
 | "Tôi không có chỗ đi về, chỉ đi."
 |
-| Đặt lò, đặt giếng, lạ kỳ,
-| Đích tuy mỗi khác, bước thì như nhau.
+| Lò, cầu hay giếng, khác gì?
+| Chỗ dừng mỗi khác, bước thì như nhau.
 | Muốn tìm, nhớ hỏi một câu:
 | Ba đông một bắc từ đâu, hỡi người?
 :::
@@ -105,17 +105,17 @@ Thay $\frac12$ bằng một phần $t$ khác, ta tới một chỗ khác trên �
 
 ## Con la thứ tư
 
-Trước cửa có bốn con la đang thồ bao. (Con la là con của lừa và ngựa, và nó giống cả hai bên ở tính bướng.) Hôm thứ Hai chúng chở $(1;2;3;4)$ bao: con thứ nhất một bao, con thứ hai hai bao, và cứ thế. Hôm thứ Ba chúng chở $(2;0;3;6)$. Có gì thay đổi? Đó trừ đây: $(1;-2;0;2)$. Con thứ nhất thêm một bao, con thứ hai bớt hai bao, con thứ ba không thấy gì, còn con thứ tư thì thấy khá rõ.
+Trước cửa có bốn con la đang thồ bao. (Con la là con của lừa và ngựa, và nó giống cả hai bên ở tính bướng.) Hôm thứ Hai chúng chở $(1;2;3;4)$ bao: con thứ nhất một bao, con thứ hai hai bao, và cứ thế. Hôm thứ Ba chúng chở $(2;0;3;6)$. Có gì thay đổi? Đó trừ đây: $(1;-2;0;2)$. Con thứ nhất thêm một bao, con thứ hai bớt hai bao, con thứ ba vẫn như cũ, con thứ tư thêm hai bao.
 
 ![Hình 5. Số bao của bốn con la trong hai ngày, và phần thay đổi. Phần thay đổi là một chuyến đi có bốn con số.](figs/05-vi.svg)
 
-Oliver định vẽ chuyến đi ấy thành mũi tên. Cậu dành hướng đông cho con thứ nhất, hướng bắc cho con thứ hai, hướng lên cao cho con thứ ba. Đến đó thì hết hướng, và con la thứ tư nhìn cậu. Mũi tên này không ai vẽ được. Nhưng từ lúc ăn súp tới giờ, ta cộng từng số, trừ từng số, nhân từng số, và chưa lần nào phải nhờ đến hình vẽ để tính. Vì thế bộ số dài bao nhiêu, phép tính cũng chẳng bận tâm. Tất cả các bộ hai số gộp lại gọi là $\mathbb R^2$, tất cả các bộ $n$ số gọi là $\mathbb R^n$. Bốn con la sống trong $\mathbb R^4$, và xem ra chúng thấy ở đó cũng dễ chịu.
+Oliver định vẽ chuyến đi ấy thành mũi tên. Cậu dành hướng đông cho con thứ nhất, hướng bắc cho con thứ hai, hướng lên cao cho con thứ ba. Đến đó thì hết hướng, và con la thứ tư nhìn cậu. Mũi tên này không ai vẽ được. Nhưng từ lúc ăn súp tới giờ, ta cộng từng số, trừ từng số, nhân từng số, và chưa lần nào phải nhờ đến hình vẽ để tính. Vì thế bộ số dài bao nhiêu, phép tính cũng chẳng bận tâm. Tập hợp tất cả các bộ hai số gọi là $\mathbb R^2$, tập hợp tất cả các bộ $n$ số gọi là $\mathbb R^n$. Bốn con la sống trong $\mathbb R^4$, và xem ra chúng thấy ở đó cũng dễ chịu.
 
 Chuyến hàng nào cũng ghép được từ những chuyến nhỏ nhất. Gọi $\mathbf e_1$ là một bao trên lưng con thứ nhất, các con kia đi không; $\mathbf e_2$ là một bao trên lưng con thứ hai, và cứ thế. Khi đó chuyến hôm thứ Hai là $1\mathbf e_1+2\mathbf e_2+3\mathbf e_3+4\mathbf e_4$. Trên bản đồ, $\mathbf e_1=(1;0)$ là một ô sang đông, $\mathbf e_2=(0;1)$ là một ô lên bắc.
 
 ## Điều mà mỗi nơi đều biết
 
-Bây giờ ta đã nói được "đây" là đâu, bà Sevlumma có thể quay lại với câu hỏi của bà. Người vẽ bản đồ hỏi từng nơi: chỗ này cao bao nhiêu, lạnh bao nhiêu, tuyết dày bao nhiêu? Một quy tắc trả lời mỗi nơi bằng một con số gọi là một **hàm số** của nơi ấy. Ở đồng cỏ sau nhà ga, bà đo được quy tắc sau: tại chỗ $(x;y)$, tuyết dày $xy$ gang tay.
+Bây giờ ta đã nói được "đây" là đâu, bà Sevlumma có thể quay lại với câu hỏi của bà. Người vẽ bản đồ hỏi từng nơi: chỗ này cao bao nhiêu, lạnh bao nhiêu, tuyết dày bao nhiêu? Quy tắc cho ứng với mỗi nơi một con số gọi là một **hàm số**. Ở đồng cỏ sau nhà ga, bà đo được quy tắc sau: tại chỗ $(x;y)$, tuyết dày $xy$ gang tay.
 
 | Tuyết (gang tay) | 1 đông | 2 đông | 3 đông |
 |---|---:|---:|---:|
@@ -125,9 +125,9 @@ Bây giờ ta đã nói được "đây" là đâu, bà Sevlumma có thể quay 
 
 Đi thêm một ô sang đông thì tuyết dày thêm bao nhiêu? Oliver nhìn hàng dưới cùng và nói một gang. Alice nhìn hàng trên cùng và nói ba gang. Lần này không ai cãi ai. Cả hai cùng hỏi: đi từ đâu? Lại còn câu hỏi thứ hai, câu mà trên đường ray chẳng ai phải hỏi: đi về hướng nào?
 
-![Hình 6. Đồng cỏ nhìn từ trên xuống. Mỗi đường cong nối những chỗ có tuyết dày bằng nhau. Hai mũi tên là cùng một chuyến đi, một ô sang đông, ở hai chỗ khác nhau.](figs/06-vi.svg)
+![Hình 6. Đồng cỏ nhìn từ trên xuống. Mỗi đường cong nối những chỗ có tuyết dày bằng nhau, và từ đường này sang đường kế tiếp tuyết dày thêm một gang. Hai mũi tên là cùng một chuyến đi, một ô sang đông, ở hai chỗ khác nhau.](figs/06-vi.svg)
 
-Những đường cong trong Hình 6 là các **đường mức**. Đi dọc một đường mức thì hàm số giữ nguyên một giá trị, nhờ vậy một tờ giấy phẳng cũng kể được một thứ có chỗ cao chỗ thấp. Cũng có khi một nơi trả lời bằng nhiều con số. Hỏi về gió, ta được hai số, gió thổi sang đông bao nhiêu và lên bắc bao nhiêu, và khi ấy ở mỗi nơi có một mũi tên.
+Những đường cong trong Hình 6 là các **đường mức**. Theo mũi tên dưới, ta đi từ đường 1 tới đường 2. Theo mũi tên trên, ta đi từ đường 3 tới tận đường 6. Đi dọc một đường mức thì hàm số giữ nguyên một giá trị, nhờ vậy một tờ giấy phẳng cũng kể được một thứ có chỗ cao chỗ thấp. Cũng có khi một nơi trả lời bằng nhiều con số. Hỏi về gió, ta được hai số, gió thổi sang đông bao nhiêu và lên bắc bao nhiêu, và khi ấy ở mỗi nơi có một mũi tên.
 
 ## Con đường đã đi
 
@@ -138,10 +138,10 @@ Buổi tối, bà Sevlumma viết thêm mấy chữ lên cửa: *kể từ lò s
 ::: {.verse}
 **Lời dặn trên cánh cửa**
 
-| Cùng đo từ một cửa ga,
-| Ba đông một bắc là nhà có canh.
-| Còn đo từ gót chân anh,
-| Ba đông một bắc chỉ thành lối đi.
+| Đếm từ lò sưởi đếm ra,
+| Ba đông một bắc là nhà súp ngon.
+| Đếm từ gót dép đang mòn,
+| Ba đông một bắc chỉ còn lối đi.
 | Từ đây sang đó, ta ghi:
 | Lấy nơi kia trước, trừ đi nơi này.
 | Bốn la bốn số hôm nay,
@@ -160,11 +160,11 @@ Alice vẫn nghĩ về con la thứ tư. Đường từ giếng tới kho cỏ t
 >
 > **Đoạn thẳng nối $\mathbf p$ với $\mathbf q$** gồm các điểm $\mathbf p+t(\mathbf q-\mathbf p)$ với $0\le t\le1$. Khi $t=\frac12$ ta được trung điểm $\frac12(\mathbf p+\mathbf q)$.
 >
-> **Cơ sở chính tắc:** $\mathbf e_i$ có số $1$ ở vị trí thứ $i$ và số $0$ ở mọi vị trí khác. Mỗi $\mathbf x$ bằng $x_1\mathbf e_1+\dots+x_n\mathbf e_n$, và không có cách nào khác để ghép $\mathbf x$ từ các $\mathbf e_i$.
+> **Cơ sở chính tắc:** $\mathbf e_i$ có số $1$ ở vị trí thứ $i$ và số $0$ ở mọi vị trí khác. Mỗi $\mathbf x$ bằng $x_1\mathbf e_1+\dots+x_n\mathbf e_n$, và không có cách nào khác để ghép $\mathbf x$ từ các $\mathbf e_i$, vì chỉ $\mathbf e_i$ mới góp số vào vị trí thứ $i$.
 >
-> **Hàm số nhiều biến:** quy tắc $f:\mathbb R^n\to\mathbb R$ cho mỗi điểm $\mathbf x$ một số $f(\mathbf x)$. Mọi điểm có $f(\mathbf x)=c$ hợp thành một **tập mức**. Trong mặt phẳng, tập mức thường là một đường mức. Quy tắc $F:\mathbb R^n\to\mathbb R^m$ cho ra một bộ $m$ số, và mỗi số là một hàm số riêng, gọi là một thành phần của $F$.
+> **Hàm số nhiều biến:** quy tắc $f:\mathbb R^n\to\mathbb R$ cho mỗi điểm $\mathbf x$ một số $f(\mathbf x)$. Mọi điểm có $f(\mathbf x)=c$ hợp thành một **tập mức**. Trong mặt phẳng, tập mức thường là một đường mức, nhưng ở đỉnh núi nó có thể chỉ là một điểm. Quy tắc $F:\mathbb R^n\to\mathbb R^m$ cho ra một bộ $m$ số, và mỗi số là một hàm số riêng, gọi là một thành phần của $F$.
 
-Cách đọc các ký hiệu: $\mathbb R$ là tập các số thực, còn chữ $n$ nhỏ cho biết mỗi bộ có bao nhiêu số. Mũi tên trong $f:\mathbb R^n\to\mathbb R$ cho biết cái gì đi vào và cái gì đi ra: đi vào là một bộ số, đi ra là một số. Tổng của hai điểm như $\mathbf p+\mathbf q$ phụ thuộc vào gốc tọa độ, nên riêng nó không phải là một chỗ trên mặt đất. Nửa tổng thì phải: đo từ lò sưởi hay từ giếng, trung điểm vẫn là một chỗ.
+Cách đọc các ký hiệu: $\mathbb R$ là tập các số thực, còn chữ $n$ nhỏ cho biết mỗi bộ có bao nhiêu số. Mũi tên trong $f:\mathbb R^n\to\mathbb R$ cho biết cái gì đi vào và cái gì đi ra: đi vào là một bộ số, đi ra là một số. Tổng của hai điểm như $\mathbf p+\mathbf q$ phụ thuộc vào gốc tọa độ, nên riêng nó không phải là một chỗ trên mặt đất, còn nửa tổng thì đúng là một chỗ. Hãy thử với nhà gỗ và kho cỏ. Đếm từ lò sưởi, tổng là $(3;1)+(4;3)=(7;4)$, nửa tổng là $\left(3\frac12;2\right)$. Đếm từ giếng, tổng là $(2;-1)+(3;1)=(5;0)$, nửa tổng là $\left(2\frac12;0\right)$. Cộng thêm cái giếng $(1;2)$ để trở về địa chỉ mùa đông: hai nửa tổng là cùng một chỗ, hai tổng thì không.
 
 ## Sổ tay của Alice
 
@@ -184,12 +184,12 @@ Cách đọc các ký hiệu: $\mathbb R$ là tập các số thực, còn chữ
 3. Trên đoạn thẳng từ cây thông tới mỏ đá, có chỗ nào cao hơn lò sưởi $2\frac14$ ô không? Còn điểm $(0;-1;4)$ có nằm trên đoạn thẳng ấy không?
 
 ::: {.answers}
-**Lời giải.** 1. $(3;1)-(-2;1)=(5;0)$, đúng năm ô về phía đông. Mùa hè cũng vậy, vì chuyến đi không phụ thuộc vào gốc tọa độ. 2. $(2;0;3;6)+(1;-2;0;2)=(3;-2;3;8)$. Đó là một bộ số hợp lệ của $\mathbb R^4$, nhưng con la thứ hai sẽ phải chở ít hơn 0 tới hai bao. Toán học bằng lòng, con la thì không. 3. Độ cao là $2+t$, nên $t=\frac14$, và chỗ ấy là $\left(1\frac34;2\frac12;2\frac14\right)$. Điểm $(0;-1;4)$ ứng với $t=2$. Nó cùng nằm trên một đường thẳng, nhưng đã đi quá mỏ đá một quãng đúng bằng cả chuyến, nên không thuộc đoạn thẳng.
+**Lời giải.** 1. $(3;1)-(-2;1)=(5;0)$, đúng năm ô về phía đông. Mùa hè cũng vậy, vì chuyến đi không phụ thuộc vào gốc tọa độ. 2. $(2;0;3;6)+(1;-2;0;2)=(3;-2;3;8)$. Đó là một bộ số hợp lệ của $\mathbb R^4$, nhưng không thể là một chuyến hàng: con la thứ hai sẽ phải chở ít hơn 0 tới hai bao. 3. Độ cao là $2+t$, nên $t=\frac14$, và chỗ ấy là $\left(1\frac34;2\frac12;2\frac14\right)$. Điểm $(0;-1;4)$ ứng với $t=2$. Nó cùng nằm trên một đường thẳng, nhưng đã đi quá mỏ đá một quãng đúng bằng cả chuyến, nên không thuộc đoạn thẳng.
 :::
 
 ## Ghi chú lịch sử
 
-**Hai trăm trang về thủy triều.** Năm 1840, Hermann Grassmann dự kỳ thi dành cho giáo viên trung học ở nước Phổ và phải viết một bài luận về thủy triều. Bài luận dài tới 200 trang. Trong đó ông cộng và trừ các vector, như ta vừa làm hôm nay, và đó là công trình đầu tiên thuộc loại này. Người chấm nhận bài mà không nhận ra điều gì mới. Năm 1844, ông in một cuốn sách trong đó số hướng không phải dừng ở ba. Hầu như không ai để ý. Về sau ông chuyển sang nghiên cứu ngôn ngữ, và ở đó ông được kính trọng. Số bao của con la thứ tư được viết theo cách của ông.
+**Hai trăm trang về thủy triều.** Năm 1840, Hermann Grassmann dự kỳ thi dành cho giáo viên trung học ở nước Phổ và phải viết một bài luận về thủy triều. Bài luận dài tới 200 trang. Trong đó ông cộng và trừ các vector, như ta vừa làm hôm nay. Theo tài liệu dẫn dưới đây, đó là lần đầu tiên có người tính toán với vector như thế. Người chấm nhận bài mà không nhận ra điều gì mới. Năm 1844, ông in một cuốn sách trong đó số hướng không phải dừng ở ba. Hầu như không ai để ý. Về sau ông chuyển sang nghiên cứu ngôn ngữ, và ở đó ông được kính trọng. Số bao của con la thứ tư được viết theo cách của ông.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Günter Grassmann", MacTutor History of Mathematics.*
 
