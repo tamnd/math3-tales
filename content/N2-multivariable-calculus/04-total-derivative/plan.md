@@ -11,7 +11,6 @@ The question of the chapter: on a path there is one slope, so what is the slope 
 | 4.1 Partial derivatives | A cut through the mountain is a curve, and a curve has one slope at each point. The partial derivative is the slope of the cut to the east or to the north | A mountain has one slope | The sign above the door says 300, and each guest complains |
 | 4.1 | One holds the other variable at its value and differentiates as in N1. The held variable can stay as a factor | The held variable disappears | The cut through the hut, then a box with the volume $xy^2$ at (2, 3) |
 | 4.1 | The directional derivative is the slope for one unit of way, so the direction is an arrow of length 1. An arrow five times as long gives five times the number | The step (3, 4) gives the slope 2100 | The third cut along (3/5, 4/5) gives 420 |
-| 4.1 | If a place has several numbers, each number gets its own slope | One slope must serve for all | The height and the depth of the snow |
 | 4.2 They are not enough | Both partial derivatives can be 0 where the ground has a jump. The slope along a diagonal then does not exist | Two slopes know all others | The plaster terrace of the head office, and a thimble of tea |
 | 4.2 | A slope along each straight line is still not enough. A bent way can stay high up to the last grain | All directions means all ways | The second model, and an ant on the parabola |
 | 4.2 | The slopes along the lines need not fit together: 0 and 0 are given, and the sum says 0, but the diagonal has 1 | Slopes always add | Edmund's stamp with the two slopes |

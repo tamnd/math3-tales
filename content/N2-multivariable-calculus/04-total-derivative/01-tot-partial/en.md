@@ -9,7 +9,7 @@ On the counter in the hut stood a mountain that was for sale by the slice.
 
 It was made of plaster. It was forty centimetres long and forty wide, and it was a careful copy of the mountain outside, with a red bead at its middle for the hut. Behind the counter stood Edmund. The firm of Edmund & Sons has a shop in every country, and in every shop there is an Edmund, who measures everything twice and complains about the post. This one had the Summit Branch. He cut the plaster with a wire, like cheese, and wrapped each slice in paper.
 
-Above his door hung a sign: *Steepness of this mountain: 300 metres to the kilometre.* It was painted in gold, and no guest had ever come back without a complaint about it. The one who had gone east found that it was true only for the first steps. The one who had gone south had run all the way, and not because he was in a hurry. The one who had gone northwest had walked on the level with a full cup of tea, and wished to know where the steepness had been kept.
+Above his door hung a sign: *Steepness of this mountain: 300 metres to the kilometre.* It was painted in gold, and no guest had ever come back without a complaint about it. The one who had gone east found that it was true only for the first steps. The one who had gone south had run all the way, although he was not in a hurry. The one who had gone northwest had walked on the level with a full cup of tea, and wished to know where the steepness had been kept.
 
 "I measured it twice," said Edmund. That was so. He had measured it twice to the east.
 
@@ -17,15 +17,15 @@ Alice and Oliver had come up by the mule path. On a path there is one slope at e
 
 ## A map for the plaster
 
-Before one cuts a thing, one should know where things are. So Edmund laid the map beside the plaster.
+Edmund laid the map beside the plaster.
 
-![Figure 1. The plaster mountain and its map. On the map each line joins places of the same height, in metres. A is the hut at (0, 0), B is the summit at (1, 1), and C is the lowest place, the hollow at (−1, −1).](figs/01-en.svg)
+![Figure 1. The plaster mountain and its map. On the map each line joins places of the same height, in metres. Such a line is called a contour line. A is the hut at (0, 0), B is the summit at (1, 1), and C is the bottom of the hollow at (−1, −1).](figs/01-en.svg)
 
-The hut is at $(0,0)$. The first number, $x$, counts the kilometres to the east, and the second, $y$, those to the north. On this mountain the height in metres follows one rule:
+The hut is at $(0,0)$. The first number, $x$, counts the kilometres to the east, and the second, $y$, those to the north. Such letters are called **variables**, because their values may change. On this mountain the height in metres follows one rule:
 
 $$h(x,y)=1200+100\,(3x-x^3)+100\,(3y-y^3)$$
 
-At the hut both brackets are $0$, and the height is $1200$ metres. Ten centimetres of plaster are one kilometre of mountain, in height as well as in width. So every slope on the counter is the same as the slope outside.
+At the hut both brackets are $0$, and the height is $1200$ metres. On the whole map no place is higher than B with its $1600$ metres, and none is lower than C with its $800$. Three places on its edge are as high as B, and three are as low as C. Ten centimetres of plaster are one kilometre of mountain, in height as well as in width. So every slope on the counter is the same as the slope outside.
 
 ## The cut to the east
 
@@ -44,7 +44,7 @@ On this cut $y$ is $0$ everywhere, so the bracket with $y$ is $0$ too. The heigh
 
 The last column goes to $300$. So the gold sign told the truth about one place and one direction.
 
-This number is called the **partial derivative** of the height with respect to $x$ at the hut: the slope that one finds when only $x$ changes and $y$ stays where it is. It is partial because it has heard only one part of the mountain, the thin edge of one cut. One writes it with a round d:
+This number is called the **partial derivative** of the height with respect to $x$ at the hut: the slope that one finds when only $x$ changes and $y$ stays where it is. It tells only the part of the change that $x$ alone brings about. One writes it with a round d:
 
 ![Figure 3. How to read the sign. The round d says that only the letter below it moves, and that all others stand still.](figs/03-en.svg)
 
@@ -52,7 +52,7 @@ This number is called the **partial derivative** of the height with respect to $
 
 Then Edmund took a second plaster mountain from the shelf and pulled the wire from south to north. Now $x$ stands still at $0$, and $y$ moves. In the rule of the height, $x$ and $y$ play the same part, so the table for the north has the same numbers. At the hut the partial derivative with respect to $y$ is $300$ as well.
 
-Nobody needs a new table for each place. On a cut to the east $y$ stands still, so everything that contains only $y$ is a fixed number, and the slope of a fixed number is $0$. What remains is the derivative of $300x-100x^3$, as in N1. For the north it is the other way round:
+Nobody needs a new table for each place. On a cut to the east $y$ stands still, so everything that contains only $y$ is a fixed number, and the slope of a fixed number is $0$. What remains is the derivative of $300x-100x^3$, as in N1, the volume on functions of one variable. For the north it is the other way round:
 
 $$\frac{\partial h}{\partial x}=300\,(1-x^2)\qquad\frac{\partial h}{\partial y}=300\,(1-y^2)$$
 
@@ -60,11 +60,11 @@ These are slopes for each place, and the place must be named. At the hut they ar
 
 ## The third cut
 
-Oliver asked for a slice that went neither east nor north. A direction can be given by an arrow on the map. He chose 3 to the east and 4 to the north, because then the arrow is exactly $5$ long, and he put $3t$ and $4t$ into the rule for the height. For a small $t$ he found a rise of $2100$ metres for each unit of $t$.
+Oliver asked for a slice that went neither east nor north. A direction can be given by an arrow on the map. He chose 3 to the east and 4 to the north, because then the arrow is exactly $5$ long, and he put $3t$ and $4t$ into the rule for the height. The part $3x+3y$ gives a rise of $100\,(9t+12t)=2100\,t$ metres. The cubes take away only $9100\,t^3$, which is next to nothing when $t$ is small. So Oliver wrote down the slope $2100$.
 
-He looked out of the window. He looked at the number. A slope of $2100$ metres for one kilometre is not a slope, it is a wall, and there was a cow on it.
+He looked from the number to the window. A slope of $2100$ metres for one kilometre is nearly a wall, and there was a cow on it.
 
-It was Alice who measured the way instead of the height. When $t$ grows by $1$, one walks along the whole arrow, and that is not one kilometre but five. So Oliver had counted the rise of five kilometres and divided by one. Divided by five, his wall became $420$, and the cow was safe.
+It was Alice who measured the way instead of the height. The arrow is $5$ kilometres long, so the way to $(3t,\ 4t)$ is not $t$ kilometres but $5t$. Divided by the true way, the rise of $2100\,t$ metres gives $2100:5=420$, and the cow was safe.
 
 To be sure of it, they made the arrow $5$ times as short. The arrow $(\frac35,\frac45)$ is exactly one kilometre long, because $0.36+0.64=1$. Whoever goes $s$ kilometres along it is at $(0.6s,\ 0.8s)$. In the rule of the height, $3x+3y$ becomes $1.8s+2.4s=4.2s$, and $x^3+y^3$ becomes $0.216s^3+0.512s^3=0.728s^3$. So the edge of the third cut is
 
@@ -74,11 +74,11 @@ After $0.1$ kilometres the height is $1241.9272$, which gives a slope of $419.27
 
 ![Figure 4. The third cut. On the left is the arrow on the map: 0.6 to the east and 0.8 to the north make a way of 1 kilometre. On the right are the edges of the cuts to the east and along the arrow, with the heights three times too large.](figs/04-en.svg)
 
-Edmund measured it a second time. To the east 300, to the north 300, and between the two a way that is steeper than both! He looked at his wire as if it had been drinking.
+Edmund measured it a second time. To the east 300, to the north 300, and between the two a way that is steeper than both!
 
 The slope in any chosen direction is called the **directional derivative**: the rise for one unit of way, when one starts at the place and goes straight along an arrow of length $1$. The two partial derivatives are the directional derivatives for the arrows $(1,0)$ and $(0,1)$. If somebody uses an arrow that is five times as long, he gets a number that is five times as large, and he must say so.
 
-With a few more cuts the wheel was complete. To the northwest, for example, one goes as far to the west as to the north. What $x$ takes away, $y$ gives back, so the height stays $1200$ all the way. That was the guest with the tea.
+A few more cuts gave the slopes in eight directions, like the spokes of a wheel. To the northwest, for example, one goes as far to the west as to the north. What $x$ takes away, $y$ gives back, so the height stays $1200$ all the way. That was the guest with the tea.
 
 ![Figure 5. The slope at the hut in eight directions, in metres for a kilometre. Orange goes up, blue goes down, and the grey way is level. The two numbers 424 are rounded.](figs/05-en.svg)
 
@@ -98,17 +98,15 @@ With a few more cuts the wheel was complete. To the northwest, for example, one 
 
 ## When the other letter stays
 
-On the mountain, the letter that stood still dropped out of the sum. That is not always so. Edmund packed his slices in boxes with a square bottom. If the side of the square is $y$ and the height of the box is $x$, in decimetres, then the volume is $xy^2$. A box of height $2$ on a square with side $3$ holds $18$ cubic decimetres. In which direction should it grow?
+On the mountain, the letter that stood still dropped out of the sum. That is not always so. Edmund packed his slices in boxes with a square bottom. For these boxes $x$ and $y$ get a new meaning: $x$ is now the height of the box and $y$ the side of the square, both in decimetres. The volume is $xy^2$. A box of height $2$ on a square with side $3$ holds $18$ cubic decimetres. What makes it grow faster, more height or more side?
 
-If only the height grows, from $2$ to $2.01$, the volume becomes $2.01\cdot9=18.09$. That is $0.09$ more for $0.01$, so the slope is $9$. The square below it has stood still, but it stays in the answer as the factor $y^2=9$. If only the side grows, from $3$ to $3.01$, the volume becomes $2\cdot9.0601=18.1202$, and the slope comes near to $12$. Here the height stays as a factor:
+If only the height grows, from $2$ to $2.01$, the volume becomes $2.01\cdot9=18.09$. That is $0.09$ more for $0.01$, so the slope is $9$. The square below it has stood still, but it stays in the answer as the factor $y^2=9$. If only the side grows, from $3$ to $3.01$, the volume becomes $2\cdot9.0601=18.1202$, and the slope comes near to $12$. So the side wins, and this time the height stays as a factor:
 
 $$\frac{\partial(xy^2)}{\partial x}=y^2\qquad\frac{\partial(xy^2)}{\partial y}=2xy$$
 
 ![Figure 6. One box, two ways to grow. A little more height puts a thin plate of area 9 on the top. A little more side puts two thin plates of area 6 on two sides.](figs/06-en.svg)
 
-A letter that stands still is treated like a number. It may vanish, as on the mountain, or stay as a factor, as in the box, but it does not move.
-
-Sometimes a place has more than one number, for example the height of the ground and the depth of the snow on it. Then one cuts for each number separately, and each one has its own slopes.
+A letter that stands still is treated like a fixed number. In a sum it vanishes, and in a product it stays as a factor.
 
 | What one asks | Where one walks | At the hut |
 |---|---|---:|
@@ -121,13 +119,11 @@ Sometimes a place has more than one number, for example the height of the ground
 
 ![Figure 7. From the sign to the wheel. A mountain has a slope only when one names a place and a direction.](figs/07-en.svg)
 
-Edmund took the gold sign down. He painted a new one with an empty line for the direction and another for the place, and sold pencils beside it.
-
-But while the paint dried, Oliver had been playing with the numbers of the third cut. He multiplied the slope to the east by $0.6$ and the slope to the north by $0.8$, and added:
+Edmund took the gold sign down. He painted a new one with an empty line for the direction and another for the place. While the paint dried, Oliver played with the numbers of the third cut. He multiplied the slope to the east by $0.6$ and the slope to the north by $0.8$, and added:
 
 $$0.6\cdot300+0.8\cdot300=180+240=420$$
 
-The box did the same: $0.6\cdot9+0.8\cdot12=15$, and a third cut through the box gives $15$ too. So one could save the plaster! Two cuts would be enough, and all other slopes would follow from them on paper. Edmund was so pleased that he ordered a rubber stamp at once, with the words *Two slopes know everything*.
+The box did the same. The sum is $0.6\cdot9+0.8\cdot12=15$. And if the height grows by $0.006$ while the side grows by $0.008$, a way of $0.01$, then the volume becomes $2.006\cdot3.008^2\approx18.1504$. That is $15.04$ for each unit of way, and shorter ways come nearer to $15$. So one could save the plaster! Two cuts would be enough, and all other slopes would follow from them on paper. Edmund was so pleased that he ordered a rubber stamp at once, with the words *Two slopes know everything*.
 
 Is that a law, or is this only a polite mountain? The answer came with the next post.
 
@@ -147,7 +143,7 @@ Is that a law, or is this only a polite mountain? The answer came with the next 
 >
 > For $\mathbf u=(1,0)$ and $\mathbf u=(0,1)$ these are the two partial derivatives. For an arrow $c\,\mathbf u$ the same limit is $c\,D_{\mathbf u}f(a,b)$.
 
-How to read the signs: $\lim_{t\to0}$ is the number to which the quotient goes when the way $t$ becomes short, from both sides. $\frac{\partial f}{\partial x}$ is read "partial d f by d x", and many people write $f_x$ for it. The small $\mathbf u$ below the $D$ names the direction. A partial derivative can fail to exist, just as the slope of a curve can. With more than two letters one does the same: one letter moves, and all others stand still.
+How to read the signs: $\lim_{t\to0}$ is the number to which the quotient goes when the way $t$ becomes short, from both sides. $\frac{\partial f}{\partial x}$ is read "partial d f by d x", and many people write $f_x$ for it. The small $\mathbf u$ below the $D$ names the direction. A partial derivative can fail to exist, just as a curve has no slope at the tip of a roof. With more than two variables one does the same: one moves, and all others stand still.
 
 ## Alice's notebook
 
