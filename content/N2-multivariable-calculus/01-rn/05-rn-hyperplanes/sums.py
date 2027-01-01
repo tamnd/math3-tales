@@ -41,6 +41,12 @@ if __name__ == '__main__':
         assert dot(POLE, x) == NUMBER and height(x[0], x[1]) == x[2]
     other = (add(ARROWS[0], ARROWS[1]), add(ARROWS[0], ARROWS[1], -1))
     assert other == ((-2, 2, -1), (-2, 0, 1)) and all(dot(POLE, u) == 0 for u in other)
+    # each arrow square to the pole is made of the two
+    assert add(tuple(-c for c in ARROWS[0]), ARROWS[1], -1) == (2, -2, 1)
+    for x, z in product(range(-4, 5), repeat=2):
+        y = -F(x) / 2 - z
+        assert dot(POLE, (x, y, z)) == 0 and add(tuple(-F(x) / 2 * c for c in ARROWS[0]), ARROWS[1], -z) == (x, y, z)
+    assert dot((0, 0, 3), PLACE) == 3
     # the same slope twice as long and turned round; the upright pole
     assert dot((2, 4, 4), PLACE) == 12 and dot((-1, -2, -2), PLACE) == -6 and dot((0, 0, 1), PLACE) == 1
     # the sides

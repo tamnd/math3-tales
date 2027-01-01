@@ -9,19 +9,19 @@ TEXT = {
         east='east', north='north', up='up', pole='pole', high='height {}', before='as it was', after='as Oliver left it', read='read from the pole', snow='snow', string='string', hut='hut', wall='wall', shadow='shadow',
         plan='the plan', near='allowed', total='together {}',
         road=[('Start and arrows', 'many lines for one slope'), ('One pole', 'square to all arrows'), ('One number', 'x + 2y + 2z = 6'),
-              ('Sky or rock', 'the sign of the rest'), ('The distance', 'the same shadow each time'), ('Any number', 'one direction is taken')],
-        titles=['The slope as a triangle between (6, 0, 0), (0, 3, 0) and (0, 0, 3) with the pole from (2, 1, 1) to (3, 3, 3), and the same places seen from above with the lines of height 0, 1, 2 and 3',
+              ('Sky or rock', 'the sign of the difference'), ('The distance', 'the same shadow each time'), ('Any number', 'one direction is taken')],
+        titles=['The slope as a triangle between (6, 0, 0), (0, 3, 0) and (0, 0, 3) with the pole from (2, 1, 1) to (3, 3, 3) and marks for the right angles between it and two arrows in the slope, and the same places seen from above with the lines of height 0, 1 and 2',
                 'Two cuts through the slope: a pole square to the snow, and an upright pole with a level dashed line and a bench on it',
                 'A cut through the slope with the crow on the tip of the pole, the pole of length 3 and the hanging string of length 4.5',
                 'The line 3x + 4y = 12, the hut at (4, 3), the foot (2.56, 1.08) and two other ways to the hut from (4, 0) and (0, 3)',
                 'Bars for the four mules: the plan 1, 2, 3, 4 and the allowed plan −1, 0, 1, 2',
                 'Six boxes: start and arrows, one pole, one number, sky or rock, the distance, any number of directions']),
     'vi': dict(
-        east='đông', north='bắc', up='lên cao', pole='sào', high='cao {}', before='lúc đầu', after='sau tay Oliver', read='đọc từ cây sào', snow='tuyết', string='sợi dây', hut='nhà gỗ', wall='tường', shadow='bóng',
+        east='đông', north='bắc', up='lên cao', pole='sào', high='cao {}', before='lúc đầu', after='sau khi Oliver sửa', read='đọc từ cây sào', snow='tuyết', string='sợi dây', hut='nhà gỗ', wall='tường', shadow='bóng',
         plan='kế hoạch', near='được phép', total='tổng {}',
         road=[('Điểm đầu, mũi tên', 'nhiều dòng cho một sườn'), ('Một cây sào', 'vuông góc mọi mũi tên'), ('Một con số', 'x + 2y + 2z = 6'),
-              ('Trời hay đá', 'dấu của số dư'), ('Khoảng cách', 'bóng lần nào cũng thế'), ('Số hướng bất kỳ', 'một hướng bị lấy đi')],
-        titles=['Sườn dốc là tam giác giữa (6; 0; 0), (0; 3; 0) và (0; 0; 3) với cây sào từ (2; 1; 1) tới (3; 3; 3), và cũng các điểm ấy nhìn từ trên xuống với các đường cao 0, 1, 2 và 3',
+              ('Trời hay đá', 'dấu của phần chênh'), ('Khoảng cách', 'bóng lần nào cũng thế'), ('Số hướng bất kỳ', 'một hướng bị lấy đi')],
+        titles=['Sườn dốc là tam giác giữa (6; 0; 0), (0; 3; 0) và (0; 0; 3) với cây sào từ (2; 1; 1) tới (3; 3; 3) và dấu góc vuông giữa nó với hai mũi tên trong sườn dốc, và cũng các điểm ấy nhìn từ trên xuống với các đường cao 0, 1 và 2',
                 'Hai lát cắt của sườn dốc: cây sào vuông góc với tuyết, và cây sào đứng thẳng với đường nét đứt nằm ngang có chiếc ghế băng',
                 'Lát cắt của sườn dốc với con quạ trên ngọn sào, cây sào dài 3 và sợi dây buông dài 4,5',
                 'Đường thẳng 3x + 4y = 12, nhà gỗ ở (4; 3), chân đường vuông góc (2,56; 1,08) và hai đường khác tới nhà từ (4; 0) và (0; 3)',
@@ -54,14 +54,18 @@ def bench(s, x, y):
 
 
 def slope(t, num):
-    s = Sheet(700, 360)
-
-    az, el = math.radians(35), math.radians(25)
+    s = Sheet(700, 400)
+    az, el = math.radians(-32), math.radians(35)
 
     def at(x, y, z):
         right, near = y * math.cos(az) - x * math.sin(az), x * math.cos(az) + y * math.sin(az)
-        return 222 + 46 * right, 205 - 46 * (z * math.cos(el) - near * math.sin(el))
-    for q, name, dx, dy, side in (((7, 0, 0), 'east', 6, 20, 'middle'), ((0, 4.2, 0), 'north', 8, 8, 'start'), ((0, 0, 4), 'up', 0, -8, 'middle')):
+        return 84 + 52 * right, 204 - 52 * (z * math.cos(el) - near * math.sin(el))
+
+    def square(u):
+        """The mark of the right angle at the foot of the pole, drawn in space."""
+        a, b = (tuple(.45 * c / math.hypot(*v) for c in v) for v in ((1, 2, 2), u))
+        s.poly([at(*(PLACE[i] + w[i] for i in range(3))) for w in (a, tuple(a[i] + b[i] for i in range(3)), b)], stroke=INK, width=1.5, closed=False)
+    for q, name, dx, dy, side in (((6.9, 0, 0), 'east', 12, 4, 'start'), ((0, 4, 0), 'north', 8, 4, 'start'), ((0, 0, 3.9), 'up', 0, -8, 'middle')):
         s.arrow(*at(0, 0, 0), *at(*q), GREY, 2, head=10)
         s.text(at(*q)[0] + dx, at(*q)[1] + dy, t[name], at=side, size=15)
     s.poly([at(*q) for q in CORNERS], BLUE, BLUE, 2, opacity=.22)
@@ -69,20 +73,20 @@ def slope(t, num):
         s.line(*at(6 - 2 * z, 0, z), *at(0, 3 - z, z), BLUE, 1.3)
     s.arrow(*at(*PLACE), *at(0, 2, 1), INK, 2.5), s.arrow(*at(*PLACE), *at(2, 2, 0), INK, 2.5)
     s.arrow(*at(*PLACE), *at(*CROW), ORANGE, 5, head=15)
+    square((-2, 1, 0)), square((0, 1, -1))
     s.dot(*at(*PLACE), INK, 5)
-    for q, dx, dy, side in (((6, 0, 0), -10, -6, 'end'), ((0, 3, 0), 2, 22, 'middle'), ((0, 0, 3), -8, 4, 'end')):
+    for q, dx, dy, side in (((6, 0, 0), -12, 8, 'end'), ((0, 3, 0), -2, -24, 'middle'), ((0, 0, 3), -8, 4, 'end')):
         s.dot(*at(*q), BLUE, 4)
         s.text(at(*q)[0] + dx, at(*q)[1] + dy, pair(q, num), at=side, size=14)
-    s.text(at(*PLACE)[0] - 6, at(*PLACE)[1] + 20, 'p', bold=True, at='end')
-    s.text(at(0, 2, 1)[0] + 12, at(0, 2, 1)[1] + 2, 'u', bold=True), s.text(at(2, 2, 0)[0] + 2, at(2, 2, 0)[1] + 20, 'v', bold=True)
-    s.text(at(*CROW)[0] - 12, at(*CROW)[1] + 1, pair(CROW, num), at='end', size=14)
-    s.text(at(2.5, 2, 2)[0] - 10, at(2.5, 2, 2)[1] + 1, t['pole'], at='end', bold=True)
-    p = s.plane(445, 300, 32, (0, 6), (0, 4), names=(t['east'], t['north']), num=num)
+    s.text(at(*PLACE)[0] - 8, at(*PLACE)[1] + 14, 'p', bold=True, at='end')
+    s.text(at(0, 2, 1)[0] - 12, at(0, 2, 1)[1] + 12, 'u', bold=True), s.text(at(2, 2, 0)[0] + 12, at(2, 2, 0)[1] + 12, 'v', bold=True)
+    s.text(at(*CROW)[0] + 6, at(*CROW)[1] - 8, pair(CROW, num), size=14)
+    s.text(at(2.6, 2.2, 2.2)[0] + 4, at(2.6, 2.2, 2.2)[1] + 20, t['pole'], at='start', bold=True)
+    p = s.plane(445, 320, 32, (0, 6), (0, 4), names=(t['east'], t['north']), num=num)
     for z in range(3):
         s.line(*p(6 - 2 * z, 0), *p(0, 3 - z), BLUE, 2)
     for z, (x, y) in enumerate(((5, .5), (3, .5), (1, .5))):
         s.text(p(x, y)[0] + 7, p(x, y)[1] - 3, num(z), BLUE, at='start', size=14, bold=True)
-    s.text(p(0, 0)[0] + 8, p(0, 0)[1] - 6, '3', BLUE, at='start', size=14, bold=True)
     s.arrow(*p(2, 1), *p(0, 2), INK, 2.5), s.arrow(*p(2, 1), *p(2, 2), INK, 2.5)
     s.arrow(*p(2, 1), *p(3, 3), ORANGE, 5, head=14)
     s.dot(*p(2, 1), INK, 5)
@@ -117,7 +121,7 @@ def repair(t, num):
             corner(s, at(w, z), tip, at(w + 1, z), 14)
             bench(s, *at(4.3, z))
             s.text(at(5.6, z)[0], at(5.6, z)[1] + 22, t['read'], at='end', size=15)
-            s.text(tip[0] + 14, tip[1] + 16, pair((0, 0, 1), num), at='start')
+            s.text(tip[0] + 14, tip[1] + 16, pair((0, 0, 3), num), at='start')
         s.arrow(*at(w, z), *tip, ORANGE, 5, head=15)
         s.dot(*at(w, z), INK, 5)
         s.text(at(1, -1.3)[0], at(1, -1.3)[1], t['snow'], BLUE, bold=True)

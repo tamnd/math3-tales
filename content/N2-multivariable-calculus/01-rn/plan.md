@@ -37,7 +37,7 @@ The chapter opens the volume, so tale 1.1 has two more tasks. It welcomes a read
 | 1.5 Hyperplanes | A flat thing can be described by a start and directions, or by one pole and one number | A slope needs many arrows | Oliver sets the leaning pole upright, and the benches go down |
 | 1.5 | $\mathbf a\cdot(\mathbf x-\mathbf p)=0$, so $\mathbf a\cdot\mathbf x=b$ | The pole points to the top | The pole $(1,2,2)$ and the number 6 |
 | 1.5 | The sign of $\mathbf a\cdot\mathbf x-b$ says on which side one is. The pole points to the larger side | The sign belongs to the slope | Sky and rock |
-| 1.5 | Distance $\lvert\mathbf a\cdot\mathbf q-b\rvert/\lVert\mathbf a\rVert$, with the foot, by the shadow of 1.2 | The remainder itself is the distance | A crow above the slope |
+| 1.5 | Distance $\lvert\mathbf a\cdot\mathbf q-b\rvert/\lVert\mathbf a\rVert$, with the foot, by the shadow of 1.2 | The difference itself is the distance | A crow above the slope |
 | 1.5 | In $n$ directions one condition leaves $n-1$ of them free | It ends at three | Four mules with two sacks more than usual |
 
 ## The scenes and the endings
@@ -48,8 +48,8 @@ The chapter opens the volume, so tale 1.1 has two more tasks. It welcomes a read
 | 1.2 | An inn on runners with the sign "The Short Cut" | The inn has tried many places, and is proud when it is not longer | Who says that it is five? |
 | 1.3 | Three bills for the same road | The landlord buys the one ruler for which his inn is a short cut | If a machine pulls at all the arrows, how far can it stretch them? |
 | 1.4 | It is not wise to wash a map | The cat sleeps on the upper bar, the bar slides, and the soup spot is round no more | How does one write down a whole slope, if the book has only one line for it? |
-| 1.5 | Oliver puts a leaning pole upright | A terrace that is level in the book only | Four glasses and a tea towel: what can one find out with them that no one has told us? |
-| Workshop | A tea towel, four glasses, a string | A string finds all the inns that cost the same | How near is "near", at a fence that nobody can see? |
+| 1.5 | Oliver puts a leaning pole upright | A terrace that is level in the book only | Four glasses and an old shirt: what can one find out with them that no one has told us? |
+| Workshop | An old shirt that stretches, four glasses, a string | A string finds all the inns that cost the same | How near is "near", at a fence that nobody can see? |
 
 ## What the tales share
 
