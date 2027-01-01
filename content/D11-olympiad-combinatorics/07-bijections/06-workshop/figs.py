@@ -2,7 +2,7 @@
 from math import cos, radians, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import STRIP, WHEELS, heights, lists, message, move, pieces, stair, strips, ways
+from sums import STRIP, WHEELS, heights, lists, move, pieces, stair, strips, ways
 
 WET, UP, DOWN, BEAN = '#7fb2d9', '#2f7d5b', '#b4442e', '#f3ead2'
 TEXT = {
@@ -53,7 +53,7 @@ def turned(t, num):
     for y, m, word, dot in ((52, STRIP, 'before', 'first'), (196, STRIP[::-1], 'after', 'last')):
         s.text(38, y - 18, t[word], at='start', size=16, bold=True)
         folds = strip(s, 38, y, pieces(m), 74, 48, 10, dot)
-        for x, a in zip(folds, m):
+        for x, a in zip(folds, m, strict=True):
             s.line(x, y + 51, x, y + 61, UP if a else GREY, 2)
             s.text(x, y + 78, t['cut'] if a else t['no'], UP if a else GREY, size=15, bold=bool(a))
     s.path('M632 108 C 692 128 692 170 640 184', stroke=ORANGE, width=3)

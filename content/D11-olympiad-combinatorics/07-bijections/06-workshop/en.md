@@ -172,7 +172,7 @@ Under the table she left some room for the warning of Oliver's box: if two thing
 
 The mirror cleaner had reached the last wall, and there she mopped round a door that none of them had noticed, because it looked like one more mirror. Behind it somebody was counting aloud to four, again and again, and a great many shoes obeyed.
 
-It was the Dance Floor, and the dance teacher had a worry made of wood. The floor had once been six by six squares, black and white in turn, and two opposite corners had gone into the sea. So 34 squares were to be covered. Against the wall leaned 17 boards, and each of them covered exactly two squares that lie side by side.
+It was the Dance Floor, and the dance teacher had a worry made of wood. The floor had once been six by six squares, black and white in turn, and two opposite corners had gone into the sea. So 34 squares were to be covered. Against the wall leaned 17 boards, the tiles for this floor, and each of them covered exactly two squares that lie side by side.
 
 ![Figure 6. The floor without two of its corners, and one of the 17 boards.](figs/06-en.svg)
 

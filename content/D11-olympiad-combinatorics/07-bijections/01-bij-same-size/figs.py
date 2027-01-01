@@ -1,6 +1,6 @@
 """The seven pictures of D11 7.1: planks, chalk marks and boxes, drawn from the lists in sums.py."""
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import OLIVER, SHOWN, planks, there
 
 WOOD = ['#e9d3a8', '#d9b87f', '#c99f63', '#b9d3c4', '#a9c3dd', '#d8c3e0']  # one colour for each length, and each piece has its number
@@ -129,7 +129,7 @@ def into_boxes(t, num):
     left = sorted(planks(4), key=lambda p: (boxes.index(tuple(sorted(p, reverse=True))), [-a for a in p]))
     s.text(145, 24, t['planks'], size=16, bold=True)
     s.text(505, 24, t['boxes'], size=16, bold=True)
-    for i, b in enumerate(boxes):
+    for b in boxes:
         mine = [k for k, p in enumerate(left) if tuple(sorted(p, reverse=True)) == b]
         y = 42 + sum(mine) / len(mine) * 46
         s.path(f'M448 {y - 3}V{y + 34}H562V{y - 3}', 'none', INK, 2.4)

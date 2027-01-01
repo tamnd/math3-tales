@@ -66,7 +66,7 @@ def move(w):
             return None
         return tuple(r + (i < b) for i, r in enumerate(w[:-1]))
     new = tuple(r - (i < s) for i, r in enumerate(w)) + (s,)
-    return new if all(x > y for x, y in zip(new, new[1:])) else None
+    return new if all(x > y for x, y in zip(new, new[1:], strict=False)) else None
 
 
 def lists(n):

@@ -38,4 +38,6 @@ The chapter before this one ended with this question: two sums were equal becaus
 | 7.5 | Not each row is reached, so it is "more" and not only "at least as many" | One direction gives equality | The eight rows with both couples together |
 | 7.5 | The same step for three couples and for any number | The step needs four people | 480 of 720 rows |
 | 7.5 | The sign: the question is "more" or "at least as many". It does not give the 16 | The comparison has counted | The cleaner counts chairs and children |
-| 7.6 Workshop | The good start of a wheel, the cut plank and the heaps as things to do with the hands | | Paper strip, cardboard wheel, dry beans, and a play with a wheel |
+| 7.6 Workshop | A cut strip is its message of seven answers. If a strip and its turned strip count as one, there are 72, because 16 strips are alone | Half of 128 | A paper strip with eight squares, and a tray that is put down the other way round |
+| 7.6 | One climb from place 1 names the good start | One must try all seven starts | Seven coins round a saucer, and a play with five wheels |
+| 7.6 | Beans in different rows: a move between an even and an odd number of rows. It fails only for 1, 2, 5, 7, 12, 15 and so on | The two lists are always equally long | Dried beans on a tea towel |

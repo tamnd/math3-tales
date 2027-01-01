@@ -93,7 +93,7 @@ Cũng không phải chuyến đi nào cũng giúp được. Cứ cho cặp độ
 |---|---|---|
 | Khác nhau thì vẫn khác nhau, và bên phải không sót thứ nào | hai bên bằng nhau | Tấm ván ở 7.1, những viên bi ở 7.4 |
 | Khác nhau thì vẫn khác nhau, nhưng bên phải còn sót | bên trái ít hơn | Các cặp đôi |
-| Lúc nào cũng cùng một số thứ gặp nhau, và bên phải không sót thứ nào | được phép chia | Bánh xe ở 7.2 |
+| Mọi thứ bên phải đều được đến, và số lần đến bằng nhau | được phép chia | Bánh xe ở 7.2 |
 | Có gặp nhau, chỗ nhiều chỗ ít | bên phải nhiều nhất bằng bên trái, nếu không sót thứ nào | Cái máy gom hai đống ở 7.4 |
 
 ::: {.verse}

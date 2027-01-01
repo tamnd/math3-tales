@@ -170,4 +170,4 @@ Cô lau gương đã lau đến bức tường cuối cùng. Ở đó có một 
 
 ![Hình 6. Mặt sàn khuyết hai góc, và một trong 17 tấm ván.](figs/06-vi.svg)
 
-Oliver tính xong ngay: hai lần mười bảy là ba mươi tư. Cậu đã cắp sẵn tấm ván đầu tiên dưới nách. Alice vẫn đứng ở ngưỡng cửa, tay cầm bánh xe, nhìn hai chỗ trống có thể thấy cả nước biển bên dưới. Trong gương, ai cũng có bạn của mình. Nếu một viên gạch buộc ô đen phải có ô trắng làm bạn thì sao?
+Oliver tính xong ngay: hai lần mười bảy là ba mươi tư. Cậu đã cắp sẵn tấm ván đầu tiên dưới nách. Alice vẫn đứng ở ngưỡng cửa, tay cầm bánh xe, nhìn hai chỗ trống có thể thấy cả nước biển bên dưới. Trong gương, ai cũng có bạn của mình. Nếu một tấm ván buộc ô đen phải có ô trắng làm bạn thì sao?
