@@ -111,7 +111,7 @@ Mấy câu đầu thì dễ. Đến hai câu cuối, bạn nên kiếm một chi
 | Ai đếm số lần kéo một thanh? | Đồng hồ của cơ sở đối ngẫu, $\varphi_i(b_j)=\delta_{ij}$ | Nó thuộc về cả cơ sở, không thuộc riêng một thanh |
 | Ai đọc ai? | $\operatorname{ev}_v(\varphi)=\varphi(v)$, và $V^{**}=V$ | Chỉ khi số chiều hữu hạn. Giữa $V$ và $V^{*}$ thì phải chọn một cơ sở |
 | Làm sao tả căn phòng từ bên ngoài? | Bằng $W^0$, với $\dim W+\dim W^0=\dim V$ | Danh sách không phải là không gian vuông góc |
-| Làm sao đọc lối ra ngay ở lối vào? | $T'(\psi)=\psi\circ T$, với ma trận chuyển vị | Chạy ngược không có nghĩa là làm lại như cũ |
+| Làm sao đọc lối ra ngay ở lối vào? | $T'(\psi)=\psi\circ T$, với ma trận chuyển vị | Chạy ngược không phải là hoàn lại |
 | Vì sao đếm hàng và đếm cột bằng nhau? | $\operatorname{rank}T'=m-(m-r)=r$ | Hạng có thể phụ thuộc vào trường |
 | Cần mấy giá trị để biết một đường cong? | $n+1$ giá trị cho bậc không quá $n$ | Không có lời hứa về bậc thì bao nhiêu giá trị cũng thiếu |
 

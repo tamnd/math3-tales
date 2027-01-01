@@ -5,9 +5,9 @@ quote: "Đồ thất lạc: một chiếc mũ. Gửi ở lối ra, nhận ở l�
 by: "Nhãn trên kệ phòng giữ đồ thất lạc"
 ---
 
-Cỗ máy hai tay gạt dài hơn người ta tưởng. Sau bức tường là một hành lang, và phải đến tận cuối hành lang mới thấy máy cho ra cái gì. Oliver muốn xem tận mắt. Cậu đi bộ mười lăm phút, tới nơi thì thấy ba chiếc kim và một chiếc đồng hồ đồng. Cậu đặt mũ lên dây đai để gãi đầu. Ở đầu ấy dây đai vòng qua một cái trống: tầng trên chạy từ lối vào tới lối ra, tầng dưới chạy ngược về. Chiếc mũ vòng qua trống rồi biến mất.
+Cỗ máy hai tay gạt dài hơn người ta tưởng. Sau bức tường là một hành lang, và phải đến tận cuối hành lang mới thấy máy cho ra cái gì. Oliver muốn xem tận mắt. Cậu đi bộ mười lăm phút, tới nơi thì thấy ba chiếc kim và một chiếc đồng hồ bằng đồng. Cậu treo mũ vào một cái móc trên dây đai để gãi đầu. Ở đầu ấy dây đai vòng qua một cái trống: tầng trên chạy từ lối vào tới lối ra, tầng dưới chạy ngược về. Chiếc mũ vòng qua trống rồi biến mất.
 
-Mười lăm phút sau cậu về tới lối vào. Bác ghi số ngồi trên cái xô úp ngược, chìa mũ ra cho cậu. Chiếc mũ chỉ đi mất bốn phút. Nhưng Oliver lại nhìn vào quyển sổ. Trong đó có số chỉ của chiếc đồng hồ ở lối ra, đủ cho mọi cú đẩy tối nay, mà bác thì chưa hề rời cái xô.
+Mười lăm phút sau cậu về tới lối vào. Bác ghi số đứng đó, chìa mũ ra cho cậu. Chiếc mũ chỉ đi mất bốn phút. Nhưng Oliver lại nhìn vào quyển sổ. Trong đó có số chỉ của chiếc đồng hồ ở lối ra, đủ cho mọi cú đẩy tối nay, mà bác thì chưa hề rời chỗ.
 
 "Bác chẳng ra đấy bao giờ," bác nói. "Bác đọc ngay ở đây."
 
@@ -15,13 +15,13 @@ Mười lăm phút sau cậu về tới lối vào. Bác ghi số ngồi trên c
 
 ## Máy cho ra cái gì
 
-Ba chiếc kim ở lối ra tên là $p$, $q$ và $r$. Khi hai tay gạt làm cú đẩy $(x;\ y)$, ba kim dịch đi
+Ba chiếc kim ở lối ra tên là $p$, $q$ và $r$. Khi ta đẩy một cú $(x;\ y)$, ba kim dịch đi
 
 $$p=x+y,\qquad q=2y,\qquad r=x$$
 
-Mỗi con số ở lối ra là tổng những bội của các con số ở lối vào. Vậy cỗ máy là một ánh xạ tuyến tính $T$ từ không gian $V$ của các cú đẩy đến không gian $W$ của các vị trí kim. Chiếc đồng hồ ở lối ra thuộc về $W$. Nó chỉ kim thứ nhất trừ kim thứ ba, $\psi=p-r$ (đọc là "psi").
+Mỗi con số ở lối ra là tổng những bội của các con số ở lối vào. Vậy cỗ máy là một ánh xạ tuyến tính $T$ từ không gian $V$ của các cú đẩy đến không gian $W$ của các vị trí kim. ($W$ này là cả một không gian, không dính gì đến căn phòng hẹp ở câu chuyện trước.) Chiếc đồng hồ ở lối ra đo trên không gian $W$: nhận một vị trí kim, cho ra một con số, nên nó là một phần tử của $W^{*}$. Nó chỉ kim thứ nhất trừ kim thứ ba, $\psi=p-r$ (đọc là "psi").
 
-![Hình 1. Tầng trên của dây đai chở các cú đẩy tới lối ra. Tầng dưới chạy ngược về lối vào, lần này có thêm một chiếc mũ.](figs/01-vi.svg)
+![Hình 1. Tầng trên của dây đai chở các cú đẩy tới lối ra. Tầng dưới chạy ngược về lối vào, lần này có chiếc mũ treo trên móc.](figs/01-vi.svg)
 
 | Cú đẩy $(x;\ y)$ | Ba kim $(p;\ q;\ r)$ | Đồng hồ ở lối ra $p-r$ |
 |---|---|---:|
@@ -39,19 +39,19 @@ Hãy nhìn các mũi tên. $T$ đưa cú đẩy đi xuôi từ $V$ sang $W$. $T'
 
 ![Hình 2. Cú đẩy đi từ trái sang phải. Mũi tên dưới là chiếc đồng hồ của lối vào: một bước của nó bằng hai bước của các mũi tên trên.](figs/02-vi.svg)
 
-## Đi về không phải là làm lại từ đầu
+## Chạy ngược không phải là hoàn lại
 
-Oliver có cách hiểu riêng về tầng dưới của dây đai. "Nó chạy ngược nên nó gỡ lại hết," cậu nói. "Tớ đặt số 1 lên ở lối ra, thế là ở lối vào rơi ra cú đẩy đã sinh ra số 1."
+Oliver có cách hiểu riêng về tầng dưới của dây đai. "Nó chạy ngược, thế thì nó hoàn lại hết," cậu nói. "Tớ đặt số 1 lên ở lối ra, thế là ở lối vào rơi ra cú đẩy đã sinh ra số 1."
 
-Nhưng là cú đẩy nào? $(1;\ 1)$ làm đồng hồ chỉ 1, mà $(3;\ 1)$ cũng vậy: ba kim đến $(4;\ 2;\ 3)$, và $4-3=1$. Chỉ có số 1 trong tay thì không ai biết đó là cú đẩy nào. Tầng dưới chẳng đưa cú đẩy nào về cả. Thứ nó đưa về là một câu hỏi. Ở lối ra, câu hỏi là "$p-r$ bằng bao nhiêu?", về đến lối vào thì thành "$y$ bằng bao nhiêu?". Với cú đẩy nào hai câu ấy cũng có chung một câu trả lời.
+Nhưng là cú đẩy nào? $(1;\ 1)$ làm đồng hồ chỉ 1, mà $(3;\ 1)$ cũng vậy: ba kim đến $(4;\ 2;\ 3)$, và $4-3=1$. Chỉ có số 1 trong tay thì không ai biết đó là cú đẩy nào. Tầng dưới không đưa cú đẩy nào về, chỉ đưa về một câu hỏi. Ở lối ra, câu hỏi là "$p-r$ bằng bao nhiêu?", về đến lối vào thì thành "$y$ bằng bao nhiêu?". Với cú đẩy nào hai câu ấy cũng có chung một câu trả lời.
 
 ::: {.verse}
 **Hai tầng dây đai**
 
 | Tầng trên chở cú đẩy đi,
-| Đường về câu hỏi rầm rì ngược dây.
-| Hỏi từ cuối xưởng về đây,
-| Đến nơi tay gạt, hỏi tay của mình.
+| Tầng kia chẳng trả cú gì về đây.
+| Chỉ còn câu hỏi về ngay,
+| Hỏi đầu kia, đáp ở tay gạt này.
 :::
 
 ## Tấm biển đọc từ bên trái
@@ -89,11 +89,11 @@ Trên đường về, cỗ máy cuối lại gặp trước tiên, chuyến đi 
 
 $$(ST)'=T'S'$$
 
-Với tấm biển $B$ của $S$ và $A$ của $T$, đó là quy tắc quen thuộc $(BA)^{\mathsf T}=A^{\mathsf T}B^{\mathsf T}$. Nhiều người đã phải học thuộc lòng quy tắc này. Thật ra nó chỉ nói rằng khi về nhà, ta đi qua các phòng theo thứ tự ngược lại.
+Với tấm biển $B$ của $S$ và $A$ của $T$, đó là quy tắc quen thuộc $(BA)^{\mathsf T}=A^{\mathsf T}B^{\mathsf T}$. Nhiều người đã phải học thuộc lòng quy tắc này. Ở đây ta thấy nó từ đâu mà ra.
 
 ## Những chiếc đồng hồ về tay không
 
-Không phải chiếc nào cũng mang được gì về. Lấy $2p-q-2r$. Ở lối vào nó là $2(x+y)-2y-2x=0$, một chiếc đồng hồ bị đóng đinh ở số 0. Bản thân chiếc đồng hồ chẳng hỏng hóc gì. Nếu có ai lấy tay đẩy riêng kim thứ ba tới $(0;\ 0;\ 1)$ thì nó chỉ $-2$. Nhưng không cú đẩy nào làm được thế. Ba chiếc kim có ba chiều, mà hai tay gạt chỉ với tới một mặt phẳng trong đó, là ảnh của $T$.
+Không phải chiếc nào cũng mang được gì về. Lấy $2p-q-2r$. Ở lối vào nó là $2(x+y)-2y-2x=0$, một chiếc đồng hồ bị đóng đinh ở số 0. Bản thân chiếc đồng hồ chẳng hỏng hóc gì. Nếu có ai lấy tay đẩy riêng kim thứ ba tới $(0;\ 0;\ 1)$ thì nó chỉ $-2$. Nhưng không cú đẩy nào làm được thế. Vị trí của ba kim tạo thành một không gian ba chiều, mà hai tay gạt chỉ với tới một mặt phẳng trong đó, là ảnh của $T$.
 
 ![Hình 5. Những vị trí mà cú đẩy với tới tạo thành một mặt phẳng. Đồng hồ 2p − q − 2r chỉ 0 trên cả mặt phẳng. Vị trí (0; 0; 1) nằm ngoài, và ở đó đồng hồ chỉ −2.](figs/05-vi.svg)
 
@@ -107,7 +107,7 @@ Vậy đứng ở lối vào cũng biết được ở lối ra có chỗ nào n
 
 Cỗ máy cũng có thể làm việc với đa thức. $D$ nhận độ cao $h$ của một con đường, một đa thức bậc nhiều nhất là 2, và cho ra độ dốc, tức là đạo hàm. Với con đường $h=t^2+3t$ thì độ dốc là $2t+3$.
 
-Ở lối ra treo một chiếc đồng hồ đo diện tích phía dưới độ dốc, từ $t=0$ đến $t=1$. Trên đoạn ấy độ dốc tăng đều từ 3 lên 5. Diện tích bằng hình chữ nhật có chiều cao ở chính giữa là 4, vậy bằng 4. Còn ở lối vào, đối với chính con đường, chiếc đồng hồ này là gì? Lấy $h=at^2+bt+c$. Độ dốc $2at+b$ đi từ $b$ tới $2a+b$, chiều cao ở chính giữa là $a+b$, và số đó bằng $h(1)-h(0)$. Đồng hồ "diện tích" về nhà thành đồng hồ "độ cao ở cuối trừ độ cao ở đầu".
+Ở lối ra treo một chiếc đồng hồ đo diện tích phía dưới độ dốc, từ $t=0$ đến $t=1$. Trên đoạn ấy độ dốc tăng đều từ 3 lên 5. Diện tích ấy bằng diện tích hình chữ nhật rộng 1 và cao 4, tức là cao bằng độ dốc ở chính giữa, vậy bằng 4. Còn ở lối vào, đối với chính con đường, chiếc đồng hồ này là gì? Lấy $h=at^2+bt+c$. Độ dốc $2at+b$ đi từ $b$ tới $2a+b$, ở chính giữa là $a+b$, và số đó bằng $h(1)-h(0)$. Đồng hồ "diện tích" về nhà thành đồng hồ "độ cao ở cuối trừ độ cao ở đầu".
 
 ![Hình 6. Bên trái: con đường lên từ 0 tới 4. Bên phải: diện tích phía dưới độ dốc bằng 4.](figs/06-vi.svg)
 
@@ -115,7 +115,7 @@ Cỗ máy cũng có thể làm việc với đa thức. $D$ nhận độ cao $h$
 
 ## Một nghìn tay gạt
 
-Một chương trình biết học có rất nhiều tay gạt, và ở cuối có một đồng hồ cho biết câu trả lời sai đến mức nào. Nên vặn tay gạt nào, vặn bao nhiêu? Ta có thể thử riêng từng tay gạt. Hoặc ta đưa đồng hồ về nhà một lần, và hàng của nó ở lối vào có sẵn một con số cho mỗi tay gạt.
+Một chương trình học máy có rất nhiều tay gạt, và ở cuối có một đồng hồ cho biết câu trả lời sai đến mức nào. Nên vặn tay gạt nào, vặn bao nhiêu? Ta có thể thử riêng từng tay gạt. Hoặc ta đưa đồng hồ về nhà một lần, và hàng của nó ở lối vào có sẵn một con số cho mỗi tay gạt. Với $\psi$ thì hàng ấy là $(0\ \ 1)$: tay gạt phải nhích thêm một nấc thì số chỉ tăng 1, còn tay gạt trái chẳng làm thay đổi gì. Các con số trong hàng dài kia cũng vậy, chúng cho biết mỗi tay gạt tác động đến sai số mạnh yếu ra sao và theo hướng nào. Thế là mỗi tay gạt được vặn một chút ngược với dấu của con số, số càng lớn thì vặn càng nhiều.
 
 Giả sử giữa tay gạt và đồng hồ có hai tấm biển, mỗi tấm 1.000 hàng và 1.000 cột. Một hàng nhân với một tấm biển như thế tốn một triệu phép nhân, còn hai tấm biển nhân với nhau tốn một tỉ.
 
@@ -136,7 +136,7 @@ Giờ thứ gì ngại xách, Oliver đều thả lên dây đai cho chạy về
 **Đồ thất lạc**
 
 | Một găng, một mũ, một thìa,
-| Theo dây trở lại đầu kia đủ đầy.
+| Theo dây về cửa, bác chìa trả ngay.
 | Còn bao cú đẩy trưa nay
 | Ra đi một mạch, từ rày biệt tăm.
 :::
@@ -160,11 +160,11 @@ $\psi\circ T$ đọc từ phải sang trái: $T$ trước, $\psi$ sau. Dấu ph�
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Ánh xạ đối ngẫu $T'$ | Đồng hồ ở lối ra, đọc ở tay gạt | Trả lời ngay ở đầu một câu hỏi về cuối |
-| Đi về không phải là gỡ lại | Câu hỏi về nhà, cú đẩy thì không | Để khỏi nhầm $T'$ với ánh xạ ngược của $T$ |
+| Chạy ngược không phải là hoàn lại | Câu hỏi về nhà, cú đẩy thì không | Để khỏi nhầm $T'$ với ánh xạ ngược của $T$ |
 | Ma trận chuyển vị | Một con số, gặp từ hai phía | Đưa đồng hồ về nhà bằng phép tính |
 | $(ST)'=T'S'$ | Về nhà qua căn phòng cuối trước tiên | Đi ngược qua nhiều bước |
 | $\ker T'=(\operatorname{im}T)^0$ | $2p-q-2r$ về nhà thành 0 | Thấy được chỗ cú đẩy không với tới |
-| Lan truyền ngược | Một chuyến về cho một nghìn tay gạt | Huấn luyện các chương trình biết học |
+| Lan truyền ngược | Một chuyến về cho một nghìn tay gạt | Huấn luyện các chương trình học máy |
 
 ## Thử nghĩ xem
 
@@ -178,7 +178,7 @@ $\psi\circ T$ đọc từ phải sang trái: $T$ trước, $\psi$ sau. Dấu ph�
 
 ## Ghi chú lịch sử
 
-**Một buổi chiều trong công viên.** Khó nói ai là người đầu tiên nghĩ ra cách đưa một chiếc đồng hồ ngược về qua cả một phép tính dài, vì nhiều người cùng nghĩ ra. Ông Seppo Linnainmaa, người Phần Lan, kể rằng ý ấy đến với ông năm 1970, vào một buổi chiều nắng trong một công viên ở Copenhagen. Ông muốn biết những sai số làm tròn nhỏ của máy tính dồn lại thế nào trong kết quả, nên mỗi bước tính là một tay gạt của ông. Nhà toán học Andreas Griewank, người sưu tầm những chuyện như thế, cho biết Gerardi Ostrowski đã dùng ý này sớm hơn chừng năm năm, trong ngành hóa công nghiệp. Cả hai đều không nghĩ đến những chương trình biết học.
+**Một buổi chiều trong công viên.** Khó nói ai là người đầu tiên nghĩ ra cách đưa một chiếc đồng hồ ngược về qua cả một phép tính dài, vì nhiều người cùng nghĩ ra. Ông Seppo Linnainmaa, người Phần Lan, kể rằng ý ấy đến với ông năm 1970, vào một buổi chiều nắng trong một công viên ở Copenhagen. Ông muốn biết những sai số làm tròn nhỏ của máy tính dồn lại thế nào trong kết quả, nên mỗi bước tính là một tay gạt của ông. Nhà toán học Andreas Griewank, người sưu tầm những chuyện như thế, cho biết Gerardi Ostrowski đã dùng ý này sớm hơn chừng năm năm, trong ngành hóa công nghiệp. Cả hai đều không nghĩ đến những chương trình học máy.
 
 *Nguồn: Andreas Griewank, "Who Invented the Reverse Mode of Differentiation?", Documenta Mathematica, Extra Volume ISMP, 2012.*
 

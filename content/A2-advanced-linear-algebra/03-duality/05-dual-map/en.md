@@ -5,13 +5,13 @@ quote: "Lost property: one cap. Put in at the exit, handed over at the entrance,
 by: "Shelf label, lost property office"
 ---
 
-The machine with the two handles is longer than one thinks. Behind the wall a gallery begins, and only at its far end does one see what comes out. Oliver wanted to see it. He walked for a quarter of an hour, and there he found three pointers and a brass gauge. He laid his cap on the belt to scratch his head. The belt goes round a drum at that end: on its upper side it runs from the entrance to the exit, on its lower side it runs back. The cap went round the drum and was gone.
+The machine with the two handles is longer than one thinks. Behind the wall a gallery begins, and only at its far end does one see what comes out. Oliver wanted to see it. He walked for a quarter of an hour, and there he found three pointers and a brass gauge. He hung his cap on one of the hooks of the belt to scratch his head. The belt goes round a drum at that end: on its upper side it runs from the entrance to the exit, on its lower side it runs back. The cap went round the drum and was gone.
 
-Fifteen minutes later he was at the entrance again. The meter reader sat there on a bucket and held out the cap to him. It had needed four minutes. But Oliver looked at the book. There stood the reading of the gauge at the exit, for each push of this evening, and the man had never got up from his bucket.
+Fifteen minutes later he was at the entrance again. The meter reader stood there and held out the cap to him. It had needed four minutes. But Oliver looked at the book. There stood the reading of the gauge at the exit, for each push of this evening, and the man had never left his place.
 
 "I don't go there," said the meter reader. "I read it here."
 
-Here hangs no such gauge. What does he read?
+But no such gauge hangs at the entrance. What does he read?
 
 ## What comes out at the end
 
@@ -19,9 +19,9 @@ The three pointers at the exit are called $p$, $q$ and $r$. When the handles mak
 
 $$p=x+y,\qquad q=2y,\qquad r=x$$
 
-Each number at the exit is a sum of multiples of the numbers at the entrance. So the machine is a linear map $T$ from the space $V$ of the pushes to the space $W$ of the places of the pointers. The gauge at the exit belongs to $W$. It shows the first pointer less the third, $\psi=p-r$ (say "psi").
+Each number at the exit is a sum of multiples of the numbers at the entrance. So the machine is a linear map $T$ from the space $V$ of the pushes to the space $W$ of the places of the pointers. (This $W$ is a space of its own. The narrow room of the last tale has nothing to do with it.) The gauge at the exit hangs at $W$: it takes a place of the pointers and gives a number, so it is an element of $W^{*}$. It shows the first pointer less the third, $\psi=p-r$ (say "psi").
 
-![Figure 1. Above, the belt carries the pushes to the exit. Below, it runs back to the entrance, now with a cap.](figs/01-en.svg)
+![Figure 1. Above, the belt carries the pushes to the exit. Below, it runs back to the entrance, now with a cap on a hook.](figs/01-en.svg)
 
 | Push $(x,y)$ | Pointers $(p,q,r)$ | Exit gauge $p-r$ |
 |---|---|---:|
@@ -43,7 +43,7 @@ Look at the arrows. $T$ takes pushes forward from $V$ to $W$. $T'$ takes gauges 
 
 Oliver had his own idea about the lower belt. "It runs back, so it undoes everything," he said. "I put a 1 on it at the exit, and at the entrance falls out the push that made it."
 
-But which push? $(1,1)$ makes the gauge show 1, and $(3,1)$ does so too: the pointers go to $(4,2,3)$, and $4-3=1$. From the 1 nobody finds out which push it was. No push at all comes home on the lower belt. What comes home is a question. At the exit it says "How much is $p-r$?", and at the entrance it says "How much is $y$?". For each push both have the same answer.
+But which push? $(1,1)$ makes the gauge show 1, and $(3,1)$ does so too: the pointers go to $(4,2,3)$, and $4-3=1$. From the 1 nobody finds out which push it was. The lower belt brings home no push, only a question. At the exit it says "How much is $p-r$?", and at the entrance it says "How much is $y$?". For each push both have the same answer.
 
 ::: {.verse}
 **Two Belts**
@@ -94,7 +94,7 @@ On the way home the last machine comes first, as with every journey. The two mac
 
 $$(ST)'=T'S'$$
 
-For the plates $B$ of $S$ and $A$ of $T$ this is the old rule $(BA)^{\mathsf T}=A^{\mathsf T}B^{\mathsf T}$. Many people have learned it by heart. It says only that one goes home through the rooms in the opposite order.
+For the plates $B$ of $S$ and $A$ of $T$ this is the old rule $(BA)^{\mathsf T}=A^{\mathsf T}B^{\mathsf T}$. Many people have learned it by heart. Here one sees where it comes from.
 
 ## Gauges that come home as nothing
 
@@ -120,7 +120,7 @@ It holds not only for these roads. It is the fundamental theorem of calculus, an
 
 ## A thousand handles
 
-A program that learns has a great many handles, and at its end one gauge that says how wrong the answer was. Which handles should be turned, and how far? One could try each handle alone. Or one takes the gauge home once, and its row at the entrance has a number for each handle.
+A program that learns has a great many handles, and at its end one gauge that says how wrong the answer was. Which handles should be turned, and how far? One could try each handle alone. Or one takes the gauge home once, and its row at the entrance has a number for each handle. For $\psi$ the row was $(0\ \ 1)$: one notch more at the right handle changes the reading by 1, and the left handle changes nothing. In the same way the numbers of the long row say how strongly each handle acts on the error, and in which direction. So one turns every handle a little against its number, and a handle with a large number more than the others.
 
 Let two plates with 1,000 rows and 1,000 columns stand between the handles and the gauge. A row times such a plate costs a million multiplications, a plate times a plate costs a thousand million.
 
@@ -143,7 +143,7 @@ Oliver now sends everything back that he does not want to carry. The lost proper
 | One cap, one glove, one wooden spoon
 | Came back beneath the floor.
 | The pushes that went out at noon
-| Were seen by us no more.
+| Are not behind this door.
 :::
 
 The plate of a machine hangs in a hole in the wall, so that one can see it from both sides. Oliver counted in front of the wall how many of its columns say something new. The meter reader stood behind the wall and counted the rows, the gauges that come home. They had not agreed on anything. Do they find the same number?
