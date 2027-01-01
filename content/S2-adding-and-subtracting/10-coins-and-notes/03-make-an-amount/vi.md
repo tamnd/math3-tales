@@ -45,7 +45,7 @@ Alice nhìn vào hộp. Thêm đồng mười nữa thì quá. Nhưng đồng n�
 
 Thế là quầy trống trơn. À quên, chưa trống hẳn. Vẫn còn mấy thứ nằm đó.
 
-![Mỗi mảnh tiền nằm cạnh những đồng xu nó đã đuổi đi. Alice trả bằng mấy mảnh tiền?](figs/05-vi.svg)
+![Mỗi mảnh tiền nằm cạnh chỗ xu mà mảnh ấy đã đuổi đi. Alice trả bằng mấy mảnh tiền?](figs/05-vi.svg)
 
 Ông Edmund đếm. Năm mươi. Bảy mươi. Tám mươi. Tám mươi lăm. Tám mươi bảy! Rồi ông đếm thêm lượt nữa. Lần này con mèo chưa kịp nhắm mắt thì ông đã đếm xong.
 
@@ -56,13 +56,19 @@ Oliver trả bằng tám mươi bảy mảnh tiền, Alice trả bằng năm m�
 ::: {.verse}
 **Hai cái đèn**
 
-| Xô xu của Oliver
-| Đi đường cứ kêu loảng xoảng.
+| Xô xu kêu loảng xoảng,
+| Tám mươi bảy đồng nâu.
+| Hộp con mở khe khẽ,
+| Tờ năm mươi đi đầu.
+| Hai mươi, mười, năm, hai,
+| Năm mảnh là xong rồi!
+| Hai cái đèn cùng sáng,
+| Cùng một giá mà thôi.
 :::
 
 Oliver xách đèn về nhà. Vừa xách cái xô xong nên cậu thấy đèn nhẹ bỗng, suýt nữa thì tung lên trời.
 
-Còn đống xu nâu? Bây giờ là của ông Edmund. Suốt mấy tuần sau, ông toàn trả lại tiền thừa bằng xu nâu. Cả ngõ, ai đi đâu cũng nghe thấy từ xa. Loảng xoảng. Loảng xoảng. Loảng xoảng.
+Còn đống xu nâu? Bây giờ là của ông Edmund. Suốt mấy tuần sau, ai mua gì cũng nhận tiền trả lại toàn là xu nâu. Người còn ở đầu ngõ, cuối ngõ đã nghe tiếng. Loảng xoảng. Loảng xoảng. Loảng xoảng.
 
 ## Đến lượt em
 
@@ -84,9 +90,11 @@ Hai nhóm tiền đáng giá như nhau thì có **giá trị bằng nhau**. Năm
 
 ## Thử nghĩ xem
 
-1. Có một đĩa không đủ 25 vỏ sò. Đó là đĩa nào? ![Nhìn số ghi trên xu, đừng chỉ đếm xem có mấy đồng.](figs/07-vi.svg)
+1. Có một đĩa không đủ 25 vỏ sò. Đó là đĩa nào?
 2. Alice làm mất hết tiền giấy rồi. Cô chỉ còn tiền xu, loại nào cũng có nhiều. Muốn trả 87 vỏ sò bằng ít đồng xu nhất thì trả thế nào?
 3. Một cái bánh giá 6 vỏ sò. Em có bao nhiêu đồng 1, đồng 2 và đồng 5 cũng được. Em tìm được mấy cách trả?
+
+![Bốn cái đĩa của câu 1. Em đọc số ghi trên xu nhé.](figs/07-vi.svg)
 
 ::: {.answers}
 **Trả lời.** Một cái đèn cần 87 đồng xu nâu. Muốn có 43 vỏ sò chỉ cần bốn mảnh: 20, 20, 2 và 1. Một cách khác là 20, 10, 10, 2, 1. 1. Đĩa C. Bốn đồng năm mới được hai mươi. 2. Tám đồng mười, một đồng năm, một đồng hai. Tất cả mười đồng, vẫn chưa phải dùng đến xô. 3. Có năm cách: 5 và 1; ba đồng hai; hai đồng hai với hai đồng một; một đồng hai với bốn đồng một; sáu đồng một.
@@ -102,6 +110,6 @@ Hai nhóm tiền đáng giá như nhau thì có **giá trị bằng nhau**. Năm
 
 ## Ghi chú lịch sử
 
-**Xô tiền gặp luật.** Ở Vương quốc Anh có hẳn một điều luật về tiền xu nhỏ. Ai nợ tiền thì có quyền trả bằng đồng một xu và đồng hai xu, nhưng chỉ đến hai mươi xu thôi. Nhiều hơn thế thì người kia có thể lắc đầu. Tất nhiên, thích thì cứ nhận. Vậy là một ông Edmund ở bên ấy có thể bảo cái xô: "Thôi, cảm ơn nhé." Còn ông Edmund của chúng ta thì ngồi đếm hai lượt.
+**Xô tiền gặp luật.** Nước Anh cũng có những đồng xu nâu nhỏ: đồng một xu và đồng hai xu. Có một quy định thế này: khi trả nợ, hai loại xu ấy chỉ được tính là tiền hợp lệ đến hai mươi xu. Ai mang nhiều hơn thế thì người kia thích thì nhận, không thích thì thôi. Vậy là ông Edmund nào ở bên ấy cũng có quyền bảo cái xô: "Thôi, cảm ơn nhé." Còn ông Edmund của chúng ta thì ngồi đếm hai lượt.
 
 *Nguồn: Xưởng đúc tiền Hoàng gia Anh, "Legal tender guidelines", royalmint.com, mở ngày 1 tháng 1 năm 2027.*
