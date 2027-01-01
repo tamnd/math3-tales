@@ -58,7 +58,8 @@ if __name__ == '__main__':
     for x, y in ((1, 2), (-.3, .7), (2, -2)):
         assert abs(lean(x, y) - ((x + y / 2) ** 2 + .75 * y * y)) < 1e-12 and abs(lean(x, y, 3) - ((x + 1.5 * y) ** 2 - 1.25 * y * y)) < 1e-12
     assert round(sqrt(3) / 2, 2) == .87 and [lean(x, x) for x in (1, 2)] == [3, 12] and [lean(x, -x) for x in (1, 2)] == [1, 4]
-    assert [lean(x, -x, 3) for x in (1, 2, 3)] == [-1, -4, -9] and lean(1, 1, 3) == 5 and [round(exp(k), 1) for k in (1, 4)] == [2.7, 54.6] and round(exp(9)) == 8103
+    assert [lean(x, -x, 3) for x in (1, 2, 3)] == [-1, -4, -9]
+    assert lean(1, 1, 3) == 5 and [round(exp(k), 1) for k in (1, 4)] == [2.7, 54.6] and round(exp(9)) == 8103
     # think about it
     assert abs(plane(lambda x, y: exp(-2 * x * x - 3 * y * y), 7, 400) - pi / sqrt(6)) < 1e-9 and round(pi / sqrt(6), 2) == 1.28
     assert abs(strips(-8, 8, 4000) ** 3 - 5.568) < .001 and round(pi ** 1.5, 2) == 5.57

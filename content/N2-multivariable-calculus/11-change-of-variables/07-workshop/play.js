@@ -53,11 +53,11 @@ Tales.start('walking-square', (box, lang) => {
     kids.push(text(X0 + U * TOP / 2, Y0 - U * TOP - 14, vi ? 'tờ giấy' : 'paper', { 'font-weight': 600 }), text(150, 60, vi ? 'mặt băng' : 'ice', { 'font-weight': 600 }));
     kids.push(text(X0 + U, Y0 + 22, '1'), text(X0 - 14, Y0 - U + 6, '1'), text(X0 + U * TOP, Y0 + 22, 'u'), text(X0 - 14, Y0 - U * TOP + 8, 'v'));
     for (const k of [-3, -2, -1, 0, 1, 2, 3]) kids.push(text(XI + U * k, Y0 + 22, String(k).replace('-', '−')));
-    kids.push(text(XI + U * 2, 60, vi ? `gấp ${num(size, 2)}` : `${num(size, 2)} times`, { 'font-size': 26, 'font-weight': 600, fill: ten ? BLUE : INK }));
+    kids.push(text(XI + U * 1.6, 60, vi ? `diện tích gấp ${num(size, 2)}` : `${num(size, 2)} times`, { 'font-size': vi ? 22 : 26, 'font-weight': 600, fill: ten ? BLUE : INK }));
     svg.replaceChildren(...kids);
-    const state = vi ? `Ô vuông ở u = ${num(u, 2)} và v = ${num(v, 2)}. Mắt lưới rộng gấp ${num(size, 2)} lần ô vuông. ` : `The square is at u = ${num(u, 2)} and v = ${num(v, 2)}. Its mesh is ${num(size, 2)} times as large. `;
+    const state = vi ? `Ô vuông ở u = ${num(u, 2)} và v = ${num(v, 2)}. Diện tích mắt lưới gấp ${num(size, 2)} lần ô vuông. ` : `The square is at u = ${num(u, 2)} and v = ${num(v, 2)}. Its mesh is ${num(size, 2)} times as large. `;
     let more;
-    if (!dots.length) more = u === 1 && v === 1 ? (vi ? 'Hãy đoán đã, rồi dời ô vuông.' : 'Guess first, then move the square.') : (vi ? 'Nhiệm vụ: gấp mười lần.' : 'Your task: ten times as large.');
+    if (!dots.length) more = u === 1 && v === 1 ? (vi ? 'Hãy đoán đã, rồi dời ô vuông.' : 'Guess first, then move the square.') : (vi ? 'Nhiệm vụ: diện tích gấp mười lần.' : 'Your task: ten times as large.');
     else if (dots.length < 6) more = vi ? `Số chỗ gấp mười đã tìm được: ${dots.length}. Hãy tìm thêm ở xa chỗ này.` : `Places with ten so far: ${dots.length}. Look for more, far away from this one.`;
     else more = vi ? `Đã có ${dots.length} chỗ. Các dấu chấm nằm trên đường nào, trên giấy và trên băng?` : `You have ${dots.length} places. On which line do the dots lie, on the paper and on the ice?`;
     say.textContent = state + more;

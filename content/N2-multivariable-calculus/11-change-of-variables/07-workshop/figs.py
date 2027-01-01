@@ -17,7 +17,7 @@ TEXT = {
                 'A circle with the radius 5 and a vertical white band for the hole. What remains on both sides is 8 high at the hole',
                 'A path in loops down a slope. Arrows of the wind all point in the same direction. Three walkers and a cat are on the path']),
     'vi': dict(
-        paper='tờ giấy', ice='mặt băng (mét)', eight='rộng gấp 8 lần', rings=['6 đồng', '12 đồng', 'mấy đồng?'],
+        paper='tờ giấy', ice='mặt băng (mét)', eight='diện tích gấp 8 lần', rings=['6 đồng', '12 đồng', 'mấy đồng?'],
         names=['viên bi', 'cây nến', 'vòng bìa', 'cái lon'], ruler='thước kẻ', axis='trục của lỗ khoan', r='r', hole='lỗ khoan', high='8', edge='3', radius='5',
         half='nửa chiều cao: 4', wind='gió', loops=['gió ngược', 'gió xuôi', 'gió ngang'],
         titles=['Bên trái là lưới nhỏ trên giấy với ô vuông màu cam ở (1; 1). Bên phải là lưới cong trên băng với mắt lưới to hơn nhiều của ô vuông ấy',

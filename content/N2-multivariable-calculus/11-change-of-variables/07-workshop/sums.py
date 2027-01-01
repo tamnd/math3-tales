@@ -39,7 +39,8 @@ if __name__ == '__main__':
     assert round(mesh(1.5, .5), 3) == .401 and round(2 / 3 * .2 ** 2, 3) == .027 and place(1.5, .5) == (2, 1.5) and place(.5, 1.5) == (-2, 1.5)
     # second experiment
     assert [coins(k) for k in range(5)] == [1, 6, 12, 18, 25] and [round(2 * pi * k, 1) for k in range(1, 5)] == [6.3, 12.6, 18.8, 25.1]
-    assert [round(pi / asin(1 / (2 * k)), 2) for k in range(1, 5)] == [6, 12.43, 18.76, 25.07] and coins(5) == 31 and round(10 * pi, 1) == 31.4
+    assert [round(pi / asin(1 / (2 * k)), 2) for k in range(1, 5)] == [6, 12.43, 18.76, 25.07]
+    assert round(2 * asin(1 / 8) * 180 / pi, 2) == 14.36 and coins(5) == 31 and round(10 * pi, 1) == 31.4
     assert sum(coins(k) for k in range(5)) == 62 and sum(coins(k) for k in range(4)) == 37
     # the puzzles
     w = .01
