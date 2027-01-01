@@ -33,7 +33,7 @@ Lúc Oliver quay về, cậu có 23 lọ và không nhấc thêm được lọ n
 | Đi qua từng lọ, từng hàng,
 | Mỗi nơi một lọ, khẽ khàng lấy ra.
 | Đếm hai mươi lọ thêm ba,
-| Phía sau lọ cuối vẫn là số không.
+| Phía sau lọ cuối vẫn là số 0.
 |
 | Lại đi, lọ nặng chất chồng,
 | Hai mươi số một thẳng dòng thêm ngay.
