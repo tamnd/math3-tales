@@ -5,7 +5,7 @@ from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import lay, words_of_ring
 
-BEAN = '#c98f4e'
+BEAN, RED = '#c98f4e', '#c62828'
 TEXT = {
     'en': dict(
         titles=['The square button swaps two cups', 'The start 2, 1, 1 in three cups', 'A ring of eight coins', 'The stairs with the stuck cap', 'A heap and two stools'],
@@ -40,8 +40,8 @@ def lamp(s, x, y, red, r=14):
     if red:
         for i in range(8):
             a = i * pi / 4 + pi / 8
-            s.line(x + (r + 2) * cos(a), y + (r + 2) * sin(a), x + r * 1.42 * cos(a), y + r * 1.42 * sin(a), ORANGE, 2)
-        s.dot(x, y, ORANGE, r)
+            s.line(x + (r + 2) * cos(a), y + (r + 2) * sin(a), x + r * 1.42 * cos(a), y + r * 1.42 * sin(a), RED, 2)
+        s.dot(x, y, RED, r)
     else:
         s.dot(x, y, '#fff', r)
         s.ring(x, y, r, colour=INK, width=2, dash='')
@@ -88,7 +88,8 @@ def draw(lang, t, num):
             s.rect(x - 14, y - 26, 104, 38, PALE, ORANGE, 2.5, 4)
         s.text(x, y, f'{k + 1}.', GREY, at='start')
         s.text(x + 34, y, word, at='start', bold=True, size=20)
-    s.text(210, 13, f"1 ({t['start']})", size=14)
+    s.text(44, 26, t['start'], bold=True, size=15)
+    s.arrow(78, 26, 184, 45, INK, 2.5)
     s.save('03', lang, next(names))
 
     s = Sheet(700, 320)

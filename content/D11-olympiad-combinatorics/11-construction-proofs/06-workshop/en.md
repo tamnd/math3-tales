@@ -9,7 +9,7 @@ In the evening Nolbren sweeps the bench, and only what is finished may stay on i
 
 "Take them home," he said. "Not these. Make your own."
 
-So this page needs no tools that cut. Some beans, three cups, a handful of coins, a plate and a pencil are enough. For each experiment there is a question, and you should write down a guess before your hands begin. The answers are at the very end of the page.
+So this page needs no tools that cut. Some beans, three cups, a handful of coins, a plate and a pencil are enough. For each experiment there is a question, and you should write down a guess before your hands begin. The answers stand below the puzzles.
 
 ## The laboratory
 
@@ -17,7 +17,7 @@ So this page needs no tools that cut. Some beans, three cups, a handful of coins
 
 Take three cups and about twenty-five dry beans. Write $A$, $B$ and $C$ on three pieces of paper and put them in a row on the table. They stay where they are. On each of them stands a cup. The beans that you do not need wait in a tin.
 
-There are two kinds of move, the same as with the boxes of Tale 11.4.
+There are two kinds of move, the same as with the boxes of tale 11.4.
 
 | Button | What your hands do |
 |---|---|
@@ -27,9 +27,9 @@ There are two kinds of move, the same as with the boxes of Tale 11.4.
 
 An empty cup cannot pay, so its buttons do nothing. You want as many beans as possible in the cup on $C$.
 
-![Figure 1. Three cups on three cards. For the square button the cups change places, and the cards stay.](figs/01-en.svg)
+![Figure 1. Three cups on three cards. For the square button the cups change places, and the cards stay. The blue stripes only show which cup has moved.](figs/01-en.svg)
 
-With round buttons only, the order does not matter. A bean in $A$ is worth $4$, in $B$ it is worth $2$, in $C$ it is worth $1$, and round buttons do not change the sum. The square button is the one that costs something and may bring more. May, but need not.
+With round buttons only, the order does not matter. A bean in $A$ is worth $4$, in $B$ it is worth $2$, in $C$ it is worth $1$, and round buttons do not change the sum. The square button costs something, and sometimes it brings more in the end.
 
 Here are four starts. For each of them you see what round buttons alone give. For which of them can you get more? Guess all four, and then try.
 
@@ -54,7 +54,7 @@ Lay coins in a row, and let heads be a $1$ and tails a $0$. Three coins side by 
 
 Now put only eight coins in a ring on the rim of a plate. Wherever you start, read three neighbours clockwise. There are eight places to start, and there are eight words. Can each word appear exactly once? Try it for some minutes before you read on. Moving the coins about at random is hard work.
 
-Nolbren does not search. He has a habit, and it is almost the one from Tale 11.3: always take the favourite piece if it fits. Lay three zeros in a row. Then always lay a $1$, if the word that it makes with the two coins before it has not appeared yet. If that word is there already, lay a $0$, if this makes a new word. If neither is possible, stop.
+Nolbren does not search. He has a habit, and it is almost the one from tale 11.3: always take the favourite piece if it fits. Lay three zeros in a row. Then always lay a $1$, if the word that it makes with the two coins before it has not appeared yet. If that word is there already, lay a $0$, if this makes a new word. If neither is possible, stop.
 
 | Coin | Word with a 1 | Is it new? | Coin laid | Word |
 |---:|---|---|---:|---|
@@ -71,13 +71,13 @@ An eleventh coin does not fit: $001$ and $000$ are both there. But all eight wor
 
 ![Figure 3. The ring of eight coins. The frame shows the word 011. Turn it coin by coin, and each of the eight words appears once.](figs/03-en.svg)
 
-Now change one thing. Begin with $000$ again, but let $0$ be the favourite. How far do you get? It is worth a try, for it shows how much a good habit depends on its small print.
+Now change one thing. Begin with $000$ again, but let $0$ be the favourite. How far do you get? It is worth a try, for it shows that it matters which digit is the favourite.
 
 And with sixteen coins and a frame for four? Begin with $0000$ and let $1$ be the favourite. A program has tried this recipe for all words of up to ten digits, and each time the ring was complete. That it works for each length is known, and here we take it on trust.
 
 ### Third experiment: the cap that is stuck
 
-Lay the stairs of Tale 11.5 with $21$ coins, one in the first row and six in the last. A coin that shows heads is a red lamp, all others show tails. In each row there is exactly one red lamp. A visitor goes down from row to row, each time to one of the two lamps just below, and looks for the walk with the most red lamps.
+Lay the stairs of tale 11.5 with $21$ coins, one in the first row and six in the last. A coin that shows heads is a red lamp, all others show tails. In each row there is exactly one red lamp. A visitor goes down from row to row, each time to one of the two lamps just below, and looks for the walk with the most red lamps.
 
 You know that there is always a walk with three, and you know an arrangement in which no walk has four. But tonight the cap on the fourth step is stuck. It sits on the second lamp from the left and cannot be turned. All the other caps are free. Can you still manage that nobody gets four? Guess first: yes or no?
 
@@ -91,9 +91,9 @@ If you find an arrangement, you have shown that it can be done, and nobody has t
 
 ## Puzzles
 
-1. Here are four sentences. Which of them shows that something can be done, which shows that nothing better can be done, and which shows neither? (a) "I have tried for two hours and did not get $17$ kings onto the board." (b) "Here is a board with $16$ kings, and no two of them touch." (c) "Sixteen frames cover the board, and two kings in one frame touch." (d) "My program has gone through all $720$ arrangements of the caps on six steps, and in each of them there is a walk with three."
-2. What is the largest number of kings on a board with $7$ rows and $7$ columns, if no two may touch?
-3. Two wheels stand side by side, and each shows $0$, $1$ or $2$. In each step you change one wheel by $1$, up or down. From $2$ one cannot go on to $0$. Write a list that begins with $00$ and shows all nine pictures, each once. Can you come back to $00$ with one more step?
+1. Here are four sentences. Which of them shows that something can be done, which shows that nothing better can be done, and which shows neither? (a) "I have tried for two hours and did not get $17$ kings onto the board." (b) "Here is a board with $16$ kings, and no two of them touch." (c) "Sixteen frames cover the board, and two kings in one frame touch." (d) "My program has gone through all $720$ arrangements of the caps on six steps, and in each of them there is a walk with three." Take care: with the kings, more is better, and with the caps, fewer red lamps are better.
+2. A bishop moves along slanting lines, as far as it likes. What is the largest number of bishops on a board with $4$ rows and $4$ columns, if none of them may reach another?
+3. Two wheels stand side by side, and each shows $0$, $1$ or $2$. In each step you change one wheel by $1$, up or down. One cannot go from $2$ on to $0$, and not from $0$ back to $2$. Write a list that begins with $00$ and shows all nine pictures, each once. Can you come back to $00$ with one more step?
 4. Cut the share $\frac45$ of a loaf by the greedy rule. Why are two flags not enough for this share, even if one does not cut greedily?
 5. In a town there are coins of $1$, $7$ and $10$. Somebody pays $14$ and always takes the largest coin that fits. How many coins does he need, and how many would be enough?
 6. In three cups are $1$, $b$ and $0$ beans. Empty the middle cup, press $A$ square, and empty the middle cup again. For which $b$ does this bring more than round buttons alone?
@@ -104,7 +104,7 @@ If you find an arrangement, you have shown that it can be done, and nobody has t
 **Answers.**
 
 1. (a) shows neither. (b) shows that $16$ can be done. (c) shows that nothing better than $16$ is possible. (d) is a complete list, so for six steps it shows that fewer than three cannot be done. It says nothing about seven steps.
-2. $16$. Cover the board with sixteen frames of two by two squares, some of which stick out at the edge. Each holds at most one king. The rows $1,3,5,7$ and the columns $1,3,5,7$ reach it.
+2. $6$. Take all lines that slant down to the right. There are seven of them, they cover the board, and each holds at most one bishop. The first and the last of them are single corner squares, and these two corners lie on one line that slants the other way. So only one of the two can hold a bishop, and at most $6$ can stand. The four squares of the top row and the two middle squares of the bottom row reach it.
 3. For example $00,01,02,12,11,10,20,21,22$: the second wheel goes forwards, backwards and forwards again, as in Nolbren's folding boards. One cannot come back. Each step changes the sum of the two digits by $1$, so the sum is even, odd, even, and so on. A way back to $00$ would have nine steps, and after nine steps the sum is odd.
 4. $\frac45=\frac12+\frac14+\frac1{20}$. The numerators of the rest are $4,3,1,0$. Two different flags: if $\frac12$ is one of them, the other would have to be $\frac3{10}$, and that is no flag. Without $\frac12$ there is at most $\frac13+\frac14=\frac7{12}$, and this is less than $\frac45$.
 5. He needs five coins: $10+1+1+1+1$. Two are enough: $7+7$. One is not enough, because there is no coin of $14$.
@@ -121,17 +121,17 @@ If you find an arrangement, you have shown that it can be done, and nobody has t
 
 ## The notebook of the chapter
 
-Alice put the whole chapter on one page. In the second column is what stood on the bench, and in the third is the reason why one may stop looking.
+Alice put the whole chapter on one page. The second column says what stood on the bench, and the third how we know that it is right.
 
-| Tale | The thing on the bench | The reason beside it | Be careful |
+| Tale | The thing on the bench | How we know | Be careful |
 |---|---|---|---|
 | Kings | $16$ kings, one in each frame | Sixteen frames cover the board, and each holds one king at most | Four knights fit into one frame, so they need other groups |
 | Lamps | A list for any number of lamps, painted and folded | The list for one lamp is right, and a right list gives the next | Look at the joints, where the two halves meet |
 | The loaf | $\frac7{15}=\frac13+\frac18+\frac1{120}$ | The numerator of the rest falls at each cut, so there is an end | The largest piece first need not give the fewest pieces |
-| The boxes | $28$ coins, and two cranks | A list of all $275$ positions | A list answers one question only |
+| The boxes | $28$ coins, and two cranks | $28$: from a list of all $275$ positions. The cranks: we looked inside, and each further coin gives one more round | A list answers one question only |
 | The stairs | Red lamps at the places $1,1,3,1,3,5$ | The sums of the numbers are at least $1,3,6,9,13,17$ | Small cases do not prove the large ones |
 
-Under the table she wrote: *Two columns. If one of them is empty, we are not finished.*
+Under the table she wrote: *The thing, and how we know. If one of the two is missing, we are not finished.*
 
 ::: {.verse}
 **The Bench at Night**
@@ -149,9 +149,9 @@ Under the table she wrote: *Two columns. If one of them is empty, we are not fin
 
 ## The next door
 
-Oliver had stayed at the stair of coins. He had thought of the eighth puzzle, and he did not like it. "As long as the caps lie still, I can sit here all evening and work it out," he said. "But when he waits and looks where I go, it's no longer a thing. It's somebody."
+Oliver had stayed at the stair of coins. He had thought of the eighth puzzle, and he did not like it. "As long as the caps lie still, I can sit here all evening and work it out," he said. "But when he waits and looks where I go, I also have to think of what he will do."
 
-Professor Abel took the last twelve beans out of the tin and laid them in a heap between them. Then he pulled up the second stool, opposite Oliver, and sat down on it.
+Professor Abel took the last twelve beans out of the tin and laid them in a heap between them. Then he fetched a second stool and put it opposite Oliver's.
 
 ![Figure 5. A heap of beans, and for the first time two stools.](figs/05-en.svg)
 

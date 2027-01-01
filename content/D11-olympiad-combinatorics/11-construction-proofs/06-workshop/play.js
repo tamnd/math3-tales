@@ -54,7 +54,7 @@ Tales.start('coin-boxes', (box, lang) => {
 });
 
 Tales.start('red-rows', (box, lang) => {
-  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', ORANGE = '#d9730d', BLUE = '#2a6fbb', STUCK = 4;
+  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', RED = '#c62828', BLUE = '#2a6fbb', STUCK = 4;
   let reds = [1, 1, 1, 2, 1, 1], notes = false;
   const svg = el('svg', { viewBox: '0 0 640 340', role: 'img', 'aria-label': vi ? 'Cầu thang sáu bậc có 21 ngọn đèn, mỗi bậc một ngọn đỏ. Đường xanh là một đường đi tốt nhất.' : 'Stairs of six steps with 21 lamps, one red lamp on each step. The blue line is a best walk.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
@@ -78,8 +78,8 @@ Tales.start('red-rows', (box, lang) => {
     for (let i = 1; i <= 6; i++) for (let j = 1; j <= i; j++) {
       const red = reds[i - 1] === j, g = el('g', { onclick: () => put(i, j), style: i === STUCK || i === 1 ? '' : 'cursor:pointer' });
       if (red && i === STUCK) g.append(el('rect', { x: X(i, j) - 26, y: Y(i) - 25, width: 52, height: 50, rx: 6, fill: 'none', stroke: INK, 'stroke-width': 3, 'stroke-dasharray': '6 4' }));
-      if (red) for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4 + Math.PI / 8; g.append(el('line', { x1: X(i, j) + 18 * Math.cos(a), y1: Y(i) + 18 * Math.sin(a), x2: X(i, j) + 24 * Math.cos(a), y2: Y(i) + 24 * Math.sin(a), stroke: ORANGE, 'stroke-width': 3 })); }
-      g.append(el('circle', { cx: X(i, j), cy: Y(i), r: 16, fill: red ? ORANGE : '#fff', stroke: red ? ORANGE : INK, 'stroke-width': 2 }));
+      if (red) for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4 + Math.PI / 8; g.append(el('line', { x1: X(i, j) + 18 * Math.cos(a), y1: Y(i) + 18 * Math.sin(a), x2: X(i, j) + 24 * Math.cos(a), y2: Y(i) + 24 * Math.sin(a), stroke: RED, 'stroke-width': 3 })); }
+      g.append(el('circle', { cx: X(i, j), cy: Y(i), r: 16, fill: red ? RED : '#fff', stroke: red ? RED : INK, 'stroke-width': 2 }));
       if (notes) g.append(el('text', { x: X(i, j), y: Y(i) + 6, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: red ? '#fff' : INK }, String(f[i - 1][j - 1])));
       kids.push(g);
     }

@@ -1,6 +1,6 @@
 """The numbers of the workshop of Chapter 11: beans in cups, a ring of coins, a stuck cap, and the puzzles."""
 from fractions import Fraction
-from itertools import pairwise, permutations, product
+from itertools import combinations, pairwise, permutations, product
 
 # three cups: the start, what round buttons alone give, the best, and a way to the best: (button, cup, times)
 CUPS = {
@@ -122,8 +122,13 @@ if __name__ == '__main__':
     assert numbers(STUCK) == [[1], [2, 1], [2, 2, 2], [2, 3, 2, 2], [2, 3, 3, 3, 2], [3, 3, 3, 3, 3, 2]]
 
     # puzzles
-    kings = [(r, c) for r in range(1, 8, 2) for c in range(1, 8, 2)]
-    assert len(kings) == 16 and all(max(abs(a - c), abs(b - d)) > 1 for a, b in kings for c, d in kings if (a, b) != (c, d))
+    bishops = [(1, 1), (1, 2), (1, 3), (1, 4), (4, 2), (4, 3)]
+    squares = list(product(range(1, 5), repeat=2))
+
+    def quiet(group):
+        return all(abs(a - c) != abs(b - d) for (a, b), (c, d) in combinations(group, 2))
+
+    assert quiet(bishops) and not any(quiet(g) for g in combinations(squares, 7)) and len({r - c for r, c in squares}) == 7
     wheels = ['00', '01', '02', '12', '11', '10', '20', '21', '22']
     assert len(set(wheels)) == 9 and all(sum(abs(int(x) - int(y)) for x, y in zip(a, b, strict=True)) == 1 for a, b in pairwise(wheels))
     near = {a: [b for b in wheels if sum(abs(int(x) - int(y)) for x, y in zip(a, b, strict=True)) == 1] for a in wheels}
