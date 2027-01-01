@@ -37,7 +37,7 @@ Oliver tìm được cái bút chì. Cậu viết nhãn mới cho giỏ tròn, r
 
 ![Em nhìn vào giỏ cao. Nhãn bên cạnh ghi số mấy?](figs/04-vi.svg)
 
-Bác Jonas đẩy mũ ra sau gáy. Có ai mang thêm quả nào tới không? Không. Có ai ăn mất quả nào không? Cả nhà quay sang nhìn Euclid. Cũng không, mèo ta chê táo.
+Bác Jonas đẩy mũ ra sau gáy. Có ai mang thêm quả nào tới không? Không. Có ai ăn mất quả nào không? Mọi người quay sang nhìn Euclid. Cũng không, mèo ta chê táo.
 
 *Không thêm quả nào, không bớt quả nào.*
 
