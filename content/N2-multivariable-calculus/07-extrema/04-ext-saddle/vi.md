@@ -12,15 +12,15 @@ Bác giữ nhà gỗ xưa nay mới bán được mỗi bát ăn. Bác đọc to
 ::: {.verse}
 **Thư của rạp xiếc**
 
-| Xin thưa: khỉ cũng hai chân,
-| Yên người ngồi thử mấy lần cũng trôi.
-| Hai bên đủ chỗ chân rồi,
-| Cái đuôi không chỗ, khỉ ngồi sao yên?
-| Phía sau, xin bác chớ quên:
-| Đuôi mà có chỗ, khỉ đền chuối ngay.
+| Yên thường khoét lõm hai nơi,
+| Khỉ nhà tôi cứ vừa ngồi là rơi.
+| Hai chân có chỗ cả rồi,
+| Còn đuôi thì biết cho ngồi ra sao?
+| Xin làm ba chỗ lõm vào,
+| Chuối vàng khỉ biếu, quả nào cũng ngon.
 :::
 
-Hai cái yên trên cọc của bác đều chỉ có hai chỗ lõm. Mọi cái yên bác từng thấy trong đời cũng vậy. Bác ra giá tìm miếng gỗ mẫu, và ở đó bác nhớ đến nỗi lo thứ hai vẫn làm mình mất ngủ. Con số $ac-b^2$ trước nay bảo bác rất rành mạch nên đóng mũ, bát hay yên. Nhưng nó cũng có thể bằng $0$, và khi ấy nó chẳng bảo gì cả. Alice có cảm giác hai nỗi lo này nên được giới thiệu với nhau.
+Hai cái yên trên cọc của bác đều chỉ có hai chỗ lõm. Mọi cái yên bác từng thấy trong đời cũng vậy. Bác đến bên cái giá để tìm miếng gỗ mẫu, rồi sực nhớ ra một nỗi lo nữa. Con số $ac-b^2$ trước nay bảo bác rất rành mạch nên đóng mũ, bát hay yên. Nhưng nó cũng có thể bằng $0$, và khi ấy nó chẳng bảo gì cả. Alice có cảm giác hai nỗi lo này có họ hàng với nhau.
 
 ## Cặp sinh đôi
 
@@ -37,11 +37,11 @@ $$x^2+y^4\qquad\text{và}\qquad x^2-y^4.$$
 
 Trên mặt đất thứ nhất, chỗ nào ngoài điểm giữa cũng cao hơn, vì $x^2+y^4$ là tổng của hai số không bao giờ âm, và cả hai chỉ cùng bằng $0$ ở điểm giữa. Đó là chỗ trũng. Trên mặt đất thứ hai, đi về bắc hay về nam thì đều xuống.
 
-![Hình 1. Hai mặt đất sinh đôi, có cùng độ cong ở điểm giữa. Hãy theo đường đen từ nam lên bắc trên cả hai hình.](figs/01-vi.svg)
+![Hình 1. Hai mặt đất sinh đôi, có cùng độ cong ở điểm giữa. Hãy theo đường đen từ nam lên bắc trên cả hai mặt đất.](figs/01-vi.svg)
 
-Cũng thấy được vì sao phép thử đành im lặng. Trong truyện trước, cái mũ chịu được sai số nhỏ của tấm ván cong, vì theo hướng nào nó cũng hạ xuống ít nhất một số cố định nhân với $r^2$. Với các độ cong $2,0,0$ thì tấm ván cong là $x^2$, một cái máng nước, và dọc theo máng nó không lên cũng không xuống. Theo hướng ấy chẳng có bình phương nào để thắng. Một số hạng bậc cao chỉ cần thở nhẹ là đủ quyết định, mà ở đây $y^4$ và $-y^4$ thở về hai phía khác nhau.
+Cũng thấy được vì sao phép thử đành im lặng. Tấm ván cong của truyện trước có một sai số nhỏ. Cái mũ chịu được sai số ấy, vì theo hướng nào nó cũng hạ xuống, và ở gần cọc nó hạ nhiều hơn sai số. Với các độ cong $2,0,0$ thì tấm ván cong là $x^2$, một cái máng nước, và dọc theo máng nó không lên cũng không xuống. Ở đó, sai số bé đến đâu cũng đáng kể. Vậy số hạng bậc cao quyết định, mà ở đây bên này là $y^4$, bên kia là $-y^4$.
 
-Một nơi ván nằm ngang mà $ac-b^2=0$ gọi là điểm dừng **suy biến**. Tên nghe hơi nặng, nhưng chẳng có ý chê bai. Nó chỉ nhắc rằng ở đây phải xem các số hạng tiếp theo, từng trường hợp một, vì không có một công thức chung nào.
+Một nơi ván nằm ngang mà $ac-b^2=0$ gọi là điểm dừng **suy biến**. Gặp điểm như thế, phải xem các số hạng tiếp theo, từng trường hợp một, vì không có một công thức chung nào.
 
 Dù vậy, các độ cong không phải hoàn toàn vô ích. Nếu theo một hướng nào đó độ cong âm thì theo hướng ấy đất xuống ở cả hai bên, và nơi này không thể là chỗ trũng. Nếu theo một hướng nào đó độ cong dương thì nơi này không thể là đỉnh. Vậy ngay từ đầu đã biết cả hai anh em sinh đôi đều không phải đỉnh.
 
@@ -49,7 +49,7 @@ Dù vậy, các độ cong không phải hoàn toàn vô ích. Nếu theo một 
 
 Thế thì người em là nơi như thế nào? Nó không phải đỉnh, cũng không phải chỗ trũng. Đi về đông thì lên, đi về bắc thì xuống, giống như trên đèo. Ở trường, mọi nơi như thế có chung một tên. Một nơi ván nằm ngang gọi là **điểm yên ngựa** nếu ở đó không có cực đại địa phương, cũng không có cực tiểu địa phương. Vẽ quanh nó một vòng tròn nhỏ đến mấy thì trong vòng vẫn có chỗ cao hơn và có chỗ thấp hơn.
 
-Để ý xem cái tên không nói gì. Nó không nói có mấy lối lên và mấy lối xuống.
+Cái tên ấy không cho biết có mấy lối lên và mấy lối xuống.
 
 ## Ba chỗ lõm
 
@@ -61,9 +61,9 @@ Alice lấy một công thức mà số hạng nào cũng gồm ba chữ nhân v
 
 Ở chính giữa hai góc liền nhau, tức là ở $30°$, $90°$ và cứ thế, độ cao bằng $0$. Vậy đi hết một vòng tròn, đất lên ba lần và xuống ba lần. Đi xa gấp $t$ lần theo cùng một hướng thì cả ba chữ đều gấp $t$ lần, nên độ cao được nhân với $t^3$. Khi $t$ dương, điều này không đổi dấu nào, và đường tròn nói sao thì vào sát điểm giữa vẫn vậy.
 
-![Hình 2. Cái yên cho khỉ, trong không gian và trên bản đồ. Khỉ ngồi nhìn về phía đông. Trên các đường đen của bản đồ, độ cao bằng 0.](figs/02-vi.svg)
+![Hình 2. Cái yên cho khỉ, trong không gian và trên bản đồ. Khỉ ngồi nhìn về phía đông. Các đường đen là ba lối xuống. Trên các đường xám của bản đồ, độ cao bằng 0.](figs/02-vi.svg)
 
-Đó chính là món rạp xiếc đặt: khỉ nhìn về phía đông, trước mặt có một gờ cao, hai chân thả xuống ở góc $60°$ và $300°$, còn đuôi thả xuống phía sau, ở góc $180°$. Các nhà toán học gọi nó là **yên khỉ**, và họ gọi thế một cách hết sức nghiêm chỉnh.
+Đó chính là món rạp xiếc đặt: khỉ nhìn về phía đông, trước mặt có một gờ cao, hai chân thả xuống ở góc $60°$ và $300°$, còn đuôi thả xuống phía sau, ở góc $180°$. Các nhà toán học gọi nó là **yên khỉ**, tên thật trong sách chứ không phải nói đùa.
 
 Còn các độ cong? Theo hướng đông là $6x$, theo hướng bắc là $-6x$, độ cong hỗn hợp là $-6y$. Ở điểm giữa, cả ba đều bằng $0$. Tấm ván cong ở đó phẳng lì như mặt bàn. Thế là hai nỗi lo gặp nhau: yên của khỉ chính là một cây cọc mà phép thử im lặng.
 
@@ -73,31 +73,33 @@ Tấm ván cong ở đây phải phẳng, không thể khác. Theo hai hướng 
 
 ## Đi thẳng chưa đủ
 
-Oliver cũng đã nghĩ về cây cọc trơ trụi. "Độ cong im lặng thì mình đi mà xem," cậu nói. "Tớ sẽ đi thẳng qua chỗ ấy, theo mọi hướng. Hướng nào cũng lên thì đó là chỗ trũng." Nghe rất cẩn thận. Cậu còn rút được bài học từ buổi đổ canh, vì cậu nói mọi hướng chứ không phải bốn hướng.
+Oliver cũng đã nghĩ về cây cọc trơ trụi. "Độ cong im lặng thì mình đi mà xem," cậu nói. "Tớ sẽ đi thẳng qua chỗ ấy, theo mọi hướng. Hướng nào cũng lên thì đó là chỗ trũng." Nghe rất cẩn thận. Từ hôm đổ canh cậu đã khôn ra: lần này cậu nói mọi hướng chứ không nói bốn hướng.
 
 Sau chuồng la có một nơi ván nằm ngang để cậu thử. Lấy cửa chuồng làm gốc, đo cả quãng đường $x$, $y$ lẫn độ cao bằng trăm mét, thì độ cao ở đó là
 
 $$f(x,y)=(y-x^2)(y-2x^2).$$
 
-Đi thẳng về bắc, $x=0$, độ cao là $y^2$, không bao giờ âm. Đi thẳng về đông, $y=0$, độ cao là $2x^4$, cũng không âm. Trên mọi đường thẳng khác, $y=mx$, ta rút được $x$ ra ngoài hai lần:
+Nhân ra thì được $y^2-3x^2y+2x^4$. Độ dốc về phía đông là $-6xy+8x^3$, về phía bắc là $2y-3x^2$. Tại cửa chuồng cả hai đều bằng $0$, nên tấm ván ở đó nằm ngang.
+
+Đi thẳng về bắc, $x=0$, độ cao là $y^2$, không bao giờ âm. Đi thẳng về đông, $y=0$, độ cao là $2x^4$, cũng không âm. Mọi đường thẳng còn lại là đường xiên, $y=mx$, và trên đó ta đưa được $x$ ra ngoài dấu ngoặc hai lần:
 
 $$f(x,mx)=x^2(m-x)(m-2x).$$
 
 Gần điểm giữa, $x$ rất nhỏ so với $m$, cả hai dấu ngoặc đều cùng dấu với $m$, nên tích của chúng dương. Vậy trên mỗi đường thẳng, cửa chuồng là chỗ thấp nhất, ít ra là trong một quãng. Đi về đông bắc thì $m=1$. Tại $x=0{,}1$, tức là $10$ mét về đông và $10$ mét về bắc, độ cao là $0{,}01\cdot0{,}9\cdot0{,}8=0{,}0072$, bằng $72$ xentimét. Oliver đi đủ các đường thẳng của mình rồi về tuyên bố: đây là chỗ trũng.
 
-Trong lúc ấy con la đang đứng ở chỗ thấp hơn mà nhai cỏ. Chú la tên là Perhaps, tiếng Anh nghĩa là "có lẽ", vì hễ ai hỏi liệu có tới nơi không thì người dắt la trả lời như thế. Chú đã ra khỏi cửa chuồng và đi theo một lối cong, lúc nào cũng ở trên đường $y=\frac32x^2$. Ở đó dấu ngoặc thứ nhất là $\frac12x^2$, dấu ngoặc thứ hai là $-\frac12x^2$, nên
+Trong lúc ấy con la đang đứng ở chỗ thấp hơn mà nhai cỏ. Nó tên là Perhaps, tiếng Anh nghĩa là "có lẽ", vì hễ ai hỏi liệu có tới nơi không thì người dắt la trả lời như thế. Nó đã ra khỏi cửa chuồng và đi theo một lối cong, lúc nào cũng ở trên đường $y=\frac32x^2$. Ở đó dấu ngoặc thứ nhất là $\frac12x^2$, dấu ngoặc thứ hai là $-\frac12x^2$, nên
 
 $$f\bigl(x,\tfrac32x^2\bigr)=-\tfrac14x^4.$$
 
-Số này âm ở mọi nơi, trừ cửa chuồng. Tại $x=0{,}1$ nó chỉ là $-0{,}000025$, tức là thấp hơn một phần tư xentimét, họa may có la mới nhận ra. Tại $x=0{,}5$ nó là $-\frac1{64}$, khoảng một mét rưỡi.
+Số này âm ở mọi nơi, trừ cửa chuồng. Tại $x=0{,}1$ độ cao chỉ là $-0{,}000025$, tức là thấp hơn một phần tư xentimét, họa may có la mới nhận ra. Tại $x=0{,}5$ độ cao là $-\frac1{64}$, tức là thấp hơn khoảng một mét rưỡi.
 
-![Hình 4. Bản đồ sau chuồng la. Giữa hai parabol y = x² và y = 2x², đất thấp hơn 0. Chấm màu cam là chỗ mỗi đường thẳng bước vào dải đất ấy.](figs/04-vi.svg)
+![Hình 4. Bản đồ sau chuồng la. Giữa hai parabol y = x² và y = 2x², đất thấp hơn 0. Chấm màu cam là chỗ ba đường xiên bước vào dải đất ấy.](figs/04-vi.svg)
 
-Sao cả hai lại cùng đúng được? Hãy nhìn dải xanh. Giữa hai parabol, một dấu ngoặc dương còn dấu ngoặc kia âm. Đường thẳng nào rời cửa chuồng cũng đi ngoài dải xanh một lúc, rồi mới bước vào, ở $x=\frac m2$. Với $m=1$ là sau $50$ mét về đông, với $m=\frac1{10}$ là sau $5$ mét, với $m=\frac1{100}$ là sau nửa mét. Đường nào cũng có một quãng đất tốt của riêng nó, nhưng các quãng ấy ngắn dần, không có quãng nào ngắn nhất. Vì thế không có vòng tròn nào quanh cửa chuồng, dù nhỏ đến mấy, mà trong đó mọi chỗ đều cao hơn. Vòng nào cũng chứa một khúc của dải xanh, và con la đi trong dải xanh.
+Sao cả hai lại cùng đúng được? Hãy nhìn dải xanh. Giữa hai parabol, một dấu ngoặc dương còn dấu ngoặc kia âm. Hai đường đi về bắc và về đông không bao giờ vào dải xanh. Đường xiên nào lúc đầu cũng ở ngoài dải, nhưng về sau thì bước vào, ở $x=\frac m2$. Với $m=1$ là sau $50$ mét về đông, với $m=\frac1{10}$ là sau $5$ mét, với $m=\frac1{100}$ là sau nửa mét. Vậy đường nào cũng có một quãng an toàn riêng, nhưng quãng ấy có thể ngắn bao nhiêu tùy ý. Vì thế không có vòng tròn nào quanh cửa chuồng, dù nhỏ đến mấy, mà trong đó mọi chỗ đều cao hơn. Vòng nào cũng chứa một khúc của dải xanh, và con la đi trong dải xanh.
 
 ![Hình 5. Độ cao dọc theo hai đường thẳng và dọc theo lối con la đi. Ở hai hình đầu, điểm giữa là chỗ thấp nhất quanh đó. Ở hình cuối, nó là chỗ cao nhất.](figs/05-vi.svg)
 
-Với một cái bát thật sự thì chuyện này không xảy ra. Ở đó có một số cố định nhân với $r^2$ đúng cho mọi hướng cùng một lúc, nên một vòng tròn dùng được cho tất cả. Còn ở cửa chuồng, các độ cong là $0$, $0$ và $2$. Lại là một cái máng nước, mà với máng nước thì chưa ai hứa điều gì.
+Với một cái bát thật sự thì chuyện này không xảy ra. Ở đó đất cao lên ít nhất bằng một số cố định nhân với $r^2$, và số ấy dùng chung cho mọi hướng, nên một vòng tròn là đủ cho tất cả. Còn mặt đất sau chuồng có các độ cong $a=-6y+24x^2$, $b=-6x$ và $c=2$, tại cửa chuồng là $0$, $0$ và $2$. Lại là một cái máng nước.
 
 Vậy gặp cây cọc trơ trụi thì làm thế nào? Muốn chứng tỏ đó là chỗ trũng, phải chứng tỏ cho mọi chỗ ở gần cùng một lúc rằng không chỗ nào thấp hơn, như với tổng $x^2+y^4$. Muốn chứng tỏ đó là điểm yên ngựa thì hai lối là đủ, một lối lên và một lối xuống, và chúng muốn cong thế nào cũng được.
 
@@ -105,7 +107,7 @@ Vậy gặp cây cọc trơ trụi thì làm thế nào? Muốn chứng tỏ đ�
 
 ![Hình 6. Phải làm gì khi các độ cong không nói gì.](figs/06-vi.svg)
 
-Cái yên làm xong vào một ngày thứ Sáu. Vì không có khỉ, Giáo sư Abel trèo lên một cái thùng mà ngồi thử, rồi báo lại rằng ông thấy thiếu một cái đuôi. Người ta buộc yên lên lưng la, và chú la lên đường đến rạp xiếc theo một vòng cong thật rộng. Trước lúc ấy Alice còn kịp đưa tay vuốt mặt gỗ một lần nữa. Miếng gỗ tròn ấy chỉ có một chỗ nằm ngang là điểm giữa, mà điểm giữa thì không cao nhất, cũng chẳng thấp nhất. Nhưng đã là miếng gỗ thì phải có chỗ cao nhất chứ. Có chắc là phải có không? Và nếu không tấm ván nằm ngang nào chỉ cho ta, thì biết tìm nó ở đâu?
+Cái yên làm xong vào một ngày thứ Sáu. Vì không có khỉ, giáo sư Abel trèo lên một cái thùng mà ngồi thử, rồi báo lại rằng ông thấy thiếu một cái đuôi. Người ta buộc yên lên lưng con la, và nó lên đường đến rạp xiếc theo một vòng cong thật rộng. Trước lúc ấy Alice còn kịp đưa tay vuốt mặt gỗ một lần nữa. Miếng gỗ tròn ấy chỉ có một chỗ nằm ngang là điểm giữa, mà điểm giữa thì không cao nhất, cũng chẳng thấp nhất. Nhưng đã là miếng gỗ thì phải có chỗ cao nhất chứ. Có chắc là phải có không? Và nếu không tấm ván nằm ngang nào chỉ cho ta, thì biết tìm nó ở đâu?
 
 ## Bí mật toán học
 
@@ -117,7 +119,7 @@ Cái yên làm xong vào một ngày thứ Sáu. Vì không có khỉ, Giáo sư
 >
 > **Các đường thẳng chưa đủ:** trên mỗi đường thẳng qua $(0;\ 0)$, hàm $(y-x^2)(y-2x^2)$ có cực tiểu địa phương chặt tại $(0;\ 0)$, vậy mà $(0;\ 0)$ là điểm yên ngựa.
 
-Độ cong theo một hướng là đạo hàm cấp hai mà ta gặp khi đi thẳng theo hướng ấy. Nói bằng lời của truyện thứ hai: ở cực tiểu địa phương, ma trận $H$ xác định dương, hoặc nửa xác định mà không có giá trị âm. Khi có hai ẩn, có độ cong cả hai dấu nghĩa là $ac-b^2<0$. Khi có ba ẩn trở lên, định thức có thể bằng $0$ mà vẫn có độ cong cả hai dấu, và nơi ấy vẫn là điểm yên ngựa, vì một lối lên và một lối xuống là đủ.
+Độ cong theo một hướng là đạo hàm cấp hai mà ta gặp khi đi thẳng theo hướng ấy. Nói bằng lời của truyện thứ hai: ở cực tiểu địa phương, ma trận $H$ xác định dương hoặc **nửa xác định dương**, nghĩa là dạng toàn phương của nó không có giá trị âm. Khi có hai ẩn, có độ cong cả hai dấu nghĩa là $ac-b^2<0$. Khi có ba ẩn trở lên, định thức có thể bằng $0$ mà vẫn có độ cong cả hai dấu, và nơi ấy vẫn là điểm yên ngựa, vì một lối lên và một lối xuống là đủ.
 
 ## Sổ tay của Alice
 

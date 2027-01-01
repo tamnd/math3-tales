@@ -59,6 +59,13 @@ if __name__ == '__main__':
     for x in (t, h, F(1), F(-1, 7)):
         assert stable(x, 3 * x * x / 2) == -x ** 4 / 4
     assert stable(h, F(3, 8)) * 100 == F('-1.5625') and stable(F(1), F(3, 2)) * 100 == -25
+    # multiplied out, with the slopes and the bends of the text
+    for x, y in ((t, h), (F(-2, 3), F(1, 4)), (F(3), F(5, 2))):
+        assert stable(x, y) == y * y - 3 * x * x * y + 2 * x ** 4
+        e = F(1, 1000)
+        assert abs((stable(x + e, y) - stable(x - e, y)) / (2 * e) - (-6 * x * y + 8 * x ** 3)) < F(1, 1000)
+        assert (stable(x, y + e) - stable(x, y - e)) / (2 * e) == 2 * y - 3 * x * x
+        assert abs((stable(x + e, y) - 2 * stable(x, y) + stable(x - e, y)) / e ** 2 - (-6 * y + 24 * x * x)) < F(1, 1000)
     # the questions
     assert all((x ** 4 - y ** 4 > 0) == (abs(x) > abs(y)) for x in range(-3, 4) for y in range(-3, 4))
     print('ok')

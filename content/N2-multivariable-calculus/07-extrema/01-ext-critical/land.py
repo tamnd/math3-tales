@@ -110,8 +110,8 @@ def dish(s, f, cx, cy, unit, up, low, high, size=1, turn=-28, tilt=30, n=18, rin
     return sp
 
 
-def disc(s, f, cx, cy, radius, size, levels, zero):
-    """A round map with contour lines: orange above the height zero and blue below it."""
+def disc(s, f, cx, cy, radius, size, levels, zero, nought=INK):
+    """A round map with contour lines: orange above the height zero and blue below it. nought is the colour of the lines at the height zero."""
     for level in levels:
         for chain in contour(f, level + 1e-9, (-size, size, -size, size), 80):
             piece = []
@@ -120,7 +120,7 @@ def disc(s, f, cx, cy, radius, size, levels, zero):
                     piece.append((cx + q[0] * radius / size, cy - q[1] * radius / size))
                 elif piece:
                     if len(piece) > 1:
-                        s.curve(piece, INK if level == zero else ORANGE if level > zero else BLUE, 1.8)
+                        s.curve(piece, nought if level == zero else ORANGE if level > zero else BLUE, 1.8)
                     piece = []
     s.ring(cx, cy, radius, colour=GREY, dash='')
     s.dot(cx, cy, INK, 4)

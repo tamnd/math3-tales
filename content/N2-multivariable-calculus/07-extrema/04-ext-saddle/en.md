@@ -12,8 +12,8 @@ The keeper of the Round Hut had never sold anything but bowls, and he read the l
 ::: {.verse}
 **The Letter from the Circus**
 
-| Dear Sir, a rider needs two dips,
-|     For each leg there is one.
+| Dear Sir, a saddle has two dips,
+|     And each leg sits in one.
 | Our monkey slides about and slips
 |     Until the show is done.
 |
@@ -23,7 +23,7 @@ The keeper of the Round Hut had never sold anything but bowls, and he read the l
 |     And give one to the tail.
 :::
 
-All the saddles on his poles had two dips. So had every saddle that he had ever seen. He went to the shelf where the pattern pieces lay, and there he remembered the second thing that kept him awake at night: the number $ac-b^2$, which had told him so nicely whether to nail on a cap, a bowl or a saddle, could also be $0$, and then it told him nothing. Alice had a feeling that these two worries would like to meet.
+All the saddles on his poles had two dips. So had every saddle that he had ever seen. He went to the shelf where the pattern pieces lay, and there he remembered his other worry. The number $ac-b^2$ had told him so nicely whether to nail on a cap, a bowl or a saddle. But it could also be $0$, and then it told him nothing. Alice had a feeling that these two worries would like to meet.
 
 ## Twins
 
@@ -42,9 +42,9 @@ On the first ground every place outside the middle is higher, because $x^2+y^4$ 
 
 ![Figure 1. Twins with the same bends in the middle. Follow the black walk from south to north on both.](figs/01-en.svg)
 
-One can also see why the test must be silent. In the last tale a cap could bear the small mistake of the bent board, because it loses at least a fixed number times $r^2$ in every direction. With the bends $2,0,0$ the bent board is $x^2$, a gutter, and along the gutter it neither rises nor sinks. There is no square in that direction that could win. The smallest breath of a higher term decides, and here $y^4$ and $-y^4$ breathe in different directions.
+One can also see why the test must be silent. The bent board of the last tale makes a small mistake. A cap can bear it, because a cap sinks in every direction, and near the pole it sinks by more than the mistake. With the bends $2,0,0$ the bent board is $x^2$, a gutter, and along the gutter it neither rises nor sinks. There even the smallest mistake counts. So the higher term decides, and here it is $y^4$ on one ground and $-y^4$ on the other.
 
-Such a level place, with $ac-b^2=0$, is called **degenerate**. This is no insult. It only means that one has to look at the next terms, one by one, and that there is no single recipe for it.
+Such a level place, with $ac-b^2=0$, is called **degenerate**. It means that one has to look at the next terms, one by one, and that there is no single recipe for it.
 
 The bends are not quite useless there. If the ground has a negative bend in some direction, then in that direction it goes down on both sides, and the place cannot be a hollow. If it has a positive bend in some direction, it cannot be a top. So both twins were safe from being a top from the start.
 
@@ -64,9 +64,9 @@ Alice took a formula in which each term has three letters, $x^3-3xy^2$, and aske
 
 Half way between two of them, at $30°$, at $90°$ and so on, the height is $0$. So once around the circle the ground goes up three times and down three times. If one goes $t$ times as far in the same direction, each of the three letters grows $t$ times, and the height is multiplied by $t^3$. For a positive $t$ this changes no sign, and what the circle says holds all the way in to the middle.
 
-![Figure 2. The saddle for a monkey, in space and as a map. The monkey looks to the east. On the black lines of the map the height is 0.](figs/02-en.svg)
+![Figure 2. The saddle for a monkey, in space and as a map. The monkey looks to the east. The black lines are the three ways down, and on the grey lines of the map the height is 0.](figs/02-en.svg)
 
-That was the order from the circus: the monkey looks to the east and has a ridge in front of him, his legs hang down at $60°$ and at $300°$, and the tail hangs down behind, at $180°$. Mathematicians call it the **monkey saddle**, and they mean it.
+That was the order from the circus: the monkey looks to the east and has a ridge in front of him, his legs hang down at $60°$ and at $300°$, and the tail hangs down behind, at $180°$. Mathematicians really call it the **monkey saddle**.
 
 And the bends? To the east the bend is $6x$, to the north $-6x$, and the mixed bend is $-6y$. In the middle all three are $0$. The bent board is flat there, like a table. So here the two worries met: the monkey's saddle is a pole at which the test is silent.
 
@@ -82,7 +82,9 @@ Behind the stable there is a level place on which he could try it. We measure th
 
 $$f(x,y)=(y-x^2)(y-2x^2).$$
 
-Straight to the north, with $x=0$, it is $y^2$, and that is never negative. Straight to the east, with $y=0$, it is $2x^4$, and that is not negative either. On every other straight line $y=mx$ one can take out $x$ twice:
+Multiplied out, this is $y^2-3x^2y+2x^4$. The slopes are $-6xy+8x^3$ to the east and $2y-3x^2$ to the north, and at the door both are $0$. So the board lies level there.
+
+Straight to the north, with $x=0$, the height is $y^2$, and that is never negative. Straight to the east, with $y=0$, it is $2x^4$, and that is not negative either. Every other straight line is slanted, $y=mx$, and one can take out $x$ twice:
 
 $$f(x,mx)=x^2(m-x)(m-2x).$$
 
@@ -94,13 +96,13 @@ $$f\bigl(x,\tfrac32x^2\bigr)=-\tfrac14x^4.$$
 
 This is below $0$ everywhere except at the door. At $x=0.1$ it is only $-0.000025$, a quarter of a centimetre, and only a mule notices that. At $x=0.5$ it is $-\frac1{64}$, about a metre and a half.
 
-![Figure 4. The map behind the stable. Between the two parabolas y = x² and y = 2x² the ground lies below 0. The orange points show where each straight line walks in.](figs/04-en.svg)
+![Figure 4. The map behind the stable. Between the two parabolas y = x² and y = 2x² the ground lies below 0. The orange points show where three slanted lines walk in.](figs/04-en.svg)
 
-How can both be right? Look at the blue strip. Between the parabolas one bracket is positive and the other negative. Every straight line leaves the door outside the strip, but it enters the strip later, at $x=\frac m2$. For $m=1$ that is after $50$ metres to the east, for $m=\frac1{10}$ after $5$ metres, for $m=\frac1{100}$ after half a metre. Each line has its own piece of good ground, and the pieces have no smallest length. So there is no circle around the door, however small, in which all ground is higher. Each circle holds a piece of the strip, and in the strip goes the mule.
+How can both be right? Look at the blue strip. Between the parabolas one bracket is positive and the other negative. The lines to the north and to the east never enter it. Every slanted line begins outside the strip too, but it enters the strip later, at $x=\frac m2$. For $m=1$ that is after $50$ metres to the east, for $m=\frac1{10}$ after $5$ metres, for $m=\frac1{100}$ after half a metre. So each line has its own piece of good ground, but this piece can be as short as you like. Therefore there is no circle around the door, however small, in which all ground is higher. Each circle holds a piece of the strip, and in the strip goes the mule.
 
 ![Figure 5. Heights along two straight lines and along the way of the mule. In the first two pictures the middle is the lowest place nearby, and in the last it is the highest.](figs/05-en.svg)
 
-With a real bowl this cannot happen. There one fixed number times $r^2$ holds for all directions at once, and therefore one circle is good for all of them. The bends at the stable door are $0$, $0$ and $2$. It is a gutter again, and nobody has promised anything about gutters.
+With a real bowl this cannot happen. There the ground rises by at least a fixed number times $r^2$, with the same number for all directions, and therefore one circle is good for all of them. But the bends of our ground are $a=-6y+24x^2$, $b=-6x$ and $c=2$, and at the stable door that is $0$, $0$ and $2$. It is a gutter again.
 
 What does one do, then, at a bare pole? To prove a hollow, one has to show for all places nearby at once that none is lower, as with the sum $x^2+y^4$. To prove a saddle point, two ways are enough, one that goes up and one that goes down, and they may be as bent as they like.
 
@@ -120,7 +122,7 @@ The saddle was finished on a Friday. Professor Abel tried it out on a barrel, be
 >
 > **Lines are not enough:** $(y-x^2)(y-2x^2)$ has a strict local minimum at $(0,0)$ on each straight line through $(0,0)$, and still $(0,0)$ is a saddle point.
 
-The bend in a direction is the second derivative that one finds on the straight walk in this direction. In the words of the second tale, at a local minimum the matrix $H$ is positive definite or semidefinite without a negative value. With two unknowns, bends of both signs mean $ac-b^2<0$. With three or more, the determinant can be $0$ and bends of both signs can be there all the same, and then the place is a saddle point too, because one way up and one way down are enough.
+The bend in a direction is the second derivative that one finds on the straight walk in this direction. In the words of the second tale, at a local minimum the matrix $H$ is positive definite or positive semidefinite, which means that its square form is nowhere negative. With two unknowns, bends of both signs mean $ac-b^2<0$. With three or more, the determinant can be $0$ and bends of both signs can be there all the same, and then the place is a saddle point too, because one way up and one way down are enough.
 
 ## Alice's notebook
 

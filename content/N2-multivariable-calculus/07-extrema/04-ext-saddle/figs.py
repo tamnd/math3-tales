@@ -3,24 +3,24 @@ import runpy
 from math import cos, pi, sin
 from pathlib import Path
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import hollow, horse, monkey, stable, through
 
 land = runpy.run_path(str(Path(__file__).parent.with_name('01-ext-critical') / 'land.py'))
 dish, disc = land['dish'], land['disc']
 TEXT = {
     'en': dict(
-        ns='the walk north and south', e='E', n='N', w='W', s='S', horse='for a rider', monkey='for a monkey', leg='leg', tail='tail', names=['E', '60°', '120°', 'W', '240°', '300°', 'E'], x='100 m east', y='100 m north', mule='the way of the mule', below='below 0', above='above 0',
+        zero='height 0', ns='the walk north and south', e='E', n='N', w='W', s='S', horse='for a rider', monkey='for a monkey', leg='leg', tail='tail', down='legs and tail, three ways down', names=['E', '60°', '120°', 'W', '240°', '300°', 'E'], x='100 m east', y='100 m north', mule='the way of the mule', below='below 0', above='above 0',
         along='along', bent='y = 1½x²', metres='height (m)', axis='x in 100 m',
-        road=[('D = 0', 'the bends are silent'), ('Look again', 'at the next terms'), ('Nowhere lower?', 'then a hollow'), ('One way up, one down', 'a saddle point'), ('Straight ways', 'do not prove a hollow'), ('The next question', 'where is the highest place?')],
+        road=[('D = 0', 'the bends are silent'), ('Look at all places', 'in a small circle'), ('a hollow', 'no place is lower'), ('a top', 'no place is higher'), ('a saddle point', 'some higher, some lower')], care=['Straight ways', 'do not prove a hollow'],
         titles=['Two grounds with the same bends in the middle. One is a hollow, the other has two ways down', 'The saddle for a monkey in space and as a map with three parts up and three parts down', 'The heights on a circle: the saddle for a rider has two dips, the saddle for a monkey has three',
-                'The map behind the stable: between two parabolas the ground is below 0, and each straight line starts above 0', 'Heights along two straight lines and along the bent way', 'Six steps from the silent test to the saddle point']),
+                'The map behind the stable: between two parabolas the ground is below 0, and three slanted lines enter this strip near the door', 'Heights along two straight lines and along the bent way', 'If the test is silent, one looks at all places in a small circle. Three answers are possible: a hollow, a top or a saddle point']),
     'vi': dict(
-        ns='đi theo hướng bắc nam', e='Đ', n='B', w='T', s='N', horse='cho người cưỡi', monkey='cho khỉ', leg='chân', tail='đuôi', names=['Đ', '60°', '120°', 'T', '240°', '300°', 'Đ'], x='100 m về đông', y='100 m về bắc', mule='lối con la đi', below='thấp hơn 0', above='cao hơn 0',
+        zero='độ cao 0', ns='lối đi từ nam lên bắc', e='Đ', n='B', w='T', s='N', horse='cho người cưỡi', monkey='cho khỉ', leg='chân', tail='đuôi', down='chân và đuôi, ba lối xuống', names=['Đ', '60°', '120°', 'T', '240°', '300°', 'Đ'], x='100 m về đông', y='100 m về bắc', mule='lối con la đi', below='thấp hơn 0', above='cao hơn 0',
         along='theo', bent='y = 1½x²', metres='độ cao (m)', axis='x, tính bằng 100 m',
-        road=[('D = 0', 'các độ cong im lặng'), ('Xem thêm', 'các số hạng tiếp theo'), ('Không đâu thấp hơn?', 'thì là chỗ trũng'), ('Có lên, có xuống', 'là điểm yên ngựa'), ('Các lối đi thẳng', 'chưa đủ để kết luận'), ('Câu hỏi tiếp theo', 'chỗ cao nhất ở đâu?')],
+        road=[('D = 0', 'các độ cong im lặng'), ('Xem mọi chỗ', 'trong một vòng tròn nhỏ'), ('chỗ trũng', 'không đâu thấp hơn'), ('đỉnh', 'không đâu cao hơn'), ('điểm yên ngựa', 'có chỗ cao, có chỗ thấp')], care=['Chỉ đi thẳng', 'chưa đủ để nói là chỗ trũng'],
         titles=['Hai mặt đất có cùng độ cong ở giữa. Một bên là chỗ trũng, bên kia có hai lối xuống', 'Cái yên cho khỉ trong không gian và trên bản đồ, có ba phần cao và ba phần thấp', 'Độ cao trên đường tròn: yên cho người có hai chỗ lõm, yên cho khỉ có ba',
-                'Bản đồ sau chuồng la: giữa hai parabol đất thấp hơn 0, còn mỗi đường thẳng đều bắt đầu ở phía cao hơn 0', 'Độ cao dọc theo hai đường thẳng và dọc theo lối cong', 'Sáu bước, từ phép thử im lặng đến điểm yên ngựa']),
+                'Bản đồ sau chuồng la: giữa hai parabol đất thấp hơn 0, và ba đường xiên bước vào dải đất ấy ở gần cửa', 'Độ cao dọc theo hai đường thẳng và dọc theo lối cong', 'Khi phép thử im lặng, ta xem mọi chỗ trong một vòng tròn nhỏ. Có ba câu trả lời: chỗ trũng, đỉnh hoặc điểm yên ngựa']),
 }
 
 
@@ -31,19 +31,23 @@ def twins(t, num, lang):
         sp = dish(s, f, cx, 138, 92, 46, -1, 1, tilt=42)
         s.curve([sp(0, k / 20, f(0, k / 20)) for k in range(-20, 21)], INK, 3.5)
         s.dot(*sp(0, 0, 0), INK, 5)
-        disc(s, f, cx, 335, 74, 1, [-.6, -.3, -.1, -.01, 0, .01, .1, .3, .6, .9] if f is through else [.01, .1, .3, .6, .9], 0)
+        disc(s, f, cx, 335, 74, 1, [-.6, -.3, -.1, -.01, 0, .01, .1, .3, .6, .9] if f is through else [.01, .1, .3, .6, .9], 0, GREY)
+        s.line(cx, 261, cx, 409, INK, 3)
+        s.dot(cx, 335, INK, 5)
         for a, b in ((.6, 0), (-.6, 0), (0, .8), (0, -.8)):
             s.rect(cx + 74 * a - 8, 335 - 74 * b - 9, 16, 18, '#fff', r=4, opacity=.85)
             s.text(cx + 74 * a, 335 - 74 * b + 6, '+' if f(a, b) > 0 else '−', bold=True, size=18)
         s.text(cx + 84, 340, t['e'], GREY, at='start', size=14)
         s.text(cx, 254, t['n'], GREY, size=14)
-    s.line(228, 424, 258, 424, INK, 3.5)
-    s.text(268, 429, t['ns'], at='start', size=15)
+    s.line(170, 424, 200, 424, INK, 3.5)
+    s.text(208, 429, t['ns'], at='start', size=15)
+    s.line(440, 424, 470, 424, GREY, 1.8)
+    s.text(478, 429, t['zero'], at='start', size=15)
     s.save('01', lang, t['titles'][0])
 
 
 def seat(t, num, lang):
-    s = Sheet(700, 330)
+    s = Sheet(700, 355)
     sp = dish(s, monkey, 185, 165, 118, 52, -1, 1, turn=-14, tilt=50, n=24)
     for u, key in ((pi / 3, 'leg'), (pi, 'tail'), (5 * pi / 3, 'leg')):
         a, b = cos(u), sin(u)
@@ -51,7 +55,13 @@ def seat(t, num, lang):
         c, d = sp(a * 1.1, b * 1.1, -1)
         s.text(c, d + (-6 if b > .1 else 5 if a < -.9 else 18), t[key], bold=True, size=15, at='end' if a < -.9 else 'start')
     cx, cy, r = 520, 165, 115
-    disc(s, monkey, cx, cy, r, 1, [-.7, -.4, -.15, -.03, 0, .03, .15, .4, .7], 0)
+    disc(s, monkey, cx, cy, r, 1, [-.7, -.4, -.15, -.03, 0, .03, .15, .4, .7], 0, GREY)
+    for u in (pi / 3, pi, 5 * pi / 3):
+        s.line(cx, cy, cx + r * cos(u), cy - r * sin(u), INK, 2.5)
+    s.line(150, 340, 180, 340, INK, 2.5)
+    s.text(188, 345, t['down'], at='start', size=15)
+    s.line(460, 340, 490, 340, GREY, 1.8)
+    s.text(498, 345, t['zero'], at='start', size=15)
     for k in range(6):
         u = k * pi / 3
         a, b = cx + .78 * r * cos(u), cy - .78 * r * sin(u)
@@ -114,10 +124,12 @@ def stall(t, num, lang):
     s.rect(*q(-1, top), 420, (top + .15) * 210, stroke=GREY)
     for m in (1, .5, .2):
         s.line(*q(-.15 / m if m > .15 else -1, -.15), *q(1, m), ORANGE, 2, '7 5')
-        s.dot(*q(m / 2, m * m / 2), ORANGE, 4.5)
     way = [(k / 50, 1.5 * (k / 50) ** 2) for k in range(44)]
     s.curve([q(*c) for c in way], BLUE, 4)
     s.arrow(*q(.86, 1.5 * .86 ** 2), *q(.885, 1.5 * .885 ** 2), BLUE, 4, head=14)
+    for m in (1, .5, .2):
+        s.dot(*q(m / 2, m * m / 2), '#fff', 7)
+        s.dot(*q(m / 2, m * m / 2), ORANGE, 5)
     s.dot(*q(0, 0), INK, 6)
     s.text(260, 374, t['x'], size=15)
     s.text(20, 32, t['y'], at='start', size=15)
@@ -155,15 +167,29 @@ def cuts(t, num, lang):
     s.save('05', lang, t['titles'][4])
 
 
+def choice(t, num, lang):
+    """From the silent test to three possible answers."""
+    s = Sheet(700, 250)
+    for (title, line), x, y, w in zip(t['road'], (12, 243, 12, 243, 474), (14, 14, 166, 166, 166), (176, 214, 214, 214, 214), strict=True):
+        s.rect(x, y, w, 68, SAND, INK, r=9)
+        a, b = ((title, True), (line, False))[::1 if y < 100 else -1]
+        s.text(x + w / 2, y + 28, a[0], bold=a[1], size=16 if a[1] else 14)
+        s.text(x + w / 2, y + 51, b[0], bold=b[1], size=16 if b[1] else 14)
+    s.arrow(192, 48, 239, 48, INK, 2)
+    for a, b in ((300, 125), (350, 350), (400, 575)):
+        s.arrow(a, 86, b, 162, INK, 2)
+    s.text(575, 45, t['care'][0], size=15)
+    s.text(575, 66, t['care'][1], size=15)
+    s.save('06', lang, t['titles'][5])
+
+
 def draw(lang, t, num):
     twins(t, num, lang)
     seat(t, num, lang)
     ring(t, num, lang)
     stall(t, num, lang)
     cuts(t, num, lang)
-    s = Sheet(700, 210)
-    s.road(t['road'], each=3, w=214)
-    s.save('06', lang, t['titles'][5])
+    choice(t, num, lang)
 
 
 both(draw, TEXT)
