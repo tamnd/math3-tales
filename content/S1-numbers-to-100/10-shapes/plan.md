@@ -38,5 +38,5 @@ The shared things of the chapter are drawn by `loft.py`: the room, the striped s
 - Play `sand-prints`: choose a thing, choose how it goes down, guess the print, then see it. Twelve cases.
 - Game for two: the doorman thinks of a rule, the other offers shapes. Nine shapes and five rules are in a picture. Each is doorman twice.
 - To make: a paper sail with three loops, to hang by each corner.
-- Puzzles: seven, five of them with a picture.
+- Puzzles: seven, five of them with a picture: a sail with a seam (three triangles), a corner that is cut off (one corner goes, two come), a yellow shape under a cloth, a track of the can, and three things for one tower.
 - The next door opens to chapter 11: the sail is ready, and somebody asks when the ferry leaves.

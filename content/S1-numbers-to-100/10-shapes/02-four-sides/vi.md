@@ -1,7 +1,7 @@
 ---
 title: Hình vuông có được vào không?
 form: 2
-quote: "Tôi xếp hàng nhiều rồi, chưa thấy hàng nào lâu như hàng này."
+quote: "Hàng nào cũng từng xếp rồi, mà chưa thấy hàng nào lâu như hàng này."
 by: "Mảnh vải xanh lá"
 ---
 

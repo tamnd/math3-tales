@@ -239,10 +239,10 @@ def cone(x, y, k=1.0):
 
 
 def cone_lying(x, y, k=1.0):
-    """The same cone on its side. One looks into its open round end at the right, the point is at the left."""
+    """The same cone on its side. One sees its flat round face at the right, the point is at the left."""
     g = shadow(x, y - 1 * k, 54 * k, 7 * k) + f'<g transform="translate({x - 48 * k:.1f} {y - 3 * k:.1f}) rotate(-19) scale({k})" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round">'
     g += '<path d="M0 0 L92 -34 A12 34 0 0 1 92 34 Z" fill="#f3cf5e"/><path d="M0 0 L92 12 L92 34 Z" fill="#000" fill-opacity=".20" stroke="none"/><path d="M0 0 L84 -25 L86 -14 Z" fill="#fff" fill-opacity=".45" stroke="none"/>'
-    return g + '<ellipse cx="92" rx="12" ry="34" fill="#c99a2c"/></g>'
+    return g + '<ellipse cx="92" rx="12" ry="34" fill="#fae6a6"/></g>'
 
 
 # ---- prints in the sand, seen from above

@@ -1,7 +1,7 @@
 ---
 title: Who Stood in the Sand?
 form: 2
-quote: "I was at home all night. Ask the crate."
+quote: "All night I was at home. Ask the crate."
 by: "The can"
 ---
 
