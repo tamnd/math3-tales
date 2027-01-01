@@ -1,228 +1,160 @@
 ---
-title: Two Cups at a Time
+title: Seven Cups, Two Hands
+form: 2
+quote: "I have been turned over forty times today, and I still could not tell you which end of me is the roof."
+by: "The seventh cup from the left"
 ---
 
-::: sofar
-**The story so far.** It is the second evening of the Contest Arcade, and the hall was a tea room once. On the long table stand seven cups as large as buckets, all upside down. At midnight they must stand upright, and one may turn only two at a time. The champion said "impossible" at five past six and did not say why. At a slate Oliver has found something that no move can change: an odd number of sugar lumps. Alice has written it into a list. Now it is seven.
+There is a correct way to carry two cups of tea, and that is one in each hand. This is also the only thing that one needs to know for the game on the long table. Its owner, a man with a grey waistcoat and a sleeve full of crumbs, showed it to a crowd on the pier, and in the first row stood Alice and her friend Oliver. Seven cups stood in a line. Six were upside down, and the first one stood upright. The man took two cups at a time and turned them both over. Clack, clack, clack, three moves, and all seven stood upright. People clapped. Then he turned all seven upside down and invited the crowd to do it after him. Only one cup was different, he said, and who would be troubled by one cup?
+
+Nobody was troubled. But can it still be done?
+
+## The rule of the two hands
+
+Seven cups stand upside down. In each move one turns exactly two cups, any two: what was upside down then stands upright, and what stood upright is then upside down. One may make as many moves as one likes, and one may take the same cup as often as one likes. In the end all seven are to stand upright.
+
+![Figure 1. The start and the goal. In each move exactly two cups are turned over.](figs/01-en.svg)
+
+Do try it. Seven cups are best, but seven coins will do, with heads for "upright". Give it five minutes, and write down after each move how many cups stand upright.
+
+Oliver took cups $1$ and $2$, then $3$ and $4$, then $5$ and $6$. Six stood, and only the seventh was upside down. So near! He turned the seventh, and because he needed a second cup for his other hand, he took the sixth with it. Now the seventh stood and the sixth was down. He turned the sixth together with the second, and then the second was down.
+
+![Figure 2. Oliver's five moves. Two rings in a row show which cups he turns next. From the third move on, one cup is always left over.](figs/02-en.svg)
+
+"Do it faster," called somebody. "Begin from the other end," called somebody else. A gentleman offered to hold up the last cup so that it would not notice. Oliver tried it fast and he tried it from the other end. The last cup kept changing its place, but there always was a last cup.
+
+## What two hands can do to a number
+
+The list of numbers that Oliver had written down was $0,2,4,6,6,6$. Alice did not look at the cups any more. She looked at this list, and she asked what a single move can do to the number of upright cups. There are only three cases, whichever two of the seven one picks up.
+
+| The two cups before | The two cups after | The number of upright cups |
+|---|---|---|
+| both upside down | both upright | goes up by $2$ |
+| one upside down, one upright | one upright, one upside down | stays the same |
+| both upright | both upside down | goes down by $2$ |
+
+![Figure 3. The three kinds of moves. U is an upright cup, and D is a cup that is upside down.](figs/03-en.svg)
+
+So each move changes the number by an even amount, if it changes it at all. The number begins at $0$, and $0$ is even. Then it is even after the first move, and after the second, and after the thousandth. But $7$ is odd.
+
+![Figure 4. The numbers from 0 to 7 as stepping stones. Each jump is two stones long, so from 0 one never comes to 7.](figs/04-en.svg)
+
+A thing that no allowed move changes is called an **invariant**. This one is the **parity** of the number of upright cups, that is, whether the number is even or odd. It does not matter how fast one is, where one begins, or how nearly one has done it. With six cups upright Oliver was one cup away from the goal, and he was just as far away as at the start.
+
+::: {.verse}
+**Clack**
+
+| Two sleepers wake, and that makes two,
+|     Two wakers go to bed.
+| Or one of each, and all you do
+|     Is wake his friend instead.
+|
+| By twos you climb from nought to six,
+|     By twos you may go back.
+| But seven lies beyond such tricks,
+|     However loud you clack.
 :::
 
-Oliver had twelve coppers for the whole of October. At ten past seven he had eleven.
+## The one cup that troubled nobody
 
-The old man in the brown waistcoat had put his three cups on a small table. "Two at a time," he said. "No more and no fewer. In the end all three stand upright. Look, I'll show you."
+And how did the man do it? He did not cheat with his hands. At his start one cup was already upright, and $1$ is odd. From $1$ two hands go to $3$, to $5$ and to $7$. He obeyed the same rule as everybody else, but he began on the other stones.
 
-His hands were quick, but they were not secret. Everybody could see everything. The first cup and the third cup stood upside down, and the one between them stood upright. *Clack-clack*, he turned the first and the second. *Clack-clack*, the first and the third. *Clack-clack*, the first and the second again.
+One can see it best with three cups. They can stand in eight different ways. Draw a line between two of these states if one move leads from one to the other.
 
-There they stood, all three upright, like three guests who wait for tea.
+![Figure 5. All eight states of three cups, with U for upright and D for upside down. The lines are the moves. The map has two parts, and no line joins them.](figs/05-en.svg)
 
-"Three turns," said the old man. "Now you." He put a finger on the cup in the middle and turned it over, only this one. "There. I've left you one. You won't need as many as I did."
+On the left are the states with an even number of upright cups, and on the right those with an odd number. Inside each part one can go from every state to every other, here even in one move. Between the parts there is nothing. So "only one cup was different" was quite true, and it was the cup that decided everything.
 
-"Only one?" said Oliver. He looked up at the lamp over the table, which had a blue shade and a brown label. "You had two."
+## Hands that are shaken
 
-"I'm older," said the old man. "I need the practice."
+A count that changes by an even amount turns up where nobody has put out any cups. At the door of the hall five guests shake hands, some with many, some with none: Ada with Ben, with Cleo and with Dan, and Ben with Cleo as well. Ask each guest how many hands he has shaken, and you get $3,2,2,1,0$. Two of these numbers are odd. Could it happen that exactly three guests, or exactly one, have shaken an odd number of hands?
 
-![Figure 1. The table of the cup turner. Only the cup in the middle is upside down, and so the game looks nearly finished.](figs/2-table.svg)
+Give each guest a cup in your mind, and put it upside down. Whoever shakes a hand turns his cup over. An upright cup then means "an odd number so far". But a handshake always needs two people, so with each handshake exactly two cups are turned.
 
-## The same three turns
+![Figure 6. Four handshakes among five guests, drawn as lines. Beside each guest stands his number of handshakes. The upright cups, marked U, belong to Ada and Dan.](figs/06-en.svg)
 
-Oliver turned the middle one and the left one. Now the left one was upside down. He turned the left one and the right one. Now it was the right one. The upside-down cup walked over the table like a man who looks for his glasses, but it did not go away.
+That is our game. The number of upright cups begins at $0$ and stays even. So at each party in the world the number of guests who have shaken an odd number of hands is even, and it does not help them to come late or to shake hands twice.
 
-"The other one!" shouted the crowd. "Take the other one! No, the *other* other one!"
+## When the count has nothing to say
 
-That was the second copper, and soon it was the third.
+Now change the rule a little. In each move one turns exactly *three* cups. Oliver expected another "never", because the answer had been so nice the last time. So let us look at the kinds of moves again.
 
-"I'm stupid," said Oliver. "He has shown me how it goes. I only have to do what he did." He asked to see it once more, and the old man showed it once more, and as slowly as one could wish. First and second. First and third. First and second. Then he turned over the middle cup for Oliver, as politely as before.
+| Cups that go from down to up | Cups that go from up to down | The number of upright cups |
+|---:|---:|---|
+| $3$ | $0$ | goes up by $3$ |
+| $2$ | $1$ | goes up by $1$ |
+| $1$ | $2$ | goes down by $1$ |
+| $0$ | $3$ | goes down by $3$ |
 
-Oliver put down the fourth copper. First and second, *clack-clack*. First and third, *clack-clack*. First and second, *clack-clack*. He had not made one mistake.
+Now each move changes the number by an odd amount. It is even, then odd, then even, in turn. So parity does not stay, and it forbids nothing for seven cups. This is not yet a proof that it works. One must still do it, and it takes three moves: turn cups $1,2,3$, then $1,4,5$, then $1,6,7$. The first cup is turned three times and each other cup once.
 
-All three cups were the same now. All three stood on their heads.
+![Figure 7. Seven cups, three at a time. After three moves all of them stand upright.](figs/07-en.svg)
 
-It was silent for a moment, and then the whole room laughed. Even the man with the chips laughed, and he had lost six coppers here himself.
+Parity has not become quite useless, though. For seven cups it says that the number of moves must be odd. For eight cups it must be even. Two moves turn at most six cups, and that is not enough, so eight cups need at least four moves. Four are enough: $1,2,3$, then $1,2,4$, then $1,2,5$, then $6,7,8$.
 
-"But I did *the same*!" said Oliver.
+How does one recognise a problem of this kind? One counts something, and each move changes the count by an even number. Then two questions are all that is needed: is the count even at the start, and is it even at the goal?
 
-"So you did," said the old man. He did not laugh. "I've watched it for thirty years, and my father for forty years before me. They all do the same as I. *Let them turn*, my father used to say. *The cups keep it.*"
+## The road so far
 
-"Keep what?" asked Alice.
+Alice pinned her table with the three kinds of moves on the wall. The man in the grey waistcoat read it and sighed. He said that he had lived from that trick for eleven years, and now he would have to learn another. But he sounded more like somebody who has waited a long time for a visitor.
 
-The old man rubbed his chin. "Do you know," he said, "he never told me. I don't believe that he knew."
+![Figure 8. From one cup too many to an invariant, and to two places where it helps or keeps silent.](figs/08-en.svg)
 
-![Figure 2. Above, the three turns of the old man. Below, the same three turns by Oliver. The arcs show which two cups are turned next.](figs/2-turns.svg)
+::: {.verse}
+**The Last One Down**
 
-## Alice counts heads
-
-Alice had a pencil and no copper. So she did not play. She sat on the floor with her back to the warm stove, and there the table was just as high as her eyes.
-
-From there one does not see which cup is where. One sees only how many stand on their heads.
-
-"Again, please," she said to Oliver.
-
-"I've got eight left," said Oliver. "Eight coppers, I mean, not the number. I can't leave an eight." But he put one down.
-
-He turned, and she wrote.
-
-> 1, 1, 3, 1, 1, 1, 3, 1, 1
-
-"And now you, please," she said to the old man. "The way you do it."
-
-> 2, 2, 2, 0
-
-Oliver bent over her shoulder. For a while neither of them said anything.
-
-Look at the two rows. The game is won when a 0 stands there. What does Oliver never have?
-
-"No two," said Oliver. "I've never had a two. If I had a two, then I'd be finished with the next turn."
-
-"And he had nothing but twos," said Alice. "He never did anything better than you. He *began* somewhere else." She pointed with the pencil. "When he has finished, he turns one cup for you. He does it in front of everybody, and he even says so. And everybody looks at his hands the whole time, and just then they don't look, because it's so kind of him."
-
-The old man had stopped turning.
-
-"But why can't I get a two from a one?" asked Oliver. "It's only *one more*."
-
-"Because you have two hands," said Alice. She stood up, for now she needed the cups. "Take two that stand on their heads. Then two fewer are upside down. Take two that stand right, and it's two more. Now take one of each."
-
-She did not go on. She turned one of each. One cup got up and the other one lay down.
-
-"They change places," said Oliver. "It's still the same number." He looked at his hands. "Two fewer, or two more, or none. It never goes up by one, and it never goes down by one. It's the sugar!"
-
-"It's the sugar," said Alice. "There you took them away in pairs. Here you *turn* them in pairs."
-
-::: verse
-| With seven cups turned upside down
-| and two at every go,
-| you may turn cups all round the town:
-| the odd one tells you no.
-
-*This is a verse of the barrel organ. People have sung it on the pier for years, and nobody has listened to the last line.*
+| Six stand upright, and one does not.
+|     How near it seems! And yet
+| As near as this is what you've got
+|     And all you'll ever get.
+|
+| Begin with one that stands, my friend,
+|     And three such moves will do.
+| Begin with none, and in the end
+|     One lies face down for you.
 :::
 
-## Seven is odd
-
-They both had the same thought, and they both turned to the long table.
-
-A fat man and his two sons were just pushing at the great cups. *Bomm-bomm.* Four of them stood upright already, and the crowd cheered, for only three were left. Then it was only one. The crowd counted, "Only one! Only one!" and the fat man wiped his neck and spat into his hands.
-
-"Seven," said Alice in a low voice. "Then five, three, one. And then three again. It's seven at the start, and seven is odd, and it can never be nought."
-
-![Figure 3. The steps of the seven cups. A turn goes two steps up or down, or it stays. So one never stands on the last step.](figs/2-seven.svg)
-
-"They'll push until midnight," said Oliver.
-
-"The champion was right," said Alice. She did not like it, and one could hear that. "It took us an hour, and it took the champion the way from the door to the window."
-
-"But *we* can say why."
-
-At the window the champion sat behind the cold tea and looked over at them. Or perhaps only at the clock, which hung above them.
-
-"If it were three at a time!" sighed the fat man. "With three at a time I'd have it."
-
-"But it isn't," said Oliver, and nobody thought about it any more.
-
-The old man had pulled up a chair. He turned over one cup, and then he turned it back.
-
-"So I've cheated them," he said. "For thirty years."
-
-Alice thought about it. "No," she said. "You turn it in front of their eyes, and you tell them. You didn't know it yourself. But now you do."
-
-That seemed to be worse. He sat there for a time with his hands on his knees. Then came a woman with a feather on her hat, and she put down a copper. He showed her his three turns. And then he did something that he had not done in thirty years. He held up one finger, and he said loudly and slowly: "Now I turn over *one* cup. One. Please look at it well. It is the only thing that matters."
-
-"Yes, yes," said the woman. "Give it to me."
-
-He looked at Alice and lifted both hands. Then he gave the five coppers back to Oliver.
+Under the last cup, when he put it away, there sat a lizard. It was red. A yellow one came out from behind the teapot, the two met beside the sugar bowl, and when they parted both of them were blue. In a glass box under the table, the man said, there were some more. If they go on meeting like this, will they all be of one colour some day?
 
 ## The mathematical secret
 
-Do not ask which cups stand upside down. Ask only how many, and call this number $d$. One turn takes two cups, and there are three cases.
+> **If each move changes a count by an even number, the count stays even for ever or odd for ever. So from an even count one never comes to an odd one.**
 
-| The two cups before | After | $d$ changes by |
-| --- | --- | --- |
-| both upside down | both upright | $-2$ |
-| one of each | one of each | $0$ |
-| both upright | both upside down | $+2$ |
+Let $u$ be the number of upright cups before the move. Suppose $k$ of the two cups are upright, where $k$ is $0$, $1$ or $2$. After the move these $k$ are down, and the other $2-k$ are up:
 
-So $d$ may change, but it stays odd if it was odd, and it stays even if it was even. This is called the **parity** of $d$, and it is the invariant here. When all cups stand, $d$ is $0$, and that is even. From an odd $d$ no way leads there, and it does not matter how many cups there are.
+$$
+u_{\text{new}}=u-k+(2-k)=u+2-2k
+$$
 
-Three cups can stand in eight ways. The turns join them to two rooms, and between the two rooms there is no door. The old man plays in the one room and lets his guests into the other one.
+One reads it so: to the old number one adds $2-2k$, and this is $2$, $0$ or $-2$. So the parity stays. With three hands the same calculation gives $u+3-2k$, and this changes the parity each time.
 
-![Figure 4. All eight ways in which three cups can stand. A line is one turn. Who begins in the right room stays in the right room.](figs/2-rooms.svg)
+The box speaks about "never" only. If both counts are even, one still has to find the moves.
 
-What if one turns $k$ cups at a time? If $j$ of them are upside down before, then these $j$ get up and the other $k - j$ lie down. The number $d$ changes by
+## Alice's notebook
 
-$$(k - j) - j = k - 2j.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Parity as an invariant | Stepping stones, and each jump is two stones long | To show that seven cups never all stand |
+| Kinds of moves | Two sleepers, two wakers, or one of each | To check all moves without playing them |
+| The start decides | One cup that was upright already | To see why the same rule can once say yes and once no |
+| Two at each handshake | Guests with cups | The number of guests with an odd count is even |
 
-If $k$ is even, this is an even number, and the parity stays. So with four or with six at a time an odd $d$ never becomes $0$ either. If $k$ is odd, the parity changes with every turn. Then this reason says nothing at all.
+## Think about it
 
-## Try it at home: be the cup turner
+1. Five cups stand upside down, and each move turns exactly four of them. Can all five stand upright in the end? And what about six cups, four at a time?
+2. Ten cups stand in a row, upright and upside down in turn, beginning with an upright one. Each move turns two. Can one make all ten stand upright? Can one make all ten lie upside down?
+3. At a party there are seven guests. Each of them says that he has shaken exactly three hands. What do you think of that?
 
-Take three cups and do it as the old man does. Begin with the first and the third upside down. Turn 1 and 2, then 1 and 3, then 1 and 2. Turn over the middle one and say: "Now you." You may show it as often as you like. Do not look at the middle cup when you turn it, or the others will look at it too.
+::: {.answers}
+**Answers.**
 
-And afterwards tell them. It is a better trick when they know it.
-
-::: {.play #cup-man}
-![](figs/play-still.svg)
-
-**The other side of the table.** Now you are the cup turner. Touch the cups and leave them in such a way that the guest can never get all of them to stand. Take care, for your guest makes no mistakes. At one table nothing helps, and then you must close it. *On paper: draw five cups and turn four at a time. How many must be upside down, so that nobody can do it?*
+1. Five cups: no. If $k$ of the four cups are upright, the count changes by $4-2k$, an even number, and $5$ is odd. Six cups: yes, in three moves. Turn $1,2,3,4$, then $1,2,3,5$, then $1,2,3,6$. The first three cups are turned three times each, the others once.
+2. No, both times. At the start five cups are upright, and $5$ is odd. The goals $10$ and $0$ are both even.
+3. Somebody has counted wrongly. All seven numbers would be odd, and seven guests are an odd number of guests. The number of guests with an odd count is always even.
 :::
 
-## Puzzles
+## History notes
 
-1. Six cups stand in a row, and every second one is upside down. One turns two at a time. Can all of them stand in the end? And if all six are upside down at the start, how many turns does one need at least?
-2. The fat man asks if he may turn four of the seven large cups at a time. Does this help him?
-3. Write the numbers from 1 to 10 in a row, and before each one put a plus or a minus. Can the result be 0? Can it be 1?
+**What a philosopher said about the cups.** In the first century the Roman writer Seneca wrote to his friend Lucilius about word games that sound like proofs. He compared them with the "juggler's cup and dice, in which it is the very trickery that pleases me". Then he went on: "But show me how the trick is done, and I have lost my interest therein." So people stood round a table with cups nearly two thousand years ago. Of our game one may think the opposite. Clever hands can be seen in many places, but this trick becomes worth a tale only when somebody shows why it cannot be done.
 
-::: answers
-**1.** No, for three are upside down, and three is odd. If all six are upside down, three turns are enough, and fewer are not, because each turn puts at most two cups on their feet. **2.** No. Of four cups $j$ are upside down, and the number changes by $4 - 2j$. This is even, and seven stays odd. **3.** Not 0. With ten plus signs the result is 55. If one changes the sign before the number $n$, the result changes by $2n$, and it stays odd. But 1 is possible: put a minus before 8, 9 and 10, for they have the sum 27, and $55 - 2 \cdot 27 = 1$.
-:::
-
-## Where the story is not quite true
-
-Alice sat down in the right place at the first try, and there she could see only the number of cups on their heads. In real life one often looks for days at which cup is where. The idea is not to see more. It is to see less, and to leave out everything except the one thing that matters.
-
-And a cup as large as a bucket does not say *bomm* when one turns it. It breaks.
-
-## On the landing
-
-The professor had put his feet on the last dry step. Oliver counted his coppers in the light of the pier lamps. There were eleven, for he had bought something to eat.
-
-"What have you got on your list?" asked the professor.
-
-"*The odd number of cups upside down*," read Alice. "It's under *the odd number*. It's nearly the same line."
-
-"Is it always the same line?"
-
-Alice opened her mouth, and then she shut it again.
-
-"When things go by twos," said Oliver. "Sugar goes by twos, and cups go by twos. If something goes by *threes*, then I don't know either."
-
-The clock struck eight above them. Alice wanted to put her notebook away, and she could not, because something was sitting on it. It was as long as a finger, and it had round eyes and a very small smile, and it was crimson from the nose to the tail.
-
-"That one is from behind the stove," said Oliver. "There are more of them." He looked closer. "Alice? A moment ago it was brown."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · He does not want to know**
-
-The game with cups is old. In the first century the Roman writer Seneca wrote to his friend Lucilius about people who play with words. He said that such tricks do no harm to him who does not know them. They are "just as harmlessly deceptive as the juggler's cup and dice, in which it is the very trickery that pleases me. But show me how the trick is done, and I have lost my interest therein." The old man at the small table has found that this is not true for everybody.
-
-*Source: Seneca, Moral Letters to Lucilius, letter 45, translated by Richard M. Gummere.*
-:::
-
-::: card
-**Somebody was wrong · The winter in which parity fell**
-
-Physicists also speak of parity. It tells if a process and its picture in a mirror are equally good. For a long time one took it for certain that nature makes no difference between the two. Around New Year 1957 Chien-Shiung Wu, Ernest Ambler and three others tested it in Washington. They made cobalt extremely cold, lined up its atoms, and counted the electrons that fly out. More of them flew to one side than to the other. So nature does tell left from right. Of an invariant that is only believed, one must ask why.
-
-*Source: National Institute of Standards and Technology, "The Fall of Parity", nist.gov.*
-:::
-
-::: links
-**Next tale:** 2.3, *Three Colours of Lizard*. There one cannot say odd or even, because the things go round in three.
-
-**Look back:** 2.1, *Can Eight Be Left?*, where the sugar goes in pairs. And in F1 3.2, *Two Odd Piles*, two odd piles make an even one. That is why two hands never change odd into even.
-
-**A postcard from the station G1** (Topology): *"Dear Alice, we have a country with two parts and no bridge. People there ask us which way they should walk. We tell them: walk where you like, but first ask on which part you live. Edmund & Sons, Shoes for All Shores."*
-
-**In the Math3 Handbook:** D11, section 2.2, about parity, and the questions `chk:ivt-parity` at its end.
-:::
+*Source: Seneca, Moral Letters to Lucilius, letter 45, translated by Richard M. Gummere, en.wikisource.org.*
