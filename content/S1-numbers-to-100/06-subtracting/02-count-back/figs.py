@@ -20,13 +20,11 @@ assert BACK_1[0] == 8 and 9 not in BACK_1 + BACK_2                              
 
 TEXT = {
     'en': dict(all='Nine flags with the numbers 1 to 9 hang on a line from the lighthouse to the oak tree. Farlo stands on a crate, and Oliver holds a big basket', first='Two flags fly off the end of the line at the oak tree, and one of them falls into the basket',
-               back='Jumps go back from flag nine along the line, and empty outlines show where flags hung', second='Flags fly off the line at the lighthouse, and the others hang on at the oak tree',
-               ways='Above the line a row of jumps goes back from nine, and below it a row of jumps goes on to nine', fish='Professor Abel on the landing with a wet flag on his hook', home='A string with pegs, and the numbers 1 to 9 on slips of paper',
-               words=('eight', 'seven')),
+               back='The line twice. Above, flag nine has gone, and a jump goes from its empty place to the next flag. Below, one more flag has gone, and one more jump goes back', second='Flags fly off the line at the lighthouse, and the others hang on at the oak tree',
+               ways='The line after the wind. Above each empty place stands a red number, and below each flag that still hangs stands a blue number', fish='Professor Abel on the landing with a wet flag on his hook', home='A string with pegs, and the numbers 1 to 9 on slips of paper'),
     'vi': dict(all='Chín lá cờ ghi số từ 1 đến 9 treo trên dây, từ ngọn hải đăng đến cây sồi. Chú Farlo đứng trên thùng gỗ, Oliver ôm chiếc giỏ to', first='Hai lá cờ ở đầu dây phía cây sồi bay lên, một lá rơi vào giỏ',
-               back='Những bước nhảy lùi từ lá cờ số chín, chỗ cờ đã mất chỉ còn nét đứt', second='Cờ ở phía hải đăng bay khỏi dây, những lá phía cây sồi vẫn còn treo',
-               ways='Phía trên dây là các bước nhảy lùi từ chín, phía dưới là các bước nhảy tiến tới chín', fish='Giáo sư Abel trên cầu tàu, lưỡi câu móc một lá cờ ướt', home='Sợi dây có những chiếc kẹp và các mẩu giấy ghi số từ 1 đến 9',
-               words=('tám', 'bảy')),
+               back='Sợi dây vẽ hai lần. Dây trên vừa mất lá số chín, một bước nhảy đi từ chỗ trống sang lá bên cạnh. Dây dưới mất thêm một lá, lại thêm một bước nhảy lùi', second='Cờ ở phía hải đăng bay khỏi dây, những lá phía cây sồi vẫn còn treo',
+               ways='Dây cờ sau trận gió. Trên mỗi chỗ trống có một số màu đỏ, dưới mỗi lá còn treo có một số màu xanh', fish='Giáo sư Abel trên cầu tàu, lưỡi câu móc một lá cờ ướt', home='Sợi dây có những chiếc kẹp và các mẩu giấy ghi số từ 1 đến 9'),
 }
 
 
@@ -41,12 +39,14 @@ def flag(n, x, y, turn=0, k=1.0, peg=True):
     return g + (f'<rect x="-4" y="-9" width="8" height="18" rx="2" fill="{GOLD}" stroke="{DARK}" stroke-width="1.5"/>' if peg else '') + '</g>'
 
 
-def line_of_flags(s, y, hang, gone=(), left=40, right=660):
-    """The line with the flags that hang. gone: the places that get an empty outline."""
+def line_of_flags(s, y, hang, gone=(), left=40, right=660, pale=False):
+    """The line with the flags that hang. gone: the places that get an empty outline. pale: with the number that hung there."""
     assert not set(hang) & set(gone)
     s.line(left, y, right, y, '#7a5a2c', 4)
     for n in gone:
         s.path(f'M{at(n) - 23} {y} V{y + 66} L{at(n)} {y + 54} L{at(n) + 23} {y + 66} V{y}', stroke='#8a8a8a', width=2, opacity=0, extra='stroke-dasharray="5 5"')
+        if pale:
+            s.text(at(n), y + 42, str(n), size=34, bold=True, colour='#b9b2a2')
     for n in hang:
         s.add(flag(n, at(n), y))
 
@@ -72,6 +72,19 @@ def basket(x, y, k=1.0):
             '<path d="M-33 -28 Q0 -18 33 -28 M-30 -14 Q0 -5 30 -14 M-18 -39 L-14 0 M0 -37 V0 M18 -39 L14 0" fill="none" stroke-width="1.4"/></g>')
 
 
+def pegs(x, y, k, look):
+    """Three pegs in the mouth of Farlo, who stands at (x, y)."""
+    return (f'<g transform="translate({x} {y}) scale({k * look} {k})" stroke="{DARK}" stroke-width="1.3" stroke-linejoin="round">'
+            + ''.join(f'<path d="M0 -3 H19 V-.8 H6 V.8 H19 V3 H0 Z" fill="{GOLD}" transform="translate(11 {-113 + d}) rotate({turn})"/>' for d, turn in ((0, -24), (1, 4), (2, 32))) + '</g>')
+
+
+def chair(s, x, side):
+    """A chair from the side. side: 1 if its back is at the left."""
+    for d in (f'M{x} 58 V286', f'M{x} 196 H{x + side * 62}', f'M{x + side * 62} 196 V286', f'M{x} 242 H{x + side * 62}'):
+        s.path(d, stroke=DARK, width=13, opacity=0, extra='stroke-linecap="round"')
+        s.path(d, stroke=WOOD, width=9, opacity=0, extra='stroke-linecap="round"')
+
+
 def gust(s, places):
     """The wind, as curls."""
     for x, y, side in places:
@@ -83,7 +96,7 @@ def draw(lang, t, num):
     # 1: the line is full
     s = shore()
     line_of_flags(s, line, FLAGS)
-    s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, 1, 78))
+    s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, 1, 78), pegs(553, ground - 48, .96, 1))
     s.add(kit.person('oliver', 300, ground, 1.15, 1, -8), basket(322, ground - 86, 1.2), kit.person('alice', 190, ground, 1.15, 1), kit.cat(428, ground, 1.05, '#26241f'))
     s.save('01', lang, t['all'])
 
@@ -95,18 +108,20 @@ def draw(lang, t, num):
     assert set(flying) == set(FIRST)
     for n, (x, y, turn) in flying.items():
         s.add(flag(n, x, y, turn, peg=False))
-    s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, -1, 40))
+    s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, -1, 40), pegs(553, ground - 48, .96, -1))
     s.add(kit.person('oliver', 300, ground, 1.15, 1, -8), basket(322, ground - 77, 1.2), kit.person('alice', 190, ground, 1.15, 1, 50), kit.cat(428, ground, 1.05, '#26241f'))
     s.save('02', lang, t['first'])
 
-    # 3: the jumps back
-    s = Sheet(700, 230)
-    s.rect(0, 0, 700, 230, CREAM)
-    y = 128
-    line_of_flags(s, y, HANG_1, FIRST, 24, 676)
-    for a, b, word in zip([9, *BACK_1], BACK_1, t['words'], strict=False):
-        jump(s, at(a) - 4, at(b) + 6, y - 14, 30)
-        s.text((at(a) + at(b)) / 2 + (12 if a == 9 else -12), y - 62, word, size=24, bold=True, colour=RUST)
+    # 3: two steps back, one line for each
+    s = Sheet(700, 350)
+    s.rect(0, 0, 700, 350, CREAM)
+    for k, (a, b) in enumerate(zip([9, *BACK_1], BACK_1, strict=False)):
+        y = 76 + 168 * k
+        hang = [n for n in FLAGS if n <= b]
+        assert hang[-1] == b                                                               # the jump lands on the last flag that still hangs
+        line_of_flags(s, y, hang, [n for n in FLAGS if n > b], 24, 676, pale=True)
+        jump(s, at(a) - 2, at(b) + 10, y - 14, 34)
+    s.line(40, 168, 660, 168, '#d8cfb8', 2)
     s.save('03', lang, t['back'])
 
     # 4: six are off
@@ -117,23 +132,22 @@ def draw(lang, t, num):
     assert set(flying) == set(SECOND)
     for n, (x, y, turn) in flying.items():
         s.add(flag(n, x, y, turn, peg=False))
-    s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, -1, 20))
+    s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, -1, 20), pegs(553, ground - 48, .96, -1))
     s.add(kit.person('oliver', 300, ground, 1.15, 1, -8), basket(342, ground - 52, 1.15), kit.person('alice', 190, ground, 1.15, 1, 40), kit.cat(428, ground, 1.05, '#26241f'))
     s.save('04', lang, t['second'])
 
-    # 5: six jumps back, or three jumps on
-    s = Sheet(700, 320)
-    s.rect(0, 0, 700, 320, CREAM)
-    y = 128
+    # 5: a word for each flag that is gone, or a word for each flag that still hangs
+    s = Sheet(700, 250)
+    s.rect(0, 0, 700, 250, CREAM)
+    y = 92
     line_of_flags(s, y, HANG_2, SECOND, 24, 676)
-    for a, b in zip([9, *BACK_2], BACK_2, strict=False):
-        jump(s, at(a) - 4, at(b) + 6, y - 14, 30)
-        s.text((at(a) + at(b)) / 2, y - 62, str(b), size=26, bold=True, colour=RUST)
-    for a, b in ((6, 7), (7, 8), (8, 9)):
-        x1, x2, low = at(a) + 4, at(b) - 6, y + 80
-        s.path(f'M{x1} {low} Q{(x1 + x2) / 2} {low + 60} {x2 - 3} {low + 6}', stroke=BLUE, width=3.6, opacity=0, extra='stroke-linecap="round" stroke-dasharray="1 7.5"')
-        s.poly([(x2, low), (x2 - 14, low + 9), (x2 - 3, low + 17)], fill=BLUE, stroke=CREAM, width=1.5)
-        s.text((at(a) + at(b)) / 2, low + 64, str(b), size=26, bold=True, colour=BLUE)
+    for n, left in zip(SECOND, BACK_2, strict=True):
+        s.dot(at(n), y - 46, '#fbe3d6', 25)
+        s.text(at(n), y - 34, str(left), size=34, bold=True, colour=RUST)
+    for i, n in enumerate(HANG_2):
+        s.dot(at(n), y + 108, '#d9e6f5', 25)
+        s.text(at(n), y + 120, str(i + 1), size=34, bold=True, colour=BLUE)
+    assert len(HANG_2) == BACK_2[-1] == 3
     s.save('05', lang, t['ways'])
 
     # 6: the catch of the day
@@ -157,18 +171,17 @@ def draw(lang, t, num):
     s.save('06', lang, t['fish'])
 
     # 7: now you
-    s = Sheet(700, 250)
-    s.rect(0, 0, 700, 250, '#fbf3e2')
-    for x in (34, 666):
-        s.rect(x - 12, 52, 24, 198, WOOD, DARK, 2)
-        s.rect(x - 18, 40, 36, 14, WOOD, DARK, 2)
+    s = Sheet(700, 310)
+    s.rect(0, 0, 700, 310, '#fbf3e2')
+    s.rect(0, 262, 700, 48, '#ecd2a8')
+    chair(s, 34, 1)
+    chair(s, 666, -1)
     s.line(34, 92, 666, 92, '#7a5a2c', 4)
     for n in FLAGS:
         s.rect(at(n) - 22, 92, 44, 60, '#fff', INK, 2)
         s.text(at(n), 142, str(n), size=32, bold=True)
         s.rect(at(n) - 6, 74, 12, 32, GOLD, DARK, 1.8, r=2)
         s.line(at(n), 76, at(n), 104, DARK, 1.2)
-    s.add('<ellipse cx="350" cy="214" rx="70" ry="18" fill="#dcb98a"/><ellipse cx="350" cy="208" rx="70" ry="18" fill="#ecd2a8"/><ellipse cx="350" cy="208" rx="52" ry="11" fill="#dcb98a"/>')
     s.save('07', lang, t['home'])
 
 
