@@ -49,7 +49,8 @@ if __name__ == '__main__':
     # the good rods on the floor come from any rod: T + I and T - I
     assert tuple(a + b for a, b in zip(apply(CRANK, (1, 0, 0)), (1, 0, 0), strict=True)) == (1, 1, 0)
     assert tuple(b - a for a, b in zip(apply(CRANK, (1, 0, 0)), (1, 0, 0), strict=True)) == (1, -1, 0)
-    # one common line is not enough
+    # a shared nested set is not enough: both plates are upper triangular with the ordinary rods, and yet they do not commute
+    assert PUSH[1][0] == STRETCH[1][0] == 0
     shared = {Fraction(v[1], v[0]) if v[0] else None for v in vectors(2, 5) if number(PUSH, v) is not None and number(STRETCH, v) is not None}
     assert shared == {0}
     # two pushes commute and have one line between them

@@ -60,7 +60,7 @@ Cuốn sổ cũng là một cái máy. Cuốn sổ biến $\mathbf v$ thành $\m
 
 $$(I-P)^2=I-2P+P^2=I-P$$
 
-Dọc theo tường, $P$ kéo giãn 1 lần. Dọc theo đường ray, $P$ kéo giãn 0 lần. Vì thế nếu đo bằng hai thanh $(1;\ 0)$ và $(2;\ 1)$ thì tấm biển của máy đơn giản hết mức. Mọi cái khó của $P$ nằm cả ở việc chọn hai đường thẳng ấy.
+Dọc theo tường, $P$ kéo giãn 1 lần. Dọc theo đường ray, $P$ kéo giãn với hệ số 0. Vì thế nếu đo bằng hai thanh $(1;\ 0)$ và $(2;\ 1)$ thì tấm biển của máy đơn giản hết mức. Mọi cái khó của $P$ nằm cả ở việc chọn hai đường thẳng ấy.
 
 ![Hình 3. Cùng một cái máy, đo bằng hai bộ thanh. Ở bên phải, một thanh nằm dọc theo tường, một thanh nằm dọc theo đường ray.](figs/03-vi.svg)
 

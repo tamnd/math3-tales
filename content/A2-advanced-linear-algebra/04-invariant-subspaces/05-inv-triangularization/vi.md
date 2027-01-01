@@ -23,9 +23,9 @@ Hai tủ cạnh nhau nghĩa là hai đường thẳng được máy giữ lại,
 
 $$(x-3)(x-1)+1=x^2-4x+4=(x-2)^2$$
 
-Vậy chỉ cần xét số 2. Những vết phấn nào được nhân đôi? Với $(x;\ y)$, hàng thứ nhất đòi $3x+y=2x$, tức là $y=-x$, và hàng thứ hai cũng đòi đúng như thế. Đó là một đường thẳng, dọc theo $\mathbf v_1=(1;\ -1)$, và không còn đường nào khác.
+Vậy chỉ cần xét số 2. Những vết phấn nào được nhân đôi? Với $(x;\ y)$, hàng thứ nhất đòi $3x+y=2x$, tức là $y=-x$, và hàng thứ hai cũng đòi đúng như thế. Đó là một đường thẳng, theo $\mathbf v_1=(1;\ -1)$, và không còn đường nào khác.
 
-Còn một cách nhanh để thấy không thể đặt hai tủ cạnh nhau. Nếu cả hai thanh đều được nhân đôi thì mọi vết phấn cũng được nhân đôi, vì vết phấn nào cũng ghép từ hai thanh ấy. Nhưng $(1;\ 0)$ đi đến $(3;\ -1)$, mà đó không phải là $(2;\ 0)$.
+Còn một cách nhanh để thấy không thể đặt hai tủ cạnh nhau. Nếu cả hai thanh đều được nhân đôi thì mọi vết phấn cũng được nhân đôi, vì vết phấn nào cũng ghép từ hai thanh ấy. Nhưng $(1;\ 0)$ sang $(3;\ -1)$, mà đó không phải là $(2;\ 0)$.
 
 Vậy là những dấu phấn của Oliver không dùng được. Ta có một thanh tốt là $\mathbf v_1$, còn thanh thứ hai thì không có tủ riêng. Ta cứ lấy thanh gần nhất, $\mathbf v_2=(1;\ 0)$, và đo kết quả bằng hai thanh ấy:
 
@@ -35,7 +35,7 @@ Thanh này cũng được nhân đôi, nhưng kéo theo một ít đồ của ch
 
 $$\begin{bmatrix}2&1\\0&2\end{bmatrix}$$
 
-![Hình 1. Thanh v1 được nhân đôi trên đường thẳng của mình. Thanh v2 đi đến hai lần chính mình cộng thêm một v1, nên rời khỏi đường thẳng của mình.](figs/01-vi.svg)
+![Hình 1. Thanh v1 được nhân đôi trên đường thẳng của mình. Thanh v2 sang hai lần chính mình cộng thêm một v1, nên rời khỏi đường thẳng của mình.](figs/01-vi.svg)
 
 Giờ hãy nhìn lại việc người chở hàng đã làm. Tủ nhỏ đựng $\mathbf v_1$. Tủ lớn đựng $\mathbf v_2$ *và* cả tủ nhỏ. Thanh $\mathbf v_2$ kéo theo thứ gì? Một ít đồ trong tủ nhỏ. Mà tủ nhỏ ở đâu? Ở trong tủ lớn. Vậy mọi thứ trong tủ lớn đều có kết quả trở về tủ lớn, và mọi thứ trong tủ nhỏ đều có kết quả trở về tủ nhỏ. Người chở hàng đã giải xong bài toán mà chẳng làm phép tính nào.
 
@@ -61,13 +61,13 @@ Chuyến hàng thứ hai dành cho một cỗ máy có ba thanh, và lần này 
 
 $$\begin{bmatrix}1&1&0\\-1&3&0\\1&-1&2\end{bmatrix}$$
 
-Làm sao biết thanh nào vào tủ nào? Ta bắt đầu từ chiếc nhỏ nhất. Tủ ấy cần một thanh có đường thẳng được máy giữ lại. Cột thứ ba cho biết $(0;\ 0;\ 1)$ đi đến $(0;\ 0;\ 2)$, vậy thanh ấy là $\mathbf v_1$.
+Làm sao biết thanh nào vào tủ nào? Ta bắt đầu từ chiếc nhỏ nhất. Tủ ấy cần một thanh có đường thẳng được máy giữ lại. Cột thứ ba cho biết $(0;\ 0;\ 1)$ sang $(0;\ 0;\ 2)$, vậy thanh ấy là $\mathbf v_1$.
 
 Bây giờ ta đóng chiếc tủ nhỏ nhất và không nhìn vào đó nữa. Việc này ta đã học rồi: hai vết phấn chỉ khác nhau một bội của $\mathbf v_1$ được coi là một, chúng nằm trên cùng một nan mành. Thế là ta không cần để ý đến số thứ ba, và còn lại một cỗ máy nhỏ hơn với hai số đầu:
 
 $$\begin{bmatrix}1&1\\-1&3\end{bmatrix}$$
 
-Cỗ máy này cũng giữ một đường thẳng: $(1;\ 1)$ đi đến $(2;\ 2)$. Thanh cho tủ giữa có thể là bất kỳ vết phấn nào trên nan ấy, chẳng hạn $\mathbf v_2=(1;\ 1;\ 0)$. Với thanh cuối cùng, điều kiện duy nhất là phải chỉ ra ngoài tủ giữa. Ta lấy $\mathbf v_3=(1;\ 0;\ 0)$. Rồi ta hỏi cỗ máy lớn:
+Cỗ máy này cũng giữ một đường thẳng: $(1;\ 1)$ sang $(2;\ 2)$. Thanh cho tủ giữa có thể là bất kỳ vết phấn nào trên nan ấy, chẳng hạn $\mathbf v_2=(1;\ 1;\ 0)$. Với thanh cuối cùng, điều kiện duy nhất là phải chỉ ra ngoài tủ giữa. Ta lấy $\mathbf v_3=(1;\ 0;\ 0)$. Rồi ta hỏi cỗ máy lớn:
 
 | Thanh | Đi đến | Đo bằng ba thanh | Cần đến |
 |---|---|---|---|
@@ -151,7 +151,7 @@ Dấu $\subset$ cho biết mỗi không gian nằm trong không gian kế tiếp
 
 ## Sổ tay của Alice
 
-| Ý | Hình ảnh cần nhớ | Dùng để làm gì |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Cờ | Những chiếc tủ lồng nhau | Để cất một cỗ máy có quá ít đường thẳng |
 | Tam giác trên | Mỗi thanh chỉ nhờ các thanh đứng trước | Để đọc ra cờ từ tấm biển |
@@ -163,11 +163,11 @@ Dấu $\subset$ cho biết mỗi không gian nằm trong không gian kế tiếp
 ## Thử nghĩ xem
 
 1. Một tấm biển có hai hàng $4\ {-1}$ và $1\ 2$. Hãy tìm đường thẳng duy nhất mà cỗ máy này giữ lại, và một tấm biển tam giác.
-2. Cỗ máy vừa đánh bóng ở 4.4, với hai hàng $2\ 1$ và $1\ 2$, giữ hai đường thẳng dọc theo $(1;\ 1)$ và $(1;\ -1)$. Hãy bắt đầu bằng $(1;\ -1)$ và lấy $(0;\ 1)$ làm thanh thứ hai. Trên đường chéo là gì? Nếu bắt đầu bằng $(1;\ 1)$ thì có gì thay đổi?
+2. Cỗ máy vừa đánh bóng ở 4.4, với hai hàng $2\ 1$ và $1\ 2$, giữ hai đường thẳng theo $(1;\ 1)$ và $(1;\ -1)$. Hãy bắt đầu bằng $(1;\ -1)$ và lấy $(0;\ 1)$ làm thanh thứ hai. Trên đường chéo là gì? Nếu bắt đầu bằng $(1;\ 1)$ thì có gì thay đổi?
 3. Một tấm biển tam giác có các hàng $5\ 7\ 9$, rồi $0\ {-1}\ 4$, rồi $0\ 0\ 5$. Hãy tìm các trị riêng, định thức và vết mà không cần tính dài.
 
 ::: {.answers}
-**Lời giải.** 1. Đa thức là $(x-4)(x-2)+1=(x-3)^2$. Đường thẳng ấy dọc theo $(1;\ 1)$, thanh này đi đến $(3;\ 3)$. Lấy thêm $(1;\ 0)$, thanh này đi đến $(4;\ 1)=(1;\ 1)+3\cdot(1;\ 0)$, ta được tấm biển có hai hàng $3\ 1$ và $0\ 3$. 2. $(1;\ -1)$ đứng yên, còn $(0;\ 1)$ đi đến $(1;\ 2)=(1;\ -1)+3\cdot(0;\ 1)$. Trên đường chéo là 1 rồi 3. Nếu bắt đầu bằng $(1;\ 1)$ thì là 3 rồi 1. Thứ tự ấy do ta chọn. 3. Các trị riêng là 5, với bội 2, và $-1$. Định thức là $5\cdot(-1)\cdot5=-25$, còn vết là $5-1+5=9$.
+**Lời giải.** 1. Đa thức là $(x-4)(x-2)+1=(x-3)^2$. Đường thẳng ấy theo $(1;\ 1)$, thanh này sang $(3;\ 3)$. Lấy thêm $(1;\ 0)$, thanh này sang $(4;\ 1)=(1;\ 1)+3\cdot(1;\ 0)$, ta được tấm biển có hai hàng $3\ 1$ và $0\ 3$. 2. $(1;\ -1)$ đứng yên, còn $(0;\ 1)$ sang $(1;\ 2)=(1;\ -1)+3\cdot(0;\ 1)$. Trên đường chéo là 1 rồi 3. Nếu bắt đầu bằng $(1;\ 1)$ thì là 3 rồi 1. Thứ tự ấy do ta chọn. 3. Các trị riêng là 5, với bội 2, và $-1$. Định thức là $5\cdot(-1)\cdot5=-25$, còn vết là $5-1+5=9$.
 :::
 
 ## Ghi chú lịch sử

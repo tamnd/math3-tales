@@ -50,20 +50,20 @@ If two machines $S$ and $T$ give the same end in both orders for every mark, the
 |     And walk the selfsame way.
 |
 | But if the Sock had gone on last,
-|     Outside, above the shoe,
+|     Outside the boot, on view,
 | The whole long street would stop and stare
 |     And tell you who was who.
 :::
 
 ## The crank keeps what belongs to the lever
 
-One may think that commuting is a small courtesy between two machines. It is much more than that. It says something about rooms.
+From two machines that commute one also learns something about their rooms.
 
-Take the marks that the lever leaves alone. Their third number is 0, so they fill the floor. Now forget what the crank does, and remember only that it commutes with the lever. Where can it send a mark $\mathbf u$ of the floor?
+From now on let $S$ be the lever and $T$ the crank. Take the marks that the lever leaves alone. Their third number is 0, so they fill the floor. Now forget what the crank does, and remember only that it commutes with the lever. Where can it send a mark $\mathbf u$ of the floor?
 
 $$S(T\mathbf u)=T(S\mathbf u)=T\mathbf u$$
 
-The lever leaves $\mathbf u$ alone, so in the middle stands $T\mathbf u$ and nothing else. And the two ends say that the lever leaves $T\mathbf u$ alone too. Then $T\mathbf u$ lies on the floor. The crank must keep the floor, and we know it without a look at its plate.
+The first step changes the order, and the second holds because the lever leaves $\mathbf u$ alone: $S\mathbf u=\mathbf u$. Now read only the two ends. They say that the lever leaves $T\mathbf u$ alone too, so $T\mathbf u$ lies on the floor. The crank must keep the floor, and we know it without a look at its plate.
 
 ![Figure 3. The lever leaves every mark on the floor alone. The crank may move such a mark u, but only to another mark of the floor.](figs/03-en.svg)
 
@@ -83,23 +83,25 @@ It is not. It sends $(1,0,0)$ to $(0,1,0)$. An eigenvector of one machine need n
 | $(1,-1,0)$ | stretched by 1 | stretched by $-1$ |
 | $(0,0,1)$ | stretched by 2 | stretched by 3 |
 
-![Figure 4. The floor from above. The crank sends the rod (1, 0) to (0, 1), off its line. The lines of (1, 1) and (1, −1) it keeps.](figs/04-en.svg)
+![Figure 4. The floor from above. Full arrows are rods, and dashed arrows show where the crank sends them. The rod (1, 0) goes to (0, 1), off its line. The rod (1, −1) goes to (−1, 1), on its line, and (1, 1) stays.](figs/04-en.svg)
 
 With these rods both plates are diagonal, one with $1,1,2$ and one with $1,-1,3$. And now one *sees* why the order does not matter. Each rod is only multiplied, once by one number and once by another, and numbers may be multiplied in any order.
 
 ## One set of cupboards
 
-Does this way of searching always succeed? Let us repeat it with two machines $S$ and $T$ that commute, and allow complex numbers. $S$ has an eigenvalue, so it has an eigenspace. $T$ keeps this room, and as a machine in the room it has an eigenvector there. That rod suits both. So over $\mathbb C$ two commuting machines always have a common eigenvector.
+Does this way of searching always succeed? Let us repeat it with two machines $S$ and $T$ that commute, and allow complex numbers. $S$ has an eigenvalue, so it has an eigenspace. $T$ keeps this room, and as a machine in the room it has an eigenvector there. That rod suits both. So over $\mathbb C$, in a space of finite size, two commuting machines always have a common eigenvector.
 
-Now one goes on as in the last tale. Close the common line. The two machines that are left on the slats commute again, so they have a common line too. Close it, and go on. At the end there is *one* set of nested cupboards for both machines. With the rods in this order both plates are triangular.
+Now one goes on as in tale 4.5. Close the common line. Two smaller machines are left, and they move whole slats. They commute again: a mark $\mathbf v$ goes to one and the same place $ST\mathbf v=TS\mathbf v$ in both orders, so its slat goes to one and the same slat. Therefore the smaller machines have a common line too. Close it, and go on. At the end there is *one* set of nested cupboards for both machines. With the rods in this order both plates are triangular.
 
 Can one always put the cupboards side by side? No, and the reason is simple: perhaps one of the machines does not allow it even when it is alone. The push and the double push, with the rows $1\ 2$ and $0\ 1$, commute, since both orders give the triple push. But each of them has only one line.
 
-If each machine alone has enough eigenvectors for a basis, however, then there is a basis that suits both. Only one point needs care. We know that $T$ has enough eigenvectors in the whole space. Has it enough of them *in the room*? Take a mark $\mathbf u$ of the room and split it into parts $\mathbf x_1+\mathbf x_2$, which $T$ stretches by different numbers $\mu_1$ and $\mu_2$. Then $T\mathbf u-\mu_2\mathbf u=(\mu_1-\mu_2)\mathbf x_1$. The left side lies in the room, so $\mathbf x_1$ lies in it as well, and then $\mathbf x_2$ too. The parts never fall outside. With more than two parts one removes them one after the other. On our floor, $\mathbf u=(1,0,0)$ and $\mu_2=-1$ give $T\mathbf u+\mathbf u=(1,1,0)$, the first of the good rods.
+If each machine alone has enough eigenvectors for a basis, however, then there is a basis that suits both. Only one point needs care. We know that $T$ has enough eigenvectors in the whole space. Has it enough of them *in the room*, an eigenspace of $S$?
 
-![Figure 5. Three pairs of machines and the cupboards that they can share.](figs/05-en.svg)
+Try it on the floor first. The mark $\mathbf u=(1,0,0)$ is the sum of two parts that the crank stretches by 1 and by $-1$: $(\frac12,\frac12,0)$ and $(\frac12,-\frac12,0)$. Both parts lie on the floor as well. This is no accident. Let $\mathbf u=\mathbf x_1+\mathbf x_2$ be any mark of the room, and let $T$ stretch the two parts by different numbers $\mu_1$ and $\mu_2$. Then $T\mathbf u-\mu_2\mathbf u=(\mu_1-\mu_2)\mathbf x_1$. The left side lies in the room, so $\mathbf x_1$ lies in it as well, and then $\mathbf x_2$ too. With more than two parts one removes them one after the other. So the eigenvectors of $T$ in the room are enough for the whole room. One takes such rods in every eigenspace of $S$, and together they suit both machines.
 
-A warning about the third pair. Push and stretch have a common line, that of $(1,0)$, and yet they do not commute. One common line is not enough. A whole basis of common eigenvectors is.
+![Figure 5. Three pairs of machines and the cupboards that they share. The second pair and the third share the same nested set, but only the second pair commutes.](figs/05-en.svg)
+
+A warning about the third pair. Push and stretch share the line along $(1,0)$, and around it the whole plane. That is a complete nested set. With the ordinary rods both plates are triangular, one with the rows $1\ 1$ and $0\ 1$, the other with the rows $1\ 0$ and $0\ 2$. And yet they do not commute. So two machines that commute share a nested set, but two machines that share a nested set need not commute. A whole basis of common eigenvectors is enough, because then each rod is only multiplied.
 
 ## The road so far
 
@@ -109,19 +111,13 @@ Dunmirra listened to both, looked at the mark, and had a brass plate made for th
 
 ## The mathematical secret
 
-> Let $S$ and $T$ be operators on $V$ with $ST=TS$.
+> **Rooms.** Let $S$ and $T$ be operators on $V$ with $ST=TS$. Then $\ker S$, $\operatorname{im}S$ and every eigenspace of $S$ are invariant under $T$.
 >
-> **Rooms.** $\ker S$, $\operatorname{im}S$ and every eigenspace of $S$ are invariant under $T$.
+> **A common line and a common flag.** Let $ST=TS$ and $1\le\dim V<\infty$, and let the characteristic polynomials of $S$ and $T$ be products of factors $x-\lambda$ over $F$. Over $\mathbb C$ this is always so. Then $S$ and $T$ have a common eigenvector, and one basis makes the matrices of both upper triangular.
 >
-> Now let $1\le\dim V<\infty$, and let the characteristic polynomials of $S$ and $T$ be products of factors $x-\lambda$ over $F$. Over $\mathbb C$ this is always so.
->
-> **A common line.** $S$ and $T$ have a common eigenvector.
->
-> **A common flag.** One basis makes the matrices of both upper triangular.
->
-> **A common eigenbasis.** Let $S$ and $T$ be *diagonalizable* operators on a finite-dimensional space. One basis consists of eigenvectors of both if and only if $ST=TS$.
+> **A common basis of eigenvectors.** Let $S$ and $T$ be any two *diagonalizable* operators on a finite-dimensional space. There is a basis of eigenvectors of both if and only if $ST=TS$.
 
-$ST$ is the product: first $T$, then $S$. The first statement needs no condition on the dimension or the field. In the last one the condition $ST=TS$ is not assumed; it is one side of the "if and only if". All of it holds also for a whole family of operators, if every two of them commute. We take this on trust here, and the handbook treats it in an exercise.
+$ST$ is the product: first $T$, then $S$. The first statement needs no condition on the dimension or the field. All of it holds also for a whole family of operators, if every two of them commute. We take this on trust here, and the handbook treats it in an exercise.
 
 ## Alice's notebook
 
@@ -131,8 +127,8 @@ $ST$ is the product: first $T$, then $S$. The first statement needs no condition
 | Eigenspaces as rooms | The crank keeps the floor of the lever | To find rooms of $T$ with the help of $S$ |
 | Common eigenvector | Search inside the eigenspace | The first cupboard for two machines |
 | Common flag | One set of nested cupboards | Two triangular plates at once |
-| Common eigenbasis | Every rod is only multiplied | Two diagonal plates at once |
-| One line is not enough | Push and stretch share $(1,0)$ | To avoid a wrong conclusion |
+| Common basis of eigenvectors | Every rod is only multiplied | Two diagonal plates at once |
+| A shared flag is not enough | Push and stretch share the line of $(1,0)$ and the plane | To avoid a wrong conclusion |
 
 ## Think about it
 
@@ -150,6 +146,6 @@ $ST$ is the product: first $T$, then $S$. The first statement needs no condition
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)"; J. J. O'Connor and E. F. Robertson, "François-Joseph Servois", MacTutor, University of St Andrews.*
 
-**Arrays from Göttingen.** In 1925 Werner Heisenberg calculated with quantities for which the order of a product matters. He did not think of them as matrices. Max Born and Pascual Jordan in Göttingen recognised what they were, and the three wrote a paper on them together, which appeared in 1926. In this theory every quantity that one can measure belongs to an operator, and two quantities can have exact values together in a whole basis of states if and only if their operators commute. For the position and the momentum of a particle they do not.
+**Arrays from Göttingen.** In 1925 Werner Heisenberg calculated with quantities for which the order of a product matters. He did not think of them as matrices. Max Born and Pascual Jordan in Göttingen recognised what they were, and the three wrote a paper on them together, which appeared in 1926. In this theory every quantity that one can measure belongs to an operator. The operators of the position and the momentum of a particle do not commute, and no state of the particle gives exact values to both at once.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Werner Karl Heisenberg" and "Max Born", MacTutor, University of St Andrews.*

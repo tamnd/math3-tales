@@ -31,14 +31,14 @@ Khi cây bút xoay, nó lướt qua những đường thẳng mà tấm biển g
 
 Để thử, bạn không cần thước. Lấy một vết phấn $(x;\ y)$ trên cây bút, và gọi $(p;\ q)$ là kết quả của nó. Hãy tính $xq-yp$. Đây là định thức của hai mũi tên (A1, Chương 7), và ở trang này ta gọi nó là *độ lệch*. Nếu độ lệch bằng 0, kết quả nằm ngay trên đường thẳng. Nếu độ lệch dương, kết quả nằm bên trái cây bút, khi bạn đứng ở ngọn đèn nhìn về phía vết phấn. Nếu độ lệch âm, kết quả nằm bên phải.
 
-Với $A$ và $(2;\ 1)$, độ lệch là $2\cdot4-1\cdot5=3$, nên kết quả nằm bên trái. Với $(1;\ 2)$, vết phấn đi đến $(4;\ 5)$, độ lệch là $1\cdot5-2\cdot4=-3$, nên kết quả nằm bên phải. Ở đâu đó giữa hai đường thẳng này, kết quả phải đổi từ bên nọ sang bên kia. Đúng lúc ấy nó nằm trên cây bút, và đó là một đường thẳng mà $A$ giữ. Bạn biết là đường nào.
+Với $A$ và $(2;\ 1)$, độ lệch là $2\cdot4-1\cdot5=3$, nên kết quả nằm bên trái. Với $(1;\ 2)$, vết phấn sang $(4;\ 5)$, độ lệch là $1\cdot5-2\cdot4=-3$, nên kết quả nằm bên phải. Ở đâu đó giữa hai đường thẳng này, kết quả phải đổi từ bên nọ sang bên kia. Đúng lúc ấy nó nằm trên cây bút, và đó là một đường thẳng mà $A$ giữ. Bạn biết là đường nào.
 
 ![Hình 1. Độ lệch của tấm biển A khi cây bút xoay nửa vòng, mỗi lần tính cho vết phấn cách đèn 1 đơn vị. Chỗ nào đường cong gặp mức 0 thì A giữ đường thẳng ở đó.](figs/01-vi.svg)
 
 Một đường cong như vậy có thể cắt ngang mức 0, chạm vào mức 0, không bao giờ tới mức 0, hoặc nằm hẳn trên mức 0. Với năm tấm biển này, cả bốn khả năng đều xảy ra. Tấm nào ứng với khả năng nào?
 
 ::: {.play #turning-line}
-![Hình 2. Tấm biển A và cây bút nằm dọc theo (2; 1). Mũi tên xanh là vết phấn, mũi tên cam là kết quả. Cả hai được vẽ nhỏ hơn thật để vừa khung hình.](figs/02-vi.svg)
+![Hình 2. Tấm biển A và cây bút nằm theo (2; 1). Mũi tên xanh là vết phấn, mũi tên cam là kết quả. Cả hai được vẽ nhỏ hơn thật để vừa khung hình.](figs/02-vi.svg)
 
 Làm trên giấy: chỉ cần mười sáu vị trí của cây bút là thấy được. Hãy dùng các vết phấn $(1;\ 0)$, $(3;\ 1)$, $(2;\ 1)$, $(3;\ 2)$, $(1;\ 1)$, $(2;\ 3)$, $(1;\ 2)$, $(1;\ 3)$, rồi $(0;\ 1)$, $(-1;\ 3)$, $(-1;\ 2)$, $(-2;\ 3)$, $(-1;\ 1)$, $(-3;\ 2)$, $(-2;\ 1)$, $(-3;\ 1)$. Tính độ lệch cho từng vết phấn, rồi tìm chỗ bằng 0, hoặc hai vị trí kề nhau có độ lệch trái dấu. Và thêm một câu để nghĩ bên tách trà: có tấm biển nào giữ đúng ba đường thẳng không?
 :::
@@ -52,7 +52,7 @@ Bạn cần hai lát bánh mì nướng hình vuông, mặt trên phết bơ. Đ
 
 Lát thứ nhất: xoay trước, lật sau. Lát thứ hai: lật trước, xoay sau. Hai góc bị cắn giờ nằm ở đâu? Hãy đoán trước khi chạm vào bánh, vì sau đó thì chỗ nào cũng dính bơ.
 
-Cả hai lát đều nằm úp mặt bơ xuống. Nhưng ở lát thứ nhất, góc bị cắn lại ở trên bên phải, còn ở lát thứ hai thì ở dưới bên trái. Các con số cũng nói như vậy. Xoay đưa $(x;\ y)$ đến $(-y;\ x)$, lật đưa $(x;\ y)$ đến $(-x;\ y)$. Vậy ở lát thứ nhất, góc $(1;\ 1)$ đi đến $(-1;\ 1)$ rồi trở về $(1;\ 1)$. Ở lát thứ hai, góc ấy đi đến $(-1;\ 1)$ rồi đi tiếp đến $(-1;\ -1)$. Xoay và lật không giao hoán.
+Cả hai lát đều nằm úp mặt bơ xuống. Nhưng ở lát thứ nhất, góc bị cắn lại ở trên bên phải, còn ở lát thứ hai thì ở dưới bên trái. Các con số cũng nói như vậy. Xoay đưa $(x;\ y)$ tới $(-y;\ x)$, lật đưa $(x;\ y)$ tới $(-x;\ y)$. Vậy ở lát thứ nhất, góc $(1;\ 1)$ sang $(-1;\ 1)$ rồi trở về $(1;\ 1)$. Ở lát thứ hai, góc ấy sang $(-1;\ 1)$ rồi sang $(-1;\ -1)$. Xoay và lật không giao hoán.
 
 ![Hình 3. Hai lát bánh và hai thứ tự. Mặt có bơ màu vàng, mặt kia màu nâu.](figs/03-vi.svg)
 
@@ -109,7 +109,7 @@ Làm trên giấy: dùng các mảnh giấy để chép các số theo thứ t�
 2. Một cỗ máy có tấm biển là ma trận đường chéo với các số 1, 2, 3. Máy có bao nhiêu căn phòng, nếu tính cả $\{\mathbf 0\}$ và cả không gian? Còn cỗ máy với các số 1, 1, 2 thì sao?
 3. Máy của Alice giữ ba số đầu trong năm số, và đưa hai số còn lại về 0. Máy của Oliver giữ số thứ ba và số thứ tư, và đưa các số khác về 0. Cả hai là phép chiếu. Nếu hai máy làm việc nối tiếp nhau thì thứ tự có quan trọng không? Kết quả có phải là phép chiếu không? Còn tổng của hai tấm biển?
 4. Mực đổ lên tấm biển bốn hàng của một phép chiếu. Chỉ còn đọc được đường chéo chính: $\frac34;\ \frac12;\ \frac14;\ \frac12$. Căn phòng mà phép chiếu đưa mọi thứ vào có số chiều bằng bao nhiêu?
-5. Một cỗ máy đưa $(x;\ y)$ đến $(y;\ x+y)$. Hãy chứng tỏ rằng nếu chỉ được dùng các phân số thì máy không giữ đường thẳng nào qua đèn. Nếu được dùng mọi số thực thì có gì thay đổi?
+5. Một cỗ máy đưa $(x;\ y)$ tới $(y;\ x+y)$. Hãy chứng tỏ rằng nếu chỉ được dùng các phân số thì máy không giữ đường thẳng nào qua đèn. Nếu được dùng mọi số thực thì có gì thay đổi?
 6. Một tấm biển ba hàng có số 0 trên đường chéo chính và số 1 ở mọi chỗ khác. Hãy tìm một đường thẳng và một mặt phẳng mà máy giữ, rồi tìm mọi trị riêng, không dùng đa thức.
 7. Oliver nói: "Với một phép chiếu, hạt nhân và ảnh hợp lại cho cả không gian, và chỉ gặp nhau ở ngọn đèn. Chắc máy nào cũng thế." Hãy thử với tấm biển có hai hàng $1\ {-1}$ và $1\ {-1}$.
 8. Một tấm biển có các hàng $2\ 1\ 7\ 8$, rồi $1\ 2\ 5\ 6$, rồi $0\ 0\ 0\ 1$, rồi $0\ 0\ 1\ 0$. Hãy tìm bốn trị riêng và định thức. Bốn số nào bạn không hề dùng đến?
@@ -122,17 +122,17 @@ Làm trên giấy: dùng các mảnh giấy để chép các số theo thứ t�
 2. Tám. Nếu một vết phấn nằm trong phòng thì các phần của nó ứng với những trị riêng khác nhau cũng nằm trong phòng, như ở truyện cần gạt và tay quay. Vậy mỗi căn phòng được sinh ra bởi một số trong ba trục, và có $2\cdot2\cdot2$ cách chọn. Với 1, 1, 2 thì có vô số phòng, vì mọi đường thẳng qua đèn trên mặt sàn đều đứng yên.
 3. Thứ tự không quan trọng. Theo thứ tự nào cũng chỉ còn lại số thứ ba, và đó cũng là một phép chiếu. Tổng thì không: số thứ ba bị nhân đôi, nên lần thứ hai vẫn làm thay đổi.
 4. Hai. Nếu lấy một cơ sở của ảnh rồi thêm một cơ sở của hạt nhân, tấm biển là ma trận đường chéo. Mỗi thanh của ảnh cho một số 1, mỗi thanh của hạt nhân cho một số 0. Vậy vết bằng số chiều của ảnh, mà vết thì trong cơ sở nào cũng như nhau. Ở đây vết là $\frac34+\frac12+\frac14+\frac12=2$.
-5. $(0;\ 1)$ đi đến $(1;\ 1)$, nên đường thẳng đứng không được giữ. Mọi đường thẳng khác có một vết phấn $(1;\ r)$, và vết phấn này đi đến $(r;\ 1+r)$. Đường ấy được giữ nếu $1+r=r\cdot r$, cũng tức là $(2r-1)^2=5$. Không phân số nào có bình phương bằng 5. Với số thực thì có hai đường, ứng với $r=\frac{1+\sqrt5}2$ và $r=\frac{1-\sqrt5}2$.
-6. Mỗi số được thay bằng tổng của hai số kia. Vậy $(1;\ 1;\ 1)$ đi đến $(2;\ 2;\ 2)$, và đường thẳng của nó được giữ, với hệ số 2. Trên mặt phẳng $x+y+z=0$, tổng của hai số kia đúng bằng số đối của số đang xét, nên ở đó vết phấn nào cũng bị đổi dấu. Các trị riêng là 2, $-1$ và $-1$.
-7. $(x;\ y)$ đi đến $(x-y;\ x-y)$. Vậy ảnh là đường thẳng của $(1;\ 1)$, mà hạt nhân cũng là đường thẳng của $(1;\ 1)$. Hai bên gặp nhau ở nhiều chỗ khác ngoài ngọn đèn, và hợp lại chỉ cho đúng một đường thẳng. Chỉ có phép đếm số chiều là khớp, $1+1=2$.
+5. $(0;\ 1)$ sang $(1;\ 1)$, nên đường thẳng đứng không được giữ. Mọi đường thẳng khác có một vết phấn $(1;\ r)$, và vết phấn này sang $(r;\ 1+r)$. Đường ấy được giữ nếu $1+r=r\cdot r$, cũng tức là $(2r-1)^2=5$. Không phân số nào có bình phương bằng 5. Với số thực thì có hai đường, ứng với $r=\frac{1+\sqrt5}2$ và $r=\frac{1-\sqrt5}2$.
+6. Mỗi số được thay bằng tổng của hai số kia. Vậy $(1;\ 1;\ 1)$ sang $(2;\ 2;\ 2)$, và đường thẳng của nó được giữ, với hệ số 2. Trên mặt phẳng $x+y+z=0$, tổng của hai số kia đúng bằng số đối của số đang xét, nên ở đó vết phấn nào cũng bị đổi dấu. Các trị riêng là 2, $-1$ và $-1$.
+7. $(x;\ y)$ sang $(x-y;\ x-y)$. Vậy ảnh là đường thẳng của $(1;\ 1)$, mà hạt nhân cũng là đường thẳng của $(1;\ 1)$. Hai bên gặp nhau ở nhiều chỗ khác ngoài ngọn đèn, và hợp lại chỉ cho đúng một đường thẳng. Chỉ có phép đếm số chiều là khớp, $1+1=2$.
 8. Khối số 0 cho biết hai thanh đầu sinh ra một căn phòng. Trong phòng, tấm biển $A$ làm việc, với 3 và 1. Trên các nan mành là phép đổi chỗ, với 1 và $-1$. Định thức là $3\cdot1\cdot1\cdot(-1)=-3$. Các số 7, 8, 5 và 6 không dùng đến lần nào.
 9. $\mathbf v=\frac12(\mathbf v+T\mathbf v)+\frac12(\mathbf v-T\mathbf v)$. Vì $T(T\mathbf v)=\mathbf v$, phần thứ nhất đứng yên, phần thứ hai bị đổi dấu. Ở câu 1, các vết phấn là những tấm biển, và $T$ soi tấm biển qua đường chéo chính. Soi hai lần thì không có gì thay đổi.
 
-*Cây bút chì biết xoay.* Độ lệch tại $(x;\ y)$ là $x^2-y^2$ với $A$, $-(x+y)^2$ với $B$, $x^2+y^2$ với $C$, 0 với $D$, và $(x-2y)(x+y)$ với $E$. Vậy $A$ giữ hai đường thẳng, dọc theo $(1;\ 1)$ và $(-1;\ 1)$. $B$ giữ một đường, dọc theo $(-1;\ 1)$. Ở đó đường cong chỉ chạm vào mức 0, và kết quả không bao giờ nằm bên trái. $C$ không giữ đường nào, $D$ giữ tất cả, còn $E$ giữ hai đường, dọc theo $(2;\ 1)$ và $(-1;\ 1)$.
+*Cây bút chì biết xoay.* Độ lệch tại $(x;\ y)$ là $x^2-y^2$ với $A$, $-(x+y)^2$ với $B$, $x^2+y^2$ với $C$, 0 với $D$, và $(x-2y)(x+y)$ với $E$. Vậy $A$ giữ hai đường thẳng, theo $(1;\ 1)$ và $(-1;\ 1)$. $B$ giữ một đường, theo $(-1;\ 1)$. Ở đó đường cong chỉ chạm vào mức 0, và kết quả không bao giờ nằm bên trái. $C$ không giữ đường nào, $D$ giữ tất cả, còn $E$ giữ hai đường, theo $(2;\ 1)$ và $(-1;\ 1)$.
 
 *Ba đường thẳng.* Không tấm biển nào giữ đúng ba đường. Với tấm biển có hai hàng $a\ b$ và $c\ d$, độ lệch là $cx^2+(d-a)xy-by^2$. Nếu $c\ne0$ thì đường nằm ngang không được giữ. Trên mọi đường khác, ta lấy vết phấn có $y=1$, mà phương trình bậc hai thì có nhiều nhất hai nghiệm. Nếu $c=0$ thì độ lệch là $y\,((d-a)x-by)$. Nó bằng 0 trên đường nằm ngang và trên nhiều nhất một đường nữa, trừ khi $d=a$ và $b=0$. Trong trường hợp ấy, máy kéo giãn mọi thứ với cùng một hệ số và giữ mọi đường thẳng.
 
-*Bánh mì phết bơ.* Xoay nửa vòng và lật: dưới bên phải, và dưới bên phải. Xoay ba phần tư vòng và lật: dưới bên trái, và trên bên phải. Lật và lật dọc: cả hai lần đều là dưới bên trái. Khi đó mặt bơ lại ở trên, và hai lần lật gộp lại thành xoay nửa vòng. Xoay nửa vòng giữ mọi đường thẳng, lật dọc giữ cả hai trục, còn xoay ba phần tư vòng thì tráo hai trục cho nhau.
+*Bánh mì phết bơ.* Xoay nửa vòng và lật: dưới bên phải, và dưới bên phải. Xoay ba phần tư vòng và lật: dưới bên trái, và trên bên phải. Lật và lật dọc: cả hai lần đều là dưới bên trái. Khi ấy mặt bơ lại ở trên, và hai lần lật gộp lại thành xoay nửa vòng. Xoay nửa vòng giữ mọi đường thẳng, lật dọc giữ cả hai trục, còn xoay ba phần tư vòng thì tráo hai trục cho nhau.
 
 *Ai được ngồi hàng đầu?* Với $K$ chỉ có đúng một thứ tự, $\mathbf e_2,\mathbf e_4,\mathbf e_1,\mathbf e_3$. Chỉ có $\mathbf e_2$ không phải nhờ ai khác, $\mathbf e_4$ nhờ $\mathbf e_2$, $\mathbf e_1$ nhờ $\mathbf e_4$, và $\mathbf e_3$ nhờ $\mathbf e_1$ cùng $\mathbf e_2$. Trên đường chéo chính là 2, 5, 3, 1. Với $L$ thì không có thứ tự nào, vì $\mathbf e_1$ phải nhờ $\mathbf e_4$ mà $\mathbf e_4$ lại phải nhờ $\mathbf e_1$. Hai thanh này cùng sinh ra một căn phòng có số chiều 2, và trong phòng ấy, tấm biển $C$ của thí nghiệm thứ nhất làm việc, mà $C$ không giữ đường thẳng nào. Vì vậy, chừng nào còn chỉ được dùng số thực, chọn những thanh khác cũng vô ích.
 :::
@@ -150,7 +150,7 @@ Khi ổ bánh đã hết, Alice chép cả chương vào một trang giấy. Oli
 | Những chiếc tủ | Nếu chỉ có một đường thẳng thì sao? | $V_1\subset V_2\subset\dots\subset V_n$, một cờ | Tấm biển dạng tam giác trên | Trên các số thực có thể không có cờ nào |
 | Cần gạt và tay quay | Ai làm trước? | $ST=TS$ | Máy này giữ các không gian riêng của máy kia | Một đường thẳng chung chưa đủ |
 
-Dưới bảng, cô ghi điểm chung của cả sáu truyện. Hãy tìm một phần của không gian mà cỗ máy giữ lại, và lấy những thanh đầu tiên từ phần ấy. Khi đó cỗ máy lớn tách thành những cỗ máy nhỏ hơn, và ta có thể hỏi riêng từng máy.
+Dưới bảng, cô ghi điểm chung của cả sáu truyện. Hãy tìm một phần của không gian mà cỗ máy giữ lại, và lấy những thanh đầu tiên từ phần ấy. Khi ấy cỗ máy lớn tách thành những cỗ máy nhỏ hơn, và ta có thể hỏi riêng từng máy.
 
 ## Cánh cửa tiếp theo
 

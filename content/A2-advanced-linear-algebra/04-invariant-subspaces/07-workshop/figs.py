@@ -24,7 +24,7 @@ TEXT = {
         sep='; ', reading='độ lệch', left='kết quả nằm bên trái', right='kết quả nằm bên phải', angle='cây bút nghiêng bao nhiêu độ',
         start='lúc đầu', turn='xoay', flip='lật', needs='nhờ', button='một nhịp',
         titles=['Độ lệch của tấm biển A từ 0 đến 180 độ: đường cong bắt đầu ở 1, cắt mức 0 tại 45 và 135 độ, rồi kết thúc ở 1',
-                'Mặt phẳng với đường thẳng qua đèn dọc theo (2; 1), một mũi tên xanh nằm trên đường ấy và một mũi tên cam ở bên trái',
+                'Mặt phẳng với đường thẳng qua đèn theo (2; 1), một mũi tên xanh nằm trên đường ấy và một mũi tên cam ở bên trái',
                 'Hai hàng lát bánh mì: xoay rồi lật đưa góc bị cắn trở lại trên bên phải, lật rồi xoay đưa góc ấy xuống dưới bên trái',
                 'Bốn chấm tròn: e1 chỉ đến e4, e4 chỉ đến e2, e3 chỉ đến e1 và e2',
                 'Tấm biển K với tên các thanh ở cạnh các hàng và trên các cột; sáu ô dưới đường chéo chính có khung',

@@ -22,7 +22,7 @@ TEXT = {
         point='điểm 0', line='V1, đường thẳng', plane='V2, mặt phẳng', space='V3, cả không gian', start='lúc đầu', beat='nhịp',
         road=[('Một nghiệm', 'một trị riêng'), ('Một đường thẳng', 'một thanh tốt'), ('Đóng lại', 'còn cỗ máy nhỏ hơn'), ('Làm tiếp', 'tủ trong tủ'),
               ('Tam giác', 'trị riêng trên đường chéo'), ('Không có nghiệm', 'tủ cho hai thanh')],
-        titles=['Mặt phẳng với đường thẳng đi xuống của v1 = (1; −1), thanh này đi đến 2v1, và v2 = (1; 0) đi đến 2v2 + v1 = (3; −1)',
+        titles=['Mặt phẳng với đường thẳng đi xuống của v1 = (1; −1), thanh này sang 2v1, và v2 = (1; 0) sang 2v2 + v1 = (3; −1)',
                 'Bên trái là hai chiếc tủ cạnh nhau, mỗi tủ một thanh, và Oliver; bên phải là tủ nhỏ V1 nằm trong tủ lớn V2',
                 'Ba tấm biển: tấm đầu đánh dấu số 2 ở góc cho thanh thứ nhất, tấm thứ hai là phần còn lại hai nhân hai với 2, 1, 0, 2, tấm thứ ba là cả tam giác 2 0 1, 0 2 −1, 0 0 2',
                 'Một lá cờ trong không gian: một điểm, một đường thẳng đứng đi qua điểm, một mặt phẳng nhạt màu chứa đường thẳng, và khung của không gian',

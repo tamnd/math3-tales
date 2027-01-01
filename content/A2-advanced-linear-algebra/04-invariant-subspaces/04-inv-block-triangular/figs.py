@@ -20,13 +20,13 @@ TEXT = {
     'vi': dict(
         sep='; ', room='căn phòng', polished='máy vừa đánh bóng', shear='cỗ máy kia',
         fu='các thanh của U', fw='các thanh của W', need='cần từ U', needw='cần từ W', a='A: riêng căn phòng', b='B: W nhờ U bao nhiêu', z='toàn số 0: U không nhờ W', d='D: các thanh còn lại với nhau',
-        good='nan dọc theo căn phòng', bad='nan dọc theo (1; 0)', start='trước', after='sau một nhịp',
+        good='nan theo căn phòng', bad='nan theo (1; 0)', start='trước', after='sau một nhịp',
         road=[('Các thanh', 'của phòng lên trước'), ('Số 0', 'U không nhờ ai'), ('B', 'các thanh khác nhờ U'), ('Nan mành', 'D, toán tử thương'),
               ('Thể tích', 'det A nhân det D'), ('Hai thừa số', 'trị riêng từng phần')],
-        titles=['Mặt phẳng với đường thẳng dọc theo (1; 1): thanh u đi đến 3u trên đường ấy, thanh w đi đến u + w ở bên cạnh',
+        titles=['Mặt phẳng với đường thẳng theo (1; 1): thanh u sang 3u trên đường ấy, thanh w sang u + w ở bên cạnh',
                 'Ba vòng tròn e1, e2, e3 với mũi tên cho biết ai nhờ ai, bên cạnh là tấm biển có các hàng 6 4 5, 0 1 2, 0 0 3',
                 'Hình vuông bị một chữ thập chia bốn: A ở trên bên trái, B ở trên bên phải, số 0 ở dưới bên trái, D ở dưới bên phải',
-                'Hai mặt phẳng với các thanh trước và sau một nhịp: bên trái có hai đường ở lại, bên phải chỉ có đường dọc theo (1; 0)',
+                'Hai mặt phẳng với các thanh trước và sau một nhịp: bên trái có hai đường ở lại, bên phải chỉ có đường theo (1; 0)',
                 'Hai mặt phẳng, một có nan nghiêng, một có nan nằm ngang, mỗi mặt có hai vết phấn trước và sau một nhịp',
                 'Sáu ô: các thanh, số 0, B, nan mành, thể tích, hai thừa số']),
 }
