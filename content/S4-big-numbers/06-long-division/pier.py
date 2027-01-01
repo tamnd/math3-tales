@@ -2,12 +2,12 @@
 
 WRITTEN DIVISION. steps(n, d) calculates each round. written() draws it stroke by stroke, so a picture can stop in the middle of a division.
 English: the divisor at the left of the bracket, the quotient above, and each product is written.
-If nobody gets one, there is no product: the next digit comes down at once.
+If nobody gets one, nothing is taken away: the rest stands once more in a new line, and the next digit comes down beside it.
 Vietnamese: the divisor at the right of a line, the quotient under it, and only the rests are written.
 """
 import kit
 from landing import BOATS, CREAM, DARK, boat
-from lighthouse import LEAF, TIN, _at, mint, tin
+from lighthouse import LEAF, NIGHT, TIN, _at, mint, tin
 
 INK = '#2b2b2b'
 STROKES = 'qprd'                                     # one round: the digit of the quotient, the product, the rest, the next digit that comes down
@@ -50,11 +50,11 @@ def written(s, lang, n, d, x, y, stop=None, cell=32, size=36, colour=LEAF, boxes
     if vi:
         edge = end + cell * .3
         s.line(edge, y - size, edge, y + high * 1.25, INK, 2.6)
-        s.line(edge, y + size * .3, edge + cell * max(len(str(d)), len(rounds)) + cell * .7, y + size * .3, INK, 2.6)
+        s.line(edge, y + size * .3, edge + cell * max(len(str(d)), len(rounds)) + cell * .45, y + size * .3, INK, 2.6)
         for i, words in enumerate(str(d)):
             s.text(round(edge + cell * (i + .85), 1), y, words, INK, size=size, bold=True)
         place = lambda i: (edge + cell * (i + .85), y + high * 1.12)           # noqa: E731
-        right = edge + cell * (max(len(str(d)), len(rounds)) + .7)
+        right = edge + cell * (max(len(str(d)), len(rounds)) + .45)
     else:
         for i, words in enumerate(str(d)):
             s.text(round(x + cell * (i + .5), 1), y, words, INK, size=size, bold=True)
@@ -72,7 +72,11 @@ def written(s, lang, n, d, x, y, stop=None, cell=32, size=36, colour=LEAF, boxes
                 s.rect(round(a - cell * .42, 1), round(b - size * .84, 1), round(cell * .84, 1), round(size * 1.02, 1), '#fff', '#c2410c', 2.6, r=4)
             else:
                 s.text(round(place(i)[0], 1), round(place(i)[1], 1), q, INK, size=size, bold=True)
-        if i and not q and not vi:                       # nobody gets one: 0 on top, and the next digit comes down on the same line
+        if i and not q and not vi:                       # nobody gets one: 0 on top, no product
+            if seen(i, 'r') and i + 1 < len(rounds):
+                line += high
+                row(c, line, rest)
+                at['r', i] = (col(c), line)
             if seen(i, 'd') and i + 1 < len(rounds):
                 digit(c + 1, line, digits[c + 1], colour)
                 at['d', i] = (col(c + 1), line)
@@ -100,6 +104,26 @@ def captain(name, x, y, k=1.0, look=1, arm=None):
     hair = dict(red='#8d8a86', blue='#26211f', yellow='#7b4b2a', white='#d9b25a', purple='#a8492e', pink='#3a2418')[name]
     coat = '#eef1f2' if name == 'white' else BOATS[name]
     return kit.person(('officer', dict(coat=coat, hair=hair, h=122)), x, y, k, look, arm)
+
+
+def sitting(name, x, y, k=1.0, look=1, arm=None):
+    """A captain who sits on a full tin. (x, y) is the middle of the lower edge of the tin; the tin is 1.1 times k."""
+    hair, coat = dict(red='#8d8a86', yellow='#7b4b2a', pink='#3a2418')[name], BOATS[name]
+    who = kit.person(('officer', dict(coat=coat, hair=hair, h=101)), 0, -39, 1, 1, arm)
+    legs = ''.join(f'<path d="M{a} -57 H{a + 29} L{a + 31} -5" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
+                   for a in (-3, 5) for c, w in (('#fff', 12), ('#3b3a36', 9)))
+    feet = ''.join(f'<path d="M{a} -4 h9" stroke="#26211f" stroke-width="8" stroke-linecap="round"/>' for a in (28, 36))
+    return f'<g transform="translate({x} {y}) scale({k * look} {k})">{who}{tin(0, 0, 1.1)}{legs}{feet}</g>'
+
+
+def stars(s, low, n=30):
+    """A night sky of our own down to the line low: each star stands in a field of its own, a little beside the middle, so no rows are seen."""
+    s.rect(0, 0, s.w, low, NIGHT)
+    columns = 10
+    for i in range(n):
+        row, column = divmod(i, columns)
+        a, b = (i * 37 + 11 * row * row) % 53 / 53, (i * 29 + 17 * column) % 47 / 47
+        s.dot(round(s.w / columns * (column + .12 + .76 * a), 1), round(low * columns / n * (row + .12 + .76 * b), 1), '#fdf3d0', (1.5, 2.1, 1.8, 2.7)[(i * 7 + row) % 4])
 
 
 def open_tin(x, y, k=1.0):
@@ -142,9 +166,9 @@ def ship(number, x, y, k=1.0, label=False):
             f'<path d="M-40 3 H40" stroke="#fff" stroke-width="2.5" opacity=".65"/></g>')
 
 
-def bag(x, y, k=1.0, note=None):
+def bag(x, y, k=1.0, note=None, shut=False):
     """The bag of a captain, 400 x 230 times k, (x, y) is the middle of its lower edge. Three pockets: a tin, nothing, two singles.
-    note: what stands on the piece of paper in the middle pocket."""
+    note: what stands on the piece of paper in the middle pocket. shut: a flap with a buckle covers the pockets."""
     g = ('<path d="M-150 -196 Q-150 -262 0 -262 Q150 -262 150 -196" fill="none" stroke="#6b4423" stroke-width="14"/>'
             '<rect x="-200" y="-206" width="400" height="206" rx="22" fill="#a9744a" stroke="#5b3a1e" stroke-width="3"/>'
             '<path d="M-188 -194 H188" stroke="#e0b98c" stroke-width="2.4" stroke-dasharray="9 7"/>')
@@ -158,4 +182,8 @@ def bag(x, y, k=1.0, note=None):
     for i in (-1, 0, 1):
         g += (f'<path d="M{128 * i - 56} -94 Q{128 * i} -78 {128 * i + 56} -94 V-25 Q{128 * i + 56} -16 {128 * i + 47} -16 '
               f'H{128 * i - 47} Q{128 * i - 56} -16 {128 * i - 56} -25 Z" fill="#c98f5e" stroke="#5b3a1e" stroke-width="2.4"/>')
+    if shut:
+        g += ('<path d="M-204 -196 Q-204 -210 -190 -210 H190 Q204 -210 204 -196 V-60 Q204 -36 180 -36 H-180 Q-204 -36 -204 -60 Z" fill="#b57f52" stroke="#5b3a1e" stroke-width="3"/>'
+              '<path d="M-190 -64 Q-190 -50 -176 -50 H176 Q190 -50 190 -64" fill="none" stroke="#e0b98c" stroke-width="2.4" stroke-dasharray="9 7"/>'
+              '<rect x="-26" y="-64" width="52" height="46" rx="7" fill="#d9a41c" stroke="#5b3a1e" stroke-width="3"/><path d="M-8 -42 H8" stroke="#5b3a1e" stroke-width="5"/>')
     return _at(x, y, k, g)

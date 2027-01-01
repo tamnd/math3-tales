@@ -8,7 +8,7 @@ from lighthouse import guest, mint, opened, packs, quay, roll, tin
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from pier import captain, open_tin  # noqa: E402
+from pier import captain, open_tin, sitting, stars  # noqa: E402
 
 TINS, ROLLS, MINTS, SIX = 9, 3, 6, tuple(BOATS)
 assert len(SIX) == 6 and 100 * TINS + 10 * ROLLS + MINTS == 936
@@ -19,10 +19,10 @@ assert (each_tin, left_tins, each_roll, left_rolls, each_mint, left_mints) == (1
 
 TEXT = {
     'en': dict(all='Nine tins, three rolls and six single peppermints on the quay, with six boats behind them and the harbour master beside them', inside='An opened tin with ten rolls in it, and an opened roll with ten peppermints in it',
-               stuck='Six boats with one peppermint before each of them, and Oliver holds three rolls', three='Three captains at the left and three at the right look at three tins', rolls='Three empty tins with ten rolls before each of them, and three more rolls beside them',
+               stuck='Six boats with one peppermint before each of them, and Oliver holds three rolls', three='Six captains and three tins; the yellow captain sits on one of the tins', rolls='Three empty tins with ten rolls before each of them, and three more rolls beside them',
                share='The red boat, and before it one tin, five rolls and six single peppermints', night='Six boats far out on the water in the evening; the harbour master stands beside three empty tins', home='Three empty plates; below them four cards with 100, three with 10 and five with 1; in a box beside them ten cards with 10 and ten with 1'),
     'vi': dict(all='Chín hộp kẹo, ba thỏi kẹo và sáu viên kẹo lẻ trên bến; phía sau là sáu chiếc thuyền, bên cạnh là bà trưởng bến', inside='Một hộp đã mở, bên trong có mười thỏi, và một thỏi đã mở, bên trong có mười viên',
-               stuck='Sáu chiếc thuyền, trước mỗi chiếc có một viên kẹo; Oliver ôm ba thỏi kẹo', three='Ba thuyền trưởng bên trái và ba thuyền trưởng bên phải nhìn ba hộp kẹo', rolls='Ba hộp rỗng, trước mỗi hộp có mười thỏi kẹo, bên cạnh còn ba thỏi nữa',
+               stuck='Sáu chiếc thuyền, trước mỗi chiếc có một viên kẹo; Oliver ôm ba thỏi kẹo', three='Sáu thuyền trưởng và ba hộp kẹo; ông thuyền trưởng áo vàng ngồi lên một hộp', rolls='Ba hộp rỗng, trước mỗi hộp có mười thỏi kẹo, bên cạnh còn ba thỏi nữa',
                share='Chiếc thuyền đỏ, phía trước có một hộp, năm thỏi và sáu viên kẹo', night='Buổi tối, sáu chiếc thuyền ở ngoài khơi; bà trưởng bến đứng cạnh ba hộp rỗng', home='Ba cái đĩa trống; bên dưới có bốn thẻ 100, ba thẻ 10 và năm thẻ 1; trong khay bên cạnh có mười thẻ 10 và mười thẻ 1'),
 }
 CARDS = {100: ('#bcd9e6', 62), 10: ('#cfe6c6', 50), 1: ('#fff3c9', 38)}
@@ -72,9 +72,10 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     quay(s, 190, door_at=None)
     for i, name in enumerate(SIX):
-        s.add(captain(name, (62, 138, 214, 486, 562, 638)[i], 372 - 14 * (i % 2), 1.35, 1 if i < 3 else -1, -40))
-    for i in range(left_tins):
-        s.add(tin((306, 394, 350)[i], (364, 364, 298)[i], 1.1))
+        x, y, look = (56, 138, 246, 488, 566, 644)[i], 372 - 14 * (i % 2), 1 if i < 3 else -1
+        s.add(sitting(name, x, y + 8, 1.35, look, -30) if name == 'yellow' else captain(name, x, y, 1.35, look, -40))
+    for i in range(left_tins - 1):                       # the third one is under the yellow captain
+        s.add(tin((376, 376)[i], (380, 308)[i], 1.3))
     s.save('04', lang, t['three'])
 
     # 5: thirty-three rolls
@@ -103,6 +104,7 @@ def draw(lang, t, num):
     # 7: in the evening
     s = Sheet(700, 400)
     quay(s, 226, night=True, door_at=None)
+    stars(s, 163)
     for i, name in enumerate(SIX):
         x = 74 + 110 * i
         s.add(boat(name, x, 182 + 14 * (i % 2), 0, .5), foam(x, 180 + 14 * (i % 2), 26))

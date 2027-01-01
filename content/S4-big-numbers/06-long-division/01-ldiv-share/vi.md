@@ -5,7 +5,7 @@ quote: "Sáng nay trong bụng đứa nào cũng có một trăm viên. Giờ g�
 by: "Ba hộp kẹo trên bến"
 ---
 
-Tối nay sáu chiếc thuyền ra khơi, mà sóng thì to. Khi sóng làm đầu óc quay cuồng, ngậm một viên kẹo bạc hà sẽ dễ chịu hơn. Vì thế bà Sorrel, trưởng bến thuyền, bày hết số kẹo của bà ra bến. Thuyền nào cũng phải được số kẹo như nhau.
+Tối nay sáu chiếc thuyền ra khơi, mà sóng thì to. Ai say sóng, ngậm một viên kẹo bạc hà là thấy dễ chịu hơn. Vì thế bà Sorrel, trưởng bến thuyền, bày hết số kẹo của bà ra bến. Thuyền nào cũng phải được số kẹo như nhau.
 
 ![Có những gì đang chờ sáu chiếc thuyền?](figs/01-vi.svg)
 
@@ -15,11 +15,11 @@ Một hộp có bao nhiêu viên kẹo? Muốn biết thì phải nhìn vào bê
 
 Một thỏi có mười viên. Một hộp có mười thỏi, tức là một trăm viên. Vậy chín hộp, ba thỏi và sáu viên lẻ là 936 viên kẹo.
 
-Oliver bắt đầu từ những viên lẻ. Sáu viên, sáu thuyền, mỗi thuyền một viên: trôi chảy lắm. Rồi cậu ôm ba thỏi kẹo lên. Cậu đi dọc bến, từ thuyền đầu đến thuyền cuối. Cậu đi ngược trở lại. Trên tay cậu vẫn còn nguyên ba thỏi.
+Oliver bắt đầu từ những viên lẻ. Sáu viên, sáu thuyền, mỗi thuyền một viên: trót lọt. Rồi cậu ôm ba thỏi kẹo lên. Cậu đi dọc bến, từ thuyền đầu đến thuyền cuối. Cậu đi ngược trở lại. Trên tay cậu vẫn còn nguyên ba thỏi.
 
 ![Đặt ba thỏi này xuống đâu bây giờ?](figs/03-vi.svg)
 
-"Mình thử bắt đầu từ đầu kia đi," Alice nói. Cô bé nhặt mấy viên lẻ về chỗ cũ rồi chia hộp trước. Một hộp cho thuyền đỏ, một hộp cho thuyền xanh, mỗi thuyền một hộp. Thế là thuyền nào cũng có một trăm viên rồi. Nhưng muốn mỗi thuyền thêm một trăm nữa thì thiếu hộp.
+"Mình làm ngược lại đi, chia cái to trước," Alice nói. Cô bé nhặt mấy viên lẻ về chỗ cũ rồi chia hộp trước. Một hộp cho thuyền đỏ, một hộp cho thuyền xanh, mỗi thuyền một hộp. Thế là thuyền nào cũng có một trăm viên rồi. Nhưng muốn mỗi thuyền thêm một trăm nữa thì thiếu hộp.
 
 Các thuyền trưởng bê hộp của mình lên thuyền rồi quay lại. Trên bến còn ba hộp.
 
@@ -27,7 +27,7 @@ Các thuyền trưởng bê hộp của mình lên thuyền rồi quay lại. Tr
 
 Một người đòi rút thăm. Một người bảo cứ đợi, thứ Năm sẽ có thêm hộp. Người thứ ba ngồi luôn lên một hộp cho chắc ăn.
 
-Alice mời ông ấy đứng dậy, rồi mở nắp hộp. Giờ chẳng ai cần cả một hộp nguyên nữa. Mười thỏi kẹo chui ra, hộp thứ hai thêm mười thỏi, hộp cuối cùng lại mười thỏi. Mà ba thỏi lúc đầu vẫn đang nằm đợi ở đây.
+Alice mời ông ấy đứng dậy. Ba hộp đóng kín thì không đủ chia cho sáu thuyền. Thế là cô bé mở nắp. Mười thỏi kẹo chui ra, hộp thứ hai thêm mười thỏi, hộp cuối cùng lại mười thỏi. Mà ba thỏi lúc đầu vẫn đang nằm đợi ở đây.
 
 ![Bây giờ có mấy thỏi? Mỗi thuyền được mấy thỏi?](figs/05-vi.svg)
 
@@ -53,15 +53,15 @@ Chín trăm ba mươi sáu chia cho sáu bằng một trăm năm mươi sáu.
 | Gộp vào rồi chia phần.
 :::
 
-Oliver bắt đầu từ những viên lẻ cũng đâu có sai. Làm thế vẫn ra, nhưng mở hộp thì lại có thêm thỏi, mở thỏi thì lại có thêm viên, và lần nào cậu cũng phải đi thêm một vòng quanh bến. Còn nếu chia hộp trước, phần còn lại sẽ dồn xuống những thứ nhỏ hơn, mà những thứ ấy thì vẫn đang đợi.
+Oliver bắt đầu từ những viên lẻ cũng đâu có sai. Làm thế vẫn ra, nhưng mở hộp thì lại có thêm thỏi, mở thỏi thì lại có thêm viên, và lần nào cậu cũng phải đi thêm một vòng quanh bến. Còn nếu chia hộp trước thì hộp thừa mở ra thành thỏi, thỏi thừa mở ra thành viên. Thỏi với viên lúc đầu vẫn đang nằm đợi, thế là chia luôn một thể.
 
-Trời tối, thuyền ra khơi. Bến lặng đến mức nghe được tiếng giấy kẹo sột soạt ngoài xa, ở sáu chỗ khác nhau. Bà Sorrel ghé mắt nhìn vào từng hộp, hết hộp này đến hộp khác. Bà biết thừa là hộp rỗng. Nhưng cứ nhìn cho chắc.
+Trời tối, thuyền ra khơi. Bến lặng đến mức nghe được tiếng giấy kẹo sột soạt ngoài xa, ở sáu chỗ khác nhau. Bà Sorrel ghé mắt nhìn vào cả ba hộp. Bà biết thừa là hộp rỗng. Nhưng cứ nhìn cho chắc.
 
 ![Ai đang bóc kẹo sột soạt ngoài kia?](figs/07-vi.svg)
 
 ## Đến lượt em
 
-Em cần giấy, kéo, bút chì và ba cái đĩa. Cắt bốn thẻ 100, mười ba thẻ 10 và mười lăm thẻ 1. Nếu còn giữ bộ thẻ của phòng kẹo bạc hà thì em lấy ra dùng.
+Em cần giấy, kéo, bút chì và ba cái đĩa. Cắt bốn thẻ 100, mười ba thẻ 10 và mười lăm thẻ 1. Nếu em còn giữ bộ thẻ như thế từ một truyện trước thì lấy ra dùng.
 
 ![Chia 435 vào ba cái đĩa. Em chia thẻ nào trước?](figs/08-vi.svg)
 
@@ -75,21 +75,21 @@ Mỗi đĩa được bao nhiêu? Ba đĩa có bằng nhau không?
 
 > Chia thứ to nhất trước. Phần không đủ chia thì mở ra, mỗi cái thành mười cái nhỏ hơn, rồi gộp với những cái nhỏ đang có sẵn mà chia tiếp.
 
-936 : 6 = 156. Số đem chia, 936, gọi là **số bị chia**. Số thuyền, 6, là **số chia**. Số kẹo mỗi thuyền được, 156, là **thương**.
+936 : 6 = 156. Cả ba số đều có tên. 936 là số đem chia, gọi là **số bị chia**. 6 là số thuyền, gọi là **số chia**. Còn 156, số kẹo mỗi thuyền được, gọi là **thương**.
 
 ## Thử nghĩ xem
 
 1. Có ba hộp được mở. Còn có mấy thỏi được mở?
-2. Thuyền trưởng thuyền xanh đưa cho thuyền trưởng thuyền đỏ một thỏi, đổi lấy mười viên lẻ. Bây giờ ai nhiều kẹo hơn? Vì sao em biết?
+2. Thuyền trưởng thuyền đỏ bóc một trong năm thỏi của mình. Giờ ông có mười sáu viên lẻ. Ông có nhiều kẹo hơn thuyền trưởng thuyền xanh không? Vì sao em biết?
 3. Giả sử chỉ có năm chiếc thuyền ra khơi, vẫn chia 936 viên kẹo này. Cuối cùng còn lại gì? Cái còn lại ấy có mở ra được nữa không?
 
 ::: {.answers}
-**Trả lời.** Trên bến có chín hộp, ba thỏi và sáu viên lẻ. Ba hộp nguyên không đủ chia cho sáu thuyền trưởng nên phải mở ra, và có 33 thỏi. Phần của mỗi thuyền là một hộp, năm thỏi và sáu viên: 156 viên. Khi chia 435 vào ba đĩa, mỗi đĩa được một trăm, bốn chục và năm đơn vị, tức là 145. Em phải mở một thẻ 100 và một thẻ 10. 1. Ba thỏi, được ba mươi viên. 2. Hai người vẫn có nhiều như trước, vì một thỏi cũng là mười viên. 3. Mỗi thuyền được một hộp, còn bốn hộp phải mở. Thêm ba thỏi có sẵn là 43 thỏi, mỗi thuyền tám thỏi, mở ba thỏi còn lại. Lúc này có 36 viên, mỗi thuyền bảy viên, còn một viên. Trong một viên kẹo chẳng có gì nhỏ hơn để lấy ra nữa. Viên ấy nằm lại trên bến. Một truyện sau sẽ cho em biết tên gọi của nó.
+**Trả lời.** Trên bến có chín hộp, ba thỏi và sáu viên lẻ. Oliver chẳng đặt được ba thỏi kẹo xuống đâu cả, vì sáu thuyền phải được như nhau. Ba hộp nguyên không đủ chia cho sáu thuyền trưởng nên phải mở ra, và có 33 thỏi. Phần của mỗi thuyền là một hộp, năm thỏi và sáu viên: 156 viên. Tiếng sột soạt ngoài khơi là các thủy thủ đang bóc kẹo. Khi chia 435 vào ba đĩa, mỗi đĩa được một trăm, bốn chục và năm đơn vị, tức là 145. Em phải mở một thẻ 100 và một thẻ 10. 1. Ba thỏi, được ba mươi viên. 2. Không, hai người đều có 156 viên. Ông bớt đi một thỏi và thêm mười viên lẻ, mà một thỏi cũng là mười viên. 3. Mỗi thuyền được một hộp, còn bốn hộp phải mở. Thêm ba thỏi có sẵn là 43 thỏi, mỗi thuyền tám thỏi, mở ba thỏi còn lại. Lúc này có 36 viên, mỗi thuyền bảy viên, còn một viên. Trong một viên kẹo chẳng có gì nhỏ hơn để lấy ra nữa. Viên ấy nằm lại trên bến. Một truyện sau sẽ cho em biết tên gọi của nó.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Chia viết cũng làm đúng như Alice: chia hàng trăm trước, rồi hàng chục, rồi hàng đơn vị. Phần còn lại ở một hàng được đổi thành mười cái ở hàng nhỏ hơn kế tiếp. Truyện sau sẽ viết việc này ra giấy. Nếu bé đã tự tay chia thẻ thì mỗi dòng trên giấy đều ứng với một việc bé đã làm.
+**Ý chính.** Khi đặt tính chia trên giấy, ta cũng làm đúng như Alice: chia hàng trăm trước, rồi hàng chục, rồi hàng đơn vị. Phần còn lại ở một hàng được đổi thành mười cái ở hàng nhỏ hơn kế tiếp. Ở truyện sau, Alice sẽ viết việc này ra giấy. Nếu bé đã tự tay chia thẻ thì mỗi dòng trên giấy đều ứng với một việc bé đã làm.
 
 **Khi bé nhầm.** Bé có thể đổi thẻ 100 còn lại, chia mười thẻ 10 vừa đổi, mà quên ba thẻ 10 có sẵn từ đầu. Đừng nói ra. Hãy hỏi: "Trước mặt con còn những gì?" Nếu bé muốn chia thẻ 1 trước, cứ để bé làm. Cùng bé đếm xem phải đi mấy vòng quanh ba cái đĩa, rồi thử lại từ thẻ 100.
 
@@ -97,6 +97,6 @@ Mỗi đĩa được bao nhiêu? Ba đĩa có bằng nhau không?
 
 ## Ghi chú lịch sử
 
-**Mười người mà thiếu bánh.** Ở Ai Cập có một cuộn giấy cói rất cổ, ghi toàn bài toán. Mở đầu là chuyện bánh mì: chia 1, 2, 6, 7, 8 hoặc 9 ổ bánh cho 10 người thì làm thế nào? Lần nào cũng thiếu, không đủ mỗi người một ổ nguyên. Vậy phải cắt bánh ra, mà phần ai cũng phải bằng nhau. Người chép cuộn giấy ấy tên là Ahmes. Các nhà sử học gọi nó là giấy cói Rhind.
+**Mười người mà thiếu bánh.** Hơn ba nghìn năm trước, ở Ai Cập, một người tên là Ahmes viết một cuộn giấy cói dài sáu mét. Ông kể rằng mình chép lại từ một cuộn cổ hơn. Đầu cuộn là mấy bảng phân số, rồi mới đến các bài toán. Sáu bài đầu tiên là chuyện bánh mì: chia 1, 2, 6, 7, 8 hoặc 9 ổ bánh cho 10 người thì làm thế nào? Lần nào cũng thiếu, không đủ mỗi người một ổ nguyên. Vậy phải cắt bánh ra, mà phần ai cũng phải bằng nhau. Các nhà sử học gọi cuộn giấy này là giấy cói Rhind.
 
-*Nguồn: MacTutor History of Mathematics, "An overview of Egyptian mathematics", mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: MacTutor History of Mathematics, "An overview of Egyptian mathematics" và "Ahmes", mở ngày 1 tháng 1 năm 2027.*
