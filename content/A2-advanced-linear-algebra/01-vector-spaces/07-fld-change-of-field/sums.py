@@ -25,10 +25,10 @@ def run(m, v):
     return tuple(sum(a * x for a, x in zip(row, v, strict=True)) for row in m)
 
 
-def four(a, b):
+def four(a, b, ww=(1, 1)):
     """The product in the field with four members: (c, d) is c + dw, and w w = w + 1, on the clock with two hours."""
     c, d, e, f = *a, *b
-    return (c * e + d * f) % 2, (c * f + d * e + d * f) % 2
+    return (c * e + d * f * ww[0]) % 2, (c * f + d * e + d * f * ww[1]) % 2
 
 
 def tower(a, b):
@@ -65,7 +65,10 @@ if __name__ == '__main__':
     w = (0, 1)
     assert four(w, w) == (1, 1) and four(w, (1, 1)) == (1, 0)
     assert all(any(four(a, b) == (1, 0) for b in members) for a in members if any(a))
-    # sizes
+    # each other choice of w w gives a product 0 of two members that are not 0
+    assert four(w, w, (0, 0)) == four(w, (1, 1), w) == four((1, 1), (1, 1), (1, 0)) == (0, 0)
+    assert all(any(four(a, b)) for a in members for b in members if any(a) and any(b))
+    # dimensions
     powers = {p**n for p in (2, 3, 5, 7) for n in range(1, 5)}
     assert [q for q in range(2, 11) if q not in powers] == [6, 10]
     assert 8 not in {4**n for n in range(1, 5)}

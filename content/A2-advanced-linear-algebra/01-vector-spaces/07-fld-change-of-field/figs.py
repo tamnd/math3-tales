@@ -10,7 +10,7 @@ DAY = ('nell', dict(coat='#d9a86c', hair='#3a2d26'))
 NIGHT = ('magnus', dict(h=140, coat='#3d4a7a', hair='#8d8a86'))
 TEXT = {
     'en': dict(
-        night='night shift', day='day shift', right='right', up='up', one='with the jar 1', turn='times i', mirror='mirror', size='size {}', products='products',
+        night='night shift', day='day shift', right='right', up='up', one=('the whole plane', 'only one line'), turn='times i', mirror='mirror', size='dimension {}', products='products',
         road=[('Two cards', 'a 1 and a 2'), ('One jar or two', 'who may use i?'), ('Times 1 + i', 'one entry or four'),
               ('The mirror', 'for the day only'), ('The tower', 'jars times jars'), ('Finite fields', '4 yes, 6 no')],
         titles=['A door with one nail. On the left a woman of the day shift with a card 2, on the right a man of the night shift with a card 1. Between them a basket with the jars 1 and i, and Forsolk on his stool',
@@ -22,7 +22,7 @@ TEXT = {
                 'Four dots, 0, 1, w and w + 1. Arrows lead from 1 to w, to w + 1 and back to 1',
                 'Six steps: two cards, one jar or two, times 1 + i, the mirror, the tower, finite fields']),
     'vi': dict(
-        night='ca đêm', day='ca ngày', right='sang phải', up='lên trên', one='chỉ với lọ 1', turn='nhân với i', mirror='soi gương', size='số chiều {}', products='các tích',
+        night='ca đêm', day='ca ngày', right='sang phải', up='lên trên', one=('cả mặt phẳng', 'chỉ một đường thẳng'), turn='nhân với i', mirror='soi gương', size='số chiều {}', products='các tích',
         road=[('Hai tấm thẻ', 'số 1 và số 2'), ('Một lọ hay hai', 'ai được dùng i?'), ('Nhân với 1 + i', 'một số hay bốn số'),
               ('Tấm gương', 'chỉ cho ca ngày'), ('Tòa tháp', 'lọ nhân với lọ'), ('Trường hữu hạn', '4 thì có, 6 thì không')],
         titles=['Cánh cửa có một cây đinh. Bên trái là một người ca ngày cầm thẻ số 2, bên phải là một người ca đêm cầm thẻ số 1. Ở giữa là cái giỏ đựng lọ 1 và lọ i, và ông Forsolk ngồi trên ghế đẩu',
@@ -108,13 +108,13 @@ def reach(t, num):
         s.text(p(1, 0)[0], 214, '1', bold=True)
         s.dot(*p(*Z), BLUE, 8)
         s.text(p(*Z)[0] + 2, p(*Z)[1] - 14, '3 + 2i', BLUE, bold=True)
-        s.text(x0 + 128, 272, t['one'])
+        s.text(x0 + 128, 272, t['one'][0 if all_of_it else 1])
     return s
 
 
 def square(t, num):
     s = Sheet(700, 330)
-    p = s.plane(350, 284, 110, (-2, 2), (0, 2), names=('', ''), num=num)
+    p = s.plane(350, 284, 110, (-2, 2), (0, 2), names=('', ''), numbers=False)
     unit = [(0, 0), (1, 0), (1, 1), (0, 1)]
     new = [times(FACTOR, v) for v in unit]
     s.poly([p(*v) for v in new], BLUE, BLUE, 2.5, .3)
@@ -126,8 +126,10 @@ def square(t, num):
         s.dot(*p(*v), BLUE, 7)
         s.text(p(*v)[0] + dx, p(*v)[1] + dy, name, BLUE, at=at, size=18, bold=True)
     s.dot(*p(0, 1), ORANGE, 7)
-    s.text(p(0, 1)[0] - 12, p(0, 1)[1] + 6, 'i', ORANGE, at='end', size=18, bold=True)
+    s.text(p(0, 1)[0] - 14, p(0, 1)[1] + 6, 'i', ORANGE, at='end', size=18, bold=True)
     s.dot(*p(1, 0), ORANGE, 7)
+    s.text(p(1, 0)[0], p(1, 0)[1] + 26, '1', ORANGE, size=18, bold=True)
+    s.text(p(0, 0)[0], p(0, 0)[1] + 26, '0', size=18, bold=True)
     return s
 
 
