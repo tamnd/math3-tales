@@ -27,7 +27,7 @@ When the table is full, try this. Six cups, four at a time. Turn the cups $1,2,3
 
 ### Second experiment: the bag that knows
 
-This one needs a kitchen: a paper bag, seven white beans and ten dark ones, or two kinds of raw pasta that feel alike. Put the seven white beans and six of the dark ones into the bag. The other four dark ones stay beside it in a saucer. Nobody looks into the bag.
+This one needs a kitchen: a paper bag, eight white beans and ten dark ones, or two kinds of raw pasta that feel alike. Put seven white beans and six dark ones into the bag. The other beans, one white and four dark, stay beside it in a saucer. Nobody looks into the bag.
 
 In each move take out two beans without looking.
 
@@ -36,7 +36,7 @@ In each move take out two beans without looking.
 
 ![Figure 2. The three kinds of draws, and what goes back into the bag.](figs/02-en.svg)
 
-Each time there is one bean less in the bag, so after twelve moves a single one is left. Before you begin, write down what you think about its colour: "surely white", "surely dark", or "that depends on how I draw". Then play it three times. After that put one more white bean in, so that there are eight, and write down a new guess.
+Each time there is one bean less in the bag, so after twelve moves a single one is left. Before you begin, write down what you think about its colour: "surely white", "surely dark", or "that depends on how I draw". Then play it three times. After that begin again with all eight white beans and six dark ones, and write down a new guess.
 
 If the last bean surprises you, do not count the dark ones. Go through the three kinds of draws, and ask what each of them does to the number of white ones.
 
@@ -63,7 +63,7 @@ There is a way to know the answer before the first lever is pulled, and a way to
 7. In the box with the fifteen tiles $14$ and $15$ have changed places again, and the gap is at home. But this time the tiles $3$ and $8$ are so worn that one can read nothing on them, and they look alike. Can the box be brought in order so that nobody sees a fault?
 8. Nine cups stand in a square (Figure 5), all upside down but the one in the middle. In each move one turns a whole row or a whole column. Can all nine lie upside down in the end?
 
-![Figure 4. Three coins at the start, and the two goals.](figs/04-en.svg)
+![Figure 4. Three coins at the start, one possible move, and the two goals. In the move the two coins leave the dashed rings and go to the two other corners of the large square.](figs/04-en.svg)
 
 ![Figure 5. Nine cups. Only the one in the middle stands upright. A move turns three cups in a row or three in a column.](figs/05-en.svg)
 
@@ -77,12 +77,12 @@ There is a way to know the answer before the first lever is pulled, and a way to
 5. It is $1$. The numbers $10$, $100$, $1000$ and so on are each larger by $1$ than a multiple of $9$. So a number and the sum of its digits leave the same remainder by $9$, and the remainder stays at each step. The digits from $0$ to $9$ add up to $45$, and from $00$ to $99$ each digit stands $20$ times, ten times in front and ten times behind. So the first sum is $20\cdot45+1=901$, with the $1$ from the number $100$. Then come $10$ and $1$.
 6. Goal A yes, goal B no. Of the two coins that one takes, each leaves a row and a column, and exactly these rows and columns get a coin back. So the number of coins in each row and in each column stays. At the start it is $1$ everywhere, and so it is in goal A. Two moves are enough: the coins at the top left and in the middle go to the two other corners of their small square, and then the one that is now on the left in the middle row goes together with the one at the bottom right. In goal B two coins lie in the first row, and the second row is empty.
 7. Yes. One lets the two worn tiles change places as well, and nobody sees it. Then there are two swaps to be made and not one, and the number of wrong pairs is even at the start. That every such box can be brought in order we have taken on trust in tale 2.5. An invariant counts only what one can tell apart.
-8. No. The number of upright cups in the whole square does not help, since a row can change it from odd to even. Look only at the four cups at the top left, a small square with the middle cup in one corner. Each row and each column has either two of these four cups or none. So their number of upright cups changes by $-2$, $0$ or $2$. It begins with $1$ and stays odd, but at the goal it would be $0$.
+8. No. The number of upright cups in the whole square does not help, since a row can change it from odd to even. So look for a group of cups of which each row and each column holds an even number. The smallest such group has two rows and two columns. Take the four cups at the top left, a small square with the middle cup in one corner. Each row and each column has either two of these four cups or none. So their number of upright cups changes by $-2$, $0$ or $2$. It begins with $1$ and stays odd, but at the goal it would be $0$.
 :::
 
 ### What the three experiments show
 
-**The cups.** These are the fewest moves with which all cups come to stand.
+**The cups.** These are the fewest moves with which all cups come to stand. A small program has tried all moves, and it found no shorter way.
 
 | Cups | Two at a time | Three at a time | Four at a time |
 |---:|---|---|---|
@@ -98,7 +98,7 @@ There is a way to know the answer before the first lever is pulled, and a way to
 
 So with two moves one can turn any two cups one likes, if there is at least one cup more on the table than one turns at a time. An even number of cups can be done in couples. If the number of cups is odd and one turns an odd number at a time, one makes one ordinary move, and the rest is even. This is a way for all sizes, though seldom the shortest one.
 
-**The bag.** With seven white beans the last one is always white, with eight it is always dark. Two white ones go out, or the white ones stay as many as they are. So the number of white beans falls by $2$ or not at all. Seven is odd and stays odd, so a last bean cannot be dark, for then there would be $0$ white ones. Eight is even, so the last one cannot be white. Chance decides which way the game goes, and it has no say about the end. The till of tale 2.4 would understand this at once: write $1$ for dark and $-1$ for white, and each draw puts the product of the two back into the bag.
+**The bag.** With seven white beans the last one is always white, with eight it is always dark. Two white ones go out, or the white ones stay as many as they are. So the number of white beans falls by $2$ or not at all. Seven is odd and stays odd, so a last bean cannot be dark, for then there would be $0$ white ones. Eight is even, so the last one cannot be white. Chance decides which beans come out, but it does not decide the colour of the last one. The till of tale 2.4 would understand this at once: write $1$ for dark and $-1$ for white, and each draw puts the product of the two back into the bag.
 
 **The wishes.** Count the lit lamps of each colour. A wish can be had if yellow is of another kind than red and also of another kind than blue, as at the start with $4$, $3$ and $4$. The levers are found from left to right.
 
@@ -109,7 +109,7 @@ So with two moves one can turn any two cups one likes, if there is at least one 
 | C: $1$, $2$, $11$ and $12$ | $1,2,1$ | yes | $3,5,8$ |
 | D: only the red ones | $4,0,0$ | no | |
 
-Wish D looks as if the painted lamps had asked for it themselves. But $4$, $0$ and $0$ are all even, and then yellow is not of another kind.
+Wish D sounds harmless, for it has only one colour. But $4$, $0$ and $0$ are all even, and then yellow is not of another kind.
 
 ## The notebook of the chapter
 
@@ -122,7 +122,7 @@ Alice laid her pages side by side, and one could see that each tale had asked th
 | 2.3 | The three remainders by $3$ are different | $45$ lizards of one colour | With $14$, $15$ and $17$ lizards. There somebody showed the meetings |
 | 2.4 | The product of all bills, each with a borrowed crown | A last bill that is not $4$ | At the fair till, where the order matters |
 | 2.5 | The number of wrong pairs is odd when the gap is at home | The box in order | If two pairs are exchanged |
-| 2.6 | Yellow is of another kind than red and blue | Twelve lit lamps | Nowhere: all the rest can be reached |
+| 2.6 | Yellow is of another kind than red and blue | Twelve lit lamps | Nowhere: each picture that the colours allow can be reached |
 
 And how does one find the thing that stays? One looks at the moves and lets them say it.
 
@@ -139,8 +139,8 @@ And how does one find the thing that stays? One looks at the moves and lets them
 
 | Turn cups by two, draw beans by two,
 |     Let lizards meet and bow,
-| Slide tiles, pull levers. All you do
-|     Leaves one thing then and now.
+| One thing, whatever you may do,
+|     Will stay as it is now.
 |
 | If where you mean to go has not
 |     That thing, then you may roam

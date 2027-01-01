@@ -52,7 +52,7 @@ Tales.start('many-hands', (box, lang) => {
     let words = T(`Moves: ${past.length}. Upright cups after each move: ${list}. `, `Số nước đã đi: ${past.length}. Số cốc ngửa sau mỗi nước: ${list}. `);
     if (count() === n) words += T('All of them stand! ', 'Tất cả đều ngửa! ') + (past.length === best ? T('It cannot be done in fewer moves.', 'Không thể làm với ít nước hơn.') : T('It can be done in fewer moves.', 'Có thể làm với ít nước hơn.'));
     else if (told) words += best === null
-      ? T(`Never. Each move changes the number of upright cups by an even number. It begins with 0, and ${n} is odd.`, `Không bao giờ. Mỗi nước làm số cốc ngửa thay đổi một số chẵn. Số ấy bắt đầu từ 0, mà ${n} là số lẻ.`)
+      ? T(`Never. Each move changes the number of upright cups by an even number. It begins with 0, and ${n} is odd.`, `Không bao giờ. Mỗi nước làm số cốc ngửa tăng hoặc giảm một số chẵn. Số ấy bắt đầu từ 0, mà ${n} là số lẻ.`)
       : T(`It can be done, and ${best} ${best === 1 ? 'move is' : 'moves are'} enough.`, `Làm được, và chỉ cần ${best} nước.`);
     else words += T(`Choose ${hand - picked.size} more.`, `Hãy chọn thêm ${hand - picked.size} chiếc.`);
     say.textContent = words;
@@ -67,7 +67,7 @@ Tales.start('many-hands', (box, lang) => {
 
 Tales.start('four-wishes', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', T = (e, v) => vi ? v : e;
-  const ORANGE = '#d9730d', INK = '#2b2b2b', GREY = '#6a6a6a', TAGS = ['#e39648', '#f4efe6', '#a9c5e5'], LETTERS = T('RYB', 'ĐVX');
+  const ORANGE = '#d9730d', INK = '#2b2b2b', GREY = '#6a6a6a', TAGS = ['#e57a81', '#f8d64d', '#a9c5e5'], LETTERS = T('RYB', 'ĐVX');
   const WISHES = [[6, 7], [1, 3, 5, 7, 9, 11], [1, 2, 11, 12], [1, 4, 7, 10]].map(w => Array.from({ length: 12 }, (_, i) => w.includes(i + 1)));
   const START = Array.from({ length: 12 }, (_, i) => i !== 4);
   let wish = 0, lit = [...START], used = [], guess = null, help = '';
