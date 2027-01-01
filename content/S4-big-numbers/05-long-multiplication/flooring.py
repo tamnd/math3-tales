@@ -145,3 +145,17 @@ def scissors(x, y, k=1.0, turn=0):
 
 def button(x, y, k=1.0, colour='#7a5a9b'):
     return _at(x, y, k, f'<circle r="13" fill="{colour}" stroke="{INK}" stroke-width="2"/><circle r="8.5" fill="none" stroke="#fff" stroke-width="1.4" opacity=".7"/><path d="M-3 -3 h.1 M3 3 h.1 M3 -3 h.1 M-3 3 h.1" stroke="{INK}" stroke-width="3.4"/>')
+
+
+def barrow(x, y, k=1.0, load=''):
+    """William's cart from the side, 190 wide times k, with its wheel at the right. (x, y) is the point on the ground under the middle. load: SVG that lies in the cart, its lower edge at y = -62."""
+    g = f'<path d="M-96 -58 L-40 -36 H44 L70 -12" fill="none" stroke="{DARK}" stroke-width="7"/><path d="M-30 -36 L-38 0" stroke="{DARK}" stroke-width="7"/>'
+    g += load + f'<path d="M-58 -86 H74 L52 -36 H-40 Z" fill="#8d979c"/><path d="M-58 -86 H74" stroke-width="5"/><circle cx="72" cy="-20" r="20" fill="#6b5a48"/><circle cx="72" cy="-20" r="6" fill="{CREAM}"/>'
+    return _at(x, y, k, g)
+
+
+def barrow_above(x, y, k=1.0, turn=0, load=0):
+    """The cart from above, 150 long times k. turn 0: the wheel is at the right and the handles are at the left. load: how many packets lie in it."""
+    g = f'<path d="M-92 -22 H-40 M-92 22 H-40" stroke="{DARK}" stroke-width="7"/><rect x="44" y="-5" width="26" height="10" rx="4" fill="#6b5a48"/><path d="M-44 -32 L44 -24 V24 L-44 32 Z" fill="#8d979c"/><path d="M-36 -24 L36 -17 V17 L-36 24 Z" fill="#b9c2c6" stroke-width="1.4"/>'
+    g += ''.join(f'<rect x="{-32 + 22 * i}" y="-15" width="19" height="30" fill="{SAND}" stroke-width="1.4"/><path d="M{-32 + 22 * i} 0 h19" stroke="{RUST}" stroke-width="3"/>' for i in range(load))
+    return _at(x, y, k, g, turn)
