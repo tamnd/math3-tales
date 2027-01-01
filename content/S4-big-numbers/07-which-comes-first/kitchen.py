@@ -6,7 +6,7 @@
 from math import cos, pi, sin
 
 import kit
-from lighthouse import BRASS, CREAM, DARK, INK, RUST, WOOD
+from lighthouse import BRASS, CREAM, DARK, INK, RUST, WOOD, guest
 
 SKIN, EDGE = kit.SKIN, '#8a5f3c'
 TONES = ('#f0cba8', '#d9a273', '#b98058', '#f3d6bb')
@@ -85,6 +85,22 @@ def visitor(x, y, i=0, k=1.0, look=1):
     top = (f'<path d="M-15 -50 C-16 -70 15 -72 15 -51 Z" fill="{hair}"/>', f'<path d="M-16 -44 C-20 -72 16 -74 16 -50 C6 -52 -4 -54 -8 -40 Z" fill="{hair}"/>',
            f'<path d="M-15 -52 C-16 -68 15 -69 15 -52 Z" fill="{RUST if i % 2 else "#3f4a4d"}"/><path d="M-17 -52 H20" stroke-width="4.5"/>')[i % 3]
     return f'<g transform="translate({x} {y}) scale({k * look} {k})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-21 0 Q-22 -32 0 -33 Q22 -32 21 0 Z" fill="{c}"/><circle cy="-48" r="14.5" fill="{skin}"/>{top}<path d="M3 -47 h.1 M10 -47 h.1" stroke-width="3.6"/><path d="M3 -40 q4 3 7 0" fill="none"/></g>'
+
+
+def sitter(x, y, i=0, k=1.0, look=1):
+    """The same visitor on a bench, seen from the front: y is the height of the seat, and the shoes stand 36 k below it. Draw the bench first."""
+    legs = ''.join(f'<path d="M{u} -4 V30" stroke="{INK}" stroke-width="15"/><path d="M{u} -4 V30" stroke="#5a5f6b" stroke-width="12"/><path d="M{u - 8} 36 q0 -9 8 -9 q8 0 8 9 Z" fill="#4a3626"/>' for u in (-9, 9))
+    return at(x, y, k, legs, line=1.6) + visitor(x, y, i, k, look)
+
+
+def cook(x, y, k=1.0, look=1, arm=None):
+    """Tibor of figs/lighthouse.py. Here his arm has a brown edge and only small spots of flour: all in white, his forearm looks like a loose rolling pin."""
+    white, body = f'stroke="{kit.PAPER}" stroke-width="11"', guest('tibor', x, y, k, look, arm)
+    assert white in body
+    body = body.replace(white, f'stroke="{EDGE}" stroke-width="10.4"')
+    for r in ('3.4', '3', '3.8'):
+        body = body.replace(f'r="{r}" fill="#fff" stroke="none"', 'r="1.3" fill="#fff" stroke="none"')
+    return body
 
 
 def pancake(x, y, k=1.0, w=92):

@@ -4,11 +4,11 @@ import sys
 from pathlib import Path
 
 import kit
-from lighthouse import CREAM, DARK, GOLD, INK, ROOMS, RUST, STONE, bubble, guest, tag, tube
+from lighthouse import CREAM, DARK, GOLD, INK, ROOMS, RUST, STONE, bubble, tag, tube
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from kitchen import at, cup, slate, table, tray, visitor  # noqa: E402
+from kitchen import at, cook, cup, note, sitter, slate, table, tray, visitor  # noqa: E402
 
 LOOSE, TRAYS, EACH = 5, 3, 4
 GUESTS = LOOSE + TRAYS * EACH
@@ -18,19 +18,19 @@ LINE = f'{LOOSE} + {TRAYS} × {EACH}'
 
 TEXT = {
     'en': dict(tube='The lighthouse cut open. At the top Alice stands before the horn of a brass tube. The tube goes down past the stairs, and at the bottom Tibor the cook listens at the other horn.',
-               guests='The lamp room. Four visitors sit on each of three benches, and five visitors stand at the railing behind them.',
+               guests='The lamp room. Four visitors sit on each of three benches, and behind them five visitors stand at the railing before the window.',
                sent='Tibor stands beside eight trays on the floor, and on each tray there are four cups.',
                eight='Five loose cups and three trays with four cups each. Above them stands 5 + 3 = 8 and a question mark.',
-               line='The line 5 + 3 × 4. Under the 5 stand five loose cups, and under 3 × 4 stand three trays of four cups, which are 12. Below stands 5 + 12.',
+               line='The line 5 + 3 × 4. Under the 5 stand five loose cups, and under 3 × 4 stand three trays with four cups each. Below stands 5 plus an empty box.',
                end='Tibor listens at the tube in his kitchen. On his slate a tray is drawn under 3 × 4. The tube says: Seventeen!',
-               home='Two loose beans and four saucers with three beans each.', steps='1000 steps', say='Seventeen!'),
+               home='The line 2 + 4 × 3. Under it lie two loose beans and four empty saucers.', steps='1000 steps', say='Seventeen!'),
     'vi': dict(tube='Ngọn hải đăng bổ dọc. Trên đỉnh, Alice đứng trước miệng loa của ống đồng. Ống chạy xuống theo cầu thang, ở dưới cùng bác Tibor đang ghé tai nghe.',
-               guests='Phòng đèn. Ba chiếc ghế dài, mỗi ghế có bốn người khách ngồi, còn năm người khách đứng ở lan can phía sau.',
+               guests='Phòng đèn. Ba chiếc ghế dài, mỗi ghế có bốn người khách ngồi, còn năm người khách đứng ở lan can phía sau, trước cửa sổ.',
                sent='Bác Tibor đứng cạnh tám chiếc khay đặt dưới sàn, mỗi khay có bốn cái chén.',
                eight='Năm cái chén rời và ba chiếc khay, mỗi khay bốn chén. Phía trên ghi 5 + 3 = 8 và một dấu hỏi.',
-               line='Dòng 5 + 3 × 4. Dưới số 5 là năm cái chén rời, dưới 3 × 4 là ba chiếc khay, mỗi khay bốn chén, tất cả 12 chén. Bên dưới ghi 5 + 12.',
+               line='Dòng 5 + 3 × 4. Dưới số 5 là năm cái chén rời, dưới 3 × 4 là ba chiếc khay, mỗi khay bốn chén. Bên dưới ghi 5 cộng một ô trống.',
                end='Bác Tibor nghe ống nói trong bếp. Trên bảng đen của bác, dưới 3 × 4 có vẽ một chiếc khay. Ống nói vọng xuống: Mười bảy!',
-               home='Hai hạt đậu để rời và bốn chiếc đĩa nhỏ, mỗi đĩa ba hạt đậu.', steps='1000 bậc', say='Mười bảy!'),
+               home='Dòng 2 + 4 × 3. Phía dưới là hai hạt đậu để rời và bốn chiếc đĩa nhỏ còn trống.', steps='1000 bậc', say='Mười bảy!'),
 }
 
 
@@ -46,7 +46,7 @@ def two_ends(lang, t):
     tag(s, 320, 246, t['steps'], -20, -34, 19)
     tube(s, [(262, 76), (150, 76), (150, 356), (262, 356)], .95)
     s.add(kit.person('alice', 362, 170, 1.15, -1, 35))
-    s.add(guest('tibor', 350, 456, .76, -1, 30))
+    s.add(cook(350, 456, .76, -1, 30))
     table(s, 500, 400, 150, 56)
     s.add(cup(460, 400), cup(500, 400), cup(540, 400))
     s.save('01', lang, t['tube'])
@@ -67,11 +67,11 @@ def lamp_room(lang, t):
     s.rect(0, 162, 700, 198, '#dcbb8c', DARK, 2)
     for b in range(TRAYS):
         x = 122 + b * 228
+        for side in (-1, 1):                                                # the bench, and then the people who sit on it
+            s.rect(x + side * 92 - 6, 290, 12, 40, '#b98a55', DARK, 2)
+        s.rect(x - 106, 282, 212, 15, '#b98a55', DARK, 2, r=4)
         for i in range(EACH):
-            s.add(visitor(x + (i - 1.5) * 47, 296, LOOSE + b * EACH + i, 1.02, 1 if (i + b) % 2 else -1))
-        s.rect(x - 102, 286, 204, 17, '#b98a55', DARK, 2, r=4)
-        for side in (-1, 1):
-            s.rect(x + side * 82 - 6, 303, 12, 26, '#b98a55', DARK, 2)
+            s.add(sitter(x + (i - 1.5) * 47, 286, LOOSE + b * EACH + i, 1.02, 1 if (i + b) % 2 else -1))
     s.save('02', lang, t['guests'])
 
 
@@ -79,7 +79,7 @@ def eight_trays(lang, t):
     s = Sheet(700, 400)
     s.rect(0, 0, 700, 400, ROOMS[1000])
     s.rect(0, 110, 700, 290, '#dcbb8c', DARK, 2)
-    s.add(guest('tibor', 78, 372, 1.35, 1, -10))
+    s.add(cook(78, 372, 1.35, 1, -10))
     for i in range(SENT // EACH):
         s.add(tray(292 + (i % 2) * 236, 156 + (i // 2) * 72, EACH, 1.1))
     s.save('03', lang, t['sent'])
@@ -113,7 +113,7 @@ def one_amount(lang, t):
     s.arrow(484, 294, 484, 326, INK, 3)
     s.text(118, 384, f'{LOOSE}', size=48, bold=True)
     s.text(236, 384, '+', size=48, bold=True)
-    s.text(484, 384, f'{TRAYS * EACH}', size=48, bold=True)
+    s.rect(440, 338, 88, 62, '#fff', RUST, 4, r=8)
     s.save('05', lang, t['line'])
 
 
@@ -124,22 +124,21 @@ def next_call(lang, t):
     slate(s, 46, 74, 240, 124, (LINE,), 42)
     s.path('M151 158 L158 170 H244 L251 158', stroke='#ffd65c', width=4)
     tube(s, [(560, 0), (560, 150), (500, 150)], 1.0)
-    s.add(guest('tibor', 388, 336, 1.3, 1, 18))
+    s.add(cook(388, 336, 1.3, 1, 18))
     bubble(s, 470, 212, 200, 62, (478, 176), (t['say'],), 28)
     s.save('06', lang, t['end'])
 
 
 def beans(lang, t):
-    s = Sheet(700, 250)
-    s.rect(0, 0, 700, 250, '#eef3ee')
+    s = Sheet(700, 310)
+    s.rect(0, 0, 700, 310, '#eef3ee')
+    note(s, 350, 52, 270, 72, '2 + 4 × 3', 46)
     bean = '<path d="M-15 1 C-16 -9 -6 -11 0 -8 C6 -11 16 -9 15 1 C14 10 5 10 0 8 C-6 11 -14 9 -15 1 Z" fill="#a5522c"/><path d="M-8 -3 q3 -3 6 -2" fill="none" stroke="#fff"/>'
     for i in range(2):
-        s.add(at(62, 96 + i * 62, 1.25, bean, 20 - i * 50))
+        s.add(at(62, 166 + i * 62, 1.25, bean, 20 - i * 50))
     for i in range(4):
         x = 190 + i * 136
-        s.add(at(x, 125, 1, '<circle r="62" fill="#fff"/><circle r="45" fill="none" stroke="#9fb7c4"/>'))
-        for j, (a, b) in enumerate(((0, -24), (-22, 14), (22, 14))):
-            s.add(at(x + a, 125 + b, 1.15, bean, j * 50 + i * 20))
+        s.add(at(x, 200, 1, '<circle r="62" fill="#fff"/><circle r="45" fill="none" stroke="#9fb7c4"/>'))
     s.save('07', lang, t['home'])
 
 
