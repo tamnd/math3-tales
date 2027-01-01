@@ -18,13 +18,13 @@ TEXT = {
         titles=['The room below the stairs', 'Cuts to the north and to the east', 'The room and the corridor', 'A hard cut and three easy cuts', 'The puddle and the floor without a corner',
                 'The pile in the corner and its level slices', 'A straight stack and a leaning stack', 'The road of the tale']),
     'vi': dict(
-        east='về đông, x', north='về bắc, y', map='Sàn nhìn từ trên', room='phòng', corridor='hành lang', wall='y = x', alice='Alice cắt tại x', oliver='Oliver cắt tại y',
+        east='về đông, x', north='về bắc, y', map='Sàn phòng nhìn từ trên', room='phòng', corridor='hành lang', wall='y = x', alice='Alice cắt tại x', oliver='Oliver cắt tại y',
         first='y từ x đến 1', second='y từ 0 đến x', nlong='cắt về bắc, x = 0,25', elong='cắt về đông', height='chiều cao, dm', gutter='y = x²', step='y = x',
         missing='khuyết', part='{} m²', high='z = {}', half='nửa chiều cao', above='nhìn từ trên xuống', same='diện tích như nhau',
         road=[('Sàn có tường chéo', 'ngoài phòng cho bằng 0'), ('Cận ở trong', 'chỗ vào và chỗ ra'), ('Cận ở ngoài', 'là những con số'), ('Vẽ cái sàn', 'rồi mới đổi thứ tự'),
-              ('Hướng dễ hơn', 'chỉ là hình chữ nhật'), ('Lát nằm ngang', 'nguyên lý Cavalieri')],
-        titles=['Căn phòng dưới gầm cầu thang', 'Cắt về bắc và cắt về đông', 'Căn phòng và hành lang', 'Một nhát cắt khó và ba nhát cắt dễ', 'Vũng sữa và cái sàn khuyết góc',
-                'Đống tuyết ở góc sân và các lát nằm ngang', 'Chồng thẳng và chồng nghiêng', 'Con đường của truyện']),
+              ('Hướng dễ hơn', 'chỉ là hình chữ nhật'), ('Mặt cắt ngang', 'nguyên lý Cavalieri')],
+        titles=['Căn phòng dưới gầm cầu thang', 'Cắt về bắc và cắt về đông', 'Căn phòng và hành lang', 'Một mặt cắt khó và ba mặt cắt dễ', 'Vũng sữa và cái sàn khuyết góc',
+                'Đống tuyết ở góc sân và các mặt cắt ngang', 'Chồng thẳng và chồng nghiêng', 'Con đường của truyện']),
 }
 
 
@@ -52,6 +52,7 @@ def below(t, num):
     s.line(*r(0, 0), *r(1, 1), INK, 2.4)
     r.names(1, 1, t['east'], t['north'])
     s.text(*r(.68, .25), t['corridor'], GREY, size=15)
+    s.text(r(.28, .7, h(.7))[0], r(.28, .7, h(.7))[1] + 5, t['room'], bold=True, size=15)
     m = Map(s, 450, 285, 205)
     s.text(552, 36, t['map'], bold=True)
     m.field(0, 0, 1, 1, PALE, 1, GREY)
@@ -121,16 +122,17 @@ def easy(t, num):
     s.text(x0 + u * .62, y0 - 45, '?', size=30, bold=True)
     s.text(x0 + u + 38, y0 + 5, 'y', at='start', italic=True)
     s.text(x0 + 110, 28, t['nlong'], BLUE, bold=True)
-    s.text(x0 + 110, 325, t['height'], size=15)
+    s.text(x0 + 8, 60, t['height'], at='start', size=15)
+    s.text(x0 + 110, 325, t['north'], size=15)
     x = 375
     s.text(520, 28, t['elong'], ORANGE, bold=True)
     for y in (.5, .75, 1):
         w, k = u * y * .55, v * exp(y * y)
         s.rect(x, y0 - k, w, k, ORANGE, INK, 1.6, opacity=.45)
         s.text(x + w / 2, y0 + 20, f'y = {num(y)}', size=14)
-        s.text(x + w / 2, y0 - k - 9, num(exp(y * y)), GREY, size=14)
+        s.text(x + w / 2, y0 - k - 9, num(exp(y * y)) + ' dm', GREY, size=14)
         x += w + 32
-    s.text(520, 325, t['height'], size=15)
+    s.text(520, 325, t['east'], size=15)
     return s
 
 

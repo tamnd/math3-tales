@@ -47,10 +47,10 @@ He tried once more: $x$ from $0$ to $1$ outside, and inside $y$ from $0$ to $x$.
 ::: {.verse}
 **In the Corridor**
 
-| He changed the limits, grabbed his spade
-|     And shovelled, neat and quick.
-| He cleared a corridor. It made
-|     The milkman nearly sick.
+| He wrote new limits, took his spade
+|     And worked an hour or two.
+| A tidy corridor he made,
+|     With not a flake in view.
 |
 | The snow they wanted lay indoors,
 |     As quiet as before.
@@ -58,7 +58,7 @@ He tried once more: $x$ from $0$ to $1$ outside, and inside $y$ from $0$ to $x$.
 |     Take chalk, and draw the floor!
 :::
 
-There is no rule that turns the old limits into the new ones without a picture. One draws the floor, lays the knife down in the new direction, and reads off where it enters and where it leaves.
+So the safest way to new limits is a picture. One draws the floor, lays the knife down in the new direction, and reads off where it enters and where it leaves. (One can also calculate. The room is $0\le x\le y\le1$. For a fixed $y$ this says that $x$ goes from $0$ to $y$.)
 
 ## One way is stuck
 
@@ -78,11 +78,13 @@ A layer of one decimetre on a square metre is $100$ litres, so this is almost $8
 
 ## A puddle, and a floor that fits neither way
 
-In the north room somebody had spilt milk. The puddle reached from the gutter $y=x^2$ up to the step $y=x$, for $x$ between $0$ and $1$, and the milkman wanted to know how large a cloth he needed. For an area one lets the height be $1$. Cut to the north, each cut is $x-x^2$ long. Cut to the east, $x$ runs from $y$ to $\sqrt y$:
+In the north room somebody had spilt milk. The puddle reached from the gutter $y=x^2$ up to the step $y=x$, for $x$ between $0$ and $1$, and the milkman wanted to know how large a cloth he needed. For an area one lets the height be $1$. Cut to the north, each cut is $x-x^2$ long.
+
+Cut to the east, one has to ask each wall for its $x$. At $y=\frac14$ the knife meets the step first, at $x=\frac14$. Then it meets the gutter, and there $x^2=\frac14$, so $x=\frac12$. In general the gutter $y=x^2$ lies at $x=\sqrt y$, and $x$ runs from $y$ to $\sqrt y$:
 
 $$\int_0^1(x-x^2)\,dx=\frac12-\frac13=\frac16\qquad\int_0^1(\sqrt y-y)\,dy=\frac23-\frac12=\frac16$$
 
-Both limits may thus be functions. What one must not forget is which curve comes first on the way of the knife.
+Both limits may thus be functions, and the curve that the knife meets first is the lower limit.
 
 Some floors fit neither way. The big store room is $2$ metres by $2$, but in the north-east a corner of $1$ by $1$ is missing. A cut to the north leaves the room at $y=2$ at first, and later at $y=1$. Then one puts up a thin wall at $x=1$, integrates on both sides, and adds: $2+1=3$ square metres. A wall has content zero, so nothing is counted twice.
 
@@ -99,11 +101,23 @@ $$S(z)=\frac{ab}2\Big(1-\frac zc\Big)^2$$
 | Factor $1-\frac zc$ | 1 | 0.75 | 0.5 | 0.25 | 0 |
 | Area in square metres | 1.5 | 0.844 | 0.375 | 0.094 | 0 |
 
-The slices add up to $\frac{ab}2\cdot\frac c3=\frac{abc}6=0.6$ cubic metres. It is one sixth of the box with the same three sides.
+The function $-\frac c3(1-\frac zc)^3$ has the derivative $(1-\frac zc)^2$. It is $0$ at $z=c$ and $-\frac c3$ at $z=0$, so the slices add up to
 
-One could also have looked down on the pile as on every heap in this house. Its floor is a triangle, and above the place $(x,y)$ the snow begins at the height $0$ and ends at the lid, at $c\,(1-\frac xa-\frac yb)$. Then the limits of the innermost integral are two heights, the lower lid and the upper lid, and two more integrals over the floor follow. That gives $0.6$ as well. (It was calculated elsewhere.) With the level knife one needs only a single integral.
+$$\int_0^cS(z)\,dz=\frac{ab}2\cdot\frac c3=\frac{abc}6=0.6$$
+
+cubic metres, one sixth of the box with the same three sides.
 
 ![Figure 6. The pile in the corner with its level slices, and the slices seen from above. At half the height the area is a quarter.](figs/06-en.svg)
+
+Alice wished to check this with a **triple integral**, one for each direction. How high is the snow above the place $(x,\ y)$? In the corner it is $1.2$ metres. The lid is flat, so the height falls evenly. To the east it is used up after $2$ metres, so $x$ metres cost $1.2\cdot\frac x2$. To the north it is used up after $1.5$ metres, so $y$ metres cost $1.2\cdot\frac y{1.5}=0.8y$. So the snow reaches from $z=0$ up to $z=1.2-0.6x-0.8y$.
+
+On the ground the snow ends where this height is $0$, at $y=1.5-0.75x$. And $x$ goes from $0$ to $2$. These are all the limits:
+
+$$\int_0^2\int_0^{1.5-0.75x}\int_0^{1.2-0.6x-0.8y}1\,dz\,dy\,dx$$
+
+One begins inside. The first integral gives the height $1.2-0.6x-0.8y$. The second one gives the area of a cut to the north at $x$. This cut is a triangle, $1.5-0.75x$ long and $1.2-0.6x$ high, so its area is $\frac12(1.5-0.75x)(1.2-0.6x)=0.9\,(1-\frac x2)^2$. The third one adds the cuts:
+
+$$\int_0^20.9\Big(1-\frac x2\Big)^2dx=0.9\cdot\frac23=0.6$$
 
 "And if the pile had slipped to one side?" asked the milkman. He feared that a leaning pile holds more. Push a stack of paper so that it leans. Every sheet stays as large as it was, and only its place is another. If two bodies have slices of equal areas at each height, the same integral gives both volumes, so the volumes are equal. This is the **principle of Cavalieri**.
 

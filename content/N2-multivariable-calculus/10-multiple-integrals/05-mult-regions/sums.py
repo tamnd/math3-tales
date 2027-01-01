@@ -47,6 +47,10 @@ if __name__ == '__main__':
     # and by heights above the floor: c(1 - x/a - y/b) above the triangle
     lid = twice(lambda x, y: 1.2 * (1 - x / 2 - y / 1.5), 0, 2, lambda x: 0, lambda x: 1.5 * (1 - x / 2))
     assert isclose(lid, .6, rel_tol=1e-3)
+    for x, y in ((0, 0), (F(1, 2), F(1, 4)), (1, F(3, 4)), (2, 0)):
+        assert C * (1 - F(x) / A - y / B) == F(6, 5) - F(3, 5) * x - F(4, 5) * y and B * (1 - F(x) / A) == F(3, 2) - F(3, 4) * x
+        assert F(1, 2) * (F(3, 2) - F(3, 4) * x) * (F(6, 5) - F(3, 5) * x) == F(9, 10) * (1 - F(x) / 2)**2
+    assert F(9, 10) * F(2, 3) == F(3, 5)
     # the puzzle: sin(x²) for y <= x <= 1
     assert isclose(twice(lambda y, x: sin(x * x), 0, 1, lambda y: y, lambda y: 1), (1 - cos(1)) / 2, rel_tol=1e-4) and round((1 - cos(1)) / 2, 3) == .230
     print('ok')
