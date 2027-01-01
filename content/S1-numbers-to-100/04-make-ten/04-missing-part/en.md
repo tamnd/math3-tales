@@ -29,17 +29,17 @@ These are the ones who run about in the grass. There are five.
 
 Nobody may look. Can you count somebody you do not see? How would *you* do it?
 
-Alice does not start again at one. The five in the grass have had their words. The next word must be for somebody else.
+Alice points at the ducklings in the grass. "One, two, three, four, five," she says. These five have their numbers now. The next number must be for somebody else.
 
-So she points at the wing. "Six," she says, and one finger goes up. "Seven." Another finger. "Eight." And there she stops, because Enzo has no more than eight.
+So she points at the wing, and she does not start again at one. "Six," she says, and one finger goes up. "Seven." Another finger. "Eight." And there she stops, because Enzo has no more than eight.
 
-![Which words have a finger?](figs/03-en.svg)
+![Which numbers have a finger?](figs/03-en.svg)
 
 Three fingers stand in the air. Everybody looks at the wing. Everybody waits. The duck looks at the sea for a while. She does not like to be hurried.
 
 Then she lifts the wing.
 
-![Is there a beak for each finger?](figs/04-en.svg)
+![Look under the wing. Is there a beak for each finger?](figs/04-en.svg)
 
 Out they come! Oliver counts them once more, as they fall over each other. Five were here, and three were there.
 
@@ -57,11 +57,11 @@ No duckling is missing. So it is no duckling. It is black, and it purrs.
 **Who Is Under There?**
 
 | Eight little ducklings went out for the day,
-| five of them waddle and tumble and play.
-| Six, seven, eight are as still as can be.
+| five of them waddled and tumbled at play.
+| Six, seven, eight went where no one could see.
 | Hold up a finger for each: that is three.
 | Now they are all here, and still something stirs.
-| Ducklings say peep, but this duckling here purrs.
+| Ducklings say peep. Now I wonder who purrs.
 :::
 
 The duck looks at Euclid for a long time. She looks at his ears, and she looks at his tail.
@@ -84,7 +84,7 @@ You need eight potatoes, a large bowl and one other person. The bowl is the duck
 
 > Begin with the part that you can see, and count on to the whole. Your fingers tell the part that hides.
 
-This is the **missing part**. Five and three make eight.
+The part that hides is the **missing part**. Five are here, three are missing, and five and three make eight.
 
 ## Think about it
 
@@ -100,12 +100,12 @@ This is the **missing part**. Five and three make eight.
 
 **The idea.** Your child knows the whole and one part, and finds the other part without seeing it. The way is to count on: from five to eight, one finger for each new word. In chapter 6 this will help with taking away, because eight take away five asks the same question.
 
-**If it goes wrong.** Two mistakes are common. Your child says the whole, as Oliver does. Then ask: "And who are these here?" Or a finger goes up already for "five". Then touch the last potato outside, say "five" together, and lay your hand on the bowl before you say "six".
+**If it goes wrong.** Two mistakes can happen. Your child may say the whole, as Oliver does. Then ask: "And who are these here?" Or a finger goes up already for "five". Then touch the last potato outside, say "five" together, and lay your hand on the bowl before you say "six".
 
 **Tomorrow.** When you lay the table, put out some of the plates only. Say how many people will eat. Ask how many plates are missing, before your child gets them.
 
 ## History notes
 
-**What a chick knows.** In Italy, scientists let some newly hatched chicks grow up with five yellow balls. The chicks grew fond of the balls. When the chicks were three or four days old, they saw how the balls went away behind two screens. Two went behind one screen and three behind the other. Now no ball could be seen. Then the chicks were free to walk, and they went mostly to the screen with more balls. They did well even when some balls moved from one screen to the other while they watched. Nobody had told them a single number.
+**Five yellow balls.** In Italy, scientists let some newly hatched chicks grow up with five yellow balls. The chicks grew fond of the balls. When the chicks were three or four days old, they saw how the balls went away behind two screens. Two went behind one screen and three behind the other. Now no ball could be seen. Then the chicks were free to walk, and they went mostly to the screen with more balls. They did well even when some balls moved from one screen to the other while they watched. So they knew where more balls were. But that does not tell us that they count as you do, with a word for each ball.
 
 *Source: Rosa Rugani and others, "Arithmetic in newborn chicks", Proceedings of the Royal Society B, 2009, pmc.ncbi.nlm.nih.gov, opened on 1 January 2027.*

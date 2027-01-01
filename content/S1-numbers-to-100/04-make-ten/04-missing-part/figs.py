@@ -19,21 +19,19 @@ TEXT = {
     'en': dict(
         t1='A duck and her ducklings in front of the duck house',
         t2='The duck sits in the grass. Some ducklings run about, and her wing has a bulge. Enzo stands beside them',
-        t3='Five ducklings in the grass, and a hand with three fingers up. Above the fingers stand the words six, seven and eight',
-        t4='The duck lifts her wing. Three ducklings look out from under it',
+        t3='Five ducklings in the grass with the number 5, the duck with a bulge under her wing, and a hand with three fingers up. Above the fingers stand 6, 7 and 8',
+        t4='The duck lifts her wing. Three ducklings stand under it, and five stand in the grass',
         t5='The ducklings are in the grass. The wing of the duck has a bulge again, and something black looks out from behind it',
-        t6='The duck lifts her wing, and the cat Euclid sits under it',
-        t7='Potatoes lie on a table beside a large bowl that is upside down',
-        five='five', words=('six', 'seven', 'eight')),
+        t6='The duck lifts her wing, and the cat Euclid sits under it. Eight ducklings look on',
+        t7='Potatoes lie on a table beside a large bowl that is upside down'),
     'vi': dict(
-        t1='Vịt mẹ và đàn vịt con trước nhà vịt',
+        t1='Vịt mẹ và đàn vịt con trước chuồng vịt',
         t2='Vịt mẹ ngồi trên cỏ. Mấy vịt con chạy quanh, còn cánh vịt mẹ phồng lên. Bác Enzo đứng bên cạnh',
-        t3='Năm vịt con trên cỏ, và một bàn tay giơ ba ngón. Trên ba ngón tay có chữ sáu, bảy, tám',
-        t4='Vịt mẹ nhấc cánh. Ba vịt con ló đầu ra',
+        t3='Năm vịt con trên cỏ với số 5, vịt mẹ có một bên cánh phồng lên, và một bàn tay giơ ba ngón. Trên ba ngón tay có các số 6, 7, 8',
+        t4='Vịt mẹ nhấc cánh. Ba vịt con đứng ở dưới, năm con đứng trên cỏ',
         t5='Đàn vịt con đứng trên cỏ. Cánh vịt mẹ lại phồng lên, có cái gì đen đen thò ra phía sau',
-        t6='Vịt mẹ nhấc cánh, mèo Euclid ngồi ở dưới',
-        t7='Mấy củ khoai tây trên bàn, bên cạnh một cái bát to úp ngược',
-        five='năm', words=('sáu', 'bảy', 'tám')),
+        t6='Vịt mẹ nhấc cánh, mèo Euclid ngồi ở dưới. Tám vịt con đứng nhìn',
+        t7='Mấy củ khoai tây trên bàn, bên cạnh một cái bát to úp ngược'),
 }
 
 
@@ -46,9 +44,10 @@ def mother(x, y, k, wing='down', under=''):
         g += f'</g>{under}<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">'
         g += f'<path d="M34 -112 Q-20 -150 -76 -214 Q-104 -232 -116 -206 Q-138 -204 -136 -180 Q-156 -170 -146 -148 Q-156 -126 -134 -118 Q-60 -82 22 -92 Q40 -98 34 -112 Z" fill="{WING}"/><path d="M-10 -118 Q-60 -150 -98 -186 M-16 -106 Q-70 -124 -122 -158" fill="none" stroke-width="3"/>'
     elif wing == 'bulge':
-        g += f'<path d="M34 -104 Q-20 -128 -84 -116 Q-140 -104 -142 -62 Q-158 -34 -134 -12 Q-116 10 -90 0 Q-70 16 -44 2 Q-18 14 2 -4 Q40 -20 42 -62 Q46 -92 34 -104 Z" fill="{WING}"/>'
-        g += '<path d="M-110 -44 Q-96 -62 -78 -46 M-52 -40 Q-36 -58 -18 -42 M-80 -82 Q-60 -98 -38 -84" fill="none" stroke-width="3"/>'
-        g += '<path d="M-166 -84 q-10 -12 -4 -26 M-172 -30 q-14 -4 -18 -16 M58 -32 q12 -2 18 -14" fill="none" stroke-width="4"/>'
+        # one large bulge: small bumps would tell how many sit under it
+        g += f'<path d="M34 -108 Q-20 -138 -84 -126 Q-150 -108 -154 -56 Q-152 4 -62 8 Q36 8 46 -56 Q48 -94 34 -108 Z" fill="{WING}"/>'
+        g += '<path d="M10 -96 Q-20 -110 -62 -106 M16 -78 Q-20 -92 -70 -88" fill="none" stroke-width="3"/>'
+        g += '<path d="M-166 -92 q-10 -12 -4 -26 M-172 -38 q-14 -4 -18 -16 M62 -32 q12 -2 18 -14" fill="none" stroke-width="4"/>'
     else:
         g += f'<path d="M34 -104 Q-20 -122 -76 -108 Q-112 -94 -112 -70 Q-96 -66 -92 -52 Q-74 -52 -66 -36 Q-46 -40 -34 -26 Q10 -26 30 -62 Q46 -92 34 -104 Z" fill="{WING}"/>'
     return g + '</g>'
@@ -79,26 +78,32 @@ def draw(lang, t, num):
 
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#abc98d')
-    small = [(70, 150, .62, 1), (176, 140, .62, 1), (120, 218, .62, 1), (226, 226, .62, 1), (64, 288, .62, 1)]
+    small = [(44, 120, .54, 1), (136, 104, .54, 1), (88, 182, .54, 1), (166, 206, .54, 1), (46, 262, .54, 1)]
     assert len(small) == OUT
     flock(s, small)
-    s.text(150, 340, t['five'], size=34, bold=True)
-    up = [((452, 222), (416, 112)), ((492, 212), (496, 92)), ((532, 222), (578, 112))]
-    assert len(up) == HIDDEN == len(t['words'])
+    s.text(108, 336, OUT, size=56, bold=True)
+    s.add(mother(322, 262, .62, 'bulge'))
+    dx = 78
+    up = [((a + dx, b), (c + dx, d)) for (a, b), (c, d) in (((452, 222), (416, 112)), ((492, 212), (496, 92)), ((532, 222), (578, 112)))]
+    words = range(OUT + 1, ALL + 1)
+    assert len(up) == HIDDEN == len(words)
     for colour, width, grow in ((INK, 47, 2.5), ('#f0cba8', 42, 0)):
         for (a, b), (c, d) in up:
             s.line(a, b, c, d, colour, width)
-        s.add(f'<ellipse cx="494" cy="258" rx="{70 + grow}" ry="{56 + grow}" fill="{colour}"/>')
-        s.rect(456 - grow, 290, 76 + 2 * grow, 80, colour)
-    s.path('M428 250 Q438 222 462 238 Q474 252 458 266 M556 246 Q530 232 518 254 Q480 250 478 272 Q510 292 548 276', fill='#f0cba8', stroke=INK, width=2.5)
-    for ((_, (x, y)), word) in zip(up, t['words'], strict=True):
-        s.text(x + (-22 if x < 450 else 22 if x > 550 else 0), y - 34, word, size=32, bold=True)
+        s.add(f'<ellipse cx="{494 + dx}" cy="258" rx="{70 + grow}" ry="{56 + grow}" fill="{colour}"/>')
+        s.rect(456 + dx - grow, 290, 76 + 2 * grow, 80, colour)
+    s.add(f'<path transform="translate({dx} 0)" d="M428 250 Q438 222 462 238 Q474 252 458 266 M556 246 Q530 232 518 254 Q480 250 478 272 Q510 292 548 276" fill="#f0cba8" stroke="{INK}" stroke-width="2.5"/>')
+    for ((_, (x, y)), word) in zip(up, words, strict=True):
+        s.text(x + (-10 if word == words[0] else 10 if word == words[-1] else 0), y - 32, word, size=48, bold=True)
     s.save('03', lang, t['t3'])
 
     s = Sheet(700, 410)
     meadow(s, 110)
-    chicks = [(136, 376, .74, 1), (214, 392, .78, 1), (292, 378, .74, 1)]
+    chicks = [(140, 374, .86, 1), (226, 392, .9, 1), (312, 376, .86, 1)]
     assert len(chicks) == HIDDEN
+    watching = [(538, 268, .66, -1), (612, 250, .62, -1), (556, 340, .72, -1), (640, 322, .72, -1), (600, 400, .78, -1)]
+    assert len(watching) == OUT
+    flock(s, watching)
     s.add(mother(300, 372, 1.14, 'up', ''.join(duck(x, y, k, look, YELLOW) for x, y, k, look in chicks)))
     s.save('04', lang, t['t4'])
 
@@ -109,9 +114,12 @@ def draw(lang, t, num):
     flock(s, LATER)
     s.save('05', lang, t['t5'])
 
-    s = Sheet(700, 410)
+    s = Sheet(700, 430)
     meadow(s, 110)
-    s.add(mother(340, 372, 1.14, 'up', kit.cat(236, 384, 1.7, '#26241f', 1)))
+    s.add(mother(290, 372, 1.14, 'up', kit.cat(200, 394, 2.05, '#26241f', 1)))
+    around = [(526, 250, .6, -1), (592, 246, .6, -1), (654, 256, .6, -1), (520, 322, .68, -1), (588, 326, .68, -1), (654, 334, .68, -1), (530, 402, .76, -1), (620, 410, .76, -1)]
+    assert len(around) == ALL
+    flock(s, around)
     s.save('06', lang, t['t6'])
 
     s = Sheet(700, 280)

@@ -5,7 +5,7 @@ quote: "Tôi có lạc đứa nào đâu. Tôi mới cất đi mấy đứa thô
 by: "Vịt mẹ"
 ---
 
-Bác Enzo nuôi ngỗng, và nuôi thêm một con vịt. Vịt mẹ có một đàn con. Sáng nào đàn con cũng lũn cũn chạy ra khỏi nhà vịt, và bác Enzo đứng đếm.
+Bác Enzo nuôi ngỗng, lại nuôi thêm một con vịt. Vịt mẹ có một đàn con. Sáng nào đàn con cũng lũn cũn chạy ra khỏi chuồng, và bác Enzo đứng đếm.
 
 ![Có mấy vịt con chạy ra?](figs/01-vi.svg)
 
@@ -25,31 +25,31 @@ Bác Enzo đưa tay định nhấc cánh lên. Vịt mẹ nhìn bàn tay. Bác E
 
 Đây là mấy đứa đang chạy trên cỏ. Có năm con.
 
-*Đây năm con. Còn mấy con nữa?*
+*Đây năm con. Còn ai nữa?*
 
-Không ai được nhìn. Không nhìn thấy thì có đếm được không? Em thì em làm thế nào?
+Không ai được nhìn. Không nhìn thấy thì có đếm được không? Còn em, em sẽ làm thế nào?
 
-Alice không đếm lại từ một. Năm con trên cỏ đã có số rồi. Số tiếp theo phải để dành cho con khác.
+Alice chỉ vào đàn vịt con trên cỏ. "Một, hai, ba, bốn, năm," cô bé đếm. Năm con này có số rồi. Số tiếp theo phải để dành cho con khác.
 
-Cô bé chỉ tay vào cánh vịt mẹ. "Sáu," cô bé nói, và giơ một ngón tay. "Bảy." Thêm một ngón nữa. "Tám." Đến đây thì cô bé dừng, vì nhà bác Enzo chỉ có tám vịt con.
+Cô bé chỉ tay vào cánh vịt mẹ, và không đếm lại từ một. "Sáu," cô bé nói, và giơ một ngón tay. "Bảy." Thêm một ngón nữa. "Tám." Đến đây thì cô bé dừng, vì nhà bác Enzo chỉ có tám vịt con.
 
-![Những số nào có ngón tay?](figs/03-vi.svg)
+![Đếm đến những số nào thì giơ ngón tay?](figs/03-vi.svg)
 
 Ba ngón tay giơ lên trời. Ai cũng nhìn cái cánh. Ai cũng chờ. Vịt mẹ ngắm biển một lúc. Vịt mẹ không thích bị giục.
 
 Rồi vịt mẹ nhấc cánh lên.
 
-![Mỗi ngón tay có một cái mỏ không?](figs/04-vi.svg)
+![Em nhìn xuống dưới cánh. Ba ngón tay, có đủ ba cái mỏ không?](figs/04-vi.svg)
 
 Cả bọn ùa ra, ngã dúi dụi vào nhau. Oliver đếm lại lần nữa. Ngoài này năm con, trong kia ba con.
 
 Bác Enzo đã đặt tay lên cánh cửa. Bỗng cánh vịt mẹ lại ngọ nguậy.
 
-*Còn mấy con nữa?*
+*Còn ai nữa?*
 
 ![Em đếm vịt con trên cỏ đi. Lần này là ai thế nhỉ?](figs/05-vi.svg)
 
-Vịt con thì đủ cả rồi. Vậy đây không phải vịt con. Cái này đen đen, lại còn kêu grừ grừ.
+Vịt con thì đủ cả rồi. Vậy đây không phải vịt con. Cái này đen đen, lại còn kêu rừ rừ.
 
 ![Em có đoán trúng không?](figs/06-vi.svg)
 
@@ -59,11 +59,11 @@ Vịt con thì đủ cả rồi. Vậy đây không phải vịt con. Cái này 
 | Vịt con tám bạn,
 | Năm bạn chạy chơi.
 | Sáu, bảy, tám ơi,
-| Trốn đâu thật kỹ?
-| Cánh mẹ hé tí:
-| Ba mỏ vàng hoe.
+| Trốn đâu mà kỹ?
+| Cánh hé một tí:
+| Ba đứa vàng hoe.
 | Ai nữa? Lắng nghe:
-| Grừ grừ, grừ grừ!
+| Rừ rừ, rừ rừ!
 :::
 
 Vịt mẹ nhìn Euclid rất lâu. Nhìn đôi tai, rồi nhìn cái đuôi.
@@ -84,9 +84,9 @@ Em cần tám củ khoai tây, một cái bát to và một người nữa. Cái
 
 ## Bí mật toán học
 
-> Bắt đầu từ phần em nhìn thấy, rồi đếm tiếp cho đến hết. Số ngón tay là phần đang trốn.
+> Bắt đầu từ phần em nhìn thấy, rồi đếm tiếp cho đến số của cả đàn. Giơ mấy ngón tay thì có bấy nhiêu con đang trốn.
 
-Đó là **phần còn thiếu**. Gộp 5 và 3 được 8.
+Phần đang trốn là **phần còn thiếu**. Đây năm con, còn thiếu ba con, gộp 5 và 3 được 8.
 
 ## Thử nghĩ xem
 
@@ -102,12 +102,12 @@ Em cần tám củ khoai tây, một cái bát to và một người nữa. Cái
 
 **Ý chính.** Bé biết tất cả có mấy, biết một phần, và tìm ra phần kia dù không nhìn thấy. Cách làm là đếm tiếp: từ năm đến tám, mỗi số mới một ngón tay. Sang chương 6, cách này giúp bé làm phép trừ, vì "tám bớt năm còn mấy" cũng là câu hỏi ấy.
 
-**Khi bé nhầm.** Có hai chỗ hay nhầm. Một là bé nói luôn số của cả đàn, như Oliver. Hãy hỏi: "Thế còn những củ ở ngoài này là gì?" Hai là bé giơ ngón tay ngay từ "năm". Hãy cùng bé chạm vào củ cuối cùng ở ngoài, nói "năm", rồi đặt tay lên bát, sau đó mới nói "sáu".
+**Khi bé nhầm.** Bé có thể nhầm ở hai chỗ. Một là bé nói luôn số của cả đàn, như Oliver. Hãy hỏi: "Thế còn những củ ở ngoài này là gì?" Hai là bé giơ ngón tay ngay từ "năm". Hãy cùng bé chạm vào củ cuối cùng ở ngoài, nói "năm", rồi đặt tay lên bát, sau đó mới nói "sáu".
 
-**Ngày mai.** Lúc dọn cơm, chỉ bày ra mấy cái bát thôi. Nói cho bé biết nhà có mấy người ăn. Hỏi còn thiếu mấy cái, rồi mới để bé đi lấy.
+**Ngày mai.** Lúc dọn cơm, hãy bày thiếu vài cái bát. Nói cho bé biết nhà có mấy người ăn. Hỏi còn thiếu mấy cái, rồi mới để bé đi lấy.
 
 ## Ghi chú lịch sử
 
-**Gà con biết gì?** Ở Ý, các nhà khoa học cho mấy chú gà con mới nở sống cùng năm quả bóng màu vàng. Gà con quấn bóng lắm. Khi gà được ba, bốn ngày tuổi, chúng nhìn thấy bóng đi khuất sau hai tấm chắn. Hai quả ở sau tấm này, ba quả ở sau tấm kia. Thế là chẳng còn thấy quả nào. Rồi gà con được thả ra, và phần lớn chúng đi về phía tấm chắn có nhiều bóng hơn. Có lúc mấy quả bóng còn chuyển từ tấm này sang tấm kia ngay trước mắt, mà gà con vẫn tìm đúng. Chưa ai dạy chúng số nào cả.
+**Năm quả bóng vàng.** Ở Ý, các nhà khoa học cho mấy chú gà con mới nở sống cùng năm quả bóng màu vàng. Gà con quấn mấy quả bóng lắm. Khi gà được ba, bốn ngày tuổi, chúng nhìn thấy các quả bóng khuất dần sau hai tấm chắn. Hai quả ở sau tấm này, ba quả ở sau tấm kia. Thế là chẳng còn thấy quả nào. Rồi gà con được thả ra, và phần lớn chúng đi về phía tấm chắn có nhiều quả bóng hơn. Có lúc mấy quả bóng còn chuyển từ tấm này sang tấm kia ngay trước mắt, mà gà con vẫn tìm đúng. Vậy là gà con biết chỗ nào nhiều hơn. Nhưng như thế chưa có nghĩa là gà con biết đếm như em, mỗi quả bóng một số.
 
 *Nguồn: Rosa Rugani và cộng sự, "Arithmetic in newborn chicks", Proceedings of the Royal Society B, 2009, pmc.ncbi.nlm.nih.gov, mở ngày 1 tháng 1 năm 2027.*
