@@ -1,212 +1,160 @@
 ---
 title: Ai đọc ai?
+form: 2
+quote: "Đồng hồ khai đã đọc cú đẩy. Cú đẩy cũng khai y như vậy về đồng hồ. Đã trả tiền làm thêm giờ cho cả hai."
+by: "Phiếu lương của Xưởng Tối"
 ---
 
-::: sofar
-**Chuyện đã qua.** Các đồng hồ của máy bơm đã có nhãn, và có hai cái biết đếm xem người ta đã kéo cần mấy lần. Để biết được điều ấy phải mất một đêm và rất nhiều dầu. Trưa thứ Sáu ông thanh tra mới đến đọc bức tường. Bây giờ là thứ Năm, năm rưỡi sáng, vậy mà ông đã đứng ở cửa và hỏi ai là số 19.
+Cuốn sổ của bác ghi số nặng như một viên đá lát đường, và nó mới rơi từ trên thang xuống đúng một lần. Đó là tối thứ ba kể từ hôm Oliver đẩy thử cỗ máy. Nó lộn hai vòng giữa không trung rồi hạ cánh phẳng lì lên chiếc bánh mì kẹp của Oliver.
+
+Oliver gỡ sổ ra và chùi bơ trên trang giấy. Một góc sổ còn dính bánh nên cậu phải cầm nó nằm ngang, thành thử cậu cũng đọc trang giấy theo chiều ngang. "Trong này ghi là có một cú đẩy đi dọc bức tường để xem các đồng hồ," cậu nói.
+
+"Đồng hồ xem cú đẩy chứ," bác ghi số nói vọng xuống. Bác làm nghề này đã ba mươi năm.
+
+Nhưng sổ ghi đúng như thế thật, và mọi con số đều nằm đúng chỗ. Vậy thì ai đã đọc ai?
+
+## Trang sổ nằm ngang
+
+Đây là trang sổ do bác ghi số viết. Mỗi hàng thuộc về một đồng hồ, mỗi cột là một cú đẩy ai đó đã thử trong ngày.
+
+| Đồng hồ | $(1;\ 1)$ | $(3;\ 1)$ | $(2;\ -1)$ |
+|---|---:|---:|---:|
+| $x+2y$ | 3 | 5 | 0 |
+| $x-y$ | 0 | 2 | 3 |
+| $x$ | 1 | 3 | 2 |
+
+Đọc theo hàng thì một đồng hồ đứng yên, còn các cú đẩy lần lượt đi qua. Đó là việc của đồng hồ. Bây giờ bạn thử đọc theo cột, chẳng hạn cột ở giữa. Ở đó cú đẩy $(3;\ 1)$ đứng yên, còn các đồng hồ lần lượt đi qua: 5, 2, 3. Mỗi đồng hồ ứng với một con số.
+
+![Hình 1. Vẫn chín con số ấy. Bên trái, mỗi hàng thuộc về một đồng hồ. Bên phải, hàng đổi chỗ cho cột và mỗi hàng thuộc về một cú đẩy.](figs/01-vi.svg)
+
+Hãy tưởng tượng một viên thanh tra đi dọc bức tường, trong túi có đúng một cú đẩy. Đến đồng hồ nào ông cũng đẩy cú ấy, ghi lại con số, rồi đi tiếp. Khi đó chính *ông* là một dụng cụ: đưa vào một đồng hồ, ông cho ra một con số. Viên thanh tra mang cú đẩy $v$ được gọi là **phép lấy giá trị** tại $v$, và người ta viết
+
+$$\operatorname{ev}_v(\varphi)=\varphi(v)$$
+
+Hai vế là cùng một con số. Chỉ có dụng cụ và vật được đo là đổi chỗ cho nhau.
+
+Viên thanh tra có công bằng với phép cộng không? Trong câu chuyện đầu tiên, hai đồng hồ được nối chung vào một mặt số. Từ $x+2y$ và $x-y$, ta được $2x+y$. Với cú đẩy $(3;\ 1)$ của mình, viên thanh tra đọc ở đó được $6+1=7$, và đúng là $5+2$. Không thể khác được, vì mặt số nối chung vốn làm ra để chỉ tổng. Cũng thế, ở chiếc đồng hồ có bánh răng tăng gấp ba, ông đọc được con số gấp ba. Vậy viên thanh tra cũng là một phiếm hàm tuyến tính. Chỉ khác là ông làm việc trên không gian các đồng hồ, còn đồng hồ thì làm việc trên không gian các cú đẩy.
+
+Các phiếm hàm trên $V$ tạo thành không gian đối ngẫu $V^{*}$. Đây cũng là một không gian vector như mọi không gian khác, nên lại có không gian đối ngẫu của nó. Người ta gọi đó là **không gian đối ngẫu thứ hai** và viết là $V^{**}$. Mỗi viên thanh tra là một phần tử của không gian ấy.
+
+Ta vẽ được viên thanh tra đúng theo cách đã vẽ đồng hồ. Chỉ cần một mặt phẳng trong đó mỗi *điểm* là một đồng hồ: đồng hồ $ax+by$ đứng ở điểm $(a;\ b)$. Ở đó, viên thanh tra mang cú đẩy $(3;\ 1)$ đọc được $3a+b$. Vậy ông là một chồng đường thẳng song song, và lần này nằm trên các đường là những chiếc đồng hồ.
+
+![Hình 2. Trong mặt phẳng này mỗi điểm là một đồng hồ. Cú đẩy (3; 1) đã thành một chồng đường thẳng: đồng hồ x + 2y nằm trên đường 5, đồng hồ x − y trên đường 2 và đồng hồ x trên đường 3.](figs/02-vi.svg)
+
+::: {.verse}
+**Soi gương**
+
+| Đồng hồ khoe: "Tớ đo cậu đây!"
+| Cú đẩy: "Không, tớ đo cậu này!"
+| Hai bên giở sổ ra so thử,
+| Bên nào cũng số hai trong tay.
 :::
 
-"Cô ấy kia," Isolka nói và trỏ miếng giẻ. "Tôi chỉ là cái thang thôi."
+## Viên thanh tra có khi nào mất cú đẩy không?
 
-Số 19 treo ở hàng dưới cùng, giữa một cái đồng hồ chẳng ai để ý và một cái ống. Vành nó mảnh và đen. Nhãn của nó ghi *1; −2*, chính tay Alice khắc. Nó đang chỉ số không.
+Hai cú đẩy khác nhau cho hai viên thanh tra khác nhau. Với cỗ máy của ta, điều này thấy ngay. Nếu ở đồng hồ nào hai cú đẩy cũng cho cùng một số, thì ở đồng hồ $x$ và đồng hồ $y$ cũng vậy, mà hai chiếc này chỉ thẳng vị trí của hai tay gạt. Trong một không gian bất kỳ, ta lập luận như sau. Cho $u$ và $v$ khác nhau. Khi ấy $u-v$ không phải vector 0, nên có thể lấy nó làm vector đầu tiên của một cơ sở. Đồng hồ đầu tiên của cơ sở đối ngẫu chỉ 1 với nó. Chiếc đồng hồ này phân biệt được $u$ và $v$, vì hai số chỉ của nó chênh nhau 1.
 
-Irmirk, thanh tra đồng hồ đo, đặt cái cặp đen xuống sàn, nhìn quanh tìm một chỗ khô để bỏ mũ, rồi thôi, cứ đội. Ông xì mũi. Sau đó ông lấy trong cặp ra một quyển sách màu xám, mỏng và rất sạch.
+Câu hỏi kia khó hơn. Liệu có viên thanh tra nào chẳng mang cú đẩy nào mà vẫn trả lời công bằng không? Giả sử có một người lạ đi dọc bức tường. Ta được hỏi ông ta về từng đồng hồ, nhưng không được nhìn vào túi. Ta hỏi về $x$, ông ta đáp 5. Ta hỏi về $y$, ông ta đáp 1. Thế là ta biết hết phần còn lại, vì ông ta công bằng: về $ax+by$, ông ta buộc phải nói $5a+b$. Nhưng cú đẩy $(5;\ 1)$ cũng nói đúng như thế. Vậy trong túi ông ta chính là cú ấy.
 
-"*Sách số đọc đúng* của Sở," ông nói. "Trong này ghi mỗi đồng hồ của máy bơm phải chỉ bao nhiêu. Hai mươi ba con số. Số 19 phải là ba. Tháng Chạp năm ngoái nó chỉ hai. Suốt năm tôi không quên được chuyện đó."
+Trong mọi không gian hữu hạn chiều, chuyện đều diễn ra như vậy. Ở đó $V$ và $V^{*}$ có cùng số chiều, $V^{*}$ và $V^{**}$ cũng thế. Các viên thanh tra không cần nhiều chỗ hơn các cú đẩy, cú đẩy khác nhau thì cho thanh tra khác nhau, nên không còn dư viên thanh tra nào. Trong túi viên nào cũng có một cú đẩy.
 
-"Thiếu có một," Isolka nói. "Cô ấy có làm hại ai bao giờ đâu."
+## Hai nhân viên văn phòng
 
-"Bây giờ nó chỉ không mà," Oliver nói. Cậu ngồi ở bậc thang dưới cùng, chân mới đi được một chiếc giày.
+Oliver khoái chí và đi luôn một bước nữa. "Đồng hồ có cùng số chiều với cú đẩy," cậu nói, "vậy đồng hồ cũng chỉ là cú đẩy mà thôi."
 
-"Thế còn tệ hơn," Irmirk nói. Ông rút trong túi áo gi lê ra một mảnh giấy đỏ và dán lên số 19. Rồi ông nhìn sang cái bên cạnh, nhìn vào sách, và đứng sững. Ông nhìn cái tiếp theo.
+Câu ấy cậu đã nói một lần rồi, hôm cầm viên phấn. Lần này giáo sư bảo cậu sang văn phòng, nơi có hai nhân viên ngồi quay lưng vào nhau. Người thứ nhất có một danh sách thanh nối, người thứ hai có một danh sách khác. Cả hai nhận chung một việc: "Xin viết ra chiếc đồng hồ ứng với cú đẩy $(1;\ 0)$."
 
-"Nhưng *cái nào* cũng chỉ không," ông nói.
+Người thứ nhất dùng hai thanh đơn giản $(1;\ 0)$ và $(0;\ 1)$. Cơ sở đối ngẫu của chúng là $x$ và $y$. Cú đẩy đã cho là thanh thứ nhất của anh, nên anh viết đồng hồ thứ nhất: $x$.
 
-"Máy bơm đang tắt," Dunmirra nói.
+Người thứ hai dùng hai thanh $b_1=(2;\ 1)$ và $b_2=(1;\ 1)$ với hai đồng hồ $\varphi_1=x-y$ và $\varphi_2=-x+2y$. Với anh, cú đẩy ấy là $b_1-b_2$. Thế là anh viết $\varphi_1-\varphi_2=(x-y)-(-x+2y)=2x-3y$.
 
-"Sách không ghi điều đó." Ông hắt hơi. "Sách ghi số đọc đúng. Không có chữ nào về máy bơm cả. Cái nào đọc không đúng thì tháo xuống. Năm nay mới có lệnh ấy." Và ông bắt đầu dán giấy đỏ, hết mảnh này đến mảnh khác, gọn gàng và thẳng tắp. Nhìn cũng biết ông chẳng vui gì. Dán đến mảnh thứ mười sáu thì Isolka đứng chắn trước cái thang, không cho ông đẩy đi nữa.
+![Hình 3. Hai nhân viên, một cú đẩy, hai câu trả lời. Không ai làm sai bước nào.](figs/03-vi.svg)
 
-![Hình 1. Thứ Năm, năm rưỡi sáng. Trong sách, đồng hồ nào cũng có một số đọc đúng, còn trên tường thì cái nào cũng chỉ không.](figs/1-inspector.svg)
+Hai người so giấy với nhau và tái mặt. Họ hỏi đâu mới là câu trả lời đúng. Nhưng chẳng có câu nào là câu đúng cả. Mỗi cơ sở cho một phép ghép giữa $V$ và $V^{*}$, ghép đủ cả và không lẫn vào nhau, nhưng cơ sở khác thì có thể ra phép ghép khác. Chừng nào chưa nói rõ dùng cơ sở nào, chừng ấy không ai bảo được đồng hồ nào ứng với cú đẩy nào. Cùng số chiều thôi thì chưa đủ.
 
-## Tháng Chạp năm ngoái
+Giáo sư bèn giao việc thứ hai: "Xin viết ra viên thanh tra ứng với cú đẩy $(1;\ 0)$." Hai người viết cùng một dòng: với đồng hồ $ax+by$, ông ta nói $a$. Bởi viên thanh tra sinh ra từ một quy tắc, "đọc số chỉ tại cú đẩy này", và quy tắc ấy không nhắc đến thanh nối nào. Ai làm theo cũng gặp cùng một viên thanh tra. Vì vậy người ta không cần phân biệt cú đẩy với viên thanh tra mang nó, và viết luôn $V^{**}=V$.
 
-"Năm ngoái thì thế nào ạ?" Alice hỏi.
+| Từ | Đến | Cùng số chiều? | Phép ghép có cần cơ sở không? |
+|---|---|---|---|
+| cú đẩy $V$ | đồng hồ $V^{*}$ | có | có, và cơ sở khác có thể cho phép ghép khác |
+| cú đẩy $V$ | thanh tra $V^{**}$ | có | không, quy tắc là $\operatorname{ev}_v(\varphi)=\varphi(v)$ |
 
-"Năm ngoái thì tuyệt," Irmirk nói. "Cái nào cũng đúng, trừ số 19. Tôi đã khen bức tường này trong báo cáo. Những năm trước đó thì phải nói thật là chẳng mấy cái đúng. Có năm được một cái, có năm được hai. Lần nào tôi cũng ghi lại. Sở chưa bao giờ trả lời."
+Các nhà toán học gọi phép ghép loại thứ hai là phép ghép **tự nhiên**: quy tắc của nó không đòi ai phải chọn gì.
 
-"Thế tháng Chạp năm ngoái bác có làm gì khác không ạ?" Alice hỏi Isolka.
+![Hình 4. Đường từ V sang không gian đối ngẫu cần một cơ sở, đường tiếp theo cũng vậy. Con đường phía dưới đi thẳng tới không gian đối ngẫu thứ hai mà không cần cơ sở.](figs/04-vi.svg)
 
-Isolka nghĩ. "Không. Tôi lau." Bà lau. "Chỉ có máy bơm bị kẹt. Kẹt cả tuần. Trời lạnh quá, dầu đặc lại, chẳng cần nào gạt nổi."
+Hai con đường trong Hình 4 có dẫn tới cùng một viên thanh tra không? Còn tùy cơ sở. Người thứ nhất đưa $(1;\ 0)$ sang đồng hồ $x$. Nếu anh vẫn dùng cơ sở $x$, $y$ thì bước sau dẫn tới viên thanh tra nói 1 về $x$ và nói 0 về $y$. Đó là viên mang cú đẩy $(1;\ 0)$, và đường phía dưới cũng dẫn tới đấy. Nhưng giả sử người thứ hai làm bước sau, với cơ sở $\varphi_1$, $\varphi_2$. Với anh này, $x$ là $2\varphi_1+\varphi_2$, nên anh tới viên thanh tra nói 2 về $\varphi_1$ và nói 1 về $\varphi_2$. Trong túi viên ấy lại là cú đẩy $2b_1+b_2=(5;\ 3)$.
 
-"Lúc ấy mặt số đứng ở đâu ạ?"
+## Phim và khán giả
 
-"Tôi có nhìn mặt số đâu," Isolka nói. "Tôi nhìn đồng hồ."
+Nhiều chương trình gợi ý phim dựa trên chính một bảng đọc được hai chiều như thế. Ta tả một bộ phim bằng hai con số, chẳng hạn 3 màn hài hay và 1 cảnh rượt đuổi. Ta cũng tả một khán giả bằng hai con số: anh ta cho 2 điểm mỗi màn hài và 1 điểm mỗi cảnh rượt đuổi. Vậy phim này được anh ta chấm $2\cdot3+1\cdot1=7$ điểm.
 
-Oliver đi nốt chiếc giày thứ hai, nhưng nhầm chân, vì mắt cậu đang nhìn quyển sách. Trong ấy ghi: *Vành đỏ. Ba. Vành xanh. Trừ hai. Số 7. Sáu.*
+Với rạp chiếu phim, khán giả là những đồng hồ, còn phim lần lượt đi qua. Với nhà làm phim, bộ phim là viên thanh tra, lần lượt đến gặp từng khán giả để xem ai sẽ thích. Chương trình gợi ý phim có thể làm việc với những danh sách như thế, nhưng dài hơn nhiều. Nó đoán các con số từ những lần chấm điểm cũ.
 
-"Cho cháu xem với," cậu nói, và không đợi trả lời. "Đây không phải là số chúng *phải* chỉ. Đây là số chúng *đã* chỉ." Cậu lật trang. "Có người đã đứng đây với cây bút chì, chừng bốn mươi năm trước, và chép cả dãy. Chép trong một buổi sáng. Mà sáng hôm ấy máy bơm phải đứng ở một chỗ nào đó."
+## Viên thanh tra túi rỗng
 
-"Sách không ghi là chỗ nào," Irmirk nói.
+Trên chiếc kệ vô tận, câu chuyện kết thúc khác. Bây giờ $V$ là không gian của mọi đa thức. Lần trước ta đã gặp các đồng hồ hệ số, mỗi lũy thừa một chiếc, và đồng hồ $\sigma$ chỉ tổng của mọi hệ số. Không tổ hợp nào của những chiếc kia làm ra được $\sigma$. Vậy các đồng hồ hệ số cùng với $\sigma$ độc lập tuyến tính, và chúng là một phần của một cơ sở của $V^{*}$. Bước cuối này ta tạm tin mà không chứng minh. Đó là lời hứa ở Chương 1: mọi họ độc lập đều mở rộng được thành cơ sở.
 
-"Không ghi," Oliver nói. "Sách tưởng chuyện ấy không quan trọng."
+Trên một cơ sở như thế, ta được tùy ý đặt câu trả lời cho một viên thanh tra. Cho viên thanh tra $\theta$ (đọc là "tê-ta") nói 0 với mỗi đồng hồ hệ số, nói 1 với $\sigma$ và nói 0 với mọi chiếc còn lại của cơ sở đã chọn. Trong túi ông có đa thức nào? Mọi hệ số của nó phải bằng 0, vì ông nói thế. Vậy đó là đa thức 0. Nhưng khi ấy tổng các hệ số cũng bằng 0, mà ông lại nói 1.
 
-Quyển sách có hai mươi ba con số mà không có chữ nào về máy bơm. Đọc nó, ta có tìm ra được hai mặt số đã đứng ở đâu không? Và cần đến mấy con số? Trong trò chơi có sáu đồng hồ và ba quyển sách. Bạn thử xem rồi hãy đọc tiếp.
+![Hình 5. Viên thanh tra nói 0 với từng hệ số và nói 1 với tổng của chúng. Không đa thức nào làm được như vậy.](figs/05-vi.svg)
 
-::: {.play #right-readings}
-![](figs/play-still.svg)
+Vậy là túi ông rỗng. Trên chiếc kệ vô tận, vector vẫn là thanh tra, và vector khác nhau vẫn là thanh tra khác nhau, nhưng có những thanh tra không ứng với vector nào. Không gian vô hạn chiều nào cũng có một viên như thế, và cách tìm vẫn vậy: lấy một cơ sở, các đồng hồ tọa độ của nó, và dùng làm $\sigma$ chiếc đồng hồ cho số 1 với mọi phần tử của cơ sở. Lần nào ta cũng phải dựa vào lời hứa về các cơ sở. Lời hứa ấy bảo rằng có $\theta$, nhưng không cho ta biết ông trả lời thế nào về mọi đồng hồ.
 
-**Máy bơm ở trong sách.** Dưới mỗi đồng hồ là con số mà quyển sách ghi cho nó. Hãy xoay hai mặt số cho đến khi các đồng hồ khớp với sách. Trong hai quyển đầu có một số in sai, nên khớp năm cái là đủ. Quyển thứ ba thì lạ, có khi trong đó chẳng có máy bơm nào. Làm trên giấy thì thế này: đồng hồ đỏ là trái trừ phải, và sách ghi 3. Đồng hồ *3; 0* là ba lần trái, và sách ghi 12. Hai mặt số đứng ở đâu?
+## Con đường đã đi
+
+![Hình 6. Từ cuốn sổ nằm ngang đến viên thanh tra túi rỗng.](figs/06-vi.svg)
+
+Giáo sư mua đền Oliver một chiếc bánh mì kẹp mới. Bác ghi số nhận lại sổ, nhìn trang giấy nằm ngang một hồi lâu, rồi vẽ vào hai lề mỗi bên một mũi tên nhỏ.
+
+::: {.verse}
+**Làm thêm giờ**
+
+| Hàng ngang đọc hết một lần,
+| Cột rồi cũng đọc, chẳng cần hơn nhau.
+| Chín con số, trước như sau,
+| Tiền công chia đúng hai đầu, thế thôi.
 :::
 
-Oliver làm bằng cần gạt, vì bây giờ cậu tin đồng hồ đỏ với đồng hồ xanh hơn tin bất cứ ai. "Đỏ ba, xanh trừ hai," cậu nói. "Vậy là kéo đỏ ba lần, đẩy xanh ngược lại hai lần." Dunmirra lót một cái xô dưới máy bơm cho chắc, rồi cậu kéo. Hai và một, bốn và hai, sáu và ba. Rồi cậu đẩy. Mặt số về năm và hai, rồi về bốn và một.
-
-"Bốn và một," Alice nói đúng lúc ấy. Cô không hề nhìn máy bơm. Cô đang ngồi trên cái cặp của ông thanh tra, tay cầm một thanh thiếc. "Em không cần cần gạt. Đỏ cộng với xanh thì bên trái không còn gì, bên phải còn một. Vậy mặt phải là ba bớt hai. Là một. Còn đỏ thì bảo mặt trái hơn mặt phải ba."
-
-"Giống hệt nhau," Oliver nói.
-
-"Phải giống chứ. Cùng một buổi sáng mà," Alice nói.
-
-Isolka đi dọc hàng đồng hồ mà đọc, còn Irmirk giơ quyển sách sát vào mắt. "Số 7, sáu," bà đọc. "Sáu," Irmirk nói. "Số 12, mười hai." "Mười hai." "Số 16, mười một." "Mười một." Sau mỗi cái, ông gỡ một mảnh giấy, gấp lại rồi cất vào túi áo. Tay ông đã nhanh hơn trước.
-
-"Số 19," Isolka đọc. "Hai."
-
-"Ba," Irmirk nói.
-
-![Hình 2. Máy bơm đứng ở bốn và một. Sáu đồng hồ, và dưới chúng là những con số trong sách. Năm cái khớp.](figs/2-book.svg)
-
-## Bác là cái máy bơm
-
-"Đúng như tôi nói," Irmirk bảo. Ông cũng hơi tiếc. "Hai mươi hai cái đúng, và số 19."
-
-Oliver liếc nhìn ông, nhìn quyển sách, rồi lại nhìn ông.
-
-"Bác đi dọc bức tường," cậu nói chậm rãi, "và gặp cái đồng hồ nào bác cũng có một con số cho nó. Số 7, sáu. Đỏ, ba."
-
-"Nghề của tôi là thế."
-
-"Máy bơm cũng làm đúng như thế. Nó đứng đấy, và đồng hồ nào cũng được nó cho một con số." Cậu nói nhanh dần. "Từ trước đến giờ cháu cứ tưởng đồng hồ đọc máy bơm. Nhưng nói ngược lại cũng được. Máy bơm đọc đồng hồ! Mình treo lên một cái, cái nào cũng được, cả cái chưa ai làm ra, là máy bơm nói ngay một số." Cậu lấy hơi. "Bác cầm quyển sách thì bác cũng làm y như máy bơm. Bác *là* cái máy bơm. Bác là máy bơm ở bốn và một."
-
-Chưa ai nói với Irmirk như thế bao giờ. Ông cúi xuống nhìn cái áo gi lê của mình.
-
-"Ở bốn và một," ông nói.
-
-"Mà hỏi đồng hồ đỏ với xanh hay hỏi cái khác thì cũng vậy thôi ạ," Alice nói. "Cháu lấy hai cái ấy vì tiện. Hỏi số 7 với số 12 thì bác vẫn ở bốn và một."
-
-"Chẳng cần cái cần gạt nào nữa," Oliver nói. "Đêm qua cháu đổi có một cần mà sai luôn hai đồng hồ. Nhưng bác thanh tra thì không ai làm cho sai được. Cứ để máy bơm đứng đó rồi đọc thôi."
-
-Giáo sư Abel nãy giờ vẫn vẽ gì đó trên sàn, ở chỗ khô cuối cùng. Đó là một cái bảng. Bên trái là các đồng hồ, cái nọ dưới cái kia. Phía trên là các vị trí, cái nọ cạnh cái kia.
-
-![Hình 3. Mỗi hàng là một đồng hồ, mỗi cột là một vị trí. Cột vàng là ông thanh tra.](figs/3-table.svg)
-
-"Đi theo hàng thì một đồng hồ đọc mọi vị trí," ông nói. "Đi theo cột thì một vị trí đọc mọi đồng hồ. Chỗ chúng gặp nhau có một con số, và nhìn con số thì không biết ai đã đọc ai."
-
-"Thế thì chẳng ai làm chủ ai cả," Alice nói.
-
-"Sở mà nghe được thì buồn lắm đấy," giáo sư nói.
-
-## Số 19
-
-"Dù sao sách cũng ghi là ba," Irmirk nói. "Tôi không thể tự dưng nghe theo một cái đồng hồ. Sách là sách."
-
-"Ông đọc lại cái xanh giúp tôi được không?" Isolka nói. Một lúc lâu rồi bà chưa nói gì. Bà đặt một ngón tay lên mặt kính số 19, một ngón lên mặt kính cái xanh, nhẹ thôi, như người ta bắt mạch. "Còn cháu thì xoay cái gì đi. Xoay gì cũng được."
-
-Oliver xoay. Hai cây kim nhúc nhích. Kim xanh nghiêng sang trái một chút thì kim số 19 nghiêng sang phải đúng chừng ấy. Cậu xoay lại, và chúng đổi bên cho nhau.
-
-"Ba mươi năm nay chúng vẫn thế," bà nói. "Cái này run sang bên này thì cái kia run sang bên kia. Tôi cứ tưởng chúng giận nhau."
-
-Alice giơ hai cái nhãn sát vào nhau. *−1; 2* và *1; −2*.
-
-"Cô ấy là cái xanh lộn ngược," cô nói. "Cái xanh nói gì thì cô ấy nói trái lại. Ở vị trí nào cũng thế." Rồi cô nhìn ông thanh tra. "Sách của bác ghi cái xanh bao nhiêu ạ?"
-
-"Trừ hai," Irmirk đọc. Và một lúc lâu sau: "À."
-
-"Không có vị trí nào mà cái xanh chỉ trừ hai còn cô ấy lại chỉ ba," Oliver nói. "Máy bơm muốn đứng đâu thì đứng. Ai đọc như thế thì không phải là máy bơm. Người ấy chẳng ở đâu cả."
-
-"Trừ khi đó là số hai," Irmirk nói.
-
-"Thế thì bác ở bốn và một, cùng với tất cả."
-
-Irmirk rút trong túi áo ra một mẩu bút chì rất ngắn. Ông giơ nó trên quyển sách, và nó run như kim đồng hồ. Bốn mươi năm nay chưa ai viết thêm chữ nào vào *Sách số đọc đúng*. Ông gạch con số ba. Ông viết bên cạnh một số hai, rồi ngày tháng, rồi một chữ *I* nhỏ.
-
-"Ba mươi chín bản báo cáo," ông nói. "Mà gần như cái gì tôi chê cũng đều đúng cả." Ông tự tay bóc mảnh giấy khỏi mặt kính, và vì còn dính chút hồ, ông hà hơi rồi lấy khăn mùi xoa lau.
-
-"Khăn khác cơ," Isolka nói, nhưng bà để cho ông lau.
+Trong sổ có một trang gần như toàn số 0. Oliver định xé nó đi, vì nó chẳng nói gì. "Để yên đấy," bác ghi số bảo. "Trang ấy tả một nơi bác chưa từng đặt chân đến." Những chiếc đồng hồ chẳng chỉ gì cả thì cho ta biết được điều gì?
 
 ## Bí mật toán học
 
-Một đồng hồ $f$ nhận một vị trí $\mathbf v$ và cho ra con số $f(\mathbf v)$. Nếu ta giữ yên vị trí và cho các đồng hồ lần lượt đi qua, thì chính vị trí nhận một đồng hồ và cho ra một con số:
+> **Không gian đối ngẫu thứ hai.** Cho $V$ là không gian vector trên trường $F$. Không gian đối ngẫu thứ hai của nó là $V^{**}=(V^{*})^{*}$, không gian của các phiếm hàm tuyến tính trên $V^{*}$.
+>
+> **Phép lấy giá trị.** Với $v$ thuộc $V$, ánh xạ $\operatorname{ev}_v:V^{*}\to F$, $\operatorname{ev}_v(\varphi)=\varphi(v)$, là tuyến tính, nên nó thuộc $V^{**}$. Ánh xạ $E:V\to V^{**}$, $E(v)=\operatorname{ev}_v$, cũng tuyến tính.
+>
+> **Đơn ánh.** Với mọi $V$, ánh xạ $E$ là đơn ánh: với mỗi $v\neq0$ có một $\varphi$ thuộc $V^{*}$ sao cho $\varphi(v)\neq0$.
+>
+> **Hữu hạn chiều.** Nếu $V$ hữu hạn chiều thì $E$ là một đẳng cấu. Nó được định nghĩa mà không cần cơ sở, và người ta viết $V^{**}=V$.
+>
+> **Vô hạn chiều.** Nếu $V$ vô hạn chiều thì $E$ không phải toàn ánh. (Chứng minh dùng đến điều này: mọi họ độc lập tuyến tính đều mở rộng được thành cơ sở.)
 
-$$\hat{\mathbf v}(f)=f(\mathbf v)$$
+Hai ngôi sao trong $V^{**}$ có nghĩa là: lấy không gian đối ngẫu, rồi lại lấy không gian đối ngẫu của không gian vừa có. $\operatorname{ev}_v(\varphi)$ đọc là "phép lấy giá trị tại $v$, áp dụng cho phi". Đơn ánh nghĩa là hai phần tử khác nhau có ảnh khác nhau, còn toàn ánh nghĩa là phần tử nào của đích cũng là ảnh của một phần tử nào đó.
 
-Người đọc $\hat{\mathbf v}$ này cũng cộng sòng phẳng. Gặp hai đồng hồ cộng lại, nó nói đúng tổng của hai số nó nói cho từng cái, $\hat{\mathbf v}(f+g)=\hat{\mathbf v}(f)+\hat{\mathbf v}(g)$, vì người ta cộng đồng hồ là cộng như thế. Vậy nó là một phiếm hàm tuyến tính trên không gian $V^*$, tức là một cái đồng hồ để đo các đồng hồ. Tất cả những người đọc như thế làm thành **không gian đối ngẫu kép** $V^{**}$.
+## Sổ tay của Alice
 
-Có hai điều cần nói. Hai vị trí khác nhau là hai người đọc khác nhau, vì bao giờ cũng có một đồng hồ phân biệt được chúng. Và nếu máy chỉ có hữu hạn mặt số thì **người đọc sòng phẳng nào cũng là một vị trí**. Đó là vì $V^*$ có cùng số chiều với $V$, và $V^{**}$ có cùng số chiều với $V^*$, nên không còn chỗ cho người đọc nào khác. Vì vậy Oliver mới tìm được máy bơm ở trong sách, và vì vậy một quyển sách không sòng phẳng thì chẳng có máy bơm nào ở trong.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Phép lấy giá trị tại $v$ | Thanh tra có một cú đẩy trong túi | Biến một vector thành một phiếm hàm |
+| Không gian đối ngẫu thứ hai | Cuốn sổ nằm ngang | Đổi vai đồng hồ và cú đẩy |
+| Đơn ánh | Thế nào cũng có đồng hồ thấy chỗ khác | Kiểm tra hai vector có bằng nhau không |
+| $V^{**}=V$ | Túi không bao giờ rỗng | Đọc lại một định lý khi đổi vai $V$ và $V^{*}$ |
+| $V$ và $V^{*}$ | Hai nhân viên, hai câu trả lời | Không ghép chúng khi chưa nói rõ cơ sở |
+| Kệ vô tận | Viên thanh tra túi rỗng | Biết dấu bằng ấy hết đúng ở đâu |
 
-Mà chẳng cần đến cần gạt. Khi chưa ai chọn cần thì một vị trí không có đồng hồ nào của riêng mình. Với hai cần đơn giản $(1,0)$ và $(0,1)$, ta sẽ giao cho $(4,1)$ đồng hồ có nhãn $4;1$. Còn với cần đỏ và cần xanh thì $(4,1)$ là ba lần đỏ bớt hai lần xanh, và ta sẽ giao cho nó ba đồng hồ đỏ bớt hai đồng hồ xanh:
+## Thử nghĩ xem
 
-$$3\cdot(1,-1)-2\cdot(-1,2)=(5,-7)$$
+1. Viên thanh tra mang cú đẩy $(1;\ 2)$ đến chỗ đồng hồ $3x-y$. Ông ghi số mấy? Hãy kể một đồng hồ khác mà ông cũng ghi đúng số ấy.
+2. Một người lạ nói 4 về đồng hồ $x+y$ và nói 2 về đồng hồ $x-y$. Trong túi người ấy là cú đẩy nào?
+3. Một nhân viên thứ ba dùng hai thanh $(1;\ 0)$ và $(0;\ -1)$. Anh viết đồng hồ nào cho $(1;\ 0)$, và đồng hồ nào cho $(0;\ 1)$? Anh cho cùng kết quả với ai trong hai người kia?
 
-Ra một đồng hồ khác. Nhưng người đọc ứng với $(4,1)$ thì trong cả hai trường hợp vẫn là một, vì ta chỉ để máy bơm đứng đó rồi đọc. Các nhà toán học gọi như thế là **tự nhiên**, và họ muốn nói đúng điều này: chưa ai phải chọn cái gì cả.
-
-## Câu đố
-
-1. Trong sách của một xưởng khác, cái đỏ chỉ 1 và cái xanh chỉ 2. Máy bơm đứng ở đâu? Sách phải ghi bao nhiêu cho số 7 và cho số 19?
-2. Một trang sách bị ướt. Chỉ còn đọc được đồng hồ *3; 0* là 12 và đồng hồ *3; −1* là 11. Thế đã đủ để tìm ra máy bơm chưa?
-3. Isolka kể: "Có lần cả hai mươi ba đồng hồ đều chỉ không, mà máy bơm thì không đứng ở không và không." Có thể thế được không?
-
-::: answers
-**1.** Đỏ cộng xanh là mặt phải, nên mặt phải ở số 3. Đỏ bảo mặt trái hơn một, vậy là 4. Số 7 là $4+2\cdot3=10$, còn số 19 là $-2$. **2.** Đủ. Mặt trái ở $12:3=4$, mặt phải ở $12-11=1$. **3.** Không. Đồng hồ *3; 0* chỉ không thì mặt trái phải ở số không. Khi ấy muốn cái đỏ chỉ không thì mặt phải cũng phải ở số không. Còn ở mọi vị trí khác đều có một đồng hồ nhận ra.
+::: {.answers}
+**Lời giải.** 1. Ông ghi $3\cdot1-2=1$. Đồng hồ $x$ cũng cho ông số 1, và mọi đồng hồ $ax+by$ có $a+2b=1$ đều vậy. 2. Tổng hai đồng hồ là $2x$, nên $2x=6$ và $x=3$. Hiệu của chúng là $2y=2$, nên $y=1$. Trong túi là $(3;\ 1)$. 3. Cơ sở đối ngẫu của anh là $x$ và $-y$. Với $(1;\ 0)$ anh viết $x$. Cú đẩy $(0;\ 1)$ bằng $-1$ lần thanh thứ hai của anh, nên anh viết $-1\cdot(-y)=y$. Anh khớp với người thứ nhất ở mọi cú đẩy, dù dùng thanh khác. Vậy hai cơ sở khác nhau có thể cho cùng một phép ghép, nhưng không bắt buộc phải thế.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một cái Sở đi soát đồng hồ bằng quyển sách không ghi vị trí thì chắc chỉ sau một năm là phải nhận ra, ta mong là thế. Và đồng hồ thật không bao giờ chỉ đúng hẳn, nên thanh tra thật phải hỏi thêm sai số được phép là bao nhiêu. Điều Oliver nói về máy bơm thì hoàn toàn đúng. Nhưng nó đúng là vì máy bơm có hai mặt số, hoặc tám, hoặc một nghìn. Nếu một cái máy có vô hạn mặt số thì sẽ có những người đọc sòng phẳng mà không phải là vị trí nào cả.
+**Vị giáo sư trong giới buôn đồ cổ.** Người ta nhận ra những phép dựng không phụ thuộc vào cách chọn từ lâu trước khi có từ để gọi chúng. Năm 1942, Samuel Eilenberg và Saunders Mac Lane cho cụm từ "đẳng cấu tự nhiên" một nghĩa rõ ràng, và năm 1945 họ công bố lý thuyết tổng quát về các phạm trù. MacTutor kể rằng Eilenberg còn một cuộc đời thứ hai: ông sưu tầm và buôn bán tác phẩm nghệ thuật Nam Á và Đông Nam Á, và giới ấy gọi ông là "Giáo sư". Năm 1987 ông tặng một phần lớn bộ sưu tập cho Bảo tàng Metropolitan ở New York. Đáp lại, bảo tàng góp tiền lập một ghế giáo sư thỉnh giảng về toán ở Đại học Columbia.
 
-## Trên bến tàu
-
-Mọi người uống trà trên cầu thang, vì chỗ ấy khô. Irmirk uống đứng. Ở mặt trong bìa quyển sách xám có mấy câu thơ nhỏ, cùng nét chữ mảnh với các con số. Xưa nay ông vẫn tưởng người đóng sách đùa.
-
-::: verse
-| Hàng rằng: ta đọc cột đây,
-| cột rằng: chính cột đọc ngay cả hàng.
-| Gặp nhau một số rõ ràng,
-| hai bên cùng đọc, vẻ vang cả hai.
-:::
-
-"Người viết mấy câu này biết là mình đã quên ghi vị trí," Alice nói.
-
-"Hoặc người ấy muốn xem chúng ta mất bao lâu," Irmirk nói. Ông đếm trên ngón tay. Rồi ông đặt chén xuống, mở cặp và lấy ra tờ giấy thứ hai.
-
-"Giờ đến căn phòng," ông nói. "Mười sáu đồng hồ, và chưa ai vào trong ấy bao giờ. Sổ tôi ghi là có năm cái chỉ không. Lúc nào cũng không. Suốt bốn mươi năm." Ông là người chính xác, và ông không thích điều mình sắp phải nói. "Năm cái ấy chết rồi."
-
-Sau bức tường có gì đó kêu ù ù, và năm cây kim không nhúc nhích.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Vị giáo sư có hai bộ sưu tập**
-
-Ở New York, Samuel Eilenberg nổi tiếng hai lần. Trong giới toán học, Eilenberg nổi tiếng nhờ một ngôn ngữ mới. Năm 1942 Eilenberg và Saunders Mac Lane đưa ra hai từ *functor* và *natural isomorphism*, đến năm 1945 thêm *category* và *natural transformation*. Từ đó chữ "tự nhiên" như Alice với ông thanh tra hiểu đã có một nghĩa chính xác. Giới sưu tập nghệ thuật thì chẳng biết gì về chuyện ấy. Ở đó người ta gọi Eilenberg là "Giáo sư", và điều đáng kể là một trong những bộ sưu tập nghệ thuật Đông Nam Á quan trọng nhất thế giới. Năm 1987 phần lớn bộ ấy được tặng cho Bảo tàng Metropolitan. Bảo tàng bèn góp nhiều tiền để lập một ghế giáo sư thỉnh giảng về toán.
-
-*Nguồn: MacTutor History of Mathematics, "Samuel Eilenberg", có trích lời Hyman Bass.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Mỗi lỗi một đồng vàng**
-
-Hồi chưa có máy tính, muốn biết một lôgarit thì người ta tra sách, và một số in sai có thể làm hỏng cả bài tính. Jurij Vega sinh ở một làng tại Slovenia và dạy toán cho pháo binh ở Viên. Năm 1783 Vega in quyển bảng số đầu tiên, định làm cho thật rẻ mà thật đúng. Lính trong trường giúp tính các con số. Vega tin vào chúng đến mức treo thưởng: ai tìm ra một lỗi thì được một đồng đu ca vàng. Bảng chính ghi lôgarit của mọi số từ 1 đến 100 000, với bảy chữ số sau dấu phẩy. Hai trăm năm sau, Slovenia in hình Vega lên tờ bạc 50 tolar.
-
-*Nguồn: MacTutor History of Mathematics, "Jurij Vega".*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Căn phòng tả từ bên ngoài*, ở đó năm cái đồng hồ chẳng nói gì, còn Alice thì lắng nghe.
-
-**Quay lại:** 3.2, *Của mình thì một, của người thì không*, ở đó một cái cần làm sai hai cái đồng hồ. Và A1 5.5, *Người đưa thư có hai tấm bản đồ*, ở đó số nhà thì tùy bản đồ, còn ngôi nhà thì không.
-
-**Bưu thiếp từ ga N7** (Giải tích hàm): *"Oliver thân mến, máy của chúng tôi có vô hạn mặt số, nên có những người đọc sòng phẳng mà không phải là vị trí nào. Máy nào đọc kiểu gì cũng ra vị trí thì chúng tôi gọi là phản xạ, và bán đắt hơn. Edmund & Sons, chi nhánh Vô Tận."*
-
-**Trong Math3 Handbook:** A2, mục 3.3, định nghĩa `def:dual-evaluation-map`, mệnh đề `prop:dual-evaluation-injective`, định lý `thm:dual-double-dual`, ví dụ `ex:dual-iso-depends`, mệnh đề `prop:dual-double-dual-infinite`.
-:::
+*Nguồn: MacTutor History of Mathematics Archive, "Samuel Eilenberg".*

@@ -1,116 +1,175 @@
-"""The pictures of A2 2.4: the ring between the lamp and two curtains, the net, three directions of which one arrives, and the thin steam."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, arrow, line, person, save, text
+"""The pictures of A2 2.4: the dials behind the curtains, two ways to one number, the scale, the book, the ramp."""
+from math import cos, radians, sin
 
-DARK, FLOOR, STEAM, IRON, SHADE = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#7b828a'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-GERDISK = ('officer', dict(h=146, coat='#3d4f6b', hair='#77736c'))
-GILMIRK = ('magnus', dict(h=126, coat='#8a7345', hair='#6b4a2f'))
+from kit import person
+from sheet import BLUE, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import BUCKET, MOMENTS, RAMP, SPRING, TRUE, add, steps
+
+STOKER, CLOTH = ('clara', dict(coat='#8a3b2a', hair='#5b5b5b')), '#b9b4ab'
+TEXT = {
+    'en': dict(cols=('no curtain', 'the first curtain', 'both curtains'), moment='moment', bare='the three dials', one='behind the first curtain',
+               two='one number', stepone='forget U', steptwo='forget W/U', direct='forget W', hour='hour', scale='the scale shows',
+               rows=('true', 'bucket', 'bucket and spring'), steps='steps', space='in space', above='from above', spine='the spine U', point='U is the point 0',
+               ramp='ramp U', floor='floor W', height='height', line='level line',
+               road=[('Two curtains', '3, then 2, then 1'), ('Third theorem', 'forget in steps'), ('Condition', 'U lies in W'),
+                     ('The book', 'pages become lines'), ('The ramp', 'level lines and layers'), ('One method', 'map, kernel, image')],
+               titles=['The three dials at three moments: bare, behind the first curtain, and behind both curtains, where only 7 is left',
+                       'A triangle: from V to V/U and on to V/W, and straight from V to V/W, with the example (5, 4, 7), (4, 7), 7',
+                       'What the scale shows in four hours: the true weights, with a bucket, and with a bucket and a tired spring',
+                       'Three planes through the spine U in space, and the same planes from above as three lines through 0',
+                       'A ramp and the level layers of steam. Each layer meets the ramp in one line across the ramp',
+                       'Six steps from two curtains to one method']),
+    'vi': dict(cols=('không che', 'màn thứ nhất', 'cả hai màn'), moment='lần ghi', bare='ba mặt số', one='sau màn thứ nhất',
+               two='một con số', stepone='quên U', steptwo='quên W/U', direct='quên W', hour='giờ', scale='cân chỉ',
+               rows=('cân đúng', 'có cái xô', 'cái xô và lò xo'), steps='mức tăng', space='trong không gian', above='nhìn từ trên', spine='gáy sách U', point='U là điểm 0',
+               ramp='dốc U', floor='sàn W', height='độ cao', line='đường ngang',
+               road=[('Hai lớp màn', '3, rồi 2, rồi 1'), ('Định lý thứ ba', 'quên từng bước'), ('Điều kiện', 'U nằm trong W'),
+                     ('Cuốn sách', 'tờ giấy thành đường'), ('Con dốc', 'đường ngang và tầng'), ('Một cách làm', 'ánh xạ, hạt nhân, ảnh')],
+               titles=['Ba mặt số trong ba lần ghi: không che, sau màn thứ nhất, và sau cả hai màn, khi chỉ còn số 7',
+                       'Hình tam giác: từ V tới V/U rồi tới V/W, và đi thẳng từ V tới V/W, với ví dụ (5, 4, 7), (4, 7), 7',
+                       'Số cân trong bốn giờ: cân đúng, có cái xô, và có cả cái xô lẫn lò xo mỏi',
+                       'Ba mặt phẳng qua gáy sách U trong không gian, và cũng ba mặt phẳng ấy nhìn từ trên, thành ba đường thẳng qua 0',
+                       'Con dốc và các tầng hơi nước nằm ngang. Mỗi tầng gặp dốc theo một đường vắt ngang dốc',
+                       'Sáu bước từ hai lớp màn đến một cách làm']),
+}
 
 
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
+def curtains(t, num):
+    s = Sheet(700, 384)
+    for k, head in enumerate(t['cols']):
+        s.text(196 + 202 * k, 26, head, size=17, bold=True)
+    for j, v in enumerate(MOMENTS):
+        y = 88 + 112 * j
+        s.text(14, y + 6, f"{t['moment']} {j + 1}", at='start', size=16)
+        for k in range(3):
+            x0 = 102 + 202 * k
+            s.rect(x0, y - 46, 188, 100, SAND, INK, 1.4, r=8)
+            for i, a in enumerate(v):
+                x = x0 + 36 + 58 * i
+                if i < k:
+                    s.path(f'M{x - 26} {y - 40} H{x + 26} V{y + 44} q-6.5 7 -13 0 q-6.5 -7 -13 0 q-6.5 7 -13 0 q-6.5 -7 -13 0 Z', CLOTH, INK, 1.2)
+                    for d in (-13, 0, 13):
+                        s.line(x + d, y - 36, x + d, y + 40, '#9b958b', 1.2)
+                    continue
+                s.dot(x, y - 10, '#fff', 24)
+                s.ring(x, y - 10, 24, colour=INK, width=1.6, dash='')
+                w = radians(225 - 27 * a)
+                moved = j and MOMENTS[j - 1][i] != a
+                s.arrow(x, y - 10, x + 20 * cos(w), y - 10 - 20 * sin(w), ORANGE if moved else INK, 2.6, head=8)
+                s.text(x, y + 39, a, size=18, bold=True)
+    return s
 
 
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
+def ways(t, num):
+    s = Sheet(700, 330)
+    for x, y, head, small, ex, fill in ((30, 180, 'V', t['bare'], '(5, 4, 7)', SAND), (250, 24, 'V/U', t['one'], '(4, 7)', '#e8eff8'), (490, 180, 'V/W', t['two'], '7', '#fbeadb')):
+        s.rect(x, y, 200, 104, fill, INK, 1.8, r=8)
+        s.text(x + 100, y + 32, head, size=20, bold=True)
+        s.text(x + 100, y + 58, small, size=15)
+        s.text(x + 100, y + 86, ex, size=18)
+    s.arrow(130, 174, 244, 90, BLUE, 3)
+    s.text(172, 116, t['stepone'], at='end', size=16, bold=True)
+    s.arrow(456, 90, 586, 174, BLUE, 3)
+    s.text(538, 116, t['steptwo'], at='start', size=16, bold=True)
+    s.arrow(236, 232, 482, 232, ORANGE, 3)
+    s.text(359, 262, t['direct'], size=16, bold=True)
+    return s
 
 
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
+def scale(t, num):
+    s, p = Sheet(700, 400), Plane(110, 340, 92, 21)
+    for y in range(0, 15, 2):
+        s.line(*p(0, y), *p(3.2, y), PALE, 1)
+        s.text(p(0, y)[0] - 14, p(0, y)[1] + 5, y, at='end', size=15)
+    s.text(110, 24, t['scale'], size=16)
+    for x in range(4):
+        s.text(p(x, 0)[0], p(0, 0)[1] + 28, f"{t['hour']} {x + 1}", size=15)
+    b = add(TRUE, BUCKET)
+    for row, word, colour, dash in zip((TRUE, b, add(b, SPRING)), t['rows'], (INK, BLUE, ORANGE), ('', '9 5', '3 4'), strict=True):
+        pts = [p(x, y) for x, y in enumerate(row)]
+        for a, c in zip(pts, pts[1:], strict=False):
+            s.line(*a, *c, colour, 2.6, dash)
+        for q in pts:
+            s.dot(*q, colour, 6)
+        s.text(pts[-1][0] + 18, pts[-1][1] - 3, word, at='start', size=16, bold=True)
+        s.text(pts[-1][0] + 18, pts[-1][1] + 17, f"{t['steps']} " + ', '.join(map(str, steps(row))), at='start', size=15)
+    return s
 
 
-def minus(n):
-    return str(n).replace('-', '−')
+def book(t, num):
+    s = Sheet(700, 400)
+    u, ox, oy, h = 62, 190, 330, 3.2
+
+    def q(x, y, z):   # x is the height along the spine, y goes to the right, z goes back
+        return ox + u * (y + .42 * z), oy - u * (.86 * x + .36 * z)
+
+    halves = [((-1, 1), '#cfe0f2'), ((1, 1), '#fbd9b8'), ((-1, 0), '#ddd6c6'), ((1, 0), '#ddd6c6'), ((-1, -1), '#fbd9b8'), ((1, -1), '#cfe0f2')]
+    for (y, z), fill in halves:
+        r = 2 if z == 0 else 1.55
+        s.poly([q(0, 0, 0), q(0, r * y, r * z), q(h, r * y, r * z), q(h, 0, 0)], fill, INK, 1.3, .82)
+    s.line(*q(0, 0, 0), *q(h + .85, 0, 0), INK, 5)
+    s.text(q(h + .85, 0, 0)[0], q(h + .85, 0, 0)[1] - 12, t['spine'], size=16, bold=True)
+    s.text(190, 26, t['space'], size=17, bold=True)
+    s.text(q(0, 2, 0)[0] - 22, q(0, 2, 0)[1] + 20, 'z = 0', at='middle', size=16)
+    s.text(q(0, -1.55, -1.55)[0] + 26, q(0, -1.55, -1.55)[1] + 20, 'y = z', at='middle', size=16)
+    s.text(q(0, 1.55, -1.55)[0], q(0, 1.55, -1.55)[1] + 20, 'y = \u2212z', at='middle', size=16)
+    for (a, b), name, dx, dy in (((0, -44), 'x', 11, 2), ((44, 0), 'y', 10, 5), ((24, -21), 'z', 9, -2)):   # the three directions
+        s.arrow(338, 346, 338 + a, 346 + b, INK, 1.6, head=8)
+        s.text(338 + a + dx, 346 + b + dy, name, size=16, italic=True)
+    p = Plane(540, 200, 62)
+    s.text(540, 26, t['above'], size=17, bold=True)
+    s.arrow(*p(0, -1.9), *p(0, 2.1), INK, 1.4, head=8)
+    s.arrow(*p(-2.1, 0), *p(2.35, 0), INK, 1.4, head=8)
+    s.text(p(0, 2.1)[0] - 14, p(0, 2.1)[1] + 10, 'z', size=16, italic=True)
+    s.text(p(2.35, 0)[0] - 2, p(0, 0)[1] + 20, 'y', size=16, italic=True)
+    for (y, z), c, w in (((1.6, 1.6), ORANGE, 4), ((-1.6, 1.6), BLUE, 4), ((2, 0), '#a39a84', 5)):
+        s.line(*p(-y, -z), *p(y, z), c, w)
+    s.dot(*p(0, 0), INK, 9)
+    s.text(p(2, 0)[0] - 4, p(0, 0)[1] - 12, 'z = 0', size=16)
+    s.text(p(1.6, 1.6)[0] - 28, p(1.6, 1.6)[1] + 2, 'y = z', at='end', size=16)
+    s.text(p(1.6, -1.6)[0] - 28, p(1.6, -1.6)[1] + 4, 'y = \u2212z', at='end', size=16)
+    s.text(540, 366, t['point'], size=16, bold=True)
+    return s
 
 
-def chain(at, y, marks, size=14, hot=None):
-    """The chain with the numbers: at(s) is the place of the mark s."""
-    b = [line(at(marks[0])-14, y, at(marks[-1])+14, y, INK, 2)]
-    for s in marks:
-        c = RED if s == hot else INK
-        b += [rect(at(s)-13, y+3, 26, 20, '#fffdf7', f'rx="3" stroke="{c}" stroke-width="{2.4 if s == hot else 1}"'), text(at(s), y+18, minus(s), size, c)]
-    return b
+def ramp(t, num):
+    s = Sheet(700, 440)
+    u, ox, oy, deep = 78, 60, 390, 6
+
+    def q(x, y, z):   # x along the ramp, y across it and back, z up
+        return ox + u * (x + .36 * y), oy - u * (.9 * z + .2 * y)
+
+    def level(z, a, b, fill, opacity):
+        s.poly([q(a, 0, z), q(b, 0, z), q(b, deep, z), q(a, deep, z)], fill, '#9fb4c9', 1, opacity)
+
+    s.poly([q(0, 0, 0), q(4.6, 0, 0), q(4.6, deep, 0), q(0, deep, 0)], '#e9e3d4', INK, 1.4)
+    for z in (1, 2, 3):
+        level(z, z, 4.6, '#dbe7f3', .75)
+    s.poly([q(0, 0, 0), q(3.5, 0, 3.5), q(3.5, deep, 3.5), q(0, deep, 0)], '#f6dcc0', INK, 1.6, .9)
+    for z in (1, 2, 3):
+        s.line(*q(z, 0, z), *q(z, deep, z), ORANGE, 4)
+        s.text(q(4.6, deep, z)[0] + 10, q(4.6, deep, z)[1] + 8, f"{t['height']} {z}", at='start', size=16)
+    s.line(*q(0, 0, 0), *q(0, deep, 0), ORANGE, 4)
+    for v in RAMP:
+        s.dot(*q(*v), INK, 7)
+    for v, dx, dy, at in zip(RAMP, (-12, 16), (-8, 20), ('end', 'start'), strict=True):
+        s.text(q(*v)[0] + dx, q(*v)[1] + dy, '(' + ', '.join(map(str, v)) + ')', at=at, size=16, bold=True)
+    s.text(q(4.6, 0, 0)[0] - 10, q(0, .5, 0)[1] + 2, t['floor'], at='end', size=17, bold=True)
+    x, y = q(3.5, 3, 3.5)
+    s.text(x - 60, y - 18, t['ramp'], at='end', size=17, bold=True)
+    s.add(person(STOKER, 652, 396, .8, -1))
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the two banks from the side
-    W, H, FL = 760, 400, 320
-    b = [rect(0, 0, W, H, DARK), rect(0, FL, W, H-FL, FLOOR), rect(0, 34, 176, FL-34, STEAM), poly([(446, 50), (500, 34), (500, FL+34), (446, FL)], STEAM, 'opacity=".95"')]
-    b += [f'<path d="M0 {y} C50 {y-14} 110 {y+12} 176 {y}" fill="none" stroke="#dde4e6" stroke-width="5"/>' for y in (120, 164, 208, 252, 296)]
-    b += [line(10, 62, 170, 62, INK, 2)]
-    for s in range(1, 6):
-        c = RED if s == 3 else INK
-        b += [rect(-5+31*s-12, 65, 25, 22, '#fffdf7', f'rx="3" stroke="{c}" stroke-width="{2.6 if s == 3 else 1}"'), text(-5+31*s, 82, str(s), 15, c)]
-    b += [f'<path d="M83 {FL} L84 232 Q88 224 92 232 L93 {FL} Z" fill="{SHADE}"/>', line(88, 90, 88, 222, SHADE, 1.4, 'stroke-dasharray="3 6"')]
-    # the net on the first curtain, seen from the side
-    b += [line(510+u, 60-6*k, 510+u, FL+20-6*k+14, '#8b6a3c', 1.8) for k, u in enumerate((0, 12, 24, 36))]
-    b += [line(510, y, 546, y-16, '#8b6a3c', 1.8) for y in range(76, 340, 32)]
-    b += [dot(476, 196, 9, SHADE), line(476, 205, 476, 318, SHADE, 4)]
-    # Gilmirk with the spare table and the spare lamp
-    b += [rect(292, 372, 74, 18, '#8c4a3f', f'rx="8" stroke="{INK}" stroke-width="1.6"')]
-    b += [poly([(414, 196), (414, 222), (252, 244), (252, 232)], '#ffe9a8', 'opacity=".6"'), poly([(252, 232), (252, 244), (93, 262), (93, 236)], '#ffe9a8', 'opacity=".35"')]
-    b += [person(GILMIRK, 330, 376, 1.2, -1, 25)]
-    b += [rect(196, 290, 120, 12, IRON, f'stroke="{INK}" stroke-width="2"'), rect(204, 302, 9, 82, IRON), rect(300, 302, 9, 82, IRON), line(252, 290, 252, 238, INK, 5), dot(252, 236, 5, GOLD, f'stroke="{INK}" stroke-width="1.4"')]
-    b += [rect(404, 184, 30, 48, '#7a5a35', f'rx="5" stroke="{INK}" stroke-width="2"'), line(419, 232, 419, 384, '#7a5a35', 6)]
-    # the signal table with the needle and the ring
-    b += [poly([(722, 164), (722, 190), (640, 190), (640, 178)], '#ffe9a8', 'opacity=".7"'), poly([(640, 178), (640, 190), (484, 206), (484, 188)], '#ffe9a8', 'opacity=".4"')]
-    b += [rect(566, 290, 146, 12, IRON, f'stroke="{INK}" stroke-width="2"'), rect(576, 302, 10, 84, IRON), rect(692, 302, 10, 84, IRON), line(640, 290, 640, 136, INK, 4)]
-    b += [line(633, y, 647, y, INK, 2) for y in (262, 223, 184, 145)]
-    b += [f'<ellipse cx="640" cy="184" rx="15" ry="8" fill="none" stroke="{GOLD}" stroke-width="6"/>']
-    b += [rect(716, 152, 44, 50, '#7a5a35', f'rx="5" stroke="{INK}" stroke-width="2"'), person('oliver', 604, 392, .82, 1, 60), person(GERDISK, 670, 392, .8, -1)]
-    save('1-two-banks.svg', W, H, b, 'The gallery from the side. On the right a lamp and a table with a long needle, and a ring sits on the second notch of the needle. Its shadow falls on a thin bank of steam with a net of string. Behind it, in the gap, a round man sits at a second table with a pin and a lamp, and the shadow of this pin falls on the old steam under the number 3')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
-    # ---- 2: the net, and the table of Gilmirk from above
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, FLOOR), rect(26, 40, 330, 220, STEAM, f'stroke="{INK}" stroke-width="2"')]
-    at = lambda p: 48+32*p
-    up = lambda q: 226-52*q
-    b += [line(at(p), 52, at(p), 246, RED if p == 0 else '#8b6a3c', 3.4 if p == 0 else 1.8) for p in range(10)]+[line(36, up(q), 346, up(q), '#8b6a3c', 1.8) for q in range(4)]
-    b += [text(at(p), 284, str(p), 15, PAPER) for p in range(10)]+[text(14, up(q)+5, str(q), 15, PAPER) for q in range(4)]
-    b += [dot(at(7), up(2), 12, '#59616a', f'stroke="{PAPER}" stroke-width="2"')]
-    b += [arrow(364, 122, 392, 122, PAPER, 3, 11)]
-    at = lambda p: 432+33*p
-    hole = lambda p, q: (at(p), 104+34*q)
-    b += [rect(400, 0, 360, 92, STEAM)]+chain(at, 14, range(10), 14, 3)
-    b += [rect(at(0)-18, 92, 9*33+36, 5*34+26, '#dfe3e6', f'stroke="{INK}" stroke-width="2"'), rect(at(3)-4, 40, 8, 56, SHADE), line(*hole(9.4, 3.2), *hole(3, 0), '#ffd95e', 14, 'opacity=".8"')]
-    b += [dot(*hole(p, q), 4, '#8b939b') for p in range(10) for q in range(6)]+[arrow(*hole(6.6, 1.8), *hole(3.4, .2), GOLD, 3, 12), dot(*hole(7, 2), 10, INK, f'stroke="{PAPER}" stroke-width="2"')]
-    b += [text(at(p), 314, str(p), 15, PAPER) for p in range(10)]
-    save('2-net.svg', W, H, b, 'On the left a net of string with the numbers 0 to 9 across and 0 to 3 up, and a dark shadow at seven across and two up. On the right a table from above with a pin in the hole of row 2 and column 7. The light goes from it to the number 3 on the chain')
 
-    # ---- 3: three, two, one
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, '#f6f1e3'), rect(0, 296, W, 34, '#d9d0ba')]
-    for x in (300, 520):
-        b += [poly([(x-16, 66), (x+16, 54), (x+16, 284), (x-16, 296)], '#dbe4e8', f'stroke="{SHADE}" stroke-width="2"')]
-    b += [line(74, 296, 74, 84, INK, 4), f'<ellipse cx="74" cy="124" rx="19" ry="10" fill="none" stroke="{GOLD}" stroke-width="7"/>', rect(664, 157, 54, 50, '#fffdf7', f'rx="5" stroke="{RED}" stroke-width="3"'), text(691, 192, '3', 28, RED)]
-    b += [arrow(116, 242, 276, 242, RED, 5, 15), line(292, 230, 308, 254, RED, 5), line(292, 254, 308, 230, RED, 5)]
-    b += [line(116, 118, 498, 118, GREEN, 5, 'stroke-dasharray="14 8"'), line(512, 106, 528, 130, GREEN, 5), line(512, 130, 528, 106, GREEN, 5)]
-    b += [arrow(116, 182, 654, 182, BLUE, 7, 18)]
-    b += [text(196, 230, '2, 1, 0', 17), text(196, 106, '2, 0, 1', 17)]
-    b += [text(x, 40, n, 34, INK, 'middle', 'font-weight="700"') for x, n in ((190, '3'), (410, '2'), (600, '1'))]+[text(300, 40, '−1', 22, RED), text(520, 40, '−1', 22, GREEN)]
-    save('3-three-two-one.svg', W, H, b, 'Three arrows start at a ring on the left, under the number 3. The red one with the walk 2, 1, 0 ends at the first curtain. The dashed green one with the walk 2, 0, 1 ends at the second curtain. The blue one goes through both and arrives at the number on the chain. Between the curtains stands the number 2, and behind them the number 1')
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((curtains, ways, scale, book, ramp, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
-    # ---- 4: Monday evening
-    W, H, FL = 760, 400, 300
-    b = [rect(0, 0, W, H, DARK), rect(0, 34, W, FL-34, '#6a5148')]
-    b += [line(0, y, W, y, '#574239', 2) for y in range(58, FL, 24)]+[line(x+(18 if k % 2 else 0), 34+24*k, x+(18 if k % 2 else 0), 58+24*k, '#574239', 2) for k in range(11) for x in range(20, W, 44)]
-    b += [f'<path d="M0 {y} C160 {y-24} 240 {y+20} 380 {y} S640 {y-20} 760 {y+6}" fill="none" stroke="{STEAM}" stroke-width="{w}" opacity=".32"/>' for y, w in ((130, 14), (196, 20), (262, 34))]
-    b += [rect(0, FL, W, H-FL, FLOOR)]
-    at = lambda s: 46+36*s
-    b += chain(at, 48, range(-1, 10), 14)
-    b += [line(430+28*k, 96, 430+28*k, 318, RED if k == 0 else '#c9a86a', 3 if k == 0 else 2) for k in range(9)]+[line(422, 118+46*k, 662, 118+46*k, '#c9a86a', 2) for k in range(5)]+[line(414, 96, 670, 96, INK, 4)]
-    b += [f'<path d="M150 {FL} L152 226 Q156 218 160 226 L162 {FL} Z" fill="{SHADE}" opacity=".35"/>']
-    b += [person(DUNMIRRA, 70, 390, 1.1, 1), person('abel', 204, 390, 1.08, 1), person('oliver', 286, 392, 1.1, 1), person('alice', 356, 392, 1.1, 1), person(GILMIRK, 548, 392, 1.12, -1, 60), person(GERDISK, 690, 390, 1.08, -1)]
-    b += [rect(574, 338, 46, 20, '#8c4a3f', f'rx="8" stroke="{INK}" stroke-width="1.6" transform="rotate(-14 597 348)"')]
-    save('4-thin.svg', W, H, b, 'The gallery in the evening. A brick wall can be seen through the last thin strips of steam. A net of string hangs from a rod with nothing behind it. A very pale shadow stands under the chain with numbers. The professor, the children, the tall woman and the two signallers stand there, and the round one has a cushion under his arm')
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, FLOOR)]
-    hole = lambda x, y: (32+19*x, 70+22*y)
-    b += [rect(18, 56, 199, 138, '#dfe3e6', f'stroke="{INK}" stroke-width="1.6"')]+[dot(*hole(x, y), 3, '#8b939b') for x in range(10) for y in range(6)]
-    b += [f'<circle cx="{hole(5, 1)[0]}" cy="{hole(5, 1)[1]}" r="9" fill="none" stroke="{GOLD}" stroke-width="5"/>', dot(*hole(5, 1), 3.4, INK)]
-    at, up = lambda p: 258+19*p, lambda q: 174-28*q
-    b += [rect(240, 56, 204, 138, STEAM)]+[line(at(p), 64, at(p), 186, RED if p == 0 else '#8b6a3c', 2.6 if p == 0 else 1.3) for p in range(10)]+[line(246, up(q), 438, up(q), '#8b6a3c', 1.3) for q in range(4)]
-    b += [dot(at(3), up(1), 8, '#59616a'), arrow(130, 34, 330, 34, PAPER, 3, 11), text(230, 232, '?', 30, PAPER, 'middle', 'font-weight="700"')]
-    save('play-still.svg', W, H, b, 'On the left a table from above with a ring over the hole of column 5 and row 1. On the right the net with the shadow at three across and one up. Below them a question mark')
+both(draw, TEXT)
