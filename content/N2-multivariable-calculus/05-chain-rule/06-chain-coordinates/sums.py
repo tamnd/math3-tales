@@ -61,6 +61,9 @@ if __name__ == '__main__':
     want = [[-1 / 2, -sqrt(3)], [sqrt(3) / 2, -1]]
     assert all(isclose(m[i][j], want[i][j], abs_tol=1e-6) for i in range(2) for j in range(2))
     assert isclose(.5 + 1.5, 2) and isclose(want[0][0] * want[1][1] - want[0][1] * want[1][0], 2)
+    # the field as a difference of two sectors, and the matrix at (3, 4)
+    assert F(4 * 4 - 3 * 3, 2) == F(7, 2) == F(3 + 4, 2) * (4 - 3)
+    assert (-R * SIN, R * COS) == (-4, 3)
     # the balloon
     rho, phi = BALLOON['rho'], BALLOON['phi']
     assert isclose(rho * sin(phi), 5) and round(rho * cos(phi), 2) == 8.66

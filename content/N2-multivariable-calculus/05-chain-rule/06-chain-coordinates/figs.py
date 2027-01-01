@@ -12,7 +12,7 @@ TEXT = {
         sep=',', notes=[('hut', '100 m west', '173 m north'), ('keeper', '200 m', '1/3 turn left'), ('neighbour', '200 m', '2/3 turn right')],
         station='station', north='north', east='east', hat='hat', left='1/3 turn', right='2/3 turn', turn='turn θ', dist='distance r',
         book='the list', pasture='the pasture', ha='ha', shadow='shadow', balloon='balloon', up='straight up', outward='outwards', around='to the right',
-        steep='gradient (10, 5)',
+        steep='gradient (10, 5)', to='',
         road=[('Three names', 'of one place'), ('Around', 'a step is r times as long'), ('Up', 'the polar step twice'), ('The slopes', 'get new numbers'),
               ('The gradient', 'stays the same arrow'), ('The model', 'equally steep on a circle')],
         titles=['Three notes on a board, three lunches on a table. Oliver has no hat, Alice and the keeper look on',
@@ -24,14 +24,14 @@ TEXT = {
     'vi': dict(
         sep=';', notes=[('nhà gỗ', 'tây 100 m', 'bắc 173 m'), ('bác giữ cáp', '200 m', 'trái 1/3 vòng'), ('láng giềng', '200 m', 'phải 2/3 vòng')],
         station='ga', north='bắc', east='đông', hat='mũ', left='1/3 vòng', right='2/3 vòng', turn='góc quay θ', dist='khoảng cách r',
-        book='sổ ghi', pasture='bãi cỏ', ha='ha', shadow='cái bóng', balloon='quả bóng', up='thẳng đứng', outward='ra xa', around='sang phải',
-        steep='gradient (10; 5)',
+        book='sổ ghi', pasture='bãi cỏ', ha='ha', shadow='cái bóng', balloon='khí cầu', up='thẳng đứng', outward='ra xa', around='sang phải',
+        steep='gradient (10; 5)', to='về ',
         road=[('Ba cái tên', 'của một chỗ'), ('Vòng quanh', 'bước dài gấp r lần'), ('Lên cao', 'tọa độ cực hai lần'), ('Các độ dốc', 'nhận số mới'),
               ('Gradient', 'vẫn là mũi tên ấy'), ('Mô hình', 'dốc đều trên đường tròn')],
         titles=['Ba mẩu tin trên bảng, ba bữa trưa trên bàn. Oliver không có mũ, Alice và bác giữ cáp đứng nhìn',
                 'Bản đồ quanh ga. Mũ nằm ở âm 1 và căn 3. Ba cách đi tới: tây rồi bắc, quay trái một phần ba vòng, quay phải hai phần ba vòng',
                 'Bên trái là lưới các ô bằng nhau với hai trục khoảng cách và góc quay, hai ô tô màu. Bên phải là các vòng và tia trên bãi cỏ với cùng hai thửa ấy, 0,79 và 1,83 hécta',
-                'Quả bóng trong không gian, khoảng cách rô đến ga, góc phi tính từ hướng thẳng đứng, cái bóng trên mặt đất với góc quay tê-ta, và một khối không khí nhỏ',
+                'Khí cầu trong không gian, khoảng cách rô đến ga, góc phi tính từ hướng thẳng đứng, cái bóng trên mặt đất với góc quay tê-ta, và một khối không khí nhỏ',
                 'Gradient tại điểm (3; 4) là đường chéo của hai hình chữ nhật, một theo đông và bắc, một theo tia và phương vuông góc',
                 'Sáu bước: ba cái tên, vòng quanh, lên cao, các độ dốc, gradient, mô hình']),
 }
@@ -59,10 +59,10 @@ def scene(t, num):
     s.line(432, 246, 432, 312, '#7a5530', 7)
     for k in range(3):
         x, c = 246 + 68 * k, (BLUE, ORANGE, GREEN)[k]
-        s.rect(x, 206, 44, 30, '#fff', INK, 1.5, 4)
-        s.line(x, 221, x + 44, 221, c, 4)
-        s.line(x + 22, 206, x + 22, 236, c, 4)
-        s.path(f'M{x + 22} 206q-12 -14 -14 -3q2 5 14 3q12 -14 14 -3q-2 5 -14 3', stroke=c, width=3)
+        s.poly([(x, 236), (x, 192), (x + 5, 197), (x + 10, 192), (x + 15, 197), (x + 20, 192), (x + 25, 197), (x + 30, 192), (x + 30, 236)], '#e3c896', INK, 1.5)
+        s.rect(x + 1, 208, 28, 14, c)
+        s.dot(x + 42, 228, '#c9503a', 7.5)
+        s.line(x + 42, 221, x + 45, 215, INK, 1.5)
     s.add(kit.person('oliver', 150, 322, 1.2, 1, 30))
     s.add(kit.person('alice', 530, 322, 1.25, -1, 10), kit.person(KEEPER, 630, 322, 1.25, -1, -10))
     return s
@@ -142,6 +142,13 @@ def fields(t, num):
     return s
 
 
+def phi_sign(s, x, y, k=1.0, width=2.2):
+    """The letter phi with its loop, as in the formulas of the text. Fonts draw it in two ways."""
+    s.path(f'M{x - 5 * k:.1f} {y - 9 * k:.1f}c{-5 * k:.1f} {4 * k:.1f} {-4 * k:.1f} {12 * k:.1f} {3 * k:.1f} {12 * k:.1f}'
+           f'c{6 * k:.1f} 0 {9 * k:.1f} {-5 * k:.1f} {8 * k:.1f} {-9 * k:.1f}c{-1 * k:.1f} {-5 * k:.1f} {-6 * k:.1f} {-4 * k:.1f} {-7 * k:.1f} {1 * k:.1f}'
+           f'l{-3 * k:.1f} {14 * k:.1f}', stroke=INK, width=width)
+
+
 def balloon(t, num):
     s = Sheet(700, 470)
     look, tilt, u, cx, cy = radians(-32), radians(24), 33, 250, 346
@@ -165,7 +172,7 @@ def balloon(t, num):
     s.line(*see(*o), *see(*b), ORANGE, 4)
     s.curve([see(*ball(4, phi * k / 20, w)) for k in range(21)], INK, 2.5)
     v = see(*ball(4.9, phi / 2, w))
-    s.text(v[0], v[1] + 4, 'φ', size=19, bold=True, italic=True)
+    phi_sign(s, v[0], v[1] + 2, 1.1)
     s.curve([see(*place(2.1, w * k / 20), 0) for k in range(21)], INK, 2.5)
     v = see(*place(2.9, w / 2), 0)
     s.text(v[0], v[1] + 6, 'θ', size=19, bold=True, italic=True)
@@ -176,7 +183,7 @@ def balloon(t, num):
     v = see(b[0], b[1], 3.6)
     s.text(v[0] + 10, v[1], num(8.66), at='start', size=15)
     s.add(f'<ellipse cx="{see(*f)[0]:.1f}" cy="{see(*f)[1]:.1f}" rx="13" ry="6" fill="{INK}" opacity=".45"/>')
-    s.text(see(*f)[0] + 8, see(*f)[1] + 26, t['shadow'], size=15)
+    s.text(see(*f)[0] + 17, see(*f)[1] + 5, t['shadow'], at='start', size=14)
     v = see(*b)
     s.path(f'M{v[0]:.1f} {v[1]:.1f}c-22 -18 -18 -46 0 -46s22 28 0 46z', '#e8846a', INK, 1.5)
     s.text(v[0] + 24, v[1] - 24, t['balloon'], at='start', size=15, bold=True)
@@ -197,7 +204,9 @@ def balloon(t, num):
     v = q(.5, 0, 1)
     s.text(v[0] - 10, v[1], 'Δρ = 10 m', ORANGE, at='end', size=15, bold=True)
     v = q(0, .5, 1)
-    s.text(v[0] - 6, v[1] + 24, 'ρΔφ = 10 m', at='end', size=15, bold=True)
+    s.text(v[0] - 6, v[1] + 24, '= 10 m', at='end', size=15, bold=True)
+    phi_sign(s, v[0] - 67, v[1] + 22, .8, 2)
+    s.text(v[0] - 76, v[1] + 24, 'ρΔ', at='end', size=15, bold=True)
     v = q(0, 1, .5)
     s.text(v[0] - 4, v[1] + 26, 'rΔθ = 5 m', BLUE, at='middle', size=15, bold=True)
     return s
@@ -228,8 +237,8 @@ def arrows(t, num):
     s.arrow(*p(a, b), *p(*top), INK, 5, head=14)
     s.dot(*p(a, b), INK, 7)
     s.text(p(a, b)[0] - 12, p(a, b)[1] + 2, f"(3{t['sep']} 4)", at='end', size=15, bold=True)
-    s.text(p(*e)[0] + 8, p(*e)[1] + 18, f"10 {t['east']}", BLUE, at='middle', size=16, bold=True)
-    s.text(p(a, 0)[0] - 10, p(0, b + NORTH * k)[1] + 8, f"5 {t['north']}", BLUE, at='end', size=16, bold=True)
+    s.text(p(*e)[0] + 8, p(*e)[1] + 18, f"10 {t['to']}{t['east']}", BLUE, at='middle', size=16, bold=True)
+    s.text(p(a, 0)[0] - 10, p(0, b + NORTH * k)[1] + 8, f"5 {t['to']}{t['north']}", BLUE, at='end', size=16, bold=True)
     s.text(p(*f)[0] + 12, p(*f)[1], f"10 {t['outward']}", ORANGE, at='start', size=16, bold=True)
     s.text(p(a + 4 * k, 0)[0] + 12, p(0, b - 3 * k)[1] + 10, f"5 {t['around']}", ORANGE, at='start', size=16, bold=True)
     s.text(p(*top)[0] + 12, p(*top)[1] + 4, t['steep'], at='start', size=15, bold=True)
