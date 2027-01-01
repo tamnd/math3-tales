@@ -6,27 +6,26 @@ import sys
 from pathlib import Path
 
 import kit
-from lane import CREAM, INK, TRAY, cottage, euclid_asleep, guest, heap, heap_width, lane, table, table_width, willow
+from lane import CREAM, DARK, INK, TABLE_FACE, TABLE_GAP, TRAY, TRAY_H, WOOD, cottage, guest, heap, heap_width, lane, table, table_width, willow
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from door import cloth, plate, slip, tub, yard  # noqa: E402
+from door import cloth, plate, ring_cat, slip, tub, yard  # noqa: E402
 
 RODS = 305
 DIGITS = tuple(int(d) for d in str(RODS))
 SHORT = int(''.join(str(d) for d in DIGITS if d))           # what is left to read when the empty tray is gone
-HOME = ((3, 0, 5), (3, 5, 0))
 assert DIGITS == (3, 0, 5) and SHORT == 35 and 3 * 100 + 5 == RODS and 3 * 10 + 5 == SHORT
 
 TEXT = {
-    'en': dict(first='The counting table. Three big bundles in the blue tray, nothing in the red tray, five loose rods in the plain tray', away='Oliver carries the red tray away. On the table only the blue tray with three big bundles and the plain tray with five rods are left',
+    'en': dict(first='The counting table. Three big bundles in the blue tray, nothing in the red tray, five loose rods in the plain tray', away='Oliver carries the red tray away. On the table the blue tray with three big bundles and the plain tray with five rods now stand close together, and at the right a third of the table is free',
                paw='Euclid the cat holds one paw in a basket that is as small as the cup beside it', heaps='A slip with 35 between two heaps: three big bundles and five rods above, three red bundles and five rods below',
-               back='The three trays are together again. The left card says 3, the right card says 5, and the middle card is empty', cat='The cat lies curled up in the red tray, and the middle card says 0',
-               new='A new basket with a cushion stands beside the table, and the cat sleeps in the red tray', home='Two rows of three plates. The slips say 3, 0, 5 in the first row and 3, 5, 0 in the second, and a toy bear sits on each 0'),
-    'vi': dict(first='Bàn đếm que: khay xanh có ba bó to, khay đỏ trống, khay gỗ có năm que lẻ', away='Oliver bê khay đỏ đi. Trên bàn chỉ còn khay xanh với ba bó to và khay gỗ với năm que lẻ',
+               back='The three trays are together again. The left card says 3, the right card says 5, and the middle card is empty', cat='The cat lies in the red tray, curled up into a ring with a hole in the middle. The card under the tray is still empty',
+               new='A new basket with a cushion stands beside the table, and the cat sleeps in the red tray', home='Three plates in a row with the slips 3, 0 and 5, and a toy bear on one of them'),
+    'vi': dict(first='Bàn đếm que: khay xanh có ba bó to, khay đỏ trống, khay gỗ có năm que lẻ', away='Oliver bê khay đỏ đi. Khay xanh với ba bó to và khay gỗ với năm que lẻ đứng sát nhau, phía bên phải bàn trống một khoảng',
                paw='Mèo Euclid đặt một chân vào chiếc giỏ bé bằng cái cốc bên cạnh', heaps='Tờ giấy ghi 35 ở giữa hai đống: ba bó to và năm que lẻ ở trên, ba bó đỏ và năm que lẻ ở dưới',
-               back='Ba khay lại đủ. Thẻ bên trái ghi 3, thẻ bên phải ghi 5, thẻ ở giữa chưa ghi gì', cat='Mèo Euclid cuộn tròn trong khay đỏ, thẻ ở giữa ghi 0',
-               new='Chiếc giỏ mới có lót đệm đặt cạnh bàn, còn mèo Euclid ngủ trong khay đỏ', home='Hai dãy, mỗi dãy ba cái đĩa. Dãy trên ghi 3, 0, 5, dãy dưới ghi 3, 5, 0, mỗi số 0 có một chú gấu bông ngồi cạnh'),
+               back='Ba khay lại đủ. Thẻ bên trái ghi 3, thẻ bên phải ghi 5, thẻ ở giữa chưa ghi gì', cat='Mèo Euclid nằm trong khay đỏ, cuộn thành một vòng có lỗ ở giữa. Thẻ dưới khay vẫn chưa ghi gì',
+               new='Chiếc giỏ mới có lót đệm đặt cạnh bàn, còn mèo Euclid ngủ trong khay đỏ', home='Ba cái đĩa xếp liền nhau với các tờ giấy 3, 0 và 5, trên một đĩa có con gấu bông'),
 }
 
 
@@ -56,12 +55,16 @@ def draw(lang, t, num):
     s.save('01', lang, t['first'])
 
     # 2: the red tray goes away
-    s = Sheet(700, 430)
+    s = Sheet(700, 420)
     yard(s)
-    two = ('blue', 'plain')
-    assert table_width(two, .88) < 430
-    table(s, 22, 40, .88, *DIGITS, trays=two)
-    s.add(kit.person('oliver', 560, 402, 1.75, 1, 0), empty_tray(610, 308, .56), ''.join(f'<circle cx="{x}" cy="{y}" r="8" fill="#f2cfa9" stroke="{INK}" stroke-width="2"/>' for x, y in ((550, 318), (670, 300))))
+    k, x, y = .7, 16, 70
+    wide, deep = table_width(k=k), k * (TRAY_H + 2 * TABLE_GAP)           # the table keeps its size, and two trays are left on it
+    for a in (x + 22 * k, x + wide - 42 * k):
+        s.rect(a, y + deep, 20 * k, k * (TABLE_FACE + 34), DARK)
+    s.rect(x - 6 * k, y, wide + 12 * k, deep, '#c69a68', DARK, 3 * k, r=8 * k)
+    s.rect(x - 6 * k, y + deep - 4 * k, wide + 12 * k, k * TABLE_FACE, WOOD, DARK, 3 * k, r=5 * k)
+    table(s, x, y, k, *DIGITS, trays=('blue', 'plain'), top=False)
+    s.add(kit.person('oliver', 566, 396, 1.7, 1, 0), empty_tray(614, 304, .5), ''.join(f'<circle cx="{a}" cy="{b}" r="8" fill="#f2cfa9" stroke="{INK}" stroke-width="2"/>' for a, b in ((560, 312), (668, 296))))
     s.save('02', lang, t['away'])
 
     # 3: one paw
@@ -92,9 +95,9 @@ def draw(lang, t, num):
     # 6: the cat in the tray
     s = Sheet(700, 430)
     yard(s)
-    top = table(s, 22, 32, .94, *DIGITS, digits=(3, 0, 5))
+    top = table(s, 22, 32, .94, *DIGITS, digits=(3, '', 5))
     x, y = top.groove('red', 5)
-    s.add(euclid_asleep(x, y - 30, 1.88))
+    s.add(ring_cat(x, y - 32, 2.15))
     s.save('06', lang, t['cat'])
 
     # 7: the new basket
@@ -102,20 +105,18 @@ def draw(lang, t, num):
     lane(s, 110, houses=False)
     top = table(s, 20, 96, .6)
     x, y = top.groove('red', 5)
-    s.add(euclid_asleep(x, y - 19, 1.2))
+    s.add(ring_cat(x, y - 20, 1.37))
     s.add(tub(540, 366, 190, 74, 7, inside='<ellipse cx="540" cy="290" rx="82" ry="13" fill="#e9b7a2" stroke="#8f5a47" stroke-width="2.4"/>'))
     s.add(kit.person('alice', 484, 268, 1.1, 1, -20), guest('greta', 626, 262, .95, -1))
     s.save('07', lang, t['new'])
 
     # 8: now you
-    s = Sheet(700, 440)
+    s = Sheet(700, 290)
     cloth(s)
-    for y, digits in zip((124, 316), HOME, strict=True):
-        assert sorted(digits) == sorted(DIGITS)
-        for x, name, digit in zip((150, 350, 550), ('blue', 'red', 'plain'), digits, strict=True):
-            s.add(plate(x, y, name, .93), slip(x - (26 if digit == 0 else 0), y, str(digit), .82, 0, 76))
-            if digit == 0:
-                s.add(bear(x + 38, y + 4, .95))
+    for x, name, digit in zip((138, 350, 562), ('blue', 'red', 'plain'), DIGITS, strict=True):
+        s.add(plate(x, 145, name), slip(x - (28 if digit == 0 else 0), 145, str(digit), .88, 0, 76))
+        if digit == 0:
+            s.add(bear(x + 40, 149))
     s.save('08', lang, t['home'])
 
 
