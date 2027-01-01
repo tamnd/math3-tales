@@ -6,10 +6,10 @@ GREEN = '#3f7f5f'
 SLAT = '#e6d6b0'
 TEXT = {
     'en': dict(
-        sep=', ', room='the room', polished='the polished machine', shear='the other machine',
-        fu='rods of U', fw='rods of W', need='needs from U', needw='needs from W', a='A: the room by itself', b='B: what W asks of U', z='zeros: U never asks W', d='D: the others among themselves',
+        sep=', ', room='the room', answer='the answer to', polished='the polished machine', shear='the other machine',
+        fu='rods of U', fw='rods of W', need='taken from U', needw='taken from W', a='A: the room by itself', b='B: what W asks of U', z='zeros: U never asks W', d='D: the others among themselves',
         good='slats along the room', bad='slats along (1, 0)', start='before', after='after a beat',
-        road=[('Rods', 'first those of the room'), ('Zeros', 'U never asks'), ('B', 'what the others ask'), ('Slats', 'D, the quotient operator'),
+        road=[('Rods', 'first those of the room'), ('Zeros', 'U never asks W'), ('B', 'what the others ask'), ('Slats', 'D, the quotient operator'),
               ('Volume', 'det A times det D'), ('Two factors', 'eigenvalues piece by piece')],
         titles=['A plane with the line along (1, 1): the rod u goes to 3u on the line, the rod w goes to u + w beside it',
                 'Three circles e1, e2, e3 with arrows for who asks whom, and beside them the plate with the rows 6 4 5, 0 1 2, 0 0 3',
@@ -18,10 +18,10 @@ TEXT = {
                 'Two planes with slanted and with level slats, each with two marks before and after a beat',
                 'Six boxes: rods, zeros, B, slats, volume, two factors']),
     'vi': dict(
-        sep='; ', room='căn phòng', polished='máy vừa đánh bóng', shear='cỗ máy kia',
-        fu='các thanh của U', fw='các thanh của W', need='cần từ U', needw='cần từ W', a='A: riêng căn phòng', b='B: W nhờ U bao nhiêu', z='toàn số 0: U không nhờ W', d='D: các thanh còn lại với nhau',
+        sep='; ', room='căn phòng', answer='kết quả của', polished='máy vừa đánh bóng', shear='cỗ máy kia',
+        fu='các thanh của U', fw='các thanh của W', need='lấy từ U', needw='lấy từ W', a='A: riêng căn phòng', b='B: W nhờ U bao nhiêu', z='toàn số 0: U không nhờ W', d='D: các thanh còn lại với nhau',
         good='nan theo căn phòng', bad='nan theo (1; 0)', start='trước', after='sau một nhịp',
-        road=[('Các thanh', 'của phòng lên trước'), ('Số 0', 'U không nhờ ai'), ('B', 'các thanh khác nhờ U'), ('Nan mành', 'D, toán tử thương'),
+        road=[('Các thanh', 'của phòng lên trước'), ('Số 0', 'U không nhờ W'), ('B', 'các thanh khác nhờ U'), ('Nan mành', 'D, toán tử thương'),
               ('Thể tích', 'det A nhân det D'), ('Hai thừa số', 'trị riêng từng phần')],
         titles=['Mặt phẳng với đường thẳng theo (1; 1): thanh u sang 3u trên đường ấy, thanh w sang u + w ở bên cạnh',
                 'Ba vòng tròn e1, e2, e3 với mũi tên cho biết ai nhờ ai, bên cạnh là tấm biển có các hàng 6 4 5, 0 1 2, 0 0 3',
@@ -56,7 +56,8 @@ def the_room(t, num):
     s.text(p(1, 1)[0] + 12, p(1, 1)[1] + 16, 'u', at='start', bold=True, italic=True, size=19)
     s.text(p(3, 3)[0] + 14, p(3, 3)[1] + 14, '3u', at='start', bold=True, italic=True, size=19)
     s.text(p(0, 1)[0] - 14, p(0, 1)[1] - 8, 'w', at='end', bold=True, italic=True, size=19)
-    s.text(p(1, 2)[0], p(1, 2)[1] - 14, 'u + w', bold=True, italic=True, size=19)
+    s.text(p(1, 2)[0], p(1, 2)[1] - 32, 'u + w', bold=True, italic=True, size=19)
+    s.text(p(1, 2)[0], p(1, 2)[1] - 12, f"{t['answer']} w", size=14)
     s.text(p(3.6, 3)[0], p(3, 2.35)[1], t['room'], at='start', size=16)
     return s
 
@@ -114,6 +115,8 @@ def two_machines(t, num):
         for v in rods:
             stay = v in keep
             s.arrow(*p(0, 0), *p(*apply(m, v)), GREEN if stay else ORANGE, 2.5, '' if stay else '6 4')
+            if not stay:
+                s.line(*p(*v), *p(*apply(m, v)), GREY, 2, '2 4')
         for v in rods:
             s.arrow(*p(0, 0), *p(*v), INK, 3.2)
         s.text(x0, 20, words, bold=True, size=16)
@@ -138,6 +141,8 @@ def slats(t, num):
             s.ring(*p(*v), 7, colour=c, width=3)
         for k, v in enumerate(two):
             s.dot(*p(*apply(T, v)), (BLUE, ORANGE)[k], 8)
+        if apply(T, two[0]) == two[1]:  # the start of the orange mark would lie under the blue end
+            s.ring(*p(*two[1]), 13, colour=ORANGE, width=3)
         s.text(x0 + 140, 24, words, bold=True, size=16)
     s.ring(230, 372, 6, colour=GREY, width=3)
     s.text(244, 377, t['start'], at='start', size=15)

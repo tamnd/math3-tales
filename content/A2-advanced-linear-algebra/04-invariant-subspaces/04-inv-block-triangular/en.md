@@ -17,7 +17,7 @@ Then does this machine have no room? Alice tried the mark $(1,1)$ and found that
 
 ## Put a rod into the room
 
-A plate does not speak about a machine alone. It speaks about a machine *and two rods*. This one was written for the rods $(1,0)$ and $(0,1)$, and neither of them lies in the room. So the plate cannot see it.
+A plate speaks about a machine *and two rods*. This one was written for the rods $(1,0)$ and $(0,1)$, and neither of them lies in the room. So the plate cannot see it.
 
 Alice took other rods. The first, $\mathbf u=(1,1)$, she laid into the room. The second had to point somewhere else, and she took $\mathbf w=(0,1)$. Then she asked for each rod where it goes, and measured the answer with the new rods:
 
@@ -30,11 +30,11 @@ The numbers for each rod are a column of the plate, as always (A1, Chapter 3):
 
 $$\begin{bmatrix}3&1\\0&1\end{bmatrix}$$
 
-There is the zero. It was never under the dirt.
+There is the zero.
 
-![Figure 1. The room is the line along u. The rod u stays in it. The rod w leaves its own line, because its answer needs one u.](figs/01-en.svg)
+![Figure 1. The room is the line along u. The rod u goes to 3u and stays in it. The rod w goes to u + w and leaves its own line.](figs/01-en.svg)
 
-One can read this plate aloud, column by column. First column: to answer for $\mathbf u$, the machine needs three $\mathbf u$ and no $\mathbf w$. Second column: to answer for $\mathbf w$, it needs one $\mathbf w$ and also one $\mathbf u$. The 0 in the lower corner is the door of the room. The 1 in the upper corner says that the other rod has no such door. It asks $\mathbf u$ for help, and $\mathbf u$ never asks back.
+One can read this plate aloud, column by column. First column: to answer for $\mathbf u$, the machine needs three $\mathbf u$ and no $\mathbf w$. Second column: to answer for $\mathbf w$, it needs one $\mathbf w$ and also one $\mathbf u$. The 0 in the lower corner is the door of the room. The 1 in the upper corner says that the other rod has no such door. From now on let us say that a rod *asks* another rod if its answer needs that rod. So $\mathbf w$ asks $\mathbf u$, and $\mathbf u$ does not ask $\mathbf w$.
 
 ::: {.verse}
 **The Cloth and the Rods**
@@ -46,8 +46,8 @@ One can read this plate aloud, column by column. First column: to answer for $\m
 |
 | She left the cloth. She took two rods
 |     And laid one in the room.
-| She wrote the numbers out again
-|     By lamplight, in the gloom.
+| She wrote a column for each rod
+|     And did not need a broom.
 |
 | And in the corner stood a nought,
 |     As round as any ring.
@@ -79,23 +79,25 @@ The order matters, then. Had Alice put $\mathbf w$ before $\mathbf u$ in the fir
 
 ## Four blocks
 
-For larger spaces one draws the plate with a cross. Let $U$ be a subspace of size $m$. Choose rods that span $U$, put them first, and add other rods, which span some complement $W$. The cross separates the two groups:
+For larger spaces one draws the plate with a cross. Let $U$ be a subspace of size $m$. Choose a basis of $U$, put these rods first, and add other rods, which span some complement $W$. The cross separates the two groups, and for any $U$ there are four blocks:
 
-![Figure 3. The four blocks. The first columns belong to the rods of U, the first rows count how much of the rods of U an answer needs.](figs/03-en.svg)
+$$\begin{bmatrix}A&B\\C&D\end{bmatrix}$$
 
-Block $A$ is the machine inside $U$, its restriction. Block $D$ says how the other rods ask each other. Block $B$ says how much the others ask of $U$. The last block would say how much $U$ asks of the others, and it is full of zeros if and only if $U$ is invariant.
+Block $A$ says how the rods of $U$ ask each other, and block $D$ says it for the other rods. Block $B$ says how much the others ask of $U$. Block $C$ says how much $U$ asks of the others. In the first plate of Oliver, with $(1,0)$ as the rod of $U$, this $C$ is a 1, and the line along $(1,0)$ is no room. So $C$ is full of zeros if and only if $U$ is invariant. Then $A$ is the machine inside $U$, its restriction.
+
+![Figure 3. The four blocks when U is a room: the block C is full of zeros. The first rows count how much of the rods of U an answer needs.](figs/03-en.svg)
 
 And if $B$ is full of zeros too? Then nobody in $W$ asks for $U$, and $W$ is a room as well. For the polished machine this is possible with a better second rod. Take $(1,-1)$, which goes to $(2-1,\,1-2)=(1,-1)$, to itself. With the rods $(1,1)$ and $(1,-1)$ the plate is
 
 $$\begin{bmatrix}3&0\\0&1\end{bmatrix}$$
 
-Do not count on it. The machine with the rows $1\ 1$ and $0\ 1$ sends $(x,y)$ to $(x+y,\,y)$. The line along $(1,0)$ is a room of it. Another line would have a $y$ that is not 0, and the second number stays $y$, so the machine would have to stretch this line by 1. But the first number changes from $x$ to $x+y$. So there is no second line, whichever rod one tries. One door can be closed, and the other corner can never be emptied.
+Do not count on it. The machine with the rows $1\ 1$ and $0\ 1$ sends $(x,y)$ to $(x+y,\,y)$. The line along $(1,0)$ is a room of it. Suppose that another line is a room too, and take a vector $(x,y)$ on it. Here $y$ is not 0. The second number stays $y$, so the line can only be stretched by 1, and $(x,y)$ would have to stay where it is. But the first number changes from $x$ to $x+y$. So there is no second line, whichever rod one tries, and the corner $B$ can never be emptied.
 
-![Figure 4. Black rods, and dashed the places to which they go when they leave their line. The polished machine keeps two lines, the other machine only the line along (1, 0).](figs/04-en.svg)
+![Figure 4. Black: some rods. A dotted grey line leads from the tip of a rod to the tip of its answer. An orange answer has left the line of its rod, green lines are rooms, and the green arrow is the answer 3u.](figs/04-en.svg)
 
 ## The rest, if one does not look into the room
 
-Block $A$ is a machine of its own. Is $D$ one too? The rods of $W$ do not keep to themselves, so $D$ is not a restriction. But suppose that somebody does not care about $U$ at all. Two places that differ only by a vector of $U$ look the same to him. In Chapter 2 such places lay together on one slat, and the slats were the vectors of a new space, the quotient $V/U$.
+Block $A$ is a machine of its own. Is $D$ one too? The rods of $W$ do not keep to themselves, so $D$ is not a restriction. But suppose that somebody does not care about $U$ at all. Two places that differ only by a vector of $U$ look the same to him. In Chapter 2 such places lay together on one slat, and the slats were the vectors of a new space, the quotient $V/U$. One slat holds all the places that differ only by vectors of $U$.
 
 For the polished machine the slats run along $(1,1)$. The places $(0,1)$ and $(1,2)$ lie on one slat. After a beat they stand at $(1,2)$ and $(4,5)$. These differ by $(3,3)$, so they are on one slat again. A whole slat goes to a whole slat, and so the machine also works on slats.
 
@@ -107,17 +109,17 @@ The slat of $\mathbf w$ goes to the slat of $\mathbf u+\mathbf w$, and this is t
 
 ## What one can calculate now
 
-A large machine has become two smaller ones, $A$ and $D$. The room is stretched by $\det A$, the slats are moved apart by $\det D$, and the volume grows by both. So
+A large machine has become two smaller ones, $A$ and $D$. Inside the room the volume is multiplied by $\det A$, across the slats by $\det D$, and altogether by both numbers. (A number between 0 and 1 makes it smaller, and a minus sign turns it over.) So
 
 $$\det\begin{bmatrix}A&B\\0&D\end{bmatrix}=\det A\cdot\det D$$
 
-and $B$ has no part in it: it only moves things along the slats, and this changes no volume. For the polished machine this gives $3\cdot1=3$, and the old plate says $2\cdot2-1\cdot1=3$. The characteristic polynomial of A1, Chapter 8, is a determinant too, that of $xI-T$, and so it falls into two factors: here $(x-3)(x-1)$, one for the room and one for the slats.
+and $B$ has no part in it: it only moves things along the slats, and this changes no volume. For the polished machine this gives $3\cdot1=3$, and the old plate says $2\cdot2-1\cdot1=3$. The characteristic polynomial of A1, Chapter 8, is a determinant too, that of $xI-T$. This plate has the same corner of zeros: $x$ stands only on the main diagonal, which does not run through the corner, and $0-0=0$. So the polynomial falls into two factors. Here they are $(x-3)(x-1)$, one for the room and one for the slats.
 
 | Machine | Room | Its factor | Factor of the slats |
 |---|---|---|---|
 | The polished one | line along $(1,1)$ | $x-3$ | $x-1$ |
 | The three rods | $\mathbf e_1$ and $\mathbf e_3$ | $(x-6)(x-1)$ | $x-3$ |
-| The crates of 4.3 | the floor | $x^2-2x+2$ | $x-2$ |
+| The crates of tale 4.3 | the floor | $x^2-2x+2$ | $x-2$ |
 
 In the last row the slats are the heights. Whoever sees only how high a crate stands sees a machine with a single number, and that number is 2.
 
@@ -125,7 +127,7 @@ In the last row the slats are the heights. Whoever sees only how high a crate st
 
 ![Figure 6. From a plate without zeros to two smaller machines.](figs/06-en.svg)
 
-Oliver hung the plate back on its nail. It said $2\ 1$ over $1\ 2$, as before, but now he looked at it as one looks at a person whose secret one knows. The other machine was still on the bench, the one with $1\ 1$ over $0\ 1$ and its single line. A machine with enough rooms can be taken apart completely. What does one do with a machine that has only one line to offer?
+Oliver hung the plate back on its nail. It said $2\ 1$ over $1\ 2$, as before. This machine has two lines, and with a rod on each of them it falls into two single numbers, 3 and 1. The other machine was still on the bench, the one with $1\ 1$ over $0\ 1$. What does one do with a machine that has only one line to offer?
 
 ## The mathematical secret
 
@@ -147,7 +149,7 @@ $[T]_{\mathcal B}$ is the plate of $T$, written with the rods of $\mathcal B$. A
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Rods of the room first | The zero comes with the rods and not with the cloth | To see an invariant subspace on the plate |
+| Rods of the room first | The first rod lies in the room, and a zero appears | To see an invariant subspace on the plate |
 | Block of zeros | $U$ never asks the others | A door that one can read |
 | Block $B$ | The others ask $U$ | To see whether the rest is a room too |
 | Order of the rods | The same numbers, moved into a corner | To collect scattered zeros |
@@ -166,7 +168,7 @@ $[T]_{\mathcal B}$ is the plate of $T$, written with the rods of $\mathcal B$. A
 
 ## History notes
 
-**Not new, he said.** A machine on slats is part of a larger family of ideas: one takes a thing apart into a part inside and a quotient. For groups, sets of motions that one can carry out one after another, Otto Hölder wrote about the quotient in the Mathematische Annalen in 1889. It is the first place where the notion itself appears in print. Hölder did not claim it for himself. He said that it was neither new nor difficult, but not appreciated enough.
+**Not new, he said.** A machine on slats is part of a larger family of ideas: one takes a thing apart into a part inside and a quotient. For groups (the motions that bring a square back onto itself are an example) Otto Hölder wrote about the quotient in the Mathematische Annalen in 1889. It is the first place where the notion itself appears in print. Hölder did not claim it for himself. He said that it was neither new nor difficult, but not appreciated enough.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Otto Ludwig Hölder", MacTutor, University of St Andrews.*
 
