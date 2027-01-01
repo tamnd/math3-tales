@@ -6,15 +6,16 @@ from math import cos, radians, sin
 from random import Random
 
 import kit
-from lane import CREAM, DARK, INK, RED, RUST, band, bundle, columns, guest, rod, room, squares, wall
+from lane import CREAM, DARK, INK, RED, RUST, band, bundle, columns, guest, hand_of, rod, room, squares, wall
 from sheet import Sheet, both
 
-assert (300 - 298, 46 + 99, 45 + 100, 527 + 386) == (2, 145, 145, 913)
-assert 500 + 300 + 20 + 80 + 7 + 6 == 800 + 100 + 13 == 913
+BIG = (578, 346)
+assert (300 - 298, 46 + 99, 45 + 100, sum(BIG)) == (2, 145, 145, 924)
+assert (500 + 300, 70 + 40, 8 + 6) == (800, 110, 14) and 800 + 110 + 14 == 924 and (8 + 6, 7 + 4 + 1, 5 + 3 + 1) == (14, 12, 9)
 SORT = ('467 + 258', '801 − 799', '199 + 35')
 assert (467 + 258, 801 - 799, 199 + 35, 200 + 34) == (725, 2, 234, 234)
 HOME = ('65 + 98', '500 − 497', '473 + 289', '83 − 79', '642 − 278', '250 + 250')
-assert (65 + 98, 500 - 497, 473 + 289, 83 - 79, 642 - 278, 250 + 250) == (163, 3, 762, 4, 364, 500)
+assert (65 + 98, 500 - 497, 473 + 289, 83 - 79, 642 - 278, 250 + 250) == (163, 3, 762, 4, 364, 500) and 63 + 100 == 163
 
 
 def card(s, x, y, words, w=190, h=76, turn=0, size=38):
@@ -51,10 +52,10 @@ def shaving(x, y, k=1.0, turn=0):
 
 TEXT = {
     'en': dict(first='Luka holds his pencil over a sharpener, and Oliver looks at a card with 300 minus 298', hop='The white line from 295 to 305 with the numbers 298 and 300 marked', move='Above four bundles and six rods, below nine bundles and nine rods; one rod moves down',
-               lost='Oliver with the numbers 800, 100 and 13 round his head, and a card with 527 + 386', page='The page of Luka with 527 + 386 = 913 and the small digits', ways='Three ways in pictures: two hops on a line, one rod that moves to nine others, an empty squared page. Below them three cards',
+               lost='Oliver with the numbers 800, 110 and 14 round his head, and a card with 578 + 346', page='Luka holds a short pencil beside his page with 578 + 346 = 924 and the small digits', ways='Three ways in pictures: two hops on a line, one rod that moves to nine others, an empty squared page. Below them three cards',
                heap='A great heap of pencil shavings, and a tiny pencil among them', home='Six cards with sums: 65 + 98, 500 − 497, 473 + 289, 83 − 79, 642 − 278, 250 + 250'),
     'vi': dict(first='Chú Luka cầm bút chì trên cái gọt, Oliver nhìn tấm thẻ ghi 300 trừ 298', hop='Vạch trắng từ 295 đến 305, có ghi hai số 298 và 300', move='Phía trên là bốn bó và sáu que, phía dưới là chín bó và chín que; một que đi xuống dưới',
-               lost='Oliver với ba số 800, 100 và 13 quanh đầu, bên cạnh là thẻ 527 + 386', page='Trang giấy của chú Luka: 527 + 386 = 913, có đủ các số nhớ', ways='Ba cách vẽ bằng hình: hai bước nhảy trên tia số, một que sang chỗ chín que, một trang giấy kẻ ô trống. Bên dưới là ba tấm thẻ',
+               lost='Oliver với ba số 800, 110 và 14 quanh đầu, bên cạnh là thẻ 578 + 346', page='Chú Luka cầm một mẩu bút chì ngắn bên trang giấy 578 + 346 = 924, có đủ các số nhớ', ways='Ba cách vẽ bằng hình: hai bước nhảy trên tia số, một que sang chỗ chín que, một trang giấy kẻ ô trống. Bên dưới là ba tấm thẻ',
                heap='Một đống vỏ bút chì, có cây bút chì bé tí nằm lẫn bên trong', home='Sáu tấm thẻ: 65 + 98, 500 − 497, 473 + 289, 83 − 79, 642 − 278, 250 + 250'),
 }
 
@@ -65,7 +66,6 @@ def hop(s, x1, x2, y, height):
 
 
 def draw(lang, t, num):
-    word = 'nhớ' if lang == 'vi' else ''
     # 1: the first card
     s = Sheet(700, 350)
     room(s, 220)
@@ -98,17 +98,18 @@ def draw(lang, t, num):
     s = Sheet(700, 330)
     room(s, 220)
     s.add(kit.person('oliver', 170, 316, 1.95, 1, 74))
-    for x, y, n, r in ((62, 92, '800', 42), (150, 42, '100', 38), (262, 74, '13', 32)):
+    for x, y, n, r in ((62, 92, '800', 42), (150, 42, '110', 38), (262, 74, '14', 32)):
         s.add(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * .68:.0f}" fill="#fffdf7" stroke="{DARK}" stroke-width="2.4"/>')
         s.text(x, y + 10, n, size=28, bold=True)
-    card(s, 500, 130, '527 + 386', 240, 100, 3, 46)
+    card(s, 500, 130, f'{BIG[0]} + {BIG[1]}', 240, 100, 3, 46)
     s.save('04', lang, t['lost'])
 
     # 5: the page holds them
     s = Sheet(700, 350)
     room(s, 215)
-    columns(s, 246, 42, 527, 386, '+', lang, size=60, word=word)
-    s.add(guest('luka', 112, 336, 1.6, 1, 12), kit.person('alice', 604, 336, 1.8, -1, 24))
+    columns(s, 246, 42, *BIG, '+', lang, size=60)
+    hx, hy = hand_of('luka', 112, 336, 1.6, 1, 12)
+    s.add(guest('luka', 112, 336, 1.6, 1, 12), pencil(round(hx + 24), round(hy + 14), .95, -60, 22), f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="7" fill="{kit.SKIN}"/>', kit.person('alice', 604, 336, 1.8, -1, 24))
     s.save('05', lang, t['page'])
 
     # 6: three ways and three cards
