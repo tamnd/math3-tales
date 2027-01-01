@@ -56,7 +56,7 @@ The boxes are drawn as boxes with dials. No figure draws a vector of two complex
 - The ruler conjugates the left entry. In each tale $\langle u,v\rangle=\bar u_1v_1+\bar u_2v_2$.
 - The drawer for length 0 is from 8.1. The rods are from 8.2. The gauge that hides an arrow is from 8.3. The partner is from 8.4.
 - Number Eight comes in 8.4 (the stair of dials 1 to 3 runs backwards) and in 8.5 (dials 5 to 8).
-- On trust: Parseval for functions in 8.7, and the value $\pi^2/6$ that follows from it. The overshoot of the sawtooth is calculated and not proved.
+- On trust: Parseval for functions in 8.7, and the value $\pi^2/6$ that follows from it. The overshoot of the sawtooth is calculated and not proved. The number of products of the fast Fourier transform in 8.7 is not derived. In 8.6 the mean of many measurements is a law of physics.
 
 ## The doors
 

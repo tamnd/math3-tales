@@ -63,6 +63,11 @@ def draw(lang, t, num):
             (a, b), (c, d) = spots[k:k + 2]
             s.line(a, b, a + .93 * (c - a), b + .93 * (d - b), '#c9a063', 6)
             s.dot(a + .93 * (c - a), b + .93 * (d - b), ORANGE, 6)
+        # the first match goes on straight, and the turn is measured from there
+        x, y = spots[1]
+        s.line(x + 8, y, x + 62, y, GREY, 2, dash='5 5')
+        s.arc(x, y, 34, 4, 72 * step - 6, BLUE, 2.5)
+        s.text(x + (48, 30)[j], y - (22, 34)[j], f'{72 * step}°', BLUE, at='start', bold=True)
         s.text(cx, 254, t['fifth'][j], bold=True)
     s.save('02', lang, t['t2'])
 

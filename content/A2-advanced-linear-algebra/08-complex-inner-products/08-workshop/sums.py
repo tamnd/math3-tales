@@ -104,9 +104,9 @@ if __name__ == '__main__':
     assert star([[I, Z(2)], [ZERO, Z(1, -1)]]) == [[Z(0, -1), ZERO], [Z(2), Z(1, 1)]]
     # puzzles 6 and 7
     assert product(star(HALF_SWAP), HALF_SWAP) == [[ONE, ZERO], [ZERO, ONE]] and product(HALF_SWAP, HALF_SWAP) == SWAP
-    plate = [[ONE, Z(0, 2)], [Z(0, -2), ONE]]
-    assert star(plate) == plate and act(plate, (I, ONE)) == (Z(0, 3), Z(3)) and act(plate, (Z(0, -1), ONE)) == (I, Z(-1))
-    assert dot((I, ONE), (Z(0, -1), ONE)) == ZERO
+    plate, five, minus = [[ZERO, Z(1, -2)], [Z(1, 2), Z(4)]], (Z(1, -2), Z(5)), (Z(-1, 2), ONE)
+    assert star(plate) == plate and act(plate, five) == times(Z(5), five) and act(plate, minus) == times(Z(-1), minus)
+    assert dot(five, minus) == ZERO and Z(1, 2) * Z(-1, 2) == Z(-5)
     # puzzles 8 and 9
     rods = [times(Z(Fraction(1, 2)), tuple(PLACES[j * k % 4] for j in range(4))) for k in range(4)]
     assert [dot(f, (Z(2), ZERO, Z(2), ZERO)) for f in rods] == [Z(2), ZERO, Z(2), ZERO]
