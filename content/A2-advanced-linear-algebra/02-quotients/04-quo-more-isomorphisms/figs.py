@@ -19,13 +19,13 @@ TEXT = {
                        'Three planes through the spine U in space, and the same planes from above as three lines through 0',
                        'A ramp and the level layers of steam. Each layer meets the ramp in one line across the ramp',
                        'Six steps from two curtains to one method']),
-    'vi': dict(cols=('không che', 'màn thứ nhất', 'cả hai màn'), moment='lúc', bare='ba mặt số', one='sau màn thứ nhất',
+    'vi': dict(cols=('không che', 'màn thứ nhất', 'cả hai màn'), moment='lần ghi', bare='ba mặt số', one='sau màn thứ nhất',
                two='một con số', stepone='quên U', steptwo='quên W/U', direct='quên W', hour='giờ', scale='cân chỉ',
                rows=('cân đúng', 'có cái xô', 'cái xô và lò xo'), steps='mức tăng', space='trong không gian', above='nhìn từ trên', spine='gáy sách U', point='U là điểm 0',
                ramp='dốc U', floor='sàn W', height='độ cao', line='đường ngang',
                road=[('Hai lớp màn', '3, rồi 2, rồi 1'), ('Định lý thứ ba', 'quên từng bước'), ('Điều kiện', 'U nằm trong W'),
                      ('Cuốn sách', 'tờ giấy thành đường'), ('Con dốc', 'đường ngang và tầng'), ('Một cách làm', 'ánh xạ, hạt nhân, ảnh')],
-               titles=['Ba mặt số vào ba lúc: không che, sau màn thứ nhất, và sau cả hai màn, khi chỉ còn số 7',
+               titles=['Ba mặt số trong ba lần ghi: không che, sau màn thứ nhất, và sau cả hai màn, khi chỉ còn số 7',
                        'Hình tam giác: từ V tới V/U rồi tới V/W, và đi thẳng từ V tới V/W, với ví dụ (5, 4, 7), (4, 7), 7',
                        'Số cân trong bốn giờ: cân đúng, có cái xô, và có cả cái xô lẫn lò xo mỏi',
                        'Ba mặt phẳng qua gáy sách U trong không gian, và cũng ba mặt phẳng ấy nhìn từ trên, thành ba đường thẳng qua 0',
@@ -113,8 +113,15 @@ def book(t, num):
     s.text(q(0, 2, 0)[0] - 22, q(0, 2, 0)[1] + 20, 'z = 0', at='middle', size=16)
     s.text(q(0, -1.55, -1.55)[0] + 26, q(0, -1.55, -1.55)[1] + 20, 'y = z', at='middle', size=16)
     s.text(q(0, 1.55, -1.55)[0], q(0, 1.55, -1.55)[1] + 20, 'y = \u2212z', at='middle', size=16)
+    for (a, b), name, dx, dy in (((0, -44), 'x', 11, 2), ((44, 0), 'y', 10, 5), ((24, -21), 'z', 9, -2)):   # the three directions
+        s.arrow(338, 346, 338 + a, 346 + b, INK, 1.6, head=8)
+        s.text(338 + a + dx, 346 + b + dy, name, size=16, italic=True)
     p = Plane(540, 200, 62)
     s.text(540, 26, t['above'], size=17, bold=True)
+    s.arrow(*p(0, -1.9), *p(0, 2.1), INK, 1.4, head=8)
+    s.arrow(*p(-2.1, 0), *p(2.35, 0), INK, 1.4, head=8)
+    s.text(p(0, 2.1)[0] - 14, p(0, 2.1)[1] + 10, 'z', size=16, italic=True)
+    s.text(p(2.35, 0)[0] - 2, p(0, 0)[1] + 20, 'y', size=16, italic=True)
     for (y, z), c, w in (((1.6, 1.6), ORANGE, 4), ((-1.6, 1.6), BLUE, 4), ((2, 0), '#a39a84', 5)):
         s.line(*p(-y, -z), *p(y, z), c, w)
     s.dot(*p(0, 0), INK, 9)

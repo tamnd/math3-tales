@@ -15,7 +15,7 @@ Can two thin curtains, one after the other, do the work of the thick one? And ca
 
 ## Three numbers, two numbers, one number
 
-What the three dials show is a triple $(x,y,z)$, and all triples together are the space $V=\mathbb R^3$. Alice wrote down the dials at three moments, and beside them what is left behind the curtains.
+What the three dials show is a triple $(x,y,z)$, and all triples together are the space $V=\mathbb R^3$. Alice wrote down the dials at three moments, and beside them what one still sees with the curtains.
 
 | Moment | No curtain | The first curtain | Both curtains |
 |---|---|---|---|
@@ -31,13 +31,13 @@ Let us say this with the words of Tuesday. All changes of the first dial alone a
 
 The thick curtain hid all changes $(a,b,0)$ of the first two dials. They form a plane $W$, and the line $U$ lies in it. The quotient $V/W$ has the size $3-2=1$, and its cosets are named by one number, here 7.
 
-## What the second curtain forgets
+## What does the second curtain hide?
 
-The second thin curtain does not hang in front of the bare dials. It hangs in front of what the first one has left. So it must forget a direction of $V/U$, and we have to say which.
+The second thin curtain does not hang in front of the bare dials. It hangs in front of what the first one has left. So it must hide a direction of $V/U$, and we have to say which.
 
-It forgets the changes of the second dial, as one sees them through the first curtain. These are the cosets $(0,b,0)+U$. We get the same cosets from all vectors $(a,b,0)$ of $W$, because the $a$ is hidden anyway. So we write $W/U$ for them: what is left of $W$ if one does not see $U$. It is a line in $V/U$, for $2-1=1$.
+It hides the changes of the second dial, as one sees them through the first curtain. These are the cosets $(0,b,0)+U$. We get the same cosets from all vectors $(a,b,0)$ of $W$, because the $a$ is hidden anyway. So we write $W/U$ for them: what is left of $W$ if one does not see $U$. It is a line in $V/U$, for $2-1=1$.
 
-After both curtains we have the quotient $V/U$, and in it we agree not to see $W/U$. In signs this is $(V/U)/(W/U)$. Its members are cosets of cosets, which sounds worse than it is, for each of them is one number like 7. Our claim is this:
+After both curtains we have the quotient $V/U$, and in it we agree not to see $W/U$. In signs this is $(V/U)/(W/U)$. Its members are cosets of cosets. Take the coset of $(4,7)$: it holds $(4,7)$, $(1,7)$ and every other pair that ends in 7, and each of these pairs is itself the name of a whole line of triples. For the coset of all these pairs the one number 7 is enough. Our claim is this:
 
 $$(V/U)/(W/U)\cong V/W$$
 
@@ -45,9 +45,9 @@ It looks as if somebody had cancelled $U$ in a fraction. But these are no fracti
 
 $$v+U\;\mapsto\;v+W.$$
 
-On the kettle it sends $(4,7)$ to $7$. The rule uses one triple $v$ of the coset, so let two people test it. Alice takes $(5,4,7)$ and Oliver takes $(2,4,7)$. The difference $(3,0,0)$ lies in $U$, and $U$ is a part of $W$. So both land in the same coset of $W$. For any two triples of one coset it is the same. The rule is also linear, because one adds cosets by adding their members.
+Read the arrow as "goes to". On the kettle $(4,7)$ goes to $7$. The rule uses one triple $v$ of the coset, so let two people test it. Alice takes $(5,4,7)$ and Oliver takes $(2,4,7)$. The difference $(3,0,0)$ lies in $U$, and $U$ is a part of $W$. So both land in the same coset of $W$. For any two triples of one coset it is the same. The rule is also linear, because one adds cosets by adding their members.
 
-What does it forget? The coset $v+W$ is the zero of $V/W$ exactly when $v$ lies in $W$, so the kernel is $W/U$. What does it reach? Everything, because each coset of $W$ has some $v$ in it. This is all that the theorem of Wednesday asks for. The result is the **third isomorphism theorem**: if $U$ lies in $W$, then first forgetting $U$ and then what is left of $W$ gives a copy of $V/W$.
+What does it forget? The coset $v+W$ is the zero of $V/W$ exactly when $v$ lies in $W$, so the kernel is $W/U$. What does it reach? Everything, because each coset of $W$ has some $v$ in it. This is all that the theorem of Wednesday asks for. The result is the **third isomorphism theorem**: if $U$ lies in $W$, then first forgetting $U$ and then what is left of $W$ gives a copy of $V/W$. Books have given these theorems their numbers, and the third needs only our two curtains. So it comes before the second.
 
 ![Figure 2. Two ways from the three dials to one number. The way over V/U has two steps, the way below has one, and they end at the same place.](figs/02-en.svg)
 
@@ -59,15 +59,15 @@ What does it forget? The coset $v+W$ is the zero of $V/W$ exactly when $v$ lies 
 | The kettle hummed, the pipes gave heat,
 | The third showed seven, as before.
 |
-| One heavy curtain, two of lace,
-| Or hung the other way about:
-| The same one number keeps its place,
-| And both the dancers are left out.
+| Take one thick curtain, or take two
+| That hide one dancer each from sight:
+| The same one number still looks through,
+| And Oliver sleeps well tonight.
 :::
 
 ## When it goes wrong
 
-Oliver, who could speak again, asked for the rule without the words "if $U$ lies in $W$". So let the first curtain hide dial 1 as before, and let $W$ be the changes of dial 2 alone, $(0,b,0)$. Now $U$ does not lie in $W$. The quotient $V/W$ keeps dials 1 and 3. Moments 1 and 2 have the names $(5,7)$ and $(2,7)$ there. But behind the first curtain both are $(4,7)$. Whoever sees $(4,7)$ cannot say if it should become $(5,7)$ or $(2,7)$. There is no map from $V/U$ to $V/W$ with this rule. What the first step has forgotten, the second cannot bring back.
+Oliver, who could speak again, asked for the rule without the words "if $U$ lies in $W$". So let the first curtain hide dial 1 as before, and let $W$ be the changes of dial 2 alone, $(0,b,0)$. Now $U$ does not lie in $W$. The quotient $V/W$ keeps dials 1 and 3. Moments 1 and 2 have the names $(5,7)$ and $(2,7)$ there. But behind the first curtain both are $(4,7)$. Whoever sees $(4,7)$ cannot say if it should become $(5,7)$ or $(2,7)$. There is no map from $V/U$ to $V/W$ with this rule.
 
 ## The scale that errs twice
 
@@ -83,13 +83,13 @@ Here $V$ is the space of all rows of four numbers. The rows $(c,c,c,c)$ form $U$
 
 ![Figure 3. The three rows of the table as lines of dots. The bucket shifts the whole line, the spring tilts it. The way it bends stays the same.](figs/03-en.svg)
 
-People treat long records of temperatures or prices in this way if they do not trust the zero or fear a steady drift. They pay for it. If the coal itself grows by the same amount each hour, this is forgotten along with the error.
+People treat long records of temperatures or prices in this way if they do not trust the zero or fear a steady drift. But if the coal itself grows by the same amount each hour, this is forgotten along with the error.
 
 ## A book, seen along its spine
 
-What can one still say of $V$ behind the first curtain? Gessolk's coal book gives a picture. Stand it upright, open it, and look at it from above, along the spine. The spine is the direction that we do not see, our $U$. From above it is one point, and each page is a line through this point.
+What can one still say of $V$ behind the first curtain? Gessolk's coal book gives a picture. Stand it upright, open it, and look at it from above, along the spine. The first number $x$ points upwards here, along the spine. This is the direction that we do not see, our $U$. From above it is one point, and each page is a line through this point.
 
-![Figure 4. Left, three pages in space, with the spine U. Right, the same pages from above. Each page has become a line through 0.](figs/04-en.svg)
+![Figure 4. Left, three pages in space, with the spine U, which points along x. Right, the same pages from above, where only y and z are left. Each page has become a line through 0.](figs/04-en.svg)
 
 By a page we mean a whole plane through the spine, without an edge. The page $y=z$, for example, contains $(5,4,4)$, and from above this is $(4,4)$ on the line $y=z$.
 
@@ -100,13 +100,13 @@ By a page we mean a whole plane through the spine, without an edge. The page $y=
 | The page $z=0$, our $W$ | The line $z=0$, that is $W/U$ |
 | All of $V$ | All of $V/U$ |
 
-Each line on the right comes from one page and no other. To find it, collect all vectors that one sees on this line. They form a subspace, and the spine belongs to it, since one sees the spine at $0$. A page through the spine also contains, with each vector, everything that lies above and below it along the spine. So it holds all vectors that one sees on its line, and a second page with the same line would be the same page. The reasoning does not care for sizes. For every $V$ and $U$ the subspaces of $V/U$ match the subspaces of $V$ that contain $U$. This is called the **correspondence**.
+Each line on the right comes from one page and no other. To find it, collect all vectors that one sees on this line. If one sees two vectors on the line, one sees their sum and their multiples on it too. So they form a subspace, and the spine belongs to it, since one sees the spine at $0$. A page through the spine also contains, with each vector, everything that lies above and below it along the spine. So it holds all vectors that one sees on its line, and a second page with the same line would be the same page. The reasoning does not care for sizes. For every $V$ and $U$ the subspaces of $V/U$ match the subspaces of $V$ that contain $U$. This is called the **correspondence**. Whoever looks for the subspaces of a quotient may therefore look for them in $V$.
 
 A plane that does not contain the spine is lost. The planes $x=0$ and $x=y+z$ are different, but from above each of them covers everything.
 
 ## A ramp in the steam
 
-So far one subspace lay in the other. What if it does not? A ramp for the coal barrows rises from the floor of the gallery. We take new letters for new things: a place is $(x,y,z)$ with the height $z$, the ramp is the plane $U$ of all places with $z=x$, and the floor is the plane $W$ of all places with $z=0$. The steam lies in level layers, and through it one sees only how high somebody stands. So one sees the cosets of $W$, one for each height.
+So far one subspace lay in the other. For two subspaces of which neither contains the other there is the second theorem. A ramp for the coal barrows rises from the floor of the gallery. The old letters get a new meaning here. A place is $(x,y,z)$, and now $z$ is the height. The ramp is the plane $U$ of all places with $z=x$, and the floor is the plane $W$ of all places with $z=0$. The steam lies in level layers, and through it one sees only how high somebody stands. So one sees the cosets of $W$, one for each height.
 
 Oliver wanted to divide the ramp by the floor and write $U/W$. This has no meaning, since the floor is not a part of the ramp. Which steps on the ramp does the steam hide? Those that lie on the ramp and keep the height, so those in both planes. They form the **intersection** $U\cap W$. Here these are the vectors $(0,y,0)$, straight across the ramp. The places $(2,1,2)$ and $(2,5,2)$ differ by $(0,4,0)$, and both have the height 2.
 
@@ -120,7 +120,7 @@ In words: the level lines on the ramp match the layers that the ramp reaches. Th
 
 Why $U+W$ and not all of $V$? Take a chalk line on the floor in place of the ramp, all $(x,0,0)$. It lies in $W$, so $U\cap W=U$ and the left side is only $0$. The chalk line reaches one layer, the floor itself. Then $U+W=W$, and the right side is $0$ too. But $V/W$ still has a layer for each height.
 
-If the sizes are finite, the theorem gives $\dim U-\dim(U\cap W)=\dim(U+W)-\dim W$. This is the rule for the dimension of a sum from Chapter 5 of the first book.
+If the sizes are finite, the theorem gives $\dim U-\dim(U\cap W)=\dim(U+W)-\dim W$. This is the rule for the dimension of a sum from Chapter 5 of the first book, and now we also see which cosets it counts.
 
 ## Three theorems, one method
 
@@ -132,7 +132,7 @@ Alice drew a table, and Gessolk nailed it up where the notice about the hiccups 
 | Second | $u\mapsto u+W$, for $u$ in $U$ | $U\cap W$ | $(U+W)/W$ |
 | Third | $v+U\mapsto v+W$ | $W/U$ | $V/W$ |
 
-Nobody has to learn three theorems. One looks for a map, asks what it forgets and what it reaches, and then the first theorem says the rest.
+The method is the same each time. One looks for a map, asks what it forgets and what it reaches, and then the first theorem says the rest.
 
 ## The road so far
 
@@ -176,6 +176,6 @@ The sign $U\subseteq W$ means that each vector of $U$ lies in $W$, and $U=W$ is 
 
 ## History notes
 
-**A name in front of a name.** In Göttingen, Emmy Noether was for years not allowed to teach under her own name. David Hilbert therefore announced her lectures under his. In the list for the winter of 1916 to 1917 one reads: "Mathematical Physics Seminar: Professor Hilbert, with the assistance of Dr E Noether, Mondays from 4-6, no tuition." The right to teach came in 1919. Later B. L. van der Waerden studied with her for a year and then wrote his *Moderne Algebra*, and most of its second volume is her work. Hermann Weyl said that many of her ideas took shape only in the papers of her students and colleagues.
+**A name in front of a name.** In Göttingen, Emmy Noether was for years not allowed to teach under her own name. David Hilbert therefore announced her lectures under his. In the list for the winter of 1916 to 1917 one reads: "Mathematical Physics Seminar: Professor Hilbert, with the assistance of Dr E Noether, Mondays from 4-6, no tuition." The right to teach came in 1919. B. L. van der Waerden came in 1924 and studied with her for a year, and most of the second volume of his *Moderne Algebra* is her work. He wrote that relationships among numbers, functions and operations became clear to her only when they no longer hung on particular objects. This tale tries to look in the same way: kettle, scale and ramp are three objects, and one map with its kernel and its image explains them all.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Emmy Amalie Noether", MacTutor History of Mathematics Archive.*
