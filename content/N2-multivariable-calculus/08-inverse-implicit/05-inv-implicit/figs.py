@@ -22,10 +22,10 @@ TEXT = {
                 'Three tables of slopes with one covered column each, and the determinant of the rest']),
     'vi': dict(
         semi='; ', axes=('đông', 'bắc', 'cao'), side='nhìn từ bên cạnh', above='nhìn từ trên xuống', fly='con ruồi', once='đông 1,1: một lần', twice='bắc 1,9: hai lần', never='bắc 2,1: không gặp',
-        guides=('Đông dẫn: s = 0,1', 'Bắc dẫn: k = 0,1'), follow=(('k', 'l'), ('s', 'l')), sq='bình phương', sm='tổng', meet='một bước thỏa mãn cả hai', none='không bước nào thỏa mãn cả hai', k='bắc', l='cao', s='đông',
-        place='chỗ', reading='ba số đọc', rows=['đông', 'bình phương', 'tổng'], go='đọc', back='quay về: quanh đây chỉ một chỗ', cannot='không dẫn được', big='lớn nhất', small='nhỏ nhất',
+        guides=('phía đông dẫn đường: s = 0,1', 'phía bắc dẫn đường: k = 0,1'), follow=(('k', 'l'), ('s', 'l')), sq='bình phương', sm='tổng', meet='một bước thỏa mãn cả hai', none='không bước nào thỏa mãn cả hai', k='bắc', l='cao', s='đông',
+        place='chỗ', reading='ba số đọc', rows=['đông', 'bình phương', 'tổng'], go='đọc', back='quay về: quanh đây chỉ một chỗ', cannot='không dẫn đường được', big='lớn nhất', small='nhỏ nhất',
         pist='pít-tông', wheel='bánh xe', top=['Pít-tông lùi lại:', 'bánh xe chỉ có một cách quay.'], dead=['Điểm chết: cùng đoạn lùi ấy', 'có hai cách quay.'], seen=['một cái vòng', 'một điểm', 'không gặp'], sizes=['bình phương bán kính 6', 'bình phương bán kính 16/3', 'bình phương bán kính 4'], plane='mặt phẳng',
-        cards=['Đông dẫn', 'Bắc dẫn', 'Cao dẫn'], det='định thức', res=['hai số kia đi theo', 'không hứa gì', 'hai số kia đi theo'],
+        cards=['phía đông dẫn đường', 'phía bắc dẫn đường', 'độ cao dẫn đường'], det='định thức', res=['hai số kia đi theo', 'không hứa gì', 'hai số kia đi theo'],
         titles=['Bên trái quả cầu với cái vòng nhỏ và con ruồi, bên phải cái vòng nhìn từ trên xuống thành một đường tròn dẹt, con ruồi ở (1; 2)',
                 'Cái khung quanh con ruồi với một mẩu vòng cong. Một đường thẳng đứng gặp nó một lần, một đường nằm ngang gặp nó hai lần, một đường cao hơn không gặp',
                 'Hai hệ trục. Bên trái hai đường thẳng cắt nhau tại một điểm, bên phải hai đường thẳng song song',
@@ -66,7 +66,8 @@ def trip(a, n=160):
 def ball(t, num):
     s = Sheet(700, 392)
     q = view(160, 210, 56)
-    s.ring(160, 210, 56 * sqrt(6), None, INK, 2, '')
+    s.poly([(160 + 56 * sqrt(6) * cos(k * pi / 60), 210 + 56 * sqrt(6) * sin(k * pi / 60)) for k in range(120)], SAND, INK, 2, .8)
+    s.poly([q(*p) for p in trip(None)], BLUE, 'none', 0, .18)
     for v, word, dx, dy, at in (((3.6, 0, 0), t['axes'][0], -4, 20, 'middle'), ((0, 2.95, 0), t['axes'][1], 0, 24, 'middle'), ((0, 0, 3.25), t['axes'][2], 12, 4, 'start')):
         s.line(*q(0, 0, 0), *q(*(c * sqrt(6) / max(v) for c in v)), GREY, 1.5, '4 4')
         s.arrow(*q(*(c * sqrt(6) / max(v) for c in v)), *q(*v), GREY, 2)
@@ -217,6 +218,7 @@ def engine(t, num):
         s.line(*q(cos(now), sin(now)), *q(piston(now), 0), BLUE, 5)
         s.dot(*q(cos(now), sin(now)), BLUE, 8)
         s.dot(*q(0, 0), INK, 5)
+        s.rect(q(piston(now), 0)[0], y0 - 17, 44, 34, '#fff', None)
         s.rect(q(piston(now), 0)[0], y0 - 17, 44, 34, BLUE, INK, 2, 0, .35)
         for i, word in enumerate(t['dead'] if row else t['top']):
             s.text(440, y0 - 74 + 22 * i, word, INK if i == 0 else ORANGE, bold=True, at='start', size=15)

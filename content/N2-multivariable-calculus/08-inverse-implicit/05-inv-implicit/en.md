@@ -36,11 +36,13 @@ As with the ring of $1400$ metres in the last tale, we put a small frame round t
 | north $1.9$ | $(0.746,\ 1.9,\ 1.354)$ and $(1.354,\ 1.9,\ 0.746)$ |
 | north $2.1$ | none |
 
-Alice finds such a row with school tools. For east $1.1$ the sum leaves $2.9$ for the two other numbers, and the squares leave $4.79$. Two numbers with this sum and these squares are $1.991$ and $0.909$.
+Alice finds such a row with school tools. For east $1.1$ the two other numbers must have the sum $2.9$, and their squares the sum $6-1.21=4.79$. Then their product is $\frac12(2.9^2-4.79)=1.81$, so they are the two solutions of $t^2-2.9\,t+1.81=0$. These are $1.991$ and $0.909$.
 
 ![Figure 2. The frame round the fly, seen from above. The line of east 1.1 meets the ring once in it. The line of north 1.9 meets it twice, and the line of north 2.1 not at all.](figs/02-en.svg)
 
-Let us call the number that is called out the **guide**. It goes ahead, and the two others have to follow. Near this fly the east is a good guide. The north is a bad one, for at $2$ it has the largest value on the whole ring. Beyond $2$ the squares of east and up would have to be smaller than two numbers with the sum $4-y$ allow, and there is no ring. Just below $2$ it does not know which side is meant.
+Let us call the number that is called out the **guide**. It goes ahead, and the two others have to follow. (In the books the guide is called a free variable.) Near this fly the east is a good guide. The north is a bad one, for $2$ is its largest value on the whole ring.
+
+Why does it not go beyond $2$? If two numbers have the sum $a$, their squares have at least the sum $\frac{a^2}2$, and least when the two are equal. At north $2.1$ the sum $1.9$ is left for east and up, so their squares need at least $1.805$. But only $6-4.41=1.59$ is left. And just below $2$ there are two places, and the north alone does not tell which one is meant.
 
 So the count is right, one number is free, but not any number. Can one see beforehand which one, without calculating places?
 
@@ -48,7 +50,7 @@ So the count is right, one number is free, but not any number. Can one see befor
 
 The fly takes a small step: $s$ to the east, $k$ to the north, $l$ up. It has to stay on the ring, so neither of the two sums may change. How fast they change is told by their slopes. The square $x^2$ has the slope $2x$, so at $(1,2,1)$ the first sum changes by about $2s+4k+2l$ and the second by $s+k+l$. In a table, one row for each condition and one column for each number:
 
-$$\begin{bmatrix}2&4&2\\1&1&1\end{bmatrix}.$$
+$$\begin{pmatrix}2&4&2\\1&1&1\end{pmatrix}.$$
 
 Let the east lead with $s=0.1$. Then the other two steps must obey
 
@@ -72,13 +74,13 @@ The same theorem as in the last tale stands behind this, the **implicit function
 
 ## Three readings tell the place
 
-The table was made for small steps of straight things. Why may one trust it for a bent ring? Alice had turned round by now, and she wrote three readings next to each other for every place near the fly, not only for places on the ring:
+The table calculates as if everything were straight near the fly. Why may one trust it for a bent ring? Alice had turned round by now, and she wrote three readings next to each other for every place near the fly, not only for places on the ring:
 
 $$(x,y,z)\ \mapsto\ (x,\ \ x^2+y^2+z^2,\ \ x+y+z).$$
 
 In front stands the guide, untouched, and behind it the two sums. The fly has the readings $(1,6,4)$. This is a map from three numbers to three numbers, and we have asked in the third tale of this chapter when one can go back. Near a place one can, if the table of the slopes there has a determinant different from $0$. Here it is
 
-$$\det\begin{bmatrix}1&0&0\\2&4&2\\1&1&1\end{bmatrix}=\det\begin{bmatrix}4&2\\1&1\end{bmatrix}=2.$$
+$$\det\begin{pmatrix}1&0&0\\2&4&2\\1&1&1\end{pmatrix}=\det\begin{pmatrix}4&2\\1&1\end{pmatrix}=2.$$
 
 The row $1,0,0$ leaves only the small block, the one that Alice had kept beside her thumb. So near the fly each list of readings near $(1,6,4)$ belongs to exactly one place. And if somebody calls "east $1.1$", he is in truth giving all three readings, $(1.1,\ 6,\ 4)$, for the last two are the same everywhere on the ring.
 
@@ -90,29 +92,29 @@ Is there a guide at every place of the ring? The columns of north and up have th
 
 ![Figure 5. The ring seen from the front. At six places one of the three numbers cannot lead, and there it has its largest or its smallest value.](figs/05-en.svg)
 
-On its way round, the fly needs more than one guide, as we needed four lists for the ring round the mountain. But at each place somebody knows the way.
+On its way round, the fly needs more than one guide, as we needed four lists for the ring round the mountain.
 
 ## The piston that does not know
 
-Down at the last railway station stands a locomotive. Its piston moves to and fro and turns a wheel by means of a rod. The pin on the wheel is at the place $(x,y)$, seen from the axle, with the distance of the pin from the axle as the unit. The rod has the length $3$, and its other end is pushed by the piston along the line $y=0$, at the place $w$. Three numbers, two conditions:
+In machines too one part leads and the others follow. Oliver thought of the locomotive that stands at the last railway station, down in the valley. Its piston moves to and fro and turns a wheel by means of a rod. The pin on the wheel is at the place $(x,y)$, seen from the axle, with the distance of the pin from the axle as the unit. The rod has the length $3$, and its other end is pushed by the piston along the line $y=0$, at the place $w$. Three numbers, two conditions:
 
 $$x^2+y^2=1,\qquad (w-x)^2+y^2=9.$$
 
 One number is free. Should it be the $w$, so that the piston leads the wheel? The columns of $x$ and $y$ are then
 
-$$\begin{bmatrix}2x&2y\\-2(w-x)&2y\end{bmatrix},\qquad\text{determinant }4yw.$$
+$$\begin{pmatrix}2x&2y\\-2(w-x)&2y\end{pmatrix},\qquad\text{determinant }4yw.$$
 
 It is $0$ exactly when $y=0$, for $w$ always lies between $2$ and $4$. Then the pin, the axle and the rod lie in one line. The piston is at the end of its way, and the wheel could go on upwards or downwards. Engineers call this a dead point.
 
 ![Figure 6. Above, the pin stands at the top, and the place of the piston decides the next small turn of the wheel. Below, at the dead point, the same step back of the piston fits two turns of the wheel.](figs/06-en.svg)
 
-A locomotive that stops just there cannot start with this piston. This is why it has a second one on the other side, whose pin stands a quarter of a turn further. When one does not know the way, the other leads.
+A locomotive that stops just there cannot start with this piston. This is why it has a second one on the other side, whose pin stands a quarter of a turn further. At a dead point of the first piston the second one leads.
 
 ## Counting is not enough
 
 With $n$ numbers and $m$ conditions one expects $n-m$ free numbers. If all the conditions are straight, without squares and products, one can calculate the followers by the rules of Volume A1. But even there the count can deceive. The conditions $x+y+z=4$ and $2x+2y+2z=8$ are two on paper and say the same thing. They leave a whole plane, and two numbers are free.
 
-With bent conditions the opposite can happen too. Shrink the ball until the square of its radius is $\frac{16}3$. Then it only just touches the plane, at the place $\left(\frac43,\frac43,\frac43\right)$. Three numbers less two conditions, and no number at all is left to choose.
+With bent conditions the opposite can happen too. Shrink the ball until the square of its radius is $\frac{16}3$. Then it only just touches the plane, at the place $\left(\frac43,\frac43,\frac43\right)$. Three numbers less two conditions would be one free number. Here this count is wrong, and no number is left to choose.
 
 ![Figure 7. A ball and a plane, seen from the side. They meet in a ring, in one point, or not at all.](figs/07-en.svg)
 
@@ -127,8 +129,8 @@ The table notices this. In it stands at that place $\frac83$ three times in the 
 
 | Three numbers walked along a ring,
 | two rules had tied them with a string.
-| One went ahead and two came by,
-| and so they followed with the fly.
+| One went ahead to show the way,
+| the other two had no more say.
 |
 | But where the north had reached its height
 | it could not say: go left? go right?
@@ -144,11 +146,11 @@ They played until the honey was gone. Then the fly flew over to the map on the w
 >
 > **Its slopes:** the Jacobian matrix of $\varphi$ at $b$ is $-B^{-1}A$.
 >
-> **Straight conditions:** if $F(u,w)=Au+Bw$ and $\det B\ne0$, then $w=B^{-1}(c-Au)$ everywhere.
+> **Linear conditions:** if $F(u,w)=Au+Bw$ and $\det B\ne0$, then $w=B^{-1}(c-Au)$ everywhere.
 
 The numbers in $u$ are the guides, they are called the free variables, and the numbers in $w$ follow. For the fly with the east as guide, $u=x$ and $w=(y,z)$, the block $A$ is the column $(2,1)$, and
 
-$$-B^{-1}A=-\frac12\begin{bmatrix}1&-2\\-1&4\end{bmatrix}\begin{bmatrix}2\\1\end{bmatrix}=\begin{bmatrix}0\\-1\end{bmatrix}.$$
+$$-B^{-1}A=-\frac12\begin{pmatrix}1&-2\\-1&4\end{pmatrix}\begin{pmatrix}2\\1\end{pmatrix}=\begin{pmatrix}0\\-1\end{pmatrix}.$$
 
 These are the steps $k=0$ and $l=-0.1$, for one whole thumb instead of a tenth. The proof is the one with Alice's readings: the map $(u,w)\mapsto(u,F(u,w))$ has an inverse near the place by the inverse function theorem, and one puts $c$ into its last places. The formula for the slopes comes from the chain rule, for $F(u,\varphi(u))=c$ does not change, so $A+B\,D\varphi=0$.
 
