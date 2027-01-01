@@ -1,4 +1,4 @@
-"""The numbers of S4 6.5: 936 for twelve boats, the tries 8, 6 and 7, and the numbers of the home task."""
+"""The numbers of S4 6.5: 936 for twelve boats, the tries 8 and 7 for the rolls and 7 and 8 for the singles, and the numbers of the home task."""
 import sys
 from pathlib import Path
 
@@ -8,7 +8,8 @@ from pier import steps  # noqa: E402
 
 if __name__ == '__main__':
     assert 9 * 10 + 3 == 93 and 12 * 8 == 96 and 11 * 8 == 88 and 93 - 88 == 5 and 96 - 93 == 3
-    assert [93 - 12 * q for q in (5, 6, 7)] == [33, 21, 9] and 12 * 6 == 72 and 12 * 7 == 84
+    assert [93 - 12 * q for q in (5, 6, 7)] == [33, 21, 9] and 12 * 7 == 84
+    assert 5 + 11 - 2 - 7 == 7 and 11 - 2 == 9 and 96 - 12 * 7 == 12
     assert steps(936, 12) == [(1, 93, 7, 84, 9), (2, 96, 8, 96, 0)] and 12 * 78 == 936
     assert [12 * i for i in range(1, 10)] == [12, 24, 36, 48, 60, 72, 84, 96, 108]
     assert 168 // 12 == 14 and 444 // 12 == 37 and 900 // 12 == 75 and not any(n % 12 for n in (168, 444, 900))

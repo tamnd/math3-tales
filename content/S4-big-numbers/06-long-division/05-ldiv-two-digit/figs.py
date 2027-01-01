@@ -1,4 +1,4 @@
-"""The pictures of S4 6.5: 936 peppermints for twelve boats, three tries for the rolls, and the list of the twelves. The rests are calculated."""
+"""The pictures of S4 6.5: 936 peppermints for twelve boats, two tries for the rolls and two for the singles, and the list of the twelves. The rests are calculated."""
 import sys
 from pathlib import Path
 
@@ -15,14 +15,14 @@ ROUNDS = steps(N, D)
 assert [r[1:] for r in ROUNDS] == [(93, 7, 84, 9), (96, 8, 96, 0)]
 ROLLS = ROUNDS[0][1]
 LAST, MISSING = ROLLS - 8 * (D - 1), 8 * D - ROLLS
-assert (LAST, MISSING, ROLLS - 6 * D) == (5, 3, 21)
+assert (LAST, MISSING, ROUNDS[1][1] - 7 * D) == (5, 3, 12)
 
 TEXT = {
     'en': dict(all='Twelve boats with the numbers 1 to 12; the last one is a small rowing boat without a sail', rolls='Ninety-three rolls of peppermints: nine groups of ten and three more', last='Before boat 11 lie eight rolls, before the small rowing boat of Professor Abel lie five; Oliver holds out his empty hand',
-               six='Twelve boats, and on the quay before them lie twenty-one rolls', log='At the left a list with the numbers 12, 24, 36 and so on up to 108, 84 and 96 are marked; at the right the written division of 936 by 12 with the quotient 78',
+               six='Twelve boats; on the quay below each one lie seven rolls and seven single peppermints, and in front there is a row of twelve more peppermints', log='At the left a list with the numbers 12, 24, 36 and so on up to 108, 84 and 96 are marked; at the right the written division of 936 by 12 with the quotient 78',
                row='Professor Abel stands in his rowing boat; seven rolls and eight single peppermints lie on the quay before it', home='At the left a list of the twelves, in which only 12 and 24 are filled in; at the right the beginning of the written division of 168 by 12'),
     'vi': dict(all='Mười hai chiếc thuyền đánh số từ 1 đến 12; chiếc cuối cùng là thuyền chèo nhỏ không có buồm', rolls='Chín mươi ba thỏi kẹo: chín nhóm mười thỏi và ba thỏi nữa', last='Trước thuyền số 11 có tám thỏi, trước chiếc thuyền chèo nhỏ của giáo sư Abel có năm thỏi; Oliver chìa bàn tay không',
-               six='Mười hai chiếc thuyền, phía trước trên bến có hai mươi mốt thỏi kẹo', log='Bên trái là bảng ghi các số 12, 24, 36 và tiếp tục đến 108, số 84 và 96 được tô màu; bên phải là phép chia 936 cho 12 đã đặt tính, thương là 78',
+               six='Mười hai chiếc thuyền; trên bến trước mỗi thuyền có bảy thỏi và bảy viên kẹo lẻ, phía ngoài có một hàng mười hai viên kẹo nữa', log='Bên trái là bảng ghi các số 12, 24, 36 và tiếp tục đến 108, số 84 và 96 được tô màu; bên phải là phép chia 936 cho 12 đã đặt tính, thương là 78',
                row='Giáo sư Abel đứng trong thuyền chèo; phía trước trên bến có bảy thỏi và tám viên kẹo lẻ', home='Bên trái là bảng nhân với 12, mới điền 12 và 24; bên phải là phép chia 168 cho 12 vừa đặt tính'),
 }
 
@@ -79,14 +79,17 @@ def draw(lang, t, num):
     s.save('03', lang, t['last'])
 
     # 4: too careful
-    s = Sheet(700, 360)
+    s = Sheet(700, 470)
     quay(s, 170, door_at=None)
     for n in range(1, D + 1):
         x, y = 34 + 57.4 * (n - 1), 132 + 10 * (n % 2)
         s.add((ship(n, x, y, .6, True) if n < D else rowboat(x, y, .46)), foam(x, y - 6, 26))
-    rest = ROLLS - 6 * D
-    for i in range(rest):
-        s.add(roll(74 + 92 * (i % 7), 330 - 48 * (i // 7), .84))
+        for i in range(ROUNDS[0][2]):
+            s.add(roll(x, 198 + 18 * i, .5))
+        for i in range(7):                                   # one too few, so far
+            s.add(mint(x - 11 + 22 * (i % 2) if i < 6 else x, 331 + 21 * (i // 2), .85))
+    for i in range(ROUNDS[1][1] - 7 * D):
+        s.add(mint(34 + 57.4 * i, 440, 1.25))
     s.save('04', lang, t['six'])
 
     # 5: the list and the log
