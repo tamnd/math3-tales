@@ -12,6 +12,7 @@ WINDS = {
     'shear': lambda x, y: (y, 0),
     'spread': lambda x, y: (x, y),
     'turn': lambda x, y: (-y, x),
+    'both': lambda x, y: (x - y, x + y),
     'pole': lambda x, y: (-y / (x * x + y * y), x / (x * x + y * y)),
 }
 
@@ -55,4 +56,9 @@ if __name__ == '__main__':
     assert sum(a) == 2 and sum(b) == 2
     away = lambda x, y: (x / hypot(x, y) ** 2, y / hypot(x, y) ** 2)  # noqa: E731
     assert abs(along(across(away), ring, 0, 2 * pi) - 2 * pi) < 1e-4
+    # the two arms of a small cross: how fast the wind turns the arm from west to east, and the arm from south to north
+    def arms(w, x, y, h=1e-4):
+        return (w(x + h, y)[1] - w(x - h, y)[1]) / (2 * h), -(w(x, y + h)[0] - w(x, y - h)[0]) / (2 * h)
+    for name, (x, y), want in (('shear', (.5, .5), (0, -1)), ('pole', (1, 0), (-1, 1)), ('both', (0, 0), (1, 1)), ('spread', (0, 0), (0, 0))):
+        assert all(abs(u - v) < 1e-6 for u, v in zip(arms(WINDS[name], x, y), want, strict=True))
     print('ok')

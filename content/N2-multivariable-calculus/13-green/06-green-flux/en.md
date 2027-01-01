@@ -5,7 +5,7 @@ quote: "I went over the fence on Tuesday, and not one of you counted me."
 by: "A wisp of hay, now in the plum tree"
 ---
 
-On Monday the first field was mown, and the hay lay flat on the ground. Now it had to be turned, so that it would dry on the other side as well. And it had to stay where it was. Last year half of it had landed in the plum trees. So the farmer had two questions about the wind that blew over the field. Does it turn the hay, and can she leave the rake in the barn? And does it carry the hay away?
+On Monday the first field was mown, and the hay lay flat on the ground. Now it had to be turned, so that it would dry on the other side as well. So the farmer had a question about the wind that blew over the field: does it turn the hay, and can she leave the rake in the barn? A second question had come by letter. The neighbour's washing line hangs behind the eastern fence, and his shirts would not dry. He wrote that her field kept back the wind, and that he wanted a coin for each gust that went in and did not come out again.
 
 She wanted to have both answers from the edge, as always. Alice and Oliver began at the same corner and had the same wind and the same field. When they met again, Alice had $-1$ in her book and Oliver $0$. Each of them thought that the other one had made a mistake.
 
@@ -17,7 +17,7 @@ The wind that evening came from the west and blew straight to the east, everywhe
 
 ![Figure 1. The wind goes straight to the east, weaker in the south and stronger in the north. The straw cross turns clockwise.](figs/01-en.svg)
 
-The northern end of the cross is pushed more strongly than the southern end. So the northern end goes ahead to the east and takes the whole cross round. For this the wind does not need to go in circles. It is enough that it is not equally strong on both sides.
+The northern end of the cross is pushed more strongly than the southern end. So the northern end goes ahead to the east and takes the whole cross round. For this the wind does not need to go in circles. If it blows straight on everywhere, it is enough that it is not equally strong on both sides.
 
 ::: {.verse}
 **The Straw Cross**
@@ -27,9 +27,9 @@ The northern end of the cross is pushed more strongly than the southern end. So 
 | The straw cross went round like a bird in a cage
 |     That looks for the door in the wall.
 |
-| "Up here it blows strongly, down there it is weak,"
+| "Up here it blows strongly, and down there it's slack,"
 |     Said the cross, "so I turn with the strong.
-| A straight wind can turn you, from forehead to cheek,
+| A straight wind can turn me, and won't turn me back,
 |     And nothing about it is wrong."
 :::
 
@@ -45,17 +45,17 @@ Now the two books. Take a square with sides of length $1$, with its south-west c
 | West, the wind blows in | $0$ | $-\frac12$ |
 | Round | $-1$ | $0$ |
 
-On the east side the strength grows from $0$ to $1$, so its mean is $\frac12$. On the west side it is the same, only there the wind comes in. So both books are right. They answer two questions. Alice's $-1$ says that the hay is turned, clockwise. Oliver's $0$ says that as much goes out as comes in.
+On the east side the strength grows from $0$ to $1$, so its mean is $\frac12$. On the west side it is the same, only there the wind comes in. So both books are right, and each answers one of the two questions. Alice's $-1$ says that the hay is turned, clockwise. Oliver's $0$ says that as much air goes out as comes in, so the field keeps back nothing.
 
 ![Figure 2. The same wind at the same fence. On the left what blows along, on the right what blows across.](figs/02-en.svg)
 
-Where is "out"? Who walks counterclockwise has the field on the left hand, so out is on the right hand. The arrow of length $1$ that points from the fence straight to the right is called the **normal vector** $\mathbf n$. The word does not mean that it is usual. It means "at a right angle". If the small step is $(dx,dy)$, then the same step turned to the right is $(dy,-dx)$. So across the step there blows
+Where is "out"? Who walks counterclockwise has the field on the left hand, so out is on the right hand. The arrow of length $1$ in the direction of the walk is called $\mathbf T$. The arrow of length $1$ that points from the fence straight to the right is called the **normal vector** $\mathbf n$, from an old word for a right angle. A small step $(dx,dy)$ of the length $ds$ is $\mathbf T\,ds$. The same step turned to the right is $(dy,-dx)$, and this is $\mathbf n\,ds$. So across the step there blows
 
 $$(P,Q)\cdot(dy,-dx)=P\,dy-Q\,dx.$$
 
-![Figure 3. The walker has the field on the left. The normal vector points to the right, out of the field.](figs/03-en.svg)
+![Figure 3. The walker has the field on the left. T points forward, and the normal vector n points to the right, out of the field.](figs/03-en.svg)
 
-Take another wind, $(x,y)$, which blows away from the corner $(0,0)$ on all sides. Along the four sides it gives $\frac12$, $\frac12$, $-\frac12$ and $-\frac12$, together $0$. Across them it gives $0$, $1$, $1$ and $0$, together $2$. This wind turns nothing, but it carries the hay out.
+Take another wind, $(x,y)$, which blows away from the corner $(0,0)$ on all sides. Along the four sides it gives $\frac12$, $\frac12$, $-\frac12$ and $-\frac12$, together $0$. Across them it gives $0$, $1$, $1$ and $0$, together $2$. This wind turns nothing, but more air goes out than comes in. Some of it must come from above, and in such a wind the neighbour would owe the farmer a coin.
 
 ![Figure 4. The wind that blows away from a corner. Along the fence everything cancels. Across it, 2 goes out.](figs/04-en.svg)
 
@@ -82,28 +82,34 @@ Both books speak of a whole field. What can one say about one place? One lets th
 | $0{.}1$ | $2{.}05$ | $3{.}15$ |
 | $0{.}01$ | $2{.}005$ | $3{.}015$ |
 
-The scalar curl is $y-(-1)=y+1$ and has the value $2$ at $(1,1)$. The divergence is $2x+x=3x$ and has the value $3$ there. So now both tests have got a meaning that one can hold in the hand. The scalar curl at a place is the circulation round it for each unit of area, and it says how fast a small straw cross turns. The divergence is the flux out of it for each unit of area, and it says whether more goes out than comes in. Where it is positive there is a spring, where it is negative a drain.
+The scalar curl is $y-(-1)=y+1$ and has the value $2$ at $(1,1)$. The divergence is $2x+x=3x$ and has the value $3$ there. The divergence at a place is the flux out of it for each unit of area. Where it is positive there is a spring, where it is negative a drain. The scalar curl at a place is the circulation round it for each unit of area.
+
+The straw cross shows the scalar curl, one arm after the other. An arm that lies from west to east is turned by $\frac{\partial Q}{\partial x}$, because this says how much more its eastern end is pushed to the north than its middle. An arm from south to north is turned by $-\frac{\partial P}{\partial y}$. The two arms are tied together, so a small cross turns with the mean of the two, and this is half the scalar curl. In the wind $(y,0)$ the first arm wants to stay as it is, with $0$, and the second wants to turn with $-1$. So the cross turns with $-\frac12$.
+
+In all this only the differences between the ends and the middle count. So it does not matter whether a needle holds the middle in its place or the cross drifts with the wind. It turns equally fast.
 
 The two numbers do not depend on each other. All four cases exist:
 
-| Wind | Scalar curl | Divergence | The hay |
+| Wind | Scalar curl | Divergence | What one sees |
 |---|---:|---:|---|
-| $(y,0)$ | $-1$ | $0$ | is turned, and as much comes as goes |
-| $(x,y)$ | $0$ | $2$ | is not turned and flies apart |
-| $(x-y,\,x+y)$ | $2$ | $2$ | is turned and flies apart |
-| round the pole, beside it | $0$ | $0$ | goes round the pole, but each cross keeps its direction |
+| $(y,0)$ | $-1$ | $0$ | the cross turns, as much air comes as goes |
+| $(x,y)$ | $0$ | $2$ | the cross does not turn, more air goes than comes |
+| $(x-y,\,x+y)$ | $2$ | $2$ | the cross turns, more air goes than comes |
+| round the pole, beside it | $0$ | $0$ | the cross does not turn, as much air comes as goes |
 
-![Figure 6. Four winds. Two of them turn a straw cross, and two of them carry more out of a small square than comes in.](figs/06-en.svg)
+![Figure 6. Four winds and a cross on a needle in each. Two of them turn the cross, and two of them carry more out of a small square than comes in. The brown dot in the last square is the pole.](figs/06-en.svg)
 
-The last line is the opposite of the first. In the wind round the pole from Chapter 13.4 everything goes in circles. But a straw cross that drifts with it does not turn. On its outer side the wind is weaker, and this just makes up for the bend. And a straight wind turns it. So nobody can see from the way of the wind alone whether it turns something.
+The last line is the opposite of the first. In the wind round the pole from Chapter 13.4 everything goes in circles. Put the needle at $(1,0)$, one step to the east of the pole. There the wind blows to the north with the strength $1$. Farther out it is weaker. This turns the arm from west to east clockwise, with $-1$. But the wind also bends to the left. So the northern end of the other arm is pushed a little to the west, and this turns that arm counterclockwise, with $+1$. The two cancel, and the cross stands still. Without the needle it drifts once round the pole and points in the same directions all the time. And a straight wind turns it. So nobody can see from the way of the wind alone whether it turns something.
 
-Whoever draws the weather on maps uses both tests. Where the divergence of the wind near the ground is negative, more air comes together than goes away, and it must go up. There one looks for clouds.
+Whoever draws the weather on maps uses both numbers. Where the divergence of the wind near the ground is negative, more air comes together than goes away, and it must go up. There one looks for clouds.
 
 ## The road so far
 
 ![Figure 7. From two questions about hay to two numbers at each place.](figs/07-en.svg)
 
-So the farmer got two answers. As much hay goes as comes, so the plum trees are safe. And the wind does turn the hay. But it turns it like the hands of a clock, flat on the ground, and the lower side stays below. She fetched the rake after all. The field was mown, so for the first time in the whole week everybody was allowed to step on it, and for a while nobody knew how to begin.
+So the farmer got two answers. Her field keeps back nothing: what comes in at the west goes out at the east, and the neighbour got a copy of Oliver's page. And the wind does turn the hay. But it turns it like the hands of a clock, flat on the ground, and the lower side stays below. She fetched the rake after all. The field was mown, so for the first time in the whole week everybody was allowed to step on it, and for a while nobody knew how to begin.
+
+On Tuesday a wisp of hay hung in the plum tree behind the fence. Oliver looked into his book again. The $0$ was right, but it was a sum about the air. For all the air that goes out, other air comes in from the west. No hay comes in from the west. So a flux of $0$ does not keep a loose wisp at home, and about hay nobody had asked him.
 
 ::: {.verse}
 **Two at One Fence**
@@ -114,9 +120,9 @@ So the farmer got two answers. As much hay goes as comes, so the plum trees are 
 |     Letting the other wind fly
 |
 | Out at the one side and in at the other,
-|     Holding his hat in the breeze.
+|     Squinting a bit in the haze.
 | One of them knows how the straws chase each other,
-|     One, if they land in the trees.
+|     One of them, how much air stays.
 :::
 
 In the kitchen of the farm lay two heavy cookery books and the lid of a jam jar. Can one make a wind with them that goes straight and turns something?
@@ -129,14 +135,14 @@ In the kitchen of the farm lay two heavy cookery books and the lid of a jam jar.
 >
 > **At one place:** let small squares with the side $h$ shrink to a place. Then circulation divided by $h^2$ goes to the scalar curl there, and flux divided by $h^2$ goes to the divergence.
 
-The conditions are those of Chapter 13.4: $P$ and $Q$ have continuous partial derivatives on an open set that contains $D$ and its edge. The second law is the first one for the wind $(-Q,P)$. The third line follows because a continuous function on a small square differs only a little from its value at the place.
+The conditions are those of Chapter 13.4: $P$ and $Q$ have continuous partial derivatives on an open set that contains $D$ and its edge. The second law is the first one for the wind $(-Q,P)$. The third line follows because a continuous function on a small square differs only a little from its value at the place. A small cross, with a needle or without, turns at half the scalar curl, if each arm would follow the wind at its ends and the two are tied together.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Circulation | Alice counts along the fence | Does the wind turn something? |
-| Flux | Oliver counts across the fence | Does more go out than come in? |
+| Flux | Oliver counts across the fence | Does more air go out than come in? |
 | Scalar curl at a place | A straw cross on a needle | Find what turns, even in a straight wind |
 | Divergence at a place | A spring or a drain | Find where something arises or vanishes |
 | The turned wind | Out becomes forward | Get the second law from the first |
