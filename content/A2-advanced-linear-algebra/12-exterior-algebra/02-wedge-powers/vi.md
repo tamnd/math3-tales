@@ -88,7 +88,7 @@ Trong mặt phẳng chỉ có hai cạnh để chọn, mà chọn hai trong hai 
 
 ## Cả cái kệ
 
-Hai cạnh làm thành một tấm, vậy ba cạnh làm thành một chiếc hộp, và bốn cạnh làm thành cả kiện hàng. Với $k$ cạnh, ta viết $\Lambda^kV$, gọi là lũy thừa ngoài bậc $k$, và mỗi cách chọn $k$ cạnh cho một loại. Chọn ba trong bốn cạnh thì có $4$ cách, vì chỉ cần nói cạnh nào ở lại. Chọn cả bốn thì có $1$ cách. Số cách chọn $k$ thứ trong $n$ thứ được viết là $\binom nk$, vậy $\binom42=6$ và $\binom43=4$. Mỗi lần một cạnh thì có $4$ loại. Còn lại là bưu kiện không có cạnh nào, chỉ có $1$ loại. Đó là một con số bình thường.
+Hai cạnh làm thành một tấm, vậy ba cạnh làm thành một chiếc hộp, và bốn cạnh làm thành cả kiện hàng. Với $k$ cạnh, ta viết $\Lambda^kV$, gọi là lũy thừa ngoài bậc $k$, và mỗi cách chọn $k$ cạnh cho một loại. Chọn ba trong bốn cạnh thì có $4$ cách, vì chỉ cần nói cạnh nào ở lại. Chọn cả bốn thì có $1$ cách. Số cách chọn $k$ thứ trong $n$ thứ được viết là $\binom nk$, vậy $\binom42=6$ và $\binom43=4$. Mỗi lần một cạnh thì có $4$ loại. Còn lại là kiện không có cạnh nào, chỉ có $1$ loại. Đó là một con số bình thường.
 
 | Bưu kiện dùng $k$ cạnh | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|

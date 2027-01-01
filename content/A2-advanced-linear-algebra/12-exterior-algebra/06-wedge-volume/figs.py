@@ -8,22 +8,22 @@ from sums import WRONG, U, V, arrow, dot, gram, label, rest, sign
 COPPER, GREEN, RED = '#d98a5b', '#398d76', '#b5482e'
 TEXT = {
     'en': dict(
-        sheet='sheet', empty='empty box', wrong='first rod', right='star', lean='leans', stand='stands upright',
+        sheet='sheet', empty='no edges', wrong='first rod', right='star', lean='leans', stand='stands upright',
         base='base² = 5', height='height² = 46/5', area='area² = 46', floor='floor', wall='wall', own='the sheet',
         road=[('What is missing', 'sheet 12 gets a 3'), ('The sign', '13 gets a minus 2'), ('A rod upright', '(6, −3, 1)'),
               ('The ruler', '5 · 10 − 2² = 46'), ('Squares of shadows', '1 + 9 + 36 = 46'), ('Four edges', 'a sheet lacks a sheet')],
-        titles=['Three sheets in the corner of three edges, each with a label of the missing edge, and an empty box with the label 1 2 3',
-                'The leaning sheet twice: with the rod (6, 3, 1), which leans, and with (6, −3, 1), which stands at a right angle',
+        titles=['Three sheets in the corner of three edges, each with a label of the missing edge, and a parcel without edges with the label 1 2 3',
+                'The leaning sheet twice: with the rod (6, 3, 1), which leans to one side, and with (6, −3, 1), which stands at a right angle',
                 'The sheet in its own plane with the base u, the edge v and the height at a right angle',
                 'Three squares made of 1, 9 and 36 tiles, and a strip of 46 tiles',
                 'Three drawings of four dots: 12 lacks 34, 13 lacks 24 with a minus, 14 lacks 23',
                 'Six steps: what is missing, the sign, a rod upright, the ruler, squares of shadows, four edges']),
     'vi': dict(
-        sheet='tấm', empty='hộp rỗng', wrong='thanh đầu tiên', right='sao Hodge', lean='ngả nghiêng', stand='đứng thẳng',
+        sheet='tấm', empty='không có cạnh', wrong='thanh đầu tiên', right='sao Hodge', lean='ngả về một bên', stand='đứng thẳng',
         base='đáy² = 5', height='chiều cao² = 46/5', area='diện tích² = 46', floor='sàn', wall='tường', own='tấm',
-        road=[('Cái còn thiếu', 'tấm 12 được ghi số 3'), ('Dấu', '13 được ghi trừ 2'), ('Thanh đứng thẳng', '(6, −3, 1)'),
-              ('Cây thước', '5 · 10 − 2² = 46'), ('Bình phương các bóng', '1 + 9 + 36 = 46'), ('Bốn cạnh', 'tấm thiếu một tấm')],
-        titles=['Ba tấm trong góc ba cạnh, mỗi tấm có nhãn ghi cạnh còn thiếu, và một hộp rỗng có nhãn 1 2 3',
+        road=[('Cái còn thiếu', 'tấm 12 được ghi số 3'), ('Dấu', 'tấm 13 được ghi −2'), ('Thanh đứng thẳng', '(6, −3, 1)'),
+              ('Cây thước', '5 · 10 − 2² = 46'), ('Bình phương các bóng', '1 + 9 + 36 = 46'), ('Bốn cạnh', 'tấm thiếu cả một tấm')],
+        titles=['Ba tấm trong góc ba cạnh, mỗi tấm có nhãn ghi cạnh còn thiếu, và một kiện không có cạnh với nhãn 1 2 3',
                 'Tấm xiên vẽ hai lần: với thanh (6, 3, 1) bị nghiêng, và với thanh (6, −3, 1) vuông góc với tấm',
                 'Tấm đặt trong mặt phẳng của nó, có đáy u, cạnh v và chiều cao vuông góc',
                 'Ba hình vuông gồm 1, 9 và 36 ô, và một dải 46 ô',
@@ -53,45 +53,50 @@ def missing(t, num):
         (m,) = rest(pair, 3)
         tag(s, x0 + 10, 226, str(m))
     x0, y0 = 590, 128
-    for a, b, c in ((1, 2, 3), (2, 3, 1), (1, 3, 2)):
-        for o in ((0, 0), ends[c]):
-            p = [(x0 + o[0], y0 + o[1])]
-            for v in (ends[a], (ends[a][0] + ends[b][0], ends[a][1] + ends[b][1]), ends[b]):
-                p.append((x0 + o[0] + v[0], y0 + o[1] + v[1]))
-            s.poly(p, 'none', GREY, 1.5)
+    for n, (x, y) in ends.items():
+        s.line(x0, y0, x0 + x, y0 + y, GREY, 2, '5 5')
+        dx, dy = {1: (-12, 14), 2: (14, 12), 3: (0, -9)}[n]
+        s.text(x0 + x + dx, y0 + y + dy, str(n), GREY, size=17)
+    s.dot(x0, y0, INK, 6)
     s.text(x0 + 10, 206, t['empty'], size=16)
     tag(s, x0 + 10, 226, '1, 2, 3', 92)
     return s
 
 
 def rods(t, num):
-    """A true view in which the sheet lies like a floor: the eye looks 25 degrees down on its plane."""
-    s = Sheet(700, 370)
-    unit, n = 31, arrow(U, V)
-    along = tuple(x / sqrt(dot(U, U)) for x in U)
-    up = tuple(x / sqrt(dot(n, n)) for x in n)
-    back = (up[1] * along[2] - up[2] * along[1], up[2] * along[0] - up[0] * along[2], up[0] * along[1] - up[1] * along[0])
-    turn, tilt = radians(28), radians(25)
-    for k, rod in enumerate((WRONG, n)):
-        x0, y0 = (120, 470)[k], 262
+    """A true view from a little above the floor. The dashed line goes down from the end of the rod to the floor."""
+    s = Sheet(700, 312)
+    unit, turn, lift = 30, radians(42), radians(20)
+    for k, rod in enumerate((WRONG, arrow(U, V))):
+        x0, y0 = (268, 612)[k], 152
 
         def p(v):
-            x, y, z = dot(v, along), dot(v, back), dot(v, up)
-            far = -x * sin(turn) + y * cos(turn)
-            return x0 + unit * (x * cos(turn) + y * sin(turn)), y0 - unit * (z * cos(tilt) + far * sin(tilt))
-        o, a, b = p((0, 0, 0)), p(U), p(V)
+            x, y, z = v
+            right, near = -x * sin(turn) + y * cos(turn), x * cos(turn) + y * sin(turn)
+            return x0 + unit * right, y0 - unit * (z * cos(lift) - near * sin(lift))
+        o, a, b, q = p((0, 0, 0)), p(U), p(V), p(rod)
+        s.poly([p((0, -3, 0)), p((6, -3, 0)), p((6, 3, 0)), p((0, 3, 0))], GREY, 'none', 0, .1)
+        for i in range(7):
+            s.line(*p((i, -3, 0)), *p((i, 3, 0)), '#cfcbc2', 1)
+            s.line(*p((0, i - 3, 0)), *p((6, i - 3, 0)), '#cfcbc2', 1)
+        s.line(*q, *p((*rod[:2], 0)), GREY, 1.8, '4 4')
         s.poly([o, a, p(tuple(x + y for x, y in zip(U, V, strict=True))), b], COPPER, INK, 2, .8)
         colour = GREEN if k else RED
-        s.arrow(*o, *p(rod), colour, 5, head=16)
-        q = p(rod)
-        s.text(q[0] + (62 if k else 0), q[1] + (8 if k else -12), f"({', '.join(num(x) for x in rod)})", size=17, bold=True, colour=colour)
-        for (x, y), w, dx, dy in ((a, 'u', 12, 14), (b, 'v', 22, -1)):
-            s.text(x + dx, y + dy, w, size=17, bold=True)
         products = [dot(rod, e) for e in (U, V)]
         assert (products == [0, 0]) == bool(k)
-        s.text(x0 + 60, 334, t['right'] if k else t['wrong'], bold=True, size=17)
-        s.text(x0 + 60, 358, t['stand'] if k else t['lean'], size=15)
-    s.add(kit.cat(370, 322, 1.1, look=-1))
+        if k:
+            # the mark of a right angle with v, .8 long on both arrows
+            m, c = (tuple(.8 * x / sqrt(dot(e, e)) for x in e) for e in (rod, V))
+            s.path('M{:.1f} {:.1f}L{:.1f} {:.1f}L{:.1f} {:.1f}'.format(*p(m), *p(tuple(x + y for x, y in zip(m, c, strict=True))), *p(c)), stroke=GREEN, width=2)
+        s.arrow(*o, *a, INK, 3.5, head=11)
+        s.arrow(*o, *b, INK, 3.5, head=11)
+        s.arrow(*o, *q, colour, 5, head=16)
+        s.text(q[0] + (-4 if k else -52), q[1] - (14 if k else -6), f"({', '.join(num(x) for x in rod)})", size=17, bold=True, colour=colour)
+        for (x, y), w, dx, dy in ((a, 'u', 13, 12), (b, 'v', -14, 4)):
+            s.text(x + dx, y + dy, w, size=17, bold=True)
+        s.text(x0 - 84, 276, t['right'] if k else t['wrong'], bold=True, size=17)
+        s.text(x0 - 84, 300, t['stand'] if k else t['lean'], size=15)
+    s.add(kit.cat(44, 200, 1.0, look=-1))
     return s
 
 
@@ -120,7 +125,7 @@ def flat(t, num):
 def squares(t, num):
     s = Sheet(700, 330)
     size = 24
-    colours, x = (ORANGE, BLUE, GREEN), 60
+    colours, x = (BLUE, GREEN, ORANGE), 60
     for k, (n, c) in enumerate(zip(label(U, V), colours, strict=True)):
         for i in range(n):
             for j in range(n):

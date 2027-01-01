@@ -32,7 +32,7 @@ The chapter has seven sections and a workshop. The place is the parcel room of t
 | 12.3 | A press and its first customer, a drawing of Euclid | The porter has measured 212 sheets, one after the other | How does one make a large parcel out of small ones? |
 | 12.4 | Two orders for one parcel | Oliver's strings | Can one read the sheet from the label? |
 | 12.5 | A label without a parcel | The porter looks for a sheet that cannot exist, and two sheets have to share one label | What does a small label say that names only the missing edges? |
-| 12.6 | The label is too small | The porter writes on his lunch tin what is not in it, and the empty box needs the large label | What if the order does not count at all? |
+| 12.6 | The label is too small | The porter writes on his lunch tin what is not in it, and the parcel without edges needs the large label | What if the order does not count at all? |
 | 12.7 | Breakfast on Sunday | A bag of rolls that refuses to be in order | A whole row of edges is turned round. What is the sign? |
 | Workshop | Visitors' day | A label for each visitor | How much can one arrow grow? (Chapter 13) |
 
