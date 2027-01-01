@@ -3,7 +3,7 @@
 LINE is the order of the boats in the picture from the left to the right. The flag stands at the right end, so place() counts from the right.
 """
 import kit
-from landing import BOATS, CREAM, DARK, GOLD, INK, MAST, WOOD, boat, foam, guest, harbour
+from landing import BOATS, CREAM, DARK, GOLD, INK, MAST, WOOD, boat, duck, foam, guest, harbour
 from sheet import Sheet, both
 
 LINE = list(BOATS)                                                                 # from the lighthouse to the oak, as in each tale
@@ -66,19 +66,19 @@ def boats(s, ribbons=(), prizes=False):
 
 
 TEXT = {
-    'en': dict(line='Six boats lie one behind the other, red, blue, yellow, white, purple and pink, and beside the pink one stands a flag. Carla and the children are on the landing', three='A green ribbon hangs on the mast of the pink boat, of the purple boat and of the white boat',
+    'en': dict(line='Six boats lie one behind the other, red, blue, yellow, white, purple and pink. Beside the pink one stands a flag, and behind the red one a lighthouse. Carla and the children are on the landing', three='A green ribbon hangs on the mast of the pink boat, of the purple boat and of the white boat',
                yellow='Only one ribbon is left, and it hangs on the mast of the yellow boat. Oliver stands above the red boat, far away from the flag', carla='Carla stands near the flag. The silver cup is in the pink boat and the oars are in the purple boat. The ribbon still hangs on the yellow one',
-               white='Cup in the pink boat, oars in the purple boat, and the ribbon on the white boat', door='Four toys stand in a line at a door: nearest to the door a ball, then a car, then a bear, and last a tower of blocks'),
-    'vi': dict(line='Sáu chiếc thuyền đỏ, xanh, vàng, trắng, tím, hồng đậu nối nhau, cạnh chiếc màu hồng có lá cờ. Bác Carla và hai bạn nhỏ đứng trên bến', three='Trên cột buồm thuyền hồng, thuyền tím và thuyền trắng đều có dải ruy băng xanh',
+               white='Cup in the pink boat, oars in the purple boat, and the ribbon on the white boat', door='Four toys stand in a line at a door: nearest to the door a ball, then a car, then a bear, and last a duck'),
+    'vi': dict(line='Sáu chiếc thuyền đỏ, xanh, vàng, trắng, tím, hồng đậu nối nhau, cạnh chiếc màu hồng có lá cờ, phía sau chiếc màu đỏ có ngọn hải đăng. Bác Carla và hai bạn nhỏ đứng trên bến', three='Trên cột buồm thuyền hồng, thuyền tím và thuyền trắng đều có dải ruy băng xanh',
                yellow='Chỉ còn một dải ruy băng, buộc trên cột buồm thuyền vàng. Oliver đứng phía trên thuyền đỏ, cách xa lá cờ', carla='Bác Carla đứng gần lá cờ. Chiếc cúp bạc ở trong thuyền hồng, đôi mái chèo ở trong thuyền tím. Dải ruy băng vẫn ở trên thuyền vàng',
-               white='Cúp ở thuyền hồng, mái chèo ở thuyền tím, ruy băng ở thuyền trắng', door='Bốn món đồ chơi xếp hàng trước cửa: gần cửa nhất là quả bóng, rồi đến ô tô, rồi đến gấu, cuối cùng là tháp xếp hình'),
+               white='Cúp ở thuyền hồng, mái chèo ở thuyền tím, ruy băng ở thuyền trắng', door='Bốn món đồ chơi xếp hàng trước cửa: gần cửa nhất là quả bóng, rồi đến ô tô, rồi đến gấu, cuối cùng là con vịt'),
 }
 
 
 def draw(lang, t, num):
     # 1: they come in
     s = Sheet(700, 400)
-    harbour(s, ends=False)
+    harbour(s, (560, 46))
     boats(s)
     s.add(guest('carla', 440, 172, .86, 1, -20), cup(488, 172, .9), kit.person('alice', 250, 172, .86, 1), kit.person('oliver', 176, 172, .86, 1, 30))
     s.save('01', lang, t['line'])
@@ -87,7 +87,7 @@ def draw(lang, t, num):
     first = [name for name in LINE if place(name) <= 3]
     assert sorted(first) == ['pink', 'purple', 'white']
     s = Sheet(700, 400)
-    harbour(s, ends=False)
+    harbour(s, (560, 46))
     boats(s, first)
     s.add(guest('carla', 300, 172, .86, 1, 30), cup(342, 76, .8), kit.person('alice', 180, 172, .86, 1), kit.person('oliver', 440, 172, .86, 1, 50))
     s.save('02', lang, t['three'])
@@ -95,21 +95,21 @@ def draw(lang, t, num):
     # 3: counted from the lighthouse
     third = [name for name in LINE if place(name, flag=False) == 3]
     s = Sheet(700, 400)
-    harbour(s, ends=False)
+    harbour(s, (560, 46))
     boats(s, third)
-    s.add(guest('carla', 590, 172, .86, 1, -10), cup(637, 98, .8), kit.person('alice', 440, 172, .86, 1), kit.person('oliver', 62, 172, .86, 1, -35))
+    s.add(guest('carla', 590, 172, .86, 1, -10), cup(637, 98, .8), kit.person('alice', 440, 172, .86, 1), kit.person('oliver', 92, 172, .86, 1, -35))
     s.save('03', lang, t['yellow'])
 
     # 4: counted from the flag
     s = Sheet(700, 400)
-    harbour(s, ends=False)
+    harbour(s, (560, 46))
     boats(s, third, prizes=True)
-    s.add(guest('carla', 470, 172, .86, -1, -42), kit.person('alice', 590, 172, .86, -1), kit.person('oliver', 250, 172, .86, 1))
+    s.add(guest('carla', 586, 172, .86, -1), kit.person('alice', 480, 172, .86, 1), kit.person('oliver', 130, 172, .86, 1))
     s.save('04', lang, t['carla'])
 
     # 5: the ribbon on the third boat
     s = Sheet(700, 400)
-    harbour(s, ends=False)
+    harbour(s, (560, 46))
     boats(s, [name for name in LINE if place(name) == 3], prizes=True)
     s.add(guest('carla', 540, 172, .86, -1), kit.person('alice', 260, 172, .86, 1), kit.person('oliver', 336, 172, .86, 1, -35))
     s.save('05', lang, t['white'])
@@ -128,8 +128,7 @@ def draw(lang, t, num):
     c = '#b07a45'
     s.add(f'<g transform="translate(210 286)" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="-21" cy="-116" r="12" fill="{c}"/><circle cx="21" cy="-116" r="12" fill="{c}"/><ellipse cx="-35" cy="-56" rx="11" ry="22" fill="{c}" transform="rotate(25 -35 -56)"/><ellipse cx="35" cy="-56" rx="11" ry="22" fill="{c}" transform="rotate(-25 35 -56)"/>'
           f'<ellipse cy="-42" rx="32" ry="37" fill="{c}"/><ellipse cy="-40" rx="18" ry="22" fill="#e3bd8a" stroke="none"/><circle cy="-94" r="29" fill="{c}"/><ellipse cx="6" cy="-85" rx="13" ry="10" fill="#e3bd8a" stroke="none"/><path d="M-5 -100 h.1 M13 -100 h.1" stroke-width="6"/><path d="M4 -89 h6 l-3 4 Z" fill="{INK}"/><ellipse cx="-20" cy="-8" rx="17" ry="11" fill="{c}"/><ellipse cx="20" cy="-8" rx="17" ry="11" fill="{c}"/></g>')
-    for i, colour in enumerate(('#5f8f5b', '#edc03e', '#8161ab')):
-        s.rect(52 + 5 * (i % 2), 244 - 43 * i, 42, 42, colour, INK, 2.4, r=4)
+    s.add(duck(82, 288, 1.5))
     s.save('06', lang, t['door'])
 
 
