@@ -75,6 +75,10 @@ local function part(div)
       end
     end
     out:insert(tex('\\end{talesecret}'))
+  elseif div.classes:includes('grownup') then
+    out:insert(open('talegrownup', first))
+    out:extend(rest)
+    out:insert(tex('\\end{talegrownup}'))
   elseif div.classes:includes('history') then
     out:insert(open('talehistory', first))
     out:extend(rest:map(lead))
