@@ -6,10 +6,11 @@ import kit
 from landing import DARK, INK, WOOD, cloud, ferry, head, oak, seat, waves
 from sheet import Sheet, both
 
-ANYWHERE = {1: 'red', 3: 'blue', 4: 'yellow', 6: 'purple', 7: 'green', 9: 'dark', 10: 'rust'}     # seat: hat
+ANYWHERE = {1: 'red', 3: 'blue', 4: 'yellow', 6: 'purple', 7: 'green', 9: 'dark', 10: 'pink'}     # seat: hat
 MOVES = {9: 2, 10: 5}                                                                          # two passengers go to the front bench
 TIDY = {MOVES.get(n, n): hat for n, hat in ANYWHERE.items()}
-COLOUR = dict(red='#cf4a3c', blue='#3f78b5', yellow='#edc03e', purple='#8161ab', green='#4f9a5b', dark='#4a5560', rust='#d98a4a')
+COLOUR = dict(red='#cf4a3c', blue='#3f78b5', yellow='#edc03e', purple='#8161ab', green='#4f9a5b', dark='#4a5560', pink='#ee9dba')
+FREE = '#a97f4c'                                                                                # an empty seat is bare wood, for Carla's cap is white
 FIRST_CALL, SECOND_CALL = 8, 6                                                                  # what Carla calls before she finds a better way
 POTATOES = 7
 
@@ -23,6 +24,14 @@ def water(s):
     waves(s, [(x, y) for x, y in ((40, 40), (210, 28), (430, 36), (620, 60), (20, 200), (655, 210), (70, 350), (280, 372), (500, 366), (630, 340)) if y < s.h - 8])
 
 
+def landing(s, y=404):
+    """The boards at the lower edge. Who stands here is next to the front bench."""
+    s.rect(0, y, s.w, s.h - y, WOOD)
+    s.line(0, y, s.w, y, DARK, 2.5)
+    for x in range(20, s.w, 60):
+        s.line(x, y, x - 8, s.h, DARK, 1.2)
+
+
 def boat_from_above(s, seats, x=150, y=62, k=1.5, carla=True):
     """The ferry with its passengers, and Carla behind the benches with the long oar."""
     def one(px, py, kk, number):
@@ -32,7 +41,7 @@ def boat_from_above(s, seats, x=150, y=62, k=1.5, carla=True):
         return g
     if carla:
         s.add(f'<rect x="{x - 34 * k:.1f}" y="{y + 54 * k:.1f}" width="{56 * k:.1f}" height="{62 * k:.1f}" rx="{10 * k:.1f}" fill="{WOOD}" stroke="{DARK}" stroke-width="2.5"/>')
-    ferry(s, x, y, k, seats, one)
+    ferry(s, x, y, k, seats, one, FREE)
     if carla:
         cx, cy = x - 12 * k, y + 85 * k
         s.line(cx + 16 * k, cy + 2 * k, cx - 48 * k, cy + 104 * k, DARK, 5 * k)
@@ -86,20 +95,22 @@ def hand(x, y, up, k=1.0, side=1):
 
 
 TEXT = {
-    'en': dict(any='A ferry from above: two benches with five seats each, and the passengers sit anywhere', cook='The cook on the other bank and his table with bowls', move='Two passengers go to the empty seats on the front bench',
+    'en': dict(any='A ferry from above: two benches with five seats each, and the passengers sit anywhere', cook='The cook on the other bank and his table with bowls', move='The same ferry. Two passengers on the back bench have a white ring, for they are getting up',
                tidy='The same ferry: the front bench is full, and some passengers sit behind', shut='Alice has closed her eyes and holds up one whole hand and two fingers. Oliver points and counts', soup='The cook and his table with bowls of soup in two rows',
                cups='Ten cups in two rows of five, with potatoes in some of them'),
-    'vi': dict(any='Con đò nhìn từ trên xuống: hai dãy ghế, mỗi dãy năm chỗ, khách ngồi lung tung', cook='Ông đầu bếp ở bờ bên kia và cái bàn bày bát', move='Hai người khách chuyển lên chỗ trống ở dãy ghế trước',
-               tidy='Vẫn con đò ấy: dãy ghế trước đã kín, phía sau có vài người', shut='Alice nhắm mắt, giơ cả một bàn tay và hai ngón của tay kia. Oliver đang chỉ tay đếm', soup='Ông đầu bếp bên cái bàn có hai dãy bát súp',
-               cups='Mười cái cốc xếp hai dãy, mỗi dãy năm cái, vài cốc có khoai tây'),
+    'vi': dict(any='Con đò nhìn từ trên xuống: hai hàng ghế, mỗi hàng năm chỗ, khách ngồi lung tung', cook='Ông đầu bếp ở bờ bên kia và cái bàn bày bát', move='Vẫn con đò ấy. Hai người khách ở hàng sau có vòng trắng, vì họ đang đứng dậy',
+               tidy='Vẫn con đò ấy: hàng trước đã kín, phía sau có vài người', shut='Alice nhắm mắt, giơ cả một bàn tay và hai ngón của tay kia. Oliver đang chỉ tay đếm', soup='Ông đầu bếp bên cái bàn có hai hàng bát súp',
+               cups='Mười cái cốc xếp hai hàng, mỗi hàng năm cái, vài cốc có khoai tây'),
 }
 
 
 def draw(lang, t, num):
     # 1: each one sits where he likes
-    s = Sheet(700, 400)
+    s = Sheet(700, 470)
     water(s)
     boat_from_above(s, ANYWHERE)
+    landing(s)
+    s.add(kit.person('alice', 470, 462, 1.0, 1, 20), kit.person('oliver', 560, 462, 1.0, -1, 30))
     s.save('01', lang, t['any'])
 
     # 2: the cook believes the second call
@@ -107,27 +118,27 @@ def draw(lang, t, num):
     bank(s, 380)
     table(s, 30, 270, 490, 376)
     for i in range(SECOND_CALL):
-        s.add(bowl(76 + 80 * i, 270, 1.0, ('#3f78b5', '#cf4a3c')[i % 2]))
+        s.add(bowl(76 + 80 * i, 270, 1.0, '#3f78b5'))
     s.add(cook(612, 380, 1.6, -1, 4))
     s.save('02', lang, t['cook'])
 
     # 3: front bench first
-    s = Sheet(700, 400)
+    s = Sheet(700, 470)
     water(s)
     boat_from_above(s, ANYWHERE)
-    for a, b in MOVES.items():
-        (x1, y1), (x2, y2) = seat(150, 62, a, 1.5), seat(150, 62, b, 1.5)
-        mid = (y1 + y2) / 2
-        d = f'M{x1} {y1 + 20} V{mid - 12} Q{x1} {mid} {x1 - 12} {mid} H{x2 + 12} Q{x2} {mid} {x2} {mid + 10} V{y2 - 10}' if x1 != x2 else f'M{x1} {y1 + 20} V{y2 - 10}'
-        s.path(d, stroke='#fff', width=11, opacity=0, extra='stroke-linecap="round"')
-        s.path(d, stroke=INK, width=5, opacity=0, extra='stroke-linecap="round"')
-        s.poly([(x2, y2 + 10), (x2 - 11, y2 - 8), (x2 + 11, y2 - 8)], fill=INK, stroke='#fff', width=2)
+    for a in MOVES:                                                                # where they go is the question, so there is no arrow
+        x, y = seat(150, 62, a, 1.5)
+        s.ring(x, y, 33, colour='#fff', width=6)
+    landing(s)
+    s.add(kit.person('alice', 470, 462, 1.0, -1, 10), kit.person('oliver', 560, 462, 1.0, -1, 0))
     s.save('03', lang, t['move'])
 
     # 4: look once
-    s = Sheet(700, 400)
+    s = Sheet(700, 470)
     water(s)
     boat_from_above(s, TIDY)
+    landing(s)
+    s.add(kit.person('alice', 470, 462, 1.0, -1, 10), kit.person('oliver', 560, 462, 1.0, -1, 40))
     s.save('04', lang, t['tidy'])
 
     # 5: Alice has closed her eyes
@@ -161,7 +172,7 @@ def draw(lang, t, num):
     for a in (40, 504):
         s.rect(a, 366, 13, 50, DARK)
     for i in range(2):
-        s.add(bowl(122 + 84 * i, 274, .98, '#cf4a3c', True))
+        s.add(bowl(122 + 84 * i, 274, .98, '#3f78b5', True))
     for i in range(5):
         s.add(bowl(88 + 96 * i, 346, 1.12, '#3f78b5', i > 1))
     s.add(cook(620, 412, 1.6, -1, -20))
