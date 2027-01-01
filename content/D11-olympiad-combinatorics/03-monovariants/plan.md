@@ -44,5 +44,5 @@ Each tale has a run of moves in a table with the one-way number in the last colu
 - The board with the flaps starts with 2, 3, −1 / −1, 6, −6 / 5, 2, −6. Five pulls give the totals 4, 6, 8, 12, 18, 30. The ceiling is 32.
 - The seven marbles are A to G, with the pairs AB, AC, AE, BC, BE, CD, CE, CG, DF, EF, FG. They start with A, B, C, E in the left bowl. The pushing pairs inside the bowls are 8, 7, 6, 4, 3, 2.
 - The twenty pegs for row 4 stand in `sums.py` of 3.3, with their nineteen jumps. That fewer do not suffice is taken on trust from Bell, Hirschberg and Guerrero-García.
-- The egg of 3.5 takes one turn of the small marble for each coin.
+- The egg of 3.5: Corbren turns one coin in each minute. Heads are H in English and N (ngửa) in Vietnamese, tails are T and S (sấp).
 - 3.6 has three gold and three silver coins. The pointer stands at the fourth coin, then at the fifth, then at the sixth.

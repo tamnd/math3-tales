@@ -1,270 +1,179 @@
 ---
-title: A Bag That Must Get Empty
+title: The Bag That Gets Fuller
+form: 2
+quote: "I have been nearly empty for eleven years."
+by: "A bag, when somebody tried to lift it"
 ---
 
-::: sofar
-**The story so far.** The third hall of the Contest Arcade is full of marbles. At midnight Alice and Oliver must answer three lines about a bag. One ball falls out of it in each second, and after it one may put in as many smaller ones as one likes. The champion says that it stops. In the first hours the children have found out how one can know such a thing: something must go one way, by whole steps, to a floor. Oliver has seen a general lose under the pier, and he thinks that she had too few soldiers.
+On the tag of the bag stood, in the handwriting of Corbren's aunt: *When this is empty, you may go home.* She had kept the marble hall before him, and she was known to be fond of company.
+
+In the bag lay six wooden balls with numbers on them: two balls with a 3, one with a 2 and three with a 1. How to empty the bag was written on the back of the tag.
+
+**Take one ball out. Then put in as many new balls as you like, a hundred, a million or none at all. But each new ball must have a smaller number than the ball that you took out.**
+
+So for a 3 you may put in balls with a 2 and balls with a 1. For a 2 you may put in only balls with a 1. For a 1 nothing comes in, because there is no smaller number here. The ball that was taken out goes down to the cellar.
+
+![Figure 1. The three kinds of moves. What goes out is on the left, and what may come in for it is on the right.](figs/01-en.svg)
+
+Must the bag get empty at some time? Whoever plays may decide before each move which ball goes out and what comes in, and is allowed to be as unreasonable as he likes. Try it with slips of paper and a pot. Try to play in such a way that the pot never gets empty.
+
+## Six balls, and then a hundred and fifty-eight
+
+Alice took out the balls, and Corbren fetched the new ones from the cellar with a wheelbarrow that squeaked. Professor Abel sat on the bench, on which the bag stood too, and read.
+
+| Move | Out | In | Balls in the bag |
+|---|---|---|---:|
+| start | | | 6 |
+| 1 | a 3 | four 2s and two 1s | 11 |
+| 2 | a 2 | nine 1s | 19 |
+| 3 | a 1 | | 18 |
+| 4 | a 3 | thirty 2s and twelve 1s | 59 |
+| 5 | a 2 | a hundred 1s | 158 |
+
+After each move the professor politely moved aside a little. After the fifth the bench was full, and he read on sitting on the floor.
+
+![Figure 2. The bag after each move, and the place that is left on the bench.](figs/02-en.svg)
+
+"It will never be empty," said Oliver. "We have taken out five balls, and now there are a hundred and fifty-two more than before."
+
+The number of balls goes down only when a 1 is taken out, or when somebody is modest. If one adds up the numbers on the balls instead, it is no better. At the start the sum is $3+3+2+1+1+1=11$, and after the first move it is already $18$.
+
+## Oliver's price list
+
+In the tale of the pegs a hole near the goal weighed more than a hole in the cellar, and this helped. So Oliver gave the balls different weights. A 1 weighs $1$, a 2 weighs $10$ and a 3 weighs $100$. Then he weighed the run again from the start.
+
+| After move | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Weight of the bag | 213 | 155 | 154 | 153 | 365 | 455 |
+
+For three moves all went well. Then a 3 went out, which is $100$ less, and thirty 2s and twelve 1s came in, which is $312$ more. The list broke.
+
+"Then a 3 weighs a thousand," said Oliver.
+
+Corbren looked at him kindly and took hold of the barrow. A 1 must weigh something, or nothing would fall when a 1 goes out. But then, whatever weight a 2 gets, enough 1s together weigh more than it, and Corbren brings that many. If a 2 weighs $10$, eleven 1s are enough. If it weighs a million, he needs a million and one. A weight must be fixed before the game, and Corbren chooses his load after it. So **no price list is safe from him**.
+
+This does not come from bad weights. It comes from adding. In a sum many small things can together outweigh a large one, and here this must never happen.
+
+## The first place decides
+
+Alice stopped adding. She wrote the three counts beside each other, first the 3s, then the 2s, then the 1s, and the start was $(2,1,3)$. Then she compared such lists in the way in which a dictionary compares words.
+
+In a dictionary *azure* stands before *bad*. The letter z comes almost at the end of the alphabet, but nobody looks at it, because the first letters a and b have already decided. Only if the first letters are the same does one look at the second ones.
+
+It is the same with lists of numbers. **Go through both lists from the left to the first place where they differ. The list with the smaller number at this place is the smaller list, whatever comes after it.** This is called the **lexicographic order**, and a lexicon is just a dictionary.
+
+![Figure 3. Three comparisons from our run. The coloured place is the first one where the lists differ, and it decides. What is pale does not count.](figs/03-en.svg)
+
+So $(0,33,125)$ is smaller than $(2,1,3)$, although it is so much fatter. Now each kind of move can be checked.
+
+| Out | Number of 3s | Number of 2s | Number of 1s | It is decided by |
+|---|---|---|---|---|
+| a 3 | 1 less | any change upwards | any change upwards | the 3s |
+| a 2 | the same | 1 less | any change upwards | the 2s |
+| a 1 | the same | the same | 1 less | the 1s |
+
+In each line the first place that changes has gone down. So each move makes the list smaller, and it does not matter how many barrows come up from the cellar. Here is the one thing that falls, and it is not one number but three in a fixed order:
+
+$$(2,1,3)>(1,5,5)>(1,4,14)>(1,4,13)>(0,34,25)>(0,33,125)$$
+
+::: {.verse}
+**What the Aunt Wrote on the Tag**
+
+| Take out a Three, and what comes in?
+|     A thousand Twos or more.
+| They roll and rumble through the hall
+|     And stop the cellar door.
+|
+| Take out a Two, and Ones pour in
+|     Like rice out of a sack.
+| The bag may swell, the bench may break,
+|     But no Three will come back.
 :::
 
-"I bet that it's still running when you shut," said Oliver.
+## Why this must come to an end
 
-The sweeper leaned on her broom. "And if it isn't?"
+Alice was not finished. A whole number that falls has only so many steps down to $0$. Below the list $(1,0,0)$, however, there are endlessly many others: $(0,1,0)$, $(0,2,0)$, $(0,1000,7)$ and so on. Why should one not wander about among them for ever?
 
-"Then I sweep up. The whole hall."
+Look at the 3s alone. No move brings in a 3, so their number never goes up. It is a whole number, and it is not negative. So it can fall only a few times, in our bag twice at most. Once it has fallen for the last time, nobody takes out a 3 any more.
 
-"And if it is?"
+From then on no new 2s come in either, for 2s come only in exchange for a 3. So now the number of 2s can only fall. Perhaps it is enormous. But it is a whole number too, and at some time it falls for the last time.
 
-"Then you sweep up."
+From then on no new 1s come in. What remains is a heap of 1s, and each move takes one of them away. At last the heap is gone.
 
-"I do that anyway," said the sweeper, and she shook hands on it.
+![Figure 4. A whole run from two balls with a 3 to the empty bag, in 23 moves. After the last fall of the 3s no 2s arrive, and after the last fall of the 2s no 1s arrive.](figs/04-en.svg)
 
-The clock had just struck nine. Talbrisk climbed up to the hook, took hold of the cork, and pulled it out of the bag. *Clack.* A ball as large as an apple fell on the boards, rolled across the hall and lay still at Alice's shoe. On it stood a 3.
+If there were four or ten kinds of balls, the same thought would go round four or ten times. So for lists of a **fixed length** with whole numbers that are not negative: such a list cannot fall for ever in the order of the dictionary.
 
-"One!" shouted the crowd.
+## An end without a date
 
-"Smaller ones!" cried Talbrisk. "As many as you like! As many as you like! As many as you like, as long as they're smaller."
+"So when is it empty?" asked Professor Abel from below.
 
-## Apples, walnuts, peas
+Take the smallest case, a bag with one single 2. In the first move the 2 goes out, and some number of 1s comes in. After that each move takes one of them away.
 
-Beside the bag stood three baskets. In the first lay the threes, as large as an apple. In the second lay the twos, as large as a walnut. In the third, which was more of a bathtub, lay the ones. They were as large as a pea, and a tin cup hung on its rim. A cup held a hundred.
+| 1s that come in for the 2 | 0 | 5 | 100 | 1,000,000 |
+|---|---:|---:|---:|---:|
+| Moves until the bag is empty | 1 | 6 | 101 | 1,000,001 |
 
-Oliver stood on the ladder. An apple had fallen, so he could have both, walnuts and peas. He was careful. He put in three walnuts.
+Each single run comes to an end. But there is no number of moves that is enough for all runs, because Corbren can always bring one more. Somebody who says at the start "after a million moves it will be over" has lost, and somebody who says "it will be over" is right.
 
-*Clack.* A second later one of them was out again. After a walnut he could only have peas. He took the cup and poured. One cup, two, five, nine. Nine hundred peas ran into the bag, and they slipped through between the two walnuts and down to the hole.
+![Figure 5. One ball with a 2, and what may become of it. Each row is a run, and each row ends. There is no longest row.](figs/05-en.svg)
 
-*Tick*, went the bag. *Tick. Tick. Tick.*
+That is also the deeper reason why Oliver found no weights. If a whole number, never negative, fell at each move, then its value at the start would say how many moves there can be at most. For this bag nobody can say that. So there is **no single whole number** that falls at each move, and one really needs the list.
 
-"You see?" said Oliver. "One goes out, and nine hundred go in. It gets fuller, not emptier!" He dipped the cup into the tub again.
+## A dictionary without a first page
 
-"A pea has fallen," said Talbrisk. "Smaller ones only."
+The words "fixed length" are easily overlooked. In a real dictionary the words have different lengths. Alice imagined a country whose people can say only a and b, and she wrote down some words of their dictionary:
 
-"What's smaller than a pea?"
+$$\text{b},\quad \text{ab},\quad \text{aab},\quad \text{aaab},\quad \text{aaaab},\ \ldots$$
 
-"Nothing," said Talbrisk, and he spread his arms, as if that was the best news of the evening. "Nothing that we keep."
+![Figure 6. Each new word stands farther towards the front than the one before. One can always find another one, and none of them is the first.](figs/06-en.svg)
 
-So Oliver had to wait. The two walnuts sat at the top, the peas ran out at the bottom, and he could not pour before the next walnut came. Nine hundred seconds are a quarter of an hour. He sat down on the ladder with the cup on his knee.
+The word *ab* stands before *b*, since a comes before b. The word *aab* stands before *ab*: the first letters agree, and at the second place a comes before b. So it goes on for ever. Each word has one place more than the last one, and so the place that falls is a new one each time. For the bag this cannot happen, because it has three places and never gets a fourth.
 
-![Figure 1. The bag at nine o'clock. After an apple one may put in walnuts and peas, after a walnut only peas, and after a pea nothing.](figs/4-bag.svg)
+## The road so far
 
-## What goes down?
+The sign of such a problem is a move that makes one thing less and may make other things more, as many as it likes. Then ask which things count more and which count less, write them down in this order, and check for each kind of move that the first place that changes goes down.
 
-Alice had opened the page with the heading "What goes one way". She had time, and she tried everything that one can count.
+![Figure 7. From the heap of balls to the list. The last box says what the list does not tell.](figs/07-en.svg)
 
-The balls in the bag: first one, then three, then nine hundred and two, then nine hundred and one. That was useless. What was printed on them, all added up: three, then six, then nine hundred and four. That was worse.
+Towards evening the barrow lost its wheel. Corbren put it in a corner, and from then on nothing new came in. There were still $33+125=158$ balls in the bag. After $158$ more moves, $163$ in all, the bag fell over, because nothing held it up any longer, and Professor Abel sat down on the bench again and turned a page.
 
-"Perhaps the champion is wrong," said Oliver from above.
-
-"The champion is never wrong."
-
-"Then there must be something that goes down."
-
-"There is," said Alice. "I just can't see it. Whenever one thing goes down, another one goes up." She chewed on her pencil. "What can *never* go up?"
-
-They thought about it. The bag ticked.
-
-"Apples," said Oliver then. "Nobody can put in an apple. It's smaller than nothing. I mean, nothing's bigger."
-
-"So the apples only go down. There was one, now there are none, and it will stay like that." She wrote a nought. "And walnuts?"
-
-"I can put in walnuts whenever an apple falls."
-
-"There aren't any more apples."
-
-He was silent for three peas. "So there'll never be more walnuts," he said. "Two. Then one. Then none. I can't do anything about it."
-
-"And peas you get again and again. But only when a walnut goes."
-
-She turned the notebook sideways and wrote the three numbers side by side. The apples on the left, the walnuts in the middle, the peas on the right. For each second one line.
-
-![Figure 2. Alice's three numbers. On the left stand the apples, in the middle the walnuts, on the right the peas. From one line to the next, compare from the left. What happens to the first number that changes?](figs/4-lines.svg)
-
-"That looks like a clock," said Oliver.
-
-It did look like one. Hours, minutes, seconds. "Like a kitchen clock," said Alice, "one that runs backwards. When it says one hour, nought, nought, what comes next?"
-
-"Nought hours, fifty-nine, fifty-nine."
-
-"The minutes have gone up, by fifty-nine. And the seconds too. Is it more time now?"
-
-"No! It's one second less. The hour has gone down, and that counts for more than all the rest."
-
-They bent over the page, and their heads knocked together. One, nought, nought. Nought, three, nought. The first number had gone down, and what came after it might jump as it liked. Nought, three, nought. Nought, two, nine hundred. The first one had stayed, the second one had gone down, and the third one had jumped. Then the peas. Nine hundred, eight hundred and ninety-nine. The first two had stayed, and the third had gone down.
-
-"You look from the left," said Alice slowly. "The first number that changes goes *down*. Each time. It can't do anything else. What falls out was one of them, and what you put in is always further to the right."
-
-"On the clock it jumps to fifty-nine," said Oliver. "And here it jumps as high as I say."
-
-"As high as you say. But it's one walnut less."
-
-## The order of the dictionary
-
-"There's a book that is sorted like that," said the professor. He was holding the apple ball in his hand and looked as if he was thinking about biting into it. "In a dictionary, *azure* comes before *baby*, although z is a much larger letter than a. Nobody asks about the second letter as long as the first ones differ. One calls it the lexicographic order. That is a long word for 'first things first'."
-
-"But the clock has only so many seconds," said Oliver. "It must stop. Does that hold too, when I can say the numbers?"
-
-It was a good question, and Alice did not answer at once. The seconds of a kitchen clock can be counted. Here nobody had counted anything.
-
-"Start at the left," she said then. "The apples can't go up. So they go down a few times, and then there comes a moment from which on they stay. They're whole numbers."
-
-"By whole steps," said Oliver. That was his law, after all.
-
-"From then on, nobody can put in walnuts. So they can't go up either. They go down a few times, and then they stay as well. From then on nobody can put in peas."
-
-"And then the peas only go down." He looked into the cup. "One after the other. Until there are none."
-
-"There's always a *last* walnut," said Alice. "You don't know when. But there's one. And after it you can do nothing but watch."
-
-She wrote it down below the general's soldiers. *Three numbers, and the first one that changes goes down.*
-
-*Clack*, went the bag. It was a quarter past nine, and the second walnut lay on the boards.
-
-## Nine thousand
-
-Oliver poured in twenty-one cups. Then he sat on his ladder for a long time and calculated, and one could see from his back that he had an idea.
-
-"It must stop," he said at last. "Good. But nobody says that it must stop *today*."
-
-Alice looked up.
-
-"The last walnut comes at ten to ten. Then I can pour once more. From there to midnight it's a hundred and thirty minutes. That's seven thousand eight hundred seconds. If I put in more than that, it's still running when they shut." He jumped off the ladder. "I take nine thousand, so that it's safe. We need buckets!"
-
-They needed nine of them, ten cups to the bucket. The fat man carried, and so did his two sons, and the sailor stood in the middle because he knew how one does such a thing. "And when is it over?" he asked, when the fourth bucket passed him. Nobody had a hand free to answer him.
-
-At ten minutes to ten the last walnut fell. *Clack.* The chain began to move. Nine buckets went up the ladder, and nine thousand peas thundered into the leather, so that it stood away from the wall like a full cow. Then it was quiet in the hall.
-
-*Tick. Tick. Tick.*
-
-"Nine thousand seconds," said Oliver. "Two and a half hours. It will run until twenty past midnight." He had peas in his hair and peas in his collar. He sat down beside Alice, like somebody who has finished with the day. "I've won."
-
-![Figure 3. The evening of the bag. Each walnut that falls takes the bag to the next column, and there it may start as high as Oliver likes. Is there a column after the last one?](figs/4-stairs.svg)
-
-## The third time
-
-"What did Talbrisk shout this evening, when we came in?" asked Alice.
-
-"That they close at midnight."
-
-"And after that?"
-
-"That they close at midnight. He says everything three times."
-
-"And the third time?"
-
-Oliver opened his mouth and shut it again. He had not listened. Nobody ever did. But Talbrisk was sitting on the ladder above them, and he had been waiting for this question for years.
-
-"We close at midnight," he said, and for once he said it quietly, "if by then the last thing has stopped."
-
-*Tick*, went the bag.
-
-"They don't shut at midnight," said Alice. "They shut when it's empty. As long as it runs, they stay open."
-
-"Then I put in more! Ninety thousand!"
-
-"Then they shut a day later. And then it's empty too." She was sorry for him, and she said it all the same. "You bet that it's still running when they shut. But they wait until it stops. And it must stop. You've just shown it yourself."
-
-Oliver looked at the wall. There it stood, in his own handwriting, rather large. MUST STOP.
-
-"So I had lost," he said, "before the first pea."
-
-"Before the apple," said Alice.
-
-The sweeper did not laugh. She did not even look as if she had won. She sat down on the bench beside the door, next to her shoes.
-
-"Twenty past midnight," she said. "Good. That's today. And tomorrow somebody else stands up there." She looked at the slate, on which the middle line was still empty. "You two are clever. Tell me one thing. If they do it like that each evening, how long does it last? At most?"
-
-Alice counted it through in her head, and nothing came of it. It depended on what somebody said at the top of a ladder. "I don't know," she said. "It stops. More than that I can't tell you."
-
-"Yes," said the sweeper. "That's what they told me thirty years ago." She looked at the shoes. "It's only that the little one falls asleep down there, on the sand."
-
-Nobody said anything. Oliver got up, went across and took the broom out of her hand. It was half as long again as he was, and at the first stroke it knocked his hair flat.
-
-The clock on the pier struck ten.
-
-![Figure 4. Ten o'clock. The bag runs, and nobody can say for how long such a bag runs at most.](figs/4-broom.svg)
+He had known since noon that this would happen, and he had not been able to tell anybody when. Is there also a thing of which one can say, at the start and to the minute, when it will be over?
 
 ## The mathematical secret
 
-Write the state of the bag as a list $(a, w, p)$: the number of apples, of walnuts and of peas. One list is **smaller** than another if the first number in which they differ is smaller. That is the lexicographic order. So
+> **Lexicographic order.** Let $a=(a_1,\ldots,a_k)$ and $b=(b_1,\ldots,b_k)$ be two different lists of the same length, and let $i$ be the first place with $a_i\neq b_i$. Then $a<b$ if $a_i<b_i$.
+>
+> **It must stop.** If all entries are whole numbers and none is negative, then no list of fixed length $k$ falls for ever in this order. The first entry never rises, so it falls only finitely often. After its last fall the same holds for the second entry, and so on to the last one.
+>
+> **The bag.** With $c_j$ balls of the number $j$, each move makes the list $(c_3,c_2,c_1)$ smaller. So each run ends.
+>
+> **No bound.** From the list $(0,1,0)$ there are runs with $m+1$ moves for each $m=0,1,2,\ldots$
 
-$$(1,0,0) > (0,3,0) > (0,2,900) > (0,2,899) .$$
+The small numbers below the letters only say which place in the list is meant: $a_2$ is the second entry of $a$.
 
-When a ball falls, one of the three numbers gets smaller by $1$. What one puts in is smaller than the ball, so it changes only numbers farther to the right. That is why the list gets smaller with *each* ball.
+## Alice's notebook
 
-**A list of whole numbers cannot get smaller for ever.** The first number never rises, because then the list would be larger. A whole number that never rises falls only finitely often, and from some moment on it stays. From then on the second number decides, and the same holds for it. In the end only the last number is left, and it too has a floor. The proof works for lists with four numbers or with a hundred, as long as all of them have the same length.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| The first place decides | *azure* stands before *bad* | Compare lists without adding |
+| No fixed weights | Corbren with his barrow | Know when adding cannot help |
+| One place after the other | The last 3, then the last 2, then the last 1 | See why a falling list must stop |
+| An end without a date | A single 2 and a million 1s | Keep "it ends" and "it ends before" apart |
+| Fixed length | b, ab, aab, aaab | See where the order of a dictionary promises nothing |
 
-So the bag gets empty, whatever one puts in. But how long does it take? With one walnut in the bag and $m$ peas after it, exactly $m + 1$ balls fall. And $m$ may be any number.
+## Think about it
 
-::: verse
-| What only goes downstairs, downstairs,
-| by whole steps, one by one,
-| may take a thousand more along,
-| and still it will be done.
+1. Put these lists in order, the smallest first: $(1,5,2)$, $(1,4,9)$, $(0,9,9)$, $(1,5,0)$.
+2. Somebody changes the rule. For a 1 one may now put in a single new 1. Which line of the table of moves breaks, and can the game go on for ever?
+3. Each visitor has silver coins and copper coins. At each move he either gives away one copper coin, or he gives away one silver coin and gets as many copper coins as he likes. Must he stop? Can one say at the start how many moves he has at most?
+
+::: {.answers}
+**Answers.** 1. $(0,9,9)$, $(1,4,9)$, $(1,5,0)$, $(1,5,2)$. The last two agree in the first two places, so the third one decides. 2. The last line. The list stays the same when a 1 goes out and a 1 comes in, and one can repeat this for ever. 3. He must stop, because the list (silver, copper) gets smaller at each move. If he has at least one silver coin, no number is large enough for all runs, since he may ask for more copper coins than that number. Without silver coins there are exactly as many moves as copper coins.
 :::
 
-## Try it at home: the bag of paper
+## History notes
 
-You need a bag, a die, and many small slips of paper. Write a 3 on one slip and put it into the bag. Then draw without looking. After a 3, roll the die and put in as many twos as it shows. After a 2, roll it and put in as many ones. After a 1 you may do nothing. Write down three numbers after each slip, as Alice did, and look which one is the first to change. Count how many slips you have drawn when the bag is empty. Could it have taken longer? How long, at most?
+**Will it ever stop?** In June 1949 a conference on the new calculating machines was held in Cambridge, and Alan Turing spoke there about how to check a long list of instructions for a machine. He asked also for a reason why the machine comes to an end. For a mathematician, he said, it would be natural to name a quantity that gets smaller all the time, and he named ordinal numbers. Our lists of three numbers, in the order of the dictionary, are a small example of these. For those who found this too learned he had a plainer way with a whole number, since his machine could not hold a number larger than $2^{40}$.
 
-::: {.play #empty-bag}
-![](figs/play-still.svg)
-
-**The bag.** Touch one of the balls, and it falls out. Before that you can choose how many of each smaller kind you put in after it. The three numbers stand side by side, and the first one that changes is marked. Can you make the bag run for longer than Oliver's? Can you make it run for ever? *On paper: as with the bag of slips.*
-:::
-
-## Puzzles
-
-1. Put these four lists in order, the largest first: $(1, 5, 2)$, $(1, 4, 9)$, $(0, 9, 9)$, $(1, 5, 0)$.
-2. In a bag there is one apple. Somebody wants exactly five balls to fall before it is empty. What can they put in?
-3. A purse holds silver and copper coins. In each move you either spend one copper coin, or you change one silver coin into as many copper coins as you like. Must it get empty? And can you say how many moves it takes at most, if there is one silver coin in it at the beginning?
-
-::: answers
-**1.** $(1,5,2)$, $(1,5,0)$, $(1,4,9)$, $(0,9,9)$. The first two agree in two places, and so the third decides. **2.** For example four peas after the apple. Or one walnut after the apple and three peas after the walnut. **3.** It must. Look at the pair of silver and copper, and compare silver first. Each move makes it smaller. But nobody can say how many moves it takes at most: with one silver coin one can get any number of copper coins.
-:::
-
-## Where the story is not quite true
-
-A dictionary has words of different lengths, and there it goes wrong. The words *b*, *ab*, *aab*, *aaab* and so on stand farther and farther to the front, and that never ends. The proof needs lists that all have the same length. Alice had three numbers from the first second to the last.
-
-And no leather bag holds nine thousand marbles, and no ladder holds the fat man.
-
-## On the landing
-
-A pea does not want to be swept. It runs ahead of the broom, waits, and runs on. Oliver had swept the same corner three times, and it had not got any emptier.
-
-"From the outside to the inside," said the sweeper. She watched him for a while, and then she sighed and went to a long gutter near the floor. In it lay ten large marbles with numbers on them, in a row, and none of them was where it belonged. "These have to be in order before I can go. One can only change two that lie side by side. The gutter is too narrow for anything else."
-
-"How long does that take?" asked Alice.
-
-"That depends," said the sweeper. "Everything here depends."
-
-Alice knelt down beside the gutter. "This time," she said, "perhaps it doesn't."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Three pages about stopping**
-
-On 24 June 1949 Alan Turing gave a talk in Cambridge. A new computer had been finished there. He asked how one can be sure that a program does the right thing, and how one can be sure that it ever stops. His advice for the second question: find something that gets less at each step and is used up when the machine stops. His example had one loop inside another, like minutes inside hours. The talk is three pages long. Hardly anybody took it up. About twenty years later others had the same thought again.
-
-*Source: The Turing Digital Archive, AMT/B/8; C. B. Jones, Turing and Software Verification, Newcastle University, CS-TR-1441, 2014.*
-:::
-
-::: card
-**It really exists · The snake that always loses**
-
-In 1982 Laurie Kirby and Jeff Paris thought up a fight against a hydra. She looks like a tree, and one cuts off one head at a time. If the head does not grow straight out of the ground, a whole piece of the tree grows again, several times over, and you may even say how many times. The hydra gets larger and larger. And still you win each time, however badly you fight. It is only that nobody can prove this with the usual rules for whole numbers alone. Kirby and Paris proved that too.
-
-*Source: L. Kirby and J. Paris, Accessible independence results for Peano arithmetic, Bulletin of the London Mathematical Society 14 (1982); Andrej Bauer, The hydra game, 2008.*
-:::
-
-::: links
-**Next tale:** 3.5, *How Long, at Most?*, where the sweeper gets a number for the first time in thirty years.
-
-**Look back:** 3.1, *One Way Only*, where Talbrisk said it three times.
-
-**A postcard from the station D2** (Combinatorics): *"Dear Oliver, we have counted your peas, as you wished. We make it twelve thousand, and one walnut that is not ours. The bill for the counting comes to one second for each pea. We are not in a hurry. Edmund & Sons, Lists and Bills."*
-
-**In the Math3 Handbook:** D11, section 3.4, the definition `def:mono-lex` and the theorem `thm:mono-lex-wellfounded`.
-:::
+*Source: C. B. Jones, "Turing and Software Verification", Newcastle University, technical report CS-TR-1441, 2014; A. Turing, "Checking a large routine", 1949, Turing Digital Archive, AMT/B/8.*
