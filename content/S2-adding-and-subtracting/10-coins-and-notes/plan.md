@@ -1,0 +1,43 @@
+# S2 Chapter 10: Edmund Counts It Twice / Edmund đếm hai lần
+
+The place is the back door of Edmund's shop in Two Baskets Lane: a counter on two barrels, a door with a bell. Edmund counts everything twice. Money is counted in shells. The pieces are 1 (brown, the largest coin), 2 (with a hole), 5 (silver, wavy edge), 10 (gold, the smallest coin), 20 (green, boat), 50 (blue, lighthouse), 100 (red, oak). The shared drawings of the chapter are in `shop.py`. In Vietnamese the children say "ông" to Edmund, a piece of money is "mảnh tiền", and the change is "tiền trả lại".
+
+## 10.1 The Biggest Coin / Đồng xu to nhất
+
+- First sight: a small gold coin and a large brown one. Question: which one would you take? Mistake: Oliver takes the large one, because it is large. It says 1.
+- Hand: lay ten brown coins beside one gold coin. Numbers: 10 and 1, lost 9, then 4 ones against a 5.
+- Sentence: "Read it, do not weigh it." / "Đọc số, đừng nhìn cỡ." End: "The number says what a coin is worth." / "Số ghi bao nhiêu, đáng giá bấy nhiêu."
+- Pictures: 1 which coin? 2 is it enough for the top? 3 how many ones for a ten? 4 how many are gone? 5 which side now? 6 the five pieces for the home.
+
+## 10.2 What Fell Out of the Purse / Ví đổ ra những gì
+
+- First sight: an open purse and seven pieces of money in a muddle. Mistakes: Oliver counts the pieces, and Edmund loses his place when the bell rings.
+- Hand: lay the same pieces in a row, the biggest number first, and go along with a finger. Numbers: 2, 50, 10, 1, 20, 5, 10 make 98. The finger stops at 90.
+- Sentence: "Big numbers first, small numbers last." / "Số lớn đi trước, số bé theo sau." End: "A new order, and still the same money." / "Đổi chỗ cả dãy, tiền vẫn từng ấy."
+- Pictures: 1 how many pieces? 2 who rang? 3 what belongs on the empty slips? 4 how far has Alice counted? 5 both orders beside each other, where do they end? 6 the cup for the home.
+
+## 10.3 Oliver Pays with a Bucket / Oliver mang cả xô tiền đi trả
+
+- First sight: a lamp for 87 and a bucket full of brown coins. Oliver is right, it only takes long. Mistake: Edmund does not believe that five pieces are enough.
+- Hand: lay a note beside the rows that it replaces, and put those rows back into the bucket. Numbers: 87 = 50 + 20 + 10 + 5 + 2.
+- Sentence: "Take the biggest number that still fits." / "Lấy số lớn nhất còn vừa." End: "Many ways to pay, one price." / "Trả nhiều cách, vẫn một giá."
+- Pictures: 1 what is in the bucket? 2 the rows of ten, how many coins? 3 five pieces, are they enough? 4 the 50 lies there, which piece is next? 5 each piece beside its rows. 6 at home: pay 43. 7 which hand does not hold 25?
+
+## 10.4 More Coins Than Before / Trả tiền mà thêm xu
+
+- First sight: Oliver comes with one note and goes with a kite and three coins. Mistake: he thinks that he is richer now.
+- Hand: count up from the price to the note, with coins. Numbers: 50 and 36, change 2 + 2 + 10 = 14.
+- Sentence: "From the price up to the note." / "Từ giá đếm lên tới tờ tiền." End: "Kite and change together are the note." / "Diều với tiền trả lại, gộp vào bằng tờ tiền."
+- Pictures: 1 before and after. 2 the line, how far is it? 3 the jumps with coins. 4 the note as a strip over kite and coins. 5 the shop at home. 6 a change that is wrong.
+
+## 10.5 Each One Is Cheap Enough / Món nào cũng đủ tiền mua
+
+- First sight: ball 46, book 38, cap 29, and 70 shells. Each one costs less than 70. Mistake: Oliver wants all three, and Edmund reads only one label at a time.
+- Hand: lay the money on the label. What lies there is gone for the next one. Numbers: 24 left after the ball, 46 + 29 = 75, 46 + 38 = 84, 38 + 29 = 67, left 3.
+- Sentence: "A coin can lie in only one place." / "Một đồng xu chỉ nằm một chỗ." End: "Add first, then buy." / "Cộng trước, mua sau."
+- Pictures: 1 three things and the money. 2 what can he carry home? 3 the money lies on the ball, what is enough for the rest? 4 the three pairs beside a line at 70. 5 book and cap are paid, what is left? 6 the shop at home.
+
+## Workshop: The Back Door / Xưởng: Cửa sau tiệm
+
+- Play `#pay-the-price`: pay a price with pieces of money, then ask if fewer pieces do it too. It works with paper money on the table.
+- A game for two, a purse of paper money, puzzles with pictures, the notebook, a poem, and the door to the clock.
