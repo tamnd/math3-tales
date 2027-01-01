@@ -130,7 +130,7 @@ def draw(lang, t, num):
         if k in (1, 2, 3, 10):
             s.text(x + 21, y0 - v * unit + 18, num(v, 3), '#fff', size=14, bold=True)
     s.line(x0, top, 668, top, ORANGE, 2.5, dash='7 5')
-    s.text(x0 - 6, top + 5, num(pi ** 2 / 12, 3), ORANGE, at='end', size=14, bold=True)
+    s.text(x0 - 6, top + 5, num(pi ** 2 / 12, 4), ORANGE, at='end', size=14, bold=True)
     s.text(x0 + 4, top - 10, t['whole'], ORANGE, at='start')
     s.text(370, y0 + 44, t['upto'], GREY)
     s.save('06', lang, t['t6'])

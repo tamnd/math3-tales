@@ -119,7 +119,7 @@ $$A=\begin{pmatrix}1&i\\2-i&3\end{pmatrix}\qquad A^*=\begin{pmatrix}1&2+i\\-i&3\
 
 ![Figure 8. From the box in the drawer to a ruler with two sides.](figs/08-en.svg)
 
-The bench has its rule back, and the change on the brass tag is one word long. *Multiply the mirror image of each entry by the entry. Add. Take the root.* In return the two ends of the bench are no longer the same.
+The bench has its rule back, and the brass tag needed only a few new words. *Multiply the mirror image of each entry by the entry. Add. Take the root.* In return the two ends of the bench are no longer the same.
 
 ::: {.verse}
 **Left and Right**

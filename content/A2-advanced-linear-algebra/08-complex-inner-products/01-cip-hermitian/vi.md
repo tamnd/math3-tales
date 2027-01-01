@@ -63,6 +63,11 @@ Mũi tên đầu dài $\sqrt2$, khoảng $1{,}41$, mũi tên sau dài $\sqrt5$. 
 | Thước già cộng mãi vẫn hoàn số không.
 | Soi gương một chiếc cho xong,
 | Rồi đem nhân lại, hai dòng đều dương.
+|
+| Ngăn kia đóng lại như thường,
+| Ai dài hơn số không nhường chỗ ra.
+| "Ở trong còn mỗi mình ta,"
+| Mũi tên không bảo, "chẳng ma nào vào."
 :::
 
 ## Ai đứng bên trái?
