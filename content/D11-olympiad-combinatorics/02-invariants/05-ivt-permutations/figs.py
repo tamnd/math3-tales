@@ -1,6 +1,4 @@
 """The seven pictures of D11 2.5, drawn from the boxes of sums.py."""
-from math import cos, pi, sin
-
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import BOTH, CUPS, GOAL, OLIVER, PRIZE, ring, walk, wrong
 
@@ -17,7 +15,7 @@ TEXT = {
                 'Two rings with twelve small boxes each. No line joins the two rings',
                 'Six steps: a prize, wrong pairs, each swap, the gap at home, never 0, two pairs wrong']),
     'vi': dict(
-        counter='trên quầy', wins='được giải', gap='trống', pairs='số cặp ngược', home='nhà', after='sau 16 bước', even='2 cặp ngược', first='1, 2, 3 đúng thứ tự', second='3 và 2 đổi chỗ',
+        counter='trên quầy', wins='đúng thứ tự', gap='trống', pairs='số cặp ngược', home='nhà', after='sau 16 bước', even='2 cặp ngược', first='1, 2, 3 đúng thứ tự', second='3 và 2 đổi chỗ',
         road=[('Giải thưởng', '14 và 15 đứng sai'), ('Cặp ngược', 'có một cặp: lẻ'), ('Mỗi phép đổi chỗ', 'đảo chẵn và lẻ'),
               ('Ô trống ở nhà', 'số bước chẵn'), ('Không bao giờ 0', 'chiếc đèn ở lại'), ('Hai cặp ngược', 'không có gì bị cấm')],
         titles=['Hai chiếc hộp mười lăm viên. Bên trái 15 đứng trước 14, bên phải mọi viên đúng thứ tự',
@@ -110,16 +108,17 @@ def rings(t, num):
     s = Sheet(700, 400)
     for cx, start, name in ((178, (1, 2, 3, 4), t['first']), (522, (1, 3, 2, 4), t['second'])):
         states = ring(start)
-        places = [(cx + 132 * sin(2 * pi * k / 12), 182 - 132 * cos(2 * pi * k / 12)) for k in range(12)]
+        side = [(0, 0), (1, 0), (2, 0), (3, 0), (3, 1), (3, 2), (3, 3), (2, 3), (1, 3), (0, 3), (0, 2), (0, 1)]
+        places = [(cx - 126 + 84 * a, 44 + 88 * b) for a, b in side]
         for (a, b), (c, d) in zip(places, places[1:] + places[:1], strict=True):
             s.line(a, b, c, d, ORANGE, 2.5)
         for (x, y), state in zip(places, states, strict=True):
-            u = 23
+            u = 32
             for i, n in enumerate(state):
                 a, b = x - u + u * (i % 2), y - u + u * (i // 2)
-                s.rect(a, b, u, u, SAND if n == 4 else '#fff', INK, 1.2)
+                s.rect(a, b, u, u, SAND if n == 4 else '#fff', INK, 1.3)
                 if n < 4:
-                    s.text(a + u / 2, b + u / 2 + 5.5, n, bold=True, size=15)
+                    s.text(a + u / 2, b + u / 2 + 7.5, n, bold=True, size=21)
         s.text(cx, 378, name, bold=True)
     s.line(350, 20, 350, 385, GREY, 1.5, '5 6')
     return s

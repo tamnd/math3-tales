@@ -5,7 +5,7 @@ quote: "I had it on Thursday. Then somebody sneezed."
 by: "The ninth person in the queue"
 ---
 
-Everybody in the queue had nearly done it. Alice and her friend Oliver heard it from eleven people in turn while they were waiting at the stand of Edmund & Sons. One gentleman had even done it completely, last Thursday, but he had been alone and could not say any more how. So that nobody had to stand all day, the man with the cups had put a cup with a number on the counter for each of those waiting, and the cups stood in line in their place. He had drawn a cup himself, for he wanted the prize as well. It was a lamp with a blue glass, and for the lamp one only had to slide two small tiles into the right order.
+Everybody in the queue had nearly done it. Alice and Oliver heard it from eleven people in turn while they were waiting at the stand of Edmund & Sons. One gentleman had even done it completely, last Thursday, but he had been alone and could not say any more how. So that nobody had to stand all day, the man with the cups had put a cup with a number on the counter for each of those waiting, and the cups stood in line in their place. He had drawn a cup himself, for he wanted the prize as well. It was a lamp with a blue glass, and for the lamp one only had to slide two small tiles into the right order.
 
 Why, then, was the lamp still standing there?
 
@@ -29,7 +29,7 @@ To find out one needs a number that says how untidy a box is. Read the tiles row
 
 What does one step do? The gap changes places with one tile. That is a **swap**: two things change places, and all the others stay. If the gap moves sideways, the two stand side by side in the line. If it moves up or down, three other tiles lie between them. So we must know what a swap does to the number of wrong pairs, even if the two things are far apart.
 
-Here the cups on the counter helped. Six of them stood in the order $2,5,3,6,1,4$, for people had been pushing. The wrong pairs are $2$ and $1$, $5$ and $3$, $5$ and $1$, $5$ and $4$, $3$ and $1$, $6$ and $1$, $6$ and $4$, so there are $7$. Now cup $5$ and cup $1$ shall change places. Let them walk, in such a way that only neighbours ever pass each other.
+Here the cups on the counter helped, the numbered ones that were holding the places in the queue. Six of them stood in the order $2,5,3,6,1,4$, for people had been pushing. The wrong pairs are $2$ and $1$, $5$ and $3$, $5$ and $1$, $5$ and $4$, $3$ and $1$, $6$ and $1$, $6$ and $4$, so there are $7$. Now cup $5$ and cup $1$ shall change places. Let them walk, in such a way that only neighbours ever pass each other.
 
 ![Figure 3. Cup 5 walks to the place of cup 1, and then cup 1 walks back. On the right stands the number of wrong pairs in each row.](figs/03-en.svg)
 
@@ -58,20 +58,20 @@ Put the two things together. The box starts with one wrong pair.
 | $1,3,5,\dots$ | even | no |
 | $2,4,6,\dots$ | odd | yes |
 
-Whenever the gap is at home, the number of wrong pairs is odd. But the winning box has $0$ wrong pairs, and $0$ is even. So nobody will win the lamp, neither with patience nor from the left. Such a fact that no step can change is called an **invariant**. Here it ties two things together: the number of wrong pairs and the number of steps that the gap is away from home are never both even, and never both odd.
+Whenever the gap is at home, the number of wrong pairs is odd. But the winning box has $0$ wrong pairs, and $0$ is even. So nobody will win the lamp, neither with patience nor from the left. Such a fact that no step can change is called an **invariant**. Here it ties two things together. The first is the number of wrong pairs. The second is how many steps the gap is away from home. This distance is odd after an odd number of steps and even after an even number, for each step leads from a white square to a grey one or back. So of the two numbers one is always odd and the other even.
 
 ::: {.verse}
 **The Gap**
 
-| The gap goes up, the gap goes down,
-|     Goes left, goes right, goes round.
-| When home at last from out of town,
-|     An even count is found.
+| The gap goes up and must come down,
+|     Goes left and must go right.
+| An even walk around the town
+|     Has brought it home tonight.
 |
-| Each step it makes, two things change place,
-|     So even swaps are made.
-| An odd count keeps its odd old face,
-|     Whatever game is played.
+| With every step two things change place,
+|     And odd and even trade.
+| An even walk can not erase
+|     The odd with which we played.
 |
 | One wrong pair stood there at the start.
 |     None wrong? That's even, so
@@ -97,7 +97,7 @@ Each time it is exactly half, and in the other half $0$ wrong pairs never come. 
 
 ![Figure 6. All 24 positions of the smallest box, in two rings. Each step leads to the next box of the same ring, and no step leads to the other one.](figs/06-en.svg)
 
-How do we recognise such problems? Each move swaps two things, and at the end an order is wanted. Then count the moves and the wrong pairs. This also helps with the cups. They stand in the order $2,5,3,6,1,4$, with $7$ wrong pairs, and somebody wants to sort them with exactly ten swaps of any two cups. He may save himself the trouble: ten swaps leave the number odd. With an odd number of swaps it can be done.
+How do we recognise such problems? Each move swaps two things, and at the end an order is wanted. Then count the moves and the wrong pairs. This also helps with the cups. They stand in the order $2,5,3,6,1,4$, with $7$ wrong pairs, and somebody wants to sort them with exactly ten swaps of any two cups. He may save himself the trouble: ten swaps leave the number odd. One swap is not enough, but with three it can be done, and so with five, with seven and with every larger odd number.
 
 ## The road so far
 
@@ -151,8 +151,8 @@ and this is odd for every $k$, also for $k=0$.
 
 ## History notes
 
-**Two halves of a paper.** In 1879 the *American Journal of Mathematics* printed two notes about the box with fifteen tiles. In the first one W. W. Johnson showed why the odd positions cannot be put in order. In the second one W. E. Story showed that all the even ones can. The editors added an excuse for treating a game: it had been before the American public for some weeks, and had taken the attention of nine out of ten persons of both sexes and of all ages and conditions. The two notes belong together, for the first closes one half of the box for ever, and the second opens all doors in the other half.
+**Two halves of a paper.** In 1879 the *American Journal of Mathematics* printed two notes about the box with fifteen tiles. In the first one W. W. Johnson showed why the odd positions cannot be put in order. In the second one W. E. Story showed that all the even ones can. The editors added an excuse for treating a game: it had been before the American public for some weeks, and had taken the attention of nine out of ten persons of both sexes and of all ages and conditions. So the first note deals with one half of the positions, and the second with the other half.
 
-**Who had the idea?** For a long time the puzzle was believed to be the work of Sam Loyd, who told of a prize of a thousand dollars for $14$ and $15$. He first claimed it as his own in 1891. Later research found that he had not invented it. It was Noyes Chapman, the postmaster of Canastota in the state of New York, who applied for a patent in March 1880, and by July of that year the great craze was over. Loyd's thousand dollars were never in danger. One wrong pair kept watch over them.
+**Who had the idea?** For a long time the puzzle was believed to be the work of Sam Loyd, who told of a prize of a thousand dollars for $14$ and $15$. He first claimed it as his own in 1891. Later research found that he had not invented it. It was Noyes Chapman, the postmaster of Canastota in the state of New York, who applied for a patent in March 1880, and by July of that year the great craze was over. Loyd's thousand dollars were never in danger.
 
 *Source: Aaron F. Archer, "A Modern Treatment of the 15 Puzzle", American Mathematical Monthly, 1999; Eric W. Weisstein, "15 Puzzle", MathWorld.*
