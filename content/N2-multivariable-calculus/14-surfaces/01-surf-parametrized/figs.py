@@ -189,7 +189,7 @@ def rope(t, num):
     p.line((0, 0, 0), (6, 6, 0), BLUE, 7), p.line((0, 0, 0), (6, 6, 0), ORANGE, 2.5)
     p.dot((3, 3, 0), INK, 7)
     x, y = p(3, 3, 0)
-    s.text(x + 30, y - 62, t['place'] + ' ' + pair((3, 3, 0), num), size=15), s.line(x + 22, y - 54, x + 4, y - 9, INK, 1.3)
+    s.text(x + 70, y - 104, t['place'] + ' ' + pair((3, 3, 0), num), size=15), s.line(x + 62, y - 96, x + 5, y - 9, INK, 1.3)
     return s
 
 

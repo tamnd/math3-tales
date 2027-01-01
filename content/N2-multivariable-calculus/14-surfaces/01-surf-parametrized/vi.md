@@ -7,7 +7,7 @@ by: "Oliver, trên tấm bảng cạnh đồng cỏ"
 
 Oliver khâu miếng vá vào không khí, và cậu khâu rất cẩn thận.
 
-Chuyện có đầu đuôi. Thứ bảy này ba trăm vị khách sẽ tới đồng cỏ dự tiệc, và từ sáng thứ hai bà Nell, người may buồm, đã ngồi may lều cho họ. Bà giắt hai bên tai hai cây bút chì, và tin sợi chỉ hơn tin con số. Chiếc lều đầu tiên đã dựng xong. Nó tròn, ở giữa có cột, và Oliver tìm thấy trên đó một lỗ thủng. Cậu đo xem lỗ thủng ở đâu: cách cột hai mét về phía đông, hai mét về phía bắc, cao hơn mặt cỏ nửa mét. Rồi cậu đi cắt miếng vá.
+Chuyện có đầu đuôi. Thứ bảy này ba trăm vị khách sẽ tới đồng cỏ dự tiệc, và từ sáng thứ hai bà Nell, người may buồm, đã ngồi may lều cho họ. Bà giắt hai bên tai hai cây bút chì, và tin sợi chỉ hơn tin con số. Chiếc lều đầu tiên đã dựng xong. Lều tròn, ở giữa có cột, và Oliver tìm thấy trên đó một lỗ thủng. Cậu đo xem lỗ thủng ở đâu: cách cột hai mét về phía đông, hai mét về phía bắc, cao hơn mặt cỏ nửa mét. Rồi cậu đi cắt miếng vá.
 
 Không ai ngồi khâu trên mái, nên bà Nell hạ lều xuống. Oliver quay lại, tìm chỗ mình đã đo, và chỗ ấy vẫn còn nguyên. Chỉ có tấm vải là đã đi khỏi đó. Cậu giơ miếng vá giữa không khí, hai mét đông, hai mét bắc, cao nửa mét, và đâm kim qua ba lần mới nhận ra là sao mà dễ thế.
 
@@ -71,7 +71,7 @@ Oliver được giao việc trang trí. Cậu đính mười hai chiếc khuy d�
 
 ![Hình 4. Hình chữ nhật và quả bóng. Cả mép cam trở thành một điểm, còn hai mép đen đậm gặp nhau thành một đường.](figs/04-vi.svg)
 
-Mép trái và mép phải cũng gặp nhau, vì quay đủ một vòng thì về chỗ cũ: đó là đường may. Vậy ở mép vải, nhiều địa chỉ có thể cùng đến một chỗ. Bên trong hình chữ nhật thì không có chuyện ấy, và ở đó mỗi chỗ của quả bóng chỉ có một địa chỉ. Cũng như ở Chương 11, cái mép được phép cẩu thả. Nó mảnh, và khi đo thì không đáng kể.
+Mép trái và mép phải cũng gặp nhau, vì quay đủ một vòng thì về chỗ cũ: đó là đường may. Vậy ở mép vải, nhiều địa chỉ có thể cùng đến một chỗ. Bên trong hình chữ nhật thì không có chuyện ấy, và ở đó mỗi chỗ của quả bóng chỉ có một địa chỉ. Cũng như ở Chương 11, cái mép được phép cẩu thả. Mép vải rất mảnh, và khi đo thì không đáng kể.
 
 Phần lớn lều của bà Nell được làm như quả bóng. Bà vẽ một đường bên cạnh cột, mỗi chỗ trên đường cách cột một khoảng $g$ và ở độ cao $h$, rồi quay đường ấy quanh cột. Chỗ nhận được là $(g\cos\theta;\ g\sin\theta;\ h)$. Hàng khuy của Oliver là chuyện xảy ra khi $g$ bằng $0$.
 
@@ -101,7 +101,7 @@ Lều có góc cạnh, như cái hộp, thì may từ nhiều mảnh. Mỗi mả
 
 Sau đó Oliver tự viết một quy tắc. Có hai con số đàng hoàng: $(u+v;\ u+v;\ 0)$. Bà Nell đọc xong, một tay cầm chỗ vải có địa chỉ $(1;2)$, tay kia cầm chỗ $(2;1)$, và đem cả hai tới $(3;3;0)$. Rồi bà làm thế với những chỗ khác. Cả hình vuông bằng vải dồn hết lên một đường thẳng. Oliver đã bện ra một sợi thừng.
 
-![Hình 6. Hình vuông bằng vải theo quy tắc của Oliver. Mọi chỗ của nó đều tới cùng một đường thẳng.](figs/06-vi.svg)
+![Hình 6. Hình vuông bằng vải theo quy tắc của Oliver. Mọi chỗ trên vải đều tới cùng một đường thẳng.](figs/06-vi.svg)
 
 "Nhưng nó có hai con số mà," Oliver nói.
 
