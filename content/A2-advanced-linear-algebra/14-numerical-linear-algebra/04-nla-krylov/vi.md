@@ -65,7 +65,7 @@ Trên giấy thì đó vẫn là hai phương khác nhau. Nhưng hai mũi tên n
 
 ## Gạch đi điều đã biết
 
-Cách hay hơn là dọn sạch từng câu đáp ngay, trước khi đẩy nó vào lại. Ta bỏ đi bóng của nó trên mọi mũi tên trước đó, như Gram và Schmidt ở Chương 9 của A1, rồi cho phần còn lại độ dài $1$. Như vậy, thứ được đẩy vào bao giờ cũng là một phương mới, vuông góc với mọi phương cũ.
+Cách hay hơn là dọn sạch từng câu đáp ngay, trước khi đẩy nó vào lại. Ta bỏ đi bóng của nó trên mọi mũi tên trước đó, như Gram và Schmidt ở Chương 10 của A1, rồi cho phần còn lại độ dài $1$. Như vậy, thứ được đẩy vào bao giờ cũng là một phương mới, vuông góc với mọi phương cũ.
 
 Với bức tường nhỏ thì như sau. Bắt đầu từ $\mathbf q_1=(1;1;1)/\sqrt3$. Câu đáp là $(1;2;3)/\sqrt3$. Bóng của nó trên $\mathbf q_1$ là $2\,\mathbf q_1$, còn lại $(-1;0;1)/\sqrt3$. Cho nó độ dài $1$ thì được $\mathbf q_2=(-1;0;1)/\sqrt2$. Vòng sau cho $\mathbf q_3=(1;-2;1)/\sqrt6$. Ba mũi tên này sinh ra đúng những không gian như trước, nhưng chúng đứng xa nhau hết mức mà các mũi tên có thể.
 

@@ -70,7 +70,7 @@ On paper these are still different directions. But two arrows that lean so close
 
 ## Strike out what you know
 
-The better way is to clean each answer at once, before one pushes it in again. One takes away its shadows on all earlier arrows, as with Gram and Schmidt in Chapter 9 of A1, and gives the rest the length $1$. What is pushed is then always a new direction at a right angle to all the old ones.
+The better way is to clean each answer at once, before one pushes it in again. One takes away its shadows on all earlier arrows, as with Gram and Schmidt in Chapter 10 of A1, and gives the rest the length $1$. What is pushed is then always a new direction at a right angle to all the old ones.
 
 On the small wall it goes like this. Start with $\mathbf q_1=(1,1,1)/\sqrt3$. The answer is $(1,2,3)/\sqrt3$. Its shadow on $\mathbf q_1$ is $2\,\mathbf q_1$, and the rest is $(-1,0,1)/\sqrt3$. With length $1$ this is $\mathbf q_2=(-1,0,1)/\sqrt2$. The next round gives $\mathbf q_3=(1,-2,1)/\sqrt6$. The three arrows span the same spaces as before, but they stand apart as widely as arrows can.
 
