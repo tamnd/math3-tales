@@ -106,10 +106,10 @@ def draw(lang, t, num):
     s.save('05', lang, t['four'])
 
     # 6: the whole page
-    s = Sheet(700, 620 if lang == 'en' else 400)
+    s = Sheet(700, 640 if lang == 'en' else 400)
     s.rect(0, 0, 700, s.h, '#dcbb8c')
     page(s, 150, 24, 400, s.h - 54)
-    at = written(s, lang, N, D, 222 if lang == 'en' else 184, 136 if lang == 'en' else 106, None, 52 if lang == 'en' else 48, 54)
+    at = written(s, lang, N, D, 222 if lang == 'en' else 184, 150 if lang == 'en' else 106, None, 52 if lang == 'en' else 48, 54)
     assert at['bottom'] < s.h - 40
     s.save('06', lang, t['log'])
 

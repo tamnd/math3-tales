@@ -1,10 +1,10 @@
 """The things of Chapter 6 that stand in more than one tale: the written division in both languages, the captains, an open tin and a page of the logbook.
 
 WRITTEN DIVISION. steps(n, d) calculates each round. written() draws it stroke by stroke, so a picture can stop in the middle of a division.
-English: the divisor at the left of the bracket, the quotient above, and each product is written. Vietnamese: the divisor at the right of a line, the quotient under it, and only the rests are written.
+English: the divisor at the left of the bracket, the quotient above, and each product is written. If nobody gets one, there is no product: the next digit comes down at once. Vietnamese: the divisor at the right of a line, the quotient under it, and only the rests are written.
 """
-from landing import BOATS, CREAM
-from lighthouse import LEAF, TIN, _at
+from landing import BOATS, CREAM, DARK, boat
+from lighthouse import LEAF, TIN, _at, mint, tin
 
 import kit
 
@@ -69,6 +69,11 @@ def written(s, lang, n, d, x, y, stop=None, cell=32, size=36, colour=LEAF, boxes
                 s.rect(round(a - cell * .42, 1), round(b - size * .84, 1), round(cell * .84, 1), round(size * 1.02, 1), '#fff', '#c2410c', 2.6, r=4)
             else:
                 s.text(round(place(i)[0], 1), round(place(i)[1], 1), q, INK, size=size, bold=True)
+        if i and not q and not vi:                       # nobody gets one: 0 on top, and the next digit comes down on the same line
+            if seen(i, 'd') and i + 1 < len(rounds):
+                digit(c + 1, line, digits[c + 1], colour)
+                at['d', i] = (col(c + 1), line)
+            continue
         if seen(i, 'p') and not vi:
             line += high
             row(c, line, product)
@@ -106,3 +111,30 @@ def page(s, x, y, w, h, ruled=True):
     if ruled:
         for v in range(int(y) + 34, int(y + h) - 8, 34):
             s.line(x + 12, v, x + w - 12, v, '#d9e4ea', 1.6)
+
+
+MORE = ('#5f8f5b', '#d9822b', '#3f9c9a', '#8a6238', '#8d98a0')
+
+
+def ship(number, x, y, k=1.0, label=False):
+    """Boat 1 to 11: the six boats of the village, and five more in other colours with a plain sail. label: the number stands on the sail instead of the sign."""
+    name = tuple(BOATS)[number - 1] if number <= 6 else None
+    if name and not label:
+        return boat(name, x, y, 0, k)
+    c, edge = (BOATS[name] if name else MORE[number - 7]), '#7d8790' if name == 'white' else DARK
+    words = f'<text x="19" y="-19" text-anchor="middle" font-size="{30 if number < 10 else 25}" font-weight="700" fill="{INK}" stroke="none">{number}</text>' if label else ''
+    return (f'<g transform="translate({x} {y}) scale({k})" stroke="{edge}" stroke-width="2" stroke-linejoin="round"><path d="M0 4 V-84" stroke="{DARK}" stroke-width="4" stroke-linecap="round"/><path d="M4 -76 Q46 -46 36 -12 H4 Z" fill="{CREAM}" stroke-width="1.5"/>'
+            f'<path d="M-4 -66 Q-24 -36 -26 -12 H-4 Z" fill="{c}" stroke-width="1.5" opacity=".85"/>{words}<path d="M-42 -4 H42 Q36 22 22 22 H-22 Q-36 22 -42 -4 Z" fill="{c}"/><path d="M-40 3 H40" stroke="#fff" stroke-width="2.5" opacity=".65"/></g>')
+
+
+def bag(x, y, k=1.0, note=None):
+    """The bag of a captain, 400 x 230 times k, (x, y) is the middle of its lower edge. Three pockets: a tin, nothing, two singles. note: what stands on the piece of paper in the middle pocket."""
+    g = '<path d="M-150 -196 Q-150 -262 0 -262 Q150 -262 150 -196" fill="none" stroke="#6b4423" stroke-width="14"/><rect x="-200" y="-206" width="400" height="206" rx="22" fill="#a9744a" stroke="#5b3a1e" stroke-width="3"/><path d="M-188 -194 H188" stroke="#e0b98c" stroke-width="2.4" stroke-dasharray="9 7"/>'
+    for i in (-1, 0, 1):
+        g += f'<rect x="{128 * i - 56}" y="-122" width="112" height="106" rx="9" fill="#4f331c" stroke="none"/>'
+    g += tin(-128, -62, 1.12) + mint(108, -96, 1.5) + mint(146, -96, 1.5)
+    if note is not None:
+        g += f'<g transform="rotate(-5 0 -100)"><rect x="-40" y="-164" width="80" height="120" rx="3" fill="#fffdf4" stroke="{INK}" stroke-width="2"/><text y="-122" text-anchor="middle" font-size="34" font-weight="700" fill="{INK}" stroke="none">{note}</text></g>'
+    for i in (-1, 0, 1):
+        g += f'<path d="M{128 * i - 56} -94 Q{128 * i} -78 {128 * i + 56} -94 V-25 Q{128 * i + 56} -16 {128 * i + 47} -16 H{128 * i - 47} Q{128 * i - 56} -16 {128 * i - 56} -25 Z" fill="#c98f5e" stroke="#5b3a1e" stroke-width="2.4"/>'
+    return _at(x, y, k, g)
