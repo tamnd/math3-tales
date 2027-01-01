@@ -1,48 +1,55 @@
-"""Check the numbers of tale 2.1: sixty holes, twenty shadows, and the slats of the signal table."""
+"""The numbers of A2 2.1: places on the floor of the gallery, and the slats that their light reaches."""
+from fractions import Fraction as Q
+from itertools import product
 
-HOLES = [(x, y) for x in range(10) for y in range(6)]
+LIGHT = (2, 1)
+BUCKETS = [(1, 1), (3, 2), (5, 3)]
+CAT, STOOL, NAIL = (2, 2), (0, 2), (0, 0)
+NEAR = [Q(0), Q(3, 5), Q(6, 5)]          # three shadows for the rule "less than one slat apart"
+TWO = [(0, 0, 0, 0), (1, 1, 0, 0), (0, 0, 1, 1), (1, 1, 1, 1)]
 
 
-def mark(p):
-    """The mark on which the pin p throws its shadow. The light goes two to the left for each row forward."""
-    x, y = p
-    return x-2*y
+def slat(p):
+    return 2 * p[1] - p[0]
 
 
-slat = {}
-for p in HOLES:
-    slat.setdefault(mark(p), []).append(p)
+def minus(p, q):
+    return tuple(a - b for a, b in zip(p, q, strict=True))
 
-# the order is four, and the pin stands on three
-assert mark((5, 1)) == 3 and mark((7, 2)) == 3 and mark((9, 3)) == 3 and mark((3, 0)) == 3
-assert slat[3] == [(3, 0), (5, 1), (7, 2), (9, 3)]
-assert mark((6, 1)) == 4 and mark((6, 2)) == 2 and mark((5, 2)) == 1
-assert slat[4] == [(4, 0), (6, 1), (8, 2)]
 
-# the question to the reader
-assert slat[2] == [(2, 0), (4, 1), (6, 2), (8, 3)]
+def plus(p, q):
+    return tuple(a + b for a, b in zip(p, q, strict=True))
 
-# the slats: each hole on exactly one, twenty of them, from -10 to 9
-assert len(HOLES) == 60 == sum(map(len, slat.values()))
-assert sorted(slat) == list(range(-10, 10)) and len(slat) == 20
-assert slat[0] == [(0, 0), (2, 1), (4, 2), (6, 3), (8, 4)]
-assert max(map(len, slat.values())) == 5 and slat[-10] == [(0, 5)] and slat[9] == [(9, 0)]
 
-# same shadow exactly if the walk from one hole to the other goes along the light
-assert all((mark(p) == mark(q)) == (p[0]-q[0] == 2*(p[1]-q[1])) for p in HOLES for q in HOLES)
+def along(t):
+    return (t * LIGHT[0], t * LIGHT[1])
 
-# the slat of nought holds the zero and is closed. The slat of three is not
-nought = set(slat[0])
-assert (0, 0) in nought and (0, 0) not in slat[3]
-assert all(mark((p[0]+q[0], p[1]+q[1])) == 0 for p in nought for q in nought)
-assert mark((3+5, 0+1)) == 6
 
-# the other lamp of the play: one to the left for each row, mark x-y; and puzzle 2: straight on, mark x
-assert sorted(p for p in HOLES if p[0]-p[1] == 3) == [(3, 0), (4, 1), (5, 2), (6, 3), (7, 4), (8, 5)]
-assert len({x-y for x, y in HOLES}) == 15 and len({x for x, _ in HOLES}) == 10
-
-# puzzle 1: the slat of minus one
-assert slat[-1] == [(1, 1), (3, 2), (5, 3), (7, 4), (9, 5)] and mark((9, 4)) == 1 and mark((9, 5)) == -1
-# puzzle 3: x + y = 7 has the solution (7, 0), and the others differ by a step (-1, 1)
-assert all(a+b == 7 for a, b in [(7-t, t) for t in range(6)])
-print('sums of 2.1: ok')
+if __name__ == '__main__':
+    assert [slat(p) for p in BUCKETS] == [1, 1, 1]
+    assert (slat(CAT), slat(STOOL), slat(NAIL)) == (2, 4, 0)
+    # the light from (1, 1) reaches the blind x = 0 at the height 1/2, and slat n is at n/2
+    assert minus((1, 1), along(Q(1, 2))) == (0, Q(1, 2))
+    for x, y in product(range(-4, 9), repeat=2):
+        assert minus((x, y), along(Q(x, 2))) == (0, Q(slat((x, y)), 2))
+    assert minus(BUCKETS[1], BUCKETS[0]) == (2, 1) and minus(BUCKETS[2], BUCKETS[0]) == (4, 2) == along(2)
+    assert [plus((1, 1), along(t)) for t in (-1, 0, Q(1, 2), 1)] == [(-1, 0), (1, 1), (2, Q(3, 2)), (3, 2)]
+    # one slat exactly when the difference is a multiple of (2, 1), tried on 6561 pairs
+    grid = list(product(range(-4, 5), repeat=2))
+    for p, q in product(grid, repeat=2):
+        d = minus(p, q)
+        assert (slat(p) == slat(q)) == (d == along(d[1]))
+    assert slat(CAT) != slat(BUCKETS[0]) and minus(CAT, BUCKETS[0]) == (1, 1) and slat((1, 1)) == 1
+    # "less than one slat apart" does not hand on
+    assert NEAR[1] - NEAR[0] < 1 and NEAR[2] - NEAR[1] < 1 and NEAR[2] - NEAR[0] > 1
+    # a line that is not a subspace
+    assert plus((1, 1), (3, 2)) == (4, 3) and slat((4, 3)) == 2 and slat((0, 0)) != 1
+    # three sacks
+    assert sum((1, 1, 1)) == sum((3, 0, 0)) == 3 and minus((3, 0, 0), (1, 1, 1)) == (2, -1, -1) and sum((2, -1, -1)) == 0
+    # questions: W = multiples of (1, 2)
+    assert minus((5, 5), (3, 1)) == (2, 4) and minus((4, 4), (3, 1)) == (1, 3)
+    # the four switches: 16 lists fall into 4 cosets of 4
+    cosets = {frozenset(tuple((a + b) % 2 for a, b in zip(v, w, strict=True)) for w in TWO) for v in product(range(2), repeat=4)}
+    assert len(cosets) == 4 and all(len(c) == 4 for c in cosets) and sum(map(len, cosets)) == 16
+    assert frozenset({(1, 0, 0, 0), (0, 1, 0, 0), (1, 0, 1, 1), (0, 1, 1, 1)}) in cosets
+    print('ok')

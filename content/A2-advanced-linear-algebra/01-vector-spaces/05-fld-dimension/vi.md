@@ -1,242 +1,157 @@
 ---
-title: Bảy đường thẳng qua số không
+title: Bảy đường thẳng qua số 0
+form: 2
+quote: "Con số treo ở đó bao nhiêu năm nay, mà chưa một ai hỏi tôi đó là số của cái gì."
+by: "Ông Forsolk, nói về cánh cửa của mình"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trưa mai người chở dầu đến, và sau mỗi kệ bác ấy muốn thấy bốn câu trả lời. Câu hỏi thứ tư ngắn nhất: hàng đầu có mấy lọ? Với công thức và với thanh sắt thì câu trả lời là "vô tận". Bây giờ đến những cái bảng có ba công tắc. Nghe thì nhỏ. Nhưng đã có hai người coi kho đếm chúng, và một người viết số ba, người kia viết số bốn.
+Ở lối đi sau nhà kho có ba ngọn đèn, và không ngọn nào có công tắc riêng. Người thợ mắc đèn chỉ để lại ba cái móc trống. Mỗi móc treo được một sợi dây, và mỗi sợi dây muốn buộc vào bao nhiêu đèn cũng được. Ai kéo dây thì mọi đèn buộc vào dây ấy đều đổi: đang tối thì sáng, đang sáng thì tắt.
+
+Trên cửa dẫn ra lối đi có ghi một số 3 thật to. "Là số đèn," Oliver nói. Ông Forsolk lắc đầu. Ông bảo, nếu mắc thêm ngọn đèn thứ tư sao cho lúc nào đèn ấy cũng sáng, tắt y như đèn 1, thì có bốn ngọn đèn mà số trên cửa vẫn là 3. Hai cánh cửa khác ghi số 8 và chữ "vô tận", vậy mà cho tới hôm nay chưa ai hỏi người ta đã đếm cái gì.
+
+Oliver nhận phần mắc dây. Cậu buộc dây thứ nhất vào đèn 1 và 2, dây thứ hai vào đèn 2 và 3, dây thứ ba vào đèn 1 và 3. Như thế đèn nào cũng nối với hai dây, cậu giải thích, chắc chắn gấp đôi. Rồi cậu muốn thắp riêng đèn 1 để ngồi đọc báo.
+
+![Hình 1. Ba ngọn đèn, ba sợi dây, và mỗi dây làm đổi hai đèn. Con mèo vừa kéo sợi dây bên trái.](figs/01-vi.svg)
+
+Cậu kéo suốt mười lăm phút. Nhiều lần có hai đèn sáng, đôi lần chẳng đèn nào sáng, còn riêng đèn 1 thì không lần nào. Cậu kéo sai thứ tự, hay với những sợi dây này thì không thể làm được?
+
+## Kéo hai lần là không kéo
+
+Alice ghi đèn sáng là 1, đèn tối là 0. Vậy "chỉ đèn 1 sáng" là $(1,0,0)$, và ba đèn có $2\cdot2\cdot2=8$ trạng thái. Một sợi dây cũng là một bộ số như thế: dây thứ nhất của Oliver là $(1,1,0)$. Kéo dây nghĩa là cộng thêm bộ số của dây, từng vị trí một, trên đồng hồ hai giờ. Ở đó $1+1=0$: đèn đang sáng mà đổi thì tắt.
+
+Vậy các trạng thái là các vector của $\mathbb F_2^3$, tức là các bộ ba số trên đồng hồ hai giờ, và câu hỏi của Oliver chính là câu hỏi ở truyện 1.3. Từ ba sợi dây pha được những vector nào? Lượng chỉ có thể là 0 hoặc 1, vì kéo cùng một dây hai lần thì như không kéo. Thứ tự cũng chẳng quan trọng, vì tổng không phụ thuộc thứ tự. Do đó chỉ có 8 cách kéo, và có thể thử hết.
+
+| Kéo dây nào | Đèn nào sáng |
+|---|---|
+| không dây nào, hoặc cả ba | $(0,0,0)$ |
+| dây một, hoặc dây hai và ba | $(1,1,0)$ |
+| dây hai, hoặc dây một và ba | $(0,1,1)$ |
+| dây ba, hoặc dây một và hai | $(1,0,1)$ |
+
+Tám trạng thái mà chỉ được bốn, trạng thái nào cũng có hai cách. Dây thứ ba chẳng giúp được gì, vì $(1,1,0)+(0,1,1)=(1,0,1)$: kéo chung hai dây kia là thay được dây này. Không cần thử cũng biết được điều đó. Mỗi dây làm đổi hai đèn, nên trước khi kéo số đèn sáng là số chẵn thì kéo xong vẫn là số chẵn. Mà 1 là số lẻ.
+
+![Hình 2. Dây của Oliver chỉ tới được bốn trong tám trạng thái, là những trạng thái có số đèn sáng chẵn. Con mèo muốn kéo bao lâu cũng vậy.](figs/02-vi.svg)
+
+Với số thông thường, ba bộ số ấy lại là một cơ sở. Khi đó $(1,0,0)$ bằng một nửa của $(1,1,0)-(0,1,1)+(1,0,1)$, và hai đèn kia cũng làm như vậy, chỉ đổi dấu trừ sang bộ số khác. Nhưng trên đồng hồ hai giờ không có một nửa, vì $2=0$. Lại là trường quyết định.
+
+::: {.verse}
+**Ba sợi dây**
+
+| Kéo dây thứ nhất, sáng hai.
+| Dây hai: đèn giữa nhường vai đèn ngoài.
+| Đếm xem: vẫn cứ là hai,
+| Chẳng hơn chẳng kém, kéo hoài vẫn nguyên.
+|
+| Kéo ba dây, kéo liên miên,
+| Muốn riêng một ngọn cháy lên, chẳng thành.
+| Dây nào cũng đổi hai anh,
+| Số đèn đang chẵn, loanh quanh chẵn đều.
 :::
 
-Hai tờ khai treo cạnh nhau trên cùng một cái đinh. Người coi kho thứ nhất viết chữ nhỏ và thẳng, chữ nào biết chỗ chữ ấy. Người thứ hai ấn bút rất mạnh, đến cuối thì để rơi một giọt mực, rồi vẽ khung quanh giọt mực, để không ai tưởng nó thuộc về câu trả lời.
+## Ba, sao không phải hai hay bốn?
 
-*Hàng đầu: 100, 010, 001. Vậy là ba.*
+Alice mắc dây khác: dây một vào đèn 1, dây hai vào đèn 1 và 2, dây ba vào cả ba đèn. Bây giờ muốn riêng đèn 2 sáng thì kéo dây một và dây hai, muốn riêng đèn 3 sáng thì kéo dây hai và dây ba. Đèn nào cũng thắp riêng được, và khi ấy mọi trạng thái khác cũng làm được.
 
-*Hàng đầu: 110, 101, 011, 111. Vậy là bốn.*
+![Hình 3. Dây của Alice, (1, 0, 0), (1, 1, 0) và (1, 1, 1), tới được đủ tám trạng thái, mỗi trạng thái chỉ có một cách.](figs/03-vi.svg)
 
-"Ai trong hai người được dầu ạ?" Alice hỏi.
+Cô tự hỏi nếu khéo tay thì hai dây có đủ không. Không: hai dây thì có $2\cdot2=4$ cách kéo, nhiều nhất được 4 trạng thái. Còn bốn dây? Có 16 cách kéo mà chỉ có 8 trạng thái, nên có trạng thái ra theo hai cách, và các dây không độc lập tuyến tính. Lý do là đếm những lựa chọn tự do. Một trạng thái gồm ba lựa chọn: mỗi ngọn trong ba ngọn đèn sáng hay tối. Nếu $k$ sợi dây là một cơ sở thì mỗi trạng thái có đúng một cách kéo, mà một cách kéo gồm $k$ lựa chọn: mỗi dây kéo hay không kéo. Vậy có bao nhiêu cách kéo thì có bấy nhiêu trạng thái:
 
-"Cả hai," Forsolk nói. "Hai năm khác nhau. Người chở dầu đọc xong thì không nói gì. Bác ấy chỉ nhìn mình lâu hơn một chút."
+$$2^k=8,\qquad k=3.$$
 
-Trên kệ có tám cái bảng, bảng nào cũng có ba công tắc xếp thành hàng. Công tắc thì hoặc bật hoặc tắt, nên có bao nhiêu kiểu bật tắt thì có đúng bấy nhiêu bảng. Người ta đọc từ trái sang phải, số một là bật, số không là tắt. Sau lưng mỗi bảng có những cái chốt. Đem ấn một bảng lên một bảng khác thì công tắc nào đang bật ở bảng này sẽ gạt công tắc cùng chỗ ở bảng kia. Vậy bật với bật thành tắt. Bảng 000 chẳng có chốt nào. Ấn nó lên cái gì cũng được, và đó là thứ duy nhất trong kho chưa bao giờ gây chuyện.
+Ai mắc dây ở lối đi này thì cứ mắc tùy ý. Nhưng nếu các dây là một cơ sở thì phải có ba dây. *Đây* chính là con số trên cửa: số phần tử của một cơ sở, cơ sở nào cũng như nhau. Ngọn đèn thứ tư bắt chước đèn 1 không thêm lựa chọn nào, nên con số vẫn là 3. Người ta gọi đó là **số chiều** của không gian, viết là $\dim V$.
 
-"Người thứ nhất thì dễ rồi," Oliver nói. "Mỗi công tắc ông ấy có một bảng. Muốn có 101 thì cháu bắt đầu từ bảng trống, ấn bảng đầu với bảng cuối lên."
+Trên trường số hữu tỉ thì không đếm như vậy được, vì trừ $\{\mathbf 0\}$ ra, kệ nào cũng có vô hạn thứ. Ở đó ta thế lọ này vào chỗ lọ kia. Giả sử một họ gồm $n$ lọ cũ với tới tất cả, và có người mang đến những lọ mới độc lập tuyến tính. Hãy pha lọ mới đầu tiên từ các lọ cũ. Trong đó có một lọ cũ góp một lượng khác 0. Chia cho lượng này, ta pha được chính lọ cũ ấy từ lọ mới và các lọ cũ còn lại. Vậy lọ cũ đó được về nghỉ, lọ mới thế chỗ, mà vẫn với tới tất cả.
 
-"Còn người thứ hai?"
+![Hình 4. Mỗi lọ mới cho một lọ cũ về nghỉ, và sau mỗi lần thế, hàng lọ vẫn với tới tất cả.](figs/04-vi.svg)
 
-Việc này lâu hơn một chút. Cậu ấn 011 rồi 111 lên bảng trống, và đây rồi: 100. Cũng theo cách ấy cậu tìm ra 010 và 001. "Ông này cũng làm được tất cả," cậu nói. "Chỉ là đi đường vòng. Thế thì tùy sở thích thôi. Có người thích hàng đầu đông một chút."
+Cứ thế mà làm tiếp. Hãy pha lọ mới tiếp theo từ hàng lọ đang có. Chỉ dùng các lọ mới khác thì không pha được, nên trong cách pha phải có mặt ít nhất một lọ cũ, và lọ cũ ấy được về nghỉ. Mỗi lọ mới đến thì một lọ cũ đi. Vậy số lọ mới không nhiều hơn số lọ cũ. Nếu cả hai họ đều là cơ sở thì nói ngược lại cũng đúng, và hai số bằng nhau. Ta chỉ dùng mỗi phép chia cho một số khác 0, nên trên trường nào cũng làm được.
 
-"Ông ấy là người cẩn thận," Forsolk nói. "Đi đâu ông ấy cũng mang dư một cái."
+Còn sau cánh cửa ghi "vô tận"? Ở đó hai cơ sở bất kỳ của một không gian cũng có cùng số phần tử, theo nghĩa của tập F1: có một song ánh ghép từng phần tử của cơ sở này với từng phần tử của cơ sở kia. Ở đây ta tạm tin điều ấy. Nhưng "vô tận" có nhiều cỡ. Các lọ cho kệ công thức thì đánh số 1, 2, 3 và cứ thế được. Các lọ cho kệ dãy số vô tận thì không, như truyện 1.3 đã chỉ ra khi lượng là số hữu tỉ. Ông Forsolk thở dài, rồi viết thêm dưới chữ trên cửa: *có một kệ còn vô tận hơn*.
 
-![Hình 1. Tám cái bảng. Màu vàng là bật. Nếu ấn 110 lên 101 thì công tắc thứ nhất bật rồi lại tắt, và còn lại 011.](figs/5-panels.svg)
+| Kệ | Một cơ sở | Số chiều |
+|---|---|---|
+| Trạng thái của ba ngọn đèn | $(1,0,0),(1,1,0),(1,1,1)$ | 3 |
+| Trạng thái của Số Tám | một mặt số chỉ 1, các mặt khác chỉ 0 | 8 |
+| Công thức có lũy thừa tới $x^3$ | $1,x,x^2,x^3$ | 4 |
+| Mọi công thức | $1,x,x^2,\dots$ | vô tận, các lọ đánh số được |
+| Mọi dãy số hữu tỉ vô tận | có tồn tại, chưa ai viết ra | vô tận, các lọ không đánh số được |
 
-## Mười sáu đơn hàng
+## Một không gian vẽ vừa tấm thẻ
 
-Alice vẫn nhớ câu hỏi thứ ba. *Những lọ nào đứng ở hàng đầu, sao cho đơn hàng nào cũng chỉ có đúng một cách lấy?*
+Không gian có 8 điểm thì nhỏ đến mức vẽ được hết ra giấy. Một đường thẳng qua $\mathbf 0$ ở đây trông thế nào? Các bội của $v$ là $0v$ và $1v$, thế là hết. Vậy một đường thẳng gồm $\mathbf 0$ và đúng một điểm khác, và có 7 đường thẳng. Một mặt phẳng tạo bởi hai điểm khác nhau $u$ và $v$, đều khác $\mathbf 0$. Mặt phẳng ấy gồm bốn điểm $\mathbf 0$, $u$, $v$ và $u+v$.
 
-"Ở chỗ ông ấy, muốn có 101 thì lấy luôn 101," cô nói chậm rãi. "Nhưng cũng có thể lấy 110 và 011. Thế là hai cách."
+Có bao nhiêu mặt phẳng? Với $u$ có 7 cách chọn, rồi với $v$ có 6 cách. Nhưng mỗi mặt phẳng đã bị đếm nhiều lần, vì trong ba điểm khác $\mathbf 0$ của mặt phẳng có $3\cdot2=6$ cách chọn như vậy. Do đó có $42:6=7$ mặt phẳng. Bảy đường thẳng và bảy mặt phẳng! Muốn vẽ, ta bỏ $\mathbf 0$ đi, chấm một chấm cho mỗi đường thẳng, kẻ một nét cho mỗi mặt phẳng.
 
-"Tại ông ấy chọn dở," Oliver nói. "Để anh chọn cho ông ấy bốn cái hay hơn."
+![Hình 5. Bảy trạng thái khác 000. Ba chấm nằm trên một nét khi tổng của chúng là 000. Nét thứ bảy là vòng tròn. Các dây 110, 011 và 101 của Oliver nằm trên vòng tròn.](figs/05-vi.svg)
 
-Suốt mười lăm phút chỉ nghe tiếng chốt lách cách. Cậu thử với 100, 010, 001 và 111. Cậu thử với bốn cái cậu thích, rồi với bốn cái cậu không thích. Và lần nào cũng vậy, kiểu bật tắt nào cũng có đúng hai cách, không bao giờ một, không bao giờ ba. Cậu nhìn xuống gầm kệ, nhưng dưới ấy không có ai.
+Giờ thì nhìn qua là biết ba sợi dây nào làm thành cơ sở: ba chấm **không** cùng nằm trên một nét. Bởi trên đồng hồ này, mỗi dây chỉ có kéo hoặc không kéo. Một dây thì không cho $\mathbf 0$, hai dây khác nhau cũng không triệt tiêu nhau. Vậy ba dây khác nhau chỉ cho $\mathbf 0$ khi kéo cả ba và tổng là 000, mà khi ấy ba chấm nằm trên một nét. Chọn ba chấm trong bảy chấm thì có 35 cách, trong đó 7 cách là các nét, nên còn 28 bộ dây tốt. Oliver đã vớ đúng một trong bảy bộ dây hỏng.
 
-"Bị phù phép rồi," cậu nói.
+Bức vẽ này còn là một trò chơi thẻ bài. Mỗi chấm ứng với một hình, mỗi nét làm thành một thẻ, và trên thẻ vẽ ba hình của ba chấm thuộc nét ấy. Khi ấy hai thẻ bất kỳ có chung đúng một hình.
 
-"Hay chỉ là chật quá," Alice nói. Cô đã lấy một tờ giấy. "Anh quên chuyện trên bảng vẽ gì đi. Trước mặt anh có bốn cái bảng, với mỗi cái anh nói lấy hay không lấy. Thế là một đơn hàng. Có bao nhiêu đơn hàng?"
+![Hình 6. Hình của bảy chấm, và bảy nét vẽ thành bảy thẻ. Lấy hai thẻ bất kỳ: có một hình nằm trên cả hai thẻ, và chỉ một hình.](figs/06-vi.svg)
 
-"Hai nhân hai nhân hai nhân hai. Mười sáu."
+Lý do nằm ở số chiều. Trong không gian ba chiều, hai mặt phẳng khác nhau cắt nhau theo một không gian con có số chiều $2+2-3=1$, tức là một đường thẳng, mà mỗi đường thẳng ở đây là một chấm. (Quy tắc với số 2, số 2 và số 3 ấy có từ tập A1, và chứng minh ở đó đúng trên mọi trường.)
 
-"Còn có bao nhiêu kiểu bật tắt?"
+## Con đường đã đi
 
-Oliver nhìn lên kệ. "Tám."
+![Hình 7. Con đường của truyện này. Con số trên cửa không phụ thuộc vào việc ai đã mắc dây.](figs/07-vi.svg)
 
-"Mười sáu đơn hàng mà chỉ ra được tám thứ. Chúng phải ở chung thôi. Anh lấy bốn cái nào cũng thế! Với hai bảng thì có bốn đơn, quá ít cho tám kiểu. Với ba bảng thì có tám đơn. Tám cho tám. Chỉ có mỗi con số ấy là vừa." Cô đặt bút chì xuống. "Chuyện này không do người coi kho quyết. Ông ấy muốn bày *cái gì* lên hàng đầu cũng được. Nhưng bày *mấy cái* thì chẳng ai hỏi ông ấy."
+::: {.verse}
+**Con số trên cửa**
 
-![Hình 2. Mỗi bảng ở hàng đầu làm số đơn hàng tăng gấp đôi. Hai thì thiếu, bốn thì thừa, chỉ với ba thì mỗi kiểu bật tắt nhận đúng một đơn.](figs/5-orders.svg)
+| Lọ bạn chọn một kiểu,
+| Lọ tôi chọn một đằng.
+| Đem hai bên ra đếm,
+| Số lọ vẫn ngang bằng.
+|
+| Chẳng lọ nào ghi số,
+| Ngoài cửa mới đề ra:
+| Mấy lọ thành cơ sở,
+| Ai chọn cũng là ba.
+:::
 
-Yên lặng một lúc, rồi Alice làm một việc lạ. Cô lật tờ khai lại. Mặt sau có một bài thơ. Cô đã thấy nó từ hôm thứ Hai và tưởng là quảng cáo.
-
-"*Đổi hết lọ, ta vẫn nguyên,*" cô đọc. "*Bớt đi một lọ, khách liền về không.* Nó đây rồi! Bác ấy hỏi cái này. Nó là con số ấy!"
-
-"Rồi sao nữa?" Oliver hỏi.
-
-"*Người trên đếm nửa là xong, mà không nói dối.*" Cô nhíu mày. "Sao lại thế được. Mình vừa thấy là không đếm khác đi được mà."
-
-"Mai ông ấy xuống," Forsolk nói, bằng giọng của người nhắc đến nha sĩ.
-
-## Bộ ba đẹp mã
-
-"Vậy là ba," Oliver nói. "Nhưng ba cái *nào* thì tùy anh. Chính em nói đấy nhé." Cậu lấy 110, 101 và 011 trên kệ xuống. "Mấy cái này. Cái nào cũng có hai công tắc bật. Đứng cạnh nhau trông hợp ghê."
-
-Trước khi đọc tiếp, bạn nghĩ sao? Số lượng thì đúng rồi. Có phải lấy ba cái nào trong bảy cái để bày lên hàng đầu cũng được không?
-
-Cậu ấn. Cậu được 110, 101 và 011, những cái cậu đã có. Cậu được 000. Cậu ấn chúng lên nhau theo đủ mọi thứ tự, và lại được 110.
-
-"100 đâu rồi?" cậu hỏi. "Hôm qua thì anh có danh sách mà không viết ra được. Hôm nay viết ra được thì nó lại không chạy."
-
-"Anh ấn hai cái đầu lên nhau xem," Alice nói.
-
-Cậu làm theo, và ra đúng cái thứ ba. Cậu xoay nó trong tay như thể nó vừa lừa cậu. "Đồ thừa," cậu nói. "Nó ở trong đó suốt từ nãy. Anh có ba cái đâu, anh có hai cái với một ông khách." Rồi cậu thấy tò mò, mà với Oliver thì chuyện ấy chỉ lâu bằng người khác hắt hơi. "Có bao nhiêu bộ ba hỏng như thế này nhỉ?"
-
-Hai anh em bắt tay vào việc, mỗi người một kiểu. Oliver đi tìm từng bộ một rồi ghi lại. Alice thì không muốn đi tìm. Cô muốn biết cậu sẽ tìm được mấy bộ.
-
-"Cái thứ nhất thì có bảy cái để chọn," cô nói. "Cái thứ hai có sáu. Rồi thì hết quyền chọn, vì cái thứ ba là cái do hai cái kia làm ra. Bảy nhân sáu là bốn mươi hai. Nhưng bộ ba hỏng nào cũng bị đếm nhiều lần, vì có thể lấy nó theo thứ tự khác. Cái đầu có ba cách, cái sau hai cách, thế là sáu lần. Bốn mươi hai chia sáu."
-
-"Bảy," Oliver nói đúng lúc ấy, và đặt bút chì xuống. "Anh có bảy bộ. Anh không tìm nữa đâu."
-
-Giáo sư nãy giờ nhắm mắt ngồi nghe, chẳng giống ông mọi ngày chút nào. Bây giờ ông xin viên phấn. Ông vẽ xuống sàn một hình tam giác, ba đường thẳng đi qua giữa và một vòng tròn, rồi ở mỗi chỗ các đường gặp nhau ông đặt một cái bảng. Bảy chỗ. "Đây là các bộ ba hỏng của các cháu," ông nói. "Mỗi bộ nằm trên một đường thẳng. Có một đường thẳng bị tròn, nhưng nó không lấy thế làm xấu hổ."
-
-Alice đi quanh hình vẽ. Cô đặt ngón tay lên hai bảng nào thì bao giờ cũng có một đường đi qua cả hai, và trên đường ấy bao giờ cũng có cái thứ ba. "Hai bảng nào cũng có một đường chung," cô nói. "Mà hai đường nào cũng có một bảng chung."
-
-"Trong một mặt phẳng tử tế thì phải có đường song song chứ ạ," Oliver nói.
-
-"Ở đây thì không," giáo sư Abel vui vẻ nói. "Không đủ chỗ cho chúng."
-
-![Hình 3. Hình vẽ của giáo sư. Bảy bảng và bảy đường thẳng, trong đó có một đường là vòng tròn. Ba bảng nằm trên cùng một đường là một bộ ba hỏng. Mọi bộ ba khác đều được đứng ở hàng đầu.](figs/5-plane.svg)
-
-"Thế 000 ở đâu ạ?" Alice hỏi.
-
-"Ở trên tất cả các đường," giáo sư nói. "Vì thế ông không vẽ được. Cháu lấy một bộ ba hỏng rồi thêm cái bảng hiền lành ấy vào. Thế là có bốn bảng, và cháu ấn cái nào lên cái nào thì cũng vẫn ở trong bốn cái ấy. Một thế giới nhỏ trong thế giới, hàng đầu có hai cái. Nếu rộng chỗ hơn thì người ta gọi nó là mặt phẳng qua số không."
-
-"Thế một bảng thôi, cùng với bảng hiền lành?" Oliver hỏi. "Ấn nó lên chính nó thì chẳng còn gì. Cũng là một thế giới nhỏ, hàng đầu có một cái."
-
-"Một đường thẳng qua số không."
-
-"Mà có *hai* điểm thôi ạ."
-
-"Đường thẳng này hơi ngắn," giáo sư thừa nhận. "Ở dưới này phải tiết kiệm."
-
-Vậy là có bảy đường thẳng qua số không và bảy mặt phẳng. Trong ba mươi lăm cách lấy ba bảng có bảy cách hỏng và hai mươi tám cách tốt. Forsolk viết vào cột thứ ba: *100, 010, 001, hoặc tùy thích, miễn đừng thẳng hàng*. Vào cột thứ tư bác viết số ba. Bác gỡ tờ khai thứ hai khỏi đinh, gấp đôi lại rồi cất vào trong mũ. "Ông ấy là người cẩn thận," bác nhắc lại. "Nhưng thứ *này* thì không mang dư được."
-
-## Vì sao chưa ai tìm thấy Số Bảy
-
-Trên tờ khai còn một dòng nữa. Ở đầu dòng, ông bác của Forsolk đã viết *Số Tám*, rồi sau đó không viết gì.
-
-Ăn tối xong họ đi sang đó. Dunmirra đã ở bên cỗ máy, với ngọn đèn. Tám cái kim đứng y như mọi khi.
-
-"Muốn nói nó đang đứng thế nào thì phải ghi lại những gì ạ?" Alice hỏi. "Sao cho người khác đặt lại được đúng y như thế ấy ạ."
-
-"Các mặt số," Dunmirra nói. "Đến phần trăm."
-
-"Thế là tám con số. Và hàng đầu sẽ có tám thế đứng. Một thế có mặt số đầu chỉ số một, còn lại chỉ số không. Rồi một thế cho mặt số thứ hai, cứ vậy. Từ tám thế ấy thì làm ra được mọi thế." Alice cắn bút chì. "Nhưng biết đâu cháu lại là người coi kho thứ hai. Biết đâu có người khôn hơn, chỉ cần bảy."
-
-"Thì em đếm đơn hàng đi," Oliver nói.
-
-"Không đếm được. Kim đứng ở đâu cũng được. Có vô tận thế đứng, mà với bảy cái ở hàng đầu thì cũng có vô tận đơn hàng. Vô tận với vô tận. Chẳng nói lên điều gì cả."
-
-Nước nhỏ giọt vào bình. Euclid nằm dưới mặt số thứ tư, tối nào nó cũng nằm đó, và chưa ai hỏi nó vì sao.
-
-"Mấy chiếc chìa," rồi Alice nói. "Hồi hè ấy! *Mỗi chiếc mới cần một chiếc cũ để đẩy.* Được, cứ để người khôn kia đến, mang theo bảy thế đứng mà từ đó làm ra được mọi thứ. Bây giờ em đưa các thế của em vào. Thế chỉ có mặt số thứ nhất. Nó làm được từ bảy cái kia, nên trong bảy cái phải có một cái góp phần. Cái ấy đi ra, cái của em đi vào, và vẫn làm được mọi thứ. Rồi đến mặt số thứ hai. Lại một cái cũ đi ra. Cái của em thì không thể bị đẩy ra, vì chỉ với mặt số thứ nhất thì không bao giờ làm ra được mặt số thứ hai."
-
-"Và sau bảy lần thì mấy cái cũ đi hết," Oliver nói. "Còn lại bảy cái của em. Mặt số thứ nhất đến mặt số thứ bảy."
-
-"Mà bảy cái ấy phải làm ra được *mọi thứ*. Thế thì bảo chúng quay mặt số thứ tám đi."
-
-Tất cả nhìn sang phải, nơi mặt số thứ tám nằm trong bóng tối. Nó không nhúc nhích.
-
-"Vậy bảy là không đủ," Alice nói. "Với ai cũng không đủ."
-
-"Tám," Oliver nói. "Cần tám." Rồi cậu nói lại lần nữa, giọng khác hẳn. "*Tám!* Bà Dunmirra ơi, bà tìm Số Bảy ở những đâu ạ?"
-
-"Khắp nơi," Dunmirra nói. "Còn vì Số Ba thì tôi cho mở cả đường hầm phía bắc. Mất hai mùa đông."
-
-"Không có Số Ba đâu ạ. Chưa bao giờ có. Nó tên là Tám không phải vì nó đứng sau số bảy. Nó tên là Tám vì nó *là* tám! Là con số viết ở đầu kệ ấy ạ!"
-
-Dunmirra mở mắt ra. Bà nhìn cỗ máy rất lâu, như người ta nhìn một người đã làm việc cùng mình bao nhiêu năm mà đến giờ mới biết tên người ấy nghĩa là gì. Rồi bà ngồi xuống bậc thềm, và chưa ai từng thấy bà ngồi bao giờ.
-
-"Hai mùa đông," bà nói.
-
-![Hình 4. Tối thứ Sáu bên Số Tám. Nó đứng y như hôm qua. Nhưng bây giờ người ta đã hiểu một chữ trong tên nó.](figs/5-name.svg)
-
-Alice xin Forsolk một tấm thẻ trắng. Cô viết *Số Tám* lên đầu thẻ. Bên dưới, bằng nét chữ đẹp nhất của mình, cô viết: *Cần tám con số, và bảy thì không đủ.*
-
-Trên thẻ còn rất nhiều chỗ trống.
+Rốt cuộc Oliver cũng được ngồi đọc báo dưới đèn 1, nhờ dây của Alice. Con mèo kéo sợi dây thứ ba, thế là cậu đọc tiếp dưới đèn 2 và đèn 3. Cách đó một cánh cửa có tiếng gì ù ù. Sau cửa là những cỗ máy xếp trên kệ, nhưng tấm biển trên cửa để trống. Ông Forsolk không biết phải ghi số nào. Ông còn chẳng dám chắc máy móc mà cũng đem cộng với nhau được.
 
 ## Bí mật toán học
 
-Nếu một không gian có một cơ sở gồm $n$ vector thì cơ sở nào của nó cũng có $n$ vector. Con số ấy gọi là **số chiều** của không gian, và người ta viết $\dim V = n$. Nó thuộc về không gian, không thuộc về người chọn cơ sở.
+> Cho $V$ là không gian vector trên trường $F$.
+>
+> **Bổ đề thế:** nếu $v_1,\dots,v_n$ sinh ra $V$ và $w_1,\dots,w_m$ độc lập tuyến tính thì $m\le n$.
+>
+> **Định lý.** Hai cơ sở bất kỳ của $V$ có số phần tử bằng nhau. Với các cơ sở vô hạn, điều này nghĩa là có một song ánh giữa chúng.
+>
+> **Số chiều:** số phần tử của một cơ sở, viết là $\dim V$, hoặc $\dim_F V$ khi muốn nêu rõ trường. Nếu không có cơ sở hữu hạn, $V$ gọi là không gian vô hạn chiều.
+>
+> **Trường hữu hạn:** nếu $F$ có $q$ phần tử và $\dim V=n$ thì $V$ có $q^n$ phần tử. Khi ấy $V$ có $\dfrac{q^n-1}{q-1}$ không gian con một chiều.
+>
+> **Ví dụ:** $\mathbb F_2^3$ có 8 phần tử, 7 đường thẳng qua $\mathbf 0$ và 7 mặt phẳng qua $\mathbf 0$.
 
-Nếu đếm bằng $\mathbb{F}_2$ thì chỉ cần đếm là thấy. Từ $k$ vector ở hàng đầu làm ra được $2^k$ tổng. Muốn mỗi vector trong 8 vector của $\mathbb{F}_2^3$ xuất hiện đúng một lần thì $2^k = 8$, tức là $k = 3$. Với đồng hồ $q$ giờ, $q$ là số nguyên tố, thì cũng thế, chỉ thay bằng $q^k$.
+Cách đọc các ký hiệu: chữ $F$ nhỏ trong $\dim_F V$ cho biết được dùng những số nào làm lượng, và điều đó quan trọng. $\mathbb F_2^3$ là tập các bộ ba số trên đồng hồ hai giờ. Không gian $\{\mathbf 0\}$ có cơ sở là họ rỗng, và số chiều của không gian này là 0.
 
-Nếu có vô tận con số thì cách ấy không giúp được gì. Khi đó người ta dùng phép thay thế mà Alice đã nhớ ra. Mỗi vector độc lập đi vào thì đẩy một vector cũ đi ra, nên số vector độc lập không bao giờ nhiều hơn số vector đủ để làm ra mọi thứ. So hai cơ sở với nhau theo cách ấy, một lần chiều này, một lần chiều kia, thì thấy chúng có cùng số vector.
+## Sổ tay của Alice
 
-Ba vector của $\mathbb{F}_2^3$ là một cơ sở nếu chúng khác không, khác nhau, và không cùng nằm trong một mặt phẳng qua số không. Có
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đèn và dây | Kéo hai lần là không kéo | Tính trong $\mathbb F_2^3$ bằng hai bàn tay |
+| Bổ đề thế | Một lọ vào, một lọ ra | So hai họ trên trường nào cũng được |
+| Số chiều | Con số trên cửa | Cần bao nhiêu lượng để ghi một vector, chọn cơ sở nào cũng vậy |
+| $q^n$ | 8 trạng thái của ba ngọn đèn | Đếm số điểm của không gian trên trường hữu hạn |
+| Bảy chấm, bảy nét | Những thẻ bài có chung một hình | Nhìn một lần thấy cả $\mathbb F_2^3$ |
 
-$$\frac{7 \cdot 6}{3 \cdot 2} = 7$$
+## Thử nghĩ xem
 
-mặt phẳng như thế, và cũng có bấy nhiêu đường thẳng. Còn số bộ ba tốt là $\frac{7 \cdot 6 \cdot 4}{3 \cdot 2 \cdot 1} = 28$, vì sau hai vector thì 4 trong số 8 vector không dùng được nữa.
+1. Bốn ngọn đèn treo thành hàng, và mỗi dây trong bốn dây làm đổi hai đèn: 1 và 2, 2 và 3, 3 và 4, 4 và 1. Tới được bao nhiêu trạng thái?
+2. Trong $\mathbb F_2^4$ có bao nhiêu đường thẳng và bao nhiêu mặt phẳng qua $\mathbf 0$?
+3. Một mặt phẳng trong $\mathbb F_5^3$ có bao nhiêu điểm, và chứa bao nhiêu đường thẳng qua $\mathbf 0$?
 
-::: verse
-| Bày cái này, đổi cái kia,
-| Chủ nhật xáo hết đem chia lại hàng.
-| Riêng bao nhiêu chỗ đứng ngang
-| thì từ lâu đã rõ ràng, khỏi thưa.
-
-*Ở mặt sau tờ khai thứ hai, chữ rất nhỏ. Forsolk bảo bài này có sẵn từ trước.*
+::: {.answers}
+**Lời giải.** 1. Tổng của cả bốn dây là $(0,0,0,0)$, nên bỏ dây thứ tư đi cũng được. Ba dây đầu độc lập tuyến tính, vì chỉ dây một có đèn 1, và bỏ dây một ra thì chỉ dây hai có đèn 2. Vậy có $2^3=8$ trạng thái, là những trạng thái có số đèn sáng chẵn. 2. Có $2^4-1=15$ đường thẳng. Với mặt phẳng, ta lại đếm cặp: có $15\cdot14$ cách chọn $u$ và $v$, mỗi mặt phẳng ứng với 6 cách, nên $210:6=35$. 3. Mặt phẳng có $5^2=25$ điểm. Trong 24 điểm khác $\mathbf 0$, mỗi đường thẳng chứa 4 điểm, nên có 6 đường thẳng.
 :::
 
-## Thử tại nhà: bảy tấm thẻ cho người tinh mắt
+## Ghi chú lịch sử
 
-Bạn hãy cắt bảy tấm thẻ và chọn bảy hình nhỏ, chẳng hạn 1 mặt trời, 2 con cá, 3 chìa khóa, 4 chiếc giày, 5 quả lê, 6 cái chuông, 7 con mèo. Mỗi thẻ vẽ ba hình, theo thứ tự này: 123, 145, 167, 246, 257, 347, 356. Lật hai thẻ lên. Ai gọi được tên hình có trên cả hai thẻ trước thì được lấy chúng. Bao giờ cũng có một hình, không bao giờ có hai. Bạn tìm lý do trong hình vẽ có bảy đường thẳng nhé: thẻ là đường, còn hình là bảng công tắc.
+**Những điểm làm bằng gì cũng được.** Bức vẽ bảy chấm được gọi là mặt phẳng Fano. Năm 1892, Gino Fano nghiên cứu những hình học chỉ có hữu hạn điểm. Mở đầu bài báo, ông viết rằng ông xét "một tập hợp tùy ý gồm những thứ có bản chất tùy ý", và gọi chúng là điểm cho gọn, chứ tên gọi chẳng liên quan gì tới bản chất. Trong hình học như thế, một điểm có thể là một chấm, một sợi dây hay một hình trên thẻ bài. Về sau Felix Klein mời ông sang Göttingen làm việc, và ông đã từ chối.
 
-Bây giờ hãy thử làm tấm thẻ thứ tám với ba trong bảy hình ấy, sao cho trò chơi vẫn chạy. Bạn đi được đến đâu?
+**Mười lăm cô nữ sinh.** Năm 1850, mục sư Thomas Kirkman ra một câu đố trên tờ "Lady's and Gentleman's Diary". Mười lăm cô nữ sinh đi dạo trong bảy ngày, mỗi hàng ba người, sao cho không hai cô nào đi cùng hàng quá một lần. Không gian $\mathbb F_2^4$ ở câu hỏi thứ hai giúp được ta: ở đó có 15 điểm khác $\mathbf 0$, và mỗi mặt phẳng trong 35 mặt phẳng là một hàng ba người. Chỉ còn phải chia 35 hàng cho 7 ngày, mỗi ngày năm hàng, và việc này làm được.
 
-::: {.play #three-stamps}
-![](figs/play-still.svg)
-
-**Hàng đầu có gì?** Hãy chạm vào những bảng bạn muốn bày lên hàng đầu, và xem từ đó làm ra được những kiểu nào trong tám kiểu bật tắt. Có năm việc, trong đó có hai việc không làm được. Nếu bạn cho là gặp phải việc như thế thì cứ nói ra. *Trên giấy: vẽ hình có bảy đường thẳng rồi đặt đồng xu lên.*
-:::
-
-## Câu đố
-
-1. Một cái bảng có bốn công tắc. Có bao nhiêu kiểu bật tắt, hàng đầu có mấy bảng, và có bao nhiêu đường thẳng qua số không?
-2. Có người đếm một cái kệ dùng đồng hồ hai giờ, và thấy trên kệ có mười hai thứ khác nhau. Bạn nói gì với người ấy?
-3. Ở một loại bảng khác, công tắc nào cũng có ba nấc là không, một và hai, và nó đếm bằng đồng hồ ba giờ. Có ba công tắc. Có tất cả bao nhiêu kiểu? Bao nhiêu đường thẳng qua số không? Cẩn thận, ở đây một đường thẳng có nhiều điểm hơn.
-
-::: answers
-**1.** Có 16 kiểu, và hàng đầu có 4 bảng. Mỗi bảng trong 15 bảng khác không cùng với bảng hiền lành làm thành một đường thẳng riêng, nên có 15 đường. **2.** "Mời bạn đếm lại." Với *k* bảng ở hàng đầu thì có 2, 4, 8, 16, cứ thế, chứ không bao giờ có mười hai. Có lẽ còn thiếu vài thứ, hoặc có vài thứ không thuộc về kệ. **3.** Có 27 kiểu. Một đường thẳng có số không và hai điểm nữa. 26 chia 2 được 13 đường.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ở hai kệ, tờ khai ghi "vô tận", nghe như cùng một câu trả lời hai lần. Không phải vậy. Những lọ ở hàng đầu của kệ công thức thì đánh số được: thứ nhất, thứ hai, thứ ba. Còn những thanh sắt ở hàng đầu thì không đánh số được, làm cách nào cũng thế, như hôm qua ta đã thấy. Định lý vẫn đúng ở đây: hai cơ sở của cùng một không gian bao giờ cũng lớn bằng nhau, kể cả khi chúng vô tận. Nhưng khi ấy "lớn bằng nhau" nghĩa là ghép được chúng thành từng cặp, và phải chứng minh dài hơn. Tờ khai chỉ có một chữ cho cả hai, và chữ ấy hơi chật.
-
-## Trên bến tàu
-
-"Thế là hết kệ," Oliver nói và nằm dài ra ghế. "Bánh răng một, bảng công tắc ba, hai kệ vô tận. Với một số tám chưa có kệ. Trưa mai là mình có dầu."
-
-"Còn mấy cái tấm," Forsolk nói.
-
-"Tấm nào ạ?"
-
-"Tấm đồng ấy. Sau cái kệ cuối cùng vẫn còn. Hai hàng, ba cột." Bác nghĩ. "Hàng đầu chắc là năm cái. Hai với ba."
-
-Alice đã cởi một chiếc giày. Cô nhìn nó một lúc. Rồi cô xỏ lại vào chân.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Trò chơi thiếu hai lá bài**
-
-Trò chơi Dobble có 55 lá, mỗi lá 8 hình, và hai lá bất kỳ có đúng một hình chung. Chuyện của nó bắt đầu từ năm 1976. Khi ấy Jacques Cottereau nghĩ về một câu đố cũ, trong đó mười lăm nữ sinh đi dạo thành từng hàng ba người. Từ câu đố ấy ông làm ra một trò chơi có 31 lá, mỗi lá 6 con côn trùng. Năm 2008 Denis Blanchot tìm thấy mấy lá trong số đó và làm thành một trò chơi cho mọi người. Kiểu có 8 hình thì đủ chỗ cho 57 lá. Trong hộp có 55 lá. Bảy tấm thẻ mà bạn vừa cắt là cô em nhỏ của nó.
-
-*Nguồn: Asmodee, luật chơi Dobble, phần "A small bit of history of the creation of Dobble".*
-:::
-
-::: card
-**Lời của chính họ · Điểm là gì?**
-
-Hình vẽ có bảy điểm gọi là mặt phẳng Fano, theo tên Gino Fano, người thành Mantua, sống từ năm 1871 đến năm 1952. Mười hai tuổi ông bị gửi vào trường quân sự, nhưng ông lại muốn học lên đại học. Năm 1892, khi mới 21 tuổi, ông viết về hình học trong những không gian có số chiều tùy ý. Ở đó có câu: "Làm nền cho việc nghiên cứu, ta giả sử có một tập hợp tùy ý gồm những vật có bản chất tùy ý, những vật mà để cho gọn ta sẽ gọi là điểm, nhưng điều này hoàn toàn không phụ thuộc vào bản chất của chúng." Vậy thì một điểm cũng có thể là một cái bảng có ba công tắc.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Gino Fano", MacTutor, Đại học St Andrews.*
-:::
-
-::: links
-**Truyện sau:** 1.6, *Cả một kệ toàn cỗ máy*, ở đó Forsolk cộng còn Oliver đếm.
-
-**Quay lại:** A1 5.2, *Chiếc chìa ai cũng muốn giữ*, ở đó mỗi chiếc mới đẩy một chiếc cũ đi ra, và A1 5.4, *Một thế giới cần mấy chiếc chìa?*
-
-**Bưu thiếp từ ga D2** (Tổ hợp): *"Gửi cháu Oliver, bảy người khách, bảy cái bàn, mỗi bàn ba ghế. Hai người khách nào cũng gặp nhau đúng một lần. Chúng tôi xếp mất cả đêm. Cái bàn tròn là cái cuối cùng còn trống. Edmund & Sons, chi nhánh Phường Hội."*
-
-**Trong Math3 Handbook:** A2, mục 1.5, định lý `thm:fld-dimension-invariant`, các mệnh đề `prop:fld-r-over-q` và `prop:fld-count-subspaces`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Gino Fano" và "Thomas Penyngton Kirkman", MacTutor, University of St Andrews.*
