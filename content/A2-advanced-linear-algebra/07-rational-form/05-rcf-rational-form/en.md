@@ -5,7 +5,7 @@ quote: "The cake is burnt, but I still have the recipe. My guests say that it is
 by: "A host with eight hungry guests"
 ---
 
-"Gone to a wedding," said the pattern maker, and shut drawer fourteen again. Somebody in the foundry had borrowed the brass plate as a cake tray. That was on Saturday. Today was Tuesday, and the machine that needed the plate stood still. In the drawer lay a paper napkin with a silver edge. On the drawer the label was still there, in her neat hand: $x-2,\ \ x^2-4x+4$. Oliver was for searching the foundry. Alice read the label a second time.
+"Gone to a wedding," said the pattern maker, and pulled drawer fourteen open to show them. Somebody in the foundry had borrowed the brass plate as a cake tray. That was on Saturday. Today was Tuesday, and the machine that needed the plate stood still. In the drawer lay a paper napkin with a silver edge. On its front the label was still there, in her neat hand: $x-2,\ \ x^2-4x+4$. Oliver was for searching the foundry. Alice read the label a second time.
 
 If a plate is lost and only its label is left, can one build the machine again?
 
@@ -15,12 +15,12 @@ Since 7.4 there is a label on each drawer. It is the list of the invariant facto
 
 | On the label | What it says about the machine |
 |---|---|
-| Two entries | Two knocks are needed, and two are enough |
+| Two entries | One knock is not enough, two knocks are |
 | Degrees $1$ and $2$ | $1+2=3$ dials |
 | Last entry $x^2-4x+4$ | This recipe empties each parcel |
 | Product $(x-2)^3$ | The characteristic polynomial |
 
-A good deal, said Oliver, but not the nine numbers on the plate. Behind such a label a hundred different plates could stand, and how were they to guess the right one?
+A good deal, said Oliver, but not the nine numbers on the plate. A hundred different plates could have this label, and how were they to guess the right one?
 
 They do not have to guess it. They only need one plate with this label, if all plates with this label are the same machine. The first of these two things is quickly done.
 
@@ -68,13 +68,13 @@ There they are, the $-4$ and the $4$. For the block of size 1 she needed a knock
 
 ![Figure 3. The two knocks. One comes back to its own line at once, the other needs two dials.](figs/03-en.svg)
 
-Does the second knock have to be chosen with such care? Oliver tried $(0,1,1)$. The next beat gives $(1,2,2)$, so this knock also fills a plane. But two times the knock taken away from this beat leaves $(1,0,0)$, and that lies in the room of $v$ as well. The two planes cross in a line. In space, two planes through $\mathbf 0$ cannot do otherwise. One would count the line twice, and four dials for a machine with three dials are one too many. The second room must share only $\mathbf 0$ with the first one.
+Does the second knock have to be chosen with such care? Oliver tried $(0,1,1)$. The next beat gives $(1,2,2)$, so this knock also fills a plane. But $(1,2,2)-2\,(0,1,1)=(1,0,0)$, and that lies in the room of $v$ as well, since $(1,2,0)-2\,(0,1,0)=(1,0,0)$. The two planes cross in a line. One would count the line twice, and four dials for a machine with three dials are one too many. The second room must share only $\mathbf 0$ with the first one.
 
-![Figure 4. A good and a bad second knock. The room of w leaves the plane of v at once, the room of the bad knock shares a line with it.](figs/04-en.svg)
+![Figure 4. A good and a bad second knock. The room of w leaves the plane of v at once. The room of the knock (0, 1, 1) shares the line of (1, 0, 0) with it.](figs/04-en.svg)
 
 ## Why it works each time
 
-That was one machine. For the others there is the slate from 7.3. The columns of $xI-A$ are orders that deliver nothing, and tidying makes other orders out of them for the same machine. When everything is tidy, each order speaks of a single knock. For the cake tray one reads:
+That was one machine. For the others there is the slate from 7.3. The columns of $xI-A$ give all orders that deliver nothing. Tidying changes the orders and the knocks, but no order is lost. When everything is tidy, each column speaks of a single knock. For the cake tray one reads:
 
 | On the diagonal | Read as an order | What is left of the knock |
 |---|---|---|
@@ -82,15 +82,25 @@ That was one machine. For the others there is the slate from 7.3. The columns of
 | $x-2$ | $x-2$ empties the second knock | A room with one dial |
 | $(x-2)^2$ | $(x-2)^2$ empties the third knock, and nothing shorter does | A room with two dials |
 
-There is no order left that ties two knocks together. So the rooms stand side by side and share only $\mathbf 0$, and in each room the beats of its knock are the dials. On these dials the block is the companion matrix. So each machine has a rational form, over each field.
+Can an arrow lie in the room of knock 2 and in the room of knock 3? Then a recipe $p$ for knock 2 and a recipe $q$ for knock 3 deliver the same. So the order $p$ for knock 2 and $-q$ for knock 3 delivers nothing. But all such orders are put together from the tidy columns. So $p$ is a multiple of $x-2$, and $p$ by itself already delivers nothing. The arrow is $\mathbf 0$.
 
-And it has only one. If one tidies $xI-R$ for a plate of such blocks, the entries of its list come out again. Another list would be another label, and we saw in 7.4 that plates with different labels are different machines. With this the question on the back of Alice's slip has its answer. If two plates have the same list, both are the same machine as the same $R$, and so they are one machine. Equal lists open the door, different lists shut it.
+So the rooms share only $\mathbf 0$, and in each room the beats of its knock are the dials. On these dials the block is the companion matrix. So each machine has a rational form, over each field.
 
-The pattern maker needs no more than that. One drawer for each list, in each drawer one plate, and she may lend it to weddings.
+And it has only one. Tidy $xI-C$ for the block $C$ of size 2. Add $x$ times row 2 to row 1, and let the $-1$ clear the rest:
+
+$$\begin{pmatrix}x&4\\-1&x-4\end{pmatrix}\to\begin{pmatrix}0&x^2-4x+4\\-1&x-4\end{pmatrix}\to\begin{pmatrix}0&x^2-4x+4\\-1&0\end{pmatrix}$$
+
+What is left is $1$ and the recipe of the block. It is the same with larger blocks, so a plate of blocks has the list from which it was built. Another list is another label, and by 7.4 that is another machine.
+
+Now the question on the back of Alice's slip has its answer. If two plates have the same list, one builds the same $R$ for both. The first plate is one machine with $R$, the second one too, and so the two are one machine.
 
 ## Number Eight gets a drawer
 
-Number Eight is the large machine at the bottom of the Dark Works. It has eight dials, and one knows it only by its beats. From Chapter 5 its two recipes are known:
+Number Eight is the large machine at the bottom of the Dark Works. It has eight dials, and one beat makes of $(a_1,\dots,a_8)$ the arrow
+
+$$(a_2,\ a_3,\ 0,\ \ 0,\ \ -a_6,\ a_5,\ \ -a_8,\ a_7-a_8).$$
+
+Its two recipes are known from Chapter 5:
 
 $$m=x^3(x^2+1)(x^2+x+1),\qquad \chi=x\cdot m$$
 
@@ -107,17 +117,17 @@ Alice went down and knocked on dials 3, 5 and 7 together. Here are the knock and
 | 2 | $1,0,0$ | $0$ | $-1,0$ | $-1,-1$ |
 | 3 | $0,0,0$ | $0$ | $0,-1$ | $1,0$ |
 
-Up to the sixth beat the arrows are independent, and they span seven dimensions. The seventh beat is a mixture of the earlier ones. Dial 4 has slept through all of it. Oliver suggested knocking on all eight dials with all fingers. This does not help. The recipe $m$ empties each parcel, so for each knock the seventh beat at the latest is a mixture of the earlier ones, and its room has at most seven dimensions. A knock never reaches more dimensions than $m$ has degree.
+Up to the sixth beat the arrows are independent, and they span seven dimensions. The seventh beat is a mixture of the earlier ones. Dial 4 shows $0$ all the time. Oliver suggested knocking on all eight dials at once. This does not help. The recipe $m$ empties each parcel, so for each knock the seventh beat at the latest is a mixture of the earlier ones, and its room has at most seven dimensions. A knock never reaches more dimensions than $m$ has degree.
 
 ![Figure 6. How many dimensions the knock on dials 3, 5 and 7 has reached after each beat. With seven it is over.](figs/06-en.svg)
 
-This settles two things that we took on trust in 7.2 and 7.3. One knock wakes the whole machine exactly when the degree of $m$ is the number of dials. For then nothing is left for the entries before $m$, the list has one entry, the plate is a single companion matrix, and a knock on its first dial runs through all the others. Number Eight needs a second knock, and the one on dial 4 will do.
+This settles what we took on trust in 7.2 and 7.3. One knock wakes the whole machine exactly when the degree of $m$ is the number of dials. If it is smaller, no knock reaches all dials. If it is equal, nothing is left for the entries before $m$, and the list has one entry. Then the form is a single companion matrix, and a knock on its first dial runs through all the others. Number Eight needs a second knock, and the one on dial 4 will do.
 
 ## Why it is called rational
 
-Oliver had been waiting for the fractions. But there are fractions only if there were some before. "Rational" here means that one gets along with four tools: plus, minus, times and divided by. A root is never needed. For the stairs of Chapter 6 one had to know the numbers for which $m$ becomes $0$, and over the real numbers $x^2+1$ has none. The rational form does not ask for them. If the plate has fractions on it, so has the form, and if it has whole numbers, the form has whole numbers too.
+Oliver had been waiting for the fractions. "Rational" here means that one gets along with four tools: plus, minus, times and divided by. A root is never needed. For the stairs of Chapter 6 one had to know the numbers for which $m$ becomes $0$, and over the real numbers $x^2+1$ has none. The rational form does not ask for them. It is made from the numbers on the plate with the four tools. If these are fractions, nothing beyond fractions is ever needed.
 
-There is a price for that. From a block of size 7 one does not see at a glance what the machine does. And as in 7.3, the tidying is for exact numbers, not for measured ones.
+There is a price for that. From a block of size 7 one does not see at a glance what the machine does. And as in 7.3, the tidying is for exact numbers.
 
 ## The road so far
 
@@ -128,13 +138,13 @@ There is a price for that. From a block of size 7 one does not see at a glance w
 
 | Plus and minus, times, divide,
 | Four tools are in her case.
-| With these she puts each missing plate
-| Together in its place.
+| With these the label turns to plate
+| And goes back in its place.
 |
 | "And roots?" asked Oliver. "No roots.
-| I never dug for one.
-| I set the block, I count the dials,
-| And then the work is done."
+| I never needed one.
+| I set the blocks, I count the dials,
+| And then the plate is done."
 :::
 
 Number Eight now has a drawer of its own. In Chapter 6, however, we found stairs in it, one with three steps and one with a single step. The single step may be the block of size 1. But where in a block of size 7, in which one sees nothing but ones and a last column, are the three steps?
@@ -147,7 +157,7 @@ Number Eight now has a drawer of its own. In Chapter 6, however, we found stairs
 > 2. **Test.** Two $n\times n$ matrices over $F$ are similar exactly when they have the same invariant factors.
 > 3. **One knock.** For each vector $v$, the space spanned by $v,Av,A^2v,\dots$ has at most as many dimensions as $m_A$ has degree, and for some $v$ exactly so many. It is all of $F^n$ for some $v$ exactly when $m_A=\chi_A$, that is, when $s=1$.
 >
-> **Reason for 1.** Tidying $xI-A$ replaces the unit vectors by other generators $w_1,\dots,w_n$ and leaves one relation $p_i(A)\,w_i=\mathbf 0$ for each. If $p_i=1$, then $w_i=\mathbf 0$. If $p_i=d_j$, then $w_i,Aw_i,\dots$ up to the degree of $d_j$ are independent, and in this basis the block is $C(d_j)$.
+> **Reason for 1.** Tidying $xI-A$ replaces the unit vectors by other generators $w_1,\dots,w_n$ and leaves one relation $p_i(A)\,w_i=\mathbf 0$ for each. If $p_i=1$, then $w_i=\mathbf 0$. If $p_i=d_j$, then the first vectors of $w_i,Aw_i,A^2w_i,\dots$, as many as the degree of $d_j$, are independent, and in this basis the block is $C(d_j)$.
 
 How to read the signs: "a matrix of this shape" means blocks of companion matrices whose recipes divide one another in order. $C(p)$ has ones below the diagonal and the negative coefficients of $p$ in the last column, from the constant one downwards. The sign $p_i(A)\,w_i$ means the recipe $p_i$ applied to the knock $w_i$, with a beat for each $x$. In the tale $s=2$, $d_1=x-2$ and $d_2=x^2-4x+4$.
 
@@ -173,6 +183,6 @@ How to read the signs: "a matrix of this shape" means blocks of companion matric
 
 ## History notes
 
-**Forms without a matrix.** In 1878 Georg Frobenius wrote a paper on linear substitutions and bilinear forms. In it he proved results on what we now call canonical matrices, one chosen matrix for each class of matrices that belong together. He also defined the rank there. The word matrix does not occur in the paper. Frobenius seems not to have known Arthur Cayley's memoir on matrices from 1858. He learnt of it only in 1896, and from then on he used the word. For special cases he named two others who had been there before him, Weierstrass in 1868 and Kronecker in 1874. The drawers were there, and in each lay one plate. Only the word on the cupboard was missing.
+**Forms without a matrix.** In 1878 Georg Frobenius wrote a paper on linear substitutions and bilinear forms. In it he proved results on what we now call canonical matrices, one chosen matrix for each class of matrices that belong together. He also defined the rank there. The word matrix does not occur in the paper. Frobenius seems not to have known Arthur Cayley's memoir on matrices from 1858. He learnt of it only in 1896, and from then on he used the word. For special cases he named two others who had been there before him, Weierstrass in 1868 and Kronecker in 1874.
 
 *Source: MacTutor History of Mathematics, "Matrices and determinants".*

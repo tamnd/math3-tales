@@ -158,6 +158,12 @@ if __name__ == '__main__':
     assert all(r[3] == 0 for r in run) and [r[:3] for r in run[:4]] == [(0, 0, 1), (0, 1, 0), (1, 0, 0), (0, 0, 0)]
     assert [r[4:6] for r in run[:5]] == [(1, 0), (0, 1), (-1, 0), (0, -1), (1, 0)] and [r[6:] for r in run[:4]] == [(1, 0), (0, 1), (-1, -1), (1, 0)]
     assert run[7] == (0, 0, 0, 0, 0, -1, 0, 1) == tuple(-r3 - r4 - 2 * r5 - r6 for r3, r4, r5, r6 in zip(*run[3:7], strict=True))
+    q = (11, 12, 13, 14, 15, 16, 17, 18)
+    assert use(EIGHT, q) == (q[1], q[2], 0, 0, -q[5], q[4], -q[7], q[6] - q[7])
+    # tidying xI - C for the block of size 2: x times row 2 to row 1, then x - 4 times column 1 to column 2
+    top, low = ((0, 1), (4,)), ((-1,), (-4, 1))
+    top = tuple(padd(p, pmul((0, 1), r)) for p, r in zip(top, low, strict=True))
+    assert top == ((), DOUBLE) and padd(low[1], pmul((-4, 1), low[0])) == ()
     second = (0, 0, 0, 1, 0, 0, 0, 0)
     key = tuple(zip(second, *run[:7], strict=True))
     built = blocks(companion((0, 1)), companion(EIGHT_M))
