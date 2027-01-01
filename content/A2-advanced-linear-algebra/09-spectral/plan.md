@@ -4,7 +4,7 @@ A2, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. T
 
 ## The facts of the story
 
-- The turner has a square, a tool with two arms at a right angle. It hangs on a nail above the lathe. In 9.4 the third nail of the machine with three dials has the same name in the joke of the tale.
+- The turner has a square, a tool with two arms at a right angle. It hangs on a nail above the lathe. In 9.4 there are three nails: the cap on the first, the square on the second, the mug on the third. At the end of 9.7 the turner hangs up a second square.
 - A rod is a vector of a basis, and a set-up is a basis. A set-up is good if the rods stand at right angles and have the length 1.
 - The mug of the turner stands on the bed of the lathe. If the tea has rings, the set-up wobbles.
 - The plate 1 1 over -1 3 is from 9.1. The plate 2 1 over 1 2 comes in 9.3, 9.5, 9.6 and 9.7, and it has the numbers 3 and 1 on the axes (1, 1) and (1, -1).
@@ -33,9 +33,9 @@ A2, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. T
 | 9.3 | Split, stretch, add: $T=\sum\lambda_kP_k$, so powers and polynomials act on the numbers only | A power needs all the multiplications | (3, 1) becomes (7, 5) |
 | 9.3 | The numbers show the kind: real, on the unit circle, imaginary | The kind can be seen only in the plate | A table with three lines |
 | 9.3 | For a normal machine the reading of the gauge is an average of the eigenvalues. For others it can be larger | No reading is larger than the largest eigenvalue | 11 over 5 for the plate with the numbers 1 and 2 |
-| 9.4 | Over the real numbers a normal machine has lines and planes: it stretches the lines, and in the planes it turns and stretches | Without a kept line there is nothing to say | Three pegs in a circle |
+| 9.4 | Over the real numbers a normal machine has lines and planes: it stretches the lines, and in the planes it turns and stretches | Without a kept line there is nothing to say | Three nails: cap, square and mug change places |
 | 9.4 | The plane at right angles to a kept line is kept too | The rest of the room can go anywhere | The sum of the three dials stays 0 |
-| 9.4 | A complex axis is two real rods at right angles with equal lengths | Complex axes are of no use for a real machine | The push (1, -i) is taken apart |
+| 9.4 | A complex axis is two real rods at right angles with equal lengths | Complex axes are of no use for a real machine | The push with the real part (2, -1, -1) and the imaginary part $\sqrt3$ (0, 1, -1) is taken apart |
 | 9.4 | A machine that is not normal can have the same numbers and make an ellipse | The eigenvalues tell everything | 1 -1 over 1 1 and 2 -2 over 1 0 |
 | 9.4 | Each turn of space has an axis | A ball can turn without a still point | One is left over when three is divided into pairs |
 | 9.5 | Normal machines have one common set-up if and only if each two of them commute | Good plates fit each other | Three plates in one box, and a fourth that does not fit |
@@ -52,6 +52,8 @@ A2, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. T
 | 9.7 | The singular value decomposition of a machine: one cross goes in, another cross comes out, and the arms are the singular values | The two crosses are the same | (1, 1) and (1, -1) become (-3, 3) and (1, 1) |
 | 9.7 | The turn can be found by taking the mean again and again | The root must be calculated first | The mean of the plate and its turned inverse |
 | Workshop | The set-up at right angles is turned by hand, and the corner numbers change, but the sum of the squares does not | A set-up that is good for one corner is good for both | The play with two rods |
+| Workshop | Two quarter turns of a cube, one after the other, are a third of a turn about a line through two corners | Quarter turns need four rounds | A cube with three letters |
+| Workshop | A shear is a stretch and then a turn, and one cross in the circle is still a cross in the egg | A push to the side stretches nothing | A circle on the side of a pack of paper |
 
 ## Notes for the writers
 

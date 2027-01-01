@@ -32,7 +32,7 @@ Oliver was sure that every machine with two dials has two such lines, and that o
 | (1, −1) | (0, −4) | turned to the right |
 | (1, 1) | (2, 2) | kept, two times as long |
 
-![Figure 1. Eight pushes (blue) and the directions of their answers (orange), all drawn with the same length. Each arrow is turned to the right. Only on the dashed line the two lie on each other.](figs/01-en.svg)
+![Figure 1. Eight pushes (blue) and the directions of their answers (orange), all drawn with the same length. Each arrow is turned to the right. Only on the dashed line do the two lie on each other.](figs/01-en.svg)
 
 By noon he had one line, that of $(1,1)$, and a blister. Alice asked the plate instead. A push $(x,y)$ has the answer $(x+y,\,-x+3y)$. If the line is kept, the answer has the same proportions as the push, so $(x+y)\,y=(-x+3y)\,x$. Put all of it on one side, and it becomes
 

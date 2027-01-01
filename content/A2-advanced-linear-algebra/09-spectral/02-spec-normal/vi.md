@@ -41,7 +41,7 @@ Với phép quay góc vuông $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ thì cô vi
 
 "Thế là có hai loại phôi," Alice nói. "Loại không cần biết ai đi trước, và loại có để ý."
 
-Giáo sư Abel nãy giờ vẫn ngắm cây ê ke trên đinh. Ông bảo loại thứ nhất gọi là **toán tử chuẩn tắc**, tiếng Anh là *normal*. Oliver thấy thế thì xúc phạm loại kia quá. Nhưng ở đây từ ấy không có nghĩa là "bình thường". Nó bắt nguồn từ *norma*, tiếng Latin gọi chính cái đồ nghề đang treo trên đinh, và góc vuông liên quan gì ở đây thì chuyện sau sẽ rõ.
+Giáo sư Abel nãy giờ vẫn ngắm cây ê ke trên đinh. Ông bảo loại thứ nhất gọi là **toán tử chuẩn tắc**, tiếng Anh là *normal*. Oliver thấy thế thì xúc phạm loại kia quá. Nhưng ở đây từ ấy không có nghĩa là "bình thường". Nó bắt nguồn từ *norma*, tiếng Latin gọi chính cái đồ nghề đang treo trên đinh, và góc vuông liên quan gì ở đây thì truyện sau sẽ kể.
 
 ## Ba cú gõ
 
