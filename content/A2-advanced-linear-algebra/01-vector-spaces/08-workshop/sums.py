@@ -72,6 +72,7 @@ if __name__ == '__main__':
                     reach.add(w)
                     edge.append(w)
         assert len(reach) == 2 ** (n - 1)
+    assert turn(12, 8) == [0, 8, 4, 0]
     # 3. the dinners
     evenings = [{table(s, g) for g in GUESTS} for s in STEPS]
     assert len(GUESTS) == 25 and len(evenings) == 6 == 24 // 4 and all(len(e) == 5 and all(len(t) == 5 for t in e) for e in evenings)
@@ -105,6 +106,12 @@ if __name__ == '__main__':
     assert [n for n in range(2, 2000) if all(w * w % n == 1 for w in range(1, n) if gcd(w, n) == 1)] == [2, 3, 4, 6, 8, 12, 24]
     assert list(opens(24)) == [1, 5, 7, 11, 13, 17, 19, 23]
     assert 48 // 6 == 8 and 15 // 3 == 5
+    # sixteen people: 0, 1, 2, 3 stand for 0, 1, w, w + 1, the sum is the exclusive or, and w w = w + 1
+    times = [[0, 0, 0, 0], [0, 1, 2, 3], [0, 2, 3, 1], [0, 3, 1, 2]]
+    people = list(product(range(4), repeat=2))
+    plan = [{frozenset((g[0] ^ times[k][s[0]], g[1] ^ times[k][s[1]]) for k in range(4)) for g in people} for s in [(0, 1)] + [(1, m) for m in range(4)]]
+    assert len(plan) == 5 and all(len(e) == 4 for e in plan) and all(sum(a in t and b in t for e in plan for t in e) == 1 for a, b in combinations(people, 2))
+    assert [times[2][c] for c in range(4)] == [0, 2, 3, 1]
     # the next door: the lines of the direction (1, 2) and how they are added
     lines = {k: {g for g in GUESTS if number(2, *g) == k} for k in range(5)}
     assert all(((x + u) % 5, (y + v) % 5) in lines[(j + k) % 5] for j in lines for k in lines for x, y in lines[j] for u, v in lines[k])

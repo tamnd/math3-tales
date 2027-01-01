@@ -5,7 +5,7 @@ quote: "If it does not open, do not turn harder. It has heard you the first time
 by: "Label on the crank"
 ---
 
-That night Forsolk fell asleep on his stool. He did it as he does everything, without leaving his place, and so one half of him slept in the passage and the other half in the store. On the counter lay the crank, a box of wheels, three coins and the squared paper. Nobody kept watch except the cat, and she tells nobody anything.
+That night Forsolk fell asleep on his stool. He did it as he does everything, without leaving his place, and so one half of him slept in the passage and the other half in the store. On the counter lay the crank, a box of wheels, three coins and the squared paper. Nobody kept watch except the cat.
 
 ## The laboratory
 
@@ -18,14 +18,14 @@ The old lock can be set to any number of hours from 5 to 12. The hand starts at 
 ::: {.play #silent-crank}
 ![](figs/01-en.svg)
 
-**Which of the eleven wheels open the lock with twelve hours?** Set the hours, choose a wheel, and place your bet. Only then turn the crank.
+**Which of the eleven wheels open the lock with twelve hours?** On the screen, set the hours, choose a wheel, and place your bet. Only then turn the crank.
 
 On paper it goes like this. Draw a circle with the hours from 0 to 11, put a finger on 0 and jump on by five hours at a time. Write down each hour that you touch, until you touch 1 or are back at 0. Do the same with the other wheels. Now look for what the good wheels have in common, and use it to say beforehand which wheels open a lock with nine hours and one with ten.
 :::
 
 ### 2. The coin under the hand
 
-You need three coins and a friend. Put the coins in a row, the first with heads up and the two others with tails up, and turn your back. Now your friend turns over two coins at once, any two, and does this as often as he likes. He does not tell you which coins, and he does not tell you how often. At last he lays a hand on one of the coins. You turn round, look at the two others, and say what is under his hand.
+You need three coins and a friend. Put the coins in a row, the first with heads up and the two others with tails up, and turn your back. In the pictures heads is the side with the cat. Now your friend turns over two coins at once, any two, and does this as often as he likes. He does not tell you which coins, and he does not tell you how often. At last he lays a hand on one of the coins. You turn round, look at the two others, and say what is under his hand.
 
 ![Figure 1. The beginning, and the end as you see it when you turn round.](figs/02-en.svg)
 
@@ -56,9 +56,11 @@ The six evenings have the steps "right 1, up 0", "right 1, up 1" and so on to "r
 | 11 | 1 to 10 | none |
 | 12 | 1, 5, 7, 11 | 2, 3, 4, 6, 8, 9, 10 |
 
-A wheel opens the lock exactly when no number greater than 1 divides both the wheel and the hours. One half of this is quick. With the wheel 10 and twelve hours, both are even, so the hand only ever stands at even hours, and 1 is not one of them.
+A wheel opens the lock exactly when no number greater than 1 divides both the wheel and the hours. One half of this is quick. A number that divides both the wheel and the hours divides each hour at which the hand stands, and if it is greater than 1, it does not divide 1. With the wheel 10 and twelve hours this number is 2: the hand only ever stands at even hours.
 
-For the other half, turn on and on, and let $d$ be the smallest hour except 0 at which the hand ever stands. If some number of turns leads from 0 to $d$, the same number again leads on to $2d$, and so on. So the hand can go on by steps of $d$, from wherever it stands. Go from 0 in such steps, once round the clock. They must hit the 0 exactly, for if they jumped over it, they would land at an hour that is smaller than $d$. So $d$ divides the number of hours. Now start at the hour where the first turn of the wheel leads, and go on to 0 in steps of $d$. Again they must hit the 0 exactly, and so $d$ divides the wheel too. If only 1 divides both, then $d=1$, and the hand comes to 1.
+For the other half, look at an example first. With the wheel 8 and twelve hours the hand stands at 0, 8, 4 and again at 0. The smallest hour except 0 is 4. In steps of 4 one comes from 0 once round the clock to 0, so 4 divides 12. In steps of 4 one also comes from 8 to 0, so 4 divides 8 too.
+
+It is always like this. Turn on and on, and let $d$ be the smallest hour except 0 at which the hand ever stands. If some number of turns leads from 0 to $d$, the same number again leads on to $2d$, and so on. So the hand can go on by steps of $d$, from wherever it stands. Go from 0 in such steps, once round the clock. They must hit the 0 exactly, for if they jumped over it, they would land at an hour that is smaller than $d$. So $d$ divides the number of hours. Now start at the hour where the first turn of the wheel leads, and go on to 0 in steps of $d$. Again they must hit the 0 exactly, and so $d$ divides the wheel too. If only 1 divides both, then $d=1$, and the hand comes to 1.
 
 **The coin.** One can know it each time. At the beginning one coin shows heads. Whoever turns two coins changes the number of heads by 2 or not at all. So it stays odd, however often he does it.
 
@@ -68,7 +70,7 @@ For the other half, turn on and on, and let $d$ be the smallest hour except 0 at
 | one heads, one tails | tails |
 | two heads | heads |
 
-Write 1 for heads and 0 for tails, and calculate on the clock with two hours. To turn over the first two coins is to add $(1,1,0)$, just like a pull at a cord with two lamps. The lists $(1,1,0)$, $(0,1,1)$ and $(1,0,1)$ make a plane with only four points, so your friend can reach only four of the eight settings. Three coins lie there, but the dimension is 2. Two of them can lie as they like, and then the third has no choice. With a single coin allowed, all eight settings can be reached, and you can only guess.
+Write 1 for heads and 0 for tails, and calculate on the clock with two hours. To turn over the first two coins is to add $(1,1,0)$, just like a pull at a cord with two lamps. The lists $(1,1,0)$, $(0,1,1)$ and $(1,0,1)$ make a plane, and together with $(0,0,0)$ it has only four points. Your friend begins at $(1,0,0)$ and can only add points of this plane. So he reaches four of the eight settings, and they are the plane shifted by the start: $(1,0,0)$, $(0,1,0)$, $(0,0,1)$ and $(1,1,1)$. Three coins lie there, but the plane has the dimension 2. Two of the coins can lie as they like, and then the third has no choice. With a single coin allowed, all eight settings can be reached, and you can only guess.
 
 **The dinners.** Any two people dine together exactly once.
 
@@ -86,7 +88,7 @@ With six tables of six it goes wrong in both ways. Somebody three places to the 
 
 ## Puzzles
 
-The first ones need no more than a clock. For the last two, sit down. Forsolk does everything that way.
+The first ones need no more than a clock. The last two take longer.
 
 1. Solve $3x+6=4$ on the clock with seven hours.
 2. Three shelves hold pairs $(x,y)$ of fractions. On the first lie all pairs with $x+y=0$, on the second all with $x+y=1$, on the third all with $xy=0$. Which of them are vector spaces?
@@ -108,7 +110,7 @@ The first ones need no more than a clock. For the last two, sit down. Forsolk do
 5. For example $x-1$ and $x^2-1$. If $a+bx+cx^2$ has the value 0 at 1, then $a=-b-c$, and the recipe is $b(x-1)+c(x^2-1)$. There is no other way, for $b$ and $c$ can be read off. So the dimension is 2, and $3x^2+4x-7=4(x-1)+3(x^2-1)$.
 6. The space of these machines has the dimension $3\cdot2=6$, so there are $2^6=64$. A machine is fixed by its answers to three single lamps, and each answer is one of four settings. If the answer to lamp 1 must be $(0,0)$, there remain $4\cdot4=16$.
 7. There are $4^3=64$, and the dimension is 3. Over the clock with two hours the field with 4 members has the dimension 2, so the dimension is $3\cdot2=6$, and indeed $2^6=64$. A line has 3 points besides $\mathbf 0$ in the first reading and 1 in the second. This makes $63:3=21$ lines and $63:1=63$ lines.
-8. Each evening one meets 6 of 48 others, so there are 8 evenings. It can be done, because 7 is a prime. Sixteen people need $15:3=5$ evenings. The clock with four hours is no help, but the plan only asks for a field. Take the one with 4 members for the columns, the rows and the steps, and it works.
+8. Each evening one meets 6 of 48 others, so there are 8 evenings. It can be done, because 7 is a prime. Sixteen people need $15:3=5$ evenings. The clock with four hours is no help, but the plan only asks for a field. Take the one with 4 members from tale 1.7, and number the columns and the rows with $0,1,w,w+1$. On the evening "right 1, up $w$" each amount of this step leads to a person. So the table of the corner has its people in the columns $0,1,w,w+1$ and there in the rows $0,w,w+1,1$, which are the columns times $w$.
 9. Let $w$ be a good wheel for 24 hours. We show that $w\cdot w$ is some full rounds and 1 more, that is, 24 divides $w\cdot w-1=(w-1)(w+1)$. Neither 2 nor 3 divides $w$. So $w-1$ and $w+1$ are two even numbers in a row. One of them can be divided by 4, and their product by 8. Of the three numbers $w-1$, $w$, $w+1$ in a row, one can be divided by 3, and it is not $w$. So 8 and 3 both divide the product, and then 24 does. The hand does not come to 1 earlier, because before it is back at 0 it stands at no hour twice.
 :::
 
@@ -121,7 +123,7 @@ The first ones need no more than a clock. For the last two, sit down. Forsolk do
 | When does a basket suit a shelf? | When it is a basis: it reaches each thing in exactly one way | A combination takes only finitely many jars |
 | Does each space have a basis? | Yes, by Zorn's lemma | The lemma shows nobody a basis |
 | What does the number on the door count? | The members of any basis, $\dim V$ | It counts neither the things on the shelf nor the lamps |
-| Can machines lie on a shelf? | Yes, on $\operatorname{Hom}(V,W)$, with the size $\dim V\cdot\dim W$ | The product is for finite dimensions |
+| Can machines lie on a shelf? | Yes, on $\operatorname{Hom}(V,W)$, with the dimension $\dim V\cdot\dim W$ | The product is for finite dimensions |
 | What if somebody else calculates? | $\dim_FV=[K:F]\cdot\dim_KV$ | A machine can be linear for one shift and not for the other |
 
 ::: {.verse}
@@ -133,9 +135,9 @@ The first ones need no more than a clock. For the last two, sit down. Forsolk do
 |     What are they all about?
 |
 | They do not count the things in store,
-|     For these may have no end.
+|     The big ones and the small.
 | They count the jars, and not one more,
-|     From which the rest we blend.
+|     You need to mix them all.
 |
 | The same old shelf is one and two,
 |     And either count is right.

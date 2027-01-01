@@ -10,17 +10,17 @@ LOCK, WHEELS, BRASS, SKIN = 12, 11, '#e0c068', '#f0cba8'
 SHADES = [PALE, '#f6d9b8', '#cfe3cf', '#e3d3ea', '#f3eeb4']          # one for each table, and the number says it too
 TEXT = {
     'en': dict(
-        box='the box of wheels', begin='the beginning', end='the end', heads='heads', tails='tails', hidden='?',
+        box='the crank and the box of wheels', begin='the beginning', end='the end', heads='heads', tails='tails', hidden='?',
         evening='right {}, up {}', sums=['(1, 0) + (0, 4) = (1, 4)', '(2, 2) + (1, 1) = (3, 3)'], add='table 3 + table 4 = table 2',
-        titles=['A lock with twelve hours whose hand stands at 0, a box with the wheels 1 to 11, and Forsolk asleep on his stool with the cat beside him',
+        titles=['A lock with twelve hours whose hand stands at 0, a box with the wheels 1 to 11 and a crank, and Forsolk asleep on his stool with the cat beside him',
                 'Three coins. At first heads, tails, tails. At the end tails, heads, and a hand that covers the third coin',
                 'Five rows of five dots. Arrows go one to the right and two up from the corner, leave the sheet and come in again, and join five dots',
                 'Six squares of five by five. In each of them every number from 0 to 4 stands five times',
                 'Two squares with the numbers of the tables. In each of them a dot from table 3 and a dot from table 4 are marked, and their sum on table 2']),
     'vi': dict(
-        box='hộp bánh răng', begin='lúc đầu', end='lúc cuối', heads='ngửa', tails='sấp', hidden='?',
+        box='tay quay và hộp bánh răng', begin='lúc đầu', end='lúc cuối', heads='ngửa', tails='sấp', hidden='?',
         evening='phải {}, lên {}', sums=['(1, 0) + (0, 4) = (1, 4)', '(2, 2) + (1, 1) = (3, 3)'], add='bàn 3 + bàn 4 = bàn 2',
-        titles=['Ổ khóa mười hai giờ có kim chỉ số 0, hộp bánh răng từ 1 đến 11, và ông Forsolk ngủ trên ghế đẩu, bên cạnh là con mèo',
+        titles=['Ổ khóa mười hai giờ có kim chỉ số 0, hộp đựng bánh răng từ 1 đến 11 và cái tay quay, và ông Forsolk ngủ trên ghế đẩu, bên cạnh là con mèo',
                 'Ba đồng xu. Lúc đầu ngửa, sấp, sấp. Lúc cuối sấp, ngửa, và một bàn tay che đồng thứ ba',
                 'Năm hàng, mỗi hàng năm chấm. Các mũi tên đi từ góc, mỗi bước sang phải một và lên hai, ra khỏi tờ giấy rồi vào lại, nối năm chấm',
                 'Sáu hình vuông năm nhân năm. Trong mỗi hình, mỗi số từ 0 đến 4 có mặt năm lần',
@@ -48,7 +48,13 @@ def lock(t, num):
             s.line(u, v, u + 22 * cos(a), v + 22 * sin(a), INK, 4)
         s.dot(u, v, BRASS, 18)
         s.text(u, v + 6, w, size=16, bold=True)
+    s.line(468, 224, 490, 224, INK, 6)                               # the crank: an arm, a shaft and a wooden grip
+    s.line(490, 224, 490, 246, INK, 6)
+    s.line(468, 224, 468, 204, '#8a6a45', 11)
     s.add(person(FORSOLK, 622, 268, .95, -1), cat(552, 274, .8, INK, 1))
+    for u in (611.5, 618.2):                                        # his eyes are shut
+        s.dot(u, 133, SKIN, 3)
+        s.path(f'M{u - 2.6} 132.4Q{u} 135.6 {u + 2.6} 132.4', 'none', INK, 1.3)
     s.rect(590, 244, 64, 8, '#6b4a2c', INK, 1.5, 2)                  # the stool
     for u in (596, 648):
         s.line(u, 252, u, 276, '#6b4a2c', 5)
