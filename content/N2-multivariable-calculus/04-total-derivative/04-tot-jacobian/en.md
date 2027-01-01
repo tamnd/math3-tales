@@ -33,7 +33,7 @@ Alice put a pin through the strip at the place P with $r=1.5$ and $\theta=0.6$. 
 
 Let the step go to the right, so that only $r$ moves. Then $\cos\theta$ and $\sin\theta$ stand still, and they stay as factors. The slopes of $x$ and $y$ are $\cos0.6$ and $\sin0.6$, or about $0.825$ and $0.565$. Let the step go up, so that only $\theta$ moves. The derivative of the cosine is minus the sine, and that of the sine is the cosine, so the slopes are $-1.5\cdot\sin0.6$ and $1.5\cdot\cos0.6$, or about $-0.847$ and $1.238$.
 
-These are four partial derivatives. One writes them in rows and columns, so that each has its place:
+One writes these four partial derivatives in rows and columns:
 
 $$J=\begin{pmatrix}0.825&-0.847\\0.565&1.238\end{pmatrix}$$
 
@@ -50,7 +50,7 @@ From A1, the volume on arrows and matrices, we know what a matrix does with a st
 | (0.1, 0.1) | (−0.0143, 0.1838) | (−0.0022, 0.1803) | 0.0126 | 0.089 |
 | (0.01, 0.01) | (−0.00033, 0.01807) | (−0.00022, 0.01803) | 0.000125 | 0.0088 |
 
-All these numbers are rounded, and the gaps were calculated with more digits than one sees here. The first row is exact, because a level thread stays straight. In the last two rows the step becomes a tenth as long and the gap about a hundredth, so the last column goes to $0$ on this way. We shall trust for one more tale that this holds for all ways at once. The next tale brings the reason.
+All numbers are rounded, but only at the very end. The first row is exact, because a level thread stays straight. In the last two rows the step becomes a tenth as long and the gap about a hundredth, so the last column goes to $0$ on this way. We shall trust for one more tale that this holds for all ways at once. The next tale brings the reason.
 
 ## The square under the glass
 

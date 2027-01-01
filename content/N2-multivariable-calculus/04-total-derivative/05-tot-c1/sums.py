@@ -46,6 +46,7 @@ UP = [1 / ((2 * n - 1) * pi) for n in (2, 3, 11)]
 if __name__ == '__main__':
     t = F(1, 10)
     assert len(POSTS) == 41 == len(set(POSTS)) and (0, 0) in POSTS
+    assert sum(2 in (abs(x), abs(y)) for x, y in POSTS) == 16
     assert [height(0, 0), height(t, 0), height(t, t)] == [1200, F('1229.9'), F('1259.8')]
     assert board(t, t) == 1260 and board(t, t) - height(t, t) == F('0.2')
     assert round(.2 / hypot(.1, .1), 2) == 1.41

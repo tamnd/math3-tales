@@ -11,29 +11,29 @@ from sums import POSTS, beside, pond, pond_slope
 RED = '#b3261e'
 TEXT = {
     'en': dict(
-        N='N', E='E', post='the post', start='1200 m', corner='1229.9 m', end='1259.8 m', says='the board: 1260 m', one='only x moves', two='only y moves', km='km',
+        N='N', E='E', post='the post', red='the post at the hut', start='1200 m', corner='1229.9 m', end='1259.8 m', says='the board: 1260 m', one='only x moves', two='only y moves', km='km',
         hut='at the hut', model='at the first model', east='slope to the east', x='x, in km', y='y, in units of 10 cm', board='board', d='distance from the middle, in m',
         chain=['slopes without', 'a jump'], chain2=[('Partial derivatives', 'are continuous'), ('A board', 'fits'), ('A slope along', 'each line'), ('Both partial', 'derivatives')],
         back=['the pond', 'second model', 'first model'], firm='no jump in the ground', tent='the tip of a tent',
-        road=[('Around the corner', 'east, then north'), ('One letter a leg', 'mean value theorem'), ('Slopes beside the post', 'near those of the board'), ('The gap', 'small for the distance'), ('The board fits', 'sign the form'), ('The slopes jump?', 'then the long test')],
+        road=[('Beside the post', 'do the slopes settle?'), ('Around the corner', 'east, then north'), ('One variable a leg', 'mean value theorem'), ('The gap', 'small for the distance'), ('The board fits', 'sign the form')],
         titles=['A square map with contour lines and 41 posts: 25 at the crossings of the kilometre lines and 16 in the middles of the squares',
                 'A walk on the map: from the post to the east, and then to the north, with the heights 1200, 1229.9 and 1259.8 metres',
                 'Two charts of the slope to the east near a post. At the hut the line is flat. At the plaster model it shoots up to both sides and jumps at the middle',
-                'The ripples of the pond between two dashed curves, and below them the slope that runs to and fro between minus 1 and 1',
+                'The ripples of the pond between two dashed curves, and below them the slope that swings to and fro between minus 1 and 1',
                 'A row of four boxes with arrows to the right, and one box with no jump below. Crossed arrows lead back',
-                'Six steps: around the corner, one letter a leg, slopes beside the post, the gap, the board fits, the slopes jump']),
+                'Five steps: beside the post, around the corner, one variable a leg, the gap, the board fits']),
     'vi': dict(
-        N='B', E='Đ', post='cây cọc', start='1200 m', corner='1229,9 m', end='1259,8 m', says='tấm ván: 1260 m', one='chỉ x thay đổi', two='chỉ y thay đổi', km='km',
+        N='bắc', E='đông', post='cây cọc', red='cọc ở nhà gỗ', start='1200 m', corner='1229,9 m', end='1259,8 m', says='tấm ván: 1260 m', one='chỉ x thay đổi', two='chỉ y thay đổi', km='km',
         hut='ở căn nhà gỗ', model='ở mô hình thứ nhất', east='độ dốc về đông', x='x, tính bằng km', y='y, mỗi đơn vị 10 cm', board='tấm ván', d='khoảng cách đến giữa ao, tính bằng m',
         chain=['độ dốc', 'không nhảy'], chain2=[('Đạo hàm riêng', 'liên tục'), ('Có tấm ván', 'vừa khít'), ('Có độ dốc theo', 'mọi đường thẳng'), ('Có hai', 'đạo hàm riêng')],
         back=['cái ao', 'mô hình thứ hai', 'mô hình thứ nhất'], firm='mặt đất không nhảy bậc', tent='chóp lều',
-        road=[('Đi vòng', 'sang đông, rồi lên bắc'), ('Mỗi chặng một chữ', 'định lý trung bình'), ('Độ dốc quanh cọc', 'gần với của tấm ván'), ('Khe hở', 'nhỏ so với khoảng cách'), ('Ván vừa khít', 'ký vào giấy'), ('Độ dốc có nhảy?', 'vậy phải thử kiểu dài')],
+        road=[('Nhìn quanh cọc', 'độ dốc có yên không?'), ('Đi vòng', 'sang đông, rồi lên bắc'), ('Mỗi chặng một biến', 'định lý giá trị trung bình'), ('Khe hở', 'nhỏ so với khoảng cách'), ('Ván vừa khít', 'ký vào giấy')],
         titles=['Bản đồ vuông với các đường mức và 41 cây cọc: 25 cây ở chỗ các đường kilômét cắt nhau và 16 cây ở giữa các ô',
                 'Lối đi trên bản đồ: từ cây cọc về đông, rồi lên bắc, với các độ cao 1200, 1229,9 và 1259,8 mét',
                 'Hai biểu đồ độ dốc về đông ở gần một cây cọc. Ở căn nhà gỗ đường gần như nằm ngang. Ở mô hình thạch cao đường vọt lên và nhảy tại điểm giữa',
-                'Gợn sóng trên ao chạy giữa hai đường nét đứt, bên dưới là độ dốc chạy đi chạy lại giữa trừ 1 và 1',
+                'Gợn sóng trên ao chạy giữa hai đường nét đứt, bên dưới là độ dốc dao động giữa trừ 1 và 1',
                 'Bốn ô xếp thành hàng với các mũi tên sang phải, và một ô không có bước nhảy ở dưới. Các mũi tên quay lại bị gạch chéo',
-                'Sáu bước: đi vòng, mỗi chặng một chữ, độ dốc quanh cọc, khe hở, ván vừa khít, độ dốc có nhảy']),
+                'Năm bước: nhìn quanh cọc, đi vòng, mỗi chặng một biến, khe hở, ván vừa khít']),
 }
 
 
@@ -46,14 +46,14 @@ def one(s, t, num):
     m.middle('#5b6b7a', 2)
     for x, y in POSTS:
         m.dot(x, y, RED if (x, y) == (0, 0) else INK, 8 if (x, y) == (0, 0) else 4.5)
-    for level, x, y in ((1500, .55, 1.22), (900, -.55, -1.22), (1200, 1.72, 1.56)):
+    for level, x, y in ((1500, .55, 1.22), (900, -.55, -1.22), (1200, .75, -.75)):
         a, b = m.at(x, y)
         s.rect(a - 19, b - 11, 38, 19, SNOW, r=3)
         s.text(a, b + 4, str(level), size=14)
     m.numbers([-2, -1, 0, 1, 2], [-2, -1, 0, 1, 2], num)
     compass(s, 590, 60, t, 20)
-    s.dot(570, 150, RED, 8)
-    s.text(586, 155, t['post'], at='start', size=15)
+    s.dot(548, 150, RED, 8)
+    s.text(562, 155, t['red'], at='start', size=15)
     s.text(530, 410, t['km'], GREY, at='start', size=14)
 
 

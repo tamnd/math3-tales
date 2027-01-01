@@ -11,7 +11,7 @@ Edmund had put them up himself. One stands at each crossing of the kilometre lin
 
 It was noon. At four, Edmund has his tea.
 
-He looked for a shorter form, and he made one. It had two lines. *Slope to the east: . Slope to the north: . Signed, Edmund.* These two numbers can be calculated at a table. The test of the gap has vanished from the form.
+He looked for a shorter form, and he made one. It had two lines. *Slope to the east: ...... Slope to the north: ...... Signed, Edmund.* These two numbers can be calculated at a table. The test of the gap has vanished from the form.
 
 "The model in the shop window had two slopes as well," said Alice, and looked at the spot where the tea had been. May one ever leave out the test?
 
@@ -19,7 +19,7 @@ He looked for a shorter form, and he made one. It had two lines. *Slope to the e
 
 ## First east, then north
 
-They took the post at the hut, where both slopes are $300$ metres for a kilometre. The board there has the height $1200+300h+300k$ after a step of $h$ kilometres to the east and $k$ to the north. Oliver was to walk from the post to the place $(0.1,\ 0.1)$. He could have gone straight across. But on a straight way across he would have known no slope. So he went around the corner: first $0.1$ to the east, and then $0.1$ to the north. On each leg only one letter moves, and for a cut with one letter there is N1.
+They took the post at the hut, where both slopes are $300$ metres for a kilometre. The board there has the height $1200+300h+300k$ after a step of $h$ kilometres to the east and $k$ to the north. Oliver was to walk from the post to the place $(0.1,\ 0.1)$. He could have gone straight across, but there $x$ and $y$ change at the same time. So he went around the corner: first $0.1$ to the east, and then $0.1$ to the north. On each leg only one variable moves, and for this there is N1, the volume on functions of one variable.
 
 On the first leg he climbed from $1200$ to $1229.9$ metres, as in the table of 4.1. On the second leg $x$ stands still, and the bracket with $y$ gives another $29.9$. So he arrived at $1259.8$ metres. The board says $1200+30+30=1260$. The gap is $0.2$ metres, and divided by the distance, about $0.1414$, it is about $1.41$.
 
@@ -27,9 +27,9 @@ On the first leg he climbed from $1200$ to $1229.9$ metres, as in the table of 4
 
 That was one walk. Edmund wanted to know how wrong the board can be after any walk of this kind, and for this he did not have to walk.
 
-Chapter 8 of N1 has a theorem about a way with one letter, the **mean value theorem**. If one divides the whole rise of a leg by its length, one gets the slope that the ground really has at some place of this leg. On the first leg that is $29.9:0.1=299$. The slope of the ground begins with $300$ at the post and is $297$ at the corner, and somewhere between them, at the place Q, it is $299$. The theorem does not say where, and nobody needs to know. It is enough that Q lies on the leg.
+Chapter 8 of N1 has a theorem for such a leg, the **mean value theorem**. If one divides the whole rise of a leg by its length, one gets the slope that the ground really has at some place of this leg. On the first leg that is $29.9:0.1=299$. The slope of the ground begins with $300$ at the post and is $297$ at the corner, and somewhere between them, at the place Q, it is $299$. The theorem does not say where, and nobody needs to know. It is enough that Q lies on the leg.
 
-Now look at the whole neighbourhood of the post, at all places within $0.1$ kilometres of it. Both slopes are $300\,(1-x^2)$ and $300\,(1-y^2)$. There $x^2$ and $y^2$ are at most $0.01$, so the slopes lie between $297$ and $300$. They differ from those of the board by $3$ at most. Therefore the ground and the board get at most $3\cdot h$ apart on the first leg, and at most $3\cdot k$ on the second. Neither leg is longer than the distance $d$ from the post to the end. So together it is at most $6d$, and the quotient is at most $6$.
+Now look at the whole neighbourhood of the post, at all places within $0.1$ kilometres of it. Both slopes are $300\,(1-x^2)$ and $300\,(1-y^2)$. There $x^2$ and $y^2$ are at most $0.01$, so the slopes lie between $297$ and $300$. They differ from those of the board by $3$ at most. That holds at Q too, and so it holds for the whole first leg: the ground and the board rise by amounts that differ by at most $3$ metres for each kilometre. After $h$ kilometres they are at most $3h$ metres apart. For a leg to the west one takes the length without the minus sign. In the same way the second leg gives at most $3k$. Neither leg is longer than the distance $d$ from the post to the end. So together it is at most $6d$, and the quotient is at most $6$.
 
 A bound of $6$ is not impressive. But one can choose a smaller neighbourhood:
 
@@ -43,9 +43,9 @@ The last column goes to $0$. And it speaks about every place in the neighbourhoo
 
 ## What the walk needed
 
-Where did the calculation get its strength? Not from the two slopes at the post. It looked at the slopes **around** the post, and it used that they come near to those at the post when one comes near to it. They had no jump.
+The calculation looked at the slopes **around** the post. It used that they settle: the nearer one comes to the post, the nearer they come to the two slopes at the post. In one word, they are continuous. A slope that jumps at the post does not settle. Nor does one that swings to and fro without rest.
 
-**A function is called continuously differentiable on an open piece of the map if both partial derivatives exist at each of its places and change without a jump, that is, if they are continuous there.** One writes $C^1$ for this, and says "C one". Then, at each place of this piece, a board fits.
+**A function is called continuously differentiable on an open piece of the map if both partial derivatives exist at each of its places and are continuous there.** "Open" means that from each place of the piece one can walk a little in every direction without leaving it. One writes $C^1$ for the whole property, and says "C one". Then, at each place of this piece, a board fits.
 
 ![Figure 3. The slope to the east near a post. Left: beside the hut it is almost 300 everywhere, and nothing happens at the post. Right: on the line north of the middle of the first plaster model it is 1/y, and at the middle it is 0.](figs/03-en.svg)
 
@@ -70,21 +70,21 @@ The slopes grow without end, and then, at the middle, stands $0$. That is a jump
 |
 | Walk here and there about the post
 |     And read the slopes once more.
-| If none has jumped, then sign the form
+| If they have settled, sign the form
 |     And nail it to the door.
 :::
 
 ## Forty-one at one stroke
 
-One need not really walk about, if one has a rule. On the mountain the slopes are $300\,(1-x^2)$ and $300\,(1-y^2)$, and such expressions never jump. So Edmund could sign for all $41$ posts at once, and for every place between them. He signed everything twice, so it took him until half past three all the same.
+One need not really walk about, if one has a rule. On the mountain the slopes are $300\,(1-x^2)$ and $300\,(1-y^2)$, and such expressions are continuous everywhere. Sixteen posts stand on the edge of the map, but there the ground goes on by the same rule, so one can walk a little in every direction from them too. So Edmund could sign for all $41$ posts at once, and for every place between them. He signed everything twice, so it took him until half past three all the same.
 
-This is the use of the theorem. Whatever is made of sums and products of the letters has partial derivatives that are again made of sums and products, and these are continuous everywhere. With quotients it is the same wherever the denominator is not $0$, and the sine, the cosine and the exponential function keep the peace too. At the plaster model the denominator is $0$ exactly at the middle, and there the trouble sits.
+This is the use of the theorem. Whatever is made of sums and products of the variables has partial derivatives that are again made of sums and products, and these are continuous everywhere. With quotients it is the same wherever the denominator is not $0$, and the sine, the cosine and the exponential function make no trouble either. At the plaster model the denominator is $0$ exactly at the middle.
 
-The cloth of 4.4 also gets its certificate. Its four slopes are $\cos\theta$, $\sin\theta$, $-r\sin\theta$ and $r\cos\theta$. None of them jumps, so the matrix was the derivative at each place of the strip. That is the reason that was still missing there. And for more letters than two one walks around more corners, one leg for each letter.
+The cloth of 4.4 also gets its certificate. Its four slopes are $\cos\theta$, $\sin\theta$, $-r\sin\theta$ and $r\cos\theta$. All four are continuous, so the matrix was the derivative at each place of the strip. That is the reason that was still missing there. With more than two variables one walks around more corners, one leg for each variable.
 
 ## The pond that was refused
 
-Beside the last post but one there is a pond, and the rule of the mountain says nothing about its ice. It was frozen, and a wind had drawn rings of ripples into the ice, close together in the middle and farther apart outside. Some guests were sitting on a level board on the middle of it, and they were quite comfortable.
+Beside the last post but one there is a pond, and the rule of the mountain says nothing about its ice. It was frozen, and a wind had drawn rings of ripples into the ice, close together in the middle and farther apart outside. Some guests were sitting close together on a small board that was frozen into the middle of it, quite level, and they were comfortable.
 
 Edmund calculated the slopes near the middle, and took the pen from the paper. Here he could not sign. He asked the guests to stand up.
 
@@ -94,11 +94,15 @@ $$z=r^2\sin\frac1r\ \text{ for }r\ne0,\qquad z=0\ \text{ for }r=0$$
 
 The sine lies between $-1$ and $1$, so the ice is never more than $r^2$ above or below the level board. That is at most one centimetre at the distance of ten centimetres, and at most a tenth of a millimetre at one centimetre. The gap is at most $r^2$, and divided by the distance $r$ it is at most $r$. This goes to $0$ on all ways at once. So the board fits! Its tilts are $0$ and $0$.
 
-And the slopes around it? To the east of the middle, at $(x,0)$ with positive $x$, the rules of N1 give the slope $2x\sin\frac1x-\cos\frac1x$. The first part gets small. The second runs to and fro between $-1$ and $1$, again and again, however near one comes. At $x=\frac1{2\pi}$, which is about $0.159$, the slope is $-1$, at $\frac1{3\pi}$, about $0.106$, it is $1$, at $\frac1{4\pi}$, about $0.080$, it is $-1$ once more. The ripples get lower, but they do not get less steep.
+And the slopes around it? To the east of the middle, at $(x,0)$ with positive $x$, one has the product $x^2\cdot\sin\frac1x$. Its slope is $2x\cdot\sin\frac1x$ plus $x^2$ times the slope of $\sin\frac1x$. The last one is $\cos\frac1x\cdot\left(-\frac1{x^2}\right)$, and the $x^2$ cancels:
 
-![Figure 4. The cut through the middle of the pond, with lengths in metres. Above: the ice runs between the two dashed curves with the heights r² and −r², and the level board touches it. The heights are drawn twice too large. Below: the slope of the ice to the east. It runs to and fro between about −1 and 1 up to the middle.](figs/04-en.svg)
+$$2x\sin\frac1x-\cos\frac1x$$
 
-The guests were right to sit there, and Edmund was right not to sign. His form is a promise in one direction. If the slopes do not jump, a board fits. If they jump, the form is silent, and one must do the long test of 4.3.
+The first part gets small. The second swings to and fro between $-1$ and $1$, again and again, however near one comes. At $x=\frac1{2\pi}$, which is about $0.159$, the slope is $-1$, at $\frac1{3\pi}$, about $0.106$, it is $1$, at $\frac1{4\pi}$, about $0.080$, it is $-1$ once more. The ripples get lower, but they do not get less steep. These slopes do not settle.
+
+![Figure 4. The cut through the middle of the pond, with lengths in metres. Above: the ice runs between the two dashed curves with the heights r² and −r², and the level board is frozen into it. The heights are drawn twice too large. Below: the slope of the ice to the east. It swings to and fro between about −1 and 1 up to the middle.](figs/04-en.svg)
+
+So the form is a promise in one direction only. If the slopes are continuous, a board fits. If they jump or swing without rest, the form says nothing, and one must do the long test of 4.3.
 
 | At one place | What follows from it | An example that it does not follow back |
 |---|---|---|
@@ -111,11 +115,11 @@ The guests were right to sit there, and Edmund was right not to sign. His form i
 
 ## The road so far
 
-![Figure 6. Why two slopes are enough, if one also looks beside the post.](figs/06-en.svg)
+![Figure 6. Why two slopes are enough, if one also looks beside the post. If the slopes do not settle there, one does the long test.](figs/06-en.svg)
 
 Edmund gave the guests their pond back, with an apology and without a certificate. At four he had his tea.
 
-The forms hung on all posts now, in frames. But nobody read them. People on a mountain do not want two numbers, they want to know which way is up. If two slopes are enough, can they become one sign?
+The forms hung on all posts now, in frames. But nobody read them. People on a mountain do not want two numbers, they want to know which way is up. If two slopes are enough, can one signpost say it?
 
 ## The mathematical secret
 
@@ -131,14 +135,14 @@ The forms hung on all posts now, in frames. But nobody read them. People on a mo
 >
 > **The condition is enough, and it is not needed:** $r^2\sin\frac1r$ with $r=\sqrt{x^2+y^2}$, and $0$ at $(0,0)$, is differentiable at $(0,0)$, but its partial derivatives are not continuous there.
 
-How to read the signs: "open" means that around each place of $U$ a small disc still belongs to $U$, so that one can walk a little in each direction. $f\in C^1(U)$ is read "f is in C one of U". With more letters, or with several numbers that come out, all partial derivatives must be continuous, and then the Jacobian matrix is the total derivative.
+How to read the signs: "open" means that around each place of $U$ a small disc still belongs to $U$, so that one can walk a little in each direction. $f\in C^1(U)$ is read "f is in C one of U". With more variables, or with several numbers that come out, all partial derivatives must be continuous, and then the Jacobian matrix is the total derivative.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Continuously differentiable | No slope jumps around the post | Sign without testing the gap |
-| First east, then north | One letter moves on each leg | Use what N1 knows |
+| Continuously differentiable | The slopes settle near the post | Sign without testing the gap |
+| First east, then north | One variable moves on each leg | Use what N1 knows |
 | Slopes beside the post | 10, 100, 1000, and then 0 | See why two numbers at the post are too few |
 | Enough, but not needed | The guests on the pond | Do not say no when the form is silent |
 
