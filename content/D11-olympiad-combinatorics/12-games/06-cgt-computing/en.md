@@ -111,7 +111,7 @@ Is there a short rule too? For the pile from which one takes one or two, the num
 
 The champion opened the cupboard with the spare skittles and took out a roll of paper. Somebody had worked out the numbers up to the row of 200 by hand, in three colours of ink. They pushed it, and it rolled under the chairs as far as the opposite window. Alice cut the roll into strips of twelve numbers and laid the strips one below the other.
 
-![Figure 7. The strips from 0 to 95. The number at the left says with which length the strip begins, and the number at the top says how much one has to add. So the row of 76 stands in the strip of 72 below the 4. The dark boxes are the places where a number differs from the one that stands at the bottom of its column.](figs/07-en.svg)
+![Figure 7. The strips from 0 to 95. The number at the left says with which length the strip begins, and the number at the top says how much one has to add. So the row of 76 stands in the strip of 72 below the +4. The dark boxes are the places where a number differs from the one that stands at the bottom of its column.](figs/07-en.svg)
 
 Here something repeats, only very late. Fourteen numbers don't fit, and the last of them belongs to the row of 70. **From 71 on, a row that is longer by twelve has the same number.** We haven't worked out these numbers in this tale. They come from the roll, by the same rule as the 1 of the row of 4.
 

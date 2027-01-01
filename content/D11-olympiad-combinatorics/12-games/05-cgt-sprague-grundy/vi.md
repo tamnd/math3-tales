@@ -29,7 +29,7 @@ Cậu bốc hai viên ở bàn trái. Ba viên nằm đó là một thế thua, 
 
 "Thế thua" nghĩa là: ai phải đi *ở bàn này* thì thua. Khi có hai bàn thì chẳng ai bị buộc phải đi ở bàn này. Người ta có thể sang bàn kia.
 
-Vậy các dấu thắng, thua cho ta biết gì về hai bàn gộp lại? Nếu cả hai đống là thế thua thì gộp lại cũng là thế thua. Người này đi ở bàn nào, người kia cứ đáp lại đúng ở bàn ấy, và đi nước cuối ở cả hai bàn. Nếu một bên thắng, một bên thua thì gộp lại là thế thắng, vì ta đi ở bàn thắng và để lại hai thế thua. Còn nếu cả hai bên là thế thắng? Alice tìm những ví dụ nhỏ nhất.
+Vậy nhìn các dấu thắng, thua thì biết được gì về hai bàn gộp lại? Nếu cả hai đống là thế thua thì gộp lại cũng là thế thua. Người này đi ở bàn nào, người kia cứ đáp lại đúng ở bàn ấy, và đi nước cuối ở cả hai bàn. Nếu một bên thắng, một bên thua thì gộp lại là thế thắng, vì ta đi ở bàn thắng và để lại hai thế thua. Còn nếu cả hai bên là thế thắng? Alice tìm những ví dụ nhỏ nhất.
 
 | Trái | Phải | Từng bàn | Gộp lại |
 |---|---|---|---|

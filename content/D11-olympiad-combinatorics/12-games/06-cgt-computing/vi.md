@@ -107,7 +107,7 @@ Có quy tắc nào ngắn gọn không? Với đống sỏi được bốc một
 
 Nhà vô địch mở cái tủ cất ky dự trữ và lấy ra một cuộn giấy. Ai đó đã tính tay số của các hàng cho tới hàng 200 con, bằng mực ba màu. Nhà vô địch đẩy một cái, cuộn giấy lăn dưới gầm ghế tới tận cửa sổ đối diện. Alice cắt nó thành từng dải mười hai số rồi xếp dải nọ dưới dải kia.
 
-![Hình 7. Các dải từ 0 tới 95. Số bên trái cho biết dải bắt đầu từ hàng dài bao nhiêu, số ở trên cho biết phải cộng thêm mấy. Vậy hàng 76 nằm ở dải 72, dưới số 4. Ô sẫm là chỗ con số khác với số nằm dưới cùng của cột đó.](figs/07-vi.svg)
+![Hình 7. Các dải từ 0 tới 95. Số bên trái cho biết dải bắt đầu từ hàng dài bao nhiêu, số ở trên cho biết phải cộng thêm mấy. Vậy hàng 76 nằm ở dải 72, dưới +4. Ô sẫm là chỗ con số khác với số nằm dưới cùng của cột đó.](figs/07-vi.svg)
 
 Ở đây có lặp lại thật, chỉ là rất muộn. Có mười bốn chỗ lệch, và chỗ lệch cuối cùng là hàng 70. **Từ 71 trở đi, thêm mười hai con ky thì hàng vẫn mang số cũ.** Trong truyện này ta không tự tính các số ấy. Chúng lấy từ cuộn giấy, theo cùng quy tắc đã cho hàng 4 mang số 1.
 

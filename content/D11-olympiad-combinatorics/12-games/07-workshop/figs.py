@@ -14,7 +14,7 @@ TEXT = {
                 'The arcade from above: a long street with halls 1 to 11 on both sides, the door at the land end and the round room 12 at the sea end',
                 'Twelve lamps with the colours red, yellow, blue in turn, number five is dark, and below them ten levers with three wires each']),
     'vi': dict(
-        ruler='thước', answer='đáp', middle='tâm', other='xu của người kia', heap='đống', chair='chiếc ghế trống', sea='biển', land='đất liền', door='cửa',
+        ruler='thước', answer='chỗ đáp lại', middle='tâm', other='xu của người kia', heap='đống', chair='chiếc ghế trống', sea='biển', land='đất liền', door='cửa',
         red='đỏ', yellow='vàng', blue='xanh', lever='mười cần gạt, mỗi cần ba ngọn', lit='sáng',
         titles=['Chiếc bàn tròn bằng giấy với hai nếp gấp, một đồng xu ở tâm, thước đi qua một đồng xu khác và qua tâm, phía đối diện có vòng tròn nét đứt',
                 'Ba đống có 3, 4 và 5 viên sỏi trên bàn, phía sau là chiếc ghế trống vắt áo vest trắng',
@@ -105,9 +105,9 @@ def skittles(t, num):
 
 
 def squared_paper(t, num):
-    n, u = 10, 34
-    s = Sheet(700, 400)
-    x0, y0 = 195, 358
+    n, u = 14, 26
+    s = Sheet(700, 406)
+    x0, y0 = 168, 372
 
     def at(c, r):
         return x0 + u * (c + .5), y0 - u * (r + .5)
@@ -120,11 +120,11 @@ def squared_paper(t, num):
         for a, b in ((1, 0), (0, 1), (1, 1)):
             k = min(n - 1 - (x if a else 0), n - 1 - (y if b else 0))
             (x1, y1), (x2, y2) = at(x, y), at(x + a * k, y + b * k)
-            s.line(x1 + 15 * a, y1 - 15 * b, x2 + 12 * a, y2 - 12 * b, colour, 2.4)
+            s.line(x1 + 12 * a, y1 - 12 * b, x2 + 9 * a, y2 - 9 * b, colour, 2.2)
     for x, y in crosses:
         cx, cy = at(x, y)
         for d in (1, -1):
-            s.line(cx - 9, cy - 9 * d, cx + 9, cy + 9 * d, '#ffffff', 3.5)
+            s.line(cx - 7, cy - 7 * d, cx + 7, cy + 7 * d, '#ffffff', 3)
     for i in range(n):
         s.text(x0 + u * (i + .5), y0 + 24, i, GREY, size=17, bold=True)
         s.text(x0 - 16, y0 - u * (i + .5) + 6, i, GREY, size=17, bold=True)

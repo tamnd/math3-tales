@@ -40,7 +40,7 @@ To find out, lay each heap in groups of 4, 2 and 1 (12.4). If each group has a p
 ::: {.play #three-heaps}
 ![Figure 2. The first deal: heaps of 3, 4 and 5. Say who is to begin before you touch a pebble.](figs/02-en.svg)
 
-On paper: play the four deals 3, 4, 5, then 2, 4, 6, then 4, 5, 6, then 1, 6, 7 with beans, against a friend. Each time you decide who begins. Two of the four deals you can win only if you let the friend begin. Which two?
+On paper: play the four deals 3, 4, 5, then 2, 4, 6, then 4, 5, 6, then 1, 6, 7 with beans, against a friend. Each time you decide who begins. In two of the four deals the person who begins loses, if the other person makes no mistake. Which two?
 :::
 
 If you have pen caps, set them up as skittles. A finger knocks down one cap, or two that stand side by side. Here a number belongs to each row, and two rows are bad for the person who has to move if their numbers are equal (12.6). With three rows you treat the three numbers like three heaps of beans.
@@ -63,10 +63,10 @@ Play a few times. Then stop playing and begin at the end, as with the strip for 
 
 1. Make a cross in the corner. Whoever has to move there has lost already.
 2. From which squares can one reach the corner in one move? From the whole bottom row, from the whole left column, and from the slanting line that goes up to the right. All these squares are good for the person who has to move. Draw a pencil line through them.
-3. Look for the free square that is nearest to the corner. From it one can reach only squares with a line through them. So it is bad, and it gets a cross. There are two such squares, and they are mirror images: column 1, row 2 and column 2, row 1.
-4. Draw the lines from the new crosses: to the right, up, and slanting up to the right. Then look for the next free square.
+3. Look for a free square from which every move leads to a square with a line through it. In column 1 the rows 0 and 1 have a line through them, and row 2 has none. So column 1, row 2 is bad and gets a cross. Its mirror image, column 2, row 1, gets one too.
+4. Draw the lines from the new crosses: to the right, up, and slanting up to the right. Then go to the first column that has no cross, and go up in it to the first square without a line.
 
-![Figure 4. The first three crosses and their lines. Each square with a line through it is good for the person who has to move. Where does the next cross go?](figs/04-en.svg)
+![Figure 4. The cross in the corner, the first cross after it with its mirror image, and the lines of all three. Each square with a line through it is good for the person who has to move. Where does the next cross go?](figs/04-en.svg)
 
 Go on until the sheet is full. Write down only the crosses in which the first number is the smaller one.
 
@@ -97,8 +97,8 @@ Look at the last column before you draw the third cross. Then look at the two co
 **Answers.**
 
 1. Yes. The bad piles are 0, 3, 6, 9. You take one and leave nine.
-2. No. One pebble is bad now, and so the bad piles are 1, 4, 7 and 10. Whatever is taken from ten, you answer with the rest up to three.
-3. The second one. After the first move the ring is open, and a row of 11 or of 10 petals is left. Now the second person takes the middle, one petal or two, and two equal rows remain. From there on he or she copies.
+2. No. One pebble is bad now, and so the bad piles are 1, 4, 7 and 10. If the other person takes one from the ten, you take two, and if they take two, you take one. Then seven are left, and later four and one.
+3. The second one. After the first move the ring is open, and a row of 11 or of 10 petals is left. Now the second person takes the middle, one petal or two, and two equal rows remain. From there on that person copies.
 4. Slantwise to the left and down. Count columns and rows from 0. Then the squares are bad in which both numbers are even. The king stands on 7, 7 and goes to 6, 6.
 5. The groups are 4 and 1, then 4 and 2, then 4, 2 and 1. Three fours are one too many. So one of them has to go, and the heap keeps what cancels the two others: make the 5 into 1, or the 6 into 2, or the 7 into 3.
 6. The last piece of the upper row. Then the lower row is one longer than the upper one. Whatever the other person leaves, you can bring it back to this shape, until only the bitter piece is there.
@@ -114,7 +114,13 @@ Look at the last column before you draw the third cross. Then look at the two co
 
 *The coin on squared paper.* The crosses are 1 and 2, 3 and 5, 4 and 7, 6 and 10, 8 and 13. The differences are 1, 2, 3, 4, 5. The smaller number is each time the smallest that has not been used. So from column 6, row 9 you go slantwise to column 4, row 7.
 
-*Why the rule goes on for ever.* Each number comes in exactly one pair, and each difference too. So no move leads from a cross to a cross, for a straight move keeps one of the two numbers and a slanting one keeps the difference. Now take a square without a cross, with the smaller number $x$ and the larger number $y$. If $x$ is the larger number of its pair, make $y$ into the smaller one. If $x$ is the smaller number of its pair and $y$ is too large, make $y$ smaller until it fits. And if $y$ is too small, the difference belongs to an earlier pair, and the slanting move leads there.
+*Why the rule goes on for ever.* The smaller number of a new pair is the smallest that has not been used, and the difference grows by one. So no number is left out. No number comes twice either, for the smaller number is new, and the larger one is larger than all before it. So each number is in exactly one pair, and each difference comes once.
+
+Now no move leads from a cross to a cross, for a straight move keeps one of the two numbers and a slanting one keeps the difference. And from each square without a cross some move leads to a cross. If both numbers are equal, go slantwise into the corner. If not, look for the pair of the smaller number. There are three cases.
+
+1. It is the larger number of its pair. Example: 2 and 6. The 2 belongs to the 1, so make the 6 into 1.
+2. It is the smaller number of its pair, and the other number is too large. Example: 3 and 9. The 3 belongs to the 5, so make the 9 into 5.
+3. It is the smaller number of its pair, and the other number is too small. Example: 6 and 9. The 6 belongs to the 10, so the difference 3 is smaller than the difference of that pair. Then it belongs to an earlier pair, here 4 and 7, and the slanting move leads there.
 :::
 
 ## The notebook of the chapter
@@ -130,7 +136,7 @@ On the white jacket they found a button that was about to fall off. While somebo
 | The two tables | What if there are two different games? | Give each position the smallest missing number | The last move has to win |
 | The skittles | What if one game becomes two? | Fill the table from short rows to long ones | A repetition may come late, and it needs a proof |
 
-All six have one thing in common. A game without luck is decided before it begins, if nobody makes a mistake. And one finds out how by starting where it stops.
+All six have the same rules in the background: two people, no luck, nothing hidden, and the game must end. Then it is settled before the first move who wins if nobody makes a mistake. One finds out by starting where the game stops.
 
 ::: {.verse}
 **Look Back**
@@ -141,9 +147,9 @@ All six have one thing in common. A game without luck is decided before it begin
 |     So mark that square in black.
 |
 | And every square that sees a black
-|     Is white, and good for you.
-| But one that looks at white alone
-|     Is painted black there too."
+|     Stays white: there you can win.
+| But if a square sees only white,
+|     Then put the black ink in."
 |
 | We marked our way from back to front
 |     Until the board was done.
@@ -157,11 +163,11 @@ There is no thirteenth hall. Behind the round room come a railing, a life belt a
 
 ![Figure 5. The arcade from above. The round room is at the sea end, the door with the twelve lamps at the land end, and the numbers are the chapters of this volume.](figs/05-en.svg)
 
-It is a good way to remember something. In front of each hall they stopped for a moment and asked only one thing: by what does one notice that a problem belongs in here?
+In front of each hall they stopped for a moment and asked: by what does one notice that a problem belongs in here?
 
 | Hall | You notice | Then |
 |---|---|---|
-| 12. The Round Room | Two people, no luck, and the game must end | Start at the end and mark what is bad |
+| 12. The Round Room | Two people, no luck, nothing hidden, and the game must end | Start at the end and mark what is bad |
 | 11. The Workshop under the Stairs | Something is to be possible, or the largest | Build it, and show that nobody can do better |
 | 10. Nails and String | Points and lines without measures | Lay a string round them, turn a line, cut into triangles |
 | 9. Ropes round the Ring | Each two are joined or not joined | Draw dots and lines, and forget the rest |
@@ -174,9 +180,9 @@ It is a good way to remember something. In front of each hall they stopped for a
 | 2. Under the Cups | One may move as often as one likes: can it ever? | Find what no move changes |
 | 1. A Wall Full of Puzzles | You notice nothing at all | Write down what is given and what is asked, and try small cases |
 
-With this question the volume began: how does one find a way into a problem that nobody can do at first sight? The last line of the table is the answer for every first minute. The eleven others are tools, and a problem doesn't say which one it wants. Often two of them are needed: in this chapter the coins took an answer from the mirror, and the skittles took a proof from the small cases.
+The last line of the table is for every first minute. The eleven others are tools, and a problem doesn't say which one it wants. Often two of them are needed: in this chapter the coins took an answer from the mirror, and the skittles took a proof from the small cases.
 
-But the volume had a second question, and it is the one that the visitors along the windows forget most easily. How do you know that you have finished? A hundred failed tries don't show that something is impossible, and a good example doesn't show that there is no better one. One needs a reason for all cases, also for those that nobody has tried. Everybody who read a proof in these halls has done just this: waited with the applause until no case was left.
+And how do you know that you have finished? A hundred failed tries don't show that something is impossible, and a good example doesn't show that there is no better one. One needs a reason for all cases, also for those that nobody has tried.
 
 In the first hall, in front of the wall of cork with its slips of paper, stood the champion in shirtsleeves. That was how they spent their day off. They had sat over one of the slips for three hours, and it had gone wrong, and now they were pinning their sheet to the wall with a small note that said where it broke. Then they took the next slip and began with the smallest case. They looked very happy.
 

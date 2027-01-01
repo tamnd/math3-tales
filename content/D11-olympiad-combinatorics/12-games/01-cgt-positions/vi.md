@@ -103,7 +103,7 @@ Mười lăm đống đầu có quy luật thì cũng chưa nói chắc được
 
 Điều cần chứng minh là: một đống là thế thua khi và chỉ khi số dư của nó bằng 0 hoặc 2. Phải kiểm tra ba việc.
 
-Việc thứ nhất, từ một đống ta cho là thua, không nước nào được dẫn tới một đống thua khác. Từ số dư 0, lấy đi 1, 3 hoặc 4 viên thì số dư thành 6, 4 và 3. Từ số dư 2 thì thành 1, 6 và 5. Trong đó không có 0, cũng không có 2.
+Việc thứ nhất, từ một đống ta cho là thua, không nước nào được dẫn tới một đống khác cũng là thế thua. Từ số dư 0, lấy đi 1, 3 hoặc 4 viên thì số dư thành 6, 4 và 3. Từ số dư 2 thì thành 1, 6 và 5. Trong đó không có 0, cũng không có 2.
 
 Việc thứ hai, từ mọi đống còn lại phải có một nước đưa số dư về 0 hoặc 2. Bảng dưới đây chỉ ra nước ấy, và lần nào sỏi cũng đủ để bốc.
 

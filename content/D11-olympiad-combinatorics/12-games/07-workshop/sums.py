@@ -103,6 +103,8 @@ if __name__ == '__main__':
     assert len(deals) == 343 and sum(heaps(p) for p in deals) == 42
     crosses = [(x, y) for x in range(14) for y in range(x, 14) if coin((x, y))]
     assert crosses == PAIRS
+    # the three cases of the reason: 2 and 6, 3 and 9, 6 and 9
+    assert (1, 2) in PAIRS and (3, 5) in PAIRS and (6, 10) in PAIRS and (4, 7) == (6 - 2, 9 - 2) and (4, 7) in PAIRS
     # the rule: the smallest number that is not used yet, and the difference one larger
     used, found = {0}, [(0, 0)]
     for k in range(1, 30):

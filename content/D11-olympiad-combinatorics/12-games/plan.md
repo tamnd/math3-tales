@@ -4,7 +4,7 @@ D11, Chapter 12, sections 12.1 to 12.6 and the workshop. This page is for writer
 
 The place is the round room at the sea end of the pier. It has windows on all sides, one round table, and the sea under the floor. Alice, Oliver and Professor Abel are there. The guest of each tale is the champion, who wears a white suit, is polite and has no name. In English the champion is "they". The tales share the room and the people. They share no plot, and nobody keeps a score.
 
-The thought of the chapter: a game without luck is decided before it begins, and one finds the winner by starting at its end.
+The thought of the chapter: a game with no luck and nothing hidden that must end is decided before it begins, and one finds the winner by starting at its end.
 
 ## Rules of each game
 
@@ -43,7 +43,7 @@ Two players move in turn, nobody may pass, and both have the same moves.
 | 12.4 | Two equal heaps are bad for the one who moves, and a third heap spoils the plan | It is good to make two heaps equal | 3, 4, 4 becomes 4, 4 |
 | 12.4 | Each heap is laid in groups of 4, 2 and 1, each at most once, in one way only | Equal heaps are the only pairs | Gloves |
 | 12.4 | From a position in which all groups have a partner each move breaks a pair | The other player may keep the pairs | A table with each move from 1, 4, 5 |
-| 12.4 | From each other position one move mends all pairs | One needs several moves to put it right | The largest single group |
+| 12.4 | From each other position one move mends all pairs | One needs several moves to put it right | The largest single size |
 | 12.4 | The sum without carrying is the short way to write the pairs | Binary numbers are the reason | Three lines of 0 and 1 |
 | 12.4 | If at most two pebbles may be taken, the plan fails, because the mending move can need more | The pairs decide each game with heaps | 1, 1, 3 |
 | 12.5 | Good and good can be good or bad together | Two good games are good together | Piles of 1 and 1, and of 2 and 1 |
@@ -51,7 +51,7 @@ Two players move in turn, nobody may pass, and both have the same moves.
 | 12.5 | Number 0 is the same as bad | 0 means that no pebble is left | The pile of 3 on the left table |
 | 12.5 | Two games with equal numbers are bad together: each move makes the numbers different, and one move makes them equal again | The rule of the smallest number is an agreement | Five answers to the champion |
 | 12.5 | The numbers of more games work like the heaps of 12.4, also if a number grows | A larger number breaks the plan | A step up that one takes back |
-| 12.5 | If the last move loses, or if the players have different moves, the numbers do not decide | The numbers decide each game | Two piles with one pebble each |
+| 12.5 | If the last move loses, or if the players have different moves, the numbers do not decide | The numbers decide each game | Two piles with one pebble each, and the skittle rows of 4 and 8, which both have number 1 |
 | 12.6 | One row: hit the middle and copy | The longer the row, the harder the game | A ball that comes back along the wall |
 | 12.6 | A move can cut a row into two rows, and two rows are two games at once | A row stays one game | The skittle in the middle |
 | 12.6 | A row of 1 and a row of 4 have the same number, so the second player wins | Only equal things cancel | The champion stands up too late |
@@ -67,10 +67,13 @@ The champion has a day off, and the visitors run the table. Experiments: coins o
 | English | Vietnamese |
 | --- | --- |
 | position | thế |
-| good or bad for the one who has to move | thế thắng, thế thua (cho người sắp đi) |
+| good or bad for the one who has to move | thế thắng, thế thua (đối với người sắp đi) |
 | first player, second player | người đi trước, người đi sau |
 | heap, pile, pebble | đống sỏi, viên sỏi |
-| strategy stealing | mượn chiến lược |
+| strategy stealing | đánh cắp chiến lược (Alice mượn nước đáp) |
+| copy | bắt chước |
+| answer, answering move | nước đáp |
+| single size (an odd number of heaps have it) | cỡ lẻ đôi |
 | groups of 4, 2, 1 | nhóm 4, nhóm 2, nhóm 1 |
 | sum without carrying | tổng Nim |
 | smallest missing number | số tự nhiên nhỏ nhất còn thiếu, mex |
