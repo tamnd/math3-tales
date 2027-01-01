@@ -12,7 +12,7 @@ Each tale has its day. Monday is 14.1, Saturday is 14.6, and on Sunday the works
 | --- | --- | --- | --- |
 | 14.1 Parametrized surfaces | A rule $\mathbf r(u,v)$ gives a place in space for two numbers | A place in space always needs three | Oliver holds the patch and has lost the tent |
 | 14.1 | If one number is held still, the other draws a thread. The two arrows $\mathbf r_u$, $\mathbf r_v$ lie along the threads | One thread says how the cloth runs | The two threads through the patch at $(2,2)$ |
-| 14.1 | The two arrows must not lie on one line, or there is no board there | Each rule with two numbers is a surface | The bad spot at the top of the ball tent belongs to the names, the tip of the hat belongs to the hat |
+| 14.1 | If the two arrows do not lie on one line, there is a board (a regular point). If they do, the recipe fails, and one must look in another way | Each rule with two numbers is a surface | The bad spot at the top of the ball tent belongs to the names, the tip of the hat belongs to the hat |
 | 14.1 | Ball, tyre and hat need two turns, or a turn and a length | Each surface is a height over the ground | The ball tent, the tyre, the hat |
 | 14.2 Normal vectors | $\mathbf r_u\times\mathbf r_v$ is square to both threads, and its length is the area of the board | The pole stands straight up | The pole on the wet cloth |
 | 14.2 | For a height $f$ the pole is $(-f_x,-f_y,1)$ | | The poles of the big tent are $(u,v,1)$ |
@@ -52,4 +52,4 @@ Each tale ends with the question of the next one. The workshop ends at the net o
 - The wind is $(2,0,0)$, the same in 14.5 and in the workshop.
 - Right hand rule: $\mathbf r_u\times\mathbf r_v$, in this order. If the order changes, the sign changes.
 - Colours: the thread along which $u$ grows is orange (it has a fixed $v$), the one along which $v$ grows is blue, the pole is green. The helpers `space.py` and `round.py` in this folder draw boards, poles and shaded balls for all the tales.
-- What is taken on trust, and the tales say so: the right hand rule (14.2), that the sums with the boards settle down, and that triangles whose poles approach the poles of the surface give the right area (14.3, 14.4), that a smooth closed skin has an inside and an outside (14.5), and that two regular books of one surface are joined by a change of numbers (14.6).
+- What is taken on trust, and the tales say so: the right hand rule (14.2), that the sums with the boards settle down, and that triangles whose poles approach the poles of the surface give the right area (14.3, 14.4), that the middle of a triangle lies two thirds of the way from a corner, and that a skin balances at its average height, which is a law of physics (14.4), that a smooth closed skin has an inside and an outside (14.5), and that two regular books of one surface are joined by a change of numbers (14.6).

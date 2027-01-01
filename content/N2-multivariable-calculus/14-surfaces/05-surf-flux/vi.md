@@ -80,7 +80,7 @@ Với cơn gió tối hôm trước, thông lượng qua cả chiếc lều kín
 | $y=1$ và $y=0$ | $(0;1;0)$ và $(0;-1;0)$ | $1$ và $0$ | $1$ và $0$ |
 | $z=1$ và $z=0$ | $(0;0;1)$ và $(0;0;-1)$ | $1$ và $0$ | $1$ và $0$ |
 
-![Hình 4. Chiếc hộp được tách ra một chút. Mỗi mặt màu cam cho thoát ra 1. Ba mặt màu xanh gặp nhau ở góc (0; 0; 0), được chấm một chấm trên mỗi mặt, và không có gì đi qua ba mặt ấy.](figs/04-vi.svg)
+![Hình 4. Chiếc hộp được tách ra một chút. Mỗi mặt màu cam cho thoát ra 1. Ba mặt màu xanh dương gặp nhau ở góc (0; 0; 0), được chấm một chấm trên mỗi mặt, và không có gì đi qua ba mặt ấy.](figs/04-vi.svg)
 
 Cộng lại là $3$. Vậy mỗi giây gió đi ra nhiều hơn đi vào ba mét khối, và ở đâu đó trong hộp phải có thêm khí mới. Với quả bóng bán kính $a$ quanh $(0;0;0)$ thì tính còn nhanh hơn. Ở đó gió thổi thẳng ra ngoài, dọc theo cây sào, và ở đâu trên vỏ cũng dài $a$. Vậy thông lượng bằng $a$ nhân diện tích, $a\cdot4\pi a^2=4\pi a^3$. Số này gấp ba thể tích quả bóng, $\frac43\pi a^3$, mà với chiếc hộp ta cũng được gấp ba thể tích. Alice ghi bên cạnh một dấu hỏi. Câu trả lời là một định lý lớn, nằm ở Chương 15.
 

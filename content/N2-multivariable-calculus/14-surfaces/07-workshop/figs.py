@@ -50,9 +50,10 @@ def found(t, num):
         scrap(s, x, y, 13, i)
     s.curve([(395 + 1.15 * k, 226 + 12 * sin(k / 14)) for k in range(0, 100, 2)], INK, 13), s.curve([(395 + 1.15 * k, 226 + 12 * sin(k / 14)) for k in range(0, 100, 2)], '#f7f1e3', 10)
     s.text(470, 186, t['out'], size=15, bold=True), s.line(464, 192, 464, 204, GREY, 1.5)
-    s.add(f'<rect x="560" y="116" width="100" height="134" fill="none" stroke="{INK}" stroke-width="14"/><rect x="560" y="116" width="100" height="134" fill="none" stroke="#c9a06a" stroke-width="10"/>')
-    for y in (150, 180, 210):
-        s.arrow(530, y, 636, y, BLUE, 2.5)
+    # the children are 1.4 m tall, so the opening of one square metre is 65 wide
+    s.add(f'<rect x="575" y="{g - 74}" width="75" height="75" fill="none" stroke="{INK}" stroke-width="12"/><rect x="575" y="{g - 74}" width="75" height="75" fill="none" stroke="#c9a06a" stroke-width="8"/>')
+    for y in (194, 213, 232):
+        s.arrow(545, y, 634, y, BLUE, 2.5)
     return s
 
 
@@ -78,6 +79,8 @@ def frame(t, num, angle=20):
         s.arrow(24, y, 92, y, BLUE, 2.5)
     s.text(58, 38, t['wind'], BLUE, bold=True)
     s.line(x0 - sin(a) * half, y0 - cos(a) * half, x0 + sin(a) * half, y0 + cos(a) * half, INK, 8)
+    s.line(x0, y0, x0 + 110, y0, BLUE, 2, '6 5')
+    s.curve([(x0 + 50 * cos(p), y0 - 50 * sin(p)) for p in steps(0, a, 30)], GREEN, 2)
     s.arrow(x0, y0, x0 + 80 * cos(a), y0 - 80 * sin(a), GREEN, 4.5)
     s.text(x0, 286, f'{t["angle"]} {angle}°', GREEN, bold=True)
     s.rect(440, 70, 180, 160, '#f6f1e6', GREY, 1.5, 8), s.text(530, 168, '?', GREY, size=56, bold=True)

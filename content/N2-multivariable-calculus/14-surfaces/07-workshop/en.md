@@ -11,27 +11,27 @@ There was the peel of the oranges that the guests had eaten last. There was a st
 
 ![Figure 1. What the feast has left behind.](figs/01-en.svg)
 
-You can do all three experiments at home. Each begins with a guess, so write your guess down before you begin. The results stand after the answers to the puzzles.
+You can do all three experiments at home. Write down a guess before you begin each of them. The results stand after the answers to the puzzles.
 
 ## The laboratory
 
-### The first experiment: how many circles fit into an orange?
+### The first experiment: the peel and its circles
 
-You need an orange that is as round as possible, a knife, paper and a pencil. An adult should cut. Cut the orange through the middle. Press one half with its cut face on the paper and draw round it. Draw this circle six times. Now you may eat the orange, but keep the peel.
+On Wednesday the formula $4\pi a^2$ promised that the skin of a ball is four times its flat disc. Does an orange keep that promise? You need an orange that is as round as possible, a knife, paper and a pencil. An adult should cut. Cut the orange through the middle. Press one half with its cut face on the paper and draw round it. Draw this circle six times. Now you may eat the orange, but keep the peel.
 
 Tear the peel into pieces as small as a thumbnail. Lay them into the first circle, flat and edge to edge, with no gaps and none on top of another. When it is full, go on with the second circle.
 
 ![Figure 2. Half an orange and six empty circles, each as large as the cut.](figs/02-en.svg)
 
-- How many circles does the whole peel fill?
+- How near does your peel come to four full circles?
 - Why do the pieces have to be small? Try first to press one large piece quite flat.
-- From a second orange somebody cuts a cap at the top. It is as high as a quarter of the whole orange. How much of a circle does its peel fill?
+- And now a new question. From a second orange somebody cuts a cap at the top. It is as high as a quarter of the whole orange. How much of a circle does its peel fill? Guess first.
 
 ### The second experiment: the sash made of paper
 
 You need a sheet of paper, scissors, glue and a pencil. Cut three strips along the long side, about $30$ centimetres long and $4$ centimetres wide. Glue the first one to a plain ring. Before you glue the other two, turn one end over by half a turn, as Nell did with the sash. Let the glue dry.
 
-- Write OUT on the plain ring, again and again, each word close behind the one before and on the same face, until you are back at the place of the first word. Do the same on the first twisted ring. Where is your last word now?
+- Write OUT on the plain ring, again and again, each word close behind the one before and on the same face, once round to the place of the first word. Do the same on the first twisted ring, and stop there too after one round. Where is your last word now?
 - Draw a line along the middle of the first twisted ring until the pencil is back at its start. How often does it pass the seam?
 - Cut the plain ring along its middle line. That makes two rings. What will the twisted one make? Guess, and then cut it along your pencil line.
 - Cut the second twisted ring too, but not in the middle. Keep to one third of the width from the edge, and go on until the cut meets itself.
@@ -44,7 +44,7 @@ A wind blows straight east with $2$ metres per second. The window frame has an o
 - And what happens if one turns the frame further than $90°$?
 
 ::: {.play #frame-wind}
-![Figure 3. The frame from above. The pole is turned out of the wind by 20 degrees. How much goes through stays covered until you have guessed.](figs/03-en.svg)
+![Figure 3. The frame from above. The dashed line shows the direction of the wind, and the pole is turned away from it by 20 degrees. How much goes through stays covered until you have guessed.](figs/03-en.svg)
 
 On paper: draw lines for the wind from left to right. Lay a stick of $10$ centimetres on them, as the frame seen from above. Draw its pole and measure the angle between the pole and the lines. Then measure how wide the stick is across the wind, from the highest line that it touches to the lowest. With $10$ centimetres all the wind goes through, with $5$ it is half. Here are the first three tries:
 
@@ -56,6 +56,8 @@ On paper: draw lines for the wind from left to right. Lay a stick of $10$ centim
 :::
 
 ## Puzzles
+
+Puzzles 6 to 9 are harder than the others.
 
 1. A slanted lawn has the height $1+2x+2y$ over a square metre of ground. How many square metres of grass does the gardener mow? How much rain does the lawn catch in a minute, if one litre falls on each square metre of ground?
 2. Nell sews bands with one, two, three, four and five half twists. On which of them can one put labels OUT without trouble?
@@ -72,15 +74,15 @@ On paper: draw lines for the wind from left to right. Lay a stick of $10$ centim
 **Answers.**
 
 1. The pole is $(-2,-2,1)$ everywhere, with the length $3$. So he mows $3$ square metres. The rain sees only the shadow, and that is one square metre: one litre per minute.
-2. On those with two and with four half twists. Each half twist brings the label to the other side once. After an even number of them the last label lies on the side of the first.
+2. On those with two and with four half twists. Each half twist brings the label to the other side. After an even number of them the last label lies on the side of the first.
 3. The height falls by $\frac43$ for each metre outward. So the length of the pole is $\sqrt{1+\frac{16}9}=\frac53$, and the area is $\frac53\cdot9\pi=15\pi\approx47.1$. Cut open, the hat is a piece of a disc of radius $5$, because the way from the tip to the edge is $\sqrt{9+16}=5$. The whole disc has the edge $10\pi$, and the hat has only $6\pi$ of it. So it is $\frac6{10}$ of $25\pi$, and that is $15\pi$ too.
 4. His first thread runs upward and no longer downward, so the first arrow has turned round and the second has not. The determinant is $-1$, and his poles stand inside. The area is still $4\pi a^2$. For the flux he gets $-4\pi a^3$, because he counts what comes in.
 5. On the wall the pole points straight out from the axis, and the part of the arrow along it is $a$. That gives $a\cdot2\pi ah=2\pi a^2h$. On the lid it is $h$, which gives $h\cdot\pi a^2$, and on the bottom $0$. Together $3\pi a^2h$, three times the volume, as with the box and the ball.
 6. All round the tube the average of $\cos\varphi$ is $0$, so the average length of the pole is $3$, and the area is $3\cdot2\pi\cdot2\pi=12\pi^2\approx118.4$. For the outer half $\varphi$ runs from $-\frac\pi2$ to $\frac\pi2$, and there the integral of $3+\cos\varphi$ is $3\pi+2$. So it has $2\pi(3\pi+2)\approx71.8$, and $46.7$ are left for the inner half.
 7. The light goes along the pole, and its length is the same everywhere on the shade. So the flux is $\frac1{d^2}\cdot4\pi d^2=4\pi$, for the radius $1$, for $5$ and for every other one. The shade is larger, and the light is thinner by the same factor.
 8. The sphere looks the same from all three directions, so all three integrals are equal. Their sum is $\iint(x^2+y^2+z^2)\,dS=a^2\cdot4\pi a^2$, because on the sphere $x^2+y^2+z^2=a^2$. So each of them is $\frac43\pi a^4$.
-9. Cut the hat from the tip to the edge into many narrow triangles. At the part $t$ of its height, counted from the edge, such a triangle is only $1-t$ times as wide as at the base. The integral of $t(1-t)$ from $0$ to $1$ is $\frac16$, that of $1-t$ is $\frac12$, and the first divided by the second gives its balance point, at the part $\frac13$. All the triangles stand alike, so the whole hat balances at a third of its height too, at $\frac43$.
-10. That it is an accident. The short bases make the area too small, the leaning makes it too large, and with three layers both happen to be almost equal. With $2$ layers it is $6.193$, with $4$ it is $6.400$, and with more layers it goes on growing. A method is good if the mistake gets smaller and smaller, and not if it is small once.
+9. Cut the hat from the tip to the edge into many narrow triangles. A triangle balances at its middle, and from Thursday we know where that is: two thirds of the way from the tip to the base. So it is at a third of the height. All the triangles stand alike, so the whole hat balances at a third of its height too, at $\frac43$.
+10. It is an accident. The short bases make the area too small, the leaning makes it too large, and with three layers both happen to be almost equal. With $2$ layers it is $6.193$, with $4$ it is $6.400$, and with more layers it goes on growing. One small mistake proves nothing. The mistake has to go to $0$ when the pieces become smaller.
 
 *The orange.* The whole peel fills four circles. With a real orange you get a little less or a little more, because it is not quite round and because you leave gaps. One can see the four if one cuts the orange in thought into four slices of the same height. Each slice is $\frac a2$ high, if $a$ is the radius, and has the area $2\pi a\cdot\frac a2=\pi a^2$. That is one circle. So the cap of the third question fills one circle too, although it looks small. A large piece does not become flat without tearing or making a bump. A small one is nearly flat already, and that is the reason why Nell's boards work.
 
@@ -88,11 +90,11 @@ On paper: draw lines for the wind from left to right. Lay a stick of $10$ centim
 
 *The paper.* On the plain ring all words are on one face. On the twisted one the last word lies behind the first. The pencil passes the seam twice before it is back at its start, and then it has been on both faces of the paper, without ever crossing the edge.
 
-Cut along the middle, the twisted ring stays in one piece. It becomes a single ring, twice as long and half as wide. The reason is at the seam: because of the half turn the upper half of the strip is glued to the lower half. So whoever walks on the upper half comes to the lower one after one round, and only then back to the upper one. This long ring has two sides again. On the way round it meets the half twist twice, so the label comes back on its own side.
+Cut along the middle, the twisted ring stays in one piece. It becomes a single ring, twice as long and half as wide. The reason is at the seam: because of the half turn the upper half of the strip is glued to the lower half. So whoever walks on the upper half comes to the lower one after one round, and only then back to the upper one. This long ring has two sides again. On the way round it meets the half twist twice, so the label comes back on its own side. Do not be surprised if you count the half twists in your hand and find four. Two are the old one, passed twice. The other two come from the long ring itself, which has to run twice round the same loop. Four is an even number too.
 
 ![Figure 5. The strip before gluing. A comes to A and B to B, so the orange half goes on in the blue one.](figs/05-en.svg)
 
-If you cut at a third of the width, the cut goes round twice before it meets itself. Two rings come out, and they hang in each other. One is as long as before and has one side only, for it is the middle third of the old band. The other one is twice as long.
+If you cut at a third of the width, the cut goes round twice before it meets itself. Two rings come out, and they hang in each other. That they hang together we only see here, we do not prove it. One is as long as before and has one side only, for it is the middle third of the old band. The other one is twice as long.
 
 *The window.* Half of the wind is at $60°$, and not at $45°$.
 
@@ -111,11 +113,11 @@ If $\alpha$ (the Greek letter alpha) is the angle, then $2\cos\alpha$ cubic metr
 
 ## The notebook of the chapter
 
-Alice wrote the week on one page, and laid a piece of peel between the leaves. By evening the page had a round stain.
+Alice wrote the whole week on one page.
 
 | Tale | The question | The answer | Take care |
 |---|---|---|---|
-| Two Threads on the Cloth | How does one name a place on a bent cloth? | By two numbers: $\mathbf r(u,v)$, and two arrows $\mathbf r_u$, $\mathbf r_v$ | If both arrows lie on one line, the cloth is no surface there |
+| Two Threads on the Cloth | How does one name a place on a bent cloth? | By two numbers: $\mathbf r(u,v)$, and two arrows $\mathbf r_u$, $\mathbf r_v$ | If both arrows lie on one line, the recipe for the pole fails there, and we must look in another way |
 | The Pole Square to the Cloth | How does the cloth lean? | $\mathbf r_u\times\mathbf r_v$ is square to it, and its length is the area of the board | At the tip of a hat there is no such pole |
 | How Much Cloth? | How large is a bent skin? | Add up the lengths of the poles: $\iint\lVert\mathbf r_u\times\mathbf r_v\rVert\,du\,dv$ | To touch is not enough, as the lantern shows |
 | A Wet Sail | How much water does the sail hold? | Wetness times area: $\iint f\,dS$ | Skin and solid have different balance points |
@@ -127,10 +129,10 @@ Alice wrote the week on one page, and laid a piece of peel between the leaves. B
 
 | Four circles hold the orange skin,
 |     The fifth one still lies bare.
-| The window lets the west wind in
-|     As much as it stands square.
+| The window lets the most wind in
+|     When wind and frame meet square.
 |
-| A paper ring was cut in two
+| A twisted ring was cut in two
 |     And would not come apart.
 | The scissors went the whole way through
 |     And came back to the start.

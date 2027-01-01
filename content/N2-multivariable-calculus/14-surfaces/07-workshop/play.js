@@ -13,6 +13,8 @@ Tales.start('frame-wind', (box, lang) => {
     for (let y = 60; y <= 240; y += 30) kids.push(arrow(24, y, 92, y, BLUE, 2.5));
     kids.push(text(58, 38, vi ? 'gió' : 'wind', 18, BLUE, 700));
     kids.push(el('line', { x1: CX - s * L / 2, y1: CY - c * L / 2, x2: CX + s * L / 2, y2: CY + c * L / 2, stroke: INK, 'stroke-width': 8, 'stroke-linecap': 'round' }));
+    kids.push(el('line', { x1: CX, y1: CY, x2: CX + 110, y2: CY, stroke: BLUE, 'stroke-width': 2, 'stroke-dasharray': '6 5' }),
+      el('path', { d: `M ${CX + 50} ${CY} A 50 50 0 0 0 ${CX + 50 * c} ${CY - 50 * s}`, fill: 'none', stroke: GREEN, 'stroke-width': 2 }));
     kids.push(arrow(CX, CY, CX + 80 * c, CY - 80 * s, GREEN, 4.5), text(CX, 286, (vi ? 'góc ' : 'angle ') + `${num(angle, 0)}°`, 18, GREEN, 700));
     if (guess === null) kids.push(el('rect', { x: 440, y: 70, width: 180, height: 160, rx: 8, fill: '#f6f1e6', stroke: GREY }), text(530, 168, '?', 56, GREY, 700));
     else {
