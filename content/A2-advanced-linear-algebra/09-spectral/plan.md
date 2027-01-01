@@ -6,9 +6,10 @@ A2, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. T
 
 - The turner has a square, a tool with two arms at a right angle. It hangs on a nail above the lathe. In 9.4 there are three nails: the cap on the first, the square on the second, the mug on the third. At the end of 9.7 the turner hangs up a second square.
 - A rod is a vector of a basis, and a set-up is a basis. A set-up is good if the rods stand at right angles and have the length 1.
-- The mug of the turner stands on the bed of the lathe. If the tea has rings, the set-up wobbles.
+- The mug of the turner stands on the bed of the lathe. The tea is flat only if the rods stand at right angles and the machine keeps the line of each rod.
 - The plate 1 1 over -1 3 is from 9.1. The plate 2 1 over 1 2 comes in 9.3, 9.5, 9.6 and 9.7, and it has the numbers 3 and 1 on the axes (1, 1) and (1, -1).
 - Number Eight is in 9.2 only.
+- The brass machines in the crate of 9.7 are the three from A1 Chapter 13.
 - Oliver is right in 9.6: his root is a root. In 9.1, 9.2, 9.4 and 9.7 he guesses wrong.
 
 ## The knowledge list
@@ -47,7 +48,7 @@ A2, Chapter 9, sections 9.1 to 9.7 and the workshop. This page is for writers. T
 | 9.6 | Positive: self-adjoint, and $\langle v,Tv\rangle\ge0$ for each push. The number 0 is allowed | Positive means that all entries are positive | 1 2 over 2 1 turns (1, -1) against itself |
 | 9.6 | A positive machine has exactly one positive root | This is only an agreement about a sign | The mirrors, all of them roots of the machine that does nothing |
 | 9.6 | $R^{*}R$ is positive for each $R$ | Positive machines are rare | A squared length is never negative |
-| 9.7 | $T=UP$: first a stretch along axes at right angles, then a machine that keeps lengths | A machine that is not normal has no right angles at all | The crate with the plate -1 -2 over 2 1 |
+| 9.7 | $T=UP$: first a stretch along axes at right angles, then a machine that keeps lengths. It can be a turn or a mirror | A machine that is not normal has no right angles at all | The crate with the plate -1 -2 over 2 1 |
 | 9.7 | $P=\sqrt{T^{*}T}$ comes out of the lengths alone, and is always unique. $U$ is unique if $T$ is invertible | Both parts are a matter of taste | A flat machine with two different turns |
 | 9.7 | The singular value decomposition of a machine: one cross goes in, another cross comes out, and the arms are the singular values | The two crosses are the same | (1, 1) and (1, -1) become (-3, 3) and (1, 1) |
 | 9.7 | The turn can be found by taking the mean again and again | The root must be calculated first | The mean of the plate and its turned inverse |

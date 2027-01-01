@@ -62,12 +62,14 @@ if __name__ == '__main__':
     other = times(TILT, SPIN)
     assert run(other, (1, -1, -1)) == (1, -1, -1) and times(other, times(other, other)) == one3
     assert times(SPIN, times(SPIN, times(SPIN, SPIN))) == one3
-    # the pack of paper: arms 1.618 and 0.618, drawn at 58 degrees and found at 32
+    # the pack of paper: arms 1.618 and 0.618, drawn at 58.3 degrees and found at 31.7
     assert times(flip(SHEAR), SHEAR) == [[1, 1], [1, 2]]
     u, v = (1, GOLD), (-GOLD, 1)
     a, b = run(SHEAR, u), run(SHEAR, v)
     assert isclose(dot(a, b), 0, abs_tol=1e-12) and isclose(hypot(*a) / hypot(*u), GOLD) and isclose(hypot(*b) / hypot(*v), 1 / GOLD)
-    assert round(degrees(atan2(u[1], u[0]))) == 58 and round(degrees(atan2(a[1], a[0]))) == 32 and round(GOLD ** 2, 2) == 2.62
+    steep, low = degrees(atan2(u[1], u[0])), degrees(atan2(a[1], a[0]))
+    assert round(steep, 1) == 58.3 and round(low, 1) == 31.7 and round(steep - low, 1) == 26.6
+    assert round(GOLD ** 2, 3) == 2.618 and round(GOLD ** -2, 3) == 0.382
     assert round(4 * GOLD, 1) == 6.5 and round(4 / GOLD, 1) == 2.5 and dot(run(SHEAR, (1, 0)), run(SHEAR, (0, 1))) == 1
     # puzzles
     star = lambda m: [[complex(x).conjugate() for x in c] for c in zip(*m, strict=True)]  # noqa: E731

@@ -24,17 +24,17 @@ Tales.start('tied-rods', (box, lang) => {
       kids.push(el('rect', { x: X, y: Y, width: 120, height: 84, rx: 8, fill: corner ? (zero[k] ? '#cfe3d3' : '#f4ecd9') : '#ffffff', stroke: corner && zero[k] ? GREEN : INK, 'stroke-width': corner && zero[k] ? 4 : 1.5 }));
       kids.push(text(X + 60, Y + 51, num(x, 2), INK, 25, corner && zero[k]));
     });
-    kids.push(text(496, 36, T('the plate on these rods', 'tấm biển theo hai thanh này'), INK, 17, true), text(560, 76, T('upper corner', 'góc trên'), INK, 15), text(432, 292, T('lower corner', 'góc dưới'), INK, 15));
+    kids.push(text(496, 36, T('the plate on these rods', 'tấm biển theo hai thanh này'), INK, 17, true), text(560, 76, T('upper corner', 'ô góc trên'), INK, 15), text(432, 292, T('lower corner', 'ô góc dưới'), INK, 15));
     svg.replaceChildren(...kids);
     picks.forEach((b, k) => b.setAttribute('aria-pressed', String(k === plate)));
-    const first = T(`First rod at ${deg} degrees. Upper corner ${num(cells[1], 2)}, lower corner ${num(cells[2], 2)}.`, `Thanh thứ nhất ở ${deg} độ. Góc trên ${num(cells[1], 2)}, góc dưới ${num(cells[2], 2)}.`);
+    const first = T(`First rod at ${deg} degrees. Upper corner ${num(cells[1], 2)}, lower corner ${num(cells[2], 2)}.`, `Thanh thứ nhất ở ${deg} độ. Ô góc trên ${num(cells[1], 2)}, ô góc dưới ${num(cells[2], 2)}.`);
     const sum = num(cells.reduce((r, x) => r + x * x, 0), 2);
     let more = T(' Keep turning.', ' Xoay tiếp đi.');
     if (zero[1] && zero[2]) more = T(' Both are 0, and the tea lies still.', ' Cả hai bằng 0, mặt trà phẳng lặng.');
-    else if (zero[2]) more = T(' The first rod lies on a kept line, but the upper corner is left.', ' Thanh thứ nhất nằm trên một đường được giữ lại, nhưng góc trên vẫn còn.');
-    else if (zero[1]) more = T(' The second rod lies on a kept line, but the lower corner is left.', ' Thanh thứ hai nằm trên một đường được giữ lại, nhưng góc dưới vẫn còn.');
-    else if (small[1] || small[2]) more = T(' One corner is nearly 0, and the last bit is lost in the rounding.', ' Có một góc gần bằng 0, phần lẻ bị làm tròn mất.');
-    say.textContent = first + more + T(` The squares of all four add up to ${sum}.`, ` Tổng bình phương của cả bốn số là ${sum}.`) + (tried.size < 4 ? '' : T(' Watch the upper corner minus the lower one while you turn.', ' Vừa xoay vừa xem hiệu của góc trên và góc dưới.'));
+    else if (zero[2]) more = T(' The first rod lies on a kept line, but the upper corner is not 0.', ' Thanh thứ nhất nằm trên một đường máy giữ nguyên, nhưng ô góc trên vẫn khác 0.');
+    else if (zero[1]) more = T(' The second rod lies on a kept line, but the lower corner is not 0.', ' Thanh thứ hai nằm trên một đường máy giữ nguyên, nhưng ô góc dưới vẫn khác 0.');
+    else if (small[1] || small[2]) more = T(' One corner is nearly 0, and the last bit is lost in the rounding.', ' Có một ô góc gần bằng 0, phần lẻ bị làm tròn mất.');
+    say.textContent = first + more + T(` The squares of all four add up to ${sum}.`, ` Tổng bình phương của cả bốn số là ${sum}.`) + (tried.size < 4 ? '' : T(' Watch the upper corner minus the lower one while you turn.', ' Vừa xoay vừa xem hiệu của ô góc trên và ô góc dưới.'));
   }
   box.append(svg, say, el('div', { class: 'row' }, ...picks), el('div', { class: 'row' }, slide)); draw();
 });
