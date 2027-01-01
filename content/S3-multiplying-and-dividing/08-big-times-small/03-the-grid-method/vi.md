@@ -1,0 +1,99 @@
+---
+title: Một chiếc khay, hai chiếc xe
+form: 2
+quote: "Ai cũng bảo tôi sẽ đi xa. Chẳng ai hỏi tôi rẽ ở góc sân kiểu gì."
+by: "Chiếc khay dài"
+---
+
+Trên xe của bác Quin có một cái khay gửi ra tàu, mà khay dài quá cỡ. Oliver phải chạy theo sau đỡ một đầu. Đến góc sân thì khay mắc lại. Cả đoàn lùi ra, rẽ lần nữa, rồi lại mắc.
+
+![Hàng ngoài cùng có bao nhiêu quả trứng?](figs/01-vi.svg)
+
+Trong sân còn một chiếc xe nữa. Nhưng có hai xe mà chỉ có một khay thì biết làm thế nào?
+
+Mọi người khiêng khay xuống, đứng nhìn từ trên. Khay có sáu hàng ngang, mỗi hàng mười bảy quả. Thế là bao nhiêu quả? Alice không thuộc phép nhân 17 với 6. Oliver cũng không. Chú lừa quay mặt đi chỗ khác.
+
+Cái khay này do cô thợ mộc Nora ghép từ nhiều thanh hẹp, chốt lại bằng những cái chốt gỗ. Vì thế, muốn tháo sau cột dọc nào cũng được.
+
+*"Cột thứ mười ở đâu?"* bác Quin hỏi nhỏ vào tai lừa.
+
+![Em đặt ngón tay lên cột thứ mười. Bên phải nó còn mấy cột nữa?](figs/02-vi.svg)
+
+Alice lần ngón tay theo mép trên: một, hai, ba, đếm mãi đến mười. Bác Quin rút chốt ở đúng chỗ ấy. Cạch. Một cái khay thành hai khúc.
+
+![Có mất quả nào không? Ở khúc bên trái, một hàng trông thế nào? Còn bên phải?](figs/03-vi.svg)
+
+Chẳng mất quả nào. Hàng nào vẫn còn hàng ấy, mười quả ở khúc bên trái, bảy quả ở khúc bên phải.
+
+Oliver muốn viết cho mỗi khúc một tấm bảng. Cậu nhìn số 17. Có một chữ số 1, có một chữ số 7. Thế thì nhanh thôi.
+
+![Có một tấm bảng chắc chắn sai. Bảng nào thế?](figs/04-vi.svg)
+
+7 nhân 6 bằng 42. Bảng này đúng, Alice còn đếm lại cho chắc.
+
+Nhưng khúc to thế kia mà có 6 quả thôi ư? Alice chẳng nói gì. Cô bé khoanh một vòng quanh đúng một hàng.
+
+![Riêng hàng này có mấy quả?](figs/05-vi.svg)
+
+"Mười," Oliver đáp. Rồi cậu nhìn mãi chữ số 1 trong số 17. Trông bé tí thế mà là cả một chục.
+
+Mỗi hàng mười quả, có sáu hàng: sáu mươi quả. Oliver xóa bảng, viết lại $10\times6=60$. Khúc này sáu mươi, khúc kia bốn mươi hai, cộng lại là một trăm linh hai.
+
+Giờ thì mỗi khúc nằm gọn trên một xe, chẳng thò ra chỗ nào. Xe có hai chiếc. Nhưng lừa thì có một.
+
+Bác Quin nhìn chiếc xe thứ hai. Rồi bác tự cầm lấy càng xe.
+
+![Ai kéo nhiều trứng hơn, bác Quin hay chú lừa?](figs/06-vi.svg)
+
+Hai xe nối nhau rẽ qua góc sân, êm ru. Chốc chốc chú lừa lại ngoái đầu, xem bác có theo kịp không.
+
+::: {.verse}
+**Chiếc khay dài**
+
+| Khay dài chẳng rẽ được đâu,
+| đếm mười cột trước, cột sau để riêng.
+| Sáu mươi lừa kéo nghiêng nghiêng,
+| bốn hai bác kéo đi liền phía sau.
+:::
+
+## Đến lượt em
+
+Em cần giấy kẻ ô, bút chì và kéo cắt giấy. Em vẽ một cái khay có bốn hàng ngang, mỗi hàng mười sáu ô, rồi cắt ra.
+
+![Trên cái khay này, cột thứ mười ở đâu?](figs/07-vi.svg)
+
+1. Đếm cột từ bên trái sang, chấm một chấm phía trên cột thứ mười.
+2. Gấp giấy ở ngay sau cột thứ mười, rồi cắt theo nếp gấp.
+3. Tính xem mỗi mảnh có bao nhiêu ô, rồi viết số lên mảnh đó.
+
+Em ghép hai mảnh lại như cũ. Cả cái khay có bao nhiêu ô?
+
+## Bí mật toán học
+
+> Mỗi hàng 17 quả là 10 quả và 7 quả. Sáu hàng thì 10 lấy 6 lần, 7 cũng lấy 6 lần.
+
+Người lớn gọi đó là **tách số rồi nhân**: $17\times6=10\times6+7\times6=60+42=102$.
+
+## Thử nghĩ xem
+
+1. Lúc đầu Oliver ghi 6 cho khúc bên trái. Nếu tính như thế, cả khay sẽ thiếu mất bao nhiêu quả?
+2. Giả sử bác Quin rút chốt sau cột thứ chín. Số trứng có thay đổi không? Em tính thử xem.
+3. Một cái khay khác có ba hàng, mỗi hàng 24 quả. Em sẽ tháo nó ở đâu?
+
+::: {.answers}
+**Trả lời.** *Các bức tranh.* Hàng ngoài cùng có 17 quả. Bên phải cột thứ mười còn bảy cột. Chú lừa kéo nhiều hơn: 60 quả, còn bác Quin kéo 42 quả. *Đến lượt em.* Một mảnh có 40 ô, mảnh kia có 24 ô. Cả khay có 64 ô. 1. Khi đó 6 cộng 42 bằng 48, không phải 102. Thiếu mất 54 quả. 2. Không thay đổi. 9 nhân 6 bằng 54, 8 nhân 6 bằng 48, cộng lại vẫn là 102. Tách ở mười thì dễ nhẩm hơn thôi. 3. Sau cột thứ hai mươi. 20 nhân 3 bằng 60, 4 nhân 3 bằng 12, cộng lại là 72. Em cũng có thể tháo thành ba khúc: mười cột, mười cột và bốn cột.
+:::
+
+## Dành cho người lớn
+
+**Ý chính.** Một hình chữ nhật cắt ở đâu thì tổng số ô vẫn thế. Cắt ngay sau số tròn chục thì hai phần dễ tính nhất. Lên trung học cơ sở, bé sẽ gặp lại đúng hình này khi học nhân một số với một tổng.
+
+**Khi bé nhầm.** Bé có thể coi chữ số 1 trong số 17 là một đơn vị, rồi viết $1\times6=6$. Anh chị khoan giảng về hàng chục. Hãy chỉ vào một hàng của mảnh bên trái và hỏi bé hàng ấy có mấy ô.
+
+**Ngày mai.** Gạch ốp tường, thanh sô cô la, tờ tem: anh chị cùng bé tìm một hình chữ nhật có hơn mười ô một hàng. Hỏi bé: "Nếu cắt trong đầu thì con cắt chỗ nào?" Chỗ nào cũng được, và sau ô thứ mười thường là tiện nhất.
+
+## Ghi chú lịch sử
+
+**Một đoạn thẳng, cắt mấy khúc cũng được.** Khoảng 2300 năm trước, ở Hy Lạp có một người tên là Euclid viết sách về các đường và các hình. Trong sách, ông vẽ hai đoạn thẳng. Ông cắt một đoạn ra, muốn mấy khúc thì cắt mấy khúc. Rồi ông so hình chữ nhật lớn của hai đoạn nguyên với những hình chữ nhật nhỏ của từng khúc. Các hình nhỏ gộp lại to đúng bằng hình lớn. Ông không vẽ quả trứng nào, cũng không viết số nào. Nhưng đó chính là cái khay của chúng ta. Con mèo trong sách này cũng tên là Euclid, mà chưa ai hỏi mèo ta về chuyện ấy.
+
+*Nguồn: David E. Joyce, Đại học Clark, "Euclid's Elements, Book II, Proposition 1", mở ngày 1 tháng 1 năm 2027.*
