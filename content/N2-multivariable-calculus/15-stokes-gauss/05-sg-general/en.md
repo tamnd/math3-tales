@@ -11,7 +11,7 @@ The lantern stood on the bench in front of the stream warden's hut. It was a sno
 
 ![Figure 1. The snow lantern on the bench. Oliver reads his result by its light.](figs/01-en.svg)
 
-It had a stamp and a signature. But it was warm and yellow on the paper.
+He had put a stamp and his signature under the result. But the light on the paper was warm and yellow.
 
 ## As much through each globe
 
@@ -28,17 +28,17 @@ What does the light do on its way? It runs straight away from the flame on all s
 
 So through the skin of the lantern there goes $4\pi$, about $12.57$, and not $0$.
 
-Was Oliver wrong about the snow, then? An arrow of the length $1/r^2$ that points away from the middle is $\mathbf F=\frac1{r^3}(x,y,z)$. Along the $x$-axis its first part changes at the rate
+Was Oliver wrong about the snow, then? An arrow of the length $1/r^2$ that points away from the middle is $\mathbf F=\frac1{r^3}(x,y,z)$. Let only $x$ change. From $r^2=x^2+y^2+z^2$ we get $2r\,\frac{\partial r}{\partial x}=2x$, so $r$ changes at the rate $\frac xr$. With the product rule the first part of the arrow then changes at the rate
 
-$$\frac{\partial}{\partial x}\,\frac x{r^3}=\frac1{r^3}-\frac{3x^2}{r^5},$$
+$$\frac{\partial}{\partial x}\,\frac x{r^3}=\frac1{r^3}-\frac{3x}{r^4}\cdot\frac xr=\frac1{r^3}-\frac{3x^2}{r^5},$$
 
-and for $y$ and $z$ it is the same with $y^2$ and $z^2$. The sum is $\frac3{r^3}-\frac{3r^2}{r^5}=0$. The divergence really is $0$ at every place of the snow. He had calculated that correctly, and the theorem is correct as well.
+and for $y$ and $z$ it is the same with $y^2$ and $z^2$. The sum is $\frac3{r^3}-\frac{3r^2}{r^5}=0$. The divergence really is $0$ at every place of the snow. Oliver had calculated that correctly.
 
 ## The snow has two skins
 
 It was Alice who found it, and she needed a spoon for it. She scooped at the lantern and asked Oliver to show her with his finger where the snow ends. He went round the outside. Then she put his finger into the hollow. There the snow ends too.
 
-The law speaks of the skin of a solid. The solid here is the snow, because only there is the field good. In the flame itself $1/r^2$ has no value, so the flame may not be inside. And the snow has an outer skin and an inner skin. On both the arrow $\mathbf n$ has to point out of the snow. On the outer skin that is away from the candle. On the inner skin it is into the hollow, towards the candle.
+The theorem speaks of the skin of a solid. The solid here is the snow, because only there is the field good. In the flame itself $1/r^2$ has no value, so the flame may not be inside. And the snow has an outer skin and an inner skin. On both the arrow $\mathbf n$ has to point out of the snow. On the outer skin that is away from the candle. On the inner skin it is into the hollow, towards the candle.
 
 | Skin | Out of the snow means | Area | Light along $\mathbf n$ | Flux |
 |---|---|---:|---:|---:|
@@ -46,15 +46,15 @@ The law speaks of the skin of a solid. The solid here is the snow, because only 
 | inner, radius $1$ | towards the candle | $4\pi$ | $-1$ | $-4\pi$ |
 | both | | | | $0$ |
 
-![Figure 3. The snow, cut through the middle. On the outer skin the arrows n point away from the candle. On the inner skin they point into the hollow.](figs/03-en.svg)
+![Figure 3. The snow, cut through the middle. The light is yellow. On the outer skin the arrows n point the same way as the light, on the inner skin they point against it.](figs/03-en.svg)
 
-So Oliver's $0$ was a correct answer. It only belonged to another question. It says what the snow itself adds to the light. Through the inner skin $4\pi$ comes in, and through the outer skin the same $4\pi$ goes out.
+So Oliver's $0$ says what the snow itself adds to the light. Through the inner skin $4\pi$ comes in, and through the outer skin the same $4\pi$ goes out.
 
 ## The stick that leaves the snow twice
 
-Does the law hold at all for a solid with a hollow? In the last tale we had to ask that each stick enters once and leaves once. Here a stick through the middle enters the snow, leaves it at the hollow, enters it again and leaves it for the second time.
+Does the theorem hold at all for a solid with a hollow? In the last tale we had to ask that each stick enters once and leaves once. Here a stick through the middle enters the snow, leaves it at the hollow, enters it again and leaves it for the second time.
 
-Let us look at this with a field that is not $0$ in the snow. Take one that again runs straight away from the middle, but with the strength $r^3$, so $\mathbf F=r^2(x,y,z)$. On the stick from west to east through the middle it has the speed $x^3$ to the east. At the four places where the snow begins or ends, $x$ is $-2$, $-1$, $1$ and $2$.
+Let us look at this with a field whose divergence is not $0$ in the snow. Take one that again runs straight away from the middle, but with the strength $r^3$, so $\mathbf F=r^2(x,y,z)$. On the stick from west to east through the middle it has the speed $x^3$ to the east. At the four places where the snow begins or ends, $x$ is $-2$, $-1$, $1$ and $2$.
 
 | End of the snow | $x=-2$ | $x=-1$ | $x=1$ | $x=2$ |
 |---|---:|---:|---:|---:|
@@ -80,9 +80,9 @@ The two ways agree. A solid may have several hollows, and a stick may enter and 
 | So from the ball no light could go.
 |     It was what he had learned.
 |
-| He read it to us, line by line,
+| He held the sheet and read it through
 |     Beside the lantern's light.
-| The snow gave nothing of the shine,
+| About the snow it all was true,
 |     And there the sheet was right.
 :::
 
@@ -96,20 +96,20 @@ For the cube with the flame in the middle this even gives a number for one wall.
 
 If one puts the candle on the bench beside the cat, the field is good in all of the cat. Then as much light comes in on one side as goes out on the other, and the sum is $0$.
 
-![Figure 5. A cube and a cat with the flame inside let out the same amount. With the flame beside it, the sum for the cat is 0.](figs/05-en.svg)
+![Figure 5. A cube and a cat with the flame inside let out the same amount. In the cat the small globe round the flame is drawn. With the flame beside it, the sum for the cat is 0.](figs/05-en.svg)
 
-We can now say what has to be in order before one uses the law.
+We can now say what has to be in order before one uses the theorem.
 
-| Solid and field | May one use the law? | Why |
+| Solid and field | May one use the theorem? | Why |
 |---|---|---|
-| a cube, good field | yes | edges and corners have no area |
+| a cube, good field | yes | each stick enters once and leaves once, and the edges have no area |
 | the snow between two globes, light of the candle | yes | both skins count, each with $\mathbf n$ out of the snow |
 | the whole ball together with the flame | no | the field is not good at the flame, and $4\pi$ is not $0$ |
 | all of space outside the globe with radius $1$ | no | it has no end, and the light never goes out through a skin: $-4\pi$ is not $0$ |
 
-For the solids of this chapter we can see how the sticks run through them. There are solids with so many bends that some stick enters endlessly often. Then one cuts the solid into pieces first, and the inner walls fall out. That this is always possible, if the skin consists of finitely many smooth pieces, we take on trust here. The proof belongs to volume G4.
+For the solids of this chapter we can see how the sticks run through them. There are solids with so many bends that some stick enters endlessly often, and for them our proof says nothing. The theorem holds for them too, if the skin consists of finitely many smooth pieces. This we take on trust here. The proof belongs to volume G4.
 
-The ponds of the warden know the same thing, by the way. Round the hole in the second pond the curl is $0$, and the sum along each hoop round the hole is $2\pi$. A ring between two such hoops has two edges, and with the ring on the left of the walk they give $2\pi-2\pi=0$.
+Two edges that count with opposite signs we have met before, in the second pond of the warden. Round the hole the curl is $0$, and the sum along each hoop round the hole is $2\pi$. A ring between two such hoops has two edges, and with the ring on the left of the walk they give $2\pi-2\pi=0$.
 
 ![Figure 6. Left the ring between two hoops in the pond, right the shell between two globes round the candle. The inner edge and the inner skin count with the opposite sign.](figs/06-en.svg)
 
@@ -134,8 +134,8 @@ Closed and bounded means that the solid contains its skin and fits into some lar
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Two skins | Oliver's finger in the hollow | Count every part of the edge, each with the right sign |
-| The stick with four ends | $8-1-1+8$ | See why the law holds for a solid with a hollow |
-| Cut out the bad place | A small globe round the flame | Use the law although the field is bad at one place |
+| The stick with four ends | $8-1-1+8$ | See why the theorem holds for a solid with a hollow |
+| Cut out the bad place | A small globe round the flame | Use the theorem although the field is bad at one place |
 | The same through each skin | The snow cat with the candle | Replace a hard skin by a globe |
 
 ## Think about it

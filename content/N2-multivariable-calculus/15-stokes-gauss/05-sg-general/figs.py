@@ -6,31 +6,32 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import ENDS, STICK
 
 WARM = '#f6d98a'
+LIGHT = '#f2cf6b'
 TEXT = {
     'en': dict(
-        r1='distance 1', r2='distance 2', a1='area 1, strength 1', a2='area 4, strength ¼', snow='snow', hollow='hollow', outer='outer skin', inner='inner skin', out='counted outwards', grow='grows by 7',
+        r1='distance 1', r2='distance 2', a1='area 1, strength 1', a2='area 4, strength ¼', snow='snow', hollow='hollow', outer='outer skin', inner='inner skin', light='light', out='counted outwards', grow='grows by 7',
         speed='speed to the east', metres='decimetres to the east', hoops='two hoops in the pond', globes='two globes round the candle', drain='hole',
         road=[('The dark lantern', 'the sheet says 0'), ('Each globe', '4π goes through it'), ('The two skins', '4π − 4π'),
               ('A stick with four ends', '8 − 1 − 1 + 8 = 14'), ('The snow cat', 'any skin round the flame'), ('The land of the cranes', 'only the rim is known')],
         titles=['Oliver reads a sheet beside a lantern of snow that stands on a bench. Euclid sits on the other side',
                 'Light from a flame goes through a square window at the distance 1 and covers four such squares at the distance 2',
-                'A ring of snow round a candle. Eight arrows point away from the outer skin, four arrows point from the inner skin into the hollow. Outside +4π, inside −4π',
+                'A ring of snow round a candle that shines to all sides. Eight arrows point away from the outer skin, eight arrows point from the inner skin into the hollow. Outside +4π, inside −4π',
                 'A stick through the ring of snow with the numbers 8, −1, −1, 8 at its ends, and below it the curve of the speed from −8 to −1 and from 1 to 8',
-                'A cube and a cat with a flame inside, each with 4π, and a cat with the flame beside it, with 0',
+                'A cube and a cat with a flame inside, each with 4π, in the cat a small globe round the flame, and a cat with the flame beside it, with 0',
                 'A ring between two hoops with 2π outside and −2π inside, and a shell between two globes with 4π and −4π',
                 'Six boxes: the dark lantern, each globe, the two skins, a stick with four ends, the snow cat, the land of the cranes']),
     'vi': dict(
-        r1='khoảng cách 1', r2='khoảng cách 2', a1='diện tích 1, độ mạnh 1', a2='diện tích 4, độ mạnh ¼', snow='tuyết', hollow='khoang rỗng', outer='vỏ ngoài', inner='vỏ trong', out='tính theo chiều ra', grow='tăng thêm 7',
+        r1='khoảng cách 1', r2='khoảng cách 2', a1='diện tích 1, độ mạnh 1', a2='diện tích 4, độ mạnh ¼', snow='tuyết', hollow='khoang rỗng', outer='vỏ ngoài', inner='vỏ trong', light='ánh sáng', out='tính theo chiều ra', grow='tăng thêm 7',
         speed='tốc độ về phía đông', metres='số đề-xi-mét về phía đông', hoops='hai vành trong bể', globes='hai mặt cầu quanh ngọn nến', drain='lỗ',
         road=[('Chiếc đèn tối om', 'bài tính bảo là 0'), ('Mỗi mặt cầu', 'có 4π đi qua'), ('Hai lớp vỏ', '4π − 4π'),
-              ('Que có bốn đầu tuyết', '8 − 1 − 1 + 8 = 14'), ('Con mèo tuyết', 'vỏ nào quanh lửa cũng thế'), ('Vùng đất của sếu', 'chỉ biết phần rìa')],
+              ('Que cắt tuyết bốn lần', '8 − 1 − 1 + 8 = 14'), ('Con mèo tuyết', 'vỏ nào quanh lửa cũng thế'), ('Vùng đất của sếu', 'chỉ biết phần rìa')],
         titles=['Oliver đọc tờ giấy bên chiếc đèn tuyết đặt trên ghế dài. Euclid ngồi phía bên kia',
                 'Ánh sáng từ ngọn lửa đi qua một ô cửa vuông ở khoảng cách 1 và phủ bốn ô như thế ở khoảng cách 2',
-                'Một vòng tuyết quanh ngọn nến. Tám mũi tên chỉ ra xa từ vỏ ngoài, bốn mũi tên từ vỏ trong chỉ vào khoang rỗng. Ngoài là +4π, trong là −4π',
+                'Một vòng tuyết quanh ngọn nến chiếu ra mọi phía. Tám mũi tên chỉ ra xa từ vỏ ngoài, tám mũi tên từ vỏ trong chỉ vào khoang rỗng. Ngoài là +4π, trong là −4π',
                 'Một chiếc que xuyên qua vòng tuyết với các số 8, −1, −1, 8 ở các đầu, phía dưới là đường cong tốc độ từ −8 tới −1 và từ 1 tới 8',
-                'Một hình lập phương và một con mèo có ngọn lửa ở trong, mỗi hình 4π, và một con mèo có ngọn lửa ở bên cạnh, với số 0',
+                'Một hình lập phương và một con mèo có ngọn lửa ở trong, mỗi hình 4π, trong con mèo có mặt cầu nhỏ quanh ngọn lửa, và một con mèo có ngọn lửa ở bên cạnh, với số 0',
                 'Dải giữa hai vành với 2π ở ngoài và −2π ở trong, và lớp tuyết giữa hai mặt cầu với 4π và −4π',
-                'Sáu ô: chiếc đèn tối om, mỗi mặt cầu, hai lớp vỏ, que có bốn đầu tuyết, con mèo tuyết, vùng đất của sếu']),
+                'Sáu ô: chiếc đèn tối om, mỗi mặt cầu, hai lớp vỏ, que cắt mặt tuyết bốn lần, con mèo tuyết, vùng đất của sếu']),
 }
 CIRCLE = [2 * pi * k / 72 for k in range(73)]
 
@@ -109,9 +110,12 @@ def window(t, num):
     return s
 
 
-def shell(s, x, y, u, arrows=True):
+def shell(s, x, y, u, arrows=True, light=False):
     ball(s, x, y, 2 * u, INK, 2.5, BLUE, .16)
     ball(s, x, y, u, INK, 2.5, '#ffffff')
+    for k in range(8 * light):
+        c, d = cos(k * pi / 4 + .39), sin(k * pi / 4 + .39)
+        s.arrow(x + 24 * c, y + 24 * d, x + (2 * u + 62) * c, y + (2 * u + 62) * d, LIGHT, 8, head=18)
     if arrows:
         for k in range(8):
             c, d = cos(k * pi / 4 + .39), sin(k * pi / 4 + .39)
@@ -124,8 +128,9 @@ def shell(s, x, y, u, arrows=True):
 def two(t, num):
     s = Sheet(700, 370)
     x, y, u = 260, 185, 66
-    shell(s, x, y, u)
+    shell(s, x, y, u, light=True)
     flame(s, x, y - 2, .8)
+    s.line(500, 268, 540, 268, LIGHT, 8), s.text(550, 273, t['light'], at='start')
     for word, value, colour, yy in ((t['outer'], '+4π', BLUE, 108), (t['inner'], '−4π', ORANGE, 196)):
         s.text(500, yy, word, at='start'), s.text(500, yy + 26, value, colour, at='start', bold=True, size=20)
     s.line(492, 103, x + 2 * u * cos(.62), y - 2 * u * sin(.62), GREY, 1.3), s.line(492, 191, x + u, y + 3, GREY, 1.3)
@@ -143,7 +148,7 @@ def four(t, num):
     for p, side, value in zip(STICK, (-1, 1, -1, 1), ENDS, strict=True):
         s.arrow(x + p * u, y, x + p * u + side * 36, y, ORANGE, 3.5, head=11)
         s.text(x + p * u + side * 22, y - 14, num(value, 0, True), bold=True)
-    s.text(560, 120, t['out'], size=15, at='start' if len(t['out']) < 17 else 'middle')
+    s.text(694, 120, t['out'], size=15, at='end')
     y0, v = 396, 14
     s.line(x - 3 * u, y0, x + 3 * u, y0, INK, 1.5)
     for k in (-8, -1, 1, 8):
@@ -184,7 +189,7 @@ def skins(t, num):
     s.line(20, 251, 680, 251, GREY, 1.5)
     s.rect(50, 110, 140, 140, '#e3ecf8', INK, 2.5)
     rays(s, 120, 180, 96), flame(s, 120, 178, .9)
-    cat(s, 340), rays(s, 340, 190, 136), flame(s, 340, 188, .9)
+    cat(s, 340), ball(s, 340, 186, 31, INK, 1.8, '#ffffff'), rays(s, 340, 186, 136), flame(s, 340, 187, .9)
     cat(s, 560), flame(s, 662, 226, .9)
     for k in range(5):
         a = pi + .1 + k * .17
