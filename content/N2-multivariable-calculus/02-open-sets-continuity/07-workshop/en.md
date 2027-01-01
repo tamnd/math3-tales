@@ -26,7 +26,7 @@ In tale 2.3 the shepherd dreamed of a herd in which no sheep would stand nearer 
 
 Before you start, guess two things. How many grains find room at $8$ centimetres? And if the distance is halved, will it be twice as many?
 
-Alice laid her first grain in the middle of the sheet. She put six more round it, and then she was stuck at seven. Oliver began in a corner and went along in rows. He found room for nine. With $4$ centimetres his rows had $25$ grains, and with $2$ centimetres $81$. So it was not twice as many, but about three times as many, and for smaller distances it comes near to four.
+Alice laid her first grain in the middle of the sheet. She put six more round it, and then she was stuck at seven. Oliver began in a corner and went along in rows. He found room for nine. With $4$ centimetres his rows had $25$ grains, and with $2$ centimetres $81$. So it was not twice as many, but about three times as many. For smaller distances it comes near to four times, because a long row then takes nearly twice as many grains, and there are nearly twice as many rows.
 
 ![Figure 1. Alice's seven grains, Oliver's nine, and Oliver's rows with 4 centimetres. The dashed lines are two folds each way.](figs/01-en.svg)
 
@@ -41,9 +41,9 @@ Could somebody cleverer find a place for a tenth grain? Fold the sheet in three,
 
 For $4$ centimetres the folds say only that the best number lies somewhere from $25$ to $36$. But they say one thing for every distance, however small: there is a last grain. Endlessly many grains on this sheet can keep no distance at all.
 
-Now close your eyes and drop rice on the folded sheet until sixty grains lie on it. However they fall, one of the nine squares has at least seven. If each had six or fewer, there would be at most $54$. This is the busy quarter of tale 2.3, with nine parts for four. Fold the busy square in the same way, and go on. With sixty grains the game is soon over. With endlessly many it never ends, and the squares close in on one place.
+Now close your eyes and drop rice on the folded sheet until sixty grains lie on it. However they fall, one of the nine squares has at least seven. If each had six or fewer, there would be at most $54$. In tale 2.3 we chose one of four quarters with endlessly many dots. Here we choose, from nine squares, the one with the most grains. Fold this square in the same way, and go on. With sixty grains the game is soon over. With endlessly many it never ends, and the squares close in on one place.
 
-![Figure 2. Sixty grains and the number in each square. For this picture a computer threw the rice, with random numbers.](figs/02-en.svg)
+![Figure 2. Sixty grains on the folded sheet, and beside it the number of grains in each square. For this picture a computer threw the rice, with random numbers.](figs/02-en.svg)
 
 ### Second experiment: two lakes in a baking dish
 
@@ -72,7 +72,7 @@ The deepest places are $(-1,0)$ and $(1,0)$, with the height $0$. Between them, 
 
 So both guesses can be right, and the shore decides. Without the shore there are two lakes. On the line $x=0$ the height is $1+y^2$, and this is nowhere less than $1$, so the whole line is dry. A path from the left lake to the right one would have to meet $x=0$, as at the brook in tale 2.6. With the shore the pass itself belongs to the lake, and a path can slip through this one place.
 
-(In your dish the water will not stop there. Water holds together as if it had a skin. It bulges a little above the pass and then runs over all at once. The peppercorn has no time for theorems.)
+(In your dish the water will not stop there. Water holds together as if it had a skin. It bulges a little above the pass and then runs over all at once, and the peppercorn goes with it.)
 
 One more question before you dry up. Has your foil a highest place? It has, by tale 2.5. The rim belongs to the foil, the foil has no gap, and its height makes no jump. In most dishes the highest place is somewhere on the rim, where a goat would sit.
 
@@ -82,16 +82,16 @@ The third experiment needs only a pencil. These are the two rules from the back 
 
 $$p(x,y)=\frac{xy^3}{x^2+y^6}\qquad q(x,y)=\frac{x^2y^2}{x^2+y^4}$$
 
-The ground behind the barn has the height $p$, and the ground at the well has the height $q$. The shepherd's demand was the old one: under his table the height may differ from $0$ by a tenth of a step and no more. At one of the two posts there is a table small enough. At the other there is none.
+The ground behind the barn has the height $p$, and the ground at the well has the height $q$. The shepherd's demand was the old one: under his table the height must differ from $0$ by less than a tenth of a step. At one of the two posts there is a table small enough. At the other there is none.
 
 Oliver tried the straight way $y=x$. At $y=\frac12$ the heights are $0.235$ behind the barn and $0.2$ at the well. At $y=\frac1{20}$ both are about $0.0025$. That looked like two tables. Under the table something rang.
 
 Guess which post will spill the soup. Then look for the proof. *Find a way to one of the posts on which the goat breaks the demand again and again, however near she comes.*
 
 ::: {.play #goat-way}
-![Figure 4. On the left four ways to a post, each more bent than the one before. On the right the heights on the straight way, over the distance y to the north. The blue strip is the demand.](figs/04-en.svg)
+![Figure 4. On the left four ways to a post, each more bent than the one before. On the right the heights on the straight way, over the distance y to the north. The blue strip is the demand, less than a tenth up or down.](figs/04-en.svg)
 
-On paper: choose one of the ways $x=y$, $x=y^2$, $x=y^3$, $x=y^4$ and put it into both rules. Work out the heights at $y=\frac12$ and at $y=\frac1{20}$. A fraction of this kind is largest when the two parts of its lower number are equal. And if all four ways are harmless at one of the posts, this proves nothing yet. Then look for a bound, as Alice did in tale 2.4.
+On paper: choose one of the ways $x=y$, $x=y^2$, $x=y^3$, $x=y^4$ and put it into both rules. Work out the heights at $y=\frac12$ and at $y=\frac1{20}$. One hint for $p$: for a fixed $y$, this fraction is largest when the two parts of its lower number are equal. For $q$ the hint is false, and your numbers will show it. If all four ways are harmless at one of the posts, this proves nothing yet. Then look for a bound, as Alice did in tale 2.4.
 :::
 
 The answer stands at the end of the puzzles. By then the soup will be ready.
@@ -112,13 +112,13 @@ The answer stands at the end of the puzzles. By then the soup will be ready.
 **Answers.**
 
 1. Both coordinates go to $0$, so the bell comes to $(0,0)$. Ring $13$ is still about $0.105$ away, and ring $14$ is about $0.098$ away. The distances only get smaller, so the answer is ring $14$.
-2. The set $y>x^2$ is open, because it contains exactly the places where the continuous function $x^2-y$ is less than $0$. It is convex: a straight line between two places above the curve never goes below it. The places with $y<x^2$ are not convex, since the way from $(-1,0)$ to $(1,0)$ leads through $(0,0)$, which is not one of them. But they are path-connected. Go straight down until you are below $0$, then sideways, then straight up.
-3. No. The water is made of the two lines $y=x$ and $y=-x$, and there are four pieces. The function $x-y$ shows that nobody crosses the first line, for it would have to take the value $0$. The function $x+y$ does the same for the second line.
+2. The set $y>x^2$ is open, because it contains exactly the places where the continuous function $x^2-y$ is less than $0$. It is also convex. Take two places $(a,b)$ and $(c,d)$ of the set. A place between them has the first number $(1-t)a+tc$ with $0\le t\le1$, and its second number $(1-t)b+td$ is greater than $(1-t)a^2+tc^2$. This is not less than the square of the first number, because the difference is $t(1-t)(a-c)^2$. The places with $y<x^2$ are not convex, since the way from $(-1,0)$ to $(1,0)$ leads through $(0,0)$, which is not one of them. But they are path-connected. Go straight down until you are below $0$, then sideways, then straight up.
+3. No. The water is made of the two lines $y=x$ and $y=-x$, and they divide the dry ground into four pieces. Each piece is a quarter of the plane and convex, so two sheep in the same piece can meet. The function $x-y$ shows that nobody crosses the first line, for it would have to take the value $0$. The function $x+y$ does the same for the second line.
 4. The first is compact, since it is closed and lies in a square. The second has no bound, because $\frac1x$ grows without an end. The third is not closed, for its places go to $(0,0)$, which is missing. With $(0,0)$ it is compact.
 5. The first has the limit $0$. It is $x\cdot\frac{x^2}{x^2+y^2}-y\cdot\frac{y^2}{x^2+y^2}$, so its size is at most $\lvert x\rvert+\lvert y\rvert$, and that is at most twice the distance. The second has none. On the way $y=0$ it is always $1$, and on the way $x=0$ always $-1$.
 6. Yes. Take a place of this set. It lies in the open set $U$, so it has a rope for $U$. It also lies in the outside of $F$, which is open, so it has a rope for that. The shorter of the two ropes is good for both.
 7. The highest place is $(0,0)$, with the height $1$. There is no lowest place. The height comes as near to $0$ as you like and never reaches it. The set is not compact, so tale 2.5 promises nothing. It does not forbid anything either.
-8. Yes. If you move by a distance $r$, then $x$ and $y$ change by at most $r$ each, so $x+y$ changes by at most $2r$, and so does the height at most. A table with the radius $0.05$ is good everywhere. The ground $\frac{xy}{100}$ of tale 2.5 had no such table. An endless country can have one and need not.
+8. Yes. If you move by a distance $r$, then $x$ and $y$ change by at most $r$ each, so $x+y$ changes by at most $2r$, and so does the height at most. A table with the radius $0.05$ is good everywhere. The ground $\frac{xy}{100}$ of tale 2.5, without an end, had no such table. So both are possible in a country without an end.
 9. Yes. Count the steps from the house along the path, and take Monday's number minus Tuesday's number at the same time of day. At six this is less than $0$, and at noon it is greater than $0$. It changes without a jump, so at some moment it is $0$. Or think of two goats that walk on the same day, one up and one down. They must meet.
 
 *The goat at the two posts.* These are the heights, rounded:
@@ -142,9 +142,9 @@ After the soup Alice ruled a page into six lines. Oliver dictated, and the sheph
 | The fence | Is this place inside? | A circle round the place | In an open set each place has one | Open and closed are not opposites |
 | The bell | Does it come here? | For each circle a ring number | Two coordinates come, so the place comes | Nearer each time is not enough |
 | The herd | Must they crowd somewhere? | The busy quarter, again and again | In a compact set a crowd at a place of the set | Closed and bounded, both are needed |
-| The goat | Does every way give the same? | $\lvert f(x)-L\rvert<\varepsilon$ for $0<\lVert x-a\rVert<\delta$ | A bound by the distance settles all ways | Good ways prove nothing, one bad way is enough |
+| The goat | Does every way give the same? | $\lvert f(x)-L\rvert<\varepsilon$ for $0<\lVert x-a\rVert<\delta$ | A bound by the distance settles all ways | Some good ways prove nothing. One bad way shows that $L$ is not the limit |
 | The bell for the highest | Is there a highest place? | A continuous function on a compact set | It has a largest and a smallest value | Without the fence it can fail |
-| The meeting | Can they meet? | A path $\gamma$ from $0$ to $1$ | Every value between is met | No way found is not "no way" |
+| The meeting | Can they meet? | A path $\gamma$ from $0$ to $1$ | Every value between is met | If you find no way, there may still be one |
 
 Under the table she wrote what the six tales have in common. Somebody names a circle, and somebody else must have an answer. Whoever has an answer for every circle needs no clear weather.
 
@@ -169,7 +169,7 @@ Under the table she wrote what the six tales have in common. Somebody names a ci
 
 ## The next door
 
-In the morning there was a meadow in front of the window. It had been there all the time, but it looked pleased.
+In the morning there was a meadow in front of the window. It had been there all the time.
 
 They went out. There lay the round fence, and it was round. There stood the middle post among its thistles, and the brook ran past it. Oliver ran to the garden post to see the grandfather's wall at last. He saw it well enough from a few steps away. Close to the post it became too thin for any eye, sun or no sun. Alice looked at the fence for a long time. She could see every knot in the wood. She could not see whether the fence belonged to the meadow, and no weather would ever show her that.
 

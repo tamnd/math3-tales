@@ -6,14 +6,14 @@ from sums import SHEET, alice, along, barn, foil, heaps, thrown, well
 
 GRASS, WOOD, THORN, WATER = '#dcebd0', '#8a6237', '#c9b3d6', '#cfe0f3'
 TEXT = {
-    'en': dict(rice=["Alice's seven", "Oliver's nine", '4 cm: 25 grains'], busy='busy', level='water at', lakes=['two lakes', 'one place in common', 'one lake'], ways=['x = y', 'x = y²', 'x = y³', 'x = y⁴'], north='y', east='x', height='height', demand='demand', grounds=['behind the barn', 'at the well'], straight='the way x = y',
+    'en': dict(rice=["Alice's seven", "Oliver's nine", '4 cm: 25 grains'], level='water at', lakes=['two lakes', 'one place in common', 'one lake'], ways=['x = y', 'x = y²', 'x = y³', 'x = y⁴'], north='y', east='x', height='height', demand='demand', ditch='ditch', grounds=['behind the barn', 'at the well'], straight='the way x = y',
                house='house', wall='old wall', goat='goat', post='middle post', brook='brook', barsev='Perhaps',
-               titles=['A square sheet with seven grains of rice, with nine, and with twenty-five in rows', 'Sixty grains in nine small squares with their numbers, the square with eleven is the busiest', 'Two hollows with a pass, in a cut and from above, with the water at one half, at 1 and at five quarters',
-                       'Four ways to a post and the heights on the straight way for both grounds, with the strip of the demand', 'The round meadow from above with fence, thistles, brook, goat, sheep, house and old wall', 'A path in zigzags that disappears behind a rock and comes out again, with a mule at its foot']),
-    'vi': dict(rice=['bảy hạt của Alice', 'chín hạt của Oliver', '4 cm: 25 hạt'], busy='nhộn nhịp', level='mực nước', lakes=['hai hồ', 'chung nhau một chỗ', 'một hồ'], ways=['x = y', 'x = y²', 'x = y³', 'x = y⁴'], north='y', east='x', height='độ cao', demand='mức đã ra', grounds=['sau kho cỏ', 'bên giếng'], straight='lối x = y',
+               titles=['A square sheet with seven grains of rice, with nine, and with twenty-five in rows', 'Sixty grains in nine small squares, and a table of their numbers, the largest number is eleven', 'Two hollows with a pass, in a cut and from above, with the water at one half, at 1 and at five quarters',
+                       'Four ways to a post and the heights on the straight way for both grounds, with the strip of the demand', 'The round meadow from above with fence, thistles, brook, goat, sheep, house, old wall and ditch', 'A path in zigzags that disappears behind a rock and comes out again, with a mule at its foot']),
+    'vi': dict(rice=['bảy hạt của Alice', 'chín hạt của Oliver', '4 cm: 25 hạt'], level='mực nước', lakes=['hai hồ', 'chung nhau một chỗ', 'một hồ'], ways=['x = y', 'x = y²', 'x = y³', 'x = y⁴'], north='y', east='x', height='độ cao', demand='mức bác đưa ra', ditch='rãnh', grounds=['sau kho cỏ', 'bên giếng'], straight='lối x = y',
                house='nhà', wall='bờ đất', goat='con dê', post='cọc giữa', brook='con suối', barsev='Perhaps',
-               titles=['Tờ giấy vuông với bảy hạt gạo, với chín hạt, và với hai mươi lăm hạt xếp hàng', 'Sáu mươi hạt gạo trong chín ô vuông nhỏ và số hạt mỗi ô, ô có mười một hạt nhộn nhịp nhất', 'Hai chỗ trũng và một cái đèo, cắt ngang và nhìn từ trên xuống, với mực nước một phần hai, 1 và năm phần tư',
-                       'Bốn lối đến một cây cọc và độ cao trên lối thẳng ở cả hai mảnh đất, cùng dải của mức đã ra', 'Đồng cỏ tròn nhìn từ trên xuống, có hàng rào, cây kế, con suối, con dê, đàn cừu, ngôi nhà và bờ đất cũ', 'Con đường chữ chi khuất sau một tảng đá rồi hiện ra, dưới chân núi có một con la']),
+               titles=['Tờ giấy vuông với bảy hạt gạo, với chín hạt, và với hai mươi lăm hạt xếp hàng', 'Sáu mươi hạt gạo trong chín ô vuông nhỏ và bảng số hạt mỗi ô, số lớn nhất là mười một', 'Hai chỗ trũng và một cái đèo, cắt ngang và nhìn từ trên xuống, với mực nước một phần hai, 1 và năm phần tư',
+                       'Bốn lối đến một cây cọc và độ cao trên lối thẳng ở cả hai mảnh đất, cùng dải của mức bác đưa ra', 'Đồng cỏ tròn nhìn từ trên xuống, có hàng rào, cây kế, con suối, con dê, đàn cừu, ngôi nhà, bờ đất cũ và cái rãnh', 'Con đường chữ chi khuất sau một tảng đá rồi hiện ra, dưới chân núi có một con la']),
 }
 
 
@@ -79,17 +79,22 @@ def rice(t, num):
 
 def busy(t, num):
     s, side = Sheet(700, 330), 300
-    x0, y0, counts = 200, 315, heaps(thrown())
+    x0, y0, counts = 40, 315, heaps(thrown())
+    left, low, cell = 420, 285, 80
     page(s, x0, y0, side)
     most = max(map(max, counts))
     for j, row in enumerate(counts):
         for i, n in enumerate(row):
             if n == most:
                 s.rect(x0 + 100 * i, y0 - 100 * (j + 1), 100, 100, '#fbe9d3', ORANGE, 3, r=0)
-                s.text(x0 - 16, y0 - 100 * j - 45, t['busy'], ORANGE, bold=True, at='end')
+                s.rect(left + cell * i, low - cell * (j + 1), cell, cell, '#fbe9d3', ORANGE, 3, r=0)
+    s.rect(left, low - 3 * cell, 3 * cell, 3 * cell, 'none', INK, 1.5, r=0)
+    for k in (1, 2):
+        s.line(left + cell * k, low - 3 * cell, left + cell * k, low, GREY, 1.3, '5 5')
+        s.line(left, low - cell * k, left + 3 * cell, low - cell * k, GREY, 1.3, '5 5')
     for j, row in enumerate(counts):
         for i, n in enumerate(row):
-            s.text(x0 + 100 * i + 50, y0 - 100 * j - 32, n, '#f0b27a' if n == most else '#d3c6a8', bold=True, size=50)
+            s.text(left + cell * (i + .5), low - cell * (j + .5) + 10, n, ORANGE if n == most else INK, bold=True, size=28)
     for k, (x, y) in enumerate(thrown()):
         grain(s, x0 + side * x / SHEET, y0 - side * y / SHEET, k, 1.1)
     return s
@@ -183,19 +188,21 @@ def clear(t, num):
     s.line(cx + 6, cy + 2, cx - 120, 384, GREY, 1.1)
     s.text(cx - 124, 392, t['post'], at='end', size=15)
     s.text(cx + 12, 394, t['brook'], BLUE, at='start', size=15)
-    # the house, the garden post behind it and the old wall, which ends at the post
+    # the house, the garden post behind it, the old wall to the east of the post and the ditch to the west
     s.poly([(520, 190), (600, 190), (600, 245), (520, 245)], '#c79f6c', INK, 1.5)
     s.poly([(510, 190), (560, 152), (610, 190)], '#9b4f3a', INK, 1.5)
     s.rect(551, 212, 18, 33, BLUE, r=1)
     s.rect(580, 205, 12, 13, '#fbf3cf', INK, 1, r=0)
     s.text(560, 266, t['house'], bold=True, size=15)
     px, py = 560, 118
-    for side in (1, -1):
-        pts = [(px + 72 * (k / 20) ** 2, py - side * 58 * k / 20) for k in range(21)]
-        for a, b, k in zip(pts, pts[1:], range(20), strict=False):
-            s.line(*a, *b, '#cf9a52', .8 + .45 * k)
+    for way, colour in ((1, '#cf9a52'), (-1, '#8aa08f')):
+        for side in (1, -1):
+            pts = [(px + way * 72 * (k / 20) ** 2, py - side * 58 * k / 20) for k in range(21)]
+            for a, b, k in zip(pts, pts[1:], range(20), strict=False):
+                s.line(*a, *b, colour, .8 + .45 * k)
     s.rect(px - 3, py - 8, 6, 16, WOOD, r=1)
-    s.text(px - 10, 84, t['wall'], WOOD, bold=True, size=15, at='end')
+    s.text(px + 22, py + 5, t['wall'], WOOD, bold=True, size=15, at='start')
+    s.text(px - 22, py + 5, t['ditch'], '#4f6b57', bold=True, size=15, at='end')
     return s
 
 

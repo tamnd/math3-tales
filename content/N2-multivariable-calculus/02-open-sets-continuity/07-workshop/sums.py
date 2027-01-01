@@ -20,7 +20,7 @@ def alice():
 
 def thrown():
     """Sixty grains of rice, thrown on the sheet with random numbers."""
-    rng = Random(5)
+    rng = Random(17175)
     return [(SHEET * rng.random(), SHEET * rng.random()) for _ in range(60)]
 
 
@@ -59,7 +59,9 @@ if __name__ == '__main__':
     assert all(hypot(a[0] - b[0], a[1] - b[1]) > 8 - 1e-9 for a in seven for b in seven if a != b)
     # there is no room for an eighth grain
     assert all(min(hypot(a[0] - x / 10, a[1] - y / 10) for a in seven) < 8 for x in range(161) for y in range(161))
-    assert sum(map(sum, heaps(thrown()))) == 60 and max(map(max, heaps(thrown()))) >= 7 > 60 / 9
+    assert sum(map(sum, heaps(thrown()))) == 60 and max(map(max, heaps(thrown()))) == 11 > 60 / 9
+    # no grain of the picture lies on a fold
+    assert min(abs(z - SHEET * k / 3) for g in thrown() for z in g for k in (1, 2)) > .2
     print(heaps(thrown()))
 
     assert (foil(-1, 0), foil(1, 0), foil(0, 0), foil(0, .5)) == (0, 0, 1, 1.25)
@@ -70,6 +72,9 @@ if __name__ == '__main__':
     tries = [[round(along(rule, k, y), 5) for y in (.5, .05)] for rule in (barn, well) for k in (1, 2, 3, 4)]
     assert tries[:4] == [[.23529, .0025], [.4, .04988], [.5, .5], [.4, .04988]]
     assert tries[4:] == [[.2, .00249], [.125, .00125], [.05, .00001], [.01471, 0]]
+    # for a fixed y the height behind the barn is largest at x = y^3, the height at the well grows with x
+    assert all(barn(F(k, 1000), F(1, 2)) <= F(1, 2) for k in range(1, 2001))
+    assert well(F(1, 4), F(1, 2)) == F(1, 8) < well(F(1, 2), F(1, 2)) < well(F(1), F(1, 2))
     half = F(1, 2)
     for y in (F(1, 2), F(1, 20), F(1, 200)):
         assert barn(y ** 3, y) == half and well(y * y, y) == y * y / 2

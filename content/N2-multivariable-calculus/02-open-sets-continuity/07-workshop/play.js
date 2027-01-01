@@ -6,7 +6,7 @@ Tales.start('goat-way', (box, lang) => {
   const WAY = ['', 'x = y', 'x = y²', 'x = y³', 'x = y⁴'], LAST = 3, seen = new Set();
   let post = 0, bend = 1, step = 0;
   const far = j => 0.5 / 10 ** j, height = j => RULES[post](far(j) ** bend, far(j)), word = y => `1/${Math.round(1 / y)}`;
-  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Bên trái: bản đồ phóng to quanh cây cọc và lối đi của con dê. Bên phải: độ cao ở mỗi bước, và dải xanh của mức đã ra.' : 'On the left a magnified map round the post with the way of the goat. On the right the heights of the steps and the blue strip of the demand.' });
+  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Bên trái: bản đồ phóng to quanh cây cọc và lối đi của con dê. Bên phải: độ cao ở mỗi bước, và dải xanh của mức bác đưa ra.' : 'On the left a magnified map round the post with the way of the goat. On the right the heights of the steps and the blue strip of the demand.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, s, at = 'middle', fill = INK, bold = 400) => el('text', { x, y, 'text-anchor': at, 'font-size': 16, 'font-weight': bold, fill }, s);
   const line = (x1, y1, x2, y2, stroke = GREY, w = 1.3) => el('line', { x1, y1, x2, y2, stroke, 'stroke-width': w });
@@ -28,18 +28,18 @@ Tales.start('goat-way', (box, lang) => {
       text(342, B + 5, '0', 'end'), text(342, B - U * 0.1 + 5, num(0.1, 1), 'end'), text(342, B + U * 0.1 + 5, num(-0.1, 1), 'end'), text(342, B - U * 0.5 + 5, num(0.5, 1), 'end'),
       text(485, 28, (vi ? 'độ cao ' : 'height ') + PLACE[post], 'middle', INK, 700), text(485, 308, 'y')];
     for (let j = 0; j <= LAST; j++) kids.push(text(at(j), 275, word(far(j))));
-    for (let j = 0; j <= step; j++) { const h = height(j); kids.push(el('circle', { cx: at(j), cy: B - U * h, r: 7, fill: h > 0.1 ? ORANGE : BLUE })); }
+    for (let j = 0; j <= step; j++) { const h = height(j); kids.push(el('circle', { cx: at(j), cy: B - U * h, r: 7, fill: h >= 0.1 ? ORANGE : BLUE })); }
     svg.replaceChildren(...kids);
   }
   function tell() {
-    const h = height(step), kept = h <= 0.1, size = h >= 0.00005 ? num(h, h < 0.01 ? 4 : 3) : vi ? 'chưa đến 0,0001' : 'less than 0.0001';
+    const h = height(step), kept = h < 0.1, size = h >= 0.00005 ? num(h, h < 0.01 ? 4 : 3) : vi ? 'chưa đến 0,0001' : 'less than 0.0001';
     let s = vi ? `Con dê ở ${PLACE[post]}, trên lối ${WAY[bend]}, tại y = ${word(far(step))}. Độ cao: ${size}. ` : `The goat is ${PLACE[post]}, on the way ${WAY[bend]}, at y = ${word(far(step))}. Height: ${size}. `;
-    s += kept ? (vi ? 'Đạt mức một phần mười. ' : 'This keeps the demand of a tenth. ') : (vi ? 'Vượt quá mức một phần mười. ' : 'This breaks the demand of a tenth. ');
+    s += kept ? (vi ? 'Chưa đến một phần mười: đạt mức bác đưa ra. ' : 'This is less than a tenth, as demanded. ') : (vi ? 'Quá một phần mười: không đạt mức bác đưa ra. ' : 'This is more than a tenth and breaks the demand. ');
     if (step >= 2 && kept) seen.add(post + '-' + bend);
     const all = [1, 2, 3, 4].every(k => seen.has(post + '-' + k));
     if (!kept && step >= 2) s += vi ? 'Đến gần hơn cũng vậy thôi: tìm được rồi! Ở đây không có cái bàn nào. Cây cọc kia thì sao?' : 'Coming nearer does not help: you have found it! No table fits here. What about the other post?';
     else if (!kept) s += vi ? 'Lại gần hơn nữa thì sao?' : 'And nearer to the post?';
-    else if (all) s += vi ? 'Cả bốn lối đều vô hại. Nhưng bốn lối chưa phải là mọi lối: hãy tìm một cái chặn.' : 'All four ways are harmless. But four ways are not all ways: look for a bound.';
+    else if (all) s += vi ? 'Cả bốn lối đều vô hại. Nhưng bốn lối chưa phải là mọi lối: hãy tìm một chặn trên.' : 'All four ways are harmless. But four ways are not all ways: look for a bound.';
     else if (step >= 2) s += vi ? 'Lối này vô hại. Hãy thử lối khác.' : 'This way is harmless. Try another one.';
     say.textContent = s;
   }
