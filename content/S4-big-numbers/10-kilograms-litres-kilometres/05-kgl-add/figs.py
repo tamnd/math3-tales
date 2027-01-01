@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 import kit
 from landing import CREAM, DARK, INK
 from sheet import Sheet, both
-from shop import BRASS, EUCLID, RED, bag, counter, drawer, inside, kilo, paper, table
+from shop import BRASS, EUCLID, RED, bag, drawer, inside, kilo, paper, table
 
 BAG, OLD, NEW, TAKE, LATE = 100, (1, 600), (0, 800), 600, 700
 

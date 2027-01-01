@@ -9,7 +9,6 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
 from landing import CREAM, DARK, INK, WOOD
-from lighthouse import tag
 from sheet import Sheet, both
 from shop import DRIVER, RED, SEATS, beet, cart, counter, field, horse, inside, outdoors, paper, piano, post
 

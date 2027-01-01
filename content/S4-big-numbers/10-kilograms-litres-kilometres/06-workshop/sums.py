@@ -22,7 +22,8 @@ def fewest(goal):
 if __name__ == '__main__':
     assert g(82, 400) - g(78) == g(4, 400)                                  # Euclid, as in 10.2
     assert START % 1000 + 500 == 1100 and START + 500 == g(2, 100)          # the still picture
-    table = {g(2, 600): (500, 500), g(3, 200): (100, 750, 750), g(3, 50): (100, 100, 500, 750), g(2, 5): (5, 100, 100, 100, 100), g(3): (100, 100, 100, 100, 500, 500)}
+    table = {g(2, 600): (500, 500), g(3, 200): (100, 750, 750), g(3, 50): (100, 100, 500, 750), g(2, 5): (5, 100, 100, 100, 100),
+             g(3): (100, 100, 100, 100, 500, 500)}
     assert all(way in fewest(goal) for goal, way in table.items()) and [len(way) for way in table.values()] == [2, 3, 4, 5, 6]
     assert fewest(g(2, 600)) == [(250, 750), (500, 500)]
     rng = random.Random(10)

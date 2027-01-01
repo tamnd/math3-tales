@@ -225,7 +225,7 @@ def cart(s, x, y, k=1.0, seats=True):
     Returns the middle of the driver's seat and of the three others, on their cushions, from the front to the back is from the right to the left in the picture."""
     g = f'<path d="M150 -40 Q210 -36 262 -58" fill="none" stroke-width="7"/><path d="M-150 -58 H168 V-40 H-150 Z" fill="{WOOD}"/>'
     if seats:
-        g += f'<path d="M-62 -76 H98 V-58 H-62 Z" fill="#8a6238"/><path d="M-62 -76 V-116" stroke-width="6"/>' + ''.join(f'<rect x="{u - 23}" y="-88" width="46" height="13" rx="6" fill="#b5483a"/>' for u in SEATS) + '<path d="M122 -96 H170 V-58 H122 Z" fill="#8a6238"/><rect x="121" y="-108" width="50" height="13" rx="6" fill="#3f78b5"/>'
+        g += '<path d="M-62 -76 H98 V-58 H-62 Z" fill="#8a6238"/><path d="M-62 -76 V-116" stroke-width="6"/>' + ''.join(f'<rect x="{u - 23}" y="-88" width="46" height="13" rx="6" fill="#b5483a"/>' for u in SEATS) + '<path d="M122 -96 H170 V-58 H122 Z" fill="#8a6238"/><rect x="121" y="-108" width="50" height="13" rx="6" fill="#3f78b5"/>'
     s.add(_g(x, y, k, g))
     for u in (-96, 104):
         s.add(wheel(x + u * k, y, 31 * k))
@@ -234,7 +234,7 @@ def cart(s, x, y, k=1.0, seats=True):
 
 def horse(x, y, k=1.0, look=1, colour='#8a5a3a'):
     """A brown horse with a dark mane, about 140 k high, standing at (x, y)."""
-    g = f'<path d="M-54 -88 Q-78 -78 -72 -34" fill="none" stroke="#3a2a20" stroke-width="10"/><path d="M-42 -46 V-4 M-27 -44 V-4 M34 -44 V-4 M49 -48 V-4" fill="none" stroke="#744a2e" stroke-width="11"/><path d="M-46 -3 h8 M-31 -3 h8 M30 -3 h8 M45 -3 h8" stroke-width="8"/>'
+    g = '<path d="M-54 -88 Q-78 -78 -72 -34" fill="none" stroke="#3a2a20" stroke-width="10"/><path d="M-42 -46 V-4 M-27 -44 V-4 M34 -44 V-4 M49 -48 V-4" fill="none" stroke="#744a2e" stroke-width="11"/><path d="M-46 -3 h8 M-31 -3 h8 M30 -3 h8 M45 -3 h8" stroke-width="8"/>'
     g += f'<path d="M-52 -90 Q-10 -100 34 -94 L58 -128 Q66 -138 78 -132 L104 -106 Q110 -94 98 -90 Q86 -88 80 -96 L72 -74 Q64 -42 44 -40 Q0 -32 -40 -40 Q-62 -60 -52 -90 Z" fill="{colour}"/><path d="M62 -130 L62 -148 L74 -134 Z" fill="{colour}"/>'
     g += f'<path d="M62 -132 Q40 -120 34 -92" fill="none" stroke="#3a2a20" stroke-width="9"/><circle cx="80" cy="-117" r="2.9" fill="{INK}" stroke="none"/><path d="M99 -101 h.1" stroke-width="4"/><path d="M76 -130 L80 -97" stroke="#d9a63a" stroke-width="3.4"/>'
     return _g(x, y, k, g, 0, look)
