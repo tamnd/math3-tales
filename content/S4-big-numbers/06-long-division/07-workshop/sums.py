@@ -8,15 +8,15 @@ sys.path += [str(ROOT / 'figs'), str(Path(__file__).resolve().parents[1])]
 from pier import steps  # noqa: E402
 
 if __name__ == '__main__':
-    play = {(936, 6): (156, 0), (952, 4): (238, 0), (816, 8): (102, 0), (757, 4): (189, 1)}
+    play = {(738, 6): (123, 0), (785, 5): (157, 0), (428, 4): (107, 0), (871, 7): (124, 3)}
     assert all(divmod(*pair) == answer for pair, answer in play.items())
-    assert [pair for pair in play if any(r[2] == 0 for r in steps(*pair))] == [(816, 8)] and max(r[1] for pair in play for r in steps(*pair)) <= 40
+    assert [pair for pair in play if any(r[2] == 0 for r in steps(*pair))] == [(428, 4)] and max(r[1] for pair in play for r in steps(*pair)) <= 40
     # the game: only with three boats each order of each throw leaves the same remainder
     orders = lambda dice: {100 * a + 10 * b + c for a, b, c in permutations(dice)}          # noqa: E731
     assert sorted(n for n in orders((2, 3, 5)) if n % 4 == 0) == [352, 532] and 352 // 4 == 88 and 532 // 4 == 133
     throws = [dice for dice in product(range(1, 7), repeat=3) if len(set(dice)) > 1]
     assert [boats for boats in range(2, 8) if all(len({n % boats for n in orders(dice)}) == 1 for dice in throws)] == [3]
-    assert 100 % 3 == 10 % 3 == 1 and 33 * 3 + 1 == 100
+    assert 100 % 3 == 10 % 3 == 1 and 33 * 3 + 1 == 100 and {n % 3 for n in orders((2, 3, 5))} == {(2 + 3 + 5) % 3} == {1}
     assert [r[1:] for r in steps(746, 3)] == [(7, 2, 6, 1), (14, 4, 12, 2), (26, 8, 24, 2)] and 3 * 248 == 744 and 744 + 2 == 746
     # the puzzles
     assert 345 // 3 == 115 and [r[4] for r in steps(345, 3)] == [0, 1, 0]

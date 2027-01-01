@@ -6,20 +6,20 @@ Tales.start('open-tins', (box, lang) => {
     sum: (n, d) => `${n} : ${d}`, pick: 'Chọn số kẹo và số thuyền', digits: 'Mỗi thuyền được mấy?', next: 'Làm tiếp',
     ask: (now, k, d) => `Trên bến có ${some(now, k)}, và có ${d} thuyền. Mỗi thuyền được mấy ${['hộp', 'thỏi', 'viên'][k]}?`,
     many: (b, n, k) => `Nhiều quá! Đến thuyền số ${b} thì ${n ? `còn có ${some(n, k)}` : 'hết kẹo'}. Em thử số khác nhé.`,
-    few: (left, k, d) => `Trên bến vẫn còn ${some(left, k)}, mà có ${d} thuyền. Mỗi thuyền vẫn được thêm nữa. Em thử số khác nhé.`,
+    few: (left, k, d) => `Ít quá! Trên bến vẫn còn ${some(left, k)}, mà có ${d} thuyền. Mỗi thuyền vẫn được thêm nữa. Em thử số khác nhé.`,
     fits: (q, gone, left, k, d) => q ? `Vừa khít. Đã chia ${some(gone, k)}, ${left ? `còn lại ${some(left, k)}, không đủ cho ${d} thuyền.` : 'không còn gì.'}` : `Đúng rồi. Có ${some(left, k)} thì không đủ cho ${d} thuyền. Chẳng ai được, và ta viết số 0.`,
     open: (left, k) => left ? `Mở ${some(left, k)} ra!` : `Chia tiếp ${['', 'các thỏi', 'các viên lẻ'][k + 1]}`,
     done: (n, d, q, r) => ` Chia xong: ${n} : ${d} = ${q}${r ? ` (dư ${r})` : ''}.`, again: 'Giờ em chọn một phép chia khác.', picture: 'Bến thuyền', each: 'mỗi thuyền', left: 'trên bến',
   } : {
     sum: (n, d) => `${n} ÷ ${d}`, pick: 'Choose the peppermints and the boats', digits: 'How many for each boat?', next: 'Go on',
     ask: (now, k, d) => `On the quay there ${now === 1 ? 'is' : 'are'} ${some(now, k)}, and there are ${d} boats. How many ${['tins', 'rolls', 'singles'][k]} does each boat get?`,
-    many: (b, n, k) => `Too many! Boat ${b} gets ${n ? `only ${some(n, k)}` : 'nothing'}. Try another number.`,
-    few: (left, k, d) => `On the quay there are still ${some(left, k)}, and there are ${d} boats. Each boat can get more. Try another number.`,
+    many: (b, n, k) => `Too much! Boat ${b} gets ${n ? `only ${some(n, k)}` : 'nothing'}. Try another number.`,
+    few: (left, k, d) => `Too little! On the quay there are still ${some(left, k)}, and there are ${d} boats. Each boat can get more. Try another number.`,
     fits: (q, gone, left, k, d) => q ? `It fits. ${some(gone, k)} handed out, and ${left ? `${some(left, k)} left. That is not enough for ${d} boats.` : 'nothing is left.'}` : `Right. ${some(left, k)} ${left === 1 ? 'is' : 'are'} not enough for ${d} boats. Nobody gets one, and we write 0.`,
     open: (left, k) => left ? `Open ${some(left, k)}!` : `Share the ${['', 'rolls', 'singles'][k + 1]}`,
     done: (n, d, q, r) => ` All is shared: ${n} ÷ ${d} = ${q}${r ? ` remainder ${r}` : ''}.`, again: 'Now choose another one.', picture: 'The quay', each: 'each boat', left: 'on the quay',
   };
-  const SUMS = [[936, 6], [952, 4], [816, 8], [757, 4]], COLOURS = ['#cf4a3c', '#3f78b5', '#edc03e', '#f4f1e6', '#8161ab', '#ee9dba', '#5f8f5b', '#d9822b'], INK = '#2b2b2b';
+  const SUMS = [[738, 6], [785, 5], [428, 4], [871, 7]], COLOURS = ['#cf4a3c', '#3f78b5', '#edc03e', '#f4f1e6', '#8161ab', '#ee9dba', '#5f8f5b', '#d9822b'], INK = '#2b2b2b';
   let n, d, rounds, k, now, given, phase;              // k: 0 tins, 1 rolls, 2 singles. rounds: what is written already. given: the number in the boats, or null.
   const svg = el('svg', { viewBox: `0 0 420 ${vi ? 372 : 474}`, role: 'img' }), say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, words, size = 24, fill = INK, at = 'middle') => { const t = el('text', { x, y, 'font-family': 'Helvetica, Arial, sans-serif', 'font-size': size, 'font-weight': 700, 'text-anchor': at, fill }); t.textContent = words; svg.append(t); };
@@ -44,10 +44,8 @@ Tales.start('open-tins', (box, lang) => {
     rounds.forEach((r, c) => {
       const width = String(r.now).length, quiet = !vi && c && !r.q;
       text(vi ? end + 8 + C * (c + .7) : col(c), vi ? y + 32 : y - 29, r.q);
-      if (!quiet) {
-        if (!vi) { at += L; put(c, at, r.q * d); text(col(c - width) + 3, at, '−'); line('M', col(c - width + 1) - 12, at + 6, 'H', col(c) + 12); }
-        at += L + (vi ? 0 : 3); put(c, at, r.now - r.q * d);
-      }
+      if (!vi && !quiet) { at += L; put(c, at, r.q * d); text(col(c - width) + 3, at, '−'); line('M', col(c - width + 1) - 12, at + 6, 'H', col(c) + 12); }
+      if (!quiet || c + 1 < digits.length) { at += L + (vi ? 0 : 3); put(c, at, r.now - r.q * d); }      // nobody gets one: the rest stands there once more
       if (c + 1 < digits.length && (rounds.length > c + 1 || phase === 'ask')) text(col(c + 1), at, digits[c + 1], 24, '#256b40');
     });
   };
@@ -91,5 +89,5 @@ Tales.start('open-tins', (box, lang) => {
   };
   const open = () => { const r = rounds.at(-1); k++; now = (r.now - r.q * d) * 10 + +String(n)[k]; given = null; phase = 'ask'; show(W.ask(now, k, d), true); };
   box.append(svg, say, digits, on, sums);
-  begin(936, 6);
+  begin(738, 6);
 });

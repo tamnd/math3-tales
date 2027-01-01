@@ -13,15 +13,15 @@ from pier import INK, page, ship, steps, written  # noqa: E402
 TABLE = '#d6e3cf'
 LIST = [24 * i for i in range(1, 10)]
 TEXT = {
-    'en': dict(sign='÷', play='Seven tins, five rolls and seven single peppermints on the quay, and four boats', dice='One red dice with four dots, three white dice with two, three and five dots, and three empty boxes before the sign ÷ 4',
+    'en': dict(sign='÷', play='Seven tins, three rolls and eight single peppermints on the quay, and six boats', dice='One red dice with four dots, three white dice with two, three and five dots, and three empty boxes before the sign ÷ 4',
                book='An open booklet: at the left the harbour master shouts, at the right stands the first round of 746 divided by 3', shout=('TWO EACH!', 'SIX GONE!', 'ONE LEFT!', 'OPEN IT!'), heap='Three tins, four rolls and five single peppermints, and three boats',
                paws='The written division of 868 by 7 with the quotient 124; three digits are hidden under black paw prints', notes='Four notes: 456 ÷ 6, 618 ÷ 6, 734 ÷ 9 and 913 ÷ 8', log='Three lines of the logbook: 612 ÷ 6 = 12, 434 ÷ 7 = 62 and 545 ÷ 5 = 19',
-               three='Three pictures: 75 eggs with a box for six, 75 centimetres of string with a piece of 6 centimetres, and 75 cherries with six plates and a cat', cm='75 cm', piece='6 cm', seven='Seven boats, each with the number 45, and a small heap under a cloth with a question mark',
+               three='Three pictures: a covered basket with 75 eggs and a box for six, 75 centimetres of string and a piece of 6 centimetres, a closed sack with 75 cherries, six plates and a cat', cm='75 cm', piece='6 cm', seven='Seven boats, each with the number 45, and a small heap under a cloth with a question mark',
                list='A list of the twenty-fours from 24 to 216, and beside it 864 divided by 24 without a quotient', door='Oliver holds a strip of paper with the line 3 × 6 − 2 ÷ 4 in front of the brass speaking tube', line='3 × 6 − 2 ÷ 4'),
-    'vi': dict(sign=':', play='Bảy hộp, năm thỏi, bảy viên kẹo bạc hà lẻ trên bến và bốn chiếc thuyền', dice='Một con xúc xắc đỏ bốn chấm, ba con trắng hai chấm, ba chấm, năm chấm, và ba ô trống đứng trước dấu chia cho 4',
+    'vi': dict(sign=':', play='Bảy hộp, ba thỏi, tám viên kẹo bạc hà lẻ trên bến và sáu chiếc thuyền', dice='Một con xúc xắc đỏ bốn chấm, ba con trắng hai chấm, ba chấm, năm chấm, và ba ô trống đứng trước dấu chia cho 4',
                book='Một cuốn sổ nhỏ mở ra: bên trái bà trưởng bến đang hô, bên phải là lượt chia đầu tiên của 746 chia cho 3', shout=('CHIA! ĐƯỢC HAI!', 'NHÂN! HẾT SÁU!', 'TRỪ! CÒN MỘT!', 'MỞ RA! HẠ BỐN!'), heap='Ba hộp, bốn thỏi, năm viên kẹo bạc hà lẻ và ba chiếc thuyền',
                paws='Phép chia 868 cho 7 đã đặt tính, thương là 124; ba chữ số bị vết chân mèo màu đen che mất', notes='Bốn mảnh giấy: 456 : 6, 618 : 6, 734 : 9 và 913 : 8', log='Ba dòng trong sổ bến: 612 : 6 = 12, 434 : 7 = 62 và 545 : 5 = 19',
-               three='Ba hình: 75 quả trứng và hộp đựng sáu quả, 75 xăng-ti-mét dây và một đoạn 6 xăng-ti-mét, 75 quả anh đào với sáu cái đĩa và một con mèo', cm='75 cm', piece='6 cm', seven='Bảy chiếc thuyền, chiếc nào cũng ghi số 45, và một đống nhỏ phủ khăn có dấu hỏi',
+               three='Ba hình: giỏ phủ khăn đựng 75 quả trứng và hộp đựng sáu quả, 75 xăng-ti-mét dây và một đoạn 6 xăng-ti-mét, túi buộc kín đựng 75 quả anh đào, sáu cái đĩa và một con mèo', cm='75 cm', piece='6 cm', seven='Bảy chiếc thuyền, chiếc nào cũng ghi số 45, và một đống nhỏ phủ khăn có dấu hỏi',
                list='Bảng nhân với 24, từ 24 đến 216, bên cạnh là phép chia 864 cho 24 chưa có thương', door='Oliver cầm dải giấy ghi 3 × 6 − 2 : 4 đứng trước ống nói bằng đồng', line='3 × 6 − 2 : 4'),
 }
 
@@ -51,10 +51,10 @@ def draw(lang, t, num):
     # 1: what the play begins with, as things on the quay
     s = Sheet(700, 400)
     quay(s, 190, door_at=None)
-    for i in range(4):
-        s.add(ship(i + 1, 100 + 166 * i, 130, 1.1, True), foam(100 + 166 * i, 134, 60))
-    at = packs(s, 40, 384, tins=7, rolls=5, mints=7, k=1.0, gap=40)
-    assert (len(at['tin']), len(at['roll']), len(at['mint'])) == (7, 5, 7) and at['end'] < 690
+    for i in range(6):
+        s.add(ship(i + 1, 64 + 114 * i, 130, 1.0, True), foam(64 + 114 * i, 134, 50))
+    at = packs(s, 40, 384, tins=7, rolls=3, mints=8, k=1.0, gap=40)
+    assert (len(at['tin']), len(at['roll']), len(at['mint'])) == (7, 3, 8) and at['end'] < 690
     s.save('01', lang, t['play'])
 
     # 2: one throw of the game
@@ -98,7 +98,7 @@ def draw(lang, t, num):
     at = written(s, lang, 868, 7, 222 if not vi else 184, 146 if not vi else 104, None, 52 if not vi else 48, 54, INK)
     for place, turn in ((('n', 1), -14), (('q', 1), 10), (('d', 0), 22)):
         x, y = at[place]
-        s.add(paw(x, y - 18, 1.0, turn))
+        s.add(paw(x, y - 16, .84, turn))
     assert at['bottom'] < s.h - 36
     s.save('05', lang, t['paws'])
 
@@ -123,10 +123,12 @@ def draw(lang, t, num):
     s.rect(0, 0, 700, 400, TABLE)
     for i in range(3):
         s.rect(14 + 228 * i, 20, 216, 360, '#fffdf4', INK, 2, r=10)
-    for i in range(10):                                  # a heap of eggs: it stands for 75
-        row = 0 if i < 4 else 1 if i < 7 else 2 if i < 9 else 3
-        place = i - (0, 4, 7, 9)[row]
-        s.add(f'<ellipse cx="{74 + 32 * place + 16 * row}" cy="{190 - 27 * row}" rx="15" ry="18" fill="#f3dfc4" stroke="{INK}" stroke-width="1.8"/>')
+    s.path('M62 158 Q122 62 182 158', stroke='#8a6238', width=7, opacity=0)          # a covered basket: nobody can count the eggs
+    s.path('M44 154 H200 L184 236 H60 Z', fill='#c99a5b', stroke=INK, width=2.2)
+    for i in range(3):
+        s.line(50 + 4 * i, 174 + 20 * i, 194 - 4 * i, 174 + 20 * i, '#8a6238', 2)
+    s.path('M40 162 Q60 122 122 122 Q184 122 204 162 L180 176 L152 162 L122 178 L92 162 L64 176 Z', fill='#fff', stroke=INK, width=2.2)
+    s.add(f'<ellipse cx="122" cy="146" rx="11" ry="14" fill="#f3dfc4" stroke="{INK}" stroke-width="1.8"/>')
     s.text(122, 72, 75, size=44, bold=True)
     s.path('M40 280 H204 L192 352 H52 Z', fill='#a9bd8a', stroke=INK, width=2.2)
     for i in range(6):
@@ -137,9 +139,11 @@ def draw(lang, t, num):
     s.line(308, 290, 308, 318, INK, 2.4)
     s.line(392, 290, 392, 318, INK, 2.4)
     s.text(350, 354, t['piece'], size=34, bold=True)
-    for i in range(9):
-        x, y = 530 + 23 * (i % 5) + 11 * (i // 5), 190 - 40 * (i // 5)
-        s.add(f'<path d="M{x} {y - 9} q4 -14 10 -18" fill="none" stroke="{LEAF}" stroke-width="2.4"/><circle cx="{x}" cy="{y}" r="11" fill="#b3202c" stroke="{INK}" stroke-width="1.6"/>')
+    s.path('M560 108 Q504 132 520 212 Q578 228 636 212 Q652 132 596 108 Z', fill='#efe2c4', stroke=INK, width=2.2)       # a sack that is tied up
+    s.path('M550 90 Q578 102 606 90 L596 110 H560 Z', fill='#efe2c4', stroke=INK, width=2.2)
+    s.line(558, 109, 598, 109, '#c2410c', 5)
+    for x, y in ((564, 182), (592, 176)):                # a picture of two cherries on it
+        s.add(f'<path d="M{x} {y - 10} Q{x + 4} {y - 30} 582 138" fill="none" stroke="{LEAF}" stroke-width="2.6"/><circle cx="{x}" cy="{y}" r="12" fill="#b3202c" stroke="{INK}" stroke-width="1.6"/>')
     s.text(578, 72, 75, size=44, bold=True)
     for i in range(6):
         s.add(f'<ellipse cx="{516 + 62 * (i % 3)}" cy="{254 + 42 * (i // 3)}" rx="26" ry="15" fill="#fff" stroke="{INK}" stroke-width="2"/>')

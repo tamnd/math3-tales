@@ -13,19 +13,19 @@ Mỗi ngày chỉ cần chơi một thứ: chia kẹo trên bến, một ván x�
 
 ### Bây giờ em chia
 
-Các thuyền đang đợi. Chia hộp trước, rồi đến thỏi, rồi đến viên lẻ. Em nói mỗi thuyền được mấy, còn phép chia bên dưới dài ra từng dòng.
+Các thuyền đang đợi. Chia hộp trước, rồi đến thỏi, rồi đến viên lẻ. Em nói mỗi thuyền được mấy, còn phép chia thì dài ra từng dòng.
 
 ::: {.play #open-tins}
-![Ở đây có 757 viên kẹo và bốn chiếc thuyền. Em chia thứ gì trước, mỗi thuyền được mấy?](figs/01-vi.svg)
+![Ở đây có 738 viên kẹo và sáu chiếc thuyền. Em chia thứ gì trước, mỗi thuyền được mấy?](figs/01-vi.svg)
 
-**Chơi trên bàn.** Chọn một dòng trong bảng, rồi vẽ các thuyền thành một hàng, thuyền nào cũng đủ to để viết số vào. Một người chia, người kia làm thuyền trưởng của chiếc thuyền cuối cùng. Người chia nói mỗi thuyền được mấy hộp, rồi viết số ấy vào từng thuyền một. Nếu đến thuyền cuối mà thiếu, thuyền trưởng hô: "Nhiều quá!" Nếu trên bến còn đủ cho mỗi thuyền thêm một hộp, thuyền trưởng hô: "Thêm nữa!" Nếu vừa khít thì viết chữ số ấy vào thương, nhân, trừ, rồi hạ chữ số tiếp theo. Cứ thế chia các thỏi, rồi các viên lẻ.
+**Chơi trên bàn.** Chọn một dòng trong bảng, rồi vẽ các thuyền thành một hàng, thuyền nào cũng đủ to để viết số vào. Một người chia, người kia làm thuyền trưởng của chiếc thuyền cuối cùng. Người chia nói mỗi thuyền được mấy hộp, rồi viết số ấy vào từng thuyền một. Nếu đến thuyền cuối mà thiếu, thuyền trưởng hô: "Nhiều quá!" Nếu trên bến còn đủ cho mỗi thuyền thêm một hộp, thuyền trưởng hô: "Ít quá!" Nếu vừa khít thì viết chữ số ấy vào thương, nhân, trừ, rồi hạ chữ số tiếp theo. Cứ thế chia các thỏi, rồi các viên lẻ.
 
 | Số kẹo | Số thuyền |
 | --- | --- |
-| 936 | 6 |
-| 952 | 4 |
-| 816 | 8 |
-| 757 | 4 |
+| 738 | 6 |
+| 785 | 5 |
+| 428 | 4 |
+| 871 | 7 |
 
 Trong bốn dòng này, có một dòng mà ở một lượt chia chẳng ai được gì. Và có một dòng mà chia xong, trên bến vẫn còn dư kẹo.
 :::
@@ -43,11 +43,11 @@ Trò này chơi hai người, cần một con xúc xắc màu và ba con trắng
 - Ai có số dư bé hơn thì được một điểm. Hai số dư bằng nhau thì mỗi người một điểm.
 - Ai được ba điểm trước thì thắng. Nếu cả hai cùng được ba điểm một lúc thì cả hai cùng thắng.
 
-Nếu ba con trắng giống hệt nhau thì gieo lại. Chơi vài lượt, em sẽ thấy có một số thuyền mà xếp các chữ số kiểu gì cũng như nhau. Đó là mấy thuyền?
+Nếu ba con trắng giống hệt nhau thì gieo lại. Có một số thuyền mà em xếp các chữ số kiểu gì thì số dư vẫn như nhau. Em thử với 2, 3 và 5 xem. Đó là mấy thuyền?
 
 ### Cuốn sổ biết hô
 
-![Đây là hai trang đầu. Trang sau hô những gì, và bên cạnh viết những gì?](figs/03-vi.svg)
+![Đây là trang 2 và trang 3. Trang 4 hô những gì, và trang 5 viết những gì?](figs/03-vi.svg)
 
 1. Đặt hai tờ giấy chồng lên nhau, gấp đôi lại rồi kẹp ở nếp gấp. Thế là em có tám trang. Viết 746 : 3 lên bìa.
 2. Mở sổ ra. Trang bên trái, em viết những gì bà trưởng bến hô ở lượt chia đầu. Trang bên phải, em viết những dòng tính của lượt ấy.
@@ -61,9 +61,9 @@ Sau đó, em làm một cuốn nữa với số mà em thích.
 
 **1. Ba chiếc thuyền.** Chia ba hộp, bốn thỏi và năm viên lẻ cho ba thuyền. Em phải mở cái gì? Mỗi thuyền được những gì?
 
-![Em chỉ vào thứ không đủ chia nhé.](figs/04-vi.svg)
+![Nhìn các hộp và các thỏi. Em chỉ vào thứ phải mở ra đầu tiên nhé.](figs/04-vi.svg)
 
-**2. Vết chân ướt.** Mèo Euclid đã đi ngang qua cuốn sổ bến. Ba chữ số nào nằm dưới các vết chân?
+**2. Vết chân ướt.** Mèo Euclid đã đi ngang qua cuốn sổ bến. Ba chữ số nào nằm dưới các vết chân? Gợi ý: ở dòng 28, số 8 vừa được hạ xuống. Vậy trước đó còn lại mấy?
 
 ![Bắt đầu từ dòng nào còn đọc được hết.](figs/05-vi.svg)
 
@@ -71,7 +71,7 @@ Sau đó, em làm một cuốn nữa với số mà em thích.
 
 ![Nhìn chữ số đầu tiên là đủ.](figs/06-vi.svg)
 
-**4. Hai thuyền trưởng nổi giận.** Trong ba dòng này có một dòng đúng. Ở hai dòng kia, mỗi thuyền được ít hơn hẳn số phải được. Đó là hai dòng nào, và trong đó thiếu cái gì?
+**4. Hai thuyền trưởng nổi giận.** Trong ba dòng này có một dòng đúng. Ở hai dòng kia, thuyền nào cũng bị thiếu rất nhiều kẹo. Đó là hai dòng nào, và trong đó thiếu cái gì?
 
 ![Thương phải có mấy chữ số?](figs/07-vi.svg)
 
@@ -79,13 +79,13 @@ Sau đó, em làm một cuốn nữa với số mà em thích.
 
 ![Cả ba chuyện cần đúng một phép chia. Phép chia nào?](figs/08-vi.svg)
 
-**6. Dưới tấm khăn.** Bảy chiếc thuyền, mỗi chiếc được 45 viên kẹo. Phần không đủ chia nằm dưới tấm khăn, và nhiều hết mức có thể. Lúc đầu có bao nhiêu viên kẹo?
+**6. Dưới tấm khăn.** Bảy chiếc thuyền, mỗi chiếc được 45 viên kẹo. Chỗ kẹo dư nằm dưới tấm khăn, và dư nhiều nhất có thể. Lúc đầu có bao nhiêu viên kẹo?
 
 ![Dưới khăn có nhiều nhất là mấy viên?](figs/09-vi.svg)
 
 **7. Bảng nhân với 24.** Chia 864 cho 24. Mỗi lần đoán, em nhìn vào bảng.
 
-![Em cần dòng nào trong bảng trước, rồi đến dòng nào?](figs/10-vi.svg)
+![Em dùng dòng nào trong bảng trước, dòng nào sau?](figs/10-vi.svg)
 
 ## Dành cho người lớn
 
@@ -101,10 +101,10 @@ Sau đó, em làm một cuốn nữa với số mà em thích.
 | --- | --- |
 | Ba hộp kẹo, sáu thuyền trưởng | Chia thứ to nhất trước. Không đủ chia thì mở ra. |
 | Trang giấy ghi những câu hô | Chia, nhân, trừ, hạ. Chữ số được hạ xuống là thứ vẫn nằm đợi ở đó từ đầu. |
-| Cái túi rỗng ở giữa | Chẳng ai được thỏi nào, nhưng vẫn phải viết ra: số 0. |
+| Ngăn rỗng ở giữa túi | Chẳng ai được thỏi nào, nhưng vẫn phải viết ra: số 0. |
 | Thùng kẹo dưới mưa | Muốn thử lại thì nhân rồi cộng số dư. Số dư phải bé hơn số chia. |
 | Chiếc thuyền thứ mười hai | Thử, nhìn, rồi thêm hoặc bớt một. |
-| Dàn đồng ca trên bến | Tính xong thì xem lại câu hỏi: mình muốn biết điều gì? |
+| Dàn đồng ca trên bến | Tính xong thì xem lại câu hỏi: rốt cuộc mình muốn biết điều gì? |
 
 ::: {.verse}
 **Bến thuyền dặn em**
@@ -122,20 +122,20 @@ Sau đó, em làm một cuốn nữa với số mà em thích.
 
 ## Cánh cửa tiếp theo
 
-Oliver phải xin bánh mì dưới bếp: ba túi, mỗi túi sáu cái. Hai cái để cho hải âu, còn lại chia đều cho bốn thuyền trưởng. Một việc mà có tới ba phép tính. Oliver viết cả ba vào một dòng, vì dải giấy vừa dài vừa đẹp.
+Nhà trưởng bến có một cái ống nói bằng đồng thông xuống tận bếp: nói vào đầu trên thì người nấu bếp ở đầu dưới nghe thấy. Hôm nay Oliver phải xin bánh mì: ba túi, mỗi túi sáu cái. Hai cái để cho hải âu, còn lại chia đều cho bốn thuyền trưởng. Một việc mà có tới ba phép tính. Oliver viết cả ba vào một dòng, vì dải giấy vừa dài vừa đẹp.
 
 ![Người nấu bếp ở đầu ống bên kia có hiểu được không?](figs/11-vi.svg)
 
 Một dòng như thế thì phải tính từ đâu? Chương sau sẽ ghé tai vào ống nói mà nghe.
 
 ::: {.answers}
-**Trả lời "Bây giờ em chia".** Chia hộp trước. Với 757 viên kẹo, bốn thuyền mỗi thuyền được một hộp, còn ba hộp thì mở ra. 936 : 6 = 156, 952 : 4 = 238, 816 : 8 = 102 và 757 : 4 = 189 (dư 1). Với 816, có một thỏi mà tám thuyền, nên chẳng ai được thỏi nào. Với 757, trên bến còn dư một viên.
+**Trả lời "Bây giờ em chia".** Chia hộp trước. Với 738 viên kẹo, sáu thuyền mỗi thuyền được một hộp, còn một hộp thì mở ra. 738 : 6 = 123, 785 : 5 = 157, 428 : 4 = 107 và 871 : 7 = 124 (dư 3). Với 428, có hai thỏi mà bốn thuyền, nên chẳng ai được thỏi nào. Với 871, trên bến còn dư ba viên.
 
-**Trả lời "Ai dư ít hơn?".** Trong hình, có hai số chia không còn dư: 352 : 4 = 88 và 532 : 4 = 133. Khi có ba thuyền, xếp kiểu gì cũng như nhau. Một hộp chia cho ba thuyền thì dư một viên, vì 100 = 33 + 33 + 33 + 1. Một thỏi chia cho ba thuyền cũng dư một viên, còn viên lẻ thì vốn đã là một viên. Vì thế chữ số là mấy thì để dư chừng ấy viên, dù nó đứng ở hàng nào.
+**Trả lời "Ai dư ít hơn?".** Trong hình, có hai số chia không còn dư: 352 : 4 = 88 và 532 : 4 = 133. Khi có ba thuyền, xếp kiểu gì số dư cũng như nhau. Một hộp chia cho ba thuyền thì dư một viên, vì 100 = 33 + 33 + 33 + 1. Một thỏi chia cho ba thuyền cũng dư một viên, còn viên lẻ thì vốn đã là một viên. Vì thế chữ số là mấy thì để dư chừng ấy viên, dù đứng ở hàng nào. Gom hết chỗ ấy lại thì được tổng của ba chữ số, xếp kiểu gì tổng cũng vậy. Chia tiếp tổng ấy cho ba thuyền thì số dư cũng vậy. Với 2, 3 và 5, tổng là 10, nên lúc nào cũng dư 1.
 
 **Trả lời "Cuốn sổ biết hô".** Lượt đầu: được hai, hết sáu, còn một. Lượt thứ hai: hạ 4, được 14. Mỗi phần được bốn, hết mười hai, còn hai. Lượt thứ ba: hạ 6, được 26. Mỗi phần được tám, hết hai mươi tư, còn hai. Vậy 746 : 3 = 248 (dư 2). Thử lại: 248 × 3 = 744, và 744 + 2 = 746.
 
 **Trả lời các câu đố.** 1. Phải mở đúng một thỏi. Mỗi thuyền được một hộp, một thỏi và năm viên lẻ, tức là 115 viên. 2. Số 6 trong 868, số 2 trong thương 124 và số 6 trong 16. 868 : 7 = 124. 3. Ở mảnh 618 : 6 và mảnh 913 : 8, vì số hộp không ít hơn số thuyền. Ở hai mảnh kia, số hộp ít hơn số thuyền. 4. Dòng có 612 và dòng có 545 sai, cả hai đều thiếu chữ số 0: 612 : 6 = 102 và 545 : 5 = 109. Ở đó mỗi thuyền được cả một hộp, nên thương phải có ba chữ số. Dòng 434 : 7 = 62 đúng. 5. 75 : 6 = 12 (dư 3). Cần 13 hộp, cắt được 12 đoạn, và mèo Euclid canh 3 quả anh đào. 6. Dưới khăn có nhiều nhất là sáu viên, vì bảy viên thì đủ chia thêm một vòng. 45 × 7 = 315, và 315 + 6 = 321. 7. Trước hết cần dòng 24 × 3 = 72, vì ta chia 86 chục. Còn lại 14 chục, hạ 4 thì được 144. Đó là dòng 24 × 6. Vậy 864 : 24 = 36.
 
-**Trả lời "Cánh cửa tiếp theo".** Ba túi, mỗi túi sáu cái, là 18 cái bánh. Bớt hai cái cho hải âu thì còn 16, và mỗi thuyền trưởng được 4 cái. Còn dòng chữ trên dải giấy có nói đúng như thế không thì chương sau sẽ kể.
+**Trả lời "Cánh cửa tiếp theo".** Ba túi, mỗi túi sáu cái, là 18 cái bánh. Bớt hai cái cho hải âu thì còn 16, và mỗi thuyền trưởng được 4 cái. Còn dòng tính trên dải giấy có nói đúng như thế không thì chương sau sẽ kể.
 :::

@@ -9,7 +9,7 @@ The guest is Sorrel, the harbour master. She has the loudest voice on the coast.
 - Sentence: "What does not go round is opened." / "Không đủ chia thì mở ra."
 - Numbers: 936 ÷ 6 = 156. At home 435 ÷ 3 = 145 with cards and a bank.
 - Mistake: Oliver begins with the singles. It is not wrong, but he walks more often.
-- Pictures: 1 the quay (what is ready?), 2 inside a tin and a roll (how many?), 3 Oliver with three rolls (where to?), 4 six captains, three tins (what would you do?), 5 open tins (how many rolls?), 6 one share (how many?), 7 the boats at night (who rustles?), 8 cards and plates.
+- Pictures: 1 the quay (what is ready?), 2 inside a tin and a roll (how many?), 3 Oliver with three rolls (where to?), 4 six captains, one of them sits on a tin (what would you do?), 5 open tins (how many rolls?), 6 one share (how many?), 7 the boats at night (who rustles?), 8 cards and plates.
 
 ## 6.2 What Sorrel Shouted / Bà Sorrel hô gì thế?
 
@@ -42,19 +42,19 @@ The guest is Sorrel, the harbour master. She has the loudest voice on the coast.
 
 - First sight: a rowing boat among eleven sailing boats. Question: how many rolls for each of twelve?
 - Sentence: "Try, look, and change it by one." / "Thử, nhìn, rồi thêm hoặc bớt một."
-- Numbers: 936 ÷ 12 = 78. Oliver tries 8 (too much), 6 (too little), 7. Later 8 fits for the 96 singles.
-- Pictures: 1 twelve boats, 2 93 rolls, 3 boat 12 with five rolls, 4 21 rolls left, 5 the list of the twelves and the page, 6 one share, 7 168 ÷ 12 at home.
+- Numbers: 936 ÷ 12 = 78. For the rolls Oliver tries 8 (too much), then 7. For the 96 singles he tries 7 (too little), then 8.
+- Pictures: 1 twelve boats, 2 93 rolls, 3 boat 12 with five rolls, 4 seven rolls and seven singles for each boat, twelve left, 5 the list of the twelves and the page, 6 one share, 7 168 ÷ 12 at home.
 
-## 6.6 Twenty-two on the Quay / Hai mươi hai người trên bến
+## 6.6 Nobody Ordered a Choir / Ai mời dàn đồng ca?
 
 - First sight: a choir at night that nobody ordered. Question: who has calculated wrongly? Nobody.
-- Sentence: "What did you want to know?" / "Các cháu muốn biết điều gì?"
-- Numbers: 150 ÷ 32 = 4 remainder 22. Four full boats, five trips, 22 in the last one. At home 500 ÷ 12 = 41 remainder 8.
-- Pictures: 1 the choir, 2 the boat from above, 3 the calculation, 4 the sign, 5 five trips, 6 the fifth trip, 7 stickers and album.
+- Sentence: "What did you want to know?" / "Rốt cuộc mình muốn biết điều gì?"
+- Numbers: 150 ÷ 32 = 4 remainder 22. Four full trips, five trips in all, 22 people on the last one. At home 500 ÷ 12 = 41 remainder 8.
+- Pictures: 1 the choir, 2 the boat from above, 3 the calculation, 4 the sign, 5 five trips, 6 the new sign, 7 the fifth trip with the boatman and seven free seats, 8 stickers and album.
 
 ## The workshop: Sorrel Has Lost Her Voice / Bà Sorrel khản cả giọng
 
-- Play `open-tins`: the child chooses how many each boat gets, sees too much or too little, opens the rest, and the page grows. 936 ÷ 6, 952 ÷ 4, 816 ÷ 8, 757 ÷ 4.
+- Play `open-tins`: the child chooses how many each boat gets, sees too much or too little, opens the rest, and the page grows. 738 ÷ 6, 785 ÷ 5, 428 ÷ 4, 871 ÷ 7.
 - Game: four dice, the smaller remainder gets a point. With three boats the order of the digits makes no difference.
 - Make: a booklet that shouts, 746 ÷ 3.
 - Seven puzzles, and the next door: 3 × 6 − 2 ÷ 4 on a strip of paper, for the chapter on expressions.

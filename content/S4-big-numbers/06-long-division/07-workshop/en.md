@@ -13,19 +13,19 @@ One thing is enough for one day: the quay, a round of the game, the booklet, or 
 
 ### Now you hand them out
 
-The boats are waiting. First come the tins, then the rolls, then the single peppermints. You say how many each boat gets, and the page beside it grows line by line.
+The boats are waiting. First come the tins, then the rolls, then the single peppermints. You say how many each boat gets, and the written division grows line by line.
 
 ::: {.play #open-tins}
-![Here are 757 peppermints and four boats. What do you hand out first, and how many to each boat?](figs/01-en.svg)
+![Here are 738 peppermints and six boats. What do you hand out first, and how many to each boat?](figs/01-en.svg)
 
-**On the table.** Choose a line of the table and draw the boats in a row, large enough to write in them. One of you hands out, and the other one is the captain of the last boat. Say how many tins each boat gets, and write the number into one boat after the other. If there is too little for the last boat, its captain calls "Too many!" If there is still enough on the quay for one more each, the captain calls "More!" If it fits, write the digit, take away, and bring down the next digit. Go on with the rolls and then with the singles.
+**On the table.** Choose a line of the table and draw the boats in a row, large enough to write in them. One of you hands out, and the other one is the captain of the last boat. Say how many tins each boat gets, and write the number into one boat after the other. If there is too little for the last boat, its captain calls "Too much!" If there is still enough on the quay for one more each, the captain calls "Too little!" If it fits, write the digit, take away, and bring down the next digit. Go on with the rolls and then with the singles.
 
 | Peppermints | Boats |
 | --- | --- |
-| 936 | 6 |
-| 952 | 4 |
-| 816 | 8 |
-| 757 | 4 |
+| 738 | 6 |
+| 785 | 5 |
+| 428 | 4 |
+| 871 | 7 |
 
 In one of the four lines there is a round in which nobody gets anything. And in one line, something is left on the quay at the end.
 :::
@@ -43,17 +43,17 @@ This is a game for two. You need one coloured dice and three white ones. If you 
 - The smaller remainder gets a point. If both are the same, you both get one.
 - The first one with three points wins. If you get there together, you both win.
 
-If all three white dice show the same, throw again. After some rounds you will find out that with one number of boats it makes no difference at all how you put your digits. Which number is it?
+If all three white dice show the same, throw again. There is one number of boats with which it makes no difference at all how you put your digits. Try it with the 2, the 3 and the 5. Which number is it?
 
 ### A booklet that shouts
 
-![These are the first two pages. What is shouted on the next page, and what is written beside it?](figs/03-en.svg)
+![These are pages 2 and 3. What is shouted on page 4, and what is written on page 5?](figs/03-en.svg)
 
 1. Lay two sheets of paper on each other, fold them in the middle and put a paper clip on the fold. Now you have eight pages. Write 746 ÷ 3 on the front.
 2. Open the booklet. On the left page, write what the harbour master shouts in the first round. On the right page, write the lines that belong to it.
 3. Turn the page. On the right, copy what is there already, in the same place, and add the second round. On the left come the new shouts. The third round goes on the next two pages.
 4. The last page is for the check. Multiply, add the remainder, and draw what is left over.
-5. Stand up and read the booklet aloud, so that one can hear it on the last boat.
+5. Stand up and read the booklet aloud, so that they can hear it on the last boat.
 
 Then make one with a number of your own.
 
@@ -61,7 +61,7 @@ Then make one with a number of your own.
 
 **1. Three boats.** Three tins, four rolls and five singles are to be shared among three boats. What do you have to open? What does each boat get?
 
-![Point at the thing that does not go round.](figs/04-en.svg)
+![Look at the tins and at the rolls. Point at the first thing that has to be opened.](figs/04-en.svg)
 
 **2. Wet paws.** Euclid, the cat, has walked over the logbook. Which three digits are under his paws?
 
@@ -85,7 +85,7 @@ Then make one with a number of your own.
 
 **7. The list of the twenty-fours.** Share 864 among 24. The list helps you with each guess.
 
-![Which line of the list do you need first, and which one then?](figs/10-en.svg)
+![Which line of the list do you need first, and which one after that?](figs/10-en.svg)
 
 ## For the grown-up
 
@@ -112,23 +112,23 @@ Then make one with a number of your own.
 | Share what is big, and write how many.
 | Write down a 0 if none gets any.
 | Open the rest, and share it too.
-| Check it all, and then you are through.
+| Multiply back, and see if it's true.
 | But if you hear the remainder sing,
 | look at the question. That's the thing.
 :::
 
 ## The next door
 
-Oliver is to ask for buns down in the kitchen: three bags with six buns in each. Two buns are for the gulls, and the others are for four captains. That is one errand with three sums in it. Oliver writes them all in one line, because the strip of paper is so nice and long.
+From the harbour house a brass pipe runs down to the kitchen. It is called a speaking tube: you speak into it at the top, and the cook hears you at the bottom. Today Oliver is to ask for buns: three bags with six buns in each. Two buns are for the gulls, and the others are for four captains. That is one errand with three sums in it. Oliver writes them all in one line, because the strip of paper is so nice and long.
 
 ![Will the cook at the other end of the tube understand this?](figs/11-en.svg)
 
-Where does one begin in such a line? The next chapter listens at the tube.
+Where do you begin in such a line? The next chapter listens at the tube.
 
 ::: {.answers}
-**Answers to "Now you hand them out".** First come the tins. With 757 peppermints, each of the four boats gets one tin, and three are opened. 936 ÷ 6 = 156, 952 ÷ 4 = 238, 816 ÷ 8 = 102 and 757 ÷ 4 = 189 remainder 1. With 816 there is one roll for eight boats, so nobody gets a roll. With 757 one peppermint is left.
+**Answers to "Now you hand them out".** First come the tins. With 738 peppermints, each of the six boats gets one tin, and one is opened. 738 ÷ 6 = 123, 785 ÷ 5 = 157, 428 ÷ 4 = 107 and 871 ÷ 7 = 124 remainder 3. With 428 there are two rolls for four boats, so nobody gets a roll. With 871 three peppermints are left.
 
-**Answers to "Keep the rest small".** In the picture two numbers leave nothing over: 352 ÷ 4 = 88 and 532 ÷ 4 = 133. With three boats the order makes no difference. A tin for three boats leaves one peppermint over, because 100 = 33 + 33 + 33 + 1. A roll leaves one over as well, and a single is one already. So each digit leaves just as many as it says, in whichever place it stands.
+**Answers to "Keep the rest small".** In the picture two numbers leave nothing over: 352 ÷ 4 = 88 and 532 ÷ 4 = 133. With three boats the order makes no difference. A tin for three boats leaves one peppermint over, because 100 = 33 + 33 + 33 + 1. A roll leaves one over as well, and a single is one already. So each digit leaves just as many as it says, in whichever place it stands. Put all of these together, and you have the sum of the three digits. It is the same in each order. Share it among the three boats once more, and the remainder is the same too. With 2, 3 and 5 the sum is 10, and 1 is always left.
 
 **Answers to "A booklet that shouts".** First round: two each, six gone, one left. Second round: with the 4 there are 14. Four each, twelve gone, two left. Third round: with the 6 there are 26. Eight each, twenty-four gone, two left. So 746 ÷ 3 = 248 remainder 2. The check: 3 × 248 = 744, and 744 + 2 = 746.
 
