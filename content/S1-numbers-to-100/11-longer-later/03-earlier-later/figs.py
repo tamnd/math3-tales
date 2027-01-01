@@ -107,11 +107,11 @@ assert all(len(days) == 7 for days in DAYS.values()) and DAYS['en'][TODAY] == 'W
 TEXT = {
     'en': dict(wind='Five pictures fly through the air over the landing, and Carla and Oliver reach for them', mixed='Five pictures on a line: Carla sleeps, comes home in wet boots, puts her boots on, wakes up, eats a roll',
                boots='Two pictures: Carla comes home in wet boots, and Carla puts her dry boots on', beds='Two pictures: Carla sits up in bed while the sun shines, and Carla sleeps under the moon beside two wet boots',
-               two='Two lines with five pictures each. In the upper line the roll comes before the boots, in the lower line after them', week='Seven signs with the days of the week, and a yellow peg on Wednesday',
+               two='Two lines with five pictures each. In the upper line the roll comes before the boots, in the lower line after them', week='Seven signs with the days of the week, and a red peg on Wednesday',
                cat='Two pictures of a sleeping cat that look alike', home='Three drawings on a table: a bowl with a spoon, a bed with the sun, a pair of shoes at a door'),
     'vi': dict(wind='Năm bức tranh bay tung trên cầu tàu, bác Carla và Oliver với tay bắt lại', mixed='Năm bức tranh trên dây: bác Carla ngủ, về nhà với đôi ủng ướt, xỏ ủng, thức dậy, ăn bánh mì',
                boots='Hai bức tranh: bác Carla về nhà với đôi ủng ướt, và bác Carla xỏ đôi ủng khô', beds='Hai bức tranh: bác Carla ngồi dậy trên giường lúc mặt trời lên, và bác Carla ngủ dưới ánh trăng, cạnh giường có đôi ủng ướt',
-               two='Hai sợi dây, mỗi dây năm bức tranh. Dây trên bánh mì đứng trước đôi ủng, dây dưới bánh mì đứng sau', week='Bảy tấm biển ghi các ngày trong tuần, một chiếc kẹp vàng ở Thứ Tư',
+               two='Hai sợi dây, mỗi dây năm bức tranh. Dây trên bánh mì đứng trước đôi ủng, dây dưới bánh mì đứng sau', week='Bảy tấm biển ghi các ngày trong tuần, một chiếc kẹp đỏ ở Thứ Tư',
                cat='Hai bức tranh giống hệt nhau vẽ chú mèo đang ngủ', home='Ba bức vẽ trên bàn: cái bát với chiếc thìa, cái giường với mặt trời, đôi giày cạnh cửa'),
 }
 
@@ -151,13 +151,16 @@ def draw(lang, t, num):
     # 6: the days of the week
     s = Sheet(700, 190)
     planks(s)
-    s.line(10, 36, 690, 36, DARK, 6)
+    x = 5
     for i, day in enumerate(DAYS[lang]):
-        x = 8 + 98 * i
-        s.line(x + 48, 36, x + 48, 66, DARK, 2.5)
-        s.rect(x, 64, 96, 46, GOLD if i == TODAY else CREAM, DARK, 2.5, r=6)
-        s.text(x + 48, 94, day, size=18)
-    s.rect(8 + 98 * TODAY + 41, 44, 14, 28, '#c2410c', DARK, 2, r=3)
+        wide = 108 if i == TODAY else 94                                           # Wednesday is the longest word
+        s.rect(x, 54, wide, 58, GOLD if i == TODAY else CREAM, DARK, 2.5, r=6)
+        s.text(x + wide / 2, 96, day, size=18)
+        for nail in (x + 9, x + wide - 9):
+            s.dot(nail, 63, INK, 2.6)
+        if i == TODAY:
+            s.rect(x + wide / 2 - 7, 38, 14, 34, '#c2410c', DARK, 2, r=3)
+        x += wide + 3
     s.add(kit.cat(620, 188, 1.05, '#26241f', -1))
     s.save('06', lang, t['week'])
 

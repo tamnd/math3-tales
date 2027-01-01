@@ -35,7 +35,7 @@ Dây hết mất rồi! Con đò lềnh bềnh cạnh bến, chẳng buộc vào
 
 Có chỗ nào hở không? Không. Oliver có đếm sai không? Cũng không.
 
-"Thế thì tớ phải bước dài hơn," Oliver nói.
+"Thế thì mình phải bước dài hơn," Oliver nói.
 
 Cậu lấy một khúc dây khác, bước những bước thật dài. Một, hai, ba, bốn, năm, sáu. Mèo Euclid tìm được một chỗ ngồi rất vừa.
 

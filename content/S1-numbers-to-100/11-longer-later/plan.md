@@ -20,7 +20,7 @@ Each tale has one thing that the eye gets wrong first, because it looks at one e
 - **Sentence:** Heel to toe, no hole. / Gót chạm mũi, không hở chỗ nào.
 - **Facts:** a shoe of the professor is 3 small parts long, a shoe of Oliver is 2. So 6 of the professor are 18, 9 of Oliver are 18, and 6 of Oliver are 12. With five holes of 2 parts the second rope is 22.
 - **Mistake:** nobody says whose shoe. Then there are holes.
-- **Pictures:** 1 the old rope; 2 six small shoes; 3 the rope does not reach; 4 six shoes with holes, and the cat in one; 5 two shoes, heel on one line; 6 one rope with two rows of shoes; 7 the professor in socks; 8 at home, spoons and forks.
+- **Pictures:** 1 the old rope; 2 six small shoes; 3 the rope does not reach; 4 six shoes with holes, and the cat in one; 5 that rope is too long, and the ferry floats past the ladder; 6 two shoes, heel on one line; 7 one rope with two rows of shoes; 8 the professor in socks; 9 at home, spoons and forks.
 
 ## 11.3 The Wind Mixes Up the Day
 
@@ -29,7 +29,7 @@ Each tale has one thing that the eye gets wrong first, because it looks at one e
 - **Sentence:** What must come first? / Việc gì phải làm trước?
 - **Facts:** Carla wakes up, eats a roll, puts her boots on, comes home with wet boots, sleeps. The roll and the boots may change places. In the picture of the night the wet boots stand by the bed, so that picture is the last one.
 - **Mistake:** the order of the pictures is the order of time.
-- **Pictures:** 1 the wind; 2 how Oliver hangs them; 3 the two pictures with boots; 4 bed in the morning and bed at night; 5 two orders, both right; 6 the seven days; 7 at home, three drawings.
+- **Pictures:** 1 the wind; 2 how Oliver hangs them; 3 the two pictures with boots; 4 bed in the morning and bed at night; 5 two orders, both right; 6 the seven days; 7 two pictures of the cat asleep; 8 at home, three drawings.
 
 ## 11.4 Oliver Misses the Ferry
 
@@ -42,7 +42,8 @@ Each tale has one thing that the eye gets wrong first, because it looks at one e
 
 ## Workshop
 
-- **Play:** Carla's clock. Turn the long hand and see how the short one creeps.
-- **Game for two:** What must come first? A button walks from Monday to Sunday, and both win together.
+- **Scene:** Carla is away, and a sign says BACK SOON. Nobody finds soon on the clock.
+- **Play:** Carla's clock. Push only the long hand, from two o'clock to half past four, and see how the short one creeps. That is two rounds and a half.
+- **Game for two:** What must come first? A lemon goes from Monday to Sunday in six moves, and both win together.
 - **To make:** a clock of two paper plates.
 - **Next door:** the lane with the two baskets (S2), where a band holds ten things together.
