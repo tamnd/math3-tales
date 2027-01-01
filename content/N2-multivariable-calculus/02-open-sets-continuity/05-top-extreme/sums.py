@@ -4,7 +4,7 @@ from fractions import Fraction as F
 from math import cos, hypot, pi, sin, sqrt
 
 R = 100
-SHEEP = [1, 2, 3, 4, 5, 10, 100]
+SHEEP = [1, 2, 3, 4, 9, 17]
 
 
 def slope(x, y):
@@ -14,7 +14,7 @@ def slope(x, y):
 
 def place(k):
     """Sheep number k on the way from the middle post to the post of the goat."""
-    return 60 * (1 - F(1, k)), 80 * (1 - F(1, k))
+    return 60 * (1 - F(1, k + 1)), 80 * (1 - F(1, k + 1))
 
 
 def endless(x):
@@ -42,8 +42,11 @@ FAR = [(100, F(1)), (1000, F(1, 10)), (10000, F(1, 100))]
 
 if __name__ == '__main__':
     heights = [slope(*place(k)) for k in SHEEP]
-    assert heights == [0, 5, F(20, 3), F(15, 2), 8, 9, F(99, 10)] and all(h == 10 - F(10, k) for h, k in zip(heights, SHEEP, strict=True))
-    assert place(2) == (30, 40) and place(4) == (45, 60) and place(5) == (48, 64)
+    assert heights[:5] == [5, F(20, 3), F(15, 2), 8, 9] and all(h == 10 - F(10, k + 1) for h, k in zip(heights, SHEEP, strict=True))
+    assert round(float(heights[5]), 2) == 9.44 and [round(float(c), 1) for c in place(17)] == [56.7, 75.6]
+    assert place(1) == (30, 40) and place(3) == (45, 60) and place(4) == (48, 64) and place(9) == (54, 72)
+    # all sheep stand outside the thistles of tale 2.6
+    assert all(hypot(*map(float, place(k))) > 20 for k in range(1, 18))
     # the highest and the lowest place with the fence
     assert slope(60, 80) == 10 and slope(-60, -80) == -10
     assert all(abs(slope(x, y)) <= F(R, 10) for x in range(-100, 101) for y in range(-100, 101) if x * x + y * y <= R * R)

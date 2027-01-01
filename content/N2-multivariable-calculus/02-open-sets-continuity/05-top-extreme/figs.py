@@ -8,13 +8,13 @@ GRASS, WOOD, PALE = '#dcebd0', '#8a6237', '#f6e3c8'
 TEXT = {
     'en': dict(height='height', far='steps from the middle post', fence='fence', goat='goat', north='north', high='10, the highest', low='-10, the lowest', lost=['the fence is missing', 'no end to the east', 'a hole at the top'], meadow='the meadow K', late='sheep', circle='arrows of length 1', cloth='after the cloth',
                round='round meadow: always 1/2 step', endless='no end: the circle shrinks', at='at', number='number k', one='the heights of the pair',
-               road=[('The prize', 'who stands highest?'), ('The fence', 'closed and bounded'), ('No jumps', 'a continuous height'), ('Somebody wins', 'extreme value theorem'), ('One table', 'one radius for all'), ('Heine and Cantor', 'sure on compact sets')],
-               titles=['A slope with six sheep, each higher than the one before, and the goat on the fence post at the height 10', 'The round meadow with its contour lines, the highest place in the north-east and the lowest in the south-west', 'Three cuts: a slope with a missing end, a curve that stays below 1, and a hill with a hole at its top',
+               road=[('The prize', 'who stands highest?'), ('The fence', 'closed and bounded'), ('No jumps', 'a continuous height'), ('A highest place', 'extreme value theorem'), ('One table', 'one radius for all'), ('Heine and Cantor', 'sure on compact sets')],
+               titles=['A slope with five sheep, each higher than the one before, and the goat on the fence post at the height 10', 'The round meadow with its contour lines, the highest place in the north-east and the lowest in the south-west', 'Three cuts: a slope with a missing end, a curve that stays below 1, and a hill with a hole at its top',
                        'A ground with a ceiling and sheep in thinner and thinner strips below it that crowd towards q', 'The circle of arrows of length 1 and the ellipse that the cloth makes of it, with the longest arrow', 'Equal circles in the round meadow, and three circles that shrink on the way to the east', 'Pairs of sheep that crowd towards a, and their heights with one limit', 'Six steps from the prize to the theorem of Heine and Cantor']),
     'vi': dict(height='độ cao', far='số bước tính từ cọc giữa', fence='hàng rào', goat='con dê', north='bắc', high='10, cao nhất', low='-10, thấp nhất', lost=['thiếu hàng rào', 'dài vô tận về phía đông', 'cái hố ở đỉnh'], meadow='đồng cỏ K', late='cừu', circle='các vector độ dài 1', cloth='sau khi kéo vải',
                round='đồng cỏ tròn: luôn là 1/2 bước', endless='dài vô tận: vòng tròn nhỏ dần', at='tại', number='số k', one='độ cao của mỗi cặp',
-               road=[('Phần thưởng', 'ai đứng cao nhất?'), ('Hàng rào', 'đóng và bị chặn'), ('Không nhảy bậc', 'độ cao liên tục'), ('Có kẻ thắng', 'lớn nhất, nhỏ nhất'), ('Một cái bàn', 'một bán kính cho tất cả'), ('Heine-Cantor', 'đúng trên tập compact')],
-               titles=['Một sườn dốc với sáu con cừu, con sau cao hơn con trước, và con dê trên cọc rào ở độ cao 10', 'Đồng cỏ tròn với các đường mức, chỗ cao nhất ở phía đông bắc, chỗ thấp nhất ở phía tây nam', 'Ba nhát cắt: sườn dốc thiếu đầu mút, đường cong luôn dưới 1, và quả đồi có hố ở đỉnh',
+               road=[('Phần thưởng', 'ai đứng cao nhất?'), ('Hàng rào', 'đóng và bị chặn'), ('Không nhảy bậc', 'độ cao liên tục'), ('Có chỗ cao nhất', 'lớn nhất, nhỏ nhất'), ('Một cái bàn', 'một bán kính cho tất cả'), ('Heine-Cantor', 'đúng trên tập compact')],
+               titles=['Một sườn dốc với năm con cừu, con sau cao hơn con trước, và con dê trên cọc rào ở độ cao 10', 'Đồng cỏ tròn với các đường mức, chỗ cao nhất ở phía đông bắc, chỗ thấp nhất ở phía tây nam', 'Ba nhát cắt: sườn dốc thiếu đầu mút, đường cong luôn dưới 1, và quả đồi có hố ở đỉnh',
                        'Mặt đất với mức trần, đàn cừu trong những dải ngày càng mỏng dưới trần và dồn về q', 'Đường tròn các vector độ dài 1 và hình elip mà tấm vải tạo ra, có vector dài nhất', 'Những vòng tròn bằng nhau trong đồng cỏ tròn, và ba vòng tròn nhỏ dần trên đường về phía đông', 'Các cặp cừu dồn về a, và độ cao của chúng có chung một giới hạn', 'Sáu bước từ phần thưởng đến định lý Heine-Cantor']),
 }
 
@@ -36,17 +36,19 @@ def goat(s, x, y, k=1.0, look=1):
 
 def procession(t, num):
     s = Sheet(700, 330)
-    p = Plane(75, 270, 5.3, 20)
-    s.poly([p(0, 0), p(100, 10), p(100, 0)], GRASS)
+    u = 530 / 65
+    p = Plane(75 - 35 * u, 270, u, 20)
+    s.poly([p(35, 0), p(35, 3.5), p(100, 10), p(100, 0)], GRASS)
     for h in (0, 5, 10):
-        s.line(70, p(0, h)[1], 75, p(0, h)[1], GREY, 1.3)
-        s.text(64, p(0, h)[1] + 5, num(h), at='end', size=14)
+        y = p(0, h)[1]
+        s.line(70, y, 75, y, GREY, 1.3)
+        s.text(64, y + 5, num(h), at='end', size=14)
         if h:
-            s.line(75, p(0, h)[1], p(100, h)[0], p(0, h)[1], '#e6e6e6', 1)
+            s.line(75, y, p(10 * h, 0)[0], y, '#e6e6e6', 1)
     s.arrow(75, 270, 75, 44, GREY, 1.3, head=8)
     s.text(60, 32, t['height'], at='start', size=15)
-    s.line(*p(0, 0), *p(100, 10), WOOD, 3.5)
-    for d in (0, 25, 50, 75, 100):
+    s.line(*p(35, 3.5), *p(100, 10), WOOD, 3.5)
+    for d in (40, 60, 80, 100):
         s.line(p(d, 0)[0], 270, p(d, 0)[0], 275, GREY, 1.3)
         s.text(p(d, 0)[0], 292, num(d), size=14)
     s.line(75, 270, 605, 270, GREY, 1.3)
