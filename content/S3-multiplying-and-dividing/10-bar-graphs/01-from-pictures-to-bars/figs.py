@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 import kit
 from landing import DARK, INK, WOOD
-from market import board, cloth, guest, hall, label
+from market import board, cloth, guest, hall
 from sheet import Sheet, both
 
 D = SimpleNamespace(**runpy.run_path(str(Path(__file__).resolve().parent.parent / 'door.py')))

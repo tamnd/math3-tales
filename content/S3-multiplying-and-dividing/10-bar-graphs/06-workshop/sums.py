@@ -16,7 +16,7 @@ def fits(eggs, each, high=10):
 
 
 def steps(marks):
-    return {b - a for a, b in zip(marks, marks[1:])}
+    return {b - a for a, b in zip(marks, marks[1:], strict=False)}
 
 
 if __name__ == '__main__':

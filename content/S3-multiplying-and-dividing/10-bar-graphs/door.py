@@ -1,4 +1,5 @@
 """Things for the board by the door that only S3 Chapter 10 needs: paint and smears, a ladybird, a pushing hand, a ladder, kitchen things, and what holds eggs without a box."""
+# ruff: noqa: E501
 from math import cos, sin
 
 from landing import CREAM, DARK, INK, WOOD

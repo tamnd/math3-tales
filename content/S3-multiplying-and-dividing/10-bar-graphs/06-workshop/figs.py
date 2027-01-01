@@ -56,7 +56,7 @@ def draw(lang, t, num):
     s = Sheet(700, 440)
     cloth(s, SAGE)
     b = board(s, 190, 372, 3, 8, gap=32, step=5, width=64, between=44, names=[t['hens'], t['ducks'], t['geese']], title=t['laid'], size=20)
-    for i, (n, c) in enumerate(zip(N.WEEK, (D.HENS, D.DUCKS, D.GEESE)), 1):
+    for i, (n, c) in enumerate(zip(N.WEEK, (D.HENS, D.DUCKS, D.GEESE), strict=True), 1):
         b.bar(i, n, c)
     s.save('04', lang, 'Three painted bars beside a scale that goes up in fives. The hens reach 40, the ducks 25 and the geese 10')
 
@@ -70,20 +70,20 @@ def draw(lang, t, num):
     s = Sheet(700, 430)
     cloth(s, SAGE)
     b = board(s, 142, 358, 4, 9, gap=30, step=1, width=50, between=54, names='ABCD', title=t['drawer'], size=20)
-    for i, (n, c) in enumerate(zip(N.DRAWER, (PLUM, GOLD, TEAL, '#d2694f')), 1):
+    for i, (n, c) in enumerate(zip(N.DRAWER, (PLUM, GOLD, TEAL, '#d2694f'), strict=True), 1):
         b.bar(i, n, c)
     s.save('06', lang, 'Four bars with the letters A, B, C and D. They reach 5, 9, 3 and 7')
 
     s = Sheet(700, 410)
     cloth(s, SAGE)
     b = board(s, 190, 342, 3, 8, gap=32, numbers=(0,), step=5, width=64, between=44, names=[t['hens'], t['ducks'], t['geese']], title=t['tue'], size=20)
-    for i, (n, c) in enumerate(zip(N.LOST, (D.HENS, D.DUCKS, D.GEESE)), 1):
+    for i, (n, c) in enumerate(zip(N.LOST, (D.HENS, D.DUCKS, D.GEESE), strict=True), 1):
         b.bar(i, n * 5, c)
     s.save('07', lang, 'Three bars beside a scale on which only the 0 is left. The hens end at the fourth line, the ducks at the seventh and the geese at the second')
 
     s = Sheet(700, 400)
     cloth(s)
-    for x, name, marks in zip((130, 350, 570), 'ABC', N.LADDERS):
+    for x, name, marks in zip((130, 350, 570), 'ABC', N.LADDERS, strict=True):
         s.rect(x - 74, 26, 148, 348, '#fffdf7', '#b9b3a4', 2, r=8)
         s.text(x, 62, name, size=26, bold=True)
         s.line(x + 16, 92, x + 16, 346, INK, 3.4)
@@ -96,7 +96,7 @@ def draw(lang, t, num):
     cloth(s, SAGE)
     s.rect(60, 32, 580, 262, '#fdf6e6', '#b98a55', 11, r=6)
     s.line(180, 50, 180, 262, INK, 3.4)
-    for i, (n, c) in enumerate(zip(N.LYING, (D.HENS, D.DUCKS, D.GEESE))):
+    for i, (n, c) in enumerate(zip(N.LYING, (D.HENS, D.DUCKS, D.GEESE), strict=True)):
         y = 62 + 66 * i
         s.text(166, y + 32, t[('hens', 'ducks', 'geese')[i]], at='end', size=21, bold=True)
         for j in range(-(-n // 10)):
