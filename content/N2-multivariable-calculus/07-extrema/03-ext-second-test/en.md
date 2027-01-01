@@ -64,7 +64,7 @@ The first two parts are the cap. The last part is the mistake. Neither $u$ nor $
 | The cap goes down by $300r^2$ | 3 | 75 | 300 | 1200 | 2700 |
 | The mistake lifts by at most $100r^3$ | 0.1 | 12.5 | 100 | 800 | 2700 |
 
-Near the pole the cube has no chance. If one halves the distance, the square is divided by $4$ and the cube by $8$. The nearer one comes, the higher the cap wins, and only at $3$ kilometres can the mistake catch up with it. There it really does: the place $(1,-2)$ at the edge of the map is $3$ kilometres south of the summit and has $1600$ metres too.
+Near the pole the cube has no chance. If one halves the distance, the square is divided by $4$ and the cube by $8$. The nearer one comes, the safer is the lead of the cap, and only at $3$ kilometres can the mistake catch up with it. There it really does: the place $(1,-2)$ at the edge of the map is $3$ kilometres south of the summit and has $1600$ metres too.
 
 ![Figure 3. In the middle the cap alone. The ground can lie anywhere in the blue band, and the band stays below 0 as long as the distance is less than 3 kilometres.](figs/03-en.svg)
 

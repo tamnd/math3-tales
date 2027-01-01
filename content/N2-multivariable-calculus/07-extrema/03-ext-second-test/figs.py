@@ -1,13 +1,12 @@
 """The six pictures of N2 7.3, from the map of the hut and from the meadow behind it."""
 import runpy
-from math import cos, hypot, pi, sin
 from pathlib import Path
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import PLACES, g, h
 
 land = runpy.run_path(str(Path(__file__).parent.with_name('01-ext-critical') / 'land.py'))
-Space, tone = land['Space'], land['tone']
+Space, dish, disc = land['Space'], land['dish'], land['disc']
 TEXT = {
     'en': dict(
         hut='hut', x='km east', y='km north', which='Which wood belongs on which pole?', places=['(1, 1)', '(−1, −1)', '(1, −1)'], all=['all ways down', 'all ways up', 'two up, two down'],
@@ -24,36 +23,6 @@ TEXT = {
         titles=['Bản đồ có bốn cây cọc, bên cạnh là ba miếng gỗ', 'Mặt đất quanh một đỉnh, một chỗ trũng và một cái đèo, trong không gian và trên bản đồ', 'Bình phương kéo độ cao xuống. Phần lập phương chỉ nằm trong một dải, và chỉ thắng khi cách đỉnh 3 kilômét',
                 'Đồng cỏ sau nhà gỗ: bản đồ đường mức và hình trong không gian, có hai chỗ nằm ngang', 'Ba lần đi qua điểm (0; 0) của đồng cỏ', 'Sơ đồ: từ ba độ cong đến một con số, rồi từ dấu của nó đến hình dạng']),
 }
-
-
-def dish(s, f, cx, cy, unit, up, low, high, size=1, turn=-28, tilt=30, n=18, rings=6):
-    """The ground over a disc, in patches along circles and spokes."""
-    sp = Space(cx, cy, unit, up, turn, tilt)
-    todo = []
-    for i in range(rings):
-        for j in range(2 * n):
-            r, u = [size * (i + k) / rings for k in (0, 1)], [pi * (j + k) / n for k in (0, 1)]
-            m = ((r[0] + r[1]) / 2, (u[0] + u[1]) / 2)
-            todo.append((-sp.depth(m[0] * cos(m[1]), m[0] * sin(m[1])), m, [(r[0], u[0]), (r[1], u[0]), (r[1], u[1]), (r[0], u[1])]))
-    for _, (r, u), ring in sorted(todo):
-        s.poly([sp(a * cos(b), a * sin(b), f(a * cos(b), a * sin(b))) for a, b in ring], tone((f(r * cos(u), r * sin(u)) - low) / (high - low)), '#9a958a', .6)
-    return sp
-
-
-def disc(s, f, cx, cy, radius, size, levels, zero):
-    """A round map with contour lines: orange above the height zero and blue below it."""
-    for level in levels:
-        for chain in land['contour'](f, level + 1e-9, (-size, size, -size, size), 80):
-            piece = []
-            for q in [*chain[::2], chain[-1], None]:
-                if q and hypot(*q) <= size:
-                    piece.append((cx + q[0] * radius / size, cy - q[1] * radius / size))
-                elif piece:
-                    if len(piece) > 1:
-                        s.curve(piece, INK if level == zero else ORANGE if level > zero else BLUE, 1.8)
-                    piece = []
-    s.ring(cx, cy, radius, colour=GREY, dash='')
-    s.dot(cx, cy, INK, 4)
 
 
 SHAPES = [lambda x, y: x * x - y * y, lambda x, y: -x * x - y * y, lambda x, y: x * x + y * y]

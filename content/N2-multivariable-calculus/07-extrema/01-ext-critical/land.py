@@ -2,7 +2,9 @@
 
 Blue is low and orange is high, on the map and in space. The other tales of the chapter load this file with runpy.
 """
-from math import cos, radians, sin
+from math import cos, hypot, pi, radians, sin
+
+from sheet import BLUE, GREY, INK, ORANGE
 
 LOW, MID, HIGH = (42, 111, 187), (245, 241, 232), (217, 115, 13)
 
@@ -92,3 +94,33 @@ class Space:
 
     def path(self, s, f, points, colour, width=3):
         s.curve([self(x, y, f(x, y)) for x, y in points], colour, width)
+
+
+def dish(s, f, cx, cy, unit, up, low, high, size=1, turn=-28, tilt=30, n=18, rings=6):
+    """The ground over a disc, in patches along circles and spokes."""
+    sp = Space(cx, cy, unit, up, turn, tilt)
+    todo = []
+    for i in range(rings):
+        for j in range(2 * n):
+            r, u = [size * (i + k) / rings for k in (0, 1)], [pi * (j + k) / n for k in (0, 1)]
+            m = ((r[0] + r[1]) / 2, (u[0] + u[1]) / 2)
+            todo.append((-sp.depth(m[0] * cos(m[1]), m[0] * sin(m[1])), m, [(r[0], u[0]), (r[1], u[0]), (r[1], u[1]), (r[0], u[1])]))
+    for _, (r, u), ring in sorted(todo):
+        s.poly([sp(a * cos(b), a * sin(b), f(a * cos(b), a * sin(b))) for a, b in ring], tone((f(r * cos(u), r * sin(u)) - low) / (high - low)), '#9a958a', .6)
+    return sp
+
+
+def disc(s, f, cx, cy, radius, size, levels, zero):
+    """A round map with contour lines: orange above the height zero and blue below it."""
+    for level in levels:
+        for chain in contour(f, level + 1e-9, (-size, size, -size, size), 80):
+            piece = []
+            for q in [*chain[::2], chain[-1], None]:
+                if q and hypot(*q) <= size:
+                    piece.append((cx + q[0] * radius / size, cy - q[1] * radius / size))
+                elif piece:
+                    if len(piece) > 1:
+                        s.curve(piece, INK if level == zero else ORANGE if level > zero else BLUE, 1.8)
+                    piece = []
+    s.ring(cx, cy, radius, colour=GREY, dash='')
+    s.dot(cx, cy, INK, 4)
