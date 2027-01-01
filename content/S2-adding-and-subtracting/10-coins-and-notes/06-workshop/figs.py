@@ -9,7 +9,7 @@ from itertools import combinations_with_replacement
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from lane import CREAM, DARK, INK, euclid_asleep, money, money_width, pay, price, shell
 from sheet import Sheet, both
-from shop import MARK, TOP_EDGE, backdoor, ball, board, book, bucket, cap, cup, empty, fewest, kite, lamp, purse, spinning_top, tagged
+from shop import MARK, TOP_EDGE, ball, board, book, bucket, cap, cup, empty, fewest, kite, lamp, purse, spinning_top, tagged
 
 KIT = [100, 50, 20, 20, 10, 10, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1]
 SHELF = dict(top=10, cap=29, kite=36, book=38, ball=46, lamp=87, bucket=100)

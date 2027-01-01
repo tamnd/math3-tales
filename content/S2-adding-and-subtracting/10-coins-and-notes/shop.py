@@ -1,3 +1,4 @@
+# ruff: noqa: E501  (the drawings are long lines of SVG, as in the figs.py of each tale)
 """The shared things of chapter 10: the back door of Edmund's shop, its counter, the things that he sells, a purse, a bucket and a pointing hand.
 
 The money itself comes from figs/lane.py. A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
