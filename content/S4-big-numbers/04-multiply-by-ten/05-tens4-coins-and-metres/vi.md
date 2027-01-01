@@ -119,6 +119,6 @@ Em cần một sợi dây dài, thước kẻ, giấy và bút chì. Nhờ ngư�
 
 ## Ghi chú lịch sử
 
-**Bảy năm cho một mét.** Năm 1790, mấy nhà bác học ở Paris bắt đầu nghĩ về một cách đo mới, dùng được cho mọi người và cho mọi thời. Cách đo ấy phải đi theo từng bậc mười. Còn mét thì phải lấy từ chính Trái Đất: quãng đường từ Bắc Cực đến xích đạo chia thành mười triệu phần bằng nhau. Để làm việc đó, từ năm 1792, Pierre Méchain và Jean-Baptiste Delambre đo đạc vùng đất từ Dunkirk đến Barcelona. Hai ông mất khoảng bảy năm. Sau đó người ta đúc một thanh bạch kim dài đúng một mét. Về sau mới biết thanh ấy hơi ngắn một chút, chưa đến một mi-li-mét. Người ta vẫn giữ nguyên như thế.
+**Bảy năm cho một mét.** Năm 1790, mấy nhà bác học ở Paris bắt đầu nghĩ về một cách đo mới, dùng được cho mọi người và cho mọi thời. Cách đo ấy phải đi theo từng bậc mười. Còn mét thì phải lấy từ chính Trái Đất: quãng đường từ Bắc Cực đến xích đạo chia thành mười triệu phần bằng nhau. Để làm việc đó, từ năm 1792, Pierre Méchain và Jean-Baptiste Delambre đo đạc vùng đất từ Dunkirk đến Barcelona. Hai ông mất khoảng bảy năm. Sau đó người ta đúc một thanh bạch kim dài đúng một mét. Về sau mới biết thanh ấy hơi ngắn một chút, chừng bằng bề dày của hai tờ giấy. Người ta vẫn giữ nguyên như thế.
 
 *Nguồn: National Institute of Standards and Technology, [Meter](https://www.nist.gov/si-redefinition/meter), mở ngày 1 tháng 1 năm 2027.*

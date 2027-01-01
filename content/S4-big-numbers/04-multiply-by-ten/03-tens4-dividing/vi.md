@@ -111,6 +111,6 @@ Em cần những tấm thẻ vẽ viên kẹo, thỏi, hộp và thùng. Nếu c
 
 ## Ghi chú lịch sử
 
-**Số 0 khắc trên đá.** Ở thị trấn Gwalior của Ấn Độ, cách Delhi 400 ki-lô-mét về phía nam, có một tấm bia đá ghi năm 876. Tấm bia nói về một khu vườn. Khu vườn ấy rộng 187 nhân 270 hasta, hasta là một đơn vị đo độ dài. Mỗi ngày vườn phải có đủ hoa để kết năm mươi vòng hoa cho ngôi đền. Hai số 270 và 50 trên bia trông gần giống như ta viết ngày nay. Chỉ có số 0 là nhỏ hơn và nằm cao hơn các chữ số khác một chút. Gặp số 0 này thì cục tẩy đành chịu.
+**Số 0 khắc trên đá.** Ở thị trấn Gwalior của Ấn Độ, tít phía nam thành phố Delhi, có một tấm bia đá ghi năm 876. Tấm bia nói về một khu vườn. Khu vườn ấy rộng 187 nhân 270 hasta, hasta là một đơn vị đo độ dài. Mỗi ngày vườn phải có đủ hoa để kết năm mươi vòng hoa cho ngôi đền. Hai số 270 và 50 trên bia trông gần giống như ta viết ngày nay. Chỉ có số 0 là nhỏ hơn và nằm cao hơn các chữ số khác một chút. Gặp số 0 này thì cục tẩy đành chịu.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, [A history of Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/), MacTutor, Đại học St Andrews, mở ngày 1 tháng 1 năm 2027.*

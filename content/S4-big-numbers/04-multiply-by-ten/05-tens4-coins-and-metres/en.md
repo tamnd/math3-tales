@@ -119,6 +119,6 @@ At school this is called converting units: 25 m = 2500 cm, because 25 × 100 = 2
 
 ## History notes
 
-**Seven years for one metre.** In 1790 some learned men in Paris began to think about a new measure that should be good for all people and for all times. It was to go by tens. And the metre was to come from the Earth itself: the way from the North Pole to the equator, divided into ten million equal pieces. From 1792 on, Pierre Méchain and Jean-Baptiste Delambre measured the land between Dunkirk and Barcelona for this. It took them about seven years. Then a bar of platinum was made, exactly one metre long. Later it was found that the bar was a tiny bit too short, by less than a millimetre. People kept it.
+**Seven years for one metre.** In 1790 some learned men in Paris began to think about a new measure that should be good for all people and for all times. It was to go by tens. And the metre was to come from the Earth itself: the way from the North Pole to the equator, divided into ten million equal pieces. From 1792 on, Pierre Méchain and Jean-Baptiste Delambre measured the land between Dunkirk and Barcelona for this. It took them about seven years. Then a bar of platinum was made, exactly one metre long. Later it was found that the bar was a tiny bit too short, by about as much as two sheets of paper are thick. People kept it.
 
 *Source: National Institute of Standards and Technology, [Meter](https://www.nist.gov/si-redefinition/meter), opened on 1 January 2027.*

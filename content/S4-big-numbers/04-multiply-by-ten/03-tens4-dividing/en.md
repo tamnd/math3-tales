@@ -110,6 +110,6 @@ At school this is called dividing by 10, by 100 and by 1000: 4050 ÷ 10 = 405, 4
 
 ## History notes
 
-**A zero in stone.** In the Indian town of Gwalior, 400 kilometres south of Delhi, there is a stone tablet with the date 876. It is about a garden. The garden was 187 by 270 hastas large, and a hasta was a measure of length. From it the temple was to get fifty garlands of flowers every day. The numbers 270 and 50 look almost as we write them today. Only the 0 is smaller, and it stands a little higher than the other digits. An eraser does not help against this zero.
+**A zero in stone.** In the Indian town of Gwalior, far to the south of Delhi, there is a stone tablet with the date 876. It is about a garden. The garden was 187 by 270 hastas large, and a hasta was a measure of length. From it the temple was to get fifty garlands of flowers every day. The numbers 270 and 50 look almost as we write them today. Only the 0 is smaller, and it stands a little higher than the other digits. An eraser does not help against this zero.
 
 *Source: J. J. O'Connor and E. F. Robertson, [A history of Zero](https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/), MacTutor, University of St Andrews, opened on 1 January 2027.*
