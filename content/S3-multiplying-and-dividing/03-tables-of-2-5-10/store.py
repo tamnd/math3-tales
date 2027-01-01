@@ -121,6 +121,18 @@ def big_hand(x, y, k=1.0, turn=0, skin='#f0cba8', sleeve='#2f6f8f'):
             f'<path d="M-6 6 Q0 -4 7 6 L9 40 Q16 32 22 40 Q30 44 28 58 L26 84 Q0 94 -20 84 Q-28 66 -24 54 Q-20 46 -8 50 Z" fill="{skin}"/><path d="M9 40 V56 M19 42 V58" fill="none"/></g>')
 
 
+def open_hand(x, y, k=1.0, turn=0, side=1, skin='#f0cba8', sleeve='#2f6f8f'):
+    """An open hand that lies on the table, from above, 104 x 170 times k with its sleeve. One counts five fingers, the thumb too. (x, y) is the middle of the palm.
+    side = 1 is a right hand with its back up: the thumb is at the left. turn 0: the fingers point up, and it turns to the right."""
+    fingers = [(-20, -24, -28, -66), (-7, -28, -9, -78), (8, -27, 11, -74), (22, -22, 30, -60), (-22, 8, -50, -18)]
+    assert len(fingers) == 5
+    g = f'<g transform="translate({x} {y}) rotate({turn}) scale({k * side} {k})" stroke-linecap="round" stroke-linejoin="round"><path d="M-20 34 L-24 84 H24 L20 34 Z" fill="{sleeve}" stroke="{INK}" stroke-width="2.2"/>'
+    for width, colour in ((18.5, INK), (14.5, skin)):
+        g += ''.join(f'<path d="M{a} {b} L{c} {d}" stroke="{colour}" stroke-width="{width}"/>' for a, b, c, d in fingers)
+        g += f'<rect x="-24" y="-30" width="48" height="66" rx="18" fill="{skin}" stroke="{colour}" stroke-width="{2.2 if colour == INK else 0}"/>'
+    return g + '</g>'
+
+
 def ladder(x1, y1, x2, y2, w=44, steps=8):
     """A ladder that leans from its foot (x1, y1) to its top (x2, y2)."""
     g = f'<g stroke="{DARK}" stroke-linecap="round">'
