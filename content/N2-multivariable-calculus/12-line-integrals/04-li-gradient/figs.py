@@ -7,7 +7,7 @@ from sums import LEGS, arrow, height
 
 TEXT = {
     "en": dict(
-        sep=",", hollow="hollow", summit="summit", hut="hut", pass_="pass", east="km east", m="metres", km="kilometres walked", leg="arrow along the way, metres for 1 km", area="area 400",
+        sep=",", hollow="hollow", summit="summit", hut="hut", saddle="pass", east="km east", m="metres", km="kilometres walked", leg="arrow along the way, metres for 1 km", area="area 400",
         long="the long way, 8 km", short="the straight way, 2.83 km", first="first: gives 0", then="then: x²y + y³", place="(x, y)", lift="Lifting, 10 kg", pull="Pulling, 50 newton",
         anyway="on each way 78 480 joule", flat="seen from above", j8="8 km: 400 000 joule", j3="2.83 km: 141 000 joule",
         road=[("The first leg", "zero at the ends, yet 400"), ("Two porters", "800 on both ways"), ("Many small steps", "the heights between cancel"),
@@ -15,7 +15,7 @@ TEXT = {
         t1="The hut map with arrows and two ways from the hollow to the summit", t2="The arrow along the first leg and the area under it", t3="Heights along the long and the straight way",
         t4="First east, then north to the place x, y", t5="Lifting a trunk and pulling it on flat snow", t6="The road so far"),
     "vi": dict(
-        sep=";", hollow="chỗ trũng", summit="đỉnh", hut="nhà gỗ", pass_="đèo", east="km về đông", m="mét", km="số cây số đã đi", leg="mũi tên dọc đường đi, số mét cho 1 km", area="diện tích 400",
+        sep=";", hollow="chỗ trũng", summit="đỉnh", hut="nhà gỗ", saddle="đèo", east="km về đông", m="mét", km="số cây số đã đi", leg="mũi tên dọc đường đi, số mét cho 1 km", area="diện tích 400",
         long="đường dài, 8 km", short="đường thẳng, 2,83 km", first="trước hết: được 0", then="sau đó: x²y + y³", place="(x; y)", lift="Nâng lên, 10 kg", pull="Kéo, 50 niutơn",
         anyway="đường nào cũng 78 480 jun", flat="nhìn từ trên xuống", j8="8 km: 400 000 jun", j3="2,83 km: 141 000 jun",
         road=[("Chặng đầu tiên", "hai đầu 0, vẫn được 400"), ("Hai người khuân vác", "đường nào cũng 800"), ("Nhiều bước ngắn", "độ cao ở giữa tự khử"),
@@ -58,7 +58,7 @@ def draw(lang, t, num):
         dy = shift.get(k, (0, 0))[1]
         s.arrow(*p(a, b + dy), *p(c, d + dy), INK, 3.5)
     s.arrow(*p(-1, -1), *p(.97, .97), ORANGE, 4)
-    for (x, y), word, dx, dy, at in (((-1, -1), "hollow", -10, 24, 'end'), ((1, 1), "summit", 12, -10, 'start'), ((0, 0), "hut", 12, 24, 'start'), ((1, -1), "pass_", 12, 24, 'start'), ((-1, 1), "pass_", -12, -10, 'end')):
+    for (x, y), word, dx, dy, at in (((-1, -1), "hollow", -10, 24, 'end'), ((1, 1), "summit", 12, -10, 'start'), ((0, 0), "hut", 12, 24, 'start'), ((1, -1), "saddle", 12, 24, 'start'), ((-1, 1), "saddle", -12, -10, 'end')):
         q = p(x, y)
         s.dot(*q, INK, 6)
         wide = 9.2 * len(t[word]) + 8
@@ -73,7 +73,7 @@ def draw(lang, t, num):
     p = s.plane(350, 250, 200, (-1, 1), (0, 3), unit_y=62, num=num, numbers=False, names=("", ""))
     pts = [p(i / 30, 3 * (1 - (i / 30) ** 2)) for i in range(-30, 31)]
     s.poly(pts, fill=BLUE, stroke=BLUE, width=2.5, opacity=.2)
-    for x, word in ((-1, "hollow"), (0, ""), (1, "pass_")):
+    for x, word in ((-1, "hollow"), (0, ""), (1, "saddle")):
         s.text(p(x, 0)[0], 272, num(x), GREY, size=14)
         s.text(p(x, 0)[0], 292, t[word] if word else "", size=15)
     for v in (1, 2, 3):

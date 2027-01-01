@@ -73,5 +73,6 @@ if __name__ == '__main__':
     # the questions
     def yx(x, y):
         return y, x
-    assert isclose(straight(yx, (1, 2), (3, 4)), 10) and height(1, 1) - height(0, 0) == 400 and height(1, -1) - height(1, 1) == -400 and height(0, 0) - height(1, -1) == 0
+    assert isclose(straight(yx, (1, 2), (3, 4)), 10)
+    assert height(1, 1) - height(0, 0) == 400 and height(1, -1) - height(1, 1) == -400 and height(0, 0) - height(1, -1) == 0
     print('ok')
