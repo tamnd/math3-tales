@@ -75,7 +75,7 @@ Muốn làm dây xanh thì dán hai băng giấy dài nối nhau. Mặt ngoài e
 
 6. Bác Boris ngủ rồi, mà ngoài bác ra thì chẳng ai tháo được dây. Trong 302 que, bà Greta cần 296 que. Còn lại mấy que? Em nhìn lên tường cũng được. Sáng hôm sau, trong 71 que bà chỉ cần 7 que. Em lại đếm tới, hay để bác Boris tháo dây?
 
-   ![Hai lá cờ trên vạch sơn trắng.](figs/07-vi.svg)
+   ![Hai lá cờ trên đường sơn trắng.](figs/07-vi.svg)
 
 7. Trên bàn có hai bó to, ngoài ra không có gì. Bà Greta chỉ cần một que. Bác Boris phải tháo mấy dây, và sau đó trên bàn còn những gì?
 
