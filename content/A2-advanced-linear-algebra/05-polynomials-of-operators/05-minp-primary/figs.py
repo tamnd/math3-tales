@@ -17,12 +17,12 @@ TEXT = {
                 'Four boxes: recipe in parts, a mixture gives 1, shares of a push, rooms',
                 'The draughtswoman before a wall with eight dials and three curtains']),
     'vi': dict(
-        x='mặt số 1', y='mặt số 2', two='phòng của x − 2: nhân 2', three='phòng của x − 3: nhân 3', only='phòng của cả hai', push='cú đẩy', left='phần x − 2 để sót', out='bỏ ra', hums='còn kêu',
+        x='mặt số 1', y='mặt số 2', two='phòng của x − 2: nhân 2', three='phòng của x − 3: nhân 3', only='phòng của cả hai', push='cú đẩy', left='phần x − 2 để sót', out='để ngoài', hums='còn kêu',
         rows=['cú đẩy', 'sau 6 nhịp', 'sau 12 nhịp'], parts=['cú đẩy − 12 nhịp', '½ (12 nhịp − 6 nhịp)', '½ (12 nhịp + 6 nhịp)'], dial='mặt số', stair='số mũ 3: ba nhịp', alone='một nhịp', width='bề rộng: 4 mặt số',
         road=[('Cắt công thức', 'không mảnh nào chung'), ('Tổ hợp cho số 1', 'dòng chữ trên tay áo'), ('Các phần', 'mỗi phần một công thức'), ('Các phòng', 'mỗi khối một phòng')],
         titles=['Mặt phẳng có hai đường thẳng của (1, 1) và (2, 1). Cú đẩy (5, 3) là tổng của (1, 1) và (4, 2)',
                 'Mặt phẳng có đường thẳng của mặt số 1. Ba cú đẩy bị x − 2 đưa về các điểm trên đường thẳng ấy',
-                'Ba hàng, mỗi hàng tám mặt số. Bỏ x³ ra thì mặt số 1 đến 4 còn kêu, bỏ x² + 1 ra thì mặt số 5 và 6, bỏ x² + x + 1 ra thì mặt số 7',
+                'Ba hàng, mỗi hàng tám mặt số. Để x³ ở ngoài thì mặt số 1 đến 4 còn kêu, để x² + 1 ở ngoài thì mặt số 5 và 6, để x² + x + 1 ở ngoài thì mặt số 7',
                 'Sáu hàng, mỗi hàng tám mặt số: cú đẩy, số đọc sau 6 và 12 nhịp, và ba phần',
                 'Bốn ô: cắt công thức, tổ hợp cho số 1, các phần, các phòng',
                 'Bà họa viên đứng trước bức tường có tám mặt số và ba tấm rèm']),
@@ -31,8 +31,8 @@ ROOM = [BLUE] * 4 + [ORANGE] * 2 + [THIRD] * 2
 
 
 def two_shares(t, num):
-    s = Sheet(700, 400)
-    p = s.plane(90, 350, 78, xs=(0, 6), ys=(0, 4), step=1, names=(t['x'], t['y']))
+    s = Sheet(700, 425)
+    p = s.plane(90, 375, 78, xs=(0, 6), ys=(0, 4), step=1, names=(t['x'], t['y']))
     s.line(*p(0, 0), *p(3.9, 3.9), BLUE, 1.5, '7 6')
     s.line(*p(0, 0), *p(6.3, 3.15), ORANGE, 1.5, '7 6')
     s.text(p(3.3, 3.9)[0] + 20, p(3.3, 3.9)[1] + 2, t['two'], BLUE, at='end', size=16, bold=True)
@@ -51,7 +51,7 @@ def two_shares(t, num):
 def one_line(t, num):
     s = Sheet(700, 360)
     p = s.plane(170, 290, 70, xs=(-1, 5), ys=(0, 3), step=1, names=(t['x'], t['y']))
-    s.line(*p(-1.4, 0), *p(5.3, 0), ORANGE, 4)
+    s.line(*p(-1.2, 0), *p(5, 0), ORANGE, 4)
     s.text(p(2.6, 0)[0], p(2.6, 0)[1] + 52, t['only'], ORANGE, size=16, bold=True)
     for a, b in ((1, 3), (2, 2), (4, 1)):
         s.dot(*p(a, b), BLUE, 6)
@@ -59,7 +59,7 @@ def one_line(t, num):
         x1, y1 = p(a, b)
         x2, y2 = p(b, 0)
         s.arrow(x1 + .08 * (x2 - x1), y1 + .08 * (y2 - y1), x2, y2 - 3, GREY, 2)
-    s.text(690, 30, t['left'] + ': (a, b) → (b, 0)', at='end', size=15)
+    s.text(660, 30, t['left'] + ': (a, b) → (b, 0)', at='end', size=15)
     return s
 
 

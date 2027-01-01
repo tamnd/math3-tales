@@ -88,6 +88,10 @@ if __name__ == '__main__':
         assert not any(feed(THIRD, EIGHT, units[k]))
     whole = times(STAIR, times(TURN, THIRD))
     assert whole == [0, 0, 0, 1, 1, 2, 1, 1] and all(not any(feed(whole, EIGHT, e)) for e in units)
+    # the rule of one beat, as the tale prints it, and why three beats bring dials 7 and 8 back
+    d = [3, 1, 4, 1, 5, 9, 2, 6]
+    assert go(EIGHT, d) == [d[1], d[2], 0, 0, -d[5], d[4], -d[7], d[6] - d[7]]
+    assert times([-1, 1], THIRD) == [-1, 0, 0, 1] and all(go(EIGHT, units[k], 3) == units[k] for k in (6, 7))
     # two parts fed: what is left, and how many directions
     assert LEFT == {'stair': [4, 2, 1, 1, 0, 0, 0, 0], 'turn': [0, 0, 0, 0, 1, 1, 0, 0], 'third': [0, 0, 0, 0, 0, 0, 1, 0]}
     for pair, size in ((times(TURN, THIRD), 4), (times(STAIR, THIRD), 2), (times(STAIR, TURN), 2)):
