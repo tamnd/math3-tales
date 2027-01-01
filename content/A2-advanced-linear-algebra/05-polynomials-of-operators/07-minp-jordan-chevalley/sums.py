@@ -57,6 +57,12 @@ if __name__ == '__main__':
         assert go(S3, v) == tuple(c * u for u in v)
     assert [go(A, v) for v in ((1, 0, 0), (0, 1, 0), (1, 0, 1))] == [(2, 0, 0), (1, 2, 0), (3, 0, 3)]
     assert [go(N3, v) for v in ((1, 0, 0), (0, 1, 0), (1, 0, 1))] == [(0, 0, 0), (1, 0, 0), (0, 0, 0)]
+    # how the rooms are found, and a hundred beats
+    for v in product(range(-3, 4), repeat=3):
+        a, b, c = v
+        assert go(M, v) == (b + c, 0, c) and go(M, go(M, v)) == (c, 0, c)
+    assert go(S3, go(N3, (0, 1, 0))) == go(N3, go(S3, (0, 1, 0))) == (2, 0, 0) and go(S3, (0, 1, 0)) == (0, 2, 0)
+    assert power(A, 100) == add(power(S3, 100), mul(power(S3, 99), N3), 100) and go(power(A, 100), (0, 1, 0)) == (100 * 2 ** 99, 2 ** 100, 0)
     # the cut along the diagonal fails here because of the 1 at the right
     d, rest = [[2, 0, 0], [0, 2, 0], [0, 0, 3]], [[0, 1, 1], [0, 0, 0], [0, 0, 0]]
     assert mul(d, rest) == [[0, 2, 2], [0, 0, 0], [0, 0, 0]] and mul(rest, d) == [[0, 2, 3], [0, 0, 0], [0, 0, 0]]

@@ -47,11 +47,11 @@ A 3 instead of a 2. Where does it come from? If one multiplies out $(D+N)(D+N)$,
 | first $N$, then $D$ | $(1,0)$ | $(1,0)$ |
 | first $D$, then $N$ | $(0,2)$ | $(2,0)$ |
 
-$N$ carries the push from dial 2 to dial 1. On dial 1 the diagonal multiplies by 1, on dial 2 by 2. So it matters if the push is multiplied before the move or after it. In $B$ there was a 2 in both places, and it did not matter. "You have cut between a 1 and a 2," said the draughtswoman, "and they were holding each other."
+$N$ carries the push from dial 2 to dial 1. On dial 1 the diagonal multiplies by 1, on dial 2 by 2. So it matters if the push is multiplied before the move or after it. In $B$ there was a 2 in both places, and it did not matter. "The 1 that you cut off stands between a 1 and a 2," said the draughtswoman. "Then the order counts."
 
 ![Figure 2. The push (0, 1) on two ways through D and N. The ends are different.](figs/02-en.svg)
 
-And there was no need for the scissors at all. The plate $C$ has the characteristic polynomial $(x-1)(x-2)$, two different factors, so by 5.6 it is diagonalizable. It keeps the line of $(1,0)$ with the number 1, and the line of $(1,1)$, because $(1,1)$ goes to $(2,2)$. No part of it dies. The right cut is $C=C+0$.
+And there was no need for the scissors at all. The plate $C$ has the characteristic polynomial $(x-1)(x-2)$, two different factors, so by 5.6 it is diagonalizable. On the line of $(1,0)$ a beat multiplies by 1, and on the line of $(1,1)$ by 2, because $(1,1)$ goes to $(2,2)$. No part of it dies. The right cut is $C=C+0$.
 
 ![Figure 3. The plate C keeps two lines, one with the number 1 and one with the number 2. Nothing in it dies.](figs/03-en.svg)
 
@@ -66,19 +66,21 @@ And there was no need for the scissors at all. The plate $C$ has the characteris
 
 ## Ask the rooms
 
-So the numbers on the diagonal do not show where to cut. The rooms from 5.5 do. Each room has one number, and the good part should do nothing in it but multiply by this number. What is then left over is the part that dies.
+So the numbers on the diagonal do not show where to cut. The rooms from 5.5 do. Each room has one number. The first part $S$ should do nothing in this room but multiply by its number. What is then left over is the part that dies.
 
 The draughtswoman took a plate in which both kinds of 1 stand:
 
 $$A=\begin{pmatrix}2&1&1\\0&2&0\\0&0&3\end{pmatrix}$$
 
-Its recipe is $(x-2)^2(x-3)$. There is a room for 2 with the pushes $(a,b,0)$, and a room for 3, which is the line of $(1,0,1)$, because $A$ sends this to $(3,0,3)$. We want a plate $S$ that multiplies by 2 in the first room and by 3 in the second. This is twice everything, and once more the share in the second room.
+First the rooms. Take a push $(a,b,c)$ and let $A-2I$ work on it. It leaves $(b+c,0,c)$, and the second time $(c,0,c)$. This is 0 exactly if $c=0$. So the room for 2 has the pushes $(a,b,0)$. One time is not enough there, because $(0,1,0)$ leaves $(1,0,0)$. What the two steps leave is a multiple of $(1,0,1)$, and $A$ sends $(1,0,1)$ to $(3,0,3)$. So this line is the room for 3, and the recipe is $(x-2)^2(x-3)$.
+
+We want a plate $S$ that multiplies by 2 in the first room and by 3 in the second. So $S$ doubles the whole push and then adds the share in the second room once more, because $2+1=3$.
 
 How does one get this share? By a recipe, as in 5.5. The factor $(x-2)^2$ silences the first room. In the second it multiplies by $(3-2)^2=1$. So it gives the share we need:
 
 $$(A-2I)^2=\begin{pmatrix}0&0&1\\0&0&0\\0&0&1\end{pmatrix}\qquad S=2I+(A-2I)^2=\begin{pmatrix}2&0&1\\0&2&0\\0&0&3\end{pmatrix}$$
 
-What is left is $N=A-S$, and it has a single 1, at the top in the middle. Of the two 1s above the diagonal one dies, and the other belongs to the good part. Oliver would have cut off both.
+What is left is $N=A-S$, and it has a single 1, at the top in the middle. Of the two 1s above the diagonal one belongs to $N$ and the other to $S$. Oliver would have cut off both.
 
 | Push | $A$ | $S$ | $N$ |
 | --- | --- | --- | --- |
@@ -90,30 +92,28 @@ These three pushes are a basis. $S$ only multiplies each of them, so $S$ is diag
 
 ![Figure 4. A is S plus N. One of the two 1s belongs to S, the other to N.](figs/04-en.svg)
 
-Do the two parts get along, this time? Multiplied out, $S$ is $A^2-4A+6I$. So $S$ is a recipe in $A$, and $N=A-S$ is one too. By 5.2 two recipes in the same machine commute. Nobody has to test the order. One also needs no look into the machine, only two beats and the numbers 6, $-4$ and 1.
+Does the order count, this time? Alice sent $(0,1,0)$ through both parts. First $N$, then $S$ gives $(1,0,0)$ and $(2,0,0)$. First $S$, then $N$ gives $(0,2,0)$ and again $(2,0,0)$. This is so for each push. Multiplied out, $S$ is $A^2-4A+6I$. So $S$ is a recipe in $A$, and $N=A-S$ is one too. By 5.2 two recipes in the same machine commute.
 
-It is the same with each plate whose characteristic polynomial splits into factors $x-c$. Let $S$ multiply each room by its number. This is a mixture of the shares, and they are recipes. The rest $N=A-S$ acts in the room of $c$ as $A-cI$, and there some power of this is 0. So each such plate is a kind part plus a dying part, and the two commute. There is only one cut of this sort, as we shall say more exactly below.
+It is the same with each plate whose characteristic polynomial splits into factors $x-c$. $S$ multiplies each room by its number. For this one takes 2 times the one share, 3 times the other, and so on, and the shares are recipes. The rest $N=A-S$ acts in the room of $c$ as $A-cI$, and there some power of this is 0. So each such plate is a part that only multiplies plus a part that dies, and the two commute. There is only one cut of this sort.
 
 ::: {.verse}
 **What the Rooms Say**
 
-| Ask each room what its number is,
-| And let one part do only this.
-| What's left will last a beat or two,
-| And either part may first go through.
+| Go and ask the rooms, not me.
+| One says two and one says three.
+| What is left when this is done
+| Dies in two beats, or in one.
 :::
 
-If the recipe does not split, some room has no number to multiply by. The quarter turn over the real numbers is such a machine. There the whole machine stays in the good part. The handbook calls such a machine *semisimple*.
-
-The stoker wanted to know if he could now have a hundred beats. He could. Because the parts commute, the rule of the ten brackets holds for each such plate, and all products with too many $N$ are 0. In the same way the exponential function of a plate from 9.5 of A1 becomes $e^{tA}=e^{tS}e^{tN}$, and the series for $e^{tN}$ stops after a few terms.
+The stoker wanted to know if he could now have a hundred beats of $A$. He could. Because the parts commute, the rule of the ten brackets holds again, and $A^{100}=S^{100}+100\,S^{99}N$. The push $(0,1,0)$ goes to $(100\cdot2^{99},2^{100},0)$. The exponential function of a plate from 9.5 of A1 becomes short in the same way. For the plate $B$ it is $e^{tB}=e^{2t}(I+tN)$, because the series for $e^{tN}$ stops after two terms.
 
 ## The road so far
 
 ![Figure 5. Where the cut goes: in each room, between its number and the rest.](figs/05-en.svg)
 
-A plate whose recipe splits is a sum of a part that only multiplies and a part that dies. Both are recipes in the plate, and so they commute. The diagonal shows this cut only if the numbers that a 1 connects are equal.
+A plate whose recipe splits is a sum of a part that only multiplies and a part that dies. Both are recipes in the plate, and so they commute. If a plate has only 0 below the diagonal, one may cut along the diagonal as Oliver did, but only if each number above it stands between two equal numbers of the diagonal. In all other cases one asks the rooms.
 
-Oliver gave the scissors back before lunch. Euclid wore his collar until the afternoon, and then it was found in two pieces that commuted. The drawer is in order now, and everything in this chapter was done with a button, a few cards and a pencil. How much of it can one do at home, with two bowls and some beans?
+Oliver gave the scissors back before lunch. Euclid wore his collar until the afternoon, and then it was in two pieces. The drawer is in order now, and everything in this chapter was done with a button, a few cards and a pencil. How much of it can one do at home, with two bowls and some beans?
 
 ![Figure 6. Euclid and his collar, in the afternoon.](figs/06-en.svg)
 
@@ -153,6 +153,6 @@ Why only one pair: let $S'$, $N'$ be a second one. Both commute with $T$, and so
 
 ## History notes
 
-**A fine hand.** In 1870 Benjamin Peirce had finished his *Linear Associative Algebra*, and the National Academy of Sciences could not pay for the printing. People of the Coast Survey helped. They found a lady without mathematical training who could read his terrible handwriting, and she wrote the whole text on the stones for the printer, 12 pages at a time. A hundred copies were made. In it stands a new word for things of which some power is 0: nilpotent. The theorem of this tale carries the names of Camille Jordan and of Claude Chevalley, who lived two generations later. Its dying part is still called by the word that the lady wrote on the stone.
+**A fine hand.** In 1870 Benjamin Peirce had finished his *Linear Associative Algebra*, and the National Academy of Sciences could not pay for the printing. People of the Coast Survey helped. They found a lady without mathematical training who could read his terrible handwriting, and she wrote the whole text on the stones for the printer, 12 pages at a time. A hundred copies were made. In it stands a new word for things of which some power is 0: nilpotent. The theorem of this tale carries the names of Camille Jordan and of Claude Chevalley, who lived two generations later.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Benjamin Peirce", MacTutor History of Mathematics Archive.*

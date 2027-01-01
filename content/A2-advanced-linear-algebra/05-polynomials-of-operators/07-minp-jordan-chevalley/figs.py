@@ -8,7 +8,7 @@ from sums import N3, S3, A, C, N, go
 TEXT = {
     'en': dict(
         double='a doubling', dies='dies after 2 beats', first='first', start='push', end='end', same='not the same', x='dial 1', y='dial 2', once='times 1', twice='times 2', good='only multiplies', gone='dies',
-        room2='room of 2', room3='room of 3', road=[('Recipe in factors', '(x − 2)² (x − 3)'), ('Rooms', 'one for each number'), ('S', 'the number of the room'), ('N', 'the rest, it dies')], note='two recipes in A, so SN = NS',
+        room2='room of 2', room3='room of 3', road=[('Recipe in factors', '(x − 2)² (x − 3)'), ('Rooms', 'one for each number'), ('S', 'times the number of the room'), ('N', 'the rest, it dies')], note='two recipes in A, so SN = NS',
         titles=['Oliver holds scissors. Beside him the plate 2 1 over 0 2 as the sum of 2 0 over 0 2 and 0 1 over 0 0',
                 'The push (0, 1) goes through N and then D to (1, 0), or through D and then N to (2, 0)',
                 'A plane with the lines of (1, 0) and (1, 1). On the first a beat is times 1, on the second times 2',
@@ -16,7 +16,7 @@ TEXT = {
                 'Four boxes: recipe in factors, rooms, S, N',
                 'The cat Euclid sits between the two halves of a paper collar']),
     'vi': dict(
-        double='nhân đôi', dies='tắt sau 2 nhịp', first='trước', start='cú đẩy', end='nơi đến', same='không bằng nhau', x='mặt số 1', y='mặt số 2', once='nhân 1', twice='nhân 2', good='chỉ biết nhân', gone='sẽ tắt',
+        double='nhân đôi', dies='tắt sau 2 nhịp', first='trước', start='cú đẩy', end='kết quả', same='khác nhau', x='mặt số 1', y='mặt số 2', once='nhân 1', twice='nhân 2', good='chỉ biết nhân', gone='sẽ tắt',
         room2='phòng của số 2', room3='phòng của số 3', road=[('Công thức tách ra', '(x − 2)² (x − 3)'), ('Các phòng', 'mỗi số một phòng'), ('S', 'nhân với số của phòng'), ('N', 'phần còn lại, sẽ tắt')], note='hai công thức theo A, nên SN = NS',
         titles=['Oliver cầm kéo. Bên cạnh là ma trận 2 1 trên 0 2 viết thành tổng của 2 0 trên 0 2 và 0 1 trên 0 0',
                 'Cú đẩy (0, 1) đi qua N rồi D thì đến (1, 0), đi qua D rồi N thì đến (2, 0)',
@@ -68,7 +68,7 @@ def orders(t, num):
     s.text(99, 20, t['start'], size=15)
     s.text(559, 20, t['end'], size=15)
     s.text(559, 130, '≠', ORANGE, size=30, bold=True)
-    s.text(590, 127, t['same'], ORANGE, at='start', size=14) if len(t['same']) < 13 else s.text(559, 232, t['same'], ORANGE, size=15)
+    s.text(590, 127, t['same'], ORANGE, at='start', size=14)
     s.text(99, 232, '(' + t['x'] + ', ' + t['y'] + ')', '#666', size=15)
     return s
 
@@ -115,8 +115,6 @@ def collar(t, num):
     s.add(kit.cat(350, 190, 2.2, INK, 1))
     for x, k in ((190, 1), (510, -1)):
         s.path(f'M {x - 50 * k} 150 C {x - 46 * k} 196, {x + 20 * k} 200, {x + 50 * k} 178 L {x + 40 * k} 152 C {x + 10 * k} 168, {x - 20 * k} 164, {x - 26 * k} 138 Z', SAND, INK, 2)
-    s.text(190, 120, 'S', BLUE, size=20, bold=True)
-    s.text(510, 120, 'N', ORANGE, size=20, bold=True)
     return s
 
 
