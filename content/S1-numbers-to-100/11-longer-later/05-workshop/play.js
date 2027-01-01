@@ -28,10 +28,10 @@ Tales.start('carlas-clock', (box, lang) => {
     const m = turn(now), full = m % 60 === 0, half = m % 60 === 30, h = Math.floor(m / 60), n = h || 12;
     let s;
     if (told && full) s = vi ? `Kim ngắn chỉ số ${n}. Bây giờ là ${n} giờ đúng.` : `The short hand is on the ${n}. It is ${WORDS[h]} o'clock.`;
-    else if (told && half) s = (vi ? `Kim ngắn vừa qua số ${n}. Bây giờ là ${n} giờ rưỡi.` : `The short hand has passed the ${n}. It is half past ${WORDS[h]}.`) + (m === GOAL ? (vi ? ' Em làm được rồi!' : ' You have done it!') : '');
+    else if (told && half) s = (vi ? `Kim ngắn vừa qua số ${n}. Bây giờ là ${n} giờ rưỡi.` : `The short hand has just passed the ${n}. It is half past ${WORDS[h]}.`) + (m === GOAL ? (vi ? ' Em làm được rồi!' : ' You have done it!') : '');
     else if (told) s = vi ? 'Em đẩy tiếp cho kim dài tới số 6 hoặc số 12 đã.' : 'First push on until the long hand is at the 6 or at the 12.';
     else if (full) s = vi ? 'Kim dài ở số 12. Kim ngắn chỉ số mấy?' : 'The long hand is at the 12. Which number is the short hand on?';
-    else if (half) s = vi ? 'Kim dài ở số 6. Kim ngắn vừa qua số mấy?' : 'The long hand is at the 6. Which number has the short hand passed?';
+    else if (half) s = vi ? 'Kim dài ở số 6. Kim ngắn vừa qua số mấy?' : 'The long hand is at the 6. Which number has the short hand just passed?';
     else s = vi ? `Kim dài ở số ${m % 60 / 5}. Kim ngắn thì mới nhích một chút.` : `The long hand is at the ${m % 60 / 5}. The short hand has crept a little.`;
     say.textContent = s;
   }

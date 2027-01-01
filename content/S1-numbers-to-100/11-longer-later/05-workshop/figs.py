@@ -5,7 +5,7 @@ The lengths and the times are data. The asserts work out which ribbon is the lon
 from math import cos, pi, sin
 
 import kit
-from landing import CREAM, DARK, GOLD, INK, RUST, WOOD, clock
+from landing import CRATE, CREAM, DARK, GOLD, INK, RUST, WOOD, clock, crate, ferry_side, guest, harbour, hut
 from sheet import Sheet, both
 
 RIBBONS = [('#cf4a3c', 200, 500), ('#3f78b5', 60, 400), ('#5f8f5b', 300, 560)]      # colour, left end, right end
@@ -60,10 +60,14 @@ def roll(x, y, state):
 TEXT = {
     'en': dict(sign='Carla\'s clock shows two o\'clock. Under it hangs a sign, and a black cat sits beside it', words='BACK SOON', make='A paper plate with twelve numbers, a second plate with the outlines of two hands, and the finished clock at ten o\'clock',
                path='Seven stones in a row from Monday to Sunday. A lemon lies on Monday', ribbons='Three ribbons on a board. The red one starts in the middle, the blue one at the left, and the green one ends furthest to the right',
-               bench='A bench with five shoes on it, and there is a hole between each two shoes', rolls='Three plates: A has only crumbs, B has a whole roll, C has a bitten roll', clocks='Four clocks A, B, C and D with different hands'),
+               bench='A bench with five shoes on it, and there is a hole between each two shoes', rolls='Three plates: A has only crumbs, B has a whole roll, C has a bitten roll', clocks='Four clocks A, B, C and D with different hands',
+               notes='Four small pictures: 1 two shoes on a crate, 2 two shoes heel to toe, 3 two wet boots, 4 a clock whose short hand stands between the 2 and the 3',
+               back='Carla comes back with the ferry and waves. Alice, Oliver and the cat stand on the landing beside the ticket hut'),
     'vi': dict(sign='Đồng hồ của bác Carla chỉ 2 giờ đúng. Bên dưới treo một tấm biển, cạnh đó có chú mèo đen ngồi', words='CHỜ MỘT LÁT', make='Một chiếc đĩa giấy có mười hai số, chiếc đĩa thứ hai vẽ hình hai chiếc kim, và chiếc đồng hồ làm xong chỉ 10 giờ đúng',
-               path='Bảy viên đá xếp hàng từ Thứ Hai đến Chủ nhật. Một quả chanh nằm ở Thứ Hai', ribbons='Ba dải ruy băng trên tấm ván. Dải đỏ bắt đầu ở giữa, dải xanh dương bắt đầu bên trái, dải xanh lá thò ra xa nhất bên phải',
-               bench='Chiếc ghế dài có năm chiếc giày xếp bên trên, giữa hai chiếc giày có một chỗ hở', rolls='Ba chiếc đĩa: A chỉ còn vụn bánh, B có chiếc bánh mì nguyên, C có chiếc bánh mì cắn dở', clocks='Bốn chiếc đồng hồ A, B, C, D có kim khác nhau'),
+               path='Bảy viên đá xếp hàng từ thứ Hai đến Chủ nhật. Một quả chanh vàng nằm ở thứ Hai', ribbons='Ba dải ruy băng trên tấm ván. Dải đỏ bắt đầu ở giữa, dải xanh dương bắt đầu bên trái, dải xanh lá thò ra xa nhất bên phải',
+               bench='Chiếc ghế băng có năm chiếc giày xếp bên trên, giữa hai chiếc giày có một chỗ hở', rolls='Ba chiếc đĩa: A chỉ còn vụn bánh, B có chiếc bánh mì nguyên, C có chiếc bánh mì cắn dở', clocks='Bốn chiếc đồng hồ A, B, C, D có kim khác nhau',
+               notes='Bốn hình nhỏ: 1 đôi giày trên thùng gỗ, 2 hai chiếc giày gót chạm mũi, 3 đôi ủng ướt, 4 đồng hồ có kim ngắn ở giữa số 2 và số 3',
+               back='Bác Carla chèo đò về, giơ tay vẫy. Alice, Oliver và chú mèo đứng trên bến, cạnh nhà bán vé'),
 }
 
 
@@ -91,8 +95,8 @@ def draw(lang, t, num):
         for n in range(1, 13):
             a = n * pi / 6
             s.text(round(x + 85 * sin(a), 1), round(125 - 85 * cos(a) + 7, 1), str(n), size=21, bold=True)
-    s.add(hand(310, 150, 52, 20, RUST, cut=True), hand(380, 176, 104, 15, INK, cut=True))
-    s.add(hand(582, 125, 42, 16, RUST, 300), hand(582, 125, 70, 10, INK, 0), f'<circle cx="582" cy="125" r="7" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>')
+    s.add(hand(318, 146, 42, 18, RUST, cut=True), hand(376, 158, 70, 13, INK, cut=True))
+    s.add(hand(582, 125, 42, 18, RUST, 300), hand(582, 125, 70, 13, INK, 0), f'<circle cx="582" cy="125" r="7" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>')
     s.save('02', lang, t['make'])
 
     # 3: the path of the days
@@ -143,6 +147,31 @@ def draw(lang, t, num):
         s.add(clock(x, 92, 78, hour, minute))
         s.text(x, 206, name, size=26, bold=True)
     s.save('07', lang, t['clocks'])
+
+    # 8: one small picture for each tale
+    s = Sheet(700, 230)
+    s.rect(0, 0, 700, 230, '#f6efe0')
+    for i in range(4):
+        x = 10 + 172 * i
+        s.rect(x, 10, 164, 170, CREAM, DARK, 2.5, r=6)
+        s.text(x + 82, 214, str(i + 1), size=26, bold=True)
+    s.add(crate(53, 166, 1.7), shoe(58, 166 - 1.7 * CRATE, 34, '#3f93ad'), shoe(94, 166 - 1.7 * CRATE, 34, '#3f93ad'))
+    s.line(194, 131, 334, 131, '#7a5a2c', 6)
+    s.add(shoe(197, 128, 67, '#3f93ad'), shoe(264, 128, 67, '#3f93ad'))
+    s.add('<ellipse cx="436" cy="140" rx="68" ry="15" fill="#6fb3cc"/>')
+    for x in (386, 440):
+        s.add(f'<path transform="translate({x} 140) scale(1.6)" d="M0 0 V-34 H16 V-14 Q30 -13 30 0 Z" fill="#edc03e" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>')
+    for x, y in ((378, 100), (496, 84), (430, 64)):
+        s.add(f'<path d="M{x} {y} q-6 11 0 14 q6 -3 0 -14" fill="#4d9dbb"/>')
+    s.add(clock(608, 95, 72, 2, 30))
+    s.save('08', lang, t['notes'])
+
+    # 9: soon is over
+    s = Sheet(700, 360)
+    harbour(s, sun=(330, 44), ends=False)
+    s.add(hut(590, 174, 4, 30, k=.78), kit.person('oliver', 470, 172, .9, -1, 55), kit.person('alice', 405, 172, .9, -1, 55), kit.cat(520, 172, .75, '#26241f', -1))
+    s.add(guest('carla', 210, 300, .95, 1, 28), ferry_side(200, 306, 1.0))
+    s.save('09', lang, t['back'])
 
 
 both(draw, TEXT)
