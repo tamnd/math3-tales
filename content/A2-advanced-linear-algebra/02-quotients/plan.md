@@ -54,4 +54,4 @@ A2, Chapter 2, sections 2.1 to 2.6 and the workshop. This page is for writers. T
 
 ## The workshop
 
-A play in which the reader decides which rules work for lines of light. Rice on squared paper. The trick with seven coins. Nine puzzles, the notebook of the chapter, one poem, and the question of Chapter 3.
+A play in which the reader decides which rules work for lines of light. Nine beans on a table, counted line by line. The trick with seven coins. Ten puzzles, the notebook of the chapter, one poem, and the question of Chapter 3.

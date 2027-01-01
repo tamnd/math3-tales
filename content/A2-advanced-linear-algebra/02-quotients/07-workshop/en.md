@@ -7,7 +7,7 @@ by: "Notice in the lift, on the day of the boiler cleaning"
 
 It turned out that the boiler gallery had a back wall, and that it was green.
 
-On Sunday the boiler is cleaned, and there is no steam. The blind had been rolled up, so that one could walk under it and out on the other side. The lamp was still burning at the far end, the nail was shining in the floor, and on the stool lay a sheet of squared paper, a bag of beans and seven coins. Whoever comes in may try the things out. In each experiment the question is the same as in the whole chapter: which differences do we agree not to see?
+On Sunday the boiler is cleaned, and there is no steam. The blind had been rolled up, so that one could walk under it and out on the other side. The lamp was still burning at the far end, the nail was shining in the floor, and on the stool lay a sheet of squared paper, a bag of beans and seven coins. Whoever comes in may try the things out. Each experiment asks the question of the whole chapter. Which differences do we agree not to see?
 
 ## The laboratory
 
@@ -36,19 +36,21 @@ Oliver starts at $(1,1)$ and Alice starts at another place of slat 1. Six rules 
 On paper it goes like this. Draw the floor on squared paper, with the line through $(-3,-1)$, $(-1,0)$, $(1,1)$ and $(3,2)$. One of you is Oliver and takes $(1,1)$. The other is Alice and takes one of the other places. Both use the same rule without showing it to each other, and both calculate $2y-x$ for the place where they end. Compare the two numbers. If you play alone, be Oliver first and Alice after him.
 :::
 
-Two equal numbers are a good sign and no proof, because there are more places on the line than the two that you took. For a proof look at the step between two people. The smallest step that we do not see is $(2,1)$. What has become of it after the rule?
+Two equal numbers are a good sign and no proof, because there are more places on the line than the two that you took, and there are other lines too. For a proof look at the step between two people. On one line this step is always a multiple of $(2,1)$, and these are the steps that we agree not to see. What becomes of $(2,1)$ under the rule?
 
 ### 2. Nine beans on a table
 
 You need nine dry beans, a sheet of paper and one eye. Lay the beans in three rows of three, each five centimetres from its neighbours. Now bring your eye down to the height of the table, close the other one and look across the sheet. A bean that lies exactly behind another one cannot be seen.
 
-If you look straight along the rows, the beans hide behind each other and you see three. The direction of this view is $(1,0)$. The direction $(1,1)$ goes across the corners of the squares. The direction $(2,1)$ is that of our light: two beans along, one to the side. And $(3,1)$ is flatter still.
+If you look straight along one row, the first bean hides the two behind it. There are three rows, so three beans are in front and the other six are hidden. The direction of this view is $(1,0)$. The direction $(1,1)$ goes across the corners of the squares. The direction $(2,1)$ is that of our light: two beans along, one to the side. And in the direction $(3,1)$ you go three beans along for one to the side.
 
 ![Figure 1. The nine beans from above, and the four directions in which you look.](figs/02-en.svg)
 
-How many beans do you see in each of the four directions? Is there one from which all nine can be seen? To find the directions, draw each of them on the paper with a ruler and bring your eye to the end of the line.
+The eye is so near that it can look along one line only, so do it line by line. Choose a direction. With a ruler draw every line in this direction that goes through a bean. Then bring your eye to the end of each line, one after the other, and count the bean that you see in front. It hides all the others on its line.
 
-Whoever looks along a direction has agreed not to see the steps in this direction. The beans on the table have not changed, and nothing was taken away. What you count are the cosets on which a bean lies.
+How many beans do you count in each of the four directions? Is there one in which all nine can be seen?
+
+Whoever looks along a direction agrees not to see the steps in this direction. The beans on the table have not changed, and nothing was taken away. What you count are the cosets on which a bean lies.
 
 ### 3. Seven coins and a friend
 
@@ -83,12 +85,13 @@ The first ones are easy. For the last two you may sit on the stool.
 6. In the trick with the coins the friend cheats and turns the coins 3 and 5. What do you say? You turn this coin back and count the groups again. Is everything as it was?
 7. Agree not to see $x^3$ and all its multiples. What remains of $(1+x)^5$? Use it to find $1.01^5$ without a long multiplication. How large is the codimension of what we do not see?
 8. Between two small rooms with nothing but $0$ in them stand two halls, and the row is exact everywhere: $0\to U\to V\to0$. What can you say about $U$ and $V$? And what if there is only one hall, $0\to U\to0$?
-9. Think of endless rows of numbers, and agree not to see finitely many places: two rows count as one if they differ at finitely many places only. Row $a$ has a $1$ at each even place and $0$ elsewhere. Row $b$ has a $1$ at each multiple of $3$, and row $c$ at each multiple of $5$. Show that no mixture of $a$, $b$ and $c$ counts as $0$, except the one with three zeros in front. What does this say about the size of the quotient?
+9. The map $g(x,y)=2y-x$ gives each place the number of its slat. Oliver goes back from the number $n$ to the place $s(n)=(-n,0)$, and Alice goes back to $r(n)=(0,\tfrac12n)$. Show that both are sections of $g$. Take $(5,2)$ apart in both ways, into a vector that $g$ forgets and a place on the way back. Which of the two ways leads to the blind?
+10. Think of endless rows of numbers, and agree not to see finitely many places: two rows count as one if they differ at finitely many places only. Row $a$ has a $1$ at each even place and $0$ elsewhere. Row $b$ has a $1$ at each multiple of $3$, and row $c$ at each multiple of $5$. Show that $ra+sb+tc$ counts as $0$ only if the three numbers $r$, $s$ and $t$ are all $0$. What does this say about the size of the quotient?
 
 ::: {.answers}
 **Answers to the laboratory.**
 
-Experiment 1. The last column says what becomes of the step $(2,1)$.
+Experiment 1. The fourth column says what becomes of the step $(2,1)$.
 
 | Rule | Oliver from $(1,1)$ | Alice from $(3,2)$ | The step | Rule for lines? |
 |---|---|---|---|---|
@@ -99,9 +102,9 @@ Experiment 1. The last column says what becomes of the step $(2,1)$.
 | The slanted push | $(2,1)$, slat 0 | $(5,2)$, slat $-1$ | $(3,1)$ | no |
 | All into one row | $(-1,0)$, slat 1 | $(-1,0)$, slat 1 | $(0,0)$ | yes |
 
-A linear rule works exactly if the step $(2,1)$ becomes a multiple of $(2,1)$, because then no step of $W$ leaves $W$. The great exchange looks wilder than the mirror, and it works. The last rule brings Oliver and Alice to the same place, and this is allowed: $(0,0)$ is a multiple of $(2,1)$ too. The first rule is not linear, for it moves the nail. But it pushes all places by the same step, so the difference between two people stays as it was.
+A linear rule works exactly if the step $(2,1)$ becomes a multiple of $(2,1)$, because then no step of $W$ leaves $W$. The mirror looks harmless, and it fails. The great exchange looks complicated, and it works. The last rule brings Oliver and Alice to the same place, and this is allowed: $(0,0)$ is a multiple of $(2,1)$ too. The first rule is not linear, for it moves the nail. But it pushes all places by the same step, so the difference between two people stays as it was.
 
-Experiment 2. One sees 3, 5, 7 and 9 beans. Along $(2,1)$ there are two pairs in which one bean hides the other, so $9-2=7$. Along $(3,1)$ no step from one bean to another is a multiple of the direction, because three beans in a row have only two steps between them. So all nine can be seen.
+Experiment 2. One counts 3, 5, 7 and 9 beans. Along $(2,1)$ there are two pairs in which one bean hides the other, so $9-2=7$. Along $(3,1)$ no step from one bean to another is a multiple of the direction, because three beans in a row have only two steps between them. So all nine can be seen.
 
 ![Figure 3. What the eye sees in each of the four directions. Each dot is a line on which beans lie, and the number in it says how many.](figs/04-en.svg)
 
@@ -117,7 +120,8 @@ Experiment 3. One coin is always enough. If the sum is 6, then turning coin 6 ch
 6. You say 6. The coins 3 and 5 change the groups B and C, and A and C. Group C is changed twice, so A and B are odd, and $4+2=6$. If you now turn coin 6, all groups are even again. But three coins lie differently from before. The trick needs the promise "at most one".
 7. What remains is $1+5x+10x^2$. For $x=0.01$ this gives $1+0.05+0.001=1.051$. The exact value is $1.0510100501$, and the missing part is small because $x^3$ is only $0.000001$. Three numbers $a,b,c$ in $a+bx+cx^2$ can be chosen freely, so the codimension is 3.
 8. Exact at $U$ says that the map from $U$ to $V$ forgets only $0$. Exact at $V$ says that it reaches all of $V$. So it is an isomorphism, and $V$ is a copy of $U$. With one hall, all of $U$ is forgotten on the way to the right, and only $0$ was brought from the left. So $U$ is $0$.
-9. Look at the places $2,4,8,16,\dots$. There $a$ has a $1$, and $b$ and $c$ have $0$. In the mixture $ra+sb+tc$ the number $r$ stands at all these places, and they are endlessly many. If the mixture counts as $0$, then $r=0$. The powers of $3$ give $s=0$ in the same way, and the powers of $5$ give $t=0$. So the cosets of the three rows are independent. One can do the same with any number of primes, and there are endlessly many of them. So the quotient has no finite dimension.
+9. From $(-n,0)$ one gets $2\cdot0+n=n$, and from $(0,\tfrac12n)$ one gets $n-0=n$. Both maps are linear, so both are sections. The place $(5,2)$ has the number $4-5=-1$. Oliver's way back gives $s(-1)=(1,0)$, and $(5,2)=(4,2)+(1,0)$ with $(4,2)=2\cdot(2,1)$. Alice's way back gives $r(-1)=(0,-\tfrac12)$, and $(5,2)=(5,\tfrac52)+(0,-\tfrac12)$ with $(5,\tfrac52)=\tfrac52\cdot(2,1)$. Her way leads to the blind, to the point where the light of the place arrives. So the floor is the direct sum of the line of light through the nail and the line of the blind. Oliver's line, with all places $(x,0)$, does the same service.
+10. Look at the places $2,4,8,16,\dots$. There $a$ has a $1$, and $b$ and $c$ have $0$. In the row $ra+sb+tc$ the number $r$ stands at all these places, and they are endlessly many. If the row counts as $0$, then $r=0$. The powers of $3$ give $s=0$ in the same way, and the powers of $5$ give $t=0$. So the cosets of the three rows are independent. One can do the same with any number of primes, and there are endlessly many of them. So the quotient has no finite dimension.
 :::
 
 ## The notebook of the chapter
@@ -135,15 +139,15 @@ Experiment 3. One coin is always enough. If the sum is 6, then turning coin 6 ch
 ::: {.verse}
 **The Agreement**
 
-| Three buckets in one line of light
-| Had one shade on the blind.
+| Three buckets, one long line of light,
+| One shadow on the blind.
 | The dial showed three, and it was right,
 | But left the mix behind.
 |
 | So first agree what not to see,
-| Then join what looks the same.
-| Each line is now one thing, and we
-| Can give the line a name.
+| The steps that leave no trace.
+| Each line is then one thing, and we
+| May call it by one place.
 |
 | And when a rule for lines is planned,
 | From one line two set out.
@@ -153,9 +157,9 @@ Experiment 3. One coin is always enough. If the sum is 6, then turning coin 6 ch
 
 ## The next door
 
-In the afternoon Gessolk let the two look into the open boiler before she closed it again. Behind the hatch were a sieve, a funnel and a great deal of soot. Here one could see with one's own eyes how hard and soft coal fell into the same funnel, and why nobody can tell them apart after that. The step $(1,-1)$, one shovel more of the one and one less of the other, went down there and left no trace.
+In the afternoon Gessolk let the two look into the open boiler before she closed it again. Behind the hatch were a sieve, a funnel and a great deal of soot. Here one could see with one's own eyes how hard and soft coal fell into the same funnel, and why the dial behind the hatch cannot tell them apart. It counts the shovels. After the step $(1,-1)$, one shovel more of the hard coal and one less of the soft, its needle stands where it stood before.
 
-Then the hatch fell shut, and the first steam came. From the outside there are only the dials on the wall. Alice wrote down what each of them makes of the lost step.
+Then the hatch fell shut, and the first steam came. From the outside there are only the dials on the wall. Alice wrote down what each of them shows of this step, also the one that is now hidden behind the hatch.
 
 | Dial | What it shows | Of the step $(1,-1)$ it shows |
 |---|---|---:|
@@ -165,6 +169,6 @@ Then the hatch fell shut, and the first steam came. From the outside there are o
 
 ![Figure 4. The closed boiler and its three dials, each asked about the step (1, −1). Two do not move.](figs/05-en.svg)
 
-She noticed that the table can be read in two ways. One can take a step and ask all the dials about it. But one can also take a dial and ask which steps it does not notice. Two of these dials do not notice the same steps, although they show different numbers. And this boiler is a small machine. Farther down there are others, with more dials than one can count in an hour, and nobody has opened them for years.
+She noticed that the table can be read in two ways. One can take a step and ask all the dials about it. But one can also take a dial and ask which steps it does not notice. Two of these dials overlook exactly the same steps, although they show different numbers. And this boiler is a small machine. Farther down there are others, with more dials than one can count in an hour, and nobody has opened them for years.
 
 "A machine forgets directions," said Gessolk through the steam. "How do you find out from outside, with gauges only, which ones are left?"

@@ -133,7 +133,11 @@ if __name__ == '__main__':
     at = Q(1, 100)
     assert sum(c * at ** k for k, c in enumerate(short)) == Q(1051, 1000) and round(float((1 + at) ** 5), 5) == 1.05101
     assert (1 + at) ** 5 == Q(10510100501, 10 ** 10)
-    # puzzle 9: at the powers of one prime only one of the three rows has a 1
+    # puzzle 9: two ways back from the number of a slat
+    assert all(slat((-n, 0)) == n == slat((0, Q(n, 2))) for n in range(-9, 10))
+    assert slat((5, 2)) == -1 and (4 + 1, 2 + 0) == (5, 2) == (5 + 0, Q(5, 2) - Q(1, 2))
+    assert along((4, 2)) and along((5, Q(5, 2))) and (2 * 2, 2 * 1) == (4, 2)
+    # puzzle 10: at the powers of one prime only one of the three rows has a 1
     for prime in (2, 3, 5):
         assert all([prime ** k % q == 0 for q in (2, 3, 5)] == [q == prime for q in (2, 3, 5)] for k in range(1, 20))
     # the next door

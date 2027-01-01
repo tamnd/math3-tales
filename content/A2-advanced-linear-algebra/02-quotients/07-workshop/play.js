@@ -6,7 +6,7 @@ Tales.start('two-walkers', (box, lang) => {
     { name: vi ? 'Kéo giãn không đều' : 'The uneven stretch', sign: '(2x, 3y)', go: (x, y) => [2 * x, 3 * y] },
     { name: vi ? 'Soi gương' : 'The mirror', sign: '(x, −y)', go: (x, y) => [x, -y] },
     { name: vi ? 'Tráo đổi lớn' : 'The great exchange', sign: '(4y, x)', go: (x, y) => [4 * y, x] },
-    { name: vi ? 'Xô nghiêng' : 'The slanted push', sign: '(x + y, y)', go: (x, y) => [x + y, y] },
+    { name: vi ? 'Đẩy nghiêng' : 'The slanted push', sign: '(x + y, y)', go: (x, y) => [x + y, y] },
     { name: vi ? 'Dồn về một hàng' : 'All into one row', sign: '(x − 2y, 0)', go: (x, y) => [x - 2 * y, 0] },
   ];
   let rule = 0, place = 2; const guess = RULES.map(() => null), asked = RULES.map(() => false);
