@@ -62,6 +62,9 @@ if __name__ == '__main__':
     x, y = FLAT[0], tuple(sqrt(3) * k for k in FLAT[1])
     z, number = [complex(p, q) for p, q in zip(x, y, strict=True)], complex(-.5, -sqrt(3) / 2)
     assert all(abs(a - number * b) < 1e-12 for a, b in zip(run(SHIFT, z), z, strict=True))
+    assert all(abs(a - b) < 1e-12 for a, b in zip(z, (2, complex(-1, sqrt(3)), complex(-1, -sqrt(3))), strict=True))
+    for got, p, q in ((run(SHIFT, x), -.5, sqrt(3) / 2), (run(SHIFT, y), -sqrt(3) / 2, -.5)):
+        assert all(isclose(g, p * u + q * v, abs_tol=1e-12) for g, u, v in zip(got, x, y, strict=True))
     assert dot(x, x) == 6 and isclose(dot(y, y), 6) and dot(FLAT[0], FLAT[1]) == 0 and abs(sum(k * k for k in z)) < 1e-12
     assert abs(number ** 3 - 1) < 1e-12
     # a circle and an egg with the same numbers: l^2 - 2 l + 2 = 0 for 1 + i and 1 - i

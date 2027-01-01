@@ -7,7 +7,7 @@ from sums import EGG, FLAT, RODS, ROUND, SHIFT, TIDY, beats, dot, run
 TEXT = {
     'en': dict(
         when=['before', 'after 1 beat', 'after 2 beats', 'after 3 beats'], line='kept line', plane='kept plane: sum 0', turn='one beat', nails='dials: the three nails', rods='dials: the three rods',
-        a='line', b='first plane', c='second plane', d='on the line a number, on each plane a turn with a stretch', n='N: a circle again', e='E: an egg', push='push (1, 0)',
+        a='line', b='first plane', c='second plane', d='on the line a number, on each plane a turn with a stretch', n='N: a circle again', e='E: an ellipse', push='push (1, 0)',
         road=[('Mark', 'the machine is normal'), ('Kept line', '(1, 1, 1), number 1'), ('Kept plane', 'at a right angle to it'), ('One turn', '120 degrees in the plane'),
               ('Two real rods', 'in one complex line'), ('Lines and planes', 'each real normal machine')],
         titles=['Four walls with three nails. Cap, square and mug move one nail on at each beat, and after three beats they hang as before',
@@ -18,10 +18,10 @@ TEXT = {
                 'A dashed circle twice. On the left a larger circle around it, on the right a slanted ellipse',
                 'Six steps from the mark to lines and planes']),
     'vi': dict(
-        when=['ban đầu', 'sau 1 nhịp', 'sau 2 nhịp', 'sau 3 nhịp'], line='đường được giữ lại', plane='mặt phẳng được giữ lại: tổng 0', turn='một nhịp', nails='mặt số: ba cái đinh',
+        when=['ban đầu', 'sau 1 nhịp', 'sau 2 nhịp', 'sau 3 nhịp'], line='đường máy giữ nguyên', plane='mặt phẳng máy giữ nguyên: tổng 0', turn='một nhịp', nails='mặt số: ba cái đinh',
         rods='mặt số: ba thanh', a='đường thẳng', b='mặt phẳng thứ nhất', c='mặt phẳng thứ hai', d='trên đường là một số, trên mỗi mặt phẳng là phép quay kèm kéo giãn', n='N: vẫn là đường tròn',
-        e='E: quả trứng', push='cú đẩy (1, 0)',
-        road=[('Dấu phấn', 'cỗ máy chuẩn tắc'), ('Đường được giữ lại', '(1, 1, 1), số 1'), ('Mặt phẳng được giữ', 'vuông góc với đường'), ('Một phép quay', '120 độ trong mặt phẳng'),
+        e='E: hình elip', push='cú đẩy (1, 0)',
+        road=[('Dấu phấn', 'cỗ máy chuẩn tắc'), ('Đường giữ nguyên', '(1, 1, 1), số 1'), ('Mặt phẳng giữ nguyên', 'vuông góc với đường'), ('Một phép quay', '120 độ trong mặt phẳng'),
               ('Hai thanh thực', 'trong một đường phức'), ('Đường và mặt phẳng', 'mọi máy chuẩn tắc thực')],
         titles=['Bốn bức tường có ba cái đinh. Mỗi nhịp, mũ, ê ke và cốc dời sang một đinh, sau ba nhịp chúng treo như ban đầu',
                 'Một đĩa nằm nghiêng có một thanh xuyên qua tâm. Ba mũi tên dài bằng nhau nằm trong đĩa',
@@ -37,7 +37,7 @@ def thing(s, kind, x, y):
     s.line(x, y - 8, x, y + 2, INK, 3)
     if kind == 0:                                       # the cap
         s.path(f'M {x - 17} {y + 26} C {x - 17} {y - 2} {x + 17} {y - 2} {x + 17} {y + 26} Z', BLUE, INK, 1.5)
-        s.line(x - 17, y + 27, x + 25, y + 27, INK, 4)
+        s.line(x - 17, y + 27, x + 22, y + 27, INK, 4)
     elif kind == 1:                                     # the square
         s.poly([(x - 14, y), (x - 5, y), (x - 5, y + 31), (x + 17, y + 31), (x + 17, y + 40), (x - 14, y + 40)], PALE, INK, 1.8)
     else:                                               # the mug
@@ -70,19 +70,24 @@ def axis(t, num):
 
     def p(v):
         a, b = flat(v)
-        return x + 60 * a, y - 26 * b
+        a, b = a * cos(pi / 18) - b * sin(pi / 18), a * sin(pi / 18) + b * cos(pi / 18)
+        return x + 60 * a, y - 26 * b - 38 * sum(v)
 
     s.path(f'M {x - 250} {y} A 250 88 0 1 0 {x + 250} {y} A 250 88 0 1 0 {x - 250} {y} Z', SAND, INK, 1.5)
     s.line(x, y + 88, x, y + 135, GREY, 6)
     s.line(x, y, x, 18, GREY, 6)
     s.arrow(x, y, x, 66, INK, 3.5)
+    for k in range(3):
+        a, b = p([2.2 * (k == j) for j in range(3)])
+        s.arrow(x, y, a, b, GREY, 1.8, head=10)
+        s.text(a + (8 if k == 0 else -8), b + (4 if k else -4), num(k + 1), at='end' if k else 'start', size=14)
     s.text(x + 14, 78, '(1, 1, 1)', at='start', size=15, bold=True)
     s.text(x + 14, 32, t['line'], at='start', size=15)
     for v in beats(FLAT[0], 2):
         s.arrow(x, y, *p(v), BLUE, 3.5)
     for v, dx, dy, at in ((FLAT[0], 8, 5, 'start'), ((-1, 2, -1), -8, 0, 'end'), ((-1, -1, 2), -8, 12, 'end')):
         s.text(p(v)[0] + dx, p(v)[1] + dy, '(' + ', '.join(num(k) for k in v) + ')', BLUE, at, 14, True)
-    s.text(x + 150, y + 104, t['plane'], at='start', size=15)
+    s.text(x + 110, y + 110, t['plane'], at='start', size=15)
     return s
 
 
@@ -149,7 +154,7 @@ def egg(t, num):
 
 def road(t, num):
     s = Sheet(700, 214)
-    s.road(t['road'], w=214)
+    s.road(t['road'])
     return s
 
 
