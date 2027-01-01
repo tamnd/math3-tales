@@ -1,249 +1,186 @@
 ---
-title: The Hidden Sum
+title: The Sum with a Product in It
+form: 2
+quote: "I never overcharge. I only let the bills get to know each other."
+by: "The till of the tea stall"
 ---
 
-::: sofar
-**The story so far.** It is the second evening of the Contest Arcade, and the old tea room is full. Alice keeps a list called *What stays*. The cups went by twos, and the lizards went by threes, and since then Oliver says that you can count everything. On the landing a man with half-moon spectacles has heard him. He has a wooden box with a crank, and he says that nobody ever sees his own numbers again.
+The till had been built for a bank, and nobody had told it that it now worked for a tea stall. It was made of brass, it had a handle as long as an arm, and it took bills only in pairs. That was why Alice and her friend Oliver were standing in front of it with four bills in their hands and thinking hard. The tea and the toast had cost $1$ crown, half a crown, a third of a crown and a quarter of a crown. The man with the cups, who owned the stall, the kettle and unfortunately also the till, was very sorry. "It adds," he said, "and then it helps itself. But you may choose in which order you feed it."
+
+Which order is the cheapest?
+
+## A till that helps itself
+
+Put two bills $a$ and $b$ into the till and pull the handle. Out comes one bill, with the sum and on top of it the product:
+
+$$
+a+b+ab
+$$
+
+The bills $1$ and $\frac12$ become $1+\frac12+\frac12=2$. The new bill goes back to the others, and then the till takes two bills again, any two. After three pulls one bill is left, and that one must be paid. Without the till the four bills would cost $\frac{25}{12}$ crowns together, a little over two.
+
+![Figure 1. The till takes two bills, a and b, and gives back one, with the sum and the product.](figs/01-en.svg)
+
+For the first pull there are $6$ pairs to choose from, for the second $3$ and for the third $1$, which makes $18$ orders. Take a pencil and try two of them that are as different as possible. Who finds the cheaper one?
+
+Oliver had thought about it. The product is what makes it dear, and a product is small when both bills are small. So he said that one should feed the small bills first. Alice took the other way, the big ones first, so that the worst would soon be over.
+
+| Order | First extra | Second extra | Third extra | Last bill |
+|---|---:|---:|---:|---:|
+| Alice: $1$ with $\frac12$, then $\frac13$, then $\frac14$ | $\frac12$ | $\frac23$ | $\frac34$ | $4$ |
+| Oliver: $\frac13$ with $\frac14$, then $\frac12$, then $1$ | $\frac1{12}$ | $\frac13$ | $\frac32$ | $4$ |
+
+Oliver began wonderfully, with an extra of only a twelfth. Then the till took back in the third pull what it had forgotten in the first. In both rows the extras together are $\frac{23}{12}$, and $\frac{25}{12}+\frac{23}{12}=4$. A gentleman in the queue told them to feed the bills in upside down. They tried that too, and it was $4$.
+
+![Figure 2. Two orders. The bills on the way are different, and the last one is 4 each time.](figs/02-en.svg)
+
+## The missing corner
+
+If different ways always lead to the same end, then something has been standing still on all of these ways. But what? The sum of the bills did not stand still, for it went from $\frac{25}{12}$ to $4$. Nor did the product, which began with $\frac1{24}$.
+
+Alice drew the joined bill. A product is the area of a rectangle, so $ab$ is a rectangle with the sides $a$ and $b$. The number $a$ is a strip of length $a$ and width $1$, and $b$ is a strip too. She pushed the three pieces together. They nearly made a large rectangle, with the sides $a+1$ and $b+1$. Only one corner was missing, a square with side $1$.
+
+![Figure 3. The pieces a, b and ab, drawn for the bills 2 and 1/3. With the corner 1 they make a rectangle with the sides 3 and 4/3. Its area is 4, and without the corner it is 3.](figs/03-en.svg)
+
+So give the corner to it:
+
+$$
+a+b+ab+1=(a+1)(b+1)
+$$
+
+This is what the strange till does all day. It lends each of the two bills a crown and multiplies. Then it takes one crown off the result and prints the rest as the new bill. So the new bill has no crown, and for the next pull it must borrow one again. If we look at every bill together with its borrowed crown, the till only multiplies. And in a product the order makes no difference.
+
+Let us test that on Alice's order. In the last column each bill on the counter gets its borrowed crown, and then we multiply them all.
+
+| On the counter | Sum | Product | Product with a borrowed crown for each bill |
+|---|---:|---:|---|
+| $1,\frac12,\frac13,\frac14$ | $\frac{25}{12}$ | $\frac1{24}$ | $2\cdot\frac32\cdot\frac43\cdot\frac54=5$ |
+| $2,\frac13,\frac14$ | $\frac{31}{12}$ | $\frac16$ | $3\cdot\frac43\cdot\frac54=5$ |
+| $3,\frac14$ | $\frac{13}4$ | $\frac34$ | $4\cdot\frac54=5$ |
+| $4$ | $4$ | $4$ | $5$ |
+
+Only the last column stays the same. A quantity that no allowed move changes is called an **invariant**. This one was hidden, because nobody had written the borrowed crowns on the bills. At the end one bill $x$ is left, and $x+1=5$. So it is $4$, in all $18$ orders, and no cheaper order is waiting anywhere.
+
+::: {.verse}
+**The Greedy Till**
+
+| Two bills went in, and one came out,
+|     Their sum, and something more.
+| I turned the order all about,
+|     And every time paid four.
+|
+| Now lend each bill one crown to wear
+|     And multiply, my friend.
+| It comes to five, and you may swear
+|     It's five until the end.
+|
+| When only one bill's left to pay,
+|     Take back the crown you lent.
+| It's four. It would be four all day,
+|     Whatever way you went.
 :::
 
-The man carried his box in and put it on the last free table, under a lamp with a yellow shade. Beside it he set a small stand with three cards: *3*, *4* and *12*.
+## Ten bills, and no pencil
 
-"I'm the changer," he said. "Two cards go in at the top, one on the left and one on the right. I turn the crank once. Two other cards come out at the bottom, and you put them back on the stand. That costs one copper, and you may go on for as long as you like."
+Now look at the product $2\cdot\frac32\cdot\frac43\cdot\frac54$ once more. In each fraction the number above is cancelled by the number below in the next one. Only the last number above is left, the $5$. If the bills went on with $\frac15$, $\frac16$ and so on to $\frac1{10}$, the product would climb to $11$, and the last bill would be $10$.
 
-"And what do I have to do?" asked Oliver.
+![Figure 4. We begin with 1, before any bill is there. Each bill with its crown then takes the product one step higher, to 2, 3, 4 and 5.](figs/04-en.svg)
 
-The changer let the brown label turn on its thread. It said *4, 6, 12*.
+So whoever feeds in $1,\frac12,\frac13,\dots,\frac1n$ pays $n$ crowns. For ten bills there would be more than two and a half billion orders, and we have not tried a single one of them.
 
-"You already have the four," said the changer. "You already have the twelve."
+## When the order does matter
 
-"So only the three has to become a six!" Oliver paid his copper. He put the 3 in on the left and the 4 on the right, and the changer turned the crank. The box creaked, and it thought about it, and two cards fell out.
+Would that go with every till? At the next stall stood a fair one. It takes two bills and gives back the number in the middle, half of their sum. Feed it with $1$, $2$ and $3$.
 
-*−1.4* and *4.8*.
+| First pull | New bill | Second pull with | Last bill |
+|---|---:|---:|---:|
+| $1$ and $2$ | $1\frac12$ | $3$ | $2\frac14$ |
+| $1$ and $3$ | $2$ | $2$ | $2$ |
+| $2$ and $3$ | $2\frac12$ | $1$ | $1\frac34$ |
 
-"Where's my four?" asked Oliver.
+![Figure 5. The fair till and the bills 1, 2, 3. Three orders lead to three different ends.](figs/05-en.svg)
 
-"Gone," said the changer happily.
+Here there are three ends. So there cannot be any hidden quantity that fixes the last bill, and we do not need to look for one. That is a good first test. Take a small case and play it in two orders. If the ends differ, the order matters, and one has to think about the best order. If they agree, that proves nothing yet, but it is a sign that a hidden sum or a hidden product may be there.
 
-![Figure 1. The table of the changer. Two cards go in at the top of the box, and two others come out below. The third one stays on the stand.](figs/4-box.svg)
+And how does one find it? The borrowed crown made $x+1$ out of each bill $x$. For another till it may be something else, so let us have a name for it: each number $x$ puts on a *dress*. In their dresses the numbers do something simple, they are added or multiplied. A hint is the number that changes nothing. In our till a bill of $0$ changes nothing, since $a+0+0=a$. In a multiplication it is $1$ that changes nothing. So the dress must make a $1$ out of a $0$, and $x+1$ is the simplest dress that does it.
 
-Oliver got three fresh cards and tried it the other way round, the 4 on the left and the 3 on the right. Out came *0* and *5*. He got three fresh cards again and tried the 3 with the 12. Out came *−7.8* and *9.6*.
+| The rule makes of $a$ and $b$ | Dress of $x$ | The dresses are |
+|---|---|---|
+| $a+b$ | none | added |
+| $ab$ | none | multiplied |
+| $a+b+ab$ | $x+1$ | multiplied |
+| $\frac{ab}{a+b}$ | $\frac1x$ | added |
 
-"Now count," said Alice. "You can count everything."
+The last row is at work in every bathroom. One tap fills the tub in $3$ hours and another one in $6$ hours. How long do both need together? One cannot add the hours. But in one hour the first tap fills $\frac13$ of the tub, and the second $\frac16$. Together that is $\frac12$, so they need $2$ hours, and $\frac{3\cdot6}{3+6}=2$. Hours are hard to join, and shares for one hour are simply added. That is why the dress of $x$ is $\frac1x$, and it fits for all $a$ and $b$, since $\frac1a+\frac1b=\frac{a+b}{ab}$. Here the hint from above would not have helped, for this rule has no number that changes nothing. What helped was to ask what the numbers mean.
 
-"I'm counting." Oliver looked at the first pair. "Is minus one point four odd?"
+![Figure 6. Two taps. The shares of one hour can be added: a third and a sixth make a half.](figs/06-en.svg)
 
-"It looks odd to me," said Alice.
+## The road so far
 
-He added up what stood on the stand each time. At the beginning it was 19. Then it was 15.4, and then 17, and then 5.8. He divided by three. He divided by two. After that he had more numbers than before, and none of them was any use.
+They paid four crowns, and the till rang its bell and put out its drawer like a tongue. Oliver asked whether it had ever given anybody one crown less. Only once, said the man, when somebody had fed it with a bill for nothing at all, and it had been offended for a week.
 
-"Twenty-six years," said the changer, and he polished his spectacles. "Nothing stays as it is, young man. It's the only thing one can rely on."
+![Figure 7. From the greedy till to the right dress.](figs/07-en.svg)
 
-## The wrong place for a teacup
+::: {.verse}
+**Two Taps**
 
-Oliver went to the urn and bought a cup of tea, because he needed a rest. Alice did not count. She couldn't have said what she should count here. She opened her notebook at a page with squares and drew one line across it and one line up.
+| One tap needs three hours for the tub,
+|     The other one needs six.
+| To add the hours, there's the rub,
+|     Would get you in a fix.
+|
+| But add what every hour brings:
+|     It's half the tub, no more.
+| So in two hours the bather sings
+|     And shuts the bathroom door.
+:::
 
-"May I have a five and a nought?" she asked. "Just to look at."
-
-She put them in, the 5 on the left and the 0 on the right, and out came 3 and 4. She did not take fresh cards. She put the 3 in on the left and the 4 on the right, and so she went on, always with the two that had just come out. And because the cards came in pairs, she drew every pair as a single dot: the left card says how far to the right, and the right card says how far up. If there is a minus, you go the other way.
-
-| | left card | right card |
-| --- | --- | --- |
-| 1 | $5$ | $0$ |
-| 2 | $3$ | $4$ |
-| 3 | $-1.4$ | $4.8$ |
-| 4 | $-4.68$ | $1.76$ |
-| 5 | $-4.216$ | $-2.688$ |
-
-"It's getting worse," said the man with the chips, who was looking over her shoulder. "Soon they won't fit on the cards."
-
-The numbers were getting worse. But look at the dots, and not at the numbers. Draw the five of them on squared paper yourself. Where will the sixth one be?
-
-Alice had just drawn the fifth. She held her head on one side. At this moment Oliver came back with his tea and looked for a place to put it down, and there was none, and so he put it down on the notebook.
-
-"Oliver! You're standing on my dots!"
-
-"I'm not," said Oliver. "Look, they're all outside."
-
-They both looked. The dots were not outside. They were not under the saucer either. All five lay at the edge of it, one behind the other, like five crumbs that somebody had pushed there with a knife.
-
-Nobody took the cup away. The changer turned the crank once more, and he was not quite so happy now. *−0.3792* and *−4.9856*. Alice counted the squares, a little to the left and nearly five down, and she made a dot. It touched the saucer.
-
-"It's walking round," she said. "The numbers go up and down and all over the place, and it's only walking round my page."
-
-![Figure 2. The six pairs and their dots. The saucer is drawn as if it were made of glass. Look at the ugliest cards, number 6, and then at their dot.](figs/4-dots.svg)
-
-## What is in the box
-
-Oliver drank his tea quickly, because now he needed the notebook. He took a thread out of his sleeve and laid it from the middle of the page to the second dot. Then he turned it to the third, and to the fourth.
-
-"Always the same length," he said. "Five squares. Every time."
-
-"But there isn't a five on the cards," said Alice. "Only at the beginning."
-
-"No. It's hidden." He put his finger on the second dot. "Three to the right and four up, and the thread goes across. That's a triangle with a right angle. Three times three and four times four is twenty-five, and that's five times five." He wrote quickly. "And here! One point four times one point four, that's one point nine six. Four point eight times four point eight, that's twenty-three point nought four. And how much is that together?"
-
-"Twenty-five," said Alice.
-
-Everybody looked at the box. The changer sighed. He undid two hooks and opened the front, and he looked as if he had to show them his socks.
-
-Inside there was a round board on an axle. A pin sat in it, and from the pin a thread went to the middle. When you put two cards in, the pin went to its place. When you turned the crank, the board turned a little, always by the same amount, and the box read off the new place. There was nothing else in it.
-
-"A wheel," said Oliver.
-
-"What did you think?" said the changer. "Something has to go round, or it wouldn't be a crank."
-
-![Figure 3. The open box, before and after one turn of the crank. The two numbers are the sides of the triangle, and the thread is its longest side.](figs/4-wheel.svg)
-
-## Thirteen
-
-"And the third card?" asked Alice. "The twelve only stands there and looks on."
-
-"Then it doesn't change either," said Oliver. "Two go in, and their squares together stay the same. One stands outside, and its square stays the same as well. So all three together stay the same! You may take any two you like." He did the sum. "Nine and sixteen and a hundred and forty-four. A hundred and sixty-nine."
-
-"Thirteen times thirteen," said Alice, who liked such things.
-
-To be on the safe side they tried it with the worst stand of the evening, with −7.8 and 4 and 9.6. That made 60.84 and 16 and 92.16, and Alice added it up twice. A hundred and sixty-nine.
-
-Then Oliver turned the label round to the light. "Four, six, twelve. Sixteen and thirty-six and a hundred and forty-four." He stopped.
-
-"Well?" said the changer. He had come out from behind his table.
-
-"A hundred and ninety-six. That's fourteen times fourteen." Oliver put down the pencil. "It never works. You can turn till the crank comes off."
-
-"A hundred and sixty-nine," said the man with the chips. "A hundred and ninety-six. But that's nearly the same! Only the six and the nine have changed places."
-
-"Nearly," said Alice.
-
-![Figure 4. Each square belongs to one card, and below it all the small cells are laid together. On the left is the stand, on the right is the label.](figs/4-squares.svg)
-
-The changer had taken off his spectacles. "The label came with the lamp," he said. "I never asked." He looked into his box, at the thread and the pin. "So something has stayed. For twenty-six years, and in there. And I've told everybody the opposite."
-
-"You've changed all the rest," said Alice quickly. "Nobody could have changed more."
-
-That seemed to comfort him. He turned the label over. "Then what may I write on it?"
-
-"Something with the same sum," said Oliver.
-
-"And something that has really come out once," said Alice. "The sum only tells you when it *can't* be done."
-
-The changer looked through the drawer where he kept the old cards. He found a 2 and an 11, which had come out on Tuesday. He put 5, 10 and 12 on the stand, and he wrote *2, 11, 12* on the label. Oliver did the sum on his cuff. Twenty-five and a hundred is a hundred and twenty-five. Four and a hundred and twenty-one is a hundred and twenty-five too.
-
-At once there was a queue. The man with the chips put the 5 in on the left and the 10 on the right, as they stood there, and out came −5 and 10. "My ten has come back!" he cried, but that did not help him. The fat man put them in like that, too, and so did both of his sons.
-
-Then it was the turn of the woman with the feather on her hat. "Everybody puts the five in first," she said. She never in her life did a thing the way the others did it. She put in the 10, and then the 5.
-
-*2* and *11*.
-
-It was the first lamp that anybody had carried out of this room, and she carried it so high that her feather began to smoke. The changer held the door for her.
-
-"That's a change, too," he said.
+On the way out they passed the stand of Edmund & Sons, where lamps are given away as prizes. On the counter lay a flat box with fifteen numbered tiles and one empty place. Everything in it was in order, except that $14$ and $15$ had changed places. Who puts them right gets a lamp, said the card. Two tiles! How long can that take?
 
 ## The mathematical secret
 
-Write $a$ for the left card and $b$ for the right card. One turn of the crank gives
+> **If a rule for two numbers becomes an addition or a multiplication as soon as every number puts on the right dress, then the sum or the product of all the dresses is an invariant. If, besides, two different numbers never wear the same dress, one can read the last number from its dress, and the end does not depend on the order.**
 
-$$a' = \tfrac35a - \tfrac45b, \qquad b' = \tfrac45a + \tfrac35b.$$
+For the greedy till the dress is $x+1$, and whoever knows $x+1$ knows $x$. Let the bills be $x_1,x_2,\dots,x_n$, and let $x$ be the last bill. Then
 
-Neither $a$ nor $b$ stays, and their sum does not stay either. But square the new numbers and add them. The first square has $-\tfrac{24}{25}ab$ in it, and the second has $+\tfrac{24}{25}ab$. They cancel, and because $\tfrac{9}{25} + \tfrac{16}{25} = 1$, what is left is this:
+$$
+x+1=(x_1+1)(x_2+1)\cdots(x_n+1)
+$$
 
-$$a'^2 + b'^2 = a^2 + b^2.$$
+One reads it so: give each bill a crown, multiply them all, and take one crown back at the end. The dots mean that the product goes on in the same way up to the last bill. For $1,\frac12,\dots,\frac1n$ the whole product is
 
-This is the invariant. It stands on no card. One has to know what to do with the cards before one can see it.
+$$
+\frac21\cdot\frac32\cdot\frac43\cdots\frac{n+1}n=n+1
+$$
 
-| on the stand | sum | sum of the squares |
-| --- | --- | --- |
-| $3,\ 4,\ 12$ | $19$ | $169$ |
-| $-1.4,\ 4.8,\ 12$ | $15.4$ | $169$ |
-| $0,\ 5,\ 12$ | $17$ | $169$ |
-| $-7.8,\ 4,\ 9.6$ | $5.8$ | $169$ |
-| $4,\ 6,\ 12$ | $22$ | $196$ |
+Each number above the line is cancelled by the same number below the next line, and only $n+1$ is left.
 
-For two cards it is a distance on paper, by the theorem of Pythagoras. For three cards it is a distance too. Take a box that is 3 high, 4 deep and 12 long, and stretch a thread through it from corner to corner. It is 13 long. Whatever the changer does, the three numbers are always a place in space that is 13 away from the middle, and the label was 14 away.
+## Alice's notebook
 
-![Figure 5. The thread through the box. First go across the floor, and then up.](figs/4-room.svg)
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Hidden product | The rectangle without its corner | To see that $a+b+ab$ is a multiplication |
+| Dress of a number | A borrowed crown on each bill | To make a simple rule out of a strange one |
+| The number that changes nothing | A bill of $0$ in the till | To guess the dress |
+| Two orders as a test | The fair till with three ends | To know early whether the order matters |
+| Shares instead of hours | Two taps and one tub | To join things that cannot be added |
 
-::: verse
-| Put in a three, put in a four,
-| and turn the handle, if you will.
-| You'll never see them any more,
-| but five is on the paper still.
-|
-| What went in whole comes out in bits,
-| what was above may be below,
-| but on the rim the saucer fits,
-| and round the rim the dots all go.
+## Think about it
+
+1. The greedy till gets the bills $1$, $2$ and $3$. What is the last bill? Say it before you pull the handle.
+2. On Mondays the till is in a better mood and gives back $a+b-ab$. Which dress fits now? And what becomes of $\frac12$, $\frac13$ and $\frac14$?
+3. On a slip stand the numbers $3$, $4$ and $12$. In a move one wipes out two numbers $a$ and $b$ and writes $\frac35a-\frac45b$ and $\frac45a+\frac35b$ for them. Can one ever get $4$, $6$ and $12$? Square the numbers and add.
+
+::: {.answers}
+**Answers.**
+
+1. $2\cdot3\cdot4=24$, and without the borrowed crown it is $23$.
+2. The dress is $1-x$, since $1-(a+b-ab)=(1-a)(1-b)$. So $\frac12\cdot\frac23\cdot\frac34=\frac14$, and the last bill is $1-\frac14=\frac34$.
+3. No. The two new squares have the same sum as the two old ones. For $3$ and $4$ the new numbers are $-\frac75$ and $\frac{24}5$, and $\frac{49}{25}+\frac{576}{25}=25=9+16$. In general the terms with $ab$ cancel, and $\frac9{25}+\frac{16}{25}=1$. So the sum of the three squares stays $9+16+144=169$. For $4$, $6$, $12$ it would be $16+36+144=196$.
 :::
 
-## Try it at home: a crank made of paper
+## History notes
 
-Take squared paper and draw a cross on it. Lay baking paper on top, so that you can see the squares through it, and push a pin through both at the middle of the cross. Draw a dot on the baking paper, 3 to the right and 4 up. Read off the two numbers, turn the upper paper a little, and read them off again. The numbers change every time. Now lay a thread from the pin to the dot and turn as much as you like.
+**A dress for multiplication.** In 1614 John Napier published a book with the title *Mirifici logarithmorum canonis descriptio*. In the preface he complains that nothing is so troublesome to those who calculate as the multiplications and divisions of great numbers. So he sets other numbers in their place, which do the same work by addition and subtraction alone. He called them logarithms. In 1616 the book appeared in the English translation of Edward Wright. Here too each number puts on a dress, and a multiplication becomes an addition.
 
-::: {.play #two-cards}
-![](figs/play-still.svg)
-
-**One turn of the crank.** Tap two cards. The first goes in on the left and the second on the right, and the box turns once. Try to get the numbers of the label, in any order. If you think that it cannot be done, say so, and say why. *On paper: from 3, 4 and 12 you want 0, 5 and 12. Which card goes in first?*
-:::
-
-## Puzzles
-
-1. The changer says that nobody ever sees his own numbers again. Put a 15 in on the left and a 5 on the right. What comes out?
-2. On the stand are 3, 4 and 12. Which of these labels are impossible for certain: 1, 5, 12 or 2, 6, 11 or 0, 5, 12?
-3. In another box two numbers $a$ and $b$ go in, and only one comes out, $a + b + ab$. You begin with 1, 2, 3 and 4, and you turn until one number is left. Which one is it, and does it matter how you go about it?
-
-::: answers
-**1.** On the left comes $9 - 4 = 5$, and on the right comes $12 + 3 = 15$. He sees his own numbers again, only they have changed places. **2.** The squares give 170 for the first and 161 for the second, and so both are impossible. The third one gives 169, and we know a way: first the 4, then the 3. **3.** It is always 119. Add 1 to the number that comes out: $1 + a + b + ab = (1+a)(1+b)$. So if you add 1 to every number and multiply them all, the product stays. It is $2 \cdot 3 \cdot 4 \cdot 5 = 120$.
-:::
-
-## Where the story is not quite true
-
-The cards of the changer would have to become longer and longer. From 5 and 0 on, each turn of the crank gives one more place after the point, and after twenty turns nobody could read them.
-
-That the saucer was exactly five squares wide from the middle to the edge was luck. Any other thread would have needed another saucer.
-
-And equal sums of squares do not promise that there is a way. They only do not forbid it. Alice was right to ask for cards that had come out once.
-
-## On the landing
-
-"*Thirteen*," Alice wrote on her list, because it was shorter than the reason.
-
-"You can't count everything," said Oliver. He said it before anybody else could.
-
-"No," said the professor. "This time you had to do something with the numbers first. Then there was something to add." He was looking for his handkerchief, and he found a teaspoon. "It is seldom written on the cards."
-
-The clock struck ten. Behind them the door flew open. It was Edmund, who looked after the lamps here, and he was as pale as a candle.
-
-"Somebody has *won* one," he said. "That has never happened to us. I have had to hang up my best lamp in its place." He took a deep breath, and slowly his colour came back. "But I have hung it over the flat box. There are fifteen tiles in it, and only two of them are wrong."
-
-"What's on them?" asked Alice. "Numbers?"
-
-"Names," said Edmund. "They only look like numbers. You can add them up until midnight."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Before and after**
-
-In 1669 Christiaan Huygens sent his rules for the collision of hard bodies to the Royal Society in London. Rule 6, in English, says: the sum of the products of the bulk of each hard body and the square of its speed is always the same before and after they meet. The bodies change their speeds, and the ordinary sum of the speeds does not stay. But the squares, each multiplied by its bulk, have a sum that does. Today we take half of it and call it the energy of motion.
-
-*Source: C. Huygens, A Summary Account of the Laws of Motion, Philosophical Transactions 4, number 46, 1669 (Latin; our translation).*
-:::
-
-::: card
-**Nobody knows yet · The perfect box**
-
-A box with the edges 3, 4 and 12 has a whole number, 13, from corner to corner. On its sides you are not so lucky: only the side with 3 and 4 has a whole diagonal, 5. In 1719 Paul Halcke found a box in which all three sides work. Its edges are 44, 117 and 240, and the diagonals of the sides are 125, 244 and 267. But there the long way from corner to corner is not a whole number. Is there a box in which all seven lengths are whole? Nobody has found one, and nobody has shown that there is none.
-
-*Source: E. Weisstein, Euler Brick and Perfect Cuboid, Wolfram MathWorld, mathworld.wolfram.com.*
-:::
-
-::: links
-**Next tale:** 2.5, *Fourteen and Fifteen*. Two tiles are in the wrong place, and there is a hole to push them with.
-
-**Look back:** 2.3, *Three Colours of Lizard*, where counting was enough. And D1 1.6, *Nine People and an Odd Number of Hands*, where a sum forbids a whole party.
-
-**A postcard from the station D3** (Graph Theory): *"Dear Alice, on our map one may only go from one dot to the next if somebody has drawn a line. Yours went round without a line. Please send it back on the rails. Edmund & Sons, Lines and Rails."*
-
-**In the Math3 Handbook:** D11, section 2.4, on algebraic invariants, with the product in `prop:ivt-product-board` and the questions `chk:ivt-algebraic`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "John Napier", MacTutor History of Mathematics Archive, University of St Andrews.*

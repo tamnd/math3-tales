@@ -1,65 +1,81 @@
-"""The numbers of D11 2.4: the box with the crank, the dots on the saucer, the hidden sum, and the stands of the play."""
+"""The numbers of D11 2.4: bills that are joined two at a time."""
 from fractions import Fraction as F
-from itertools import permutations
+from itertools import combinations
+from math import prod
+
+BILLS = [F(1), F(1, 2), F(1, 3), F(1, 4)]
 
 
-def crank(a, b):
-    """Two cards go in, two others come out."""
-    return F(3, 5)*a-F(4, 5)*b, F(4, 5)*a+F(3, 5)*b
+def till(a, b):
+    return a + b + a * b
 
 
-def squares(s):
-    return sum(x*x for x in s)
+def mean(a, b):
+    return (a + b) / 2
 
 
-def shown(x):
-    """A number as it stands on a card."""
-    return str(int(x)) if x == int(x) else f'{float(x):.4f}'.rstrip('0')
+def taps(a, b):
+    return a * b / (a + b)
 
 
-def reach(s, turns):
-    """All stands (without order) after at most so many turns, with the smallest number of turns."""
-    s = tuple(sorted(map(F, s))); seen, now = {s: 0}, [s]
-    for n in range(1, turns+1):
-        new = []
-        for t in now:
-            for i, j in permutations(range(3), 2):
-                u = list(t); u[i], u[j] = crank(t[i], t[j]); u = tuple(sorted(u))
-                if u not in seen: seen[u] = n; new.append(u)
-        now = new
-    return seen
+def join(bills, i, j, rule=till):
+    """The counter after the bills number i and j (i < j) went through the till: the new bill lies in front."""
+    return [rule(bills[i], bills[j])] + [v for k, v in enumerate(bills) if k not in (i, j)]
 
 
-DOTS = [(F(5), F(0))]
-for _ in range(5): DOTS.append(crank(*DOTS[-1]))
-assert [tuple(map(shown, d)) for d in DOTS] == [('5', '0'), ('3', '4'), ('-1.4', '4.8'), ('-4.68', '1.76'), ('-4.216', '-2.688'), ('-0.3792', '-4.9856')]
-assert all(squares(d) == 25 for d in DOTS)
+def steps(bills, pairs, rule=till):
+    rows = [list(bills)]
+    for i, j in pairs:
+        rows.append(join(rows[-1], i, j, rule))
+    return rows
+
+
+BIG = steps(BILLS, [(0, 1)] * 3)               # 1 with 1/2, then the new bill with 1/3, then with 1/4
+LITTLE = [BILLS, [F(2, 3), F(1), F(1, 2)], [F(3, 2), F(1)], [F(4)]]  # 1/3 with 1/4, then 1/2, then 1
+
+
+def orders(bills, rule=till):
+    """All ways to join until one bill is left: the list of the last bills."""
+    if len(bills) == 1:
+        return bills
+    return [end for i, j in combinations(range(len(bills)), 2) for end in orders(join(bills, i, j, rule), rule)]
+
+
+def dressed(bills):
+    return prod(v + 1 for v in bills)
+
+
+def turn(a, b):
+    """The move of the third question."""
+    return F(3, 5) * a - F(4, 5) * b, F(4, 5) * a + F(3, 5) * b
+
 
 if __name__ == '__main__':
-    # What Oliver gets: 3 and 4, then 4 and 3, then 3 and 12, always with fresh cards.
-    assert [tuple(map(shown, crank(*p))) for p in ((3, 4), (4, 3), (3, 12))] == [('-1.4', '4.8'), ('0', '5'), ('-7.8', '9.6')]
-    stands = [(3, 4, 12), (*crank(3, 4), 12), (*crank(4, 3), 12), (*crank(3, 12), 4), (4, 6, 12)]
-    assert [shown(sum(s)) for s in stands] == ['19', '15.4', '17', '5.8', '22'] and [squares(s) for s in stands] == [169]*4+[196]
-    # The new label: 5, 10, 12 becomes 2, 11, 12, if the 10 goes in first.
-    assert crank(5, 10) == (-5, 10) and crank(10, 5) == (2, 11) and squares((5, 10, 12)) == squares((2, 11, 12)) == 269
-    assert F('60.84')+16+F('92.16') == 169 and F('7.8')**2 == F('60.84') and F('9.6')**2 == F('92.16')
-    # Puzzles
-    assert crank(15, 5) == (5, 15) and squares((15, 5)) == 250
-    assert [squares(s) for s in ((1, 5, 12), (2, 6, 11), (0, 5, 12))] == [170, 161, 169]
-    row = [1, 2, 3, 4]
-    while len(row) > 1: a, b, *row = row; row.append(a+b+a*b)
-    assert row == [119] and 2*3*4*5 == 120
-    # The digits: after n turns from 5 and 0 the numbers have n-1 places after the point.
-    x = (F(5), F(0))
-    for n in range(1, 12):
-        x = crank(*x)
-        assert all((v*10**(n-1)).denominator == 1 for v in x) and (n == 1 or all((v*10**(n-2)).denominator > 1 for v in x))
-    # Cards: the box of 3, 4 and 12, and the box of Halcke
-    assert 3**2+4**2+12**2 == 13**2 and [a*a+b*b for a, b in ((44, 117), (44, 240), (117, 240))] == [125**2, 244**2, 267**2]
-    assert int(squares((44, 117, 240))**.5)**2 != squares((44, 117, 240))
-    # The stands of the play: from, to, turns (None: the squares say no)
-    stands = [((3, 4, 12), (0, 5, 12), 1), ((3, 4, 12), (4, 6, 12), None), ((0, 0, 25), (9, 12, 20), 2), ((0, 5, 10), (5, 5, 5), None),
-              ((5, 10, 12), (2, 11, 12), 1)]
-    for a, b, n in stands:
-        assert reach(a, 3).get(tuple(sorted(map(F, b)))) == n and (squares(a) == squares(b)) == (n is not None)
-    assert sum((0, 5, 10)) == sum((5, 5, 5)) and [squares((0, 5, 10)), squares((5, 5, 5)), squares((0, 0, 25))] == [125, 75, 625]
+    assert len(orders(BILLS)) == 18 and set(orders(BILLS)) == {4}
+    assert BIG == [BILLS, [2, F(1, 3), F(1, 4)], [3, F(1, 4)], [4]]
+    assert LITTLE[1:] == [join(BILLS, 2, 3), [till(F(2, 3), F(1, 2)), 1], [till(F(3, 2), F(1))]]
+    assert [sum(r) for r in BIG] == [F(25, 12), F(31, 12), F(13, 4), 4]
+    assert [prod(r) for r in BIG] == [F(1, 24), F(1, 6), F(3, 4), 4]
+    assert [dressed(r) for r in BIG + LITTLE] == [5] * 8
+    tips = [F(1, 2), F(2, 3), F(3, 4)], [F(1, 12), F(1, 3), F(3, 2)]
+    assert tips[0] == [1 * F(1, 2), 2 * F(1, 3), 3 * F(1, 4)] and tips[1] == [F(1, 3) * F(1, 4), F(2, 3) * F(1, 2), F(3, 2) * 1]
+    assert sum(tips[0]) == sum(tips[1]) == F(23, 12) and F(25, 12) + F(23, 12) == 4
+    # the rule in general, on many fractions, and 1, 1/2, ..., 1/n gives n
+    some = [F(p, q) for p in range(0, 8) for q in range(1, 8)]
+    assert all(till(a, b) + 1 == (a + 1) * (b + 1) for a in some for b in some)
+    assert all(dressed([F(1, k) for k in range(1, n + 1)]) - 1 == n for n in range(1, 101))
+    assert all(set(orders([F(1, k) for k in range(1, n + 1)])) == {n} for n in range(1, 6))
+    # the till of the middle: three orders, three ends
+    assert sorted(orders([F(1), F(2), F(3)], mean)) == [F(7, 4), 2, F(9, 4)]
+    assert mean(mean(F(1), F(2)), F(3)) == F(9, 4) and mean(mean(F(1), F(3)), F(2)) == 2 and mean(mean(F(2), F(3)), F(1)) == F(7, 4)
+    # two taps
+    assert taps(F(3), F(6)) == 2 and F(1, 3) + F(1, 6) == F(1, 2)
+    assert all(1 / taps(a, b) == 1 / a + 1 / b for a in some if a for b in some if b)
+    assert set(orders([F(3), F(6), F(2)], taps)) == {1}
+    # questions
+    assert set(orders([F(1), F(2), F(3)])) == {23} and 2 * 3 * 4 - 1 == 23
+    assert set(orders([F(1, 2), F(1, 3), F(1, 4)], lambda a, b: a + b - a * b)) == {F(3, 4)}
+    assert all(1 - (a + b - a * b) == (1 - a) * (1 - b) for a in some for b in some)
+    assert all(sum(v * v for v in turn(a, b)) == a * a + b * b for a in some for b in some)
+    assert 9 + 16 + 144 == 169 and 16 + 36 + 144 == 196 and turn(F(3), F(4)) == (F(-7, 5), F(24, 5))
+    print('ok')
