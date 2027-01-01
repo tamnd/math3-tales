@@ -125,7 +125,7 @@ Alice lau khô mấy cái cốc, và vì khăn còn đang bận nên cô lau b�
 
 | Truyện | Câu hỏi | Câu trả lời | Cẩn thận |
 |---|---|---|---|
-| Ba bước đông, một bước bắc | Một bộ số nói điều gì? | Một địa điểm, hoặc một chuyến đi: $\mathbf q-\mathbf p$ là "chỗ kia trừ chỗ này" | Địa điểm cần có gốc tọa độ, chuyến đi thì không |
+| Ba bước đông, một bước bắc | Một bộ số nói điều gì? | Một địa điểm, hoặc một chuyến đi: $\mathbf q-\mathbf p$ là "đó trừ đây" | Địa điểm cần có gốc tọa độ, chuyến đi thì không |
 | Căn nhà gỗ ở giữa | Một chuyến đi dài bao nhiêu? | $\lVert\mathbf x\rVert=\sqrt{x_1^2+\dots+x_n^2}$, và đường vòng không ngắn hơn | $\mathbf x\cdot\mathbf y$ chỉ là độ dài của bóng khi một trong hai có độ dài $1$ |
 | Con la đo đường kiểu gì | Ai bảo thế? | Cái thước nào giữ ba điều cũng được | Mọi thước đều đồng ý thế nào là "gần", nhưng hệ số lớn dần theo $n$ |
 | Kéo căng được đến đâu? | Một cỗ máy kéo giãn được tới mức nào? | $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ | Số lớn nhất trong bảng thường quá nhỏ, và chỉ hỏi hướng bắc thì chưa đủ |

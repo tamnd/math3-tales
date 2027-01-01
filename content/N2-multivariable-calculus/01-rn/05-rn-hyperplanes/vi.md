@@ -125,8 +125,8 @@ Oliver tự mình lên dốc và cắm cây sào lại như cũ. Cậu phải d�
 
 | Tôi không chỉ lối ai đi,
 | Chỉ xin nói rõ hướng gì thì không.
-| Đường nào vuông góc thân nông,
-| Đi hoài vẫn ở trên đồng tuyết đây.
+| Đường nào vuông góc sào thông,
+| Đi hoài vẫn ở trên đồng tuyết bay.
 | Thêm một con số kèm ngay
 | Là tường tận dốc nằm đây, chốn nào.
 | Dưới hầm hay giữa trời cao,

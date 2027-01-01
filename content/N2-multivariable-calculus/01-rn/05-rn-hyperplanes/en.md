@@ -79,7 +79,6 @@ What does one get if one puts a place that is not in the slope into the line?
 | $(2,1,1)$, foot of the pole | $6$ | $0$ | on the snow |
 | $(3,3,3)$, tip of the pole | $15$ | $9$ | in the air |
 
-
 The sign tells the side. Whoever goes from the snow along the pole adds $\mathbf a\cdot\mathbf a=9$ for each length of the pole, and so the larger numbers lie on the side to which the pole points. This is why the clerk insists that all poles point to the sky. If one turned this pole round, all signs would turn with it.
 
 On the tip of the pole sat the crow that carries the letters. It wished to know how far it was from there to the snow.
