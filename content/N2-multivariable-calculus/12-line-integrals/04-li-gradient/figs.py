@@ -7,19 +7,19 @@ from sums import LEGS, arrow, height
 
 TEXT = {
     "en": dict(
-        sep=",", hollow="hollow", summit="summit", hut="hut", saddle="pass", east="km east", m="metres", km="kilometres walked", leg="arrow along the way, metres for 1 km", area="area 400",
+        sep=",", hollow="hollow", summit="summit", hut="hut", saddle="east pass", west="west pass", east="km east", m="metres", km="kilometres walked", leg="arrow along the way, metres gained for 1 km", area="area 400",
         long="the long way, 8 km", short="the straight way, 2.83 km", first="first: gives 0", then="then: x²y + y³", place="(x, y)", lift="Lifting, 10 kg", pull="Pulling, 50 newton",
         anyway="on each way 78 480 joule", flat="seen from above", j8="8 km: 400 000 joule", j3="2.83 km: 141 000 joule",
         road=[("The first leg", "zero at the ends, yet 400"), ("Two porters", "800 on both ways"), ("Many small steps", "the heights between cancel"),
-              ("Two heights", "h(B) minus h(A)"), ("The lazy way", "it finds the hill"), ("The sledge", "friction has no hill")],
+              ("Two heights", "h(B) minus h(A)"), ("An easy way", "it finds the hill"), ("The sledge", "friction has no hill")],
         t1="The hut map with arrows and two ways from the hollow to the summit", t2="The arrow along the first leg and the area under it", t3="Heights along the long and the straight way",
         t4="First east, then north to the place x, y", t5="Lifting a trunk and pulling it on flat snow", t6="The road so far"),
     "vi": dict(
-        sep=";", hollow="chỗ trũng", summit="đỉnh", hut="nhà gỗ", saddle="đèo", east="km về đông", m="mét", km="số cây số đã đi", leg="mũi tên dọc đường đi, số mét cho 1 km", area="diện tích 400",
+        sep=";", hollow="chỗ trũng", summit="đỉnh", hut="nhà gỗ", saddle="đèo đông", west="đèo tây", east="km về đông", m="mét", km="số cây số đã đi", leg="mũi tên dọc đường đi, số mét lên được mỗi km", area="diện tích 400",
         long="đường dài, 8 km", short="đường thẳng, 2,83 km", first="trước hết: được 0", then="sau đó: x²y + y³", place="(x; y)", lift="Nâng lên, 10 kg", pull="Kéo, 50 niutơn",
         anyway="đường nào cũng 78 480 jun", flat="nhìn từ trên xuống", j8="8 km: 400 000 jun", j3="2,83 km: 141 000 jun",
         road=[("Chặng đầu tiên", "hai đầu 0, vẫn được 400"), ("Hai người khuân vác", "đường nào cũng 800"), ("Nhiều bước ngắn", "độ cao ở giữa tự khử"),
-              ("Hai độ cao", "h(B) trừ h(A)"), ("Đường nhàn nhất", "giúp tìm ra quả đồi"), ("Chiếc xe trượt", "ma sát không có đồi")],
+              ("Hai độ cao", "h(B) trừ h(A)"), ("Một đường dễ tính", "giúp tìm ra quả đồi"), ("Chiếc xe trượt", "ma sát không có đồi")],
         t1="Bản đồ nhà gỗ với các mũi tên và hai đường từ chỗ trũng lên đỉnh", t2="Mũi tên dọc theo chặng đầu và diện tích bên dưới", t3="Độ cao dọc theo đường dài và đường thẳng",
         t4="Đi về đông trước, rồi về bắc đến chỗ x, y", t5="Nâng cái hòm lên và kéo nó trên tuyết phẳng", t6="Con đường đã đi"),
 }
@@ -45,7 +45,10 @@ def profile():
 def draw(lang, t, num):
     # 1. the map with arrows
     s = Sheet(700, 470)
-    p = s.plane(350, 240, 98, (-2, 2), (-2, 2), names=("x", "y"), num=num)
+    p = s.plane(350, 237, 98, (-2, 2), (-2, 2), names=("x", "y"), numbers=False)
+    for i in range(-2, 3):
+        s.text(p(i, 0)[0], 454, num(i), GREY, size=14)
+        s.text(140, p(0, i)[1] + 5, num(i), GREY, at="end", size=14)
     for i in range(-4, 5):
         for j in range(-4, 5):
             x, y = i / 2, j / 2
@@ -58,7 +61,7 @@ def draw(lang, t, num):
         dy = shift.get(k, (0, 0))[1]
         s.arrow(*p(a, b + dy), *p(c, d + dy), INK, 3.5)
     s.arrow(*p(-1, -1), *p(.97, .97), ORANGE, 4)
-    for (x, y), word, dx, dy, at in (((-1, -1), "hollow", -10, 24, 'end'), ((1, 1), "summit", 12, -10, 'start'), ((0, 0), "hut", 12, 24, 'start'), ((1, -1), "saddle", 12, 24, 'start'), ((-1, 1), "saddle", -12, -10, 'end')):
+    for (x, y), word, dx, dy, at in (((-1, -1), "hollow", -10, 24, 'end'), ((1, 1), "summit", 12, -10, 'start'), ((0, 0), "hut", 12, 24, 'start'), ((1, -1), "saddle", 12, 24, 'start'), ((-1, 1), "west", -12, -10, 'end')):
         q = p(x, y)
         s.dot(*q, INK, 6)
         wide = 9.2 * len(t[word]) + 8
@@ -82,7 +85,7 @@ def draw(lang, t, num):
         x = i / 3
         top = 3 * (1 - x * x)
         s.arrow(*p(x - top * .045, .28), *p(x + top * .045, .28), ORANGE, 3, head=9)
-    s.text(372, 160, t["area"], at='start', bold=True, size=18)
+    s.text(364, 178, t["area"], at='start', bold=True, size=18)
     s.text(364, 30, t["leg"], at='start', size=14)
     s.save("02", lang, t["t2"])
 
@@ -133,7 +136,7 @@ def draw(lang, t, num):
     s.line(20, 262, 330, 262, GREY, 1.5)
     s.line(60, 80, 330, 80, GREY, 1.2, '5 5')
     s.curve([(48, 257), (70, 250), (150, 130), (200, 80)], ORANGE, 3.5)
-    s.curve([(48, 257), (112, 217), (246, 178), (160, 140), (235, 112), (200, 80)], INK, 3)
+    s.curve([(48, 257), (112, 217), (246, 178), (160, 142), (216, 116), (186, 100), (200, 80)], INK, 3)
     trunk(s, 200, 78)
     s.size(326, 80, 326, 262)
     s.text(316, 176, "800 m", at='end', size=15)

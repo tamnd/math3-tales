@@ -17,15 +17,15 @@ Does a longer way bring more metres?
 
 ## The arrows of a hill
 
-On the map of the hut $x$ counts the kilometres to the east and $y$ those to the north. The reader had never been here, and nobody told her a single height. But at each place the map has an arrow. Chapter 5 drew such arrows on a slope: each one points to where it goes up most steeply, and its length says how many metres one gains there for a kilometre. On this map the arrow at $(x,y)$ is
+On the map of the hut $x$ counts the kilometres to the east and $y$ those to the north. The reader had never been here, and nobody told her a single height. But at each place the map has an arrow. Chapter 4 drew such arrows on a slope and called them gradients: each one points to where it goes up most steeply, and its length says how many metres one gains there for a kilometre. On this map the arrow at $(x,y)$ is
 
 $$\left(300(1-x^2),\ 300(1-y^2)\right).$$
 
 At the hut it is $(300,300)$. In the hollow $(-1,-1)$ and at the summit $(1,1)$ it is $(0,0)$, for there the ground is level.
 
-"Arrows are arrows," said the reader, and she treated them as a wind. This wind pushes nobody. But the part of it along a short step, times the step, is the height that one gains on the step. A step across the arrow goes along a contour line and gains nothing. So her ledger works here as it does at home, and it notes metres.
+The reader treated the arrows as a wind. This wind pushes nobody. But the part of it along a short step, times the step, is the height that one gains on the step. A step across the arrow goes along a contour line and gains nothing. So her ledger works here as it does at home, and it notes metres.
 
-![Figure 1. The map of the hut with its arrows, drawn small. The straight way is orange, the way with six legs is black.](figs/01-en.svg)
+![Figure 1. The map of the hut with its arrows, drawn small, each with its middle at its place. The straight way is orange, the way with six legs is black.](figs/01-en.svg)
 
 The first leg of the long way goes two kilometres east, from the hollow to the east pass $(1,-1)$. Oliver wanted to strike it out at once. At the hollow the arrow is zero and at the pass it is zero, so what should it bring?
 
@@ -52,7 +52,7 @@ Now the straight way: $\mathbf r(t)=(t,t)$ with $t$ from $-1$ to $1$, and the ve
 
 $$\int_{-1}^1600(1-t^2)\,dt=600\left(2-\tfrac23\right)=800.$$
 
-Eight hundred pennies for each of them. The second porter had climbed 1200 metres and come down 400, and by the rule of the hut he had to give back what he had got twice.
+Eight hundred pennies for each of them. The second porter had climbed 1200 metres in all, which makes 1200 pennies. But he had also come down 400 metres, and for these he had to give back 400. That leaves 800.
 
 ![Figure 3. The heights along both ways. They begin at 800 and end at 1600 metres. What the long way climbs too much, it loses again.](figs/03-en.svg)
 
@@ -61,20 +61,24 @@ Eight hundred pennies for each of them. The second porter had climbed 1200 metre
 
 | The porter wrote: I went by far
 |     The longer way of two.
-| I saw the hut, the evening star,
-|     And twice I saw the view.
+| I know where both the passes are,
+|     I stopped to see the view.
 |
 | The ledger asked him where he stood
 |     And where his way began.
-| The rest was pretty, and it could
-|     Not help the poor old man.
+| And then it paid, as ledgers should,
+|     The same to either man.
 :::
 
 ## Only two heights are left
 
-Is that luck, or must it be so on every way? Look at one short step. At the hut somebody goes 10 metres east and 20 metres north, the step $(0.01,0.02)$ in kilometres. The arrow gives $300\cdot0.01+300\cdot0.02=9$ metres. The true height there is 1208.9991, and the gain is 8.9991. So on a short step the arrow tells the difference of two heights, with a tiny mistake.
+Is that luck, or must it be so on every way? Under the table of heights stood the formula of the man who had measured the mountain:
 
-Now add many steps. The first brings the second height minus the first. The next brings the third minus the second, and so the second height comes once with plus and once with minus. It is gone. In the same way every height on the way is cancelled by its neighbour, and only the last one and the first one have no partner. On the long way:
+$$h(x,y)=1200+300\left(x-\tfrac{x^3}3\right)+300\left(y-\tfrac{y^3}3\right).$$
+
+Its slopes to the east and to the north are just the two numbers of the arrow. Now look at one short step. At the hut somebody goes 10 metres east and 20 metres north, the step $(0.01,0.02)$ in kilometres. The arrow gives $300\cdot0.01+300\cdot0.02=9$ metres. The formula gives the height 1208.9991 there, and the gain is 8.9991. So on a short step the arrow tells the difference of two heights, with a tiny mistake.
+
+Now add many steps. The first brings the second height minus the first. The next brings the third minus the second, and so the second height comes once with plus and once with minus, and it cancels. In the same way every height on the way cancels, except the last one and the first one. On the long way:
 
 $$(1200-800)+(1400-1200)+\dots+(1600-1200)=1600-800.$$
 
@@ -90,11 +94,11 @@ If the walk ends where it began, both heights are the same and the sum is 0. At 
 
 The next question came from the reader. At home she has pages full of winds and no heights. If a wind is the arrow of a hill, how does one find the hill?
 
-She had brought a page with the wind $(2xy,\ x^2+3y^2)$. If there is a hill $f$ behind it, its height at $(x,y)$ is the sum along any way from $(0,0)$, for we can begin with the height 0. So let us take the laziest way. First east along the axis: there $y=0$, the push to the east is $2xy=0$, and nothing is gained. Then north: $x$ stays as it is, $y$ grows, and the push to the north is $x^2+3y^2$. Its integral from 0 to $y$ is
+She had brought a page with the wind $(2xy,\ x^2+3y^2)$. If there is a hill $f$ behind it, its height at $(x,y)$ is the sum along any way from $(0,0)$, for we can begin with the height 0. So let us take an easy way. First east along the axis: there $y=0$, the push to the east is $2xy=0$, and nothing is gained. Then north: $x$ stays as it is, $y$ grows, and the push to the north is $x^2+3y^2$. Its integral from 0 to $y$ is
 
 $$f(x,y)=x^2y+y^3.$$
 
-![Figure 4. The laziest way to the place (x, y): first east, where the wind blows only across, then north.](figs/04-en.svg)
+![Figure 4. An easy way to the place (x, y): first east, where the wind blows only across, then north.](figs/04-en.svg)
 
 One must still test it, since up to now there was an "if" in it. The slope of $f$ to the east is $2xy$, and the slope to the north is $x^2+3y^2$. Both are right, so the hill is real. A hill that is ten metres higher everywhere has the same arrows, so the wind tells the height only up to a constant. For differences this does not matter.
 
@@ -113,9 +117,9 @@ Not every wind has such a hill. In 12.2 the wind $(y^2,x)$ gave $\frac56$ on one
 
 ## The trunk and the sledge
 
-The weight of a trunk is a force of this kind. It points straight down and is the same everywhere. A trunk of 10 kilograms weighs $10\cdot9.81=98.1$ newton. Whoever lifts it from the hollow to the summit does, against its weight, the work $98.1\cdot800=78\,480$ joule, over the pass or straight or hanging under a balloon. Physicists call this the gain of potential energy, and they can calculate it from two heights without knowing the way.
+The weight of a trunk is a force of this kind. It points straight down and is the same everywhere. A trunk of 10 kilograms weighs $10\cdot9.81=98.1$ newton. Whoever lifts it from the hollow to the summit does, against its weight, the work $98.1\cdot800=78\,480$ joule, whether he goes over the passes or straight up. Physicists call this the gain of potential energy, and they can calculate it from two heights without knowing the way.
 
-Now put the trunk on a sledge and pull it over flat snow. The friction is, say, 50 newton, and it points against each step, wherever one goes. On 8 kilometres it takes $50\cdot8000=400\,000$ joule. On the straight way of 2.83 kilometres it takes about 141 000. And who returns does not get it back, he pays again. So friction has no potential. It is not even an arrow for each place, since it turns round when the walker turns round.
+Now put the trunk on a sledge and pull it over flat snow. The friction is, say, 50 newton, and it points against each step, wherever one goes. On 8 kilometres it takes $50\cdot8000=400\,000$ joule. On the straight way of 2.83 kilometres it takes about 141 000. And whoever returns does not get it back but pays again. So friction has no potential. It is not even an arrow for each place, since it turns round when the walker turns round.
 
 ![Figure 5. Left: lifting, the work depends on two heights. Right: pulling on flat snow, the work grows with each metre of the way.](figs/05-en.svg)
 
@@ -141,7 +145,7 @@ The professor paid both bills, 800 pennies each. For the seventh line he paid no
 |     On every path the same.
 :::
 
-So there are winds that forget the path, and they come from hills. The reader turned the pages of her book. Which of these winds have a hill behind them, and how can one see it without trying every way?
+So there are winds that forget the path, and they come from hills. The reader turned the pages of her book. Which of the winds in it have a hill behind them, and how can one see it without trying every way?
 
 ## The mathematical secret
 
@@ -176,6 +180,6 @@ The sign $U\subset\mathbb R^n$ says that $U$ is a part of the space with $n$ num
 
 ## History notes
 
-**A nail in the wall.** In his "Two New Sciences" Galileo lets a lead bullet hang on a thread, four to six feet long, in front of a wall. One lifts it to the height of a line on the wall and lets it go. It swings through and rises on the other side to the same line, except for a little that the air and the thread take away. Then Galileo drives a nail into the wall, so that the thread catches on it half way. The bullet must now climb on a much narrower arc. And again it stops exactly at the line, wherever the nail is, as long as it does not sit too low. The bullet knows two heights and no path. That is our theorem, drawn on a wall before there was an integral.
+**A nail in the wall.** In his "Two New Sciences" Galileo lets a lead bullet hang on a thread, four to six feet long, in front of a wall. One lifts it to the height of a line on the wall and lets it go. It swings through and rises on the other side to the same line, except for a little that the air and the thread take away. Then Galileo drives a nail into the wall, so that the thread catches on it half way. The bullet must now climb on a much narrower arc. And again it stops exactly at the line, wherever the nail is, as long as it does not sit too low. The thread pulls at the bullet too, but always square to the way, so it gives nothing. What is left is the weight, and for the weight only the two heights matter. That is our theorem, drawn on a wall before there was an integral.
 
 *Source: Galileo Galilei, "Dialogues Concerning Two New Sciences", translated by H. Crew and A. de Salvio, 1914, Third Day.*
