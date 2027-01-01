@@ -91,6 +91,14 @@ You need two paper plates, a pencil, scissors, string and a paper fastener. That
 | at the 6 | between the 4 and the 5 | half past four |
 :::
 
+## For the grown-up
+
+**For one sitting.** One part is enough: the clock, or the lemon, or three puzzles. The two plates need an afternoon of their own. Puzzles 1 to 4 are the easy ones.
+
+**If it goes wrong.** In the game the two of you may not agree. Must one wash the hands before the soup? One can eat with dirty hands, but it is a good rule not to. Let your child say why, and let the lemon wait. On the clock your child may read the number that comes next. Push back to the full hour and start again from there.
+
+**Who cuts.** You cut, and you make the holes. The fastener is small and has sharp legs. Keep it away from younger children. If a child under three lives with you, lay the hands on the plate without it.
+
 ## The notebook of the chapter
 
 ![Point at each small picture. What does it tell you?](figs/08-en.svg)
@@ -116,14 +124,6 @@ Look only at the four small pictures, and say the sentence that belongs to each 
 | Round and round the two hands go.
 | Half past two comes back, you know.
 :::
-
-## For the grown-up
-
-**For one sitting.** One part is enough: the clock, or the lemon, or three puzzles. The two plates need an afternoon of their own. Puzzles 1 to 4 are the easy ones.
-
-**If it goes wrong.** In the game the two of you may not agree. Must one wash the hands before the soup? One can eat with dirty hands, but it is a good rule not to. Let your child say why, and let the lemon wait. On the clock your child may read the number that comes next. Push back to the full hour and start again from there.
-
-**Who cuts.** You cut, and you make the holes. The fastener is small and has sharp legs. Keep it away from younger children. If a child under three lives with you, lay the hands on the plate without it.
 
 ## The next door
 
