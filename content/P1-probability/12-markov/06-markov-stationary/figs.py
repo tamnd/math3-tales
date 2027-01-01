@@ -13,18 +13,18 @@ for place in PLACES:
 TEXT = {
     'en': dict(
         places=['garden', 'tea house', 'kite loft', 'orchard', 'ferry'], come='16 arrive today', older='24 came earlier', leave='16 leave today', beans='beans: 1 divided by the weight', book='book',
-        nights='nights', fields=['pond', 'boat', 'cake'], or_='or', below='below 0', street='on the street', board='on the board', now='tonight',
+        nights='nights', fields=['pond', 'boat', 'cake'], or_='or', mix='or a mixture of both', stay=('16 beans,', '8 stay'), below='below 0', street='on the street', board='on the board', now='tonight',
         road=[('Equal heaps', 'do not stay'), ('In equals out', 'x/2 = 4 · y/3'), ('16, 6, 6, 6, 6', 'weights 2/5 and 3/20'), ('Trips of the beans', '16 begin each evening'), ('Mean return', '1 divided by the weight'), ('One, many, none', 'look at the classes')],
         titles=['Five saucers with 16, 6, 6, 6 and 6 beans, and two beans on the way in each direction', 'A house with 40 guests: 16 of today and 24 of earlier days',
                 'Bars for the mean return to each of the five places, in the book and from the beans', 'Pond and boat with the weights 1/3 and 2/3, the cake with the weight 1, and a line of weights on the street that falls below 0',
                 'Six steps from equal heaps to one, many or no weights that stay', 'The beans in the garden: 40, 20, 16.67, 16.11, 16.02, coming close to 16']),
     'vi': dict(
-        places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], come='16 người đến hôm nay', older='24 người đến từ trước', leave='hôm nay 16 người đi', beans='đậu: 1 chia cho trọng lượng', book='cuốn sổ',
-        nights='đêm', fields=['ao', 'thuyền', 'bánh'], or_='hoặc', below='dưới 0', street='trên con phố', board='trên bàn cờ', now='tối nay',
-        road=[('Các đĩa bằng nhau', 'không đứng yên'), ('Vào bằng ra', 'x/2 = 4 · y/3'), ('16, 6, 6, 6, 6', 'trọng lượng 2/5 và 3/20'), ('Chuyến đi của đậu', 'mỗi tối 16 chuyến bắt đầu'), ('Trở lại trung bình', '1 chia cho trọng lượng'), ('Một, nhiều, không có', 'phải xem các lớp')],
+        places=['khu vườn', 'quán trà', 'gác diều', 'vườn quả', 'bến phà'], come='16 người đến hôm nay', older='24 người đến từ trước', leave='16 người đi hôm nay', beans='đậu: 1 chia cho trọng số', book='cuốn sổ',
+        nights='đêm', fields=['ao', 'thuyền', 'bánh'], or_='hoặc', mix='hoặc pha trộn hai bộ ấy', stay=('16 hạt,', '8 ở lại'), below='dưới 0', street='trên con phố', board='trên bàn cờ', now='tối nay',
+        road=[('Các đĩa bằng nhau', 'không đứng yên'), ('Vào bằng ra', 'x/2 = 4 · y/3'), ('16, 6, 6, 6, 6', 'trọng số 2/5 và 3/20'), ('Chuyến đi của đậu', 'mỗi tối 16 chuyến bắt đầu'), ('Thời gian trở lại', 'trung bình: 1 chia trọng số'), ('Một, nhiều, không có', 'phải xem các lớp')],
         titles=['Năm cái đĩa có 16, 6, 6, 6 và 6 hạt đậu, trên đường mỗi chiều có hai hạt đi', 'Một nhà trọ có 40 người khách: 16 người của hôm nay và 24 người của những ngày trước',
-                'Các thanh cho thời gian trở lại trung bình của năm nơi, theo cuốn sổ và theo những hạt đậu', 'Ao và thuyền với trọng lượng 1/3 và 2/3, cái bánh với trọng lượng 1, và trên con phố một đường trọng lượng tụt xuống dưới 0',
-                'Sáu bước từ những đĩa bằng nhau đến một bộ, nhiều bộ hoặc không có bộ trọng lượng nào', 'Số hạt đậu ở khu vườn: 40, 20, 16,67, 16,11, 16,02, tiến gần đến 16']),
+                'Các thanh cho thời gian trở lại trung bình của năm nơi, theo cuốn sổ và theo những hạt đậu', 'Ao và thuyền với trọng số 1/3 và 2/3, cái bánh với trọng số 1, và trên con phố một đường trọng số tụt xuống dưới 0',
+                'Sáu bước từ những đĩa bằng nhau đến một bộ, nhiều bộ hoặc không có bộ trọng số nào', 'Số hạt đậu ở khu vườn: 40, 20, 16,67, 16,11, 16,02, tiến gần đến 16']),
 }
 
 
@@ -82,7 +82,9 @@ def saucers(t, num):
     s.text(404, 354, f"{t['places'][3]}, 6", at='start', bold=True)
     s.text(590, 242, f"{t['places'][2]}, 6", at='start', bold=True)
     s.text(110, 242, f"{t['places'][4]}, 6", at='end', bold=True)
-    s.text(337, 139, f"{t['places'][0]}, 16", at='end', bold=True, size=14)
+    s.text(326, 138, t['places'][0], at='end', bold=True)
+    s.text(374, 250, t['stay'][0], at='start', bold=True)
+    s.text(374, 269, t['stay'][1], at='start', size=15)
     return s
 
 
@@ -132,7 +134,10 @@ def others(t, num):
         s.text(x + w / 2, y + 48, weight, bold=True, size=20)
     s.arrow(130, 80, 170, 80, INK, 2.2, head=9)
     s.arrow(170, 100, 130, 100, INK, 2.2, head=9)
+    s.path('M278 78c34 -12 34 34 8 24', stroke=INK, width=2.2)
+    s.poly([(280, 99), (290, 96), (288, 107)], INK)
     s.text(150, 154, t['or_'], italic=True)
+    s.text(150, 259, t['mix'], italic=True)
     s.line(330, 20, 330, 250, PALE, 2)
     s.text(520, 30, t['street'], bold=True)
     s.line(362, 184, 680, 184, GREY, 1.5)

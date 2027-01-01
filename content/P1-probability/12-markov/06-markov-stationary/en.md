@@ -25,7 +25,7 @@ That is not $8$. A bean had to be cut into thirds, and the garden had almost twi
 
 "Then the garden needs more to begin with," said Alice, "until it sends out as much as it gets."
 
-She wrote $x$ for the beans in the garden. The four other saucers have the same part in the rule, so she gave each of them the same number $y$. In one night the garden loses half of $x$. It gets a third of $y$ four times. If its heap is to stay, the two must be equal:
+She wrote $x$ for the beans in the garden. The four other saucers have the same part in the rule, so she gave each of them the same number $y$. In one night the garden loses half of $x$. It gets a third of $y$ four times. If its heap is to stay as it is, the two must be equal:
 
 $$\tfrac12x=4\cdot\tfrac13y$$
 
@@ -44,9 +44,9 @@ This time no bean had to be cut. The table shows where the beans of each saucer 
 
 Look at the last line. Each saucer has as many beans as before. And yet the table was far from quiet: eight beans stayed in the garden, and the other 32 changed their place.
 
-![Figure 1. One night with 16, 6, 6, 6 and 6 beans. Two beans go each way on each path.](figs/01-en.svg)
+![Figure 1. One night with 16, 6, 6, 6 and 6 beans. Two beans go along each arrow, and eight stay in the garden.](figs/01-en.svg)
 
-So the garden has the weight $\frac{16}{40}=\frac25$, and each other place has $\frac6{40}=\frac3{20}$. The $\frac25$ is the $0.4$ to which the table of tale 12.2 had come so close after four nights. If one does not know where the tiger is and gives the five places these weights, then tomorrow one has the same weights again, and the day after tomorrow too. Weights that one night does not change are called **stationary**.
+So the garden has the weight $\frac{16}{40}=\frac25$, and each other place has $\frac6{40}=\frac3{20}$. The $\frac25$ is the $0.4$ to which the table of tale 12.2 had come so close after four nights. If one does not know where the tiger is and gives the five places these weights, then tomorrow one has the same weights again, and the day after tomorrow too. A list of weights with the sum $1$ is a distribution, as in Chapter 3. If one night does not change it, it is called a **stationary distribution**.
 
 The tiger itself does not stand still because of them. It goes on walking. Only what we can say about it stays the same.
 
@@ -56,9 +56,9 @@ Alice looked at $\frac25$ for a long time. Then she turned back in her notebook 
 
 "That's the same number standing on its head!" said Oliver.
 
-Can this be chance? Let the beans walk one by one, each with its own coin and die, and let us say that they do it as in the table, night after night. Whenever a bean lies in the garden, a new trip begins for it. The trip ends when the bean lies in the garden again. A bean that stays there overnight makes a trip of one night. So on each evening 16 trips begin.
+Can this be chance? Let the beans walk one by one, each with its own coin and die. Then the numbers of the table hold only on average, and averages are all we need. Whenever a bean lies in the garden, a new trip begins for it. The trip ends when the bean lies in the garden again. A bean that stays there overnight makes a trip of one night. So on each evening 16 trips begin, on average.
 
-Now think of a house in which 16 guests arrive each day, and each stays for $\frac52$ days on average. How many guests are in the house? $16\cdot\frac52=40$. The one who stays for one day is counted once, the one who stays for four days is counted four times. With the beans it is the same. Let $m$ be the mean length of a trip. Then $16\cdot m$ beans are on a trip on each evening. But every bean is always on a trip, and there are 40 of them:
+Now think of a house in which 16 guests arrive each day, and each stays for $\frac52$ days on average. How many guests are in the house? $16\cdot\frac52=40$. For a guest who stays four days is in the house on four evenings, and so the guests of one day bring $16\cdot\frac52$ evenings into the house. Each day brings as many. With the beans it is the same. Let $m$ be the mean length of a trip. Then on average $16\cdot m$ beans are on a trip on each evening. But every bean is always on a trip: it is sure to come back to the garden at some time, and there the next trip begins at once. So these are all the 40 beans:
 
 $$16\cdot m=40,\qquad m=\tfrac{40}{16}=\tfrac52$$
 
@@ -82,7 +82,7 @@ They opened the book, the 1,201 mornings up to last Monday. For each place they 
 
 When Oliver wanted to put the beans back into the bag, there were 39. The fortieth lay under the table.
 
-He held this to be an accident. Alice asked what would happen if on each night a small part of the beans fell down like this. From the floor no path leads back to the table. Then the floor is a place that is never left, like the cake on Oliver's board, and only the floor could have a weight that stays. All the beans end up down there.
+He said that his hand had slipped. Alice asked what would happen if on each night a small part of the beans fell down like this. From the floor no path leads back to the table. Then the floor is a place that is never left, like the cake on Oliver's board, and only the floor could have a weight that stays. All the beans end up down there.
 
 Are there always such weights, and only one kind of them? They tried the other walks of the last days.
 
@@ -92,7 +92,7 @@ Are there always such weights, and only one kind of them? They tried the other w
 | Oliver's board | all on the cake; or $\frac13$ in the pond and $\frac23$ in the boat; or a mixture of both |
 | the endless street of the moth | none |
 
-On the board there are two classes that are never left, and each of them has weights of its own. On the street each lamp would get half from its left and half from its right neighbour. So its weight would lie in the middle between them, and from lamp to lamp the weights would rise in equal steps. If the steps are not $0$, then the weights fall below $0$ on one side. If they are $0$, all lamps have the same weight. Then the sum is either $0$ or infinite, and it should be $1$.
+On the board there are two classes that are never left, and each of them has weights of its own. In the water the whole pond goes into the boat each time, and half of the boat goes into the pond. So the pond must have half as much as the boat, $\frac13$ and $\frac23$. On the street each lamp would get half from its left and half from its right neighbour. So its weight would lie in the middle between them, and from lamp to lamp the weights would rise in equal steps. If the steps are not $0$, then the weights fall below $0$ on one side. If they are $0$, all lamps have the same weight. If this weight is $0$, the sum is $0$, and if it is larger than $0$, the sum is infinite. But it should be $1$.
 
 If a walk has finitely many places and can get from each to each other one, then there is exactly one such set of weights. The handbook proves it, with trips like those of the beans.
 
@@ -107,10 +107,10 @@ There was still the tin tiger, which rolls to the left or to the right on its ri
 ::: {.verse}
 **Forty Beans**
 
-| Eight on each plate was Oliver's plan,
-|     And fair to every place.
-| One night went by, the beans began
-|     To gather in one space.
+| Eight on each plate, the same for all,
+|     And Oliver said good night.
+| By morning four heaps had got small.
+|     The fifth was quite a sight.
 |
 | Sixteen for one, and six for four:
 |     Now thirty-two went round,
@@ -122,7 +122,7 @@ So Alice did the same with the real tiger. The last print was in the garden, so 
 
 ![Figure 6. The beans in the garden, night after night, if all forty start there.](figs/06-en.svg)
 
-In the evening Murloda cooked the beans, all forty, in one pot. Oliver called this the most stationary thing of the whole day.
+In the evening Murloda cooked the beans, all forty, in one pot.
 
 ::: {.verse}
 **Rain at the Tower**
@@ -132,10 +132,10 @@ In the evening Murloda cooked the beans, all forty, in one pot. Oliver called th
 | The gutters carried it away,
 |     And still the rain was there.
 |
-| Each drop goes down, a new one comes.
+| Each drop runs off, another drops.
 |     The puddle does not grow.
-| Upon the sill a finger drums.
-|     The beans are cooking slow.
+| But if one day the raining stops,
+|     We'll watch the puddle go.
 :::
 
 When she put out the lamp, the rain had stopped. Now something white came up from the river, slowly, and it covered the lamps one after the other. Murloda had kept the book for more than three years, and there was no fog like this one in it. If nobody can see the prints tomorrow: how long does it matter that today the tiger was in the garden?
