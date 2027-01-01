@@ -7,7 +7,7 @@ by: "Bác thợ mộc, tính tiền công theo giờ"
 
 Bức tranh mới dựa vào tường phòng gửi áo từ mùa xuân, quay mặt vào trong, mà chưa ai treo lên cả. Tranh vẽ trên vải và không có khung gỗ. Phải căng vải trên bốn cái đinh, mỗi góc một cái, và hình gì cũng được, miễn là mép vải không lõm vào. Ở góc nào mép vải lõm vào thì mặt biển trong tranh bị nhăn một nếp.
 
-Sáng nay bà Jorlisk gọi bác thợ mộc đến. Trong túi tạp dề của bà có một cuộn dây, vì bà không treo thứ gì mà chưa lấy dây đi quanh nó một vòng. Bác thợ đóng bốn cái đinh vào tấm gỗ sau quầy, cứ thấy chỗ nào gỗ chắc thì đóng. Ba cái đứng ở ba góc của một tam giác, cái thứ tư đứng bên trong. Tấm vải không treo lên được. Căng kiểu nào thì ở cái đinh bên trong, mép vải cũng lõm vào.
+Sáng nay bà Jorlisk gọi bác thợ mộc đến. Trong túi tạp dề của bà có một cuộn dây, vì bà không treo thứ gì mà chưa lấy dây quấn quanh một vòng. Bác thợ đóng bốn cái đinh vào tấm gỗ sau quầy, cứ thấy chỗ nào gỗ chắc thì đóng. Ba cái đứng ở ba góc của một tam giác, cái thứ tư đứng bên trong. Tấm vải không treo lên được. Căng kiểu nào thì ở cái đinh bên trong, mép vải cũng lõm vào.
 
 ![Hình 1. Bên trái, bốn cái đinh cho một khung tốt. Bên phải, bốn cái đinh của bác thợ: khung nào đi qua cả bốn cũng bị lõm.](figs/01-vi.svg)
 
