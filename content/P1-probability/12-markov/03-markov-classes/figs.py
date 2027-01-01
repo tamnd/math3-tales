@@ -10,18 +10,20 @@ TEXT = {
         places=['tea house', 'kite loft', 'orchard', 'ferry'], garden='garden', days=['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], last='last week', this='this week', seen='seen', today='today',
         ways=['2 steps', '3 steps'], fields=['gate', 'stairs', 'pond', 'boat', 'cake'], kinds=['not closed', 'closed', 'closed, absorbing'],
         board=dict(gs='heads', gp='tails', sg='1, 2', ss='3, 4', sc='5, 6', bb='heads', bp='tails'),
-        road=[('Arrows', 'is there a path?'), ('No path', 'it never comes'), ('A path each way', 'the same class'), ('Lengths of ways back', 'what divides them all?'), ('Period 2', 'only on some days'), ('One class, period 1', 'each place, each later day')],
+        road=[('Is there a path of arrows?', 'start here'), ('It never comes', 'from the pond to the cake'), ('What is the period?', 'what divides all ways back'), ('Only on some days', 'the tin tiger'), ('Later, on any day', 'our tiger, from 2 nights on')],
+        answers=['no', 'yes', '2', 'only 1'],
         titles=['A clock with four doors around the dial and a tin tiger in front of the door of the tea house', 'A grid of eleven days and four doors. The possible doors change like the fields of a chess board, and today the orchard is possible',
                 'Left: from the tea house to the kite loft and back. Right: from the tea house to the kite loft, to the garden and back', 'A game board with the fields gate, stairs, pond, boat and cake, and arrows with the throws',
-                'The same board in three frames: gate and stairs, pond and boat, cake', 'Six boxes from the arrows to the classes and the period']),
+                'The same board in three frames: gate and stairs, pond and boat, cake', 'A tree with two questions. No path: it never comes. A path and period 2: only on some days. A path and period 1: later on any day']),
     'vi': dict(
         places=['quán trà', 'gác diều', 'vườn quả', 'bến phà'], garden='khu vườn', days=['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'], last='tuần trước', this='tuần này', seen='đã thấy', today='hôm nay',
         ways=['2 bước', '3 bước'], fields=['cổng', 'cầu thang', 'ao', 'thuyền', 'bánh'], kinds=['không đóng', 'đóng', 'đóng, hấp thụ'],
         board=dict(gs='ngửa', gp='sấp', sg='1, 2', ss='3, 4', sc='5, 6', bb='ngửa', bp='sấp'),
-        road=[('Mũi tên', 'có đường tới không?'), ('Không có đường', 'nó không bao giờ đến'), ('Có đường đi và về', 'cùng một lớp'), ('Độ dài đường về', 'cùng chia hết cho mấy?'), ('Chu kỳ 2', 'chỉ một số ngày'), ('Một lớp, chu kỳ 1', 'về sau ngày nào cũng có thể')],
+        road=[('Có đường mũi tên tới không?', 'bắt đầu từ đây'), ('Không bao giờ đến', 'từ ao tới cái bánh'), ('Chu kỳ là bao nhiêu?', 'ước chung lớn nhất của các đường về'), ('Chỉ đến vào một số ngày', 'con cọp thiếc'), ('Về sau, vào mọi ngày', 'con cọp, từ 2 đêm trở lên')],
+        answers=['không', 'có', '2', '1'],
         titles=['Chiếc đồng hồ có bốn cửa quanh mặt số và một con cọp thiếc đứng trước cửa quán trà', 'Một lưới mười một ngày và bốn cửa. Các cửa có thể xen kẽ như ô bàn cờ, và hôm nay có thể là vườn quả',
                 'Bên trái: từ quán trà sang gác diều rồi về. Bên phải: từ quán trà sang gác diều, qua khu vườn rồi về', 'Bàn cờ có các ô cổng, cầu thang, ao, thuyền, bánh, và các mũi tên ghi kết quả tung',
-                'Vẫn bàn cờ ấy trong ba khung: cổng với cầu thang, ao với thuyền, cái bánh', 'Sáu ô từ các mũi tên đến lớp và chu kỳ']),
+                'Vẫn bàn cờ ấy trong ba khung: cổng với cầu thang, ao với thuyền, cái bánh', 'Một cây với hai câu hỏi. Không có đường: không bao giờ đến. Có đường, chu kỳ 2: chỉ một số ngày. Có đường, chu kỳ 1: về sau ngày nào cũng được']),
 }
 
 
@@ -85,7 +87,7 @@ def grid(t, num):
     for x, y in at:
         s.dot(x, y, INK, 5)
     s.text(x0 + 2.5 * w, 272, t['seen'], size=15)
-    s.text(x0 + 10.5 * w, 272, t['today'], size=15, bold=True)
+    s.text(x0 + 11 * w, 272, t['today'], at='end', size=15, bold=True)
     s.rect(x0 + 10 * w, 62, w, 4 * h, 'none', INK, 2.2, r=5)
     return s
 
@@ -175,8 +177,19 @@ def classes(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 214)
-    s.road(t['road'], w=206)
+    """A tree: two questions and three answers."""
+    s = Sheet(700, 322)
+    boxes = [(290, 44, 262), (122, 160, 210), (460, 160, 262), (330, 276, 226), (577, 276, 226)]
+    for (a, b), words in zip(((0, 1), (0, 2), (2, 3), (2, 4)), t['answers'], strict=True):
+        (x1, y1, _), (x2, y2, _) = boxes[a], boxes[b]
+        x0 = (x1 + x2) / 2
+        s.arrow(x0, y1 + 34, x2, y2 - 36, INK, 2)
+        left = x2 < x1
+        s.text((x0 + x2) / 2 + (-22 if left else 22), (y1 + y2) / 2 + 1, words, at='end' if left else 'start', bold=True)
+    for i, ((x, y, w), (title, line)) in enumerate(zip(boxes, t['road'], strict=True)):
+        s.rect(x - w / 2, y - 34, w, 68, SAND if i in (0, 2) else '#dfe9f5', INK, r=9)
+        s.text(x, y - 5, title, bold=True)
+        s.text(x, y + 17, line, size=14)
     return s
 
 

@@ -27,20 +27,20 @@ You can work this out on the stairs. How it rolled last Monday is known. How the
 
 ## Two kinds of days
 
-From the tea house the tiger rolls to the kite loft or to the ferry. From both of these it gets to the tea house or to the orchard, and nowhere else. And from there again to the kite loft or the ferry. So the four doors fall into two pairs, which lie opposite each other, and each morning the tiger changes from one pair to the other. Alice wrote with chalk on the wall:
+From the tea house the tiger rolls to the kite loft or to the ferry. From both of these it gets to the tea house or to the orchard, and nowhere else. And from there again to the kite loft or the ferry. So the four doors fall into two pairs, which lie opposite each other, and each morning the tiger changes from one pair to the other. Alice wrote the pair of each day with chalk on the wall:
 
 | | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | **last week** | tea, orchard | kite, ferry | tea, orchard | kite, ferry | tea, orchard | kite, ferry | tea, orchard |
 | **this week** | kite, ferry | tea, orchard | kite, ferry | tea, orchard | kite, ferry | tea, orchard | kite, ferry |
 
-Last week the brother was right about Thursday. However the ball fell, the tiger could not be at the orchard on that day. But a week has seven days, and seven is odd. So in the next week the two pairs have changed places. Now Wednesday is impossible for the orchard, and Thursday is one of its days.
+(Which door of the pair it is on a given day, only somebody who looks can say.) Last week the brother was right about Thursday. However the ball fell, the tiger could not be at the orchard on that day. But a week has seven days, and seven is odd. So in the next week the two pairs have changed places. Now Wednesday is impossible for the orchard, and Thursday is one of its days.
 
 ![Figure 2. The doors that are possible from last Monday to today, in orange. The black line is what the brother saw.](figs/02-en.svg)
 
-They went down all the steps and around the tower. The tin tiger was standing in front of the orchard. The small girl looked at it for a while. Then she ran to school, faster than anybody had ever run there.
+They went down all the steps and around the tower. The tin tiger was standing in front of the orchard. The small girl looked at it for a while. Then she ran off to tell her brother.
 
-A walk that starts at the tea house can be back after 2, 4, 6, 8 mornings, and after any even number, but never after an odd one. All these numbers can be divided by $2$. The largest number that divides the lengths of all possible ways back is called the **period** of the place. For each door of the clock the period is $2$.
+A walk that starts at the tea house can be back after 2, 4, 6, 8 mornings, and after any even number, but never after an odd one. All these numbers can be divided by $2$, and there is no larger number that divides them all. The largest number that divides the lengths of all possible ways back is called the **period** of the place. For each door of the clock the period is $2$.
 
 ## Put the garden back
 
@@ -52,17 +52,19 @@ What about the tea house, where it cannot stay? The ways back from there may tak
 
 ![Figure 3. Two ways back to the tea house, one with two steps and one with three. The garden makes the second one possible.](figs/03-en.svg)
 
-Look at what this says and what it does not say. The shortest way back takes 2 nights, and the period is still $1$. And with 2 and 3 one can put together each larger number: $4=2+2$, $5=2+3$, $6=3+3$, and so on. So after two nights or more, a return is always possible.
+So the period need not be the length of the shortest way back: that takes 2 nights, and the period is $1$. With 2 and 3 one can put together each larger number: $4=2+2$, $5=2+3$, $6=3+3$, and so on. So after two nights or more, a return is always possible.
 
-It is no accident that the garden and the tea house have the same period. When one can get from each of two places to the other, their periods are always equal. Say you want to go from the tea house to the garden and home again, and on the way you make a round at the garden. You may also leave out the round. Both trips are ways back to the tea house, so the period of the tea house divides the lengths of both, and then it divides the difference. The difference is the round. This works for each round at the garden, so the period of the tea house divides them all, and it cannot be larger than the period of the garden. Now exchange the two places, and it cannot be smaller either.
+Must one do this for each place anew? No, for if one can get from each of two places to the other, their periods are equal. Here is the reason. From the tea house to the garden and home again takes 2 nights. Now do the same, but stay in the garden for one night more, and it takes 3. Both trips are ways back to the tea house, so its period divides $2$ and $3$, and then also the difference $3-2=1$. This difference is the extra round at the garden.
+
+A longer round at the garden can be put into the trip in the same way. So the period of the tea house divides the length of every round at the garden, and it cannot be larger than the garden's period. If we exchange the two places, the same reason says that it cannot be smaller. So the two are equal.
 
 Can the real tiger be everywhere, then? In the table for two nights that has hung on the wall since Monday, no cell is $0$. So after two nights each place is possible, from each start. After three nights too, for the first night leads somewhere, and from there two more nights lead everywhere. In this way it goes on for four nights, for five, and for all that follow.
 
 ## The pond
 
-There remained the words "or never at all". Oliver had an answer to them, although he did not know it yet.
+One question from Wednesday was still open: can a walk miss a place for ever? The answer came from a game.
 
-On Friday two more classes were coming. They would have to wait at the foot of the stairs, so he had painted a game for them. One starts at the gate and wants to get to the cake.
+On Friday two more classes were coming. They would have to wait at the foot of the stairs, so Oliver had painted a board for them. One starts at the gate and wants to get to the cake.
 
 * At the **gate** one throws a coin: heads to the stairs, tails into the pond.
 * On the **stairs** one throws a die: with 1 or 2 back to the gate, with 3 or 4 one stays on the step, with 5 or 6 one is at the cake.
@@ -88,7 +90,7 @@ Alice had made a list, for each field, of all the fields to which some path of a
 | boat | pond, boat |
 | cake | cake |
 
-From the pond there is a way to the boat, and from the boat a way back. From the gate there is a way to the pond, but none back. If one can get from each of two places to the other, they belong to the same **class**. The board has three classes: gate and stairs, pond and boat, and the cake alone.
+From the pond there is a way to the boat, and from the boat a way back. From the gate there is a way to the pond, but none back. If one can get from each of two places to the other, they belong to the same **class**. The board has three classes: gate and stairs, pond and boat, and the cake alone. (From each place one gets to itself, with no step at all. So the cake is a class too.)
 
 ![Figure 5. The three classes of the board. The two on the right have no arrow that leads out.](figs/05-en.svg)
 
@@ -112,9 +114,9 @@ The town of the tiger looks different. The table for two nights had no zero, so 
 
 ## The road so far
 
-![Figure 6. Two questions for the arrows of a chain.](figs/06-en.svg)
+![Figure 6. Two questions for the arrows of a chain, and the three possible answers.](figs/06-en.svg)
 
-So there are two reasons why a walk can miss a place. Either no path of arrows leads there, and then it never comes. Or the paths have the wrong lengths, and then it comes on other days. Neither of the two holds for the tiger.
+So a walk can miss a place for two reasons. Either no path of arrows leads there, and then it never comes. Or the paths have the wrong lengths for today, and then it comes on other days. Neither of the two holds for the tiger.
 
 That evening Oliver painted a second board, on which one more arrow leads from the pond to the gate. It was, he explained, for the small children.
 
@@ -122,9 +124,9 @@ That evening Oliver painted a second board, on which one more arrow leads from t
 **The Tin Tiger**
 
 | One step to the left or one step to the right,
-|     When seven has struck in the morning.
+|     When seven has struck, without warning.
 | On Monday the tea, and on Tuesday the kite,
-|     And no one gets any more warning.
+|     And so it rolls on every morning.
 |
 | "On Thursdays," said someone who'd watched for a week,
 |     "He's never where apples are growing."
@@ -146,7 +148,7 @@ Shortly before the gong the teacher of the nineteen children came up the stairs 
 
 How to read the signs: $P^n(i,j)>0$ says "after $n$ steps one can be in $j$ if one starts in $i$". The step count $n=0$ is allowed, so one can get from each place to itself. The period is defined only for places to which a way back exists.
 
-For the tiger, $N=2$. In general the last statement needs a fact about whole numbers: if the lengths of the ways back have no common divisor except $1$, then all large enough numbers are such lengths. The tale has shown this only for 2 and 3. The handbook proves the rest, in the exercises to this section.
+For the tiger, $N=2$. In general the last statement needs a fact about whole numbers: if the lengths of the ways back have no common divisor except $1$, then all large enough numbers are such lengths. The tale has shown this only for 2 and 3. The rest is proved in the handbook, the textbook of the Math 3.0 project that these tales go with. (In this chapter "the handbook" always means that book.)
 
 ## Alice's notebook
 
@@ -175,6 +177,6 @@ For the tiger, $N=2$. In general the last statement needs a fact about whole num
 
 *Source: MacTutor, "Ferdinand Georg Frobenius".*
 
-**Balls in two urns.** A well known chain with the period 2 is named after Tatiana and Paul Ehrenfest. There are balls in two urns, and at each step one ball, picked by chance, moves to the other urn. So the number of balls in the first urn is even, odd, even, odd. In 1907 the two lived in Saint Petersburg, and every other week they held a colloquium at home that often lasted until midnight or longer.
+**Balls in two urns.** A well known chain with the period 2 is named after Tatiana and Paul Ehrenfest. There are balls in two urns, and at each step one ball, picked by chance, moves to the other urn. So the number of balls in the first urn is even, odd, even, odd. In 1907 the two lived in St Petersburg, and every other week they held a colloquium at home that often lasted until midnight or longer.
 
 *Source: Levin, Peres and Wilmer, Markov Chains and Mixing Times. MacTutor, "Tatiana Ehrenfest-Afanassjewa".*
