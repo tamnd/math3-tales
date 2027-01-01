@@ -1,4 +1,4 @@
-"""The six pictures of the workshop of D11 7: paper strips, the wheel of seven arrows, beans in rows, and a floor."""
+"""The eight pictures of the workshop of D11 7: paper strips, the wheel of seven arrows, beans in rows, and a floor."""
 from math import cos, radians, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
@@ -10,30 +10,36 @@ TEXT = {
         cut='cut', no='no', before='before', after='after half a turn', turn='half a turn', alone='their own partners', pairs='two pairs',
         place='start', height='height', floor='floor', arrows='arrows', stair='stair', bottom='bottom row', rows='rows', beans='beans', up='up', down='down',
         alice='Alice: even number of rows', oliver='Oliver: odd number of rows', nobody='no partner', water='water', board='one of 17 boards',
+        next='did not grow', equal='two equal rows', room='no row for it', down3='the stair comes down', up3='the bottom row goes up',
         titles=['A strip of eight squares cut into the pieces 2, 3, 1, 2, its message of seven answers, and the strip after half a turn, with the pieces 2, 1, 3, 2',
                 'The eight strips of four squares: two pairs joined by arrows, and four strips that half a turn does not change',
                 'A wheel with seven arrows, and the climb that begins at place 1. It is at height -1 twice and ends at height 1',
                 'Nine beans as 5 + 4 and as 4 + 3 + 2. One arrow brings the stair down, the other sends the bottom row up',
+                'Fourteen beans as 5 + 4 + 3 + 2 and as 6 + 5 + 3. The two beans of the bottom row go to the ends of the two top rows, and the same two come back',
                 'The ways for seven beans with different rows: 6 + 1 is joined to 7, 5 + 2 to 4 + 2 + 1, and 4 + 3 has no partner',
+                '4 + 3 becomes 3 + 2 + 2 with two equal rows. 5 + 4 + 3 becomes 6 + 5, and one bean has no row',
                 'A floor of six by six squares in two colours. Two opposite corners are missing, and a board of two squares lies beside it']),
     'vi': dict(
         cut='cắt', no='không', before='trước', after='sau nửa vòng', turn='xoay nửa vòng', alone='làm bạn với chính mình', pairs='hai cặp',
         place='bắt đầu', height='độ cao', floor='mặt sàn', arrows='mũi tên', stair='cầu thang', bottom='hàng đáy', rows='hàng', beans='hạt', up='lên', down='xuống',
         alice='Alice: số hàng chẵn', oliver='Oliver: số hàng lẻ', nobody='không có bạn', water='nước', board='một trong 17 tấm ván',
+        next='không dài thêm', equal='hai hàng bằng nhau', room='không có hàng cho nó', down3='cầu thang đi xuống', up3='hàng đáy đi lên',
         titles=['Dải giấy tám ô được cắt thành các khúc 2, 3, 1, 2, bức thư gồm bảy câu trả lời, và dải giấy sau nửa vòng xoay, với các khúc 2, 1, 3, 2',
                 'Tám dải giấy bốn ô: hai cặp được nối bằng mũi tên, và bốn dải không thay đổi khi xoay nửa vòng',
                 'Bánh xe có bảy mũi tên, và đường leo bắt đầu từ vị trí 1. Đường ấy hai lần ở độ cao -1 và kết thúc ở độ cao 1',
                 'Chín hạt đậu xếp thành 5 + 4 và 4 + 3 + 2. Một mũi tên đưa cầu thang xuống, mũi tên kia đưa hàng đáy lên',
+                'Mười bốn hạt đậu xếp thành 5 + 4 + 3 + 2 và 6 + 5 + 3. Hai hạt của hàng đáy lên nằm ở cuối hai hàng trên cùng, rồi chính hai hạt ấy quay về',
                 'Các cách xếp bảy hạt đậu thành những hàng dài khác nhau: 6 + 1 nối với 7, 5 + 2 nối với 4 + 2 + 1, còn 4 + 3 không có bạn',
+                '4 + 3 thành 3 + 2 + 2 có hai hàng bằng nhau. 5 + 4 + 3 thành 6 + 5, và một hạt không có hàng nào để nằm',
                 'Mặt sàn sáu nhân sáu ô hai màu. Hai góc đối diện bị khuyết, và một tấm ván dài hai ô nằm bên cạnh']),
 }
 
 
-def strip(s, x, y, sizes, u, h, gap=0, dot=None, size=18):
-    """The pieces of a strip, each square u wide. Returns the middles of the folds."""
-    folds, left = [], x
+def strip(s, x, y, sizes, u, h, gap=0, dot=None, size=18, flip=False):
+    """The pieces of a strip, each square u wide. After half a turn (flip) each piece keeps its colour. Returns the middles of the folds."""
+    folds, left, first = [], x, (len(sizes) - 1) * flip
     for i, p in enumerate(sizes):
-        s.rect(x, y, p * u, h, SAND if i % 2 == 0 else PALE, INK, 1.8, r=2)
+        s.rect(x, y, p * u, h, SAND if (i + first) % 2 == 0 else PALE, INK, 1.8, r=2)
         for k in range(1, p):
             s.line(x + k * u, y + 2, x + k * u, y + .22 * h, GREY, 1.8)
             s.line(x + k * u, y + .78 * h, x + k * u, y + h - 2, GREY, 1.8)
@@ -52,7 +58,7 @@ def turned(t, num):
     s = Sheet(700, 300)
     for y, m, word, dot in ((52, STRIP, 'before', 'first'), (196, STRIP[::-1], 'after', 'last')):
         s.text(38, y - 18, t[word], at='start', size=16, bold=True)
-        folds = strip(s, 38, y, pieces(m), 74, 48, 10, dot)
+        folds = strip(s, 38, y, pieces(m), 74, 48, 10, dot, flip=dot == 'last')
         for x, a in zip(folds, m, strict=True):
             s.line(x, y + 51, x, y + 61, UP if a else GREY, 2)
             s.text(x, y + 78, t['cut'] if a else t['no'], UP if a else GREY, size=15, bold=bool(a))
@@ -72,7 +78,7 @@ def short(t, num):
     for i, p in enumerate(pairs):
         y = 62 + i * 96
         strip(s, 20, y, p, u - 14, h, 5)
-        strip(s, 226, y, p[::-1], u - 14, h, 5)
+        strip(s, 226, y, p[::-1], u - 14, h, 5, flip=True)
         s.arrow(206, y + h / 2, 192, y + h / 2, ORANGE, 2.6)
         s.arrow(206, y + h / 2, 220, y + h / 2, ORANGE, 2.6)
     for i, p in enumerate(sorted(alone, key=len)):
@@ -139,6 +145,45 @@ def nine(t, num):
     return s
 
 
+def home(t, num):
+    s = Sheet(700, 246)
+    a = (5, 4, 3, 2)
+    b, u, x1, x2, y = move(a), 36, 50, 434, 56
+    assert b == (6, 5, 3) and move(b) == a and stair(b) == 2
+    beans(s, x1, y, a, u, {(3, 0), (3, 1)})
+    beans(s, x2, y, b, u, {(0, 5), (1, 4)})
+    s.text(x1 + 2.5 * u, 32, '5 + 4 + 3 + 2', size=18, bold=True)
+    s.text(x2 + 3 * u, 32, '6 + 5 + 3', size=18, bold=True)
+    s.arrow(266, 92, 400, 92, UP, 3)
+    s.text(333, 80, t['up'], UP, size=16, bold=True)
+    s.arrow(400, 138, 266, 138, BLUE, 3)
+    s.text(333, 162, t['down'], BLUE, size=16, bold=True)
+    s.text(x1, y + 4 * u + 26, f"{t['bottom']}: 2 {t['beans']}", at='start', size=15)
+    s.text(x2, y + 4 * u + 26, f"{t['stair']}: 2 {t['rows']}", at='start', size=15)
+    s.text(x2 + 3 * u + 10, y + 2.5 * u + 5, '← ' + t['next'], at='start', size=15)
+    return s
+
+
+def fail(t, num):
+    s = Sheet(700, 222)
+    u, y, red = 25, 74, '#b4442e'
+    assert move((4, 3)) is None and move((5, 4, 3)) is None
+    s.line(340, 14, 340, 208, GREY, 1.2)
+    s.text(160, 30, '4 + 3: ' + t['down3'], size=15, bold=True)
+    beans(s, 18, y, (4, 3), u, {(0, 3), (1, 2)})
+    s.arrow(140, y + 1.2 * u, 180, y + 1.2 * u, BLUE, 3)
+    beans(s, 198, y, (3, 2, 2), u, {(2, 0), (2, 1)})
+    s.rect(194, y + u - 1, 2 * u + 8, 2 * u + 2, None, red, 2.2, r=6)
+    s.text(226, y + 3 * u + 28, t['equal'], red, size=15, bold=True)
+    s.text(520, 30, '5 + 4 + 3: ' + t['up3'], size=15, bold=True)
+    beans(s, 358, y, (5, 4, 3), u, {(2, 0), (2, 1), (2, 2)})
+    s.arrow(498, y + 1.2 * u, 532, y + 1.2 * u, UP, 3)
+    beans(s, 538, y, (6, 5), u, {(0, 5), (1, 4)})
+    beans(s, 538 + 1.9 * u, y + 2.6 * u, (1,), u, {(0, 0)})
+    s.text(538 + 2.4 * u, y + 3.6 * u + 22, t['room'], red, size=15, bold=True)
+    return s
+
+
 def seven(t, num):
     s = Sheet(700, 318)
     even = [w for w in ways(7) if len(w) % 2 == 0]
@@ -181,7 +226,7 @@ def floor(t, num):
     return s
 
 
-PICTURES = [turned, short, still, nine, seven, floor]
+PICTURES = [turned, short, still, nine, home, seven, fail, floor]
 
 
 def draw(lang, t, num):
