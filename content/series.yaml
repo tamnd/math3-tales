@@ -3,4 +3,4 @@ title:
   vi: Truyện Xứ Toán
 author: Duc-Tam Nguyen
 license: CC BY-NC-SA 4.0
-volumes: [S1, S2, S3, S4, F1, A1, A2, N1, N2, G1, T1, D1, P1, D11]   # the volumes with a volume.yaml, in the order of the shelves. A volume becomes a book with its first tale
+volumes: [S1, S2, S3, S4, S8, F1, A1, A2, N1, N2, G1, T1, D1, P1, D11]   # the volumes with a volume.yaml, in the order of the shelves. A volume becomes a book with its first tale
