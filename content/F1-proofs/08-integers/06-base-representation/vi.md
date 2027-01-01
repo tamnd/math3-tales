@@ -113,7 +113,7 @@ Hai tờ giấy ghi các chữ số khác nhau chưa chắc đã cãi nhau. Ph�
 | Vào ngay chỗ cuối, rồi đi gói vòng.
 | Số dư kế tiếp, nhớ không,
 | Đứng sang bên trái, thành dòng số kia.
-
+|
 | Lỡ tay viết ngược phiếu chia,
 | Nghìn viên lẻ một đêm khuya kéo về.
 :::

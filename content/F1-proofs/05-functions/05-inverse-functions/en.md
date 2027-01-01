@@ -44,7 +44,7 @@ Then a small gentleman came and asked for his hat, a black one. Oliver went to t
 | "It's black," was what he said.
 | He got a hat that reached his chin
 | and swallowed all his head.
-
+|
 | The tall man got the smaller one,
 | it sat there like a pea.
 | The shelf remembered only "black",
@@ -114,7 +114,7 @@ Whoever reads a foreign thermometer walks backwards as well. From Celsius to Fah
 | and when the day is through,
 | the shoes come off before the socks,
 | whatever else you do.
-
+|
 | One coat, one hook, and none left bare:
 | then back the road will run.
 | But where two coats have shared a hook,

@@ -130,7 +130,7 @@ The board does not mention everything that is true. It is a place from which one
 | "Less than one, more than none."
 | If stones like that lay in the shed,
 | We'd pick the shortest one.
-
+|
 | But multiply it by itself:
 | It's shorter than before,
 | Yet more than none. So on that shelf

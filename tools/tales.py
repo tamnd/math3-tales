@@ -393,6 +393,8 @@ def check_form2(tale, lang, body, faults):
         fault(f"{len(verses)} verses: a page has one or two, and at most three")
     if any(not re.search(r"^\*\*.+\*\*$", verse, re.M) for verse in verses):
         fault("a verse has no title: its first line is **The title**")
+    if any(re.search(r"^\|.*\n\n+\|", verse, re.M) for verse in verses):
+        fault("two stanzas with an empty line between them: write a line with only | there, or the gap is lost")
     if not blocks(body, "answers"):
         fault("a block 'answers' is missing")
     for image in pictures:

@@ -22,7 +22,7 @@ The house had $1+2+4+8+16+32+64=127$ clerks and used 127 stamps. Before the Bure
 | I halved it till each part was small.
 | And then I added up the price:
 | The halves had saved no work at all.
-
+|
 | "A half is less!" It is, but then
 | There always is another one,
 | And two halves make a whole again,
