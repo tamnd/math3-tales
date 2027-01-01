@@ -8,7 +8,7 @@ from lighthouse import DARK, INK, WOOD, bubble, guest, room, tower, tube, wall, 
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from rounding import NEAR, bag, big, heap, letter, mouth, near, potato, tune, ways  # noqa: E402
+from rounding import NEAR, bag, big, heap, mouth, near, potato, tune, ways  # noqa: E402
 
 NUMBER, WHISPERS, HOME, LAST = 3449, [3450, 3500, 4000], 2746, 9960
 assert [near(NUMBER, 10), near(near(NUMBER, 10), 100), near(near(near(NUMBER, 10), 100), 1000)] == WHISPERS and near(NUMBER, 1000) == 3000
