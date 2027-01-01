@@ -1,247 +1,157 @@
 ---
-title: Công thức ngắn nhất
+title: Thiếu một nhịp
+form: 2
+quote: "Hộp ù im thì dọn trà. Gần như im vẫn là một tiếng kêu."
+by: "Nội quy phòng vẽ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Thả cỗ máy vào công thức cũng được. Khi đó *x* là một nhịp, còn số một là nhịp không quay vòng nào. Cái tay quay lớn đã quay ba vòng, và trên cần phanh còn hai trăm chín mươi bảy vạch. Alice hỏi có công thức nào mà chẳng ra gì không. Oliver bảo cứ đợi là được.
-:::
+Ở phòng vẽ, hễ hộp ù im tiếng là dọn trà, nên Oliver rất quan tâm đến sự im lặng. Hộp ù là cái hộp gỗ có dây nối tới từng mặt số. Chỉ cần một con số trước hộp khác 0 là hộp còn kêu.
 
-"Cô ấy im chưa?" Oliver hỏi.
+Chiều hôm ấy có hai cỗ máy đặt cạnh nhau, máy nào cũng ba mặt số. Oliver nghiêng đầu đọc các số trên đường chéo chính của hai tấm biển. Bên trái là 2, 2, 3. Bên phải cũng 2, 2, 3. Thế là cậu đi đặt ấm nước lên bếp.
 
-"Chưa," Alice nói.
+$$D=\begin{pmatrix}2&0&0\\0&2&0\\0&0&3\end{pmatrix}\qquad J=\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}$$
 
-Lúc ấy là sau vòng thứ mười. Bốn mặt số đã về không từ sau ba nhịp và nằm im ở đó. Bốn mặt kia thì không. Với Oliver, chuyện này đơn giản. "Chúng chỉ chậm hơn thôi," cậu nói. "Chắc tại nặng. Hay là rồi chúng cũng mệt." Cậu nhổ nước bọt vào lòng bàn tay, vì đã thấy người ta làm thế trong sách.
+![Hình 1. Hai cỗ máy có cùng các số trên đường chéo chính. Máy bên phải còn có số 1 ở phía trên, và Oliver đang cầm chuông gọi mọi người uống trà.](figs/01-vi.svg)
 
-"Cô ấy im chưa?"
+## Chuông reo
 
-"Chưa."
+Việc phải làm với hai máy giống nhau: tìm một công thức theo $x$ sao cho khi thả máy vào chỗ $x$ thì được ma trận 0. Oliver nghĩ ra ngay. Phải khử số 2, vậy có $x-2$. Phải khử số 3, vậy có $x-3$. Ghép lại thành $(x-2)(x-3)$, một tấm thẻ dùng cho cả hai máy.
 
-Ngày hai mươi ba họ quay tám mươi vòng. Giáo sư mang theo một cái gối để kê vai. Alice ngồi trước các mặt số, chỉ phải nói đúng một chữ, và cô nói nó tám mươi lần. Dunmirra xóa tám hàng vạch và không nói gì.
+Với máy bên trái thì được thật. Trên đường chéo chính, $D-2I$ có $0,0,1$, còn $D-3I$ có $-1,-1,0$. Nhân vào nhau, chỗ nào cũng gặp số 0 ít nhất một lần. Hộp ù im bặt, và Oliver rung chuông.
 
-Ngày hai mươi tư họ quay tám mươi vòng. Tối hôm ấy mỗi người được một quả cam, còn Euclid được cái nơ.
+Nhưng máy bên phải vẫn kêu. Alice ngồi tính tấm biển của máy ấy:
 
-"Giờ thì sao?"
+$$\begin{gathered}(J-2I)(J-3I)=\begin{pmatrix}0&1&0\\0&0&0\\0&0&1\end{pmatrix}\begin{pmatrix}-1&1&0\\0&-1&0\\0&0&0\end{pmatrix}\\=\begin{pmatrix}0&-1&0\\0&0&0\\0&0&0\end{pmatrix}\end{gathered}$$
 
-"Chưa," Alice nói. Cô có cảm giác mình đã nói tiếng "chưa" này rồi. Không phải một tiếng na ná thế, mà chính tiếng này.
+Trong chín ô vẫn còn một ô khác 0. "Có một ô, coi như không có," Oliver nói, tay vẫn cầm ấm trà. Hộp ù thì không coi như thế.
 
-Ngày hai mươi lăm, sau bốn mươi vòng nữa, Oliver buông tay quay, tựa lưng vào thành sắt rồi trượt xuống ngồi bệt trên sàn. Cậu nhìn hai bàn tay mình. Chúng có màu của thanh hạnh nhân phết mứt. Trên cần phanh đã mất hai mươi hàng, trông nó như bị hói.
+Alice theo dõi ba cú đẩy đơn giản nhất đi qua từng nhân tử. Cô bé viết $e_1$, $e_2$, $e_3$ cho ba cú đẩy có đúng một số 1, lần lượt ở mặt số thứ nhất, thứ hai và thứ ba.
 
-"Hai trăm," Dunmirra nói. "Còn chín mươi bảy. Tôi nói ra vì ngồi dưới đó cháu không thấy được."
-
-![Hình 1. Sau hai trăm vòng. Bốn mặt số im, y như lúc sau vòng thứ ba, còn bốn mặt kia thì không.](figs/1-tired.svg)
-
-"Cô ấy có mệt đâu," Oliver nói. "*Cháu* mệt."
-
-## Một cỗ máy nhỏ không bao giờ im
-
-Nồi súp đã năm ngày chưa sôi. Họ ngồi ăn cạnh cỗ máy tập. Nhân dịp lễ, Dunmirra đã thay nắp cho nó, nên bây giờ nó có ba mặt số và một tấm biển chín con số.
-
-$$\begin{bmatrix}0&-1&0\\1&0&0\\0&0&0\end{bmatrix}$$
-
-"Cái này cũng chẳng bao giờ im," Dunmirra nói. "Tôi để dành nó cho mấy cậu học việc cứ tưởng cái gì rồi cũng dừng."
-
-Oliver quyết định coi như không nghe thấy. Cậu chỉnh khởi đầu thành 1, 0 và 1. Quay cái này thật sướng, chỉ cần một ngón tay. Alice ghi các mảnh giấy rồi đặt cạnh nhau trên sàn.
-
-| Mảnh số | mặt thứ nhất | mặt thứ hai | mặt thứ ba |
+| Cú đẩy vào $J$ | sau $x-2$ | sau $x-3$ | sau $x-2$ lần nữa |
 | --- | --- | --- | --- |
-| 0 | 1 | 0 | 1 |
-| 1 | 0 | 1 | 0 |
-| 2 | −1 | 0 | 0 |
-| 3 | 0 | −1 | 0 |
+| $e_1$ | $0$ | $0$ | $0$ |
+| $e_2$ | $e_1$ | $-e_1$ | $0$ |
+| $e_3$ | $e_3$ | $0$ | $0$ |
 
-"Mặt thứ ba tắt ngay," Oliver nói. "Còn hai mặt kia thì chạy vòng quanh. Một, không, trừ một, không. Mãi mãi. Ngồi đây mà đợi thì đến lúc ca thợ về."
+Tại con số 1 nằm trên đường chéo chính cả. $J-2I$ không dập được $e_2$ mà chỉ dời sang $e_1$, phải thêm một lần nữa mới xong với $e_1$. Vì thế nhân tử $x-2$ phải dùng hai lần. Công thức $(x-2)^2(x-3)$ làm $J$ im lặng, còn trà thì đã nguội.
 
-"Em có muốn đợi đâu," Alice nói. "Em hỏi có *công thức* nào không cơ mà. Mình trộn các mảnh giấy. Cô ấy không cần phải im. Chỉ cần các mảnh triệt tiêu nhau thôi."
+![Hình 2. Ba cú đẩy trong hai cỗ máy. Bên trái, sau hai nhân tử thì cả ba đều im. Bên phải, cú đẩy thứ hai cần đến x − 2 hai lần.](figs/02-vi.svg)
 
-Bạn hãy dừng ở đây một chút. Có bốn mảnh giấy đó. Bạn lấy mỗi mảnh mấy lần cũng được, cả số lần âm cũng được. Chỉ có một điều cấm: không được chẳng lấy mảnh nào. Bạn có làm ra được không, không, không chứ? Và có phải dùng cả bốn mảnh không?
+::: {.verse}
+**Trà pha sớm**
 
-::: {.play #add-the-slips}
-![](figs/play-still.svg)
-
-**Từ các mảnh giấy ra số không.** Bạn đặt một con số trước mỗi mảnh cho đến khi tất cả triệt tiêu. Phần đầu có hai mặt số, phần hai là cỗ máy trong truyện. Ở phần ba, một công thức phải dùng được cho cả hai khởi đầu. Làm trên giấy thì bắt đầu từ mảnh cuối, và hỏi xem những mảnh nào trước nó làm ra được nó.
+| Hộp này im bặt từ lâu,
+| Hộp kia số 1 trên đầu vẫn vang.
+| Trà pha sớm, bánh dọn sang,
+| Còn thêm nhịp nữa, cả làng ngồi trông.
 :::
 
-"Mảnh số ba với mảnh số một," Oliver nói, miệng vẫn đầy súp. "Cái này là cái kia đổi dấu. Ba nhịp cộng một nhịp. Thế là chẳng còn gì." Cậu đặt thìa xuống. "*Chẳng còn gì* cả! Mà cô ấy vẫn đang quay!"
+## Lúc nào cũng có im lặng ư?
 
-$$\text{mảnh }3+\text{mảnh }1=(0,-1,0)+(0,1,0)=(0,0,0)$$
+Cỗ máy nào cũng có một công thức như vậy, hay bà họa viên đã chọn sẵn hai cỗ máy dễ tính?
 
-"*x*³ cộng *x*," Alice nói. "Công thức đấy."
+Ma trận 3 hàng 3 cột có chín ô, vậy đó là một bộ chín số. Lấy mười ma trận $I$, $J$, $J^2$, cho đến $J^9$. Mười bộ chín số thì không thể độc lập tuyến tính. Thế nên có một tổ hợp của chúng bằng ma trận 0, mà các hệ số không cùng bằng 0. Tổ hợp ấy chính là một công thức theo $J$, và công thức ấy cho im lặng. Với $n$ mặt số cũng lý luận y như thế, chỉ cần $n^2+1$ ma trận. Truyện sau sẽ cho thấy chẳng cần nhiều đến vậy.
 
-"Lại ăn may à?" Dunmirra hỏi. "Như cái hộp diêm?"
+![Hình 3. Chín ô mà có mười ma trận. Phải có một ma trận là tổ hợp của những ma trận đứng trước, và đó là một công thức dẫn tới im lặng.](figs/03-vi.svg)
 
-Alice nhìn các mảnh giấy. Có bốn mảnh, mỗi mảnh ba con số. Cái này cô biết. Nó nằm trên tấm thẻ đầu tiên họ điền ở dưới này, hôm mấy cái bảng công tắc còn bày trên sàn. "Bắt buộc phải thế ạ," cô nói. "Có ba mặt số, nên chỉ có ba mảnh được là mảnh mới, mỗi mảnh mới một kiểu. Đến mảnh thứ tư thì hết chỗ. Chậm nhất là nó phải là hỗn hợp của các mảnh trước. Mà đã là hỗn hợp thì cháu đem bớt hỗn hợp ấy đi, còn lại là không."
+Cách đếm này cần số mặt số hữu hạn. Trên một cái kệ dài vô tận, có cỗ máy gặp công thức nào cũng cứ kêu.
 
-"Vậy với Số Tám thì chín mảnh," Oliver nói.
+Trong tất cả các công thức làm máy im lặng, hãy lấy một công thức có bậc nhỏ nhất, rồi chia cho hệ số cao nhất để hệ số ấy thành 1. Bà họa viên gọi đó là công thức ngắn nhất. Sách toán gọi là **đa thức tối tiểu** của toán tử $T$, ký hiệu $m_T$.
 
-"Nhiều nhất là chín. Từ mảnh số không đến mảnh số tám."
+## Công thức ngắn nhất nằm trong mọi công thức khác
 
-Cậu nhìn cái cần phanh hói. Cậu không nói ra, nhưng cậu tính, và ai cũng thấy là cậu đang tính. Nhiều nhất là tám vòng. Cậu đã quay hai trăm.
+Bác thợ lò sang uống trà, và lục trong túi áo ra một tấm thẻ cũ: $x^3-7x^2+16x-12$. Tấm này cũng làm $D$ im lặng. Hóa ra cỗ máy còn một công thức nữa chăng?
 
-## Hai công thức, một cỗ máy
+Giáo sư Abel làm đúng như ông đã chỉ ở mục 5.1. Ông đem tấm thẻ cũ chia cho công thức ngắn nhất, $(x-2)(x-3)=x^2-5x+6$:
 
-Đêm đã khuya. Euclid nằm trên cái đĩa đựng cam. Oliver thử các khởi đầu khác, vì chẳng tốn gì, và vì được một cỗ máy bảo sao làm vậy thì dễ chịu quá.
+$$x^3-7x^2+16x-12=(x-2)(x^2-5x+6)+0$$
 
-Với 0, 0, 1 thì một nhịp là im. Công thức ở đây là *x*, có thế thôi. Với 1, 0, 0 thì nó chỉ chạy vòng quanh, và mảnh số hai là mảnh số không đổi dấu. Công thức ở đây là *x*² + 1.
+Không còn dư. Tấm thẻ của bác thợ lò chỉ là công thức ngắn nhất đi đường vòng.
 
-"Mà khởi đầu lúc nãy là cả hai gộp lại," Oliver nói. "Nếu thế thì anh cứ cộng hai công thức vào nhau. *x*² cộng *x* cộng một." Cậu xếp các mảnh giấy. "Không, một, một," cậu đọc. "Ơ."
+Với tấm thẻ khác cũng vậy. Gọi $k$ là một công thức bất kỳ làm $T$ im lặng, đem chia cho $m_T$. Ta được $k=q\,m_T+r$, trong đó $r$ bằng 0 hoặc có bậc thấp hơn $m_T$. Bây giờ thả máy vào. $k(T)$ im, $q(T)\,m_T(T)$ cũng im vì $m_T(T)$ đã im. Vậy $r(T)$ cũng im. Nhưng $r$ lại quá ngắn: ngoài công thức 0 ra, không công thức nào ngắn hơn $m_T$ mà làm $T$ im được. Vậy $r=0$, tức là $m_T$ chia hết $k$.
 
-"Anh cộng hai công thức làm im," Alice nói, "mà lại ra tiếng ồn."
+![Hình 4. Đem một tấm thẻ đã im chia cho công thức ngắn nhất. Phần dư cũng phải im mà lại ngắn hơn nữa, nên phần dư là 0.](figs/04-vi.svg)
 
-"Anh thấy rồi."
+Từ đó suy ra chỉ có một công thức ngắn nhất. Giả sử có hai thì công thức này chia hết công thức kia, và ngược lại. Hai công thức cùng bậc, hệ số cao nhất đều là 1, thế thì phải bằng nhau.
 
-"Công thức thứ nhất chỉ làm im một nửa. Còn với nửa kia thì nó làm gì?"
+Nhờ vậy Alice kiểm tra được $(x-2)^2(x-3)$ có đúng là công thức ngắn nhất của $J$ hay không. Công thức ngắn nhất phải là ước của công thức này. Các ước bậc 2 là $(x-2)(x-3)$, còn sót số $-1$, và $(x-2)^2$, còn sót số 1 ở ô cuối cùng, vì $J-2I$ để nguyên $e_3$. Những ước ngắn hơn đều là ước của hai công thức này nên cũng không im được. Vậy phải đủ ba nhân tử.
 
-"Nó quay thêm một nhịp. À. Mà công thức thứ hai thì lại nghịch cái nửa thứ nhất." Cậu đẩy mấy mảnh giấy qua lại. "Vậy thì đừng làm cả hai cùng lúc. *Làm nối nhau*. Trước hết là *x*, thế là mặt thứ ba im. Rồi còn lại gì thì cho qua *x*² cộng một. Mà cái gì đã là không thì sau đó làm gì nó cũng vẫn là không."
+::: {.verse}
+**Công thức ngắn nhất**
 
-$$x\,(x^2+1)=x^3+x$$
+| Thẻ nào dập được tiếng ù
+| Đem chia thẻ ngắn nhất, dù dài bao.
+| Phần dư cũng chẳng xôn xao,
+| Đã im lại ngắn, lẽ nào khác 0?
+:::
 
-"Lại là nó," Alice nói.
+## Công thức ngắn nhất biết những gì
 
-![Hình 2. Một khởi đầu im sau x, khởi đầu kia im sau x² + 1. Cộng hai công thức thì cả hai cùng ồn. Làm nối nhau thì cả hai cùng im.](figs/2-after.svg)
+Các nghiệm của $m_T$ chính là các trị riêng của $T$. Nếu $v$ khác vector 0 và $Tv=\lambda v$ thì $m_T(T)v=m_T(\lambda)v$, như ta đã thấy ở mục 5.2. Vế trái là vector 0, vậy $m_T(\lambda)=0$.
 
-"Anh còn một cái nữa," lát sau Oliver nói. "Bốn nhịp thì hai mặt số kia về chỗ cũ. Vậy mảnh số năm bằng mảnh số một. *x*⁵ trừ *x*. Cũng ra không." Cậu khoái con số năm lắm.
+Chiều ngược lại, hãy nhìn vào con số đã làm hỏng ấm trà. Tấm thẻ $(x-2)(x-3)$ biến $e_2$ thành $-e_1$, khác vector 0. Thêm một nhân tử $x-2$ thì $-e_1$ cũng im, nghĩa là $J(-e_1)=2\,(-e_1)$. Khi bớt một nhân tử $x-c$ khỏi công thức ngắn nhất, thứ còn sót lại là một vector riêng ứng với $c$. Bao giờ cũng phải còn sót, nếu không thì công thức ấy đã chẳng phải ngắn nhất.
 
-"Nó dài hơn," Alice nói.
+Nhưng công thức ngắn nhất còn biết nhiều hơn danh sách trị riêng. $D$ và $J$ có cùng các trị riêng 2 và 3, mà công thức ngắn nhất thì một bên là $(x-2)(x-3)$, một bên là $(x-2)^2(x-3)$. Đổi cơ sở kiểu gì cũng không biến được $J$ thành $D$, vì đổi cơ sở chỉ đổi tấm biển chứ không đổi công thức: nếu $p(J)=0$ thì $p(P^{-1}JP)=P^{-1}p(J)P=0$.
 
-"Chắc phải có hàng trăm cái."
+## Không cần đến tấm biển
 
-Alice đã bắt đầu viết, lọ này cạnh lọ kia. Cô đem chia. Công thức ngắn vào công thức dài được *x*² trừ một lần, không dư gì cả. Cô nhìn nó một lúc.
+Bà họa viên chẳng bao giờ tính cả tấm biển chín ô. Bà đẩy một cú rồi ghi lại các mặt số. Với $e_2$ trong máy $J$, bà ghi $(0,1,0)$, rồi $(1,2,0)$, rồi $(4,4,0)$. Hai bộ đầu độc lập tuyến tính. Bộ thứ ba là tổ hợp của hai bộ ấy: $(4,4,0)=4\,(1,2,0)-4\,(0,1,0)$. Vậy riêng với cú đẩy này, công thức ngắn nhất là $x^2-4x+4=(x-2)^2$.
 
-"Có muốn dư cũng *không được*," cô nói. "Anh xem này. Cái dài của anh cho ra không. Cái ngắn cho ra không, em bớt nó đi mấy lần thì cũng thế. Vậy phần dư cũng cho ra không. Nhưng phần dư lại ngắn hơn cái ngắn."
+| Cú đẩy | Các mặt số lần lượt chỉ | Công thức ngắn nhất của cú ấy |
+| --- | --- | --- |
+| $e_1$ | $(1,0,0)$, $(2,0,0)$ | $x-2$ |
+| $e_2$ | $(0,1,0)$, $(1,2,0)$, $(4,4,0)$ | $(x-2)^2$ |
+| $e_3$ | $(0,0,1)$, $(0,0,3)$ | $x-3$ |
 
-"Mà làm gì có cái nào ngắn hơn," Oliver nói. "Vì đó là cái ngắn nhất rồi. Vậy nó chẳng là gì cả." Cậu huýt sáo. "Thế thì cái nào cũng là bội của cái ngắn. Anh khỏi phải tìm hàng trăm cái. Anh tìm cái *ngắn nhất*, thế là có hết."
+Công thức làm cả cỗ máy im lặng thì phải chia hết cho cả ba công thức trên. Ngược lại, ba cú đẩy của một cơ sở đã im thì mọi tổ hợp của chúng cũng im. Vậy cần tìm công thức ngắn nhất chia hết cho cả ba, tức **bội chung nhỏ nhất** của chúng, là $(x-2)^2(x-3)$. Chỉ bằng vài lần đọc số, bà đã có công thức mà không phải mở máy.
 
-Euclid đã đặt một chân lên mảnh giấy ghi *x*³ + *x*. Đến lúc dọn bàn nó cũng không chịu nhấc ra.
+![Hình 5. Cú đẩy vào mặt số thứ hai của J. Lần đọc thứ ba là tổ hợp của hai lần đầu, và tổ hợp ấy chính là công thức (x − 2)².](figs/05-vi.svg)
 
-## Bốn vòng
+## Con đường đã đi
 
-Ngày hai mươi lăm, gần nửa đêm, họ lại sang chỗ Số Tám. Oliver đeo găng.
+![Hình 6. Đường tới công thức ngắn nhất.](figs/06-vi.svg)
 
-"Cô ấy có còn ở chỗ lúc đầu đâu," Dunmirra nói. "Cô ấy đã đi hai trăm lẻ ba nhịp. Các cháu muốn đưa cô ấy về đâu? Về mảnh số không?"
+Trong không gian hữu hạn chiều, mỗi cỗ máy có đúng một công thức ngắn nhất. Mọi công thức khác làm máy im lặng đều chia hết cho công thức này, và các nghiệm của công thức ngắn nhất là các trị riêng. Số mũ của một nhân tử cho biết phải dùng nhân tử ấy mấy lần.
 
-"Về mảnh số *ba* ạ," Alice nói. "Từ không đến ba thì chúng cháu có rồi."
-
-Dunmirra nhìn cô bằng cái nhìn mà người khác phải làm ở đây mười năm mới được. "Đã trả công rồi thì không vứt," bà nói. Bà lấy mảnh số hai trong túi tạp dề ra, vuốt phẳng rồi đặt nó cạnh các mảnh kia. Sau đó bà tra chìa khóa vào từng mặt số, lần lượt cả tám, và vặn tay đưa chúng về mảnh số ba.
-
-Một vòng. Có cái gì trở mình trong giấc ngủ. "Bốn," Alice nói rồi ghi. Rồi họ ngồi xuống sàn xem mảnh số bốn có phải là hỗn hợp của các mảnh trước không. Không phải. Việc này mất nửa tiếng.
-
-Một vòng. Mảnh số năm cũng không phải hỗn hợp. Một vòng. Mảnh số sáu cũng không. Lúc ấy đã một rưỡi sáng, và Oliver bảo khéo phải cần đủ cả chín.
-
-Một vòng. Còn chín mươi ba vạch. Alice tính, Oliver tính, mỗi người một bên cây đèn, không ai nhìn sang ai. Rồi cả hai cùng đặt bút xuống.
-
-"Đúng là hỗn hợp rồi," Oliver nói.
-
-Họ so với nhau. Người thì viết có dấu trừ, người thì chuyển hết sang một vế. Nhưng là một.
-
-$$\begin{gathered}\text{mảnh }7+\text{mảnh }6+2\cdot\text{mảnh }5\\{}+\text{mảnh }4+\text{mảnh }3=0\end{gathered}$$
-
-"Đây là tám phép cộng," Dunmirra nói. "Mỗi mặt số một phép. Người mệt thì tám phép cộng thế nào cũng sai." Bà lấy ngón cái chỉ lên tường. "Hỏi cô kia kìa."
-
-Cái đồng hồ mặt kính nứt cũng đã theo dõi từ đầu. Nó chẳng biết công thức là gì. Các mặt số đưa gì thì nó cộng nấy, trước sau tám lần, và Alice đã ghi vào lề mấy mảnh giấy.
-
-| Mảnh số | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Đồng hồ | 7 | 1 | −4 | 0 | 4 | −2 | −1 | 1 |
-
-"Một," Oliver nói, "trừ một, trừ hai lần hai, cộng bốn, cộng không." Cậu tính lại lần nữa từ cuối lên. "Bằng không!"
-
-![Hình 3. Cái đồng hồ mặt kính nứt đứng ra làm chứng. Ở trên là số nó chỉ trên từng mảnh giấy. Ở dưới là những phần mà công thức lấy ra, và chúng triệt tiêu nhau.](figs/3-witness.svg)
-
-"Cô ấy chưa im bao giờ," Alice nói. "Chưa một lần nào. Vậy mà vẫn có công thức cho cái im."
-
-Cô chép lại cho đàng hoàng, viết *t* thay cho *x*, vì bây giờ là chuyện vòng quay chứ không phải chuyện khuôn bánh nữa. *t*⁷ + *t*⁶ + 2*t*⁵ + *t*⁴ + *t*³. Trông nó như có ai bịa ra. Các mảnh số không, số một và số hai thì chẳng thấy mặt đâu.
-
-## Dù ai khởi sự từ đâu
-
-"Giờ thì mình biết câu đố rồi," Oliver nói. Nó nằm trên cánh cửa đã năm ngày, sáng nào cậu cũng bưng cái đĩa đi ngang qua. "Chính là *nó*! Gặp tôi thì chỉ còn số không, và ngắn hơn thì chẳng ai xong. Còn ai xong thì cứ lấy tôi mà đong."
-
-"Chẳng thừa," Alice nói.
-
-"Tôi xin đặt cho nó một cái tên," giáo sư nói, "vì các cháu đã bắt được nó rồi. Nó tên là **đa thức cực tiểu**. Nghĩa là công thức ngắn nhất mà không còn lại gì, có thế thôi."
-
-Dunmirra đã xách đèn lên. Bà dừng lại. "Câu đố ấy mở đầu thế nào nhỉ?" bà hỏi.
-
-Oliver mở miệng đọc câu đầu, và đọc đến giữa câu thì cậu chậm lại.
-
-"*Dù ai khởi sự từ đâu*," cậu nói.
-
-Họ nhìn mảnh số không. Đó là một khởi đầu. Lúc đến, thấy máy đang chỉ gì thì họ lấy nấy. Chưa ai hỏi còn bao nhiêu khởi đầu khác.
+Oliver pha ấm trà mới, và lần này cậu đợi hộp ù im hẳn. Trong lúc chờ nước sôi, cậu làm thử một phép tính. Với mười mặt số, chứng minh kia cần đến 101 ma trận, mỗi ma trận 100 ô, mà lại chẳng cho biết nên tìm từ đâu. Có công thức nào nhìn vào tấm biển là đọc ra được ngay không?
 
 ## Bí mật toán học
 
-Cho $T$ là một cỗ máy tuyến tính và $v$ là một khởi đầu. Các mảnh giấy $v,Tv,T^2v,\dots$ gọi là **dãy Krylov** của $v$. Trong không gian chiều $n$, nhiều nhất chỉ có $n$ mảnh độc lập. Vậy trong $n+1$ mảnh đầu tiên phải có một mảnh là hỗn hợp của các mảnh trước nó, và lần đầu tiên xảy ra chuyện ấy cho ta công thức ngắn nhất $m_{T,v}$ với
+> **Sự tồn tại.** Cho $T$ là toán tử trên không gian $V$ có số chiều hữu hạn $n\geq1$ trên trường $F$. Có một đa thức $p\neq0$ trên $F$ sao cho $p(T)=0$.
+>
+> **Đa thức tối tiểu.** Trong các đa thức ấy, có đúng một đa thức có bậc nhỏ nhất và hệ số cao nhất bằng 1. Đó là $m_T$.
+>
+> **Tính chia hết.** Với mọi đa thức $p$ trên $F$: $p(T)=0$ khi và chỉ khi $m_T$ chia hết $p$.
+>
+> **Nghiệm.** Một số $\lambda$ trong $F$ là nghiệm của $m_T$ khi và chỉ khi $\lambda$ là trị riêng của $T$.
+>
+> **Ma trận đồng dạng** $A$ và $P^{-1}AP$ có cùng đa thức tối tiểu.
 
-$$m_{T,v}(T)\,v=0$$
+Viết $p(T)=0$ nghĩa là $p(T)$ đưa mọi vector về vector 0. Hai ma trận đồng dạng nếu chúng thuộc về cùng một toán tử trong hai cơ sở.
 
-Công thức này dùng cho một khởi đầu. Muốn dùng cho mọi khởi đầu cùng lúc thì phải đòi $p(T)=0$. Công thức như thế cũng có, vì các tấm biển $I,T,T^2,\dots$ nằm trong một không gian chiều $n^2$. Cái ngắn nhất, với số 1 đứng trước lọ cao nhất, là **đa thức cực tiểu** $m_T$.
+## Sổ tay của Alice
 
-Điều Alice thấy ra nhờ phép chia đúng cho cả hai loại. Nếu $p(T)=0$ thì đem chia: $p=q\,m_T+r$. Khi đó $r(T)=0$, mà $r$ lại ngắn hơn, nên $r$ bằng không:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Sự tồn tại | Mười ma trận, mỗi ma trận chín ô | Yên tâm là tìm sẽ ra |
+| $m_T$ | Im lặng rồi mới uống trà | Tả một cỗ máy bằng một tấm thẻ |
+| $m_T$ chia hết $p$ | Tấm thẻ cũ của bác thợ lò | Chỉ phải thử vài công thức |
+| Số dư | Vừa im vừa quá ngắn nên bằng 0 | Bước chính của chứng minh |
+| Nghiệm | Số $-1$ còn sót là một vector riêng | Tìm trị riêng |
+| Số mũ của nhân tử | $e_2$ sang $e_1$ rồi mới về 0 | Nhận ra số 1 trên đường chéo chính |
 
-$$p(T)=0\quad\text{đúng khi}\quad m_T\text{ chia hết }p$$
+## Thử nghĩ xem
 
-Từ đây thấy được các khởi đầu ghép với nhau thế nào. Lấy một cơ sở $v_1,\dots,v_n$. Mỗi $m_{T,v_i}$ phải chia hết $m_T$, và cái gì làm im cả cơ sở thì làm im tất cả. Vậy $m_T$ là **bội chung nhỏ nhất** của các công thức ấy, chứ không phải tổng.
+1. Công thức ngắn nhất của $\begin{pmatrix}3&0\\0&3\end{pmatrix}$ và của $\begin{pmatrix}3&1\\0&3\end{pmatrix}$ là gì?
+2. Ma trận $E$ có 3 hàng 3 cột, ô nào cũng là 1. Hãy tính $E^2$ và tìm công thức ngắn nhất.
+3. Phép lấy đạo hàm là một cỗ máy trên cái kệ vô tận gồm mọi đa thức của $x$ trên các phân số. Vì sao ngoài công thức 0 ra, không công thức nào làm máy này im lặng?
 
-Trong đa thức cực tiểu còn có số của mọi phương riêng. Nếu $Tv=\lambda v$ với $v$ khác không thì $0=m_T(T)v=m_T(\lambda)\,v$, nên $\lambda$ là nghiệm. Chiều ngược lại cũng đúng: nghiệm nào nằm trong trường thì cũng là một số như thế.
-
-Cỗ máy nào tự nó im sau vài nhịp, tức là $N^k=0$, thì gọi là **lũy linh**. Công thức ngắn nhất của nó là một lũy thừa của $t$, không có gì khác.
-
-## Câu đố
-
-1. Trên cỗ máy tập có tấm biển với ba hàng $2\;1\;0$, $0\;2\;0$ và $0\;0\;3$. Hãy tìm công thức ngắn nhất cho từng khởi đầu có một mặt số ở 1, các mặt khác ở 0. Đa thức cực tiểu của tấm biển là gì?
-2. Tấm biển có hai hàng $1\;-2$ và $0\;0$ có một công thức ngắn hơn người ta tưởng. Hãy tìm nó. Đến nhịp thứ hai thì cỗ máy làm gì?
-3. Oliver tìm được cho cỗ máy tập trong truyện một công thức mười hai nhịp, khởi đầu nào cũng ra không. Rồi cậu để lạc mất. Alice bảo: "Em vẫn biết chắc một điều về nó. Con số đứng cuối, con số không có *x*, bằng không." Sao cô biết?
-
-::: answers
-**1.** Khởi đầu thứ nhất: $x-2$. Khởi đầu thứ hai có các mảnh $(0,1,0)$, $(1,2,0)$, $(4,4,0)$, và mảnh cuối bằng 4 lần mảnh giữa trừ 4 lần mảnh đầu. Vậy là $x^2-4x+4=(x-2)^2$. Khởi đầu thứ ba: $x-3$. Bội chung nhỏ nhất là $(x-2)^2(x-3)$. **2.** $x^2-x$. Nhịp thứ hai làm y như nhịp thứ nhất, nên chẳng đổi gì nữa. Cỗ máy như thế gọi là phép chiếu. **3.** Công thức ấy là bội của $x^3+x$, mà lọ nào của $x^3+x$ cũng có ít nhất một $x$. Vậy bội nào của nó cũng thế.
+::: {.answers}
+**Lời giải.** 1. $x-3$ và $(x-3)^2=x^2-6x+9$. Với ma trận thứ hai, $A-3I$ có số 1 ở góc, và bình phương của ma trận ấy bằng 0. 2. Mỗi ô của $E^2$ là $1+1+1=3$, nên $E^2=3E$, và $x^2-3x=x(x-3)$ làm $E$ im lặng. Công thức dạng $x-c$ chưa đủ, vì $E$ không phải là bội của $I$. 3. Gọi $a_jx^j$ là số hạng có số mũ nhỏ nhất thật sự có mặt trong công thức. Cho máy cú đẩy $x^j$. Sau $j$ nhịp ta được $1\cdot2\cdots j$, một số khác 0, còn nhiều nhịp hơn thì được 0. Vậy kết quả là $a_j$ nhân với số ấy, và hộp vẫn kêu.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hai đứa trẻ mệt nhoài vẫn tính được trong một đêm xem một mảnh giấy có phải là hỗn hợp của các mảnh khác không, vì mảnh thì ít mà số thì nguyên. Với một trăm mặt số và những con số đã làm tròn, việc ấy rất dễ hỏng. Sau nhiều nhịp, các mảnh của một cỗ máy lớn chỉ gần như cùng một hướng, và khi đó một sai số nhỏ cũng quyết định mảnh nào là mới, mảnh nào không.
+**Người đóng tàu đếm dao động.** Aleksei Krylov là kỹ sư hải quân người Nga. Năm 1898, ông được Viện Hoàng gia các kiến trúc sư hàng hải ở Anh trao huy chương vàng. Còn trong hải quân nước mình, ông từng bị khiển trách, vì trong một bài diễn văn ông kêu gọi mọi người cùng chống lại lối mòn của ngành đóng tàu. Năm 1931, ông công bố một bài báo về tần số của những dao động nhỏ. Cách quen thuộc là khai triển một định thức có chứa ẩn. Theo ông, khi có hơn năm biến thì không thể làm trực tiếp như vậy, nên phải dùng những phương pháp tránh khai triển cả định thức, và ông đưa ra một phương pháp. Đọc các mặt số sau từng nhịp của một cú đẩy cũng tránh được định thức.
 
-Còn chuyện lần nào mặt số cũng dừng đúng ở số nguyên thì là nhờ tấm biển. Tấm thẻ số 1 đã nói: mọi con số trên đó đều nguyên.
-
-## Trên bến tàu
-
-Oliver đeo găng mà rửa bát. Cậu bảo đây là lần đầu tiên cậu mừng vì có nước ấm.
-
-::: verse
-| Hai trăm vòng, đợi cô im,
-| đợi hoài đợi mãi, cô chìm được đâu.
-| Bảy nhịp cộng lại với nhau
-| là ra số không, từ đầu có xa.
-:::
-
-"Em chẳng thấy cô ấy cộng gì cả," Alice nói, tay vẫn lau đĩa. "*Mình* cộng đấy chứ. Cô ấy chỉ quay thôi."
-
-"Thơ mà," Oliver nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Hết mảnh này đến mảnh khác**
-
-Aleksei Krylov là nhà toán học, và năm 1908 ông làm chánh thanh tra đóng tàu chiến của nước Nga. Ông viết về chuyện tàu lắc ngang, lắc dọc, và dịch cuốn *Principia* của Newton sang tiếng Nga. Có lần, trong một cuộc họp lớn, ông kêu gọi các sĩ quan hải quân giúp ông "chống lại lối mòn trong nghề đóng tàu". Vì câu ấy ông bị khiển trách chính thức. Ông còn dẫn mấy người thợ từ dưới tàu lên thẳng một phiên họp của ủy ban cấp cao, để họ nói đỡ cho mình. Năm 1931 ông muốn biết máy móc rung thế nào. Với hơn năm bộ phận thì cách cũ dùng định thức là vô vọng. Vậy nên ông lấy một khởi đầu rồi cho nó chạy, ghi hết mảnh này đến mảnh khác.
-
-*Nguồn: "Aleksei Nikolaevich Krylov", MacTutor History of Mathematics Archive, Đại học St Andrews.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Thanh ghi ngắn nhất**
-
-Có người đưa cho bạn một dãy dài các số không và số một. Nếu mỗi ký hiệu mới là một hỗn hợp cố định của mấy ký hiệu ngay trước nó, thì cỗ máy ngắn nhất làm ra đúng dãy này là cỗ máy nào? Tháng 1 năm 1969, James Massey chỉ ra rằng người ta đã có sẵn câu trả lời mà không biết. Elwyn Berlekamp trước đó đã tìm ra một cách sửa từng bước các bức thư bị hỏng. Massey thấy cách ấy giải luôn bài toán tìm "thanh ghi dịch phản hồi tuyến tính ngắn nhất". Thế là người sửa thư và người đi tìm công thức ngắn nhất làm cùng một phép tính.
-
-*Nguồn: James L. Massey, "Shift-Register Synthesis and BCH Decoding", IEEE Transactions on Information Theory, tập IT-15, số 1, tháng 1 năm 1969, trang 122.*
-:::
-
-::: links
-**Truyện sau:** 5.4, *Không bao giờ quá tám*, ở đó Oliver chứng minh mọi chuyện trong một dòng, và tiếc cho cái dòng ấy.
-
-**Quay lại:** 1.5, *Bảy đường thẳng qua số không*, ở đó chỉ có số ba là ra được. Và 5.1, *Đem chia một công thức*, để nhớ phần dư phải ngắn hơn.
-
-**Bưu thiếp từ ga N7** (Giải tích hàm): *"Oliver thân mến, chúng tôi xếp các mảnh giấy ra sàn từ mùa xuân đến giờ, và mảnh nào cũng mới. Máy của chúng tôi có vô hạn mặt số. Nhờ cháu bảo giúp bao giờ thì được dừng. Edmund & Sons, chi nhánh Bất Tận."*
-
-**Trong Math3 Handbook:** A2, mục 5.3, định lý `thm:minp-minimal-polynomial`, bổ đề `lem:minp-killing`, mệnh đề `prop:minp-lcm`, thuật toán `alg:minp-krylov`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Aleksei Nikolaevich Krylov", MacTutor History of Mathematics Archive.*
