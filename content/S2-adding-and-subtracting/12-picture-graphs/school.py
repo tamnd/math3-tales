@@ -87,7 +87,7 @@ def key(s, x, y, lang, k=.62, size=22, frame=True):
     if frame:
         s.rect(x - 14, y - 28, 262, 56, '#fdf3d6', DARK, 2, r=8)
     s.add(animal('cat', x + 20, y, k))
-    s.text(x + 56, y + 8, '=', size=size + 4, bold=True)
+    s.text(x + 58, y + 8, dict(en='is', vi='là')[lang], size=size)
     s.add(kid(x + 92, y + 24, .62, 3), kid(x + 124, y + 24, .62, 8))
     s.text(x + 146, y + 8, dict(en='2 children', vi='2 bạn')[lang], at='start', size=size)
 
