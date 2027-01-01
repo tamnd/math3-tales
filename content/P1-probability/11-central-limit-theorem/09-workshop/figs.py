@@ -9,10 +9,10 @@ TEXT = {
                alone='each alone', two='in couples', left='the book', mixed='shuffled',
                titles=['A board with bent pins, and the bars of its thirteen boxes, crowded at box 0, with the hill as a dashed line', 'Paper strips hanging on two lines in the order of their lengths, with a smooth curve along the lower ends',
                        'Twenty horizontal nets under each other and the truth as a vertical line; the fourth net misses it', 'Two fields of 320 small squares; on the right the white squares stand in pairs', 'Two rows of twenty circles, full for a good day and empty for a bad day']),
-    'vi': dict(none='ở đây không có ô', hill='ngọn đồi', box='số của ô', board=('ở mỗi chiếc đinh:', 'trái 9/10, phải 1/10'), one='mỗi dải một xúc xắc', ten='mỗi dải mười xúc xắc', cm='cm', heads='số mặt ngửa', truth='sự thật: 12,5', miss='bắt trượt',
+    'vi': dict(none='ở đây không có ô', hill='ngọn đồi', box='số của ô', board=('ở mỗi chiếc đinh:', 'trái 9/10, phải 1/10'), one='mỗi dải một con xúc xắc', ten='mỗi dải mười con xúc xắc', cm='cm', heads='số mặt ngửa', truth='sự thật: 12,5', miss='bắt trượt',
                alone='từng người một', two='từng đôi', left='trong sổ', mixed='đã xáo',
-               titles=['Tấm bảng có đinh cong và các cột của mười ba chiếc ô, dồn về ô 0, cùng ngọn đồi vẽ bằng đường đứt nét', 'Những dải giấy treo trên hai sợi dây theo thứ tự độ dài, với một đường cong trơn dọc các đầu dưới',
-                       'Hai mươi tấm lưới nằm ngang xếp dưới nhau và sự thật là một đường dọc; tấm lưới thứ tư bắt trượt', 'Hai bãi 320 ô vuông nhỏ; ở bên phải các ô trắng đứng thành đôi', 'Hai hàng hai mươi vòng tròn, tô kín là ngày tốt và để trống là ngày xấu']),
+               titles=['Bàn đinh có đinh cong và các cột của mười ba chiếc ô, dồn về ô 0, cùng ngọn đồi vẽ bằng đường đứt nét', 'Những dải giấy treo trên hai sợi dây theo thứ tự độ dài, với một đường cong trơn dọc các đầu dưới',
+                       'Hai mươi tấm lưới nằm ngang xếp dưới nhau và sự thật là một đường dọc; tấm lưới thứ tư bắt trượt', 'Hai bãi 320 ô vuông nhỏ; ở bên phải các ô trắng đứng thành đôi', 'Hai hàng hai mươi vòng tròn, tô kín là ngày đắt hàng và để trống là ngày ế']),
 }
 
 
@@ -30,7 +30,7 @@ def bent(t, num):
     for row in range(12):
         for k in range(row + 1):
             x, y = 129 + 15 * (k - row / 2), 44 + 15.5 * row
-            s.path(f'M{x + 4} {y + 5}q-1 -7 -9 -8', stroke='#a8741a', width=3)
+            s.path(f'M{x - 4} {y + 5}q1 -7 9 -8', stroke='#a8741a', width=3)
     for k in range(14):
         s.line(31.5 + 15 * k, 236, 31.5 + 15 * k, 262, '#8f6d3f', 1.5)
     for k, words in enumerate(t['board']):

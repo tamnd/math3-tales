@@ -85,6 +85,9 @@ if __name__ == '__main__':
         assert error(n, p) <= .02 and all(error(k, p) > .02 for k in range(12, n)), p
         assert all(error(k, p) <= .02 for k in range(n, 900)), p
     assert 12 + 67 == ENOUGH[tenth]
+    # why the test asks for at least twelve rows: very small boards can pass by accident
+    assert round(error(1, tenth), 3) == .009 and all(error(n, tenth) > .02 for n in range(2, 79))
+    assert error(1, Fraction(1, 2)) > .02 and all(error(n, Fraction(1, 2)) <= .02 for n in range(2, 300))
     # the strips
     ways, all_ways = dice(DICE), 6 ** DICE
     assert all_ways == 60_466_176 and ways[60] == 1 and round(all_ways / 30 / 365.25, -2) == 5500
@@ -95,6 +98,7 @@ if __name__ == '__main__':
     assert round(least, 1) == 24.1 and round(most, 1) == 45.9
     cut = morning(DICE)
     assert (sum(x <= 29 for x in cut), sum(30 <= x <= 40 for x in cut), sum(x >= 41 for x in cut), cut[0], cut[-1]) == (5, 23, 2, 23, 45)
+    assert cut[9] == 32 and round(below(-.43), 3) == .334 and round(35 - .43 * 5.4, 1) == 32.7
     # the nets
     heads = cups()
     assert abs(HALF - 4.9) < 1e-12 and [k for k in range(26) if abs(k - 12.5) < HALF] == list(range(8, 18))
@@ -102,7 +106,7 @@ if __name__ == '__main__':
     good = sum(comb(COINS, k) for k in range(8, 18)) / 2 ** COINS
     assert round(good, 3) == .957 and round(1 / (1 - good)) == 23 and round(good ** NETS, 2) == .41
     # the puzzles
-    assert round(100 / 6, 1) == 16.7 and round(sqrt(500 / 36), 2) == 3.73
+    assert round(100 / 6, 1) == 16.7 and round(500 / 36, 1) == 13.9 and round(sqrt(500 / 36), 2) == 3.73
     hundred = dice(100)
     assert round(sqrt(3500 / 12), 2) == 17.08 and round(39.5 / 17.08, 2) == 2.31 and round(1 - below(2.31), 4) == .0104
     assert round(float(Fraction(sum(hundred[390:]), 6 ** 100)), 4) == .0103
