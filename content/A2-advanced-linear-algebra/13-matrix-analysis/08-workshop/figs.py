@@ -11,7 +11,7 @@ TEXT = {
     'en': dict(
         push='push', answer='answer', opening='opening {} mm', travel='{} mm', first='first stick', second='second stick, pushed', old='before the push',
         upper='upper two', lower='lower two', start='start', chance='chance', paper='on paper', window='in the machine',
-        titles=['Dunmirra, Alice, Oliver and the cat at a table with two crossed sticks of spaghetti, three cards, squared paper, a die and two coins',
+        titles=['Dunmirra, Alice, Oliver and the cat at a table with two crossed sticks of spaghetti, three cards, squared paper, a pencil, a ruler, six slips, beans, a die and two coins',
                 'On the left a circle of radius 1 with the push 0.6, 0.8. On the right the answer -2, 2',
                 'Two pairs of crossed sticks. With the opening 50 mm the crossing moves 4 mm, with the opening 10 mm it moves 20 mm',
                 'Six slips in a ring: ABC, BAC, BCA, CBA, CAB, ACB. Orange and blue lines take turns. A bean lies on ABC',
@@ -20,7 +20,7 @@ TEXT = {
     'vi': dict(
         push='cú đẩy', answer='câu trả lời', opening='độ mở {} mm', travel='{} mm', first='sợi thứ nhất', second='sợi thứ hai, sau khi đẩy', old='trước khi đẩy',
         upper='hai lá trên', lower='hai lá dưới', start='xuất phát', chance='xác suất', paper='trên giấy', window='trong máy',
-        titles=['Dunmirra, Alice, Oliver và con mèo bên một cái bàn có hai sợi mì bắt chéo, ba lá bài, giấy kẻ ô, một con xúc xắc và hai đồng xu',
+        titles=['Bà Dunmirra, Alice, Oliver và con mèo bên một cái bàn có hai sợi mì bắt chéo, ba lá bài, giấy kẻ ô, bút chì, thước, sáu mẩu giấy, đậu khô, một con xúc xắc và hai đồng xu',
                 'Bên trái là đường tròn bán kính 1 với cú đẩy 0,6; 0,8. Bên phải là câu trả lời -2; 2',
                 'Hai cặp sợi mì bắt chéo. Với độ mở 50 mm chỗ cắt chạy đi 4 mm, với độ mở 10 mm chỗ cắt chạy đi 20 mm',
                 'Sáu mẩu giấy xếp thành vòng: ABC, BAC, BCA, CBA, CAB, ACB. Đường màu cam và màu xanh xen kẽ nhau. Một hạt đậu nằm trên ABC',
@@ -43,16 +43,26 @@ def table(t, num):
         s.line(80 + 100 * k / 6, 216, 50 + 116 * k / 6, 268, PALE, 1)
     for k in range(1, 4):
         s.line(80 - 7.5 * k, 216 + 13 * k, 180 - 3.5 * k, 216 + 13 * k, PALE, 1)
-    for a, b in (((204, 250), (352, 226)), ((206, 228), (350, 262))):
+    s.line(92, 262, 150, 226, INK, 7)
+    s.line(92, 262, 150, 226, ORANGE, 4)
+    s.poly([(86, 266), (90, 259), (94, 265)], INK)
+    s.rect(196, 264, 160, 16, '#fff', INK, 1.5, 2)
+    for k in range(1, 16):
+        s.line(196 + 10 * k, 264, 196 + 10 * k, 272 if k % 5 == 0 else 269, INK, 1)
+    for k in range(6):
+        s.rect(376 + 23 * k, 264, 18, 14, '#fff', INK, 1.2, 1)
+    for x, y in ((540, 276), (556, 272), (572, 278), (588, 274), (604, 279), (620, 273), (564, 264)):
+        s.add(f'<ellipse cx="{x}" cy="{y}" rx="6" ry="4" fill="#f6ead0" stroke="{INK}" stroke-width="1.3"/>')
+    for a, b in (((204, 242), (352, 212)), ((206, 214), (350, 250))):
         s.line(*a, *b, INK, 6)
         s.line(*a, *b, '#fbe7a8', 3.5)
     for k, c in enumerate('ABC'):
-        s.rect(378 + 42 * k, 218, 34, 48, '#fff', INK, 1.5, 4)
-        s.text(395 + 42 * k, 248, c, size=18, bold=True)
-    s.rect(520, 236, 28, 28, '#fff', INK, 1.5, 5)
-    for x, y in ((527, 243), (541, 243), (534, 250), (527, 257), (541, 257)):
+        s.rect(378 + 42 * k, 206, 34, 48, '#fff', INK, 1.5, 4)
+        s.text(395 + 42 * k, 236, c, size=18, bold=True)
+    s.rect(520, 224, 28, 28, '#fff', INK, 1.5, 5)
+    for x, y in ((527, 231), (541, 231), (534, 238), (527, 245), (541, 245)):
         s.dot(x, y, INK, 2.4)
-    for x, y in ((574, 236), (600, 258)):
+    for x, y in ((574, 226), (604, 244)):
         s.add(f'<ellipse cx="{x}" cy="{y}" rx="13" ry="8" fill="#e8b93c" stroke="{INK}" stroke-width="1.5"/>')
     s.add(kit.cat(610, 192, .9))
     return s

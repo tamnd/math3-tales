@@ -6,7 +6,7 @@ from random import Random
 
 A = ((2, -4), (2, 1))
 SIZES = {'sum': lambda v: sum(map(abs, v)), 'length': lambda v: sqrt(sum(float(a) ** 2 for a in v)), 'largest': lambda v: max(map(abs, v))}
-TRIES = [('sum', (1, 0), (F(1, 2), F(-1, 2))), ('length', (F(3, 5), F(4, 5)), (F(3, 5), F(-4, 5))), ('largest', (1, 1), (0, 1))]
+TRIES = [('sum', (1, 0), (F(1, 2), F(-1, 2))), ('length', (F(3, 5), F(4, 5)), (F(4, 5), F(3, 5))), ('largest', (1, 1), (0, 1))]
 WORST = {'sum': (0, 1), 'length': (1 / sqrt(5), -2 / sqrt(5)), 'largest': (1, -1)}
 CEILING = {'sum': 5, 'length': sqrt(20), 'largest': 6}
 
@@ -110,7 +110,8 @@ if __name__ == '__main__':
     for r, a, b in TRIES:
         assert isclose(SIZES[r](a), 1) and isclose(SIZES[r](b), 1), r
     assert table[0] == [((2, 2), 4), ((3, F(1, 2)), F(7, 2))]
-    assert [t[0] for t in table[1]] == [(-2, 2), (F(22, 5), F(2, 5))] and [round(t[1], 2) for t in table[1]] == [2.83, 4.42]
+    assert [t[0] for t in table[1]] == [(-2, 2), (F(-4, 5), F(11, 5))] and [round(t[1], 2) for t in table[1]] == [2.83, 2.34]
+    assert all(s[1] <= 4 for row in table for s in row)  # the table does not give the guess away
     assert table[2] == [((-2, 3), 3), ((-4, 1), 4)]
     for r, v in WORST.items():
         assert isclose(SIZES[r](v), 1) and isclose(SIZES[r](act(A, v)), CEILING[r])
