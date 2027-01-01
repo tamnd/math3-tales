@@ -99,12 +99,12 @@ def draw(lang, t, num):
     s.save('05', lang, t['hands'])
 
     # 6: nobody sleeps any more
-    s = Sheet(700, 400)
-    inside(s, 250, '#a98e70', '#c4ab6c')
-    for x, y in ((LEFT, 112), (RIGHT, 112), (LEFT, 206), (RIGHT, 206)):
-        perch(s, x, x + 3 * 64, y)
-    spots = [(70, 108, 1), (262, 108, -1), (410, 108, 1), (500, 108, -1), (590, 108, 1), (118, 202, -1), (200, 202, 1), (436, 202, 1), (588, 202, -1)]
-    spots += [(50 + 85 * i, 306 + 9 * (i % 2), 1 if i % 3 else -1) for i in range(8)] + [(88 + 87 * i, 384 - 7 * (i % 2), -1 if i % 3 else 1) for i in range(7)]
+    s = Sheet(700, 484)
+    inside(s, 356, '#a98e70', '#c4ab6c')
+    for x, y in BARS:
+        perch(s, x, x + (EACH - 1) * 64, y)
+    spots = [(70, 108, 1), (236, 108, -1), (150, 208, 1), (80, 308, -1), (240, 308, 1), (420, 108, 1), (582, 108, -1), (480, 208, -1), (590, 208, 1), (520, 308, -1)]
+    spots += [(54 + 98 * i, 416 + 7 * (i % 2), 1 if i % 3 else -1) for i in range(7)] + [(58 + 97 * i, 474 - 6 * (i % 2), -1 if i % 3 else 1) for i in range(7)]
     assert len(spots) == PERCHES * EACH == 24
     for i, (x, y, look) in enumerate(spots):
         s.add(hen(x, y, .68, look, COLOURS[i % 6]))

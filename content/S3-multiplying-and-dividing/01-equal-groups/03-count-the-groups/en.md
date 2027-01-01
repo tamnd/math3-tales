@@ -25,9 +25,9 @@ Alice holds up her open hand. She looks at the first perch, folds down one finge
 
 ![What will Alice whisper next?](figs/03-en.svg)
 
-Oliver would like to be quicker. He begins to whisper at once, and his fingers come after. When his last finger goes down, he is at twenty-eight.
+Oliver would like to be quicker. He whispers his first number at once, and his fingers come after. When his sixth finger goes down, he is at twenty-eight.
 
-Alice has another number. Who is right? They may not even quarrel about it aloud.
+Alice has another number. Who is right? They would like to quarrel about it, but they have to do it in a whisper.
 
 "Show me how you began," whispers Alice.
 
@@ -37,7 +37,7 @@ Oliver looks at his open hand.
 
 "My first four had no finger," he whispers. "So it had no perch."
 
-For twenty-eight hens there must be a seventh perch. They look to the left. They look to the right. There is none.
+He has folded six fingers, but he has whispered seven numbers. For the seventh number there must be a seventh perch. They look to the left. They look to the right. There is none.
 
 *One finger, one perch.*
 
@@ -56,7 +56,7 @@ Six times four is twenty-four. Pim nods, and the straw in his hair nods too. The
 | four hens on each, all tucked in tight.
 | Fold a finger, whisper low,
 | four and four, and on you go.
-| When the sixth is folded, stop right there:
+| Six are folded. Stop right there:
 | there is no seventh anywhere.
 :::
 
@@ -74,12 +74,12 @@ Pim turns his lantern low.
 
 ## Now you
 
-Lay spoons and forks on a table, four side by side. That is one perch. Make as many perches as you like, but at least four. Somebody puts his head on his arms beside them. That is the hen, and she is asleep.
+Lay spoons on a table, four side by side. That is one perch. If you do not have enough spoons, forks are good too. Make as many perches as you like, but at least four. Somebody puts his head on his arms beside them. That is the hen, and she is asleep.
 
 ![How many fingers do you fold here?](figs/07-en.svg)
 
 1. Look at a perch, fold down a finger and whisper the number. Go on to the next perch.
-2. When each perch has its finger, stop. The last whisper tells how many spoons and forks there are.
+2. When each perch has its finger, stop. The last whisper tells how many spoons there are.
 3. If the hen wakes up, you were too loud. Then you are the hen, and somebody else whispers.
 
 After that, lay down one perch more. Do you have to begin again? Say the new number before you count.
@@ -93,7 +93,7 @@ The number at the end is called the **product**. The product of 6 and 4 is 24: 6
 ## Think about it
 
 1. Three carts stand in the yard, and each has 4 wheels. Whisper the wheels. How many fingers do you fold, and what is the last number?
-2. Alice has folded four fingers and whispered 16. Then another perch with 4 hens is found behind the door. Must she begin again? How do you know?
+2. Alice has folded four fingers and whispered 16. Then another perch with 4 hens is found behind the straw. Must she begin again? How do you know?
 3. Tonight one hen is at her aunt's. So there are only 3 hens on the last of the six perches. Can you still use the whisper in fours?
 
 ::: {.answers}
@@ -110,6 +110,6 @@ The number at the end is called the **product**. The product of 6 and 4 is 24: 6
 
 ## History notes
 
-**Sums without one digit.** In Baghdad, about a thousand years ago, lived the mathematician Abu'l-Wafa. He knew the digits from India very well. But the traders of his time counted in another way, on the fingers and in the head. So he wrote a book for them in which there is not a single digit. All the numbers stand in it as words, as they do when somebody whispers them.
+**Sums without one digit.** In Baghdad, about a thousand years ago, lived the mathematician Abu'l-Wafa. He knew the digits from India very well. But the traders of his time counted in another way, on the fingers and in the head. So he wrote a book for them in which there is not a single digit. All the numbers stand in it as words.
 
 *Source: MacTutor History of Mathematics, University of St Andrews, "Abu'l-Wafa" and "Arabic mathematics: forgotten brilliance?", opened on 1 January 2027.*
