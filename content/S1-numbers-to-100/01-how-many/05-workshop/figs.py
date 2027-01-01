@@ -1,11 +1,11 @@
-"""Pictures of the workshop of S1 Chapter 1: the ring of boats, the game with the gate, the crown and five puzzles.
+"""Pictures of the workshop of S1 Chapter 1: the potato, the ring of boats, the game with the gate, the crown, five puzzles and the ferry.
 
 RING has the boats in the order of the play. TABLE has the last boat for each first boat and each direction, as the text prints it.
 """
 from math import cos, pi, sin
 
 import kit
-from landing import BOATS, CREAM, DARK, GOLD, INK, RUST, boat, crate, crown, duck, emblem, foam, tally, waves
+from landing import BOATS, CREAM, DARK, GOLD, INK, RUST, boat, crate, crown, duck, emblem, ferry, foam, tally, waves
 from sheet import Sheet, both
 
 RING = list(BOATS)                                                                 # the way of the arrow
@@ -50,11 +50,12 @@ def bubble(s, x, y, word, size=22):
     s.text(x, y + 6, word, size=size, bold=True)
 
 
-def tail(x, y, k=1.0):
-    """A duck that dives: only its tail and its feet stand out of the water."""
-    return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"><path d="M9 -30 L13 -46 M-5 -34 L-6 -50" stroke="#e58a2e" stroke-width="4"/>'
-            '<path d="M13 -46 l11 -3 l-5 -7 l-9 4 Z M-6 -50 l10 -5 l-7 -6 l-8 5 Z" fill="#e58a2e"/><path d="M-26 0 C-26 -22 -14 -38 -2 -58 C4 -40 24 -24 24 0 Z" fill="#f6e7b0"/><path d="M-6 -44 L-2 -58 L3 -44" fill="none"/></g>'
-            f'<path d="M{x - 38} {y} q10 -7 19 0 t19 0 t19 0 t19 0" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/>')
+def tail(x, y, k=1.0, look=1):
+    """A duck that dives: its round back part, its curly tail and its two feet stand out of the water."""
+    foot = lambda a, b, turn: f'<g transform="translate({a} {b}) rotate({turn})"><path d="M0 0 V-17" stroke="{INK}" stroke-width="7.500"/><path d="M0 -15 L-11 -28 L-3.500 -26 L0 -33 L4.500 -26 L12 -27 Z" fill="#e58a2e"/><path d="M0 1 V-16" stroke="#e58a2e" stroke-width="4.500"/></g>'
+    return (f'<g transform="translate({x} {y}) scale({k * look} {k})" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">{foot(-19, -27, -24)}{foot(-2, -36, -6)}'
+            '<path d="M-31 2 C-37 -22 -19 -40 2 -39 C13 -39 20 -43 20 -53 C34 -48 38 -36 32 -24 C37 -14 35 -4 31 2 Z" fill="#f6e7b0"/><path d="M17 -25 C23 -28 27 -33 28 -39 M-17 -10 Q-10 -20 1 -18" fill="none"/></g>'
+            f'<path d="M{x - 44} {y + 1} q11 -7 22 0 t22 0 t22 0 t22 0" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/>')
 
 
 def things(kind, x, y):
@@ -74,16 +75,37 @@ def things(kind, x, y):
 
 
 TEXT = {
-    'en': dict(words='one two three four five six seven'.split(), here='here', there='there', ring='Six boats lie in a ring round a red buoy, and an arrow shows one way round', game='Two towels with things on them. Two things are on the way from one towel to the other, and there is one word over them',
+    'en': dict(words='one two three four five six seven'.split(), here='this side', there='that side', nine='one two three four five six seven eight nine'.split(), potato='Oliver holds a potato over a basket, and nine words are in the air. An arrow goes back into the basket, and the pot is empty', ferry='The ferry from above, with two long benches and nobody on them', ring='Six boats lie in a ring round a red buoy, and an arrow shows one way round', game='Two towels with things on them. Two things are on the way from one towel to the other, and there is one word over them',
                crown='A strip of yellow paper with points and a name, and beside it the cat, who wears it as a crown', crates='A row of crates and some words. Dotted lines lead from the words to crates',
-               tallies='Three boards with chalk strokes: one has a sun, one a moon and one a star', skip='Six boats in a row. The dotted jumps go over the white one', ducks='Ducks on the water. Of some one sees the head, and of some only the tail', cushions='Cushions in a ring, each with a sign, and an arrow that begins at the heart'),
-    'vi': dict(words='một hai ba bốn năm sáu bảy'.split(), here='bên này', there='bên kia', ring='Sáu chiếc thuyền xếp vòng tròn quanh một chiếc phao đỏ, mũi tên chỉ một chiều đi', game='Hai chiếc khăn có đồ vật ở trên. Hai món đang trên đường sang khăn bên kia, phía trên chỉ có một số',
+               tallies='Three boards with chalk strokes: one has a sun, one a moon and one a star', skip='Six boats in a row. The dotted jumps go over the white one', ducks='Ducks on the water. Of some one sees the head, and of some only the tail and the feet', cushions='Cushions in a ring, each with a sign, and an arrow that begins at the heart'),
+    'vi': dict(words='một hai ba bốn năm sáu bảy'.split(), here='bên này', there='bên kia', nine='một hai ba bốn năm sáu bảy tám chín'.split(), potato='Oliver cầm một củ khoai tây trên miệng giỏ, phía trên có chín số đếm. Mũi tên chỉ trở lại vào giỏ, còn cái nồi thì rỗng', ferry='Chiếc phà nhìn từ trên xuống, có hai chiếc ghế dài chưa ai ngồi', ring='Sáu chiếc thuyền xếp vòng tròn quanh một chiếc phao đỏ, mũi tên chỉ một chiều đi', game='Hai chiếc khăn có đồ vật ở trên. Hai món đang trên đường sang khăn bên kia, phía trên chỉ có một số',
                crown='Một dải giấy vàng cắt nhọn có ghi tên, bên cạnh là chú mèo đội dải giấy ấy làm vương miện', crates='Một dãy thùng gỗ và mấy số đếm. Đường chấm nối từ số đến thùng',
-               tallies='Ba tấm bảng có vạch phấn: bảng mặt trời, bảng mặt trăng và bảng ngôi sao', skip='Sáu chiếc thuyền xếp hàng. Các bước nhảy vượt qua thuyền trắng', ducks='Đàn vịt trên mặt nước. Có con thấy đầu, có con chỉ thấy đuôi', cushions='Những chiếc đệm xếp vòng tròn, mỗi chiếc có một hình, mũi tên bắt đầu từ hình trái tim'),
+               tallies='Ba tấm bảng có vạch phấn: bảng mặt trời, bảng mặt trăng và bảng ngôi sao', skip='Sáu chiếc thuyền xếp hàng. Các bước nhảy vượt qua thuyền trắng', ducks='Đàn vịt trên mặt nước. Có con thấy đầu, có con chỉ thấy đuôi và hai chân', cushions='Những chiếc đệm xếp vòng tròn, mỗi chiếc có một hình, mũi tên bắt đầu từ hình trái tim'),
 }
 
 
 def draw(lang, t, num):
+    s = Sheet(700, 390)
+    s.rect(0, 0, 700, 390, '#f6efe0')
+    s.rect(0, 322, 700, 68, '#d9c19a')
+    wide = [18 + 11 * len(w) for w in t['nine']]
+    assert len(wide) == 9
+    gap = (676 - sum(wide)) / 8
+    for i, w in enumerate(wide):
+        x = 12 + sum(wide[:i]) + gap * i
+        s.rect(x, 20, w, 34, '#fff', INK, 2, r=17)
+        s.text(x + w / 2, 43, t['nine'][i], size=19, bold=True)
+    s.add(f'<ellipse cx="170" cy="268" rx="104" ry="20" fill="#5a4632" stroke="{INK}" stroke-width="3"/>')
+    s.add(kit.person('oliver', 372, 372, 2.1, -1, 22))
+    s.add(f'<path d="M66 268 C72 312 84 346 100 364 H240 C256 346 268 312 274 268 A104 20 0 0 1 66 268 Z" fill="#d8a95c" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>')
+    for y, a, b in ((306, 80, 260), (328, 88, 252), (348, 98, 242)):
+        s.path(f'M{a} {y - 8} Q170 {y + 12} {b} {y - 8}', stroke=DARK, width=3, opacity=0, extra='stroke-dasharray="13 7"')
+    s.add(f'<g transform="translate(266 180) rotate(-12) scale(1.500)">{things("potato", 0, 0)}</g>')
+    s.path('M214 158 C150 130 112 168 116 226', stroke=RUST, width=6, opacity=0, extra='stroke-linecap="round"')
+    s.poly([(117, 250), (102, 222), (130, 221)], fill=RUST, stroke=RUST, width=1)
+    s.add(f'<path d="M500 282 h-22 v20 h22 M652 282 h22 v20 h-22" fill="none" stroke="{INK}" stroke-width="5" stroke-linejoin="round"/><path d="M500 258 V356 Q502 368 516 368 H636 Q650 368 652 356 V258 Z" fill="#3f78b5" stroke="{INK}" stroke-width="3"/><ellipse cx="576" cy="258" rx="76" ry="16" fill="#2c3f52" stroke="{INK}" stroke-width="3"/>')
+    s.save('01', lang, t['potato'])
+
     s = Sheet(640, 470)
     s.rect(0, 0, 640, 470, '#9dcbd8')
     waves(s, ((60, 60), (470, 70), (210, 250), (400, 300), (30, 440), (560, 440), (210, 60)))
@@ -92,7 +114,7 @@ def draw(lang, t, num):
     s.add(f'<path d="M293 290 Q320 300 347 290 L338 262 H302 Z" fill="#cf4a3c" stroke="{INK}" stroke-width="2"/><path d="M320 262 V238" stroke="{INK}" stroke-width="4"/><circle cx="320" cy="234" r="7" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>')
     s.path('M265 218 Q320 176 378 214', stroke=RUST, width=6, opacity=0, extra='stroke-linecap="round"')
     s.poly([(394, 228), (367, 222), (383, 203)], fill=RUST, stroke=RUST, width=1)
-    s.save('01', lang, t['ring'])
+    s.save('02', lang, t['ring'])
 
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#f3e6cf')
@@ -109,7 +131,7 @@ def draw(lang, t, num):
     bubble(s, 352, 118, t['words'][GAME['there']], 26)
     dotted(s, 'M285 268 Q352 298 408 272')
     s.poly([(424, 262), (400, 262), (408, 280)], fill=RUST, stroke=RUST, width=1)
-    s.save('02', lang, t['game'])
+    s.save('03', lang, t['game'])
 
     s = Sheet(700, 300)
     s.rect(0, 0, 700, 300, '#faf3e3')
@@ -118,7 +140,7 @@ def draw(lang, t, num):
     s.add(f'<path d="M376 158 V220" stroke="{DARK}" stroke-width="2.400" stroke-dasharray="7 6"/>')
     s.text(205, 209, 'Euclid', size=38, bold=True)
     s.add(kit.cat(560, 276, 2.5, '#26241f', -1), crown(551, 151, 2.1))
-    s.save('03', lang, t['crown'])
+    s.save('04', lang, t['crown'])
 
     s = Sheet(700, 250)
     s.rect(0, 0, 700, 250, '#f6efe0')
@@ -131,7 +153,7 @@ def draw(lang, t, num):
         x, x2 = 120 + 115 * i, 71 + 92 * c
         dotted(s, f'M{x} 66 L{x2} 138')
         bubble(s, x, 46, t['words'][i], 24)
-    s.save('04', lang, t['crates'])
+    s.save('05', lang, t['crates'])
 
     s = Sheet(700, 240)
     s.rect(0, 0, 700, 240, '#f6efe0')
@@ -143,7 +165,7 @@ def draw(lang, t, num):
         s.add(tally(x + 104 - wide / 2, 42, n, k))
         face = {'sun': f'<g transform="scale(1.700)">{emblem("yellow")}</g>', 'moon': '<path d="M5 -20 A20 20 0 1 0 16 13 A16 16 0 0 1 5 -20 Z" fill="#dfe7ea"/>', 'star': f'<g transform="scale(1.500)">{mark("star")}</g>'}[sign]
         s.add(f'<g transform="translate({x + 104} 164)">{face}</g>')
-    s.save('05', lang, t['tallies'])
+    s.save('06', lang, t['tallies'])
 
     s = Sheet(700, 240)
     s.rect(0, 0, 700, 240, '#9dcbd8')
@@ -157,7 +179,7 @@ def draw(lang, t, num):
     for name in ROW:
         s.dot(at[name][0], 97, CREAM, 8)
         s.dot(at[name][0], 97, RUST, 5.5)
-    s.save('06', lang, t['skip'])
+    s.save('07', lang, t['skip'])
 
     s = Sheet(700, 290)
     s.rect(0, 0, 700, 290, '#9dcbd8')
@@ -165,8 +187,8 @@ def draw(lang, t, num):
     assert sum(k == 'head' for k, *_ in spots) == HEADS and sum(k == 'tail' for k, *_ in spots) == TAILS
     waves(s, ((20, 40), (300, 36), (640, 50), (30, 180), (500, 170), (240, 180)))
     for kind, x, y in spots:
-        s.add(tail(x, y, 1.15) if kind == 'tail' else duck(x, y, 1.15, 1 if x < 300 else -1) + f'<path d="M{x - 42} {y} q10 -7 21 0 t21 0 t21 0 t21 0" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/>')
-    s.save('07', lang, t['ducks'])
+        s.add(tail(x, y, 1.15, 1 if x < 300 else -1) if kind == 'tail' else duck(x, y, 1.15, 1 if x < 300 else -1) + f'<path d="M{x - 42} {y} q10 -7 21 0 t21 0 t21 0 t21 0" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round"/>')
+    s.save('08', lang, t['ducks'])
 
     s = Sheet(700, 400)
     s.rect(0, 0, 700, 400, '#e9dcc3')
@@ -177,7 +199,13 @@ def draw(lang, t, num):
     s.path('M350 122 Q440 124 488 170', stroke=RUST, width=6, opacity=0, extra='stroke-linecap="round"')
     s.poly([(502, 188), (476, 176), (495, 160)], fill=RUST, stroke=RUST, width=1)
     s.add(kit.person('alice', 350, 268, 1.05, 1, 20))
-    s.save('08', lang, t['cushions'])
+    s.save('09', lang, t['cushions'])
+
+    s = Sheet(700, 290)
+    s.rect(0, 0, 700, 290, '#9dcbd8')
+    waves(s, ((20, 50), (590, 40), (30, 250), (600, 262)))
+    ferry(s, 126, 30, 1.35)
+    s.save('10', lang, t['ferry'])
 
 
 both(draw, TEXT)
