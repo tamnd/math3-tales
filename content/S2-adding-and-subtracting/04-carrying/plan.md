@@ -21,16 +21,16 @@ The mistakes go round: Alice in 4.1, Magnus in 4.2, Oliver in 4.3, Alice in 4.4.
 ## 4.3 Magnus Lends His Belt / Magnus cho mượn thắt lưng
 
 - First sight: three bundles have no groove, and the box of the blue bands is empty. Numbers: 254 + 172 = 426. The mistake gives 326.
-- Question: what is long and blue? The hand lays ten bundles side by side and ties them once more.
+- Question: what is long and blue? The hand lays ten bundles side by side and ties them once more. At the end new blue bands come, and Magnus gets his belt back.
 - Sentence: The same game, one tray to the left. / Vẫn trò ấy, dịch sang trái một khay.
-- Pictures: 1 which tray will be too small; 2 what Magnus still holds; 3 the empty box and the belt; 4 ten bundles in the belt and two beside it; 5 read the trays; 6 how many now; 7 the hundred at home.
+- Pictures: 1 which tray will be too small; 2 what Magnus still holds; 3 the empty box, and Magnus with his belt and his trousers; 4 ten bundles in the belt, two beside it, and the trousers slip; 5 read the trays; 6 how many now; 7 the hundred at home.
 
 ## 4.4 Nowhere to Put It Down / Bê mà không biết đặt đâu
 
-- First sight: only two trays are on the table, and Magnus walks round it with a hundred. Numbers: 85 + 47 = 132, then 365 + 35 = 400. The mistakes give 32 and 122.
+- First sight: only two trays are on the table, and Magnus walks round it with a hundred. Numbers: 85 + 47 = 132, and 365 + 35 = 400 under "Think about it". The mistakes give 32 and 122.
 - Question: where is the place of the big bundle? The hand finds the bundle on the edge, ties two times, and brings a new tray.
 - Sentence: Look on the edge before you count. / Ngó mép khay rồi hãy đếm.
-- Pictures: 1 will two trays do; 2 how many bundles, with the one on the edge; 3 where can he put it; 4 the third tray is there; 5 has everything a place; 6 which trays are empty; 7 three plates at home.
+- Pictures: 1 will two trays do; 2 how many bundles, with the one on the edge; 3 where can he put it; 4 the third tray is there; 5 two plates at home and a missing third one; 6 for "Think about it", nine bundles and one on the edge.
 
 ## 4.5 Workshop
 
