@@ -3,7 +3,7 @@
 A number is a whole number, and trays() splits it into what lies in the blue, the red and the plain tray. The asserts compare the walk with the words of the tale.
 """
 import kit
-from lane import DARK, GOLD, RUST, TINT, TRAY, bundle, hanno, jump, rod, table, wall, willow
+from lane import DARK, GOLD, RUST, bundle, hanno, jump, rod, table, wall, willow
 from sheet import Sheet, both
 
 
@@ -33,13 +33,12 @@ def thistle(x, y):
             '<path d="M-12 -58 L-15 -82 L-7 -72 L0 -86 L7 -72 L15 -82 L12 -58 Z" fill="#a667a8"/><ellipse cy="-52" rx="13" ry="12" fill="#6f9d49"/></g>')
 
 
-def behind_the_wall(s, y, first, x, unit, nose=None, numbers=(), step=False, k=2.2, tufts=(), behind=''):
-    """The lane behind the low wall with the white line at y. nose: the number at which the nose of Hanno is. behind: what is farther away than Hanno."""
+def behind_the_wall(s, y, first, x, unit, nose=None, numbers=(), step=False, k=2.2, tufts=(), behind='', tree=297):
+    """The lane behind the low wall with the white line at y. nose: the number at which the nose of Hanno is. behind: what is farther away than Hanno. tree: the number at which the willow stands."""
     s.rect(0, 0, s.w, y, '#dff0f4')
     s.path(f'M0 {y - 120} Q{s.w * .3} {y - 160} {s.w * .6} {y - 125} T{s.w} {y - 132} V{y} H0 Z', fill='#c6d9c0')
-    s.add(willow(s.w * .9, y - 44, 1.0))
     at = lambda n: x + (n - first) * unit                                        # noqa: E731
-    s.add(behind)
+    s.add(willow(at(tree), y - 44, 1.0), behind)
     if nose is not None:
         s.add(hanno(at(nose) - NOSE[0] * k, y - 46 + NOSE[1] * k, k, 1, step, grass=not step))
     for n in tufts:
@@ -57,27 +56,27 @@ def boards(s, top, bottom):
     s.rect(14, top, s.w - 28, bottom - top, '#c69a68', DARK, 3, r=8)
 
 
-def card(s, x, y, word, tray, w=74, h=96):
-    s.rect(x, y, w, h, TINT[tray], TRAY[tray][1], 3, r=7)
+def card(s, x, y, word, w=74, h=96):
+    s.rect(x, y, w, h, '#fffdf7', DARK, 2.5, r=7)
     s.text(x + w / 2, y + h * .72, word, size=62, bold=True)
 
 
 TEXT = {
-    'en': dict(nose='Hanno the donkey eats grass on top of a wall with a white line, and his nose points at the sixth thin mark after 240', one='Two big bundles, four red bundles and six loose rods lie in the trays with the digits 2, 4 and 6, and a red bundle comes',
-               hops='Five equal hops on the white line lead from 246 over 256, 266, 276 and 286 to 296', full='Two big bundles, nine red bundles and six loose rods lie in the trays, and one more red bundle comes',
-               tied='Three big bundles and six loose rods lie in the trays, and the red tray is empty', run='One long hop leads from 306 to 406, where the nose of Hanno is now, beside a thistle',
-               cat='Euclid the cat sits beside the trays with four big bundles and five loose rods, and one rod has rolled away', home='The cards 3 and 7 lie side by side, and six more cards with the digits 4 to 9 lie beside them'),
-    'vi': dict(nose='Chú lừa Hanno ăn cỏ trên bờ tường có vạch sơn trắng, mũi chỉ vào vạch nhỏ thứ sáu sau số 240', one='Trong khay có hai bó to, bốn bó đỏ, sáu que lẻ, dưới khay là các chữ số 2, 4, 6, và một bó đỏ nữa đang tới',
-               hops='Năm bước nhảy bằng nhau trên vạch sơn trắng đi từ 246 qua 256, 266, 276, 286 tới 296', full='Trong khay có hai bó to, chín bó đỏ, sáu que lẻ, và một bó đỏ nữa đang tới',
-               tied='Trong khay có ba bó to và sáu que lẻ, khay đỏ trống', run='Một bước nhảy dài đi từ 306 tới 406, mũi Hanno bây giờ ở đó, ngay cạnh một cây kế',
-               cat='Mèo Euclid ngồi cạnh ba cái khay có bốn bó to và năm que lẻ, một que đã lăn ra ngoài', home='Hai tấm thẻ 3 và 7 nằm cạnh nhau, bên cạnh là sáu tấm thẻ mang chữ số từ 4 đến 9'),
+    'en': dict(nose='Hanno the donkey eats grass on top of a wall with a white line, and his nose points at the sixth tiny tick after 240', one='Two big bundles, four red bundles and six loose rods lie in the trays with the digits 2, 4 and 6, and a red bundle comes',
+               hops='Five equal hops on the white line lead from 246 over 256, 266, 276 and 286 to 296, where Hanno eats grass', full='Two big bundles, nine red bundles and six loose rods lie in the trays, and one more red bundle comes',
+               tied='Three big bundles and six loose rods lie in the trays, and the red tray is empty', run='One long hop leads from 306 to 406, where the nose of Hanno is now, beside a thistle', more='Four big bundles and six loose rods lie in the trays with the digits 4, 0 and 6, and the red tray is empty',
+               cat='Euclid the cat sits beside the trays with four big bundles and five loose rods, and one rod has rolled away', home='The cards 3 and 7 lie side by side, and eight more cards with the digits 4 to 9, 1 and 0 lie beside them'),
+    'vi': dict(nose='Chú lừa Hanno ăn cỏ trên bờ tường có đường sơn trắng, mũi chỉ vào vạch bé tí thứ sáu sau số 240', one='Trong khay có hai bó to, bốn bó đỏ, sáu que lẻ, dưới khay là các chữ số 2, 4, 6, và một bó đỏ nữa đang tới',
+               hops='Năm bước nhảy bằng nhau trên đường sơn trắng đi từ 246 qua 256, 266, 276, 286 tới 296, Hanno đang gặm cỏ ở đó', full='Trong khay có hai bó to, chín bó đỏ, sáu que lẻ, và một bó đỏ nữa đang tới',
+               tied='Trong khay có ba bó to và sáu que lẻ, khay đỏ trống', run='Một bước nhảy dài đi từ 306 tới 406, mũi Hanno bây giờ ở đó, ngay cạnh một cây kế', more='Trong khay có bốn bó to và sáu que lẻ, khay đỏ trống, dưới khay là các chữ số 4, 0, 6',
+               cat='Mèo Euclid ngồi cạnh ba cái khay có bốn bó to và năm que lẻ, một que đã lăn ra ngoài', home='Hai tấm thẻ 3 và 7 nằm cạnh nhau, bên cạnh là tám tấm thẻ mang các chữ số từ 4 đến 9, 1 và 0'),
 }
 
 
 def draw(lang, t, num):
     # 1: the nose is at a number
     s = Sheet(700, 400)
-    behind_the_wall(s, 300, 200, 36, 6.2, 246, range(200, 301, 10), tufts=(256, 266, 276, 286, 296))
+    behind_the_wall(s, 300, 200, 36, 6.2, 246, range(200, 301, 10), tufts=(246, 256, 266, 276, 286, 296))
     s.save('01', lang, t['nose'])
 
     # 2: one red bundle comes
@@ -90,10 +89,10 @@ def draw(lang, t, num):
     s.save('02', lang, t['one'])
 
     # 3: five steps of ten
-    s = Sheet(700, 300)
-    at = behind_the_wall(s, 200, 240, 30, 9.6, None, WALK[:6], tufts=())
+    s = Sheet(700, 350)
+    at = behind_the_wall(s, 250, 240, 30, 9.6, WALK[5], WALK[:6], k=1.5, tufts=(306,))
     for a, b in zip(WALK, WALK[1:6], strict=False):
-        jump(s, at(a), at(b), 190, 44, '#c2410c')
+        jump(s, at(a), at(b), 240, 44, '#c2410c')
     s.save('03', lang, t['hops'])
 
     # 4: a tenth red bundle
@@ -118,23 +117,29 @@ def draw(lang, t, num):
     s.add(thistle(b + 32, 290))
     s.save('06', lang, t['run'])
 
-    # 7: the six is awake
+    # 7: only the blue tray has changed
+    s = Sheet(700, 400)
+    boards(s, 20, 386)
+    table(s, 37, 36, .9, *trays(RUN[1]), digits=True, top=False)
+    s.save('07', lang, t['more'])
+
+    # 8: the six is awake
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#ecdcb4')
     s.rect(14, 24, 590, 286, '#c69a68', DARK, 3, r=8)
     table(s, 30, 38, .8, *trays(WOKEN), top=False)
     s.add(rod(560, 342, .6, 96), kit.cat(640, 270, 1.5, '#26241f', -1))
     s.add(f'<path d="M596 250 Q612 330 574 334" fill="none" stroke="{RUST}" stroke-width="4" stroke-dasharray="1 8" stroke-linecap="round"/>')
-    s.save('07', lang, t['cat'])
+    s.save('08', lang, t['cat'])
 
-    # 8: cards at home
+    # 9: cards at home
     s = Sheet(700, 240)
     s.rect(0, 0, 700, 240, '#e9d3ac')
-    card(s, 60, 70, '3', 'red')
-    card(s, 140, 70, '7', 'plain')
-    for i, word in enumerate('456789'):
-        card(s, 300 + 62 * i, 52 + 34 * (i % 2), word, 'red')
-    s.save('08', lang, t['home'])
+    card(s, 50, 60, '3')
+    card(s, 132, 60, '7')
+    for i, word in enumerate('45678910'):
+        card(s, 290 + 96 * (i % 4), 16 + 108 * (i // 4), word)
+    s.save('09', lang, t['home'])
 
 
 both(draw, TEXT)
