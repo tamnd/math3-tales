@@ -104,7 +104,7 @@ Vòng quay mới cần bao nhiêu bánh cho một trăm khách? Trung bình và 
 | 131 bánh cho 100 khách | 0,024 | 0,017 | 0,021 |
 | 462 bánh cho 400 khách | 0,024 | 0,020 | 0,022 |
 
-(Hai vòng quay thì do một chương trình cộng lại. Còn ngọn đồi thì tính từ xa hơn nửa bậc, từ 131,5 và 462,5, như với những tấm ván của truyện 11.3.) Một vòng quay nằm cao hơn ngọn đồi, vòng kia nằm thấp hơn, vì hai phần xiên trái dấu nhau. Khách đông lên thì cả hai xích lại gần. Định lý có ích chính ở chỗ này: với một đống thật lớn, chỉ cần biết hai con số của phân phối là trung bình và phương sai.
+(Hai vòng quay thì do một chương trình cộng lại. Còn ngọn đồi thì tính từ xa hơn nửa bước, từ 131,5 và 462,5, như với những tấm ván của truyện 11.3.) Một vòng quay nằm cao hơn ngọn đồi, vòng kia nằm thấp hơn, vì hai phần xiên trái dấu nhau. Khách đông lên thì cả hai xích lại gần. Định lý có ích chính ở chỗ này: với một đống thật lớn, chỉ cần biết hai con số của phân phối là trung bình và phương sai.
 
 ![Hình 5. Hai vòng quay, mỗi vòng kèm phân phối của một lượt quay, và ở dưới là phân phối của một trăm lượt quay. Trung bình và phương sai bằng nhau, nên chung một ngọn đồi.](figs/05-vi.svg)
 

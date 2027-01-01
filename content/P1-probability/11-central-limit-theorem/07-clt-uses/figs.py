@@ -7,13 +7,13 @@ from sums import GUESTS, clerks, order
 
 TEXT = {
     'en': dict(cups='Cups', buns='Honey buns', number='Number:', wrong='cut at 60', right='cut at 59.5', asks='guests who want tea', true='true mean', ours='our mean', arm='0.29', one='true mean 1', clerk='clerk', guests='guests: 150', us='our mean: 1500', both='together: 1507.5',
-               asked='guests asked', oliver='24 247', order='order', queue='queue: 400 guests', gate='gate: 100 guests', mean='buns for one guest', baker='BUNS',
-               road=[('Half a cup', 'cut at 59.5'), ('A hundred guests', 'mean 2.4'), ('Standard error', '0.15'), ('Fifty nets', '95% for the method'), ('A long side', 'our ignorance'), ('26 480 buns', 'and no queue')],
+               asked='guests asked', oliver='24 247', order='order', queue='queue: 400 answers', gate='gate: 100 answers', mean='buns for one guest', baker='BUNS',
+               road=[('Half a cup', 'cut at 59.5'), ('A hundred guests', 'mean 2.4'), ('Standard error', '0.15'), ('Fifty nets', '95% for the method'), ('A long side', 'our mean is wrong'), ('26 480 buns', 'ask at the gate')],
                titles=['The market master between two order forms, with Alice and Oliver', 'Boxes from 56 to 68 cups with the hill, cut at 60 and at 59.5', 'A hill around the true mean and an interval of the same half length around our mean',
                        'Fifty intervals around the true mean 1, three of them miss it', 'A flat right-angled triangle with the sides 1500, 150 and 1507.5', 'The order falls from 26 480 towards 24 247 when more guests are asked', 'Two intervals on one axis: around 2.4 and around 4.1', 'The road of this tale']),
     'vi': dict(cups='Cốc', buns='Bánh mật ong', number='Số lượng:', wrong='cắt ở 60', right='cắt ở 59,5', asks='số khách muốn uống trà', true='trung bình thật', ours='trung bình của ta', arm='0,29', one='trung bình thật 1', clerk='thư ký', guests='khách: 150', us='trung bình của ta: 1500', both='gộp lại: 1507,5',
-               asked='số khách được hỏi', oliver='24 247', order='đơn hàng', queue='chỗ xếp hàng: 400 khách', gate='cổng chợ: 100 khách', mean='số bánh của một khách', baker='BÁNH',
-               road=[('Nửa chiếc cốc', 'cắt ở 59,5'), ('Một trăm khách', 'trung bình 2,4'), ('Sai số chuẩn', '0,15'), ('Năm mươi tấm lưới', '95% cho phương pháp'), ('Một cạnh dài', 'chỗ ta không biết'), ('26 480 chiếc bánh', 'và không xếp hàng')],
+               asked='số khách được hỏi', oliver='24 247', order='đơn hàng', queue='chỗ xếp hàng: 400 câu trả lời', gate='cổng chợ: 100 câu trả lời', mean='số bánh của một khách', baker='BÁNH',
+               road=[('Nửa chiếc cốc', 'cắt ở 59,5'), ('Một trăm khách', 'trung bình 2,4'), ('Sai số chuẩn', '0,15'), ('Năm mươi tấm lưới', '95% là của phương pháp'), ('Một cạnh dài', 'trung bình của ta sai'), ('26 480 chiếc bánh', 'đừng hỏi chỗ xếp hàng')],
                titles=['Ông quản chợ giữa hai tờ đơn, cùng Alice và Oliver', 'Các cột từ 56 đến 68 cốc với ngọn đồi, cắt ở 60 và ở 59,5', 'Ngọn đồi quanh trung bình thật và khoảng có cùng nửa độ dài quanh trung bình của ta',
                        'Năm mươi khoảng quanh trung bình thật 1, ba khoảng trượt', 'Tam giác vuông dẹt với các cạnh 1500, 150 và 1507,5', 'Đơn hàng giảm từ 26 480 về phía 24 247 khi hỏi nhiều khách hơn', 'Hai khoảng trên một trục: quanh 2,4 và quanh 4,1', 'Con đường của câu chuyện này']),
 }
@@ -32,15 +32,16 @@ def master(x, y, s=1.0, look=1):
 
 def forms(t, num):
     s = Sheet(700, 290)
+    s.rect(126, 20, 478, 222, '#efe6d2', '#cbbf9f', 2)
     s.line(30, 262, 670, 262, '#cbbf9f', 5)
     for x, words in ((150, t['cups']), (430, t['buns'])):
         s.rect(x, 40, 150, 170, '#fffdf4', INK, 2, r=3)
-        s.text(x + 75, 70, words, bold=True, size=18)
+        s.text(x + 75, 76, words, bold=True, size=18)
         for k in range(3):
             s.line(x + 18, 94 + 16 * k, x + 132 - 20 * k, 94 + 16 * k, PALE, 3)
         s.text(x + 16, 176, t['number'], at='start', size=15)
         s.rect(x + 100, 160, 30, 22, '#fff', ORANGE, 2.5)
-        s.line(x + 75, 210, x + 75, 262, '#8f6d3f', 6)
+        s.dot(x + 75, 48, ORANGE, 5)
     s.add(master(365, 262, 1), kit.person('alice', 84, 262, 1), kit.person('oliver', 634, 262, 1, -1))
     return s
 

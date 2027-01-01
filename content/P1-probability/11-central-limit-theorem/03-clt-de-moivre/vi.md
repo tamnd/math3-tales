@@ -5,7 +5,7 @@ quote: "Tôi từng được làm giải nhất hai lần. Chẳng ai đếm n�
 by: "Một con ngỗng xám trong chợ"
 ---
 
-Trên bàn có một nghìn đồng xu, và bên cạnh chúng là một con ngỗng. Ông quản chợ đã trút hết ngăn kéo tiền ra, vì ông vừa nghĩ được một trò chơi cho phiên chợ lớn, và con ngỗng là giải nhất. Ông đã viết sẵn lên bảng: *Gieo một nghìn đồng xu. Đúng năm trăm mặt ngửa thì được một con ngỗng.* Ông cần biết trước nên đặt mua bao nhiêu con ngỗng. Nếu mỗi tối có bốn mươi người chơi thì mấy người sẽ cắp ngỗng về nhà?
+Trên bàn có một nghìn đồng xu, và bên cạnh chúng là một con ngỗng. Ông quản chợ đã trút hết ngăn kéo tiền ra, vì ông vừa nghĩ được một trò chơi cho phiên chợ lớn, và con ngỗng là giải nhất. Ông đã viết sẵn lên bảng giá: *Gieo một nghìn đồng xu. Đúng năm trăm mặt ngửa thì được một con ngỗng.* Ông cần biết trước nên đặt mua bao nhiêu con ngỗng. Nếu mỗi tối có bốn mươi người chơi thì mấy người sẽ cắp ngỗng về nhà?
 
 Mô hình của ta: mỗi đồng xu ngửa với xác suất 1/2, và các đồng xu độc lập với nhau. Trước khi đọc tiếp, bạn hãy tự đoán thử: xác suất có đúng 500 mặt ngửa là bao nhiêu? Oliver bảo là một nửa, vì với chừng ấy đồng xu cân đối thì còn ra gì khác được nữa. Alice thì nhận xét rằng số mặt ngửa có 1001 khả năng, từ 0 đến 1000, và cô đoán là 1/1001. Con ngỗng không nói gì, chỉ quay sang nhìn mấy con ngỗng kia.
 

@@ -88,7 +88,7 @@ $$\sum_{k\ge0}e^{tk}\cdot e^{-2}\frac{2^k}{k!}=e^{-2}\sum_{k\ge0}\frac{(2e^t)^k}
 | 1000 khách | 0,135 | 0,271 | 0,271 | 0,323 |
 | giới hạn | 0,135 | 0,271 | 0,271 | 0,323 |
 
-(Các chữ số cuối đã làm tròn.) Vậy chẳng cần biết chợ có bao nhiêu khách, miễn là khách đông: cứ 1000 ngày thì chừng 135 ngày không bán được cây kèn nào, tức là khoảng 7,4 ngày có một ngày. Ông quản chợ ghi con số ấy lên bảng, và chiếc thùng nặng được trả về nguyên vẹn. Ở chương 5, phân phối này đến từ công thức của từng cột. Lần này phân phối ấy đến từ những chiếc móc áo.
+(Các chữ số cuối đã làm tròn.) Vậy chẳng cần biết chợ có bao nhiêu khách, miễn là khách đông: cứ 1000 ngày thì chừng 135 ngày không bán được cây kèn nào, tức là khoảng 7,4 ngày có một ngày. Ông quản chợ ghi con số ấy lên bảng giá, và chiếc thùng nặng được trả về nguyên vẹn. Ở chương 5, phân phối này đến từ công thức của từng cột. Lần này phân phối ấy đến từ những chiếc móc áo.
 
 ![Hình 5. Số kèn tuba bán được trong một ngày, khi có 10 khách, khi có 100 khách, và ở giới hạn.](figs/05-vi.svg)
 

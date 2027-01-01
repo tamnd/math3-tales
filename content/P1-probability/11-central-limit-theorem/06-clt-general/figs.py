@@ -112,7 +112,7 @@ def boards(t, num):
         for a in marks:
             s.text(x0 + a * unit, 252, num(a), size=15)
         s.text(x0, 278, words, bold=True)
-        s.text(x0 - 158, 60 if top == t['high'] else 124, top, at='start', size=15)
+        s.text(x0 - 158, 40 if top == t['high'] else 124, top, at='start', size=15)
     s.curve([(185 + a * 2.9, 230 - 2 * curve(a, 0, sqrt(385)) * 5000) for a in range(-54, 55)], ORANGE, 2.5)
     return s
 

@@ -5,7 +5,7 @@ quote: "Out of a hundred guests, ten want no bun. I should like to meet these te
 by: "The baker's assistant"
 ---
 
-The order form of the bakery has a box for the number of buns, and the box is small. One cannot write "quite a lot" into it, and there is no room for "it depends". By the evening the market master had to fill in two such forms, one for the cups of the tea tent and one for the honey buns, and both were for ten thousand guests whom nobody had ever seen. On his slate stood the hill with its two numbers, the mean and the spread. For the wheel and the coin he knew them. But who knows the mean of a guest?
+The order form of the bakery has a box for the number of buns, and the box is small. One cannot write "quite a lot" into it, and there is no room for "it depends". By the evening the market master had to fill in two such forms, one for the cups of the tea tent and one for the honey buns. Ten thousand guests were to come, and nobody had ever seen them. On his slate stood the hill with its two numbers, the mean and the spread. For the wheel and the coin he knew them. But who knows the mean of a guest?
 
 ![Figure 1. The market master and two order forms with small boxes.](figs/01-en.svg)
 
@@ -23,63 +23,63 @@ Sixty is two spreads to the right of the mean, and to the right of 2 the hill ha
 | 60 or more | 0.0228 | 0.0287 | 0.0284 |
 | 65 or more | 0.0013 | 0.0019 | 0.0018 |
 
-This is the **half step** at the edge, in the books called the continuity correction. It costs half a cup and it is worth almost the whole error. With 59 cups there is a lack in one hour of 35. The market master found this acceptable and wrote 59 into the first box.
+This is the **half step** at the edge, in the books called the continuity correction. It removes almost the whole error. With 59 cups there are too few in one hour of 35. The market master found this acceptable and wrote 59 into the first box.
 
 ## A hundred guests
 
-With the buns he knew nothing at all. So Alice and Oliver went out and asked a hundred guests how many buns they would eat at the fair. They did not choose them. They asked every tenth visitor at the gate, and we assume that these hundred are like independent draws from all guests.
+With the buns he knew nothing at all. So Alice and Oliver went out and asked a hundred guests how many buns they would eat at the fair. They did not choose them. They asked every tenth visitor at the gate, and we assume that these hundred are like independent draws from all guests of the Great Fair. This is a real assumption: they are visitors of today's market, and perhaps other people come to the fair.
 
 | Buns | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Guests | 10 | 20 | 25 | 22 | 14 | 6 | 3 |
 
-Together that makes 240 buns, so the mean of the asked guests is 2.4. For the spread one takes the squares of the distances to 2.4. Their sum is 224, one divides by 99 and takes the root, and this gives about 1.5. (One divides by 99 and not by 100, because the 2.4 has itself been made from the same guests and lies a little too close to them. With a hundred guests one hardly sees the difference.)
+Together that makes 240 buns, so the mean of the asked guests is 2.4. For the spread one takes the squares of the distances to 2.4. Their sum is 224, one divides by 99 and takes the root, and this gives about 1.5. (One divides by 99 and not by 100. The 2.4 was made from these same answers, so they lie a little closer to it than to the true mean, and the 99 makes up for this. With a hundred guests one hardly sees the difference.)
 
-"Then I have the order," said Oliver. Ten thousand guests want 24 000 buns on average, and the spread of the sum is $1.5\cdot\sqrt{10\,000}=150$. Under the hill the area to the right of 1.645 is 5 in 100. So with $24\,000+1.645\cdot150=24\,247$ buns the bakery is safe in 95 of 100 cases. The market master already had his chalk on the box. Then he asked whether the 2.4 was true.
+"Then I have the order," said Oliver. Ten thousand guests want 24 000 buns on average, and the spread of the sum is $1.5\cdot\sqrt{10\,000}=150$. Under the hill the area to the right of 1.645 is 5%. So with $24\,000+1.645\cdot150=24\,247$ buns the bakery has enough in 95% of all cases. The market master already had his chalk on the box. Then he asked whether the 2.4 was true.
 
 It was not. It was the mean of a hundred people. A hundred others would have said 2.3 or 2.6, and with ten thousand guests a tenth of a bun is a thousand buns.
 
 ## How wrong is a mean?
 
-Here the hill helps a second time. The mean of $n$ independent numbers has a spread that is $\sqrt n$ times smaller than the spread of one number. For a hundred guests this is $1.5/10=0.15$, and it is called the **standard error**. By the theorem the mean of the asked guests has nearly the law of the hill. In the middle of the hill, between $-1.96$ and $1.96$, lies the area 0.95. So in about 95 of 100 cases the mean of the asked guests lies no further than $1.96\cdot0.15=0.29$ from the true mean, that is, from the mean of all guests.
+Here the hill helps a second time. The mean of $n$ independent numbers has a spread that is $\sqrt n$ times smaller than the spread of one number. For a hundred guests this is $1.5/10=0.15$, and it is called the **standard error**. By the theorem the mean of the asked guests has nearly the law of the hill. In the middle of the hill, between $-1.96$ and $1.96$, lies the area 0.95. (Why not 1.645 again? With the buns only one side was bad, the side of too few, and the whole 5% lay there. A mean can be wrong on both sides, so the 5% are divided into 2.5% on the left and 2.5% on the right, and for this one must go out to 1.96.) So in about 95% of all cases the mean of the asked guests lies no further than $1.96\cdot0.15=0.29$ from the true mean, that is, from the mean of all guests.
 
 And if I am at most 0.29 away from you, then you are at most 0.29 away from me. We do not know the true mean, but we can lay a net around our own: from $2.4-0.29$ to $2.4+0.29$, so from 2.11 to 2.69. This is a **confidence interval** with the level 95%.
 
 ![Figure 3. Above, the hill of all means that a hundred guests could give, around the true mean. Below, the interval around the mean that they did give. Both arms are 0.29 long.](figs/03-en.svg)
 
-"So the true mean lies between 2.11 and 2.69 with the chance 0.95," said Alice. Professor Abel asked her where the true mean was yesterday, and where it would be tomorrow. Alice thought about it. The true mean stands still. It is in the net, or it is not in the net, and neither of these is a matter of chance any more. What was a matter of chance was the net, before it was thrown.
+"So the true mean lies between 2.11 and 2.69 with the chance 0.95," said Alice. Professor Abel asked her where the true mean was yesterday, and where it would be tomorrow. Alice thought about it. The true mean stands still. Chance has a part only in the net: another hundred guests would have given another net. So 0.95 is the chance that a net, before it is thrown, will catch the true mean.
 
 To see this one needs a case in which the truth is known, and many throws. The market wheel has the mean 1. The market master sent fifty clerks to it one after another. Each watched a hundred turns, calculated an interval from them and hung it on the fence. (A machine played the clerks for us, with a fixed start.)
 
 ![Figure 4. The fence with the intervals of fifty clerks. The line shows the true mean 1. The nets of the clerks 6, 12 and 42 have missed it.](figs/04-en.svg)
 
-Forty-seven had caught the 1, three had not. None of the three had made a mistake in the calculation, and none of them could notice anything. The 95% belong to the method, and no single clerk may pin them to his coat. For the wheel and a hundred turns the method, calculated exactly, even catches in only 94.3 of 100 cases. The 95 is a limit, and it is reached when $n$ grows.
+Forty-seven had caught the 1, three had not. None of the three had made a mistake in the calculation, and none of them could notice anything. The 95% belong to the method and not to the net of a single clerk. For the wheel and a hundred turns the method catches the mean in only 94.3% of all cases, if one calculates exactly. The 95% are a limit: one comes nearer to them when $n$ grows.
 
 ::: {.verse}
 **Fifty Clerks**
 
 | Fifty clerks with fifty nets
 |     Went out to catch the mean.
-| Each one came home and swore to us
-|     That his was where it had been.
+| Each one came home and said to us,
+|     "It's where my net has been."
 |
-| Forty-seven told the truth,
-|     And three of them did not,
-| And all the fifty looked alike
-|     And knew not what they had caught.
+| Forty-seven had it there,
+|     And three had let it go,
+| And none of all the fifty clerks
+|     Had any way to know.
 :::
 
 ## The order
 
-Now the second form can be filled in. The number of buns that ten thousand guests want differs from ten thousand times our 2.4 for two reasons. The guests vary: spread 150, as Oliver said. And our mean is wrong: its spread of 0.15 counts ten thousand times, which makes 1500. The guests that we asked and the guests that will come are independent, so the variances are added:
+Now the second form can be filled in. The number of buns that ten thousand guests want differs from ten thousand times our 2.4 for two reasons. The guests vary: one wants more than the mean and another less, and most of this cancels out. So their spread grows only with the root, $1.5\cdot\sqrt{10\,000}=150$, as Oliver said. And our mean is wrong. This error is the same for each guest, and nothing cancels: if the true mean is 2.5, then ten thousand times a tenth of a bun is missing. So here the spread is multiplied by the whole number of guests, $0.15\cdot10\,000=1500$. The guests that we asked and the guests that will come are independent, so the variances are added:
 
 $$\sqrt{150^2+1500^2}=1507.5$$
 
-One can draw this as a right-angled triangle, and one sees which side matters. The whims of ten thousand guests almost cancel out. What remains is our own ignorance.
+One can draw this as a right-angled triangle, and one sees which side matters: the one that comes from our not knowing the mean.
 
 ![Figure 5. Two spreads make a right-angled triangle. The short side comes from the guests, and the long side comes from us.](figs/05-en.svg)
 
-So the order is $24\,000+1.645\cdot1507.5$, about 26 480 buns. With Oliver's number the buns would have run out in 43 of 100 such cases, and not in 5. More than two thousand buns are the price for having asked only a hundred people. Questions are cheaper than buns. If the mean stays at 2.4, then this comes out:
+So the order is $24\,000+1.645\cdot1507.5$, about 26 480 buns. With Oliver's number the buns would have run out in 43% of such cases, and not in 5%. More than two thousand buns are the price for having asked only a hundred people. If the mean stays at 2.4, then this comes out (the orders are rounded up to tens):
 
 | Guests asked | Standard error | Interval for the mean | Order |
 |---:|---:|---:|---:|
@@ -88,11 +88,11 @@ So the order is $24\,000+1.645\cdot1507.5$, about 26 480 buns. With Oliver's num
 | 900 | 0.05 | 2.4 ± 0.10 | 24 860 |
 | 2500 | 0.03 | 2.4 ± 0.06 | 24 560 |
 
-For half the error one must ask four times as many guests. This is the square root of 11.1, and it gives no discount.
+For half the error one must ask four times as many guests. This is the square root of 11.1.
 
 ![Figure 6. The order for ten thousand guests, against the number of guests asked. The dashed line is Oliver's 24 247, the order for somebody who knows the true mean.](figs/06-en.svg)
 
-A diligent clerk brought 400 further answers within ten minutes. They had the mean 4.1 and the spread 1.2, so the net was very narrow: from 3.98 to 4.22. That would have been an order of more than 41 000. Alice asked him where he had found so many guests so quickly. In the queue in front of the bakery, said the clerk. It was warm there.
+A diligent clerk brought 400 further answers within ten minutes. They had the mean 4.1 and the spread 1.2, so the net was very narrow: from 3.98 to 4.22. That would have been an order of about 42 000. Alice asked him where he had found so many guests so quickly. In the queue in front of the bakery, said the clerk. It was warm there.
 
 ![Figure 7. The narrow net from the queue and the wide net from the gate. A narrow net in the wrong place catches nothing.](figs/07-en.svg)
 
@@ -110,10 +110,10 @@ The formula knows nothing about queues. It measures only the errors that chance 
 | Then take the mean, and after the mean
 |     Put down how far it may miss its aim.
 |
-| For guests are many and guests are strange,
-|     But thousands together are tame.
+| The guests have their whims, but the whims of a crowd
+|     Will nearly cancel out.
 | It is the few that you asked today
-|     Who carry the bigger blame.
+|     Who leave you the greater doubt.
 :::
 
 The market master wrote 26 480 into the small box and carried both forms to the post himself. On the way back he looked at his slate, and there, between the hill and the number, stood a word that he had written nine times in these days and had never examined. It was the word "about". With a hundred guests the law is *about* the hill, and 94.3 is *about* 95. Tomorrow is the eve of the fair. How much is "about"?
@@ -141,18 +141,18 @@ How to read the signs: $\Phi(x)$ is the area under the hill to the left of $x$. 
 | Cut the hill half a step earlier | Half a cup | Better numbers for things that one counts |
 | A mean has a spread too | 2.4, or 2.3, or 2.6 | See how much a sample can be wrong |
 | The level belongs to the method | Fifty nets on the fence | Read "95%" in the newspaper correctly |
-| Ignorance often outweighs chance | The long side of the triangle | Orders, plans, forecasts |
-| Half the error costs four times the questions | 100, 400, 1600 | Plan how many to ask |
+| The error of the mean is the same for each guest | The long side of the triangle | Orders, plans, forecasts |
+| Half the error costs four times the questions, a third costs nine times | 100, 400, 900, 2500 | Plan how many to ask |
 | A bad sample stays bad | The queue at the bakery | Ask first how the data were found |
 
 ## Think about it
 
-1. A newspaper wants to know which part of the voters likes the new bridge, with an error of at most 3 points in 100, at the level 95%. A yes-or-no answer has at most the spread 1/2. How many voters must it ask?
+1. A newspaper wants to know which part of the voters likes the new bridge, with an error of at most 3 percentage points, at the level 95%. A yes-or-no answer has at most the spread 1/2. How many voters must it ask?
 2. The tea tent expects 400 guests in the first hour, each wants tea with the chance 1/2. How many cups does it need so that they are not enough with a chance of about 0.05?
 3. A clerk says: "I shall take the level 100%, then I am never wrong." What does his net look like?
 
 ::: {.answers}
-**Answers.** 1. We need $1.96\cdot\frac{1}{2\sqrt n}\le0.03$, so $\sqrt n\ge32.7$ and $n\ge1067.1$. That makes 1068 voters, and a large town needs no more of them than a small one, if they are drawn at random. 2. The mean is 200 and the spread $\sqrt{400}/2=10$. With the half step, $200+1.645\cdot10-0.5=215.95$, so 216 cups. 3. Under the hill the whole area is reached only from $-\infty$ to $\infty$. His net covers everything and says nothing.
+**Answers.** 1. We need $1.96\cdot\frac{1}{2\sqrt n}\le0.03$, so $\sqrt n\ge32.7$ and $n\ge1067.1$. That makes 1068 voters, and a large town needs no more of them than a small one, if they are drawn at random. 2. The mean is 200 and the spread $\sqrt{400}/2=10$. With the half step, $200+1.645\cdot10-0.5=215.95$, so 216 cups. 3. Under the hill the whole area is reached only from $-\infty$ to $\infty$. From such a net one learns nothing about the mean.
 :::
 
 ## History notes

@@ -82,6 +82,7 @@ if __name__ == '__main__':
     assert abs(short / 4000 - .05) < .012 and abs(early / 4000 - .43) < .025, (short, early)
     # the queue, the numbers of questions, the poll
     assert round(1.96 * 1.2 / 20, 2) == .12
+    assert round(41_000 + 1.645 * sqrt(GUESTS * 1.2 ** 2 + (GUESTS * 1.2) ** 2 / 400), -3) == 42_000
     assert 864 < (1.96 * 1.5 / .1) ** 2 < 865 and 1067 < (1.96 / .06) ** 2 < 1068
     assert round((400 / 2 + 1.645 * 10 - 200), 2) == 16.45 and round(1.96 * 2 / 20, 3) == .196
     print('ok')
