@@ -7,15 +7,15 @@ by: "The brown coin"
 
 Edmund the shopkeeper nods when he counts. Today he is counting soap at the back door of his shop. He nods once for each piece.
 
-Oliver has carried a crate for him. Edmund lays a coin on the counter for that. It is golden, and hardly bigger than Oliver's fingernail.
+Oliver has carried a crate for him. Edmund lays a coin on the counter for that. It is golden, and as small as a button.
 
-Beside it lies another coin. It is brown, and as big as a biscuit.
+Another coin of Edmund's lies beside it. It is brown, and as big as a biscuit.
 
 ![Which of these two coins would you rather have?](figs/01-en.svg)
 
 "May I take the big one instead?" asks Oliver.
 
-Edmund nods.
+Edmund nods, and the next soap goes onto the pile.
 
 So Oliver leaves the gold coin there and takes the brown one. What a coin! It fills his whole hand. Oliver is rich now, and he knows what rich people do. They go shopping.
 
@@ -27,35 +27,33 @@ On the counter stands a red top. It costs ten shells. In Red Roof Village money 
 
 Edmund has come to the end of his soap. He bends over the coin. Then he taps on the number with his finger.
 
-*Read it, do not weigh it.*
+*Read the number, forget the size.*
 
 Oliver reads. On the big brown coin there is a 1. It is worth one shell.
 
-And the small one? Edmund lays the gold coin on the counter again. Beside it he lays brown coins, one after another, until both sides are worth the same.
+And the small one? Edmund lays the gold coin in the middle of the counter. Beside it he lays brown coins, one after another, until both sides are worth the same.
 
 ![How many brown coins does Edmund lay down for one gold coin?](figs/03-en.svg)
 
-It is getting crowded on the counter. Oliver touches each coin and counts. He counts once more, because he cannot believe it.
+Oliver touches each coin and counts. He counts once more, because he cannot believe it.
 
-*Read it, do not weigh it.*
+*Read the number, forget the size.*
 
-On the gold coin there is a 10. And there lie ten brown coins!
+On the gold coin there is a 10. And there lie ten brown ones!
 
-"I had all of those," says Oliver, "and now I have only this one."
+"I could have had all of those," says Oliver, "and I took only this one."
 
-![One coin is still there. How many shells has Oliver lost?](figs/04-en.svg)
+![One brown coin is still there. How many shells are missing now?](figs/04-en.svg)
 
-He looks under the counter as well. Nothing lies there but a little dust.
+He even looks under the counter. Nothing lies there but a little dust. Nine shells are missing!
 
-He had ten shells, and one is left. Nine shells are gone!
+Edmund turns red. "I nodded to the soap," he says. He takes the brown coin back, and Oliver gets the gold one.
 
-Edmund turns red. "I nodded to the soap," he says, and he gives the gold coin back at once.
+Then Edmund has a question. He lays four brown coins on one side and a silver coin on the other.
 
-But he wants to be quite sure. So he lays four brown coins on one side and a silver coin on the other.
+![Which side is worth more?](figs/05-en.svg)
 
-![Which side would you take now?](figs/05-en.svg)
-
-Oliver's finger is already on its way to the four big ones. Then it stops in the air. He reads. One and one and one and one, that is four shells. And on the silver coin there is a 5.
+Oliver's finger is already on its way to the four big ones. Then it stops in the air. He reads. That is four shells. And on the silver coin there is a 5.
 
 The finger turns round and lands on the silver coin.
 
@@ -72,13 +70,13 @@ The finger turns round and lands on the silver coin.
 | The big says one. The small says ten.
 :::
 
-Oliver pays for the top with his small gold coin. It is just enough.
+Edmund puts the silver coin back into his drawer. Oliver pays for the top with his small gold coin. It is just enough.
 
-And the big brown coin? Euclid, the cat, gives it a push, and it rolls away down the lane. Edmund runs after it. It is only one shell. But a shell is a shell.
+And the brown coins? Euclid, the cat, gives one of them a push, and it rolls away down the lane. It is only one shell, but Edmund runs after it.
 
 ## Now you
 
-Make five pieces of the village money. Draw them on paper as you see them here, and write the numbers on them. The note is larger than all the coins. Among the coins the brown one is the largest and the gold one the smallest. A grown-up cuts them out.
+Make five pieces of the village money. Draw them on paper as you see them here, and write the numbers on them. The note is the largest piece. Then come the brown 1, the 2 with the hole, and the silver 5. The gold 10 is the smallest. A grown-up cuts them out.
 
 ![These are your five pieces.](figs/06-en.svg)
 
@@ -89,23 +87,23 @@ Which pieces had to move? And which one could stay where it was?
 
 ## The mathematical secret
 
-> The number on a coin says how many shells it is worth. A big coin can be worth little, and a small coin can be worth a lot.
+> The number on a coin says how many shells it is worth. Everybody in the village has agreed on that. So a big coin can be worth little, and a small coin can be worth a lot.
 
 What a coin or a note is worth is called its **value**. The value of the gold coin is 10 shells.
 
 ## Think about it
 
 1. Which is worth more: three coins with a 2 on them, or one coin with a 5?
-2. In the village the smallest coin is worth more than the other coins. Oliver says: "So the smaller a piece of money is, the more it is worth." Is he right? How do you know?
+2. The gold coin is the smallest coin in your hand, and it is worth more than any other coin. Oliver says: "So the smaller a piece of money is, the more it is worth." Is he right? How do you know?
 3. Oliver takes a pencil and writes 100 on the brown coin. What can he buy with it now?
 
 ::: {.answers}
-**Answers.** By size: 10, 5, 2, 1, 20. By number: 1, 2, 5, 10, 20. Only the note with the 20 stays where it was. 1. The three coins. Two and two and two is six, and six is more than five. This time the larger heap wins, but you know it only when you have read the numbers. 2. No. The note with the 20 is larger than all the coins, and it is worth more than each of them. 3. Something for one shell. Money works because everybody in the village has agreed on what each piece is worth. Nobody has agreed to Oliver's pencil.
+**Answers.** By size: 10, 5, 2, 1, 20. By number: 1, 2, 5, 10, 20. Only the note with the 20 stays where it was. 1. The three coins. Two and two and two is six, and six is more than five. This time the larger heap wins, but you know it only when you have read the numbers. 2. No. The note with the 20 is larger than all the coins, and it is worth more than each of them. And the silver 5 is smaller than the 2. 3. Something for one shell. The village has agreed what each piece is worth. Nobody has agreed to Oliver's pencil.
 :::
 
 ## For the grown-up
 
-**The idea.** One small thing can stand for many. The gold coin stands for ten brown ones, and you cannot see that on the coin, you have to know it. The same idea comes back in written numbers. In 35 the 3 is worth thirty, and it is not printed any larger than the 5.
+**The idea.** One small thing can stand for many. The gold coin stands for ten brown ones, and you cannot see that on the coin, you have to know it. Your child has met the same idea in written numbers. In 35 the 3 is worth thirty, and it is not printed any larger than the 5.
 
 **If it goes wrong.** Your child may choose the largest coin, or the side with more coins. Do not say which one is right. Ask: "How many brown coins would Edmund give for it?" Then let your child lay them down, as dots on paper or as spoons.
 

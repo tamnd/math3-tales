@@ -1,13 +1,46 @@
 # ruff: noqa: E501  (the drawings are long lines of SVG, as in the figs.py of each tale)
 """The shared things of chapter 10: the back door of Edmund's shop, its counter, the things that he sells, a purse, a bucket and a pointing hand.
 
-The money itself comes from figs/lane.py. A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
+The money is the money of figs/lane.py, with a smaller 5. A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet.
 """
 import kit
-from lane import CREAM, DARK, GOLD, INK, WOOD, money, money_width, price
+import lane
+from lane import CREAM, DARK, GOLD, INK, WOOD, price, shell
 
 WALL, STONE, DOOR, TOP, TOP_EDGE = '#f6ead2', '#d8c6a0', '#3f8f5b', '#efd9ab', '#a97c45'
 MARK = '#c2410c'
+FIVE = .88                                                  # lane.py draws the 5 almost as wide as the 2. Here one can see the order: 1, 2, 5, 10, from large to small
+
+
+# ---- the money
+def _size(value, k):
+    return k * FIVE if value == 5 else k
+
+
+def money(value, x, y, k=1.0, turn=0):
+    """A coin or a note as in lane.money. The coins are 66, 56, 48 and 38 k wide."""
+    return lane.money(value, x, y, _size(value, k), turn)
+
+
+def money_width(value, k=1.0):
+    return lane.money_width(value, _size(value, k))
+
+
+def pay(s, x, y, values, k=1.0, gap=14):
+    """Coins and notes in one row, as lane.pay: the row starts at x. Returns the middle of each piece."""
+    middles = []
+    for value in values:
+        wide = money_width(value, k)
+        middles.append(x + wide / 2)
+        s.add(money(value, middles[-1], y, k))
+        x += wide + gap * k
+    return middles
+
+
+def wide_price(x, y, n, k=1.0):
+    """A label as lane.price, 124 x 44 times k, that has room for three digits. (x, y) is the hole at its left end."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})"><path d="M-8 0 L10 -22 H116 V22 H10 Z" fill="{CREAM}" stroke="{DARK}" stroke-width="2.8" stroke-linejoin="round"/><circle cx="5" r="3.4" fill="{DARK}"/>'
+            f'<text x="47" y="11" font-size="30" font-weight="600" text-anchor="middle" fill="{INK}">{n}</text></g>' + shell(x + 96 * k, y, .8 * k))
 
 
 # ---- the place
@@ -26,13 +59,17 @@ def backdoor(s, floor=300, door=150, bell=True):
         s.add(f'<ellipse cx="{s.w * a:.0f}" cy="{floor + (s.h - floor) * b:.0f}" rx="9" ry="3.4" fill="#d3bd8b"/>')
     top = floor - 226
     s.rect(door - 62, top, 124, 226, '#6d5238', DARK, 6)
-    s.rect(door - 56, top + 6, 112, 220, '#8a6a48')
-    for i, row in enumerate((('#cf4a3c', '#f3ecd9', '#2f66ad', '#f0c536'), ('#f3ecd9', '#7c9a5b', '#f3ecd9', '#cf4a3c'))):          # two shelves with tins and jars
-        y = top + 66 + 62 * i
-        s.rect(door - 56, y, 112, 7, '#c79a62')
-        for j, c in enumerate(row):
-            s.rect(door - 50 + 27 * j, y - 30 - 5 * ((i + j) % 2), 20, 30 + 5 * ((i + j) % 2), c, DARK, 1.6, 3)
+    s.rect(door - 54, top + 8, 108, 218, '#e9cf9c')                                                                                # the back wall of the room
+    s.poly([(door - 54, floor), (door + 54, floor), (door + 36, floor - 40), (door - 36, floor - 40)], '#b98a56')                 # its floor, which goes away from us
+    s.poly([(door - 54, top + 8), (door - 36, top + 8), (door - 36, floor - 40), (door - 54, floor)], '#cfae74')
+    s.poly([(door + 54, top + 8), (door + 36, top + 8), (door + 36, floor - 40), (door + 54, floor)], '#cfae74')
+    s.path(f'M{door - 18} {floor} L{door - 12} {floor - 40} M{door + 18} {floor} L{door + 12} {floor - 40}', stroke='#9a7040', width=1.6)
+    s.rect(door - 36, top + 84, 72, 6, '#a97c45')                                                                                  # one shelf far back in the room
+    for j, c in enumerate(('#cf4a3c', '#f3ecd9', '#2f66ad')):
+        s.rect(door - 29 + 21 * j, top + 62 - 4 * (j % 2), 15, 22 + 4 * (j % 2), c, DARK, 1.4, 3)
+    s.rect(door - 74, floor - 6, 148, 16, STONE, DARK, 2.2, 3)                                                                     # the doorstep
     s.poly([(door - 62, top), (door - 112, top + 14), (door - 112, floor + 16), (door - 62, floor)], DOOR, DARK, 3)                 # the open door
+    s.path(f'M{door - 79} {top + 6} V{floor + 4} M{door - 95} {top + 10} V{floor + 10}', stroke='#2f6e45', width=2)
     s.dot(door - 72, floor - 100, GOLD, 4.5)
     if bell:
         s.add(shop_bell(door + 92, top + 20))
@@ -84,7 +121,7 @@ def _g(x, y, k, body, turn=0):
 
 def spinning_top(x, y, k=1.0):
     """A wooden top, 60 x 74 times k, standing on its point at (x, y)."""
-    return _g(x, y, k, '<path d="M-3 -74 H3 V-50 H-3 Z" fill="#c79a62"/><path d="M-30 -40 Q-28 -52 0 -52 Q28 -52 30 -40 Q24 -18 0 0 Q-24 -18 -30 -40 Z" fill="#cf4a3c"/><path d="M-27 -30 Q0 -22 27 -30 Q20 -18 12 -9 Q0 -5 -12 -9 Q-20 -18 -27 -30 Z" fill="#f0c536"/>', 8)
+    return _g(x, y, k, '<path d="M-3 -74 H3 V-50 H-3 Z" fill="#c79a62"/><path d="M-30 -40 Q-28 -52 0 -52 Q28 -52 30 -40 Q24 -18 0 0 Q-24 -18 -30 -40 Z" fill="#cf4a3c"/><path d="M-27 -30 Q0 -22 27 -30 Q20 -18 12 -9 Q0 -5 -12 -9 Q-20 -18 -27 -30 Z" fill="#e98a78"/>', 8)
 
 
 def lamp(x, y, k=1.0):
@@ -95,7 +132,7 @@ def lamp(x, y, k=1.0):
 
 def kite(x, y, k=1.0, turn=0, tail=True):
     """A kite with its middle at (x, y), 84 x 116 times k, without the tail."""
-    body = '<path d="M0 -50 L42 -8 L0 66 L-42 -8 Z" fill="#cf4a3c"/><path d="M0 -50 L42 -8 H0 Z M0 66 L-42 -8 H0 Z" fill="#f0c536"/><path d="M0 -50 V66 M-42 -8 H42" stroke-width="1.8"/>'
+    body = '<path d="M0 -50 L42 -8 L0 66 L-42 -8 Z" fill="#cf4a3c"/><path d="M0 -50 L42 -8 H0 Z M0 66 L-42 -8 H0 Z" fill="#e98a78"/><path d="M0 -50 V66 M-42 -8 H42" stroke-width="1.8"/>'
     if tail:
         body += '<path d="M0 66 q16 14 2 28 q-14 13 2 28" fill="none" stroke-width="2"/>' + ''.join(f'<path d="M{a} {b} l-11 -6 v12 Z M{a} {b} l11 -6 v12 Z" fill="#2f66ad" stroke-width="1.4"/>' for a, b in ((7, 82), (-3, 104)))
     return _g(x, y, k, body, turn)
@@ -127,6 +164,12 @@ def bucket(x, y, k=1.0, coins=True):
 def purse(x, y, k=1.0, turn=0):
     """An open leather purse with a clasp, 110 x 84 times k. (x, y) is the middle of its mouth."""
     return _g(x, y, k, '<path d="M-46 0 Q-66 60 -34 70 H34 Q66 60 46 0 Q0 20 -46 0 Z" fill="#8a4a2e"/><path d="M-46 0 Q0 -26 46 0 Q0 20 -46 0 Z" fill="#4d2517"/><path d="M-46 0 Q0 20 46 0" fill="none" stroke="#f0c536" stroke-width="5"/><path d="M-46 0 Q0 -26 46 0" fill="none" stroke="#f0c536" stroke-width="5"/><circle cx="-5" cy="-15" r="5" fill="#f0c536"/><circle cx="5" cy="11" r="5" fill="#f0c536"/>', turn)
+
+
+def boat(x, y, k=1.0):
+    """A blue rowing boat with one oar, 190 x 90 times k, lying at (x, y)."""
+    return _g(x, y, k, '<path d="M30 -58 L92 -88" stroke="#8a6238" stroke-width="6"/><path d="M88 -82 L112 -98 L117 -88 L94 -77 Z" fill="#c79a62"/><path d="M-95 -50 Q0 -34 95 -50 Q84 0 52 0 H-56 Q-84 0 -95 -50 Z" fill="#2f66ad"/><path d="M-95 -50 Q0 -34 95 -50 Q0 -66 -95 -50 Z" fill="#c79a62"/>'
+              '<path d="M-88 -30 Q0 -14 87 -30" fill="none" stroke="#fff" stroke-width="5"/><path d="M-30 -56 V-43 M24 -57 V-43" stroke-width="4"/>')
 
 
 # ---- things from the kitchen, for the shop at home
@@ -187,4 +230,4 @@ def least_count(n, pieces=(100, 50, 20, 10, 5, 2, 1)):
     return best[n]
 
 
-assert all(len(fewest(n)) == least_count(n) for n in range(1, 301))           # with this money the biggest first is also the fewest pieces
+assert all(len(fewest(n)) == least_count(n) for n in range(1, 1001))           # with this money the biggest first is also the fewest pieces

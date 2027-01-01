@@ -7,9 +7,9 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from lane import COINS, DARK, guest, money, money_width, price
+from lane import COINS, DARK, guest, price
 from sheet import Sheet, both
-from shop import EDMUND, OLIVER, backdoor, board, counter, empty, finger, spinning_top
+from shop import EDMUND, OLIVER, backdoor, board, counter, empty, finger, money, money_width, spinning_top
 
 HAD, HAS, TOP_PRICE = 10, 1, 10
 FOR_GOLD = [1] * 10
@@ -21,6 +21,7 @@ assert sum(FOR_GOLD) == HAD and HAD - HAS == 9
 assert HAS < TOP_PRICE == HAD
 assert sum(FOUR) < SILVER and len(FOUR) > 1
 size = sorted(HOME, key=lambda v: money_width(v))
+assert all(money_width(b) - money_width(a) >= 8 for a, b in zip(size, size[1:], strict=False))                  # one can see which of two pieces is larger
 assert size == [10, 5, 2, 1, 20] and sorted(HOME) == [1, 2, 5, 10, 20]
 assert [a for a, b in zip(size, sorted(HOME), strict=True) if a == b] == [20]                                   # only the note lies in the same place in both rows
 assert sum([2, 2, 2]) > 5
