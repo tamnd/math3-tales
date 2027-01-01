@@ -59,6 +59,6 @@ The workshop: the two handles of 5.2 as a play, sugar cubes for 5.5, and lentils
 
 ## Facts that the tales share
 
-- The cable has two cabins, 1 and 2, an engine house at the lower station and masts with thermometers. The cable runs just above the ground.
+- The cable has two cabins, 1 and 2, an engine house at the upper station and masts with thermometers. The cable runs just above the ground.
 - The keeper of the cable is "she", in Vietnamese "bác giữ cáp".
 - On the map of the cable one unit is 100 metres. On the map of the hut one unit is 1 kilometre, and its numbers are those of the plan of the volume.
