@@ -3,9 +3,9 @@ Tales.start('goat-way', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', BLUE = '#2a6fbb', ORANGE = '#d9730d', GREY = '#8a8a8a', WOOD = '#8a6237';
   const RULES = [(x, y) => x * y ** 3 / (x * x + y ** 6), (x, y) => x * x * y * y / (x * x + y ** 4)];
   const PLACE = vi ? ['sau kho cỏ', 'bên giếng'] : ['behind the barn', 'at the well'];
-  const WAY = ['', 'x = y', 'x = y²', 'x = y³', 'x = y⁴'], LAST = 4, seen = new Set();
+  const WAY = ['', 'x = y', 'x = y²', 'x = y³', 'x = y⁴'], LAST = 3, seen = new Set();
   let post = 0, bend = 1, step = 0;
-  const far = j => 0.5 / 10 ** j, height = j => RULES[post](far(j) ** bend, far(j)), word = y => vi ? `1/${Math.round(1 / y)}` : `1/${Math.round(1 / y)}`;
+  const far = j => 0.5 / 10 ** j, height = j => RULES[post](far(j) ** bend, far(j)), word = y => `1/${Math.round(1 / y)}`;
   const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Bên trái: bản đồ phóng to quanh cây cọc và lối đi của con dê. Bên phải: độ cao ở mỗi bước, và dải xanh của mức đã ra.' : 'On the left a magnified map round the post with the way of the goat. On the right the heights of the steps and the blue strip of the demand.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const text = (x, y, s, at = 'middle', fill = INK, bold = 400) => el('text', { x, y, 'text-anchor': at, 'font-size': 16, 'font-weight': bold, fill }, s);
@@ -14,7 +14,7 @@ Tales.start('goat-way', (box, lang) => {
     // the left map always shows the square from the post to the goat's number y, so it is magnified ten times more at each step
     const y = far(step), pts = [], S = 220, X0 = 40, Y0 = 275;
     for (let k = 0; k <= 100; k++) { const v = k / 100; pts.push(`${(X0 + S * (v * y) ** bend / y).toFixed(1)},${(Y0 - S * v).toFixed(1)}`); }
-    const gx = X0 + S * y ** bend / y, U = 330, B = 210, at = j => 375 + 55 * j;
+    const gx = X0 + S * y ** bend / y, U = 330, B = 210, at = j => 380 + 70 * j;
     const kids = [
       el('rect', { x: X0, y: Y0 - S, width: S, height: S, fill: '#dcebd0' }),
       el('polyline', { points: pts.join(' '), fill: 'none', stroke: ORANGE, 'stroke-width': 3.5 }),
