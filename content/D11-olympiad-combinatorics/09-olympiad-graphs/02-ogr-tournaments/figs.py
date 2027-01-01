@@ -81,7 +81,7 @@ def slips(t, num):
 def net(s, x, y, rx, ry, t, pale=False):
     at = {n: (x + rx * sin(radians(72 * i)), y - ry * cos(radians(72 * i))) for i, n in enumerate(NAMES)}
     for a in NAMES:
-        for b in BEAT[a]:
+        for b in sorted(BEAT[a]):
             s.arrow(*between(at[a], at[b]), PALE if pale else BLUE, 2)
     for n in NAMES:
         pill(s, *at[n], t['names'][n], '#fdebd8' if n == 'magnus' else '#fff')

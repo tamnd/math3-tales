@@ -37,7 +37,7 @@ Each tale shows the translation in one picture, the story on the left and the ne
 | 9.5 | Equal numbers of ropes are enough, because each group of hands reaches as many pairs (Hall) | The theorem gives the rule | The count of 336 ropes |
 | 9.5 | A rule with remainders by three, and its reason | A rule needs 56 lines to learn | The six cards that are not seen |
 | 9.5 | Nine cards: 84 hands and 72 pairs | With practice it can be done | The ninth card |
-| 9.5 | The same partners make a timetable | Matchings are for cards | Three trainers and three pupils |
+| 9.5 | The same partners make a timetable | Matchings are for cards | Four trainers and four pupils |
 | 9.6 Ramsey problems | Count the mixed corners in two ways: at the nails and in the triangles | One looks for triangles | The cork board |
 | 9.6 | At one nail at most 2 times 3 corners are mixed. A mixed triangle has exactly two | Each nail gives a triangle of its own | Oliver's right number with a wrong reason |
 | 9.6 | So at least 2 of 20 have one colour, and 3 against 3 reaches it | It is 1, because one was promised | Two red triangles |
