@@ -15,7 +15,7 @@ First he steps onto the large scales alone. Usually the sacks of flour stand the
 
 ![How much does Euclid weigh? He was not on the scales alone, and still you can find it out.](figs/01-en.svg)
 
-The answer stands at the end of the page. Before that you can play, make something and puzzle. Choose one thing for today.
+The answer stands at the end of the page. Before that you can play, make something and solve puzzles. Choose one thing for today.
 
 ## The laboratory
 
@@ -35,7 +35,7 @@ On the first card stands 2 kg 600 g. Can you do it with two bags? And why does t
 
 You need kitchen scales, two pencils, paper and twelve beans. A grown-up says which things in the kitchen you may take.
 
-1. The first player looks for a thing, for example an apple, a loaf of bread or a full jar. If there is a number on it, cover it with your hand.
+1. The first player looks for a thing, for example an apple, a loaf of bread or a full packet. If there is a number on it, cover it with your hand.
 2. Both of you hold the thing in your hand, one after the other. Each of you writes down how many grams you guess, and does not show it yet.
 3. Now show what you have written, and weigh.
 4. Work out how far each guess is from the right number. Whoever is nearer gets a bean. If both are equally far away, both get one.

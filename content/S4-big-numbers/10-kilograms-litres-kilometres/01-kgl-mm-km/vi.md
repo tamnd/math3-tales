@@ -88,7 +88,7 @@ Em lấy một cây thước có vạch nhỏ rồi tìm trong nhà hai đồ v�
 
 ![Ở đây chẳng vật nào bắt đầu từ số 0. Cục tẩy dài bao nhiêu? Hạt đậu lăng dài bao nhiêu?](figs/06-vi.svg)
 
-Sau đó, em làm ra 5 m. Đặt một sợi dây dọc theo thước cho tới khi đủ 100 cm, rồi nhờ người lớn cắt ở chỗ đó. Sợi dây này dài 1 m. Em đặt nó xuống sàn năm lần, lần nọ nối tiếp lần kia. Em đi được tới đâu?
+Sau đó, em làm ra 5 m. Đặt một sợi dây dọc theo thước cho tới khi đủ 100 cm, rồi nhờ người lớn cắt ở chỗ đó. Sợi dây này dài 1 m. Em đặt dây xuống sàn năm lần, lần nọ nối tiếp lần kia. Em đi được tới đâu?
 
 ## Bí mật toán học
 

@@ -35,7 +35,7 @@ Tấm thẻ đầu tiên ghi 2 kg 600 g. Em thêm đúng hai túi mà được k
 
 Cần có một chiếc cân nhà bếp, hai cây bút chì, giấy và mười hai hạt đậu. Người lớn cho biết những thứ nào trong bếp được phép lấy.
 
-1. Người đi trước tìm một thứ, ví dụ quả táo, ổ bánh mì hay một hũ còn đầy. Nếu trên đó có ghi số thì lấy tay che lại.
+1. Người đi trước tìm một thứ, ví dụ quả táo, ổ bánh mì hay một gói còn nguyên. Nếu trên đó có ghi số thì lấy tay che lại.
 2. Cả hai lần lượt cầm thử trên tay. Mỗi người viết ra giấy số gam mình đoán, chưa cho người kia xem.
 3. Bây giờ cùng mở giấy ra, rồi cân.
 4. Tính xem mỗi người đoán lệch bao nhiêu gam. Ai lệch ít hơn thì được một hạt đậu. Nếu lệch bằng nhau thì mỗi người một hạt.
@@ -58,7 +58,7 @@ Cần có bìa mỏng, thước kẻ, kéo, băng dính, ca đong, gạo và m�
 
 ![Xếp dọc theo cạnh trước được mấy khối tí hon? Cả hộp thì xếp được bao nhiêu khối?](figs/04-vi.svg)
 
-Khối tí hon trong hình dài 1 cm, rộng 1 cm và cao 1 cm. Nó đựng vừa một mi-li-lít. Em bắt đầu từ một hàng, rồi xếp kín đáy hộp, rồi xếp dần lên tới miệng.
+Khối tí hon trong hình dài 1 cm, rộng 1 cm và cao 1 cm. Mỗi khối đựng vừa một mi-li-lít. Em bắt đầu từ một hàng, rồi xếp kín đáy hộp, rồi xếp dần lên tới miệng.
 
 ## Câu đố
 
