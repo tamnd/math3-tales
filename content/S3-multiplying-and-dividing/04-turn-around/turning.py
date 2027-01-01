@@ -32,6 +32,19 @@ def above(who, x, y, k=1.0, turn=0):
     return g + '</g>'
 
 
+def cat_above(x, y, k=1.0, turn=0, long=92, asleep=False):
+    """Euclid from above, lying on his stomach. (x, y) is his middle, and without the tail he is long + 34 from end to end. turn 0: the head is at the right."""
+    a, c, edge = long / 2, '#26241f', 'stroke="#6b675c" stroke-width="1.6"'
+    eyes = f'M{a + 7} -11 q5 3 2 8 M{a + 7} 11 q5 -3 2 -8' if asleep else f'M{a + 9} -8 h.1 M{a + 9} 8 h.1'
+    paw = lambda px, py: f'<rect x="{px:.1f}" y="{py - 6}" width="24" height="12" rx="6" fill="{c}" {edge}/>'
+    return (f'<g transform="translate({x} {y}) rotate({turn}) scale({k})" stroke-linecap="round" stroke-linejoin="round"><path d="M{-a - 6} 12 C{-a - 14} 30 {-a + 10} 34 {-a + 38} 27" fill="none" stroke="{c}" stroke-width="8"/>'
+            + paw(a - 48, -20) + paw(a - 48, 20) + paw(-a + 8, -23) +
+            f'<path d="M{-a - 17} 0 C{-a - 17} -26 {-a + 30} -25 {-a + long * .45} -20 C{a - 34} -19 {a - 20} -22 {a - 4} -14 V14 C{a - 20} 22 {a - 34} 19 {-a + long * .45} 20 C{-a + 30} 25 {-a - 17} 26 {-a - 17} 0 Z" fill="{c}" {edge}/>'
+            f'<path d="M{a - 12} -11 L{a - 7} -28 L{a + 8} -17 Z M{a - 12} 11 L{a - 7} 28 L{a + 8} 17 Z" fill="{c}" {edge}/><ellipse cx="{a}" rx="18" ry="19" fill="{c}" {edge}/>'
+            f'<path d="M{a - 9} -12 L{a - 6} -20 L{a + 1} -16 M{a - 9} 12 L{a - 6} 20 L{a + 1} 16" fill="none" stroke="#c98a8a" stroke-width="2"/>'
+            f'<path d="M{a + 18} 0 h.1" stroke="#e9a0a0" stroke-width="5"/><path d="{eyes}" fill="none" stroke="#fdf8ec" stroke-width="{2.2 if asleep else 4.5}"/></g>')
+
+
 def round_table(s, x, y, r, rows=0, columns=0, k=1.0, turn=0, eggs=True, flat=.46, high=74):
     """The turning table from the side, with a tray on it. (x, y) is the middle of its top, and its feet stand at y + high. The tray lies as in market.tray, seen from a low place."""
     s.add(f'<path d="M{x - r * .2} {y} L{x - r * .16} {y + high} H{x + r * .16} L{x + r * .2} {y} Z" fill="{DARK}"/><path d="M{x - r * .46} {y + high} Q{x} {y + high - 26} {x + r * .46} {y + high}" fill="none" stroke="{DARK}" stroke-width="13" stroke-linecap="round"/>')

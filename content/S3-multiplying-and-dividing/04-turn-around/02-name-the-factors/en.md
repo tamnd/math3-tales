@@ -15,15 +15,15 @@ Oliver counts nests until he has found a tray with eighteen. He carries it to th
 
 ![Count the nests. Then look at the shelf. What is wrong?](figs/02-en.svg)
 
-Mina counts too. Eighteen. It is the right number, and it is the wrong tray. It is too long.
+Mina counts too. Eighteen. It is the right number, and it is the wrong tray. It is too long. Oliver stands it on its end. Now it is too high.
 
 So Oliver goes back. He counts even more carefully than before, and he finds another tray with eighteen nests.
 
-First Oliver comes round the corner. The end of the tray comes round the corner a little later.
+First Oliver comes round the crates, and he walks backwards. The end of the tray comes round the crates a little later.
 
 ![How many rows has this tray, and how many nests are in the row?](figs/03-en.svg)
 
-It has 1 row of 18. Euclid the cat watches it go by from one end to the other. It is the right number again, and the tray is still longer than the first one.
+It has 1 row of 18. Euclid the cat watches it go by from one end to the other. It is the right number again, and the tray is even longer than the first one.
 
 Oliver looks at the label. He has done what it says, twice.
 
@@ -31,11 +31,11 @@ Oliver looks at the label. He has done what it says, twice.
 
 Mina opens her mouth to give a short answer. She shuts it again. What is missing on the label? What do *you* say?
 
-Oliver takes some eggs and lays them on the floor of the shelf, one beside the other, as far apart as the nests in a tray.
+Oliver takes some eggs and lays them on the bottom of the shelf, one beside the other. Round each egg he draws a chalk ring as large as a nest.
 
-![Six eggs fill the shelf from wall to wall. How many rows of six make eighteen?](figs/04-en.svg)
+![Six nests fill the shelf from wall to wall. How many rows of six make eighteen?](figs/04-en.svg)
 
-Oliver goes up the empty shelf with his finger, one row at a time. Six. Twelve. Eighteen.
+Oliver goes up the empty shelf with his finger, one row at a time. Six. Twelve. Eighteen. There the shelf ends.
 
 Now Oliver does not look for eighteen any more. He looks for 3 rows of 6. He finds them at once, and the tray goes into the shelf as if it had always lived there.
 
@@ -51,15 +51,19 @@ Mina takes her pencil. She writes a new label, and then one for each of the othe
 
 *Eighteen is one number, and more than one tray can make it.*
 
-The shortest tray is in its shelf, and the middle one leans against the wall. But nobody knows where to put the longest one, so it stays on the floor. Euclid lies down in it. He needs five nests for himself, and he leaves thirteen for other cats.
+The shortest tray is in its shelf, and the middle one leans against the wall. But nobody knows where to put the longest one, so it stays on the floor. Euclid lies down in it. He needs five nests for himself.
+
+![How many nests are left for other cats?](figs/09-en.svg)
+
+He is a friendly cat, and he would like some company. Thirteen nests are free. So far nobody has come.
 
 ::: {.verse}
 **The Label**
 
-| Eighteen, said the label, and not a word more.
+| The label said eighteen, and not a word more.
 | The tray was so long that its end was next door.
-| Two nines make eighteen, and so do three sixes.
-| One number alone is a label that tricks us.
+| Now three rows of six are the words on the sign,
+| and nobody brings us the two rows of nine.
 :::
 
 ## Now you
@@ -74,6 +78,8 @@ Ask a grown-up for 18 large beans, a pencil and some paper for labels.
 
 Mina has three trays with eighteen nests. Is there a fourth one? A tray that you only turn round is still the same tray.
 
+At the end, count the beans back into their bag. They are not for small mouths.
+
 ## The mathematical secret
 
 > The product tells how many there are. It does not tell how they lie. Only the two numbers that you multiply tell that.
@@ -84,12 +90,18 @@ The two numbers have a name. In 3 × 6 = 18 the **factors** are 3 and 6, and the
 
 1. A label says 5 × 4 = 20. Which numbers are the factors, and which number is the product?
 2. Which trays can have 7 nests? How do you know that you have found all of them?
-3. Three hens have 6 eggs each, and six hens have 3 eggs each. Where are there more eggs? And if one hen takes you to her nest, where would you like to be?
+3. On the left, three hens have 6 eggs each. On the right, six hens have 3 eggs each. Which side has more eggs? And if one hen takes you to her nest, which side would you like?
 
-![Two hen houses. What is the same, and what is not?](figs/07-en.svg)
+![Two families of hens. What is the same, and what is not?](figs/07-en.svg)
 
 ::: {.answers}
-**Answers.** At the table: there is no fourth tray. With 4 in a row, or with 5 in a row, some beans are left over. 1. The factors are 5 and 4, and the product is 20. 2. Only one tray: 1 row of 7. Try 2, 3, 4, 5 and 6 in a row: something is left over each time. 3. There are 18 eggs in both houses, because 3 × 6 and 6 × 3 have the same product. But it is not the same story. In the first house each nest has more eggs, and in the second house there are more hens to feed.
+**Answers.** At the table: there is no fourth tray. With 4, 5, 7 or 8 beans in a row, some beans are left over. With 6 or 9 in a row you get trays that Mina has. With 1, 2 or 3 in a row you get her trays too, only turned. With more than 9 in a row there are not enough beans for a second row, so all 18 must lie in one row, and she has that tray as well.
+
+1. The factors are 5 and 4, and the product is 20.
+
+2. Only one tray: 1 row of 7. If you stand it on its end, it has 7 rows of 1, but it is the same tray. Try 2, 3, 4, 5 and 6 in a row: something is left over each time.
+
+3. Both sides have 18 eggs, because 3 × 6 and 6 × 3 have the same product. But it is not the same story. On the left your hen shows you 6 eggs, and on the right only 3. And on the right there are more hens to feed.
 :::
 
 ## For the grown-up
@@ -102,6 +114,6 @@ The two numbers have a name. In 3 × 6 = 18 the **factors** are 3 and 6, and the
 
 ## History notes
 
-**The word factor.** In the year 1673 John Kersey wrote a book on algebra in English. In it he says what one of his words means. Two quantities that are to be multiplied one by the other, he says, "are called Factors". It is the oldest English book with the word in this sense that the list of our source has found. So Mina's labels are rather modern.
+**The word factor.** In the year 1673 John Kersey wrote a book on algebra in English. In it he says what one of his words means. Two quantities that are to be multiplied one by the other, he says, "are called Factors". It is the oldest English book with the word in this sense that the list of our source has found. Mina has never read it.
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)", MacTutor, University of St Andrews, mathshistory.st-andrews.ac.uk, opened on 1 January 2027.*

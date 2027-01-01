@@ -8,7 +8,8 @@ def trays(nests):
 
 if __name__ == '__main__':
     assert trays(18) == [(1, 18), (2, 9), (3, 6)]                                  # three trays and no fourth one
-    assert 18 % 4 and 18 % 5                                                       # with 4 or 5 in a row some beans are left
+    assert [n for n in range(1, 10) if 18 % n] == [4, 5, 7, 8]                     # so many in a row leave beans over, and 1, 2, 3, 6, 9 give the trays
+    assert all(2 * n > 18 for n in range(10, 19))                                  # more than 9 in a row: no second row
     assert list(range(6, 19, 6)) == [6, 12, 18]                                    # three rows of six fill the shelf
     assert trays(7) == [(1, 7)] and all(7 % n for n in range(2, 7))
     assert trays(12) == [(1, 12), (2, 6), (3, 4)]
