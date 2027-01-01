@@ -32,7 +32,7 @@ def jacket(x, y, k=1.0, turn=0):
             f'<path d="M0 -21 V27" fill="none"/><path d="M-22 6 H22" stroke="#fff7dc" stroke-width="6"/><path d="M-22 16 H22" stroke="{INK}" stroke-width="2.6"/><rect x="-4" y="12" width="8" height="8" fill="{CREAM}" stroke-width="1.6"/></g>')
 
 
-def someone(name, x, y, k, look=1, arm=None, dressed=False):
+def someone(name, x, y, k, look=1, arm=None, *, dressed=False):
     """One of them at (x, y), with or without a jacket."""
     who, other = PEOPLE[name]
     g = kit.person((who, other), x, y, k, look, arm)
@@ -87,7 +87,7 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     quay(s)
     for i, name in enumerate(names):
-        s.add(someone(name, 196 + 51 * i, 286, .98, 1 if i % 3 != 2 else -1, name in FIRST))
+        s.add(someone(name, 196 + 51 * i, 286, .98, 1 if i % 3 != 2 else -1, dressed=name in FIRST))
     for i in range(len(FIRST), ROW):
         s.add(jacket(58 + 117 * i, 352, .98))
     s.save('02', lang, t['some'])
@@ -96,7 +96,7 @@ def draw(lang, t, num):
     s = Sheet(700, 360)
     quay(s, 176)
     for i, name in enumerate(names):
-        s.add(someone(name, 62 + 96 * i, 322, 1.24, 1 if i < 4 else -1, -40 if i % 2 else None, name in WEARS))
+        s.add(someone(name, 62 + 96 * i, 322, 1.24, 1 if i < 4 else -1, -40 if i % 2 else None, dressed=name in WEARS))
     s.save('03', lang, t['none'])
 
     # 4: under the cat
