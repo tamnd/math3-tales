@@ -19,19 +19,25 @@ for row, lights in ((FOUR, 8), (FIVE, 10)):
 assert len(FOUR) + 0 == 4 and len(FIVE) + 0 == 5                        # none below
 
 
-def hand(x, y, k, up, sleeve, length=0):
-    """A hand with its fingertips on the line y. up: how many fingers are stretched, from the forefinger on, and five has the thumb too. length below 0 turns it over."""
+def hand(x, y, k, up, sleeve, length=0, turn=0, palm=False):
+    """A hand with its fingertips on the line y. up: how many fingers are stretched, from the forefinger on, and five has the thumb too. length below 0 turns it over.
+
+    With fewer than five the other fingers are folded: from the back nothing of them shows, and with palm the little finger and the thumb lie across the palm."""
     assert 1 <= up <= 5
     flip = -1 if length < 0 else 1
-    fingers = (-22, -7, 8, 22)
-    g = ''.join(f'<path d="M{a} 62 L{a * 1.25:.1f} {9 if i < up else 54}" stroke="{INK}" stroke-width="16" stroke-linecap="round"/>' for i, a in enumerate(fingers))
-    thumb = f'<path d="M-24 84 L{"-58 9" if up == 5 else "-10 72"}"'
-    shown = g + (thumb + f' stroke="{INK}" stroke-width="17" stroke-linecap="round" fill="none"/>' if up == 5 else '')
-    shown += f'<path d="M-32 60 Q-34 100 -18 116 H18 Q34 100 31 60 Z" fill="{kit.SKIN}" stroke="{INK}" stroke-width="2"/>'
-    shown += ''.join(f'<path d="M{a} 62 L{a * 1.25:.1f} {9 if i < up else 54}" stroke="{kit.SKIN}" stroke-width="12.5" stroke-linecap="round"/>' for i, a in enumerate(fingers))
-    shown += thumb + f' stroke="{kit.SKIN}" stroke-width="{13 if up == 5 else 12}" stroke-linecap="round" fill="none"/>'
+    fingers = list(enumerate((-22, -7, 8, 22)))[:up]
+    ends = [(f'M{a} 62 L{a * 1.25:.1f} 9', 16) for _, a in fingers] + ([('M-24 84 L-58 9', 17)] if up == 5 else [])
+    stroke = lambda d, colour, w: f'<path d="{d}" stroke="{colour}" stroke-width="{w}" stroke-linecap="round" fill="none"/>'
+    shown = ''.join(stroke(d, INK, w) for d, w in ends)
+    shown += f'<path d="M-32 60 Q-34 100 -18 116 H18 Q34 100 31 60 Q24 55 14 58 Z" fill="{kit.SKIN}" stroke="{INK}" stroke-width="2"/>'
+    shown += ''.join(stroke(d, kit.SKIN, w - 4) for d, w in ends)
+    if palm:
+        shown += ''.join(f'<path d="M{a - 6.5} 66 q0 -7 6.5 -7 t6.5 7 V80 q0 6 -6.5 6 t-6.5 -6 Z" fill="{kit.SKIN}" stroke="{INK}" stroke-width="1.8"/>' for a in (-22, -7, 8, 22)[up:])
+        shown += stroke('M-22 98 Q-6 92 14 82', INK, 15) + stroke('M-24 99 Q-6 92 14 82', kit.SKIN, 11.5)
+    elif up < 5:
+        shown += ''.join(f'<ellipse cx="{a * 1.25:.1f}" cy="9" rx="3.8" ry="5" fill="#fbe6d2" stroke="{INK}" stroke-width="1"/>' for _, a in fingers)
     shown += f'<path d="M-22 112 H22 L26 160 H-26 Z" fill="{sleeve}" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y}) scale({k} {k * flip})">{shown}</g>'
+    return f'<g transform="translate({x} {y}) scale({k * flip} {k}) rotate({turn})">{shown}</g>'
 
 
 TEXT = {
@@ -82,11 +88,12 @@ def draw(lang, t, num):
     # 5: ten lights and ten fingers
     s = Sheet(700, 430)
     evening(s)
-    small = [82 + 80 * i for i in range(len(FIVE))]
+    small = [44 + 72 * i for i in range(len(FIVE))]
     hang(s, small)
-    s.rect(462, 0, 238, 430, '#fbf3e2')
-    s.line(462, 0, 462, 430, DARK, 3)
-    s.add(hand(584, 215, 1.28, 5, '#d9a41c', 1), hand(584, 215, 1.28, 5, '#d9a41c', -1))
+    s.rect(372, 0, 328, 430, '#fbf3e2')
+    s.line(372, 0, 372, 430, DARK, 3)
+    for length in (1, -1):
+        s.add(hand(537, 222, 1, 5, '#d9a41c', length, 90))
     s.save('05', lang, t['hands'])
 
     # 6: the paw
@@ -96,9 +103,10 @@ def draw(lang, t, num):
     for rx in (40, 120, 210, 310, 420, 540):
         s.add(f'<ellipse cx="560" cy="332" rx="{rx}" ry="{rx * .2:.0f}" fill="none" stroke="#86abbd" stroke-width="3" clip-path="url(#w)"/>')
     s.add(f'<defs><clipPath id="w"><rect x="0" y="{WATER + 3}" width="700" height="{430 - WATER}"/></clipPath></defs>')
-    s.path('M588 352 Q592 326 628 322 H700 V430 H588 Z', fill='#77808a', stroke=INK, width=2.4)
-    s.add(kit.cat(648, 326, 1.05, '#15171c', -1))
-    s.add('<path d="M640 312 Q606 312 574 334" fill="none" stroke="#15171c" stroke-width="10" stroke-linecap="round"/>')
+    s.path('M606 430 Q598 356 622 342 H700 V430 Z', fill='#77808a', stroke=INK, width=2.4)
+    s.add(kit.cat(654, 346, 1.75, '#15171c', -1))
+    s.add('<path d="M642 306 Q612 300 582 326" fill="none" stroke="#15171c" stroke-width="17" stroke-linecap="round"/><ellipse cx="572" cy="331" rx="17" ry="11" fill="#15171c"/>'
+          '<path d="M561 330 v8 M569 331 v9 M577 331 v9" stroke="#aebac4" stroke-width="2" stroke-linecap="round"/>')
     s.save('06', lang, t['paw'])
 
     # 7: now you
@@ -107,7 +115,7 @@ def draw(lang, t, num):
     s.rect(210, 26, 280, 250, WOOD, DARK, 2.4, r=12)
     s.rect(226, 42, 248, 218, '#d6e8ee', DARK, 1.6, r=5)
     s.path('M246 210 L330 58 M262 226 L286 184', stroke='#fff', width=6, opacity=0)
-    s.add(hand(350, 86, 1.05, 3, '#2f6f8f'))
+    s.add(hand(350, 86, 1.05, 3, '#2f6f8f', palm=True))
     s.rect(210, 260, 280, 16, WOOD, DARK, 2)
     s.rect(0, 276.5, 700, 144, '#e7efe2')
     s.add(hand(350, 292, 1.3, 3, '#2f6f8f'))
