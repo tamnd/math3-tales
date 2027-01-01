@@ -34,7 +34,7 @@ Facts of the chapter: Ulla sits behind door 100 of the white lighthouse. She is 
 - Pictures: the label, five people, where to fold, the sign at the fold, both strips, the empty fields, fifty people, the strip at home.
 
 ## 2.5 Two Captains and One Crane / Hai thuyền trưởng, một cần cẩu
-- Seen first: a quarrel under a crane. Hand: lay strips under each other. Sentence: "The first place where they differ decides." / "Chỗ khác nhau đầu tiên quyết định." End: the cat hangs last in the crane.
+- Seen first: a quarrel under a crane. Hand: lay strips under each other. Sentence: "The first place where they differ decides." / "Hàng đầu tiên khác nhau quyết định." End: the cat hangs last in the crane.
 - Numbers in grams: 98 765 < 102 345, 346 012 > 345 678, 4400.
 - Pictures: the quarrel, two labels, the strips, after 99 999, the second pair, the place that decides, the cat, two numbers at home.
 
