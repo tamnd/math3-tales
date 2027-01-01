@@ -64,14 +64,15 @@ def bundle(x, y, k=1.0, turn=0, ghost=False):
 
 
 def raft(x, y, k=1.0, turn=0, ghost=False):
-    """Ten red bundles side by side with one broad blue band: a hundred. It is 130 k wide and 120 k high and stands on (x, y)."""
+    """Ten red bundles side by side with one broad blue band: a hundred. Each bundle has its own ends and its own red band. It is 130 k wide and 120 k high and stands on (x, y)."""
     g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke-linejoin="round">'
     if ghost:
         return g + f'<rect x="-64" y="-118" width="128" height="118" rx="6" fill="none" stroke="{BLUE_EDGE}" stroke-width="3.4" stroke-dasharray="10 7"/></g>'
     for i in range(10):
         a = -65 + 13 * i
-        g += (f'<path d="M{a + .8} 0 V-108 Q{a + 6.5} -126 {a + 12.2} -108 V0 Z" fill="{WILLOW}" stroke="{WILLOW_EDGE}" stroke-width="2"/><ellipse cx="{a + 6.5}" cy="-110" rx="3.6" ry="4.4" fill="{CUT}"/>'
-              f'<rect x="{a + .8}" y="-96" width="11.4" height="15" fill="{RED}" stroke="{RED_EDGE}" stroke-width="1.5"/>')
+        g += f'<path d="M{a + .8} 0 V-100 H{a + 12.2} V0 Z" fill="{WILLOW}" stroke="{WILLOW_EDGE}" stroke-width="2"/><path d="M{a + 4.6} -2 V-98 M{a + 8.4} -2 V-98" stroke="{WILLOW_EDGE}" stroke-width="1"/>'
+        g += ''.join(f'<circle cx="{a + b:.1f}" cy="{c}" r="2.5" fill="{CUT}" stroke="{WILLOW_EDGE}" stroke-width="1.1"/>' for b, c in ((6.5, -110), (4.4, -106), (8.6, -106), (2.6, -101), (6.5, -101), (10.4, -101)))
+        g += f'<rect x="{a - .2}" y="-90" width="13.4" height="13" rx="2.5" fill="{RED}" stroke="{RED_EDGE}" stroke-width="1.5"/>'
     return g + f'<rect x="-69" y="-62" width="138" height="30" rx="5" fill="{BLUE}" stroke="{BLUE_EDGE}" stroke-width="2.6"/>{knot(36, -47, BLUE, BLUE_EDGE, 1.5)}</g>'
 
 

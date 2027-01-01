@@ -7,7 +7,7 @@ by: "Chiếc thuyền hồng"
 
 Thuyền về bến rồi.
 
-Thuyền nằm cạnh nhau dọc cầu tàu. Thỉnh thoảng chiếc này lại huých chiếc kia một cái, y như đàn vịt.
+Thuyền nằm cạnh nhau dọc bến. Thỉnh thoảng chiếc này lại huých chiếc kia một cái, y như đàn vịt.
 
 ![Có mấy chiếc thuyền? Em chạm ngón tay vào từng chiếc nhé.](figs/01-vi.svg)
 
@@ -41,7 +41,7 @@ Vào thuyền đỏ!
 
 Thế là vương miện lại sang thuyền đỏ. Thuyền hồng trông buồn thiu.
 
-Mèo Euclid nãy giờ vẫn nhìn theo chiếc vương miện. Chú nhảy phốc theo.
+Mèo Euclid nãy giờ vẫn dán mắt vào chiếc vương miện. Phốc! Chú nhảy sang thuyền đỏ.
 
 Cộp! Thuyền đỏ va vào thuyền xanh. Thuyền xanh va vào thuyền vàng. Cộp, cộp, cộp! Chẳng còn chiếc nào nằm ở chỗ cũ.
 
@@ -84,15 +84,15 @@ Vương miện giấy bé quá, cả đoàn thuyền đội sao vừa. Hai bạn
 
 | Đếm từ hải đăng,
 | Đếm từ gốc sồi,
-| Đếm ngược, đếm xuôi,
-| Đếm từ giữa bến.
-| Chẳng ai mới đến,
-| Chẳng ai ra khơi,
-| Nghe số cuối thôi:
-| Sáu thuyền, đủ cả!
+| Hay đếm một hồi
+| Từ thuyền giữa bến.
+| Mèo ta có đến
+| Xô dạt khắp nơi,
+| Số cuối đây rồi:
+| Sáu thuyền cả thôi!
 :::
 
-Cuối cầu tàu, giáo sư Abel đang câu cá.
+Ở cuối bến, giáo sư Abel đang câu cá.
 
 "Ông câu được mấy con rồi ạ?" Alice hỏi.
 
@@ -106,7 +106,7 @@ Còn chiếc vương miện giấy? Euclid giữ luôn. Hai bạn cũng đếm c
 
 ## Đến lượt em
 
-Em tìm trong bếp mấy thứ chẳng giống nhau: cái cốc, cái thìa, quả chanh, củ khoai tây, miếng bọt biển, cái vung nồi và một chiếc tất. (Tất thì không ở trong bếp. Nhưng hôm nay tất cũng được vào chơi.) Lấy một dải giấy dán thành vòng tròn. Đó là vương miện.
+Em tìm trong bếp mấy thứ chẳng giống nhau: cái cốc, cái thìa, quả chanh, củ khoai tây, miếng rửa bát, cái vung nồi và một chiếc tất. (Tất thì không ở trong bếp. Nhưng hôm nay tất cũng được vào chơi.) Lấy một dải giấy dán thành vòng tròn. Đó là vương miện.
 
 ![Thứ nào nhận số cuối cùng?](figs/08-vi.svg)
 
@@ -122,7 +122,7 @@ Xong rồi, em lấy một sợi dây dài vòng quanh tất cả. Nói lại s�
 
 > Đếm mỗi thứ một số, không sót thứ nào. Số cuối cùng cho biết có tất cả bao nhiêu. Em bắt đầu từ đâu cũng được.
 
-Đó là **số lượng**. Số thuyền là 6.
+Có tất cả bao nhiêu, đó gọi là **số lượng**. Số thuyền là 6.
 
 ## Thử nghĩ xem
 
@@ -136,7 +136,7 @@ Xong rồi, em lấy một sợi dây dài vòng quanh tất cả. Nói lại s�
 
 ## Dành cho người lớn
 
-**Ý chính.** Khi đếm, mỗi vật ứng với một số, và số cuối cùng là của cả nhóm chứ không phải của vật cuối cùng. Đếm theo thứ tự nào cũng được, vì vẫn từng ấy vật thì vẫn dùng hết từng ấy số. Sau này bé đếm tiếp từ một nhóm có sẵn, hay đổi chỗ các số khi cộng, đều dựa vào ý này.
+**Ý chính.** Khi đếm, mỗi vật ứng với một số, và số cuối cùng là của cả nhóm chứ không phải của vật cuối cùng. Đếm theo thứ tự nào cũng được: chừng nào số vật chưa đổi thì đếm kiểu gì cũng hết từng ấy số. Sau này bé đếm tiếp từ một nhóm có sẵn, hay đổi chỗ các số khi cộng, đều dựa vào ý này. Có một chỗ dễ lẫn: "chiếc thứ sáu" chỉ là một chiếc, và đếm từ đầu kia thì lại là chiếc khác. Còn "sáu chiếc" là cả đoàn.
 
 **Khi bé nhầm.** Bé đếm xong, hãy hỏi: "Có tất cả mấy cái?" Có bé đếm lại từ đầu, có bé chỉ vào cái cuối và bảo: "Cái này là sáu." Đừng sửa ngay. Hãy hỏi: "Thế nếu đếm từ đằng kia thì sao?" Nếu một chiếc thuyền bị đếm hai lần, hãy hỏi: "Chiếc này có số chưa nhỉ?"
 
@@ -144,6 +144,6 @@ Xong rồi, em lấy một sợi dây dài vòng quanh tất cả. Nói lại s�
 
 ## Ghi chú lịch sử
 
-**Đếm đến mũi.** Người Oksapmin sống ở vùng núi New Guinea. Theo cách đếm cổ của họ, mỗi số mang tên một chỗ trên người. Họ đếm từ một ngón tay cái, qua các ngón tay, lên cánh tay, lên mặt, rồi xuống đến ngón út của bàn tay bên kia. Tất cả có 27 chỗ. Số 14 là cái mũi. Vậy nếu đếm lợn mà dừng ở mũi thì có 14 con lợn, chứ chẳng con nào là cái mũi cả. Bắt đầu từ tay trái hay tay phải đều được. Đằng nào thì ở giữa cũng là cái mũi.
+**Đếm đến mũi.** Người Oksapmin sống ở vùng núi New Guinea. Theo cách đếm cổ của họ, mỗi số mang tên một chỗ trên người. Họ đếm từ một ngón tay cái, qua các ngón tay, lên cánh tay, lên mặt, rồi xuống đến ngón út của bàn tay bên kia. Tất cả có 27 chỗ. Số 14 là cái mũi. Vậy nếu đếm lợn mà dừng ở mũi thì có 14 con lợn, chứ chẳng con nào là cái mũi cả.
 
 *Nguồn: Geoffrey B. Saxe, Đại học California, Berkeley, "Oksapmin Counting System", culturecognition.com, mở ngày 1 tháng 1 năm 2027.*
