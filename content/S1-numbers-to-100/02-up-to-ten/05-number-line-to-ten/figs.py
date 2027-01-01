@@ -3,7 +3,7 @@
 The shore is at the left, and the post at the shore is 0. All steps are equal.
 """
 import kit
-from landing import CREAM, DARK, INK, RUST, WOOD, bucket, cloud, jetty, jump, waves
+from landing import CREAM, DARK, INK, RUST, bucket, cloud, jetty, jump, waves
 from sheet import Sheet, both
 
 LAST, NOTE = 10, 4                                                                 # the note says: four jumps from the shore

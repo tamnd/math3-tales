@@ -3,7 +3,7 @@
 Seats 1 to 5 are the front bench from the left, nearer to the reader. Seats 6 to 10 are the bench behind. Carla has no seat.
 """
 import kit
-from landing import CREAM, DARK, INK, WOOD, cloud, ferry, head, oak, seat, waves
+from landing import DARK, INK, WOOD, cloud, ferry, head, oak, seat, waves
 from sheet import Sheet, both
 
 ANYWHERE = {1: 'red', 3: 'blue', 4: 'yellow', 6: 'purple', 7: 'green', 9: 'dark', 10: 'rust'}     # seat: hat

@@ -2,8 +2,8 @@
 
 Front bench first: n passengers sit on the seats 1 to n. Each answer of a picture puzzle is counted here.
 """
-from landing import CREAM, CRATE, DARK, INK, RUST, WOOD, bucket, cloud, duck, ferry, goose, head, jetty, stack, waves
 import kit
+from landing import CRATE, CREAM, DARK, INK, RUST, WOOD, bucket, cloud, duck, ferry, goose, head, jetty, stack, waves
 from sheet import Sheet, both
 
 PAINT = '#1f5f8b'
@@ -131,7 +131,7 @@ def draw(lang, t, num):
     order = [0, 1, 2, 3, 4, 5, 6, None, 8, 9, 10]
     assert [BACK if n is None else n for n in order] == list(range(11))
     places = [(18 + 136 * i, 14) for i in range(5)] + [(18 + 136 * i, 120) for i in range(5)] + [(290, 226)]
-    for n, (x, y) in zip(order, places):
+    for n, (x, y) in zip(order, places, strict=True):
         card(s, x, y, n, BACK if n is None else None)
     s.save('02', lang, t['cards'])
 

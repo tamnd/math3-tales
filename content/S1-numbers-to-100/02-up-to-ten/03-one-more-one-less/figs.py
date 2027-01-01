@@ -11,7 +11,7 @@ GAP = 6                                                                         
 SHIP = dict(hull=5, bridge=1)                                                      # Oliver stands on the bridge
 TOWERS = [1, 2, 3, 4]                                                              # the books on the table
 
-assert all(b == a + 1 for a, b in zip(STAIR, STAIR[1:])) and GAP in STAIR
+assert all(b == a + 1 for a, b in zip(STAIR, STAIR[1:], strict=False)) and GAP in STAIR
 assert SHIP['hull'] + SHIP['bridge'] == GAP and SHIP['hull'] == GAP - 1            # without the bridge the gap is filled only as high as its neighbour
 assert sum(TOWERS) == 10
 CAT, NEW = '#26241f', '#f0a65c'
