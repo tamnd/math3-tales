@@ -11,7 +11,7 @@ One step of the white line is 1 cm, and the line has 1000 steps, so it is 10 m
 - **Sentence:** Whose hand? / Tay của ai?
 - **Facts:** Oliver's hand is 15 cm and William's hand is 24 cm. The gap is 120 cm, and that is 8 small hands or 5 big ones. The wrong table is 192 cm.
 - **Mistake:** both count to eight, and nobody asks whose hand it is.
-- **Pictures:** 1 eight small hands in the gap; 2 eight big hands on a plank; 3 the table that does not go in; 4 two hands on the white line; 5 eight small hands on the line; 6 the table that fits; 7 one table with two rows of hands; 8 a hand on the table at home.
+- **Pictures:** 1 eight small hands in the gap; 2 eight big hands on a plank; 3 the table that does not go in; 4 two hands on the white line, each with its thumb at the 0; 5 eight small hands on the line; 6 the table that fits; 7 one table with two rows of hands; 8 a hand on the table at home.
 
 ## 9.2 The Ruler without a Beginning
 
@@ -29,7 +29,7 @@ One step of the white line is 1 cm, and the line has 1000 steps, so it is 10 m
 - **Sentence:** Two what? / Hai gì cơ?
 - **Facts:** 2 cm and 2 m. 5 m 9 cm are 509 cm, and the wrong number is 59. One metre goes up to the eyes of Alice, who is 118 cm tall.
 - **Mistake:** a number without its unit, and two numbers that are pushed together.
-- **Pictures:** 1 the hole; 2 two centimetres; 3 the beard; 4 two metres on the line; 5 the doorway; 6 two heaps of rods; 7 what falls out of the beard; 8 one metre beside Alice.
+- **Pictures:** 1 the hole; 2 two centimetres; 3 the beard; 4 two metres on the line, with one mark for every ten steps; 5 the doorway; 6 two heaps of rods; 7 what falls out of the beard; 8 one metre beside Alice, with the string held straight by a helper.
 
 ## 9.4 A Cat Forty Metres Long
 
@@ -38,7 +38,7 @@ One step of the white line is 1 cm, and the line has 1000 steps, so it is 10 m
 - **Sentence:** Finger, hand or big step? / Ngón tay, gang tay hay bước dài?
 - **Facts:** the signs say 15 m, 2 cm and 40 m. True are 15 cm, 2 m and 40 cm. A finger is about 1 cm wide, and a big step is about 1 m.
 - **Mistake:** the number is right and the unit is not.
-- **Pictures:** 1 the sign; 2 a cat of 40 m; 3 three signs; 4 finger, hand and step; 5 a pencil of 15 m; 6 a door of 2 cm; 7 the cat and three hands; 8 the cat stretches; 9 five things with two boxes each.
+- **Pictures:** 1 the sign; 2 a cat of 40 m; 3 three signs; 4 finger, hand and step; 5 a pencil of 15 m; 6 a door of 2 cm; 7 the cat beside a finger, a hand and a big step; 8 the cat stretches; 9 five things with two boxes each.
 
 ## 9.5 The Plank with Two Names
 

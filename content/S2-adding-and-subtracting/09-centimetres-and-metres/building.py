@@ -62,8 +62,9 @@ def span(x, y, w, who='oliver', below=True):
     thumb = 'M10 23 Q20 35 27 51 T46 76'                                         # short and thick, and it begins low at the palm
     g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k:.3f} {k * flip:.3f})" stroke-linecap="round" stroke-linejoin="round" fill="none">'
     palm = '<path d="M38 42 H68 L66 78 H42 Z" {}/>'
-    g += f'<path d="{d}" stroke="{INK}" stroke-width="14"/><path d="{thumb}" stroke="{INK}" stroke-width="20"/>' + palm.format(f'stroke="{INK}" stroke-width="18"')
-    g += f'<path d="{d}" stroke="{kit.SKIN}" stroke-width="9.6"/><path d="{thumb}" stroke="{kit.SKIN}" stroke-width="15.6"/>' + palm.format(f'stroke="{kit.SKIN}" stroke-width="13.4" fill="{kit.SKIN}"')
+    for colour, thin, thick, edge, extra in ((INK, 14, 20, 18, ''), (kit.SKIN, 9.6, 15.6, 13.4, f' fill="{kit.SKIN}"')):
+        g += f'<path d="{d}" stroke="{colour}" stroke-width="{thin}"/><path d="{thumb}" stroke="{colour}" stroke-width="{thick}"/>'
+        g += palm.format(f'stroke="{colour}" stroke-width="{edge}"{extra}')
     g += f'<path d="M5.5 25 Q5 18.5 11 18.5 Q15 19 16 24" stroke="{INK}" stroke-width="1.6"/>'
     g += f'<path d="M36 86 H72 L75 116 H33 Z" fill="{sleeve}" stroke="{INK}" stroke-width="3"/>'
     if who == 'oliver':
