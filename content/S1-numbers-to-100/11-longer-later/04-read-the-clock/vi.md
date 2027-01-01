@@ -19,7 +19,7 @@ Rồi cậu chạy một mạch trở lại. Việc đầu tiên là nhìn đồ
 
 Kim dài chỉ thẳng xuống số 6. Thế là rưỡi. Cái ấy thì Oliver biết.
 
-Còn kim ngắn? Kim ngắn không ở số 2 nữa. Sắp đến số 3.
+Còn kim ngắn? Kim ngắn không ở số 2 nữa. Phía trước nó là số 3.
 
 "3 giờ rưỡi!" Oliver kêu lên.
 
@@ -35,31 +35,33 @@ Oliver có muộn thật không? Em nghĩ sao?
 
 Alice nhảy lên bờ, chạy theo, túm lấy túi bánh.
 
-Cậu bảo đã 3 giờ rưỡi mất rồi, giọng bé xíu.
+"3 giờ rưỡi mất rồi," Oliver nói, giọng bé xíu.
 
-Bác Carla chẳng bảo đúng, cũng chẳng bảo sai. Bác mở mặt kính đồng hồ, vặn kim lùi lại 2 giờ đúng.
+Bác Carla chẳng bảo đúng, cũng chẳng bảo sai. Bác kê một cái thùng gỗ dưới đồng hồ cho Oliver đứng. Bác mở mặt kính, vặn kim lùi về 2 giờ đúng.
 
 "Cháu đặt ngón tay lên kim dài," bác nói. "Cháu đẩy đi một vòng, mắt thì nhìn kim ngắn."
 
 Oliver đẩy. Kim dài chạy qua số 1, số 2, số 3, số 4, số 5, xuống đến số 6.
 
-Còn kim ngắn? Kim ngắn chỉ nhích một chút. Đã rời số 2. Chưa tới số 3. Kim ngắn đứng ở giữa.
+![Kim dài đã đi được bao nhiêu vòng? Còn kim ngắn bây giờ ở đâu?](figs/04-vi.svg)
+
+Kim dài mới đi được nửa vòng. Rưỡi nghĩa là thêm một nửa.
+
+Còn kim ngắn? Kim ngắn chỉ nhích một chút. Nó cũng mới đi nửa đường, từ số 2 đến số 3. Kim ngắn đứng ở giữa.
 
 *Kim ngắn vừa qua số mấy?*
 
-"Số 2 ạ," Oliver nói. "Mới qua số 2 thôi!"
+"Số 2 ạ," Oliver nói. "Số 2 thôi!"
 
-Vậy là 2 giờ rưỡi.
+Vậy là 2 giờ rưỡi. 2 giờ, thêm một nửa nữa.
 
 Cậu đẩy tiếp, lên phía bên kia. Khi kim dài trở lại số 12 thì kim ngắn tới số 3. Lúc ấy mới là 3 giờ đúng.
 
-![Em đưa ngón tay theo kim ngắn, từ đồng hồ này sang đồng hồ kia.](figs/04-vi.svg)
+![Em đưa ngón tay theo kim ngắn, từ đồng hồ này sang đồng hồ kia.](figs/05-vi.svg)
 
-"Thế là cháu có muộn đâu," Oliver nói. "Cháu đến đúng giờ, rồi cháu lại đi về."
+"Thế là cháu có muộn đâu," Oliver nói. "Cháu đến vừa kịp, rồi cháu lại đi về."
 
 Bác Carla vặn kim về đúng chỗ. "Đồng hồ chẳng chờ ai cả," bác nói. "Con đò thì chờ cháu đấy."
-
-*Nhìn xem kim ngắn vừa từ đâu đi, đừng nhìn chỗ kim sắp đến.*
 
 ::: {.verse}
 **Hai chiếc kim**
@@ -74,9 +76,9 @@ Bác Carla vặn kim về đúng chỗ. "Đồng hồ chẳng chờ ai cả," b�
 | Hai rưỡi, chưa phải ba!
 :::
 
-Thế là mọi người xuống đò. Bác Carla cầm lấy mái chèo dài.
+Thế là mọi người xuống đò. Bác Carla cầm lấy mái chèo đỏ dài.
 
-![Bây giờ trên đò có những ai?](figs/05-vi.svg)
+![Bây giờ trên đò có những ai?](figs/06-vi.svg)
 
 Đi được nửa đường, Oliver mở túi. Bánh mì vẫn còn nóng.
 
@@ -84,10 +86,10 @@ Thế là mọi người xuống đò. Bác Carla cầm lấy mái chèo dài.
 
 Em vẽ một vòng tròn to trên giấy, rồi viết mười hai số ở bên trong như mặt đồng hồ. Nhờ người lớn viết giúp số 12, số 3, số 6, số 9. Bốn số ấy viết trước. Xé hai dải giấy làm kim, một dải ngắn, một dải dài.
 
-![Đồng hồ giấy này chỉ mấy giờ?](figs/06-vi.svg)
+![Đồng hồ giấy này chỉ mấy giờ?](figs/07-vi.svg)
 
-1. Đặt kim cho 2 giờ đúng. Kim dài ở số 12, kim ngắn ở số 2.
-2. Lấy ngón tay đẩy kim dài đi xuống số 6. Người kia cho kim ngắn nhích theo, thật chậm.
+1. Đặt kim cho 2 giờ đúng. Kim dài ở số 12, kim ngắn ở số 2. Lấy một ngón tay giữ hai kim ở giữa đồng hồ cho khỏi trượt.
+2. Đẩy kim dài đi xuống số 6. Thế là nửa vòng. Người kia cho kim ngắn nhích theo, thật chậm.
 3. Dừng lại. Hỏi: "Kim ngắn vừa qua số mấy?" Em nói xem là mấy giờ.
 4. Đẩy tiếp lên số 12. Bây giờ kim ngắn phải ở đâu?
 
@@ -97,7 +99,7 @@ Làm lại từ một số khác, rồi đổi vai cho nhau.
 
 > Giờ đúng thì kim dài ở số 12, kim ngắn chỉ vào một số. Giờ rưỡi thì kim dài ở số 6, kim ngắn đứng giữa hai số. Em đọc số mà kim ngắn vừa qua.
 
-Kim ngắn còn gọi là **kim giờ**, kim dài còn gọi là **kim phút**. Ta nói **2 giờ đúng**, rồi **2 giờ rưỡi**, rồi **3 giờ đúng**.
+Kim ngắn còn gọi là **kim giờ**, kim dài còn gọi là **kim phút**. Lúc rưỡi, kim dài mới đi được **một nửa** vòng. Ta nói **2 giờ đúng**, rồi **2 giờ rưỡi**, rồi **3 giờ đúng**.
 
 ## Thử nghĩ xem
 
@@ -111,14 +113,14 @@ Kim ngắn còn gọi là **kim giờ**, kim dài còn gọi là **kim phút**. 
 
 ## Dành cho người lớn
 
-**Ý chính.** Hai kim lúc nào cũng cùng chạy. Kim dài đi hết một vòng thì kim ngắn nhích từ số này sang số sau. Vì vậy lúc rưỡi, kim ngắn không thể chỉ đúng vào một số. Bé đã tận mắt nhìn thấy điều này thì không cần học thuộc quy tắc nào nữa.
+**Ý chính.** Hai kim lúc nào cũng cùng chạy. Kim dài đi hết một vòng thì kim ngắn nhích từ số này sang số sau. Lúc rưỡi, kim dài mới đi nửa vòng, nên kim ngắn cũng mới đi nửa đường, không thể chỉ đúng vào một số. Hãy vặn kim một chiếc đồng hồ cho bé xem.
 
-**Khi bé nhầm.** Nhầm nhiều nhất là đọc số sắp tới, và cũng dễ hiểu: mắt ta hay nhìn về phía trước. Đừng nói luôn giờ đúng. Cùng bé vặn kim lùi lại giờ đúng trước đó rồi hỏi: "Kim ngắn đi từ đâu? Đã tới số kia chưa?"
+**Khi bé nhầm.** Bé có thể đọc số đứng phía trước kim ngắn, như Oliver. Đừng nói luôn đáp án. Cùng bé vặn kim lùi về giờ đúng trước đó rồi hỏi: "Kim ngắn đi từ đâu? Đã tới số kia chưa?"
 
 **Ngày mai.** Cùng bé nhìn đồng hồ có kim vào lúc giờ đúng, rồi nhìn lại vào lúc giờ rưỡi, chẳng hạn trước và sau bữa ăn. Chỉ hỏi về kim ngắn: "Kim ngắn nhích đến đâu rồi?"
 
 ## Ghi chú lịch sử
 
-**Kẻ trộm nước.** Khi chưa có đồng hồ có kim, người ta xem giờ bằng nước. Người ta đổ đầy nước vào một cái bình đá có lỗ nhỏ gần đáy. Nước nhỏ ra từng giọt, lúc nào cũng nhanh chậm gần như nhau. Nhìn mực nước là biết đã qua bao lâu. Có một chiếc bình như thế nằm trong mộ một vị vua Ai Cập, chôn cách đây chừng 3500 năm. Sau này người Hy Lạp cũng dùng, và họ gọi đồng hồ nước là "kẻ trộm nước". Về sau có chiếc biết rung chuông, có chiếc biết mở cánh cửa nhỏ cho mấy hình người tí hon ló ra.
+**Kẻ trộm nước.** Thời chưa có đồng hồ kim, người ta xem giờ bằng nước. Người ta đổ đầy nước vào một cái bình đá có lỗ nhỏ gần đáy. Nước nhỏ ra từng giọt, lúc nào cũng đều đều như nhau. Nhìn mực nước là biết đã qua bao lâu. Có một chiếc bình như thế nằm trong mộ một vị vua Ai Cập, chôn cách đây chừng 3500 năm. Sau này người Hy Lạp cũng dùng, và họ gọi đồng hồ nước là "kẻ trộm nước". Về sau có chiếc biết rung chuông, có chiếc biết mở cánh cửa nhỏ cho mấy hình người tí hon ló ra.
 
 *Nguồn: Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ, "A Walk Through Time: Early Clocks", nist.gov, mở ngày 1 tháng 1 năm 2027.*
