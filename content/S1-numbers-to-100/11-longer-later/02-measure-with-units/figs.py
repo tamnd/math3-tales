@@ -6,17 +6,18 @@ import kit
 from landing import CREAM, DARK, INK, RUST, WOOD, duck, ferry_side, foam, guest, harbour, rope, waves
 from sheet import Sheet, both
 
-ABEL, OLIVER, HOLE = 3, 2, 2                                                       # the length of each shoe and of each hole, in parts
+ABEL, OLIVER, HOLE = 3, 2, 3                                                       # the length of each shoe and of each hole, in parts
 NEED = 6 * ABEL                                                                    # from the post to the hook of the ferry when it lies at the ladder
 SHORT, LONG = 6 * OLIVER, 6 * OLIVER + 5 * HOLE
-SPOON, FORK, TABLE = 150, 120, 600
 
 assert NEED == 9 * OLIVER == 18                                                    # six large shoes are as long as nine small ones
 assert SHORT == 4 * ABEL < NEED < LONG                                             # the first rope is too short, the second one is too long
-assert TABLE == 4 * SPOON == 5 * FORK
 
 PURPLE, TEAL = '#7d6aa6', '#3f93ad'
-POST, WATER, PART = 74, 288, 18                                                    # the scene at the landing: the post, the water line, and one part of rope
+SIZE = .72                                                                         # the ferry in the scene is 260 * SIZE wide
+LADDER = 52                                                                        # so far behind the front end of the ferry stands the ladder when everything is right
+assert (LONG - NEED) * 15 > LADDER + 17 + 40                                       # with the long rope there is open water between the ladder and the ferry
+POST, WATER, PART = 60, 288, 15                                                    # the scene at the landing: the post, the water line, and one part of rope
 
 
 def shoe(x, y, length, colour):
@@ -53,13 +54,13 @@ def frayed(s, x, y, side):
 def mooring(s, part=None, old=False, aside=0):
     """The landing with the post, the ladder and the ferry. part: the length of the rope in parts. With a rope that reaches, the ferry hangs at its end."""
     harbour(s, sun=(606, 44))
-    ladder = POST + NEED * PART + 104
+    ladder = POST + NEED * PART + LADDER
     for x in (ladder - 17, ladder + 17):
         s.line(x, 166, x, 262, DARK, 5)
     for y in (196, 216, 236, 256):
         s.line(ladder - 17, y, ladder + 17, y, DARK, 4)
     hook = POST + max(NEED, part or 0) * PART
-    s.add(ferry_side(hook + 104, WATER + aside, .8))
+    s.add(ferry_side(hook + 130 * SIZE, WATER + aside, SIZE))
     y = WATER - 14
     s.rect(POST - 9, 196, 18, 132, DARK, INK, 1.5, r=4)
     s.add(f'<ellipse cx="{POST}" cy="197" rx="12" ry="5" fill="{WOOD}" stroke="{INK}"/>', foam(POST, WATER + 22, 20))
@@ -82,23 +83,40 @@ def rolled(s, x, y):
         rope(s, f'M{x - r * 1.5:.0f} {y} A{r * 1.5:.0f} {r * .62:.0f} 0 1 1 {x + r * 1.5:.0f} {y} A{r * 1.5:.0f} {r * .62:.0f} 0 1 1 {x - r * 1.5:.0f} {y} Z')
 
 
-def spoon(x, y):
-    """A spoon from above, exactly SPOON long."""
-    return f'<g fill="#c9d2d6" stroke="{INK}" stroke-width="1.8"><path d="M{x + 46} {y - 4} H{x + SPOON - 5} a5 5 0 0 1 0 10 H{x + 46} Z"/><ellipse cx="{x + 26}" cy="{y + 1}" rx="25" ry="15"/></g>'
+def feet(x, y, k, look, colour):
+    """Shoes for kit.person in the colour that they have in the close pictures."""
+    return ''.join(f'<path d="M{x + look * dx * k:.1f} {y - 7 * k:.1f} V{y - 3 * k:.1f} h{look * 7 * k:.1f}" fill="none" stroke="{colour}" stroke-width="{9 * k:.1f}" stroke-linecap="round" stroke-linejoin="round"/>'
+                   f'<path d="M{x + look * (dx - 4) * k:.1f} {y + k:.1f} h{look * 16 * k:.1f}" stroke="#fffdf7" stroke-width="{2.4 * k:.1f}" stroke-linecap="round"/>' for dx in (-6, 7))
 
 
-def fork(x, y):
-    """A fork from above, exactly FORK long."""
-    return (f'<g stroke="{INK}" stroke-width="1.8" fill="#e6c774" stroke-linejoin="round"><path d="M{x + 40} {y - 4} H{x + FORK - 5} a5 5 0 0 1 0 10 H{x + 40} Q{x + 34} {y + 14} {x + 24} {y + 14} H{x + 1} V{y + 9} H{x + 22} V{y + 5} H{x + 1} V{y} H{x + 22} V{y - 4} H{x + 1} V{y - 11} H{x + 24} Q{x + 34} {y - 12} {x + 40} {y - 4} Z"/></g>')
+def oliver(x, y, k, look=1, arm=None):
+    """Oliver in his teal shoes."""
+    return kit.person('oliver', x, y, k, look, arm) + feet(x, y, k, look, TEAL)
+
+
+def professor(s, x, y, k, socks=False, line=70, drop=150):
+    """The professor fishes. With socks he has given his shoes away."""
+    s.add(kit.person('abel', x, y, k, 1, 18))
+    if socks:
+        for dx in (-6, 7):
+            s.path(f'M{x + dx * k:.1f} {y - 22 * k:.1f} V{y - 3 * k:.1f} h{9 * k:.1f}', stroke='#cf4a3c', width=9 * k, opacity=0, extra='stroke-linecap="round" stroke-linejoin="round"')
+            for d in (21, 12):
+                s.line(x + (dx - 4) * k, y - d * k, x + (dx + 4) * k, y - d * k, '#fffdf7', 3 * k)
+    else:
+        s.add(feet(x, y, k, 1, PURPLE))
+    s.line(x + 38 * k, y - 113 * k, x + line, y - 142 * k, DARK, 3.5)
+    s.line(x + line, y - 142 * k, x + line, y - 142 * k + drop, INK, 1.6)
 
 
 TEXT = {
-    'en': dict(old='The ferry lies at the landing beside a ladder, and its rope is torn in the middle', six='Six small shoes stand in a row along a rope, heel to toe', short='The new rope is tied to the post and ends before it reaches the ferry',
-               holes='Six small shoes stand along a longer rope with holes between them, and a cat sits in one hole', long='With the longer rope the ferry has floated past the ladder', two='A large shoe and a small shoe with their heels on one line',
-               rows='Six large shoes and nine small shoes stand along ropes of the same length', socks='The professor stands on the landing in striped socks, and an old green shoe hangs on his fishing line', table='Four spoons and five forks lie along the same table'),
-    'vi': dict(old='Con đò nằm ở bến, cạnh cái thang, sợi dây buộc đò đứt ở giữa', six='Sáu chiếc giày nhỏ xếp dọc sợi dây, gót chạm mũi', short='Sợi dây mới buộc vào cọc, chưa tới con đò đã hết',
-               holes='Sáu chiếc giày nhỏ xếp dọc một sợi dây dài hơn, giữa các chiếc giày có chỗ hở, một chú mèo ngồi trong chỗ hở', long='Dây dài quá nên con đò trôi qua khỏi cái thang', two='Một chiếc giày to và một chiếc giày nhỏ, hai gót giày ngang nhau',
-               rows='Sáu chiếc giày to và chín chiếc giày nhỏ xếp dọc hai sợi dây dài bằng nhau', socks='Giáo sư đi tất kẻ sọc đứng trên bến, đầu dây câu có một chiếc giày cũ màu xanh lá', table='Bốn chiếc thìa và năm chiếc dĩa xếp dọc theo cùng một cái bàn'),
+    'en': dict(old='The ferry lies at the landing beside a ladder, and its rope is torn in the middle. The professor is fishing in purple shoes', six='Six small shoes stand in a row along a rope, heel to toe', short='The new rope is tied to the post and ends before it reaches the ferry',
+               holes='Six small shoes stand along a longer rope with holes between them, and a cat sits in one hole', long='With the longer rope the ferry has floated past the ladder, and there is water under the ladder', two='A large shoe and a small shoe with their heels on one line',
+               fit='The ferry lies beside the ladder again, and the new rope reaches it. The professor stands in striped socks',
+               rows='Six large shoes and nine small shoes stand along ropes of the same length', socks='The professor stands on the landing in striped socks, and an old green shoe hangs on his fishing line'),
+    'vi': dict(old='Con đò nằm ở bến, cạnh cái thang, sợi dây buộc đò đứt ở giữa. Giáo sư đi giày tím đang câu cá', six='Sáu chiếc giày nhỏ xếp dọc sợi dây, gót chạm mũi', short='Sợi dây mới buộc vào cọc, chưa tới con đò đã hết',
+               holes='Sáu chiếc giày nhỏ xếp dọc một sợi dây dài hơn, giữa các chiếc giày có chỗ hở, một chú mèo ngồi trong chỗ hở', long='Dây dài quá nên con đò trôi qua khỏi cái thang, dưới thang chỉ có nước', two='Một chiếc giày to và một chiếc giày nhỏ, hai gót giày ngang nhau',
+               fit='Con đò lại nằm cạnh cái thang, sợi dây mới vừa tới nơi. Giáo sư chỉ đi tất kẻ sọc',
+               rows='Sáu chiếc giày to và chín chiếc giày nhỏ xếp dọc hai sợi dây dài bằng nhau', socks='Giáo sư đi tất kẻ sọc đứng trên bến, đầu dây câu có một chiếc giày cũ màu xanh lá'),
 }
 
 
@@ -106,11 +124,12 @@ def draw(lang, t, num):
     # 1: the old rope
     s = Sheet(700, 360)
     mooring(s, old=True)
-    s.add(guest('carla', 330, 172, .82, 1, -30), kit.person('oliver', 240, 172, .82, 1), kit.person('alice', 190, 172, .82, 1))
+    s.add(guest('carla', 300, 172, .82, 1, -30), oliver(220, 172, .82), kit.person('alice', 165, 172, .82, 1))
+    professor(s, 560, 172, .82)
     s.save('01', lang, t['old'])
 
     # 2: six shoes of Oliver
-    u = 28
+    u = 23
     s = Sheet(700, 250)
     boards(s, 120)
     x0, y = 42, 176
@@ -124,7 +143,8 @@ def draw(lang, t, num):
     # 3: too short
     s = Sheet(700, 360)
     mooring(s, SHORT, aside=12)
-    s.add(guest('carla', 250, 172, .82, 1, -30), kit.person('oliver', 340, 172, .82, -1, -30), kit.person('alice', 400, 172, .82, -1))
+    s.add(guest('carla', 220, 172, .82, 1, -30), oliver(310, 172, .82, -1, -30), kit.person('alice', 455, 172, .82, -1))
+    professor(s, 560, 172, .82)
     s.save('03', lang, t['short'])
 
     # 4: with holes
@@ -132,7 +152,7 @@ def draw(lang, t, num):
     boards(s, 120)
     end = x0 + LONG * u
     rope(s, f'M{x0} {y + 12} H{end}', 1.3)
-    s.add(kit.cat(x0 + (3 * OLIVER + 2 * HOLE) * u + 30, y, .8, '#26241f'))
+    s.add(kit.cat(x0 + (3 * OLIVER + 2 * HOLE) * u + HOLE * u / 2 - 2, y, .8, '#26241f'))
     assert shoes(s, x0, y, 6, OLIVER * u, TEAL, HOLE * u) == end
     s.line(end, y - 52, end, y + 34, RUST, 3.5, '8 7')
     s.save('04', lang, t['holes'])
@@ -140,7 +160,8 @@ def draw(lang, t, num):
     # 5: too long
     s = Sheet(700, 360)
     mooring(s, LONG)
-    s.add(guest('carla', 420, 172, .82, 1, 0), kit.person('oliver', 330, 172, .82, 1), duck(210, 318, .8))
+    s.add(guest('carla', 440, 172, .82, 1, -20), oliver(310, 172, .82), kit.person('alice', 250, 172, .82, 1), duck(486, 346, .7), duck(560, 352, .7, -1), duck(634, 346, .6, -1))
+    professor(s, 560, 172, .82)
     s.save('05', lang, t['long'])
 
     # 6: two shoes, heels on one line
@@ -152,7 +173,15 @@ def draw(lang, t, num):
     s.line(190, 20, 190, 318, RUST, 3.5, '8 7')
     s.save('06', lang, t['two'])
 
-    # 7: the same rope, two rows
+    # 7: it fits
+    s = Sheet(700, 360)
+    mooring(s, NEED)
+    s.add(guest('carla', 310, 172, .82, -1, 30), oliver(220, 172, .82, 1, 60), kit.person('alice', 165, 172, .82, 1, 60), kit.cat(470, 172, .6, '#26241f'))
+    s.add(shoe(243, 172, 24, PURPLE), shoe(271, 172, 24, PURPLE))
+    professor(s, 560, 172, .82, socks=True)
+    s.save('07', lang, t['fit'])
+
+    # 8: the same rope, two rows
     u, x0 = 34, 44
     s = Sheet(700, 330)
     boards(s, 90)
@@ -163,35 +192,17 @@ def draw(lang, t, num):
     assert ends[0] == ends[1] == x0 + NEED * u
     for x in (x0, ends[0]):
         s.line(x, 88, x, 302, RUST, 3.5, '8 7')
-    s.save('07', lang, t['rows'])
+    s.save('08', lang, t['rows'])
 
-    # 8: in socks
+    # 9: in socks
     s = Sheet(700, 360)
     harbour(s, sun=(120, 44), ends=False)
-    k, x, y = 1.05, 250, 174
-    s.add(kit.person('abel', x, y, k, 1, 18))
-    for dx in (-6, 7):
-        s.path(f'M{x + dx * k} {y - 24} V{y - 3} h10', stroke='#cf4a3c', width=10, opacity=0, extra='stroke-linecap="round" stroke-linejoin="round"')
-        for d in (22, 13):
-            s.line(x + dx * k - 4, y - d, x + dx * k + 4, y - d, '#fffdf7', 3)
-    s.line(x + 40, y - 119, 470, 24, DARK, 4)
-    s.line(470, 24, 470, 186, INK, 1.6)
-    s.add(f'<g transform="translate(470 186) rotate(64)">{shoe(0, 30, 66, "#6f9a58")}</g>')
+    professor(s, 240, 174, 1.05, socks=True, line=190, drop=162)
+    s.add(f'<g transform="translate(430 186) rotate(64)">{shoe(0, 30, 66, "#6f9a58")}</g>')
     for dx, dy in ((-16, 84), (2, 96), (-4, 116)):
-        s.add(f'<path d="M{470 + dx} {176 + dy} q-5 9 0 12 q5 -3 0 -12" fill="#fff"/>')
-    s.add(shoe(150, 172, 40, PURPLE), shoe(104, 172, 40, PURPLE), kit.person('alice', 580, 172, .95, -1, -50), kit.cat(345, 172, .8, '#26241f'))
-    s.save('08', lang, t['socks'])
-
-    # 9: a table in spoons and in forks
-    s = Sheet(700, 270)
-    s.rect(0, 0, 700, 270, '#f6efe0')
-    s.rect(50, 30, TABLE, 210, '#cba06b', DARK, 3, r=4)
-    s.rect(50, 92, TABLE, 86, '#d8b483')
-    for i in range(4):
-        s.add(spoon(50 + i * SPOON, 62))
-    for i in range(5):
-        s.add(fork(50 + i * FORK, 208))
-    s.save('09', lang, t['table'])
+        s.add(f'<path d="M{430 + dx} {176 + dy} q-5 9 0 12 q5 -3 0 -12" fill="#fff"/>')
+    s.add(shoe(150, 172, 40, PURPLE), shoe(104, 172, 40, PURPLE), oliver(530, 172, .95, -1, 20), kit.person('alice', 620, 172, .95, -1, -50), kit.cat(335, 172, .8, '#26241f'))
+    s.save('09', lang, t['socks'])
 
 
 both(draw, TEXT)

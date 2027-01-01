@@ -7,7 +7,7 @@ by: "Professor Abel, in his socks"
 
 The rope of the ferry has an end like a broom.
 
-It has held the ferry for many years. Last night it had enough.
+It has held the ferry for many years. Last night it broke.
 
 ![What has happened to the rope?](figs/01-en.svg)
 
@@ -15,9 +15,9 @@ The ferry must lie beside the ladder, or nobody can climb in. So Carla needs a n
 
 "How long must it be?" asks Oliver.
 
-"Six shoes," says Professor Abel. He is fishing and does not turn round.
+"Six shoes," says Professor Abel. He is fishing in his purple shoes and does not turn round.
 
-Six shoes! That is easy. Oliver has shoes, and he has them on.
+Six shoes! That is easy. Oliver has shoes, and he has them on. They are blue.
 
 He walks along the new rope. He puts one foot right in front of the other.
 
@@ -43,7 +43,7 @@ He takes a new piece of rope and walks along it with long steps. One, two, three
 
 Now the rope is long. It is so long that the ferry floats away from the ladder, to visit the ducks.
 
-![Where is the ladder now?](figs/05-en.svg)
+![What is under the ladder now?](figs/05-en.svg)
 
 First too short, then too long. And both times it was six shoes!
 
@@ -63,11 +63,15 @@ He takes them off. Oliver puts his hands into them and walks along the long rope
 
 One, two, three, four, five, six. Carla cuts off the rest.
 
-And this time the ferry lies beside the ladder, as good as gold.
+Will it fit this time?
+
+![Where does the ferry lie now? Who stands here in socks?](figs/07-en.svg)
+
+The ferry lies beside the ladder. Carla climbs down, and up again, and down again.
 
 Oliver measures the same rope once more, with his own shoes. He wants to know.
 
-![Above are the professor's shoes, and below are Oliver's. How many are there in each row?](figs/07-en.svg)
+![Above are the professor's shoes, and below are Oliver's. How many are there in each row?](figs/08-en.svg)
 
 It is nine of his. The rope has not changed. Only the shoes have.
 
@@ -78,31 +82,31 @@ It is nine of his. The rope has not changed. Only the shoes have.
 
 | A giant came to buy a bed.
 | "Ten feet in length will do," he said.
-| The bed was strong, the bed was neat,
-| but built by someone with small feet.
+| The maker measured, heel to toe,
+| ten tiny feet, all in a row.
+| The bed was ready for the night.
+| His legs hung out until the light.
 | So ask whose foot before you start,
 | and never set two feet apart.
 :::
 
 In the evening something pulls at the professor's line. He pulls it up. It is long and green, and water runs out of it.
 
-![What has the professor caught?](figs/08-en.svg)
+![What has the professor caught?](figs/09-en.svg)
 
 "How long is our rope in *these* shoes?" asks Oliver.
 
 ## Now you
 
-Find out how long your kitchen table is. Take spoons first and then forks. Each kind should have one size.
+Find out how long your kitchen table is. Measure it with big spoons, and then with teaspoons. All the big spoons should have one size, and all the teaspoons too.
 
-![How many spoons are there along the table? And how many forks?](figs/09-en.svg)
+Of which do you need more, big spoons or teaspoons? Say first what you think.
 
-1. Lay the spoons along the edge of the table, one behind the other. No holes, and no spoon on top of another.
-2. Count them and say it like this: "The table is so many spoons long."
-3. Do the same with forks.
+1. Lay the big spoons along the edge of the table, one behind the other. No holes, and no spoon on top of another.
+2. Count them. Does the last spoon reach over the edge? Then leave it out and say: "Six big spoons and a bit." That is more than six and less than seven.
+3. Do the same with the teaspoons. Was your guess right?
 
-Do you have only one spoon? Lay it down, hold a finger at its end, and move the spoon on to the finger.
-
-Is it more spoons or more forks? Say first what you think.
+Do you have only one big spoon? Lay it down, and lay a small strip of paper where it ends. Take the spoon away. Lay it down again so that it begins where it ended before.
 
 ## The mathematical secret
 
@@ -113,16 +117,16 @@ This is called **measuring**. The thing that you lay down is the **unit**.
 ## Think about it
 
 1. A mat is five of Alice's shoes long. A rope is seven of Alice's shoes long. Which one is longer?
-2. A bench is four spoons long. Your neighbour lays small teaspoons along the same bench. Does he need more than four, or fewer? How do you know?
+2. A wall is ten of your shoes long. A giant measures the same wall with his shoes. Does he count more than ten, or fewer? How do you know?
 3. Oliver measures a fish on a plate with his shoe. The fish ends in the middle of the second shoe. What can he say?
 
 ::: {.answers}
-**Answers.** 1. The rope. Both are measured with the same shoes, so you can compare the numbers. 2. More. A small spoon reaches less far, so he must lay it down more often. 3. "The fish is longer than one shoe and shorter than two." (Then he washes the plate.)
+**Answers.** 1. The rope. Both are measured with the same shoes, so you can compare the numbers. 2. Fewer. One giant shoe reaches further, so he puts it down less often. 3. "One shoe and a bit." The fish is longer than one shoe and shorter than two. (Then he washes the plate.)
 :::
 
 ## For the grown-up
 
-**The idea.** To measure is to cover a length with equal pieces and to count the pieces. So a number alone says nothing. A small unit gives a large number, and that surprises many children. Centimetres come later, and they are only a unit that everybody has agreed on.
+**The idea.** To measure is to lay equal pieces one behind the other, from one end to the other, and to count them. So a number alone says nothing. A small unit gives a large number, and that may surprise your child. At home a length is hardly ever a whole number of spoons, so "six and a bit" is a good answer. Centimetres come later, and they are only a unit that everybody has agreed on.
 
 **If it goes wrong.** If the pieces have holes between them, do not push them together for the child. Ask: "And who measures this bit here?" If your child says that nine must be longer than six, lay both rows next to each other and look at the ends.
 

@@ -7,7 +7,7 @@ by: "Giáo sư Abel, chân đi tất"
 
 Sợi dây buộc đò xơ ra như cái chổi.
 
-Sợi dây giữ con đò đã bao nhiêu năm. Đêm qua thì đứt.
+Nó giữ con đò bao nhiêu năm rồi. Đêm qua, nó đứt.
 
 ![Sợi dây làm sao thế này?](figs/01-vi.svg)
 
@@ -15,9 +15,9 @@ Sợi dây giữ con đò đã bao nhiêu năm. Đêm qua thì đứt.
 
 "Dây phải dài bao nhiêu ạ?" Oliver hỏi.
 
-"Sáu chiếc giày," giáo sư Abel nói. Ông đang câu cá, chẳng quay đầu lại.
+"Sáu chiếc giày," giáo sư Abel nói. Ông đi giày tím, đang câu cá, chẳng quay đầu lại.
 
-Sáu chiếc giày à? Dễ quá. Oliver đang đi giày đây.
+Sáu chiếc giày à? Dễ quá. Oliver đang đi giày đây, đôi giày xanh.
 
 Cậu bước dọc theo sợi dây mới. Chân này đặt sát ngay trước chân kia.
 
@@ -43,7 +43,7 @@ Cậu lấy một khúc dây khác, bước những bước thật dài. Một, 
 
 Bây giờ thì dây dài. Dài đến nỗi con đò trôi qua khỏi cái thang, sang chơi với đàn vịt.
 
-![Cái thang đâu nhỉ?](figs/05-vi.svg)
+![Bây giờ dưới cái thang có gì?](figs/05-vi.svg)
 
 Lần đầu ngắn quá, lần sau dài quá. Mà lần nào cũng là sáu chiếc giày!
 
@@ -57,17 +57,21 @@ Có một điều ông quên chưa nói. Điều gì nhỉ?
 
 "Giày của ông," giáo sư đáp. "Lúc nào ông chẳng mang theo."
 
-Ông cởi giày ra. Oliver xỏ hai tay vào, bò dọc theo sợi dây dài như một chú gấu.
+Ông cởi giày ra. Oliver xỏ hai tay vào giày, rồi bò như một chú gấu dọc theo sợi dây.
 
 *Gót chạm mũi, không hở chỗ nào.*
 
 Một, hai, ba, bốn, năm, sáu. Bác Carla cắt bỏ phần thừa.
 
-Lần này con đò nằm ngoan ngay cạnh cái thang.
+Lần này có vừa không nhỉ?
+
+![Con đò nằm ở đâu? Ai đi tất đứng trên bến?](figs/07-vi.svg)
+
+Con đò nằm ngay cạnh cái thang. Bác Carla trèo xuống, trèo lên, rồi lại trèo xuống.
 
 Oliver đo lại chính sợi dây ấy, bằng giày của mình. Cậu muốn biết xem sao.
 
-![Hàng trên là giày của giáo sư, hàng dưới là giày của Oliver. Mỗi hàng có mấy chiếc?](figs/07-vi.svg)
+![Hàng trên là giày của giáo sư, hàng dưới là giày của Oliver. Mỗi hàng có mấy chiếc?](figs/08-vi.svg)
 
 Chín chiếc giày của cậu. Sợi dây vẫn thế. Chỉ có giày là khác.
 
@@ -80,51 +84,49 @@ Chín chiếc giày của cậu. Sợi dây vẫn thế. Chỉ có giày là kh�
 | "Giường mười bàn chân nhé!"
 | Bác thợ mộc nhỏ bé
 | Đo chân mình, đủ số.
-| Giường xong, sao chẳng dài?
-| Ông co chân, buồn bã.
-| Trước khi đo, hỏi đã:
-| Mười bàn chân của ai?
+| Ông nằm thử, chân dài
+| Thò ra ngoài bậc cửa.
+| Lần sau đo giường nữa,
+| Nhớ hỏi: chân của ai?
 :::
 
 Chiều xuống, có cái gì giật giật cần câu của giáo sư. Ông kéo lên. Một cái gì dài dài, xanh xanh, nước chảy ròng ròng.
 
-![Giáo sư câu được gì thế?](figs/08-vi.svg)
+![Giáo sư câu được gì thế?](figs/09-vi.svg)
 
 "Nếu đo bằng chiếc giày *này* thì dây của mình dài bao nhiêu ạ?" Oliver hỏi.
 
 ## Đến lượt em
 
-Em đo xem cái bàn ăn nhà em dài bao nhiêu. Đo bằng thìa trước, rồi đo bằng dĩa. Thìa phải cùng một cỡ, dĩa cũng vậy.
+Em đo xem cái bàn ăn nhà em dài bao nhiêu. Đo bằng đũa trước, rồi đo bằng thìa. Đũa phải cùng một cỡ, thìa cũng vậy.
 
-![Dọc theo cái bàn có mấy chiếc thìa? Có mấy chiếc dĩa?](figs/09-vi.svg)
+Cần nhiều đũa hơn hay nhiều thìa hơn? Em đoán trước đi.
 
-1. Đặt thìa dọc theo mép bàn, chiếc này nối chiếc kia. Không hở chỗ nào, cũng không chiếc nào đè lên chiếc nào.
-2. Đếm xong, em nói thế này: "Cái bàn dài từng ấy chiếc thìa."
-3. Làm lại y như thế với dĩa.
+1. Đặt đũa dọc theo mép bàn, chiếc này nối chiếc kia. Không hở chỗ nào, cũng không chiếc nào đè lên chiếc nào.
+2. Em đếm đi. Chiếc cuối cùng có thò ra ngoài mép bàn không? Nếu có thì bỏ chiếc ấy ra, rồi nói: "Sáu chiếc đũa và một chút nữa." Thế là hơn sáu, chưa tới bảy.
+3. Làm lại y như thế với thìa. Em đoán có đúng không?
 
-Em chỉ có một chiếc thìa? Đặt thìa xuống, lấy ngón tay giữ chỗ ở đầu thìa, rồi chuyển thìa lên, nối vào ngón tay.
-
-Nhiều thìa hơn hay nhiều dĩa hơn? Em đoán trước đi.
+Em chỉ có một chiếc thìa? Đặt thìa xuống, đặt một mẩu giấy làm dấu ở chỗ hết thìa. Nhấc thìa ra, rồi đặt tiếp, bắt đầu từ đúng chỗ vừa hết.
 
 ## Bí mật toán học
 
-> Lấy cùng một vật đặt nối nhau, không hở chỗ nào, rồi đếm xem mấy lần. Phải nói số lần, và nói cả tên vật ấy.
+> Lấy những vật dài bằng nhau đặt nối tiếp, không hở chỗ nào, rồi đếm. Phải nói số, và nói cả tên vật ấy.
 
-Làm như thế gọi là **đo**. Vật mình đặt nối nhau gọi là **đơn vị đo**.
+Làm như thế gọi là **đo**. Vật mình dùng để đo gọi là **đơn vị đo**.
 
 ## Thử nghĩ xem
 
 1. Cái chiếu dài năm chiếc giày của Alice. Sợi dây dài bảy chiếc giày của Alice. Thứ nào dài hơn?
-2. Cái ghế dài bằng bốn chiếc thìa to. Bác hàng xóm đo cái ghế ấy bằng thìa cà phê nhỏ xíu. Bác cần nhiều hơn bốn chiếc hay ít hơn bốn chiếc? Sao em biết?
+2. Bức tường dài mười chiếc giày của em. Ông khổng lồ đo bức tường ấy bằng giày của ông. Ông đếm được nhiều hơn mười hay ít hơn mười? Sao em biết?
 3. Oliver lấy giày đo con cá trên đĩa. Con cá dài đến giữa chiếc giày thứ hai. Cậu nói thế nào được nhỉ?
 
 ::: {.answers}
-**Trả lời.** 1. Sợi dây. Cả hai cùng đo bằng giày của Alice nên so được hai số với nhau. 2. Nhiều hơn. Thìa nhỏ thì ngắn, nên bác phải đặt nhiều lần hơn. 3. "Con cá dài hơn một chiếc giày, và ngắn hơn hai chiếc giày." (Nói xong thì đi rửa đĩa.)
+**Trả lời.** 1. Sợi dây. Cả hai cùng đo bằng giày của Alice nên so được hai số với nhau. 2. Ít hơn. Giày của ông dài, nên ông đặt ít lần hơn. 3. "Một chiếc giày và một chút nữa." Con cá dài hơn một chiếc giày, chưa tới hai chiếc. (Nói xong thì đi rửa đĩa.)
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Đo là lấy những khúc bằng nhau đặt kín một độ dài rồi đếm số khúc. Vì vậy chỉ nói một con số thì chưa ai hiểu. Đơn vị đo càng ngắn thì số đếm được càng lớn, và nhiều bé thấy lạ vì điều này. Sau này bé học xentimét, đó cũng chỉ là một đơn vị đo mà mọi người cùng thống nhất.
+**Ý chính.** Đo là xếp những khúc bằng nhau nối tiếp từ đầu này đến đầu kia, rồi đếm. Vì vậy chỉ nói một con số thì chưa ai hiểu. Đơn vị đo càng ngắn thì số đếm được càng lớn, có thể bé thấy lạ vì điều này. Ở nhà ít khi cái bàn dài vừa đúng mấy chiếc đũa, nên "sáu chiếc và một chút nữa" là câu trả lời đúng. Sau này bé học xentimét, đó cũng chỉ là một đơn vị đo mà mọi người cùng thống nhất.
 
 **Khi bé nhầm.** Nếu giữa các khúc có chỗ hở, đừng đẩy sát lại giúp bé. Hãy hỏi: "Thế khúc này ai đo?" Nếu bé bảo chín thì phải dài hơn sáu, hãy xếp hai hàng cạnh nhau rồi cùng nhìn hai đầu.
 
