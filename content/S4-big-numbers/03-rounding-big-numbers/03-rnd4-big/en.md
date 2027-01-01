@@ -11,7 +11,7 @@ He is in the harbour office. A card from a ship has come with the post goat: *We
 
 ![Whose map is the largest, and whose is the smallest?](figs/01-en.svg)
 
-Across the sea on each map go lines, and at each line stands how many metres it is from the harbour. Old Sorrel, the harbour master, has little paper ships on pins. She is strict about them: a pin goes into the nearest line. Pins in the open sea are found later, by somebody without shoes.
+On each map there are lines across the sea. Each line says how many metres it is from the harbour. Sorrel, the harbour master, has little paper ships on pins. She is strict about them: a pin goes into the nearest line. Pins in the open sea are found later, by somebody without shoes.
 
 "648 000!" calls Oliver from the floor.
 
@@ -41,7 +41,7 @@ No. The middle is at 650 000, and 1700 metres are still missing. It is a fine 
 
 ![Who has moved the ship back, and who has moved it on?](figs/04-en.svg)
 
-Nobody was wrong about the ship. Each map asks another digit.
+Nobody was wrong about the ship. Each map asks a different digit. The professor wants to go to a million, and there is no digit in that place yet. So he thinks of a 0 there, and then the neighbour on the right is the 6.
 
 ![Each yellow digit is asked by one map. Which ones say: go on?](figs/05-en.svg)
 
@@ -50,13 +50,13 @@ Nobody was wrong about the ship. Each map asks another digit.
 
 | Big as a carpet or small as a stamp,
 | Under the table or under the lamp,
-| Each map is right, and each has its own line.
-| Tell me which yours is, and I'll tell you mine.
+| Near lines or far lines, each map has its own.
+| Tell me which map, and the number is known.
 :::
 
 "And which map is the best one?" asks Oliver. He hopes that it is the one with him on it.
 
-That depends on what you want to know. Sorrel must light the harbour lamp when the ship comes home, so she needs to know quite exactly where it is. She borrows the carpet. The professor wants to know whether the ship has come far. For that a stamp is enough, and it has one more good side.
+That depends on what you want to know. Sorrel must light the harbour lamp when the ship comes home, so she needs to know quite exactly where it is. She borrows the carpet, and Oliver carries it for her. The professor wants to know whether the ship has come far. For that a stamp is enough, and it has one more good side.
 
 ![Who has more room for sandwiches?](figs/06-en.svg)
 
@@ -68,15 +68,15 @@ You need four paper cards, some slips of paper and a pencil. Two can play, or th
 
 ![These are the four maps. What does each of them say about 853 400?](figs/07-en.svg)
 
-1. Draw the four maps on the cards: many lines, some lines, a few lines, and only two. Write under them 1000, 10 000, 100 000 and 1 000 000. So far is it from one line to the next.
+1. Draw the four maps on the cards: many lines, some lines, a few lines, and only two. Write under them 1000, 10 000, 100 000 and 1 000 000. That is how far it is from one line to the next.
 2. Write 853 400 on a slip, so that everybody can see it. This is where the ship is.
 3. Turn the cards over and mix them. One of you takes a card and shows it to nobody. This player moves the ship to the nearest line and says only the round number.
 4. The others find out: which map have you got? Then the card is shown, and the next one takes a card.
-5. When you have used all four, write a new number with six digits.
+5. When you have used all four, write a new number. Good ones are 472 600, 735 800 and 261 700. If there is a 0 in the middle, two maps may say the same.
 
 ## The mathematical secret
 
-> One number has many round numbers. First say to which place you round, and then ask the digit just to the right of it.
+> One number has many round numbers. First say to which place you round, and then ask the digit just to the right of it. If there is no digit in your place, think of a 0 there.
 
 | The lines are apart by | I ask | 648 300 is about |
 | ---: | :---: | ---: |
@@ -111,6 +111,6 @@ You need four paper cards, some slips of paper and a pencil. Two can play, or th
 
 ## History notes
 
-**The map that was never finished.** In 1891 Albrecht Penck, a geographer from Germany, had a plan. All countries should draw the earth in the same way, on 2500 sheets that fit together. One millimetre on the paper was to be one kilometre outside, which is a million millimetres. In 1913 people met and agreed on the letters, the colours and the lines. Then each country had to draw its own part. After one year there were eight sheets. Later there were several hundred, but many of them did not keep to the plan. So the earth got its one map only on paper, and even there it had holes.
+**The map that was never finished.** In 1891 Albrecht Penck, a geographer from Germany, had a plan. All countries should draw the earth in the same way, on 2500 sheets that fit together. One millimetre on the paper was to be one kilometre outside, which is a million millimetres. In 1913 people met and agreed on the letters, the colours and the lines. Then each country had to draw its own part. After one year there were eight sheets. Later there were several hundred, but many of them did not keep to the plan. The one map of the whole earth was never finished.
 
 *Source: Kenneth Field, "MapCarte 241/365: The International Map of the World by Albrecht Penck, 1891", ICA Commission on Map Design, mapdesign.icaci.org, opened on 1 January 2027.*

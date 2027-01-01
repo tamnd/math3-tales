@@ -7,11 +7,11 @@ by: "Con tàu"
 
 Oliver đang nằm trên biển. Nói cho đúng thì cậu nằm trên một tấm bản đồ biển to như chiếc thảm. Bản đồ to thế thì có đứng với tay cũng chẳng tới được chỗ giữa.
 
-Cậu đang ở phòng làm việc của bến cảng. Cô dê đưa thư vừa mang đến tấm thiệp của một con tàu: *Chúng tôi đã đi được 648 300 mét. Mọi sự bình an.* Ai cũng muốn chỉ cho mọi người xem con tàu đang ở đâu trên bản đồ. Trong phòng có bốn người, và mỗi người có một tấm bản đồ.
+Cậu đang ở phòng làm việc của bến cảng. Cô dê đưa thư vừa mang đến tấm thiệp của một con tàu: *Chúng tôi đã đi được 648 300 mét. Mọi sự bình an.* Ai cũng muốn chỉ xem con tàu đang ở đâu trên bản đồ của mình. Trong phòng có bốn người, và mỗi người có một tấm bản đồ.
 
 ![Bản đồ của ai to nhất, bản đồ của ai nhỏ nhất?](figs/01-vi.svg)
 
-Trên bản đồ nào cũng có những vạch kẻ ngang mặt biển. Vạch nào cũng ghi rõ từ bến cảng ra đến đó là bao nhiêu mét. Bà Sorrel trông coi bến cảng có mấy con tàu giấy gắn trên ghim. Bà rất nghiêm: ghim phải cắm vào vạch gần nhất. Ghim mà cắm giữa biển thì về sau thể nào cũng có người đi chân đất tìm ra.
+Trên bản đồ nào cũng có những vạch kẻ ngang mặt biển. Vạch nào cũng ghi rõ từ bến cảng ra đến đó là bao nhiêu mét. Bà Sorrel là người trông coi bến cảng. Bà có mấy con tàu giấy gắn trên ghim, và bà rất nghiêm: ghim phải cắm vào vạch gần nhất. Ghim mà cắm giữa biển thì về sau thể nào cũng có người đi chân đất giẫm phải.
 
 "648 000!" Oliver gọi to từ dưới sàn.
 
@@ -41,9 +41,9 @@ Chưa. Chính giữa là 650 000, con tàu còn thiếu 1700 mét nữa. Số 
 
 ![Ai cho tàu lùi lại, ai cho tàu đi tiếp?](figs/04-vi.svg)
 
-Chẳng ai nói sai về con tàu cả. Chẳng qua mỗi bản đồ hỏi một chữ số khác.
+Chẳng ai nói sai về con tàu cả. Chẳng qua mỗi bản đồ hỏi một chữ số khác nhau. Giáo sư muốn tới triệu gần nhất, mà ở hàng triệu chưa có chữ số nào. Ông bèn tưởng tượng ở đó có một số 0, thế là chữ số ngay bên phải là số 6.
 
-![Mỗi chữ số trong ô vàng có một bản đồ hỏi đến. Những chữ số nào bảo: đi tiếp?](figs/05-vi.svg)
+![Mỗi bản đồ hỏi chữ số trong ô vàng. Những chữ số vàng nào bảo: đi tiếp?](figs/05-vi.svg)
 
 ::: {.verse}
 **Bốn tấm bản đồ**
@@ -51,12 +51,12 @@ Chẳng ai nói sai về con tàu cả. Chẳng qua mỗi bản đồ hỏi mộ
 | Tấm thì như chiếu trải nhà,
 | Tấm như tem nhỏ, đều là đúng thôi.
 | Muốn hay tàu ở đâu rồi,
-| Hỏi xem tấm của từng người vạch sao.
+| Trước tiên hỏi: tấm của người nào đây?
 :::
 
-"Thế bản đồ nào tốt nhất ạ?" Oliver hỏi. Cậu mong đó là tấm đang có cậu nằm ở trên.
+"Thế bản đồ nào tốt nhất ạ?" Oliver hỏi. Cậu mong đó là tấm cậu đang nằm.
 
-Còn tùy ta muốn biết điều gì. Khi tàu về, bà Sorrel phải thắp đèn bến cảng, nên bà cần biết khá rõ tàu đang ở đâu. Bà mượn tấm thảm. Giáo sư thì muốn biết tàu đã đi được xa chưa. Thế thì một con tem là đủ, mà con tem còn có một điểm hay nữa.
+Còn tùy ta muốn biết điều gì. Khi tàu về, bà Sorrel phải thắp đèn bến cảng, nên bà cần biết khá rõ tàu đang ở đâu. Bà mượn tấm thảm, và Oliver vác giúp bà. Giáo sư thì muốn biết tàu đã đi được xa chưa. Thế thì một con tem là đủ, mà con tem còn một điều hay nữa. Em nhìn tranh xem.
 
 ![Ai có nhiều chỗ để bánh kẹp hơn?](figs/06-vi.svg)
 
@@ -72,11 +72,11 @@ Em cần bốn tấm thẻ giấy, vài mảnh giấy nhỏ và bút chì. Hai n
 2. Viết số 853 400 lên một mảnh giấy cho cả nhà cùng thấy. Con tàu đang ở chỗ ấy.
 3. Úp các thẻ xuống rồi trộn lên. Một người rút một thẻ, không cho ai xem. Người ấy đưa tàu tới vạch gần nhất và nói to mỗi số tròn thôi.
 4. Những người khác đoán: đang xem trên bản đồ nào? Rồi lật thẻ lên, đến lượt người tiếp theo.
-5. Khi đã dùng hết bốn thẻ, các em viết một số mới có sáu chữ số.
+5. Khi đã dùng hết bốn thẻ, các em viết một số mới. Những số hay là 472 600, 735 800 và 261 700. Nếu ở giữa số có chữ số 0, có khi hai bản đồ lại nói giống nhau.
 
 ## Bí mật toán học
 
-> Một số có nhiều số tròn. Trước hết hãy nói làm tròn đến hàng nào, rồi hỏi chữ số ngay bên phải hàng ấy.
+> Một số có nhiều số tròn. Trước hết hãy nói làm tròn đến hàng nào, rồi hỏi chữ số ngay bên phải hàng ấy. Nếu ở hàng ấy chưa có chữ số nào, hãy tưởng tượng ở đó có số 0.
 
 | Vạch cách nhau | Hỏi chữ số | 648 300 là khoảng |
 | ---: | :---: | ---: |
@@ -111,6 +111,6 @@ Em cần bốn tấm thẻ giấy, vài mảnh giấy nhỏ và bút chì. Hai n
 
 ## Ghi chú lịch sử
 
-**Tấm bản đồ không bao giờ vẽ xong.** Năm 1891, nhà địa lý người Đức Albrecht Penck có một kế hoạch. Mọi nước sẽ vẽ trái đất theo cùng một cách, trên 2500 tờ ghép khít với nhau. Một mi-li-mét trên giấy là một ki-lô-mét ngoài đời, tức là một triệu mi-li-mét. Năm 1913, người ta họp lại và thống nhất về chữ viết, màu sắc và đường nét. Sau đó nước nào tự vẽ phần của nước ấy. Một năm sau mới có tám tờ. Về sau có thêm vài trăm tờ, nhưng nhiều tờ không theo kế hoạch. Thế là trái đất có chung một tấm bản đồ, nhưng mới ở trên giấy, mà trên giấy cũng còn thủng lỗ chỗ.
+**Tấm bản đồ không bao giờ vẽ xong.** Năm 1891, nhà địa lý người Đức Albrecht Penck có một kế hoạch. Mọi nước sẽ vẽ Trái Đất theo cùng một cách, trên 2500 tờ ghép khít với nhau. Một mi-li-mét trên giấy là một ki-lô-mét ngoài đời, tức là một triệu mi-li-mét. Năm 1913, người ta họp lại và thống nhất về chữ viết, màu sắc và đường nét. Sau đó nước nào tự vẽ phần của nước ấy. Một năm sau mới có tám tờ. Về sau có thêm vài trăm tờ, nhưng nhiều tờ không theo kế hoạch. Tấm bản đồ chung của cả Trái Đất chẳng bao giờ được vẽ xong.
 
 *Nguồn: Kenneth Field, "MapCarte 241/365: The International Map of the World by Albrecht Penck, 1891", ICA Commission on Map Design, mapdesign.icaci.org, mở ngày 1 tháng 1 năm 2027.*
