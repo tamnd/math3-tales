@@ -1,15 +1,15 @@
 ---
-title: Hai băng giấy áp tường
+title: Bác William không tin đâu
 form: 2
-quote: "Tôi có nằm chắn đường đâu. Tôi nằm chỗ tôi, đường tự đi vòng đấy chứ."
-by: "Mèo Euclid, nằm trên bàn"
+quote: "Hồi trước chúng tôi nằm trong hộp. Giờ nằm trong túi vải, có mũi khâu cứ cù vào lưng."
+by: "Một cái đinh của bác William"
 ---
 
-"Bác William sẽ không tin đâu," cô Nell nói, rồi cắn đứt sợi chỉ. "Các cháu phải làm cho bác ấy nhìn thấy tận mắt."
+"Cô mà chỉ nói một con số thì bác William không tin đâu," cô Nell nói, rồi cắn đứt sợi chỉ. "Các cháu phải làm cho bác ấy nhìn thấy tận mắt."
 
-Bác William là thợ xây. Bác vừa khâu một cái túi đựng đinh. Cô Nell thì vừa khâu một tấm buồm. Cô đã đếm hết các mũi khâu, của bác và của cô. Ai khâu được nhiều mũi hơn? Cô muốn hai băng giấy trả lời thay cô.
+Bác William là thợ xây. Bác vừa khâu một cái túi đựng đinh. Cô Nell thì vừa khâu một tấm buồm. Cô đã đếm hết các mũi khâu, của bác và của cô. Ai khâu được nhiều mũi hơn? Hai băng giấy sẽ cho bác William thấy.
 
-Oliver xé một băng cho cô Nell, vẽ cái kim lên đó. Alice xé một băng cho bác William, vẽ cái búa. Hai băng làm cùng một cỡ: một mũi khâu chiếm bao nhiêu chỗ trên băng này thì cũng chiếm bấy nhiêu chỗ trên băng kia. Xong xuôi, hai bạn đặt hai băng lên bàn, nơi tấm buồm mới đang nằm.
+Oliver xé một băng cho cô Nell, vẽ cái kim lên đó. Alice xé một băng cho bác William, vẽ cái búa. Cô Nell bảo dài chừng nào, hai bạn xé chừng ấy. Trên cả hai băng, mỗi mũi khâu chiếm một chỗ dài như nhau. Xong xuôi, hai bạn đặt hai băng lên cái bàn kê sát tường. Tấm buồm mới cũng đang nằm trên đó.
 
 ![Tấm buồm che mất nửa bàn bên trái. Băng nào vươn xa hơn?](figs/01-vi.svg)
 
@@ -27,7 +27,7 @@ Bây giờ phải làm gì đây?
 
 *Đẩy cho sát tường.*
 
-Euclid chẳng thích chút nào. Alice phải bế mèo ta sang ghế. Sang đó, mèo ta ngủ tiếp.
+Euclid mở một mắt. Alice bế mèo ta sang ghế. Sang đó, mèo ta lại nhắm mắt ngủ tiếp.
 
 ![Bây giờ hai băng bắt đầu cùng một chỗ. Em đặt ngón tay lên khúc thừa ra.](figs/03-vi.svg)
 
@@ -59,31 +59,31 @@ Em cũng có thể đi từ 87 đến 132. Thêm ba mũi thì đến chín mươ
 | Cậu trèo lên ghế,
 | Cao hơn tớ ngay.
 | Xuống đứng cạnh đây,
-| Lưng kề sát vách:
+| Lưng kề sát tường:
 | Cậu hơn một đoạn
-| Nhìn ra liền tay.
+| Bằng nửa gang tay.
 :::
 
 Hai băng giấy được gửi sang cho bác William, kèm một mảnh giấy ghi: *Đẩy cho sát tường.*
 
-Chưa đến bữa tối đã có thư trả lời. "Tường nào?" bác thợ xây viết. "Nhà bác có mười một bức."
+Chưa đến bữa tối đã có thư trả lời. "Tường nào?" bác thợ xây viết. "Nhà bác có những mười một bức tường."
 
 ## Đến lượt em
 
-Em cần 13 chiếc thìa cùng một cỡ. Không có thìa thì lấy thứ khác cũng được, miễn là giống hệt nhau.
+Em cần 16 món đồ nhỏ giống hệt nhau. Kẹp phơi quần áo là tốt nhất, khối gỗ cũng được.
 
-![Hàng nào nhiều thìa hơn? Khoan đếm nhé.](figs/06-vi.svg)
+![Nhìn đầu bên phải xem. Hàng nào trông có vẻ nhiều kẹp hơn? Khoan đếm nhé.](figs/06-vi.svg)
 
-1. Xếp một hàng 8 chiếc thìa, bên dưới xếp một hàng 5 chiếc, giống như trong hình. Chiếc nọ chạm chiếc kia. Hàng ngắn bắt đầu lùi sang bên phải.
+1. Xếp một hàng 8 chiếc kẹp, bên dưới xếp một hàng 5 chiếc, giống như trong hình. Chiếc nọ chạm chiếc kia. Hàng ngắn xếp lùi vào, lệch sang bên phải. Còn 3 chiếc thì cất trong túi.
 2. Gọi một người đến và bảo: "Nhìn đầu bên phải nhé. Hàng nào nhiều hơn?"
-3. Đẩy cả hai hàng về sát mép bàn bên trái. Mỗi chiếc thìa của hàng ngắn nằm ngay dưới một chiếc của hàng dài. Bây giờ hỏi: "Hơn mấy chiếc?"
+3. Đẩy cả hai hàng về sát mép bàn bên trái. Mỗi chiếc kẹp của hàng ngắn nằm ngay dưới một chiếc của hàng dài. Bây giờ hỏi: "Hơn mấy chiếc?"
 4. Làm cho hai hàng dài bằng nhau. Em làm được bằng hai cách đấy.
 
-Hàng trên nhiều hơn, nhiều hơn 3 chiếc. Đó là những chiếc không có bạn nằm ở dưới. Em có thể cất 3 chiếc ấy đi, hoặc thêm 3 chiếc vào hàng ngắn.
+Hàng trên nhiều hơn, nhiều hơn 3 chiếc. Đó là những chiếc không có bạn nằm ở dưới. Em có thể cất 3 chiếc ấy đi. Hoặc lấy 3 chiếc trong túi xếp thêm vào hàng ngắn.
 
 ## Bí mật toán học
 
-> Muốn so sánh hai băng giấy, phải đặt chúng bắt đầu cùng một chỗ. Khúc thừa ra cho biết bên này nhiều hơn bao nhiêu, và bên kia ít hơn bấy nhiêu.
+> Muốn so sánh hai băng giấy, phải cho hai băng bắt đầu từ cùng một chỗ. Khúc thừa ra cho biết bên này nhiều hơn bao nhiêu, và bên kia ít hơn bấy nhiêu.
 
 Khúc thừa ra ấy là **hiệu** của hai số: 132 − 87 = 45.
 
@@ -99,14 +99,14 @@ Khúc thừa ra ấy là **hiệu** của hai số: 132 − 87 = 45.
 
 ## Dành cho người lớn
 
-**Ý chính.** Khi so sánh, không có một số nào là tất cả để chia thành hai phần. Chỉ có hai số đặt cạnh nhau. Băng dài gồm một đoạn bằng băng ngắn và phần hơn. Vì thế tìm phần hơn thì làm phép trừ, còn tìm băng dài thì làm phép cộng. Hai băng phải bắt đầu cùng một chỗ và làm cùng một cỡ.
+**Ý chính.** Ở đây không gộp lại, cũng không bớt đi thứ gì. Chỉ có hai số đặt cạnh nhau. Băng dài gồm một đoạn bằng băng ngắn và phần hơn. Vì thế tìm phần hơn thì làm phép trừ, còn tìm băng dài thì làm phép cộng. Hai băng phải bắt đầu từ cùng một chỗ và vẽ theo cùng một tỉ lệ.
 
 **Khi bé nhầm.** Nghe chữ "nhiều hơn", có thể bé cộng luôn hai số. Hãy để bé đặt hai băng nối nhau rồi hỏi: "Băng này cho biết điều gì?" Sau đó đặt hai băng trên dưới, bảo bé lấy tay che phần mà cả hai cùng có. Phần còn lại là câu trả lời.
 
-**Ngày mai.** Vẽ viền quanh một chiếc giày của người lớn và một chiếc giày của bé, rồi xé cho mỗi chiếc một băng giấy dài đúng bằng nó. Hỏi bé phải đặt hai băng thế nào mới thấy giày người lớn dài hơn bao nhiêu.
+**Ngày mai.** Đặt một chiếc giày của người lớn lên giấy, vẽ theo viền, rồi xé một băng dài đúng bằng chiếc giày. Làm như thế với một chiếc giày của bé. Hỏi bé phải đặt hai băng thế nào mới thấy giày người lớn dài hơn bao nhiêu.
 
 ## Ghi chú lịch sử
 
-**Tối thì thấp đi.** Năm 1759, ở Pháp có một cậu bé ra đời, và cha cậu đo xem cậu dài bao nhiêu. Cứ sáu tháng ông lại đo một lần, cho đến khi cậu mười tám tuổi. Đến nay người ta vẫn còn xem những con số ấy, vì trước ông hầu như chưa ai làm như vậy. Mùa hè cậu lớn nhanh hơn mùa đông. Mà buổi sáng cậu cao hơn buổi tối một chút, vì ban ngày cậu đã làm việc và chạy nhảy suốt.
+**Tối thì thấp đi.** Năm 1759, ở Pháp có một cậu bé ra đời, và cha cậu, bá tước Montbeillard, đo xem cậu dài bao nhiêu. Cứ sáu tháng ông lại đo một lần, cho đến khi cậu mười tám tuổi. Người ta thường coi đó là lần đầu tiên có người đo một đứa trẻ lớn lên từ năm này sang năm khác. Mùa hè cậu lớn nhanh hơn mùa đông. Mà buổi sáng cậu cao hơn buổi tối một chút, là lúc cậu đã qua một ngày làm việc và chạy nhảy.
 
 *Nguồn: Barry Bogin, "Patterns of Human Growth", ấn bản thứ hai, Cambridge University Press, 1999, các trang đọc thử trên assets.cambridge.org, mở ngày 1 tháng 1 năm 2027.*

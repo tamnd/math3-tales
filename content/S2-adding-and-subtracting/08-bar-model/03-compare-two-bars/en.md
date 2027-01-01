@@ -1,15 +1,15 @@
 ---
-title: Two Strips against the Wall
+title: William Will Not Believe It
 form: 2
-quote: "I do not lie in the way. I lie where I lie, and the way goes round me."
-by: "Euclid, on the table"
+quote: "We used to live in a box. Now we live in a bag, and one of the stitches tickles."
+by: "A nail of William's"
 ---
 
-"William will not believe it," says Nell, and she bites off a thread. "So you must show it to him."
+"If I only tell him a number, William will not believe it," says Nell, and she bites off a thread. "He must see it. So you must show it to him."
 
-William is the builder. He has sewn a bag for his nails. Nell has sewn a sail, and she has counted all the stitches, his and her own. Now the two strips of paper must tell William who has made more of them.
+William is the builder. He has sewn a bag for his nails. Nell has sewn a sail, and she has counted all the stitches, his and her own. Who has made more? Two strips of paper must show it to William.
 
-Oliver tears a strip for Nell and draws a needle on it. Alice tears a strip for William and draws a hammer on it. Both have one scale: a stitch takes just as much room on one strip as on the other. Then they lay the strips on the table, where the new sail is lying too.
+Oliver tears a strip for Nell and draws a needle on it. Alice tears a strip for William and draws a hammer on it. Nell tells them how long to make the strips. A stitch takes just as much room on one strip as on the other. Then they lay the strips on the table, which stands at the wall. The new sail is lying there too.
 
 ![The sail hides the left part of the table. Which strip goes further?](figs/01-en.svg)
 
@@ -27,7 +27,7 @@ What must they do now?
 
 *Push them to the wall.*
 
-Euclid does not like it. Alice has to carry him to the chair, and he goes on sleeping there.
+Euclid opens one eye. Alice carries him to the chair, and there he shuts it again.
 
 ![Now both start at the same place. Put your finger on the piece that sticks out.](figs/03-en.svg)
 
@@ -58,10 +58,10 @@ You can also walk from 87 to 132. Three stitches to ninety, ten more to a hundre
 ::: {.verse}
 **Who Is Taller?**
 
-| Stand on a box, and you look tall.
-| Come down to me, and to the wall.
-| On the same floor, side by side,
-| the piece on top has no place to hide.
+| Climb on a chair, and you look tall.
+| Come down and stand here at the wall.
+| Side by side on the same floor:
+| now we see who measures more.
 :::
 
 They send both strips to William, and a note: *Push them to the wall.*
@@ -70,16 +70,16 @@ His answer comes before supper. "Which wall?" writes the builder. "I have eleven
 
 ## Now you
 
-You need 13 spoons of one size. Other things will do as well, if they are all alike.
+You need 16 small things that are all alike. Clothes pegs are good, or wooden blocks.
 
-![Which row has more spoons? Do not count yet.](figs/06-en.svg)
+![Look at the right ends. Which row seems to have more pegs? Do not count yet.](figs/06-en.svg)
 
-1. Lay one row of 8 spoons and under it one row of 5, as in the picture. Each spoon touches the next one. The short row starts further to the right.
+1. Lay one row of 8 pegs and under it one row of 5, as in the picture. Each peg touches the next one. The short row starts further to the right. Keep the last 3 pegs in your pocket.
 2. Call somebody and say: "Look at the right ends. Which row has more?"
-3. Push both rows to the left edge of the table. Each spoon of the short row lies under a spoon of the long row. Now ask: "How many more?"
+3. Push both rows to the left edge of the table. Each peg of the short row lies under a peg of the long row. Now ask: "How many more?"
 4. Make both rows equally long. You can do it in two ways.
 
-The upper row has more, and it has 3 more: those are the spoons without a partner below. You can take these 3 away, or you can lay 3 more in the short row.
+The upper row has more, and it has 3 more: those are the pegs without a partner below. You can take these 3 away. Or you can lay the 3 from your pocket in the short row.
 
 ## The mathematical secret
 
@@ -99,7 +99,7 @@ This piece is the **difference**: 132 − 87 = 45.
 
 ## For the grown-up
 
-**The idea.** When we compare, there is no whole that is cut into two parts. There are two numbers side by side. The longer strip is the shorter one and the difference. So one takes away to find the difference, and adds to find the longer one. Both strips need the same start and the same scale.
+**The idea.** Here nothing is put together and nothing goes away. Two numbers are laid side by side. The longer strip is as long as the shorter one and the piece that sticks out. So one takes away to find this piece, and adds to find the longer strip. Both strips need the same start, and a stitch must take the same room on both.
 
 **If it goes wrong.** At the word "more" your child may add the two numbers. Let it lay that strip and ask: "What does this tell us?" Then put the strips below each other and ask it to cover the part that both have. What is left is the answer.
 
@@ -107,6 +107,6 @@ This piece is the **difference**: 132 − 87 = 45.
 
 ## History notes
 
-**Shorter in the evening.** In 1759 a boy was born in France, and his father measured how long he was. He did it again every six months, until the boy was eighteen years old. People still look at these numbers, for hardly anybody had done such a thing before. The boy grew faster in summer than in winter. And he was a little taller in the morning than in the evening, when he had worked and played all day.
+**Shorter in the evening.** In 1759 a boy was born in France, and his father, the Count of Montbeillard, measured how long he was. He did it again every six months, until the boy was eighteen years old. This is usually called the first time that anybody measured how one child grows, year after year. The boy grew faster in summer than in winter. And he was a little taller in the morning than in the evening, when he had worked and played all day.
 
 *Source: Barry Bogin, "Patterns of Human Growth", second edition, Cambridge University Press, 1999, sample pages on assets.cambridge.org, opened on 1 January 2027.*
