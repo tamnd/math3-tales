@@ -37,7 +37,7 @@ def total(terms):
 def dot(u, v, weights=None):
     """The ruler: the left entry is conjugated."""
     weights = weights or [Z(1)] * len(u)
-    return total(w * a.conj() * b for w, a, b in zip(weights, u, v))
+    return total(w * a.conj() * b for w, a, b in zip(weights, u, v, strict=True))
 
 
 def times(c, u):
@@ -63,7 +63,7 @@ REAL, IMAGINARY = [[ONE, ONE], [ONE, Z(2)]], [[ONE, Z(0, -1)], [I, Z(-1)]]
 
 
 def act(a, v):
-    return tuple(total(x * y for x, y in zip(row, v)) for row in a)
+    return tuple(total(x * y for x, y in zip(row, v, strict=True)) for row in a)
 
 
 def number(a, v):
@@ -93,7 +93,8 @@ if __name__ == '__main__':
     boxes = [(a, b) for a in small for b in small if (a, b) != (Z(0), Z(0))]
     assert all(1 <= share(A, v) <= 4 for v in boxes)
     # the plate with two i and no mirror
-    assert star(NOTMIRRORED) != NOTMIRRORED and act(NOTMIRRORED, (ONE, ONE)) == times(Z(1, 1), (ONE, ONE)) and act(NOTMIRRORED, (ONE, Z(-1))) == times(Z(1, -1), (ONE, Z(-1)))
+    assert star(NOTMIRRORED) != NOTMIRRORED and act(NOTMIRRORED, (ONE, ONE)) == times(Z(1, 1), (ONE, ONE))
+    assert act(NOTMIRRORED, (ONE, Z(-1))) == times(Z(1, -1), (ONE, Z(-1)))
     # the quarter turn: 0 for all real arrows, and not for (1, i)
     assert all(number(QUARTER, (Z(a), Z(b))) == Z(0) for a in range(-3, 4) for b in range(-3, 4)) and number(QUARTER, (ONE, I)) == Z(0, -2)
     # four numbers <x, Tx> give <u, Tw>
@@ -101,7 +102,7 @@ if __name__ == '__main__':
         for w in boxes[::5]:
             acc, power = Z(0), ONE
             for _ in range(4):
-                x = tuple(power * a + b for a, b in zip(u, w))
+                x = tuple(power * a + b for a, b in zip(u, w, strict=True))
                 acc, power = acc + power * number(T, x), power * I
             assert acc * Z(Fraction(1, 4)) == dot(u, act(T, w))
     # the two parts

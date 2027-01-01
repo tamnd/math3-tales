@@ -42,7 +42,7 @@ def old(u):
 def dot(u, v, weights=None):
     """The ruler: the left entry is conjugated."""
     weights = weights or [Z(1)] * len(u)
-    return total(w * a.conj() * b for w, a, b in zip(weights, u, v))
+    return total(w * a.conj() * b for w, a, b in zip(weights, u, v, strict=True))
 
 
 def times(c, u):
@@ -71,8 +71,8 @@ if __name__ == '__main__':
     assert old((Z(3), Z(4))) == Z(25) and old(BOX) == Z(0) and old(LONGER) == Z(-3)
     assert dot(BOX, BOX) == Z(2) and dot(LONGER, LONGER) == Z(5) and dot((Z(3), Z(4)), (Z(3), Z(4))) == Z(25)
     # the two orders, with the parts of the table
-    assert [a.conj() * b for a, b in zip(U, V)] == [Z(3, -3), Z(-1, -3)] and dot(U, V) == Z(2, -6)
-    assert [b.conj() * a for a, b in zip(U, V)] == [Z(3, 3), Z(-1, 3)] and dot(V, U) == Z(2, 6)
+    assert [a.conj() * b for a, b in zip(U, V, strict=True)] == [Z(3, -3), Z(-1, -3)] and dot(U, V) == Z(2, -6)
+    assert [b.conj() * a for a, b in zip(U, V, strict=True)] == [Z(3, 3), Z(-1, 3)] and dot(V, U) == Z(2, 6)
     assert dot(U, U) == Z(7) and dot(V, V) == Z(11)
     # a turn on the right goes through, a turn on the left comes out as its mirror image
     assert dot(U, times(I, V)) == Z(6, 2) == I * dot(U, V)
@@ -80,7 +80,7 @@ if __name__ == '__main__':
     # the box and its quarter turn
     turned = times(I, BOX)
     assert turned == (I, Z(-1)) and dot(BOX, turned) == Z(0, 2)
-    assert sum(a.re * b.re + a.im * b.im for a, b in zip(BOX, turned)) == 0
+    assert sum(a.re * b.re + a.im * b.im for a, b in zip(BOX, turned, strict=True)) == 0
     # weights: 3 and 5 are a ruler, 1 and -1 are not, 1 and i are not
     w = [Z(3), Z(5)]
     assert dot(BOX, BOX, w) == Z(8) and dot(V, U, w) == dot(U, V, w).conj()
@@ -95,7 +95,7 @@ if __name__ == '__main__':
         q = dot(p, p)
         assert q.im == 0 and (q.re > 0) == (p != (Z(), Z()))
         assert dot(p, U) == dot(U, p).conj()
-        assert dot(U, tuple(a + b for a, b in zip(p, V))) == dot(U, p) + dot(U, V)
+        assert dot(U, tuple(a + b for a, b in zip(p, V, strict=True))) == dot(U, p) + dot(U, V)
     # question 1 to 3
     assert dot((Z(2), Z(1, -1)), (Z(2), Z(1, -1))) == Z(6) and old((Z(2), Z(1, -1))) == Z(4, -2)
     assert dot((ONE, I), (I, ONE)) == Z(0) and dot((ONE, I), (ONE, I)) == Z(2) and dot((ONE, I), (ONE, Z(0, -1))) == Z(0)

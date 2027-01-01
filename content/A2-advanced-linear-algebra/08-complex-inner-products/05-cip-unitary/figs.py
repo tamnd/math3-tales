@@ -2,7 +2,7 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import LETTER, PLAIN, QUARTER, SQUARES, TESTED, THIRD, U, VALUES, Z, act, beats, column, dot, square
+from sums import LETTER, PLAIN, QUARTER, SQUARES, TESTED, THIRD, VALUES, U, Z, act, beats, column, dot, square
 
 TEXT = {
     'en': dict(
@@ -61,7 +61,7 @@ def draw(lang, t, num):
             parts = [float(square((z,))) for z in out]
             assert abs(sum(parts) - SQUARES[key][g]) < 1e-9
             x, y = x0 + b * 46, floor
-            for part, colour, strength in zip(parts, (BLUE, ORANGE), (.75, .75)):
+            for part, colour, strength in zip(parts, (BLUE, ORANGE), (.75, .75), strict=False):
                 if part:
                     s.rect(x, y - part * unit, 38, part * unit, colour, opacity=strength)
                     y -= part * unit
@@ -104,7 +104,7 @@ def draw(lang, t, num):
         s.line(x0, y0 - 84, x0, y0 + 84, PALE, 2)
 
         def at(v, plate=plate, x0=x0):
-            a, b = v if plate is None else [float(sum(r.re * c for r, c in zip(row, v))) for row in plate]
+            a, b = v if plate is None else [float(sum(r.re * c for r, c in zip(row, v, strict=False))) for row in plate]
             return x0 + a * u, 140 - b * u
         ring = [at((cos(2 * pi * j / 80), sin(2 * pi * j / 80))) for j in range(81)]
         s.ring(x0, y0, u, colour=GREY)

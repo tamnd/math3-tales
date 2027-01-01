@@ -2,7 +2,7 @@
 from math import sqrt
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import ARROW, HIDDEN, PRODUCT, SHORT, I, Z, dot, gauge, value
+from sums import ARROW, HIDDEN, PRODUCT, SHORT, Z, dot, gauge, value
 
 TEXT = {
     'en': dict(

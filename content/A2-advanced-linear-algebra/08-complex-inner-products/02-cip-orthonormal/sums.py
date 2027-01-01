@@ -37,7 +37,7 @@ def total(terms):
 def dot(u, v, weights=None):
     """The ruler: the left entry is conjugated."""
     weights = weights or [Z(1)] * len(u)
-    return total(w * a.conj() * b for w, a, b in zip(weights, u, v))
+    return total(w * a.conj() * b for w, a, b in zip(weights, u, v, strict=True))
 
 
 def times(c, u):
@@ -53,7 +53,7 @@ def star(a):
 
 
 def add(u, v):
-    return tuple(a + b for a, b in zip(u, v))
+    return tuple(a + b for a, b in zip(u, v, strict=True))
 
 
 ONE, I, HALF = Z(1), Z(0, 1), Fraction(1, 2)
@@ -97,7 +97,7 @@ if __name__ == '__main__':
                 assert back == Z(4) * dot(u, v)
     # the trap: 1 and i
     assert size2(ONE + I) == 2 and ONE.conj() * I == I and FOUR == [2, 4, 2, 0]
-    assert total(p * Z(q) for p, q in zip(POWERS, FOUR)) == Z(0, 4)
+    assert total(p * Z(q) for p, q in zip(POWERS, FOUR, strict=True)) == Z(0, 4)
     # coordinates of (3, 1): the products with the rods, without the factor 1 over the root of 2
     c, d = dot(ROD1, BOX), dot(ROD2, BOX)
     assert (c, d) == (Z(3, -1), Z(3, 1)) and dot(ROD1, ROD2) == Z(0) and dot(ROD1, ROD1) == Z(2) == dot(ROD2, ROD2)

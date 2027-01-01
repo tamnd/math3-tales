@@ -2,7 +2,7 @@
 from math import cos, pi, sin, sqrt
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import HIGH, LOW, QUARTER, T, TESTED, A, Z, act, number, share
+from sums import HIGH, LOW, QUARTER, TESTED, A, T, Z, act, number, share
 
 TEXT = {
     'en': dict(

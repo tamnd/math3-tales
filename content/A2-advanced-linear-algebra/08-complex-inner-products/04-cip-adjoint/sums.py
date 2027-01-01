@@ -37,7 +37,7 @@ def total(terms):
 def dot(u, v, weights=None):
     """The ruler: the left entry is conjugated."""
     weights = weights or [Z(1)] * len(u)
-    return total(w * a.conj() * b for w, a, b in zip(weights, u, v))
+    return total(w * a.conj() * b for w, a, b in zip(weights, u, v, strict=True))
 
 
 def times(c, u):
@@ -58,15 +58,16 @@ W, V = (I, ONE), (ONE, ONE)
 
 
 def act(a, v):
-    return tuple(total(x * y for x, y in zip(row, v)) for row in a)
+    return tuple(total(x * y for x, y in zip(row, v, strict=True)) for row in a)
 
 
 def turned(a):
     """Turned over, without the mirror."""
-    return [list(col) for col in zip(*a)]
+    return [list(col) for col in zip(*a, strict=True)]
 
 
-CASES = {'T on the right': dot(W, act(T, V)), 'T on the left': dot(act(T, W), V), 'turned over': dot(act(turned(T), W), V), 'turned and mirrored': dot(act(star(T), W), V)}
+CASES = {'T on the right': dot(W, act(T, V)), 'T on the left': dot(act(T, W), V), 'turned over': dot(act(turned(T), W), V),
+             'turned and mirrored': dot(act(star(T), W), V)}
 
 # a machine with one direction, and a second machine for the rule of the order
 FLAT = [[ONE, I], [I, Z(-1)]]
@@ -80,7 +81,7 @@ for row, col, entry in ((1, 2, 1), (2, 3, 1), (5, 6, -1), (6, 5, 1), (7, 8, -1),
 
 
 def real(a, v):
-    return [sum(x * y for x, y in zip(row, v)) for row in a]
+    return [sum(x * y for x, y in zip(row, v, strict=True)) for row in a]
 
 
 if __name__ == '__main__':
@@ -110,7 +111,8 @@ if __name__ == '__main__':
         assert (act(star(FLAT), q) == (Z(0), Z(0))) == (q[0] == I * q[1])
     assert star(FLAT) == [[ONE, Z(0, -1)], [Z(0, -1), Z(-1)]] and act(star(FLAT), (ONE, Z(0, -1))) == (Z(0), Z(0))
     assert dot((ONE, Z(0, -1)), (Z(2), Z(0, 2))) == Z(0) and act(FLAT, (Z(2), Z(0))) == (Z(2), Z(0, 2)) and dot((ONE, Z(0, -1)), (ONE, Z(0))) == ONE
-    assert [dot((ONE, Z(0, -1)), b) for b in ((Z(2), Z(0, 2)), (ONE, Z(0)), (ONE, ONE), (I, Z(-1)))] == [Z(0), ONE, Z(1, 1), Z(0)] and act(FLAT, (I, Z(0))) == (I, Z(-1))
+    assert [dot((ONE, Z(0, -1)), b) for b in ((Z(2), Z(0, 2)), (ONE, Z(0)), (ONE, ONE), (I, Z(-1)))] == [Z(0), ONE, Z(1, 1), Z(0)]
+    assert act(FLAT, (I, Z(0))) == (I, Z(-1))
     assert real(REAL, [1, 1]) == [6, 3] and real(turned(REAL), [1, -2]) == [0, 0]
     # Number Eight and its partner
     back = turned(EIGHT)

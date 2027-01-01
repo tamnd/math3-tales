@@ -2,7 +2,7 @@
 from math import sqrt
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import A1, A2, CURL, FOUR, POWERS, REST, WRONG, I, Z, dot, size2
+from sums import A1, A2, CURL, FOUR, POWERS, REST, WRONG, I, dot, size2
 
 TEXT = {
     'en': dict(
@@ -118,7 +118,7 @@ def draw(lang, t, num):
     for y, label, parts in ((24, t['dials'], (9, 1)), (84, t['rods'], (5, 5))):
         s.text(170, y + 28, label, at='end', bold=True)
         x = 186
-        for q, colour in zip(parts, (BLUE, ORANGE)):
+        for q, colour in zip(parts, (BLUE, ORANGE), strict=False):
             s.rect(x, y, q * unit - 3, 42, colour, r=4, opacity=.3)
             s.text(x + q * unit / 2, y + 27, str(q), bold=True, size=18)
             x += q * unit

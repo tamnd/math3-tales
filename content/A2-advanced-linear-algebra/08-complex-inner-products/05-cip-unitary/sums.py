@@ -37,7 +37,7 @@ def total(terms):
 def dot(u, v, weights=None):
     """The ruler: the left entry is conjugated."""
     weights = weights or [Z(1)] * len(u)
-    return total(w * a.conj() * b for w, a, b in zip(weights, u, v))
+    return total(w * a.conj() * b for w, a, b in zip(weights, u, v, strict=True))
 
 
 def times(c, u):
@@ -64,7 +64,7 @@ THIRD = [[Z(0), Z(-1)], [ONE, Z(-1)]]
 
 
 def act(a, v):
-    return tuple(total(x * y for x, y in zip(row, v)) for row in a)
+    return tuple(total(x * y for x, y in zip(row, v, strict=True)) for row in a)
 
 
 def square(v):
@@ -97,7 +97,8 @@ if __name__ == '__main__':
     for a, good in ((U, True), (LETTER, False), (PLAIN, False), (QUARTER, True), (THIRD, False)):
         c, d = column(a, 0), column(a, 1)
         assert (square(c) == square(d) == 1 and dot(c, d) == Z(0)) == good == (product(star(a), a) == EYE)
-    assert dot(column(U, 0), column(U, 1)) == Z(0) and dot(column(PLAIN, 0), column(PLAIN, 1)) == Z(Fraction(24, 25)) and square(column(PLAIN, 0)) == 1 == square(column(PLAIN, 1))
+    assert dot(column(U, 0), column(U, 1)) == Z(0) and dot(column(PLAIN, 0), column(PLAIN, 1)) == Z(Fraction(24, 25))
+    assert square(column(PLAIN, 0)) == 1 == square(column(PLAIN, 1))
     assert dot(column(LETTER, 0), column(LETTER, 1)) == ONE and square(column(LETTER, 1)) == 2
     assert act(PLAIN, (ONE, ONE)) == (Z(7 * FIFTH), Z(7 * FIFTH)) and square(act(PLAIN, (ONE, ONE))) == Fraction(98, 25)
     small = [Z(a, b) for a in (-1, 0, 1) for b in (-1, 0, 1)]
@@ -114,7 +115,8 @@ if __name__ == '__main__':
     # arrows that only get a factor
     assert act(U, (ONE, ONE)) == times(VALUES[0], (ONE, ONE)) and act(U, (ONE, Z(-1))) == times(VALUES[1], (ONE, Z(-1)))
     assert dot((ONE, ONE), (ONE, Z(-1))) == Z(0) and all((z * z.conj()) == ONE for z in VALUES)
-    assert act(QUARTER, (ONE, Z(0, -1))) == times(I, (ONE, Z(0, -1))) and act(QUARTER, (ONE, I)) == times(Z(0, -1), (ONE, I)) and dot((ONE, Z(0, -1)), (ONE, I)) == Z(0)
+    assert act(QUARTER, (ONE, Z(0, -1))) == times(I, (ONE, Z(0, -1))) and act(QUARTER, (ONE, I)) == times(Z(0, -1), (ONE, I))
+    assert dot((ONE, Z(0, -1)), (ONE, I)) == Z(0)
     # Number Eight, dials 5 to 8
     assert beats(QUARTER, (ONE, ONE), 3) == [2, 2, 2, 2] and beats(THIRD, (ONE, ONE), 3) == [2, 1, 1, 2]
     assert product(THIRD, product(THIRD, THIRD)) == EYE and square(column(THIRD, 1)) == 2

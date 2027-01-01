@@ -37,7 +37,7 @@ def total(terms):
 def dot(u, v, weights=None):
     """The ruler: the left entry is conjugated."""
     weights = weights or [Z(1)] * len(u)
-    return total(w * a.conj() * b for w, a, b in zip(weights, u, v))
+    return total(w * a.conj() * b for w, a, b in zip(weights, u, v, strict=True))
 
 
 def times(c, u):
@@ -53,7 +53,7 @@ def star(a):
 
 
 def add(u, v):
-    return tuple(a + b for a, b in zip(u, v))
+    return tuple(a + b for a, b in zip(u, v, strict=True))
 
 
 ONE, I = Z(1), Z(0, 1)
