@@ -96,6 +96,56 @@ def scene_s1(colour):
     return b
 
 
+def scene_s2(colour):
+    """The lane with its sign of two baskets, one apple on the way, and the counting table: three hundreds, a cat, five rods."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#eef4e2"/>', '<path d="M0 1180 C200 1080 420 1100 600 1160 C800 1090 1020 1080 1200 1170 V1800 H0 Z" fill="#cfdcae"/>', f'<rect y="1560" width="{W}" height="240" fill="#efe6d0"/>']
+    b += [f'<rect x="70" y="660" width="34" height="920" fill="{WOOD}"/>', f'<rect x="1096" y="660" width="34" height="920" fill="{WOOD}"/>', f'<rect x="40" y="660" width="1120" height="36" rx="10" fill="{WOOD}"/>']
+    for x, w, h, count in ((340, 290, 170, 7), (860, 220, 230, 4)):       # the round basket and the tall one
+        b += [line(x - w / 2 + 14, 880, x, 696, INK, 6), line(x + w / 2 - 14, 880, x, 696, INK, 6)]
+        b += [f'<circle cx="{x + (k - (count - 1) / 2) * w / (count + 1):.0f}" cy="{874 - 22 * (k % 2)}" r="30" fill="{RED}" stroke="{INK}" stroke-width="3"/>' for k in range(count)]
+        b.append(f'<path d="M{x - w / 2} 880 H{x + w / 2} L{x + w / 2 - 34} {880 + h} H{x - w / 2 + 34} Z" fill="#d9b277" stroke="{INK}" stroke-width="4"/>')
+        b += [f'<path d="M{x - w / 2 + 12 + 6 * j:.0f} {905 + 34 * j} q{(w - 24 - 12 * j) / 8:.1f} 16 {(w - 24 - 12 * j) / 4:.1f} 0 t{(w - 24 - 12 * j) / 4:.1f} 0 t{(w - 24 - 12 * j) / 4:.1f} 0 t{(w - 24 - 12 * j) / 4:.1f} 0" fill="none" stroke="{WOOD}" stroke-width="6"/>' for j in range(h // 36)]
+    b += [f'<path d="M478 820 Q600 700 728 812" fill="none" stroke="{colour}" stroke-width="7" stroke-dasharray="4 20" stroke-linecap="round"/>', f'<circle cx="603" cy="764" r="31" fill="{RED}" stroke="{INK}" stroke-width="3"/>', f'<path d="M603 734 q4 -18 18 -24" fill="none" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>']
+    b += [person('abel', 1030, 1400, 2.3, -1, 10), person('oliver', 440, 1400, 2.4, 1, 24), person('alice', 745, 1400, 2.5, -1, 20)]
+    b.append(f'<path d="M130 1400 H1070 V1610 {"q-29 34 -58.75 0 " * 16}Z" fill="#a9bf74" stroke="{INK}" stroke-width="3"/>')       # the cloth
+    b += [f'<rect x="110" y="1380" width="980" height="36" rx="8" fill="{WOOD}"/>', f'<rect x="160" y="1628" width="34" height="48" fill="{WOOD}"/>', f'<rect x="1006" y="1628" width="34" height="48" fill="{WOOD}"/>']
+    for x, c in ((140, '#3b6fb0'), (460, RED), (780, '#c9b48a')):       # the three trays
+        b += [f'<path d="M{x} 1330 H{x + 280} L{x + 262} 1384 H{x + 18} Z" fill="{c}" stroke="{INK}" stroke-width="4"/>']
+    for k in range(3):       # a hundred: a raft of ten bundles with a blue band
+        x = 166 + 80 * k
+        b += [f'<rect x="{x + 7 * j}" y="1206" width="7" height="132" rx="3" fill="#a9b86a" stroke="{INK}" stroke-width="1.5"/>' for j in range(10)]
+        b += [f'<rect x="{x - 3}" y="1232" width="76" height="10" fill="{RED}"/>', f'<rect x="{x - 4}" y="1262" width="78" height="22" rx="4" fill="#3b6fb0" stroke="{INK}" stroke-width="2"/>']
+    b += [f'<rect x="{808 + 38 * j}" y="1206" width="9" height="132" rx="4" fill="#a9b86a" stroke="{INK}" stroke-width="1.5"/>' for j in range(5)]
+    b.append(cat(600, 1334, 2.0))
+    return b
+
+
+def scene_s3(colour):
+    """The market hall on a Friday morning: six baskets on a beam, the Hundred Tray on the wall, and the market tray of 4 rows of 6 eggs on the turning table, with the cat."""
+    b = [f'<rect y="620" width="{W}" height="1180" fill="#eef3ea"/>', '<rect x="60" y="850" width="1080" height="560" fill="#fbf3dc"/>']
+    b += [f'<path d="M0 850 L150 640 H1050 L{W} 850 Z" fill="{RED}"/>', f'<path d="M0 850 H{W}" stroke="#8f2f1f" stroke-width="10"/>']
+    b += [line(150 + 75 * k, 646, 100 * k, 846, '#8f2f1f', 3) for k in range(1, 12)]
+    b += [f'<rect x="{x}" y="854" width="34" height="570" fill="{WOOD}"/>' for x in (44, 1122)]
+    b += [line(78, 900, 1122, 900, WOOD, 16)]
+    for k, c in enumerate((RED, BLUE, GREEN, GOLD, colour, '#7b5ea7')):
+        x = (150, 260, 370, 830, 940, 1050)[k]
+        b += [line(x, 900, x, 930, INK, 5), f'<path d="M{x - 34} 985 Q{x} 888 {x + 34} 985" fill="none" stroke="#a9763a" stroke-width="7"/>',
+              f'<path d="M{x - 42} 985 H{x + 42} L{x + 30} 1040 H{x - 30} Z" fill="#d6a562" stroke="{INK}" stroke-width="3"/>', f'<path d="M{x - 40} 1000 H{x + 40}" stroke="{c}" stroke-width="10"/>']
+    b += [f'<rect x="452" y="930" width="296" height="296" rx="12" fill="#d9b27a" stroke="{INK}" stroke-width="4"/>']
+    b += [f'<circle cx="{478 + 27.1 * c:.1f}" cy="{956 + 27.1 * r:.1f}" r="10" fill="{"#fffaf0" if c % 2 else "#a9763a"}"/>' for r in range(10) for c in range(10)]
+    b += [f'<rect y="1410" width="{W}" height="390" fill="#efe6d0"/>', f'<rect y="1404" width="{W}" height="12" fill="{WOOD}"/>']
+    b += [f'<path d="M560 1460 H640 L670 1660 H530 Z" fill="{WOOD}" stroke="{INK}" stroke-width="4"/>', f'<ellipse cx="600" cy="1425" rx="330" ry="128" fill="#8a5a2c" stroke="{INK}" stroke-width="4"/>', f'<ellipse cx="600" cy="1400" rx="330" ry="128" fill="#c99757" stroke="{INK}" stroke-width="4"/>']
+    b += [f'<path d="M452 1316 H728 L792 1480 H388 Z" fill="#ecd3a2" stroke="{INK}" stroke-width="4"/>', f'<path d="M388 1480 H792 V1496 H388 Z" fill="#c99757" stroke="{INK}" stroke-width="4"/>', f'<circle cx="462" cy="1326" r="6" fill="{RED}"/>']
+    for r in range(4):
+        y, half, s = 1346 + 35 * r, 112 + 14 * r, 1 + .11 * r
+        for c in range(6):
+            x = 600 + half * (c - 2.5) / 2.5
+            b += [f'<ellipse cx="{x:.1f}" cy="{y + 6 * s:.1f}" rx="{17 * s:.1f}" ry="{8 * s:.1f}" fill="#b98a4e"/>', f'<ellipse cx="{x:.1f}" cy="{y - 5 * s:.1f}" rx="{12.5 * s:.1f}" ry="{16 * s:.1f}" fill="{"#fffaf0" if (r + c) % 2 else "#e0a56f"}" stroke="{INK}" stroke-width="2"/>']
+    b += [cat(850, 1420, 1.9, look=-1)]
+    b += [person('oliver', 170, 1665, 2.5, 1, 50), person('alice', 330, 1672, 2.5, 1, 30), person('abel', 1050, 1665, 2.4, -1)]
+    return b
+
+
 def scene_f1(colour):
     """The twelve gates on the only line, one behind the other, with a reason in chalk under the first."""
     b = [f'<rect y="1230" width="{W}" height="570" fill="#efe6d0"/>', f'<rect y="620" width="{W}" height="610" fill="#ece8f3"/>']
@@ -277,7 +327,39 @@ def scene_d11(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'T1': scene_t1}
+def goat(x, y, s, flip=1):
+    """Zita the goat with a post bag. The feet stand at (x, y)."""
+    return (f'<g transform="translate({x} {y}) scale({s * flip} {s})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">'
+            '<path d="M-17 -18 V0 M-10 -18 V0 M10 -18 V0 M17 -18 V0" fill="none" stroke-width="4"/>'
+            '<path d="M-20 -34 Q0 -42 18 -34 L30 -50 Q42 -52 47 -40 L36 -35 Q32 -20 20 -16 L-18 -16 Q-25 -24 -20 -34 Z" fill="#fff"/>'
+            '<path d="M33 -51 Q28 -64 18 -64 M37 -51 Q34 -66 24 -69 M41 -37 q1 8 -3 11 M-20 -32 q-8 -4 -7 -10" fill="none" stroke-width="2.4"/>'
+            f'<circle cx="38" cy="-44" r="1.6" fill="{INK}"/><rect x="-11" y="-35" width="20" height="16" rx="2" fill="{BLUE}"/><path d="M-11 -35 L-1 -26 L9 -35" fill="none" stroke="#fff"/></g>')
+
+
+def scene_s4(colour):
+    """The white lighthouse, open in front: five turns with exactly ten steps each, and the lamp on top."""
+    b = [f'<rect y="540" width="{W}" height="1260" fill="#dcebf0"/>', f'<rect y="1290" width="{W}" height="510" fill="#a9cfdd"/>']
+    b += ['<path d="M640 715 L-10 560 V800 Z M640 715 L1210 560 V800 Z" fill="#fbe9b0"/>']
+    b += [f'<path d="M{x} {y} q30 -22 60 0 t60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' for x, y in ((60, 1380), (190, 1480), (980, 1360), (1040, 1500))]
+    b += [boat(190, 1340, HULL[1], 1.9, 1), boat(1080, 1420, HULL[3], 1.7, -1)]
+    b += [f'<path d="M345 1610 L425 860 H855 L935 1610 Z" fill="#fff" stroke="{INK}" stroke-width="5"/>', '<path d="M430 1610 V885 H850 V1610 Z" fill="#f6ead0"/>']
+    b += [f'<rect x="400" y="836" width="480" height="26" fill="{RED}" stroke="{INK}" stroke-width="4"/>', f'<rect x="520" y="630" width="240" height="206" fill="#fff8dc" stroke="{INK}" stroke-width="5"/>',
+          f'<path d="M490 630 L640 535 L790 630 Z" fill="{RED}" stroke="{INK}" stroke-width="5"/>', f'<circle cx="640" cy="720" r="50" fill="{GOLD}" stroke="{INK}" stroke-width="4"/>', line(640, 770, 640, 836, INK, 8)]
+    for k in range(5):  # a turn of ten steps, 30 wide and 14 high; the next turn goes the other way
+        y, left = 1600 - 140 * k, k % 2 == 0
+        pts = [(490 + 30 * i, y - 14 * (i + 1)) for i in range(10)]
+        d = f'M490 {y}' + ''.join(f' V{b_} h30' for _, b_ in pts) + f' V{y - 118} L510 {y} Z'
+        flip = '' if left else ' transform="translate(1280 0) scale(-1 1)"'
+        b += [f'<path d="{d}" fill="{WOOD}" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"{flip}/>']
+        x = 790 if left else 430
+        b += [f'<rect x="{x}" y="{y - 140}" width="60" height="14" fill="{WOOD}" stroke="{INK}" stroke-width="2.5"/>'] + [f'<path d="M{x + 14} {y - 166} v-34 q16 -22 32 0 v34 Z" fill="#a9d3e6" stroke="{INK}" stroke-width="3"/>'] * (k < 4)
+    b += [f'<rect y="1610" width="{W}" height="190" fill="#efe6d0"/>', line(0, 1610, W, 1610, INK, 4)]
+    b += [person('abel', 300, 1700, 2.0, 1, 20), person('alice', 595, 1544, 1.0, 1, 40), person('oliver', 745, 1432, 1.0, -1, 30)]
+    b += [goat(600, 1264, 1.0), cat(700, 1124, 0.9)]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
