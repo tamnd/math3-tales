@@ -113,7 +113,7 @@ Con số chỉ "chẳng có gì" là **số 0**. Vậy 0 × 4 = 0 và 3 × 0 = 0
 
 **Ý chính.** Số 1 và số 0 thì bé, nhưng phép nhân với hai số ấy lại khó hình dung. Vì thế hãy hỏi xem mỗi số đang đếm cái gì. Ở 0 × 4, có bốn cái ổ, ổ nào cũng trống. Ở 3 × 0, mỗi ổ đáng lẽ có ba quả, nhưng chẳng có ổ nào. Cả hai lần đều không có gì để đếm.
 
-**Khi bé nhầm.** Có thể bé bảo 4 × 0 bằng 4, vì "có thêm gì đâu". Nghĩ thế là có lý, và đúng với 4 + 0. Hãy đặt bốn cái cốc trống lên bàn rồi hỏi: "Có mấy cái cốc? Có mấy cái thìa?" Cũng vậy, 5 × 1 có khi thành 6. Lúc ấy hãy bỏ cả năm cái thìa vào một cốc rồi cùng đếm.
+**Khi bé nhầm.** Có thể bé bảo 0 × 4 bằng 4, vì "có thêm gì đâu". Nghĩ thế là có lý, và đúng với 0 + 4. Hãy đặt bốn cái cốc trống lên bàn rồi hỏi: "Có mấy cái cốc? Có mấy cái thìa?" Cũng vậy, 5 × 1 có khi thành 6. Lúc ấy hãy bỏ cả năm cái thìa vào một cốc rồi cùng đếm.
 
 **Ngày mai.** Cùng bé tìm những thứ chẳng đựng gì: ghế trống trên xe buýt, hộp rỗng, hòm thư. Hỏi bé: "Có mấy cái hộp? Trong hộp có gì?" Bốn cái hộp rỗng dễ làm bé bật cười hơn một cái.
 

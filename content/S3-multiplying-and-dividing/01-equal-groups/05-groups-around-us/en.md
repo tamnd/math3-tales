@@ -35,7 +35,7 @@ Oliver bends down and looks behind the brown hen. Then he looks behind all the o
 
 He takes five large buttons, and he lays three small ones beside each. Five times three is fifteen.
 
-![Look at both tables of buttons. What is the same? What is not?](figs/04-en.svg)
+![Look at both sides of the table. What is the same? What is not?](figs/04-en.svg)
 
 Alice counts the small buttons on her side, and then the small ones on his side.
 
