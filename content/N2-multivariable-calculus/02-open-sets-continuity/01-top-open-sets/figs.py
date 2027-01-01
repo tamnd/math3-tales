@@ -8,19 +8,19 @@ GRASS, WOOD = '#dcebd0', '#8a6237'
 TEXT = {
     'en': dict(post='middle post', goat='goat', fence='fence', sheep='sheep', twenty='20 times as large', rope='a rope of 1/2 step', steps='steps to the east', north='steps to the north',
                less20='less than 20', less100='less than 100', place='place x', meadow='meadow', out='outside', ropes=['rope 10', 'rope 1', 'rope 1/10'],
-               panels=['without its fence', 'with its fence'], stranger='rope 25', strip='the strip', left='not its own', right='its own',
+               panels=['without its fence', 'with its fence'], stranger='rope 20', strip='the strip', left='not its own', right='its own',
                four=['the set A', 'interior', 'closure', 'edge'], empty='empty', third='0.3 steps', radii=['1', '1/2', '1/3', '1/4'],
-               road=[('Is there a rope?', 'then it is inside'), ('Does no rope work?', 'then it is on the edge'), ('Who owns the edge?', 'none: open, all: closed'),
+               road=[('Does a rope stay in?', 'then it is inside'), ('Each rope on both sides?', 'then it is on the edge'), ('Who owns the edge?', 'none: open, all: closed'),
                      ('And the untidy sets?', 'interior and closure'), ('And many together?', 'endlessly many: take care')],
                titles=['A round meadow with four sheep. Each has a circle that lies in the meadow. The smallest circle is shown again on the right',
                        'A triangle of the middle post, the sheep and a place near the sheep', 'The fence at the post of the goat in three magnifying glasses, each with grass of the meadow and grass outside',
                        'Two round meadows, the left one with a dashed line, the right one with a full line, and a sheep outside', 'A strip between a dashed line at 0 and a full line at 10, with three sheep',
                        'A meadow with half a fence and a path as thin as a line, each with its interior, its closure and its edge', 'Eight discs with the same middle and the radii 1, 1/2, 1/3 and so on', 'Five questions and their answers, joined by arrows']),
     'vi': dict(post='cọc giữa', goat='con dê', fence='hàng rào', sheep='cừu', twenty='to gấp 20 lần', rope='sợi dây 1/2 bước', steps='số bước về phía đông', north='số bước về phía bắc',
-               less20='chưa đến 20', less100='chưa đến 100', place='chỗ x', meadow='đồng cỏ', out='bên ngoài', ropes=['dây 10 bước', 'dây 1 bước', 'dây 1/10 bước'],
-               panels=['không kể rào', 'kể cả rào'], stranger='dây 25 bước', strip='dải đất', left='không thuộc', right='thuộc dải đất',
+               less20='chưa đến 20', less100='chưa đến 100', place='điểm x', meadow='đồng cỏ', out='bên ngoài', ropes=['dây 10 bước', 'dây 1 bước', 'dây 1/10 bước'],
+               panels=['không kể rào', 'kể cả rào'], stranger='dây 20 bước', strip='dải đất', left='không thuộc', right='thuộc dải đất',
                four=['tập hợp A', 'phần trong', 'bao đóng', 'biên'], empty='rỗng', third='0,3 bước', radii=['1', '1/2', '1/3', '1/4'],
-               road=[('Chỗ này có dây không?', 'có dây là ở phần trong'), ('Dây nào cũng dính rào?', 'vậy là nằm trên biên'), ('Biên thuộc về ai?', 'bỏ hết: mở, giữ hết: đóng'),
+               road=[('Dây nằm lọt bên trong?', 'vậy là ở phần trong'), ('Luôn dính cả hai bên?', 'vậy là nằm trên biên'), ('Giữ phần nào của biên?', 'không giữ: mở, giữ hết: đóng'),
                      ('Tập hợp lôi thôi?', 'lấy phần trong, bao đóng'), ('Ghép nhiều tập hợp?', 'vô số thì phải coi chừng')],
                titles=['Đồng cỏ tròn với bốn con cừu. Mỗi con có một vòng tròn nằm trong đồng cỏ. Vòng nhỏ nhất được vẽ lại ở bên phải',
                        'Tam giác gồm cọc giữa, con cừu và một chỗ gần con cừu', 'Hàng rào ở cây cọc của con dê nhìn qua ba kính lúp, lần nào cũng có cỏ bên trong và cỏ bên ngoài',
@@ -159,7 +159,7 @@ def two_papers(t, num):
         post(s, cx, cy)
         goat(s, cx + GOAT[0] * u, cy - GOAT[1] * u, .8, -1)
         x, y = cx + STRANGER[0] * u + (0), cy - STRANGER[1] * u
-        s.ring(x, y, 25 * u, colour=ORANGE, width=2, dash='')
+        s.ring(x, y, 20 * u, colour=ORANGE, width=2, dash='')
         sheep(s, x + 2, y, .7)
         s.text(x + 38, y + 6, t['stranger'], at='start', size=14)
         s.text(cx, 336, t['panels'][i], bold=True)

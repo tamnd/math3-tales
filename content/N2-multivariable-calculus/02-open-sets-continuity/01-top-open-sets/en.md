@@ -17,11 +17,11 @@ The shepherd was a calm man, and he had been asked this before, mostly by sheep.
 
 The meadow is round. A post stands in the middle, and the fence runs round it at a distance of $100$ steps. Alice marked each place with two numbers: how many steps it lies to the east of the middle post, and how many to the north. West and south got a minus sign. The distance to the middle post came from Pythagoras, as in Chapter 1: for the sheep at $(-30,\ 40)$ it is $\sqrt{30^2+40^2}=50$ steps.
 
-The shepherd gave Oliver one end of the rope and made him stand beside this sheep. He himself took the other end, pulled the rope tight, and walked once round the two of them. He met no fence. So the whole round patch of grass that the rope had swept lay in the meadow, and the sheep could take a small step in any direction she liked and still be at home.
+The shepherd gave Oliver one end of the rope and made him stand beside this sheep. He himself took the other end, pulled the rope tight, and walked once round the two of them. He met no fence. By itself this only told him that the fence was not near, for a person outside can also walk round without meeting it. But the sheep bite the grass short inside the fence, and outside it reaches to your knees. The shepherd looked down at his boots and saw short grass. So the whole round patch of grass that the rope had swept lay in the meadow, and the sheep could take a small step in any direction she liked and still be at home.
 
 "Then she is inside," said the shepherd, and Alice wrote her down.
 
-At the third sheep he took a rope of $10$ steps and walked into the fence. This proved nothing against the sheep. It only proved that the rope was too long. With a rope of $4$ steps he came round without any trouble.
+At the third sheep he took a rope of $10$ steps and walked into the fence. So this rope was too long. With a rope of $4$ steps he came round without any trouble.
 
 | Sheep | Her place | Steps to the middle post | Room up to the fence | A rope that works |
 |---|---|---:|---:|---:|
@@ -34,9 +34,9 @@ At the third sheep he took a rope of $10$ steps and walked into the fence. This 
 
 Oliver was cold, and he proposed to use the rope of half a step for all the others, since it was sure to be short enough. He was unlucky with the very next sheep. She had leaned towards the grass outside until she was $99.9$ steps from the middle post, and her room was one tenth of a step. No single rope is short enough for every place in the meadow. But each place has a rope of its own, and that is all the shepherd asks for.
 
-A **set** is any collection of places, and this meadow, without the line of its fence, is a set of a special kind. A set is **open** if round each of its places there is some circle whose whole disc lies in the set. The circle may be as small as you like, and each place may have a different one. The disc without its rim, with the middle $a$ and the radius $r$, is written $B(a,r)$ and called an **open ball**. In a flat meadow it is only a disc, but the same words work in space, where it is a real ball.
+A **set** is any collection of places, and mathematicians call each place a **point**. This meadow, without the line of its fence, is a set of a special kind. A set is **open** if round each of its places there is some circle whose whole disc lies in the set. The circle may be as small as you like, and each place may have a different one. The disc without its rim, with the middle $a$ and the radius $r$, is written $B(a,r)$ and called an **open ball**. In a flat meadow it is only a disc, but the same words work in space, where it is a real ball.
 
-At home, "open" is said of a door that is not shut. An open set has no door. It is open because nowhere in it do you stand at the very end.
+The word has nothing to do with doors. From each point of an open set you can take a small step in any direction and still be in the set. This is what we shall need in Chapter 4, where the height of a place is compared with the heights all round it.
 
 ## Why there is always a rope
 
@@ -64,14 +64,14 @@ The goat was sitting on a fence post, at $(60,\ 80)$. Her distance to the middle
 
 However short the rope, half of it towards the middle post leads into the meadow, and half of it the other way leads out. A place with this property is on the **edge** of the set: each disc round it, small or large, contains places of the set and places outside. The edge of a set $A$ is written $\partial A$. (In Chapter 4 the same bent d will mean something quite different.)
 
-![Figure 3. The post of the goat through three magnifying glasses. The picture is the same each time, because the fence looks straighter and never goes away.](figs/03-en.svg)
+![Figure 3. The post of the goat through three magnifying glasses. However near one looks, there is grass on both sides of the fence. The fence only looks straighter.](figs/03-en.svg)
 
-Then a voice said "baa" at $(75,\ 100)$. This is $125$ steps from the middle post, so by the same detour argument there is a rope of $25$ steps that touches no grass of the meadow. That sheep belonged to somebody else.
+Then a voice said "baa" at $(75,\ 100)$. This is $125$ steps from the middle post, so by the same detour argument a rope of $20$ steps round her touches neither the meadow nor its fence. That sheep belonged to somebody else.
 
 So each place in the world is of just one kind. It has a rope that stays in the meadow, or a rope that stays outside, or no rope that stays on one side. The village charges for the first kind only, and its rules have no word for the third.
 
 ::: {.verse}
-**No Dinner for the Edge**
+**The Goat on the Fence**
 
 | A sheep inside can take a step
 |     Whichever way she will.
@@ -84,9 +84,9 @@ So each place in the world is of just one kind. It has a rope that stays in the 
 |     And one that's on the lawn.
 |
 | "So which am I?" the goat inquires,
-|     "The outer or the inner?"
-| The shepherd says, "You're on the list
-|     Of those who get no dinner."
+|     "Come, tell me, out or in?"
+| The shepherd reads the village rules:
+|     "There's no such word therein."
 :::
 
 ## Who owns the line?
@@ -97,7 +97,7 @@ A set is **closed** if it contains its whole edge. One can say the same from the
 
 ![Figure 4. The same edge twice. On the left it does not belong to the meadow, on the right it does. The sheep outside has a rope in both pictures.](figs/04-en.svg)
 
-If the fence belongs to the meadow, the goat sits in the meadow and still pays nothing, since she is in the set and not inside it. She has no rope, so the meadow with its fence is not open. Now you might think that every set is either open or closed, like a door. Sets are more relaxed than doors.
+If the fence belongs to the meadow, the goat sits in the meadow and still pays nothing, since she is in the set and not inside it. She has no rope, so the meadow with its fence is not open. Now you might think that every set is either open or closed. But some sets are neither, and some are both.
 
 | Set | Which part of its edge it owns | Open? | Closed? |
 |---|---|---|---|
@@ -111,15 +111,17 @@ In numbers, the strip is the set of all places $(x,\ y)$ with $0<x\le10$. A shee
 
 ![Figure 5. The strip is neither open nor closed. The two sheep on its hedges have no rope.](figs/05-en.svg)
 
-The set with no places at all, written $\varnothing$, has no edge either, so it is open and closed as well. The clerk calls it the most honest of his customers.
+The set with no places at all, written $\varnothing$, has no edge either, so it is open and closed as well.
 
 ## The largest inside, the smallest cover
 
 Each set, however untidy, comes with two tidy ones. Leave out all places that are on the edge, and what remains is the **interior** $\operatorname{int}A$: all places that have a rope in $A$. Or add the whole edge, and you have the **closure** $\overline A$.
 
-The interior is the largest open set that lies in $A$, because each place of an open set in $A$ has a rope in that set, and so a rope in $A$. For the same reason, applied to the outside, the closure is the smallest closed set that contains $A$. A set is open if it is its own interior, and closed if it is its own closure.
+The interior is open. For if a place has a rope in $A$, then each place in the disc of this rope has a shorter rope in the same disc, as in the round meadow, and so the whole disc belongs to the interior. The closure is closed, because what lies outside it is the interior of the outside of $A$, and that is open.
 
-![Figure 6. A meadow that owns only the southern half of its fence, with its interior, its closure and its edge. Below, the same for a path that is as thin as a line.](figs/06-en.svg)
+The interior is also the largest open set that lies in $A$, because each place of an open set in $A$ has a rope in that set, and so a rope in $A$. For the same reason, applied to the outside, the closure is the smallest closed set that contains $A$. A set is open if it is its own interior, and closed if it is its own closure.
+
+![Figure 6. A meadow that owns only the southern half of its fence, with its interior, its closure and its edge. Below, the same for a path that is as thin as a line. The white dot is the end that the path does not own.](figs/06-en.svg)
 
 Oliver was fond of the path in the lower row. It is as thin as a line, and its eastern end is missing. Its interior is empty, because each disc round a place on it has places beside the path. A penny for each animal inside would never bring in a penny here, although a whole flock could stand on it in single file.
 
@@ -131,15 +133,15 @@ With the part that two meadows have in common, one must be a little careful. If 
 
 ![Figure 7. All these discs are open, and together they have only one place in common.](figs/07-en.svg)
 
-For closed sets it is the other way round, because their outsides are open. What closed sets have in common is always closed. Finitely many of them together are closed. Endlessly many together need not be: the discs with their rims and with the radii $0$, $\frac12$, $\frac23$, $\frac34$ and so on fill the open disc of radius $1$, and not one of them reaches its rim.
+For closed sets, look at the outsides, which are open. A place is outside the common part of some closed sets if it is outside at least one of them. So the outsides are put together, and the result is open. Hence what closed sets have in common is always closed. A place is outside two closed sets together if it is outside both. So now the outsides have a common part, and this is open for finitely many. Hence finitely many closed sets together are closed. Endlessly many together need not be: the discs with their rims and with the radii $\frac12$, $\frac23$, $\frac34$ and so on fill the open disc of radius $1$, and not one of them reaches its rim.
 
-And if the shepherd's rope swept squares instead of circles? Each circle has a smaller square in it, and each square has a smaller circle in it. So a place that has a square has a circle too, and the other way round. Every answer in this tale stays the same.
+And if the shepherd's rope swept squares instead of circles? Each circle has a smaller square in it, and each square has a smaller circle in it. So a place that has a square has a circle too, and the other way round. The same places are inside, and the same places are on the edge.
 
 ## The road so far
 
 ![Figure 8. Five questions of the morning and what became of them.](figs/08-en.svg)
 
-At noon the new list was ready: seventeen sheep inside, one goat on the edge, and one stranger outside. Not once had anybody seen the fence and the middle post at the same time. Each answer came from one place and a rope, and it was found by somebody who could see no farther than his own boots.
+At noon the new list was ready: seventeen sheep inside, one goat on the edge, and one stranger outside. Not once had anybody seen the fence and the middle post at the same time. Each answer took one place, one rope, and a look at the grass, and nobody had to see farther than his own boots.
 
 In the evening the goat left her post and went for a walk. From somewhere in the fog came the sound of her bell, and after a while it came again, a little nearer. How can you say that something is coming to a certain place, if you never see it arrive? That is the next tale.
 
@@ -151,20 +153,20 @@ In the evening the goat left her post and went for a walk. From somewhere in the
 >
 > **Closed set:** $A$ is closed if its outside $\mathbb R^n\setminus A$ is open.
 >
-> **Edge:** $a\in\partial A$ if each ball $B(a,r)$ contains places of $A$ and places outside $A$.
+> **Edge:** $a\in\partial A$ if each ball $B(a,r)$ contains points of $A$ and points outside $A$.
 >
 > **Interior and closure:** $\operatorname{int}A=A\setminus\partial A$ and $\overline A=A\cup\partial A$. So $A$ is open exactly when $A=\operatorname{int}A$, and closed exactly when $A=\overline A$.
 >
 > **Putting together:** any union of open sets is open, and so is the common part of finitely many. Any common part of closed sets is closed, and so is the union of finitely many.
 
-How to read the signs: $\mathbb R^n$ is the set of all places with $n$ numbers, so the meadow lies in $\mathbb R^2$. The sign $\lVert x-a\rVert$ is the distance from $a$ to $x$. The braces $\{x:\dots\}$ mean "all $x$ for which this is true". The sign $\in$ says "is in", $\subseteq$ says "lies completely in", $\cup$ puts two sets together, and $\setminus$ takes the second set away from the first.
+How to read the signs: $\mathbb R^n$ is the set of all points with $n$ numbers, so the meadow lies in $\mathbb R^2$. The sign $\lVert x-a\rVert$ is the distance from $a$ to $x$. The braces $\{x:\dots\}$ mean "all $x$ for which this is true". The sign $\in$ says "is in", $\subseteq$ says "lies completely in", $\cup$ puts two sets together, and $\setminus$ takes the second set away from the first.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Open set | Each sheep has a rope of her own | One can take a small step in every direction |
-| Edge | The goat on her post | Find the places that no rope can settle |
+| Edge | The goat on her post | Find the places where every rope has both sides |
 | Closed set | The full line on the map | Know that the edge belongs to it |
 | Interior, closure | Edge taken away, edge added | Make a tidy set from an untidy one |
 | Triangle inequality | The way over sheep 2 | Prove it for all places at once |
