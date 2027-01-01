@@ -62,14 +62,6 @@ Put some straws behind the doors, shut them, and lay two digits on top, so that 
 
 With many bundles the doors do not shut well. Benno says that his do not either.
 
-### For the grown-up
-
-**One sitting.** One thing is enough for one evening: the play, the race, the shed or two puzzles. Begin with the play on the table. Puzzles 1, 3, 4, 5 and 8 need only the pictures or the straws. Puzzles 2, 6 and 7 come later, when your child can read numbers such as 41 and 14. Read the texts aloud.
-
-**The usual mistake.** After 29 and one more, your child may leave ten loose straws at the right, or write 10 on the right slate. Ask: "Are there enough for a band?" Tie first, carry the bundle to the left, and change the slips last.
-
-**Cutting and tying.** You cut the slips, and your child writes the digits. Help with the rubber bands, and keep them away from small brothers and sisters. Do not use dry spaghetti, because it breaks.
-
 ## Puzzles
 
 **1. What do the slates say?** Each board needs two digits.
@@ -101,6 +93,14 @@ With many bundles the doors do not shut well. Benno says that his do not either.
 ![The wind has laid a leaf on one slate of each number.](figs/10-en.svg)
 
 **8. One reed for the goose.** There are 40 reeds in the shed, all in bundles. The goose asks for one single reed. What must Benno do before he can give it to her? What will the slates say then?
+
+## For the grown-up
+
+**One sitting.** One thing is enough for one evening: the play, the race, the shed or two puzzles. Begin with the play on the table. Puzzles 1, 3, 4, 5 and 8 need only the pictures or the straws. Puzzles 2, 6 and 7 come later, when your child can read numbers such as 41 and 14. Read the texts aloud.
+
+**The usual mistake.** After 29 and one more, your child may leave ten loose straws at the right, or write 10 on the right slate. Ask: "Are there enough for a band?" Tie first, carry the bundle to the left, and change the slips last.
+
+**Cutting and tying.** You cut the slips, and your child writes the digits. Help with the rubber bands, and keep them away from small brothers and sisters. Do not use dry spaghetti, because it breaks.
 
 ## The notebook of the chapter
 

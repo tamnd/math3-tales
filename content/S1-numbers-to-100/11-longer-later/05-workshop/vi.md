@@ -91,6 +91,14 @@ Cần có hai chiếc đĩa giấy, bút chì, kéo, dây và một chiếc ghim
 | ở số 6 | giữa số 4 và số 5 | 4 giờ rưỡi |
 :::
 
+## Dành cho người lớn
+
+**Mỗi lần một phần.** Một phần là đủ: chiếc đồng hồ, hoặc quả chanh, hoặc ba câu đố. Làm đồng hồ bằng đĩa giấy thì để riêng một buổi. Câu đố 1 đến 4 là những câu dễ.
+
+**Khi bé nhầm.** Trong trò chơi, hai người có thể không đồng ý với nhau. Có phải rửa tay trước khi ăn canh không? Tay bẩn vẫn ăn được, nhưng rửa tay trước là thói quen tốt. Hãy để bé nói lý do, còn quả chanh thì chờ. Với đồng hồ, bé có thể đọc số đứng phía trước kim ngắn. Hãy cùng bé vặn kim lùi về giờ đúng rồi đẩy lại từ đó.
+
+**Ai cắt.** Người lớn cắt và chọc lỗ. Chiếc ghim nhỏ, chân lại nhọn, phải để xa các em bé hơn. Nhà có em dưới ba tuổi thì đặt kim lên đĩa, không dùng ghim.
+
 ## Sổ tay của cả chương
 
 ![Em chỉ vào từng hình nhỏ. Hình ấy nhắc em điều gì?](figs/08-vi.svg)
@@ -116,14 +124,6 @@ Em chỉ nhìn bốn hình nhỏ thôi, rồi nói câu của từng hình. Ngư
 | Hai giờ rưỡi đến,
 | Đò lại nhấp nhô.
 :::
-
-## Dành cho người lớn
-
-**Mỗi lần một phần.** Một phần là đủ: chiếc đồng hồ, hoặc quả chanh, hoặc ba câu đố. Làm đồng hồ bằng đĩa giấy thì để riêng một buổi. Câu đố 1 đến 4 là những câu dễ.
-
-**Khi bé nhầm.** Trong trò chơi, hai người có thể không đồng ý với nhau. Có phải rửa tay trước khi ăn canh không? Tay bẩn vẫn ăn được, nhưng rửa tay trước là thói quen tốt. Hãy để bé nói lý do, còn quả chanh thì chờ. Với đồng hồ, bé có thể đọc số đứng phía trước kim ngắn. Hãy cùng bé vặn kim lùi về giờ đúng rồi đẩy lại từ đó.
-
-**Ai cắt.** Người lớn cắt và chọc lỗ. Chiếc ghim nhỏ, chân lại nhọn, phải để xa các em bé hơn. Nhà có em dưới ba tuổi thì đặt kim lên đĩa, không dùng ghim.
 
 ## Cánh cửa tiếp theo
 
