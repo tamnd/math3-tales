@@ -21,9 +21,9 @@ TEXT = {
     'vi': dict(
         lift='THANG MÁY', factor='số nhân', edges='cạnh', label='nhãn', must='phải là', says='ghi', ok='có tấm', no='không có tấm',
         road=[('Cái nhãn lẻ loi', 'sáu số, không có tấm'), ('Một mặt phẳng', 'nhiều tấm, một tỉ lệ'), ('Đường về', 'cạnh gọn gàng'),
-              ('Con số thứ sáu', 'không được lựa chọn'), ('Ba phép nhân', 'hệ thức Plücker'), ('Không cạnh chung', 'hai tấm vẫn là hai')],
-        titles=['Thang máy mở cửa, bên trong treo một cái nhãn. Bác gác kho lục giá, con mèo ngồi trên nóc giá',
-                'Ba tấm trong cùng một mặt phẳng, với các số nhân 1, 1 và trừ 2',
+              ('Con số thứ sáu', 'hết đường chọn'), ('Ba phép nhân', 'hệ thức Plücker'), ('Không cạnh chung', 'hai tấm không nhập một')],
+        titles=['Thang máy mở cửa, bên trong treo một cái nhãn. Bác gác kho lục kệ, con mèo ngồi trên nóc kệ',
+                'Ba tấm trong cùng một mặt phẳng, với các số nhân 1, 1 và âm 2',
                 'Hai hàng bốn con số và cái nhãn bên dưới. Các số 1, 3, 1, 2 đi từ nhãn vào các cạnh, số thứ sáu thì đem so',
                 'Bốn chấm nối thành hai cặp theo ba cách, với các dấu cộng, trừ, cộng',
                 'Hai tấm chung cạnh s như cuốn sách mở, và tấm dựng trên s và x cộng y ở giữa',
@@ -132,13 +132,13 @@ def book(t, num):
         """The spine s goes to the right and a little back, x is flat to the front, y stands up."""
         return x0 + 250 * a - 105 * x, y0 - 40 * a + 48 * x - 150 * y
     s.poly([p(0, 0, 0), p(1, 0, 0), p(1, 0, 1), p(0, 0, 1)], BLUE, INK, 1.5, .28)
-    s.poly([p(0, 0, 0), p(1, 0, 0), p(1, 1, 1), p(0, 1, 1)], ORANGE, INK, 1.8, .5)
+    s.arrow(*p(0, 0, 0), *p(0, 0, 1), BLUE, 4, head=14)
+    s.poly([p(0, 0, 0), p(1, 0, 0), p(1, 1, 1), p(0, 1, 1)], '#f0b680', INK, 1.8, .9)
     s.poly([p(0, 0, 0), p(1, 0, 0), p(1, 1, 0), p(0, 1, 0)], BLUE, INK, 1.5, .28)
     for a, b in ((p(0, 1, 0), p(0, 1, 1)), (p(0, 0, 1), p(0, 1, 1))):
         s.line(*a, *b, GREY, 1.5, '5 5')
     s.arrow(*p(0, 0, 0), *p(1, 0, 0), INK, 4.5, head=15)
     s.arrow(*p(0, 0, 0), *p(0, 1, 0), BLUE, 4, head=14)
-    s.arrow(*p(0, 0, 0), *p(0, 0, 1), BLUE, 4, head=14)
     s.arrow(*p(0, 0, 0), *p(0, 1, 1), ORANGE, 4, head=14)
     for (x, y), w, dx, dy in ((p(1, 0, 0), 's', 16, 6), (p(0, 1, 0), 'x', -14, 8), (p(0, 0, 1), 'y', -6, -12), (p(0, 1, 1), 'x + y', -32, 4)):
         s.text(x + dx, y + dy, w, size=19, bold=True)

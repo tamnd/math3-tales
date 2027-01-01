@@ -63,6 +63,10 @@ if __name__ == '__main__':
     assert sheet == (1, 3, 1, -1, -2, -5) and products(sheet) == (-5, 6, -1) and test(sheet) == 0 and back(sheet) == (U4, V4)
     for a, b, c, d in product(range(-2, 3), repeat=4):
         assert label((1, 0, a, b), (0, 1, c, d)) == (1, c, d, -a, -b, a * d - b * c)
+        # the tidy edges that begin in the place 13
+        other = label((1, a, 0, b), (0, c, 1, d))
+        assert other == (c, 1, d, a, a * d - b * c, -b) and test(other) == 0
+    assert label((1, 3, 0, 0), (0, 0, 1, 2)) == (0, 1, 2, 3, 6, 0)
     assert back(LONELY) == ((1, 0, 0, 0), (0, 1, 0, 0)) and label(*back(LONELY)) == (1, 0, 0, 0, 0, 0)
     assert products(LONELY) == (1, 0, 0)
     # the test finds exactly the labels of sheets: all labels with numbers -1, 0, 1 against all sheets with edges -1, 0, 1,

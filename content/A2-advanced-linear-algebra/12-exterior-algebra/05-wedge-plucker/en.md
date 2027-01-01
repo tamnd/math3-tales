@@ -24,15 +24,15 @@ Alice took the label $1,3,6$ from Tuesday. Its sheet had the edges $u=(1,2,0)$ a
 | $2u=(2,4,0)$ | $v=(0,1,3)$ | $2,6,12$ |
 | $u+v=(1,3,3)$ | $u-v=(1,1,-3)$ | $-2,-6,-12$ |
 
-The second sheet has another shape and the same label. So a label does not know its edges. It knows the plane, the area and the sense of turning, and that is all. The third and the fourth have another label, but only by a factor. The press of Wednesday tells us which one. To go from $u,v$ to $u+v,u-v$ one needs the table of numbers with the rows $1,1$ and $1,-1$, and its determinant is $-2$.
+The second sheet has another shape and the same label. So a label does not know its edges. It knows the plane and the sense of turning, and it knows how large its sheet is in comparison with others in the same plane. That is all. The third and the fourth have another label, but only by a factor. We can find this factor as on Wednesday. In this plane $u$ and $v$ can play the parts of $e_1$ and $e_2$. Then $u+v$ has the numbers $1,1$, and $u-v$ has $1,-1$. It is as if a press with these two rows had made the new sheet out of the old one, and its determinant is $-2$.
 
 $$(u+v)\wedge(u-v)=\det\begin{pmatrix}1&1\\1&-1\end{pmatrix}u\wedge v=-2\,u\wedge v$$
 
-![Figure 2. Three sheets in one plane, seen from straight above it. Their labels are 1, 1 and −2 times the label 1, 3, 6.](figs/02-en.svg)
+![Figure 2. Three of the four sheets, seen from straight above their plane. The one with $2u$ and $v$ is left out. Their labels are 1, 1 and −2 times the label 1, 3, 6.](figs/02-en.svg)
 
 It also goes the other way. If two labels differ only by a factor that is not $0$, then their sheets lie in one plane. For on Thursday the label itself told us which rods lie in the plane: those $w$ whose product with it is $0$. A factor changes nothing in this question.
 
-So the name of a plane is a label in which only the ratios count. It is the same with a recipe: one egg to three spoons of sugar is one cake, and two eggs to six spoons is the same cake, larger. The numbers of such a label are called the **Plücker coordinates** of the plane. One writes $p_{12}$ for the number in the place $12$, and so on.
+This is what a label is good for. If one person gives a plane by $u$ and $v$, and another by $u+v$ and $u-v$, nobody sees from the edges that they mean the same plane. The labels show it at once. So the name of a plane is a label in which only the ratios count. It is the same with a recipe: one egg to three spoons of sugar is one cake, and two eggs to six spoons is the same cake, larger. The numbers of such a label are called the **Plücker coordinates** of the plane. One writes $p_{12}$ for the number in the place $12$, and so on.
 
 ## The way back
 
@@ -54,7 +54,7 @@ $$(1,0,a,b)\quad\text{and}\quad(0,1,c,d).$$
 
 Their label has the numbers $p_{12}=1$, $p_{13}=c$, $p_{14}=d$, $p_{23}=-a$, $p_{24}=-b$, and at the end $p_{34}=ad-bc$.
 
-She tried the sheet with the edges $(1,0,1,2)$ and $(0,1,3,1)$, whose label is $1,3,1,-1,-2,-5$. From the middle of the label one reads $c=3$, $d=1$, $a=1$, $b=2$. With that both edges are known, and the last number has not yet been asked. It has no choice any more. It must be $ad-bc=1\cdot1-2\cdot3=-5$, and it is.
+She tried the sheet with the edges $(1,0,1,2)$ and $(0,1,3,1)$, whose label is $1,3,1,-1,-2,-5$. From the middle of the label one reads $c=3$, $d=1$, $a=1$, $b=2$. With that both edges are known, and the last number has not yet been asked. It is already fixed. It must be $ad-bc=1\cdot1-2\cdot3=-5$, and it is.
 
 Then she took the label from the lift. The first number is $1$, and the next four are $0$. So $a,b,c,d$ are all $0$, the edges are $e_1$ and $e_2$, and the last number must be $0$. On the label it is $1$.
 
@@ -67,10 +67,10 @@ Alice calculated once more, from the other end this time. Then she went to the w
 
 | He looked on the shelf, he looked under the mat,
 | He looked underneath (with permission) the cat,
-| He opened nine boxes before he was done,
-| And sheets with that label, he counted, were none.
-| He held up the label: "It's perfectly clean.
-| So tidy a nothing I never have seen."
+| He opened nine boxes by quarter past one,
+| And sheets with that label? He still had found none.
+| He held up the label: "It's tidy and clean,
+| The neatest description of nothing I've seen."
 :::
 
 ## Three products
@@ -79,7 +79,9 @@ One does not want to build edges each time. Put the four numbers into the last o
 
 $$p_{12}\,p_{34}-p_{13}\,p_{24}+p_{14}\,p_{23}=0$$
 
-This is the **Plücker relation**. Each product has two factors out of the label, so a common factor of the label comes out twice in front of everything, and the $0$ stays $0$. Therefore the test is good for each label with $p_{12}\neq0$. If $p_{12}$ is $0$, one starts from another place that is not $0$, and the same relation comes out. So a label with six numbers, not all $0$, belongs to a sheet exactly if it passes this test.
+This is the **Plücker relation**. Each product has two factors out of the label, so a common factor of the label comes out twice in front of everything, and the $0$ stays $0$. Therefore the test is good for each label with $p_{12}\neq0$. What if $p_{12}$ is $0$? Then the tidy edges begin in another place whose number is not $0$. If $p_{13}=1$, take $(1,a,0,b)$ and $(0,c,1,d)$. Their label has $p_{12}=c$, $p_{14}=d$, $p_{23}=a$, $p_{34}=-b$, and this time the last number to be settled is $p_{24}=ad-bc$. That is $p_{24}=p_{23}\,p_{14}+p_{34}\,p_{12}$, the same relation again. For example, the label $0,1,2,3,6,0$ gives $a=3$, $b=0$, $c=0$, $d=2$. The edges are $(1,3,0,0)$ and $(0,0,1,2)$, and $ad-bc=6$ agrees. The other places go in the same way.
+
+So a label with six numbers, not all $0$, belongs to a sheet exactly if it passes this test.
 
 It is easy to remember. Four edges can be divided into two pairs in three ways, and each way is one product. The middle one has the minus.
 
@@ -90,17 +92,21 @@ It is easy to remember. Four edges can be divided into two pairs in three ways, 
 | $1,3,1,-1,-2,-5$ | $-5$ | $6$ | $-1$ | $0$ |
 | $1,0,0,0,0,1$ | $1$ | $0$ | $0$ | $1$ |
 
-Oliver found that he knew the second row. Yesterday there was a sum $\omega=e_{12}+e_{34}$ whose product with itself was not $0$, and its label is the one from the lift. In fact the number in front of $e_{1234}$ in $\omega\wedge\omega$ is always twice the left side of the test. In space there is no test, because one needs four different edges to write it down. That was the gap in the wall.
+Oliver found that he knew the second row. Yesterday there was a sum $\omega=e_{12}+e_{34}$ whose product with itself was not $0$, and its label is the one from the lift. This is no accident. Take any label with six numbers and wedge its sum $\omega$ with itself. Two kinds with a common edge give $0$. What remains is $12$ with $34$, $13$ with $24$ and $14$ with $23$, each in both orders. Sheets pass sheets for free, so each of the three comes twice. From $e_{13}\wedge e_{24}$ the threads give a minus, and from $e_{14}\wedge e_{23}$ a plus:
+
+$$\omega\wedge\omega=2\,(p_{12}\,p_{34}-p_{13}\,p_{24}+p_{14}\,p_{23})\;e_{1234}$$
+
+In the bracket stands the test. In space there is no test, because one needs four different edges to write it down. That was the gap in the wall.
 
 ## Why two sheets stay two
 
-The label is the sum of two sheets, $e_{12}$ and $e_{34}$. In ordinary space a sum of two sheets is always one sheet again. There, two planes through $0$ have a line in common. Cut both sheets anew, with the same labels, so that they share an edge $s$ on this line, like the two covers of a book. Then linearity does the rest:
+The label is the sum of two sheets, $e_{12}$ and $e_{34}$. In ordinary space a sum of two sheets is always one sheet again, or $0$. There, two planes through $0$ have a line in common. Cut both sheets anew, with the same labels, so that they share an edge $s$ on this line, like the two covers of a book. Then linearity does the rest:
 
 $$s\wedge x+s\wedge y=s\wedge(x+y).$$
 
 ![Figure 5. Two sheets with a common edge s. Together they have the label of one sheet, the one on s and x + y.](figs/05-en.svg)
 
-With four edges there is more room. The plane of $e_1,e_2$ and the plane of $e_3,e_4$ have only the point $0$ in common, as one sees from the coordinates: on the first plane the last two are $0$, and on the second the first two. No common line, no spine for the book. The sum stays two sheets, and the test has noticed it.
+With four edges there is more room. The plane of $e_1,e_2$ and the plane of $e_3,e_4$ have only the point $0$ in common, as one sees from the coordinates: on the first plane the last two are $0$, and on the second the first two. So they have no edge that both could share, and the book has no spine. The sum stays two sheets, as the test has told us.
 
 How many planes through $0$ are there in this space? Nearly all of them have tidy edges $(1,0,a,b)$ and $(0,1,c,d)$, so four numbers describe a plane. The count agrees with the label. It has six numbers, one is lost because only ratios count, and one because of the test. This leaves four.
 
@@ -119,9 +125,9 @@ At five o'clock the lift came down again and brought two sheets, one on $e_1,e_2
 | And yet there is left half a riddle.
 |
 | The sixth has no word of its own to declare,
-| The others have settled the matter.
+| For the others have settled the number.
 | If it says what they say, then the sheet will be there.
-| If not, there is none, only chatter.
+| If not, then your label is lumber.
 :::
 
 On Saturday there were no large labels left, because six numbers need a lot of paper. The small ones had room for one word. So the porter began to note on each parcel only the edges that it did *not* have. Does one know a sheet if one knows what is missing?
@@ -130,7 +136,7 @@ On Saturday there were no large labels left, because six numbers need a lot of p
 
 > **Subspaces and labels:** let $U$ have the basis $u_1,\ldots,u_k$. Another basis of $U$, made with the table of numbers $C$, has the wedge $\det C\;u_1\wedge\cdots\wedge u_k$, and $\det C\neq0$. If two such wedges differ only by a factor that is not $0$, they come from the same subspace.
 >
-> **Plücker coordinates:** the $k$ by $k$ determinants of a basis of $U$. They are not all $0$, and $U$ fixes them up to a common factor. So each subspace of dimension $k$ is one line through $0$ in $\Lambda^kV$.
+> **Plücker coordinates:** the $k$ by $k$ determinants of a basis of $U$. They are not all $0$, and $U$ fixes them up to a common factor. So all labels of one subspace lie on one line through $0$ in $\Lambda^kV$.
 >
 > **Plücker relation:** a label $\omega=\sum_{i<j}p_{ij}\,e_i\wedge e_j$ is a single sheet $u\wedge v$ exactly if $p_{ab}\,p_{cd}-p_{ac}\,p_{bd}+p_{ad}\,p_{bc}=0$ for all $a<b<c<d$.
 >
@@ -160,9 +166,9 @@ This holds over every field. For $n$ edges there is one relation for each choice
 
 ## History notes
 
-**A space made of lines.** Julius Plücker became professor of physics in Bonn in 1847, and for years he studied magnets and glowing gases in glass tubes. From 1865 he worked on mathematics again. His last book, of 1868, is called "New geometry of space, based on the consideration of the straight line as a space element". In it the straight lines take the place of the points. Four numbers fix a line in space, and four numbers fixed our planes in the space with four edges. This is no accident, for both obey the same relation. The mathematician Gindikin thinks that Plücker's space of lines was probably the first space of four dimensions in science.
+**A space made of lines.** Julius Plücker became professor of physics in Bonn in 1847, and for years he studied magnets and glowing gases in glass tubes. From 1865 he worked on mathematics again. His last book, of 1868, is called "New geometry of space, based on the consideration of the straight line as a space element". In it the straight lines take the place of the points. Four numbers fix a line in space, and four numbers fixed our planes in the space with four edges. This is no accident, for both obey the same relation. So the lines of ordinary space form a space of four dimensions. Spaces with many dimensions were known before, but as a theory of coordinates. Ludwig Schläfli had written a whole treatise about them between 1850 and 1852.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Julius Plücker", MacTutor.*
+*Source: J. J. O'Connor and E. F. Robertson, "Julius Plücker" and "Ludwig Schläfli", MacTutor.*
 
 **The second volume.** Plücker died in May 1868, when only the first part of the book was out. His assistant was Felix Klein, a student who had planned to become a physicist. Plücker had talked with him about what he wanted to write in the second part. Klein carried out the plan, and in 1869 the second volume appeared. So one of the great names of geometry began with the unfinished book of somebody else.
 
