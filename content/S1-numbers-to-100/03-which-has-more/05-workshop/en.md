@@ -62,14 +62,6 @@ Let your toys have a race. They can slide down a large book that leans on a cush
 
 ![Which place did this car win?](figs/03-en.svg)
 
-### For the grown-up
-
-**For one sitting.** One of the three things is enough for an evening, or two or three of the puzzles. With the planks, begin with small stacks, such as 3 and 1. For 9 and 9 you need eighteen blocks.
-
-**If it goes wrong.** Your child may look at the tip of the planks and say that there is more on that side. Do not name the right side. Let a finger go along both planks, and ask: "Where are they far apart?" With cards, hats and heaps the help is always the same: make pairs.
-
-**Who does what.** You cut the cards, and you hold the high stacks while the plank is laid. Your child draws the dots, makes the guess and lets the car go.
-
 ## Puzzles
 
 **1.** Each duck wants a hat. Are there enough?
@@ -93,6 +85,14 @@ Let your toys have a race. They can slide down a large book that leans on a cush
 **6.** One of Oliver's stacks has fallen over. It was higher than a stack of four, and it was lower than a stack of eight. How many crates did it have? There is more than one answer.
 
 **7.** All the crates are gone. There are zero crates on the left and zero crates on the right, and the upper plank lies on the lower one. Which sign does Oliver write on his slate?
+
+## For the grown-up
+
+**For one sitting.** One of the three things is enough for an evening, or two or three of the puzzles. With the planks, begin with small stacks, such as 3 and 1. For 9 and 9 you need eighteen blocks.
+
+**If it goes wrong.** Your child may look at the tip of the planks and say that there is more on that side. Do not name the right side. Let a finger go along both planks, and ask: "Where are they far apart?" With cards, hats and heaps the help is always the same: make pairs.
+
+**Who does what.** You cut the cards, and you hold the high stacks while the plank is laid. Your child draws the dots, makes the guess and lets the car go.
 
 ## The notebook of the chapter
 

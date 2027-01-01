@@ -61,14 +61,6 @@ Trò này cho hai người. Treo lại đủ chín lá cờ. Không có cờ th�
 
 Oliver lúc nào cũng thích đi trước. Thế có hay không? Em chơi vài lần rồi hãy trả lời. Trong hai người, có một người lần nào cũng thắng được, miễn là biết cách.
 
-### Dành cho người lớn
-
-**Ý chính.** Mỗi hôm một trò là đủ: hoặc dây cờ, hoặc trò chơi, hoặc một câu đố. Người lớn cắt cờ, còn bé viết số rồi kẹp cờ lên dây. Trong trò chơi có một điều lặp đi lặp lại để bé tìm ra: mỗi vòng bớt đi ba lá cờ.
-
-**Khi bé nhầm.** Lúc đếm lùi, có khi bé nói "chín" trước. Hãy gỡ một lá xuống đã, rồi mới hỏi bé còn mấy lá. Với trò Lá cờ cuối cùng, cứ để bé thua vài lần. Sau đó treo ba lá cờ và hỏi: "Đến lượt con. Con còn thắng được không?" Rồi hai người cùng thử cả hai cách đi.
-
-**Ngày mai.** Ăn tối xong, chơi trò Lá cờ cuối cùng với sáu chiếc thìa. Sáu chiếc thì nhanh hơn chín lá cờ, mà bí mật vẫn y như vậy. Nhớ xem ai đi trước và ai thắng.
-
 ## Câu đố
 
 1. Trước khi đò ghé bến này, trên đò có chín người. Mấy người đã qua ván lên bờ?
@@ -118,6 +110,14 @@ Oliver lúc nào cũng thích đi trước. Thế có hay không? Em chơi vài 
 
 **Lá cờ cuối cùng.** Người đi sau lần nào cũng thắng được. Người kia lấy một lá thì em lấy hai lá. Người kia lấy hai lá thì em lấy một lá. Thế là mỗi vòng bớt đi ba lá. Sau ba vòng thì hết chín lá, và lá cuối cùng là của em. Thế còn bốn lá thì sao? Em lấy một lá. Còn lại ba lá, người kia hết cách thắng.
 :::
+
+## Dành cho người lớn
+
+**Ý chính.** Mỗi hôm một trò là đủ: hoặc dây cờ, hoặc trò chơi, hoặc một câu đố. Người lớn cắt cờ, còn bé viết số rồi kẹp cờ lên dây. Trong trò chơi có một điều lặp đi lặp lại để bé tìm ra: mỗi vòng bớt đi ba lá cờ.
+
+**Khi bé nhầm.** Lúc đếm lùi, có khi bé nói "chín" trước. Hãy gỡ một lá xuống đã, rồi mới hỏi bé còn mấy lá. Với trò Lá cờ cuối cùng, cứ để bé thua vài lần. Sau đó treo ba lá cờ và hỏi: "Đến lượt con. Con còn thắng được không?" Rồi hai người cùng thử cả hai cách đi.
+
+**Ngày mai.** Ăn tối xong, chơi trò Lá cờ cuối cùng với sáu chiếc thìa. Sáu chiếc thì nhanh hơn chín lá cờ, mà bí mật vẫn y như vậy. Nhớ xem ai đi trước và ai thắng.
 
 ## Sổ tay của cả chương
 

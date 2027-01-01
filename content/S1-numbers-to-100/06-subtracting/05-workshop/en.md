@@ -61,14 +61,6 @@ This is a game for two. Hang up all nine flags again. Nine spoons in a row will 
 
 Oliver always wants to begin. Is that a good idea? Play it a few times before you answer. One of the two can win every time, if that one knows how.
 
-### For the grown-up
-
-**The idea.** One thing is enough for one day: the line, or the game, or a puzzle. You cut out the flags, and your child writes the numbers and hangs them up. In the game your child meets a pattern: three flags go in each round.
-
-**If it goes wrong.** When your child counts back, it may say "nine" first. Take a flag off, and only then ask how many are left. In Last Flag, let your child lose a few times. Then hang up three flags and ask: "It is your turn. Can you still win?" Try both moves together.
-
-**Tomorrow.** Play Last Flag with six spoons after supper. It is shorter than with nine, and the same secret is in it. Say who began, and who won.
-
 ## Puzzles
 
 1. Nine people sat on the ferry before this stop. How many have gone over the plank?
@@ -118,6 +110,14 @@ Oliver always wants to begin. Is that a good idea? Play it a few times before yo
 
 **Last Flag.** The one who does not begin can always win. If the other one takes one flag, you take two. If the other one takes two, you take one. So three flags come down in each round. After three rounds all nine are gone, and you have taken the last one. And with four flags left? Take one. Then three are left, and the other one cannot win any more.
 :::
+
+## For the grown-up
+
+**The idea.** One thing is enough for one day: the line, or the game, or a puzzle. You cut out the flags, and your child writes the numbers and hangs them up. In the game your child meets a pattern: three flags go in each round.
+
+**If it goes wrong.** When your child counts back, it may say "nine" first. Take a flag off, and only then ask how many are left. In Last Flag, let your child lose a few times. Then hang up three flags and ask: "It is your turn. Can you still win?" Try both moves together.
+
+**Tomorrow.** Play Last Flag with six spoons after supper. It is shorter than with nine, and the same secret is in it. Say who began, and who won.
 
 ## The notebook of the chapter
 

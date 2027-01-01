@@ -80,14 +80,6 @@ Put ten pegs in a box and tie a string round it, with a bow. Put five more pegs 
 
 Which slips leave the bow in peace?
 
-### For the grown-up
-
-**For one evening.** Choose one thing: the ferries with spoons and pegs, or the game, or the bow. The paper people are for a long afternoon. You cut, and your child tears, folds and draws.
-
-**If it goes wrong.** Your child may say how many change over when the question is how many stay behind. Ask: "Who is still sitting in the second ferry?" With the bow, your child may take the five and then forget that more are missing. Ask: "Does Carla have as many as she wanted?"
-
-**Who wins the game?** With two people on board at the start, both players win almost equally often. If you start with an empty ferry, the second player wins about two games of three. The first player can never fill an empty ferry on the first turn, because the highest slip is a 9 and the ferry has ten seats.
-
 ## Puzzles
 
 1. What must Oliver write on each of the three boards?
@@ -119,6 +111,14 @@ Which slips leave the bow in peace?
 
 In the picture of the game, three of the eight fit in, and five stay over. Then the ferry leaves. In part 4 the bow stays only for a 4 and a 5. For seven it must go: three stay in the box, five lie beside it, and that is eight.
 :::
+
+## For the grown-up
+
+**For one evening.** Choose one thing: the ferries with spoons and pegs, or the game, or the bow. The paper people are for a long afternoon. You cut, and your child tears, folds and draws.
+
+**If it goes wrong.** Your child may say how many change over when the question is how many stay behind. Ask: "Who is still sitting in the second ferry?" With the bow, your child may take the five and then forget that more are missing. Ask: "Does Carla have as many as she wanted?"
+
+**Who wins the game?** With two people on board at the start, both players win almost equally often. If you start with an empty ferry, the second player wins about two games of three. The first player can never fill an empty ferry on the first turn, because the highest slip is a 9 and the ferry has ten seats.
 
 ## The notebook of the chapter
 
