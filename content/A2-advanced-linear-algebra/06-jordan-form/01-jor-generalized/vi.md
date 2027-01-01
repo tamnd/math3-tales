@@ -118,7 +118,7 @@ Máy không bao giờ đưa ta ra khỏi không gian này. Lấy $v$ trong $G_3$
 
 Hàng cuối tự nối dài mãi. Nếu $m\cdot2^{m-1}$ đúng ở một nhịp thì nhịp sau cho $2\cdot m\cdot2^{m-1}+2^m=(m+1)\cdot2^m$, đúng là quy tắc ấy viết cho $m+1$. Với mười nhịp, ta được $(5120;\ 1024)$ mà chỉ tốn một dòng bút.
 
-Chia cả hai số cho $2^m$, ta thấy hướng của mũi tên là hướng của $(\frac m2;\ 1)$: sau mười nhịp là $(5;\ 1)$, sau một trăm nhịp là $(50;\ 1)$. Mũi tên không bao giờ lên được giá, vì số thứ hai không bao giờ bằng $0$. Nhưng nó vẫn ngả dần về phía ấy, mỗi nhịp ngả thêm một ít hơn nhịp trước.
+Chia cả hai số cho $2^m$, ta thấy hướng của mũi tên là hướng của $(\frac m2;\ 1)$: sau mười nhịp là $(5;\ 1)$, sau một trăm nhịp là $(50;\ 1)$. Mũi tên không bao giờ lên được giá, vì số thứ hai không bao giờ bằng $0$. Dù vậy, hướng ấy vẫn ngả dần về phía giá, mỗi nhịp thêm một chút, chút sau ít hơn chút trước.
 
 ![Hình 6. Hướng của mũi tên sau 0, 1, 2, 4 và 10 nhịp, vẽ dài bằng nhau. Các mũi tên ngày càng sát đường xanh của (1; 0).](figs/06-vi.svg)
 
