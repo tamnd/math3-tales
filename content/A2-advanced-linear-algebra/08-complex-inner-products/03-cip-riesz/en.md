@@ -23,11 +23,11 @@ Behind the glass there was no wheel. There stood a small ruler of her own make. 
 
 $$\langle(1,-i),\,(2,1+i)\rangle=1\cdot2+i\,(1+i)=1+i.$$
 
-And this is no lucky box. For each arrow the mirrored entries are $1$ and $i$, and $1\cdot z_1+i\cdot z_2$ is exactly what stands on the brass rim. The gauge does nothing but measure with the one arrow $u=(1,-i)$. All that it knows is written in this arrow.
+And this is no lucky box. For each arrow the mirrored entries are $1$ and $i$, and $1\cdot z_1+i\cdot z_2$ is exactly what stands on the brass rim. The gauge does nothing but measure with the one arrow $u=(1,-i)$.
 
 ## Knocking from outside
 
-Oliver wanted to know what was in the next gauge, but its screws were painted over. One needs no screwdriver, though. Bring the gauge the first axis arrow $(1,0)$, then the second, $(0,1)$. These are two rods, and to rods a hidden arrow must tell what is on its dials.
+Oliver wanted to know what was in the next gauge, but its screws were painted over. One needs no screwdriver, though. Bring the gauge the first axis arrow $(1,0)$, then the second, $(0,1)$. Both are rods, and a rod with its $1$ on one dial asks for the hidden entry on that dial.
 
 The gauge from before shows $1$ and $i$. If $u$ is the arrow behind the glass, the ruler gives $\langle u,(1,0)\rangle=\bar u_1$ and $\langle u,(0,1)\rangle=\bar u_2$. The readings are the mirror images of the entries. So the last step is to mirror them back.
 
@@ -52,10 +52,10 @@ In the third row his label measures itself and gets $2$, the square of its own l
 | An arrow lay there by a ruler as well,
 | And nothing had levers or links.
 |
-| Whatever you bring it is laid on the right,
-| The arrow stays where it has been.
-| The ruler reports, and the number's in sight,
-| And that is the whole machine.
+| Whatever you bring it, it lays on the right;
+| On the left is the arrow, in place.
+| The ruler compares them, and under the light
+| The number appears on its face.
 :::
 
 ## Each gauge has one, and only one
@@ -64,11 +64,11 @@ Could there be a gauge without an arrow, or one with two? Take any gauge $\varph
 
 $$\varphi(z)=\langle e_1,z\rangle\,\varphi(e_1)+\dots+\langle e_n,z\rangle\,\varphi(e_n).$$
 
-Now build the arrow $u$ from the mirrored readings, $u=\overline{\varphi(e_1)}\,e_1+\dots+\overline{\varphi(e_n)}\,e_n$. On the left of the ruler each factor is mirrored a second time, so $\langle u,z\rangle$ is the same sum. There is always an arrow.
+Now build the arrow $u$ from the mirrored readings, $u=\overline{\varphi(e_1)}\,e_1+\dots+\overline{\varphi(e_n)}\,e_n$. On the left of the ruler each factor is mirrored a second time, so $\langle u,z\rangle$ is the same sum. So there is always an arrow. A gauge that shows $0$ for everything hides the vector $0$.
 
-And there is only one. If $u$ and $u'$ give the same number with each arrow $z$, then $u-u'$ gives $0$ with each arrow. So it gives $0$ also with itself, and an arrow whose length is $0$ is the vector $0$. This is the drawer from 8.1, and nothing else fits into it.
+There cannot be two. If $u$ and $u'$ give the same number with each arrow $z$, then $u-u'$ gives $0$ with each arrow. So it gives $0$ also with itself, and an arrow whose length is $0$ is the vector $0$. This is the drawer from 8.1, and nothing else fits into it.
 
-What the two of them had found is the **representation theorem of Riesz**: on a space of finite dimension with an inner product, each linear functional is "measure with one fixed vector $u$", and this $u$ is unique. In Chapter 3 the gauges formed a space of their own, the dual space, and without a choice there was no way to match gauges with arrows. A ruler makes this choice. A second ruler makes another one. If the ruler counts the second dial twice, the arrow behind the same brass rim must be $(1,-\frac i2)$.
+What Oliver and the ruler maker had found is the **representation theorem of Riesz**: on a space of finite dimension with an inner product, each linear functional is "measure with one fixed vector $u$", and this $u$ is unique. In Chapter 3 the gauges formed a space of their own, the dual space, and whoever wanted to match gauges with arrows had to choose something first, for example a basis. Here the ruler is the choice, and another ruler matches them in another way. Give the second dial the weight $2$. Then $\bar u_1z_1+2\bar u_2z_2$ must be $z_1+iz_2$ for each $z$, so $\bar u_1=1$ and $2\bar u_2=i$. The arrow behind the same brass rim is now $(1,-\frac i2)$.
 
 ## Which way the hidden arrow points
 
@@ -82,14 +82,14 @@ Which arrow of length $1$ gets the largest number? The inequality of Cauchy and 
 
 The next gauge had no dials in its rule. It was made for recipes $p(x)=a+bx$, and on the rim stood "value at $0$". For $a+bx$ it shows $a$. For recipes the bench uses the ruler from 8.1 that conjugates the first function, multiplies and takes the average. From $0$ to $1$ the average is the area under the curve.
 
-This looked impossible. The ruler looks at all points from $0$ to $1$, and the gauge looks at one. But the recipes $a+bx$ form a space of dimension $2$, so an arrow must be behind the glass. We look for a recipe $u=s+tx$ with real $s$ and $t$, and the areas under $1$, $x$ and $x^2$ are $1$, $\frac12$ and $\frac13$.
+This looked impossible. The ruler looks at all points from $0$ to $1$, and the gauge looks at one. But the recipes $a+bx$ form a space of dimension $2$, so an arrow must be behind the glass. We look for a recipe $u=s+tx$. The gauge shows real numbers for real recipes, so we try real $s$ and $t$. If this gives a solution, it is the only one. The areas under $1$, $x$ and $x^2$ are $1$, $\frac12$ and $\frac13$.
 
 | Bring the gauge | It shows | The ruler with $s+tx$ shows | Condition |
 |---|---|---|---|
 | $1$ | $1$ | area under $s+tx$ | $s+\frac t2=1$ |
 | $x$ | $0$ | area under $sx+tx^2$ | $\frac s2+\frac t3=0$ |
 
-The solution is $s=4$ and $t=-6$. Behind the glass lies $4-6x$. The readings $1$ and $0$ alone would have suggested the recipe $1$, but $1$ and $x$ are not rods for this ruler, and so one must solve the two equations.
+These two tests are enough. The gauge and the ruler are both linear on the right, so if they agree on $1$ and on $x$, they agree on $a$ times $1$ plus $b$ times $x$. The solution is $s=4$ and $t=-6$. Behind the glass lies $4-6x$. The readings $1$ and $0$ alone would have suggested the recipe $1$, but $1$ and $x$ are not rods for this ruler, and so one must solve the two equations.
 
 Alice tested it with $p=1+x$, whose value at $0$ is $1$. The product is $(4-6x)(1+x)=4-2x-6x^2$, and its area from $0$ to $1$ is $4-1-2=1$.
 
@@ -99,11 +99,11 @@ The gauge does look everywhere. It takes more on the left, takes some away on th
 
 ## Where the shelf is too long
 
-Does "value at $0$" hide an arrow if recipes of every degree are allowed? This space has no finite dimension, and the proof above does not run, because no finite list of rods is enough. Then look at $(1-x)^n$. At $0$ each of these recipes has the value $1$. The square of its length is the area under $(1-x)^{2n}$, which is $\frac1{2n+1}$.
+Does "value at $0$" hide an arrow if the shelf goes on without end and holds recipes of every degree? This space has no finite dimension, and the proof above does not run, because no finite list of rods is enough. Then look at $(1-x)^n$. At $0$ each of these recipes has the value $1$. The square of its length is the area under $(1-x)^{2n}$, which is $\frac1{2n+1}$: seen in a mirror it is the area under $x^{2n}$.
 
 ![Figure 5. Three recipes with the value 1 at 0. The higher the power, the shorter the recipe is for the ruler.](figs/05-en.svg)
 
-If one arrow $u$ served for all of them, Cauchy and Schwarz would give $1\le\lVert u\rVert\cdot\frac1{\sqrt{2n+1}}$ for each $n$. For $n=12$ this says that $u$ is at least $5$ long, for $n=60$ at least $11$, and no length is enough for all $n$. So there is no such arrow. The words "finite dimension" in the theorem are doing real work. On the infinite spaces that are called Hilbert spaces the theorem comes back, for those gauges whose reading is never more than a fixed multiple of the length. "Value at $0$" is no such gauge. We take this on trust, and books on functional analysis prove it.
+If one arrow $u$ served for all of them, Cauchy and Schwarz would give $1\le\lVert u\rVert\cdot\frac1{\sqrt{2n+1}}$ for each $n$. For $n=12$ this says that $u$ is at least $5$ long, for $n=60$ at least $11$, and no length is enough for all $n$. So there is no such arrow, and the theorem needs its finite dimension. On the infinite spaces that are called Hilbert spaces the theorem comes back, for those gauges whose reading is never more than a fixed multiple of the length. "Value at $0$" is no such gauge. We take this on trust, and books on functional analysis prove it.
 
 ## The road so far
 
@@ -115,14 +115,14 @@ The ruler maker screwed the glass on again and wrote the Friday bill. For the fi
 **How to Knock**
 
 | Knock with one rod, knock with two,
-| Write the numbers in a row,
-| Mirror each, and you are through:
-| That's the arrow down below.
+| Write both numbers on the wall.
+| Mirror each, and there for you
+| Is the arrow, dials and all.
 |
-| Is another hiding there,
-| Answering as this one would?
-| Take the difference of the pair,
-| And its length is zero. Good.
+| Say another one is there,
+| Same replies to all you bring.
+| Take the difference of the pair:
+| Length is zero. Not a thing.
 :::
 
 In this gauge the left side was screwed down for good. On the open bench it is not. What happens if one puts a whole machine on one side of the ruler, and wants the number to stay the same?

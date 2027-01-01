@@ -9,12 +9,12 @@ TEXT = {
         glass='behind the glass', bring='you bring', shows='the gauge shows', t1='The opened gauge: a hidden arrow, a ruler and the box that is brought', rod='rod', reading='reading', mirrored='mirrored', entry1='first entry of u', entry2='second entry of u',
         t2='Two knocks give two readings, and their mirror images are the entries of the hidden arrow', u='u = (2, 1)', unit='length 1', best='largest: √5 ≈ 2.24', reads='gauge shows', t3='The lines of equal reading of the gauge 2x + y', p='1 + x', prod='(4 − 6x)(1 + x)', up='area 44/27', down='area 17/27',
         t4='The graph of the product 4 − 2x − 6x²', square='square of the length', short='(1 − x)', t5='Three recipes that have the value 1 at 0 and become shorter',
-        road=[('A gauge', 'arrow in, number out'), ('Behind the glass', 'one arrow, one ruler'), ('Knock with rods', 'mirror the readings'), ('One and only one', 'theorem of Riesz'), ('Its direction', 'where it rises fastest'), ('Too many dials', 'no arrow for all')], t6='The steps of the tale'),
+        road=[('A gauge', 'arrow in, number out'), ('Behind the glass', 'one arrow, one ruler'), ('Knock with rods', 'mirror the readings'), ('One and only one', 'theorem of Riesz'), ('Its direction', 'where it rises fastest'), ('Endless shelf', 'no arrow for all')], t6='The steps of the tale'),
     'vi': dict(
         glass='sau mặt kính', bring='mang tới', shows='đồng hồ chỉ', t1='Chiếc đồng hồ đo đã mở: mũi tên giấu bên trong, cây thước và chiếc hộp mang tới', rod='thanh đo', reading='số chỉ', mirrored='soi gương', entry1='số đầu của u', entry2='số sau của u',
         t2='Hai lần gõ cho hai số chỉ, soi gương chúng thì được hai số của mũi tên giấu bên trong', u='u = (2, 1)', unit='độ dài 1', best='lớn nhất: √5 ≈ 2,24', reads='đồng hồ chỉ', t3='Các đường cùng số chỉ của đồng hồ 2x + y', p='1 + x', prod='(4 − 6x)(1 + x)', up='diện tích 44/27', down='diện tích 17/27',
-        t4='Đồ thị của tích 4 − 2x − 6x²', square='bình phương độ dài', short='(1 − x)', t5='Ba công thức có giá trị 1 tại 0 và ngắn dần',
-        road=[('Đồng hồ đo', 'vào mũi tên, ra số'), ('Sau mặt kính', 'mũi tên và cây thước'), ('Gõ bằng thanh đo', 'soi gương số chỉ'), ('Có đúng một', 'định lý Riesz'), ('Hướng của mũi tên', 'số chỉ tăng nhanh nhất'), ('Vô hạn mặt số', 'không mũi tên nào đủ')], t6='Các bước của câu chuyện'),
+        t4='Đồ thị của tích 4 − 2x − 6x²', square='bình phương độ dài', short='(1 − x)', t5='Ba đa thức có giá trị 1 tại 0 và ngắn dần',
+        road=[('Đồng hồ đo', 'vào mũi tên, ra số'), ('Sau mặt kính', 'mũi tên và cây thước'), ('Gõ bằng thanh đo', 'soi gương số chỉ'), ('Có đúng một', 'định lý Riesz'), ('Hướng của mũi tên', 'số chỉ tăng nhanh nhất'), ('Chiếc kệ vô hạn', 'không mũi tên nào đủ')], t6='Các bước của câu chuyện'),
 }
 
 
@@ -85,7 +85,7 @@ def draw(lang, t, num):
     s.save('02', lang, t['t2'])
 
     # 3: lines of 2x + y
-    s = Sheet(700, 372)
+    s = Sheet(700, 350)
     p = s.plane(300, 262, 74, (-2, 3), (-1, 3), numbers=False)
     for c in range(-1, 7):
         low, high = -1.0, 3.0
@@ -93,21 +93,27 @@ def draw(lang, t, num):
         if b[0] < -2:
             b = (-2.0, c + 4.0)
         s.line(*p(*a), *p(*b), GREY, 1.5)
-        s.text(p(*a)[0] + 4, p(*a)[1] + 20, num(c), size=14, bold=True)
     for x, y, words, side in [(k, 0, num(k), 'x') for k in (-2, -1, 1, 2, 3)] + [(0, k, num(k), 'y') for k in (-1, 1, 2, 3)] + [(0, 0, '0', 'x')]:
-        a, b = (p(x, y)[0] - 13, p(x, y)[1] + 19) if side == 'x' else (p(x, y)[0] - 13, p(x, y)[1] - 8)
+        a, b = (p(x, y)[0] - 11, p(x, y)[1] + 19) if side == 'x' else (p(x, y)[0] - 13, p(x, y)[1] - 8)
+        if x or y:
+            s.line(p(x, y)[0] - 4 * (side == 'y'), p(x, y)[1] - 4 * (side == 'x'), p(x, y)[0] + 4 * (side == 'y'), p(x, y)[1] + 4 * (side == 'x'), INK, 1.5)
         s.rect(a - 9, b - 13, 18, 17, '#fff', opacity=.9)
         s.text(a, b, words, size=14)
     s.ring(*p(0, 0), 74, colour=INK, width=2, dash='')
     s.arrow(*p(0, 0), *p(2, 1), BLUE, 4)
     q = (2 / sqrt(5), 1 / sqrt(5))
     s.dot(*p(*q), ORANGE, 6)
+    s.rect(p(2, 1)[0] + 8, p(2, 1)[1] - 20, 84, 22, '#fff', opacity=.95)
     s.text(p(2, 1)[0] + 12, p(2, 1)[1] - 4, t['u'], at='start', bold=True)
+    for c in range(-1, 7):
+        x, y = p((c - 2.5) / 2, 2.5)
+        s.rect(x - 10, y - 10, 20, 20, '#fff')
+        s.text(x, y + 5, num(c), size=15, bold=True)
     s.rect(p(-1, 0)[0] - 74, p(0, .55)[1] - 15, 70, 21, '#fff', opacity=.9)
     s.text(p(-1, 0)[0] - 8, p(0, .55)[1], t['unit'], at='end', size=15)
     s.line(p(*q)[0] + 5, p(*q)[1] - 6, 548, 96, ORANGE, 1.5)
     s.text(552, 92, t['best'], at='start', size=14)
-    s.text(p(-1, 0)[0] - 26, 356, t['reads'], at='end', size=14)
+    s.text(p((-1 - 2.5) / 2, 0)[0] - 18, p(0, 2.5)[1] + 5, t['reads'], at='end', size=14)
     s.save('03', lang, t['t3'])
 
     # 4: the product and its two areas
