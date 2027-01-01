@@ -138,6 +138,10 @@ def triangle(t, num):
     s.line(X - 7, Y - 5, 130, 262, GREY, 1.3)
     s.text(126, 250, t['his'], at='end', size=15)
     s.text(126, 229, num(2.15) + ' m\u00b3', at='end', bold=True)
+    for shares, x1, y1, x2, y2, at in ((SHARES[1], 263, 382, 263, 367, 'middle'), (SHARES[2], 150, 186, 156, 188, 'end')):
+        X, Y = q(float(shares[0]), float(shares[1]))
+        s.line(X - (6 if at == 'end' else 0), Y + (-4 if at == 'end' else 8), x2, y2, GREY, 1.3)
+        s.text(x1, y1 + (5 if at == 'end' else 0), num(volume(shares), 2) + ' m\u00b3', at=at, bold=True)
     s.text(14, 30, t['edge'], at='start', size=15)
     return s
 
@@ -186,6 +190,8 @@ def ring(t, num):
             s.arrow(X, Y, X + 2 * number * 15 * x, Y - 2 * number * 15 * y, BROWN, 3.5)
             s.text(X + 84, Y - 8, t['ah'], at='start', size=15)
             s.text(X + 84, Y + 13, t['six'], at='start', size=15, bold=True)
+        else:  # the arrow of the height beside that of the ring, for the two are equal
+            s.arrow(X + 11 * y, Y + 11 * x, X + 30 * x + 11 * y, Y - 30 * y + 11 * x, BROWN, 3.5, head=12)
         s.arrow(X, Y, X + 30 * x, Y - 30 * y, INK, 5, head=12)
     X, Y = p(*SHORT)
     s.line(X + 20, Y + 21, 424, Y + 8, GREY, 1.3)
@@ -212,17 +218,17 @@ def road(t, num):
 TEXT = {
     'en': {'semi': False, 'corner': 'corner on the shell', 'inside': 'inside 4 m long, 3 m wide, 2 m high', 'rod': 'fishing rod', 'to': ['share of the length', 'share of the width', 'share of the height'],
            'lines': 'On each blue line', 'lines2': 'one volume:', 'equal': 'equal shares', 'his': "Oliver's box", 'edge': 'on the border: volume 0', 'well': 'well', 'bend': "Oliver's place", 'stream': 'stream',
-           'ah': 'arrow of the height:', 'six': '6 times as long', 'one': 'equally long', 'ring': 'the ring', 'cont': 'heights 1 and 6',
-           'road': [('the best place', 'on something that holds it'), ('shares', 'the egg disappears'), ('equal shares', 'the largest box'), ('product and sum', 'inequality of the means'), ('the pipe', 'a right angle, and compare'), ('the ring', 'multiplier = eigenvalue')],
+           'ah': 'arrow of the height:', 'six': '6 times as long', 'one': 'both arrows equally long', 'ring': 'the ring', 'cont': 'heights 1 and 6',
+           'road': [('the best place', 'on something that holds it'), ('shares', 'three numbers, sum 1'), ('equal shares', 'the largest box'), ('product and sum', 'inequality of the means'), ('the pipe', 'a right angle, and compare'), ('the ring', 'multiplier = eigenvalue')],
            'titles': ['A stone egg with a box in it whose eight corners lie on the shell', 'Four boxes from long and thin to equal shares, with volumes from 2.15 to 4.62 cubic metres and bars that show the shares',
-                      'A triangle with closed lines of equal volume round its middle and four dots, the best one in the middle', 'A bent stream, a well above it, two pipes of 132 metres that meet it at right angles and a dashed line of 200 metres straight down',
+                      'A triangle with closed lines of equal volume round its middle and four dots, the best one in the middle', 'A bent stream, a well above it, two pipes of 132 metres that meet it at right angles and a dashed line of 200 metres to the place of Oliver',
                       'A circle between two ellipses: the larger one touches it from outside at two places, the smaller one from inside at two places', 'Six boxes with the steps of the tale']},
-    'vi': {'semi': True, 'corner': 'góc nằm trên vỏ', 'inside': 'bên trong dài 4 m, rộng 3 m, cao 2 m', 'rod': 'cần câu', 'to': ['phần của chiều dài', 'phần của chiều rộng', 'phần của chiều cao'],
+    'vi': {'semi': True, 'corner': 'góc nằm trên vỏ', 'inside': 'bên trong dài 4 m, rộng 3 m, cao 2 m', 'rod': 'cần câu', 'to': ['phần chia cho dài', 'phần chia cho rộng', 'phần chia cho cao'],
            'lines': 'Trên mỗi đường xanh', 'lines2': 'thể tích như nhau:', 'equal': 'chia đều', 'his': 'hộp của Oliver', 'edge': 'trên cạnh: thể tích 0', 'well': 'giếng', 'bend': 'chỗ của Oliver', 'stream': 'suối',
-           'ah': 'mũi tên của độ cao:', 'six': 'dài gấp 6 lần', 'one': 'dài bằng nhau', 'ring': 'chiếc vòng', 'cont': 'độ cao 1 và 6',
-           'road': [('chỗ tốt nhất', 'nằm trên một thứ giữ nó'), ('các phần chia', 'quả trứng biến mất'), ('chia đều', 'cái hộp lớn nhất'), ('tích và tổng', 'hai trung bình'), ('ống nước', 'góc vuông, rồi so sánh'), ('chiếc vòng', 'nhân tử là trị riêng')],
+           'ah': 'mũi tên của độ cao:', 'six': 'dài gấp 6 lần', 'one': 'hai mũi tên dài bằng nhau', 'ring': 'chiếc vòng', 'cont': 'độ cao 1 và 6',
+           'road': [('chỗ tốt nhất', 'nằm trên một thứ giữ nó'), ('các phần chia', 'ba số, tổng bằng 1'), ('chia đều', 'cái hộp lớn nhất'), ('tích và tổng', 'hai trung bình'), ('ống nước', 'góc vuông, rồi so sánh'), ('chiếc vòng', 'nhân tử là trị riêng')],
            'titles': ['Quả trứng đá với cái hộp bên trong, tám góc hộp nằm trên vỏ', 'Bốn cái hộp, từ dài và hẹp đến chia đều, thể tích từ 2,15 đến 4,62 mét khối, và các thanh cho thấy phần chia',
-                      'Hình tam giác với những đường khép kín có cùng thể tích quanh điểm giữa và bốn chấm, chấm tốt nhất ở chính giữa', 'Con suối uốn cong, cái giếng phía trên, hai ống dài 132 mét gặp suối theo góc vuông và một đường đứt 200 mét thẳng xuống',
+                      'Hình tam giác với những đường khép kín có cùng thể tích quanh điểm giữa và bốn chấm, chấm tốt nhất ở chính giữa', 'Con suối uốn cong, cái giếng phía trên, hai ống dài 132 mét gặp suối theo góc vuông và một đường đứt 200 mét tới chỗ của Oliver',
                       'Đường tròn nằm giữa hai elip: elip lớn chạm nó từ phía ngoài ở hai chỗ, elip nhỏ chạm từ phía trong ở hai chỗ', 'Sáu ô ghi các bước của truyện']},
 }
 
