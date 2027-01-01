@@ -62,6 +62,7 @@ N2, Chapter 11, sections 11.1 to 11.6 and the workshop. This page is for writers
 | 11.4 | A race that is announced on the door of the hut | Oliver bets on the roller because it looks serious | What lies beyond three directions? |
 | 11.5 | Postage for a ball in a crate | Euclid moves into the corners | The bell that has no edge at all |
 | 11.6 | A full paper basket | A second bell is invited so that the first one is not alone | The workshop |
+| 11.7 | One hour in the hut before they leave | A can of broth races against a marble | What does one add along a path, when the wind now helps and now hinders? |
 
 ## What is taken on trust, and said so
 
