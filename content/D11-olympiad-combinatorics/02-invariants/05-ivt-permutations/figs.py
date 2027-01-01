@@ -1,82 +1,142 @@
-"""The pictures of D11 2.5. The box, the walk of the hole and the queue are the ones of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, RED, SKIN, SOFT, arrow, cat, line, person, save, text
-from sums import BOX, PLAY, QUEUE, WALK
+"""The seven pictures of D11 2.5, drawn from the boxes of sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BOTH, CUPS, GOAL, OLIVER, PRIZE, ring, walk, wrong
 
-DARK, LIGHT, WOOD = '#5a3a22', '#ecd6ab', '#d9b27a'
-
-
-def tiles(x, y, u, w, s, mark=(), seen=False):
-    """A flat box of width w; the hole shows the chequered bottom. mark: tiles with a red edge."""
-    h = len(s)//w
-    g = f'<rect x="{x-9}" y="{y-9}" width="{w*u+18}" height="{h*u+18}" rx="6" fill="#8a5a2b" stroke="{INK}" stroke-width="2.4"/>'
-    for i, n in enumerate(s):
-        r, c = divmod(i, w); a, b = x+c*u, y+r*u
-        if n == len(s): g += f'<rect x="{a}" y="{b}" width="{u}" height="{u}" fill="{DARK if (r+c+w+h) % 2 == 0 else LIGHT}"/>'; continue
-        g += f'<rect x="{a+1.5}" y="{b+1.5}" width="{u-3}" height="{u-3}" rx="4" fill="{WOOD}" stroke="{RED if n in mark else "#6b4526"}" stroke-width="{4 if n in mark else 1.6}"/>'+text(a+u/2, b+u*.67, n, round(u*.46), INK)
-    return g
-
-
-def lamp(x, y, s=1.0):
-    """The best lamp of Edmund: two chains and panes of many colours; (x, y) is the middle of its top."""
-    cols = ('#c0392b', '#e9c03a', '#4f8f6b', '#4f7f9b', '#8c5a78')
-    g = f'<path d="M-34 -60 L-20 4 M34 -60 L20 4" stroke="{INK}" stroke-width="2.4"/><circle cy="62" r="13" fill="#ffe79a" stroke="{GOLD}"/>'
-    g += ''.join(f'<path d="M{-20+8*i} 4 H{-12+8*i} L{-33+22*i} 60 H{-55+22*i} Z" fill="{c}" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/>' for i, c in enumerate(cols))
-    g += f'<path d="M-55 60 H55" stroke="{INK}" stroke-width="4"/>'+''.join(f'<path d="M{-50+20*i} 62 v9" stroke="{GOLD}" stroke-width="3" stroke-linecap="round"/>' for i in range(6))
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
-
-
-def head(x, y, who, s=1.0):
-    """A face for the queue: the fat man, one of three others, or the small son."""
-    c, r, hat = {5: ('#5f8f6b', 21, '<path d="M-22 -10 H22 M-13 -11 V-26 H13 V-11" fill="#3b3a36" stroke="#3b3a36" stroke-width="4" stroke-linejoin="round"/>'), 1: (RED, 13, f'<path d="M-13 -5 A13 13 0 0 1 13 -5 H20" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>')}.get(who, ('#8b9096', 15, {2: '<path d="M-15 -4 C-16 -22 16 -22 15 -4 L19 12 M-15 -4 L-19 12" fill="none" stroke="#7a5230" stroke-width="6"/>', 3: '<path d="M-15 -6 H15 L8 -17 H-8 Z" fill="#35506e"/>', 4: '<circle cy="-18" r="7" fill="#b9b4a6"/><path d="M-15 -4 C-14 -18 14 -18 15 -4 Z" fill="#b9b4a6"/>'}.get(who, '')))
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M{-r-6} {r+22} C{-r-6} {r} {r+6} {r} {r+6} {r+22} Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/><circle r="{r}" fill="{SKIN}" stroke="{INK}" stroke-width="1.4"/>{hat}<circle cx="-5" cy="1" r="1.8" fill="{INK}"/><circle cx="5" cy="1" r="1.8" fill="{INK}"/><path d="M-4 {r*.5:.1f} q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.5" stroke-linecap="round"/></g>'
+TEXT = {
+    'en': dict(
+        counter='on the counter', wins='wins the lamp', gap='gap', pairs='wrong pairs', home='home', after='after 16 steps', even='2 wrong pairs', first='1, 2, 3 in order', second='3 and 2 swapped',
+        road=[('A prize', '14 and 15 stand wrong'), ('Wrong pairs', 'one of them: odd'), ('Each swap', 'odd to even and back'),
+              ('The gap at home', 'even number of steps'), ('Never 0', 'the lamp stays'), ('Two pairs wrong', 'nothing is forbidden')],
+        titles=['Two boxes with fifteen tiles. Left 15 stands before 14, right all tiles are in order',
+                'A box in which 14 and 15 are right and 12 stands before 11',
+                'Six rows of cups: 5 walks three steps to the right, then 1 walks two steps to the left. The numbers of wrong pairs are 7, 6, 7, 6, 5, 4',
+                'A box with white and grey squares. The gap walks eight steps and comes back to its corner, numbered 0 to 8',
+                'A box in which 2 stands before 1 and 15 stands before 14',
+                'Two rings with twelve small boxes each. No line joins the two rings',
+                'Six steps: a prize, wrong pairs, each swap, the gap at home, never 0, two pairs wrong']),
+    'vi': dict(
+        counter='trên quầy', wins='đúng thứ tự', gap='trống', pairs='số cặp ngược', home='nhà', after='sau 16 bước', even='2 cặp ngược', first='1, 2, 3 đúng thứ tự', second='3 và 2 đổi chỗ',
+        road=[('Giải thưởng', '14 và 15 đứng sai'), ('Cặp ngược', 'có một cặp: lẻ'), ('Mỗi phép đổi chỗ', 'đảo chẵn và lẻ'),
+              ('Ô trống ở nhà', 'số bước chẵn'), ('Không bao giờ 0', 'chiếc đèn ở lại'), ('Hai cặp ngược', 'không có gì bị cấm')],
+        titles=['Hai chiếc hộp mười lăm viên. Bên trái 15 đứng trước 14, bên phải mọi viên đúng thứ tự',
+                'Chiếc hộp có 14 và 15 đúng chỗ, còn 12 đứng trước 11',
+                'Sáu hàng cốc: cốc 5 đi ba bước sang phải, rồi cốc 1 đi hai bước sang trái. Số cặp ngược là 7, 6, 7, 6, 5, 4',
+                'Chiếc hộp có ô trắng và ô xám. Ô trống đi tám bước rồi về góc của mình, đánh số từ 0 đến 8',
+                'Chiếc hộp có 2 đứng trước 1 và 15 đứng trước 14',
+                'Hai vòng, mỗi vòng mười hai chiếc hộp nhỏ. Không đường nào nối hai vòng',
+                'Sáu bước: giải thưởng, cặp ngược, mỗi phép đổi chỗ, ô trống ở nhà, không bao giờ 0, hai cặp ngược']),
+}
 
 
-def room(h, floor):
-    return [f'<rect width="800" height="{h}" fill="#efdcb8"/><path d="M0 {floor} H800 V{h} H0 Z" fill="#9a7450"/>', *(line(0, y, 800, y, '#7d5c3e', 1.8) for y in range(floor+24, h, 32))]
+def box(s, x, y, tiles, wide, u=52, mark=(), size=18):
+    """A box with the tiles; the largest number is the gap."""
+    high = len(tiles) // wide
+    s.rect(x - 6, y - 6, wide * u + 12, high * u + 12, SAND, INK, 2, 8)
+    for i, n in enumerate(tiles):
+        a, b = x + u * (i % wide), y + u * (i // wide)
+        if n == len(tiles):
+            s.add(f'<rect x="{a + 3}" y="{b + 3}" width="{u - 6}" height="{u - 6}" rx="4" fill="#fff" stroke="{GREY}" stroke-width="1.5" stroke-dasharray="4 4"/>')
+            continue
+        s.rect(a + 2, b + 2, u - 4, u - 4, '#fff', INK, 1.5, 4)
+        s.rect(a + 2, b + 2, u - 4, u - 4, ORANGE if n in mark else BLUE, None, 1, 4, .4 if n in mark else .12)
+        s.text(a + u / 2, b + u / 2 + size * .35, n, bold=True, size=size)
 
 
-if __name__ == '__main__':
-    # ---- 1: the flat box and the best lamp
-    b = [*room(470, 346), '<path d="M24 34 H150 V212 H24 Z" fill="#22304d" stroke="#8a5a2b" stroke-width="8"/><path d="M24 156 H150 V212 H24 Z" fill="#2f4f6e"/><path d="M87 34 V212 M24 122 H150" stroke="#8a5a2b" stroke-width="5"/><circle cx="120" cy="70" r="11" fill="#f7e9b8"/>', lamp(400, 34, 1.15)]
-    b += ['<path d="M252 330 H548 L572 352 H228 Z" fill="#b98a55" stroke="#6b4526" stroke-width="2"/><path d="M252 352 V446 M548 352 V446" stroke="#6b4526" stroke-width="12"/>', tiles(316, 144, 44, 4, BOX, (14, 15))]
-    b += [person('edmund', 636, 446, 1.5, -1, -44), person('oliver', 214, 450, 1.42, 1, -12), person('alice', 118, 450, 1.4, 1, 40), person('abel', 738, 440, 1.24, -1, 60), cat(42, 452, 1.0)]
-    save('5-box.svg', 800, 470, b, 'A flat box stands on a table under a large lamp with panes of five colours. In the box are the tiles 1 to 13 in order, then 15 and 14, and in the last corner is a dark hole. Edmund stands beside it, Oliver and Alice look on from the left and the professor from the right')
+def two(t, num):
+    s = Sheet(700, 275)
+    for x, tiles, mark, name in ((80, PRIZE, (14, 15), t['counter']), (412, GOAL, (), t['wins'])):
+        box(s, x, 16, tiles, 4, 52, mark)
+        s.text(x + 104, 258, name, bold=True)
+    s.arrow(312, 120, 384, 120, ORANGE, 3, '7 6')
+    s.text(348, 106, '?', bold=True, size=22)
+    return s
 
-    # ---- 2: the walk of the hole on the chequered bottom
-    b, u = ['<rect width="780" height="372" fill="#fbf4e4"/>', tiles(40, 42, 72, 4, BOX, (14, 15))], 72
-    ox = 446
-    b += [f'<rect x="{ox-9}" y="33" width="{4*u+18}" height="{4*u+18}" rx="6" fill="#8a5a2b" stroke="{INK}" stroke-width="2.4"/>', *(f'<rect x="{ox+c*u}" y="{42+r*u}" width="{u}" height="{u}" fill="{DARK if (r+c) % 2 == 0 else LIGHT}"/>' for r in range(4) for c in range(4))]
-    mid = lambda p, k=0: (ox+p[1]*u+u/2, 42+p[0]*u+u/2+k)  # noqa: E731
-    pts = [mid(p, -5 if i <= 1 else 15 if i >= 9 else 0) for i, p in enumerate(WALK)]
-    b += [arrow(*p, *q, '#f0b429', 5, 13) for p, q in zip(pts, pts[1:], strict=False)]
-    b += [f'<circle cx="{x}" cy="{y}" r="5" fill="#f0b429"/>' for x, y in pts]
-    b += [text(ox+WALK[i][1]*u+15, 42+WALK[i][0]*u+22, i, 18, '#fff' if sum(WALK[i]) % 2 == 0 else INK) for i in range(1, 9)]
-    b += [text(ox+3*u+15, 42+3*u+22, 0, 18, '#fff'), text(ox+4*u-15, 42+4*u-6, 10, 18, '#fff')]
-    save('5-hole.svg', 780, 372, b, 'On the left is the box with 14 and 15 exchanged. On the right is its bottom without the tiles, chequered dark and light like a chessboard. Yellow arrows show a walk of the hole from the last corner and back to it in ten steps. The steps with even numbers end on dark squares, and those with odd numbers on light ones')
 
-    # ---- 3: the queue, one exchange after the other
-    b, dx, x0, y0, dy = ['<rect width="720" height="520" fill="#fbf4e4"/>'], 120, 122, 118, 40
-    X = lambda i: x0+dx*i  # noqa: E731
-    look = {5: (GREEN, 8, ''), 1: (RED, 6, ' stroke-dasharray="12 7"')}
-    for who in (2, 3, 4, 5, 1):
-        c, w, extra = look.get(who, ('#a9a498', 3.4, ''))
-        d = f'M{X(QUEUE[0].index(who))} {y0-28} V{y0}'
-        for k, (p, q) in enumerate(zip(QUEUE, QUEUE[1:], strict=False)):
-            i, j = p.index(who), q.index(who); ya, yb = y0+dy*k, y0+dy*(k+1)
-            d += f' C{X(i)} {ya+dy/2} {X(j)} {ya+dy/2} {X(j)} {yb}' if i != j else f' V{yb}'
-        b += [f'<path d="{d} v24" fill="none" stroke="{c}" stroke-width="{w}"{extra}/>']
-    for k, (p, q) in enumerate(zip(QUEUE, QUEUE[1:], strict=False)):
-        i = next(i for i in range(5) if p[i] != q[i])
-        b += [f'<circle cx="{X(i)+dx/2}" cy="{y0+dy*k+dy/2}" r="9" fill="none" stroke="{INK}" stroke-width="2.4"/>', text(676, y0+dy*k+dy/2+8, k+1, 22, GREEN if k < 4 else RED), line(X(i)+dx/2+13, y0+dy*k+dy/2, 656, y0+dy*k+dy/2, SOFT, 1.4, 'stroke-dasharray="2 5"')]
-    for row, y in ((QUEUE[0], 42), (QUEUE[-1], 464)): b += [head(X(i), y, who, 1.05) for i, who in enumerate(row)]
-    save('5-queue.svg', 720, 520, b, 'Five people in a queue above, and the same five below. The fat man with the hat was first and is last, and his small son was last and is first. Lines show how they went. The line of the father crosses four others, and then the line of the son crosses three. There are seven crossings')
+def one(t, num, tiles, mark, name):
+    s = Sheet(700, 275)
+    box(s, 246, 16, tiles, 4, 52, mark)
+    s.text(350, 258, name, bold=True)
+    return s
 
-    # ---- 4: Edmund on his scales
-    b = [*room(430, 310), lamp(404, 40, 1.2)]
-    b += [f'<path d="M150 398 H650 L632 372 H168 Z" fill="#8a5a2b" stroke="{INK}" stroke-width="2"/><rect x="520" y="138" width="22" height="236" fill="#b08a3a" stroke="{INK}" stroke-width="2"/><circle cx="531" cy="122" r="50" fill="#fffdf4" stroke="#b08a3a" stroke-width="9"/>', *(f'<path d="M531 80 v8" stroke="{INK}" stroke-width="2.4" transform="rotate({30*i} 531 122)"/>' for i in range(12)), line(531, 122, 505, 148, RED, 5), f'<circle cx="531" cy="122" r="6" fill="{INK}"/>', '<ellipse cx="372" cy="352" rx="150" ry="16" fill="#cfa84e" stroke="#7d6321" stroke-width="3"/><path d="M372 352 V376" stroke="#7d6321" stroke-width="14"/>']
-    b += [person('edmund', 372, 350, 1.36, 1, -14), person('alice', 238, 418, 1.36, 1, 34), person('oliver', 120, 420, 1.4, 1, -10), person('abel', 690, 414, 1.24, -1, 20)]
-    save('5-scales.svg', 800, 430, b, 'Edmund stands with drooping arms on the plate of his large scales, below the lamp with the coloured panes. The needle points down to the left. Alice holds out her hand to him, and Oliver and the professor stand beside them')
 
-    # ---- the still picture of the play
-    b = ['<rect x="4" y="4" width="410" height="284" rx="8" fill="#e3c9a4" stroke="#6b4526" stroke-width="3"/>', tiles(74, 40, 90, 3, PLAY[0][0]), text(110, 268, 4, 26, INK), text(209, 268, '+', 26, INK), text(308, 268, 0, 26, BLUE)]
-    save('play-still.svg', 418, 292, b, 'A small box with five tiles. Above are 1, 3 and 5, below are 4 and 2 and the hole. Below the box stands 4 + 0')
+def cup(s, x, y, n, on):
+    shape = [(x - 20, y - 17), (x + 20, y - 17), (x + 14, y + 17), (x - 14, y + 17)]
+    s.poly(shape, '#fff', INK, 1.5)
+    s.poly(shape, ORANGE if on else BLUE, None, 1, .45 if on else .15)
+    s.text(x, y + 6, n, bold=True, size=17)
+
+
+def stroll(t, num):
+    rows = walk(CUPS, 5, 1)
+    s = Sheet(700, 72 * len(rows) + 30)
+    s.text(610, 24, t['pairs'], size=15)
+    for i, row in enumerate(rows):
+        y = 60 + 72 * i
+        for k, n in enumerate(row):
+            cup(s, 80 + 84 * k, y, n, n in (5, 1))
+        s.text(610, y + 6, len(wrong(row)), bold=True, size=20)
+        if i + 1 < len(rows):
+            a, b = [k for k in range(6) if row[k] != rows[i + 1][k]]
+            for p, q in ((a, b), (b, a)):
+                strong = row[p] == (5 if i < 3 else 1)
+                s.arrow(80 + 84 * p, y + 21, 80 + 84 * q, y + 49, ORANGE if strong else GREY, 3 if strong else 1.5)
+    return s
+
+
+def trip(t, num):
+    s = Sheet(700, 290)
+    u, x0, y0 = 62, 226, 16
+    for r in range(4):
+        for c in range(4):
+            s.rect(x0 + u * c, y0 + u * r, u, u, PALE if (r + c) % 2 else '#fff', INK, 1.5)
+    way = [(3, 3), (3, 2), (2, 2), (2, 1), (1, 1), (1, 2), (1, 3), (2, 3), (3, 3)]
+
+    def mid(p):
+        return x0 + u * p[1] + u / 2, y0 + u * p[0] + u / 2
+    for p, q in zip(way, way[1:], strict=False):
+        (a, b), (c, d) = mid(p), mid(q)
+        f = 17 / u
+        s.arrow(a + (c - a) * f, b + (d - b) * f, c - (c - a) * f, d - (d - b) * f, ORANGE, 2.5)
+    for k, p in enumerate(way[:-1]):
+        x, y = mid(p)
+        s.text(x, y + 6, k if k else '0, 8', bold=True, size=17 if k else 14)
+    s.text(x0 + 4 * u + 14, y0 + 3.5 * u + 6, t['home'], at='start', bold=True)
+    return s
+
+
+def rings(t, num):
+    s = Sheet(700, 400)
+    for cx, start, name in ((178, (1, 2, 3, 4), t['first']), (522, (1, 3, 2, 4), t['second'])):
+        states = ring(start)
+        side = [(0, 0), (1, 0), (2, 0), (3, 0), (3, 1), (3, 2), (3, 3), (2, 3), (1, 3), (0, 3), (0, 2), (0, 1)]
+        places = [(cx - 126 + 84 * a, 44 + 88 * b) for a, b in side]
+        for (a, b), (c, d) in zip(places, places[1:] + places[:1], strict=True):
+            s.line(a, b, c, d, ORANGE, 2.5)
+        for (x, y), state in zip(places, states, strict=True):
+            u = 32
+            for i, n in enumerate(state):
+                a, b = x - u + u * (i % 2), y - u + u * (i // 2)
+                s.rect(a, b, u, u, SAND if n == 4 else '#fff', INK, 1.3)
+                if n < 4:
+                    s.text(a + u / 2, b + u / 2 + 7.5, n, bold=True, size=21)
+        s.text(cx, 378, name, bold=True)
+    s.line(350, 20, 350, 385, GREY, 1.5, '5 6')
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 220)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = (two, lambda t, num: one(t, num, OLIVER, (11, 12), t['after']), stroll, trip,
+            lambda t, num: one(t, num, BOTH, (1, 2, 14, 15), t['even']), rings, road)
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
