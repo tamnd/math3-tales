@@ -4,11 +4,11 @@ from math import hypot, log, sqrt
 
 
 def mul(a, b):
-    return [[sum(x * y for x, y in zip(row, col)) for col in zip(*b)] for row in a]
+    return [[sum(x * y for x, y in zip(row, col, strict=True)) for col in zip(*b, strict=True)] for row in a]
 
 
 def flip(a):
-    return [list(row) for row in zip(*a)]
+    return [list(row) for row in zip(*a, strict=True)]
 
 
 def two(a, s=0):

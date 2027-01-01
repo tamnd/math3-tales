@@ -4,14 +4,14 @@ from math import sqrt
 
 
 def dot(a, b):
-    return sum(x * y for x, y in zip(a, b))
+    return sum(x * y for x, y in zip(a, b, strict=True))
 
 
 def knocks(dials, b, k):
     """b, Ab, A^2 b, ... for a wall whose dials do not disturb each other."""
     out = [b]
     for _ in range(k):
-        out.append([d * v for d, v in zip(dials, out[-1])])
+        out.append([d * v for d, v in zip(dials, out[-1], strict=True)])
     return out
 
 
@@ -25,12 +25,12 @@ def lanczos(dials, b, steps):
     size = sqrt(dot(b, b))
     basis, alpha, beta = [[v / size for v in b]], [], []
     for _ in range(steps):
-        w = [d * v for d, v in zip(dials, basis[-1])]
+        w = [d * v for d, v in zip(dials, basis[-1], strict=True)]
         alpha.append(dot(w, basis[-1]))
         for _ in range(2):
             for q in basis:
                 c = dot(w, q)
-                w = [x - c * y for x, y in zip(w, q)]
+                w = [x - c * y for x, y in zip(w, q, strict=True)]
         size = sqrt(dot(w, w))
         if size < 1e-12:
             break
@@ -74,10 +74,10 @@ def conjugate(A, b):
     while any(r):
         Ap = [dot(row, p) for row in A]
         a = dot(r, r) / dot(p, Ap)
-        x = [u + a * v for u, v in zip(x, p)]
-        new = [u - a * v for u, v in zip(r, Ap)]
+        x = [u + a * v for u, v in zip(x, p, strict=True)]
+        new = [u - a * v for u, v in zip(r, Ap, strict=True)]
         g = dot(new, new) / dot(r, r)
-        p, r = [u + g * v for u, v in zip(new, p)], new
+        p, r = [u + g * v for u, v in zip(new, p, strict=True)], new
         out.append(x)
     return out
 
@@ -87,13 +87,14 @@ STEPS = conjugate(BOWL, [1, 2])
 
 if __name__ == '__main__':
     b0, b1, b2, b3 = ANSWERS[:4]
-    assert b3 == [6 * z - 11 * y + 6 * x for x, y, z in zip(b0, b1, b2)] == [1, 8, 27]
+    assert b3 == [6 * z - 11 * y + 6 * x for x, y, z in zip(b0, b1, b2, strict=True)] == [1, 8, 27]
     assert all(t ** 3 - 6 * t ** 2 + 11 * t - 6 == 0 for t in WALL)
-    assert DEAF[2] == [3 * y - 2 * x for x, y in zip(*DEAF[:2])]
+    assert DEAF[2] == [3 * y - 2 * x for x, y in zip(*DEAF[:2], strict=True)]
     assert ANSWERS[10] == [1, 1024, 59049] and ANSWERS[9] == [1, 512, 19683]
     assert [[f'{v / max(a):.5f}' for v in a[:2]] for a in ANSWERS[9:]] == [['0.00005', '0.02601'], ['0.00002', '0.01734']]
-    assert all(abs(x - y) < 1e-12 for x, y in zip(SMALL[0] + SMALL[1], [2, 2, 2, sqrt(2 / 3), sqrt(1 / 3)]))
-    assert all(abs(x - y) < 1e-12 for x, y in zip(SMALL[2][1] + SMALL[2][2], [-1 / sqrt(2), 0, 1 / sqrt(2), 1 / sqrt(6), -2 / sqrt(6), 1 / sqrt(6)]))
+    assert all(abs(x - y) < 1e-12 for x, y in zip(SMALL[0] + SMALL[1], [2, 2, 2, sqrt(2 / 3), sqrt(1 / 3)], strict=True))
+    by_hand = [-1 / sqrt(2), 0, 1 / sqrt(2), 1 / sqrt(6), -2 / sqrt(6), 1 / sqrt(6)]
+    assert all(abs(x - y) < 1e-12 for x, y in zip(SMALL[2][1] + SMALL[2][2], by_hand, strict=True))
     assert [[f'{v:.3f}' for v in r] for r in RITZ_SMALL] == [['2.000'], ['1.184', '2.816'], ['1.000', '2.000', '3.000']]
     table = {2: (1.758, .491), 4: (2.873, 1.707), 6: (2.989, 2.227), 8: (2.9999, 2.490), 10: (2.999999, 2.4998)}
     assert all(abs(RITZ[k - 1][-1] - a) < 5.1e-4 and abs(RITZ[k - 1][-2] - b) < 5.1e-4 for k, (a, b) in table.items())

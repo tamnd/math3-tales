@@ -1,13 +1,13 @@
 """The six pictures of A2 14.5, drawn from the six jars and the large table."""
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import BOWLS, DICE, JARS, K, SIGMA, mean_error
+from sums import BOWLS, DICE, JARS, SIGMA, K, mean_error
 
 EXTRA = range(11)
 PLAIN, PASS = ([mean_error(p, q) for p in EXTRA] for q in (0, 1))
 TEXT = {
     'en': dict(
         jar='jar {}', bowl='bowl', spoons='spoons', pot=['pot 1', 'pot 2'], bowls='bowl {}', one='one line, one soup',
-        extra='extra bowls', error='mean error', plain='bowls', pass_='with one more pass', best='the best possible',
+        extra='extra bowls', error='mean error', plain='bowls', again='with one more pass', best='the best possible',
         space='all mixtures of the bowls', new='new bowl y', shadow='its shadow', rest='the rest',
         face='spoons from the wrong jar', err='error of the test bowl', zero='only here it is 0',
         road=[('Two jars', 'the shelf can deceive'), ('Two bowls', 'all jars have a say'), ('The same soup twice', 'once in 144'),
@@ -20,7 +20,7 @@ TEXT = {
                 'Six steps: two jars, two bowls, the same soup twice, dice fall last, the test bowl, extra bowls']),
     'vi': dict(
         jar='hũ {}', bowl='bát', spoons='số thìa', pot=['nồi 1', 'nồi 2'], bowls='bát {}', one='một đường, một vị canh',
-        extra='số bát thêm', error='sai số trung bình', plain='các bát', pass_='thêm một lượt', best='tốt nhất có thể',
+        extra='số bát thêm', error='sai số trung bình', plain='các bát', again='thêm một lượt', best='tốt nhất có thể',
         space='mọi tổ hợp của các bát', new='bát mới y', shadow='bóng của nó', rest='phần dư',
         face='số thìa từ hũ sai', err='sai số của bát thử', zero='chỉ ở đây bằng 0',
         road=[('Hai cái hũ', 'cái kệ có thể lừa'), ('Hai cái bát', 'hũ nào cũng có phần'), ('Hai lần một vị', '144 lần có một'),
@@ -71,7 +71,7 @@ def draw(lang, t, num):
         s.arrow(*p(0, 0), *p(*b), colour, 3)
     s.dot(*p(*BOWLS[0]), BLUE, 6)
     c = ';' if lang == 'vi' else ','
-    for n, (b, dx, dy, at) in enumerate(zip(BOWLS, (-10, 14, 14), (-8, 4, 14), ('end', 'start', 'start'))):
+    for n, (b, dx, dy, at) in enumerate(zip(BOWLS, (-10, 14, 14), (-8, 4, 14), ('end', 'start', 'start'), strict=True)):
         s.text(p(*b)[0] + dx, p(*b)[1] + dy, f"{t['bowls'].format(n + 1)} ({b[0]}{c} {b[1]})", BLUE if n < 2 else ORANGE, at, bold=True)
     s.text(p(17.5, 16)[0], p(17.5, 16)[1], t['one'], GREY, 'end')
     s.save('02', lang, next(title))
@@ -114,7 +114,7 @@ def draw(lang, t, num):
         s.text(p(v, 0)[0], 302, v, GREY, size=15)
     s.text(p(5, 0)[0], 328, t['extra'], size=15)
     s.text(104, 34, t['error'], at='start', size=15)
-    for data, c, name, dy in ((PLAIN, ORANGE, 'plain', 0), (PASS, BLUE, 'pass_', -12), ([SIGMA[K + e] / SIGMA[K] for e in EXTRA], INK, 'best', 14)):
+    for data, c, name, dy in ((PLAIN, ORANGE, 'plain', 0), (PASS, BLUE, 'again', -12), ([SIGMA[K + e] / SIGMA[K] for e in EXTRA], INK, 'best', 14)):
         pts = [p(n, v) for n, v in enumerate(data)]
         s.curve(pts, c, 2)
         for z in pts:

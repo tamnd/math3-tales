@@ -55,7 +55,7 @@ if __name__ == '__main__':
         assert fl(x) == max(g for g in grid if abs(g - x) == near)
     # the gaps, and the error as a part of the number
     numbers = [F(d) * F(10) ** e for e in range(-4, 3) for d in range(100, 1000)]
-    gaps = [(b - a) / a for a, b in zip(numbers, numbers[1:])]
+    gaps = [(b - a) / a for a, b in zip(numbers, numbers[1:], strict=False)]
     assert max(gaps) == F(1, 100) and min(gaps) == F(1, 999)
     assert max(abs(fl(F(k, 7)) - F(k, 7)) / F(k, 7) for k in range(1, 40000, 13)) <= U
     assert abs(fl(1005) - 1005) / F(1005) < U

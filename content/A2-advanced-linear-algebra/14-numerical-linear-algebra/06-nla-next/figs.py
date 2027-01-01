@@ -3,7 +3,7 @@ from itertools import product
 from math import exp
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import THIRD, steps, use
 
 TEXT = {

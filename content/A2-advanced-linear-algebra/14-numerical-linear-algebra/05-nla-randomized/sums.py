@@ -13,8 +13,8 @@ BOWLS = ((12, 9), (24, 18), (22, 17))
 
 def bowl(dice):
     """The ladles of each pot in the bowl, and the three amounts."""
-    p, q = (sum(d * jar[i] for d, jar in zip(dice, JARS)) for i in (0, 1))
-    return (p, q), tuple(p * a + q * b for a, b in zip(*POTS))
+    p, q = (sum(d * jar[i] for d, jar in zip(dice, JARS, strict=True)) for i in (0, 1))
+    return (p, q), tuple(p * a + q * b for a, b in zip(*POTS, strict=True))
 
 
 def same_line(table):
@@ -35,7 +35,7 @@ HUNDRED = Counter({(s, d): w for s, w in SUM99.items() for d in range(1, 7)})
 
 
 def dot(a, b):
-    return sum(x * y for x, y in zip(a, b))
+    return sum(x * y for x, y in zip(a, b, strict=True))
 
 
 def square_up(columns):
@@ -45,7 +45,7 @@ def square_up(columns):
         for _ in range(2):
             for q in out:
                 c = dot(w, q)
-                w = [x - c * y for x, y in zip(w, q)]
+                w = [x - c * y for x, y in zip(w, q, strict=True)]
         size = sqrt(dot(w, w))
         out.append([x / size for x in w])
     return out
@@ -56,12 +56,12 @@ def miss(sigma, Q):
     def clean(v):
         for q in Q:
             c = dot(v, q)
-            v = [x - c * y for x, y in zip(v, q)]
+            v = [x - c * y for x, y in zip(v, q, strict=True)]
         return v
     v = clean([1.0] * len(sigma))
     size = 0
     for _ in range(60):
-        v = clean([s * s * x for s, x in zip(sigma, clean(v))])
+        v = clean([s * s * x for s, x in zip(sigma, clean(v), strict=True)])
         size = sqrt(dot(v, v))
         v = [x / size for x in v]
     return sqrt(size)
@@ -96,5 +96,5 @@ if __name__ == '__main__':
     table = {0: (2.27, 1.25, 1), 2: (1.68, .92, .72), 5: (1.28, .54, .44), 10: (.66, .25, .20)}
     for extra, row in table.items():
         found = mean_error(extra, 0), mean_error(extra, 1), SIGMA[K + extra] / SIGMA[K]
-        assert all(abs(x - y) < .0051 for x, y in zip(found, row)), (extra, found)
+        assert all(abs(x - y) < .0051 for x, y in zip(found, row, strict=True)), (extra, found)
     assert 4.3 < halko(10) < 4.4

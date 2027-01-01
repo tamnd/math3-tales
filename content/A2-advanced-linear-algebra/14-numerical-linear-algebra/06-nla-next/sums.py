@@ -6,7 +6,7 @@ THIRD, ALL, LOST = ((2, 1), (1, 2)), ((2, 1), (1, 1)), ((2, 1), (4, 2))
 
 
 def use(plate, v):
-    return tuple(sum(a * x for a, x in zip(row, v)) for row in plate)
+    return tuple(sum(a * x for a, x in zip(row, v, strict=True)) for row in plate)
 
 
 def det(plate):

@@ -1,8 +1,7 @@
 """The seven pictures of A2 14.1, drawn from the numbers of the three-digit engine."""
+import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import BOX, BOXES, LIMIT, SMALL_FIRST, WHEEL, WHEEL_FIRST, fl
-
-import kit
 
 BRASS = '#c9a24a'
 TEXT = {
@@ -43,11 +42,11 @@ def draw(lang, t, num):
     s = Sheet(700, 320)
     s.add(kit.person('alice', 90, 296, 1.35, 1, 20))
     s.text(385, 34, f"{t['true']}: 1234", bold=True)
-    for k, x in enumerate((258, 338, 418)):
+    for x in (258, 338, 418):
         s.arrow(x + 32, 48, x + 32, 92, GREY, 2)
     s.rect(200, 74, 400, 200, BRASS, INK, r=16, opacity=.45)
     s.rect(236, 98, 330, 104, '#fff', INK, r=8)
-    for x, d in zip((258, 338, 418), str(fl(1234))[:3]):
+    for x, d in zip((258, 338, 418), str(fl(1234))[:3], strict=True):
         s.rect(x, 110, 64, 80, SAND, INK, r=6)
         s.text(x + 32, 164, d, size=42, bold=True)
     s.rect(500, 128, 52, 46, SAND, INK, r=6)
@@ -132,7 +131,7 @@ def draw(lang, t, num):
         for g in gates[first:]:
             s.dot(g, y, ORANGE, 8)
         s.text(570, y + 6, t['stamps'][2 - first], at='start')
-    for g, words in zip(gates, ('a + b', '+ c', '+ d')):
+    for g, words in zip(gates, ('a + b', '+ c', '+ d'), strict=True):
         s.text(g, 296, words, italic=True, size=15)
     s.save('05', lang, next(title))
 

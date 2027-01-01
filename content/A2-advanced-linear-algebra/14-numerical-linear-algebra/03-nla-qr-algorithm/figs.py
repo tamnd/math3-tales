@@ -39,7 +39,7 @@ def draw(lang, t, num):
     s = Sheet(700, 290)
     k, r5 = 33, sqrt(5)
     R, A = ((r5, 4 / r5), (0, 3 / r5)), ((2, 1), (1, 2))
-    for cx, M, name in ((75, ((1, 0), (0, 1)), t['start']), (300, R, t['tri']), (572, A, '')):
+    for cx, M in ((75, ((1, 0), (0, 1))), (300, R), (572, A)):
         s.line(cx - 108 if cx > 75 else 18, 145, cx + 108 if cx > 75 else 132, 145, PALE, 1.5)
         s.line(cx, 42, cx, 248, PALE, 1.5)
 
@@ -98,7 +98,7 @@ def draw(lang, t, num):
     for n in range(7):
         s.text(110 + 75 * n, 326, n, GREY, size=15)
     s.text(335, 350, t['rounds'], size=15)
-    for data, c, dx in ((NONE[:7], BLUE, 0), (QUICK[:4], ORANGE, 0)):
+    for data, c, _dx in ((NONE[:7], BLUE, 0), (QUICK[:4], ORANGE, 0)):
         pts = [q(n, v) for n, v in enumerate(data)]
         s.curve(pts, c, 2)
         for z in pts:

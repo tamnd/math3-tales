@@ -131,7 +131,7 @@ def draw(lang, t, num):
     for n in range(5, 31, 5):
         s.text(p(n, 0)[0], 340, n, GREY, size=14)
     s.text(p(15, 0)[0], 362, t['lines'], size=15)
-    for n, c in zip(SIZES, CHANCE):
+    for n, c in zip(SIZES, CHANCE, strict=True):
         s.dot(*p(n, (n - 1) * log10(2)), ORANGE, 5.5)
         s.ring(*p(n, log10(c)), 5.5, colour=BLUE, width=2.5, dash='')
     s.text(p(17, 0)[0], p(0, 6.6)[1], t['bad'], at='end', bold=True)
