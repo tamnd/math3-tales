@@ -73,6 +73,8 @@ if __name__ == '__main__':
     assert [float(q[1]) for q in STRIP] == [.0005, .0055, .0105, .0155, .0195]
     assert [float(q[2]) for q in STRIP] == [.05, .55, 1.05, 1.55, 1.95]
     assert piece(1.5, '.01') == F('.0001505')
+    # the piece as a part of the whole ring
+    assert abs(.1 / (2 * pi) * (pi * 1.6 ** 2 - pi * 1.5 ** 2) - .0155) < 1e-12
     # the same area as many thin slices
     n = 400
     assert abs(sum((1.5 + .1 * (i + .5) / n) * .1 / n * .1 for i in range(n)) - .0155) < 1e-12
@@ -87,5 +89,6 @@ if __name__ == '__main__':
     rows = [[(parcel(*[q + t * (j == i) for i, q in enumerate(at)])[m] - parcel(*at)[m]) / t for j in range(3)] for m in range(2)]
     assert parcel(*at) == (6, 4) and [[round(q) for q in row] for row in rows] == [[6, 3, 2], [2, 0, 1]]
     assert parcel(F('1.01'), 2, 3) == (F('6.06'), F('4.0201'))
-    # the affine map of question 3
-    assert [1 + 2 * 3 + 5, 4 * 3 - 1] == [12, 11]
+    # the map (x + 2y + 5, 4x - 1): the matrix is exact for a large step
+    go = lambda x, y: (x + 2 * y + 5, 4 * x - 1)
+    assert [go(7, 9)[i] - go(1, 2)[i] for i in (0, 1)] == list(times(((1, 2), (4, 0)), 6, 7))

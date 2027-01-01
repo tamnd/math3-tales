@@ -21,15 +21,15 @@ TEXT = {
                 'Four squares of the same size in a row on the strip, and on the table four pieces that get larger to the outside',
                 'Six steps: a place to a place, partial derivatives, the matrix, test the gap, the derivative, the determinant']),
     'vi': dict(
-        strip='dải khăn trên quầy', desk='tấm khăn trên bàn', right='sang phải', up='lên trên', rows=['x thay đổi', 'y thay đổi'], steps=['bước sang phải', 'bước lên trên'], out='một hàng: một số đi ra', go='một cột: một bước đi vào',
+        strip='dải khăn trên quầy', desk='tấm khăn trên bàn', right='sang phải', up='lên trên', rows=['x thay đổi', 'y thay đổi'], steps=['bước sang phải', 'bước lên trên'], out='một hàng: một số ở đầu ra', go='một cột: một bước ở đầu vào',
         side='cạnh', one=['cột thứ nhất', 'cột thứ hai'], true='mảnh thật', flat='dựng từ hai cột', same='cùng giá tiền', factor=['một phần tư', 'ba phần tư', 'năm phần tư', 'bảy phần tư'],
-        road=[('Chỗ thành chỗ', 'hai số đi ra'), ('Đạo hàm riêng', 'từng bước, từng số'), ('Ma trận', 'mỗi số một hàng'), ('Thử khe hở', 'chia cho khoảng cách'), ('Đạo hàm', 'ở gần đúng chỗ này'), ('Định thức', 'diện tích gấp mấy lần')],
+        road=[('Từ chỗ sang chỗ', 'hai số ở đầu ra'), ('Đạo hàm riêng', 'từng bước, từng số'), ('Ma trận', 'mỗi số một hàng'), ('Thử khe hở', 'chia cho khoảng cách'), ('Đạo hàm', 'ở gần đúng chỗ này'), ('Định thức', 'diện tích gấp mấy lần')],
         titles=['Một dải khăn có lưới ô vuông, và cũng lưới ấy trên bàn tròn thành các đường tròn và các tia. Có một ô được tô màu ở cả hai hình',
                 'Bốn số 0,825; −0,847; 0,565 và 1,238 xếp thành ô vuông, mỗi hàng và mỗi cột có lời giải thích',
                 'Một ô vuông nhỏ trên dải khăn, và trên bàn là mảnh vành khăn méo, bên cạnh có hình chữ nhật nét đứt',
                 'Ba kính tròn với ô vuông nhỏ dần. Mảnh méo và hình chữ nhật nét đứt nhập vào nhau',
                 'Bốn ô bằng nhau xếp thành hàng trên dải khăn, và trên bàn là bốn mảnh càng ra ngoài càng lớn',
-                'Sáu bước: chỗ thành chỗ, đạo hàm riêng, ma trận, thử khe hở, đạo hàm, định thức']),
+                'Sáu bước: từ chỗ sang chỗ, đạo hàm riêng, ma trận, thử khe hở, đạo hàm, định thức']),
 }
 
 
@@ -62,7 +62,7 @@ def desk(s, x, y, u):
 def one(s, t, num):
     x, y, u, v = 90, 412, 62, 84
     strip(s, x, y, u)
-    s.rect(x + 1.5 * u, y - u, .5 * u, .5 * u, TINT, INK, 1.5)
+    s.rect(x + PLACE[0] * u, y - (PLACE[1] + .5) * u, .5 * u, .5 * u, TINT, INK, 1.5)
     s.dot(x + PLACE[0] * u, y - PLACE[1] * u, RED, 5)
     s.text(x + PLACE[0] * u - 14, y - PLACE[1] * u - 8, 'P', bold=True)
     for i in range(3):
@@ -76,13 +76,13 @@ def one(s, t, num):
     s.text(x + u, 452, t['strip'], size=15)
     a, b = 470, 212
     desk(s, a, b, v)
-    s.poly([(a + v * p, b - v * q) for p, q in piece(1.5, .5, .5)], TINT, INK, 1.5)
+    s.poly([(a + v * p, b - v * q) for p, q in piece(*PLACE, .5)], TINT, INK, 1.5)
     p = table(*PLACE)
     s.line(a, b, a + 2 * v, b, BLUE, 3)
     s.dot(a + v * p[0], b - v * p[1], RED, 5)
-    s.text(a + v * p[0] - 12, b - v * p[1] - 8, 'P', bold=True)
+    s.text(a + v * p[0] - 17, b - v * p[1] + 8, 'P', bold=True)
     for i in (1, 2):
-        s.text(a + i * v + (10 if i == 2 else 0), b + 20, num(i), size=14, bold=True)
+        s.text(a + i * v + 10, b + 20, num(i), size=14, bold=True)
     s.arrow(a + 2 * v + 14, b - 6, a + 2 * v + 10, b - 46, BLUE, 2.5)
     s.text(a + 2 * v + 26, b - 30, 'θ', italic=True)
     s.text(a, 452, t['desk'], size=15)
@@ -97,7 +97,7 @@ def two(s, t, num):
             s.text(x + (j + .5) * w, y + (i + .5) * h + 6, num(q, 3), size=18)
     s.rect(x + 4, y + h + 9, 2 * w - 8, h - 18, 'none', BLUE, 2.5, r=8)
     for side, turn in ((x - 6, 1), (x + 2 * w + 6, -1)):
-        s.curve([(side + 9 * turn, y - 5), (side, y - 5), (side, y + 2 * h + 5), (side + 9 * turn, y + 2 * h + 5)], INK, 2.5)
+        s.curve([(side + turn * (4 - 16 * cos(pi * i / 40)), y + h + (h + 7) * sin(pi * i / 40)) for i in range(-20, 21)], INK, 2.5)
     for i in (0, 1):
         s.text(x + (i + .5) * w, y - 48, t['steps'][i], size=15)
         s.arrow(x + (i + .5) * w, y - 40, x + (i + .5) * w, y - 12, ORANGE if i == 0 else GREY, 2)
@@ -162,14 +162,14 @@ def glasses(s, t, num):
 
 
 def price(s, t, num):
-    x, y, u, tone = 50, 170, 110, ['#dbe7f2', '#f6dfc6', '#f0b27a', '#dd8a45']
+    x, y, u, tone = 26, 236, 142, ['#dbe7f2', '#f6dfc6', '#f0b27a', '#dd8a45']
     for i in range(4):
         s.rect(x + i * u / 2, y - u / 2, u / 2, u / 2, tone[i], INK, 1.5)
         s.text(x + (i + .5) * u / 2, y - u / 4 + 6, str(i + 1), bold=True)
     for i in range(5):
         s.text(x + i * u / 2, y + 20, num(i / 2), GREY, size=14)
-    s.text(x + u, y + 48, t['same'], size=15)
-    a, b, v = 352, 252, 142
+    s.text(x + u, y + 46, t['same'], size=15)
+    a, b, v = 376, 236, 142
     for i in range(4):
         s.poly([(a + v * p, b - v * q) for p, q in piece(i / 2, 0, .5)], tone[i], INK, 1.5)
         p, q = table(i / 2 + (.27 if i else .36), .25)
@@ -177,7 +177,7 @@ def price(s, t, num):
         s.text(a + v * i / 2, b + 20, num(i / 2), GREY, size=14)
     s.text(a + 2 * v, b + 20, num(2), GREY, size=14)
     for i in range(4):
-        s.text(352, 50 + 24 * i, f"{i + 1}: {t['factor'][i]}", at='start', size=15)
+        s.text(376, 34 + 24 * i, f"{i + 1}: {t['factor'][i]}", at='start', size=15)
 
 
 def draw(lang, t, num):

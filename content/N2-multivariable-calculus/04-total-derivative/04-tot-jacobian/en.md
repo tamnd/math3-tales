@@ -17,15 +17,15 @@ The cloth lay without a fold. The lady looked at it, counted the squares that sh
 
 Alice laid a second strip flat on the counter, to have something to compare. On the strip each place has two numbers: $r$ says how many feet it lies to the right of the left edge, and $\theta$ says how many feet it lies above the lower end. The letter $\theta$ is a Greek one, and is read "theta".
 
-On the table the same place is found in this way. One looks from the middle to the right, turns to the left by the angle $\theta$, and goes $r$ feet outward. The angle is measured as in N1, by the way that one goes on a circle of radius $1$, so a whole turn is $2\pi$, and this is the length of the strip. So the upright threads of the strip became rings, and the level threads became rays. The place on the table again has two numbers, $x$ feet to the right of the middle and $y$ feet up on the page. By the meaning of cosine and sine they are
+On the table the same place is found in this way. One starts in the middle and looks to the right, turns against the clock by the angle $\theta$, and goes $r$ feet outward. The angle is measured by the way that one goes on a circle of radius $1$, so a whole turn is $2\pi$, and this is the length of the strip. So the upright threads of the strip became rings, and the level threads became rays. The place on the table again has two numbers, $x$ feet to the right of the middle and $y$ feet up on the page. By the meaning of cosine and sine they are
 
 $$x=r\cos\theta\qquad y=r\sin\theta$$
 
-![Figure 1. The strip on the counter and the cloth on the table. Only each fifth thread is drawn, so the large squares have a side of half a foot, and at the upper end the last row is cut through. The coloured square on the left is the coloured crooked piece on the right. P is the place with r = 1.5 and θ = 0.6.](figs/01-en.svg)
+![Figure 1. The strip on the counter and the cloth on the table. Only each fifth thread is drawn, so the large squares have a side of half a foot, and at the upper end the last row is cut through. The coloured square on the left is the coloured crooked piece on the right. P, its lower left corner, is the place with r = 1.5 and θ = 0.6.](figs/01-en.svg)
 
-Here a place goes to a place. That is new. On the mountain a place went to one number, its height, and in 4.3 one board answered the question how this number changes. Now two numbers come out.
+Here a place goes to a place, and that is new. On the mountain $x$ and $y$ went in, and one number came out, the height. Now $r$ and $\theta$ go in, and $x$ and $y$ come out.
 
-But two numbers are no reason for alarm. Each of them is a number that belongs to a place on the strip, as the height does, so each gets a board of its own.
+Two numbers are no reason for alarm. Each of them belongs to a place on the strip, as the height belongs to a place on the mountain, so each gets a board of its own.
 
 ## Four numbers at one place
 
@@ -41,7 +41,7 @@ $$J=\begin{pmatrix}0.825&-0.847\\0.565&1.238\end{pmatrix}$$
 
 ![Figure 2. How to read the four numbers at P. Down a column one reads where a step goes. Along a row one reads how one number of the table changes.](figs/02-en.svg)
 
-From A1 we know what a matrix does with a step that goes $h$ to the right and $k$ up: it takes $h$ times the first column and $k$ times the second, and adds them. This is the law of Oliver once more, for two numbers at the same time. But a law is true only where a board fits. So Alice took the ruler and compared, as at the stake. The gap is now the distance between the place where the thread lies and the place that the four numbers foretell.
+From A1, the volume on arrows and matrices, we know what a matrix does with a step that goes $h$ to the right and $k$ up: it takes $h$ times the first column and $k$ times the second, and adds them. This is the law of Oliver once more, for two numbers at the same time. But a law is true only where a board fits. So Alice took the ruler and compared, as at the stake. The gap is now the distance between the place where the thread lies and the place that the four numbers foretell.
 
 | Step on the strip | True step on the table | Step of the four numbers | Gap | Gap divided by distance |
 |---|---|---|---:|---:|
@@ -54,11 +54,11 @@ All these numbers are rounded, and the gaps were calculated with more digits tha
 
 ## The square under the glass
 
-Now one can say what happened to the little square with the side $0.1$ whose lower left corner is P. On the table its lower edge has become a straight piece of a ray, its left edge a piece of a ring, and the whole is crooked. The two columns make another figure. If one draws them as arrows at P, each a tenth as long, they are two sides of a parallelogram. Here it is even a rectangle, because rings and rays cross at right angles. On another cloth it might lean.
+Now one can say what happened to the little square with the side $0.1$ whose lower left corner is P. On the table its lower edge has become a straight piece of a ray, and its left edge a piece of a ring. This is the crooked piece, coloured in Figure 3. The two columns make a second figure, the dashed one. If one draws them as arrows at P, each a tenth as long, they are two sides of a parallelogram. On this cloth the dashed figure is a rectangle, because rings and rays cross at right angles. On another cloth it might lean.
 
 ![Figure 3. The square with side 0.1 at P. Left: on the strip, with a step to the right and a step up. Right: on the table. The coloured piece is the true one, the dashed one is made of the two columns.](figs/03-en.svg)
 
-The crooked piece and the straight one do not agree. But if one takes a smaller square and a stronger glass, they come together, just as the slope and the board did. That is what the matrix means: **close to one place, the map is nearly a matrix.**
+The crooked piece and the straight one do not agree. But if one takes a smaller square and a stronger glass, they come together, just as the slope and the board did. That is what the matrix means: **for small steps from one place, the map does nearly the same as a matrix.**
 
 ![Figure 4. Three squares at P with the sides 0.5, 0.1 and 0.02, each drawn so large that it fills its glass. The smaller the square, the less one can tell the true piece from the dashed one.](figs/04-en.svg)
 
@@ -72,8 +72,8 @@ The crooked piece and the straight one do not agree. But if one takes a smaller 
 |
 | Now I am wider at the top,
 |     My edges bend and lean.
-| But cut me small and look again:
-|     I'm straighter than I've been.
+| But cut me small, and look again:
+|     No bend is to be seen.
 :::
 
 ## The price of a square
@@ -86,7 +86,11 @@ $$\cos\theta\cdot r\cos\theta-(-r\sin\theta)\cdot\sin\theta=r\,(\cos^2\theta+\si
 
 So near P areas grow by the factor $1.5$. One can see why it must be $r$. A step to the right keeps its length. But an upright thread, which is $2\pi$ feet long, has to lie along a whole ring, and the ring at the distance $r$ has the length $2\pi r$. At $1$ foot it need not stretch. At the edge it must become twice as long, and at half a foot it shrinks to half.
 
-Alice compared this with the true areas. The crooked piece that reaches from $1.5$ to $1.6$ is a piece of a ring, so its area is $\frac12\cdot0.1\cdot(1.6^2-1.5^2)=0.0155$. On the strip it was $0.01$.
+Alice compared this with the true areas. The crooked piece reaches from $1.5$ to $1.6$. The whole ring there is a large disc without a small one, so its area is $\pi\cdot1.6^2-\pi\cdot1.5^2$. The piece takes the angle $0.1$ of the whole turn $2\pi$. So its area is
+
+$$\frac{0.1}{2\pi}\cdot(\pi\cdot1.6^2-\pi\cdot1.5^2)=\frac12\cdot0.1\cdot(1.6^2-1.5^2)=0.0155$$
+
+On the strip it was $0.01$.
 
 | Square from r to r + 0.1 | Area on the strip | Area on the table | True factor | Determinant at r |
 |---|---:|---:|---:|---:|
@@ -100,26 +104,25 @@ The true factor is always a little larger, because the square does not stay at $
 
 At the left edge the determinant is $0$. There a step up moves nothing, since the whole edge lies on one point. Whoever stands on the middle of the table cannot say on which place of the edge he stands.
 
-![Figure 5. Four squares of the same price, with the side 0.5. On the table the inner one covers a quarter of its printed area, and the outer one seven quarters of it.](figs/05-en.svg)
+![Figure 5. Four squares of the same price, with the side 0.5, and their pieces on the table in the same scale. On the table the inner one covers a quarter of its printed area, and the outer one seven quarters of it.](figs/05-en.svg)
 
 The lady got no money back. Alice had added up everything: the strip has $2\cdot2\pi=4\pi$ square feet, and the round table has $\pi\cdot2^2$, which is $4\pi$ too. What the squares of the edge had gained, those of the middle had lost.
 
 ## Matrices of other shapes
 
-Edmund liked the new kind of certificate. He filled in some more. The number of rows is the number of numbers that come out, and the number of columns is the number of numbers that go in.
+Edmund filled in some more of the new certificates.
 
 | What goes in | What comes out | The place | The matrix there |
 |---|---|---|---|
 | a place on the mountain of 4.1 | its height | the hut | one row, $(300\;\;300)$ |
 | the time $t$ of a mule | its place $(t,t^2)$ | $t=1$ | one column, $\begin{pmatrix}1\\2\end{pmatrix}$ |
-| a place $(r,\theta)$ of the strip | a place on the table | $(1.5,\ 0.6)$ | two rows, two columns |
 | the sides $x,y,z$ of a parcel | its volume $xyz$ and its postal number $x^2+z$ | $(1,2,3)$ | $\begin{pmatrix}6&3&2\\2&0&1\end{pmatrix}$ |
 
-The column of the mule is its velocity, as in Chapter 3. In the parcel the first column belongs to the first side. If this side grows from $1$ to $1.01$, the volume goes from $6$ to $6.06$, and the postal number from $4$ to $4.0201$. So the growth is $6$ and about $2$ times the $0.01$. Why the post wants the number $x^2+z$, only the post knows.
+The column of the mule is its velocity, as in Chapter 3. The first column of the parcel belongs to the side $x$. If $x$ grows from $1$ to $1.01$, the volume goes from $6$ to $6.06$, and the postal number from $4$ to $4.0201$: the growth is $6$ and about $2$ times the $0.01$.
 
-There is one map for which the certificate needs no place. If one only turns, stretches and shifts a cloth evenly, as in $(x,y)\mapsto(x+2y+5,\ 4x-1)$, then the derivatives are the same everywhere, namely $(1\;\;2)$ and $(4\;\;0)$. The matrix is the matrix of the map itself, and the shift leaves no trace in it.
+For some maps the certificate needs no place. If $x$ and $y$ are only multiplied by fixed numbers and added, as in $(x,y)\mapsto(x+2y+5,\ 4x-1)$, then the derivatives are the same everywhere, here $(1\;\;2)$ and $(4\;\;0)$. For such a map the matrix is exact, for large steps too. The shift by $5$ and $-1$ leaves no trace in it.
 
-Then Edmund reached for the plaster model of 4.2, and Alice held his sleeve. At its middle both slopes are $0$, so he could write down the matrix $(0\;\;0)$ without any trouble. But the model has a jump there, and no board fits. A Jacobian matrix is quickly written. It is the derivative only if the gap passes the test.
+Then Edmund reached for the plaster model of 4.2, and Alice held his sleeve. At its middle both slopes are $0$, so he could write down the matrix $(0\;\;0)$. But the model has a jump there, and no board fits. A Jacobian matrix is the derivative only if the gap passes the test.
 
 ## The road so far
 
@@ -133,7 +136,7 @@ Edmund printed the new forms: one line for the place, and below it a pair of lar
 >
 > $$J_{\mathbf f}(\mathbf a)=\begin{pmatrix}\frac{\partial f_1}{\partial x_1}&\cdots&\frac{\partial f_1}{\partial x_n}\\\vdots&&\vdots\\\frac{\partial f_m}{\partial x_1}&\cdots&\frac{\partial f_m}{\partial x_n}\end{pmatrix}$$
 >
-> with all derivatives taken at $\mathbf a$: one row for each number that comes out, one column for each letter that goes in.
+> with all derivatives taken at $\mathbf a$: one row for each number that comes out, one column for each variable that goes in.
 >
 > **If $\mathbf f$ is differentiable at $\mathbf a$, this matrix is its total derivative:** $D\mathbf f(\mathbf a)\mathbf h=J_{\mathbf f}(\mathbf a)\,\mathbf h$ for each step $\mathbf h$.
 >
@@ -141,7 +144,7 @@ Edmund printed the new forms: one line for the place, and below it a pair of lar
 >
 > $$J(r,\theta)=\begin{pmatrix}\cos\theta&-r\sin\theta\\\sin\theta&r\cos\theta\end{pmatrix},\qquad\det J(r,\theta)=r$$
 
-How to read the signs: $n$ is the number of letters that go in, and $m$ is the number of results. $\mathbf f$ is differentiable if the length of the gap, divided by the length of the step, goes to $0$ on all ways at once. That is the same as one fitting board for each $f_i$. Areas and volumes near $\mathbf a$ grow by about the size of the determinant without its sign. A minus sign would say that the cloth lies with its back side up. Some people use the word "Jacobian" for the matrix and some for the determinant, so one should ask.
+How to read the signs: $n$ is the number of variables that go in, and $m$ is the number of results. $\mathbf f$ is differentiable if the length of the gap, divided by the length of the step, goes to $0$ on all ways at once. That is the same as one fitting board for each $f_i$. Areas and volumes near $\mathbf a$ grow by about the size of the determinant without its sign. A minus sign would say that the cloth lies with its back side up. Some people use the word "Jacobian" for the matrix and some for the determinant, so one should ask.
 
 ## Alice's notebook
 
