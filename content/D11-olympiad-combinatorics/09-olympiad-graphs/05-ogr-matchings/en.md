@@ -10,7 +10,7 @@ The scarf was for the moustache. Magnus can carry two men under one arm, but he 
 He and Alice had promised a trick without words for the evening. This is how it goes:
 
 - Somebody draws three of the eight cards and gives them to Magnus. Alice waits outside on the pier.
-- Magnus puts one of the three face down on the table. He lays the other two next to it, face up, side by side.
+- Magnus puts one of the three face down on the table. He lays the other two next to it, face up, side by side. The open card that is nearer to the hidden one we call the *left* one.
 - Alice comes in, looks at the two open cards and names the third one.
 
 They may agree on a plan before. But nobody speaks, no card lies crooked, and the hidden card is always put on the same place. Is there a plan that never fails?
@@ -29,7 +29,7 @@ But he counted as if the hidden card were fixed before Magnus begins. Nobody has
 
 ## Hands and pairs
 
-What is a plan, if one looks at it soberly? For each hand of three cards it says what Magnus lays down: an *ordered pair*, that is two open cards, one left and one right. And two different hands must never get the same ordered pair. Otherwise Alice would see the same thing both times, and one time she would be wrong. More is not needed. If all the pairs are different, Alice could look them up in a list.
+What is a plan in the end? For each hand of three cards it says what Magnus lays down: an *ordered pair*, that is two open cards, one left and one right. And two different hands must never get the same ordered pair. Otherwise Alice would see the same thing both times, and one time she would be wrong. More is not needed. If all the pairs are different, Alice could look them up in a list.
 
 So Alice drew posts again. On the left each post is a hand, on the right each post is an ordered pair. A rope goes from a hand to a pair if this pair can be laid down from this hand. Gone are the scarf, the pier and the hearts on the cards.
 
@@ -53,11 +53,11 @@ With nine cards there are more hands than pairs, and it is over. Whoever makes t
 
 Equal sides alone do not help. If two wrestlers fit into the same belt only, it is no use that there is a second belt in the cupboard. Could it be that some group of hands must share too few pairs?
 
-Look at the ropes. Each hand has six. Each ordered pair has six as well, because the third card can be any of the six others. Now take any group of hands, for example ten of them. From these, 60 ropes go to the right. No pair can take more than six of them, so they arrive at ten different pairs or more. In the same way each group reaches at least as many pairs as it has hands. Hall's theorem in D1, Chapter 12 says that this is enough: then everybody can get a partner of his own.
+Look at the ropes. Each hand has six. Each ordered pair has six as well, because the third card can be any of the six others. Now take any group of hands, for example ten of them. From these, 60 ropes go to the right. No pair can take more than six of them, so they arrive at ten different pairs or more. In the same way each group reaches at least as many pairs as it has hands. And this is enough. Hall's theorem in D1, Chapter 12 says: if no group of hands reaches fewer pairs than it has hands, then each hand can get a partner of its own.
 
 ![Figure 3. Ten hands send out 60 ropes, and each pair takes at most 6. So at least ten pairs are reached.](figs/03-en.svg)
 
-So there is a plan. Magnus was glad, for about a minute. The theorem says that a good list with 56 lines exists. It does not say what stands on it, and somebody would have to learn it. Magnus knows eleven holds by heart, and one song.
+So there is a plan. Magnus was glad, for about a minute. The theorem says that a good list with 56 lines exists. It does not say what stands on it, and somebody would have to learn it. Magnus has learned one song in his life, and he mixes up the verses.
 
 ## A rule for behind a scarf
 
@@ -71,7 +71,7 @@ So the choice of the hidden card has to cut six places down to two. There are th
 | 1 | the middle card |
 | 2 | the largest card |
 
-Take 2, 5 and 7. The sum is 14, the remainder is 2, so he hides the 7. In the row of the six cards 1, 3, 4, 6, 7, 8 it has place 5. That is two less than its number, because two smaller cards, the 2 and the 5, are missing from the row. A middle card comes one place forward and a smallest card none. So the place is always the number of the hidden card minus the remainder.
+Take 2, 5 and 7. The sum is 14, the remainder is 2, so he hides the 7. In the row of the six cards 1, 3, 4, 6, 7, 8 it has place 5. That is two less than its number, because two smaller cards, the 2 and the 5, are missing from the row. If he hides the middle card, only one smaller card is missing, and if he hides the smallest one, none is. So the place is always the number of the hidden card minus the remainder.
 
 Now add the two open cards to the place. What you get is the sum of all three cards minus the remainder, and this can be divided by 3:
 
@@ -103,11 +103,11 @@ That is what Alice can use. She sees 5 and 2, together 7. The place plus 7 must 
 |     Goes face down out of view.
 :::
 
-In the evening Oliver drew three cards. Behind the scarf somebody was adding. Magnus laid down the 5, then the 2, and Alice came in from the pier. She said that it was the 7. But nobody could turn the card over, as Euclid had lain down on it. One does not lift a sleeping cat for a proof, so everybody waited. When the smell of the soup came, he got up, and it was the 7. After that somebody went through all 56 hands, and no two of them laid down the same pair. Oliver went to the sink without being asked.
+In the evening Oliver drew three cards. Behind the scarf somebody was adding. Magnus laid down the 5, then the 2, and Alice came in from the pier. She said that it was the 7. But nobody could turn the card over, as Euclid had lain down on it. One does not lift a sleeping cat for a proof, so everybody waited. When the smell of the soup came, he got up, and it was the 7. Oliver went through all 56 hands himself, and no two of them laid down the same pair. Then he went to the sink.
 
 ## Twelve lessons in three hours
 
-Partners can do more than tricks. For the next week four trainers and four pupils had put down their names: Magnus, the baker, the gardener and the tailor each give three lessons to three different pupils, and each pupil has three different trainers. That is twelve lessons of one hour each. Nobody can be in two lessons at once. Are three hours enough, if there is room for all?
+Partners can do more than tricks. Over the sink hung the list for the next week, with four trainers and four pupils: Magnus, the baker, the gardener and the tailor each give three lessons to three different pupils, and each pupil has three different trainers. That is twelve lessons of one hour each, and nobody can be in two lessons at once. Oliver wondered how many evenings he would stand here. Are three hours enough, if there is room for all?
 
 The trainers are the posts on the left, the pupils are the posts on the right, and each lesson is a rope. There are three ropes at each post. So, as with the cards, each trainer can get a pupil of his own. These four lessons are the first hour. Take their four ropes away, and two are left at each post. The same reason gives the second hour, and what then remains is the third one.
 
@@ -119,13 +119,13 @@ It works like this whenever each post has the same number of ropes: one matching
 
 One thinks of a matching when everybody on one side needs somebody of his own on the other side, and only some partners are possible. First count the sides. If there are too few partners, nothing helps, as with nine cards. Then count the ropes. If there are equally many at each post, it works.
 
-If the numbers of ropes are different, this count says nothing. Three pupils and three trainers can be there, and yet two of the pupils want to learn only from the tailor. Then one must look at the groups one by one. And the theorem is silent in another way too: it promises a plan and leaves the work of finding a good rule to you.
+If the numbers of ropes are different, this count says nothing. Three pupils and three trainers can be there, and yet two of the pupils want to learn only from the tailor. Then one must look at the groups one by one. And one thing the theorem does not do: it promises a plan, but it does not look for a good rule.
 
 ## The road so far
 
 ![Figure 7. From two orders to a rule with remainders.](figs/07-en.svg)
 
-On the table lay a card with a few orange hairs on it, no one knew from whom, and many black ones.
+The 7 stayed on the table, full of black hairs, and next to it lay a sheet of paper:
 
 ::: {.verse}
 **The Third Card**
@@ -170,7 +170,7 @@ A graph with two such sides is called bipartite. Hall's theorem says: everybody 
 
 1. You are Alice. On the table you see a 4 on the left and an 8 on the right. What is the hidden card?
 2. The 7 and the 8 have been lost. Does the trick still work with the cards 1 to 6?
-3. Professor Abel allows one more sign: the hidden card may lie on the left, in the middle or on the right of the open ones. For how many cards at most can there be a plan now?
+3. Professor Abel allows one more sign: the hidden card may lie on the left, in the middle or on the right of the open ones, as Alice sees them. For how many cards at most can there be a plan now?
 
 ::: {.answers}
 **Answers.** 1. Together 12, and the remainder is 0. The smaller card is on the left, so it is place 3 in the row 1, 2, 3, 5, 6, 7. The hidden card is the 3. Test: $3+4+8=15$ leaves 0, and the 3 is the smallest. 2. Yes. Each hand from these six cards is also a hand from the eight cards, and for those the rule always works. 3. Each pair can now be laid down in three ways, so there are $3\cdot n(n-1)$ of them for $\frac{n(n-1)(n-2)}6$ hands. This is enough as long as $n-2\le18$, so for at most 20 cards. And with 20 cards there is a plan, as each hand has 18 ropes and each way to lay down has 18 too.
@@ -178,6 +178,6 @@ A graph with two such sides is called bipartite. Hall's theorem says: everybody 
 
 ## History notes
 
-**Fitch and his five cards.** A famous relative of this trick uses a whole pack of 52. Five cards are drawn, four of them are shown in some order, and the helper names the fifth. Wallace Lee printed it in 1950 in his book *Math Miracles* and named William Fitch Cheney as the inventor. Cheney was born in San Francisco in 1894 and worked for banks for eight years. In 1927 he got the first doctor's degree in mathematics that the MIT ever gave. On the stage he was called Fitch the Magician. His son tells that he could write an equation with both hands at once, from both ends, and meet himself at the equals sign.
+**Fitch and his five cards.** A famous relative of this trick uses a whole pack of 52. Five cards are drawn, four of them are shown in some order, and the helper names the fifth. Wallace Lee printed it in 1950 in his book *Math Miracles* and named William Fitch Cheney as the inventor. Cheney was born in San Francisco in 1894 and worked for banks for eight years. In 1927 he got the first doctor's degree in mathematics that MIT ever gave. On the stage he was called Fitch the Magician. His son tells that he could write an equation with both hands at once, from both ends, and meet himself at the equals sign.
 
 *Source: M. Kleber, "The Best Card Trick", The Mathematical Intelligencer 24, no. 1, 2002.*
