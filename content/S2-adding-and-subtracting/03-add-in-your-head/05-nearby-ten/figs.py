@@ -59,7 +59,7 @@ def draw(lang, t, num):
         s.add(ten_basket(196 + 130 * (i % 3), 232 + 64 * (i // 3), .76, 10))
     for i in range(2):
         s.add(apple(440 + 36 * i, 302, 1.15))
-    s.add(kit.person('oliver', 606, 344, 1.35, -1), kit.person('alice', 664, 344, 1.35, -1))
+    s.add(kit.person('oliver', 590, 344, 1.3, -1), kit.person('alice', 648, 344, 1.3, -1))
     s.save('01', lang, t['first'])
 
     s = Sheet(700, 264)
