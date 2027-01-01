@@ -11,19 +11,19 @@ The floor was a dish without any cross terms. At the place $(x,y)$ its height is
 
 | Place | Reading |
 |---|---:|
-| (1, 7/5) | 2.96 |
 | (3/2, 4/5) | 2.89 |
+| (7/5, 1) | 2.96 |
 | (5/4, 6/5) | 3.0025 |
 | (17/10, 1/3) | 3.0011... |
 | (13/8, 3/5) | 3.000625 |
 
-"You see, it is getting better," said Oliver. "A few more, and we have it." Around the dish the places with fractions lie as close as you like, so somewhere among them must be a three. It seems that we need only patience.
+"You see, it is getting better," said Oliver. Around the dish the places with fractions lie as close together as you like. "So somewhere among them must be a three. We need only patience."
 
 ![Figure 1. All places whose numbers are fifths, and the line where the height is 3. Many places are near the line, and none of them is on it. The ring shows one of them ten times as large.](figs/01-en.svg)
 
 ## One arrow under both feet
 
-First a name for what Oliver reads all morning. Put one arrow $\mathbf v$ under both feet of a symmetric meter $B$. The reading $Q(\mathbf v)=B(\mathbf v,\mathbf v)$ is called a **quadratic form**. In numbers it is a sum in which each term has two letters, such as $x^2+y^2$ or the floor $x^2+4xy+y^2$ of the last tale. If the arrow is stretched by $a$, both feet are, and so
+First a name for what Oliver reads all morning. Put one arrow $\mathbf v$ under both feet of a symmetric meter $B$. The reading $Q(\mathbf v)=B(\mathbf v,\mathbf v)$ is called a **quadratic form**. In numbers it is a sum in which each term is a number times two letters, and both may be the same letter: $x^2+y^2$, or the floor $x^2+4xy+y^2$ of the last tale. If the arrow is stretched by $a$, both feet are, and so
 
 $$Q(a\mathbf v)=a^2\,Q(\mathbf v).$$
 
@@ -47,9 +47,9 @@ Now suppose that somewhere there is a place with fractions and the height $3$. W
 
 $$a^2+b^2=3c^2.$$
 
-On the right stands a number that leaves $0$. On the left each square leaves $0$ or $1$, so together they leave $0$, $1$ or $2$. The sum leaves $0$ only if both do, and then $3$ divides $a$ and $b$. But then $9$ divides $a^2+b^2$, so $9$ divides $3c^2$, so $3$ divides $c^2$, and with it $c$. All three have the factor $3$! We had cancelled every common factor. So there is no such place.
+On the right stands a number that leaves $0$. On the left each square leaves $0$ or $1$, so together they leave $0$, $1$ or $2$. The sum leaves $0$ only if both do, and then $3$ divides $a$ and $b$. But then $9$ divides $a^2+b^2$, so $9$ divides $3c^2$, so $3$ divides $c^2$, and with it $c$. All three have the factor $3$! But we had cancelled every common factor. So there is no such place. And whoever forgot to cancel could divide all three by $3$, and then again, without end. No whole number stands that, except $0$.
 
-Oliver looked at his list. All those evenings that somebody might have spent with it, and each new line a little nearer!
+Oliver looked at his list. He could have gone on with it for years, a little nearer with each line, and never arrived.
 
 ::: {.verse}
 **The Three That Never Comes**
@@ -61,11 +61,16 @@ Oliver looked at his list. All those evenings that somebody might have spent wit
 |
 | A square of tiles, in rows of three,
 | Leaves one behind, or comes out free.
-| So two come out together when
-| Both sides were threes. Divide again!
+| Two squares leave nothing only when
+| Each side divides by three. And then
+|
+| Divide them all, and start once more:
+| They all divide, just as before.
+| But cut whole numbers as you may,
+| The threes are used up one fine day.
 :::
 
-And if the customer had brought a better rule? With real numbers the nail is in the floor in a minute, at $(1,\sqrt2)$. The plate has not changed, and the floor has not. The numbers that one may use have.
+And if the customer had brought a better rule? With real numbers the nail is in the floor in a minute, at $(1,\sqrt2)$. Plate and floor are the same as before, and only the stock of numbers is larger.
 
 ## The same plate on two clocks
 
@@ -73,7 +78,7 @@ A form lives over a field, so Alice tried the plate $\begin{pmatrix}1&0\\0&1\end
 
 ![Figure 4. All heights x² + y² on the clock with five hours and on the clock with seven hours. The places with height 0 have a ring.](figs/04-en.svg)
 
-On the first clock the nail is found at once: $(2,2)$ has the height $4+4=8$, and that is $3$. But look at $(1,2)$. There the height is $1+4=5$, and that is $0$. An arrow that is not zero reads $0$ with itself, although only squares are added! It happens at eight places. On the clock with seven hours there is a three too, at $(3,1)$, but a $0$ stands only in the corner $(0,0)$.
+On the first clock the nail is found at once: $(2,2)$ has the height $4+4=8$, and that is $3$. But look at $(1,2)$. There the height is $1+4=5$, and that is $0$. An arrow that is not zero reads $0$ with itself, although only squares are added! It happens at eight places. On the clock with seven hours there is a three too, at $(3,1)$, but a $0$ stands only in the corner $(0,0)$. For a second $0$ one square must be the opposite of another. With five hours the opposite of $1$ is $4$, which is $2^2$. With seven hours it is $6$, and the squares there are only $0$, $1$, $2$ and $4$.
 
 | Numbers | Is there a height 3? | Height 0 away from (0, 0)? |
 |---|---|---|
@@ -82,7 +87,7 @@ On the first clock the nail is found at once: $(2,2)$ has the height $4+4=8$, an
 | Clock with 5 hours | (2, 2) | (1, 2) |
 | Clock with 7 hours | (3, 1) | never |
 
-In fact each number occurs on a clock with a prime number of hours. Take seven. The squares are $0$, $1$, $2$ and $4$, four of them. If the height is to be $3$, then $x^2$ must be $3-y^2$, and this also takes four values, $3$, $2$, $1$ and $6$. Four and four are eight, but the clock has only seven numbers. So the two lists share one, and there is the place. For another height or another odd prime you count in the same way. With two hours $x^2=x$, and nothing has to be counted.
+In fact each number occurs on a clock with a prime number of hours. Take seven again, with its four squares. If the height is to be $3$, then $x^2$ must be $3-y^2$, and this also takes four values, $3$, $2$, $1$ and $6$. Four and four are eight, but the clock has only seven numbers. So the two lists share one, and there is the place. For another height you count in the same way, and for another odd prime $p$ too. There $x$ and $-x$ have the same square, so there are $\frac{p+1}2$ squares, and two lists of this length are together longer than $p$. With two hours the heights $0$ and $1$ are at $(0,0)$ and $(1,0)$.
 
 ## Are these two the same meter?
 
@@ -100,7 +105,9 @@ The rods $\bigl(\frac12,\frac12\bigr)$ and $\bigl(\frac12,-\frac12\bigr)$ both r
 
 ![Figure 5. The places where x² + y² and where x² + 3y² is 3. The second line goes through a place with whole numbers, the first through none with fractions.](figs/05-en.svg)
 
-So how many kinds there are depends on the field. In the plane over the fractions there are infinitely many kinds. On a clock with an odd prime number of hours, a plate that is not degenerate has only two: its determinant is a square there or it is not. And with real numbers signs decide, which is a tale of its own.
+So how many kinds there are depends on the field. A change of rods multiplies the determinant by a square, $(\det P)^2$. Take the meters $x^2+dy^2$ for the primes $d=2,3,5,7,\dots$ over the fractions. Their determinants are $d$, and no quotient of two different primes is the square of a fraction. So there are infinitely many kinds.
+
+On a clock with an odd prime number of hours there are only two kinds of plates with two rows that are not degenerate: the determinant is a square there, or it is not. We do not prove this here. And with real numbers signs decide, which is a tale of its own.
 
 This has a use where one would not look for it. There are ways to sign a message by computer with quadratic forms over a small field. The owner of the key has forms that are easy for him, and he shows the world the same forms in other rods. Whoever does not know the rods sees only cross terms.
 
@@ -122,7 +129,7 @@ Next morning the floor $x^2+4xy+y^2$ from the other hall was covered with chalk.
 >
 > **Values:** $x^2+y^2=3$ has no solution with $x,y\in\mathbb Q$. Over each field with a prime number of elements $x^2+y^2$ takes every value.
 
-"The same values" is a good test for telling two forms apart. If the lists agree, that alone does not yet prove that the forms are equivalent. And the proof for the $3$ shows more than one missing nail: a search that comes nearer and nearer has not yet found anything.
+"The same values" is a good test for telling two forms apart. If the lists agree, that alone does not yet prove that the forms are equivalent. And the proof for the $3$ answers a question that no list of near misses can answer, however long it is.
 
 ## Alice's notebook
 
@@ -146,10 +153,10 @@ Next morning the floor $x^2+4xy+y^2$ from the other hall was covered with chalk.
 
 ## History notes
 
-**One prize for two.** In 1881 the Academy in Paris set a problem: in how many ways is a whole number a sum of five squares? Hermann Minkowski, a student from Königsberg, sent in a whole theory of quadratic forms. He was eighteen. The Academy did not know that Henry Smith had published the outline of a proof in 1867, and Smith now wrote it down in full. On 2 April 1883 the prize was shared between the old master and the student. Minkowski went on with forms in his doctoral thesis. His question was ours with the two meters in the store: how many kinds are there?
+**One prize for two.** In 1881 the Academy in Paris set a problem: in how many ways is a whole number a sum of five squares? Hermann Minkowski, a student from Königsberg, sent in a whole theory of quadratic forms. The Academy did not know that Henry Smith had published the outline of a proof in 1867, and Smith now wrote it down in full. On 2 April 1883 the Academy gave the prize to both. Smith did not live to see it, for he had died on 9 February. Minkowski was eighteen. He went on with forms in his doctoral thesis. His question was ours with the two meters in the store: how many kinds are there?
 
-*Source: J. J. O'Connor and E. F. Robertson, "Hermann Minkowski", MacTutor.*
+*Source: J. J. O'Connor and E. F. Robertson, "Hermann Minkowski" and "Henry John Stephen Smith", MacTutor.*
 
-**A question for all primes.** In October 1920 Helmut Hasse, a student in Marburg, discovered a principle for quadratic forms with fractions. Does such a form read $0$ for an arrow that is not zero? It does if and only if it does so with real numbers and also in a kind of number system for each prime $p$, which his teacher Hensel had invented. In the same way one can decide whether two forms are equivalent. The professor's rows of three are a small piece of this: the prime $3$ alone forbids the nail.
+**A question for all primes.** In October 1920 Helmut Hasse, a student in Marburg, discovered a principle for quadratic forms with fractions. Does such a form read $0$ for an arrow that is not zero? It does if and only if it does so with real numbers and also in a kind of number system for each prime $p$, which his teacher Hensel had invented. In the same way one can decide whether two forms are equivalent. The professor's rows of three are a small piece of this: looking at the prime $3$ is already enough to rule out the nail.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Helmut Hasse", MacTutor.*

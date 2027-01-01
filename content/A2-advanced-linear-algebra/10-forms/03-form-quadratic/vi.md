@@ -1,5 +1,5 @@
 ---
-title: Con số 3 không bao giờ hiện
+title: Con số 3 không bao giờ đến
 form: 2
 quote: "Tôi đang trên đường tới đây, kẹt xe một chút thôi."
 by: "Con số 3, nhắn bà thợ lát nền lần thứ chín"
@@ -11,19 +11,19 @@ Cái nền hôm nay hình lòng chảo, không có số hạng chéo nào: tại
 
 | Điểm | Số chỉ |
 |---|---:|
-| (1; 7/5) | 2,96 |
 | (3/2; 4/5) | 2,89 |
+| (7/5; 1) | 2,96 |
 | (5/4; 6/5) | 3,0025 |
 | (17/10; 1/3) | 3,0011... |
 | (13/8; 3/5) | 3,000625 |
 
-"Thấy chưa, mỗi lúc một khá hơn," Oliver nói. "Thử thêm vài điểm nữa là trúng." Khắp lòng chảo, các điểm có tọa độ phân số nằm sát nhau đến mức muốn gần bao nhiêu cũng được, vậy thế nào chẳng có một điểm cho số $3$. Xem ra chỉ cần kiên nhẫn.
+"Thấy chưa, mỗi lúc một khá hơn," Oliver nói. Khắp lòng chảo, các điểm có tọa độ phân số nằm sát nhau đến mức muốn gần bao nhiêu cũng được. "Vậy thế nào chẳng có một điểm cho số $3$. Chỉ cần kiên nhẫn thôi."
 
-![Hình 1. Mọi điểm có hai số là phần năm, và đường nối những chỗ cao 3. Nhiều điểm nằm sát đường ấy, không điểm nào nằm trên đường. Vòng tròn phóng to một điểm gấp mười lần.](figs/01-vi.svg)
+![Hình 1. Các điểm có cả hai tọa độ là bội của 1/5, và đường nối những chỗ cao 3. Nhiều điểm nằm sát đường ấy, không điểm nào nằm trên đường. Vòng tròn phóng to một điểm gấp mười lần.](figs/01-vi.svg)
 
 ## Một mũi tên dưới cả hai chân
 
-Trước hết hãy đặt tên cho thứ Oliver đọc suốt buổi sáng. Lấy một máy đo đối xứng $B$ và đặt cùng một mũi tên $\mathbf v$ dưới cả hai chân. Số chỉ $Q(\mathbf v)=B(\mathbf v,\mathbf v)$ gọi là một **dạng toàn phương**. Viết ra bằng số, đó là một tổng mà số hạng nào cũng có đúng hai chữ nhân với nhau, như $x^2+y^2$, hay như cái nền $x^2+4xy+y^2$ ở chuyện trước. Kéo mũi tên dài gấp $a$ lần thì ở cả hai chân đều gấp $a$ lần, cho nên
+Trước hết hãy đặt tên cho thứ Oliver đọc suốt buổi sáng. Lấy một máy đo đối xứng $B$ và đặt cùng một mũi tên $\mathbf v$ dưới cả hai chân. Số chỉ $Q(\mathbf v)=B(\mathbf v,\mathbf v)$ gọi là một **dạng toàn phương**. Viết ra bằng số, đó là một tổng mà số hạng nào cũng là một con số nhân với hai chữ, hai chữ ấy có thể trùng nhau: $x^2+y^2$, hay như cái nền $x^2+4xy+y^2$ ở chuyện trước. Kéo mũi tên dài gấp $a$ lần thì ở cả hai chân đều gấp $a$ lần, cho nên
 
 $$Q(a\mathbf v)=a^2\,Q(\mathbf v).$$
 
@@ -33,7 +33,7 @@ $$B(\mathbf u,\mathbf v)=\tfrac12\bigl(Q(\mathbf u+\mathbf v)-Q(\mathbf u)-Q(\ma
 
 ![Hình 2. Ba lần đọc trên cái nền x² + 4xy + y². Từ 1, 1 và 6 tính ra được số chỉ của cả cặp.](figs/02-vi.svg)
 
-Trên cái nền ở chuyện trước, hai cây thước cho $1$ và $1$, tổng của chúng cho $6$. Vậy hai cây thước cho $\frac12(6-1-1)=2$ với nhau, và đó là con số nằm ngoài đường chéo chính. Số hạng chéo là $4xy$. Số $4$ ấy chia đều cho hai chỗ trên tấm biển, mỗi chỗ một nửa. Với $x^2+6xy+5y^2$, tấm biển là $\begin{pmatrix}1&3\\3&5\end{pmatrix}$. Còn trên chiếc đồng hồ có hai giờ thì chẳng ai chia đôi được, nên ở đó $xy$ không có tấm biển đối xứng nào cả.
+Trên cái nền ở chuyện trước, hai cây thước đo với chính mình được $1$ và $1$, tổng của chúng được $6$. Vậy hai cây đo với nhau được $\frac12(6-1-1)=2$, và đó là con số nằm ngoài đường chéo chính. Số hạng chéo là $4xy$. Số $4$ ấy chia đều cho hai chỗ trên tấm biển, mỗi chỗ một nửa. Với $x^2+6xy+5y^2$, tấm biển là $\begin{pmatrix}1&3\\3&5\end{pmatrix}$. Còn trên chiếc đồng hồ có hai giờ thì chẳng ai chia đôi được, nên ở đó $xy$ không có tấm biển đối xứng nào cả.
 
 ## Giáo sư đếm phần thừa
 
@@ -47,9 +47,9 @@ Bây giờ cứ cho là ở đâu đó có một điểm với tọa độ phân
 
 $$a^2+b^2=3c^2.$$
 
-Vế phải chia cho $3$ thì dư $0$. Ở vế trái, mỗi bình phương dư $0$ hoặc $1$, nên cả hai cộng lại dư $0$, $1$ hoặc $2$. Tổng chỉ dư $0$ khi cả hai cùng dư $0$, tức là $a$ và $b$ đều chia hết cho $3$. Nhưng thế thì $a^2+b^2$ chia hết cho $9$, nên $3c^2$ chia hết cho $9$, nên $c^2$ chia hết cho $3$, và $c$ cũng vậy. Cả ba số đều chia hết cho $3$! Mà ước chung thì ta đã rút gọn hết rồi. Vậy không có điểm nào như thế.
+Vế phải chia cho $3$ thì dư $0$. Ở vế trái, mỗi bình phương dư $0$ hoặc $1$, nên cả hai cộng lại dư $0$, $1$ hoặc $2$. Tổng chỉ dư $0$ khi cả hai cùng dư $0$, tức là $a$ và $b$ đều chia hết cho $3$. Nhưng thế thì $a^2+b^2$ chia hết cho $9$, nên $3c^2$ chia hết cho $9$, nên $c^2$ chia hết cho $3$, và $c$ cũng vậy. Cả ba số đều chia hết cho $3$! Mà ước chung thì ta đã rút gọn hết rồi. Vậy không có điểm nào như thế. Ai quên rút gọn thì cứ việc chia cả ba số cho $3$, rồi chia nữa, chia không bao giờ hết. Ngoài số $0$ ra, chẳng số nguyên nào chịu nổi như vậy.
 
-Oliver nhìn lại bản danh sách. Biết đâu đã có người ngồi với nó hết tối này sang tối khác, mà dòng nào viết thêm cũng gần hơn một chút!
+Oliver nhìn lại bản danh sách. Cậu có thể viết tiếp nhiều năm, dòng sau gần hơn dòng trước một chút, mà không bao giờ tới nơi.
 
 ::: {.verse}
 **Con số 3 vắng nhà**
@@ -61,24 +61,24 @@ Oliver nhìn lại bản danh sách. Biết đâu đã có người ngồi với
 |
 | Gạch vuông xếp hàng ba,
 | Dư một, hoặc dư không.
-| Hai hình cộng vừa khít
-| Thì hai cạnh chia xong.
+| Tổng chia ba vừa khít,
+| Cạnh nào chia cũng xong.
 |
-| Chia xong lại chia nữa,
-| Chia mãi đến khi nào?
+| Chia rồi, chia tiếp được,
+| Nhưng chia đến khi nào?
 | Số nguyên đâu chia mãi,
 | Số ba biết làm sao!
 :::
 
-Nếu khách mang đến một cây thước tốt hơn thì sao? Dùng số thực thì chỉ một phút là đóng xong đinh, ở điểm $(1;\ \sqrt2)$. Tấm biển vẫn thế, cái nền vẫn thế. Cái đã đổi là những con số mà ta được phép dùng.
+Nếu khách mang đến một cây thước tốt hơn thì sao? Dùng số thực thì chỉ một phút là đóng xong đinh, ở điểm $(1;\ \sqrt2)$. Tấm biển và cái nền vẫn như cũ, chỉ có kho số ta được phép dùng là rộng thêm.
 
 ## Vẫn tấm biển ấy trên hai chiếc đồng hồ
 
-Mỗi dạng sống trên một trường, nên Alice mang tấm biển $\begin{pmatrix}1&0\\0&1\end{pmatrix}$ sang thử trên các đồng hồ. Đồng hồ có năm giờ chỉ có $25$ điểm, viết hết mọi độ cao ra cũng được. Đồng hồ có bảy giờ thì có $49$ điểm.
+Dạng nào cũng gắn với một trường, nên Alice mang tấm biển $\begin{pmatrix}1&0\\0&1\end{pmatrix}$ sang thử trên các đồng hồ. Đồng hồ có năm giờ chỉ có $25$ điểm, viết hết mọi độ cao ra cũng được. Đồng hồ có bảy giờ thì có $49$ điểm.
 
 ![Hình 4. Mọi độ cao x² + y² trên đồng hồ có năm giờ và trên đồng hồ có bảy giờ. Những chỗ cao 0 được khoanh tròn.](figs/04-vi.svg)
 
-Ở chiếc thứ nhất thì tìm ra chỗ đóng đinh ngay: điểm $(2;\ 2)$ cao $4+4=8$, mà $8$ ở đây là $3$. Nhưng hãy nhìn điểm $(1;\ 2)$. Độ cao ở đó là $1+4=5$, tức là $0$. Một mũi tên khác vector 0 mà cho $0$ với chính nó, trong khi ta chỉ toàn cộng các bình phương! Có tám điểm như vậy. Đồng hồ có bảy giờ cũng có số $3$, ở điểm $(3;\ 1)$, nhưng số $0$ thì chỉ có ở góc $(0;\ 0)$.
+Ở chiếc thứ nhất thì tìm ra chỗ đóng đinh ngay: điểm $(2;\ 2)$ cao $4+4=8$, mà $8$ ở đây là $3$. Nhưng hãy nhìn điểm $(1;\ 2)$. Độ cao ở đó là $1+4=5$, tức là $0$. Một mũi tên khác vector 0 mà đo với chính nó lại được $0$, trong khi ta chỉ toàn cộng các bình phương! Có tám điểm như vậy. Đồng hồ có bảy giờ cũng có số $3$, ở điểm $(3;\ 1)$, nhưng số $0$ thì chỉ có ở góc $(0;\ 0)$. Muốn có thêm số $0$ thì phải có một bình phương là số đối của một bình phương khác. Trên đồng hồ năm giờ, số đối của $1$ là $4$, tức là $2^2$. Trên đồng hồ bảy giờ, số đối của $1$ là $6$, mà các bình phương ở đó chỉ có $0$, $1$, $2$ và $4$.
 
 | Các số được dùng | Có chỗ nào cao 3 không? | Ngoài (0; 0) có chỗ nào cao 0 không? |
 |---|---|---|
@@ -87,27 +87,29 @@ Mỗi dạng sống trên một trường, nên Alice mang tấm biển $\begin{
 | Đồng hồ 5 giờ | (2; 2) | (1; 2) |
 | Đồng hồ 7 giờ | (3; 1) | không bao giờ |
 
-Thật ra, trên đồng hồ có số giờ nguyên tố thì số nào cũng xuất hiện. Lấy đồng hồ bảy giờ chẳng hạn. Các bình phương ở đó là $0$, $1$, $2$ và $4$, tất cả có bốn số. Muốn cao $3$ thì $x^2$ phải bằng $3-y^2$, mà $3-y^2$ cũng nhận bốn giá trị: $3$, $2$, $1$ và $6$. Bốn với bốn là tám, trong khi đồng hồ chỉ có bảy số. Vậy hai danh sách phải có số chung, và chỗ cần tìm ở đó. Với độ cao khác hay số nguyên tố lẻ khác, cách đếm vẫn như vậy. Với hai giờ thì $x^2=x$, khỏi phải đếm.
+Thật ra, trên đồng hồ có số giờ nguyên tố thì số nào cũng xuất hiện. Lại lấy đồng hồ bảy giờ với bốn bình phương của nó. Muốn cao $3$ thì $x^2$ phải bằng $3-y^2$, mà $3-y^2$ cũng nhận bốn giá trị: $3$, $2$, $1$ và $6$. Bốn với bốn là tám, trong khi đồng hồ chỉ có bảy số. Vậy hai danh sách phải có số chung, và chỗ cần tìm ở đó. Với độ cao khác, cách đếm vẫn như vậy, và với số nguyên tố lẻ $p$ khác cũng thế. Ở đó $x$ và $-x$ có cùng bình phương, nên có $\frac{p+1}2$ bình phương, và hai danh sách dài chừng ấy cộng lại thì dài hơn $p$. Còn với hai giờ, độ cao $0$ và $1$ có ngay ở $(0;\ 0)$ và $(1;\ 0)$.
 
-## Hai cái này có phải là một máy đo không?
+## Hai máy, hay vẫn chỉ là một?
 
 Trong kho còn máy đo thứ hai, đọc ra $x^2+3y^2$. Đó là một máy khác hẳn, hay vẫn là máy thứ nhất ghi theo đôi thước khác? Nếu đổi thước mà biến được dạng toàn phương này thành dạng kia thì hai dạng gọi là **tương đương**. Nói bằng tấm biển, đó chính là $P^{\mathsf T}AP$ ở chuyện đầu.
 
-Với số thực thì đúng là một. Rút ngắn cây thước thứ hai thành $\bigl(0;\ \frac1{\sqrt3}\bigr)$, nó cho $1$, và tấm biển trở thành $\begin{pmatrix}1&0\\0&1\end{pmatrix}$.
+Với số thực thì đúng là một. Rút ngắn cây thước thứ hai thành $\bigl(0;\ \frac1{\sqrt3}\bigr)$ thì nó chỉ $1$, và tấm biển trở thành $\begin{pmatrix}1&0\\0&1\end{pmatrix}$.
 
-Với phân số thì không được làm thế, nhưng biết đâu có đôi thước nào khôn hơn? Đến đây cái đinh giúp ta. Hai dạng tương đương thì có cùng danh sách các số chỉ, vì chúng là một máy đo, chỉ có các mũi tên được ghi bằng những con số khác. Máy $x^2+3y^2$ chỉ $3$ ở $(0;\ 1)$. Máy $x^2+y^2$ thì không bao giờ. Vậy không đôi thước phân số nào biến được cái này thành cái kia, và chẳng ai phải mất công đi thử.
+Với phân số thì không được làm thế, nhưng biết đâu có đôi thước nào khéo hơn? Đến đây cái đinh giúp ta. Hai dạng tương đương thì có cùng danh sách các số chỉ, vì chúng là một máy đo, chỉ có các mũi tên được ghi bằng những con số khác. Máy $x^2+3y^2$ chỉ $3$ ở $(0;\ 1)$. Máy $x^2+y^2$ thì không bao giờ. Vậy không đôi thước phân số nào biến được cái này thành cái kia, và chẳng ai phải mất công đi thử.
 
-Nhưng cũng đừng vội kết luận. Dạng $2x^2+2y^2$ cho $2$ ở cả hai cây thước, trông cũng khác hẳn máy thứ nhất. Vậy mà
+Nhưng cũng đừng vội kết luận. Dạng $2x^2+2y^2$ chỉ $2$ ở cả hai cây thước, trông cũng khác hẳn máy thứ nhất. Vậy mà
 
 $$2x^2+2y^2=(x+y)^2+(x-y)^2.$$
 
-Hai cây thước $\bigl(\frac12;\ \frac12\bigr)$ và $\bigl(\frac12;\ -\frac12\bigr)$ đều cho $1$ ở đây, còn với nhau thì cho $0$. Vẫn là máy thứ nhất, mà chỉ cần phân số.
+Hai cây thước $\bigl(\frac12;\ \frac12\bigr)$ và $\bigl(\frac12;\ -\frac12\bigr)$ đo với chính mình ở đây đều được $1$, đo với nhau được $0$. Vẫn là máy thứ nhất, mà chỉ cần phân số.
 
 ![Hình 5. Những điểm mà x² + y² bằng 3 và những điểm mà x² + 3y² bằng 3. Đường thứ hai đi qua một điểm có tọa độ nguyên, đường thứ nhất không đi qua điểm nào có tọa độ phân số.](figs/05-vi.svg)
 
-Vậy có bao nhiêu loại dạng là tùy trường. Trong mặt phẳng với các phân số, có vô hạn loại. Trên đồng hồ có số giờ là số nguyên tố lẻ, những tấm biển không suy biến chỉ chia làm hai loại: định thức là một bình phương ở đó, hoặc không phải. Còn với số thực thì các dấu quyết định, và chuyện ấy phải kể riêng.
+Vậy có bao nhiêu loại dạng là tùy trường. Đổi thước thì định thức được nhân với một bình phương, $(\det P)^2$. Hãy lấy các máy $x^2+dy^2$ trên các phân số, với $d$ là số nguyên tố: $2;\ 3;\ 5;\ 7;\ \dots$ Định thức của chúng là $d$, mà thương của hai số nguyên tố khác nhau không bao giờ là bình phương của một phân số. Vậy có vô hạn loại.
 
-Có một chỗ dùng đến điều này mà ít ai ngờ tới. Người ta có thể ký tên vào một bức thư điện tử bằng những dạng toàn phương trên một trường nhỏ. Chủ nhân chữ ký giữ những dạng rất dễ tính, rồi đưa cho cả thế giới xem vẫn những dạng ấy ghi theo đôi thước khác. Ai không biết đôi thước thì chỉ thấy toàn số hạng chéo.
+Trên đồng hồ có số giờ là số nguyên tố lẻ, những tấm biển hai hàng không suy biến chỉ chia làm hai loại: định thức là một bình phương ở đó, hoặc không phải. Điều này ta không chứng minh ở đây. Còn với số thực thì các dấu quyết định, và chuyện ấy phải kể riêng.
+
+Có một chỗ dùng đến điều này mà ít ai ngờ tới. Người ta có thể ký tên vào một bức thư điện tử bằng những dạng toàn phương trên một trường nhỏ. Chủ nhân chữ ký giữ những dạng dễ giải, rồi đưa cho cả thế giới xem vẫn những dạng ấy ghi theo đôi thước khác. Ai không biết đôi thước thì chỉ thấy toàn số hạng chéo.
 
 ## Con đường đã đi
 
@@ -127,7 +129,7 @@ Sáng hôm sau, cái nền $x^2+4xy+y^2$ ở sảnh bên kín đặc vết phấ
 >
 > **Các giá trị:** $x^2+y^2=3$ không có nghiệm $x,y\in\mathbb Q$. Trên mỗi trường có số phần tử là số nguyên tố, $x^2+y^2$ nhận mọi giá trị.
 
-"Cùng những giá trị" là phép thử tốt để thấy hai dạng khác nhau. Còn khi hai danh sách khớp nhau thì chừng ấy chưa đủ để nói hai dạng tương đương. Phép chứng minh về số $3$ cho ta nhiều hơn chuyện một cái đinh: tìm mỗi lúc một gần hơn vẫn chưa phải là tìm thấy.
+"Cùng những giá trị" là phép thử tốt để thấy hai dạng khác nhau. Còn khi hai danh sách khớp nhau thì chừng ấy chưa đủ để nói hai dạng tương đương. Còn phép chứng minh về số $3$ thì trả lời được một câu hỏi mà danh sách những lần suýt trúng, dài đến đâu, cũng không trả lời được.
 
 ## Sổ tay của Alice
 
@@ -151,10 +153,10 @@ Sáng hôm sau, cái nền $x^2+4xy+y^2$ ở sảnh bên kín đặc vết phấ
 
 ## Ghi chú lịch sử
 
-**Một giải thưởng chia đôi.** Năm 1881, Viện Hàn lâm ở Paris ra đề: một số nguyên viết thành tổng của năm bình phương được bao nhiêu cách? Hermann Minkowski, sinh viên từ Königsberg, gửi đến cả một lý thuyết về dạng toàn phương. Năm ấy ông mười tám tuổi. Viện Hàn lâm không biết rằng từ năm 1867 Henry Smith đã in phần phác thảo của một lời chứng minh, và bây giờ Smith viết lại cho đầy đủ. Ngày 2 tháng 4 năm 1883, giải thưởng được chia cho bậc thầy già và chàng sinh viên. Trong luận án tiến sĩ, Minkowski vẫn viết về các dạng. Câu hỏi của ông cũng là câu hỏi của ta trước hai chiếc máy đo trong kho: có tất cả bao nhiêu loại?
+**Một giải thưởng chia đôi.** Năm 1881, Viện Hàn lâm ở Paris ra đề: một số nguyên viết thành tổng của năm bình phương được bao nhiêu cách? Hermann Minkowski, sinh viên từ Königsberg, gửi đến cả một lý thuyết về dạng toàn phương. Viện Hàn lâm không biết rằng từ năm 1867 Henry Smith đã in phần phác thảo của một lời chứng minh, và bây giờ Smith viết lại cho đầy đủ. Ngày 2 tháng 4 năm 1883, Viện Hàn lâm trao giải cho cả hai. Smith không kịp biết tin: ông đã mất ngày 9 tháng 2. Minkowski khi ấy mười tám tuổi. Trong luận án tiến sĩ, ông vẫn viết về các dạng. Câu hỏi của ông cũng là câu hỏi của ta trước hai chiếc máy đo trong kho: có tất cả bao nhiêu loại?
 
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Minkowski", MacTutor.*
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Hermann Minkowski" và "Henry John Stephen Smith", MacTutor.*
 
-**Hỏi từng số nguyên tố.** Tháng 10 năm 1920, Helmut Hasse, khi ấy là sinh viên ở Marburg, tìm ra một nguyên lý cho các dạng toàn phương với phân số. Có mũi tên nào khác vector 0 mà dạng cho số $0$ không? Có, khi và chỉ khi điều ấy xảy ra với số thực, và xảy ra cả trong một loại hệ thống số riêng cho từng số nguyên tố $p$ mà thầy ông là Hensel đã nghĩ ra. Muốn biết hai dạng có tương đương không, người ta cũng hỏi như thế. Những hàng ba viên gạch của giáo sư là một mẩu nhỏ của nguyên lý này: chỉ riêng số nguyên tố $3$ đã đủ cấm cái đinh.
+**Hỏi từng số nguyên tố.** Tháng 10 năm 1920, Helmut Hasse, khi ấy là sinh viên ở Marburg, tìm ra một nguyên lý cho các dạng toàn phương với phân số. Có mũi tên nào khác vector 0 mà dạng cho số $0$ không? Có, khi và chỉ khi điều ấy xảy ra với số thực, và xảy ra cả trong một loại hệ thống số riêng cho từng số nguyên tố $p$ mà thầy ông là Hensel đã nghĩ ra. Muốn biết hai dạng có tương đương không, người ta cũng hỏi như thế. Những hàng ba viên gạch của giáo sư là một mẩu nhỏ của nguyên lý này: chỉ xét số nguyên tố $3$ cũng đã đủ để loại cái đinh.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Helmut Hasse", MacTutor.*

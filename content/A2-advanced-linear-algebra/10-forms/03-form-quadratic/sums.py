@@ -4,7 +4,7 @@ from fractions import Fraction as F
 from itertools import product
 from math import gcd
 
-TRIES = [(F(1), F(7, 5)), (F(3, 2), F(4, 5)), (F(5, 4), F(6, 5)), (F(17, 10), F(1, 3)), (F(13, 8), F(3, 5))]
+TRIES = [(F(3, 2), F(4, 5)), (F(7, 5), F(1)), (F(5, 4), F(6, 5)), (F(17, 10), F(1, 3)), (F(13, 8), F(3, 5))]
 
 
 def q(x, y):
@@ -27,8 +27,10 @@ def polar(a, b, c, u, v):
 
 
 if __name__ == '__main__':
-    assert [q(x, y) for x, y in TRIES] == [F(296, 100), F(289, 100), F(30025, 10000), F(2701, 900), F(3000625, 1000000)]
+    assert [q(x, y) for x, y in TRIES] == [F(289, 100), F(296, 100), F(30025, 10000), F(2701, 900), F(3000625, 1000000)]
     assert all(q(x, y) != 3 for x, y in TRIES)
+    off = [abs(q(x, y) - 3) for x, y in TRIES]
+    assert off == sorted(off, reverse=True)
     # no fraction gives 3: a search and the remainders
     assert not any(a * a + b * b == 3 * c * c for c in range(1, 60) for a in range(2 * c) for b in range(2 * c))
     assert {n * n % 3 for n in range(30)} == {0, 1}

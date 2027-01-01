@@ -107,7 +107,11 @@ def clocks(t, num):
 
 def curves(t, num):
     s = Sheet(700, 330)
-    p = s.plane(270, 165, 72, (-3, 3), (-2, 2), num=num)
+    p = s.plane(270, 155, 70, (-3, 3), (-2, 2), numbers=False)
+    for k in range(-3, 4):
+        s.text(p(k, 0)[0], p(0, -2)[1] + 22, num(k), size=14)
+    for k in range(-2, 3):
+        s.text(p(-3, 0)[0] - 10, p(0, k)[1] + 5, num(k), at='end', size=14)
     r = sqrt(3)
     ring = [k * pi / 60 for k in range(121)]
     s.curve([p(r * cos(a), r * sin(a)) for a in ring], ORANGE, 3)
