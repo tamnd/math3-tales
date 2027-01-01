@@ -50,7 +50,7 @@ That is twenty ticks and twenty looks at the chart. Even Oliver, with one look i
 | We do not ask him for his art.
 | A finger follows, way by way,
 | And comes back home to where we start.
-
+|
 | But what if no one brings a list?
 | Then who of us can tell from here
 | If none exists, or one was missed
@@ -136,7 +136,7 @@ At four the pilot put the list on the seat, laid a stone on it and rowed off. Fr
 | A floor, and no one gets below.
 | For round trips nobody has found
 | A quick way, or such solid ground.
-
+|
 | The lamp is lit. The boat is back
 | Before the harbour roofs are black.
 | This chart is done. And is there one

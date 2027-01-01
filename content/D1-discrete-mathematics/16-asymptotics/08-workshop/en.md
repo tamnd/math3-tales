@@ -120,12 +120,12 @@ The first ones are easy. For the last two take a chair and some tea.
 | A slow clerk with a better way
 | Will pass the quick one, row by row,
 | If only there is work all day.
-
+|
 | Cut it in halves, and merge the two.
 | Settle the nearest, then the next.
 | For some tasks that is all you do,
 | And some leave all the world perplexed.
-
+|
 | A list of islands, short and plain,
 | Is checked before your tea is cold.
 | Is there a quick way to obtain

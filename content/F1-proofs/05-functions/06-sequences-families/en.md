@@ -32,7 +32,7 @@ For a sequence one writes the number small and low: $a_n$ instead of $a(n)$. One
 | so on and on he went,
 | past church and market to the bridge,
 | for that was what it meant.
-
+|
 | And he would still be out there now
 | through Monday's rain and hail,
 | had Alice not come down to set
@@ -106,7 +106,7 @@ The secret number of a bank card is such a list: four places with ten digits, so
 | and you have got a heap.
 | It tells you what there is, no more.
 | Its order will not keep.
-
+|
 | A row knows what comes first and next
 | and what is at each place.
 | Two rows are equal only if
