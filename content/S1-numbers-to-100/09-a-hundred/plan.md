@@ -16,21 +16,21 @@ Pictures: 1 the ferry and the book (what does it wait for?), 2 the cupboard (whe
 
 ## 3. Gloves on the Line (`03-skip-count`)
 
-First seen: six gloves, and each finger has its own peg. The pegs are borrowed and must go home tonight. Question: how many pegs? Alice touches the five pegs of the red glove. Sentence: *One glove, five more.* / *Thêm một chiếc găng, thêm năm cái kẹp.* Numbers: 6 gloves, 5, 10 to 30, in pairs 10, 20, 30. Shoes in twos: 2, 4, 6, 8. Mistake: Oliver counts gloves and says that there are six pegs.
+First seen: six gloves, and each finger has its own peg. The pegs are borrowed and must go home tonight. Question: how many pegs? Alice touches the five pegs of the red glove. Sentence: *One glove, five more.* / *Thêm một chiếc găng, thêm năm cái kẹp.* Numbers: 6 gloves, 5, 10 to 30, in pairs 10, 20, 30. Shoes in twos: 2, 4, 6, 8. Mistake: Oliver counts gloves and says that there are six pegs. The pairs: Flora turns three of the gloves round, so that thumb looks at thumb.
 
-Pictures: 1 the line (how many pegs hold one glove?), 2 Oliver's count (what has he counted?), 3 the red glove large (how many pegs hold it?), 4 the numbers under the gloves (which come next?), 5 the pairs (how many for one pair?), 6 the shoes (which step?), 7 the scarf, 8 hands on the table.
+Pictures: 1 the line (how many pegs hold one glove?), 2 Oliver's count (what has he counted?), 3 the red glove large (how many pegs hold it?), 4 the numbers under the gloves (which come next?), 5 the pairs (how many for one pair?), 6 the shoes (which step?), 7 the scarf over Flora's arm in the evening, 8 hands on the table with the fingers spread.
 
 ## 4. Drip, Drip, Drip (`04-add-ten-chart`)
 
-First seen: a full box 26. Question: which box gets wet next? The hand counts ten boxes from 26 to 36 along the row, and the drop needs one fall. Sentence: *One floor down, ten more.* / *Xuống một tầng, thêm mười.* Numbers: 26, 36, 46, 56, and up to 16. Mistake: Oliver runs to 27, where a dry sponge lies.
+First seen: a full box 26. Question: which box gets wet next? The hand counts ten boxes from 26 to 36 along the row, and the drop needs one fall. Sentence: *One floor down, ten more.* / *Xuống một tầng, thêm mười.* Numbers: 26, 36, 46, 56, then down to 96, and up to 16. The last row is 91 to 100, and the bucket of the professor stands in box 96. Mistake: Oliver runs to 27, where a dry sponge lies.
 
-Pictures: 1 the boxes round 26 (where does the drop fall?), 2 Oliver at 27 (is it wet?), 3 two rows with ten steps (how many boxes?), 4 the column (which boxes come next?), 5 the cat one floor up (which number does he hide?), 6 the professor and his bucket (what does he get?), 7 the chart with a paper drop, 8 the letters of Braille.
+Pictures: 1 the boxes round 26 (where does the drop fall?), 2 Oliver at 27 (is it wet?), 3 two rows with ten steps (how many boxes?), 4 the column (which boxes come next?), 5 the cat one floor up (which number does he hide? No other picture shows it), 6 the last row with the bucket, and the professor beside it (what does he hope for?), 7 the chart with a paper drop, 8 the letters of Braille.
 
 ## 5. Oliver Says a Thousand (`05-estimate-a-lot`)
 
-First seen: a sack that gets lighter. Question: how many shells, without a count? A ring of rope goes round ten, and the eye lays it five times. Sentence: *This is ten. How many tens?* / *Đây là mười. Có mấy lần mười?* Numbers: about 50, and the count says 47. Mistake: "a thousand" is a word for many, and a guess must be exact.
+First seen: a sack that gets lighter. Question: how many shells, without a count? A loop of red string goes round ten (the ring in tale 1 holds a hundred, so this one looks different), and the eye lays it twice more. The shells in the gaps fill nearly two more loops. Sentence: *This is ten. How many tens?* / *Đây là một chục. Có mấy chục?* Numbers: about 50, and the count says 47. Mistake: "a thousand" is a word for many, and a guess must be exact.
 
-Pictures: 1 the sack (why is it lighter?), 2 the floor (say a number), 3 the ring (how many tens?), 4 the heaps (how many tens, how many loose?), 5 the stars (how many in the ring?), 6 pasta on a tray.
+Pictures: 1 the sack (why is it lighter?), 2 the floor (say a number), 3 the loop (where does it fit next?), 4 two more loops that only the eyes lay (how many for the gaps?), 5 the heaps (how many tens, how many loose?), 6 the stars (how many in the loop?), 7 pasta on a tray, 8 the same tray with the loop.
 
 ## 6. One Hundred Doors (`06-workshop`)
 
