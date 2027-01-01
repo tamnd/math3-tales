@@ -214,11 +214,11 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 13.1 | Chance from a Rule | May rủi làm bằng quy tắc | A little machine in the hall multiplies, adds and takes the remainder. Nothing in it is chance, and it looks like chance. A bad one draws stripes |
+| 13.1 | Chance from a Rule | May rủi từ một quy tắc | A little machine in the hall multiplies, adds and takes the remainder. Nothing in it is chance, and it looks like chance. A bad one draws stripes |
 | 13.2 | Read the Curve Backwards | Đọc ngược đường cong | From one fair number between 0 and 1 they get a waiting time for the tea: they go to this height on the curve and look down |
-| 13.3 | One Throw for Five Places | Một lần ném cho năm chốn | A paper tiger needs its next place, with weights that are not alike, from a single throw. Five sticks of one length, and on each at most two colours |
+| 13.3 | One Throw for Five Places | Một lần gieo cho năm chốn | A paper tiger needs its next place, with weights that are not alike, from a single throw. Five sticks of one length, and on each at most two colours |
 | 13.4 | Throw Away What Does Not Fit | Bỏ đi những gì không khít | They want points under a crooked curve. They throw into a box around it and keep what lies below |
-| 13.5 | Two Hills from One Turn | Một vòng xoay hai ngọn đồi | From an angle and a distance come two errors of the tea cups at once, and nobody has added up the hill |
+| 13.5 | Two Hills from One Turn | Một vòng xoay ra hai ngọn đồi | From an angle and a distance come two errors of the tea cups at once, and nobody has added up the hill |
 | 13.6 | How Wrong Is the Mean? | Trung bình sai bao nhiêu? | The paper tiger has walked ten thousand times. They say how often it met the bowl of milk, give or take, and they make the "give or take" smaller without more nights |
 | 13.7 | Only the Ratios | Chỉ cần biết tỉ lệ | They know for each room of the hotel how much more it weighs than its neighbour, and not the sum of all. A walk that sometimes stays where it is finds the law |
 | 13.8 | Too Tidy for Chance | Ngăn nắp quá thì không phải may rủi | Two pages with the throws of a coin, one real and one made up by a guest. They measure how far each is from the law, and the tidy one is the false one |
@@ -258,7 +258,7 @@ One thing has one name in the whole volume. The words for numbers, sets and peop
 | generating function, moment generating function | hàm sinh xác suất, hàm sinh mômen |
 | branching process | quá trình phân nhánh |
 | convergence in probability, almost sure convergence, convergence in distribution | hội tụ theo xác suất, hội tụ hầu chắc chắn, hội tụ theo phân phối |
-| weak and strong law of large numbers | luật yếu và luật mạnh của số lớn |
+| weak and strong law of large numbers | luật yếu số lớn và luật mạnh số lớn |
 | central limit theorem | định lý giới hạn trung tâm |
 | Markov chain, state, transition matrix | xích Markov, trạng thái, ma trận chuyển |
 | class, period, recurrent, transient | lớp, chu kỳ, hồi quy, không hồi quy |
