@@ -34,13 +34,13 @@ How does one write that down? For this we need two eaters of the plainest kind. 
 
 ![Figure 1. The cat's step on the map and the bill for it. One eater reads the 3, the other reads the 1.](figs/01-en.svg)
 
-At another place sits another eater. At $(x,y)$ the wind blows with the strength $y^2$ to the east and with $x$ to the north, and the eater there says how much the wind helps along the step. So all of them together are written in one line:
+At another place sits another eater. At $(x,y)$ the wind blows with the strength $y^2$ to the east and with $x$ to the north, and the eater there says how much the wind helps along the step. So Alice had the answer to her question: with the strength 4 the wind had helped the cat for 3 kilometres to the east, and with the strength 1 for 1 kilometre to the north, together 13. All the eaters are written in one line:
 
 $$\omega=y^2\,dx+x\,dy.$$
 
 ![Figure 2. The eaters at four places get the same step, 3 to the east and 1 to the north, and each says something else. The step is drawn at a third of its length.](figs/02-en.svg)
 
-At $(1,2)$ the line says $4\,dx+dy$, at $(2,1)$ it says $dx+2\,dy$ and makes 5 of the cat's step. At $(0,0)$ it says 0 for every step. Such a line, with one linear eater at each place, is called a **form of degree 1**, or a **1-form**. The places are the letters $x$ and $y$ in front. The step goes into $dx$ and $dy$. Nobody should mix the two up.
+At $(1,2)$ the line says $4\,dx+dy$, at $(2,1)$ it says $dx+2\,dy$ and makes 5 of the cat's step. At $(0,-1)$ only $dx$ is left, and it says 3. At $(0,0)$ it says 0 for every step. Such a line, with one linear eater at each place, is called a **form of degree 1**, or a **1-form**. The place goes into the letters $x$ and $y$ in front, and the step goes into $dx$ and $dy$.
 
 ## The eater that counts contour lines
 
@@ -48,13 +48,13 @@ One can also make a picture of an eater. Around $(1,2)$ draw all places that the
 
 ![Figure 3. The eater 4 dx + dy, drawn as lines round its place. The cat's step starts at the line 0 and ends on the line 13.](figs/03-en.svg)
 
-This looks like a map with contour lines, and there is an eater for which it really is one. On the map of the hut the height grows at the hut itself by 300 metres for each kilometre to the east, and just as much for each one to the north. The eater for the height is there $300\,dx+300\,dy$. Of the step $(0.1,\,0.1)$ it makes $30+30=60$ metres. The true height at $(0.1,\,0.1)$ is $1259.8$, which is $59.8$ more than at the hut. The eater only knows the slope at its own place, and so it is right for small steps and a little off for larger ones. For a hundredth instead of a tenth it says 6 metres, and $5.9998$ is true.
+This looks like a map with contour lines, and there is an eater for which it really is one. On the map of the hut the height grows at the hut itself by 300 metres for each kilometre to the east, and just as much for each one to the north. The eater for the height is there $300\,dx+300\,dy$. Of the step $(0.1,\,0.1)$ it makes $30+30=60$ metres. The true height at $(0.1,\,0.1)$ is $1259.8$, which is $59.8$ more than at the hut. The eater only knows the slope at its own place. Its lines are straight, the contour lines of the map are bent, and the two agree only close to the hut. For a hundredth instead of a tenth it says 6 metres, and $5.9998$ is true.
 
 This eater is called $df$, the **differential** of the height $f$:
 
 $$df=\frac{\partial f}{\partial x}\,dx+\frac{\partial f}{\partial y}\,dy.$$
 
-It fits that the height called "how far east" has the differential $dx$. So the name $dx$ was chosen well.
+If one takes "how far east" as the height, so the function $x$ itself, its differential is $dx$. That is where the name comes from.
 
 ## A whole path in one bite
 
@@ -65,10 +65,10 @@ Then Oliver wanted to know what the eaters say about a whole path. He took the b
 
 | Oliver brought a mile of road
 |     And served it on one plate.
-| "How much was that?" he asked the thing,
-|     And nicely it all ate.
+| He waited for the thing to count.
+|     It only sat and ate.
 |
-| The thing said: "Nothing." Where it sits
+| At last it said: "Nought." Where it sits
 |     Two noughts are all it knows.
 | It cannot taste the hill beyond
 |     To which the long road goes.
@@ -79,7 +79,7 @@ Then Oliver wanted to know what the eaters say about a whole path. He took the b
 |     Add up the many parts.
 :::
 
-It was not the eater's fault. The path leads through many places, and at each sits an eater of its own. So one has to cut the path into small bites and serve each bite at the place where it begins. With two bites it goes like this. The first, from $(0,0)$ to $(\frac12,\frac14)$, gives 0 again. The second begins at $(\frac12,\frac14)$, where $\frac14dx+\frac12dy$ sits, and it is the step $(\frac12,\frac34)$. That makes $\frac18+\frac38=\frac12$.
+The path leads through many places, and at each sits an eater of its own. So one has to cut the path into small bites and serve each bite at the place where it begins. With two bites it goes like this. The first, from $(0,0)$ to $(\frac12,\frac14)$, gives 0 again. The second begins at $(\frac12,\frac14)$, where $\frac14dx+\frac12dy$ sits, and it is the step $(\frac12,\frac34)$. That makes $\frac18+\frac38=\frac12$.
 
 | Bites | $1$ | $2$ | $4$ | $10$ | $100$ |
 |---|---:|---:|---:|---:|---:|
@@ -87,13 +87,13 @@ It was not the eater's fault. The path leads through many places, and at each si
 
 ![Figure 4. The path in one bite and in four bites. Each bite is served at its first point, and the number beside it is the answer.](figs/04-en.svg)
 
-With $n$ bites the sum is $1-\frac1n$, and the finer one cuts, the nearer it comes to 1. This number, which is left in the end, is called the integral of the form along the path. One can also reach it without cutting. At the time $t$ one stands at $(t,t^2)$, and there sits $t^2dx+t\,dy$. In a short time $dt$ one goes $1\,dt$ to the east and $2t\,dt$ to the north. The eater makes $t^2+2t^2=3t^2$ times $dt$ of it, and
+With $n$ bites the sum is $1-\frac1n$, for a reason that will be seen in a moment. The finer one cuts, the nearer it comes to 1. This number is called the integral of the form along the path. One can also reach it without cutting. At the time $t$ one stands at $(t,t^2)$, and there sits $t^2dx+t\,dy$. In a short time $dt$ one goes $1\,dt$ to the east and $2t\,dt$ to the north. The eater makes $t^2+2t^2=3t^2$ times $dt$ of it, and
 
 $$\int_\gamma y\,dx+x\,dy=\int_0^1 3t^2\,dt=1.$$
 
 The letter $\gamma$, a Greek g, is the name of the path. This is the line integral of Chapter 12, and now one knows what has been standing under its sign all the time.
 
-Why exactly 1? These eaters count contour lines. The function $xy$ has the slopes $y$ and $x$, so $y\,dx+x\,dy$ is its differential. At the end $xy=1$, at the start $xy=0$, and the edge of the path says $1-0$. This is the first line of Alice's table from Tale 16.1.
+Why exactly 1? These eaters count contour lines. The function $xy$ has the slopes $y$ and $x$, so $y\,dx+x\,dy$ is its differential. At the end $xy=1$, at the start $xy=0$, and the edge of the path says $1-0$. This is the first line of Alice's table from Tale 16.1. And the missing $\frac1n$? In each bite $xy$ really grows by a little more than the eater at its start says, namely by the step to the east times the step to the north. With $n$ bites each step to the east is $\frac1n$, and all steps to the north together are 1. So $\frac1n$ is missing in all.
 
 Not all eaters count contour lines. Take $-y\,dx+x\,dy$, and walk once round the circle with radius 1. At the angle $t$ one stands at $(\cos t,\sin t)$ and goes $(-\sin t,\cos t)\,dt$. The eater makes $(\sin^2t+\cos^2t)\,dt=dt$ of it, and for the whole round this adds up to $2\pi$. But whoever comes back to where he started is as high as before, so the eater of a height would say 0 for the round. No height in the world has the differential $-y\,dx+x\,dy$.
 
@@ -103,14 +103,14 @@ Not all eaters count contour lines. Take $-y\,dx+x\,dy$, and walk once round the
 
 "Four and one," said Oliver. "I could have drawn that as an arrow, 4 to the east and 1 to the north."
 
-One can do that, and the dot product of the arrow with the step gives 13 too. But Sevlumma had already had trouble with it. In her youth she had drawn a map on which everything was counted in half kilometres. On it the cat's step is no longer $(3,1)$, it is $(6,2)$. Each arrow on the map gets numbers twice as large, and $(4,1)$ would become $(8,2)$. Then the dot product says $48+4=52$, and the cat would pay four times as much because somebody had changed the unit. The eater does the opposite. It says half as much for each half kilometre:
+One can do that, and the dot product of the arrow with the step gives 13 too. But Sevlumma had already had trouble with it. In her youth she had drawn a map on which everything was counted in half kilometres. On it the cat's step is no longer $(3,1)$, it is $(6,2)$. An arrow on the map is a kind of step too, so it also gets numbers twice as large, and $(4,1)$ becomes $(8,2)$. Then the dot product says $48+4=52$, and the cat would pay four times as much because somebody had changed the unit. An eater is rather a price for each kilometre, and half a kilometre costs half as much:
 
 | Counted in | The step | The eater | The bill |
 |---|---|---|---:|
 | kilometres | $(3,1)$ | $4\,dx+1\,dy$ | $3\cdot4+1\cdot1=13$ |
 | half kilometres | $(6,2)$ | $2\,dx+\frac12\,dy$ | $6\cdot2+2\cdot\frac12=13$ |
 
-An arrow needs somebody who measures lengths and right angles before it can say a number about a step. An eater says it at once. So arrows are good for drawing, and forms are good for adding up. As long as one stays with the same ruler, one may go from one to the other: the field $(P,Q)$ and the form $P\,dx+Q\,dy$ have the same numbers.
+The bill stays the same. So for adding up along a path one takes the form. As long as one stays with the same ruler, one may go from one to the other: the field $(P,Q)$ and the form $P\,dx+Q\,dy$ have the same numbers.
 
 ## The road so far
 
@@ -123,13 +123,13 @@ Euclid had not paid. He lay on the bill. Under it there was still room for a few
 
 | One sits at every place there is
 |     And waits for you to go.
-| Two numbers are its property,
-|     And that is all to know.
+| A price for east, a price for north:
+|     That's all it has to know.
 |
-| Go twice as far, it says the double,
-|     Go back, the sign will turn.
-| But take your step at other spots,
-|     And other sums you earn.
+| Go twice as far, you pay it twice,
+|     Go back, and it pays you.
+| But for the same step somewhere else
+|     Another price is due.
 |
 | A road is eaten bite by bite,
 |     Each at its proper place.
@@ -162,7 +162,7 @@ Read $\omega(\mathbf x)(\mathbf v)$ from left to right: the form, the place wher
 | Linear | Twice the cat, twice the bill | Know all answers from two |
 | Differential $df$ | Counting contour lines | Estimate a small climb |
 | Integral along a path | Many bites, each at its place | Add up along a road |
-| Form and arrow | The bill in half kilometres | Know why one draws arrows and adds up forms |
+| Form and arrow | The bill in half kilometres | Keep the same bill with another ruler |
 
 ## Think about it
 

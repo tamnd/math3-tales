@@ -19,13 +19,13 @@ Alice began with a draft on wrapping paper. For each of the four things she wrot
 
 *The bed* is 2 long and 1 wide. The wind over it blows, at the place $(x,y)$, with the strength $y^2$ to the east and $3xy$ to the north. One walks round it with the bed on the left and adds up how much the wind blows along the way. On the south side $y=0$, and no wind blows along: 0. On the east side $x=2$, and going north one collects $6y$ from $y=0$ to $y=1$, which is 3. On the north side the wind blows with strength 1 to the east, and one walks 2 to the west: $-2$. On the west side $x=0$: 0. Together the edge says $0+3-2+0=1$. Inside, one adds how much a small wheel would turn in the wind at each place, and this is called the turning. It is how fast $3xy$ grows to the east, less how fast $y^2$ grows to the north: $3y-2y=y$. That is $\frac12$ on average, on an area of 2, so 1.
 
-![Figure 1. The rope on the map of the hut and the bed with its four sides. Blue is what is added at the edge, orange what is added inside. The 800 metres of the hollow count with minus, because the rope starts there.](figs/01-en.svg)
+![Figure 1. The rope on the map of the hut and the bed with its four sides. Blue is what is added at the edge, orange what is added inside.](figs/01-en.svg)
 
-*The net* hangs on a hoop of radius 1 in the wind $(z,x,y)$ of Chapter 15. Along the hoop $z=0$, and the wind $(0,x,y)$ gives $\oint x\,dy$, which is the area that the hoop goes round: $\pi$. And the turning of this wind is $(1,1,1)$ everywhere. How much of it goes through the net was counted there, and it was $\pi$ too.
+*The net* hangs on a hoop of radius 1 in the wind $(z,x,y)$ of Chapter 15. Along the hoop $z=0$, and the wind $(0,x,y)$ gives $\oint x\,dy$, which is the area that the hoop goes round: $\pi$. And the turning of this wind is $(1,1,1)$ everywhere. How much of it goes through the net was counted there: $\pi$ too.
 
 *The box* has the side 1 and one corner at $(0,0,0)$, and through it runs the stream $(x,y,z)$. Its edge is its skin of six sides. On the side $x=1$ the stream carries 1 out, and on the side $x=0$ it carries nothing. It is the same with the other two pairs, so the edge says 3. Inside, a source of the strength $1+1+1=3$ sits at every place, and the space is 1. That is 3.
 
-![Figure 2. The net on its hoop and the box in the stream. Again the edge is blue: the hoop, and the skin with its six sides. Orange are the turning that goes through the net, and the stream that goes out through the skin. Three sides are hidden behind, and nothing goes through them.](figs/02-en.svg)
+![Figure 2. The net on its hoop and the box in the stream. The edge is blue: the hoop and the skin. Orange are the turning through the net and the stream that leaves the box. Nothing goes through the three hidden sides.](figs/02-en.svg)
 
 | The thing | Its edge | At the edge one adds | Inside one adds | Both say |
 |---|---|---|---|---:|
@@ -34,7 +34,7 @@ Alice began with a draft on wrapping paper. For each of the four things she wrot
 | net | the hoop | the wind along | the turning through the net | $\pi$ |
 | box | six sides, seen from outside | the stream through | the sources | $3$ |
 
-Each line is a law of its own, and each has a name of its own. The first is the gradient theorem of Chapter 12, and for a rope that lies straight on a number line it is the main theorem of volume N1. The others bear the names of Green, Stokes and Gauss.
+Each line is a law with a name of its own. The first is the gradient theorem of Chapter 12, and for a rope that lies straight on a number line it is the main theorem of volume N1. The others bear the names of Green, Stokes and Gauss.
 
 ## The cat lies down
 
@@ -65,11 +65,11 @@ Alice wanted to lift him off, and then she left him where he was. The things and
 
 "But what has been made of what?" asked Oliver. He is careful with labels since he once sent a goose to the wrong aunt. "From the heights you made the climbs. From the wind you made the turning, and from the stream the sources. Those are three machines."
 
-The question is fair, and it gets harder if one looks closely. Take one and the same field of arrows, $(x,y,z)$. Read as a stream through the sides of the box, it has the source 3 at each place. Read as a wind that one walks along on a hoop, it gives nothing at all: its turning is $(0,0,0)$. So nobody can say what the machine should make of these arrows, unless one says first what they are for.
+The question is fair, and it gets harder if one looks closely. Take one and the same field of arrows, $(x,y,z)$. Read as a stream through the sides of the box, it has the source 3 at each place. Read as a wind that one walks along on a hoop, it gives nothing at all: its turning is $(0,0,0)$. So one must say first what the arrows are for.
 
-![Figure 4. The same arrows, seen from above. On the left somebody walks along and adds what blows along his way. On the right somebody stands at the fence and adds what goes across it.](figs/04-en.svg)
+![Figure 4. The same arrows, seen from above. On the left one adds what blows along the way, on the right what goes across the fence.](figs/04-en.svg)
 
-Professor Abel was drying the soup bowls, and he said that one should then not ask the arrows. One should ask the thing that stands under the integral sign, because there it is written what one does with them. "Along" means that one feeds a step into it, and the number depends on the step. "Across" means that one feeds a small window into it. A window has two directions, for example along the sill and up the frame, so this takes two steps. Such a thing, which waits at each place for a certain number of steps and makes a number of them, is called a **differential form**. The word has nothing to do with a form that one fills in at an office.
+Professor Abel was drying the soup bowls. He said that one should look at what stands under the integral sign, because there it is written what one does with the arrows. "Along" means that one feeds a step into it, and the number depends on the step. "Across" means that one feeds a small window into it. A window has two directions, for example along the sill and up the frame, so this takes two steps. Such a thing, which waits at each place for a certain number of steps and makes a number of them, is called a **differential form**. The word has nothing to do with a form that one fills in at an office.
 
 | What is added | It waits for | One adds it over | The machine makes of it |
 |---|---|---|---|

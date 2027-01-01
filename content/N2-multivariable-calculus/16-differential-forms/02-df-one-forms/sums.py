@@ -65,4 +65,8 @@ if __name__ == '__main__':
     assert eat((2 * 2, 3), (1, 1)) == 7 and f(3, 6) - f(2, 5) == 8
     assert isclose(along(eater, lambda t: (t, t * t)), F(1, 5) + F(2, 3), rel_tol=1e-7) and F(1, 5) + F(2, 3) == F(13, 15)
     assert isclose(along(eater, lambda t: (t, t)), F(5, 6), rel_tol=1e-7) and F(1, 3) + F(1, 2) == F(5, 6)
+    # what is missing with n bites: each step east times its step north, together 1/n
+    for n in (1, 2, 4, 10, 100):
+        missing = sum(F(1, n) * (F(i + 1, n)**2 - F(i, n)**2) for i in range(n))
+        assert missing == F(1, n)
     print('ok')

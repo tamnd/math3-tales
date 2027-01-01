@@ -21,13 +21,13 @@ Alice viết nháp lên giấy gói hàng. Với mỗi món, cô ghi bên trái 
 
 *Luống rau* dài 2, rộng 1. Tại điểm $(x;y)$, gió thổi về đông mạnh $y^2$ và về bắc mạnh $3xy$. Ta đi một vòng, luống rau ở bên trái, và cộng xem gió thổi dọc theo đường đi được bao nhiêu. Ở cạnh nam, $y=0$, không có gió dọc đường: 0. Ở cạnh đông, $x=2$, đi về bắc ta gom $6y$ từ $y=0$ tới $y=1$, được 3. Ở cạnh bắc, gió mạnh 1 thổi về đông, còn ta đi 2 về tây: $-2$. Ở cạnh tây, $x=0$: 0. Cả thảy biên cho $0+3-2+0=1$. Ở phía trong, thả vào mỗi chỗ một bánh xe nhỏ thì gió làm nó quay; thứ ta cộng chính là độ quay ấy, gọi là độ xoáy. Đó là tốc độ tăng của $3xy$ khi sang đông, trừ tốc độ tăng của $y^2$ khi lên bắc: $3y-2y=y$. Trung bình là $\frac12$, trên diện tích 2, nên được 1.
 
-![Hình 1. Sợi dây trên bản đồ quanh nhà gỗ và luống rau với bốn cạnh. Màu xanh là thứ được cộng ở biên, màu cam là thứ được cộng ở phía trong. Độ cao 800 mét của chỗ trũng mang dấu trừ, vì sợi dây xuất phát từ đó.](figs/01-vi.svg)
+![Hình 1. Sợi dây trên bản đồ quanh nhà gỗ và luống rau với bốn cạnh. Màu xanh là thứ được cộng ở biên, màu cam là thứ được cộng ở phía trong.](figs/01-vi.svg)
 
 *Tấm lưới* căng trên vành tròn bán kính 1, trong ngọn gió $(z;x;y)$ của Chương 15. Dọc theo vành thì $z=0$, và gió $(0;x;y)$ cho $\oint x\,dy$, tức là diện tích mà vành bao quanh: $\pi$. Còn độ xoáy của gió này ở đâu cũng là $(1;1;1)$. Bao nhiêu phần của nó đi qua lưới thì chương ấy đã tính, và cũng được $\pi$.
 
 *Cái hộp* có cạnh 1, một góc ở $(0;0;0)$, và dòng nước $(x;y;z)$ chảy qua nó. Biên của hộp là lớp vỏ gồm sáu mặt. Qua mặt $x=1$, nước mang ra 1; qua mặt $x=0$ thì không có gì. Hai cặp mặt kia cũng thế, nên biên cho 3. Ở phía trong, chỗ nào cũng có một nguồn nước mạnh $1+1+1=3$, mà thể tích là 1. Vậy cũng là 3.
 
-![Hình 2. Tấm lưới trên vành và cái hộp trong dòng nước. Biên vẫn màu xanh: cái vành, và vỏ hộp với sáu mặt. Màu cam là độ xoáy đi qua lưới và dòng nước chảy ra qua vỏ hộp. Ba mặt khuất ở phía sau, và qua đó không có gì chảy ra.](figs/02-vi.svg)
+![Hình 2. Tấm lưới trên vành và cái hộp trong dòng nước. Biên màu xanh: cái vành và vỏ hộp. Màu cam là độ xoáy đi qua lưới và dòng nước chảy ra khỏi hộp. Qua ba mặt khuất không có gì chảy ra.](figs/02-vi.svg)
 
 | Món đồ | Biên của nó | Ở biên ta cộng | Ở trong ta cộng | Cả hai cho |
 |---|---|---|---|---:|
@@ -36,7 +36,7 @@ Alice viết nháp lên giấy gói hàng. Với mỗi món, cô ghi bên trái 
 | tấm lưới | vành tròn | gió dọc theo | độ xoáy đi qua lưới | $\pi$ |
 | cái hộp | sáu mặt, nhìn từ ngoài | nước đi qua | các nguồn | $3$ |
 
-Mỗi dòng là một định luật, và mỗi định luật có tên riêng. Dòng đầu là định lý gradient của Chương 12; khi sợi dây nằm thẳng trên trục số thì đó là định lý cơ bản của tập N1. Ba dòng sau mang tên Green, Stokes và Gauss.
+Mỗi dòng là một định luật có tên riêng. Dòng đầu là định lý gradient của Chương 12; khi sợi dây nằm thẳng trên trục số thì đó là định lý cơ bản của tập N1. Ba dòng sau mang tên Green, Stokes và Gauss.
 
 ## Con mèo nằm xuống
 
@@ -67,11 +67,11 @@ Alice định bế nó đi, rồi lại để nó nằm yên. Các món đồ v�
 
 "Nhưng thứ gì được làm ra từ thứ gì?" Oliver hỏi. Từ ngày gửi nhầm một con ngỗng tới nhà bà cô khác, cậu rất kỹ tính với các loại nhãn. "Từ độ cao, cậu làm ra đoạn lên dốc. Từ gió, cậu làm ra độ xoáy, còn từ dòng nước thì ra nguồn. Thế thì phải ba cỗ máy chứ."
 
-Hỏi thế là đúng, và nhìn kỹ thì còn rắc rối hơn. Hãy lấy cùng một trường mũi tên, tức là trường vector, $(x;y;z)$. Nếu coi đó là dòng nước chảy qua các mặt hộp thì chỗ nào cũng có nguồn bằng 3. Nếu coi đó là gió thổi dọc theo người đi trên một cái vành thì chẳng được gì: độ xoáy của nó là $(0;0;0)$. Vậy chưa nói dùng các mũi tên ấy vào việc gì thì chẳng ai biết cỗ máy phải làm ra thứ gì từ chúng.
+Hỏi thế là đúng, và nhìn kỹ thì còn rắc rối hơn. Hãy lấy cùng một trường mũi tên, tức là trường vector, $(x;y;z)$. Nếu coi đó là dòng nước chảy qua các mặt hộp thì chỗ nào cũng có nguồn bằng 3. Nếu coi đó là gió thổi dọc theo người đi trên một cái vành thì chẳng được gì: độ xoáy của nó là $(0;0;0)$. Vậy phải nói trước các mũi tên ấy dùng vào việc gì.
 
-![Hình 4. Cùng những mũi tên ấy, nhìn từ trên xuống. Bên trái, có người đi và cộng phần gió thổi dọc theo đường mình. Bên phải, có người đứng ở hàng rào và cộng phần đi băng qua rào.](figs/04-vi.svg)
+![Hình 4. Cùng những mũi tên ấy, nhìn từ trên xuống. Bên trái cộng phần thổi dọc theo đường đi, bên phải cộng phần băng qua hàng rào.](figs/04-vi.svg)
 
-Giáo sư Abel đang lau hai bát xúp. Ông bảo vậy thì đừng hỏi các mũi tên. Hãy hỏi cái đứng dưới dấu tích phân, vì ở đó đã ghi sẵn ta làm gì với chúng. "Dọc theo" nghĩa là ta đưa vào một bước đi, và con số nhận được tùy vào bước ấy. "Băng qua" nghĩa là ta đưa vào một ô cửa sổ nhỏ, mà ô cửa thì có hai hướng, chẳng hạn hướng ngang và hướng dọc, nên phải có hai bước. Một thứ như vậy, ở mỗi điểm chờ đủ một số bước rồi trả lại một con số, được gọi là một **dạng vi phân**. Chữ "dạng" ở đây không nói về hình dạng của vật nào cả.
+Giáo sư Abel đang lau hai bát xúp. Ông bảo hãy nhìn cái đứng dưới dấu tích phân, vì ở đó đã ghi sẵn ta làm gì với các mũi tên. "Dọc theo" nghĩa là ta đưa vào một bước đi, và con số nhận được tùy vào bước ấy. "Băng qua" nghĩa là ta đưa vào một ô cửa sổ nhỏ, mà ô cửa thì có hai hướng, chẳng hạn hướng ngang và hướng dọc, nên phải có hai bước. Một thứ như vậy, ở mỗi điểm chờ đủ một số bước rồi trả lại một con số, được gọi là một **dạng vi phân**. Chữ "dạng" ở đây không nói về hình dạng của vật nào cả.
 
 | Thứ được cộng | Nó chờ | Cộng trên | Cỗ máy làm từ nó ra |
 |---|---|---|---|
