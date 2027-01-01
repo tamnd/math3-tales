@@ -8,10 +8,10 @@ GREEN = '#398d76'
 TWIN = GOAL[::-1]
 TEXT = {
     'en': dict(
-        semi=', ', axes=('east', 'north'), stove='stove', one='circle: x² + y² = 4', two='x · y = 1', guess='guess', board='board', sheet='sheet', over='along y = 1',
+        semi=', ', axes=('east', 'north'), corner='corner (0, 0)', one='circle: x² + y² = 4', two='x · y = 1', guess='guess', board='board', sheet='sheet', over='along y = 1',
         floor='on the floor', next='next guess', goal='goal', wide=['1.2 m wide', '160 mm wide', '4 mm wide'], count='guess {}', none='no step', touch='only touching', start='start',
         spoon='spoon', key='key', line='x = y', here='starts on this side', there='starts on this side',
-        titles=['The kitchen floor with a piece of a circle and a bent line that cross twice. A dot at (2, 1)',
+        titles=['A part of the kitchen floor with a piece of a circle and a bent line that cross twice. A dot at (2, 1)',
                 'Left a bent line and a straight line that touches it at the guess. Right the two bent lines and two dashed straight lines that cross',
                 'Three windows, each with the last guess, the next guess and the goal',
                 'Five numbers one below another, with more and more coloured digits',
@@ -19,10 +19,10 @@ TEXT = {
                 'A square map in three colours. Three large countries, and between them chains of islands',
                 'The plan of the floor with two planks, a spoon and a key, and the line x = y between them']),
     'vi': dict(
-        semi='; ', axes=('đông', 'bắc'), stove='bếp lò', one='đường tròn: x² + y² = 4', two='x · y = 1', guess='chỗ đoán', board='tấm ván', sheet='tấm màn', over='dọc theo y = 1',
+        semi='; ', axes=('đông', 'bắc'), corner='góc nhà (0; 0)', one='đường tròn: x² + y² = 4', two='x · y = 1', guess='chỗ đoán', board='tấm ván', sheet='tấm màn', over='dọc theo y = 1',
         floor='trên sàn', next='chỗ đoán tiếp', goal='đích', wide=['rộng 1,2 m', 'rộng 160 mm', 'rộng 4 mm'], count='lần đoán {}', none='không có bước', touch='chỉ chạm nhau', start='xuất phát',
         spoon='thìa', key='chìa khóa', line='x = y', here='xuất phát ở phía này', there='xuất phát ở phía này',
-        titles=['Sàn bếp với một phần đường tròn và một đường cong cắt nhau hai lần. Một chấm ở (2; 1)',
+        titles=['Một phần sàn bếp với một phần đường tròn và một đường cong cắt nhau hai lần. Một chấm ở (2; 1)',
                 'Bên trái một đường cong và một đường thẳng chạm nó ở chỗ đoán. Bên phải hai đường cong và hai đường thẳng đứt nét cắt nhau',
                 'Ba khung, mỗi khung có chỗ đoán trước, chỗ đoán sau và đích',
                 'Năm số viết chồng lên nhau, số chữ số tô màu tăng dần',
@@ -41,12 +41,14 @@ def bent(p, lo, hi):
 
 
 def kitchen(s, x0, y0, u, t, num, w=3., h=2.5):
-    """The floor with its planks, the stove in the corner and the numbers of the axes."""
-    s.rect(x0, y0 - h * u, w * u, h * u, '#fff', INK, 3)
-    k = .25
+    """The floor with its planks, the two walls and the numbers of the axes."""
+    s.rect(x0, y0 - h * u, w * u, h * u, '#fff', SAND, 1.5)
+    k = .2
     while k < h - .01:
         s.line(x0 + 2, y0 - k * u, x0 + w * u - 2, y0 - k * u, SAND, 1.5)
-        k += .25
+        k += .2
+    s.line(x0, y0, x0 + w * u, y0, INK, 4)
+    s.line(x0, y0, x0, y0 - h * u, INK, 4)
     for i in range(int(w) + 1):
         s.line(x0 + i * u, y0, x0 + i * u, y0 + 6, GREY, 2)
         s.text(x0 + i * u, y0 + 24, num(i, 0), GREY, size=14)
@@ -64,8 +66,8 @@ def kitchen(s, x0, y0, u, t, num, w=3., h=2.5):
 def floor(t, num):
     s = Sheet(700, 430)
     p = kitchen(s, 120, 380, 142, t, num)
-    s.rect(122, 343, 56, 35, SAND, INK, 2, 4)
-    s.text(150, 366, t['stove'], size=13)
+    s.dot(*p(0, 0), INK, 6)
+    s.text(p(.3, 0)[0], p(0, .06)[1], t['corner'], size=14, at='start')
     s.curve(circle(p), BLUE, 4)
     s.curve(bent(p, .4, 3), GREEN, 4)
     s.text(p(1.28, 1.72)[0], p(1.28, 1.72)[1], t['one'], BLUE, bold=True, at='start', size=15)
@@ -116,7 +118,9 @@ def boards(t, num):
     s.dot(*q(2, 1), ORANGE, 7)
     s.dot(*q(2, .5), INK, 6)
     s.text(q(2, 1)[0] + 12, q(2, 1)[1] + 5, f'(2{t["semi"]}1)', ORANGE, bold=True, at='start', size=15)
-    s.text(q(2, .5)[0] + 12, q(2, .5)[1] + 3, f'(2{t["semi"]}{num(.5, 1)})', INK, bold=True, at='start', size=15)
+    s.dot(*q(1.75, 1), INK, 5.5)
+    s.text(q(1.75, 1)[0] - 9, q(1.75, 1)[1] + 18, num(1.75, 2), INK, at='end', size=15, bold=True)
+    s.text(q(2, .5)[0] + 12, q(2, .5)[1] - 12, f'(2{t["semi"]}{num(.5, 1)})', INK, bold=True, at='start', size=15)
     return s
 
 
@@ -248,13 +252,13 @@ def colours(t, num):
 def plan(t, num):
     s = Sheet(700, 430)
     p = kitchen(s, 120, 380, 142, t, num)
-    s.rect(122, 343, 56, 35, SAND, INK, 2, 4)
-    s.text(150, 366, t['stove'], size=13)
+    s.dot(*p(0, 0), INK, 6)
+    s.text(p(.3, 0)[0], p(0, .06)[1], t['corner'], size=14, at='start')
     for a, colour in ((GOAL, BLUE), (TWIN, ORANGE)):
-        k = int(a[1] / .25) * .25
-        x, y = p(a[0] - .34, k + .25)
-        s.rect(x, y, .68 * 142, .25 * 142, colour, INK, 2, 2, .45)
-    s.line(*p(.27, .27), *p(2.5, 2.5), INK, 2.5, '9 6')
+        k = int(a[1] / .2) * .2
+        x, y = p(a[0] - .34, k + .2)
+        s.rect(x, y, .68 * 142, .2 * 142, colour, INK, 2, 2, .45)
+    s.line(*p(0, 0), *p(2.5, 2.5), INK, 2.5, '9 6')
     for start, colour in (((2., 1.), BLUE), ((.2, 1.2), ORANGE)):
         w = walk(*start, 3)
         s.curve([p(*a) for a in w], GREY, 2)

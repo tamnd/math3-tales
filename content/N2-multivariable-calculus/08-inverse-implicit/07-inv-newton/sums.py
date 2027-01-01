@@ -84,6 +84,8 @@ if __name__ == '__main__':
         u = (n[0] - GOAL[0], n[1] - GOAL[1])
         assert isclose(t[0][0] * u[0] + t[0][1] * u[1], d[0] ** 2 + d[1] ** 2, abs_tol=1e-12)
         assert isclose(t[1][0] * u[0] + t[1][1] * u[1], d[0] * d[1], abs_tol=1e-12)
+    # the half: a mistake d becomes about d^2 / (2 v sqrt 2) * sqrt 2 = d^2 / 2
+    assert isclose(2 / (2 * (GOAL[0] - GOAL[1])) / sqrt(2), .5)
     assert step(Q(1), Q(0)) == (Q(5, 2), 1) and [round(float(v), 3) for v in walk(Q(1), Q(0), 2)[2]] == [2.012, .595]
     assert off(walk(1., 0., 8)[-1]) < 1e-9 and off(walk(.2, 1.2, 8)[-1], GOAL[::-1]) < 1e-9
     assert step(1, 1) is None and rules(1, 1) == (-2, 0)
