@@ -11,13 +11,13 @@ Bốn chiếc thuyền chờ kẹo bạc hà cho chuyến đi đêm, thuyền n�
 
 ![Nghe thế này thì Alice ghi gì vào sổ?](figs/01-vi.svg)
 
-Đầu trang, Alice đã viết 952, kẻ một vạch rồi viết 4, vì có bốn thuyền. 952 là chín hộp, năm thỏi và hai viên lẻ. Mười thỏi đầy một hộp, mười viên đầy một thỏi.
+Đầu trang, Alice đã viết 952 rồi kẻ một vạch dọc. Bên phải vạch là số 4, vì có bốn thuyền. Dưới số 4 là một vạch ngang. 952 là chín hộp, năm thỏi và hai viên lẻ. Mười thỏi đầy một hộp, mười viên đầy một thỏi.
 
 ![Trong số 952, chữ số nào là các thỏi kẹo?](figs/02-vi.svg)
 
 "Chia! Mỗi thuyền hai!" Tiếng hô xuyên qua màn sương. "Nhân! Hai nhân bốn, hết tám! Trừ! Còn một! Mở ra, hạ năm xuống!"
 
-Không kịp viết chữ nào đâu. Alice viết toàn số. Số 2 nằm dưới vạch ngang. Hết tám hộp thì cô bé nhẩm trong đầu. Chín trừ tám còn một, cô bé viết số 1 dưới số 9. Rồi cô bé hạ số 5 xuống, đặt cạnh số 1.
+Không kịp viết chữ nào đâu. Alice viết toàn số. Mỗi thuyền hai: cô bé viết 2 dưới vạch ngang. Hết tám: cái này cô bé chỉ nhẩm trong đầu, không viết. Chín trừ tám còn một: cô bé viết 1 thẳng cột với số 9, vì cái còn lại cũng là hộp. Rồi cô bé hạ số 5 xuống, đặt cạnh số 1.
 
 ![Nhìn dòng cuối cùng. Mười lăm thỏi ấy nằm đâu trong hình?](figs/03-vi.svg)
 
@@ -29,9 +29,9 @@ Không kịp viết chữ nào đâu. Alice viết toàn số. Số 2 nằm dư�
 
 *Chia, nhân, trừ, hạ.* Bây giờ toàn là viên lẻ, có 32 viên.
 
-Oliver tê cóng cả ngón tay. Cậu chia mỗi thuyền bảy viên, hết hai mươi tám viên. Trên bến còn bốn viên. Có bốn viên thôi mà, bõ bèn gì! "Xong rồi ạ!" cậu gọi.
+Oliver tê cóng cả ngón tay. Cậu chia mỗi thuyền bảy viên, hết hai mươi tám viên. Trên bến còn bốn viên. Có bốn viên thôi mà, bõ bèn gì! "Còn bốn viên, xong rồi ạ!" cậu gọi.
 
-Thế là vang lên tiếng hô to nhất tối hôm ấy. "CÒN BỐN VIÊN À? THẾ CÓ MẤY THUYỀN?"
+Thế là vang lên tiếng hô to nhất tối hôm ấy. "CÒN BỐN VIÊN À? THẾ CÓ MẤY THUYỀN?" Trong nhà trưởng bến, Alice giơ bút chờ.
 
 ![Bà Sorrel muốn nói gì?](figs/05-vi.svg)
 
@@ -51,16 +51,16 @@ Chín trăm năm mươi hai chia cho bốn bằng hai trăm ba mươi tám. Mỗ
 **Bài hát của bà Sorrel**
 
 | Chia xem mỗi chiếc được bao,
-| Nhân xem đã hết ngần nào mang đi.
+| Nhân xem hết chỗ kẹo nào vừa đi.
 | Trừ xem còn lại những gì,
-| Hạ hàng kế tiếp, rồi thì lại chia.
+| Mở ra, hạ xuống, rồi thì lại chia.
 :::
 
 Bà Sorrel gật đầu. Rồi bà thì thào gì đó, hai bạn phải ghé sát tai mới nghe thấy.
 
 "Mở ra," bà Sorrel thì thào.
 
-Oliver đi tìm hộp. Nhưng làm gì còn hộp nào để mở. Bà Sorrel lắc đầu, chỉ tay về phía cửa sổ.
+Oliver đi tìm hộp. Nhưng làm gì còn hộp nào để mở. Bà Sorrel lắc đầu, chỉ tay về phía cửa sổ. Vì sương mù nên cửa đóng kín từ tối qua.
 
 ![Ai hiểu ý bà Sorrel?](figs/07-vi.svg)
 
@@ -76,13 +76,13 @@ Một người hô, một người viết. Hai người cần giấy, bút chì 
 2. Người hô chia các thẻ 100 vào hai đĩa: "Chia! Mỗi đĩa một! Nhân! Hết hai! Trừ! Còn một! Mở ra, hạ năm xuống!" Người viết nghe đến đâu, viết đến đấy.
 3. Làm tiếp như thế với các thẻ 10, rồi đến các thẻ 1. Xong xuôi, người viết đọc to cả trang giấy mà không nhìn vào đĩa.
 
-Mỗi chữ số trên giấy có phải là một thứ mà em chỉ ra được không?
+Rồi em đặt ngón tay lên từng chữ số. Em có chỉ ra được trên bàn cái gì ứng với chữ số ấy không?
 
 ## Bí mật toán học
 
 > Chia, nhân, trừ, hạ. Lần nào cũng vậy, phần còn lại phải bé hơn số thuyền. Nếu chưa bé hơn thì mỗi thuyền vẫn được thêm một.
 
-952 : 4 = 238. Cách làm này gọi là **đặt tính rồi tính**. Viết chữ số tiếp theo xuống cạnh phần còn lại gọi là **hạ** chữ số ấy xuống. Số 5 mà Alice hạ xuống chính là năm thỏi kẹo từ nãy đến giờ chưa ai động tới.
+952 : 4 = 238. Cách viết này gọi là **đặt tính chia**. Đem chữ số tiếp theo xuống, viết cạnh phần còn lại, gọi là **hạ**. Số 5 mà Alice hạ xuống chính là năm thỏi kẹo từ nãy đến giờ chưa ai động tới.
 
 ## Thử nghĩ xem
 
@@ -91,7 +91,7 @@ Mỗi chữ số trên giấy có phải là một thứ mà em chỉ ra đượ
 3. Alice chẳng viết chữ "hộp", "thỏi" hay "viên" nào cả. Nhìn trang giấy, làm sao vẫn phân biệt được?
 
 ::: {.answers}
-**Trả lời.** Nghe "mỗi thuyền hai", Alice viết số 2. Nghe "hết tám", cô bé nhẩm trong đầu chứ không viết. Chữ số chỉ các thỏi là chữ số 5. Mười lăm thỏi gồm mười thỏi lấy từ hộp đã mở và năm thỏi bên cạnh. Ở lượt thứ hai, các chữ số mới là số 3 ở thương, rồi số 3 và số 2 ở dòng cuối. Bà Sorrel muốn nói rằng bốn viên vẫn đủ cho bốn thuyền, mỗi thuyền một viên. Cái hộp đã mở là số 1 đứng trước số 5, ba thỏi đã mở là số 3 đứng trước số 2. Alice hiểu hai chữ "mở ra", vì cô bé đang đứng bên cửa sổ. Chia 354 vào hai đĩa thì mỗi đĩa được 177: một trăm, bảy chục và bảy đơn vị. 1. Mười lăm thỏi, tức là mười lăm chục. 2. Chắc là "Thiếu ba hộp!", vì mỗi thuyền ba hộp thì cần mười hai hộp, mà ở đây có chín hộp thôi. 3. Nhờ vị trí của chữ số. Thẳng cột với số 9 là hộp, thẳng cột với số 5 là thỏi, thẳng cột với số 2 là viên.
+**Trả lời.** Nghe "mỗi thuyền hai", Alice viết số 2. Nghe "hết tám", cô bé nhẩm trong đầu chứ không viết. Nghe "còn một", cô bé viết số 1. Chữ số chỉ các thỏi là chữ số 5. Mười lăm thỏi gồm mười thỏi lấy từ hộp đã mở và năm thỏi bên cạnh. Ở lượt thứ hai, các chữ số mới là số 3 ở thương, rồi số 3 và số 2 ở dòng cuối. Bà Sorrel muốn nói rằng bốn viên vẫn đủ cho bốn thuyền, mỗi thuyền một viên. Cái hộp đã mở là số 1 đứng trước số 5, ba thỏi đã mở là số 3 đứng trước số 2. Alice hiểu hai chữ "mở ra", vì cô bé đang đứng bên cửa sổ. Chia 354 vào hai đĩa thì mỗi đĩa được 177: một trăm, bảy chục và bảy đơn vị. Số 2 bên phải là hai cái đĩa. Mỗi chữ số dưới vạch ngang là số thẻ nằm trên mỗi đĩa. Các chữ số ở những dòng dưới là thẻ còn lại và thẻ vừa gộp thêm. Còn những thẻ đã chia đi thì em nhẩm trong đầu. 1. Mười lăm thỏi, tức là mười lăm chục. 2. Chắc là "Thiếu ba hộp!", vì mỗi thuyền ba hộp thì cần mười hai hộp, mà ở đây có chín hộp thôi. 3. Nhờ vị trí của chữ số. Thẳng cột với số 9 là hộp, thẳng cột với số 5 là thỏi, thẳng cột với số 2 là viên.
 :::
 
 ## Dành cho người lớn
@@ -104,6 +104,6 @@ Mỗi chữ số trên giấy có phải là một thứ mà em chỉ ra đượ
 
 ## Ghi chú lịch sử
 
-**Không có ngày sinh.** Cách đặt tính chia ra đời ngày nào? David Eugene Smith, người viết một bộ lịch sử toán học, nói rằng không thể chỉ ra ngày tháng chính xác, vì cách viết ấy hình thành dần dần. Mà nó còn tiếp tục thay đổi. Trong một cuốn sách giáo khoa ở Mỹ in năm 1882, cả ba số vẫn đứng cạnh nhau trên một dòng: 36)116(3. Trước hết là số chia, rồi đến số bị chia, rồi đến thương.
+**Không có ngày sinh.** Cách đặt tính chia ra đời vào ngày nào? David Eugene Smith, người viết một bộ lịch sử toán học, nói rằng không thể chỉ ra ngày tháng chính xác, vì cách viết ấy hình thành dần dần. Mà nó còn tiếp tục thay đổi. Trong một cuốn sách giáo khoa ở Mỹ in năm 1882, cả ba số vẫn đứng cạnh nhau trên một dòng: 36)116(3. Đọc là: 116 chia cho 36 được 3, còn dư 8.
 
 *Nguồn: MacTutor History of Mathematics, "Earliest Uses of Symbols of Operation", mở ngày 1 tháng 1 năm 2027.*

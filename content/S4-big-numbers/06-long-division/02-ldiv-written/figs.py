@@ -18,16 +18,17 @@ assert [r[1:] for r in ROUNDS] == [(9, 2, 8, 1), (15, 3, 12, 3), (32, 8, 32, 0)]
 TEXT = {
     'en': dict(shout=('TWO EACH!', 'EIGHT GONE!'), low=('open',), fog='Four boats in thick fog; on the quay stands the harbour master and shouts: two each, eight gone', all='Nine tins, five rolls and two single peppermints',
                one='At the left four times two tins, an opened tin with ten rolls and five more rolls; at the right the first lines of the log', two='At the left four times three rolls, three times ten peppermints and two more; at the right the log with more lines',
-               four='Four boats, and before them on the quay lie four single peppermints', log='The whole page of the log: 952 divided by 4, line by line, with the quotient 238', voice='In the harbour house the harbour master whispers the word open; Oliver looks into a tin, and Alice stands at the window',
+               four='Four boats, and before them on the quay lie four single peppermints', log='The whole page of the log: 952 divided by 4, line by line, with the quotient 238', voice='In the harbour house the harbour master whispers the word open and points to the window, where Alice stands; Oliver looks into a tin',
                home='The start of a written division of 354 by 2, and beside it two empty plates'),
-    'vi': dict(shout=('CHIA! MỖI THUYỀN HAI!', 'NHÂN! HẾT TÁM!'), low=('mở ra',), fog='Bốn chiếc thuyền trong sương mù dày đặc; trên bến bà trưởng bến hô to: Chia, mỗi thuyền hai, nhân, hết tám', all='Chín hộp, năm thỏi và hai viên kẹo lẻ',
+    'vi': dict(shout=('CHIA! MỖI THUYỀN HAI!', 'NHÂN! HẾT TÁM!', 'TRỪ! CÒN MỘT!'), low=('mở ra',), fog='Bốn chiếc thuyền trong sương mù dày đặc; trên bến bà trưởng bến hô to: Chia, mỗi thuyền hai, nhân, hết tám, trừ, còn một', all='Chín hộp, năm thỏi và hai viên kẹo lẻ',
                one='Bên trái là bốn phần, mỗi phần hai hộp, một hộp đã mở với mười thỏi, cạnh đó năm thỏi nữa; bên phải là những dòng đầu của sổ bến', two='Bên trái là bốn phần, mỗi phần ba thỏi, rồi ba nhóm mười viên và hai viên nữa; bên phải sổ bến đã thêm dòng',
-               four='Bốn chiếc thuyền, phía trước trên bến có bốn viên kẹo lẻ', log='Cả trang sổ bến: 952 chia cho 4, từng dòng một, thương là 238', voice='Trong nhà trưởng bến, bà trưởng bến thì thào hai chữ mở ra; Oliver ngó vào một cái hộp, Alice đứng bên cửa sổ',
+               four='Bốn chiếc thuyền, phía trước trên bến có bốn viên kẹo lẻ', log='Cả trang sổ bến: 952 chia cho 4, từng dòng một, thương là 238', voice='Trong nhà trưởng bến, bà trưởng bến thì thào hai chữ mở ra và chỉ tay về phía cửa sổ, nơi Alice đang đứng; Oliver ngó vào một cái hộp',
                home='Phép chia 354 cho 2 vừa mới đặt tính, bên cạnh là hai cái đĩa trống'),
 }
 
 
 def log(s, lang, stop, x=424, y=18, w=258, h=404, size=36, cell=33):
+    """The page beside the things, stopped after so many strokes."""
     page(s, x, y, w, h)
     return written(s, lang, N, D, x + (22 if lang == 'vi' else 30), y + (62 if lang == 'vi' else 104), stop, cell, size)
 
@@ -45,8 +46,10 @@ def draw(lang, t, num):
     for name, x in zip(FOUR, (290, 400, 510, 620), strict=True):
         s.add(boat(name, x, 168, 0, .9), foam(x, 168, 48))
     fog(s, 202)
-    s.add(guest('sorrel', 120, 400, 1.5, 1, 30))
-    bubble(s, 226, 232, 440, 108, (158, 262), t['shout'], 28 if lang == 'vi' else 34, shout=True)
+    s.add(guest('sorrel', 120, 400, 1.5, 1, -50))
+    for x, y, rx, ry in ((60, 400, 190, 26), (210, 372, 160, 16), (30, 330, 90, 14), (470, 396, 260, 24)):
+        s.add(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="{ry}" fill="#f4f7f8" opacity=".82"/>')
+    bubble(s, 226, 206 if lang == 'vi' else 216, 440, 132 if lang == 'vi' else 108, (146, 256), t['shout'], 28 if lang == 'vi' else 34, shout=True)
     s.save('01', lang, t['fog'])
 
     # 2: what there is to share
@@ -115,9 +118,9 @@ def draw(lang, t, num):
     # 7: the morning after
     s = Sheet(700, 420)
     room(s, None, 250, (560, 140))
-    s.add(guest('sorrel', 300, 400, 1.5, -1, 20), kit.person('oliver', 96, 404, 1.45, 1, -12), kit.person('alice', 596, 404, 1.45, 1, 50))
+    s.add(guest('sorrel', 300, 400, 1.5, 1, 14), kit.person('oliver', 96, 404, 1.45, 1, -12), kit.person('alice', 596, 404, 1.45, 1, 50))
     s.add(open_tin(170, 334, .9))
-    bubble(s, 318, 120, 104, 44, (290, 262), t['low'], 20)
+    bubble(s, 336, 132, 104, 44, (322, 254), t['low'], 20)
     s.save('07', lang, t['voice'])
 
     # 8: at home
