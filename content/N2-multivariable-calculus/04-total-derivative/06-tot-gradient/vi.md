@@ -1,17 +1,17 @@
 ---
 title: Con đường có ghế nghỉ
 form: 2
-quote: "Tôi đã hỏi con đường lối nào là lên. Nó bảo nó chỉ là con đường thôi."
+quote: "Tôi hỏi con đường đi lối nào thì lên. Nó bảo nó chỉ là con đường thôi."
 by: "Oliver, vừa nói vừa thở"
 ---
 
 Trong thùng có bốn mươi mốt mũi tên bằng gỗ, mũi nào cũng ghi chữ LÊN.
 
-Trụ sở chính thấy đơn đặt hàng của chi nhánh Đỉnh Núi rất hợp lý. Khách muốn biết lối nào là lên, vậy mỗi cọc một mũi tên. Người ta giở giấy chứng nhận của căn nhà gỗ ra, thấy hai độ dốc $300$ và $300$. Thế là họ sơn một mũi tên sang đông bao nhiêu thì lên bắc bấy nhiêu, rồi chép lại bốn mươi lần. Ông Edmund thử ở căn nhà gỗ, thử hai lần. Ở đó thì đúng. Vậy là ông lấy búa, đóng cho mỗi cọc một mũi.
+Trụ sở chính thấy đơn đặt hàng của chi nhánh Đỉnh Núi rất hợp lý. Khách muốn biết đi lối nào thì lên dốc, vậy mỗi cọc một mũi tên. Người ta giở giấy chứng nhận của căn nhà gỗ ra, thấy hai độ dốc $300$ và $300$. Thế là họ sơn một mũi tên sang đông bao nhiêu thì lên bắc bấy nhiêu, rồi chép lại bốn mươi lần. Ông Edmund thử ở căn nhà gỗ, thử hai lần. Ở đó thì đúng. Vậy là ông lấy búa, đóng cho mỗi cọc một mũi.
 
 Khách đầu tiên là giáo sư Abel. Ở cây cọc có tọa độ $(1{,}5;\ 1{,}5)$, ông đội mũ lên, vì ông muốn ngắm cảnh trên đỉnh. Ông theo mũi tên về phía đông bắc chừng $0{,}71$ kilômét thì đến góc bản đồ. Suốt đoạn ấy ông đi xuống. Cây cọc đứng ở độ cao $1425$ mét, còn góc $(2;2)$ chỉ cao $800$.
 
-"Trước đây tôi có lên đỉnh rồi," ông nói lúc được đưa về. "Hồi ấy nó đỡ thấp hơn."
+"Trước đây tôi có lên đỉnh rồi," ông nói lúc được đưa về. "Hồi ấy nó đâu có thấp thế này."
 
 ![Hình 1. Bản đồ với các mũi tên của trụ sở chính. Cả 41 mũi đều như nhau. Đường màu xanh là lối đi của giáo sư Abel, từ 1425 mét xuống 800 mét. Đỉnh núi nằm ở phía bên kia cây cọc của ông.](figs/01-vi.svg)
 
@@ -19,11 +19,11 @@ Mũi tên ở căn nhà gỗ thì đúng, mà bản chép của nó lại đưa 
 
 ## Hai độ dốc, một mũi tên
 
-Alice bắt đầu lại từ căn nhà gỗ. Ở đó có tấm ván vừa khít. Đi $h$ kilômét về đông và $k$ kilômét về bắc thì tấm ván lên thêm $300h+300k$ mét. Vậy ai đi một kilômét trên ván theo hướng $\mathbf u=(u_1;u_2)$ có độ dài $1$ thì lên được
+Alice bắt đầu lại từ căn nhà gỗ. Ở đó có tấm ván vừa khít. Đi trên ván $h$ kilômét về đông và $k$ kilômét về bắc thì ta lên thêm $300h+300k$ mét. Vậy ai đi một kilômét trên ván theo hướng $\mathbf u=(u_1;u_2)$ có độ dài $1$ thì lên được
 
 $$300\,u_1+300\,u_2$$
 
-Với $(\frac35;\frac45)$ thì được $180+240=420$, như trong 4.1. Nhưng đây cũng là người quen cũ từ 1.2: số đầu nhân số đầu, số sau nhân số sau, rồi cộng lại. Đó là tích vô hướng của hai mũi tên. Một mũi là hướng ta đi. Mũi kia gồm chính hai độ dốc, mà trước giờ chưa ai nhìn chúng như một mũi tên.
+Với $(\frac35;\frac45)$ thì được $180+240=420$, như trong 4.1. Nhưng trong truyện 1.2 cũng đã có những tổng như thế: số đầu nhân số đầu, số sau nhân số sau, rồi cộng lại. Đó là tích vô hướng của hai mũi tên. Một mũi là hướng ta đi. Mũi kia gồm chính hai độ dốc, mà trước giờ chưa ai nhìn chúng như một mũi tên.
 
 **Mũi tên $(300; 300)$, ghép từ độ dốc về đông và độ dốc về bắc, gọi là gradient của độ cao tại căn nhà gỗ.** Người ta viết $\nabla h(0;0)=(300;300)$. Trong cách xếp của 4.4 thì đó là hàng duy nhất của ma trận Jacobi, chỉ khác là bây giờ nó được phép chỉ về một phía. Lấy tích vô hướng của gradient với một hướng có độ dài $1$, ta được độ dốc theo hướng ấy.
 
@@ -51,7 +51,7 @@ Nếu hướng đi lệch khỏi mũi tên một góc $\varphi$ thì bóng dài 
 
 Các số đã được làm tròn. Lối xuống dốc nhất nằm ngược với lối lên dốc nhất, và con số thì bằng nhau. Trên một tấm ván phẳng, điều này cũng dễ đoán. Còn chính giữa bảng là một số $0$.
 
-![Hình 3. Mọi hướng lên dốc ở căn nhà gỗ. Theo mỗi hướng ta vẽ một mũi tên dài bằng độ dốc. Đầu các mũi tên nằm trên một đường tròn, và gradient là đường kính của nó. Vuông góc với gradient thì chẳng còn lại gì.](figs/03-vi.svg)
+![Hình 3. Mọi hướng lên dốc ở căn nhà gỗ. Theo mỗi hướng ta vẽ một mũi tên dài bằng độ dốc, tức là dài bằng cái bóng. Ánh sáng chiếu vuông góc với mỗi lối đi, nên từ đầu mỗi mũi tên nhìn hai đầu của gradient dưới một góc vuông. Theo định lý Thales, mọi đầu mũi tên đều nằm trên đường tròn nhận gradient làm đường kính. Vuông góc với gradient thì chẳng còn lại gì.](figs/03-vi.svg)
 
 ## Ghế nghỉ đặt ở đâu
 
@@ -59,15 +59,19 @@ Số $0$ trong bảng nghĩa là: đi hướng này thì không lên cũng khôn
 
 Họ thử ở cây cọc $(1;0)$, trên độ cao $1400$ mét. Ở đó độ dốc về đông là $0$, độ dốc về bắc là $300$, nên mũi tên là $(0;300)$, chỉ thẳng về bắc. Ghế phải nằm theo chiều tây đông. Oliver tìm đường mức trên bản đồ, tức là đường mà mọi chỗ trên đó đều cao $1400$ mét. Ngay tại cọc, đường ấy cũng chạy theo chiều tây đông. Đó có phải là một quy luật không?
 
-Ta đi một bước ngắn dọc theo đường mức. Bước ấy đi từ $1400$ mét đến $1400$ mét, vậy độ cao thật không thay đổi. Tấm ván thì nói khác: nó cho tích vô hướng của mũi tên với bước đi. Cả con số ấy là khe hở. Nhưng khe hở chia cho độ dài bước thì tiến về $0$, vì tấm ván vừa khít. Vậy tích vô hướng của mũi tên với hướng của bước cũng tiến về $0$. Bước càng ngắn, hướng của bước càng gần với hướng của đường mức tại cọc. Với chính hướng này, tích vô hướng bằng $0$, nghĩa là vuông góc.
+Trước hết hãy nhìn vài con số. Đi $0{,}1$ kilômét về đông, đường mức chỉ nhích lên bắc chừng $0{,}0103$. Đi $0{,}01$ thì chỉ chừng $0{,}0001$. Bước dọc theo đường mức càng ngắn thì càng đúng hướng đông.
 
-Nhìn bằng con số thì thế này. Đi $0{,}1$ kilômét về đông, đường mức chỉ nhích lên bắc chừng $0{,}0103$. Đi $0{,}01$ thì chỉ chừng $0{,}0001$.
+Còn đây là lý do. Ta đi một bước ngắn $\mathbf s$ dọc theo đường mức, dài $d$. Bước ấy đi từ $1400$ mét đến $1400$ mét, vậy độ cao thật không thay đổi. Tấm ván thì đoán rằng độ cao thay đổi một lượng bằng tích vô hướng của mũi tên với bước đi. Vậy toàn bộ con số ấy, bỏ dấu đi, chính là khe hở. Đem chia cho khoảng cách:
+
+$$\frac{\text{khe hở}}{d}=\left|\,(0;300)\cdot\frac{\mathbf s}{d}\,\right|$$
+
+Vế trái tiến về $0$, vì tấm ván vừa khít. Vậy vế phải cũng tiến về $0$. Trong đó $\frac{\mathbf s}{d}$ là hướng của bước đi, và bước càng ngắn thì hướng ấy càng gần với hướng của đường mức tại cọc. Vậy tích vô hướng của mũi tên với hướng của đường mức bằng $0$, nghĩa là vuông góc. Ở cọc khác thì mũi tên có những con số khác, còn lý do vẫn thế.
 
 ![Hình 4. Bên trái: cây cọc (1; 0) nhìn gần. Mũi tên chỉ về bắc, còn ghế nằm dọc theo đường 1400 mét. Bên phải: đèo (1; −1). Hai đường 1200 mét cắt nhau ở đó, và không có mũi tên.](figs/04-vi.svg)
 
-**Ở đâu gradient khác $0$, ở đó nó vuông góc với đường mức.** Điều kiện ấy là cần thiết. Ở đèo $(1;-1)$, cả hai độ dốc đều bằng $0$. Mũi tên là $(0;0)$, không chỉ về đâu cả, và ở đó có hai đường $1200$ mét cắt nhau. Còn ở những nơi khác, các chỗ cao bằng nhau quả thật làm thành một đường trơn: ở đây ta tạm tin như thế. Chương 8 sẽ chứng minh.
+**Hễ gradient khác $0$ thì nó vuông góc với đường mức.** Điều kiện ấy là cần thiết. Ở đèo $(1;-1)$, cả hai độ dốc đều bằng $0$. Mũi tên là $(0;0)$, không chỉ về đâu cả, và ở đó có hai đường $1200$ mét cắt nhau. Còn ở những nơi khác, các chỗ cao bằng nhau quả thật làm thành một đường trơn: ở đây ta tạm tin như thế. Chương 8 sẽ chứng minh.
 
-Đến chiều tối thì quanh đỉnh núi đã có một con đường lúc nào cũng ở độ cao $1400$ mét, cứ mỗi khúc quanh lại có một cái ghế. Ông Edmund gọi đó là Con đường có ghế nghỉ. Con đường chẳng dẫn đến đâu, và ai cũng thích.
+Đến chiều tối thì quanh đỉnh núi đã có một con đường lúc nào cũng ở độ cao $1400$ mét, cứ mỗi khúc quanh lại có một cái ghế. Ông Edmund gọi đó là Con đường có ghế nghỉ.
 
 ## Bốn mươi mốt mũi tên khác nhau
 
@@ -84,42 +88,42 @@ Rồi họ làm cái việc mà trụ sở chính đã tránh. Họ tính cho m�
 
 Trong $41$ cọc, mũi tên in sẵn chỉ đúng ở năm cọc: căn nhà gỗ và bốn cọc gần nhất quanh nó. Ở cọc của giáo sư Abel, đáng ra nó phải chỉ về phía ngược hẳn lại.
 
-Hãy nhìn thêm cây cọc $(1{,}5;\ 0{,}5)$. Đỉnh núi nằm đúng ở phía tây bắc của nó, vậy mà mũi tên lại ngả về phía tây nhiều hơn. Mũi tên không biết đỉnh núi ở đâu. Nó chỉ biết mặt đất ở cọc của mình, và nó nói lối nào dốc nhất **ở đây**. Ai muốn nhờ nó thì đi vài bước lại phải hỏi lại.
+Hãy nhìn thêm cây cọc $(1{,}5;\ 0{,}5)$. Đỉnh núi nằm đúng ở phía tây bắc của nó, vậy mà mũi tên lại ngả về phía tây nhiều hơn. Mũi tên chỉ nói được lối nào dốc nhất **ở đây**, ngay tại cọc của nó. Ai muốn nhờ nó thì đi vài bước lại phải hỏi lại. Ở góc $(-2;-2)$, mũi tên còn chỉ ra ngoài bản đồ. Góc ấy cao $1600$ mét, bằng đỉnh núi, và bên ngoài mép mặt đất vẫn lên tiếp.
 
-![Hình 5. Các mũi tên đúng, mỗi mũi ở cọc của mình và dài theo độ dốc ở đó. Chúng vuông góc với các đường mức. Bốn cọc không có mũi tên: đỉnh, chỗ trũng và hai đèo.](figs/05-vi.svg)
+![Hình 5. Các mũi tên đúng, mỗi mũi ở cọc của mình và dài theo độ dốc ở đó. Chúng vuông góc với các đường mức. Có mũi chỉ ra ngoài bản đồ, vì mặt đất bên ngoài mép còn lên nữa. Bốn cọc không có mũi tên: đỉnh, chỗ trũng và hai đèo.](figs/05-vi.svg)
 
-Bốn tấm biển còn để trống: ở đỉnh, ở chỗ trũng và ở hai đèo. Trụ sở chính gửi thư hỏi ở đó thì lối nào là lên. Ông Edmund đóng luôn bức thư vào cây cọc trên đỉnh, và đó là tấm biển.
+Bốn tấm biển còn để trống: ở đỉnh, ở chỗ trũng và ở hai đèo. Trụ sở chính gửi thư hỏi từ những chỗ ấy thì đi lối nào mới lên dốc. Ông Edmund đóng luôn bức thư vào cây cọc trên đỉnh, và đó là tấm biển.
 
 ::: {.verse}
 **Người khách và mũi tên**
 
 | Hỏi rằng: "Lên dốc lối nào?"
-| "Từ đây thì phía ấy cao," người rằng.
+| "Từ đây thì phía *kia* cao," người rằng.
 | Khách mang câu ấy băng băng,
 | Một giờ sau xuống ngang bằng đáy khe.
 | Chữ *kia* khách nhớ mang về,
-| Chữ *đây* bỏ lại bên hè nhà ông.
+| Chữ *đây* quên bẵng bên hè người ta.
 :::
 
 ## Mũi tên nằm trên bản đồ
 
-Còn thừa một cây sào để treo cờ của hãng. Sào phải dựng ở căn nhà gỗ, vuông góc với mặt đất. Oliver định cho nó ngả theo mũi tên, vì đằng nào mũi tên cũng vuông góc với một thứ gì đấy. Nhưng với thứ gì? Nó vuông góc với một đường trên bản đồ, và bản thân nó cũng nằm trên bản đồ. Mũi tên có hai con số, còn cây sào giữa trời thì có ba.
+Còn thừa một cây sào để treo cờ của hãng. Sào phải dựng ở căn nhà gỗ, vuông góc với mặt đất. Oliver định cho nó ngả theo mũi tên. Nhưng mũi tên nằm bẹp trên bản đồ. Nó có hai con số, còn cây sào giữa trời thì có ba.
 
 Mặt đất ở căn nhà gỗ là tấm ván. Tính bằng kilômét, độ cao của ván phía trên chỗ $(x;y)$ là
 
 $$z=1{,}2+0{,}3\,x+0{,}3\,y$$
 
-Mặt phẳng này gọi là **mặt phẳng tiếp xúc** của ngọn núi tại căn nhà gỗ, chỉ có cái tên là mới. Trên đó có hai lối đi $(1;0;0{,}3)$ và $(0;1;0{,}3)$. Cây sào phải vuông góc với cả hai. Mũi tên $(-0{,}3;\ -0{,}3;\ 1)$ làm được việc ấy: cả hai tích vô hướng đều là $-0{,}3+0{,}3=0$. Vậy cây sào ngả về tây nam, ra phía ngoài sườn dốc, lệch chừng $23$ độ so với phương thẳng đứng. Một mũi tên vuông góc với mặt phẳng gọi là **vector pháp tuyến**. Chữ "pháp" ở đây không dính gì đến pháp luật, "pháp tuyến" chỉ có nghĩa là đường vuông góc. Hai số đầu của nó là gradient đổi dấu.
+Đây chính là **mặt phẳng tiếp xúc** (tiếp diện) của 4.3, lần này là của ngọn núi tại căn nhà gỗ. Trên đó có hai lối đi $(1;0;0{,}3)$ và $(0;1;0{,}3)$. Cây sào phải vuông góc với cả hai. Mũi tên $(-0{,}3;\ -0{,}3;\ 1)$ làm được việc ấy: cả hai tích vô hướng đều là $-0{,}3+0{,}3=0$. Vậy cây sào ngả về tây nam, ra phía ngoài sườn dốc, lệch chừng $23$ độ so với phương thẳng đứng. Một mũi tên vuông góc với mặt phẳng gọi là **vector pháp tuyến** của mặt phẳng ấy. Ở đây, hai số đầu của nó là gradient đổi dấu.
 
-![Hình 6. Tấm ván, cây sào và mũi tên ở căn nhà gỗ. Bên trái là hình trong không gian, bản đồ nằm bên dưới. Bên phải là nhát cắt thẳng đứng từ tây nam sang đông bắc: cây sào vuông góc với tấm ván, còn mũi tên nằm bẹp trên bản đồ.](figs/06-vi.svg)
+![Hình 6. Tấm ván, cây sào và mũi tên ở căn nhà gỗ. Bên trái là hình trong không gian, bản đồ nằm bên dưới. Đường mảnh chạy ngang bản đồ là hướng của đường mức tại căn nhà gỗ. Bên phải là nhát cắt thẳng đứng từ tây nam sang đông bắc: cây sào vuông góc với tấm ván, còn mũi tên nằm bẹp trên bản đồ.](figs/06-vi.svg)
 
 ## Con đường đã đi
 
 ![Hình 7. Hai độ dốc đã trở thành những gì.](figs/07-vi.svg)
 
-Buổi chiều giáo sư Abel lên đến đỉnh. Trên đường đi ông đọc không sót mũi tên nào, và ở cây cọc cuối cùng ông đứng tìm mũi tên rất lâu.
+Chiều hôm sau, giáo sư Abel lên đến đỉnh. Trên đường đi ông đọc không sót mũi tên nào, và ở cây cọc cuối cùng ông đứng tìm mũi tên rất lâu.
 
-Bạn hãy thử trên bàn bếp. Kê một vật nhỏ dưới một góc cái thớt cho thớt nghiêng đi, rồi đặt lên đó một cây bút chì tròn. Đặt theo phần lớn các hướng thì bút lăn mất. Hãy xoay cho đến khi nó chịu nằm yên. Lúc ấy bút chỉ về phía nào?
+Bạn hãy thử trên bàn bếp. Kê một vật nhỏ dưới một góc cái thớt cho thớt nghiêng đi, rồi đặt lên đó một cây bút chì tròn. Đặt theo phần lớn các hướng thì bút lăn mất. Hãy xoay cho đến khi nó chịu nằm yên. Lúc ấy bút chỉ về phía nào? Lời giải nằm trong xưởng ở 4.7.
 
 ## Bí mật toán học
 
@@ -139,7 +143,7 @@ Bạn hãy thử trên bàn bếp. Kê một vật nhỏ dưới một góc cái
 >
 > Gọi hai độ dốc là $p$ và $q$ thì $(p;\ q;\ -1)$ là một vector pháp tuyến của mặt phẳng ấy, và $(-p;\ -q;\ 1)$ cũng vậy.
 
-Cách đọc các ký hiệu: $\nabla f$ đọc là "gradient của f" hoặc "nabla f". $\lVert\ \rVert$ là độ dài của mũi tên, dấu chấm là tích vô hướng. Nếu có ba chữ hoặc nhiều hơn thì gradient có bấy nhiêu số, và những quy tắc đầu vẫn giữ nguyên.
+Cách đọc các ký hiệu: $\nabla f$ đọc là "gradient của f" hoặc "nabla f". $\lVert\ \rVert$ là độ dài của mũi tên, dấu chấm là tích vô hướng. Nếu có ba biến hoặc nhiều hơn thì gradient có bấy nhiêu số, và các quy tắc về độ dốc vẫn giữ nguyên.
 
 ## Sổ tay của Alice
 
@@ -153,7 +157,7 @@ Cách đọc các ký hiệu: $\nabla f$ đọc là "gradient của f" hoặc "n
 
 ## Thử nghĩ xem
 
-1. Cho $f(x,y)=x^2+2y^2$. Gradient tại $(1;\ 0{,}5)$ là gì? Ở đó đi hướng nào thì lên nhanh nhất, độ dốc bao nhiêu, và mặt phẳng tiếp xúc là gì?
+1. Cho $f(x;y)=x^2+2y^2$. Gradient tại $(1;\ 0{,}5)$ là gì? Ở đó đi hướng nào thì lên nhanh nhất, độ dốc bao nhiêu, và mặt phẳng tiếp xúc là gì?
 2. Sườn tuyết trong 4.3 có độ cao $xy$. Ở cọc $(2;1)$, lối lên dốc nhất đi về phía nào? Một người trượt tuyết muốn đi ngang qua đó mà không lên cũng không xuống. Người ấy có thể đi theo những hướng nào?
 3. Trên bản đồ có chỗ các đường mức nằm sít nhau, có chỗ nằm xa nhau. Mỗi đường cao hơn đường trước $100$ mét. Ở chỗ nào gradient dài hơn?
 

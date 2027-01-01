@@ -19,11 +19,11 @@ The arrow at the hut is right, and its copy sends a man down by $625$ metres. Wh
 
 ## Two slopes, one arrow
 
-Alice began again at the hut. There a board fits. So a step of $h$ kilometres to the east and $k$ to the north lifts the board by $300h+300k$ metres. If one goes one kilometre on the board, in the direction $\mathbf u=(u_1,u_2)$ of length $1$, one climbs
+Alice began again at the hut. There a board fits. So on a step of $h$ kilometres to the east and $k$ to the north one rises on the board by $300h+300k$ metres. If one goes one kilometre on the board, in the direction $\mathbf u=(u_1,u_2)$ of length $1$, one climbs
 
 $$300\,u_1+300\,u_2$$
 
-For $(\frac35,\frac45)$ this is $180+240=420$, as in 4.1. But it is also an old friend from 1.2: first times first, second times second, and both added. That is the dot product of two arrows. One of them is the direction in which one walks. The other consists of the two slopes, and nobody had looked at them as an arrow before.
+For $(\frac35,\frac45)$ this is $180+240=420$, as in 4.1. But the tale 1.2 had such sums too: first times first, second times second, and both added. That is the dot product of two arrows. One of them is the direction in which one walks. The other consists of the two slopes, and nobody had looked at them as an arrow before.
 
 **The arrow $(300, 300)$, made of the slopes to the east and to the north, is called the gradient of the height at the hut.** One writes $\nabla h(0,0)=(300,300)$. In the order of 4.4 it is the only row of the Jacobian matrix, and now it is allowed to point somewhere. For each direction of length $1$, its dot product with the direction is the slope.
 
@@ -51,7 +51,7 @@ If the direction is turned by the angle $\varphi$ away from the arrow, the shado
 
 The numbers are rounded. The steepest way down lies opposite the steepest way up, and with the same number. That one could have guessed on a flat board. And in the middle of the table stands a $0$.
 
-![Figure 3. All uphill directions at the hut. In each direction goes an arrow that is as long as the slope. The tips lie on a circle, and the gradient is its diameter. Square to the gradient nothing is left.](figs/03-en.svg)
+![Figure 3. All uphill directions at the hut. In each direction goes an arrow that is as long as the slope, that is, as long as the shadow. The light falls square to each way, so each tip makes a right angle with the two ends of the gradient. By the theorem of Thales, all tips lie on the circle that has the gradient as its diameter. Square to the gradient nothing is left.](figs/03-en.svg)
 
 ## Where the benches stand
 
@@ -59,15 +59,19 @@ A $0$ in the table means: here one neither rises nor falls. Now Edmund had a use
 
 They tried it at the post $(1,0)$, at $1400$ metres. There the slope to the east is $0$ and the slope to the north $300$, so the arrow is $(0,300)$ and points straight to the north. The bench must go from west to east. Oliver looked for the contour line on the map, the line on which everything lies at $1400$ metres. At the post it runs from west to east too. Is that a law?
 
-Take a short step along the line. It leads from $1400$ metres to $1400$ metres, so the true change is $0$. The board says something else, namely the dot product of the arrow with the step. All of that is gap. But divided by the length of the step, the gap goes to $0$, because the board fits. So the dot product of the arrow with the direction of the step goes to $0$ as well. The directions of shorter and shorter steps come nearer and nearer to the direction of the line at the post. With this direction the dot product is $0$, and that means: square.
+First with numbers. After $0.1$ kilometres to the east the line has gone only about $0.0103$ to the north, and after $0.01$ only about $0.0001$. The shorter the step along the line, the more exactly it goes east.
 
-With numbers it looks like this. After $0.1$ kilometres to the east the line has gone only about $0.0103$ to the north, and after $0.01$ only about $0.0001$.
+Now the reason. Take a short step $\mathbf s$ along the line, and call its length $d$. It leads from $1400$ metres to $1400$ metres, so the true change is $0$. The board foretells the dot product of the arrow with the step. So the gap is this whole number, without its sign. Divide it by the distance:
+
+$$\frac{\text{gap}}{d}=\left|\,(0,300)\cdot\frac{\mathbf s}{d}\,\right|$$
+
+The left side goes to $0$, because the board fits. So the right side goes to $0$ too. There $\frac{\mathbf s}{d}$ is the direction of the step, and for shorter and shorter steps it goes to the direction of the line at the post. So the dot product of the arrow with the direction of the line is $0$, and that means: square. At other posts the arrow has other numbers, and the reason stays the same.
 
 ![Figure 4. Left: the post (1, 0) from close up. The arrow points to the north, and the bench stands along the line of 1400 metres. Right: the pass (1, −1). Two lines of 1200 metres cross there, and there is no arrow.](figs/04-en.svg)
 
 **Where the gradient is not $0$, it stands square to the contour line.** The condition is needed. At the pass $(1,-1)$ both slopes are $0$. The arrow is $(0,0)$, it has no direction, and there two lines of $1200$ metres cross. That elsewhere the places of equal height really do form a smooth line, we trust here. Chapter 8 proves it.
 
-By evening a path with a bench at every bend ran around the summit, always at $1400$ metres. Edmund calls it the Path with the Benches. It leads nowhere, and it is much liked.
+By evening a path with a bench at every bend ran around the summit, always at $1400$ metres. Edmund calls it the Path with the Benches.
 
 ## Forty-one different arrows
 
@@ -84,9 +88,9 @@ Then they did what the head office had saved itself. For each post they calculat
 
 The printed arrow had pointed the right way at five posts out of $41$: at the hut and at its four nearest neighbours. At the post of Professor Abel it should have pointed exactly the other way.
 
-Look also at the post $(1.5,\ 0.5)$. The summit lies exactly to the northwest of it, but the arrow points more to the west. It does not know the summit. It knows only the ground at its own post, and it says which way is the steepest **here**. Whoever wants to use it must ask again after a few steps.
+Look also at the post $(1.5,\ 0.5)$. The summit lies exactly to the northwest of it, but the arrow points more to the west. An arrow says only which way is the steepest **here**, at its own post. Whoever wants to use it must ask again after a few steps. At the corner $(-2,-2)$ the arrow even points off the map. This corner lies at $1600$ metres, as high as the summit, and behind it the ground goes on rising.
 
-![Figure 5. The right arrows, each at its post and as long as the slope there. They stand square to the lines. Four posts have no arrow: the summit, the hollow and the two passes.](figs/05-en.svg)
+![Figure 5. The right arrows, each at its post and as long as the slope there. They stand square to the lines. Some point off the map, because the ground rises behind the edge. Four posts have no arrow: the summit, the hollow and the two passes.](figs/05-en.svg)
 
 Four boards stayed without an arrow: at the summit, at the hollow, and at the two passes. The head office asked in writing which way was up there. Edmund nailed the letter to the summit post, and that is the sign.
 
@@ -98,31 +102,31 @@ Four boards stayed without an arrow: at the summit, at the hollow, and at the tw
 | He thanked the man and took the words
 |     Along with him elsewhere.
 |
-| An hour later he was low
-|     And sitting in the snow.
-| The *there* he'd carried all the way.
+| An hour later, down the hill,
+|     He sat down in the snow.
+| He had the *there* beside him still.
 |     The *here* he had let go.
 :::
 
 ## The arrow lies on the map
 
-One pole was left over, for the flag of the firm. It was to stand at the hut, square to the ground. Oliver wanted to lean it along the arrow, since the arrow was square to something anyway. But to what? It is square to a line on the map, and it lies on the map itself. It has two numbers, and a pole in the open air has three.
+One pole was left over, for the flag of the firm. It was to stand at the hut, square to the ground. Oliver wanted to lean it along the arrow. But the arrow lies flat on the map. It has two numbers, and a pole in the open air has three.
 
 The ground at the hut is the board. In kilometres, its height above the place $(x,y)$ is
 
 $$z=1.2+0.3\,x+0.3\,y$$
 
-This flat thing is called the **tangent plane** of the mountain at the hut, and only the name is new. On it lie the ways $(1,0,0.3)$ and $(0,1,0.3)$. The pole must be square to both. $(-0.3,\ -0.3,\ 1)$ does it: the dot products are $-0.3+0.3=0$, twice. So the pole leans to the southwest, away from the slope, by about $23$ degrees from the upright. An arrow that is square to a plane is called a **normal vector**, and here "normal" means "square to" and not "usual". Its first two numbers are the gradient with the signs turned.
+This is the **tangent plane** of 4.3, now for the mountain at the hut. On it lie the ways $(1,0,0.3)$ and $(0,1,0.3)$. The pole must be square to both. $(-0.3,\ -0.3,\ 1)$ does it: the dot products are $-0.3+0.3=0$, twice. So the pole leans to the southwest, away from the slope, by about $23$ degrees from the upright. An arrow that is square to a plane is called a **normal vector** of the plane. Here its first two numbers are the gradient with the signs turned.
 
-![Figure 6. The board, the pole and the arrow at the hut. Left in space, with the map below. Right the upright cut from southwest to northeast: the pole is square to the board, and the arrow lies flat on the map.](figs/06-en.svg)
+![Figure 6. The board, the pole and the arrow at the hut. Left in space, with the map below. The thin line across the map is the direction of the contour line at the hut. Right the upright cut from southwest to northeast: the pole is square to the board, and the arrow lies flat on the map.](figs/06-en.svg)
 
 ## The road so far
 
 ![Figure 7. What the two slopes have become.](figs/07-en.svg)
 
-Professor Abel reached the summit in the afternoon. He had read every arrow on his way, and at the last post he looked for one a long time.
+The next afternoon Professor Abel reached the summit. He had read every arrow on his way, and at the last post he looked for one a long time.
 
-Try it at the kitchen table. Push something under one corner of a chopping board, so that it leans, and lay a round pencil on it. In most directions the pencil rolls away. Turn it until it stays. Which way is it pointing now?
+Try it at the kitchen table. Push something under one corner of a chopping board, so that it leans, and lay a round pencil on it. In most directions the pencil rolls away. Turn it until it stays. Which way is it pointing now? The workshop in 4.7 has the answer.
 
 ## The mathematical secret
 
@@ -142,7 +146,7 @@ Try it at the kitchen table. Push something under one corner of a chopping board
 >
 > With $p$ and $q$ for the two slopes, $(p,\ q,\ -1)$ is a normal vector of it, and so is $(-p,\ -q,\ 1)$.
 
-How to read the signs: $\nabla f$ is read "gradient of f" or "nabla f". $\lVert\ \rVert$ is the length of an arrow, and the dot is the dot product. With three or more letters the gradient has as many numbers as there are letters, and the first rules stay as they are.
+How to read the signs: $\nabla f$ is read "gradient of f" or "nabla f". $\lVert\ \rVert$ is the length of an arrow, and the dot is the dot product. With three or more variables the gradient has as many numbers as there are variables, and the rules for the slopes stay the same.
 
 ## Alice's notebook
 

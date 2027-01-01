@@ -24,7 +24,7 @@ TEXT = {
                 'A flat board on the mountain with a pole square to it, and below it the map with the arrow. Beside it the same as an upright cut',
                 'Six steps: two slopes, one arrow, its shadow, the steepest way up, the contour line, the place counts']),
     'vi': dict(
-        N='B', E='Đ', km='km', top='đỉnh', abel='1425 m', low='800 m', shadow='bóng: 420', long='mũi tên: 424', walk='hướng (3/5; 4/5)', dec=['độ dốc, tính bằng', 'mét mỗi kilômét'],
+        N='bắc', E='đông', km='km', top='đỉnh', abel='1425 m', low='800 m', shadow='bóng: 420', long='mũi tên: 424', walk='hướng (3/5; 4/5)', dec=['độ dốc, tính bằng', 'mét mỗi kilômét'],
         gradient='gradient: 424', flat='0', both='300', post='cọc (1; 0)', bench='ghế', line='1400 m', passes='đèo (1; −1)', same='1200 m', one='cọc nào cũng một mũi tên ấy', own='mỗi cọc một mũi tên riêng',
         hollow='chỗ trũng', pas='đèo', board='tấm ván', pole='cây sào', arrow='mũi tên', map='bản đồ', sw='tây nam', ne='đông bắc',
         road=[('Hai độ dốc', 'về đông và về bắc'), ('Một mũi tên', 'gradient'), ('Cái bóng', 'độ dốc theo một hướng'), ('Lối lên dốc nhất', 'theo mũi tên'), ('Đường mức', 'vuông góc với mũi tên'), ('Nhớ nói ở đâu', 'cọc khác, mũi tên khác')],
@@ -149,7 +149,7 @@ def five(s, t, num):
         a, b = (float(v) for v in arrow(x, y))
         x, y = float(x), float(y)
         if a or b:
-            m.arrow((x, y), (x + a * .00054, y + b * .00054), ORANGE, 2.5, 7)
+            m.arrow((x, y), (x + a * .0007, y + b * .0007), ORANGE, 2.5, 7)
             m.dot(x, y, INK, 3.5)
         else:
             s.ring(*m.at(x, y), 7, 7, RED, 2.5, '')
@@ -179,8 +179,13 @@ def six(s, t, num):
     s.text(a - 10, c + 4, t['pole'], at='end')
     a, c = q.at(b, b, .9 + .6 * b)
     s.text(a + 8, c - 8, t['board'], at='start')
-    a, c = q.at(.42, .42, 0)
-    s.text(a + 10, c + 2, t['arrow'], at='start')
+    a, c = q.at(.21, .21, 0)
+    s.text(a + 10, c + 22, t['arrow'])
+    # north and east on the lying map
+    for (x, y), key, dx, dy in (((0, .2), 'N', 4, -5), ((.2, 0), 'E', 6, 8)):
+        (a, c), (e, f) = q.at(0, 0, 0), q.at(x, y, 0)
+        s.arrow(284, 360, 284 + e - a, 360 + f - c, GREY, 1.5, head=7)
+        s.text(284 + e - a + dx, 360 + f - c + dy, t[key], at='start', size=14, bold=True)
     a, c = q.at(-r, -r, 0)
     s.text(a + 30, c + 30, t['map'], GREY, size=14)
     # the upright cut, with the same scale in both directions
@@ -214,7 +219,7 @@ def six(s, t, num):
 
 
 def draw(lang, t, num):
-    for name, size, picture in (('01', 466, one), ('02', 400, two), ('03', 400, three), ('04', 384, four), ('05', 490, five), ('06', 388, six)):
+    for name, size, picture in (('01', 466, one), ('02', 400, two), ('03', 400, three), ('04', 384, four), ('05', 498, five), ('06', 388, six)):
         s = Sheet(700, size)
         picture(s, t, num)
         s.save(name, lang, t['titles'][int(name) - 1])

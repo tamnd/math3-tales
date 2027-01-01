@@ -40,6 +40,12 @@ if __name__ == '__main__':
     assert sorted(q for q in POSTS if arrow(*q) == (0, 0)) == [(-1, -1), (-1, 1), (1, -1), (1, 1)]
     up = [q for q in POSTS if arrow(*q)[0] > 0 and arrow(*q)[0] == arrow(*q)[1]]
     print('posts at which the printed arrow is right:', [tuple(map(float, q)) for q in up])
+    # the corner behind the hollow is as high as the summit, and the ground goes on rising there
+    assert height(-2, -2) == 1600 == height(1, 1) and arrow(-2, -2) == (-900, -900) and height(F(-21, 10), F(-21, 10)) > 1600
+    # the tips of Figure 3 see the gradient under a right angle
+    for v in range(-75, 76, 15):
+        x, y = (slope((0, 0), v) * g(radians(45 + v)) for g in (cos, sin))
+        assert abs(x * (300 - x) + y * (300 - y)) < 1e-6
     # the contour line at (1, 0)
     for t, y in ((.1, .0103), (.01, .0001)):
         assert round(level(t), 4) == y and abs(height(1 + t, level(t)) - 1400) < 1e-9
