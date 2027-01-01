@@ -1,74 +1,89 @@
-"""Checks each number of N2 2.3: the hundred holes in the cheese, the six cuts, the puzzles and the goats of the play."""
+"""The numbers of N2 2.3: the dream of the endless herd, the folded map, the rings picked from it, and five meadows."""
 from fractions import Fraction as F
 from math import cos, hypot, pi, sin, sqrt
+from random import Random
+
+SHEET = 256  # steps, the side of the map; the middle post is in its middle
+BUSY = (42, 54)  # a place at which the goat of the third evening comes by again and again
+OTHER = (-44, -34)
+SEED = 118
 
 
-def goat(k):
-    """The place of sound k in metres from the post: sixty thistles, and then in turn the post and the hay rack."""
-    if k <= 60:
-        r, a = 95*sqrt(k*0.7548777 % 1), 2*pi*(k*0.5698403 % 1)
-        return 125+r*cos(a), 130+r*sin(a)
-    j = F(k-59, 2) if k % 2 else F(k-60, 2)
-    return (-120/j, -160/j) if k % 2 else (200-80/j, -100+60/j)
+def wander(n=2000):
+    """The rings of the third evening. Alice sees no rule; the program needs one."""
+    dice, rings = Random(SEED), []
+    for k in range(1, n + 1):
+        mood = dice.randrange(3)
+        if mood == 0:
+            far, turn = 42 * dice.random() / (k / 3) ** .25, 2 * pi * dice.random()
+            x, y = BUSY[0] + far * cos(turn), BUSY[1] + far * sin(turn)
+        elif mood == 1:
+            far, turn = 44 * dice.random() / (k / 3 + 1) ** .1, 2 * pi * dice.random()
+            x, y = OTHER[0] + far * cos(turn), OTHER[1] + far * sin(turn)
+        else:
+            far, turn = 97 * sqrt(dice.random()), 2 * pi * dice.random()
+            x, y = far * cos(turn), far * sin(turn)
+        rings.append((x, y))
+    return rings
 
 
-NOON = [goat(k) for k in range(1, 101)]
-assert all(hypot(*p) < 300 for p in NOON)
+def squares(place, folds):
+    """The squares (left, lower, side) with this place in them, after 0, 1, 2 and more folds."""
+    x, y, side = -SHEET // 2, -SHEET // 2, F(SHEET)
+    out = [(F(x), F(y), side)]
+    for _ in range(folds):
+        x, y, side = out[-1]
+        side /= 2
+        out.append((x + side * (place[0] >= x + side), y + side * (place[1] >= y + side), side))
+    return out
 
 
-def count(keep): return sum(1 for p in NOON if keep(*p))
+def inside(p, square):
+    x, y, side = square
+    return x <= p[0] <= x + side and y <= p[1] <= y + side
 
 
-assert [count(lambda x, y: x > 0 < y), count(lambda x, y: x < 0 < y), count(lambda x, y: x < 0 > y), count(lambda x, y: x > 0 > y)] == [60, 0, 20, 20]
-assert goat(61) == (-120, -160) and goat(63) == (-60, -80) and goat(62) == (120, -40)
-assert 100/50 == 2 and 60*60/50 == 72  # fifty sounds in an hour: noon is sound 100, and 72 minutes after ten is 11:12
-
-# the six cuts: the piece at the post, its side in metres and in centimetres on the cheese, the holes until noon
-rows = []
-for cut in range(1, 7):
-    side = F(600, 2**cut)
-    rows.append((float(side), sum(1 for x, y in NOON if -side < x < 0 and -side < y < 0)))
-assert rows == [(300, 20), (150, 19), (75, 18), (37.5, 16), (18.75, 12), (9.375, 3)]
-assert round(9.375/20, 2) == 0.47 and round(9.375*sqrt(2), 1) == 13.3  # one centimetre is twenty metres
-assert all(-9.375 < v < 0 for k in (101, 103, 105) for v in goat(k))
-assert min(n for n in range(1, 30) if 600/2**n*sqrt(2) < 1) == 10  # ten cuts for a pace
-
-# the puzzles
-assert all(hypot(k, 1/k) < hypot(k+1, 1/(k+1)) for k in range(1, 50))
-assert 4*(F(1, 4)) == 1 and 100/4 == 25
-
-# the play: three goats in a square from -1 to 1, with the holes in the quarters after 100, 1000 and 10000 sounds
-def blob(k, x, y, r): return x+r*sqrt(k*0.7548777 % 1)*cos(2*pi*(k*0.5698403 % 1)), y+r*sqrt(k*0.7548777 % 1)*sin(2*pi*(k*0.5698403 % 1))  # noqa: E302
+def pick(rings, nest):
+    """One ring from each square, always with a larger number than the one before."""
+    numbers, k = [], 0
+    for square in nest:
+        k = next(m for m in range(k + 1, len(rings) + 1) if inside(rings[m - 1], square))
+        numbers.append(k)
+    return numbers
 
 
-def one(k):
-    if k <= 60:
-        return blob(k, .5, .5, .4)
-    j = (k-60+k % 2)/2
-    return (-.4/j, -.53/j) if k % 2 else (.67-.27/j, -.33+.2/j)
+RINGS = wander()
+NEST = squares(BUSY, 6)
+PICKED = pick(RINGS, NEST[1:])
+COUNTS = {name: sum(a * x > 0 and b * y > 0 for x, y in RINGS[:100]) for name, a, b in (('NE', 1, 1), ('NW', -1, 1), ('SW', -1, -1), ('SE', 1, -1))}
 
 
-def two(k):
-    if k <= 60:
-        return blob(k, .5, -.5, .4)
-    if k <= 600:
-        return blob(k, -.75, .75, .2)
-    n = k-600
-    return -.36+.3/sqrt(n)*cos(n), .3+.25/sqrt(n)*sin(n)
+def diagonal(folds):
+    return SHEET / 2 ** folds * sqrt(2)
 
 
-def three(k): return 2*(k*0.7548777 % 1)-1, 2*(k*0.5698403 % 1)-1
-
-
-def quarters(f, n):
-    c = [0, 0, 0, 0]
-    for k in range(1, n+1):
-        x, y = f(k)
-        c[(2 if y < 0 else 0)+(1 if x > 0 else 0)] += 1
-    return c
-
-
-assert quarters(one, 100) == [0, 60, 20, 20] and quarters(one, 10000) == [0, 60, 4970, 4970]
-assert quarters(two, 100) == [40, 0, 0, 60] and quarters(two, 10000) == [9940, 0, 0, 60]
-assert all(2400 < c < 2600 for c in quarters(three, 10000))
-print('N2 2.3: all numbers are right')
+if __name__ == '__main__':
+    # the dream: one sheep in each small square at most
+    assert 200 * 2 == 400 and 400 * 400 == 160000 and round(hypot(.5, .5), 2) == .71 and .5 ** 2 + .5 ** 2 < 1
+    # the map
+    assert all(hypot(*p) < 100 for p in RINGS) and sum(COUNTS.values()) == 100
+    assert COUNTS == {'NE': 41, 'NW': 9, 'SW': 42, 'SE': 8} and PICKED == [5, 7, 11, 16, 67, 114]
+    assert [float(F(SHEET, 2 ** j)) for j in (1, 2, 3, 8, 12)] == [128, 64, 32, 1, .0625]
+    assert [round(diagonal(j), 2) for j in (1, 2, 3, 8, 12)] == [181.02, 90.51, 45.25, 1.41, .09]
+    # the picked rings: from number j on they are in square j, so they are no farther apart than its diagonal
+    for j, _ in enumerate(PICKED):
+        late = [RINGS[k - 1] for k in PICKED[j:]]
+        assert all(hypot(p[0] - q[0], p[1] - q[1]) <= diagonal(j + 1) for p in late for q in late)
+    # Oliver's two lists: the goat goes to and fro between (40, 30) and (-40, -30)
+    assert hypot(40 - 40, 30 + 30) == 60 and hypot(40 + 40, -30 + 30) == 80
+    # the meadows from which a bell can get away
+    assert all(hypot(k + 1 - k, 0) == 1 for k in range(1, 9)) and all(F(k) * F(100, k) == 100 for k in range(1, 50))
+    assert hypot(60, 80) == 100
+    # finitely many of the discs with the radii 100 (1 - 1/k) miss a place of the open meadow
+    for n in (2, 10, 1000):
+        largest = 100 * (1 - F(1, n))
+        assert largest < (largest + 100) / 2 < 100
+    assert 100 * (1 - F(1, 2)) == 50 and 100 * (1 - F(1, 4)) == 75 and 100 * (1 - F(1, 10)) == 90
+    # the questions
+    assert [round(cos(pi * k)) for k in (1, 2, 3, 4)] == [-1, 1, -1, 1]
+    print('ok')
