@@ -14,8 +14,8 @@ TEXT = {
         board='the board', gone='cut out', tent='the tent', slab='slice at z', side='side 2√(1 − z²)', squares='squares', rings='rings and pieces',
         titles=['Four bills and a net with four strips', 'A hundred grains on a quarter disc', 'A potato in slices', 'The board and the tent', 'A round floor, measured in two ways']),
     'vi': dict(
-        east='đông', north='bắc', under='tổng dưới {}', over='tổng trên {}', bills='bốn tờ hóa đơn, tính bằng mét khối', cut='nhát {}', cm2='{} cm²', lie='củ khoai nhìn từ bên cạnh', paper='ba nhát cắt trên giấy',
-        board='tấm ván', gone='cắt bỏ', tent='cái lều', slab='lát ở độ cao z', side='cạnh 2√(1 − z²)', squares='ô vuông', rings='vòng và múi',
+        east='đông', north='bắc', under='tổng dưới {}', over='tổng trên {}', bills='bốn tờ hóa đơn, tính bằng mét khối', cut='mặt cắt {}', cm2='{} cm²', lie='củ khoai nhìn từ bên cạnh', paper='ba mặt cắt trên giấy',
+        board='tấm ván', gone='cắt bỏ', tent='cái lều', slab='mặt cắt tại z', side='cạnh 2√(1 − z²)', squares='ô vuông', rings='vòng và múi',
         titles=['Bốn tờ hóa đơn và tấm lưới bốn dải', 'Một trăm hạt thóc và một phần tư hình tròn', 'Củ khoai tây cắt lát', 'Tấm ván và cái lều', 'Một cái sàn tròn, đo bằng hai cách']),
 }
 
@@ -26,18 +26,17 @@ def circle(s, x, y, r, fill='none', stroke=BLUE, width=2, opacity=1):
 
 def bills(t, num):
     s = Sheet(700, 430)
-    r, n = Room(s, 190, 220, 180, 95), 4
+    n = 4
     cells = [(i / n, j / n, (i + 1) / n, (j + 1) / n) for i in range(n) for j in range(n)]
-    r.floor(1, 1, n, n)
-    r.boxes([(*c, c[0]**2 + c[1]**2) for c in cells if c[0] + c[1] > 0], strength=.3)
-    for a, b, c, d in cells:
-        z = c * c + d * d
-        s.poly([r(a, b, z), r(c, b, z), r(c, d, z), r(a, d, z)], ORANGE, ORANGE, 1.2, .28)
-    r.names(1, 1, t['east'], t['north'])
+    for x0, k, colour in ((30, 0, BLUE), (375, 2, ORANGE)):  # a box up to the lowest and a box up to the highest place of each field
+        r = Room(s, x0, 205, 165, 90)
+        r.floor(1, 1, n, n)
+        r.boxes([(*c, c[k]**2 + c[k + 1]**2) for c in cells if c[k] + c[k + 1] > 0], strength=.25, colour=colour)
+        r.names(1, 1, t['east'], t['north'])
 
-    def x(v): return 90 + 540 * v
+    def x(v): return 90 + 500 * v
     y = 370
-    s.rect(x(float(low(n))), y - 14, 540 * float(high(n) - low(n)), 28, SIDE, None)
+    s.rect(x(float(low(n))), y - 14, 500 * float(high(n) - low(n)), 28, SIDE, None)
     s.line(x(0), y, x(1), y, INK, 2)
     for v in (0, 1):
         s.line(x(v), y - 6, x(v), y + 6, INK, 2)
@@ -46,7 +45,7 @@ def bills(t, num):
         s.line(x(v), y - 20, x(v), y + 14, ORANGE, 4)
         s.text(x(v) + {.6: -8, .72: 10}.get(v, 0), y - 27, num(v, 2), ORANGE, bold=True, size=15)
     s.text(x(float(low(n))), y + 32, t['under'].format(num(float(low(n)), 3)), BLUE, size=15)
-    s.text(x(float(high(n))) + 30, y + 46, t['over'].format(num(float(high(n)), 3)), BLUE, size=15)
+    s.text(x(float(high(n))), y + 46, t['over'].format(num(float(high(n)), 3)), BLUE, size=15)
     s.text(x(0), y - 55, t['bills'], at='start', size=15)
     return s
 
@@ -118,7 +117,7 @@ def riddles(t, num):
         s.poly([*a, *b], colour, INK, 1.8)
     s.line(*ring(1)[3], *ring(.58)[3], INK, 1.8)  # the back ridge, which one can just see over the top
     near = ring(.5)
-    s.poly(near, ORANGE, ORANGE, 2, .45)
+    s.poly(near, ORANGE, ORANGE, 2, .3)
     s.line(*near[2], near[2][0] + 20, near[2][1], ORANGE, 1.4)
     s.text(near[2][0] + 24, near[2][1] - 4, t['slab'], ORANGE, at='start', bold=True, size=15)
     s.text(near[2][0] + 24, near[2][1] + 16, t['side'], ORANGE, at='start', size=14)

@@ -14,7 +14,7 @@ On the last evening the milkman left his kitchen to the two of them, with everyt
 Beside the kitchen there is a pantry of $1$ by $1$ metre. In it the snow is $x^2+y^2$ metres high at the place $(x,\ y)$. Four people have guessed the volume in cubic metres: the cook says $0.50$, Oliver $0.60$, Alice $0.67$ and the mason $0.72$. Nobody integrates now. There is only a net, with boxes below the snow and lids above it. A bill is thrown out when it is smaller than the lower sum or larger than the upper sum.
 
 ::: {.play #four-bills}
-![Figure 1. Four strips in each direction. The blue boxes stand in the snow, the orange lids lie above it. All four bills still lie between the two sums.](figs/01-en.svg)
+![Figure 1. Four strips in each direction. On the left are the blue boxes, which stand in the snow. On the right are the orange lids, which lie above it, each with the box that it closes. All four bills still lie between the two sums.](figs/01-en.svg)
 
 **Which bills can one throw out, and which one is left at the end?** Choose the bill that you believe. Then move the slider and make the net finer.
 
@@ -39,7 +39,7 @@ On paper: throw ten grains ten times, and add up the results as you go. Write do
 
 This experiment needs a kitchen. Take a potato, a knife, paper with squares of $1$ centimetre, a pencil and a measuring jug. First measure the smallest box into which the potato fits: length, width and height. Multiply them. **How much of this box is potato: a third, half or two thirds?** Write down your guess.
 
-Now cut the potato across, every $1$ centimetre. Lay each cut face on the paper, draw around it, and count the squares. Count the half ones too, two for one. Add up all the faces. Since the cuts are $1$ centimetre apart, this sum is the volume in cubic centimetres.
+Now cut the potato across, every $1$ centimetre. Lay each cut face on the paper, draw around it, and count the squares. Where the edge cuts a square, two halves count as one. Add up all the faces. Since the cuts are $1$ centimetre apart, this sum is about the volume in cubic centimetres.
 
 ![Figure 3. An invented potato, 8 cm long, 6 cm wide and 5 cm high. On the right are three of its cuts, at 0, 2 and 3 cm from the middle.](figs/03-en.svg)
 
@@ -54,7 +54,7 @@ The first ones fit into a tea break. The last ones are for a longer evening.
 3. Calculate $\iint xy^2\,dA$ for $x$ from $0$ to $2$ and $y$ from $0$ to $3$. Is there a way with only two short integrals?
 4. Which of these sets on a floor of $1$ by $1$ have content zero: a thousand single points; a straight line from corner to corner; all places whose $x$ is a fraction?
 5. On a floor of $1$ by $1$ the height at $(x,\ y)$ is the smaller of the two numbers $x$ and $y$. How large is the volume? It helps to cut the floor along a line first.
-6. Calculate $\int_0^1\int_{\sqrt x}^1\frac1{1+y^3}\,dy\,dx$.
+6. Calculate $\int_0^1\int_{\sqrt x}^1\cos(y^3)\,dy\,dx$.
 7. From a board of $2$ by $2$ metres the square in the north-east corner is missing, with the side $1$ metre (Figure 4). Where does the rest balance? Can the balance point of a flat board lie where there is no wood at all?
 8. A throw of $100$ grains has a usual mistake of $8$ litres. How many grains bring it down to $2$ litres? And how many times more points does a net of middle points need for the same step in three directions?
 9. A tent is $1$ metre high. Its slice at the height $z$ is a square with the side $2\sqrt{1-z^2}$ (Figure 4). How large is its volume? Half a ball with the radius $1$ has discs with the radius $\sqrt{1-z^2}$ as slices. What does the tent say about its volume?
@@ -83,15 +83,15 @@ But $0.67$ is wrong too. The only number that lies between all lower and all upp
 | Value for $\pi$ | 3.6 | 3.2 | 3.112 | 3.1416 |
 | Usual mistake | 0.519 | 0.164 | 0.052 | 0.016 |
 
-The last value is so good by luck, for the usual mistake is still $0.016$. In general it is about $\frac{1.64}{\sqrt N}$. For $0.01$ one needs about $27000$ grains, and for one more figure a hundred times as many.
+The last value is so good by luck, for the usual mistake is still $0.016$. A grain says $4$ or $0$, and the share in the quarter disc is $\frac\pi4$. So the usual mistake of one grain is $4\sqrt{\frac\pi4\,(1-\frac\pi4)}\approx1.64$, as in Tale 10.7, and that of $N$ grains is $\frac{1.64}{\sqrt N}$. For $0.01$ one needs about $27000$ grains, and for one more figure a hundred times as many.
 
-**The potato.** The invented potato has the cuts that one can see here (they were calculated elsewhere):
+**The potato.** The invented potato is a ball that was stretched and pressed. So each cut is a pressed disc, and its area can be calculated:
 
 | Distance of the cut from the middle, cm | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
 | Area, cm² | 23.56 | 22.09 | 17.67 | 10.31 | 0 |
 
-All but the middle one occur twice, so the sum is $123.7$ cubic centimetres. The exact volume is $125.7$. Each piece lies between a box on its smaller face and a box on its larger face. So one has a lower sum, $100.1$, and an upper sum, $147.3$, and the sum of the cuts lies exactly in the middle. The box around the potato holds $8\cdot6\cdot5=240$, so about half of it is potato, $52$ hundredths.
+All but the middle one occur twice, so the sum is $123.7$ cubic centimetres. The exact volume is $125.7$. Each piece holds more than a straight block on its smaller face and less than one on its larger face. (With the bumps of a real potato this need not be quite true.) So one has a lower sum, $100.1$, and an upper sum, $147.3$, and the sum of the cuts lies exactly in the middle. The box around the potato holds $8\cdot6\cdot5=240$, so about half of it is potato, $52$ hundredths.
 
 **The puzzles.**
 
@@ -100,7 +100,7 @@ All but the middle one occur twice, so the sum is $123.7$ cubic centimetres. The
 3. The height is a product and the floor a box, so $\int_0^2x\,dx\cdot\int_0^3y^2\,dy=2\cdot9=18$.
 4. The first two. Thin boards cover them with a total that is as small as one likes. The places whose $x$ is a fraction lie in every field of every net, so the upper sum stays $1$. But they have measure zero, because one may take infinitely many boards: one for each fraction, each half as large as the last one.
 5. Cut along the line $x=y$. Where $y\le x$ the height is $y$, and there the volume is $\int_0^1\int_0^xy\,dy\,dx=\int_0^1\frac{x^2}2\,dx=\frac16$. The other half is its mirror image. Together this is $\frac13$.
-6. This way one gets stuck. The floor lies between $x=0$ and $x=y^2$, so the other order gives $\int_0^1\int_0^{y^2}\frac1{1+y^3}\,dx\,dy=\int_0^1\frac{y^2}{1+y^3}\,dy=\frac{\ln2}3\approx0.231$.
+6. In this order one gets stuck at once: no antiderivative of $\cos(y^3)$ can be written with the usual functions (we take this on trust). The knife meets $y=\sqrt x$ first, which is $x=y^2$. So the floor lies between $x=0$ and $x=y^2$, and the other order gives $\int_0^1\int_0^{y^2}\cos(y^3)\,dx\,dy=\int_0^1y^2\cos(y^3)\,dy=\frac{\sin1}3\approx0.280$.
 7. The whole board has the area $4$ and balances at $x=1$, and the missing piece has the area $1$ and its middle at $x=\frac32$. So for the rest $\bar x=\frac{4\cdot1-1\cdot\frac32}3=\frac56$, and in the same way $\bar y=\frac56$. This is still wood. But a flat ring balances at the middle of its hole.
 8. A quarter of the mistake costs $16$ times as many grains, so $1600$. The net must halve its step in three directions, and this takes $2^3=8$ times as many points.
 9. $\int_0^14(1-z^2)\,dz=4\cdot\frac23=\frac83$ cubic metres. The disc at the height $z$ has the area $\pi(1-z^2)$, and that is $\frac\pi4$ of the square. This holds at every height, so it holds for the volumes too: half the ball has $\frac\pi4\cdot\frac83=\frac{2\pi}3$.
@@ -123,15 +123,15 @@ All but the middle one occur twice, so the sum is $123.7$ cubic centimetres. The
 ::: {.verse}
 **What the Winter Came To**
 
-| We caught the snow from underneath
-|     And caught it from above.
-| The cat between us held her breath
-|     And gave the lids a shove.
+| We caught the snow with boxes low
+|     And lids that lay above.
+| We made them smaller, row by row.
+|     They fitted like a glove.
 |
 | We cut it north, we cut it east,
-|     And both ways came the same.
-| We threw some grain, and for the feast
-|     The hens, of course, all came.
+|     And both ways gave the same.
+| We threw some grain, and to the feast
+|     The hens, unbidden, came.
 |
 | We set a fence on endless ground
 |     And pushed it far away.

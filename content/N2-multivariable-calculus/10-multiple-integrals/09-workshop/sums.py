@@ -1,7 +1,7 @@
 """The numbers of the workshop of Chapter 10: four bills, grain in a quarter disc, a potato in slices, and the puzzles."""
 import random
 from fractions import Fraction as F
-from math import exp, isclose, log, pi, sqrt
+from math import cos, exp, isclose, log, pi, sin, sqrt
 
 BILLS = (.5, .6, .67, .72)
 
@@ -65,7 +65,7 @@ if __name__ == '__main__':
     assert isclose(middle(lambda x: middle(lambda y: x + y, 0, 1, 7), 0, 1, 7), 1)
     assert isclose(middle(lambda x: middle(lambda y: x * y * y, 0, 3), 0, 2), 18, rel_tol=1e-4)
     assert isclose(middle(lambda x: middle(lambda y: min(x, y), 0, 1), 0, 1), 1 / 3, rel_tol=1e-4)
-    assert isclose(middle(lambda x: middle(lambda y: 1 / (1 + y**3), sqrt(x), 1, 100), 0, 1, 1000), log(2) / 3, rel_tol=1e-4)
+    assert isclose(middle(lambda x: middle(lambda y: cos(y**3), sqrt(x), 1, 100), 0, 1, 1000), sin(1) / 3, rel_tol=1e-4) and round(sin(1) / 3, 3) == .28
     assert F(4 * 1) - F(3, 2) == F(5, 2) and F(5, 2) / 3 == F(5, 6)
     assert isclose(middle(lambda z: 4 * (1 - z * z), 0, 1), 8 / 3, rel_tol=1e-4) and (8 / 2)**2 * 100 == 1600
     a = -log(1 - sqrt(.99))
