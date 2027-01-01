@@ -75,4 +75,6 @@ if __name__ == '__main__':
     print('kepler', [round(angle(k * pi / 4), 3) for k in range(9)], angle(1))
     r = solve(lambda y: 1.21 * y + y ** 3 - 2, 0, 2)
     print('cubic', r)
+    assert round(south(.5), 3) == .211 and round(PLACE[1] - .1 * a / b, 3) == .133 and round(south(.6), 3) == .140
+    assert [round((angle((k + 1) * pi / 4) - angle(k * pi / 4)) * 180 / pi) for k in range(4)] == [72, 44, 34, 30]
     print('sums of N2 8.4 are right')

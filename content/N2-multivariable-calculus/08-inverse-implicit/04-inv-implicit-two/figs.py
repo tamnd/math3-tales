@@ -14,9 +14,9 @@ TEXT = {
         turned=['Ask: how far east?', 'One answer near here', 'slope −Fy / Fx'], none=['The theorem is silent', 'Look at the place itself,', 'for example at a pass'],
         titles=['A ring round the summit. An upright line meets it at (1, 0) and at (1, 1.73). Its western end is (0, 1)',
                 'Left a frame with a flat piece of the ring and upright lines that meet it once, right a frame with the western end and upright lines that meet it twice or never',
-                'A piece of the ring at (0.5, 0.212), an arrow to the east and an arrow to the south back to the line',
+                'A piece of the ring at (0.5, 0.211), an arrow to the east and an arrow to the south back to the line',
                 'A box with the line in it. Upright arrows climb from the low lower edge to the high upper edge',
-                'Left a flattened orbit with dots, far apart near the sun, right a curve that climbs fast, slowly and fast again',
+                'Left an ellipse with dots, far apart near the sun, in a dashed circle with the angle y at its middle, right a curve that climbs fast, slowly and fast again',
                 'Three curves: a half ring, a cube root, two branches that cross',
                 'A chart with two questions about the two slopes and three ends']),
     'vi': dict(
@@ -27,9 +27,9 @@ TEXT = {
         turned=['Hỏi: đi đông bao nhiêu?', 'Quanh đây một câu trả lời', 'độ dốc −Fy / Fx'], none=['Định lý im lặng', 'Phải xem tận nơi,', 'chẳng hạn ở một cái đèo'],
         titles=['Cái vòng quanh đỉnh núi. Một đường thẳng đứng gặp nó tại (1; 0) và (1; 1,73). Đầu phía tây của nó là (0; 1)',
                 'Bên trái khung có mẩu vòng nằm gần ngang và các đường thẳng đứng gặp nó một lần, bên phải khung có đầu phía tây, các đường thẳng đứng gặp nó hai lần hoặc không gặp',
-                'Một mẩu vòng tại (0,5; 0,212), mũi tên về đông và mũi tên về nam trở lại đường mức',
+                'Một mẩu vòng tại (0,5; 0,211), mũi tên về đông và mũi tên về nam trở lại đường mức',
                 'Cái khung có đường mức bên trong. Các mũi tên thẳng đứng đi từ cạnh dưới thấp lên cạnh trên cao',
-                'Bên trái quỹ đạo dẹt với các chấm, thưa ở gần mặt trời, bên phải đường cong lên nhanh, rồi chậm, rồi lại nhanh',
+                'Bên trái một elip với các chấm, thưa ở gần mặt trời, trong một đường tròn nét đứt có góc y ở tâm, bên phải đường cong lên nhanh, rồi chậm, rồi lại nhanh',
                 'Ba đường cong: nửa vòng, căn bậc ba, hai nhánh cắt nhau',
                 'Sơ đồ với hai câu hỏi về hai độ dốc và ba kết cục']),
 }
@@ -124,7 +124,7 @@ def back(t, num):
     s.text(q(*a)[0] + 30, q(*a)[1] - 16, t['up'], ORANGE, bold=True, at='start')
     for i, word in enumerate(t['down']):
         s.text(q(*b)[0] + 16, q(*b)[1] + 86 + 22 * i, word, GREEN, bold=True, at='start')
-    s.text(q(*a)[0] - 14, q(*a)[1] + 26, f'({num(.5)}{t["semi"]}{num(.212, 3)})', at='end', size=15)
+    s.text(q(*a)[0] - 14, q(*a)[1] + 26, f'({num(.5)}{t["semi"]}{num(PLACE[1], 3)})', at='end', size=15)
     x = .462
     s.text(q(x, south(x))[0] + 20, q(x, south(x))[1] - 2, t['ring'], BLUE, bold=True, at='start')
     return s
@@ -161,15 +161,25 @@ def box(t, num):
 
 def planet(t, num):
     s = Sheet(700, 340)
-    cx, cy, r = 168, 186, 132
+    cx, cy, r = 168, 190, 126
+    s.ring(cx, cy, r, None, GREY, 1.5, '5 5')
     s.curve([(cx + r * cos(k * pi / 60), cy - r * sqrt(.75) * sin(k * pi / 60)) for k in range(121)], GREY, 2)
     for k in range(8):
         y = angle(k * pi / 4)
         s.dot(cx + r * cos(y), cy - r * sqrt(.75) * sin(y), BLUE, 7)
-        s.text(cx + (r + 18) * cos(y), cy + 5 - (r * sqrt(.75) + 18) * sin(y), k if k else ('0 = 8'), size=14, at='middle' if k else 'start')
+        s.text(cx + (r + 16) * cos(y), cy + 5 - (r + 16) * sin(y), k if k else ('0 = 8'), size=14, at='middle' if k else 'start')
+    y = angle(pi / 4)
+    x, top = cx + r * cos(y), cy - r * sin(y)
+    s.line(x, cy - r * sqrt(.75) * sin(y), x, top, ORANGE, 2.5)
+    s.line(cx, cy, cx + r, cy, GREY, 1.5)
+    s.line(cx, cy, x, top, ORANGE, 2.5)
+    s.arc(cx, cy, 30, 0, y * 180 / pi, ORANGE, 2.5)
+    s.text(cx + 40 * cos(y / 2), cy - 40 * sin(y / 2), 'y', ORANGE, at='start', size=17, italic=True, bold=True)
+    s.dot(cx, cy, INK, 4)
+    s.dot(x, top, ORANGE, 4.5)
     s.dot(cx + r * .5, cy, '#e8b23a', 13)
     s.text(cx + r * .5, cy + 32, t['sun'], size=15)
-    s.text(cx, 28, t['orbit'], bold=True)
+    s.text(cx, 24, t['orbit'], bold=True)
     x0, y0, u = 418, 300, 38
     s.arrow(x0, y0, x0 + 6.28 * u + 26, y0, GREY, 1.5)
     s.arrow(x0, y0, x0, 32, GREY, 1.5)

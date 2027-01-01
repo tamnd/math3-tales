@@ -7,7 +7,7 @@ by: "The telegraph clerk, to all mapmakers"
 
 The telegraph office in the valley sends numbers and charges by the word, and it cannot send a line.
 
-But the valley needed a line. The farmers want to dig a ditch for water, high up, round the mountain with the summit, and a ditch must neither climb nor fall much. So they asked Sevlumma the mapmaker for her height line of $1400$ metres, today, by telegraph. Sevlumma drew two columns on a sheet. On the left she wrote how far one is to the east of the hut, in kilometres, and on the right she wanted to write how far one must then be to the north.
+But the valley needed a line. The farmers want to dig a ditch for water, high up, round the summit of the mountain, and a ditch must neither climb nor fall much. So they asked Sevlumma the mapmaker for her height line of $1400$ metres, today, by telegraph. Sevlumma drew two columns on a sheet. On the left she wrote how far one is to the east of the hut, in kilometres, and on the right she wanted to write how far one must then be to the north.
 
 Oliver dictated from the map: "East $1$, north $0$." At the same moment Alice, who was holding the other edge of the map, dictated: "East $1$, north $1.73$." Sevlumma put the pencil down. Both had read correctly. Which number does the valley get, and how does one tell a line to somebody who has only room for one number?
 
@@ -19,14 +19,14 @@ The height of this country is known from Chapter 7. With $p(t)=3t-t^3$ it is
 
 $$h(x,y)=1200+100\,\bigl(p(x)+p(y)\bigr),$$
 
-in metres, $x$ kilometres to the east and $y$ kilometres to the north of the hut. So on the line of $1400$ metres $p(x)+p(y)=2$. Oliver's place $(1,0)$ has $p(1)=2$ and $p(0)=0$. At Alice's place $(1,\sqrt3)$ the second number is $3\sqrt3-3\sqrt3=0$ as well.
+in metres, $x$ kilometres to the east and $y$ kilometres to the north of the hut. So on the line of $1400$ metres $p(x)+p(y)=2$. Oliver's place $(1,0)$ has $p(1)=2$ and $p(0)=0$. At Alice's place $(1,\sqrt3)$ there is $p(\sqrt3)=3\sqrt3-3\sqrt3=0$ as well.
 
 Alice made the list for both of them:
 
 | East | Oliver's north, on the south side | Alice's north, on the north side |
 |---|---|---|
 | $0.25$ | $0.453$ | $1.461$ |
-| $0.5$ | $0.212$ | $1.617$ |
+| $0.5$ | $0.211$ | $1.617$ |
 | $1$ | $0$ | $1.732$ |
 | $1.5$ | $0.301$ | $1.562$ |
 
@@ -54,9 +54,9 @@ How much height a step brings is told by the two slopes of Chapter 3. They are h
 
 $$h_x=300\,(1-x^2),\qquad h_y=300\,(1-y^2),$$
 
-in metres of height for one kilometre. Take the place with $x=0.5$ and $y\approx0.212$. There $h_x=225$ and $h_y\approx287$. Go $100$ metres to the east, and you climb about $22.5$ metres. To get rid of them you must go about $78.5$ metres to the south, for $0.0785\cdot287\approx22.5$.
+in metres of height for one kilometre. Take the place with $x=0.5$ and $y\approx0.211$. There $h_x=225$ and $h_y\approx287$. Go $100$ metres to the east, and you climb about $22.5$ metres. To get rid of them you must go about $78.5$ metres to the south, for $0.0785\cdot287\approx22.5$.
 
-![Figure 3. At the place (0.5, 0.212). The step to the east climbs by 22.5 metres, the step to the south falls by the same amount, and both together stay on the line, except for a small mistake.](figs/03-en.svg)
+![Figure 3. At the place (0.5, 0.211). The step to the east climbs by 22.5 metres, the step to the south falls by the same amount, and both together stay on the line, except for a small mistake.](figs/03-en.svg)
 
 In general a step $s$ to the east and $k$ to the north keeps the height, as far as the slopes can tell, if $h_x\,s+h_y\,k=0$. So the line itself has here the slope
 
@@ -67,22 +67,22 @@ For this one divides by $h_y$, and that is the sign we were looking for:
 | Place | $h_x$ | $h_y$ | Slope of the line |
 |---|---|---|---|
 | $(1,\ 0)$ | $0$ | $300$ | $0$ |
-| $(0.5,\ 0.212)$ | $225$ | about $287$ | about $-0.785$ |
+| $(0.5,\ 0.211)$ | $225$ | about $287$ | about $-0.785$ |
 | $(0,\ 1)$ | $300$ | $0$ | none |
 
 Where the height does not change towards the north, no step to the north can make good what the step to the east has done. That is the western end of the ring.
 
-For $x=0.6$ the slope predicts $0.212-0.0785\approx0.133$. The truth is $0.140$. After $100$ metres to the east the list is wrong by $7$ metres, and for a shorter step it is much better.
+For $x=0.6$ the slope predicts $0.2115-0.0785=0.133$. The truth is $0.140$. After $100$ metres to the east the list is wrong by $7$ metres, and for a shorter step it is much better.
 
 ## Why the list exists
 
 So far we have calculated with a list, as if we knew that there is one. Why is there, near a place with $h_y\ne0$, exactly one north for each east?
 
-Draw a box round the place $(0.5,\ 0.212)$, with the east from $0.3$ to $0.7$ and the north from $0$ to $0.45$. In this box $h_y$ is positive everywhere. Whoever goes straight to the north in it climbs all the way. On the lower edge the height is at most $1376$ metres, and on the upper edge at least $1413$.
+Draw a box round the place $(0.5,\ 0.211)$, with the east from $0.3$ to $0.7$ and the north from $0$ to $0.45$. In this box $h_y$ is positive everywhere. Whoever goes straight to the north in it climbs all the way. On the lower edge the height is at most $1376$ metres, and on the upper edge at least $1413$.
 
 Now choose any east in the box and walk from the lower edge straight to the upper one. You begin below $1400$ and end above. The height does not jump, so on the way you come to exactly $1400$. And since you only climb, you come there only once. That is the one north which belongs to this east.
 
-![Figure 4. The box round (0.5, 0.212). Below, all places are lower than 1400 metres, above, all are higher. On each upright line one climbs and passes 1400 exactly once.](figs/04-en.svg)
+![Figure 4. The box round (0.5, 0.211). Below, all places are lower than 1400 metres, above, all are higher. On each upright line one climbs and passes 1400 exactly once.](figs/04-en.svg)
 
 Nothing here is special to our mountain. If $h_y$ is positive at a place and changes continuously, it is positive in a whole box round the place. A little above the place it is then higher than $1400$, a little below it is lower, and this stays true for a small distance to the east and west. If $h_y$ is negative, one falls instead of climbing, and everything else stays the same.
 
@@ -90,19 +90,19 @@ An equation between $x$ and $y$ therefore hides a function inside it, though nob
 
 ## A planet and a clock
 
-Many functions are known only in this way. In the sky there is a famous one. A planet runs on a flattened circle and is sometimes faster, sometimes slower. Its clock time $x$ and an angle $y$ which tells its place on the orbit belong together by Kepler's equation. For a rather flat orbit it reads
+Many functions are known only in this way. In the sky there is a famous one. A planet runs on an ellipse, a flattened circle, and the sun does not stand in the middle of it. The planet is fast near the sun and slow far from it. Its clock $x$ begins at the place nearest to the sun. To tell the place of the planet we draw a round circle about the ellipse and push the planet straight outwards onto it, as in Figure 5. The angle $y$ says how far round this circle it has come. It is measured at the middle, and not at the sun. Time and angle belong together by Kepler's equation. If the sun stands halfway between the middle and the nearest place, it reads
 
 $$y-\tfrac12\sin y=x.$$
 
-One turn is $2\pi$, for the angle and for the clock. From an angle one gets the time at once. But one wants to know the opposite: it is this late, where is the planet? No formula with the usual functions frees the $y$.
+One turn is $2\pi$, for the angle and for the clock. From an angle one gets the time at once. But an astronomer knows the time and looks for the angle. No formula with the usual functions frees the $y$.
 
-Write $F(x,y)=y-\frac12\sin y-x$. Then $F_y=1-\frac12\cos y$ is never smaller than $\frac12$. So for each time there is one angle, and here it holds for all times, and not only near one. Its slope is
+Write $F(x,y)=y-\frac12\sin y-x$. Then $F_y=1-\frac12\cos y$ is never smaller than $\frac12$. So $y-\frac12\sin y$ climbs all the way, from the lowest values to the highest, and comes to each time exactly once. Here the list holds for all times, and not only near one. Its slope is
 
 $$-\frac{F_x}{F_y}=\frac{1}{1-\frac12\cos y}.$$
 
-Near the sun, at $y=0$, this is $2$, and at the far end, at $y=\pi$, it is $\frac23$. There the angle grows only a third as fast. From the place nearest to the sun to the far end takes half a turn of the clock. Cut this into four equal times, and in them the angle grows by about $72$, $43$, $34$ and $31$ degrees.
+Near the sun, at $y=0$, this is $2$, and at the far end, at $y=\pi$, it is $\frac23$. There the angle grows only a third as fast. From the place nearest to the sun to the far end takes half a turn of the clock. Cut this into four equal times, and in them the angle grows by about $72$, $44$, $34$ and $30$ degrees.
 
-![Figure 5. Left: the orbit with the planet at nine equal moments. Near the sun the dots are far apart. Right: the angle as a function of the time, a curve that nobody can write with a formula and everybody can draw.](figs/05-en.svg)
+![Figure 5. Left: the orbit with the planet at nine equal moments, and the angle y for moment 1, measured at the middle of the dashed circle. Near the sun the dots are far apart. Right: the angle as a function of the time.](figs/05-en.svg)
 
 ## When the slope is 0
 
@@ -136,7 +136,7 @@ In the last case one cannot even turn the question round. But if at least one of
 
 In the evening four telegrams went down to the valley: one list for the south side, one for the north side, and two short ones for the ends, with the question turned round. The clerk put them together again with pins.
 
-Then the curtain came down, because Euclid the cat had climbed up it. One of its brass rings rolled over the floor, and Oliver dropped it over the small globe on the shelf. It stayed there, askew, and touched the ball all round. A place on the ring needs three numbers: east, north and up. But it has to obey two conditions, it must lie on the ball and in the plane of the ring. If I tell you only the first number, do you know the two others?
+While they waited for an answer, Oliver found a brass curtain ring and dropped it over the small globe on the shelf. It stayed there, askew, and touched the ball all round. A place on the ring needs three numbers: east, north and up. But it has to obey two conditions, it must lie on the ball and in the plane of the ring. If I tell you only the first number, do you know the two others?
 
 ## The mathematical secret
 
