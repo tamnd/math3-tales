@@ -21,7 +21,7 @@ TEXT = {
     'en': dict(metres='2 m', centi='200 cm', door='DOOR', start='A plank lies on two trestles. On it stand 85 cm, a pencil line and 2 m. William holds the saw', tip='The cat has jumped on the end of the plank, and the plank tips over', other='The plank lies on the floor with its other side up. It says 200 cm there',
                hops='The plank lies along the white line from 0 to 200. One hop goes from 85 to 100, and one from 100 to 200', fence='The lowest board of the fence is too short. Oliver holds his spread hand in the hole beside it', cat='The cat sits in the hole of the fence, and the word DOOR stands above him', home='A red ribbon of 1 m and a blue ribbon of 35 cm lie end to end'),
     'vi': dict(metres='2 m', centi='200 cm', door='CỬA', start='Tấm ván gác trên hai giá gỗ, trên ván có ghi 85 cm, một vạch bút chì và 2 m. Bác William cầm cưa', tip='Con mèo nhảy lên đầu tấm ván, tấm ván bênh lên', other='Tấm ván nằm trên sàn, lật mặt kia lên. Mặt này ghi 200 cm',
-               hops='Tấm ván nằm dọc vạch sơn trắng từ 0 đến 200. Một bước nhảy từ 85 đến 100, một bước nhảy từ 100 đến 200', fence='Tấm ván dưới cùng của hàng rào bị ngắn. Oliver xòe bàn tay đặt vào chỗ hở bên cạnh', cat='Con mèo ngồi trong chỗ hở của hàng rào, phía trên có chữ CỬA', home='Dải ruy băng đỏ 1 m và dải ruy băng xanh 35 cm nằm nối nhau'),
+               hops='Tấm ván nằm dọc đường sơn trắng từ 0 đến 200. Một bước nhảy từ 85 đến 100, một bước nhảy từ 100 đến 200', fence='Tấm ván dưới cùng của hàng rào bị ngắn. Oliver xòe bàn tay đặt vào chỗ hở bên cạnh', cat='Con mèo ngồi trong chỗ hở của hàng rào, phía trên có chữ CỬA', home='Dải ruy băng đỏ 1 m và dải ruy băng xanh 35 cm nằm nối nhau'),
 }
 
 
