@@ -13,13 +13,13 @@ The signs arrive as things. The sign + is two pieces of rope that cross where Eb
 ## 5.2 Knock on the Box
 
 - Numbers: 6 in the box, 2 outside, 8. Mistake: the first lantern outside gets the word six, and this gives 7.
-- Hand: Alice knocks on the closed box and goes on from there. Sentence: Knock: six. Then on. / Gõ cốc: sáu. Rồi đếm tiếp. Idea: Do not begin again. Go on from there. / Đừng đếm lại từ đầu. Cứ thế đếm tiếp.
+- Hand: Alice knocks on the closed box and goes on from there. Sentence: Knock: six. Then on. / Cốc, cốc! Sáu. Rồi đếm tiếp. Idea: Do not begin again. Go on from there. / Đừng đếm lại từ đầu. Cứ thế đếm tiếp.
 - Pictures: 1 closed box (what does the label say?), 2 six lanterns unpacked (is the label right?), 3 cat on the lid (how many without waking the cat?), 4 Oliver's words (who got the word six?), 5 Alice's jumps, 6 evening (who must wait?), 7 pot with a lid.
 
 ## 5.3 Lemons First!
 
 - Numbers: 3 lemons and 6 plums, 9. Mistake: only one of the two sums can be right.
-- Hand: Ebba turns the tray half round. Sentence: The tray turns. Nothing falls off. / Khay xoay đi, chẳng quả nào rơi. Idea: Lemons first or plums first, nine is nine. / Chanh trước hay mận trước, vẫn là chín.
+- Left: a red string is tied round each left hand. Hand: Ebba turns the tray half round. Sentence: The tray turns. Nothing falls off. / Khay xoay đi, chẳng quả nào rơi. Idea: Lemons first or plums first, nine is nine. / Chanh trước hay mận trước, vẫn là chín.
 - Pictures: 1 table with two children (who sees what first?), 2 tray from above (turn the book), 3 tray after the turn (what does Oliver write now?), 4 two slates with = (the same number on both sides), 5 two ways to count on (which needs fewer words?), 6 evening with an empty end, 7 tray at home.
 
 ## 5.4 Lanterns on the Water
@@ -30,10 +30,10 @@ The signs arrive as things. The sign + is two pieces of rope that cross where Eb
 
 ## 5.5 A Letter in a Bottle
 
-- Numbers: 2 + 5 = 7; 2 and 6 do not fit; 7 = 2 + 5; the reply is 3 + 1 = 4. Mistake: a sum has one story only.
-- Hand: one tells, and the other looks for the two and the five. Sentence: Who are the two? Who are the five? / Hai là ai? Năm là ai? Idea: The letter keeps the numbers. The story is yours. / Thư chỉ ghi số. Chuyện là của mình.
-- Pictures: 1 net, bottle and letter (is that a letter?), 2 crabs (who are the two?), 3 ducks (who are the two here?), 4 too many crabs (does it fit?), 5 the back of the letter (the seven first), 6 the professor's catch (who is the one?), 7 a table for stories.
+- Numbers: 2 + 5 = 7; 2 and 6 do not fit; 7 = 2 + 5; the reply is 3 + 1 = 4. Mistakes: a letter has one story only (Oliver), and a story with six crabs (Alice).
+- Hand: one tells, and the other looks for the two and the five. Sentence: Who are the two? Who are the five? / Hai là ai? Năm là ai? Idea: The letter only says how many. Who they are, you may choose. / Thư chỉ ghi số. Chuyện thì tự kể.
+- Pictures: 1 net, bottle and letter (is that a letter?), 2 crabs (who are the two?), 3 ducks (who are the two here?), 4 too many crabs (does it fit?), 5 the back of the letter (the seven first), 6 the professor's catch (who has eaten the fish?), 7 a table for stories.
 
 ## Workshop: The Tray with Two Ends
 
-- Play `turn-tray`: choose lemons and plums, guess if the turned tray needs fewer words, turn it and see. Cases: 3 and 6, 2 and 7, 5 and 5, 4 and 0. Game for two: letters in a cup. Make: a tray with two ends from the lid of a box. Seven puzzles, most of them pictures. Next door: the boats go out, chapter 6.
+- Play `turn-tray`: choose lemons and plums, guess if the turned tray needs fewer words, turn it and see. Trays in a picture: 2 and 6, 4 and 4, 6 and 1. Game for two: letters in a cup. Make: a tray with two ends from the lid of a box. Seven puzzles, most of them pictures. Next door: the boats go out, chapter 6.

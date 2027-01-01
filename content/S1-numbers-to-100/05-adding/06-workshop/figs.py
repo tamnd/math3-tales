@@ -37,6 +37,8 @@ assert [BOXED + 1 + i for i in range(BESIDE)] == [8, 9, 10]             # puzzle
 TRAYS = {'A': ('lemon', 2, 'plum', 4), 'B': ('lemon', 4, 'plum', 2), 'C': ('plum', 4, 'lemon', 2)}
 TURN = {name: (c, d, a, b) for name, (a, b, c, d) in TRAYS.items()}
 assert [(p, q) for p in TRAYS for q in TRAYS if p < q and TURN[p] == TRAYS[q]] == [('A', 'C')]      # puzzle 3
+WORDY = {'A': (2, 6), 'B': (4, 4), 'C': (6, 1)}                            # after the turn: fewer words, just as many, more
+assert [(after > words) - (after < words) for after, words in WORDY.values()] == [-1, 0, 1]
 ROW = [180, 350, 520]
 assert len(ROW) + len(ROW) == 6                                         # puzzle 4
 WORDS = [5, 6, 7]                                                       # puzzle 5: Oliver gives the word five to a lantern outside
@@ -54,11 +56,11 @@ def name_at(s, x, y, name):
 
 
 TEXT = {
-    'en': dict(play='A tray with three lemons at the left end and six plums at the right end', make='The lid of a box with a sun drawn at one end and a moon at the other; four spoons lie near the sun and two potatoes near the moon',
+    'en': dict(wordy='Three trays with lemons at the left and plums at the right: A two and six, B four and four, C six and one', play='A tray with three lemons at the left end and six plums at the right end', make='The lid of a box with a sun drawn at one end and a moon at the other; four spoons lie near the sun and two potatoes near the moon',
                rafts='Five goats stand on one raft and three sheep on another', box='A closed box with the label 7, and three lanterns beside it', trays='Three trays. A has two lemons left and four plums right, B has four lemons left and two plums right, C has four plums left and two lemons right',
                wind='Three lanterns hang over wrinkled water', oliver='A closed box with the label 5 and three lanterns beside it, over which stand the numbers 5, 6 and 7', slates='Four slates: 7 = 5 + 2, 5 + 2 = 2 + 5, 3 + 3 = 7 and 4 = 4 + 0',
                blot='Three crabs sit on a stone, and the letter says 3 + blot = 5'),
-    'vi': dict(play='Chiếc khay có ba quả chanh ở đầu bên trái, sáu quả mận ở đầu bên phải', make='Một cái nắp hộp, một đầu vẽ mặt trời, đầu kia vẽ mặt trăng; bốn cái thìa nằm ở đầu mặt trời, hai củ khoai tây nằm ở đầu mặt trăng',
+    'vi': dict(wordy='Ba chiếc khay, chanh ở bên trái, mận ở bên phải: A hai và sáu, B bốn và bốn, C sáu và một', play='Chiếc khay có ba quả chanh ở đầu bên trái, sáu quả mận ở đầu bên phải', make='Một cái nắp hộp, một đầu vẽ mặt trời, đầu kia vẽ mặt trăng; bốn cái thìa nằm ở đầu mặt trời, hai củ khoai tây nằm ở đầu mặt trăng',
                rafts='Năm con dê đứng trên một bè, ba con cừu đứng trên bè khác', box='Một thùng đậy kín dán số 7, bên cạnh có ba chiếc đèn', trays='Ba chiếc khay. A có hai quả chanh bên trái, bốn quả mận bên phải. B có bốn quả chanh bên trái, hai quả mận bên phải. C có bốn quả mận bên trái, hai quả chanh bên phải',
                wind='Ba chiếc đèn treo trên mặt nước nhăn', oliver='Một thùng đậy kín dán số 5, bên cạnh có ba chiếc đèn, phía trên đèn là các số 5, 6 và 7', slates='Bốn tấm bảng: 7 = 5 + 2, 5 + 2 = 2 + 5, 3 + 3 = 7 và 4 = 4 + 0',
                blot='Ba con cua ngồi trên hòn đá, lá thư ghi 3 + vết mực = 5'),
@@ -112,7 +114,7 @@ def draw(lang, t, num):
     boards(s)
     box(s, 50, 196, 1, True, BOXED)
     for i in range(BESIDE):
-        s.add(lantern(340 + 125 * i, 196, 1.15))
+        s.add(lantern(340 + 125 * i, 196, .95))
     s.save('04', lang, t['box'])
 
     # 5: puzzle 3, which tray was turned
@@ -122,9 +124,19 @@ def draw(lang, t, num):
         y = 90 + 173 * i
         things = fruit(a, n, b, m)
         assert (side(things, -1), side(things, 1)) == (n, m)
-        tray(s, things, 385, y, .84)
+        tray(s, things, 385, y, .84, turn=0 if name == 'A' else 180)        # B too, so that the stalks do not give C away
         name_at(s, 88, y, name)
     s.save('05', lang, t['trays'])
+
+    # 10: three trays that will be turned
+    s = Sheet(700, 530)
+    s.rect(0, 0, 700, 530, '#c58f57')
+    for i, (name, (n, m)) in enumerate(WORDY.items()):
+        things = fruit('lemon', n, 'plum', m)
+        assert (side(things, -1), side(things, 1)) == (n, m)
+        tray(s, things, 385, 90 + 173 * i, .84)
+        name_at(s, 88, 90 + 173 * i, name)
+    s.save('10', lang, t['wordy'])
 
     # 6: puzzle 4, the wind
     s = Sheet(700, 380)
@@ -137,8 +149,8 @@ def draw(lang, t, num):
     boards(s)
     box(s, 50, 216, 1, True, 5)
     for i, n in enumerate(WORDS):
-        s.add(lantern(340 + 125 * i, 216, 1.1))
-        word(s, 340 + 125 * i, 66, str(n), 30)
+        s.add(lantern(340 + 125 * i, 216, .95))
+        word(s, 340 + 125 * i, 84, str(n), 30)
     s.save('07', lang, t['oliver'])
 
     # 8: puzzle 6, four slates

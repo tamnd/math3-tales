@@ -4,7 +4,7 @@ Tales.start('turn-tray', (box, lang) => {
   const WORD = vi ? ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười'] : ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
   const big = s => s[0].toUpperCase() + s.slice(1);
   const count = { lemon: 3, plum: 6 };
-  let left = 'lemon', note = '';
+  let left = 'lemon', turned = false, note = '';
   const other = kind => (kind === 'lemon' ? 'plum' : 'lemon');
   const name = (kind, n) => (vi ? `${WORD[n]} quả ${kind === 'lemon' ? 'chanh' : 'mận'}` : `${n ? WORD[n] : 'no'} ${kind}${n === 1 ? '' : 's'}`);
   const has = kind => (count[kind] ? `có ${name(kind, count[kind])}` : `không có quả ${kind === 'lemon' ? 'chanh' : 'mận'} nào`);
@@ -15,7 +15,7 @@ Tales.start('turn-tray', (box, lang) => {
     const parts = kind === 'lemon'
       ? [el('path', { d: 'M-27 0 C-21 -3 -18 -18 0 -18 S21 -3 27 0 C21 3 18 18 0 18 S-21 3 -27 0 Z', fill: '#edc03e' })]
       : [el('path', { d: 'M0 -18 q-2 -7 4 -10', fill: 'none', 'stroke-width': 3.5 }), el('ellipse', { rx: 18, ry: 19, fill: '#7b4a91' }), el('path', { d: 'M0 -18 Q-9 0 0 18', fill: 'none' })];
-    return el('g', { transform: `translate(${x} ${y})`, stroke: INK, 'stroke-width': 2, 'stroke-linejoin': 'round' }, ...parts);
+    return el('g', { transform: `translate(${x} ${y}) rotate(${turned ? 180 : 0})`, stroke: INK, 'stroke-width': 2, 'stroke-linejoin': 'round' }, ...parts);
   }
   // each end holds at most ten things, in columns of two from the outer edge
   function end(kind, side) {
@@ -39,7 +39,7 @@ Tales.start('turn-tray', (box, lang) => {
   function counting() {
     const a = count[left], b = count[other(left)], more = WORD.slice(a + 1, a + b + 1);
     if (!b) return vi ? `${big(WORD[a])}. Bên phải không có quả nào, nên không phải đếm thêm.` : `${big(WORD[a])}. Nothing lies at the right, so there is no more word to say.`;
-    const words = vi ? `đếm thêm ${WORD[b]} tiếng` : `${WORD[b]} more word${b === 1 ? '' : 's'}`;
+    const words = vi ? `đếm thêm ${WORD[b]} số` : `${WORD[b]} more word${b === 1 ? '' : 's'}`;
     return vi ? `${big(WORD[a])}, rồi ${more.join(', ')}: ${words}.` : `${big(WORD[a])}, then ${more.join(', ')}: ${words}.`;
   }
   const where = () => {
@@ -54,6 +54,7 @@ Tales.start('turn-tray', (box, lang) => {
   function turn(guess) {
     const before = count[other(left)];
     left = other(left);
+    turned = !turned;
     const after = count[other(left)], truth = Math.sign(after - before), a = count[left], sum = a + after;
     draw(true);
     const fact = vi ? ['Ít hơn.', 'Vẫn bằng thế.', 'Nhiều hơn.'][truth + 1] : ['Fewer words.', 'Just as many words.', 'More words.'][truth + 1];
