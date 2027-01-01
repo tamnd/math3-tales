@@ -78,13 +78,19 @@ def bag(x, y, k=1.0, colour='#efe3c6'):
     return at(x, y, k, f'<path d="M-16 -56 C-40 -40 -36 0 -24 0 H24 C36 0 40 -40 16 -56 L24 -76 Q12 -70 0 -76 Q-12 -70 -24 -76 Z" fill="{colour}"/><path d="M-17 -57 H17" stroke="{PAPER}" stroke-width="6"/><path d="M-10 -40 Q-16 -20 -11 -8 M11 -38 Q16 -22 12 -10" fill="none" stroke="#b9a67c" stroke-width="2"/>')
 
 
-def captain(x, y, k=1.0, n=0, mood=0):
-    """The head of a captain with a peaked cap, 56 x 74 times k. (x, y) is the middle of the chin. mood: 1 glad, 0 puzzled, -1 cross."""
+def open_bag(x, y, k=1.0, colour='#efe3c6'):
+    """A cloth bag that is open at the top, 60 x 66 times k, and nearly empty: one sees far down the top of one roll. (x, y) is the middle of its foot."""
+    return at(x, y, k, f'<path d="M-29 -56 C-38 -36 -36 0 -24 0 H24 C36 0 38 -36 29 -56 Z" fill="{colour}"/><ellipse cy="-56" rx="29" ry="10" fill="#4a3b2c"/><path d="M-9 -49 L-12 -54 H12 L9 -49 Q0 -46 -9 -49 Z" fill="{PAPER}" stroke="none"/><path d="M-14 -36 Q-18 -18 -12 -8 M14 -36 Q18 -18 12 -8" fill="none" stroke="#b9a67c" stroke-width="2"/>')
+
+
+def captain(x, y, k=1.0, n=0, mood=0, down=False):
+    """The head of a captain with a peaked cap, 56 x 74 times k. (x, y) is the middle of the chin. mood: 1 glad, 0 puzzled, -1 cross. down: he looks down."""
     hair = ('#e9e6de', '#8a5a2b', '#33261f', '#a8492e', '#8d8a86')[(n * 3) % 5]
     beard = f'<path d="M-20 -24 Q-22 4 0 4 Q22 4 20 -24 Q10 -15 0 -16 Q-10 -15 -20 -24 Z" fill="{hair}"/>' if n % 3 != 1 else f'<path d="M-9 -15 Q0 -21 9 -15 Q5 -10 0 -13 Q-5 -10 -9 -15 Z" fill="{hair}"/>'
     mouth = {1: '<path d="M-6 -10 q6 6 12 0" fill="none"/>', 0: '<circle cx="0" cy="-8" r="3.2" fill="#7a2f26"/>', -1: '<path d="M-6 -6 q6 -6 12 0" fill="none"/>'}[mood]
     brow = {1: '', 0: '<path d="M-12 -37 l8 -3 M4 -40 l8 3" stroke-width="2.4"/>', -1: '<path d="M-12 -39 l8 4 M12 -39 l-8 4" stroke-width="2.4"/>'}[mood]
-    g = f'<circle cx="0" cy="-26" r="20" fill="{SKINS[n % 4]}"/>{beard}<circle cx="-7" cy="-29" r="2.3" fill="{INK}"/><circle cx="7" cy="-29" r="2.3" fill="{INK}"/>{brow}{mouth}'
+    eyes = ''.join(f'<circle cx="{u}" cy="-28" r="4.6" fill="#fff" stroke-width="1.2"/><circle cx="{u}" cy="-25.6" r="2.2" fill="{INK}" stroke="none"/><path d="M{u - 5} -29 h10" stroke-width="2.2"/>' for u in (-8, 8)) if down else f'<circle cx="-7" cy="-29" r="2.3" fill="{INK}"/><circle cx="7" cy="-29" r="2.3" fill="{INK}"/>'
+    g = f'<circle cx="0" cy="-26" r="20" fill="{SKINS[n % 4]}"/>{beard}{eyes}{"" if down else brow}{mouth}'
     g += f'<path d="M-22 -42 Q-30 -62 0 -64 Q30 -62 22 -42 Z" fill="{CAPS[n % 5]}"/><path d="M-22 -45 H22" stroke="{GOLD}" stroke-width="4"/><path d="M-20 -41 Q0 -33 20 -41 Z" fill="{INK}"/><circle cy="-54" r="4" fill="{GOLD}" stroke-width="1"/>'
     return at(x, y, k, g, line=1.8)
 

@@ -29,9 +29,9 @@ They try it. Alice pushes her 45 peppermints in at the left. The wall rumbles. O
 
 It is enough for ten boats. That is one row. "Ten," says Oliver, "and now another ten."
 
-Alice carries the tins and the rolls round to the left flap. There she stops, because she sees what she has in her arms. This is not one bag any more. These are ten bags.
+Alice carries the tins and the rolls round to the left flap. There she stops, because she sees what she has in her arms. Four tins and five rolls are as much as ten bags!
 
-![Ten bags go in. Look at one of them: what comes out for it? And for all ten?](figs/04-en.svg)
+![Think of it as ten bags that go in. Look at one of them: what comes out for it? And for all ten?](figs/04-en.svg)
 
 Each of the ten bags becomes ten bags. Ten rows of ten are a hundred! If only the one small bag went in again, there would be ten and ten, and Oliver would be right. But now everything goes in that came out.
 
@@ -48,17 +48,17 @@ They push, and because it takes so long, they sing.
 | ten for each one that we had before.
 :::
 
-Out come crates.
+And out come crates!
 
 ![From the bag to the second time. What has become of the four rolls? And of the five singles?](figs/05-en.svg)
 
-The rolls became tins, and the tins became crates. The singles became rolls, and the rolls became tins. Each piece has gone up twice. Four crates and five tins stand on the floor, and that is four thousand five hundred. A hundred times forty-five is four thousand five hundred.
+The rolls became tins, and the tins became crates. The singles became rolls, and the rolls became tins. Each piece has gone up twice. Now Yola has four crates and five tins, and that is four thousand five hundred. A hundred times forty-five is four thousand five hundred.
 
 Now Oliver wants to do it a third time. Yola stands in front of the left flap and spreads her arms.
 
 "Not in my room!" she says.
 
-So they do it in their heads. Four crates would become forty, and five tins would become five crates.
+So they do it in their heads. Five tins would become five crates. And the four crates? There is nothing bigger than a crate. So each one would become ten crates, and four times ten is forty.
 
 ![This is how it would have been. How many crates are there? How many peppermints?](figs/06-en.svg)
 
@@ -66,11 +66,11 @@ Forty-five crates, and in each of them a thousand. That is forty-five thousand p
 
 They pack until late in the evening. In the morning a hundred boats sail away, and in each one there is a bag. All the harbour smells of peppermint. People breathe in deeply, but the gulls are not used to it.
 
-![What are the gulls saying?](figs/07-en.svg)
+![Why are the gulls sneezing?](figs/07-en.svg)
 
 ## Now you
 
-You need a large cardboard box, a few small papers and a pencil. Ask a grown-up to cut a flap on the left and a flap on the right, and to take away the back. Draw the cards: five peppermints, five rolls, five tins and five crates.
+You need a large cardboard box and your cards from "Still Nine Things on the Table". Ask a grown-up to cut a flap on the left and a flap on the right, and to take away the back.
 
 ![Who is sitting behind the box, and what is there to do?](figs/08-en.svg)
 
@@ -94,7 +94,7 @@ At school this is called multiplying by 100 and by 1000: 45 × 100 = 4500 and 45
 3. Yola's aunt has an old hatch that can only do three times as much. You push one peppermint through it twice. What comes out?
 
 ::: {.answers}
-**Answers.** The gulls are sneezing. At the box: 12 becomes 120 and then 1200. Three rolls become three tins and then three crates, and that is 3000. Four singles must go through three times to become four crates.
+**Answers.** For one peppermint a roll comes out. The gulls are sneezing because the air is full of peppermint. At the box: 12 becomes 120 and then 1200. Three rolls become three tins and then three crates, and that is 3000. Four singles must go through three times to become four crates.
 
 1. Two thousand seven hundred: two crates and seven tins.
 
@@ -105,14 +105,14 @@ At school this is called multiplying by 100 and by 1000: 45 × 100 = 4500 and 45
 
 ## For the grown-up
 
-**The idea.** Times 100 is times 10, and then times 10 again. The second time does not start with the old number, but with all that came out of the first time. So the tens multiply each other: ten tens, a hundred, and not ten and ten.
+**The idea.** Times 100 is times 10, and then times 10 again. The second time does not start with the old number, but with all that came out of the first time. Ten bags go in, and each of them becomes ten. That makes a hundred bags.
 
 **If it goes wrong.** Your child may say twenty, like Oliver. Lay one button, then a row of ten buttons. Now each button of the row should get a row of ten of its own. Your child soon sees that twenty are not enough. In a number such as 40 the 0 is a digit like the others and moves too: 40 × 100 = 4000.
 
-**Tomorrow.** Look together for something that stands in tens of tens: squared paper, a large box of matches, a wall of tiles. Draw a line round ten rows of ten and ask what would be a thousand.
+**Tomorrow.** Look together for something that stands in tens of tens: squared paper, a wall of tiles, a large sheet of stamps. Draw a line round ten rows of ten and ask what would be a thousand.
 
 ## History notes
 
-**Rods that move to the left.** In China people once calculated with small rods on a board with squares. The ones lay at the right, the tens one square to the left, and then the hundreds. A book of the 5th century, the manual of Xiahou Yang, says how to multiply by 10, 100, 1000 and 10 000: move the rods 1, 2, 3 or 4 squares to the left. To divide, move them to the right.
+**Rods that move to the left.** In China people once calculated with small rods on a board with squares. The ones lay at the right, the tens one square to the left, and then the hundreds. An old book with the name of Xiahou Yang says how to multiply by 10, 100, 1000 and 10 000: move the rods 1, 2, 3 or 4 squares to the left. To divide, move them to the right. The book is thought to be from the 5th century, but nobody knows the year.
 
 *Source: J. J. O'Connor and E. F. Robertson, [Chinese numerals](https://mathshistory.st-andrews.ac.uk/HistTopics/Chinese_numerals/), MacTutor, University of St Andrews, opened on 1 January 2027.*

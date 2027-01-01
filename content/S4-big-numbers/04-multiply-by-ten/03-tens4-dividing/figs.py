@@ -6,30 +6,30 @@ sys.path.append(str(Path(__file__).parents[1]))
 
 import kit
 from landing import WOOD
-from lighthouse import PAPER, RUST, card, crate, mint, opened, roll, room, tin
-from peppermint import bag, captain, counter, eraser, paper
+from lighthouse import PAPER, RUST, card, crate, guest, mint, opened, roll, room, tin
+from peppermint import bag, captain, counter, eraser, open_bag, paper
 from sheet import Sheet, both
 from sums import ALL, BOATS, LEFT, OLIVER, RIGHT, pieces
 
 TEXT = {
     'en': dict(
-        bag1='the first bag', bag2='the second bag', shared='for ten boats',
-        t1='Ten captains behind the counter, each with a bag in front of him. They look puzzled.', t2='A paper on which 4050 stood. Both zeros are rubbed out, and an eraser lies beside it.',
-        t3='Oliver in front of a shelf with three crates and six tins', t4='An open crate with ten tins, and the heads of ten captains under it', t5='An open roll with ten peppermints, and the heads of ten captains under it',
+        bag1='the first bag', bag2='the second bag', shared='for ten boats', each='for each boat',
+        t1='Ten captains behind the counter, each with an open bag in front of him. They look down into their bags.', t2='A paper on which 4050 stood. Both zeros are rubbed out, and an eraser lies beside it.',
+        t3='Yola looks at a shelf with three crates and six tins. Oliver looks the other way.', t4='An open crate with ten tins, and the heads of ten captains under it', t5='An open roll with ten peppermints, and the heads of ten captains under it',
         t6='The first bag with four rolls and five singles, and the second bag with four tins and five singles', t7='An open crate: ten tins in two columns, and in each tin ten rolls',
-        t8='A very short eraser beside a paper with 405 on an empty counter', t9='Three cards above: a crate and two rolls. Three empty cards below.'),
+        t8='A very short eraser beside a paper with 405 for each boat on an empty counter', t9='Three cards above: a crate and two rolls. Three empty cards below.'),
     'vi': dict(
-        bag1='túi lúc đầu', bag2='túi bây giờ', shared='cho mười thuyền',
-        t1='Mười thuyền trưởng đứng sau quầy, trước mặt mỗi người có một túi. Ai cũng ngơ ngác.', t2='Tờ giấy trước đó ghi 4050. Cả hai chữ số 0 đã bị tẩy mất, bên cạnh là một cục tẩy.',
-        t3='Oliver đứng trước cái kệ có ba thùng và sáu hộp', t4='Một thùng mở ra có mười hộp, phía dưới là mười thuyền trưởng', t5='Một thỏi mở ra có mười viên kẹo, phía dưới là mười thuyền trưởng',
+        bag1='túi lúc đầu', bag2='túi bây giờ', shared='cho mười thuyền', each='cho mỗi thuyền',
+        t1='Mười thuyền trưởng đứng sau quầy, trước mặt mỗi người có một túi mở miệng. Ai cũng nhìn xuống túi mình.', t2='Tờ giấy trước đó ghi 4050. Cả hai chữ số 0 đã bị tẩy mất, bên cạnh là một cục tẩy.',
+        t3='Cô Yola nhìn lên cái kệ có ba thùng và sáu hộp. Oliver nhìn đi chỗ khác.', t4='Một thùng mở ra có mười hộp, phía dưới là mười thuyền trưởng', t5='Một thỏi mở ra có mười viên kẹo, phía dưới là mười thuyền trưởng',
         t6='Túi lúc đầu có bốn thỏi và năm viên rời, túi bây giờ có bốn hộp và năm viên rời', t7='Một thùng mở ra: mười hộp xếp thành hai cột, trong mỗi hộp có mười thỏi',
-        t8='Một cục tẩy còn rất ngắn cạnh tờ giấy ghi 405 trên mặt quầy trống', t9='Ba tấm thẻ ở trên: một thùng và hai thỏi. Ba tấm thẻ trống ở dưới.'),
+        t8='Một cục tẩy còn rất ngắn cạnh tờ giấy ghi 405 cho mỗi thuyền trên mặt quầy trống', t9='Ba tấm thẻ ở trên: một thùng và hai thỏi. Ba tấm thẻ trống ở dưới.'),
 }
 
 
-def heads(s, y, mood, k=.98):
+def heads(s, y, mood, k=.98, down=False):
     for i in range(BOATS):
-        s.add(captain(44 + 68 * i, y, k, i, mood if mood == 1 else -(i % 3 == 1)))
+        s.add(captain(44 + 68 * i, y, k, i, mood if mood == 1 else -(i % 3 == 1), down))
 
 
 def draw(lang, t, num):
@@ -39,10 +39,10 @@ def draw(lang, t, num):
     room(s, 200, 250, None)
     for i in range(BOATS):
         s.rect(20 + 68 * i, 158, 48, 60, ('#26365e', '#2f6b5e', '#7a3b2e', '#4a5560', '#5b4a7c')[i % 5], r=12)
-    heads(s, 162, 0)
+    heads(s, 152, 0, down=True)
     counter(s, 0, 236, 700, 80)
     for i in range(BOATS):
-        s.add(bag(44 + 68 * i, 234, .68))
+        s.add(open_bag(44 + 68 * i, 235, .86))
     s.save('01', lang, t['t1'])
 
     s = Sheet(700, 300)
@@ -76,7 +76,7 @@ def draw(lang, t, num):
         s.add(crate(320 + 136 * i, 190, 1.1))
     for i in range(tins):
         s.add(tin(280 + 71 * i, 350, .88))
-    s.add(kit.person('oliver', 110, 368, 1.5, 1))
+    s.add(kit.person('oliver', 54, 372, 1.3, -1), guest('yola', 152, 368, 1.45, 1, 30))
     s.save('03', lang, t['t3'])
 
     for name, kind in (('04', 'crate'), ('05', 'roll')):
@@ -117,8 +117,10 @@ def draw(lang, t, num):
     s = Sheet(700, 280)
     room(s, 200, 130, None)
     counter(s, 20, 220, 660, 50)
-    paper(s, 200, 70, 190, 110, [str(RIGHT)], size=64)
-    s.rect(196, 180, 198, 40, '#a97c48', '#5b4a3a', 2)
+    paper(s, 184, 62, 222, 118)
+    s.text(295, 126, str(RIGHT), size=62, bold=True)
+    s.text(295, 162, t['each'], size=23, bold=True)
+    s.rect(180, 180, 230, 40, '#a97c48', '#5b4a3a', 2)
     s.add(eraser(490, 200, 1.3, 0, 40))
     s.save('08', lang, t['t8'])
 

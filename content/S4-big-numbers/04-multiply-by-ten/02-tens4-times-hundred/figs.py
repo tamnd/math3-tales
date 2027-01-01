@@ -17,15 +17,15 @@ SAILS = (RED, '#3f78b5', '#edc03e', '#5f8f5b', '#8161ab')
 TEXT = {
     'en': dict(
         ten='× 10', first='first', second='second', start='the bag', achoo=['Achoo!'],
-        t1='The hatch in the wall. One peppermint lies at the left flap and a roll at the right flap.', t2='A bag with four rolls and five singles, and a hundred boats in ten rows of ten',
+        t1='The hatch in the wall. One peppermint lies at the left flap. At the right flap there is a question mark.', t2='A bag with four rolls and five singles, and a hundred boats in ten rows of ten',
         t3='At the right flap stand four tins and five rolls', t4='Ten bags at the left of the hatch. To the right of it each bag has a row of ten bags.',
-        t5='Three boards: four rolls and five singles, then four tins and five rolls, then four crates and five tins', t6='Forty-five crates fill the whole room, and Yola looks over them',
+        t5='Three boards: four rolls and five singles, then four tins and five rolls, then four crates and five tins', t6='Four blocks of ten crates and one pile of five crates fill the whole room, and Yola looks over them',
         t7='Boats sail away from the quay, and two gulls sneeze', t8='A cardboard box with a flap on the left and on the right. One child pushes cards in, and another child sits behind the box.'),
     'vi': dict(
         ten='× 10', first='lần một', second='lần hai', start='túi kẹo', achoo=['Hắt xì!'],
-        t1='Ô cửa trong tường. Bên cánh trái có một viên kẹo, bên cánh phải có một thỏi.', t2='Một túi có bốn thỏi và năm viên rời, cùng một trăm con thuyền xếp thành mười hàng, mỗi hàng mười chiếc',
-        t3='Bên cánh phải có bốn hộp và năm thỏi', t4='Bên trái ô cửa có mười túi. Bên phải, mỗi túi có một dãy mười túi.',
-        t5='Ba tấm ván: bốn thỏi và năm viên rời, rồi bốn hộp và năm thỏi, rồi bốn thùng và năm hộp', t6='Bốn mươi lăm cái thùng chật kín căn phòng, cô Yola ngó qua phía trên',
+        t1='Ô cửa trong tường. Ở cửa bên trái có một viên kẹo, ở cửa bên phải có dấu hỏi.', t2='Một túi có bốn thỏi và năm viên rời, cùng một trăm con thuyền xếp thành mười hàng, mỗi hàng mười chiếc',
+        t3='Ở cửa bên phải có bốn hộp và năm thỏi', t4='Bên trái ô cửa có mười túi. Bên phải, mỗi túi có một dãy mười túi.',
+        t5='Ba tấm ván: bốn thỏi và năm viên rời, rồi bốn hộp và năm thỏi, rồi bốn thùng và năm hộp', t6='Bốn khối, mỗi khối mười cái thùng, và một chồng năm cái thùng chật kín căn phòng. Cô Yola ngó qua phía trên.',
         t7='Những con thuyền rời bến, còn hai con chim biển thì hắt hơi', t8='Một cái hộp bìa có cánh bên trái và cánh bên phải. Một bạn đẩy thẻ vào, một bạn ngồi sau cái hộp.'),
 }
 
@@ -43,7 +43,9 @@ def draw(lang, t, num):
     s = Sheet(700, 380)
     room(s, 200, 250, None)
     hatch(s, 350, 290, t['ten'], 190, 290)
-    s.add(guest('yola', 90, 330, 1.3, 1, 12), mint(228, 264, 1.5), roll(484, 264, 1.0))
+    s.add(guest('yola', 90, 330, 1.3, 1, 12), mint(228, 264, 1.5))
+    s.rect(458, 212, 50, 52, '#fffdf7', '#2b2b2b', 2.2, r=8)
+    s.text(483, 250, '?', size=34, bold=True)
     s.arrow(150, 120, 232, 120, RUST, 5, head=18)
     s.arrow(468, 120, 550, 120, RUST, 5, head=18)
     s.add(kit.person('alice', 600, 335, 1.3, -1, 10))
@@ -103,12 +105,12 @@ def draw(lang, t, num):
 
     s = Sheet(700, 430)
     room(s, 200, 300, (600, 62))
-    s.add(guest('yola', 330, 240, 1.3, -1, 70))
-    s.rect(14, 128, 672, 298, '#c79f68')
+    s.add(guest('yola', 330, 246, 1.3, -1, 70))
     count = 0
-    for row in range(5):
-        for column in range(9):
-            s.add(crate(50 + 75 * column, 424 - 60 * row, .68))
+    for column in range(9):                                  # four blocks of ten, and the five that were tins
+        x = 48 + 69 * column + 9 * (column // 2) + (12 if column == 8 else 0)
+        for row in range(5):
+            s.add(crate(x, 424 - 56 * row, .64))
             count += 1
     assert count * 1000 == times(BAG, 3) == 45000
     s.save('06', lang, t['t6'])
