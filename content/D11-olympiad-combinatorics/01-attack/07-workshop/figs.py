@@ -8,22 +8,22 @@ COIN, BEAN, PLATE = '#e9c46a', '#a0522d', '#fbfaf6'
 TEXT = {
     'en': dict(
         count='1, 2, away', goes='goes first', under=['no line', 'one line', 'two lines', 'three lines'], many=['1 part', '2 parts', '4 parts', '?'],
-        turn='one turn:', either='or', coins='the coins', new='new numbers', gone='is gone', six='6 parts', seven='7 parts', eleven='11 parts',
+        turn='one turn:', either='or', coins='the coins', new='new numbers', gone='is gone', six='6 parts', seven='7 parts', eleven='11 parts', before='before', after='after',
         titles=['Eight coins in a ring with the numbers 1 to 8. One counts 1, 2, away, and coin 3 goes first',
                 'Four plates. Without a line there is one bean, with one line two beans, with two lines four beans. Beside the three lines stands a question mark',
                 'A row of 21 beans. One turn takes one, two or three of them',
                 'Ten coins in a row, and coin 3 is gone. Under the coins 4 to 10, 1 and 2 stand the new numbers 1 to 9',
                 'Three plates with numbered parts. Three lines through one point make 6, three others make 7, and four lines make 11',
-                'Seven cups stand upside down in a row. Two bent arrows turn the second and the fifth']),
+                'Above, seven cups stand upside down in a row. Below, the same row after one move: the second and the fifth are upright']),
     'vi': dict(
         count='1, 2, ra', goes='ra đầu tiên', under=['chưa kẻ', 'một đường', 'hai đường', 'ba đường'], many=['1 phần', '2 phần', '4 phần', '?'],
-        turn='một lượt:', either='hoặc', coins='đồng xu', new='số mới', gone='đã ra', six='6 phần', seven='7 phần', eleven='11 phần',
+        turn='một lượt:', either='hoặc', coins='đồng xu', new='số mới', gone='đã ra', six='6 phần', seven='7 phần', eleven='11 phần', before='trước', after='sau',
         titles=['Tám đồng xu xếp thành vòng, mang số từ 1 đến 8. Ta đếm 1, 2, ra, và đồng số 3 ra đầu tiên',
                 'Bốn cái đĩa. Chưa kẻ thì có một hạt đậu, một đường thì hai hạt, hai đường thì bốn hạt. Với ba đường là một dấu hỏi',
                 'Một hàng 21 hạt đậu. Một lượt lấy một, hai hoặc ba hạt',
                 'Mười đồng xu thành hàng, đồng số 3 đã ra. Dưới các đồng 4 đến 10, rồi 1 và 2, là các số mới từ 1 đến 9',
                 'Ba cái đĩa có đánh số các phần. Ba đường qua một điểm cho 6 phần, ba đường khác cho 7, và bốn đường cho 11',
-                'Bảy chiếc cốc úp ngược thành hàng. Hai mũi tên cong lật chiếc thứ hai và chiếc thứ năm']),
+                'Hàng trên, bảy chiếc cốc úp ngược. Hàng dưới là hàng ấy sau một bước: chiếc thứ hai và chiếc thứ năm đã ngửa lên']),
 }
 
 
@@ -117,15 +117,18 @@ def cuts(t, num):
 
 
 def cups(t, num):
-    s = Sheet(700, 190)
-    for k in range(7):
-        x = 74 + 92 * k
-        s.poly([(x - 20, 78), (x + 20, 78), (x + 29, 158), (x - 29, 158)], SAND, INK)
-        s.line(x - 32, 158, x + 32, 158, INK, 4)
-        if k in (1, 4):
-            s.path(f'M{x - 30} 62C{x - 24} 16 {x + 24} 16 {x + 29} 50', stroke=ORANGE, width=3)
-            s.poly([(x + 31, 66), (x + 22, 49), (x + 36, 47)], ORANGE)
-    s.line(20, 162, 680, 162, GREY, 1.5)
+    s = Sheet(700, 268)
+    for row, words in enumerate((t['before'], t['after'])):
+        top, foot = 20 + 142 * row, 96 + 142 * row
+        s.text(14, (top + foot) / 2 + 5, words, at='start', size=15)
+        for k in range(7):
+            x, moved = 124 + 86 * k, k in (1, 4)
+            rim, base = (top, foot) if moved and row else (foot, top)  # an upright cup has its wide rim above
+            s.poly([(x - 18, base), (x + 18, base), (x + 27, rim), (x - 27, rim)], '#f0b27a' if moved else SAND, INK)
+            s.line(x - 30, rim, x + 30, rim, INK, 4)
+            if moved and not row:
+                s.arrow(x, foot + 14, x, foot + 56, ORANGE, 3)
+        s.line(84, foot + 3, 680, foot + 3, GREY, 1.5)
     return s
 
 
