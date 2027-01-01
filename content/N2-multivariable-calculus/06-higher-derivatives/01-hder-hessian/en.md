@@ -19,7 +19,7 @@ Oliver had answered before Alice could think. Why forty? One good post is enough
 
 ![Figure 1. What the board says at the post. The heights are drawn 8 times as large as the lengths, or the eye would hardly see the climb.](figs/01-en.svg)
 
-One rope farther east, Oliver stuck the post into the snow again. A man came by with a sledge, read EAST 6, and began to pull. After ten steps he sat down and read the board a second time. At this place the ground climbed 24 metres for each rope.
+One rope farther east, Oliver stuck the post into the snow again. Professor Abel came by with a sledge full of books, read EAST 6, and began to pull. After ten steps he sat down on the books and read the board a second time. At this place the ground climbed 24 metres for each rope.
 
 The warden knew her slope well, and she had a rule for it. At the place that lies $x$ ropes to the east and $y$ ropes to the north of her hut, the ground is $f(x,y)=x^3y+y^2$ metres higher than the hut. The post had stood at $(1,2)$. In Chapter 4 a slope in one of the two directions was called a **partial derivative**: we walk in this direction, and the other coordinate keeps its value. For $x^3y+y^2$ the two rules are
 

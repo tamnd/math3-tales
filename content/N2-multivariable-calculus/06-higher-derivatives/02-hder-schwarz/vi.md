@@ -103,7 +103,7 @@ Món quà thứ nhất là được chọn thứ tự dễ hơn. Lấy $xy+\sqrt
 
 Món quà thứ hai là chỗ trống trên cột biển. Ma trận các đạo hàm cấp hai, tức ma trận Hesse, bây giờ đổi hàng thành cột vẫn y nguyên. Ma trận như thế gọi là **ma trận đối xứng**. Chỉ cần ba số thay vì bốn. Nếu có thêm hướng thứ ba là hướng lên thì chỉ cần sáu số thay vì chín, vì hai hướng nào cũng đổi chỗ được cho nhau trong khi hướng còn lại đứng yên.
 
-Món quà thứ ba là một phép thử. Có người mang đến cho bác canh tuyết một cuốn sổ ghi độ dốc của một ngọn núi lạ. Tại mỗi chỗ $(x;\ y)$, độ dốc về đông là $y$, độ dốc về bắc là $2x$. Sổ trông rất ngay ngắn. Nhưng đi về bắc một dây, độ dốc về đông tăng 1, còn đi về đông một dây, độ dốc về bắc tăng 2, mà cả hai mức tăng này không nhảy ở đâu cả. Vậy không có ngọn núi nào như thế.
+Món quà thứ ba là một phép thử. Giáo sư Abel vừa mua được ở hiệu sách cũ một cuốn sổ ghi độ dốc của một ngọn núi lạ, và ông mang theo đến bữa trưa. Tại mỗi chỗ $(x;\ y)$, độ dốc về đông là $y$, độ dốc về bắc là $2x$. Sổ trông rất ngay ngắn. Nhưng đi về bắc một dây, độ dốc về đông tăng 1, còn đi về đông một dây, độ dốc về bắc tăng 2, mà cả hai mức tăng này không nhảy ở đâu cả. Vậy không có ngọn núi nào như thế.
 
 ![Hình 5. Một vòng quanh ô vuông cạnh một dây trong cuốn sổ giả. Mức lên trên bốn cạnh là 0, 2, −1 và 0.](figs/05-vi.svg)
 
@@ -134,7 +134,7 @@ Bác canh tuyết gấp chiếc găng tay cho dày đúng 3 xentimét rồi nhé
 | Tại mặt đất xiêu xiêu.
 :::
 
-"Vậy phải cẩn thận với những mặt đất có chỗ nhảy," Alice nói. Nhưng cô đã nhìn mặt đất kỳ lạ kia rất lâu mà không thấy gì nhảy cả. Độ cao không nhảy, hai độ dốc cũng không. Một mặt đất trông mịn như kem thì còn cái gì nhảy được? Và có bao nhiêu kiểu mịn khác nhau?
+"Vậy phải cẩn thận với những mặt đất có chỗ nhảy," Alice nói. Nhưng cô đã nhìn mặt đất kỳ lạ kia rất lâu mà không thấy gì nhảy cả. Độ cao không nhảy, hai độ dốc cũng không. Một mặt đất trông nhẵn như kem thì còn cái gì nhảy được? Và có bao nhiêu kiểu nhẵn khác nhau?
 
 ## Bí mật toán học
 

@@ -19,7 +19,7 @@ Cô bé chưa kịp nghĩ thì Oliver đã có câu trả lời. Cần gì đế
 
 ![Hình 1. Điều tấm biển nói về chỗ cắm cột. Chiều cao được vẽ phóng lên 8 lần so với chiều dài, nếu không mắt khó mà thấy dốc.](figs/01-vi.svg)
 
-Đi được một dây, Oliver lại cắm cột xuống tuyết. Một ông kéo xe trượt đi tới, đọc ĐÔNG 6 rồi bắt đầu kéo. Được mười bước, ông ngồi bệt xuống và đọc lại tấm biển lần nữa. Ở chỗ này, mỗi dây mặt đất cao thêm tới 24 mét.
+Đi được một dây, Oliver lại cắm cột xuống tuyết. Giáo sư Abel kéo một xe trượt đầy sách đi tới, đọc ĐÔNG 6 rồi bắt đầu kéo. Được mười bước, ông ngồi bệt xuống đống sách và đọc lại tấm biển lần nữa. Ở chỗ này, mỗi dây mặt đất cao thêm tới 24 mét.
 
 Bác canh tuyết thuộc sườn núi của mình và có hẳn một công thức cho nó. Từ nhà bác đi về đông $x$ dây, về bắc $y$ dây, mặt đất cao hơn nhà $f(x,y)=x^3y+y^2$ mét. Cột vốn đứng ở chỗ $(1;\ 2)$. Ở Chương 4, độ dốc theo một trong hai hướng ấy gọi là **đạo hàm riêng**: ta chỉ đi theo hướng đó, tọa độ kia giữ nguyên. Với $x^3y+y^2$, hai đạo hàm riêng là
 

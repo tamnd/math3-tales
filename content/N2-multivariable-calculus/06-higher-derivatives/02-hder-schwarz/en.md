@@ -103,7 +103,7 @@ The first gift is that one may choose the easier order. Take $xy+\sqrt{1+y^4}$. 
 
 The second gift is space on the signpost. The matrix of the second derivatives, the Hessian matrix, is now the same when its rows and columns change places. Such a matrix is called **symmetric**. Three numbers are enough instead of four. With a third direction, upwards, six are enough instead of nine, since two directions can change places while the third stands still.
 
-The third gift is a test. Somebody brought the warden a notebook with the slopes of an unknown mountain. At each place $(x,y)$ the slope east was $y$, and the slope north was $2x$. It looked tidy. But the slope east grows by 1 for each rope to the north, and the slope north grows by 2 for each rope to the east, and neither of these jumps. So there is no such mountain.
+The third gift is a test. Professor Abel had come to lunch with a notebook from a shop of old books. It held the slopes of an unknown mountain. At each place $(x,y)$ the slope east was $y$, and the slope north was $2x$. It looked tidy. But the slope east grows by 1 for each rope to the north, and the slope north grows by 2 for each rope to the east, and neither of these jumps. So there is no such mountain.
 
 ![Figure 5. Once round a square of one rope in the false notebook. The climbs on the four sides are 0, 2, −1 and 0.](figs/05-en.svg)
 
