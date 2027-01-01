@@ -35,6 +35,10 @@ FOURS = [[(0, 1), (2, 0), (4, 1), (2, 2)], [(0, 0), (4, 0), (1, 2)], [(0, 0), (2
 SIX = [(0, 0), (2, 3), (3, 1), (5, 4), (6, 0), (1, 6)]                      # puzzle 1
 ELL = [(0, 0), (5, 0), (5, 2), (2, 2), (2, 5), (0, 5)]                      # puzzle 2
 TEETH = [(0, 0), (6, 0), (5, 5), (4, 1), (2, 1), (1, 5)]                    # puzzle 5
+SNAKE = [(0, 0), (8, 0), (8, 5), (2, 5), (2, 7), (8, 7), (8, 9), (0, 9), (0, 3), (6, 3), (6, 2), (0, 2)]   # Alice's second room
+SNAKE_LAMPS = (1, 5, 10)
+FIRST_PINS = [(0, 0), (1, 0), (3, 1), (1, 3), (0, 1)]                       # puzzle 8: the pin at (3, 1) moves to (2, 2)
+MOVED_PINS = [(0, 0), (1, 0), (2, 2), (1, 3), (0, 1)]
 SIXBELLS = {n: WALL[n] for n in 'ABCDEF'}                                   # puzzle 7
 
 
@@ -43,7 +47,7 @@ def touched(points):
 
 
 def meet(iron, copper):
-    """The band round the iron pins and the band round the copper pins have a point in common."""
+    """The areas in the band round the iron pins and in the band round the copper pins have a point in common."""
     def holds(p, rim):
         return len(rim) > 2 and all(turn(rim[k - 1], rim[k], p) > 0 for k in range(len(rim)))
 
@@ -72,7 +76,7 @@ if __name__ == '__main__':
 
     for k, (iron, copper) in enumerate(BOARDS, 1):
         i, c = [WALL[n] for n in iron], [WALL[n] for n in copper]
-        print('board', k, 'changes', lines.changes(i, c), 'cuts', lines.fewest(i, c), 'bands meet', meet(i, c))
+        print('board', k, 'changes', lines.changes(i, c), 'cuts', lines.fewest(i, c), 'areas meet', meet(i, c))
         assert (lines.fewest(i, c) == 2) == meet(i, c) == (k not in CUTS)
         if k in CUTS:
             assert lines.parted(i, c, [CUTS[k]])
@@ -104,6 +108,16 @@ if __name__ == '__main__':
                 assert rung == set('ABCDEF')
             if len(here[0]) in (0, 5):
                 assert rung == set('ABCDE')
+    snake = rooms.lit(SNAKE)
+    assert all(rooms.dark(snake, p) for p in combinations(range(1, 13), 2)) and not rooms.dark(snake, SNAKE_LAMPS)
+    # board 5: the iron pins lie inside the triangle of the copper pins, so the bands do not touch
+    a, b, c = hull([WALL[n] for n in 'ACD'])
+    assert all(turn(a, b, WALL[n]) > 0 and turn(b, c, WALL[n]) > 0 and turn(c, a, WALL[n]) > 0 for n in 'FG')
+    # puzzle 8: pins of the same kind, first neighbours, and after the move not neighbours
+    alike = [[(p, q) for p, q in combinations(h, 2) if (p[0] - q[0]) % 2 == 0 == (p[1] - q[1]) % 2] for h in (FIRST_PINS, MOVED_PINS)]
+    assert alike == [[((3, 1), (1, 3))], [((0, 0), (2, 2))]]
+    assert touched(FIRST_PINS) == touched(MOVED_PINS) == 5
+    assert (1, 1) in lattice.nails(MOVED_PINS)[0] and lattice.squares(MOVED_PINS) < lattice.squares(FIRST_PINS)
     # each set of five crossings that a band touches has a crossing inside: all such sets on 5 by 5 crossings
     for pins in combinations(product(range(5), repeat=2), 5):
         if general(pins) and touched(pins) == 5:

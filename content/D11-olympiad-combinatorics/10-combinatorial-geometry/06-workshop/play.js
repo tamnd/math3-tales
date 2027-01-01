@@ -47,8 +47,8 @@ Tales.start('one-cut', (box, lang) => {
     else s += T(`Shaded side: iron ${names(on(iron, true))}; copper ${names(on(copper, true))}. Other side: iron ${names(on(iron, false))}; copper ${names(on(copper, false))}.`,
       `Phía tô đậm: sắt ${names(on(iron, true))}; đồng ${names(on(copper, true))}. Phía kia: sắt ${names(on(iron, false))}; đồng ${names(on(copper, false))}.`);
     if (works) s += T(' This cut parts the two kinds. Look at the two bands: each has a side of its own.', ' Nhát này tách được hai loại. Hãy nhìn hai sợi dây thun: mỗi sợi nằm trọn về một phía.');
-    else if (said && ONE[now]) s += T(' But there is a cut here. The two bands do not meet. Look for the room between them.', ' Nhưng ở đây có một nhát cưa đấy. Hai sợi dây thun không gặp nhau. Hãy tìm khoảng trống giữa chúng.');
-    else if (said) s += T(' You are right, there is none. The two bands meet, and a cut with one kind on each side would have to pass between them.', ' Đúng vậy, không có nhát nào. Hai sợi dây thun gặp nhau, mà nhát cưa muốn tách hai loại thì phải đi lọt giữa hai sợi.');
+    else if (said && ONE[now]) s += T(' But there is a cut here. The areas inside the two bands have no point in common. Look for the room between them.', ' Nhưng ở đây có một nhát cưa đấy. Hai hình trong dây thun không có điểm chung. Hãy tìm khoảng trống giữa hai hình.');
+    else if (said) s += T(' You are right, there is none. The areas inside the two bands have a point in common, and no point can be on both sides of a cut.', ' Đúng vậy, không có nhát nào. Hai hình trong dây thun có điểm chung, mà không điểm nào nằm ở cả hai phía của một nhát cưa.') + (now === 4 ? T(' Here the whole iron band lies inside the copper band.', ' Ở đây cả sợi dây quanh ghim sắt nằm trong sợi dây quanh ghim đồng.') : '');
     else s += T(' The kinds are not parted yet.', ' Hai loại chưa tách rời nhau.');
     say.textContent = s;
   }

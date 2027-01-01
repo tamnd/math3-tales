@@ -33,7 +33,9 @@ def away(cut, p):
 
 
 def parted(iron, copper, cuts):
-    """No cut comes nearer than a third of a square to a nail, so no drawn cut meets a drawn nail, and for each iron and each copper nail one of the cuts goes between them."""
+    """No cut comes nearer than a third of a square to a nail, so no drawn cut meets a drawn nail.
+
+    For each iron and each copper nail one of the cuts goes between them."""
     assert all(away(c, p) > 1 / 3 for c in cuts for p in [*iron, *copper])
     return all(any(turn(*c, i) * turn(*c, k) < 0 for c in cuts) for i in iron for k in copper)
 

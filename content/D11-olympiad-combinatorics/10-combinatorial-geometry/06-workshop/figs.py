@@ -1,39 +1,41 @@
-"""The nine pictures of the workshop of D11 Chapter 10. Pins, bands, cuts and patches come from sums.py."""
+"""The ten pictures of the workshop of D11 Chapter 10. Pins, bands, cuts and patches come from sums.py."""
 import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import cat, person
-from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import BOARDS, CUTS, ELL, FIVE, FOURS, KEEP, SHOWN, SIX, TEETH, lattice, rooms
+from sheet import GREY, INK, ORANGE, Sheet, both
+from sums import BOARDS, CUTS, ELL, FIRST_PINS, FIVE, FOURS, KEEP, MOVED_PINS, SHOWN, SIX, SNAKE, SNAKE_LAMPS, TEETH, lattice, rooms
 from wall import COPPER, IRON, LOOP, WALL, Wall, hull
 
 TEXT = {
     'en': dict(
         touch=['five touched', 'four touched', 'three touched'], board='board {}', iron='iron', copper='copper', cut='a cut', none='no cut', patch='3 fields', fields=['3 inside', '2 inside', '1 inside', 'none inside'],
-        puzzle=['puzzle 1', 'puzzle 2'], room='the room of puzzle 5', lamps=['one lamp', 'three lamps', 'four lamps'],
+        puzzle=['puzzle 1', 'puzzle 2'], room='the room of puzzle 5', at='({}, {})', move=['neighbours: move one', 'not neighbours: inside'], lamps=['one lamp', 'three lamps', 'four lamps'],
         titles=['A cork board with squared paper, five pins and a rubber band lies on a table. Alice and Oliver stand beside it, and the cat sits on the rest of the squared paper',
                 'Three boards with five numbered pins each. The rubber band touches five pins, four pins and three pins',
                 'Five small boards, each with two iron pins drawn as squares and three copper pins drawn as circles',
                 'A triangle on squared paper, three fields wide and two fields high. One crossing is inside and six are on the edge',
                 'Left: six pins on squared paper. Right: a patch in the shape of an L',
                 'The three boards again. One pin is taken away on each, and the band touches the other four. On the third board a dashed line runs through the two pins inside',
-                'The five boards with a band round the iron pins and a band round the copper pins. On boards 1 and 3 a dashed cut runs between the bands. On boards 2, 4 and 5 the bands meet',
+                'The five boards with a band round the iron pins and a band round the copper pins. On boards 1 and 3 a dashed cut runs between the bands. On boards 2 and 4 the bands cross, and on board 5 the iron band lies inside the copper band',
                 'Four patches of four fields with three, two, one and no crossings inside, and a room with six corners and two teeth, with a lamp at the foot of each tooth',
-                'Three rooms with twelve corners each. The round one has one lamp, the store room three, and the boathouse four']),
+                'Two patches with five pins. Left: two neighbouring pins at (3, 1) and (1, 3) with the crossing (2, 2) between them on the edge. Right: one pin has moved to (2, 2), and the crossing (1, 1) between (0, 0) and (2, 2) is inside',
+                'Three rooms with twelve corners each. The one without dents has one lamp, the one like a snake three, and the boathouse four']),
     'vi': dict(
-        touch=['chạm năm ghim', 'chạm bốn ghim', 'chạm ba ghim'], board='bảng {}', iron='sắt', copper='đồng', cut='nhát cưa', none='không có nhát nào', patch='3 ô', fields=['3 ở trong', '2 ở trong', '1 ở trong', '0 ở trong'],
-        puzzle=['câu 1', 'câu 2'], room='căn phòng của câu 5', lamps=['một đèn', 'ba đèn', 'bốn đèn'],
+        touch=['chạm năm ghim', 'chạm bốn ghim', 'chạm ba ghim'], board='bảng {}', iron='sắt', copper='đồng', cut='có một nhát', none='không có', patch='3 ô', fields=['3 ở trong', '2 ở trong', '1 ở trong', '0 ở trong'],
+        puzzle=['câu 1', 'câu 2'], room='căn phòng của câu 5', at='({}; {})', move=['cạnh nhau: dời một ghim', 'không cạnh nhau: ở trong'], lamps=['một đèn', 'ba đèn', 'bốn đèn'],
         titles=['Trên bàn có tấm bảng bần dán giấy kẻ ô, năm cái ghim và một sợi dây thun. Alice và Oliver đứng bên cạnh, còn con mèo ngồi lên chỗ giấy kẻ ô còn lại',
                 'Ba tấm bảng, mỗi bảng có năm cái ghim đánh số. Dây thun chạm năm ghim, bốn ghim và ba ghim',
                 'Năm tấm bảng nhỏ, mỗi bảng có hai ghim sắt vẽ hình vuông và ba ghim đồng vẽ hình tròn',
                 'Một tam giác trên giấy kẻ ô, rộng ba ô và cao hai ô. Một giao điểm nằm bên trong, sáu giao điểm nằm ở mép',
                 'Bên trái: sáu cái ghim trên giấy kẻ ô. Bên phải: một mảnh hình chữ L',
                 'Lại ba tấm bảng ấy. Mỗi bảng đã nhổ đi một ghim, và dây thun chạm cả bốn ghim còn lại. Trên bảng thứ ba có một đường nét đứt đi qua hai ghim ở trong',
-                'Năm tấm bảng, mỗi bảng có một sợi dây thun quanh ghim sắt và một sợi quanh ghim đồng. Ở bảng 1 và bảng 3 có nhát cưa nét đứt chạy giữa hai sợi dây. Ở bảng 2, 4 và 5 hai sợi dây gặp nhau',
+                'Năm tấm bảng, mỗi bảng có một sợi dây thun quanh ghim sắt và một sợi quanh ghim đồng. Ở bảng 1 và bảng 3 có nhát cưa nét đứt chạy giữa hai sợi dây. Ở bảng 2 và bảng 4 hai sợi dây cắt nhau, ở bảng 5 sợi quanh ghim sắt nằm trong sợi quanh ghim đồng',
                 'Bốn mảnh rộng bốn ô với ba, hai, một và không giao điểm nào ở trong, và một căn phòng sáu góc có hai cái răng, mỗi chân răng có một ngọn đèn',
-                'Ba căn phòng, phòng nào cũng có mười hai góc. Phòng tròn có một ngọn đèn, gian kho có ba, nhà thuyền có bốn']),
+                'Hai mảnh vải có năm cái ghim. Bên trái: hai ghim cạnh nhau ở (3; 1) và (1; 3), giao điểm (2; 2) ở chính giữa nằm trên mép. Bên phải: một cái ghim đã dời về (2; 2), và giao điểm (1; 1) ở chính giữa (0; 0) và (2; 2) nằm bên trong',
+                'Ba căn phòng, phòng nào cũng có mười hai góc. Phòng không có chỗ lõm có một ngọn đèn, phòng uốn như con rắn có ba, nhà thuyền có bốn']),
 }
 CLOTH, EDGE = '#cfe0ea', '#3d6f8c'
 
@@ -156,7 +158,7 @@ def room(s, x0, y0, unit, corners, lamps, teeth=()):
     at = [(x0 + x * unit, y0 - y * unit) for x, y in corners]
     s.poly(at, fill='#fff1bd')
     for tooth in teeth:
-        s.poly([at[k - 1] for k in tooth], fill=BLUE, opacity=.18)
+        s.poly([at[k - 1] for k in tooth], fill='#ffcf66')
     s.poly(at, fill='none', stroke='#3b3935', width=4)
     for k in lamps:
         lamp(s, *at[k - 1])
@@ -173,10 +175,35 @@ def fours(t):
     return s
 
 
+def moved(t):
+    s = Sheet(700, 292)
+    for k, (p, pair, mid) in enumerate(((FIRST_PINS, ((3, 1), (1, 3)), (2, 2)), (MOVED_PINS, ((0, 0), (2, 2)), (1, 1)))):
+        def w(q, x0=100 + 330 * k):
+            return x0 + 56 * q[0], 218 - 56 * q[1]
+        s.rect(w((0, 0))[0] - 62, 14, 292, 242, '#f5f0e6', GREY, 1.2, r=4)
+        for i in range(4):
+            s.line(*w((i, -.4)), *w((i, 3.4)), '#dcd5c4', 1)
+            s.line(*w((-.4, i)), *w((3.4, i)), '#dcd5c4', 1)
+        s.poly([w(q) for q in p], fill=CLOTH, stroke=LOOP, width=3.5)
+        s.line(*w(pair[0]), *w(pair[1]), INK, 2.5, '7 5')
+        if k:
+            s.ring(*w((3, 1)), 7, colour=GREY, width=2, dash='3 3')
+            s.arrow(w((3, 1))[0] - 8, w((3, 1))[1] - 8, w((2, 2))[0] + 10, w((2, 2))[1] + 10, GREY, 2)
+        for q in p:
+            s.dot(*w(q), ORANGE if q in pair else INK, 7)
+        s.dot(*w(mid), '#ffffff', 6)
+        s.ring(*w(mid), 6, colour=INK, width=2.5, dash='')
+        for q, (dx, dy) in {(0, 0): (-26, 6), (1, 0): (0, 24), (3, 1): (28, 5), (2, 2): (28, -6), (1, 3): (0, -14), (0, 1): (-26, 6), (1, 1): (-16, -11)}.items():
+            if q in p or q == mid:
+                s.text(w(q)[0] + dx, w(q)[1] + dy, t['at'].format(*q), INK, size=15, bold=q in pair)
+        s.text(184 + 330 * k, 281, t['move'][k], size=16)
+    return s
+
+
 def three(t):
     s = Sheet(700, 222)
     x = 24
-    for k, (corners, lamps) in enumerate(((rooms.ROUND, (1,)), (rooms.ROOM, rooms.LAMPS), (rooms.COMB, rooms.COMB_LAMPS))):
+    for k, (corners, lamps) in enumerate(((rooms.ROUND, (1,)), (SNAKE, SNAKE_LAMPS), (rooms.COMB, rooms.COMB_LAMPS))):
         wide, low = max(p[0] for p in corners), min(p[0] for p in corners)
         room(s, x - 16 * low, 162, 16, corners, lamps)
         s.text(x + 8 * (wide - low), 208, t['lamps'][k], size=16, bold=True)
@@ -185,7 +212,7 @@ def three(t):
 
 
 def draw(lang, t, num):
-    pictures = (scene(t), trio(t), boards(t), example(t), puzzles(t), trio(t, True), boards(t, True), fours(t), three(t))
+    pictures = (scene(t), trio(t), boards(t), example(t), puzzles(t), trio(t, True), boards(t, True), fours(t), moved(t), three(t))
     for k, s in enumerate(pictures):
         s.save(f'{k + 1:02d}', lang, t['titles'][k])
 

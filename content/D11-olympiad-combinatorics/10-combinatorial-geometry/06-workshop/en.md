@@ -5,7 +5,7 @@ quote: "I have held trousers, letters and the lid of a jam pot. Nobody ever aske
 by: "A rubber band"
 ---
 
-Hadrisk had lent them a wall that one can carry under one arm. It was a cork board, and it came with a box of pins and a rubber band. Alice and Oliver put it on the kitchen table, where the bread had to move a little. They pinned squared paper on it, for a nail needs an address. Then they had no squared paper any more, because Euclid had sat down on the rest of it. Three things were to be tried on the board, and eight puzzles had to wait until the cat got up.
+Hadrisk had given them a wall that one can carry under one arm. It was a cork board, and it came with a box of pins and a rubber band. Alice and Oliver put it on the kitchen table, where the bread had to move a little. They pinned squared paper on it, for a nail needs an address. Then they had no squared paper any more, because Euclid had sat down on the rest of it. Three things were to be tried on the board, and eight puzzles had to wait until the cat got up.
 
 ![Figure 1. The board with squared paper, five pins and the rubber band. Euclid sits on the rest of the paper.](figs/01-en.svg)
 
@@ -37,7 +37,7 @@ On each of the five boards there are two iron pins and three copper pins. The pi
 On paper: copy the five boards and lay the ruler on them. If you find a cut, draw it. If you find none, look for a reason that is good for all cuts.
 :::
 
-Write down your five answers, and look also at how often the kind changes along the tight string. Then draw on each board a band round the two iron pins and another band round the three copper pins. What do you notice?
+Write down your five answers, and look also at how often the kind changes along the tight string. Then draw on each board a band round the two iron pins and another band round the three copper pins. The copper band holds a triangle, the iron band only a thin strip. Look at these two areas and not only at the bands. Do they have a point in common?
 
 ### Third experiment: four fields, four ways
 
@@ -61,7 +61,7 @@ Now make a patch of exactly 4 fields. How many crossings can be inside? Say firs
 1. Six pins are at $(0,0)$, $(2,3)$, $(3,1)$, $(5,4)$, $(6,0)$ and $(1,6)$. The first number counts the squares to the right, the second one the squares upwards. Which pins does the band touch? Give a reason for each pin that it does not touch.
 2. The L in the picture has its corners at $(0,0)$, $(5,0)$, $(5,2)$, $(2,2)$, $(2,5)$ and $(0,5)$. Count the crossings inside and on the edge, and find the number of fields. Check it with two rectangles.
 3. A sailmaker writes: "This patch has nails at all its corners, and it has seven fields and a quarter." Has he counted well?
-4. How many degrees do the twelve angles of Hadrisk's store room have together? You have no plan and no tool for angles. You only know that the three angles of a triangle have $180$ degrees together.
+4. How many degrees do the twelve angles of Hadrisk's store room have together? Each angle is measured inside the room, so some have more than $180$ degrees. You have no plan and no tool for angles. You only know that the three angles of a triangle have $180$ degrees together.
 5. Draw a room with six corners in which one lamp in a corner is never enough. Why is there no such room with five corners?
 6. On a board are one iron nail and ten copper nails, and no three are in one line. Nobody has seen it. For how many cuts must the man with the saw sharpen? The rules are the old ones: straight cuts from edge to edge, none of them through a nail, and in the end no piece with both kinds.
 7. Hadrisk hangs a bell on D too. Now there are six bells, at the nails A to F of her wall, and a string that lies against one of them can no longer have as many nails on the left as on the right. How must one begin so that each bell rings again and again? And what does F do if one begins with one nail on the left and four on the right?
@@ -76,10 +76,10 @@ Now make a patch of exactly 4 fields. How many crossings can be inside? Say firs
 2. There are $7$ inside and $20$ on the edge, and $7+10-1=16$. The two rectangles have $5\cdot2=10$ and $2\cdot3=6$ fields.
 3. No. The number of nails inside is whole, and half of the nails on the edge is whole or ends in a half. So a quarter can never come out.
 4. They have $1800$ degrees. The room falls into ten triangles, whose angles together are the angles of the room, and $10\cdot180=1800$.
-5. A room with two teeth, as in Figure 8. The tip of each tooth gets light only from the three corners of its own tooth, so each tooth needs a lamp. With five corners the strings make three triangles. Three colours share five corners, so one colour has at most one corner, and one lamp there is enough.
+5. A room with two teeth, as in Figure 8 on the right, below. The tip of each tooth gets light only from the three corners of its own tooth, so each tooth needs a lamp. With five corners the strings make three triangles. Three colours share five corners, so one colour has at most one corner, and one lamp there is enough.
 6. For two. Lay a string over the iron nail so that it meets no other nail, and cut close beside it on the one side and on the other: between the two cuts is only this nail. One cut is not enough if the iron nail hangs in a triangle of copper nails.
 7. With two on the left and three on the right, or the other way round. Take two and three. In each direction exactly one nail has two on its left, the third one that is met. Turn the string round any nail by half a turn: the number on the left becomes the number on the right. The two add up to $5$, so one of them is at most $2$ and the other at least $3$, and in between the number changes by one at a time. So there is a direction with two on the left, and when the string comes to it, this nail has its turn. With one and four, F stays silent, for each line through F has at least two nails on each side.
-8. Even or odd for the first number and even or odd for the second: that is four kinds, and there are five pins. So two pins are of the same kind, and the point in the middle between them is a crossing. If the two are not neighbours on the band, this crossing is inside. If they are neighbours, it is on the edge. Then put it in the place of one of the two. The new patch has five corners again, lies in the old one and has fewer fields. Begin again with it. The number of fields is a whole number of halves, so it cannot fall for ever, and once the two are not neighbours.
+8. The point in the middle between two pins of the same kind is the crossing we look for. Sometimes one has to move a pin first. The three steps are below, with Figure 9.
 
 *Four out of five.* There is always one.
 
@@ -95,32 +95,42 @@ With three pins on the band two are inside. Lay the ruler through these two. It 
 
 *One cut or none.* One cut is enough on the boards 1 and 3.
 
-| Board | Iron | Copper | Changes along the string | The two bands | One cut |
+| Board | Iron | Copper | Changes along the string | The areas in the two bands | One cut |
 |---:|---|---|---:|---|---|
-| 1 | A, E | B, C, D | 2 | do not meet | yes |
-| 2 | B, D | A, C, E | 4 | meet | none |
-| 3 | C, G | A, B, D | 2 | do not meet | yes |
-| 4 | C, F | A, B, D | 2 | meet | none |
-| 5 | F, G | A, C, D | 0 | meet | none |
+| 1 | A, E | B, C, D | 2 | have no common point | yes |
+| 2 | B, D | A, C, E | 4 | have common points | none |
+| 3 | C, G | A, B, D | 2 | have no common point | yes |
+| 4 | C, F | A, B, D | 2 | have common points | none |
+| 5 | F, G | A, C, D | 0 | iron lies in copper | none |
 
-The changes say "none" only for board 2. The two bands say it for each board. For if a cut has all iron on one side, then the whole iron band is on that side, and the whole copper band is on the other. So bands that meet cannot be parted by one cut. And if they do not meet, take the shortest way from the one band to the other and cut straight across its middle, at a right angle. Neither band can reach over this cut, for then there would be a shorter way.
+The changes say "none" only for board 2. The two areas say it for each board. For if a cut has all iron on one side, then the whole iron band with its area is on that side, and the copper band with its area is on the other. So no cut can part two areas with a common point. Board 5 shows why one must look at the areas: there the bands do not touch, because the small one lies wholly inside the large one. And still no cut is possible.
 
-![Figure 7. The five boards with two bands each. On boards 1 and 3 there is room for a cut between the bands.](figs/07-en.svg)
+If the areas have no common point, take the shortest way from the one to the other and cut straight across its middle, at a right angle. Could one of the areas reach this cut? An area in a tight band has no dent. So with the end of the shortest way and a place on the cut it also holds the straight line between them. Anyone who starts along this line comes nearer to the other area at once. Then the shortest way was not the shortest. So neither area reaches the cut.
+
+![Figure 7. The five boards with two bands each. On boards 1 and 3 there is room for a cut between the two areas. On board 5 the iron band lies inside the copper one.](figs/07-en.svg)
 
 *Four fields, four ways.* The crossings inside and half of those on the edge must make $5$ together. A band has at least three corners, so at least three crossings are on the edge, and their number must be even. So there are four ways: 3 inside and 4 on the edge, 2 and 6, 1 and 8, 0 and 10. All four exist.
 
 ![Figure 8. Four patches of four fields, and on the right a room with six corners that needs two lamps.](figs/08-en.svg)
+
+*Puzzle 8 in three steps.* First: the two numbers of a pin can be even or odd. That makes four kinds, and there are five pins. So two pins are of the same kind, and the point in the middle between them is a crossing.
+
+Second: if the two are not neighbours on the band, this crossing is inside, and we are done. If they are neighbours, it lies on the edge.
+
+Third: in that case move one of the two pins to this crossing. The new patch has five corners again. It lies in the old one, so what is inside the new one is inside the old one too. And it has fewer fields. Begin again with the first step. The number of fields is a whole number of halves and cannot fall for ever. So at some step the two pins are not neighbours.
+
+![Figure 9. On the left the pins at (3, 1) and (1, 3) are of the same kind, but they are neighbours. So one of them moves to the middle. On the right the pins at (0, 0) and (2, 2) are of the same kind, and the crossing between them is inside.](figs/09-en.svg)
 :::
 
 ## The notebook of the chapter
 
 | Tale | The question | What one looks at | Take care |
 |---|---|---|---|
-| Seven nails | Which nails does the tight string touch? | A line with all others on one side says yes, a triangle round the nail says no | Many lines that fail prove nothing |
-| Two cuts | How many cuts are always enough? | A lane for two nails, and the changes along the string | One half says "enough", the other half says "not fewer" |
-| The turning string | Does each bell ring again and again? | The number of nails on the left, which stays | A start at the edge keeps its number too and rings only the edge |
-| Lamps | How many lamps are always enough? | Triangles and three colours | One room can need fewer than the rule says |
-| The patch | How many fields has it? | Nails inside, half of those on the edge, minus one | Only with nails at all corners, and never for tents |
+| Seven Nails and One String | Which nails does the tight string touch? | A line with all others on one side says yes, a triangle round the nail says no | Many lines that fail prove nothing |
+| Two Straight Cuts | How many cuts are always enough? | A lane for two nails, and the changes along the string | One half says "enough", the other half says "not fewer" |
+| The String That Turns | Does each bell ring again and again? | The number of nails on the left, which stays | A start at the edge keeps its number too and rings only the edge |
+| Lamps for a Crooked Room | How many lamps are always enough? | Triangles and three colours | One room can need fewer than the rule says |
+| Measure without a Ruler | How many fields has it? | Nails inside, half of those on the edge, minus one | Only with nails at all corners, and never for tents |
 
 ::: {.verse}
 **What the Nails Know**
@@ -141,10 +151,10 @@ The changes say "none" only for board 2. The two bands say it for each board. Fo
 
 ## The next door
 
-In the evening Alice tried to build rooms with the pins. She wanted one with twelve corners that needs four lamps, like the boathouse, but one of her own. The rubber band was no help, for it makes no dents. So she took a thread. Her first room was nearly round, and one lamp was enough. Her second one had so many bends that she was sure of it, and it needed three.
+In the evening Alice tried to build rooms with the pins. She wanted one with twelve corners that needs four lamps, like the boathouse, but one of her own. The rubber band was no help, for it makes no dents. So she took a thread. Her first room had no dent at all, and one lamp was enough. Her second one went to and fro like a snake, and she was sure of it. It needed three.
 
-![Figure 9. Three rooms with twelve corners: a round one, Hadrisk's store room and the boathouse. They need one, three and four lamps.](figs/09-en.svg)
+![Figure 10. Three rooms with twelve corners: Alice's first one, her snake and the boathouse. They need one, three and four lamps.](figs/10-en.svg)
 
 "The rule is no help either," said Oliver. "It says that four are enough. It doesn't say what a bad room looks like."
 
-Professor Abel had come to fetch his glasses, which hung on a pin at the edge of the board. He put them on and looked at the comb for a long time. To show that no room needs more, he said, one needs a reason. To show that one room does need so many, one needs the room. Somebody must have sat down one day and drawn four teeth, and no reason had told him to. Four lamps are always enough, and one room needs four. How does one find such a room, and who builds it?
+Professor Abel had come to fetch his glasses, which hung on a pin at the edge of the board. He put them on and looked at the comb for a long time. That four lamps are always enough, he said, one can prove at a desk with three colours. But that some room needs all four? For this somebody had to sit down one day and draw four teeth. How does one find such a room, and who builds it?

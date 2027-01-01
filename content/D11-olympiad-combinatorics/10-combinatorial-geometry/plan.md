@@ -7,6 +7,8 @@ The question of the chapter: the place of each nail counts now, so what can one 
 ## What stays the same
 
 - The wall has seven nails, no three in one line: A (0, 1), B (3, 0), C (9, 1), D (7, 6), E (2, 5), F (4, 3), G (7, 3). They are data in `wall.py`, and each tale that uses them takes them from there.
+- Hadrisk owns eleven balls of string and no ruler, from 10.1 to 10.5.
+- In Vietnamese the place is "gian bắn súng cũ" at the fair on the pier ("cầu cảng"), Alice is "cô bé", a cut of the saw is "nhát cưa", and the cloth is "mảnh vải". A corner of a figure is "góc" in the story and "đỉnh" only in the secret.
 - A wrong try is not thrown away. Hadrisk writes on a note where it broke and pins the note to the wall.
 - "No three in one line" holds in 10.1, 10.2 and 10.3. It does not hold in 10.4 and 10.5, where the nails are corners of a figure or points of a grid.
 - In the pictures of 10.2 an iron nail is a rusty square and a copper nail is a green circle, so the colour is never the only difference.
