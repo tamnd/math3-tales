@@ -15,17 +15,17 @@ They go in one after the other. Old Pim, who looks after the hens of the Egg Mar
 
 ![Where do Monday's eggs lie?](figs/02-en.svg)
 
-One nest with five eggs. One times five is five.
+Five hens, and each of them has laid one egg. All five eggs lie in one nest. One times five is five.
 
-In the evening Pim goes from hen to hen and whispers something to each of them. He calls each one by her name. What he says stays between him and the hens.
+In the evening Pim goes from hen to hen and whispers something to each of them. What he says stays between him and the hens. But it helps. On Tuesday each hen goes into a nest of her own.
 
-But on Tuesday each hen goes into a nest of her own.
+Alice has drawn the bench on both days.
 
 ![On which day were there more eggs?](figs/03-en.svg)
 
 "On Tuesday," says Oliver. "They go all along the bench!"
 
-Alice puts a finger on each egg of Tuesday. Then she does the same with Monday. Five nests with one egg each: five times one is five. The eggs of Tuesday only need more room.
+Alice puts a finger on each egg in her drawings. Five nests with one egg each: five times one is five. The eggs of Tuesday only need more room.
 
 On Wednesday Pim carries the middle nest out into the sun, because straw needs fresh air. All the hens go with him. They want to see that he does it properly.
 
@@ -47,13 +47,13 @@ None and none and none and none. Four times zero is zero!
 
 Oliver wipes the 4 away and writes a 0. Abel puts the cups back on the shelf, and he makes porridge.
 
-When Oliver comes back, a donkey cart is standing in the yard. Pim has ordered new nests, large ones. Three eggs are to go into each of them.
+When Oliver comes back, a donkey cart is standing in the yard. Pim has ordered new nests, large ones. A hen trusts a new nest only if there are eggs in it already. So Pim wants to put three china eggs into each.
 
 ![How many new nests has the cart brought?](figs/06-en.svg)
 
 The man has thought of the donkey, of the cart and of the bill. He has not thought of the nests.
 
-So how many eggs does Pim need for them? Three for each nest, but there is no nest. He does not need a single egg. Zero times three is zero.
+So how many china eggs does Pim need today? Three for each nest, but there is no nest. He does not need a single one. Zero times three is zero.
 
 *Nothing in each nest, or no nest at all: both times there is no egg.*
 
@@ -62,10 +62,10 @@ So how many eggs does Pim need for them? Three for each nest, but there is no ne
 
 | One nest with five, or five with one:
 | it makes five eggs when the day is done.
-| Four empty nests, and what do they hold?
-| Nothing at all, if the truth be told.
-| So say the number, and say it right:
-| four of what do you see tonight?
+| Four empty nests in a row, you see,
+| and not one egg for you or me.
+| If somebody tells you "Four!" one day,
+| "Four of what?" is the thing to say.
 :::
 
 In the evening Oliver goes to fetch the middle nest from the grass. But somebody is already lying in it.
@@ -93,23 +93,25 @@ Then play "Of what?" One of you looks round the room and says only a number, suc
 
 ## The mathematical secret
 
-> Always ask: how many groups, and how many in each? If one of the two answers is nothing, there is nothing at all.
+> Always ask: how many groups, and how many in each? With nothing in the groups, or with no group, there is not one egg.
 
-The number for nothing is **zero**, and it is written 0. So 4 × 0 = 0 and 0 × 3 = 0. And with one it goes like this: 1 × 5 = 5 and 5 × 1 = 5.
+The number for nothing is **zero**, and it is written 0. So 4 × 0 = 0 and 0 × 3 = 0. Any number times zero is zero.
+
+With one it is different. One nest with five eggs holds five, and five nests with one egg each hold five too: 1 × 5 = 5 and 5 × 1 = 5. That works for every number, even for a very large one. Times one, a number stays as it is.
 
 ## Think about it
 
-1. Six plates stand on the table, and there is one pancake on each. How many pancakes are there?
+1. At a feast 250 plates stand on a long table, with one pancake on each. How many pancakes are there? And how many if Abel puts them all on one plate, in a tall pile?
 2. Nine baskets stand in the yard, and all of them are empty. Oliver looks at them and says, "Nine eggs." What did he count? How do you know?
 3. Where are there more eggs: in a hundred empty baskets, or in one basket with one egg?
 
 ::: {.answers}
-**Answers.** 1. Six: 6 × 1 = 6. 2. He counted the baskets. There is no egg in any of them, and 9 × 0 = 0. 3. In the one basket. A hundred times nothing is still nothing. And your spoons: five in one cup, and five again with one in each cup. In the empty cups there are five times zero spoons, so none. Without a cup on the table you need no spoon. In the grass Oliver counted paws.
+**Answers.** 1. Both times 250: 250 × 1 = 250 and 1 × 250 = 250. 2. He counted the baskets. There is no egg in any of them, and 9 × 0 = 0. 3. In the one basket. A hundred baskets with no egg in them hold no egg. And your spoons: five in one cup, and five again with one in each cup. In the empty cups there are five times zero spoons, so none. Without a cup on the table you need no spoon. In the grass Oliver counted paws.
 :::
 
 ## For the grown-up
 
-**The idea.** One and zero are small numbers, but a calculation with them is hard to picture. So ask for the two things that the numbers count. In 4 × 0 there are four nests, and each of them is empty. In 0 × 3 there would be three eggs in each nest, but there is no nest. Both times nothing is there to count.
+**The idea.** One and zero are small numbers, but a calculation with them is hard to picture. So ask for the two things that the numbers count. In 4 × 0 there are four nests, and each of them is empty. In 0 × 3 there would be three eggs in each nest, but there is no nest. Both times there is no egg.
 
 **If it goes wrong.** Your child may say that 4 × 0 is 4, because nothing has been added. That is true for 4 + 0, and it is a sensible thought. Put four empty cups on the table and ask, "How many cups? And how many spoons?" In the same way 5 × 1 may become 6. Then lay one spoon into each of five cups and count.
 
@@ -117,6 +119,6 @@ The number for nothing is **zero**, and it is written 0. So 4 × 0 = 0 and 0 × 
 
 ## History notes
 
-**Is nothing a number?** In the year 830 Mahavira, a mathematician in India, wrote a book with rules for calculating. One of them says that a number multiplied by zero is zero. In Europe people were still careful with the zero long after that. Around 1200 Leonardo of Pisa, who is also called Fibonacci, showed his readers the digits from India. He called 1 to 9 numbers, but for 0 he used only the word "sign".
+**Is nothing a number?** Around the year 850 Mahavira, a mathematician in India, wrote a book with rules for calculating. One of them says that a number multiplied by zero is zero. In Europe people were still careful with the zero long after that. Around 1200 Leonardo of Pisa, who is also called Fibonacci, showed his readers the digits from India. He called 1 to 9 numbers, but for 0 he used only the word "sign".
 
-*Source: MacTutor History of Mathematics, University of St Andrews, "A history of zero", opened on 1 January 2027.*
+*Source: MacTutor History of Mathematics, University of St Andrews, "Mahavira" and "A history of zero", opened on 1 January 2027.*

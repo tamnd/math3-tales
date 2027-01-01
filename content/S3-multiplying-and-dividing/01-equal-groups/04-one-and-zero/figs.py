@@ -29,11 +29,11 @@ def egg_cup(x, y):
 
 TEXT = {
     'en': dict(monday='Five nests stand on a bench. One hen sits in the middle nest, and the four others all push toward it', one='Five eggs lie in the middle nest, and the four other nests are empty',
-               both='Above, one nest has five eggs and four are empty. Below, each of the five nests has one egg', four='Four empty nests on the bench. In the middle there is only some loose straw',
+               both='Two drawings of Alice. On the upper one, one nest has five eggs and four are empty. On the lower one, each of the five nests has one egg', four='Four empty nests on the bench. In the middle there is only some loose straw',
                kitchen='Abel stands behind a table with four empty egg cups. The slate on the wall says 4, and Oliver has no basket', cart='A donkey stands before a cart with nothing on it, and Pim looks into the cart',
                cat='A black cat lies on his back in a nest in the grass and holds four paws in the air', home='Five cups with nothing in them', up='Monday', down='Tuesday'),
-    'vi': dict(monday='Năm ổ nằm trên một cái ghế dài. Một nàng gà nằm trong ổ giữa, bốn nàng kia chen nhau về phía ổ ấy', one='Năm quả trứng nằm trong ổ giữa, bốn ổ kia trống',
-               both='Ở trên, một ổ có năm quả trứng, bốn ổ trống. Ở dưới, năm ổ, mỗi ổ có một quả', four='Bốn ổ trống trên ghế dài. Ở giữa chỉ còn ít rơm vụn',
+    'vi': dict(monday='Năm ổ nằm trên một cái ghế dài. Một cô gà nằm trong ổ giữa, bốn cô kia chen nhau về phía ổ ấy', one='Năm quả trứng nằm trong ổ giữa, bốn ổ kia trống',
+               both='Hai bức vẽ của Alice. Bức trên có một ổ năm quả trứng, bốn ổ trống. Bức dưới có năm ổ, mỗi ổ một quả', four='Bốn ổ trống trên ghế dài. Ở giữa chỉ còn ít rơm vụn',
                kitchen='Ông Abel đứng sau chiếc bàn có bốn cốc đựng trứng bỏ không. Tấm bảng trên tường ghi số 4, còn Oliver chẳng mang giỏ nào', cart='Con lừa đứng trước chiếc xe chẳng chở gì, ông Pim nhìn vào xe',
                cat='Con mèo đen nằm ngửa trong một cái ổ trên cỏ, bốn bàn chân giơ lên trời', home='Năm cái cốc không có gì ở trong', up='Thứ Hai', down='Thứ Ba'),
 }
@@ -56,12 +56,19 @@ def draw(lang, t, num):
     s.save('02', lang, t['one'])
 
     # 3: both days
-    s = Sheet(700, 410)
-    inside(s, 372)
-    for y, eggs, name in ((160, MONDAY, t['up']), (350, TUESDAY, t['down'])):
-        bench(s, y, eggs)
-        s.rect(20, y - 140, 130, 38, CREAM, DARK, 2, r=5)
-        s.text(85, y - 113, name, size=25, bold=True)
+    s = Sheet(700, 440)
+    s.rect(0, 0, 700, 440, '#c99a63')
+    for y in (96, 210, 330):
+        s.line(0, y, 700, y, '#a87a45', 2)
+    for y, eggs, name, turn in ((16, MONDAY, t['up'], -.7), (228, TUESDAY, t['down'], .6)):
+        page = Sheet(700, 196)
+        page.rect(26, 4, 648, 192, '#a87a45', opacity=.5)
+        page.rect(20, 0, 648, 190, '#fffdf7', '#8d7434', 1.6)
+        page.text(42, 42, name, size=27, bold=True, at='start')
+        page.rect(44, 166, 600, 9, 'none', DARK, 2.4, r=3)
+        for x, n in zip((96, 220, 344, 468, 592), eggs, strict=True):
+            page.add(nest(x, 167, n, 1.0))
+        s.add(f'<g transform="translate(0 {y}) rotate({turn} 350 96)">{"".join(page.body)}</g>')
     s.save('03', lang, t['both'])
 
     # 4: Wednesday
@@ -91,13 +98,14 @@ def draw(lang, t, num):
     s.add(donkey(548, 366, 1.05, 1), cart(366, 366, 1.1, 1), guest('pim', 190, 372, 1.35, 1, 10))
     s.save('06', lang, t['cart'])
 
-    # 7: the nest in the sun
+    # 7: the nest in the evening
     s = Sheet(700, 360)
-    s.rect(0, 0, 700, 360, '#dff0f4')
-    s.dot(606, 62, '#f6c84c', 34)
-    s.path('M0 150 Q200 106 400 140 T700 128 V360 H0 Z', fill='#a9cc8c')
+    for y, h, colour in ((0, 60, '#f2b27a'), (60, 50, '#f7c68c'), (110, 250, '#fbdca6')):
+        s.rect(0, y, 700, h, colour)
+    s.dot(580, 136, '#e9662c', 36)
+    s.path('M0 150 Q200 106 400 140 T700 128 V360 H0 Z', fill='#93a868')
     for x, y in ((60, 220), (150, 320), (560, 226), (640, 300), (90, 270), (600, 340)):
-        s.path(f'M{x} {y} l-5 -13 M{x + 5} {y} v-16 M{x + 10} {y} l5 -12', stroke='#6f9a58', width=3, opacity=0, extra='stroke-linecap="round"')
+        s.path(f'M{x} {y} l-5 -13 M{x + 5} {y} v-16 M{x + 10} {y} l5 -12', stroke='#647d43', width=3, opacity=0, extra='stroke-linecap="round"')
     s.add(nest(350, 340, 0, 2.6))
     s.add(f'<g transform="translate(350 238)" fill="{CAT}"><path d="M-84 6 C-88 -34 -40 -38 10 -36 C60 -36 88 -14 82 12 Q0 44 -84 6 Z"/><circle cx="-88" cy="-12" r="31"/><path d="M-116 -24 L-130 -50 L-98 -42 Z M-116 4 L-136 24 L-98 18 Z"/>'
           f'<path d="M80 4 C126 14 132 -32 108 -48" fill="none" stroke="{CAT}" stroke-width="14" stroke-linecap="round"/><path d="M-46 -20 L-62 -74 M-16 -24 L-10 -82 M34 -24 L26 -80 M62 -18 L78 -70" stroke="{CAT}" stroke-width="18" stroke-linecap="round"/>'
