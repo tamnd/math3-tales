@@ -26,9 +26,9 @@ Oliver looked for something to copy, and he found it at once. He took one pebble
 
 ![Figure 2. Oliver makes two heaps equal, and the champion clears the third one away.](figs/02-en.svg)
 
-Oliver tried it the other way round and cleared the heap of three away himself. Then four and five were left, and the champion made them equal by taking one. Whoever makes two heaps equal while a third one lies there leaves that third one to the other person. And if one clears a heap away, two different ones are left. So with three heaps there is always one too many.
+Oliver tried it the other way round and cleared the heap of three away himself. Then four and five were left, and the champion made them equal by taking one. Whoever makes two heaps equal while a third one lies there leaves that third one to the other person. And if one clears a heap away, two different ones are left. With 3, 4 and 5 there is always one heap too many.
 
-The people round the table had advice. Always from the largest heap! Always an odd number! Somebody recommended breathing through the nose. Alice thought of the strip, and began with something small and near the end.
+Alice thought of the strip, and began with something small and near the end.
 
 She took the heaps 1, 2 and 3. There are six moves, and she looked at each of them.
 
@@ -59,23 +59,31 @@ For each heap there is just one way. If four fit in, they have to go in, because
 
 Now the heaps on the table. Three is 2 and 1. Four is 4. Five is 4 and 1. The four has a partner, the one has a partner, and the two is a single glove.
 
+A size is called **single** if an odd number of heaps have a group of it. Take three heaps with one pebble each. Two of the ones are a pair, and the third is left over, so the size one is single. With four such heaps there are two pairs, and nothing is single.
+
 ![Figure 5. The heaps 3, 4 and 5 in groups. Only the group of two has no partner.](figs/05-en.svg)
 
 Alice took these two pebbles away. The heaps 1, 4 and 5 were left, and in them no group was single.
 
 ## Whoever moves tears a pair
 
-There is still no proof in this, only a picture with nice pairs. For a plan we need two things, and we had them already with the strip (12.1). From a position in which everything is paired, every move must lead out. And from every other position there must be a move that leads back.
+There is no proof in this yet. For a plan we need two things, and we had them already with the strip (12.1). From a position in which everything is paired, every move must lead out. And from every other position there must be a move that leads back.
 
-The first is quickly seen. Somebody takes pebbles from one heap. This heap now has another number, so it is made of other groups: at least one size was there and is gone, or was not there and has come. The other heaps haven't changed. For this size there is therefore one group more or one group fewer on the table. Before, they were all in pairs. Now one is single.
+The first is quickly seen. Somebody takes pebbles from one heap. This heap now has another number, so it is made of other groups: at least one size was there and is gone, or was not there and has come. The other heaps haven't changed. For this size there is therefore one group more or one group fewer on the table. Before, the number of these groups was even. Now it is odd, and the size is single.
 
-For the second, take a position with single groups. An example: from 1, 4, 5 the champion takes two of the heap of four, and 1, 2, 5 is left. The four in the heap of five is single, and so is the two in the heap of two. The two ones are a pair.
+For the second, take a position with single sizes. An example: from 1, 4, 5 the champion takes two of the heap of four, and 1, 2, 5 is left. The four in the heap of five is single, and so is the two in the heap of two. The two ones are a pair.
 
-Look at the **largest** single group. Here it is the four. Go to a heap that has it, and take it away. In the same heap there you put the other single sizes right as well. If the heap has a single size, that goes too. If the heap doesn't have it, you put it in. Here the four goes, and a two is put in, so the heap of five becomes three. Afterwards this heap has changed exactly the sizes that were single, and each has a partner now.
+The mending move has three steps.
+
+1. Find the **largest** single size. Here it is the four.
+2. Go to a heap that has a group of this size, and strike the group out. There is such a heap, because an odd number of heaps is at least one. Here it is the heap of five.
+3. In the same heap put the other single sizes right as well. If the heap has such a size, strike it out. If it doesn't, put it in. Here the two is missing, so a two is put in, and the heap of five becomes three.
+
+Afterwards this heap has changed exactly the sizes that were single, and for each of them the number of groups is even now.
 
 ![Figure 6. The heaps 1, 2 and 5 are mended. In the heap of five the four goes away and a two comes in, so three pebbles are left.](figs/06-en.svg)
 
-But may one put pebbles into a heap? The card says only that one may take. This is the reason for the largest group. The sizes that one puts in are smaller, and each comes at most once: after a four, at most 2 and 1, and that is three. One loses four and gets back three at most. So the heap has become smaller, and all of it together is a single move in which one takes pebbles. With eight it is the same, since 4 and 2 and 1 together are seven, and so on with each larger group.
+But may one put pebbles into a heap? The card says only that one may take. On the table nobody puts anything in: of the four pebbles two stay and are the new group of two, and the other two are taken. That works because we began with the largest size. The sizes that one puts in are smaller, and each comes at most once: after a four, at most 2 and 1, and that is three. One loses four and gets back three at most. So the heap has become smaller, and the three steps together are one move. With eight it is the same, since 4 and 2 and 1 together are seven, and so on with each larger group.
 
 ::: {.verse}
 **Single Gloves**
@@ -84,19 +92,19 @@ But may one put pebbles into a heap? The card says only that one may take. This 
 | And look across when this is done.
 | If every group has found its brother,
 | Your move will part one from the other.
-| If some are single, take the tallest,
-| And mend its heap down to the smallest.
-| The person opposite must then
-| Part two that were a pair again.
+| If some are single, go and find
+| A heap that has the largest kind.
+| Take out that group, mend all the small,
+| And leave no single group at all.
 :::
 
-And the end? An empty table has no single groups. Alice always leaves everything paired, and the champion never can. With each move there are fewer pebbles, so at some time somebody leaves the empty table behind, and that can only be Alice.
+And the end? An empty table has no single size. Alice always leaves everything paired, and the champion never can. With each move there are fewer pebbles, so at some time somebody leaves the empty table behind, and that can only be Alice.
 
 ## Ten answers
 
 The champion didn't believe a picture with gloves, but asked politely for the details. From 1, 4, 5 there are ten moves, and here they all are.
 
-| The champion leaves | Single groups | Alice leaves |
+| The champion leaves | Single sizes | Alice leaves |
 |---|---|---|
 | 0, 4, 5 | 1 | 0, 4, 4 |
 | 1, 3, 5 | 4, 2, 1 | 1, 3, 2 |
@@ -113,7 +121,7 @@ They chose the seventh line, and took two from the heap of five. Alice made two 
 
 There was no second way to begin, by the way. In 3, 4, 5 only the two is single, so the move has to change the two and nothing else. Only the heap of three has one.
 
-Oliver found drawing groups slow. He wrote the numbers in columns instead, a 1 if the group is there and a 0 if it is missing. (These are the *binary numbers*, but one can get by without the word.) Below each column he wrote whether the number of ones is even or odd, with 0 for even and 1 for odd.
+Drawing groups is slow. Oliver wrote the numbers in columns instead, a 1 if the group is there and a 0 if it is missing. (These are the *binary numbers*, but one can get by without the word.) Below each column he wrote whether the number of ones is even or odd, with 0 for even and 1 for odd.
 
 | Heap | 4 | 2 | 1 |
 |---|---|---|---|
@@ -132,7 +140,7 @@ Change one thing. The heaps are 1, 1 and 3, and nobody may take more than two pe
 
 ![Figure 7. The heaps 1, 1 and 3. The move that would leave only pairs takes three pebbles, and with the new rule only two are allowed.](figs/07-en.svg)
 
-Going through all cases shows that no other move helps here. With the new rule the position is bad for the one who has to move, although it has single groups. And from 3, 4, 5 Alice's first move wouldn't win any more. Oliver's move would, the one that leaves 3, 4, 4! The groups count pebbles, and with a limit one has to count something else.
+Going through all cases shows that no other move helps here. With the new rule the position is bad for the one who has to move, although it has single sizes. And from 3, 4, 5 Alice's first move wouldn't win any more. Oliver's move would, the one that leaves 3, 4, 4! The groups count pebbles, and with a limit one has to count something else.
 
 ## The road so far
 
@@ -163,7 +171,7 @@ How to read the signs: $a_1$ is the number of pebbles in the first heap, $a_2$ i
 | The heap too many | 3, 4, 4, and the champion clears the 3 away | Know why equal heaps are not enough |
 | Groups of 4, 2, 1 | Gloves laid out beside each other | Find partners in parts of heaps |
 | One move breaks | One heap changes, the others stay | Show that the other person can't keep the pairs |
-| One move mends | The largest single group goes, smaller ones come | Find the winning move |
+| One move mends | The largest single size goes, smaller ones come | Find the winning move |
 | Sum without carrying | Three lines of 0 and 1 | Do it fast, with any number of heaps |
 | When it breaks | 1, 1, 3, and only two may be taken | Test the rules first |
 

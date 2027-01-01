@@ -6,7 +6,7 @@ WOOD, STONE, GLOW = '#d9c3a0', '#9aa3a8', '#fbe3c8'
 TEXT = {
     'en': dict(
         heap='heap', oliver='Oliver', champion='the champion', takes='takes {}', turn='Oliver’s turn', single='single', out='the four goes', into='a two comes in', two='allowed: 1 or 2', three='needed: 3',
-        road=[('Two equal heaps', 'copy'), ('The heap too many', '3, 4, 4 becomes 4, 4'), ('Gloves', 'groups of 4, 2 and 1'), ('Each move breaks', 'one heap changes'), ('One move mends', 'the largest single group'), ('Three lines of 0 and 1', 'the sum without carrying')],
+        road=[('Two equal heaps', 'copy'), ('The heap too many', '3, 4, 4 becomes 4, 4'), ('Gloves', 'groups of 4, 2 and 1'), ('Each move breaks', 'one heap changes'), ('One move mends', 'the largest single size'), ('Three lines of 0 and 1', 'the sum without carrying')],
         titles=['Three heaps of 3, 4 and 5 pebbles on a round table',
                 'From 3, 4, 5 Oliver leaves 3, 4, 4, and the champion clears the heap of three and leaves 4, 4',
                 'The heap of 3 lies in a group of two and a group of one, and lines lead to the heap of 2 and to the heap of 1',
@@ -16,15 +16,15 @@ TEXT = {
                 'The heaps 1, 1 and 3: two ones are a pair, and in the heap of 3 the two and the one are single',
                 'The steps of the tale: two equal heaps, the heap too many, gloves, each move breaks, one move mends, three lines of 0 and 1']),
     'vi': dict(
-        heap='đống', oliver='Oliver', champion='nhà vô địch', takes='bốc {} viên', turn='đến lượt Oliver', single='lẻ', out='nhóm bốn đi ra', into='nhóm hai đi vào', two='được phép: 1 hoặc 2', three='cần: 3',
-        road=[('Hai đống bằng nhau', 'làm theo'), ('Thừa một đống', '3, 4, 4 thành 4, 4'), ('Găng tay', 'nhóm 4, nhóm 2, nhóm 1'), ('Nước nào cũng hỏng', 'một đống thay đổi'), ('Một nước sửa lại', 'nhóm lẻ lớn nhất'), ('Ba dòng số 0 và 1', 'tổng Nim')],
+        heap='đống', oliver='Oliver', champion='nhà vô địch', takes='bốc {} viên', turn='đến lượt Oliver', single='lẻ đôi', out='nhóm bốn đi ra', into='nhóm hai đi vào', two='được phép: 1 hoặc 2', three='cần bốc: 3',
+        road=[('Hai đống bằng nhau', 'bắt chước'), ('Thừa một đống', '3, 4, 4 thành 4, 4'), ('Găng tay', 'nhóm 4, nhóm 2, nhóm 1'), ('Nước nào cũng hỏng', 'một đống thay đổi'), ('Một nước sửa lại', 'cỡ lẻ đôi lớn nhất'), ('Ba dòng số 0 và 1', 'tổng Nim')],
         titles=['Ba đống sỏi 3, 4 và 5 viên trên một chiếc bàn tròn',
                 'Từ 3, 4, 5 Oliver để lại 3, 4, 4, rồi nhà vô địch dọn đống ba viên và để lại 4, 4',
                 'Đống 3 viên chia thành nhóm hai và nhóm một, có đường nối tới đống 2 viên và đống 1 viên',
                 'Bảy đống từ 1 tới 7 viên, mỗi đống chia thành nhóm bốn, hai và một',
-                'Ba đống 3, 4 và 5 viên chia nhóm: hai nhóm bốn thành đôi, hai nhóm một thành đôi, nhóm hai bị lẻ',
-                'Bên trái là các đống 1, 2 và 5 viên với nhóm bốn và nhóm hai bị lẻ, bên phải là các đống 1, 2 và 3 viên chỉ gồm những đôi',
-                'Ba đống 1, 1 và 3 viên: hai nhóm một thành đôi, trong đống 3 viên nhóm hai và nhóm một bị lẻ',
+                'Ba đống 3, 4 và 5 viên chia nhóm: hai nhóm bốn thành đôi, hai nhóm một thành đôi, nhóm hai lẻ đôi',
+                'Bên trái là các đống 1, 2 và 5 viên với nhóm bốn và nhóm hai lẻ đôi, bên phải là các đống 1, 2 và 3 viên chỉ gồm những đôi',
+                'Ba đống 1, 1 và 3 viên: hai nhóm một thành đôi, trong đống 3 viên nhóm hai và nhóm một lẻ đôi',
                 'Các bước của truyện: hai đống bằng nhau, thừa một đống, găng tay, nước nào cũng hỏng, một nước sửa lại, ba dòng số 0 và 1']),
 }
 
