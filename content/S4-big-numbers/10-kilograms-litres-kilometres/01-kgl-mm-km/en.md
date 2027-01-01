@@ -77,7 +77,7 @@ Now Oliver would like to write a long letter to say thank you. He looks at his p
 | A five can be a grain of rice.
 | A five can be the size of mice.
 | A five can reach from wall to wall,
-| or past the hill and waterfall.
+| or past the village, hill and all.
 | So if you send a five to me,
 | please tell me what the five must be.
 :::

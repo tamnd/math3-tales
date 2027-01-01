@@ -72,7 +72,7 @@ Then be a pair of scales yourself. Ask a grown-up for a full packet with *1 kg* 
 
 | Little line beside the four,
 | are you one gram, or are you more?
-| "There are ten of us," it said,
+| "Ten steps there are," the small line said,
 | "before you see the five ahead.
 | So share a thousand grams by ten,
 | and you will know what I am then."

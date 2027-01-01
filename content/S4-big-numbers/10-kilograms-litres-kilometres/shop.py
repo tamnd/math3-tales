@@ -271,10 +271,10 @@ def outdoors(s, horizon=120):
     s.path(f'M0 {horizon} Q{s.w * .25} {horizon - 34} {s.w * .5} {horizon - 6} T{s.w} {horizon - 12} V{s.h} H0 Z', fill='#bcd6a0')
 
 
-def post(x, y, k=1.0, text='', size=24, wide=86):
-    """A white road sign with a red top, 74 k high. It stands at (x, y)."""
-    g = f'<path d="M-4 0 V-40 H4 V0 Z" fill="{WOOD}"/><rect x="{-wide / 2}" y="-76" width="{wide}" height="38" rx="4" fill="#fff"/><path d="M{-wide / 2} -70 H{wide / 2}" stroke="{RED}" stroke-width="7"/>'
-    return _g(x, y, k, g + words(0, -45, text, size))
+def post(x, y, k=1.0, text='', size=24, wide=86, shift=0):
+    """A white road sign with a red top, 74 k high. It stands at (x, y); shift moves the board to the side."""
+    g = f'<path d="M-4 0 V-40 H4 V0 Z" fill="{WOOD}"/><rect x="{shift - wide / 2}" y="-76" width="{wide}" height="38" rx="4" fill="#fff"/><path d="M{shift - wide / 2} -70 H{shift + wide / 2}" stroke="{RED}" stroke-width="7"/>'
+    return _g(x, y, k, g + words(shift, -45, text, size))
 
 
 # ---- nails, drawers and bottles
@@ -297,7 +297,7 @@ def drawer(s, x, y, w, h, text='', size=26, front=30):
     s.rect(x - 14, y + h, w + 28, front + 4, '#8a6238', DARK, 2.6, r=5)
     s.add(f'<circle cx="{x + w / 2}" cy="{y + h + front + 10}" r="8" fill="{BRASS}" stroke="{DARK}" stroke-width="2"/>')
     if text:
-        s.text(x + w / 2, y + h + front * .5 + size * .36 + 2, text, '#fff', size=size, bold=True)
+        s.text(x + w / 2, y + h + front * .5 + size * .36 - 3, text, '#fff', size=size, bold=True)
 
 
 def flat_cat(x, y, k=1.0, look=1):
