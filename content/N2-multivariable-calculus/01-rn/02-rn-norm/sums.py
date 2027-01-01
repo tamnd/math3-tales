@@ -60,14 +60,14 @@ if __name__ == '__main__':
     along = part((1, 3), ROAD)
     rest = walk(along, (1, 3))
     assert along == (F(9, 5), F(12, 5)) and rest == (F(-4, 5), F(3, 5)) and dot(rest, ROAD) == 0
-    assert dot(along, along) == 9 and dot(rest, rest) == 1 and 9 + 1 == dot((1, 3), (1, 3))
+    assert dot(rest, along) == 0 and dot(along, along) == 9 and dot(rest, rest) == 1 and 9 + 1 == dot((1, 3), (1, 3))
     # the formula with the double product
     x, y = (1, 3), (2, 1)
     assert dot((3, 4), (3, 4)) == dot(x, x) + 2 * dot(x, y) + dot(y, y) == 10 + 10 + 5
     # the angle
     c = dot(x, y) / (norm(x) * norm(y))
     assert dot(x, y) == 5 and round(norm(x) * norm(y), 3) == 7.071 and round(c, 3) == .707 and isclose(degrees(acos(c)), 45)
-    assert isclose(norm(x) * norm(y), sqrt(50))
+    assert isclose(norm(x) * norm(y), sqrt(50)) and 180 - 45 == 135
     assert dot((1, 1, 1, 1), (1, 1, -1, -1)) == 0
     assert [round(cos(radians(t)), 2) + 0 for t in (0, 45, 90, 135)] == [1, .71, 0, -.71]
     # the total of four loads: at most 2 times the length of the change

@@ -7,7 +7,7 @@ from sums import CHANGE, CORNER, CUSTOMS, LOADS, MIDDLE, NORTH, ROAD, WELL, legs
 TEXT = {
     'en': dict(
         east='east', north='north', two='two numbers', three='three numbers', four='four numbers', flat='on the map', well='well', customs='customs hut',
-        light='light', shadow='shadow', pole='pole', rest='piece', square='pole² = shadow² + piece²', angle='shadow', total='total', kinds=['one mule', 'from Monday', 'all alike'],
+        light='low light', shadow='shadow', pole='pole', rest='piece', square='pole² = shadow² + piece²', angle='shadow', total='total', kinds=['one mule', 'from Monday', 'all alike'],
         length='length 3', bound='at most', mule='mule',
         road=[('Squares, add, root', 'the norm of a list'), ('A detour', 'two poles on the snow'), ('Light square to it', 'two shadows fill the road'),
               ('Dot product', 'the shadow by a sum'), ('Cauchy-Schwarz', 'shadow at most pole'), ('n numbers', 'angle, distance, promise')],
@@ -20,7 +20,7 @@ TEXT = {
                 'Six boxes: squares, a detour, light, dot product, Cauchy-Schwarz, any number of directions']),
     'vi': dict(
         east='đông', north='bắc', two='hai con số', three='ba con số', four='bốn con số', flat='trên bản đồ', well='giếng', customs='trạm hải quan',
-        light='ánh sáng', shadow='bóng', pole='sào', rest='đoạn nối', square='sào² = bóng² + đoạn nối²', angle='bóng', total='tổng', kinds=['một con', 'từ thứ Hai', 'bốn con như nhau'],
+        light='nắng thấp', shadow='bóng', pole='sào', rest='đoạn nối', square='sào² = bóng² + đoạn nối²', angle='bóng', total='tổng', kinds=['một con', 'từ thứ Hai', 'bốn con như nhau'],
         length='độ dài 3', bound='nhiều nhất', mule='con la',
         road=[('Bình phương rồi cộng', 'căn của tổng là chuẩn'), ('Đi đường vòng', 'hai cây sào trên tuyết'), ('Chiếu vuông góc', 'hai bóng phủ kín đường'),
               ('Tích vô hướng', 'tính bóng bằng phép cộng'), ('Cauchy-Schwarz', 'bóng không dài hơn sào'), ('n con số', 'góc, khoảng cách, lời hứa')],
@@ -146,16 +146,21 @@ def shadows(t, num):
     s.line(*a, *top, ORANGE, 6), s.line(*top, *b, BLUE, 6)
     s.line(*top, *foot, INK, 2, '4 6')
     corner(s, foot, a, top)
-    inn(s, top[0], top[1] - 6)
-    well(s, *a), customs(s, *b)
     one, two = legs(NORTH)
+    # the turn of the guest at the inn, 45 degrees, and the corner of the two poles, 135 degrees
+    up, down = (math.degrees(math.atan2(p[1] - top[1], top[0] - p[0])) for p in (a, b))
+    s.line(*top, top[0] + 84 * math.cos(math.radians(up)), top[1] - 84 * math.sin(math.radians(up)), GREY, 2, '5 5')
+    s.arc(*top, 46, down - 180, up), s.text(top[0] + 54, top[1] + 9, '45°', at='start', bold=True)
+    s.arc(*top, 26, up + 180, down + 180), s.text(top[0] - 14, top[1] + 46, '135°', at='end', size=15)
+    inn(s, top[0] - 16, top[1] - 12)
+    well(s, *a), customs(s, *b)
     s.text((a[0] + top[0]) / 2 - 14, (a[1] + top[1]) / 2 - 14, f'√10 ≈ {num(norm(one), 3)}', bold=True, at='end')
-    s.text((b[0] + top[0]) / 2 + 14, (b[1] + top[1]) / 2 - 14, f'√5 ≈ {num(norm(two), 3)}', bold=True, at='start')
+    s.text((b[0] + top[0]) / 2 + 24, (b[1] + top[1]) / 2 - 6, f'√5 ≈ {num(norm(two), 3)}', bold=True, at='start')
     s.text(foot[0] + 10, (foot[1] + top[1]) / 2 + 12, '1', at='start')
     s.text((a[0] + foot[0]) / 2, a[1] + 40, f"{t['shadow']} {num(shadow(one, ROAD))}"), s.text((b[0] + foot[0]) / 2, a[1] + 40, f"{t['shadow']} {num(shadow(two, ROAD))}")
     s.size(a[0], a[1] + 72, b[0], a[1] + 72)
     s.text((a[0] + b[0]) / 2, a[1] + 96, '5', bold=True)
-    s.text(a[0] - 20, a[1] + 6, t['well'], at='end'), s.text(b[0] + 24, b[1] - 24, t['customs'])
+    s.text(a[0] - 20, a[1] + 6, t['well'], at='end'), s.text(b[0] + 30, b[1] - 32, t['customs'])
     return s
 
 

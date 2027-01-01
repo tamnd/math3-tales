@@ -7,9 +7,9 @@ by: "Notice on an inn with runners"
 
 There is an inn in these mountains that stands on runners like a sledge, and its name is The Short Cut. The landlord had the sign painted first and looked for the right place afterwards. For eleven years he has been pulling the inn over the slope, because he wants to put it where the way through his dining room is shorter than the way past it.
 
-Sevlumma, the mapmaker of the mountains, draws a thing only after she has stood beside it. She had stood beside this inn many times and rubbed it out again each time. So she sent Alice and Oliver to ask the landlord where he meant to stay. He would stay, he said, as soon as the sign was true.
+Sevlumma, the mapmaker of the mountains, had walked out to this inn many times, drawn it, and rubbed it out again. So she sent Alice and Oliver to ask the landlord where he meant to stay. He would stay, he said, as soon as the sign was true.
 
-This autumn he was trying the road from the well to the customs hut. Is there a place beside this road for which the sign is true? And if there is none, how can one know it without pulling an inn to every place in the country?
+This autumn he was trying the road from the well to the customs hut. Is there a place beside this road for which the sign is true? And if there is none, how can one know it without pulling an inn to every place in the mountains?
 
 ## The length of a walk
 
@@ -27,7 +27,7 @@ On a slope there is a third number. The walk from the pine to the quarry is $(-1
 | From the pine to the quarry, $(-1,-2,1)$ | $1+4+1=6$ | about $2.449$ |
 | The loads of four mules, from Monday to Tuesday, $(1,-2,0,2)$ | $1+4+0+4=9$ | $3$ |
 
-In the last row nobody can draw a triangle. Four mules carried one sack more, two fewer, the same, and two more, and this change is a walk with four numbers. We simply go on in the same way, and *call* the result its length. For any list $\mathbf x$ this length is written $\lVert\mathbf x\rVert$ and is called the **norm** of $\mathbf x$. The word does not mean here that something is normal, or that anybody has to behave. It means a length.
+In the last row nobody can draw a triangle. Four mules carried one sack more, two fewer, the same, and two more, and this change is a walk with four numbers. We simply go on in the same way, and *call* the result its length. For any list $\mathbf x$ this length is written $\lVert\mathbf x\rVert$ and is called the **norm** of $\mathbf x$. Here the word simply means a length.
 
 Squares have no minus sign, so the way back is as long as the way there. A walk that is stretched by $2$ is twice as long. And only the walk $(0,0,\dots,0)$, on which one stays where one is, has the length $0$. So far the number has the manners of a length. But there is one more thing that one expects of a length, and the landlord had been fighting against it for eleven years.
 
@@ -49,14 +49,14 @@ At the third place the inn stood exactly on the straight road. The way through t
 **The Short Cut**
 
 | The Short Cut Inn has runners on,
-|     It's pulled from hill to hill.
-| Eleven years it's looked for short,
-|     And it is looking still.
+|     It goes from hill to hill.
+| Eleven years they've pulled it on,
+|     And they are pulling still.
 |
 | They tried it near the eastern edge,
 |     They tried it in the west.
-| The string that went there for a soup
-|     Came off as second best.
+| The string that ran from end to end
+|     Was shorter than the best.
 |
 | One day they stood it on the road,
 |     Exactly in between.
@@ -68,37 +68,41 @@ Three places are not all places. Perhaps the right one is behind the next hill. 
 
 ## Two shadows on the road
 
-Take the inn at $(2,5)$, and think of the two parts of the way as two poles that lie on the snow. Now let light fall on them square to the straight road, and look at the shadows that they throw on the road. The first shadow begins at the well. It ends where the second begins, and the second ends at the customs hut. So the two shadows together are as long as the road. They are $3$ and $2$, and the road is $5$.
+Take the inn at $(2,5)$, and think of the two parts of the way as two poles that lie on the snow. In the evening the sun stands low, and its light runs along the snow. Let it come from the side, square to the straight road. The poles lie in its way, and so each of them throws a shadow on the road. The first shadow begins at the well. It ends where the second begins, and the second ends at the customs hut. So the two shadows together are as long as the road. They are $3$ and $2$, and the road is $5$.
 
-![Figure 3. The light falls square to the road. The first pole is about 3.162 long and its shadow is 3. The second is about 2.236 long and its shadow is 2.](figs/03-en.svg)
+![Figure 3. The map, turned so that the road lies level. The light runs along the snow, square to the road. The first pole is about 3.162 long and its shadow is 3. The second is about 2.236 long and its shadow is 2. At the inn the poles make a corner of 135°, and a guest who comes along the first pole has to turn by 45°.](figs/03-en.svg)
 
 In this light a shadow is never longer than its pole. The pole, its shadow and the piece between them make a triangle with a right angle, and Pythagoras says: pole squared is shadow squared plus piece squared. For the first pole this is $10=9+1$, and for the second $5=4+1$. The piece can be $0$, but its square cannot be less than $0$.
 
 So the two poles together are at least as long as the two shadows, and the two shadows cover the road. The way through the inn is never shorter, wherever the inn may stand. If it stands behind the well, say at $(0.4,1.2)$, the first shadow runs backwards and is counted as $-1$. The second one is $6$, and $-1+6$ is $5$ again, but the guest walks $1+6=7$.
 
-When is the way not longer either? Each pole must lie in its own shadow, and no shadow may run backwards. Then the inn stands on the road, between the two ends. This is the proudest day of the poem, and there is no better one.
+When is the way not longer either? Each pole must lie in its own shadow, and no shadow may run backwards. Then the inn stands on the road, between the two ends. This was the proudest day of the poem, and a better one is not possible.
 
 ## The shadow without the light
 
-For four mules there is no light and no snow. But the length of a shadow can be calculated. Multiply east by east and north by north, and add. This number is the **dot product** of A1 Chapter 1, and it is written with a dot. Then divide by the length of the road:
+Nobody can shine a light on the loads of four mules. But the length of a shadow can be calculated. Multiply east by east and north by north, and add. This number is the **dot product**, and it is written with a dot. (In this library it was met before in volume A1, *Linear Algebra*, Chapter 1.) Then divide by the length of the road:
 
 $$\frac{(1,3)\cdot(3,4)}{5}=\frac{3+12}{5}=3,\qquad\frac{(2,1)\cdot(3,4)}{5}=\frac{6+4}{5}=2$$
 
-Why does this give the shadow? Square the numbers of a sum $\mathbf x+\mathbf y$, and in each place $x^2+2xy+y^2$ comes out. So
+Why does this give the shadow? Square the numbers of a sum $\mathbf x+\mathbf y$. If $x$ and $y$ are the two numbers that stand in one place, then $x^2+2xy+y^2$ comes out there. Add up all places:
 
 $$\lVert\mathbf x+\mathbf y\rVert^2=\lVert\mathbf x\rVert^2+2\,\mathbf x\cdot\mathbf y+\lVert\mathbf y\rVert^2.$$
 
 At a right angle Pythagoras wants the middle part to be gone. Therefore **two walks stand at a right angle exactly when their dot product is $0$.** Now test the first shadow. It is $3$ of the $5$ squares of the road, so it is the walk $\frac35(3,4)=(1.8,2.4)$. From its end to the tip of the pole it is $(1,3)-(1.8,2.4)=(-0.8,0.6)$, and the dot product of this piece with the road is $-2.4+2.4=0$. The piece stands square to the road, as the light does.
 
-![Figure 4. The first pole is its shadow plus a piece that stands square to the road.](figs/04-en.svg)
+![Figure 4. The first pole is its shadow plus a piece that stands square to the road. The pole is drawn here from $(0,0)$, as a walk may be.](figs/04-en.svg)
 
-The same sum works for any two lists $\mathbf x$ and $\mathbf y$, if $\mathbf y$ is not $\mathbf 0$. The shadow of $\mathbf x$ is the walk $t\,\mathbf y$ with $t=\mathbf x\cdot\mathbf y/\lVert\mathbf y\rVert^2$; for the first pole this was $15/25=\frac35$. The dot product of what is left with $\mathbf y$ is $\mathbf x\cdot\mathbf y-t\,\lVert\mathbf y\rVert^2=0$. So the shadow is not longer than the pole. Its length is $\mathbf x\cdot\mathbf y$ divided by $\lVert\mathbf y\rVert$, with a minus if it runs backwards, and if we multiply by $\lVert\mathbf y\rVert$, we can write
+The same sum works for any two lists $\mathbf x$ and $\mathbf y$, if $\mathbf y$ is not $\mathbf 0$. The shadow of $\mathbf x$ is the walk $t\,\mathbf y$ with $t=\mathbf x\cdot\mathbf y/\lVert\mathbf y\rVert^2$. For the first pole the dot product was $15$, the road squared is $25$, and $15/25=\frac35$. The piece that is left is $\mathbf r=\mathbf x-t\,\mathbf y$. Its dot product with $\mathbf y$ is $\mathbf x\cdot\mathbf y-t\,\lVert\mathbf y\rVert^2=0$, and so it is $0$ with the shadow $t\,\mathbf y$ too. Now put the shadow and the piece into the formula above. The middle part is gone, and what remains is pole squared, shadow squared and piece squared:
+
+$$\lVert\mathbf x\rVert^2=\lVert t\,\mathbf y\rVert^2+\lVert\mathbf r\rVert^2.$$
+
+So for lists too the shadow is not longer than the pole. The shadow has the length $\lvert\mathbf x\cdot\mathbf y\rvert/\lVert\mathbf y\rVert$. (The bars take away the minus sign, which appears when the shadow runs backwards.) Multiply by $\lVert\mathbf y\rVert$, and you have
 
 $$\lvert\mathbf x\cdot\mathbf y\rvert\le\lVert\mathbf x\rVert\,\lVert\mathbf y\rVert.$$
 
-It is the **Cauchy-Schwarz inequality**. We have used sums only and no picture, so it holds for four mules and for a thousand. Both sides are equal only when nothing is left beside the shadow, and then one list is a multiple of the other.
+It is the **Cauchy-Schwarz inequality**. We have used sums only and no picture, so it holds for four mules and for a thousand. Both sides are equal only when the piece is $\mathbf 0$, and then one list is a multiple of the other.
 
-With it the landlord's sorrow spreads to all lists. In the formula with the middle part, $2\,\mathbf x\cdot\mathbf y$ is at most $2\lVert\mathbf x\rVert\lVert\mathbf y\rVert$. So the left side is at most $(\lVert\mathbf x\rVert+\lVert\mathbf y\rVert)^2$, and $\lVert\mathbf x+\mathbf y\rVert\le\lVert\mathbf x\rVert+\lVert\mathbf y\rVert$. A detour is not shorter, in any number of directions. This is the **triangle inequality**, and now the norm has earned the name of a length.
+With it the landlord's sorrow spreads to all lists: no list knows a short cut. In the formula with the middle part, $2\,\mathbf x\cdot\mathbf y$ is at most $2\lVert\mathbf x\rVert\lVert\mathbf y\rVert$. So the left side is at most $(\lVert\mathbf x\rVert+\lVert\mathbf y\rVert)^2$, and $\lVert\mathbf x+\mathbf y\rVert\le\lVert\mathbf x\rVert+\lVert\mathbf y\rVert$. This is the **triangle inequality**, and now the norm has earned the name of a length.
 
 ## What the dot product also knows
 
@@ -106,7 +110,9 @@ A pole of length $1$ that is turned away from the road has a shorter and shorter
 
 ![Figure 5. One pole of length 1 at four angles, and its shadow on the road.](figs/05-en.svg)
 
-For longer poles one divides by both lengths. The two parts of the way through the inn, $(1,3)$ and $(2,1)$, have the dot product $5$, and the lengths multiply to $\sqrt{10}\cdot\sqrt5=\sqrt{50}\approx7.071$. The cosine is $5/7.071\approx0.707$, and the angle is 45°. By Cauchy-Schwarz the quotient lies between $-1$ and $1$ for any two lists that are not $\mathbf 0$. So changes of loads have an angle too. "One sack more for everybody", $(1,1,1,1)$, and "two mules give a sack each to the other two", $(1,1,-1,-1)$, have the dot product $1+1-1-1=0$. They stand at a right angle, though nobody has seen it.
+For longer poles one divides by both lengths. The two parts of the way through the inn, $(1,3)$ and $(2,1)$, have the dot product $5$, and the lengths multiply to $\sqrt{10}\cdot\sqrt5=\sqrt{50}\approx7.071$. The cosine is $5/7.071\approx0.707$, and the angle is 45°. But in Figure 3 the corner at the inn is blunt! It has 135°. The angle of two walks is measured when both arrows begin at the same place. At the inn the first pole ends where the second begins, and there the 45° are the turn that the guest has to make.
+
+By Cauchy-Schwarz the quotient lies between $-1$ and $1$ for any two lists that are not $\mathbf 0$. So changes of loads have an angle too. "One sack more for everybody", $(1,1,1,1)$, and "two mules give a sack each to the other two", $(1,1,-1,-1)$, have the dot product $1+1-1-1=0$. They stand at a right angle.
 
 The inequality is also a promise. Suppose you hear only that the change of the four loads has the length $3$. How much can the total have changed? The total is the dot product with $(1,1,1,1)$, and this list has the length $\sqrt4=2$. So the answer is at most $2\cdot3=6$ sacks, and $6$ is reached when each mule gets $1.5$ sacks more.
 
@@ -120,7 +126,7 @@ The **distance** of two places is the length of the walk between them. Three rul
 | There and back are equal | The guest walks home on the same string |
 | By way of a third place it is never shorter | The sign is not true |
 
-One more thing will be useful wherever we want to say "near". The square of each single number stands in the sum under the root. So no number of a walk is larger than its length, and two places that are near each other are near in each of their numbers.
+One more thing will be useful later. The square of each single number stands in the sum under the root. So no number of a walk is larger than its length, and two places that are near each other are near in each of their numbers.
 
 ## The road so far
 
@@ -186,6 +192,6 @@ The single bars in $\lvert c\rvert$ take the minus sign away from a number, and 
 
 ## History notes
 
-**Twenty-five years before Schwarz.** The inequality of this tale has the names of Cauchy and Schwarz. Viktor Bunyakovsky was born in 1804 in Bar, now in Ukraine. He became a doctor in Paris in 1825, after working under Cauchy, and went back to Russia. In 1859 he printed the inequality in a paper about integrals, that is, for areas under curves and not for lists of numbers. This was twenty-five years before the work of Schwarz. He wrote more than 150 works, and he is best known for the one on which his name is often missing. The pole and its shadow are behind his form of it too.
+**Twenty-five years before Schwarz.** The inequality of this tale has the names of two men, and a third one is often left out. Augustin-Louis Cauchy proved it in 1821 for lists of numbers, as we have used it. Viktor Bunyakovsky was born in 1804 in Bar, now in Ukraine. He became a doctor in Paris in 1825, after working under Cauchy, and went back to Russia. In 1859 he printed the inequality for integrals, that is, for areas under curves. Hermann Amandus Schwarz printed it for integrals in 1884, and did not mention Bunyakovsky. In some countries the inequality has the names of all three.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Viktor Yakovlevich Bunyakovsky", MacTutor History of Mathematics.*
+*Source: J. J. O'Connor and E. F. Robertson, "Viktor Yakovlevich Bunyakovsky", MacTutor History of Mathematics; "Cauchy Schwarz inequality" and "Bunyakovskii inequality", Encyclopedia of Mathematics.*
