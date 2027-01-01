@@ -1,233 +1,178 @@
 ---
 title: A Bell That Comes Nearer
+form: 2
+quote: "I asked supper when it would be here. It said that it was getting nearer all the time."
+by: "Oliver, on a hungry evening"
 ---
 
-::: sofar
-**The story so far.** The fog lies on a round meadow with a fence, and a post stands in the middle. Forty sheep are inside, and also a goat, and all of them must be in the fold before dark. The fence has no sheep standing at it, because the edge does not belong to the meadow. So Alice, Oliver, the professor and the herder have gone in along a rope. Something rings.
+The goat never told anybody where she was going, so one had to work it out from her bell. She wore it round her neck. When she walked it hung quietly in her beard, and each time she stopped to think it rang once.
+
+On this evening she was out for a walk in the fog, and the shepherd wished to know whether he should put her hay beside her own fence post or leave it in the barn until the morning. The post stands on the fence of the round meadow, at $(60,\ 80)$: $60$ steps to the east of the middle post and $80$ steps to the north of it. "If she is coming home, she will be hungry," said the shepherd. "If she is not, the fog will eat the hay."
+
+So Alice and Oliver went out to listen.
+
+## Two people, one bell
+
+Two straight paths cross at the middle post. One leads to the east, and the other to the north. Alice walked along the eastern path until she heard the bell exactly to the north of her, and counted her steps from the middle post. Oliver walked along the northern path until he heard it exactly to the east, and counted his. So each ring of the bell gave them two numbers, and two numbers are a place. Then the goat walked on, stopped, and rang again.
+
+| Ring | Alice: steps east | Oliver: steps north | Distance to the post of the goat |
+|---:|---:|---:|---:|
+| 1 | 0 | 40 | 72.1 |
+| 2 | 30 | 60 | 36.1 |
+| 3 | 40 | 70 | 22.4 |
+| 4 | 45 | 75 | 15.8 |
+| 5 | 48 | 77.5 | 12.3 |
+| 6 | 50 | 78.75 | 10.1 |
+
+The last column is Pythagoras again. At ring 4 the goat still has $15$ steps to go to the east and $5$ to the north, and $\sqrt{15^2+5^2}\approx15.8$.
+
+![Figure 1. How one bell becomes two numbers, and the first six rings on the map. The dashed line is the fence.](figs/01-en.svg)
+
+Alice liked a list with a rule in it. Oliver's missing steps are halved each time: $40$, $20$, $10$, $5$. Her own are $60$, $30$, $20$, $15$, $12$, $10$, and that is $60$ divided by the number of the ring. If the goat keeps to this, ring number $k$ comes from the place
+
+$$x_k=\Bigl(60-\frac{60}k,\ 80-\frac{80}{2^k}\Bigr)$$
+
+An endless list of places with a first, a second, a third and so on is called a **sequence**. This one never ends, and no ring in it comes from the post itself, because neither missing number ever becomes $0$. Is she coming home all the same?
+
+"She is nearer each time," said Oliver, as if that settled it. The shepherd pointed into the fog, where a hazel bush stands at $(66,\ 88)$, on the far side of the fence. She is nearer to the bush each time too: $81.6$ steps at the first ring, $45.6$ at the second, $18.5$ at the sixth. But she will never be within $10$ steps of it. To come nearer each time is not enough. One must come as near as anybody asks.
+
+## The game with the circles
+
+The shepherd turned this into a game. He names a circle round the post, as small as he likes. Alice and Oliver must name a ring, and from this ring on every ring of the bell must come from inside the circle. If they can answer every circle, the bell is coming to the post.
+
+| The shepherd names the radius | The answer | Why |
+|---:|---|---|
+| 20 | from ring 4 on | ring 3 is 22.4 steps away, ring 4 is 15.8 |
+| 10 | from ring 7 on | ring 6 is still a little outside, at 10.1 |
+| 1 | from ring 61 on | at ring 60 the east alone is missing 1 step |
+
+![Figure 2. The circles of 20 and 10 steps round the post of the goat. From some ring on, all of them are in the circle.](figs/02-en.svg)
+
+It is a strange game, because the shepherd always moves first and always loses. But does he? He had named three circles, and there are endlessly many. So Alice looked for an answer to all of them at once. At ring $k$ the east is missing $60/k$ steps, and the north is missing $80/2^k$, which is never more than $60/k$. The goat could walk first east and then north, so she is at most $60/k+60/k=120/k$ steps from her post. If the shepherd names the radius $r$, every ring after number $120/r$ is in his circle. For the radius $10$ this rule says "after ring $12$", although ring $7$ was good enough. That does no harm. The game asks for an answer, and nobody asks for the best one.
+
+This is what we mean by arriving, when nobody can see it. A sequence $x_k$ has the **limit** $a$ if for each circle round $a$, however small, all its places from some number on lie in the circle. We also say that it **converges** to $a$ and write $x_k\to a$. Only finitely many rings may stay outside, and for a smaller circle they may be more.
+
+There can be only one limit. Around two different places one can draw two circles so small that they do not touch, and the late rings cannot all be in both.
+
+::: {.verse}
+**The Shepherd's Game**
+
+| "Ten steps!" the shepherd calls. "From when?"
+|     "From seven on," they say.
+| "One step!" the shepherd calls again.
+|     "From sixty-one she'll stay."
+|
+| He draws a ring as small as bread,
+|     As small as half a crumb.
+| "A later bell," is all that's said,
+|     "But from that bell, they come."
+|
+| He names them smaller yet, and still
+|     They find a bell to fit.
+| The goat walks on across the hill
+|     And does not care a bit.
 :::
 
-In fog an ear is a good compass and a bad ruler.
+## Oliver brings the hay
 
-"From over there," said Oliver, and he pointed. "How far?"
+After ring 10 Oliver lost his patience. His number was $79.92$ by now, so to his mind the matter was closed: the north had arrived, and the goat belongs to her north. He fetched the hay, carried it to the post and put it down with a bow.
 
-"Thirty paces," said Alice.
+There was nobody to bow to. The goat was standing six steps to the west with an empty mouth, because Alice's number was only $54$. At ring 10 her part is still missing $60/10=6$ steps.
 
-"A hundred and thirty," said the professor.
+![Figure 3. The two numbers of the bell, ring after ring. Each number goes to its own limit, and at its own pace.](figs/03-en.svg)
 
-"That's her," said the herder. They were standing at the post in the middle of the meadow, and one could see the post and one's own boots. "That's Certainly. The goat." She had pulled a piece of salt out of her coat. It was as big as a loaf of bread, and it had been licked round on one side. "Where she stands, they all stand. If she comes, they all come. So don't catch forty. Catch one."
+He had been wrong to answer for both, but he was right about one thing: one may listen to the two numbers separately. The distance to the post is the long side of a right-angled triangle, and its short sides are the missing east and the missing north. The long side is never shorter than either of the short ones, and never longer than both together. So if the distance goes to $0$, each missing number must go to $0$. And if both missing numbers go to $0$, the distance has no choice. A sequence of places converges exactly when its first numbers converge and its second numbers converge, and the limits of the two are the two numbers of the limit.
 
-"And does she come?" asked Alice.
+![Figure 4. The goat at ring 4. The distance is at least as long as each short side and at most as long as both together.](figs/04-en.svg)
 
-"Certainly," said the herder. It did not sound like yes.
+If the goat lived on a mountainside, a third person could write down the height, and the same would hold for three numbers. It holds for any number of them. So all that Chapter 2 of the volume N1 knows about limits of single numbers can be used here, one number at a time. For example, if a second goat comes to a place $b$ while the first comes to $a$, the place halfway between the two bells comes to the place halfway between $a$ and $b$.
 
-## Two ropes
+## The evening when she could not decide
 
-The herder's coil was two hundred paces long, and it had a knot at every ten. They cut it in the middle. One half they tied to the post and pulled out to the east. The other half they pulled out to the north. Whoever kept a hand on a rope could not get lost.
+The next evening the goat wanted two things at once: the oak tree at $(0,\ 30)$ and the apple tree at $(0,\ -30)$. Alice wrote $60,\ 30,\ 20,\ 15,\ 12,\ 10$, which is $60/k$ and goes to $0$. Oliver wrote $-30,\ 30,\ -30,\ 30,\ -30,\ 30$ and had to run.
 
-Oliver had the idea with the ear. He was proud of it for the whole morning.
+![Figure 5. The second evening. The goat goes to and fro, and she comes to two trees and to no limit.](figs/05-en.svg)
 
-"I don't have to know how far she is," he said. "I only have to know when she's exactly beside me. I walk along the rope, and at first she rings ahead of me. If I walk too far, she rings behind me. In between there's a place where she rings straight from the side. Then I count the knots, and I've got her east number."
+Has this bell a limit that we have only overlooked? No, and the shepherd needs one circle to show it. From each ring to the next the goat walks at least $60$ steps. But two places in a circle of radius $10$ are less than $20$ steps apart. So wherever he draws a circle of radius $10$, two neighbouring rings are never both in it, and "all rings from some number on" is impossible. A sequence without a limit is called **divergent**. It need not run away. This one stays near the middle of the meadow all night.
 
-"Only the east number," said Alice.
+And yet something does arrive. Take only the rings with even numbers: they go to the oak. The odd ones go to the apple tree. A sequence that we get by keeping endlessly many of the rings, in their old order, is a **subsequence**. If the whole sequence has a limit, every subsequence has the same limit, because late rings are late rings. So two subsequences with different limits prove at once that the whole has none.
 
-"You take the other rope, and then you've got the north number. And we call them out." He was already on his way. "One needs only good ears," his voice said out of the white, "and those I have."
+## Always inside, and then on the fence
 
-![Figure 1. Whoever walks along a rope until the bell rings straight from the side has one number. For a place one needs both.](figs/2-ropes.svg)
+The shepherd noticed something about the first evening. Each ring of the bell came from inside the meadow, less than $100$ steps from the middle post. But the place to which the rings went is on the fence. If the meadow does not own its fence, the goat was in it at every ring, and the limit is not in it.
 
-It rang. It rang about every five minutes, always just once, as if somebody had remembered something.
+Could this happen to a **closed set**, one that owns its whole edge? Suppose that all rings come from a closed set, and that their limit lies outside. As we saw in tale 2.1, a place outside a closed set has a rope round it that touches nothing of the set. But the late rings must lie within this rope, and they come from the set. Both cannot be true. So a closed set keeps the limits of all its sequences.
 
-"Sixty!" called Oliver.
+It also works the other way, which makes it a test. If a set does not own some place on its edge, choose a place of the set in the circle of radius $1$ round it, another in the circle of radius $\frac12$, another in the circle of radius $\frac13$, and so on. There always is one, because that is what an edge is. Now you have a sequence in the set whose limit is not in the set. So a set is closed exactly when no sequence in it can slip out to a limit outside.
 
-It rang again. "Thirty!"
+![Figure 6. Left: all rings lie in the meadow without its fence, and the limit does not. Right: if the set is closed, a limit outside would have a rope without any rings.](figs/06-en.svg)
 
-The professor wrote it down. The herder stood at the post and held the salt out in front of her.
+## When nobody knows the place
 
-"Twenty!" After that came fifteen, then twelve, and then ten. Oliver's voice got nearer with each number, because he was coming back along his rope. And it got higher, because he was happy.
+One question was left, and it was the shepherd's. Suppose that you do not know of any post. You have only the rings. Can you still say that the bell is coming to some place?
 
-"She's coming!" he shouted. "She was at sixty, and now she's at ten! She's coming to the post! It goes down to nought, I can feel it! Hold out the salt!"
+Oliver proposed to compare each ring with the next. If the steps between them become as small as you like, the goat must be arriving. It sounds sensible. But let the goat go straight to the east, first $1$ step, then $\frac12$, then $\frac13$, then $\frac14$. Now $\frac13+\frac14$ is more than $\frac12$. The next four steps together are more than $\frac12$ too, since each is at least $\frac18$. The next eight are too, and so are the next sixteen. The steps become as small as you like, and the goat passes every tree on the mountain.
 
-The herder held out the salt. The professor took off his hat, for he had never been introduced to this goat. Oliver came out of the fog with his hand on the first knot. He had a short speech ready.
+![Figure 7. Steps of 1, 1/2, 1/3 and so on. Bundles of 2, 4 and 8 steps are each longer than 1/2, so the way has no end.](figs/07-en.svg)
 
-They waited. It rang.
+The right thing to compare is every late ring with every other late ring, and not only with its neighbour. A sequence is a **Cauchy sequence** if for each distance, however small, all rings from some number on are nearer to each other than this distance. Then it does converge, although nobody has named the place. For Alice's numbers and Oliver's numbers are Cauchy sequences too, and a Cauchy sequence of numbers has a limit, since the line of numbers has no gaps. We take this last fact from Chapter 3 of N1. It is a good friend to have when the post is hidden in the fog.
 
-Does she come? Oliver's numbers were 60, 30, 20, 15, 12, 10. What would you ask before you hold out the salt?
+## The road so far
 
-## What Alice had
-
-"Forty," called Alice from the other rope.
-
-Nobody had listened to her. She had been calling the whole time, and since Oliver was calling more loudly, she had begun to write it into the snow of an old drift.
-
-"Forty paces north," she said when they stood around her. "Before that she was at nought, before that at forty, and before that at nought. She does it in turn."
-
-They put the two columns side by side.
-
-| Sound | East (Oliver) | North (Alice) |
-|---|---|---|
-| 1 | 60 | 40 |
-| 2 | 30 | 0 |
-| 3 | 20 | 40 |
-| 4 | 15 | 0 |
-| 5 | 12 | 40 |
-| 6 | 10 | 0 |
-
-Oliver looked at the column on the left, and it was as lovely as ever. Then he looked at the column on the right.
-
-"She goes to and fro," he said.
-
-"She goes to nought in *your* number," said Alice. "You heard quite right. Only a goat isn't a number. She's two. And if one of them comes to rest and the other one doesn't, then she herself comes to no place at all."
-
-"But I was standing there! At the fourth sound, at fifteen, I was standing where she stood!" Oliver thought about it. "There was something on the rope," he admitted. "It was still warm."
-
-"So that was one of her noughts," said Alice.
-
-He looked at the salt, and at the hat of the professor, and he put his speech away. "The fifth is far away again," he said. "Forty-two paces. I shouted that she's coming, and she was walking *off*."
-
-"That's what I said," said the herder. "Certainly."
-
-![Figure 2. The first twenty sounds of the goat. Oliver hears how they move to the left. That they jump up and down, he does not hear.](figs/2-goat.svg)
-
-## Half, and then a thought
-
-Then something else rang. It was lower and older, and it had a dent.
-
-"Oh," said the herder. She took off her hood. "*You* are up already?"
-
-This time they both called, and the professor wrote both numbers.
-
-| Sound | East | North | From the post |
+| The bell | Alice's numbers | Oliver's numbers | Limit |
 |---|---|---|---|
-| 1 | 80 | 60 | 100 |
-| 2 | 40 | 30 | 50 |
-| 3 | 20 | 15 | 25 |
-| 4 | 10 | 7.5 | 12.5 |
-| 5 | 5 | 3.75 | 6.25 |
+| The first evening | $60-60/k$, go to 60 | $80-80/2^k$, go to 80 | the post $(60,\ 80)$ |
+| The second evening | $60/k$, go to 0 | $-30,\ 30,\ -30$ and so on | none |
+| Only the even rings of it | go to 0 | always 30 | the oak $(0,\ 30)$ |
+| The steps 1, 1/2, 1/3 | pass every number | always 0 | none |
 
-"It's the old ewe," said the herder. "She walks half of what is left. Then she stops and thinks. Then she walks half again. She's done it all her life, the dear soul, and nobody has ever hurried her."
+![Figure 8. What one asks a bell, and in which order.](figs/08-en.svg)
 
-"Then she'll never get here," said Oliver. After the goat he had become careful. "There's always a half left. After a hundred sounds there's still a bit missing."
+On the first evening, by the way, the goat got her hay. She stopped six steps from it, as the list demanded, and then she stretched out her neck. A goat is under no obligation to be a sequence.
 
-"She's coming nearer, though," said the professor.
-
-"*Nearer* isn't enough. If I walk from the hut to the pump, I come nearer to the sea too."
-
-The herder looked from one to the other, as one looks at two sheep with their heads in the same bucket. "Nearer than what?" she asked.
-
-It got quiet at the post.
-
-"That's the question," said Alice slowly. "Not *does she arrive*. You must say how near you want her. Then we look whether she gets nearer than that. And stays there."
-
-"My arm is a pace long," said the herder. "With salt."
-
-Oliver calculated, and his lips moved. A hundred, fifty, twenty-five, twelve and a half. "At the eighth sound it's less than a pace," he said. "Seventy-eight centimetres. And after that it only gets less."
-
-"And if you'd wanted a hand's width?" asked Alice.
-
-"Then the eleventh. If you'd said a hair, I'd have needed longer, but I'd have found one. Whatever you name, from some sound on she's inside it. For the goat I can't say that. Name thirty paces, and she's outside again at every second sound."
-
-"And one doesn't even need the last column," said Alice. She was looking at the table with her head to one side. "She's never further away than the two numbers together, because one can walk along the ropes. East, and then north. And she's never nearer than the larger one of them. So if both numbers go down to nought, she *must* come here. And if only one of them doesn't, she can't."
-
-![Figure 3. The sounds of the old ewe. Name a circle around the post, however small. From some sound on she is inside, and she stays there.](figs/2-ewe.svg)
-
-It rang, and it was very near. It rang again. In the fog there was a darker piece of fog, and the darker piece had ears. She stopped seventy-eight centimetres before the post and thought.
-
-The herder held out her arm.
-
-::: {.play #two-listeners}
-![](figs/play-still.svg)
-
-**Two listeners.** You hear a bell, and for each sound you get only the two numbers from the ropes. Listen as long as you like. Then say whether the bell comes to a place or not. Only then does the fog open, and you see the path. There are five animals, and one of them comes to a place that is not the post. On paper, let somebody call out pairs of numbers to you, and draw the dots only after you have guessed.
-:::
+On the third evening she had no plan whatever. She wandered where she liked, here and there and back again, and her rings followed no rule at all. Alice knew only one thing about them: not one came from outside the fence. Is that enough to say that somewhere in the meadow the rings must crowd together? That is the next tale.
 
 ## The mathematical secret
 
-A list of places $x_1,x_2,x_3,\dots$ **converges** to a place $a$ if its distance from $a$ gets below each number that somebody names, and stays there. Whatever $\varepsilon>0$ you name, there is an $N$ so that
+> **Limit:** $x_k\to a$ means that for each $\varepsilon>0$ there is a number $N$ with $\lVert x_k-a\rVert<\varepsilon$ for all $k\ge N$. There is at most one such $a$.
+>
+> **One number at a time:** a sequence in $\mathbb R^n$ converges to $a$ exactly when each of its $n$ coordinates converges to the same coordinate of $a$.
+>
+> **Subsequences:** if $x_k\to a$, then every subsequence converges to $a$.
+>
+> **Closed sets:** $A$ is closed exactly when the limit of every convergent sequence in $A$ lies in $A$. The closure $\overline A$ is the set of all limits of sequences in $A$.
+>
+> **Cauchy sequences:** if for each $\varepsilon>0$ there is an $N$ with $\lVert x_k-x_m\rVert<\varepsilon$ for all $k,m\ge N$, then the sequence converges in $\mathbb R^n$.
 
-$$\lVert x_k-a\rVert<\varepsilon\quad\text{for all }k\ge N$$
+How to read the signs: $x_k$ is place number $k$ of the sequence. The Greek letter $\varepsilon$, epsilon, is the radius that the shepherd names, and $N$ is the number of the ring in the answer. It may depend on $\varepsilon$, since he speaks first. A coordinate is one of the numbers of a place: the east, the north, the height. One measures with $\lVert\cdot\rVert$, the distance of Chapter 1, and the other two ways of measuring there give the same limits, because a small disc contains a smaller square and a small square contains a smaller disc.
 
-It is the sentence of the first year, only with the length of an arrow where the size of a number used to be. In the words of the fence: each ball around $a$, however small, catches all places of the list except for finitely many.
+## Alice's notebook
 
-What Alice saw is the tool for it. For a place with the numbers $x$ and $y$ we have
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Limit | The shepherd names a circle, the others name a ring | Say "it arrives" without seeing it arrive |
+| One number at a time | Alice on one path, Oliver on the other | Turn a question about places into questions about numbers |
+| Divergent | To and fro between two trees | Know that "no limit" does not mean "far away" |
+| Subsequence | Only the even rings | Find the part that does arrive |
+| Closed set and limits | The goat slips out to the fence | Test whether a set is closed |
+| Cauchy sequence | All late rings are near each other | Prove a limit without knowing the place |
 
-$$\max(|x|,|y|)\le\sqrt{x^2+y^2}\le|x|+|y|$$
+## Think about it
 
-So a list converges in the plane exactly if its east numbers converge and its north numbers converge. In space there are three numbers, and in $\mathbb R^n$ there are $n$, and it stays like that. But it must be *all* of them. The goat is the list $\left(\frac{60}k,\,40\text{ or }0\right)$, and she converges to nothing.
+1. Another goat rings at $(1,0)$, $(0,\frac12)$, $(-\frac13,0)$, $(0,-\frac14)$, and goes on in this way round the middle post. Has her bell a limit? What is the answer to the circle of radius $\frac1{10}$?
+2. The shepherd takes the middle post out of his closed meadow. Is the rest closed?
+3. A sequence has two subsequences that both go to the place $a$. Must the whole sequence go to $a$?
 
-One more thing, for whoever does not know the place $a$. If the places of a list come as near to *each other* as anybody wants, then there is a place to which they go. This is called the test of Cauchy, and it too can be done with each number alone.
-
-## Try it at home: a bell with two ears
-
-Two people sit down at two walls of a room that meet in a corner, and they close their eyes. A third one walks around in socks and claps now and then. Each of the two points straight away from their own wall, to the spot where the clap was exactly in front of them. Neither of them knows where the third one is. Both together do.
-
-Then the third one plays the goat: always nearer to the one wall, and to and fro along the other. One of the listeners will shout "Stop, now you're here!" The other one will laugh.
-
-## Puzzles
-
-1. A third animal has the east number $40+\frac{20}k$ and the north number $30-\frac{30}k$ at sound $k$. Where does it come to? From which sound on is it less than one pace from there?
-2. A fourth one walks around the post and always stays exactly 50 paces away from it. Oliver says: "The distance comes to rest, so she comes to rest." Is that right?
-3. A sheep never leaves the meadow of the lease, in which all places are less than three lengths from the post. Her list converges to a place. Must that place be in the meadow?
-
-::: answers
-**1.** To $(40,30)$. The distance is $\frac{\sqrt{20^2+30^2}}k=\frac{36.06}k$, and that is less than 1 from $k=37$ on. **2.** No. She can walk in a circle for ever. But *if* she comes to a place, then this one is also exactly 50 paces from the post. **3.** No. With 2.9, then 2.99, then 2.999 lengths to the east she converges to a place on the wire. If the lease said "at most three", the answer would be yes. This is the test for closed sets: no list of theirs gets out.
+::: {.answers}
+**Answers.** 1. Yes, the middle post. Ring $k$ is $\frac1k$ steps away from it. Ring 10 is at the distance $\frac1{10}$, which is not less than $\frac1{10}$, so the answer is "from ring 11 on". 2. No. The places $(1,0)$, $(\frac12,0)$, $(\frac13,0)$ and so on all belong to the rest, and their limit, the middle post, does not. 3. Not always. Some of the rings may be in neither of the two. Of the rings of the second evening, those with the numbers $2,6,10$ and so on and those with the numbers $4,8,12$ and so on all go to the oak, and the odd ones do not. If each ring belongs to one of the two subsequences, the answer is yes.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody can hear to the pace where a bell is, and in fog least of all. For low sounds an ear is wrong by a few degrees even on good days. And the old ewe is not a dot. When she is nearer than her own length, "seventy-eight centimetres" means the tip of her nose.
+**Who was first?** The sequences in the last part of this tale are named after Augustin-Louis Cauchy. But in 1817, four years before Cauchy, Bernard Bolzano had published a paper that contained the same idea. Few people noticed it, and his ideas became well known only after his death. The name was formed later too: in 1906 Maurice Fréchet wrote of the "conditions of Cauchy", and the English words "Cauchy sequence" are found in 1920.
 
-Also, six sounds prove nothing. From the first six numbers of a list nobody can know where it goes. Alice and Oliver know it because the goat does the same thing every day, and because we have told you the rule.
+*Source: J. J. O'Connor and E. F. Robertson, "Bernard Bolzano", MacTutor; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", MacTutor.*
 
-## On the landing
+**A point in a swamp.** In 1824 an astronomer, J. L. Tiarks, and a surveyor, David Thompson, had to select the most northwestern point of the Lake of the Woods, because the border between Canada and the United States goes through it. The point lay in a swamp, where no lasting mark could stand. So the stars were observed about 4,600 feet farther south, and a pile of logs 12 feet high was put up there. Like the post of the goat in the fog, the place itself was known only by its distance and its direction.
 
-The old ewe licked the salt. The herder scratched her between the ears and spoke to her for a long time in a low voice. The others looked at their boots, because it was private.
-
-"One," she said at last, aloud, to the people. "Thirty-nine to go!"
-
-"I'd have thanked her for coming," said Oliver. "In my speech." He gave it to the old ewe, since he had it ready, and she listened to half of it.
-
-Alice wrote the verse under the two columns.
-
-::: verse
-| "She's near!" he cried. "Than what?" said she.
-| He named an arm, a hand, a hair.
-| When she is nearer than each name
-| and stays there, then she's truly there.
-:::
-
-"And now go on," said the herder. "Both numbers. Every sound, until noon. I want them all."
-
-"But she doesn't come to a place," said Oliver. "What do you want with them?"
-
-The herder reached under her coat of several sheep and brought out a cheese. It was round and flat and as large as a plate. Then she took a needle from her hood.
-
-"Keep a map," she said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Five seconds in each minute**
-
-A ship that lies at anchor in fog must ring. The rule says how: quickly, for about five seconds, and again after one minute at the latest. If the ship is a hundred metres long or more, the bell is at the front, and right after it a gong sounds at the back. So whoever hears both knows that this is one long ship and not two small ones. A ship under engine that is moving gives one long blast every two minutes at the latest. The bell says where somebody is lying. The blast says that somebody is coming.
-
-*Source: Inland Navigation Rules of the United States, Rule 35, "Sound signals in restricted visibility", 33 CFR 83.35.*
-:::
-
-::: card
-**Who was it? · The listener with the Nobel Prize**
-
-Lawrence Bragg, born in Adelaide in 1890, got the Nobel Prize for Physics in 1915, together with his father. They had worked out how crystals are built from the X-rays that they scatter. He was 25. From that year to 1919 he had another job. He advised the map section of the British headquarters in France on finding guns by their sound. If the flash cannot be seen, one notes at three or four stations when the bang arrives. The place of the gun follows from the small differences in time. No single station knows it.
-
-*Source: Nobel Foundation, "Lawrence Bragg, Biographical"; H. Bateman, "Mathematical Theory of Sound Ranging", Monthly Weather Review, January 1918.*
-:::
-
-::: links
-**Next tale:** 2.3, *The Meadow That Lets Nothing Out*. A goat that comes to no place, and a cheese that knows better.
-
-**Look back:** N1 2.2, *Name How Near*. There somebody asked for the first time "nearer than what?", and one number was enough for the answer.
-
-**A postcard from the station C1** (Numerical Analysis): *"Dear Oliver, our machines also walk half of what is left and then they think. We never wait for the end. We ask the customer how near he wants it, and we send the bill when it is near enough. He has never seen the difference. Edmund & Sons, Branch for Nearly."*
-
-**In the Math3 Handbook:** N2, section 2.2, definition `def:top-sequence-limit`, propositions `prop:coordinatewise-convergence`, `prop:top-closed-sequences` and `prop:top-cauchy-complete`.
-:::
+*Source: E. M. Douglas, "Boundaries, Areas, Geographic Centers and Altitudes of the United States", U.S. Geological Survey Bulletin 817, 1930.*
