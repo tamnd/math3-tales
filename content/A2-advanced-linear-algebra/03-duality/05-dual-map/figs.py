@@ -145,7 +145,7 @@ def reach(t, num):
     s.dot(x, y, BLUE, 8)
     s.text(x - 14, y + 5, t['missed'], at='end', bold=True)
     x, y = push(2, 2)
-    s.text(x, y - 12, t['reached'], ORANGE, bold=True)
+    s.text(x + 20, y - 12, t['reached'], ORANGE, at='end', bold=True)
     return s
 
 
