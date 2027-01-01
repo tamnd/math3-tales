@@ -7,13 +7,22 @@ by: "The last letter on the counter"
 
 The market is over. The egg boxes stand in a pile, the hens are asleep or say that they are, and one letter is still lying on the counter.
 
-On the envelope it says *To the one who is reading this.* So it is for you. In it there are strips of paper, two strings, nine paper coins and eight puzzles.
+On the envelope it says *To the one who is reading this.* So it is for you. In it there are eight small letters, a shop, a parcel and eight puzzles. The strips, the coins and the labels you make yourself, out of paper.
 
 ## The laboratory
 
 ### Strips for a letter
 
 Here are eight small letters, one after the other. Read each of them to the end. Which strip tells its story? Only when the strip fits do you choose the sign.
+
+There are four kinds of strip, A to D:
+
+- **A.** You know two parts. The whole is missing.
+- **B.** You know the whole and one part. The other part is missing.
+- **C.** All parts are equal, and you know one of them. The whole is missing.
+- **D.** All parts are equal, and you know the whole. One part is missing.
+
+Each letter needs one of these four, with its own numbers on it. One strip is enough, even when somebody has "more". If Nora has more eggs than Pim, then her strip is the whole, and his eggs are a part of it.
 
 Look out for the words "more" and "3 times as many". They are true, but they do not tell you the sign.
 
@@ -23,7 +32,7 @@ Look out for the words "more" and "3 times as many". They are true, but they do 
 **On the table.** You need strips of paper, a pencil and four small cards with the signs +, −, × and ÷. Somebody reads a letter to you. You lay its strip, write on it the numbers that you know, and put a question mark at the place that you do not know. Then you choose a card.
 :::
 
-These are the letters. **Find the strip and the sign for each of them, and the answer too.**
+These are the letters. Take three or four of them today, and keep the others for another day. **Find the strip and the sign for each of them, and the answer too.**
 
 | | The letter | The strip | The sign |
 |---|---|---|---|
@@ -32,7 +41,7 @@ These are the letters. **Find the strip and the sign for each of them, and the a
 | 3 | There are 4 boxes with 6 eggs in each. How many eggs are there? | ? | ? |
 | 4 | 18 eggs go into 3 nests, the same number into each. How many are in one nest? | ? | ? |
 | 5 | Pim eats 5 nuts. Nora eats 3 times as many. How many does Nora eat? | ? | ? |
-| 6 | There were 16 eggs in the basket. Now there are 9. How many has Rufus carried away? | ? | ? |
+| 6 | At first there were 16 eggs in the basket. Now there are 9. How many has Rufus carried away? | ? | ? |
 | 7 | Quin sells 9 eggs. After that she has 6 left. How many did she have at first? | ? | ? |
 | 8 | Today 12 people came to see the goose. That is 3 times as many as yesterday. How many came yesterday? | ? | ? |
 
@@ -46,7 +55,7 @@ This is a game for two people, a buyer and a seller. You need two dice, paper, a
 2. The buyer draws a strip for the order: an equal part of 4 for each nest, and one part for the basket. How long is the whole strip? The buyer puts just as many shells on the table.
 3. The seller goes back, to see if it is right. First take away the basket. Then share the rest among the nests. Does each nest get 4 shells? If not, look for the mistake together.
 4. Take the coins back, and change places. Now the other one throws.
-5. Whose order was nearer to 20 shells? That player takes a bean. If you were both just as near, you both take one.
+5. Whose order was nearer to 20 shells? That player takes a bean. If both orders are equally far from 20, you both take one.
 
 After five rounds the shop closes, and the one with more beans wins.
 
@@ -122,8 +131,8 @@ Puzzles 1 and 2 are the easiest. Puzzle 8 is the hardest.
 ::: {.verse}
 **How to Answer a Letter**
 
-| Read to the end. What do they ask?
-| To find that out is your first task.
+| Read every line before you start.
+| Then draw a strip, and mark each part.
 | Is it the whole that is not there,
 | or just one part, or one fair share?
 | The sign comes last. When you are done,

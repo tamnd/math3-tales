@@ -7,13 +7,22 @@ by: "Lá thư cuối cùng trên quầy"
 
 Chợ tan rồi. Hộp trứng đã xếp thành chồng, mấy cô gà mái đang ngủ, hoặc bảo là mình đang ngủ, và trên quầy vẫn còn một lá thư.
 
-Ngoài phong bì ghi: *Gửi người đang đọc dòng này.* Vậy là thư gửi cho em. Trong thư có mấy dải giấy, hai sợi dây, chín đồng xu bằng giấy và tám câu đố.
+Ngoài phong bì ghi: *Gửi người đang đọc dòng này.* Vậy là thư gửi cho em. Trong thư có tám lá thư nhỏ, một tiệm bán ổ trứng, một gói hàng và tám câu đố. Còn dải giấy, đồng xu và nhãn thì em tự làm bằng giấy.
 
 ## Phòng thí nghiệm
 
 ### Dải giấy cho lá thư
 
 Đây là tám lá thư ngắn, lá này xong đến lá kia. Lá nào em cũng đọc cho hết nhé. Dải giấy nào kể đúng chuyện trong thư? Dải giấy khớp rồi thì em mới chọn dấu.
+
+Có bốn kiểu dải giấy, từ A đến D:
+
+- **A.** Biết hai phần. Chưa biết cả dải.
+- **B.** Biết cả dải và một phần. Chưa biết phần kia.
+- **C.** Các phần bằng nhau, biết một phần. Chưa biết cả dải.
+- **D.** Các phần bằng nhau, biết cả dải. Chưa biết một phần.
+
+Mỗi lá thư cần một trong bốn kiểu ấy, với các số của riêng nó. Chỉ một dải là đủ, kể cả khi có người "nhiều hơn". Nếu cô Nora có nhiều trứng hơn ông Pim thì dải của cô là cả dải, còn số trứng của ông là một phần trong đó.
 
 Em để ý mấy chữ "nhiều hơn" và "gấp 3 lần". Chúng không nói sai đâu, nhưng chúng không mách em phải dùng dấu gì.
 
@@ -23,17 +32,17 @@ Em để ý mấy chữ "nhiều hơn" và "gấp 3 lần". Chúng không nói s
 **Chơi trên bàn.** Em cần mấy dải giấy, bút chì và bốn tấm thẻ nhỏ ghi dấu +, −, × và :. Một người đọc thư cho em nghe. Em đặt dải giấy ra, viết lên đó những số đã biết, và ghi dấu hỏi vào chỗ chưa biết. Rồi em chọn một tấm thẻ.
 :::
 
-Tám lá thư đây. **Em tìm dải giấy và dấu cho từng lá, rồi tìm luôn kết quả.**
+Tám lá thư đây. Hôm nay em chọn ba, bốn lá thôi, mấy lá kia để dành hôm khác. **Em tìm dải giấy và dấu cho từng lá, rồi tìm luôn kết quả.**
 
 | | Lá thư | Dải giấy | Dấu |
 |---|---|---|---|
-| 1 | Ông Pim có 8 quả trứng. Cô Nora có nhiều hơn ông Pim 5 quả. Hỏi cô Nora có mấy quả? | ? | ? |
+| 1 | Ông Pim có 8 quả trứng. Cô Nora có nhiều hơn ông Pim 5 quả. Hỏi cô Nora có bao nhiêu quả? | ? | ? |
 | 2 | Cô Nora có 11 cái đinh, nhiều hơn ông Pim 4 cái. Hỏi ông Pim có mấy cái? | ? | ? |
 | 3 | Có 4 hộp trứng, mỗi hộp 6 quả. Hỏi có tất cả bao nhiêu quả? | ? | ? |
 | 4 | Xếp đều 18 quả trứng vào 3 ổ. Hỏi mỗi ổ có mấy quả? | ? | ? |
-| 5 | Ông Pim ăn 5 hạt dẻ. Cô Nora ăn gấp 3 lần ông Pim. Hỏi cô Nora ăn mấy hạt? | ? | ? |
-| 6 | Trong giỏ có 16 quả trứng. Bây giờ còn 9 quả. Hỏi chú Rufus đã mang đi mấy quả? | ? | ? |
-| 7 | Bác Quin bán 9 quả trứng. Bán xong, bác còn 6 quả. Hỏi lúc đầu bác có mấy quả? | ? | ? |
+| 5 | Ông Pim ăn 5 hạt dẻ. Cô Nora ăn gấp 3 lần ông Pim. Hỏi cô Nora ăn bao nhiêu hạt? | ? | ? |
+| 6 | Lúc đầu trong giỏ có 16 quả trứng. Bây giờ còn 9 quả. Hỏi chú Rufus đã mang đi mấy quả? | ? | ? |
+| 7 | Bác Quin bán 9 quả trứng. Bán xong, bác còn 6 quả. Hỏi lúc đầu bác có bao nhiêu quả? | ? | ? |
 | 8 | Hôm nay có 12 người đến thăm cô ngỗng, gấp 3 lần hôm qua. Hỏi hôm qua có mấy người? | ? | ? |
 
 Lời giải ở cuối phần câu đố.
@@ -42,17 +51,17 @@ Lời giải ở cuối phần câu đố.
 
 Trò này chơi hai người, một người mua, một người bán. Em cần hai con xúc xắc, giấy, bút chì và ít hạt đậu. Cắt chín đồng xu bằng giấy: một đồng 10 vỏ sò, hai đồng 5, bốn đồng 2 và hai đồng 1. Mỗi ổ giá 4 vỏ sò. Còn cái giỏ giá bao nhiêu thì chưa ai biết.
 
-1. Người mua tung cả hai con xúc xắc. Một số là số ổ muốn mua, số kia là giá của cái giỏ. Số nào làm việc nào thì người mua được chọn.
+1. Người mua tung cả hai con xúc xắc. Một số là số ổ muốn mua, số kia là giá của cái giỏ. Người mua được chọn số nào là số ổ, số nào là giá.
 2. Người mua vẽ dải giấy cho món hàng: mỗi ổ là một phần bằng 4, thêm một phần nữa cho cái giỏ. Cả dải dài bao nhiêu? Người mua đặt lên bàn đúng ngần ấy vỏ sò.
 3. Người bán đi ngược lại xem có đúng không. Trước hết bớt tiền cái giỏ ra. Rồi chia đều số còn lại cho các ổ. Mỗi ổ có được 4 vỏ sò không? Nếu không thì hai người cùng tìm chỗ nhầm.
 4. Cất tiền lại, rồi đổi vai. Giờ đến lượt người kia tung.
-5. Món hàng của ai gần 20 vỏ sò hơn? Người ấy được một hạt đậu. Nếu hai người gần như nhau thì mỗi người được một hạt.
+5. Món hàng của ai gần 20 vỏ sò hơn? Người ấy được một hạt đậu. Nếu hai món hàng cách 20 bằng nhau thì mỗi người được một hạt.
 
 Sau năm vòng thì tiệm đóng cửa, ai nhiều đậu hơn thì thắng.
 
 ![Tung một lần mà có hai dải giấy. Món hàng nào gần 20 vỏ sò hơn? Em trả bằng những đồng xu nào?](figs/02-vi.svg)
 
-### Gói hàng buộc hai sợi dây
+### Gói hàng buộc hai lần dây
 
 Em bỏ vài hạt đậu vào một cái hộp nhỏ, ít nhất một hạt, nhiều nhất mười hạt. Không cho ai nhìn. Rồi em đặt một câu đố về chúng, giống như cái nhãn trong hình. Em dùng số khác cũng được.
 
@@ -70,12 +79,12 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 
 ![Một dải dài hơn dải vàng 3, một dải dài gấp 3 lần dải vàng, một dải ngắn hơn dải vàng 3. Dải nào là dải nào? Mỗi dải dài bao nhiêu?](figs/04-vi.svg)
 
-3. Một lá thư: *Em 9 tuổi và nuôi 2 con mèo. Em mua 4 hộp trứng, mỗi hộp 6 quả. Trên đường về vỡ mất 5 quả. Hỏi em còn mấy quả lành?*
+3. Một lá thư: *Em 9 tuổi và nuôi 2 con mèo. Em mua 4 hộp trứng, mỗi hộp 6 quả. Trên đường về vỡ mất 5 quả. Hỏi em còn bao nhiêu quả lành?*
 
 4. Có ba câu chuyện mà chỉ có một dải giấy.
-   - **a.** Ba ổ, mỗi ổ 4 quả trứng, và 5 quả nằm bên cạnh.
-   - **b.** Ba ổ, mỗi ổ 5 quả trứng, và 4 quả nằm bên cạnh.
-   - **c.** Năm ổ, mỗi ổ 3 quả trứng, và 4 quả nằm bên cạnh.
+   - **a.** Ba ổ, mỗi ổ 4 quả trứng, bên cạnh còn 5 quả nữa.
+   - **b.** Ba ổ, mỗi ổ 5 quả trứng, bên cạnh còn 4 quả nữa.
+   - **c.** Năm ổ, mỗi ổ 3 quả trứng, bên cạnh còn 4 quả nữa.
 
 ![Dải giấy này là của câu chuyện nào? Ở hai câu chuyện kia có bao nhiêu quả trứng?](figs/05-vi.svg)
 
@@ -89,7 +98,7 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 
 ![Em nhìn lá thư và trang giấy của Oliver. Cậu thử lại mà vẫn không thấy điều gì?](figs/07-vi.svg)
 
-8. Cô Nora và ông Pim có tất cả 20 quả trứng. Số trứng của cô Nora gấp 3 lần số trứng của ông Pim. Hỏi mỗi người có mấy quả?
+8. Cô Nora và ông Pim có tất cả 20 quả trứng. Số trứng của cô Nora gấp 3 lần số trứng của ông Pim. Hỏi mỗi người có bao nhiêu quả?
 
 ::: {.answers}
 **Dải giấy cho lá thư.** Trong hình là dải A. 1. Dải A, 8 + 5 = 13. 2. Dải B, 11 − 4 = 7. 3. Dải C, 6 × 4 = 24. 4. Dải D, 18 : 3 = 6. 5. Dải C, 5 × 3 = 15. 6. Dải B, 16 − 9 = 7. 7. Dải A, 9 + 6 = 15. 8. Dải D, 12 : 3 = 4. Thư 2 có chữ "nhiều hơn" mà em lại trừ. Thư 8 có chữ "gấp 3 lần" mà em lại chia.
@@ -103,7 +112,7 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 
 ## Dành cho người lớn
 
-**Một buổi chơi.** Chỉ chọn một thứ thôi: ba, bốn lá thư, hoặc tiệm bán ổ trứng, hoặc hai câu đố. Tiệm bán ổ trứng cần hai con xúc xắc, ít hạt đậu và chín đồng xu giấy. Giá nào trong trò chơi cũng trả được vừa đúng bằng chín đồng ấy. Người lớn và bé cùng cắt xu, nhớ cắt đồng 10 nhỏ hơn các đồng khác, như ở chợ trứng. Với gói hàng, hãy dùng dây chỉ vừa đủ vòng quanh hộp, và để dây với đậu xa tầm tay các em còn nhỏ.
+**Một buổi chơi.** Chỉ chọn một thứ thôi: ba, bốn lá thư, hoặc tiệm bán ổ trứng, hoặc hai câu đố. Tiệm bán ổ trứng cần hai con xúc xắc, ít hạt đậu và chín đồng xu giấy. Giá nào trong trò chơi cũng trả được vừa đúng bằng chín đồng ấy. Người lớn và bé cùng cắt xu, nhớ cắt đồng 10 nhỏ hơn các đồng khác, như ở chợ trứng. Với gói hàng, hãy dùng dây dài vừa đủ quấn quanh hộp, và để dây với đậu xa tầm tay các em còn nhỏ.
 
 **Khi bé nhầm.** Bé có thể vừa thấy hai số với một chữ là chọn dấu ngay. Hãy lấy tay che mấy cái dấu đi rồi hỏi: "Mình đã biết cái gì, cả dải hay một phần thôi?" Khi chơi tiệm bán ổ trứng, lúc đi ngược lại, bé có thể để đến cuối mới bớt tiền cái giỏ. Khi ấy hãy đặt dải giấy lên bàn và tự tay gỡ từng phần ra.
 
@@ -122,12 +131,12 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 ::: {.verse}
 **Cách trả lời một lá thư**
 
-| Thư dài đọc kỹ đến nơi,
-| Xem người ta hỏi đôi lời những chi?
-| Vẽ ngay dải giấy ra đi,
-| Chỗ nào còn thiếu thì ghi rõ ràng.
-| Bây giờ chọn dấu, nhẹ nhàng,
-| Xong rồi đi ngược từng hàng thử xem.
+| Thư nào cũng đọc cho xong,
+| Người ta hỏi số nào trong thư này?
+| Rồi em vẽ dải giấy ngay,
+| Xem còn thiếu cả dải hay một phần.
+| Bấy giờ mới chọn dấu cần,
+| Tính xong, đi ngược một lần thử xem.
 :::
 
 ## Cánh cửa tiếp theo

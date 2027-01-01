@@ -5,13 +5,15 @@ quote: "I was here first."
 by: "A red string"
 ---
 
-On the counter of the egg market there is a parcel for Alice and Oliver, and they may not open it. That is what it says on the label. The writing belongs to Mina, the mistress of the market, and she does not write much.
+On the counter of the egg market there is a parcel for Alice and Oliver. They may not open it yet, because the label has a riddle on it. The writing belongs to Mina, the mistress of the market, and she does not write much.
 
 ![Read the label aloud. Which string was tied on first, and which one after that?](figs/01-en.svg)
 
-It is the last Friday before the school holidays, and the parcel is the market's way to say goodbye. But first comes the riddle. Rufus, the porter with the red cap, stands beside it and takes care that nobody cuts a string too early.
+It is the last Friday before the school holidays, and the parcel is the market's way to say goodbye. Rufus, the porter with the red cap, takes care that nobody cuts a string too early. He reads the label aloud:
 
-Oliver begins where the label begins. *Double it* comes first there, and so he goes back with that one first: half of twenty is ten. After it comes the six, and ten minus six is four. Four eggs!
+*Think of the number of eggs. Double the number. Then add 6. That is 20. Find the number, then open.*
+
+Oliver has to go back from the twenty. He begins where the label begins. *Double the number* comes first there, and so he undoes that first: half of twenty is ten. After it comes the six, and ten minus six is four. Four eggs!
 
 The doubling was the red string. He takes its bow and pulls.
 
@@ -25,9 +27,9 @@ So Alice unties the blue string and lays it on the counter. Blue was the six. Tw
 
 ![Only the red string is left, and the number is 14. How many eggs are in the parcel?](figs/03-en.svg)
 
-Red was the doubling. What has been doubled lies there two times, and only one of the two is in the parcel. Half of fourteen is seven.
+Red was the doubling. Two equal parts make fourteen, and the eggs in the parcel are one part. Half of fourteen is seven.
 
-Seven? A moment ago it was four, and Oliver did not add or divide badly. He would like to know where the three eggs have gone. So he lays down the whole riddle as a strip of paper: two equal parts, and the six between them.
+Seven? A moment ago it was four, and Oliver did not halve or take away badly. He would like to know where the three eggs have gone. So he lays down the whole riddle as a strip of paper: two equal parts, and the six between them.
 
 ![The strip is 20 long, and Oliver has cut it at the scissors. How much of the six is in his half?](figs/04-en.svg)
 
@@ -52,7 +54,7 @@ In the straw there are seven eggs, and somebody has painted them with great care
 
 ![Who is who? One of the seven does not come to the market to work.](figs/06-en.svg)
 
-There is Mina with her white hair and a gold earring. There are Rufus, and Nora the carpenter, and old Pim with straw in his hair, and Quin who drives the donkey cart, and the goose of the market. The seventh egg is black. That is Euclid, the cat, and he looks a good deal more hard-working than he is.
+There is Mina with her grey hair and a gold earring. There are Rufus, and Nora the carpenter, and old Pim, who keeps the hens and has straw in his white hair. There are Quin, who drives the donkey cart, and the goose of the market. The seventh egg is black. That is Euclid, the cat, and he looks a good deal more hard-working than he is.
 
 Mina rings her bell. The market is over, and under the straw there is one more label. COME AGAIN, it says.
 

@@ -5,13 +5,15 @@ quote: "Tôi đến trước cơ mà."
 by: "Một sợi dây đỏ"
 ---
 
-Trên quầy chợ trứng có một gói hàng dành cho Alice và Oliver, mà hai bạn lại chưa được mở. Trên nhãn ghi rõ như thế. Đó là nét chữ của bà Mina, bà chủ chợ, người chẳng bao giờ viết dài.
+Trên quầy chợ trứng có một gói hàng dành cho Alice và Oliver. Hai bạn chưa được mở đâu, vì trên nhãn có một câu đố. Đó là nét chữ của bà Mina, bà chủ chợ, người chẳng bao giờ viết dài.
 
 ![Em đọc to cái nhãn lên. Dây nào buộc trước, dây nào buộc sau?](figs/01-vi.svg)
 
-Hôm nay là thứ Sáu cuối cùng trước kỳ nghỉ của trường, và gói hàng là lời chào tạm biệt của cả chợ. Nhưng phải giải câu đố đã. Chú Rufus, người khuân vác đội mũ đỏ, đứng ngay bên cạnh, canh không cho ai cắt dây sớm.
+Hôm nay là thứ Sáu cuối cùng trước kỳ nghỉ của trường, và gói hàng là lời chào tạm biệt của cả chợ. Chú Rufus, người khuân vác đội mũ đỏ, đứng canh không cho ai cắt dây sớm. Chú đọc to cái nhãn:
 
-Oliver bắt đầu từ chỗ cái nhãn bắt đầu. Trên nhãn, *gấp đôi* đứng trước, nên cậu gỡ việc ấy trước: một nửa của hai mươi là mười. Sau đó đến số sáu, mười trừ sáu bằng bốn. Có bốn quả trứng!
+*Lấy số trứng trong gói. Gấp đôi số ấy lên. Rồi thêm 6. Được 20. Tìm ra rồi hãy mở.*
+
+Oliver phải đi ngược từ số hai mươi. Nhãn viết gì trước thì cậu gỡ việc ấy trước. *Gấp đôi* đứng trước, nên cậu chia đôi: một nửa của hai mươi là mười. Sau đó đến số sáu, mười trừ sáu bằng bốn. Có bốn quả trứng!
 
 Gấp đôi là sợi dây đỏ. Cậu nắm lấy cái nơ đỏ và kéo.
 
@@ -25,17 +27,17 @@ Alice bèn cởi sợi dây xanh dương ra, đặt lên quầy. Dây xanh dươ
 
 ![Chỉ còn lại sợi dây đỏ, và con số bây giờ là 14. Trong gói có mấy quả trứng?](figs/03-vi.svg)
 
-Dây đỏ là gấp đôi. Đã gấp đôi thì có hai phần giống hệt nhau, mà trong gói chỉ có một phần thôi. Một nửa của mười bốn là bảy.
+Dây đỏ là gấp đôi. Hai phần bằng nhau gộp lại được mười bốn, và số trứng trong gói là một phần. Một nửa của mười bốn là bảy.
 
-Bảy à? Vừa nãy còn là bốn cơ mà, mà Oliver có cộng trừ nhân chia sai chỗ nào đâu. Cậu muốn biết ba quả trứng kia biến đi đâu. Thế là cậu xếp cả câu đố ra quầy thành một dải giấy: hai phần bằng nhau, khúc sáu nằm ở giữa.
+Bảy à? Vừa nãy còn là bốn cơ mà! Oliver chia đôi đúng, trừ cũng đúng. Cậu muốn biết ba quả trứng kia biến đi đâu. Thế là cậu xếp cả câu đố ra quầy thành một dải giấy: hai phần bằng nhau, ở giữa là một khúc sáu ô màu xanh.
 
-![Cả dải dài 20, và Oliver đã cắt ở chỗ cái kéo. Nửa dải của cậu có mấy đơn vị của khúc sáu?](figs/04-vi.svg)
+![Cả dải dài 20, và Oliver đã cắt ở chỗ cái kéo. Nửa dải của cậu có mấy ô xanh?](figs/04-vi.svg)
 
-Chúng đây rồi. Cậu cắt đôi cả dải, thành ra cắt đôi luôn cả khúc sáu. Nửa dải của cậu chỉ có ba đơn vị của khúc ấy thôi. Thế mà cậu lại bớt đi sáu, nên ba đơn vị kia là bớt vào trứng. Nếu bỏ khúc sáu ra trước thì chẳng ai phải cắt nó, và còn lại đúng hai phần bằng nhau.
+Chúng đây rồi. Cậu cắt đôi cả dải, thành ra cắt đôi luôn cả khúc sáu. Nửa dải của cậu chỉ có ba ô xanh thôi. Thế mà cậu lại bớt đi sáu, nên ba ô kia cậu bớt nhầm vào trứng. Nếu bỏ khúc sáu ra trước thì chẳng ai phải cắt nó, và còn lại đúng hai phần bằng nhau.
 
 Chú Rufus nghe từ đầu đến cuối, tay vẫn giữ chặt sợi dây đỏ. Chú chưa buông ra đâu. Chú bảo chú vừa nghe thấy hai con số, mà chú chỉ muốn khuân một số về nhà thôi. Hai bạn làm ơn buộc lại gói hàng trong đầu giúp chú, một lần với số bảy, một lần với số bốn, được không?
 
-![Bây giờ làm xuôi, đúng như nhãn ghi. Số nào đi đến được 20?](figs/05-vi.svg)
+![Bây giờ làm xuôi, đúng như nhãn ghi. Số nào ra đúng 20?](figs/05-vi.svg)
 
 Bảy gấp đôi là mười bốn, thêm sáu là hai mươi. Bốn gấp đôi là tám, thêm sáu là mười bốn. Trên nhãn ghi hai mươi. Chú Rufus buông tay ra.
 
@@ -45,14 +47,14 @@ Bảy gấp đôi là mười bốn, thêm sáu là hai mươi. Bốn gấp đô
 | Sáng ra đi tất, xỏ giày,
 | Tối, giày cởi trước, tất ngay theo sau.
 | Dây xanh buộc cuối, nằm đâu?
-| Nằm trên dây đỏ, tháo mau trước nào!
+| Nằm trên dây đỏ, gỡ đầu tiên thôi!
 :::
 
 Trong lớp rơm có bảy quả trứng, quả nào cũng được ai đó vẽ thật tỉ mỉ.
 
-![Quả nào là ai? Trong bảy quả, có một quả vẽ kẻ đến chợ mà chẳng làm việc gì.](figs/06-vi.svg)
+![Quả nào là ai? Ai trong số này đến chợ mà chẳng làm việc gì?](figs/06-vi.svg)
 
-Này là bà Mina tóc bạc, đeo khuyên tai vàng. Rồi chú Rufus, cô thợ mộc Nora, ông Pim có cọng rơm vướng trên tóc, bác Quin đánh xe lừa, và cô ngỗng của chợ. Quả thứ bảy màu đen. Đó là mèo Euclid, trông chăm chỉ hơn mèo thật nhiều.
+Này là bà Mina tóc hoa râm, đeo khuyên tai vàng. Rồi chú Rufus, cô thợ mộc Nora, và ông Pim chăm gà, tóc bạc trắng còn vướng mấy cọng rơm. Cả bác Quin đánh xe lừa, và cô ngỗng của chợ nữa. Quả thứ bảy màu đen. Đó là mèo Euclid, trông chăm chỉ hơn mèo thật nhiều.
 
 Bà Mina rung chuông. Chợ tan, và dưới lớp rơm còn một cái nhãn nữa. Nhãn ghi: NHỚ QUAY LẠI NHÉ.
 
@@ -72,7 +74,7 @@ Xong thì đổi lượt: em nghĩ một số, người kia đi tìm.
 
 ## Bí mật toán học
 
-> Muốn đi ngược lại, em hãy gỡ bước sau cùng trước tiên. Rồi làm xuôi một lần nữa, xem có ra đúng con số trong câu chuyện không.
+> Muốn đi ngược lại thì bước nào làm sau cùng, em gỡ trước tiên. Rồi làm xuôi một lần nữa, xem có ra đúng con số trong câu chuyện không.
 
 Làm xuôi lại một lần như thế gọi là **thử lại**. Ở đây là 7 × 2 = 14, rồi 14 + 6 = 20.
 
@@ -83,7 +85,7 @@ Làm xuôi lại một lần như thế gọi là **thử lại**. Ở đây là
 3. Có người buộc một trăm sợi dây quanh một gói hàng, sợi sau vắt ngang lên mọi sợi trước. Phải tháo bao nhiêu sợi thì mới tháo được sợi đầu tiên?
 
 ::: {.answers}
-**Trả lời.** Dây đỏ buộc trước, dây xanh dương buộc sau. Trong gói có 7 quả trứng. Nửa dải của Oliver chỉ có 3 đơn vị của khúc sáu, vì nửa dải ấy là 7 + 3. Chỉ số 7 đi đến được 20, còn số 4 thì ra 14. Ở nhà: 24 − 6 = 18, một nửa của 18 là 9. Thử lại: 9 × 2 = 18, rồi 18 + 6 = 24. 1. Số 7, vì 10 − 3 = 7. 2. Không, chỉ có 4 quả. Ở gói này, gấp đôi là việc làm sau cùng nên phải gỡ trước: một nửa của 20 là 10, rồi 10 − 6 = 4. Thử lại: 4 + 6 = 10, rồi 10 × 2 = 20. Thế là Oliver đã giải đúng, có điều giải đúng cho gói hàng khác. 3. Phải tháo 99 sợi.
+**Trả lời.** Dây đỏ buộc trước, dây xanh dương buộc sau. Trong gói có 7 quả trứng. Nửa dải của Oliver chỉ có 3 ô xanh, vì nửa dải ấy là 7 + 3. Chỉ số 7 ra đúng 20, còn số 4 thì ra 14. Ở nhà: 24 − 6 = 18, một nửa của 18 là 9. Thử lại: 9 × 2 = 18, rồi 18 + 6 = 24. 1. Số 7, vì 10 − 3 = 7. 2. Không, chỉ có 4 quả. Ở gói này, gấp đôi là việc làm sau cùng nên phải gỡ trước: một nửa của 20 là 10, rồi 10 − 6 = 4. Thử lại: 4 + 6 = 10, rồi 10 × 2 = 20. Thế là Oliver đã giải đúng, có điều giải đúng cho gói hàng khác. 3. Phải tháo 99 sợi.
 :::
 
 ## Dành cho người lớn
@@ -96,6 +98,6 @@ Làm xuôi lại một lần như thế gọi là **thử lại**. Ở đây là
 
 ## Ghi chú lịch sử
 
-**Bắt đầu từ cuối.** Năm 628, nhà toán học Ấn Độ Brahmagupta viết một bộ sách gồm hai mươi lăm chương. Trong đó có một quy tắc chỉ cách mở gói hàng của chúng ta, chỉ thiếu mỗi gói hàng. Quy tắc ấy nói: bắt đầu từ cuối, đổi số nhân thành số chia, số chia thành số nhân, đổi cộng thành trừ, trừ thành cộng. Nghĩa là trước kia nhân thì bây giờ chia, trước kia thêm vào thì bây giờ bớt ra, và bắt đầu từ bước cuối cùng. Aryabhata, người sống trước ông, cũng đã chép lại một quy tắc như vậy. Trong tiếng Phạn, cách làm này có một cái tên nghĩa là "làm ngược lại".
+**Bắt đầu từ cuối.** Năm 628, nhà toán học Ấn Độ Brahmagupta viết một bộ sách gồm hai mươi lăm chương. Trong đó có một quy tắc dạy đúng cách mở gói hàng trong truyện này, có điều sách chẳng nhắc gì đến gói hàng. Quy tắc ấy nói: bắt đầu từ cuối, đổi số nhân thành số chia, số chia thành số nhân, đổi cộng thành trừ, trừ thành cộng. Nghĩa là trước kia nhân thì bây giờ chia, trước kia thêm vào thì bây giờ bớt ra, và bắt đầu từ bước cuối cùng. Aryabhata, người sống trước ông, cũng đã chép lại một quy tắc như vậy. Trong tiếng Phạn, cách làm này có một cái tên nghĩa là "làm ngược lại".
 
 *Nguồn: B. Datta và A. N. Singh, "History of Hindu Mathematics", phần về phép đảo ngược, trên trang Math Lair, mathlair.allfunandgames.ca; J J O'Connor và E F Robertson, "Brahmagupta", MacTutor, mathshistory.st-andrews.ac.uk, đều mở ngày 1 tháng 1 năm 2027.*

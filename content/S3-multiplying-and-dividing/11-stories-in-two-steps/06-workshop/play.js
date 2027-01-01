@@ -3,7 +3,7 @@ Tales.start('letter-strips', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', NOTE = '#f7dc8f', OTHER = '#9fc6e0', X = 60, W = 520, Y = 66, H = 60;
   // kind: A two parts make the whole, B one part is missing, C equal parts make the whole, D the whole is cut into equal parts
   const LETTERS = [
-    { kind: 'A', x: 8, y: 5, en: 'Pim has 8 eggs. Nora has 5 more than Pim. How many does Nora have?', vi: 'Ông Pim có 8 quả trứng. Cô Nora có nhiều hơn ông Pim 5 quả. Hỏi cô Nora có mấy quả?',
+    { kind: 'A', x: 8, y: 5, en: 'Pim has 8 eggs. Nora has 5 more than Pim. How many does Nora have?', vi: 'Ông Pim có 8 quả trứng. Cô Nora có nhiều hơn ông Pim 5 quả. Hỏi cô Nora có bao nhiêu quả?',
       hintEn: 'Nora has as many as Pim, and 5 behind them.', hintVi: 'Cô Nora có bằng ông Pim, rồi thêm 5 quả nữa.' },
     { kind: 'B', x: 11, y: 4, en: 'Nora has 11 nails. That is 4 more than Pim has. How many does Pim have?', vi: 'Cô Nora có 11 cái đinh, nhiều hơn ông Pim 4 cái. Hỏi ông Pim có mấy cái?',
       hintEn: 'Nora has more. So her 11 nails are the whole strip, and Pim’s nails are a part of it.', hintVi: 'Cô Nora có nhiều hơn. Vậy 11 cái đinh của cô là cả dải, còn đinh của ông Pim là một phần.' },
@@ -11,11 +11,11 @@ Tales.start('letter-strips', (box, lang) => {
       hintEn: 'There is the same number in each box.', hintVi: 'Hộp nào cũng có số trứng bằng nhau.' },
     { kind: 'D', x: 3, y: 18, en: '18 eggs go into 3 nests, the same number into each. How many are in one nest?', vi: 'Xếp đều 18 quả trứng vào 3 ổ. Hỏi mỗi ổ có mấy quả?',
       hintEn: 'The 18 eggs are all of them, and the nests share them.', hintVi: '18 quả là tất cả số trứng, đem chia đều cho các ổ.' },
-    { kind: 'C', x: 3, y: 5, en: 'Pim eats 5 nuts. Nora eats 3 times as many. How many does Nora eat?', vi: 'Ông Pim ăn 5 hạt dẻ. Cô Nora ăn gấp 3 lần ông Pim. Hỏi cô Nora ăn mấy hạt?',
+    { kind: 'C', x: 3, y: 5, en: 'Pim eats 5 nuts. Nora eats 3 times as many. How many does Nora eat?', vi: 'Ông Pim ăn 5 hạt dẻ. Cô Nora ăn gấp 3 lần ông Pim. Hỏi cô Nora ăn bao nhiêu hạt?',
       hintEn: 'Nora’s strip is the whole of Pim’s strip, laid 3 times.', hintVi: 'Dải của cô Nora là cả dải của ông Pim, xếp 3 lần.' },
-    { kind: 'B', x: 16, y: 9, en: 'There were 16 eggs in the basket. Now there are 9. How many has Rufus carried away?', vi: 'Trong giỏ có 16 quả trứng. Bây giờ còn 9 quả. Hỏi chú Rufus đã mang đi mấy quả?',
+    { kind: 'B', x: 16, y: 9, en: 'At first there were 16 eggs in the basket. Now there are 9. How many has Rufus carried away?', vi: 'Lúc đầu trong giỏ có 16 quả trứng. Bây giờ còn 9 quả. Hỏi chú Rufus đã mang đi mấy quả?',
       hintEn: 'The 16 eggs were all of them, and the 9 are a part of them.', hintVi: '16 quả là tất cả số trứng, còn 9 quả là một phần.' },
-    { kind: 'A', x: 9, y: 6, en: 'Quin sells 9 eggs. After that she has 6 left. How many did she have at first?', vi: 'Bác Quin bán 9 quả trứng. Bán xong, bác còn 6 quả. Hỏi lúc đầu bác có mấy quả?',
+    { kind: 'A', x: 9, y: 6, en: 'Quin sells 9 eggs. After that she has 6 left. How many did she have at first?', vi: 'Bác Quin bán 9 quả trứng. Bán xong, bác còn 6 quả. Hỏi lúc đầu bác có bao nhiêu quả?',
       hintEn: 'At first she had the eggs that she sold, and the 6 as well.', hintVi: 'Lúc đầu bác có cả số trứng đã bán lẫn 6 quả còn lại.' },
     { kind: 'D', x: 3, y: 12, en: 'Today 12 people came to see the goose. That is 3 times as many as yesterday. How many came yesterday?', vi: 'Hôm nay có 12 người đến thăm cô ngỗng, gấp 3 lần hôm qua. Hỏi hôm qua có mấy người?',
       hintEn: 'Today is the longer strip. It is yesterday’s strip, laid 3 times.', hintVi: 'Hôm nay là dải dài hơn. Dải ấy là dải của hôm qua xếp 3 lần.' },

@@ -14,25 +14,25 @@ TWO = EGGS * 2
 WHOLE = TWO + MORE
 NOTE, OTHER = '#f7dc8f', '#9fc6e0'
 TEXT = {
-    'en': dict(t1='A parcel with a red string and a blue string over it, and Rufus beside it. The label says: Think of the eggs in here. Double the number (red string). Add 6 (blue string). That is 20. Find the number, then open.',
+    'en': dict(t1='A parcel with a red string and a blue string over it, and Rufus beside it. The label says: Think of the number of eggs. Double the number (red string). Add 6 (blue string). That is 20. Find the number, then open.',
                t2='Oliver pulls at the red string of the parcel. The blue string lies over the red one.',
                t3='The parcel has only the red string now. The blue string lies beside it with a label plus 6. A card says 14.',
                t4='A strip of 20: a part of 7, a part of 6 and another part of 7. Scissors cut it in its middle, and the middle lies in the part of 6.',
                t5='Two rows. The first begins with 7 and the second with 4. In each row a red string with the word double leads to a question mark, and a blue string with plus 6 leads to a second question mark.',
                t6='An open box with straw and seven painted eggs: Mina, Rufus, Nora, Pim, Quin, the goose with her blue ribbon, and a black cat.',
-               t7='Rufus comes in at the door. Alice, Oliver and Mina look at him. On the counter stands the open parcel with the label COME AGAIN.',
+               t7='Rufus comes in at the door. Alice, Oliver and Mina look at him. On the counter stands the open parcel, and from under its straw hangs the label COME AGAIN.',
                t8='Above: a bare foot, a foot with a sock, and a foot with a sock and a shoe. Below: three cards, two empty ones and 24. A red string with the word double leads to the second card, and a blue string with plus 6 leads to the third.',
-               note=('Think of the eggs in here.', 'Double the number.', 'Then add 6.', 'That is 20.', 'Find the number, then open.'),
+               note=('Think of the number of eggs.', 'Double the number.', 'Then add 6.', 'That is 20.', 'Find the number, then open.'),
                double='double', again='COME AGAIN'),
-    'vi': dict(t1='Gói hàng buộc dây đỏ, bên trên là dây xanh dương, chú Rufus đứng cạnh. Nhãn ghi: Nghĩ đến số trứng ở đây. Gấp đôi lên (dây đỏ). Rồi thêm 6 (dây xanh dương). Được 20. Tìm ra rồi hãy mở.',
+    'vi': dict(t1='Gói hàng buộc dây đỏ, bên trên là dây xanh dương, chú Rufus đứng cạnh. Nhãn ghi: Lấy số trứng trong gói. Gấp đôi số ấy lên (dây đỏ). Rồi thêm 6 (dây xanh dương). Được 20. Tìm ra rồi hãy mở.',
                t2='Oliver kéo sợi dây đỏ của gói hàng. Dây xanh dương nằm đè lên dây đỏ.',
                t3='Gói hàng chỉ còn dây đỏ. Dây xanh dương nằm bên cạnh, kèm nhãn cộng 6. Một tấm thẻ ghi 14.',
                t4='Một dải giấy dài 20: một phần 7, một khúc 6 rồi một phần 7 nữa. Cái kéo cắt ở chính giữa dải, chỗ ấy nằm trong khúc 6.',
                t5='Hai hàng. Hàng thứ nhất bắt đầu bằng số 7, hàng thứ hai bằng số 4. Ở mỗi hàng, dây đỏ ghi gấp đôi dẫn đến một dấu hỏi, rồi dây xanh dương ghi cộng 6 dẫn đến dấu hỏi thứ hai.',
                t6='Một cái hộp mở nắp, lót rơm, có bảy quả trứng được vẽ: bà Mina, chú Rufus, cô Nora, ông Pim, bác Quin, cô ngỗng đeo nơ xanh dương và một con mèo đen.',
-               t7='Chú Rufus bước vào cửa. Alice, Oliver và bà Mina nhìn chú. Trên quầy là gói hàng đã mở, kèm cái nhãn NHỚ QUAY LẠI NHÉ.',
+               t7='Chú Rufus bước vào cửa. Alice, Oliver và bà Mina nhìn chú. Trên quầy là gói hàng đã mở, dưới lớp rơm thò ra cái nhãn NHỚ QUAY LẠI NHÉ.',
                t8='Bên trên: bàn chân trần, bàn chân đi tất, rồi bàn chân đi tất và đi giày. Bên dưới: ba tấm thẻ, hai tấm để trống và một tấm ghi 24. Dây đỏ ghi gấp đôi dẫn đến tấm thứ hai, dây xanh dương ghi cộng 6 dẫn đến tấm thứ ba.',
-               note=('Nghĩ đến số trứng ở đây.', 'Gấp đôi số ấy lên.', 'Rồi thêm 6.', 'Được 20.', 'Tìm ra rồi hãy mở.'),
+               note=('Lấy số trứng trong gói.', 'Gấp đôi số ấy lên.', 'Rồi thêm 6.', 'Được 20.', 'Tìm ra rồi hãy mở.'),
                double='gấp đôi', again='NHỚ QUAY LẠI NHÉ'),
 }
 
@@ -130,9 +130,9 @@ def draw(lang, t, num):
     s.add(calm(rufus(66, 392, 1.5, 1, -40)))
     table(s, 405, 372, 560, 96)
     s.add(parcel(238, 204, .96))
-    sheet(s, 366, 78, 318, 198, t['note'], size=23, gap=35)
+    sheet(s, 366, 78, 318, 198, t['note'], size=22, gap=35)
     for i, colour in ((1, RED), (2, BLUE)):
-        s.add(bow(650, 78 + 14 + 23 + i * 35 - 4, colour, .6))
+        s.add(bow(650, 78 + 14 + 22 + i * 35 - 4, colour, .6))
     s.save('01', lang, t['t1'])
 
     s = Sheet(700, 400)
@@ -182,6 +182,9 @@ def draw(lang, t, num):
 
     s = Sheet(700, 410)
     hall(s, 290)
+    s.rect(496, 54, 204, 238, '#d8b27a', '#70451d', 3)
+    for x in range(530, 700, 34):
+        s.line(x, 56, x, 290, '#b98a52', 2)
     s.rect(560, 78, 124, 214, '#e9f3f3', '#70451d', 9)
     s.path('M560 78 L520 96 V318 L560 292 Z', fill='#b9814a', stroke='#70451d', width=3)
     s.add(f'<circle cx="532" cy="210" r="5" fill="{GOLD}" stroke="{INK}" stroke-width="1.5"/>')
@@ -189,9 +192,11 @@ def draw(lang, t, num):
         s.add(kit.person(who, x, y, k, 1, 40 if who == 'alice' else -62))
     table(s, 262, 360, 330, 96)
     for i, who in enumerate(('mina', 'rufus', 'pim', 'cat')):
-        s.add(painted(196 + 44 * i, 236, who, 1.5))
-    s.rect(160, 234, 200, 30, '#b98a52', DARK, 2.6, r=3)
-    label(s, 288, 318, t['again'], size=22)
+        s.add(painted(196 + 44 * i, 206, who, 1.5))
+    s.rect(138, 212, 248, 52, '#b98a52', DARK, 2.6, r=3)
+    s.rect(146, 216, 232, 36, '#fffdf4', INK, 2.2, r=4)
+    s.text(262, 243, t['again'], size=22, bold=True)
+    s.path(''.join(f'M{x} {208 + x * 7 % 9} l{22 - x % 3 * 5} {x * 5 % 13 - 4} ' for x in range(142, 366, 7)), stroke='#c99a2c', width=2.6, opacity=0)
     s.add(guest('mina', 62, 390, 1.55, 1, 10))
     s.add(rufus(606, 384, 1.5, -1, 42))
     s.save('07', lang, t['t7'])

@@ -13,26 +13,26 @@ PIM, MORE = 8, 5
 DICE = (5, 2)
 PURSE = (10, 5, 5, 2, 2, 2, 2, 1, 1)
 TEXT = {
-    'en': dict(t1='A letter: Pim has 8 eggs. Nora has 5 more than Pim. How many does Nora have? Below it four strips. A: parts of 8 and 5, and the whole is a question mark. B: the whole is 8, one part is 5 and the other a question mark. C: five equal parts of 8, and the whole is a question mark. D: the whole is 8, in five equal parts, with a question mark in the first.',
+    'en': dict(t1='A letter: Pim has 8 eggs. Nora has 5 more than Pim. How many does Nora have? Below it four strips, all drawn to the same scale. A: parts of 8 and 5, and the whole is a question mark. B: the whole is 8, one part is 5 and the other a question mark. C: five equal parts of 8, and the whole is a question mark. D: the whole is 8, in five equal parts, with a question mark in the first.',
                t2='Two dice with 5 and 2. Strip A has five parts of 4 and a part of 2. Strip B has two parts of 4 and a part of 5. Below them nine coins: one 10, two 5, four 2 and two 1.',
-               t3='A parcel with a red and a blue string, and its label: Think of the beans. Double the number (red). Add 3 (blue). That is 13.',
+               t3='A parcel with a red and a blue string, and its label: Think of the number of beans. Double the number (red). Add 3 (blue). That is 13.',
                t4='A yellow strip with the number 4. Below it three blue strips: A is long, B is a little longer than the yellow one, and C is very short.',
                t5='A strip with three equal parts of 5 and a part of 4. The whole is a question mark.',
-               t6='A parcel with three strings, red, blue and yellow, and its label: Think of the eggs. Take it 3 times (red). Take away 4 (blue). Double it (yellow). That is 22.',
+               t6='A parcel with three strings, red, blue and yellow, and its label: Think of the number of eggs. Take it 3 times (red). Take away 4 (blue). Double it (yellow). That is 22.',
                t7='A letter: I bought 5 boxes with 6 eggs in each. 4 eggs are broken. How many good eggs do I have? Beside it a page: 4 times 6 is 24, 24 minus 5 is 19, 19 plus 5 is 24, 24 divided by 4 is 6.',
                letter=('Pim has 8 eggs.', 'Nora has 5 more than Pim.', 'How many does Nora have?'),
-               beans=('Think of the beans.', 'Double the number.', 'Then add 3.', 'That is 13.'), three=('Think of the eggs.', 'Take it 3 times.', 'Take away 4.', 'Double it.', 'That is 22.'),
+               beans=('Think of the number of beans.', 'Double the number.', 'Then add 3.', 'That is 13.'), three=('Think of the number of eggs.', 'Take it 3 times.', 'Take away 4.', 'Double it.', 'That is 22.'),
                boxes=('I bought 5 boxes', 'with 6 eggs in each.', '4 eggs are broken.', 'How many good eggs', 'do I have?'), sums=('4 × 6 = 24', '24 − 5 = 19', '19 + 5 = 24', '24 ÷ 4 = 6')),
-    'vi': dict(t1='Một lá thư: Ông Pim có 8 quả trứng. Cô Nora có nhiều hơn ông Pim 5 quả. Hỏi cô Nora có mấy quả? Bên dưới là bốn dải giấy. A: hai phần 8 và 5, cả dải là dấu hỏi. B: cả dải là 8, một phần là 5, phần kia là dấu hỏi. C: năm phần bằng nhau, mỗi phần 8, cả dải là dấu hỏi. D: cả dải là 8, chia năm phần bằng nhau, phần đầu có dấu hỏi.',
+    'vi': dict(t1='Một lá thư: Ông Pim có 8 quả trứng. Cô Nora có nhiều hơn ông Pim 5 quả. Hỏi cô Nora có bao nhiêu quả? Bên dưới là bốn dải giấy, vẽ cùng một tỉ lệ. A: hai phần 8 và 5, cả dải là dấu hỏi. B: cả dải là 8, một phần là 5, phần kia là dấu hỏi. C: năm phần bằng nhau, mỗi phần 8, cả dải là dấu hỏi. D: cả dải là 8, chia năm phần bằng nhau, phần đầu có dấu hỏi.',
                t2='Hai con xúc xắc ra 5 và 2. Dải A có năm phần bằng 4 và một phần bằng 2. Dải B có hai phần bằng 4 và một phần bằng 5. Bên dưới là chín đồng xu: một đồng 10, hai đồng 5, bốn đồng 2 và hai đồng 1.',
-               t3='Gói hàng buộc dây đỏ và dây xanh dương, kèm cái nhãn: Nghĩ đến số hạt đậu. Gấp đôi số ấy lên (đỏ). Rồi thêm 3 (xanh dương). Được 13.',
+               t3='Gói hàng buộc dây đỏ và dây xanh dương, kèm cái nhãn: Lấy số hạt đậu trong gói. Gấp đôi số ấy lên (đỏ). Rồi thêm 3 (xanh dương). Được 13.',
                t4='Một dải vàng ghi số 4. Bên dưới là ba dải xanh dương: A rất dài, B dài hơn dải vàng một chút, C rất ngắn.',
                t5='Một dải giấy có ba phần bằng nhau, mỗi phần 5, và một phần 4. Cả dải là dấu hỏi.',
-               t6='Gói hàng buộc ba sợi dây đỏ, xanh dương và vàng, kèm cái nhãn: Nghĩ đến số trứng. Gấp 3 lần số ấy (đỏ). Bớt đi 4 (xanh dương). Gấp đôi lên (vàng). Được 22.',
-               t7='Một lá thư: Tôi mua 5 hộp trứng, mỗi hộp 6 quả. Có 4 quả bị vỡ. Hỏi tôi còn mấy quả lành? Bên cạnh là một trang giấy: 6 nhân 4 bằng 24, 24 trừ 5 bằng 19, 19 cộng 5 bằng 24, 24 chia 4 bằng 6.',
-               letter=('Ông Pim có 8 quả trứng.', 'Cô Nora có nhiều hơn ông Pim 5 quả.', 'Hỏi cô Nora có mấy quả?'),
-               beans=('Nghĩ đến số hạt đậu.', 'Gấp đôi số ấy lên.', 'Rồi thêm 3.', 'Được 13.'), three=('Nghĩ đến số trứng.', 'Gấp 3 lần số ấy.', 'Bớt đi 4.', 'Gấp đôi lên.', 'Được 22.'),
-               boxes=('Tôi mua 5 hộp trứng,', 'mỗi hộp 6 quả.', 'Có 4 quả bị vỡ.', 'Hỏi tôi còn', 'mấy quả lành?'), sums=('6 × 4 = 24', '24 − 5 = 19', '19 + 5 = 24', '24 : 4 = 6')),
+               t6='Gói hàng buộc ba sợi dây đỏ, xanh dương và vàng, kèm cái nhãn: Lấy số trứng trong gói. Gấp 3 lần số ấy (đỏ). Bớt đi 4 (xanh dương). Gấp đôi lên (vàng). Được 22.',
+               t7='Một lá thư: Tôi mua 5 hộp trứng, mỗi hộp 6 quả. Có 4 quả bị vỡ. Hỏi tôi còn bao nhiêu quả lành? Bên cạnh là một trang giấy: 6 nhân 4 bằng 24, 24 trừ 5 bằng 19, 19 cộng 5 bằng 24, 24 chia 4 bằng 6.',
+               letter=('Ông Pim có 8 quả trứng.', 'Cô Nora có nhiều hơn ông Pim 5 quả.', 'Hỏi cô Nora có bao nhiêu quả?'),
+               beans=('Lấy số hạt đậu trong gói.', 'Gấp đôi số ấy lên.', 'Rồi thêm 3.', 'Được 13.'), three=('Lấy số trứng trong gói.', 'Gấp 3 lần số ấy.', 'Bớt đi 4.', 'Gấp đôi lên.', 'Được 22.'),
+               boxes=('Tôi mua 5 hộp trứng,', 'mỗi hộp 6 quả.', 'Có 4 quả bị vỡ.', 'Hỏi tôi còn', 'bao nhiêu quả lành?'), sums=('6 × 4 = 24', '24 − 5 = 19', '19 + 5 = 24', '24 : 4 = 6')),
 }
 
 
@@ -64,18 +64,16 @@ def coin(s, x, y, n):
 
 
 def draw(lang, t, num):
-    s = Sheet(700, 480)
+    s = Sheet(700, 562)
     cloth(s)
     sheet(s, 130, 26, 440, 142, t['letter'], size=24, gap=40)
-    width, h = 260, 52
-    for name, x, y in (('A', 74, 236), ('B', 414, 236), ('C', 74, 390), ('D', 414, 390)):
-        s.text(x - 26, y + 36, name, size=30, bold=True)
-    for x, y, whole in ((74, 236, '?'), (414, 236, PIM), (74, 390, '?'), (414, 390, PIM)):
-        brace(s, x, x + width, y - 12, whole, size=26)
-    strip(s, 74, 236, [PIM, MORE], width / (PIM + MORE), h, [PIM, MORE], [NOTE, OTHER])
-    strip(s, 414, 236, [PIM - MORE, MORE], width / PIM, h, ['?', MORE], [NOTE, OTHER])
-    strip(s, 74, 390, [1] * MORE, width / MORE, h, [PIM] * MORE)
-    strip(s, 414, 390, [1] * MORE, width / MORE, h, ['?'] + [''] * (MORE - 1))
+    u, h = 14.8, 48
+    for name, x, y, sizes, whole, words, colours in (
+            ('A', 74, 246, [PIM, MORE], '?', [PIM, MORE], [NOTE, OTHER]), ('B', 414, 246, [PIM - MORE, MORE], PIM, ['?', MORE], [NOTE, OTHER]),
+            ('C', 74, 362, [PIM] * MORE, '?', [PIM] * MORE, None), ('D', 74, 478, [PIM / MORE] * MORE, PIM, ['?'] + [''] * (MORE - 1), None)):
+        s.text(x - 28, y + 34, name, size=30, bold=True)
+        brace(s, x, x + sum(sizes) * u, y - 12, whole, size=26)
+        strip(s, x, y, sizes, u, h, words, *([colours] if colours else []))
     s.save('01', lang, t['t1'])
 
     s = Sheet(700, 400)
@@ -98,7 +96,7 @@ def draw(lang, t, num):
             s.add(bow(636, (36 if len(words) > 4 else 52) + 14 + size + (i + 1) * 41 - 4, colour, .68))
         s.save(number, lang, title)
 
-    riddle('03', t['t3'], t['beans'], ('red', 'blue'), 24)
+    riddle('03', t['t3'], t['beans'], ('red', 'blue'), 21)
 
     s = Sheet(700, 360)
     cloth(s)
