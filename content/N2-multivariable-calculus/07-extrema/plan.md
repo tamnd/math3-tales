@@ -19,12 +19,12 @@ This is the plan of Chapter 7 for its writers and reviewers. The place is the Ro
 | Tale | Way in | Comic event | The question at the end |
 |---|---|---|---|
 | 7.1 | A sign comes up, tied to a cheese | A cow reads SUMMIT in the hollow | Where does the soup run out? |
-| 7.2 | The soup is in the slipper | Oliver sews the slipper into the calculation | What decides if the ground is no pure square? |
+| 7.2 | The soup is in the slipper | Oliver has tested four directions, and the soup took another one | What decides if the ground is no pure square? |
 | 7.3 | The order for four wooden shapes | The cap is taken for a hat | What if the test says 0? |
 | 7.4 | A letter from a circus | The mule finds the way down between all straight lines | How does one know that a lowest place exists? |
 | 7.5 | A goat asks nobody | The goat stands at the highest place with its chin over the fence | How does one come near to nine poles at once? |
 | 7.6 | A board that must lie on nine poles | Oliver brings a saw | What if no equation can be solved? |
-| 7.7 | The keeper's rule for the fog | Long steps climb out of the valley | The workshop |
+| 7.7 | The keeper's rule for the fog | Long steps climb out of the valley | Which stride would you take if you did not know the bends? |
 
 ## The numbers that must agree
 

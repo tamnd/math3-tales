@@ -5,7 +5,7 @@ quote: "Đánh rơi giữa nhà gỗ và đỉnh núi: một hòn bi. Bi bao gi�
 by: "Giấy báo dán ở cửa nhà gỗ"
 ---
 
-Tấm biển được chở lên vào một ngày thứ Ba, buộc chung với một bánh pho mát. Biển bằng gỗ sồi, khắc chữ ĐỈNH NÚI, chữ nào cũng to bằng bàn tay, để đem dựng ở chỗ cao nhất trên núi. Con la thồ biển đến căn Nhà gỗ Tròn thì hạ xuống sân rồi quay về, vì tiền công chỉ tính đến đó.
+Tấm biển được chở lên vào một ngày thứ Ba, buộc chung với một bánh pho mát. Biển bằng gỗ sồi, khắc chữ ĐỈNH NÚI, chữ nào cũng to bằng bàn tay, để đem dựng ở chỗ cao nhất trên núi. Con la thồ biển đến căn Nhà Gỗ Tròn thì hạ xuống sân rồi quay về, vì tiền công chỉ tính đến đó.
 
 Bác giữ nhà gỗ đọc tấm biển hai lượt. Bác là người cẩn thận, tối nào cũng đếm thìa, và chiếc thìa cong nào bác cũng nhớ ai đã làm cong. Nhưng về đỉnh núi thì bác chỉ biết một điều: đỉnh núi ở ngoài kia. Khách hỏi đường, bác mở cửa và chúc họ may mắn.
 

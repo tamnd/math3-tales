@@ -88,7 +88,7 @@ $$f(x,mx)=x^2(m-x)(m-2x).$$
 
 Near the middle $x$ is small compared with $m$, both brackets have the sign of $m$, and their product is positive. So on each straight line the stable door is the lowest place, at least for a while. To the northeast, where $m=1$, the height after $x=0.1$, which is $10$ metres to the east and $10$ to the north, is $0.01\cdot0.9\cdot0.8=0.0072$, or $72$ centimetres. Oliver came back from all his straight walks and declared the place a hollow.
 
-Meanwhile the mule stood on lower ground and chewed. He is called Perhaps, because this is what his driver answers if one asks whether they will arrive. He had gone out of the stable door and along a bend, always on the curve $y=\frac32x^2$. There the first bracket is $\frac12x^2$ and the second is $-\frac12x^2$, and so
+Meanwhile the mule stood on lower ground and chewed. He is called Perhaps, because this is what his driver answers if one asks whether they will arrive. He had gone out of the stable door in a wide arc, always on the curve $y=\frac32x^2$. There the first bracket is $\frac12x^2$ and the second is $-\frac12x^2$, and so
 
 $$f\bigl(x,\tfrac32x^2\bigr)=-\tfrac14x^4.$$
 
