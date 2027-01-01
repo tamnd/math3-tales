@@ -17,7 +17,7 @@ If the sheep were content with a tenth of a step, the small squares would be sma
 
 ## Two are not yet a crowd
 
-Alice had a question of the same kind in her pocket. The evening before, the goat had wandered about in the fog with her bell, and her rings had followed no rule. Only one thing was known: not one ring came from outside the fence. After the dream it is certain that some two of these rings come from nearly the same spot. But tomorrow it may be another two, in another corner. Alice wanted more. She wanted one single place at which the rings crowd, so that each circle round it, however small, contains endlessly many of them.
+Alice had a question of the same kind, from the evening before. Then the goat had wandered about in the fog with her bell, and her rings had followed no rule. Only one thing was known: not one ring came from outside the fence. After the dream it is certain that some two of these rings come from nearly the same spot. But tomorrow it may be another two, in another corner. Alice wanted more. She wanted one single place at which the rings crowd, so that each circle round it, however small, contains endlessly many of them. Mathematicians call such a place an **accumulation point**.
 
 In the last tale we called an endless list of places a sequence. If one keeps endlessly many of them, in their old order, one has a subsequence. So her question was: does every bell that stays inside the fence have a subsequence with a limit?
 
@@ -25,11 +25,11 @@ She had drawn the map on a square sheet, with the middle post in its middle. The
 
 ![Figure 2. The first hundred rings of the third evening, and the map after the first two folds.](figs/02-en.svg)
 
-Oliver counted the first hundred rings. The quarter in the south-west had $42$ of them, the one in the north-east had $41$, and the other two had $9$ and $8$. He was about to award a prize. But a hundred rings say nothing about endlessly many. The goat may move to the south-east tomorrow and stay there for ever.
+Oliver counted the first hundred rings. The quarter in the south-west had $42$ of them, the one in the north-east had $41$, and the other two had $9$ and $8$. He was about to call the south-west the winner. But a hundred rings say nothing about endlessly many. The goat may move to the south-east tomorrow and stay there for ever.
 
-One thing is certain without any counting. If each of the four quarters had only finitely many rings, the whole map would have only finitely many. So at least one quarter has endlessly many, and we shall call such a quarter **busy**. Perhaps two are busy, or all four. Alice needs one. She took the north-east, which was busy too, and forgot the other three.
+One thing is certain without any counting. If each of the four quarters had only finitely many rings, the whole map would have only finitely many. So at least one quarter has endlessly many, and we shall call such a quarter **busy**. Perhaps two are busy, or all four. Alice needs one. Suppose that the north-east is busy. Then she keeps it and forgets the other three.
 
-Then she did the same with this quarter. It is a square like the sheet, only smaller, and it has endlessly many rings. So one of its own four quarters is busy, and one of the four quarters of that one, and it goes on like this without end.
+She does the same with this quarter. It is a square like the sheet, only smaller, and it has endlessly many rings. So one of its own four quarters is busy, and one of the four quarters of that one, and it goes on like this without end.
 
 ![Figure 3. Each square is drawn as large as the sheet, and its busy quarter is coloured. The next square is this quarter.](figs/03-en.svg)
 
@@ -43,17 +43,17 @@ Then she did the same with this quarter. It is a square like the sheet, only sma
 
 The diagonal is $\sqrt2$ times the side, by Pythagoras, and the side is halved each time. So the squares become as small as anybody can ask.
 
-We must be honest here. Nobody can see from a part of the list which quarter is busy. The reasoning only says that there always is one. It proves that the place exists, and it does not tell you where to put the hay.
+We must be honest here. Nobody can see from a part of the list which quarter is busy. In our pictures we guess it from the first rings. The reasoning only says that there always is a busy quarter, and this is enough.
 
 ## One ring from each square
 
 Now Alice picked the rings. From the first busy square she took ring $5$. From the second she wanted a ring with a larger number, and there had to be one: endlessly many rings come from this square, and only five rings have a number up to $5$. She took ring $7$. From the third square she took ring $11$, then ring $16$, ring $67$ and ring $114$, always one from the next square and always a later one.
 
-![Figure 4. The busy squares lie one inside the other. Alice picks one ring from each, and the numbers of the rings grow.](figs/04-en.svg)
+![Figure 4. All these squares are busy, and the smaller ones have a deeper colour. Alice picks one ring from each, and the numbers of the rings grow.](figs/04-en.svg)
 
-Do these picked rings have a limit? The squares lie one inside the other. So all rings that she picks from the third square on lie in the third square, and any two of them are at most $45.3$ steps apart. All that she picks from the twelfth on are within $0.09$ steps of each other. This is what we called a Cauchy sequence in tale 2.2: from some number on, all are as near to each other as you ask. And such a sequence has a limit, even if nobody can name it. Each square has its edge, so it is a closed set and keeps this limit. The limit is the only place that lies in all of the squares.
+Do these picked rings have a limit? The squares lie one inside the other. So all rings that she picks from the third square on lie in the third square, and any two of them are at most $45.3$ steps apart. All that she picks from the twelfth on are within $0.09$ steps of each other. This is what we called a Cauchy sequence in tale 2.2. Such a sequence has a limit, even if nobody can name it. Each square has its edge, so it is a closed set and keeps this limit. No second place lies in all of the squares: two different places are some distance apart, and sooner or later the diagonal is shorter than this distance.
 
-So the answer to Alice's question is yes. A set is called **bounded** if some circle, perhaps a very large one, goes round the whole of it, and a sequence is bounded if its places form a bounded set. Every bounded sequence has a subsequence that converges. This is the theorem of **Bolzano and Weierstrass**. It asks for no rule in the list, and it is true for the most absent-minded goat.
+So the answer to Alice's question is yes. A set is called **bounded** if some circle, perhaps a very large one, goes round the whole of it, and a sequence is bounded if its places form a bounded set. Every bounded sequence has a subsequence that converges. This is the theorem of **Bolzano and Weierstrass**. The list needs no rule.
 
 There can be more than one crowd. On the second evening the goat went to and fro between an oak and an apple tree. Two quarters were busy then. One choice would have led Alice to the oak, and the other to the apple tree.
 
@@ -62,35 +62,35 @@ There can be more than one crowd. On the second evening the goat went to and fro
 
 | They came in single file at ten,
 |     And each one asked for space:
-| "One step between us, if you can,
-|     And I shall like this place."
+| "One step between us, sir, and then
+|     I shall enjoy this place."
 |
 | He put the first upon the hill,
-|     The next one by the brook.
-| The thousandth had a corner still,
-|     However small it look.
+|     The next beside the brook.
+| The thousandth found a corner still,
+|     However long it took.
 |
 | "I've room," he told the rest, "for some,
 |     For thousands, short and tall.
-| But if the whole of you should come,
+| But if without an end you come,
 |     There is no room for all."
 :::
 
 ## Oliver does it without folding
 
-Oliver does not like to fold, because his folds are never straight. He remembered that a place converges when its first number and its second number converge, and he wanted to treat them one after the other. Alice's numbers, the steps to the east, all lie between $-100$ and $100$. If he halves this interval again and again and always keeps a busy half, he finds endlessly many rings whose first numbers converge. The steps to the north can be treated in the same way.
+Oliver does not like to fold, because his folds are never straight. He remembered that a place converges when its first number and its second number converge, and he wanted to treat them one after the other. Alice's numbers, the steps to the east, all lie between $-100$ and $100$. He halves this interval again and again and always keeps a busy half. From each half he picks one ring, always a later one than before. So he gets endlessly many rings whose first numbers converge. The steps to the north can be treated in the same way.
 
 He tried it on an easy goat, who goes to and fro between $(40,\ 30)$ and $(-40,\ -30)$. For the east he kept the even rings, and the first numbers went to $40$. For the north he started afresh with the whole list and kept the odd rings, and the second numbers went to $-30$. Full of hope he carried the hay to $(40,\ -30)$. It lies $60$ steps from the one place of the goat and $80$ steps from the other, and she has never been there.
 
 ![Figure 5. Left: the east of some rings and the north of others make a place where nobody ever was. Right: first a narrow strip, and then only rings from this strip.](figs/05-en.svg)
 
-He had chosen twice from the whole list, and so he had the east of one goat and the north of another. The second time one may choose only among the rings that are left after the first time. Nothing is spoiled by that, since a subsequence of a sequence with a limit keeps this limit. First the east settles down, then the north, and the east stays settled. For places with three numbers he needs three rounds, and for places with $n$ numbers he needs $n$ rounds. So the theorem is true in every $\mathbb R^n$.
+He had chosen twice from the whole list, and so he had the east of some rings and the north of others. The second time one may choose only among the rings that are left after the first time. The east keeps its limit, since every subsequence of a convergent sequence has the same limit. For places with three numbers he needs three rounds, and for places with $n$ numbers he needs $n$ rounds. So the theorem is true in every $\mathbb R^n$.
 
 ## Is the crowd in the meadow?
 
 There is a place at which the rings crowd. But does it belong to the meadow? On the first evening the bell came nearer and nearer to the post of the goat at $(60,\ 80)$, which stands on the fence. Every subsequence went there too. If the meadow does not own its fence, this crowd gathers at a place outside the set.
 
-A set $K$ is called **compact** if every sequence in $K$ has a subsequence with a limit that lies in $K$. At home a thing is compact if it is small and tightly packed. In mathematics a compact set may be as large as a country. It is compact because no bell can get away from it, neither to a missing edge nor into the distance.
+A set $K$ is called **compact** if every sequence in $K$ has a subsequence with a limit that lies in $K$. At home a thing is compact if it is small and tightly packed. In mathematics a compact set may be as large as a country. What counts is that no bell can get away from it. In tale 2.5 we shall need this to find a highest place.
 
 | The set | Bounded? | Closed? | A bell that gets away | Compact? |
 |---|---|---|---|---|
@@ -102,21 +102,21 @@ A set $K$ is called **compact** if every sequence in $K$ has a subsequence with 
 
 ![Figure 6. Five sets and the bells that get away from three of them.](figs/06-en.svg)
 
-The hedge is closed because the product of two converging numbers converges too: if all rings have $xy=100$, so has their limit.
+The hedge is closed because the product of two converging numbers converges too: if all rings have $xy=100$, so has their limit. And the limit still has $x>0$: limits of positive numbers are not below $0$, and $x=0$ would give $xy=0$.
 
 The table has a pattern, and we can now give the reason for it. Suppose that a set is bounded and closed. Then each sequence in it has a convergent subsequence, because it is bounded, and the limit lies in the set, because closed sets keep their limits. So the set is compact.
 
-If the set is not bounded, somebody can ring at a place more than $1$ step from the middle post, then at one more than $2$ steps away, then more than $3$. No subsequence of this has a limit, because its late rings leave every circle. And if the set is not closed, then by tale 2.2 there is a sequence in it with a limit outside. All its subsequences have this same limit, so none of them has a limit in the set. In $\mathbb R^n$ a set is therefore compact exactly when it is closed and bounded. This is the theorem of **Heine and Borel**. The first description is about endless lists, which nobody can ever test. The second one needs a look at the fence.
+If the set is not bounded, somebody can ring at a place more than $1$ step from the middle post, then at one more than $2$ steps away, then more than $3$. No subsequence of this has a limit, because its late rings leave every circle. And if the set is not closed, then by tale 2.2 there is a sequence in it with a limit outside. All its subsequences have this same limit, so none of them has a limit in the set. In $\mathbb R^n$ a set is therefore compact exactly when it is closed and bounded. This is the theorem of **Heine and Borel**. The first description is about endless lists, which nobody can ever test. For the second one there are two questions: does the set own its whole edge, and is there a circle round all of it?
 
 ## Finitely many circles are enough
 
-In many books the word is explained in another way. Give each place of a set an open disc round itself, as large or as small as you please, and let all these discs, or any other open sets, cover the whole set. The set is compact if finitely many of them always cover it already.
+In many books the word is explained in another way. Cover a set completely with open sets, for example with open discs. There may be endlessly many of them. This is called an **open cover**. The set is compact if, for every open cover, one can choose finitely many of its sets that still cover everything.
 
 The meadow without its fence fails this test. Cover it with the open discs round the middle post that have the radii $50$, $66\frac23$, $75$, $80$, in general $100\,(1-\frac1k)$. Each sheep is in one of these discs. But if you keep only finitely many, the largest of them stops before the fence, and a ring of grass stays uncovered.
 
 ![Figure 7. Discs that grow towards the fence. All together cover the meadow without its fence, but finitely many always leave a ring of grass.](figs/07-en.svg)
 
-In $\mathbb R^n$ this test gives the same compact sets as ours. We take that on trust here, and Chapter 5 of the volume G1 has the reason. It also visits stranger spaces, in which a set can be closed and bounded and still let a bell get away.
+In $\mathbb R^n$ this test gives the same compact sets as ours. We take that on trust here. The reason is in Chapter 5 of the volume G1, and we shall not use this test.
 
 ## The road so far
 
@@ -132,11 +132,11 @@ Behind his house there is an old wall of earth, which becomes thinner and thinne
 >
 > **Theorem of Bolzano and Weierstrass:** every bounded sequence in $\mathbb R^n$ has a convergent subsequence.
 >
-> **Compact:** $K$ is compact if every sequence in $K$ has a subsequence that converges to a place in $K$.
+> **Compact:** $K$ is compact if every sequence in $K$ has a subsequence that converges to a point of $K$.
 >
 > **Theorem of Heine and Borel:** a set $K\subseteq\mathbb R^n$ is compact exactly when it is closed and bounded.
 
-How to read the signs: $\mathbb R^n$ is the set of all places with $n$ numbers. The sign $\lVert x\rVert$ is the distance from $x$ to the middle post, which is the place with all numbers $0$. The sign $\in$ says "is in", and $\subseteq$ says "lies completely in".
+How to read the signs: $\mathbb R^n$ is the set of all points with $n$ coordinates. The sign $\lVert x\rVert$ is the distance from $x$ to the middle post, the point with all coordinates $0$. The sign $\in$ says "is in", and $\subseteq$ says "lies completely in".
 
 ## Alice's notebook
 
@@ -147,7 +147,7 @@ How to read the signs: $\mathbb R^n$ is the set of all places with $n$ numbers. 
 | Bolzano and Weierstrass | Squares one inside the other, one ring from each | Get a limit from any bounded list |
 | First the east, then the north | The hay at $(40,\ -30)$ | Choose the second time only from what is left |
 | Compact | No bell gets away | Be sure that the crowd is in the set |
-| Heine and Borel | The fence belongs to it, and it goes all the way round | Test a set with two easy questions |
+| Heine and Borel | The fence belongs to it, and it goes all the way round | Test a set with two questions |
 
 ## Think about it
 

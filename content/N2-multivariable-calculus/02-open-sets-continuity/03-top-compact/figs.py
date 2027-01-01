@@ -5,16 +5,17 @@ from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import COUNTS, NEST, PICKED, RINGS, SHEET, inside
 
 GRASS, WOOD, PALE = '#dcebd0', '#8a6237', '#f6e3c8'
+DEEPER = ['#fdf4e6', '#fae8cd', PALE, '#f2d3a6', '#edc283', '#e6b061']
 TEXT = {
-    'en': dict(steps='200 steps', half='1/2 step', diag='0.71 step', dots='rings 1 to 100', east='east', rows=['first place', 'of the goat'], other=['second place', 'of the goat'], hay=['where', 'the hay is'], strip='first the east', then='then the north',
+    'en': dict(sep=',', steps='200 steps', half='1/2 step', diag='0.71 step', dots='rings 1 to 100', east='east', rows=['first place', 'of the goat'], other=['second place', 'of the goat'], hay=['where', 'the hay is'], strip='first the east', then='then the north',
                sets=['with its fence', 'without its fence', 'no end to the east', 'a curved hedge', 'one post'], verdict=['compact', 'not compact'], limit='limit', all='all the discs', few='only four of them', bare='not covered',
                road=[('The dream', '2 sheep must be near'), ('Folding', 'a busy quarter remains'), ('One from each', 'the rings have a limit'), ('Is it in the set?', 'yes, if it is closed'), ('Compact', 'no bell gets away'), ('Heine and Borel', 'closed and bounded')],
                titles=['A meadow in a square of 200 steps, and nine small squares of half a step with four sheep in them', 'A hundred rings in the round meadow, and the same map with two folds and the number of rings in each quarter',
                        'Five squares in a row. In each a quarter is coloured, and the next square shows this quarter', 'Squares inside each other with six picked rings, and the third square enlarged',
                        'The hay at a place between two places of the goat, and a strip with a small square in it', 'Five sets. From three of them a bell gets away', 'Discs that grow towards the fence, and four discs that leave a ring of grass', 'Six steps from the dream to the compact set']),
-    'vi': dict(steps='200 bước', half='1/2 bước', diag='0,71 bước', dots='tiếng 1 đến tiếng 100', east='phía đông', rows=['nơi thứ nhất', 'của con dê'], other=['nơi thứ hai', 'của con dê'], hay=['chỗ đặt', 'cỏ khô'], strip='phía đông trước', then='phía bắc sau',
+    'vi': dict(sep=';', steps='200 bước', half='1/2 bước', diag='0,71 bước', dots='tiếng 1 đến tiếng 100', east='phía đông', rows=['nơi thứ nhất', 'của con dê'], other=['nơi thứ hai', 'của con dê'], hay=['chỗ đặt', 'cỏ khô'], strip='phía đông trước', then='phía bắc sau',
                sets=['kể cả rào', 'không kể rào', 'dài vô tận', 'bờ giậu cong', 'một cây cọc'], verdict=['compact', 'không compact'], limit='giới hạn', all='tất cả các hình', few='chỉ giữ bốn hình', bare='không được phủ',
-               road=[('Giấc mơ', 'phải có 2 con gần nhau'), ('Gập bản đồ', 'còn phần tư nhộn nhịp'), ('Mỗi hình một tiếng', 'dãy này có giới hạn'), ('Có thuộc tập hợp?', 'có, nếu tập hợp đóng'), ('Tập compact', 'chuông không thoát ra'), ('Heine-Borel', 'đóng và bị chặn')],
+               road=[('Giấc mơ', 'phải có 2 con gần nhau'), ('Gấp bản đồ', 'còn phần tư nhộn nhịp'), ('Mỗi hình một tiếng', 'dãy này có giới hạn'), ('Có thuộc tập hợp?', 'có, nếu tập hợp đóng'), ('Tập compact', 'chuông không thoát ra'), ('Heine-Borel', 'đóng và bị chặn')],
                titles=['Đồng cỏ trong hình vuông cạnh 200 bước, và chín ô nhỏ cạnh nửa bước, trong đó có bốn con cừu', 'Một trăm tiếng chuông trong đồng cỏ tròn, và bản đồ ấy với hai nếp gấp cùng số tiếng chuông trong mỗi phần tư',
                        'Năm hình vuông thành một hàng. Mỗi hình có một phần tư được tô màu, hình tiếp theo vẽ lớn phần tư ấy', 'Các hình vuông lồng nhau với sáu tiếng chuông được chọn, và hình thứ ba phóng to',
                        'Cỏ khô ở một chỗ nằm giữa hai nơi của con dê, và một dải đất với một hình vuông nhỏ bên trong', 'Năm tập hợp. Chuông thoát ra được từ ba tập', 'Những hình tròn lớn dần về phía hàng rào, và bốn hình tròn để sót một vành cỏ', 'Sáu bước từ giấc mơ đến tập compact']),
@@ -109,14 +110,14 @@ def nested(t, num):
         u = w / float(side)
         for j in range(start, last + 1):
             c, d, e = NEST[j]
-            s.rect(x0 + float(c - a) * u, y0 + w - float(d + e - b) * u, float(e) * u, float(e) * u, ['#fffdf6', PALE][j % 2], ORANGE, 2, r=0)
+            s.rect(x0 + float(c - a) * u, y0 + w - float(d + e - b) * u, float(e) * u, float(e) * u, DEEPER[j - 1], ORANGE, 2, r=0)
         for k, place in marks.items():
             x, y = RINGS[k - 1]
             px, py = x0 + (x - float(a)) * u, y0 + w - (y - float(b)) * u
             s.dot(px, py, INK, 5)
             if place:
                 s.text(px + place[0], py + place[1], k, size=15, bold=True)
-    panel(14, 20, 340, 1, 5, dict(zip(PICKED, [(16, 5), (-14, 5), (14, 12), None, None, None], strict=True)))
+    panel(14, 20, 340, 1, 5, dict(zip(PICKED, [(16, 5), (-14, 5), (-14, 4), None, None, None], strict=True)))
     panel(396, 50, 288, 3, 6, dict(zip(PICKED[2:], [(22, 6), (18, 14), (-20, 5), (24, 5)], strict=True)))
     a, b, side = NEST[3]
     u = 340 / 128
@@ -138,7 +139,7 @@ def coordinates(t, num):
     s.line(*b, *h, BLUE, 2.2, '6 5')
     s.text(a[0] + 12, cy + 6, '60', BLUE, at='start', bold=True)
     s.text(cx + 14, h[1] - 9, '80', BLUE, bold=True)
-    for p, words, dy in ((a, t['rows'], -38), (b, t['other'], 24), (h, t['hay'], 24)):
+    for p, words, dy in ((a, [*t['rows'], f"({num(40)}{t['sep']} {num(30)})"], -56), (b, [*t['other'], f"({num(-40)}{t['sep']} {num(-30)})"], 24), (h, [*t['hay'], f"({num(40)}{t['sep']} {num(-30)})"], 24)):
         s.dot(*p, ORANGE if p == h else INK, 6)
         for i, word in enumerate(words):
             s.text(p[0], p[1] + dy + 18 * i, word, ORANGE if p == h else INK, size=15, bold=True)
