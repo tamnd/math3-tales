@@ -19,7 +19,7 @@ Before you read on, tear a sheet of paper into sixteen pieces, number them and l
 
 Oliver began with the order in which people read. Then $1$, $2$, $3$ and $4$ get on very well, but under the $1$ lies the $5$, and under the $2$ the $6$. Each number has a neighbour below it that is larger by $4$. That costs twelve pegs.
 
-Next he laid the numbers as a snake crawls, to the right, one tile down, and to the left. Now nine fences needed a peg, but between $1$ and $8$ the difference was $7$. At last he laid them along the slanting lines, and the best he could reach was again a difference of $4$.
+Next he laid the numbers as a snake crawls, to the right, one tile down, and to the left. Now only nine places needed a peg, but between $1$ and $8$ the difference was $7$. At last he laid them along the slanting lines, and the best he could reach was again a difference of $4$.
 
 ![Figure 2. Three of Oliver's floors: as one reads, as a snake crawls, and along slanting lines. Below each stands its largest difference.](figs/02-en.svg)
 
@@ -66,11 +66,11 @@ Now suppose that somebody has found the peaceful floor, with no difference above
 |     "One step was steep," was all she said.
 :::
 
-## The mean has a neighbour above it
+## One step must reach the mean
 
-Alice shares $15$ among six steps. That makes $15:6=2.5$ for each step, the **mean**, or average. Not every step can lie below the mean, for then the sum would be less than $15$. So at least one step is at least $2.5$, and because differences of whole numbers are whole, it is at least $3$.
+Alice shares $15$ among six steps. That makes $\frac{15}6=2.5$ for each step, the **mean**, or average. Not every step can lie below the mean, for then the sum would be less than $15$. So at least one step is at least $2.5$, and because differences of whole numbers are whole, it is at least $3$.
 
-This is the pigeonhole principle once more, but this time nobody was shown the boxes. The boxes are the steps of the walk, and into them go the $15$ units that have to be climbed. If a step goes down, the other steps have to climb even more, and if the way is shorter than six steps, there are fewer to share the work. Both make the largest step only larger.
+This is the pigeonhole principle once more, but this time nobody was shown the boxes. The boxes are the steps of the walk, and into them go the $15$ units that have to be climbed. And if a step goes down? Then only the steps that go up are boxes, and they must hold the $15$ units and all that was lost as well. On the wet floor that was $10+12+1=23$ units in three boxes. If the way is shorter than six steps, there are also fewer boxes. Both make the largest step only larger.
 
 ![Figure 5. The walk on the slanting floor: six steps, drawn as six bars. Together they are 15, and the line shows the mean 2.5. At least one bar reaches it, here three do.](figs/05-en.svg)
 
@@ -91,7 +91,7 @@ The same walk works on other square floors. With $n$ tiles in a row, the numbers
 
 The last column does not come from the mean. On the floor as one reads, the largest difference is the number of tiles in a row, so $4$ on our floor, and nobody has ever gone below that. In fact nobody can. There is always a difference of at least $4$, and the reason is puzzle 9 of the workshop at the end of this chapter, where it has room. Until then you may take it on trust.
 
-On three by three tiles you can see the gap yourself. The mean is $8:4=2$ and promises a step of $2$. But with nine pieces of paper you will always find a difference of $3$.
+On three by three tiles you can see the gap yourself. The mean is $\frac84=2$ and promises a step of $2$. But lay nine pieces of paper as you like, and each time you will meet a difference of $3$ or more. Trying alone cannot show that it is always so. This too comes from puzzle 9.
 
 ![Figure 7. The best floors with two by two and with three by three tiles. The mean promises 2 both times. The first floor keeps to it, the second one has a 3.](figs/07-en.svg)
 
@@ -108,8 +108,8 @@ Jorlisk took the pegs from the floor, and for each she had a piece of a song.
 ::: {.verse}
 **Fifteen Buns**
 
-| Six plates, and fifteen buns in all.
-|     The cook puts two on each. They're small.
+| Six plates, and fifteen buns to share.
+|     The cook puts two on each with care.
 | That makes a dozen. Three still wait,
 |     And each must climb upon a plate.
 :::
@@ -124,7 +124,7 @@ One peg she kept in her apron, because one is always needed. Oliver gathered up 
 >
 > **Why.** A walk of at most $6$ steps leads from $1$ to $16$. Its differences, up minus down, have the sum $15$. So one of them is at least $\frac{15}6=2.5$, and as a whole number at least $3$.
 >
-> **What it does not say:** where the two tiles are, and that $3$ is the best number. The best number is $4$.
+> **What it does not say:** where the two tiles are. And $3$ is not the best number that one can prove: that is $4$, here on trust.
 
 How to read the signs: $S$ is the fixed total, $k$ the number of parts, and $\frac Sk$ is the total shared out equally. If all parts were smaller than $\frac Sk$, the sum would be smaller than $k\cdot\frac Sk=S$. If all were larger, the sum would be larger than $S$.
 
@@ -144,7 +144,7 @@ How to read the signs: $S$ is the fixed total, $k$ the number of parts, and $\fr
 3. What if neighbours could also meet at a corner? How many steps does one need at most from $1$ to $16$, and what does the mean promise?
 
 ::: {.answers}
-**Answers.** 1. A step down makes the walk lower, and the other steps have to climb that as well. Up minus down stays $15$, so fewer steps have to climb more. 2. From $1$ to $16$ there can be $15$ steps, so the mean promises only $1$. And in fact the order $1$, $2$, $3$ up to $16$ has no quarrel at all. 3. One may now walk slantwise, and then three steps are enough: each step can bring one nearer by a row and by a column. The mean is $15:3=5$, so some neighbours differ by at least $5$.
+**Answers.** 1. A step down makes the walk lower, and the other steps have to climb that as well. Up minus down stays $15$, so fewer steps have to climb more. 2. From $1$ to $16$ there can be $15$ steps, so the mean promises only $1$. And in fact the order $1$, $2$, $3$ up to $16$ has no quarrel at all. 3. One may now walk slantwise, and then three steps are enough: each step can bring one nearer by a row and by a column. The mean is $\frac{15}3=5$, so some neighbours differ by at least $5$.
 :::
 
 ## History notes

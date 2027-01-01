@@ -32,7 +32,7 @@ Cậu xếp lại theo đường rắn bò, sang phải, xuống một viên, r�
 
 Cậu có thể làm thế này lâu lắm. Viên gạch đầu tiên có $16$ phiếu để chọn, viên thứ hai có $15$, cứ vậy mà nhân, và $16\cdot15\cdots2\cdot1$ cho ra $20\,922\,789\,888\,000$ cách xếp, tức là gần hai mươi mốt triệu triệu. Mỗi giây thử một cách thì phải hơn sáu trăm nghìn năm mới xong, mà Phố Thách Đố mười một giờ đêm đã đóng cửa.
 
-Vậy nên cậu đi tìm một lý do khiến cãi nhau là chuyện không tránh được. Sàn bốn nhân bốn viên có $24$ cạnh chung, ta gọi là hàng rào: mỗi hàng ngang trong bốn hàng có ba, mỗi cột trong bốn cột cũng có ba. Cậu nghĩ các hàng rào có thể là những cái hộp, còn độ chênh là thứ đem chia vào hộp. Nhưng có bao nhiêu để mà chia? Cậu cộng hết mọi độ chênh lại. Với sàn vừa vớt khỏi xô, tổng là $158$. Với sàn xếp như đọc sách, tổng chỉ là $60$. Chẳng có con số cố định nào. Đã không biết phát ra bao nhiêu thì cũng không nói được ai nhận bao nhiêu, và ý nghĩ của cậu đứt ở chỗ ấy.
+Vậy nên cậu đi tìm một lý do khiến cãi nhau là chuyện không tránh được. Sàn bốn nhân bốn viên có $24$ cạnh chung, ta gọi là hàng rào: mỗi hàng ngang có ba hàng rào, mỗi cột cũng có ba. Cậu nghĩ các hàng rào có thể là những cái hộp, còn độ chênh là thứ đem chia vào hộp. Nhưng có bao nhiêu để mà chia? Cậu cộng hết mọi độ chênh lại. Với sàn vừa vớt khỏi xô, tổng là $158$. Với sàn xếp như đọc sách, tổng chỉ là $60$. Chẳng có con số cố định nào. Đã không biết phát ra bao nhiêu thì cũng không nói được ai nhận bao nhiêu, và ý nghĩ của cậu đứt ở chỗ ấy.
 
 ## Đi bộ qua các viên gạch
 
@@ -50,26 +50,26 @@ Ra đúng $15$ không phải là tình cờ. Ai xuất phát ở độ cao $1$ v
 
 ![Hình 4. Vẫn đường đi ấy, nhìn từ bên cạnh. Độ cao là con số trên viên gạch. Lên và xuống gộp lại luôn là 15.](figs/04-vi.svg)
 
-Bây giờ cứ cho là có người tìm được cái sàn yên ổn, không độ chênh nào quá $2$. Alice đi qua sàn ấy. Cô xuất phát từ $1$. Sau một bước, cô đứng trên số lớn nhất là $3$, sau hai bước là $5$, rồi $7$, $9$, $11$, và sau sáu bước là $13$. Vậy mà cô lại đang đứng trên số $16$, vì cô dừng ở đó. Sáu bước, mỗi bước nhiều nhất $2$, chỉ được nhiều nhất $12$, trong khi cô cần $15$. Thế nên không có cái sàn yên ổn nào cả, và ai xếp kiểu gì thì bà Jorlisk cũng cần ít nhất một chiếc kẹp. Ta không thử một cách xếp nào, mà cũng không bỏ sót cách nào.
+Bây giờ cứ cho là có người tìm được cái sàn yên ổn, không độ chênh nào quá $2$. Alice đi qua sàn ấy. Cô xuất phát từ $1$. Sau một bước, cô đứng trên số $3$ là cùng. Sau hai bước, số $5$ là cùng, rồi $7$, $9$, $11$, và sau sáu bước, số $13$ là cùng. Vậy mà cô lại đang đứng trên số $16$, vì cô dừng ở đó. Sáu bước, mỗi bước nhiều nhất $2$, chỉ được nhiều nhất $12$, trong khi cô cần $15$. Thế nên không có cái sàn yên ổn nào cả, và ai xếp kiểu gì thì bà Jorlisk cũng cần ít nhất một chiếc kẹp. Ta không thử một cách xếp nào, mà cũng không bỏ sót cách nào.
 
 ::: {.verse}
 **Chuột đi ăn tiệc**
 
 | Chuột sang Mười Sáu ăn khao,
-| Nhiều thì sáu bước, đường nào chẳng trôi.
+| Nhiều thì sáu bước, lối nào cũng trôi.
 | Mỗi lần leo chỉ hai thôi,
-| Tới Mười Ba đã hết rồi đường sang.
-| Thế mà tiệc đã gần tàn,
-| Chuột ta xoa bụng, thở than đôi điều:
-| "Leo thì chẳng có bao nhiêu,
-| Khổ riêng một bước dốc xiêu cả người."
+| Tới Mười Ba đã hết rồi, đừng mong.
+| Thế mà chuột đã ăn xong,
+| Chùi râu thong thả, hát rong đôi lời:
+| "Leo thì chẳng mấy, bạn ơi,
+| Khổ riêng một dốc rã rời đôi chân."
 :::
 
-## Trung bình luôn có kẻ bằng hoặc vượt
+## Thế nào cũng có bước không dưới trung bình
 
-Alice đem $15$ chia cho sáu bước. Mỗi bước được $15:6=2{,}5$, đó là số **trung bình**. Không thể bước nào cũng thấp hơn trung bình, vì khi ấy tổng sẽ không đủ $15$. Vậy có ít nhất một bước từ $2{,}5$ trở lên. Hai số nguyên thì chênh nhau một số nguyên, nên bước ấy ít nhất là $3$.
+Alice đem $15$ chia cho sáu bước. Mỗi bước được $\frac{15}6=2{,}5$, đó là số **trung bình**. Không thể bước nào cũng thấp hơn trung bình, vì khi ấy tổng sẽ không đủ $15$. Vậy có ít nhất một bước từ $2{,}5$ trở lên. Hai số nguyên thì chênh nhau một số nguyên, nên bước ấy ít nhất là $3$.
 
-Đây vẫn là nguyên lý Dirichlet, chỉ có điều lần này chẳng ai bày sẵn hộp ra. Hộp là các bước chân, còn thứ bỏ vào hộp là $15$ đơn vị phải leo. Có bước nào đi xuống thì các bước khác càng phải leo nhiều hơn. Đường đi ngắn hơn sáu bước thì càng ít bước gánh hộ nhau. Cả hai chuyện ấy chỉ làm cho bước lớn nhất lớn thêm.
+Đây vẫn là nguyên lý Dirichlet, chỉ có điều lần này chẳng ai bày sẵn hộp ra. Hộp là các bước chân, còn thứ bỏ vào hộp là $15$ đơn vị phải leo. Nếu có bước đi xuống thì sao? Khi ấy chỉ những bước đi lên mới là hộp, và chúng phải chứa $15$ đơn vị cộng với tất cả những gì đã mất khi đi xuống. Trên sàn ướt, đó là $10+12+1=23$ đơn vị trong ba hộp. Đường đi chưa đến sáu bước thì số hộp cũng ít hơn. Cả hai chuyện ấy chỉ làm cho bước lớn nhất lớn thêm.
 
 ![Hình 5. Đường đi trên sàn xếp chéo: sáu bước vẽ thành sáu cột. Cộng lại là 15, và đường kẻ ngang là mức trung bình 2,5. Ít nhất một cột phải chạm tới, ở đây có ba.](figs/05-vi.svg)
 
@@ -90,13 +90,13 @@ Sao phải chọn đường ngắn? Trên sàn rắn bò, ta cũng có thể đi
 
 Cột cuối của bảng không phải do số trung bình mà ra. Với cách xếp như đọc sách, độ chênh lớn nhất bằng số viên gạch trong một hàng, ở sàn của chúng ta là $4$, và chưa ai xuống thấp hơn được. Thật ra là không ai có thể. Lúc nào cũng có một độ chênh từ $4$ trở lên, và lý do nằm ở câu đố 9 của phòng thí nghiệm cuối chương, ở đó mới đủ chỗ để kể. Từ giờ đến lúc ấy, bạn cứ tạm tin.
 
-Với sàn ba nhân ba thì bạn tự nhìn ra được chỗ hụt. Trung bình là $8:4=2$, tức là chỉ hứa có một bước từ $2$ trở lên. Vậy mà lấy chín mẩu giấy ra xếp, lần nào bạn cũng gặp một độ chênh từ $3$ trở lên.
+Với sàn ba nhân ba thì bạn tự nhìn ra được chỗ hụt. Trung bình là $\frac84=2$, tức là chỉ hứa có một bước từ $2$ trở lên. Vậy mà lấy chín mẩu giấy ra xếp, lần nào bạn cũng gặp một độ chênh từ $3$ trở lên. Chỉ xếp thử thì chưa chứng minh được rằng lúc nào cũng thế. Điều này cũng do câu đố 9 mà ra.
 
 ![Hình 7. Cách xếp tốt nhất cho sàn hai nhân hai và sàn ba nhân ba. Cả hai lần số trung bình đều hứa 2. Sàn thứ nhất đúng như lời hứa, sàn thứ hai có độ chênh 3.](figs/07-vi.svg)
 
 Như vậy số trung bình cho một chặn dưới đúng, nhưng chưa chắc đã là tốt nhất. Cách này chỉ nhìn một đường đi, không biết bên cạnh đường có chuyện gì. Cách này cũng không chỉ ra vụ cãi nhau nằm ở hàng rào nào. Chỉ biết "ít nhất một trong sáu bước này", còn lại thì Alice phải tự đi mà xem.
 
-Nhận ra loại câu đố này nhờ hai điều. Câu đố hứa rằng ở đâu đó có một thứ lớn. Và có một tổng đứng yên dù ta làm gì, lại chia được cho ít phần. Nếu chưa thấy tổng nào cố định thì phải đi tìm như Alice, và bỏ bớt những gì chỉ làm tăng số phần. Nửa còn lại của nguyên lý giúp ta tìm một thứ nhỏ: ít nhất một phần không lớn hơn trung bình.
+Loại câu đố này có hai dấu hiệu. Câu đố hứa rằng ở đâu đó có một thứ lớn. Và có một tổng không đổi, ta làm gì cũng vậy, mà chỉ phải chia cho ít phần. Nếu chưa thấy tổng nào như thế thì phải đi tìm như Alice, rồi chọn cách chia càng ít phần càng tốt. Muốn tìm một thứ nhỏ thì cũng làm được: ít nhất một phần không lớn hơn trung bình.
 
 ## Con đường đã đi
 
@@ -110,7 +110,7 @@ Bà Jorlisk nhặt kẹp lên khỏi sàn, cứ mỗi chiếc lại ngâm nga m�
 | Sáu đĩa, mười lăm bánh,
 | Mỗi đĩa hai cho đều.
 | Mười hai bánh yên chỗ,
-| Ba bánh đứng kêu rêu.
+| Ba bánh vẫn còn kêu.
 |
 | Bánh chẳng chịu đứng mãi,
 | Trèo lên đĩa mà nằm.
@@ -128,7 +128,7 @@ Bà để lại một chiếc kẹp trong túi tạp dề, vì thế nào cũng 
 >
 > **Vì sao.** Có một đường đi nhiều nhất $6$ bước từ $1$ tới $16$. Lấy các đoạn lên trừ các đoạn xuống thì được $15$. Vậy có một bước ít nhất là $\frac{15}6=2{,}5$, mà là số nguyên nên ít nhất là $3$.
 >
-> **Điều cách này không nói:** hai viên gạch ấy ở đâu, và $3$ có phải là số tốt nhất không. Số tốt nhất là $4$.
+> **Điều cách này không nói:** hai viên gạch ấy ở đâu. Và $3$ chưa phải là số tốt nhất có thể chứng minh: số ấy là $4$, ở đây ta tạm tin.
 
 Cách đọc các ký hiệu: $S$ là tổng cố định, $k$ là số phần, còn $\frac Sk$ là phần mỗi bên được nhận khi chia đều. Nếu phần nào cũng nhỏ hơn $\frac Sk$ thì tổng nhỏ hơn $k\cdot\frac Sk=S$. Nếu phần nào cũng lớn hơn thì tổng lớn hơn $S$.
 
@@ -148,7 +148,7 @@ Cách đọc các ký hiệu: $S$ là tổng cố định, $k$ là số phần, 
 3. Nếu hai viên chạm góc cũng là hàng xóm thì sao? Từ $1$ tới $16$ cần nhiều nhất bao nhiêu bước, và số trung bình hứa gì?
 
 ::: {.answers}
-**Lời giải.** 1. Bước đi xuống làm ta thấp hơn, và các bước khác phải leo bù cả đoạn ấy. Lên trừ xuống vẫn là $15$, nên ít bước hơn phải leo nhiều hơn. 2. Từ $1$ tới $16$ có thể phải đi $15$ bước, nên số trung bình chỉ hứa $1$. Mà đúng là xếp theo thứ tự $1$, $2$, $3$ cho đến $16$ thì chẳng ai cãi nhau. 3. Bây giờ được đi chéo, nên ba bước là đủ: mỗi bước vừa gần thêm một hàng, vừa gần thêm một cột. Trung bình là $15:3=5$, vậy có hai hàng xóm chênh nhau ít nhất $5$.
+**Lời giải.** 1. Bước đi xuống làm ta thấp hơn, và các bước khác phải leo bù cả đoạn ấy. Lên trừ xuống vẫn là $15$, nên ít bước hơn phải leo nhiều hơn. 2. Từ $1$ tới $16$ có thể phải đi $15$ bước, nên số trung bình chỉ hứa $1$. Mà đúng là xếp theo thứ tự $1$, $2$, $3$ cho đến $16$ thì chẳng ai cãi nhau. 3. Bây giờ được đi chéo, nên ba bước là đủ: mỗi bước vừa gần thêm một hàng, vừa gần thêm một cột. Trung bình là $\frac{15}3=5$, vậy có hai hàng xóm chênh nhau ít nhất $5$.
 :::
 
 ## Ghi chú lịch sử
