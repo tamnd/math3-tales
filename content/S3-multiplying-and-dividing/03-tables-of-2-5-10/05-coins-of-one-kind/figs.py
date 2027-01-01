@@ -19,11 +19,11 @@ TABLE, SEAM = '#37344f', '#2b2940'
 
 TEXT = {
     'en': dict(kinds='Three coins in the light: a coin with a hole is worth 2, a silver coin with a wavy edge is worth 5, a tiny golden coin is worth 10',
-               dark='The dark store: Rufus, Alice and Oliver stand at the table, and two bright eyes look down from the shelf', mixed='Twelve coins lie mixed up in the dark; one sees only their edges: some have a hole, some a wavy edge, some are tiny',
+               dark='The dark store: the baker, Rufus, Alice and Oliver feel for the coins on the table, and two bright eyes look down from the shelf', mixed='Twelve coins lie mixed up in the dark; one sees only their edges: some have a hole, some a wavy edge, some are tiny',
                two='An open hand in the dark with two tiny coins in it', heaps='Three heaps of coins in the dark: coins with a hole, coins with a wavy edge, tiny coins',
                nose='A finger in the dark touches the nose of a black cat', rows='A row of four silver coins with a wavy edge and a row of two tiny golden coins', home='Coins of cardboard on a table: some with a hole, some with a wavy edge, some small; a hand feels one of them'),
     'vi': dict(kinds='Ba đồng xu dưới ánh đèn: đồng có lỗ đáng giá 2, đồng bạc viền lượn sóng đáng giá 5, đồng vàng bé xíu đáng giá 10',
-               dark='Trong kho tối om: chú Rufus, Alice và Oliver đứng bên bàn, trên kệ có hai con mắt sáng nhìn xuống', mixed='Mười hai đồng xu nằm lẫn lộn trong bóng tối, chỉ thấy đường viền: có đồng có lỗ, có đồng viền lượn sóng, có đồng bé xíu',
+               dark='Trong kho tối om: bác thợ làm bánh, chú Rufus, Alice và Oliver lần tìm xu trên bàn, trên kệ có hai con mắt sáng nhìn xuống', mixed='Mười hai đồng xu nằm lẫn lộn trong bóng tối, chỉ thấy đường viền: có đồng có lỗ, có đồng viền lượn sóng, có đồng bé xíu',
                two='Một bàn tay xoè trong bóng tối, trên đó có hai đồng xu bé xíu', heaps='Ba chồng xu trong bóng tối: xu có lỗ, xu viền lượn sóng, xu bé xíu',
                nose='Trong bóng tối, một ngón tay chạm vào mũi con mèo đen', rows='Một hàng bốn đồng bạc viền lượn sóng và một hàng hai đồng vàng bé xíu', home='Những đồng xu bằng bìa trên bàn: đồng có lỗ, đồng viền lượn sóng, đồng nhỏ; một bàn tay đang sờ một đồng'),
 }
@@ -44,6 +44,12 @@ def lay(s, places, k, **how):
         s.add(coin(x, y, v, k, **how))
 
 
+def baker(x, y, k):
+    """The baker: a white coat, an apron and a high white cap. He is kit's edmund in other clothes."""
+    return (kit.person(('edmund', dict(coat='#f4efe2', hair='#8d8a86', legs='#6b6a72')), x, y, k, 1, -4)
+            + f'<path d="M-15 -122 L-17 -140 Q-25 -158 -9 -158 Q0 -168 10 -158 Q25 -158 17 -140 L15 -122 Z" fill="#fff" stroke="#2b2b2b" stroke-width="1.8" stroke-linejoin="round" transform="translate({x} {y}) scale({k})"/>')
+
+
 def count(places):
     return {v: sum(w == v for w, _, _ in places) for v in PAID}
 
@@ -61,8 +67,10 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     store(s, 350, 120, night=True, posts=(60, 640))
     s.add(kit.cat(470, 120, 1.25, '#1b1a28', -1))
-    s.add(guest('rufus', 150, 384, 1.5, 1, -8, holds=False), kit.person('alice', 440, 384, 1.45, -1, -14), kit.person('oliver', 590, 384, 1.45, -1, -6))
-    table(s, 290, 384, 150, 92)
+    s.add(baker(76, 384, 1.5), guest('rufus', 196, 384, 1.5, 1, -12, holds=False), kit.person('alice', 508, 384, 1.45, -1, -10), kit.person('oliver', 628, 384, 1.45, -1, 4))
+    table(s, 352, 384, 440, 92)
+    for i in range(sum(PAID.values())):
+        s.add(f'<ellipse cx="{214 + 25 * i}" cy="{289 - 4 * (i % 3 == 1)}" rx="{6 if i in (3, 9) else 9}" ry="3.4" fill="#e6cf7a" stroke="#2b2b2b" stroke-width="1.4"/>')
     s.add(f'<rect width="{s.w}" height="{s.h}" fill="#25233c" opacity=".66"/>')
     for x in (459, 472):
         s.add(f'<ellipse cx="{x}" cy="66" rx="5.5" ry="6.5" fill="#f6e27a"/><ellipse cx="{x}" cy="66" rx="1.7" ry="5.5" fill="#1b1a28"/>')
