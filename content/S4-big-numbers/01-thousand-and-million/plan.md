@@ -47,7 +47,7 @@ The words "three zeros" come in, but the names of the groups of three digits wai
 - The hand: each number is one step of Vesta and one second of the watch. Then the chalk writes ten times as long, line by line.
 - Sentence: "A million is not a little more than a thousand. It is a thousand times a thousand." / "Một triệu không phải là hơn một nghìn một ít. Một triệu là một nghìn lần một nghìn."
 - Numbers: 1000 in 16 min 40 s, 10 000 in 2 h 46 min 40 s, a million in 11 days 13 h 46 min 40 s. Mistake: after thousand comes million, so it must be near.
-- Pictures: 1 and 2 Vesta on the stairs (which number?), 3 sixteen circles and a rest, 4 the clock, 5 one golden lighthouse and the white ones, 6 days and nights, 7 a very quiet tea, 8 a wall of squared paper at home.
+- Pictures: 1 and 2 Vesta on the stairs (which number?), 3 sixteen circles and a rest, 4 the clock, 5 one golden lighthouse and the white ones, 6 days and nights, 7 tea at four, and nobody talks, 8 a wall of squared paper at home.
 
 ## The workshop: Rain at the Foot of the Stairs / Ngày mưa dưới chân cầu thang
 
