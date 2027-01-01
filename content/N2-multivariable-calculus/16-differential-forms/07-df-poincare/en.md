@@ -79,7 +79,7 @@ If one puts up a fence from the post straight to the west, as far as the land go
 
 ## A hole in space
 
-"And if I take a hole out of space?" asked Oliver. "A small ball?"
+"And if I cut a hole in space?" asked Oliver. "Only as large as a small ball."
 
 One can go round a ball as well. Then a ball is missing from space, as the post is missing from the plan. But a string that is tied round a ball can be pushed off over the top, and then it is pulled together. In space without a ball each form for one step that gives 0 in the mill has a height after all. That we take on trust here.
 
