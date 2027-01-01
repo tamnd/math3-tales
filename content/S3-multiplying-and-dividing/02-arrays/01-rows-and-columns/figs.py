@@ -77,7 +77,7 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     hall(s, 340)
     people = ((150, 'oliver', SAID[0]), (350, 'alice', SAID[1]), (540, 'nora', SAID[2]))
-    for x, who, said in people:
+    for x, who, _ in people:
         s.add(guest('nora', x, 352, 1.65, -1, -50) if who == 'nora' else kit.person(who, x, 352, 1.75, 1, -50))
     table(s, 350, 392, 660, 110)
     for x, _, said in people:
