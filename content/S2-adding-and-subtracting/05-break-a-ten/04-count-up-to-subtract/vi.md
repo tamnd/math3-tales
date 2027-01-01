@@ -33,7 +33,7 @@ Giáo sư Abel trèo qua đống que. "Ai thích đếm nào?" ông hỏi.
 
 Cả ngõ im phăng phắc.
 
-Chỉ thiếu mỗi Oliver. Cậu đã ra chỗ bức tường thấp. Trên tường có vạch sơn trắng, từ 0 đến 1000, mỗi bước rộng bằng một ngón tay. Oliver đi dọc bức tường, tìm số 497 và số 503.
+Chỉ thiếu mỗi Oliver. Cậu đã ra chỗ bức tường thấp. Trên tường có đường sơn trắng, từ 0 đến 1000, mỗi bước rộng bằng một ngón tay. Oliver đi dọc bức tường, tìm số 497 và số 503.
 
 "Alice ơi! Hai số này ở gần nhau lắm!"
 
