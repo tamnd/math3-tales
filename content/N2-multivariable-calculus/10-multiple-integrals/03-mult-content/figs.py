@@ -17,10 +17,10 @@ TEXT = {
         titles=['The round room in a square', 'Fields inside and fields on the edge', 'The gaps stand on less and less floor', 'An ant on a quarter of the edge', 'Boards along a parabola',
                 'The dust of the fractions', 'Boards for an endless list', 'The road of the tale']),
     'vi': dict(
-        east='về đông, x', north='về bắc, y', map='Sàn nhìn từ trên', strips='{} dải trên mỗi mét', ant='con kiến', nail='đinh',
+        east='về đông, x', north='về bắc, y', map='Sàn phòng nhìn từ trên', strips='{} dải trên mỗi mét', ant='con kiến', nail='đinh',
         boards='{} tấm ván', column='một cột', dust='mẫu số đến {}', rest='và cứ thế', inside='cao 1', outside='cao 0',
         road=[('Sàn hình tròn', 'ngoài phòng cho bằng 0'), ('Các ô ở mép', 'khe cao, sàn hẹp'), ('Thể tích bằng 0', 'hữu hạn tấm ván'), ('Bậc nhảy vô hại', 'f khả tích'),
-              ('Sàn D tùy ý', 'ngoài D cho bằng 0'), ('Đám bụi', 'không có thể tích')],
+              ('Sàn D tùy ý', 'ngoài D cho bằng 0'), ('Đám bụi', 'không tính được thể tích')],
         titles=['Căn phòng tròn trong một hình vuông', 'Các ô bên trong và các ô ở mép', 'Khe hở đứng trên phần sàn hẹp dần', 'Con kiến trên một phần tư mép sàn', 'Các tấm ván dọc đường parabol',
                 'Đám bụi của các phân số', 'Ván cho một danh sách không có điểm cuối', 'Con đường của truyện']),
 }

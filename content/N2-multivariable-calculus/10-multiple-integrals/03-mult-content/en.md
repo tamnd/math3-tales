@@ -42,7 +42,7 @@ With a thousand strips per metre, all the edge fields together are smaller than 
 
 ![Figure 4. A quarter of the edge with 8 strips per metre. The ant enters a new field at each of the 14 dots, so it visits 15 fields.](figs/04-en.svg)
 
-Here is the word for such an edge. A set has **content zero** if for each allowed amount $\varepsilon$, however small, one can cover the set with *finitely many* boxes whose volumes add up to less than $\varepsilon$. On a floor the boxes are flat fields, and the volume is their area. So the edge of the round room has content zero, the gap between the two sums becomes as small as one likes, and the room has an exact volume. It is the number that you know from school, $\pi\approx3.14$ cubic metres, and the milkman owed the valley $314$ glasses.
+Here is the word for such an edge. A set has **content zero** if for each allowed amount $\varepsilon$, however small, one can cover the set with *finitely many* boxes whose volumes add up to less than $\varepsilon$. On a floor the boxes are flat fields, and the volume is their area. So the edge of the round room has content zero, the gap between the two sums becomes as small as one likes, and the room has an exact volume. The snow is $1$ metre high, so this volume has the same number as the area of the floor, and you know that one from school: $\pi\approx3.14$. The room holds $\pi$ cubic metres, and the milkman owed the valley $314$ glasses.
 
 ## Who owns the edge?
 
@@ -77,19 +77,21 @@ Not every room has a mason with a rope. Suppose that an edge follows the curve $
 | the edge of the round room | the edge fields | less than $\frac8k$ |
 | the curve $y=x^2$ up to $x=1$ | $n$ boards | $\frac1n$ |
 
-The boards work for the curve of every continuous function on a closed piece of the line, also when it goes up and down. A board is the piece between the lowest and the highest place in one strip, and that is just what lies between the two lids. Alice's promise from the blue room says that these pieces together become as small as one likes. In the same way, the surface of a heap without jumps has content zero in space. The skin of the snow fills no cup.
+The boards work for the curve of every continuous function on a closed piece of the line, also when it goes up and down. A board is the piece between the lowest and the highest place in one strip, and that is just what lies between the two lids. Alice's promise from the blue room says that these pieces together become as small as one likes. In the same way, the surface of a heap without jumps has content zero in space. It is only the skin of the snow.
 
-Now one can say which jumps are harmless. Let a height on a closed box have a bound, say $M$, so that it lies between $-M$ and $M$, and let all its jumps lie in a set of content zero. Cover the jumps with finitely many boxes of a total below $\varepsilon$, each a little wider than necessary. On them the two lids are at most $2M$ apart, so they cost less than $2M\varepsilon$. What remains of the floor still has its edge, and there is no jump on it, so there the promise of the blue room holds. **A height with a bound whose jumps have content zero is integrable.**
+Now one can say which jumps are harmless. A **jump** is a place at which the height is not continuous: as near to it as one likes there are heights that differ from its own by some fixed amount, as by $1$ metre at the wall. Let a height on a closed box have a bound, say $M$, so that it lies between $-M$ and $M$, and let all its jumps lie in a set of content zero. Cover the jumps with finitely many boxes of a total below $\varepsilon$. On them the two lids are at most $2M$ apart, so they cost less than $2M\varepsilon$.
 
-This gives us the integral over a floor $D$ of almost any shape: draw a box around it, and put $0$ where $D$ is not. A larger box only adds zeros. The one condition is that the edge of $D$ has content zero, and then one calls $D$ **Jordan measurable**. And if one cuts a floor along such a line, the volumes over the two parts add up to the whole. Nothing stays on the blade.
+Make each of these boxes a little wider, so little that the total stays below $\varepsilon$. Then no jump lies on the edge of the covered part, and the rest of the floor can be taken with its whole edge and still has no jump. So on the rest the promise of the blue room holds. **A height with a bound whose jumps have content zero is integrable.**
+
+This gives us the integral over a floor $D$ of almost any shape: draw a box around it, and put $0$ where $D$ is not. A larger box only adds zeros. There are two conditions. The edge of $D$ must have content zero, and then one calls $D$ **Jordan measurable**. And the height on $D$ must have a bound, and its jumps inside $D$ must have content zero too. If one cuts a floor along a line of content zero, the volumes over the two parts add up to the whole.
 
 ## The dust
 
 "Then everything thin is harmless," said Oliver, and he looked for something thinner than a line. He found dust. On a floor of one metre by one metre, let the snow be $1$ metre high at each place whose two coordinates are both fractions, such as $(\frac12,\ \frac37)$, and let all other places be bare. Between any two fractions there are more fractions, and also numbers like $\frac{\sqrt2}2$ that are none. So *each* field, however small, has dust in it and bare places too.
 
-![Figure 6. The dust of the fractions, with denominators up to 5, up to 10 and up to 20. With all denominators there is no field without dust.](figs/06-en.svg)
+![Figure 6. The dust of the fractions, with denominators up to 5, up to 10 and up to 20. The white bands beside the simple fractions fill up later: with all denominators there is no field without dust.](figs/06-en.svg)
 
-Each field has the lowest height $0$ and the highest height $1$. On every net the lower sum is $0$, the upper sum is $1$, and the milkman can look for the price as long as he likes. This heap has no volume. The dust does not have content zero either: if finitely many boxes, each with its edge, left a free place on the floor, they would leave a small free square around it, and in this square there would be dust.
+Each field has the lowest height $0$ and the highest height $1$. On every net the lower sum is $0$, the upper sum is $1$, and the milkman can look for the price as long as he likes. This heap has no volume. The dust does not have content zero either. Suppose that finitely many boxes, each with its edge, cover all the dust. If they left one place of the floor free, they would leave a small free square around it, and in this square there would be dust. So they leave nothing free. They cover the whole floor, and their areas add up to at least $1$, never to less than a small $\varepsilon$.
 
 But what if *infinitely many* boxes were allowed? One can write the dust as a list, first the places with small denominators, then those with larger ones. Let the first place have a board of the area $\frac\varepsilon2$, the second one of $\frac\varepsilon4$, the third one of $\frac\varepsilon8$, and so on. Every place gets its board, and all of them together have no more than $\varepsilon$.
 
@@ -113,11 +115,11 @@ The milkman paid his $314$ glasses. He could now have a volume for each room of 
 >
 > **Harmless jumps:** let $f$ be a function with a bound on a closed box $Q$. If the places where $f$ is not continuous form a set of content zero, then $f$ is integrable on $Q$.
 >
-> **Integral over a region:** let $D$ lie in the box $Q$, and let the edge of $D$ have content zero. Let $f_D$ be $f$ on $D$ and $0$ outside. Then
+> **Integral over a region:** let $D$ lie in the box $Q$, and let the edge of $D$ have content zero. Let $f$ have a bound on $D$, and let it be continuous on $D$ except in a set of content zero. Let $f_D$ be $f$ on $D$ and $0$ outside. Then $f_D$ is integrable on $Q$, and one writes
 >
 > $$\iint_Df\,dA=\iint_Qf_D\,dA,\qquad v(D)=\iint_D1\,dA$$
 >
-> If $D_1$ and $D_2$ have only a set of content zero in common, then the integral over both together is the sum of the two integrals.
+> If two such regions $D_1$ and $D_2$ have only a set of content zero in common, then the integral of $f$ over both together is the sum of the two integrals.
 
 How to read the signs: $v(B)$ is the area of $B$ on a floor and the volume of $B$ in space. The letter $D$ below the sign of the integral names the floor on which the heap stands. The edge of $D$ is made of the places that have points of $D$ and points outside $D$ as near as one likes. In $v(D)$ the heap is $1$ high, so its volume has the same number as the area of its floor. In the story, $v(D)=\pi$ for the round room.
 
