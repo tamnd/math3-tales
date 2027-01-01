@@ -10,7 +10,7 @@ TEXT = {
         who=['Oliver', 'the measurer', 'Alice', 'Abel'], cm='cm', to=' to ', high='height 20', base='base: the outer circle, 40π ≈ 126 cm',
         a='a', b='b', turn='turn t', mid='middle distance (a + b)/2', width='width b − a', box='boxes', rings='rings and rays',
         paper='the paper', disc='the disc', radius=['radius 1/2', 'radius 1'], areas=['3.14', '6.28', '0.79', '3.14'], grow=['times 2', 'times 4'],
-        heap='the heap', walls='four round walls', above='the floor from above', pit='the pit', down='2 steps', side='1 step', t='t',
+        heap='the heap', walls='one height for each ring', above='the floor from above', pit='the pit', down='2 steps', side='1 step', t='t',
         depth=['depth 1/r', 'depth 1/r²'], pole='pole', each='snow in each ring, in m³', ring=['1 to 1/2', '1/2 to 1/4', '1/4 to 1/8', '1/8 to 1/16'],
         road=[('The cake', '1, 3, 5, 7 of 16'), ('One piece', 'middle · width · turn'), ('The factor r', 'the piece at one spot'),
               ('The heap', 'rings of one height'), ('The apple', 'a reach for each turn'), ('The pole', '1/r ends, 1/r² does not')],
@@ -25,11 +25,11 @@ TEXT = {
                 'Six steps: the cake, one piece, the factor r, the heap, the apple, the pole']),
     'vi': dict(
         who=['Oliver', 'người đo băng', 'Alice', 'Abel'], cm='cm', to=' đến ', high='cao 20', base='đáy: đường tròn ngoài cùng, 40π ≈ 126 cm',
-        a='a', b='b', turn='góc quay t', mid='khoảng cách ở giữa (a + b)/2', width='bề rộng b − a', box='hộp vuông', rings='vòng và tia',
+        a='a', b='b', turn='góc quay t', mid='bán kính trung bình (a + b)/2', width='bề rộng b − a', box='hộp vuông', rings='vòng và tia',
         paper='tờ giấy', disc='hình tròn', radius=['bán kính 1/2', 'bán kính 1'], areas=['3,14', '6,28', '0,79', '3,14'], grow=['nhân 2', 'nhân 4'],
-        heap='đống tuyết', walls='bốn bức tường tròn', above='mặt sàn nhìn từ trên', pit='cái hõm', down='2 nấc', side='1 nấc', t='t',
-        depth=['dày 1/r', 'dày 1/r²'], pole='cột', each='lượng tuyết từng vòng, m³', ring=['1 vào 1/2', '1/2 vào 1/4', '1/4 vào 1/8', '1/8 vào 1/16'],
-        road=[('Cái bánh', '1, 3, 5, 7 trên 16'), ('Một mẩu', 'giữa · bề rộng · góc quay'), ('Hệ số r', 'khi mẩu co về một chỗ'),
+        heap='đống tuyết', walls='mỗi vòng một chiều cao', above='mặt sàn nhìn từ trên', pit='cái hõm', down='2 nấc', side='1 nấc', t='t',
+        depth=['dày 1/r', 'dày 1/r²'], pole='cột', each='lượng tuyết từng vòng, m³', ring=['1 đến 1/2', '1/2 đến 1/4', '1/4 đến 1/8', '1/8 đến 1/16'],
+        road=[('Cái bánh', '1, 3, 5, 7 phần 16'), ('Một mẩu', 'giữa · bề rộng · góc quay'), ('Hệ số r', 'khi mẩu co về một chỗ'),
               ('Đống tuyết', 'mỗi vòng một chiều cao'), ('Quả táo', 'mỗi hướng một tầm với'), ('Cây cột', '1/r hữu hạn, 1/r² thì không')],
         titles=['Cái bánh tròn nhìn từ trên xuống, cắt thành một hình tròn và ba vòng rộng bằng nhau, có tên bốn người nhận và quả dâu ở giữa',
                 'Bốn dải dẹt, dải dưới dài hơn dải trên, ghép lại thành một tam giác rộng',
@@ -219,6 +219,9 @@ def drifts(t, num):
         s.line(x0 - 20, foot, x0 + u + 16, foot, INK, 1.5)
         s.text(x0 + u * .68, 84, t['depth'][k], bold=True)
         s.text(x0 - 8, 30, t['pole'], at='end', size=14)
+        for z in (2, 4, 6, 8):
+            s.line(x0 - 9, foot - v * z, x0 - 3, foot - v * z, INK, 1.5)
+            s.text(x0 - 13, foot - v * z + 5, f'{z} m', GREY, at='end', size=14)
         for r, name in ((1, '1 m'), (.5, '1/2'), (.25, '1/4')):
             s.text(x0 + u * r, foot + 20, name, GREY, size=14)
         s.text(x0 + u / 2, 262, t['each'], size=15)
