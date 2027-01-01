@@ -11,7 +11,7 @@ It had happened like this. The turner never listens to a lathe. He puts his mug 
 
 ## Two castings, four kept lines
 
-The first casting had the chalk mark, the small right angle that means "normal": the machine and its partner, the one with rows and columns exchanged and $i$ replaced by $-i$, give answers of equal length to each push. Its dials could show turning numbers, that is complex ones, and on its plate stood
+The first casting had the chalk mark, the small right angle that means "normal". Each machine has a partner, whose plate has rows and columns exchanged and $i$ replaced by $-i$. The mark says that the machine and its partner give answers of equal length to each push. The dials of this casting could show turning numbers, that is complex ones, and on its plate stood
 
 $$A=\begin{pmatrix}2&i\\i&2\end{pmatrix}.$$
 
@@ -39,7 +39,7 @@ By Pythagoras the squared length of each piece is $\frac14+\frac14=\frac12$. Tog
 
 $$(0,1)=(1,1)-(1,0).$$
 
-The pieces have the squared lengths $2$ and $1$, together $3$. The rods carry three times what has been put in.
+The pieces have the squared lengths $2$ and $1$, together $3$. One went in, and the two rods have to carry three.
 
 ![Figure 2. The same push (0, 1), split along the rods of the first casting and along the rods of Oliver. The numbers are the squared lengths of the pieces.](figs/02-en.svg)
 
@@ -49,11 +49,13 @@ The pieces have the squared lengths $2$ and $1$, together $3$. The rods carry th
 | (1, −1) | 2 | 2 | 6 |
 | (2, 1) | 5 | 5 | 3 |
 
-Sometimes it is too much and sometimes too little, and in this shop the difference goes into the bed of the lathe and from there into the tea. If the rods stand at a right angle, the push is the long side of a right-angled triangle whose short sides are the pieces, and the two sums agree for each push. So the turner had not read a secret out of his mug. He had read the theorem of Pythagoras.
+If the rods stand at a right angle, the push is the long side of a right-angled triangle whose short sides are the pieces, and the two sums agree for each push. On Oliver's rods the sum is sometimes too large and sometimes too small, and in this shop the difference goes into the bed of the lathe and from there into the tea. Any machine clamped on these two rods would make rings. But $W$ keeps no other lines, so Oliver could not have found better ones.
 
-The question was only why the mark had known it. Was the first casting lucky, or must each marked one have such rods?
+The tea therefore tests two things at once. It is flat only if the rods stand at right angles and the machine keeps each of them. If one of the two fails, there are rings.
 
-## The corner has no room
+Was the first casting lucky, or must each marked one have such rods?
+
+## The empty corner
 
 In the first tale the turner had made a set-up with right angles for any machine, if complex numbers are allowed. The first rod lies on a kept line, and the second stands at the square to it, whether the machine likes it or not. The plate is then upper triangular: below the diagonal there is a $0$, and above it there may be something.
 
@@ -61,7 +63,7 @@ For $W$ the old dials are already such a set-up. Now give the push $(1,0)$, the 
 
 $$W\,(1,0)=(1,0),\qquad W^{*}(1,0)=(1,1).$$
 
-The machine answers with the first column of its plate, and the partner answers with the first row. The squared lengths are $1$ and $1+1$, and what makes the second one larger is the $1$ in the upper corner, nothing else.
+The machine answers with the first column of its plate, and the partner answers with the first row. (If there are complex numbers in the row, the partner has their conjugates, and these have the same size.) The squared lengths are $1$ and $1+1$. The second is larger, and the extra $1$ comes from the upper corner.
 
 So take a marked casting, set it up like this, and let the plate be $\begin{pmatrix}a&t\\0&d\end{pmatrix}$. The knock on the first rod gives $|a|^2$ for the machine and $|a|^2+|t|^2$ for the partner. But the mark says that the two are equal. Then $|t|^2$ is $0$, and the corner is empty. The second rod no longer leans on the first, and it lies on a kept line itself.
 
@@ -71,15 +73,21 @@ With three dials or more it goes on in the same way. The first row has nothing b
 
 And the other way round? If a machine has such a set-up, its plate there has numbers on the diagonal only. Its partner has their conjugates in the same places, and in both orders one gets the squared sizes $|a|^2$, $|d|^2$ and so on. So the machine is normal. The mark and the good set-up always come together.
 
-Professor Abel called this the **spectral theorem**. The list of the eigenvalues of a machine is its spectrum. The turner said that he had always called it tea.
+"Must I measure the right angle each time?" asked Alice. Not if the two numbers are different. Let a marked machine $T$ keep the rods $\mathbf u$ and $\mathbf v$ with the numbers $\lambda$ and $\mu$. We know from the last tale that the partner keeps the same rods with the conjugate numbers. In the ruler a machine may change sides, and there it becomes the partner:
+
+$$\mu\langle\mathbf u,\mathbf v\rangle=\langle\mathbf u,T\mathbf v\rangle=\langle T^{*}\mathbf u,\mathbf v\rangle=\lambda\langle\mathbf u,\mathbf v\rangle.$$
+
+(The ruler conjugates the first list, so $\overline\lambda$ comes out as $\lambda$.) If $\mu$ and $\lambda$ are different, both ends can only agree if $\langle\mathbf u,\mathbf v\rangle=0$. This is the right angle.
+
+Professor Abel called this the **spectral theorem**. The list of the eigenvalues of a machine is its spectrum.
 
 ::: {.verse}
 **What the Tea Said**
 
 | Two lines that are kept, and you think you are done?
 |     Look down, there's a ring in the tea.
-| For the push that you gave to your rods was a one,
-|     And the rods have to carry a three.
+| You gave them a push, and the square of it's one,
+|     But the squares of the pieces make three.
 |
 | But stand them up square, and you'll find that the sum
 |     Of the squares of the pieces is fair:
@@ -89,7 +97,7 @@ Professor Abel called this the **spectral theorem**. The list of the eigenvalues
 
 ## Split, stretch, add
 
-What does one get for a good set-up, apart from a dry pair of shoes? The turner took down a marked casting with real numbers only:
+What is a good set-up good for? The turner took down a marked casting with real numbers only:
 
 $$M=\begin{pmatrix}2&1\\1&2\end{pmatrix}$$
 
@@ -112,10 +120,10 @@ And because one only has to change the numbers, one can see from them what kind 
 | The normal machine is | if all its numbers lie | because | Example |
 |---|---|---|---|
 | self-adjoint | on the real line | $\overline\lambda=\lambda$ | $M$ with $3$ and $1$ |
-| skew | on the line through $0$ and $i$ | $\overline\lambda=-\lambda$ | $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$ with $2i$ and $-2i$ |
+| skew | on the imaginary line, through $0$ and $i$ | $\overline\lambda=-\lambda$ | $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$ with $2i$ and $-2i$ |
 | unitary | on the circle with radius $1$ | $\overline\lambda\,\lambda=1$ | quarter turn with $i$ and $-i$ |
 
-($\lambda$ stands for any of the eigenvalues.) The first casting has the numbers $2+i$ and $2-i$. They lie on none of these lines, and the tea does not mind.
+($\lambda$ stands for any of the eigenvalues.) The first casting has the numbers $2+i$ and $2-i$. They lie on none of these three, and the casting is normal all the same.
 
 ![Figure 5. The plane of the complex numbers with the eigenvalues of four normal machines. A cross in the free part belongs to a machine of none of the three kinds.](figs/05-en.svg)
 
@@ -139,7 +147,11 @@ Then he took the next marked casting from the shelf. It had three dials, and the
 >
 > **Real case:** a real matrix has an orthonormal basis of real eigenvectors if and only if it is symmetric.
 
-How to read the signs: the columns of $U$ are the rods, and $D$ has the eigenvalues on its diagonal. The projection $P_k$ takes from a vector its piece in the $k$-th eigenspace. For $M$ the pieces of $(3,1)$ are $(2,2)$ and $(1,-1)$. Over the real numbers the theorem is false as it stands: the quarter turn is normal and has no real eigenvector. For the symmetric matrices, which are the real self-adjoint ones, all eigenvalues are real, and then real rods are enough (A1, Chapter 12).
+How to read the signs: the columns of $U$ are the rods, and $D$ has the eigenvalues on its diagonal. The projection $P_k$ takes from a vector its piece in the $k$-th eigenspace. For $M$ the two projections have the plates
+
+$$P_1=\frac12\begin{pmatrix}1&1\\1&1\end{pmatrix},\qquad P_2=\frac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad M=3P_1+1P_2.$$
+
+They send $(3,1)$ to its pieces $(2,2)$ and $(1,-1)$. The squared lengths of the pieces are $8$ and $2$, together $10$. For the push $\frac1{\sqrt{10}}(3,1)$ of length $1$ the average is therefore $\frac8{10}\cdot3+\frac2{10}\cdot1=2.6$, between the two eigenvalues. Over the real numbers the theorem is false as it stands: the quarter turn is normal and has no real eigenvector. For the symmetric matrices, which are the real self-adjoint ones, all eigenvalues are real, and then real rods are enough (A1, Chapter 12).
 
 ## Alice's notebook
 
@@ -154,7 +166,7 @@ How to read the signs: the columns of $U$ are the rods, and $D$ has the eigenval
 ## Think about it
 
 1. Find two rods for $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ and the two numbers. Are the rods at a right angle?
-2. A machine has kept lines at right angles with the numbers $3$ and $1$. Which numbers belong to the machine that makes five beats of it and then takes away the push itself?
+2. A machine has kept lines at right angles with the numbers $3$ and $1$. Let it run for five beats and then subtract the first push from the result. Which numbers does this combined machine have?
 3. A gauge shows $\langle\mathbf v,T\mathbf v\rangle$ for pushes of length $1$. For $M$ it never shows more than $3$. For $W$, with the eigenvalues $1$ and $2$, take $\mathbf v=\frac1{\sqrt5}(1,2)$. What does it show, and why can this happen?
 
 ::: {.answers}
@@ -163,6 +175,6 @@ How to read the signs: the columns of $U$ are the rods, and $D$ has the eigenval
 
 ## History notes
 
-**A small circle in the right place.** A bolt that comes from the forge must be centred before it is turned, that is, one must find its axis at both ends. James Nasmyth, the engineer who also built steam hammers, wrote in his autobiography that this was done "by trial and frequent error" and was "a most tedious process". In 1836 he built a small tool for it. The bolt lies in two V-shaped supports and is slowly turned against a steel point, and the point scratches a small circle round the true centre. "Any boy" could now find it, he wrote. The point draws a circle and no dot, because only the axis stays in its place while the bolt turns.
+**A small circle in the right place.** A bolt that comes from the forge must be centred before it is turned, that is, one must find its axis at both ends. James Nasmyth, the engineer who also built steam hammers, wrote in his autobiography that this was done "by trial and frequent error" and was "a most tedious process". In 1836 he built a small tool for it. The bolt lies in two V-shaped supports and is slowly turned against a steel point, and the point scratches a small circle round the true centre. "Any boy" could now find it, he wrote. The axis is the line that the turning bolt keeps, and the next tale looks for one.
 
 *Source: James Nasmyth, "James Nasmyth, Engineer: An Autobiography", list of inventions, entry of 1836. Project Gutenberg, text 476.*

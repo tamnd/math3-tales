@@ -78,6 +78,7 @@ if __name__ == '__main__':
     assert ten == [[(59049 + 1) // 2, (59049 - 1) // 2], [(59049 - 1) // 2, (59049 + 1) // 2]]
     p1, p2 = [[F(1, 2), F(1, 2)], [F(1, 2), F(1, 2)]], [[F(1, 2), F(-1, 2)], [F(-1, 2), F(1, 2)]]
     assert times(p1, p2) == [[0, 0], [0, 0]] and [[3 * x + y for x, y in zip(r, s, strict=True)] for r, s in zip(p1, p2, strict=True)] == PLATE
+    assert run(p1, (3, 1)) == (2, 2) and run(p2, (3, 1)) == (1, -1) and (size((2, 2)), size((1, -1)), size((3, 1))) == (8, 2, 10)
     # averages: for PLATE never outside 1 and 3; for WOBBLE above 2
     pushes = [(x, y) for x in range(-9, 10) for y in range(-9, 10) if x or y]
     assert all(1 <= reading(PLATE, v) <= 3 for v in pushes)

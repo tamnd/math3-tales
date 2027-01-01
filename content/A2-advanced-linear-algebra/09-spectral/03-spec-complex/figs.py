@@ -9,7 +9,7 @@ TEXT = {
         quiet='rods at a right angle', wobble='rods of Oliver', push='push (0, 1)', first='first row and column', then='then the second', last='then the third',
         same='one number in the column, so one in the row', out='answer (7, 5)', inn='push (3, 1)', real='real line', circle='circle of radius 1', imag='imaginary line',
         names=['M: 3 and 1', 'skew: 2i and −2i', 'quarter turn: i and −i', 'A: 2 + i and 2 − i'],
-        road=[('Mark', 'equal lengths at each push'), ('Set-up of 9.1', '0 below the diagonal'), ('First knock', 'row as long as column'), ('Corner is 0', 'nothing above either'),
+        road=[('Mark', 'equal lengths at each push'), ('Square set-up', '0 below the diagonal'), ('First knock', 'row as long as column'), ('Corner is 0', 'nothing above either'),
               ('Good set-up', 'rods on kept lines, 90°'), ('Split, stretch, add', 'each piece by its number')],
         titles=['Two mugs of tea. The left one is smooth, the right one has rings',
                 'The arrow (0, 1). On the left it is the sum of two short arrows at a right angle, on the right of two longer arrows',
@@ -20,9 +20,9 @@ TEXT = {
     'vi': dict(
         quiet='hai thanh vuông góc', wobble='hai thanh của Oliver', push='cú đẩy (0, 1)', first='hàng và cột thứ nhất', then='rồi thứ hai', last='rồi thứ ba',
         same='cột có một số nên hàng cũng có một số', out='câu trả lời (7, 5)', inn='cú đẩy (3, 1)', real='trục thực', circle='đường tròn bán kính 1', imag='trục ảo',
-        names=['M: 3 và 1', 'phản liên hợp: 2i và −2i', 'quay góc vuông: i và −i', 'A: 2 + i và 2 − i'],
-        road=[('Dấu phấn', 'cú đẩy nào cũng khớp'), ('Bộ gá ở truyện đầu', 'dưới đường chéo là 0'), ('Cú gõ thứ nhất', 'hàng dài bằng cột'), ('Góc trên là 0', 'phía trên cũng trống'),
-              ('Bộ gá tốt', 'thanh được giữ, vuông góc'), ('Tách, kéo giãn, cộng', 'mảnh nào theo số ấy')],
+        names=['M: 3 và 1', 'phản tự liên hợp: 2i và −2i', 'quay góc vuông: i và −i', 'A: 2 + i và 2 − i'],
+        road=[('Dấu phấn', 'cú đẩy nào cũng khớp'), ('Bộ gá vuông góc', 'dưới đường chéo là 0'), ('Cú gõ thứ nhất', 'hàng dài bằng cột'), ('Ô góc trên là 0', 'phía trên cũng trống'),
+              ('Bộ gá tốt', 'giữ nguyên, vuông góc'), ('Tách, kéo giãn, cộng', 'mỗi mảnh theo số của nó')],
         titles=['Hai cốc trà. Cốc bên trái phẳng lặng, cốc bên phải gợn vòng',
                 'Mũi tên (0, 1). Bên trái nó là tổng của hai mũi tên ngắn vuông góc, bên phải là tổng của hai mũi tên dài hơn',
                 'Ba tấm biển ba hàng. Từng bước một, các ô phía trên đường chéo thành 0',
@@ -34,12 +34,12 @@ TEXT = {
 
 def tea(t, num):
     s = Sheet(700, 250)
-    for x, word, rings in ((200, t['quiet'], 0), (500, t['wobble'], 5)):
+    for x, word, rings in ((200, t['quiet'], 0), (500, t['wobble'], 7)):
         s.path(f'M {x + 82} 92 C {x + 132} 80 {x + 132} 142 {x + 82} 130', 'none', INK, 8)
         s.ring(x, 110, 88, 88, INK, 3, '')
         s.dot(x, 110, '#e3c39a', 78)
         for k in range(rings):
-            s.ring(x, 110, 12 + 14 * k, 12 + 14 * k, '#8a5a2b', 2, '')
+            s.ring(x, 110, 9 + 11 * k, 9 + 11 * k, '#8a5a2b', 2, '')
         s.text(x, 232, word, size=15, bold=True)
     return s
 
@@ -131,8 +131,8 @@ def spectrum(t, num):
     for kind, points in enumerate((((3, 0), (1, 0)), ((0, 2), (0, -2)), ((0, 1), (0, -1)), ((2, 1), (2, -1)))):
         for a, b in points:
             mark(kind, x + a * u, y - b * u)
-        mark(kind, 530, 60 + 34 * kind)
-        s.text(548, 65 + 34 * kind, t['names'][kind], at='start', size=14)
+        mark(kind, 480, 60 + 34 * kind)
+        s.text(498, 65 + 34 * kind, t['names'][kind], at='start', size=14)
     return s
 
 
