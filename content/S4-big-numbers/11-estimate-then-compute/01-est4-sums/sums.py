@@ -19,6 +19,7 @@ if __name__ == '__main__':
     assert sum(DAYS) == 6091 > ASKED
     # the questions
     assert 126 + 217 == 343 and 217 - 126 == 91 == sum(DAYS) - ASKED
-    assert [nearest(d, 1000) for d in (2684, 3198)] == [3000, 3000] and [nearest(d, 100) for d in (2684, 3198)] == [2700, 3200] and 2684 + 3198 == 5882 < 2700 + 3200 == 5900 < 6000
+    assert [nearest(d, 1000) for d in (2684, 3198)] == [3000, 3000] and [nearest(d, 100) for d in (2684, 3198)] == [2700, 3200]
+    assert 2684 + 3198 == 5882 < 2700 + 3200 == 5900 < 6000
     # the receipt
     assert [nearest(p, 10) for p in RECEIPT] == [40, 20, 50, 10] and sum(nearest(p, 10) for p in RECEIPT) == 120 and sum(RECEIPT) == 118

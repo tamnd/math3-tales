@@ -124,7 +124,7 @@ def draw(lang, t, num):
         f'<path d="M-52 0 Q-66 -44 -30 -46 H30 Q66 -44 52 0 Z" fill="#d79a52" stroke="{INK}" stroke-width="2.4"/><path d="M-24 -40 l10 18 M0 -40 l10 18 M24 -40 l10 18" stroke="#8a5a2b" stroke-width="4" fill="none"/>',
         f'<path d="M-56 0 V-22 L44 -50 Q58 -36 56 0 Z" fill="#f2cb57" stroke="{INK}" stroke-width="2.4"/><circle cx="-20" cy="-13" r="6" fill="#d9a63a"/><circle cx="16" cy="-24" r="8" fill="#d9a63a"/><circle cx="36" cy="-9" r="5" fill="#d9a63a"/>',
         ''.join(f'<circle cx="{x}" cy="{y}" r="18" fill="{RED}" stroke="{INK}" stroke-width="2.4"/><path d="M{x} {y - 16} q2 -8 8 -10" fill="none" stroke="{INK}" stroke-width="3"/>' for x, y in ((-36, -18), (0, -18), (36, -18))))
-    for i, (g, p) in enumerate(zip(things, SHOP)):
+    for i, (g, p) in enumerate(zip(things, SHOP, strict=True)):
         x = 122 + 228 * i
         sheet(s, x - 100, 18, 200, 170)
         s.add(f'<g transform="translate({x} 92)">{g}</g>')

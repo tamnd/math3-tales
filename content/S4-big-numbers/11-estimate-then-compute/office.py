@@ -1,4 +1,5 @@
-"""The things of Eleanor's newspaper office in S4 chapter 11: paper, a front page, the calculating machine, the plan of chairs, bundles of newspapers, written sums.
+"""The things of Eleanor's newspaper office in S4 chapter 11: paper, a front page, the calculating machine, the plan of chairs,
+bundles of newspapers, written sums.
 
 (x, y) is the upper left corner if nothing else is said. A function whose first parameter is s draws on that Sheet, and the others return SVG for s.add(...).
 """
@@ -12,7 +13,8 @@ SHADE, LINES, BLUE, YELLOW, GREEN = '#0000001c', '#b9b4a6', '#2f78b7', '#eebb2d'
 def sheet(s, x, y, w, h, fill='#fffdf7', turn=0):
     """One sheet of paper with a small shadow."""
     t = f'transform="rotate({turn} {x + w / 2:.1f} {y + h / 2:.1f})"'
-    s.add(f'<g {t}><rect x="{x + 4}" y="{y + 5}" width="{w}" height="{h}" fill="{SHADE}"/><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="{fill}" stroke="{INK}" stroke-width="1.8"/></g>')
+    s.add(f'<g {t}><rect x="{x + 4}" y="{y + 5}" width="{w}" height="{h}" fill="{SHADE}"/>'
+          f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="2" fill="{fill}" stroke="{INK}" stroke-width="1.8"/></g>')
 
 
 def letters(s, x, y, w, n, step=9, colour=LINES, width=3):
@@ -23,8 +25,10 @@ def letters(s, x, y, w, n, step=9, colour=LINES, width=3):
 def serious(who, x, y, k=1.0, look=1, arm=None, mouth='o'):
     """Alice or Oliver without the smile. mouth: 'o' is surprise, '-' is thinking."""
     hy = 17 - dict(oliver=118, alice=104)[who]
-    m = f'<ellipse cx="8" cy="{hy + 8}" rx="2.6" ry="3.4" fill="{INK}"/>' if mouth == 'o' else f'<path d="M4.5 {hy + 8} h6.5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>'
-    return kit.person(who, x, y, k, look, arm) + f'<g transform="translate({x} {y}) scale({k * look} {k})"><ellipse cx="7.5" cy="{hy + 8}" rx="5" ry="3.6" fill="{kit.SKIN}"/>{m}</g>'
+    m = (f'<ellipse cx="8" cy="{hy + 8}" rx="2.6" ry="3.4" fill="{INK}"/>'
+          if mouth == 'o' else f'<path d="M4.5 {hy + 8} h6.5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>')
+    return (kit.person(who, x, y, k, look, arm) + f'<g transform="translate({x} {y}) scale({k * look} {k})">'
+          f'<ellipse cx="7.5" cy="{hy + 8}" rx="5" ry="3.6" fill="{kit.SKIN}"/>{m}</g>')
 
 
 def cat(x, y, k=1.0, look=1):
@@ -39,7 +43,8 @@ def desk(s, x, y, w, h=70):
 
 
 def grid(s, x, y, rows, p=26, lead=40, size=36, colours=None, bold=True):
-    """Written figures: each sign of each row in its own column. (x, y) is the middle of the first sign and the line on which the first row stands. colours: {(row, column): colour}."""
+    """Written figures: each sign of each row in its own column. (x, y) is the middle of the first sign and the line on which the first row stands.
+    colours: {(row, column): colour}."""
     for i, row in enumerate(rows):
         for j, sign in enumerate(row):
             if sign != ' ':
@@ -70,15 +75,19 @@ def machine(x, y, k=1.0, shows='', dead=None, size=40):
         row, column = divmod(n, 5)
         u, v = -76 + 38 * column, -72 + 40 * row
         down = n == dead
-        g += (f'<circle cx="{u}" cy="{v + 4}" r="16" fill="#33524c"/>' if not down else '') + f'<circle cx="{u}" cy="{v + (4 if down else 0)}" r="15" fill="{"#d8b48a" if down else CREAM}" stroke="{INK}" stroke-width="{2}"/>'
+        if not down:
+            g += f'<circle cx="{u}" cy="{v + 4}" r="16" fill="#33524c"/>'
+        g += f'<circle cx="{u}" cy="{v + (4 if down else 0)}" r="15" fill="{"#d8b48a" if down else CREAM}" stroke="{INK}" stroke-width="{2}"/>'
         g += f'<text x="{u}" y="{v + (4 if down else 0) + 8}" text-anchor="middle" font-size="22" font-weight="700" fill="{INK}">{n}</text>'
-    g += f'<path d="M104 -84 h22 v-46" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="126" cy="-138" r="11" fill="{RUST}" stroke="{INK}" stroke-width="2.4"/>'
+    g += (f'<path d="M104 -84 h22 v-46" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+          f'<circle cx="126" cy="-138" r="11" fill="{RUST}" stroke="{INK}" stroke-width="2.4"/>')
     return f'<g transform="translate({x} {y}) scale({k})" font-family="Helvetica, Arial, sans-serif">{g}</g>'
 
 
 def bundle(x, y, k=1.0, number='100'):
     """A hundred newspapers in a band, 92 x 34 times k. (x, y) is the middle of its base."""
-    g = f'<rect x="-45" y="-32" width="90" height="31" rx="3" fill="#f4efe2" stroke="{INK}" stroke-width="2"/><path d="M-44 -24 H44 M-44 -16 H44 M-44 -8 H44" stroke="{LINES}" stroke-width="1.6"/>'
+    g = (f'<rect x="-45" y="-32" width="90" height="31" rx="3" fill="#f4efe2" stroke="{INK}" stroke-width="2"/>'
+          f'<path d="M-44 -24 H44 M-44 -16 H44 M-44 -8 H44" stroke="{LINES}" stroke-width="1.6"/>')
     g += f'<rect x="-24" y="-33" width="48" height="33" fill="#fff" stroke="{RUST}" stroke-width="2.4"/>'
     if number:
         g += f'<text y="-9" text-anchor="middle" font-size="21" font-weight="700" fill="{INK}" font-family="Helvetica, Arial, sans-serif">{number}</text>'
@@ -87,14 +96,17 @@ def bundle(x, y, k=1.0, number='100'):
 
 def loose(x, y, n, k=1.0, step=3.2, line=INK):
     """n single newspapers on a pile, each one a line. (x, y) is the middle of the base."""
-    g = ''.join(f'<rect x="{-44 + (i * 7) % 5 - 2}" y="{-(i + 1) * step:.1f}" width="88" height="{step:.1f}" fill="#fffdf7" stroke="{line}" stroke-width=".9"/>' for i in range(n))
+    g = (''.join(f'<rect x="{-44 + (i * 7) % 5 - 2}" y="{-(i + 1) * step:.1f}" width="88" height="{step:.1f}" fill="#fffdf7"'
+          f' stroke="{line}" stroke-width=".9"/>' for i in range(n)))
     return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{g}</g>'
 
 
 def bag(x, y, k=1.0, full=False, colour='#a8793f'):
     """A shoulder bag for newspapers; (x, y) is the middle of its base. full: papers look out."""
-    top = f'<rect x="-15" y="-46" width="30" height="24" fill="#fffdf7" stroke="{INK}" stroke-width="1.6"/><path d="M-10 -40 H10 M-10 -35 H10" stroke="{LINES}" stroke-width="2"/>' if full else ''
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{top}<path d="M-20 -30 H20 L16 0 H-16 Z" fill="{colour}" stroke="{INK}" stroke-width="2"/></g>'
+    top = (f'<rect x="-15" y="-46" width="30" height="24" fill="#fffdf7" stroke="{INK}" stroke-width="1.6"/>'
+          f'<path d="M-10 -40 H10 M-10 -35 H10" stroke="{LINES}" stroke-width="2"/>' if full else '')
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{top}'
+          f'<path d="M-20 -30 H20 L16 0 H-16 Z" fill="{colour}" stroke="{INK}" stroke-width="2"/></g>')
 
 
 def coin(x, y, r=7):
@@ -105,8 +117,10 @@ def small_lantern(x, y, k=1.0, on=True):
     """A lantern that one can carry, 40 x 66 times k. (x, y) is the middle of its base."""
     light = '<circle cy="-25" r="40" fill="#ffe58a" opacity=".45"/>' if on else ''
     flame = '<path d="M0 -38 Q9 -24 0 -16 Q-9 -24 0 -38 Z" fill="#f08a24"/>' if on else '<path d="M0 -26 V-16" stroke="#3b3a36" stroke-width="2"/>'
-    g = f'{light}<path d="M-9 -47 Q0 -70 9 -47" fill="none" stroke="{INK}" stroke-width="2.6"/><rect x="-15" y="-44" width="30" height="36" fill="{"#fff3bf" if on else "#dfe9ec"}" stroke="{INK}" stroke-width="2.4"/>{flame}'
-    g += f'<path d="M-18 -44 L-9 -52 H9 L18 -44 Z" fill="{RUST}" stroke="{INK}" stroke-width="2"/><rect x="-18" y="-9" width="36" height="9" rx="2" fill="{RUST}" stroke="{INK}" stroke-width="2"/>'
+    g = (f'{light}<path d="M-9 -47 Q0 -70 9 -47" fill="none" stroke="{INK}" stroke-width="2.6"/>'
+          f'<rect x="-15" y="-44" width="30" height="36" fill="{"#fff3bf" if on else "#dfe9ec"}" stroke="{INK}" stroke-width="2.4"/>{flame}')
+    g += (f'<path d="M-18 -44 L-9 -52 H9 L18 -44 Z" fill="{RUST}" stroke="{INK}" stroke-width="2"/>'
+          f'<rect x="-18" y="-9" width="36" height="9" rx="2" fill="{RUST}" stroke="{INK}" stroke-width="2"/>')
     return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{g}</g>'
 
 

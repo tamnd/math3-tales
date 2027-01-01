@@ -53,7 +53,7 @@ def slip(s, x, y, day, number, turn=0):
 def bars(s, t):
     x0, unit = 50, .14
     X = lambda n: x0 + n * unit                          # noqa: E731
-    for i, (d, c) in enumerate(zip(DAYS, (BLUE, YELLOW))):
+    for i, (d, c) in enumerate(zip(DAYS, (BLUE, YELLOW), strict=True)):
         y, r = 92 + i * 168, nearest(d, 1000)
         s.rect(x0, y, d * unit, 56, c, INK, 2, opacity=.8)
         s.text(x0 + d * unit / 2, y + 38, d, size=30, bold=True)

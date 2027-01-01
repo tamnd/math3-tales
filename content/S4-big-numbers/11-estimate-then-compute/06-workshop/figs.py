@@ -57,7 +57,7 @@ def draw(lang, t, num):
     s.rect(82, 98, 206, 24, '#a9c0c8', INK, 3, r=6)
     s.text(185, 188, t['tin'].format(TIN), size=28, bold=True)
     s.ring(388, 212, 78, 20, INK, 2.4)
-    s.add(f'<ellipse cx="388" cy="212" rx="77" ry="19" fill="#fff"/>', *[biscuit(338 + 34 * i, 204, 15) for i in range(EACH)], guest('vesta', 590, 316, 1.7, -1, 10))
+    s.add('<ellipse cx="388" cy="212" rx="77" ry="19" fill="#fff"/>', *[biscuit(338 + 34 * i, 204, 15) for i in range(EACH)], guest('vesta', 590, 316, 1.7, -1, 10))
     s.save('01', lang, next(title))
 
     a, (r, c) = 11, FIELDS[0]
@@ -70,7 +70,7 @@ def draw(lang, t, num):
 
     s = Sheet(700, 300)
     s.rect(0, 0, 700, 300, '#cfe2e3')
-    for x, n in zip((110, 210, 490, 590), DICE):
+    for x, n in zip((110, 210, 490, 590), DICE, strict=True):
         die(s, x, 84, n)
     s.text(350, 106, '×', size=64, bold=True)
     for x, colour in ((196, BLUE), (504, RUST)):
@@ -83,10 +83,10 @@ def draw(lang, t, num):
     sheet(s, 24, 20, 652, 356)
     for x in (182, 346, 510):
         s.line(x, 20, x, 376, INK, 2, dash='8 6') if x != 182 else s.line(x, 20, x, 376, INK, 2)
-    for x, words in zip((264, 428, 593), t['heads']):
+    for x, words in zip((264, 428, 593), t['heads'], strict=True):
         s.text(x, 64, words, RUST, size=28, bold=True)
     s.line(24, 84, 676, 84, INK, 2)
-    for i, (thing, p) in enumerate(zip(t['things'], LIST)):
+    for i, (thing, p) in enumerate(zip(t['things'], LIST, strict=True)):
         y = 132 + 54 * i
         s.text(44, y, thing, size=28, at='start')
         s.text(310, y, up(p), size=34, bold=True, at='end')
@@ -102,13 +102,13 @@ def draw(lang, t, num):
     s = Sheet(700, 290)
     s.rect(0, 0, 700, 290, GROUND)
     s.rect(0, 262, 700, 28, WOOD)
-    for x, n in zip((130, 350, 570), (98, 987, 9870)):
+    for x, n in zip((130, 350, 570), (98, 987, 9870), strict=True):
         front_door(s, x, 262, n)
     s.save('05', lang, next(title))
 
     s = Sheet(700, 290)
     s.rect(0, 0, 700, 290, GROUND)
-    for x, n in zip((130, 350, 570), (62, 602, 6020)):
+    for x, n in zip((130, 350, 570), (62, 602, 6020), strict=True):
         s.path(f'M{x - 46} 92 Q{x} 20 {x + 46} 92', stroke='#8a5a2b', width=9)
         s.path(f'M{x - 84} 92 H{x + 84} L{x + 70} 262 H{x - 70} Z', fill='#c99a5c', stroke=INK, width=3)
         s.rect(x - 60, 138, 120, 60, '#fffdf7', INK, 2.4, r=4)
@@ -145,7 +145,7 @@ def draw(lang, t, num):
 
     s = Sheet(700, 250)
     s.rect(0, 0, 700, 250, '#cfe2e3')
-    for i, ((a, b, z), name) in enumerate(zip(SLIPS, 'ABC')):
+    for i, ((a, b, z), name) in enumerate(zip(SLIPS, 'ABC', strict=True)):
         x = 18 + 226 * i
         sheet(s, x, 46, 210, 176)
         s.text(x + 105, 34, name, RUST, size=30, bold=True)
