@@ -1,20 +1,20 @@
-"""Pictures of the workshop of "Some Here, Some There": the play, the game, the rings of string eight puzzles and the pairs of ten."""
+"""Pictures of the workshop of "Some Here, Some There": the play, the game, the rings of string, eight puzzles and the pairs of ten."""
 import kit
-from landing import DARK, INK, duck, ferry, goose, meadow, whole_and_parts
+from landing import DARK, INK, duck, ferry, goose, head, meadow, whole_and_parts
 from sheet import Sheet, both
 
 TEN = 10
 PAIRS = [(10, 0), (9, 1), (8, 2), (7, 3), (6, 4), (5, 5)]
 assert all(a + b == TEN for a, b in PAIRS)
-PLAY = (7, 3)                                        # sun and shade in the still picture
+PLAY = (4, 2)                                        # sun and shade in the still picture, as the play begins
 GAME = dict(out=6, hidden=4, ticks=[(9, 1), (7, 3)])
-assert sum(PLAY) == TEN == GAME['out'] + GAME['hidden']
+assert sum(PLAY) == 6 and TEN == GAME['out'] + GAME['hidden']
 GEESE = dict(left=[(60, 226, .6, 1), (178, 258, .64, -1), (62, 346, .74, 1), (196, 380, .76, 1)],
              right=[(492, 226, .6, -1), (618, 232, .6, 1), (560, 306, .68, -1), (486, 392, .76, 1), (640, 384, .76, -1)])
 assert len(GEESE['left']) == 4 and len(GEESE['right']) == 5
 RINGS = dict(whole=8, left=6)                        # the right one is the question: 2
-PEARS = [(4, 0), (3, 1), (1, 3), (0, 4)]             # sun and shade; (2, 2) has blown away
-assert all(a + b == 4 for a, b in PEARS) and (2, 2) not in PEARS
+PEARS = [(5, 0), (4, 1), (2, 3), (1, 4), (0, 5)]     # sun and shade; (3, 2) has blown away
+assert all(a + b == 5 for a, b in PEARS) and (3, 2) not in PEARS and len(PEARS) == 5
 PEOPLE, FREE = (7, 9, 5), (1, 5, 3)                  # the ferries from left to right, and the boards below them
 assert sorted(TEN - n for n in PEOPLE) == sorted(FREE) and all(TEN - a != b for a, b in zip(PEOPLE, FREE, strict=True))
 CARDS = (7, 2, 9, 5, 4, 1, 8, 3, 6)
@@ -26,16 +26,17 @@ assert WRONG['left'] + WRONG['whole'] == WRONG['right']
 BUNS = (5, 3)                                        # the third plate has the napkin over it: 2
 assert TEN - sum(BUNS) == 2
 
-SUNNY, SHADY = ('#f0a13a', '#b8661c'), ('#8b7a6c', '#55483f')
+SUNNY, SHADY = ('#f8cf78', '#bd7a22'), ('#a85a24', '#5c2f12')
+COATS = ('#cf4a3c', '#3f78b5', '#5f8f5b', '#8161ab', '#edc03e', '#4a5560')   # hats and coats as in 4.3
 
 TEXT = {
     'en': dict(
-        t1='Ten pumpkins in a row. A dark shadow with a question mark covers the first ones, and the cat Euclid sits on the next one',
-        t2='A table with potatoes, a cloth that covers some of them, and a list with six pairs of numbers',
+        t1='A row of pumpkins beside a wall. A dark shadow with a question mark covers the last ones, and the cat Euclid sits on the next one in the sun',
+        t2='A table with potatoes, a crumpled cloth that covers some of them, and a list with six pairs of numbers',
         t3='Three rings of string with a knot on each. Potatoes lie in the large ring, and the two small rings are empty',
         t4='The wall from its end. Geese stand on the left and on the right of it',
         t5='Three rings of rope. In the large one stands 8, in the left one 6, in the right one a question mark',
-        t6='Four strips of paper, one below the other, with light and dark pears',
+        t6='Five strips of paper, one below the other, with light and dark pears',
         t7='Three ferries from above with passengers, and below them three boards',
         t8='Nine cards with the numbers 1 to 9, mixed up',
         t9='Ducklings in the grass in front of the duck house. The door is shut',
@@ -44,15 +45,15 @@ TEXT = {
         t12='Two rows of numbers. Above: 10, 9, 8, 7, 6, 5. Below: 0, 1, 2, 3, 4, 5',
         free='free'),
     'vi': dict(
-        t1='Mười quả bí thành một hàng. Bóng râm có dấu hỏi che mấy quả đầu, mèo Euclid ngồi trên quả kế tiếp',
-        t2='Mặt bàn có khoai tây, chiếc khăn che mấy củ, và một danh sách sáu cặp số',
+        t1='Một hàng bí cạnh bức tường. Bóng râm có dấu hỏi che mấy quả cuối hàng, mèo Euclid ngồi trên quả kế tiếp còn nắng',
+        t2='Mặt bàn có khoai tây, chiếc khăn nhăn che mấy củ, và một danh sách sáu cặp số',
         t3='Ba vòng dây, mỗi vòng một nút thắt. Khoai tây nằm trong vòng lớn, hai vòng nhỏ còn trống',
-        t4='Bức tường nhìn từ đầu tường. Bên trái và bên phải đều có ngỗng',
+        t4='Bức tường nhìn từ chỗ hết tường. Bên trái và bên phải đều có ngỗng',
         t5='Ba vòng dây thừng. Vòng lớn ghi 8, vòng trái ghi 6, vòng phải có dấu hỏi',
-        t6='Bốn băng giấy xếp từ trên xuống, trên đó vẽ những quả lê sáng và tối',
+        t6='Năm băng giấy xếp từ trên xuống, trên đó vẽ những quả lê sáng và tối',
         t7='Ba con đò nhìn từ trên xuống, có khách ngồi, bên dưới là ba tấm bảng',
         t8='Chín tấm thẻ ghi các số từ 1 đến 9, xếp lộn xộn',
-        t9='Vịt con trên cỏ trước nhà vịt. Cửa đã đóng',
+        t9='Vịt con trên cỏ trước chuồng vịt. Cửa đã đóng',
         t10='Ba vòng dây thừng. Vòng lớn ghi 4, hai vòng nhỏ ghi 6 và 10',
         t11='Ba cái đĩa. Hai đĩa có bánh, đĩa thứ ba có khăn che',
         t12='Hai dòng số. Dòng trên: 10, 9, 8, 7, 6, 5. Dòng dưới: 0, 1, 2, 3, 4, 5',
@@ -69,7 +70,7 @@ def pumpkin(x, y, k=1.0, shade=False):
 
 
 def pear(x, y, shade=False):
-    fill, edge = SHADY if shade else ('#b9cf4f', '#6f8228')
+    fill, edge = SHADY if shade else ('#d9e27a', '#7f8f2c')
     return (f'<g transform="translate({x} {y})" stroke="{edge}" stroke-width="2.2"><path d="M0 -44 Q2 -54 9 -57" fill="none" stroke="#7a5a2c" stroke-width="3.5" stroke-linecap="round"/>'
             f'<path d="M0 -46 Q10 -46 11 -32 Q13 -24 20 -18 Q26 0 0 2 Q-26 0 -20 -18 Q-13 -24 -11 -32 Q-10 -46 0 -46 Z" fill="{fill}"/></g>')
 
@@ -96,11 +97,18 @@ def table(s):
         s.line(0, y, s.w, y, '#c9a06c', 2)
 
 
-def cloth(s, x, y, w, h):
-    s.path(f'M{x} {y + 8} Q{x + w / 2} {y - 8} {x + w} {y + 6} Q{x + w - 8} {y + h / 2} {x + w + 2} {y + h - 4} Q{x + w / 2} {y + h + 8} {x - 2} {y + h} Q{x + 8} {y + h / 2} {x} {y + 8} Z', fill='#f4f1ea', stroke=DARK, width=2.5)
-    for a in (18, 32):
-        s.line(x + 12, y + a, x + w - 12, y + a - 2, '#cf4a3c', 4)
-        s.line(x + 12, y + h - a, x + w - 12, y + h - a, '#cf4a3c', 4)
+def person(x, y, k, number, first=0):
+    """Somebody from above, as in 4.3: two shoulders, a nose and a hat with a brim."""
+    hat, coat = COATS[(number + first) % 6], COATS[(number + first + 2 + number % 2) % 6]
+    return (f'<g transform="translate({x:.1f} {y - 3 * k:.1f}) scale({k})" stroke="{INK}" stroke-width="1.5"><path d="M-22 4 Q-22 -8 -10 -8 H10 Q22 -8 22 4 Q22 13 14 13 H-14 Q-22 13 -22 4 Z" fill="{coat}"/>'
+            f'<path d="M-4 11 Q0 21 4 11 Z" fill="{kit.SKIN}"/></g>' + head(x, y - 4 * k, .8 * k, colour=hat))
+
+
+def crumpled(s, x, y):
+    """A cloth 250 x 140 that lies in folds, so that its bumps do not tell how many potatoes are below it."""
+    s.add(f'<g transform="translate({x} {y})" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22 Q34 -10 66 8 Q92 -14 124 4 Q158 -12 184 8 Q222 -8 246 22 Q262 52 244 76 Q262 112 232 130 Q204 148 176 132 Q146 152 114 134 Q84 150 54 132 Q14 140 4 108 Q-12 80 6 58 Q-6 40 6 22 Z" fill="#f4f1ea" stroke="{DARK}" stroke-width="2.5"/>'
+          '<path d="M14 40 Q46 20 72 36 T128 26 T190 36 T240 34 M10 104 Q44 124 74 106 T134 114 T190 104 T242 108" fill="none" stroke="#cf4a3c" stroke-width="4.5"/>'
+          '<path d="M66 8 Q58 44 88 62 Q62 82 54 130 M124 4 Q136 40 112 70 Q142 92 114 134 M184 8 Q166 48 196 72 Q168 96 176 132 M20 66 Q44 60 58 74 M212 56 Q226 72 218 92" fill="none" stroke="#a9a293" stroke-width="3"/></g>')
 
 
 def rings_with(s, numbers):
@@ -115,13 +123,16 @@ def draw(lang, t, num):
     s = Sheet(700, 250)
     s.rect(0, 0, 700, 250, '#abc98d')
     sun, shade = PLAY
-    at = [44 + 68 * i for i in range(TEN)]
-    s.add(*(pumpkin(x, 190, .84) for x in at[shade:]))
-    assert len(at[shade:]) == sun
-    edge = at[shade] - 34
-    s.path(f'M0 104 H{edge - 12} L{edge} 218 H0 Z', fill='#3d4f38')
-    s.text(edge / 2, 190, '?', '#fffdf7', size=84, bold=True)
-    s.add(kit.cat(at[shade], 152, 1, '#26241f', 1))
+    at = [64 + 98 * i for i in range(sun + shade)]
+    s.add(*(pumpkin(x, 206, 1.2) for x in at[:sun]))
+    edge = at[sun] - 49
+    s.rect(614, 92, 90, 124, '#cfc6b4', '#8b8271', 2.5)
+    for i, y in enumerate((123, 154, 185)):
+        s.line(614, y, 704, y, '#8b8271', 1.6)
+        s.line(646 + 24 * (i % 2), y - 29, 646 + 24 * (i % 2), y - 2, '#8b8271', 1.6)
+    s.path(f'M614 92 H{edge + 12} L{edge} 226 H614 Z', fill='#3d4f38')
+    s.text((edge + 614) / 2, 190, '?', '#fffdf7', size=90, bold=True)
+    s.add(kit.cat(at[sun - 1], 152, 1, '#26241f', -1))
     s.save('01', lang, t['t1'])
 
     s = Sheet(700, 380)
@@ -130,8 +141,7 @@ def draw(lang, t, num):
     assert len(places) == GAME['out']
     for i, (x, y) in enumerate(places):
         s.add(potato(x, y, (-12, 20, 6, 14, -18, 8)[i], .95))
-    cloth(s, 70, 214, 250, 140)
-    s.path('M104 300 Q150 262 196 284 T290 292', stroke='#bdb7a8', width=3, opacity=0)
+    crumpled(s, 70, 214)
     s.rect(420, 20, 250, 340, '#fffdf7', '#8a8a8a', 2, r=4)
     for i, (a, b) in enumerate(PAIRS):
         y = 66 + i * 54
@@ -170,19 +180,19 @@ def draw(lang, t, num):
     rings_with(s, {**RINGS, 'right': '?'})
     s.save('05', lang, t['t5'])
 
-    s = Sheet(700, 410)
-    s.rect(0, 0, 700, 410, '#abc98d')
+    s = Sheet(700, 480)
+    s.rect(0, 0, 700, 480, '#abc98d')
     for i, (sun, shade) in enumerate(PEARS):
-        y = 16 + 97 * i
-        s.rect(150, y, 400, 86, '#fffdf7', '#8a8a8a', 1.5, r=4)
-        s.add(*(pear(206 + 96 * j, y + 73, j < shade) for j in range(sun + shade)))
+        y = 12 + 93 * i
+        s.rect(110, y, 480, 82, '#fffdf7', '#8a8a8a', 1.5, r=4)
+        s.add(*(pear(166 + 92 * j, y + 71, j >= sun) for j in range(sun + shade)))
     s.save('06', lang, t['t6'])
 
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#9dcbd8')
     for i, (sit, free) in enumerate(zip(PEOPLE, FREE, strict=True)):
         x = 14 + 230 * i
-        ferry(s, x, 20, .64, taken=range(1, sit + 1))
+        ferry(s, x, 20, .64, taken=range(1, sit + 1), passenger=lambda x, y, k, n, first=2 * i: person(x, y, k, n, first))
         s.dot(x + 104, 148, INK, 7)
         s.dot(x + 104, 208, INK, 7)
         s.rect(x + 20, 222, 168, 92, '#3f4a4d', DARK, 6, r=6)
