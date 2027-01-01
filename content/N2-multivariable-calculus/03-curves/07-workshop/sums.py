@@ -18,7 +18,7 @@ def string(n):
 
 
 def home(road):
-    """Does the road of pieces L, S, R end where it began, and in the same direction? Counted in whole numbers: a bent piece moves by corners, a straight one by itself."""
+    """Does the road of pieces L, S, R end where it began, and in the same direction? Counted in whole numbers."""
     corner, straight, way = [0, 0], [0, 0], 0
     ahead = ((1, 0), (0, 1), (-1, 0), (0, -1))
     for piece in road:
@@ -57,7 +57,8 @@ if __name__ == '__main__':
     assert F(4, 25) == 1 / F(25, 4) and isclose(10 * pi / (2 * pi * 6.25), .8) and .8 * 360 == 288
     assert [round(v, 1) for v in (8 * pi, 6 * pi, 10 * pi, 12.5 * pi)] == [25.1, 18.8, 31.4, 39.3]
     # other stairs on the same bottle: turn, c, hole, degrees of the ring
-    assert [(round(2 * pi * c, 1), (16 + c * c) / 4, round(360 * 4 / hypot(4, c))) for c in (0, 2, 3, 4)] == [(0, 4, 360), (12.6, 5, 322), (18.8, 6.25, 288), (25.1, 8, 255)]
+    stairs = [(round(2 * pi * c, 1), (16 + c * c) / 4, round(360 * 4 / hypot(4, c))) for c in (0, 2, 3, 4)]
+    assert stairs == [(0, 4, 360), (12.6, 5, 322), (18.8, 6.25, 288), (25.1, 8, 255)]
     assert 0 < 2 * pi * hypot(5, 3) - .8 * 2 * pi * 7.25 < .2 and F(3, 25) == F('0.12')
     # the roads home
     counts = [len(roads(n)) for n in range(1, 9)]
