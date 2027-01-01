@@ -6,7 +6,7 @@ BRASS, GREEN = '#c9a24a', '#4d7c5a'
 TEXT = {
     'en': dict(
         window='the window', lift='the lift carries 1200', before='before the turn', after='after the turn',
-        first='first throw', second='second throw', card='card', jar='jar', note='notebook',
+        first='first cup', second='second cup', card='card', jar='jar', note='notebook',
         titles=['Six loads before the shaft, a wheel of 1170 kilograms and five boxes, and the window of the engine with 0',
                 'Two arrows to (3, 4) and (1, 3) in grey, and the same arrows after the turn in colour, to (5, 0) and (3, 1)',
                 'Two arrows to (5, 3) and (0, 1) in grey, and the same arrows after the turn in colour, to (5.4, -2.2) and (0.8, 0.6)',
@@ -14,7 +14,7 @@ TEXT = {
                 'A pair of scales. The pan with the notebook hangs low, the pan with a jar and a card hangs high']),
     'vi': dict(
         window='ô kính', lift='thang chở được 1200', before='trước khi xoay', after='sau khi xoay',
-        first='lần gieo đầu', second='lần gieo sau', card='tấm thẻ', jar='hũ', note='sổ tay',
+        first='cốc thứ nhất', second='cốc thứ hai', card='tấm thẻ', jar='hũ', note='sổ tay',
         titles=['Sáu món hàng trước giếng thang máy, một bánh xe 1170 ki-lô-gam và năm cái hộp, và ô kính của cỗ máy hiện số 0',
                 'Hai mũi tên tới (3; 4) và (1; 3) màu xám, và hai mũi tên ấy sau khi xoay, có màu, tới (5; 0) và (3; 1)',
                 'Hai mũi tên tới (5; 3) và (0; 1) màu xám, và hai mũi tên ấy sau khi xoay, có màu, tới (5,4; -2,2) và (0,8; 0,6)',
@@ -75,7 +75,7 @@ def draw(lang, t, num):
     s = Sheet(700, 250)
     for x, white, name in ((60, 3, t['first']), (390, 1, t['second'])):
         s.path(f'M{x} 60h100l-10 120q-2 10 -12 10h-56q-10 0 -12 -10z', fill=PALE, stroke=INK, width=2.5)
-        for k in range(14):
+        for k in range(12):
             bx, by = x + 24 + 17 * (k % 4) + 6 * (k // 4 % 2), 174 - 15 * (k // 4)
             s.add(f'<ellipse cx="{bx}" cy="{by}" rx="8" ry="6" fill="{"#8a5a2b" if k % (white + 1) == white else "#fff"}" stroke="{INK}" stroke-width="1.2"/>')
         s.arrow(x + 112, 125, x + 150, 125, GREY, 2.5)

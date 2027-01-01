@@ -1,11 +1,11 @@
 ---
 title: Bàn thử của người báo hiệu
 form: 2
-quote: "Xin trả máy lại đúng mức sai như lúc đầu."
+quote: "Dùng xong, xin để máy sai y như cũ."
 by: "Tờ giấy dán trên cỗ máy tính, nét chữ của bác Gilmirk"
 ---
 
-Thang máy đi lên rồi, trong buồng báo hiệu dư ra một cái ghế. Bác Gilmirk đã dọn quang mặt bàn. Trên đó có cỗ máy tính, một cuộn giấy nến, hai cốc đậu và một viên xúc xắc ai để quên. Còn bác thì ngồi uống trà, không giúp gì cả. Bác bảo có hỏng thì cũng chỉ là gần đúng thôi, rồi ta làm lại từ đầu.
+Thang máy đi lên rồi, trong buồng báo hiệu dư ra một cái ghế. Bác Gilmirk đã dọn quang mặt bàn. Trên đó có cỗ máy tính, một cuộn giấy nến, hai cốc đậu và một viên xúc xắc ai để quên. Còn bác thì ngồi uống trà, không giúp gì cả. Bác bảo có hỏng thì ta làm lại từ đầu.
 
 ## Phòng thí nghiệm
 
@@ -33,7 +33,7 @@ Vẽ hai trục lên giấy kẻ ô, mỗi đơn vị dài $1$ xăng-ti-mét. Đ
 
 ![Hình 1. Lần xoay thứ nhất. Điểm (3; 4) tới (5; 0), và kéo điểm (1; 3) theo tới (3; 1).](figs/02-vi.svg)
 
-Chúng ở $(5;0)$ và $(3;1)$. Viết thành hai cột, đó là tam giác $R$, có hai hàng là $(5;3)$ và $(0;1)$. Lần xoay thứ hai dùng một tờ giấy nến mới, và lần này chấm hai *hàng* ấy, $(5;3)$ và $(0;1)$. Xoay đúng góc như lúc nãy, vẫn theo chiều kim đồng hồ. Hai điểm sẽ nằm ở khoảng $(5{,}4;\,-2{,}2)$ và $(0{,}8;\,0{,}6)$. Đó là hai hàng của tấm biển mới $RQ$.
+Chúng ở $(5;0)$ và $(3;1)$. Viết thành hai cột, đó là tam giác $R$, có hai hàng là $(5;3)$ và $(0;1)$. Trong tích thứ hai, $RQ$, phép quay đứng bên phải. Ở đó nó gặp các hàng của $R$, vì ta nhân hàng với cột. Vậy lần xoay thứ hai dùng một tờ giấy nến mới, và lần này chấm hai *hàng* ấy, $(5;3)$ và $(0;1)$. Xoay đúng góc như lúc nãy, vẫn theo chiều kim đồng hồ. Hai điểm sẽ nằm ở khoảng $(5{,}4;\,-2{,}2)$ và $(0{,}8;\,0{,}6)$. Đó là hai hàng của tấm biển mới $RQ$.
 
 ![Hình 2. Lần xoay thứ hai, cùng một góc. Hai hàng của tam giác biến thành hai hàng của tấm biển mới.](figs/03-vi.svg)
 
@@ -47,7 +47,7 @@ Trên đường chéo, $5{,}4$ và $0{,}6$ đi dần về hai trị riêng $5$ v
 
 ### 3. Hai cái cốc bao che cho nhau
 
-Bạn cần đậu trắng, đậu nâu, một cái bát và một viên xúc xắc. Trong hai cốc, đậu được chia thành từng phần nhỏ, và quy tắc là mỗi phần có hai hạt trắng và một hạt nâu. Nhưng có người đã làm nhầm. Ở cốc thứ nhất, mỗi phần có *ba* hạt trắng và một hạt nâu. Ở cốc thứ hai, mỗi phần có *một* hạt trắng và một hạt nâu. Không có cốc cũng được: cứ bày các phần đậu thành hai hàng trên bàn.
+Bạn cần đậu trắng, đậu nâu, một cái bát và một viên xúc xắc. Không có cốc thì cứ bày các phần đậu thành hai hàng trên bàn. Trong hai cốc, đậu được chia thành từng phần nhỏ, và quy tắc là mỗi phần có hai hạt trắng và một hạt nâu. Nhưng có người đã làm nhầm. Ở cốc thứ nhất, mỗi phần có *ba* hạt trắng và một hạt nâu. Ở cốc thứ hai, mỗi phần có *một* hạt trắng và một hạt nâu.
 
 Ai lấy mỗi cốc một phần thì được $4$ hạt trắng và $2$ hạt nâu, và quy tắc trông như vẫn đúng. Hai lỗi đã bù cho nhau. Vậy hãy để xúc xắc quyết định lấy bao nhiêu phần. Gieo một lần cho mỗi cốc, đổ các phần ấy vào bát, đếm số hạt trắng, rồi trừ đi hai lần số hạt nâu. Nếu còn lại $0$ thì bạn đã bị lừa.
 
@@ -57,12 +57,12 @@ Chẳng hạn gieo được $4$ và $2$ thì có $3\cdot4+1\cdot2=14$ hạt tr�
 
 ## Câu đố
 
-Ba câu đầu chưa cần đến bút chì. Câu thứ năm và câu cuối thì cứ thong thả.
+Hai câu đầu chưa cần đến bút chì. Câu 7 dùng phép đếm ở Chương 2. Câu 8 đi qua cả tập sách, và ý (b) cần đa thức tối tiểu ở Chương 5 cùng cầu thang ở Chương 6.
 
 1. Từ $100$ đến $999$, cỗ máy ba chữ số hiện được bao nhiêu số? Còn từ $1000$ đến $9990$?
 2. Cho máy tính $(4+1000)-1000$ và $4+(1000-1000)$. Nó hiện gì? Có phải phép trừ gây ra sai số không?
-3. Với câu hỏi $3x=1$, máy trả lời $0{,}333$. Hãy tìm hai câu hỏi ở gần câu này mà đáp án ấy là đúng hoàn toàn.
-4. Sau bức tường có một cỗ máy đối xứng với một triệu mặt số, và có người biết rằng nó chỉ có hai trị riêng là $2$ và $7$. Gõ mấy cú thì ta tính trước được câu đáp kế tiếp?
+3. Với câu hỏi $3x=1$, máy trả lời $0{,}333$. Hãy tìm hai câu hỏi ở gần câu này mà câu trả lời ấy là đúng hoàn toàn.
+4. Sau bức tường có một cỗ máy đối xứng với một triệu mặt số. Có người biết rằng nó chỉ có hai trị riêng là $2$ và $7$. Bạn đẩy $\mathbf b$ vào, rồi câu đáp nào ra cũng lại được đẩy vào. Phải nghe mấy câu đáp thì bạn tự tính được mọi câu còn lại?
 5. Hãy làm một vòng QR cho $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ với phép dịch $3$: bớt $3$ trên đường chéo, xoay hai lần, rồi cộng $3$ trở lại. Con số ở góc ra sao? Sao người ta không làm thế mãi?
 6. Một bát thử với xúc xắc để lọt một quy tắc sai với xác suất nhiều nhất là $\frac16$. Cần bao nhiêu bát để xác suất ấy nhỏ hơn một phần triệu?
 7. Số Tám, cỗ máy cũ có tám mặt số, sau một nhịp còn giữ $6$ phương, và từ nhịp thứ ba trở đi thì giữ $4$ phương. Trong nhịp đầu nó quên bao nhiêu phương? Nó có tới được mọi nơi không? Và nếu nó là một chiếc cối xay, chạy liên tục không theo nhịp, thì nó quên gì?
@@ -71,14 +71,14 @@ Ba câu đầu chưa cần đến bút chì. Câu thứ năm và câu cuối th�
 ::: {.answers}
 **Lời giải.**
 
-*Sáu món hàng.* Tổng đúng là $1210$, nên cái chốt sẽ giữ chặt thang lại. Máy có nhận ra hay không thì chỉ phụ thuộc vào chỗ của bánh xe: nếu nó lên thứ nhất hoặc thứ hai thì cuối cùng ô kính hiện $1190$, lên thứ ba hoặc thứ tư thì hiện $1200$, lên thứ năm hoặc sau cùng thì hiện $1210$. Vậy khi máy hiện $1190$ hay $1200$, chuông vẫn rung cho một chuyến hàng quá nặng. Hộp nào lên sau bánh xe cũng bị mất $4$ ki-lô-gam: hộp $4$ biến mất hẳn, hộp $14$ chỉ được tính là $10$.
+*Sáu món hàng.* Tổng đúng là $1210$, nên cái chốt sẽ giữ chặt thang lại. Máy có nhận ra hay không thì chỉ phụ thuộc vào chỗ của bánh xe: nếu nó lên thứ nhất hoặc thứ hai thì cuối cùng ô kính hiện $1190$, lên thứ ba hoặc thứ tư thì hiện $1200$, lên thứ năm hoặc sau cùng thì hiện $1210$. Vậy khi máy hiện $1190$ hay $1200$, chuông vẫn rung cho một chuyến hàng quá nặng. Hộp nào lên sau bánh xe cũng bị mất $4$ ki-lô-gam: hộp $4$ biến mất hẳn, hộp $14$ chỉ được tính là $10$. Ngay lúc cộng bánh xe, máy cũng làm tròn. Nếu trước đó có một hộp $14$ thì $1184$ thành $1180$, còn nếu có cả hai hộp $14$ thì $1198$ thành $1200$.
 
-*Hai cái cốc.* Bạn bị lừa khi hai lần gieo ra cùng một số, trung bình $6$ trong $36$ lần. Thế là $\frac16$, vừa đúng cái giới hạn trong chuyện nồi canh. Thử hai bát liên tiếp thì còn $\frac1{36}$.
+*Hai cái cốc.* Mỗi phần từ cốc thứ nhất thừa một hạt trắng, mỗi phần từ cốc thứ hai thiếu một hạt trắng. Vậy số còn lại là số gieo lần đầu trừ số gieo lần sau, và bạn bị lừa khi hai lần ra cùng một số. Trung bình có $6$ trong $36$ lần như thế. Xác suất là $\frac16$, vừa đúng chặn trên trong chuyện nồi canh. Thử hai bát liên tiếp thì còn $\frac1{36}$.
 
 1. Lần nào cũng $900$ số. Ở khoảng đầu, đó là mọi số nguyên. Ở khoảng sau, cứ mười số thì máy chỉ hiện được một.
 2. Lần đầu hiện $0$, lần sau hiện $4$. Cả hai lần, phép trừ $1000-1000$ đều đúng hoàn toàn. Số $4$ đã mất từ trước, lúc $1004$ biến thành $1000$.
 3. Một câu là $3x=0{,}999$. Câu kia là $ax=1$ với $a=\frac{1}{0{,}333}$, khoảng $3{,}003$.
-4. Một cú. Công thức ngắn nhất của cỗ máy là $(t-2)(t-7)=t^2-9t+14$, nên $A^2\mathbf b=9A\mathbf b-14\,\mathbf b$. Biết cú đẩy và câu đáp đầu tiên là biết mọi câu đáp về sau.
+4. Một câu. Cỗ máy đối xứng có một cơ sở gồm các vector riêng, nên trong đa thức tối tiểu của nó mỗi trị riêng chỉ có mặt một lần. Đa thức ấy là $(t-2)(t-7)=t^2-9t+14$, nên $A^2\mathbf b=9A\mathbf b-14\,\mathbf b$. Biết cú đẩy và câu đáp đầu tiên là biết mọi câu đáp về sau.
 5. Chỉ sau một vòng, con số ở góc bằng đúng $0$, và tấm biển là $\begin{pmatrix}1&0\\0&3\end{pmatrix}$. Được như vậy vì $3$ là một trị riêng: khi ấy hàng cuối của tam giác bằng $0$. Nhưng thế thì phải biết trị riêng trước khi đi tìm nó. Ta chỉ đoán được thôi, mỗi vòng đoán khá hơn một chút.
 6. Tám bát. $6^7=279\,936$ thì chưa đủ, còn $6^8=1\,679\,616$ thì đủ.
 7. Hai phương, vì $8-6=2$. Vậy nó không tới được mọi nơi, chỉ tới được một không gian có số chiều bằng $6$. Nếu là cối xay thì nó không quên gì, vì $e^{tA}$ lúc nào cũng cho chạy lùi được.
@@ -89,9 +89,9 @@ Ba câu đầu chưa cần đến bút chì. Câu thứ năm và câu cuối th�
 
 | Câu hỏi | Chương này trả lời | Khi nào phải cẩn thận |
 |---|---|---|
-| Máy làm mất gì? | Mỗi bước nhiều nhất một phần $u$ của kết quả | Nhiều mất mát nhỏ về cùng một phía sẽ dồn lại |
-| Khi nào một đáp án là tốt? | Khi nó đúng hoàn toàn cho một câu hỏi ở gần câu của ta | Số điều kiện lớn thì đáp án ấy vẫn có thể ở xa |
-| Giải hệ phương trình ra sao? | Khử, và đưa phần tử trụ lớn nhất của cột lên trên | Các số có thể lớn lên, dù ít khi |
+| Máy làm mất gì? | Mỗi bước nhiều nhất một phần $u$ của kết quả | Nhiều lần hụt nhỏ cùng chiều sẽ dồn lại |
+| Khi nào một kết quả là tốt? | Khi nó đúng hoàn toàn cho một câu hỏi ở gần câu của ta | Số điều kiện lớn thì kết quả ấy vẫn có thể ở xa |
+| Giải hệ phương trình ra sao? | Khử, và đưa số lớn nhất của cột lên trên làm phần tử trụ | Các số có thể lớn lên, dù ít khi |
 | Tìm trị riêng ra sao? | Đưa về dạng Hessenberg, rồi làm các vòng QR có phép dịch | Muốn gần bao nhiêu cũng được, nhưng hiếm khi tới hẳn |
 | Tấm biển lớn quá thì sao? | Gõ, rồi gọt sạch từng câu đáp | Một cú đẩy có thể bỏ sót một phương |
 | Có được nhờ đến may rủi không? | Được, nếu thêm vài bát dự phòng | Xác suất cao chưa phải là chứng minh, nên phải thử lại kết quả |
@@ -102,13 +102,13 @@ Ba câu đầu chưa cần đến bút chì. Câu thứ năm và câu cuối th�
 
 | Máy ba bánh số khiêm nhường,
 | Món nào quá nhỏ, dọc đường rơi ra.
-| Việc đầu, hỏi máy thật thà:
-| Mất bao nhiêu nhỉ, còn là bao nhiêu?
+| Trước tiên, hỏi máy bỏ qua
+| Bao nhiêu món nhỏ, lệch xa mấy rồi.
 |
-| Số nào cũng lệch ít nhiều,
-| Chẳng sao, miễn nói được điều này thôi:
-| Nó còn cách chỗ nó ngồi
-| Nhiều là mấy bước, biết rồi cứ tin.
+| Số nào lệch một chút thôi,
+| Chẳng sao, miễn máy trả lời phân minh:
+| Cách nơi đúng của chính mình
+| Nhiều là mấy bước, thật tình nói ra.
 :::
 
 ## Cánh cửa tiếp theo
@@ -121,16 +121,16 @@ Tập này không còn cánh cửa nào nữa. Cho nên tối hôm ấy, bác Gi
 | 2. Gian nồi hơi | Ta có thể hẹn nhau quên đi một phương. Phần bị quên và phần đi ra hợp lại thành tất cả |
 | 3. Bức tường đồng hồ đo | Đứng ngoài vẫn hỏi được. Hàng và cột đếm ra cùng một hạng |
 | 4. Gian cửa chống cháy | Phòng nào lo việc phòng nấy thì đóng cửa lại được, và những số $0$ trên tấm biển cho thấy điều đó |
-| 5. Phòng vẽ | Máy nào cũng có một công thức ngắn nhất dẫn tới im lặng, và các thừa số của nó tìm ra các phòng |
+| 5. Phòng vẽ | Máy nào cũng có một đa thức tối tiểu, đa thức bậc nhỏ nhất đưa mọi cú đẩy về $0$, và các thừa số của nó tìm ra các phòng |
 | 6. Gác mái | Chỗ nào thiếu mũi tên thì có cầu thang, và ta đếm chúng theo từng nhịp |
 | 7. Cánh cửa sắt | Hai tấm biển có phải là cùng một cỗ máy không, điều ấy phân định được mà chẳng cần nghiệm nào |
-| 8. Bàn đo | Với số phức, một bên phải lấy liên hợp thì độ dài mới còn là độ dài |
-| 9. Xưởng tiện | Trên số phức, có các trục vuông góc đúng khi cỗ máy đổi chỗ được với toán tử liên hợp của nó |
+| 8. Bàn đo | Với số phức, phải lấy liên hợp ở một bên thì độ dài mới còn là độ dài |
+| 9. Xưởng tiện | Trên số phức, cỗ máy có các trục vuông góc khi và chỉ khi nó đổi chỗ được với toán tử liên hợp của nó |
 | 10. Cái nền | Tấm biển dùng để đo thì đổi theo cách riêng, và số dấu cộng của nó không đổi |
-| 11. Quầy ghép cặp | Tensor là một bảng các cặp, và một số nhân được đi từ bên trái sang bên phải |
+| 11. Quầy ghép cặp | Tensor là một bảng các cặp, và một thừa số được chuyển từ trái sang phải |
 | 12. Phòng bưu kiện | Định thức cho biết mọi thể tích lớn lên bao nhiêu lần, và mỗi lần đổi chỗ thì nó đổi dấu |
 | 13. Căn phòng dội tiếng | Một con số cho biết cú đẩy xấu nhất lớn lên bao nhiêu, một con số khác cho biết âm thanh tắt ra sao |
-| 14. Buồng báo hiệu | Một đáp án đã làm tròn là tốt nếu nó đúng hoàn toàn cho một câu hỏi ở gần câu của ta |
+| 14. Buồng báo hiệu | Một kết quả đã làm tròn là tốt nếu nó đúng hoàn toàn cho một câu hỏi ở gần câu của ta |
 
 Bác đọc lại một lượt. Ngần ấy gian mà có mười bốn dòng, bác nghĩ, thế thì không đúng hẳn. Nhưng gần đúng là được. Còn nếu có dòng nào bạn đọc mà chưa thấy gì, thì bạn biết phải xuống thang ở gian nào rồi đấy.
 
