@@ -10,17 +10,17 @@ Tales.start('open-bands', (box, lang) => {
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const button = (name, f) => el('button', { type: 'button', onclick: f }, name);
   const back = button(vi ? 'Lùi một bước' : 'One move back', () => { const p = past.pop(); now = p.now; took = p.took; show(vi ? 'Lùi lại một bước.' : 'One move back.'); });
-  const starts = [[1, 3, 2], [1, 0, 5], [1, 5, 0]].map(v => ({ v, b: button(String(sum(v)), () => begin(v)) }));
+  const starts = [[0, 9, 2], [1, 0, 5], [1, 3, 2]].map(v => ({ v, b: button(String(sum(v)), () => begin(v)) }));
   function begin(v) {
     first = v; now = [...v]; past = []; took = false;
     starts.forEach(s => s.b.setAttribute('aria-pressed', String(s.v === v)));
-    show(vi ? `Bà Greta cần ${sum(WANT)} que: bảy bó đỏ và năm que lẻ. Đoán trước nhé: phải tháo những dây nào?` : `Greta wants ${sum(WANT)} rods: seven red bundles and five loose ones. Guess first: which bands have to open?`);
+    show(vi ? `Bà Greta cần ${sum(WANT)} que: bảy bó đỏ và năm que lẻ. Đoán trước nhé: phải tháo dây nào?` : `Greta wants ${sum(WANT)} rods: seven red bundles and five loose ones. Guess first: what has to open?`);
   }
   function move(next, words, take = took) { past.push({ now, took }); now = next; took = take; show(words); }
   function open(i) {
     if (!now[i]) { show(i ? (vi ? 'Không có dây đỏ nào ở đây.' : 'There is no red band here.') : (vi ? 'Không có dây xanh nào ở đây.' : 'There is no blue band here.')); return; }
     const next = [...now]; next[i] -= 1; next[i + 1] += 10;
-    move(next, i ? (vi ? 'Tách! Mười que lẻ lăn ra.' : 'Pling! Ten loose rods roll out.') : (vi ? 'Bựt! Mười bó đỏ lăn ra.' : 'Plong! Ten red bundles roll out.'));
+    move(next, i ? (vi ? 'Tách! Mười que lẻ lăn ra.' : 'Pling! Ten loose rods roll out.') : (vi ? 'Bung! Mười bó đỏ lăn ra.' : 'Plong! Ten red bundles roll out.'));
   }
   function tie(i) {
     if (now[i] < 10) { show(vi ? `Muốn buộc thì phải có mười. Ở đây có ${count(now[i], i)}.` : `One needs ten to tie them. Here there are ${count(now[i], i)}.`); return; }
