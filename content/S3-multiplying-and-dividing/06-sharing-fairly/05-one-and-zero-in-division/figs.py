@@ -27,7 +27,7 @@ def bag(x, y, k=1.0, string=None, turn=0):
     if string:
         return g + (f'<path d="M-10 -52 L-20 -76 L-10 -70 L-3 -78 L4 -70 L12 -78 L20 -72 L10 -52 Z" fill="#d9b382" {o}/><path d="M-26 0 L-29 -34 Q-22 -48 -9 -52 H9 Q22 -48 29 -34 L26 0 Z" fill="#dfbd8e" {o}/>'
                     f'<path d="M-11 -52 H11 M0 -52 q-15 -9 -17 2 q3 8 17 -2 q15 -9 17 2 q-3 8 -17 -2 M0 -52 l-7 15 M0 -52 l8 14" fill="none" stroke="{string}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>')
-    return g + (f'<path d="M-28 -66 L-21 -74 H22 L28 -66 Z" fill="#8d6a40" {o}/><path d="M-26 0 L-28 -66 l7 5 l7 -5 l7 5 l7 -5 l7 5 l7 -5 l7 5 l7 -5 L26 0 Z" fill="#dfbd8e" {o}/>'
+    return g + (f'<path d="M-28 -66 L-20 -84 H21 L28 -66 Z" fill="#6e4f2c" {o}/><path d="M-20 -84 L-15 -61 H16 L21 -84" fill="#8d6a40" stroke="none"/><path d="M-26 0 L-28 -66 l7 5 l7 -5 l7 5 l7 -5 l7 5 l7 -5 l7 5 l7 -5 L26 0 Z" fill="#dfbd8e" {o}/>'
                 '<path d="M-17 -8 V-48 M17 -8 V-48" fill="none" stroke="#c29c68" stroke-width="2"/></g>')
 
 
@@ -51,11 +51,11 @@ def lying(s, x, y, k=1.0, gap=34):
 
 TEXT = {
     'en': dict(one='One red basket hangs on the rail, the other five hooks are empty, and eight eggs lie on the table', bags='Eight open paper bags stand in a row, and eight eggs lie before them',
-               none='The goose walks along eight open bags, and no egg is to be seen', hooks='Six empty hooks on the rail. Oliver holds an egg and looks up at them. Seven eggs lie on the table',
+               none='The goose walks along eight open bags, and all of them are empty. Alice stands beside a small table with the eight eggs', hooks='Six empty hooks on the rail. Oliver holds an egg and looks up at them. Seven eggs lie on the table',
                tied='Fourteen bags are tied up with string, Alice ties, and eight eggs lie on the table', note='A note with 8 ÷ 0 = and nothing after it', note_words='8 ÷ 0 =',
                home='Six beans, and below them rows with six cups, three cups, two cups, one cup and no cup'),
     'vi': dict(one='Trên thanh treo chỉ còn một chiếc giỏ đỏ, năm cái móc kia trống, trên bàn có tám quả trứng', bags='Tám chiếc túi giấy mở miệng đứng thành hàng, trước túi có tám quả trứng',
-               none='Cô ngỗng đi dọc tám chiếc túi mở miệng, không thấy quả trứng nào', hooks='Sáu cái móc trống trên thanh treo. Oliver cầm một quả trứng, ngước lên nhìn. Trên bàn có bảy quả trứng',
+               none='Cô ngỗng đi dọc tám chiếc túi mở miệng, túi nào cũng rỗng. Alice đứng cạnh chiếc bàn nhỏ có tám quả trứng', hooks='Sáu cái móc trống trên thanh treo. Oliver cầm một quả trứng, ngước lên nhìn. Trên bàn có bảy quả trứng',
                tied='Mười bốn chiếc túi buộc dây, Alice đang buộc, trên bàn có tám quả trứng', note='Mẩu giấy ghi 8 : 0 = và sau đó không có gì', note_words='8 : 0 =',
                home='Sáu hạt đậu, bên dưới là các hàng có sáu cốc, ba cốc, hai cốc, một cốc và không có cốc nào'),
 }
@@ -80,12 +80,15 @@ def draw(lang, t, num):
     s.save('02', lang, t['bags'])
 
     # 3: the bags, and nothing to put in
-    s = Sheet(700, 330)
+    s = Sheet(700, 440)
     hall(s, 214, posts=(24,), behind=False)
     table(s, 372, 310, 530, 74)
     for i in range(BAGS):
         s.add(bag(150 + 63 * i, 238, 1))
-    s.add(market_goose(64, 314, 1.5, 1), kit.person('alice', 666, 262, 1.15, -1))
+    s.add(market_goose(64, 314, 1.5, 1))
+    table(s, 560, 426, 200, 62)   # the eggs are not gone: they only pretend
+    lying(s, 560, 364, .95)
+    s.add(kit.person('alice', 410, 428, 1.25, 1))
     s.save('03', lang, t['none'])
 
     # 4: no basket at all
