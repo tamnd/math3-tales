@@ -1,227 +1,172 @@
 ---
 title: Vòng tròn nào ôm khúc cua?
+form: 2
+quote: "Có gắt gì đâu. Ngày nào tôi chẳng qua đó, mà mới ngã có hai lần."
+by: "Bác Barsev, khi được hỏi về khúc cua dưới cánh cổng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Dây đã mắc quanh lòng chảo, và đã có một bản danh sách tính bằng mét, đúng với tất cả mọi người. Ba năm trước, B. và D. đợi nhau ở hai cái nửa khác nhau của con đường này. D. là ai thì chưa biết, nhưng D. ở mét 6.800, và cột đá số ba cũng ở đó. Trong bản danh sách chỉ còn một dòng chưa rõ. *Mét 6.600, đi chậm*, dòng ấy viết thế. Nó không ghi chậm đến đâu.
+Trên tấm biển viết KHÚC CUA GẮT, và đó là tác phẩm của Oliver. Cậu sơn nó từ sáng rồi đóng lên cánh cổng. Đến trưa đã có ba lời phàn nàn. Cậu bé xe thư thấy biển, đi chậm lại, và chẳng thấy gắt chút nào. Một bác vác chiếc thang dài thấy biển, cứ thế đi tiếp, và đến giờ vẫn còn kẹt ở đó. Còn Perhaps, con la của bác Barsev, thì đã ăn mất chữ G.
+
+"Gắt so với cái gì?" Alice hỏi.
+
+Oliver bảo nhìn là thấy. Bác Barsev, người mà bước nào cũng bắt đầu từ chỗ mình đang đứng, bảo đứng từ chỗ bác thì không thấy. Thế là cần có một con số. Con số ấy phải nói về khúc cua, không phải về cái thang.
+
+## Đường tròn làm gì
+
+Ở bài trước, Alice đã đi sao cho mũi tên của mình lúc nào cũng dài $1$. Mũi tên như vậy chỉ còn có thể xoay. Cô bé bèn hỏi trong một mét nó xoay bao nhiêu, và bắt đầu từ khúc cua đơn giản nhất, khúc cua ở đâu cũng như nhau.
+
+Ai đi hết một vòng tròn thì cũng xoay đúng một vòng, tức là một góc $2\pi$, dù vòng tròn to hay nhỏ. Nhưng trên vòng to thì có nhiều đường hơn để xoay.
+
+| Bán kính đường tròn, mét | 0,5 | 1 | 2 | 10 |
+|---|---:|---:|---:|---:|
+| Đi hết vòng, mét | $\pi$ | $2\pi$ | $4\pi$ | $20\pi$ |
+| Xoay cả thảy | $2\pi$ | $2\pi$ | $2\pi$ | $2\pi$ |
+| Xoay trong một mét | 2 | 1 | 0,5 | 0,1 |
+
+![Hình 1. Đi một mét trên hai đường tròn. Trên đường nhỏ mũi tên xoay nhiều, trên đường to xoay ít.](figs/01-vi.svg)
+
+Hàng cuối luôn bằng $1$ chia cho bán kính. Vì thế đường tròn bán kính $r$ nhận **số cong** $\frac1r$. Vòng nhỏ cong gắt và có số lớn. Đường thẳng có số $0$, và có thể nghĩ đó là một đường tròn có bán kính lớn hơn mọi con số.
+
+## Khúc cua dưới cánh cổng
+
+Khúc cua thật thì không phải đường tròn. Ai đó đã xây bức tường thấp của nó đúng theo đường $y=x^2$, lấy một mét làm đơn vị. Ở đó mũi tên có độ dốc $2x$. Nhờ vậy Alice tra được góc của mũi tên ở hai chỗ, còn số mét giữa hai chỗ thì đã có từ bài trước. Cô đem cái nọ chia cho cái kia.
+
+| Mẩu của khúc cua, từ $x$ đến $x$ | Xoay | Mét | Xoay trong một mét |
+|---|---:|---:|---:|
+| −0,1 đến 0,1 | 0,3948 | 0,2013 | 1,961 |
+| −0,01 đến 0,01 | 0,0400 | 0,0200 | 2,000 |
+| 0,4 đến 0,6 | 0,2013 | 0,2833 | 0,711 |
+| 0,49 đến 0,51 | 0,0200 | 0,0283 | 0,707 |
+
+(Cột cuối được tính trước khi làm tròn hai cột kia.) Ở chỗ thấp nhất, khúc cua có số $2$, còn lệch sang bên nửa mét thì chỉ khoảng $0{,}707$. Vậy "khúc cua" không có một con số chung. Mỗi chỗ trên đó có một con số.
+
+"Thế thì phải có một đường tròn khít vào đấy," Oliver nói. "Số là $2$ thì bán kính là một nửa." Cậu chạy đi rồi mang về mấy thùng muối của bác Barsev, đúng hơn là mấy cái nắp thùng. Có ba cỡ.
+
+## Nắp thùng trong khúc cua
+
+Họ đặt nắp vào chỗ thấp nhất của khúc cua. Bán kính các nắp là $0{,}3$, $0{,}5$ và $1$ mét. Nắp chỉ vào lọt nếu không chỗ nào của nó thấp hơn bức tường. Hãy thử ở chỗ lệch sang bên $0{,}1$. Ở đó tường cao $0{,}1^2=0{,}0100$, còn mép của chiếc nắp bán kính $r$ nằm sát đáy thì cao $r-\sqrt{r^2-0{,}1^2}$.
+
+| Nắp, bán kính | Độ cao mép nắp ở $x=0{,}1$ | Độ cao bức tường | Chuyện xảy ra |
+|---:|---:|---:|---|
+| 0,3 | 0,0172 | 0,0100 | vào lọt, và lắc lư |
+| 0,5 | 0,0101 | 0,0100 | vào lọt, và nằm sát |
+| 1 | 0,0050 | 0,0100 | không xuống được tới đáy |
+
+![Hình 2. Ba chiếc nắp trong khúc cua y = x². Nắp nhỏ còn hở hai bên, nắp bán kính 1/2 nằm sát tường, nắp to treo lơ lửng trên đáy.](figs/02-vi.svg)
+
+Chiếc nắp to gác lên hai bên tường, bên dưới là khoảng không. Oliver đứng lên trên để giúp một tay. Chiếc nắp bật ra, lăn nghiêng xuống đồng cỏ, và dừng lại khi đụng phải Perhaps. Muối trên nắp được liếm sạch.
+
+Rồi họ chuyển sang bên nửa mét, đến chỗ $(\frac12;\frac14)$, nơi con số nhỏ hơn nên đường tròn phải to hơn. Oliver thử hết nắp này đến nắp khác, cho đến khi có chiếc to nhất chạm được vào chỗ ấy từ bên trong. Bán kính của nó là $0{,}707$. Cậu hớn hở ấn xuống, và nó không nhúc nhích chút nào.
+
+"Vừa khít," cậu nói. Alice cúi nhìn bên dưới. Chiếc nắp chạm tường ở $(\frac12;\frac14)$, mà cũng chạm cả ở $(-\frac12;\frac14)$ phía bên kia. Nó chỉ bị kẹt thôi. Nắp có bán kính $0{,}707$ và khúc cua có số $0{,}707$, đó là tình cờ. Chiếc nắp không hỏi tường cong thế nào ở một chỗ. Nó đòi đủ chỗ ở khắp nơi.
+
+## Ba chỗ sát nhau
+
+Qua hai điểm có rất nhiều đường tròn. Qua ba điểm không thẳng hàng thì có đúng một. Vì thế Alice lấy chỗ $x=\frac12$ và thêm mỗi bên một chỗ, cách nó một khoảng $h$ theo $x$. Cô vẽ đường tròn đi qua cả ba, rồi cho chúng lại gần nhau.
+
+| Khoảng cách $h$ | 0,5 | 0,3 | 0,1 | 0,01 |
+|---|---:|---:|---:|---:|
+| Bán kính đường tròn | 1,4252 | 1,4156 | 1,4142 | 1,4142 |
+
+Bán kính tiến về $\sqrt2\approx1{,}4142$, và tâm tiến về $(-\frac12;\frac54)$. Mà $\frac1{\sqrt2}\approx0{,}707$ chính là con số tính từ mũi tên. Mũi tên và ba chỗ ấy nói cùng một điều. Đường tròn này được gọi là **đường tròn mật tiếp**. Tên của nó trong nhiều thứ tiếng lấy từ chữ Latin *osculari*, nghĩa là "hôn".
+
+![Hình 3. Ba chỗ trên khúc cua và đường tròn đi qua chúng. Khi hai chỗ bên ngoài tiến vào, ta được đường tròn bán kính √2.](figs/03-vi.svg)
+
+Nhưng không chiếc nắp nào cỡ ấy vào lọt được đây. Đường tròn cắt qua tường ngay tại chỗ nó hôn. Ở một bên của $(\frac12;\frac14)$, khúc cua gắt hơn và nằm trong đường tròn, ở bên kia khúc cua thoải hơn và nằm ngoài. Còn ở chỗ thấp nhất, khúc cua thoải dần về cả hai bên, và chỉ nhờ thế mà chiếc nắp bán kính $\frac12$ vào êm như vậy.
+
+![Hình 4. Bên trái là chiếc nắp bị kẹt, bán kính 0,707. Bên phải là đường tròn mật tiếp, bán kính √2. Tại chỗ (1/2; 1/4) nó đi xuyên qua tường.](figs/04-vi.svg)
+
+::: {.verse}
+**Cái nắp bị kẹt**
+
+| Nắp tròn đẩy xuống khúc cua,
+|     Hai bên chạm cả, cậu khua tay mừng.
+| "Vừa in!" Cô bạn bảo: "Dừng,
+|     Kẹt đâu phải khít, xin đừng nhầm đâu.
+|
+| Nút chai khít cổ chai sâu,
+|     Mà cong mấy chỗ, nút đâu biết gì.
+| Ba nơi chụm lại, tức thì
+|     Vòng tròn hiện đúng, cần chi nắp thùng."
 :::
 
-*Edmund & Sons. Hộp Đi Núi. Khúc cua nào cũng đứng vững.* Dòng chữ ấy sơn trên nắp hộp, màu vàng óng. Cái hộp đặt trên xe trượt, không có dây chằng nào, và nó đứng yên vì nó nặng. Trong hộp có một cái lò nhỏ, một nồi cơm tối cho bốn miệng ăn buộc chặt nắp, và toàn bộ số tất khô mà họ có.
+## Với đồng hồ nào cũng được
 
-"Sao không buộc nó lại?" giáo sư hỏi.
+Chẳng ai muốn lần nào cũng phải đi tìm mốc theo mét trước đã. Cho con đường là $(x(t);y(t))$ với một đồng hồ tùy ý. Mũi tên của nó là $(x';y')$, và hướng của mũi tên là góc có tang bằng $\frac{y'}{x'}$. Theo quy tắc hàm hợp và quy tắc đạo hàm của thương ở N1, góc này thay đổi với tốc độ
 
-"Dưới đường lớn thì buộc," Barsev nói. "Trên ấy thì không. Hộp buộc vào xe mà rơi qua mép thì nó kéo theo cả xe, với cả người ngồi trên xe."
+$$\frac{x'y''-y'x''}{x'^2+y'^2}$$
 
-Oliver, người sẽ ngồi trên xe, nhìn cái hộp với một mối quan tâm mới.
+trên mỗi đơn vị thời gian. Ta lại cần trên mỗi mét. Trong một đơn vị thời gian ta đi được số mét bằng đúng tốc độ, nên ta chia thêm một lần nữa cho tốc độ:
 
-Alice lấy tay áo phủi tuyết trên nắp. Dưới dòng chữ vàng còn một dòng nữa, nhỏ và xám. *Từ tám mét trở lên, khi chạy.*
+$$k=\frac{x'y''-y'x''}{(x'^2+y'^2)^{3/2}}.$$
 
-"Khúc cua tám mét là thế nào?" Oliver hỏi. "Dài tám mét à?"
+Mẫu số là tốc độ lũy thừa ba. Ở chỗ mũi tên chỉ thẳng lên, $\frac{y'}{x'}$ không có nghĩa, nhưng khi ấy ta đo góc từ trục kia và được cùng kết quả. Với khúc cua, $x=t$ và $y=t^2$. Khi đó $x'=1$, $x''=0$, $y'=2t$ và $y''=2$, nên $k=\frac2{(1+4t^2)^{3/2}}$. Ở $t=0$ ta được $2$. Ở $t=\frac12$ ta được $\frac2{2^{3/2}}=\frac1{\sqrt2}$. Chỗ lệch sang bên $2$ mét chỉ còn $0{,}029$. Ở đó đường gần như thẳng, mặc dù rất dốc. Dốc và cong là hai chuyện khác nhau.
 
-"Em nghĩ là tròn tám mét," Alice nói. "Như ở hình tròn ấy."
+## Trái và phải
 
-## Tròn tám mét
+Số $k$ có thể mang dấu trừ. Ta hẹn nhau một lần cho mọi lần sau: nếu mũi tên của người đi xoay sang trái thì $k$ dương, xoay sang phải thì $k$ âm. Đây là một con đường có cả hai, $y=x^3-x$, đi từ trái sang phải.
 
-Họ thử trên bãi cỏ sau chuồng la. Barsev đóng một cái cọc xuống đất và buộc con la vào cọc bằng tám mét dây. Nó chạy quanh cọc, vì người ta đã hứa cho nó củ cà rốt, cái xe trượt chạy theo sau nó, và trên xe là Oliver ngồi với cái hộp. Hai thanh trượt vẽ một vòng tròn trên tuyết. Một vòng tròn rất đẹp.
+| Ở $x$ | −1 | −0,58 | 0 | 0,58 | 1 |
+|---|---:|---:|---:|---:|---:|
+| $k$, khoảng | −0,54 | −3,46 | 0 | 3,46 | 0,54 |
 
-Cái hộp đứng vững.
+![Hình 5. Con đường y = x³ − x. Ở nhiều chỗ có một chiếc răng đứng ở phía ngoài khúc cua, cua càng gắt thì răng càng dài. Tại (0; 0) các răng đổi bên.](figs/05-vi.svg)
 
-"Mỗi giây bốn mét," giáo sư nói, tay cầm đồng hồ. "Thế là chạy rồi."
+Lúc đầu con đường xoay sang phải, qua một quả đồi, rồi xoay sang trái, qua một chỗ trũng. Ở giữa, tại $(0;0)$, có một khoảnh khắc nó không xoay về bên nào. Chỗ như vậy được gọi là **điểm uốn**. Ở đó đường tròn mật tiếp đã hóa thành đường thẳng.
 
-"Chán lắm," Oliver gọi với ra. Cậu phải nghiêng người vào trong, không thì văng ra ngoài. Nhưng lúc đầu, lúc giữa hay lúc cuối cậu cũng phải nghiêng y như nhau, mà nhìn trên tuyết thì chẳng còn biết đâu là lúc đầu. Sau vòng thứ ba cậu nhắm mắt lại.
+Một chỗ duy nhất có số $0$ chưa làm con đường thẳng ra. Nhưng nếu trên cả một mẩu đường số ấy đều bằng $0$, thì ở đó mũi tên không hề xoay, và mẩu đường ấy thẳng. Chỉ loại đường này là không cần biển báo.
 
-Rồi Barsev thu dây ngắn đi một mét. Lần này Oliver phải nghiêng thêm một chút. Cái hộp thì không nghiêng. Nó rời khỏi xe, rất điềm tĩnh, như một vị khách không muốn làm phiền ai, rồi đứng giữa tuyết.
+Với một con đường trong không gian thì không có trái, không có phải, nên cũng không có dương hay âm. Khi ấy ta chỉ dùng độ lớn của con số, tức là mũi tên dài $1$ xoay bao nhiêu trong mỗi mét. Số đó được viết là $\kappa$.
 
-"Tám," Alice nói và ghi lại. "Bảy thì gắt quá."
+## Con đường đã đi
 
-"Một cái hộp biết giữ lời," giáo sư nói. "Hiếm đấy."
+![Hình 6. Từ mũi tên đang xoay đến một con số cho mỗi chỗ, rồi từ con số đến một đường tròn.](figs/06-vi.svg)
 
-![Hình 1. Quanh cái cọc với tám mét dây, cái hộp đứng vững. Với bảy mét, nó đi dạo.](figs/1-meadow.svg)
-
-## Khuỷu Tay
-
-Kéo theo một chiếc xe trượt, con la mất hai tiếng cho đường chữ chi, rồi nửa tiếng cho Khúc Cua Dài, men theo sợi dây mới. Đến cái cọc cuối cùng nó ngẩng đầu lên. Năm giờ.
-
-Nó quay lại, và những gì nó mang trên lưng cũng quay lại theo. Vì thế Alice phải nhanh tay. Cô kịp gỡ cái túi đỏ có ổ bánh ra khỏi yên trước khi nó đi mất, vì đó là bánh của người ta, và ổ bánh ấy chưa bao giờ đến muộn. Cái hộp và cái xe cũng ở lại. Con la đi về. Từ đây họ phải tự kéo.
-
-Sáu giờ kém mười lăm họ đến mét 6.600. Trời xanh màu lá non và trong veo, và đang lạnh nhanh đến mức tuyết kêu ken két dưới chân. Trước mặt họ, con đường đi xuống. Buổi trưa tuyết tan, từ lúc ấy đến giờ nước đóng băng lại, và cả con đường là một tấm băng liền.
-
-"Đi chậm," Oliver nói. "Được thôi." Cậu ngồi xuống sau cái hộp, thả cho xe chạy một quãng rồi đạp phanh bằng cả hai chân. Chiếc xe cào, rên, và cứ thế chạy, mỗi giây bốn mét, không hơn cũng không kém. Cậu cho nó đâm vào đống tuyết bên lề.
-
-"Thế *là* chậm rồi đấy," cậu nói. "Nó không chậm hơn được nữa đâu."
-
-Mà bên dưới là khúc cua. Con đường men theo núi đi xuống, vòng lại trước một cái khe, rồi lại men theo núi mà đi ở phía bên kia. Đó là khúc cua cuối cùng trước lán, và trên bản đồ của Sevlumma nó tên là Khuỷu Tay. Cái khe đầy tuyết đến tận miệng. Không ai biết nó sâu bao nhiêu, nhưng Euclid đã thò một chân xuống thử và rút lên ngay.
-
-"Hay là ta khiêng cái hộp," giáo sư nói.
-
-Họ nhấc nó lên. Họ đặt nó xuống. Khiêng thì mất một tiếng, mà nửa tiếng nữa là trời tối.
-
-"Nó đứng vững, nếu khúc cua từ tám trở lên," Alice nói. "Vậy ta phải biết khúc này tròn bao nhiêu." Cô đã cầm sẵn cuộn chỉ đỏ trong tay.
-
-Họ đi bộ xuống, sát vách đá, chỗ tuyết còn ráp. Alice đứng ở cánh bên này của khúc cua, giáo sư đứng ở cánh bên kia, ngay trước mặt cô, và hai người kéo căng sợi chỉ ở giữa. Nó dài hai mươi mét. Rồi cô đến giữa sợi chỉ và đo từ đó đến mũi của Khuỷu Tay, nơi con đường gần cái khe nhất. Cô đo hai lần.
-
-"Mười," cô nói. "Đến chỗ ông mười mét, đến chỗ cháu đứng lúc nãy mười mét, và đến mũi cũng mười mét. Cả ba bằng nhau! Nó là hình tròn, và cháu đang đứng ở tâm đây này."
-
-"Ông thì ông cũng bảo là mười," giáo sư nói. Ông đang hà hơi vào mấy ngón tay.
-
-"Mười hơn tám," Oliver từ trên gọi xuống. Những con số tốt lành thì bao giờ cậu cũng nghe thấy.
-
-![Hình 2. Khuỷu Tay nhìn từ trên cao, với sợi chỉ. Vòng tròn của Alice đi qua ba chỗ trên đường.](figs/2-elbow.svg)
-
-Từ mét 4.400 đến giờ Euclid ngồi trên cái hộp, vì đó là chỗ tốt nhất. Bây giờ nó đứng dậy, nhảy xuống, và đi bộ nốt quãng còn lại, sát vách đá.
-
-Một vòng tròn mười mét đi qua ba chỗ của khúc cua, và từ tám mét trở lên thì cái hộp đứng vững. Là bạn thì bạn có ngồi yên trên xe không?
-
-## Ba giây
-
-Oliver chạy xuống, lưng thẳng. Đến chỗ Alice đứng cầm chỉ ban nãy, cậu gần như chưa phải nghiêng. Đó là điều đầu tiên cậu để ý, và cậu thấy thích.
-
-Rồi cậu phải nghiêng một chút. Rồi nghiêng thêm. Rồi cả người cậu treo ra ngoài thanh trượt phía trong, vách đá ở ngay trước mũi. "Nó gắt lên này..." cậu kêu, và mũi của Khuỷu Tay đã đến, và cái hộp ra đi. Nó đi rất điềm tĩnh, y như trên bãi cỏ. Nhưng lần này không có bãi cỏ nào. Nó trượt qua mép đường, dòng chữ vàng bắt lấy chút nắng cuối cùng, và tuyết trong khe khép lại trên nó, không một tiếng động.
-
-Sau đó cậu phải nghiêng ít dần, ít dần. Sang đến cánh bên kia, chiếc xe chạy gần như thẳng, và nó dừng ở đấy, vì đường hết dốc.
-
-Tất cả đứng bên mép đường nhìn xuống. Chỉ có một cái lỗ tròn, bé xíu, và nó cũng đang đầy dần lên.
-
-"Rồi nó sẽ ra thôi," một lúc sau giáo sư nói. "Ông nghĩ là vào tháng Bảy."
-
-Đó là lò sưởi, cơm tối và tất. Không ai nói ra.
-
-![Hình 3. Từ tám mét trở lên, khúc cua nào nó cũng đứng vững.](figs/3-box.svg)
-
-## Vòng tròn nào
-
-"Em đo hai lần rồi mà," Alice nói. Giọng cô rất nhỏ. "Nó *là* mười. Đến chỗ ông, đến chỗ em, và đến mũi."
-
-"Vòng tròn ấy tốt đấy," Oliver nói. Cậu ngồi trên chiếc xe trống và xoa vai. "Có điều nó không nằm trong con đường. Hình tròn thì đi thế nào anh biết, anh ngồi trên một cái suốt cả sáng. Mình nghiêng, rồi cứ nghiêng mãi như thế, rồi mình chán. Còn cái khúc này không chán. Lúc đầu nó gần như chẳng tròn gì cả. Rồi nó cứ tròn dần, tròn dần. Đến mũi thì nó tròn *hơn hẳn* vòng của em, xong nó lại buông ra."
-
-"Nhưng vòng tròn đi qua nó mà. Ở ba chỗ."
-
-"Ở ba chỗ," Oliver nói. "Nhưng anh còn phải đi qua cả những chỗ ở giữa."
-
-Alice nhìn cậu. Rồi cô quay lại chỗ giữa sợi chỉ ban nãy, và lần này cô đo đến một chỗ nằm giữa mũi và cánh. Chín mét. Cô chỉ cách sự thật có một mét, thế mà cô đã không hỏi.
-
-Cô không khóc. Cô ngồi xuống cạnh Oliver, đặt cây đèn lên tuyết và mở sổ ra, thế cũng đã đủ buồn rồi.
-
-"Ba chỗ thì không sao," lát sau cô nói. "Nhưng ba chỗ của em xa nhau quá. Chúng nói cho em biết cả khúc cua gộp lại thì thế nào. Em cần biết ở đúng cái mũi thì nó thế nào." Cô đã vẽ Khuỷu Tay lên giấy kẻ ô, mỗi ô mười mét, và trên đó nó là một thứ rất giản dị, $y=x^2$. "Vậy em lấy cái mũi, với hai chỗ ngay sát bên nó, một bên trái, một bên phải. Rồi lấy sát hơn nữa. Qua ba chỗ thì lúc nào cũng có một vòng tròn."
-
-| Hai chỗ kia, lệch khỏi mũi | Vòng tròn qua cả ba |
-| --- | --- |
-| 10 mét | 10 mét |
-| 5 mét | 6 mét 25 |
-| 2 mét 50 | 5 mét 31 |
-| 1 mét | 5 mét 05 |
-
-"Nó không teo về không," Oliver nói, mắt nhìn qua vai cô. "Nó dừng lại."
-
-"Ở năm." Alice đặt bút xuống. "Khi cả ba chỗ đã nhập làm một thì vẫn còn lại một vòng tròn. Nó có năm mét. Đó mới là cái vòng nằm trong khúc cua, ở đúng chỗ ấy chứ không ở chỗ nào khác. Còn trên cánh kia sẽ có một vòng khác, to hơn. Chỗ *nào* cũng có vòng tròn của riêng nó."
-
-"Năm," Oliver nói. "Mà anh ngồi trên đó."
-
-"Năm bé hơn tám." Cô gập sổ lại. "Em có đúng cái hộp, đúng khúc cua, và sai vòng tròn."
-
-![Hình 4. Ba chỗ xích lại gần nhau. Các vòng tròn nhỏ dần, nhưng không biến mất.](figs/4-circles.svg)
-
-Trời đã tối. Họ kéo chiếc xe, nó nhẹ tênh, và chẳng ai vui vì chuyện ấy. Qua Khuỷu Tay thì Oliver đâm vào một cái cột. Việc này cậu giỏi. Cái cột quay lưng về phía họ, thành ra chỉ ai đi từ phía bên kia tới mới đọc được, và Alice cầm đèn vòng ra phía trước nó.
-
-**KHUỶU TAY. BÁN KÍNH 5. ĐI BỘ. D.**
-
-"Một người viết 'đi chậm' mà không nói chậm đến đâu," Oliver nói, khi đã nói lại được. "Còn D. thì nói rõ đến đâu, rồi đem đặt ở chỗ mà từ phía mình không ai nhìn thấy."
-
-"Ông tin là," giáo sư nói, "hai người ấy thương nhau lắm."
-
-::: {.play #kiss-circle}
-![](figs/play-still.svg)
-
-**Vòng tròn nằm khít.** Ở mỗi chỗ trên đường, bạn tìm vòng tròn nằm khít vào khúc cua tại đó. Có một việc bạn tìm chỗ chứ không tìm vòng tròn, và có một việc có gì đó không ổn. Nếu chơi trên giấy, bạn vẽ một khúc cua rồi áp các đồng xu vào từ phía trong, đồng nhỏ rồi đồng to. Đồng nào chạm ở một chỗ mà ngay sát hai bên không hở chút sáng nào thì đồng ấy đúng. Rồi bạn thử chỗ khác.
-:::
+Đến chiều, trên cổng có một tấm biển mới. Biển ghi số 2, và bên dưới, nhỏ hơn, 1/2 m. Bác vác thang bảo rằng biển này hữu ích lắm. Oliver lại có một câu hỏi khác. Nếu có người đọc cho cậu số cong ở từng mét, kèm dấu cộng hay trừ, cậu có thể nhắm mắt mà đi hết một con đường phẳng. Nhưng cầu thang quanh tháp thì ở đâu cũng cong như nhau, hệt như một đường tròn, thế mà không quay về chỗ cũ. Người ta đã quên chưa nói với cậu điều gì?
 
 ## Bí mật toán học
 
-Đi trên một con đường theo độ dài cung, ở mỗi chỗ ta có một mũi tên $T(s)$ dài 1, chỉ hướng đang đi. Trên đường thẳng, mũi tên không quay. **Độ cong** cho biết cứ mỗi mét nó quay bao nhiêu:
+> Cho $\boldsymbol\gamma$ là một đường cong chính quy có đạo hàm cấp hai liên tục, và $\mathbf T(s)$ là vector tiếp tuyến đơn vị của nó ở mét thứ $s$.
+>
+> **Độ cong.** $\kappa(s)=\lVert\mathbf T'(s)\rVert$. Đường tròn bán kính $r$ có $\kappa=\frac1r$ ở mọi nơi. Một mẩu đường cong có $\kappa=0$ ở mọi nơi khi và chỉ khi nó thẳng.
+>
+> **Trong mặt phẳng, với đồng hồ tùy ý.** Với $\boldsymbol\gamma(t)=(x(t),y(t))$, độ cong có dấu là
+>
+> $$k=\frac{x'y''-y'x''}{(x'^2+y'^2)^{3/2}},\qquad\kappa=|k|,$$
+>
+> dương ở chỗ con đường rẽ sang trái. Với đồ thị $y=f(x)$, đó là $\frac{f''}{(1+f'^2)^{3/2}}$.
+>
+> **Đường tròn mật tiếp.** Ở chỗ $\kappa>0$, đó là đường tròn có cùng tiếp tuyến, nằm về phía con đường rẽ tới, với bán kính $\frac1\kappa$. Nó là giới hạn của các đường tròn đi qua ba điểm của đường cong khi ba điểm ấy cùng chụm về đó.
 
-$$\kappa(s)=\lVert T'(s)\rVert$$
+Cách đọc các ký hiệu: $\kappa$ là chữ cái Hy Lạp kappa, và nó không bao giờ âm. Trong $\mathbf T'(s)$, đạo hàm được lấy theo mét chứ không theo giờ. Trong công thức của $k$, các dấu phẩy là đạo hàm theo đồng hồ $t$, một phẩy cho lần thứ nhất, hai phẩy cho lần thứ hai. Lũy thừa $3/2$ nghĩa là: lấy căn bậc hai rồi lũy thừa ba.
 
-Trên hình tròn bán kính $r$, mũi tên quay trọn một vòng, tức là $2\pi$, trên quãng đường $2\pi r$ mét. Vậy ở đâu cũng có $\kappa=\tfrac1r$, và ở đâu ta cũng nghiêng như nhau. Trên một con đường khác thì $\kappa$ thay đổi. Ở chỗ nào $\kappa$ khác không, vòng tròn bán kính $\tfrac1\kappa$, nằm về phía trong và có cùng hướng ở đó, gọi là **đường tròn mật tiếp**. Khi ba chỗ nhập làm một, các vòng tròn của Alice tiến đến chính vòng này.
+## Sổ tay của Alice
 
-Với một khúc cua $y=f(x)$ thì không cần đến số mét. Có sẵn một quy tắc:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Độ cong | Mũi tên xoay bao nhiêu trong một mét | Nói gắt đến đâu mà không cần cái thang |
+| Đường tròn | $1$ chia cho bán kính | So mỗi khúc cua với một chiếc nắp |
+| Đường tròn mật tiếp | Qua ba chỗ đang chụm lại | Nhìn khúc cua như một đường tròn |
+| Chiếc nắp bị kẹt | Nó chạm ở hai chỗ | Không lẫn "nắp to nhất" với "đường tròn sát nhất" |
+| Dấu | Trái là cộng, phải là trừ | Tìm chỗ khúc cua đổi bên |
+| $k=0$ trên cả một mẩu | Mũi tên ngủ yên | Biết mẩu đường ấy thẳng |
 
-$$\kappa=\frac{|f''(x)|}{\bigl(1+f'(x)^2\bigr)^{3/2}}$$
+## Thử nghĩ xem
 
-Với $y=x^2$, đó là $2/(1+4x^2)^{3/2}$. Ở mũi nó bằng $2$, vậy bán kính là một nửa, tức là năm mét, vì Alice vẽ mỗi đơn vị mười mét. Ở đầu sợi chỉ, chỗ $x=1$, bán kính là khoảng 56 mét, và Oliver gần như chưa phải nghiêng. Các vòng tròn của Alice cũng có quy tắc riêng. Vòng đi qua cái mũi và hai chỗ $-h$ và $h$ có bán kính
+1. Hãy tìm số cong của đường $y=\ln x$ tại $x=1$. Nếu đi về bên phải thì ở đó đường rẽ trái hay rẽ phải? Đường tròn mật tiếp to bằng nào?
+2. Đường đua hình bầu dục là $(2\cos t;\ \sin t)$. Số cong của nó là $\frac{2}{(4\sin^2t+\cos^2t)^{3/2}}$. Số ấy bằng bao nhiêu tại $(2;0)$, và bằng bao nhiêu tại $(0;1)$?
+3. Oliver vẽ lại đường $y=x^2$, nhưng mọi độ dài đều gấp đôi. Số cong ở chỗ thấp nhất thay đổi thế nào?
 
-$$r=\frac{1+h^2}2$$
-
-Với $h=1$ thì được mười mét, còn với $h$ rất nhỏ thì coi như năm. Cái hộp còn đòi thêm một con số nữa. Ở tốc độ $v$, nó bị đẩy ra ngoài với sức đẩy $v^2\kappa$. Khi chạy bốn mét mỗi giây trên vòng tròn tám mét thì đó là 2, và nó không chịu được hơn. Ở mũi Khuỷu Tay, con số ấy là 3,2.
-
-## Thử tại nhà: đồng xu và cái thìa
-
-Bạn đặt một cái thìa to lên giấy và vẽ theo viền của nó. Giờ lấy đồng xu áp thử vào phía trong nét vẽ. Đồng nào nằm lọt vào đầu thìa mà không hở? Cái gì nằm khít ở bên cạnh, chỗ thìa rộng nhất? Chỗ này có khi phải dùng đến đĩa lót chén, hoặc cả cái đĩa ăn cơm. Rồi bạn tìm một chỗ mà nét vẽ không cong chút nào. Phần lớn thìa có hai chỗ như thế, mỗi bên một chỗ, gần cán.
-
-## Câu đố
-
-1. Chiếc xe trượt không chạy chậm hơn bốn mét mỗi giây được. Người đi bộ thì mỗi giây đi hai mét, và đẩy cái hộp trên một chiếc xe con. Cái hộp vẫn chịu được sức đẩy 2. Khúc cua gắt nhất mà nó chịu được bây giờ là bao nhiêu?
-2. Một cái bát canh có dạng $y=\tfrac18x^2$, tính bằng xăng-ti-mét. Quả bóng lớn nhất còn chạm được vào đáy bát to bao nhiêu? Quả lớn hơn thì sao?
-3. Bạn lái ô tô và giữ yên vô lăng, đánh hơi lệch sang trái. Đường đi của bạn có hình gì? Lát sau bạn ra khỏi một khúc cua trái và vào một khúc cua phải. Ở khoảnh khắc giữa hai khúc ấy vô lăng nằm thế nào?
-
-::: answers
-**1.** $v^2/r=4/r$ được phép bằng 2, vậy bán kính được phép là 2 mét. Đi bộ thì Khuỷu Tay đủ rộng, và "đi chậm" là lời khuyên đúng. **2.** Ở đáy bát $f''=\tfrac14$, vậy bán kính của khúc cong là 4 xăng-ti-mét, và quả bóng lớn nhất cũng thế. Quả lớn hơn tựa vào thành bát ở hai bên và lơ lửng trên giọt canh cuối cùng. **3.** Đường đi là một hình tròn. Giữa hai khúc cua, vô lăng nằm thẳng và độ cong bằng không. Ở đó không có vòng tròn nào khít, chỉ có đường thẳng.
+::: {.answers}
+**Lời giải.** 1. $f'=\frac1x$ bằng $1$ và $f''=-\frac1{x^2}$ bằng $-1$. Vậy $k=\frac{-1}{2^{3/2}}\approx-0{,}354$. Đường rẽ phải, và đường tròn có bán kính $2\sqrt2\approx2{,}83$. 2. Tại $(2;0)$ ta có $t=0$, và số cong là $2$. Tại $(0;1)$ ta có $\sin t=1$, và số cong là $\frac2{4^{3/2}}=\frac14$. Hai đầu của trục dài gắt gấp tám lần. 3. Mọi bán kính cũng gấp đôi, kể cả bán kính đường tròn mật tiếp. Giờ nó có bán kính $1$, và số cong là $1$ thay vì $2$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Xe trượt trên băng không giữ đều bốn mét mỗi giây, và chẳng cái hộp nào lần nào cũng trượt đi ở đúng một sức đẩy. Muốn an toàn, người ta phải lấy rộng hơn tám mét nhiều. Khuỷu Tay còn dốc xuống nữa, cho nên nó là một khúc cua trong không gian chứ không phải trên giấy. Trong không gian, con đường còn biết làm nhiều hơn là cong, và ngày mai chuyện ấy sẽ gây rắc rối. Còn chữ "khít" thì có một điều bất ngờ. Ở mũi, vòng tròn khít nhất nằm hẳn bên trong khúc cua. Ở mọi chỗ khác của Khuỷu Tay, vòng tròn khít nhất lại băng ngang qua con đường ngay tại chỗ nó chạm, từ bên này sang bên kia. Nó sát đến nỗi nhìn không ra.
+**Đường tròn biết hôn.** Chữ *osculating* dành cho đường tròn như thế được Gottfried Wilhelm Leibniz dùng trong một bài báo năm 1686. Một bộ từ điển tiếng Anh về nghệ thuật và khoa học năm 1728 giải thích cho mọi người: đường tròn chạm vào đường cong theo cách sát nhất này thì gọi là osculate, tức là hôn, đường cong ấy. Sách còn kể rằng Christiaan Huygens gọi điểm của nụ hôn là *osculum*. Một cuốn từ điển kỹ thuật tiếng Anh năm 1710 thì đã biết con số: độ cong của các đường tròn khác nhau tỉ lệ nghịch với bán kính của chúng.
 
-## Trên bến tàu
+*Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", các mục "Osculating curve" và "Curvature", MacTutor History of Mathematics Archive.*
 
-Có ánh đèn. Ánh đèn ấy tròn, vì cửa sổ tròn, và cái lán cũng tròn, và đống tuyết trên mái cũng tròn nốt. Bên cạnh là một cột đá có số 3. Mùi cá hun khói thoảng ra.
+**Các tâm cũng vẽ nên một đường cong.** Huygens muốn có một chiếc đồng hồ quả lắc chạy đúng dù quả lắc đưa rộng đến đâu. Vì thế ông nghiên cứu đường cong tạo bởi tâm của mọi đường tròn mật tiếp. Trong cuốn sách năm 1673 về đồng hồ quả lắc, ông tìm ra đường cong thứ hai này cho khúc cua $y=x^2$ và cho hình vòm của cái đinh ở bài 3.2. Với hình vòm, kết quả lại chính là hình vòm ấy, chỉ dời đi chỗ khác.
 
-Họ không còn lò, không còn cơm tối, không còn tất. Họ có một cái túi đỏ, trong túi có một ổ bánh, và suốt từ Khuỷu Tay đến đây Oliver ôm nó trước ngực bằng cả hai tay. "Hay là mình..." có lúc cậu nói. "Cho con la đấy," Alice nói.
-
-Cô gõ cửa, như trong bản danh sách đã dặn.
-
-Người mở cửa là một phụ nữ, thắt lưng giắt cây búa. Bà thấp, vai rộng, và hai hàng lông mày giao nhau ở giữa. Hàng lông mày này họ đã thấy ở đâu rồi, trên mặt một người khác. Bà nhìn ba người và một con mèo, nhìn chiếc xe trống, rồi nhìn hai đầu gối của Oliver.
-
-"Các người ngồi xe qua Khuỷu Tay," bà nói.
-
-"Bác ấy viết là 'đi chậm' ạ," Alice nói.
-
-"Ừ," bà nói. "Ông ấy thì viết thế." Bà cầm lấy cái túi, nhấc ổ bánh ra và áp nó lên má một lúc. Nó lạnh và cứng như đá. "Muộn," bà nói. "Xưa nay nó chưa muộn bao giờ." Rồi bà đứng nép sang một bên cho ánh đèn đổ xuống tuyết, và nhờ ánh đèn ấy họ thấy bà chẳng giận chút nào.
-
-::: verse
-| Vòng tròn chạm đủ ba nơi,
-| mà ngay ở giữa nó rời đã lâu.
-| Vòng ôm vừa khít từ đầu,
-| như bàn chân với dấu sâu tuyết dày.
-:::
-
-Bà cắt ổ bánh làm năm phần. Phần của con mèo có thêm miếng cá.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Một nụ hôn trong toán học**
-
-Trong tiếng Anh, vòng tròn ôm khít khúc cua nhất mang một cái tên lấy từ chữ La-tinh *osculari*, nghĩa là hôn. Leibniz dùng chữ này trong một bài viết năm 1686. Chỗ hôn nhau cũng có tên riêng, *osculum*, và tên này là của Huygens. Đến năm 1728 nó đã có mặt trong bộ bách khoa toàn thư của Chambers, ở đó người ta viết rằng một vòng tròn có bán kính thích hợp thì "hôn" đường cong. Hơn ba trăm năm nay người ta vẫn viết chữ ấy lên bảng, phần lớn với vẻ mặt nghiêm trang. Tiếng Việt thì gọi là "mật tiếp", chạm nhau thật khít.
-
-*Nguồn: Jeff Miller, trang web về lần đầu xuất hiện của các từ toán học, vần O.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Cái vòng không phải hình tròn**
-
-Bạn nhìn cái vòng lộn ngược của một tàu lượn lớn xem. Ở đỉnh nó hẹp và tròn, còn dưới chân thì nó xòe rộng. Nếu cái vòng là hình tròn, thì một người vừa lơ lửng một khoảnh khắc ở đỉnh sẽ bị ép xuống ghế ở chân vòng với sức nặng gấp sáu lần bình thường, và sức ép ấy đến ngay một lúc, ở chỗ hết đường thẳng và bắt đầu hình tròn. Cho nên người ta để độ cong tăng lên từng chút một. Đường cong làm việc đó gọi là clothoid. Werner Stengel đã đưa nó vào các vòng tàu lượn, lần đầu là ở một con tàu năm 1976. Đường bộ và đường sắt cũng dùng nó. Trên khúc cua như thế, người lái quay vô lăng thật đều tay.
-
-*Nguồn: Ann-Marie Pendrill, bài viết về hình dạng các vòng tàu lượn, tạp chí Physics Education, tập 40, 2005.*
-:::
-
-::: links
-**Truyện sau:** 3.5, *Ba mũi tên trên yên*. Người phụ nữ ấy uốn sắt chẳng kém ai. Nhưng quãng đường cuối cùng làm một việc không phải là cong.
-
-**Quay lại:** N1 7.2, *Dưới tấm kính lúp mạnh*, nơi đường thẳng khít nhất cũng được tìm ra bằng cách ấy, bằng cách lại gần dần. Và N1 8.7, *Sợi dây võng xuống*, nơi đạo hàm cấp hai cho biết một vật cong về phía nào. Ở đây nó còn cho biết cong bao nhiêu.
-
-**Bưu thiếp từ ga C3** (Đại số tuyến tính số): *"Alice thân mến, ở đây chúng tôi có một trăm điểm và tìm một vòng tròn. Nó chẳng đi qua điểm nào, và ai cũng hài lòng. Xin đừng gửi thêm điểm nữa. Edmund & Sons, chi nhánh Thỏa Hiệp."*
-
-**Trong Math3 Handbook:** N2, mục 3.4, các định nghĩa `def:curvature` và `def:osculating-circle`, mệnh đề `prop:curvature-plane-formula`, và ví dụ `ex:cur-osculating-parabola`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Christiaan Huygens" và "Cycloid", MacTutor History of Mathematics Archive.*
