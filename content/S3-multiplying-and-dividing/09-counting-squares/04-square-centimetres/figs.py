@@ -3,7 +3,7 @@ import kit
 from market import CREAM, DARK, FELT, GOLD, INK, RUST, cloth, squares
 from sheet import Sheet, both
 
-EDGE, BOARD = '#3f6b43', '#cda678'
+EDGE, BOARD, STONE, JOINT = '#3f6b43', '#cda678', '#b3b7b6', '#6f7574'
 FELT_ROWS, FELT_COLUMNS = 3, 4
 PATCH_ROWS, PATCH_COLUMNS = 15, 20              # what Oliver has covered at noon, in squares of 1 cm
 FLOOR_ROWS, FLOOR_COLUMNS = 4, 5                # the floor in squares of 1 m
@@ -20,12 +20,17 @@ TEXT = {
 }
 
 
-def planks(s, x, y):
+def stones(s, x, y):
     """The floor from above, 5 m wide and 4 m deep."""
     w, h = FLOOR_COLUMNS * M, FLOOR_ROWS * M
-    s.rect(x, y, w, h, '#dcbc8c', DARK, 5)
-    for k in range(1, 16):
-        s.line(x + 3, y + k * 25, x + w - 3, y + k * 25, '#c9a672', 1.4)
+    s.rect(x, y, w, h, STONE, JOINT, 5)
+    for k in range(13):                                 # rows of stones, not as high as 1 m, so that nobody counts them as squares
+        top = y + k * h / 13
+        s.line(x, top, x + w, top, '#a5aaa9', 1)
+        for j in range(8):
+            a = x + 22 + j * 64 + (k * 37) % 41
+            if a < x + w:
+                s.line(a, top, a, top + h / 13, '#a5aaa9', 1)
 
 
 def patch(s, x, y):
@@ -69,12 +74,12 @@ def draw(lang, t, num):
 
     s = Sheet(700, 470)
     s.text(350, 36, t['here'], size=22, bold=True)
-    planks(s, 100, 54)
+    stones(s, 100, 54)
     patch(s, 104, 58)
     s.save('04', lang, t['d'])
 
     s = Sheet(700, 290)
-    cloth(s, '#dcbc8c')
+    cloth(s, STONE)
     c = 13                                      # the squares and the plate, 20 cm across, at the same scale
     squares(s, 190, 145, PATCH_ROWS, PATCH_COLUMNS, c)
     s.add(f'<circle cx="520" cy="145" r="{10 * c}" fill="#fff" stroke="#8a9aa5" stroke-width="3"/><circle cx="520" cy="145" r="{6.2 * c:.0f}" fill="#f7fafb" stroke="#b9c6ce" stroke-width="3"/>')
@@ -82,12 +87,12 @@ def draw(lang, t, num):
 
     s = Sheet(700, 470)
     s.text(350, 36, t['here'], size=22, bold=True)
-    planks(s, 100, 54)
+    stones(s, 100, 54)
     for k in range(FLOOR_COLUMNS + 1):
         s.line(100 + k * M, 54, 100 + k * M, 54 + FLOOR_ROWS * M, '#fff', 4)
     for k in range(FLOOR_ROWS + 1):
         s.line(100, 54 + k * M, 100 + FLOOR_COLUMNS * M, 54 + k * M, '#fff', 4)
-    s.rect(100, 54, FLOOR_COLUMNS * M, FLOOR_ROWS * M, 'none', DARK, 5)
+    s.rect(100, 54, FLOOR_COLUMNS * M, FLOOR_ROWS * M, 'none', JOINT, 5)
     patch(s, 104, 58)
     s.add(kit.cat(160, 148, .75))
     s.save('06', lang, t['f'])
