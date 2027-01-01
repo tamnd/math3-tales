@@ -36,6 +36,8 @@ ol>li::marker{color:var(--accent);font-weight:600}
 .part.history>h2{width:fit-content;padding:.45rem 1rem .5rem .8rem;background:#7a4e24;border-radius:8px;transform:translateY(-50%)}
 .part.history>h2::before{width:.9rem;height:1.25rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 26' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 2h14M2 24h14M4 2c0 7 5 8 5 11s-5 4-5 11M14 2c0 7-5 8-5 11s5 4 5 11'/%3E%3Cpath d='M6 22l3-4 3 4z' fill='white'/%3E%3C/svg%3E")}
 .part.history p>strong:first-child{color:#7a4e24}
+.part.grownup{margin-top:3rem;padding:.9rem 1.3rem;border:1px solid var(--rule);border-left:5px solid var(--soft);border-radius:8px;background:var(--card);font-size:.85em;line-height:1.55}
+.part.grownup>h2{margin:0 0 .4rem;font-size:1.15em;color:var(--ink)}
 .part.notebook td:first-child{font-weight:600}
 .history p{margin:.6rem 0}
 .history h2+p{margin-top:0}
