@@ -101,7 +101,7 @@ For 286 + 315 we write 290 + 320 = 610, so the answer is about 610. And 6 + 5 = 
 
 **The idea.** A child who looks at an answer and asks if it can be right finds a large part of the mistakes alone. The size finds a wrong place, and the last digit finds a slip in the ones. Neither of them proves that an answer is right. Only the opposite sum goes the whole way back.
 
-**If it goes wrong.** Your child may take the silence as a proof, as Alice does. Show the answer 611 and ask: "Kip would be quiet here too. What now?" Or your child writes 47 + 36 = 713, because both columns were added alone. Ask: "Are forty and thirty more than a hundred?"
+**If it goes wrong.** Your child may take the silence as a proof, as Alice does. Show the answer 611 and ask: "Kip would be quiet here too. What now?" Or your child writes 47 + 36 = 713, because each column was added alone. Ask: "Are forty and thirty more than a hundred?"
 
 **Tomorrow.** At the till, say the total of two things wrongly on purpose, and much too high: "That makes nine hundred!" Your child laughs and says how much it is about. Sometimes say a number that fits.
 

@@ -53,7 +53,7 @@ Nhưng tiền thì có nguội đi đâu. Cô đầu bếp rảnh cả buổi t�
 | Khách đông, bếp đợi, súp sôi,
 | Làm tròn hai số, nhẩm thôi, nói liền.
 | Tối về tính sổ tính tiền,
-| Đúng từng đồng một, dù phiền, dù lâu.
+| Đúng từng vỏ một, dù phiền, dù lâu.
 :::
 
 Việc cần nhanh thì một số gần đúng là tốt rồi. Việc cần đúng thì cứ từ từ mà tính.
@@ -93,7 +93,7 @@ Làm như thế gọi là **ước lượng**. Ta nói: 468 + 357 khoảng 830. 
 
 ## Dành cho người lớn
 
-**Ý chính.** Làm tròn trước, tính sau, thế là việc tính ngắn hẳn lại. Nếu cả hai số đều làm tròn đến hàng chục thì kết quả lệch nhiều nhất là mười so với số đúng. Ước lượng đâu phải là tính ẩu: nhiều khi chỉ cần đến thế, và về sau nó còn giúp bé nhận ra một kết quả vô lý.
+**Ý chính.** Làm tròn trước, tính sau, thế là việc tính ngắn hẳn lại. Nếu cả hai số đều làm tròn đến hàng chục thì kết quả lệch nhiều nhất là mười so với số đúng. Ước lượng đâu phải là tính ẩu: nhiều khi chỉ cần đến thế, và về sau còn giúp bé nhận ra một kết quả vô lý.
 
 **Khi bé nhầm.** Bé có thể tính đúng xong xuôi rồi mới làm tròn kết quả. Số ấy vẫn tốt, nhưng chẳng nhanh hơn được chút nào. Hãy hỏi: "Gần số này có số nào dễ cộng? Còn gần số kia?" Một điều nữa: số ước lượng thì không viết sau dấu =. Cứ để bé nói hoặc viết chữ "khoảng".
 

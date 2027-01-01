@@ -42,7 +42,7 @@ Trò này chơi hai người. Viết các chữ số từ 1 đến 9 lên nhữn
 1. Trộn thẻ rồi úp thành một chồng. Lật bốn thẻ, xếp thành một hàng. Hai thẻ đầu là một số, hai thẻ sau là số thứ hai.
 2. Mỗi người nhẩm xem tổng khoảng bao nhiêu, rồi viết ra một số tận cùng là 0. Khoan cho người kia xem.
 3. Hai người cùng giơ số của mình ra. Trước khi đọc số phải nói "Khoảng". Ai quên thì phải kêu như vẹt.
-4. Bây giờ hai người cùng đặt tính rồi tính vào vở ô li. Ai gần hơn thì được một hạt đậu. Hai người gần như nhau thì mỗi người một hạt.
+4. Bây giờ hai người cùng đặt tính rồi tính vào vở ô li. Ai gần hơn thì được một hạt đậu. Nếu hai số cách đáp số đúng bằng nhau thì mỗi người được một hạt.
 5. Bỏ bốn thẻ ấy ra ngoài, rồi lật bốn thẻ tiếp theo.
 
 Chơi đủ bốn lượt là xong, ai nhiều đậu hơn thì thắng. Nếu hai người có số đậu bằng nhau thì cả hai cùng thắng, và phải có người đem đậu đi nấu.
@@ -89,7 +89,7 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 
 8. Hôm qua Kip được đặt vào một số. Khi còn đủ các chỗ đậu, Kip bay về 250. Khi chỉ còn chỗ đậu lớn, Kip bay về 200.
 
-![Mũi tên vàng chỉ số tròn chục gần nhất, mũi tên đỏ chỉ số tròn trăm gần nhất. Kip đã ở số nào? Có mấy số liền. Em tìm cho đủ.](figs/10-vi.svg)
+![Mũi tên vàng chỉ số tròn chục gần nhất, mũi tên đỏ chỉ số tròn trăm gần nhất. Kip đã ở số nào? Không chỉ một số đâu. Em tìm cho đủ.](figs/10-vi.svg)
 
 ::: {.answers}
 **Kip bay.** Từ 283, Kip bay về 280. Chỉ còn chỗ đậu lớn thì Kip bay lên 300. Cái cúc từ 37 lên 40, lần sau từ 37 về 0. Số mà em phải tìm có thể là 236 hoặc 745. Từ 236, Kip bay lên 240, nhưng lại bay về 200. Còn nhiều số nữa: chữ số tận cùng là 5, 6, 7, 8 hoặc 9, và Kip chưa đi được 50 bước kể từ số tròn trăm. 364: về 360, rồi lên 400. 650: Kip ngồi yên, vì ở đó có sẵn chỗ đậu. Chỉ còn chỗ đậu lớn thì Kip ở chính giữa, nên đi lên 700. 745: đây là chính giữa hai số tròn chục, nên Kip lên 750. Nhưng về 700 chỉ 45 bước, còn lên 800 tới 55 bước.
@@ -98,7 +98,7 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 
 **Cái kéo.** Không được cắt vào nếp gấp trên đỉnh đầu. Lỡ cắt thì được hai chú vẹt dẹt, chẳng chú nào đứng nổi.
 
-**Câu đố.** 1. Chú xanh lá và chú đỏ gặp nhau ở số 30. Chú xanh dương ở số 40. 2. Không đủ. 46 + 24 = 70, vậy là thiếu mười tấm. 3. Từ 45, 46, 47, 48, 49, 51, 52, 53 và 54. Còn nếu đã ở sẵn số 50 thì Kip chỉ ngồi yên. 4. Đủ. Cả hai số đều bé hơn 250, mà 250 + 250 = 500. 5. Không đủ. Khoảng 50 + 60 = 110, nhưng tổng đúng có thể bé hơn tới mười, mà thế thì vừa đủ ghế. Vậy ở đây phải tính cho ra: 46 + 57 = 103. Ba người không có ghế. 6. Trang B đúng. Trang A quên cộng số 1 nhớ sang hàng trăm, phải là 811. Trang C quên cộng số 1 nhớ sang hàng chục, phải là 813. Kip cười cả hai trang, vì hai số ấy cách 810 và 820 xa quá. 7. 345 + 168 = 513. Thế là hơn 503 mười đơn vị, vậy số 345 lớn hơn số đúng mười đơn vị. Đáp số đúng là 335. 8. Ở 245, 246, 247, 248 hoặc 249. Nếu ở đúng số 250 thì Kip đã đi lên 300.
+**Câu đố.** 1. Chú xanh lá và chú đỏ gặp nhau ở số 30. Chú xanh dương ở số 40. 2. Không đủ. 46 + 24 = 70, vậy là thiếu mười tấm. 3. Từ 45, 46, 47, 48, 49, 51, 52, 53 và 54. Còn nếu đã ở sẵn số 50 thì Kip chỉ ngồi yên. 4. Đủ. Cả hai số đều bé hơn 250, mà 250 + 250 = 500. 5. Không đủ. Khoảng 50 + 60 = 110, nhưng tổng đúng có thể bé hơn tới mười, mà thế thì vừa đủ ghế. Vậy ở đây phải tính cho ra: 46 + 57 = 103. Ba người không có ghế. 6. Trang B đúng. Trang A quên cộng số 1 nhớ sang hàng trăm, phải là 811. Trang C quên cộng số 1 nhớ sang hàng chục, phải là 813. Kip cười cả hai trang, vì hai số ấy cách 810 và 820 xa quá. 7. 345 + 168 = 513. Đáng lẽ phải ra 503, vậy là thừa 10. Số 345 cũng lớn hơn số đúng 10 đơn vị. Đáp số đúng là 335. 8. Ở 245, 246, 247, 248 hoặc 249. Nếu ở đúng số 250 thì Kip đã đi lên 300.
 :::
 
 ## Dành cho người lớn
@@ -107,7 +107,7 @@ Câu 1 và câu 2 dễ nhất. Câu 8 khó nhất.
 
 **Khi bé nhầm.** Bé có thể cho Kip bay từ 347 lên 350, rồi từ đó bay tiếp lên 400. Hãy hỏi: "Lúc đầu Kip ở đâu?" Đặt cái cúc lại vào số 347 rồi nhìn cả hai phía: về 300 là 47 bước, lên 400 là 53 bước. Lúc chơi hai người, bé có thể tính ra tổng thật đúng rồi mới viết một số tròn chục. Thế cũng được. Nhưng hãy cho bé thấy cách nhanh hơn: làm tròn cả hai số trước, rồi mới cộng.
 
-**Gỡ khó cho câu 7 và câu 8.** Câu 7: thử với số bé hơn. "Bố bảo 13 bớt 5 còn 9. Con ghép lại xem: 9 với 5 là mấy?" Được 14 chứ không phải 13, thừa một, vậy số 9 ấy lớn hơn số đúng một đơn vị. Câu 8: kẻ tia số từ 240 đến 260. Trước hết tìm những số về 250. Rồi gạch đi những số không về 200.
+**Gỡ khó cho câu 7 và câu 8.** Câu 7: thử với số bé hơn. "Có người bảo 13 bớt 5 còn 9. Ghép lại xem: 9 với 5 là mấy?" Được 14 chứ không phải 13, thừa một, vậy số 9 ấy lớn hơn số đúng một đơn vị. Câu 8: kẻ tia số từ 240 đến 260. Trước hết tìm những số về 250. Rồi gạch đi những số không về 200.
 
 ## Sổ tay của cả chương
 
