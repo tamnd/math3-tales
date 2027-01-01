@@ -1,4 +1,4 @@
-"""The five pictures of the workshop of D11 Chapter 3, drawn from the data in sums.py."""
+"""The six pictures of the workshop of D11 Chapter 3, drawn from the data in sums.py."""
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
@@ -7,13 +7,15 @@ from sums import CARDS, HOPS, RING, RUN, WAYS, blocks, inside, swaps, turn
 GOLD, RIM, TIN, RED = '#e8b64c', '#8f6a17', '#cfd3d6', '#c2410c'
 EIGHT = 'GSGGSSSG'
 TEXT = {
-    'en': dict(G='G', S='S', start='start', end='end', first='4 and 1', second='5 and 2', move='one move', hops='hop by hop', ways='all 128 ways', pairs='pairs in the same bowl', here='a smallest one',
+    'en': dict(G='G', S='S', start='start', end='end', first='4 and 1', second='5 and 2', move='one move', hops='hop by hop', ways='all 128 ways', pairs='pairs in the same bowl', here='the four smallest', before='before the move', after='after the move',
                titles=['The cards 4 1 5 2 3, below them the rows 1 4 5 2 3 and 4 1 2 5 3, and at the end 1 2 3 4 5', 'A ring of five slips before and after one move: −3 becomes 3, 2 becomes −1, 4 becomes 1',
                        'Five rings in a row, from 2, −3, 4, −1, 1 to 0, 2, 0, 0, 1', 'Eight coins in five blocks with the finger at the seventh place',
+                       'A ring with y at the top and then clockwise z, w, u and x; after the move it has −y, z + y, w, u and x + y',
                        'On the left six points that go down from 8 to 2. On the right 128 dots in rows, four of them in the lowest row, 2']),
-    'vi': dict(G='V', S='B', start='lúc đầu', end='hết ván', first='4 và 1', second='5 và 2', move='một nước đi', hops='từng cú nhảy', ways='cả 128 cách chia', pairs='số cặp cùng bát', here='một cách nhỏ nhất',
-               titles=['Các lá bài 4 1 5 2 3, bên dưới là hai hàng 1 4 5 2 3 và 4 1 2 5 3, cuối cùng là 1 2 3 4 5', 'Vòng năm mảnh giấy trước và sau một nước đi: −3 thành 3, 2 thành −1, 4 thành 1',
+    'vi': dict(G='V', S='B', start='lúc đầu', end='hết ván', first='4 và 1', second='5 và 2', move='một nước đi', hops='từng cú nhảy', ways='cả 128 cách chia', pairs='số cặp cùng bát', here='bốn cách cho số nhỏ nhất', before='trước nước đi', after='sau nước đi',
+               titles=['Các lá bài 4 1 5 2 3, bên dưới là hai hàng 1 4 5 2 3 và 4 1 2 5 3, cuối cùng là 1 2 3 4 5', 'Vòng năm tấm vé trước và sau một nước đi: −3 thành 3, 2 thành −1, 4 thành 1',
                        'Năm vòng số nối tiếp nhau, từ 2, −3, 4, −1, 1 đến 0, 2, 0, 0, 1', 'Tám đồng xu gồm năm khối, ngón tay ở vị trí thứ bảy',
+                       'Vòng có y ở trên cùng, rồi theo chiều kim đồng hồ là z, w, u và x; sau nước đi là −y, z + y, w, u và x + y',
                        'Bên trái có sáu điểm đi xuống từ 8 đến 2. Bên phải có 128 chấm xếp thành hàng, bốn chấm ở hàng thấp nhất, hàng 2']),
 }
 
@@ -53,7 +55,7 @@ def ring(s, x, y, r, row, mark=None, near=(), h=17, size=18):
     for i, v in enumerate(row):
         px, py = spot(x, y, r, i)
         s.rect(px - h * 1.25, py - h, 2.5 * h, 2 * h, SAND if i == mark else '#fff', ORANGE if i == mark else BLUE if i in near else GREY, 3 if i == mark or i in near else 1.6, r=4)
-        s.text(px, py + size * .35, f'{v}'.replace('-', '−'), RED if v < 0 else INK, size=size, bold=True)
+        s.text(px, py + size * .35, f'{v}'.replace('-', '−'), RED if f'{v}'.startswith('-') else INK, size=size, bold=True)
 
 
 def move(t, num):
@@ -91,6 +93,15 @@ def machine(t, num):
     return s
 
 
+def letters(t, num):
+    s = Sheet(700, 290)
+    for x, row, word in ((170, 'yzwux', 'before'), (530, ['-y', 'z + y', 'w', 'u', 'x + y'], 'after')):
+        ring(s, x, 160, 92, row, 0, (1, 4), 21, 19)
+        s.text(x, 26, t[word], bold=True)
+    s.arrow(304, 156, 396, 156, INK, 3)
+    return s
+
+
 def door(t, num):
     s, u = Sheet(700, 320), 23
 
@@ -110,13 +121,13 @@ def door(t, num):
             s.dot(330 + i * 8, y(v), ORANGE if v == 2 else GREY, 3.2)
     s.text(500, 62, t['ways'], bold=True)
     s.arrow(446, y(2), 366, y(2), ORANGE, 2.6)
-    s.rect(450, y(2) - 12, 180, 24, '#fff')
+    s.rect(450, y(2) - 12, 205, 24, '#fff')
     s.text(458, y(2) + 5, t['here'], at='start', bold=True)
     return s
 
 
 def draw(lang, t, num):
-    for n, f in enumerate([cards, move, run, machine, door]):
+    for n, f in enumerate([cards, move, run, machine, letters, door]):
         f(t, num).save(f'{n + 1:02}', lang, t['titles'][n])
 
 

@@ -176,3 +176,7 @@ if __name__ == '__main__':
     assert cups(1, 0, 0) == {13} and not opens('GGGSSSGGSS', 9) and OPEN8 == {1: 2, 2: 6, 3: 20, 4: 70, 5: 70, 6: 70, 7: 64, 8: 8}
     assert results(RING) == (frozenset({(4, (0, 2, 0, 0, 1))}), 3) and {n for n, _ in results(STARTS[2])[0]} == {18} and tried == 27549
     assert [unrest(r) for r in RUN] == [42, 24, 18, 12, 6]
+    three = ['GSGGSSSG']    # the row of Figure 4 with the finger at the seventh place
+    while len(blocks(three[-1])) > 2:
+        three.append(pull(three[-1], 7))
+    assert three[1:] == ['SSSGSGGG', 'GGGSSSGS', 'GGGGSSSS']

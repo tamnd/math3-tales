@@ -43,7 +43,7 @@ The professor wrote $2,-3,4,-1,1$ on his tickets and always turned the smallest 
 | 3 | 1, 2, 0, 1, −1 | −1 | 1 | 3 |
 | 4 | 0, 2, 0, 0, 1 | | 0 | 3 |
 
-You see what is strange about it. A minus sign that goes away can leave two new ones behind. The number of minus signs does not fall at each move, and the sum does not move at all. Oliver saw a ring that took eighteen moves. So does it have to end each time?
+Look at the moves 1 and 3. One minus sign went away, and a neighbour got a new one. So the number of minus signs does not fall at each move, and the sum does not change at all. Oliver saw a ring that took eighteen moves. So does it have to end each time?
 
 *And can a clever player save moves?* The professor could have begun with the $-1$. Play this ring in another order, and then take $1,1,-5,3,1$ and try two orders. On a screen you can press the slips.
 
@@ -77,7 +77,7 @@ On paper: for each place from 1 to 8 ask three questions. How many coins must th
 4. Two cups stand side by side, with some beans in them. Which of these three games must end, whatever the player does? (a) Take one bean from the left and put three into the right cup, or take one bean from the right. (b) Take one bean from the left and put two into the right cup, or take one from the right and put one into the left cup. (c) Take two beans from one cup and put one into the other.
 5. Corbren wants to boil an egg for seven minutes with five coins. In each minute he counts the coins that show heads, say $k$, and turns the coin at place $k$. Find all rows that take just seven minutes. (The clock shows $2P-k^2$, where $P$ is the sum of the places with heads.)
 6. The machine now has five gold and five silver coins. Show that it opens from each row if the finger stands at the eighth place, and find a row that stays shut if it stands at the ninth.
-7. Three numbers stand on a sheet of paper: $0$, $0$, $1$. At each move you choose two different ones, and write their mean in place of both. Show that the sum of the three squares falls at each move. It never goes below $0$. Does the game end?
+7. Three numbers stand on a sheet of paper: $0$, $0$, $1$. At each move you choose two different ones, and write their mean twice, once in place of each of them. So there are always three numbers on the sheet. Show that the sum of the three squares falls at each move. It never goes below $0$. Does the game end?
 
 ::: {.answers}
 **Answers.**
@@ -86,7 +86,11 @@ On paper: for each place from 1 to 8 ask three questions. How many coins must th
 
 *The tickets.* Each order ends after four moves with the ring $0,2,0,0,1$. From $1,1,-5,3,1$ it is always eighteen moves. That the order never makes a difference is not proved on this page: a computer tried it for all $27549$ rings with numbers from $-4$ to $4$ and a positive sum. The reason for all rings is a theorem of K. Eriksson of 1996, and you find it with its source below the answers.
 
-That each run must end can be shown here. For each slip take the difference of its two neighbours, square it, and add up the five squares. In the run of the professor this number $f$ is $42,24,18,12,6$. Let $y$ be the slip that is turned, $x$ and $z$ its neighbours, $u$ the slip beside $x$ and $w$ the slip beside $z$, and let $S$ be the sum of all five. The square at $y$ stays the same, because $x$ and $z$ change by the same amount. The others change like this:
+That each run must end can be shown here. For each slip take the difference of its two neighbours, square it, and add up the five squares. In the run of the professor this number $f$ is $42,24,18,12,6$. Now take any ring. Let $y$ be the number that is turned, and let the other four be called as in Figure 5. Let $S$ be the sum of all five.
+
+![Figure 5. The ring before and after a move. Only y and its two neighbours change.](figs/05-en.svg)
+
+The square at $y$ stays the same, because its neighbours $x$ and $z$ change by the same amount. The other squares change like this. For the slip $x$, for example, the neighbours are $u$ and $y$, and $y$ becomes $-y$.
 
 | Slip | Its square before | and after | Change |
 |---|---|---|---|
@@ -95,11 +99,11 @@ That each run must end can be shown here. For each slip take the difference of i
 | $u$ | $(x-w)^2$ | $(x+y-w)^2$ | $2y(x-w)+y^2$ |
 | $w$ | $(z-u)^2$ | $(z+y-u)^2$ | $2y(z-u)+y^2$ |
 
-Together this is $2y(u+w+x+z+y)=2yS$. Here $y$ is at most $-1$ and $S$ at least $1$, so $f$ falls by at least $2$ each time. It is a whole number and never below $0$. So each run ends.
+Together this is $2y(u+w+x+z+y)=2yS$. In the first move of the professor $y=-3$ and $S=3$, so $f$ changes by $2\cdot(-3)\cdot3=-18$, from $42$ to $24$. In general $y$ is at most $-1$ and $S$ at least $1$, so $f$ falls by at least $2$ each time. It is a whole number and never below $0$. So each run ends.
 
 Now look at the cards once more. Write down the differences from each card to the next: $4,1,5,2,3$ gives $-3,4,-3,1$. If 4 and 1 change places, the differences are $3,1,-3,1$. The $-3$ has lost its minus sign, and its neighbour $4$ got $-3$ added. It is the game with the tickets, in a row and not in a ring.
 
-*The eight coins.* The good places are 4, 5 and 6.
+*The eight coins.* The machine in Figure 4 opens after three pulls: SSSGSGGG, GGGSSSGS, GGGGSSSS. But the seventh place is not good for each row. The good places are 4, 5 and 6.
 
 | Finger at | 1 | 2 | 3 | 4, 5 or 6 | 7 | 8 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -111,7 +115,7 @@ For the places 1, 2 and 3 take as many gold coins as the finger says, then all f
 
 1. Yes. Seat them anyhow. If somebody has two or three enemies at his own table, he goes to the other one. There he has at most one, because he has no more than three altogether. So the number of pairs of enemies who sit at the same table falls by at least $1$. It is a whole number, so at some time nobody has to get up any more, and then each has at most one enemy at his table.
 2. It must end. Let the larger card $a$ change places with the smaller card $b$. This pair is repaired. A card between them that is larger than both or smaller than both makes one wrong pair before and one after. A card between them whose number lies between $b$ and $a$ makes two wrong pairs before and none after. So the number of wrong pairs falls by at least $1$. Hence there are at most ten moves, and ten is possible with neighbours only. The smallest number is two: change 5 and 1, then 4 and 2. One move is not enough, because four cards lie in the wrong place and a move touches only two.
-3. $13$, in each order. Give a bean on the right the weight $1$, one in the middle $1+3\cdot1=4$, and one on the left $1+3\cdot4=13$. Each of the three moves makes the total weight smaller by just $1$. In the bag of 3.4 this was impossible, because there the number of new balls had no bound.
+3. $13$, in each order. Give a bean on the right the weight $1$, one in the middle $1+3\cdot1=4$, and one on the left $1+3\cdot4=13$. Each of the three moves makes the total weight smaller by just $1$. In "The Bag That Gets Fuller" this was impossible, because there the number of new balls had no bound.
 4. (a) must end: compare (left, right) as in a dictionary, or give a bean on the left the weight $4$ and one on the right the weight $1$. (b) never ends as long as there is a bean: a bean is never lost, so there is always a move. (c) must end, because the total number of beans falls by $1$ each time.
 5. There are three rows: TTTHT, HHTTH and HTHHT. From $2P-k^2=7$ it follows that $k$ is odd. For $k=1$ one needs $P=4$. For $k=3$ one needs $P=8$, which is $1+2+5$ or $1+3+4$. For $k=5$ the sum is $15$, and the clock shows $5$.
 6. At the eighth place the first block cannot lie under the finger, because it would need eight coins. A last block under the finger has at least three coins. If the number of blocks rested for ever above two, there would be at least four blocks, each with three coins or more. Two of them are gold, and so there would be six gold coins. There are only five. At the ninth place the last block needs only two coins, and GGGSSSGGSS stays shut for ever.
@@ -133,24 +137,24 @@ When all things were back in the box, Alice laid her notes of the six tales side
 | The coins of the egg | $2P-k^2$ | down by just 1 | It is 0 only at the end | Not each game has such a clock |
 | The coins of the machine | The number of blocks | down, or not at all | Find where it can rest | It may rest for ever |
 
-Three questions belong to each row. Does it go one way at **each** kind of move? Why can it not do so for ever? And what does it say about the end?
+Three questions belong to each row. Does it go one way only at **each** kind of move, and can it stand still? Why can the game not go on for ever? And what does it say about the end?
 
 ::: {.verse}
 **What Things Themselves Don't Know**
 
-| A thing may hop, a thing may swap,
+| A thing may hop, a thing may drop,
 |     A thing may come and go.
 | You want to know if it will stop,
 |     And things themselves don't know.
 |
 | So find a number that must fall
-|     With every move they make,
+|     At every move one makes,
 | And ask: is there a floor at all?
-|     How small a step may it take?
+|     What is the least step it takes?
 |
 | And if it rests upon a stair
 |     With many stairs to go,
-| Then ask who could be lying there.
+| Then ask if it can stay up there.
 |     A count may tell you: no.
 :::
 
@@ -160,6 +164,6 @@ Corbren carried the box back to its shelf. The two bowls with the seven marbles 
 
 Alice looked at them for a while. One can lay seven marbles into two bowls in only $2^7=128$ ways, and in each way some number of pushing pairs lies inside a bowl. Among $128$ numbers there is a smallest one. Suppose that Corbren had begun with that way. Which marble could have wanted to hop?
 
-![Figure 5. On the left the way of the hall, hop by hop, down to 2. On the right each dot is one of the 128 ways. The four orange ones have the smallest number, 2.](figs/05-en.svg)
+![Figure 6. On the left the way of the hall, hop by hop, down to 2. On the right each dot is one of the 128 ways. The four orange ones have the smallest number, 2.](figs/06-en.svg)
 
-The professor had already put his coat on. He took it off again. We waited until nothing could get smaller. Could one have taken the smallest at once?
+The professor had already put his coat on. He took it off again. They had waited each time until nothing could get smaller. Could one have taken the smallest at once?

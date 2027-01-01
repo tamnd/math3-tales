@@ -4,7 +4,7 @@ Tales.start('five-slips', (box, lang) => {
   const STARTS = [[2, -3, 4, -1, 1], [1, 1, -5, 3, 1], [-2, 4, -3, 5, -1], [3, -4, 1, -2, 4]];
   let at = 0, ring = [...STARTS[0]], moves = 0, before = [], seen = false, hidden = true;
   const minus = v => String(v).replace('-', '−');
-  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Năm mảnh giấy xếp thành vòng tròn, mỗi mảnh một số nguyên.' : 'Five slips of paper in a ring, each with a whole number.' });
+  const svg = el('svg', { viewBox: '0 0 640 330', role: 'img', 'aria-label': vi ? 'Năm tấm vé xếp thành vòng tròn, mỗi tấm một số nguyên.' : 'Five slips of paper in a ring, each with a whole number.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   // the sum of the squares of the differences of the two neighbours of each slip
   const unrest = () => ring.reduce((s, _, i) => s + (ring[(i + 1) % 5] - ring[(i + 4) % 5]) ** 2, 0);
@@ -39,7 +39,7 @@ Tales.start('five-slips', (box, lang) => {
     if (!bad) {
       if (!seen) { before.push(moves); seen = true; }
       s += vi ? `Hết ván. Các ván với vòng này mất: ${before.join('; ')} nước. Hãy chơi lại theo thứ tự khác.` : `The game is over. Your games with this ring took ${before.join(', ')} moves. Play it again in another order.`;
-    } else s += vi ? 'Hãy chọn một mảnh có dấu trừ.' : 'Choose a slip with a minus sign.';
+    } else s += vi ? 'Hãy chọn một tấm vé có dấu trừ.' : 'Choose a slip with a minus sign.';
     say.textContent = s;
   }
   const show = () => { draw(); tell(); };

@@ -6,7 +6,7 @@ Each tale has a run of moves in a table with the one-way number in the last colu
 
 | Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| 3.1 | A monovariant is one number for the whole that moves in one direction only | To see that it gets better one must look at the lines, one after the other | Nine flaps, six bells, six levers: who repairs a row spoils a column |
+| 3.1 | A monovariant is one number for the whole that moves in one direction only and may also stand still; it proves a stop only if it cannot stand still for ever | To see that it gets better one must look at the lines, one after the other | Nine flaps, six bells, six levers: who repairs a row can spoil a column |
 | 3.1 | A change is checked on the move itself: a line with the sum −s becomes a line with the sum s, and the total grows by 2s | The total grows in the examples, so it always grows | The table of the five pulls |
 | 3.1 | It must stop because there is a ceiling and the steps are at least 2, or because there are only 512 boards and none comes back | A number that grows must stop | The stair below the ceiling 32 |
 | 3.1 | The process proves that a good board exists. It does not find the largest total | The end is the best place | Two silent boards with the totals 30 and 10 |
@@ -20,7 +20,7 @@ Each tale has a run of moves in a table with the one-way number in the last colu
 | 3.3 | The weight is chosen to fit the best move: x + x² = 1 | The weights fall from the sky | The trials 1/2, 0.6, 0.62 |
 | 3.3 | There are three kinds of jumps, and each is checked: nearer, farther, across | To check the useful jump is enough | The table of the jumps |
 | 3.3 | Endlessly many weights can have a finite sum: 1 is cut into x², x³, x⁴ and so on | Endlessly many pegs weigh endlessly much | A wooden lath that is cut again and again |
-| 3.3 | The whole army weighs exactly 1, so each finite part weighs less, and the goal weighs 1 | If the whole weighs 1, it can just be done | One empty hole is missing in the sum |
+| 3.3 | All the pegs below the line together weigh exactly 1, so each finite part weighs less, and the goal weighs 1 | If the whole weighs 1, it can just be done | One empty hole is missing in the sum |
 | 3.3 | For row 4 the weight forbids nothing, and then one must show the moves | If nothing forbids it, it can be done | The twenty pegs and their nineteen jumps |
 | 3.4 | Order as in a dictionary: the first place decides, and a later place counts only if all before it are equal | One must add up all places | The bag with the counts of 3, 2 and 1 |
 | 3.4 | No fixed weights for the balls work, because the number of new balls has no bound | One can make the 3 heavy enough | Oliver gives the 3 the weight 100 |
@@ -34,7 +34,7 @@ Each tale has a run of moves in a table with the one-way number in the last colu
 | 3.5 | Not each process has such a number: the bag of 3.4 has none at the start | Each process that stops has a clock | The ball with the 2 |
 | 3.6 | A number can fall and rest. Then one asks where it can rest, and for how long | A number that does not rise brings us to the end | The number of blocks with the pointer at the fourth, fifth and sixth coin |
 | 3.6 | The three places of the moved block: first, in the middle, last | One case is enough | The table of the kinds of moves |
-| 3.6 | With the fifth coin the number rests at most three times, because four blocks of two coins need eight coins | It rested once, so it will rest for ever | The row GSGGSS |
+| 3.6 | With the fifth coin the number rests at most for two pulls at a time, because four blocks of two coins need eight coins | It rested once, so it will rest for ever | The row GSGGSS |
 | 3.6 | With the sixth coin it can rest for ever | The same rule with another number behaves alike | The ring of four rows |
 | 3.7 | The workshop: three experiments, puzzles, one table and one poem for the chapter | A falling number alone is enough | Coins, cups and paper |
 
