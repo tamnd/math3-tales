@@ -13,7 +13,7 @@ TEXT = {
               ('Over which field?', 'only reals may cross'), ('A plane', 'turn and stretch'), ('The mirror', 'and other fields')],
         titles=['A plane with numbered axes. Three arrows, and each of them turned by a right angle',
                 'A table with the rows 1, 0 and 0, −1. The arrow of the machine and the arrow of times i end at the same table 0, 1 and 1, 0',
-                'Five pairs of dials for the beats 0 to 4. Each hand turns by a quarter at each beat',
+                'Five pairs of dials for the beats 0 to 4. Each pointer turns by a quarter at each beat',
                 'Two planes with numbered axes. Left x, y, Tx and Ty as they are, right the same four measured with the rods x and y',
                 'The plane of the complex numbers with 1 + 2i above the mirror line and 1 − 2i below it',
                 'The road of the tale in six boxes']),
@@ -50,8 +50,14 @@ def sweep(s, p, a, b, r, colour=GREY):
 
 def quarter(t, num):
     s = Sheet(700, 372)
-    p = s.plane(350, 204, 46, (-4, 4), (-3, 3), num=num)
-    for v, colour, r in (((3, 1), BLUE, 74), ((-2, 2), GREEN, 60), ((-1, -2), ORANGE, 46)):
+    p = s.plane(350, 204, 46, (-4, 4), (-3, 3), numbers=False)
+    for n in (-4, -3, -2, -1, 1, 2, 3, 4):
+        s.text(350 + 46 * n, 224, show(n), GREY, size=14)
+    for n in (-3, -2, 2, 3):
+        s.text(340, 209 - 46 * n, show(n), GREY, 'end', size=14)
+    for n, y in ((1, 163), (0, 227), (-1, 256)):    # on the right, because arrows cover the left side here
+        s.text(358, y, show(n), GREY, 'start', size=14)
+    for v, colour, r in (((3, 1), BLUE, 74), ((-2, 2), GREEN, 60), ((-1, -2), ORANGE, 36)):
         w = put(TURN, v)
         s.arrow(*p(0, 0), *p(*v), colour, 3.2)
         s.arrow(*p(0, 0), *p(*w), colour, 2.6, '6 5')
@@ -80,6 +86,9 @@ def two_rows(t, num):
     s.text(352, 64, t['machine'], size=16, bold=True)
     s.text(352, 198, t['times'], size=16, bold=True)
     s.text(550, 130, '=', size=22, bold=True)
+    for j, (top, low) in enumerate(((f'T {pair(table[0], num)}', f'−{pair(table[1], num)}'), (f'T {pair(table[1], num)}', pair(table[0], num)))):
+        s.text(612, 45 + 44 * j, top, (BLUE, ORANGE)[j], 'start', 15, True)
+        s.text(612, 171 + 44 * j, low, (ORANGE, BLUE)[j], 'start', 15, True)
     return s
 
 
@@ -134,6 +143,9 @@ def mirror(t, num):
         q = p(*z)
         s.text(q[0] + 14, q[1] + 6, name, colour, 'start', 17, True)
     s.line(*p(1, 1.75), *p(1, -1.75), GREY, 1.8, '5 5')
+    q = p(1, 0)
+    s.rect(q[0] - 8, q[1] + 7, 16, 17, '#fff', None)
+    s.text(q[0], q[1] + 20, 1, GREY, size=14)
     return s
 
 

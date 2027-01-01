@@ -1,5 +1,5 @@
 ---
-title: Vẫn máy ấy, mặt số biết quay
+title: Vẫn máy ấy, kim biết quay
 form: 2
 quote: "Tôi trả lại cái gương, vì trước mọi thứ lúc nào cũng có một người đứng chắn. Họ gửi gương lại cho tôi, kèm một chiếc lược."
 by: "Trích thư gửi một cửa hàng"
@@ -9,9 +9,9 @@ Máy nào bị trả về phòng ghép nối cũng được dán một tấm nh�
 
 Bệnh thì có thật. Tấm biển là $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, và cỗ máy quay mọi mũi tên đi $90$ độ. Trừ $\mathbf 0$ ra, quay như thế thì chẳng mũi tên nào còn nằm trên đường thẳng của mình. Trị riêng phải là nghiệm của $t^2+1$, mà không có số thực nào bình phương lên bằng $-1$.
 
-![Hình 1. Ba mũi tên và nơi mà phép quay một phần tư vòng đưa chúng tới. Không mũi tên nào ở lại đường thẳng của mình.](figs/01-vi.svg)
+![Hình 1. Ba mũi tên và nơi mà phép quay một phần tư vòng đưa chúng tới. Mũi tên nét đứt cùng màu là kết quả. Không mũi tên nào ở lại đường thẳng của mình.](figs/01-vi.svg)
 
-Khách hàng đã cấm sửa tấm biển. Ông giữ quầy đọc câu ấy hai lần, gật đầu, rồi đặt cỗ máy lên khay phải mà không mở nắp. Theo ông, máy chẳng hỏng gì cả. Chính các cú đẩy mới là quá nghèo nàn.
+Khách hàng đã cấm sửa tấm biển. Ông giữ quầy đọc câu ấy hai lần, gật đầu, rồi đặt cỗ máy lên khay phải mà không mở nắp. Theo ông, máy chẳng hỏng gì cả. Có nghèo nàn là ở các cú đẩy.
 
 ## Một cú đẩy, hai hàng
 
@@ -19,7 +19,7 @@ Trên giấy thì có một lối đi nhanh. Ta viết một bộ số có cả 
 
 Nhưng với một cỗ máy thật thì cú đẩy là một cú gõ. "Xưa nay chưa ai gõ $i$ lần cả," giáo sư Abel nói. Nếu cú đẩy là một đa thức hệ số thực, hay bất cứ thứ gì chỉ nhân được với số thực, thì chẳng rõ $i$ lần thứ ấy nghĩa là gì. Ta cần một cách dùng được cho mọi không gian thực $V$, và không ai phải chọn thanh đo cho không gian ấy.
 
-Ông giữ quầy có sẵn đúng món cần dùng: một cặp. Các số phức cộng được với nhau và nhân được với số thực, nên chúng cũng làm thành một không gian trên trường số thực. Không gian này có số chiều $2$, hai món lẻ là $1$ và $i$. Ông đặt các số phức lên khay trái, đặt không gian các cú đẩy lên khay phải. Tấm phiếu trông ra sao? Bảng có một hàng cho $1$, một hàng cho $i$, và trong mỗi hàng là một cú đẩy thực bình thường:
+Ông giữ quầy có sẵn đúng món cần dùng: một cặp. Các số phức cộng được với nhau và nhân được với số thực, nên chúng cũng làm thành một không gian trên trường số thực. Không gian này có số chiều $2$, hai món lẻ là $1$ và $i$. Ông đặt các số phức lên khay trái, đặt không gian các cú đẩy lên khay phải. Tấm phiếu trông ra sao? Một cặp $(a+bi)\otimes\mathbf v$ tách được thành $1\otimes a\mathbf v$ và $i\otimes b\mathbf v$, vì $a$ và $b$ là số thực nên được bước qua quầy. Nếu phiếu là tổng của nhiều cặp thì ta tách từng cặp một. Vậy tấm phiếu nào cũng có một hàng cho $1$, một hàng cho $i$, và trong mỗi hàng là một cú đẩy thực bình thường:
 
 $$1\otimes\mathbf x+i\otimes\mathbf y\qquad\text{viết gọn là}\qquad\mathbf x+i\,\mathbf y$$
 
@@ -35,11 +35,11 @@ Giờ thì mỗi bên lo một nửa, như ở truyện 11.4. Cỗ máy làm vi�
 
 Hai dòng cuối giống hệt nhau. Cỗ máy không biết gì về số phức, vậy mà đã làm với cú đẩy này đúng việc mà phép nhân với $i$ vẫn làm.
 
-![Hình 2. Cỗ máy làm việc với từng hàng. Phép nhân với i thì đổi chỗ hai hàng. Với cú đẩy này, hai cách cho cùng một bảng.](figs/02-vi.svg)
+![Hình 2. Cỗ máy làm việc với từng hàng. Phép nhân với i thì đổi chỗ hai hàng và đổi dấu một hàng. Với cú đẩy này, hai cách cho cùng một bảng.](figs/02-vi.svg)
 
 Tấm biển vẫn là tấm biển cũ. Không gian mới có hai thanh $1\otimes\mathbf e_1$ và $1\otimes\mathbf e_2$, và cỗ máy đưa $1\otimes\mathbf e_1$ tới $1\otimes T\mathbf e_1$, với đúng những con số như trước. Số chiều cũng không đổi. Trước kia một cú đẩy thực cần hai số thực, bây giờ một cú đẩy phức cần hai số phức. Chỉ người vẫn đếm bằng số thực mới thấy $2\cdot2=4$.
 
-Còn các mặt số thì sao? Mặt số kiểu cũ chỉ số thực, nên cây kim chỉ dài ra hay ngắn lại trên một đường thẳng. Số phức thì có độ dài và có hướng, nên kim có thể chĩa về bất cứ phía nào. Hãy đặt $(1;\ -i)$ lên hai mặt số như thế. Mỗi nhịp, cả hai số đều được nhân với $i$, mà nhân với $i$ là quay kim một phần tư vòng.
+Còn các mặt số thì sao? Mặt số kiểu cũ cho ta một số thực, nên kim trên mặt số chỉ có thể dài ra hay ngắn lại trên một đường thẳng. Số phức thì có độ dài và có hướng, nên kim có thể chĩa về bất cứ phía nào. Hãy đặt $(1;\ -i)$ lên hai mặt số như thế. Mỗi nhịp, cả hai số đều được nhân với $i$, mà nhân với $i$ là quay kim một phần tư vòng.
 
 ![Hình 3. Hai mặt số với cú đẩy (1; -i). Mỗi nhịp, cả hai kim đều quay một phần tư vòng và giữ nguyên độ dài.](figs/03-vi.svg)
 
@@ -57,16 +57,16 @@ Vì thế, chỗ nào có thể gây nhầm lẫn thì người ta viết tên t
 **Máy gửi trả**
 
 | Máy về kèm một lá thư:
-| "Quay hoài chẳng giữ, hình như hỏng rồi."
+| "Đường nào cũng lệch, hình như hỏng rồi."
 | Ông xem tấm biển một hồi,
-| Số nào cũng giữ, thêm đôi hàng vào.
-| Bấy giờ máy chạy ra sao?
-| Này đây đường thẳng, nhịp nào cũng nguyên.
+| Số nào để đó, chỉ bồi một hàng.
+| Từ nay máy chạy đàng hoàng,
+| Hai đường giữ thẳng, nhịp nhàng chẳng sai.
 :::
 
-## Cỗ máy thực được gì?
+## Cỗ máy thực được lợi gì?
 
-Có người sẽ bảo đây chỉ là trò chơi với chữ cái, còn cỗ máy thực thì chẳng được gì. Ta hãy lấy một cỗ máy quay không đẹp bằng, rồi xem thử.
+Chuyện này có cho ta biết thêm gì về cỗ máy thực không? Ta hãy lấy một cỗ máy quay không đều bằng, rồi xem thử.
 
 $$T=\begin{pmatrix}3&-4\\2&-1\end{pmatrix}$$
 
@@ -78,13 +78,13 @@ Bảng chỉ có một hàng cho $1$ và một hàng cho $i$, nên từng hàng 
 
 $$T\mathbf x=\mathbf x-2\mathbf y=(2;\ 3)\qquad T\mathbf y=2\mathbf x+\mathbf y=(4;\ 1)$$
 
-Cả hai đẳng thức đều nói về những cú đẩy thực. Chúng cho biết $T$ đưa mặt phẳng của $\mathbf x$ và $\mathbf y$ vào chính mặt phẳng ấy, và đưa như thế nào. Nếu đo bằng hai thanh $\mathbf x$, $\mathbf y$ và vẽ hai thanh này vuông góc, dài bằng nhau, thì cỗ máy kéo dài mọi thứ lên $\sqrt5$ lần và quay đi khoảng $63{,}4$ độ. Đó chính là độ dài và góc của $1+2i$.
+Cả hai đẳng thức đều nói về những cú đẩy thực. Chúng cho biết $T$ đưa mặt phẳng của $\mathbf x$ và $\mathbf y$ vào chính mặt phẳng ấy, và đưa như thế nào. Nếu đo bằng hai thanh $\mathbf x$, $\mathbf y$ và vẽ hai thanh này vuông góc, dài bằng nhau, thì cỗ máy kéo dài mọi thứ lên $\sqrt5$ lần và quay đi khoảng $63{,}4$ độ. Đó chính là độ dài và góc của $1+2i$. Chỉ có chiều là ngược lại. Góc của số $1+2i$ ngược chiều kim đồng hồ, còn phép quay thì theo chiều kim đồng hồ. Nguyên do là dấu trừ trong $T\mathbf x=\mathbf x-2\mathbf y$: thanh $\mathbf x$ quay ra xa $\mathbf y$. Nếu lấy $-\mathbf y$ làm thanh thứ hai thì phép quay cũng ngược chiều kim đồng hồ.
 
 ![Hình 4. Bên trái là các cú đẩy thực như chúng vốn có. Bên phải vẫn là các cú đẩy ấy, đo bằng hai thanh x và y: quay 63,4 độ theo chiều kim đồng hồ và kéo dài căn bậc hai của 5 lần.](figs/04-vi.svg)
 
-Ở đây mặt phẳng ấy là tất cả. Trong một cỗ máy lớn thì đó chỉ là một phần nhỏ, và cỗ máy giữ riêng phần ấy. Ở Số Tám, mặt số $5$ và $6$ chứa phép quay một phần tư vòng của chúng ta. Hai mặt số ấy là mặt phẳng ứng với trị riêng $i$ của Số Tám.
+Ở đây mặt phẳng ấy là tất cả. Trong một cỗ máy lớn thì đó chỉ là một phần nhỏ, và cỗ máy đưa phần ấy vào chính nó. Ở Số Tám, mặt số $5$ và $6$ chứa phép quay một phần tư vòng của chúng ta. Hai mặt số ấy là mặt phẳng ứng với trị riêng $i$ của Số Tám.
 
-Với mọi cỗ máy thực và mọi trị riêng $a+bi$ mà $b\ne0$, chuyện đều diễn ra như thế. Vì sao $\mathbf x$ và $\mathbf y$ bao giờ cũng sinh ra một mặt phẳng? Nếu cả hai nằm trên một đường thẳng thì cú đẩy phức là một số phức nhân với một cú đẩy thực $\mathbf w$. Khi ấy $\mathbf w$ cũng là vector riêng, với cùng trị riêng đó. Nhưng cỗ máy thực đưa $\mathbf w$ tới một cú đẩy thực, mà nhân $\mathbf w\ne\mathbf 0$ với một số không thực thì không thể ra cú đẩy thực. Tóm lại, trị riêng thực cho một đường thẳng được giữ nguyên, còn trị riêng không thực cho một mặt phẳng, và trong đó cỗ máy vừa quay vừa kéo dài hay co ngắn.
+Với mọi cỗ máy thực và mọi trị riêng $a+bi$ mà $b\ne0$, chuyện đều diễn ra như thế. Vì sao $\mathbf x$ và $\mathbf y$ bao giờ cũng sinh ra một mặt phẳng? Nếu cả hai nằm trên một đường thẳng thì cú đẩy phức là $z\,\mathbf w$, tức một số phức $z\ne0$ nhân với một cú đẩy thực $\mathbf w$. Cỗ máy nhân $z\,\mathbf w$ với $a+bi$. Chia cả hai vế cho $z$, ta thấy cỗ máy cũng nhân $\mathbf w$ với $a+bi$. Nhưng cỗ máy thực đưa $\mathbf w$ tới một cú đẩy thực, mà nhân $\mathbf w\ne\mathbf 0$ với một số không thực thì không thể ra cú đẩy thực. Tóm lại, trị riêng thực cho một đường thẳng được giữ nguyên, còn trị riêng không thực cho một mặt phẳng, và trong đó cỗ máy vừa quay vừa kéo dài hay co ngắn.
 
 ## Tấm gương và những trường khác
 
@@ -92,15 +92,15 @@ Vì sao còn có trị riêng thứ hai là $1-2i$? Ta hãy đổi $i$ thành $-
 
 ![Hình 5. Tấm gương đổi i thành -i. Trị riêng không thực luôn đi cùng ảnh trong gương của mình.](figs/05-vi.svg)
 
-Ghép các cú đẩy với những con số rộng rãi hơn thì làm trên trường khác cũng được. Khay trái nhận mọi trường chứa các con số của cú đẩy. Ta chọn trường nào có cái nghiệm đang thiếu.
+Trên trường khác cũng ghép được như thế. Khay trái nhận mọi trường chứa sẵn các con số của cú đẩy. Ta chọn trường nào có cái nghiệm đang thiếu.
 
 | Các số của cú đẩy | Tấm biển | Đang thiếu | Trên khay trái | Vector riêng mới |
 |---|:---:|---|---|:---:|
 | Số thực | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | nghiệm của $t^2+1$ | các số phức | $(1;\ -i)$ |
-| Phân số | $\begin{pmatrix}0&2\\1&0\end{pmatrix}$ | nghiệm của $t^2-2$ | mọi số $p+q\sqrt2$ | $(\sqrt2;\ 1)$ |
-| Đồng hồ hai giờ | $\begin{pmatrix}0&1\\1&1\end{pmatrix}$ | nghiệm $w$ của $t^2+t+1$ | $0$, $1$, $w$, $w+1$ | $(1;\ w)$ |
+| Số hữu tỉ | $\begin{pmatrix}0&2\\1&0\end{pmatrix}$ | nghiệm của $t^2-2$ | mọi số $p+q\sqrt2$ | $(\sqrt2;\ 1)$ |
+| $0$ và $1$, với $1+1=0$ | $\begin{pmatrix}0&1\\1&1\end{pmatrix}$ | nghiệm $w$ của $t^2+t+1$ | $0$, $1$, $w$, $w+1$ | $(1;\ w)$ |
 
-Dòng thứ hai thử được ngay: $(\sqrt2;\ 1)$ đi tới $(2;\ \sqrt2)$, tức là gấp $\sqrt2$ lần. Ở cả ba dòng, tấm biển để nguyên, và số chiều vẫn là $2$.
+Ta thử lại cột cuối. Ở dòng thứ hai, $(\sqrt2;\ 1)$ đi tới $(2;\ \sqrt2)$, tức là gấp $\sqrt2$ lần. Ở dòng thứ ba chỉ có hai số $0$ và $1$, và $-1$ cũng chính là $1$. Cả $0$ lẫn $1$ đều không phải là nghiệm, nên ta thêm một số mới $w$ với quy tắc $w^2=w+1$. Tấm biển đưa $(1;\ w)$ tới $(w;\ 1+w)$. Đó là $(w;\ w^2)$, tức là $w$ lần $(1;\ w)$. Ở cả ba dòng, tấm biển để nguyên, và số chiều vẫn là $2$.
 
 ## Con đường đã đi
 
@@ -122,7 +122,7 @@ Dòng thứ hai thử được ngay: $(\sqrt2;\ 1)$ đi tới $(2;\ \sqrt2)$, t�
 >
 > **Mở rộng trường hệ số:** với hai trường $F\subset K$, không gian $K\otimes_FV$ là một không gian vector trên $K$ và $\dim_K(K\otimes_FV)=\dim_FV$.
 
-Cách đọc các ký hiệu: chữ nhỏ dưới dấu $\otimes$ là tên của trường mà các số trong đó được bước qua quầy. $\operatorname{id}$ là cỗ máy không thay đổi gì. $\dim_{\mathbb C}$ đếm bằng số phức, $\dim_{\mathbb R}$ đếm bằng số thực. Nếu $V$ có số chiều hữu hạn và khác $\{\mathbf 0\}$ thì $T_{\mathbb C}$ luôn có trị riêng, vì mỗi đa thức khác hằng số đều có nghiệm phức. Định lý này ta tạm tin, như đã làm ở A1.
+Cách đọc các ký hiệu: chữ nhỏ dưới dấu $\otimes$ là tên của trường mà các số trong đó được bước qua quầy. $\operatorname{id}$ là cỗ máy không thay đổi gì. $\dim_{\mathbb C}$ đếm bằng số phức, $\dim_{\mathbb R}$ đếm bằng số thực. Nếu $V$ có số chiều hữu hạn và khác $\{\mathbf 0\}$ thì $T_{\mathbb C}$ luôn có trị riêng, vì mỗi đa thức khác hằng số đều có nghiệm phức. Ở đây ta thừa nhận định lý này, không chứng minh, như đã làm ở quyển A1.
 
 ## Sổ tay của Alice
 
@@ -131,7 +131,7 @@ Cách đọc các ký hiệu: chữ nhỏ dưới dấu $\otimes$ là tên của
 | $\mathbf x+i\,\mathbf y$ | Một cú đẩy có hai hàng | Không ai phải gõ $i$ lần |
 | $T_{\mathbb C}$ | Cỗ máy làm việc với từng hàng | Vẫn tấm biển ấy, số chiều ấy |
 | Vector riêng phức | Hai mặt số có kim biết quay | Một đường thẳng cho phép quay |
-| Mặt phẳng của $\mathbf x$ và $\mathbf y$ | Phép quay vẽ trên giấy kẻ xiên | Biết cỗ máy thực làm gì ở đó |
+| Mặt phẳng của $\mathbf x$ và $\mathbf y$ | Phép quay, đo bằng hai thanh $\mathbf x$ và $\mathbf y$ | Biết cỗ máy thực làm gì ở đó |
 | Đôi liên hợp | Tấm gương | Có một trị riêng là có hai |
 | $\otimes_{\mathbb R}$ | Ai được bước qua mặt quầy | $i\otimes1\ne1\otimes i$ |
 

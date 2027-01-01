@@ -11,7 +11,7 @@ KEPT = ((1, 0), (0, -1))                # its complex push (1, -i)
 PLATE = ((3, -4), (2, -1))
 VALUE = (1, 2)                          # 1 + 2i
 VECTOR = ((2, 0), (1, -1))              # (2, 1 - i)
-ROOT = ((0, 2), (1, 0))                 # over the fractions
+ROOT = ((0, 2), (1, 0))                 # over the rational numbers
 CLOCK = ((0, 1), (1, 1))                # over the clock with two hours
 
 

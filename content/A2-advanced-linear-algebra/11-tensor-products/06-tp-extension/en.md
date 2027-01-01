@@ -9,9 +9,9 @@ A machine that is sent back to the coupling room gets a label with two lines, on
 
 The fault was real. The plate is the quarter turn $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$, and it turns every arrow by $90$ degrees. No arrow except $\mathbf 0$ can stay on its line in this way. An eigenvalue would have to be a root of $t^2+1$, and there is no real number whose square is $-1$.
 
-![Figure 1. Three arrows and where the quarter turn sends them. None of them stays on its line.](figs/01-en.svg)
+![Figure 1. Three arrows and where the quarter turn sends them. The dashed arrow of the same colour is the answer. None of the three stays on its line.](figs/01-en.svg)
 
-The customer had forbidden to change the plate. The clerk read this twice, nodded, and put the machine on the right tray without opening it. The machine was in order, he thought. It was the pushes that were too poor.
+The customer had forbidden to change the plate. The clerk read this twice, nodded, and put the machine on the right tray without opening it. In his opinion the machine was in order, and the pushes were too poor.
 
 ## Two rows for one push
 
@@ -19,7 +19,7 @@ On paper there is a quick way out. We write a list with complex numbers in it, s
 
 But a push on a real machine is a knock. "Nobody has ever knocked $i$ times," said Professor Abel. If the pushes are polynomials with real coefficients, or anything else of which one can only take real multiples, it is not clear what $i$ times such a thing should be. One wants something that works for every real space $V$, and nobody should have to choose rods for it.
 
-The clerk had just the thing: a pair. The complex numbers can be added and multiplied by real numbers, so they too form a space over the real numbers. It has size $2$, and its single things are $1$ and $i$. He put them on the left tray and the space of pushes on the right one. What does a ticket look like? Its table has a row for $1$ and a row for $i$, and in each row stands an ordinary real push:
+The clerk had just the thing: a pair. The complex numbers can be added and multiplied by real numbers, so they too form a space over the real numbers. It has size $2$, and its single things are $1$ and $i$. He put them on the left tray and the space of pushes on the right one. What does a ticket look like? One pair $(a+bi)\otimes\mathbf v$ can be split into $1\otimes a\mathbf v$ and $i\otimes b\mathbf v$, because $a$ and $b$ are real and may cross. A sum of pairs is split in the same way, pair by pair. So each ticket has a row for $1$ and a row for $i$, and in each row stands an ordinary real push:
 
 $$1\otimes\mathbf x+i\otimes\mathbf y\qquad\text{in short}\qquad\mathbf x+i\,\mathbf y$$
 
@@ -35,13 +35,13 @@ Now everything is done half by half, as in tale 11.4. The machine works on the r
 
 The last two lines are equal. The machine, which knows nothing of complex numbers, does to this push exactly what multiplication by $i$ does.
 
-![Figure 2. The machine works on each row. Multiplication by i changes the rows round. For this push both give the same table.](figs/02-en.svg)
+![Figure 2. The machine works on each row. Multiplication by i exchanges the two rows and changes the sign of one. For this push both give the same table.](figs/02-en.svg)
 
 The plate is still the old one. The new space has the rods $1\otimes\mathbf e_1$ and $1\otimes\mathbf e_2$, and the machine sends $1\otimes\mathbf e_1$ to $1\otimes T\mathbf e_1$, with the same numbers as before. The size has not changed either. One needs two complex numbers for a complex push, where one needed two real numbers for a real one. Only somebody who still counts in real numbers finds $2\cdot2=4$.
 
-And the dials? A dial of the old kind shows a real number, so its hand can only grow or shrink along one line. A complex number has a length and a direction, and its hand can point anywhere. Put $(1,-i)$ on two such dials. At each beat both numbers are multiplied by $i$, and multiplication by $i$ is a quarter turn of the hand.
+And the dials? A dial of the old kind shows a real number, so its pointer can only grow or shrink along one line. A complex number has a length and a direction, and its pointer can point anywhere. Put $(1,-i)$ on two such dials. At each beat both numbers are multiplied by $i$, and multiplication by $i$ is a quarter turn of the pointer.
 
-![Figure 3. The two dials for the push (1, -i). At each beat both hands turn by a quarter and keep their lengths.](figs/03-en.svg)
+![Figure 3. The two dials for the push (1, -i). At each beat both pointers turn by a quarter and keep their lengths.](figs/03-en.svg)
 
 Under *Repair* the clerk wrote: *Pushes paired with complex numbers. Plate untouched.*
 
@@ -58,18 +58,18 @@ That is why one writes the field below the sign when there could be a doubt: $\m
 
 | "It turns each line," the letter read,
 |     "And does not keep a single one."
-| "It keeps one now," the label said,
+| "It now keeps two," the label said,
 |     "And nothing on the plate was done."
 |
 | What did he do? The push was thin.
-|     He gave to it a second row.
-| The old machine, with both put in,
-|     Keeps lines it never used to know.
+|     He wrote below it one more row.
+| The plate is still as it has been,
+|     And keeps two lines it did not know.
 :::
 
 ## What the real machine has from it
 
-One may think that this is a game with letters, and that the real machine gets nothing out of it. Let us take a machine that does not turn so nicely, and look.
+Does this tell us anything about the real machine? Let us take a machine that does not turn so evenly, and look.
 
 $$T=\begin{pmatrix}3&-4\\2&-1\end{pmatrix}$$
 
@@ -81,13 +81,13 @@ A table has only one row for $1$ and one for $i$, so the rows must agree one by 
 
 $$T\mathbf x=\mathbf x-2\mathbf y=(2,3)\qquad T\mathbf y=2\mathbf x+\mathbf y=(4,1)$$
 
-These are two sentences about real pushes. They say that $T$ sends the plane of $\mathbf x$ and $\mathbf y$ into itself, and they say how. If one measures with the rods $\mathbf x$ and $\mathbf y$ and draws them at right angles and equally long, the machine stretches everything by $\sqrt5$ and turns it by about $63.4$ degrees. These are the length of $1+2i$ and its angle.
+These are two sentences about real pushes. They say that $T$ sends the plane of $\mathbf x$ and $\mathbf y$ into itself, and they say how. If one measures with the rods $\mathbf x$ and $\mathbf y$ and draws them at right angles and equally long, the machine stretches everything by $\sqrt5$ and turns it by about $63.4$ degrees. These are the length of $1+2i$ and its angle. Only the direction is reversed. The number $1+2i$ has its angle against the clock, and the turn goes with the clock. The reason is the minus sign in $T\mathbf x=\mathbf x-2\mathbf y$: the rod $\mathbf x$ is turned away from $\mathbf y$. With $-\mathbf y$ as the second rod the turn would go against the clock too.
 
 ![Figure 4. Left, the real pushes as they are. Right, the same pushes measured with the rods x and y: a turn by 63.4 degrees with the clock, and a stretch by the root of 5.](figs/04-en.svg)
 
-Here the plane was all there was. In a large machine it is only a small part, and the machine keeps this part for itself. In Number Eight the dials $5$ and $6$ hold our quarter turn. They are the plane that belongs to its eigenvalue $i$.
+Here the plane was all there was. In a large machine it is only a small part, which the machine sends into itself. In Number Eight the dials $5$ and $6$ hold our quarter turn. They are the plane that belongs to its eigenvalue $i$.
 
-This works for each real machine and each eigenvalue $a+bi$ with $b\ne0$. Why do $\mathbf x$ and $\mathbf y$ always span a plane? If both lay on one line, the whole complex push would be a complex number times one real push $\mathbf w$. Then $\mathbf w$ would have to be an eigenvector too, with the same eigenvalue. But a real machine sends $\mathbf w$ to a real push, and a real push is no multiple of $\mathbf w\ne\mathbf 0$ by a number that is not real. So a real eigenvalue belongs to a line that the machine keeps, and one that is not real to a plane in which it turns and stretches.
+This works for each real machine and each eigenvalue $a+bi$ with $b\ne0$. Why do $\mathbf x$ and $\mathbf y$ always span a plane? If both lay on one line, the whole complex push would be $z\,\mathbf w$, a complex number $z\ne0$ times one real push $\mathbf w$. The machine would multiply $z\,\mathbf w$ by $a+bi$. Divide by $z$ on both sides, and it multiplies $\mathbf w$ by $a+bi$. But a real machine sends $\mathbf w$ to a real push, and a real push is no multiple of $\mathbf w\ne\mathbf 0$ by a number that is not real. So a real eigenvalue belongs to a line that the machine keeps, and one that is not real to a plane in which it turns and stretches.
 
 ## The mirror, and other fields
 
@@ -100,10 +100,10 @@ Pairing the pushes with larger numbers works for other fields as well. The left 
 | Numbers of the pushes | Plate | Missing | On the left tray | New eigenvector |
 |---|:---:|---|---|:---:|
 | Real numbers | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | a root of $t^2+1$ | complex numbers | $(1,-i)$ |
-| Fractions | $\begin{pmatrix}0&2\\1&0\end{pmatrix}$ | a root of $t^2-2$ | all $p+q\sqrt2$ | $(\sqrt2,1)$ |
-| Clock with two hours | $\begin{pmatrix}0&1\\1&1\end{pmatrix}$ | a root $w$ of $t^2+t+1$ | $0$, $1$, $w$, $w+1$ | $(1,w)$ |
+| Rational numbers | $\begin{pmatrix}0&2\\1&0\end{pmatrix}$ | a root of $t^2-2$ | all $p+q\sqrt2$ | $(\sqrt2,1)$ |
+| $0$ and $1$, with $1+1=0$ | $\begin{pmatrix}0&1\\1&1\end{pmatrix}$ | a root $w$ of $t^2+t+1$ | $0$, $1$, $w$, $w+1$ | $(1,w)$ |
 
-One can check the second line at once: $(\sqrt2,1)$ goes to $(2,\sqrt2)$, which is $\sqrt2$ times as much. In all three lines the plate stays as it is, and the size is still $2$.
+We check the last column. In the second line $(\sqrt2,1)$ goes to $(2,\sqrt2)$, which is $\sqrt2$ times as much. In the third line there are only the numbers $0$ and $1$, and $-1$ is the same as $1$. Neither $0$ nor $1$ is a root, so a new number $w$ is added, with the rule $w^2=w+1$. The plate sends $(1,w)$ to $(w,1+w)$. This is $(w,w^2)$, or $w$ times $(1,w)$. In all three lines the plate stays as it is, and the size is still $2$.
 
 ## The road so far
 
@@ -125,7 +125,7 @@ In the evening a note came down from the office upstairs. Two plates of size $2$
 >
 > **Extension of scalars:** for fields $F\subset K$ the space $K\otimes_FV$ is a vector space over $K$ with $\dim_K(K\otimes_FV)=\dim_FV$.
 
-How to read the signs: the small letter below $\otimes$ names the field whose numbers may cross. $\operatorname{id}$ is the machine that changes nothing. $\dim_{\mathbb C}$ counts complex numbers, $\dim_{\mathbb R}$ counts real ones. If $V$ has finite dimension and is not $\{\mathbf 0\}$, then $T_{\mathbb C}$ always has an eigenvalue, because each polynomial that is not constant has a complex root. We take this theorem on trust here, as in A1.
+How to read the signs: the small letter below $\otimes$ names the field whose numbers may cross. $\operatorname{id}$ is the machine that changes nothing. $\dim_{\mathbb C}$ counts complex numbers, $\dim_{\mathbb R}$ counts real ones. If $V$ has finite dimension and is not $\{\mathbf 0\}$, then $T_{\mathbb C}$ always has an eigenvalue, because each polynomial that is not constant has a complex root. We take this theorem on trust here, as in volume A1.
 
 ## Alice's notebook
 
@@ -133,8 +133,8 @@ How to read the signs: the small letter below $\otimes$ names the field whose nu
 |---|---|---|
 | $\mathbf x+i\,\mathbf y$ | One push with two rows | Nobody knocks $i$ times |
 | $T_{\mathbb C}$ | The machine works on each row | Same plate, same size |
-| Complex eigenvector | Two dials whose hands turn | A line for the quarter turn |
-| Plane of $\mathbf x$ and $\mathbf y$ | The hand on skew paper | What the real machine does there |
+| Complex eigenvector | Two dials whose pointers turn | A line for the quarter turn |
+| Plane of $\mathbf x$ and $\mathbf y$ | A turn, measured with the rods $\mathbf x$ and $\mathbf y$ | What the real machine does there |
 | Conjugate pair | The mirror | The second eigenvalue is free |
 | $\otimes_{\mathbb R}$ | Who may cross the counter | $i\otimes1\ne1\otimes i$ |
 
