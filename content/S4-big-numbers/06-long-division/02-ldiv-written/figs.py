@@ -2,11 +2,10 @@
 import sys
 from pathlib import Path
 
+import kit
 from landing import BOATS, boat, foam
 from lighthouse import bubble, guest, mint, packs, quay, roll, room, tin
 from sheet import Sheet, both
-
-import kit
 
 sys.path.append(str(Path(__file__).parents[1]))
 from pier import open_tin, page, steps, written  # noqa: E402

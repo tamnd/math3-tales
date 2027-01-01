@@ -2,11 +2,10 @@
 import sys
 from pathlib import Path
 
-from landing import foam
-from lighthouse import guest, packs, quay, roll, room, tin
-from sheet import Sheet, both
-
 import kit
+from landing import foam
+from lighthouse import guest, packs, quay, roll, room
+from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
 from pier import bag, captain, page, ship, steps, written  # noqa: E402

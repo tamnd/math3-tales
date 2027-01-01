@@ -2,14 +2,13 @@
 import sys
 from pathlib import Path
 
+import kit
 from landing import DARK, WOOD, foam, head
 from lighthouse import guest, quay
 from sheet import Sheet, both
 
-import kit
-
 sys.path.append(str(Path(__file__).parents[1]))
-from pier import page, steps, written  # noqa: E402
+from pier import page, written  # noqa: E402
 
 N, SEATS = 150, 32
 FULL, REST = divmod(N, SEATS)

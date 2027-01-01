@@ -6,8 +6,6 @@ from landing import BOATS, boat
 from lighthouse import crate, guest, mint, quay, roll, room, tin
 from sheet import Sheet, both
 
-import kit
-
 sys.path.append(str(Path(__file__).parents[1]))
 from pier import captain, page, steps, written  # noqa: E402
 
