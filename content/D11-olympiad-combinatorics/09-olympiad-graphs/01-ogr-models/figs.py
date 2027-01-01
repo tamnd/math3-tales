@@ -161,7 +161,7 @@ def posts(t, num):
     c = [(525 + 108 * sin(radians(72 * i)), 186 - 108 * cos(radians(72 * i))) for i in range(5)]
     for i, j in combinations(range(5), 2):
         s.line(*c[i], *c[j], ROPE, 2.5)
-    for (x, y), name, (dx, dy, at) in zip(c, t['names'], ((16, -4, 'start'), (16, 6, 'start'), (14, 20, 'start'), (-14, 20, 'end'), (-16, 6, 'end'))):
+    for (x, y), name, (dx, dy, at) in zip(c, t['names'], ((16, -4, 'start'), (16, 6, 'start'), (14, 20, 'start'), (-14, 20, 'end'), (-16, 6, 'end')), strict=False):
         s.dot(x, y, ORANGE, 10)
         s.text(x + dx, y + dy, name, at=at, size=15)
     s.text(525, 28, t['crews'], size=16, bold=True)

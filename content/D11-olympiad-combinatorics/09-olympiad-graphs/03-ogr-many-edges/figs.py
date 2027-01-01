@@ -136,7 +136,7 @@ def tenth(t, num):
     net(s, rows(80, 86), NINE)
     s.text(164, 32, t['nine'], size=16, bold=True)
     at = rows(430, 86, 100)
-    for tri, colour in zip(triangles(NINE + [TENTH]), (ORANGE, BLUE, '#398d76')):
+    for tri, colour in zip(triangles(NINE + [TENTH]), (ORANGE, BLUE, '#398d76'), strict=False):
         s.poly([at[n] for n in tri], colour, None, 0, .3)
     net(s, at, NINE, '#cdb08c', 2)
     for v in (4, 5, 6):
@@ -155,7 +155,7 @@ def silent(t, num):
     s.text(174, 32, t['none'], size=16, bold=True)
     at = {n: (525 + r * sin(radians(a)), 190 - r * cos(radians(a))) for n, r, a in
           ((1, 130, 0), (2, 130, 120), (3, 130, 240), (4, 46, 0), (5, 46, 120), (6, 46, 240))}
-    for tri, o in zip(triangles(PRISM), (.14, .4)):
+    for tri, o in zip(triangles(PRISM), (.14, .4), strict=False):
         s.poly([at[n] for n in tri], ORANGE, None, 0, o)
     net(s, at, PRISM)
     s.text(525, 32, t['pair'], size=16, bold=True)

@@ -33,7 +33,7 @@ def boards(n):
     pairs = list(combinations(range(n), 2))
     for r in product((0, 1), repeat=len(pairs)):
         beat = {v: set() for v in range(n)}
-        for (a, b), x in zip(pairs, r):
+        for (a, b), x in zip(pairs, r, strict=False):
             beat[a if x else b].add(b if x else a)
         yield beat
 
@@ -44,14 +44,14 @@ if __name__ == '__main__':
     assert set(kings(BEAT)) == set(NAMES) - {'sailor'} and reach(BEAT, 'sailor') == {'gardener', 'baker', 'tailor'}
     # Oliver's way up: each one was beaten by the next
     way = ['sailor', 'magnus', 'tailor', 'baker', 'magnus']
-    assert all(a in BEAT[b] for a, b in zip(way, way[1:]))
+    assert all(a in BEAT[b] for a, b in zip(way, way[1:], strict=False))
     # three kings in turn, as in the reason of the text
     assert [n for n in NAMES if 'magnus' in BEAT[n]] == ['tailor']
     assert [n for n in NAMES if 'tailor' in BEAT[n]] == ['baker', 'gardener'] and 'baker' in BEAT['gardener']
     steps = row(BEAT, ARRIVAL)
     assert steps[2] == ('magnus', 'gardener', 'tailor') and steps[3] == ('magnus', 'sailor', 'gardener', 'tailor')
     assert steps[-1] == ('magnus', 'baker', 'sailor', 'gardener', 'tailor') and 'magnus' in BEAT['tailor']
-    assert all(b in BEAT[a] for a, b in zip(steps[-1], steps[-1][1:]))
+    assert all(b in BEAT[a] for a, b in zip(steps[-1], steps[-1][1:], strict=False))
     # all 1,024 boards
     count, all_two = Counter(), 0
     for beat in boards(5):
@@ -59,7 +59,7 @@ if __name__ == '__main__':
         assert all(v in k for v in beat if len(beat[v]) == most)
         count[len(k)] += 1
         r = row(beat, range(5))[-1]
-        assert all(b in beat[a] for a, b in zip(r, r[1:]))
+        assert all(b in beat[a] for a, b in zip(r, r[1:], strict=False))
         if all(len(beat[v]) == 2 for v in beat):
             all_two += 1
             assert len(k) == 5

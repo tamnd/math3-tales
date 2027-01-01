@@ -70,7 +70,7 @@ def slips(t, num):
         s.dot(x + 60, y + 7, ORANGE, 3.5)
         s.text(x + 60, y + 27, t['names'][a], size=15, bold=True)
         s.text(x + 60, y + 47, f"{t['beat']} {t['names'][b]}", size=14)
-    for n, x in zip(('magnus', 'baker', 'gardener', 'tailor', 'sailor'), (80, 190, 480, 575, 650)):
+    for n, x in zip(('magnus', 'baker', 'gardener', 'tailor', 'sailor'), (80, 190, 480, 575, 650), strict=False):
         s.add(kit.person(LOOKS[n], x, 322, .88, 1 if x < 350 else -1, 20))
         s.text(x - 6 if n == 'tailor' else x, 343, t['names'][n], size=14)
     s.rect(300, 282, 84, 40, '#b08a5b', INK, 1.5, 3)
@@ -143,10 +143,10 @@ def photo(t, num):
     s = Sheet(700, 300)
     people = row(BEAT, ARRIVAL)[-1]
     xs = [80 + 135 * i for i in range(5)]
-    for x, n in zip(xs, people):
+    for x, n in zip(xs, people, strict=False):
         s.add(kit.person(LOOKS[n], x, 236, .9, -1))
         s.text(x, 284, t['names'][n], size=15, bold=True)
-    for a, b in zip(xs, xs[1:]):
+    for a, b in zip(xs, xs[1:], strict=False):
         s.arrow(a + 34, 178, b - 34, 178, BLUE, 3)
     s.path('M620 128C590 20 130 10 88 66', 'none', ORANGE, 3)
     s.arrow(96, 58, 84, 76, ORANGE, 3)
