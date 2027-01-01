@@ -63,6 +63,14 @@ def hut(s, x, y):
     s.poly([(x - 9, y + 7), (x - 9, y - 3), (x, y - 12), (x + 9, y - 3), (x + 9, y + 7)], fill=INK)
 
 
+def label(s, x, y, words, colour=INK, at='middle', bold=False):
+    """Words round the height y, on a piece of the colour of the map, so that no line crosses them."""
+    wide = (9.4 if bold else 8.4) * len(words)
+    left = {'start': x, 'middle': x - wide / 2, 'end': x - wide}[at]
+    s.rect(left - 2, y - 9, wide + 4, 18, SAND)
+    s.text(x, y + 5, words, colour, at=at, size=16 if bold else 14, bold=bold)
+
+
 def map_picture(t, num):
     s = Sheet(700, 452)
     p = Plane(240, 222, 104)
@@ -70,15 +78,20 @@ def map_picture(t, num):
     lines(s, p, h, range(850, 1600, 50), BOX)
     lines(s, p, h, (1000, 1200, 1400), BOX, '#777', 1.8)
     s.rect(*p(-2, 2), 416, 416, stroke=INK)
+    for level, (x, y) in ((1400, (1, sqrt(3))), (1200, (-.5, .5)), (1000, (0, -1))):  # the heights of the stronger lines
+        label(s, *p(x, y), num(level), '#555')
+    for q in ((1, -1), (-1, 1)):
+        s.dot(*p(*q), INK, 4)
+        label(s, p(*q)[0], p(*q)[1] + 20, t['pass'])
     s.line(*p(-1, 2), *p(2, -1), ORANGE, 5)
     hut(s, *p(0, 0))
     for q, words, dx, dy, at in (((0, 0), t['hut'], -14, 20, 'end'), ((1, 1), '1600', 0, -12, 'middle'), ((-1, -1), '800', 0, -12, 'middle')):
         if q != (0, 0):
             s.dot(*p(*q), INK, 4)
-        s.text(p(*q)[0] + dx, p(*q)[1] + dy, words, at=at, bold=True)
+        label(s, p(*q)[0] + dx, p(*q)[1] + dy - 5, words, INK, at, True)
     for q, dx, dy in (((0, 1), 10, -8), ((1, 0), 12, 0)):
         s.dot(*p(*q), ORANGE, 7)
-        s.text(p(*q)[0] + dx, p(*q)[1] + dy, t[str(q)], at='start', bold=True)
+        label(s, p(*q)[0] + dx, p(*q)[1] + dy - 5, t[str(q)], INK, 'start', True)
     for v in (-2, -1, 0, 1, 2):
         s.text(p(v, 0)[0], 447, num(v), GREY, size=14)
         s.text(24, p(0, v)[1] + 5, num(v), GREY, at='end', size=14)
@@ -236,14 +249,14 @@ def road(t, num):
 
 
 TEXT = {
-    'en': {'sep': ',', 'hut': 'hut', '(0, 1)': '(0, 1)', '(1, 0)': '(1, 0)', 'path': 'the path', 'line': 'contour line', 'N': 'N', 'metres': 'metres', 'nw': 'northwest', 'se': 'southeast',
+    'en': {'sep': ',', 'hut': 'hut', 'pass': 'pass', '(0, 1)': '(0, 1)', '(1, 0)': '(1, 0)', 'path': 'the path', 'line': 'contour line', 'N': 'N', 'metres': 'metres', 'nw': 'northwest', 'se': 'southeast',
            'cross': 'crossing', 'touch': 'touching', 'higher': 'higher', 'lower': 'lower', 'scale': '300 m per km', 'round': 'the round path', 'lines': 'heights 1 and \u22121', 'ah': 'arrow of the height',
            'ap': 'arrow of the path', 'up': 'higher than the middle', 'end': 'an end', 'through': 'touches, goes through', 'back': 'touches, turns back', 'end2': 'the highest place', 'through2': 'not the highest place', 'back2': 'the highest place',
            'road': [('the plate', 'where does it belong?'), ('the bench', '1475 metres, and a slope'), ('crossing', 'one way still goes up'), ('touching', 'the step gives 0'), ('two arrows', 'both square to the path'), ('one number', '225 times (1, 1)')],
            'titles': ['A square map with contour lines, a hut in the middle and a straight orange path that runs past the summit of 1600 metres', 'The height along the path, with a bench at the highest place, 1475 metres',
                       'Two close views: on the left the path crosses a contour line, on the right it touches one', 'Five places on the path with the arrow of the height; only the middle arrow is square to the path',
                       'A round path on a pass, contour lines and two arrows at five places', 'Three paths at a contour line: one ends, one goes through and one turns back', 'Six boxes with the steps of the tale']},
-    'vi': {'sep': ';', 'hut': 'nhà gỗ', '(0, 1)': '(0; 1)', '(1, 0)': '(1; 0)', 'path': 'con đường', 'line': 'đường mức', 'N': 'B', 'metres': 'mét', 'nw': 'tây bắc', 'se': 'đông nam',
+    'vi': {'sep': ';', 'hut': 'nhà gỗ', 'pass': 'đèo', '(0, 1)': '(0; 1)', '(1, 0)': '(1; 0)', 'path': 'con đường', 'line': 'đường mức', 'N': 'B', 'metres': 'mét', 'nw': 'tây bắc', 'se': 'đông nam',
            'cross': 'cắt ngang', 'touch': 'chạm', 'higher': 'cao hơn', 'lower': 'thấp hơn', 'scale': '300 m mỗi km', 'round': 'con đường tròn', 'lines': 'độ cao 1 và \u22121', 'ah': 'mũi tên của độ cao',
            'ap': 'mũi tên của con đường', 'up': 'cao hơn giữa đèo', 'end': 'đường cụt', 'through': 'chạm rồi đi xuyên qua', 'back': 'chạm rồi quay lại', 'end2': 'chỗ cao nhất', 'through2': 'không phải chỗ cao nhất', 'back2': 'chỗ cao nhất',
            'road': [('tấm biển', 'chỗ của nó ở đâu?'), ('cái ghế', '1475 mét, trên dốc'), ('cắt ngang', 'còn một lối đi lên'), ('chạm', 'bước nhích cho 0'), ('hai mũi tên', 'cùng vuông góc với đường'), ('một con số', '225 lần (1; 1)')],

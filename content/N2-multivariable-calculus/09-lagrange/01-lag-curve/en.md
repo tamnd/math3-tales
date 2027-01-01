@@ -5,7 +5,7 @@ quote: "This bench may be moved to any place on the path. It may not be moved to
 by: "Work order, glued under the bench"
 ---
 
-The mender of paths came up the hill with a bench on her back and four screws between her teeth, so it took a while to find out what she wanted. She looks after the paths above the last station of the railway. One of them is straight, and it runs past the summit, because the man who laid it out was afraid of views.
+The mender of paths came up the hill with a bench on her back and four screws between her teeth, so it took a while to find out what she wanted. She looks after the paths above the last station of the railway. One of them is straight, and it runs past the summit without going up to it.
 
 On the bench was a brass plate, and on the plate stood HIGHEST POINT OF THIS PATH. The engraver had been quicker than the surveyors. The plate was finished, it had cost more than the bench, and now somebody had to find the place that belonged to it.
 
@@ -13,7 +13,7 @@ Alice unrolled the map. In the middle of it stands a hut, at the place $(0,0)$. 
 
 $$x+y=1$$
 
-![Figure 1. The map of the hut, with a contour line for every 50 metres. The orange path runs past the summit.](figs/01-en.svg)
+![Figure 1. The map of the hut, with a contour line for every 50 metres. The stronger lines carry their height. The orange path runs past the summit.](figs/01-en.svg)
 
 Such a rule, which says where one may stand, is called a **constraint**. The highest among the allowed places is a **constrained maximum**, and the lowest a constrained minimum. The whole mountain has its summit. But what is the highest place for somebody who may not leave the path?
 
@@ -27,13 +27,13 @@ She walks this path every day, and every day there is a place at which she stops
 
 $$h(x,y)=1200+100\,(3x-x^3+3y-y^3)$$
 
-and on the path she could write $1-x$ for $y$. The cubes cancel, and what is left is $h=1475-300\left(x-\frac12\right)^2$.
+and on the path she could write $1-x$ for $y$. The cubes cancel, and what is left is $h=1475-300\left(x-\frac12\right)^2$. (Far away at the western edge of the map, at $(-2,1)$, this formula gives $1600$ metres once more. In this tale nobody goes there, but in the fifth one it will matter.)
 
 | Place on the path | $(0,1)$ | $(\frac14,\frac34)$ | $(\frac12,\frac12)$ | $(\frac34,\frac14)$ | $(1,0)$ |
 |---|---:|---:|---:|---:|---:|
 | Height in metres | 1400 | 1456.25 | **1475** | 1456.25 | 1400 |
 
-![Figure 2. The heights along the path. The middle is the highest place, and to both sides the path only goes down.](figs/02-en.svg)
+![Figure 2. The heights along the path. The middle is the highest place, and to both sides the path only goes down. The heights are strongly stretched: in truth the path climbs only 75 metres on the 700 metres from (0, 1) to the bench.](figs/02-en.svg)
 
 A square is never below $0$. So no place on the path is higher than $1475$ metres, and the bench belongs at $(\frac12,\frac12)$. They carried it there. But the ground under it did not lie level at all. Whoever sat on the bench had the mountain rising in front of his nose, and the tea ran to one side of the cup.
 
@@ -67,7 +67,7 @@ As long as the step gains something, one should go on. Where it loses, one shoul
 
 ## The path has an arrow too
 
-The number $x+y$ is also a kind of height. It is $0$ at the hut, $1$ on the path and $2$ at the summit. So the path is a contour line too, the line of height $1$ on a slanted board. The arrow of this board is $(1,1)$ everywhere, and it stands square to the path everywhere.
+The number $x+y$ is also a kind of height. It is $0$ at the hut, $1$ on the path and $2$ at the summit. So the path is a contour line too, the line of height $1$ on a slanted board. The arrow of this board is $(1,1)$ everywhere, and it stands square to the path everywhere. We shall call it the arrow of the path. It is the arrow of the rule $x+y=1$ and points across the path. It does not show which way one walks.
 
 At the bench, then, two arrows stand square to the same path: $(225,225)$ from the mountain and $(1,1)$ from the rule. On a flat map only one line stands square to a path at a given place. So both arrows lie on this line, and one of them is a multiple of the other:
 
@@ -87,11 +87,11 @@ The arrow of the height $xy$ is $(y,x)$, the arrow of $x^2+y^2$ is $(2x,2y)$:
 
 ![Figure 5. The round path on the pass. At four places it touches a contour line, and there the two arrows lie on one line.](figs/05-en.svg)
 
-The lowest places pass the test too. The arrows say that a place is flat for somebody on the path, and they do not say whether it is high or low.
+The lowest places pass the test too. The arrows say that the path neither climbs nor falls at this place. Whether the place is high or low, they do not say.
 
 ## What the walk needs
 
-On the circle we had a clock for the walk. Most paths have none. For $x^4+y^4=1$ nobody will want to write one down. But we do not need the whole walk. We need a small piece of it at the best place, on which one goes through without stopping. Then the height must have the rate $0$ there, since otherwise one way or the other would lead up. And this rate is the dot product of the arrow with the velocity, by the chain rule of Chapter 5.
+On the circle we had a formula that says where the mender is at each time $t$. For most paths nobody has such a formula. But we do not need the whole walk, only a small piece of it that goes through the best place. At this place the height must have the rate $0$, since otherwise one way or the other would lead up. And this rate is the dot product of the arrow with the velocity, by the chain rule of Chapter 5. Only the walker must not stop there. While she stands still her velocity is $(0,0)$, and then the dot product is $0$ at any place, good or bad, and tells us nothing.
 
 Chapter 8 promised such a piece. Where the arrow of the constraint is not $0$, the path is near this place a smooth curve: one of the two numbers can be calculated from the other, even if nobody finds the formula. This is the implicit function theorem, and we use it here without proving it again.
 
@@ -99,9 +99,9 @@ Chapter 8 promised such a piece. Where the arrow of the constraint is not $0$, t
 
 Two things can still go wrong. If a gate closes the path at $(\frac14,\frac34)$ and the mender comes from $(0,1)$, then the highest place she can reach is the gate. She crosses a contour line there, and the arrow is not square to the path. At an end there is only one way, and the argument needs two.
 
-And a path that touches may still go on upwards. On the path $y=x^3$, on ground with the height $y$, the walker is at $-\frac18$ for $x=-\frac12$, at $0$ for $x=0$ and at $\frac18$ for $x=\frac12$. At $(0,0)$ the path runs for a moment along the contour line of height $0$, and then it goes through to the higher side. So touching does not prove that a place is the highest. It tells us where to look.
+And a path that touches may still go on upwards. On the path $y=x^3$, on ground with the height $y$, the walker is at $-\frac18$ for $x=-\frac12$, at $0$ for $x=0$ and at $\frac18$ for $x=\frac12$. At $(0,0)$ the path runs for a moment along the contour line of height $0$, and then it goes through to the higher side. So touching does not prove that a place is the highest. It only gives us a short list of places to look at.
 
-With that one can use any hiking map, without a single formula. Follow the trail with a finger. As long as it crosses contour lines, it climbs or falls. Its highest point, if it is not an end, is at a place where it touches a contour line, and where it has a sharp corner one must look for oneself.
+With that one can use any hiking map, without a single formula. Follow the trail with a finger. As long as it crosses contour lines, it climbs or falls. Its highest point is at an end, at a sharp corner, at a place where it touches a contour line, or at a place where the ground itself is level: a trail may go right over a summit.
 
 ## The road so far
 
@@ -114,13 +114,13 @@ The bench was screwed on at $(\frac12,\frac12)$, a little crooked because of the
 
 | The tea runs over to one side,
 | And so does every bun.
-| I looked for higher, far and wide:
-| The path itself has none.
+| I searched the path, both far and wide,
+| For higher ground. There's none.
 |
 | The mountain goes on climbing still
-| Before the wooden seat.
+| The summit is quite near.
 | But on the path, go where you will,
-| It's downhill for your feet.
+| It's all downhill from here.
 :::
 
 Oliver read on the map: the arrow of the mountain is $225$ times the arrow of the path. He had checked that the number is right, but he could not say what it was the number of. It is no height, for the bench stands at $1475$ metres. Two hundred and twenty-five of what?
