@@ -19,14 +19,14 @@ TEXT = {
     'vi': dict(
         before='trước', after='sau', east='đông', northeast='đông bắc', north='bắc', west='tây', length='độ dài sau khi giặt', longest='dài nhất', shortest='ngắn nhất',
         entry='số lớn nhất', root='căn của tổng mọi bình phương', steep='chỗ dốc nhất {}',
-        road=[('Thanh gỗ trượt', '(x; y) thành (x + y; y)'), ('Hỏi độ dài 1', 'mép của vết súp'), ('Mũi tên ở giữa', 'dài hơn đông và bắc'),
-              ('Một con số', 'chuẩn toán tử'), ('Một lời hứa', 'mọi mũi tên, gần vẫn gần'), ('Không có số lớn nhất', 'sóng mỗi lúc một sát')],
+        road=[('Thanh gỗ trượt', '(x; y) thành (x + y; y)'), ('Hỏi mũi tên dài 1', 'mép của vết súp'), ('Mũi tên ở giữa', 'dài hơn đông và bắc'),
+              ('Một con số', 'chuẩn toán tử'), ('Một lời hứa', 'mọi mũi tên, gần vẫn gần'), ('Không có số lớn nhất', 'sóng mỗi lúc một sát nhau')],
         titles=['Lưới ô vuông với hình tròn và ba mũi tên, bên cạnh là lưới ấy ngả sang phải với hình bầu dục và ba mũi tên (1; 0), (1; 1) và (7; 4)',
                 'Đường cong trên các góc từ 0 đến 180 độ: bắt đầu ở 1, đỉnh 1,618 ở 58,3 độ, qua 1,414 ở 90 độ, thấp nhất 0,618 ở 148,3 độ',
                 'Đường tròn với hai mũi tên vuông góc, và hình bầu dục nghiêng với hai mũi tên ấy, dài 1,618 và 0,618',
                 'Trục số từ 1 đến 1,8 với các dấu ở 1; 1,414; 1,581; 1,618 và 1,732',
                 'Một, hai và năm làn sóng cao bằng nhau trên cùng một quãng, với độ dốc 6,3; 12,6 và 31,4',
-                'Sáu ô: thanh gỗ trượt, hỏi độ dài 1, mũi tên ở giữa, một con số, một lời hứa, không có lớn nhất']),
+                'Sáu ô: thanh gỗ trượt, hỏi mũi tên dài 1, mũi tên ở giữa, một con số, một lời hứa, không có lớn nhất']),
 }
 
 

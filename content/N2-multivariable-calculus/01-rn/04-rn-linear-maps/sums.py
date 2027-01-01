@@ -44,12 +44,14 @@ if __name__ == '__main__':
     back = max(hypot(*unwash(cos(k / 1000), sin(k / 1000))) for k in range(6284))
     assert isclose(back, G, rel_tol=1e-6) and round(G * G, 3) == 2.618
     assert round(8.06 / G, 2) == 4.98 and round(8.06 * G, 1) == 13.0
-    # the area is kept: 1 * 1 - 1 * 0
-    assert isclose(G * (1 / G), 1)
+    # the area is kept, and the longest and the shortest stand at a right angle before and after
+    assert isclose(G * (1 / G), 1) and isclose(G**2 - 1, G) and isclose(G**2 - 2, 1 / G)
+    one, two = (1, G), (-G, 1)
+    for a, b in ((one, two), (wash(*one), wash(*two))):
+        assert isclose(a[0] * b[0] + a[1] * b[1], 0, abs_tol=1e-12)
+    assert isclose(hypot(*wash(*two)) / hypot(*two), 1 / G)
     # four huts
     assert huts((1, 1, 1, 1)) == (4, 4, 4, 4) and hypot(1, 1, 1, 1) == 2 and hypot(4, 4, 4, 4) == 8 and sqrt(16) == 4
-    # squaring has no such number
-    assert [x * x / x for x in (10, 100, 1000)] == [10, 100, 1000]
     # waves of height 1: with k waves on a length of 1 the steepest place is 2 pi k
     for k in (1, 2, 5):
         steps = 200000
