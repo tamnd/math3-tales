@@ -8,7 +8,7 @@ from random import Random
 POTS = ((1, 0, 2), (0, 1, 1))  # carrots, peas, onions
 JARS = ((1, 0), (0, 1), (1, 1), (2, 1), (1, 2), (3, 1))  # ladles from each pot
 DICE = (4, 3, 2, 1, 1, 1)
-BOWLS = ((12, 9), (24, 18), (22, 17))
+BOWLS = ((12, 9), (24, 18), (13, 20))
 
 
 def bowl(dice):
@@ -86,11 +86,11 @@ def halko(extra):
 
 
 if __name__ == '__main__':
-    throws = ((4, 3, 2, 1, 1, 1), (1, 2, 1, 3, 4, 4), (5, 2, 6, 1, 3, 2), (3, 6, 1, 4, 2, 5))
-    assert [bowl(d) for d in throws] == [((12, 9), (12, 9, 33)), ((24, 18), (24, 18, 66)), ((22, 17), (22, 17, 61)), ((29, 20), (29, 20, 78))]
+    throws = ((4, 3, 2, 1, 1, 1), (1, 2, 1, 3, 4, 4), (1, 6, 2, 1, 5, 1), (3, 6, 1, 4, 2, 5))
+    assert [bowl(d) for d in throws] == [((12, 9), (12, 9, 33)), ((24, 18), (24, 18, 66)), ((13, 20), (13, 20, 46)), ((29, 20), (29, 20, 78))]
     # the rule onions = a carrots + b peas from bowls 1 and 3
-    det = 12 * 17 - 22 * 9
-    assert det != 0 and (F(33 * 17 - 61 * 9, det), F(12 * 61 - 22 * 33, det)) == (2, 1)
+    det = 12 * 20 - 13 * 9
+    assert det != 0 and (F(33 * 20 - 46 * 9, det), F(12 * 46 - 13 * 33, det)) == (2, 1)
     assert sum(SIX.values()) == 6 ** 6 == 46656 and round(1 / same_line(SIX)[0]) == 144
     assert round(float(same_line(HUNDRED)[0]), 4) == .0028
     table = {0: (2.27, 1.25, 1), 2: (1.68, .92, .72), 5: (1.28, .54, .44), 10: (.66, .25, .20)}

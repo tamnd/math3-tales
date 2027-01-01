@@ -13,7 +13,7 @@ TEXT = {
         road=[('Two jars', 'the shelf can deceive'), ('Two bowls', 'all jars have a say'), ('The same soup twice', 'once in 144'),
               ('Dice fall last', 'no shelf is a trap'), ('The test bowl', 'at most 1/6'), ('Extra bowls', 'for the dust')],
         titles=['Six jars with two colours of soup, under each the number of its die, and a bowl into which all pour',
-                'A plane with the amounts from pot 1 and pot 2. Bowls 1 and 2 lie on one dashed line through 0, bowl 3 lies beside it',
+                'A plane with the amounts from pot 1 and pot 2. Bowls 1 and 2 lie on one dashed line through 0, bowl 3 lies far above it',
                 'Six points on a slanting line: the error of the test bowl for one to six spoons. Only one of them is 0',
                 'A slanted sheet with the shadow of a new bowl in it, and the rest at a right angle to the sheet',
                 'Three falling curves for 0 to 10 extra bowls. The bowls begin at 2.3 and end at 0.7, with one more pass they begin at 1.3 and end at 0.25, the best possible begins at 1 and ends at 0.2',
@@ -24,9 +24,9 @@ TEXT = {
         space='mọi tổ hợp của các bát', new='bát mới y', shadow='bóng của nó', rest='phần dư',
         face='số thìa từ hũ sai', err='sai số của bát thử', zero='chỉ ở đây bằng 0',
         road=[('Hai cái hũ', 'cái kệ có thể lừa'), ('Hai cái bát', 'hũ nào cũng có phần'), ('Hai lần một vị', '144 lần có một'),
-              ('Gieo sau cùng', 'không kệ nào bẫy nổi'), ('Bát để thử', 'nhiều nhất 1/6'), ('Bát thêm', 'để đối phó với bụi')],
+              ('Gieo sau cùng', 'không kệ nào bẫy được'), ('Bát để thử', 'nhiều nhất 1/6'), ('Bát thêm', 'để đối phó với bụi')],
         titles=['Sáu hũ canh hai màu, dưới mỗi hũ là số chấm xúc xắc của nó, và một cái bát mà tất cả cùng đổ vào',
-                'Mặt phẳng ghi lượng từ nồi 1 và nồi 2. Bát 1 và bát 2 nằm trên cùng một đường nét đứt đi qua 0, bát 3 nằm bên cạnh',
+                'Mặt phẳng ghi lượng từ nồi 1 và nồi 2. Bát 1 và bát 2 nằm trên cùng một đường nét đứt đi qua 0, bát 3 nằm hẳn phía trên',
                 'Sáu điểm trên một đường xiên: sai số của bát thử khi múc một đến sáu thìa. Chỉ một điểm bằng 0',
                 'Một tấm phẳng nghiêng chứa bóng của bát mới, và phần dư vuông góc với tấm ấy',
                 'Ba đường đi xuống khi thêm 0 đến 10 bát. Các bát đi từ 2,3 xuống 0,7, thêm một lượt thì từ 1,3 xuống 0,25, tốt nhất có thể thì từ 1 xuống 0,2',
@@ -71,9 +71,9 @@ def draw(lang, t, num):
         s.arrow(*p(0, 0), *p(*b), colour, 3)
     s.dot(*p(*BOWLS[0]), BLUE, 6)
     c = ';' if lang == 'vi' else ','
-    for n, (b, dx, dy, at) in enumerate(zip(BOWLS, (-10, 14, 14), (-8, 4, 14), ('end', 'start', 'start'), strict=True)):
+    for n, (b, dx, dy, at) in enumerate(zip(BOWLS, (14, 14, -12), (14, 18, 6), ('start', 'start', 'end'), strict=True)):
         s.text(p(*b)[0] + dx, p(*b)[1] + dy, f"{t['bowls'].format(n + 1)} ({b[0]}{c} {b[1]})", BLUE if n < 2 else ORANGE, at, bold=True)
-    s.text(p(17.5, 16)[0], p(17.5, 16)[1], t['one'], GREY, 'end')
+    s.text(*p(20, 11.4), t['one'], GREY, 'start')
     s.save('02', lang, next(title))
 
     # 3 the error of the test bowl against one die: the others leave -3 times m

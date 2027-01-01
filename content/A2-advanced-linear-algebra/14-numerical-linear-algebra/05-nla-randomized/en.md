@@ -7,7 +7,7 @@ by: "The die in Oliver's pocket"
 
 In autumn Gilmirk had cooked two large pots of soup and filled a hundred jars from them. Into each jar went some ladles from the first pot and some from the second, just as it came. Now the jars stood on a shelf in the cabin, and he was to write a label. But what had been in the two pots? He had forgotten, and nothing is written on a jar that has no label.
 
-One can weigh what is in a jar: so many parts of carrots, so many of peas, so many of onions, and forty things more. Each jar is a column of numbers, and a hundred jars are a table with a hundred columns. Gilmirk would rather not weigh a hundred times. But all columns are mixtures of two only, those of the two pots. So the table has rank $2$, and the columns span a plane. Two good arrows in this plane would be enough to describe each jar with two numbers. Which two?
+One can weigh what is in a jar: so many parts of carrots, so many of peas, so many of onions, and forty things more. Each jar is a column of numbers, and a hundred jars are a table with a hundred columns. Gilmirk would rather not weigh a hundred times. But each column is a mixture of two only: the contents of pot 1 and the contents of pot 2. So the table has rank $2$, and the columns span a plane. Two good arrows in this plane would be enough to describe each jar with two numbers. Which two?
 
 ## Two jars are a bad idea
 
@@ -33,25 +33,27 @@ Oliver threw again: $1,2,1,3,4,4$. He weighed the second bowl and became pale. I
 
 Alice calculated how often this happens. There are $6^6=46\,656$ throws of six dice, and a little program can go through all pairs of them. Two bowls are multiples with a probability of about $0.007$, once in $144$ attempts. So it is rare, and it is possible, and today it was so. With the hundred jars of the lazy Gilmirk it would be still rarer, about three times in a thousand. Compare this with the two jars, which fail $98$ times in a hundred.
 
-The remedy costs nothing but one more bowl. The third throw was $5,2,6,1,3,2$, and it gave $22$ times the first pot and $17$ times the second, so $22$, $17$ and $61$ parts. This is no multiple of the first bowl. Now they had two arrows in the plane, and with them they had the plane.
+The remedy costs one more bowl. The third throw was $1,6,2,1,5,1$, and it gave $13$ times the first pot and $20$ times the second, so $13$, $20$ and $46$ parts. This is no multiple of the first bowl. Now they had two arrows in the plane, and with them they had the plane.
 
 What does one do with it? Alice looked for a rule that holds in both bowls: onions $=a\cdot$ carrots $+\,b\cdot$ peas.
 
-$$12a+9b=33,\qquad22a+17b=61.$$
+$$12a+9b=33,\qquad13a+20b=46.$$
 
-The only solution is $a=2$, $b=1$. So in each mixture of the two bowls there are twice as many onions as carrots, and then as many again as peas. If the bowls span the plane, this holds for each jar on the shelf. Gilmirk slapped his forehead. He remembered the onions.
+The only solution is $a=2$, $b=1$. So in each mixture of the two bowls the onions are twice the carrots plus once the peas. If the bowls span the plane, this holds for each jar on the shelf. Then it is enough to weigh the carrots and the peas in a jar, and the onions follow. These are its two numbers.
+
+What was in the two pots the plane does not tell. Many other pairs of arrows span the same plane, and each of them could have been the pots. But for the labels nobody needs to know it.
 
 ![Figure 2. What each bowl has from the two pots. The first and the second bowl lie on one line through 0, the third does not.](figs/02-en.svg)
 
-Dice have only six faces, and this is why such coincidences exist. In earnest one takes **normal numbers**, chance numbers from the bell curve: each number is possible, those near $0$ are the most frequent, and no single value has a probability greater than $0$. If the first bowl is done, the second one is a multiple of it only if its numbers lie exactly on one line in the plane. A line has no area, and the probability of hitting it is $0$. In this way one sees in general: if the table has rank $k$, then $k$ bowls with normal numbers span the space of all columns, with probability $1$.
+Dice have only six faces, and this is why such coincidences exist. In earnest one takes **normal numbers**, chance numbers from the bell curve: each number is possible, those near $0$ are the most frequent, and no single value has a probability greater than $0$. Half of them are negative. Nobody can put $-0.7$ spoons into a bowl, but on paper one can take $0.7$ times a column away. So from now on the bowls are mixtures of columns on paper. If the first bowl is done, the second one is a multiple of it only if its numbers lie exactly on one line in the plane. A line has no area, and the probability of hitting it is $0$. In this way one sees in general: if the table has rank $k$, then $k$ bowls with normal numbers span the space of all columns, with probability $1$.
 
 ::: {.verse}
 **The Soup of Chance**
 
-| A spoon of this, a spoon of that,
-|     The dice say how much more.
+| A spoon from here, three spoons from there,
+|     As many as they say.
 | I do not taste, I do not choose,
-|     I empty shelf and drawer.
+|     The dice decide today.
 |
 | One bowl will only give a line,
 |     Two bowls will give a plane.
@@ -63,9 +65,9 @@ Dice have only six faces, and this is why such coincidences exist. In earnest on
 
 Professor Abel, who had been tasting, objected. The probability of what? The jars do not stand there by chance. Somebody had filled them, and perhaps with malice.
 
-Just so, said Gilmirk, and that is the joke. Whoever wants to lay a trap must fill the jars first. The dice fall afterwards. For the rule "take jar $1$ and jar $2$" there is a shelf on which it always fails. For the dice there is none. On each shelf, whatever somebody has prepared, they fail seldom, and when it happens, one throws again. The chance is in the method, and not in the jars.
+Just so, said Gilmirk. But whoever wants to lay a trap must fill the jars first, and the dice fall afterwards. For the rule "take jar $1$ and jar $2$" there is a shelf on which it always fails. For the dice there is none. On each shelf, whatever somebody has prepared, they fail seldom. The chance is in the method, and not in the jars.
 
-But seldom is not never. The answer is right with high probability, and that is all the dice promise. So one must be able to check it.
+But seldom is not never. The answer is right with high probability, and the dice promise no more. So one must be able to check it.
 
 ## The bowl that only checks
 
@@ -75,11 +77,13 @@ Why does one bowl say something about all jars? Suppose the rule were wrong for 
 
 ![Figure 3. One jar does not obey the rule. All other dice are fixed, and this one goes through its six faces. At most one of them hides the fault.](figs/03-en.svg)
 
-| Who promises what | It can fail | One notices it by |
+| What one takes | It can fail | A test bowl of the same kind notices it |
 |---|---|---|
-| Two jars from the shelf | On some shelves nearly always | Nothing |
-| Two bowls with dice | On each shelf seldom | A test bowl, with probability at least $\frac56$ |
-| Two bowls with normal numbers | With probability $0$ | A test bowl, with probability $1$ |
+| Jar $1$ and jar $2$ | On some shelves always | With dice, with probability at least $\frac56$ |
+| Two bowls with dice | On each shelf seldom | With probability at least $\frac56$ |
+| Two bowls with normal numbers | With probability $0$ | With probability $1$ |
+
+If the test fails, one throws again. For the jars this is no help: jar $1$ and jar $2$ are the same tomorrow.
 
 For a table with any number of rows the test looks like this. From the bowls one makes, as in the last tale, arrows $\mathbf q_1,\dots,\mathbf q_\ell$ of length $1$ at right angles, and puts them as columns into $Q$. Then $QQ^{\mathsf T}$ takes each column to its shadow in their space. One mixes a new bowl $\mathbf y$ and looks at the rest, $\mathbf y-QQ^{\mathsf T}\mathbf y$. If it is large, something is missing, and one adds the new bowl to the others.
 
@@ -87,11 +91,9 @@ For a table with any number of rows the test looks like this. From the bowls one
 
 ## Dust in the jars
 
-Real jars are not as clean as that. The ladle dripped, dust fell in, and the scale rounds. Strictly speaking, the table then has the full rank, and two arrows are no longer enough. But nearly.
+Real jars are not as clean as that. The ladle dripped, dust fell in, and the scale rounds. Strictly speaking, the table then has the full rank, and two arrows are no longer enough. How near can one come? The singular values $\sigma_1\ge\sigma_2\ge\cdots$ of a table say how much it stretches in its best directions. Chapter 13 of A1 showed: if one may keep only $k$ arrows, the best choice leaves an error of $\sigma_{k+1}$, the first singular value that one has lost. But to find this best choice, one must work through the whole table. Chance gets near to it for much less, if one allows it a few bowls more than $k$.
 
-How good can "nearly" be? The singular values $\sigma_1\ge\sigma_2\ge\cdots$ of a table say how much it stretches in its best directions. Chapter 13 of A1 showed: if one may keep only $k$ arrows, the best choice leaves an error of $\sigma_{k+1}$, the first singular value that one has lost. But to find this best choice, one must work through the whole table. Chance gets near to it for much less, if one allows it a few bowls more than $k$.
-
-Alice took a large table with singular values that fall slowly, each $0.85$ of the one before. She wanted $k=10$ arrows. For each number of extra bowls she threw twenty times and took the mean of the error, with $\sigma_{11}$ as the unit.
+Alice took a large table with singular values that fall slowly, each $0.85$ of the one before. She wanted $k=10$ arrows. For each number of extra bowls she took normal numbers twenty times and wrote down the mean of the error, with $\sigma_{11}$ as the unit.
 
 | Extra bowls | Mean error | With one more pass | The best that so many arrows can do |
 |---:|---:|---:|---:|
@@ -102,9 +104,9 @@ Alice took a large table with singular values that fall slowly, each $0.85$ of t
 
 ![Figure 5. The mean error of the bowls. The unit is the smallest error that ten arrows can have.](figs/05-en.svg)
 
-With no extra bowl the error is a little more than twice the best one. With ten extra bowls it is already smaller than that of the ten best arrows. Halko, Martinsson and Tropp proved that such a thing is no luck. For $k=10$ and ten extra bowls with normal numbers, the mean error for this table is at most $4.4\,\sigma_{11}$. We take their formula on trust; it stands below in the box.
+With no extra bowl the error is a little more than twice the best one. With ten extra bowls it is smaller than $1$, but then twenty arrows are compared with the best ten; the best twenty would reach $0.20$. Halko, Martinsson and Tropp proved how large the mean error can be at most. For $k=10$ and ten extra bowls their bound for this table is $4.4\,\sigma_{11}$, so Alice was well below it. We take their formula on trust; it stands below in the box.
 
-The column with one more pass uses an old friend. One sends the bowls through the machine and back once more, so one mixes with $AA^{\mathsf T}A$ in place of $A$. Its singular values are $\sigma_j^3$. What was small becomes very small, and the dust has hardly a say in the bowls.
+The column with one more pass uses the power method. One sends the bowls back and through the table once more, so one mixes with $AA^{\mathsf T}A$ in place of $A$. This reads the whole table twice more. Its singular values are $\sigma_j^3$, so the small ones become much smaller beside the large ones, and the dust has hardly a say in the bowls.
 
 By evening there was a label on all hundred jars: carrots, peas and a good many onions. The newspaper of Professor Abel had been read to the last page. Then the bell rang, and in the shaft the rope began to move. The lift was on its way up, and this time it was not full of wheels and screws. There was room in it for two children and a professor. What is left of all this if one goes up?
 
@@ -123,9 +125,9 @@ Whoever picks two jars can be deceived by the shelf. Whoever mixes all jars by c
 |     And hold it to the light.
 |
 | If something in that bowl is left
-|     That yours cannot explain,
-| Then put it with the ones you have,
-|     And mix, and test again.
+|     That yours cannot supply,
+| Then put it with the ones you have
+|     And give it one more try.
 :::
 
 ## The mathematical secret
@@ -150,7 +152,7 @@ Each column of $\Omega$ (read "omega") is the list of numbers for one bowl, so $
 | Test with a new $\boldsymbol\omega$ | The bowl that only checks | To trust the answer for a reason |
 | Extra bowls | Ten more for the dust | To come near to $\sigma_{k+1}$ |
 
-This is how one makes large tables small: a million pictures, or the temperatures of fifty years, or who has bought what. One looks at the whole table two or three times and no more.
+This is how one makes large tables small: a million pictures, or the temperatures of fifty years, or who has bought what. One reads the whole table only a few times.
 
 ## Think about it
 

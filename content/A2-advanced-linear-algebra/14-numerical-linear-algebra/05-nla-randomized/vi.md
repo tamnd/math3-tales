@@ -7,7 +7,7 @@ by: "Viên xúc xắc trong túi Oliver"
 
 Mùa thu trước, bác Gilmirk nấu hai nồi canh to rồi múc ra đầy một trăm cái hũ. Mỗi hũ được vài muôi từ nồi thứ nhất, vài muôi từ nồi thứ hai, tiện tay thế nào thì múc thế ấy. Giờ các hũ đứng trên kệ trong buồng báo hiệu, và bác phải viết nhãn. Nhưng hai nồi ngày ấy có những gì? Bác quên mất rồi, mà hũ không nhãn thì chẳng nói cho ai biết điều gì.
 
-Trong hũ có gì thì có thể đem cân: bao nhiêu phần cà rốt, bao nhiêu phần đậu, bao nhiêu phần hành, rồi bốn mươi thứ nữa. Mỗi hũ là một cột số, một trăm hũ là một tấm bảng một trăm cột. Cân đủ một trăm lần thì bác Gilmirk chẳng muốn chút nào. Nhưng mọi cột đều chỉ là tổ hợp của hai cột, hai cột của hai nồi canh. Vậy bảng có hạng $2$, và các cột sinh ra một mặt phẳng. Chỉ cần hai mũi tên tốt trong mặt phẳng ấy là đủ để tả mỗi hũ bằng hai con số. Nhưng hai mũi tên nào?
+Trong hũ có gì thì có thể đem cân: bao nhiêu phần cà rốt, bao nhiêu phần đậu, bao nhiêu phần hành, rồi bốn mươi thứ nữa. Mỗi hũ là một cột số, một trăm hũ là một tấm bảng một trăm cột. Cân đủ một trăm lần thì bác Gilmirk chẳng muốn chút nào. Nhưng mọi cột của bảng đều là tổ hợp của đúng hai cột số: cột ghi thành phần của nồi 1 và cột ghi thành phần của nồi 2. Vậy bảng có hạng $2$, và các cột sinh ra một mặt phẳng. Chỉ cần hai mũi tên tốt trong mặt phẳng ấy là đủ để tả mỗi hũ bằng hai con số. Nhưng hai mũi tên nào?
 
 ## Lấy hai cái hũ là dại
 
@@ -31,19 +31,21 @@ Trong bát lúc này có $4\cdot1+2\cdot1+1\cdot2+1\cdot1+1\cdot3=12$ lần nồ
 
 Oliver gieo lại: $1,2,1,3,4,4$. Cậu cân bát thứ hai và tái mặt. Bát có $24$ phần cà rốt, $18$ phần đậu và $66$ phần hành. Đúng y bát thứ nhất, nhân đôi! Hai lần gieo khác nhau mà chỉ ra một món canh.
 
-Alice tính xem chuyện này hay xảy ra đến đâu. Gieo sáu viên thì có $6^6=46\,656$ kết quả, và một chương trình nhỏ duyệt được hết mọi cặp. Xác suất để hai bát là bội của nhau vào khoảng $0{,}007$, tức là chừng $144$ lần mới có một. Vậy là hiếm, nhưng vẫn có thể, và hôm nay thì trúng. Với một trăm hũ của bác Gilmirk lười, chuyện ấy còn hiếm hơn, khoảng ba lần trong một nghìn. Cứ so với cách lấy hai hũ, trăm lần hỏng mất $98$.
+Alice tính xem chuyện này hay xảy ra đến đâu. Gieo sáu viên thì có $6^6=46\,656$ kết quả, và một chương trình nhỏ duyệt được hết mọi cặp. Xác suất để hai bát là bội của nhau vào khoảng $0{,}007$, tức là chừng $144$ lần mới có một. Vậy là hiếm, nhưng vẫn có thể, và hôm nay thì trúng. Với một trăm hũ của bác Gilmirk lười, chuyện ấy còn hiếm hơn, khoảng ba lần trong một nghìn. So thử với cách lấy hai hũ: trăm lần thì hỏng tới $98$.
 
-Chữa thì chỉ tốn thêm một bát. Lần gieo thứ ba được $5,2,6,1,3,2$, cho $22$ lần nồi thứ nhất và $17$ lần nồi thứ hai, tức là $22$, $17$ và $61$ phần. Bát này không phải bội của bát thứ nhất. Thế là hai bạn có hai mũi tên trong mặt phẳng, và có chúng là có cả mặt phẳng.
+Chữa thì chỉ tốn thêm một bát. Lần gieo thứ ba được $1,6,2,1,5,1$, cho $13$ lần nồi thứ nhất và $20$ lần nồi thứ hai, tức là $13$, $20$ và $46$ phần. Bát này không phải bội của bát thứ nhất. Thế là hai bạn có hai mũi tên trong mặt phẳng, và có chúng là có cả mặt phẳng.
 
 Có rồi thì làm gì? Alice tìm một quy tắc đúng cho cả hai bát: hành $=a\cdot$ cà rốt $+\,b\cdot$ đậu.
 
-$$12a+9b=33,\qquad22a+17b=61.$$
+$$12a+9b=33,\qquad13a+20b=46.$$
 
-Nghiệm duy nhất là $a=2$, $b=1$. Vậy trong mọi tổ hợp của hai bát, số phần hành bằng hai lần cà rốt cộng một lần đậu. Nếu hai bát sinh ra mặt phẳng thì điều này đúng với từng hũ trên kệ. Bác Gilmirk vỗ trán. Bác nhớ ra chỗ hành ấy rồi.
+Nghiệm duy nhất là $a=2$, $b=1$. Vậy trong mọi tổ hợp của hai bát, số phần hành bằng hai lần cà rốt cộng một lần đậu. Nếu hai bát sinh ra mặt phẳng thì điều này đúng với từng hũ trên kệ. Khi ấy chỉ cần cân cà rốt và đậu trong mỗi hũ là tính ra được hành. Hai con số của mỗi hũ là thế.
+
+Còn hai nồi ngày ấy có những gì thì mặt phẳng không nói. Nhiều cặp mũi tên khác cũng sinh ra đúng mặt phẳng này, và cặp nào cũng có thể là hai nồi canh. Nhưng viết nhãn thì chẳng ai cần biết điều ấy.
 
 ![Hình 2. Mỗi bát có bao nhiêu từ hai nồi. Bát thứ nhất và bát thứ hai nằm trên một đường thẳng qua 0, bát thứ ba thì không.](figs/02-vi.svg)
 
-Xúc xắc chỉ có sáu mặt, vì thế mới có những lần trùng như vậy. Khi làm thật, người ta dùng **số chuẩn**, tức là số ngẫu nhiên theo đường cong hình chuông: số nào cũng có thể ra, những số gần $0$ ra nhiều nhất, và không giá trị riêng lẻ nào có xác suất lớn hơn $0$. Khi đã có bát thứ nhất, bát thứ hai chỉ là bội của nó nếu các số của nó rơi đúng vào một đường thẳng trong mặt phẳng. Đường thẳng không có diện tích, nên xác suất rơi trúng là $0$. Cứ thế mà suy ra trường hợp chung: nếu bảng có hạng $k$ thì $k$ bát pha bằng số chuẩn sinh ra không gian của mọi cột, với xác suất $1$.
+Xúc xắc chỉ có sáu mặt, vì thế mới có những lần trùng như vậy. Khi làm thật, người ta dùng **số phân phối chuẩn**, tức là số ngẫu nhiên theo đường cong hình chuông: số nào cũng có thể ra, những số gần $0$ ra nhiều nhất, và không một giá trị cụ thể nào có xác suất lớn hơn $0$. Một nửa trong số đó là số âm. Chẳng ai múc nổi $-0{,}7$ thìa vào bát, nhưng trên giấy thì bớt đi $0{,}7$ lần một cột là được. Vậy từ đây, các bát là tổ hợp của các cột số trên giấy. Khi đã có bát thứ nhất, bát thứ hai chỉ là bội của nó nếu các số của nó rơi đúng vào một đường thẳng trong mặt phẳng. Đường thẳng không có diện tích, nên xác suất rơi trúng là $0$. Cứ thế mà suy ra trường hợp chung: nếu bảng có hạng $k$ thì $k$ bát trộn bằng số phân phối chuẩn sinh ra không gian của mọi cột, với xác suất $1$.
 
 ::: {.verse}
 **Bát canh ngẫu nhiên**
@@ -61,37 +63,37 @@ Xúc xắc chỉ có sáu mặt, vì thế mới có những lần trùng như v
 
 ## Ai gài bẫy được xúc xắc?
 
-Giáo sư Abel, nãy giờ vẫn nếm canh, lên tiếng phản đối. Xác suất của cái gì mới được? Các hũ đâu có đứng trên kệ một cách ngẫu nhiên. Có người đã múc canh vào đó, biết đâu lại còn có ý xấu.
+Giáo sư Abel, nãy giờ vẫn nếm canh, lên tiếng phản đối. Xác suất của cái gì mới được? Các hũ có ai xếp ngẫu nhiên lên kệ đâu. Có người đã múc canh vào đó, biết đâu lại còn có ý xấu.
 
-Đúng thế, bác Gilmirk nói, và cái hay nằm ở chỗ ấy. Ai muốn gài bẫy thì phải múc canh vào hũ trước. Xúc xắc gieo sau. Với quy tắc "lấy hũ $1$ và hũ $2$" thì có một cái kệ làm cho nó lúc nào cũng hỏng. Với xúc xắc thì không có cái kệ nào như thế. Kệ nào cũng vậy, ai bày ra thế nào cũng vậy, xúc xắc chỉ hỏng rất ít khi, mà hỏng thì gieo lại. Sự ngẫu nhiên nằm trong cách làm, không nằm trong các hũ.
+Đúng thế, bác Gilmirk nói. Nhưng ai muốn gài bẫy thì phải múc canh vào hũ trước, còn xúc xắc gieo sau. Với quy tắc "lấy hũ $1$ và hũ $2$" thì có một cái kệ làm cho nó lúc nào cũng thất bại. Với xúc xắc thì không có cái kệ nào như thế. Kệ nào cũng vậy, ai bày ra thế nào cũng vậy, xúc xắc rất ít khi thất bại. Sự ngẫu nhiên nằm trong cách làm, không nằm trong các hũ.
 
 Nhưng ít khi không phải là không bao giờ. Kết quả đúng với xác suất cao, xúc xắc chỉ hứa có vậy. Cho nên phải kiểm tra được.
 
 ## Cái bát chỉ để thử
 
-Kiểm tra thế này. Quy tắc nói: hành bằng hai lần cà rốt cộng một lần đậu. Oliver pha thêm một bát, bát này chưa hề dùng để tìm ra quy tắc. Cậu gieo được $3,6,1,4,2,5$, và trong bát có $29$ phần cà rốt, $20$ phần đậu, $78$ phần hành. Mà $2\cdot29+20=78$. Không dư chút nào.
+Kiểm tra thế này. Quy tắc nói: hành bằng hai lần cà rốt cộng một lần đậu. Oliver trộn thêm một bát, bát này chưa hề dùng để tìm ra quy tắc. Cậu gieo được $3,6,1,4,2,5$, và trong bát có $29$ phần cà rốt, $20$ phần đậu, $78$ phần hành. Mà $2\cdot29+20=78$. Không dư chút nào.
 
-Vì sao một cái bát lại nói được về mọi cái hũ? Cứ cho là quy tắc sai với một hũ nào đó, mỗi thìa từ hũ ấy làm lệch đi $m\ne0$. Giữ nguyên xúc xắc của mọi hũ khác. Mỗi mặt của riêng viên này cộng vào sai số của bát một bội khác nhau của $m$. Vậy trong sáu mặt, nhiều nhất một mặt làm sai số đúng bằng $0$. Quy tắc sai lọt qua lần thử với xác suất nhiều nhất là $\frac16$, dù các hũ khác chứa gì đi nữa. Với năm bát thử như thế, xác suất nhiều nhất là $\left(\frac16\right)^5=\frac1{7776}$. Với số chuẩn thì một bát là đủ, với xác suất $1$, miễn là tính chính xác.
+Vì sao một cái bát lại nói được về mọi cái hũ? Cứ cho là quy tắc sai với một hũ nào đó, mỗi thìa từ hũ ấy làm lệch đi $m\ne0$. Giữ nguyên xúc xắc của mọi hũ khác. Mỗi mặt của riêng viên này cộng vào sai số của bát một bội khác nhau của $m$. Vậy trong sáu mặt, nhiều nhất một mặt làm sai số đúng bằng $0$. Quy tắc sai lọt qua lần thử với xác suất nhiều nhất là $\frac16$, dù các hũ khác chứa gì đi nữa. Với năm bát thử như thế, xác suất nhiều nhất là $\left(\frac16\right)^5=\frac1{7776}$. Với số phân phối chuẩn thì một bát là đủ, với xác suất $1$, miễn là tính chính xác.
 
 ![Hình 3. Một hũ không theo quy tắc. Mọi xúc xắc khác đứng yên, riêng viên này lần lượt ra đủ sáu mặt. Nhiều nhất một mặt che được chỗ sai.](figs/03-vi.svg)
 
-| Ai hứa gì | Có thể hỏng | Nhận ra nhờ |
+| Lấy gì | Có thể thất bại | Một bát thử cùng kiểu phát hiện ra |
 |---|---|---|
-| Hai hũ trên kệ | Có kệ thì gần như luôn hỏng | Không nhờ gì cả |
-| Hai bát với xúc xắc | Kệ nào cũng ít khi hỏng | Một bát thử, xác suất ít nhất $\frac56$ |
-| Hai bát với số chuẩn | Xác suất $0$ | Một bát thử, xác suất $1$ |
+| Hũ $1$ và hũ $2$ | Gặp vài cái kệ thì lần nào cũng thất bại | Trộn bằng xúc xắc: xác suất ít nhất $\frac56$ |
+| Hai bát với xúc xắc | Với kệ nào cũng ít khi thất bại | Xác suất ít nhất $\frac56$ |
+| Hai bát với số phân phối chuẩn | Xác suất $0$ | Xác suất $1$ |
 
-Với một bảng có bao nhiêu dòng cũng được, phép thử làm như sau. Từ các bát, như ở truyện trước, ta dựng những mũi tên $\mathbf q_1,\dots,\mathbf q_\ell$ dài $1$ và vuông góc với nhau, rồi xếp chúng thành các cột của $Q$. Khi ấy $QQ^{\mathsf T}$ đưa mỗi cột về cái bóng của nó trong không gian của chúng. Ta pha một bát mới $\mathbf y$ rồi nhìn phần dư $\mathbf y-QQ^{\mathsf T}\mathbf y$. Nếu nó lớn thì còn thiếu cái gì đó, và ta cho bát mới vào cùng các bát cũ.
+Thử mà thấy sai thì gieo lại. Với hai cái hũ thì gieo lại cũng vô ích: ngày mai hũ $1$ và hũ $2$ vẫn là hai hũ ấy.
+
+Với một bảng có bao nhiêu hàng cũng được, phép thử làm như sau. Từ các bát, như ở truyện trước, ta dựng những mũi tên $\mathbf q_1,\dots,\mathbf q_\ell$ dài $1$ và vuông góc với nhau, rồi xếp chúng thành các cột của $Q$. Khi ấy $QQ^{\mathsf T}$ đưa mỗi cột về cái bóng của nó trong không gian của chúng. Ta trộn một bát mới $\mathbf y$ rồi nhìn phần dư $\mathbf y-QQ^{\mathsf T}\mathbf y$. Nếu nó lớn thì còn thiếu cái gì đó, và ta cho bát mới vào cùng các bát cũ.
 
 ![Hình 4. Phép thử cho một bảng bất kỳ. Phần dư là phần nhô ra khỏi không gian của các bát cũ.](figs/04-vi.svg)
 
 ## Bụi trong hũ
 
-Hũ thật thì không sạch như thế. Muôi nhỏ giọt, bụi rơi vào, cái cân thì làm tròn. Nói cho chặt chẽ, khi ấy bảng có hạng đầy đủ, và hai mũi tên không còn đủ nữa. Nhưng gần đủ.
+Hũ thật thì không sạch như thế. Muôi nhỏ giọt, bụi rơi vào, cái cân thì làm tròn. Nói cho chặt chẽ, khi ấy bảng có hạng đầy đủ, và hai mũi tên không còn đủ nữa. Ta tới gần được đến đâu? Các giá trị kỳ dị $\sigma_1\ge\sigma_2\ge\cdots$ của một bảng cho biết nó kéo dài bao nhiêu theo những phương mạnh nhất. Chương 13 của A1 đã chỉ ra: nếu chỉ được giữ $k$ mũi tên thì cách chọn tốt nhất để lại sai số $\sigma_{k+1}$, giá trị kỳ dị đầu tiên bị bỏ mất. Nhưng muốn tìm ra cách chọn tốt nhất ấy thì phải cày hết cả bảng. Thêm vài bát ngoài số $k$ thì gieo ngẫu nhiên cũng tới gần mức ấy, mà đỡ công hơn nhiều.
 
-"Gần" thì tốt được đến đâu? Các giá trị kỳ dị $\sigma_1\ge\sigma_2\ge\cdots$ của một bảng cho biết nó kéo dài bao nhiêu theo những phương mạnh nhất. Chương 13 của A1 đã chỉ ra: nếu chỉ được giữ $k$ mũi tên thì cách chọn tốt nhất để lại sai số $\sigma_{k+1}$, giá trị kỳ dị đầu tiên bị bỏ mất. Nhưng muốn tìm ra cách chọn tốt nhất ấy thì phải cày hết cả bảng. Sự ngẫu nhiên tới được gần đó mà tốn ít công hơn nhiều, nếu ta cho nó thêm vài bát ngoài $k$.
-
-Alice lấy một bảng lớn có các giá trị kỳ dị giảm chậm, số sau bằng $0{,}85$ số trước. Cô muốn $k=10$ mũi tên. Với mỗi số bát thêm, cô gieo hai mươi lần rồi lấy trung bình của sai số, dùng $\sigma_{11}$ làm đơn vị.
+Alice lấy một bảng lớn có các giá trị kỳ dị giảm chậm, số sau bằng $0{,}85$ số trước. Cô muốn $k=10$ mũi tên. Với mỗi số bát thêm, cô lấy số phân phối chuẩn hai mươi lần rồi tính trung bình của sai số, dùng $\sigma_{11}$ làm đơn vị.
 
 | Số bát thêm | Sai số trung bình | Khi thêm một lượt | Tốt nhất với ngần ấy mũi tên |
 |---:|---:|---:|---:|
@@ -102,9 +104,9 @@ Alice lấy một bảng lớn có các giá trị kỳ dị giảm chậm, số
 
 ![Hình 5. Sai số trung bình của các bát. Đơn vị là sai số nhỏ nhất mà mười mũi tên có thể đạt.](figs/05-vi.svg)
 
-Không thêm bát nào thì sai số lớn hơn hai lần sai số tốt nhất một chút. Thêm mười bát thì nó đã nhỏ hơn cả sai số của mười mũi tên tốt nhất. Halko, Martinsson và Tropp chứng minh rằng đó không phải nhờ may. Với $k=10$ và mười bát thêm pha bằng số chuẩn, sai số trung bình cho bảng này nhiều nhất là $4{,}4\,\sigma_{11}$. Công thức của họ thì ta tạm tin, nó nằm trong khung bên dưới.
+Không thêm bát nào thì sai số lớn hơn hai lần sai số tốt nhất một chút. Thêm mười bát thì nó nhỏ hơn $1$, nhưng lúc ấy ta đang so hai mươi mũi tên với mười mũi tên tốt nhất; hai mươi mũi tên tốt nhất thì đạt $0{,}20$. Halko, Martinsson và Tropp đã chứng minh sai số trung bình lớn nhất có thể là bao nhiêu. Với $k=10$ và mười bát thêm, chặn trên của họ cho bảng này là $4{,}4\,\sigma_{11}$, nên Alice còn ở dưới mức ấy khá xa. Công thức của họ thì ta tạm tin, nó nằm trong khung bên dưới.
 
-Cột "thêm một lượt" dùng một người bạn cũ. Ta cho các bát chạy qua cỗ máy rồi quay về thêm một lần, tức là pha bằng $AA^{\mathsf T}A$ thay cho $A$. Các giá trị kỳ dị của nó là $\sigma_j^3$. Cái gì vốn nhỏ thì thành rất nhỏ, và bụi hầu như không còn góp phần vào các bát.
+Cột "thêm một lượt" nhờ đến phương pháp lũy thừa. Ta cho các bát quay về rồi chạy qua bảng thêm một lần, tức là trộn bằng $AA^{\mathsf T}A$ thay cho $A$. Làm thế phải đọc cả bảng thêm hai lượt. Các giá trị kỳ dị của nó là $\sigma_j^3$, nên so với số lớn thì số nhỏ càng nhỏ hẳn đi, và bụi hầu như không còn góp phần vào các bát.
 
 Đến tối, cả trăm cái hũ đã có nhãn: cà rốt, đậu và khá nhiều hành. Tờ báo của Giáo sư Abel đã đọc đến trang cuối. Rồi chuông reo, và trong giếng, sợi cáp bắt đầu chạy. Thang máy đang đi lên, và lần này nó không chất đầy bánh xe với ốc vít. Trong đó còn đủ chỗ cho hai đứa trẻ và một vị giáo sư. Đi lên trên kia rồi thì tất cả những điều này còn lại gì?
 
@@ -112,33 +114,30 @@ Cột "thêm một lượt" dùng một người bạn cũ. Ta cho các bát ch�
 
 ![Hình 6. Đường đi của truyện. Hàng trên tìm ra các mũi tên, hàng dưới giúp ta yên tâm về chúng.](figs/06-vi.svg)
 
-Ai chọn hai cái hũ thì có thể bị cái kệ đánh lừa. Ai pha mọi hũ một cách ngẫu nhiên thì không, trừ những lần hiếm hoi mà chỉ xúc xắc quyết định. Một bát mới cho biết có gặp phải lần như thế hay không. Còn nếu các hũ chỉ gần nằm trong một mặt phẳng thì vài bát thêm đưa sai số về sát mức tốt nhất.
+Ai chọn hai cái hũ thì có thể bị cái kệ đánh lừa. Ai trộn ngẫu nhiên mọi hũ thì không, trừ những lần hiếm hoi mà chỉ xúc xắc quyết định. Một bát mới cho biết có gặp phải lần như thế hay không. Còn nếu các hũ chỉ gần nằm trong một mặt phẳng thì vài bát thêm đưa sai số về sát mức tốt nhất.
 
 ::: {.verse}
 **Trước khi tin xúc xắc**
 
-| Gieo xong xúc xắc, đừng mừng,
-| Pha thêm bát nữa, xin dừng một giây.
-| Đem so với những bát này,
-| Còn dư chút vị thì quay lại nồi.
-|
-| Góp luôn bát ấy vào thôi,
-| Gieo thêm lượt nữa, thử rồi hãy hay.
-| Khi nào không sót mảy may
-| Thì ta dán nhãn, xong ngay cả trăm.
+| Gieo xong chớ vội tin ngay,
+| Trộn thêm một bát, bát này để so.
+| Còn dư vị lạ, đừng lo,
+| Góp vào bát cũ, thử cho tỏ tường.
+| Bao giờ hết vị lạ thường
+| Thì ta dán nhãn, lên đường thảnh thơi.
 :::
 
 ## Bí mật toán học
 
-> **Hạng đúng bằng $k$.** Cho $A$ là ma trận cỡ $m\times n$ có hạng $k$, và $\Omega$ là ma trận cỡ $n\times k$ có các phần tử là những số chuẩn độc lập. Khi đó với xác suất $1$, các cột của $A\Omega$ sinh ra không gian cột của $A$.
+> **Hạng đúng bằng $k$.** Cho $A$ là ma trận cỡ $m\times n$ có hạng $k$, và $\Omega$ là ma trận cỡ $n\times k$ có các phần tử là những số phân phối chuẩn độc lập. Khi đó với xác suất $1$, các cột của $A\Omega$ sinh ra không gian cột của $A$.
 >
 > **Hạng gần bằng $k$.** Lấy $\Omega$ có $k+p$ cột, trong đó $p\ge2$ cột là thêm, và cho các cột của $Q$ là một cơ sở trực chuẩn của không gian sinh bởi $A\Omega$. Khi đó trung bình của sai số $\lVert A-QQ^{\mathsf T}A\rVert$ nhiều nhất là
 >
 > $$\Bigl(1+\sqrt{\tfrac k{p-1}}\Bigr)\sigma_{k+1}+\frac{e\sqrt{k+p}}p\Bigl(\sum_{j>k}\sigma_j^2\Bigr)^{1/2}.$$
 >
-> **Phép thử.** Nếu $QQ^{\mathsf T}A\ne A$, và $\boldsymbol\omega$ là một cột mới gồm các số chuẩn độc lập, thì $A\boldsymbol\omega-QQ^{\mathsf T}A\boldsymbol\omega\ne\mathbf 0$ với xác suất $1$.
+> **Phép thử.** Nếu $QQ^{\mathsf T}A\ne A$, và $\boldsymbol\omega$ là một cột mới gồm các số phân phối chuẩn độc lập, thì $A\boldsymbol\omega-QQ^{\mathsf T}A\boldsymbol\omega\ne\mathbf 0$ với xác suất $1$.
 
-Mỗi cột của $\Omega$ (đọc là "ô-mê-ga") là bộ số dùng để pha một bát, nên $A\Omega$ chứa các bát. Sai số là hệ số lớn nhất mà $A-QQ^{\mathsf T}A$ kéo dài một mũi tên. Chữ $e$ là số $2{,}718\ldots$ Khẳng định thứ nhất không cần $A$ phải tốt hay xấu: xác suất chỉ đến từ $\Omega$. Nó không nói rằng kết quả chắc chắn đúng. Trong thực tế ta tính có làm tròn, nên ta hỏi xem phần dư trong phép thử có nhỏ không, và thử vài lần.
+Mỗi cột của $\Omega$ (đọc là "ô-mê-ga") là bộ số dùng để trộn một bát, nên $A\Omega$ chứa các bát. Sai số là mức kéo dài lớn nhất của $A-QQ^{\mathsf T}A$. Chữ $e$ là số $2{,}718\ldots$ Khẳng định thứ nhất không cần $A$ phải tốt hay xấu: xác suất chỉ đến từ $\Omega$. Nó không nói rằng kết quả chắc chắn đúng. Trong thực tế ta tính có làm tròn, nên ta hỏi xem phần dư trong phép thử có nhỏ không, và thử vài lần.
 
 ## Sổ tay của Alice
 
@@ -150,16 +149,16 @@ Mỗi cột của $\Omega$ (đọc là "ô-mê-ga") là bộ số dùng để ph
 | Thử bằng $\boldsymbol\omega$ mới | Cái bát chỉ để thử | Có lý do để tin kết quả |
 | Bát thêm | Mười bát nữa để đối phó với bụi | Tới gần $\sigma_{k+1}$ |
 
-Người ta thu nhỏ những bảng lớn bằng cách này: một triệu bức ảnh, nhiệt độ của năm mươi năm, hay ai đã mua những gì. Chỉ phải nhìn cả bảng hai ba lần là xong.
+Người ta thu nhỏ những bảng lớn bằng cách này: một triệu bức ảnh, nhiệt độ của năm mươi năm, hay ai đã mua những gì. Chỉ cần đọc cả bảng vài lượt.
 
 ## Thử nghĩ xem
 
-1. Một bảng có $10^6$ dòng, $10^4$ cột và hạng $30$. Cần bao nhiêu bát pha bằng số chuẩn? Phải lưu bao nhiêu con số cho các bát, so với cả bảng?
+1. Một bảng có $10^6$ hàng, $10^4$ cột và hạng $30$. Cần bao nhiêu bát trộn bằng số phân phối chuẩn? Phải lưu bao nhiêu con số cho các bát, so với cả bảng?
 2. Có người gieo một viên xúc xắc đúng một lần rồi dùng số ấy cho mọi hũ, đến bát thứ hai lại làm y như vậy. Hỏng ở đâu?
-3. Bốn bát thử pha bằng xúc xắc đều không dư gì. Bạn của em bảo: "Thế là quy tắc được chứng minh rồi." Em trả lời thế nào, và với con số nào?
+3. Bốn bát thử trộn bằng xúc xắc đều không dư gì. Một người bạn bảo: "Thế là quy tắc được chứng minh rồi." Bạn trả lời thế nào, và với con số nào?
 
 ::: {.answers}
-**Lời giải.** 1. Ba mươi bát là đủ, với xác suất $1$. Chúng có $30\cdot10^6$ con số thay cho $10^{10}$, tức là $0{,}3$ phần trăm. 2. Trong mỗi bát, hũ nào cũng góp số thìa như nhau, nên cả hai bát đều là bội của tổng mọi cột. Chúng luôn nằm trên một đường thẳng. Mỗi hũ trong mỗi bát phải có lần gieo riêng. 3. Chưa phải là chứng minh. Nhưng một quy tắc sai chỉ lọt qua bốn bát thử với xác suất nhiều nhất là $\left(\frac16\right)^4=\frac1{1296}$. Nếu bạn ấy thấy chưa đủ thì cứ pha bát thứ năm.
+**Lời giải.** 1. Ba mươi bát là đủ, với xác suất $1$. Chúng có $30\cdot10^6$ con số thay cho $10^{10}$, tức là $0{,}3$ phần trăm. 2. Trong mỗi bát, hũ nào cũng góp số thìa như nhau, nên cả hai bát đều là bội của tổng mọi cột. Chúng luôn nằm trên một đường thẳng. Mỗi hũ trong mỗi bát phải có lần gieo riêng. 3. Chưa phải là chứng minh. Nhưng một quy tắc sai chỉ lọt qua bốn bát thử với xác suất nhiều nhất là $\left(\frac16\right)^4=\frac1{1296}$. Nếu người bạn kia thấy chưa đủ thì cứ trộn bát thứ năm.
 :::
 
 ## Ghi chú lịch sử
