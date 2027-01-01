@@ -1,10 +1,12 @@
 """The eight pictures of D11 10.1, drawn from the seven nails in sums.py."""
-from kit import cat, person
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import WALL
+import os
+import sys
 
-HADRISK = ('clara', dict(coat='#3f6f63', hair='#b9b2a6'))
-LOOP = '#b5452c'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from kit import cat, person
+from sheet import BLUE, GREY, ORANGE, Sheet, both
+from wall import HADRISK, LOOP, WALL, Wall
+
 TEXT = {
     'en': dict(
         four=['farthest left', 'lowest', 'farthest right', 'highest'], missing='not on the list', line='straight line', up='this way is "up" now',
@@ -31,34 +33,6 @@ TEXT = {
                 'Vòng dây năm đinh vẽ nhạt, vòng dây thứ hai đi từ F đến G rồi quay về',
                 'Sáu ô nối bằng mũi tên: bảy cây đinh, bốn hướng, một đường thẳng, một tam giác, xoay sợi dây, vòng dây thứ hai']),
 }
-SIDE = dict(A=(-20, 6), B=(0, 26), C=(20, 6), D=(16, -12), E=(-16, -12), F=(0, -16), G=(0, -16))
-
-
-class Wall:
-    """The squared wall on a sheet. (x0, y0) is the place of the corner with the numbers 0 and 0."""
-
-    def __init__(self, s, x0, y0, unit, grid=True):
-        self.s, self.x0, self.y0, self.u = s, x0, y0, unit
-        if grid:
-            s.rect(x0 - .7 * unit, y0 - 6.7 * unit, 10.4 * unit, 7.4 * unit, SAND, GREY, 1.2, r=4)
-            for i in range(10):
-                s.line(x0 + i * unit, y0 - 6.5 * unit, x0 + i * unit, y0 + .5 * unit, '#dcd5c4', 1)
-            for j in range(7):
-                s.line(x0 - .5 * unit, y0 - j * unit, x0 + 9.5 * unit, y0 - j * unit, '#dcd5c4', 1)
-
-    def __call__(self, p):
-        x, y = WALL[p] if isinstance(p, str) else p
-        return self.x0 + x * self.u, self.y0 - y * self.u
-
-    def nails(self, names='ABCDEFG', colour=INK, r=6, shift=None):
-        for n in names:
-            x, y = self(n)
-            self.s.dot(x, y, colour, r)
-            dx, dy = (shift or {}).get(n, SIDE[n])
-            self.s.text(x + dx, y + dy, n, colour, size=17, bold=True)
-
-    def loop(self, names, colour=LOOP, width=3.5, fill='none', opacity=1):
-        self.s.poly([self(n) for n in names], fill=fill, stroke=colour, width=width, opacity=opacity)
 
 
 def scene(t, num):

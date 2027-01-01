@@ -1,14 +1,11 @@
 """The numbers of D11 10.1: seven nails on a wall, the string round them, and the two tests for a nail."""
+import os
+import sys
 from itertools import combinations
 from math import gcd
 
-# place of each nail on the squared wall: squares from the left, squares from the bottom
-WALL = dict(A=(0, 1), B=(3, 0), C=(9, 1), D=(7, 6), E=(2, 5), F=(4, 3), G=(7, 3))
-
-
-def turn(p, q, r):
-    """More than 0 if r lies left of the line from p to q, less than 0 if it lies right, 0 if it lies on it. No length, no angle."""
-    return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from wall import WALL, hull, turn
 
 
 def line_past(name, wall):
@@ -59,7 +56,7 @@ if __name__ == '__main__':
         held, past = triangles(n, WALL), line_past(n, WALL)
         print(n, 'line', past, 'triangles', len(held), held)
         assert (past is None) == bool(held)
-    assert wrap('A', WALL) == list('ABCDE')
+    assert wrap('A', WALL) == list('ABCDE') and [WALL[n] for n in 'ABCDE'] == hull(WALL.values())
     # the line of the picture through E goes one square right and one square up; all others lie right of it
     assert all(turn(WALL['E'], (3, 6), WALL[n]) < 0 for n in WALL if n != 'E')
     print('fan from A:', [[n for n in 'FG' if in_triangle(WALL[n], *(WALL[c] for c in t))] for t in ('ABC', 'ACD', 'ADE')])
