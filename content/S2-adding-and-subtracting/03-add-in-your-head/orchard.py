@@ -49,10 +49,11 @@ def gilded(svg, n):
     return f'fill="{GOLD}"'.join(parts)
 
 
-def jonas(x, y, k, look=1, labels=('', ''), apples=(3, 2), mood='smile', yellow=0, eyes='open'):
+def jonas(x, y, k, look=1, labels=('', ''), apples=(3, 2), mood='smile', yellow=0, eyes='open', free=False):
     """Jonas as the lane draws him, with yellow apples in the tall basket and a hand on each handle, so that no hand is free.
 
-    mood: smile, flat or oh. yellow: so many of the apples that look out of the round basket are yellow. eyes: open, shut or peep."""
+    mood: smile, flat or oh. yellow: so many of the apples that look out of the round basket are yellow. eyes: open, shut or peep.
+    free: without arms and baskets, for a picture that draws his hands itself."""
     g = gilded(guest('jonas', x, y, k, look, apples=(apples[0], 0), labels=(labels[0], labels[1])), yellow)
     mouth = '<path d="M4 -110 q4 3 8 0" fill="none" stroke="#fff" stroke-width="2"/>'
     change = [('L-47 -85 L-53 -107', 'L-38 -84 L-52 -95', 2), ('<circle cx="-54" cy="-110" r="5.4"', '<circle cx="-53" cy="-96" r="5.4"', 1)]
@@ -66,6 +67,9 @@ def jonas(x, y, k, look=1, labels=('', ''), apples=(3, 2), mood='smile', yellow=
     for old, new, times in change:
         assert g.count(old) == times, old
         g = g.replace(old, new)
+    if free:
+        body = g[:g.index('</g></g>') + 8]
+        return re.sub(r'<path d="M-?15 -97 L[^>]*/>|<circle cx="-?5[34]" cy="-(?:96|110)"[^>]*/>', '', body)
     g += basket(x + 53 * k, y - 16 * k, .46 * k, 'tall', heaped=apples[1], label=labels[1], colour=GOLD)
     for hx, hy in ((-53, -97), (53, -110)):                 # the fingers round the handles
         g += ''.join(f'<path d="M{x + (hx + d) * k:.1f} {y + (hy - 4) * k:.1f} v{8 * k:.1f}" stroke="{kit.SKIN}" stroke-width="{3.6 * k:.1f}" stroke-linecap="round"/>'
@@ -137,12 +141,12 @@ def tag(s, x, y, words, size=34, wide=None):
     s.text(x, y + size * .36, words, size=size, bold=True)
 
 
-def board(s, x, y, words, w=380, h=116, size=92):
-    """The board with the number of apples; (x, y) is its upper left corner. Returns the middle of each digit."""
+def board(s, x, y, words, w=380, h=116, size=92, shift=0):
+    """The board with the number of apples; (x, y) is its upper left corner. shift: how far the number stands right of the middle. Returns the middle of each digit."""
     s.rect(x, y, w, h, '#c99a5c', DARK, 4, r=10)
     s.rect(x + 9, y + 9, w - 18, h - 18, CREAM, DARK, 2, r=6)
     step = size * .74
-    place = [(x + w / 2 + step * (i - (len(words) - 1) / 2), y + h / 2) for i in range(len(words))]
+    place = [(x + w / 2 + shift + step * (i - (len(words) - 1) / 2), y + h / 2) for i in range(len(words))]
     for c, (a, b) in zip(words, place, strict=True):
         s.text(a, b + size * .35, c, size=size, bold=True)
     return place
@@ -154,6 +158,24 @@ def thumb(s, x, y, k=1.0, side=1, length=100):
           f'<path d="M{length} -32 L8 -36 Q-40 -34 -40 0 Q-40 34 8 36 L{length} 34 Z" fill="{kit.SKIN}" stroke="{SKIN_EDGE}" stroke-width="3"/>'
           f'<path d="M-8 -22 Q-32 -20 -32 0 Q-32 20 -8 22 Q-1 0 -8 -22 Z" fill="#f9e6d4" stroke="{SKIN_EDGE}" stroke-width="2"/>'
           f'<path d="M48 -14 q6 13 0 26 M60 -12 q5 11 0 22" fill="none" stroke="{SKIN_EDGE}" stroke-width="2.4"/></g>')
+
+
+def grip(s, x, y, edge, side=1):
+    """A hand that holds a board at its edge: the fingers are behind it, and the broad thumb lies on it with its tip at (x, y). side: 1 for the right edge, -1 for the left one."""
+    e = abs(edge - x)
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({side} 1)" stroke-linejoin="round" stroke-linecap="round">'
+          f'<path d="M{e - 6} -34 L8 -36 Q-40 -34 -40 0 Q-40 34 8 36 L{e - 6} 36 Q{e} 46 {e + 14} 46 Q{e + 36} 44 {e + 37} 14 L{e + 37} -16 Q{e + 36} -44 {e + 14} -46 Q{e} -46 {e - 6} -34 Z" fill="{kit.SKIN}" stroke="{SKIN_EDGE}" stroke-width="3"/>'
+          f'<path d="M-8 -22 Q-32 -20 -32 0 Q-32 20 -8 22 Q-1 0 -8 -22 Z" fill="#f9e6d4" stroke="{SKIN_EDGE}" stroke-width="2"/>'
+          f'<path d="M26 -12 q6 12 0 24 M37 -10 q5 10 0 20" fill="none" stroke="{SKIN_EDGE}" stroke-width="2.4"/></g>')
+
+
+def crate(s, x, y, w=180, h=56):
+    """A wooden crate on which the board stands; (x, y) is its upper left corner."""
+    s.rect(x, y, w, h, '#b98a55', DARK, 3, r=3)
+    for i in (1, 2):
+        s.line(x + 3, y + h * i / 3, x + w - 3, y + h * i / 3, DARK, 2.4)
+    for d in (16, w - 16):
+        s.rect(x + d - 7, y, 14, h, '#a9713f', DARK, 2.4)
 
 
 def peg(x, y, k=1.0, colour='#d9a860', turn=0):
@@ -211,4 +233,4 @@ def puff(s, x, y, k=1.0):
 
 
 __all__ = ['GRASS', 'CLOTH', 'RED', 'GOLD', 'INK', 'RUST', 'WOOD', 'apple_tree', 'grove', 'grass',
-           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'bow', 'puff']
+           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'grip', 'crate', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'bow', 'puff']

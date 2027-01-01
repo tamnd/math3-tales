@@ -11,7 +11,7 @@ Jonas sells apples. Today he has counted every one of them, and painted the numb
 
 ![How many apples does Jonas have?](figs/01-en.svg)
 
-Now the whole lane is to know it. So he takes the board between his two thick thumbs and lifts it up.
+Now the whole lane is to know it. So he puts down his baskets. He takes the board in both hands, with his two thick thumbs in front, and lifts it up.
 
 "Forty-seven," reads Oliver.
 
@@ -19,11 +19,11 @@ Now the whole lane is to know it. So he takes the board between his two thick th
 
 ![Where have the other apples gone?](figs/02-en.svg)
 
-Alice walks up to Jonas and lifts the thumb behind the 7. There is the 0, and it is a little flat. Four hundred and seventy. Nobody has taken anything.
+Alice walks up to Jonas and lifts his thumb, the one next to the 7. There is the 0, and it is a little flat. Four hundred and seventy. Nobody has taken anything.
 
 "So forty-seven was nonsense," says Oliver.
 
-Alice is not so sure. She lets the thumb go down again and looks into the grass. There lie the apples, ten in each small basket, and ten small baskets in each full row.
+Alice is not so sure. She puts his thumb back in its place and looks into the grass. There lie the apples, ten in each small basket, and ten small baskets in each full row.
 
 ![What are there forty-seven of?](figs/03-en.svg)
 
@@ -35,7 +35,7 @@ Then Jonas brings five more small baskets, full of yellow apples. Oliver takes t
 
 ![Which five has Oliver painted?](figs/04-en.svg)
 
-Jonas lays five single apples in the grass, next to the five small baskets. Oliver looks from one five to the other. He has painted the small one.
+Jonas lays five single apples in the grass, next to the five small baskets. Oliver looks from the apples to the baskets. His 5 on the board means five apples, and not five baskets!
 
 *Say what you count: apples or baskets.*
 
@@ -43,7 +43,7 @@ So he paints the 0 back again, and Jonas lays his thumb on it. Now they all coun
 
 ![How many small baskets are there now?](figs/05-en.svg)
 
-Three of the new ones fill up the row, and two begin another. Forty-seven and five is fifty-two. Oliver paints the 52 in front of the thumb, and he takes care not to paint the thumb as well.
+Three of the new ones fill up the row, and two begin another. Forty-seven and five is fifty-two. Oliver paints 52 over the 47, right up to the thumb. He takes care not to paint the thumb as well.
 
 ![What will the board say without the thumb?](figs/06-en.svg)
 
@@ -51,45 +51,53 @@ Three of the new ones fill up the row, and two begin another. Forty-seven and fi
 
 Five hundred and twenty. Jonas counts it out once more: fifty-two small baskets, and ten apples in each.
 
-Then he looks at his thumb. There is a 0 on it.
+Then he looks at his thumb.
+
+![What is that on his thumb?](figs/07-en.svg)
+
+It is a 0. The paint was still wet.
 
 ::: {.verse}
 **Thumb Away**
 
-| The thumb comes down upon the zero.
-| Now count the baskets like a hero.
-| Add five of them, and then be quick:
-| the thumb goes up, and that's the trick.
-| But put the five where zero stood,
-| and you count apples. Not so good!
+| Thumb down, and forty-seven's there:
+| the baskets Jonas has to spare.
+| Bring five. That's fifty-two in all.
+| Thumb up! The zero, round and small,
+| has turned the baskets, red and gold,
+| to apples, waiting to be sold.
 :::
 
 ## Now you
 
-Write the number 360 on a sheet of paper, as large as you can. Take some slips of paper too.
+Write the number 320 on a sheet of paper, as large as you can. Take some slips of paper too.
 
-![What does the number say now, and what is there so many of?](figs/07-en.svg)
+![Which number do you read now?](figs/08-en.svg)
 
 1. Lay your thumb on the 0. Read the number aloud, and say "tens" after it.
-2. Add four tens. Write the new number on a slip and lay it over the old one. The thumb stays where it is.
+2. Add two tens. Write the new number on a slip and lay it over the old one. The thumb stays where it is.
 3. Before you lift your thumb: say what you will see.
 
-Is it right? Count on from 360 in tens, four times. Then take a new number with a 0 at the end, and begin again.
+Is it right? Count on from 320 in tens, twice. Then lay your thumb on the 0 again, and take three tens away.
+
+Do you want a hard one? Begin with 360 and add four tens.
 
 ## The mathematical secret
 
-> If a number has a 0 at the end, cover the 0, and you read how many tens it has. Then you add or take away tens, as if they were apples. In the end the 0 comes back, because you wanted to know the apples.
+> If a number has a 0 at the end, cover the 0, and you read how many tens it has. Then you add tens to the tens, or take tens away from the tens. In the end the 0 comes back, and you read how many single things there are.
 
 470 is 47 tens. 47 tens and 5 tens are 52 tens, and that is 520. We write 470 + 50 = 520.
+
+Taking away works in the same way. 52 tens take away 2 tens are 50 tens: 520 − 20 = 500.
 
 ## Think about it
 
 1. Jonas has 530 apples and sells six small baskets. What does the board say then?
 2. How many apples are missing from 470 to 500? And then up to 520?
-3. Euclid sits down in front of the board, just before the 5 of 520. Now one reads 20. Has Jonas lost any apples?
+3. Euclid sits down on the crate, right in front of the 5 of 520. Now one reads 20. Has Jonas lost any apples?
 
 ::: {.answers}
-**Answers.** *Now you.* The sheet says 36, and that is 36 tens. Four tens more are 40 tens, so the sheet says 400. 1. It is 53 tens, and six go away. 47 tens stay, so the board says 470. 2. Thirty are missing up to 500, and then twenty more. Together that is 50, five small baskets. 3. No. The apples do not care who sits in front of the board.
+**Answers.** *Now you.* You read 32, and that is 32 tens. Two tens more are 34 tens, so you see 340. Take three tens away, and 31 tens are left: 310. The hard one: 36 tens and 4 tens are 40 tens. Under the thumb there is one more 0, so you see 400. 1. It is 53 tens, and six go away. 47 tens stay, so the board says 470. 2. Thirty are missing up to 500, and then twenty more. Together that is 50, five small baskets. 3. No. The apples do not care who sits in front of the board.
 :::
 
 ## For the grown-up
@@ -102,6 +110,6 @@ Is it right? Count on from 360 in tens, four times. Then take a new number with 
 
 ## History notes
 
-**A number without a zero.** About four thousand years ago people in Babylon, in what is now Iraq, pressed their numbers into soft clay. They had no sign for an empty place at the end. So 1 and 60 looked just the same. The reader had to guess from the story which one was meant. With a zero at the end, as on Jonas's board, nobody has to guess.
+**A number without a zero.** About four thousand years ago people in Babylon, in what is now Iraq, pressed their numbers into soft clay. We make a new bundle when we have ten. They made one when they had sixty, and for a bundle of sixty they used the same sign as for 1. They had no zero to put after it. So 1 and 60 looked just the same. The reader had to guess from the story which one was meant. With a zero at the end, as on Jonas's board, nobody has to guess.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Babylonian numerals", MacTutor History of Mathematics, University of St Andrews, opened on 1 January 2027.*
