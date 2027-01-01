@@ -16,9 +16,9 @@ TEXT = {
     "vi": dict(
         sep=";", d1="khoảng cách 1", d2="khoảng cách 2", a1="quay khoảng 0{,}4", a2="quay khoảng 0{,}2", step="bước 0{,}4", start="bắt đầu, độ cao 0", floor="một tầng: 2π", pole="cột",
         rounds="số vòng", way="đường đi", first="vòng thứ nhất", second="vòng thứ hai", back="ngược lại một vòng", end="cuối: 1",
-        road=[("Sợi len", "góc quay của một bước nhỏ"), ("Gió quay", "mạnh 1/r"), ("Qua phép thử", "mà mỗi vòng vẫn cho 2π"),
+        road=[("Sợi len", "góc quay của một bước nhỏ"), ("Gió góc", "mạnh 1/r"), ("Qua phép thử", "mà mỗi vòng vẫn cho 2π"),
               ("Cầu thang xoắn", "thiếu một điểm"), ("Hàng rào cây", "quả đồi trở lại"), ("Số vòng quấn", "tròn vòng, có kèm dấu")],
-        t1="Cùng một bước ở hai khoảng cách", t2="Gió quay", t3="Cầu thang xoắn quanh cột", t4="Góc quay của sợi len trong một buổi sáng",
+        t1="Cùng một bước ở hai khoảng cách", t2="Gió góc", t3="Cầu thang xoắn quanh cột", t4="Góc quay của sợi len trong một buổi sáng",
         t5="Một đường đi và ba cây cột", t6="Con đường đã đi"),
 }
 
@@ -48,7 +48,11 @@ def draw(lang, t, num):
 
     # 2. the wind of the turn
     s = Sheet(700, 470)
-    p = s.plane(350, 245, 62, (-4, 4), (-3, 3), num=num, names=("x", "y"))
+    p = s.plane(350, 235, 62, (-4, 4), (-3, 3), names=("x", "y"), numbers=False)
+    for i in range(-4, 5):
+        s.text(p(i, 0)[0], 450, num(i), GREY, size=14)
+    for i in range(-3, 4):
+        s.text(78, p(0, i)[1] + 5, num(i), GREY, at="end", size=14)
     for i in range(-4, 5):
         for k in range(-3, 4):
             if (i, k) != (0, 0):
@@ -127,14 +131,21 @@ def draw(lang, t, num):
     s.curve([m(*loop(2 * pi * k / 240)) for k in range(241)], INK, 3.2)
     for k in (18, 78, 120, 162, 222):
         s.arrow(*m(*loop(2 * pi * k / 240)), *m(*loop(2 * pi * (k + 3) / 240)), INK, 3, head=14)
-    for ((x, y), number), colour, up in zip(POLES, (BLUE, ORANGE, '#5b8c3a'), (0, 12, -12), strict=True):
+    for ((x, y), number), colour, up in zip(POLES, (BLUE, ORANGE, '#5b8c3a'), (0, 20, -20), strict=True):
         a, b = m(x, y)
         s.line(a, b + up, 640, b + up, colour, 1.6, dash='6 5')
         if up:
             s.line(a, b, a, b + up, colour, 1.6)
+        # the crossings that one sees along this line, with their signs
+        ring = [m(*loop(2 * pi * (k + .5) / 960)) for k in range(961)]
+        for (u0, v0), (u1, v1) in zip(ring, ring[1:], strict=False):
+            if (v0 - b - up) * (v1 - b - up) < 0 and u0 > a:
+                left = v1 > v0
+                s.dot(u0, b + up, colour, 4)
+                s.text(u0 + (-5 if left else 6), b + up - 5, num(-1 if v1 > v0 else 1, 0, sign=True), colour=colour, bold=True, size=14, at='end' if left else 'start')
         s.dot(a, b, colour, 9)
-        s.text(*{0: (a - 24, b + 9), 12: (a, b + 38), -12: (a, b - 24)}[up], num(number), colour=colour, bold=True, size=24)
-        s.text(a, {0: 285, 12: 285, -12: 250}[up], pair(t, num, x, y), size=14)
+        s.text(*{0: (a - 24, b + 9), 20: (a, b + 46), -20: (a, b - 30)}[up], num(number), colour=colour, bold=True, size=24)
+        s.text(a, {0: 285, 20: 285, -20: 250}[up], pair(t, num, x, y), size=14)
     s.save("05", lang, t["t5"])
 
     s = Sheet(700, 210)
