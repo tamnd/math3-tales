@@ -40,12 +40,12 @@ def scissors(x, y, turn=0, k=1.0):
 
 
 TEXT = {
-    'en': dict(start='Start', p1='Seventeen loose eggs, a plate with a question mark, and an empty box with six nests', p2='Three cards with 17, 24 and 26, a dice that shows five, and a track with fifteen squares',
+    'en': dict(start='Start', p1='Seventeen loose eggs, a plate with a question mark, and three empty boxes with six nests each', p2='Three cards with 17, 24 and 26, a dice that shows five, and a track with fifteen squares that turns back after square 8',
                p3='An egg box without its lid: one of the six hollows is cut off, and scissors lie beside it', p4='Three goslings and ten cabbage leaves', p5='A chalk line with the numbers 0, 5, 10, 15, 20 and 25, and an egg between 20 and 25 at 23',
-               p6='Four plates with the letters A, B, C and D. A has two eggs, B has six, C has four and D has none', p7='Five closed egg boxes and two loose eggs', p8='Seventeen hens and one crate', p9='Plates for 12 to 17 eggs: none, one, two, none, and then two question marks'),
-    'vi': dict(start='Đi', p1='Mười bảy quả trứng rời, chiếc đĩa có dấu hỏi, và một hộp trống có sáu ổ', p2='Ba tấm thẻ ghi 17, 24 và 26, con xúc xắc ra mặt năm, và đường đua mười lăm ô',
+               p6='Four plates with the letters A, B, C and D. A has two eggs, B has six, C has four and D has none', p7='Five closed egg boxes and two loose eggs', p8='Seventeen hens and one crate with five openings', p9='Plates for 12 to 17 eggs: none, one, two, none, and then two question marks'),
+    'vi': dict(start='Xuất phát', p1='Mười bảy quả trứng rời, chiếc đĩa có dấu hỏi, và ba hộp trống, mỗi hộp có sáu ổ', p2='Ba tấm thẻ ghi 17, 24 và 26, con xúc xắc ra mặt năm, và đường đua mười lăm ô, qua ô số 8 thì vòng ngược lại',
                p3='Vỉ trứng không nắp: một trong sáu hõm đã được cắt rời, chiếc kéo nằm bên cạnh', p4='Ba chú ngỗng con và mười lá bắp cải', p5='Vạch phấn có các số 0, 5, 10, 15, 20, 25, và một quả trứng ở chỗ số 23, giữa 20 và 25',
-               p6='Bốn chiếc đĩa A, B, C, D. Đĩa A có hai quả trứng, đĩa B sáu quả, đĩa C bốn quả, đĩa D trống', p7='Năm hộp trứng đóng nắp và hai quả trứng rời', p8='Mười bảy cô gà mái và một chiếc lồng', p9='Đĩa ứng với 12 đến 17 quả trứng: 0, 1, 2, 0 quả, rồi hai dấu hỏi'),
+               p6='Bốn chiếc đĩa A, B, C, D. Đĩa A có hai quả trứng, đĩa B sáu quả, đĩa C bốn quả, đĩa D trống', p7='Năm hộp trứng đóng nắp và hai quả trứng rời', p8='Mười bảy cô gà mái và một chiếc lồng có năm khoang', p9='Đĩa ứng với 12 đến 17 quả trứng: 0, 1, 2, 0 quả, rồi hai dấu hỏi'),
 }
 
 
@@ -57,7 +57,8 @@ def draw(lang, t, num):
         s.add(egg(46 + 44 * (i % 10), 54 + 52 * (i // 10), 1.1))
     plate(s, 590, 100, 0, 1.05)
     s.text(590, 122, '?', RUST, size=62, bold=True)
-    egg_box(s, 108, 256, .9, 0)
+    for x in (108, 262, 416):
+        egg_box(s, x, 256, .9, 0)
     s.save('01', lang, t['p1'])
 
     # 2: the game
@@ -67,10 +68,10 @@ def draw(lang, t, num):
         card(s, x, 92, n)
     s.add(dice(560, 92, 5, 1.1))
     for i in range(15):
-        x, y = 128 + 64 * (i % 8), 196 + 62 * (i // 8)
+        x, y = 128 + 64 * (i if i < 8 else 15 - i), 196 + 62 * (i // 8)
         s.rect(x, y, 60, 54, '#fffdf7' if i < 14 else GOLD, INK, 2, r=5)
         s.text(x + 30, y + 37, i + 1, size=27, bold=True)
-    s.text(78, 231, t['start'], size=24, bold=True)
+    s.text(78, 231, t['start'], size=19, bold=True)
     s.dot(54, 254, RUST, 11)
     s.dot(88, 254, BLUE, 11)
     s.save('02', lang, t['p2'])
@@ -128,8 +129,8 @@ def draw(lang, t, num):
         s.add(hen(50 + 74 * (i % 9) + 37 * (i // 9), 84 + 82 * (i // 9), .74, 1, ('brown', 'white', 'grey')[i * 2 % 3 if i % 4 else 0]))
     s.rect(236, 218, 228, 128, '#8a6236', INK, 2.6, r=5)
     s.rect(246, 230, 208, 104, '#3f3225')
-    for x in range(258, 454, 38):
-        s.rect(x, 226, 10, 112, WOOD, INK, 1.4)
+    for i in range(4):                                       # four bars, so five openings of 33.6
+        s.rect(round(279.6 + 43.6 * i, 1), 226, 10, 112, WOOD, INK, 1.4)
     for y in (218, 334):
         s.rect(230, y, 240, 14, WOOD, INK, 2, r=3)
     s.save('08', lang, t['p8'])

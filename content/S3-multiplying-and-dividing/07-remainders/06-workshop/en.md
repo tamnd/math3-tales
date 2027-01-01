@@ -30,8 +30,8 @@ In this race only what is left over helps you forward.
 **Before you begin.** Write the numbers 10 to 30 on 21 slips of paper. Mix them and lay them in a pile, face down. Turn over the first three and lay them side by side. Draw a track with 15 squares. Each of you puts a button before square 1. The younger one begins.
 
 1. Throw the dice. It says how many go into one bag.
-2. Choose one of the three open numbers, and divide it by the number on the dice. Beans may help.
-3. What is left over is the number of your steps.
+2. Choose one of the three open numbers, and divide it by the number on the dice. Beans help when the number is large.
+3. What is left over is the number of your steps. Is nothing left over? Then you stay where you are.
 4. Put the slip under the pile, and turn over a new one. Now it is the other one's turn.
 
 Whoever first reaches square 15, or goes past it, has won. In the next race the other one begins.
@@ -48,7 +48,7 @@ Take an empty, clean egg box. An adult cuts off the lid, and then one of the hol
 
 Try it. Take a handful of beans or buttons and lay them in heaps of six. Put each one that is left over into a hollow of its own. Do this with five different handfuls. Is there ever one that finds no place?
 
-If your egg box has ten hollows, cut off one as well, and pack in tens.
+If your egg box has ten hollows, cut off one as well, and pack in tens. With twelve hollows you cut off one and pack in twelves.
 
 ## Puzzles
 
@@ -78,7 +78,7 @@ There are eight puzzles. They can wait for you, and they need not all be done to
 
 - A: 22 children sit down on benches, and there is room for four on each. How many benches do they need?
 - B: Four friends share 22 buttons, and all get the same. How many buttons are left over?
-- C: A bun costs 4 shells, and Alice has 22 shells. How many buns can she buy?
+- C: A toy cart needs 4 wheels, and Alice has 22 wheels. How many carts can she finish?
 
 **7. Plates in a row.** Today everything is packed in threes. Beside each plate stands the number of eggs that there were.
 
@@ -87,27 +87,27 @@ There are eight puzzles. They can wait for you, and they need not all be done to
 **8. Pim's number.** Pim has fewer than 20 eggs in his basket. "If I pack them in sixes, nothing is left over," he says. "If I pack them in fives, two are left over." How many eggs are in the basket?
 
 ::: {.answers}
-**Answers.** 1. Each one gets 3 leaves, and 1 is left over. 2. At 20. Four bags are full, and 3 eggs are left over: 23 ÷ 5 = 4 r 3. 3. Plate B. Six eggs are enough for one more bag, and then 1 egg is left. 4. There are 32. Five sixes are 30, and 2 more are 32: 32 ÷ 6 = 5 r 2. 5. Four crates. Three are full, and the last two hens need one too. 6. C has the answer 5, A has 6, and B has 2. 7. For 16 there is 1 egg on the plate, and for 17 there are 2. For 20 there are 2 as well, because 18 fill six bags. 8. Twelve. In sixes one can pack 6, 12 or 18. In fives, 6 leaves 1, 12 leaves 2, and 18 leaves 3.
+**Answers.** 1. Each one gets 3 leaves, and 1 is left over. 2. At 20. Four bags are full, and 3 eggs are left over: 23 ÷ 5 = 4 r 3. 3. Plate B. Six eggs are enough for one more bag, and then 1 egg is left. 4. There are 32. Five sixes are 30, and 2 more are 32: 32 ÷ 6 = 5 r 2. 5. Four crates. Three are full, and the last two hens need one too. 6. C has the answer 5, A has 6, and B has 2. 7. For 16 there is 1 egg on the plate, and for 17 there are 2. For 20 there are 2 as well, because 18 fill six bags. 8. Twelve. Only 6, 12 and 18 eggs fill boxes of six with nothing left over. In fives, 6 leaves 1, 12 leaves 2, and 18 leaves 3.
 :::
 
 ## For the grown-up
 
 **For one sitting.** Choose one thing: the packing, the race, the plate, or two or three of the puzzles. One race takes about a quarter of an hour. Stop while it is still fun.
 
-**What you will see.** From 17 to 24 eggs in sixes, the plate shows 5, 0, 1, 2, 3, 4, 5, 0, and for 25 it shows 1. The rest grows by one each time. When it would reach six, a box is full and it begins again. With boxes of five it begins again earlier, and 4 is the most. In the picture of the race, 24 is the best number: 17 leaves 2, 24 leaves 4, and 26 leaves 1. With a one on the dice nothing is ever left over, because bags of one use up every egg.
+**What you will see.** From 17 to 24 eggs in sixes, the plate shows 5, 0, 1, 2, 3, 4, 5, 0, and for 25 it shows 1. The rest grows by one each time. When it would reach six, a box is full and it begins again. With boxes of five it begins again earlier, and 4 is the most. In the picture of the race, 24 is the best number: 17 leaves 2, 24 leaves 4, and 26 leaves 1. On the plate from the egg box each bean finds a hollow, because six left over would be a new heap. With a one on the dice nothing is ever left over, because bags of one use up every egg.
 
 **What you prepare.** You cut the egg box, because the card is tough and the scissors can slip. Take a clean box, and let everybody wash their hands afterwards. Beans and buttons are not for brothers and sisters who still put things into their mouths.
 
-**If it goes wrong.** In the race your child may take the number of bags as its steps, because this number comes first. Ask: "What is lying on the plate?" The rest must lie there where one can see it, and then the steps are clear. In the fifth puzzle many children say three. Then ask: "Who stays at home?"
+**If it goes wrong.** In the race your child may take the number of bags as its steps, because this number comes first. Ask: "What is lying on the plate?" Let the rest lie where your child can see it, and then the steps are clear. In the fifth puzzle your child may say three. Then ask: "Who stays at home?"
 
 ## The notebook of the chapter
 
 | The tale | Think of | What it says |
 | --- | --- | --- |
-| The Egg Nobody Gets | The egg in the middle | A round starts only if it can reach everybody. |
+| The Egg Nobody Gets | The egg in the middle | Before each round ask: is there enough for everybody? |
 | Nobody Wrote Down the Five | Pim's book | Write both numbers: the full boxes and the remainder. |
-| The Plate with Four Hollows | The plate | If the rest could fill a bag, it is not the rest yet. |
-| Four Eggs That Nobody Has Laid | The line of sixes | Go to the last number that does not go past yours. |
+| The Plate with Four Hollows | The plate | Can the rest fill a bag? Then fill it. |
+| One Egg Too Few | The line of sixes | Stop at the last number before you would go past yours. |
 | Two Eggs in the Rain | Bag number seven | First work it out, and then ask what you wanted to know. |
 
 ::: {.verse}
@@ -115,8 +115,8 @@ There are eight puzzles. They can wait for you, and they need not all be done to
 
 | Round by round. One egg stays here?
 | Write it down, and write it clear.
-| Does the plate run over? Then
-| pack a bag and look again.
+| Eggs that roll and find no bed
+| go into a bag instead.
 | Past your number? Just step back
 | to the last stop on the track.
 | And before you close the door,
@@ -127,4 +127,4 @@ There are eight puzzles. They can wait for you, and they need not all be done to
 
 Pim shuts the hen house and hangs up the lamp. Then something rumbles in the yard. It is Quin with his cart, and his donkey has a letter under the halter.
 
-The letter comes from a ship. The cook orders eggs, and so many of them that they do not fit on Pim's table. What does one do with an order that is larger than the table?
+The letter comes from a ship. The cook orders eggs, and so many of them that they do not fit on Pim's table. What would you do with an order that is larger than the table?
