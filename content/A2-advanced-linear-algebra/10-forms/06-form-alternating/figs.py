@@ -6,7 +6,7 @@ from sums import FIELD, FOUR, RODS, SPACE, U, V, area, form, pairs
 
 TEXT = {
     'en': dict(
-        one='from u to v', two='from v to u', plus='counts plus', minus='counts minus', field='field: 8', light='light along', a='(3, −2, 1)',
+        one='from u to v', two='from v to u', plus='counts plus', minus='counts minus', field='field: 8', light='along the light', sun='light', a='(3, −2, 1)',
         u='(1, 0, 0)', v='(0, 0, 2)', shadow='shadow', read='reading 4 = √14 · 1.07', none='no shadow',
         before='before', after='after', rods=['(1, 0), (0, 1)', '(2, 1), (1, 1)', '(2, 0), (1, 1/2)'], tag='area 1',
         road=[('Not broken', 'it compares two'), ('Signed area', 'left turn plus'), ('Field', 'minus cuts off'),
@@ -18,7 +18,7 @@ TEXT = {
                 'Three parallelograms with the area 1',
                 'Six steps from a dial at zero to the rank']),
     'vi': dict(
-        one='từ u sang v', two='từ v sang u', plus='tính là cộng', minus='tính là trừ', field='thửa ruộng: 8', light='nắng chiếu theo', a='(3; −2; 1)',
+        one='từ u sang v', two='từ v sang u', plus='tính là cộng', minus='tính là trừ', field='thửa ruộng: 8', light='dọc theo tia nắng', sun='nắng', a='(3; −2; 1)',
         u='(1; 0; 0)', v='(0; 0; 2)', shadow='cái bóng', read='số chỉ 4 = √14 · 1,07', none='không có bóng',
         before='trước', after='sau', rods=['(1; 0), (0; 1)', '(2; 1), (1; 1)', '(2; 0), (1; 1/2)'], tag='diện tích 1',
         road=[('Có hỏng đâu', 'máy so hai mũi tên'), ('Diện tích có dấu', 'rẽ trái là cộng'), ('Thửa ruộng', 'phần trừ cắt bớt'),
@@ -130,8 +130,11 @@ def shadow(t, num):
     s.text(at(u)[0] - 12, at(u)[1] + 8, t['u'], at='end', bold=True)
     s.text(at(v)[0] - 95, at(v)[1] - 8, t['v'], bold=True)
     s.text((at(o, False)[0] + at(w, False)[0]) / 2, (at(o, False)[1] + at(w, False)[1]) / 2 + 6, t['shadow'], bold=True)
-    s.text(530, 30, t['read'], bold=True, size=17)
-    s.arrow(520, 285, 520, 135, ORANGE, 5, head=15)
+    s.text(500, 30, t['read'], bold=True, size=17)
+    for x in (625, 650, 675):
+        s.arrow(x, 62, x, 140, ORANGE, 2.5, head=10)
+    s.text(650, 50, t['sun'])
+    s.arrow(520, 285, 520, 135, INK, 5, head=15)
     s.dot(520, 288, INK, 5)
     s.text(520, 100, t['light'])
     s.text(520, 121, t['a'], bold=True)
