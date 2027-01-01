@@ -6,7 +6,7 @@ from sums import BOX, BOXES, LIMIT, SMALL_FIRST, WHEEL, WHEEL_FIRST, fl
 BRASS = '#c9a24a'
 TEXT = {
     'en': dict(
-        true='true number', shown='in the window', lost='lost', tens='tens', gap='gap', 
+        true='true number', shown='in the window', lost='lost', tens='tens', gap='gap',
         was='was', half='1005 is half-way', here='true sum 1004', boxes='boxes', weight='kilograms', real='true load', big='wheel first', small='boxes first',
         limit='the lift carries 1200', gate='gate', stamps=['1 stamp', '2 stamps', '3 stamps'], sum='sum',
         paper='On paper', engine='In the engine', same='equal digits', differ='where they differ', diff='difference',
@@ -20,7 +20,7 @@ TEXT = {
                 'The wheels 1234 and 1226 on paper with the difference 8, and both as 1230 in the engine with the difference 0',
                 'Six steps: three digits, one turn, large first, small first, n stamps, subtraction']),
     'vi': dict(
-        true='số thật', shown='trong ô kính', lost='bị mất', tens='chục', gap='khoảng', 
+        true='số thật', shown='trong ô kính', lost='bị mất', tens='chục', gap='khoảng',
         was='vốn là', half='1005 ở chính giữa', here='tổng đúng 1004', boxes='số hộp', weight='ki-lô-gam', real='tải trọng thật', big='bánh xe trước', small='hộp trước',
         limit='thang chở được 1200', gate='cửa', stamps=['1 con dấu', '2 con dấu', '3 con dấu'], sum='tổng',
         paper='Trên giấy', engine='Trong máy', same='chữ số giống nhau', differ='chỗ khác nhau', diff='hiệu',
