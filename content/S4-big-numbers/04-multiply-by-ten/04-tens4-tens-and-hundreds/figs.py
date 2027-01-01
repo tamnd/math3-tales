@@ -5,23 +5,23 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).parents[1]))
 
 import kit
-from landing import head, waves
+from landing import waves
 from lighthouse import RUST, crate, guest, roll, room, tin
-from peppermint import captain, counter, paper, sailor
+from peppermint import captain, counter, in_boots, paper, rower, sailor, sailor_side
 from sheet import Sheet, both
 from sums import CRATES, ROLLS, ROWER_ROWS, ROWS, SAILORS, TINS, TINS_FOR_ROWERS
 
 TEXT = {
     'en': dict(
-        each='for each', t1='Thirty sailors crowd together in front of the counter. Beside them are four tins: that is what each one wants.', t2='Ten sailors in a row, and above each of them one tin',
+        each='for each', t1='Thirty sailors in big boots crowd together in front of the counter. Beside them are four tins: that is what each one wants.', t2='Ten sailors in a row, and above each of them one tin',
         t3='Ten sailors in a row with four tins above each. Each of the four rows of ten tins has an arrow to a crate.', t4='Three rows of ten sailors, and beside each row four crates',
-        t5="Five rows of ten rowers, seen from above. Each one wants four rolls. On Alice's paper stands 200.", t6='Five rows of ten rowers, and beside each row four tins',
-        t7='A captain with a paper that says 11 970. Thirty sailors look out to sea, and each one has a round cheek.', t8='Squared paper: two rows of ten crosses, and a frame with a question mark beside each row'),
+        t5="Five rows of ten rowers with knitted caps. Each one wants four rolls. On Alice's paper stands 200.", t6='Five rows of ten rowers, and beside each row four tins',
+        t7='A captain with a paper that says 11 970. Thirty sailors turn away from him and look out to sea, and each one has a round bump in the cheek.', t8='Squared paper: two rows of ten crosses, and a frame with a question mark beside each row'),
     'vi': dict(
-        each='mỗi người', t1='Ba mươi thủy thủ chen chúc trước quầy. Bên cạnh là bốn cái hộp: mỗi người muốn mua chừng ấy.', t2='Mười thủy thủ đứng thành một hàng, phía trên mỗi người có một hộp',
+        each='mỗi người', t1='Ba mươi thủy thủ đi ủng to chen chúc trước quầy. Bên cạnh là bốn cái hộp: mỗi người muốn mua chừng ấy.', t2='Mười thủy thủ đứng thành một hàng, phía trên mỗi người có một hộp',
         t3='Mười thủy thủ đứng thành một hàng, phía trên mỗi người có bốn hộp. Mỗi dãy mười hộp có một mũi tên chỉ sang một cái thùng.', t4='Ba hàng thủy thủ, mỗi hàng mười người, cạnh mỗi hàng có bốn thùng',
-        t5='Năm hàng tay chèo nhìn từ trên xuống, mỗi hàng mười người. Mỗi người muốn bốn thỏi. Tờ giấy của Alice ghi 200.', t6='Năm hàng tay chèo, mỗi hàng mười người, cạnh mỗi hàng có bốn hộp',
-        t7='Một thuyền trưởng cầm tờ giấy ghi 11 970. Ba mươi thủy thủ nhìn ra biển, má người nào cũng phồng lên.', t8='Giấy kẻ ô: hai hàng dấu nhân, mỗi hàng mười dấu, cạnh mỗi hàng có một khung ghi dấu hỏi'),
+        t5='Năm hàng tay chèo đội mũ len, mỗi hàng mười người. Mỗi người muốn bốn thỏi. Tờ giấy của Alice ghi 200.', t6='Năm hàng tay chèo, mỗi hàng mười người, cạnh mỗi hàng có bốn hộp',
+        t7='Một thuyền trưởng cầm tờ giấy ghi 11 970. Ba mươi thủy thủ quay đi nhìn ra biển, má người nào cũng phồng lên một cục tròn.', t8='Giấy kẻ ô: hai hàng dấu chéo, mỗi hàng mười dấu, cạnh mỗi hàng có một khung ghi dấu hỏi'),
 }
 
 
@@ -29,15 +29,12 @@ def draw(lang, t, num):
     s = Sheet(700, 440)
     room(s, 200, 330, None)
     crowd = []
-    for r, (m, y) in enumerate(((9, 196), (11, 272), (10, 350))):
+    for r, (m, y) in enumerate(((10, 232), (10, 322), (10, 412))):
         for i in range(m):
-            crowd.append((y + (-20, 6, -8, 14)[(i * 5 + r * 3) % 4], 34 + 420 / (m - 1) * i + (-9, 8, 3, -4)[(i * 3 + r) % 4], len(crowd)))
+            crowd.append((y + (-14, 6, -6, 12)[(i * 5 + r * 3) % 4], 30 + 45 * i + (-4, 5, 2, -3)[(i * 3 + r) % 4] + 12 * (r % 2), len(crowd)))
     assert len(crowd) == SAILORS
     for y, x, i in sorted(crowd):
-        s.rect(x - 17, y - 2, 34, 62, '#fffdf7', '#1d2533', 2, r=6)
-        for u in (14, 26, 38):
-            s.line(x - 16, y + u, x + 16, y + u, '#2f63a8', 4)
-        s.add(sailor(x, y, .88, i))
+        s.add(in_boots(x, y, .84, i))
     s.add(guest('yola', 596, 372, 1.3, -1))
     counter(s, 496, 356, 200, 66)
     for i in range(TINS):
@@ -82,44 +79,41 @@ def draw(lang, t, num):
     def rowers(y):
         for j in range(ROWER_ROWS):
             for i in range(10):
-                s.add(head(30 + 38 * i, y + 58 * j, 1, i * 3 + j * 2))
+                s.add(rower(28 + 39 * i, y + 62 * j, .8, i + 10 * j))
 
-    s = Sheet(700, 330)
-    s.rect(0, 0, 700, 330, '#dcbb8c')
-    for y in (66, 132, 198, 264):
-        s.line(0, y, 700, y, '#c29c68', 2)
-    rowers(50)
-    s.rect(414, 22, 122, 176, '#fff8e6', '#c9b88f', 2, r=12)
+    s = Sheet(700, 340)
+    s.rect(0, 0, 700, 340, '#dff0e0')
+    rowers(66)
+    s.rect(408, 22, 142, 176, '#fff8e6', '#c9b88f', 2, r=12)
     for i in range(ROLLS):
-        s.add(roll(475, 64 + 30 * i, 1))
-    s.text(475, 184, t['each'], size=22, bold=True)
+        s.add(roll(479, 64 + 30 * i, 1))
+    s.text(479, 184, t['each'], size=22, bold=True)
     s.add(kit.person('alice', 626, 312, 1.45, -1))
     paper(s, 414, 222, 130, 80, ['200'], size=48)
     s.save('05', lang, t['t5'])
 
-    s = Sheet(700, 330)
-    s.rect(0, 0, 700, 330, '#dff0e0')
-    rowers(50)
+    s = Sheet(700, 340)
+    s.rect(0, 0, 700, 340, '#dff0e0')
+    rowers(66)
     n = 0
     for j in range(ROWER_ROWS):
         for i in range(ROLLS):
-            s.add(tin(446 + 70 * i, 74 + 58 * j, .78))
+            s.add(tin(450 + 68 * i, 68 + 62 * j, .76))
             n += 1
     assert n == TINS_FOR_ROWERS
     s.save('06', lang, t['t6'])
 
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#dff0f4')
-    s.rect(0, 110, 700, 80, '#9dcbd8')
-    waves(s, [(40 + 90 * i, 132 + 18 * (i % 2)) for i in range(8)])
-    s.rect(0, 186, 700, 174, '#d9cfbd')
-    s.rect(64, 236, 84, 130, '#26365e', '#1d2533', 2.4, r=18)
-    s.add(captain(106, 240, 1.5, 4, -1))
-    paper(s, 20, 268, 172, 64, ['11\u2009970'], size=38)
+    s.rect(0, 92, 700, 268, '#9dcbd8')
+    s.path('M0 92 H640 Q600 220 618 360 H0 Z', fill='#d9cfbd')
+    waves(s, [(654, 130), (664, 190), (650, 250), (662, 310)], 2)
+    s.rect(54, 236, 84, 130, '#26365e', '#1d2533', 2.4, r=18)
+    s.add(captain(96, 240, 1.5, 4, -1))
+    paper(s, 12, 268, 168, 64, ['11\u2009970'], size=38)
     for j in range(3):
         for i in range(10):
-            x = 226 + 48 * i + 12 * (j % 2)
-            s.add(sailor(x, 200 + 68 * j, .86, i + 10 * j, True))
+            s.add(sailor_side(214 + 41.5 * i - 4 * (j % 2), 160 + 84 * j, .96, i + 10 * j))
     s.save('07', lang, t['t7'])
 
     s = Sheet(700, 230)

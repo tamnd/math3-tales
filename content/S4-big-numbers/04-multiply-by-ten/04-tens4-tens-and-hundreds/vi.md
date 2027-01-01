@@ -12,15 +12,15 @@ Thình, thình, thình. Cầu thang rung lên, và ở phía dưới có ai đan
 
 | Một hai, một hai,
 | cầu thang còn dài!
-| Giày ai cũng ướt,
+| Ủng ai cũng ướt,
 | bậc nào cũng trượt.
-| Ngoài khơi sóng dâng,
-| bụng cũng lâng lâng.
-| Sóng mà hạ xuống,
-| trả canh vừa uống!
+| Ngoài khơi sóng trào,
+| bụng cũng nôn nao.
+| Sóng nhồi một cái,
+| canh đòi quay lại!
 :::
 
-Rồi cánh cửa ở bậc 200 bật mở. Những đôi ủng ùa vào, bên trên là ba mươi anh thủy thủ. Ai cũng muốn mua kẹo bạc hà để đi biển, và mỗi người đòi đúng bốn trăm viên.
+Rồi cánh cửa ở bậc 200 bật mở. Những đôi ủng ùa vào, kéo theo ba mươi anh thủy thủ. Ai cũng muốn mua kẹo bạc hà để đi biển, và mỗi người đòi đúng bốn trăm viên.
 
 ![Các anh thủy thủ đứng trước mặt cô Yola như thế này. Làm thế nào để nhìn một cái là biết có bao nhiêu người?](figs/01-vi.svg)
 
@@ -30,7 +30,7 @@ Cô Yola cầm một hộp chạy đến chỗ anh thứ nhất. Cô chạy về
 
 "Khoan đã!" Alice gọi to. "Các anh đứng thành hàng mười người giúp em với!"
 
-Tiếng ủng lẹt xẹt. Có người giẫm phải chân nhau. Một lát sau thì đã có ba hàng.
+Tiếng ủng lẹt xẹt. Có người giẫm cả lên chân bạn. Một lát sau thì đã có ba hàng.
 
 ![Ở hàng thứ nhất, mỗi người đã có một hộp. Cô Yola không muốn chạy mười chuyến. Cô có thể mang thứ gì thay cho chỗ này?](figs/02-vi.svg)
 
@@ -50,9 +50,9 @@ Một thùng cho hộp thứ nhất của mỗi người, một thùng cho hộp
 
 Hỏi thế là phải. Nếu là mười hai hộp thì riêng hàng thứ nhất đã không đủ. Nhưng đây là mười hai thùng, mỗi thùng một nghìn viên. Bốn trăm nhân ba mươi là mười hai nghìn.
 
-Những đôi ủng chưa xuống tới bến thì năm mươi tay chèo đã đứng ở cửa. Thuyền của họ nhỏ, túi áo cũng nhỏ, nên mỗi người chỉ xin bốn mươi viên, tức là bốn thỏi. Họ xếp ngay thành hàng mười người, vì ngồi trên thuyền họ cũng quen như thế.
+Những đôi ủng chưa xuống tới bến thì năm mươi tay chèo đã đứng ở cửa. Thuyền của họ nhỏ, túi áo cũng nhỏ, nên mỗi người chỉ xin bốn mươi viên, tức là bốn thỏi. Họ xếp ngay thành hàng mười người, vì ở nhà họ ngồi ăn cũng thế.
 
-"Mười người, mỗi người một thỏi, thế là một hộp," Alice nói. "Vậy mỗi hàng cần bốn hộp. Bốn nhân năm bằng hai mươi. Trong hai mươi có sẵn một số 0 rồi, cháu chỉ viết thêm một số nữa thôi." Cô bé viết 200.
+"Mười người, mỗi người một thỏi, thế là một hộp," Alice nói. "Vậy mỗi hàng cần bốn hộp. Bốn nhân năm bằng hai mươi. Trong hai mươi có sẵn một số 0 rồi, cháu chỉ viết thêm một số 0 nữa thôi." Cô bé viết 200.
 
 ![Có 200 viên kẹo thì liệu có đủ cho năm mươi người này không?](figs/05-vi.svg)
 
@@ -62,7 +62,7 @@ Oliver nhìn tờ giấy, nhìn các tay chèo, rồi lại nhìn tờ giấy.
 
 ![Hàng nào cũng đã có bốn hộp. Em đếm số hộp, rồi nói xem đó là bao nhiêu viên kẹo.](figs/06-vi.svg)
 
-Hai mươi hộp! Số 0 trong hai mươi là của hai mươi, vì bốn nhân năm vốn đã bằng hai mươi. Còn các hộp thì mang theo hai số 0 của riêng mình. Alice viết 2000 và gạch chân hai số 0 ấy. Bốn mươi nhân năm mươi là hai nghìn.
+Hai mươi hộp! Mỗi hộp một trăm viên, hai mươi lần một trăm là hai nghìn. Alice gạch số 200 và viết 2000. Bốn mươi nhân năm mươi là hai nghìn.
 
 Dưới bến, thuyền trưởng của ba mươi thủy thủ cho mở cả mười hai thùng ra đếm. Bác là người cẩn thận, nên bác đếm tới tận chiều tối. Đếm xong bác đếm lại lần nữa. Không đủ mười hai nghìn.
 
@@ -74,14 +74,14 @@ Chẳng ai nói câu nào. Cả ba mươi người đang mải ngắm biển.
 
 ## Đến lượt em
 
-Em cần giấy kẻ ô và bút chì. Mỗi dấu nhân là một người. Hàng nào cũng có mười dấu.
+Em cần giấy kẻ ô và bút chì. Mỗi dấu chéo là một người. Hàng nào cũng có mười dấu.
 
 ![Ở đây có hai mươi người, mỗi người muốn ba thỏi. Một hàng cần những gì: thỏi, hộp hay thùng?](figs/08-vi.svg)
 
 1. Em vẽ hai hàng ấy và ghi bên cạnh mỗi hàng những gì hàng đó cần. Tất cả là bao nhiêu viên kẹo?
 2. Em vẽ bốn mươi người. Mỗi người muốn hai hộp. Bây giờ bên cạnh mỗi hàng phải ghi gì?
 3. Năm mươi người, mỗi người muốn sáu thỏi. Em chỉ vẽ vừa đủ để tính thôi.
-4. Em nghĩ ra một đơn hàng để đố người khác. Ai trả lời trống không một con số thì em hỏi: *gì cơ?*
+4. Em nghĩ ra một đơn hàng để đố người khác. Ai chỉ nói mỗi con số thì em hỏi: bao nhiêu *gì?*
 
 ## Bí mật toán học
 
@@ -107,14 +107,14 @@ Em cần giấy kẻ ô và bút chì. Mỗi dấu nhân là một người. Hà
 
 ## Dành cho người lớn
 
-**Ý chính.** 400 × 30 không phải là một quy tắc về số 0. Mười lần một trăm là một nghìn. Vì thế bốn trăm nhân ba chục là mười hai nghìn. Thứ bé cần thuộc lòng là 4 × 3. Phần còn lại là câu hỏi: ta vừa đếm cái gì?
+**Ý chính.** Để tính 400 × 30, bé không cần quy tắc nào về số 0. Mười lần một trăm là một nghìn. Vì thế bốn trăm nhân ba chục là mười hai nghìn. Thứ bé cần thuộc lòng là 4 × 3. Phần còn lại là câu hỏi: ta vừa đếm cái gì?
 
 **Khi bé nhầm.** Với 40 × 50, có thể bé viết 200, vì trong 20 có sẵn một số 0. Bạn đừng ngồi đếm số 0 với bé. Hãy hỏi: năm mươi người, mỗi người muốn bốn mươi viên, thì 200 viên có đủ không? Rồi hỏi hai mươi ấy là hai mươi gì: hai mươi hộp.
 
-**Ngày mai.** Trong bữa ăn, một người ra đề: ba mươi bạn nhỏ, mỗi bạn cần hai mươi tờ giấy. Rồi người ấy đáp trống không: "Sáu." Những người khác hỏi lại: "Sáu gì?" Sáu trăm tờ giấy.
+**Ngày mai.** Trong bữa ăn, bạn ra đề: ba mươi bạn nhỏ, mỗi bạn cần hai mươi tờ giấy. Rồi bạn đáp thật ngắn: "Sáu." Mọi người hỏi lại: "Sáu gì?" Sáu trăm, tức là sáu trăm tờ giấy.
 
 ## Ghi chú lịch sử
 
-**Cát cho cả vũ trụ.** Hơn hai nghìn năm trước, Archimedes sống ở thành Syracuse trên đảo Sicily. Ông viết một cuốn sách tên là "Người đếm cát", tặng Gelon, con trai nhà vua. Trong sách, ông đặt tên cho những con số rất lớn. Số lớn nhất trong đó, ngày nay ta viết bằng một chữ số 8 và 63 chữ số 0 theo sau. Rồi ông hỏi phải bao nhiêu hạt cát mới lấp đầy vũ trụ, và ông chỉ ra rằng những con số của mình đủ lớn để đếm hết chỗ cát ấy. Cũng may là không ai phải đi xúc cát.
+**Cát cho cả vũ trụ.** Hơn hai nghìn năm trước, Archimedes sống ở thành Syracuse trên đảo Sicily. Trong cuốn sách "Người đếm cát", ông hỏi phải bao nhiêu hạt cát mới lấp đầy cả vũ trụ. Ông tính ra rằng số hạt cát ít hơn một số mà ngày nay ta viết bằng chữ số 1 và 63 chữ số 0 theo sau. Thời ấy chưa ai có tên gọi cho những số lớn như vậy, nên ông tự đặt tên. Những tên ông đặt còn đi xa hơn số hạt cát rất nhiều. Cũng may là không ai phải đi xúc cát.
 
-*Nguồn: J. J. O'Connor và E. F. Robertson, [Archimedes of Syracuse](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/), MacTutor, Đại học St Andrews, mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: Archimedes, The Sand-Reckoner, trong T. L. Heath (chủ biên), [The Works of Archimedes](https://archive.org/details/worksofarchimede00arch), Cambridge University Press, 1897, trang 221 đến 232, truy cập ngày 1 tháng 1 năm 2027.*

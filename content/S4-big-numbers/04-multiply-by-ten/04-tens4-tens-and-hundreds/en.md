@@ -58,7 +58,7 @@ Oliver looks at the paper, then at the rowers, then at the paper again.
 
 ![Each row has its four tins. Count them, and then say how many peppermints they are.](figs/06-en.svg)
 
-Twenty tins! The zero in the twenty belongs to the twenty, because it was five times four. The tins bring two zeros of their own. Alice writes 2000, and the two zeros get a line under them. Fifty times forty is two thousand.
+Twenty tins! In each tin there are a hundred peppermints, and twenty times a hundred is two thousand. Alice crosses out the 200 and writes 2000. Fifty times forty is two thousand.
 
 Down on the quay the captain of the sailors has all twelve crates opened, and he counts. He is a careful man, and it takes him until the evening. Then he counts once more. It is not twelve thousand.
 
@@ -103,14 +103,14 @@ At school this is called multiplying tens and hundreds: 30 × 400 = 12 000 and 5
 
 ## For the grown-up
 
-**The idea.** 30 × 400 is not a rule about zeros. Ten hundreds are a thousand. So three tens times four hundreds are twelve thousands. What your child has to know by heart is 3 × 4. The rest is the question of what has been counted.
+**The idea.** For 30 × 400 your child needs no rule about zeros. Ten hundreds are a thousand. So three tens times four hundreds are twelve thousands. What your child has to know by heart is 3 × 4. The rest is the question of what has been counted.
 
 **If it goes wrong.** With 50 × 40 your child may write 200, because the 20 already ends in a zero. Do not count zeros with your child. Ask whether 200 peppermints are enough if fifty people want forty each. Then ask what the twenty are: twenty tins.
 
-**Tomorrow.** At the table somebody says a small answer without the word that belongs to it: "Six." Thirty children need twenty sheets of paper each. The others ask: "Six what?" Six hundred sheets.
+**Tomorrow.** At the table you set a task: thirty children need twenty sheets of paper each. Then you give a very short answer: "Six." The others ask: "Six what?" Six hundreds, so six hundred sheets.
 
 ## History notes
 
-**Sand for the whole universe.** Archimedes lived in Syracuse, on the island of Sicily, more than two thousand years ago. He wrote a book, The Sandreckoner, for Gelon, the son of the king. In it he made names for very large numbers. Today we would write the largest of them as an 8 with 63 zeros. Then he asked how many grains of sand would fit into the universe, and he showed that his numbers were large enough to count them. Nobody had to carry the sand.
+**Sand for the whole universe.** Archimedes lived in Syracuse, on the island of Sicily, more than two thousand years ago. In a book called The Sand Reckoner he asked how many grains of sand would fill the whole universe. He found that there would be fewer than a 1 with 63 zeros, as we write it today. Nobody had names for such numbers, so he made some. His names go very much further than the sand needs. And nobody had to carry the sand.
 
-*Source: J. J. O'Connor and E. F. Robertson, [Archimedes of Syracuse](https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/), MacTutor, University of St Andrews, opened on 1 January 2027.*
+*Source: Archimedes, The Sand-Reckoner, in T. L. Heath (ed.), [The Works of Archimedes](https://archive.org/details/worksofarchimede00arch), Cambridge University Press, 1897, pages 221 to 232, opened on 1 January 2027.*

@@ -95,16 +95,41 @@ def captain(x, y, k=1.0, n=0, mood=0, down=False):
     return at(x, y, k, g, line=1.8)
 
 
-def sailor(x, y, k=1.0, n=0, cheek=False):
-    """The head of a sailor with a round white cap and a blue collar, 52 x 70 times k. (x, y) is the middle of the collar. cheek: something round is in it."""
+def sailor(x, y, k=1.0, n=0):
+    """The head of a sailor with a round white cap and a blue collar, 52 x 70 times k. (x, y) is the middle of the collar."""
     hair = ('#33261f', '#8a5a2b', '#d9b25a', '#a8492e')[(n * 3) % 4]
     skin = SKINS[(n * 7 + n // 4) % 4]
     g = f'<path d="M-22 4 Q-20 -12 0 -12 Q20 -12 22 4 Z" fill="#fff"/><path d="M-20 0 Q0 -12 20 0" fill="none" stroke="#2f63a8" stroke-width="4"/><path d="M-17 -27 Q-19 -44 0 -45 Q19 -44 17 -27 Z" fill="{hair}"/><circle cy="-26" r="17" fill="{skin}"/>'
-    if cheek:
-        g += f'<circle cx="14" cy="-19" r="8.5" fill="{skin}"/><path d="M-5 -16 q4 2 8 0" fill="none"/>'
-    else:
-        g += '<path d="M-5 -17 q5 5 10 0" fill="none"/>'
+    g += '<path d="M-5 -17 q5 5 10 0" fill="none"/>'
     g += f'<circle cx="-6" cy="-28" r="2" fill="{INK}"/><circle cx="6" cy="-28" r="2" fill="{INK}"/><path d="M-17 -35 Q-18 -56 0 -57 Q18 -56 17 -35 Z" fill="#fff"/><path d="M-18 -36 Q0 -43 18 -36" fill="none" stroke="#2f63a8" stroke-width="4.5"/><circle cy="-57" r="3.6" fill="{RED}" stroke-width="1"/>'
+    return at(x, y, k, g, line=1.7)
+
+
+def in_boots(x, y, k=1.0, n=0):
+    """A whole sailor, 150 high times k, with a striped shirt and big boots. (x, y) is the floor between the boots."""
+    g = '<path d="M-9 -34 V-14 M9 -34 V-14" stroke="#26365e" stroke-width="11"/>'
+    g += ''.join(f'<path d="M{u - 8} -26 H{u + 7} V-11 Q{u + 17} -10 {u + 17} 0 H{u - 8} Z" fill="#8a5a2b"/><path d="M{u - 9} -26 H{u + 8}" stroke-width="4"/>' for u in (-10, 9))
+    g += '<rect x="-19" y="-80" width="38" height="50" rx="7" fill="#fffdf7"/><path d="M-18 -67 H18 M-18 -54 H18 M-18 -41 H18" stroke="#2f63a8" stroke-width="4.5"/>'
+    return at(x, y, k, g, line=1.8) + sailor(x, y - 78 * k, k, n)
+
+
+def sailor_side(x, y, k=1.0, n=0):
+    """The head of a sailor from the side, looking to the right, with something round in the cheek. 50 x 70 times k. (x, y) is the middle of the collar."""
+    hair = ('#33261f', '#8a5a2b', '#d9b25a', '#a8492e')[(n * 3) % 4]
+    skin = SKINS[(n * 7 + n // 4) % 4]
+    g = f'<path d="M-20 4 Q-18 -12 0 -12 Q18 -12 20 4 Z" fill="#fff"/><path d="M-18 0 Q0 -12 18 0" fill="none" stroke="#2f63a8" stroke-width="4"/><path d="M16 -30 Q24 -27 22 -23 L15 -22 Z" fill="{skin}"/><circle cy="-26" r="17" fill="{skin}"/>'
+    g += f'<path d="M-17 -34 H-3 Q-3 -24 -9 -18 Q-17 -20 -17 -34 Z" fill="{hair}" stroke="none"/><circle cx="8" cy="-30" r="2.1" fill="{INK}"/><circle cx="9" cy="-17.5" r="7.6" fill="{skin}"/><path d="M6 -20 q2 -3 5 -2.4" fill="none" stroke="#fff" stroke-width="2"/>'
+    g += f'<path d="M-17 -35 Q-18 -56 0 -57 Q18 -56 17 -35 Z" fill="#fff"/><path d="M-18 -36 Q0 -43 18 -36" fill="none" stroke="#2f63a8" stroke-width="4.5"/><circle cy="-57" r="3.6" fill="{RED}" stroke-width="1"/>'
+    return at(x, y, k, g, line=1.7)
+
+
+def rower(x, y, k=1.0, n=0):
+    """The head of a rower with a knitted cap and a coat, 50 x 70 times k. (x, y) is the middle of the collar."""
+    cap = ('#c23b2e', '#3f78b5', '#edc03e', '#5f8f5b', '#8161ab')[(n * 2 + n // 10) % 5]
+    coat = CAPS[(n * 3 + 1) % 5]
+    skin = SKINS[(n * 3 + n // 10) % 4]
+    g = f'<path d="M-23 4 Q-21 -13 0 -13 Q21 -13 23 4 Z" fill="{coat}"/><circle cy="-27" r="17" fill="{skin}"/><circle cx="-6" cy="-27" r="2" fill="{INK}"/><circle cx="6" cy="-27" r="2" fill="{INK}"/><path d="M-5 -18 q5 5 10 0" fill="none"/>'
+    g += f'<path d="M-16 -37 Q-14 -62 0 -62 Q14 -62 16 -37 Z" fill="{cap}"/><rect x="-19" y="-42" width="38" height="9" rx="4" fill="{cap}"/><path d="M-11 -41 v7 M-4 -41 v7 M4 -41 v7 M11 -41 v7" stroke-width="1.2"/>'
     return at(x, y, k, g, line=1.7)
 
 
