@@ -1,212 +1,174 @@
 ---
-title: How Much Rope?
+title: A Rope on the Nails
+form: 2
+quote: "Seven and a half metres is enough for anybody."
+by: "Oliver, on his first visit to the shop"
 ---
 
-::: sofar
-**The story so far.** Somebody on the far side of the mountain has answered the letter in the bag of the mule. The answer was one word, "Rope", and one letter, D. The rope belongs to the second part of the path, which goes level around a deep bowl and is as wide as a mule. Without something to hold on to, Barsev does not walk there. Next door stands Edmund with his sledge, and he sells rope by the metre.
+A nail stuck out of the left wheel of the cart, right on the rim, and it wrote on walls. Barsev, the mule driver, had known this for years and thought nothing of it. But today the cart rolled past the long stable, which was freshly whitewashed, and when it had passed there was a grey arch on the wall, as fine as the door of a cathedral.
+
+The mule Perhaps looked back at it once and walked on. Barsev looked longer. The arch should stay, he said, with an orange rope nailed along the line, from one foot to the other. "How much rope does one buy for that?"
+
+The wheel had a radius of exactly one metre. So in one turn it rolls $2\pi\approx6.28$ metres along the ground, and that is how far apart the two feet of the arch stand. Its top is two metres high. Oliver, who wanted to be back before lunch, drove three nails, one into each foot and one into the top, and pulled a string tight from nail to nail.
+
+![Figure 1. The nail in the wheel draws an arch. With a nail in each foot and one in the top, a straight string leaves the chalk line twice.](figs/01-en.svg)
+
+Each half goes $\pi$ metres across and $2$ metres up, so it is $\sqrt{\pi^2+2^2}\approx3.72$ metres long. That makes $7.45$ metres together. Oliver bought them, came back, and nailed the rope to the three nails. It was perfectly straight on both sides of the top. The chalk line beside it was not.
+
+## Oliver goes to the shop
+
+So he drove two more nails, one at the place that the wheel had drawn after a quarter of a turn, and one at the place after three quarters. Now the rope had to go round by way of them, and it was too short. He went back to the shop.
+
+Why must it be too short? Between two nails the string goes straight. If a third nail is driven between them, a little to the side, the string makes a detour by it. And a detour is never shorter than the straight way. That is the triangle inequality of Chapter 1. So a new nail can only ask for more rope, never for less.
+
+| Straight pieces | Metres of rope | More than before |
+|---:|---:|---:|
+| 1 | 6.283 | |
+| 2 | 7.448 | 1.165 |
+| 4 | 7.820 | 0.371 |
+| 8 | 7.951 | 0.131 |
+| 16 | 7.987 | 0.037 |
+| 32 | 7.997 | 0.009 |
+
+The nails stand at equal parts of the turn. The numbers are calculated, each one from Pythagoras, in the same way as the second line above. The last column was calculated before rounding.
+
+![Figure 2. The same arch with 1, 2, 4 and 8 straight pieces. The gap between rope and chalk gets narrow very quickly.](figs/02-en.svg)
+
+On his fourth visit the shopkeeper asked whether Oliver would like to sit down. Oliver said that he did not understand it. The rope always grows. Why does he not have to buy the whole shop?
+
+Look at the last column. Each addition is smaller than the one before, soon only about a quarter of it. Professor Abel, who had come to look at the wall, asked what number of metres would be enough for every rope that Oliver could ever nail. Ten, said Oliver. Would nine do? Eight and a half? They went down together, and at 8 it seemed to stop. With 8 metres each rope in the table can be made. With 7.99 metres the last one cannot.
+
+This gives the meaning of the word. The **length** of a curved path is the smallest number that no rope, stretched straight from place to place along the path, ever exceeds. The ropes are straight, and a ruler can measure them. The path is not, and it gets its length from them.
+
+::: {.verse}
+**The Rope**
+
+| He bought some rope and hung it tight.
+|     It missed the line of chalk.
+| He drove a nail to put it right,
+|     And had another walk.
+|
+| He drove more nails, and every time
+|     He needed rope once more.
+| It cut the corners of the climb,
+|     But less than just before.
+|
+| The shop has rope in heaps and piles,
+|     But most of it can wait.
+| "Drive all your nails," the teacher smiles,
+|     "You won't need more than eight."
 :::
 
-On Tuesday morning they stood at the top of the zigzag and held on to each other.
+## The same number from the speed
 
-In front of them a piece of the mountain was missing. It looked as if somebody had taken one bite out of it, and a clean one. The wall went down smooth and white until it was blue, and below the blue there was nothing more to see. The path ran along this wall. It went off to the left, got smaller, came around at the back, and ended on the other side, right across from them.
+So far it only seems to be 8. To be sure, Alice watched the nail in the wheel. How fast does it go?
 
-"That's not far," said Oliver. "I can see the other end." He threw a snowball at it. The snowball flew very well, and then it fell for a long time, and nobody heard it arrive.
+Let the time $t$ be the angle by which the wheel has turned, so a whole turn is $t=2\pi$. The nail was at the bottom when the turn began. Its place is $(t-\sin t,\ 1-\cos t)$: the hub has rolled on by $t$ and is one metre high, and the nail goes round the hub. By the last section the velocity has one derivative in each coordinate. It is $(1-\cos t,\ \sin t)$.
 
-The professor had the map of Sevlumma with him. "From this end to that one it is four hundred metres," he said.
+| Turn of the wheel | none | a quarter | a half | three quarters | whole |
+|---|---:|---:|---:|---:|---:|
+| Velocity | $(0,0)$ | $(1,1)$ | $(2,0)$ | $(1,-1)$ | $(0,0)$ |
+| Speed | 0 | 1.41 | 2 | 1.41 | 0 |
 
-"Then four hundred metres of rope," said Oliver.
+A nail on a rolling wheel stands still when it touches the ground, and at the top it goes twice as fast as the cart. The length of the velocity is $\sqrt{(1-\cos t)^2+\sin^2t}=\sqrt{2-2\cos t}$, and this is the same as $2\sin\frac t2$, by the double angle of N1.
 
-Alice was drawing the wall. In the rock beside the path there were still the holes of the old pegs. "Where does it hang, your rope?" she asked.
+What does a speed have to do with a length? In a short time $\Delta t$ the nail goes about as far as its speed times $\Delta t$. That is the area of a thin board, as high as the speed and $\Delta t$ wide. All the boards side by side make the area under the curve of the speed, which is an integral, as in N1 Chapter 10. Here it can be done exactly:
 
-"From here to there." Oliver showed it with his arm. He held the arm quite straight, as one does with a rope that is pulled tight. The arm pointed to the other end of the path. It also pointed out over the middle of the bowl, where there was no path and no mountain.
+$$\int_0^{2\pi}2\sin\frac t2\,dt=\Bigl[-4\cos\frac t2\Bigr]_0^{2\pi}=4+4=8.$$
 
-"Oh," said Oliver. He let the arm sink. "Well. The birds would have something to hold on to."
+![Figure 3. The speed of the nail during one turn, with boards under it. Each board is as wide as Δt and as high as the speed. The whole area under the curve is 8.](figs/03-en.svg)
 
-![Figure 1. The Long Bend. The other end of the path is four hundred metres away, but not for somebody who has to walk.](figs/1-bowl.svg)
+Eight metres exactly, four times the height of the wheel, for a curve drawn by a circle, and no $\pi$ in it anywhere.
 
-## The squares of Edmund
+## Why the two numbers agree
 
-*Edmund & Sons, Cliff Branch. Rope, Pegs, Courage.* That was written on the sledge. "Courage is sold out," said Edmund.
+For one arch the ropes and the speed gave the same number. Is it so for other paths? There are two halves to check.
 
-The rope lay on the sledge in a coil as high as Alice. Ten metres of it weighed a kilo. Over it hung a sign, printed. *Cut is cut. Nothing is taken back.*
+**No rope is longer than the integral.** Take one straight piece of rope and stand so that you look along it. The moving nail goes from its one end to the other. At each moment it gains ground in the direction of the rope, and never faster than its speed, because a part of its motion may go to the side. At the end the whole gain in this direction is the length of the straight piece. So this length is at most the integral of the speed over the same time. Add all pieces.
 
-"She can carry a hundred kilos on a road," said Barsev and looked at his mule. "The path over the bowl is no road. Each metre too much is a metre that she carries for nothing."
+**Good ropes come as close as one likes.** Cut the time into pieces so short that in none of them does the velocity change by more than a tiny number $\varepsilon$. That one shortness serves for the whole path at once is uniform continuity, from Chapter 2. Look at one piece, which lasts the time $h$ and begins with the speed $v$. If the nail kept its first velocity, it would go straight on by $v\cdot h$. Its velocity is never off by more than $\varepsilon$, and so its place at the end is off by at most $\varepsilon h$. The speed is never off by more than $\varepsilon$ either, and so the integral is at most $\varepsilon h$ larger than $vh$:
 
-"And a metre too little?" asked Alice.
+$$\text{rope}\ge vh-\varepsilon h,\qquad\text{integral}\le vh+\varepsilon h.$$
 
-"Is a hole," said Barsev.
+The rope therefore misses at most $2\varepsilon h$ of the integral. All pieces of time together are $2\pi$, so for the whole turn the ropes miss at most $2\varepsilon\cdot2\pi$. Choose $\varepsilon$ as small as you like, and so is the loss.
 
-So they needed the right number. Edmund knew it already. He had put the map on a barrel and laid his gold pencil on it. "The map has squares," he said. "A square is a hundred metres. The path goes three squares to the left and three back again, and four up. Three and three and four. A thousand metres."
+![Figure 4. Three pieces of one path, in shorter and shorter time. The shorter the piece, the less its arrows turn, and the less the straight rope misses. The arrows show only the direction. The speed, too, changes less in a shorter piece.](figs/04-en.svg)
 
-"But it goes slantwise," said Alice. "It doesn't walk along the squares."
+Two conditions were used: the velocity exists, and it has no jumps, up to both ends. If a path has a few corners, one measures the pieces between the corners and adds.
 
-"Then we take smaller squares." Edmund drew steps along the path, left and up, left and up, and then right and up. The next steps were smaller, and then they were so small that one took them for the path itself. "Three to the left, all together. Three back. Four up. A thousand. You may make them as small as a flea, and it stays a thousand. I call that a firm number. And a thousand metres are a hundred kilos, just what a mule can carry. I call that a sign."
+## Hills that are graphs
 
-It did look firm. The professor took off his glasses and put them on again. "It is a very fine staircase," he said.
+For a path that is the graph of a function $f$, one walks east with the speed $1$ and up with the speed $f'(x)$. So the integrand is $\sqrt{1+f'(x)^2}$. Barsev had such a ramp behind the stable, with the height $\frac23x^{3/2}$ at the distance $x$, from $0$ to $3$ metres. Its slope is $\sqrt x$, and so the length is the integral of $\sqrt{1+x}$:
 
-## One more peg
+$$\int_0^3\sqrt{1+x}\,dx=\tfrac23\bigl(4^{3/2}-1\bigr)=\tfrac{14}3\approx4.67.$$
 
-Alice did it with needles and red thread. For each peg she put a needle into the map, on the path, and between two needles she pulled the thread tight. Nor did she have to trust a ruler. Beside each difficult line on her map Sevlumma had written a rule, in case the map should get wet. Beside the Long Bend stood this one, in hundreds of metres:
+The straight string from the bottom to the top is $\sqrt{3^2+(2\sqrt3)^2}=\sqrt{21}\approx4.58$ metres long. It is shorter, as it must be, but not by much.
 
-$$x=3t^2,\qquad y=3t-t^3,\qquad\text{for } t \text{ from } -1 \text{ to } 1$$
+One should not get used to such luck. Under the root there is usually something for which no antiderivative can be written with the known functions. For the oval race track $(2\cos t,\ \sin t)$ it is so, and one round of it is about $9.69$. That number comes from thin boards, added by a machine.
 
-One puts in a number for $t$, and out comes a place on the path. At $-1$ it begins, at $1$ it ends, and at $0$ it is at the back of the bend. The rest is Pythagoras, one piece of thread after the other.
+## A path that no shop can serve
 
-One needle at each end: four hundred metres. One more at the back of the bend, and the thread went there and came back. "Seven hundred and twenty-one," said Alice. "And in the middle of each piece the rope is still seventy-three metres away from the path."
+"Then each path has a length," said Oliver. He had begun to like the number 8. The professor drew something between two boards that come together in a point, and did not say a word.
 
-"One would need long arms," said Oliver.
+![Figure 5. The path t·sin(1/t) from t = 0 to t = 0.36, drawn much wider than it is. It goes up and down between two straight lines, and the dots are the touches 1 to 6. Near 0 there is no room in the picture for all the others.](figs/05-en.svg)
 
-"One would need pegs," said Edmund. He sold those as well.
+It is the graph of $t\sin\frac1t$ for $t$ from $0$ to $1$, with the value $0$ at $0$. It has no jump, and the whole drawing fits on a sheet of paper. It touches the two boards again and again. Count them from $t=0.36$ down to $0$. Touch number $k$ is at $t=\frac2{(2k+1)\pi}$, and there the path is just that far above or below the middle line. To get from the middle line to the board and back, the path needs more than twice this height. So its length is more than the sum of all the heights. This sum is $\frac2\pi$ times $\frac13+\frac15+\frac17+\dots$, and N1 Chapter 4 showed that such a sum grows beyond every number.
 
-With four pieces it was 780 metres, and the rope was nineteen metres away at the worst place. With eight pieces it was 795 metres, and only five away. The thread lay better and better on the line, and each time Alice had to let out a bit more of it.
+| Sum of the heights exceeds | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| after this many touches | 23 | 555 | 12,852 | 297,408 |
 
-![Figure 2. The rope with two, four and eight pieces.](figs/2-pegs.svg)
+It grows slowly, but it does not stop. For each number somebody names there is a rope along this little drawing that is longer. Such a path has no finite length. The theorem does not speak of it, because at $t=0$ this path has no velocity at all. But a broken condition alone does not prove that there is no length. The path $(t,\ t^2\sin\frac1t)$ breaks it at $0$ too, because there its velocity has no limit. It has a length all the same: from $0$ to $1$ its speed never exceeds $\sqrt{10}$, and so no rope does. The condition is enough, and it is not necessary.
 
-Then she put the thread down.
+## The road so far
 
-"It got longer again," she said. "It *has* to. A new peg makes two sides out of one, and the way over a third place is never shorter. So with a peg on each metre it's longer still. And with a peg on each centimetre. It never stops!" She had gone a little pale. "Something that gets longer each time gets as long as you like. We'd need all the rope in the world, and she'd have to carry it."
+![Figure 6. Straight ropes give the meaning, the speed gives the calculation.](figs/06-en.svg)
 
-Edmund pushed a second coil to the front. "I have more in the shed," he said warmly.
-
-Is Alice right? With each new peg the rope gets longer, and there is always room for one peg more. Must it then get longer than any number?
-
-## What the mule walks
-
-Oliver had not listened to all of it. He had been standing at the gate with Barsev, because at that hour one could see something black and something brown go up the mountain.
-
-"How long does she need for the Long Bend?" he asked.
-
-"Half past three she goes in," said Barsev. "Sixteen minutes to four she comes out. A metre in a second, on the level. More than that she does for nobody."
-
-"Fourteen minutes," said Oliver. He used his fingers. Then he turned around and looked at the map, at the needles, and at Alice. "But it does stop," he said.
-
-"Why?"
-
-"Because she comes out! Look." He put one finger on a needle and another finger on the next one. "The rope goes from this peg to that peg. She goes from this peg to that peg too. Only the rope goes straight, and she goes around. So on this piece she walks at least as far as the rope is long. On the next piece too. On *each* piece. Then she does it all together as well, and I don't care how many pegs he sells you. The rope can't be longer than what the mule walks. And she's through in fourteen minutes, so she walks eight hundred and forty metres at most. I've never seen a mule that was endless."
-
-Nobody said anything. Edmund's hand was still lying on the second coil.
-
-"It gets longer and longer," said Alice slowly, "and it never gets over. Like the water in the lock." The colour came back into her face. "Then there's a smallest number that it never gets over. For all pegs there are."
-
-"And what would you call that number?" asked the professor.
-
-She looked at the red thread. It lay so well on the path that one could hardly see the path any more.
-
-"The length," she said. "That *is* the length. I always wondered what that means when something is crooked. You can't lay a ruler on it. You can only lay on many little ones and see which number they don't get over."
-
-"I don't sell 'a smallest number'," said Edmund. "I sell metres. How many?"
-
-He was right about that. But Alice had the drops of yesterday in her sketchbook, and the arrow. In a short time one goes as far as the arrow is long, times the time. So one only had to add up the lengths of the arrows, for all times from $-1$ to $1$. The arrow was no trouble, it was $(6t,\ 3-3t^2)$. Its length was a root, and she sighed, because of the many squares. Then the root was gone.
-
-$$\sqrt{36t^2+(3-3t^2)^2}=\sqrt{(3+3t^2)^2}=3+3t^2$$
-
-"She doesn't like roots either," said Oliver. He meant Sevlumma.
-
-$$\int_{-1}^{1}(3+3t^2)\,dt=\bigl[\,3t+t^3\,\bigr]_{-1}^{1}=4-(-4)=8$$
-
-"Eight hundred metres," said Alice. "Not one more. And with 32 pieces it's 799 metres and seventy, and then the rope is thirty centimetres from the path at the worst place. Barsev has longer arms than that."
-
-"Eight hundred," said Oliver to Edmund. "And we'll tell you about the pegs tomorrow, because it doesn't matter. It's enough for any number of them."
-
-Edmund did not take his pencil off the thousand yet. "But my steps lie just as well on the path as your thread," he said. "Better."
-
-It was true, and they all bent over the map again. Alice needed a while. "Your corners stick out," she said. "Every second one isn't on the path at all. The path goes slantwise, and you go left and then up, and that's always more, even if it's as small as a flea. You lie *near* the path. But you never go the way it goes."
-
-"It is the way of an orderly person," said Edmund.
-
-"Order costs two hundred metres," said Oliver.
-
-![Figure 3. Two staircases along the path. Both have a thousand metres, and no finer one has less.](figs/3-stairs.svg)
-
-::: {.play #long-rope}
-![](figs/play-still.svg)
-
-**Pegs for the Long Bend.** You put pegs into the rock, and the rope goes straight from one to the next. You see how long it is, and how far it is from the path at the worst place. There are four jobs, and the last one comes from Edmund. On paper, draw the Long Bend through the points $(3,\pm2)$, $(1.69,\pm1.83)$, $(0.75,\pm1.38)$, $(0.19,\pm0.73)$ and $(0,0)$. Lay a thread over some of them and measure it, first over three points, then over five, then over nine.
-:::
+At noon the orange rope hung on the wall, cut from a piece of eight metres, with so many nails that the stable looked like a hedgehog along one line. Barsev walked along it slowly and wanted to know where he would be after exactly one metre. After two. Can one put the milestones on a path that has no hours on it at all?
 
 ## The mathematical secret
 
-For a curve $\gamma$ on $[a,b]$ one takes some times $a=t_0<t_1<\dots<t_m=b$ and joins the places by straight pieces. A new time never makes this rope shorter, because of the triangle inequality. The **arc length** is the smallest number that no such rope gets over:
+> Let $\boldsymbol\gamma:[a,b]\to\mathbb R^n$ be a curve. For times $a=t_0<t_1<\dots<t_m=b$ the rope through their places has the length
+>
+> $$\sum_{k=1}^m\lVert\boldsymbol\gamma(t_k)-\boldsymbol\gamma(t_{k-1})\rVert.$$
+>
+> The **length** $L(\boldsymbol\gamma)$ is the smallest number that is at least as large as each of these sums, for all choices of times. If there is no such number, the length is infinite.
+>
+> **Theorem.** If the velocity $\boldsymbol\gamma'$ exists and is continuous on the whole of $[a,b]$, then the length is finite and
+>
+> $$L(\boldsymbol\gamma)=\int_a^b\lVert\boldsymbol\gamma'(t)\rVert\,dt.$$
+>
+> **For a graph** $y=f(x)$ over $[a,b]$ with continuous $f'$ this is $\int_a^b\sqrt{1+f'(x)^2}\,dx$.
 
-$$L=\sup\ \sum_{i=1}^{m}\lVert\gamma(t_i)-\gamma(t_{i-1})\rVert$$
+How to read the signs: $t_0$ to $t_m$ are the times of the nails, and $m$ is the number of straight pieces. The double bars around a difference of two places are the straight distance between them. $\sum$ adds these distances. In the integral the bars stand around the velocity, so there they are the speed, and $\lVert\boldsymbol\gamma'(t)\rVert\,dt$ is the area of one very thin board.
 
-If $\gamma$ has a continuous velocity, there is such a number, and it is the integral of the speed:
+## Alice's notebook
 
-$$L=\int_a^b\lVert\gamma'(t)\rVert\,dt$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Rope on nails | A new nail asks for more rope | Get numbers that are surely not too large |
+| Length | The smallest number that no rope exceeds | Say what the length of a bent path means |
+| Speed added up | Thin boards under the curve of the speed | Calculate the length |
+| Uniform continuity | One shortness for the whole path | Be sure that both numbers are the same |
+| Graph | East with speed 1, up with speed $f'$ | Measure a hill |
+| $t\sin\frac1t$ | A path between two closing boards | Remember that a length may be missing |
 
-The argument of Oliver is the first half of the proof. From one peg to the next the straight way is never longer than the integral of the speed. For the other half one needs pegs that are close together. Then the velocity hardly changes between two of them, and the piece of rope is nearly speed times time.
+## Think about it
 
-That there is a smallest number at all needs somebody who gets through. The curve $(t,\ t\sin\frac1t)$ goes up and down without end as $t$ comes near to nought. It fits on this page, and its rope gets longer than any number. There Alice would have been right.
+1. A straight path goes by $(3t,\ 4t)$ for $t$ from $0$ to $2$. Find its length from the speed, and check it with Pythagoras.
+2. Oliver says: "With more nails the rope may also become shorter, if I put them badly." Is he right?
+3. The path with the thorn, $(t^2,\ t^3)$ for $t$ from $0$ to $1$, has the speed $t\sqrt{4+9t^2}$. How long is it, and how long is the straight string from its start to its end?
 
-## Try it at home: the thread and the snake
-
-Draw a snake on a sheet of paper, with at least three bends. Put pins into its nose, its tail and somewhere in its middle, and pull a thread around them. Measure the thread. Then put in more pins, two at a time, and write down the lengths. Before you stop, guess the number that the thread will not get over. Then lay the thread on the whole snake without any pins, pull it straight and measure it.
-
-## Puzzles
-
-1. Oliver pulls a thread along the line $y=x^2$ from $(0,0)$ to $(2,4)$, with a pin at $(1,1)$. How long is it? How long is it with two more pins, at $x=0.5$ and at $x=1.5$? Why can it never get longer than 6?
-2. An ant is at $(3t^2,\ 2t^3)$ at the time $t$, from $t=0$ to $t=1$. How far does it walk?
-3. A garden is a square with sides of 100 metres. Edmund wants to go from one corner to the opposite one, on a staircase of a hundred steps, then a thousand, then a million. How long is his way each time? How long is the path across? Which of the two is a rope with pegs on the path?
-
-::: answers
-**1.** $\sqrt2+\sqrt{10}\approx4.58$, and then about 4.63. A slanting piece is never longer than its step across plus its step up, and all steps together are $2+4=6$. **2.** The speed is $\sqrt{36t^2+36t^4}=6t\sqrt{1+t^2}$, and the integral is $2\,(2\sqrt2-1)\approx3.66$. **3.** Always 200 metres, and the path across has about 141. The path is the rope. Of the corners of the staircase only every second one lies on it.
+::: {.answers}
+**Answers.** 1. The velocity is $(3,4)$, so the speed is always $5$, and $5\cdot2=10$. The end is $(6,8)$, and $\sqrt{36+64}=10$. 2. No. If a nail is added and no other is pulled out, the string has to go by one more place, and a detour is never shorter. If the new nail is on the straight string already, the length stays the same. 3. An antiderivative of $t\sqrt{4+9t^2}$ is $\frac1{27}(4+9t^2)^{3/2}$. So the length is $\frac1{27}(13\sqrt{13}-8)\approx1.44$. The string is $\sqrt2\approx1.41$ long.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No real rope is straight. Between two pegs it hangs down a little, and each knot eats a piece of it. A good shop sells you a few metres more, and here Edmund would have been right for once. And no mountain path has a rule with a $t$ in it. Sevlumma found one that fits the bend well, and the length of 800 metres belongs to the rule. If one also measures around each stone, the path gets longer. How much longer depends on the ruler, and there is a card about that.
+**A curve weighed with a balance.** The arch of the nail is called the cycloid. Galileo gave it this name in 1599, and forty years later he was still thinking about it. He could not calculate the area under it, so he cut the shape out of metal and weighed it against the circle that makes it. The ratio came out near 3 to 1, and he guessed that it was not a fraction at all. Roberval showed in 1634 that it is exactly 3. The length was found by Christopher Wren in 1658: eight times the radius.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Cycloid", MacTutor History of Mathematics Archive.*
 
-In the evening Barsev put the coil on his scales. It weighed eighty kilos. "She can do that," he said. "But not in an hour." He took a pencil and a piece of cardboard and sat down at the table with them, and nobody was allowed to talk to him.
+**A student was first.** In 1657 William Neile, still a student at Oxford, found the length of the curve $y^3=ax^2$, which has a thorn at $0$. He was the first who found the arc length of a curve of this kind, one that is given by an equation between powers of $x$ and $y$. John Wallis printed the work in 1659 in a book about the cycloid. Hendrik van Heuraet in the Netherlands had found a method of his own at about the same time. Turned on its side, Neile's curve is the curve of the third question.
 
-Alice still had a piece of red thread, and Oliver had an idea for the first line.
-
-::: verse
-| Put in a peg, the rope will grow,
-| and there's room for a hundred more.
-| But it won't go farther than hooves can go
-| that have been there before.
-:::
-
-With the rope Oliver had bought something else. It had been lying on the sledge between the pegs, a watch with a strap for the leg, at half price. When he shook it, it ticked. When he put it down, it stopped.
-
-![Figure 4. The shop on the cliff, just before it closed. The cat was not for sale.](figs/4-sledge.svg)
-
-"Broken," said Edmund. "It stands still when you stand still. I sent it back to the factory twice."
-
-"And?"
-
-Edmund looked at his sign. "They take nothing back either," he said.
-
-At ten o'clock the lamp was still burning at the table. The children looked at the cardboard over Barsev's shoulder. It was a list. *After twenty minutes, duck,* it said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The student who measured a bend**
-
-In 1657 William Neile was a student at Oxford, and he was nineteen for most of that year. He found the length of a piece of a bent line, the curve $9y^2=4kx^3$. Nobody before him had done that for an algebraic curve. He added up infinitely small pieces, with the geometry of his time. He told Christopher Wren and William Brouncker about it, and John Wallis printed it in 1659. At about the same time Hendrick van Heuraet found a general method in the Netherlands, on his own. Later Wallis let everybody know that all of them had got the hint from a book by John Wallis.
-
-*Source: J. J. O'Connor and E. F. Robertson, "William Neile", MacTutor.*
-:::
-
-::: card
-**How it happened · The coast that gets longer**
-
-How long is the coast of a country? Lewis Fry Richardson (1881 to 1953) was the first to look into this question. A long ruler goes straight across the small bays. A shorter ruler goes into them, and so it finds a longer coast. With a real coast this does not come to rest as it does on the Long Bend. The shorter the ruler, the longer the coast. If one draws the two numbers in the right way, on paper with logarithms, one gets a straight line, and its slope says how rough the coast is. So a length of a coast without the length of the ruler is only half an answer.
-
-*Source: E. W. Weisstein, "Coastline Paradox", MathWorld.*
-:::
-
-::: links
-**Next tale:** 3.3, *A Clock That Counts Steps*. Barsev's list has minutes in it, and each of them walks at a different speed.
-
-**Look back:** N1 3.1, *The Water That Never Runs Over*, where something rose the whole time and still had a highest mark. And N2 1.2, *The Third Side Is Never Longer*. It is the reason why each new peg makes the rope longer.
-
-**A postcard from the station C1** (Numerical Analysis): *"Dear Alice, 780 and 795 were enough. With each doubling the mistake is four times smaller, so we knew where it wanted to go: 800. We sold two pegs and a pencil. It was a bad day. Edmund & Sons, Branch for Nearly."*
-
-**In the Math3 Handbook:** N2, section 3.2, definition `def:arc-length`, theorem `thm:arc-length-integral`, and the curve without a length in `ex:cur-non-rectifiable`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "William Neile", MacTutor History of Mathematics Archive.*

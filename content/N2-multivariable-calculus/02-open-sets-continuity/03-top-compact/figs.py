@@ -1,92 +1,225 @@
-"""The pictures of N2 2.3. All holes come from the goat of sums.py: sixty thistles, then in turn the post and the hay rack."""
-from math import cos, pi, sin, sqrt
+"""The eight pictures of N2 2.3: the herd of the dream, the folded map with its rings, and the meadows that let a bell get away, from sums.py."""
+from math import cos, pi, sin
 
-from kit import GOLD, GREEN, INK, PAPER, RED, SKIN, WOOD, arrow, line, save, text
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import COUNTS, NEST, PICKED, RINGS, SHEET, inside
 
-MEADOW = '#dcebd0'
-
-
-def folk(x, y, s, look, h, w, coat, arm, hair, back='', front=''):
-    """A person of this chapter in a winter coat: h is the height, w the half width, arm the place of the hand."""
-    top, (ax, ay) = -h + 17, arm
-    g = back + '<path d="M-7 -20 V-4 H1 M7 -20 V-4 H15" fill="none" stroke="#4b3a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M{-w*.75:.0f} {top+21} H{w*.75:.0f} L{w} -18 H{-w} Z" fill="{coat}" stroke="{coat}" stroke-width="8" stroke-linejoin="round"/>' + front
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{coat}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="{top}" r="15" fill="{SKIN}"/><g transform="translate(0 {top})">{hair}</g><circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def bold(x, y, s, size, c, anchor='middle'): return text(x, y, s, size, c, anchor, 'font-weight="bold"')
-
-
-def herder(x, y, s=1.0, look=1, arm=(30, -74)):
-    """The herder: broad, in a coat of several fleeces, with a hood and a long staff."""
-    hair = '<path d="M-17 14 C-24 -10 -14 -24 2 -22 C16 -22 20 -8 15 -5 C6 -9 -4 -9 -8 -2 C-10 6 -11 10 -17 14 Z" fill="#6b4a33"/><path d="M4 7 q4 2 8 0" fill="none" stroke="#3b3a36" stroke-width="1.6" stroke-linecap="round"/>'
-    wool = ''.join(f'<circle cx="{a}" cy="{b}" r="8" fill="#e9dfc8" stroke="#c4b697" stroke-width="1.2"/>' for b in range(-90, -18, 13) for a in range(-16 - (b+90)//26, 18 + (b+90)//26, 10))
-    staff = f'<path d="M{arm[0]} 0 V-138 C{arm[0]} -156 {arm[0]+18} -154 {arm[0]+16} -140" fill="none" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/>'
-    return folk(x, y, s, look, 132, 18, '#d8caa8', arm, hair, staff, wool)
+GRASS, WOOD, PALE = '#dcebd0', '#8a6237', '#f6e3c8'
+DEEPER = ['#fdf4e6', '#fae8cd', PALE, '#f2d3a6', '#edc283', '#e6b061']
+TEXT = {
+    'en': dict(sep=',', steps='200 steps', half='1/2 step', diag='0.71 step', dots='rings 1 to 100', east='east', rows=['first place', 'of the goat'], other=['second place', 'of the goat'], hay=['where', 'the hay is'], strip='first the east', then='then the north',
+               sets=['with its fence', 'without its fence', 'no end to the east', 'a curved hedge', 'one post'], verdict=['compact', 'not compact'], limit='limit', all='all the discs', few='only four of them', bare='not covered',
+               road=[('The dream', '2 sheep must be near'), ('Folding', 'a busy quarter remains'), ('One from each', 'the rings have a limit'), ('Is it in the set?', 'yes, if it is closed'), ('Compact', 'no bell gets away'), ('Heine and Borel', 'closed and bounded')],
+               titles=['A meadow in a square of 200 steps, and nine small squares of half a step with four sheep in them', 'A hundred rings in the round meadow, and the same map with two folds and the number of rings in each quarter',
+                       'Five squares in a row. In each a quarter is coloured, and the next square shows this quarter', 'Squares inside each other with six picked rings, and the third square enlarged',
+                       'The hay at a place between two places of the goat, and a strip with a small square in it', 'Five sets. From three of them a bell gets away', 'Discs that grow towards the fence, and four discs that leave a ring of grass', 'Six steps from the dream to the compact set']),
+    'vi': dict(sep=';', steps='200 bước', half='1/2 bước', diag='0,71 bước', dots='tiếng 1 đến tiếng 100', east='phía đông', rows=['nơi thứ nhất', 'của con dê'], other=['nơi thứ hai', 'của con dê'], hay=['chỗ đặt', 'cỏ khô'], strip='phía đông trước', then='phía bắc sau',
+               sets=['kể cả rào', 'không kể rào', 'dài vô tận', 'bờ giậu cong', 'một cây cọc'], verdict=['compact', 'không compact'], limit='giới hạn', all='tất cả các hình', few='chỉ giữ bốn hình', bare='không được phủ',
+               road=[('Giấc mơ', 'phải có 2 con gần nhau'), ('Gấp bản đồ', 'còn phần tư nhộn nhịp'), ('Mỗi hình một tiếng', 'dãy này có giới hạn'), ('Có thuộc tập hợp?', 'có, nếu tập hợp đóng'), ('Tập compact', 'chuông không thoát ra'), ('Heine-Borel', 'đóng và bị chặn')],
+               titles=['Đồng cỏ trong hình vuông cạnh 200 bước, và chín ô nhỏ cạnh nửa bước, trong đó có bốn con cừu', 'Một trăm tiếng chuông trong đồng cỏ tròn, và bản đồ ấy với hai nếp gấp cùng số tiếng chuông trong mỗi phần tư',
+                       'Năm hình vuông thành một hàng. Mỗi hình có một phần tư được tô màu, hình tiếp theo vẽ lớn phần tư ấy', 'Các hình vuông lồng nhau với sáu tiếng chuông được chọn, và hình thứ ba phóng to',
+                       'Cỏ khô ở một chỗ nằm giữa hai nơi của con dê, và một dải đất với một hình vuông nhỏ bên trong', 'Năm tập hợp. Chuông thoát ra được từ ba tập', 'Những hình tròn lớn dần về phía hàng rào, và bốn hình tròn để sót một vành cỏ', 'Sáu bước từ giấc mơ đến tập compact']),
+}
 
 
-def goat(x, y, s=1.0, look=1, up=False):
-    """Certainly, the lead goat: brown and white, horns, a beard and a bell. With up she stretches her neck."""
-    g = ''.join(f'<path d="M{a} -28 L{a+d} -2" stroke="#7a5638" stroke-width="5.5" stroke-linecap="round"/>' for a, d in ((-20, -3), (-13, 2), (14, -2), (20, 3)))
-    g += '<path d="M-26 -34 C-24 -48 14 -48 24 -44 C28 -34 22 -24 4 -24 C-14 -22 -26 -24 -26 -34 Z" fill="#fff" stroke="#7a5638" stroke-width="2"/><path d="M2 -46 C12 -48 26 -46 25 -36 C22 -26 10 -24 4 -24 Z" fill="#7a5638"/><path d="M-26 -38 L-33 -48" stroke="#7a5638" stroke-width="5" stroke-linecap="round"/>'
-    hx, hy, r = (30, -76, -28) if up else (32, -62, 0)
-    g += f'<path d="M14 -42 L{hx-5} {hy-2} L{hx+6} {hy+6} L26 -34 Z" fill="#7a5638"/><path d="M{hx-6} {(hy-40)//2+4} l10 5 l-3 11 h-10 z" fill="#d6a531" stroke="#3b3a36" stroke-width="1"/>'
-    g += f'<g transform="translate({hx} {hy}) rotate({r})"><path d="M-6 -7 C0 -12 10 -8 20 2 C20 8 12 9 4 7 C-4 6 -8 0 -6 -7 Z" fill="#fff" stroke="#7a5638" stroke-width="1.8"/><path d="M-2 -9 C-8 -24 -18 -28 -24 -26 M3 -9 C0 -24 -8 -32 -14 -32" fill="none" stroke="#5c5248" stroke-width="4" stroke-linecap="round"/><path d="M-6 -3 L-16 1 L-6 4 Z" fill="#7a5638"/><path d="M8 7 l1 12 l5 -11 Z" fill="#fff" stroke="#7a5638" stroke-width="1.2"/><circle cx="6" cy="-2" r="1.9" fill="#3b3a36"/></g>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
+def sheep(s, x, y, k=1.0, dark='#4b423b'):
+    """A small sheep that looks to the right; (x, y) is her middle."""
+    legs = ''.join(f'<path d="M{a} 5V13" stroke="{dark}" stroke-width="2.6" stroke-linecap="round"/>' for a in (-6, -2, 4, 8))
+    wool = ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="#fffdf6" stroke="#8f8672" stroke-width="1.1"/>' for a, b, r in ((-8, 0, 6), (-3, -5, 6), (4, -5, 6), (8, 1, 6), (0, 3, 7)))
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{legs}{wool}<ellipse cx="1" cy="-1" rx="9" ry="5" fill="#fffdf6"/><ellipse cx="15" cy="-5" rx="5" ry="6.5" fill="{dark}"/><circle cx="16.5" cy="-7" r="1.1" fill="#fff"/></g>')
 
 
-CHEESE, RIND, CUT = '#f7dd8a', '#c98a2b', '#a5533a'
-def goatplace(k):  # noqa: E302
-    if k <= 60:
-        r, a = 95*sqrt(k*0.7548777 % 1), 2*pi*(k*0.5698403 % 1)
-        return 125+r*cos(a), 130+r*sin(a)
-    j = (k-59)/2 if k % 2 else (k-60)/2
-    return (-120/j, -160/j) if k % 2 else (200-80/j, -100+60/j)
+def meadow(s, x, y, r, dash=''):
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{GRASS}"/>')
+    s.ring(x, y, r, colour=WOOD, width=3, dash=dash)
 
 
-def hole(x, y, r=3.4, c=INK): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}"/>'
+def post(s, x, y):
+    s.rect(x - 3, y - 7, 6, 14, WOOD, r=1)
 
 
-# ---- 1: the cheese at noon
-X, Y, S = 380, 262, .8
-b = [f'<rect width="760" height="524" fill="{MEADOW}"/><circle cx="{X}" cy="{Y+8}" r="248" fill="#8a6a48" opacity=".5"/><circle cx="{X}" cy="{Y}" r="246" fill="{CHEESE}" stroke="{RIND}" stroke-width="12"/>']
-b += [line(X, Y-240, X, Y+240, CUT, 4), line(X-240, Y, X+240, Y, CUT, 4)]
-b += [hole(X+S*x, Y-S*y) for x, y in map(goatplace, range(1, 101))]
-b += [bold(X+162, Y-22, '60', 34, RED), bold(X-120, Y-110, '0', 34, RED), bold(X-150, Y+92, '20', 34, RED), bold(X+80, Y+142, '20', 34, RED)]
-b += [text(X+S*110, Y-S*245, 'thistles', 18), text(X+S*188, Y+S*160, 'hay rack', 18), text(X-14, Y-12, 'the post', 18, INK, 'end')]
-b += [f'<path d="M{X-S*6-3} {Y+S*8+3} L{X-70} {Y+190} " stroke="#5f6b74" stroke-width="4" stroke-linecap="round"/><circle cx="{X-71}" cy="{Y+194}" r="6" fill="none" stroke="#5f6b74" stroke-width="3"/>']
-b += [bold(66, 80, 'north', 18, INK), arrow(66, 60, 66, 22, INK, 4, 14), herder(76, 500, 1.3, 1, (52, -72)), goat(690, 500, 1.0, -1)]
-save('3-cheese.svg', 760, 524, b, 'A round cheese that is cut in four through the middle. Sixty holes in the upper right piece, none in the upper left one, twenty in each of the lower ones')
+def small_squares(t, num):
+    s = Sheet(700, 352)
+    s.rect(40, 30, 260, 260, '#fff', INK, 2, r=0)
+    meadow(s, 170, 160, 129)
+    post(s, 170, 160)
+    s.size(40, 312, 300, 312, t['steps'])
+    s.rect(224, 84, 8, 8, '#fff', ORANGE, 2, r=0)
+    for y, end in ((84, 24), (92, 300)):
+        s.line(232, y, 400, end, ORANGE, 1.3, '4 4')
+    s.rect(400, 24, 276, 276, GRASS, r=0)
+    for j in range(4):
+        s.line(400 + 92 * j, 24, 400 + 92 * j, 300, INK, 1.6)
+        s.line(400, 24 + 92 * j, 676, 24 + 92 * j, INK, 1.6)
+    for n, spot in enumerate(((16, 24), None, (68, 30), None, None, None, (26, 66), None, (72, 70))):
+        if spot:
+            sheep(s, 400 + 92 * (n % 3) + spot[0], 24 + 92 * (n // 3) + spot[1], .9)
+    s.line(492, 208, 584, 116, ORANGE, 3)
+    s.dot(492, 208, ORANGE, 5)
+    s.dot(584, 116, ORANGE, 5)
+    s.add(f'<text x="534" y="156" font-size="15" font-weight="700" text-anchor="middle" fill="{ORANGE}" transform="rotate(-45 534 156)">{t["diag"]}</text>')
+    s.size(400, 322, 492, 322, t['half'])
+    return s
 
-# ---- 2: the six pieces, each drawn with the same size
-b = [f'<rect width="760" height="560" fill="{PAPER}"/>']
-W, COUNTS = 218, (20, 19, 18, 16, 12, 3)
-for i in range(6):
-    side, x0, y0 = 600/2**(i+1), 22+(i % 3)*249, 40+(i//3)*272
-    x1, y1, q = x0+W, y0, W/side
-    b += [f'<rect x="{x0}" y="{y0}" width="{W}" height="{W}" fill="{CHEESE}" stroke="{CUT}" stroke-width="3"/>']
-    if i < 5:
-        b += [f'<rect x="{x0+W/2}" y="{y0}" width="{W/2}" height="{W/2}" fill="{GOLD}" opacity=".45"/>', line(x0+W/2, y0, x0+W/2, y0+W, CUT, 2, 'stroke-dasharray="7 6"'), line(x0, y0+W/2, x1, y0+W/2, CUT, 2, 'stroke-dasharray="7 6"')]
-    b += [hole(x1+q*x, y1-q*y, 4) for x, y in map(goatplace, range(61, 101, 2)) if x > -side and y > -side]
-    b += [f'<circle cx="{x1}" cy="{y1}" r="8" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', bold(x0+4, y0-12, f'{side:.4g} m' if i < 5 else '9.4 m', 19, INK, 'start'), bold(x0+18, y0+W-16, str(COUNTS[i]), 30, RED, 'start')]
-b += [text(262-30, 30, 'the post', 16, WOOD, 'end')]
-save('3-cuts.svg', 760, 560, b, 'Six squares of cheese, each a quarter of the one before and drawn at the same size. Each has a corner at the post, and the holes run to this corner')
 
-# ---- 3: with a rind, without a rind, without an end
-b = [f'<rect width="760" height="330" fill="{PAPER}"/>']
-for cx, rind in ((130, True), (380, False)):
-    b += [f'<circle cx="{cx}" cy="140" r="104" fill="{CHEESE}" ' + (f'stroke="{RIND}" stroke-width="13"/>' if rind else f'stroke="{RIND}" stroke-width="2.5" stroke-dasharray="3 8"/>')]
-    b += [hole(cx+104-(150/k**1.25), 140-52/k**1.25*sin(k), 4.2) for k in range(1, 40)] if not rind else [hole(cx+(104-150/k**1.25), 140-52/k**1.25*sin(k), 4.2) for k in range(1, 40)]
-    b += [f'<circle cx="{cx+104}" cy="140" r="12" fill="{GREEN if rind else PAPER}" fill-opacity="{.45 if rind else 1}" stroke="{GREEN if rind else RED}" stroke-width="4"/>']
-b += [f'<path d="M756 40 H560 C520 40 512 90 512 140 C512 190 520 240 560 240 H756 Z" fill="{CHEESE}"/><path d="M756 40 H560 C520 40 512 90 512 140 C512 190 520 240 560 240 H756" fill="none" stroke="{RIND}" stroke-width="13"/>']
-b += [hole(548+42*k, 172-60/(k+1), 5) for k in range(5)] + [arrow(560, 196, 748, 196, RED, 5, 16)]
-b += [bold(130, 290, 'with a rind', 21, GREEN), bold(380, 290, 'without a rind', 21, RED), bold(634, 290, 'without an end', 21, RED), text(130, 316, 'closed and bounded', 17), text(380, 316, 'not closed', 17), text(634, 316, 'not bounded', 17)]
-save('3-rind.svg', 760, 330, b, 'Three cheeses. In the first the holes crowd at the rind. In the second they crowd at an edge that is missing. The third has no end, and the holes run away')
+def hundred(t, num):
+    s, u = Sheet(700, 350), 300 / SHEET
+    for n, x0 in enumerate((20, 380)):
+        cx, cy = x0 + 150, 165
+        s.rect(x0, 15, 300, 300, '#fffdf6', INK, 1.8, r=0)
+        meadow(s, cx, cy, 100 * u)
+        for x, y in RINGS[:100]:
+            s.dot(cx + x * u, cy - y * u, INK, 2.6)
+        if n == 0:
+            s.text(cx, 338, t['dots'], size=15)
+            post(s, cx, cy)
+            continue
+        s.line(x0, cy, x0 + 300, cy, ORANGE, 2.5, '9 6')
+        s.line(cx, 15, cx, 315, ORANGE, 2.5, '9 6')
+        for name, a, b in (('NW', x0 + 24, 42), ('NE', x0 + 276, 42), ('SW', x0 + 24, 302), ('SE', x0 + 276, 302)):
+            s.text(a, b, COUNTS[name], ORANGE, size=20, bold=True)
+    s.arrow(328, 165, 372, 165, INK, 2.5)
+    return s
 
-# ---- the still picture of the play
-b = [f'<rect width="418" height="230" fill="{PAPER}"/><rect x="104" y="10" width="210" height="210" fill="{CHEESE}" stroke="{RIND}" stroke-width="5"/>', line(209, 12, 209, 218, CUT, 3), line(106, 115, 312, 115, CUT, 3)]
-b += [hole(209+x*.34, 115-y*.34, 2.4) for x, y in map(goatplace, range(1, 101))]
-b += [bold(52, 74, '0', 28, RED), bold(366, 74, '60', 28, RED), bold(52, 180, '20', 28, RED), bold(366, 180, '20', 28, RED)]
-save('play-still.svg', 418, 230, b, 'A square cheese in four pieces with 0, 60, 20 and 20 holes')
+
+def zoom(t, num):
+    s, w = Sheet(700, 190), 116
+    for j in range(5):
+        x0, y0, (a, b, side) = 14 + 139 * j, 20, NEST[j]
+        u = w / float(side)
+        s.rect(x0, y0, w, w, '#fffdf6', INK, 1.8, r=0)
+        c, d, half = NEST[j + 1]
+        s.rect(x0 + float(c - a) * u, y0 + w - float(d + half - b) * u, w / 2, w / 2, PALE, r=0)
+        s.line(x0, y0 + w / 2, x0 + w, y0 + w / 2, ORANGE, 1.6, '6 5')
+        s.line(x0 + w / 2, y0, x0 + w / 2, y0 + w, ORANGE, 1.6, '6 5')
+        here = [p for p in RINGS if inside(p, NEST[j])][:70]
+        for x, y in here:
+            s.dot(x0 + (x - float(a)) * u, y0 + w - (y - float(b)) * u, INK, 2)
+        s.rect(x0, y0, w, w, 'none', INK, 1.8, r=0)
+        s.text(x0 + w / 2, y0 + w + 24, int(side), bold=True)
+        if j < 4:
+            s.arrow(x0 + w + 2, y0 + w / 2, x0 + w + 21, y0 + w / 2, INK, 2, head=8)
+    return s
+
+
+def nested(t, num):
+    s = Sheet(700, 400)
+
+    def panel(x0, y0, w, start, last, marks):
+        a, b, side = NEST[start]
+        u = w / float(side)
+        for j in range(start, last + 1):
+            c, d, e = NEST[j]
+            s.rect(x0 + float(c - a) * u, y0 + w - float(d + e - b) * u, float(e) * u, float(e) * u, DEEPER[j - 1], ORANGE, 2, r=0)
+        for k, place in marks.items():
+            x, y = RINGS[k - 1]
+            px, py = x0 + (x - float(a)) * u, y0 + w - (y - float(b)) * u
+            s.dot(px, py, INK, 5)
+            if place:
+                s.text(px + place[0], py + place[1], k, size=15, bold=True)
+    panel(14, 20, 340, 1, 5, dict(zip(PICKED, [(16, 5), (-14, 5), (-14, 4), None, None, None], strict=True)))
+    panel(396, 50, 288, 3, 6, dict(zip(PICKED[2:], [(22, 6), (18, 14), (-20, 5), (24, 5)], strict=True)))
+    a, b, side = NEST[3]
+    u = 340 / 128
+    x, y = 14 + float(a) * u, 360 - float(b + side) * u
+    s.line(x + float(side) * u, y, 396, 50, GREY, 1.2, '4 4')
+    s.line(x + float(side) * u, y + float(side) * u, 396, 338, GREY, 1.2, '4 4')
+    s.text(184, 384, '128', bold=True)
+    s.text(540, 362, '32', bold=True)
+    return s
+
+
+def coordinates(t, num):
+    s = Sheet(700, 330)
+    u, cx, cy = 2.3, 165, 155
+    s.line(cx - 130, cy, cx + 130, cy, GREY, 1.3)
+    s.line(cx, cy - 100, cx, cy + 100, GREY, 1.3)
+    a, b, h = (cx + 40 * u, cy - 30 * u), (cx - 40 * u, cy + 30 * u), (cx + 40 * u, cy + 30 * u)
+    s.line(*a, *h, BLUE, 2.2, '6 5')
+    s.line(*b, *h, BLUE, 2.2, '6 5')
+    s.text(a[0] + 12, cy + 6, '60', BLUE, at='start', bold=True)
+    s.text(cx + 14, h[1] - 9, '80', BLUE, bold=True)
+    for p, words, dy in ((a, [*t['rows'], f"({num(40)}{t['sep']} {num(30)})"], -56), (b, [*t['other'], f"({num(-40)}{t['sep']} {num(-30)})"], 24), (h, [*t['hay'], f"({num(40)}{t['sep']} {num(-30)})"], 24)):
+        s.dot(*p, ORANGE if p == h else INK, 6)
+        for i, word in enumerate(words):
+            s.text(p[0], p[1] + dy + 18 * i, word, ORANGE if p == h else INK, size=15, bold=True)
+    post(s, cx, cy)
+    x0, y0, v = 410, 20, 1.02
+    s.rect(x0, y0, 256, 256, '#fffdf6', INK, 1.6, r=0)
+    s.rect(x0 + (128 + 34) * v, y0, 16 * v, 256, '#dbe7f5', BLUE, 1.6, r=0)
+    s.rect(x0 + (128 + 34) * v, y0 + (128 - 62) * v, 16 * v, 16 * v, PALE, ORANGE, 2.2, r=0)
+    for x, y in RINGS[:160]:
+        good = 34 <= x <= 50
+        s.dot(x0 + (128 + x) * v, y0 + (128 - y) * v, ORANGE if good and 46 <= y <= 62 else BLUE if good else '#b9b3a4', 2.6)
+    s.text(x0 + 172 * v, 298, t['strip'], BLUE, size=15, bold=True)
+    s.line(x0 + 162 * v, y0 + 64 * v, x0 + 124, y0 + 36, GREY, 1.2)
+    s.text(x0 + 126, y0 + 26, t['then'], ORANGE, at='end', size=15, bold=True)
+    return s
+
+
+def five_sets(t, num):
+    s = Sheet(700, 210)
+    for j, name in enumerate(t['sets']):
+        x0, cy = 8 + 138 * j, 78
+        cx = x0 + 66
+        if j < 2:
+            meadow(s, cx, cy, 54, '' if j == 0 else '7 6')
+            s.dot(cx, cy, WOOD, 3)
+        if j == 1:
+            for k in range(1, 12):
+                x, y = 60 - 60 / k, 80 - 80 / 2 ** k
+                s.dot(cx + x * .54, cy - y * .54, INK, 3)
+            s.add(f'<circle cx="{cx + 32.4:.1f}" cy="{cy - 43.2:.1f}" r="5" fill="#fff" stroke="{ORANGE}" stroke-width="2.5"/>')
+        if j == 2:
+            s.arrow(x0 + 6, cy, x0 + 130, cy, WOOD, 4)
+            for k in range(1, 5):
+                s.dot(x0 + 6 + 24 * k, cy, INK, 5)
+                s.text(x0 + 6 + 24 * k, cy - 14, k, size=14, bold=True)
+        if j == 3:
+            s.line(x0 + 8, 132, x0 + 130, 132, GREY, 1.2)
+            s.line(x0 + 8, 132, x0 + 8, 16, GREY, 1.2)
+            s.curve([(x0 + 8 + 3 * q, 132 - 300 / q) for q in [2.7 + i * .5 for i in range(76)]], WOOD, 3.5)
+            for k in (1, 2, 3, 4):
+                q = 9 * k
+                s.dot(x0 + 8 + 3 * q, 132 - 300 / q, INK, 5)
+                s.text(x0 + 8 + 3 * q + 4, 132 - 300 / q - 12, k, size=14, bold=True)
+        if j == 4:
+            s.rect(cx - 5, cy - 28, 10, 56, WOOD, r=2)
+        s.text(cx, 164, name, size=15)
+        good = j in (0, 4)
+        s.text(cx, 190, t['verdict'][0 if good else 1], BLUE if good else ORANGE, size=15, bold=True)
+    return s
+
+
+def growing(t, num):
+    s, R = Sheet(700, 330), 140
+    for n, cx in enumerate((170, 520)):
+        cy = 155
+        s.add(f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="{"#f3c9a0" if n else GRASS}"/>')
+        radii = [R * (1 - 1 / k) for k in range(2, 6 if n else 30)]
+        for r in reversed(radii):
+            s.add(f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" fill="{GRASS}"/>')
+        for r in radii:
+            s.ring(cx, cy, r, colour=BLUE, width=1.6 if r < 120 else .8, dash='')
+        s.ring(cx, cy, R, colour=WOOD, width=3, dash='8 6')
+        post(s, cx, cy)
+        s.text(cx + 8, cy - R / 2 + 18, 50, BLUE, at='start', size=14, bold=True)
+        s.text(cx, 322, t['few'] if n else t['all'], bold=True)
+    s.line(520 - 126 * cos(pi / 5), 155 - 126 * sin(pi / 5), 372, 46, GREY, 1.2)
+    s.text(366, 38, t['bare'], ORANGE, size=15, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'], w=206)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (small_squares, hundred, zoom, nested, coordinates, five_sets, growing, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

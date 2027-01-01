@@ -1,251 +1,168 @@
 ---
-title: Đồng hồ đếm bước chân
+title: Để đồng hồ ở nhà
+form: 2
+quote: "Quãng đường lúc nào cũng vậy. Chỉ có tôi là mỗi hôm một khác."
+by: "Bác Barsev, khi bị hỏi sao đến muộn thế"
 ---
 
-::: sofar
-**Chuyện đã qua.** Dây cho Khúc Cua Dài đã mua xong. Nó dài 800 mét, nặng 80 ki-lô-gam, và chỉ con la mới chở lên nổi. Trên ấy phải có người đóng cọc vào đá, người đưa cọc và người nhả dây, cả ba cùng một lúc và cùng một chỗ. Vì thế Barsev đã viết một bản danh sách. Ông ngồi viết đến quá mười giờ, và đó là một bản danh sách tốt.
+"Một tiếng," bác Barsev nói. "Bốn phút," cậu bé đi xe thư nói. Alice chỉ vừa hỏi đường đến mạch nước xa bao nhiêu.
+
+Hai người có thể cãi nhau đến tối, mà cả hai đều đúng. Bác Barsev đi với con la Perhaps thì mất một tiếng. Xe thư có một con la non chưa biết nghĩ ngợi là gì, và nó chạy nước kiệu hết con đường ấy trong bốn phút. Thế thì xa bao nhiêu?
+
+Oliver định giải quyết chuyện này bằng khoa học. Cậu buộc chiếc đồng hồ báo thức của nhà ga vào yên của Perhaps rồi cho đi. Đồng hồ đã cũ, thích lúc nào thì reo lúc ấy. Đi được mười phút thì nó reo. Perhaps nghe tiếng chuông, tưởng đã ba giờ, liền ngồi xuống đợi yến mạch. Mười phút sau Perhaps hết hy vọng, lại đi tiếp. Đến phút thứ bốn mươi thì chuông reo lần nữa. Perhaps đến mạch nước sau đúng một tiếng. "Tôi đã bảo mà," bác Barsev nói. "Lần nào chẳng ngồi xuống hai bận. Cần gì đến đồng hồ."
+
+## Hai bảng giờ
+
+Alice đã trải một sợi dây dọc theo con đường, hết dây lại trải tiếp, qua đủ mọi khúc quanh, và đếm được $600$ mét. Với mỗi con la, cô ghi lại sau bao nhiêu phút thì đã đi được bao nhiêu mét.
+
+| Phút | 0 | 4 | 10 | 20 | 30 | 40 | 50 | 60 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Perhaps mang đồng hồ, mét | 0 | 60 | 150 | 150 | 300 | 450 | 450 | 600 |
+| Con la của xe thư, mét | 0 | 600 | | | | | | |
+
+Sau bốn phút, con la này đã đến nơi, còn con la kia mới bắt đầu. Rồi Alice hỏi theo chiều ngược lại: mỗi con la đến mét này vào phút thứ mấy?
+
+| Ở mét thứ | 0 | 150 | 300 | 450 | 600 |
+|---|---:|---:|---:|---:|---:|
+| Perhaps, phút thứ | 0 | 10 đến 20 | 30 | 40 đến 50 | 60 |
+| Con la của xe thư, phút thứ | 0 | 1 | 2 | 3 | 4 |
+| Ở đó nhìn thấy | nhà ga | cây thông cong | tảng đá trắng | cánh cổng | mạch nước |
+
+![Hình 1. Một con đường dài 600 mét, cứ 150 mét có một cái cọc. Bên trên là số phút của Perhaps, bên dưới là số phút của xe thư.](figs/01-vi.svg)
+
+Hãy nhìn hàng cuối. Hàng này giống nhau cho cả hai con la. Ở mét thứ $300$ có một tảng đá trắng, và nó vẫn ở đó với con la chậm, với con la nhanh, với con la đang ngồi, và cả trong đêm khi chẳng có ai đi qua. Số phút thuộc về một chuyến đi. Số mét thuộc về con đường.
+
+"Vậy thì ta bỏ đồng hồ ra," Alice nói. Bác Barsev tháo nó xuống. Bác đã muốn làm việc ấy từ lâu.
+
+## Mốc thay cho giờ
+
+Ở bài 3.1 ta nói rằng đường cong là một quy tắc cho biết vị trí ứng với mỗi con số, và con số ta dùng là thời gian. Nhưng không ai bắt phải dùng thời gian. Hãy lấy số $s$ là số mét đã nằm lại phía sau ta trên đường. Với mỗi $s$ từ $0$ đến $600$ có đúng một chỗ. Số $s$ này được gọi là **tham số độ dài cung**. "Cung" chỉ là tên gọi của một mẩu đường cong.
+
+Ai đi sao cho chính $s$ là đồng hồ thì cứ mỗi đơn vị thời gian đi được một mét. Tốc độ lúc nào cũng là $1$: một mét đường cho mỗi mét đường. Nghe như nói đùa, nhưng được lợi chính là ở chỗ ấy. Chuyện đi nhanh hay chậm không còn nữa, chỉ còn lại con đường.
+
+![Hình 2. Số mét đã đi theo số phút. Với Perhaps, đường vẽ có hai bậc nằm ngang, với xe thư thì dốc và thẳng. Cả hai cùng lên đến 600.](figs/02-vi.svg)
+
+Làm sao đi từ giờ sang mét? Cộng lại. Theo bài 3.2, số mét đã đi đến lúc $t$ là tích phân của tốc độ từ đầu đến $t$. Gọi số ấy là $s(t)$. Theo định lý cơ bản ở N1 Chương 11, hàm số $s(t)$ tăng nhanh đúng như tốc độ bảo: $s'(t)$ là tốc độ lúc $t$. Trên hình vẽ, tốc độ là độ dốc, còn lúc nghỉ là một bậc nằm ngang.
+
+::: {.verse}
+**Bao xa?**
+
+| "Bao xa thì đến mạch nguồn?"
+|     Bác rằng một tiếng, la luôn đòi ngồi.
+| Cậu kia: "Bốn phút đến rồi!"
+|     Hai người hai số, không lời nào sai.
+|
+| Cô đem dây trải đường dài,
+|     Sáu trăm mét đúng, chẳng ai bớt gì.
+| Đồng hồ thì cứ chạy đi,
+|     Mét trên đường vẫn nằm lì chẳng trôi.
 :::
 
-*Sau 20 phút, cúi đầu*, trên miếng bìa viết thế. *Sau 45 phút, cấm hét. Sau 70 phút, uống nước. Sau 90 phút, nửa đường, đợi. Sau hai tiếng, đỉnh dốc. Sau hai tiếng 56 phút, đi chậm. Sau ba tiếng, đến nơi.*
+## Cầu thang quanh tháp
 
-"Có một tảng đá chìa ra trên đường," Barsev nói. "Có một quãng tuyết treo ở trên, nó không ưa tiếng ồn. Có một con suối. Sương mù thì chẳng thấy gì đâu. Nên cứ theo cái này mà đi."
+Dễ nhất là một con đường có tốc độ không bao giờ đổi. Nửa đường đến mạch nước có một tháp canh tròn, cầu thang chạy vòng bên ngoài. Tường tháp cách tâm $4$ mét. Cứ đi vòng được một góc bằng $1$, tức là 1 radian, thì bậc thang lên cao $3$ mét. Vậy sau góc $t$ ta ở vị trí $(4\cos t;\ 4\sin t;\ 3t)$. Đường cong này được gọi là **đường xoắn ốc trụ**.
 
-"Theo cái này," Oliver nói và lật cả mặt sau miếng bìa ra xem. Nhưng mặt sau không có gì.
+Một vòng dài bao nhiêu? Góc của một vòng là $2\pi$. Trên mặt đất, một vòng là $2\pi\cdot4=8\pi\approx25{,}1$ mét, và nó lên cao $2\pi\cdot3=6\pi\approx18{,}8$ mét. Alice nghĩ đến cái nhãn trên lọ mứt. Nhãn cong theo lọ, nhưng bóc ra thì trải phẳng được. Cô cũng bóc bức tường tháp như thế trong tưởng tượng rồi trải phẳng. Cầu thang thành một đường thẳng, cạnh huyền của một tam giác vuông:
 
-Họ muốn tập trước một lần, vào buổi sáng, không có con la. Hai giờ rưỡi nó mới đi, có dây hay không có dây cũng thế, không sớm hơn. Ai cũng chép lại danh sách. Ai cũng được Barsev đưa cho một chiếc đồng hồ, và khi mọi chiếc đều chỉ chín giờ thì họ rời cột đá số hai. Oliver cầm búa. Giáo sư mang cọc. Alice kéo chiếc xe trượt con, trên có một cuộn chỉ đỏ, đóng vai sợi dây.
+$$\sqrt{(8\pi)^2+(6\pi)^2}=10\pi\approx31{,}4.$$
 
-Năm phút sau thì chẳng ai nhìn thấy ai nữa. Nhưng không sao, họ có bản danh sách.
+![Hình 3. Bên trái là cầu thang quanh tháp, nét đứt ở chỗ bị tháp che. Bên phải là một vòng với bức tường đã trải phẳng. Nó là cạnh huyền của một tam giác vuông.](figs/03-vi.svg)
 
-## Nửa đường
+Tốc độ cũng nói như thế. Vận tốc là $(-4\sin t;\ 4\cos t;\ 3)$, và độ dài của nó lúc nào cũng là $\sqrt{16\sin^2t+16\cos^2t+9}=\sqrt{25}=5$. Năm mét cho mỗi đơn vị góc, vậy một vòng là $5\cdot2\pi=10\pi$. Cho nên sau $s$ mét, góc là $\frac s5$. Ta đặt số ấy vào chỗ của $t$ và được cầu thang có mốc theo mét:
 
-Sau hai mươi phút, Oliver cúi đầu. Cậu đang đứng trên một sườn dốc trống trải, và trên đầu cậu chỉ có sương mù. Cậu đếm đến mười rồi đứng lên. Đằng nào thì cậu cũng đang bực, vì năm phút trước có một tảng đá đập vào đầu cậu.
+$$\Bigl(4\cos\frac s5;\ 4\sin\frac s5;\ \frac{3s}5\Bigr).$$
 
-Sau bốn mươi lăm phút, cậu không hét. Cậu còn không cả ho. Có điều lúc ba mươi tư phút cậu thấy chán, và đã gọi to hỏi xem hai người kia có đi không đấy. Họ nghe thấy. Tuyết cũng nghe thấy. Đến giờ cậu vẫn còn đang moi tuyết trong cổ áo ra.
+Thử xem. Sau $5$ mét cầu thang, ta lên cao thêm $3$ mét và đi vòng quanh tháp được $4$ mét. Trên bức tường trải phẳng, đó là một tam giác nhỏ với các cạnh $4$, $3$ và $5$. Mốc của mét thứ $1$ nằm ở khoảng $(3{,}92;\ 0{,}79;\ 0{,}6)$.
 
-Sau hai mươi phút, giáo sư cũng cúi đầu, rất lịch sự, trước khoảng không. Mười phút sau, tảng đá lấy mất cái mũ của ông.
+## Đổi đồng hồ
 
-Alice cúi đầu, và tảng đá đi qua bên trên dải ruy băng đỏ của cô. Cô giữ im lặng, và tuyết nằm yên. Cô uống nước suối. Cô thấy bản danh sách này thật là tuyệt.
+Nếu đi cũng con đường ấy theo một đồng hồ khác thì mũi tên ra sao? Lấy con đường thẳng $(3t;4t)$ với mũi tên $(3;4)$ rồi thay $t$.
 
-Sau chín mươi phút, cùng một lúc, cả ba người đọc thấy: *nửa đường, đợi*. Thế là họ đợi.
+| Đồng hồ mới $u$ | Quy tắc của con đường | Vận tốc | Tốc độ |
+|---|---|---|---:|
+| $t=u$, đồng hồ cũ | $(3u;\ 4u)$ | $(3;4)$ | 5 |
+| $t=2u$, chạy nhanh gấp đôi | $(6u;\ 8u)$ | $(6;8)$ | 10 |
+| $t=-u$, chạy lùi | $(-3u;\ -4u)$ | $(-3;-4)$ | 5 |
 
-Alice đứng bên tảng đá phẳng, ở khúc ngoặt thứ ba của đường chữ chi. Một ngày như thế ở đó chẳng có gì mà ngắm, nên cô cởi một chiếc găng và phủi tuyết trên tảng đá. Hôm thứ Hai, cô đã chạm phải một đường rãnh ở đây. Đó là một chữ cái, và sau nó còn nhiều chữ nữa. Tảng đá viết:
+Mũi tên cũ được nhân với một số, và số ấy là nhịp của đồng hồ: $t$ thay đổi bao nhiêu khi $u$ tăng một đơn vị. Đó là quy tắc đạo hàm của hàm hợp ở N1, làm cho từng tọa độ. Cho nên tại mỗi mốc trên đường, ai đi qua thì mũi tên cũng nằm trên cùng một đường thẳng. Đồng hồ có thể làm mũi tên dài ra, ngắn lại hay quay ngược, nhưng không bao giờ làm nó lệch sang bên. Ở chỗ con đường tự cắt mình, như chỗ tảng đá cao ở bài 3.1, một vị trí có hai mốc. Mỗi mốc có đường thẳng riêng.
 
-**NỬA ĐƯỜNG. CHẲNG CÓ AI. B.**
+![Hình 4. Ba đồng hồ tại một mốc trên đường. Các mũi tên dài ngắn khác nhau, một cái còn chỉ ngược lại, nhưng tất cả nằm trên cùng một tiếp tuyến.](figs/04-vi.svg)
 
-Cô nhìn dòng chữ một lúc. Trời lạnh, và không ai đến ngoài Euclid, mà nó thì không tính phút.
+Còn độ dài con đường? Tốc độ gấp đôi trong một nửa thời gian thì vẫn thế. Nói chung, đó là quy tắc đổi biến của tích phân ở N1 Chương 11. Đồng hồ chỉ cần một điều kiện: nhịp không bao giờ bằng $0$. Nhịp bằng $0$ thì mũi tên biến mất, người đi đứng yên, mà bài 3.1 đã cho biết chuyện gì có thể xảy ra khi đứng yên.
 
-![Hình 1. Mười giờ rưỡi. Ai cũng đang đợi ở nửa đường, đúng như bản danh sách.](figs/1-halfway.svg)
+Như vậy mọi đường cong chính quy đều đánh mốc được theo mét. Tốc độ của nó không bao giờ bằng $0$, nên $s(t)$ tăng mãi, và mỗi mét ứng với đúng một thời điểm. Có bao nhiêu cách đặt mốc? Cậu bé xe thư tất nhiên đếm từ mạch nước, vì nhà cậu ở đó. Mốc của cậu và mốc của ta chỉ khác nhau ở hai điều: số $0$ nằm đâu, và hướng nào là hướng tới. Không có cách thứ ba. Nếu cả hai đều có tốc độ $1$ thì nhịp đổi từ đồng hồ này sang đồng hồ kia ở đâu cũng có độ lớn $1$, và vì nhịp không có bước nhảy nên nó luôn là $1$ hoặc luôn là $-1$.
 
-Buổi trưa, cả bọn ngồi trong bếp của Barsev, và không ai nói với hai người còn lại câu nào.
+## Mốc nằm ở đâu?
 
-"Anh đã ở nửa đường," cuối cùng Oliver nói. "Suốt. Nửa tiếng đồng hồ."
+"Thế thì làm với một con đường cong đi," Oliver nói. Ý cậu là đường $y=x^2$, đường mà cậu tự vẽ được. Alice viết nó thành $(t;\ t^2)$. Tốc độ là $\sqrt{1+4t^2}$, nên ở $x=0$ tốc độ là $1$, còn ở $x=2$ thì hơn $4$. Số mét đã đi từ $0$ đến $t$ là
 
-"*Em* đã ở nửa đường," Alice nói.
+$$s(t)=\tfrac12t\sqrt{1+4t^2}+\tfrac14\ln\bigl(2t+\sqrt{1+4t^2}\bigr).$$
 
-"Ông cũng ở đó," giáo sư nói. "Ông còn gọi nữa, nhưng chỉ gọi khẽ thôi."
+Công thức này tra được trong bảng tích phân. Lấy đạo hàm thì lại được tốc độ, và đó là một bài tập tốt để làm trên tàu. Đến $x=1$, công thức cho $1{,}479$ mét, đến $x=2$ cho $4{,}647$ mét. Thế là bước thứ hai về phía đông chứa hơn $3$ mét đường.
 
-"Thế thì phải nhìn thấy anh chứ!"
+Bây giờ Oliver muốn có các mốc, tức là $t$ ứng với một $s$ cho trước. Cậu thử giải dòng trên để tìm $t$. Sau nửa tiếng cậu có hai tờ giấy kín chữ, và tờ nào cũng có $t$ ở cả hai vế. Không phải lỗi của cậu: trong công thức ấy $t$ có mặt cả bên ngoài lẫn bên trong logarit. Không thể rút $t$ ra bằng các hàm quen thuộc, điều này ở đây bạn hãy tạm tin. Nhưng các mốc vẫn có thật. Ta có thể nhờ máy đi tìm, cứ nhích tới một chút, nhích lui một chút.
 
-Phía bếp lò có cái gì rơi. Đó là cái nắp ấm, và Barsev nhặt nó lên. "Cả ba đều ở đó," ông nói, "mà chẳng ai thấy ai." Ông nói với cái ấm. Rồi ông ra với con la, dù nó đã được chải lông rồi.
+| Mốc, số mét tính từ điểm thấp nhất | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| $x$ của mốc, khoảng | 0,76 | 1,21 | 1,55 | 1,84 |
 
-## Cái đồng hồ hỏng
+![Hình 5. Đường y = x². Bên trái, các mốc cách đều theo x. Trên đường, chúng ngày càng xa nhau. Bên phải, cứ mỗi mét đường có một mốc.](figs/05-vi.svg)
 
-"Đơn giản thôi," Oliver nói. "Mọi người chậm quá. Cứ đi hết một tốc độ là xong. Tốc độ của anh."
+Chuyện thường vẫn như vậy. Ta biết là có các mốc theo mét, ta dùng chúng để suy nghĩ, còn khi tính toán thì dùng chiếc đồng hồ nào sẵn trong tay.
 
-"Con la chở tám mươi ki-lô-gam," Alice nói. "Anh đi mà bảo nó."
+## Con đường đã đi
 
-"Thì tốc độ của nó."
+![Hình 6. Từ giờ sang mét, và những gì còn lại khi nhịp đi đã biến mất.](figs/06-vi.svg)
 
-"Ông e rằng," giáo sư nói, "thế vẫn còn nhanh quá với ông."
-
-Oliver thở dài và kéo ống quần lên. Ở đó là chiếc đồng hồ trên xe trượt của Edmund, có quai đỏ. Cậu đeo nó chỉ vì nó giảm nửa giá. "Cái này cũng vô dụng nốt," cậu nói. "Xem này. Mười rưỡi anh đến đỉnh dốc, anh đợi nửa tiếng, mà nó vẫn chỉ y như lúc anh đến. Anh chạy thì nó chạy. Anh đứng thì nó ngủ. Đến một phút nó cũng không đếm nổi."
-
-"Nó chỉ bao nhiêu?" Alice hỏi.
-
-"Hai nghìn bốn trăm. Thế là mấy giờ?"
-
-"Còn ở cây thông trụi lá? Lúc ở đó anh có nhìn không?"
-
-Cậu có nhìn, vì lúc ấy cậu vẫn còn hy vọng. "Sáu trăm. Đến khúc ngoặt sau thì một nghìn hai trăm. Mà chặng ấy anh còn chạy mất một nửa."
-
-Alice đặt thìa xuống. "Anh chạy," cô nói, "mà vẫn sáu trăm?"
-
-"Đã bảo mà. Hỏng rồi."
-
-Ba người đi trên cùng một con đường, và mỗi người có một tốc độ riêng. Bản danh sách phải viết thế nào để đúng với cả ba?
-
-## Mét
-
-"Tảng đá có đến sau hai mươi phút đâu," Alice nói chậm rãi. "Nó đâu phải tàu hỏa. Nó cứ treo ở đấy. *Mình* đi đến chỗ *nó*, người thì đến sớm, người thì đến muộn."
-
-"Thì anh nói thế mà. Chậm quá."
-
-"Không, anh nghe này. Sáu trăm, rồi lại sáu trăm, nhanh hay chậm cũng thế. Anh đi mất bao lâu, cái đồng hồ này mặc kệ. Nó đếm xem chân anh đi được mấy vòng! Mà từ cột đá đến cây thông là chín trăm mét. Vậy mỗi lần nó kêu tích là anh đi thêm được một mét rưỡi. Nó có hỏng đâu. Nó là đồng hồ của con đường."
-
-Oliver nhìn xuống chân mình, lần này nể hơn hẳn.
-
-"Nhưng tảng đá thì không có chân," giáo sư nói. "Vậy ta viết gì cho tảng đá?"
-
-"Số mét ạ. Nó nằm ở quãng nào của con đường." Alice đã cầm bút chì. "Bản danh sách là chuyến đi của riêng bác Barsev, ba năm trước. Leo hết đường chữ chi bác ấy mất hai tiếng, mà đường ấy dài 3.600 mét. Mỗi phút ba mươi mét. Vậy sau hai mươi phút thì *bác ấy* ở mét 600. Tảng đá ở chỗ đó. Với ai nó cũng ở mét 600, với anh, với con la, với cả người đau chân."
-
-Cô gạch đi và viết lại. Việc ấy nhanh, ba mươi nhân hai mươi, ba mươi nhân bốn mươi lăm, ba mươi nhân bảy mươi. Sau đỉnh dốc là phần đường ngang. Trên bản đồ, Sevlumma ghi cho phần này 3.200 mét, còn Barsev ghi một tiếng.
-
-| Danh sách của Barsev | Danh sách của Alice |
-| --- | --- |
-| Sau 20 phút, cúi đầu | Mét 600, cúi đầu |
-| Sau 45 phút, cấm hét | Mét 1.350, cấm hét |
-| Sau 70 phút, uống nước | Mét 2.100, uống nước |
-| Sau hai tiếng, đỉnh dốc | Mét 3.600, đỉnh dốc |
-| Sau hai tiếng 56 phút, đi chậm | Mét 6.600, đi chậm |
-| Sau ba tiếng, đến nơi | Mét 6.800, đến nơi |
-
-Có một dòng cô bỏ ra. Cô không nói gì về dòng ấy.
-
-"Mà chân ông thì không có đồng hồ," giáo sư nói.
-
-"Ông có hai bàn chân ạ," Alice nói. "Ông đứng thì chúng cũng đứng."
-
-Họ thử ngay ngoài sân. Mỗi lần chân trái của Oliver đi hết một vòng thì cậu tiến được một mét rưỡi. Với giáo sư là một mét hai mươi. Vậy tảng đá đến với Oliver sau 400 tiếng tích, với giáo sư sau 500, và vẫn là một tảng đá.
-
-![Hình 2. Ba chuyến đi. Bản danh sách tính bằng phút là đường thẳng đứng, nó gặp ba chuyến đi ở ba chỗ. Tảng đá là đường nằm ngang.](figs/2-list.svg)
-
-Lúc họ đi ra, ở lán bên đã treo một tấm biển mới. *Edmund & Sons. Đồng hồ đo đường. Hàng mới về.* Giá gấp đôi.
-
-"Hôm qua nó hỏng cơ mà," Oliver nói.
-
-"Hôm qua tôi chưa hiểu nó," Edmund nói.
-
-## Lúc năm giờ
-
-Giờ thì cũng rõ ai phải đi lúc nào. Bốn giờ rưỡi con la phải có mặt ở đỉnh dốc, vậy hai giờ rưỡi nó đi, như mọi ngày. Giáo sư đi từ một giờ rưỡi. Oliver được chơi bài đến ba giờ.
-
-Đến mét 600 ai cũng cúi đầu, mỗi người một lúc. Đến mét 1.350 không ai nói câu nào. Và bốn giờ rưỡi, giữa sương mù dày đặc, ba người và một con la đến cùng một chỗ trên núi, chênh nhau chưa đầy một phút, mà chẳng ai đi giống ai.
-
-Rồi họ có ba mươi phút. Những cái lỗ cũ vẫn còn trên vách, cứ 25 mét một lỗ. Giáo sư đưa một cái cọc, Oliver nện, ba nhát vào cọc và một nhát vào ngón tay cái, còn Alice đi bên con la, phía an toàn, và nhả dây. Bên phải họ, vách đá đi xuống một màu trắng. Không ai nhìn về phía ấy nhiều. Mét 3.800. Mét 4.000, họ đã ở tận trong cùng của khúc cua. Đến mét 4.400 thì Oliver buộc cái nút cuối cùng, và dây thừa chưa đến hai mét.
-
-Con la ngẩng đầu lên. Năm giờ rồi. Nó quay lại trên một con đường chỉ rộng bằng nó, và không ai biết nó làm thế nào. Rồi nó đi về, và bốn nhân vật nữa đi theo sau. Một trong bốn là con mèo. Nó chỉ vịn dây đúng một lần, mà vịn bằng móng.
-
-![Hình 3. Khúc Cua Dài, năm giờ kém mười lăm. Cọc, búa và dây ở cùng một chỗ.](figs/3-rope.svg)
-
-Qua đỉnh dốc được một quãng thì Oliver đâm sầm vào một cái cột. Cậu đếm lạc mất rồi, vì mải kể cho mọi người nghe mình đếm giỏi thế nào. Alice giơ đèn lên. Đó là một cái cột sắt, ai đó đã đóng nó sâu vào đá, và trên cột có những chữ được nện vào bằng búa.
-
-**NỬA ĐƯỜNG. CHẲNG CÓ AI. D.**
-
-"Chữ này là chữ trong cái túi," Oliver nói. "Chữ D trông như cái búa ấy." Rồi cậu nhớ lại chuyện Alice kể về tảng đá phẳng. "Nhưng thế thì vô lý. Con đường chỉ có *một* nửa thôi. Phải có một người nói dối."
-
-"Chân anh bảo bao nhiêu?" Alice hỏi.
-
-Cậu tính ngược lại. "Mét 3.400."
-
-Lần này cô không cần giấy. "Cả con đường là 6.800," cô nói. "Vậy D. đúng. Đây đúng là một nửa."
-
-"Còn B. thì sai!"
-
-"B. đi lên hai tiếng, đi ngang một tiếng. Cộng lại là ba. Sau một tiếng rưỡi thì bác ấy ở tảng đá phẳng." Cô hạ đèn xuống. "Bác ấy cũng đúng. Đó là một nửa thời gian của bác ấy. Còn đây là một nửa số mét. Họ hẹn gặp nhau ở nửa đường, anh Oliver ạ. Ba năm trước. Cả hai đều đến, cả hai đều đúng giờ, và họ đợi cho đến khi trời tối."
-
-"Cách nhau bao xa?" giáo sư hỏi.
-
-"Bảy trăm mét ạ," Alice nói. "Trong sương mù như thế này."
-
-![Hình 4. Một con đường và hai cái nửa.](figs/4-halves.svg)
-
-::: {.play #one-list}
-![](figs/play-still.svg)
-
-**Một dòng cho cả ba.** Bạn viết một dòng cho bản danh sách, rồi Oliver, Alice và giáo sư làm đúng như thế. Sau đó bạn thấy mỗi người đã ở đâu. Có bốn việc, và ở việc cuối có người phải quay lại lấy mũ. Nếu chơi trên giấy, bạn vẽ một con đường dài 18 xăng-ti-mét, có tảng đá ở số 6. Ba đồng xu, mỗi lượt đi 4, 3 và 2 xăng-ti-mét. Mỗi đồng phải cúi đầu sau mấy lượt? Rồi bạn viết một dòng đúng với cả ba.
-:::
+Chiều tối, Alice đi lại con đường đến mạch nước một lần nữa, từ mốc này sang mốc kia, mỗi nhịp của bài hát đúng một mét. Lúc này mũi tên của cô ở chỗ nào cũng dài đúng $1$. Nó không dài ra được, cũng không ngắn lại được. Nhưng trên đồng cỏ, nó giữ nguyên hướng suốt một trăm mét, còn ở chỗ cánh cổng thì nó quay ngoắt trong vòng hai mét. Nếu một mũi tên không còn việc gì khác ngoài việc xoay, liệu có thể nhìn nó mà biết khúc cua gắt đến đâu không?
 
 ## Bí mật toán học
 
-Đường cong $\gamma(t)$ cho biết mỗi lúc người ta ở đâu. Một người khác đi trên cùng con đường ấy theo cách khác. Nếu họ không lúc nào dừng và không lúc nào quay lui, thì chuyến đi của họ là một cách **tham số hóa lại** chuyến đi thứ nhất. Con đường vẫn thế, giờ giấc thì khác. Độ dài cũng vẫn thế, ai đi cũng vậy: Oliver có 2.400 tiếng tích, mỗi tiếng 1,5 mét, giáo sư có 3.000 tiếng, mỗi tiếng 1,2 mét, và cả hai đều được 3.600.
+> Cho $\boldsymbol\gamma:[a;b]\to\mathbb R^n$ là một đường cong chính quy.
+>
+> **Tham số độ dài cung.** Số mét đã đi đến lúc $t$ là
+>
+> $$s(t)=\int_a^t\lVert\boldsymbol\gamma'(u)\rVert\,du,\qquad s'(t)=\lVert\boldsymbol\gamma'(t)\rVert>0.$$
+>
+> Vì vậy với mỗi $s$ từ $0$ đến độ dài $L$ của cả đường cong có đúng một thời điểm $t(s)$, và đường cong $\boldsymbol\beta(s)=\boldsymbol\gamma(t(s))$ có cùng vết ấy, với tốc độ $1$ ở mọi nơi.
+>
+> **Đổi đồng hồ.** Nếu $t=\varphi(u)$, trong đó $\varphi'$ liên tục và không bao giờ bằng $0$, thì
+>
+> $$\frac{d}{du}\boldsymbol\gamma(\varphi(u))=\varphi'(u)\,\boldsymbol\gamma'(\varphi(u)).$$
+>
+> Vết và độ dài giữ nguyên. Vector tiếp tuyến đơn vị giữ nguyên nếu $\varphi'>0$, và quay ngược nếu $\varphi'<0$.
+>
+> **Chỉ có hai lựa chọn.** Hai đường cong tốc độ $1$ suy ra nhau bằng một phép đổi đồng hồ như vậy chỉ khác nhau ở điểm bắt đầu và ở hướng đi.
 
-Vậy ta có thể lấy chính độ dài làm tên cho một chỗ. Đồng hồ ở chân Oliver cho biết cho đến lúc $t$ con đường đã dài bao nhiêu:
+Cách đọc các ký hiệu: $s$ là độ dài trên đường, còn $t$ và $u$ là đồng hồ. Trong tích phân, chữ $u$ chỉ chạy từ lúc đầu $a$ đến lúc $t$. $\boldsymbol\beta$ là chữ cái Hy Lạp beta, vẫn là con đường $\boldsymbol\gamma$ nhưng được kể theo mét. $\varphi$ là quy tắc cho biết đồng hồ cũ chỉ bao nhiêu khi đồng hồ mới chỉ $u$, và $\varphi'(u)$ là nhịp của nó.
 
-$$s(t)=\int_a^t\lVert\gamma'(u)\rVert\,du$$
+## Sổ tay của Alice
 
-Nếu người đi không lúc nào đứng yên thì $s$ luôn tăng, và ta có thể hỏi ngược lại: ở mét $s$ thì là lúc nào, $t(s)$? Đường cong $\beta(s)=\gamma(t(s))$ đã vứt hết giờ giấc đi. Cứ mỗi mét nó đi được một mét, vậy tốc độ của nó luôn bằng 1. Đó gọi là **tham số hóa theo độ dài cung**. Trên chặng đầu của đường chữ chi, nó là
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tham số độ dài cung | Cột cây số thay cho giờ | Gọi tên các chỗ trên đường mà không cần người đi |
+| Tốc độ 1 | Một mét cho mỗi mét | Quên nhịp đi, giữ lại hình dạng |
+| $s'(t)$ là tốc độ | Độ dốc của số mét theo số phút | Đi từ giờ sang mét |
+| Đường xoắn ốc trụ | Cầu thang trải ra thành đường thẳng | Đo một vòng bằng định lý Pythagoras |
+| Đổi đồng hồ | Một đường thẳng, mũi tên dài ngắn khác nhau | Biết điều mà ai đi cũng đồng ý |
+| Mốc không có công thức | Nhích tới, nhích lui để tìm mốc | Dùng được số mét dù không ai giải nổi $t$ |
 
-$$\beta(s)=s\cdot\Bigl(\frac89,\ \frac49,\ \frac19\Bigr),\qquad\frac{64+16+1}{81}=1$$
+## Thử nghĩ xem
 
-Cứ mỗi mét, người ta đi về đông tám phần chín mét, về bắc bốn phần chín và lên cao một phần chín. Trong đó không còn tốc độ nào nữa, chỉ còn con đường.
+1. Một con đường đi theo $(12t;\ 5t)$ với $t$ từ $0$ đến $3$. Hãy viết nó theo tham số độ dài cung. Nó dài bao nhiêu?
+2. Con la Perhaps ngồi mười phút bên cây thông cong. Lúc ấy vận tốc của nó là bao nhiêu? Theo đồng hồ của nó, có một mét đường ứng với nhiều thời điểm. Đó là mét thứ mấy?
+3. Một đường xoắn ốc trụ quấn quanh cái cột theo $(\cos t;\ \sin t;\ t)$. Một vòng dài bao nhiêu? Nếu không lên cao thì dài bao nhiêu?
 
-Với một khúc cua thì đừng mong có công thức gọn như thế. Với khúc cua giản dị $y=x^2$, ta còn viết ra được $s(t)$, nhưng không có công thức nào bằng những hàm quen thuộc để hỏi ngược lại. Các vạch mét thì vẫn có đấy. Người ta tìm chúng bằng máy tính, hoặc bằng chân.
-
-## Thử tại nhà: bản danh sách cho hai người
-
-Bạn chọn một lối đi trong nhà, chẳng hạn từ giường vào bếp, có ít nhất một cái cửa và một chỗ rẽ. Viết cho nó một bản danh sách tính bằng giây: sau 4 giây, mở cửa. Nhờ một người khác nhắm mắt đi theo bản ấy, còn bạn đi bên cạnh cho khỏi xảy ra chuyện gì. Rồi bạn viết lại danh sách ấy bằng bàn chân, gót nối mũi. Nếu người đi là em bé, có phải viết bản mới không?
-
-## Câu đố
-
-1. Sau $t$ phút, một con ốc sên ở chỗ $(3t,4t)$, tính bằng xăng-ti-mét. Nó bò nhanh bao nhiêu? Khi đã bò được $s$ xăng-ti-mét thì nó ở đâu?
-2. Đồng hồ đếm bước ở chân bạn tính mỗi tiếng tích là 2 mét. Bạn đi từ nhà đến cửa hàng, đến nơi mới biết đã để quên ví ở cổng, cách đó 200 mét về phía sau. Bạn quay lại lấy, và khi trở lại cửa hàng, đồng hồ chỉ 2.200 tiếng tích. Từ nhà đến cửa hàng bao xa?
-3. Hai người bạn ở cách nhau 12 ki-lô-mét, và một người đi hết đường để thăm người kia. Sáu ki-lô-mét đầu mất một tiếng, sáu ki-lô-mét sau mất hai tiếng. Nửa đường là ở đâu? Nửa thời gian là ở đâu?
-
-::: answers
-**1.** Tốc độ là 5 xăng-ti-mét mỗi phút. Sau $s$ xăng-ti-mét nó ở $\bigl(\tfrac35s,\tfrac45s\bigr)$. **2.** Đồng hồ đã đếm 4.400 mét. Bạn đi lui 200 mét rồi đi lại đúng 200 mét ấy, vậy đến cửa hàng là 4.000 mét. Đồng hồ đếm bước đếm chuyến đi, không đếm chỗ đứng. **3.** Nửa đường là ở ki-lô-mét thứ 6. Nửa thời gian là sau một tiếng rưỡi, lúc ấy người đi ở ki-lô-mét 7,5.
+::: {.answers}
+**Lời giải.** 1. Tốc độ là $\sqrt{144+25}=13$, nên $s=13t$ và $t=\frac s{13}$. Con đường là $\bigl(\frac{12s}{13};\ \frac{5s}{13}\bigr)$ với $s$ từ $0$ đến $39$, và nó dài $39$. 2. Lúc ấy vận tốc bằng $0$. Từ phút thứ mười đến phút thứ hai mươi, con la đều ở mét thứ $150$, nên mét này ứng với rất nhiều thời điểm. Ở mét thứ $450$ cũng vậy. 3. Tốc độ là $\sqrt{\sin^2t+\cos^2t+1}=\sqrt2$, nên một vòng dài $2\pi\sqrt2\approx8{,}89$. Nếu không lên cao thì dài $2\pi\approx6{,}28$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai bước đều chằn chặn, nhất là trên tuyết và lên dốc. Ai đếm bước suốt 3.600 mét thì đến cuối có thể sai cả trăm mét, và trong truyện cả ba đều gặp may. Một bản danh sách tốt còn phải ghi những thứ nhìn thấy được, như người đi núi thật vẫn làm. Và ở những chỗ ngoặt nhọn của đường chữ chi, vạch mét tốt nhất cũng chịu. Người ta đến đó với một mũi tên dài 1 và đi tiếp với một mũi tên khác, giữa hai mũi tên ấy là một bước nhảy. Bí mật ở trên dành cho những con đường không có chỗ ngoặt như thế, và trên đó người đi không được đứng yên.
+**Bánh xe biết đếm dặm.** Kiến trúc sư La Mã Vitruvius mô tả một cỗ xe tự đo đường mình đi. Bánh xe cao bốn bộ, và sau 400 vòng, qua mấy bánh răng ở giữa, một viên bi nhỏ rơi vào chiếc bình đồng. Theo cách tính của ông, đó là một dặm, tức 5000 bộ. Buổi tối chỉ cần đếm bi là biết đã đi được bao xa, ngựa chậm đến đâu cũng thế. Ông muốn làm cả trên tàu thủy, với những bánh xe do nước quay.
 
-## Trên bến tàu
+*Nguồn: Vitruvius, "On Architecture", quyển X, chương 9, bản dịch tiếng Anh của Joseph Gwilt.*
 
-"Thế nào?" buổi tối Barsev hỏi.
+**Chiếc đồng hồ đếm bước.** Máy đếm bước trông như một chiếc đồng hồ bỏ túi. Bên trong có một quả nặng nhỏ, cứ mỗi bước thì rơi xuống và đẩy bánh răng đi một nấc. Muốn chỉnh máy, người ta đi bộ đúng một dặm đã đo sẵn. Một cuốn bách khoa toàn thư năm 1911 không đánh giá cao nó: một món đồ chơi khéo léo, chỉ đúng khi bước nào cũng đều như nhau. Máy đếm những bước của người đi, không đếm số mét của con đường.
 
-"Mắc xong rồi ạ," Oliver nói. "Tám trăm mét. Vịn được suốt cả quãng."
-
-Barsev gật đầu. Ông nhìn ngọn đèn một lúc. "Trên ấy có một cái cột," ông nói. "Nghe người ta bảo thế."
-
-Có ai bảo ông đâu. Giáo sư lau kính.
-
-"Điều viết trên cột là đúng ạ," Alice dè dặt nói. "Mà điều viết trên đá cũng đúng. D. đo bằng mét, còn bác đo bằng giờ."
-
-"Bao xa?" Barsev hỏi.
-
-"Bảy trăm mét ạ."
-
-"Hay là hai mươi ba phút," Oliver nói cho phải phép.
-
-Barsev cầm mũ và đi ngủ. Ông không chúc ai ngủ ngon, kể cả con la. Giáo sư thì viết mấy dòng vào sổ của Alice, một việc ông ít khi làm.
-
-::: verse
-| Người đo mét, kẻ đo giờ,
-| cả hai cùng đứng đợi chờ trong sương.
-| Ai ngờ hai nửa con đường,
-| cách nhau bảy đoạn, nào lường được đâu.
-:::
-
-Sáng ra, bản danh sách của Alice nằm trên bàn. Ai đó đã chép lại cho sạch, chữ rất to, và thêm mấy chữ vào dòng cuối.
-
-*Mét 6.600, đi chậm,* trên đó viết. *Mét 6.800, đến nơi. Gõ cửa giúp ta.*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào · Mỗi dặm một viên bi**
-
-Vitruvius, một nhà xây dựng La Mã, tả một chiếc xe đo đường. Ông nói rằng người xưa truyền lại cho ông thứ này. Bánh xe cao bốn bộ, và ông tính mỗi vòng quay đi được mười hai bộ rưỡi. Mỗi lần như thế, một cái trống có bốn trăm răng nhích đi một răng. Sau bốn trăm vòng, tức là năm nghìn bộ hay một dặm, cái trống thả một viên bi nhỏ rơi qua một cái lỗ vào chiếc bình đồng. Người ta nghe thấy tiếng nó rơi. Tối đến, đếm số bi là biết hôm ấy đi được mấy dặm. Chiếc xe không hỏi đi mất bao lâu. Ông tả một thứ y như thế cho tàu thuyền, dùng guồng nước.
-
-*Nguồn: Vitruvius, sách về kiến trúc, quyển X, chương 9, bản dịch tiếng Anh của J. Gwilt, trên trang LacusCurtius.*
-:::
-
-::: card
-**Có người đã nhầm · "Chỉ hơn món đồ chơi khéo léo một chút"**
-
-Năm 1911, bộ bách khoa toàn thư Britannica tả cái máy đếm bước. Trông nó như một chiếc đồng hồ. Bên trong treo một quả nặng nhỏ, mỗi bước chân làm nó rơi xuống, một cái lò xo nâng nó lên, và một bánh răng rất mịn nhích đi một răng. Người ta đeo nó đi một dặm đã đo sẵn rồi vặn một con ốc cho đến khi nó chỉ đúng một dặm. Bài viết không coi trọng nó lắm: máy này chỉ hơn món đồ chơi khéo léo một chút, vì ngay cả phép đo sơ sài của nó cũng phải nhờ người đi giữ bước cho đều suốt chuyến. Về chuyện bước đều thì bài ấy đúng. Còn chuyện đồ chơi thì có thể nghĩ lại. Ngày nay rất nhiều chiếc điện thoại đếm bước chân của chủ.
-
-*Nguồn: mục từ về máy đếm bước, Encyclopaedia Britannica, bản in lần thứ 11, tập 21, 1911, trên Wikisource.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Vòng tròn nào ôm khúc cua?*. Ở mét 6.600, bản danh sách ghi "đi chậm". Nó không ghi chậm đến đâu.
-
-**Quay lại:** N1 6.5, *Đường xuống cũng là đường lên*, nơi ta hỏi ngược được một quy tắc vì nó luôn đi lên. Mét biến thành thời gian cũng nhờ cách ấy. Và N1 6.2, *Cùng một chỗ, cùng một giờ*, nơi hai người đi trên một con đường gặp may hơn.
-
-**Bưu thiếp từ ga G3** (Đường cong và mặt cong): *"Oliver thân mến, ở đây tàu nào cũng chạy với tốc độ một. Thế là bảng giờ tàu và bản đồ là cùng một tờ giấy, và chúng tôi bán nó hai lần. Chưa thấy ai phàn nàn. Edmund & Sons, chi nhánh Đúng Giờ."*
-
-**Trong Math3 Handbook:** N2, mục 3.3, các định nghĩa `def:reparametrization` và `def:unit-speed`, mệnh đề `prop:cur-length-invariant`, định lý `thm:arc-length-parametrization`, và lời cảnh báo `pit:cur-arc-length-explicit`.
-:::
+*Nguồn: Encyclopaedia Britannica, bản in lần thứ 11, tập 21, 1911, mục "Pedometer".*
