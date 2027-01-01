@@ -50,7 +50,7 @@ Chú Rufus ghi số 23 vào tấm thiếp, gửi sang bên kia đồi.
 
 | Trong thư kể tuổi, kể mưa,
 | Bốn con số đấy, khoan đưa cộng vào.
-| Lúc đầu có cả là bao?
+| Lúc đầu cả thảy là bao?
 | Sáu nhân năm hộp, xem nào: ba mươi.
 | Bớt đi bảy quả đánh rơi,
 | Còn hăm ba quả, xin mời bà ăn.

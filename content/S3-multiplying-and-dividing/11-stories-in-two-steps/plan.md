@@ -21,8 +21,8 @@ Facts of the chapter: a strip of paper stands for a number in a story. A box hol
 
 ## 11.4 Four Baskets for the Post / Bốn chiếc giỏ đựng thư
 - Numbers: 9 + 4 = 13, 12 − 5 = 7, 3 × 10 = 30, 24 ÷ 4 = 6. Mistake: Alice sorts by the word "more" ("nhiều hơn") and the sister gets 17.
-- Hand: four stories with spoons. Sentence: Draw it first, then choose. / Vẽ trước đã, rồi hãy chọn. Idea: the strip chooses the sign, not the word. / Dải giấy cho biết dấu, không phải một chữ.
-- Pictures: 1 four baskets, 2 the letter, 3 two strips to choose from, 4 the gap of 5, 5 two letters with strips, 6 the strip without an end, 7 four strips at home.
+- Hand: four stories with 16 spoons. Sentence: Draw it first, then choose. / Vẽ trước đã, rồi hãy chọn. Idea: the strip chooses the sign, not the word. / Dải giấy cho biết dấu, không phải một chữ.
+- Pictures: 1 four baskets, 2 the letter, 3 two strips to choose from, 4 the gap of 5, 5 the fifth basket, 6 two letters with strips, 7 the strip without an end, 8 four strips at home.
 
 ## 11.5 The Parcel with Two Strings / Gói hàng buộc hai lần dây
 - Numbers: 7, doubled 14, and 6 more is 20. Home: 24 comes from 9. Mistake: Oliver halves first and gets 4. His half of the strip has only 3 of the 6.
