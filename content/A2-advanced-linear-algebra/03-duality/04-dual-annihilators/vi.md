@@ -1,209 +1,167 @@
 ---
 title: Căn phòng tả từ bên ngoài
+form: 2
+quote: "Cho thuê phòng. Không cửa ra vào, không cửa sổ, chiều cao không đáng kể. Không xem phòng được, nhưng có danh sách."
+by: "Bảng tin cạnh thang máy"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông thanh tra đã sửa quyển sách của mình, và các đồng hồ của máy bơm tạm thời được ở lại. Bây giờ ông muốn hỏi về căn phòng mà không ai vào được. Phòng ấy có mười sáu đồng hồ, và năm cái đã chỉ số không suốt bốn mươi năm. Hôm nay là thứ Năm, gần trưa, và trong túi áo gi lê của ông có năm mảnh giấy đỏ.
-:::
+Mấy tuần nay Oliver tìm một căn phòng rẻ để chứa bộ sưu tập vỏ chai, và cậu tìm được ngay trong Xưởng Tối. Giá cả thật dễ chịu. Giáo sư đi cùng cậu đến xem. Vách trong cùng của gian hầm cuối là đá trần. Ở góc trái của vách, sát mặt sàn, có cái lỗ to bằng thân bút chì. Căn phòng chính là cái lỗ ấy. Đó là một đường hầm chạy thẳng trong lòng đá: cứ sang phải một mét thì lại vào sâu một mét và lên cao một mét. Từ góc vách, đường hầm còn đi tiếp theo chiều ngược lại, chúi xuống dưới sàn. Không ai biết nó dừng ở đâu.
 
-Cánh cửa bằng sắt. Nó không có cửa sổ. Nó có lỗ khóa, nhưng chìa mất đã lâu đến nỗi Dunmirra gọi cái lỗ khóa là "chỗ gió lùa".
+Oliver thò ngón tay vào xem trong ấy có khô không. Khô thật. Có điều cậu không rút ngón tay ra được nữa. Trong lúc giáo sư đi tìm xà phòng, Alice hỏi bác ghi số xem đã có ai nhìn thấy bên trong căn phòng này chưa.
 
-"Cha tôi cũng chưa vào bao giờ," bà nói. "Trong ấy có ba mặt số, người ta chỉ biết đến thế. Dây xích thì chui qua tường ra ngoài này. Mỗi năm hai lần chúng tôi rót dầu vào lỗ rồi nghe xem nó có vui không."
+"Chưa ai cả," bác đáp và mở sổ ra đúng trang toàn số 0. "Người ta đi vòng ngoài mà treo đồng hồ. Chiếc nào chỉ 0 ở khắp căn phòng thì được vào danh sách."
 
-Dưới chân cửa có một khe hở, cao bằng bàn tay úp xuống. Euclid ngồi trước khe và nhìn vào đó như nhìn tủ kính cửa hàng.
+Thế mà đủ sao? Một danh sách toàn số 0 thì tả căn phòng kiểu gì?
 
-Mười sáu cái đồng hồ treo trên tường, ngay cạnh cửa. Chẳng ai vào được để xoay riêng từng mặt số. Nhưng sau mỗi tấm kính có ba cái bánh xe nhỏ, mỗi mặt số một cái, và hôm qua Isolka đã mở cả mười sáu cái ra xem bánh xe to chừng nào. Thế nên những đồng hồ này cũng có nhãn, mỗi nhãn ba ô. Mười một cây kim nhúc nhích. Chúng nhích lên một tí rồi xuống một tí, cùng một lúc, như người ngồi chung một chiếc thuyền. Năm cây kim đứng ở số không.
+## Những đồng hồ chỉ số 0
 
-"Chúng còn chẳng run," Irmirk nói. Ông nói khẽ, vì Isolka đứng ngay bên. "*1; −1; 0*. Lúc nào cũng không. *0; 1; −1*. Lúc nào cũng không. Sổ ghi bốn mươi năm, tháng Chạp nào cũng một số không. Đồng hồ mà chẳng bao giờ nói gì thì là không nói gì. Tôi rất tiếc."
+Ta đo từ góc vách. Mỗi điểm trong lòng đá có ba con số: $x$ mét sang phải, $y$ mét vào sâu, $z$ mét lên cao. Mọi điểm họp lại thành không gian $\mathbb{R}^3$. Đường hầm gồm mọi bội của $(1;\ 1;\ 1)$, kể cả bội âm. Vậy đường hầm là một không gian con, một đường thẳng đi qua gốc tọa độ.
 
-"Cô ấy chưa nghỉ ngày nào," Isolka nói.
+![Hình 1. Đường hầm đi qua góc vách và chạy theo hướng (1; 1; 1). Mỗi bước là một mét sang phải, một mét vào sâu và một mét lên cao.](figs/01-vi.svg)
 
-Ông đã liếm mảnh giấy đầu tiên cho ướt hồ.
+Có thể buộc một viên bi nhỏ vào sợi dây mảnh rồi cho nó chạy trong đường hầm. Các đồng hồ trên tường theo dõi viên bi, và mỗi chiếc chỉ ra một con số cho vị trí của nó, chẳng hạn $x-y$ hay $x+y$.
 
-"Khoan đã ạ," Alice nói. "Đúng ra thì nó nói cái gì?"
+| Đồng hồ | Bi ở $(1;\ 1;\ 1)$ | Bi ở $(2;\ 2;\ 2)$ | Vào danh sách? |
+|---|---:|---:|---|
+| $x-y$ | 0 | 0 | có |
+| $y-z$ | 0 | 0 | có |
+| $3x-y-2z$ | 0 | 0 | có |
+| $x+y$ | 2 | 4 | không |
 
-"Số không."
-
-"Vâng. Nhưng *cái gì* bằng không ạ?" Cô đặt ngón tay lên thanh thiếc. "Mặt số thứ nhất trừ mặt số thứ hai. Cái này nhìn chỗ ấy. Và chỗ ấy bằng không." Cô quay lại. "Thế là mặt thứ nhất với mặt thứ hai chỉ cùng một số. Lúc nào cũng thế. Bốn mươi năm, cả ngày lẫn đêm, chúng chưa bao giờ lệch nhau, dù chỉ một vạch."
-
-Irmirk đang ngậm mảnh giấy nên không trả lời được.
-
-"Thế thì sao lại là không nói gì được," Alice nói. "Từ trước đến giờ đã ai kể cho mình nhiều chuyện về căn phòng như thế đâu."
-
-![Hình 1. Trưa thứ Năm. Năm cái đồng hồ đứng ở số không, những cái khác thì nhúc nhích, và dưới cửa có một khe hở.](figs/1-door.svg)
-
-## Năm số không nói gì
-
-"Thế thì đến cái tiếp theo," Oliver nói. "*0; 1; −1*. Thứ hai trừ thứ ba. Mặt thứ hai với mặt thứ ba cũng luôn bằng nhau." Cậu vẽ vào không khí. "Vậy là cả ba. Một mặt đến số bốn thì hai mặt kia cũng ở số bốn rồi."
-
-"Còn *1; 0; −1*," Alice đọc, "thì bảo mặt thứ nhất bằng mặt thứ ba."
-
-"Cái ấy mình biết rồi."
-
-"Đúng thế. Hai cái đầu mà đúng thì cái này không thể chỉ số nào khác được."
-
-Irmirk lấy mảnh giấy ra khỏi miệng. "Hai là," ông nói, nhưng như nói với mình. "Đồng hồ nào chỉ nói lại điều những cái khác đã nói."
-
-"Thế hai cái có số hai thì sao?" Dunmirra hỏi.
-
-Ở đó treo *2; −1; −1* và *1; −2; 1*. Cả năm cái đều thật thà, và cả năm đều chỉ không. Phải nghe mấy cái thì biết hết điều mà cả năm cùng nói? Và nghe những cái nào? Trong trò chơi có cả năm cái ấy, và cả mấy căn phòng bên cạnh nữa. Bạn thử xem rồi hãy đọc tiếp.
-
-::: {.play #locked-room}
-![](figs/play-still.svg)
-
-**Mấy số không nói gì?** Mỗi chấm trong khối là một vị trí của ba mặt số. Bạn chọn một đồng hồ đang chỉ không, thì chỉ những chấm mà nó cho phép mới còn to. Hãy lấy thật ít đồng hồ, nhưng sao cho vẫn nói đủ. Làm trên giấy thì viết ra ba vị trí mà đồng hồ *1; −1; 0* cho phép, chẳng hạn $2;2;5$. Trong đó *0; 1; −1* cũng cho phép vị trí nào?
-:::
-
-"Hai cái," Alice nói. "Hai cái nào cũng được. Lấy hai cái có số hai cũng xong."
-
-"Nhưng anh thích hai cái đầu hơn," Oliver nói. "Nhìn vào là thấy ngay." Cậu thử *2; −1; −1*. Hai lần mặt thứ nhất trừ đi hai mặt kia. Nếu cả ba ở số bốn thì là tám trừ tám. "Nó là cái thứ nhất cộng với cái thứ ba," cậu nói. "Có ai đó treo luôn cả hai vào làm một."
-
-"Thế thì căn phòng còn lại gì?" giáo sư hỏi. Ông đã ngồi xuống bậc cửa bên cạnh Euclid, và ở đó có gió lùa.
-
-Hai anh em nghĩ. Ba mặt số, mặt nào muốn đứng đâu thì đứng. Thế thì phòng rộng lắm. Số không đầu tiên bảo: hai mặt đầu phải đi cùng nhau. Vậy trong ấy chỉ còn hai thứ để xoay. Số không thứ hai bảo: mặt thứ ba cũng phải đi cùng.
-
-"Một," Oliver nói. "Trong ấy chỉ có một thứ quay thôi. Ba mặt số gắn trên một cái trục! Một cái trục dài với ba mặt số, như ba cái đĩa xiên vào một que. Trục quay thì cả ba cùng quay. Vì thế mới có năm số không. Và vì thế mấy cái kia mới lên xuống cùng nhau."
-
-Cậu chạy đến đồng hồ *1; 1; 1*. Nó chỉ mười hai. "Đang ở số bốn!" cậu gọi. "Cả ba đang ở số bốn. *1; 0; 0* thì phải là bốn." Đúng là bốn. "Bây giờ nhìn *2; 1; 0* nhé. Trục quay thêm một thì nó phải tăng ba, vì hai với một với không."
-
-Mọi người đợi. Sau cửa có cái gì lấy hơi, như máy móc vẫn thế. *1; 0; 0* nhích lên năm. *2; 1; 0* từ mười hai lên mười lăm.
-
-"Nhìn nhãn là biết," Alice nói. "Cộng cả ba ô lại. Nếu ra không thì đồng hồ ấy lúc nào cũng đứng yên. Loại ấy muốn treo thêm một trăm cái nữa cũng được."
-
-"Xin đừng," Irmirk nói.
-
-![Hình 2. Mọi vị trí của ba mặt số. Bên trái: chỗ đồng hồ đầu chỉ không. Ở giữa: chỗ đồng hồ thứ hai chỉ không. Bên phải: chỗ cả hai cùng chỉ không, và đó chỉ là một đường thẳng. Trên ấy chỉ đi lên hoặc đi xuống được thôi.](figs/2-planes.svg)
-
-## Danh sách và căn phòng
-
-Irmirk đã trải một tờ giấy lên đầu gối và kẻ hai cột. Không có gì xếp thành cột thì ông không nghĩ được.
-
-"Bên trái tôi ghi điều các đồng hồ đã nói," ông lẩm bẩm. "Tất nhiên là chỉ ghi điều mới. Bên phải tôi ghi những gì còn quay được."
-
-| Số không nói điều mới | Còn quay được |
-| --- | --- |
-| chưa có | ba mặt số, mặt nào theo ý mặt nấy |
-| một | hai |
-| hai | một cái trục |
-| ba | chẳng còn gì |
-
-"Lần nào cũng là ba," Oliver nói. "Cộng hai bên lại."
-
-"Danh sách càng dài thì phòng càng hẹp," Alice nói. "Mỗi số không mới lại bớt đi một thứ. Còn số không nào mà không bớt được gì thì không phải là mới."
-
-"Thế nếu tôi gạch đi một dòng?" Irmirk hỏi.
-
-"Thì căn phòng rộng ra ngay ạ. Bác đã dọn chỗ cho một thứ không có ở trong ấy."
-
-Irmirk nhìn cây bút chì trong tay. Ông đến đây chỉ để gạch.
-
-![Hình 3. Chưa có số không nào thì cả cái hộp để trống. Một số không thì còn một mặt phẳng, hai số không thì còn một đường thẳng. Ba số không thì còn một điểm, và ở đó mọi thứ đứng yên.](figs/3-list.svg)
-
-"Bao nhiêu năm tôi ghi là chúng đã chết," ông nói. Ông cất lại bốn trong năm mảnh giấy. Mảnh thứ năm thì đã bị liếm hết hồ. Ông nhìn nó, và vì là người ngăn nắp, ông bỏ nó vào miệng rồi nuốt.
-
-"Phải có hai cái ở lại để nói điều ấy," Alice nói vội, "nhưng ba cái kia cũng chưa bao giờ nói dối bác đâu."
-
-"Không," Irmirk nói. "Chúng chỉ nói sau hai cái kia thôi."
-
-Isolka không nói gì. Bà lau cái đồng hồ *1; −1; 0*, lâu hơn những cái khác một chút.
-
-"Tôi có một điều chưa chịu," giáo sư Abel nói. "Các cháu bảo là một cái trục. Mấy số không đâu có nói thế. Chúng chỉ nói ba mặt số luôn chỉ cùng một số. Biết đâu trong ấy là ba con chuột nắm tay nhau."
-
-"Suốt bốn mươi năm ạ?" Oliver hỏi.
-
-"Chuột ngoan mà."
-
-Đúng lúc ấy Euclid quyết định. Nó nằm bẹp xuống, bẹp như chỉ mèo mới biết bẹp, rồi chui qua dưới cửa. Trước hết mất cái đầu, rồi mất con mèo, cuối cùng mất cái đuôi. Không nghe thấy gì cả. Ai cũng nhìn mấy cái đồng hồ.
-
-Kim nhích lên, rồi kim nhích xuống.
-
-Hai phút sau nó chui ra. Nó vui vẻ và liếm mép. Đồng hồ *1; 1; 1* thong thả đi từ mười lăm về mười hai.
-
-"Vậy không phải chuột," giáo sư nói.
-
-Alice cúi xuống. Trên lưng Euclid, từ vai này sang vai kia, có một vệt dầu đen. Vệt ấy thẳng và rộng bằng ngón tay cái. Cô tìm vệt thứ hai, rồi tìm vệt thứ ba. Chỉ có một vệt.
-
-"Một cái trục," cô nói.
-
-## Bí mật toán học
-
-Tất cả những vị trí có thể xảy ra trong phòng là một không gian con $W$ của không gian $V$ gồm mọi vị trí. Ở đây $W$ là đường thẳng gồm mọi $(t,t,t)$. Những đồng hồ chỉ số không trên cả $W$ cũng làm thành một không gian con, nhưng là của không gian đối ngẫu $V^*$. Nó gọi là **linh hóa tử** của $W$ và viết là $W^0$.
-
-Đồng hồ có nhãn $a;b;c$ khi ở $(t,t,t)$ thì chỉ $at+bt+ct$. Vậy nó thuộc $W^0$ đúng khi
+Thử một đồng hồ thì chỉ cần một điểm. Nếu nó chỉ 0 ở $(1;\ 1;\ 1)$ thì ở mọi bội cũng chỉ 0. Ở đó đồng hồ $ax+by+cz$ chỉ $a+b+c$. Vậy nó vào danh sách khi và chỉ khi
 
 $$a+b+c=0$$
 
-Chỉ cần hai đồng hồ là ghép được tất cả, chẳng hạn $(1,-1,0)$ và $(0,1,-1)$. Căn phòng có một chiều, danh sách có hai chiều. Đó không phải là may. Trong không gian hữu hạn chiều, lúc nào ta cũng có
+![Hình 2. Viên bi ở (1; 1; 1). Ba chiếc kim nằm yên ở số 0, một chiếc thì không.](figs/02-vi.svg)
+
+Danh sách này dài vô tận, vì có vô số hàng $(a\ \ b\ \ c)$ như thế. Nhưng nó không lộn xộn. Hai đồng hồ cùng chỉ 0 trong phòng thì tổng của chúng cũng chỉ 0, và mọi bội cũng vậy. Thế nên bản thân danh sách là một không gian, một không gian con của không gian đối ngẫu. Người ta gọi nó là **linh hóa tử** của căn phòng. "Linh" ở đây là số không, "hóa" là biến thành, còn "tử" là cái làm việc ấy, như trong "toán tử": những đồng hồ này biến mọi điểm trong phòng thành số 0. Với không gian con $W$, người ta viết $W^0$.
+
+Danh sách ấy lớn đến đâu? Chỉ hai đồng hồ là đủ làm ra tất cả. Từ $a+b+c=0$ ta có $c=-a-b$, và khi đó
+
+$$ax+by+cz=a\,(x-y)+(a+b)\,(y-z)$$
+
+Với $3x-y-2z$ thì được $3(x-y)+2(y-z)$. Mà cũng không bỏ bớt được chiếc nào. Giả sử $p\,(x-y)+q\,(y-z)$ cho số 0 ở khắp nơi. Ở $(1;\ 0;\ 0)$ số chỉ là $p$, ở $(0;\ 0;\ 1)$ số chỉ là $-q$, nên $p$ và $q$ đều bằng 0. Hai đồng hồ ấy độc lập tuyến tính, và danh sách có số chiều 2. Căn phòng có số chiều 1.
+
+## Phòng nhỏ, danh sách dài
+
+"Phòng càng to thì danh sách phải càng dài chứ," Oliver nói. Ngón tay cậu vẫn kẹt trong lỗ, xà phòng lên đến khuỷu. Rao vặt nào mà chẳng thế: căn hộ càng nhiều phòng thì lời tả càng dài.
+
+Hai bạn thử nghĩ đến những căn phòng khác trong cùng khối đá. Phòng nhỏ nhất chỉ là cái góc, $\{0\}$. Đồng hồ nào cũng chỉ 0 ở đó, nên danh sách của nó có *mọi* đồng hồ. Mặt phẳng $x=y$ đứng thẳng và chia khối đá làm đôi. Danh sách của nó chỉ có $x-y$ và các bội. Còn nếu phòng là cả khối đá thì trong danh sách chỉ còn chiếc đồng hồ bị đóng đinh.
+
+| Căn phòng $W$ | Số chiều của $W$ | Số chiều của $W^0$ | Cộng lại |
+|---|---:|---:|---:|
+| cái góc | 0 | 3 | 3 |
+| đường hầm | 1 | 2 | 3 |
+| mặt phẳng $x=y$ | 2 | 1 | 3 |
+| cả khối đá | 3 | 0 | 3 |
+
+Hóa ra ngược hẳn. Phòng lớn thì có nhiều điểm, mà đồng hồ phải lặng im ở từng điểm một. Chẳng mấy chiếc làm nổi.
+
+![Hình 3. Số chiều của phòng và của danh sách. Cộng lại lúc nào cũng là 3.](figs/03-vi.svg)
+
+Tại sao tổng luôn như nhau? Hãy lấy những thanh nối, tức là một cơ sở, bắt đầu từ căn phòng. Với đường hầm, đó là $(1;\ 1;\ 1)$, rồi ta thêm $(0;\ 1;\ 1)$ và $(0;\ 0;\ 1)$. Cơ sở đối ngẫu là $x$, $y-x$ và $z-y$. Mỗi đồng hồ là một tổ hợp của ba chiếc này, với các hệ số là số chỉ của nó trên ba thanh. Đồng hồ có tên trong danh sách thì chỉ 0 với thanh đầu tiên. Vậy hệ số đầu bằng 0, và chỉ hai chiếc kia được dùng. Nói chung, phòng chiếm $k$ trong $n$ thanh, còn danh sách được $n-k$ đồng hồ của các thanh khác:
 
 $$\dim W+\dim W^0=\dim V$$
 
-Và từ danh sách ta lấy lại được căn phòng, đúng nó, không thừa chút nào. Vị trí nào không nằm trong $W$ thì có một đồng hồ trong $W^0$ nhận ra. Vậy có hai cách tả một không gian con: tả từ bên trong, bằng những mũi tên đi đến được mọi chỗ của nó, và tả từ bên ngoài, bằng những đồng hồ chỉ số không ở đó. Phòng hẹp thì danh sách dài, phòng rộng thì danh sách ngắn. Các phương trình ở A1 cũng thế: mỗi phương trình mới lại bớt đi một chiều.
+::: {.verse}
+**Cho thuê**
 
-Có một điều cần coi chừng. Ba con số $1,-1,0$ trông cũng giống một mũi tên, và mũi tên ấy vuông góc với đường thẳng. Nhưng đồng hồ không phải là mũi tên ở trong phòng. Nó treo bên ngoài. Ở xứ sở chỉ có số không và số một, nơi $1+1=0$, mũi tên $(1,1)$ vuông góc với chính nó. Các đồng hồ thì chẳng sao cả. Ở đó phòng với danh sách cộng lại vẫn vừa đủ.
-
-## Câu đố
-
-1. Isolka tìm thấy cái đồng hồ thứ mười bảy của căn phòng, nhãn *3; −1; −2*. Nó sẽ chỉ bao nhiêu? Còn đồng hồ *2; 2; −3* chỉ bao nhiêu khi trục ở số năm?
-2. Một căn phòng khác cũng có ba mặt số, nhưng chỉ có một đồng hồ luôn chỉ không, nhãn *1; 1; −1*. Nó nói gì về các mặt số? Trong ấy còn mấy thứ quay được? Hãy nêu một vị trí mà ba mặt số chỉ ba số khác nhau.
-3. Một căn phòng có tám mặt số. Bên ngoài treo ba đồng hồ luôn chỉ không, và không cái nào chỉ nói lại điều những cái kia đã nói. Còn mấy thứ quay được? Nhiều nhất thì treo được mấy đồng hồ như thế?
-
-::: answers
-**1.** Luôn chỉ không, vì $3-1-2=0$. Cái kia chỉ $2\cdot5+2\cdot5-3\cdot5=5$. **2.** Mặt thứ ba luôn bằng hai mặt đầu cộng lại. Còn hai thứ quay được, vì mặt thứ nhất và mặt thứ hai xoay thế nào cũng được. Chẳng hạn 1, 2, 3. **3.** Năm, vì $8-3=5$. Nhiều nhất là tám cái, và khi ấy mọi thứ đứng yên.
+| Tủ con tả kín mười trang:
+| Không cao, không rộng, không sang, không dài.
+| Cung vua thì chẳng nói dai,
+| Một dòng là đủ, còn ai chê nghèo?
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Từ danh sách trở về căn phòng
 
-Một cái đồng hồ thật mà chỉ không suốt bốn mươi năm thì cũng có thể hỏng thật, và thanh tra thật sẽ lấy ngón tay nhấc thử sợi xích một cái. Điều giáo sư nói cũng đúng: đứng ngoài thì biết được những vị trí nào có thể xảy ra, chứ không biết bên trong làm bằng gì. Một cái trục, ba bánh răng, hay ba con chuột ngoan đều có cùng một linh hóa tử. Phải cho mèo vào mới biết.
+Tả khéo là tả sao cho người ta tìm lại được căn phòng. Vậy ta hãy quên đường hầm đi và chỉ giữ danh sách. Ở những điểm nào thì mọi đồng hồ trong đó chỉ 0? Đồng hồ $x-y$ chỉ 0 trên mặt phẳng đứng $x=y$, đồng hồ $y-z$ chỉ 0 trên mặt phẳng nghiêng $y=z$. Hai mặt phẳng cắt nhau theo một đường thẳng, và ở đó $x=y=z$. Đó chính là đường hầm.
 
-## Trên bến tàu
+![Hình 4. Hai đồng hồ trong danh sách, hai mặt phẳng. Chỉ đường hầm nằm trong cả hai.](figs/04-vi.svg)
 
-Buổi chiều, Isolka treo thêm một thanh thiếc phía trên năm cái đồng hồ, ngay dưới ngọn đèn. Bà lấy đinh khắc chữ vào đó, và phải khắc cả hai mặt mới đủ.
+Một điểm nằm ngoài đường hầm thế nào cũng bị một đồng hồ trong danh sách bắt được. Lấy $(1;\ 1;\ 2)$ chẳng hạn. Đồng hồ $x-y$ không nhận ra điều gì, nhưng $y-z$ chỉ $-1$. Với phòng $W$ nào và điểm $v$ nào ở bên ngoài cũng thế. Ta chọn được một cơ sở bắt đầu bằng các thanh nằm trong phòng, rồi đến $v$. Đồng hồ ứng với $v$ chỉ 0 trên mọi thanh khác, nên chỉ 0 trong cả phòng, còn tại $v$ nó chỉ 1.
 
-::: verse
-| Đừng chê kim đứng số không,
-| kim im mà kể trong phòng có chi.
-| Thêm điều gì mới mà ghi,
-| là căn phòng lại bớt đi một chiều.
+Giờ ta đi chiều ngược lại. Có người mang đến vài đồng hồ cùng mọi tổ hợp của chúng. Đó có luôn là danh sách đầy đủ của một căn phòng nào đó không? Khi số chiều hữu hạn thì có. Giả sử những chiếc mang đến được ghép từ $\psi_1,\dots,\psi_r$, độc lập tuyến tính với nhau. Ta thêm đồng hồ cho đến khi có một cơ sở $\psi_1,\dots,\psi_n$ của $V^{*}$. Ở câu chuyện trước ta đã thấy viên thanh tra nào cũng có một cú đẩy trong túi. Vậy có những thanh $b_1,\dots,b_n$ mà các đồng hồ này cho toàn số một và số không: $\psi_i$ cho 1 với $b_i$ và cho 0 với các thanh khác. Ta lấy làm căn phòng mọi tổ hợp của $b_{r+1},\dots,b_n$. Đồng hồ nào cho 0 với những thanh ấy thì có hệ số 0 ở $\psi_{r+1},\dots,\psi_n$, nên là tổ hợp của $\psi_1,\dots,\psi_r$. Đó đúng là những chiếc đã mang đến. Vậy khi số chiều hữu hạn, phòng và danh sách ghép với nhau một đối một.
+
+Phòng càng lớn thì danh sách càng nhỏ. Hãy xem điều đó trên hai mặt phẳng. Những điểm thuộc cả hai mặt phẳng làm thành đường hầm, mà danh sách của đường hầm thì *lớn* hơn cả hai danh sách kia: trong đó có $x-y$ của bên này, $y-z$ của bên kia và mọi tổng của chúng.
+
+Bây giờ lấy mọi điểm của cả hai mặt phẳng, rồi lấy mọi tổng của những điểm ấy. Ta được cả khối đá. Đồng hồ nào chỉ 0 ở khắp nơi đó thì phải có tên trong cả hai danh sách, và chỉ còn chiếc bị đóng đinh là như vậy.
+
+## Đồng hồ nào đọc được bóng?
+
+Ở Chương 2 ta đã nhìn dọc theo một đường thẳng, khiến mọi điểm trên một đường song song chập lại thành một. Một đường gồm những điểm như thế là một lớp kề $v+W$, và ta gọi nó là một cái bóng. Hai điểm $(1;\ 0;\ 0)$ và $(3;\ 2;\ 2)$ có cùng một bóng dọc theo đường hầm, vì hiệu của chúng là $(2;\ 2;\ 2)$.
+
+Bây giờ ta giao cái bóng ấy cho hai người. Người này đo ở $(1;\ 0;\ 0)$, người kia đo ở $(3;\ 2;\ 2)$. Với $x+y$, họ được 1 và 5 rồi cãi nhau. Với $x-y$, cả hai cùng được 1. Những đồng hồ đọc được chỉ từ cái bóng đúng là những chiếc chỉ 0 trong đường hầm, vì chỉ những chiếc ấy mới không hay biết khi có ai đi dọc theo nó. Vậy các đồng hồ của không gian thương chính là danh sách của ta:
+
+$$(V/W)^{*}\cong W^0$$
+
+![Hình 5. Hai điểm trên một đường song song với đường hầm. Đồng hồ x − y chỉ 1 ở cả hai, đồng hồ x + y chỉ 1 và 5.](figs/05-vi.svg)
+
+## Khác với vuông góc
+
+Alice nhớ ra một điều tương tự trong không gian thường ngày. Mọi mũi tên vuông góc với $(1;\ 1;\ 1)$ tạo thành một mặt phẳng, và các điểm của mặt phẳng ấy cũng có $a+b+c=0$. Vậy $W^0$ chẳng phải là mặt phẳng này sao?
+
+Các con số thì giống. Nhưng mặt phẳng gồm những mũi tên, còn danh sách gồm những đồng hồ. Trên mặt đồng hồ chỉ có hai giờ, sự khác nhau lộ ra. Ở đó $1+1=0$, và trong không gian các cặp số, căn phòng $\{(0;\ 0),(1;\ 1)\}$ có $1\cdot1+1\cdot1=0$: mũi tên $(1;\ 1)$ vuông góc với chính nó. Căn phòng và những mũi tên vuông góc với nó là cùng một đường thẳng, nên không lấp đầy được không gian. Danh sách thì chẳng gặp rắc rối nào. Nó gồm chiếc đồng hồ bị đóng đinh và $x+y$, nên có số chiều 1, và $1+1=2$ lại đúng như thường. Linh hóa tử không cần đến góc, và nó dùng được trên mọi trường.
+
+Trên chiếc kệ vô tận, phép ghép này hỏng mất một nửa. Từ danh sách ta vẫn tìm lại được căn phòng, nhưng các tổ hợp của những đồng hồ hệ số thì không phải danh sách của căn phòng nào. Chỉ đa thức 0 mới được tất cả chúng cho số 0, mà trong danh sách của *nó* phải có mọi đồng hồ, kể cả $\sigma$.
+
+## Bức thư hỏng một chữ số
+
+Nhiều tin nhắn gửi đi dưới dạng dãy chữ số 0 và 1 được một danh sách những số 0 canh giữ. Quy tắc đơn giản nhất nói: trong ba chữ số $x,y,z$, chọn chữ số cuối sao cho $x+y+z=0$ trên mặt đồng hồ chỉ có hai giờ. Các dãy được phép là $000,011,101,110$. Ta tùy ý chọn $x$ và $y$, sau đó $z$ không chọn được nữa, nên chúng tạo thành một căn phòng có số chiều 2. Danh sách của nó có số chiều $3-2=1$, và chiếc duy nhất không bị đóng đinh là $x+y+z$.
+
+Máy gửi đi 101, dọc đường chữ số ở giữa bị hỏng. Nơi nhận được 111. Đồng hồ chỉ $1+1+1=1$, và người ta xin gửi lại thư. Người nhận không phải tra bảng mọi dãy được phép. Với tin nhắn dài, số dãy ấy nhiều đến mức không ai chép xuể, vậy mà chỉ vài đồng hồ là kiểm tra được hết. Nếu hai chữ số cùng hỏng thì chiếc đồng hồ này im lặng. Khi đó cần một danh sách dài hơn, tức là một căn phòng nhỏ hơn.
+
+## Con đường đã đi
+
+![Hình 6. Từ ngón tay kẹt trong lỗ đến phép ghép giữa phòng và danh sách.](figs/06-vi.svg)
+
+Oliver rút được ngón tay ra và thuê luôn căn phòng. Cậu cất trong đó một cây kim đan.
+
+::: {.verse}
+**Tiền thuê**
+
+| Chưa ai đặt bước vào trong,
+| Tôi đành chỉ biết cái không của nhà.
+| Đêm đen tôi vẫn tìm ra:
+| Đồng hồ nín lặng, ấy là phòng tôi.
 :::
 
-Irmirk đọc hai lần. Rồi ông chép vào sách của mình, ở trang ghi chú, cái trang trước giờ vẫn để trắng.
+Trên đường ra, Alice thấy một chiếc đồng hồ không treo cạnh đường hầm mà cũng không treo cạnh hai tay gạt. Nó treo ở tận đầu kia của một cỗ máy, chỗ mọi thứ đi ra. "Mấy chiếc ấy đứng ở lối vào cũng đọc được," bác ghi số nói. Làm sao đọc được một chiếc đồng hồ ở nơi nó không treo?
 
-Oliver nằm trước khe cửa, áp một tai xuống sàn. "Cái trục không dừng ở chỗ bức tường," cậu nói. "Nghe được mà. Nó đi tiếp, sang đằng kia, sau máy bơm. Có cái gì cứ đập phần phật."
+## Bí mật toán học
 
-"Dây đai đấy," Dunmirra nói. "Nó kéo cái cối xay dầu. Cối ở đằng sau tất cả." Bà giơ tay trên sàn, cao ngang đầu gối mình. "Phải bò mới vào được."
+> **Linh hóa tử.** Cho $W$ là một không gian con của không gian vector $V$ trên $F$. Linh hóa tử của $W$ là $W^0=\{\varphi\in V^{*}:\varphi(w)=0\text{ với mọi }w\in W\}$. Nó là một không gian con của $V^{*}$.
+>
+> **Số chiều.** Với mọi $V$ ta có $(V/W)^{*}\cong W^0$. Nếu $V$ hữu hạn chiều thì $\dim W+\dim W^0=\dim V$.
+>
+> **Đường về.** Với mọi không gian con $W$, các vector mà mọi phiếm hàm của $W^0$ đều bằng 0 đúng là các vector của $W$. Nếu $V$ hữu hạn chiều thì $W\mapsto W^0$ ghép một đối một các không gian con của $V$ với các không gian con của $V^{*}$.
+>
+> **Hai căn phòng.** Với mọi không gian con, $(W_1+W_2)^0=W_1^0\cap W_2^0$. Trong trường hợp hữu hạn chiều còn có $(W_1\cap W_2)^0=W_1^0+W_2^0$.
 
-"Trong ấy có đồng hồ không?" Irmirk hỏi và rút khăn mùi xoa ra.
+$W^0$ đọc là "linh hóa tử của $W$". Số 0 ở đây không phải số mũ. $W_1+W_2$ là không gian của mọi tổng gồm một vector của $W_1$ và một vector của $W_2$, còn $\cap$ nghĩa là "thuộc cả hai".
 
-"Có một cái," Dunmirra nói. "Từ hồi tôi cao quá thì chẳng ai đọc nó nữa."
+## Sổ tay của Alice
 
-Mọi người nhìn Oliver.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Linh hóa tử $W^0$ | Mọi đồng hồ chỉ 0 trong đường hầm | Tả một không gian con bằng phương trình |
+| Số chiều cộng lại | Phòng nhỏ, danh sách dài | Biết cần bao nhiêu phương trình |
+| Những điểm mà mọi đồng hồ đều cho số 0 | Hai mặt phẳng cắt nhau ở đường hầm | Từ danh sách tìm lại căn phòng |
+| Đồng hồ trên không gian thương | Hai người đọc một cái bóng | Biết đọc được gì từ một lớp kề |
+| Khác với vuông góc | Mũi tên trong lòng đá, đồng hồ trên tường | Làm việc không cần góc, trên mọi trường |
+| Chữ số kiểm tra | 111 bị phát hiện | Tìm lỗi trong tin nhắn |
 
-## Hai tấm thẻ trong ngăn kéo của giáo sư
+## Thử nghĩ xem
 
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
+1. Căn phòng là mặt phẳng $x-2y+z=0$. Trong danh sách của nó có gì? Danh sách có số chiều bao nhiêu?
+2. Trong một không gian có số chiều 4, căn phòng do $(1;\ 0;\ 1;\ 0)$ và $(0;\ 1;\ 0;\ 1)$ sinh ra. Danh sách của nó lớn đến đâu? Hãy chỉ ra một cơ sở.
+3. Một căn phòng nằm trong một căn phòng khác. Khi ấy hai danh sách liên quan với nhau thế nào?
 
-::: card
-**Có thật đấy · Căn phòng trong kim tự tháp**
-
-Trong Đại kim tự tháp Khufu có một khoảng trống lớn mà chưa ai nhìn thấy. Người ta tả nó từ bên ngoài. Những hạt từ trên trời, gọi là muon, lúc nào cũng bay xuyên qua đá, và chỗ nào nhiều đá hơn thì số hạt đến được ít hơn một chút. Một nhóm nhà vật lý hứng chúng bằng các tấm phim và máy đếm, có cái đặt trong kim tự tháp, có cái đặt trước nó. Từ một hướng, hạt đến nhiều quá. Vậy ở đó phải có chỗ rỗng. Năm 2017 nhóm ấy công bố: nó dài ít nhất ba mươi mét, nằm phía trên Đại hành lang, và ba loại máy dò khác nhau đều thấy. Nó dùng để làm gì thì chưa ai biết.
-
-*Nguồn: K. Morishima và cộng sự, "Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons", Nature, 2017, arXiv 1711.01576.*
+::: {.answers}
+**Lời giải.** 1. Đồng hồ $x-2y+z$ và các bội của nó, vậy số chiều là 1. Không thể hơn, vì căn phòng có số chiều 2 và $3-2=1$. 2. Đồng hồ $ax+by+cz+dt$ phải có $a+c=0$ và $b+d=0$. Danh sách có số chiều $4-2=2$, với cơ sở là $x-z$ và $y-t$. 3. Danh sách của phòng lớn nằm trong danh sách của phòng nhỏ. Chiếc nào chỉ 0 trong cả căn phòng lớn thì cũng chỉ 0 trong phòng nhỏ.
 :::
 
-::: card
-**Người ấy là ai? · Trận động đất ngày Chủ nhật**
+## Ghi chú lịch sử
 
-Một sáng Chủ nhật ở Copenhagen, sàn nhà chuyển động và ngọn đèn treo đung đưa. Hồi ấy Inge Lehmann mười lăm hay mười sáu tuổi, và phải hai mươi năm sau mới gặp lại động đất. Lúc ấy Lehmann đã phụ trách các trạm đo động đất của Đan Mạch. Chẳng ai xuống được tâm Trái Đất, nên Lehmann đứng ngoài mà nghe. Khi ở đâu đó đất rung thì sóng chạy xuyên qua cả Trái Đất, và các trạm ở xa ghi lại lúc sóng đến. Có những đợt sóng lại đến chỗ đáng lẽ không có. Năm 1936 Lehmann có câu trả lời: bên trong cái nhân lỏng còn một cái nhân nữa, và nó rắn. Bài báo mang một cái tên rất ngắn, *P'*. Lehmann sống đến 104 tuổi.
+**Căn phòng chưa ai bước vào.** Năm 2017, một nhóm nghiên cứu gồm người Nhật, người Pháp và người Ai Cập báo tin có một khoảng trống lớn bên trong kim tự tháp Khufu. Chưa ai vào đó. Nó nằm phía trên Hành lang Lớn và dài ít nhất 30 mét. Nhóm đã đặt những dụng cụ đếm muon, loại hạt lúc nào cũng rơi từ tầng cao khí quyển xuống. Đá giữ lại một phần số hạt ấy, nên chỗ nào thiếu đá thì hạt lọt tới nhiều hơn. Những tấm phim đặt trong phòng Hoàng hậu, một loại máy đếm thứ hai ở cùng phòng và một loại thứ ba bên ngoài kim tự tháp đều chỉ về một chỗ. Khoảng trống ấy dùng để làm gì thì các tác giả không biết.
 
-*Nguồn: famousscientists.org, "Inge Lehmann".*
-:::
-
-::: links
-**Truyện sau:** 3.5, *Dây đai chạy ngược*, ở đó Oliver bò, còn Alice thì đã biết trước.
-
-**Quay lại:** 3.3, *Ai đọc ai?*, ở đó hai cái đồng hồ là đủ để tìm ra máy bơm. Và A1 4.7, *Xứ sở chỉ có số không và số một*.
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân): *"Alice thân mến, cái đu của chúng tôi lúc đầu có hai con số được tự do. Đòi nó một điều thì mất đi một số. Chúng tôi đã đòi hai điều, và bây giờ chỉ còn đúng một kiểu đu. Edmund & Sons, chi nhánh Cái Đu."*
-
-**Trong Math3 Handbook:** A2, mục 3.4, định nghĩa `def:dual-annihilator`, ví dụ `ex:dual-annihilator-line`, định lý `thm:dual-annihilator-dimension`, mệnh đề `prop:dual-annihilator-match`, cạm bẫy `pit:dual-annihilator-not-complement`.
-:::
+*Nguồn: K. Morishima và các cộng sự, "Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons", Nature, 2017, arXiv 1711.01576.*
