@@ -15,7 +15,7 @@ The chapter before this one ended with this question: two sums were equal becaus
 | 7.1 | The way back shows two things: no two planks share a row, and no row is left over | If the two lists look alike, they are equally long | A small table with the four walks |
 | 7.1 | The same pairing counts a part: three pieces need two cuts, and there are ten ways to choose two marks | A new question needs a new pairing | The ten planks with three pieces. Two of them were missing in the list |
 | 7.1 | The sign: a list 1, 2, 4, 8 suggests questions with two answers | Doubling is a proof | The small planks of one to four metres |
-| 7.1 | It gives nothing if the way back is lost: in a box the order of the pieces is gone, and there are only 11 boxes. What stays is "at most" | The box is as good as the row | The saw man's box |
+| 7.1 | It gives nothing if the way back is lost: in a box the order of the pieces is gone, and there are only 11 boxes. What stays is "at most" | The box is as good as the row | Oliver's box |
 | 7.2 Arrows on a Wheel | Two good rows among ten: three up, two down, always above the ground | Good rows have a share that depends on the first arrow only | A climber on a ladder in front of a mirror |
 | 7.2 | Bend the row to a wheel. Of five starts exactly one is good | One must look at each row by itself | The wheel with five places |
 | 7.2 | The reason: the good start is the last time the climb is at its lowest level, and each round ends one step higher | Five trials on one wheel are a proof | The climb over two rounds |
@@ -24,9 +24,9 @@ The chapter before this one ended with this question: two sums were equal becaus
 | 7.2 | The sign: a condition that depends on where one begins. Nothing: two up and two down | Each wheel has one good start | The wheel that looks the same after half a turn |
 | 7.3 Who Dances Alone? | Even teams pay a coin and odd teams get one. Pairs that differ by one person cancel | One must add all the coins | Teams of at most two from four people |
 | 7.3 | The rule "with Alice, without Alice" is its own way back, and it changes the sign | Any pairing cancels | The eleven teams as dancers |
-| 7.3 | Only those without a partner count: three pairs without Alice | What is left over is a mistake in the pairing | Three teams beside the dance floor |
+| 7.3 | Only those without a partner count: three pairs without Alice | What is left over is a mistake in the pairing | Oliver and the professor, Oliver and the mirror cleaner, the professor and the mirror cleaner |
 | 7.3 | If all teams may come, everybody has a partner and the sum is 0 | The sum is always 0 | Sixteen teams |
-| 7.3 | A rule must also lead to a thing in the list. Otherwise the thing stays without a partner | The rule works for each team | Bea and Carl want Alice as a third |
+| 7.3 | A rule must also lead to a thing in the list. Otherwise the thing stays without a partner | The rule works for each team | Oliver and the professor would need Alice as a third |
 | 7.3 | The sign: plus and minus in turn. It says nothing about the sum without signs | The dance has counted the teams | Eleven teams, and the dance says 3 |
 | 7.4 Marbles in Heaps | No heap divisible by three, and no size three times: both 7 lists for six marbles | Equal numbers for six prove it for seven | Oliver's rule and Alice's rule |
 | 7.4 | The machine: push three equal heaps together, as long as there are three | A machine that always stops is a pairing | Three heaps of two become a heap of six |
