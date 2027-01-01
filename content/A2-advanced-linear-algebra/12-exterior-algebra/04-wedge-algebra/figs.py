@@ -1,4 +1,6 @@
 """The six pictures of A2 12.4, drawn from the crossings, the table and the rods in sums.py."""
+import math
+
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import OUTSIDE, U, V, crossings, edge, kinds, table, wedge
@@ -22,14 +24,14 @@ TEXT = {
         slip=['Đơn 1', 'Đơn 2'], ask=[('cạnh 2,', 'theo sau là tấm 13'), ('tấm 13,', 'theo sau là cạnh 2')],
         order=['đơn 1', 'đơn 2'], cross='chỗ cắt', kinds=['tấm và tấm', 'hộp và hộp'],
         first='trước', second='sau', plane='trong mặt phẳng', out='chìa ra ngoài',
-        road=[('Hai tờ đơn', 'cùng một dãy cạnh'), ('Chỉ cắt nhau', 'k · l lần'), ('Cạnh và tấm', 'đổi chỗ không mất gì'),
+        road=[('Hai tờ đơn', 'cùng một dãy cạnh'), ('Sợi chỉ cắt nhau', 'k · l lần'), ('Cạnh và tấm', 'đổi chỗ không mất gì'),
               ('Tổng của hai tấm', 'bình phương khác 0'), ('Một kho chung', '1 + 3 + 3 + 1 = 8 loại'), ('Ghép rồi xem', '0 là phụ thuộc')],
         titles=['Cái bàn có hai tờ đơn và một dấu hỏi ở giữa. Sợi chỉ nối từ bàn sang bác gác kho',
                 'Ba đinh ghim 2, 1, 3 ở trên và ba đinh ghim 1, 3, 2 ở dưới, nối bằng những sợi chỉ cắt nhau ở hai chỗ',
                 'Hai sợi chỉ cắt hai sợi ở 4 chỗ, ba sợi cắt ba sợi ở 9 chỗ',
                 'Bảng 8 nhân 8 ghi tích của mọi loại với ba cạnh. Có năm chỗ mang dấu trừ',
                 'Bên trái là thanh nằm trong mặt phẳng của tấm, bên phải là thanh chìa ra ngoài và làm thành hộp',
-                'Sáu bước: hai tờ đơn, chỉ cắt nhau, cạnh và tấm, tổng của hai tấm, một kho chung, ghép rồi xem']),
+                'Sáu bước: hai tờ đơn, sợi chỉ cắt nhau, cạnh và tấm, tổng của hai tấm, một kho chung, ghép rồi xem']),
 }
 
 
@@ -123,27 +125,47 @@ def store(t, num):
 def rods(t, num):
     s = Sheet(700, 330)
     label = wedge(edge(U), edge(V))
+    turn, lift = math.radians(135), math.radians(20)
+    eye = math.cos(turn) * math.cos(lift), math.sin(turn) * math.cos(lift), math.sin(lift)
+
+    def plus(*vs):
+        return tuple(sum(c) for c in zip(*vs, strict=True))
     for k, w in enumerate(((1, 3, 3), OUTSIDE)):
-        x0 = 130 + 320 * k
+        x0 = 250 + 330 * k
 
-        def p(*v):
+        def p(v):
+            """A true view of space from the direction of the eye."""
             x, y, z = v
-            return x0 + 41 * (y - x), 216 + 13.7 * (x + y) - 54.7 * z  # a true view from the direction (2, 2, 1)
-
-        def plus(*vs):
-            return tuple(sum(c) for c in zip(*vs, strict=True))
+            right = -x * math.sin(turn) + y * math.cos(turn)
+            up = z * math.cos(lift) - math.sin(lift) * (x * math.cos(turn) + y * math.sin(turn))
+            return x0 + 52 * right, 236 - 52 * up
         o = (0, 0, 0)
         if k:
-            for a, b in ((U, V), (V, U)):
-                s.poly([p(*b), p(*plus(b, a)), p(*plus(a, b, w)), p(*plus(b, w))], BLUE, INK, 1.2, .13)
-            s.poly([p(*w), p(*plus(w, U)), p(*plus(w, U, V)), p(*plus(w, V))], BLUE, INK, 1.2, .2)
-        s.poly([p(*o), p(*U), p(*plus(U, V)), p(*V)], COPPER, INK, 2, .75)
-        s.arrow(*p(*o), *p(*w), BLUE if k else GREEN, 5, head=17)
-        q = p(*w)
-        s.text(q[0] + (-16 if k else 16), q[1] + (2 if k else -2), 'w', size=18, bold=True)
+            # an edge c leads to the eye if the face of the other two edges, moved by c, is the nearer one
+            def toward(a, b, c):
+                face = wedge(edge(a), edge(b))
+                side = [sum(x * (-1 if k == (1, 3) else 1) * v[(set((1, 2, 3)) - set(k)).pop() - 1] for k, x in face.items()) for v in (c, eye)]
+                return side[0] * side[1] > 0
+            far = [c for a, b, c in ((V, w, U), (U, w, V), (U, V, w)) if toward(a, b, c)]
+            assert far == [U, V]
+            # the three edges at the hidden corner come first, dashed
+            hidden = plus(*(a for a in (U, V, w) if a not in far), o)
+            for a in (U, V, w):
+                s.line(*p(hidden), *p(plus(hidden, a) if a in far else tuple(x - y for x, y in zip(hidden, a, strict=True))), GREY, 1.8, '5 5')
+            near = plus(*far, o)
+            for a, b in ((U, V), (U, w), (V, w)):
+                c = next(c for c in (U, V, w) if c not in (a, b))
+                q = c if c in far else o
+                s.poly([p(q), p(plus(q, a)), p(plus(q, a, b)), p(plus(q, b))], BLUE, INK, 2, .16)
+            assert len({hidden, near}) == 2
+        s.poly([p(o), p(U), p(plus(U, V)), p(V)], COPPER, INK, 2, .6)
+        for v, name, colour, dx, dy in ((U, 'u', INK, 4, 22), (V, 'v', INK, 18, 6), (w, 'w', BLUE if k else GREEN, 12 if k else 4, -6 if k else 30)):
+            s.arrow(*p(o), *p(v), colour, 5 if v is w else 3.5, head=15 if v is w else 12)
+            m = p(tuple(.55 * c for c in v))
+            s.text(m[0] + dx, m[1] + dy, name, colour, size=19, bold=True)
         value = wedge(edge(w), label).get((1, 2, 3), 0)
-        s.text(x0 + 41, 296, f"({', '.join(map(str, w))}): {num(value)}", size=18, bold=True)
-        s.text(x0 + 41, 320, t['out'] if k else t['plane'], size=15)
+        s.text(x0 - 80, 292, f"w = ({', '.join(map(str, w))}): {num(value)}", size=18, bold=True)
+        s.text(x0 - 80, 316, t['out'] if k else t['plane'], size=15)
     return s
 
 

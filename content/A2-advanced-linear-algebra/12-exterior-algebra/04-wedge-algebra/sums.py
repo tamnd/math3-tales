@@ -75,6 +75,13 @@ if __name__ == '__main__':
         for r in kinds(4):
             assert wedge(wedge(e[s], e[t]), e[r]) == wedge(e[s], wedge(e[t], e[r]))
     assert crossings((2, 4), (1, 3)) == 3 and wedge(e[2, 4], e[1, 3]) == {(1, 2, 3, 4): -1}
+    # other edges, the same sheet, the same product
+    other = wedge(e[1,], {(3,): 1, (1,): 1})
+    assert other == e[1, 3] and wedge(e[2,], other) == wedge(e[2,], e[1, 3])
+    # the full parcel for five edges passes every other parcel for free, and no other odd kind does
+    full, rest = (1, 2, 3, 4, 5), [s for s in kinds(5) if s != ()]
+    free = [s for s in rest if all(wedge(e[s], e[t]) == wedge(e[t], e[s]) for t in rest)]
+    assert [s for s in free if len(s) % 2] == [full] and len(free) == 1 + 10 + 5
     # squares
     assert wedge(OMEGA, OMEGA) == {(1, 2, 3, 4): 2}
     a = {(1,): 2, (2,): -1, (4,): 5}

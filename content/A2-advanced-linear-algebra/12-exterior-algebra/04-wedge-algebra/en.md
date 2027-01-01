@@ -5,33 +5,39 @@ quote: "The string has arrived in good condition. Kindly send the parcel."
 by: "A customer of the parcel room"
 ---
 
-On Thursday Oliver tied the porter to the table, and for once it was a calculation. He had begun with six pins and three threads. Then he wanted larger numbers, and the porter's coat has nine buttons.
+On Thursday Oliver tied the porter to the table, and for once it was a calculation. Each thread stood for one edge of a parcel, and he was counting how often the threads cross. He had begun with six pins and three threads. Then he wanted more of both, and the porter's coat has nine buttons.
 
-It had started with two order slips. The first asked for edge $2$, with the sheet $13$ behind it. The second asked for the sheet $13$, with edge $2$ behind it. The porter keeps one rule on the wall since Monday: change the two, and you will see plus and minus change. So he wrote the first parcel with a plus and the second with a minus, and added them up. The sum was $0$. Both customers would receive nothing, and he had already begun to write them a letter about it.
+It had started with two order slips. The first asked for edge $2$, with the sheet $13$ behind it. The second asked for the sheet $13$, with edge $2$ behind it. Since Monday the porter has had a rule on the wall: change the two, and the sign has turned. So he wrote the first parcel with a plus and the second with a minus, and added them up. The sum was $0$. Both customers would receive nothing, and he had already begun to write them a letter about it.
 
 Oliver thought that this was sad but correct. Things that change places turn the sign, he said, and here an edge and a sheet have changed places. Alice looked at the two slips for a long time. Are they two different parcels, or one parcel that was written down twice?
 
-![Figure 1. The two slips on the table. Nobody knows yet which sign stands between them.](figs/01-en.svg)
+![Figure 1. The two slips on the table, and the porter on the threads. Nobody knows yet which sign stands between the slips.](figs/01-en.svg)
 
 ## A parcel is a row of edges
 
-First one has to say what it means to put two parcels together. It is as simple as it can be: write down the edges of the first, and behind them the edges of the second, and wedge them all.
+First one has to say what it means to put two parcels together. Write down the edges of the first, and behind them the edges of the second, and wedge them all.
 
 $$(v_1\wedge\cdots\wedge v_k)\wedge(w_1\wedge\cdots\wedge w_l)=v_1\wedge\cdots\wedge v_k\wedge w_1\wedge\cdots\wedge w_l$$
 
-This is the **wedge product** of two parcels. A parcel with $k$ edges and one with $l$ edges give one with $k+l$. For sums of parcels one takes the sums apart, as with single edges. It does not matter how a parcel was cut into its edges, because the right side is fair to each edge and $0$ for equal ones, and so it needs only the labels (Tuesday). Brackets do not matter: if three parcels are packed, one may first tie the first two together or first the last two, and in the end the same edges stand in the same row.
+This is the **wedge product** of two parcels. A parcel with $k$ edges and one with $l$ edges give one with $k+l$. For sums of parcels one takes the sums apart, as with single edges. Brackets do not matter: if three parcels are packed, one may first tie the first two together or first the last two, and in the end the same edges stand in the same row.
+
+But one sheet has many pairs of edges. For example, $e_1\wedge(e_3+e_1)$ is the same sheet as $e_1\wedge e_3$, because $e_1\wedge e_1=0$. Does the product depend on the pair? Put $e_2$ in front:
+
+$$e_2\wedge e_1\wedge(e_3+e_1)=e_2\wedge e_1\wedge e_3+e_2\wedge e_1\wedge e_1=e_2\wedge e_1\wedge e_3$$
+
+Nothing has changed, and it is always so. Keep the first parcel fixed. Then the long row is a rule for the edges of the second. It is fair to each of them, and it gives $0$ for equal ones. Since Tuesday we know that such a rule needs only the label. For the edges of the first parcel the same reason holds.
 
 So the first slip says $e_2\wedge e_1\wedge e_3$, and the second says $e_1\wedge e_3\wedge e_2$. These are two orders of the same three edges, and from Monday we know what an order is worth. Each exchange of two neighbours turns the sign. We only have to count exchanges.
 
 ## Threads that cross
 
-Alice counted with pins. She stuck three pins into the table in the order of the first slip, $2,1,3$. Below them she stuck three more in the order of the second slip, $1,3,2$. Then she joined $1$ with $1$, $2$ with $2$ and $3$ with $3$. The thread of edge $2$ crosses the two others. Each crossing is one exchange of two neighbours, so there are two exchanges. The sign turns, and it turns back.
+Alice counted with pins. She stuck three pins into the table in the order of the first slip, $2,1,3$. Below them she stuck three more in the order of the second slip, $1,3,2$. Then she joined $1$ with $1$, $2$ with $2$ and $3$ with $3$. The thread of edge $2$ crosses the two others. Each crossing is one exchange of two neighbours, so there are two exchanges. The sign turns twice and is what it was.
 
 $$e_2\wedge(e_1\wedge e_3)=(e_1\wedge e_3)\wedge e_2$$
 
 ![Figure 2. The threads of the two slips. The edge must pass both edges of the sheet, so there are two crossings.](figs/02-en.svg)
 
-It is one parcel. Oliver's rule is right for two single edges, for there is one crossing. But an edge that passes a sheet passes two edges, and the second undoes what the first has done. An edge and a sheet may change places for free.
+So both customers want the same parcel. Oliver's rule is right for two single edges, for there is one crossing. But an edge that passes a sheet passes two edges, and the second undoes what the first has done. An edge and a sheet may change places for free.
 
 Oliver did not wish to believe this for one case only, and that was when he needed the buttons. If a parcel with $k$ edges changes places with one of $l$ edges, then each thread of the first crosses each thread of the second once. This makes $k\cdot l$ crossings, and the sign is $(-1)^{kl}$.
 
@@ -62,11 +68,11 @@ The last row was the one with the porter. It had taken nine crossings, two round
 |     Said he had thought it would be so.
 :::
 
-The threads do one more thing. The rack from Tuesday wants the numbers of the edges in rising order. What is the sheet $24$ together with the sheet $13$? In the row $2,4,1,3$ three times a larger number stands before a smaller one: $2$ before $1$, $4$ before $1$, and $4$ before $3$. If one sorts, exactly these pairs must cross. So $e_{24}\wedge e_{13}=-e_{1234}$, where $e_{24}$ is short for $e_2\wedge e_4$. And both slips of this morning belong into the place $123$ with a minus: $1$ stands behind $2$ in one, and $2$ behind $3$ in the other. If two parcels share an edge, there is nothing to sort. The same edge comes twice, and the product is $0$.
+The threads do one more thing. The rack from Tuesday wants the numbers of the edges in rising order. Write $e_{24}$ for $e_2\wedge e_4$, and so on. What is $e_{24}\wedge e_{13}$? In the row $2,4,1,3$ three times a larger number stands before a smaller one: $2$ before $1$, $4$ before $1$, and $4$ before $3$. If one sorts, exactly these pairs must cross. So $e_{24}\wedge e_{13}=-e_{1234}$. And both slips of this morning belong into the place $123$ with a minus: $1$ stands behind $2$ in one, and $2$ behind $3$ in the other. If two parcels share an edge, there is nothing to sort. The same edge comes twice, and the product is $0$.
 
 ## A parcel with itself
 
-What happens if somebody wraps a parcel into a second one of the same kind? With an edge it is $0$, that was our wish on Monday. For any mixture $\alpha$ of parcels with an odd number of edges, the crossings give the answer. If $\alpha$ and $\alpha$ change places, the sign must turn, but nobody can see a difference. So $\alpha\wedge\alpha=-\alpha\wedge\alpha$, twice the product is $0$, and the product is $0$. (On the clock with two hours, where $1+1=0$, this last step is not allowed.)
+What happens if somebody wraps a parcel into a second one of the same kind? With an edge it is $0$, that was our wish on Monday. For any mixture $\alpha$ of parcels with an odd number of edges, the crossings give the answer. If $\alpha$ and $\alpha$ change places, the sign must turn, but nobody can see a difference. So $\alpha\wedge\alpha=-\alpha\wedge\alpha$, twice the product is $0$, and the product is $0$. (On the clock with two hours, where $1+1=0$, this last step is not allowed. The product is $0$ there too, but one must look at the pieces. A kind with itself shares its edges and gives $0$, and two different kinds meet twice, with opposite signs.)
 
 With sheets the reason fails, because their sign does not turn. One single sheet $u\wedge v$ does give $0$ with itself, since each edge comes twice. But take the sum of two sheets that have no edge in common, $\omega=e_{12}+e_{34}$. Four pieces come out:
 
@@ -77,7 +83,7 @@ With sheets the reason fails, because their sign does not turn. One single sheet
 
 $$\omega\wedge\omega=2\,e_{1234}$$
 
-This is not $0$. So this $\omega$ cannot be one single sheet, however one looks for its edges. The porter had such a sum on the shelf under the heading *Sheets*. Alice moved the label a little to one side, and we shall need it tomorrow.
+If $1+1$ is not $0$, this is not $0$, and so $\omega$ cannot be one single sheet, however one looks for its edges. (On the clock with two hours the square is $0$ and says nothing. The test of tomorrow works there too.) The porter kept such a sum on the shelf with the heading *Sheets*. Alice put a question mark behind the heading.
 
 ## The whole store is one algebra
 
@@ -99,7 +105,7 @@ On Monday we saw that dependent edges give $0$. But if the product is $0$, are t
 
 $$v_1,\ldots,v_k\ \text{independent}\quad\text{exactly if}\quad v_1\wedge\cdots\wedge v_k\neq0.$$
 
-In numbers: $k$ rows are independent exactly if one of their $k$ by $k$ determinants is not $0$. This also finds the rank of a matrix. It is the size of the largest square, cut out of some rows and some columns, whose determinant is not $0$.
+In numbers: $k$ rows are independent exactly if one of their $k$ by $k$ determinants is not $0$. This also finds the rank of a matrix, the largest number of independent rows. In the crate the determinant of all three rows is $0$. But the first two rows and the first two columns give $1\cdot1-1\cdot0=1$. So two of the rods are independent, and the rank is $2$.
 
 A sheet can be asked about a single rod, too. Does the edge $w=(x,y,z)$ lie in the plane of Tuesday's sheet with the label $1,3,6$? It does if and only if $w$ and the sheet make no box. The product has three pieces, and in the middle one $e_2$ must pass $e_1$ to stand in its place:
 
@@ -107,7 +113,7 @@ $$w\wedge(e_{12}+3e_{13}+6e_{23})=(6x-3y+z)\,e_{123}$$
 
 So the plane has the equation $6x-3y+z=0$, and it came straight out of the label. The rod $(1,3,3)$ gives $6-9+3=0$ and lies in the plane, as it should, for it is the diagonal $u+v$ of the sheet. The rod $(1,1,1)$ gives $4$ and sticks out.
 
-![Figure 5. A rod in the plane of the sheet gives the number 0. A rod that sticks out makes a box, here with the volume 4.](figs/05-en.svg)
+![Figure 5. A rod in the plane of the sheet gives the number 0. A rod that sticks out makes a box, here with the volume 4. The dashed edges are behind.](figs/05-en.svg)
 
 ## The road so far
 
@@ -123,8 +129,8 @@ Both customers got the same parcel. The letter to them remained in the porter's 
 | The answer was a single note,
 |     A nought without a sign.
 |
-| No nail, no hammer and no glue,
-|     No ruler and no eye:
+| One need not buy the nails and glue,
+|     And need not even try:
 | If nought is all that comes in view,
 |     Then flat is how they lie.
 :::
@@ -135,7 +141,7 @@ On Friday morning the lift stood open, and there was no parcel in it, only a lab
 
 > **Wedge product:** there is exactly one product of parcels that is linear in both factors and puts $v_1\wedge\cdots\wedge v_k$ and $w_1\wedge\cdots\wedge w_l$ together in one row. It is associative.
 >
-> **Change of places:** for $\alpha\in\Lambda^kV$ and $\beta\in\Lambda^lV$ one has $\beta\wedge\alpha=(-1)^{kl}\,\alpha\wedge\beta$. If $k$ is odd and $1+1\neq0$, then $\alpha\wedge\alpha=0$.
+> **Change of places:** for $\alpha\in\Lambda^kV$ and $\beta\in\Lambda^lV$ one has $\beta\wedge\alpha=(-1)^{kl}\,\alpha\wedge\beta$. If $k$ is odd, then $\alpha\wedge\alpha=0$.
 >
 > **Basis parcels:** if $S$ and $T$ share an edge, then $e_S\wedge e_T=0$. If not, $e_S\wedge e_T=(-1)^m\,e_{S\cup T}$, where $m$ counts the pairs with $s$ in $S$, $t$ in $T$ and $s>t$.
 >
@@ -163,12 +169,12 @@ This holds over every field and in finite dimension. The sign $\oplus$ is the di
 3. Oliver says: a sheet times itself is $0$, so for each $\omega$ in $\Lambda^2V$ the square is $0$, because $\omega$ is made of sheets. Where is the mistake?
 
 ::: {.answers}
-**Answers.** 1. $e_{123}+e_{234}$. In the second piece $4$ stands before $2$ and before $3$, so there are two crossings and no change of sign. 2. $2^5=32$ kinds, and half of them, $1+10+5=16$, are even. The even ones can pass everything for free, because $kl$ is even if $k$ is. 3. In a square of a sum each sheet also meets the others. The squares vanish, but the mixed pieces stay, and each comes twice with the same sign.
+**Answers.** 1. $e_{123}+e_{234}$. In the second piece $4$ stands before $2$ and before $3$, so there are two crossings and no change of sign. 2. $2^5=32$ kinds, and half of them, $1+10+5=16$, are even. The even ones can pass everything for free, because $kl$ is even if $k$ is. One odd kind can do it too, the full parcel $e_{12345}$: it has every edge already, so its product with any other edge is $0$ in both orders. 3. In a square of a sum each sheet also meets the others. The squares vanish, but the mixed pieces stay, and each comes twice with the same sign.
 :::
 
 ## History notes
 
-**Fairy tales and forms.** William Kingdon Clifford loved parties and wrote a book of fairy stories for children, "The Little People". He enjoyed children's parties and thought up new ideas to amuse the guests. This he shared with Charles Dodgson, whom the readers of "Alice" call Lewis Carroll. In 1878 he published a paper with the title "Applications of Grassmann's extensive algebra". In it he introduced what are now called Clifford algebras. They generalise the exterior algebra of our tale. He died in the next year, at the age of $33$.
+**Fairy tales and algebra.** William Kingdon Clifford wrote a book of fairy stories for children, "The Little People". He enjoyed children's parties and thought up new ideas to amuse the guests. This he shared with Charles Dodgson, whom the readers of "Alice" call Lewis Carroll. In 1878 he published a paper with the title "Applications of Grassmann's extensive algebra". In it he introduced what are now called Clifford algebras. They generalise the exterior algebra of our tale. He died in the next year, at the age of $33$.
 
 *Source: J. J. O'Connor and E. F. Robertson, "William Kingdon Clifford", MacTutor.*
 
