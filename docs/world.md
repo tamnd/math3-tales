@@ -123,6 +123,10 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Murloda | P1 | Keeper of the gong in the Kingdom of Chance. She writes down each morning where the print of the tiger is |
 | Bodmur | P1 | The sad and friendly keeper of a hotel with more rooms than anyone |
 | Talbrisk | D11 | Host of the Contest Arcade. He announces everything three times |
+| Corbren | D11 | Keeper of the marble run, a slow man who lets go of a marble and then takes off his cap until it has come to rest |
+| Jorlisk | D11 | The cloakroom woman of the arcade, who knows that two coats hang on one hook before she has looked |
+| Hadrisk | D11 | Keeper of the wall with the nails, who measures nothing and points at everything with a piece of string |
+| Nolbren | D11 | The carpenter under the stairs, who does not say "it can be done" but puts the thing on the table |
 | The champion | D11 | A rival in a white suit without a name. A tale says "the champion" or "they" |
 
 Some residents of the drafts have the name of a real mathematician, such as Möbius the tailor. They are invented, and a history note says who the real person was. See [history.md](history.md).
@@ -174,7 +178,7 @@ An object stands for one concept in all volumes. A new object goes into this tab
 | The white patch and its rim | The rim knows the sum of what is inside: Green, Stokes, Gauss | N2 1.1 | G4, C4 |
 | The tiger and the gong book | Markov chain | P1 1.8 | P3, C9 |
 | The hill of sand | The bell curve and the central limit theorem | P1 11.1 | P2, P3 |
-| The row of twelve lamps | An invariant, and what it cannot say | D11 1.1 | A3, C7 |
+| The row of twelve lamps | An invariant, and what it cannot say | D11 2.6 | A3, C7 |
 | The suitcase | Compact space | G1 5.1 | N7, G4, G5 |
 | The scissors and glue of Möbius | Quotient space | G1 3.3 | G4, G5, G6 |
 | The ruler | Metric space | N3 | G1 10, N6, N7 |
