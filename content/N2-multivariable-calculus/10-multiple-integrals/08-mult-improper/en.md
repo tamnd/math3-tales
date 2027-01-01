@@ -94,6 +94,7 @@ Again the knife is held level. Above the height $1$ a slice of the first heap ha
 | Snow with the height $\frac1{r^2}$ | 10.38 | 17.61 | 24.84 |
 
 The first row goes to $\pi+\pi=2\pi$ cubic metres. In the second row each new zero adds the same $\pi\ln10\approx7.23$ cubic metres, and this never ends. No milk is enough for that heap.
+
 What decides is how fast the slices shrink. For the height $\frac1{r^p}$ the slice at the height $z$ has the radius $z^{-1/p}$ and the area $\pi z^{-2/p}$. For $p=1$ this is $\frac\pi{z^2}$, for $p=2$ it is $\frac\pi z$. From N1, the volume on functions of one variable, we know that $\int_1^\infty\frac{dz}{z^q}$ is finite exactly when $q>1$. Here $q=\frac2p$. So the heap has a finite volume exactly when $p<2$, and $\frac1{r^2}$ is the first one that nobody can pay for.
 
 ## Heaps and pits
