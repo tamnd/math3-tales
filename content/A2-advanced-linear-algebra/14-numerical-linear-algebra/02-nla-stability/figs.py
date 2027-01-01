@@ -10,8 +10,8 @@ TEXT = {
     'en': dict(
         dial='dial', gauge='gauge', wants=['should show 1', 'should show 2'], mark='mark of the engine', next='next mark: 10 100',
         questions='questions', answers='answers', ours='our question', near='a near question', truth='true answer', given='answer of the engine',
-        back='backward error', ahead='forward error', way='exact way', before='before', step='step', lines='number of lines n', times='growth',
-        bad='bad plate: 2 to the power n \u2212 1', chance='plates from chance', x='x', y='y', region='all possible answers', engine='engine',
+        back='backward error', ahead='forward error', way='exact way', before='before', step='step', lines='number of rows n', times='growth',
+        bad='bad plate: 2 to the power (n \u2212 1)', chance='plates from chance', x='x', y='y', region='all possible answers', engine='engine',
         road=[('Slips as they came', 'answer (0, 1)'), ('Slips exchanged', 'answer (1, 1)'), ('Largest on top', 'multipliers up to 1'),
               ('Backward error', 'how far the question'), ('Times \u03ba', '402 for the rods'), ('Forward error', '0.3 on each dial')],
         titles=['Two dials x and y and two gauges. The wire from x to the first gauge bears 0.0001, the other three wires bear 1',
@@ -23,17 +23,17 @@ TEXT = {
                 'Six steps: slips as they came, slips exchanged, largest on top, backward error, times kappa, forward error']),
     'vi': dict(
         dial='mặt số', gauge='đồng hồ đo', wants=['cần chỉ 1', 'cần chỉ 2'], mark='vạch của máy', next='vạch kế tiếp: 10 100',
-        questions='các câu hỏi', answers='các đáp án', ours='câu hỏi của ta', near='câu hỏi gần đó', truth='đáp án thật', given='đáp án của máy',
-        back='sai số lùi', ahead='sai số tiến', way='đường đúng', before='lúc đầu', step='bước', lines='số dòng n', times='mức tăng',
-        bad='tấm biển xấu: 2 mũ n \u2212 1', chance='tấm biển ngẫu nhiên', x='x', y='y', region='mọi đáp án có thể có', engine='máy',
-        road=[('Giấy như lúc đầu', 'đáp án (0; 1)'), ('Giấy đổi chỗ', 'đáp án (1; 1)'), ('Số lớn nằm trên', 'số nhân tối đa là 1'),
+        questions='các câu hỏi', answers='các câu trả lời', ours='câu hỏi của ta', near='câu hỏi gần đó', truth='nghiệm đúng', given='máy trả lời',
+        back='sai số lùi', ahead='sai số tiến', way='đường đúng', before='lúc đầu', step='bước', lines='số hàng n', times='mức tăng',
+        bad='tấm biển xấu: 2 mũ (n \u2212 1)', chance='tấm biển ngẫu nhiên', x='x', y='y', region='mọi nghiệm có thể có', engine='máy trả lời',
+        road=[('Giấy như lúc đầu', 'trả lời (0; 1)'), ('Giấy đổi chỗ', 'trả lời (1; 1)'), ('Số lớn nằm trên', 'số nhân tối đa là 1'),
               ('Sai số lùi', 'câu hỏi lệch bao xa'), ('Nhân với \u03ba', '402 với hai thanh'), ('Sai số tiến', '0,3 ở mỗi mặt số')],
         titles=['Hai mặt số x và y cùng hai đồng hồ đo. Sợi dây từ x đến đồng hồ thứ nhất mang số 0,0001, ba sợi kia mang số 1',
                 'Các số 9997, 9998 và 9999 đều dồn về vạch 10 000. Vạch bên trái là 9990',
-                'Bên trái là câu hỏi của ta và một câu hỏi gần đó, bên phải là đáp án thật và đáp án của máy',
+                'Bên trái là câu hỏi của ta và một câu hỏi gần đó, bên phải là nghiệm đúng và câu trả lời của máy',
                 'Bốn nhóm cột vẽ cột cuối: 1 1 1 1, rồi 1 2 2 2, rồi 1 2 4 4, rồi 1 2 4 8',
                 'Mức tăng của tấm biển xấu đi thẳng lên trên trục chia theo bội mười, mức tăng của các tấm biển ngẫu nhiên nằm dưới 10',
-                'Một vùng dài và mảnh gồm các đáp án, đáp án thật (1,7; 0,3) ở chính giữa, đáp án (2; 0) ở gần một đầu',
+                'Một vùng dài và mảnh gồm các nghiệm có thể có, nghiệm đúng (1,7; 0,3) ở chính giữa, câu trả lời (2; 0) của máy ở gần một đầu',
                 'Sáu chặng: giấy như lúc đầu, giấy đổi chỗ, số lớn nằm trên, sai số lùi, nhân với kappa, sai số tiến']),
 }
 
@@ -160,8 +160,8 @@ def draw(lang, t, num):
     s.dot(*p(RODS_ENGINE['x'], RODS_ENGINE['y']), INK, 7)
     c = ';' if lang == 'vi' else ','
     s.text(p(1.7, .3)[0] + 14, p(1.7, .3)[1] - 8, f"{t['truth']} ({num(1.7)}{c} {num(.3)})", at='start', bold=True)
-    s.text(p(2, 0)[0] - 4, p(2, 0)[1] + 52, f"{t['engine']} (2{c} 0)", at='end', bold=True)
-    s.line(p(2, 0)[0] - 20, p(2, 0)[1] + 38, p(2, 0)[0] - 4, p(2, 0)[1] + 8, INK, 1)
+    s.text(p(2, 0)[0] - 4, p(2, 0)[1] + 56, f"{t['engine']} (2{c} 0)", at='end', bold=True)
+    s.line(p(2, 0)[0] - 20, p(2, 0)[1] + 36, p(2, 0)[0] - 4, p(2, 0)[1] + 8, INK, 1)
     s.text(p(1.12, .88)[0] - 12, p(1.12, .88)[1] + 34, t['region'], at='end')
     s.save('06', lang, next(title))
 

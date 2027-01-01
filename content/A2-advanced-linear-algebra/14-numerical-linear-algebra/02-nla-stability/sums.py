@@ -85,6 +85,18 @@ if __name__ == '__main__':
     assert exact((SMALL, 1, 1 + SMALL), TWO) == (1, 1) and fl(1 + SMALL) == 1 and SMALL < U
     # (0, 1) in the second line s x + t y = r needs t = r, and t was 1 and r was 2
     assert min(max(abs(F(k, 1000) - 1), abs(F(k, 1000) - 2)) for k in range(0, 4000)) == F(1, 2)
+    # the nearest question for each answer: the gap of a line is shared among its numbers, in proportion to what they work on
+    def nearest(line, x, y):
+        a, b, r = map(F, line)
+        gap = r - a * x - b * y
+        move = abs(gap) / (abs(x) + abs(y) + 1)
+        sign = 1 if gap > 0 else -1
+        moved = (a + sign * move * ((x > 0) - (x < 0)), b + sign * move * ((y > 0) - (y < 0)), r - sign * move)
+        assert moved[0] * x + moved[1] * y == moved[2]
+        return move
+    assert max(nearest(ONE, 0, 1), nearest(TWO, 0, 1)) == F(1, 2)
+    assert max(nearest(ONE, 1, 1), nearest(TWO, 1, 1)) == SMALL / 3 and round(float(SMALL / 3), 6) == 0.000033
+    assert round(float(1 - TRUE[1]), 4) == 0.0001
     # the table of products
     col, row = (F(1), F('1.01')), (F('1.01'), F('1.02'))
     P = [[fl(c * r) for r in row] for c in col]
@@ -104,7 +116,16 @@ if __name__ == '__main__':
     assert round(kappa) == 402 and round(log10(kappa), 1) == 2.6
     back = .003 / hypot(2, 2.003)
     ahead = hypot(.3, .3) / hypot(1.7, .3)
-    assert round(back * 100, 2) == 0.11 and round(ahead * 100) == 25 and round(kappa * back * 100) == 43 and ahead <= kappa * back
+    assert round(back * 100, 3) == 0.106 and round(402 * .106) == 43 and round(ahead * 100) == 25 and round(kappa * back * 100) == 43 and ahead <= kappa * back
+    # the rule with the plate moving too: 2 kappa eta/(1 - kappa eta), tried with many small changes
+    dice = random.Random(2)
+    for _ in range(2000):
+        eta = 10 ** dice.uniform(-6, -3.5)
+        turn = [dice.gauss(0, 1) for _ in range(6)]
+        size = sqrt(sum(v * v for v in turn[:4]))  # at least the largest stretch
+        da, db = [v / size * eta * big for v in turn[:4]], [v / hypot(*turn[4:]) * eta * hypot(2, 2.003) for v in turn[4:]]
+        x, y = exact((1 + da[0], 1 + da[1], 2 + db[0]), (1 + da[2], 1.01 + da[3], 2.003 + db[1]))
+        assert hypot(float(x) - 1.7, float(y) - .3) / hypot(1.7, .3) <= 2 * kappa * eta / (1 - kappa * eta)
     # the answers of the questions at the end
     a, b = ONE, (1, 1, 4)
     assert (engine(a, b)['x'], engine(a, b)['y']) == (0, 1) and fl(-9996) == -10000
