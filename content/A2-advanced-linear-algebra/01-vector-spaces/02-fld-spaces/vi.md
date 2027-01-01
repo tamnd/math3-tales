@@ -26,7 +26,7 @@ Giáo sư không hỏi những thứ kia là gì. Ông hỏi có thể làm gì 
 | Bộ số | $(1,2)$ | $(3,1)$ | $(4,3)$ | $(2,4)$ |
 | Công thức | $2+3x$ | $1-3x+x^2$ | $3+x^2$ | $4+6x$ |
 
-Với bộ số, ta cộng từng vị trí. Với công thức, ta cộng các số đứng một mình với nhau, rồi các lượng của $x$, rồi các lượng của $x^2$. Với các mặt số, cô lấy trạng thái mà mặt nào cũng chỉ 1, và trạng thái của Số Tám đúng một nhịp sau đó. Cộng từng mặt số một, cũng xong.
+Với bộ số, ta cộng từng vị trí. Với công thức, ta cộng các số đứng một mình với nhau, rồi các lượng của $x$, rồi các lượng của $x^2$. Với các mặt số, cô lấy trạng thái mà mặt nào cũng chỉ 1, và trạng thái của Số Tám đúng một nhịp sau đó. Quy luật của một nhịp khá ngắn. Mặt 1 nhận số của mặt 2, mặt 2 nhận số của mặt 3, còn mặt 3 và mặt 4 về 0. Mặt 5 nhận số đối của mặt 6, mặt 6 nhận số của mặt 5. Mặt 7 nhận số đối của mặt 8, mặt 8 nhận số của mặt 7 trừ số của mặt 8. Hai trạng thái ấy cũng cộng được, cứ từng mặt số một.
 
 ![Hình 2. Tám mặt số cùng chỉ 1, vẫn tám mặt số ấy sau một nhịp, và tổng của hai trạng thái, cộng từng mặt số một.](figs/02-vi.svg)
 
@@ -38,7 +38,7 @@ Không việc nào ở đây cần tới một đầu nhọn. Chỉ cần một 
 | 2 | $(u+v)+w=u+(v+w)$ | Gói hai thứ nào trước cũng được |
 | 3 | $v+\mathbf 0=v$ | Có một thứ $\mathbf 0$ thêm vào mà như không |
 | 4 | $v+(-v)=\mathbf 0$ | Thứ gì cũng có một thứ đối lại, gộp vào là hết |
-| 5 | $a(u+v)=au+av$ | Kéo giãn cả gói, hay kéo giãn từng thứ trong gói |
+| 5 | $a(u+v)=au+av$ | Kéo giãn cả gói, hay kéo giãn từng thứ trong gói, đều như nhau |
 | 6 | $(a+b)v=av+bv$ | Gấp hai thêm gấp ba là gấp năm |
 | 7 | $(ab)v=a(bv)$ | Gấp ba của gấp đôi là gấp sáu |
 | 8 | $1v=v$ | Nhân với 1 thì vẫn là thứ ấy |
@@ -49,13 +49,13 @@ Một chiếc kệ có phép cộng và phép kéo giãn tuân theo đủ tám �
 
 ## Điều luật chẳng ai cần
 
-Đọc đến dòng cuối thì cậu bật cười. Nhân với 1 thì vẫn là thứ ấy! Ai được trả công để viết ra câu này vậy?
+Đọc đến dòng cuối thì cậu bật cười. Nhân với 1 thì vẫn là thứ ấy! Viết một câu như thế mà cũng được trả công à?
 
 Giáo sư Abel không nói gì, chỉ xoay ngọn đèn đi một chút. Trong góc còn một chiếc kệ thứ tư, nhỏ xíu, không có thẻ. Trên kệ cũng xếp những phiếu ghi hai con số như kệ đầu tiên, và có ai đó đã chế cho kệ một cái máy kéo giãn. Máy nhân con số thứ nhất, còn con số thứ hai thì làm rơi tuột ra sau kệ:
 
 $$c\cdot(x,y)=(cx,\,0)$$
 
-![Hình 3. Chiếc kệ hỏng. Bảo máy gấp đôi (3, 2) thì máy trả về (6, 0). Chỉ bảo nhân với 1, máy cũng trả về (3, 0).](figs/03-vi.svg)
+![Hình 3. Chiếc kệ hỏng. Bảo máy gấp đôi (3, 2) thì máy trả về (6, 0). Ngay cả khi chỉ bảo nhân với 1, máy vẫn trả về (3, 0).](figs/03-vi.svg)
 
 "Kỳ cục thật, nhưng chắc không phạm luật nào," Oliver nói. Alice dò tấm thẻ từng dòng một. Bốn dòng đầu chỉ nói về phép cộng, mà phép cộng thì vẫn đâu ra đấy. Với những dòng còn lại, cô viết ra cả hai vế, lấy $u=(x,y)$ và $v=(s,t)$.
 
@@ -66,46 +66,46 @@ $$c\cdot(x,y)=(cx,\,0)$$
 | 7 | $(ab)u=(abx,\,0)$ | $a(bu)=(abx,\,0)$ | đúng |
 | 8 | $1u=(x,\,0)$ | $u=(x,\,y)$ | chỉ khi $y=0$ |
 
-Bảy điều luật đã xem qua cái máy mà không bắt được lỗi nào. Điều thứ tám, điều chẳng ai cần, thì bắt được.
+Vậy với cái máy này, bảy điều luật đều đúng, và chỉ điều thứ tám cho thấy máy làm mất một thứ.
 
 ::: {.verse}
 **Điều luật thứ tám**
 
-| Một nhân gì cũng bằng gì,
+| Thứ gì nhân một vẫn y,
 | Ai mà chẳng biết, viết chi thêm thừa.
 | Ba, hai nằm đó, nhìn chưa?
-| Nhân lên với một, kệ chừa mất hai.
-| Bảy điều kia chẳng kêu ai,
-| Riêng điều thứ tám chỉ sai chỗ nào.
+| Nhân lên với một, hai vừa rơi ngay.
+| Bảy điều kia đứng khoanh tay,
+| Riêng điều thứ tám phơi bày lỗi ra.
 :::
 
 ## Những thứ rơi khỏi kệ
 
 Còn một điều kiện nữa, giấu ngay trong chữ "kệ". Cộng hay kéo giãn xong, kết quả vẫn phải nằm trên chính chiếc kệ ấy.
 
-Oliver muốn dọn dẹp cho gọn, bèn xếp riêng lên một tấm ván mọi công thức có lũy thừa cao nhất đúng bằng $x^2$. Cậu đặt $x+x^2$ lên, đặt $1-x^2$ cạnh đó, rồi có người tới đặt gộp cả hai. Hai số hạng bình phương triệt tiêu nhau, còn lại $1+x$. Trong đó chẳng có $x^2$ nào, thế là rơi khỏi ván. Ngay cả $\mathbf 0$ cũng không có chỗ trên tấm ván này.
+Oliver muốn dọn dẹp cho gọn, bèn xếp riêng lên một tấm ván mọi công thức có lũy thừa cao nhất đúng bằng $x^2$. Cậu để $x+x^2$ lên, để $1-x^2$ cạnh đó, rồi có khách tới mua gộp cả hai. Hai số hạng bình phương triệt tiêu nhau, còn lại $1+x$. Trong đó chẳng có $x^2$ nào, thế là rơi khỏi ván. Ngay cả $\mathbf 0$ cũng không có chỗ trên tấm ván này.
 
 ![Hình 4. Giá trị của hai công thức có lũy thừa cao nhất là 2, và giá trị của tổng. Đồ thị của tổng là một đường thẳng, nên tổng phải nằm ở tấm ván khác.](figs/04-vi.svg)
 
-Tấm ván sẽ thành một không gian vector nếu ta xếp mọi công thức chỉ gồm $x^2$ và những lũy thừa thấp hơn. Trên một tấm ván khác, cậu xếp mọi bộ hai số nguyên, và cho nhân với các số hữu tỉ. Ở đó một nửa của $(1,0)$ là $(\tfrac12,0)$, mà giữa các số nguyên thì không có chỗ cho bộ số này.
+Tấm ván sẽ thành một không gian vector nếu ta xếp mọi công thức chỉ gồm $x^2$ và những lũy thừa thấp hơn. Một phần như thế của chiếc kệ lớn gọi là một **không gian con**. Ở đây không cần thử lại tám điều luật: những điều ấy đúng với mọi thứ trên kệ lớn, nên cũng đúng với những thứ trên tấm ván. Chỉ cần thử xem $\mathbf 0$ có ở đó không, và mọi tổng, mọi bội có còn nằm trên ván không. Nếu còn, ta nói tấm ván **đóng kín** đối với phép cộng và phép nhân với một số. Trên một tấm ván khác, cậu xếp mọi bộ hai số nguyên, và cho nhân với các số hữu tỉ. Ở đó một nửa của $(1,0)$ là $(\tfrac12,0)$, mà giữa các số nguyên thì không có chỗ cho bộ số này.
 
 ## Trên những số nào?
 
 Trên cùng tấm thẻ có một dòng mà lúc đầu Alice không để ý: *Dùng các số:* rồi bỏ trống. Cô hỏi chỗ trống ấy có quan trọng không.
 
-Có chứ. Lấy các bộ gồm hai giờ trên đồng hồ năm giờ, và cũng dùng các giờ ấy để nhân. Có $5\cdot5=25$ bộ như thế, nên cả không gian nằm gọn trên một trang giấy. Những bội của $(1,2)$ là gì? Gấp ba là $(3,6)$, mà 6 trên đồng hồ này là 1, vậy là $(3,1)$.
+Có chứ. Lấy các cặp số trên đồng hồ năm giờ, và cũng dùng năm số ấy để nhân. Có $5\cdot5=25$ cặp như thế, nên cả không gian nằm gọn trên một trang giấy. Những bội của $(1,2)$ là gì? Gấp ba là $(3,6)$, mà 6 trên đồng hồ này là 1, vậy là $(3,1)$.
 
 ![Hình 5. Mọi bội của (1, 2). Bên trái, nhân với các số từ 0 đến 4 của đồng hồ, ta được năm điểm trong một mặt phẳng chỉ có 25 điểm. Bên phải, nhân với 0, 1, 2 và 3 theo cách thông thường, các điểm nằm trên một đường thẳng.](figs/05-vi.svg)
 
-Trên $\mathbb F_5$, bộ số $(3,1)$ là một bội của $(1,2)$. Trên trường số hữu tỉ thì không. Vẫn tờ phiếu ấy, nhưng những số được phép dùng để nhân đã khác, nên không gian cũng khác. Vì vậy không ai nói "không gian vector các bộ số" mà không nói trên trường nào, và ông Forsolk không phát thứ gì khi chỗ trống chưa được điền. Phép khử, cách giải hệ phương trình ở A1, chỉ cần bốn phép tính, nên trên trường nào cũng dùng được.
+Trên $\mathbb F_5$, cặp số $(3,1)$ là một bội của $(1,2)$. Trên trường số hữu tỉ thì không. Vẫn tờ phiếu ấy, nhưng những số được phép dùng để nhân đã khác, nên không gian cũng khác. Vì vậy không ai nói "không gian vector các bộ số" mà không nói trên trường nào, và ông Forsolk không phát thứ gì khi chỗ trống chưa được điền. Phép khử, cách giải hệ phương trình ở A1, chỉ cần bốn phép tính, nên trên trường nào cũng dùng được.
 
-## Vì sao tám điều luật đáng một cây đinh
+## Vì sao tám điều luật đáng được treo lên
 
-Giả sử ta chứng minh được một điều mà chỉ dùng tám dòng này, ngoài ra không dùng gì khác. Khi ấy điều đó đã được chứng minh một lần cho mọi chiếc kệ, kể cả những kệ chưa ai đóng. Alice thử luôn. Có phải 0 nhân với thứ gì cũng ra $\mathbf 0$?
+Giả sử ta chứng minh được một điều mà chỉ dùng tám dòng này, ngoài ra không dùng gì khác. Thế là chứng minh một lần mà dùng cho mọi kệ, kể cả những kệ chưa ai đóng. Alice thử luôn. Có phải 0 nhân với thứ gì cũng ra $\mathbf 0$?
 
 $$0v=(0+0)v=0v+0v$$
 
-Đây là điều 6. Cộng thứ đối lại của $0v$ vào cả hai vế, ta còn $\mathbf 0=0v$. Với bộ số thì nhìn qua cũng thấy. Nhưng bây giờ điều này đúng cả với công thức, cả với mặt số của Số Tám. Cũng theo cách ấy, $v+(-1)v=(1-1)v=0v=\mathbf 0$, nên $(-1)v$ chính là $-v$. Ở đây phải nhờ tới điều 8, vì chính điều ấy cho phép viết $v$ thành $1v$.
+Đây là điều 6. Cộng thứ đối lại của $0v$ vào cả hai vế, ta còn $\mathbf 0=0v$. Với bộ số thì nhìn qua cũng thấy. Nhưng bây giờ điều này đúng cả với công thức, cả với mặt số của Số Tám. Cũng theo cách ấy, $v+(-1)v=(1-1)v=0v=\mathbf 0$, nên $(-1)v$ là một thứ đối lại của $v$. Ở đây phải nhờ tới điều 8, vì chính điều ấy cho phép viết $v$ thành $1v$. Mà thứ đối lại thì chỉ có một. Nếu $v+w=\mathbf 0$ và $v+w'=\mathbf 0$ thì $w=w+(v+w')=(w+v)+w'=w'$. Vậy $(-1)v=-v$.
 
 ![Hình 6. Chứng minh chỉ dùng tám điều luật thì làm một lần, và chiếc kệ nào tuân theo tám điều luật cũng được dùng.](figs/06-vi.svg)
 
@@ -116,9 +116,9 @@ Bởi vậy người ta tìm xem tấm thẻ này còn treo được ở những
 | Âm thanh, tức là áp suất không khí theo thời gian | hai âm cùng vang lên | vẫn âm ấy, to hơn hay nhỏ hơn | số thực |
 | Trạng thái của Số Tám | cộng từng mặt số | mọi mặt số nhân với cùng một số | số hữu tỉ |
 | Nghiệm của $x+y+z=0$ | vẫn là nghiệm | vẫn là nghiệm | trường nào cũng được |
-| Bộ gồm các số 0 và 1 trên đồng hồ hai giờ | ở mỗi vị trí, $1+1=0$ | chỉ nhân với 0 và 1 | $\mathbb F_2$ |
+| Bộ gồm các số 0 và 1 trên đồng hồ hai giờ | ở mỗi vị trí, $1+1=0$ | chỉ nhân với 0 và 1 | $\mathbb F_2$, gồm hai số 0 và 1 của đồng hồ ấy |
 
-Bàn trộn âm thanh sống được là nhờ dòng đầu tiên. Không khí tự cộng hai âm thanh lại với nhau, và mọi điều đã chứng minh cho vector đều dùng được cho âm nhạc, dù chưa ai thấy âm thanh nào có đầu nhọn.
+Bàn trộn âm thanh chạy được là nhờ dòng đầu tiên. Không khí tự cộng hai âm thanh lại với nhau, và mọi điều đã chứng minh cho vector đều dùng được cho âm nhạc.
 
 ## Con đường đã đi
 
@@ -129,11 +129,11 @@ Bàn trộn âm thanh sống được là nhờ dòng đầu tiên. Không khí 
 
 | Không cần có đầu nhọn,
 | Chẳng cần chỉ về đâu.
-| Biết cộng, biết co giãn,
-| Là kết bạn cùng nhau.
+| Miễn cộng và co giãn
+| Đúng tám luật từng câu.
 |
 | Bộ số hay công thức,
-| Tiếng đàn hay mặt kim,
+| Tiếng đàn hay tiếng chim,
 | Tám điều luật đều thuận,
 | Vector đấy, khỏi tìm.
 :::
@@ -180,11 +180,11 @@ Cách đọc các ký hiệu: $u,v,w$ là vector, $a,b$ là số. Số $0$ và v
 3. Hãy giải hệ $x+2y=1$ và $2x+y=1$ trên đồng hồ năm giờ.
 
 ::: {.answers}
-**Lời giải.** 1. Điều 6. Với $a=b=1$, vế trái là $2(x,y)=(2x,y)$, vế phải là $(x,y)+(x,y)=(2x,2y)$. Hai vế khác nhau khi $y$ khác 0. Các điều 5, 7 và 8 vẫn đúng. 2. Ta được $0+0=0$ và $1+1=0$. Mọi giá trị đều là 0, nhưng công thức này không phải $\mathbf 0$, vì công thức ghi "một $x$ và một $x^2$". Trên kệ xếp công thức chứ không xếp giá trị. Trên trường số hữu tỉ, ta không bao giờ gặp sự khác nhau này, vì ở đó chỉ có công thức $\mathbf 0$ mới cho giá trị 0 với mọi $x$. 3. Lấy phương trình thứ hai trừ hai lần phương trình thứ nhất: $-3y=-1$, tức là $3y=1$. Nghịch đảo của 3 là 2, nên $y=2$ và $x=1-4=-3=2$. Thử lại: $2+4=6$ và $4+2=6$, cả hai đều là 1.
+**Lời giải.** 1. Điều 6. Với $a=b=1$, vế trái là $2(x,y)=(2x,y)$, vế phải là $(x,y)+(x,y)=(2x,2y)$. Hai vế khác nhau khi $y$ khác 0. Các điều 5, 7 và 8 vẫn đúng. 2. Ta được $0+0=0$ và $1+1=0$. Mọi giá trị đều là 0, nhưng công thức này không phải $\mathbf 0$, vì công thức ghi "một $x$ và một $x^2$". Trên kệ xếp công thức chứ không xếp giá trị. Trên trường số hữu tỉ, ta không bao giờ gặp sự khác nhau này. Có vô hạn số hữu tỉ, mà công thức nào khác $\mathbf 0$ cũng chỉ cho giá trị 0 với hữu hạn số $x$. (Nửa sau này ở đây ta tạm tin.) 3. Lấy phương trình thứ hai trừ hai lần phương trình thứ nhất: $-3y=-1$, tức là $3y=1$. Nghịch đảo của 3 là 2, nên $y=2$ và $x=1-4=-3=2$. Thử lại: $2+4=6$ và $4+2=6$, cả hai đều là 1.
 :::
 
 ## Ghi chú lịch sử
 
-**Tấm thẻ của Peano.** Bảng luật đầu tiên thuộc loại này nằm trong cuốn "Calcolo geometrico" của Giuseppe Peano, in ở Torino năm 1888. Trong đó có luật $a+b=b+a$, có luật nói rằng một số nhân được phân phối vào tổng, và có cả luật $1a=a$. Peano kể tên những người đi trước mà ông học theo: Leibniz, Möbius, Grassmann và Hamilton. Ông cũng biết rằng các đa thức tuân theo những luật ấy. Suốt nhiều năm cuốn sách ít được ai để ý. Cách làm hoàn toàn dựa trên các luật như vậy trở lại trong luận án năm 1920 của Stefan Banach, người cần đến chúng cho những không gian gồm các hàm số.
+**Tấm thẻ của Peano.** Bảng luật đầu tiên thuộc loại này nằm trong cuốn "Calcolo geometrico" của Giuseppe Peano, in ở Torino năm 1888. Trong đó có luật $a+b=b+a$, có luật nói rằng một số nhân được phân phối vào tổng, và có cả luật $1a=a$. Peano kể tên những người đi trước mà ông học theo: Leibniz, Möbius, Grassmann và Hamilton. Ông cũng biết rằng các đa thức tuân theo những luật ấy. Suốt nhiều năm cuốn sách ít được ai để ý. Trong thập niên 1890, Salvatore Pincherle nghiên cứu các toán tử trên những không gian vô tận, nhưng không dựa vào Peano. Đến luận án năm 1920, Stefan Banach lại đặt những luật như vậy lên đầu, vì ông cần chúng cho các không gian gồm những hàm số.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Abstract linear spaces", MacTutor, University of St Andrews.*

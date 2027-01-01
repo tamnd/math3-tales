@@ -9,7 +9,7 @@ FORSOLK = ('boris', dict(coat='#5d6b52', hair='#4a4038'))
 SUM = plus(ONES, beat(ONES))
 TEXT = {
     'en': dict(
-        lists='lists', recipes='recipes', dials='dials', rules='8 rules', ones='at the start', beat='one beat later', sum='the sum', dial='dial', asked='asked', one='1 times', two='2 times', usual='usual numbers', hours='five hours',
+        lists='lists', recipes='recipes', dials='dials', rules='Good for all three', axes=('first number', 'second number'), ones='at the start', beat='one beat later', sum='the sum', dial='dial', asked='asked', one='1 times', two='2 times', usual='usual numbers', hours='five hours',
         proof=('one proof', 'with the 8 rules only'), shelves=['lists', 'recipes', 'settings', 'sounds'], new='shelves not yet built', degree='falls off the board',
         road=[('Two orders', 'together, and so often'), ('Eight rules', 'one card for all'), ('Test each rule', '1v = v caught one'),
               ('Stay on the shelf', 'sums and multiples'), ('Name the numbers', 'over which field?'), ('One proof', 'for all shelves')],
@@ -21,7 +21,7 @@ TEXT = {
                 'One box with a proof, and arrows from it to the shelves with lists, recipes, settings and sounds, and to shelves that nobody has built yet',
                 'Six steps: two orders, eight rules, test each rule, stay on the shelf, name the numbers, one proof']),
     'vi': dict(
-        lists='bộ số', recipes='công thức', dials='mặt số', rules='8 điều luật', ones='lúc đầu', beat='sau một nhịp', sum='tổng', dial='mặt', asked='bảo máy', one='nhân 1', two='nhân 2', usual='số thông thường', hours='năm giờ',
+        lists='bộ số', recipes='công thức', dials='mặt số', rules='Dùng cho cả ba kệ', axes=('số thứ nhất', 'số thứ hai'), ones='lúc đầu', beat='sau một nhịp', sum='tổng', dial='mặt', asked='bảo máy', one='nhân 1', two='nhân 2', usual='số thông thường', hours='năm giờ',
         proof=('một chứng minh', 'chỉ dùng 8 điều luật'), shelves=['bộ số', 'công thức', 'trạng thái', 'âm thanh'], new='những kệ chưa ai đóng', degree='rơi khỏi tấm ván',
         road=[('Hai kiểu đặt', 'gộp lại, gấp lên'), ('Tám điều luật', 'một thẻ cho mọi kệ'), ('Thử từng điều', '1v = v bắt được lỗi'),
               ('Không rơi khỏi kệ', 'cả tổng lẫn bội'), ('Dùng những số nào', 'trên trường nào?'), ('Một chứng minh', 'cho mọi chiếc kệ')],
@@ -42,13 +42,13 @@ def store(t, num):
     s.rect(0, 290, 700, 30, '#4a4438')
     s.path('M330 22L342 8H358L370 22Z', fill='#d8d2c2')
     # three shelves that run into the dark
-    goods = ((t['lists'], ('(1, 2)', '(3, 1)', '(4, 3)')), (t['recipes'], ('', '3 + x²', '1 + x')), (t['dials'], None))
+    goods = ((t['lists'], ('(1, 2)', '(3, 1)', '(4, 3)')), (t['recipes'], ('', '', '3 + x²')), (t['dials'], None))
     for i, (name, slips) in enumerate(goods):
         x = 14 + i * 203
         s.rect(x, 206, 190, 9, '#8a6a45', INK, 1.5)
         s.rect(x, 262, 190, 9, '#8a6a45', INK, 1.5)
         for k in range(3):
-            u = x + 6 + k * 61
+            u = x + 6 + k * 61 - (24 if k == 2 and i == 1 else 0)
             if slips and not slips[k]:
                 continue
             if slips:
@@ -58,15 +58,16 @@ def store(t, num):
                 s.ring(u + 28, 190, 15, colour=INK, width=2, dash='')
                 s.rect(u + 14, 176, 28, 28, SAND, r=14, opacity=.9)
                 s.arrow(u + 28, 190, u + 28 + 11 * sin(.7 * k - .7), 190 - 11 * cos(.7 * k - .7), BLUE, 2.5, head=6)
-        s.rect(x + 45, 222, 100, 26, '#fff', r=3)
-        s.text(x + 95, 241, name, bold=True)
+        u = x + 45 - (20 if i == 0 else 0)
+        s.rect(u, 222, 100, 26, '#fff', r=3)
+        s.text(u + 50, 241, name, bold=True)
     s.dot(350, 74, GREY, 4)
-    s.poly([(350, 74), (312, 92), (388, 92)], stroke=GREY, width=1.5, closed=True)
-    s.rect(300, 92, 100, 70, '#fff', INK, 1.5, 3)
+    s.poly([(350, 74), (296, 92), (404, 92)], stroke=GREY, width=1.5, closed=True)
+    s.rect(274, 92, 152, 70, '#fff', INK, 1.5, 3)
     s.text(350, 111, t['rules'], size=14, bold=True)
     for k in range(8):
-        s.line(310 + 46 * (k // 4), 121 + 10 * (k % 4), 344 + 46 * (k // 4), 121 + 10 * (k % 4), '#b9b3a6', 2)
-    s.add(person('oliver', 232, 304, .82, 1, 66), person('alice', 190, 306, .82, 1), person('abel', 408, 304, .8, -1), cat(560, 308, .5, INK, -1))
+        s.line(286 + 70 * (k // 4), 121 + 10 * (k % 4), 342 + 70 * (k // 4), 121 + 10 * (k % 4), '#b9b3a6', 2)
+    s.add(person('oliver', 232, 304, .82, 1, 66), person('alice', 188, 306, .82, 1), person('abel', 409, 304, .8, -1), cat(560, 308, .5, INK, -1))
     s.rect(238, 154, 56, 29, '#fff', INK, 1.2, 3)
     s.text(266, 174, '2 + 3x', size=14)
     s.rect(626, 262, 60, 7, '#6b4a2c', INK, 1.5, 2)
@@ -103,7 +104,7 @@ def eight(t, num):
 
 def faulty(t, num):
     s = Sheet(700, 230)
-    p = s.plane(130, 180, 62, (0, 7), (0, 2), names=('x', 'y'))
+    p = s.plane(130, 184, 62, (0, 7), (0, 2), names=t['axes'])
     s.arrow(*p(3, 1.86), *p(3, .14), GREY, 2, '6 5')
     s.arrow(*p(3.1, 1.92), *p(5.9, .13), GREY, 2, '6 5')
     s.dot(*p(3, 2), BLUE, 8)
@@ -117,13 +118,17 @@ def faulty(t, num):
 
 def falls(t, num):
     s = Sheet(700, 330)
-    p = s.plane(210, 208, 62, (-2, 2), (-1, 2), unit_y=56, names=('x', ''), num=num)
+    p = s.plane(210, 208, 62, (-2, 2), (-1, 2), unit_y=56, names=('x', ''), numbers=False)
     xs = [k / 20 - 2 for k in range(81)]
     cut = lambda f: [p(x, value(f, x)) for x in xs if -1.8 <= value(f, x) <= 2.7]  # noqa: E731
     a, b = (0, 1, 1), (1, 0, -1)
     s.curve(cut(a), BLUE)
     s.curve(cut(b), GREY)
     s.curve(cut(plus(a, b)), ORANGE, 4)
+    for k in (-2, -1, 1, 2):      # the numbers stand in front of the curves
+        for x, y, side in ((p(k, 0)[0], 228, 'middle'), (200, p(0, k)[1] + 5, 'end')):
+            if k > -2 or side == 'middle':
+                s.add(f'<text x="{x:.0f}" y="{y:.0f}" fill="{GREY}" text-anchor="{side}" font-size="14" stroke="#fff" stroke-width="5" paint-order="stroke">{num(k)}</text>')
     for k, (name, colour, y) in enumerate((('x + x²', BLUE, 96), ('1 − x²', GREY, 140), ('1 + x', ORANGE, 208))):
         s.line(430, y - 5, 470, y - 5, colour, 4 if k == 2 else 2.5)
         s.text(486, y, name, colour, at='start', size=18, bold=True)

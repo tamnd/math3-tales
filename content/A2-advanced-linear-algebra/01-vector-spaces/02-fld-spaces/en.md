@@ -26,7 +26,7 @@ The professor did not ask what the things were. He asked what one could do with 
 | Lists | $(1,2)$ | $(3,1)$ | $(4,3)$ | $(2,4)$ |
 | Recipes | $2+3x$ | $1-3x+x^2$ | $3+x^2$ | $4+6x$ |
 
-For the lists one adds place by place. For the recipes one adds the plain numbers, then the amounts of $x$, then the amounts of $x^2$. For the dials she took the setting with 1 on all of them, and the setting that Number Eight shows one beat later. Dial by dial they can be added too.
+For the lists one adds place by place. For the recipes one adds the plain numbers, then the amounts of $x$, then the amounts of $x^2$. For the dials she took the setting with 1 on all of them, and the setting that Number Eight shows one beat later. The plan of a beat is short. Dial 1 takes the number of dial 2, dial 2 takes that of dial 3, and dials 3 and 4 fall to 0. Dial 5 takes the opposite of dial 6, and dial 6 takes dial 5. Dial 7 takes the opposite of dial 8, and dial 8 takes dial 7 minus dial 8. The two settings can be added too, dial by dial.
 
 ![Figure 2. Eight dials with 1 on each, the same dials after one beat, and the sum of the two settings, dial by dial.](figs/02-en.svg)
 
@@ -66,7 +66,7 @@ $$c\cdot(x,y)=(cx,\,0)$$
 | 7 | $(ab)u=(abx,\,0)$ | $a(bu)=(abx,\,0)$ | yes |
 | 8 | $1u=(x,\,0)$ | $u=(x,\,y)$ | only if $y=0$ |
 
-Seven rules had looked at the device and found nothing wrong with it. The eighth, the one that nobody needed, caught it.
+So seven rules hold for this device, and only the eighth shows that it loses something.
 
 ::: {.verse}
 **The Eighth Rule**
@@ -90,17 +90,17 @@ Oliver wanted to tidy up and put all recipes with highest power exactly $x^2$ on
 
 ![Figure 4. The values of two recipes with highest power 2, and of their sum. The sum is a straight line, so it belongs to another board.](figs/04-en.svg)
 
-The board becomes a vector space if one takes the recipes with $x^2$ or lower powers. Another board of his held all lists of two whole numbers, with the fractions as multipliers. There half of $(1,0)$ is $(\tfrac12,0)$, and that has no place among whole numbers.
+The board becomes a vector space if one takes the recipes with $x^2$ or lower powers. Such a part of a larger shelf is called a **subspace**. There one need not check the eight rules again: they hold for all things on the large shelf, so also for those on the board. One checks that $\mathbf 0$ is there, and that sums and multiples stay on the board. Then one says that the board is **closed** under both. Another board of his held all lists of two whole numbers, with the fractions as multipliers. There half of $(1,0)$ is $(\tfrac12,0)$, and that has no place among whole numbers.
 
 ## Over which numbers?
 
 At the very top of the card was a line that Alice had not noticed before: *Numbers used:* and then a blank. She asked if it mattered.
 
-It does. Take the lists of two hours from the clock with five hours, and with them the hours as multipliers. There are $5\cdot5=25$ such lists, so the whole space fits on a page. What are all multiples of $(1,2)$? Three times it is $(3,6)$, and 6 is 1 on this clock, so it is $(3,1)$.
+It does. Take the pairs of numbers from the clock with five hours, and use the same five numbers as multipliers. There are $5\cdot5=25$ such pairs, so the whole space fits on a page. What are all multiples of $(1,2)$? Three times it is $(3,6)$, and 6 is 1 on this clock, so it is $(3,1)$.
 
 ![Figure 5. All multiples of (1, 2). On the left with the numbers 0 to 4 of the clock, five points in a plane that has only 25. On the right the multiples by 0, 1, 2 and 3 with usual numbers, which lie on one straight line.](figs/05-en.svg)
 
-Over $\mathbb F_5$ the list $(3,1)$ is a multiple of $(1,2)$. Over the fractions it is not. The slip is the same, the numbers that one may multiply by are different, and so the space is a different one. So nobody says "the vector space of the lists" without saying over which field, and Forsolk does not give anything out before the blank is filled in. The four operations are all that is needed for elimination, the method of A1 for systems of equations, so elimination works over each field.
+Over $\mathbb F_5$ the pair $(3,1)$ is a multiple of $(1,2)$. Over the fractions it is not. The slip is the same, the numbers that one may multiply by are different, and so the space is a different one. So nobody says "the vector space of the lists" without saying over which field, and Forsolk does not give anything out before the blank is filled in. The four operations are all that is needed for elimination, the method of A1 for systems of equations, so elimination works over each field.
 
 ## Why eight rules are worth a nail
 
@@ -108,7 +108,7 @@ Suppose that one can show something by using these eight lines and nothing else.
 
 $$0v=(0+0)v=0v+0v$$
 
-This is rule 6. Add the opposite of $0v$ on both sides, and $\mathbf 0=0v$ is left. For lists one could have seen this at a glance. But now it is also true for recipes and for the dials of Number Eight. In the same way $v+(-1)v=(1-1)v=0v=\mathbf 0$, so $(-1)v$ is the opposite $-v$. Rule 8 was needed for this one, because it turns $v$ into $1v$.
+This is rule 6. Add the opposite of $0v$ on both sides, and $\mathbf 0=0v$ is left. For lists one could have seen this at a glance. But now it is also true for recipes and for the dials of Number Eight. In the same way $v+(-1)v=(1-1)v=0v=\mathbf 0$, so $(-1)v$ is an opposite of $v$. Rule 8 was needed for this one, because it turns $v$ into $1v$. And there is only one opposite. If $v+w=\mathbf 0$ and $v+w'=\mathbf 0$, then $w=w+(v+w')=(w+v)+w'=w'$. So $(-1)v=-v$.
 
 ![Figure 6. A proof that uses only the eight rules is made once, and each shelf that obeys them may use it.](figs/06-en.svg)
 
@@ -119,9 +119,9 @@ So people try to find the card on as many shelves as they can.
 | A sound, as air pressure in time | both sounds at once | the same sound louder or softer | real numbers |
 | A setting of Number Eight | dial by dial | all dials times the same number | fractions |
 | A solution of $x+y+z=0$ | again a solution | again a solution | any field |
-| A list of 0 and 1 on the clock with two hours | $1+1=0$ at each place | only by 0 and 1 | $\mathbb F_2$ |
+| A list of 0 and 1 on the clock with two hours | $1+1=0$ at each place | only by 0 and 1 | $\mathbb F_2$, the numbers 0 and 1 of that clock |
 
-The first line is what a mixing desk lives on. The air adds two sounds by itself, and everything that is proved for vectors may be used for music, although no sound has ever had an arrowhead.
+The first line is what a mixing desk works with. The air adds two sounds by itself, and everything that is proved for vectors may be used for music.
 
 ## The road so far
 
@@ -131,14 +131,14 @@ The first line is what a mixing desk lives on. The air adds two sounds by itself
 **What Is a Vector?**
 
 | It need not point, it need not fly,
-|     It need not have a length.
-| You add it to its like, and by
-|     A number change its strength.
+|     It needs no length at all.
+| You add two of a kind, or try
+|     To stretch one, large or small.
 |
-| A list, a sound, a recipe,
-|     They all may lie in store,
-| And add and stretch respectably:
-|     The eight rules ask no more.
+| A recipe, a sound, a list
+|     May lie upon the shelf.
+| Go down the card, let none be missed,
+|     And find it out yourself.
 :::
 
 Alice hung the card back on its nail. Then she went along the shelf with the recipes, with one hand on the wood. After $x^2$ came $x^3$, after $x^{40}$ came $x^{41}$. She walked for a good while, and the shelf did not stop. On the floor stood the basket for the customers, and it was a small one. How does one fetch things from a shelf without end, if the basket holds only so many?
@@ -183,11 +183,11 @@ How to read the signs: $u,v,w$ are vectors and $a,b$ are numbers. The number $0$
 3. Solve $x+2y=1$ and $2x+y=1$ on the clock with five hours.
 
 ::: {.answers}
-**Answers.** 1. Rule 6. For $a=b=1$ the left side is $2(x,y)=(2x,y)$ and the right side is $(x,y)+(x,y)=(2x,2y)$. They are different when $y$ is not 0. Rules 5, 7 and 8 hold. 2. It gives $0+0=0$ and $1+1=0$. So all its values are 0, but the recipe is not $\mathbf 0$, because it says "one $x$ and one $x^2$". The shelf holds recipes and not values. Over the fractions this difference never shows, because there only the recipe $\mathbf 0$ gives 0 for each $x$. 3. Take twice the first equation away from the second: $-3y=-1$, so $3y=1$. The inverse of 3 is 2, so $y=2$ and $x=1-4=-3=2$. The check: $2+4=6$ and $4+2=6$, and both are 1.
+**Answers.** 1. Rule 6. For $a=b=1$ the left side is $2(x,y)=(2x,y)$ and the right side is $(x,y)+(x,y)=(2x,2y)$. They are different when $y$ is not 0. Rules 5, 7 and 8 hold. 2. It gives $0+0=0$ and $1+1=0$. So all its values are 0, but the recipe is not $\mathbf 0$, because it says "one $x$ and one $x^2$". The shelf holds recipes and not values. Over the fractions this difference never shows. There are endlessly many fractions, and a recipe other than $\mathbf 0$ gives 0 for finitely many $x$ only. (We take the second half on trust here.) 3. Take twice the first equation away from the second: $-3y=-1$, so $3y=1$. The inverse of 3 is 2, so $y=2$ and $x=1-4=-3=2$. The check: $2+4=6$ and $4+2=6$, and both are 1.
 :::
 
 ## History notes
 
-**Peano's card.** The first list of rules of this kind is in a book that Giuseppe Peano published in Turin in 1888, "Calcolo geometrico". The rules say that $a+b=b+a$, that a number can be shared out over a sum, and also that $1a=a$. Peano named his teachers in the matter: Leibniz, Möbius, Grassmann and Hamilton. He knew that polynomials fit the rules too. The book had little influence for many years. Work that rests on such rules alone came back with the dissertation of Stefan Banach in 1920. He needed them for spaces whose members are functions.
+**Peano's card.** The first list of rules of this kind is in a book that Giuseppe Peano published in Turin in 1888, "Calcolo geometrico". The rules say that $a+b=b+a$, that a number can be shared out over a sum, and also that $1a=a$. Peano named his teachers in the matter: Leibniz, Möbius, Grassmann and Hamilton. He knew that polynomials fit the rules too. The book had little influence for many years. In the 1890s Salvatore Pincherle studied operators on endless spaces, but he did not build on Peano. Stefan Banach put such rules at the beginning again in his dissertation of 1920. He needed them for spaces whose members are functions.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Abstract linear spaces", MacTutor, University of St Andrews.*
