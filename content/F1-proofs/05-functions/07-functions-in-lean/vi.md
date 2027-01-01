@@ -30,7 +30,7 @@ Một trăm tấm vé cho thấy trong một trăm chiếc ô đầu tiên, khô
 | đọc xong trăm lượt, cớ nào lại "không"?
 | Phía sau còn một hàng đông,
 | vé trăm linh một chờ mong một lời.
-
+|
 | Số thì đếm mãi không thôi,
 | trăm tờ nói hộ mọi người được sao?
 :::
@@ -143,7 +143,7 @@ Vậy công việc được chia đôi. Người thư ký kiểm tra từng dòn
 | mà chung một móc trên hàng bấy lâu.
 | Đã rằng không móc chung nhau
 | thì hai tên ấy trước sau một người.
-
+|
 | Khi chưa biết lối tới nơi,
 | đứng từ chỗ cuối mà dời bước lui.
 :::

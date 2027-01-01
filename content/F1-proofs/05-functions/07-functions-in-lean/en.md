@@ -30,7 +30,7 @@ They show that among the first hundred umbrellas no two share a hook. If the rul
 | with umbrellas on hooks in a row.
 | The clerk read each ticket. The foyer stood still.
 | He put down the last and said "no".
-
+|
 | Each ticket was right, and no fault had he found,
 | but "all" has a much longer tail:
 | for one hundred one he was given no ground,
@@ -145,7 +145,7 @@ So the work is divided. The clerk checks each line. If he says "yes" to a proof 
 | and $a$ and $b$ have one,
 | then strike a name out of the book:
 | two names, one guest. It's done.
-
+|
 | And if the start is hard to see,
 | stand at the goal instead.
 | "What is enough?" will be the key
