@@ -15,13 +15,13 @@ ROUNDS = steps(N, D)
 assert [r[1:] for r in ROUNDS] == [(8, 1, 8, 0), (1, 0, 0, 1), (16, 2, 16, 0)] and 102 * D == N and 102 - 12 == 90
 
 TEXT = {
-    'en': dict(come='In the harbour house a captain in a purple coat holds out a piece of paper with the number 12 to the harbour master; on the table between them stands his bag', all='Eight boats, and on the quay eight tins, one roll and six single peppermints',
+    'en': dict(come='In the harbour house a captain in a purple coat holds out a piece of paper with the number 12 to the harbour master; on the table between them stands his bag, which is shut', all='Eight boats, and on the quay eight tins, one roll and six single peppermints',
                bag='A bag with three pockets: a tin is in the first one, nothing in the second one, two peppermints in the third one; beside it a piece of paper with the number 12', roll='Eight captains look at one roll of peppermints',
-               log='The written division of 816 by 8; the middle digit of the quotient is an empty box', end='The bag with the three pockets; in the middle one is a folded piece of paper', home='Six cards with 100, one with 10 and eight with 1; below them three open envelopes with the words hundreds, tens and ones',
+               log='The written division of 816 by 8; the middle digit of the quotient is an empty box', end='The bag with the three pockets; in the middle one is a piece of paper with the number 102', home='Six cards with 100, one with 10 and eight with 1; a box with ten more ones, six empty circles, and three open envelopes with the words hundreds, tens and ones',
                pockets=('hundreds', 'tens', 'ones')),
-    'vi': dict(come='Trong nhà trưởng bến, một thuyền trưởng mặc áo tím chìa tờ giấy ghi số 12 cho bà trưởng bến; cái túi của ông để trên bàn giữa hai người', all='Tám chiếc thuyền; trên bến có tám hộp, một thỏi và sáu viên kẹo lẻ',
+    'vi': dict(come='Trong nhà trưởng bến, một thuyền trưởng mặc áo tím chìa tờ giấy ghi số 12 cho bà trưởng bến; cái túi của ông để trên bàn giữa hai người, túi đang đóng', all='Tám chiếc thuyền; trên bến có tám hộp, một thỏi và sáu viên kẹo lẻ',
                bag='Một cái túi có ba ngăn: ngăn đầu có một hộp, ngăn thứ hai không có gì, ngăn thứ ba có hai viên kẹo; bên cạnh là tờ giấy ghi số 12', roll='Tám thuyền trưởng đứng quanh một thỏi kẹo',
-               log='Phép chia 816 cho 8 đã đặt tính; chữ số ở giữa của thương là một ô trống', end='Cái túi ba ngăn; ở ngăn giữa có một tờ giấy gấp lại', home='Sáu thẻ 100, một thẻ 10 và tám thẻ 1; bên dưới là ba phong bì mở, ghi trăm, chục và đơn vị',
+               log='Phép chia 816 cho 8 đã đặt tính; chữ số ở giữa của thương là một ô trống', end='Cái túi ba ngăn; ở ngăn giữa có tờ giấy ghi số 102', home='Sáu thẻ 100, một thẻ 10 và tám thẻ 1; một khay có mười thẻ 1 nữa, sáu vòng tròn trống và ba phong bì mở, ghi trăm, chục và đơn vị',
                pockets=('trăm', 'chục', 'đơn vị')),
 }
 CARDS = {100: ('#bcd9e6', 62), 10: ('#cfe6c6', 50), 1: ('#fff3c9', 38)}
@@ -40,7 +40,7 @@ def draw(lang, t, num):
     s.rect(206, 314, 236, 16, '#b98f5e', '#8a6238', 2.4, r=4)
     for x in (222, 412):
         s.rect(x, 330, 14, 82, '#b98f5e', '#8a6238', 2.4)
-    s.add(bag(318, 315, .44))
+    s.add(bag(318, 315, .44, shut=True))
     paper(s, 466, 238, 12, 36, -6)
     s.save('01', lang, t['come'])
 
@@ -83,12 +83,12 @@ def draw(lang, t, num):
     # 6: a place for the paper
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#dcbb8c')
-    s.add(bag(350, 326, 1.14, ''))
+    s.add(bag(350, 326, 1.14, N // D))
     s.save('06', lang, t['end'])
 
     # 7: at home, 618 for six
-    s = Sheet(700, 400)
-    s.rect(0, 0, 700, 400, '#d6e3cf')
+    s = Sheet(700, 560)
+    s.rect(0, 0, 700, 560, '#d6e3cf')
     assert steps(618, 6)[1][2] == 0 and 618 // 6 == 103
     x, y = 30, 20
     for value, n in zip((100, 10, 1), (6, 1, 8), strict=True):
@@ -101,12 +101,18 @@ def draw(lang, t, num):
             s.text(x + w / 2, y + 27, value, size=22, bold=True)
             x += w + 12
         x += 22
+    s.rect(24, 124, 520, 54, '#dcbb8c', '#8a6238', 3, r=7)            # the bank: ten more ones
+    for i in range(10):
+        s.rect(36 + 50 * i, 132, CARDS[1][1], 38, CARDS[1][0], '#3b3a36', 2, r=5)
+        s.text(36 + 50 * i + CARDS[1][1] / 2, 159, 1, size=22, bold=True)
+    for i in range(6):
+        s.add(f'<circle cx="{74 + 110.4 * i:.1f}" cy="245" r="50" fill="#fffdf4" stroke="#3b3a36" stroke-width="2.2"/>')
     for i, (words, colour) in enumerate(zip(t['pockets'], ('#bcd9e6', '#cfe6c6', '#fff3c9'), strict=True)):
         x = 24 + 224 * i
-        s.path(f'M{x} 216 L{x + 102} 150 L{x + 204} 216 Z', fill='#f1ead8', stroke='#3b3a36', width=2.2)
-        s.rect(x, 216, 204, 150, colour, '#3b3a36', 2.2, r=4)
-        s.path(f'M{x} 216 L{x + 102} 284 L{x + 204} 216', stroke='#3b3a36', width=1.8, opacity=0)
-        s.text(x + 102, 334, words, size=32, bold=True)
+        s.path(f'M{x} 382 L{x + 102} 316 L{x + 204} 382 Z', fill='#f1ead8', stroke='#3b3a36', width=2.2)
+        s.rect(x, 382, 204, 150, colour, '#3b3a36', 2.2, r=4)
+        s.path(f'M{x} 382 L{x + 102} 450 L{x + 204} 382', stroke='#3b3a36', width=1.8, opacity=0)
+        s.text(x + 102, 500, words, size=32, bold=True)
     s.save('07', lang, t['home'])
 
 
