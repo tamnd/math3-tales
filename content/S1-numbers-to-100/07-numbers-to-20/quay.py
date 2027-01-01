@@ -144,3 +144,49 @@ def sea_side(s, line):
     s.rect(0, line, s.w, s.h - line, WATER)
     s.rect(0, line + 70, s.w, max(0, s.h - line - 70), DEEP)
     waves(s, [(x, line + 26 + 34 * (i % 3)) for i, x in enumerate(range(70, s.w - 40, 92))], 2.2)
+
+
+def cat_top(x, y, k=1.0):
+    """Euclid from above, curled up on a seat."""
+    return (f'<g transform="translate({x} {y}) scale({k})" fill="#26241f"><ellipse cy="4" rx="17" ry="14"/><path d="M13 10 C30 14 26 -8 20 -12" fill="none" stroke="#26241f" stroke-width="5" stroke-linecap="round"/><circle cx="-7" cy="-5" r="9.5"/>'
+            '<path d="M-16 -8 L-17 -20 L-8 -14 Z M-6 -14 L2 -20 L2 -8 Z"/><circle cx="-10" cy="-5" r="1.5" fill="#fffdf7"/><circle cx="-4" cy="-5" r="1.5" fill="#fffdf7"/></g>')
+
+
+def bowl_top(x, y, k=1.0):
+    """A bowl of soup from above, 40 wide."""
+    return f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="1.8"><circle r="20" fill="#3f78b5"/><circle r="14.5" fill="#e5a23c"/><path d="M-5 -2 h.1 M4 4 h.1 M5 -5 h.1" stroke="#fff3cf" stroke-width="4" stroke-linecap="round"/></g>'
+
+
+def frame(s, x, y, size, filled, draw):
+    """A paper ferry: ten squares in two rows of five, filled like the ferry (front row first). draw(x, y, i) gives one thing."""
+    assert filled <= 10
+    s.rect(x, y, 5 * size, 2 * size, CREAM, INK, 2.4, r=5)
+    for i in range(10):
+        row, column = divmod(i, 5)
+        a, b = x + size * column, y + size * (1 - row)
+        s.rect(a, b, size, size, 'none', INK, 1.3)
+        if i < filled:
+            s.add(draw(a + size / 2, b + size / 2, i))
+
+
+def dish(x, y, k=1.0, thing=''):
+    """A white plate for one passenger, 92 wide, its middle at (x, y)."""
+    return f'<g transform="translate({x} {y}) scale({k})"><ellipse cy="4" rx="46" ry="17" fill="#c9cfd2"/><ellipse rx="46" ry="17" fill="#fff" stroke="{INK}" stroke-width="2"/><ellipse rx="28" ry="9" fill="none" stroke="#aab4b8" stroke-width="1.6"/></g>{thing}'
+
+
+def closed_box(x, y, w, h, ribbon='#cf4a3c', words='10'):
+    """A box from the front with its lower left corner at (x, y), a ribbon round it and a card with the number of things in it."""
+    return (f'<g stroke="{DARK}" stroke-width="2.6" stroke-linejoin="round"><rect x="{x}" y="{y - h}" width="{w}" height="{h}" fill="#e6c99a"/><rect x="{x - 8}" y="{y - h - 20}" width="{w + 16}" height="30" rx="3" fill="#d3ae74"/></g>'
+            f'<rect x="{x + w / 2 - 11}" y="{y - h - 19}" width="22" height="{h + 18}" fill="{ribbon}" stroke="#8f2d22" stroke-width="1.6"/>'
+            + plate(x + w * .22, y - h * .44, words, h / 190))
+
+
+def open_box(s, x, y, things, draw, w=62, h=84):
+    """The box from above: two rows of five places. things: the numbers of the places that are still taken, 0 to 9, the front row first."""
+    s.rect(x - 12, y - 12, 5 * w + 24, 2 * h + 24, '#d3ae74', DARK, 2.6, r=4)
+    for i in range(10):
+        row, column = divmod(i, 5)
+        a, b = x + w * column, y + h * (1 - row)
+        s.rect(a, b, w, h, '#fdf3dc', DARK, 1.6)
+        if i in things:
+            s.add(draw(a + w / 2, b + h / 2, i))
