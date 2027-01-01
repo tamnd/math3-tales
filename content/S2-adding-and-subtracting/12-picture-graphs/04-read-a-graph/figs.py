@@ -7,9 +7,29 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 import kit
-from landing import CREAM, DARK, INK
+from landing import CREAM, INK
 from lane import apple, room
-from school import CHALK, CHILDREN, NAMES, START, VOTES, animal, board, door, graph, half_cat, key, kid, row, sheet_of_paper, squares, tally, voter
+from school import (
+    CHALK,
+    CHILDREN,
+    NAMES,
+    START,
+    VOTES,
+    animal,
+    banana,
+    board,
+    door,
+    graph,
+    half_cat,
+    key,
+    kid,
+    pear,
+    row,
+    sheet_of_paper,
+    squares,
+    tally,
+    voter,
+)
 from sheet import Sheet, both
 
 MORE = VOTES['cat'] - VOTES['donkey']
@@ -26,18 +46,6 @@ TEXT = {
                school='Cả trường đứng thành bốn hàng, mỗi bạn đứng cạnh con vật của mình', ear='Oliver áp tai vào con ốc sên trên biểu đồ', marks='Trên bảng có hai vạch phấn cạnh con ốc sên. Bốn bạn đứng trước bảng', fruit='Biểu đồ tranh có táo, lê và một quả chuối',
                fruits='Trong giỏ có quả gì?', one='Một hình là 2 quả.'),
 }
-
-
-def pear(x, y, k=1.0, half=False):
-    clip = '<defs><clipPath id="half-pear"><rect x="-30" y="-30" width="30" height="60"/></clipPath></defs>' if half else ''
-    g = f'<path d="M0 -14 C-7 -14 -7 -5 -11 1 C-20 15 -11 24 0 24 C11 24 20 15 11 1 C7 -5 7 -14 0 -14 Z" fill="#c9cf57" stroke="{DARK}" stroke-width="2"/><path d="M0 -14 Q1 -21 6 -25" fill="none" stroke="{DARK}" stroke-width="3" stroke-linecap="round"/>'
-    if half:
-        g = f'<g clip-path="url(#half-pear)">{g}</g><path d="M0 -20 V26" stroke="{START}" stroke-width="2.4" stroke-dasharray="4 3"/>'
-    return f'{clip}<g transform="translate({x:.1f} {y:.1f}) scale({k})">{g}</g>'
-
-
-def banana(x, y, k=1.0):
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})"><path d="M-22 -14 Q-20 16 18 12 Q24 10 22 5 Q-4 6 -14 -17 Q-19 -21 -22 -14 Z" fill="#f2c230" stroke="{DARK}" stroke-width="2" stroke-linejoin="round"/></g>'
 
 
 def draw(lang, t, num):

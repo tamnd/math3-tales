@@ -68,12 +68,12 @@ def draw(lang, t, num):
     # 3: the corner
     s = Sheet(700, 360)
     lane(s, 130)
-    s.add(f'<path d="M330 40 H680 V252 H330 V150 q16 -6 12 -20 q16 0 14 -16 q14 -2 10 -18 q12 -8 2 -22 q4 -16 -18 -20 Z" transform="translate(-6 10)" fill="#fffdf7" stroke="#a89c80" stroke-width="2"/>')
+    s.add('<path d="M330 40 H680 V252 H330 V150 q16 -6 12 -20 q16 0 14 -16 q14 -2 10 -18 q12 -8 2 -22 q4 -16 -18 -20 Z" transform="translate(-6 10)" fill="#fffdf7" stroke="#a89c80" stroke-width="2"/>')
     for x in (400, 640):
         s.line(x, 262, x + (-12 if x < 500 else 12), 330, WOOD, 8)
     naps(s, 376, 82, 36)
     s.add(hanno(170, 346, 2.05, 1))
-    s.add(f'<path d="M296 196 l30 -12 l10 14 l-8 16 l-26 2 Z" fill="#fffdf7" stroke="#a89c80" stroke-width="2"/>')
+    s.add('<path d="M296 196 l30 -12 l10 14 l-8 16 l-26 2 Z" fill="#fffdf7" stroke="#a89c80" stroke-width="2"/>')
     s.save('03', lang, t['bite'])
 
     # 4: the tray
