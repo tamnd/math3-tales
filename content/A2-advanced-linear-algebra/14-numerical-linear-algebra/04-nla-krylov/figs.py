@@ -8,8 +8,8 @@ from sums import ANSWERS, BOWL, LONG, RITZ, STEPS
 TEXT = {
     'en': dict(
         push='PUSH', answer='ANSWER', again='and in again', unseen='nobody sees A', knock='after {} knocks', one='after 1 knock', start='the push', dial='dial',
-        old='old arrow', got='answer', shadow='shadow', rest='the rest is new', knocks='number of knocks', values='Ritz values', true='true', first='first step', second='second step', x='x', y='y',
-        road=[('Push it in again', 'b, Ab, A²b, ...'), ('The mixture', 'a recipe, eigenvalues'), ('What it missed', 'no part, no tone'),
+        old='old arrow', got='answer', shadow='shadow', rest='the rest is new', knocks='number of knocks', values='Ritz values', true='true', first='first step', second='second step', x='dial 1', y='dial 2',
+        road=[('Push it in again', 'b, Ab, A²b, ...'), ('The mixture', 'a recipe, eigenvalues'), ('What it missed', 'parts without a push'),
               ('Strike out', 'right angles'), ('Small plate', 'outer values first'), ('The bowl', 'solves Ax = b')],
         titles=['A wall with two holes, a push goes in on the left and the answer comes out on the right and goes round to the left again',
                 'Groups of three bars. At first all have the height 1, after ten knocks only the third bar is left',
@@ -19,12 +19,12 @@ TEXT = {
                 'Six steps: push it in again, the mixture, what it missed, strike out, small plate, the bowl']),
     'vi': dict(
         push='ĐẨY', answer='ĐÁP', again='rồi lại đẩy vào', unseen='không ai thấy A', knock='sau {} cú gõ', one='sau 1 cú gõ', start='cú đẩy', dial='mặt số',
-        old='mũi tên cũ', got='câu đáp', shadow='cái bóng', rest='phần còn lại là mới', knocks='số cú gõ', values='các giá trị Ritz', true='thật', first='bước một', second='bước hai', x='x', y='y',
-        road=[('Lại đẩy vào', 'b, Ab, A²b, ...'), ('Tổ hợp', 'công thức, trị riêng'), ('Điều bỏ sót', 'không đẩy, không nghe'),
+        old='mũi tên cũ', got='câu đáp', shadow='cái bóng', rest='phần dư: phương mới', knocks='số cú gõ', values='các giá trị Ritz', true='trị riêng thật', first='bước một', second='bước hai', x='mặt số 1', y='mặt số 2',
+        road=[('Lại đẩy vào', 'b, Ab, A²b, ...'), ('Tổ hợp', 'đa thức, trị riêng'), ('Điều bỏ sót', 'phương chưa được đẩy'),
               ('Gạch điều đã biết', 'các góc vuông'), ('Tấm biển nhỏ', 'ngoài rìa ra trước'), ('Cái bát', 'giải Ax = b')],
         titles=['Một bức tường có hai lỗ, cú đẩy vào ở bên trái, câu đáp ra ở bên phải rồi vòng lại bên trái',
                 'Các nhóm ba cột. Lúc đầu đều cao 1, sau mười cú gõ chỉ còn cột thứ ba',
-                'Câu đáp 1, 2, 3 là tổng của cái bóng 2, 2, 2 trên mũi tên cũ và phần còn lại -1, 0, 1 vuông góc với nó',
+                'Câu đáp 1, 2, 3 là tổng của cái bóng 2, 2, 2 trên mũi tên cũ và phần dư -1, 0, 1 vuông góc với nó',
                 'Các giá trị Ritz vẽ thành chấm cho 1 đến 20 cú gõ. Giá trị trên cùng đến 3 sau chừng 7 cú, giá trị kế tiếp đến 2,5 sau chừng 9 cú',
                 'Các elip cùng độ cao quanh điểm (1/11; 7/11). Các bước đi từ (0; 0) đến (1/4; 1/2) rồi vào tâm',
                 'Sáu chặng: lại đẩy vào, tổ hợp, điều bỏ sót, gạch điều đã biết, tấm biển nhỏ, cái bát']),
@@ -113,14 +113,14 @@ def draw(lang, t, num):
 
     # 5 the bowl: curves of equal height
     s = Sheet(700, 400)
-    k, ox, oy = 262, 300, 350
+    k, ox, oy = 225, 300, 350
 
     def q(x, y):
         return ox + k * float(x), oy - k * float(y)
     s.arrow(60, oy, 660, oy, GREY, 1.5)
     s.arrow(ox, 385, ox, 12, GREY, 1.5)
-    s.text(652, oy + 24, 'x', GREY, italic=True)
-    s.text(ox - 14, 26, 'y', GREY, italic=True)
+    s.text(662, oy + 24, t['x'], GREY, 'end', 15)
+    s.text(ox - 10, 24, t['y'], GREY, 'end', 15)
     centre = STEPS[-1]
     (a, b), (_, d) = BOWL
     # with A = L L^T the curve c + r L^-T (cos, sin) has one height

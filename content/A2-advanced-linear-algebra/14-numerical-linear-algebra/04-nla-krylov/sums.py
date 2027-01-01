@@ -100,5 +100,7 @@ if __name__ == '__main__':
     assert all(abs(RITZ[k - 1][-1] - a) < 5.1e-4 and abs(RITZ[k - 1][-2] - b) < 5.1e-4 for k, (a, b) in table.items())
     assert 3 - RITZ[9][-1] < 1e-6 and 3 - RITZ[7][-1] < 1.5e-4 and 2.5 - RITZ[9][-2] < 2.5e-4
     assert STEPS == [[F(1, 4), F(1, 2)], [F(1, 11), F(7, 11)]]
+    b, Ab = [1, 2], [dot(row, [1, 2]) for row in BOWL]
+    assert (dot(b, Ab), dot(b, b)) == (20, 5)
     # one number each second: years for a million times a million
     assert 31000 < 10 ** 12 / (365.25 * 86400) < 32000
