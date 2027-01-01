@@ -51,6 +51,8 @@ if __name__ == '__main__':
             c = [read(g, push) for g in gauges]
             for g in GAUGES:                     # a gauge is known by its readings on the rods, and an inspector i answers with the i-th one
                 assert sum(k * read(g, rod) for k, rod in zip(c, rods, strict=True)) == read(g, push)
+    # the upper road with two different bases: the gauge x is 2 and 1 in the dual basis of the second clerk, and that leads to (5, 3)
+    assert mix(2, DUAL[0], 1, DUAL[1]) == (1, 0) and mix(2, RODS[0], 1, RODS[1]) == (5, 3)
     assert read(VIEWER, FILM) == 7 and read((0, 5), FILM) == 5
     # the endless shelf: if all coefficients of a recipe are 0, its sum is 0 and not 1
     assert sum([0] * 50) == 0

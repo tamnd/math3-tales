@@ -5,7 +5,7 @@ quote: "The gauge says it has read the push. The push says the same about the ga
 by: "Wage slip at the Dark Works"
 ---
 
-The book of the meter reader weighs as much as a paving stone, and it has fallen from the ladder only once. That was on the third evening. It turned over twice in the air and came down flat on Oliver's sandwich.
+The book of the meter reader weighs as much as a paving stone, and it has fallen from the ladder only once. That was on the third evening after Oliver's first push. It turned over twice in the air and came down flat on Oliver's sandwich.
 
 Oliver pulled it off and began to wipe the butter from the page. He held the book on its side, for the sandwich was still sticking to one corner, and so he read the page on its side too. "Here it says that a push went along the wall and looked at the gauges," he said.
 
@@ -25,13 +25,13 @@ This is the page as the meter reader wrote it. Each row belongs to a gauge, and 
 
 Read a row, and a gauge stands still while the pushes pass by. That is the work of a gauge. But now read a column, for example the one in the middle. There the push $(3,1)$ stands still, and the gauges pass by: 5, 2, 3. For each gauge there is one number.
 
-![Figure 1. The same nine numbers. Left, a row belongs to a gauge. Right, the page lies on its side, and a row belongs to a push.](figs/01-en.svg)
+![Figure 1. The same nine numbers. Left, a row belongs to a gauge. Right, rows and columns are exchanged, and a row belongs to a push.](figs/01-en.svg)
 
 Think of an inspector who goes along the wall with one push in his pocket. At each gauge he makes his push, writes down the number, and goes on. Then *he* is an instrument. One puts in a gauge, and a number comes out. The inspector with the push $v$ is called the **evaluation** at $v$, and one writes
 
 $$\operatorname{ev}_v(\varphi)=\varphi(v)$$
 
-It is the same number on both sides. The left side says that the push reads the gauge, and the right side says that the gauge reads the push.
+It is the same number on both sides. Only the instrument and the thing that it reads have changed places.
 
 Is the inspector also fair to sums? In the first tale two gauges were wired to one dial. From $x+2y$ and $x-y$ comes $2x+y$. For his push $(3,1)$ the inspector finds $6+1=7$ there, and this is $5+2$. It had to be so, because the wired dial shows the sum by its construction. In the same way he finds three times the number at a gauge that is geared up three times. So an inspector is a linear functional too. He only doesn't live on the space of the pushes. He lives on the space of the gauges.
 
@@ -44,10 +44,10 @@ One can draw an inspector exactly as we drew a gauge. We need a plane in which e
 ::: {.verse}
 **Two in a Mirror**
 
-| The gauge said, "I have measured you."
-| The push said, "I have measured *you*."
-| They put their numbers in a row,
-| And both had written down a two.
+| "I measured that," the gauge explained.
+| The push replied, "I measured you."
+| They laid their notebooks side by side,
+| And each had written down a two.
 :::
 
 ## Does an inspector ever lose his push?
@@ -56,7 +56,7 @@ Two different pushes make two different inspectors. For our machine this is quic
 
 The other question is harder. Is there perhaps an inspector who carries no push at all and still gives fair answers? Suppose that a stranger comes along the wall. We can ask him about each gauge, but we can't look into his pocket. We ask about $x$, and he says 5. We ask about $y$, and he says 1. Then we know the rest, because he is fair: about $ax+by$ he must say $5a+b$. But that is exactly what the push $(5,1)$ says. So this is the push in his pocket.
 
-It works like this in every space of finite dimension. There, $V$ and $V^{*}$ have the same dimension, and so have $V^{*}$ and $V^{**}$. The inspectors need no more room than the pushes, different pushes make different inspectors, and so no inspector is left over. Each one is a push. One therefore stops making a difference and writes $V^{**}=V$.
+It works like this in every space of finite dimension. There, $V$ and $V^{*}$ have the same dimension, and so have $V^{*}$ and $V^{**}$. The inspectors need no more room than the pushes, different pushes make different inspectors, and so no inspector is left over. Each one has a push in his pocket.
 
 ## Two clerks in the office
 
@@ -70,34 +70,36 @@ The second clerk uses the rods $b_1=(2,1)$ and $b_2=(1,1)$ with the gauges $\var
 
 ![Figure 3. Two clerks, one push, two answers. Each one worked without a mistake.](figs/03-en.svg)
 
-The clerks compared their papers and turned pale. They asked for the right answer. But there isn't one. Each choice of a basis gives a match between $V$ and $V^{*}$ that loses nothing, and each choice gives another match. Nobody can say which gauge belongs to a push as long as nobody says which basis is meant.
+The clerks compared their papers and turned pale. They asked for the right answer. But there isn't one. Each choice of a basis gives a match between $V$ and $V^{*}$ that loses nothing, but different bases can give different matches. Nobody can say which gauge belongs to a push as long as nobody says which basis is meant. Equal dimensions are not enough.
 
-Then the professor gave them the second task: "Write down the inspector who belongs to the push $(1,0)$." Both wrote the same line: he says $a$ for the gauge $ax+by$. For the inspector is made by the rule "take the reading at this push", and in this rule no rod occurs.
+Then the professor gave them the second task: "Write down the inspector who belongs to the push $(1,0)$." Both wrote the same line: he says $a$ for the gauge $ax+by$. For the inspector is made by the rule "take the reading at this push", and in this rule no rod occurs. Everybody who follows it comes to the same inspector. That is why one need not keep a push and its inspector apart, and writes $V^{**}=V$.
 
 | From | To | Same dimension? | Does one need a basis for the match? |
 |---|---|---|---|
-| pushes $V$ | gauges $V^{*}$ | yes | yes, and each basis gives another match |
+| pushes $V$ | gauges $V^{*}$ | yes | yes, and different bases can give different matches |
 | pushes $V$ | inspectors $V^{**}$ | yes | no, the rule is $\operatorname{ev}_v(\varphi)=\varphi(v)$ |
 
-Mathematicians call a match of the second kind **natural**. The word means that it is made by the thing itself and not by somebody's choice.
+Mathematicians call a match of the second kind **natural**: its rule asks for no choice.
 
 ![Figure 4. The road from V to its dual space needs a basis, and so does the next one. The road at the bottom goes straight to the double dual and needs none.](figs/04-en.svg)
 
+Do the two roads in Figure 4 arrive at the same inspector? That depends on the bases. The first clerk takes $(1,0)$ to the gauge $x$. If he stays with his basis $x$, $y$, the next step takes him to the inspector who says 1 for $x$ and 0 for $y$. That is the one with the push $(1,0)$, and the lower road ends there too. But suppose that the second clerk does the next step, with the basis $\varphi_1$, $\varphi_2$. For him $x$ is $2\varphi_1+\varphi_2$, so he comes to the inspector who says 2 for $\varphi_1$ and 1 for $\varphi_2$. That one has the push $2b_1+b_2=(5,3)$ in his pocket.
+
 ## A film and a spectator
 
-The same table on its side stands behind many recommendations. Describe a film by two numbers, for example 3 good jokes and 1 chase. Describe a spectator by two numbers too: he gives 2 points for each joke and 1 for each chase. Then this film gets $2\cdot3+1\cdot1=7$ points from him.
+A table that one can read in both ways stands behind many recommendations. Describe a film by two numbers, for example 3 good jokes and 1 chase. Describe a spectator by two numbers too: he gives 2 points for each joke and 1 for each chase. Then this film gets $2\cdot3+1\cdot1=7$ points from him.
 
-Who has judged whom? For the cinema the spectators are gauges, and the films pass by. For the maker of the film it is the other way round. His film is the inspector, and he sends it past the spectators to learn who would like it. Programs that suggest films work with such lists, only longer ones. They guess the numbers from old votes. The table of all points can be read by rows and by columns, and no reading is the more correct one.
+For the cinema the spectators are gauges, and the films pass by. For the maker of the film, the film is the inspector, and it goes past the spectators to find out who would like it. Programs that suggest films can work with such lists, only longer ones. They guess the numbers from old votes.
 
 ## An inspector without a push
 
 On the endless shelf the story has another end. Here $V$ is the space of all polynomials. In the last tale we met its coefficient gauges, one for each power, and the gauge $\sigma$ that shows the sum of all coefficients. No mixture of the others makes $\sigma$. So the coefficient gauges and $\sigma$ together are independent, and they are part of a basis of $V^{*}$. This last step we take on trust. It is the promise from Chapter 1 that each independent family can be extended to a basis.
 
-Now one may choose the answers of an inspector freely on such a basis. Let $\theta$ (say "theta") say 0 for each coefficient gauge, 1 for $\sigma$, and 0 for all the rest. Which polynomial does he have in his pocket? All its coefficients must be 0, because he says so. So it is the polynomial 0. But then the sum of the coefficients is 0 too, and he says 1.
+Now one may choose the answers of an inspector freely on such a basis. Let $\theta$ (say "theta") say 0 for each coefficient gauge, 1 for $\sigma$, and 0 for every other member of the chosen basis. Which polynomial does he have in his pocket? All its coefficients must be 0, because he says so. So it is the polynomial 0. But then the sum of the coefficients is 0 too, and he says 1.
 
 ![Figure 5. The inspector says 0 for each single coefficient and 1 for their sum. No polynomial can do that.](figs/05-en.svg)
 
-So his pocket is empty. On an endless shelf the vectors are still inspectors, and different ones are different, but there are more inspectors than vectors. The same happens in each space of infinite dimension. Nobody can write down $\theta$ completely, by the way. We know that he exists only because of the promise about bases.
+So his pocket is empty. On an endless shelf the vectors are still inspectors, and different ones are different, but some inspectors have no vector. Every space of infinite dimension has such an inspector, and one finds him in the same way: take a basis, its coordinate gauges, and for $\sigma$ the gauge that shows 1 for each member of the basis. Each time we lean on the promise about bases. It says that $\theta$ exists, but it does not tell us his answers for all gauges.
 
 ## The road so far
 
@@ -108,10 +110,10 @@ The professor paid for a new sandwich. The meter reader took his book back, look
 ::: {.verse}
 **Overtime**
 
-| The rows were paid for looking down,
-| The columns looked across.
-| They did the very same nine sums
-| And split them, without loss.
+| The rows had orders: read across.
+| The columns: read straight down.
+| Both found the same nine numbers there,
+| And each one got a crown.
 :::
 
 One page of the book has almost nothing but zeros. Oliver wanted to tear it out, since it says nothing. "Leave it," said the meter reader. "That one describes a place where I have never been." What can one learn from gauges that show nothing at all?
@@ -126,7 +128,7 @@ One page of the book has almost nothing but zeros. Oliver wanted to tear it out,
 >
 > **Finite dimension.** If $V$ has finite dimension, then $E$ is an isomorphism. It is defined without a basis, and one writes $V^{**}=V$.
 >
-> **Infinite dimension.** If $V$ has infinite dimension, then $E$ is not onto.
+> **Infinite dimension.** If $V$ has infinite dimension, then $E$ is not onto. (The proof uses that each independent family can be extended to a basis.)
 
 The two stars in $V^{**}$ say: take the dual space, and then the dual space of that. $\operatorname{ev}_v(\varphi)$ is read "evaluation at $v$, applied to phi".
 

@@ -5,7 +5,7 @@ quote: "Đồng hồ khai đã đọc cú đẩy. Cú đẩy cũng khai y như v
 by: "Phiếu lương của Xưởng Tối"
 ---
 
-Cuốn sổ của bác ghi số nặng như một viên đá lát đường, và nó mới rơi từ trên thang xuống đúng một lần. Đó là vào buổi tối thứ ba. Nó lộn hai vòng giữa không trung rồi hạ cánh phẳng lì lên chiếc bánh mì kẹp của Oliver.
+Cuốn sổ của bác ghi số nặng như một viên đá lát đường, và nó mới rơi từ trên thang xuống đúng một lần. Đó là tối thứ ba kể từ hôm Oliver đẩy thử cỗ máy. Nó lộn hai vòng giữa không trung rồi hạ cánh phẳng lì lên chiếc bánh mì kẹp của Oliver.
 
 Oliver gỡ sổ ra và chùi bơ trên trang giấy. Một góc sổ còn dính bánh nên cậu phải cầm nó nằm ngang, thành thử cậu cũng đọc trang giấy theo chiều ngang. "Trong này ghi là có một cú đẩy đi dọc bức tường để xem các đồng hồ," cậu nói.
 
@@ -15,7 +15,7 @@ Nhưng sổ ghi đúng như thế thật, và mọi con số đều nằm đúng
 
 ## Trang sổ nằm ngang
 
-Đây là trang sổ do bác ghi số viết. Mỗi hàng thuộc về một đồng hồ, mỗi cột thuộc về một cú đẩy có người đã làm trong ngày hôm ấy.
+Đây là trang sổ do bác ghi số viết. Mỗi hàng thuộc về một đồng hồ, mỗi cột là một cú đẩy ai đó đã thử trong ngày.
 
 | Đồng hồ | $(1;\ 1)$ | $(3;\ 1)$ | $(2;\ -1)$ |
 |---|---:|---:|---:|
@@ -25,17 +25,17 @@ Nhưng sổ ghi đúng như thế thật, và mọi con số đều nằm đúng
 
 Đọc theo hàng thì một đồng hồ đứng yên, còn các cú đẩy lần lượt đi qua. Đó là việc của đồng hồ. Bây giờ bạn thử đọc theo cột, chẳng hạn cột ở giữa. Ở đó cú đẩy $(3;\ 1)$ đứng yên, còn các đồng hồ lần lượt đi qua: 5, 2, 3. Mỗi đồng hồ ứng với một con số.
 
-![Hình 1. Vẫn chín con số ấy. Bên trái, mỗi hàng thuộc về một đồng hồ. Bên phải, trang sổ nằm ngang và mỗi hàng thuộc về một cú đẩy.](figs/01-vi.svg)
+![Hình 1. Vẫn chín con số ấy. Bên trái, mỗi hàng thuộc về một đồng hồ. Bên phải, hàng đổi chỗ cho cột và mỗi hàng thuộc về một cú đẩy.](figs/01-vi.svg)
 
 Hãy tưởng tượng một viên thanh tra đi dọc bức tường, trong túi có đúng một cú đẩy. Đến đồng hồ nào ông cũng đẩy cú ấy, ghi lại con số, rồi đi tiếp. Khi đó chính *ông* là một dụng cụ: đưa vào một đồng hồ, ông cho ra một con số. Viên thanh tra mang cú đẩy $v$ được gọi là **phép lấy giá trị** tại $v$, và người ta viết
 
 $$\operatorname{ev}_v(\varphi)=\varphi(v)$$
 
-Hai vế là cùng một con số. Vế trái nói rằng cú đẩy đọc đồng hồ, vế phải nói rằng đồng hồ đọc cú đẩy.
+Hai vế là cùng một con số. Chỉ có dụng cụ và vật được đo là đổi chỗ cho nhau.
 
-Viên thanh tra có công bằng với phép cộng không? Trong câu chuyện đầu tiên, hai đồng hồ được nối chung vào một mặt số. Từ $x+2y$ và $x-y$, ta được $2x+y$. Với cú đẩy $(3;\ 1)$ của mình, viên thanh tra đọc ở đó được $6+1=7$, và đúng là $5+2$. Không thể khác được, vì mặt số nối chung vốn làm ra để chỉ tổng. Cũng thế, ở chiếc đồng hồ có bánh răng tăng gấp ba, ông đọc được con số gấp ba. Vậy viên thanh tra cũng là một phiếm hàm tuyến tính. Chỉ khác là ông không sống trên không gian các cú đẩy. Ông sống trên không gian các đồng hồ.
+Viên thanh tra có công bằng với phép cộng không? Trong câu chuyện đầu tiên, hai đồng hồ được nối chung vào một mặt số. Từ $x+2y$ và $x-y$, ta được $2x+y$. Với cú đẩy $(3;\ 1)$ của mình, viên thanh tra đọc ở đó được $6+1=7$, và đúng là $5+2$. Không thể khác được, vì mặt số nối chung vốn làm ra để chỉ tổng. Cũng thế, ở chiếc đồng hồ có bánh răng tăng gấp ba, ông đọc được con số gấp ba. Vậy viên thanh tra cũng là một phiếm hàm tuyến tính. Chỉ khác là ông làm việc trên không gian các đồng hồ, còn đồng hồ thì làm việc trên không gian các cú đẩy.
 
-Các phiếm hàm trên $V$ tạo thành không gian đối ngẫu $V^{*}$. Đây cũng là một không gian vector như mọi không gian khác, nên lại có không gian đối ngẫu của nó. Người ta gọi đó là **không gian đối ngẫu thứ hai** và viết là $V^{**}$. Các viên thanh tra sống ở đấy.
+Các phiếm hàm trên $V$ tạo thành không gian đối ngẫu $V^{*}$. Đây cũng là một không gian vector như mọi không gian khác, nên lại có không gian đối ngẫu của nó. Người ta gọi đó là **không gian đối ngẫu thứ hai** và viết là $V^{**}$. Mỗi viên thanh tra là một phần tử của không gian ấy.
 
 Ta vẽ được viên thanh tra đúng theo cách đã vẽ đồng hồ. Chỉ cần một mặt phẳng trong đó mỗi *điểm* là một đồng hồ: đồng hồ $ax+by$ đứng ở điểm $(a;\ b)$. Ở đó, viên thanh tra mang cú đẩy $(3;\ 1)$ đọc được $3a+b$. Vậy ông là một chồng đường thẳng song song, và lần này nằm trên các đường là những chiếc đồng hồ.
 
@@ -44,10 +44,10 @@ Ta vẽ được viên thanh tra đúng theo cách đã vẽ đồng hồ. Chỉ
 ::: {.verse}
 **Soi gương**
 
-| Đồng hồ nói: "Tớ đo cậu."
-| Cú đẩy cãi: "Tớ đo cậu chứ!"
-| Hai bên chìa sổ ra so thử,
-| Cùng ghi số hai, chẳng khác nhau.
+| Đồng hồ khoe: "Tớ đo cậu đây!"
+| Cú đẩy: "Không, tớ đo cậu này!"
+| Hai bên giở sổ ra so thử,
+| Bên nào cũng số hai trong tay.
 :::
 
 ## Viên thanh tra có khi nào mất cú đẩy không?
@@ -56,7 +56,7 @@ Hai cú đẩy khác nhau cho hai viên thanh tra khác nhau. Với cỗ máy c�
 
 Câu hỏi kia khó hơn. Liệu có viên thanh tra nào chẳng mang cú đẩy nào mà vẫn trả lời công bằng không? Giả sử có một người lạ đi dọc bức tường. Ta được hỏi ông ta về từng đồng hồ, nhưng không được nhìn vào túi. Ta hỏi về $x$, ông ta đáp 5. Ta hỏi về $y$, ông ta đáp 1. Thế là ta biết hết phần còn lại, vì ông ta công bằng: về $ax+by$, ông ta buộc phải nói $5a+b$. Nhưng cú đẩy $(5;\ 1)$ cũng nói đúng như thế. Vậy trong túi ông ta chính là cú ấy.
 
-Trong mọi không gian hữu hạn chiều, chuyện đều diễn ra như vậy. Ở đó $V$ và $V^{*}$ có cùng số chiều, $V^{*}$ và $V^{**}$ cũng thế. Các viên thanh tra không cần nhiều chỗ hơn các cú đẩy, cú đẩy khác nhau thì cho thanh tra khác nhau, nên không còn dư viên thanh tra nào. Mỗi viên là một cú đẩy. Vì vậy người ta không phân biệt nữa và viết luôn $V^{**}=V$.
+Trong mọi không gian hữu hạn chiều, chuyện đều diễn ra như vậy. Ở đó $V$ và $V^{*}$ có cùng số chiều, $V^{*}$ và $V^{**}$ cũng thế. Các viên thanh tra không cần nhiều chỗ hơn các cú đẩy, cú đẩy khác nhau thì cho thanh tra khác nhau, nên không còn dư viên thanh tra nào. Trong túi viên nào cũng có một cú đẩy.
 
 ## Hai nhân viên văn phòng
 
@@ -70,34 +70,36 @@ Người thứ hai dùng hai thanh $b_1=(2;\ 1)$ và $b_2=(1;\ 1)$ với hai đ�
 
 ![Hình 3. Hai nhân viên, một cú đẩy, hai câu trả lời. Không ai làm sai bước nào.](figs/03-vi.svg)
 
-Hai người so giấy với nhau và tái mặt. Họ hỏi đâu mới là câu trả lời đúng. Nhưng chẳng có câu nào là câu đúng cả. Mỗi cách chọn cơ sở cho một phép ghép giữa $V$ và $V^{*}$ không làm mất gì, và chọn cách khác thì được phép ghép khác. Chừng nào chưa nói rõ dùng cơ sở nào, chừng ấy không ai bảo được đồng hồ nào ứng với cú đẩy nào.
+Hai người so giấy với nhau và tái mặt. Họ hỏi đâu mới là câu trả lời đúng. Nhưng chẳng có câu nào là câu đúng cả. Mỗi cơ sở cho một phép ghép giữa $V$ và $V^{*}$, ghép đủ cả và không lẫn vào nhau, nhưng cơ sở khác thì có thể ra phép ghép khác. Chừng nào chưa nói rõ dùng cơ sở nào, chừng ấy không ai bảo được đồng hồ nào ứng với cú đẩy nào. Cùng số chiều thôi thì chưa đủ.
 
-Giáo sư bèn giao việc thứ hai: "Xin viết ra viên thanh tra ứng với cú đẩy $(1;\ 0)$." Hai người viết cùng một dòng: với đồng hồ $ax+by$, ông ta nói $a$. Vì viên thanh tra được tạo ra bởi quy tắc "đọc số chỉ tại cú đẩy này", và trong quy tắc ấy không có thanh nối nào.
+Giáo sư bèn giao việc thứ hai: "Xin viết ra viên thanh tra ứng với cú đẩy $(1;\ 0)$." Hai người viết cùng một dòng: với đồng hồ $ax+by$, ông ta nói $a$. Bởi viên thanh tra sinh ra từ một quy tắc, "đọc số chỉ tại cú đẩy này", và quy tắc ấy không nhắc đến thanh nối nào. Ai làm theo cũng gặp cùng một viên thanh tra. Vì vậy người ta không cần phân biệt cú đẩy với viên thanh tra mang nó, và viết luôn $V^{**}=V$.
 
 | Từ | Đến | Cùng số chiều? | Phép ghép có cần cơ sở không? |
 |---|---|---|---|
-| cú đẩy $V$ | đồng hồ $V^{*}$ | có | có, và mỗi cơ sở cho một phép ghép khác |
+| cú đẩy $V$ | đồng hồ $V^{*}$ | có | có, và cơ sở khác có thể cho phép ghép khác |
 | cú đẩy $V$ | thanh tra $V^{**}$ | có | không, quy tắc là $\operatorname{ev}_v(\varphi)=\varphi(v)$ |
 
-Các nhà toán học gọi phép ghép loại thứ hai là phép ghép **tự nhiên**. Từ ấy muốn nói rằng phép ghép có sẵn trong sự vật, không phải do ai chọn.
+Các nhà toán học gọi phép ghép loại thứ hai là phép ghép **tự nhiên**: quy tắc của nó không đòi ai phải chọn gì.
 
-![Hình 4. Đường từ V sang không gian đối ngẫu cần một cơ sở, đường tiếp theo cũng vậy. Con đường phía dưới đi thẳng tới không gian đối ngẫu thứ hai và không cần gì.](figs/04-vi.svg)
+![Hình 4. Đường từ V sang không gian đối ngẫu cần một cơ sở, đường tiếp theo cũng vậy. Con đường phía dưới đi thẳng tới không gian đối ngẫu thứ hai mà không cần cơ sở.](figs/04-vi.svg)
+
+Hai con đường trong Hình 4 có dẫn tới cùng một viên thanh tra không? Còn tùy cơ sở. Người thứ nhất đưa $(1;\ 0)$ sang đồng hồ $x$. Nếu anh vẫn dùng cơ sở $x$, $y$ thì bước sau dẫn tới viên thanh tra nói 1 về $x$ và nói 0 về $y$. Đó là viên mang cú đẩy $(1;\ 0)$, và đường phía dưới cũng dẫn tới đấy. Nhưng giả sử người thứ hai làm bước sau, với cơ sở $\varphi_1$, $\varphi_2$. Với anh này, $x$ là $2\varphi_1+\varphi_2$, nên anh tới viên thanh tra nói 2 về $\varphi_1$ và nói 1 về $\varphi_2$. Trong túi viên ấy lại là cú đẩy $2b_1+b_2=(5;\ 3)$.
 
 ## Phim và khán giả
 
-Tấm bảng đọc được cả hai chiều ấy đứng sau rất nhiều lời gợi ý phim. Ta tả một bộ phim bằng hai con số, chẳng hạn 3 màn hài hay và 1 cảnh rượt đuổi. Ta cũng tả một khán giả bằng hai con số: anh ta cho 2 điểm mỗi màn hài và 1 điểm mỗi cảnh rượt đuổi. Vậy phim này được anh ta chấm $2\cdot3+1\cdot1=7$ điểm.
+Nhiều chương trình gợi ý phim dựa trên chính một bảng đọc được hai chiều như thế. Ta tả một bộ phim bằng hai con số, chẳng hạn 3 màn hài hay và 1 cảnh rượt đuổi. Ta cũng tả một khán giả bằng hai con số: anh ta cho 2 điểm mỗi màn hài và 1 điểm mỗi cảnh rượt đuổi. Vậy phim này được anh ta chấm $2\cdot3+1\cdot1=7$ điểm.
 
-Ai chấm ai? Với rạp chiếu phim, khán giả là những đồng hồ, còn phim lần lượt đi qua. Với người làm phim thì ngược lại. Bộ phim là viên thanh tra, và ông cho nó đi qua từng khán giả để biết ai sẽ thích nó. Những chương trình gợi ý phim làm việc với các danh sách như thế, chỉ có điều dài hơn nhiều. Chúng đoán các con số từ những lần chấm điểm cũ. Bảng điểm chung đọc theo hàng cũng được, đọc theo cột cũng được, và không cách đọc nào đúng hơn cách nào.
+Với rạp chiếu phim, khán giả là những đồng hồ, còn phim lần lượt đi qua. Với nhà làm phim, bộ phim là viên thanh tra, lần lượt đến gặp từng khán giả để xem ai sẽ thích. Chương trình gợi ý phim có thể làm việc với những danh sách như thế, nhưng dài hơn nhiều. Nó đoán các con số từ những lần chấm điểm cũ.
 
 ## Viên thanh tra túi rỗng
 
 Trên chiếc kệ vô tận, câu chuyện kết thúc khác. Bây giờ $V$ là không gian của mọi đa thức. Lần trước ta đã gặp các đồng hồ hệ số, mỗi lũy thừa một chiếc, và đồng hồ $\sigma$ chỉ tổng của mọi hệ số. Không tổ hợp nào của những chiếc kia làm ra được $\sigma$. Vậy các đồng hồ hệ số cùng với $\sigma$ độc lập tuyến tính, và chúng là một phần của một cơ sở của $V^{*}$. Bước cuối này ta tạm tin mà không chứng minh. Đó là lời hứa ở Chương 1: mọi họ độc lập đều mở rộng được thành cơ sở.
 
-Trên một cơ sở như thế, ta được tùy ý đặt câu trả lời cho một viên thanh tra. Cho viên thanh tra $\theta$ (đọc là "tê-ta") nói 0 với mỗi đồng hồ hệ số, nói 1 với $\sigma$ và nói 0 với mọi chiếc còn lại. Trong túi ông có đa thức nào? Mọi hệ số của nó phải bằng 0, vì ông nói thế. Vậy đó là đa thức 0. Nhưng khi ấy tổng các hệ số cũng bằng 0, mà ông lại nói 1.
+Trên một cơ sở như thế, ta được tùy ý đặt câu trả lời cho một viên thanh tra. Cho viên thanh tra $\theta$ (đọc là "tê-ta") nói 0 với mỗi đồng hồ hệ số, nói 1 với $\sigma$ và nói 0 với mọi chiếc còn lại của cơ sở đã chọn. Trong túi ông có đa thức nào? Mọi hệ số của nó phải bằng 0, vì ông nói thế. Vậy đó là đa thức 0. Nhưng khi ấy tổng các hệ số cũng bằng 0, mà ông lại nói 1.
 
 ![Hình 5. Viên thanh tra nói 0 với từng hệ số và nói 1 với tổng của chúng. Không đa thức nào làm được như vậy.](figs/05-vi.svg)
 
-Vậy là túi ông rỗng. Trên chiếc kệ vô tận, vector vẫn là thanh tra, và vector khác nhau vẫn là thanh tra khác nhau, nhưng thanh tra thì nhiều hơn vector. Trong mọi không gian vô hạn chiều đều xảy ra như thế. Cũng xin nói thêm: không ai viết ra trọn vẹn được $\theta$. Ta biết có ông chỉ nhờ lời hứa về các cơ sở.
+Vậy là túi ông rỗng. Trên chiếc kệ vô tận, vector vẫn là thanh tra, và vector khác nhau vẫn là thanh tra khác nhau, nhưng có những thanh tra không ứng với vector nào. Không gian vô hạn chiều nào cũng có một viên như thế, và cách tìm vẫn vậy: lấy một cơ sở, các đồng hồ tọa độ của nó, và dùng làm $\sigma$ chiếc đồng hồ cho số 1 với mọi phần tử của cơ sở. Lần nào ta cũng phải dựa vào lời hứa về các cơ sở. Lời hứa ấy bảo rằng có $\theta$, nhưng không cho ta biết ông trả lời thế nào về mọi đồng hồ.
 
 ## Con đường đã đi
 
@@ -108,13 +110,13 @@ Giáo sư mua đền Oliver một chiếc bánh mì kẹp mới. Bác ghi số n
 ::: {.verse}
 **Làm thêm giờ**
 
-| Hàng ngang tính lại một lần,
-| Cột dọc tính nữa, mười phân vẹn mười.
-| Chín con số cũ vẫn tươi,
-| Chia nhau công sức, cả đôi cùng cười.
+| Hàng ngang đọc hết một lần,
+| Cột rồi cũng đọc, chẳng cần hơn nhau.
+| Chín con số, trước như sau,
+| Tiền công chia đúng hai đầu, thế thôi.
 :::
 
-Trong sổ có một trang gần như toàn số 0. Oliver định xé nó đi, vì nó chẳng nói gì. "Để yên đấy," bác ghi số bảo. "Trang ấy tả một nơi tôi chưa từng đặt chân đến." Những chiếc đồng hồ chẳng chỉ gì cả thì cho ta biết được điều gì?
+Trong sổ có một trang gần như toàn số 0. Oliver định xé nó đi, vì nó chẳng nói gì. "Để yên đấy," bác ghi số bảo. "Trang ấy tả một nơi bác chưa từng đặt chân đến." Những chiếc đồng hồ chẳng chỉ gì cả thì cho ta biết được điều gì?
 
 ## Bí mật toán học
 
@@ -126,7 +128,7 @@ Trong sổ có một trang gần như toàn số 0. Oliver định xé nó đi, 
 >
 > **Hữu hạn chiều.** Nếu $V$ hữu hạn chiều thì $E$ là một đẳng cấu. Nó được định nghĩa mà không cần cơ sở, và người ta viết $V^{**}=V$.
 >
-> **Vô hạn chiều.** Nếu $V$ vô hạn chiều thì $E$ không phải toàn ánh.
+> **Vô hạn chiều.** Nếu $V$ vô hạn chiều thì $E$ không phải toàn ánh. (Chứng minh dùng đến điều này: mọi họ độc lập tuyến tính đều mở rộng được thành cơ sở.)
 
 Hai ngôi sao trong $V^{**}$ có nghĩa là: lấy không gian đối ngẫu, rồi lại lấy không gian đối ngẫu của không gian vừa có. $\operatorname{ev}_v(\varphi)$ đọc là "phép lấy giá trị tại $v$, áp dụng cho phi". Đơn ánh nghĩa là hai phần tử khác nhau có ảnh khác nhau, còn toàn ánh nghĩa là phần tử nào của đích cũng là ảnh của một phần tử nào đó.
 
