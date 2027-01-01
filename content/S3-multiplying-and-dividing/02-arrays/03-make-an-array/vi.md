@@ -9,7 +9,7 @@ Cô Nora vừa nhận một tờ giấy đặt khay. Bác thợ làm bánh cần
 
 ![Bác thợ làm bánh muốn chiếc khay thế nào?](figs/01-vi.svg)
 
-"Sao lại không được có ổ nào trống?" cô Nora hỏi. Khay trứng trong làng đều do cô đóng, mà chưa biết để làm gì thì cô chưa cầm cưa.
+"Sao lại không được có ổ nào trống?" cô Nora hỏi. Khay trứng trong làng đều do cô đóng, mà chưa biết để làm gì thì cô chưa cầm cưa. Trên khay, mỗi chỗ trũng đặt được một quả trứng gọi là một cái ổ.
 
 Oliver và Alice đã hỏi bác thợ làm bánh rồi. Sáng nào người ta cũng nhìn vào cửa sổ tiệm. Thấy một ổ trống là họ bảo nhau: à, bác ấy ăn sáng mất một quả rồi.
 
@@ -23,13 +23,13 @@ Oliver xếp mỗi hàng năm chiếc. Chốt đứng ở đâu thì sau này tr
 
 Cô Nora lấy phấn vẽ chiếc khay ấy quanh chỗ chốt. Ba hàng, mỗi hàng năm ổ. Tay kia cô đã cầm sẵn cưa.
 
-![Em chạm vào từng ổ không có trứng nào.](figs/03-vi.svg)
+![Em chỉ xem những ổ nào còn trống.](figs/03-vi.svg)
 
-Rồi cô hỏi câu mà lần nào trước khi cưa cô cũng hỏi.
+Rồi cô hỏi cái câu cô vẫn hỏi mỗi lần sắp cưa.
 
 *Hàng cuối đã đầy chưa?*
 
-Oliver nhìn lại. Hàng cuối có hai chiếc chốt, cạnh đó là ba ổ đang chờ. Chờ đến bao giờ, vì làm gì còn quả trứng nào nữa. Ba hàng, mỗi hàng năm ổ, là khay cho mười lăm quả.
+Oliver nhìn lại. Hàng cuối có hai chiếc chốt, cạnh đó là ba ổ đang chờ. Mà chờ đến bao giờ, có còn quả trứng nào nữa đâu. Ba hàng, mỗi hàng năm ổ, là khay cho mười lăm quả.
 
 Cô Nora đặt cưa xuống. Oliver lau vết phấn đi.
 
@@ -37,7 +37,7 @@ Cô Nora đặt cưa xuống. Oliver lau vết phấn đi.
 
 Thế hàng phải dài bao nhiêu? Alice nhấc chiếc chốt cuối của hàng thứ nhất lên. Cô bé nhấc cả chiếc chốt cuối của hàng thứ hai. Hai chiếc chốt nằm gọn trong tay cô bé.
 
-Nếu là em, em đặt hai chiếc ấy vào đâu?
+Nếu là em, em đặt hai chiếc ấy vào đâu? Em chỉ trên hình có vạch phấn đi, rồi hãy xem hình sau.
 
 ![Vòng nét đứt là chỗ cũ của hai chiếc chốt. Bây giờ mỗi hàng có mấy chiếc?](figs/04-vi.svg)
 
@@ -53,13 +53,13 @@ Bây giờ cô Nora mới cưa. Cô làm đến trưa thì xong.
 
 Không có ổ nào cả.
 
-Trong lúc cô cưa, Oliver xếp chốt tiếp. Cậu muốn biết hàng dài hơn nữa thì có được không. Hàng năm chiếc đã dài quá, hàng sáu chiếc chắc còn hỏng hơn. Cậu xếp một hàng sáu chiếc. Cậu xếp hàng tiếp theo.
+Trong lúc cô cưa, Oliver xếp chốt tiếp. Cậu muốn biết hàng dài hơn nữa thì có được không. Mỗi hàng năm chiếc đã dài quá, mỗi hàng sáu chiếc chắc còn hỏng hơn. Cậu xếp sáu chiếc thành một hàng. Cậu xếp hàng tiếp theo.
 
 ![Hàng cuối đã đầy chưa?](figs/06-vi.svg)
 
-Oliver đếm lại hai lần. Đầy rồi! Hai hàng, mỗi hàng sáu chiếc, cũng là mười hai. Hàng năm chiếc thì không được, hàng sáu chiếc lại được.
+Oliver đếm lại hai lần. Đầy rồi! Hai hàng, mỗi hàng sáu chiếc, cũng là mười hai. Mỗi hàng năm chiếc thì không được, mỗi hàng sáu chiếc lại được.
 
-"Thế là cô đóng khay dài cũng xong," cô Nora nói. Nhưng cửa sổ tiệm bánh hẹp lắm. Thôi, cứ để khay ba hàng, mỗi hàng bốn ổ.
+"Hóa ra cô đóng khay dài cũng được," cô Nora nói. Nhưng cửa sổ tiệm bánh hẹp lắm. Thôi, cứ để khay ba hàng, mỗi hàng bốn ổ.
 
 Hôm sau, Oliver và Alice đi ngang tiệm bánh. Chiếc khay mới bày trong cửa sổ, vừa như in.
 
@@ -73,14 +73,14 @@ Sau tấm kính, bác thợ làm bánh đang lau râu.
 **Hai chiếc chốt nhảy**
 
 | Năm chiếc một hàng ngang,
-| hàng hai, năm chiếc nữa.
+| hàng hai cũng năm chiếc.
 | Hàng ba sao dở dang,
-| mới hai, chưa được nửa.
+| có hai thôi, thật tiếc!
 |
 | Một chốt nhảy xuống đây,
-| một chốt theo xuống luôn.
-| Bốn, bốn, bốn, đều ngay,
-| hết hở, hết cả buồn.
+| một chốt nữa theo cùng.
+| Bốn, bốn, bốn, vừa đầy,
+| chẳng ổ nào để không.
 :::
 
 ## Đến lượt em
@@ -89,11 +89,11 @@ Em lấy mười hai hạt đậu hoặc mười hai chiếc cúc. Em chọn m�
 
 ![Đây là bảy hạt đậu, mỗi hàng ba hạt. Hàng cuối đã đầy chưa?](figs/08-vi.svg)
 
-1. Xếp mười hai hạt, mỗi hàng hai hạt, rồi ba hạt, năm hạt, sáu hạt. Khay nào không hở chỗ nào?
-2. Cất đi năm hạt, còn lại bảy. Em thử mỗi hàng hai, ba, bốn, năm, sáu hạt. Em thấy gì?
+1. Xếp mười hai hạt, mỗi hàng hai hạt, rồi ba hạt, năm hạt, sáu hạt. Những khay nào kín chỗ?
+2. Cất đi năm hạt, còn lại bảy. Em thử mỗi hàng hai hạt, rồi ba hạt, bốn hạt. Theo em, mỗi hàng năm hạt hay sáu hạt thì sao? Em xếp thử xem.
 3. Lấy mười hạt. Mỗi hàng mấy hạt thì hàng cuối đầy?
 
-Chỗ nào hở, em làm như Alice: lấy bớt hạt ở cuối các hàng đầy, xem có lấp kín hàng cuối không. Còn với bảy hạt, muốn không ổ nào trống thì mỗi hàng phải mấy hạt?
+Hàng cuối còn hở à? Em thử xếp hàng ngắn hơn, hoặc dài hơn. Còn với bảy hạt, muốn không ổ nào trống thì mỗi hàng phải mấy hạt?
 
 ## Bí mật toán học
 
@@ -104,18 +104,18 @@ Mười hai xếp vừa nhiều loại khay: 4 × 3 = 12, và 6 × 2 = 12. Còn 
 ## Thử nghĩ xem
 
 1. Em xếp 8 quả trứng, mỗi hàng bốn quả. Hàng cuối có đầy không? Có mấy hàng?
-2. Cô Nora định đóng khay cho 18 quả trứng, mỗi hàng 5 ổ. Mấy ổ sẽ trống? Sao em biết? Mỗi hàng mấy ổ thì hơn?
+2. Cô Nora định đóng khay cho 18 quả trứng, mỗi hàng 5 ổ. Mấy ổ sẽ trống? Sao em biết? Mỗi hàng mấy ổ thì vừa?
 3. Có người đặt khay cho 7 quả trứng, không ổ nào được trống. Chiếc khay ấy trông thế nào?
 
 ::: {.answers}
-**Trả lời.** *Đến lượt em.* Trong hình: chưa, hàng cuối có một hạt và hở hai chỗ. Mười hai hạt thì mỗi hàng hai, ba hay sáu hạt đều không hở, còn mỗi hàng năm hạt thì hở. Bảy hạt thì lần nào cũng hở. Chỉ có một hàng bảy hạt là đầy, hoặc bảy hàng, mỗi hàng một hạt. Mười hạt thì mỗi hàng hai, năm hay mười hạt là đầy, mỗi hàng một hạt cũng đầy. 1. Có. Được 2 hàng. 2. Hai ổ. Ba hàng đầy là 15 quả, chỉ còn 3 quả cho hàng thứ tư. Mỗi hàng 6 ổ thì hơn: 6, 12, 18. Mỗi hàng hai, ba hay chín ổ cũng được. 3. Khay dài và hẹp: một hàng bảy ổ. Hoặc khay cao và hẹp, mỗi hàng một ổ. *Những số thẳng hàng.* 11, 13, 17 và 19.
+**Trả lời.** *Đến lượt em.* Trong hình: chưa, hàng cuối có một hạt và hở hai chỗ. Mười hai hạt thì mỗi hàng hai, ba hay sáu hạt đều không hở, còn mỗi hàng năm hạt thì hở. Bảy hạt thì lần nào cũng hở. Chỉ có một hàng bảy hạt là đầy, hoặc bảy hàng, mỗi hàng một hạt. Mười hạt thì mỗi hàng hai, năm hay mười hạt là đầy, mỗi hàng một hạt cũng đầy. 1. Có. Được 2 hàng. 2. Hai ổ. Ba hàng đầy là 15 quả, chỉ còn 3 quả cho hàng thứ tư. Mỗi hàng 6 ổ thì vừa: 6, 12, 18. Mỗi hàng hai, ba hay chín ổ cũng được. 3. Khay dài và hẹp: một hàng bảy ổ. Hoặc chỉ có một cột bảy ổ. *Những số thẳng hàng.* 11, 13, 17 và 19.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Muốn đóng khay cho một số trứng, ta chọn mỗi hàng mấy ổ rồi nhìn hàng cuối. Hàng cuối đầy thì số ấy là tích của hai số. Hàng cuối chưa đầy thì có phần lẻ ra. Cả hai trường hợp bé sẽ gặp lại khi học phép chia hết và phép chia có dư.
+**Ý chính.** Muốn đóng khay cho một số trứng, ta chọn mỗi hàng mấy ổ rồi nhìn hàng cuối. Hàng cuối đầy thì có một phép nhân cho đúng số ấy, như 4 × 3 = 12. Hàng cuối chưa đầy thì có phần lẻ ra. Cả hai trường hợp bé sẽ gặp lại khi học phép chia hết và phép chia có dư.
 
-**Khi bé nhầm.** Giống Oliver, bé có thể chỉ đếm số hàng mà quên nhìn hàng cuối. Hãy vẽ cho mỗi ổ một vòng tròn rồi hỏi: "Chỗ nào không có đậu?" Hoặc bé tưởng hàng càng dài thì càng hở. Khi ấy, cùng bé xếp mười hai hạt theo hàng năm rồi theo hàng sáu.
+**Khi bé nhầm.** Giống Oliver, bé có thể chỉ đếm số hàng mà quên nhìn hàng cuối. Hãy vẽ cho mỗi ổ một vòng tròn rồi hỏi: "Chỗ nào không có đậu?" Hoặc bé tưởng hàng càng dài thì càng hở. Khi ấy, cùng bé xếp mười hai hạt, lần đầu mỗi hàng năm hạt, lần sau mỗi hàng sáu hạt. Cách của Alice, mỗi hàng đầy nhường một chiếc, không phải lúc nào cũng được. Mười hạt, mỗi hàng bốn hạt, thì được 4, 4 và 2. Làm như Alice sẽ thành 3, 3 và 4, không ra khay nào cả. Vì thế cứ nhớ: thử đổi độ dài của hàng.
 
 **Ngày mai.** Lúc dọn bàn hay xếp đồ vào hộp, hãy hỏi: "Mỗi hàng mấy cái thì hàng cuối đầy?" Thử với cốc, với bánh quy trên khay nướng, hay với giày dép ngoài cửa.
 

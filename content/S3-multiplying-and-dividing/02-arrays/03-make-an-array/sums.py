@@ -20,6 +20,7 @@ if __name__ == '__main__':
     assert row_lengths(7) == [1, 7] and row_lengths(10) == [1, 2, 5, 10]
     assert rows(7, 3) == [3, 3, 1]
     assert [rows(7, w)[-1] for w in (2, 3, 4, 5, 6)] == [1, 1, 3, 2, 1]
+    assert rows(10, 4) == [4, 4, 2] and [4 - 1, 4 - 1, 2 + 2] == [3, 3, 4]    # the trick of Alice does not always help
     # Think about it
     assert rows(8, 4) == [4, 4]
     assert rows(18, 5) == [5, 5, 5, 3] and 4 * 5 - 18 == 2 and rows(18, 6) == [6, 6, 6]

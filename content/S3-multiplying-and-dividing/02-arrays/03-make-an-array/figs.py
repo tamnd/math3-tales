@@ -3,7 +3,7 @@
 rows_of(n, width) gives the places of n things in rows. MOVES are the two pegs that hop from the end of a full row into the last row.
 """
 import kit
-from market import DARK, INK, cloth, guest, hall, table, tray
+from market import DARK, INK, cloth, guest, hall, table, tray, tray_size
 from sheet import Sheet, both
 
 BLUE, CHALK, N = '#3f78b5', '#ffffff', 12
@@ -40,9 +40,9 @@ TEXT = {
     'en': dict(order='Nora shows a paper with an order to Oliver and Alice, who stand at the workbench', words=('12 eggs', 'no empty nest'), fives='Pegs stand in rows of five on the bench, and the last row is shorter', chalk='A chalk line goes round the pegs, with a chalk ring for each nest',
                hop='The last peg of the first row and the last peg of the second row hop into the third row', tray='A tray with three rows of four nests, full of eggs', sixes='The pegs stand in two rows', eaten='The tray with three rows of four nests stands in the window of the bakery, and one nest is empty',
                beans='Seven beans lie in rows of three on a cloth'),
-    'vi': dict(order='Cô Nora cho Oliver và Alice, đang đứng bên bàn thợ, xem tờ giấy đặt khay', words=('12 quả trứng', 'không ổ nào trống'), fives='Chốt đứng trên bàn thành từng hàng năm chiếc, hàng cuối ngắn hơn', chalk='Một đường phấn bao quanh chỗ chốt, mỗi ổ trứng là một vòng phấn',
+    'vi': dict(order='Cô Nora cho Oliver và Alice, đang đứng bên bàn thợ, xem tờ giấy đặt khay', words=('12 quả trứng', 'không ổ nào trống'), fives='Chốt đứng trên bàn mỗi hàng năm chiếc, hàng cuối ngắn hơn', chalk='Một đường phấn bao quanh chỗ chốt, mỗi ổ trứng là một vòng phấn',
                hop='Chiếc chốt cuối hàng một và chiếc chốt cuối hàng hai nhảy xuống hàng ba', tray='Khay ba hàng, mỗi hàng bốn ổ, đầy trứng', sixes='Chốt đứng thành hai hàng', eaten='Khay ba hàng, mỗi hàng bốn ổ, bày trong cửa sổ tiệm bánh, có một ổ trống',
-               beans='Bảy hạt đậu xếp trên khăn thành từng hàng ba hạt'),
+               beans='Bảy hạt đậu xếp trên khăn, mỗi hàng ba hạt'),
 }
 
 
@@ -52,8 +52,8 @@ def draw(lang, t, num):
     hall(s, 340, behind=False)
     s.add(guest('nora', 560, 352, 1.65, -1, 28), kit.person('oliver', 120, 352, 1.75, 1, -50), kit.person('alice', 232, 352, 1.75, 1, -50))
     s.rect(290, 92, 200, 112, '#fffaf0', DARK, 2.4, r=4)
-    s.text(390, 142, t['words'][0], size=30, bold=True)
-    s.text(390, 180, t['words'][1], size=21)
+    s.text(390, 142, t['words'][0], size=26, bold=True)
+    s.text(390, 180, t['words'][1], size=19)
     table(s, 350, 400, 660, 118)
     s.save('01', lang, t['order'])
 
@@ -72,7 +72,7 @@ def draw(lang, t, num):
     s.rect(a - 44, b - 44, 4 * 82 + 88, 2 * 82 + 88, 'none', CHALK, 5, r=12)
     for place in rows_of(15, 5):
         x, y = at(*place)
-        s.add(f'<circle cx="{x}" cy="{y}" r="32" fill="none" stroke="{CHALK}" stroke-width="3.4" stroke-dasharray="14 3"/>')
+        s.add(f'<circle cx="{x}" cy="{y}" r="32" fill="none" stroke="{CHALK}" stroke-width="3.4"/>')
     for place in FIVES:
         s.add(peg(*at(*place)))
     s.save('03', lang, t['chalk'])
@@ -116,13 +116,14 @@ def draw(lang, t, num):
         s.line(0, y, 700, y, '#d39e6c', 2)
         for x in range(30 + 45 * (i % 2), 700, 90):
             s.line(x, y, x, y + 30, '#d39e6c', 2)
-    s.rect(110, 70, 480, 300, '#fdf3dc', DARK, 12, r=6)
+    assert tray_size(3, 4, 1.35)[0] < 308 < tray_size(2, 6, 1.35)[0]      # the long tray does not fit into the narrow window
+    s.rect(190, 70, 320, 300, '#fdf3dc', DARK, 12, r=6)
     for i in range(8):
-        s.path(f'M{98 + 63 * i} 40 h63 v44 q-31.5 30 -63 0 Z', fill='#cf4a3c' if i % 2 else '#fffaf0', stroke=DARK, width=2)
+        s.path(f'M{178 + 43 * i} 40 h43 v44 q-21.5 30 -43 0 Z', fill='#cf4a3c' if i % 2 else '#fffaf0', stroke=DARK, width=2)
     eleven = [place for place in FOURS if place != (2, 3)]
     assert len(eleven) == 11
     tray(s, 350, 232, 3, 4, k=1.35, eggs=set(eleven))
-    s.rect(96, 364, 508, 18, '#b98f5e', DARK, 2.4, r=3)
+    s.rect(176, 364, 348, 18, '#b98f5e', DARK, 2.4, r=3)
     s.save('07', lang, t['eaten'])
 
     # 8: now you

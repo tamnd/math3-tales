@@ -37,7 +37,7 @@ Nora puts the saw down again, and Oliver rubs out the chalk.
 
 How long must they be? Alice takes the last peg from the first row. She takes the last peg from the second row, too. She holds both of them over the bench.
 
-Where would you put them?
+Where would you put them? Show it on the picture with the chalk lines, before you look at the next one.
 
 ![The dashed rings show where the two pegs were. How many pegs are in each row now?](figs/04-en.svg)
 
@@ -74,12 +74,12 @@ Behind the glass the baker wipes his beard.
 
 | Rows of five! The first is fine.
 | Five more pegs in the second line.
-| The third goes peg, peg, and then it stops.
+| The third goes peg, peg, then it stops.
 | So up gets a peg, and off it hops.
-| Up gets another one, hopping too.
+| Another gets up, and it hops in too.
 | Now there are four where there were two.
 | Four and four and four. How neat!
-| Nobody has an empty seat.
+| The last row is full, and the tray complete.
 :::
 
 ## Now you
@@ -89,10 +89,10 @@ Take twelve beans or buttons. Choose how many go into a row, and lay one row aft
 ![Here are seven beans in rows of three. Is the last row full?](figs/08-en.svg)
 
 1. Lay the twelve beans in rows of two, of three, of five and of six. Which trays have no gap?
-2. Put five beans back, so that seven are left. Try rows of two, three, four, five and six. What happens?
+2. Put five beans back, so that seven are left. Try rows of two, of three and of four. What do you think will happen with five and with six? Try it.
 3. Take ten beans. With which rows is the last row full?
 
-When there is a gap, do what Alice did: take beans from the ends of the full rows, and see if they fill the last row. And how long must a row be for seven beans, if no nest may be empty?
+Is there a gap? Then try a shorter row, or a longer one. And how long must a row be for seven beans, if no nest may be empty?
 
 ## The mathematical secret
 
@@ -107,14 +107,14 @@ Twelve fits into more than one tray: 3 × 4 = 12, and 2 × 6 = 12. But 3 × 5 = 
 3. Somebody orders a tray for 7 eggs, with no empty nest. What does this tray look like?
 
 ::: {.answers}
-**Answers.** *Now you.* The picture: no, one bean lies there, and two places are empty. Twelve beans have no gap in rows of two, three and six. In rows of five there is one. Seven beans leave a gap each time. Only one row of seven is full, or seven rows with one bean in each. Ten beans have no gap in rows of two, of five and of ten, and in rows with one bean. 1. Yes. There are 2 rows. 2. Two nests. Three full rows are 15 eggs, and only 3 eggs are left for the fourth row. Rows of six are better: 6, 12, 18. Rows of two, three or nine work, too. 3. It is long and thin: one row with seven nests. Or it is high and thin, with one nest in each row. *The straight-line numbers.* 11, 13, 17 and 19.
+**Answers.** *Now you.* The picture: no, one bean lies there, and two places are empty. Twelve beans have no gap in rows of two, three and six. In rows of five there is one. Seven beans leave a gap each time. Only one row of seven is full, or seven rows with one bean in each. Ten beans have no gap in rows of two, of five and of ten, and in rows with one bean. 1. Yes. There are 2 rows. 2. Two nests. Three full rows are 15 eggs, and only 3 eggs are left for the fourth row. Rows of six are better: 6, 12, 18. Rows of two, three or nine work, too. 3. It is long and thin: one row with seven nests. Or it is one column with seven nests. *The straight-line numbers.* 11, 13, 17 and 19.
 :::
 
 ## For the grown-up
 
-**The idea.** To build a tray for a number, one chooses the length of a row and looks at the last row. If it is full, the number is a product. If it is not full, something is left over. Your child will meet both again in division. There the question is the same one: does it come out even?
+**The idea.** To build a tray for a number, one chooses the length of a row and looks at the last row. If it is full, one multiplication gives exactly this number, as 3 × 4 gives 12. If it is not full, something is left over. Your child will meet both again in division. There the question is the same one: does it come out even?
 
-**If it goes wrong.** Your child may count the rows and forget to look at the last one, as Oliver did. Draw a ring for each nest of the tray and ask: "Where is no bean?" Or your child may think that a longer row always makes it worse. Then lay rows of five and rows of six below each other.
+**If it goes wrong.** Your child may count the rows and forget to look at the last one, as Oliver did. Draw a ring for each nest of the tray and ask: "Where is no bean?" Or your child may think that a longer row always makes it worse. Then lay rows of five and rows of six below each other. The trick of Alice, one peg from each full row, does not always help. Ten beans in rows of four lie as 4, 4 and 2. After the trick they lie as 3, 3 and 4, and that is no tray. So the rule is: try another length of row.
 
 **Tomorrow.** When you set the table or put things into a box, ask: "How many go into a row, so that the last row is full?" Try it with cups, with biscuits on a baking tray or with shoes in the hall.
 
