@@ -82,17 +82,45 @@ def scene_g1(colour):
     return b
 
 
+VILLAGE_BOATS = dict(red='#cf4a3c', blue='#3f78b5', yellow='#edc03e', white='#ffffff', purple='#8161ab', pink='#ee9dba')     # the six boats of S1, from the lighthouse to the oak
+
+
+def village_boat(name, x, y, s):
+    """One of the six boats of Red Roof Village, with its sign on the sail. (x, y) is the middle of its water line."""
+    c, grey = VILLAGE_BOATS[name], '#7d8790'
+    sign = {
+        'red': f'<path d="M0 8 C-16 -4 -8 -14 0 -6 C8 -14 16 -4 0 8 Z" fill="{c}"/>',
+        'blue': f'<path d="M-11 0 C-5 -8 5 -8 9 0 C5 8 -5 8 -11 0 Z M7 0 L15 -6 V6 Z" fill="{c}"/><circle cx="-5" cy="-1.5" r="1.5" fill="#fff"/>',
+        'yellow': f'<circle r="6" fill="{c}"/>' + ''.join(f'<path d="M{8.5 * cos(radians(45 * k)):.1f} {8.5 * sin(radians(45 * k)):.1f} L{12 * cos(radians(45 * k)):.1f} {12 * sin(radians(45 * k)):.1f}" stroke="{c}" stroke-width="2.6" stroke-linecap="round"/>' for k in range(8)),
+        'white': f'<path d="M-11 -4 Q-5 -11 0 -2 Q5 -11 11 -4 Q5 -6 0 4 Q-5 -6 -11 -4 Z" fill="{grey}"/>',
+        'purple': f'<path d="M3 -11 A11 11 0 1 0 9 7 A9 9 0 0 1 3 -11 Z" fill="{c}"/>',
+        'pink': ''.join(f'<circle cx="{6.5 * cos(radians(72 * k - 90)):.1f}" cy="{6.5 * sin(radians(72 * k - 90)):.1f}" r="4.6" fill="{c}"/>' for k in range(5)) + f'<circle r="3.4" fill="{GOLD}"/>',
+    }[name]
+    edge = grey if name == 'white' else '#8a6238'
+    return (f'<g transform="translate({x} {y}) scale({s})"><path d="M0 4 V-84" stroke="#8a6238" stroke-width="4" stroke-linecap="round"/>'
+            f'<path d="M4 -76 Q46 -46 36 -12 H4 Z" fill="#fffaf0" stroke="{edge}" stroke-width="1.5" stroke-linejoin="round"/>'
+            f'<path d="M-4 -66 Q-24 -36 -26 -12 H-4 Z" fill="{c}" stroke="{edge}" stroke-width="1.5" stroke-linejoin="round" opacity=".85"/>'
+            f'<g transform="translate(20 -33)">{sign}</g>'
+            f'<path d="M-42 -4 H42 Q36 22 22 22 H-22 Q-36 22 -42 -4 Z" fill="{c}" stroke="{edge}" stroke-width="2" stroke-linejoin="round"/>'
+            f'<path d="M-40 3 H40" stroke="#fff" stroke-width="2.5" opacity=".65"/>'
+            f'<path d="M-50 21 q12.5 -7 25 0 t25 0 t25 0 t25 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/></g>')
+
+
 def scene_s1(colour):
-    """The harbour in the morning: six boats, the lighthouse, and the cat in the blue boat."""
-    b = [f'<rect y="560" width="{W}" height="1240" fill="#e6f1f5"/>', '<circle cx="960" cy="720" r="80" fill="#f6d77a"/>', f'<rect y="1010" width="{W}" height="790" fill="#a9cfdd"/>']
-    b += ['<path d="M0 1010 C70 930 200 910 330 1010 Z" fill="#bcd0a4"/>']
+    """The landing in the morning: the lighthouse, the red roofs, the oak, six boats in their order, and the cat on the landing."""
+    b = [f'<rect y="560" width="{W}" height="1240" fill="#e6f1f5"/>', '<circle cx="985" cy="690" r="72" fill="#f6d77a"/>', f'<rect y="1010" width="{W}" height="790" fill="#a9cfdd"/>']
+    b += ['<path d="M0 1010 C70 930 200 910 330 1010 Z" fill="#bcd0a4"/>', f'<path d="M420 1010 C560 880 940 860 {W} 950 V1010 Z" fill="#bcd0a4"/>']
+    for x, y, s in ((560, 950, 1.0), (690, 920, 1.15), (830, 925, .95)):                # the village: walls, a red roof, a door and a window
+        b.append(f'<g transform="translate({x} {y}) scale({s})"><rect x="-42" y="-56" width="84" height="60" fill="#fffaf0" stroke="{INK}" stroke-width="3"/><path d="M-54 -54 L0 -104 L54 -54 Z" fill="{colour}" stroke="{INK}" stroke-width="3" stroke-linejoin="round"/>'
+                 f'<rect x="-26" y="-34" width="22" height="38" fill="{WOOD}"/><rect x="10" y="-38" width="20" height="20" fill="#f6d77a" stroke="{INK}" stroke-width="2"/></g>')
+    b += [f'<rect x="1046" y="850" width="26" height="110" fill="{WOOD}"/>', *(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{GREEN}"/>' for x, y, r in ((1059, 800, 72), (1000, 832, 44), (1118, 832, 46)))]
     b += [f'<path d="M130 960 L146 700 L214 700 L230 960 Z" fill="#fff" stroke="{INK}" stroke-width="3"/>', f'<rect x="141" y="790" width="78" height="50" fill="{RED}"/>',
           f'<rect x="150" y="650" width="60" height="50" fill="{GOLD}" stroke="{INK}" stroke-width="3"/>', f'<path d="M136 650 L180 600 L224 650 Z" fill="{RED}"/>']
-    b += [f'<path d="M{x} {y} q30 -22 60 0 t60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' for x, y in ((420, 1050), (60, 1190), (930, 1230), (520, 1290), (980, 1060))]
-    b += [boat(x, y, HULL[c], s, f) for x, y, c, s, f in ((470, 1130, 3, 2.1, 1), (760, 1100, 5, 1.9, -1), (1020, 1160, 4, 2.2, 1), (250, 1290, 0, 2.6, 1), (610, 1330, 1, 3.0, 1), (990, 1350, 2, 2.7, -1))]
-    b += [cat(560, 1334, 1.9)]
+    b += [f'<path d="M{x} {y} q30 -22 60 0 t60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' for x, y in ((90, 1090), (470, 1060), (850, 1085), (480, 1470), (760, 1540), (60, 1570))]
+    places = [(125 + 190 * i, 1215 if i % 2 else 1345, 2.05) for i in range(6)]
+    b += [village_boat(name, *place) for name, place in zip(VILLAGE_BOATS, places, strict=True)]
     b += [f'<rect y="1650" width="{W}" height="46" fill="{WOOD}"/>', f'<rect y="1696" width="{W}" height="104" fill="#efe6d0"/>']
-    b += [person('oliver', 210, 1652, 2.1, 1, 30), person('alice', 350, 1652, 2.1, 1, 40), person('abel', 1010, 1652, 2.0, -1, 10)]
+    b += [person('oliver', 210, 1652, 2.1, 1, 30), person('alice', 350, 1652, 2.1, 1, 40), cat(640, 1652, 1.9), person('abel', 1010, 1652, 2.0, -1, 10)]
     return b
 
 

@@ -20,7 +20,7 @@ The village lies where the Long River meets the sea. Each volume starts here or 
 | The far bank | A garden with irises behind a long wall that stands in the water. The only gate is opposite the landing and has a round lock. The children see it in the first tale of A1 and reach it in the last chapter |
 | The railway station | The trains to all other lands |
 
-The school volumes stay in the village and its fields.
+The school volumes stay in the village and its fields. The guests of a school volume stand in the `plan.md` of that volume, with the chapter in which they appear and the things that belong to them.
 
 ## Nine lands and a frontier
 

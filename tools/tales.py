@@ -801,7 +801,10 @@ def build_epub(volume, lang, version):
     # the volume has a colour, and a reading system for books often knows no color-mix(), so the pale colour is computed here
     colour = volume.meta["colour"]
     pale = "#" + "".join(f"{round(255 - (255 - int(colour[i : i + 2], 16)) * 0.06):02x}" for i in (1, 3, 5))
-    style.write_text((ROOT / "web/epub.css").read_text(encoding="utf-8").replace("#1d4ed8", colour).replace("TINT", pale), encoding="utf-8")
+    css = (ROOT / "web/epub.css").read_text(encoding="utf-8").replace("#1d4ed8", colour).replace("TINT", pale)
+    if volume.level == "elementary":
+        css += "figcaption{font-size:1em}\n"  # a caption asks the child something, so it is as large as the story
+    style.write_text(css, encoding="utf-8")
     tool("pandoc", "--from", "markdown", "--to", "epub3", "--math-method=mathml", "--css", style, "--toc", "--toc-depth=2",
          "--split-level=2", "--epub-cover-image", cover(volume, lang, "png"), *metadata(volume, lang, version),
          "--metadata", f"identifier=https://github.com/tamnd/math3-tales/{volume.code}/{lang}", "--output", target, stdin=whole_numbers(text))
