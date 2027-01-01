@@ -150,6 +150,8 @@ if __name__ == '__main__':
     assert p == (-1, 0) and q == (0, 1) and tuple(b - a for a, b in zip(p, q, strict=True)) == KNOCK
     assert apply(TWO, SPREAD, p) == (0, 0) == apply(THREE, SPREAD, q) and padd(TWO, tuple(-c for c in THREE)) == (1,)
     assert factors(SPREAD) == factors(companion((6, -5, 1))) == [(1,), (6, -5, 1)]
+    # a 1 from x - 1 and x - 4, and from x^2 + 1 and x
+    assert padd((-1, 1), (4, -1)) == (3,) and padd(QUARTER, pmul((0, -1), (0, 1))) == (1,)
     # the stair refuses: for two rooms with one dial the list would be x - 2 twice
     assert factors(STAIR) == [(1,), (4, -4, 1)] == factors(companion((4, -4, 1))) != factors(((2, 0), (0, 2)))
     v = (0, 1)
@@ -162,6 +164,9 @@ if __name__ == '__main__':
     run = beats(four, (1, 0, 0, 0, 1, 0, 1, 0), 7)
     assert rank(run[:7]) == 7 and all(r[3] == 0 for r in run) and apply(m, four, run[0]) == (0,) * 8  # so three of the pieces are one block of size 7
     assert collect([((0, 1), (3, 1)), (QUARTER, (1,)), (THIRD, (1,))]) == [(0, 1), m]
+    # x^3 and x side by side are empty after three beats, a block for x^4 is not
+    small, big = blocks(companion(STEPS), ((0,),)), companion((0, 0, 0, 0, 1))
+    assert all(apply(STEPS, small, e) == (0,) * 4 for e in eye(4)) and apply(STEPS, big, (1, 0, 0, 0)) != (0,) * 4
     # Oliver's other way to join them: x^3 alone, and x (x^2 + 1)(x^2 + x + 1) with degree 5
     other = times((0, 1), QUARTER, THIRD)
     assert len(other) - 1 == 5 and pdiv(other, STEPS)[1] != () != pdiv(STEPS, other)[1]
