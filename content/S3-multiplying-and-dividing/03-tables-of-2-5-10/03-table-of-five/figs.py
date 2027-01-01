@@ -6,7 +6,8 @@ import sys
 from pathlib import Path
 
 from landing import rope_ring
-from market import HENS as COLOURS, INK, guest, hand, hen, yard
+from market import HENS as COLOURS
+from market import INK, guest, hand, hen, yard
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))

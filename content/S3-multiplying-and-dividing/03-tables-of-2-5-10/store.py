@@ -86,7 +86,7 @@ def sun(x, y, r=12.0, turn=0):
 
 
 # ---- the prints: three toes forward and two back, as the Dorking has them
-TOES = ((-38, 40), (0, 47), (38, 40), (170, 24), (232, 27))         # the direction of each toe of a right foot, 0 = forward, and its length. The fifth toe is on the inner side
+TOES = ((-38, 40), (0, 47), (38, 40), (170, 24), (232, 27))  # a right foot: the direction of each toe, 0 = forward, and its length. The fifth toe is on the inner side
 assert len(TOES) == 5
 
 
