@@ -3,7 +3,7 @@
 FIRST, TAKEN and SECOND are (bundles, loose rods). Each picture is drawn from them, and the asserts compare them with the words of the tale.
 """
 import kit
-from lane import DARK, INK, WOOD, bundle, cottage, guest, hand_of, heap, heap_width, lane, table
+from lane import DARK, INK, TINT, TRAY, WOOD, bundle, cottage, guest, hand_of, heap, heap_width, lane, table
 from sheet import Sheet, both
 
 FIRST, TAKEN = (5, 8), (2, 6)                            # 58 and 26
@@ -95,6 +95,8 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     s.rect(0, 0, 700, 400, '#f7ecd2')
     s.rect(0, 200, 700, 200, '#c69a68')
+    for name, x, wide in (('red', 20, 366), ('plain', 398, 288)):
+        s.rect(x, 214, wide, 176, TINT[name], TRAY[name][1], 4, r=12)
     k = 1.06
     wide = heap_width(0, *FIRST, k)
     s.add(heap((700 - wide) / 2, 372, 0, *FIRST, k))
@@ -113,9 +115,12 @@ def draw(lang, t, num):
     # 4: fifty rods in front of Greta
     s = Sheet(700, 430)
     ground(s)
-    s.add('<clipPath id="over"><rect x="0" y="0" width="700" height="310"/></clipPath><g clip-path="url(#over)">' + guest('greta', 128, 428, 1.15) + '</g>')
-    s.add(''.join(bundle(36 + 62 * i, 410, 1.28) for i in range(5)))
-    s.add(kit.person('oliver', 372, 402, 1.25, -1, 20))
+    s.add('<clipPath id="over"><rect x="0" y="0" width="700" height="310"/></clipPath><g clip-path="url(#over)">' + guest('greta', 146, 394, 1.15) + '</g>')
+    s.rect(14, 356, 282, 16, WOOD, DARK, 3, r=4)
+    for x in (34, 264):
+        s.rect(x, 372, 14, 42, WOOD, DARK, 3)
+    s.add(''.join(bundle(46 + 54 * i, 357, 1) for i in range(5)))
+    s.add(kit.person('oliver', 372, 412, 1.4, -1, 20))
     table(s, 440, 206, .51, red=SECOND[0], loose=SECOND[1], trays=('red', 'plain'), gone=(0, 5, 0))
     s.save('04', lang, t['wall'])
 

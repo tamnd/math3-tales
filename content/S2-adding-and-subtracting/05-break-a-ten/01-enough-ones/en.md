@@ -7,17 +7,17 @@ by: "Boris"
 
 The red band will not come off.
 
-Alice pulls. Oliver pulls. Euclid the cat hangs on it with both front paws. The band does not move, because a giant tied it.
+It goes round ten willow rods. Greta needs rods for her baskets, so Alice pulls. Oliver pulls. Euclid the cat hangs on the band with both front paws. It does not move, because Magnus the giant tied it.
 
 So they send for another giant. This one has a black beard, and his name is Boris. He rolls up his left sleeve. He rolls up his right sleeve. Now he is ready for bands.
 
-The willow rods lie on the table in front of Greta's house. There are ten in each red bundle, and the others are loose.
+The rods lie on the table in front of Greta's house. There are ten in each red bundle, and the others are loose.
 
 ![How many rods lie on the table? Count the bundles in tens, then the loose ones.](figs/01-en.svg)
 
 Ten, twenty, thirty, forty, fifty, and eight more. Fifty-eight.
 
-Greta makes baskets, and she does not look up from her work.
+Greta does not look up from her work.
 
 "Twenty-six rods, please," she says.
 
@@ -53,9 +53,9 @@ Each bundle has ten rods in it. Five bundles are fifty rods, and on the table on
 
 *Look at the loose ones first.* There are seven. Now he takes five of those.
 
-![Which things did not move at all?](figs/05-en.svg)
+![Five loose rods have gone to Greta. What is left now?](figs/05-en.svg)
 
-The six bundles did not move. Two loose rods lie beside them. Sixty-seven take away five is sixty-two.
+All six bundles are still there. Two loose rods lie beside them. Sixty-seven take away five is sixty-two.
 
 Boris sits down again and looks for another plum.
 
@@ -66,8 +66,8 @@ Boris sits down again and looks for another plum.
 | with two rolled sleeves and two great hands.
 | We needed six. We looked, and eight
 | loose rods were there. So Boris ate.
-| Enough loose rods are on the tray?
-| Then every band stays on today.
+| He ate one plum, and then one more,
+| and every band was as before.
 :::
 
 In the evening Professor Abel comes home from the landing with his fishing rod.
@@ -75,6 +75,8 @@ In the evening Professor Abel comes home from the landing with his fishing rod.
 "How many bands did you open?" he asks.
 
 "None," says Boris. "Tomorrow I will bring a cushion."
+
+And the first red band? Nobody has to pull it any more. It may stay on.
 
 ## Now you
 
@@ -90,7 +92,7 @@ Look for this: which part of your number tells you about the bands, the packs or
 
 ## The mathematical secret
 
-> Take loose rods from the loose rods, and bundles from the bundles. If there are enough loose ones, every band stays on.
+> Take loose rods from the loose rods, and bundles from the bundles. If there are enough loose ones, every band stays on. So look at the loose ones first.
 
 To take away is to **subtract**. We write 58 − 26 = 32 and 67 − 5 = 62.
 
@@ -108,12 +110,12 @@ To take away is to **subtract**. We write 58 − 26 = 32 and 67 − 5 = 62.
 
 **The idea.** In 58 the 5 stands for bundles and the 8 for loose rods. So 58 − 26 is two small sums: eight take away six, and five bundles take away two. The first look goes to the loose ones, because they decide if a band must be opened. In this tale there are always enough. The next tale shows what to do when there are not.
 
-**If it goes wrong.** At 67 − 5 your child may take the 5 from the 6 and say 17. Do not say that it is wrong. Ask: "Five of what?" Then let your child put five rods beside five bundles. The difference is easy to see on a table and hard to see on paper.
+**If it goes wrong.** At 67 − 5 your child may take the 5 from the 6 and say 17. Do not say that it is wrong. Ask: "Five of what?" Then let your child put five rods beside five bundles. On the table your child sees at once that they are not the same.
 
-**Tomorrow.** Say two numbers on the way to school, 39 and 14, and ask only one thing: does Boris have to get up? The answer to the sum can wait.
+**Tomorrow.** Say two numbers on the way to school: 39 rods lie there, and Greta wants 14. Ask only if Boris has to get up. Then ask the same for 42 and 17. For the first pair he may sit, and for the second he must get up. Nobody has to work out the sums.
 
 ## History notes
 
-**Take away had two feet.** In London there is a long roll of papyrus from Egypt. A scribe wrote it more than three thousand five hundred years ago, and it is full of sums. In one of them he wrote no word for "add" and no word for "take away". He drew a pair of legs. Legs that went one way meant "add", and legs that went the other way meant "take away". So on his roll the numbers came and went on foot, as the six loose rods go to Greta.
+**Take away had two feet.** In London there is a long roll of papyrus from Egypt. A scribe wrote it more than three thousand five hundred years ago, and it is full of sums. In one of them he wrote no word for "add" and no word for "take away". He drew a pair of legs. Legs that went one way meant "add", and legs that went the other way meant "take away". So in his sums the numbers could walk.
 
 *Source: T. Eric Peet, "The Rhind Mathematical Papyrus", 1923, page 14 and problem 28, archive.org, opened on 1 January 2027.*
