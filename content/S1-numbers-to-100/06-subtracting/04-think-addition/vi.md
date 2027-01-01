@@ -1,7 +1,7 @@
 ---
 title: Mời các bạn đội mũ
 form: 2
-quote: "Lúc đi, tôi ngồi trên đầu một ông. Lúc về, có con mèo ngồi trong tôi."
+quote: "Lúc đi, tôi ngồi trên đầu một cô. Lúc về, có con mèo ngồi trong tôi."
 by: "Một chiếc mũ vàng"
 ---
 
@@ -70,7 +70,7 @@ Cả buổi, người chạy ra, người chạy vào. Nhưng trước sau vẫn
 | Cứ xoay, cứ nhảy!
 :::
 
-Cuối buổi, mọi người ngồi cả xuống cỏ ăn canh. Một bạn bỏ mũ ra, đặt bên cạnh. Euclid đi một vòng quanh chiếc mũ. Chú mèo thò một chân vào thử. Rồi chú xoay hai vòng trong mũ và ngồi xuống.
+Cuối buổi, mọi người ngồi cả xuống cỏ ăn canh. Một cô bỏ mũ ra, đặt bên cạnh. Euclid đi một vòng quanh chiếc mũ. Chú mèo thò một chân vào thử. Rồi chú xoay hai vòng trong mũ và ngồi xuống.
 
 ![Bây giờ mũ của ai?](figs/07-vi.svg)
 

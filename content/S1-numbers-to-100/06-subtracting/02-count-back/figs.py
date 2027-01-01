@@ -91,12 +91,12 @@ def draw(lang, t, num):
     s = shore()
     line_of_flags(s, line, HANG_1)
     gust(s, [(604, 156, -1), (470, 226, -1), (604, 250, -1)])
-    flying = {9: (462, 196, 30), 8: (350, 160, 16)}
+    flying = {9: (462, 196, 30), 8: (338, 179, 8)}
     assert set(flying) == set(FIRST)
     for n, (x, y, turn) in flying.items():
         s.add(flag(n, x, y, turn, peg=False))
     s.add(crate(530, ground, 1.05), guest('farlo', 553, ground - 48, .96, -1, 40))
-    s.add(kit.person('oliver', 300, ground, 1.15, 1, -8), basket(322, ground - 86, 1.2), kit.person('alice', 190, ground, 1.15, 1, 50), kit.cat(428, ground, 1.05, '#26241f'))
+    s.add(kit.person('oliver', 300, ground, 1.15, 1, -8), basket(322, ground - 77, 1.2), kit.person('alice', 190, ground, 1.15, 1, 50), kit.cat(428, ground, 1.05, '#26241f'))
     s.save('02', lang, t['first'])
 
     # 3: the jumps back

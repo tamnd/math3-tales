@@ -105,9 +105,9 @@ def draw(lang, t, num):
     s.line(0, ground, 700, ground, DARK, 2)
     line_of_flags(s, 104, FLAGS)
     s.add(guest('farlo', 552, ground, 1.15, -1, -4), rim(508, ground - 62, 1, 1), basket(508, ground - 62, 1))
-    s.add(kit.person('oliver', 104, ground, 1.15, 1), kit.person('alice', 176, ground, 1.15, 1, 50), cat_in_hat(300, ground + 4, .62))
+    s.add(kit.person('oliver', 104, ground, 1.15, 1), kit.person('alice', 176, ground, 1.15, 1, 50), cat_in_hat(294, ground + 4, .62))
     for k in range(3):
-        rope_ring(s, 430, ground + 8 - 11 * k, 44 - 3 * k, 13, .8)
+        rope_ring(s, 438, ground + 8 - 11 * k, 44 - 3 * k, 13, .8)
     s.poly([(200, 404), (410, 404), (418, 418), (192, 418)], fill='#e3bf8a', stroke=DARK, width=2)
     s.line(214, 411, 396, 411, DARK, 1)
     s.save('01', lang, t['left'])

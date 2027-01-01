@@ -1,7 +1,7 @@
 ---
 title: Hats May Dance
 form: 2
-quote: "I came on the head of a gentleman. I went home with a cat."
+quote: "I came on the head of a lady. I went home with a cat."
 by: "A yellow hat"
 ---
 
@@ -68,7 +68,7 @@ There have been a lot of comings and goings today. But they were the same seven 
 | Bare heads to soup, and it's three in the air.
 :::
 
-In the end everybody sits on the grass and eats. One dancer puts his hat down beside him. Euclid walks round the hat. He tries it with one paw. Then he turns about in it twice and sits down.
+In the end everybody sits on the grass and eats. One dancer puts her hat down beside her. Euclid walks round the hat. He tries it with one paw. Then he turns about in it twice and sits down.
 
 ![Whose hat is it now?](figs/07-en.svg)
 
