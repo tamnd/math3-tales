@@ -1,42 +1,45 @@
-"""Checks each number of N2 2.4: the old snow at the post, the straight ways, the bent way, the puzzles and the play."""
+"""The numbers of N2 2.4: the old wall behind the house, the straight ways to the post, the way of the goat, and the ground before the house."""
 from fractions import Fraction as F
-from math import cos, pi, sin
+from math import cos, hypot, pi, sin
 
 
-def snow(x, y):
-    """The height in metres. x and y count tens of metres from the post, and south of the rope the ground is bare."""
-    return F(0) if y <= 0 else F(x)*x*y/(F(x)**4+F(y)*y)
+def wall(x, y):
+    """The height of the ground behind the house. The post itself is at the height 0."""
+    return x * y ** 2 / (x ** 2 + y ** 4) if (x, y) != (0, 0) else 0
 
 
-# the table: metres to the east of the post, and the height in centimetres on the flat, the middle and the steep way
-rows = []
-for metres in (F(10), F(5), F(5, 2), F(1), F(1, 10)):
-    x = metres/10
-    rows.append([round(float(100*snow(x, m*x)), 1) for m in (F(1, 2), F(1), F(2))])
-assert rows == [[40.0, 50.0, 40.0], [50.0, 40.0, 23.5], [40.0, 23.5, 12.3], [19.2, 9.9, 5.0], [2.0, 1.0, 0.5]]
-for m in (F(1, 2), F(1), F(2)):  # on each straight way there is one hump of half a metre, and it stands at x = m
-    assert snow(m, m*m) == F(1, 2) and all(snow(F(k, 40), m*F(k, 40)) <= F(1, 2) for k in range(1, 200))
-assert [(10*m, 10*m*m) for m in (F(1), F(1, 2), F(1, 4))] == [(10, 10), (5, F(5, 2)), (F(5, 2), F(5, 8))]
-assert all(snow(F(1, n), F(1, n*n)) == F(1, 2) for n in range(1, 60))  # the bent way
-assert 160-120 == 40 and 120+50 == 170  # salt, goat, and the goat on the ridge
-assert (F(1, 10)**2*10, F(1, 100)**2*10) == (F(1, 10), F(1, 1000))  # one metre east: 10 cm north; 10 cm east: 1 mm north
-# where the ridge is at least 40 centimetres high it lies between y = x*x/2 and y = 2*x*x
-assert snow(F(1, 10), F(1, 200)) == snow(F(1, 10), F(2, 100)) == F(2, 5)
-
-# the puzzles
-assert all(abs(F(x*x*y, x*x+y*y)) <= abs(y) for x in range(1, 30) for y in range(-20, 21))
-assert F(1*1, 1+1) == F(1, 2) and F(2, 5) == F(2*1, 1+4)
-assert snow(-1, 1) == F(1, 2)
+def front(x, y):
+    """The height of the ground before the house."""
+    return x ** 2 * y / (x ** 2 + y ** 2) if (x, y) != (0, 0) else 0
 
 
-# the play: three drifts, the value at the end of a straight way y = mx and of a bent way y = c*x*x
-def end(f, way): return f(1e-7, way(1e-7))  # noqa: E302
+def straight(m, x):
+    return m ** 2 * x / (1 + m ** 4 * x ** 2)
 
 
-DRIFTS = [lambda x, y: x*x*y/(x**4+y*y), lambda x, y: x*x*y/(x*x+y*y), lambda x, y: x*y/(x*x+y*y)]
-for m in (.25, .5, 1, 2, 4):
-    st, be = [round(end(f, lambda x, m=m: m*x), 3) for f in DRIFTS], [round(end(f, lambda x, m=m: m*x*x), 3) for f in DRIFTS]
-    good = .5 <= m <= 2
-    assert st[:2] == [0, 0] and (st[2] >= .4) == good and be[1:] == [0, 0] and (be[0] >= .4) == good
-assert all(abs(DRIFTS[1](r*cos(k*pi/20), r*sin(k*pi/20))) <= r for r in (1, .1, .01) for k in range(40))
-print('N2 2.4: all numbers are right')
+STEPS = [F(1), F(1, 10), F(1, 100), F(1, 1000), F(1, 10000)]
+OLIVER = {m: [float(wall(x, m * x)) for x in STEPS] for m in (1, 2, 10)}
+GOAT = [(F(4), F(2)), (F(1), F(1)), (F(1, 4), F(1, 2)), (F(1, 100), F(1, 10))]
+
+
+if __name__ == '__main__':
+    shown = {m: [round(h, 4) for h in row] for m, row in OLIVER.items()}
+    assert shown == {1: [.5, .099, .01, .001, .0001], 2: [.2353, .3448, .0399, .004, .0004], 10: [.01, .099, .5, .099, .01]}
+    assert all(wall(x, m * x) == straight(m, x) for m in (1, 2, 10, -3, F(1, 2)) for x in STEPS)
+    assert all(wall(x, 0) == 0 == wall(0, x) for x in STEPS)
+    # a straight way is never higher than m^2 x, and it crosses the crest at x = 1/m^2
+    assert all(abs(straight(m, s * x)) <= m ** 2 * x for m in range(-9, 10) for x in STEPS for s in (1, -1))
+    assert all(wall(F(1, m ** 2), F(1, m)) == F(1, 2) for m in range(1, 9))
+    # the crest, the ditch, and nothing is higher than the crest
+    assert all(wall(x, y) == F(1, 2) and wall(-x, y) == -F(1, 2) and x == y ** 2 for x, y in GOAT)
+    assert [round(hypot(x, y), 2) for x, y in GOAT] == [4.47, 1.41, .56, .1]
+    assert all(abs(wall(F(a, 10), F(b, 10))) <= F(1, 2) for a in range(-30, 31) for b in range(-30, 31))
+    # the ground before the house: never higher than the distance
+    assert all(abs(front(F(a, 10), F(b, 10))) <= abs(F(b, 10)) for a in range(-30, 31) for b in range(-30, 31))
+    assert all(abs(front(r * cos(t), r * sin(t)) - r * cos(t) ** 2 * sin(t)) < 1e-12 for r in (.1, 2, 5) for t in (k * pi / 20 for k in range(40)))
+    assert front(3, 4) == 36 / 25 == 1.44 and front(F(3, 100), F(4, 100)) == F(144, 10000)
+    # the questions
+    assert all(abs(F(a) ** 3 / (F(a) ** 2 + F(b) ** 2)) <= abs(a) for a in range(-9, 10) for b in range(1, 10))
+    spread = [(x ** 2 - y ** 2) / (x ** 2 + y ** 2) for x, y in ((1, 0), (.1, 0), (0, 1), (0, .1))]
+    assert spread == [1, 1, -1, -1]
+    print('ok')

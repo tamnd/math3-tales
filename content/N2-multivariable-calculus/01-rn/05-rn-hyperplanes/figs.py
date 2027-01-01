@@ -1,112 +1,197 @@
-"""The pictures of N2 1.5. The angle of the slope, both poles and the arrow are the numbers of sums.py."""
-from math import acos, cos, pi, radians, sin, tan
+"""The six pictures of N2 1.5, drawn from the numbers in sums.py."""
+import math
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import CORNERS, CROW, HUT, MORE, PLACE, WALL, WALL_NUMBER, foot
 
-FUR, FROST = '#8a7768', '#c3c8cc'
-
-
-def folk(x, y, s, look, h, w, coat, arm, hair, back='', front=''):
-    """A person of this chapter in a winter coat: h is the height, w the half width, arm the place of the hand."""
-    top, (ax, ay) = -h + 17, arm
-    g = back + '<path d="M-7 -20 V-4 H1 M7 -20 V-4 H15" fill="none" stroke="#4b3a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M{-w*.75:.0f} {top+21} H{w*.75:.0f} L{w} -18 H{-w} Z" fill="{coat}" stroke="{coat}" stroke-width="8" stroke-linejoin="round"/>' + front
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{coat}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="{top}" r="15" fill="{SKIN}"/><g transform="translate(0 {top})">{hair}</g><circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def sevlumma(x, y, s=1.0, look=1, arm=(30, -52)):
-    """The mapmaker: small, frost in her hair, and a roll of paper on her back like a quiver."""
-    back = f'<g transform="translate(-13 -48) rotate(-24)"><rect x="-7" y="-52" width="14" height="74" rx="3" fill="#fff" stroke="{INK}" stroke-width="1.3"/><ellipse cx="0" cy="-52" rx="7" ry="3" fill="{SOFT}" stroke="{INK}"/></g>'
-    hair = f'<path d="M-14 7 C-22 -8 -12 -20 0 -18 C10 -20 16 -12 14 -6 C6 -8 -4 -9 -9 -6 C-9 2 -10 6 -14 7 Z" fill="{FROST}"/><circle cx="-13" cy="-12" r="8" fill="{FROST}"/>'
-    hair += ''.join(f'<circle cx="{a}" cy="{b}" r="1.5" fill="#fff"/>' for a, b in ((-15, -15), (-10, -9), (-3, -14), (4, -14), (9, -11), (-12, 1))) + f'<path d="M4 6 q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    front = f'<path d="M-12 -70 H11" stroke="{RED}" stroke-width="7" stroke-linecap="round"/><path d="M-10 -68 L-14 -46" stroke="{RED}" stroke-width="6" stroke-linecap="round"/>'
-    return folk(x, y, s, look, 106, 13, '#2f6b63', arm, hair, back, front)
-
-
-def clearer(x, y, s=1.0, look=1, up=False):
-    """A snow clearer of the railway: flat cap, sash, and a shovel that he holds level or upright."""
-    hair = '<path d="M-15 -4 C-14 -20 12 -20 15 -5 Z" fill="#26365e"/><path d="M8 -5 H22" stroke="#26365e" stroke-width="4" stroke-linecap="round"/>' + f'<path d="M3 7 H11" stroke="{INK}" stroke-width="1.4"/>'
-    front = f'<path d="M-9 -84 L13 -30" stroke="{GOLD}" stroke-width="6"/>'
-    shovel = '<g transform="translate(26 -58)">' + ('<path d="M0 34 V-40" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/><path d="M-11 -68 H11 V-46 Q0 -34 -11 -46 Z" fill="#7d8790"/>' if up else '<path d="M-24 4 L30 -2" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/><path d="M28 -14 L54 -16 V10 L30 10 Q24 -2 28 -14 Z" fill="#7d8790"/>') + '</g>'
-    return folk(x, y, s, look, 124, 14, '#36508a' if up else '#5b6f9a', (26, -58), hair) + f'<g transform="translate({x} {y}) scale({s*look} {s})">{front}{shovel}</g>'
+TEXT = {
+    'en': dict(
+        east='east', north='north', up='up', pole='pole', high='height {}', before='as it was', after='as Oliver left it', read='read from the pole', snow='snow', string='string', hut='hut', wall='wall', shadow='shadow',
+        plan='the plan', near='allowed', total='together {}',
+        road=[('Start and arrows', 'many lines for one slope'), ('One pole', 'square to all arrows'), ('One number', 'x + 2y + 2z = 6'),
+              ('Sky or rock', 'the sign of the difference'), ('The distance', 'the same shadow each time'), ('Any number', 'one direction is taken')],
+        titles=['The slope as a triangle between (6, 0, 0), (0, 3, 0) and (0, 0, 3) with the pole from (2, 1, 1) to (3, 3, 3) and marks for the right angles between it and two arrows in the slope, and the same places seen from above with the lines of height 0, 1 and 2',
+                'Two cuts through the slope: a pole square to the snow, and an upright pole with a level dashed line and a bench on it',
+                'A cut through the slope with the crow on the tip of the pole, the pole of length 3 and the hanging string of length 4.5',
+                'The line 3x + 4y = 12, the hut at (4, 3), the foot (2.56, 1.08) and two other ways to the hut from (4, 0) and (0, 3)',
+                'Bars for the four mules: the plan 1, 2, 3, 4 and the allowed plan −1, 0, 1, 2',
+                'Six boxes: start and arrows, one pole, one number, sky or rock, the distance, any number of directions']),
+    'vi': dict(
+        east='đông', north='bắc', up='lên cao', pole='sào', high='cao {}', before='lúc đầu', after='sau khi Oliver sửa', read='đọc từ cây sào', snow='tuyết', string='sợi dây', hut='nhà gỗ', wall='tường', shadow='bóng',
+        plan='kế hoạch', near='được phép', total='tổng {}',
+        road=[('Điểm đầu, mũi tên', 'nhiều dòng cho một sườn'), ('Một cây sào', 'vuông góc mọi mũi tên'), ('Một con số', 'x + 2y + 2z = 6'),
+              ('Trời hay đá', 'dấu của phần chênh'), ('Khoảng cách', 'bóng lần nào cũng thế'), ('Số hướng bất kỳ', 'một hướng bị lấy đi')],
+        titles=['Sườn dốc là tam giác giữa (6; 0; 0), (0; 3; 0) và (0; 0; 3) với cây sào từ (2; 1; 1) tới (3; 3; 3) và dấu góc vuông giữa nó với hai mũi tên trong sườn dốc, và cũng các điểm ấy nhìn từ trên xuống với các đường cao 0, 1 và 2',
+                'Hai lát cắt của sườn dốc: cây sào vuông góc với tuyết, và cây sào đứng thẳng với đường nét đứt nằm ngang có chiếc ghế băng',
+                'Lát cắt của sườn dốc với con quạ trên ngọn sào, cây sào dài 3 và sợi dây buông dài 4,5',
+                'Đường thẳng 3x + 4y = 12, nhà gỗ ở (4; 3), chân đường vuông góc (2,56; 1,08) và hai đường khác tới nhà từ (4; 0) và (0; 3)',
+                'Các cột cho bốn con la: kế hoạch 1, 2, 3, 4 và kế hoạch được phép −1, 0, 1, 2',
+                'Sáu ô: điểm đầu và mũi tên, một cây sào, một con số, trời hay đá, khoảng cách, số hướng bất kỳ']),
+}
+ROOT = math.sqrt(5)
 
 
-
-SNOW, SKY, DEEP = '#f7fafb', '#cfe3ee', '#dbe7ee'
-W = acos(8/9)
-def bold(x, y, s, size=18, c=INK, anchor='middle'): return text(x, y, s, size, c, anchor, 'font-weight="bold"')
-def note(x, y, s, size=16, c=INK, anchor='middle'): return text(x, y, s, size, c, anchor)
-def sit(x, y, s=1.0): return cat(x, y, s)
+def pair(v, num):
+    return '(' + ('; ' if num(.5) == '0,5' else ', ').join(num(float(x)) for x in v) + ')'
 
 
-# ---- 1: the empty slope
-X0, Y0 = 210, 404
-def snow(x): return Y0-(x-X0)*tan(W)
-b = [f'<rect width="800" height="450" fill="{SKY}"/>', '<path d="M0 214 Q60 176 120 196 Q190 160 262 190 Q330 172 380 214 L470 262 V300 H0 Z" fill="#fff"/><path d="M0 262 L70 224 L150 246 L232 218 L330 262 L420 300 V410 H0 Z" fill="#b9c6cf"/>']
-b += [f'<path d="M0 {Y0} H{X0} L800 {snow(800):.1f} V450 H0 Z" fill="{SNOW}" stroke="#b9c6cf" stroke-width="2.5"/>']
-b += [f'<path d="M{x} {snow(x)+30:.1f} l{26*cos(W):.1f} {-26*sin(W):.1f}" stroke="#dfe8ed" stroke-width="4" stroke-linecap="round"/>' for x in (330, 420, 505, 585, 660, 735)]
-b += [f'<g transform="translate(300 {snow(300):.1f}) rotate({-W*180/pi:.1f})"><path d="M-17 -3 Q-8 -9 0 -4 T18 -5 V5 Q8 9 0 4 T-17 6 Z" fill="{RED}"/></g>']
-ox = 478
-for dx in (-44, -30, -16, 16, 30): b += [f'<ellipse cx="{ox+dx}" cy="{snow(ox+dx)+1:.1f}" rx="4.5" ry="3" fill="#7f95a3" transform="rotate({-W*180/pi:.1f} {ox+dx} {snow(ox+dx)+1:.1f})"/>']
-b += [line(ox, snow(ox)+3, ox, snow(ox)-108, WOOD, 6), f'<rect x="{ox-14}" y="{snow(ox)-74:.1f}" width="8" height="34" rx="4" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/><circle cx="{ox-10}" cy="{snow(ox)-57:.1f}" r="2.6" fill="{PAPER}"/>']
-b += [person('oliver', 532, snow(532)+3, 1.1, -1, 14), person('alice', 626, snow(626)+3, 1.1, -1, 20), cat(722, snow(722)+4, .9)]
-b += [f'<ellipse cx="596" cy="{snow(626)-46:.1f}" rx="17" ry="10" fill="#e3b778" stroke="#8d6a45" stroke-width="2.4" transform="rotate(-24 596 {snow(626)-46:.1f})"/>']
-b += [person('abel', 178, Y0+18, 1.1, 1, 10), sevlumma(116, Y0+18, 1.1), clearer(34, Y0+18, 1.0)]
-save('5-slope.svg', 800, 450, b, 'A smooth white slope with a red rag on it. A boy holds a pole upright, a girl beside him holds a slice of bread')
+def corner(s, p, u, v, size=12):
+    def unit(q):
+        n = math.dist(p, q)
+        return (q[0] - p[0]) / n * size, (q[1] - p[1]) / n * size
+    a, b = unit(u), unit(v)
+    s.poly([(p[0] + a[0], p[1] + a[1]), (p[0] + a[0] + b[0], p[1] + a[1] + b[1]), (p[0] + b[0], p[1] + b[1])], stroke=INK, width=1.5, closed=False)
 
-# ---- 2: two ways and the arrow, seen from the south-west and from above
-A, H, K = radians(24), radians(24), 40
-def see(p, o=(232, 330)):
-    e, n, u = p
-    return o[0]+K*(e*cos(A)+n*sin(A)), o[1]-K*(u*cos(H)+(n*cos(A)-e*sin(A))*sin(H))
-def way(p, q, c, w, h=16): return arrow(*see(p), *see(q), c, w, h)
-def path(ps, fill, c='none', w=2.0, extra=''): return '<path d="M'+' L'.join('{:.1f} {:.1f}'.format(*see(p)) for p in ps)+f' Z" fill="{fill}" stroke="{c}" stroke-width="{w}" {extra}/>'
-b = [path([(-2, -3, -1.75), (11.6, -3, -.05), (11.6, 4, 3.45), (-2, 4, 1.75)], '#e8f0f4', '#9fb2be', 2.5)]
-b += [line(*see((s-1, -3, (s-1)/8-1.5)), *see((s-1, 4, (s-1)/8+2)), '#d9e4ea', 1.6) for s in range(12)]
-b += [line(*see((0, 0, 0)), *see((8, 0, 0)), INK, 1.8, 'stroke-dasharray="5 5"'), line(*see((8, 0, 0)), *see((8, 0, 1)), INK, 1.8, 'stroke-dasharray="5 5"')]
-b += [way((0, 0, 0), (8, 0, 1), GREEN, 6, 18), way((0, 0, 0), (0, 2, 1), GREEN, 6, 18), way((0, 0, 0), (-1, -4, 8), BLUE, 7, 22)]
-for d in ((8/65**.5, 0, 1/65**.5), (0, 2/5**.5, 1/5**.5)):
-    n, s = (-1/9, -4/9, 8/9), .62
-    p, q, r = tuple(s*x for x in d), tuple(s*(x+y) for x, y in zip(d, n, strict=True)), tuple(s*x for x in n)
-    b += ['<path d="M{:.1f} {:.1f} L{:.1f} {:.1f} L{:.1f} {:.1f}" fill="none" stroke="{}" stroke-width="2.6"/>'.format(*see(p), *see(q), *see(r), INK)]
-b += [f'<circle cx="232" cy="330" r="7" fill="{RED}"/>', bold(190, 336, 'red rag', 16, RED)]
-x, y = see((8, 0, 1)); b += [bold(x+12, y+18, '(8, 0, 1)', 19, GREEN, 'start'), note(see((4, 0, 0))[0]-6, see((4, 0, 0))[1]+24, '8 to the east', 16), note(x+12, y+40, '1 up', 16, INK, 'start')]
-x, y = see((0, 2, 1)); b += [bold(x+14, y-8, '(0, 2, 1)', 19, GREEN, 'start'), note(x+14, y-30, '2 to the north, 1 up', 16, INK, 'start')]
-x, y = see((-1, -4, 8)); b += [bold(x+26, y+16, '(−1, −4, 8)', 22, BLUE, 'start'), note(x+34, y+40, 'square to both, and 9 long', 16, INK, 'start')]
-save('5-arrow.svg', 760, 480, b, 'A slope with two arrows that lie in the snow, one to the east and one to the north, and a long arrow that stands square on both')
 
-# ---- 3: the slope from the side
-k, sx, sy = 118, 452, 372
-ux, uy, nx, ny = cos(W), -sin(W), -sin(W), -cos(W)       # up the slope and out of the snow
-fx, fy = sx+2*k*nx, sy+2*k*ny
-def top(t): return fx+t*k*ux, fy+t*k*uy
-(l, m), (r, q) = top(-3.6), top(4.2)
-b = [f'<rect width="760" height="470" fill="{SKY}"/><path d="M{l:.1f} {m:.1f} L{r:.1f} {q:.1f} V470 H{l:.1f} Z" fill="{SNOW}" stroke="#9fb2be" stroke-width="3"/>']
-b += [f'<path d="M{sx-.2*k:.1f} {sy} h{.4*k:.1f} V470 h{-.4*k:.1f} Z" fill="#8b98a3" stroke="{INK}" stroke-width="2.4"/>', bold(sx, sy+50, '1', 30, PAPER)]
-b += [line(sx, sy-2.25*k, sx, sy-.15*k, RED, 9), line(fx+.1*k*nx, fy+.1*k*ny, sx, sy, BLUE, 9)]
-b += [f'<path d="M{fx+17*ux:.1f} {fy+17*uy:.1f} l{-17*nx:.1f} {-17*ny:.1f} l{-17*ux:.1f} {-17*uy:.1f}" fill="none" stroke="{INK}" stroke-width="2.6"/>']
-b += [line(sx+34, sy-.15*k, sx+34, sy, RED, 3), line(sx+27, sy-.15*k, sx+41, sy-.15*k, RED, 3), line(sx+27, sy, sx+41, sy, RED, 3), bold(sx+50, sy-3, '15 cm short', 17, RED, 'start')]
-b += [bold(sx+16, sy-1.2*k, 'straight down: 2.25 m', 18, RED, 'start'), bold((fx+sx)/2-20, (fy+sy)/2+18, 'square: 2 m', 18, BLUE, 'end')]
-px, py = top(.52); b += [f'<g transform="rotate({-W*180/pi:.1f} {px:.1f} {py:.1f})">'+bold(px+8, py-14, '1.03 m', 17)+'</g>', note(30, 40, 'The pole is 2.10 m long.', 18, INK, 'start')]
-save('5-section.svg', 760, 470, b, 'The slope from the side. A pole that goes straight down stops 15 centimetres above the stone, a pole that stands square to the snow reaches it')
+def crow(s, x, y):
+    """The crow, with its feet at (x, y)."""
+    s.path(f'M{x - 20} {y - 8}q10 -14 22 -14q6 -8 13 -3l7 4l-7 2q-2 15 -18 16z', INK)
+    s.line(x, y - 4, x, y, INK, 2), s.line(x + 4, y - 4, x + 3, y, INK, 2)
 
-# ---- 4: stone one
-b = [f'<rect width="800" height="440" fill="{SKY}"/><path d="M0 150 Q90 96 190 128 Q300 84 420 122 Q520 92 640 126 Q720 104 800 132 V210 H0 Z" fill="#fff"/><path d="M0 206 L110 172 L240 198 L380 168 L520 200 L660 174 L800 204 V300 H0 Z" fill="#b9c6cf"/>']
-b += [f'<path d="M0 262 Q200 236 400 246 T800 236 V440 H0 Z" fill="{SNOW}"/>', '<path d="M640 238 Q650 270 700 290 Q760 312 800 316 V356 Q730 350 676 318 Q622 288 614 240 Z" fill="#9cc7de" stroke="#5b9dbd" stroke-width="2.5"/><path d="M646 262 q12 18 34 28 M700 306 q26 14 52 18" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>']
-b += ['<path d="M176 262 L520 262 L488 412 H212 Z" fill="#c4dbe8" stroke="#8fb2c6" stroke-width="3"/><path d="M190 326 H506 M200 370 H498" stroke="#aecbdb" stroke-width="2.4"/>']
-b += [f'<path d="M330 296 h58 v116 h-58 Z" fill="#8b98a3" stroke="{INK}" stroke-width="2.6"/><path d="M330 296 l12 -12 h58 l-12 12 Z" fill="#aab6bf" stroke="{INK}" stroke-width="2.4"/><path d="M388 296 l12 -12 v116 l-12 12 Z" fill="#74818c" stroke="{INK}" stroke-width="2.4"/>', bold(359, 364, '1', 40, PAPER)]
-b += [line(424, 412, 424, 206, WOOD, 7), sevlumma(276, 410, 1.12, 1, (34, -72)), person('oliver', 580, 330, 1.12, 1, 24), person('alice', 112, 340, 1.12, 1, 20), cat(486, 256, .85)]
-b += ['<g transform="translate(150 280) rotate(-8)"><rect x="-17" y="-13" width="34" height="25" rx="2" fill="#7a5230" stroke="#3b3a36" stroke-width="2"/><path d="M-13 -9 H13 V8 H-13 Z" fill="#fff"/><path d="M0 -9 V8 M-10 -4 H-3" stroke="#3b3a36" stroke-width="1.4"/></g>']
-b += [f'<path d="M{x} {y} q22 -9 44 0 t44 0" fill="none" stroke="#6f93a8" stroke-width="3.4" stroke-linecap="round"/>' for x, y in ((440, 60), (520, 84), (560, 44))]
-b += [arrow(650, 64, 730, 64, '#6f93a8', 5, 18), note(690, 96, 'east', 17)]
-save('5-stone.svg', 800, 440, b, 'A square grey stone with a one on it stands in a pit in the snow. The mapmaker stands beside it, a girl holds a brown book, and a stream runs away on the right')
 
-# ---- the play
-b, k, sx, sy = [f'<rect width="400" height="190" fill="{SKY}"/>'], 56, 214, 164
-fx, fy = sx+2*k*nx, sy+2*k*ny
-(l, m), (r, q) = top(-4.5), top(5.5)
-b += [f'<path d="M{l:.1f} {m:.1f} L{r:.1f} {q:.1f} V190 H{l:.1f} Z" fill="{SNOW}" stroke="#9fb2be" stroke-width="2.4"/>', line(*top(1.6), sx, sy, RED, 5, 'stroke-dasharray="7 6"'), line(fx+.3*k*nx, fy+.3*k*ny, sx, sy, BLUE, 6)]
-b += [f'<rect x="{sx-12}" y="{sy}" width="24" height="26" fill="#8b98a3" stroke="{INK}" stroke-width="2"/>', bold(sx+66, sy-14, 'clack?', 18)]
-save('play-still.svg', 400, 190, b, 'A slope of snow from the side, a stone below it and two poles that point at the stone')
+def bench(s, x, y):
+    s.line(x - 22, y - 13, x + 22, y - 13, INK, 4), s.line(x - 16, y - 12, x - 16, y - 1, INK, 3), s.line(x + 16, y - 12, x + 16, y - 1, INK, 3)
+
+
+def slope(t, num):
+    s = Sheet(700, 400)
+    az, el = math.radians(-32), math.radians(35)
+
+    def at(x, y, z):
+        right, near = y * math.cos(az) - x * math.sin(az), x * math.cos(az) + y * math.sin(az)
+        return 84 + 52 * right, 204 - 52 * (z * math.cos(el) - near * math.sin(el))
+
+    def square(u):
+        """The mark of the right angle at the foot of the pole, drawn in space."""
+        a, b = (tuple(.45 * c / math.hypot(*v) for c in v) for v in ((1, 2, 2), u))
+        s.poly([at(*(PLACE[i] + w[i] for i in range(3))) for w in (a, tuple(a[i] + b[i] for i in range(3)), b)], stroke=INK, width=1.5, closed=False)
+    for q, name, dx, dy, side in (((6.9, 0, 0), 'east', 12, 4, 'start'), ((0, 4, 0), 'north', 8, 4, 'start'), ((0, 0, 3.9), 'up', 0, -8, 'middle')):
+        s.arrow(*at(0, 0, 0), *at(*q), GREY, 2, head=10)
+        s.text(at(*q)[0] + dx, at(*q)[1] + dy, t[name], at=side, size=15)
+    s.poly([at(*q) for q in CORNERS], BLUE, BLUE, 2, opacity=.22)
+    for z in (1, 2):
+        s.line(*at(6 - 2 * z, 0, z), *at(0, 3 - z, z), BLUE, 1.3)
+    s.arrow(*at(*PLACE), *at(0, 2, 1), INK, 2.5), s.arrow(*at(*PLACE), *at(2, 2, 0), INK, 2.5)
+    s.arrow(*at(*PLACE), *at(*CROW), ORANGE, 5, head=15)
+    square((-2, 1, 0)), square((0, 1, -1))
+    s.dot(*at(*PLACE), INK, 5)
+    for q, dx, dy, side in (((6, 0, 0), -12, 8, 'end'), ((0, 3, 0), -2, -24, 'middle'), ((0, 0, 3), -8, 4, 'end')):
+        s.dot(*at(*q), BLUE, 4)
+        s.text(at(*q)[0] + dx, at(*q)[1] + dy, pair(q, num), at=side, size=14)
+    s.text(at(*PLACE)[0] - 8, at(*PLACE)[1] + 14, 'p', bold=True, at='end')
+    s.text(at(0, 2, 1)[0] - 12, at(0, 2, 1)[1] + 12, 'u', bold=True), s.text(at(2, 2, 0)[0] + 12, at(2, 2, 0)[1] + 12, 'v', bold=True)
+    s.text(at(*CROW)[0] + 6, at(*CROW)[1] - 8, pair(CROW, num), size=14)
+    s.text(at(2.6, 2.2, 2.2)[0] + 4, at(2.6, 2.2, 2.2)[1] + 20, t['pole'], at='start', bold=True)
+    p = s.plane(445, 320, 32, (0, 6), (0, 4), names=(t['east'], t['north']), num=num)
+    for z in range(3):
+        s.line(*p(6 - 2 * z, 0), *p(0, 3 - z), BLUE, 2)
+    for z, (x, y) in enumerate(((5, .5), (3, .5), (1, .5))):
+        s.text(p(x, y)[0] + 7, p(x, y)[1] - 3, num(z), BLUE, at='start', size=14, bold=True)
+    s.arrow(*p(2, 1), *p(0, 2), INK, 2.5), s.arrow(*p(2, 1), *p(2, 2), INK, 2.5)
+    s.arrow(*p(2, 1), *p(3, 3), ORANGE, 5, head=14)
+    s.dot(*p(2, 1), INK, 5)
+    s.text(p(2, 1)[0] - 2, p(2, 1)[1] + 20, 'p', bold=True), s.text(p(0, 2)[0] + 16, p(0, 2)[1] - 2, 'u', bold=True), s.text(p(2, 2)[0] - 11, p(2, 2)[1] + 20, 'v', bold=True)
+    s.text(p(3, 3)[0] + 8, p(3, 3)[1] - 4, pair((3, 3), num), at='start', size=15)
+    return s
+
+
+def side(s, x0, y0, u, w0, w1):
+    """The cut along the direction in which the slope falls: w squares forward, height 3 - w * root 5 / 2."""
+    def at(w, z):
+        return x0 + u * w, y0 - u * z
+    ground = [at(w0, 3 - w0 * ROOT / 2), at(w1, 3 - w1 * ROOT / 2)]
+    s.poly([*ground, (ground[0][0], ground[1][1])], GREY, None, 0, opacity=.18)
+    s.line(*ground[0], *ground[1], BLUE, 4)
+    return at
+
+
+def repair(t, num):
+    s = Sheet(700, 330)
+    for x0, name in ((20, 'before'), (380, 'after')):
+        at = side(s, x0, 222, 48, 0, 4.6)
+        s.text(x0 + 130, 24, t[name], bold=True)
+        w, z = 4 / ROOT, 1
+        if name == 'before':
+            tip = at(w + ROOT, 3)
+            corner(s, at(w, z), tip, at(w + 1, z - ROOT / 2), 14)
+            s.text(tip[0] + 8, tip[1] + 16, pair((1, 2, 2), num), at='start')
+        else:
+            tip = at(w, 4)
+            s.line(*at(-.2, z), *at(5.6, z), INK, 2.5, '8 6')
+            corner(s, at(w, z), tip, at(w + 1, z), 14)
+            bench(s, *at(4.3, z))
+            s.text(at(5.6, z)[0], at(5.6, z)[1] + 22, t['read'], at='end', size=15)
+            s.text(tip[0] + 14, tip[1] + 16, pair((0, 0, 3), num), at='start')
+        s.arrow(*at(w, z), *tip, ORANGE, 5, head=15)
+        s.dot(*at(w, z), INK, 5)
+        s.text(at(1, -1.3)[0], at(1, -1.3)[1], t['snow'], BLUE, bold=True)
+    return s
+
+
+def string(t, num):
+    s = Sheet(700, 340)
+    at = side(s, 170, 200, 54, -.4, 4.9)
+    w, z = 4 / ROOT, 1
+    tip, below = at(w + ROOT, 3), at(w + ROOT, -1.5)
+    s.line(*at(w, z), *tip, ORANGE, 7)
+    s.line(*tip, *below, INK, 2, '7 5')
+    s.dot(*below, INK, 7), s.dot(*at(w, z), INK, 5)
+    corner(s, at(w, z), tip, at(w + 1, z - ROOT / 2), 14)
+    crow(s, *tip)
+    s.text((at(w, z)[0] + tip[0]) / 2 - 10, (at(w, z)[1] + tip[1]) / 2 - 10, f"{t['pole']} 3", bold=True, at='end')
+    s.text(tip[0] + 14, (tip[1] + below[1]) / 2 + 20, f"{t['string']} {num(4.5)}", at='start', bold=True)
+    s.text(at(1, -1.4)[0], at(1, -1.4)[1], t['snow'], BLUE, bold=True)
+    s.text(at(w, z)[0] - 10, at(w, z)[1] + 20, pair(PLACE, num), at='end', size=15), s.text(tip[0] + 26, tip[1] + 2, pair(CROW, num), at='start', size=15)
+    return s
+
+
+def wall(t, num):
+    s = Sheet(700, 370)
+    p = s.plane(170, 320, 62, (0, 6), (0, 4), names=(t['east'], t['north']), num=num)
+    f = tuple(map(float, foot(WALL, WALL_NUMBER, HUT)))
+    s.line(*p(-.4, 3.3), *p(4.4, -.3), BLUE, 5)
+    for q in ((4, 0), (0, 3)):
+        s.line(*p(*q), *p(*HUT), GREY, 2.5), s.dot(*p(*q), INK, 5)
+    s.arrow(*p(*f), *p(*HUT), ORANGE, 5, head=14)
+    corner(s, p(*f), p(*HUT), p(4, 0))
+    x, y = p(*HUT)
+    s.rect(x - 2, y - 24, 30, 22, SAND, INK, 1.5), s.poly([(x - 8, y - 23), (x + 13, y - 40), (x + 34, y - 23)], ORANGE, INK, 1.5)
+    s.text(x + 40, y - 6, f"{t['hut']} {pair(HUT, num)}", at='start')
+    s.dot(*p(*f), INK, 5)
+    s.text(p(*f)[0] - 10, p(*f)[1] + 22, pair(f, num), at='end', size=15)
+    s.text(*p(3.05, 2.15), num(2.4), bold=True, at='end'), s.text(p(4, 1.5)[0] + 10, p(4, 1.5)[1], '3', at='start'), s.text(p(1.6, 3)[0], p(1.6, 3)[1] - 8, '4')
+    s.text(p(.9, 2.1)[0] - 24, p(.9, 2.1)[1] + 24, t['wall'], BLUE, bold=True)
+    return s
+
+
+def plans(t, num):
+    s = Sheet(700, 290)
+    new = tuple(map(int, foot((1, 1, 1, 1), 2, MORE)))
+    for x0, values, name in ((60, MORE, 'plan'), (410, new, 'near')):
+        base = 200
+        s.text(x0 + 110, 26, t[name], bold=True)
+        s.line(x0 - 8, base, x0 + 228, base, INK, 2)
+        for i, v in enumerate(values):
+            x = x0 + 56 * i
+            if name == 'near':
+                s.rect(x + 8, base - 30 * (v + 2), 36, 60, 'none', GREY, 1.5), s.line(x + 26, base - 30 * (v + 2) + 6, x + 26, base - 30 * v - (4 if v else 6), GREY, 2, '4 5')
+            if v:
+                s.rect(x + 8, min(base, base - 30 * v), 36, 30 * abs(v), ORANGE if v > 0 else BLUE, INK, 1.3, opacity=.7)
+            s.text(x + 26, base + (20 if v >= 0 else 50), num(v, sign=True), size=15)
+        s.text(x0 + 110, 276, t['total'].format(num(sum(values), sign=True)), bold=True)
+    s.arrow(308, 130, 388, 130, INK, 3)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((slope, repair, string, wall, plans, road)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

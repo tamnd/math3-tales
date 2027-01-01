@@ -1,232 +1,176 @@
 ---
 title: Hai lớp màn
+form: 2
+quote: "Cấm nhìn hai mặt số nhỏ. Ai lỡ nhìn rồi thì nước uống chữa nấc để ở bên trái."
+by: "Giấy dán trên ấm nước lớn, chữ của bà Gessolk"
 ---
 
-::: sofar
-**Chuyện đã qua.** Lệnh cho cái van của Xưởng Tối đi qua hơi nước dưới dạng một cái bóng. Kim cắm trên cái bàn sáu mươi lỗ, và mọi cây kim trên cùng một nan mành đều chung một bóng. Nồi hơi phải nguội dần đến trưa thứ Ba. Bây giờ là sáng thứ Hai, lò đốt đã cháy thẳng, và Gerdisk vừa chạy đến, mũ cầm trong tay. Hơi nước đã tách ra. Bây giờ có hai lớp.
+Tấm màn dày đem đi giặt, lúc nhận về chỉ còn bằng chiếc khăn tay.
+
+Sáng thứ năm, bà Gessolk đốt lò giơ nó lên trước đèn xem một hồi rồi nhét vào túi tạp dề. Trước đó nó treo trước ấm nước lớn, và treo ở đấy là có việc. Ấm có ba mặt số. Hai mặt số đầu gắn trên hai ống nhỏ, kim của chúng giật liên hồi từ sáng tới tối. Mặt số thứ ba gắn ngay trên ấm, đứng yên, và đó mới là con số mà người ở chỗ thang máy cần hỏi. Ai nhìn kim giật quá một phút là bị nấc. Oliver đã nhìn suốt mười phút, vì cậu muốn biết chuyện ấy có thật không, và chuyện ấy có thật.
+
+Trong rương còn hai tấm màn mỏng, mỗi tấm vừa đủ che một ống. Bà Gessolk treo tấm thứ nhất trước ống thứ nhất. Cái kim thứ hai vẫn giật, và Oliver vẫn nấc.
+
+Hai tấm màn mỏng, treo lần lượt, có làm được việc của tấm màn dày không? Và về sau có ai nhìn ra được là việc ấy đã làm qua hai bước không?
+
+## Ba số, hai số, một số
+
+Ba mặt số cho ta một bộ ba số $(x,y,z)$, và tất cả các bộ ba làm thành không gian $V=\mathbb R^3$. Cô bé Alice ghi lại ba mặt số ba lần, bên cạnh là những gì còn thấy được khi có màn.
+
+| Lần ghi | Không che | Màn thứ nhất | Cả hai màn |
+|---|---|---|---|
+| 1 | $(5,4,7)$ | $(4,7)$ | $7$ |
+| 2 | $(2,4,7)$ | $(4,7)$ | $7$ |
+| 3 | $(9,1,7)$ | $(1,7)$ | $7$ |
+
+![Hình 1. Các mặt số trong ba lần ghi. Mảnh vải xám là một tấm màn. Có đủ hai màn thì không còn gì giật nữa.](figs/01-vi.svg)
+
+Từ lần ghi 1 sang lần ghi 2 chỉ có kim thứ nhất chạy, và treo một tấm màn là không ai hay biết. Đến lần ghi 3 thì kim thứ hai cũng đã chạy, nên phải có tấm màn thứ hai. Treo đủ hai tấm, người ta thấy 7, rồi 7, rồi lại 7. Tấm màn dày ngày trước cũng cho thấy đúng như thế. Oliver ngồi nhìn thêm mười phút nữa và khỏi nấc.
+
+Ta nói lại chuyện này theo cách đã học hôm thứ ba. Mọi thay đổi của riêng mặt số thứ nhất là các vector $(a,0,0)$. Chúng làm thành một đường thẳng, ta gọi là $U$. Tấm màn thứ nhất để lại không gian thương $V/U$: hai bộ ba được coi là một nếu hiệu của chúng thuộc $U$. Lớp kề của $(5,4,7)$ gồm mọi bộ ba có hai số sau là $4,7$, nên $(4,7)$ là một cái tên hợp lý cho nó. Số chiều là $3-1=2$.
+
+Tấm màn dày che mọi thay đổi $(a,b,0)$ của hai mặt số đầu. Chúng làm thành một mặt phẳng $W$, và đường thẳng $U$ nằm trong đó. Không gian thương $V/W$ có số chiều $3-2=1$, mỗi lớp kề mang tên một con số, ở đây là 7.
+
+## Tấm màn thứ hai che mất điều gì?
+
+Tấm màn mỏng thứ hai không treo trước ba mặt số để trần. Nó treo trước những gì tấm thứ nhất còn để lại. Vậy nó phải che mất một hướng của $V/U$, và ta cần nói rõ đó là hướng nào.
+
+Nó che mất các thay đổi của mặt số thứ hai, nhìn qua tấm màn thứ nhất. Đó là các lớp kề $(0,b,0)+U$. Lấy mọi vector $(a,b,0)$ của $W$ ta cũng được đúng những lớp kề ấy, vì đằng nào số $a$ cũng bị che. Bởi vậy ta viết chúng là $W/U$: phần còn lại của $W$ khi đã bỏ qua $U$. Đó là một đường thẳng trong $V/U$, vì $2-1=1$.
+
+Sau cả hai màn, ta có không gian thương $V/U$, và trong đó ta lại hẹn nhau bỏ qua $W/U$. Viết bằng ký hiệu thì đó là $(V/U)/(W/U)$. Phần tử của nó là lớp kề của những lớp kề. Chẳng hạn lớp kề của $(4,7)$ gồm $(4,7)$, $(1,7)$ và mọi cặp số khác có số sau là 7, mà mỗi cặp ấy lại là tên của cả một đường thẳng gồm các bộ ba. Để gọi tên lớp kề gồm tất cả các cặp ấy, chỉ cần một con số 7. Điều ta muốn khẳng định là:
+
+$$(V/U)/(W/U)\cong V/W$$
+
+Trông cứ như ai đó đã giản ước $U$ trong một phân số. Nhưng đây không phải phân số, nên phải có lý do đàng hoàng. Lý do nằm ở định lý hôm thứ tư: lấy không gian xuất phát của một ánh xạ tuyến tính, chia cho phần bị nó quên, ta được một bản sao của phần nó đạt tới. Vậy ta tìm một ánh xạ từ $V/U$ lên $V/W$ quên đúng $W/U$. Ta thử
+
+$$v+U\;\mapsto\;v+W.$$
+
+Mũi tên đọc là "đi tới". Ở chiếc ấm, $(4,7)$ đi tới $7$. Quy tắc này dùng một bộ ba $v$ của lớp kề, nên hãy để hai người cùng thử. Alice lấy $(5,4,7)$, Oliver lấy $(2,4,7)$. Hiệu $(3,0,0)$ thuộc $U$, mà $U$ là một phần của $W$. Thế nên cả hai tới cùng một lớp kề của $W$. Với hai bộ ba bất kỳ của cùng một lớp kề, chuyện cũng y như vậy. Quy tắc còn tuyến tính nữa, vì muốn cộng các lớp kề thì ta cộng phần tử của chúng.
+
+Nó quên gì? Lớp kề $v+W$ là vector 0 của $V/W$ khi và chỉ khi $v$ thuộc $W$, vậy hạt nhân là $W/U$. Nó đạt tới đâu? Tới tất cả, vì lớp kề nào của $W$ cũng có một $v$ trong đó. Định lý hôm thứ tư chỉ đòi hỏi có thế. Kết quả là **định lý đẳng cấu thứ ba**: nếu $U$ nằm trong $W$ thì quên $U$ trước, rồi quên nốt phần còn lại của $W$, ta được một bản sao của $V/W$. Số thứ tự là do sách vở đặt sẵn. Định lý thứ ba chỉ cần hai tấm màn của ta, nên ta gặp nó trước định lý thứ hai.
+
+![Hình 2. Hai con đường từ ba mặt số tới một con số. Đường phía trên đi qua V/U và có hai bước, đường phía dưới có một bước, và cả hai tới cùng một chỗ.](figs/02-vi.svg)
+
+::: {.verse}
+**Hai tấm màn mỏng**
+
+| Màn đầu che một chiếc kim,
+| Màn sau che nốt, lặng im cả hai.
+| Thay bằng một tấm màn dày,
+| Còn nguyên số bảy đứng ngay chỗ này.
 :::
 
-Trong đêm, một lớp hơi thứ hai đã dâng lên qua sàn. Nó mỏng, mỏng hơn lớp cũ, và nó đứng ở phía bên này sợi xích có số. Giữa hai lớp là một khoảng trống, rộng bằng một căn buồng nhỏ.
+## Khi nào thì hỏng?
 
-Oliver cắm kim vào nan số bốn. Cái bóng rơi lên lớp hơi mới. Ở đó không có số, mà đằng sau nó cũng chẳng có ai để đọc. Cái bóng cứ dừng ở đấy, như lá thư người ta nhét nhầm dưới cửa nhà khác.
+Oliver, nay đã nói được cho ra câu, hỏi có bỏ được mấy chữ "nếu $U$ nằm trong $W$" không. Vậy cứ để tấm màn thứ nhất che mặt số 1 như trước, còn $W$ là các thay đổi của riêng mặt số 2, tức $(0,b,0)$. Lần này $U$ không nằm trong $W$. Không gian thương $V/W$ giữ lại mặt số 1 và mặt số 3. Ở đó, lần ghi 1 và lần ghi 2 mang tên $(5,7)$ và $(2,7)$. Nhưng sau tấm màn thứ nhất, cả hai đều là $(4,7)$. Người chỉ thấy $(4,7)$ không thể biết phải đổi nó thành $(5,7)$ hay $(2,7)$. Không có ánh xạ nào từ $V/U$ tới $V/W$ theo quy tắc này.
 
-Họ đợi. Không có tiếng gõ nào.
+## Cái cân sai hai kiểu
 
-"Vậy là phải có người vào khoảng giữa," Dunmirra nói, "rồi chuyển tiếp."
+Có khi nào người ta cố ý quên qua hai bước không? Than đưa xuống được cân mỗi giờ một lần, và số cân đúng của bốn giờ là $3,4,6,9$. Nhưng có người để quên một cái xô trên bàn cân, nên cân chỉ dư 2. Hôm khác, lò xo lại mỏi, cứ qua một giờ, kim lại chỉ dư thêm 1. Khi ấy các chỗ dư là $2,3,4,5$.
 
-Bên trái, chỗ lớp màn mới hết, có thể lách dọc theo tường mà vào. Trong ấy nóng như buồng giặt, nhưng vẫn thở được. Ai cũng nhìn xuống sàn.
+| Cân chỉ | Mức tăng | Mức tăng của mức tăng |
+|---|---|---|
+| Cân đúng: $3,4,6,9$ | $1,2,3$ | $1,1$ |
+| Có cái xô: $5,6,8,11$ | $1,2,3$ | $1,1$ |
+| Cái xô và lò xo: $5,7,10,14$ | $2,3,4$ | $1,1$ |
 
-"Để tôi vào ngồi," Gilmirk nói. "Ngồi thì tôi giỏi."
+Ở đây $V$ là không gian các dãy bốn số. Các dãy $(c,c,c,c)$ làm thành $U$. Các dãy mỗi giờ thay đổi cùng một lượng làm thành $W$, và $U$ nằm trong $W$, vì lượng ấy có thể là 0. Ai chỉ ghi mức tăng là đã quên $U$, và cái xô biến mất. Ai lấy mức tăng của mức tăng, mà sách gọi là sai phân cấp hai, là đã quên $W$, và cả cái sai do lò xo mỏi cũng biến mất. Số chiều là 4, rồi 3, rồi 2.
 
-## Dây, và một cây kim dài hơn
+![Hình 3. Ba hàng của bảng, vẽ thành ba đường chấm. Cái xô đẩy cả đường lên cao, lò xo mỏi làm nó nghiêng đi. Độ cong của nó thì giữ nguyên.](figs/03-vi.svg)
 
-Người ta đưa cho ông cái bàn dự phòng, cũng sáu mươi lỗ, và ngọn đèn dự phòng, mỗi hàng nó cũng đẩy bóng sang trái hai lỗ. Ông mang theo một cái đệm. Ông không mang tờ giấy nào.
+Người ta xử lý các bản ghi dài về nhiệt độ hay giá cả theo cách này, khi không tin vào số 0 của dụng cụ hoặc ngại nó cứ lệch dần. Nhưng nếu bản thân lượng than mỗi giờ tăng thêm một lượng như nhau thì điều này cũng bị quên cùng với cái sai.
 
-Nhưng ông đọc cái gì bây giờ? Bóng mà không có số thì chỉ là một vệt tối. Thế là Gerdisk làm một việc mà hôm thứ Bảy nói ra chẳng ai tin. Ông dốc hết túi. Ông cởi ba mươi bảy cái bó đêm qua, rồi nối tất cả dây của mình lại thành một tấm lưới, mỗi mắt rộng một bước. Họ treo nó trước lớp màn mới. Một sợi chỉ đỏ đánh dấu số không.
+## Cuốn sách nhìn dọc theo gáy
 
-Và vì đã cho đi hết dây, ông muốn được đền một thứ.
+Sau tấm màn thứ nhất, ta còn nói được gì về $V$? Cuốn sổ than của bà Gessolk cho ta một hình ảnh. Dựng nó đứng lên, mở xòe ra, rồi nhìn từ trên xuống, dọc theo gáy. Ở đây số thứ nhất, $x$, chỉ hướng lên trên, dọc theo gáy. Đó là hướng ta không nhìn thấy, chính là $U$. Nhìn từ trên, gáy chỉ còn một điểm, và mỗi tờ giấy là một đường thẳng qua điểm ấy.
 
-"Tấm màn có *bên trên*," ông nói. "Sợi xích chỉ có trái với phải. Trên màn thì một cái bóng nói được hai điều cùng lúc."
+![Hình 4. Bên trái là ba tờ giấy trong không gian, có gáy sách U nằm theo hướng x. Bên phải cũng là ba tờ ấy nhìn từ trên, chỉ còn y và z. Mỗi tờ đã thành một đường thẳng qua 0.](figs/04-vi.svg)
 
-Ông lấy trong ngăn kéo ra một que đan và một cái vòng đồng kẹp được vào que, ở nấc một, nấc hai hay nấc ba. Que đan cắm vào lỗ như mọi cây kim khác. Bây giờ cái vòng lơ lửng trên mặt bàn, và muốn nói nó ở đâu thì cần ba số: sang phải, lùi, và lên.
+Nói "tờ giấy", ta muốn nói cả một mặt phẳng chứa gáy sách, không có mép. Chẳng hạn tờ $y=z$ chứa $(5,4,4)$, và nhìn từ trên thì đó là $(4,4)$ trên đường thẳng $y=z$.
 
-"Lỗ là của buồng bơm," Gerdisk nói, "còn độ cao là của lò đốt. Hôm nay lò đốt chỉ toàn muốn đóng. Lên một nấc nghĩa là bớt hai vòng. Có thế chứ, một lần gửi hai lệnh mà không cộng gì vào với nhau. Bảy vẫn là bảy, và nó nói rõ như thế."
+| Trong $V$, có chứa gáy sách | Trong $V/U$ |
+|---|---|
+| Riêng gáy sách $U$ | Điểm $0$ |
+| Tờ $y=z$ | Đường thẳng $y=z$ |
+| Tờ $z=0$, tức $W$ của ta | Đường thẳng $z=0$, tức $W/U$ |
+| Cả $V$ | Cả $V/U$ |
 
-Ông vui hết mức mà một người có vết mực trên cằm có thể vui.
+Mỗi đường thẳng qua 0 ở cột bên phải là hình của đúng một tờ giấy. Muốn tìm tờ ấy, ta gom mọi vector mà nhìn từ trên thì thấy nằm trên đường thẳng đó. Hai vector nhìn thấy trên đường thẳng thì tổng và bội của chúng cũng nhìn thấy trên đó. Vậy chúng làm thành một không gian con, và gáy sách thuộc về nó, vì ta nhìn thấy gáy ở điểm $0$. Mặt khác, một tờ giấy chứa gáy mà đã chứa một vector thì chứa luôn mọi thứ nằm trên và dưới vector ấy theo hướng của gáy. Vậy nó chứa mọi vector nhìn thấy trên đường thẳng của nó, và hai tờ cho cùng một đường thẳng thì chỉ là một tờ. Lập luận này không hề hỏi đến số chiều. Với mọi $V$ và $U$, các không gian con của $V/U$ ứng từng cái một với các không gian con của $V$ chứa $U$. Đó là **định lý tương ứng**. Nhờ nó, muốn tìm các không gian con của một không gian thương, ta có thể tìm ngay trong $V$.
 
-Chín giờ, buồng bơm muốn mở bảy, lò đốt muốn đóng bốn. Bốn là hai nấc. Oliver cắm que vào lỗ $(9;1)$, cái vòng kẹp ở nấc hai. Vì lùi một hàng nên ánh sáng đẩy nó sang trái hai, còn độ cao thì để yên. Trên lưới, bóng của cái vòng ở số bảy, cao hai nấc.
+Mặt phẳng nào không chứa gáy thì không nhận ra được nữa. Hai mặt phẳng $x=0$ và $x=y+z$ khác nhau, nhưng nhìn từ trên thì mặt nào cũng phủ kín tất cả.
 
-![Hình 1. Từ phải sang trái: ngọn đèn, cái vòng trên que, lớp màn thứ nhất với tấm lưới, Gilmirk với cái bàn dự phòng, rồi lớp hơi cũ với sợi xích. Bác thợ lò ở đằng sau nó.](figs/1-two-banks.svg)
+## Con dốc trong hơi nước
 
-"Bảy," tiếng Gilmirk trong hơi nước nói. "Lên hai. Tôi có một cái lỗ như thế. Sang phải bảy, lùi hai." Nghe tiếng ông cắm kim. Nghe tiếng ngọn đèn dự phòng tách một cái.
+Từ đầu đến giờ, không gian con này nằm trong không gian con kia. Khi không cái nào chứa cái nào, ta cần đến định lý thứ hai. Từ sàn gian lò có một con dốc đi lên, để đẩy xe than. Ở đây các chữ cũ mang nghĩa mới. Một chỗ là $(x,y,z)$, và bây giờ $z$ là độ cao. Con dốc là mặt phẳng $U$ gồm mọi chỗ có $z=x$, còn sàn là mặt phẳng $W$ gồm mọi chỗ có $z=0$. Hơi nước nằm thành từng tầng ngang, và nhìn qua nó người ta chỉ biết ai đang đứng cao bao nhiêu. Như vậy người ta nhìn thấy các lớp kề của $W$, mỗi độ cao một lớp.
 
-*Coong. Coong. Coong.*
+Oliver định chia con dốc cho cái sàn và viết $U/W$. Viết thế không có nghĩa, vì sàn không phải là một phần của dốc. Những bước đi nào trên dốc bị hơi nước che mất? Những bước vừa nằm trên dốc vừa giữ nguyên độ cao, tức là thuộc cả hai mặt phẳng. Chúng làm thành **giao** $U\cap W$. Ở đây đó là các vector $(0,y,0)$, đi ngang qua mặt dốc. Hai chỗ $(2,1,2)$ và $(2,5,2)$ có hiệu là $(0,4,0)$, và cả hai đều ở độ cao 2.
 
-## Ba
+![Hình 5. Con dốc U đi lên từ sàn W. Mỗi tầng hơi nước là một lớp kề của W, và gặp con dốc theo một đường ngang.](figs/05-vi.svg)
 
-"Ông gửi gì đấy?" Gerdisk gọi.
+Ta lại làm như hôm thứ tư. Ánh xạ đưa một chỗ $u$ trên dốc tới tầng $u+W$ của nó. Hạt nhân là $U\cap W$. Nó đạt tới các tầng $u+W$, và mọi chỗ trong những tầng ấy đều là tổng $u+w$. Tập hợp các tổng này được gọi là $U+W$. Vậy ảnh là $(U+W)/W$, và ta được **định lý đẳng cấu thứ hai**:
 
-"Ba," hơi nước đáp.
+$$U/(U\cap W)\cong(U+W)/W$$
 
-"Nhưng tôi đưa cho ông số bảy! Bảy với hai! Chúng đến nơi nguyên vẹn cơ mà!"
+Nói bằng lời: mỗi đường ngang trên dốc ứng với một tầng mà con dốc đi tới. Số chiều bên trái là $2-1$, bên phải là $3-2$.
 
-"Ừ," hơi nước nói. "Trông đẹp lắm. Rồi thì nó thành ba."
+Vì sao là $U+W$ mà không phải cả $V$? Thay con dốc bằng một vạch phấn trên sàn, gồm mọi $(x,0,0)$. Vạch phấn nằm trong $W$, nên $U\cap W=U$ và vế trái chỉ còn vector 0. Vạch phấn chỉ tới được một tầng, là chính cái sàn. Khi ấy $U+W=W$, và vế phải cũng chỉ có vector 0. Trong khi đó $V/W$ vẫn có đủ mỗi độ cao một tầng.
 
-Gerdisk quay sang mọi người. Mặt ông tái đi, chỉ trừ vết mực. "Giờ thì ông ấy quên mất buồng bơm rồi," ông nói. "Cả lò đốt nữa. Nhìn số ba thì ai biết được ai muốn cái gì."
+Nếu các số chiều hữu hạn, định lý cho $\dim U-\dim(U\cap W)=\dim(U+W)-\dim W$. Đó là quy tắc tính số chiều của một tổng ở Chương 5 của cuốn sách đầu tiên, và giờ ta còn thấy quy tắc ấy đếm những lớp kề nào.
 
-"Cái van có hỏi ai muốn cái gì đâu," Dunmirra nói. "Van là cái bánh xe. Ba là đúng."
+## Ba định lý, một cách làm
 
-"Vẫn là một thứ đèn thôi mà," Alice nói. "Đèn của bác quên mất đó là số bảy *nào*. Có hai số bảy, một ở hàng đầu, một ở hàng sau. Còn đèn của bác ấy thì quên mất phần nào của buồng bơm, phần nào của lò đốt."
+Alice kẻ một cái bảng, và bà Gessolk đóng nó lên đúng chỗ trước đây dán tờ giấy về bệnh nấc.
 
-![Hình 2. Bên trái là tấm lưới. Bóng của cái vòng ở số bảy, cao hai nấc. Bên phải là bàn của Gilmirk với cây kim trong lỗ (7; 2), và ánh sáng đưa nó đến số ba.](figs/2-net.svg)
+| Định lý | Ánh xạ | Quên | Đạt tới |
+|---|---|---|---|
+| Thứ nhất | $v\mapsto T(v)$ | $\ker T$ | $\operatorname{im}T$ |
+| Thứ hai | $u\mapsto u+W$, với $u$ thuộc $U$ | $U\cap W$ | $(U+W)/W$ |
+| Thứ ba | $v+U\mapsto v+W$ | $W/U$ | $V/W$ |
 
-Cứ thế cho đến trưa, mỗi giờ một lệnh, và lần nào số tiếng gõ cũng đúng. Trong khoảng giữa có ai đang ư ử hát.
+Lần nào cách làm cũng như nhau. Ta tìm một ánh xạ, hỏi nó quên gì và đạt tới đâu, phần còn lại đã có định lý thứ nhất lo.
 
-::: verse
-| Màn đầu quên bảy là đâu,
-| màn sau quên bảy, còn đâu mà tìm.
-| Còn ba cũng đủ, nằm im,
-| nồi hơi khỏi hóa thành chim lên trời.
-:::
+## Con đường đã đi
 
-## Hai tấm bảng
+![Hình 6. Từ hai tấm màn mỏng đến một cách làm chung.](figs/06-vi.svg)
 
-Sau bữa trưa thì cái bàn bắt đầu rung. Tại mấy cái bơm, giờ chúng mới tỉnh hẳn. Que đan lắc lư, và Dunmirra muốn biết lắc kiểu nào thì hại, kiểu nào thì không.
+Đến tối, bà Gessolk bỗng hắt hơi. Bà rút chiếc khăn tay trong túi tạp dề ra, và ba chiếc chìa khóa rơi xuống sàn. Cả ba là của cùng một cánh cửa, bà bảo. Sau cửa là một gian kho không có điểm cuối.
 
-Thế là họ thử. Alice dời cái vòng. Oliver nhìn lưới, còn Gilmirk gọi to mỗi khi trên xích có gì thay đổi. Giáo sư treo cạnh mỗi ngọn đèn một tấm bảng để ghi kết quả. Trên đầu mỗi tấm ông viết: *Ở đây không nhìn thấy điều gì?*
-
-Mất mười lăm phút. Trên lưới, nếu cái vòng sang phải hai và lùi một thì không ai thấy gì. Mọi thứ khác đều thấy. Vậy là Oliver viết lên tấm bảng thứ nhất:
-
-*Phải hai, lùi một. Tức là 1 chiều.*
-
-Trên xích cũng không thấy điều ấy. Và còn một điều nữa ở đó không thấy: sang phải hai và *lên* một. Đúng là trên lưới cái bóng có dời chỗ. Nhưng Gilmirk dời cây kim của ông dọc theo ánh sáng, và số ba của ông vẫn là số ba. Oliver viết lên tấm bảng thứ hai:
-
-*Phải hai, lùi một. Phải hai, lên một. Tức là 2 chiều.*
-
-Cậu lùi lại một bước để ngắm. Rồi cậu làm cái việc cậu vẫn làm mỗi khi trước mặt có hai con số.
-
-"Một với hai là ba," cậu nói.
-
-Cậu nhìn cái vòng. Sang phải, lùi, lên.
-
-"Cái vòng *chỉ có* ba chiều thôi," cậu nói. "Đèn thứ nhất quên một chiều. Đèn thứ hai quên hai chiều. Ba trừ ba là không. Vậy là chẳng có gì lọt qua cả. Từ chín giờ đến giờ mình toàn gửi cái không!"
-
-"Nhưng bên kia vẫn gõ mà," Alice nói.
-
-"Thế thì là đoán mò."
-
-Tất cả lắng nghe hơi nước. Nghĩ mà sợ: ở bên kia có người đã đoán trúng bốn lần liền, và có khi bắt đầu mệt rồi.
-
-## Có quên một thứ hai lần được không?
-
-"Tôi từng quên sinh nhật ông hai lần," tiếng Gilmirk nói.
-
-"Đấy là hai cái sinh nhật," Gerdisk nói.
-
-Alice không nghe. Cô để tay trên que đan, đẩy nó sang phải hai và lùi một, rồi lại kéo về, cứ thế mãi.
-
-"Em đang tìm một thứ," cô nói. "Em muốn dời cái vòng sao cho trên lưới thì im mà trên xích thì động."
-
-"Chắc phải được chứ," Oliver nói. "Bao nhiêu là chỗ thế kia."
-
-Có được không nhỉ? Cái vòng muốn đi đâu cũng được. Bóng thứ nhất phải ở nguyên chỗ, còn bóng cuối cùng phải dời đi. Nếu bạn tìm ra cách thì Gilmirk là phù thủy. Nếu không tìm ra thì bạn cũng biết luôn phép tính của Oliver sai ở đâu.
-
-::: {.play #ring-and-net}
-![](figs/play-still.svg)
-
-**Cái vòng và tấm lưới.** Hãy dời cái vòng sang phải, lùi hay lên, và nhìn cả hai lớp màn. Ở việc đầu thì không ai được hay biết. Ở việc thứ hai chỉ tấm lưới được biết, ở việc thứ ba chỉ sợi xích được biết. Trong ba việc có một việc không làm được, và bạn phải nói vì sao. Làm trên giấy thì viết ba số cho cái vòng, bên dưới viết số thứ nhất trừ hai lần số thứ hai, và cạnh đó viết số thứ ba.
-:::
-
-"Không được đâu," một lúc sau Alice nói. "*Không thể* được. Bác ấy có thấy cái vòng đâu. Bác ấy chỉ thấy tấm lưới. Trên lưới mà không có gì động đậy thì bác ấy cứ ngồi đó, chẳng làm gì cả. Mà bình thường thì bác ấy cũng ngồi đó."
-
-"Tôi là người của hàng ghế thứ hai," hơi nước nói.
-
-"Vậy cái gì màn thứ nhất đã quên thì màn thứ hai cũng chẳng có. Nó không trả lại được." Cô đi đến tấm bảng thứ hai và đặt ngón tay lên dòng trên. "Ở đây lại có này. *Phải hai, lùi một.* Vẫn là nó đấy, anh Oliver. Anh đếm nó hai lần rồi. Đèn thứ nhất đã vứt nó đi, đèn thứ hai chỉ ghi lại là nó không có ở đây thôi."
-
-Oliver nhìn hết tấm bảng này sang tấm bảng kia. Rồi cậu cầm miếng bọt biển, và trên tấm thứ hai cậu lau đi cái dòng đã có ở tấm thứ nhất.
-
-"Ba," cậu nói. "Đèn thứ nhất lấy đi một, còn hai. Rồi đèn thứ hai chỉ lấy được trong hai cái ấy thôi. Nó lấy một. Còn một." Cậu đếm lại trên ngón tay. "Không quên một thứ hai lần được."
-
-"Không được," giáo sư nói. "Nhưng ghi hai lần thì được. Sổ sách tử tế đến mấy cũng có chuyện ấy."
-
-![Hình 3. Từ cái vòng có ba chiều đi ra, một chiều dừng ở màn thứ nhất. Hai chiều đi tiếp, và một trong hai dừng ở màn thứ hai. Còn một chiều đến nơi.](figs/3-three-two-one.svg)
-
-"Thế nếu anh bỏ bác Gilmirk ra," Oliver nói chậm rãi, "rồi lấy đúng một ngọn đèn quên cả hai thứ cùng lúc, tức là cả hai dòng trên bảng này, thì cũng ra như thế."
-
-"Y như thế," Alice nói. "Chỉ là bác ấy không phải toát mồ hôi."
-
-"Giờ các cháu mới nói," hơi nước nói.
-
-Nãy giờ Gerdisk vẫn đứng cạnh hai tấm bảng. Ông đọc cả hai, từ trên xuống dưới, hai lượt. Rồi ông cầm bút chì, và lần đầu tiên trong bốn mươi năm ông viết vào sổ một điều về Gilmirk mà không phải để phàn nàn. Ông còn đọc to lên.
-
-"*Ông ấy đã quên đúng những gì cần quên.*"
-
-Trong hơi nước, cái đệm kêu cót két. Một lúc lâu không nghe tiếng hát.
+Một thứ vô tận lớn chừng nào, nếu ta chỉ nói được nó còn thiếu những gì?
 
 ## Bí mật toán học
 
-Cho $V$ là một không gian, $W$ là một không gian con, và $U$ là một không gian con nhỏ hơn nằm trong $W$. Bạn có thể quên cả $W$ một lần. Được $V/W$. Hoặc bạn quên $U$ trước. Khi ấy bạn có $V/U$, và trong đó phần còn lại của $W$ là $W/U$. Bạn quên nốt phần này. **Định lý đẳng cấu thứ ba** nói rằng bạn đến cùng một chỗ:
+> **Định lý đẳng cấu thứ ba.** Cho $U\subseteq W$ là các không gian con của $V$. Khi đó $W/U$ là không gian con của $V/U$, và $(V/U)/(W/U)\cong V/W$.
+>
+> **Định lý đẳng cấu thứ hai.** Cho $U$ và $W$ là hai không gian con bất kỳ của $V$. Khi đó $U/(U\cap W)\cong(U+W)/W$.
+>
+> **Định lý tương ứng.** Cho $U$ là không gian con của $V$. Mỗi không gian con của $V/U$ có dạng $W/U$, với đúng một không gian con $W$ của $V$ chứa $U$.
 
-$$(V/U)\,/\,(W/U)\;\cong\;V/W$$
+Dấu $U\subseteq W$ nghĩa là mọi vector của $U$ đều thuộc $W$, kể cả khi $U=W$. $U\cap W$ gồm các vector thuộc cả hai, còn $U+W$ gồm mọi tổng $u+w$. Ba khẳng định đúng trên mọi trường và không cần số chiều hữu hạn.
 
-Trông như rút gọn phân số, và bạn cứ nhớ nó như thế cũng được. Trong truyện thì $V$ là mọi chỗ của cái vòng, có ba chiều. $U$ là đường thẳng của $(2;1;0)$. $W$ là mặt phẳng của $(2;1;0)$ và $(2;0;1)$, và nó chứa đường thẳng kia. Số chiều là
+## Sổ tay của Alice
 
-$$(3-1)-(2-1)=1=3-2$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $W/U$ | Mặt số 2, nhìn qua tấm màn thứ nhất | Gọi tên phần mà bước thứ hai quên |
+| $(V/U)/(W/U)\cong V/W$ | Hai màn mỏng, một màn dày | Quên từng bước một |
+| $U\subseteq W$ | $(4,7)$ không biết gì về số 5 | Biết khi nào hai bước gộp được làm một |
+| Mức tăng của mức tăng | Cái xô và lò xo mỏi | Bỏ cái sai ra khỏi bản ghi |
+| Định lý tương ứng | Cuốn sách nhìn dọc theo gáy | Tìm các không gian con của không gian thương |
+| $U/(U\cap W)\cong(U+W)/W$ | Con dốc trong hơi nước | So sánh hai không gian con |
+| Một cách làm | Ánh xạ, hạt nhân, ảnh | Tự tìm lại các định lý như thế |
 
-Oliver thì đã tính $3-1-2$. Trong phép tính ấy cậu trừ $U$ một lần riêng, rồi trừ thêm một lần nữa khi nó nằm trong $W$.
+## Thử nghĩ xem
 
-Còn nếu trong hai phần không phần nào nằm trong phần nào thì sao? Khi ấy chúng vẫn có thể có chỗ chung, và ta phải coi chừng đúng cái lỗi ấy. Nếu $U$ và $W$ là hai không gian con bất kỳ thì $U+W$ là mọi thứ ghép được từ cả hai, và
+1. Trong $\mathbb R^4$ cho $U$ gồm mọi $(a,b,0,0)$ và $W$ gồm mọi $(0,b,c,0)$. Tìm $U\cap W$ và $U+W$, rồi tính số chiều hai vế của định lý thứ hai.
+2. Cho $W$ là một mặt phẳng qua $0$ trong $\mathbb R^3$. $\mathbb R^3/W$ có những không gian con nào, và chúng ứng với những không gian con nào của $\mathbb R^3$?
+3. Lấy mức tăng của dãy $3,4,6,9$ ba lần liền. Còn lại gì, không gian mọi kết quả có thể có mấy chiều, và không gian các dãy bị quên có mấy chiều?
 
-$$(U+W)/W\;\cong\;U/(U\cap W)$$
-
-Đó là **định lý đẳng cấu thứ hai**. Nó nói: nếu $W$ đã bị quên rồi thì $U$ chỉ được tính ở phần nó mang thêm cái mới.
-
-## Câu đố
-
-1. Que đan ở lỗ $(8;1)$, cái vòng ở nấc một. Bóng nằm đâu trên lưới, và có mấy tiếng gõ?
-2. Một thư ký quên chữ số cuối của 4836. Thư ký thứ hai nhận phần còn lại và lại quên chữ số cuối. Thư ký thứ ba nhận 4836 và quên hai chữ số cuối. Ai quên nhiều hơn?
-3. Hai tấm bìa khác nhau cùng đi qua một điểm trong không gian. Mỗi tấm có hai chiều. Ghép lại thì chúng đến được mọi nơi, mà mọi nơi chỉ có ba chiều. Chiều thứ tư đi đâu mất?
-
-::: answers
-**1.** Trên lưới nó ở $8-2=6$, cao một nấc. Gilmirk cắm kim vào $(6;1)$, và có $6-2=4$ tiếng gõ. **2.** Chẳng ai hơn ai. Cả ba đều còn lại 48. Hai người đầu quên làm hai bước, người thứ ba quên đúng ngần ấy trong một bước. **3.** Nó chưa bao giờ có. Hai tấm bìa cắt nhau theo một đường thẳng, và đường thẳng ấy bị đếm hai lần: $2+2-1=3$.
+::: {.answers}
+**Lời giải.** 1. $U\cap W$ gồm mọi $(0,b,0,0)$, số chiều bằng 1. $U+W$ gồm mọi $(a,b,c,0)$, số chiều bằng 3. Vế trái có $2-1=1$, vế phải có $3-2=1$. 2. $\mathbb R^3/W$ có số chiều $3-2=1$. Đó là một đường thẳng, nên không gian con của nó chỉ có $\{0\}$ và chính nó. Ứng với $\{0\}$ là $W$, ứng với cả đường thẳng là $\mathbb R^3$. Giữa một mặt phẳng và cả không gian không còn gì khác. 3. Mức tăng lần đầu là $1,2,3$, rồi $1,1$, rồi $0$. Mỗi kết quả là một con số, và số nào cũng có thể gặp, chẳng hạn từ dãy $0,0,0,c$, nên số chiều là 1. Vì $4-3=1$, các dãy bị quên làm thành một không gian 3 chiều.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bóng trên hơi nước không có mép rõ, và sang đến lớp thứ hai thì nó chỉ còn là một đám xám. Vì thế Gilmirk không chuyển tiếp cái bóng thứ nhất. Ông đọc nó rồi làm ra một cái mới, như ở trạm tiếp sóng. Bàn chỉ có sáu mươi lỗ, que chỉ có ba nấc, nên không phải quãng đi nào cũng vừa trên bàn. Định lý thì cần cả không gian, và ở đó các quãng đi kéo dài mãi. Cũng phải nói lại một lần nữa: hai bên dấu $\cong$ không phải là cùng một thứ. Bên trái là những đống gồm nhiều đống, bên phải là những đống. Nhưng chúng khớp nhau từng cái một, và cách tính với chúng cũng như nhau.
+**Một cái tên che một cái tên.** Ở Göttingen, suốt nhiều năm Emmy Noether không được phép dạy dưới tên của chính mình. Vì thế David Hilbert thông báo các buổi giảng của bà dưới tên ông. Trong danh mục mùa đông 1916 đến 1917 có dòng: "Xê-mi-na Vật lý toán: Giáo sư Hilbert, với sự giúp đỡ của Tiến sĩ E Noether, thứ hai từ 4 đến 6 giờ, không thu học phí." Mãi đến năm 1919 bà mới được phép giảng dạy chính thức. Năm 1924 B. L. van der Waerden đến học với bà một năm, và phần lớn tập hai cuốn *Moderne Algebra* của ông là công trình của bà. Ông viết rằng với bà, quan hệ giữa các số, các hàm và các phép toán chỉ trở nên trong sáng khi chúng không còn dính vào những vật cụ thể nào. Câu chuyện này cũng thử nhìn theo cách ấy: ấm nước, cái cân và con dốc là ba thứ khác nhau, nhưng đều giải thích được bằng một ánh xạ với hạt nhân và ảnh của nó.
 
-## Trên bến tàu
-
-Tối hôm ấy họ không về bến tàu. Họ đứng ăn ngay bên bàn tín hiệu, vì lúc sáu giờ Oliver nhìn thấy một viên gạch qua hơi nước.
-
-Đó là một viên gạch bình thường, trên bức tường ở phía bên kia khoảng giữa. Mà buổi sáng thì làm gì nhìn thấy bức tường nào.
-
-Đến bảy giờ, tấm lưới treo đó mà đằng sau chẳng có gì. Lớp màn mới đã tan. Gilmirk bước ra từ sau lưới, ướt như cái khăn mặt, đệm kẹp dưới nách. Giờ thì chẳng ai phải lách qua đâu nữa.
-
-"Thế thì tốt chứ ạ?" Oliver hỏi. "Vậy là sắp sang bên kia được rồi."
-
-Dunmirra lấy một miếng giẻ quấn vào đầu cây thước dài, rồi chọc vào lớp hơi cũ sau sợi xích. Bà đếm đến mười rồi rút ra. Miếng giẻ bốc khói.
-
-"Người thì chưa chịu nổi," bà nói. "Ít nhất là đến trưa mai."
-
-Rồi giáo sư đưa đèn ra sau một cây kim. Ai cũng đi tìm cái bóng. Mãi mới thấy. Nó xám như nước rửa bát, và chưa kịp đọc số thì nó đã mất.
-
-![Hình 4. Tối thứ Hai. Tấm lưới treo trước khoảng không, và sau sợi xích hơi nước chẳng còn mấy. Cái bóng cần có một thứ để rơi lên.](figs/4-thin.svg)
-
-"Đêm nay nó sẽ lắng lại," Dunmirra nói. "Một ít thôi. Sáng mai nó chở được một tín hiệu. Hoặc hai." Bà nhắm mắt lại nghe bức tường. "Hai. Không hơn."
-
-"Thế mình cần mấy cái ạ?" Alice hỏi.
-
-"Chín giờ, mười giờ, mười một giờ, mười hai giờ," Dunmirra nói. "Bốn."
-
-Mỏng quá thì không giữ được bóng, mà nóng quá thì người không qua được. Hồi lâu chẳng ai nói gì. Bên kia hơi nước, xa lắm, có ai đặt cái nồi xuống, rồi ở đó cũng im luôn.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Ma trên khói**
-
-Etienne-Gaspard Robertson sinh năm 1763 ở Liège và mê khinh khí cầu. Năm 1799 ông thuê một tu viện bỏ hoang ở Paris cho bầy ma của mình. Máy chiếu của ông đặt trên bánh lăn, đằng sau một màn lớn, nên hình cứ to dần và như lao vào khán giả. Màn làm bằng vải thưa tẩm sáp, và có khi ông chiếu lên khói. "Tôi đã hứa sẽ gọi người chết dậy, và tôi sẽ gọi họ dậy," ông nói với khách xem. Có một dạo cảnh sát đóng cửa rạp, vì người ta sợ ông gọi được cả vua Louis XVI về.
-
-*Nguồn: M. Warner, "Darkness Visible", tạp chí Cabinet số 24, mùa đông 2006 đến 2007.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Năm chữ số, quên từ bên phải**
-
-Từ ngày 1 tháng 7 năm 1963, thư ở Hoa Kỳ mang mã ZIP gồm năm chữ số. Chữ số đầu chỉ một trong mười vùng lớn của cả nước. Chữ số thứ hai thu hẹp lại còn một bang hay một phần của bang, chữ số thứ ba chỉ một nơi chia thư lớn. Hai chữ số cuối chỉ đích danh bưu cục. Nơi nào chỉ việc chuyển thư đến chỗ chia thư lớn kế tiếp thì được quên hai chữ số cuối. Ở xa hơn thì được quên nhiều hơn. Chẳng ai phải quên hết trong một lần. Mỗi nơi quên cái mình không cần, và lá thư vẫn đến.
-
-*Nguồn: "ZIP Code Introduced", Thư viện Quốc hội Hoa Kỳ, có trích báo cáo năm 1963 của Bưu điện.*
-:::
-
-::: links
-**Truyện sau:** 2.5, *Thêm một điều kiện, bớt một chiều*, buổi sáng cuối cùng, với bốn giờ và hai tín hiệu.
-
-**Quay lại:** 2.3, *Cái còn lại là cái chưa quên*, ở đó Gerdisk buộc những cái bó mà bây giờ đã thành tấm lưới.
-
-**Bưu thiếp từ ga N2** (Giải tích nhiều biến): *"Oliver thân mến, chúng tôi cộng cả một thửa ruộng. Cộng từng hàng trước, rồi cộng các hàng. Ông hàng xóm cộng một lèo, và cũng ra thế. Chúng tôi đã cân luôn ruộng của ông ấy. Edmund & Sons, chi nhánh Đồng Ruộng."*
-
-**Trong Math3 Handbook:** A2, mục 2.4, định lý `thm:quo-second-isomorphism`, `thm:quo-third-isomorphism` và `thm:quo-correspondence`, ví dụ `ex:quo-two-planes`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Emmy Amalie Noether", MacTutor History of Mathematics Archive.*

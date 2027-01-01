@@ -1,233 +1,180 @@
 ---
-title: Tiếng chuông gần dần
+title: Tiếng chuông lại gần
+form: 2
+quote: "Tôi hỏi bữa tối bao giờ thì tới. Nó bảo nó đang tới, mỗi lúc một gần."
+by: "Oliver, một chiều đói bụng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sương mù phủ trên một đồng cỏ tròn có hàng rào, và ở giữa có một cây cọc. Trong đó có bốn mươi con cừu và một con dê, tất cả phải về chuồng trước khi trời tối. Không con cừu nào đứng sát rào, vì đường biên không thuộc về đồng cỏ. Thế là Alice, Oliver, giáo sư và chị chăn cừu lần theo một sợi thừng đi vào trong. Có cái gì đang rung.
+Con dê chẳng bao giờ cho ai biết nó định đi đâu, nên muốn biết thì phải đoán qua tiếng chuông. Chuông đeo ở cổ nó. Lúc nó đi, chuông mắc vào chòm râu nên im thin thít. Mỗi khi dừng lại nghĩ ngợi, nó lắc đầu, và chuông cứ kêu mãi cho đến khi nó đi tiếp. Mỗi lần dừng như thế, ta tính là một tiếng chuông.
+
+Chiều hôm ấy con dê lại đi dạo trong sương. Bác chăn cừu cần biết nên mang cỏ khô ra đặt cạnh cây cọc của nó, hay cứ để cỏ trong kho đến sáng mai. Cây cọc ấy nằm trên hàng rào của đồng cỏ tròn, ở $(60;\ 80)$, tức là cách cọc giữa $60$ bước về phía đông và $80$ bước về phía bắc. "Nó mà về thì thế nào cũng đói," bác nói. "Nó không về thì cỏ ẩm hết vì sương."
+
+Thế là Alice và Oliver ra ngoài nghe chuông.
+
+## Hai người nghe chuông
+
+Có hai lối đi thẳng cắt nhau ở cọc giữa, một lối về phía đông, một lối về phía bắc. Alice đi trên lối phía đông cho đến khi nghe tiếng chuông ở đúng hướng bắc, rồi đếm xem mình đã cách cọc giữa bao nhiêu bước. Oliver đi trên lối phía bắc cho đến khi nghe tiếng chuông ở đúng hướng đông, rồi cũng đếm như vậy. Con dê nghĩ lâu, nên cả hai đều kịp. Mỗi tiếng chuông cho họ hai con số, mà hai con số là một điểm trên đồng cỏ. Sau đó con dê đi tiếp, lại dừng, lại rung chuông.
+
+| Tiếng chuông | Alice: bước về phía đông | Oliver: bước về phía bắc | Còn cách cọc của con dê |
+|---:|---:|---:|---:|
+| 1 | 0 | 40 | 72,1 |
+| 2 | 30 | 60 | 36,1 |
+| 3 | 40 | 70 | 22,4 |
+| 4 | 45 | 75 | 15,8 |
+| 5 | 48 | 77,5 | 12,3 |
+| 6 | 50 | 78,75 | 10,1 |
+
+Cột cuối lại là Pythagoras. Ở tiếng chuông 4, con dê còn thiếu $15$ bước về phía đông và $5$ bước về phía bắc, mà $\sqrt{15^2+5^2}\approx15{,}8$.
+
+![Hình 1. Một tiếng chuông cho ta hai con số, và sáu tiếng chuông đầu tiên trên bản đồ. Nét đứt là hàng rào.](figs/01-vi.svg)
+
+Alice thích những danh sách có quy luật. Số bước còn thiếu của Oliver cứ sau mỗi tiếng chuông lại giảm một nửa: $40$, $20$, $10$, $5$. Số bước còn thiếu của cô là $60$, $30$, $20$, $15$, $12$, $10$, tức là $60$ chia cho số thứ tự của tiếng chuông. Nếu con dê cứ giữ quy luật này thì tiếng chuông thứ $k$ vang lên ở chỗ
+
+$$x_k=\Bigl(60-\frac{60}k;\ 80-\frac{80}{2^k}\Bigr)$$
+
+Một danh sách vô tận các chỗ, có chỗ thứ nhất, thứ hai, thứ ba, ... gọi là một **dãy**. Dãy này không có chỗ cuối, và không tiếng chuông nào vang lên đúng ở cây cọc, vì cả hai số còn thiếu không bao giờ bằng $0$. Vậy con dê có đang về nhà không?
+
+"Lần nào nó cũng gần hơn lần trước," Oliver nói, như thể vậy là xong. Bác chăn cừu chỉ tay vào màn sương, về phía bụi phỉ ở $(66;\ 88)$, bên kia hàng rào. Con dê cũng mỗi lúc một gần bụi phỉ: cách $81{,}6$ bước ở tiếng chuông đầu, $45{,}6$ bước ở tiếng thứ hai, $18{,}5$ bước ở tiếng thứ sáu. Nhưng nó sẽ chẳng bao giờ lại gần bụi phỉ hơn $10$ bước. Mỗi lúc một gần thì chưa đủ. Phải gần đến mức nào người ta đòi cũng được.
+
+## Trò chơi với những vòng tròn
+
+Bác chăn cừu biến chuyện này thành một trò chơi. Bác đố một vòng tròn quanh cây cọc, nhỏ bao nhiêu tùy bác. Alice và Oliver phải đáp bằng số thứ tự của một tiếng chuông, sao cho từ tiếng ấy trở đi, mọi tiếng chuông đều vang lên bên trong vòng. Vòng nào họ cũng đáp được thì đúng là chuông đang về cây cọc.
+
+| Bác đố vòng bán kính | Câu đáp | Vì sao |
+|---:|---|---|
+| 20 | từ tiếng thứ 4 | tiếng 3 còn cách 22,4 bước, tiếng 4 cách 15,8 bước |
+| 10 | từ tiếng thứ 7 | tiếng 6 vẫn ở ngoài một chút, cách 10,1 bước |
+| 1 | từ tiếng thứ 61 | ở tiếng 60, riêng phía đông đã thiếu 1 bước |
+
+![Hình 2. Vòng 20 bước và vòng 10 bước quanh cây cọc của con dê. Từ một tiếng nào đó trở đi, mọi tiếng chuông đều ở trong vòng.](figs/02-vi.svg)
+
+Bác mới đố ba vòng, mà vòng thì có vô số. Alice bèn tìm một câu đáp dùng được cho mọi vòng. Ở tiếng chuông thứ $k$, phía đông thiếu $60/k$ bước, còn phía bắc thiếu $80/2^k$ bước. Phía bắc không bao giờ thiếu nhiều hơn phía đông. Lúc đầu là $40$ so với $60$. Sau mỗi tiếng chuông, phía bắc giảm đúng một nửa, còn phía đông giảm nhiều nhất là một nửa: từ $60$ xuống $30$, rồi từ $30$ xuống $20$. Vậy $80/2^k$ luôn nhỏ hơn $60/k$.
+
+Con dê có thể đi về phía đông trước rồi về phía bắc sau, nên nó cách cây cọc không quá $60/k+60/k=120/k$ bước. Nếu bác đố vòng bán kính $r$ thì mọi tiếng chuông có số thứ tự lớn hơn $120/r$ đều ở trong vòng. Với bán kính $10$, cách tính này bảo "sau tiếng thứ $12$", trong khi từ tiếng thứ $7$ đã được rồi. Chẳng sao cả, vì không ai đòi câu đáp sớm nhất.
+
+Giữa sương mù, "về đến nơi" nghĩa là như thế. Dãy $x_k$ có **giới hạn** $a$ nếu với mỗi vòng tròn quanh $a$, nhỏ đến mấy, mọi điểm của dãy kể từ một số thứ tự nào đó đều nằm trong vòng. Ta cũng nói dãy **hội tụ** đến $a$, viết là $x_k\to a$. Chỉ hữu hạn tiếng chuông được phép ở ngoài, và vòng càng nhỏ thì số tiếng ở ngoài có thể càng nhiều.
+
+Giới hạn chỉ có một mà thôi. Quanh hai chỗ khác nhau, ta vẽ được hai vòng nhỏ đến mức không chạm nhau, và các tiếng chuông về sau không thể cùng lúc ở trong cả hai vòng.
+
+::: {.verse}
+**Đố chuông**
+
+| Bác đố vòng mười bước:
+| "Từ tiếng bảy," thưa ngay.
+| Bác thu vòng còn một:
+| "Sáu mươi mốt đây này."
+|
+| Vòng nhỏ bằng chiếc bánh,
+| Vòng nhỏ bằng hạt kê:
+| "Phải chờ lâu hơn chút,
+| Nhưng rồi chuông cũng về."
+|
+| Vòng nào cũng có số,
+| Bác nghĩ mãi chưa ra
+| Vòng nào dê chẳng tới.
+| Dê thì đã gần nhà.
 :::
 
-Trong sương mù, tai là cái la bàn tốt và là cái thước tồi.
+## Oliver mang cỏ ra
 
-"Từ đằng kia," Oliver nói và chỉ tay. "Bao xa nhỉ?"
+Sau tiếng chuông thứ 10, Oliver hết kiên nhẫn. Số của cậu đã là $79{,}92$, nên với cậu thế là xong: số phía bắc đã tới nơi, vậy thì con dê cũng phải tới nơi. Cậu ôm cỏ khô ra cây cọc, đặt xuống, rồi cúi chào rất trịnh trọng.
 
-"Ba mươi bước," Alice nói.
+Trước mặt cậu chẳng có ai. Con dê đang đứng cách đó sáu bước về phía tây, miệng chẳng có cọng cỏ nào, vì số của Alice mới là $54$. Ở tiếng chuông thứ 10, phần của cô còn thiếu $60/10=6$ bước.
 
-"Một trăm ba mươi," giáo sư nói.
+![Hình 3. Hai con số của tiếng chuông qua từng lần kêu. Mỗi số tiến đến giới hạn của riêng mình, nhanh chậm khác nhau.](figs/03-vi.svg)
 
-"Nó đấy," chị chăn cừu nói. Họ đang đứng cạnh cây cọc giữa đồng, và chỉ nhìn thấy cây cọc với đôi ủng của chính mình. "Chắc Chắn đấy. Con dê." Chị đã rút trong áo ra một tảng muối. Nó to bằng ổ bánh mì, một bên đã bị liếm tròn. "Nó đứng đâu, cả đàn đứng đấy. Nó đến thì cả đàn đến. Nên đừng bắt bốn mươi con. Bắt một con."
+Oliver sai vì trả lời thay cho cả hai người. Nhưng cậu cũng có chỗ đúng: có thể theo dõi riêng từng con số. Khoảng cách đến cây cọc là cạnh dài của một tam giác vuông, hai cạnh ngắn là phần còn thiếu về phía đông và phần còn thiếu về phía bắc. Cạnh dài không bao giờ ngắn hơn một trong hai cạnh kia, và không bao giờ dài hơn cả hai cộng lại. Vậy nếu khoảng cách tiến đến $0$ thì từng phần còn thiếu phải tiến đến $0$. Còn nếu cả hai phần còn thiếu tiến đến $0$ thì khoảng cách cũng tiến đến $0$. Hai con số của một điểm gọi là hai **tọa độ** của nó. Một dãy điểm hội tụ khi và chỉ khi dãy tọa độ thứ nhất và dãy tọa độ thứ hai đều hội tụ. Hai giới hạn ấy chính là hai tọa độ của điểm giới hạn.
 
-"Thế nó có đến không ạ?" Alice hỏi.
+![Hình 4. Con dê ở tiếng chuông 4. Khoảng cách ít nhất bằng mỗi cạnh ngắn, và nhiều nhất bằng hai cạnh ngắn cộng lại.](figs/04-vi.svg)
 
-"Chắc Chắn mà," chị chăn cừu nói. Nghe không giống câu trả lời là có.
+Nhờ thêm người thứ ba ghi độ cao thì điều trên vẫn đúng với ba con số, và bao nhiêu con số cũng vậy. Nhờ thế, mọi điều mà Chương 2 của tập N1 biết về giới hạn của dãy số đều dùng được ở đây, lần lượt cho từng tọa độ. Chẳng hạn, nếu một con dê khác đi đến điểm $b$ trong khi con dê này đi đến $a$, thì điểm chính giữa hai tiếng chuông đi đến điểm chính giữa $a$ và $b$.
 
-## Hai sợi thừng
+## Buổi chiều phân vân
 
-Cuộn thừng của chị chăn cừu dài hai trăm bước, cứ mười bước có một nút. Họ cắt đôi. Một nửa buộc vào cọc rồi kéo thẳng về đông. Nửa kia kéo thẳng về bắc. Ai để tay trên thừng thì không thể lạc.
+Chiều hôm sau, con dê muốn hai thứ cùng một lúc: cây sồi ở $(0;\ 30)$ và cây táo ở $(0;\ -30)$. Alice ghi được $60;\ 30;\ 20;\ 15;\ 12;\ 10$, tức là $60/k$, tiến đến $0$. Oliver ghi được $-30;\ 30;\ -30;\ 30;\ -30;\ 30$ và phải chạy bở hơi tai.
 
-Cái mẹo với đôi tai là của Oliver. Cậu tự hào về nó suốt cả buổi sáng.
+![Hình 5. Buổi chiều thứ hai. Con dê qua lại mãi giữa hai cây, nên dãy không có giới hạn.](figs/05-vi.svg)
 
-"Anh không cần biết nó ở cách bao xa," cậu nói. "Anh chỉ cần biết lúc nào nó ở ngang ngay bên cạnh anh. Anh đi dọc sợi thừng, lúc đầu tiếng chuông ở phía trước. Đi quá thì nó ở phía sau. Ở giữa có một chỗ mà nó rung đúng ngang hông. Anh đếm nút ở đó là có số đông của nó."
+Biết đâu dãy này vẫn có giới hạn mà ta chưa nhận ra? Không có, và bác chăn cừu chỉ cần một vòng tròn để chứng tỏ điều đó. Từ mỗi tiếng chuông đến tiếng kế tiếp, con dê đi ít nhất $60$ bước. Nhưng hai điểm cùng nằm trong một vòng bán kính $10$ thì cách nhau chưa đến $20$ bước. Vậy dù bác vẽ vòng bán kính $10$ ở đâu, hai tiếng chuông liền nhau cũng không bao giờ cùng ở trong vòng, nên không thể có chuyện "từ một tiếng nào đó trở đi, mọi tiếng đều ở trong vòng". Dãy không có giới hạn gọi là dãy **phân kỳ**. Phân kỳ không có nghĩa là chạy đi thật xa. Dãy này suốt đêm vẫn quanh quẩn gần giữa đồng cỏ.
 
-"Chỉ có số đông thôi," Alice nói.
+Vậy mà vẫn có thứ đến nơi. Chỉ giữ lại những tiếng chuông mang số chẵn: chúng tiến đến cây sồi. Những tiếng mang số lẻ thì tiến đến cây táo. Giữ lại vô số tiếng chuông của một dãy, theo đúng thứ tự cũ, ta được một **dãy con**. Nếu cả dãy có giới hạn thì mọi dãy con đều có cùng giới hạn ấy, vì những tiếng chuông về sau của dãy con cũng là những tiếng chuông về sau của dãy. Vì thế, chỉ cần hai dãy con có giới hạn khác nhau là biết ngay cả dãy không có giới hạn.
 
-"Thì em lấy sợi kia, em sẽ có số bắc. Rồi mình gọi to lên." Cậu đã đi rồi. "Chỉ cần tai tốt," giọng cậu vọng ra từ màn trắng, "mà tai thì anh có."
+## Lúc nào cũng ở trong, rồi ra tới rào
 
-![Hình 1. Ai đi dọc sợi thừng cho đến khi chuông rung ngang ngay bên cạnh thì có được một con số. Muốn biết một nơi thì cần cả hai.](figs/2-ropes.svg)
+Bác chăn cừu để ý một điều ở buổi chiều đầu tiên. Tiếng chuông nào cũng vang lên bên trong đồng cỏ, cách cọc giữa chưa đến $100$ bước. Vậy mà cái chỗ mà chuông tiến đến lại nằm trên hàng rào. Nếu đồng cỏ không kể rào thì ở tiếng chuông nào con dê cũng thuộc đồng cỏ, còn giới hạn thì không.
 
-Chuông rung. Cứ chừng năm phút nó lại rung, mỗi lần chỉ một tiếng, như có ai chợt nhớ ra điều gì.
+Với một **tập đóng**, tức là tập hợp giữ toàn bộ biên của mình, chuyện ấy có xảy ra được không? Giả sử mọi tiếng chuông đều ở trong một tập đóng mà giới hạn lại ở ngoài. Ở truyện 2.1 ta đã thấy, một điểm nằm ngoài tập đóng thì có một sợi dây quây quanh mà không chạm vào tập hợp. Nhưng những tiếng chuông về sau phải ở trong vòng dây ấy, và chúng lại thuộc tập hợp. Hai điều này không thể cùng đúng. Vậy tập đóng giữ lại giới hạn của mọi dãy nằm trong nó.
 
-"Sáu mươi!" Oliver gọi.
+Chiều ngược lại cũng đúng, nhờ vậy ta có một phép thử. Nếu có một điểm trên biên mà tập hợp không giữ, hãy chọn một điểm thuộc tập hợp trong vòng bán kính $1$ quanh điểm ấy, một điểm nữa trong vòng bán kính $\frac12$, một điểm nữa trong vòng bán kính $\frac13$, ... Lúc nào cũng chọn được, vì biên nghĩa là như thế. Ta có ngay một dãy trong tập hợp mà giới hạn thì không thuộc tập hợp. Vậy một tập hợp là đóng khi và chỉ khi không dãy nào trong nó có giới hạn ở ngoài.
 
-Lại một tiếng. "Ba mươi!"
+![Hình 6. Bên trái: mọi tiếng chuông ở trong đồng cỏ không kể rào, còn giới hạn thì không. Bên phải: nếu tập hợp là đóng thì giới hạn ở ngoài sẽ có một vòng dây không chứa tiếng chuông nào.](figs/06-vi.svg)
 
-Giáo sư ghi. Chị chăn cừu đứng bên cọc, chìa tảng muối ra trước mặt.
+## Khi không ai biết chỗ đến
 
-"Hai mươi!" Sau đó là mười lăm, rồi mười hai, rồi mười. Mỗi con số, giọng Oliver lại gần hơn, vì cậu đang lần thừng quay về. Và giọng cậu cao hơn, vì cậu đang vui.
+Còn một câu hỏi nữa, và đó là câu hỏi của bác chăn cừu. Giả sử ta không biết có cây cọc nào cả, chỉ có những tiếng chuông. Liệu ta có còn nói được rằng chuông đang tiến đến một chỗ nào đó không?
 
-"Nó đang đến!" cậu hét. "Lúc nãy nó ở sáu mươi, giờ nó ở mười! Nó đến cây cọc! Nó về không, cháu cảm thấy mà! Chìa muối ra đi ạ!"
+Oliver đề nghị so mỗi tiếng chuông với tiếng kế tiếp. Nếu quãng đường giữa hai tiếng liền nhau ngắn lại đến mức nào cũng được, thì hẳn con dê sắp đến nơi. Nghe rất có lý. Nhưng thử cho con dê đi thẳng về phía đông, lần đầu $1$ bước, rồi $\frac12$, rồi $\frac13$, rồi $\frac14$ bước. Ta có $\frac13+\frac14$ lớn hơn $\frac12$. Bốn quãng tiếp theo cộng lại cũng lớn hơn $\frac12$, vì quãng nào cũng ít nhất là $\frac18$. Tám quãng sau nữa cũng vậy, mười sáu quãng sau nữa cũng vậy. Các quãng đường ngắn lại đến mức nào cũng được, mà con dê thì vượt qua mọi gốc cây trên núi.
 
-Chị chăn cừu chìa muối ra. Giáo sư ngả mũ, vì ông chưa được ai giới thiệu với con dê này. Oliver bước ra khỏi sương, tay đặt trên cái nút đầu tiên. Cậu đã soạn sẵn một bài diễn văn ngắn.
+![Hình 7. Các quãng đường 1, 1/2, 1/3, ... Gộp 2, 4, rồi 8 quãng thì lần nào cũng dài hơn 1/2, nên con đường này không có điểm dừng.](figs/07-vi.svg)
 
-Họ chờ. Chuông rung.
+Phải so mỗi tiếng chuông về sau với mọi tiếng chuông khác về sau, chứ không chỉ với tiếng liền kề. Một dãy gọi là **dãy Cauchy** nếu với mỗi khoảng cách, nhỏ đến mấy, mọi tiếng chuông kể từ một số thứ tự nào đó đều cách nhau ít hơn khoảng ấy. Khi đó dãy chắc chắn hội tụ, dù chưa ai gọi được tên chỗ đến. Lý do là các số của Alice và các số của Oliver khi ấy cũng lập thành dãy Cauchy, mà dãy số Cauchy thì có giới hạn, vì trục số không có lỗ hổng. Điều cuối cùng này chúng ta mượn từ Chương 3 của tập N1.
 
-Nó có đến không? Các số của Oliver là 60, 30, 20, 15, 12, 10. Nếu là bạn, bạn sẽ hỏi gì trước khi chìa muối ra?
+## Con đường đã đi
 
-## Số của Alice
-
-"Bốn mươi," Alice gọi từ sợi thừng kia.
-
-Chẳng ai nghe cô cả. Cô vẫn gọi suốt từ nãy, nhưng Oliver gọi to hơn, nên cô bắt đầu viết số lên một đống tuyết cũ.
-
-"Bốn mươi bước về bắc," cô nói khi mọi người đã đứng quanh cô. "Trước đó nó ở không, trước nữa ở bốn mươi, trước nữa lại ở không. Nó cứ thay phiên như thế."
-
-Họ đặt hai cột số cạnh nhau.
-
-| Tiếng thứ | Đông (Oliver) | Bắc (Alice) |
-|---|---|---|
-| 1 | 60 | 40 |
-| 2 | 30 | 0 |
-| 3 | 20 | 40 |
-| 4 | 15 | 0 |
-| 5 | 12 | 40 |
-| 6 | 10 | 0 |
-
-Oliver nhìn cột bên trái, nó vẫn đẹp như lúc nãy. Rồi cậu nhìn cột bên phải.
-
-"Nó chạy qua chạy lại," cậu nói.
-
-"Nó về không theo số *của anh*," Alice nói. "Anh nghe đúng lắm. Chỉ có điều con dê không phải là một số. Nó là hai số. Một số đã yên mà số kia chưa yên thì chính nó chẳng đến nơi nào cả."
-
-"Nhưng anh đã đứng ở đó mà! Tiếng thứ tư, số mười lăm, anh đứng đúng chỗ nó vừa đứng!" Oliver nghĩ lại. "Trên thừng có cái gì đó," cậu thú nhận. "Hãy còn ấm."
-
-"Vậy đó là một trong những số không của nó," Alice nói.
-
-Cậu nhìn tảng muối, nhìn chiếc mũ của giáo sư, rồi cất bài diễn văn đi. "Tiếng thứ năm lại xa ra," cậu nói. "Bốn mươi hai bước. Lúc anh hét là nó đang đến thì nó đang *đi ra*."
-
-"Tôi đã bảo rồi," chị chăn cừu nói. "Chắc Chắn mà."
-
-![Hình 2. Hai mươi tiếng chuông đầu tiên của con dê. Oliver nghe được chúng dồn về bên trái. Còn chuyện chúng nhảy lên nhảy xuống thì cậu không nghe được.](figs/2-goat.svg)
-
-## Một nửa, rồi nghĩ một lúc
-
-Rồi có tiếng chuông khác. Nó trầm hơn, già hơn, và bị móp một chỗ.
-
-"Ồ," chị chăn cừu nói. Chị bỏ mũ trùm xuống. "*Cụ* đã dậy rồi ạ?"
-
-Lần này cả hai cùng gọi, và giáo sư ghi cả hai số.
-
-| Tiếng thứ | Đông | Bắc | Cách cọc |
+| Dãy tiếng chuông | Số của Alice | Số của Oliver | Giới hạn |
 |---|---|---|---|
-| 1 | 80 | 60 | 100 |
-| 2 | 40 | 30 | 50 |
-| 3 | 20 | 15 | 25 |
-| 4 | 10 | 7,5 | 12,5 |
-| 5 | 5 | 3,75 | 6,25 |
+| Buổi chiều đầu | $60-60/k$, tiến đến 60 | $80-80/2^k$, tiến đến 80 | cây cọc $(60;\ 80)$ |
+| Buổi chiều thứ hai | $60/k$, tiến đến 0 | $-30;\ 30;\ -30;\ \ldots$ | không có |
+| Chỉ các tiếng số chẵn của buổi ấy | tiến đến 0 | luôn là 30 | cây sồi $(0;\ 30)$ |
+| Các quãng 1, 1/2, 1/3, ... | vượt qua mọi số | luôn là 0 | không có |
 
-"Cừu già đấy," chị chăn cừu nói. "Cụ đi một nửa chỗ còn lại. Rồi cụ đứng nghĩ. Rồi lại đi một nửa. Cả đời cụ thế, tội nghiệp, và chưa ai nỡ giục cụ bao giờ."
+![Hình 8. Cần hỏi gì ở một dãy tiếng chuông và hỏi theo thứ tự nào.](figs/08-vi.svg)
 
-"Vậy thì nó chẳng bao giờ đến nơi," Oliver nói. Sau vụ con dê, cậu đã thận trọng hơn. "Lúc nào cũng còn lại một nửa. Sau một trăm tiếng vẫn thiếu một tí."
+Nhân tiện xin kể nốt: buổi chiều đầu tiên ấy con dê vẫn được ăn cỏ. Nó dừng cách bó cỏ sáu bước, đúng như danh sách quy định, rồi bỏ luôn danh sách mà bước tới ăn.
 
-"Nhưng nó đang gần hơn," giáo sư nói.
-
-"*Gần hơn* thì chưa đủ. Cháu đi từ lán ra chỗ cái bơm thì cháu cũng gần biển hơn đấy ạ."
-
-Chị chăn cừu nhìn từ người này sang người kia, như nhìn hai con cừu cùng chúi đầu vào một cái xô. "Gần hơn cái gì?" chị hỏi.
-
-Bên cây cọc im phăng phắc.
-
-"Đấy mới là câu phải hỏi," Alice nói chậm rãi. "Không phải *nó có đến không*. Mình phải nói muốn nó gần đến mức nào. Rồi mình xem nó có gần hơn mức ấy không. Và có ở lại đó không."
-
-"Cánh tay tôi dài một bước," chị chăn cừu nói. "Kể cả muối."
-
-Oliver tính, môi cậu mấp máy. Một trăm, năm mươi, hai mươi lăm, mười hai phẩy năm. "Đến tiếng thứ tám thì chưa đầy một bước," cậu nói. "Bảy mươi tám phân. Mà sau đó thì chỉ có ít hơn."
-
-"Thế nếu chị ấy muốn một gang tay hẹp?" Alice hỏi. "Mười phân?"
-
-"Thì là tiếng thứ mười một. Nếu chị ấy bảo một sợi tóc thì lâu hơn, nhưng anh cũng tìm ra. Nói mức nào cũng được, từ một tiếng nào đó trở đi là nó nằm trong mức ấy. Với con dê thì anh không nói thế được. Cứ bảo ba mươi bước đi, thì cứ hai tiếng nó lại nhảy ra ngoài một lần."
-
-"Mà mình còn chẳng cần cột cuối," Alice nói. Cô nghiêng đầu nhìn cái bảng. "Nó không bao giờ ở xa hơn hai số cộng lại, vì mình có thể đi dọc theo thừng. Đi về đông, rồi đi về bắc. Và nó không bao giờ ở gần hơn số lớn trong hai số. Nên nếu cả hai số cùng về không thì nó *phải* đến đây. Còn chỉ một số không chịu về thì nó không đến được."
-
-![Hình 3. Các tiếng chuông của cừu già. Bạn cứ nói một vòng tròn quanh cây cọc, nhỏ bao nhiêu cũng được. Từ một tiếng nào đó trở đi, nó ở trong vòng và ở lại đó.](figs/2-ewe.svg)
-
-Chuông rung, gần lắm rồi. Lại một tiếng. Trong sương có một mảng sương sẫm hơn, và mảng sẫm ấy có tai. Nó dừng lại cách cọc bảy mươi tám phân và nghĩ.
-
-Chị chăn cừu chìa cánh tay ra.
-
-::: {.play #two-listeners}
-![](figs/play-still.svg)
-
-**Hai người nghe.** Bạn nghe một tiếng chuông, và với mỗi tiếng bạn chỉ có hai con số từ hai sợi thừng. Bạn nghe bao lâu tùy thích. Rồi bạn nói tiếng chuông có đến một nơi nào không. Lúc ấy sương mới mở ra, và bạn nhìn thấy đường đi. Có năm con vật, và một con đến một nơi không phải là cây cọc. Nếu chơi trên giấy, bạn nhờ ai đó đọc từng cặp số, và đoán xong rồi mới chấm các điểm.
-:::
+Chiều thứ ba, con dê chẳng có dự định gì. Nó lang thang chỗ này chỗ kia rồi quay lại, và tiếng chuông không theo một quy luật nào. Alice chỉ biết đúng một điều: không tiếng nào vang lên từ bên ngoài hàng rào. Chừng ấy đã đủ để nói rằng ở một nơi nào đó trong đồng cỏ, các tiếng chuông phải chen chúc vào nhau chưa? Đó là chuyện của truyện sau.
 
 ## Bí mật toán học
 
-Một dãy nơi chốn $x_1,x_2,x_3,\dots$ **hội tụ** đến một nơi $a$ nếu khoảng cách từ nó đến $a$ nhỏ hơn mọi con số mà người ta đưa ra, và cứ nhỏ hơn mãi từ đó. Bạn đưa ra $\varepsilon>0$ nào cũng có một số $N$ sao cho
+> **Giới hạn:** dãy điểm $x_k$ có giới hạn $a$, viết là $x_k\to a$, nếu với mỗi $\varepsilon>0$ có một số $N$ sao cho $\lVert x_k-a\rVert<\varepsilon$ với mọi $k\ge N$. Có nhiều nhất một điểm $a$ như thế.
+>
+> **Từng tọa độ một:** một dãy trong $\mathbb R^n$ hội tụ đến $a$ khi và chỉ khi mỗi tọa độ trong $n$ tọa độ của dãy hội tụ đến tọa độ tương ứng của $a$.
+>
+> **Dãy con:** nếu $x_k\to a$ thì mọi dãy con đều hội tụ đến $a$.
+>
+> **Tập đóng:** $A$ là tập đóng khi và chỉ khi giới hạn của mọi dãy hội tụ trong $A$ đều thuộc $A$. Bao đóng $\overline A$ là tập hợp tất cả các giới hạn của những dãy hội tụ trong $A$.
+>
+> **Dãy Cauchy:** nếu với mỗi $\varepsilon>0$ có một số $N$ sao cho $\lVert x_k-x_m\rVert<\varepsilon$ với mọi $k,m\ge N$, thì dãy hội tụ trong $\mathbb R^n$.
 
-$$\lVert x_k-a\rVert<\varepsilon\quad\text{với mọi }k\ge N$$
+Cách đọc các ký hiệu: $x_k$ là điểm thứ $k$ của dãy. Chữ cái Hy Lạp $\varepsilon$, đọc là ép-xi-lon, là bán kính của vòng mà bác chăn cừu đố, còn $N$ là số thứ tự trong câu đáp. Số $N$ được phép phụ thuộc vào $\varepsilon$, vì bác đố trước. Ký hiệu $\lVert\cdot\rVert$ là độ dài của Chương 1. Chương ấy còn có hai cách đo khác, với "vòng tròn" là hình vuông. Chúng cho cùng những giới hạn này, vì trong mỗi hình vuông quanh $a$ có một hình tròn nhỏ hơn quanh $a$, và trong mỗi hình tròn lại có một hình vuông nhỏ hơn.
 
-Vẫn là câu nói của năm thứ nhất, chỉ thay độ lớn của một số bằng độ dài của một mũi tên. Nói theo kiểu hàng rào: mỗi hình cầu quanh $a$, dù nhỏ đến đâu, cũng chứa mọi nơi của dãy, chỉ trừ hữu hạn nơi.
+## Sổ tay của Alice
 
-Điều Alice nhìn ra chính là dụng cụ để làm việc ấy. Với một nơi có hai số $x$ và $y$, ta có
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giới hạn | Bác chăn cừu đố một vòng, hai bạn đáp một số | Nói được "sắp đến nơi" mà không cần thấy lúc đến |
+| Từng tọa độ một | Alice trên một lối, Oliver trên một lối | Đổi câu hỏi về các chỗ thành câu hỏi về các số |
+| Phân kỳ | Qua lại giữa hai cây | Nhớ rằng không có giới hạn không có nghĩa là ở rất xa |
+| Dãy con | Chỉ giữ các tiếng số chẵn | Tìm ra phần có đến nơi |
+| Tập đóng và giới hạn | Con dê lọt ra tới hàng rào | Thử xem một tập hợp có đóng không |
+| Dãy Cauchy | Mọi tiếng chuông về sau đều gần nhau | Chứng minh có giới hạn mà không cần biết chỗ đến |
 
-$$\max(|x|,|y|)\le\sqrt{x^2+y^2}\le|x|+|y|$$
+## Thử nghĩ xem
 
-Vì vậy một dãy trong mặt phẳng hội tụ đúng khi các số đông của nó hội tụ và các số bắc của nó cũng hội tụ. Trong không gian thì có ba số, trong $\mathbb R^n$ thì có $n$ số, và điều ấy vẫn đúng. Nhưng phải là *tất cả* các số. Con dê là dãy $\left(\frac{60}k,\,40\text{ hoặc }0\right)$, và nó không hội tụ đến đâu cả.
+1. Một con dê khác lần lượt rung chuông ở $(1;\ 0)$, $(0;\ \frac12)$, $(-\frac13;\ 0)$, $(0;\ -\frac14)$, rồi cứ như vậy đi vòng quanh cọc giữa. Dãy tiếng chuông của nó có giới hạn không? Nếu vòng có bán kính $\frac1{10}$ thì câu đáp là gì?
+2. Bác chăn cừu nhổ cọc giữa ra khỏi đồng cỏ đóng của mình. Phần còn lại có đóng không?
+3. Một dãy có hai dãy con cùng tiến đến điểm $a$. Cả dãy có nhất định phải tiến đến $a$ không?
 
-Còn một điều nữa, cho ai không biết trước nơi $a$. Nếu các nơi của một dãy gần *nhau* đến mức nào tùy ý, thì có một nơi để chúng đi đến. Người ta gọi đó là tiêu chuẩn Cauchy, và nó cũng làm riêng được với từng số một.
-
-## Thử tại nhà: một cái chuông, hai đôi tai
-
-Hai người ngồi ở hai bức tường của căn phòng, hai bức gặp nhau ở một góc, và nhắm mắt lại. Người thứ ba đi tất, bước quanh phòng, thỉnh thoảng vỗ tay một cái. Mỗi người ngồi chỉ tay thẳng ra khỏi bức tường của mình, từ chỗ mà tiếng vỗ ở ngay trước mặt. Chẳng ai trong hai người biết người thứ ba ở đâu. Cả hai cùng chỉ thì biết.
-
-Rồi người thứ ba đóng vai con dê: cứ lại gần bức tường này, và chạy qua chạy lại dọc bức tường kia. Một người nghe sẽ hét lên "Dừng, đến nơi rồi!" Còn người kia sẽ cười.
-
-## Câu đố
-
-1. Con vật thứ ba, ở tiếng thứ $k$, có số đông là $40+\frac{20}k$ và số bắc là $30-\frac{30}k$. Nó đi đến đâu? Từ tiếng thứ mấy thì nó cách nơi ấy chưa đầy một bước?
-2. Con thứ tư đi quanh cây cọc và lúc nào cũng cách cọc đúng 50 bước. Oliver nói: "Khoảng cách yên rồi, vậy nó cũng yên." Có đúng không?
-3. Một con cừu không bao giờ rời đồng cỏ của hợp đồng, nơi mọi chỗ đều cách cọc ít hơn ba đoạn. Dãy của nó hội tụ đến một nơi. Nơi ấy có nhất thiết nằm trong đồng cỏ không?
-
-::: answers
-**1.** Đến $(40,30)$. Khoảng cách là $\frac{\sqrt{20^2+30^2}}k=\frac{36{,}06}k$, và nó nhỏ hơn 1 từ $k=37$. **2.** Không. Nó có thể đi vòng tròn mãi mãi. Nhưng *nếu* nó đến một nơi thì nơi ấy cũng cách cọc đúng 50 bước. **3.** Không. Với 2,9 rồi 2,99 rồi 2,999 đoạn về đông, nó hội tụ đến một nơi ngay trên dây thép. Nếu hợp đồng ghi "nhiều nhất là ba" thì câu trả lời là có. Đó là phép thử cho tập đóng: không dãy nào của nó thoát ra ngoài được.
+::: {.answers}
+**Lời giải.** 1. Có, giới hạn là cọc giữa. Tiếng chuông thứ $k$ cách cọc $\frac1k$ bước. Tiếng thứ 10 cách đúng $\frac1{10}$, không nhỏ hơn $\frac1{10}$, nên câu đáp là "từ tiếng thứ 11". 2. Không. Các điểm $(1;\ 0)$, $(\frac12;\ 0)$, $(\frac13;\ 0)$, ... đều thuộc phần còn lại, còn giới hạn của chúng là cọc giữa thì không. 3. Không nhất định. Có thể có những tiếng chuông không thuộc dãy con nào trong hai dãy con ấy. Ở buổi chiều thứ hai, các tiếng số $2, 6, 10, \ldots$ và các tiếng số $4, 8, 12, \ldots$ đều tiến đến cây sồi, còn các tiếng số lẻ thì không. Nếu mỗi tiếng chuông đều thuộc một trong hai dãy con thì câu trả lời là có.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai nghe mà biết chuông ở đâu chính xác đến từng bước, trong sương mù lại càng không. Với tiếng trầm, tai vẫn lệch vài độ kể cả những hôm đẹp trời. Và cừu già không phải là một chấm. Khi nó ở gần hơn chiều dài của chính nó thì "bảy mươi tám phân" là tính đến chóp mũi.
+**Ai nghĩ ra trước?** Loại dãy ở cuối truyện mang tên Augustin-Louis Cauchy. Nhưng năm 1817, bốn năm trước Cauchy, Bernard Bolzano đã công bố một bài có cùng ý tưởng ấy. Ít người để ý, và mãi đến sau khi ông mất, các ý tưởng của ông mới được biết đến rộng rãi. Cái tên cũng ra đời muộn: năm 1906 Maurice Fréchet viết về "các điều kiện của Cauchy", và cụm từ tiếng Anh "Cauchy sequence" được tìm thấy trong một bài báo năm 1920.
 
-Hơn nữa, sáu tiếng chuông chẳng chứng minh được gì. Từ sáu số đầu của một dãy, không ai biết được nó đi về đâu. Alice và Oliver biết, vì ngày nào con dê cũng làm thế, và vì chúng tôi đã nói cho bạn biết quy tắc.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Bernard Bolzano", MacTutor; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", MacTutor.*
 
-## Trên bến tàu
+**Một điểm giữa đầm lầy.** Trong những năm 1820, nhà thiên văn J. L. Tiarks và người đo đạc David Thompson phải chọn ra điểm xa nhất về phía tây bắc của hồ Lake of the Woods, vì biên giới giữa Canada và Hoa Kỳ đi qua đó. Điểm ấy rơi vào giữa đầm lầy, không dựng được mốc nào lâu bền. Người ta đành quan sát các vì sao ở một chỗ cách đó chừng 4600 feet về phía nam, rồi xếp ở đấy một chồng gỗ cao 12 feet.
 
-Cừu già liếm muối. Chị chăn cừu gãi giữa hai tai nó và nói với nó thật lâu, giọng nho nhỏ. Mọi người nhìn xuống ủng của mình, vì đó là chuyện riêng.
-
-"Một," cuối cùng chị nói to với loài người. "Còn ba mươi chín!"
-
-"Cháu định cảm ơn nó đã đến," Oliver nói. "Trong bài diễn văn ấy ạ." Đã soạn sẵn rồi nên cậu đọc cho cừu già nghe, và nó nghe được một nửa.
-
-Alice viết khổ thơ dưới hai cột số.
-
-::: verse
-| "Gần rồi!" "Gần hơn cái chi?"
-| Một gang, một tấc, nói đi, tôi chờ.
-| Nhỏ như sợi tóc, sợi tơ,
-| vào trong ở lại, bây giờ mới tin.
-:::
-
-"Giờ làm tiếp đi," chị chăn cừu nói. "Cả hai số. Tiếng nào cũng ghi, đến trưa. Tôi muốn có đủ."
-
-"Nhưng nó có đến nơi nào đâu ạ," Oliver nói. "Chị cần mấy số ấy làm gì?"
-
-Chị chăn cừu thò tay vào dưới chiếc áo bằng mấy con cừu và lấy ra một bánh pho mát. Nó tròn, dẹt, to bằng cái đĩa. Rồi chị rút một cây kim trên mũ trùm.
-
-"Vẽ bản đồ," chị nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đang làm việc hôm nay · Mỗi phút năm giây**
-
-Tàu thả neo trong sương mù thì phải rung chuông. Luật nói rõ rung thế nào: rung nhanh, khoảng năm giây, và chậm nhất một phút sau lại rung. Nếu tàu dài từ một trăm mét trở lên thì chuông ở phía mũi, và ngay sau tiếng chuông là tiếng cồng ở phía đuôi. Nhờ vậy, ai nghe thấy cả hai thì biết đó là một con tàu dài chứ không phải hai con tàu nhỏ. Tàu máy đang chạy thì chậm nhất hai phút phải kéo một hồi còi dài. Tiếng chuông nói rằng có người đang nằm đây. Tiếng còi nói rằng có người đang tới.
-
-*Nguồn: Inland Navigation Rules của Hoa Kỳ, Rule 35, "Sound signals in restricted visibility", 33 CFR 83.35.*
-:::
-
-::: card
-**Đó là ai? · Người lắng nghe có giải Nobel**
-
-Lawrence Bragg sinh ở Adelaide năm 1890 và nhận giải Nobel Vật lý năm 1915 cùng với cha mình. Hai cha con đã tìm ra cách suy ra cấu trúc của tinh thể từ những tia X mà nó tán xạ. Năm ấy ông 25 tuổi. Từ năm đó đến 1919, ông có một việc khác. Ông cố vấn cho ban bản đồ của tổng hành dinh Anh ở Pháp về cách tìm đại bác bằng tiếng nổ. Nếu không thấy ánh chớp, người ta ghi lại ở ba hoặc bốn trạm xem tiếng nổ đến lúc nào. Từ những chênh lệch nhỏ về thời gian, người ta tính ra chỗ của khẩu pháo. Không trạm nào tự mình biết được.
-
-*Nguồn: Quỹ Nobel, "Lawrence Bragg, Biographical"; H. Bateman, "Mathematical Theory of Sound Ranging", Monthly Weather Review, tháng 1 năm 1918.*
-:::
-
-::: links
-**Truyện sau:** 2.3, *Đồng cỏ không để lọt gì*. Một con dê chẳng đến nơi nào, và một bánh pho mát biết nhiều hơn thế.
-
-**Quay lại:** N1 2.2, *Cứ nói gần bao nhiêu*. Ở đó lần đầu tiên có người hỏi "gần hơn cái gì?", và chỉ cần một con số để trả lời.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Oliver thân mến, máy của chúng tôi cũng đi một nửa chỗ còn lại rồi đứng nghĩ. Chúng tôi không bao giờ đợi đến cuối. Chúng tôi hỏi khách muốn gần đến mức nào, và khi đã đủ gần thì gửi hóa đơn. Khách chưa bao giờ thấy khác gì. Edmund & Sons, chi nhánh Gần Đúng."*
-
-**Trong Math3 Handbook:** N2, mục 2.2, định nghĩa `def:top-sequence-limit`, mệnh đề `prop:coordinatewise-convergence`, `prop:top-closed-sequences` và `prop:top-cauchy-complete`.
-:::
+*Nguồn: E. M. Douglas, "Boundaries, Areas, Geographic Centers and Altitudes of the United States", U.S. Geological Survey Bulletin 817, 1930.*

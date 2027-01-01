@@ -1,127 +1,142 @@
-"""The pictures of tale 3.6: a child on each side of Number Eight, the small machine, and the wall that calls the eighth gauge."""
-from math import cos, radians, sin
+"""The six pictures of A2 3.6: one plate from both sides of a wall, gauges that are lost and gauges that come home, and Number Eight."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import COLUMN, EIGHT, ONE, RANKS, ROW, THREE, TWO, rank
 
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, cat, line, person, save, text
-
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
+READER = ('officer', dict(coat='#4a5560', hair='#777777'))
+TEXT = {
+    'en': dict(
+        front='in front: columns', behind='behind: rows', same='(1, 2), (2, 4), (1, 2): one direction', twice='the second is twice the first',
+        lost='lost', home='come home', gauges='independent gauges at the exit, m', plates=['plate A', 'plate A₂', 'plate A₃'],
+        old='old dials 1 to 8', new='new dials', beats='beats', rank='rank', row='row', column='column',
+        road=[('Two counts', '(1, 2) and (1, 2, 1): 1 = 1'), ('Reasons differ', 'plate A₃: 2 and 2'), ('Two subtractions', 'm − (m − r) = r'),
+              ('Each field', '1 + 1 = 0: rank 2, not 3'), ('Forgotten push', 'x − z shows 0, x − y 2'), ('Number Eight', 'both sides: 6, 5, 4, 4')],
+        titles=['A wall between two copies of the plate 1 2 1, 2 4 2. In front Oliver with coloured columns, behind it the meter reader with coloured rows',
+                'Three bars: of 2 gauges 1 is lost and 1 comes home, of 2 none is lost, of 3 one is lost and 2 come home',
+                'The plate of Number Eight with eight rows and columns. Ones and minus ones in seven cells, columns 1 and 4 and rows 3 and 4 empty',
+                'Pairs of bars of the heights 8, 6, 5, 4 and 4 for the beats 0 to 4',
+                'The column 1, 2 on the left and the row 1, 2, 1 on top make the plate 1 2 1, 2 4 2',
+                'Six steps with an example each: two counts, reasons differ, two subtractions, each field, forgotten push, Number Eight']),
+    'vi': dict(
+        front='phía trước: cột', behind='phía sau: hàng', same='(1; 2), (2; 4), (1; 2): một hướng', twice='hàng hai gấp đôi hàng một',
+        lost='mất', home='về nhà', gauges='số đồng hồ độc lập ở lối ra, m', plates=['biển A', 'biển A₂', 'biển A₃'],
+        old='mặt số cũ 1 đến 8', new='mặt số mới', beats='số nhịp', rank='hạng', row='hàng', column='cột',
+        road=[('Hai lần đếm', '(1; 2) và (1; 2; 1): 1 = 1'), ('Lý do khác nhau', 'biển A₃: 2 và 2'), ('Hai phép trừ', 'm − (m − r) = r'),
+              ('Trường nào cũng thế', '1 + 1 = 0: hạng 3 còn 2'), ('Cú đẩy bị quên', 'x − z chỉ 0, x − y chỉ 2'), ('Số Tám', 'hai phía: 6, 5, 4, 4')],
+        titles=['Bức tường nằm giữa hai bản của tấm biển 1 2 1, 2 4 2. Phía trước là Oliver với các cột tô màu, phía sau là bác ghi số với các hàng tô màu',
+                'Ba thanh: trong 2 đồng hồ mất 1 và về 1, trong 2 không mất chiếc nào, trong 3 mất 1 và về 2',
+                'Tấm biển của Số Tám có tám hàng tám cột. Bảy ô ghi số 1 hoặc trừ 1, cột 1, cột 4 và hàng 3, hàng 4 trống',
+                'Các cặp cột cao 8, 6, 5, 4 và 4 cho các nhịp 0 đến 4',
+                'Cột 1, 2 bên trái và hàng 1, 2, 1 phía trên làm ra tấm biển 1 2 1, 2 4 2',
+                'Sáu bước, mỗi bước một ví dụ: hai lần đếm, lý do khác nhau, hai phép trừ, trường nào cũng thế, cú đẩy bị quên, Số Tám']),
+}
 
 
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+def wall(t, num):
+    s = Sheet(700, 340)
+    s.line(20, 322, 680, 322, GREY, 2)
+    for k in range(15):                                  # bricks, each row moved by half a brick
+        y, h = 22 + 20 * k, 20
+        for x, w in ((332, 36),) if k % 2 else ((332, 18), (350, 18)):
+            s.rect(x, y, w, h, SAND, GREY, 1.2)
+    for x, title, line, fill in ((75, 'front', 'same', lambda i, j: (ORANGE, .28)), (445, 'behind', 'twice', lambda i, j: (BLUE, .22))):
+        s.text(x + 89, 34, t[title], bold=True)
+        rows = [[num(a) for a in row] for row in ONE]
+        for i, row in enumerate(rows):
+            for j, word in enumerate(row):
+                s.rect(x + 61 * j, 62 + 43 * i, 56 if title == 'front' else 61, 43 if title == 'front' else 38, fill(i, j)[0], opacity=fill(i, j)[1])
+                s.text(x + 61 * j + 28, 62 + 43 * i + 26, word)
+        s.path(f'M{x - 4},56 h-8 v98 h8', 'none', INK, 2.5)
+        s.path(f'M{x + 183},56 h8 v98 h-8', 'none', INK, 2.5)
+        s.text(x + 89, 182, t[line], size=15)
+    s.add(kit.person('oliver', 290, 322, .95, 1, 30), kit.person(READER, 410, 322, .95, -1, 30))
+    return s
 
 
-def field(x, y, r, n, rim=INK, w=2):
-    """A small gauge without a number. n is between -10 and 10, nought is at the top."""
-    a = radians(130*n/10)
-    return [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{w}"'), line(x, y-r*.92, x, y-r*.68, INK, 1.4), line(x, y, x+r*.74*sin(a), y-r*.74*cos(a), INK, 2), dot(x, y, 2.2, INK)]
+def home(t, num):
+    s = Sheet(700, 250)
+    for x, key, colour in ((250, 'lost', GREY), (390, 'home', BLUE)):
+        s.rect(x, 14, 20, 16, colour, r=3, opacity=.75)
+        s.text(x + 28, 28, t[key], at='start', bold=True)
+    for i, (plate, name) in enumerate(zip((ONE, TWO, THREE), t['plates'], strict=True)):
+        y, m, r = 52 + 48 * i, len(plate), rank(plate)
+        s.text(190, y + 24, name, at='end', bold=True)
+        for k in range(m):
+            gone = k < m - r
+            s.rect(210 + 130 * k, y, 126, 36, GREY if gone else BLUE, r=3, opacity=.45 if gone else .75)
+        for x, n in ((210 + 65 * (m - r), m - r), (210 + 130 * (m - r) + 65 * r, r)):
+            if n:
+                s.rect(x - 14, y + 5, 28, 26, '#fff', r=4)
+                s.text(x, y + 24, num(n), bold=True)
+    for k in range(4):
+        s.text(210 + 130 * k, 214, num(k), GREY, size=14)
+    s.text(405, 238, t['gauges'], GREY, size=14)
+    return s
 
 
-def pot(x, y, n, s=1.0, c='#3a2f24', full=8):
-    """A pot of glass with a scale, filled up to n. (x, y) is the middle."""
-    w, h = 46*s, 58*s; f = max(0, min(h-4, (h-6)*n/full)) if n is not None else 0
-    return [rect(x-w/2, y-h/2, w, h, PAPER, f'rx="5" opacity=".9" stroke="{INK}" stroke-width="2.4"'), rect(x-w/2+2, y+h/2-2-f, w-4, f, c, 'rx="3"')]+[line(x-w/2+2, y+h/2-2-(h-6)*k/4, x-w/2+9, y+h/2-2-(h-6)*k/4, IRON, 1.2) for k in range(1, 4)]
-
-
-if __name__ == '__main__':
-    # ---- 1: in front of Number Eight, and behind it
-    W, H = 760, 500
-    b = [rect(0, 0, W, 232, DARK), rect(0, 206, W, 26, FLOOR), rect(20, 18, W-40, 96, IRON, f'stroke="{INK}" stroke-width="3"')]
-    b += [f'<circle cx="150" cy="130" r="120" fill="{GOLD}" opacity=".14"/>']
+def eight(t, num):
+    s = Sheet(700, 400)
+    x0, y0, w, h = 170, 62, 50, 40
+    s.text(x0 + 4 * w, 22, t['old'], bold=True)
+    s.text(x0 - 44, y0 - 12, t['new'], bold=True, at='end')
     for k in range(8):
-        b += [dot(75+k*87, 66, 34, PAPER, f'stroke="{INK}" stroke-width="3.5"'), dot(75+k*87, 66, 4, INK)]+[line(75+k*87+29*sin(radians(-130+26*i)), 66-29*cos(radians(-130+26*i)), 75+k*87+24*sin(radians(-130+26*i)), 66-24*cos(radians(-130+26*i)), INK, 1.4) for i in range(11)]
-    b += [person('alice', 236, 222, .92, 1, 0), rect(262, 212, 34, 16, PAPER, f'stroke="{INK}" stroke-width="1.4"'), cat(82, 220, .8)]
-    b += [rect(0, 232, W, 14, '#7b6257', f'stroke="{INK}" stroke-width="2"'), rect(0, 246, W, 254, BRICK), rect(0, 468, W, 32, '#4a4f57'), f'<circle cx="396" cy="372" r="130" fill="{GOLD}" opacity=".15"/>']
-    for k in range(8):
-        x = 75+k*87
-        b += [line(x+d, 246, x+d*.5, 292, '#a98a68', 2) for d in range(-28, 29, 8)]+field(x, 306, 17, 0, IRON, 3)
-    b += [person(('officer', dict(h=146, coat='#3d4f6b', hair='#77736c')), 330, 488, 1.0, 1, 40), dot(384, 372, 9, GOLD, f'stroke="{INK}" stroke-width="2"')]
-    b += [person('oliver', 480, 488, 1.0, 1, 0)]
-    for x0, n in ((570, 2), (686, 6)):
-        for k in range(n):
-            b += [f'<g transform="translate({x0} {482-k*12}) rotate({(-3, 2, -1, 3, -2, 1)[k]}) scale(.8)">'+''.join(tin(0, 0, ('',)*8, 13, 9, 8))+'</g>']
-    save('1-sides.svg', W, H, b, 'Number Eight twice. Above it is seen from the front: eight large dials without hands, and before them Alice with one slip of paper and the cat. Below it is seen from behind: belts lead to eight small gauges, and Oliver stands before a heap of two strips of tin and a heap of six, while Gerdisk holds the lamp')
+        s.text(x0 + w * (k + .5), y0 - 12, num(k + 1), GREY, size=15)
+        s.text(x0 - 18, y0 + h * (k + .5) + 5, num(k + 1), GREY, size=15)
+    for i, row in enumerate(EIGHT):
+        for j, a in enumerate(row):
+            empty = not any(row) or not any(r[j] for r in EIGHT)
+            s.rect(x0 + w * j + 1, y0 + h * i + 1, w - 2, h - 2, BLUE if a else PALE if empty else SAND, r=3, opacity=.35 if a else .9 if empty else .5)
+            if a:
+                s.text(x0 + w * (j + .5), y0 + h * (i + .5) + 6, num(a), bold=True)
+    return s
 
-    # ---- 2: the small machine from both sides
-    W, H = 760, 380
-    b = [rect(300, 40, 160, 214, '#8b8f86', f'rx="12" stroke="{INK}" stroke-width="3"')]
-    for cx, cy, r in ((352, 104, 32), (406, 160, 26), (352, 206, 20)):
-        b += [dot(cx, cy, r, TIN, f'stroke="{INK}" stroke-width="2.6"'), dot(cx, cy, 6, INK)]
-    for k, n in enumerate((1, -1, 1)):
-        y = 74+k*72
-        b += gauge(214, y, 29, n, INK, -4, 4, 18)+[line(244, y, 300, y, INK, 2.6), line(460, y, 494, y, INK, 2.6)]
-        b += pot(520, y, 0, .86)+[text(520, y+8, '0', 21, INK, 'middle', 'font-weight="700"')]
-    for k, row in enumerate(((1, 2, 1), (2, 4, 2), (1, 1, 0))):
-        y = 74+k*72; b += tin(640, y, row, 38, 32, 21, IRON if k == 1 else INK)
-    b += [line(576, 146, 706, 146, RED, 4)]
-    b += [line(20, 282, W-20, 282, '#c9c2b0', 2)]
-    for x0, back in ((214, 0), (600, 1)):
-        for k in range(3):
-            x = x0-62+k*62; off = k == (2, 1)[back]
-            b += [dot(x, 316, 15, PAPER if off else (RED if back else BLUE), f'stroke="{IRON if off else INK}" stroke-width="2.6"{" stroke-dasharray=" + chr(34) + "5 4" + chr(34) if off else ""}')]
-        b += [text(x0, 366, '3 − 1 = 2', 24, RED if back else BLUE, 'middle', 'font-weight="700"')]
-    b += [text(407, 326, '=', 34, INK, 'middle', 'font-weight="700"')]
-    save('2-small.svg', W, H, b, 'A small machine. On the left its three dials stand on 1, −1, 1 and all three pots are empty. On the right are the strips 1, 2, 1 and 2, 4, 2 and 1, 1, 0, and the one in the middle is struck out. Below stands on both sides 3 − 1 = 2')
 
-    # ---- 3: the wall calls
-    W, H, FL = 760, 420, 366
-    b = [rect(0, 0, W, H, BRICK), rect(0, FL, W, H-FL, '#4a4f57')]
-    own = {(0, 3), (1, 7), (2, 1), (2, 10), (3, 5), (4, 8), (4, 2)}
-    hands = [3, -7, 0, 5, -2, 9, 1, -10, 6, -4, 0, 8, -1, 4, -9, 2, 7, -5, 10, -3]
-    seen = 0
-    for r in range(6):
-        for k in range(13):
-            x, y = 36+k*57, 36+r*56
-            if (r, k) in own:
-                b += field(x, y, 21, 0, GOLD, 6); seen += 1
-            else:
-                b += field(x, y, 21, hands[(7*r+3*k) % 20], IRON, 3)
-    assert seen == 7
-    x, y = 36+11*57, 36
-    b += [f'<circle cx="{x}" cy="{y}" r="44" fill="{GOLD}" opacity=".28"/>']+field(x, y, 21, 3, INK, 4)+[line(x-13, y-9, x-3, y+1, IRON, 1.6), line(x-3, y+1, x-9, y+11, IRON, 1.6)]
-    b += [line(560, 392, 606, 108, WOOD, 7), line(612, 392, 646, 108, WOOD, 7)]+[line(566+k*7.4, 356-k*46, 618+k*5.5, 356-k*46, WOOD, 5) for k in range(6)]+[dot(560, 398, 8, INK), dot(612, 398, 8, INK)]
-    b += [person(ISOLKA, 612, 212, 1.08, 1, 62)]
-    b += [person('alice', 330, 404, 1.02, 1, 30), person('oliver', 254, 404, 1.04, 1, 45), person(IRMIRK, 130, 404, 1.02, 1, 10), cat(420, 400, .75)]
-    save('3-wall.svg', W, H, b, 'A piece of the wall with many small gauges. Seven of them have a gold rim and their hands all stand on nought. Most other hands point elsewhere. Isolka stands on her ladder and reaches for one with a crack in the glass. Alice, Oliver, Irmirk and the cat look up')
+def ranks(t, num):
+    s = Sheet(700, 320)
+    s.line(110, 260, 650, 260, INK, 1.5)
+    s.line(110, 260, 110, 34, INK, 1.5)
+    for k in range(0, 9, 2):
+        s.line(104, 260 - 26 * k, 110, 260 - 26 * k, INK, 1.5)
+        s.text(98, 265 - 26 * k, num(k), at='end', size=14)
+    s.text(110, 22, t['rank'], bold=True)
+    for k, r in enumerate(RANKS):
+        x = 140 + 102 * k
+        s.rect(x, 260 - 26 * r, 34, 26 * r, ORANGE, r=2, opacity=.75)
+        s.rect(x + 38, 260 - 26 * r, 34, 26 * r, BLUE, r=2, opacity=.75)
+        s.text(x + 36, 252 - 26 * r, num(r), bold=True)
+        s.text(x + 36, 281, num(k))
+    s.text(380, 308, t['beats'], bold=True)
+    for x, key, colour in ((370, 'front', ORANGE), (530, 'behind', BLUE)):
+        s.rect(x, 20, 18, 16, colour, r=3, opacity=.75)
+        s.text(x + 25, 33, t[key].split(':')[0], at='start', size=15)
+    return s
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    for k, (n, row) in enumerate(zip((1, 0, 0), ((1, 2, 1), (2, 4, 2), (1, 1, 0)), strict=True)):
-        y = 48+k*66
-        b += gauge(60, y, 26, n, INK, -5, 5, 16)+[line(88, y, 170, 114, '#b7a48c', 2.4), line(286, y, 326, y, IRON, 2.4)]+tin(228, y, row, 34, 28, 18)
-        b += pot(352, y, (1, 2, 1)[k], .9, '#a9772e', 7)+[text(352, y+7, str((1, 2, 1)[k]), 19, INK, 'middle', 'font-weight="700"')]
-    b += [text(420, 122, '?', 34, RED, 'middle', 'font-weight="700"'), text(228, 240, '3 − ? = ?', 22, IRON, 'middle', 'font-weight="700"')]
-    save('play-still.svg', W, H, b, 'The small machine: three dials on 1, 0, 0, the strips 1, 2, 1 and 2, 4, 2 and 1, 1, 0, and three pots with 1, 2 and 1')
+
+def outer(t, num):
+    s = Sheet(700, 230)
+    x0, y0, w, h = 260, 84, 66, 50
+    s.text(x0 + 1.5 * w, 22, t['row'], BLUE, bold=True)
+    s.text(x0 - 80, y0 + h + 5, t['column'], ORANGE, bold=True, at='end')
+    for j, a in enumerate(ROW):
+        s.cell(x0 + w * j + 2, 34, w - 4, 38, num(a), BLUE, .25, bold=True)
+    for i, a in enumerate(COLUMN):
+        s.cell(x0 - 62, y0 + h * i + 2, 50, h - 4, num(a), ORANGE, .3, bold=True)
+        for j, b in enumerate(ROW):
+            assert ONE[i][j] == a * b
+            s.cell(x0 + w * j + 2, y0 + h * i + 2, w - 4, h - 4, num(a * b), SAND, 1)
+    s.text(x0 + 1.5 * w, 212, t['plates'][0], bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((wall, home, eight, ranks, outer, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
