@@ -2,25 +2,25 @@
 from math import cos, radians, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import BENCH, HILL, MOST, STAIR, unhappy
+from sums import BENCH, FLAT_HILL, HILL, MOST, STAIR, unhappy
 
 WOOD = '#e9dcc3'
 TEXT = {
-    'en': dict(rule='left + right, and half of it', example='2 and 4 give 3', needs='needs', stair='the stair', hill='the hill', most='the most', roof='nobody is above 12',
-               step=['the one', 'after 1 step', 'after 2 steps', 'after 4 steps'], left='and so on', owes='owes', bench='the bench has no end', floor=['the smallest', 'its neighbours', 'and theirs'],
+    'en': dict(rule='left + right, and half of it', example='2 and 4 give 3', needs='needs', stair='the stair', hill='the hill', flat='the flat hill', most='the most', roof='nobody is above 12',
+               step=['the most', 'after 1 step', 'after 2 steps', 'after 4 steps'], left='and so on', owes='owes', bench='the bench has no end', floor=['the smallest', 'its neighbours', 'and theirs'],
                road=[('Choose', 'the number of sweets'), ('Why it exists', 'only eight heaps'), ('Look there', 'no neighbour is above')],
                got='All eight heaps are equal.',
                titles=['A round table with eight plates. Three of them show the rule: 2, 3 and 4',
-                       'Two rings of eight heaps. In the stair from 1 to 8 the chairs with 1 and 8 fail, and in the hill the chairs with 1 and 5',
+                       'Three rings of eight heaps. In the stair from 1 to 8 the chairs with 1 and 8 fail, in the hill the chairs with 1 and 5, and in the flat hill the 1 and the two outer 4s',
                        'Three columns of sweets, each as high as the line at 12', 'Four round tables: the number 12 spreads from one chair to all eight',
                        'A bench with the numbers from minus 3 to 5, a stair that goes on to both sides', 'A floor of square tiles. The number 7 spreads from one tile to its neighbours and on',
                        'Three boxes: choose, why it exists, look there']),
-    'vi': dict(rule='trái + phải, rồi chia đôi', example='2 và 4 cho ra 3', needs='phải là', stair='cầu thang', hill='quả đồi', most='nhiều nhất', roof='không ai vượt quá 12',
-               step=['đứa ấy', 'sau 1 bước', 'sau 2 bước', 'sau 4 bước'], left='cứ thế mãi', owes='nợ', bench='ghế dài không có đầu nào', floor=['số nhỏ nhất', 'bốn viên bên cạnh', 'rồi những viên kế tiếp'],
+    'vi': dict(rule='trái + phải, rồi chia đôi', example='2 và 4 cho ra 3', needs='phải là', stair='cầu thang', hill='quả đồi', flat='đồi đỉnh phẳng', most='nhiều nhất', roof='không ai vượt quá 12',
+               step=['đứa nhiều nhất', 'sau 1 bước', 'sau 2 bước', 'sau 4 bước'], left='cứ thế mãi', owes='nợ', bench='ghế dài không có đầu nào', floor=['số nhỏ nhất', 'bốn viên bên cạnh', 'rồi những viên kế tiếp'],
                road=[('Chọn', 'số kẹo'), ('Vì sao tồn tại', 'chỉ có tám đống'), ('Nhìn vào đó', 'bên cạnh không thể hơn')],
                got='Cả tám đống bằng nhau.',
                titles=['Bàn tròn có tám chiếc đĩa. Ba chiếc đĩa minh họa luật: 2, 3 và 4',
-                       'Hai vòng tròn, mỗi vòng tám đống kẹo. Ở cầu thang từ 1 đến 8, ghế có 1 và ghế có 8 bị sai. Ở quả đồi, ghế có 1 và ghế có 5 bị sai',
+                       'Ba vòng tròn, mỗi vòng tám đống kẹo. Ở cầu thang từ 1 đến 8, ghế có 1 và ghế có 8 bị sai. Ở quả đồi, ghế có 1 và ghế có 5 bị sai. Ở đồi đỉnh phẳng, ghế có 1 và hai số 4 phía ngoài bị sai',
                        'Ba cột kẹo, cột nào cũng cao đúng đến vạch 12', 'Bốn chiếc bàn tròn: số 12 lan từ một ghế ra cả tám ghế',
                        'Chiếc ghế dài với các số từ âm 3 đến 5, như bậc thang kéo dài về hai phía', 'Nền gạch vuông. Số 7 lan từ một viên sang các viên bên cạnh rồi đi tiếp',
                        'Ba chiếc hộp: chọn, vì sao tồn tại, nhìn vào đó']),
@@ -60,26 +60,21 @@ def problem(t, num):
 
 
 def tries(t, num):
-    s = Sheet(700, 370)
-    for cx, heaps, name in ((180, STAIR, t['stair']), (520, HILL, t['hill'])):
+    s = Sheet(700, 300)
+    for cx, heaps, name in ((125, STAIR, t['stair']), (355, HILL, t['hill']), (580, FLAT_HILL, t['flat'])):
         wrong = unhappy(heaps)
-        table(s, cx, 185, 112, heaps, 22, bad=[c - 1 for c, _, _ in wrong])
-        s.text(cx, 190, name, size=17, bold=True)
+        table(s, cx, 138, 82, heaps, 18, bad=[c - 1 for c, _, _ in wrong])
         for chair, _, want in wrong:
-            x, y = place(cx, 185, 112, chair - 1)
-            words = f"{t['needs']} {num(float(want))}"
-            if chair == 1:
-                s.text(x, y - 36, words)
-            elif chair == 5:
-                s.text(x, y + 48, words)
-            else:
-                s.text(x - 30, y - 24, words, at='end')
+            x, y = place(cx, 138, 82, chair - 1)
+            dx, dy = {1: (0, -28), 8: (-22, -27), 5: (0, 38), 4: (20, 38), 6: (-20, 38)}[chair]
+            s.text(x + dx, y + dy, f"{t['needs']} {num(float(want))}", size=15)
+        s.text(cx, 288, name, size=17, bold=True)
     return s
 
 
 def most(t, num):
-    s = Sheet(700, 330)
-    base, unit = 280, 18
+    s = Sheet(700, 345)
+    base, unit = 262, 18
     roof = base - MOST * unit
     for x, strong in ((190, False), (330, True), (470, False)):
         for k in range(MOST):
@@ -88,10 +83,9 @@ def most(t, num):
     s.line(110, roof, 550, roof, INK, 2.5)
     s.text(560, roof + 5, '12', at='start', bold=True)
     s.text(330, roof - 18, t['roof'])
-    s.text(330, base + 46, t['most'], size=15)
-    s.size(590, base, 590, roof, '', 0)
-    s.text(604, (base + roof) / 2 - 6, '12 + 12', at='start', size=15)
-    s.text(604, (base + roof) / 2 + 16, '= 24', at='start', size=15)
+    s.text(330, base + 48, t['most'], size=15)
+    s.path(f'M190 {base + 38}V{base + 66}H278M382 {base + 66}H470V{base + 38}', stroke=GREY, width=1.8)
+    s.text(330, base + 72, '12 + 12 = 24', size=17, bold=True)
     return s
 
 

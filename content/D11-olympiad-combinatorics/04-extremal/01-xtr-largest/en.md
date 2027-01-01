@@ -7,7 +7,7 @@ by: "Professor Abel, to the cat"
 
 At the far end of the arcade, where the pier stops and the sea begins, there is a hall with a mast in it. The mast goes up through a hole in the glass roof and comes out among the gulls. There is no ship. The sailor who looks after the mast says that the ship was only there to hold it up, and that the floor does this just as well.
 
-Beside the mast stands a round table with eight chairs. On its edge, where a card table has a border of leaves, somebody has painted one sentence: *Each child shall have the mean of its two neighbours.* This means that you add what the child on your left has to what the child on your right has, and you take half of it. If your neighbours have $2$ and $4$ sweets, you must have $3$.
+Beside the mast stands a round table with eight chairs. On its edge somebody has painted one sentence: *Each child shall have the mean of its two neighbours.* This means that you add what the child on your left has to what the child on your right has, and you take half of it. If your neighbours have $2$ and $4$ sweets, you must have $3$.
 
 Six children from the beach were already sitting there. Alice and Oliver took the last two chairs. The sailor put a sack of sweets in the middle and a big knife beside it, since he had nothing against half a sweet. Tea would be served, he said, as soon as the sentence was true at all eight chairs at once.
 
@@ -27,15 +27,15 @@ A stair that is bent into a ring has one step from the top straight down to the 
 | 1, 2, 3, 4, 5, 4, 3, 2 | at the 1 and at the 5 | 2 and 4 |
 | 1, 2, 3, 4, 4, 4, 3, 2 | at the 1 and at the two outer 4s | 2, and 3½ twice |
 
-![Figure 2. Oliver's stair and his hill. The chairs at which the sentence fails have a thick ring.](figs/02-en.svg)
+![Figure 2. Oliver's stair, his hill and his flat hill. The chairs at which the sentence fails have a thick ring.](figs/02-en.svg)
 
-Each repair moved the trouble to another chair. Oliver could have gone on until supper, and three failures do not show that a fourth try must fail. But Alice had been looking at the places where it went wrong, and they had something in common. Trouble always sat at the biggest heap and at the smallest heap. In the middle of the slope everybody was happy.
+Each repair left trouble at the $1$ and put new trouble somewhere else. Oliver could have gone on until supper, and three failures do not show that a fourth try must fail. But Alice had been looking at the places where it went wrong, and they had something in common. There was always trouble at a biggest heap, and there was always trouble at a smallest heap. In the middle of the slope everybody was happy.
 
-## Whom one asks first
+## Whom to ask first
 
 So Alice did not begin at chair one. She asked all eight children who had the most.
 
-This is a question that always has an answer here. One goes once round the table and remembers the biggest heap so far, and after eight chairs one has it. Perhaps two children have the same number and nobody has more. Then one takes either of them.
+This is a question that always has an answer here. Go once round the table and remember the biggest heap so far, and after eight chairs you have it. Perhaps two children have the same number and nobody has more. Then take either of them.
 
 Suppose that the child with the most has $12$ sweets. The sentence on the table says that its two neighbours have $24$ together. And now look at what these two neighbours can have.
 
@@ -48,13 +48,13 @@ Suppose that the child with the most has $12$ sweets. The sentence on the table 
 
 If one neighbour had even a quarter of a sweet less than $12$, the other one would need a quarter more than $12$, and nobody has that. So both neighbours have exactly $12$.
 
-![Figure 3. The child with the most and its two neighbours. Together they need 24, and the line at 12 is the roof for everybody.](figs/03-en.svg)
+![Figure 3. The child with the most and its two neighbours. Together the two need 24, and no heap goes above the line at 12.](figs/03-en.svg)
 
-But then each of these neighbours is a child with the most as well. So one can ask it the same question, and its neighbours have $12$ too. From chair to chair this goes round the whole table until it meets itself on the other side. All eight children have the same number.
+But then each of these neighbours is a child with the most as well. So we can ask it the same question, and its neighbours have $12$ too. From chair to chair the $12$ goes round the whole table until it meets itself on the other side. All eight children have the same number.
 
 ![Figure 4. From one child with the most, the same number spreads to both sides. After four steps it has reached all eight chairs.](figs/04-en.svg)
 
-The number $12$ was not important. Whatever the biggest heap is, its neighbours must have just as much. And the other half of the answer is quickly checked: if all have the same, then each child has the mean of its neighbours. Three sweets each will do, which makes $24$ for the table, or five each, or half a sweet each. Oliver had been looking for the clever arrangement, and there is only the dull one.
+The number $12$ was not important. Whatever the biggest heap is, its neighbours must have just as much. And the other half of the answer is quickly checked: if all have the same, then each child has the mean of its neighbours. Three sweets each will do, which makes $24$ for the table, or five each, or half a sweet each. Oliver had been looking for a clever arrangement, and there is none.
 
 ::: {.verse}
 **The Heap That None Could Beat**
@@ -65,52 +65,52 @@ The number $12$ was not important. Whatever the biggest heap is, its neighbours 
 |     Has less. And that's the lot."
 |
 | I asked the heap that none could beat
-|     What stood on either hand.
-| "No more than mine on either seat,
-|     And less is likewise banned.
+|     What either side could hold.
+| "If one had less, the other seat
+|     Would beat me," I was told.
 |
-| So both have just as much as I,
-|     And so has each one's friend."
-| And round it went, and by and by
-|     The round came to its end.
+| "So both have just as much as I.
+|     Now ask the next in turn."
+| And round I went, and by and by
+|     There was no more to learn.
 :::
 
-While the kettle was being fetched, Oliver wrote the trick on the empty sack, in three lines. First choose something that one can compare, for example the number of sweets. Then say why there is a largest one or a smallest one. Then look at that one, and see what the rule forces there. The professor added the name that this has in books, the **extremal principle**. "Extremal" means: at the far end, where nothing goes beyond.
+While the kettle was being fetched, Oliver wrote the trick on the empty sack, in three lines. First choose something that you can compare, for example the number of sweets. Then say why there is a largest one or a smallest one. Then look at that one, and see what the rule forces there. The professor added the name that this has in books, the **extremal principle**. "Extremal" means: at the far end, where nothing goes beyond.
 
 ## When nobody has the most
 
-The second line on the sack is the one that people forget. Is there always a largest one? For eight heaps yes. But outside the hall, along the whole front of the sea, runs a bench, and the sailor maintains that it has no end on either side. Put a child on it at each place, and let each child have one sweet more than the child on its left. Somewhere the heaps are $1$, $2$, $3$, $4$, and the child with $3$ is happy, for it sits between $2$ and $4$. All are happy, as far as one can see. To the left of the $1$ sits a child with $0$, and then come children who owe sweets, first one, then two.
+The second line on the sack is the one that people forget. Is there always a largest one? For eight heaps yes. But outside the hall, along the whole front of the sea, runs a bench, and the sailor maintains that it has no end on either side. Put a child on it at each place, and let each child have one sweet more than the child on its left. Somewhere the heaps are $1$, $2$, $3$, $4$, and the child with $3$ is happy, for it sits between $2$ and $4$. All are happy, as far as one can see. To the left of the $1$ sits a child with $0$, and then come children who owe sweets, first one, then two. A debt is a number below $0$: the child who owes two sweets has the number $-2$.
 
 ![Figure 5. A piece of the endless bench. Each child has the mean of its neighbours, and no two have the same.](figs/05-en.svg)
 
-The sentence is true at each place, and yet no two children have the same. What has become of the proof? It cannot even begin. Each child has a neighbour who has more, so nobody has the most.
+The sentence is true at each place, and yet no two children have the same. What has become of the proof? It began with the child who has the most. On the bench each child has a neighbour who has more, so nobody has the most, and the proof fails at the first step.
 
-Alice then made a list of the places where one may ask for a largest or a smallest one.
+Alice then made a list of the places where you may ask for a largest or a smallest one.
 
 | Numbers | Is there a largest? | Is there a smallest? |
 |---|---|---|
 | Finitely many, such as eight heaps | Yes | Yes |
 | All whole numbers from 0 up | No | Yes, it is 0 |
 | 1, ½, ¼, ⅛ and so on without end | Yes, it is 1 | No, each has a half |
-| All whole numbers, with debts | No | No |
+| All whole numbers, also those below 0 | No | No |
 
-The second row is worth more than it seems to be. Take any collection of whole numbers from $0$ up, also an endless one, as long as it is not empty. It has a smallest member. For pick one of them, say $1000$. Only the numbers from $0$ to $999$ can be smaller, and these are finitely many. So start at $0$ and go up, and stop at the first number that belongs to the collection.
+The second row is the most useful one. Take any collection of whole numbers from $0$ up, also an endless one, as long as it is not empty. It has a smallest member. To see this, pick one of them, say $1000$. Only the numbers from $0$ to $999$ can be smaller, and these are finitely many. So start at $0$ and go up, and stop at the first number that belongs to the collection.
 
 ## The floor that has no wall
 
-One can use this at once. Think of a floor of square tiles that goes on for ever on all sides. On each tile lies a whole number of sweets, $0$ or more, and no debts are allowed. Each tile has the mean of its four neighbours, those with a common side. May the numbers differ?
+We can use this at once. Think of a floor of square tiles that goes on for ever on all sides. On each tile lies a whole number of sweets, $0$ or more, and no debts are allowed. Each tile has the mean of its four neighbours, those with a common side. May the numbers differ?
 
-Here one cannot ask for the largest, for perhaps there is none. But there is a smallest, as we have just seen. Say it is $7$. The four neighbours have $28$ together, and none of them has less than $7$. If one had more, another would have less. So all four have $7$, and then their neighbours have $7$, and by steps from tile to tile one comes to each tile of the floor. All tiles carry the same number.
+Here we cannot ask for the largest, for perhaps there is none. But there is a smallest, as we have just seen. Say it is $7$. The four neighbours have $28$ together, and none of them has less than $7$. If one had more, another would have less. So all four have $7$, and then their neighbours have $7$, and by steps from tile to tile we come to each tile of the floor. All tiles carry the same number.
 
 ![Figure 6. The smallest number on the endless floor. First the four neighbours must have it, and then the neighbours of these.](figs/06-en.svg)
 
-If debts are allowed, this falls too. Number the columns of the floor as the bench was numbered, and give each tile the number of its column. Then left and right add up to twice the number, above and below are equal to it, and all is in order without being equal.
+If debts are allowed, the tiles can carry different numbers. Number the columns of the floor as the bench was numbered, and give each tile the number of its column. Then the tiles on the left and on the right add up to twice the number in the middle, and the tiles above and below are equal to it. The sentence is true at each tile, and the tiles are not all equal.
 
 ## The road so far
 
 ![Figure 7. The three steps of the extremal principle, and what they gave at the table.](figs/07-en.svg)
 
-One recognises such a puzzle by two signs. There is a rule that compares each thing with its neighbours. And there is a reason for a largest or a smallest one. In the middle of a row such a rule says little, because a neighbour can give way to either side. At the far end one of the two sides is closed.
+You recognise such a puzzle by two signs. There is a rule that compares each thing with its neighbours. And there is a reason for a largest or a smallest one. In the middle of a row such a rule says little, because one neighbour may have less if the other has more. At the largest heap no neighbour can have more, and so none can have less.
 
 Then the tea came, and it was shared out quite equally, by a method that the sailor did not explain. Alice leaned back and looked up into the glass roof. From the mast ropes ran to all sides, and she followed one with her eyes as far as the next post, and from there another one. If at least three ropes end at each post, can one always find a round trip that comes home without using a post twice?
 
@@ -126,7 +126,7 @@ Then the tea came, and it was shared out quite equally, by a method that the sai
 >
 > so $a=b=M$. Step by step all numbers are equal to $M$.
 
-How to read the signs: $a\le M$ says that $a$ is at most $M$. If $a$ were smaller than $M$, then $b=2M-a$ would be larger than $M$, and this is not allowed. For the smallest number $m$ one turns the signs round. Then the neighbours are at least $m$, and so they are equal to $m$.
+How to read the signs: $a\le M$ says that $a$ is at most $M$. If $a$ were smaller than $M$, then $b=2M-a$ would be larger than $M$, and this is not allowed. For the smallest number $m$ we turn the signs round. Then the neighbours are at least $m$, and so they are equal to $m$.
 
 ## Alice's notebook
 
@@ -134,17 +134,17 @@ How to read the signs: $a\le M$ says that $a$ is at most $M$. If $a$ were smalle
 |---|---|---|
 | Finitely many things | The largest or the smallest, as I like | Two can share the first place. Take either |
 | Whole numbers from 0 up, also endlessly many | Only the smallest | There need not be a largest |
-| An endless row with debts, or with ever smaller parts | Nothing extreme for certain | The proof cannot begin, and the claim can be false |
-| A rule about neighbours | What it says at the extreme place | Go on from neighbour to neighbour, and check that one comes everywhere |
+| An endless row with debts, or with ever smaller parts | First whether there is an extreme one at all | If there is none, the proof fails at the first step |
+| A rule about neighbours | What it says at the extreme place | Go on from neighbour to neighbour, and check that you come everywhere |
 
 ## Think about it
 
 1. Eight children sit in a row and not in a ring. The sentence holds for the six in the middle, and the two at the ends have no rule. Must all have the same? Where can the child with the most sit?
-2. A bag holds finitely many whole numbers, all larger than $0$. Somebody says: each of them is the sum of two others from the bag, and I may take the same number twice. Can that be true? And what if numbers below $0$ may be in the bag?
-3. Ten lighthouses are joined by paths, and one can walk from each to each. Each lighthouse has the mean of the lamps of all its neighbours. Must all have the same number of lamps? Where do you need the word "ten", and where the sentence about walking?
+2. In a bag there are some whole numbers, at least one and only finitely many, and all are larger than $0$. Somebody says that each number in the bag is the sum of two numbers from the bag, and the two may be equal. Can that be true? And what if numbers below $0$ may be in the bag?
+3. Ten lighthouses are joined by paths, and you can walk from each to each. Each lighthouse has the mean of the lamps of all its neighbours. Must all have the same number of lamps? Where do you need the word "ten", and where the sentence about walking?
 
 ::: {.answers}
-**Answers.** 1. No. Heaps of $1$, $2$, $3$ and so on up to $8$ are allowed now. But a child with the most always sits at an end as well. For if it sits in the middle, its neighbours have the same, and so on until one reaches an end. 2. It cannot be true. Look at the smallest number in the bag. Two others, or the same one twice, are each larger than it, so their sum is larger too. With numbers below $0$ it is possible: take $-2$, $-1$, $1$ and $2$. Then $-2=(-1)+(-1)$, $-1=(-2)+1$, $1=2+(-1)$ and $2=1+1$. 3. Yes. Because there are ten, a largest number exists. Its neighbours cannot have more, so they have the same. Because one can walk from each to each, this reaches all ten. If the lighthouses fell into two groups without a path between them, each group could have a number of its own.
+**Answers.** 1. No. Heaps of $1$, $2$, $3$ and so on up to $8$ are allowed now. But a child with the most always sits at an end as well. For if it sits in the middle, its neighbours have the same, and so on until you reach an end. 2. It cannot be true. Look at the smallest number in the bag. The two numbers that add up to it are at least as large as it is. So their sum is at least twice the smallest number, and this is too much. With numbers below $0$ it is possible: take $-2$, $-1$, $1$ and $2$. Then $-2=(-1)+(-1)$, $-1=(-2)+1$, $1=2+(-1)$ and $2=1+1$. 3. Yes. Because there are ten, a largest number exists. Its neighbours cannot have more, so they have the same. Because you can walk from each to each, this reaches all ten. If the lighthouses fell into two groups without a path between them, each group could have a number of its own.
 :::
 
 ## History notes
