@@ -15,7 +15,7 @@ Oliver chỉ ngón tay đếm từng cây. Đếm mãi mới xong. Ba mươi ba 
 
 Alice cũng đếm. Cô bé đếm được ba mươi lăm.
 
-Sậy rắc rối ở chỗ ấy. Cây đếm rồi với cây chưa đếm trông y hệt nhau.
+Khổ nỗi là thế này: cây đếm rồi với cây chưa đếm trông y hệt nhau.
 
 Đúng lúc đó, vịt muốn sang bên kia ngắm nhà mình. Thế là vịt đi thẳng qua đống sậy.
 
@@ -43,17 +43,17 @@ Lại mười cây nữa.
 
 *Đủ mười thì buộc lại.*
 
-Đống sậy hết rồi. Còn mấy cây cuối cùng, ít quá, không đủ một bó. Mấy cây ấy đành nằm lẻ.
+Đống sậy hết rồi. Còn mấy cây cuối cùng, ít quá, không đủ một bó. Mấy cây ấy đành để lẻ. Bác dựng cả bó lẫn cây lẻ bên hàng rào.
 
 Oliver đếm lại lần nữa. Lần này loáng một cái là xong.
 
-![Em đưa ngón tay theo Oliver. Ngón tay cậu nhảy vào những đâu?](figs/04-vi.svg)
+![Em đưa ngón tay theo Oliver. Ngón tay cậu nhảy tới những chỗ nào?](figs/04-vi.svg)
 
 "Có bảy cây sậy!" Oliver reo.
 
 Lúc nãy cả đống to, sao giờ còn có bảy? Ai cũng quay sang nhìn vịt. Mèo Euclid còn ngó xuống dưới bụng vịt. Dưới đó chỉ có cỏ.
 
-Vậy bao nhiêu sậy kia đâu rồi? Em nói thử xem.
+Thế những cây sậy kia đâu hết rồi? Em nói thử xem.
 
 Alice cầm một bó lên, quay đầu bó về phía Oliver.
 
@@ -63,7 +63,7 @@ Oliver chạm ngón tay vào từng đầu sậy. Gọi là một bó, mà trong
 
 Cậu quay lại hàng rào, đếm từ đầu. Gặp một bó, cậu nhảy một bước dài. Gặp một cây lẻ, cậu nhảy một bước ngắn.
 
-Mười, hai mươi, ba mươi.
+Một chục là mười. Hai chục là hai mươi. Ba chục là ba mươi.
 
 Ba mươi mốt, ba mươi hai, ba mươi ba, ba mươi tư.
 
@@ -71,18 +71,20 @@ Ba mươi mốt, ba mươi hai, ba mươi ba, ba mươi tư.
 
 *Ba chục, thêm bốn, là ba mươi tư.*
 
+Lúc nãy em đoán bao nhiêu?
+
 ::: {.verse}
 **Buộc sậy**
 
 | Đống sậy rối tung lên,
-| Vịt đi qua là quên.
+| Đếm rồi lại cứ quên.
 | Đủ mười cây thì buộc,
 | Bó xong để một bên.
-
-| Ba bó buộc bằng dây,
-| Còn lại lẻ bốn cây.
-| Ba mươi, rồi thêm bốn,
-| Ba mươi tư là đây!
+|
+| Ba bó buộc chặt dây,
+| Bên cạnh bốn cây gầy.
+| Ba mươi tư, nhớ nhé:
+| Mời vịt giẫm lên đây!
 :::
 
 Vịt lại đi qua. Lần này vịt giẫm lên cả ba bó sậy, đi sang rồi lại đi về.
@@ -91,12 +93,12 @@ Chẳng ai phải đếm lại.
 
 ## Đến lượt em
 
-Em lấy một nắm to ống hút, bút chì hoặc mì Ý khô. Nhiều hơn hai mươi que nhé. Em lấy thêm mấy sợi dây thun.
+Em lấy một nắm to ống hút hoặc bút chì. Nhiều hơn hai mươi que nhé. Em lấy thêm mấy sợi dây thun.
 
 ![Trên bàn này có bao nhiêu ống hút?](figs/07-vi.svg)
 
 1. Đổ tất cả thành một đống. Em đoán xem có bao nhiêu.
-2. Đặt mỗi ngón tay một que. Đủ mười que thì lấy dây thun buộc lại. Cứ làm tiếp đến khi không còn đủ một bó.
+2. Đặt mỗi ngón tay một que. Đủ mười que thì lấy dây thun buộc lại, nhờ người lớn giúp một tay. Cứ làm tiếp đến khi không còn đủ một bó.
 3. Đếm các bó trước: mười, hai mươi. Rồi đếm tiếp các que lẻ.
 
 Em nhìn những que nằm lẻ xem. Có khi nào lẻ tới mười que không?
@@ -105,9 +107,9 @@ Cuối cùng, hai ngón tay em làm chân vịt. Cho vịt đi qua tất cả. E
 
 ## Bí mật toán học
 
-> Mười cây sậy lẻ buộc lại thành một bó mười. Đếm các bó theo chục trước, rồi đếm tiếp những cây lẻ.
+> Mười cây sậy lẻ buộc lại thành một bó mười. Đếm các bó trước: mười, hai mươi, ba mươi, rồi đếm tiếp những cây lẻ.
 
-Mỗi bó là một **chục**, mỗi cây lẻ là một **đơn vị**. Số 34 gồm 3 chục và 4 đơn vị.
+Mỗi bó là một **chục**, mỗi cây lẻ là một **đơn vị**. Hai chục là hai mươi, ba chục là ba mươi, bốn chục là bốn mươi. Số 34 gồm 3 chục và 4 đơn vị.
 
 ## Thử nghĩ xem
 
@@ -116,14 +118,14 @@ Mỗi bó là một **chục**, mỗi cây lẻ là một **đơn vị**. Số 3
 3. Vịt rút một cây sậy trong bó ra ăn mất. Bó ấy bây giờ bị làm sao? Bác Benno chữa bằng cách nào?
 
 ::: {.answers}
-**Trả lời.** 1. Hai mươi lăm cây. 2. Oliver. Bốn mươi là bốn bó, không lẻ cây nào. Mười bốn chỉ có một bó và bốn cây lẻ. 3. Trong bó chỉ còn chín cây, không gọi là một chục được nữa. Bác Benno lấy một cây lẻ nhét vào. Thế là lại đủ chục.
+**Trả lời.** 1. Hai mươi lăm cây. 2. Oliver. Bốn mươi là bốn bó, không lẻ cây nào. Mười bốn chỉ có một bó và bốn cây lẻ. 3. Trong bó chỉ còn chín cây, không gọi là một chục được nữa. Bác Benno lấy một cây lẻ nhét vào. Thế là lại đủ chục. Trên bàn trong tranh có 26 ống hút.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Mười vật gộp lại thành một thứ mới: một chục. Bé đếm từng bó thay cho từng que, mà vẫn nhớ trong mỗi bó có mười que. Cách viết số của chúng ta đều dựa vào bước này.
+**Ý chính.** Mười vật gộp lại thành một thứ mới: một chục. Bé đếm từng bó thay cho từng que, mà vẫn nhớ trong mỗi bó có mười que. Cách viết số của chúng ta bắt đầu từ chính bước này.
 
-**Khi bé nhầm.** Thấy ba bó và bốn que lẻ, bé có thể nói "bảy". Đừng nói ngay số đúng. Hãy tháo một sợi dây thun, để bé đếm số que trong bó, rồi buộc lại. Nhiều bé còn lẫn "mười bốn" với "bốn mươi". Hãy bày cả hai lên bàn và hỏi bé đống nào to hơn.
+**Khi bé nhầm.** Thấy ba bó và bốn que lẻ, bé có thể nói "bảy". Đừng nói ngay số đúng. Hãy tháo một sợi dây thun, để bé đếm số que trong bó, rồi buộc lại. Bé cũng có thể lẫn "mười bốn" với "bốn mươi". Hãy bày cả hai lên bàn và hỏi bé đống nào to hơn. Khi đếm, cách đọc hay đổi: tư là bốn, mốt là một, lăm là năm. Nếu bé ngơ ngác khi nghe "ba mươi tư", hãy nói cho bé biết như vậy. Đừng dùng mì Ý khô, vì buộc dây là gãy. Dây thun nhớ cất xa tầm tay em nhỏ.
 
 **Ngày mai.** Trên đường đi chợ, cùng bé đếm bước chân. Cứ mười bước thì gập một ngón tay. Đến nơi, đếm các ngón đã gập: mười, hai mươi, rồi đếm tiếp mấy bước cuối.
 

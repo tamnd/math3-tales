@@ -38,11 +38,12 @@ def heap(x, y, seed, k=.95, wide=150):
 
 
 def duck_house(x, y, k=1.0):
-    """The duck house without its roof: two posts, a low wall and the bare beams. 220 x 190 times k, the lower left corner at (x, y)."""
+    """The duck house without its roof: two posts, a low wall, a door and the bare beams. 220 x 190 times k, the lower left corner at (x, y)."""
     g = f'<g transform="translate({x} {y}) scale({k})" stroke="{DARK}" stroke-width="2.5" stroke-linejoin="round">'
     g += ''.join(f'<path d="M{a} -128 L{a + 12} -186" stroke-width="6"/>' for a in (10, 74, 138, 200))
     g += f'<rect x="0" y="-70" width="220" height="70" fill="{WOOD}"/>' + ''.join(f'<path d="M4 {b} H216" stroke-width="1.4"/>' for b in (-24, -47))
     g += f'<rect x="0" y="-130" width="12" height="130" fill="{WOOD}"/><rect x="208" y="-130" width="12" height="130" fill="{WOOD}"/><rect x="-8" y="-138" width="236" height="11" fill="{WOOD}"/><rect x="8" y="-196" width="210" height="11" fill="{WOOD}"/>'
+    g += f'<rect x="144" y="-127" width="54" height="125" fill="#cba06b"/><path d="M162 -127 V-2 M180 -127 V-2" stroke-width="1.4"/><circle cx="154" cy="-62" r="3.6" fill="{INK}" stroke="none"/>'
     return g + '</g>'
 
 
@@ -68,8 +69,9 @@ def hops(s, hand, tops, colour=RUST, big=0):
 
 def row(s, y):
     """Three bundles and four loose reeds on the fence. It returns the tops, from left to right."""
-    xs, loose = [212, 304, 396], [478, 528, 578, 628]
+    xs, loose = [200, 300, 400], [462, 510, 558, 606]
     assert (len(xs), len(loose)) == (BUNDLES, LOOSE)
+    assert loose[0] - xs[-1] < .7 * (xs[1] - xs[0])       # the jump to the first loose reed is a small one
     s.add(*(bundle(x, y, 1.0) for x in xs), *(reed(x, y, 1.05) for x in loose))
     return [(x, y - 168) for x in xs] + [(x, y - 134) for x in loose]
 
@@ -79,11 +81,11 @@ def straw(x, y, length, colour):
 
 
 TEXT = {
-    'en': dict(heap='A heap of reeds lies in the grass before a duck house without a roof, and a duck looks up at the sky',
+    'en': dict(heap='A heap of reeds lies in the grass before a duck house with walls and a door but without a roof. A duck looks over the wall',
                walk='The duck walks over the heap, and the reeds lie in another way than before', ten='A row of reeds lies side by side across a red band',
                jumps='Oliver points, and his finger jumps once on each bundle and once on each loose reed', top='The top of one bundle with its round ends and the red band',
                count='Three bundles with the numbers 10, 20 and 30, and after them four loose reeds with the numbers 31, 32, 33 and 34', table='Straws on a table: some lie in bundles with a rubber band, and some lie loose'),
-    'vi': dict(heap='Một đống sậy nằm trên cỏ trước ngôi nhà vịt chưa có mái, cô vịt ngước nhìn trời',
+    'vi': dict(heap='Một đống sậy nằm trên cỏ trước ngôi nhà vịt có tường, có cửa mà chưa có mái. Cô vịt nhìn qua tường',
                walk='Vịt đi ngang qua đống sậy, và sậy nằm khác hẳn lúc trước', ten='Mấy cây sậy nằm cạnh nhau trên một sợi dây đỏ',
                jumps='Oliver chỉ tay, ngón tay nhảy một bước lên mỗi bó và một bước lên mỗi cây sậy lẻ', top='Đầu một bó sậy với những đầu que tròn và sợi dây đỏ',
                count='Ba bó sậy mang số 10, 20, 30, rồi đến bốn que lẻ mang số 31, 32, 33, 34', table='Ống hút trên bàn: có ống nằm trong bó buộc dây thun, có ống nằm lẻ'),
@@ -94,7 +96,7 @@ def draw(lang, t, num):
     # 1: the heap
     s = Sheet(700, 400)
     meadow(s)
-    s.add(duck(132, 216, 1.15, 1), duck_house(24, 250, 1.0))
+    s.add(duck(92, 216, 1.1, 1), duck_house(24, 250, 1.0))
     s.add(guest('benno', 634, 300, 1.15, -1), heap(410, 366, 8))
     s.save('01', lang, t['heap'])
 
