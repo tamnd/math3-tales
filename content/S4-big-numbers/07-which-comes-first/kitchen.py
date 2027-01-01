@@ -82,7 +82,7 @@ def slate(s, x, y, w, h, lines=(), size=30, colour='#fff'):
 def visitor(x, y, i=0, k=1.0, look=1):
     """One of the visitors from the waist up, 64 high, with a coat and hair of their own and no name."""
     c, hair, skin = COATS[i % 8], HAIRS[(i * 5 + i // 6) % 6], TONES[(i * 3) % 4]
-    top = ('<path d="M-15 -50 C-16 -70 15 -72 15 -51 Z" fill="%s"/>' % hair, '<path d="M-16 -44 C-20 -72 16 -74 16 -50 C6 -52 -4 -54 -8 -40 Z" fill="%s"/>' % hair,
+    top = (f'<path d="M-15 -50 C-16 -70 15 -72 15 -51 Z" fill="{hair}"/>', f'<path d="M-16 -44 C-20 -72 16 -74 16 -50 C6 -52 -4 -54 -8 -40 Z" fill="{hair}"/>',
            f'<path d="M-15 -52 C-16 -68 15 -69 15 -52 Z" fill="{RUST if i % 2 else "#3f4a4d"}"/><path d="M-17 -52 H20" stroke-width="4.5"/>')[i % 3]
     return f'<g transform="translate({x} {y}) scale({k * look} {k})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-21 0 Q-22 -32 0 -33 Q22 -32 21 0 Z" fill="{c}"/><circle cy="-48" r="14.5" fill="{skin}"/>{top}<path d="M3 -47 h.1 M10 -47 h.1" stroke-width="3.6"/><path d="M3 -40 q4 3 7 0" fill="none"/></g>'
 

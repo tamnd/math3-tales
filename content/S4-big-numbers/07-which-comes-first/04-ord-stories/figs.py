@@ -90,7 +90,7 @@ def heard(lang, t):
     each, over = divmod(GREEN, BOWLS)
     for i in range(BOWLS):
         s.add(bowl(98 + i * 168, 306, 1.35, (False,) * each))
-    for i in range(over):
+    for _ in range(over):
         s.add(apple(500, 116, 1.45, red=False))
     s.save('04', lang, t['heard'])
 

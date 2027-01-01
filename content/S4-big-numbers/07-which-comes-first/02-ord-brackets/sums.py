@@ -1,12 +1,21 @@
 """The numbers of Two Hands on a Note."""
 
 
+def work(parts):
+    """The value of a line without brackets: first each times, then each plus."""
+    parts = list(parts)
+    for sign in '×+':
+        while sign in parts:
+            i = parts.index(sign)
+            a, b = parts[i - 1], parts[i + 1]
+            parts[i - 1:i + 2] = [a * b if sign == '×' else a + b]
+    return parts[0]
+
+
 def line(a, b):
-    """The value of 2 + 3 x 4 + 1 with hands before the number a and after the number b."""
-    parts = ['2', '+', '3', '*', '4', '+', '1']
-    parts[2 * a] = '(' + parts[2 * a]
-    parts[2 * b] += ')'
-    return eval(''.join(parts))
+    """The value of 2 + 3 × 4 + 1 with hands before the number a and after the number b."""
+    parts = [2, '+', 3, '×', 4, '+', 1]
+    return work([*parts[:2 * a], work(parts[2 * a:2 * b + 1]), *parts[2 * b + 1:]])
 
 
 if __name__ == '__main__':

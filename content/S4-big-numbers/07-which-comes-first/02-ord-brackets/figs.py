@@ -3,12 +3,11 @@
 import sys
 from pathlib import Path
 
-import kit
-from lighthouse import CREAM, DARK, INK, RED, ROOMS, STONE, WOOD, guest, quay
+from lighthouse import CREAM, DARK, INK, ROOMS, STONE, WOOD, guest, quay
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from kitchen import EDGE, SKIN, cup, glass, hand, note  # noqa: E402
+from kitchen import cup, glass, hand, note  # noqa: E402
 
 TABLES, CUPS, GLASSES = 2, 6, 4
 assert (TABLES * CUPS + GLASSES, TABLES * (CUPS + GLASSES)) == (16, 20)
