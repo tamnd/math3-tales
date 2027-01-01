@@ -21,20 +21,7 @@ Oliver wants two rods that are orthogonal for the floor and that both read plus.
 On paper it goes like this. Choose a floor $ax^2+bxy+cy^2$ and a first rod $(p,q)$ from the picture. The second rod is $(-bp-2cq,\ 2ap+bq)$, divided by what its two numbers have in common, and it may also point the other way. Put both rods into the formula of the floor and write down the two signs. Then take the next first rod.
 :::
 
-Here are all the cases. Read them after your guess. Each box shows the second rod and then the two readings, first rod first.
-
-| First rod | $x^2+4xy+y^2$ | $x^2+xy+y^2$ | $x^2+2xy+y^2$ |
-|---|---|---|---|
-| (1, 0) | (-2, 1): 1, -3 | (-1, 2): 1, 3 | (-1, 1): 1, 0 |
-| (2, 1) | (-5, 4): 13, -39 | (-4, 5): 7, 21 | (-1, 1): 9, 0 |
-| (1, 1) | (-1, 1): 6, -2 | (-1, 1): 3, 1 | (-1, 1): 4, 0 |
-| (1, 2) | (-4, 5): 13, -39 | (-5, 4): 7, 21 | (-1, 1): 9, 0 |
-| (0, 1) | (-1, 2): 1, -3 | (-2, 1): 1, 3 | (-1, 1): 1, 0 |
-| (-1, 2) | (0, 1): -3, 1 | (1, 0): 3, 1 | (-1, 1): 1, 0 |
-| (-1, 1) | (1, 1): -2, 6 | (1, 1): 1, 3 | any arrow, such as (1, 0): 0, 1 |
-| (-2, 1) | (1, 0): -3, 1 | (0, 1): 3, 1 | (-1, 1): 1, 0 |
-
-On the practice floor each first rod gives one plus and one minus, on the second floor two pluses, and on the third a plus and a zero. Eight rods are no proof. But in the plane there is a short one. In other rods the determinant of the plate is multiplied by $(\det P)^2$, so its sign stays. After clearing, the determinant is the product of the two readings. On the practice floor it was $1\cdot1-2\cdot2=-3$ at the start, so the product of the two readings is negative for each choice of rods. One plus and one minus, and Oliver may go to supper.
+All cases stand at the end of the puzzles, for those who have no buttons or want to compare.
 
 ### 2. A crisp in the tea
 
@@ -42,15 +29,7 @@ You need a crisp of the kind that comes in a tube and is bent like a saddle, a s
 
 Now guess twice. What is the shape of the wet place if you hold the crisp level and lower it slowly into the tea? And which of the two things is still of the same kind if you turn it over?
 
-![Figure 1. The wet places seen from above, calculated for a crisp and for a bowl.](figs/02-en.svg)
-
-| Thing | Signs | The edge of the wet place | Turned over |
-|---|---|---|---|
-| Crisp | one plus, one minus | Two separate arcs. They meet when the middle touches the tea | Again one plus and one minus |
-| Bowl | two pluses | One closed curve, from the first drop on | A hill, two minuses |
-| A sheet of paper bent like a gutter | one plus, one zero | Two parallel lines | A roof, one minus and one zero |
-
-Turning over changes all signs. The crisp exchanges its plus for its minus and is a saddle as before. If you lower a level crisp, it gets wet at its two low ends first, and the edges there are the two branches of a hyperbola. Do it quickly, for after that the crisp becomes soft and gives up its signature.
+Write down both guesses, and a third one for a sheet of paper that is bent like a gutter. Then lower the crisp, and do it quickly, for it soon becomes soft and gives up its signature. What comes out stands at the end of the puzzles.
 
 ### 3. Zeros on squared paper
 
@@ -58,11 +37,7 @@ Draw a square of $11$ by $11$ boxes, and number the columns and the rows from $0
 
 Guess first: how many boxes do you colour on each sheet? It saves work to write down the remainders of the squares before you begin. By $11$ they are only $0,1,3,4,5,9$, and by $13$ only $0,1,3,4,9,10,12$.
 
-![Figure 2. The coloured boxes for 11 and for 13 hours. The columns are x, the rows are y, counted from below.](figs/03-en.svg)
-
-With $11$ hours the corner box is alone. For a second one, two remainders of squares other than $0$ would have to add up to $11$, and from $1,3,4,5,9$ no two do. With $13$ hours there are $25$ boxes, and at first sight they look like a garland. But go from the corner one box to the right and five up, again and again, and when you leave the sheet at the top, come in again from below. You step on thirteen coloured boxes, and that is one straight line on this clock. The others lie on the line with eight up. The reason is that $5^2=25$ leaves $12$, which is $-1$ on this clock. So $1^2+5^2=0$, and all multiples of $(1,5)$ and of $(1,8)$ give $0$ too.
-
-If you still have paper, try $3$, $5$, $7$ and $17$. A prime number of hours that leaves the remainder $3$ when it is divided by $4$ has the corner only, and one that leaves $1$ has two lines. You can check it with these numbers. That it holds for all such primes is proved in number theory, and here we take it on trust.
+The two finished sheets stand at the end of the puzzles. If you still have paper, try $3$, $5$, $7$ and $17$. Which of them have only the corner box?
 
 ## Puzzles
 
@@ -89,6 +64,43 @@ The first ones are easy. The last three want a pencil and a quiet table.
 7. The first two rods read $1$ and are a pair. The third one becomes $(1,0,1,0)$ and the fourth one $(0,-1,0,1)$. These two read $2$ with each other, so they are a pair after one of them is halved, and the rank is $4$. On the clock with two hours $2=0$. There the last two rods are left without a partner, and the rank is $2$.
 8. $(t+x)(t-x)-(y-iz)(y+iz)=t^2-x^2-y^2-z^2$, with the signature $(1,3,0)$. Physicists use this form to measure in space and time together.
 :::
+
+### What the laboratory shows
+
+**1. Two pluses, please.** Here are all the cases. Each box shows the second rod and then the two readings, first rod first.
+
+| First rod | $x^2+4xy+y^2$ | $x^2+xy+y^2$ | $x^2+2xy+y^2$ |
+|---|---|---|---|
+| (1, 0) | (-2, 1): 1, -3 | (-1, 2): 1, 3 | (-1, 1): 1, 0 |
+| (2, 1) | (-5, 4): 13, -39 | (-4, 5): 7, 21 | (-1, 1): 9, 0 |
+| (1, 1) | (-1, 1): 6, -2 | (-1, 1): 3, 1 | (-1, 1): 4, 0 |
+| (1, 2) | (-4, 5): 13, -39 | (-5, 4): 7, 21 | (-1, 1): 9, 0 |
+| (0, 1) | (-1, 2): 1, -3 | (-2, 1): 1, 3 | (-1, 1): 1, 0 |
+| (-1, 2) | (0, 1): -3, 1 | (1, 0): 3, 1 | (-1, 1): 1, 0 |
+| (-1, 1) | (1, 1): -2, 6 | (1, 1): 1, 3 | any arrow, such as (1, 0): 0, 1 |
+| (-2, 1) | (1, 0): -3, 1 | (0, 1): 3, 1 | (-1, 1): 1, 0 |
+
+On the practice floor each first rod gives one plus and one minus, on the second floor two pluses, and on the third a plus and a zero. Eight rods are no proof. But in the plane there is a short one. In other rods the determinant of the plate is multiplied by $(\det P)^2$, so its sign stays. After clearing, the determinant is the product of the two readings. On the practice floor it was $1\cdot1-2\cdot2=-3$ at the start, so the product of the two readings is negative for each choice of rods. One plus and one minus, and Oliver may go to supper.
+
+**2. A crisp in the tea.** The wet places look like this.
+
+![Figure 1. The wet places seen from above, calculated for a crisp and for a bowl.](figs/02-en.svg)
+
+| Thing | Signs | The edge of the wet place | Turned over |
+|---|---|---|---|
+| Crisp | one plus, one minus | Two separate arcs. They meet when the middle touches the tea | Again one plus and one minus |
+| Bowl | two pluses | One closed curve, from the first drop on | A hill, two minuses |
+| A sheet of paper bent like a gutter | one plus, one zero | Two parallel lines | A roof, one minus and one zero |
+
+Turning over changes all signs. The crisp exchanges its plus for its minus and is a saddle as before. If you lower a level crisp, it gets wet at its two low ends first, and the edges there are the two branches of a hyperbola.
+
+**3. Zeros on squared paper.** These are the two sheets.
+
+![Figure 2. The coloured boxes for 11 and for 13 hours. The columns are x, the rows are y, counted from below.](figs/03-en.svg)
+
+With $11$ hours the corner box is alone. For a second one, two remainders of squares other than $0$ would have to add up to $11$, and from $1,3,4,5,9$ no two do. With $13$ hours there are $25$ boxes, and at first sight they look like a garland. But go from the corner one box to the right and five up, again and again, and when you leave the sheet at the top, come in again from below. You step on thirteen coloured boxes, and that is one straight line on this clock. The others lie on the line with eight up. The reason is that $5^2=25$ leaves $12$, which is $-1$ on this clock. So $1^2+5^2=0$, and all multiples of $(1,5)$ and of $(1,8)$ give $0$ too.
+
+Of the numbers $3$, $5$, $7$ and $17$, the first and the third have only the corner box. A prime number of hours that leaves the remainder $3$ when it is divided by $4$ has the corner only, and one that leaves $1$ has two lines. You can check it with the sheets that you have drawn. That it holds for all such primes is proved in number theory, and here we take it on trust.
 
 ## The notebook of the chapter
 

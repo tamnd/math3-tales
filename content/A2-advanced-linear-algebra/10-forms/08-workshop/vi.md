@@ -21,20 +21,7 @@ Oliver muốn có hai cây thước trực giao đối với cái nền mà cây
 Trên giấy thì làm thế này. Chọn một cái nền $ax^2+bxy+cy^2$ và một cây thứ nhất $(p;\ q)$ trong hình. Cây thứ hai là $(-bp-2cq;\ 2ap+bq)$, chia cho ước chung của hai số, và cho chỉ ngược lại cũng được. Thay cả hai cây vào công thức của nền rồi ghi lại hai dấu. Sau đó đổi sang cây thứ nhất khác.
 :::
 
-Đây là tất cả các trường hợp. Đoán xong hãy đọc. Mỗi ô ghi cây thước thứ hai, rồi đến hai số chỉ, cây thứ nhất trước.
-
-| Cây thứ nhất | $x^2+4xy+y^2$ | $x^2+xy+y^2$ | $x^2+2xy+y^2$ |
-|---|---|---|---|
-| (1; 0) | (-2; 1): 1 và -3 | (-1; 2): 1 và 3 | (-1; 1): 1 và 0 |
-| (2; 1) | (-5; 4): 13 và -39 | (-4; 5): 7 và 21 | (-1; 1): 9 và 0 |
-| (1; 1) | (-1; 1): 6 và -2 | (-1; 1): 3 và 1 | (-1; 1): 4 và 0 |
-| (1; 2) | (-4; 5): 13 và -39 | (-5; 4): 7 và 21 | (-1; 1): 9 và 0 |
-| (0; 1) | (-1; 2): 1 và -3 | (-2; 1): 1 và 3 | (-1; 1): 1 và 0 |
-| (-1; 2) | (0; 1): -3 và 1 | (1; 0): 3 và 1 | (-1; 1): 1 và 0 |
-| (-1; 1) | (1; 1): -2 và 6 | (1; 1): 1 và 3 | mũi tên nào cũng được, chẳng hạn (1; 0): 0 và 1 |
-| (-2; 1) | (1; 0): -3 và 1 | (0; 1): 3 và 1 | (-1; 1): 1 và 0 |
-
-Ở cái nền để tập, lần nào cũng ra một cộng một trừ, ở nền thứ hai là hai dấu cộng, ở nền thứ ba là một dấu cộng và một số $0$. Tám cây thước thì chưa chứng minh được gì. Nhưng trong mặt phẳng có một chứng minh ngắn. Khi đổi thước, định thức của tấm biển được nhân với $(\det P)^2$, nên dấu của nó giữ nguyên. Dọn nền xong thì định thức là tích của hai số chỉ. Với cái nền để tập, lúc đầu định thức là $1\cdot1-2\cdot2=-3$, vậy chọn thước kiểu gì thì tích hai số chỉ cũng âm. Một cộng, một trừ, và Oliver có thể đi ăn tối.
+Tất cả các trường hợp nằm ở cuối phần câu đố, dành cho ai không có nút bấm hoặc muốn so lại.
 
 ### 2. Lát khoai trong đĩa trà
 
@@ -42,15 +29,7 @@ Cần một lát khoai tây chiên loại đựng trong ống, cong như cái y�
 
 Bây giờ đoán hai điều. Cầm lát khoai cho thăng bằng rồi hạ từ từ xuống đĩa trà thì chỗ ướt có hình gì? Và trong hai món này, món nào lật úp lại vẫn thuộc loại cũ?
 
-![Hình 1. Chỗ bị ướt nhìn từ trên xuống, tính cho một lát khoai và một cái bát.](figs/02-vi.svg)
-
-| Món đồ | Dấu | Mép của chỗ ướt | Lật úp lại |
-|---|---|---|---|
-| Lát khoai | một cộng, một trừ | Hai cung rời nhau, gặp nhau khi phần giữa chạm trà | Vẫn một cộng, một trừ |
-| Cái bát | hai cộng | Một đường cong kín, ngay từ giọt đầu tiên | Ngọn đồi, hai trừ |
-| Tờ giấy uốn thành lòng máng | một cộng, một số 0 | Hai đường thẳng song song | Mái nhà, một trừ và một số 0 |
-
-Lật úp thì mọi dấu đều đổi. Lát khoai đem dấu cộng đổi lấy dấu trừ, và vẫn là yên ngựa như cũ. Khi hạ nó xuống thật đều tay, hai đầu thấp ướt trước, và mép của hai chỗ ướt ấy là hai nhánh của một hypebol. Làm nhanh lên nhé, kẻo lát khoai mềm ra rồi mất luôn cả ký số.
+Ghi cả hai điều bạn đoán ra giấy, thêm điều thứ ba cho một tờ giấy uốn thành lòng máng. Rồi hạ lát khoai xuống, làm nhanh lên nhé, kẻo nó mềm ra rồi mất luôn cả ký số. Kết quả nằm ở cuối phần câu đố.
 
 ### 3. Những số 0 trên giấy kẻ ô
 
@@ -58,11 +37,7 @@ Vẽ một hình vuông $11$ nhân $11$ ô, đánh số cột và hàng từ $0$
 
 Đoán trước đã: trên mỗi tờ bạn sẽ tô bao nhiêu ô? Để đỡ mất công, hãy ghi sẵn số dư của các số chính phương. Chia cho $11$ thì chỉ có $0,1,3,4,5,9$, chia cho $13$ thì chỉ có $0,1,3,4,9,10,12$.
 
-![Hình 2. Những ô được tô trên đồng hồ 11 giờ và 13 giờ. Cột là x, hàng là y, đếm từ dưới lên.](figs/03-vi.svg)
-
-Với $11$ giờ, ô ở góc đứng một mình. Muốn có ô thứ hai thì phải có hai số dư khác $0$ của số chính phương cộng lại bằng $11$, mà trong $1,3,4,5,9$ chẳng có hai số nào như thế. Với $13$ giờ thì có $25$ ô, mới nhìn cứ tưởng một vòng hoa. Nhưng bạn thử đi từ ô góc, mỗi bước sang phải một ô và lên năm ô, hễ ra khỏi mép trên thì vào lại từ mép dưới. Bạn sẽ giẫm lên mười ba ô có màu, và trên đồng hồ này đó là một đường thẳng. Các ô còn lại nằm trên đường thẳng mỗi bước lên tám ô. Lý do là $5^2=25$ có số dư $12$, tức là $-1$ trên đồng hồ này. Vậy $1^2+5^2=0$, và mọi bội của $(1;\ 5)$ và của $(1;\ 8)$ cũng cho $0$.
-
-Nếu còn giấy, hãy thử $3$, $5$, $7$ và $17$. Khi số giờ là số nguyên tố chia cho $4$ dư $3$ thì chỉ có ô góc, còn khi chia cho $4$ dư $1$ thì có hai đường thẳng. Với mấy số này bạn kiểm tra được. Còn việc nó đúng với mọi số nguyên tố như thế thì được chứng minh trong lý thuyết số, ở đây ta tạm tin.
+Hai tờ giấy đã tô xong nằm ở cuối phần câu đố. Nếu còn giấy, hãy thử $3$, $5$, $7$ và $17$. Với số nào thì chỉ có ô góc được tô?
 
 ## Câu đố
 
@@ -89,6 +64,43 @@ Mấy câu đầu dễ. Ba câu cuối cần bút chì và một cái bàn yên 
 7. Hai cây đầu cho $1$, thế là một đôi. Cây thứ ba trở thành $(1;\ 0;\ 1;\ 0)$, cây thứ tư trở thành $(0;\ -1;\ 0;\ 1)$. Hai cây này đo với nhau được $2$, rút một cây còn một nửa thì chúng cũng thành đôi, nên hạng bằng $4$. Trên đồng hồ có hai giờ thì $2=0$. Ở đó hai cây cuối không có bạn, và hạng bằng $2$.
 8. $(t+x)(t-x)-(y-iz)(y+iz)=t^2-x^2-y^2-z^2$, ký số là $(1;\ 3;\ 0)$. Các nhà vật lý dùng dạng này để đo không gian và thời gian cùng một lúc.
 :::
+
+### Kết quả của phòng thí nghiệm
+
+**1. Cho hai dấu cộng.** Đây là tất cả các trường hợp. Mỗi ô ghi cây thước thứ hai, rồi đến hai số chỉ, cây thứ nhất trước.
+
+| Cây thứ nhất | $x^2+4xy+y^2$ | $x^2+xy+y^2$ | $x^2+2xy+y^2$ |
+|---|---|---|---|
+| (1; 0) | (-2; 1): 1 và -3 | (-1; 2): 1 và 3 | (-1; 1): 1 và 0 |
+| (2; 1) | (-5; 4): 13 và -39 | (-4; 5): 7 và 21 | (-1; 1): 9 và 0 |
+| (1; 1) | (-1; 1): 6 và -2 | (-1; 1): 3 và 1 | (-1; 1): 4 và 0 |
+| (1; 2) | (-4; 5): 13 và -39 | (-5; 4): 7 và 21 | (-1; 1): 9 và 0 |
+| (0; 1) | (-1; 2): 1 và -3 | (-2; 1): 1 và 3 | (-1; 1): 1 và 0 |
+| (-1; 2) | (0; 1): -3 và 1 | (1; 0): 3 và 1 | (-1; 1): 1 và 0 |
+| (-1; 1) | (1; 1): -2 và 6 | (1; 1): 1 và 3 | mũi tên nào cũng được, chẳng hạn (1; 0): 0 và 1 |
+| (-2; 1) | (1; 0): -3 và 1 | (0; 1): 3 và 1 | (-1; 1): 1 và 0 |
+
+Ở cái nền để tập, lần nào cũng ra một cộng một trừ, ở nền thứ hai là hai dấu cộng, ở nền thứ ba là một dấu cộng và một số $0$. Tám cây thước thì chưa chứng minh được gì. Nhưng trong mặt phẳng có một chứng minh ngắn. Khi đổi thước, định thức của tấm biển được nhân với $(\det P)^2$, nên dấu của nó giữ nguyên. Dọn nền xong thì định thức là tích của hai số chỉ. Với cái nền để tập, lúc đầu định thức là $1\cdot1-2\cdot2=-3$, vậy chọn thước kiểu gì thì tích hai số chỉ cũng âm. Một cộng, một trừ, và Oliver có thể đi ăn tối.
+
+**2. Lát khoai trong đĩa trà.** Chỗ ướt trông như thế này.
+
+![Hình 1. Chỗ bị ướt nhìn từ trên xuống, tính cho một lát khoai và một cái bát.](figs/02-vi.svg)
+
+| Món đồ | Dấu | Mép của chỗ ướt | Lật úp lại |
+|---|---|---|---|
+| Lát khoai | một cộng, một trừ | Hai cung rời nhau, gặp nhau khi phần giữa chạm trà | Vẫn một cộng, một trừ |
+| Cái bát | hai cộng | Một đường cong kín, ngay từ giọt đầu tiên | Ngọn đồi, hai trừ |
+| Tờ giấy uốn thành lòng máng | một cộng, một số 0 | Hai đường thẳng song song | Mái nhà, một trừ và một số 0 |
+
+Lật úp thì mọi dấu đều đổi. Lát khoai đem dấu cộng đổi lấy dấu trừ, và vẫn là yên ngựa như cũ. Khi hạ nó xuống thật đều tay, hai đầu thấp ướt trước, và mép của hai chỗ ướt ấy là hai nhánh của một hypebol.
+
+**3. Những số 0 trên giấy kẻ ô.** Đây là hai tờ giấy đã tô.
+
+![Hình 2. Những ô được tô trên đồng hồ 11 giờ và 13 giờ. Cột là x, hàng là y, đếm từ dưới lên.](figs/03-vi.svg)
+
+Với $11$ giờ, ô ở góc đứng một mình. Muốn có ô thứ hai thì phải có hai số dư khác $0$ của số chính phương cộng lại bằng $11$, mà trong $1,3,4,5,9$ chẳng có hai số nào như thế. Với $13$ giờ thì có $25$ ô, mới nhìn cứ tưởng một vòng hoa. Nhưng bạn thử đi từ ô góc, mỗi bước sang phải một ô và lên năm ô, hễ ra khỏi mép trên thì vào lại từ mép dưới. Bạn sẽ giẫm lên mười ba ô có màu, và trên đồng hồ này đó là một đường thẳng. Các ô còn lại nằm trên đường thẳng mỗi bước lên tám ô. Lý do là $5^2=25$ có số dư $12$, tức là $-1$ trên đồng hồ này. Vậy $1^2+5^2=0$, và mọi bội của $(1;\ 5)$ và của $(1;\ 8)$ cũng cho $0$.
+
+Trong bốn số $3$, $5$, $7$ và $17$, chỉ $3$ và $7$ là có mỗi ô góc được tô. Khi số giờ là số nguyên tố chia cho $4$ dư $3$ thì chỉ có ô góc, còn khi chia cho $4$ dư $1$ thì có hai đường thẳng. Với những tờ giấy đã vẽ, bạn kiểm tra được. Còn việc nó đúng với mọi số nguyên tố như thế thì được chứng minh trong lý thuyết số, ở đây ta tạm tin.
 
 ## Sổ tay của cả chương
 
