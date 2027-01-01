@@ -38,9 +38,12 @@ def dial(s, cx, cy, r):
         s.line(*spot(cx, cy, r, m / 60), *spot(cx, cy, r * (.9 if long else .95), m / 60), CHALK, 5 if long else 2.4)
 
 
-def numbers(s, cx, cy, r, size=27):
+def numbers(s, cx, cy, r, size=27, over=None):
+    """The twelve numbers. The long ribbon passes under the number over, so this one stands on a clean stone."""
     for n in range(1, 13):
         x, y = spot(cx, cy, r * .79, n / 12)
+        if n == over:
+            s.dot(round(x, 1), round(y, 1), STONE, 18)
         s.add(f'<text x="{x:.1f}" y="{y + size * .36:.1f}" font-size="{size}" font-weight="600" text-anchor="middle" fill="{CHALK}" stroke="{STONE}" stroke-width="7" paint-order="stroke">{n}</text>')
 
 
@@ -106,11 +109,11 @@ def draw(lang, t, num):
     cx, cy, r = 350, 322, 225
     dial(s, cx, cy, r)
     hands(s, cx, cy, r, START, 0)
-    numbers(s, cx, cy, r, 30)
+    numbers(s, cx, cy, r, 30, 12)
     x, y = spot(cx, cy, r, 0)
     s.add(kit.person('alice', x + 8, y - 4, .8, -1, -60))
     x, y = spot(cx, cy, r * .5, START / 12)
-    s.add(kit.person('oliver', x - 4, y - 6, .75, 1, -60))
+    s.add(kit.person('oliver', x + 2, y + 44, .72, -1, -60))
     s.save('02', lang, t['start'])
 
     # 3: from the 12 to the 1, five steps
@@ -129,7 +132,7 @@ def draw(lang, t, num):
         x, y = spot(cx, cy, r * .89, m / 60)
         s.text(round(x, 1), round(y + 14, 1), str(n), CHALK, size=48, bold=True)
     x, y = spot(cx, cy, r, 5 / 60)
-    s.add(kit.person('alice', x + 58, y + 20, 1.45, 1))
+    s.add(kit.person('alice', x + 14, y - 34, 1.2, 1))
     s.save('03', lang, t['five'])
 
     # 4: Alice at the 4
@@ -139,11 +142,11 @@ def draw(lang, t, num):
     dial(s, cx, cy, r)
     steps(s, cx, cy, r, STEPS)
     hands(s, cx, cy, r, START, STEPS)
-    numbers(s, cx, cy, r, 30)
+    numbers(s, cx, cy, r, 30, 4)
     x, y = spot(cx, cy, r * 1.05, STEPS / 60)
     s.add(kit.person('alice', x + 50, y + 44, .8, -1, -20))
     x, y = spot(cx, cy, r * .5, SHORT / 12)
-    s.add(kit.person('oliver', x - 6, y - 6, .75, 1, -60))
+    s.add(kit.person('oliver', x + 2, y + 44, .72, -1, -60))
     s.save('04', lang, t['twenty'])
 
     # 5: the count of the long hand
@@ -152,7 +155,7 @@ def draw(lang, t, num):
     cx, cy, r = 350, 280, 200
     dial(s, cx, cy, r)
     hands(s, cx, cy, r, START, STEPS)
-    numbers(s, cx, cy, r, 30)
+    numbers(s, cx, cy, r, 30, 4)
     for n in range(1, 13):
         x, y = spot(cx, cy, r * 1.19, n / 12)
         s.dot(round(x, 1), round(y, 1), CREAM if n <= 4 else STONE, 23)
@@ -167,11 +170,11 @@ def draw(lang, t, num):
     cx, cy, r = 350, 322, 225
     dial(s, cx, cy, r)
     hands(s, cx, cy, r, START + 1, 0)
-    numbers(s, cx, cy, r, 30)
+    numbers(s, cx, cy, r, 30, 12)
     x, y = spot(cx, cy, r, 0)
     s.add(kit.person('oliver', x + 8, y - 4, .8, -1, -60))
     x, y = spot(cx, cy, r * .5, 10 / 12)
-    s.add(kit.person('alice', x - 6, y - 4, .75, 1, 25), f'<circle cx="{x + 29:.1f}" cy="{y - 72:.1f}" r="7.5" fill="#c9402f" stroke="{INK}" stroke-width="1.6"/>')
+    s.add(kit.person('alice', x, y + 46, .72, 1, 25), f'<circle cx="{x + 34:.1f}" cy="{y - 20:.1f}" r="7.5" fill="#c9402f" stroke="{INK}" stroke-width="1.6"/>')
     s.add(guest('rosamund', 640, 530, 1.0, -1), kit.cat(70, 530, .9))
     s.save('06', lang, t['change'])
 
@@ -183,7 +186,7 @@ def draw(lang, t, num):
     cx, cy, r = 350, 244, 150
     for n in range(12):
         s.add(spoon(*spot(cx, cy, r, n / 12), n / 12))
-    for (x, y), colour, width in ((spot(cx, cy, r * .74, 3 / 12), INK, 7), (spot(cx, cy, r * .42, 8.25 / 12), RUST, 13)):
+    for (x, y), colour, width in ((spot(cx, cy, r * .68, 3 / 12), INK, 7), (spot(cx, cy, r * .42, 8.25 / 12), RUST, 13)):
         s.line(cx, cy, x, y, colour, width)
     s.dot(cx, cy, '#fffdf7', 25)
     s.ring(cx, cy, 25, colour=INK, width=2.4, dash='')

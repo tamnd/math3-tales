@@ -13,13 +13,13 @@ Today she has a piece of chalk, and she has drawn a clock on the square. It is a
 
 "Who will be my hands?" she asks.
 
-Two ribbons lie on the stones, tied together in the middle. Alice stands at the end of the long black one. She will push it along with her shoe. Oliver gets the short red one. Now there is a long hand and a short hand.
+Two ribbons start in the middle of the clock. Alice stands at the end of the long black one. She will push it along with her shoe. Oliver gets the short red one. Now there is a long hand and a short hand.
 
 ![Who is the long hand, and where does she stand? Who is the short hand?](figs/02-en.svg)
 
 It is nine o'clock, and the clock begins to go.
 
-Alice takes one small step to the next small mark. "That was one minute," says Rosamund. One more step, and it is two minutes past nine.
+Alice takes one small step to the next small mark. "In our game that is one minute," says Rosamund. One more step, and it is two minutes past nine.
 
 ![Alice has come to the 1. How many steps did she take?](figs/03-en.svg)
 
@@ -51,7 +51,7 @@ Alice runs on, past the 5 and the 6, and up the other side. At the 11 it is fift
 
 Sixty minutes are one hour. It is ten o'clock.
 
-Then they change places. Alice gets the short red ribbon and eats an apple, very, very slowly. She has time until eleven.
+Then they change places. Alice gets the short red ribbon and eats an apple, very, very slowly. She has time. Now Oliver has the sixty steps.
 
 ![Who is the long hand now? And what time is it?](figs/06-en.svg)
 
@@ -61,7 +61,7 @@ Then they change places. Alice gets the short red ribbon and eats an apple, very
 **Sixty Small Steps**
 
 | Five little steps, and you come to the one.
-| Ten little steps, and the two is done.
+| Ten little steps: to the two you have run.
 | Sixty small steps, and the circle is through,
 | and what did the short hand manage to do?
 | It went from the nine as far as the ten.
@@ -70,16 +70,16 @@ Then they change places. Alice gets the short red ribbon and eats an apple, very
 
 ## Now you
 
-Lay a clock of twelve spoons in a ring. Put a lemon or a cup above the first one. That is the 12. Lay two ribbons or strips of paper from the middle, a long one and a short one.
+Lay a clock of twelve spoons in a ring. Put a lemon or a cup above one of them. That spoon is the 12. Now count to the right, the way the hands of a clock go. The next spoon is the 1, and then come the 2 and the 3. Lay two ribbons or strips of paper from the middle, a long one and a short one.
 
-![Count the spoons after the lemon. At which one is the long ribbon?](figs/07-en.svg)
+![Start at the spoon to the right of the lemon and count. At which one is the long ribbon?](figs/07-en.svg)
 
 1. Put the long hand at the 12 and the short hand on any number you like. Say the hour.
-2. You move the long hand from spoon to spoon and count aloud in fives: 5, 10, 15. The long hand in the picture has come to the third spoon, so there it is 15 minutes.
+2. You move the long hand from spoon to spoon and count aloud in fives: 5, 10, 15. The long hand in the picture has come to the 3, so there it is 15 minutes.
 3. Somebody grown up creeps along with the short hand. When you have gone all the way round, it must be at the next number.
 4. Stop anywhere. Say how many minutes past the hour it is.
 
-If you play without anybody else, move the short hand a little after each three spoons.
+If you play alone, stop at the 6. The long hand has gone half the way round, so put the short hand halfway to its next number.
 
 ## The mathematical secret
 
@@ -94,7 +94,7 @@ The long hand shows the **minutes**, and the short hand shows the **hours**. One
 3. Alice takes the long ribbon for two whole hours. How many steps are that? And how many numbers does Oliver go on?
 
 ::: {.answers}
-**Answers.** At the 5 it is 25, and at the 6 it is 30. 1. Ten minutes. 2. 35 minutes. Count in fives up to the 7: 5, 10, 15, 20, 25, 30, 35. Or start at the 6, where it is 30, and go on by five. 3. 60 + 60 = 120 steps. Oliver goes two numbers on.
+**Answers.** At the 5 it is 25, and at the 6 it is 30. At the 12 it is 60. Then the hour is full, and Alice begins again at 0. 1. Ten minutes. 2. 35 minutes. Count in fives up to the 7: 5, 10, 15, 20, 25, 30, 35. Or start at the 6, where it is 30, and go on by five. 3. 60 + 60 = 120 steps. Oliver goes two numbers on.
 :::
 
 ## For the grown-up
@@ -107,6 +107,6 @@ The long hand shows the **minutes**, and the short hand shows the **hours**. One
 
 ## History notes
 
-**Why sixty?** About four thousand years ago people in Babylon counted in sixties, as we count in tens. They divided the day into 24 hours, each hour into 60 minutes, and each minute into 60 seconds. Babylon is long gone, and people still talk about why its people chose the sixty. But in each clock on a wall their sixty still goes round.
+**Why sixty?** About four thousand years ago people in Babylon counted in sixties, as we count in tens. Nobody knows for certain why they chose the sixty. But it was a good number for sharing, and people kept it. That is why the hour still has 60 minutes, and the minute has 60 seconds.
 
 *Source: J. J. O'Connor and E. F. Robertson, "An overview of Babylonian mathematics" and "Babylonian numerals", MacTutor, University of St Andrews, opened on 1 January 2027.*

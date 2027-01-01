@@ -7,19 +7,19 @@ by: "Chiếc đồng hồ đeo trên váy xanh của bà Rosamund"
 
 Bà Rosamund trông coi đồng hồ trên tháp. Trước ngực bà đeo một chiếc đồng hồ to mà không có kim.
 
-Hôm nay bà cầm một viên phấn. Bà vẽ trên quảng trường một chiếc đồng hồ rộng bằng cả căn phòng. Alice, Oliver và mèo Euclid cùng ra xem.
+Hôm nay bà cầm một viên phấn. Ngay trên nền quảng trường, bà vẽ một chiếc đồng hồ to bằng cả căn phòng. Alice, Oliver và mèo Euclid cùng ra xem.
 
 ![Trên đồng hồ này có những gì? Còn thiếu cái gì?](figs/01-vi.svg)
 
 "Ai làm kim cho bà nào?" bà hỏi.
 
-Trên nền đá có hai dải ruy băng, buộc chung ở giữa vòng. Alice đứng ở đầu dải đen dài. Cô bé sẽ lấy mũi giày đẩy dải ấy đi. Oliver nhận dải đỏ ngắn. Thế là có kim dài, có kim ngắn.
+Từ chính giữa đồng hồ có hai dải ruy băng đi ra. Alice đứng ở đầu dải đen dài. Cô bé sẽ lấy mũi giày đẩy dải ấy đi. Oliver nhận dải đỏ ngắn. Thế là có kim dài, có kim ngắn.
 
 ![Ai là kim dài, đang đứng ở số mấy? Ai là kim ngắn?](figs/02-vi.svg)
 
 Bây giờ là 9 giờ đúng. Đồng hồ bắt đầu chạy.
 
-Alice bước một bước nhỏ sang vạch bên cạnh. "Thế là một phút," bà Rosamund nói. Thêm một bước nữa là 9 giờ 2 phút.
+Alice bước một bước nhỏ sang vạch bên cạnh. "Trong trò này, thế là một phút," bà Rosamund nói. Thêm một bước nữa là 9 giờ 2 phút.
 
 ![Alice đã tới số 1. Cô bé bước mấy bước?](figs/03-vi.svg)
 
@@ -51,7 +51,7 @@ Alice chạy tiếp, qua số 5, qua số 6, rồi vòng lên phía bên kia. T�
 
 60 phút là một giờ. Bây giờ là 10 giờ đúng.
 
-Rồi hai bạn đổi chỗ. Alice nhận dải đỏ ngắn, rồi ăn một quả táo, thật là chậm. Cô bé còn khối thời gian, đến tận 11 giờ cơ mà.
+Rồi hai bạn đổi chỗ. Alice nhận dải đỏ ngắn, rồi ăn một quả táo, chậm ơi là chậm. Cô bé còn khối thời gian. Bây giờ đến lượt Oliver phải bước 60 bước.
 
 ![Bây giờ ai là kim dài? Đồng hồ chỉ mấy giờ?](figs/06-vi.svg)
 
@@ -62,7 +62,7 @@ Rồi hai bạn đổi chỗ. Alice nhận dải đỏ ngắn, rồi ăn một q
 
 | Năm bước, chân chạm số một,
 | Mười bước, số hai đây rồi.
-| Sáu mươi bước, tròn một lượt,
+| Sáu mươi bước, vòng khép lại,
 | Kim dài vã cả mồ hôi.
 | Kim ngắn vẫn còn thong thả,
 | Từ chín sang mười mà thôi.
@@ -70,16 +70,16 @@ Rồi hai bạn đổi chỗ. Alice nhận dải đỏ ngắn, rồi ăn một q
 
 ## Đến lượt em
 
-Em xếp mười hai chiếc thìa thành vòng tròn làm đồng hồ. Đặt quả chanh hoặc cái cốc phía trên chiếc thìa đầu tiên. Đó là số 12. Từ giữa vòng, đặt hai dải ruy băng hoặc hai dải giấy, một dài, một ngắn.
+Em xếp mười hai chiếc thìa thành vòng tròn làm đồng hồ. Đặt quả chanh hoặc cái cốc phía trên một chiếc thìa. Chiếc ấy là số 12. Rồi em đếm sang bên phải, theo chiều kim đồng hồ chạy. Chiếc kế bên là số 1, sau đó là số 2, số 3. Từ giữa vòng, đặt hai dải ruy băng hoặc hai dải giấy, một dài, một ngắn.
 
-![Em đếm thìa, bắt đầu từ chiếc ngay sau quả chanh. Dải dài chỉ vào chiếc thứ mấy?](figs/07-vi.svg)
+![Em đếm từ chiếc thìa ở ngay bên phải quả chanh. Dải dài chỉ vào chiếc thứ mấy?](figs/07-vi.svg)
 
 1. Đặt kim dài ở số 12, kim ngắn ở số nào tùy em. Em nói xem là mấy giờ.
-2. Em đẩy kim dài qua từng chiếc thìa và đếm to, mỗi chiếc thêm 5: 5, 10, 15. Trong hình, kim dài đã tới chiếc thìa thứ ba, vậy là 15 phút.
+2. Em đẩy kim dài qua từng chiếc thìa và đếm to, mỗi chiếc thêm 5: 5, 10, 15. Trong hình, kim dài đã tới số 3, vậy là 15 phút.
 3. Người lớn cho kim ngắn nhích theo. Khi kim dài đi hết một vòng, kim ngắn phải tới số tiếp theo.
 4. Dừng ở đâu cũng được. Em nói xem là mấy giờ, bao nhiêu phút.
 
-Nếu chơi một mình, cứ qua ba chiếc thìa em lại nhích kim ngắn một chút.
+Nếu chơi một mình, em dừng lại ở số 6. Kim dài đã đi được nửa vòng, nên em cho kim ngắn đi nửa đường tới số tiếp theo.
 
 ## Bí mật toán học
 
@@ -94,7 +94,7 @@ Kim dài là **kim phút**, kim ngắn là **kim giờ**. Một giờ có **60 p
 3. Alice cầm dải dài suốt hai giờ liền. Cô bé bước bao nhiêu bước? Oliver nhích mấy số?
 
 ::: {.answers}
-**Trả lời.** Ở chỗ số 5 bà viết 25, ở chỗ số 6 bà viết 30. 1. 10 phút. 2. 35 phút. Em đếm thêm 5 cho tới số 7: 5, 10, 15, 20, 25, 30, 35. Hoặc bắt đầu từ số 6 là 30 phút, rồi thêm 5. 3. 60 + 60 = 120 bước. Oliver nhích hai số.
+**Trả lời.** Ở chỗ số 5 bà viết 25, ở chỗ số 6 bà viết 30. Ở số 12 là 60 phút, tròn một giờ, rồi Alice lại đếm từ 0. 1. 10 phút. 2. 35 phút. Em đếm thêm 5 cho tới số 7: 5, 10, 15, 20, 25, 30, 35. Hoặc bắt đầu từ số 6 là 30 phút, rồi thêm 5. 3. 60 + 60 = 120 bước. Oliver nhích hai số.
 :::
 
 ## Dành cho người lớn
@@ -107,6 +107,6 @@ Kim dài là **kim phút**, kim ngắn là **kim giờ**. Một giờ có **60 p
 
 ## Ghi chú lịch sử
 
-**Vì sao là sáu mươi?** Khoảng bốn nghìn năm trước, người Babylon đếm theo sáu mươi, như ta bây giờ đếm theo mười. Họ chia một ngày thành 24 giờ, mỗi giờ thành 60 phút, mỗi phút thành 60 giây. Thành Babylon đã mất từ lâu. Vì sao người ở đó lại chọn số 60 thì đến nay người ta vẫn còn bàn. Nhưng trên mỗi chiếc đồng hồ treo tường, số 60 của họ vẫn đang chạy.
+**Vì sao là sáu mươi?** Khoảng bốn nghìn năm trước, người Babylon đếm theo sáu mươi, như ta bây giờ đếm theo mười. Vì sao họ chọn số 60 thì không ai biết chắc. Nhưng số 60 rất dễ chia, nên người đời sau cứ giữ mà dùng. Vì thế đến bây giờ, một giờ vẫn có 60 phút, một phút vẫn có 60 giây.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "An overview of Babylonian mathematics" và "Babylonian numerals", MacTutor, Đại học St Andrews, mở ngày 1 tháng 1 năm 2027.*
