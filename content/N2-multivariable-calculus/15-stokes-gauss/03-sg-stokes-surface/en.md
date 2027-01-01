@@ -38,7 +38,7 @@ How large is its flow through the half ball? Nobody has to calculate on a ball. 
 
 ## Four pieces from an envelope
 
-There is a gap in this. In the last tale the law was for one piece of net that can be laid out as one rectangle. The half ball had come from Edmund & Sons by post, in an envelope, as four pieces with the remark that assembling them was a pleasure. Each piece is a quarter of it and has three threads as its edge: a quarter of the hoop, one seam up to the top, and another seam down again.
+There is a gap in this. In the last tale the theorem was for one piece of net that can be laid out as one rectangle. The half ball had come from Edmund & Sons by post, in an envelope, as four pieces with the remark that assembling them was a pleasure. Each piece is a quarter of it and has three threads as its edge: a quarter of the hoop, one seam up to the top, and another seam down again.
 
 Take the seam in the east and walk it up from the hoop to the top. It is a quarter of a circle. At the angle $a$ above the hoop the place is $(\cos a,0,\sin a)$, and one walks in the direction $(-\sin a,0,\cos a)$. The water there is $(z,x,y)=(\sin a,\cos a,0)$, so along the way it is $-\sin^2a$. From $0$ to a right angle the average of $\sin^2a$ is $\frac12$, and the way is $\frac\pi2$ long. So this seam gives $-\frac12\cdot\frac\pi2=-\frac\pi4$.
 
@@ -58,7 +58,7 @@ The last line says it. Every seam stands in the table twice, with opposite signs
 
 Alice did not quite believe a table that came out so well, and looked for a second way to the numbers $3,1,-1,1$. Here the curl is $(1,1,1)$ at every place. So one only has to look at a piece from the east, from the north and from above, and add the areas of the three shadows. A shadow counts plus if the arrows $\mathbf n$ point towards the one who looks, and minus if they point away. Each shadow is a quarter of a disc, with the area $\frac\pi4$. The arrows of piece 1 point to the east, to the north and upwards, which makes $1+1+1=3$. Those of piece 3 point to the west, to the south and upwards, which makes $-1-1+1=-1$. It agreed. With a curl that changes from place to place, this short way is not open.
 
-So the law holds for every net that is sewn from such pieces, if on each seam the two walks run in opposite directions. That means that the arrows $\mathbf n$ of neighbours stand on the same side of the cloth. Can every decent net be cut into such pieces? For the nets in this chapter we can see the cuts. For all others we take it on trust here. The proof needs the tools of a later volume, G4.
+So the theorem holds for every net that is sewn from such pieces, if on each seam the two walks run in opposite directions. That means that the arrows $\mathbf n$ of neighbours stand on the same side of the cloth. Can every decent net be cut into such pieces? For the nets in this chapter we can see the cuts. For all others we take it on trust here. The proof needs the tools of a later volume, G4.
 
 ## Where the hoop has gone
 
@@ -130,7 +130,7 @@ The edge $\partial S$ may consist of several closed curves, as in the belt. Then
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Same hoop, same number | The flat net and the half ball | Take the net on which the sum is easy |
-| Seams fall out | Four pieces from an envelope | Carry the law from one piece to a whole net |
+| Seams fall out | Four pieces from an envelope | Carry the theorem from one piece to a whole net |
 | A closed bag gives $0$ | Oliver looks for the door | Know the curl through a closed skin without a calculation |
 | Two sides are needed | Euclid's belt | Notice when the theorem may not be used |
 

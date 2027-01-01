@@ -104,7 +104,7 @@ Cái vành cũng chỉ cho biết tổng. Có bốn mắt lưới ở phía tây
 
 ## Con đường đã đi
 
-![Hình 8. Từ vụ cãi nhau trong bếp tới quy luật của cái vành.](figs/08-vi.svg)
+![Hình 8. Từ vụ cãi nhau trong bếp tới định lý về cái vành.](figs/08-vi.svg)
 
 Gần tối, cái nút buộc trên xà nhà tuột ra. Vành bây giờ nằm gác trên chậu giặt, và tấm lưới không đứng trên vành nữa. Nó thõng xuống dưới như một chiếc tất ướt, và Euclid ngồi ở trong. Cái vành thì vẫn tròn như cũ. Oliver nhìn trang giấy ghi $32$ con số của mình. Trang giấy ấy còn dùng được không, khi vẫn cái vành này mà lưới đã có một hình dạng khác hẳn?
 

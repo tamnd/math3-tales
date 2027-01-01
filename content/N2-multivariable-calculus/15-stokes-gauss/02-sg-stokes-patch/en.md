@@ -77,7 +77,7 @@ Is the net rule only true for this net and this water? The meshes say no. In a f
 
 ![Figure 6. The bell as a rectangle. The left side is only the top point. The lower and the upper side are the same rib, walked in two directions. The hoop remains.](figs/06-en.svg)
 
-For a flat rectangle Chapter 13 has the law already, Green's theorem: the walk round it is the integral of $\partial q/\partial s-\partial p/\partial\theta$ over the inside. What is this number here?
+For a flat rectangle Chapter 13 has the theorem already, Green's theorem: the walk round it is the integral of $\partial q/\partial s-\partial p/\partial\theta$ over the inside. What is this number here?
 
 A small letter below now means a partial derivative. So $x_s$ is the derivative of $x$ by $s$, and $\mathbf r_{\theta s}$ is the derivative of $\mathbf r$ first by $\theta$ and then by $s$. Let $\mathbf F=(P,Q,R)$. Then $q=P\,x_\theta+Q\,y_\theta+R\,z_\theta$ and $p=P\,x_s+Q\,y_s+R\,z_s$. In each product either the arrow changes or the water:
 
@@ -107,7 +107,7 @@ And the hoop tells only the sum. That four meshes near the south-west have negat
 
 ## The road so far
 
-![Figure 8. From the quarrel in the kitchen to the law of the hoop.](figs/08-en.svg)
+![Figure 8. From the quarrel in the kitchen to the theorem of the hoop.](figs/08-en.svg)
 
 Towards evening the knot at the beam gave way. The hoop now lay across the wash tub, and the net no longer stood over it. It hung down through it like a wet sock, and Euclid was sitting in it. The hoop was as round as before. Oliver looked at his page with the $32$ numbers. Is it still good for anything, if the same hoop now carries a net of quite another shape?
 
