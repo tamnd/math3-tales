@@ -185,4 +185,4 @@ How to read the signs: $a_1$ is the number of pebbles in the first heap, $a_2$ i
 
 **A machine that could play.** In 1940 Edward Condon, Gereld Tawney and Willard Derr received an American patent for a machine with four rows of lamps. A visitor put out some lamps in one of the rows, and the machine answered by putting out others. It worked with the sum without carrying. If a visitor beat it, it could give out a token. Eleven years later a larger machine with the name Nimrod played the same game against visitors of an exhibition in London.
 
-*Sources: E. U. Condon, G. L. Tawney and W. A. Derr, "Machine to play game of nim", US patent 2,215,544, 1940; "NIMROD", goodeveca.net.*
+*Source: E. U. Condon, G. L. Tawney and W. A. Derr, "Machine to play game of nim", US patent 2,215,544, 1940; "NIMROD", goodeveca.net.*
