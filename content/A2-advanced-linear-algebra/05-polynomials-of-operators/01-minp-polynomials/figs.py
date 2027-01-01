@@ -1,87 +1,176 @@
-"""The pictures of tale 5.1: the cake and the sheet, the division as a pile of sheets, and the table under the calendar."""
-from math import cos, radians, sin
+"""The eight pictures of A2 5.1: cards, divisions, a clock with five hours."""
+from math import cos, pi, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import AT_ONE, AT_TWO, PLUS_ONE, ROOTS, SILENT_CARD, value
 
-DARK, FLOOR, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-CAKE = ('#e9c07a', '#d6a557', '#bf8c42')
-SHEET = ('#f7e7c6', '#ead3a4', '#d8bd87')
-FINGER = ('#f0a48c', '#dd8469', '#c76a50')
+TEXT = {
+    'en': dict(
+        push='the push itself', one='after 1 beat', two='after 2 beats', times='times', add='added up', card='the card',
+        list='list of coefficients', at='value at hour {}', zero='0', q='17 = 3 · 5 + 2', whole='whole', minus='x times (x² − 1)', left='left', deg='degree {}',
+        a='larger', b='smaller', rem='remainder', stop='nothing is left, so x − 1 is the largest common piece',
+        x='x', y='value', r2='remainder by x − 2', r1='no remainder by x − 1',
+        clock='x² + 1 at each hour', root='root', q_field='over the fractions', c_field='on the clock with five hours', same='the same as (x + 2)(x + 3)',
+        road=[('A list', 'values do not decide'), ('Division', 'highest power goes'), ('Common piece', 'pairs get smaller'), ('Root', 'value 0 at c'),
+              ('Last pieces', 'the field decides')],
+        titles=['A card with the recipe 3 + 2x + x² and three lines: 3 times the push, 2 times the dials after one beat, once after two beats',
+                'Two cards for the clock with two hours: x² + x with the list 0, 1, 1 and the card 0 with the list 0, 0, 0. All values are 0',
+                '17 cut into three fives and a two, and below it x³ − 1 minus x times x² − 1 in four columns, which leaves x − 1',
+                'Three pairs of recipes one below the other. The remainder of each pair goes into the next one',
+                'The curve of x³ − 1 with the height 7 at x = 2 and the height 0 at x = 1',
+                'A clock with the hours 0 to 4. Outside the hours stand 1, 2, 0, 0 and 2',
+                'The recipe x⁴ − 1 with three pieces over the fractions and with four pieces on the clock with five hours',
+                'Five boxes: a list, division, common piece, root, last pieces']),
+    'vi': dict(
+        push='chính cú đẩy', one='sau 1 nhịp', two='sau 2 nhịp', times='lần', add='cộng lại', card='tấm thẻ',
+        list='danh sách hệ số', at='giá trị tại giờ {}', zero='0', q='17 = 3 · 5 + 2', whole='đem chia', minus='x lần (x² − 1)', left='còn lại', deg='bậc {}',
+        a='lớn hơn', b='nhỏ hơn', rem='phần dư', stop='không còn dư, vậy mảnh chung lớn nhất là x − 1',
+        x='x', y='giá trị', r2='phần dư khi chia cho x − 2', r1='chia cho x − 1 thì hết',
+        clock='x² + 1 tại từng giờ', root='nghiệm', q_field='trên các phân số', c_field='trên đồng hồ năm giờ', same='cũng là (x + 2)(x + 3)',
+        road=[('Danh sách', 'không xét giá trị'), ('Phép chia', 'bỏ lũy thừa cao nhất'), ('Mảnh chung', 'cặp thẻ nhỏ dần'), ('Nghiệm', 'giá trị tại c bằng 0'),
+              ('Mảnh cuối cùng', 'tùy theo trường')],
+        titles=['Tấm thẻ ghi công thức 3 + 2x + x² và ba dòng: 3 lần cú đẩy, 2 lần số trên mặt số sau một nhịp, 1 lần sau hai nhịp',
+                'Hai tấm thẻ cho đồng hồ hai giờ: x² + x với danh sách 0, 1, 1 và tấm 0 với danh sách 0, 0, 0. Mọi giá trị đều là 0',
+                'Số 17 cắt thành ba đoạn 5 và một đoạn 2, bên dưới là x³ − 1 bớt đi x lần x² − 1 theo bốn cột, còn lại x − 1',
+                'Ba cặp công thức xếp từ trên xuống. Phần dư của mỗi cặp bước sang cặp sau',
+                'Đường cong của x³ − 1, cao 7 tại x = 2 và bằng 0 tại x = 1',
+                'Đồng hồ có các giờ từ 0 đến 4. Bên ngoài các giờ ghi 1, 2, 0, 0 và 2',
+                'Công thức x⁴ − 1 có ba mảnh trên các phân số và bốn mảnh trên đồng hồ năm giờ',
+                'Năm ô: danh sách, phép chia, mảnh chung, nghiệm, mảnh cuối cùng']),
+}
 
 
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
+def card(s, x, y, w, h, words, colour=BLUE, size=20, dash=False):
+    s.rect(x, y, w, h, fill=SAND, stroke=colour, width=2, r=8)
+    s.text(x + w / 2, y + h / 2 + size * .36, words, size=size, bold=True)
 
 
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
+def recipe(t, num):
+    s = Sheet(700, 270)
+    card(s, 30, 95, 170, 80, '3 + 2x + x²', size=22)
+    s.text(115, 82, t['card'], '#666', size=15)
+    for i, (k, x, word) in enumerate(((3, '1', t['push']), (2, 'x', t['one']), (1, 'x²', t['two']))):
+        y = 30 + i * 74
+        s.arrow(206, 135, 262, y + 28, GREY, 2)
+        s.cell(270, y, 56, 56, k, ORANGE, .3)
+        s.text(358, y + 34, t['times'], size=16)
+        s.cell(390, y, 56, 56, x, BLUE, .15)
+        s.text(460, y + 34, word, at='start', size=17)
+    s.line(612, 34, 612, 234, INK, 2)
+    s.text(652, 139, t['add'], size=15)
+    return s
 
 
-def cubes(x0, y0, u, parts):
-    """Little cubes, seen from the front and from above. parts: a dict from (i, j, k) to three colours. i goes right, j goes left, k goes up."""
-    c, s = u*cos(radians(30)), u*sin(radians(30))
-    at = lambda i, j, k: (x0+(i-j)*c, y0+(i+j)*s-k*u)
-    b = []
-    for (i, j, k), (top, left, right) in sorted(parts.items(), key=lambda p: sum(p[0])):
-        e = f'stroke="{INK}" stroke-width=".9" stroke-linejoin="round"'
-        if (i, j, k+1) not in parts:
-            b.append(poly([at(i, j, k+1), at(i+1, j, k+1), at(i+1, j+1, k+1), at(i, j+1, k+1)], top, e))
-        if (i, j+1, k) not in parts:
-            b.append(poly([at(i, j+1, k), at(i+1, j+1, k), at(i+1, j+1, k+1), at(i, j+1, k+1)], left, e))
-        if (i+1, j, k) not in parts:
-            b.append(poly([at(i+1, j, k), at(i+1, j+1, k), at(i+1, j+1, k+1), at(i+1, j, k+1)], right, e))
-    return b
+def two_cards(t, num):
+    s = Sheet(700, 250)
+    for x, words, row in ((40, 'x² + x', [0, 1, 1]), (380, '0', [0, 0, 0])):
+        card(s, x, 24, 280, 58, words, size=22)
+        for hour in range(2):
+            y = 112 + 28 * hour
+            s.text(x + 6, y, t['at'].format(hour) + ':', at='start', size=16)
+            s.text(x + 200, y, SILENT_CARD[hour], size=17, bold=True)
+        s.text(x + 6, 206, t['list'] + ':', at='start', size=15)
+        for j, v in enumerate(row):
+            s.cell(x + 160 + 42 * j, 182, 37, 37, v, ORANGE if v else PALE, .45 if v else .8)
+        for j, v in enumerate(('1', 'x', 'x²')):
+            s.text(x + 178.5 + 42 * j, 239, v, '#666', size=14)
+    return s
 
 
-def block(a, b, c, col, gone=()):
-    return {(i, j, k): col for i in range(a) for j in range(b) for k in range(c) if (i, j, k) not in gone}
+def division(t, num):
+    s, u = Sheet(700, 380), 32
+    for at, long in ((0, 5), (5, 5), (10, 5), (15, 2)):
+        s.cell(78 + at * u, 40, long * u - 4, 40, long, ORANGE if long == 2 else BLUE, .4 if long == 2 else .18)
+    s.text(350, 24, t['q'], size=17, bold=True)
+    x0, y0 = 250, 146
+    for j, v in enumerate(('x³', 'x²', 'x', '1')):
+        s.text(x0 + 88 * j + 40, y0 - 10, v, '#666', size=16)
+    rows = (([1, 0, 0, -1], t['whole'], BLUE), ([1, 0, -1, 0], t['minus'], GREY), ([0, 0, 1, -1], t['left'], ORANGE))
+    for i, (row, word, colour) in enumerate(rows):
+        y = y0 + i * 62 + (14 if i == 2 else 0)
+        s.text(x0 - 18, y + 30, word, at='end', size=16)
+        for j, v in enumerate(row):
+            hide = i == 2 and j < 2
+            s.cell(x0 + 88 * j, y, 80, 46, num(v), PALE if hide else colour, .6 if hide else .2)
+        s.text(x0 + 378, y + 30, t['deg'].format((3, 3, 1)[i]), at='start', size=16)
+    s.line(x0, y0 + 117, x0 + 344, y0 + 117, INK, 2)
+    s.text(x0 - 12, y0 + 92 - 30, '−', at='end', size=20, bold=True)
+    return s
+
+
+def ladder(t, num):
+    s = Sheet(700, 330)
+    s.text(175, 24, t['a'], '#666', size=15)
+    s.text(405, 24, t['b'], '#666', size=15)
+    pairs = (('x³ − 1', 'x² − 1', 'x − 1'), ('x² − 1', 'x − 1', '0'), ('x − 1', '0', None))
+    for i, (a, b, r) in enumerate(pairs):
+        y = 38 + 90 * i
+        card(s, 90, y, 170, 48, a, size=20)
+        card(s, 320, y, 170, 48, b, ORANGE if b == 'x − 1' else BLUE, size=20)
+        if r:
+            s.arrow(330, y + 52, 250, y + 84, GREY, 2)
+            s.text(600, y + 14, t['rem'], '#666', size=14)
+            s.text(600, y + 38, r, ORANGE, size=20, bold=True)
+            s.arrow(570, y + 46, 490, y + 88, ORANGE, 2)
+    s.text(350, 304, t['stop'], size=16, bold=True)
+    return s
+
+
+def curve(t, num):
+    s = Sheet(700, 445)
+    p = s.plane(150, 345, 130, xs=(-1, 3), ys=(-2, 8), unit_y=36, step=1, names=(t['x'], t['y']), grid=False, num=lambda v: '' if v == -1 else num(v))
+    s.text(p(-1, 0)[0], p(-1, 0)[1] + 20, num(-1), GREY, size=14)
+    s.text(p(0, -1)[0] + 12, p(0, -1)[1] + 12, num(-1), GREY, at='start', size=14)
+    s.line(*p(0, AT_TWO), *p(2, AT_TWO), GREY, 1, '4 4')
+    s.curve([p(k / 40, value([-1, 0, 0, 1], k / 40)) for k in range(-40, 83)], BLUE, 3)
+    s.line(*p(2, 0), *p(2, AT_TWO), ORANGE, 3)
+    s.dot(*p(2, AT_TWO))
+    s.dot(*p(1, AT_ONE))
+    s.text(p(2, 0)[0] + 14, p(2, 4)[1], AT_TWO, ORANGE, at='start', size=22, bold=True)
+    s.text(p(2, 0)[0] + 38, p(2, 4)[1] - 1, t['r2'], at='start', size=15)
+    s.text(p(1, 0)[0] + 14, p(1, -1)[1] + 5, t['r1'], at='start', size=15)
+    return s
+
+
+def clock(t, num):
+    s, cx, cy = Sheet(700, 330), 350, 172
+    s.ring(cx, cy, 92, colour=INK, width=3, dash='')
+    for c in range(5):
+        a = -pi / 2 + 2 * pi * c / 5
+        s.dot(cx + 92 * cos(a), cy + 92 * sin(a), INK, 15, c)
+        x, y = cx + 137 * cos(a), cy + 137 * sin(a)
+        s.cell(x - 17, y - 17, 34, 34, PLUS_ONE[c], ORANGE if c in ROOTS else PALE, .55 if c in ROOTS else .8)
+    s.text(cx, cy + 6, t['clock'], size=14)
+    for c, x, at in ((2, 482, 'start'), (3, 218, 'end')):
+        s.text(x, 288, f"{t['root']}: {c}", ORANGE, at=at, size=17, bold=True)
+    return s
+
+
+def trees(t, num):
+    s = Sheet(700, 270)
+    for x, name, parts in ((15, t['q_field'], ('x − 1', 'x + 1', 'x² + 1')), (360, t['c_field'], ('x − 1', 'x − 4', 'x − 2', 'x − 3'))):
+        s.text(x + 162, 24, name, size=16, bold=True)
+        card(s, x + 92, 40, 140, 46, 'x⁴ − 1', size=19)
+        w = 325 / len(parts)
+        for i, part in enumerate(parts):
+            cx = x + w * i + w / 2
+            new = part in ('x² + 1', 'x − 2', 'x − 3')
+            s.line(x + 162, 88, cx, 150, GREY, 2)
+            card(s, cx - w / 2 + 5, 152, w - 10, 46, part, ORANGE if new else BLUE, size=17)
+    s.text(360 + 162 + 81, 226, t['same'], ORANGE, size=15)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 250)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((recipe, two_cards, division, ladder, curve, clock, trees, way)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
 
 
 if __name__ == '__main__':
-    N = 4; CORNER = (N-1, N-1, N-1)
-    # ---- 1: the cake and the sheet
-    W, H = 720, 330
-    b = cubes(200, 150, 34, block(N, N, N, CAKE, [CORNER]))
-    b += cubes(530, 176, 34, block(N, N, 1, SHEET, [(N-1, N-1, 0)]))
-    b += [text(200, 318, 'x³ − 1', 27, INK, 'middle', 'font-weight="700"'), text(530, 318, 'x² − 1', 27, INK, 'middle', 'font-weight="700"')]
-    b += [line(330, 220, 330, 84, INK, 2), line(323, 220, 337, 220, INK, 2), line(323, 84, 337, 84, INK, 2), text(343, 160, 'x', 25, INK)]
-    save('1-cake.svg', W, H, b, 'On the left a cube of cake made of little cubes, four in each direction, and the little cube at the front corner is missing. Under it stands x³ − 1. On the right a flat sheet of marzipan of the same width, one little cube high, and its front corner is missing too. Under it stands x² − 1')
-
-    # ---- 2: the cake as a pile of sheets and one finger
-    W, H = 760, 360
-    b = cubes(140, 168, 28, block(N, N, N, CAKE, [CORNER]))
-    b += [text(268, 200, '=', 34, INK, 'middle', 'font-weight="700"')]
-    u = 28; gap = 13
-    for k in range(N):
-        b += cubes(400, 168-k*(u+gap)+54, u, block(N, N, 1, SHEET, [(N-1, N-1, 0)]))
-    b += [text(536, 200, '+', 34, INK, 'middle', 'font-weight="700"')]
-    b += cubes(620, 172, u, block(1, 1, N-1, FINGER))
-    b += [text(140, 344, 'x³ − 1', 24, INK, 'middle', 'font-weight="700"'), text(400, 344, 'x · (x² − 1)', 24, INK, 'middle', 'font-weight="700"'), text(620, 344, 'x − 1', 24, RED, 'middle', 'font-weight="700"')]
-    save('2-divide.svg', W, H, b, 'The cake is equal to four sheets of marzipan shape, one above the other, plus one finger of three little cubes. Under them stands x³ − 1 equals x times x² − 1, plus x − 1')
-
-    # ---- 3: the table
-    W, H = 760, 430
-    b = [rect(0, 0, W, H, BRICK), rect(0, 386, W, 44, FLOOR), f'<circle cx="380" cy="60" r="250" fill="{GOLD}" opacity=".13"/>']
-    b += [line(380, 0, 380, 36, INK, 3), poly([(352, 58), (408, 58), (394, 34), (366, 34)], IRON, f'stroke="{INK}" stroke-width="2"'), f'<circle cx="380" cy="62" r="11" fill="{GOLD}"/>']
-    b += [rect(500, 56, 116, 104, PAPER, f'stroke="{INK}" stroke-width="2.4"'), rect(500, 56, 116, 26, RED, f'stroke="{INK}" stroke-width="2.4"'), text(558, 126, '11', 40, INK, 'middle', 'font-weight="700"'), line(616, 146, 760, 146, INK, 1.4)]
-    b += [person(DUNMIRRA, 62, 392, 1.1, 1, 0), person('abel', 156, 392, 1.06, 1, 20), person('alice', 632, 392, 1.06, -1, 30), person('oliver', 712, 392, 1.06, -1, 40)]
-    b += [rect(206, 300, 376, 14, WOOD, f'stroke="{INK}" stroke-width="2.4"'), rect(226, 314, 14, 76, WOOD, f'stroke="{INK}" stroke-width="2"'), rect(548, 314, 14, 76, WOOD, f'stroke="{INK}" stroke-width="2"')]
-    u, lots = 8.6, [(272, block(6, 6, 5, CAKE)), (372, block(1, 6, 5, CAKE)), (418, block(1, 1, 5, CAKE)), (468, block(6, 1, 5, SHEET)), (548, block(1, 1, 5, SHEET))]
-    for x0, p in lots:
-        d = max(i+j for i, j, _ in p)+2
-        b += cubes(x0, 299-d*u/2, u, p)
-    b += [cat(416, 392, .85)]
-    save('3-table.svg', W, H, b, 'A table in a brick hall under a lamp. On it stand fingers of cake in three lots, six by six, a row of six and a single one, and beside them a row of six fingers of marzipan and a single one. Dunmirra, the professor, Alice and Oliver stand around it, and the cat sits under it. On the wall hangs a calendar with the number 11, and a wire runs from it')
-
-    # ---- the play
-    W, H = 460, 240
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    X = lambda k: 400-k*86
-    for k, s in enumerate(('1', 'x', 'x²', 'x³')):
-        b += [text(X(k), 34, s, 20, IRON, 'middle', 'font-weight="700"')]
-    for y, row, c in ((84, (-1, 0, 0, 1), INK), (138, (0, -1, 0, 1), BLUE), (208, (-1, 1, 0, 0), RED)):
-        for k, v in enumerate(row):
-            b += [rect(X(k)-32, y-25, 64, 38, PAPER, f'rx="5" stroke="{c}" stroke-width="{2.4 if v else 1}"'), text(X(k), y+2, str(v).replace('-', '−'), 21, c if v else '#a8a293', 'middle', 'font-weight="700"')]
-    b += [text(60, 140, '−', 28, BLUE, 'middle', 'font-weight="700"'), line(80, 166, 440, 166, INK, 2.4)]
-    save('play-still.svg', W, H, b, 'A division written in columns, one column for each jar x³, x², x and 1. Under the cake 1, 0, 0, −1 stands the piece 1, 0, −1, 0 that is taken away, and under the line the rest 0, 0, 1, −1')
+    both(draw, TEXT)

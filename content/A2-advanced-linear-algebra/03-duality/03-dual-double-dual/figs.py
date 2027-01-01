@@ -1,110 +1,138 @@
-"""The pictures of tale 3.3: the inspector and his book, the six gauges at 4 and 1, and the table that is read both ways."""
-from math import cos, radians, sin
+"""The six pictures of A2 3.3: a page read by rows and by columns, a push as a stack of lines, and two clerks."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import GAUGES, PAGE, PUSHES, V, read
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
-
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
-
-
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+NAMES = ['x + 2y', 'x − y', 'x']
+CLERK1 = ('dealer', dict(coat='#4a5560', hair='#3b2b20'))
+CLERK2 = ('edmund', dict(coat='#7a4a72', hair='#8a8a8a'))
+TEXT = {
+    'en': dict(
+        page='As he wrote it', turned='Rows and columns exchanged', gauges='gauges', pushes='pushes', pairs=['(1, 1)', '(3, 1)', '(2, −1)'],
+        a='a', b='b', task='push (1, 0)', rods1='rods (1, 0), (0, 1)', rods2='rods (2, 1), (1, 1)', wrote='writes', basis='needs a basis', free='needs no basis: v ↦ the reading at v',
+        v='pushes', vs='gauges', vss='inspectors', coefficients='coefficient gauges', sum='their sum', says='he says', recipe='polynomial 0',
+        road=[('Book on its side', '(3, 1) reads 5, 2, 3'), ('Inspector', 'for ax + by he says 3a + b'), ('Finite dimension', 'says 5 and 1: push (5, 1)'),
+              ('Two clerks', '(1, 0): x or 2x − 3y'), ('One rule', 'V** = V, no basis'), ('Endless shelf', '0, 0, 0, … but 1 for σ')],
+        titles=['The same nine numbers twice: on the left with a row for each gauge, on the right with a row for each push',
+                'A plane whose points are gauges, with the lines 3a + b = 0 to 6 and the three points (1, 2), (1, −1) and (1, 0)',
+                'Two clerks get the push (1, 0). One writes x, the other writes 2x − 3y',
+                'Three boxes V, V* and V**. Dashed arrows go from V to V* and from V* to V**, a solid arrow goes from V to V**',
+                'A row of zeros under the coefficient gauges and a 1 under their sum. The polynomial 0 would give 0 there',
+                'Six steps with an example each: book on its side, inspector, finite dimension, two clerks, one rule, endless shelf']),
+    'vi': dict(
+        page='Như bác đã ghi', turned='Đổi hàng với cột', gauges='đồng hồ', pushes='cú đẩy', pairs=['(1; 1)', '(3; 1)', '(2; −1)'],
+        a='a', b='b', task='cú đẩy (1; 0)', rods1='thanh (1; 0), (0; 1)', rods2='thanh (2; 1), (1; 1)', wrote='viết', basis='cần cơ sở', free='không cần cơ sở: v ↦ số chỉ tại v',
+        v='cú đẩy', vs='đồng hồ', vss='thanh tra', coefficients='các đồng hồ hệ số', sum='tổng', says='ông nói', recipe='đa thức 0',
+        road=[('Sổ nằm ngang', '(3; 1) đọc được 5, 2, 3'), ('Viên thanh tra', 'với ax + by nói 3a + b'), ('Hữu hạn chiều', 'nói 5 và 1: cú đẩy (5; 1)'),
+              ('Hai nhân viên', '(1; 0): x hay 2x − 3y'), ('Một quy tắc', 'V** = V, không cần cơ sở'), ('Kệ vô tận', '0, 0, 0, … mà σ lại 1')],
+        titles=['Chín con số ấy hiện ra hai lần: bên trái mỗi đồng hồ một hàng, bên phải mỗi cú đẩy một hàng',
+                'Mặt phẳng có mỗi điểm là một đồng hồ, các đường 3a + b = 0 đến 6 và ba điểm (1; 2), (1; −1), (1; 0)',
+                'Hai nhân viên nhận cú đẩy (1; 0). Người này viết x, người kia viết 2x − 3y',
+                'Ba ô V, V* và V**. Mũi tên nét đứt đi từ V sang V* và từ V* sang V**, mũi tên nét liền đi từ V sang V**',
+                'Một dãy số 0 dưới các đồng hồ hệ số và số 1 dưới tổng của chúng. Đa thức 0 thì phải cho 0 ở đó',
+                'Sáu bước, mỗi bước một ví dụ: sổ nằm ngang, viên thanh tra, hữu hạn chiều, hai nhân viên, một quy tắc, kệ vô tận']),
+}
 
 
-L = [('red', (1, -1), RED, 3), ('green', (-1, 2), GREEN, -2), ('7', (1, 2), IRON, 6), ('12', (3, 0), IRON, 12), ('16', (3, -1), IRON, 11), ('19', (1, -2), INK, 3)]
+def pages(t, num):
+    s = Sheet(700, 260)
+    turned = [list(column) for column in zip(*PAGE, strict=True)]
+    for x0, title, rows, left, top, mark in ((90, 'page', PAGE, NAMES, t['pairs'], lambda i, j: j == 1), (450, 'turned', turned, t['pairs'], NAMES, lambda i, j: i == 1)):
+        s.text(x0 + 100, 30, t[title], bold=True)
+        for j, name in enumerate(top):
+            s.text(x0 + 32 + 69 * j, 72, name, size=15)
+        for i, name in enumerate(left):
+            s.text(x0 - 12, 112 + 53 * i, name, at='end', size=15)
+        s.matrix(x0, 82, [[num(v) for v in row] for row in rows], w=64, h=48, fill=lambda i, j, mark=mark: (ORANGE, .32) if mark(i, j) else (BLUE, .1), brackets=False)
+    s.arrow(306, 158, 352, 158, INK, 2.5)
+    return s
 
 
-def dials(x, y, a, b_, ask=False):
-    b = [rect(x, y, 160, 92, '#b5533c', f'rx="10" stroke="{INK}" stroke-width="3"')]
-    if not ask:
-        return b+gauge(x+42, y+46, 29, a, INK, -9, 9, 17)+gauge(x+118, y+46, 29, b_, INK, -9, 9, 17)
-    return b+[dot(x+c, y+46, 29, PAPER, f'stroke="{INK}" stroke-width="3"')+text(x+c, y+56, '?', 28, INK, 'middle', 'font-weight="700"') for c in (42, 118)]
+def lines(t, num):
+    s = Sheet(700, 390)
+    x0, y0, u = 200, 250, 78
+    p = s.plane(x0, y0, u, (-1, 4), (-1, 2), grid=False, names=(t['a'], t['b']), num=num)
+    for k in range(7):
+        low, high = (k + 1.2) / 3, (k - 2.2) / 3    # the values of a where 3a + b = k meets b = -1.2 and b = 2.2
+        s.line(*p(low, -1.2), *p(high, 2.2), BLUE, 3 if k == 0 else 1.8)
+        x, y = p(low, -1.2)
+        s.text(x + 4, y + 20, num(k), bold=True)
+    for i in (1, 2):
+        x, y = p(i, 0)
+        s.rect(x - 7, y + 6, 14, 17, '#fff')
+        s.text(x, y + 20, num(i), GREY, size=14)
+    for (a, b), name, height in zip(GAUGES, NAMES, (1.9, -.7, .6), strict=True):
+        (x, y), (x2, y2) = p(a, b), p(2.75, height)
+        s.line(x, y, x2, y2, ORANGE, 1.5, '4 4')
+        s.dot(x, y, ORANGE, 8)
+        s.text(x2 + 8, y2 + 6, f"{name}  →  {num(read((a, b), V))}", at='start', bold=True)
+    s.text(676, 40, f"{t['pairs'][1]}:  3a + b", at='end', bold=True)
+    return s
 
 
-def page(x, y, n, bad=False, w=46, h=40):
-    """The number that the book has for a gauge."""
-    b = [rect(x-w/2, y-h/2, w, h, '#f2e6c4', f'stroke="{INK}" stroke-width="1.6"'), text(x, y+8, minus(n), 22, RED if bad else INK, 'middle', 'font-weight="700"')]
-    return b+([line(x-15, y+12, x+15, y-12, RED, 3)] if bad else [])
+def clerks(t, num):
+    s = Sheet(700, 320)
+    s.line(20, 300, 680, 300, GREY, 2)
+    s.rect(265, 14, 170, 40, ORANGE, INK, 1.2, r=8, opacity=.25)
+    s.text(350, 40, t['task'], bold=True)
+    for x, who, look, rods, answer in ((250, CLERK1, -1, 'rods1', 'x'), (450, CLERK2, 1, 'rods2', '2x − 3y')):
+        s.add(kit.person(who, x, 300, 1.25, look, 25))
+        side = 110 if look < 0 else 590
+        s.arrow(350 + 50 * look, 58, x, 118, INK, 2)
+        s.text(side, 116, t[rods], bold=True)
+        s.arrow(side, 130, side, 176, INK, 2)
+        s.text(side + 12, 158, t['wrote'], at='start', size=15)
+        s.rect(side - 62, 184, 124, 54, '#fff', INK, 1.6, r=4)
+        s.text(side, 218, answer, size=20, bold=True)
+    s.text(350, 180, '≠', size=30)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: Thursday morning, half past five
-    W, H, FL = 760, 400, 340
-    b = [rect(0, 0, W, H, BRICK), rect(0, FL, W, H-FL, '#4a4f57')]+[line(0, y, W, y, '#6a544a', 1.5) for y in range(20, FL, 20)]
-    for k in range(9):
-        for r in range(2):
-            c = {0: RED, 1: GREEN}.get(k, IRON) if r else IRON
-            b += gauge(60+80*k, 54+82*r, 27, 0, c, -9, 9, 15)
-            if k > 5 or (r and k == 5):
-                b.append(poly([(66+80*k, 72+82*r), (88+80*k, 70+82*r), (90+80*k, 98+82*r), (68+80*k, 100+82*r)], '#c2410c', f'stroke="{INK}" stroke-width="1"'))
-    b += [line(286, FL+30, 304, 176, WOOD, 6), line(342, FL+30, 326, 176, WOOD, 6)]+[line(289+i*2, FL+4-34*i, 339-i*2, FL+4-34*i, WOOD, 4) for i in range(5)]+[person(ISOLKA, 314, 268, .95, 1, 30)]
-    b += dials(40, 268, 0, 0)+[cat(226, 356, .7)]
-    b += [person(IRMIRK, 520, 380, 1.14, -1, 24), rect(556, 322, 60, 44, '#23262b', f'rx="4" stroke="{INK}" stroke-width="2"'), '<path d="M574 322 q12 -14 24 0" fill="none" stroke="#23262b" stroke-width="4"/>']
-    b += [poly([(436, 262), (466, 270), (466, 304), (436, 296)], '#f2e6c4', f'stroke="{INK}" stroke-width="2"'), poly([(496, 262), (466, 270), (466, 304), (496, 296)], '#f7efd8', f'stroke="{INK}" stroke-width="2"')]
-    b += [person('oliver', 658, 384, 1.05, -1, 10), person('alice', 716, 388, 1.0, -1, 20)]
-    save('1-inspector.svg', W, H, b, 'The inspector stands in front of the wall with an open book, and a black case stands beside him. All gauges show 0, and red slips hang on many of them. Isolka stands on her ladder in front of the lowest row. Oliver and Alice look on')
+def triangle(t, num):
+    s = Sheet(700, 300)
+    for x, y, name, below in ((120, 190, 'V', 'v'), (350, 50, 'V*', 'vs'), (580, 190, 'V**', 'vss')):
+        s.rect(x - 70, y - 36, 140, 72, SAND, INK, 1.8, r=10)
+        s.text(x, y - 4, name, size=22, bold=True)
+        s.text(x, y + 22, t[below])
+    s.arrow(150, 150, 276, 72, ORANGE, 2.5, '7 5')
+    s.arrow(424, 72, 550, 150, ORANGE, 2.5, '7 5')
+    s.text(190, 90, t['basis'], at='end', size=15)
+    s.text(510, 90, t['basis'], at='start', size=15)
+    s.arrow(194, 190, 506, 190, BLUE, 4)
+    s.text(350, 222, t['free'], bold=True)
+    return s
 
-    # ---- 2: the pump inside the book
-    W, H = 760, 330
-    b = dials(20, 122, 4, 1)
-    for k, (_, l, c, n) in enumerate(L):
-        x = 252+92*k; v = l[0]*4+l[1]
-        b += tin(x, 32, l, 30, 26, 17)+gauge(x, 122, 38, v, c, -13, 13, 21)+page(x, 222, n, n != v)
-        b.append(text(x, 292, '=' if n == v else '≠', 30, GREEN if n == v else RED, 'middle', 'font-weight="700"'))
-    save('2-book.svg', W, H, b, 'The pump stands on 4 and 1. Beside it six gauges with their labels show 3, minus 2, 6, 12, 11 and 2. Under them stand the numbers of the book, 3, minus 2, 6, 12, 11 and 3. All agree except the last one, which is crossed out')
 
-    # ---- 3: the table
-    W, H = 760, 410
-    S = [(3, 1), (4, 1), (5, 3)]
-    R = [L[0], L[1], L[2], L[5]]
-    x0, y0, w, h = 250, 104, 120, 62
-    b = [rect(x0+w, y0-88, w, 88+4*h+14, '#f2dfae', f'rx="8" stroke="{GOLD}" stroke-width="3"'), rect(x0-210, y0+2*h+3, 210+3*w+12, h-6, '#cfe0e8', f'rx="8" stroke="{BLUE}" stroke-width="3" opacity=".75"')]
-    for j, s in enumerate(S):
-        for i in (0, 1):
-            b += gauge(x0+w*j+34+52*i, y0-44, 23, s[i], INK, -9, 9, 14)
-    for i, (_, l, c, _) in enumerate(R):
-        y = y0+h*i+h/2
-        b += gauge(x0-172, y, 25, 0, c, -9, 9, show=False)+tin(x0-84, y, l, 32, 28, 18)
-        b += [text(x0+w*j+w/2, y+9, minus(l[0]*s[0]+l[1]*s[1]), 27, INK, 'middle', 'font-weight="700"') for j, s in enumerate(S)]
-    b += [line(x0+w*j, y0-6, x0+w*j, y0+4*h+6, IRON, 1.2) for j in range(3)]+[line(x0-206, y0+h*i, x0+3*w+6, y0+h*i, IRON, 1.2) for i in range(4)]
-    b += [arrow(x0+3*w+22, y0+2.5*h, x0+3*w+82, y0+2.5*h, BLUE, 5, 16), arrow(x0+1.5*w, y0+4*h+14, x0+1.5*w, y0+4*h+52, GOLD, 5, 14)]
-    save('3-table.svg', W, H, b, 'A table with four gauges as rows and three settings of the pump as columns. The column of the setting 4 and 1 is marked and has 3, minus 2, 6 and 2. The row of the gauge with the label 1, 2 is marked and has 5, 6 and 11. They cross at 6')
+def empty(t, num):
+    s = Sheet(700, 250)
+    s.text(355, 30, t['coefficients'], bold=True)
+    s.text(630, 30, t['sum'], bold=True)
+    for k, name in enumerate(('1', 't', 't²', 't³', 't⁴')):
+        x = 150 + 76 * k
+        s.cell(x, 44, 64, 38, name, BLUE, .14)
+        s.cell(x, 100, 64, 44, '0', SAND, 1, bold=True)
+        s.cell(x, 170, 64, 44, '0', SAND, 1)
+    for y in (68, 127, 197):
+        s.text(545, y, '…', size=20)
+    s.cell(598, 44, 64, 38, 'σ', BLUE, .3, bold=True)
+    s.cell(598, 100, 64, 44, '1', ORANGE, .35, bold=True)
+    s.cell(598, 170, 64, 44, '0', ORANGE, .35)
+    s.text(136, 128, t['says'], at='end', bold=True)
+    s.text(136, 198, t['recipe'], at='end')
+    s.text(630, 163, '≠', size=18, bold=True)
+    return s
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, '#f6f1e3')]+dials(150, 146, 0, 0, True)
-    for k, (_, _, c, n) in enumerate(L):
-        b += gauge(45+74*k, 42, 28, 0, c, -13, 13, show=False)+page(45+74*k, 104, n, False, 42, 36)
-    save('play-still.svg', W, H, b, 'Six gauges, and under each of them a page with a number, 3, minus 2, 6, 12, 11 and 3. Below them stands the pump, and on each of its dials is a question mark')
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((pages, lines, clerks, triangle, empty, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+assert len(PUSHES) == 3
+both(draw, TEXT)

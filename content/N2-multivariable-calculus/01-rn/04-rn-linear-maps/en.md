@@ -1,232 +1,189 @@
 ---
-title: The Most It Can Stretch
+title: How Far Can It Stretch?
+form: 2
+quote: "The circle is still a circle. It is merely leaning against something."
+by: "Oliver, on the subject of the wash"
 ---
 
-::: sofar
-**The story so far.** All loads still lie at the First Hut. The hole in the fog lasted three hours, and Oliver used up most of them in an argument with a mule. In fog no mule goes up to the Third Hut. But Barsev has remembered an old hoist, a rope over a wheel. "Nobody has used it since the rope broke," he said. "Why did it break?" asked Oliver. "Somebody had calculated it."
+It is not wise to wash a map, and Sevlumma knew it. But her map is made of an old cloth that stretches easily, and the soup had been Oliver's.
+
+She is the mapmaker of these mountains and keeps things in order. So she washed the map in the trough behind her hut and fixed it between two wooden bars, one along the lower edge and one along the upper. The lower bar was nailed to the wall, and the upper one only lay on two hooks. In the night Euclid, the black cat, chose it as his bed, and the bar slid to the right under him. In the morning the map was dry, and it leaned.
+
+The ink was still there, and so was the soup. It had been a round spot with the well in the middle and a radius of one square. Now it was an egg. The squares had become crooked, and the road to the customs hut was plainly longer than before. Sevlumma did not ask who had done it. She asked what one may still believe on such a map: how much longer can a road on it have become, at worst?
+
+## What the bar does to an arrow
+
+Alice put her finger on the middle of the spot and looked at the threads that run from west to east. She measured everything from there. The thread $1$ square above her finger had slid $1$ square to the east, and the thread $2$ squares above had slid $2$. The threads below her finger had been pulled less, and seen from the finger they had gone to the west in the same way. But each thread was as far above or below the finger as before. So the arrow $(x,y)$ has become $(x+y,y)$.
+
+| Arrow before the wash | After it | Length before | Length after |
+|---|---|---:|---:|
+| $(1,0)$, one east | $(1,0)$ | $1$ | $1$ |
+| $(0,1)$, one north | $(1,1)$ | $1$ | $\sqrt2\approx1.414$ |
+| $(3,4)$, the road to the customs hut | $(7,4)$ | $5$ | $\sqrt{65}\approx8.06$ |
+
+![Figure 1. The map before and after the night. The spot of soup was a disc and is now a leaning oval.](figs/01-en.svg)
+
+Such a machine for arrows is an old friend from the algebra of A1. It is a **linear map**: a sum of two arrows becomes the sum of what they become, and a doubled arrow becomes double. That is why one may write down the whole night in four numbers. The first column says where $(1,0)$ goes, and the second says where $(0,1)$ goes:
+
+$$A=\begin{bmatrix}1&1\\0&1\end{bmatrix},\qquad A\mathbf x=(x+y,\,y).$$
+
+It is also why the question is not hopeless. There are endlessly many roads, but a road of $5$ squares is stretched by the same factor as the road of $1$ square in the same direction. So it is enough to ask all arrows of length $1$. Their tips lie on the edge of the spot, and the oval shows at once what has become of them. For the first time the soup was of use, and Oliver said so.
+
+One may ask the shorter arrows as well. They change nothing, because an arrow half as long is also half as long after the wash. So the box at the end says "length at most $1$".
+
+## Ask the one in the middle
+
+"Then it is the north," said Oliver. "East has stayed at $1$. North has $1.414$. There are no other directions."
+
+It sounds sensible, since all arrows are made of east and north. Alice asked one that lies between them all the same. The arrow exactly to the north-east with the length $1$ is $\frac1{\sqrt2}(1,1)$. It becomes $\frac1{\sqrt2}(2,1)$, and that has the length $\sqrt{\frac52}\approx1.581$. That is more than north.
+
+The reason is in the sliding. An arrow to the north is pushed sideways, and sideways does little for its length. An arrow to the north-east already points partly to where the bar pulls. But an arrow that leans too far over has little height, and it is by its height that the bar gets hold of it. So somewhere between there must be a best direction.
+
+![Figure 2. The length after the wash of an arrow that had the length 1, for each direction from east over north to west.](figs/02-en.svg)
+
+The top of the curve lies near $58.3°$, and the number there is about $1.618$. One can also catch it without a curve. Look for a number $g$ with $1+g=g^2$; it is $g=\frac{1+\sqrt5}2\approx1.618$. Now wash the arrow $(1,g)$. It becomes $(1+g,g)=(g^2,g)=g\,(g,1)$, and $(g,1)$ is as long as $(1,g)$. So this arrow has become exactly $g$ times as long. And no arrow does better. The length after the wash is $\sqrt{(x+y)^2+y^2}$. From $1+g=g^2$ one gets $g^2-1=g$ and $g^2-2=g-1=\frac1g$, and if one multiplies out with these, one finds
+
+$$g^2(x^2+y^2)-\bigl((x+y)^2+y^2\bigr)=g\left(x-\frac yg\right)^2.$$
+
+On the right stands $g$ times a square, and that is not below $0$.
+
+::: {.verse}
+**The Arrow in the Middle**
+
+| "The east is as it was," he said.
+|     "The north has grown, but so
+| Have I since spring. It's no great thing.
+|     What else is there to know?"
+|
+| "Between the two," said Alice, "lies
+|     A way you didn't try.
+| It has grown more than north and east
+|     And did it on the sly."
+|
+| You ask the east, you ask the north,
+|     They tell you what they know.
+| The longest arrow lies between,
+|     Where no one thought to go.
 :::
 
-On Thursday the fog was so thick that Euclid sat down in front of it and waited until somebody opened it.
+## One number for the whole night
 
-They went up behind the First Hut in a row, each with one hand on the coat of the next. Barsev went first and counted his steps. At forty he knocked on something, and it was a door.
+The largest length that an arrow of length $1$ can get is called the **operator norm** of the machine, and it is written $\lVert A\rVert$. Here it is $g\approx1.618$. In Chapter 13 of A1, in the tale of Alice's three machines, a circle became an ellipse, and the longest half-diameter of this ellipse was the largest singular value. That is the same number.
 
-Inside stood a wheel, taller than the professor. An iron rail came in under the roof and went out again through a hole in the wall, uphill, into the white. On the rail hung an iron box on two rollers. Out of its front came a stump of rope, and the end of the stump looked like a brush. Under the box hung a hook. A swallow had built a nest in the wheel, and for this year it was still empty.
+What does one get for it? A promise for all arrows at once:
 
-"The box goes up along the rail, and the load hangs below it," said Barsev. "Up at the Third Hut there's a crank. The rope pulls the box."
+$$\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert.$$
 
-"And what's in the box?" asked Alice.
+The road to the customs hut was $5$ long, and so after the wash it is at most $1.618\cdot5=8.09$ long. In fact it is $8.06$. That road had nearly the worst direction that there is.
 
-"Iron. The First Surveyors made it. It does something to the pull. Nobody has ever got it open." He wiped the lid with his sleeve, and two rows of numbers came out.
+The promise can be turned round. If one pushes the bar back, $(x,y)$ becomes $(x-y,y)$, and this machine too has the largest factor $g$: it is the same pull in the mirror. So a road that now measures $L$ was before at most $1.618\cdot L$ long, and at least $L/1.618$. Sevlumma wrote this into the margin of the map. It is not an exact map any more, but one knows how wrong it can be.
 
-$$\begin{bmatrix}1&2\\2&1\end{bmatrix}$$
+The promise holds for the walk between two places as well, because $A\mathbf x-A\mathbf y=A(\mathbf x-\mathbf y)$. Two stones that lie at most $0.01$ squares apart, a metre on the ground, lie after the wash at most $0.01618$ squares apart on the map. Whatever is near stays near. No pull of this kind can tear two neighbours from each other.
 
-Oliver was looking at the wall. A tag hung there on a nail, printed, with a gold edge. *Load: 100 kilos. Largest number on the box: 2. So the rope must hold 200. Calculated. Edmund & Sons, Rope Branch.* Somebody had written one word under it in chalk: *Plums.*
+![Figure 3. The longest and the shortest arrow of the oval. Before the wash both had the length 1.](figs/03-en.svg)
 
-"A hundred kilos of plum jam," said Barsev. "They hung it up, and they let go. That was the end of the calculation. The crows came from three valleys."
+The shortest arrow on the oval has the length $1/g\approx0.618$. In this direction the cloth has become narrow. The two arrows stand at a right angle, before the wash and after it. So a square with the side $1$ along them has become a rectangle with the sides $g$ and $1/g$. But the threads have only slid, and that changes no area. This is why the longest times the shortest gives $1$.
 
-## A number on the lid
+## Without looking for the best one
 
-Edmund had come along to sell a rope, so he was there to be asked.
+To find the best direction is work, and with four mules one cannot draw a curve over all directions. Often a number that is surely large enough will do, and it lies ready in the four numbers of the machine. The first number of $A\mathbf x$ is the dot product of the first row with $\mathbf x$. By the inequality of Cauchy and Schwarz its square is at most the squares of the row added up, times $\lVert\mathbf x\rVert^2$. It is the same for the second row. So one squares all the numbers of the machine, adds them, and takes the root:
 
-"The tag was correct," he said. "There's a two on the box, and a hundred times two is two hundred. The customer never said that he wanted to hang something on it."
+$$\lVert A\rVert\le\sqrt{1^2+1^2+0^2+1^2}=\sqrt3\approx1.732.$$
 
-He had brought three coils and set them down in a row. The one for 200 kilos was cheap. The one for 250 was popular. The one for 310 was dear, and it had a ribbon.
+This works for each table of numbers, with any number of rows and columns. It also shows that there is no linear map from $\mathbb R^n$ to $\mathbb R^m$ that stretches without limit.
 
-"I know this box," said Alice slowly. She meant the numbers. She had seen a whole hall full of them. "It takes two numbers and makes two others. How hard the hook is pulled *along*, that's the first. How hard it is pulled *down*, that's the second. And the first row makes the pull along for the rope, and the second row makes the pull down."
+![Figure 4. What we knew about the largest factor, one step after the other.](figs/04-en.svg)
 
-She tried it with one kilo. If the hook is pulled along with one kilo and down with none, then the rope gets 1 along and 2 down. That is a slanting pull, and it is as large as its arrow is long: $\sqrt{1+4}$, or 2.24.
+"Or one takes the largest number in the table," said Oliver. "Here it is $1$, and that is quicker." Such a number is never too large. The arrow $(0,1)$ has the length $1$ and becomes the second column, and a column is at least as long as its largest number. It is the same for each column, and so the operator norm is at least the largest number in the table. But that number may be too small, and with more mules it gets worse. Four huts lie along one path. Each evening each hut writes down how many sacks the four mules have carried together. This machine has four rows, and each is $1,1,1,1$. Now somebody counts one sack too many for each mule. The mistake $(1,1,1,1)$ has the length $2$. In the books of the huts it is $(4,4,4,4)$, with the length $8$. All the numbers in the table are $1$, and the mistake has become $4$ times as long.
 
-"There! More than two," she said. "He took only the 2, and he forgot that the 1 is there at the same time. Now straight down." The rope gets 2 along and 1 down. "Again 2.24. So a hundred kilos make 224, whether the load pulls along or down. Two hundred was too little. Two hundred and fifty is enough, and there's something to spare."
+| What one takes | For the washed map | For the four huts |
+|---|---:|---:|
+| The largest number in the table: may be too small | $1$ | $1$ |
+| The operator norm: exact | about $1.618$ | $4$ |
+| The root of all squares: surely enough | about $1.732$ | $4$ |
 
-"The popular one," said Edmund. "An excellent choice."
+## Two machines
 
-![Figure 1. The box hangs on the rail. A pull at the hook goes in below, and another pull comes out at the rope. Along makes 2.24, and down makes 2.24 too.](figs/4-box.svg)
+Suppose that two machines work one after the other. The first makes an arrow at most $\lVert A\rVert$ times as long, the second makes the result at most $\lVert B\rVert$ times as long, and so together it is at most $\lVert B\rVert\,\lVert A\rVert$ times. It can be much less. The wash and the pushing back have the factor $1.618$ each, and the product is about $2.618$. But whoever does both has the old map again, and its factor is $1$. The worst arrow of the one machine need not be the worst of the other.
 
-Barsev already had the coil on his shoulder. Alice's calculation was right. Would you hang your jam on it?
+Is this number an honest ruler for machines? The customs officer had three rules. A machine with the factor $0$ makes $\mathbf 0$ out of each arrow, so only the machine that does this has the length $0$. If all numbers in the table are made $c$ times as large, then each result becomes $\lvert c\rvert$ times as long, and so does the longest one. And if two machines pull at the same arrow and one adds the results, the factor is at most $\lVert A\rVert+\lVert B\rVert$; that is the triangle inequality for each single arrow. So it keeps all three.
 
-## Once around
+## Where there is no largest factor
 
-"Wait," said Oliver.
+With endlessly many numbers in a list, even a linear machine can be without such a number. Take a wavy field of snow, with waves of the height $1$, and a machine that tells how steep it is at each place. It is linear: for a field twice as high it says twice as steep. But one can put the waves closer and closer together. Their height stays $1$, and the steepest place becomes as steep as you like.
 
-It was the first thing that he had said that morning. He had a red face, and he looked at the hook and not at the others. "Yesterday I calculated correctly too," he said. "I just asked the wrong one. You've asked along and you've asked down. But a load doesn't know what along and down *are*. It swings."
+![Figure 5. Waves of the same height. One, two and five of them on the same piece of ground, and how steep the steepest place is.](figs/05-en.svg)
 
-"If it's enough for both, then it's enough for something in between," said Alice.
+In $\mathbb R^n$ this cannot happen. Each arrow there has $n$ numbers, the table of the machine has an end, and the root of all its squares is a limit for the factor.
 
-"Probably," said Oliver. "I'd like to see it."
+## The road so far
 
-They needed a small load that could pull in all directions. Oliver took a bag with one kilo of sugar, a long string, and Barsev's walking stick. He tied the string to the hook, led it over the stick, and let the bag hang down on the other side. A string does not care about corners. Wherever he held the stick, there the string went, and it always pulled with one kilo. Sevlumma fetched her kitchen scale, the kind with a spring and a pointer, and they hung it between the box and the stump of rope.
+![Figure 6. From a leaning circle to a number with which one can make promises.](figs/06-en.svg)
 
-![Figure 2. The sugar always pulls with one kilo, and the string goes wherever the stick is. Here it is half past four on the chalk clock.](figs/4-sugar.svg)
+Sevlumma did not wash the spot out a second time. She drew a thin line round it. Whoever takes up the map sees the oval first and knows in which direction it lies, and how much. Beneath it stands in the small writing of Professor Abel:
 
-"Now I need the directions," said Oliver, and he drew a clock on the wall behind the hook, with chalk. "Three o'clock is along. Six o'clock is down. I go once around, in half hours, and you write."
+::: {.verse}
+**Notice to the Traveller**
 
-He began at three. "Two point two four," Alice read. She had known that. He went on to four o'clock. She looked at the pointer, and then she looked at it from the other side.
-
-"Two point *nine one*," she said.
-
-At half past four nobody had to read it aloud. The pointer stood on the three.
-
-| The stick is at | 3 | 4 | half past 4 | 5 | 6 | 7 | half past 7 | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| The rope feels | 2.24 | 2.91 | 3.00 | 2.91 | 2.24 | 1.24 | 1.00 | 1.24 | 2.24 |
-
-"Three," said Alice. "So a hundred kilos make three hundred. And the popular rope..."
-
-They all looked at the coil on Barsev's shoulder. He put it down, very gently, as one puts down something that is asleep.
-
-Oliver went on around the clock. At half past seven the rope felt only a single kilo, as if there were no box. From nine o'clock on, all the numbers came again. Alice had stopped being cross somewhere near seven. She was drawing. Each pull at the hook was an arrow of the same length, and their tips made a circle. The tips of the pulls at the rope made something long and slanting.
-
-"An egg," she said. "I know that egg! It's three long and one wide, and it lies crooked. Along and down don't meet its point. They meet it on the shoulder."
-
-![Figure 3. On the left all pulls of one kilo at the hook. On the right what the rope feels. The longest arrow is 3, and it belongs to half past four.](figs/4-clock.svg)
-
-## Between two half hours
-
-"Twenty-four directions," said the professor. He had let the end of his scarf get into the wheel and could not come closer. "And between two of them?"
-
-"Then it's in between," said Oliver. "Two point something."
-
-"That's what I said about along and down," said Alice.
-
-Oliver opened his mouth and closed it. It was a fair answer.
-
-She took the chalk. "If the hook is pulled by $x$ along and $y$ down, then the rope gets $x+2y$ and $2x+y$. I square them and add, and then I see what comes out." It took half the wall. At the end she wiped away nearly all of it with her sleeve, and one line was left.
-
-$$(x+2y)^2+(2x+y)^2=9\,(x^2+y^2)-4\,(x-y)^2$$
-
-"Read it to me," said Barsev, "as if I were a mule."
-
-"On the left is the pull at the rope, squared. Here is the pull at the hook, squared, and nine times that. Three times three is nine, so without the end it would be exactly three times as strong. And then something is taken *away*. A square, four times. That's never less than nought. So it's never more than three. In no direction. Also not at eleven minutes past two."
-
-"And exactly three when nothing is taken away," said Oliver. "When $x$ and $y$ are the same. As much along as down. Half past four!"
-
-"You found it," said Alice. "I've only locked the door."
-
-![Figure 4. The pull at the rope for each direction of the hook. The rope for 250 would hold straight down, but nine degrees beside it already tears.](figs/4-curve.svg)
-
-Edmund had also calculated, on the back of his price list. He had added the squares of all four numbers on the lid, which made ten, and taken the root. "Three point one six," he said. "For safety you need 316 kilos. I don't have that here. I can order one for 320. Six weeks."
-
-"Is that wrong?" Oliver asked the professor.
-
-"No. It's never too little. One adds up everything as if the whole box had worked against you at once. It only isn't the smallest number." The professor pulled at his scarf. "Yours is the smallest. Up to three hundred, and we know it for all loads, before a single one of them hangs there. For this one doesn't have to try them all. One number is enough for a whole box."
-
-The rope with the ribbon held 310. Edmund untied the ribbon, for that was extra.
-
-::: {.play #loose-hook}
-![](figs/play-still.svg)
-
-**The loose hook.** Turn the pull of one kilo at the hook and see what the rope feels. There are four jobs, and in one of them a rope tears sooner than one thinks. In another one Edmund has a wish. On paper, draw the arrow from nought to $(x,y)$ in red and the one to $(x+2y,\,2x+y)$ in blue, for some points on a circle, and measure the blue ones.
+| This map was straight. It had a wash,
+|     And then it had a cat.
+| The roads are longer than they were,
+|     Or shorter, come to that.
+|
+| But by how much? We asked them all
+|     By asking just a ring.
+| Here stands the worst that can be done
+|     To any road or thing.
+|
+| What once was near is near today,
+|     Of that there is no doubt.
+| The oval is a spot of soup.
+|     Please do not wash it out.
 :::
+
+On a map an arrow has two numbers, and a road is soon written down. On the next morning they were to go up to the slopes. A slope goes on to all sides, and on each there is room for more arrows than anybody can count. How does one write down a whole slope, if the book has only one line for it?
 
 ## The mathematical secret
 
-The box is a **linear map** $T$: each number that comes out is a sum of fixed multiples of the numbers that go in. For such a map there is a largest stretch, and it is called the **operator norm**:
+> **Linear map** from $\mathbb R^n$ to $\mathbb R^m$: a rule $A$ with $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ and $A(c\,\mathbf x)=c\,A\mathbf x$. It is given by a matrix with $m$ rows and $n$ columns; column $j$ is $A\mathbf e_j$.
+>
+> **Operator norm:** $\lVert A\rVert$ is the largest of the numbers $\lVert A\mathbf x\rVert$ for all $\mathbf x$ with $\lVert\mathbf x\rVert\le1$.
+>
+> **The promise:** $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ for each $\mathbf x$, and $\lVert A\rVert$ is the smallest number for which this is true. Therefore $\lVert A\mathbf x-A\mathbf y\rVert\le\lVert A\rVert\,\lVert\mathbf x-\mathbf y\rVert$.
+>
+> **Bounds from the matrix:** $\max_{i,j}\lvert a_{ij}\rvert\le\lVert A\rVert\le\sqrt{\sum_{i,j}a_{ij}^2}$.
+>
+> **Rules:** the operator norm is a norm on the matrices with $m$ rows and $n$ columns, and $\lVert BA\rVert\le\lVert B\rVert\,\lVert A\rVert$ if first $A$ and then $B$ works.
 
-$$\lVert T\rVert=\text{the largest }\lVert Tx\rVert\text{ for all }x\text{ with }\lVert x\rVert\le1$$
+Here $\mathbf e_j$ is the arrow with $1$ in place $j$ and $0$ elsewhere, $a_{ij}$ is the number in row $i$ and column $j$, and the sign $\sum_{i,j}$ says that one adds over all places of the matrix. The handbook writes $\sup$, the least upper bound, in place of "the largest". Here this is the same number, because the largest one is really reached. Chapter 13 of A1 showed this with the singular values.
 
-One asks only the short arrows. The others follow, because twice the pull at the hook makes twice the pull at the rope:
+## Alice's notebook
 
-$$\lVert Tx\rVert\le\lVert T\rVert\,\lVert x\rVert\quad\text{for all }x$$
-
-And $\lVert T\rVert$ is the smallest number with which this is true. The three ropes of today are three answers to the question how large it is:
-
-| Who | How | For our box |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| the tag | the largest number on the lid | 2, too little |
-| Oliver | the longest arrow of all | 3 |
-| Edmund, later | the root of the sum of all squares | 3.16, enough |
+| Linear map | A bar slides, and all threads go with it | Know all arrows from a few |
+| Operator norm | The longest arrow of the oval | Say how much the worst road is stretched |
+| The promise | The note in the margin of the map | Judge true lengths, and mistakes too |
+| Near stays near | Two stones that are not torn apart | Use linear maps without fear |
+| Bound from the matrix | The root of all squares | Be on the safe side without searching |
+| Two machines | A wash and a push back | Multiply factors, and say "at most" |
 
-It is always so. The number of the box is at least the first and at most the third. So one can hold it from both sides without a string and a bag of sugar.
+## Think about it
 
-It also calms a rope. If the pull at the hook jerks a little, then the pull at the rope jerks three times as much at most: $\lVert Tx-Ty\rVert\le3\,\lVert x-y\rVert$. Small remains small. And if a pull goes through two boxes one after the other, with the numbers 3 and 2, then at most $3\cdot2=6$ comes out.
+1. A machine makes $(x,y)$ into $(3x,-5y)$. What is its operator norm? What is it for a machine that only turns the map?
+2. For the machine $(x,y)\to(x+2y,\,2x+y)$, between which two numbers does the operator norm lie by the bounds from the matrix? Try the arrow $(1,1)$.
+3. On the washed map a path measures $3$. Oliver says that it was certainly shorter before. Is he right?
 
-## Try it at home: ask the handkerchief
-
-You need a woven cloth, for example a cotton handkerchief or a napkin. Hold it by two opposite edges, along the threads, and pull gently. It hardly gives. Turn it by a quarter and pull along the other threads. Again nothing much.
-
-Now take two opposite corners and pull with the same strength. The cloth becomes a good deal longer, and also narrower. Whoever tries only the two directions in which the cloth was woven will tell you that it cannot be stretched.
-
-## Puzzles
-
-1. On another box it says 3 and 0 in the first row, 0 and −5 in the second. What is the most it makes out of one kilo? The minus only means that down becomes up.
-2. A third box turns each pull by a quarter turn and changes nothing else. What is its number?
-3. On a fourth box there are four ones. The tag beside it says: *Largest number 1. So the rope for 100 kilos is enough for 100 kilos.* Which direction would you ask, and what comes out?
-
-::: answers
-**1.** 5, for a pull straight down. Here the main directions are the right ones to ask. In the squares it says $9x^2+25y^2$, and that is never more than $25\,(x^2+y^2)$. **2.** 1. The arrow has a new direction and the old length. **3.** Again half past four, as much along as down. One kilo has then 0.71 along and 0.71 down, and each row makes 1.41 out of it. The arrow $(1.41,\,1.41)$ is 2 long. So one needs a rope for 200 kilos, and the plums are lying in the snow again.
+::: {.answers}
+**Answers.** 1. It is $5$, reached at $(0,1)$: the length is $\sqrt{9x^2+25y^2}$, and that is at most $5\sqrt{x^2+y^2}$. A turn leaves all lengths as they are, and its norm is $1$. 2. Between $2$ and $\sqrt{1+4+4+1}=\sqrt{10}\approx3.16$. The arrow $(1,1)$ becomes $(3,3)$ and so $3$ times as long. The norm is therefore at least $3$, and in truth it is $3$. 3. No. It was between $3/1.618\approx1.85$ and $3\cdot1.618\approx4.85$. A path in the direction of the shortest arrow of the oval has become shorter.
 :::
 
-## Where the story is not quite true
+## History notes
 
-In the hoist a load always pulls with its hundred kilos, and only the direction changes. A real load that swings pulls harder than one that hangs still, because it wants to fly on and the hook does not let it. And a rope becomes weaker with each knot. So nobody on a real building site buys a rope for 310 if the load makes 300. One takes one that holds several times as much.
+**An ellipse at each place.** Nobody can press the round Earth flat without stretching it. In 1859 and 1881 Nicolas Auguste Tissot published a study of how much a map of the Earth distorts. He thought of a small circle around a place on the Earth, so small that it has no size worth speaking of. On the map it becomes an ellipse. Its long and its short axis tell how much lengths are stretched at this place at most and at least. Today one finds rows of such ellipses on printed maps. Sevlumma needs only one, for a linear map stretches in the same way at each place.
 
-For a box with a thousand rows nobody walks around the clock, for there are too many directions. But one can calculate the longest arrow. The children did that at the last gate of the long hall. And in rooms where everything has endlessly many numbers there are boxes *without* a largest stretch: for each number there is a pull that is stretched more. There one must ask before one buys a rope.
+*Source: John P. Snyder, "Map Projections: A Working Manual", U.S. Geological Survey Professional Paper 1395, 1987, chapter 4.*
 
-## On the landing
+**A bench in the park.** In the spring of 1916 Hugo Steinhaus was walking through a park in Kraków and heard the words "Lebesgue measure" from a bench. Two young men sat there, Stefan Banach and Otto Nikodym. Steinhaus told Banach of a question on which he was working without success, and after a few days Banach had the main idea for the answer. In 1922 he wrote about spaces whose points may be functions, with a norm that keeps the three rules. In such spaces there is no end to the directions, and there one must ask each linear machine whether it has a largest factor.
 
-The two snow clearers had taken the end of the new rope and gone up with it, from pole to pole. Then for a long time nothing happened. Then the rope jerked twice.
-
-"First load," said Barsev. A hundred kilos of tins. He let go.
-
-The wheel turned, the professor got his scarf back, and the box rolled off. The load swung out into the fog, along, down and everything between. In front of the box hung the large scale of Edmund, with which he can weigh a whole mule, and they all looked at it as it went. Two hundred and thirty. Two seventy. Two ninety-eight. The pointer climbed up to the three hundred as if it wanted to look over it. It touched it. And there it turned back.
-
-"It knows," Oliver said softly.
-
-Eleven loads went up like this. Up at the crank, one of the clearers pushed only when the handle went down and the other one only when it went up. They sang, and one could hear it through the rail.
-
-::: verse
-| A pull that goes sideways, a pull that goes down,
-| you know what the two of them do.
-| But walk with your bag the whole clock-face around:
-| the worst is a mixture of two.
-:::
-
-The last load was maps. Edmund weighed it, and because he weighs everything twice, he weighed it again. "One hundred," he said. "One hundred and four."
-
-There was a tail hanging out between the maps.
-
-"Three times a hundred and four is three hundred and twelve," said Alice.
-
-"Three hundred and ten," said Oliver, and pointed at the rope.
-
-So Euclid walked. He went in front, from pole to pole, the whole fourteen lengths, and he did not turn around once. Behind him came Sevlumma, the professor, Alice and Oliver, each with a hand on the coat of the next. Barsev stayed with his mule, and Edmund stayed with his shop. Oliver had taken along the two poles that had been leaning on the clock. One never knows, he said, and it was good to walk with a stick on each side.
-
-In the evening they sat in the Third Hut, among eleven loads, and there were tinned fish for everybody. Euclid had two.
-
-"So we're there," said Alice. "Where's the first stone?"
-
-"Twenty-three lengths to the east and seven to the south," said Sevlumma. She was cutting bread. "I know the place to the metre. I only haven't seen it since November."
-
-"Why not?"
-
-"It's lying under the snow. Two metres, maybe more." She held the knife against the window, where it was white. "Snow has no lid. One has to know where to knock."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A park bench in Kraków**
-
-In the spring of 1916 Hugo Steinhaus was living in Kraków and waiting for a post. In the evenings he walked through the streets. Once he heard two words from a bench in the park: "Lebesgue measure". That is something from higher mathematics. He went up to the bench and introduced himself to two young men. They were Stefan Banach and Otto Nikodym. Steinhaus told Banach about a problem on which he was stuck, and after a few days Banach had the main idea. That became his first paper. Later he built the theory of spaces with a norm, and they are called Banach spaces today.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Stefan Banach", MacTutor.*
-:::
-
-::: card
-**At work today · One number on a climbing rope**
-
-A climbing rope has to catch a person who falls. Before it is sold, it is tested in a laboratory. For a single rope one takes a block of 80 kilos, lifts it 2.30 metres above the fixed point and lets it fall past it, until the rope catches it below. During the first fall the rope may pull with 12 kilonewtons at most. That is a little more than the weight of 1,200 kilos. Then the block falls again and again, and the rope must hold at least five times. Half ropes and twin ropes have tests of their own.
-
-*Source: UIAA, "Dynamic Mountaineering Ropes, EN 892, UIAA 101", pictorial, 2020.*
-:::
-
-::: links
-**Next tale:** 1.5, *One Arrow for a Whole Slope*. A stone under two metres of snow, two poles, and only three hours.
-
-**Look back:** A1 13.4, *The Worst Spoke*. There two new racks were a little wrong, and the question was which spoke would suffer most. It was the same number. And in 1.2 the sum of two arrows was never too long. Today one arrow became too long for a rope.
-
-**A postcard from the station N4** (Differential Equations): *"Dear Oliver, our box works each hour on what it made the hour before. If its number is below one, everything becomes quiet, and we go to lunch. Otherwise one of us stays. Edmund & Sons, Branch for Patience."*
-
-**In the Math3 Handbook:** N2, section 1.4, definition `def:operator-norm`, propositions `prop:operator-norm-bound`, `prop:rn-operator-norm-rules` and `prop:linear-maps-continuous`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Stefan Banach", MacTutor History of Mathematics; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (N)", MacTutor.*
