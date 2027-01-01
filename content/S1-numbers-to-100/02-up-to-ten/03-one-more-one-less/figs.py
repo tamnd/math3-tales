@@ -1,6 +1,7 @@
 """The pictures of S1 2.3: a stair of crates with a gap, and a ship that is built from the missing stack.
 
 STAIR is the number of crates in each stack. One crate more is one step higher.
+The sun goes down from picture to picture, and the last crate of the ship is orange from the ship to the end.
 """
 import kit
 from landing import CRATE, CREAM, DARK, INK, WOOD, cloud, crate, stack, waves
@@ -39,17 +40,18 @@ def stairs(s, x0, ground, k, gap=None, top=None):
     return lambda n: (round(x0 + step * (n - 1) + a / 2, 1), round(ground - a * high[n], 1))
 
 
-def sun(s, at, r=30):
-    x, y = at(8)
-    s.add(f'<circle cx="{x}" cy="{y - r + 2}" r="{r}" fill="#f6a945"/>')
+def sun(s, x0, ground, k, r, sunk=0.0):
+    """The sun over the highest stack, drawn before the stair. sunk: 0 when it sits on the stack, and 1 when it has gone down behind it by its own height."""
+    x, y = x0 + (CRATE * k + 3) * 7 + CRATE * k / 2, ground - CRATE * k * 8
+    s.add(f'<circle cx="{x:.1f}" cy="{y - r + 2 + 2 * r * sunk:.1f}" r="{r}" fill="#f6a945"/>')
 
 
 TEXT = {
     'en': dict(stop='A cat on a stair of crates. In front of him is a gap, and behind the gap the crates go on', ship='The stair with its gap, and at the left Oliver stands on a ship that is built from crates',
-               flat='There are crates in the gap now, and Oliver stands on the last crate of his ship', step='Oliver puts one more crate on the stack in the gap', whole='The whole stair, and each stack has its number',
+               flat='There are crates in the gap now, and Oliver stands on the last crate of his ship', step='The whole stair: Oliver stands on his toes and pushes one more crate up to the stack in the gap', whole='The whole stair, and each stack has its number',
                down='It is nearly dark. The cat sits on the highest stack and looks down', books='Towers of books on a table, with an empty place between them'),
     'vi': dict(stop='Mèo Euclid đứng trên bậc thang xếp bằng thùng gỗ, trước mặt là một khoảng trống', ship='Cầu thang thùng gỗ có một khoảng trống, bên trái Oliver đứng trên con tàu xếp bằng thùng',
-               flat='Khoảng trống đã có thùng, còn Oliver đứng trên chiếc thùng cuối cùng của con tàu', step='Oliver đặt thêm một thùng lên chồng thùng ở khoảng trống', whole='Cả cầu thang, dưới mỗi chồng thùng có ghi số',
+               flat='Khoảng trống đã có thùng, còn Oliver đứng trên chiếc thùng cuối cùng của con tàu', step='Cả cầu thang: Oliver kiễng chân đẩy thêm một thùng lên chồng thùng ở khoảng trống', whole='Cả cầu thang, dưới mỗi chồng thùng có ghi số',
                down='Trời sắp tối, mèo Euclid ngồi trên chồng cao nhất nhìn xuống', books='Mấy chồng sách trên bàn, ở giữa có một chỗ trống'),
 }
 
@@ -59,8 +61,8 @@ def draw(lang, t, num):
     s = Sheet(700, 450)
     evening(s, 430)
     s.add(cloud(170, 70), cloud(330, 130, .6))
+    sun(s, 150, 430, 1.0, 32)
     at = stairs(s, 150, 430, 1.0, gap=0)
-    sun(s, at, 32)
     s.add(kit.cat(at(5)[0] - 2, at(5)[1], .95, CAT))
     s.save('01', lang, t['stop'])
 
@@ -70,42 +72,42 @@ def draw(lang, t, num):
     s = Sheet(700, 400)
     evening(s, G)
     s.add(cloud(250, 50))
+    sun(s, X, G, K, 28, .3)
     at = stairs(s, X, G, K, gap=0)
-    sun(s, at, 24)
     s.add(kit.cat(at(5)[0] - 2, at(5)[1], .68, CAT))
     for i in range(SHIP['hull']):
         s.add(crate(50 + i * (a + 3), G, K))
     bx = 50 + 2 * (a + 3)
     s.line(74, G - a, 74, G - a - 138, DARK, 5)
     s.poly([(77, G - a - 136), (77, G - a - 92), (128, G - a - 114)], '#cf4a3c', INK, 1.5)
-    s.add(crate(bx, G - a, K), kit.person('oliver', bx + a / 2, G - 2 * a, 1.3, 1, 30), kit.person('alice', 330, G + 8, 1.38, 1, 46))
+    s.add(crate(bx, G - a, K, NEW), kit.person('oliver', bx + a / 2, G - 2 * a, 1.3, 1, 30), kit.person('alice', 330, G + 8, 1.38, 1, 46))
     s.save('02', lang, t['ship'])
 
     # 3: as high as its neighbour
     s = Sheet(700, 400)
     evening(s, G)
     s.add(cloud(180, 60))
+    sun(s, X, G, K, 28, .5)
     at = stairs(s, X, G, K, gap=SHIP['hull'])
-    sun(s, at, 24)
-    s.add(kit.cat(at(5)[0] - 2, at(5)[1], .68, CAT), crate(150, G, K), kit.person('oliver', 150 + a / 2, G - a, 1.35, 1, 8), kit.person('alice', 320, G + 8, 1.38, 1, 46))
+    s.add(kit.cat(at(5)[0] - 2, at(5)[1], .68, CAT), crate(150, G, K, NEW), kit.person('oliver', 150 + a / 2, G - a, 1.35, 1, 8), kit.person('alice', 320, G + 8, 1.38, 1, 46))
     s.save('03', lang, t['flat'])
 
     # 4: one more
     s = Sheet(700, 450)
     evening(s, 430)
     s.add(cloud(590, 70), cloud(110, 130, .7))
-    k4, st = 1.06, CRATE * 1.06 + 3
-    for i, h in enumerate((3, 4, 5, 5, 7)):
-        s.add(stack(round(220 + i * st, 1), 430, h, k4))
-    s.add(crate(round(220 + 3 * st, 1), 430 - 5 * CRATE * k4 - 30, k4, NEW))
-    s.add(kit.cat(220 + 2 * st + 22, 430 - 5 * CRATE * k4, .9, CAT))
-    s.arrow(220 + 3 * st + 24, 430 - 5 * CRATE * k4 - 26, 220 + 3 * st + 24, 430 - 5 * CRATE * k4 - 3, INK, 4, head=12)
+    X4, K4 = 120, .92
+    sun(s, X4, 414, K4, 32, .62)
+    at = stairs(s, X4, 414, K4, gap=SHIP['hull'])
+    x, y = at(GAP)
+    s.add(kit.cat(at(5)[0] - 2, at(5)[1], .88, CAT))
+    s.add(f'<g transform="rotate(8 {x + 20} {y - 20})">{crate(x - CRATE * K4 / 2 + 10, y - 4, K4, NEW)}</g>', kit.person('oliver', x + 78, 442, 2.15, -1, 70), kit.person('alice', 612, 436, 1.6, -1, 30))
     s.save('04', lang, t['step'])
 
     # 5: the whole stair
     s = Sheet(700, 450)
     G5, K5 = 380, .9
-    evening(s, G5, '#f9d9b0', '#8fbccb', glow=(652, 276))
+    evening(s, G5, '#f9d9b0', '#8fbccb', glow=(600, 240))
     at = stairs(s, 90, G5, K5, top=True)
     s.add(kit.cat(at(7)[0] - 2, at(7)[1], .88, CAT))
     for n in STAIR:
@@ -119,7 +121,7 @@ def draw(lang, t, num):
     evening(s, 430, '#5d6c8c', '#3f5874', '#86694a')
     for x, y in ((90, 60), (210, 110), (330, 44), (290, 150), (640, 50)):
         s.dot(x, y, '#f6ecc4', 2.6)
-    at = stairs(s, 150, 430, 1.0)
+    at = stairs(s, 150, 430, 1.0, top=True)
     s.add(kit.cat(at(8)[0] + 2, at(8)[1], .95, CAT, -1))
     s.save('06', lang, t['down'])
 

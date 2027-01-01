@@ -5,7 +5,7 @@ quote: "I have never waited for a cat, and I was not going to begin on a Thursda
 by: "The evening sun"
 ---
 
-Euclid is on his way to the sun.
+Euclid the cat is on his way to the sun.
 
 He goes there every evening after his soup. On the landing stand the crates, one stack beside the other, like stairs. At this hour the sun sits on the highest stack, and it is just big enough for a cat.
 
@@ -17,7 +17,7 @@ Then he stops.
 
 ![Why does the cat stop? Show the place with your finger.](figs/01-en.svg)
 
-He sits down and looks straight ahead. Anybody would think that he had meant to sit here all along.
+He sits down and looks straight ahead, as if that had been his plan.
 
 But one whole stack has gone. Yesterday it was there. Now there is only air, and behind the air stands a wall of crates.
 
@@ -63,7 +63,9 @@ It is cold up here. And where is the sun?
 
 *One step down, one crate less.*
 
-Oliver sits on the ground, for he has nothing else to sit on. At zero Euclid climbs on his knees.
+Seven, six, five, four. Three, two, one.
+
+Oliver sits on the ground, for he has nothing else to sit on. Zero! Euclid climbs on Oliver's knees.
 
 ::: {.verse}
 **The Cat on the Stairs**
@@ -88,7 +90,7 @@ Take ten books that are about as thick as each other. Let them lie flat, and bui
 2. Close your eyes. A grown-up takes one whole tower away and puts its books on a chair, under a cloth.
 3. Open your eyes. How many books are under the cloth? Say it first. Then look, and build the tower again.
 
-Now take one book from the top of the highest tower. Which tower does it look like now? Go round again, and this time you take a tower away and the grown-up has to say it.
+Now take one book from the top of the highest tower. Which tower is just as high now? Put the book back. Then go round again, and this time you take a tower away and the grown-up has to say it.
 
 ## The mathematical secret
 
@@ -103,19 +105,19 @@ So you need not count again from the beginning. We say **one more** and **one le
 3. Euclid sits on the stack with one crate. He goes one step down. How many crates are under him now?
 
 ::: {.answers}
-**Answers.** 1. Nine. After eight comes nine. 2. Six. One less than seven is the number before seven. 3. Zero. He sits on the ground, and the ground is not a crate.
+**Answers.** At the table: the highest tower is now as high as the tower with three. 1. Nine. After eight comes nine. 2. Six. One less than seven is the number before seven. 3. Zero. He sits on the ground, and the ground is not a crate.
 :::
 
 ## For the grown-up
 
-**The idea.** When one thing comes, the number becomes the next count word. When one goes, it becomes the word before. So the row of count words is also a stair, and a child can go up and down on it. Later all adding and taking away begins on this stair.
+**The idea.** When one thing comes, the number becomes the next count word. When one goes, it becomes the word before. So the row of count words is also a stair, and a child can go up and down on it. Adding and taking away can begin here, with steps of one.
 
-**If it goes wrong.** Many children count the whole tower again from one, and they get the right number. Let them. Then cover the tower with a cloth, put one more book on top and ask: "It was four. What is it now?" If the way down is hard, say the numbers backward together on real stairs.
+**If it goes wrong.** Your child may count the whole tower again from one and get the right number. That is fine. Then cover the tower with a cloth, put one more book on top and ask: "It was four. What is it now?" If the way down is hard, say the numbers backward together on real stairs. And what is one less than zero? On this landing there is no crate left to take away. In a later volume there are numbers below zero too.
 
 **Tomorrow.** Put the plates on the table and say how many there are. Then put one more there and ask only: "And now?" Do the same when you clear the table, with one less.
 
 ## History notes
 
-**A stair for a king.** In Saqqara in Egypt stands the Step Pyramid. It is the first very large building of stone that we know. It began as a low tomb with a flat top. People today call such a tomb a mastaba, and that is the Arabic word for a bench. Then a smaller bench seemed to stand on the first one, and a smaller one on that. In the end there were six steps, and they were about 60 metres high. Put six books on top of each other, the largest at the bottom. Then you have one for your teddy bear.
+**A stair for a king.** In Saqqara in Egypt stands the Step Pyramid. It is one of the first very large buildings of cut stone. It began as a low tomb with a flat top. People today call such a tomb a mastaba, and that is the Arabic word for a bench. Then it grew upward, and each new step was smaller than the one below. In the end there were six steps, and they were about 60 metres high. Put six books on top of each other, the largest at the bottom. Then your teddy bear can walk up and say the numbers.
 
 *Source: University of Memphis, Institute of Egyptian Art and Archaeology, "Saqqara", memphis.edu/egypt, opened on 1 January 2027.*
