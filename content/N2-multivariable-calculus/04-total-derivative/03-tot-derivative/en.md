@@ -123,7 +123,7 @@ Two more rules cost nothing. If fresh snow falls on the slope, and a board fits 
 
 Edmund took all boards out of the stack again. He scratched off the old stamp, and on each he put a new one: FITS AT, with an empty line for the place. For at the next stake, at $(3,1)$, the same board would have a wedge again.
 
-He had not finished when a lady came in with a question about a tablecloth. Her table was round, and she wanted to know where each thread of a square cloth would lie on it. A board tells one height for each place. But what does one do if a place goes to a place?
+He had not finished when a lady came in with a question about a tablecloth. Her table was round, and she wanted to know where each thread of a cloth with straight edges would lie on it. A board tells one height for each place. But what does one do if a place goes to a place?
 
 ## The mathematical secret
 

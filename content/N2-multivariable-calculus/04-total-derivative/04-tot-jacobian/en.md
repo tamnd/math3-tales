@@ -1,239 +1,170 @@
 ---
-title: A Machine at Each Spot
+title: The Crooked Little Square
+form: 2
+quote: "A square is a square wherever you go, and anyone who says otherwise has been pulled."
+by: "Label in the box of a rubber tablecloth"
 ---
 
-::: sofar
-**The story so far.** The door of the woodshed lay down on the snow at the red stake, and for an hour it knew all the slopes there were. Then somebody set it down beside the stake. It is still under way. A new one costs more than they have, but Edmund has lost a cheese on the mountain. Whoever digs it out gets a door. He also has a map, and it is a very good one. It has corners.
+The lady had brought the table with her. It had come up on the mule, and it was round.
+
+Two feet from the middle to the edge, it measured, and she wished to have a cloth for it without a fold. Edmund had just the thing. From the lowest drawer he pulled a long strip of thin rubber, printed with little squares of a tenth of a foot. The strip was $2$ feet wide and $2\pi$ feet long, which is about $6.28$. He sold it by the square, each square at the same price. One laid the left edge of the strip upon the middle of the table, all of it upon this one point, and led the strip once round, until its two ends met. The rubber did the rest.
+
+The cloth lay without a fold. The lady looked at it, counted the squares that she had paid for, and grew red. Near the edge of the table the squares were fat. Near the middle they were thin as eyelashes. And not one of them was still a square.
+
+"They were square when I sold them," said Edmund. What happens to a little square if one pulls the cloth on which it is printed?
+
+## Where each thread lies
+
+Alice laid a second strip flat on the counter, to have something to compare. On the strip each place has two numbers: $r$ says how many feet it lies to the right of the left edge, and $\theta$ says how many feet it lies above the lower end. The letter $\theta$ is a Greek one, and is read "theta".
+
+On the table the same place is found in this way. One looks from the middle to the right, turns to the left by the angle $\theta$, and goes $r$ feet outward. The angle is measured as in N1, by the way that one goes on a circle of radius $1$, so a whole turn is $2\pi$, and this is the length of the strip. So the upright threads of the strip became rings, and the level threads became rays. The place on the table again has two numbers, $x$ feet to the right of the middle and $y$ feet up on the page. By the meaning of cosine and sine they are
+
+$$x=r\cos\theta\qquad y=r\sin\theta$$
+
+![Figure 1. The strip on the counter and the cloth on the table. Only each fifth thread is drawn, so the large squares have a side of half a foot, and at the upper end the last row is cut through. The coloured square on the left is the coloured crooked piece on the right. P is the place with r = 1.5 and θ = 0.6.](figs/01-en.svg)
+
+Here a place goes to a place. That is new. On the mountain a place went to one number, its height, and in 4.3 one board answered the question how this number changes. Now two numbers come out.
+
+But two numbers are no reason for alarm. Each of them is a number that belongs to a place on the strip, as the height does, so each gets a board of its own.
+
+## Four numbers at one place
+
+Alice put a pin through the strip at the place P with $r=1.5$ and $\theta=0.6$. On the table it lies at $x=1.5\cdot\cos0.6$, which is about $1.238$, and at $y=1.5\cdot\sin0.6$, which is about $0.847$. Then she asked what a small step on the strip becomes on the table.
+
+Let the step go to the right, so that only $r$ moves. Then $\cos\theta$ and $\sin\theta$ stand still, and they stay as factors. The slopes of $x$ and $y$ are $\cos0.6$ and $\sin0.6$, or about $0.825$ and $0.565$. Let the step go up, so that only $\theta$ moves. The derivative of the cosine is minus the sine, and that of the sine is the cosine, so the slopes are $-1.5\cdot\sin0.6$ and $1.5\cdot\cos0.6$, or about $-0.847$ and $1.238$.
+
+These are four partial derivatives. One writes them in rows and columns, so that each has its place:
+
+$$J=\begin{pmatrix}0.825&-0.847\\0.565&1.238\end{pmatrix}$$
+
+**The table of all partial derivatives at one place is called the Jacobian matrix of the map at this place.** Each row belongs to one number that comes out. Each column belongs to one step that goes in.
+
+![Figure 2. How to read the four numbers at P. Down a column one reads where a step goes. Along a row one reads how one number of the table changes.](figs/02-en.svg)
+
+From A1 we know what a matrix does with a step that goes $h$ to the right and $k$ up: it takes $h$ times the first column and $k$ times the second, and adds them. This is the law of Oliver once more, for two numbers at the same time. But a law is true only where a board fits. So Alice took the ruler and compared, as at the stake. The gap is now the distance between the place where the thread lies and the place that the four numbers foretell.
+
+| Step on the strip | True step on the table | Step of the four numbers | Gap | Gap divided by distance |
+|---|---|---|---:|---:|
+| (0.1, 0) | (0.0825, 0.0565) | (0.0825, 0.0565) | 0 | 0 |
+| (0, 0.1) | (−0.0907, 0.1194) | (−0.0847, 0.1238) | 0.0075 | 0.075 |
+| (0.1, 0.1) | (−0.0143, 0.1838) | (−0.0022, 0.1803) | 0.0126 | 0.089 |
+| (0.01, 0.01) | (−0.00033, 0.01807) | (−0.00022, 0.01803) | 0.000125 | 0.0088 |
+
+All these numbers are rounded, and the gaps were calculated with more digits than one sees here. The first row is exact, because a level thread stays straight. In the last two rows the step becomes a tenth as long and the gap about a hundredth, so the last column goes to $0$ on this way. We shall trust for one more tale that this holds for all ways at once. The next tale brings the reason.
+
+## The square under the glass
+
+Now one can say what happened to the little square with the side $0.1$ whose lower left corner is P. On the table its lower edge has become a straight piece of a ray, its left edge a piece of a ring, and the whole is crooked. The two columns make another figure. If one draws them as arrows at P, each a tenth as long, they are two sides of a parallelogram. Here it is even a rectangle, because rings and rays cross at right angles. On another cloth it might lean.
+
+![Figure 3. The square with side 0.1 at P. Left: on the strip, with a step to the right and a step up. Right: on the table. The coloured piece is the true one, the dashed one is made of the two columns.](figs/03-en.svg)
+
+The crooked piece and the straight one do not agree. But if one takes a smaller square and a stronger glass, they come together, just as the slope and the board did. That is what the matrix means: **close to one place, the map is nearly a matrix.**
+
+![Figure 4. Three squares at P with the sides 0.5, 0.1 and 0.02, each drawn so large that it fills its glass. The smaller the square, the less one can tell the true piece from the dashed one.](figs/04-en.svg)
+
+::: {.verse}
+**Song of the Little Square**
+
+| I was a square, correct and small,
+|     With corners clean and neat.
+| Then someone took the cloth and pulled,
+|     And swept me off my feet.
+|
+| Now I am wider at the top,
+|     My edges bend and lean.
+| But cut me small and look again:
+|     I'm straighter than I've been.
 :::
 
-"The field above the stake," said Edmund, "is round."
+## The price of a square
 
-The map that he was holding was a rectangle.
+There was still the matter of the money. How much table does one square cover?
 
-It was Wednesday, half past five in the morning, and they were walking up through the dark. Edmund had come along because it was his cheese. He explained the matter as they went. Above the red stake there was a post, and in summer the firm tied a goat to it. A goat on a rope mows a round field, and she needs no scythe and no wages. On the post sat an iron ring with 314 teeth. Each morning somebody moved the rope one tooth further, so that the goat had something new to look at. All this was written down in the accounts of the firm. The metres of rope went to the right and the teeth went up, and at the end of the year they had put a frame around the accounts and sold them as a map.
+A1 gave us a number for this. The determinant of a matrix says by which factor areas grow. For a matrix with two rows one multiplies along the diagonal, and then one takes away the product of the other two numbers. For the cloth at $(r,\theta)$ this is
 
-"But if the field's *round*," said Alice.
+$$\cos\theta\cdot r\cos\theta-(-r\sin\theta)\cdot\sin\theta=r\,(\cos^2\theta+\sin^2\theta)=r$$
 
-"Paper," said Edmund, "comes in rectangles."
+So near P areas grow by the factor $1.5$. One can see why it must be $r$. A step to the right keeps its length. But an upright thread, which is $2\pi$ feet long, has to lie along a whole ring, and the ring at the distance $r$ has the length $2\pi r$. At $1$ foot it need not stretch. At the edge it must become twice as long, and at half a foot it shrinks to half.
 
-On the map there was a red dot, and that was the stake, at fifty metres of rope. And there was a small yellow wheel, which was the cheese. The man with the goat had buried it in autumn, ten metres of rope less than the stake and thirty-two teeth further on. After that he had gone into the valley to be married.
+Alice compared this with the true areas. The crooked piece that reaches from $1.5$ to $1.6$ is a piece of a ring, so its area is $\frac12\cdot0.1\cdot(1.6^2-1.5^2)=0.0155$. On the strip it was $0.01$.
 
-"Then we'll go to the post," said Oliver, "and count."
+| Square from r to r + 0.1 | Area on the strip | Area on the table | True factor | Determinant at r |
+|---|---:|---:|---:|---:|
+| from 0 | 0.01 | 0.0005 | 0.05 | 0 |
+| from 0.5 | 0.01 | 0.0055 | 0.55 | 0.5 |
+| from 1 | 0.01 | 0.0105 | 1.05 | 1 |
+| from 1.5 | 0.01 | 0.0155 | 1.55 | 1.5 |
+| from 1.9 | 0.01 | 0.0195 | 1.95 | 1.9 |
 
-"The post is under the snow," said Edmund. "The ring as well. The rope has been sold."
+The true factor is always a little larger, because the square does not stay at $r$ but reaches a little outward. For a square with the side $0.01$ at P the factor is $1.505$. The determinant is the number to which these factors go when the square gets small.
 
-![Figure 1. The same field twice. On the left is the map of the firm, on which each square is as large as the others. On the right are the same squares as the goat knows them.](figs/1-map.svg)
+At the left edge the determinant is $0$. There a step up moves nothing, since the whole edge lies on one point. Whoever stands on the middle of the table cannot say on which place of the edge he stands.
 
-## A hundred metres
+![Figure 5. Four squares of the same price, with the side 0.5. On the table the inner one covers a quarter of its printed area, and the outer one seven quarters of it.](figs/05-en.svg)
 
-At the stake Sevlumma set down her lamp. Then she touched Alice's arm.
+The lady got no money back. Alice had added up everything: the strip has $2\cdot2\pi=4\pi$ square feet, and the round table has $\pi\cdot2^2$, which is $4\pi$ too. What the squares of the edge had gained, those of the middle had lost.
 
-The small yellow light was on the shoulder, and it wasn't far away. It was no more than a hundred metres. One could see that it was a lantern, and that beside it something moved up and down, evenly, like somebody who is shovelling.
+## Matrices of other shapes
 
-Sevlumma laid her brass tube on the snow at the foot of the stake and looked along it. "In the middle," she said. "The bubble's exactly in the middle. That lantern's standing as high as *we* are."
+Edmund liked the new kind of certificate. He filled in some more. The number of rows is the number of numbers that come out, and the number of columns is the number of numbers that go in.
 
-"HAVE YOU SEEN A CHEESE?" shouted Oliver.
+| What goes in | What comes out | The place | The matrix there |
+|---|---|---|---|
+| a place on the mountain of 4.1 | its height | the hut | one row, $(300\;\;300)$ |
+| the time $t$ of a mule | its place $(t,t^2)$ | $t=1$ | one column, $\begin{pmatrix}1\\2\end{pmatrix}$ |
+| a place $(r,\theta)$ of the strip | a place on the table | $(1.5,\ 0.6)$ | two rows, two columns |
+| the sides $x,y,z$ of a parcel | its volume $xyz$ and its postal number $x^2+z$ | $(1,2,3)$ | $\begin{pmatrix}6&3&2\\2&0&1\end{pmatrix}$ |
 
-The shovelling stopped. Somebody thought about it.
+The column of the mule is its velocity, as in Chapter 3. In the parcel the first column belongs to the first side. If this side grows from $1$ to $1.01$, the volume goes from $6$ to $6.06$, and the postal number from $4$ to $4.0201$. So the growth is $6$ and about $2$ times the $0.01$. Why the post wants the number $x^2+z$, only the post knows.
 
-"*Here, up is that way!*" called the voice. Then the light went out, as it did each morning, and they had only their own.
+There is one map for which the certificate needs no place. If one only turns, stretches and shifts a cloth evenly, as in $(x,y)\mapsto(x+2y+5,\ 4x-1)$, then the derivatives are the same everywhere, namely $(1\;\;2)$ and $(4\;\;0)$. The matrix is the matrix of the map itself, and the shift leaves no trace in it.
 
-"A polite man," said Edmund. "One of ours?"
+Then Edmund reached for the plaster model of 4.2, and Alice held his sleeve. At its middle both slopes are $0$, so he could write down the matrix $(0\;\;0)$ without any trouble. But the model has a jump there, and no board fits. A Jacobian matrix is quickly written. It is the derivative only if the gap passes the test.
 
-## Four numbers
+## The road so far
 
-On the back of the map it said where the post was: forty metres to the west of the stake and thirty to the north. Alice drew this into the snow, with a stick for the post and an apple for the stake.
+![Figure 6. Partial derivatives fill the matrix. Only the test of the gap makes it the derivative.](figs/06-en.svg)
 
-"Fifty from here to there," said Oliver, who knew this triangle personally.
-
-"So if I go one square to the right on the paper," said Alice, "then I've got one metre more rope. Then I'm going away from the post. In fifty metres that's forty east and thirty south. In one metre it's 0.8 east and 0.6 south."
-
-"And one square up?"
-
-"One tooth. Then I walk around the post, as the goat does." She laid the pencil on the rope, turned it by a quarter, and looked where it pointed. "That's 0.6 east and 0.8 north. But how far?"
-
-"One tooth is a fiftieth of the rope," said Edmund. "Always. That's how the ring is made."
-
-"A fiftieth of fifty," said Oliver. "One metre."
-
-| A step on the map | To the east | To the north |
-|---|---|---|
-| one to the right (a metre of rope) | 0.8 | −0.6 |
-| one up (a tooth) | 0.6 | 0.8 |
-
-![Figure 2. What the two steps on the map do at the stake. One goes away from the post, and the other goes around it.](figs/2-four.svg)
-
-"A machine," said Oliver. "In goes a step on the paper, and out comes a step on the snow. Like the gates in the hall."
-
-"The door had two numbers, and this one has four," said the professor. "Why four?" He asked it in the friendliest way, because he did not know.
-
-"With the door only *one* thing came out," said Alice. "How high. Here two things come out, how far east and how far north. For each of them we need a number for right and a number for up."
-
-They tried it, one square to the right and one up. The machine said 1.4 metres east and 0.2 north. They measured it properly from the post, with string, and it was right to two centimetres.
-
-"Two centimetres!" said Oliver. "A cheese is bigger than that." He was already writing. "Ten to the left. That makes 8 west and 6 north. 32 up. That makes 19.2 east and 25.6 north. Together it's 11.2 to the east and 31.6 to the north. Bring the spade."
-
-Go over it once more. He hasn't made any mistake in the sum, and the four numbers are right as well. Would you dig there? Think of the goat before you answer. In which direction does she walk at the first tooth, and in which direction at the thirty-second?
-
-## The hole
-
-It was hard snow. Oliver and Edmund dug by turns, and the professor held the lamp and gave encouragement. After half a metre there was no cheese. After a metre there was a stone, about which they were glad for a short time.
-
-Sevlumma didn't dig. She couldn't stand on a slope and do nothing, so she went around it with the stick and the tube, ten steps this way and ten steps that way. In each place she measured once to the east and once to the north, and she wrote it down in the brown book in two long lists. When it got too cold for her fingers, she came back to the hole. She laid the stick with the tube on it down on the edge, and breathed on her hands.
-
-Euclid was not there either. He had gone off some while ago, to the west into the dark, and was no help.
-
-"It has to be here," said Oliver from below. One could see only his hat. "The sum's right. I've done it three times."
-
-Alice was sitting on the heap with the map on her knees. She'd let her finger run on it, from the red dot ten to the left, and then up, one tooth after the other, dead straight, as far as the yellow wheel.
-
-"Oliver," she said. "How far is the goat from the post on the tenth tooth?"
-
-"Forty metres. We've taken ten off."
-
-"And on the twentieth?"
-
-"Forty. It's the same rope."
-
-"And on the thirtieth. And the cheese." She held up the string. "I've measured *us*. We're at fifty-one."
-
-It was quiet in the hole.
-
-"The goat was never here," said Alice. "We walked straight on. She doesn't walk straight! She only *begins* in this direction. After each tooth she's turned a little further, and at the end she goes north and not east at all. And with forty metres of rope a tooth isn't a metre any more. It's eighty centimetres. These numbers are from the stake, and we took them with us!"
-
-Then Oliver understood it. He understood it all at once and with his whole body, as he always did, and he spun around to look at the map. The spade was on his shoulder.
-
-It made a very small sound. *Ting.*
-
-They all saw it lie on the snow for a moment, yellow in the light of the lamp, with the bubble in the middle. Then the bubble went to one end. Then the tube began to move. Sevlumma threw herself after it full length, and her hand closed, and there was snow in it.
-
-It sang as it went, one thin high note over the crust, down into the dark. Then it didn't sing any more.
-
-![Figure 3. The edge of the hole.](figs/3-gone.svg)
-
-## After that
-
-They looked for it, of course. When it became light they could see the groove, as thin as if it had been drawn with a ruler. It went down nine metres, and there it stopped, in the middle of the smooth snow, as if somebody had cut it off. They dug there with their hands. They found snow.
-
-"Why does it stop?" asked Oliver, very quietly. "Nothing stops on a slope." Nobody answered him.
-
-He would have liked it better if somebody had shouted. Sevlumma only pulled on her gloves again, one finger after the other. "A tube is a tube," she said.
-
-As there was still some time until nine, and as nobody could look at anybody else, they did it once more and did it properly. After every few teeth they stopped, asked where the post was now, and made four new numbers for this spot. The first eight teeth went mainly to the north and still a good bit to the east. The last ones went north and nowhere else.
-
-| New numbers | How far from the cheese |
-|---|---|
-| never, only those of the stake | 11.3 m |
-| after each 16 teeth | 4.0 m |
-| after each 8 teeth | 2.0 m |
-| after each 4 teeth | 1.0 m |
-| after each tooth | 0.25 m |
-
-"Each spot has a machine of its own," said Alice. "Just as each spot had its own door."
-
-![Figure 4. The straight way with the numbers of the stake, and the way of the goat. The arrows show what eight teeth do in each place.](figs/4-goat.svg)
-
-At the end of the way they didn't need the lamp any more, and they needed no machine either. Euclid was sitting there. He had been sitting there the whole time, on a spot thirty metres due north of the stake, with his nose close to the snow, and he had scratched a small hole in it already. Sixty centimetres down there was a crate.
-
-It was a good cheese. Nobody said so.
-
-::: {.play #goat-map}
-![](figs/play-still.svg)
-
-**The map of the goat.** On the left you walk on the paper, and on the right you see where you come out on the snow. The machine stays the same until you ask for a new one. There are three jobs. In the last one a new machine costs something.
-
-*On paper: with 40 metres of rope and after n teeth, one tooth goes 0.8 times sin(0.64 − n/50) metres to the east and 0.8 times cos(0.64 − n/50) metres to the north. (The angle is not in degrees.) Work this out for n = 0, 8, 16 and 24, take each of them eight times, and add them all up. How far east do you come out, if the first ten metres of rope brought you 8 metres to the west?*
-:::
+Edmund printed the new forms: one line for the place, and below it a pair of large empty brackets. Then he thought of the work. Four slopes were quickly found. But to test the gap on all ways, at each place of each cloth and each hill! He had one afternoon. When can one save oneself this test?
 
 ## The mathematical secret
 
-The map of the firm is a function that takes two numbers and gives two numbers. In goes the rope $r$ and the tooth $n$, and out come the metres east and the metres north of the post:
+> Let $\mathbf f$ take each place $\mathbf x=(x_1,\dots,x_n)$ near $\mathbf a$ to $m$ numbers $f_1,\dots,f_m$. If all partial derivatives exist at $\mathbf a$, the **Jacobian matrix** is
+>
+> $$J_{\mathbf f}(\mathbf a)=\begin{pmatrix}\frac{\partial f_1}{\partial x_1}&\cdots&\frac{\partial f_1}{\partial x_n}\\\vdots&&\vdots\\\frac{\partial f_m}{\partial x_1}&\cdots&\frac{\partial f_m}{\partial x_n}\end{pmatrix}$$
+>
+> with all derivatives taken at $\mathbf a$: one row for each number that comes out, one column for each letter that goes in.
+>
+> **If $\mathbf f$ is differentiable at $\mathbf a$, this matrix is its total derivative:** $D\mathbf f(\mathbf a)\mathbf h=J_{\mathbf f}(\mathbf a)\,\mathbf h$ for each step $\mathbf h$.
+>
+> For $m=n$ its determinant is the **Jacobian determinant**. For the rings and rays
+>
+> $$J(r,\theta)=\begin{pmatrix}\cos\theta&-r\sin\theta\\\sin\theta&r\cos\theta\end{pmatrix},\qquad\det J(r,\theta)=r$$
 
-$$\mathbf f(r,n)=\Bigl(r\cos\theta,\ r\sin\theta\Bigr),\qquad\theta=\theta_0+\frac n{50}.$$
+How to read the signs: $n$ is the number of letters that go in, and $m$ is the number of results. $\mathbf f$ is differentiable if the length of the gap, divided by the length of the step, goes to $0$ on all ways at once. That is the same as one fitting board for each $f_i$. Areas and volumes near $\mathbf a$ grow by about the size of the determinant without its sign. A minus sign would say that the cloth lies with its back side up. Some people use the word "Jacobian" for the matrix and some for the determinant, so one should ask.
 
-Here $\theta_0$ is the direction from the post to the stake. Each of the two results has a partial derivative for each of the two entries. These are four numbers, and one writes them as a matrix, the **Jacobian matrix**:
+## Alice's notebook
 
-$$J_{\mathbf f}=\begin{pmatrix}\dfrac{\partial f_1}{\partial r}&\dfrac{\partial f_1}{\partial n}\\[2ex]\dfrac{\partial f_2}{\partial r}&\dfrac{\partial f_2}{\partial n}\end{pmatrix}=\begin{pmatrix}\cos\theta&-\tfrac r{50}\sin\theta\\[1ex]\sin\theta&\tfrac r{50}\cos\theta\end{pmatrix}.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Jacobian matrix | The form with the large brackets | Put all slopes at one place in order |
+| A column | One small step on the strip, seen on the table | See where a step goes |
+| A row | The board of one number that comes out | See what one number depends on |
+| Jacobian determinant | Fat squares at the edge, thin ones in the middle | Know how areas change near a place |
+| A matrix without a board | The plaster model with $(0\;\;0)$ | Test before you trust |
 
-At the stake, and at the cheese, this is
+## Think about it
 
-$$J_{\text{stake}}=\begin{pmatrix}0.8&0.6\\-0.6&0.8\end{pmatrix},\qquad J_{\text{cheese}}=\begin{pmatrix}1&0\\0&0.8\end{pmatrix}.$$
+1. Find the Jacobian matrix of $(x,y)\mapsto(x+y,\ xy,\ e^x)$ at the place $(0,1)$. How many rows does it have?
+2. A square with the side $0.15$ has its lower left corner at $r=1$, $\theta=0.6$. How large is its piece on the table, and what does the determinant foretell?
+3. On the strip one goes up by $0.01$. How long is the step on the table, about, at $r=0.5$ and at $r=2$?
 
-The first column says where a step to the right goes, and the second where a step up goes. The columns are the arrows of Alice. If $\mathbf f$ is differentiable, this matrix *is* the total derivative, the board from 4.3 for functions with several results:
-
-$$\mathbf f(\mathbf a+\mathbf h)\approx\mathbf f(\mathbf a)+J_{\mathbf f}(\mathbf a)\,\mathbf h,$$
-
-and the gap beats the length of $\mathbf h$. **The matrix has the place in it. If you go on, it becomes another one.** Only a map that is straight everywhere, $\mathbf f(\mathbf x)=A\mathbf x+\mathbf b$, has the same matrix at each spot, and this matrix is $A$.
-
-## Try it at home: the goat on the table
-
-Stick a pin into a large sheet of paper and tie a pencil to it with a thread, twenty centimetres long. Draw a small arrow in the direction in which the pencil wants to go when you pull it around the pin. Now follow this arrow with a ruler for ten centimetres and mark the end. Then let the pencil go ten centimetres on its thread. The two ends are about two and a half centimetres apart. Do it again, but stop each two centimetres and draw a new arrow with the thread. The result is much better. If you had no thread at all, only arrows, you could still draw almost a circle.
-
-## Puzzles
-
-1. Take $\mathbf f(x,y)=(x+y,\ xy)$ at the place $(2,3)$. Find the four numbers. Where do they send the step $(0.1,\,0.2)$, and where does it go in truth?
-2. The goat gets a hundred metres of rope and stands exactly to the east of the post. What are the four numbers now? How long is a tooth here?
-3. The map $\mathbf f(x,y)=(2x+y+5,\ x-y)$ has the same matrix everywhere. Which one is it? What happened to the 5?
-
-::: answers
-**1.** $J=\begin{pmatrix}1&1\\y&x\end{pmatrix}=\begin{pmatrix}1&1\\3&2\end{pmatrix}$. The step goes to $(0.3,\ 0.7)$. In truth, $2.1\cdot3.2=6.72$, so it is $(0.3,\ 0.72)$. **2.** A metre of rope goes $(1,0)$ and a tooth goes $(0,2)$: two metres to the north. The matrix is $\begin{pmatrix}1&0\\0&2\end{pmatrix}$. **3.** $\begin{pmatrix}2&1\\1&-1\end{pmatrix}$. The 5 says where one begins, and a matrix of slopes only tells what a step does.
+::: {.answers}
+**Answers.** 1. Three rows, because three numbers come out: $(1\;\;1)$, $(y\;\;x)=(1\;\;0)$ and $(e^x\;\;0)=(1\;\;0)$. 2. The piece is $\frac12\cdot0.15\cdot(1.15^2-1)=0.0241875$. The determinant is $1$, so one expects $0.15^2=0.0225$. 3. The second column has the length $r$. So the step is about $0.005$ at $r=0.5$ and about $0.02$ at $r=2$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-314 teeth of a fiftieth don't quite close a circle. A sixth of a tooth is missing at the end, and Edmund calls this rounding. All the metres here are metres on a flat map, as in 4.1, and on the slope itself one walks a little more.
+**For greater brevity.** In 1841 Carl Gustav Jacob Jacobi published a long paper in Latin on the determinant that one can make of all the partial derivatives of several functions. Twelve years later James Joseph Sylvester needed the same thing. In the Philosophical Transactions of 1853 he wrote of "the differential determinant, so called by Jacobi, but which for greater brevity I call the Jacobian". His own paper was 142 pages long, so he had reasons to save words. The short name has stayed.
 
-One doesn't bury a cheese in the snow so that it gets better, either. In truth cheese ripens in a cellar, and somebody turns it.
-
-## On the landing
-
-Edmund kept his word. In the afternoon a door stood in the hut, brand new, with two bolts and no hole. Barsev looked at it from all sides. Then he fetched the saw.
-
-Nobody talked much at supper. The case for the brass tube hung on its nail beside the window, long and thin and open at the top. Sevlumma had hung it there as she did each evening, and only then had she noticed that it weighed nothing.
-
-"Without the tube," said Alice at last, "we can't measure a slope. Not one."
-
-"No," said Sevlumma.
-
-"And stone four's still on the other side."
-
-"Yes."
-
-Oliver had said nothing since noon. He was sitting by the lamp with the brown book. He wasn't writing. He was reading, and he moved his finger slowly down the page, down one list and then down the other, as if he was looking for a hole in them.
-
-::: verse
-| The sum was correct, and the spade was new,
-| and we dug with a will, and we dug with care.
-| The numbers were those of the stake, and they're true.
-| It's only that we were no longer there.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · For greater brevity**
-
-Carl Gustav Jacob Jacobi wrote a long paper in 1841 about the determinant that one can make out of all the partial derivatives of several functions. He called it a functional determinant. In 1853 James Joseph Sylvester needed the same thing in a paper of his own, which fills 142 pages of the Philosophical Transactions. He spoke there of "the differential determinant, so called by Jacobi, but which for greater brevity I call the Jacobian". The short name stayed. Today people use it for the whole table of numbers as well, and not only for the determinant.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (J)", MacTutor History of Mathematics, University of St Andrews.*
-:::
-
-::: card
-**At work today · The arm that has to ask again**
-
-The motors of a robot arm sit in its joints, and they only know how to turn. But one wants to know where the hand goes. Between the two there is a Jacobian: one column for each joint, and the column says how the hand moves when only this joint turns. The numbers depend on how the arm is bent at the moment, so they must be new for each position. With two joints and a straight arm, something odd happens. Both columns point along the same line, and then no motor in the arm can move the hand straight outwards or inwards. Engineers call such a position a singularity.
-
-*Source: Kevin M. Lynch and Frank C. Park, Modern Robotics: Mechanics, Planning, and Control, Cambridge University Press, 2017, chapter 5.*
-:::
-
-::: links
-**Next tale:** 4.5, *Smooth Enough to Trust*. There is no tube any more. There are two lists.
-
-**Look back:** A1 6.4, where a gate got its table of numbers, one column for each arrow that goes in. There one table was enough for a whole country. And N2 4.3, where the door fitted at the stake and nowhere else.
-
-**A postcard from the station A1** (Linear Algebra): *"Dear Oliver, with us one machine is good for the whole country, and it never has to ask where it is. But our country is flat, and nobody here has ever owned a goat. Edmund & Sons, Branch for Straight Things."*
-
-**In the Math3 Handbook:** N2, section 4.4, definition `def:jacobian-matrix`, theorem `thm:jacobian-represents-derivative`, the pitfall `pit:tot-jacobian-exists` and the example `ex:tot-polar-jacobian`.
-:::
+*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (J)", MacTutor, University of St Andrews.*

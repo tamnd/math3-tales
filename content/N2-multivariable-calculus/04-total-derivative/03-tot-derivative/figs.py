@@ -155,8 +155,8 @@ def four(s, t, num):
     s.text(x0 - 10, at(0, sqrt(.5))[1] + 5, num(.707, 3), INK, at='end', size=14)
     s.line(*at(0, 0), *at(1, 0), GREY, 1.5)
     s.line(*at(0, 0), *at(0, 1.2), GREY, 1.5)
-    s.text(at(1, 0)[0] + 12, at(0, 1.17)[1], t['wrong'], ORANGE, at='start', bold=True)
-    s.text(at(1, 0)[0] + 12, at(0, .43)[1], t['right'], BLUE, at='start', bold=True)
+    s.text(at(1, 0)[0] + 12, at(0, 1.17)[1], t['wrong'], at='start', bold=True)
+    s.text(at(1, 0)[0] + 12, at(0, .43)[1], t['right'], at='start', bold=True)
     s.text(at(1, 0)[0] + 12, at(0, .9)[1], t['most'], at='start', size=14)
     s.text(x0 - 60, 34, t['ratio'], at='start', size=15)
     s.text(at(.5, 0)[0], y0 + 44, t['far'], size=15)
@@ -179,7 +179,7 @@ def five(s, t, num):
         s.text(x, 250, t['tilted' if a else 'level'], bold=True)
         s.text(x - u, 244, t['west'], GREY, size=14)
         s.text(x + u, 244, t['east'], GREY, size=14)
-    s.text(350, 284, t['ratio'], ORANGE, size=15)
+    s.text(350, 284, t['ratio'], size=15)
 
 
 def draw(lang, t, num):

@@ -123,7 +123,7 @@ Còn hai quy tắc nữa, chẳng tốn công gì. Khi tuyết mới rơi xuốn
 
 Ông Edmund lôi cả chồng ván ra. Ông cạo con dấu cũ và đóng con dấu mới lên từng tấm: VỪA KHÍT TẠI, kèm một dòng trống để điền chỗ. Bởi ở cọc bên cạnh, tại $(3;1)$, cùng tấm ván ấy lại hở ra một cái nêm.
 
-Ông còn chưa đóng xong thì một bà khách bước vào hỏi về khăn trải bàn. Bàn của bà hình tròn, còn khăn thì vuông, và bà muốn biết từng sợi chỉ trên khăn sẽ nằm ở đâu trên bàn. Một tấm ván cho mỗi chỗ một độ cao. Nhưng nếu một chỗ lại biến thành một chỗ khác thì làm thế nào?
+Ông còn chưa đóng xong thì một bà khách bước vào hỏi về khăn trải bàn. Bàn của bà hình tròn, còn khăn thì bốn cạnh đều thẳng, và bà muốn biết từng sợi chỉ trên khăn sẽ nằm ở đâu trên bàn. Một tấm ván cho mỗi chỗ một độ cao. Nhưng nếu một chỗ lại biến thành một chỗ khác thì làm thế nào?
 
 ## Bí mật toán học
 
