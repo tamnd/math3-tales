@@ -81,6 +81,12 @@ if __name__ == '__main__':
     turned = times(I, BOX)
     assert turned == (I, Z(-1)) and dot(BOX, turned) == Z(0, 2)
     assert sum(a.re * b.re + a.im * b.im for a, b in zip(BOX, turned, strict=True)) == 0
+    # the mirror image of a product is the product of the mirror images
+    for p in (Z(2, 1), Z(-3, 4), Z(0, 5)):
+        for q in (Z(1, -2), Z(7), Z(-1, -1)):
+            assert (p * q).conj() == p.conj() * q.conj() and (p.conj() * q).re == p.re * q.re + p.im * q.im
+    # the average of x from 0 to 1, by the middle of each of 100 strips
+    assert sum(Fraction(2 * k + 1, 200) for k in range(100)) / 100 == Fraction(1, 2)
     # weights: 3 and 5 are a ruler, 1 and -1 are not, 1 and i are not
     w = [Z(3), Z(5)]
     assert dot(BOX, BOX, w) == Z(8) and dot(V, U, w) == dot(U, V, w).conj()

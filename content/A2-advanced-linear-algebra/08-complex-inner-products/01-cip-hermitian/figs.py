@@ -9,14 +9,14 @@ TEXT = {
         turn='times i', t1='Multiplying by i is a quarter turn against the clock', z='z = 2 + i', bar='conjugate 2 − i', size='size √5', level='level line', t2='The number 2 + i as a hand, its size and its mirror image',
         first='first entry 1', second='second entry i', add='sum', old1='1 · 1 = 1', old2='i · i = −1', olds='1 − 1 = 0', t3='The old rule: the two squares cancel each other', new1='mirror image of 1 is 1', new2='mirror image of i is −i',
         p1='1 · 1 = 1', p2='(−i) · i = 1', news='1 + 1 = 2', t4='The new rule: both products point to the right, and the sum is 2', uv='⟨u, v⟩ = 2 − 6i', vu='⟨v, u⟩ = 2 + 6i', t5='The answers of the ruler for the two orders are mirror images',
-        u='u = (1, i)', iu='iu = (i, −1)', real='as four real numbers', four1='(1, 0, 0, 1)', four2='(0, 1, −1, 0)', rule1='old rule: 0', rule2='new ruler: 2i', t6='The box and the box with both hands turned by a quarter turn',
+        u='u = (1, i)', iu='iu = (i, −1)', real='as four real numbers', four1='(1, 0, 0, 1)', four2='(0, 1, −1, 0)', rules='between the two arrows: old rule 0, new ruler 2i', t6='The box and the box with both hands turned by a quarter turn',
         a='A', at='turned over', astar='mirrored: A*', t7='The conjugate transpose of a plate in two steps',
         road=[('Old rule', '(1, i) has length 0'), ('Mirror one factor', 'one hand turned back'), ('Length', 'its square: 1 + 1 = 2'), ('Two arrows', 'the order matters'), ('Three rules', 'what a ruler must do'), ('Conjugate transpose', 'turn over and mirror')], t8='The steps of the tale'),
     'vi': dict(
         turn='nhân với i', t1='Nhân với i là quay một phần tư vòng ngược chiều kim đồng hồ', z='z = 2 + i', bar='số liên hợp 2 − i', size='độ lớn √5', level='đường ngang', t2='Số 2 + i như một chiếc kim, độ lớn và ảnh trong gương của nó',
         first='số thứ nhất: 1', second='số còn lại: i', add='tổng', old1='1 · 1 = 1', old2='i · i = −1', olds='1 − 1 = 0', t3='Quy tắc cũ: hai bình phương triệt tiêu nhau', new1='ảnh của 1 là 1', new2='ảnh của i là −i',
         p1='1 · 1 = 1', p2='(−i) · i = 1', news='1 + 1 = 2', t4='Quy tắc mới: cả hai tích đều chỉ sang phải, tổng bằng 2', uv='⟨u, v⟩ = 2 − 6i', vu='⟨v, u⟩ = 2 + 6i', t5='Hai kết quả của thước ứng với hai thứ tự là ảnh của nhau trong gương',
-        u='u = (1, i)', iu='iu = (i, −1)', real='viết bằng bốn số thực', four1='(1, 0, 0, 1)', four2='(0, 1, −1, 0)', rule1='quy tắc cũ: 0', rule2='thước mới: 2i', t6='Chiếc hộp, và chiếc hộp sau khi cả hai kim quay một phần tư vòng',
+        u='u = (1, i)', iu='iu = (i, −1)', real='viết bằng bốn số thực', four1='(1, 0, 0, 1)', four2='(0, 1, −1, 0)', rules='đo giữa hai mũi tên: quy tắc cũ 0, thước mới 2i', t6='Chiếc hộp, và chiếc hộp sau khi cả hai kim quay một phần tư vòng',
         a='A', at='đã lật', astar='đã soi gương: A*', t7='Lập ma trận chuyển vị liên hợp qua hai bước',
         road=[('Quy tắc cũ', '(1, i) có độ dài 0'), ('Soi gương một thừa số', 'gỡ bỏ phần quay'), ('Độ dài', 'bình phương: 1 + 1 = 2'), ('Hai mũi tên', 'thứ tự có ý nghĩa'), ('Ba tính chất', 'thế nào là cây thước'), ('Chuyển vị liên hợp', 'lật rồi soi gương')], t8='Các bước của câu chuyện'),
 }
@@ -127,8 +127,8 @@ def draw(lang, t, num):
     s.text(346, 194, t['real'], size=14)
     s.text(140, 194, t['four1'])
     s.text(550, 194, t['four2'])
-    s.text(200, 234, t['rule1'], bold=True)
-    s.text(490, 234, t['rule2'], bold=True)
+    s.line(30, 208, 670, 208, PALE, 1.5)
+    s.text(350, 234, t['rules'], bold=True)
     s.save('06', lang, t['t6'])
 
     # 7: turning a plate over

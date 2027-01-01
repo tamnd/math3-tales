@@ -7,9 +7,9 @@ by: "Bác thợ làm thước, nói với khách"
 
 Ở bàn đo của Xưởng Tối, thứ gì xuống tới nơi cũng được đo trước rồi mới được chào hỏi. Cái bàn dài mười hai mét, mỗi đầu treo một ngọn đèn, và bác thợ làm thước ngồi trong khoảng tối ở giữa. Bác từng làm thước cho đủ mọi thứ trên đời: một cây thước mềm để đo lươn, một cây thước gập được để đo những cuộc cãi nhau. Trên đầu bác treo tấm thẻ đồng ghi quy tắc đo mũi tên. *Lấy mỗi số nhân với chính nó. Cộng lại. Rồi khai căn.*
 
-Dưới này người ta gọi là mũi tên bất cứ thứ gì có thể cộng với nhau và kéo giãn ra được, mà phần lớn chúng được gửi tới dưới dạng một bộ số. Mũi tên $(3,4)$ cho $9+16=25$, căn bậc hai của $25$ là $5$. Quy tắc ấy đã làm việc suốt bốn mươi năm, đến nỗi chẳng ai còn ngước lên đọc tấm thẻ nữa.
+Dưới này người ta gọi là mũi tên bất cứ thứ gì có thể cộng với nhau và kéo giãn ra được. Sách vở gọi đó là vector. Phần lớn chúng được gửi tới dưới dạng một bộ số. Mũi tên $(3,4)$ cho $9+16=25$, căn bậc hai của $25$ là $5$. Quy tắc ấy đã làm việc suốt bốn mươi năm, đến nỗi chẳng ai còn ngước lên đọc tấm thẻ nữa.
 
-Hôm ấy, thang máy đưa xuống Oliver, cô bé Alice và một chiếc hộp gỗ dẹt. Phiếu gửi ghi: *một mũi tên, gồm hai số $1$ và $i$*. Bác thợ tính, viết lên nắp hộp "độ dài bằng $0$", rồi kéo ngăn tủ dành cho những mũi tên có độ dài $0$. Trong ngăn ấy xưa nay chỉ có mỗi mũi tên $(0,0)$, vốn chẳng chiếm chỗ nào. Chiếc hộp thì chiếm chỗ hẳn hoi, và ngăn tủ không sao đóng lại được.
+Hôm ấy, thang máy đưa xuống Oliver, cô bé Alice và một chiếc hộp gỗ dẹt. Phiếu gửi ghi: *một mũi tên, gồm hai số $1$ và $i$*. Bác thợ tính, viết lên nắp hộp "độ dài bằng $0$", rồi kéo ngăn tủ dành cho những mũi tên có độ dài $0$. Trong ngăn ấy xưa nay chỉ có mỗi mũi tên $(0,0)$, vốn chẳng chiếm chỗ nào. Chiếc hộp không to, nhưng cũng chiếm chỗ hẳn hoi, và ngăn tủ không sao đóng lại được.
 
 Một vật nằm sờ sờ trên bàn, sao lại có độ dài bằng $0$?
 
@@ -19,7 +19,7 @@ Chiếc hộp to bằng lát bánh mì. Trên hộp có hai mặt số, mỗi m�
 
 Một số thực là chiếc kim nằm trên đường ngang. Với số $1$, kim dài $1$ và chỉ sang phải; với số $-1$, kim chỉ sang trái. Vậy nhân với $-1$ là quay nửa vòng. Số $i$ là chiếc kim dài $1$ chỉ thẳng lên trên, và nhân với $i$ là quay một phần tư vòng, ngược chiều kim đồng hồ. Quay hai lần một phần tư vòng thì được nửa vòng. Đẳng thức $i\cdot i=-1$ chỉ nói có thế.
 
-![Hình 1. Nhân với i là quay kim một phần tư vòng. Sau hai lần quay, số 1 trở thành số trừ 1.](figs/01-vi.svg)
+![Hình 1. Nhân với i là quay kim một phần tư vòng. Sau hai lần quay, số 1 trở thành số âm 1.](figs/01-vi.svg)
 
 Mọi số phức đều viết được là $a+bi$, trong đó $a$ và $b$ là hai số thực: đi sang phải $a$, rồi đi lên $b$. Theo định lý Pythagoras, chiếc kim dài $\sqrt{a^2+b^2}$. Đó là **độ lớn** của số phức, sách giáo khoa gọi là môđun, và với số $z$ người ta viết là $|z|$. Soi chiếc kim qua đường ngang như soi gương thì $a+bi$ thành $a-bi$. Ảnh trong gương ấy là **số phức liên hợp** của $z$, ký hiệu là $\bar z$.
 
@@ -34,7 +34,7 @@ Một số đem nhân với ảnh trong gương của chính nó thì được g
 
 $$\bar z\,z=(a-bi)(a+bi)=a^2+b^2=|z|^2.$$
 
-Hai tích ở giữa triệt tiêu nhau, còn lại một số thực không bao giờ âm. Chiếc kim quay về một phía, ảnh của nó quay về phía kia, nhân lại với nhau thì cả hai trở về đường ngang và chỉ sang phải.
+Hai tích ở giữa triệt tiêu nhau, còn lại một số thực không bao giờ âm. Nhìn hình cũng thấy. Nhân với một số phức bất kỳ là quay kim đi một góc bằng góc của số ấy, như $i$ quay kim một phần tư vòng. (Ta dùng lại quy tắc này ở trường; lý do nằm trong công thức sin và cos của một tổng.) Ảnh trong gương thì quay kim ngược lại đúng góc đó, nên kim trở về đường ngang và chỉ sang phải.
 
 ![Hình 2. Số 2 + i, độ lớn của nó và ảnh của nó trong gương.](figs/02-vi.svg)
 
@@ -59,15 +59,15 @@ Mũi tên đầu dài $\sqrt2$, khoảng $1{,}41$, mũi tên sau dài $\sqrt5$. 
 ::: {.verse}
 **Chiếc hộp trên bàn**
 
-| Hộp nằm ngay ở trên bàn,
+| Hộp nằm chiếm chỗ trên bàn,
 | Thước già cộng mãi vẫn hoàn số không.
-| Soi gương một chiếc cho xong,
-| Rồi đem nhân lại, hai dòng đều dương.
+| Soi gương một chiếc, nhân xong,
+| Hai kim một hướng, cộng chung được hai.
 |
-| Ngăn kia đóng lại như thường,
-| Ai dài hơn số không nhường chỗ ra.
-| "Ở trong còn mỗi mình ta,"
-| Mũi tên không bảo, "chẳng ma nào vào."
+| Ngăn kia khép lại then cài,
+| Ai còn có chút độ dài xin ra.
+| Chủ ngăn chẳng có gì mà
+| Vẫn nằm một góc, cửa nhà thênh thang.
 :::
 
 ## Ai đứng bên trái?
@@ -83,7 +83,11 @@ Lấy $u=(1+i,\ 1+2i)$ và $v=(3,\ 1-i)$, rồi cho hai mũi tên đổi chỗ.
 | $\langle u,v\rangle$ | $(1-i)\cdot3=3-3i$ | $(1-2i)(1-i)=-1-3i$ | $2-6i$ |
 | $\langle v,u\rangle$ | $3\,(1+i)=3+3i$ | $(1+i)(1+2i)=-1+3i$ | $2+6i$ |
 
-Đó là cái giá của việc sửa thước: từ nay thứ tự có ý nghĩa. Giá ấy cũng rẻ, vì hai kết quả là ảnh của nhau trong gương. Khi đổi chỗ, chiếc gương chuyển sang thừa số kia, tức là cả hai thừa số cùng được soi gương, mà soi gương cả hai thừa số thì tích của chúng cũng được soi gương. Còn một mũi tên đo với chính nó thì đổi chỗ bao nhiêu lần cũng vậy. Kết quả phải trùng với ảnh của chính nó, nên đó là một số thực.
+Từ nay thứ tự có ý nghĩa, nhưng hai kết quả là ảnh của nhau trong gương. Khi đổi chỗ, thừa số đang được soi gương trở lại như cũ, còn thừa số kia thì được soi. Vậy cả hai thừa số đều đổi thành ảnh của mình. Khi ấy tích cũng đổi thành ảnh của nó, vì chỉ những số hạng có một chữ $i$ mới đổi dấu:
+
+$$\begin{aligned}(a+bi)(c+di)&=(ac-bd)+(ad+bc)\,i,\\(a-bi)(c-di)&=(ac-bd)-(ad+bc)\,i.\end{aligned}$$
+
+Cộng các ảnh lại thì được ảnh của tổng, nên hai số chỉ của thước là một cặp liên hợp. Còn một mũi tên đo với chính nó thì đổi chỗ bao nhiêu lần cũng vậy. Kết quả trùng với ảnh của chính nó, nên đó là một số thực.
 
 ![Hình 5. Hai kết quả của thước. Hai mũi tên đổi chỗ thì chiếc kim kết quả được soi gương qua đường ngang.](figs/05-vi.svg)
 
@@ -91,15 +95,15 @@ Từ đó còn suy ra một điều nữa. Nhân mũi tên bên phải với $i$
 
 ## Thế nào thì được gọi là thước?
 
-Đã đến lúc cây thước có tên đàng hoàng. Trên một không gian vector với các hệ số phức, **tích vô hướng Hermite** là quy tắc cho ứng mỗi cặp vector $u,v$ với một số phức $\langle u,v\rangle$ và có ba tính chất sau.
+Đã đến lúc cây thước có tên đàng hoàng, đặt theo tên nhà toán học Charles Hermite. Trên một không gian vector với các hệ số phức, **tích vô hướng Hermite** là quy tắc cho ứng mỗi cặp vector $u,v$ với một số phức $\langle u,v\rangle$ và có ba tính chất sau.
 
 1. Tuyến tính ở bên phải: $\langle u,v+w\rangle=\langle u,v\rangle+\langle u,w\rangle$ và $\langle u,cv\rangle=c\,\langle u,v\rangle$ với mọi số phức $c$.
 2. Đổi chỗ thì được số liên hợp: $\langle v,u\rangle=\overline{\langle u,v\rangle}$.
 3. Mũi tên nào cũng có độ dài: $\langle u,u\rangle$ là số thực lớn hơn $0$ với mọi $u$ khác vector $0$.
 
-Độ dài, hay **chuẩn**, của $u$ là $\lVert u\rVert=\sqrt{\langle u,u\rangle}$. Hai tính chất đầu cộng lại cho biết chuyện gì xảy ra ở bên trái: hệ số $c$ đi ra ngoài thành $\bar c$. Người ta gọi như vậy là tuyến tính liên hợp.
+Độ dài, hay **chuẩn**, của $u$ là $\lVert u\rVert=\sqrt{\langle u,u\rangle}$. Gộp hai tính chất đầu lại thì biết chuyện gì xảy ra ở bên trái: hệ số $c$ đi ra ngoài thành $\bar c$. Người ta gọi như vậy là tuyến tính liên hợp.
 
-Ba dòng ấy cho phép có nhiều cây thước khác nhau. Một cây thước có thể tính mặt số thứ nhất ba lần và mặt số thứ hai năm lần, $3\bar u_1v_1+5\bar u_2v_2$, và cả ba tính chất vẫn đúng. Nếu hai trọng số là $1$ và $-1$ thì mũi tên $(0,1)$ có bình phương độ dài bằng $-1$, còn nếu là $1$ và $i$ thì bằng $i$. Vì thế các trọng số phải là số thực dương. Hàm số cũng đo được: lấy liên hợp các giá trị của hàm thứ nhất, nhân với giá trị của hàm thứ hai, rồi tính trung bình.
+Không chỉ một cây thước có đủ ba tính chất ấy. Có thể cho mặt số thứ nhất trọng số $3$, mặt số thứ hai trọng số $5$, và thước chỉ $3\bar u_1v_1+5\bar u_2v_2$. Nếu hai trọng số là $1$ và $-1$ thì mũi tên $(0,1)$ có bình phương độ dài bằng $-1$, còn nếu là $1$ và $i$ thì bằng $i$. Vì thế các trọng số phải là số thực dương. Hàm số liên tục cũng đo được: lấy liên hợp các giá trị của hàm thứ nhất, nhân với giá trị của hàm thứ hai, rồi tính trung bình. Trên đoạn từ $0$ đến $1$, thước chỉ $\frac12$ giữa hai hàm $1$ và $x$, vì trung bình của $1\cdot x$ là $\frac12$.
 
 ## Một góc vuông chỉ có trên giấy
 
@@ -107,7 +111,7 @@ Oliver chưa chịu. Mỗi mặt số cần hai số thực, vậy chiếc hộp
 
 ![Hình 6. Mũi tên (1, i) và chính mũi tên ấy nhân với i. Viết bằng bốn số thực thì chúng vuông góc, còn theo thước mới thì không.](figs/06-vi.svg)
 
-Thước mới phản đối là phải. Mũi tên sau chỉ là một bội của mũi tên trước, mà hai mũi tên nằm trên cùng một đường thẳng thì không nên coi là vuông góc với nhau. Phần thực của kết quả chính là điều quy tắc cũ nói về bốn số thực. Phần ảo, tức là số đứng trước $i$, cho biết hai mũi tên quay lệch nhau ra sao, và bộ bốn số thực không có chỗ nào để ghi điều đó.
+Thước mới phản đối là phải. Mũi tên sau chỉ là một bội của mũi tên trước, mà hai mũi tên nằm trên cùng một đường thẳng thì không nên coi là vuông góc với nhau. Phần thực của kết quả chính là số mà quy tắc cũ tính ra từ bốn số thực, vì phần thực của $(a-bi)(c+di)$ là $ac+bd$. Phần ảo, tức là số đứng trước $i$, thì quy tắc cũ bỏ mất. Ở đây số ấy là $2$. Thước mới chỉ nói hai mũi tên vuông góc khi cả hai phần đều bằng $0$.
 
 Chiếc gương còn cho ta một cách viết dùng hằng ngày. Nếu $u$ và $v$ viết thành cột thì $\langle u,v\rangle$ là một hàng nhân với một cột: đặt $u$ nằm ngang thành hàng rồi lấy liên hợp từng số. Hàng ấy ký hiệu là $u^*$, và $\langle u,v\rangle=u^*v$. Cả một tấm biển, tên gọi của ma trận ở Xưởng Tối, cũng làm được như thế. Lật nó qua đường chéo chính để hàng thành cột, rồi lấy liên hợp từng số. Kết quả là **ma trận chuyển vị liên hợp** $A^*$.
 
@@ -119,15 +123,15 @@ $$A=\begin{pmatrix}1&i\\2-i&3\end{pmatrix}\qquad A^*=\begin{pmatrix}1&2+i\\-i&3\
 
 ![Hình 8. Từ chiếc hộp trong ngăn tủ đến cây thước có hai bên.](figs/08-vi.svg)
 
-Bàn đo đã có lại quy tắc của mình, và tấm thẻ đồng chỉ phải khắc thêm vài chữ. *Lấy ảnh trong gương của mỗi số nhân với số ấy. Cộng lại. Rồi khai căn.* Bù lại, từ nay hai đầu bàn không còn như nhau nữa.
+Bàn đo đã có lại quy tắc của mình, và tấm thẻ đồng chỉ phải khắc thêm vài chữ. *Lấy ảnh trong gương của mỗi số nhân với số ấy. Cộng lại. Rồi khai căn.* Rồi bác thợ sơn lên mỗi đầu bàn một chữ: *trái* và *phải*.
 
 ::: {.verse}
 **Bên trái, bên phải**
 
-| Tớ đứng ở bên trái,
-| Kim chỉ xuống chân thang.
+| Hôm nay tớ bên trái,
+| Kim chúc xuống tối đen.
 | Cậu sang thay chỗ tớ,
-| Kim chỉ ngọn đèn vàng.
+| Kim chỉ lên ngọn đèn.
 |
 | Tớ đo mình với tớ,
 | Đổi chỗ cũng bằng thừa.

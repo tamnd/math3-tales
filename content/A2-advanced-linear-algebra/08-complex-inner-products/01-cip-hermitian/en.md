@@ -7,15 +7,15 @@ by: "The ruler maker, to a customer"
 
 Whatever comes down to the measuring bench of the Dark Works is measured first and greeted afterwards. The bench is twelve metres long, with one lamp at each end, and in the dark between them sits the ruler maker. She has made a ruler for everything: a soft one for eels, and one for quarrels, which folds. Above her head hangs a brass tag with the rule for arrows. *Multiply each entry by itself. Add. Take the root.*
 
-An arrow, down here, is anything that one can add and stretch, and most of them arrive as lists of numbers. The arrow $(3,4)$ gives $9+16=25$, and the root of $25$ is $5$. The rule had done this for forty years, and nobody had ever looked up at the tag.
+An arrow, down here, is anything that one can add and stretch. Books say vector. Most of them arrive as lists of numbers. The arrow $(3,4)$ gives $9+16=25$, and the root of $25$ is $5$. The rule had done this for forty years, and nobody had ever looked up at the tag.
 
-Then the lift brought Oliver, Alice and a flat wooden box. The delivery note said: *one arrow, entries $1$ and $i$*. The ruler maker calculated, wrote "length $0$" on the lid and opened the drawer for arrows of length $0$. In that drawer lay the arrow $(0,0)$, which takes no room. The box took a good deal of room, and the drawer would not close.
+Then the lift brought Oliver, Alice and a flat wooden box. The delivery note said: *one arrow, entries $1$ and $i$*. The ruler maker calculated, wrote "length $0$" on the lid and opened the drawer for arrows of length $0$. In that drawer lay the arrow $(0,0)$, which takes no room at all. The box was not large, but it took some, and the drawer would not close.
 
 How can something lie on a bench and have no length?
 
 ## Hands on a dial
 
-The box was as wide as a slice of bread. It had two dials, one for each entry, and each dial had a single hand. Alice had met such numbers before. In the Works they are called turning numbers, and at school **complex numbers**. This is the little that one has to remember about them.
+The box was as wide as a slice of bread, and it had two dials, one for each entry, and each dial had a single hand. Alice had met such numbers before. In the Works they are called turning numbers, and at school **complex numbers**. This is the little that one has to remember about them.
 
 An ordinary number is a hand on the level line. For $1$ the hand has the length $1$ and points to the right, and for $-1$ it points to the left. So multiplying by $-1$ is a half turn. The number $i$ is a hand of length $1$ that points straight up, and multiplying by $i$ is a quarter turn, against the clock. Two quarter turns make a half turn, and that is the whole meaning of $i\cdot i=-1$.
 
@@ -34,7 +34,7 @@ A number times its own mirror image is worth a second look. For $2+i$ one gets $
 
 $$\bar z\,z=(a-bi)(a+bi)=a^2+b^2=|z|^2.$$
 
-The two middle products cancel, and what is left is an ordinary number that is never negative. The hand turns one way, its mirror image turns the other way, and together they are back on the level line, pointing to the right.
+The two middle products cancel, and what is left is an ordinary number that is never negative. The picture says it too. Multiplying by any number turns a hand by the angle of that number, as $i$ turns it by a quarter. (We take this rule from school; the reason is in the formulas for the sine and the cosine of a sum.) The mirror image turns it back by the same angle, and the hand is on the level line again, pointing to the right.
 
 ![Figure 2. The number 2 + i, its size and its mirror image.](figs/02-en.svg)
 
@@ -61,13 +61,13 @@ The first arrow has the length $\sqrt2$, about $1.41$, and the second has $\sqrt
 
 | The box had two dials, and it lay on the wood
 | As wide as a slice of brown bread.
-| The ruler had added as well as it could:
+| The ruler had squared every hand where it stood:
 | "There's nothing on here," so it said.
 |
 | One hand had turned up, and its square had turned round
 | And eaten the one by its side.
-| So mirror one factor, and length will be found
-| With nothing to swallow or hide.
+| So mirror one factor, and two will be found:
+| The products no longer collide.
 :::
 
 ## Who stands on the left?
@@ -83,7 +83,11 @@ Take $u=(1+i,\ 1+2i)$ and $v=(3,\ 1-i)$, and let them change places.
 | $\langle u,v\rangle$ | $(1-i)\cdot3=3-3i$ | $(1-2i)(1-i)=-1-3i$ | $2-6i$ |
 | $\langle v,u\rangle$ | $3\,(1+i)=3+3i$ | $(1+i)(1+2i)=-1+3i$ | $2+6i$ |
 
-That is the price of the repair: the order matters now. It is a small price, since the two answers are mirror images. In each product the mirror now stands at the other factor. That is the same as mirroring both factors, and if both factors are mirrored, so is their product. An arrow measured against itself can change places with itself as often as it likes. So its number is its own mirror image, which means that it is real.
+The order matters now, but the two answers are mirror images. In each product the mirror has gone to the other factor. So the factor that was mirrored is itself again, the other one is mirrored, and both have changed into their mirror images. Then the product changes into its mirror image as well, because only the terms with one $i$ change their sign:
+
+$$\begin{aligned}(a+bi)(c+di)&=(ac-bd)+(ad+bc)\,i,\\(a-bi)(c-di)&=(ac-bd)-(ad+bc)\,i.\end{aligned}$$
+
+A sum of mirror images is the mirror image of the sum, and so the two answers of the ruler are a pair. An arrow measured against itself can change places with itself as often as it likes. Its number is its own mirror image, which means that it is real.
 
 ![Figure 5. The two answers of the ruler. If the arrows change places, the hand is mirrored in the level line.](figs/05-en.svg)
 
@@ -91,7 +95,7 @@ There is a second consequence. If the right arrow is multiplied by $i$, the answ
 
 ## What makes a ruler
 
-Now the ruler can get its proper name. A **Hermitian inner product** on a space of vectors with complex numbers as factors is a rule that gives a complex number $\langle u,v\rangle$ for each two vectors and has three properties:
+Now the ruler can get its proper name, after the mathematician Charles Hermite. A **Hermitian inner product** on a space of vectors with complex numbers as factors is a rule that gives a complex number $\langle u,v\rangle$ for each two vectors and has three properties:
 
 1. It is linear on the right: $\langle u,v+w\rangle=\langle u,v\rangle+\langle u,w\rangle$ and $\langle u,cv\rangle=c\,\langle u,v\rangle$ for each complex number $c$.
 2. Changing places conjugates: $\langle v,u\rangle=\overline{\langle u,v\rangle}$.
@@ -99,7 +103,7 @@ Now the ruler can get its proper name. A **Hermitian inner product** on a space 
 
 The length, or **norm**, of $u$ is $\lVert u\rVert=\sqrt{\langle u,u\rangle}$. The first two properties together say what happens on the left: a factor $c$ comes out as $\bar c$. This is called conjugate linear.
 
-The three lines allow more than one ruler. A ruler may count the first dial three times and the second five times, $3\bar u_1v_1+5\bar u_2v_2$, and all three properties hold. With the weights $1$ and $-1$ the arrow $(0,1)$ would have $-1$ as the square of its length, and with the weights $1$ and $i$ it would have $i$. So the weights must be real and positive. Functions can be measured as well: one conjugates the values of the first function, multiplies them by those of the second and takes the average.
+More than one ruler has these three properties. One may give the first dial the weight $3$ and the second the weight $5$, so that it shows $3\bar u_1v_1+5\bar u_2v_2$. With the weights $1$ and $-1$ the arrow $(0,1)$ would have $-1$ as the square of its length, and with the weights $1$ and $i$ it would have $i$. So the weights must be real and positive. Continuous functions can be measured as well: one conjugates the values of the first function, multiplies them by those of the second and takes the average. On the numbers from $0$ to $1$ the ruler shows $\frac12$ between the functions $1$ and $x$, because the average of $1\cdot x$ is $\frac12$.
 
 ## A right angle that is none
 
@@ -107,7 +111,7 @@ Oliver had an objection. Each dial needs two real numbers, so the box $(1,i)$ co
 
 ![Figure 6. The arrow (1, i) and the same arrow times i. In four real numbers they are perpendicular, and for the new ruler they are not.](figs/06-en.svg)
 
-The new ruler is right to protest. The second arrow is only a multiple of the first, and two arrows on the same line should not stand at a right angle to each other. The real part of its answer is what the old rule says about the four real numbers. The imaginary part, the number in front of $i$, tells how far the two are turned against each other, and the list of four has no place for this.
+The new ruler is right to protest. The second arrow is only a multiple of the first, and two arrows on the same line should not stand at a right angle to each other. The real part of its answer is what the old rule says about the four real numbers, because the real part of $(a-bi)(c+di)$ is $ac+bd$. The imaginary part, the number in front of $i$, is what the old rule loses. Here it is $2$. The new ruler speaks of a right angle only if both parts are $0$.
 
 One more thing of daily use follows from the mirror. If $u$ and $v$ are written as columns, then $\langle u,v\rangle$ is a row times a column: lay $u$ down as a row and conjugate its entries. This row is written $u^*$, and $\langle u,v\rangle=u^*v$. The same can be done to a whole plate, which is what the Works call a matrix. Turn it over at its main diagonal, so that rows become columns, and conjugate each entry. The result is the **conjugate transpose** $A^*$.
 
@@ -119,20 +123,20 @@ $$A=\begin{pmatrix}1&i\\2-i&3\end{pmatrix}\qquad A^*=\begin{pmatrix}1&2+i\\-i&3\
 
 ![Figure 8. From the box in the drawer to a ruler with two sides.](figs/08-en.svg)
 
-The bench has its rule back, and the brass tag needed only a few new words. *Multiply the mirror image of each entry by the entry. Add. Take the root.* In return the two ends of the bench are no longer the same.
+The bench has its rule back, and the brass tag needed only a few new words. *Multiply the mirror image of each entry by the entry. Add. Take the root.* Under it the ruler maker painted one word at each end of the bench: *left* and *right*.
 
 ::: {.verse}
 **Left and Right**
 
-| If you stand first and I stand last,
+| If $u$ is first and $v$ is last,
 | The ruler's hand points low.
-| But let us change, and it swings past
+| But let them change, and it swings past
 | To where the lamplights glow.
 |
-| Then measure one against itself:
+| Put $u$ behind and $u$ before:
 | It cannot point both ways.
-| So on the level line it lies,
-| And on that line it stays.
+| It turns to neither any more,
+| But on the level stays.
 :::
 
 In the evening two more boxes came down with the lift, $(1,i,0)$ and $(0,1,1)$. A customer wanted a pair of arrows at a right angle, and the ruler showed $-i$ between them. The ruler maker reached under the bench and brought up a carpenter's plane. Can one plane an arrow until it stands at a right angle to another?
@@ -171,7 +175,7 @@ The angle brackets $\langle\ ,\ \rangle$ hold the two arrows, and the left one i
 3. A ruler is made with the weights $1$ and $0$, so $\langle u,v\rangle=\bar u_1v_1$. Which of the three properties fails?
 
 ::: {.answers}
-**Answers.** 1. $\lVert u\rVert^2=4+(1+i)(1-i)=4+2=6$, so the length is $\sqrt6$. The old rule gives $4+(1-i)^2=4-2i$, which is not even a real number. 2. For $(i,1)$ the ruler shows $1\cdot i+(-i)\cdot1=0$, a right angle. For $(1,i)$ it shows $2$. For $(1,-i)$ it shows $1+(-i)(-i)=1-1=0$, a right angle. The last two arrows, $(i,1)$ and $(1,-i)$, lie on one line, because $i\cdot(1,-i)=(i,1)$. 3. The third. The arrow $(0,1)$ gets the length $0$ although it is not the vector $0$.
+**Answers.** 1. $\lVert u\rVert^2=4+(1+i)(1-i)=4+2=6$, so the length is $\sqrt6$. The old rule gives $4+(1-i)^2=4-2i$, which is not even a real number. 2. For $(i,1)$ the ruler shows $1\cdot i+(-i)\cdot1=0$, a right angle. For $(1,i)$ it shows $2$. For $(1,-i)$ it shows $1+(-i)(-i)=1-1=0$, a right angle. The two arrows that passed the test, $(i,1)$ and $(1,-i)$, lie on one line, because $i\cdot(1,-i)=(i,1)$. 3. The third. The arrow $(0,1)$ gets the length $0$ although it is not the vector $0$.
 :::
 
 ## History notes
