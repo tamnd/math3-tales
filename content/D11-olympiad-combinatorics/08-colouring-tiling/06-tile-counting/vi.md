@@ -7,7 +7,7 @@ by: "Thầy dạy nhảy, ở hành lang"
 
 Giáo sư Abel muốn treo áo khoác, mà chẳng có sàn để đi.
 
-Ông đã đến được cuối gian khiêu vũ. Từ đó có một hành lang dẫn sang phòng gửi áo khoác. Ở đầu bên kia, ông nhìn thấy các móc áo và bà giữ áo với tập vé đánh số, đang vẫy tay chào ông. Giữa ông và bà là một cái hố dài, dưới hố là biển. Thầy dạy nhảy quỳ bên mép hố, cạnh một chồng ván. Từ giờ ăn sáng, thầy đã dỡ hết ván của hành lang lên vì muốn lát lại kiểu khác. Và từ nay sáng nào thầy cũng sẽ làm như vậy.
+Ông đã đến được cuối gian khiêu vũ. Từ đó có một hành lang dẫn sang phòng gửi áo. Ở đầu bên kia, ông nhìn thấy các móc áo và bà giữ áo với tập vé đánh số, đang vẫy tay chào ông. Giữa ông và bà là một cái hố dài, dưới hố là biển. Thầy dạy nhảy quỳ bên mép hố, cạnh một chồng ván. Từ giờ ăn sáng, thầy đã dỡ hết ván của hành lang lên vì muốn lát lại kiểu khác. Và từ nay sáng nào thầy cũng sẽ làm như vậy.
 
 Hôm ấy là mồng một tháng Năm. Mùa lạnh, hành lang trải thảm vì khách đi giày ướt. Năm tháng còn lại thảm được cuộn lên, và cho đến tối ngày cuối cùng của tháng Chín, ai đi qua cũng thấy ván trần.
 
@@ -108,7 +108,7 @@ Vậy hành lang có $153$ kiểu lát. "Thế tôi cần bao nhiêu buổi sán
 
 $$31+30+31+31+30=153.$$
 
-Kiểu lát cuối cùng sẽ nằm đó vào ngày cuối cùng của tháng Chín, và sáng hôm sau thì trải thảm. Thầy gật đầu, như thể chính thầy đã đặt hàng như vậy. Rồi thầy lát kiểu số một, bốn lần ba tấm nằm dọc, và giáo sư bước qua đó đến phòng gửi áo khoác, nhận chiếc vé số $1$.
+Kiểu lát cuối cùng sẽ nằm đó vào ngày cuối cùng của tháng Chín, và sáng hôm sau thì trải thảm. Thầy gật đầu, như thể chính thầy đã đặt hàng như vậy. Rồi thầy lát kiểu số một, bốn lần ba tấm nằm dọc, và giáo sư bước qua đó đến phòng gửi áo, nhận chiếc vé số $1$.
 
 ## Con đường đã đi
 

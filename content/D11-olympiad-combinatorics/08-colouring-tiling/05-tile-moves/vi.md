@@ -122,7 +122,7 @@ Trên các mặt sàn, màu cho ta biết một miếng gỗ phủ những gì. 
 | Kẻ thêm hàng nữa, thế là tới nơi.
 :::
 
-Phía sau gian khiêu vũ có một hành lang dẫn đến phòng gửi áo khoác. Hành lang rộng ba ô, và thầy dạy nhảy còn thừa rất nhiều ván ngắn. Thầy muốn lát ván ở đó, mỗi sáng một kiểu mới, không kiểu nào lặp lại. Đến giờ ta chỉ hỏi một mặt sàn có lát kín được không. Nhưng như thế thì được bao nhiêu buổi sáng?
+Phía sau gian khiêu vũ có một hành lang dẫn đến phòng gửi áo. Hành lang rộng ba ô, và thầy dạy nhảy còn thừa rất nhiều ván ngắn. Thầy muốn lát ván ở đó, mỗi sáng một kiểu mới, không kiểu nào lặp lại. Đến giờ ta chỉ hỏi một mặt sàn có lát kín được không. Nhưng như thế thì được bao nhiêu buổi sáng?
 
 ## Bí mật toán học
 
