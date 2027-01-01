@@ -17,7 +17,7 @@ The brass coins of the Contest Arcade buy nothing at all outside, and so nobody 
 
 ![Figure 1. The table from above. The orange coins are not allowed: one hangs over the edge, and one lies on another coin.](figs/01-en.svg)
 
-Again there are two people, no luck and no draw. So by the tale before this one, each position is good or bad, and somebody can win for certain. But who? You can try it at home with a saucer and a handful of small coins of one kind. Would you like to begin?
+Again there are two people, no luck, nothing hidden and no draw. The game must end too, because each coin takes its piece of the table for good. So by 12.1 each position is good or bad, and somebody can win for certain. But who? You can try it at home with a saucer and a handful of small coins of one kind. Would you like to begin?
 
 ## Three full saucers
 
@@ -27,41 +27,41 @@ It was a sensible plan, and she tried it on a small scale. A saucer that is thre
 
 ![Figure 2. The same saucer three times, full with seven coins, with four and with three. In none of them is there room for one more.](figs/02-en.svg)
 
-So the saucer has no number of coins that fits it. It is full when the players have made it full, with seven or with four or with three. Alice had wanted to count something that isn't there before the game begins, and on the large table nobody could count it either.
+So the saucer has no number of coins that fits it. It is full when the players have made it full, with seven or with four or with three. Alice had wanted to count something that isn't there before the game begins.
 
 ## The boy who wanted to be a mirror
 
-Oliver had another plan. He would come second, and whatever the champion did, he would do the same thing on the other side. A coin near the window gets a partner near the door. Then he would never have to think, and always have a move.
+Oliver had another plan. He would come second, and whatever the champion did, he would do the same thing on the other side. A coin near the window gets a partner near the door.
 
 "After you," he said.
 
 The champion laid the first coin exactly in the middle of the table.
 
-Oliver walked round the table once. He looked for the other side of the middle. But opposite the middle there is only the middle, and a coin lay on it. So he put his coin near the edge, just anywhere. The champion looked at it and put one opposite. Oliver went to the door, and the champion went to the window. Now Oliver had the odd feeling that there was a mirror in the room, and that he himself was the one in front of it. He laid seven coins in all, the champion laid eight, and then there was no room for an eighth coin of his.
+Oliver walked round the table once. Where was the place opposite this coin? It was the same place, and the coin lay on it. So he put his coin near the edge, just anywhere. The champion looked at it and put one opposite. Oliver went to the door, and the champion went to the window. Now Oliver had the odd feeling that there was a mirror in the room, and that he himself was the one in front of it. He laid seven coins in all, the champion laid eight, and then there was no room for an eighth coin of his.
 
-![Figure 3. The game to its end. The coin in the middle came first. Oliver's coins are blue and have the numbers 1 to 7, and the orange coin with the same number is the answer.](figs/03-en.svg)
+![Figure 3. The game to its end. The champion's coins are blue, and the one in the middle came first. Oliver's coins are white and have the numbers 1 to 7. The blue coin with the same number is the answer.](figs/03-en.svg)
 
-His plan had been good. Only one place on the whole table was against it, and the champion had taken this place.
+His plan fails only at the middle. Any coin that covers the middle point, even one that lies a little to the side, overlaps the coin that should answer it. The champion's first coin had been such a coin, and after it nobody could cover the middle again.
 
 ## Why is the other side free?
 
 Alice began the next game, and she began in the middle. From then on she copied. It is easy to say that the opposite place is always free. But why should it be? The table gets fuller and fuller, and it might happen one day that the champion finds a last gap and there is none for her.
 
-Think of a sheet of glass on the table. Draw the round edge and all the coins on it, put your finger on its middle and turn it by half a turn. Each place goes to the place opposite. We call the coins **well paired** if after this half turn the drawing looks as it did before. One coin in the middle is well paired. Suppose now that Alice has just moved and that the coins are well paired. The champion lays a coin in some gap. Alice wants to lay hers opposite. What could go wrong? There are just three things her coin could bump into.
+Think of a sheet of glass on the table. Draw the round edge and all the coins on it, put your finger on its middle and turn it by half a turn. Each place goes to the place opposite. We call the coins **balanced** if after this half turn the drawing looks as it did before. One coin in the middle is balanced. Suppose now that Alice has just moved and that the coins are balanced. The champion lays a coin in some gap. Alice wants to lay hers opposite. What could go wrong? There are three things her coin could bump into.
 
 | What could be in the way? | Why it isn't |
 |---|---|
 | The edge of the table | The half turn carries the round table onto itself. The champion's coin lies inside, so hers does too. |
-| An old coin | If it were in her way, its partner, which is an old coin too, would be in the way of the champion's coin. But the champion's coin found room. |
-| The coin that the champion has just laid | Then the two coins would meet over the middle of the table. But there the first coin lies. |
+| An old coin, call it D | Opposite D lies its partner D′, which is an old coin too. If D were in the way of Alice's coin, D′ would be in the way of the champion's coin. But the champion's coin found room. |
+| The coin that the champion has just laid | Then both coins would cover the middle of the table. But there the first coin lies. |
 
-Look at the second line once more, for it is the heart of the matter. The picture after the half turn is the same picture. Whatever is true of a place is true of the place opposite as well. So if there is a gap on the champion's side, there is one on Alice's side, and it is free until she takes it.
+Look at the second line once more, for everything hangs on it. The picture after the half turn is the same picture. Whatever is true of a place is true of the place opposite as well. So if there is a gap on the champion's side, there is one on Alice's side, and it is free until she takes it.
 
 The third line is about the one coin that isn't yet in the picture. The middle of the table lies halfway between the two coins. If they overlapped, they would be less than a coin's width apart, and then each of them would reach over the middle.
 
 ![Figure 4. Left: if the answer overlapped an old coin D, the champion's coin would overlap its partner D′. Right: two opposite coins that overlap both cover the middle.](figs/04-en.svg)
 
-So Alice can answer each time, and after her answer the coins are well paired again. The champion may be as clever as they like.
+So Alice can answer each time, and after her answer the coins are balanced again.
 
 ::: {.verse}
 **Opposite**
@@ -74,9 +74,9 @@ So Alice can answer each time, and after her answer the coins are well paired ag
 | Its twin lies across from it, waiting alone.
 :::
 
-One more thing is missing. Alice always has an answer, but could the game go on for ever? No. Each coin covers a piece of the table for good. If the table is twenty coins wide, its area is $20\cdot 20=400$ times the area of a coin, so there can never be more than 400 coins on it. At some time somebody finds no room, and it is never Alice.
+How long can this go on? If the table is twenty coins wide, its area is $20\cdot 20=400$ times the area of a coin, so there can never be more than 400 coins on it. At some time somebody finds no room, and it is never Alice.
 
-So the person who begins can win, on every round table on which there is room for at least one coin. Nobody has to know how many coins fit. And nobody has to look ahead, not even by one move.
+So the person who begins can win, on every round table on which there is room for at least one coin. Nobody has to know how many coins fit, and nobody has to look ahead.
 
 ## The champion lights a candle
 
@@ -84,27 +84,27 @@ Towards evening it grew dark in the round room. The champion fetched a heavy can
 
 Alice already had a coin in her hand. She looked for the middle. Then she put the coin back into the bag and said that today she would prefer to come second.
 
-![Figure 5. The table with the candlestick in the middle. The champion, in blue, had to begin, and each coin got its partner, until the table was full.](figs/05-en.svg)
+![Figure 5. The table with the candlestick in the middle. The champion, in blue, had to begin, and each coin got a white partner, until the table was full.](figs/05-en.svg)
 
-The plan is the same as before, but it has changed sides. With the candlestick the empty table is already well paired, and the middle is covered. So none of the three things can go wrong, and the person who answers is the one who comes second. The person who answers wins, and the middle only decides who that is. The champion bowed, laid the first coin, and after seven coins of each colour found no room.
+The plan is the same as before, but it has changed sides. With the candlestick the empty table is already balanced, and the middle is covered. So none of the three things can go wrong, and the person who answers is the one who comes second. The champion bowed, laid the first coin, and after seven coins of each colour found no room.
 
 If the candlestick had stood a little to one side, the plan would have told Alice nothing. After a half turn the foot would be somewhere else, and the champion could lay a coin that has no partner.
 
 ## Other tables
 
-When does one think of such a plan? The board must look the same after half a turn, and so must the rules. Then ask which moves have no partner, because they get in their own way. If there are none, answer. If there is one that gets rid of them all, begin with it.
+When does one think of such a plan? The board must look the same after half a turn, and so must the rules. Then look for the moves that overlap their own partner. If there are none, come second and answer. If one first move lies on the middle and makes all of them impossible, begin with it.
 
-It doesn't have to be a table. Take dominoes that are laid on the squares of a board. Each covers two neighbouring squares, and who finds no room loses.
+It doesn't have to be a table. Take dominoes that are laid on the squares of a board. Each covers two neighbouring squares, and who finds no room loses. A domino overlaps its partner if it covers the square in the middle, or two squares that are opposite each other.
 
 | The board | The middle | Who can win by copying |
 |---|---|---|
-| 4 rows, 4 columns | a corner where four squares meet, and no domino lies evenly across it | the second person |
-| 4 rows, 5 columns | the line between two squares, and one domino lies evenly across it | the first person, who starts with this domino |
-| 3 rows, 3 columns | a whole square, and each domino on it gets in the way of its partner | nobody |
+| 4 rows, 4 columns | a corner where four squares meet. Opposite squares are never neighbours, so no domino overlaps its partner | the second person |
+| 4 rows, 5 columns | the line between two squares. Only the domino on these two is in its own way | the first person, who starts with this domino |
+| 3 rows, 3 columns | a whole square. Each domino that covers it overlaps its partner, and none lies evenly on the middle | nobody |
 
-![Figure 6. Three boards for dominoes. The dot is the middle of each board.](figs/06-en.svg)
+![Figure 6. Three boards for dominoes. The dot is the middle of each board. On the third board the dashed domino is the partner of the orange one, and both need the square in the middle.](figs/06-en.svg)
 
-In the last line the plan gives nothing. That doesn't mean that nobody can win, for somebody always can. On the board of 3 by 3 it is the second person, and on a board of 3 by 5 the first. Somebody has gone through all cases to find this out, and copying doesn't explain it.
+In the last line the plan gives nothing. That doesn't mean that nobody can win, for somebody always can. Somebody has gone through all cases. On the board of 3 by 3 it is the second person, and on a board of 3 by 5 the first. Copying doesn't explain it.
 
 A table with three equal sides gives nothing either. After half a turn it points the wrong way.
 
@@ -112,7 +112,7 @@ A table with three equal sides gives nothing either. After half a turn it points
 
 ![Figure 7. From the full saucers to the candle.](figs/07-en.svg)
 
-Counting the coins led nowhere, because there is no number to count. Copying led almost everywhere, and the one place where it failed was the best place for the first coin. A strip like the one for the pebbles would have needed more marks than anybody can write, and here it takes two sentences.
+Counting the coins led nowhere, because there is no number to count. Copying works for every coin that doesn't cover the middle, and the first coin keeps the middle covered from then on. A strip like the one for the pebbles would have needed more marks than anybody can write, and here two sentences are enough.
 
 Later somebody put out the candle, and the professor found a bar of chocolate in his coat. It had three rows and four columns, and one corner piece was bitter. Whoever eats that piece, the champion said, has lost. Alice turned the bar by half a turn. Now the bitter corner was on the other side. What do you do with a game that has no opposite?
 
@@ -124,16 +124,16 @@ Later somebody put out the candle, and the professor found a bar of chocolate in
 >
 > **Why the partner is allowed.** After each answer the coins look the same after half a turn about the middle. So a coin opposite a legal coin lies on the table and overlaps no old coin. It doesn't overlap the coin just laid either, because two opposite coins overlap only if both cover the middle, and the middle is taken.
 
-Look for a board that is unchanged by half a turn, and then for the moves that are in the way of their own partners. If no such move is possible, come second. If you can prevent all of them with one first move that is its own partner, come first. If neither is true, copying doesn't help, and the game needs another idea.
+Look for a board that is unchanged by half a turn, and then for the moves that overlap their own partners. If no such move is possible, come second. If you can prevent all of them with one first move that is its own partner, come first. If neither is true, copying doesn't help, and the game needs another idea.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | The number that fits | Three full saucers with 7, 4 and 3 coins | See that counting decides nothing |
-| Well paired | A sheet of glass that is turned by half a turn | What I keep true after each of my moves |
+| Balanced | A sheet of glass that is turned by half a turn | What I keep true after each of my moves |
 | The partner is free | Window and door | Always have an answer |
-| The exception | The place opposite the middle is the middle | Find the first coin |
+| The exception | A coin that covers the middle overlaps its own partner | Find the first coin |
 | The candlestick | The plan changes sides | See who is the one who answers |
 
 ## Think about it
