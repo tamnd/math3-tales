@@ -3,6 +3,7 @@ captains, sailors, the eraser, the ribbon and the money.
 
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet. k is a scale.
 No function has a word of a language in it."""
+# ruff: noqa: E501  (the drawings are long lines of SVG, as in the figs.py of each tale)
 from math import cos, pi, sin
 
 from landing import CREAM, DARK, GOLD, INK, WOOD
@@ -37,7 +38,7 @@ def machine(x, y, k=1.0, awake=False):
     """The night machine, 190 x 210 times k with its crank. (x, y) is the middle of its foot. Asleep it wears its nightcap."""
     teeth = ''.join(f'<rect x="-5" y="-36" width="10" height="12" rx="2" transform="rotate({i * 45})" fill="{BRASS}" stroke-width="1.6"/>' for i in range(8))
     g = '<path d="M-58 0 H-38 V-14 H-58 Z M38 0 H58 V-14 H38 Z" fill="#5b6a72"/>'
-    g += f'<path d="M-30 -150 L-52 -196 H52 L30 -150 Z" fill="{BRASS}"/><path d="M-52 -196 H52" stroke-width="5"/>' if awake else f'<path d="M-46 -146 Q-34 -196 22 -204 Q66 -206 82 -166 Q56 -186 46 -146 Z" fill="#7fa8c9"/><path d="M-52 -146 H52" stroke="#fff" stroke-width="13"/><path d="M-52 -153 H52 M-52 -139 H52" stroke-width="1.6"/><circle cx="83" cy="-160" r="10" fill="#fff"/>'
+    g += f'<path d="M-30 -150 L-52 -196 H52 L30 -150 Z" fill="{BRASS}"/><path d="M-52 -196 H52" stroke-width="5"/>' if awake else '<path d="M-46 -146 Q-34 -196 22 -204 Q66 -206 82 -166 Q56 -186 46 -146 Z" fill="#7fa8c9"/><path d="M-52 -146 H52" stroke="#fff" stroke-width="13"/><path d="M-52 -153 H52 M-52 -139 H52" stroke-width="1.6"/><circle cx="83" cy="-160" r="10" fill="#fff"/>'
     g += f'<rect x="-68" y="-140" width="136" height="128" rx="14" fill="{PAPER}" stroke-width="3"/><g transform="translate(26 -50)">{teeth}<circle r="27" fill="{BRASS}"/><circle r="9" fill="{CREAM}"/></g>'
     if awake:
         g += '<circle cx="-34" cy="-104" r="12" fill="#fff"/><circle cx="6" cy="-104" r="12" fill="#fff"/><circle cx="-32" cy="-102" r="4.5" fill="#2b2b2b"/><circle cx="8" cy="-102" r="4.5" fill="#2b2b2b"/>'

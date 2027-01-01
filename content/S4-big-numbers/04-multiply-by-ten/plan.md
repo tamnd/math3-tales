@@ -6,7 +6,7 @@ The guest is Yola, who makes the peppermints behind the door at step 200. A roll
 
 - First sight: a machine with a nightcap, and nine things on a table in the evening and in the morning.
 - Question: has the machine done anything? The hand changes each card for the next bigger one.
-- Sentence: "Each piece becomes the next bigger one." / "Mỗi món lớn lên một bậc."
+- Sentence: "Each piece becomes the next bigger one." / "Món nào cũng lớn lên một bậc."
 - Numbers: 36 to 360, 407 to 4070. The mistake is Alice's: she expects 4700.
 - Pictures: evening (how many things), morning (what has changed), one single and one roll (what lies there now), the places (which place is empty), the second evening (what will come), the second morning (where are the tins), the cat (why must he go out), the cards (what goes up).
 
@@ -22,7 +22,7 @@ The guest is Yola, who makes the peppermints behind the door at step 200. A roll
 
 - First sight: ten captains look into ten bags, and the shelf behind Oliver is nearly full.
 - Question: how can one share with ten and have so much left?
-- Sentence: "Each piece becomes the next smaller one." / "Mỗi món nhỏ đi một bậc."
+- Sentence: "Each piece becomes the next smaller one." / "Món nào cũng nhỏ đi một bậc."
 - Numbers: 4050 to 405, not 45. In each bag 360 were missing, and 3600 stood on the shelf. Then 4000 for a hundred boats: 40.
 - Pictures: the slip and the goods, the captains, the shelf after the sharing, a crate for ten (central), a roll for ten, the two bags, a hundred rowing boats, the small eraser, the cards at home.
 
