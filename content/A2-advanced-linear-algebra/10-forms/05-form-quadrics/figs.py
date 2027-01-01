@@ -37,26 +37,36 @@ def mix(a, b, t):
     return '#' + ''.join(f'{round(u + (v - u) * t):02x}' for u, v in zip(p, q, strict=True))
 
 
-def surface(s, g, ox, oy, unit, rise, rx=1.0, ry=1.0, n=14, high=1.0, flip=False):
+def surface(s, g, ox, oy, unit, rise, rx=1.0, ry=1.0, n=14, high=1.0, flip=False, turn=45, tilt=.6):
     """The floor z = g(x, y) over a rectangle, drawn from the back to the front."""
+    c0, s0 = cos(turn * pi / 180), sin(turn * pi / 180)
+
     def at(x, y):
         a, b = (y, -x) if flip else (x, y)
-        return ox + (a + b) * unit * .87, oy + (a - b) * unit * .42 - g(x, y) * rise
+        return ox + (a * c0 + b * s0) * unit * 1.23, oy + (a * s0 - b * c0) * unit * tilt - g(x, y) * rise
     dx, dy = 2 * rx / n, 2 * ry / n
     cells = [(-rx + i * dx, -ry + j * dy) for i in range(n) for j in range(n)]
-    for x, y in sorted(cells, key=lambda c: (c[1] + c[0]) if flip else (c[0] - c[1])):
+    for x, y in sorted(cells, key=lambda c: (c[1] * s0 + c[0] * c0) if flip else (c[0] * s0 - c[1] * c0)):
         t = max(0, min(1, g(x + dx / 2, y + dy / 2) / high / 2 + .5))
         fill = mix('#3f7fbf', '#f4efe6', 2 * t) if t < .5 else mix('#f4efe6', '#e58a2e', 2 * t - 1)
         s.poly([at(x, y), at(x + dx, y), at(x + dx, y + dy), at(x, y + dy)], fill, '#8a8a8a', .5)
     return at
 
 
+def beside(s, p, xs, ys, low, left, num):
+    """The numbers of a plane below and to the left of the curves."""
+    for x in xs:
+        s.text(p(x, 0)[0], low, num(x), size=14)
+    for y in ys:
+        s.text(left, p(0, y)[1] + 5, num(y), at='end', size=14)
+
+
 def floor(t, num):
     s = Sheet(700, 330)
 
     def at(x, y):
-        return 350 + 180 * x + 70 * y, 175 - 85 * y - 66 * f(x, y)
-    n, m, rx, ry = 30, 14, 1.5, .85
+        return 350 + 185 * x + 25 * y, 170 - 130 * y - 45 * f(x, y)
+    n, m, rx, ry = 30, 14, 1.45, .85
     for j in reversed(range(m)):
         for i in range(n):
             x, y, dx, dy = -rx + 2 * rx * i / n, -ry + 2 * ry * j / m, 2 * rx / n, 2 * ry / m
@@ -72,7 +82,8 @@ def floor(t, num):
 
 def cut(t, num):
     s = Sheet(700, 350)
-    p = s.plane(300, 175, 130, (-2, 2), (-1, 1), num=num)
+    p = s.plane(300, 165, 130, (-2, 2), (-1, 1), numbers=False)
+    beside(s, p, range(-2, 3), range(-1, 2), 325, 30, num)
 
     def line(g, a, b, colour, width):
         pts = [(a + (b - a) * k / 80) for k in range(81)]
@@ -119,7 +130,10 @@ def top(t, num):
 def twins(t, num):
     s = Sheet(700, 300)
     for ox, (name, g), word in zip((180, 520), FLAT, (t['stay'], t['go']), strict=True):
-        at = surface(s, g, ox, 158, 88, 36, high=1.4, flip=True)
+        at = surface(s, g, ox, 150, 88, 34, rx=.82, high=1.1, flip=True, turn=22, tilt=.8)
+        line = [at(.82 * k / 14, 0) for k in range(-14, 15)]
+        for p, q in zip(line, line[1:], strict=False):
+            s.line(*p, *q, INK, 3)
         x, y = at(0, 0)
         s.dot(x, y - 6, INK, 7)
         s.text(ox, 276, f'{name}: {word}', bold=True, size=17)
@@ -127,8 +141,9 @@ def twins(t, num):
 
 
 def shores(t, num):
-    s = Sheet(700, 370)
-    p = s.plane(350, 185, 120, (-2, 2), (-1, 1), num=num)
+    s = Sheet(700, 385)
+    p = s.plane(360, 180, 120, (-2, 2), (-1, 1), numbers=False)
+    beside(s, p, range(-2, 3), range(-1, 2), 375, 110, num)
 
     def y2(x, c):
         return c - x ** 4 + 2 * x * x
@@ -148,8 +163,9 @@ def shores(t, num):
             s.curve([p(x, -y) for x, y in pts], colour, width)
     for a, b in RESTS:
         s.dot(*p(a, b), INK, 5)
-    for x, c, word in ((1.0, 0, '0'), (1.0, -.7, '−0.7'), (0, .6, '0.6')):
-        q = p(x, sqrt(y2(x, c)))
+    for x, c, word, side in ((-1, -.9, '−0.9', 1), (1, -.7, '−0.7', 1), (-1, -.35, '−0.35', 1), (1, 0, '0', 1),
+                             (0, .25, '0.25', -1), (0, .6, '0.6', 1), (0, 1, '1', -1)):
+        q = p(x, side * sqrt(y2(x, c)))
         if num(.5) != '0.5':
             word = word.replace('.', ',')
         s.rect(q[0] - 19, q[1] - 9, 38, 18, 'white')

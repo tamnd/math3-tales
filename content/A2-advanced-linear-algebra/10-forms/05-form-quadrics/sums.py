@@ -51,7 +51,7 @@ if __name__ == '__main__':
         assert 12 * a * a - 4 == want == 2 * shifted(a)[2]
     assert [mixed(1, 0), mixed(0, 1), mixed(1, 1), mixed(1, -1)] == [1, 1, 5, -1]
     assert all(mixed(F(x), F(y)) == (x + F(3, 2) * y) ** 2 - F(5, 4) * y * y for x, y in product(range(-5, 6), repeat=2))
-    assert 1 * 1 - F(3, 2) ** 2 == F(-5, 4)
+    assert 1 * 1 - F(3, 2) ** 2 == F(-5, 4) and 2 * 2 - 3 * 3 == -5
     assert FLAT[0][1](F(1, 10), 0) == F(1, 10000) and FLAT[1][1](F(1, 10), 0) == -F(1, 10000)
     # the shifted floor
     for x, y in product(range(-5, 6), repeat=2):
