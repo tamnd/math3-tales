@@ -31,7 +31,7 @@ The story takes three weeks and one day. On the first Monday they count the book
 | 12.4 | If there are several solutions, the smallest one that is not negative is right | Each solution of the equations is an answer | The pond that never leads to the cake |
 | 12.5 Recurrence | Recurrent: a return for sure. Transient: the walk may stay away | On an endless street one gets lost | A moth between lamps |
 | 12.5 | On a street the return is sure. The proof goes through a street with an end | A fair walk drifts away | From one door away, the chance to reach N first is 1/N |
-| 12.5 | Return for sure is the same as an infinite mean number of visits | A sum of small numbers is finite | The sums for street, net and space |
+| 12.5 | Return for sure is the same as an infinite mean number of visits | A sum of small numbers is finite | The sums for street, net and space. The two coins for the net are in the notes |
 | 12.5 | In space the walk can get lost | One direction more changes nothing | The moth learns to go up and down |
 | 12.5 | A sure return can have an infinite mean time | If it is sure, one can wait for it | The moth on the street |
 | 12.6 The stationary law | Weights that one night does not change | The tiger stands still | Forty beans on five saucers |
@@ -42,8 +42,8 @@ The story takes three weeks and one day. On the first Monday they count the book
 | 12.7 | Two tigers that go on together after they meet | To compare two laws one must know both | Two paper tigers |
 | 12.7 | The start is forgotten if the chain can get everywhere and has no rhythm | Weights that stay are always the limit | Two tin tigers that never meet |
 | 12.7 | The law settles and the tiger does not | At the end the tiger lies down | The paper tiger goes on |
-| 12.8 The long run | The share of nights in a place goes to its weight, with chance 1 | A long book proves the weights | The book again |
-| 12.8 | Backward the long run obeys the same rule, if the traffic on each path is balanced | Backward means another rule | Two beans each way |
+| 12.8 The long run | The share of nights in a place goes to its weight, with chance 1. | A long book proves the weights | The book again |
+| 12.8 | Backward a walk that starts with the weights obeys the same rule, if the traffic on each path is balanced | Backward means another rule | Two beans each way |
 | 12.8 | To compare plans, take the nights on which the tiger is missed | Three different places catch more than one | 125 plans for three bowls. The best is garden, garden, garden with 11/15 |
 | 12.8 | The best plan depends on what one knows | The garden is always right | After a print at the tea house four plans with 20/27 are better than three times the garden with 19/27 (workshop) |
 | Workshop | A function of a chain need not be a chain | Less paper, same rule | A lazy clerk who writes only "tea house" or "elsewhere" |
@@ -60,5 +60,5 @@ The story takes three weeks and one day. On the first Monday they count the book
 | 12.5 | A moth that cannot find the lamp | Oliver walks by coin and comes back for supper | Do weights exist that stay? |
 | 12.6 | Rain and forty beans | A bean on the floor | How long does it matter that today the tiger was in the garden? |
 | 12.7 | A blank page in the book | Two paper tigers that hold paws | What can one do for a tiger that nobody sees, with nothing but five weights? |
-| 12.8 | Warm milk | White whiskers on the wrong face | Which plan is best after a print at the tea house? |
+| 12.8 | Warm milk, and a bet of Oliver | White whiskers on the wrong face | Which plan is best after a print at the tea house? |
 | Workshop | An order in ink | Oliver is right by 1/27, and Murloda lets him off one cup of 27 | Can one let the walk go a thousand times on paper? |

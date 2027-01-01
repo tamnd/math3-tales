@@ -135,7 +135,7 @@ Thế là thứ Năm, thứ Sáu và thứ Bảy, ngay trước chín giờ tố
 
 Sáng Chủ nhật, khoảng bảy giờ, sương hít vào một hơi thật sâu, lần đầu tiên sau mười hai ngày. Bà Murloda ghé mắt vào kính viễn vọng. Bà nhìn rất lâu. Rồi bà cho hai bạn nhỏ nhìn.
 
-Trong khu vườn, bên cạnh cái bát, Euclid đang ngồi. Euclid là con mèo của Alice và Oliver. Mấy tối nay hai bạn cứ tưởng nó ngủ dưới gầm bếp. Nó đen tuyền từ đầu đến đuôi, nhưng sáng nay râu nó trắng.
+Trong khu vườn, bên cạnh cái bát, Euclid đang ngồi. Đó là con mèo đen, hễ Alice và Oliver ở đâu là nó cũng có mặt ở đó. Mấy tối nay hai bạn cứ tưởng nó ngủ cạnh bếp lò. Sáng nay râu nó trắng.
 
 ![Hình 6. Sáng Chủ nhật trong khu vườn.](figs/06-vi.svg)
 

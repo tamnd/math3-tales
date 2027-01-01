@@ -44,7 +44,7 @@ Tales.start('three-bowls', (box, lang) => {
       else s += T(`Some plan is better. Your best one so far has ${num(100 * mine)} per cent.`, `Vẫn còn cách hơn. Cách tốt nhất bạn đã thử được ${num(100 * mine)} phần trăm.`);
     }
     else if (met < 0) s += T('What is your guess? Then press "Show the chance".', 'Bạn đoán bao nhiêu? Đoán rồi thì bấm "Xem xác suất".');
-    if (met >= 0) s += T(` Of 1,000 paper tigers ${met} came to a bowl on its evening. Such a count can easily be 30 away from the chance.`, ` Trong 1000 con cọp giấy, ${met} con gặp bát sữa. Con số đếm như thế dễ lệch chừng 30 con.`);
+    if (met >= 0) s += T(` Of 1,000 paper tigers ${met} came to a bowl on its evening. Such a count is often 15 away from the true number.`, ` Trong 1000 con cọp giấy, ${met} con gặp bát sữa. Con số đếm như thế hay lệch chừng 15 con so với số đúng.`);
     say.textContent = s;
   }
   const show = () => { draw(); tell(); };

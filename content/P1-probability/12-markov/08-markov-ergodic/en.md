@@ -135,7 +135,7 @@ So on Thursday, on Friday and on Saturday, just before nine, the dairyman put th
 
 On Sunday at about seven the fog drew one deep breath, for the first time in twelve days. Murloda put her eye to the telescope. She looked for a long time. Then she let the children look.
 
-In the garden, beside the bowl, sat Euclid. Euclid is the cat of Alice and Oliver. On all these evenings they had thought he was asleep under the stove. He is black all over, but this morning his whiskers were white.
+In the garden, beside the bowl, sat Euclid. He is the black cat who turns up wherever Alice and Oliver are. On all these evenings they had thought he was asleep under the stove. This morning his whiskers were white.
 
 ![Figure 6. Sunday morning in the garden.](figs/06-en.svg)
 

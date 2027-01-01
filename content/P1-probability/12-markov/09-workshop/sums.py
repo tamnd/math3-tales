@@ -1,5 +1,6 @@
 """The numbers of the workshop of chapter 12: three bowls after a print, two walks through a pack of cards, a coin with patience, and eight puzzles."""
 import random
+from collections import Counter
 from fractions import Fraction as F
 from itertools import product
 from math import comb
@@ -170,6 +171,7 @@ if __name__ == '__main__':
     print('all ten starts', all_ten)
     # the coin
     print('patience', {n: round(float(patience(n)), 2) for n in (4, 16, 64, 256, 1024)}, float(out_still(64)), twenty(), sum(n for n, _ in twenty()) / 20)
+    assert patience(4) == 3 and [round(float(out_still(n)), 2) for n in (16, 64, 256)] == [.2, .1, .05]
     row, mean = {0: F(1)}, F(0)                                        # the second way: let the walk run, home takes away
     for _ in range(64):
         mean += sum(row.values())
@@ -192,11 +194,14 @@ if __name__ == '__main__':
     one = {p: x for p, x in RULE['tea'].items() if p != 'tea'}
     then = night(one | {'tea': F(0)})
     assert sum(one.values()) == 1 and then['tea'] == F(19, 72)
+    assert [72 * then[p] for p in PLACES] == [28, 19, 3, 19, 3]
     later = night(then | {'tea': F(0)})['tea'] / (1 - then['tea'])
     assert later == F(11, 106)
     print('tea house again', float(F(19, 72)), float(later))
     for moves, corner, all_moves in ((KNIGHT, 2, 336), (KING, 3, 420), (ROOK, 14, 896)):
         rule = board(moves)
+        if moves is KNIGHT:
+            assert sorted(Counter(len(x) for x in rule.values()).items()) == [(2, 4), (3, 8), (4, 20), (6, 16), (8, 16)]
         assert len(rule[0, 0]) == corner and sum(len(x) for x in rule.values()) == all_moves and back(rule, (0, 0)) == F(all_moves, corner)
     assert (F(336, 2), F(420, 3), F(896, 14)) == (168, 140, 64)
     for n in (4, 10):

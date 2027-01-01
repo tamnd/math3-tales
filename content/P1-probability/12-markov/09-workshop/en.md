@@ -19,15 +19,17 @@ The dairyman sat down on the top step. They spent the whole day up there, with a
 
 In tale 12.8 nobody knew a print, and three evenings in the garden were the best of all 125 plans. Now the last print is at the tea house. So tonight the tiger is in the garden, at the kite loft or at the ferry, with the chance $\frac13$ each. *At which three places should the bowl stand, so that the tiger comes upon it at least once with the largest chance?* The places are fixed today, and the same place may be named again. Write down your plan and your guess for its chance before you go on.
 
-On a screen, choose three places and then press the first button. The second button lets 1,000 paper tigers walk by the rule and counts how many of them come upon a bowl. Such a count is an estimate: it can easily be 30 away from the true number. The page always begins its random numbers at the same point, so with the same plan your first count is the one that all other readers get, too.
+Begin on paper. Imagine 216 beans and lay 72 each on the garden, the kite loft and the ferry. On each evening the bowl takes the beans that lie at its place. Then the others walk through the night. From the garden one half stays, and one eighth goes to each other place. From every other place one third goes to the garden and one third to each of the two neighbours on the ring. With three bowls in the garden these are $72$, then $48$, then $32$ beans, together $152$ out of $216$, and $\frac{152}{216}=\frac{19}{27}\approx0.704$. There is a better plan. Which evening would you change?
 
 ::: {.play #three-bowls}
-![Figure 1. The paw marks the last print, and the numbers mark the bowls of the three evenings. The bar shows how likely it is that the tiger meets the first, the second or the third bowl first, if all three stand in the garden.](figs/01-en.svg)
+![Figure 1. The paw marks the last print, and the numbers mark the bowls of the three evenings, here all three in the garden. The coloured parts of the bar are the chances that the tiger comes upon a bowl for the first time on the first, on the second and on the third evening.](figs/01-en.svg)
 
-*On paper:* imagine 216 beans and lay 72 each on the garden, the kite loft and the ferry. On each evening the bowl takes the beans that lie at its place. Then the others walk through the night. From the garden one half stays, and one eighth goes to each other place. From every other place one third goes to the garden and one third to each of the two neighbours on the ring. With three bowls in the garden these are $72$, then $48$, then $32$ beans, together $152$ out of $216$, and $\frac{152}{216}=\frac{19}{27}\approx0.704$. There is a better plan. Which evening would you change?
+*On paper:* put the numbers 1, 2 and 3 on other places of the map, and count your 216 beans again.
 :::
 
-If you would rather see a tiger walk, take a button, a coin and a die. On the ring the die decides: with 1 or 2 the tiger goes to the garden, with 3 or 4 to one neighbour, with 5 or 6 to the other one. In the garden the coin decides: with heads the tiger stays. With tails throw the coin twice more, because the two throws have four results, one for each place on the ring. Let twenty tigers walk for three nights each and count how many of them come upon your bowls.
+On a screen you can choose the three places and see the chance at once. A second button lets 1,000 paper tigers walk by the rule and counts how many of them come upon a bowl. Such a count is an estimate. It is often 15 away from the true number, and only about once in 25 times more than 30. Each time the page is opened, its random numbers come in the same order. So with the same plan your first count is the one that all other readers get, too.
+
+If you would rather see a tiger walk with your own eyes, take a button, a coin and a die. On the ring the die decides: with 1 or 2 the tiger goes to the garden, with 3 or 4 to one neighbour, with 5 or 6 to the other one. In the garden the coin decides: with heads the tiger stays. With tails throw the coin twice more, because the two throws have four results, one for each place on the ring. Let twenty tigers walk for three nights each and count how many of them come upon your bowls.
 
 ### Second experiment: the forgetful pack of cards
 
@@ -69,30 +71,55 @@ In the picture fourteen of the twenty tries took no more than four throws. But o
 8. (Hard.) The dairyman climbs the tower every morning, sees the print, and may choose the place for the next evening anew. This morning the print was at the tea house. How large is now the best chance to meet the tiger in three evenings? Begin with a single evening, and then go on to two. What is all this climbing worth?
 
 ::: {.answers}
-**Answers.**
-
-1. Only (c) is true. (a) What comes tonight depends on where the tiger was last night, so the nights are not independent. (b) The chances come to rest, and the tiger does not. (d) The tin tiger has the period 2. Its weights stay, but one can tell from an even or an odd number of mornings at which doors it may be, and this is never forgotten.
-2. Tomorrow there is tea for sure, so in two days there is cocoa with $\frac13$ and tea with $\frac23$. In three days there is cocoa with $\frac23\cdot\frac13=\frac29$. The flows must be equal: one third of the tea mornings goes to cocoa, and all cocoa mornings go to tea. So tea has the weight $\frac34$ and cocoa $\frac14$, and from cocoa to cocoa it takes 4 mornings on average.
-3. After 1, 2, 4 and 7 streets. The numbers $8=3+5$, $9=3+3+3$ and $10=5+5$ are possible, and with one more round of 3 one gets to each later number. The period is 1, although he cannot be back after 1 street.
-4. No, it takes only 4 throws. Until the first heads there are 2 throws on average. From then on one waits for the first tails, and this takes 2 more. Another heads in between does no harm, while on the way to two heads each tails sends you back to the start.
-5. No. After "tea house, elsewhere" the tiger is in the garden, at the kite loft or at the ferry, with $\frac13$ each, and the tea house comes next with $\frac13\cdot\frac18+\frac13\cdot\frac13+\frac13\cdot\frac13=\frac{19}{72}\approx0.26$. After "tea house, elsewhere, elsewhere" it is often at the orchard, from where it cannot get to the tea house in one night. Then the chance is only $\frac{11}{106}\approx0.10$. So the word "elsewhere" is not enough, and the word before it matters as well.
-6. As with the villages, the weight of a field is the number of its moves divided by the sum over all fields. For the knight the sum is $4\cdot2+8\cdot3+20\cdot4+16\cdot6+16\cdot8=336$, and the corner has 2 moves. So he is back after $\frac{336}2=168$ moves on average. For the king the sum is $4\cdot3+24\cdot5+36\cdot8=420$, which gives $\frac{420}3=140$ moves. The rook has 14 moves from every field, so all 64 fields have the same weight, and it takes 64 moves.
-7. Count the ways again: each end has 1 way and each of the nine other lamps has 2, together 20. The weight of lamp 0 is $\frac1{20}$, so it takes 20 flights on average. With the numbers 0 to $N$ it is $2N$ flights. This grows without end when the street grows, and it fits tale 12.5: on the endless street the return is certain, and its mean time is infinite.
-8. With one evening left the best chance is $\frac12$ after a garden print and $\frac13$ after a print on the ring. With two evenings left it is $\frac12+\frac12\cdot\frac13=\frac23$ after a garden print, with the bowl in the garden. After a print on the ring the bowl goes to a neighbour. If it misses, the tiger is in the garden or at the other neighbour: $\frac13+\frac13\cdot\frac12+\frac13\cdot\frac13=\frac{11}{18}$. With the bowl in the garden it would be only $\frac13+\frac23\cdot\frac13=\frac59$. With three evenings, again with the bowl at a neighbour first: $\frac13+\frac13\cdot\frac23+\frac13\cdot\frac{11}{18}=\frac{41}{54}\approx0.759$. The best plan without climbing has $\frac{20}{27}=\frac{40}{54}$. So all the climbing is worth $\frac1{54}$.
+**Answers to the experiments.**
 
 *The three bowls.* There are four best plans, and all four have the chance $\frac{20}{27}\approx0.741$: kite loft, garden, garden; ferry, garden, garden; garden, tea house, garden; garden, orchard, garden. For the first one the bowl takes $72$, $60$ and $28$ of the 216 beans, for the third one $72$, $48$ and $40$. Tonight the garden is no better than the kite loft or the ferry. If the bowl stands at the kite loft tonight, it takes just as many beans, and it leaves the heap in the garden alone, of which one half will still be there tomorrow. After a garden print, or without any print, three times the garden is the only best plan, with $\frac79$ and $\frac{11}{15}$.
 
-*The cards.* A computer laid 10,000 rows. In 8,749 of them both beans stopped on the same card, so it is about 87 out of 100. This is an estimate, but with so many rows it is hardly ever more than one in a hundred away. A rough sum shows where such a number comes from. The 52 cards count 280 together, so a step is about 5.4 cards long, and a bean touches about one card out of 5.4. Each time the other bean lands, it misses the touched cards with a chance of about $1-\frac1{5.4}$. A bean makes about nine steps, and $\left(1-\frac1{5.4}\right)^9\approx0.16$. So they should meet in about 84 out of 100 rows. If jack, queen and king count 10, the steps are longer, and both beans touch fewer cards. Then the computer found only 6,896 out of 10,000. In the row of the picture the two beans meet on card 24 and stop on card 50. The beans that begin on the cards 2 to 10 do the same. Not every row does you this favour: for the computer all ten starts ended on the same card in 5,862 of its 10,000 rows.
+*The cards.* A computer laid 10,000 rows. In 8,749 of them both beans stopped on the same card, so it is about 87 out of 100. This is an estimate, but with so many rows it is hardly ever more than one in a hundred away.
+
+A rough sum shows where such a number comes from. The 52 cards count 280 together, so a step is about 5.4 cards long, and a bean touches about one card out of 5.4. Each time the other bean lands, it misses the touched cards with a chance of about $1-\frac1{5.4}$. A bean makes about nine steps, and $\left(1-\frac1{5.4}\right)^9\approx0.16$. So they should meet in about 84 out of 100 rows.
+
+If jack, queen and king count 10, the steps are longer, and both beans touch fewer cards. Then the computer found only 6,896 out of 10,000. In the row of the picture the two beans meet on card 24 and stop on card 50. The beans that begin on the cards 2 to 10 do the same. Not every row does you this favour: for the computer all ten starts ended on the same card in 5,862 of its 10,000 rows.
 
 ![Figure 4. The two walks through the row. From card 24 on they are one walk.](figs/04-en.svg)
 
-*The patience.* The mean gets about twice as large. The chances of tale 12.5 give the exact means:
+*The patience.* The mean gets about twice as large. Try it first with the patience 4. The first two throws are always made. In half of the tries the bean is at home after them, so the third and the fourth throw are made with the chance $\frac12$ each. The mean is $1+1+\frac12+\frac12=3$. In the same way one adds up, for each later throw, the chance that the bean is still out. We left that to a machine and rounded the means:
 
 | Stop after | 4 | 16 | 64 | 256 | 1,024 throws |
 |---|:---:|:---:|:---:|:---:|:---:|
 | mean number of throws | 3 | 6.3 | 12.7 | 25.5 | 51.1 |
 
-With the patience 64 about one try out of ten is not finished, and each of these counts 64 throws. That alone is about half of the mean. With more patience fewer tries are broken off, but each of them counts more. So the mean never comes to rest, and this is how one feels an infinite mean with a coin.
+Why twice? After 16 throws about $0.20$ of the tries are still out, after 64 about $0.10$, and after 256 about $0.05$. With four times as much patience only half as many tries last until the end, but each of them counts four times as many throws. And $\frac12\cdot4=2$. These tries make up about half of the mean, and the other half grows in the same way. So the mean never comes to rest, and this is how one feels an infinite mean with a coin.
+:::
+
+::: {.answers}
+**Answers to the puzzles.**
+
+1. Only (c) is true. (a) What comes tonight depends on where the tiger was last night, so the nights are not independent. (b) Even then it leaves the garden with the chance $\frac12$ each night, and a place on the ring for sure. (d) The tin tiger has the period 2. Its weights stay, but one can tell from an even or an odd number of mornings at which doors it may be, and this is never forgotten.
+2. Tomorrow there is tea for sure, so in two days there is cocoa with $\frac13$ and tea with $\frac23$. In three days there is cocoa with $\frac23\cdot\frac13=\frac29$. Now look for the weights that stay. For this, as much must go from tea to cocoa as from cocoa to tea. One third of the tea mornings goes to cocoa, and all cocoa mornings go to tea. So tea has the weight $\frac34$ and cocoa $\frac14$, and from cocoa to cocoa it takes 4 mornings on average.
+3. After 1, 2, 4 and 7 streets. The numbers $8=3+5$, $9=3+3+3$ and $10=5+5$ are possible, and with one more round of 3 one gets to each later number. The period is 1, although he cannot be back after 1 street.
+4. No, it takes only 4 throws. Until the first heads there are 2 throws on average. From then on one waits for the first tails, and this takes 2 more. Another heads in between does no harm, while on the way to two heads each tails sends you back to the start.
+5. No. After "tea house, elsewhere" the tiger is in the garden, at the kite loft or at the ferry, with $\frac13$ each, and the tea house comes next with $\frac13\cdot\frac18+\frac13\cdot\frac13+\frac13\cdot\frac13=\frac{19}{72}\approx0.26$. Now let it walk one night more, and imagine 72 such walks. Then 28 of them are in the garden, 3 at the kite loft, 19 in the orchard, 3 at the ferry and 19 at the tea house. If the clerk writes "elsewhere" again, the last 19 fall away, and 53 are left. Of these an eighth of the 28 and a third of the 3 and the 3 go to the tea house next, and from the orchard nobody can. That is $\frac{28}8+\frac33+\frac33=5.5$, and the chance is $\frac{5.5}{53}=\frac{11}{106}\approx0.10$. So the word "elsewhere" is not enough, and the word before it matters as well.
+6. As with the villages, the weight of a field is the number of its moves divided by the sum over all fields. For the knight one sorts the 64 fields by the number of their moves:
+
+    | Fields | corners | next to a corner on the edge | the rest of the edge, and the four fields diagonal to a corner | the rest of the second ring | the 16 in the middle |
+    |---|:---:|:---:|:---:|:---:|:---:|
+    | how many | 4 | 8 | 20 | 16 | 16 |
+    | moves from each | 2 | 3 | 4 | 6 | 8 |
+
+    The sum is $4\cdot2+8\cdot3+20\cdot4+16\cdot6+16\cdot8=336$, and the corner has 2 moves. So he is back after $\frac{336}2=168$ moves on average. The king has 3 moves from each of the 4 corners, 5 from each of the 24 other fields on the edge, and 8 from each of the 36 fields inside. This makes $12+120+288=420$, and it takes $\frac{420}3=140$ moves. The rook has 14 moves from every field, so all 64 fields have the same weight, and it takes 64 moves.
+7. Count the ways again: each end has 1 way and each of the nine other lamps has 2, together 20. The weight of lamp 0 is $\frac1{20}$, so it takes 20 flights on average. With the numbers 0 to $N$ it is $2N$ flights. This grows without end when the street grows, and it fits tale 12.5: on the endless street the return is certain, and its mean time is infinite.
+8. The table gives the best chance, if so many evenings are left and the last print is known.
+
+    | Evenings left | after a garden print | after a print on the ring |
+    |:---:|:---:|:---:|
+    | 1 | 1/2 | 1/3 |
+    | 2 | 2/3 | 11/18 |
+    | 3 | 29/36 | 41/54 ≈ 0.759 |
+
+    The first line is the rule of the tiger. For the second line, take a print on the ring. The bowl goes to a neighbour and meets the tiger with $\frac13$. If it misses, the tiger is in the garden or at the other neighbour, with $\frac13$ each, and the next print says which. Then the first line helps: $\frac13+\frac13\cdot\frac12+\frac13\cdot\frac13=\frac{11}{18}$. With the bowl in the garden it would be only $\frac13+\frac23\cdot\frac13=\frac59$. After a garden print the bowl stays in the garden: $\frac12+\frac12\cdot\frac13=\frac23$.
+
+    The third line comes from the second one in the same way. After our print at the tea house the bowl goes to a neighbour first: $\frac13+\frac13\cdot\frac23+\frac13\cdot\frac{11}{18}=\frac{41}{54}$. The best plan without climbing has $\frac{20}{27}=\frac{40}{54}$. So all the climbing is worth $\frac1{54}$.
 :::
 
 ## The notebook of the chapter
@@ -104,9 +131,9 @@ When it got dark, Alice copied the whole chapter on one page of the book of prin
 | 12.1 The book | What does the last print say? | A table with a row for each place | If one knows the present, the past adds nothing. The nights are still not independent |
 | 12.2 The benches | Where is it in $n$ nights? | The table times itself, $P^n$ | One adds over the place in between, and does not square each cell |
 | 12.3 The clock | Can it get everywhere, and when? | Classes, and the period | The period is the largest common divisor of all ways back, and not the shortest one |
-| 12.4 The teacher | How long does one wait? | One step, and then the mean of the times after it | With several solutions the smallest one from 0 upwards is right |
+| 12.4 The teacher | How long does one wait? | One step, and then the mean of the times after it | With several solutions the smallest one without negative numbers is right |
 | 12.5 The moth | Does it come back? | The mean number of returns | A certain return can have an infinite mean time |
-| 12.6 The beans | What does a night not change? | Five weights, $\pi P=\pi$ | With several closed classes there are many answers |
+| 12.6 The beans | What does a night not change? | Five weights, $\pi P=\pi$ | With several closed classes there are many such rows of weights |
 | 12.7 The fog | Is the start forgotten? | Two walks that go on together | It must be able to get everywhere, and it must have no rhythm |
 | 12.8 The milk | What does one long walk show? | The share of each place goes to its weight | The best plan depends on what one knows |
 
@@ -126,7 +153,7 @@ Under the table she wrote one sentence for all eight tales: look at where it sta
 |     The tiger comes and goes.
 |
 | So set the bowl where it comes most.
-|     If morning finds it white,
+|     Still full at morning light?
 | Remember that a chance is not
 |     A promise for tonight.
 :::
@@ -137,7 +164,7 @@ The dairyman wrote "kite loft, garden, garden" and blew on the ink. Oliver came 
 
 A little before nine they heard somebody on the stairs, who stopped to breathe at every tenth step. It was Bodmur, the keeper of the hotel. One of his guests stayed for a month and wanted to know whether in these thirty nights the tiger would be in the garden three times in a row. By now the whole breakfast room had bets on it.
 
-Alice began to think about a larger table, with a row for "in the garden for the second night". Bodmur shook his head. He did not want to calculate it, he said, he wanted to see it. Then he took a paper tiger from the shelf, stood it on the map at the tea house, and asked for the coin and the die.
+Alice began to think about a larger table, with a row for "in the garden for the second night". Bodmur shook his head. What he wanted was to see it. He took a paper tiger from the shelf, stood it on the map at the tea house, and asked for the coin and the die.
 
 ![Figure 5. The paper tiger on the map, with a coin and a die.](figs/05-en.svg)
 
