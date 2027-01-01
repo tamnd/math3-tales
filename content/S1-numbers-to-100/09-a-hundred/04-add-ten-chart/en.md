@@ -93,7 +93,9 @@ The last digit tells the **ones**, and it stays the same. The first digit tells 
 3. Another drop starts in box 45 and falls two floors. Where is it now? How much more is that?
 
 ::: {.answers}
-**Answers.** The cat sits on 16, because that is ten less than 26. 1. Box 68. 2. Box 62. 3. It is in box 65. That is ten and ten more, so twenty more.
+**Answers.** 1. Box 68. 2. Box 62. 3. It is in box 65. That is ten and ten more, so twenty more.
+
+**The cat.** He sits on 16, because that is ten less than 26.
 
 **The bucket.** The professor gets water. He hopes for a fish. He always does.
 :::

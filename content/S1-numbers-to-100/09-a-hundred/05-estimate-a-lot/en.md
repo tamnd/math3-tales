@@ -97,7 +97,9 @@ To find out about how many there are is to **estimate**. A good estimate is near
 3. Ten shells fit into Flora's loop. She lays the same loop round some boots. Will ten boots fit as well? What must she do?
 
 ::: {.answers}
-**Answers.** In the picture of the sky there are ten stars in the loop, and hundreds outside it. 1. Yes. 58 is very near 60. 2. About four tens, so about forty. One ten lies in the loop, and the rest would fill nearly three more loops. If you count, you find 38. 3. No, boots are much larger. She needs a longer string and a loop that holds ten boots, and then she can ask: how many tens?
+**Answers.** 1. Yes. 58 is very near 60. 2. About four tens, so about forty. One ten lies in the loop, and the rest would fill nearly three more loops. If you count, you find 38. 3. No, boots are much larger. She needs a longer string and a loop that holds ten boots, and then she can ask: how many tens?
+
+**The sky.** There are ten stars in the loop, and hundreds outside it.
 :::
 
 ## For the grown-up

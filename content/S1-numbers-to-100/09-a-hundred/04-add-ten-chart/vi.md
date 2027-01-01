@@ -98,7 +98,9 @@ Chữ số sau chỉ số **đơn vị**, chữ số này giữ nguyên. Chữ s
 3. Một giọt khác ở ngăn 45, rơi xuống hai tầng. Giờ giọt nước ở đâu? Thế là thêm bao nhiêu?
 
 ::: {.answers}
-**Trả lời.** Chú mèo ngồi che số 16, vì 26 bớt mười là 16. 1. Ngăn 68. 2. Ngăn 62. 3. Ngăn 65. Thêm mười rồi lại thêm mười, tức là thêm hai mươi.
+**Trả lời.** 1. Ngăn 68. 2. Ngăn 62. 3. Ngăn 65. Thêm mười rồi lại thêm mười, tức là thêm hai mươi.
+
+**Chú mèo.** Chú ngồi che số 16, vì 26 bớt mười là 16.
 
 **Cái xô.** Giáo sư hứng được nước. Ông mong có cá. Lúc nào ông chẳng mong có cá.
 :::

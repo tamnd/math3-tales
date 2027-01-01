@@ -100,7 +100,9 @@ Tìm xem có khoảng bao nhiêu mà không cần đếm hết, như thế gọi
 3. Vòng dây của cô Flora chứa được mười chiếc vỏ sò. Cô đem chính vòng ấy đặt quanh mấy chiếc ủng. Có vừa mười chiếc ủng không? Cô phải làm thế nào?
 
 ::: {.answers}
-**Trả lời.** Trong hình bầu trời, vòng dây ôm đúng mười ngôi sao, ngoài vòng thì có đến mấy trăm. 1. Tốt, vì 58 rất gần 60. 2. Khoảng bốn chục, tức là khoảng bốn mươi miếng. Một chục nằm trong vòng, chỗ còn lại được gần ba vòng nữa. Đếm ra thì có 38 miếng. 3. Không vừa, vì ủng to hơn vỏ sò nhiều. Cô phải lấy sợi dây dài hơn, làm một vòng chứa được mười chiếc ủng, rồi mới hỏi: có mấy chục?
+**Trả lời.** 1. Tốt, vì 58 rất gần 60. 2. Khoảng bốn chục, tức là khoảng bốn mươi miếng. Một chục nằm trong vòng, chỗ còn lại được gần ba vòng nữa. Đếm ra thì có 38 miếng. 3. Không vừa, vì ủng to hơn vỏ sò nhiều. Cô phải lấy sợi dây dài hơn, làm một vòng chứa được mười chiếc ủng, rồi mới hỏi: có mấy chục?
+
+**Bầu trời.** Vòng dây ôm đúng mười ngôi sao, ngoài vòng thì có đến mấy trăm.
 :::
 
 ## Dành cho người lớn
