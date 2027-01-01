@@ -3,7 +3,7 @@
 DAY holds what the slates say after each event of the tale. The digit at the right is the same all day.
 """
 import kit
-from landing import DARK, INK, WOOD, bundle, goose, guest, meadow, shed
+from landing import CREAM, DARK, INK, WOOD, bundle, goose, guest, meadow, reed, shed
 from sheet import Sheet, both
 
 START, MOVES = (4, 3), (2, 2, -4)                         # bundles that come in and go out
@@ -38,8 +38,16 @@ def web(s, x, y, rings):
     return cx, cy
 
 
+def sign(s, x, y, k):
+    """The boards over the doors: a bundle at the left and one reed at the right. (x, y) and k are those of the shed."""
+    for a, thing in ((106, bundle(x + 106 * k, y - 217 * k, .46 * k)), (294, reed(x + 294 * k, y - 220 * k, .56 * k))):
+        s.rect(x + (a - 40) * k, y - 294 * k, 80 * k, 82 * k, CREAM, DARK, 2.5, r=6)
+        s.add(thing)
+
+
 def slates(s, x, y, tens, ones, rings=(), insect=False, sits=True):
     shed(s, x, y, tens, ones, k=K)
+    sign(s, x, y, K)
     if rings:
         cx, cy = web(s, x, y, rings)
         if insect:
@@ -61,11 +69,11 @@ def cart(s, x, y, n, k=.62):
 FULL = (.22, .4, .58, .76, .92)
 TEXT = {
     'en': dict(breakfast='The reed shed with a 4 on the left slate and a 3 on the right slate. A spider hangs on a thread before the right door', two='Benno brings two bundles on a cart to the left door. The spider has pulled threads across the right door',
-               chalk='Oliver holds up the chalk before the right door. The web covers the whole door, and the spider sits under the 3', more='Two more bundles stand on the cart. The left slate is wiped clean, and a fly hangs in the web on the right door',
-               leave='In the evening four bundles stand on the cart, and a goose walks behind it. The left slate is wiped clean, and the right slate says 3', home='Two bundles of straws lie on a table, and beside them a sheet of paper with a drawn web and the number 6'),
+               chalk='Alice and Oliver stand before the right door, and Oliver holds up the chalk. The web covers the whole door, and the spider sits under the 3', more='Two more bundles stand on the cart. The left slate says 6, the right slate says 3, and a fly hangs in the web on the right door',
+               leave='In the evening four bundles stand on the cart, and a goose walks behind it. The left slate says 8, and the right slate says 3', home='Two bundles of straws lie on a table, and beside them a sheet of paper with a drawn web and the number 6'),
     'vi': dict(breakfast='Kho sậy, bảng bên trái ghi số 4, bảng bên phải ghi số 3. Một cô nhện buông tơ trước cửa bên phải', two='Bác Benno đẩy xe chở hai bó sậy tới cửa trái. Nhện đã chăng mấy sợi tơ ngang cửa phải',
-               chalk='Oliver giơ viên phấn trước cửa phải. Mạng nhện phủ kín cửa, nhện ngồi dưới số 3', more='Trên xe lại có hai bó sậy. Bảng bên trái đã lau sạch, trên mạng nhện ở cửa phải có một con ruồi',
-               leave='Buổi chiều, bốn bó sậy nằm trên xe, một cô ngỗng đi theo sau. Bảng bên trái đã lau sạch, bảng bên phải ghi số 3', home='Hai bó ống hút nằm trên bàn, bên cạnh là tờ giấy vẽ mạng nhện và số 6'),
+               chalk='Alice và Oliver đứng trước cửa phải, Oliver giơ viên phấn. Mạng nhện phủ kín cửa, nhện ngồi dưới số 3', more='Trên xe lại có hai bó sậy. Bảng bên trái ghi số 6, bảng bên phải ghi số 3, trên mạng nhện ở cửa phải có một con ruồi',
+               leave='Buổi chiều, bốn bó sậy nằm trên xe, một cô ngỗng đi theo sau. Bảng bên trái ghi số 8, bảng bên phải ghi số 3', home='Hai bó ống hút nằm trên bàn, bên cạnh là tờ giấy vẽ mạng nhện và số 6'),
 }
 
 
@@ -91,25 +99,25 @@ def draw(lang, t, num):
     s = Sheet(700, 430)
     meadow(s)
     slates(s, 30, y, *DAY[0], rings=FULL)
-    s.add(kit.person('oliver', 606, 404, 1.65, -1, 38))
-    s.rect(546, 262, 6, 17, '#fffdf7', INK, 1, r=2)
+    s.add(kit.person('alice', 540, 408, 1.5, -1, 12), kit.person('oliver', 650, 408, 1.5, -1, 38))
+    s.rect(596, 280, 6, 17, '#fffdf7', INK, 1, r=2)
     s.save('03', lang, t['chalk'])
 
-    # 4: two more bundles
+    # 4: two more bundles, and the slates still show the first two
     s = Sheet(700, 430)
     meadow(s)
-    slates(s, x + 34, y, '', DAY[2][1], rings=FULL, insect=True)
+    slates(s, x + 34, y, *DAY[1], rings=FULL, insect=True)
     cart(s, 92, 414, MOVES[1], .68)
     s.add(guest('benno', 46, 414, 1.3, 1, -30))
     s.save('04', lang, t['more'])
 
-    # 5: four bundles leave in the evening
+    # 5: four bundles leave in the evening, before the chalk has come
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#f7d9b0')
     s.dot(96, 96, '#f0a04b', 30)
     s.rect(0, 118, 700, 20, '#d9a98c')
     s.path('M0 128 Q175 106 350 126 T700 122 V430 H0 Z', fill='#a9b585')
-    slates(s, x + 34, y, '', DAY[3][1], rings=FULL, insect=True)
+    slates(s, x + 34, y, *DAY[2], rings=FULL, insect=True)
     wide = cart(s, 20, 422, -MOVES[2], .52)
     s.add(goose(20 + wide + 46, 426, 1.15, -1))
     s.save('05', lang, t['leave'])

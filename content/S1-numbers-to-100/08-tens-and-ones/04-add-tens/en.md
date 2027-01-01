@@ -9,7 +9,9 @@ The spider looks at both doors of the reed shed, and then she takes the right on
 
 It is a good choice. Behind the left door lie the bundles of ten, and that door goes open and shut, open and shut. Behind the right door lie only a few loose reeds. Nobody has wanted one since breakfast.
 
-![What is behind the left door? What is behind the right one?](figs/01-en.svg)
+Forty-three reeds are in the shed, and the slates say so.
+
+![How many bundles are behind the left door? How many loose reeds are behind the right one?](figs/01-en.svg)
 
 She lets herself down on a thread and begins to work.
 
@@ -58,8 +60,8 @@ Four at the left, three at the right. That is just what they said at breakfast.
 ::: {.verse}
 **The Spider's Day**
 
-| Two bundles went in, and then two more.
-| The spider sat still on the other door.
+| In at the left went two, and two more.
+| The spider sat still on the right-hand door.
 | Four bundles went out at the end of the day.
 | The three on the slate did not go away.
 :::
@@ -70,11 +72,11 @@ Then he says that the tip can wait until tomorrow.
 
 ## Now you
 
-You need about forty straws or pieces of dry spaghetti, some rubber bands, a sheet of paper and a pencil. Play with somebody else.
+You need about forty straws or pencils, some rubber bands, a sheet of paper and a pencil. Play with somebody else.
 
 ![How many straws are on this table? Some of them have a spider on top.](figs/06-en.svg)
 
-1. Tie three bundles of ten. Lay two of them on the table, and keep one.
+1. Tie three bundles of ten. An adult can help with the bands. Lay two of them on the table, and keep one.
 2. Lay six loose straws beside them. Draw a web on the paper, write a 6 on it, and lay it over the loose straws. Say how many straws there are.
 3. Shut your eyes. The other one brings a bundle or takes bundles away. Open your eyes, and say the new number. Then change places.
 
@@ -90,19 +92,19 @@ To **add tens**, count the bundles on: 43 + 20 = 63, and 63 + 20 = 83. To take t
 
 ## Think about it
 
-1. There are 25 reeds in a shed. Benno brings three bundles. How many reeds are there now?
-2. Oliver wanted to write a five at the right, and that makes 45. What would Benno have to bring, so that 43 turns into 45? What would the spider say to that?
+1. There are 24 reeds in a shed. Benno brings three bundles. How many reeds are there now?
+2. Oliver nearly wrote 45. What would Benno have to bring to make 45 out of 43? What would the spider say to that?
 3. What if the spider had taken the left door? There are three loose reeds in the shed, and more of them come in at the right door, one at a time. How many can come before somebody has to disturb her?
 
 ::: {.answers}
-**Answers.** 1. 55. Two bundles and three bundles are five bundles, and the five loose reeds stay. 2. Two loose reeds. They must go in at the right door, straight through her web. 3. Six. Then there are nine loose reeds. With one more there are ten, and ten reeds are a bundle. The bundle belongs behind the left door.
+**Answers.** 1. 54. Two bundles and three bundles are five bundles, and the four loose reeds stay. 2. Two loose reeds. They must go in at the right door, straight through her web. 3. Six. Then there are nine loose reeds. With one more there are ten, and ten reeds are a bundle. The bundle belongs behind the left door. On the table in the picture there are 26 straws. If all the bundles go away, 6 are left.
 :::
 
 ## For the grown-up
 
-**The idea.** Twenty more means two more tens, and the ones have no part in it. So 43 + 20 is as short as 4 + 2, if you know which digit to touch. Later your child will add 43 + 25 in two steps: first the tens, then the ones.
+**The idea.** Twenty more means two more tens, and the ones have no part in it. So 43 + 20 is as short as 4 + 2, if you know which digit to touch. This holds as long as the sum stays below 100: 83 + 20 is 103, and the ones are still 3, but now there is a third digit. Later your child will add 43 + 25 in two steps: first the tens, then the ones.
 
-**If it goes wrong.** A child may say that 43 + 20 is 45. It has added the 2 to the wrong digit. Ask: "Did two straws come, or two bundles?" Then let the child put them down. Another child counts on by ones from 43 to 63. That is right, and it is long. Lay out the two bundles and count ten at a time: 53, 63.
+**If it goes wrong.** Your child may say that 43 + 20 is 45. The 2 has gone to the wrong digit. Ask: "Did two straws come, or two bundles?" Then let the child put them down. Another child counts on by ones from 43 to 63. That is right, and it is long. Lay out the two bundles and count ten at a time: 53, 63.
 
 **Tomorrow.** Open a book at any page below 50. Ask which page it will be after ten more pages, and after another ten. Then turn the pages and look which digit has changed.
 
