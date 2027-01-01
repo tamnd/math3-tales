@@ -8,9 +8,9 @@ from sums import CUBE, KEYS, TWIN, I, at, divide, readings
 WOOD, IRON = '#e2c79f', '#c9c4ba'
 TEXT = {
     'en': dict(store='the store V', locks=('p(1) = 0', 'p(2) = 0', 'p(3) = 0'), keys=('first key', 'second key', 'third key'),
-               subs=('plane', 'line', 'point 0'), codim='codimension', dim='dimension', all='all of V', lock='lock', less='keeps back 1',
-               passed=('first lock passed', 'two locks passed', 'three locks passed'), times='times x',
-               road=[('Shelves', 'endless less endless'), ('Three locks', 'codimension 3'), ('Independent', 'what a lock costs'),
+               subs=('plane', 'line', 'point 0'), codim='codimension', dim='dimension', all='all of V', lock='lock', less='takes away 1',
+               passed=('first lock passed', 'two locks passed', 'three locks passed'), times='times x', square='2x, from (1 + x)²',
+               road=[('Shelves', 'endless less endless'), ('Three locks', 'codimension 3'), ('Independent', 'lock 4 turns by itself'),
                      ('One by one', '1 + 1 + 1 = 3'), ('Remainder', 'a name for the coset'), ('x² and −1', 'one shadow')],
                titles=['A long row of shelves with the recipes 1, x, x², x³ and so on, and a door with three locks',
                        'Three curves of degree 2. Each has the value 1 at one of the places 1, 2, 3 and the value 0 at the two others',
@@ -20,9 +20,9 @@ TEXT = {
                        'The plane of the remainders a + bx with the points 1, x, −1 and −x, and the points 1 + x and 2x',
                        'Six steps from the shelves to a number with the square −1']),
     'vi': dict(store='gian kho V', locks=('p(1) = 0', 'p(2) = 0', 'p(3) = 0'), keys=('chìa thứ nhất', 'chìa thứ hai', 'chìa thứ ba'),
-               subs=('mặt phẳng', 'đường thẳng', 'điểm 0'), codim='đối chiều', dim='số chiều', all='cả V', lock='ổ khóa', less='giữ lại 1',
-               passed=('qua ổ thứ nhất', 'qua hai ổ', 'qua cả ba ổ'), times='nhân x',
-               road=[('Dãy kệ', 'vô tận trừ vô tận'), ('Ba ổ khóa', 'đối chiều 3'), ('Độc lập', 'giá của một ổ khóa'),
+               subs=('mặt phẳng', 'đường thẳng', 'điểm 0'), codim='đối chiều', dim='số chiều', all='cả V', lock='ổ khóa', less='lấy mất 1',
+               passed=('qua ổ thứ nhất', 'qua hai ổ', 'qua cả ba ổ'), times='nhân x', square='2x, từ (1 + x)²',
+               road=[('Dãy kệ', 'vô tận trừ vô tận'), ('Ba ổ khóa', 'đối chiều 3'), ('Độc lập', 'ổ thứ tư tự quay'),
                      ('Từng ổ một', '1 + 1 + 1 = 3'), ('Phần dư', 'tên của lớp kề'), ('x² và −1', 'chung một bóng')],
                titles=['Một dãy kệ dài với các công thức 1, x, x², x³ và cứ thế, cùng một cánh cửa có ba ổ khóa',
                        'Ba đường cong bậc 2. Mỗi đường có giá trị 1 tại một trong ba chỗ 1, 2, 3 và giá trị 0 tại hai chỗ kia',
@@ -160,7 +160,7 @@ def turn(t, num):
         s.dot(*p(x, y), INK, 8)
         s.text(p(x, y)[0] + dx, p(x, y)[1] + dy, words[k], size=19, bold=True)
     s.text(p(-1, 1)[0] - 4, p(-1, 1)[1] + 6, t['times'], BLUE, 'end', 16, bold=True)
-    for (x, y), word in (((1, 1), '1 + x'), ((0, 2), '(1 + x)² = 2x')):
+    for (x, y), word in (((1, 1), '1 + x'), ((0, 2), t['square'])):
         s.dot(*p(x, y), ORANGE, 8)
         s.text(p(x, y)[0] + 16, p(x, y)[1] - 10, word, at='start', size=18, bold=True)
     s.add(person('alice', 620, 400, .85, -1))

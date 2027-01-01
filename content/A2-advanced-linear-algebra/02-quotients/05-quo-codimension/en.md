@@ -9,11 +9,11 @@ Three locks on a door, and behind it still no end of room.
 
 This was the store of the boiler gallery, in which all recipes for the fire stand. A recipe is a sum of powers of $x$ with numbers in front, a polynomial, and it says how high the fire should be at $x$ o'clock. On the first shelf stands the recipe $1$, on the next $x$, then $x^2$, then $x^3$, and so on without a last shelf. All other recipes are mixed from these. So the space $V$ of all recipes has no finite dimension.
 
-At one, at two and at three o'clock Gessolk the stoker drinks her tea, and then she wants no fire at all. Therefore the door has three locks. The first turns only for a recipe $p$ with $p(1)=0$, the second needs $p(2)=0$, and the third needs $p(3)=0$. What may pass through the door all three times is a subspace $W$ of $V$. The recipe $(x-1)(x-2)(x-3)$ passes. So does this recipe times $x$, times $x^2$, and so on. $W$ has no finite dimension either.
+At one, at two and at three o'clock Gessolk the stoker drinks her tea, and then she wants no fire at all. Therefore the door has three locks. The first turns only for a recipe $p$ with $p(1)=0$, the second needs $p(2)=0$, and the third needs $p(3)=0$. The recipes that turn all three locks form a subspace $W$ of $V$. The recipe $(x-1)(x-2)(x-3)$ passes. So does this recipe times $x$, times $x^2$, and so on. $W$ has no finite dimension either.
 
 ![Figure 1. The store and its door. The shelves go on without an end, and the door has three locks.](figs/01-en.svg)
 
-Oliver wanted to know how much the three locks keep back. He began to count the shelves with chalk. How much is endless less endless?
+Oliver wanted to know how much the three locks take away. He began to count the shelves with chalk. How much is endless less endless?
 
 ## A subtraction with three results
 
@@ -35,7 +35,7 @@ Two recipes $p$ and $q$ differ by a recipe of $W$ exactly when $p-q$ is $0$ at $
 
 $$T(p)=(p(1),\,p(2),\,p(3)).$$
 
-It takes a recipe to three readings, and its kernel is $W$. The theorem of Wednesday says that $V/W$ is a copy of the image of $T$. Which triples are reached? Here the three keys help that had fallen out of Gessolk's apron. Each key has a recipe engraved on it, and each one sticks in exactly one lock.
+It takes a recipe to three readings, and its kernel is $W$. The theorem of Wednesday says that $V/W$ is a copy of the image of $T$. Which triples are reached? Here the three keys help that had fallen out of Gessolk's apron. Each key has a recipe engraved on it. Its value is $1$ at one lock and $0$ at the two others. So it turns two locks and sticks in one.
 
 | Key | Recipe | At 1 | At 2 | At 3 |
 |---|---|---:|---:|---:|
@@ -45,13 +45,13 @@ It takes a recipe to three readings, and its kernel is $W$. The theorem of Wedne
 
 ![Figure 2. The three keys as curves. Each has the height 1 at one of the three places and the height 0 at the two others.](figs/02-en.svg)
 
-With these keys one gets every triple $(a,b,c)$: one takes the first key $a$ times, the second $b$ times and the third $c$ times, and adds. So the image is all of $\mathbb R^3$, and $V/W\cong\mathbb R^3$. The three locks keep back three dimensions.
+With these keys one gets every triple $(a,b,c)$: one takes the first key $a$ times, the second $b$ times and the third $c$ times, and adds. So the image is all of $\mathbb R^3$, and $V/W\cong\mathbb R^3$. The three locks take away three dimensions.
 
 This number is the **codimension** of $W$ in $V$:
 
 $$\operatorname{codim}W=\dim V/W$$
 
-The dimension says how large $W$ is. The codimension says how much is missing from $W$ to the whole of $V$. Here the first number is not finite, and the second is 3.
+It says how much is missing from $W$ to the whole of $V$. Here the dimension of $W$ is not finite, and the codimension is 3.
 
 ::: {.verse}
 **Forty-One**
@@ -75,15 +75,17 @@ In a space of finite dimension the new word is quickly explained, because there 
 
 A plane is given by one equation, a line by two, the point by three. Does each equation cost one dimension? Oliver, now in love with locks, put a fourth one on the door. It asks for $p(1)+p(2)=0$. But whoever has passed the first two locks has $p(1)=0$ and $p(2)=0$, so the fourth turns by itself. It costs nothing. If he had asked for $p(4)=0$, it would have cost one more: $(x-1)(x-2)(x-3)$ passes the old locks and has the value $3\cdot2\cdot1=6$ at $4$.
 
-So the codimension counts the **independent** conditions, those that do not follow from the others. Three independent conditions together are a linear map onto $\mathbb R^3$, as we saw. It also works in the other direction. Let $W$ have the codimension $k$ in a space over the field $F$. Then $V/W$ has a basis of $k$ vectors, and with its help each coset becomes a list of $k$ numbers. So the quotient map becomes a map from $V$ onto $F^k$ with the kernel $W$. Each of the $k$ numbers gives one equation "this number is $0$". A subspace of codimension $k$ is what $k$ independent linear equations leave over, however large $V$ is. With one equation, so with codimension 1, the subspace is called a **hyperplane**.
+So before one counts, one has to drop a condition that follows from the others. Then one looks at those that remain and drops again, one at a time, until none follows from the rest. What is left are **independent** conditions, and the codimension is their number.
 
-One may also go through the locks one after the other. Let $W_1$ be the recipes that pass the first lock, $W_2$ those that pass the first two, and $W_3=W$. The first lock reads one number, $p(1)$, and so it keeps back one dimension of $V$. The second reads $p(2)$, which can still be any number on $W_1$, as multiples of the second key show. It keeps back one dimension of $W_1$. The third keeps back one of $W_2$ in the same way.
+Why? Take three of them. Together they are a linear map to $\mathbb R^3$. If this map did not reach every triple, its image would be a smaller subspace, and all its triples would obey one equation, for example $c=a+b$. Then the third condition would follow from the first two. So three independent conditions reach all of $\mathbb R^3$, as our locks do with the help of the keys. It also works in the other direction. Let $W$ have the codimension $k$ in a space over the field $F$. Then $V/W$ has a basis of $k$ vectors, and with its help each coset becomes a list of $k$ numbers. So the quotient map becomes a map from $V$ onto $F^k$ with the kernel $W$. Each of the $k$ numbers gives one equation "this number is $0$". A subspace of codimension $k$ is what $k$ independent linear equations leave over, however large $V$ is. With one equation, so with codimension 1, the subspace is called a **hyperplane**.
+
+One may also go through the locks one after the other. Let $W_1$ be the recipes that pass the first lock, $W_2$ those that pass the first two, and $W_3=W$. The first lock reads one number, $p(1)$, and so it takes away one dimension of $V$. The second reads $p(2)$, which can still be any number on $W_1$, as multiples of the second key show. It takes away one dimension of $W_1$. The third takes away one of $W_2$ in the same way.
 
 ![Figure 4. Four spaces, one inside the other. Each lock takes one dimension away, although each of the spaces is endless.](figs/04-en.svg)
 
-The sum $1+1+1=3$ is no accident. Take any chain $U\subseteq W\subseteq V$. Yesterday's theorem says $(V/U)/(W/U)\cong V/W$. So $\dim V/U$ is $\dim V/W$ and $\dim W/U$ together. Codimensions along a chain add up.
+The same holds for any chain $U\subseteq W\subseteq V$. Yesterday's theorem says $(V/U)/(W/U)\cong V/W$. So $\dim V/U$ is $\dim V/W$ and $\dim W/U$ together. Codimensions along a chain add up.
 
-And they can be endless themselves. The recipes with even powers alone form a subspace, and a mixture of the shelves $x,x^3,x^5,\dots$ lies in it only if it is $0$. So these shelves have independent cosets, endlessly many. No finite number of locks describes this subspace.
+A codimension can also be endless itself. The recipes with even powers alone form a subspace, and a mixture of the shelves $x,x^3,x^5,\dots$ lies in it only if it is $0$. So these shelves have independent cosets, endlessly many. No finite number of locks describes this subspace.
 
 ## The remainder is a name
 
@@ -97,13 +99,21 @@ $$x^3-(6x^2-11x+6)=(x-1)(x-2)(x-3)$$
 
 ![Figure 5. The curve of x³ and the curve of 6x² − 11x + 6. They meet at 1, 2 and 3. Between 1 and 3 they run almost together, and outside they part.](figs/05-en.svg)
 
-You have done this at school with numbers. $17$ divided by $5$ is $3$ with the remainder $2$. Here $x^3$, divided by $m=(x-1)(x-2)(x-3)$, is $1$ with the remainder $6x^2-11x+6$. Each recipe $p$ can be divided by $m$ in this way:
+You have done this at school with numbers. $17$ divided by $5$ is $3$ with the remainder $2$. Here $x^3$, divided by $m=(x-1)(x-2)(x-3)$, is $1$ with the remainder $6x^2-11x+6$. For $x^4$ it takes two steps. The highest power goes first. Written out, $m$ is $x^3-6x^2+11x-6$.
+
+| Step | Take away | What is left |
+|---|---|---|
+| Start | nothing | $x^4$ |
+| First | $x\cdot m=x^4-6x^3+11x^2-6x$ | $6x^3-11x^2+6x$ |
+| Second | $6\cdot m=6x^3-36x^2+66x-36$ | $25x^2-60x+36$ |
+
+Now no power from $x^3$ on is left, and $25x^2-60x+36$ is the remainder. Its values at $1$, $2$, $3$ are $1$, $16$, $81$, as for $x^4$. Each recipe $p$ can be divided by $m$ in this way:
 
 $$p=g\cdot m+r,\qquad r=a+bx+cx^2$$
 
-One takes away multiples of $m$ until the power $x^3$ and all higher ones are gone. The part $g\cdot m$ passes all locks, so $p$ and its remainder $r$ lie in the same coset. And each coset has only one such $r$. For the difference of two would be $0$ at three places, and a curve $a+bx+cx^2$ that is not $0$ throughout meets the floor at most twice. So the remainder is a name for the coset, and it consists of three numbers $a,b,c$. This is the 3 once more.
+The part $g\cdot m$ passes all locks, so $p$ and its remainder $r$ lie in the same coset. And each coset has only one such $r$. For the difference of two would be $0$ at three places, and a curve $a+bx+cx^2$ that is not $0$ throughout meets the $x$-axis at most twice. So the remainder is a name for the coset, and it consists of three numbers $a,b,c$. This is the codimension 3 once more.
 
-Now we can leave out the locks. Let $F$ be any field, and $m$ a polynomial of degree $d\ge1$ with numbers from $F$. We agree not to see the multiples of $m$. They form a subspace, written $(m)$. A remainder has the powers $1,x,\dots,x^{d-1}$, so it has $d$ numbers. No other remainder lies in its coset: the difference would be a multiple of $m$ with a degree below $d$, and only $0$ is that. So
+A lock needs a place where $m$ is $0$. The division needs no such place, and so we can now leave out the locks. Let $F$ be any field, and $m$ a polynomial of degree $d\ge1$ with numbers from $F$. We agree not to see the multiples of $m$. They form a subspace, written $(m)$. A remainder has the powers $1,x,\dots,x^{d-1}$, so it has $d$ numbers. No other remainder lies in its coset: the difference would be a multiple of $m$ with a degree below $d$, and only $0$ is that. So
 
 $$\operatorname{codim}(m)=\dim F[x]/(m)=d,$$
 
@@ -120,11 +130,11 @@ What does one gain without locks? Take $m=x^2+1$ over the real numbers. It is no
 | $x^4$ | $x^2\cdot x^2$, so $(-1)(-1)$ | $1$ |
 | $(1+x)^2$ | $1+2x+x^2$, so $1+2x-1$ | $2x$ |
 
-Here we have multiplied cosets. May one do this? Two people ask. One takes $p$, the other $p+g\cdot m$. Times $q$ this gives $pq$ and $pq+gq\cdot m$. The difference is again a multiple of $m$, so both get the same coset.
+Here we have multiplied cosets. May one do this? Two people ask. One takes $p$ and $q$, the other $p+g\cdot m$ and $q+h\cdot m$. The products are $pq$ and $pq+(ph+gq+gh\cdot m)\cdot m$. The difference is again a multiple of $m$, so both get the same coset.
 
-![Figure 6. The remainders a + bx as points. Multiplying by x turns 1 into x, then into −1, then into −x, and back to 1.](figs/06-en.svg)
+![Figure 6. The remainders a + bx as points. Multiplying by x turns 1 into x, then into −1, then into −x, and back to 1. The recipe (1 + x)² has the remainder 2x, so it lands on this point.](figs/06-en.svg)
 
-Perhaps you know the letter $i$, with $i^2=-1$, and were told to believe in it. The coset of $x$ does what $i$ does. $\mathbb R[x]/(x^2+1)$ is a copy of the complex numbers. Nobody has to believe in anything. One only agrees which difference one does not see.
+Perhaps you know the letter $i$, with $i^2=-1$, and were told to believe in it. The coset of $x$ does what $i$ does. Each remainder $a+bx$ stands for the number $a+bi$, and no complex number is left out. One adds and multiplies both kinds by the same rules, with $-1$ for $x^2$ and for $i^2$. So $\mathbb R[x]/(x^2+1)$ is a copy of the complex numbers. To build them, we only had to agree not to see the multiples of $x^2+1$.
 
 ## The road so far
 
@@ -163,7 +173,7 @@ Here $V$ is a vector space over the field $F$, with finite dimension or without.
 3. Which recipes $a+bx+cx^2+\dots$ have a graph that at $x=0$ goes through $0$ and is level there, so that $a=0$ and $b=0$? What is the codimension?
 
 ::: {.answers}
-**Answers.** 1. It is 2. The third condition follows from the first two. The first two are independent: the first key passes the second lock and not the first, and the third key passes the first and not the second. 2. $x^4$ has the remainder $1$, so one gets $1+x+1=2+x$. Test: $(x^2+1)(x^2-1)=x^4-1$, and $x^4-1+2+x=x^4+x+1$. 3. They are the multiples of $x^2$. The two numbers $a$ and $b$ can have any values, so the map $p\mapsto(a,b)$ is onto $\mathbb R^2$, and the codimension is 2.
+**Answers.** 1. It is 2. The third condition follows from the first two, so we drop it. The two that remain are independent: the first key passes the second lock and not the first, and the third key passes the first and not the second. 2. $x^4$ has the remainder $1$, so one gets $1+x+1=2+x$. Test: $(x^2+1)(x^2-1)=x^4-1$, and $x^4-1+2+x=x^4+x+1$. 3. They are the multiples of $x^2$. The two numbers $a$ and $b$ can have any values, so the map $p\mapsto(a,b)$ is onto $\mathbb R^2$, and the codimension is 2.
 :::
 
 ## History notes

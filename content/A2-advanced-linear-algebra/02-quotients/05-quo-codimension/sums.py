@@ -88,6 +88,9 @@ if __name__ == '__main__':
     # remainders
     assert divide(CUBE, M) == ([1], TWIN)
     assert divide([0, 0, 0, 0, 1], M) == ([6, 1], [36, -60, 25]) and readings([36, -60, 25]) == (1, 16, 81)
+    first = add([0, 0, 0, 0, 1], mul([0, 1], M), -1)        # x^4 less x m, then less 6 m
+    assert mul([0, 1], M) == [0, -6, 11, -6, 1] and first == [0, 6, -11, 6]
+    assert mul([6], M) == [-36, 66, -36, 6] and add(first, mul([6], M), -1) == [36, -60, 25]
     for p in product(range(-2, 3), repeat=5):       # a recipe passes exactly when its remainder is 0
         g, r = divide(p, M)
         assert add(mul(g, M), r) == trim(p) and readings(r) == readings(p) and (r == []) == (readings(p) == (0, 0, 0))
