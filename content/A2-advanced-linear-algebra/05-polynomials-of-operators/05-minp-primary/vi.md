@@ -1,239 +1,165 @@
 ---
-title: Ba phần, ba phòng
+title: Bốn mặt số, hai mặt số, hai mặt số
+form: 2
+quote: "Cho tôi ba tấm rèm. Sau rèm có gì thì tôi không biết. Tôi chỉ biết là có ba."
+by: "Phiếu đặt hàng của phòng vẽ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Có một công thức tám nhịp làm Số Tám im, khởi đầu từ đâu cũng được. Với khởi đầu duy nhất đã thử thì bảy nhịp là đủ: *t*⁷ + *t*⁶ + 2*t*⁵ + *t*⁴ + *t*³. Bảy hay tám, vẫn chưa ai biết. Oliver mất một chứng minh và tìm được cái tốt hơn. Trên cần phanh còn chín mươi ba vạch.
+Bà họa viên vừa đặt may ba tấm rèm cho Số Tám. Tấm thứ nhất rộng bằng bốn mặt số, tấm thứ hai và tấm thứ ba mỗi tấm rộng bằng hai mặt số. Cả xưởng xôn xao, vì không ai được mở Số Tám ra, mà cũng chưa ai bảo bà rằng bên trong có ba phòng.
+
+Số Tám đứng ở tầng đáy của Xưởng Tối. Máy có tám mặt số, mỗi nhịp là một toán tử trên không gian tám chiều, và không ai vẽ nổi không gian ấy. "Tôi có nhìn vào trong đâu," bà họa viên nói. "Tôi cắt công thức, còn cỗ máy thì tự tách ra." Bà hứa sẽ làm cho hai bạn xem. Nhưng trước hết bà đặt lên bàn một cỗ máy nhỏ hơn, chỉ cần hai tấm rèm.
+
+![Hình 1. Ba tấm rèm cho Số Tám, được đặt may khi chưa ai nhìn vào trong.](figs/01-vi.svg)
+
+## Mỗi nhân tử để sót lại gì
+
+Cỗ máy nhỏ có hai mặt số, với tấm biển
+
+$$A=\begin{pmatrix}4&-2\\1&1\end{pmatrix}\qquad\det(xI-A)=x^2-5x+6=(x-2)(x-3)$$
+
+Theo mục 5.4, công thức này làm máy im lặng. Từng nhân tử một mình thì chưa. Alice đẩy cú $(5,3)$, và sau một nhịp các mặt số chỉ $(4\cdot5-2\cdot3,\ 5+3)=(14,8)$. Nhân tử $x-2$ để sót lại $(14,8)-2\,(5,3)=(4,2)$. Nhân tử $x-3$ để sót lại $(14,8)-3\,(5,3)=(-1,-1)$.
+
+Hai phần sót lại ấy không phải đồ bỏ đi. Phần $(4,2)$ đã đi qua $x-2$. Cho đi tiếp qua $x-3$ thì cả hai nhân tử đều đã làm việc, và máy phải im. Vậy $x-3$ làm im $(4,2)$, nghĩa là một nhịp máy biến phần này thành gấp ba: $(12,6)$. Cũng thế, $x-2$ làm im $(-1,-1)$, và một nhịp máy biến phần này thành gấp đôi. Thứ mà nhân tử này để sót thì nằm trong phòng của nhân tử kia.
+
+Chưa hết. Lấy phần thứ nhất trừ phần thứ hai thì được $(4,2)-(-1,-1)=(5,3)$, đúng cú đẩy Alice đã cho vào. Đó không phải chuyện tình cờ, vì
+
+$$(x-2)-(x-3)=1$$
+
+mà công thức 1 thì để nguyên mọi cú đẩy. Đây chính là dòng chữ trên cổ tay áo bà họa viên, viết cho hai nhân tử không có mảnh nào chung. Thế nên cú đẩy nào cũng tách được thành hai phần, chỉ cần một nhịp máy và hai phép tính ngắn.
+
+| Cú đẩy | Phần của $x-3$: lấy $A-2I$ | Phần của $x-2$: lấy $3I-A$ | Cộng lại |
+| --- | --- | --- | --- |
+| $(5,3)$ | $(4,2)$ | $(1,1)$ | $(5,3)$ |
+| $(1,0)$ | $(2,1)$ | $(-1,-1)$ | $(1,0)$ |
+| $(0,1)$ | $(-2,-1)$ | $(2,2)$ | $(0,1)$ |
+
+Phần thứ nhất luôn nằm trên đường thẳng của $(2,1)$, phần thứ hai trên đường thẳng của $(1,1)$. Đó là hai phòng của cỗ máy. Alice tìm ra cả hai mà không hề đi tìm vector riêng.
+
+![Hình 2. Cú đẩy (5, 3) và hai phần của cú đẩy ấy. Trên đường thẳng này một nhịp là nhân 2, trên đường thẳng kia một nhịp là nhân 3.](figs/02-vi.svg)
+
+Cũng cú đẩy ấy, có thể tách thành hai phần khác được không? Giả sử được. Khi đó hai phần thứ nhất chênh nhau một cú đẩy khác vector 0, và phần chênh ấy nằm trong cả hai phòng, vì hai phần thứ hai cũng chênh nhau đúng bấy nhiêu, chỉ ngược dấu. Cả hai nhân tử đều làm im cú đẩy này, nên hiệu của hai nhân tử cũng vậy. Nhưng hiệu ấy bằng 1, chẳng làm im được gì. Vậy hai phòng chỉ có chung vector 0, và chỉ có một cách tách. Chương 4 gọi đó là **tổng trực tiếp** của hai phòng.
+
+::: {.verse}
+**Phần còn lại**
+
+| Bớt hai, còn đúng lối ba,
+| Bớt ba, còn lối kia ra đón chào.
+| Trừ nhau, cú đẩy đưa vào
+| Lại y nguyên vẹn, chẳng hao tí gì.
 :::
 
-Ngày hai mươi tám Dunmirra giặt đồ. Bà xách rổ đến và chìa tay ra.
+Chẳng có gì ở đây phụ thuộc vào riêng hai số 2 và 3. Cho $p$ và $q$ là hai công thức không có mảnh nào chung, và $pq$ làm máy $T$ im lặng. Theo mục 5.1, có $s$ và $t$ sao cho $sp+tq=1$. Thả $T$ vào rồi cho một cú đẩy $v$:
 
-"Cái váy," bà nói. "Từ đầu mùa đông đến giờ cháu ăn những gì, nhìn nó là kể ra được hết."
+$$v=s(T)\,p(T)\,v+t(T)\,q(T)\,v$$
 
-"Trừ cái tay áo ạ," Alice nói.
+Phần thứ nhất đã đi qua $p$, nên $q$ làm im phần ấy. Phần thứ hai đã đi qua $q$, nên $p$ làm im phần ấy.
 
-"Nhất là cái tay áo."
+## Cái kéo không cắt được
 
-Trên tay áo trái, giữa một giọt súp và một vệt dầu máy, vẫn còn mấy chữ bút chì từ hôm cắt bánh: *x*² + *x* + 1. Alice đã không muốn mất nó. Hôm ấy cô viết lên đó vì tờ giấy có cái bánh là của bác thợ, và vì cô thích nó. Nó giống cái cầu thang cho một người bé xíu.
+Oliver cũng muốn may rèm cho cỗ máy $\begin{pmatrix}2&1\\0&2\end{pmatrix}$. Công thức của máy này là $(x-2)(x-2)$, có hai nhân tử, vậy thì hai phòng. Cậu dùng nhân tử thứ nhất. Cú đẩy $(a,b)$ thành $(2a+b,\ 2b)$, trừ đi $2\,(a,b)$ thì còn $(b,0)$. Cậu dùng nhân tử thứ hai, lại được $(b,0)$. Phòng nào cũng là đường thẳng của $(1,0)$. Hai tấm rèm sẽ treo chồng lên nhau ở cùng một chỗ, còn một cú đẩy như $(0,1)$ thì đứng ngoài cả hai.
 
-"Để cháu chép ra đã," cô nói. Cô kéo tờ giấy có công thức dài lại, vì nó nằm trên cùng và mép còn trống. Cô viết *t* chứ không viết *x*, vì ở dưới này người ta quen thế. Và phải một tiếng nữa cái váy mới vào được rổ.
+![Hình 3. Hai nhân tử giống nhau. Những gì x − 2 để sót đều nằm trên một đường thẳng, và đường thẳng ấy là phòng của cả hai nhân tử.](figs/03-vi.svg)
 
-![Hình 1. Dunmirra đòi cái tay áo, mà Alice thì đang cần nó. Trên tờ giấy trước mặt cô là công thức của Số Tám.](figs/1-sleeve.svg)
+Hai nhân tử này có mảnh chung, mà lại chung toàn bộ. Tổ hợp nào của $x-2$ và $x-2$ cũng có nhân tử $x-2$, nên chẳng bao giờ ra được số 1. Vì vậy lũy thừa của một nhân tử phải được giữ nguyên khối. Công thức $(x-2)^2$ chỉ cho một phòng, và phòng ấy là cả mặt phẳng.
 
-"*t* ba lần thì nhìn là thấy ngay," cô bảo Oliver. "Lọ nào cũng có ít nhất ba lần. Em lấy nó ra, còn lại *t*⁴ + *t*³ + 2*t*² + *t* + 1. Bây giờ em đem chia cho tay áo của em."
+## Xuống chỗ Số Tám
 
-"Cho tay áo của em," Oliver nói.
+Giờ thì mọi người đi thang máy xuống tầng đáy. Bà họa viên đã tìm công thức của Số Tám đúng như ở mục 5.3, bằng cách đẩy riêng từng mặt số một. Bà tính trên trường các phân số.
 
-"*t*² lần tay áo là *t*⁴ + *t*³ + *t*². Bớt đi. Còn *t*² + *t* + 1. Lại chính là cái tay áo."
-
-Không thừa một mẩu nào.
-
-$$\begin{gathered}t^7+t^6+2t^5+t^4+t^3\\{}=t^3\,(t^2+1)\,(t^2+t+1)\end{gathered}$$
-
-"Ba phần," Alice nói. "Cỗ máy nướng từ ba phần!"
-
-## Những mảnh giấy dưới gầm bàn
-
-"Thế có các phần của một công thức rồi thì làm gì?" Dunmirra hỏi. Bà đã ngồi xuống rổ quần áo.
-
-Không ai biết. Nhưng từ hôm qua Oliver cứ quét nhà mãi, và dưới gầm bàn cậu tìm được mấy mảnh giấy của cỗ máy tập, từ hôm lễ. Đó là cỗ máy nhỏ ba mặt số không bao giờ im. Công thức của nó có hai phần, *t* và *t*² + 1. Cậu đặt mảnh số không và mảnh số hai cạnh nhau, vì muốn xem nếu chỉ làm một trong hai phần thì sao.
-
-$$\underbrace{(1,0,1)}_{\text{mảnh 0}}+\underbrace{(-1,0,0)}_{\text{mảnh 2}}=(0,0,1)$$
-
-"Hai mặt chạy vòng quanh triệt tiêu nhau rồi," cậu nói. "Còn mặt thứ ba thì đứng đó như chưa ai động vào. Y như lúc đầu!" Cậu đặt ngón tay lên nó. "Anh lấy nó ra rồi này. Anh lấy được *một mình nó* ra khỏi máy. Chỉ bằng phép cộng!"
-
-"Anh bỏ phần *t* ra," Alice nói chậm rãi. "Mà *t* làm gì? Nó làm tắt mặt thứ ba. Bỏ nó ra thì mặt thứ ba là mặt duy nhất không bị tắt." Cô nhìn công thức dài với ba phần, rồi vẽ ba hình vuông ở dưới. "Đây là các phòng. Mỗi phòng có một phần làm nó im. *t* ba lần là của phòng đầu, phòng của bốn mặt số im. Còn bốn mặt không bao giờ im thì đâu phải một phòng. Chúng là hai phòng!"
-
-| Phòng | im sau khi làm | trong đó xảy ra chuyện gì |
+| Đẩy vào mặt số | Các nhịp làm gì | Công thức ngắn nhất |
 | --- | --- | --- |
-| phòng đầu | *t*³ | ba nhịp là hết |
-| phòng thứ hai | *t*² + 1 | hai nhịp thì ngược lại, như quay một phần tư vòng |
-| phòng thứ ba | *t*² + *t* + 1 | ba mảnh liền nhau triệt tiêu, như quay một phần ba vòng |
+| 3 | từ 3 sang 2, từ 2 sang 1, rồi từ 1 thì mất | $x^3$ |
+| 2, 1 | vẫn cầu thang ấy, nhưng vào từ bậc thấp hơn | $x^2$, $x$ |
+| 4 | mất sau một nhịp | $x$ |
+| 5, 6 | sau hai nhịp thành cú đẩy đổi dấu | $x^2+1$ |
+| 7, 8 | cú đẩy, một nhịp và hai nhịp cộng lại bằng 0 | $x^2+x+1$ |
 
-"Phòng rộng bao nhiêu?" Dunmirra hỏi. Cả đời bà làm cửa.
+Bội chung nhỏ nhất của chúng là công thức ngắn nhất của cả cỗ máy, gồm ba khối không có mảnh nào chung:
 
-"Phòng thứ hai rộng hai ạ," Oliver nói. "Trong đó mảnh số không với mảnh số một là mới, còn mảnh số hai là mảnh số không lộn ngược. Phòng thứ ba cũng thế. Vậy là bốn, còn bốn để cho phòng đầu."
+$$x^3\,(x^2+1)\,(x^2+x+1)$$
 
-## Chỉ một phòng thôi
+Bà đẩy một cú có số 1 trên cả tám mặt số. Rồi bà cho máy chạy hai trong ba khối, mỗi lượt bỏ ra một khối khác nhau. Đây chỉ là cộng vài lần đọc số, nên ta chép lại kết quả.
 
-Bây giờ họ muốn làm với Số Tám đúng cái việc vừa làm dưới gầm bàn. Muốn chỉ nghe phòng thứ hai thì phải làm cho phòng đầu và phòng thứ ba im. Vậy họ bỏ *t*² + 1 ra và làm hai phần kia.
+| Đã dùng | Bỏ ra | Mặt số 1 đến 8 chỉ |
+| --- | --- | --- |
+| $(x^2+1)(x^2+x+1)$ | $x^3$ | $4,2,1,1,0,0,0,0$ |
+| $x^3\,(x^2+x+1)$ | $x^2+1$ | $0,0,0,0,1,1,0,0$ |
+| $x^3\,(x^2+1)$ | $x^2+x+1$ | $0,0,0,0,0,0,1,0$ |
 
-$$t^3\,(t^2+t+1)=t^3+t^4+t^5$$
+"Tiếng ù còn lại là từ phòng của khối bị bỏ ra," Oliver nói, và cậu nói đúng. Ở dòng cuối chỉ có mặt số 7 còn kêu, nhưng đẩy cú khác thì mặt số 8 cũng kêu. Vậy sau ba tấm rèm là bốn mặt số, hai mặt số và hai mặt số.
 
-"Mảnh số ba cộng mảnh số bốn cộng mảnh số năm," Oliver nói. "Mấy mảnh ấy mình có rồi. Không mất vòng nào."
+![Hình 4. Số Tám sau khi dùng hai trong ba khối. Chỉ phòng của khối thứ ba còn kêu.](figs/04-vi.svg)
 
-"Nhưng nó có còn *là nó* không?" Alice hỏi. "Với cỗ máy tập thì nó còn nguyên. Ở đây nó đã đi thêm ba nhịp, bốn nhịp rồi năm nhịp."
+## Mười hai nhịp
 
-Cô vẽ phòng thứ hai thành một cái đồng hồ có một kim. Chỉ lên trên là mảnh số không. Mỗi nhịp kim đi thêm một phần tư vòng. Mảnh số ba chỉ sang trái, mảnh số bốn lên trên, mảnh số năm sang phải. Trái và phải triệt tiêu. Còn lại là chỉ lên trên.
+Biết có ba phòng rồi, nhưng muốn tách một cú đẩy thì phải biết chính xác từng phần. Có một tổ hợp của ba khối cho ra số 1, tính tay thì dài. Với Số Tám, bà họa viên có cách ngắn hơn. Bà chỉ bấm nút rồi chờ.
 
-"Như ở mảnh số không," Oliver nói. "Đúng y! Nó đi một vòng rồi lại về đến nhà."
+Mặt số 1 đến 4 về 0 sau ba nhịp rồi nằm im ở đó. Mặt số 5 và 6 trở lại như cũ sau bốn nhịp. Mặt số 7 và 8 trở lại sau ba nhịp. Vậy mười hai nhịp thì vừa cho tất cả: mặt số 1 đến 4 bằng 0, còn mặt số 5 đến 8 y như lúc mới đẩy. Sau sáu nhịp, mặt số 7 và 8 cũng đã trở lại, riêng mặt số 5 và 6 mới quay được một vòng rưỡi nên đang đổi dấu. Với số 1 trên cả tám mặt số:
 
-Bây giờ đến phòng thứ ba. Ở đó mỗi nhịp kim đi thêm một phần ba vòng. Làm im phòng đầu và phòng thứ hai thì ra mảnh số ba cộng mảnh số năm. Trong phòng thứ ba, tổng ấy cũng chỉ về một phía nào đó, nhưng không phải lên trên.
+| Lúc đọc | Mặt số 1 đến 8 chỉ |
+| --- | --- |
+| cú đẩy | $1,1,1,1,1,1,1,1$ |
+| sau 6 nhịp | $0,0,0,0,-1,-1,1,1$ |
+| sau 12 nhịp | $0,0,0,0,1,1,1,1$ |
 
-Bạn hãy dừng ở đây một chút và lấy bút chì. Trong các mảnh số ba, bốn, năm và sáu, phải cộng những mảnh nào để phòng thứ hai im, còn kim ở phòng thứ ba lại chỉ lên trên? Tìm được rồi thì nghĩ tiếp: làm sao để chỉ còn phòng đầu?
+Lấy cú đẩy trừ dòng cuối thì được phần của phòng thứ nhất. Một nửa tổng của hai dòng dưới là phần của mặt số 7 và 8, vì ở mặt số 5 và 6 hai dấu khử nhau. Một nửa hiệu của chúng là phần của mặt số 5 và 6. Vậy cả ba phần đều là công thức theo cỗ máy: $1-x^{12}$, $\tfrac12(x^{12}+x^6)$ và $\tfrac12(x^{12}-x^6)$.
 
-::: {.play #one-room}
-![](figs/play-still.svg)
+![Hình 5. Ba lần đọc Số Tám, và ba phần tính được từ đó.](figs/05-vi.svg)
 
-**Chỉ một phòng.** Bạn thêm bớt các mảnh cho đến khi chỉ một trong ba phòng còn lên tiếng, và nó phải y như lúc đầu. Làm trên giấy thì vẽ cho mỗi mảnh một cái kim, phòng thứ hai mỗi nhịp thêm một phần tư vòng, phòng thứ ba thêm một phần ba, rồi nối chúng lại như nối các mũi tên.
+::: {.verse}
+**Mười hai nhịp**
+
+| Ba lần bấm, hết cầu thang,
+| Năm và sáu bốn nhịp sang hết vòng.
+| Đôi sau ba nhịp là xong,
+| Mười hai nhịp, bốn số 0, bốn về.
 :::
 
-![Hình 2. Kim của các mảnh từ số ba đến số sáu. Ở phòng thứ hai bốn mảnh liền nhau triệt tiêu, ở phòng thứ ba thì ba mảnh. Vậy ba mảnh mở phòng này, bốn mảnh mở phòng kia.](figs/2-hands.svg)
+Có một điều công thức không cho biết. Khối $x^3$ có số mũ 3, mà phòng của khối này lại có bốn mặt số. Số mũ cho biết một cú đẩy trụ được bao lâu trong phòng: ba nhịp, trên cầu thang của mặt số 3, 2 và 1. Mặt số 4 cũng ở phòng này nhưng sau một nhịp đã mất, nên công thức ngắn nhất không hề nhận ra. Muốn biết tấm rèm rộng bao nhiêu thì phải đo, bằng cách đếm xem còn mấy hướng vẫn kêu.
 
-"Bốn mảnh liền nhau," Alice nói. "Ở phòng thứ hai chúng đi đúng một vòng, thế là không. Ở phòng thứ ba thì ba mảnh đã hết một vòng, còn mảnh thứ tư đứng một mình và chỉ lên trên. Mảnh số ba, bốn, năm và sáu."
+## Con đường đã đi
 
-"Còn phòng đầu?" Dunmirra hỏi.
+![Hình 6. Từ công thức cắt thành khối đến các phòng của cỗ máy.](figs/06-vi.svg)
 
-Oliver cầm mảnh giấy ở cả hai tay. "Phòng đầu là phần *còn lại* ạ," cậu nói. "Mảnh số không có đủ cả ba phòng. Cháu bớt phòng thứ hai đi, rồi bớt phòng thứ ba đi. Thế là xong."
+Khi công thức tách thành những khối không có mảnh nào chung, cỗ máy cũng tách thành từng ấy phòng. Phần của cú đẩy trong một phòng lại chính là một công thức theo cỗ máy, nên đứng ngoài cũng tính ra được. Còn những gì dính liền nhau trong công thức thì ở đây cũng vẫn dính liền nhau.
 
-$$\begin{aligned}\text{phòng thứ hai}&=t^3+t^4+t^5\\\text{phòng thứ ba}&=t^3+t^4+t^5+t^6\\\text{phòng đầu}&=1-2t^3-2t^4-2t^5-t^6\end{aligned}$$
-
-Họ tính cho cả tám mặt số. Được ba mảnh giấy mới, trông cũng như mọi mảnh khác. Cộng cả ba lại thì ra mảnh số không.
-
-## Bảy
-
-"Nhưng thế vẫn chỉ là một khởi đầu," Alice nói. "Mảnh số không, tức là các mặt số lúc mình mới đến. Nếu có người khởi sự từ chỗ khác thì có khi *t* ba lần chưa đủ. Trong công thức dài nó có bốn lần cơ mà."
-
-Oliver rên lên. "Vậy là vẫn phải quay hết mọi khởi đầu à?"
-
-Alice đứng dậy, đi ra chỗ tấm thẻ. Nó treo trên cái đinh cạnh cần phanh, trên có bốn dòng, và cô đọc nó như đọc một lá thư đã ở trong nhà cả tháng. Cô đọc đến dòng thứ hai thì đứng lại đó.
-
-*Một nhịp quên mất hai chiều. Còn lại sáu.*
-
-"Hai chiều ấy nằm ở phòng nào?" cô hỏi.
-
-"Hai chiều nào?"
-
-"Hai chiều mà một nhịp quên mất ấy. Không phải ở phòng thứ hai. Trong đó hai nhịp thì cái gì cũng thành ngược lại, nên chẳng mất gì. Phòng thứ ba cũng không, ba nhịp là nó về chỗ cũ. Vậy cả hai đều ở phòng *đầu*." Cô nói nhanh dần lên. "Bây giờ cứ cho là có ai đó trong phòng đầu cần đến *bốn* nhịp mới im. Thế thì dọc đường nó có bốn mảnh, mảnh nào cũng mới. Mà phòng chỉ có bốn chiều. Vậy là một mình nó chiếm hết phòng! Một cái cầu thang dài, bên cạnh không còn gì. Khi ấy quay một nhịp thì chỉ rơi mất bậc cuối. *Một* chiều. Không phải hai."
-
-Trong gian máy lặng đi. Giáo sư đã bỏ kính ra.
-
-"Mà ở đây là hai," Oliver nói.
-
-"Là hai. Vậy chẳng ai cần đến bốn nhịp cả. Ba nhịp là đủ cho mọi khởi đầu. Bảy, không phải tám!"
-
-"Cái đó mình đo hồi tuần đầu tháng mười hai," Dunmirra nói. "Giữa đám hơi nước. Mà đứa nào cũng kêu."
-
-## Cô ấy im chưa?
-
-"Thế thì bác viết lên thẻ được rồi ạ," Oliver nói.
-
-"Không," Dunmirra nói. "Điều gì các mặt số chưa thấy thì không được lên thẻ. Luật là thế, và nó già hơn tôi." Bà tháo chìa khóa ở thắt lưng ra. "Đưa tôi mảnh giấy của phòng đầu."
-
-Thế là bà chỉnh tám mặt số theo đúng một phòng đầu. Kim nào cũng chỉ một chỗ nào đó. Oliver đeo găng vào rồi nắm lấy tay quay, giáo sư nắm đầu bên kia.
-
-Một vòng. Có cái gì trở mình trong giấc ngủ. Một vòng. Một vòng.
-
-Oliver buông tay ra. Cậu lắng nghe. Trông cậu như không dám nói câu ấy.
-
-"Cô ấy im chưa?" cậu hỏi.
-
-Alice cầm đèn đi dọc các mặt số, từ mặt thứ nhất đến mặt thứ tám. Cô đi chậm, vì cô đã nói cái chữ kia hai trăm lần rồi.
-
-"Rồi," cô nói.
-
-Tám mặt số, tám lần 0.00. Lần đầu tiên cả Số Tám tự mình nằm yên, chứ không phải nhờ cái phanh nào. Nghe được cả tiếng nước trong tường và tiếng nồi súp của bà Gessolk trên bếp.
-
-![Hình 3. Tám lần 0.00. Chỉ có Euclid nhìn mặt số thứ nhất lâu hơn một chút.](figs/3-quiet.svg)
-
-"Anh đã quay *hai trăm vòng* vì cái đó," Oliver nói. "Mà chỉ cần ba. Miễn là biết phòng nào."
-
-Rồi Dunmirra chỉnh theo phòng thứ ba. Ba vòng, và kim nào cũng về đúng chỗ bà đã đặt, không lệch một sợi tóc. Phòng thứ hai thì họ không thử. Oliver bảo cậu tin rồi, và nhìn đôi găng của mình.
-
-Còn tám mươi bảy vạch. Alice lấy tấm thẻ trên đinh xuống. Dưới bốn dòng cũ, bằng nét chữ đẹp nhất của mình, cô viết:
-
-*Công thức ngắn nhất dẫn tới im lặng có bảy nhịp, không phải tám. Nó gồm t ba lần, t² + 1 và t² + t + 1.*
-
-"Những phòng như thế gọi là gì ạ?" cô hỏi, khi mực đã khô.
-
-"**Thành phần nguyên sơ**," giáo sư nói. "Còn việc tách ra thì gọi là **phân tích nguyên sơ**. Chữ nghe to thế thôi, nghĩa của nó chỉ là: mỗi phòng một phần của công thức, và không phòng nào có hai phần khác nhau."
-
-"Còn câu đố," Oliver nói, "thì mai mình gỡ khỏi cửa."
-
-Alice thổi lên tấm thẻ lần nữa. "Sao *t* lại có đến ba lần," cô hỏi, "mà hai cái kia chỉ một lần?"
-
-Rồi Dunmirra lấy được cái váy.
+Thứ Năm thì rèm về, và Euclid dọn từ sọt giấy sang nằm sau tấm rèm bốn mặt số. Nghĩ lại thì cỗ máy nhỏ trên bàn là dễ chịu nhất: các phòng đều là đường thẳng, và trên mỗi đường thẳng, một nhịp chỉ là nhân với một con số. Chỉ nhìn công thức thì làm sao biết một cỗ máy có dễ chịu đến thế không?
 
 ## Bí mật toán học
 
-Hai đa thức $p$ và $q$ không có nhân tử chung thì gọi là **nguyên tố cùng nhau**. Khi đó có hai đa thức $r$ và $s$ sao cho $r\,p+s\,q=1$. Muốn tìm chúng thì lấy phép chia ở truyện 5.1 rồi đọc ngược lên. Ta thả cỗ máy $T$ vào:
+> **Hai khối.** Cho $T$ là toán tử trên $V$, và $p$, $q$ là hai đa thức nguyên tố cùng nhau với $(pq)(T)=0$. Khi đó $V=\ker p(T)\oplus\ker q(T)$.
+>
+> **Phân tích nguyên sơ.** Cho $V$ hữu hạn chiều và $m_T=p_1^{e_1}\cdots p_k^{e_k}$, trong đó các $p_i$ bất khả quy, khác nhau và có hệ số cao nhất bằng 1. Đặt $V_i=\ker p_i(T)^{e_i}$. Khi đó:
+>
+> 1. $V=V_1\oplus\cdots\oplus V_k$, và $T$ đưa mỗi $V_i$ vào chính $V_i$.
+> 2. Trên $V_i$, đa thức tối tiểu của $T$ là $p_i^{e_i}$.
+> 3. Phép chiếu lên $V_i$ dọc theo các phòng còn lại là một đa thức của $T$.
 
-$$r(T)\,p(T)\,v+s(T)\,q(T)\,v=v$$
+Ký hiệu $\oplus$ chỉ tổng trực tiếp: mỗi vector là tổng của các phần lấy từ các phòng, và chỉ viết được theo một cách. Phép chiếu là toán tử cho ta phần ấy. Ký hiệu $\ker$ chỉ hạt nhân. Có $k$ khối thì cứ cắt dần theo phát biểu thứ nhất.
 
-Giả sử $p(T)\,q(T)=0$. Vậy $q(T)$ làm im mảnh thứ nhất, vì ở đó có $q\cdot p$. Còn $p(T)$ làm im mảnh thứ hai. Thế là $v$ nào cũng bằng một mảnh trong $\ker q(T)$ cộng một mảnh trong $\ker p(T)$. Nếu $v$ nằm trong cả hai thì cả hai mảnh đều bằng không, nên $v=0$. Không gian tách thành hai phòng, và các đa thức $s\,q$ và $r\,p$ là **phép chiếu** lên chúng. Mỗi phép chiếu mở một phòng và làm im phòng kia.
+## Sổ tay của Alice
 
-Có nhiều nhân tử thì cứ làm lại như thế. Đó là **phân tích nguyên sơ**: với
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+| --- | --- | --- |
+| Phần một nhân tử để sót | $(4,2)$ và $(-1,-1)$ | Vào được phòng mà không cần bản vẽ |
+| $(x-2)-(x-3)=1$ | Cú đẩy trở lại nguyên vẹn | Tách mọi cú đẩy, theo đúng một cách |
+| Các khối nguyên tố cùng nhau | Ba tấm rèm | Cắt cỗ máy thành các phòng |
+| Hai nhân tử giống nhau | Hai tấm rèm treo một chỗ | Nhớ giữ nguyên khối lũy thừa |
+| Mỗi phần là một công thức | Sáu nhịp và mười hai nhịp | Đứng ngoài mà tính được các phần |
+| Số mũ và bề rộng | $x^3$ mà bốn mặt số | Không lẫn thời gian với kích thước |
 
-$$m_T=p_1^{e_1}\cdots p_k^{e_k}$$
+## Thử nghĩ xem
 
-trong đó các $p_i$ bất khả quy và khác nhau, không gian là tổng trực tiếp của các phòng $V_i=\ker p_i(T)^{e_i}$. Phòng nào cũng được $T$ giữ nguyên, và trong $V_i$ công thức ngắn nhất là $p_i^{e_i}$. Mỗi phép chiếu là một đa thức của $T$.
+1. Ma trận $\begin{pmatrix}1&1\\0&2\end{pmatrix}$ có công thức $(x-1)(x-2)$. Hãy tách cú đẩy $(1,3)$ thành hai phần.
+2. Một cỗ máy có công thức ngắn nhất là $x^2-x$. Hai phần của một cú đẩy được cho bởi những công thức nào?
+3. Trên đồng hồ năm giờ, $x^2+1$ là $(x+2)(x+3)$, còn $x^2+x+1$ không có nghiệm. Ở đó Số Tám cần mấy tấm rèm?
 
-Một ví dụ nhỏ cho thấy việc này nhẹ đến đâu. Tấm biển $A$ có hai hàng $4\;-2$ và $1\;1$, công thức là $t^2-5t+6=(t-2)(t-3)$. Từ $(t-2)-(t-3)=1$ ta đọc ra ngay hai phép chiếu
-
-$$\begin{aligned}3I-A&=\begin{bmatrix}-1&2\\-1&2\end{bmatrix}\\A-2I&=\begin{bmatrix}2&-2\\1&-1\end{bmatrix}\end{aligned}$$
-
-Cái thứ nhất đưa mọi thứ về đường thẳng của $(1,1)$, nơi $A$ làm tăng gấp đôi. Cái thứ hai đưa mọi thứ về đường thẳng của $(2,1)$, nơi $A$ làm tăng gấp ba. Chẳng ai phải giải phương trình nào để tìm vectơ riêng.
-
-## Câu đố
-
-1. Lấy tấm biển $A$ trong ví dụ và khởi đầu $(3,2)$. Phần nào nằm trong phòng gấp đôi, phần nào trong phòng gấp ba? Sau mười nhịp các mặt số chỉ gì?
-2. Tấm biển có hai hàng $1\;1$ và $0\;2$ có công thức $(t-1)(t-2)$. Hãy tìm hai phép chiếu và hai phòng.
-3. Một cỗ máy có công thức $t^3-t$. Nó có ba phòng. Trong một phòng, chỉ một nhịp là hết. Những mảnh nào mở riêng phòng ấy, còn nguyên như lúc đầu?
-
-::: answers
-**1.** $3I-A$ cho $(1,1)$, $A-2I$ cho $(2,1)$, cộng lại đúng là $(3,2)$. Sau mười nhịp là $2^{10}(1,1)+3^{10}(2,1)=(119122,60073)$. **2.** $2I-A$ có hai hàng $1\;-1$ và $0\;0$, phòng của nó là trục thứ nhất. $A-I$ có hai hàng $0\;1$ và $0\;1$, phòng của nó là đường thẳng của $(1,1)$. **3.** $t^3-t=t(t-1)(t+1)$. Lấy mảnh số 0 trừ mảnh số 2, tức là $1-t^2$. Ở hai phần $t-1$ và $t+1$ nó bằng không, còn trong phòng của $t$ thì chỉ còn lại số 1.
+::: {.answers}
+**Lời giải.** 1. Một nhịp biến $(1,3)$ thành $(4,6)$. Nhân tử $x-1$ để sót $(3,3)$, nằm trong phòng của $x-2$. Hai lần cú đẩy trừ đi một nhịp là $(2,6)-(4,6)=(-2,0)$, nằm trong phòng của $x-1$. Thử lại: $(3,3)+(-2,0)=(1,3)$. 2. $x$ và $1-x$, vì $x+(1-x)=1$. Công thức đầu cho $Tv$, thêm một nhịp nữa cũng không đổi. Công thức sau cho $v-Tv$, thêm một nhịp thì về 0. Cỗ máy như thế là một phép chiếu. 3. Bốn. Phòng của mặt số 5 và 6 tách thành hai đường thẳng, mỗi nghiệm một đường. Còn $x^2+x+1$ bậc 2 mà không có nghiệm nên vẫn nguyên khối.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hình vẽ những cái kim đẹp hơn cỗ máy. Trong một phòng thật của *t*² + *t* + 1, ba mảnh giấy không nhất thiết cách đều nhau, cũng không nhất thiết dài bằng nhau. Cái đó còn tùy cái thước. Nhưng ba mảnh liền nhau triệt tiêu thì thước nào cũng đúng, và trong truyện chỉ dùng có thế.
+**Nhà vô địch thế giới đi cắt khối.** Emanuel Lasker giành ngôi vô địch cờ vua thế giới năm 1894 và giữ cho đến năm 1921. Trong quãng ấy có mấy năm ông rất ít đánh cờ, vì còn bận làm toán. Năm 1905, trên tạp chí *Mathematische Annalen*, ông chỉ cách cắt một loại tập hợp đa thức, gọi là ideal, thành những ideal nguyên sơ. Vai trò của chúng đối với ideal cũng giống như vai trò của lũy thừa số nguyên tố đối với số nguyên. Năm 1921, Emmy Noether mở rộng kết quả ấy sang một lớp vành rộng hơn nhiều. Chữ "nguyên sơ" trong định lý của chúng ta cũng là chữ ấy: mỗi phòng ứng với lũy thừa của một nhân tử bất khả quy.
 
-Ngoài ra còn phải biết các nhân tử. Alice có sẵn một cái trên tay áo. Nếu số muôi là số nguyên thì có những cách tìm rất tốt. Nhưng nếu số muôi chỉ biết gần đúng thì hai nhân tử gần nhau không tách ra được, và các phòng nhòe vào nhau.
-
-## Trên bến tàu
-
-Cái váy phơi trên bếp. Tay áo đã sạch. Alice mặc áo khoác của Dunmirra, rộng đến nỗi hai Alice chui vào cũng vừa.
-
-::: verse
-| Ba người cùng nói một khi,
-| đứng nghe chẳng rõ câu gì với ai.
-| Đừng nheo mắt, chớ dỏng tai,
-| cũng đừng đóng cửa, cửa cài ích chi.
-
-| Cộng ba, bốn, năm lại đi,
-| người Có người Không, tức thì hết nhau.
-| Còn nguyên một giọng ban đầu,
-| đi trọn một vòng, trước sau vẫn mình.
-:::
-
-"Anh muốn có cái đó vào bữa sáng," Oliver nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Nhà vô địch thế giới**
-
-Những thành phần nguyên sơ đầu tiên là của một người mà ai cũng biết vì chuyện khác. Emanuel Lasker thành vô địch cờ vua thế giới năm 1894 và giữ ngôi suốt hai mươi bảy năm. Giữa chừng ông còn làm toán. Ông viết luận án ở Erlangen năm 1900, người hướng dẫn là Max Noether. Năm 1905 ông chứng minh rằng những hệ đa thức nhất định tách được thành các mảnh nguyên sơ, gần giống như một số tách được thành lũy thừa của các số nguyên tố. Những năm ấy ông ít chơi cờ. Mười sáu năm sau Emmy Noether xây cả một lý thuyết trên đó. Năm 1933 Lasker phải bỏ nước Đức ra đi, vì ông là người Do Thái.
-
-*Nguồn: "Emanuel Lasker", MacTutor History of Mathematics Archive, Đại học St Andrews.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Một giọng giữa nhiều giọng**
-
-Đầu những năm 1950, trong đài kiểm soát không lưu, giọng của các phi công phát ra từ cùng một cái loa, tất cả cùng một lúc. Người điều phối phải lọc ra đúng giọng mình cần. Năm 1953 Colin Cherry nghiên cứu xem con người làm việc đó thế nào, và ông gọi nó là "bài toán tiệc rượu". Ông cho phát cùng lúc hai lời nhắn của cùng một người nói. Nghe thì hỗn độn, ông viết, nhưng vẫn tách ra được. Người nghe của ông làm được, tuy rất vất vả. Bốn mươi năm sau người ta vẫn còn hỏi làm sao để máy làm được như thế. Các phòng trong truyện là trường hợp dễ chịu: ở đó ta biết công thức của từng giọng.
-
-*Nguồn: Barry Arons, "A Review of The Cocktail Party Effect", MIT Media Lab.*
-:::
-
-::: links
-**Truyện sau:** 5.6, *Mỗi nhân tử chỉ một lần*, về câu Alice hỏi ở cuối truyện này.
-
-**Quay lại:** 5.1, *Đem chia một công thức*, nơi cái tay áo có chữ, và 2.6, *Dãy phòng nối nhau*, để đọc dòng thứ hai của tấm thẻ.
-
-**Bưu thiếp từ ga C6** (Xử lý tín hiệu): *"Alice thân mến, chúng tôi cũng tách được một giọng ra khỏi dàn hợp xướng. Chủ nhật vừa rồi chúng tôi tách cái giọng hát sai. Hóa ra là ông nhạc trưởng. Edmund & Sons, chi nhánh Một Giọng."*
-
-**Trong Math3 Handbook:** A2, mục 5.5, bổ đề `lem:minp-coprime-kernels`, định lý `thm:minp-primary-decomposition`, các ví dụ `ex:minp-primary-2x2` và `ex:minp-primary-r4`, thuật toán `alg:minp-primary-projections`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Emanuel Lasker", MacTutor History of Mathematics Archive.*

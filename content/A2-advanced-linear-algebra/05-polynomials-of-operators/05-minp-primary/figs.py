@@ -1,114 +1,132 @@
-"""The pictures of tale 5.5: a sleeve that is wanted twice, the hands of the slips in two rooms, and eight dials at rest."""
-from math import cos, radians, sin
+"""The six pictures of A2 5.5: two shares of a push, and three curtains for Number Eight."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import LEFT, ONES, PUSH, SHARE2, SHARE3, SIX, TWELVE, shares
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+THIRD = '#5b8c5a'
 
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
+TEXT = {
+    'en': dict(
+        x='dial 1', y='dial 2', two='room of x − 2: times 2', three='room of x − 3: times 3', only='the room of both', push='push', left='what x − 2 leaves', out='left out', hums='hums',
+        rows=['push', 'after 6 beats', 'after 12 beats'], parts=['push − 12 beats', '½ (12 beats − 6 beats)', '½ (12 beats + 6 beats)'], dial='dial', stair='power 3: three beats', alone='one beat', width='width: 4 dials',
+        road=[('Recipe in parts', 'no common piece'), ('A mixture gives 1', 'the line on the cuff'), ('Shares of a push', 'each is a recipe'), ('Rooms', 'one for each part')],
+        titles=['A plane with the lines of (1, 1) and (2, 1). The push (5, 3) is the sum of (1, 1) and (4, 2)',
+                'A plane with the line of dial 1. Three pushes are sent by x − 2 to points of this line',
+                'Three rows with eight dials. With x³ left out the dials 1 to 4 hum, with x² + 1 left out the dials 5 and 6, and with x² + x + 1 left out dial 7',
+                'Six rows with eight dials: the push, the readings after 6 and 12 beats, and the three shares',
+                'Four boxes: recipe in parts, a mixture gives 1, shares of a push, rooms',
+                'The draughtswoman before a wall with eight dials and three curtains']),
+    'vi': dict(
+        x='mặt số 1', y='mặt số 2', two='phòng của x − 2: nhân 2', three='phòng của x − 3: nhân 3', only='phòng của cả hai', push='cú đẩy', left='phần x − 2 để sót', out='bỏ ra', hums='còn kêu',
+        rows=['cú đẩy', 'sau 6 nhịp', 'sau 12 nhịp'], parts=['cú đẩy − 12 nhịp', '½ (12 nhịp − 6 nhịp)', '½ (12 nhịp + 6 nhịp)'], dial='mặt số', stair='số mũ 3: ba nhịp', alone='một nhịp', width='bề rộng: 4 mặt số',
+        road=[('Cắt công thức', 'không mảnh nào chung'), ('Tổ hợp cho số 1', 'dòng chữ trên tay áo'), ('Các phần', 'mỗi phần một công thức'), ('Các phòng', 'mỗi khối một phòng')],
+        titles=['Mặt phẳng có hai đường thẳng của (1, 1) và (2, 1). Cú đẩy (5, 3) là tổng của (1, 1) và (4, 2)',
+                'Mặt phẳng có đường thẳng của mặt số 1. Ba cú đẩy bị x − 2 đưa về các điểm trên đường thẳng ấy',
+                'Ba hàng, mỗi hàng tám mặt số. Bỏ x³ ra thì mặt số 1 đến 4 còn kêu, bỏ x² + 1 ra thì mặt số 5 và 6, bỏ x² + x + 1 ra thì mặt số 7',
+                'Sáu hàng, mỗi hàng tám mặt số: cú đẩy, số đọc sau 6 và 12 nhịp, và ba phần',
+                'Bốn ô: cắt công thức, tổ hợp cho số 1, các phần, các phòng',
+                'Bà họa viên đứng trước bức tường có tám mặt số và ba tấm rèm']),
+}
+ROOM = [BLUE] * 4 + [ORANGE] * 2 + [THIRD] * 2
 
 
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+def two_shares(t, num):
+    s = Sheet(700, 400)
+    p = s.plane(90, 350, 78, xs=(0, 6), ys=(0, 4), step=1, names=(t['x'], t['y']))
+    s.line(*p(0, 0), *p(3.9, 3.9), BLUE, 1.5, '7 6')
+    s.line(*p(0, 0), *p(6.3, 3.15), ORANGE, 1.5, '7 6')
+    s.text(p(3.3, 3.9)[0] + 20, p(3.3, 3.9)[1] + 2, t['two'], BLUE, at='end', size=16, bold=True)
+    s.text(p(4.6, 1.75)[0], p(4.6, 1.75)[1] + 4, t['three'], ORANGE, at='start', size=16, bold=True)
+    s.line(*p(*SHARE2), *p(*PUSH), GREY, 2, '6 5')
+    s.line(*p(*SHARE3), *p(*PUSH), GREY, 2, '6 5')
+    s.arrow(*p(0, 0), *p(*SHARE2), BLUE, 4)
+    s.arrow(*p(0, 0), *p(*SHARE3), ORANGE, 4)
+    s.arrow(*p(0, 0), *p(*PUSH), INK, 3)
+    s.text(p(*SHARE2)[0] - 8, p(*SHARE2)[1] - 12, '(1, 1)', BLUE, at='end', size=16, bold=True)
+    s.text(p(*SHARE3)[0] - 2, p(*SHARE3)[1] + 26, '(4, 2)', ORANGE, size=16, bold=True)
+    s.text(p(*PUSH)[0] + 10, p(*PUSH)[1] - 8, '(5, 3)', at='start', size=17, bold=True)
+    return s
 
 
-def hand(x, y, r, a, c, w=3.4):
-    """A hand that starts in the middle and points a degrees clockwise from the top."""
-    return arrow(x, y, x+r*sin(radians(a)), y-r*cos(radians(a)), c, w, max(8, r*.3))
+def one_line(t, num):
+    s = Sheet(700, 360)
+    p = s.plane(170, 290, 70, xs=(-1, 5), ys=(0, 3), step=1, names=(t['x'], t['y']))
+    s.line(*p(-1.4, 0), *p(5.3, 0), ORANGE, 4)
+    s.text(p(2.6, 0)[0], p(2.6, 0)[1] + 52, t['only'], ORANGE, size=16, bold=True)
+    for a, b in ((1, 3), (2, 2), (4, 1)):
+        s.dot(*p(a, b), BLUE, 6)
+        s.text(p(a, b)[0] + 10, p(a, b)[1] - 8, f'({a}, {b})', BLUE, at='start', size=15)
+        x1, y1 = p(a, b)
+        x2, y2 = p(b, 0)
+        s.arrow(x1 + .08 * (x2 - x1), y1 + .08 * (y2 - y1), x2, y2 - 3, GREY, 2)
+    s.text(690, 30, t['left'] + ': (a, b) → (b, 0)', at='end', size=15)
+    return s
 
 
-def clock(x, y, r, a, n, c):
-    b = [dot(x, y, r, PAPER, f'stroke="{INK}" stroke-width="2.4"')]
-    b += [dot(x+r*.86*sin(radians(360*k/n)), y-r*.86*cos(radians(360*k/n)), 2.4, INK) for k in range(n)]
-    return b+([hand(x, y, r*.72, a, c)] if a is not None else [])
+def strip(s, x, y, values, num, w=52, h=40, shade=None):
+    for i, v in enumerate(values):
+        gap = 10 * ((i >= 4) + (i >= 6))
+        s.cell(x + gap + (w + 4) * i, y, w, h, num(float(v)), ROOM[i], .45 if v else .08, bold=bool(v))
 
 
-def nought(x, y, r):
-    return [dot(x, y, r, '#dfe3e6', f'stroke="{INK}" stroke-width="2" stroke-dasharray="4 5"'), text(x, y+9, '0', 27, INK, 'middle', 'font-weight="700"')]
+def numbers(s, x, y, w=52):
+    for i in range(8):
+        s.text(x + 10 * ((i >= 4) + (i >= 6)) + (w + 4) * i + w / 2, y, str(i + 1), '#666', size=14)
+
+
+def left_out(t, num):
+    s = Sheet(700, 250)
+    s.text(90, 30, t['out'], size=16, bold=True)
+    s.text(192, 30, t['dial'], '#666', at='end', size=14)
+    numbers(s, 200, 30)
+    for k, (name, word) in enumerate((('stair', 'x³'), ('turn', 'x² + 1'), ('third', 'x² + x + 1'))):
+        y = 48 + 64 * k
+        s.text(90, y + 27, word, size=18, bold=True)
+        strip(s, 200, y, LEFT[name], num)
+    return s
+
+
+def readings(t, num):
+    s = Sheet(700, 370)
+    s.text(192, 24, t['dial'], '#666', at='end', size=14)
+    numbers(s, 200, 24)
+    for k, (word, row) in enumerate(list(zip(t['rows'], (ONES, SIX, TWELVE))) + list(zip(t['parts'], shares(ONES)))):
+        y = 36 + 52 * k + (18 if k > 2 else 0)
+        s.text(188, y + 26, word, at='end', size=15, bold=k > 2)
+        strip(s, 200, y, row, num)
+    s.line(20, 200, 680, 200, PALE, 2)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 250)
+    s.road(t['road'], each=2, w=235)
+    return s
+
+
+def curtains(t, num):
+    s = Sheet(700, 300)
+    s.line(20, 284, 680, 284, GREY, 1.5)
+    s.rect(150, 60, 530, 200, SAND, INK, 2, 8)
+    s.line(160, 76, 670, 76, '#7a5a3a', 6)
+    for i in range(8):
+        x = 190 + 60 * i + 10 * ((i >= 4) + (i >= 6)) - 6
+        s.ring(x, 224, 20, colour=INK, width=2, dash='')
+        s.text(x, 230, str(i + 1), size=16, bold=True)
+    for a, n, colour in ((154, 4, BLUE), (404, 2, ORANGE), (534, 2, THIRD)):
+        w = 60 * n
+        s.rect(a + 4, 78, w, 112, colour, None, 1, 3, .55)
+        for k in range(1, 2 * n):
+            s.line(a + 4 + 30 * k, 84, a + 4 + 30 * k, 184, '#ffffff', 1.5)
+    s.add(kit.person(('clara', dict(coat='#446', hair='#222')), 80, 284, 1.15, 1, 15))
+    return s
+
+
+def draw(lang, t, num):
+    order = ((curtains, 5), (two_shares, 0), (one_line, 1), (left_out, 2), (readings, 3), (way, 4))
+    for i, (picture, title) in enumerate(order):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][title])
 
 
 if __name__ == '__main__':
-    # ---- 1: the sleeve
-    W, H = 760, 400
-    b = [rect(0, 0, W, H, '#e9dfcb'), rect(0, 338, W, 62, '#b89b76')]
-    b += [rect(40, 40, 120, 128, '#26303d', f'stroke="{WOOD}" stroke-width="8"'), line(100, 44, 100, 164, WOOD, 5), line(44, 104, 156, 104, WOOD, 5)]
-    b += [dot(u, v, 2, '#ffffff', 'opacity=".8"') for u, v in ((62, 66), (84, 90), (118, 72), (142, 88), (70, 130), (88, 150), (124, 128), (140, 150))]
-    b += [person('oliver', 158, 360, 1.12, 1, 0), person('alice', 540, 362, 1.24, -1, 8)]
-    b += [person(DUNMIRRA, 672, 366, 1.12, -1, 12)]
-    b += [poly(((696, 326), (752, 326), (744, 380), (704, 380)), '#c9a46a', f'stroke="{INK}" stroke-width="2"')]+[line(699+k*2, 338+k*13, 749-k*2, 338+k*13, '#8a6a3c', 1.6) for k in range(3)]
-    b += [dot(u, 322, 12, c, f'stroke="{INK}" stroke-width="1.2"') for u, c in ((706, '#f4f1ea'), (724, '#9fb7c9'), (742, '#c98f8f'))]
-    b += [rect(196, 284, 296, 14, WOOD, 'rx="4"'), rect(212, 298, 12, 66, WOOD), rect(462, 298, 12, 66, WOOD)]
-    b += [poly(((318, 283), (470, 283), (456, 266), (332, 266)), PAPER, f'stroke="{INK}" stroke-width="1.4"')]
-    # what is written on the sleeve, and what lies on the table
-    b += [rect(424, 26, 230, 62, PAPER, f'rx="8" stroke="{BLUE}" stroke-width="3"'), text(539, 68, 'x² + x + 1', 32, BLUE, 'middle', 'font-weight="700"'), line(520, 90, 506, 262, BLUE, 2.4, 'stroke-dasharray="5 5"')]
-    b += [rect(184, 26, 226, 62, PAPER, f'rx="8" stroke="{INK}" stroke-width="2.4"'), text(297, 52, 't⁷ + t⁶ + 2t⁵', 23, INK, 'middle', 'font-weight="700"'), text(297, 78, '+ t⁴ + t³', 23, INK, 'middle', 'font-weight="700"'), line(384, 90, 390, 262, INK, 2, 'stroke-dasharray="5 5"')]
-    b += [dot(262, 250, 30, GOLD, 'opacity=".4"'), cat(262, 284, .76, INK, 1)]
-    save('1-sleeve.svg', W, H, b, 'Alice stands at the table and has a paper with the recipe t⁷ + t⁶ + 2t⁵ + t⁴ + t³ in front of her. On her sleeve is written x² + x + 1. Dunmirra stands on the right with a washing basket and stretches out her hand. Oliver looks on from the left, and the cat sits on the table')
-
-    # ---- 2: the hands of the slips
-    W, H = 760, 420
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    X = (170, 266, 362, 458)
-    for i, x in enumerate(X):
-        b += [text(x, 40, str(3+i), 26, INK, 'middle', 'font-weight="700"')]
-    b += [text(600, 40, '3 + 4 + 5', 21, INK, 'middle', 'font-weight="700"'), text(700, 40, '… + 6', 21, INK, 'middle', 'font-weight="700"')]
-    b[-1] = text(700, 40, '3 … 6', 21, INK, 'middle', 'font-weight="700"')
-    for y, c, n, name, a in ((126, BLUE, 4, 't² + 1', (270, 0, 90, 180)), (300, GREEN, 3, 't² + t + 1', (0, 120, 240, 0))):
-        b += [text(66, y+8, name, 22, c, 'middle', 'font-weight="700"')]
-        for x, u in zip(X, a, strict=True):
-            b += clock(x, y, 40, u, n, c)
-        b += [text(526, y+10, '→', 28, INK, 'middle')]
-    b += clock(600, 126, 40, 0, 4, BLUE)+nought(700, 126, 40)+nought(600, 300, 40)+clock(700, 300, 40, 0, 3, GREEN)
-    b += [line(20, 212, 740, 212, INK, 1.4, 'stroke-dasharray="6 6"')]
-    b += [dot(458, 376, 20, GOLD, 'opacity=".45"'), cat(458, 402, .62, INK, 1)]
-    save('2-hands.svg', W, H, b, 'Two rows of clocks for the slips 3, 4, 5 and 6. In the upper row, for t² + 1, the hand points left, up, right, down. The slips 3, 4 and 5 together point up, and all four together give nought. In the lower row, for t² + t + 1, the hand points up, a third further, two thirds further, up. There 3, 4 and 5 give nought, and all four together point up')
-
-    # ---- 3: eight dials at rest
-    W, H = 760, 420
-    b = [rect(0, 0, W, H, BRICK), rect(0, 352, W, 68, FLOOR)]+[line(0, y, W, y, '#4d3a33', 1.2) for y in range(28, 350, 34)]
-    b += [rect(150, 36, 470, 226, DARK, f'rx="10" stroke="{INK}" stroke-width="5"')]
-    for k in range(8):
-        x, y = 212+(k % 4)*115, 92+(k//4)*112
-        b += [dot(x, y, 42, PAPER, f'stroke="{IRON}" stroke-width="6"'), line(x, y, x, y-30, INK, 3), dot(x, y, 4, INK), text(x, y+29, '0.00', 19, INK, 'middle', 'font-weight="700"')]
-    b += [person('oliver', 80, 370, 1.12, 1, -72), person('abel', 716, 370, 1.1, -1, -72), person('alice', 420, 392, 1.02, -1, -40), person(DUNMIRRA, 652, 376, 1.06, -1, -76)]
-    b += [dot(392, 368, 34, GOLD, 'opacity=".5"'), rect(384, 360, 16, 24, GOLD, f'rx="3" stroke="{INK}" stroke-width="2"'), f'<path d="M385 360 Q392 344 399 360" fill="none" stroke="{INK}" stroke-width="2"/>']
-    b += [dot(206, 320, 44, GOLD, 'opacity=".25"'), cat(206, 384, 1.0, INK, 1), dot(199, 344, 3, RED)]
-    save('3-quiet.svg', W, H, b, 'The big dark case with eight dials. All hands point straight up, and below each hand stands 0.00. Oliver stands on the left, Dunmirra and the professor on the right, all with their arms down, and Alice holds the lamp in the middle. Nobody moves. The cat sits below the first dial and looks up')
-
-    # ---- the play
-    W, H = 460, 200
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    b += [rect(20, 30, 124, 140, '#e6e2d6', f'rx="8" stroke="{INK}" stroke-width="2"'), text(82, 116, '?', 50, RED, 'middle', 'font-weight="700"')]
-    b += clock(230, 100, 60, 0, 4, BLUE)+clock(382, 100, 60, 120, 3, GREEN)
-    save('play-still.svg', W, H, b, 'Three rooms side by side. In the first there is a question mark. The second is a clock with four marks, its hand points up. The third is a clock with three marks, its hand points a third further')
+    both(draw, TEXT)
