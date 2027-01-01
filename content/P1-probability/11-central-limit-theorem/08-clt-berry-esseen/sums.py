@@ -1,5 +1,5 @@
 """Check of the numbers of the tale "How Good Is the Hill?"."""
-from math import comb, erfc, exp, sqrt
+from math import comb, erfc, exp, lgamma, log, sqrt
 from random import Random
 
 PROMISE = .4748
@@ -91,6 +91,12 @@ if __name__ == '__main__':
     assert round(1 / .0170) == 59 and round(1 / .0034, -1) == 290
     assert round(later(THIRTY, THIRTY + sqrt(THIRTY)), 3) == .157 and round(1 - below(1), 3) == .159
     assert round(waiting_gap(THIRTY), 3) == .024 and round(PROMISE * WAITING / sqrt(THIRTY), 2) == .21
+    # the same bell for larger groups, each term taken through its logarithm
+    for n, chance, one in ((30, .0170, 59), (300, .0123, 81), (3000, .0107, 93)):
+        late = n + z * sqrt(n)
+        p = sum(exp(k * log(late) - late - lgamma(k + 1)) for k in range(n))
+        assert round(p, 4) == chance and round(1 / p) == one, (n, p)
+    assert round(300 + z * sqrt(300), 1) == 340.3
     # a second way: thirty waiting times, 40 000 times with a fixed start
     rng, runs = Random(1), 40_000
     long = sum(sum(rng.expovariate(1) for _ in range(THIRTY)) > x for _ in range(runs)) / runs
@@ -98,6 +104,8 @@ if __name__ == '__main__':
     # how many terms make the promise 0.01, and the coin with thirty throws
     assert 2254 < (100 * PROMISE) ** 2 < 2255 and round(gap(COIN, THIRTY), 3) == .072 and PROMISE / sqrt(THIRTY) < .09
     assert round((100 * PROMISE * WAITING) ** 2, -2) == 13_100
+    # the coin with 1 in 1000, thrown 1000 times
+    assert round(.999 ** 1000, 2) == .37
     # the lopsided coin of the question: chance 1/10, sixteen throws
     assert round((.9 ** 2 + .1 ** 2) / .3, 2) == 2.73 and round(PROMISE * (.9 ** 2 + .1 ** 2) / .3 / 20, 3) == .065
     print('ok')

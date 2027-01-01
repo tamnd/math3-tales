@@ -7,13 +7,13 @@ from sums import COIN, DIE, PROMISE, THIRTY, WAITING, WHEEL, below, gap, law, sh
 
 TEXT = {
     'en': dict(about='about', sign=('30 IS', 'ENOUGH'), laws=['coin', 'die', 'market wheel', 'the well'], gap='largest gap', n='n', jump='jump 0.080', half='0.040', heads='heads among 100 coins', promise='promise', true='true gap', minutes='minutes for 30 people', bell='bell: 42.7',
-               hill='hill', exact='exact', left='left tail', right='right tail', long=('30 IS ENOUGH, FOR A COIN, IF A GAP OF 0.09', 'DOES NOT DISTURB YOU, AND NOT AT THE EDGE.'),
+               hill='hill', exact='exact law', left='left tail', right='right tail', long=('30 IS ENOUGH, FOR A COIN, IF A GAP OF 0.09', 'DOES NOT DISTURB YOU, AND NOT AT THE EDGE.'),
                road=[('The word "about"', 'gets a number'), ('One over the root', 'four times, one half'), ('Half a jump', 'no curve does better'), ('Berry and Esseen', 'a promise for all'), ('The bell', 'one in 59'), ('The list', 'thirty is not in it')],
                titles=['The market master with his slate, and a man with a cart of signs', 'Four falling curves of the largest gap for n up to 400', 'Steps of the stair near 50 heads and the curve that crosses the middle step',
                        'For four laws the long bar of the promise and inside it the shorter bar of the true gap', 'The law of thirty waiting times, the hill, and the two tails enlarged', 'A very long sign on the wall of the bakery with buns on it', 'The road of this tale']),
     'vi': dict(about='khoảng', sign=('30 LÀ', 'ĐỦ'), laws=['đồng xu', 'xúc xắc', 'vòng quay', 'cái giếng'], gap='độ chênh lớn nhất', n='n', jump='nhảy 0,080', half='0,040', heads='số mặt ngửa trong 100 đồng xu', promise='lời hứa', true='độ chênh thật', minutes='số phút cho 30 người', bell='chuông: 42,7',
-               hill='ngọn đồi', exact='đúng', left='đuôi trái', right='đuôi phải', long=('30 LÀ ĐỦ, VỚI ĐỒNG XU, NẾU ĐỘ CHÊNH 0,09', 'KHÔNG LÀM BẠN KHÓ CHỊU, VÀ ĐỪNG DÙNG Ở NGOÀI RÌA.'),
-               road=[('Chữ "khoảng"', 'được gắn con số'), ('Một chia căn n', 'gấp bốn, còn một nửa'), ('Nửa bước nhảy', 'không thể tốt hơn'), ('Berry và Esseen', 'lời hứa cho tất cả'), ('Chiếc chuông', 'một trong 59'), ('Danh sách', 'không có ba mươi')],
+               hill='ngọn đồi', exact='phân phối đúng', left='đuôi trái', right='đuôi phải', long=('30 LÀ ĐỦ, VỚI ĐỒNG XU, NẾU ĐỘ CHÊNH 0,09', 'KHÔNG LÀM BẠN KHÓ CHỊU, VÀ ĐỪNG DÙNG Ở NGOÀI RÌA.'),
+               road=[('Chữ "khoảng"', 'được gắn con số'), ('Một chia căn n', 'gấp bốn, còn một nửa'), ('Nửa bậc', 'không thể tốt hơn'), ('Berry và Esseen', 'lời hứa cho tất cả'), ('Chiếc chuông', 'một trong 59'), ('Danh sách', 'không có ba mươi')],
                titles=['Ông quản chợ với tấm bảng, và một người đẩy xe chở biển', 'Bốn đường độ chênh lớn nhất giảm dần khi n tăng đến 400', 'Các bậc cầu thang gần 50 mặt ngửa và đường cong cắt giữa bậc',
                        'Với bốn phân phối, cột dài của lời hứa và cột ngắn hơn của độ chênh thật', 'Phân phối của ba mươi lần đợi, ngọn đồi, và hai đuôi phóng to', 'Tấm biển rất dài trên tường lò bánh, bên trên xếp bánh', 'Con đường của câu chuyện này']),
 }
@@ -64,12 +64,13 @@ def falling(t, num):
         s.line(X(0), Y(g), X(400), Y(g), INK if g == 0 else PALE, 2 if g == 0 else 1)
         s.text(X(0) - 10, Y(g) + 5, num(g), at='end', size=15)
     ns = (4, 6, 9, 12, 16, 25, 36, 49, 64, 81, 100, 144, 196, 256, 324, 400)
-    for k, (f, colour) in enumerate(((lambda n: gap(COIN, n), BLUE), (lambda n: gap(DIE, n), GREY), (lambda n: gap(WHEEL, n), ORANGE), (waiting_gap, INK))):
+    for k, (f, colour) in enumerate(((lambda n: gap(COIN, n), BLUE), (lambda n: gap(DIE, n), '#6b8f3a'), (lambda n: gap(WHEEL, n), ORANGE), (waiting_gap, INK))):
         pts = [(X(n), Y(f(n if k or n % 2 == 0 else n + 1))) for n in ns]
-        s.curve(pts, colour, 2.5)
+        dash = ' stroke-dasharray="8 5"' if k == 1 else ''
+        s.path('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pts), stroke=colour, width=2.5, extra=dash)
         for n in (4, 100, 400):
             s.dot(X(n), Y(f(n)), colour, 4)
-        s.line(470, 60 + 26 * k, 500, 60 + 26 * k, colour, 4)
+        s.path(f'M470 {60 + 26 * k}H500', stroke=colour, width=4, extra=dash)
         s.text(510, 65 + 26 * k, t['laws'][k], at='start')
     for n in (4, 25, 100, 200, 300, 400):
         s.line(X(n), Y(0), X(n), Y(0) + 6, INK, 1.5)
@@ -81,28 +82,30 @@ def falling(t, num):
 
 def step(t, num):
     s = Sheet(700, 370)
-    X, Y = (lambda k: 60 + (k - 46) * 66), (lambda h: 300 - (h - .2) * 440)
+    X, Y = (lambda k: 60 + (k - 48) * 122), (lambda h: 304 - (h - .3) * 700)
     rows, height, last = law(COIN, 100), 0.0, None
-    for g in (.2, .3, .4, .5, .6, .7, .8):
-        s.line(X(46), Y(g), X(54.7), Y(g), PALE, 1)
-        s.text(X(46) - 10, Y(g) + 5, num(g), at='end', size=15)
+    for g in (.3, .4, .5, .6, .7):
+        s.line(X(48), Y(g), X(52.7), Y(g), PALE, 1)
+        s.text(X(48) - 10, Y(g) + 5, num(g), at='end', size=15)
     for k, p in enumerate(rows):
         before, height = height, height + p
-        if 46 <= k <= 54:
+        if 48 <= k <= 52:
             s.line(X(k), Y(before), X(k), Y(height), BLUE, 2, '3 4')
-            s.line(X(k), Y(height), X(k + 1) if k < 54 else X(54.7), Y(height), BLUE, 3.5)
+            s.line(X(k), Y(height), X(k + 1) if k < 52 else X(52.7), Y(height), BLUE, 3.5)
             s.text(X(k), 334, k, size=15, bold=k == 50)
         if k == 50:
             last = before, height
-    s.line(X(46), 312, X(54.7), 312, INK, 1.5)
-    s.curve([(X(46 + i / 10), Y(below((i / 10 - 4) / 5))) for i in range(88)], ORANGE, 3)
+    s.line(X(48), 312, X(52.7), 312, INK, 1.5)
+    s.curve([(X(48 + i / 10), Y(below((i / 10 - 2) / 5))) for i in range(48)], ORANGE, 3)
     low, high = last
     s.line(X(50) - 12, Y(low), X(50) - 12, Y(high), INK, 2)
     for y in (low, high):
         s.line(X(50) - 17, Y(y), X(50) - 7, Y(y), INK, 2)
     s.text(X(50) - 24, Y(high) + 2, t['jump'], at='end', bold=True)
-    s.arrow(X(50) + 10, Y(.5), X(50) + 10, Y(low), INK, 2, head=8)
-    s.text(X(50) + 22, Y((low + .5) / 2) + 14, t['half'], at='start', bold=True)
+    s.line(X(50) + 12, Y(low), X(50) + 12, Y(.5), INK, 2)
+    for y in (low, .5):
+        s.line(X(50) + 7, Y(y), X(50) + 17, Y(y), INK, 2)
+    s.text(X(50) + 24, Y((low + .5) / 2) + 6, t['half'], at='start', bold=True)
     s.dot(X(50), Y(.5), ORANGE, 6)
     s.text(X(50.4), 360, t['heads'], size=15)
     return s

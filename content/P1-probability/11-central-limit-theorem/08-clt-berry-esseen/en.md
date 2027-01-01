@@ -11,7 +11,7 @@ The word "about" stood nine times on the slate, and the market master put a ring
 
 ## A number beside the word
 
-In 11.2 we found out what "about" can mean. The stair of the sum and the smooth stair of the hill are drawn on top of each other, and one looks for the largest gap between them. If one knows this gap, then one has an answer to each question of the form "how probable is it that the sum is at most so large?": the hill is wrong by the gap at most. So one calculates gaps. Besides the coin, the die and the market wheel we take the well in the middle of the market. Its winch sticks, and how long one waits for the bucket follows the exponential law of Chapter 6, with a mean of one minute. The number in question is then the time that $n$ people need one after another.
+In 11.2 we found out what "about" can mean. The stair of the sum and the smooth stair of the hill are drawn on top of each other, and one looks for the largest gap between them. If one knows this gap, then one has an answer to each question of the form "how probable is it that the sum is at most so large?": the hill is wrong by the gap at most. So one calculates gaps. Besides the coin, the die and the market wheel we take the well in the middle of the market. Its winch sticks, and how long one waits for the bucket follows the exponential law of Chapter 6, with a mean of one minute: most waits are short, and now and then there is a long one. The number in question is then the time that $n$ people need one after another.
 
 | Terms n | Coin | Die | Market wheel | Waiting at the well |
 |---:|---:|---:|---:|---:|
@@ -20,11 +20,11 @@ In 11.2 we found out what "about" can mean. The stair of the sum and the smooth 
 | 100 | 0.040 | 0.012 | 0.021 | 0.013 |
 | 400 | 0.020 | 0.006 | 0.011 | 0.007 |
 
-(The laws were added up elsewhere, step by step.) Oliver read the table downwards and not across. "From 100 to 400 the terms are four times as many, and each gap is one half," he said. So it is, apart from the rounding. Each gap falls like 1 divided by $\sqrt n$. If one multiplies the gap of the coin by $\sqrt n$, one gets 0.375, 0.396, 0.398 and 0.399, and this row hardly moves any more. The root of the first tale has come back, and it is as strict as ever. For one more correct digit one needs a hundred times as many terms.
+(The laws were added up elsewhere, step by step.) Oliver read the table downwards and not across. "From 100 to 400 the terms are four times as many, and each gap is one half," he said. So it is, apart from the rounding. Each gap falls like 1 divided by $\sqrt n$. If one multiplies the gap of the coin by $\sqrt n$, one gets 0.375, 0.396, 0.398 and 0.399, and this row hardly moves any more. This is the root of the first tale. For one more correct digit one needs a hundred times as many terms.
 
 ![Figure 2. The largest gap against the number of terms. Each of the curves falls to one half when n becomes four times as large.](figs/02-en.svg)
 
-That the coin should be the worst of the four is surprising, for it is the fairest of them. Its trouble is the jump. With 100 coins the stair jumps in the middle, at 50 heads, by 0.080 at once. A smooth line that passes such a step must be wrong by at least half of its height, either before the jump or after it. That is 0.040, and no better curve could help. With the half step of 11.7 one goes around this. The waiting times have no jumps. Their gap comes from the lopsided part alone.
+That the coin should be the worst of the four is surprising, for it is the fairest of them. Its trouble is the jump. With 100 coins the stair jumps in the middle, at 50 heads, by 0.080 at once. A smooth line that passes such a step must be wrong by at least half of its height, either before the jump or after it. That is 0.040, and no better curve could help. With the half step of 11.7 one goes around this. The waiting times have no jumps. Their gap comes mostly from the lopsided part, which we weighed in 11.5.
 
 ![Figure 3. The middle of the stair for 100 coins. The curve of the hill goes through the step at half its height.](figs/03-en.svg)
 
@@ -32,7 +32,7 @@ That the coin should be the worst of the four is surprising, for it is the faire
 
 A table is a good thing, but it ends at four laws. The market master wanted a promise that he may write on the slate for each law and for each $n$. There is one. Andrew Berry found it in 1941 and Carl-Gustav Esseen in 1942.
 
-One needs a single number for the shape of the law. Take the distance from the mean without its sign, raise it to the third power, take the mean, and divide by the third power of the spread. For the market wheel the distances are 1, 1, 1, 0 and 3. The mean of their cubes is $30/5=6$, the cube of the spread is $1.549^3=3.72$, and $6/3.72=1.61$. We call this the **shape number**. It is never smaller than 1. For the coin it is exactly 1, because both sides lie at the same distance. The further a few values lie outside, the larger it becomes.
+One needs a single number for the shape of the law. Take the distance from the mean without its sign, raise it to the third power, take the mean, and divide by the third power of the spread. For the market wheel the distances are 1, 1, 1, 0 and 3. The mean of their cubes is $30/5=6$, the cube of the spread is $1.549^3=3.72$, and $6/3.72=1.61$. We call this the **shape number**. It is never smaller than 1. For the coin it is exactly 1, because both sides lie at the same distance. The further a few values lie outside, the larger it becomes. That is why one takes the third power. The second power gives the spread, and the spread is already in the hill. In the third power the far values count most: for the wheel the single distance 3 counts 27, and the three distances 1 count only 3 together.
 
 The **Berry-Esseen theorem** says that the largest gap is at most
 
@@ -47,7 +47,7 @@ It holds for all $n$, and not only for large ones, whenever the terms are indepe
 | Market wheel | 1.61 | 0.077 | 0.021 |
 | Waiting at the well | 2.41 | 0.115 | 0.013 |
 
-For the coin the promise is nearly used up. So nobody will ever replace 0.4748 by a much smaller number. For the well it is almost nine times too large. A promise that is to hold for each law in the world has to be careful, like an umbrella that must also fit a horse.
+For the coin the true gap nearly reaches the promise. Above we found that its gap is about $0.399/\sqrt n$. So with any number below 0.399 in place of 0.4748 the promise would be broken by the coin. For the well it is almost nine times too large. A promise that is to hold for each law in the world has to be careful, like an umbrella that must also fit a horse.
 
 ![Figure 4. The promise and the true gap, for 100 terms. The true gap never sticks out.](figs/04-en.svg)
 
@@ -67,7 +67,7 @@ For the coin the promise is nearly used up. So nobody will ever replace 0.4748 b
 
 ## The bell at the well
 
-Now to the sign. For the thirty people at the well the gap is only 0.024, and the seller had his hand open for the cheese. But the market master did not want a gap. He wanted a bell. It was to ring if a group of thirty took so long that something had to be wrong with the winch. It should not ring for nothing, or for nothing only once in a hundred groups.
+Now to the sign. For the thirty people at the well the gap is only 0.024, and the seller had his hand open for the cheese. But the market master wanted to hang up a bell there. It was to ring if a group of thirty took so long that something had to be wrong with the winch. A false alarm in one group out of a hundred would be allowed.
 
 The mean time is 30 minutes and the spread is $\sqrt{30}=5.48$ minutes. To the right of 2.326 the hill has the area 0.01. So the bell belongs at $30+2.326\cdot5.48=42.7$ minutes. The bell was already hanging when Alice added up the exact law:
 
@@ -77,11 +77,13 @@ The mean time is 30 minutes and the spread is $\sqrt{30}=5.48$ minutes. To the r
 | more than 2.326 spreads above | 0.0100 | 0.0170 |
 | more than 2.326 spreads below | 0.0100 | 0.0034 |
 
-In the first row the hill is good. In the second row it is wrong by only 0.007, and that is much less than the largest gap. But 0.007 on top of 0.010! The bell would ring for nothing in one group of 59 and not in one of 100. A second bell at 17.3 minutes, for groups that are suspiciously fast, would ring in one of about 290.
+In the first row the hill is good. In the second row it is wrong by only 0.007, and that is much less than the largest gap. But only 0.010 was allowed, and now 0.007 has come on top! The bell would ring for nothing in one group of 59 and not in one of 100. A second bell at 17.3 minutes, for groups that are suspiciously fast, would ring in one of about 290.
 
 ![Figure 5. The law of thirty waiting times and the hill. In the small windows below, the two tails are enlarged. On the right the hill is too low, and on the left it is too high.](figs/05-en.svg)
 
-The promise is not broken by this. For thirty people at the well it says that the gap is at most 0.21. An error of 0.21 is not worth talking about if the question is whether something happens in half of the cases. If the question is about one case in a hundred, then such a promise is a shrug. Small gaps are small in themselves, and not in comparison with a rare event. Whoever wants to know how probable a flood is, or an empty shelf, or a false alarm, should calculate the exact law, or take many more terms.
+Do more terms help? For a group of 300 people the same bell hangs at $300+2.326\cdot\sqrt{300}=340.3$ minutes, and it gives a false alarm with the chance 0.0123, in one group of 81. For 3000 people it is one group of 93. It gets better, but slowly.
+
+The promise is not broken by this. For thirty people at the well it says that the gap is at most 0.21. That is not much help even in the middle, where a chance of 0.5 could then be 0.29 or 0.71, and about one case in a hundred it says nothing. A gap that is small in the middle can be very large beside a rare event. Whoever wants to know how probable a flood is, or an empty shelf, or a false alarm, should calculate the exact law.
 
 ## What to ask the hill
 
@@ -95,7 +97,7 @@ The market master wiped the slate and wrote down what he would ask from now on, 
 | How lopsided is one term? | Take the shape number and the promise |
 | Do I ask about the middle or about the tail? | In the tail use the exact law |
 
-Thirty does not occur in this list. For the coin and the middle of the law, thirty is a decent number: the largest gap is 0.072. For a lopsided law and a rare event, three hundred may be too few.
+Thirty does not occur in this list. For the coin and the middle of the law, thirty is a decent number: the largest gap is 0.072. For a lopsided law and a rare event even three hundred may be too few, as the bell has shown.
 
 Alice went to the seller and helped him to make the sign true. They began behind the word ENOUGH. By the evening the sign read: 30 IS ENOUGH, FOR A COIN, IF A GAP OF 0.09 DOES NOT DISTURB YOU, AND NOT AT THE EDGE. (The 0.09 is the promise for thirty throws of a coin, rounded.) The sign was now longer than the cart, and there was nobody who wanted to have it. Then the baker bought it. It made an excellent shelf.
 
@@ -109,9 +111,9 @@ Alice went to the seller and helped him to make the sign true. They began behind
 **What the Slate Says Tonight**
 
 | A sum has a hill if its pieces are free,
-|     And none of them carries it all.
-| The gap has a promise that anyone reads:
-|     One over the root is small.
+|     And no single piece is too great.
+| Four times the pieces, and half is the gap:
+|     That stands with the rest on the slate.
 |
 | But out where the hill comes down to the plain
 |     And one in a hundred is all,
@@ -152,11 +154,11 @@ How to read the signs: $\sup_x$ is the largest gap over all places $x$. $\Phi$ i
 3. The seller has a new sign: 1000 IS ENOUGH. Can there be a law with a finite shape number for which 1000 terms still look nothing like a hill?
 
 ::: {.answers}
-**Answers.** 1. We need $\sqrt n\ge47.48$, so $n\ge2254.4$, that is 2255 throws. 2. The distances are 0.9 with the chance 0.1 and 0.1 with the chance 0.9. The mean cube is $0.0729+0.0009=0.0738$. The spread is 0.3, and its cube is 0.027. The shape number is 2.73. For 400 throws the gap is at most $0.4748\cdot2.73/20=0.065$. 3. Yes. Take a coin that shows heads with the chance 1 in 1000. Then 1000 throws bring no head at all in about 37 of 100 cases, as for the tubas of 11.4, and nothing at all lies to the left of this. Its shape number is about 32, and the promise is only 0.47.
+**Answers.** 1. We need $\sqrt n\ge47.48$, so $n\ge2254.4$, that is 2255 throws. 2. The distances are 0.9 with the chance 0.1 and 0.1 with the chance 0.9. The mean cube is $0.0729+0.0009=0.0738$. The spread is 0.3, and its cube is 0.027. The shape number is 2.73. For 400 throws the gap is at most $0.4748\cdot2.73/20=0.065$. 3. Yes. Take a coin that shows heads with the chance 1 in 1000. Then 1000 throws bring no head at all with the chance 0.37, as for the tubas of 11.4. So the law has a step of height 0.37 at 0 and nothing at all to the left of 0. Its shape number is about 32, and the promise is only 0.47.
 :::
 
 ## History notes
 
-**A race for a small number.** The theorem says that there is a fixed number that serves for all laws, but it does not say which. In 1956 Esseen showed that nothing below 0.4097 can be right. From above, one stood at 0.7655 until Irina Shevtsova came to 0.7056 in 2006. In 2009 several papers followed one another within months: Ilya Tyurin gave 0.5894 in June, and 0.4785 in November. In November 2011 Shevtsova proved 0.4748. In 1967 Vladimir Zolotarev had guessed that the lower number is the true one, and when she wrote, nobody had proved or refuted it.
+**A race for a small number.** The theorem says that there is a fixed number that serves for all laws, but it does not say which. In 1956 Esseen showed that nothing below 0.4097 can be right. From above, one stood at 0.7655 until Irina Shevtsova came to 0.7056 in 2006. In 2009 several papers followed one another within months: Ilya Tyurin gave 0.5894 in June, and 0.4785 in November. In November 2011 Shevtsova proved 0.4748. In 1967 Vladimir Zolotarev had guessed that 0.4097 is the true number, and when she wrote, nobody had proved or refuted it.
 
 *Source: I. Shevtsova, On the absolute constants in the Berry-Esseen type inequalities for identically distributed summands, arXiv 1111.6554, 2011.*
