@@ -18,13 +18,13 @@ SHORE = 498
 
 TEXT = {
     'en': dict(full='The ferry from above, with a hat on many of its seats, and Farlo with a plank on the landing', walk='Hats on the plank, on their way to the shore, and hats on the ferry',
-               sign='The plank lies between the ferry and the shore, and over it stands the minus sign', none='The ferry at the lighthouse: the plank lies there, and nobody walks',
+               sign='The ferry with all its passengers, a plank, those who went ashore, and the ferry with those who stayed. Below stands the sum', none='The ferry at the lighthouse: the plank lies there, and nobody walks',
                all='The ferry at the oak tree: the seats are empty, and the hats are ashore', cat='Euclid the cat sits on a seat of the empty ferry',
-               table='Spoons lie on both sides of a ruler, and a plate stands on the left'),
+               table='Spoons lie on a plate, and beside it lies a ruler'),
     'vi': dict(full='Con đò nhìn từ trên xuống, nhiều ghế có mũ, chú Farlo đứng trên bến cạnh tấm ván', walk='Mấy chiếc mũ đang qua ván lên bờ, mấy chiếc còn trên đò',
-               sign='Tấm ván nằm giữa đò và bờ, phía trên là dấu trừ', none='Đò ở chỗ hải đăng: ván đã bắc mà chẳng ai đi',
+               sign='Con đò lúc đầu đủ người, tấm ván, những người đã lên bờ, rồi con đò với những người ở lại. Bên dưới là phép trừ', none='Đò ở chỗ hải đăng: ván đã bắc mà chẳng ai đi',
                all='Đò ở chỗ cây sồi: ghế trống cả, mũ đều ở trên bờ', cat='Mèo Euclid ngồi trên một chiếc ghế của con đò vắng',
-               table='Thìa nằm ở hai phía của một cây thước, bên trái có chiếc đĩa'),
+               table='Thìa nằm trên một chiếc đĩa, bên cạnh là cây thước'),
 }
 
 
@@ -84,24 +84,36 @@ def draw(lang, t, num):
 
     # 2: three go over the plank
     s = scene(STAY, GO)
-    friends(s, 430, -20)
-    s.add(guest('farlo', 560, 172, .84, -1, -10))
+    s.add(guest('farlo', 452, 172, .84, -1, -10), kit.person('alice', 640, 268, .84, -1), kit.person('oliver', 552, 303, .9, -1, -14))  # Oliver stands where the plank ends
     s.save('02', lang, t['walk'])
 
     # 3: the plank is the sign
-    s = scene(STAY, ashore=GO, height=480)
-    s.rect(0, 0, 700, 212, CREAM)
-    s.line(0, 212, 700, 212, DARK, 2)
-    s.text(188, 150, '8', size=120, bold=True)
-    s.rect(376, 102, 108, 15, INK, r=3)
-    s.text(598, 150, '3', size=120, bold=True)
-    for x in (188, 430, 598):
-        s.line(x, 174, x, 200, '#c2410c', 3)
-        s.poly([(x, 208), (x - 8, 194), (x + 8, 194)], fill='#c2410c')
+    s = Sheet(700, 330)
+    s.rect(0, 0, 700, 184, '#9dcbd8')
+    s.rect(0, 184, 700, 146, CREAM)
+    s.line(0, 184, 700, 184, DARK, 2)
+    k = .7
+    s.rect(330, 0, 92, 184, WOOD)                                                         # a piece of the shore
+    for x in (330, 422):
+        s.line(x, 0, x, 184, DARK, 2.4)
+    for seated, x in ((HATS, 10), (STAY, 462)):
+        ferry(s, x, 32, k, seated, lambda x, y, k, n: head(x, y, k * 1.08, 0, HATS[n]))
+    s.rect(240, 78, 96, 26, '#e3c48f', DARK, 2.4, r=3)
+    for x in range(256, 336, 18):
+        s.line(x, 80, x, 102, DARK, .9)
+    for n, y in zip(GO, (44, 92, 140), strict=True):
+        s.add(head(376, y, .95, 0, HATS[n]))
+    s.text(118, 296, str(len(HATS)), size=100, bold=True)
+    s.rect(246, 254, 78, 14, INK, r=3)
+    s.text(376, 296, str(len(GO)), size=100, bold=True)
+    s.text(442, 290, '=', size=70, bold=True)
+    s.text(568, 296, str(len(STAY)), size=100, bold=True)
     s.save('03', lang, t['sign'])
 
     # 4: nobody at the lighthouse
     s = scene(STAY, place=lighthouse)
+    x, y = seat(X, Y, STAY[0], K)
+    s.add(f'<g transform="translate({x + 24:.1f} {y + 14:.1f}) rotate(-20)" stroke="{INK}" stroke-width="1.4"><ellipse rx="9" ry="12" fill="#fff"/><circle cy="2" r="5" fill="#edc03e"/></g>')  # the egg
     friends(s, 250)
     s.add(guest('farlo', 500, 172, .84, -1, 20), duck(606, 338, .8, -1))
     s.save('04', lang, t['none'])
@@ -124,13 +136,13 @@ def draw(lang, t, num):
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#fbf3e2')
     s.add('<ellipse cx="350" cy="182" rx="338" ry="138" fill="#dcb98a"/><ellipse cx="350" cy="174" rx="338" ry="138" fill="#ecd2a8"/>')
-    s.add(f'<ellipse cx="190" cy="172" rx="150" ry="98" fill="#fff" stroke="{INK}" stroke-width="2"/><ellipse cx="190" cy="172" rx="118" ry="74" fill="none" stroke="#c3d0d6" stroke-width="3"/>')
-    s.rect(360, 152, 120, 34, '#edc03e', INK, 2, r=2)
+    s.add(f'<ellipse cx="190" cy="172" rx="160" ry="98" fill="#fff" stroke="{INK}" stroke-width="2"/><ellipse cx="190" cy="172" rx="134" ry="76" fill="none" stroke="#c3d0d6" stroke-width="3"/>')
+    s.rect(372, 152, 120, 34, '#edc03e', INK, 2, r=2)
     for i in range(1, 12):
-        s.line(360 + 10 * i, 153, 360 + 10 * i, 165 if i % 5 else 171, INK, 1.4)
-    at_home, away = [(112 + 39 * i, 172) for i in range(5)], [(526 + 44 * i, 172) for i in range(3)]
-    assert (len(at_home), len(away)) == (len(STAY), len(GO))
-    for x, y in at_home + away:
+        s.line(372 + 10 * i, 153, 372 + 10 * i, 165 if i % 5 else 171, INK, 1.4)
+    at_home = [(190 + 31 * (i - 3.5), 172) for i in range(8)]                              # the start: nobody has got off
+    assert len(at_home) == len(HATS)
+    for x, y in at_home:
         s.add(f'<g transform="translate({x} {y})" stroke="{INK}" stroke-width="1.8"><path d="M-3.5 -8 L-4.5 56 Q0 62 4.5 56 L3.5 -8 Z" fill="#c3d0d6"/><ellipse cy="-28" rx="13" ry="21" fill="#dfe7ea"/><ellipse cy="-28" rx="8" ry="15" fill="#c3d0d6" stroke="none"/></g>')
     s.save('07', lang, t['table'])
 
