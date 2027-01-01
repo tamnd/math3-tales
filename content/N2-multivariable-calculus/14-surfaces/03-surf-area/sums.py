@@ -87,7 +87,11 @@ if __name__ == '__main__':
     slant = hypot(inside, high)
     assert (round(base, 3), round(inside, 3), round(high, 4), round(slant, 4)) == (.765, .076, .0625, .0985)
     assert round(base * slant / 2, 4) == .0377 and round(256 * base * slant / 2, 2) == 9.65 and round(degrees(atan(inside / high))) == 51
-    assert round(256 * base * high / 2, 2) == 6.12
+    assert round(256 * base * high / 2, 2) == 6.12 and round(base * high / 2, 4) == .0239
+    # the pole from one corner of a piece to the next
+    assert [round(pole(c, c), 3) for c in (1, 1.1, 1.01)] == [1.732, 1.849, 1.744]
+    # n = m²: the way in is π²/2 times the height of a layer
+    assert round(pi ** 2 / 2, 2) == 4.93 and round(hypot(1, pi ** 2 / 2), 2) == 5.04 and round(2 * pi * hypot(1, pi ** 2 / 2), 1) == 31.6
     assert round(degrees(atan(inside * 64))) == 78
     # more corners and more layers together
     table = {10: (6.88, 30.9, 302.6), 100: (6.29, 31.6, 3099.9), 1000: (6.28, 31.6, 31006.2)}

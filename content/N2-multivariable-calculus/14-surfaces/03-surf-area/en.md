@@ -29,7 +29,7 @@ They tried it on one piece first: the cloth over the square metre of grass betwe
 
 ![Figure 2. The same piece of cloth under 1, 4 and 16 boards, seen from in front of it. The more boards there are, the closer they lie.](figs/02-en.svg)
 
-The sums settle down near $2.37$. This is no accident. Each board touches the cloth, and the gap between them shrinks faster than the board does; that was Tuesday's table. So the mistake of each board becomes small compared with the board itself, and then the mistakes together become small compared with the whole sum.
+The sums settle down near $2.37$. This is no accident. Each board leans exactly as the cloth leans at its corner, and on a small piece the cloth hardly changes its lean. At $(1,1)$ the pole has the length $1.732$. A tenth of a metre further on, at $(1.1,1.1)$, it has $1.849$, and a hundredth further on, at $(1.01,1.01)$, it has $1.744$. So on a small piece one length of the pole is as good as another, and the mistake becomes small compared with the board itself.
 
 What the sums settle on is what we call the **surface area**. In words: add up the lengths of the poles, each times the piece of ground, or of flat cloth, to which it belongs. That is a double integral as in Chapter 10:
 
@@ -58,7 +58,7 @@ Alice wanted to see why it comes out so smooth. She cut the ball into five slice
 
 ![Figure 4. The ball inside a round wall that just touches it, cut into five slices of the same height. The numbers are square metres of cloth, inside the circle for the slice of the ball, on the right for the slice of the wall.](figs/04-en.svg)
 
-Take a very thin slice at the tilt $\varphi$. Its ring has the radius $a\sin\varphi$, which is small near the top. But near the top the cloth lies almost flat, so for the same height one needs a much wider strip: the strip has the width $a\,d\varphi$ and rises only by $a\sin\varphi\,d\varphi$. Multiply the way round by the width, $2\pi a\sin\varphi\cdot a\,d\varphi$, and it is $2\pi a$ times the height, without any $\varphi$. What the ring loses at the top, the slant gives back. So each slice of the ball needs as much as the slice of the wall beside it, and the whole ball as much as the whole wall, $2\pi a\cdot2a$.
+Take a very thin slice at the tilt $\varphi$. Its ring has the radius $a\sin\varphi$, which is small near the top. But near the top the cloth lies almost flat, so for the same height one needs a much wider strip. Along the cloth the strip has the width $a\,d\varphi$. The height on the ball is $a\cos\varphi$ with the slope $-a\sin\varphi$, so the strip covers only the height $a\sin\varphi\,d\varphi$. Multiply the way round by the width, $2\pi a\sin\varphi\cdot a\,d\varphi$, and it is $2\pi a$ times the height, without any $\varphi$. So each slice of the ball needs as much as the slice of the wall beside it, and the whole ball as much as the whole wall, $2\pi a\cdot2a$.
 
 ## The lantern
 
@@ -66,7 +66,7 @@ Oliver thought that the poles were a detour. In Chapter 3 one had measured a ben
 
 To be quite safe he chose something whose area everybody knew, a round wall of radius $1$ and height $1$ with the area $2\pi\approx6.28$. He drew rings on it, eight points on each ring, turned every second ring by half a step, and folded paper from point to point. That gives a pretty lantern. With one layer it had sixteen triangles. Then he put in more rings.
 
-![Figure 5. The round wall and Oliver's lanterns, all equally large. Every corner of every triangle lies on the wall. The numbers are the areas.](figs/05-en.svg)
+![Figure 5. The round wall and Oliver's lanterns, all equally large. Every corner of every triangle lies on the wall. The numbers are the areas. The lantern with 64 layers is left out, for its lines would run together.](figs/05-en.svg)
 
 | Layers | Triangles | Area of each triangle | Area of the lantern | Area of the wall |
 |---:|---:|---:|---:|---:|
@@ -75,7 +75,7 @@ To be quite safe he chose something whose area everybody knew, a round wall of r
 | $16$ | $256$ | $0.0377$ | $9.65$ | $6.28$ |
 | $64$ | $1024$ | $0.0297$ | $30.45$ | $6.28$ |
 
-With one layer it was a little too small, with four a little too large, and there Oliver was still content. At sixteen he counted the paper again. At sixty-four he had used almost five times as much as there is wall. All the corners are where they should be, and the area runs away.
+With one layer it was a little too small, with four a little too large, and there Oliver was still content. At sixteen he counted the paper again. At sixty-four he had used almost five times as much as there is wall, and still each corner was on the wall.
 
 ::: {.verse}
 **The Lantern**
@@ -86,20 +86,22 @@ With one layer it was a little too small, with four a little too large, and ther
 | One hardly saw them there.
 |
 | And yet the paper was too much,
-| However fine the fold:
-| For corners only learn to touch,
-| And not to stand as told.
+| However fine the fold.
+| A triangle whose corners touch
+| Can still lean, uncontrolled.
 :::
 
-Alice looked along one single triangle of the lantern with sixteen layers. Its base joins two points of a ring and cuts straight across the bend, so the middle of the base lies inside the wall, by $1-\cos22.5°\approx0.076$. Its third corner is on the next ring, back on the wall, but only $\frac1{16}=0.0625$ higher. So the paper goes further outward than upward. It lies more than it stands.
+Alice looked along one single triangle of the lantern with sixteen layers. Its base joins two points of a ring and has the length $2\sin22.5°\approx0.765$. It cuts straight across the bend, so the middle of the base lies inside the wall, by $1-\cos22.5°\approx0.076$. Its third corner is on the next ring, back on the wall, but only $\frac1{16}=0.0625$ higher. So the paper goes further outward than upward and leans far over.
 
-![Figure 6. One triangle with sixteen layers. From above one sees how far the base cuts in. From the side one sees that the paper leans far over, and that its pole does not point where the pole of the wall points.](figs/06-en.svg)
+![Figure 6. One triangle with sixteen layers. From above one sees how far the base cuts in. From the side one sees that the paper leans far over, and that its pole does not point where the pole of the wall points. Both poles stand on the outside.](figs/06-en.svg)
 
-If the triangle stood upright like the wall, it would be $0.0625$ high and all $256$ together would have $6.12$. In fact its height along the paper is $\sqrt{0.0625^2+0.076^2}\approx0.0985$, and that makes $9.65$. With more layers the step up gets smaller, but the way inward stays $0.076$, because there are still only eight points on each ring. In the end the triangles lie almost flat, one on top of the other, like a pile of collars.
+If the triangle stood upright like the wall, it would have the area $\frac12\cdot0.765\cdot0.0625\approx0.0239$, and all $256$ together would have $6.12$. In fact its height along the paper is $\sqrt{0.0625^2+0.076^2}\approx0.0985$. So its area is $\frac12\cdot0.765\cdot0.0985\approx0.0377$, and $256$ of them make $9.65$. With more layers the step up gets smaller, but the way inward stays $0.076$, because there are still only eight points on each ring. In the end the triangles lie almost flat, one on top of the other, like a pile of collars.
 
 ![Figure 7. The four lanterns against the wall. A smaller triangle is not enough.](figs/07-en.svg)
 
-"Then I need more points on each ring," said Oliver, "so that the triangles really get small." That helps, if the layers do not grow too fast. With $m$ points on a ring and $n$ layers the base cuts in by about $\frac{\pi^2}{2m^2}$, and each layer is $\frac1n$ high. If $n=m$, the base cuts in by much less than the height of a layer, the triangles stand up, and the area goes to $6.28$. If $n=m^2$, both shrink equally fast, and the area goes to about $31.6$. If $n=m^3$, it grows beyond every number.
+"Then I need more points on each ring," said Oliver, "so that the triangles really get small." That helps, if the layers do not grow too fast. Put $m$ points on a ring and take $n$ layers. Each layer is $\frac1n$ high. The base cuts in by $1-\cos\frac\pi m$, which is about $\frac{\pi^2}{2m^2}$, since $1-\cos x$ is about $\frac12x^2$ for a small $x$.
+
+Take $n=m^2$ first. Then the way in is $\frac{\pi^2}2\approx4.93$ times the height of a layer, however large $m$ is. So the height along the paper is always about $\sqrt{1+4.93^2}\approx5.04$ times the height of a layer, and the lantern goes to $5.04$ walls, about $31.6$. With fewer layers, $n=m$, the way in is only $\frac{4.93}m$ times the height of a layer. This goes to $0$, the triangles stand up, and the area goes to $6.28$. With $n=m^3$ it is $4.93\,m$ times as much, and the area grows beyond every number.
 
 | $m$ | $n=m$ | $n=m^2$ | $n=m^3$ |
 |---:|---:|---:|---:|
@@ -107,7 +109,7 @@ If the triangle stood upright like the wall, it would be $0.0625$ high and all $
 | $100$ | $6.29$ | $31.6$ | $3099.9$ |
 | $1000$ | $6.28$ | $31.6$ | $31006.2$ |
 
-So it does not help that the pieces touch the cloth. They must also lean as the cloth leans, which means that their poles must come closer and closer to the poles of the cloth. With Nell's boards this is so from the start, because each board is square to the pole at its own place. And with a path in Chapter 3 it came by itself: a short string between two points of a smooth path points almost in the direction of the path. A triangle has one more way to tip over.
+So it does not help that the pieces touch the cloth. They must also lean as the cloth leans, which means that their poles must come closer and closer to the poles of the cloth. With Nell's boards this is so from the start, because each board is square to the pole at its own place. And with a path in Chapter 3 it came by itself: a short string between two points of a smooth path points almost in the direction of the path. A triangle can also tip over sideways.
 
 ## The road so far
 
@@ -125,13 +127,13 @@ Wednesday ended in the kitchen. A kettle of soup stood under a small sail, and s
 >
 > **Graph** of $f$ over $D$: $\ A=\iint_D\sqrt{1+f_x^2+f_y^2}\,dx\,dy$, at least the area of $D$.
 >
-> **Turned line** with the distance $g$ and the height $h$: $\ A=2\pi\int_a^b g\,\sqrt{(g')^2+(h')^2}\,ds$.
+> **Turned line** with the distance $g(s)$ and the height $h(s)$, where $s$ runs from $s_0$ to $s_1$: $\ A=2\pi\int_{s_0}^{s_1} g\,\sqrt{(g')^2+(h')^2}\,ds$.
 >
 > **Sphere** of radius $a$: $\ A=4\pi a^2$. The part between two heights $H$ apart has the area $2\pi aH$.
 >
 > **The lantern.** With $m$ points on each ring and $n$ layers, $A(m,n)=2m\sin\frac\pi m\sqrt{1+n^2\bigl(1-\cos\frac\pi m\bigr)^2}$. Its corners lie on the wall, yet it need not approach $2\pi$.
 
-Read $dS$ as "a small piece of cloth" and $du\,dv$ as "the small piece of flat ground to which it belongs". The formula with the poles is our definition of area. Two things we take on trust: the sums with the boards always settle down, because the length of the pole changes without a jump, and triangles on a smooth surface give the right area if their poles approach the poles of the surface.
+Read $dS$ as "a small piece of cloth" and $du\,dv$ as "the small piece of flat ground to which it belongs". On the round tent $g=s$ and $h=4.5-\frac12s^2$, and the formula for the turned line is the integral with the rings. The formula with the poles is our definition of area. Two things we take on trust: the sums with the boards always settle down, because the length of the pole changes without a jump, and triangles on a smooth surface give the right area if their poles approach the poles of the surface.
 
 ## Alice's notebook
 

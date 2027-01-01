@@ -30,7 +30,7 @@ TEXT = {
     'vi': dict(
         bill='hóa đơn: 28,27 m²', ground='mặt cỏ dưới lều', need='vải: khoảng 64,1 m²', one='1 tấm ván', four='4 tấm ván', many='16 tấm ván', sum='cộng lại', cloth='chính tấm vải',
         east='u', north='v', above='mặt đất nhìn từ trên', tent='chiếc lều', ring='vòng', ball='quả bóng', wall='bức tường quanh bóng', slices='5 lát cao bằng nhau',
-        smooth='bức tường', layer='1 tầng', layers='tầng', side='cắt ngang, nhìn từ bên, phóng to', top='nhìn từ trên xuống', paper='giấy', inside='0,076', up='0,0625', corner='góc', middle='giữa cạnh đáy', wpole='sào của tường', ppole='sào của giấy',
+        smooth='bức tường', layer='1 tầng', layers='tầng', side='cắt ngang, nhìn từ bên, phóng to', top='nhìn từ trên xuống', paper='giấy', inside='0,076', up='0,0625', corner='góc', middle='trung điểm của đáy', wpole='sào của tường', ppole='sào của giấy',
         road=[('Tờ hóa đơn', 'đất không phải là vải'), ('Ván nhỏ', 'cộng độ dài các sào'), ('Cả chiếc lều', 'ba vòng tính tay'),
               ('Quả bóng', 'lát bằng nhau, vải bằng nhau'), ('Chiếc đèn', 'chạm tường mà vẫn sai'), ('Lý do', 'các cây sào phải khớp')],
         titles=['Người bán vải quỳ cầm thước dây cạnh chiếc lều, bà Nell đứng phía bên kia: đường đậm trên mặt đất là thứ ông đã đo, đường cong phía trên là vải',
@@ -38,7 +38,7 @@ TEXT = {
                 'Bên trái là mặt đất chia thành ba vòng rộng 1, bên phải là ba vòng ấy trên chiếc lều, có ghi số vải của từng vòng',
                 'Quả bóng bán kính 2 nằm trong một bức tường tròn, cả hai cắt thành năm lát cao bằng nhau: mỗi lát của quả bóng cần đúng bằng số vải của lát tường bên cạnh',
                 'Bức tường nhẵn và ba chiếc đèn gấp có 1, 4 và 16 tầng, vẽ cùng một cỡ',
-                'Một tam giác của chiếc đèn 16 tầng: nhìn từ trên xuống, điểm giữa cạnh đáy lùi vào trong tường 0,076, còn nhìn từ bên thì tam giác chỉ cao 0,0625, nên tờ giấy gần nằm hơn là đứng',
+                'Một tam giác của chiếc đèn 16 tầng: nhìn từ trên xuống, trung điểm của đáy lùi vào trong tường 0,076, còn nhìn từ bên thì tam giác chỉ cao 0,0625, nên tờ giấy gần nằm hơn là đứng',
                 'Các thanh cho diện tích của đèn có 1, 4, 16 và 64 tầng, và vạch 6,28 của bức tường',
                 'Sáu ô: tờ hóa đơn, ván nhỏ, cả chiếc lều, quả bóng, chiếc đèn, lý do']),
 }
@@ -64,7 +64,7 @@ def tiles(t, num):
         m = 24
         smooth = [[tent(a, c), tent(b, c), tent(b, d), tent(a, d)] for a, b in zip(steps(1, 2, m), steps(1, 2, m)[1:], strict=False)
                   for c, d in zip(steps(1, 2, m), steps(1, 2, m)[1:], strict=False)]
-        p.faces(smooth, LINEN, edge='none', width=0)
+        p.faces(smooth, '#7f6f45', edge='none', width=0, shade=.1)
         h = 1 / n
         plates = []
         for i in range(n):
@@ -160,20 +160,21 @@ def close(t, num):
     s.dot(*q(cos(a), 0), BLUE, 6)
     s.text(x0, q(cos(a), 0)[1] + 28, t['middle'], BLUE, size=15)
     s.text(x0, q(1, 0)[1] - 12, t['corner'], size=15), s.text(x0 - 105, q(1, .27)[1] - 14, t['smooth'], size=15)
-    s.line(*q(1, 0), *q(cos(a), 0), GREY, 1.5, '5 5'), s.text(x0 + 8, q(.965, 0)[1] + 5, t['inside'], at='start', size=15)
-    k2, wall, low = 1500, 560, 200
+    s.line(*q(1, 0), *q(cos(a), 0), INK, 1.5, '4 3')
+    s.text(x0 + 112, q(1, 0)[1] - 24, t['inside'], size=15), s.line(x0 + 90, q(1, 0)[1] - 24, x0 + 3, q(.965, 0)[1], GREY, 1.2)
+    k2, wall, low = 1500, 520, 200
     deep, high = 1 - cos(a), 1 / 16
     s.line(wall, 60, wall, 330, INK, 4), s.text(wall, 350, t['smooth'], size=15)
     m, c = (wall - k2 * deep, low), (wall, low - k2 * high)
     s.line(*m, *c, ORANGE, 6), s.line(*m, wall, low, GREY, 1.5, '5 5')
     s.dot(*m, BLUE, 6), s.dot(*c, INK, 5)
-    s.text((m[0] + wall) / 2, low + 20, t['inside'], size=15)
+    s.text(m[0] + 30, low + 20, t['inside'], size=15)
     s.text(wall + 9, low - k2 * high / 2 + 5, t['up'], at='start', size=15)
     mid = ((m[0] + c[0]) / 2, (m[1] + c[1]) / 2)
     size = hypot(deep, high)
-    s.arrow(*mid, mid[0] - 70 * high / size, mid[1] - 70 * deep / size, GREEN, 4)
-    s.text(mid[0] - 70 * high / size - 4, mid[1] - 70 * deep / size - 10, t['ppole'], GREEN, size=15, bold=True)
-    s.arrow(wall, 265, wall - 70, 265, GREEN, 4), s.text(wall - 78, 270, t['wpole'], GREEN, at='end', size=15, bold=True)
+    s.arrow(*mid, mid[0] + 72 * high / size, mid[1] + 72 * deep / size, GREEN, 4)
+    s.text(wall + 9, mid[1] + 72 * deep / size + 8, t['ppole'], GREEN, at='start', size=15, bold=True)
+    s.arrow(wall, 265, wall + 72, 265, GREEN, 4), s.text(wall + 9, 290, t['wpole'], GREEN, at='start', size=15, bold=True)
     s.text(m[0] - 8, m[1] + 22, t['middle'], BLUE, at='end', size=15)
     return s
 

@@ -104,7 +104,7 @@ In the first line the rule is followed on beyond the edge of the tent, down into
 
 On the ball tent of the small children the two arrows are
 
-$$\mathbf r_\varphi=(2\cos\varphi\cos\theta,\ 2\cos\varphi\sin\theta,\ -2\sin\varphi),\qquad \mathbf r_\theta=(-2\sin\varphi\sin\theta,\ 2\sin\varphi\cos\theta,\ 0).$$
+$$\begin{aligned}\mathbf r_\varphi&=(2\cos\varphi\cos\theta,\ 2\cos\varphi\sin\theta,\ -2\sin\varphi),\\ \mathbf r_\theta&=(-2\sin\varphi\sin\theta,\ 2\sin\varphi\cos\theta,\ 0).\end{aligned}$$
 
 The third number of the cross product is $4\cos\varphi\sin\varphi\,(\cos^2\theta+\sin^2\theta)=2\sin\varphi\cdot2\cos\varphi$, and $2\cos\varphi$ is the height of the place, seen from the middle of the ball. The other two numbers come out in the same way: each is $2\sin\varphi$ times the number of the place. So all spines point straight away from the middle, as on a chestnut. Only at the very top, where $\varphi=0$, and at the very bottom, where $\varphi=180°$, the recipe gives $(0,0,0)$, and that has no direction. Must the spine at the top be left out?
 

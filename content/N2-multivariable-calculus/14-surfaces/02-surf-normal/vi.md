@@ -101,7 +101,7 @@ $$2(x-2)+2(y-2)+(z-0{,}5)=0.$$
 
 Trên chiếc lều quả bóng của các em bé, hai mũi tên là
 
-$$\mathbf r_\varphi=(2\cos\varphi\cos\theta;\ 2\cos\varphi\sin\theta;\ -2\sin\varphi),\qquad \mathbf r_\theta=(-2\sin\varphi\sin\theta;\ 2\sin\varphi\cos\theta;\ 0).$$
+$$\begin{aligned}\mathbf r_\varphi&=(2\cos\varphi\cos\theta;\ 2\cos\varphi\sin\theta;\ -2\sin\varphi),\\ \mathbf r_\theta&=(-2\sin\varphi\sin\theta;\ 2\sin\varphi\cos\theta;\ 0).\end{aligned}$$
 
 Số thứ ba của tích có hướng là $4\cos\varphi\sin\varphi\,(\cos^2\theta+\sin^2\theta)=2\sin\varphi\cdot2\cos\varphi$, mà $2\cos\varphi$ là độ cao của chỗ đang xét, tính từ tâm quả bóng. Hai số kia tính ra cũng vậy. Tóm lại, cây sào bằng $2\sin\varphi$ nhân với mũi tên từ tâm quả bóng tới chỗ đang xét. Vậy gai nào cũng chỉ thẳng ra xa tâm, như vỏ hạt dẻ gai. Riêng ở đỉnh, nơi $\varphi=0$, và ở đáy, nơi $\varphi=180°$, công thức cho $(0;0;0)$, mà mũi tên ấy thì không chỉ hướng nào cả. Có phải bỏ trống cái gai trên đỉnh không?
 
