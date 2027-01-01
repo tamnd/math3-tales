@@ -21,6 +21,10 @@ if __name__ == '__main__':
         best = max(x * y for x, y in floors(cards))
         assert best == (10 * a + d) * (10 * b + c) and best > (10 * a + c) * (10 * b + d)
     assert (20 + 3) * (10 + 4) == 200 + 3 * 10 + 4 * 2 * 10 + 3 * 4 == 200 + 110 + 12 == 322 and 24 * 15 == 200 + 4 * 10 + 5 * 2 * 10 + 20 == 360
+    arm, inside, sheet = 5, 31, 30                                                 # the corner of card closes each floor up to 30 by 30
+    assert all(inside >= side for side in range(1, sheet + 1)) and inside + arm == 36 and 36 * 5 == 180 and sheet * 5 == 150
+    assert 70 * 3 + 50 * 2 == 310 and 70 * 2 + 50 * 3 == 290 and 2 * 3 == 6 and 3500 + 310 + 6 == 3816 and 3500 + 290 + 6 == 3796
+    assert sorted(parts(12, 42, 10, 40)) == sorted(parts(21, 24, 20, 20)) == [4, 20, 80, 400] and 1976 * 10 == 19760
     assert 300 + 20 + 6 == 326 and 30 * 3 == 90 and 326 + 90 == 32 * 13 == 416                                          # puzzle 1
     assert 3 * 415 == 1245 and 1245 - 10 == 1235 and 1000 + 200 + 10 * (1 + 1) * 3 + 5 == 1265                           # puzzle 2
     assert [a for a in range(30, 40) if 200 < a * 6 < 300 and a * 6 % 10 == 2] == [37]  # puzzle 3
