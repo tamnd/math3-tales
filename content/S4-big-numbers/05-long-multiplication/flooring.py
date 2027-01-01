@@ -12,7 +12,7 @@ SAND = TINTS[0]
 SLAB = 6                                                                           # the thickness of a tile in a stick
 STICK = (SLAB * 10, 14)                                                            # how wide and how high a stick is with k = 1
 PACKET = (2 * STICK[0] + 2, 5 * STICK[1])
-TOP = dict(oliver=dict(coat='#2f6f8f', hair='#8a5a2b'), alice=dict(coat='#d9a41c', hair='#2f2320'), william=dict(coat='#4d7c5a', hair='#a7a096'))
+TOP = dict(oliver=dict(coat='#2f6f8f', hair='#8a5a2b'), alice=dict(coat='#d9a41c', hair='#2f2320'), william=dict(coat='#4d7c5a', hair='#a7a096'), abel=dict(coat='#6b5a94', hair='#e9e6df'))
 
 
 def _stick(x, y, tint=SAND):
@@ -99,7 +99,7 @@ def written(s, x, y, top, times, rows, total, lang, size=34, carries=(), places=
 
 
 def above(who, x, y, k=1.0, turn=0):
-    """Oliver, Alice or William from above, 76 wide times k. turn 0: the person looks down the page, 90: to the left, 180: up, -90: to the right."""
+    """Oliver, Alice, William or the professor (abel) from above, 76 wide times k. turn 0: the person looks down the page, 90: to the left, 180: up, -90: to the right."""
     c = TOP[who]
     g = ''
     for side in (-1, 1):
