@@ -36,7 +36,7 @@ Sau mỗi nước đi, giáo sư lại lịch sự nhích sang một bên. Sau n
 
 "Chẳng bao giờ rỗng được," Oliver nói. "Mình đã lấy ra năm quả, thế mà trong túi lại nhiều hơn lúc đầu một trăm năm mươi hai quả."
 
-Số bóng chỉ giảm khi ta lấy ra quả số 1, hoặc khi có ai đó biết nhún nhường. Nếu đem cộng các số ghi trên bóng thì cũng chẳng khá hơn. Lúc đầu tổng là $3+3+2+1+1+1=11$, sau nước thứ nhất đã là $18$.
+Số bóng chỉ giảm khi ta lấy ra quả số 1, hoặc khi có ai lấy ra mà chẳng bỏ gì vào. Nếu đem cộng các số ghi trên bóng thì cũng chẳng khá hơn. Lúc đầu tổng là $3+3+2+1+1+1=11$, sau nước thứ nhất đã là $18$.
 
 ## Bảng giá của Oliver
 
@@ -46,19 +46,19 @@ Trong truyện về những chiếc chốt, cái lỗ gần đích nặng hơn c
 |---|---:|---:|---:|---:|---:|---:|
 | Túi nặng | 213 | 155 | 154 | 153 | 365 | 455 |
 
-Ba nước đầu rất êm. Đến nước thứ tư, một quả số 3 ra đi, nhẹ bớt $100$, nhưng ba mươi quả số 2 và mười hai quả số 1 chui vào, nặng thêm $312$. Bảng giá đổ sụp.
+Ba nước đầu rất êm. Đến nước thứ tư, một quả số 3 ra đi, nhẹ bớt $100$, nhưng ba mươi quả số 2 và mười hai quả số 1 chui vào, nặng thêm $312$. Thế là bảng giá hỏng.
 
 "Thế thì cho quả số 3 nặng một nghìn," Oliver nói.
 
-Bác Corbren nhìn cậu, hiền từ, rồi nắm lấy càng xe. Quả số 1 phải có trọng lượng, nếu không thì lấy quả số 1 ra túi chẳng nhẹ đi. Nhưng đã vậy thì dù quả số 2 nặng bao nhiêu, cứ đủ nhiều quả số 1 là nặng hơn, và bác Corbren sẽ chở lên đủ từng ấy. Quả số 2 nặng $10$ thì mười một quả số 1 là đủ. Quả số 2 nặng một triệu thì bác cần một triệu lẻ một quả. Trọng lượng phải định trước khi chơi, còn xe bóng thì bác chất sau khi đã biết trọng lượng. Cho nên **không bảng giá nào đứng vững trước bác**.
+Bác Corbren nhìn cậu, hiền từ, rồi nắm lấy càng xe. Quả số 1 phải nặng một chút, nếu không thì lấy quả ấy ra, túi chẳng nhẹ đi. Nhưng thế thì gom đủ nhiều quả số 1 là nặng hơn một quả số 2, dù quả số 2 nặng đến đâu, và bác Corbren sẽ chở lên đủ. Chẳng hạn quả số 1 nặng $1$. Quả số 2 nặng $10$ thì mười một quả số 1 là đủ, quả số 2 nặng một triệu thì một triệu lẻ một quả là đủ. Trọng lượng phải định trước khi chơi, còn xe bóng thì bác chất sau khi đã biết trọng lượng. Cho nên **không bảng giá nào đứng vững trước bác**.
 
-Lỗi ở đây do phép cộng, dù ta có chọn trọng lượng khéo đến đâu. Khi cộng lại, nhiều cái nhỏ gộp vào có thể nặng hơn một cái lớn, mà ở đây chuyện ấy không được phép xảy ra.
+Lỗi là ở phép cộng, dù ta có chọn trọng lượng khéo đến đâu. Khi cộng lại, nhiều cái nhỏ gộp vào có thể nặng hơn một cái lớn, mà ở đây chuyện ấy không được phép xảy ra.
 
 ## Chỗ đầu tiên quyết định
 
-Alice thôi không cộng nữa. Cô bé viết ba số đếm cạnh nhau, số quả 3 trước, rồi đến số quả 2, cuối cùng là số quả 1. Lúc đầu là $(2,1,3)$. Sau đó cô so sánh những bộ ba như thế theo cách từ điển xếp các từ.
+Alice thôi không cộng nữa. Cô bé viết ba số lượng cạnh nhau, số quả 3 trước, rồi đến số quả 2, cuối cùng là số quả 1. Lúc đầu là $(2,1,3)$. Sau đó cô so sánh những bộ ba như thế theo cách từ điển xếp các từ.
 
-Trong từ điển, từ *áy náy* đứng trước từ *ba*. Chữ cái y đứng tận cuối bảng chữ cái, nhưng chẳng ai để ý, vì hai chữ cái đầu là a và b đã quyết định xong. Chỉ khi chữ cái đầu giống nhau, người ta mới nhìn đến chữ cái thứ hai.
+Trong từ điển, từ *áy náy* đứng trước từ *ba*. Chữ y trong *áy* đứng cuối bảng chữ cái, nhưng chẳng ai để ý, vì chữ cái đầu của hai từ là a và b đã quyết định xong. Chỉ khi chữ cái đầu giống nhau, người ta mới nhìn đến chữ cái thứ hai.
 
 Với các bộ số cũng vậy. **Đi từ trái sang phải đến chỗ đầu tiên mà hai bộ số khác nhau. Bộ nào có số nhỏ hơn ở chỗ ấy thì là bộ nhỏ hơn, phía sau có gì cũng mặc.** Cách so sánh này gọi là **thứ tự từ điển**.
 
@@ -72,7 +72,7 @@ Thế là $(0,33,125)$ nhỏ hơn $(2,1,3)$, tuy béo hơn rất nhiều. Bây g
 | quả số 2 | giữ nguyên | bớt 1 | giữ nguyên hoặc tăng | số quả 2 |
 | quả số 1 | giữ nguyên | giữ nguyên | bớt 1 | số quả 1 |
 
-Ở mỗi dòng, chỗ đầu tiên thay đổi đều giảm. Vậy nước đi nào cũng làm bộ số nhỏ đi, bất kể bao nhiêu xe bóng từ dưới hầm chở lên. Đây chính là thứ chỉ giảm mà ta tìm, gồm ba số xếp theo một thứ tự cố định:
+Ở mỗi dòng, con số đầu tiên bị đổi, tính từ trái sang, đều giảm. Vậy nước đi nào cũng làm bộ số nhỏ đi, bất kể bao nhiêu xe bóng từ dưới hầm chở lên. Bộ số ấy là một nửa bất biến không lúc nào đứng yên, gồm ba số xếp theo một thứ tự cố định:
 
 $$(2,1,3)>(1,5,5)>(1,4,14)>(1,4,13)>(0,34,25)>(0,33,125)$$
 
@@ -80,22 +80,22 @@ $$(2,1,3)>(1,5,5)>(1,4,14)>(1,4,13)>(0,34,25)>(0,33,125)$$
 **Lời bà cô dặn sau tấm thẻ**
 
 | Rút ra một quả số ba,
-| Bầy hai, lũ một cả nhà kéo vô.
-| Túi phình như chiếc bồ ngô,
-| Mà ba thì bớt, đố cô thêm vào.
-| Hỏi xem túi cạn hôm nào,
-| Chẳng ai nói trước, chỉ hao đến cùng.
+| Số hai, số một cả nhà kéo sang.
+| Rút hai, số một rộn ràng
+| Ùa vào, túi béo, hai càng ít đi.
+| Bao giờ cạn túi, hỏi chi,
+| Chẳng ai nói trước, đến kỳ thì thôi.
 :::
 
 ## Vì sao phải có lúc kết thúc
 
-Alice chưa yên tâm. Một số tự nhiên giảm dần thì chỉ có ngần ấy bậc để đi xuống đến số 0. Còn dưới bộ $(1,0,0)$ lại có vô số bộ khác: $(0,1,0)$, $(0,2,0)$, $(0,1000,7)$ và nhiều nữa. Sao không thể lang thang mãi trong đám ấy?
+Alice chưa yên tâm. Một số tự nhiên giảm dần thì chỉ có hữu hạn bậc để đi xuống đến số 0. Còn dưới bộ $(1,0,0)$ lại có vô số bộ khác: $(0,1,0)$, $(0,2,0)$, $(0,1000,7)$ và nhiều nữa. Sao không thể lang thang mãi trong đám ấy?
 
-Hãy nhìn riêng các quả số 3. Không nước đi nào bỏ quả số 3 vào túi, nên số quả 3 không bao giờ tăng. Đó là một số tự nhiên, nên chỉ giảm được vài lần, với chiếc túi của chúng ta thì nhiều nhất là hai lần. Sau lần giảm cuối cùng, không ai lấy ra quả số 3 nào nữa.
+Hãy nhìn riêng các quả số 3. Không nước đi nào bỏ quả số 3 vào túi, nên số quả 3 không bao giờ tăng, và chỉ giảm được vài lần, với chiếc túi của chúng ta thì nhiều nhất là hai lần. Sau lần giảm cuối cùng, không ai lấy ra quả số 3 nào nữa. Có thể trong túi vẫn còn một quả số 3 mà người chơi không muốn đụng đến. Chẳng sao cả: quả số 3 nằm yên trong túi thì không kéo thêm gì vào.
 
 Từ lúc ấy cũng không còn quả số 2 mới nào vào túi, vì quả số 2 chỉ vào thay cho quả số 3. Thế là bây giờ số quả 2 chỉ còn có thể giảm. Có thể đó là một số khổng lồ. Nhưng đó cũng là một số tự nhiên, và sẽ đến lần giảm cuối cùng.
 
-Từ lúc ấy không còn quả số 1 mới nào vào túi. Chỉ còn lại một đống quả số 1, và mỗi nước đi lấy bớt một quả. Cuối cùng đống ấy cũng hết.
+Từ lúc ấy không còn quả số 1 mới nào vào túi, và mỗi nước đi lấy bớt một quả số 1. Vậy các nước đi phải có lúc hết. Còn vì sao khi ấy túi lại rỗng? Hễ trong túi còn bóng, dù mang số mấy, thì vẫn lấy được quả ấy ra. Cho nên **cuộc chơi chỉ có thể dừng khi túi rỗng**, và quả số 3 chẳng ai muốn đụng kia rồi cũng phải ra khỏi túi.
 
 ![Hình 4. Trọn một cuộc chơi, từ hai quả số 3 đến chiếc túi rỗng, gồm 23 nước đi. Sau lần giảm cuối cùng của quả số 3, không quả số 2 nào vào thêm. Sau lần giảm cuối cùng của quả số 2, không quả số 1 nào vào thêm.](figs/04-vi.svg)
 
@@ -111,11 +111,11 @@ Ta lấy trường hợp nhỏ nhất: trong túi chỉ có một quả số 2. 
 |---|---:|---:|---:|---:|
 | Số nước đi đến khi túi rỗng | 1 | 6 | 101 | 1 000 001 |
 
-Cuộc chơi nào cũng có lúc kết thúc. Nhưng không có số nước đi nào đủ cho mọi cuộc chơi, vì bác Corbren bao giờ cũng chở thêm được một quả. Ai nói ngay từ đầu "sau một triệu nước là xong" thì thua cuộc. Ai nói "rồi sẽ xong" thì đúng.
+Cuộc chơi nào cũng có lúc kết thúc. Nhưng không có số nước đi nào đủ cho mọi cuộc chơi, vì bác Corbren bao giờ cũng chở thêm được một quả. Ngay từ đầu, câu "rồi sẽ xong" là đúng, còn câu "sau một triệu nước là xong" thì không.
 
 ![Hình 5. Từ một quả số 2, có thể xảy ra những gì. Mỗi hàng là một cuộc chơi, hàng nào cũng có chỗ kết thúc. Không có hàng nào dài nhất.](figs/05-vi.svg)
 
-Đó cũng là lý do sâu hơn khiến Oliver không tìm được trọng lượng. Giả sử có một số tự nhiên cứ mỗi nước đi lại giảm. Khi ấy giá trị lúc đầu của số này cho biết có nhiều nhất bao nhiêu nước đi. Với chiếc túi này, không ai nói trước được điều đó. Vậy **không có một số tự nhiên duy nhất nào** giảm ở mọi nước đi, và ta thật sự cần đến cả bộ ba.
+Đó cũng là lý do sâu hơn khiến Oliver không tìm được trọng lượng. Giả sử túi nào cũng có một số tự nhiên đi kèm, và cứ mỗi nước đi thì số ấy lại giảm. Nếu với chiếc túi chỉ có một quả số 2, số ấy là $500$ thì có nhiều nhất $500$ nước đi. Nhưng bác Corbren chở lên năm trăm quả số 1, và cuộc chơi dài $501$ nước. Thay $500$ bằng số nào khác thì cũng vậy. Cho nên **không có một số tự nhiên duy nhất nào** giảm ở mọi nước đi, và ta thật sự cần đến cả bộ ba.
 
 ## Cuốn từ điển không có trang đầu
 
@@ -135,13 +135,13 @@ Dấu hiệu của loại bài này là một nước đi làm một thứ bớt
 
 Gần tối, chiếc xe cút kít long mất bánh. Bác Corbren dựng xe vào góc, và từ đó không còn quả bóng mới nào. Trong túi còn $33+125=158$ quả. Sau $158$ nước nữa, tất cả là $163$ nước, chiếc túi đổ xẹp xuống vì chẳng còn gì bên trong chống đỡ, còn giáo sư Abel lại ngồi lên ghế và giở sang trang.
 
-Từ trưa ông đã biết thế nào cũng có lúc này, mà chẳng thể nói cho ai biết là lúc nào. Liệu có thứ gì mà ngay từ đầu ta nói được, đúng đến từng phút, khi nào sẽ xong?
+Từ trưa ông đã biết thế nào cũng có lúc này, mà chẳng thể nói cho ai biết là lúc nào. Liệu có thứ gì mà ngay từ đầu ta đã nói được khi nào xong, đúng đến từng phút?
 
 ## Bí mật toán học
 
 > **Thứ tự từ điển.** Cho hai bộ số khác nhau, dài bằng nhau $a=(a_1,\ldots,a_k)$ và $b=(b_1,\ldots,b_k)$. Gọi $i$ là chỗ đầu tiên có $a_i\neq b_i$. Khi đó $a<b$ nếu $a_i<b_i$.
 >
-> **Phải dừng.** Nếu mọi số trong bộ đều là số tự nhiên thì không bộ số nào có độ dài cố định $k$ giảm mãi được theo thứ tự này. Số thứ nhất không bao giờ tăng, nên chỉ giảm hữu hạn lần. Sau lần giảm cuối cùng của số thứ nhất, số thứ hai cũng như vậy, và cứ thế đến số cuối cùng.
+> **Phải dừng.** Nếu mọi số trong bộ đều là số tự nhiên thì không bộ số nào có độ dài cố định $k$ giảm mãi được theo thứ tự này. Số thứ nhất không bao giờ tăng, nên chỉ giảm hữu hạn lần. Sau lần giảm cuối cùng của số thứ nhất, số thứ hai cũng như vậy, và cứ thế đến số cuối cùng. Với trò chơi chiếc túi, hễ còn bóng là còn nước đi, nên bộ số cuối cùng là $(0,0,0)$.
 >
 > **Chiếc túi.** Nếu có $c_j$ quả bóng mang số $j$ thì mỗi nước đi làm bộ $(c_3,c_2,c_1)$ nhỏ đi. Vậy cuộc chơi nào cũng kết thúc.
 >
@@ -171,6 +171,6 @@ Con số nhỏ ở dưới mỗi chữ cái chỉ cho biết đó là chỗ th�
 
 ## Ghi chú lịch sử
 
-**Liệu có lúc nào dừng?** Tháng 6 năm 1949, ở Cambridge có một hội nghị về những chiếc máy tính mới, và Alan Turing đến nói về cách kiểm tra một bản chỉ dẫn dài viết cho máy. Ông còn đòi phải có lý do khiến máy chạy rồi sẽ dừng. Ông cho rằng với một nhà toán học, cách tự nhiên là chỉ ra một đại lượng cứ nhỏ dần, và ông nhắc đến các số thứ tự. Những bộ ba số của chúng ta, xếp theo thứ tự từ điển, là một ví dụ nhỏ về loại số này. Với người thấy cách ấy uyên bác quá, ông có một cách giản dị hơn dùng số tự nhiên, vì máy của ông không chứa được số nào lớn hơn $2^{40}$.
+**Liệu có lúc nào dừng?** Tháng 6 năm 1949, ở Cambridge có một hội nghị về những chiếc máy tính mới, và Alan Turing đến nói về cách kiểm tra một bản chỉ dẫn dài viết cho máy. Ông còn đòi phải có lý do khiến máy chạy rồi sẽ dừng. Ông cho rằng với một nhà toán học, cách tự nhiên là chỉ ra một đại lượng cứ nhỏ dần, và ông nhắc đến các số thứ tự (ordinal) trong lý thuyết tập hợp. Những bộ ba số của chúng ta, xếp theo thứ tự từ điển, là một ví dụ nhỏ về loại số này. Với người thấy cách ấy uyên bác quá, ông có một cách giản dị hơn dùng số tự nhiên, vì máy của ông không chứa được số nào lớn hơn $2^{40}$.
 
 *Nguồn: C. B. Jones, "Turing and Software Verification", Đại học Newcastle, báo cáo kỹ thuật CS-TR-1441, 2014; A. Turing, "Checking a large routine", 1949, Turing Digital Archive, AMT/B/8.*

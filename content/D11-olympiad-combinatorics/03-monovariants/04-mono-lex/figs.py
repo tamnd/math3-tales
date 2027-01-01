@@ -11,26 +11,40 @@ TEXT = {
         last3='last 3 goes out', last2='last 2 goes out', ends='empty', front='front of the dictionary', back='back',
         road=[('The heap grows', 'do not count balls'), ('No prices help', 'sums can be outweighed'), ('Three counts', 'the first place decides'),
               ('3s, then 2s, then 1s', 'each falls a last time'), ('It will be empty', 'but when?')],
-        titles=['For a ball with a 3 come balls with 2 and 1, for a 2 only balls with 1, for a 1 nothing', 'A bag on a bench that grows from 6 balls to 158, and Professor Abel beside it',
+        titles=['For a ball with a 3 come balls with 2 and 1, for a 2 only balls with 1, for a 1 nothing', 'A bag on a bench that grows from 6 balls to 158, and Professor Abel, who sits beside it and reads, at last on the floor',
                 'Three pairs of lists: (2, 1, 3) and (1, 5, 5), (1, 5, 5) and (1, 4, 14), (1, 4, 14) and (1, 4, 13)', 'Three rows of small boxes: the numbers of 3s, 2s and 1s after each of 23 moves',
                 'Rows of balls: one 2, and then no, one, two, five, twelve or twenty 1s', 'The words b, ab, aab, aaab and so on, each farther to the left on a shelf',
                 'Five steps: the heap grows, no prices help, three counts, 3s then 2s then 1s, it will be empty']),
     'vi': dict(
         out='lấy ra', into='bỏ vào, bao nhiêu cũng được', none='không bỏ gì vào', start='lúc đầu', move='sau nước', threes='số quả 3', twos='số quả 2', ones='số quả 1', moves='số nước đi',
         last3='lấy quả 3 cuối cùng', last2='lấy quả 2 cuối cùng', ends='rỗng', front='đầu từ điển', back='cuối từ điển',
-        road=[('Đống bóng lớn lên', 'đừng đếm số quả'), ('Không có bảng giá', 'cộng lại là thua'), ('Ba số đếm', 'chỗ đầu quyết định'),
+        road=[('Đống bóng lớn lên', 'đừng đếm số quả'), ('Không có bảng giá', 'cộng lại là thua'), ('Ba số lượng', 'chỗ đầu quyết định'),
               ('Hết 3, đến 2, đến 1', 'đều có lần giảm cuối'), ('Túi sẽ rỗng', 'nhưng bao giờ?')],
         titles=['Thay cho quả số 3 là các quả số 2 và số 1, thay cho quả số 2 chỉ có các quả số 1, thay cho quả số 1 không có gì',
-                'Chiếc túi trên ghế lớn từ 6 quả đến 158 quả, và giáo sư Abel ngồi cạnh', 'Ba cặp bộ số: (2, 1, 3) và (1, 5, 5), (1, 5, 5) và (1, 4, 14), (1, 4, 14) và (1, 4, 13)',
+                'Chiếc túi trên ghế lớn từ 6 quả đến 158 quả, và giáo sư Abel ngồi đọc sách bên cạnh, cuối cùng thì ngồi dưới sàn', 'Ba cặp bộ số: (2, 1, 3) và (1, 5, 5), (1, 5, 5) và (1, 4, 14), (1, 4, 14) và (1, 4, 13)',
                 'Ba hàng ô vuông nhỏ: số quả 3, số quả 2 và số quả 1 sau từng nước trong 23 nước đi',
                 'Các hàng bóng: một quả số 2, rồi không, một, hai, năm, mười hai hay hai mươi quả số 1', 'Các từ b, ab, aab, aaab, ..., từ sau đứng xa về bên trái hơn trên kệ',
-                'Năm bước: đống bóng lớn lên, không có bảng giá, ba số đếm, hết 3 đến 2 đến 1, túi sẽ rỗng']),
+                'Năm bước: đống bóng lớn lên, không có bảng giá, ba số lượng, hết 3 đến 2 đến 1, túi sẽ rỗng']),
 }
 
 
 def ball(s, x, y, n, scale=1.0):
     colour, r = LOOK[n]
     s.dot(x, y, colour, r * scale, n if r * scale >= 11 else None)
+
+
+def reader(s, x, y, floor=None):
+    """Professor Abel sits at (x, y) with a book. His feet are on the floor, or his legs lie on it when he sits there."""
+    k, legs, coat = .8, '#3b3a36', '#6b5b8c'
+    s.add(person(('abel', dict(h=118, legs='none')), x, y + 16.5 * k - 3, k, arm=-38))
+    knee = x + 24
+    d = f'M{x-4} {y-5}L{knee} {y-5}V{floor-3}h7' if floor else f'M{x-4} {y-4}L{x+52} {y-4}v-7'
+    s.path(d, stroke=legs, width=6.5)
+    s.path(f'M{x-8} {y-6}h{18 if floor else 16}', stroke=coat, width=10)
+    bx, by = x + 32, y - 37    # the open book
+    s.poly([(bx, by + 7), (bx - 11, by + 2), (bx - 11, by - 14), (bx, by - 9)], '#fff', INK, 1.4)
+    s.poly([(bx, by + 7), (bx + 11, by + 2), (bx + 11, by - 14), (bx, by - 9)], '#fff', INK, 1.4)
+    s.add(f'<circle cx="{bx-7}" cy="{by+4}" r="3.7" fill="#f0cba8"/>')
 
 
 def rules(t, num):
@@ -66,12 +80,11 @@ def bench(t, num):
         cx = x0 + 2 + w / 2
         s.add(f'<ellipse cx="{cx:.1f}" cy="{y0-h/2:.1f}" rx="{w/2:.1f}" ry="{h/2:.1f}" fill="#c9ad7d" stroke="#8a6230" stroke-width="2"/>')
         s.poly([(cx - 9, y0 - h - 13), (cx + 9, y0 - h - 13), (cx + 4, y0 - h + 2), (cx - 4, y0 - h + 2)], '#c9ad7d', '#8a6230', 2)
-        s.text(cx, y0 - h / 2 - (14 if n == 5 else -6), b, bold=True, size=17)
-        if n < 5:    # he sits on the edge, so his feet hang in front of the bench
-            s.add(person('abel', x0 + 2 + w + (202 - w) / 2, y0 + 30, .8))
-        else:    # he sits on the floor: what would be below the floor is covered
-            s.add(person('abel', x0 + 104, y0 + 80, .8))
-            s.rect(x0 + 60, y0 + 38, 100, 50, '#fff')
+        s.text(cx, y0 - h / 2 - (24 if n == 5 else -6), b, bold=True, size=17)
+        if n < 5:
+            reader(s, x0 + w + (202 - w) / 2 - 12, y0, y0 + 38)
+        else:
+            reader(s, x0 + 78, y0 + 38)
         s.line(x0 - 6, y0 + 38, x0 + 210, y0 + 38, GREY, 1.5)
         s.text(x0 + 102, y0 - 158, t['start'] if n == 0 else f"{t['move']} {n}", size=15)
     return s
