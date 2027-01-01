@@ -31,8 +31,8 @@ TEXT = {
                same='Six trays with the letters A to F; some have the same two numbers, turned round', dot='One tray before, and three times after some clicks, each time with the red dot at another corner', holes='Three pairs of labels with an equals sign between them, and in each pair one number is a hole',
                moth='The cloth with ten rows of ten products; the moth has eaten three numbers', cat='A tray of which one sees only the top row and the left column, because a cloth with the cat on it covers the rest', sixteen='Three trays with sixteen nests: one row of sixteen, two rows of eight, four rows of four', before='before'),
     'vi': dict(play='Chiếc bàn tròn nhìn từ trên xuống, trên bàn có khay bốn hàng, mỗi hàng sáu quả trứng; mũi tên chỉ một phần tư vòng sang phải', cards='Mười sáu tấm thẻ xếp thành bốn hàng, mỗi hàng bốn tấm; mười bốn tấm úp, hai tấm ngửa ghi 3 × 5 và 2 × 5', make='Ba tờ giấy có mười hàng, mỗi hàng mười ô: tờ thứ nhất có nếp gấp nối hai góc, tờ thứ hai có bốn hàng tô vàng, tờ thứ ba có thêm bốn cột tô vàng',
-               same='Sáu chiếc khay mang chữ từ A đến F; có những khay chỉ là xoay của nhau', dot='Một chiếc khay lúc đầu, rồi ba lần sau khi bàn xoay, mỗi lần chấm đỏ ở một góc khác', holes='Ba cặp nhãn có dấu bằng ở giữa, mỗi cặp có một số bị thủng',
-               moth='Chiếc khăn có mười hàng, mỗi hàng mười tích; bướm đêm đã ăn mất ba số', cat='Chiếc khay chỉ lộ ra hàng trên cùng và cột bên trái, phần còn lại bị chiếc khăn có mèo ngồi che mất', sixteen='Ba chiếc khay mười sáu quả: một hàng mười sáu quả, hai hàng tám quả, bốn hàng bốn quả', before='lúc đầu'),
+               same='Sáu chiếc khay mang chữ từ A đến F; có những khay chỉ là khay khác xoay đi', dot='Một chiếc khay lúc đầu, rồi ba lần sau khi bàn xoay, mỗi lần chấm đỏ ở một góc khác', holes='Ba cặp nhãn có dấu bằng ở giữa, mỗi cặp có một số bị thủng',
+               moth='Chiếc khăn có mười hàng, mỗi hàng mười tích; con nhậy đã ăn mất ba số', cat='Chiếc khay chỉ lộ ra hàng trên cùng và cột bên trái, phần còn lại bị chiếc khăn có mèo ngồi che mất', sixteen='Ba chiếc khay mười sáu ổ: một hàng mười sáu ổ, hai hàng, mỗi hàng tám ổ, và bốn hàng, mỗi hàng bốn ổ', before='lúc đầu'),
 }
 
 
@@ -92,7 +92,7 @@ def draw(lang, t, num):
     cloth(s, '#dfe8d2')
     for name, x, y in (('A', 180, 84), ('B', 390, 120), ('C', 585, 100), ('D', 92, 284), ('E', 300, 312), ('F', 560, 300)):
         rows_, columns = LAID[name]
-        tray(s, x, y, rows_, columns, .62, dot=False)
+        tray(s, x, y, rows_, columns, .62, eggs=False, dot=False)
         s.text(x - (columns * 44 + 32) * .31 - 17, y + 8, name, BLUE, size=24, bold=True)
     s.save('04', lang, t['same'])
 
@@ -155,7 +155,7 @@ def draw(lang, t, num):
     s = Sheet(700, 300)
     cloth(s, '#dfe8d2')
     for (rows_, columns), x, y in zip(SIXTEEN, (350, 200, 500), (54, 190, 190), strict=True):
-        tray(s, x, y, rows_, columns, .8 if rows_ < 4 else .9)
+        tray(s, x, y, rows_, columns, .8 if rows_ < 4 else .9, eggs=False)
     s.save('09', lang, t['sixteen'])
 
 

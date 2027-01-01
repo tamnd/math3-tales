@@ -9,7 +9,7 @@ def after(tray, clicks):
 if __name__ == '__main__':
     assert after((3, 4), 1) == ((4, 3), 1) and after((3, 4), 2) == ((3, 4), 2) and after((2, 6), 3) == ((6, 2), 3)
     assert after((2, 6), 4) == ((2, 6), 0) and after((4, 4), 1) == ((4, 4), 1)
-    assert 3 * 4 == 2 * 6 == 12 and 4 * 4 == 16                                    # 16 beans are enough for each line
+    assert 3 * 4 == 2 * 6 == 12 and 4 * 4 == 16 and 4 * 6 == 24 and 4 * 7 == 28    # 28 beans are enough for each tray and each card
     cards = '2 × 3, 3 × 2, 2 × 4, 4 × 2, 2 × 5, 5 × 2, 3 × 4, 4 × 3, 3 × 5, 5 × 3, 4 × 5, 5 × 4, 2 × 9, 9 × 2, 4 × 7, 7 × 4'.split(', ')
     pairs = [tuple(map(int, card.split(' × '))) for card in cards]
     assert len(pairs) == len(set(pairs)) == 16 == 4 * 4 and all(p[::-1] in pairs for p in pairs)

@@ -3,10 +3,10 @@ Tales.start('turn-the-table', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi';
   const rowsOf = (r, c) => vi ? `${r} hàng, mỗi hàng ${c} quả` : `${r} rows of ${c}`;
   const W = vi ? {
-    title: 'Chiếc khay trên bàn xoay', trays: 'Lấy khay', clicks: 'Xoay', times: ['', 'Cạch một lần', 'Cạch hai lần', 'Cạch ba lần', 'Cạch bốn lần'], picks: ['Hàng sẽ khác đi', 'Hàng vẫn như cũ'],
+    title: 'Chiếc khay trên bàn xoay', trays: 'Lấy khay', clicks: 'Xoay', times: ['', 'Cạch một lần', 'Cạch hai lần', 'Cạch ba lần', 'Cạch bốn lần'], picks: ['Các hàng sẽ khác đi', 'Các hàng vẫn như cũ'],
     corner: ['ở góc trên bên trái', 'ở góc trên bên phải', 'ở góc dưới bên phải', 'ở góc dưới bên trái'],
-    now: (r, c, q) => `Khay có ${rowsOf(r, c)}. Chấm đỏ ${W.corner[q]}. Cho bàn kêu cạch mấy lần?`, ask: (n, r, c) => `${W.times[n]}. Bây giờ là ${rowsOf(r, c)}. Xoay xong thì hàng sẽ thế nào?`,
-    yes: 'Đúng như em nói.', no: 'Lần này khác với em nói.', changed: (r, c) => `Hàng khác rồi: ${rowsOf(r, c)}.`, same: (r, c) => `Hàng vẫn như cũ: ${rowsOf(r, c)}.`,
+    now: (r, c, q) => `Khay có ${rowsOf(r, c)}. Chấm đỏ ${W.corner[q]}. Cho bàn kêu cạch mấy lần?`, ask: (n, r, c) => `${W.times[n]}. Bây giờ là ${rowsOf(r, c)}. Xoay xong thì các hàng sẽ thế nào?`,
+    yes: 'Đúng như em nói.', no: 'Lần này khác với em nói.', changed: (r, c) => `Các hàng khác rồi: ${rowsOf(r, c)}.`, same: (r, c) => `Các hàng vẫn như cũ: ${rowsOf(r, c)}.`,
     dot: q => `Chấm đỏ ${W.corner[q]}.`, still: (r, c) => `Số trứng không đổi: ${c} × ${r} = ${r * c}.`, square: 'Khay này có bao nhiêu hàng thì mỗi hàng có bấy nhiêu quả.',
   } : {
     title: 'The tray on the turning table', trays: 'Take a tray', clicks: 'Turn it', times: ['', 'One click', 'Two clicks', 'Three clicks', 'Four clicks'], picks: ['The rows will be other ones', 'The rows will be as before'],
