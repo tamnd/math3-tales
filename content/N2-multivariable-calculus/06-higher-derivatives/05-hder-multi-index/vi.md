@@ -40,7 +40,7 @@ Bây giờ phải lấy các số trong ngăn mà làm ra tấm ván tốt hơn.
 
 "Giống lần trước thôi," Oliver nói. "Độ cong được một phần hai. Thế thì đạo hàm cấp ba được một phần ba."
 
-Ta xem trước chuyện gì xảy ra trên một đường thẳng. Ở mục 6.4, đi được quãng $t$ thì độ cong $b$ cho độ dốc $bt$, và mức lên là diện tích dưới đường độ dốc, tức là $\frac{bt^2}{2}$. Lần này cho chính độ cong tăng từ 0, mỗi đơn vị đường đi tăng $c$. Khi ấy độ cong là $ct$. Độ dốc là diện tích dưới đường độ cong, bằng $\frac{ct^2}{2}$. Mức lên là diện tích dưới đường độ dốc, bằng $\frac{ct^3}{6}$, vì đạo hàm của $\frac{t^3}{6}$ là $\frac{t^2}{2}$. Thêm một bước nữa thì gặp $\frac{t^4}{24}$. Cứ mỗi bước lại chia thêm cho số nguyên kế tiếp, nên đạo hàm cấp $m$ được nhân với
+Giáo sư Abel khuyên hãy xem trước chuyện gì xảy ra trên một đường thẳng. Ở mục 6.4, đi được quãng $t$ thì độ cong $b$ cho độ dốc $bt$, và mức lên là diện tích dưới đường độ dốc, tức là $\frac{bt^2}{2}$. Lần này cho chính độ cong tăng từ 0, mỗi đơn vị đường đi tăng $c$. Khi ấy độ cong là $ct$. Độ dốc là diện tích dưới đường độ cong, bằng $\frac{ct^2}{2}$. Mức lên là diện tích dưới đường độ dốc, bằng $\frac{ct^3}{6}$, vì đạo hàm của $\frac{t^3}{6}$ là $\frac{t^2}{2}$. Thêm một bước nữa thì gặp $\frac{t^4}{24}$. Cứ mỗi bước lại chia thêm cho số nguyên kế tiếp, nên đạo hàm cấp $m$ được nhân với
 
 $$\frac1{1\cdot2\cdot3\cdots m}=\frac1{m!}.$$
 

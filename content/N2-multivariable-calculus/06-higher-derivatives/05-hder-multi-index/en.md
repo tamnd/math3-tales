@@ -40,7 +40,7 @@ With the numbers from the drawers the better board is to be built. How much does
 
 "That is the same as last time," said Oliver. "The bend got one half. So the third derivatives get one third."
 
-Let us see what happens along a straight path first. In 6.4 a bend $b$ made the slope $bt$ after the way $t$, and the climb was the area under this slope, $\frac{bt^2}{2}$. Now let the bend itself grow from 0, by $c$ for each unit of the way. Then the bend is $ct$, the slope is the area under it, $\frac{ct^2}{2}$, and the climb is the area under that. It is $\frac{ct^3}{6}$, because the derivative of $\frac{t^3}{6}$ is $\frac{t^2}{2}$. One step farther comes $\frac{t^4}{24}$. In each step one divides by the next whole number, so the derivatives of order $m$ get the factor
+Professor Abel advised them to see first what happens along a straight path. In 6.4 a bend $b$ made the slope $bt$ after the way $t$, and the climb was the area under this slope, $\frac{bt^2}{2}$. Now let the bend itself grow from 0, by $c$ for each unit of the way. Then the bend is $ct$, the slope is the area under it, $\frac{ct^2}{2}$, and the climb is the area under that. It is $\frac{ct^3}{6}$, because the derivative of $\frac{t^3}{6}$ is $\frac{t^2}{2}$. One step farther comes $\frac{t^4}{24}$. In each step one divides by the next whole number, so the derivatives of order $m$ get the factor
 
 $$\frac1{1\cdot2\cdot3\cdots m}=\frac1{m!}.$$
 
