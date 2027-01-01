@@ -106,7 +106,7 @@ Câu hỏi ở phần ghi chú lịch sử: với số 12 thì 1 + 2 + 3 + 4 + 6
 
 **Ý chính.** Các ước đi thành từng cặp, và danh sách các cặp cho biết khi nào thì đủ. Số bé tăng dần, số lớn giảm dần, hai bên gặp nhau là tìm xong. Chỉ khi một số là tích của hai số bằng nhau, như 6 × 6, thì mới có một ước đứng một mình. Vì thế 36 có chín ước, mà chín là số lẻ.
 
-**Khi bé nhầm.** Bé hay dừng ở số đầu tiên không có bạn nhảy, ở đây là số 5. Nhưng sau đó vẫn còn số 6. Cứ để bé mời số 5 đi uống trà rồi hỏi tiếp. Dấu hiệu để dừng không phải là một vũ công lẻ bạn. Đó là một vũ công đã có bạn rồi, hoặc nhảy với gương.
+**Khi bé nhầm.** Có thể bé dừng ở số đầu tiên không có bạn nhảy, ở đây là số 5. Nhưng sau đó vẫn còn số 6. Cứ để bé mời số 5 đi uống trà rồi hỏi tiếp. Dấu hiệu để dừng không phải là một vũ công lẻ bạn. Đó là một vũ công đã có bạn rồi, hoặc nhảy với gương.
 
 **Ngày mai.** Bữa sáng, chọn một số, chẳng hạn 24 hoặc 40. Một người nói số 1, người kế tiếp nói tên bạn nhảy. Rồi đến số 2, số 3, cứ thế, số nào không có bạn thì mời đi uống trà. Ai tìm được đôi cuối cùng, và ai nói được vì sao không còn đôi nào nữa?
 

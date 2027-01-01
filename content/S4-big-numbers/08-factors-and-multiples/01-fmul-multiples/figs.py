@@ -41,7 +41,7 @@ def inside(cat, tail=False):
         else:
             s.add(silhouette(crown(x + 130 * k, y + 176 * k, 2.7 * k)))
         who = [('clara', 230, 244, 1.05, -1), ('oliver', 32, 242, 1.0, 1), ('alice', 72, 250, 1.0, 1)]
-        for name, u, v, big, look in who:                                   # they stand near the sheet, so their shadows are only a little larger; each one falls away from the lamp
+        for name, u, _v, big, look in who:                                   # they stand near the sheet, so their shadows are only a little larger; each one falls away from the lamp
             s.add(silhouette(kit.person(name, round(x + (u + (16 if u > 130 else -15)) * k, 1), round(floor + 6 * k, 1), 1.14 * big * k, look), '#6b6872'))
         s.rect(x + 1, floor, b - 2, y + b - 1 - floor, '#a8926d')
         for name, u, v, big, look in who:

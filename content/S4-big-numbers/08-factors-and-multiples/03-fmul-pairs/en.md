@@ -106,7 +106,7 @@ For the history note: with 12 you get 1 + 2 + 3 + 4 + 6 = 16, and that is more t
 
 **The idea.** Factors come in pairs, and a list of pairs shows when it is complete. The small partners go up, the large ones come down, and where they meet the search is over. Only when a number is made of two equal numbers, such as 6 × 6, does one factor stand alone. That is why 36 has nine factors, an odd number.
 
-**If it goes wrong.** Children often stop at the first number that does not fit, here at 5. But the 6 still came after it. Let your child send the 5 to tea and ask on. The sign to stop is not a dancer without a partner. It is a dancer who already has one, or who dances with the mirror.
+**If it goes wrong.** Your child may stop at the first number that does not fit, here at 5. But the 6 still came after it. Let your child send the 5 to tea and ask on. The sign to stop is not a dancer without a partner. It is a dancer who already has one, or who dances with the mirror.
 
 **Tomorrow.** Choose a number at breakfast, 24 or 40. One of you says 1, and the next one names the partner. Then it is the turn of 2, then of 3, and a number without a partner is sent to tea. Who finds the last pair, and who can say why there is no other?
 

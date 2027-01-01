@@ -102,7 +102,7 @@ Những số ấy gọi là **ước** của 24. Đó là 1, 2, 3, 4, 6, 8, 12 v
 
 **Ý chính.** Một số có bao nhiêu cặp ước thì đóng được bấy nhiêu khung. Ở đây bé nhìn thấy ước là hai cạnh của một hình chữ nhật. Không có khe hở, không thừa tấm gương nào, nghĩa là phép chia hết. Số nào cũng có khung một hàng, nên 1 và chính số ấy lúc nào cũng là ước.
 
-**Khi bé nhầm.** Bé hay quên nhất là cặp 1 và 24. Hãy hỏi: "Nếu bức tường thật dài thì sao?" Có bé tính 6 × 4 và 4 × 6 là hai khung. Đếm theo hàng thì không sai, nhưng đó chỉ là một cặp ước. Cứ xoay hình giấy trên bàn là bé thấy.
+**Khi bé nhầm.** Có thể bé quên cặp 1 và 24. Hãy hỏi: "Nếu bức tường thật dài thì sao?" Cũng có khi bé tính 6 × 4 và 4 × 6 là hai khung. Đếm theo hàng thì không sai, nhưng đó chỉ là một cặp ước. Cứ xoay hình giấy trên bàn là bé thấy.
 
 **Ngày mai.** Lấy 12 hoặc 16 cái thìa, cái bánh hay lá bài, để bé xếp thành những hàng bằng nhau. Sau đó nói một số mà không có đồ vật, chẳng hạn 20, và hỏi bé các khung. Thử cả một số rất ít khung, chẳng hạn 11, để bé ngạc nhiên.
 

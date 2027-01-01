@@ -102,7 +102,7 @@ These numbers are the **factors** of 24: they are 1, 2, 3, 4, 6, 8, 12 and 24, b
 
 **The idea.** A number has as many frames as it has pairs of factors. Here the child sees the factors as the two sides of a rectangle. There is no gap and no mirror left over, and this is the same as a division without a remainder. Each number has the frame with one row, and so 1 and the number itself are always factors.
 
-**If it goes wrong.** Most often the pair 1 × 24 is missing. Ask: "What if the wall is very long?" Some children count 4 × 6 and 6 × 4 as two frames. That is not wrong when they count rows, but it is one pair of factors. Turn the paper rectangle on the table, and they see it.
+**If it goes wrong.** Perhaps the pair 1 × 24 is missing. Ask: "What if the wall is very long?" Your child may count 4 × 6 and 6 × 4 as two frames. For the rows that is not wrong, but it is one pair of factors. Turn the paper rectangle on the table to show it.
 
 **Tomorrow.** Take 12 or 16 spoons, biscuits or playing cards, and let your child lay full rows. Then say a number without the things, such as 20, and ask for its frames. Try one where little comes out, such as 11, and let your child be surprised.
 
