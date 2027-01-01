@@ -26,9 +26,9 @@ Oliver vẫn tưởng nước đi vòng thì vật gì nổi trên nước cũng
 
 Người coi suối không dùng mèo cho việc này. Bà có một cái nút bấc xuyên trên một chiếc que mảnh, quanh nút gắn bốn cánh nhỏ. Bà cắm que thẳng đứng xuống nước, và cái guồng nhỏ xoay sang bên này, xoay sang bên kia, hoặc đứng yên.
 
-Không cần guồng cũng biết được guồng sẽ làm gì. Ở mỗi điểm, nước chảy nhanh chậm thế nào, về hướng nào, ta vẽ một mũi tên. Mỗi điểm một mũi tên như thế gọi là một **trường vector**. Chữ "trường" ở đây không phải là nơi đi học. Bây giờ ta đi một vòng quanh một ô vuông nhỏ trên mặt nước, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Trên mỗi cạnh, ta lấy tốc độ của nước dọc theo lối đi nhân với chiều dài cạnh. Nước chảy xuôi theo ta thì tính dấu cộng, chảy ngược thì tính dấu trừ, chảy cắt ngang thì tính $0$. Cộng cả bốn cạnh lại, ta được tổng quanh mép. Trong sách, tổng này gọi là **lưu số**.
+Không cần guồng cũng biết được guồng sẽ làm gì. Ở mỗi điểm ta vẽ một mũi tên, cho biết nước chảy về hướng nào và nhanh chậm ra sao. Cứ mỗi điểm có một mũi tên thì tất cả làm thành một **trường vector**. Bây giờ ta đi một vòng quanh một ô vuông nhỏ trên mặt nước, ngược chiều kim đồng hồ khi nhìn từ trên xuống. Trên mỗi cạnh, ta lấy tốc độ của nước dọc theo lối đi nhân với chiều dài cạnh. Nước chảy xuôi theo ta thì tính dấu cộng, chảy ngược thì tính dấu trừ, chảy cắt ngang thì tính $0$. Cộng cả bốn cạnh lại, ta được tổng quanh mép. Trong sách, tổng này gọi là **lưu số**.
 
-Ở bể thứ nhất, gọi $x$ là số mét về phía đông tính từ tâm, $y$ là số mét về phía bắc. Đơn vị thời gian là một lần lật đồng hồ cát. Tại $(x;y)$, nước chảy theo mũi tên $(-y;x)$. Mũi tên này vuông góc với đoạn nối từ tâm tới đó, và dài đúng bằng đoạn ấy. Lấy ô vuông có góc dưới bên trái ở $(1;\,0{,}5)$ và cạnh $0{,}1$.
+Ở bể thứ nhất, gọi $x$ là số mét về phía đông tính từ tâm, $y$ là số mét về phía bắc. Đơn vị thời gian là một lần lật đồng hồ cát. Tại $(x;y)$, nước chảy theo mũi tên $(-y;x)$. Mũi tên này vuông góc với đoạn nối từ tâm tới đó, và dài đúng bằng đoạn ấy. Lấy ô vuông có đỉnh dưới bên trái ở $(1;\,0{,}5)$ và cạnh $0{,}1$.
 
 | Cạnh của ô vuông | Tốc độ dọc lối đi | Chiều dài | Tích |
 |---|---:|---:|---:|
@@ -40,29 +40,31 @@ Không cần guồng cũng biết được guồng sẽ làm gì. Ở mỗi đi�
 
 ![Hình 2. Ô vuông nhỏ trong bể thứ nhất. Mũi tên xanh là nước, mũi tên cam là lối đi. Ở hai cạnh phía ngoài nước chảy nhanh hơn một chút, và chính một chút ấy làm nên kết quả.](figs/02-vi.svg)
 
-Ô vuông có diện tích $0{,}01$, nên tổng quanh mép chia cho diện tích là $0{,}02/0{,}01=2$. Có phải chỉ ở chỗ này mới vậy không? Lấy góc $(a;b)$ và cạnh $h$ bất kỳ. Bốn cạnh cho
+Ô vuông có diện tích $0{,}01$, nên tổng quanh mép chia cho diện tích là $0{,}02/0{,}01=2$. Có phải chỉ ở chỗ này mới vậy không? Lấy đỉnh $(a;b)$ và cạnh $h$ bất kỳ. Bốn cạnh cho
 
 $$-b\,h+(a+h)\,h+(b+h)\,h-a\,h=2h^2.$$
 
-Cả $a$ lẫn $b$ đều biến mất. Vậy trên mỗi đơn vị diện tích, chỗ nào trong bể gỗ cũng được $2$, ở sát thành bể hay ở giữa bể cũng thế. Nếu bể quay nhanh gấp $\omega$ lần thì được $2\omega$. Lấy những ô vuông nhỏ dần quanh một điểm, tổng quanh mép chia cho diện tích tiến dần tới một số. Số ấy là **rot** của trường tại điểm đó, nhìn theo chiếc que thẳng đứng. Sách tiếng Anh viết là curl. Còn bản thân cái guồng thì xoay cùng với bể, tức là với tốc độ $\omega$, bằng một nửa của số ấy.
+Cả $a$ lẫn $b$ đều biến mất. Vậy trên mỗi đơn vị diện tích, chỗ nào trong bể gỗ cũng được $2$, ở sát thành bể hay ở giữa bể cũng thế. Lấy những ô vuông nhỏ dần quanh một điểm, tổng quanh mép chia cho diện tích tiến dần tới một số. Số ấy là **rot** của trường tại điểm đó, nhìn theo chiếc que thẳng đứng. Sách tiếng Anh viết là curl. Nói nôm na thì nó là độ xoáy của nước.
+
+Rot chưa phải là tốc độ xoay của guồng. Bể gỗ quay với tốc độ $1$: ở cách tâm một mét, sau một lần lật đồng hồ cát nước đi được một mét. Guồng xoay cùng với bể nên tốc độ của nó cũng là $1$, tức là một nửa của $2$. Lúc nào cũng là một nửa. Lấy một vòng tròn nhỏ bán kính $\rho$ và lát kín nó bằng những ô vuông tí hon. Các cạnh bên trong có đi có về, nên tổng dọc theo vòng tròn bằng rot nhân với diện tích $\pi\rho^2$. Chia cho quãng đường $2\pi\rho$, ta được tốc độ trung bình của nước dọc theo vòng tròn, là $\frac12\rho$ nhân với rot. Mà vật đi vòng ở khoảng cách $\rho$ với tốc độ ấy thì xoay với tốc độ bằng nửa rot. Ta coi như guồng nhỏ xoay theo tốc độ trung bình này.
 
 Ở bể thứ hai, tại khoảng cách $r$ nước có tốc độ $1/r$. Lấy một mảnh nhỏ nằm giữa vòng tròn $1$ mét và vòng tròn $1{,}1$ mét, cắt ra bởi một góc $0{,}1$. Cung tròn dài bằng bán kính nhân với góc này. Cung ngoài dài $0{,}11$, nước ở đó chảy xuôi theo ta với tốc độ $1/1{,}1$, nên cho $+0{,}1$. Cung trong dài $0{,}1$, nước chảy ngược với ta ở tốc độ $1$, nên cho $-0{,}1$. Hai cạnh ngắn hướng về phía cái lỗ, nước chỉ cắt ngang qua. Cộng lại được $0$.
 
 ![Hình 3. Một mảnh trong bể thứ hai, vẽ to hơn thật rất nhiều. Cung ngoài dài hơn bao nhiêu lần thì nước ở đó chậm hơn bấy nhiêu lần.](figs/03-vi.svg)
 
-Vòng nào không đi quanh lỗ cũng vậy, dù hình dạng thế nào. Với tốc độ $1/r$, mỗi đoạn ngắn của lối đi cho đúng cái góc mà người đi vừa quét được, nếu đứng ở lỗ mà nhìn. Khi người ấy về chỗ cũ, các góc cộng và trừ bù hết cho nhau, còn $0$. Vậy tại mọi điểm trong bể này rot bằng $0$, và cái guồng nhỏ vừa trôi vòng quanh lỗ vừa không hề xoay. Chỉ khi đi một vòng quanh chính cái lỗ thì mới được trọn một vòng góc, tức là $2\pi$. Còn ngay giữa lỗ thì ta không nói được gì, vì ở đó $1/r$ không có giá trị. Một cái lỗ thoát nước thật chỉ theo quy tắc này một cách gần đúng, và sát miệng lỗ thì không theo nữa.
+Vòng nào không đi quanh lỗ cũng vậy, dù hình dạng thế nào. Hãy tưởng tượng có ai đứng ở lỗ và quay đầu nhìn theo người đi. Ở khoảng cách $2$, nước có tốc độ $\frac12$. Nếu ở đó người đi bước $0{,}02$ xuôi theo nước thì bước ấy góp $\frac12\cdot0{,}02=0{,}01$. Người nhìn theo phải quay đầu một góc $0{,}02/2$, cũng là $0{,}01$. Bước thẳng lại gần hay ra xa lỗ thì góp $0$, mà đầu cũng không phải quay, còn một bước chéo thì gồm hai bước như thế. Vậy tổng của cả lối đi chính là góc mà cái đầu đã quay. Khi người đi về chỗ cũ, các góc cộng và trừ bù hết cho nhau, còn $0$. Vậy tại mọi điểm trong bể này rot bằng $0$, và cái guồng nhỏ vừa trôi vòng quanh lỗ vừa không hề xoay. Chỉ khi đi một vòng quanh chính cái lỗ thì mới được trọn một vòng góc, tức là $2\pi$. Còn ngay giữa lỗ thì ta không nói được gì, vì ở đó $1/r$ không có giá trị. Một cái lỗ thoát nước thật chỉ theo quy tắc này một cách gần đúng, mà cái khay chở mèo thì cũng hơi to so với một cái guồng nhỏ.
 
 ::: {.verse}
 **Hai chuyến bè**
 
 | Bể đầu mèo đáp bè chơi,
-| Vừa trông thấy cá, cá rời mất ngay.
-| Núi qua, kho củi qua đây,
-| Một vòng mới lại thấy khay cá vàng.
+| Vừa trông thấy cá, cá rời tầm tay.
+| Núi qua, kho củi, đường này,
+| Một vòng, cá lại về đây, rán vàng.
 | Bể sau cũng một vòng sang,
 | Mũi mèo chỉ thẳng một đàng tới nơi.
 | Bè đi quanh lỗ, bè trôi,
-| Mà đầu chẳng ngoảnh, mèo ngồi ngóng ăn.
+| Mà đầu chẳng ngoảnh, mèo ngồi ngóng trông.
 :::
 
 ## Ba cách cầm chiếc que
@@ -71,9 +73,9 @@ Trong suối, nước còn chảy lên chảy xuống nữa, nên mỗi mũi tê
 
 Trước hết cứ để que thẳng đứng. Ở cạnh đông của ô vuông nhỏ, $Q$ khác một chút so với ở cạnh tây. Ta viết $\partial Q/\partial x$ cho tốc độ tăng của $Q$ khi đi về phía đông, tức là đạo hàm riêng theo $x$. Hai cạnh ấy cộng lại cho khoảng $\partial Q/\partial x\cdot h$ nhân với chiều dài $h$. Tương tự, cạnh bắc và cạnh nam cho $-\partial P/\partial y\cdot h\cdot h$, có dấu trừ vì ở cạnh bắc ta đi về phía tây. Chia cho diện tích thì còn $\partial Q/\partial x-\partial P/\partial y$. Chương 13 đã gặp con số này trên một cánh đồng phẳng.
 
-Chữ "khoảng" cần một lời giải thích. Nếu các đạo hàm riêng liên tục thì trên ô vuông nhỏ, trường này chỉ lệch nhiều nhất $\varepsilon h$ so với một trường đơn giản có các đạo hàm riêng không đổi. Ở đây $\varepsilon$ tiến tới $0$ khi ô vuông nhỏ dần. Lối đi dài $4h$, nên tổng lệch nhiều nhất $4\varepsilon h^2$. Chia cho diện tích còn $4\varepsilon$, và phần lệch này tiến tới $0$.
+Ở bể gỗ, các đạo hàm riêng này chỗ nào cũng như nhau, nên tổng đúng hoàn toàn. Ở dòng nước khác thì vẫn còn chữ "khoảng", nhưng phần lệch chia cho diện tích tiến tới $0$ khi ô vuông nhỏ dần. Lý do nằm ở cuối truyện, phía dưới khung.
 
-Với hai cách cầm que còn lại, ta cứ theo thứ tự đông, bắc, lên, rồi lại đông. Bàn tay phải giữ hộ ta cái dấu: các ngón tay cong theo chiều đi vòng thì ngón cái chỉ theo chiếc que.
+Với hai cách cầm que còn lại, ta cứ xoay vòng theo thứ tự đông, bắc, lên, rồi lại đông. Bàn tay phải giữ hộ ta cái dấu: các ngón tay cong theo chiều đi vòng thì ngón cái chỉ theo chiếc que.
 
 | Que chỉ về phía | Chiều đi vòng | Tổng quanh mép chia diện tích |
 |---|---|---|
@@ -89,17 +91,17 @@ $$\operatorname{rot}\mathbf F=\Bigl(\frac{\partial R}{\partial y}-\frac{\partial
 
 Với bể gỗ, rot là $(0;0;2)$. Với trường $(z;x;y)$, trong đó càng lên cao nước càng chảy nhanh về phía đông, rot là $(1;1;1)$.
 
-Que có thể chỉ về vô số hướng, sao ba con số lại đủ? Ta hãy cầm que nghiêng theo hướng $(1;1;1)$ trong trường $(z;x;y)$. Thay cho ô vuông, ta đi quanh một tam giác nghiêng có ba góc là $(1;0;0)$, $(0;1;0)$ và $(0;0;1)$. Tam giác này giống như tấm vải căng chéo ở góc nhà, chỗ hai bức tường gặp sàn. Bây giờ cho thêm ba người nữa, một người đi quanh tam giác trên sàn, hai người đi quanh hai tam giác trên tường, tất cả theo chiều khớp với nhau. Mỗi cạnh nằm ở góc nhà được đi hai lần, một lần đi và một lần về, nên hai phần ấy triệt tiêu. Còn lại đúng một vòng quanh tam giác nghiêng.
+Que có thể chỉ về vô số hướng, sao ba con số lại đủ? Ta hãy cầm que nghiêng theo hướng $(1;1;1)$ trong trường $(z;x;y)$. Thay cho ô vuông, ta đi quanh một tam giác nghiêng có ba đỉnh $A=(1;0;0)$, $B=(0;1;0)$ và $C=(0;0;1)$. Tam giác này giống như tấm vải căng chéo ở góc nhà, chỗ hai bức tường gặp sàn. Bây giờ cho thêm ba người nữa, một người đi quanh tam giác trên sàn, hai người đi quanh hai tam giác trên tường, tất cả theo chiều khớp với nhau. Mỗi cạnh nằm ở góc nhà được đi hai lần, một lần đi và một lần về, nên hai phần ấy triệt tiêu. Còn lại đúng một vòng quanh tam giác nghiêng.
 
 ![Hình 5. Bên trái là tam giác nghiêng ở góc nhà. Bên phải là ba tam giác kia, trải phẳng ra. Các cạnh xám có đi có về, nên chỉ còn lại ba cạnh xanh.](figs/05-vi.svg)
 
-Ba tam giác ấy, mỗi tam giác có diện tích $\frac12$, và rot theo chiếc que của nó là $1$. Nửa hình vuông thì có nửa tổng quanh mép, nên mỗi tam giác cho $\frac12$, và vòng nghiêng cho $\frac32$. Diện tích tam giác nghiêng là $\frac{\sqrt3}2$. Chia ra được $\sqrt3$, khoảng $1{,}73$.
+Trên sàn thì $z=0$, nên ở đó không có nước chảy về đông, còn tốc độ về bắc là $x$. Dọc hai cạnh ở góc nhà, ta được $0$. Đi từ $A$ tới $B$ thì lên phía bắc được $1$, mà $x$ trung bình là $\frac12$. Vậy tam giác trên sàn cho $\frac12$, bằng nửa của cả hình vuông. Hai tam giác trên tường cũng tính như thế, mỗi tam giác cho $\frac12$, và vòng nghiêng cho $\frac32$. Diện tích tam giác nghiêng là $\frac{\sqrt3}2$. Chia cho diện tích thì được $\sqrt3$, khoảng $1{,}73$.
 
-Với các chiếc que nghiêng khác cũng làm như vậy. Gọi $\mathbf n=(n_1;n_2;n_3)$ là mũi tên dài $1$ dọc theo que. Tam giác trên sàn là cái bóng của tam giác nghiêng, và diện tích của bóng bằng $n_3$ lần diện tích tam giác ấy. Hai bức tường nhận hai cái bóng còn lại. Vậy chia cho diện tích, ta được
+Que nghiêng kiểu khác thì ba đỉnh nằm ở những khoảng cách khác trên ba cạnh của góc nhà, và tam giác trên sàn là nửa hình chữ nhật. Cũng như ở đây, nó cho nửa tổng quanh mép của hình chữ nhật ấy. Gọi $\mathbf n=(n_1;n_2;n_3)$ là mũi tên dài $1$ dọc theo que. Tam giác trên sàn là cái bóng của tam giác nghiêng, và diện tích của bóng bằng $n_3$ lần diện tích tam giác ấy. Hai bức tường nhận hai cái bóng còn lại. Vậy chia cho diện tích, ta được
 
 $$\mathbf n\cdot\operatorname{rot}\mathbf F.$$
 
-Nếu một con số của $\mathbf n$ âm thì tam giác tương ứng được đi theo chiều ngược lại, còn công thức vẫn giữ nguyên. Tích này lớn nhất khi $\mathbf n$ cùng hướng với rot, và khi đó nó bằng độ dài của rot. Một mũi tên mà nói được cả hai điều: cầm que thế nào để guồng xoay nhanh nhất, và nhanh đến đâu.
+Nếu một con số của $\mathbf n$ âm thì tam giác tương ứng được đi theo chiều ngược lại, còn công thức vẫn giữ nguyên. Tích này lớn nhất khi $\mathbf n$ cùng hướng với rot, và khi đó nó bằng độ dài của rot. Vậy mũi tên rot cho biết cầm que thế nào để guồng xoay nhanh nhất, và nửa độ dài của nó là tốc độ xoay ấy.
 
 ## Cái lồng
 
@@ -111,12 +113,12 @@ $$\operatorname{div}\mathbf F=\frac{\partial P}{\partial x}+\frac{\partial Q}{\p
 
 ![Hình 6. Cái lồng trong trường (x; y; z). Hai mặt đối nhau được tính cùng một lượt. Nước ra ở bên phải nhiều hơn nước vào ở bên trái.](figs/06-vi.svg)
 
-Nếu số này dương thì nước ra khỏi lồng nhiều hơn nước vào, như thể tại đó có một mạch nước nhỏ. Nếu âm thì nước mất đi ở đó. Độ phân kỳ không có hướng. Mỗi điểm chỉ có một con số.
+Nếu số này dương thì nước ra khỏi lồng nhiều hơn nước vào, như thể tại đó có một mạch nước nhỏ. Nếu âm thì nước mất đi ở đó. Độ phân kỳ không có hướng.
 
 | Trường | Nước làm gì | rot | div |
 |---|---|---|---:|
 | $(-y;x;0)$ | quay như bể gỗ | $(0;0;2)$ | $0$ |
-| $\dfrac{(-y;x;0)}{x^2+y^2}$ | đi vòng quanh lỗ | $(0;0;0)$, trừ ngay tại lỗ | $0$ |
+| $\dfrac{(-y;x;0)}{x^2+y^2}$ | đi vòng quanh lỗ | $(0;0;0)$, trừ ngay tại lỗ | $0$, trừ ngay tại lỗ |
 | $(x;y;z)$ | chạy ra xa tâm | $(0;0;0)$ | $3$ |
 | $(z;x;y)$ | trôi thành từng lớp | $(1;1;1)$ | $0$ |
 
@@ -139,6 +141,8 @@ Cá đã chín, mà Euclid thì đã ngắm từ xa quá đủ. Người coi su�
 > **Cái lồng cho biết:** lượng chảy ra khỏi một hình lập phương nhỏ, chia cho thể tích, tiến tới $\operatorname{div}\mathbf F$ khi hình lập phương co về điểm ấy.
 
 Ký hiệu $\partial Q/\partial x$ là đạo hàm riêng: $Q$ thay đổi nhanh thế nào khi chỉ có $x$ thay đổi. Nhiều sách viết $\nabla\times\mathbf F$ cho rot và $\nabla\cdot\mathbf F$ cho độ phân kỳ. Ở đây $\nabla$ thay cho ba ký hiệu $\bigl(\frac{\partial}{\partial x};\frac{\partial}{\partial y};\frac{\partial}{\partial z}\bigr)$, rồi ta nhân theo quy tắc của tích có hướng và của tích vô hướng. Chiều đi vòng và vector $\mathbf n$ gắn với nhau theo quy tắc bàn tay phải.
+
+Còn nợ ba lý do. **Chữ "khoảng":** nếu các đạo hàm riêng liên tục thì trên một ô vuông nhỏ, tốc độ chỉ lệch nhiều nhất $\varepsilon h$ so với một trường có các đạo hàm riêng không đổi, trong đó $\varepsilon$ tiến tới $0$ cùng với $h$. Lối đi dài $4h$, nên tổng lệch nhiều nhất $4\varepsilon h^2$, chia cho diện tích còn $4\varepsilon$. **Nửa hình chữ nhật:** cho các đạo hàm riêng không đổi, và xoay một nửa của hình chữ nhật đi nửa vòng quanh tâm. Nó nằm trùng lên nửa kia. Khi ấy mọi chênh lệch tốc độ đều đổi dấu, mọi hướng đi cũng đổi dấu, nên các tích giữ nguyên, và hai nửa có tổng quanh mép như nhau. **Khi một con số của $\mathbf n$ bằng $0$:** lúc ấy không dựng được tam giác nghiêng ở góc nhà. Nhưng chỉ cần nghiêng que đi một chút xíu là dựng được, và cả tổng quanh mép chia cho diện tích lẫn công thức đều chỉ thay đổi một chút xíu. Vậy ở đó hai bên cũng bằng nhau.
 
 ## Sổ tay của Alice
 

@@ -6,7 +6,7 @@ from sums import ANGLE, FAR, NEAR, SIDE, START, drain, outward, vat
 
 TEXT = {
     'en': dict(
-        pan='frying pan', vat='first pond: a vat that turns', drain='second pond: a hole in the floor', hole='hole', east='east', north='north', up='up',
+        pan='frying pan', marks=('glacier', 'woodshed', 'path'), vat='first pond: a vat that turns', drain='second pond: a hole in the floor', hole='hole', east='east', north='north', up='up',
         along='walk', water='water', outer='outer arc 0.11, speed 1/1.1', inner='inner arc 0.1, speed 1', plus='+0.1', minus='−0.1', none='0',
         sticks=('stick up', 'stick east', 'stick north'), turns=('east to north', 'north to up', 'up to east'), space='in space', fold='folded flat', floor='floor', walls=('wall', 'wall'),
         out='out', into='in', side='side h', above='seen from above', compass='east is right, north is up',
@@ -20,7 +20,7 @@ TEXT = {
                 'A cube with arrows that go in on the west, south and bottom walls and longer arrows that go out on the east, north and top walls',
                 'Six boxes: two ponds, round sum, one stick, three sticks, a slanting stick, the cage']),
     'vi': dict(
-        pan='chảo cá', vat='bể thứ nhất: bể gỗ quay', drain='bể thứ hai: có lỗ ở đáy', hole='lỗ', east='đông', north='bắc', up='lên',
+        pan='chảo cá', marks=('sông băng', 'kho củi', 'đường mòn'), vat='bể thứ nhất: bể gỗ quay', drain='bể thứ hai: có lỗ ở đáy', hole='lỗ', east='đông', north='bắc', up='lên',
         along='đường đi', water='nước', outer='cung ngoài 0,11, tốc độ 1/1,1', inner='cung trong 0,1, tốc độ 1', plus='+0,1', minus='−0,1', none='0',
         sticks=('que thẳng đứng', 'que hướng đông', 'que hướng bắc'), turns=('đông sang bắc', 'bắc sang lên', 'lên sang đông'), space='trong không gian', fold='trải phẳng', floor='sàn', walls=('tường', 'tường'),
         out='ra', into='vào', side='cạnh h', above='nhìn từ trên xuống', compass='bên phải là đông, phía trên là bắc',
@@ -49,8 +49,9 @@ class Space:
 
 
 def ponds(t, num):
-    s = Sheet(700, 330)
-    for x0, field, words in ((175, vat, t['vat']), (525, drain, t['drain'])):
+    s = Sheet(700, 338)
+    s.text(70, 195, t['marks'][0], GREY, size=14, at='end'), s.text(192, 326, t['marks'][1], GREY, size=14), s.text(314, 195, t['marks'][2], GREY, size=14, at='start')
+    for x0, field, words in ((192, vat, t['vat']), (535, drain, t['drain'])):
         y0, unit = 190, 58
         s.text(x0, 24, words, bold=True)
         s.add(f'<ellipse cx="{x0}" cy="48" rx="20" ry="7" fill="{INK}"/>'), s.line(x0 + 18, 48, x0 + 46, 48, INK, 4)
@@ -154,7 +155,7 @@ def three(t, num):
                 s.text(x, y + 5, word, GREY, size=14)
         s.poly([at(.72 * cos(2 * pi * i / 40), .72 * sin(2 * pi * i / 40)) for i in range(40)], SAND, opacity=.9)
         for i in range(4):
-            a = pi / 4 + i * pi / 2
+            a = i * pi / 2
             s.poly([at(.12 * cos(a), .12 * sin(a), -.16), at(.55 * cos(a), .55 * sin(a), -.16), at(.55 * cos(a), .55 * sin(a), .16), at(.12 * cos(a), .12 * sin(a), .16)], BLUE, BLUE, 1.5, opacity=.35)
         s.arrow(*at(0, 0, -.75), *at(0, 0, 1.25 if k != 2 else 1.5), INK, 4, head=14)
         ring = [at(.86 * cos(a), .86 * sin(a)) for a in (.2 + 5.2 * i / 50 for i in range(51))]

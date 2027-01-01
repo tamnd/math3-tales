@@ -26,7 +26,7 @@ Oliver had always thought that water which goes round turns whatever floats in i
 
 The warden does not use cats for this. She has a cork on a thin stick, with four small paddles round it. She holds the stick upright in the water, and the little wheel turns to one side, turns to the other side, or stands still.
 
-One can find out what the wheel will do without a wheel. At every place the water has a speed and a direction, so one draws an arrow there. Arrows at every place are called a **vector field**, and no grass grows on it. Now go round a small square on the water, against the clock as seen from above. On each side count how fast the water runs along your way, times the length of the side. Water that runs with you counts plus, water against you counts minus, and water that only crosses your way counts $0$. We call the total the round sum. Its school name is **circulation**.
+One can find out what the wheel will do without a wheel. At every place the water has a speed and a direction, so one draws an arrow there. Arrows at every place are called a **vector field**. Now go round a small square on the water, against the clock as seen from above. On each side count how fast the water runs along your way, times the length of the side. Water that runs with you counts plus, water against you counts minus, and water that only crosses your way counts $0$. We call the total the round sum. Its school name is **circulation**.
 
 In the first pond let $x$ be the metres to the east of the middle and $y$ the metres to the north. The time unit is one sand glass. At $(x,y)$ the water runs with the arrow $(-y,x)$. This arrow is square to the way from the middle, and as long as that way. Take the square with its lower left corner at $(1,0.5)$ and sides of $0.1$.
 
@@ -44,24 +44,26 @@ The square has the area $0.01$, so the round sum per area is $0.02/0.01=2$. Is t
 
 $$-b\,h+(a+h)\,h+(b+h)\,h-a\,h=2h^2.$$
 
-Both $a$ and $b$ have dropped out. So it is $2$ per area everywhere in the vat, at the rim as well as in the middle. If the vat went $\omega$ times as fast, it would be $2\omega$. This number, the round sum per area for smaller and smaller squares round one place, is the **curl** of the field there, seen along an upright stick. The wheel itself goes round with the vat, so with the speed $\omega$, which is half of it.
+Both $a$ and $b$ have dropped out. So it is $2$ per area everywhere in the vat, at the rim as well as in the middle. This number, the round sum per area for smaller and smaller squares round one place, is the **curl** of the field there, seen along an upright stick.
+
+The curl is not the speed of the wheel. The vat turns at the speed $1$: one metre from the middle the water goes one metre in one glass. The wheel turns with the vat, so its speed is $1$ too, and that is half of $2$. It is always half. Fill a small circle of the radius $\rho$ with tiny squares. Their inner sides are walked there and back, so the round sum along the circle is the curl times the area $\pi\rho^2$. Divided by the way $2\pi\rho$, this gives the average speed of the water along the circle, $\frac12\rho$ times the curl. And what goes round at the distance $\rho$ with this speed turns at half the curl. We take it that the small wheel follows the average.
 
 In the second pond the water at the distance $r$ has the speed $1/r$. Take a small block between the ring at $1$ metre and the ring at $1.1$ metres, cut out by an angle of $0.1$. An arc is as long as its radius times this angle. The outer arc is $0.11$ long, and there the water runs with us at the speed $1/1.1$. That gives $+0.1$. The inner arc is $0.1$ long, and the water runs against us at the speed $1$. That gives $-0.1$. The two short sides point to the hole, and the water only crosses them. Together it is $0$.
 
 ![Figure 3. A block in the second pond, drawn much larger than it is. The outer arc is longer, and the water there is slower by the same factor.](figs/03-en.svg)
 
-It is the same for each walk that does not go round the hole, whatever its shape. With the speed $1/r$, a short piece of the walk counts exactly the angle by which the walker moves on, as seen from the hole. When he is back, the plus and minus of these angles have made $0$. So the curl is $0$ at every place of this pond, and a small wheel stands still while it goes round. Only a walk round the hole itself comes back with a whole turn, $2\pi$. And about the middle of the hole nothing can be said, because $1/r$ has no value there. A real drain keeps this rule only roughly, and quite near the hole it does not keep it.
+It is the same for each walk that does not go round the hole, whatever its shape. Let somebody stand at the hole and turn his head after the walker. At the distance $2$ the water has the speed $\frac12$. If the walker goes $0.02$ with the water there, he counts $\frac12\cdot0.02=0.01$. The head turns by the angle $0.02/2$, and that is $0.01$ as well. A step towards the hole or away from it counts $0$ and turns no head, and a slanting step is made of two such steps. So the walk counts the turning of the head. When the walker is back, the plus and minus of the head have made $0$. So the curl is $0$ at every place of this pond, and a small wheel stands still while it goes round. Only a walk round the hole itself comes back with a whole turn, $2\pi$. About the middle of the hole nothing can be said, because $1/r$ has no value there. A real drain keeps this rule only roughly, and a tray with a cat is rather wide for a small wheel.
 
 ::: {.verse}
 **Two Ponds**
 
 | The cat went round the wooden pond
-|     And saw the trout go by,
+|     And saw the trout go past,
 | And then the glacier, then the shed,
-|     And then a strip of sky.
+|     And then the path at last.
 |
-| The cat went round the other pond.
-|     It was as long, as far.
+| The cat went round the other pond
+|     As fast, and just as far,
 | And all the way he faced the trout,
 |     As sailors face a star.
 :::
@@ -72,7 +74,7 @@ In the stream the water also runs up and down, so each arrow has three numbers, 
 
 First let it stand. On the east side of a small square $Q$ is a little different from $Q$ on the west side. We write $\partial Q/\partial x$ for the rate at which $Q$ grows on the way east. Then the two sides together give about $\partial Q/\partial x\cdot h$ times the length $h$. In the same way the north side and the south side give $-\partial P/\partial y\cdot h\cdot h$, with the minus because one goes west in the north. Per area there remains $\partial Q/\partial x-\partial P/\partial y$. Chapter 13 found this number on a flat field.
 
-"About" needs a word. If the rates of change are continuous, then on a small square the field differs from a field of the simple kind, one with constant rates, by at most $\varepsilon h$. Here $\varepsilon$ goes to $0$ as the square gets smaller. The walk is $4h$ long, so the sum is wrong by at most $4\varepsilon h^2$. Per area that is $4\varepsilon$, and it goes to $0$.
+In the vat these rates are the same everywhere, and there the sum was exact. In other water "about" remains, but the error per area goes to $0$ with the square. The reason stands below the box at the end.
 
 For the two other ways to hold the stick, go on in the order east, north, up, and then east again. The right hand keeps the sign: if the curved fingers show the way round, the thumb shows the stick.
 
@@ -90,17 +92,17 @@ $$\operatorname{curl}\mathbf F=\Bigl(\frac{\partial R}{\partial y}-\frac{\partia
 
 For the vat it is $(0,0,2)$. For the field $(z,x,y)$, which runs east the faster the higher one is, it is $(1,1,1)$.
 
-Why should three numbers be enough, when a stick can point in endlessly many directions? Hold it slanting, along $(1,1,1)$, in the field $(z,x,y)$. Instead of a square go round a slanting triangle with the corners $(1,0,0)$, $(0,1,0)$ and $(0,0,1)$. This triangle is the front of a small tent in the corner between two walls and the floor. Now let three more people go, one round the triangle on the floor and one round each triangle on a wall, all in the way round that fits. Each edge that lies in the corner is walked twice, once there and once back, and the two parts fall out. What remains is the walk round the slanting triangle.
+Why should three numbers be enough, when a stick can point in endlessly many directions? Hold it slanting, along $(1,1,1)$, in the field $(z,x,y)$. Instead of a square go round a slanting triangle with the corners $A=(1,0,0)$, $B=(0,1,0)$ and $C=(0,0,1)$. This triangle is the front of a small tent in the corner between two walls and the floor. Now let three more people go, one round the triangle on the floor and one round each triangle on a wall, all in the way round that fits. Each edge that lies in the corner is walked twice, once there and once back, and the two parts fall out. What remains is the walk round the slanting triangle.
 
 ![Figure 5. Left the slanting triangle in its corner. Right the three other triangles, folded flat. The grey edges are walked there and back, so only the three blue edges remain.](figs/05-en.svg)
 
-Each of the three triangles has the area $\frac12$, and the curl along its stick is $1$. Half a square has half the round sum, so each gives $\frac12$, and the slanting walk gives $\frac32$. Its area is $\frac{\sqrt3}2$. Per area that is $\sqrt3$, about $1.73$.
+On the floor $z=0$, so there no water runs east, and the speed to the north is $x$. Along the two edges in the corner this gives $0$. On the way from $A$ to $B$ one comes $1$ to the north, and $x$ is $\frac12$ on average. So the triangle on the floor gives $\frac12$, half of what the whole square would give. The two on the walls give $\frac12$ each in the same way, and the slanting walk gives $\frac32$. Its area is $\frac{\sqrt3}2$. Per area that is $\sqrt3$, about $1.73$.
 
-The same works for other slanting sticks. Let $\mathbf n=(n_1,n_2,n_3)$ be the arrow of length $1$ along the stick. The triangle on the floor is the shadow of the slanting one, and its area is $n_3$ times as large. The walls take the other two shadows. So per area one gets
+With another slanting stick the corners lie at other distances on the three edges, and the triangle on the floor is half a rectangle. It has half the round sum of this rectangle, as here. Let $\mathbf n=(n_1,n_2,n_3)$ be the arrow of length $1$ along the stick. The triangle on the floor is the shadow of the slanting one, and its area is $n_3$ times as large. The walls take the other two shadows. So per area one gets
 
 $$\mathbf n\cdot\operatorname{curl}\mathbf F.$$
 
-If a number of $\mathbf n$ is negative, that triangle is walked the other way round, and the formula stays. This product is largest when $\mathbf n$ points along the curl, and then it is the length of the curl. So the arrow says in one go how to hold the stick for the fastest wheel, and how fast it goes.
+If a number of $\mathbf n$ is negative, that triangle is walked the other way round, and the formula stays. The product is largest when $\mathbf n$ points along the curl, and then it is the length of the curl. So the arrow says how to hold the stick for the fastest wheel, and half its length is the speed of this wheel.
 
 ## The cage
 
@@ -112,12 +114,12 @@ $$\operatorname{div}\mathbf F=\frac{\partial P}{\partial x}+\frac{\partial Q}{\p
 
 ![Figure 6. The cage in the field (x, y, z). Opposite walls are counted together. More goes out on the right than comes in on the left.](figs/06-en.svg)
 
-If it is positive, more goes out of the cage than comes in, as if there were a small spring at this place. If it is negative, the water disappears there. The divergence has no direction. It is one number for each place.
+If it is positive, more goes out of the cage than comes in, as if there were a small spring at this place. If it is negative, the water disappears there. The divergence has no direction.
 
 | Field | What it does | Curl | Divergence |
 |---|---|---|---:|
 | $(-y,x,0)$ | turns like the vat | $(0,0,2)$ | $0$ |
-| $\dfrac{(-y,x,0)}{x^2+y^2}$ | circles the hole | $(0,0,0)$ away from the hole | $0$ |
+| $\dfrac{(-y,x,0)}{x^2+y^2}$ | circles the hole | $(0,0,0)$ away from the hole | $0$ away from the hole |
 | $(x,y,z)$ | runs away from the middle | $(0,0,0)$ | $3$ |
 | $(z,x,y)$ | rushes past in layers | $(1,1,1)$ | $0$ |
 
@@ -140,6 +142,8 @@ The trout was ready, and Euclid had seen enough of it from a distance. The warde
 > **What the cage shows:** the flow out of a small cube, divided by its volume, tends to $\operatorname{div}\mathbf F$ as the cube shrinks to the place.
 
 The sign $\partial Q/\partial x$ is a partial derivative: how fast $Q$ changes when only $x$ changes. Many books write $\nabla\times\mathbf F$ for the curl and $\nabla\cdot\mathbf F$ for the divergence. There $\nabla$ stands for the three signs $\bigl(\frac{\partial}{\partial x},\frac{\partial}{\partial y},\frac{\partial}{\partial z}\bigr)$, and one multiplies with the rules of the cross product and of the dot product. The way round and the vector $\mathbf n$ belong together by the right hand.
+
+Three reasons are still owed. **The word "about":** if the rates are continuous, the speeds on a small square differ from those of a field with constant rates by at most $\varepsilon h$, where $\varepsilon$ goes to $0$ with $h$. The walk is $4h$ long, so the sum is wrong by at most $4\varepsilon h^2$, and per area that is $4\varepsilon$. **Half a rectangle:** let the rates be constant, and turn one half of the rectangle by half a turn about the middle. It lies on the other half. All differences of the speeds change their sign, and all directions of the walk do so too, so the products stay, and both halves have the same round sum. **A number of $\mathbf n$ that is $0$:** then there is no tent. But the tiniest tilt of the stick makes one, and the round sum per area and the formula change only a tiny bit with it. So they agree there too.
 
 ## Alice's notebook
 
