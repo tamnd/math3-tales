@@ -19,10 +19,10 @@ TEXT = {
                dist='khoảng cách 15,8', meast='phía đông: thiếu 15', mnorth='phía bắc: thiếu 5', bell='tiếng 4', oak='cây sồi', apple='cây táo', even='tiếng số chẵn', odd='tiếng số lẻ', ten=['bán kính 10: hai chỗ trong vòng', 'cách nhau chưa đến 20'],
                sixty=['từ tiếng này đến tiếng sau', 'ít nhất 60 bước'], panels=['đồng cỏ không kể rào', 'tập đóng'], limit='giới hạn', rope='vòng dây của a', more='hơn 1/2', one='1',
                road=[('Mỗi lúc một gần?', 'thế thì chưa đủ'), ('Đáp được mọi vòng?', 'vậy đó là giới hạn'), ('Phía đông, phía bắc', 'xét từng con số'), ('Hai dãy con', 'hai giới hạn: phân kỳ'),
-                     ('Tập hợp đóng?', 'giới hạn ở trong'), ('Không biết cây cọc?', 'so mọi tiếng về sau')],
+                     ('Tập đóng?', 'giới hạn ở trong'), ('Không biết cây cọc?', 'so mọi tiếng về sau')],
                titles=['Alice trên lối phía đông và Oliver trên lối phía bắc tìm chỗ của một tiếng chuông. Sáu tiếng chuông đi về phía cọc của con dê', 'Hai vòng tròn quanh cọc của con dê và các tiếng chuông từ 3 đến 12',
                        'Hai hàng điểm theo số thứ tự của tiếng chuông: một hàng tiến đến 60, hàng kia tiến đến 80', 'Tam giác vuông có hai cạnh 15 và 5', 'Tiếng chuông qua lại giữa cây sồi và cây táo',
-                       'Các tiếng chuông trong đồng cỏ có giới hạn nằm trên rào, và một tập đóng với một chỗ ở ngoài có vòng dây', 'Các quãng dài 1, 1/2, 1/3 đến 1/16 trên một đường thẳng, gộp thành năm bó', 'Sáu câu hỏi về một tiếng chuông, nối bằng mũi tên']),
+                       'Các tiếng chuông trong đồng cỏ có giới hạn nằm trên rào, và một tập đóng với một chỗ ở ngoài có vòng dây', 'Các quãng dài 1, 1/2, 1/3 đến 1/16 trên một đường thẳng, gộp thành năm bó', 'Sáu câu hỏi về một dãy tiếng chuông, nối bằng mũi tên']),
 }
 
 
@@ -59,7 +59,7 @@ def two_ears(t, num):
         s.line(*a, *b, WOOD, 3)
     s.arrow(x0, y0, at(107, 0)[0], y0, WOOD, 3)
     s.arrow(x0, y0, x0, 18, WOOD, 3)
-    for v in (20, 60):
+    for v in (20, 40, 60):
         s.text(at(v, 0)[0], y0 + 22, num(v), '#555', size=14)
     for v in (20, 40, 60, 80):
         s.line(x0 - 4, at(0, v)[1], x0 + 4, at(0, v)[1], WOOD, 2)
@@ -73,7 +73,7 @@ def two_ears(t, num):
     s.add(person('alice', at(40, 0)[0], y0 - 2, .55, 1, 30), person('oliver', at(0, 70)[0] - 72, at(0, 70)[1] + 38, .55, 1, 20))
     s.text(at(40, 0)[0] + 24, y0 - 24, t['alice'], ORANGE, at='start', size=15, bold=True)
     s.text(at(0, 70)[0] - 74, at(0, 70)[1] + 58, t['oliver'], BLUE, size=15, bold=True)
-    beside = {1: (14, 5), 2: (14, 8), 3: (-9, -8), 4: (-3, 21), 5: (8, 19), 6: (18, 14)}
+    beside = {1: (14, 5), 2: (14, 8), 3: (-9, -8), 4: (-9, -6), 5: (-3, -11), 6: (5, -11)}
     for k in range(1, EVENING + 1):
         s.dot(*at(*ring(k)), INK, 4)
         x, y = at(*ring(k))
@@ -158,13 +158,13 @@ def to_and_fro(t, num):
         s.text(at(v, 0)[0], y0 + 21, num(v), '#555', size=14)
     s.text(x0 + 70 * u + 8, y0 + 5, t['east'], at='start', size=14)
     s.curve([at(*undecided(k)) for k in range(1, 9)], '#b9b3a4', 1.5)
+    tree(s, x0, at(0, 30)[1] + 6)
+    tree(s, x0, at(0, -30)[1] + 6, '#b5523c')
     for k in range(1, 40):
         x, y = at(*undecided(k))
         s.dot(x, y, BLUE if k % 2 == 0 else ORANGE, 5 if k < 9 else 3)
         if k < 7:
-            s.text(x, y + (-12 if k % 2 == 0 else 22), k, size=14, bold=True)
-    tree(s, *at(-3, 30))
-    tree(s, *at(-3, -30), '#b5523c')
+            s.text(x + (13 if k == 6 else 0), y + (20 if k == 6 else -12 if k % 2 == 0 else 22), k, size=14, bold=True)
     s.text(x0 - 52, at(0, 30)[1], t['oak'], at='end', size=15, bold=True)
     s.text(x0 - 30, at(0, -30)[1], t['apple'], at='end', size=15, bold=True)
     s.ring(*at(0, 30), 10 * u, colour=INK, width=1.8, dash='5 5')
@@ -195,7 +195,7 @@ def slipping_out(t, num):
     s.text(190, 314, t['panels'][0], bold=True)
     s.path('M400 200C390 110 470 60 540 90S580 180 570 210S520 280 470 272S405 250 400 200z', GRASS, WOOD, 3.5)
     for k in range(1, 12):
-        s.dot(556 - 130 / k ** .9, 150 + 82 * (1 - 1 / k) * (-1) ** k / (1 + k / 3), INK, 4)
+        s.dot(556 - 130 / k ** .9, 150 + 70 / k, INK, 4)
     x, y = 632, 150
     s.ring(x, y, 44, colour=ORANGE, width=2.2, dash='')
     s.dot(x, y, ORANGE, 6)
