@@ -5,7 +5,7 @@ quote: "Đã đo lại mặt bàn. Bàn vẫn to đúng bằng hôm qua."
 by: "Nhật ký của căn phòng tròn"
 ---
 
-Những đồng xu bằng đồng của phố trò chơi mang ra ngoài thì chẳng mua được gì, nên trong căn phòng tròn không ai tiếc khi để cả một túi đầy xu trên bàn. Ăn sáng xong, Alice, Oliver và giáo sư Abel quay lại. Nhà vô địch đang lau đồng xu đầu tiên vào ống tay áo trắng, còn tấm thẻ mới thì đã đặt sẵn.
+Những đồng xu bằng đồng của Phố Thách Đố mang ra ngoài thì chẳng mua được gì, nên trong căn phòng tròn không ai tiếc khi để cả một túi đầy xu trên bàn. Ăn sáng xong, Alice, Oliver và giáo sư Abel quay lại. Nhà vô địch đang lau đồng xu đầu tiên vào ống tay áo trắng, còn tấm thẻ mới thì đã đặt sẵn.
 
 | Câu hỏi | Luật |
 |---|---|

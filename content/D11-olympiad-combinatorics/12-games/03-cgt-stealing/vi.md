@@ -7,7 +7,7 @@ by: "Sổ lưu bút của căn phòng tròn"
 
 Chơi trên một thanh sô-cô-la có cái khó riêng của nó. Ai cũng muốn thắng, mà ai cũng muốn ăn cho nhiều, và hai điều ấy chẳng hợp nhau chút nào. Nhà vô địch biết vậy nên đã choàng khăn ăn trắng lên bộ đồ trắng, lại bày sẵn một con dao và một cái nĩa. Alice, Oliver và giáo sư Abel ngồi phía bên kia thanh kẹo.
 
-Thanh kẹo có ba dòng và bốn cột. Miếng ở góc dưới bên trái có nhân hạnh nhân đắng, và trong cả phố trò chơi chưa ai từng xin miếng thứ hai. Ta gọi tên mỗi miếng theo dòng và cột, dòng đếm từ dưới lên, cột đếm từ trái sang. Vậy miếng đắng nằm ở dòng 1, cột 1.
+Thanh kẹo có ba dòng và bốn cột. Miếng ở góc dưới bên trái có nhân hạnh nhân đắng, và trong cả Phố Thách Đố chưa ai từng xin miếng thứ hai. Ta gọi tên mỗi miếng theo dòng và cột, dòng đếm từ dưới lên, cột đếm từ trái sang. Vậy miếng đắng nằm ở dòng 1, cột 1.
 
 | Câu hỏi | Luật |
 |---|---|

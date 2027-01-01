@@ -7,7 +7,7 @@ by: "Bảng treo ở cửa căn phòng tròn"
 
 Tối nào người ta cũng đếm lại sỏi trong căn phòng tròn, vì khách hay bỏ túi vài viên mang về lấy may, mà may rủi là thứ duy nhất bị cấm ở đó. Ai có xúc xắc phải gửi lại trong cái hộp ngoài cửa. Căn phòng nằm ở cuối cầu cảng, phía biển. Bốn bề đều là cửa sổ, giữa phòng kê một chiếc bàn tròn, hôm nào biển động thì bàn kêu cót két như một con tàu.
 
-Bên bàn đã có người ngồi chờ, mặc bộ đồ trắng. Thấy Alice, Oliver và giáo sư Abel bước vào, người ấy đứng dậy, đợi cả ba ngồi yên chỗ mới ngồi xuống. Đó là nhà vô địch của phố trò chơi, thắng ở căn phòng này nhiều năm đến mức chẳng còn ai hỏi là bao nhiêu năm.
+Bên bàn đã có người ngồi chờ, mặc bộ đồ trắng. Thấy Alice, Oliver và giáo sư Abel bước vào, người ấy đứng dậy, đợi cả ba ngồi yên chỗ mới ngồi xuống. Đó là nhà vô địch của Phố Thách Đố, thắng ở căn phòng này nhiều năm đến mức chẳng còn ai hỏi là bao nhiêu năm.
 
 Trên bàn có một đống mười hai viên sỏi, bên cạnh là tấm thẻ ghi luật chơi.
 
