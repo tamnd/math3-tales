@@ -5,7 +5,7 @@ quote: "Sáng nay tôi mới đáng giá một. Tôi có lớn lên đâu, tôi 
 by: "Một chiếc cúc nâu"
 ---
 
-Có vật gì nhỏ nhỏ, tròn tròn lăn trên sàn phòng viết nhãn. Vật ấy lăn qua chân bàn này, lăn qua chân bàn kia, rồi dừng ngay trước mũi giày Alice.
+Lăn lăn, lăn lăn. Có cái gì nho nhỏ, tròn tròn chạy ngang sàn phòng viết nhãn, luồn qua chân bàn này, luồn qua chân bàn kia, rồi dừng ngay trước mũi giày Alice.
 
 ![Cô Ulla đánh rơi cái gì thế?](figs/01-vi.svg)
 
@@ -13,7 +13,7 @@ Có vật gì nhỏ nhỏ, tròn tròn lăn trên sàn phòng viết nhãn. Vậ
 
 Cô Ulla ngồi viết nhãn ở đây, sau cánh cửa số 100 của ngọn hải đăng trắng. Cô nhìn xuống tay áo bên trái: cổ tay áo mở toang. Cô cảm ơn Alice, nhưng chưa đi lấy kim. Cô đặt chiếc cúc lên một tấm bảng dài có bảy ô, vào ô cuối cùng ở bên phải.
 
-"Cúc nằm đây thì đáng giá một," cô bảo. "Cứ sang trái một ô, cúc lại đáng giá gấp mười lần."
+"Cúc nằm đây thì đáng giá một," cô bảo. "Cứ sang trái một ô, cúc lại đáng giá gấp mười lần lúc trước."
 
 Nói rồi cô chấm bút vào mực, vì còn một chiếc nhãn đang chờ.
 
@@ -38,7 +38,7 @@ Cô bé đặt cúc lại lên bảng rồi cúi xuống thật gần. *"Cho t�
 ::: {.verse}
 **Chiếc cúc**
 
-| Cúc nằm ô cuối dãy,
+| Bên phải, ô cuối dãy,
 | đáng giá một mà thôi.
 | Nhích sáu lần, xong rồi:
 | một triệu, ở ô bảy!
@@ -49,25 +49,31 @@ Cô bé đặt cúc lại lên bảng rồi cúi xuống thật gần. *"Cho t�
 | Cúc thưa: tôi đổi chỗ.
 :::
 
-Nhãn của cô Ulla đã khô mực. Trên nhãn ghi 4752, đó là số viên kẹo bạc hà đang xếp cạnh cửa ra vào. Kẹo xếp trong thùng, trong hộp, trong thỏi, còn mấy viên lẻ thì để ngoài. Mỗi thùng có một nghìn viên, mỗi hộp một trăm viên, mỗi thỏi mười viên.
+Nhãn của cô Ulla đã khô mực. Trên nhãn ghi 4752, đó là số viên kẹo bạc hà đang xếp cạnh cửa ra vào. Mỗi thùng có một nghìn viên, mỗi hộp một trăm viên, mỗi thỏi mười viên. Còn mấy viên lẻ thì để ngoài.
 
 "Oliver, cháu mang cho cô phần kẹo của chữ số 7 nhé?" cô nói. "Cô muốn đếm lại phần ấy."
 
-Oliver nhìn thấy số 7. Thế là cậu đi tìm bảy viên kẹo lẻ.
+Oliver nhìn thấy chữ số 7. Thế là cậu đi tìm bảy viên kẹo lẻ.
 
 ![4752 viên kẹo bạc hà. Phần kẹo của chữ số 7 nằm ở đâu?](figs/06-vi.svg)
 
 Kẹo lẻ có mỗi hai viên. Cậu nhặt lên, nhìn chiếc nhãn, rồi lại đặt xuống. Hai viên ấy là phần của chữ số 2.
 
-Thế chữ số 7 là phần nào? Nó nằm ở chỗ khác, giống như chiếc cúc. Oliver đặt ngón tay dưới chữ số cuối cùng bên phải, rồi đi dần sang trái, từng ô một: 2, rồi 5, rồi 7. Đấy là ô thứ ba. Lúc nằm ở ô thứ ba, chiếc cúc đáng giá một trăm.
+Thế phần của chữ số 7 ở đâu? Cô Ulla đẩy tấm bảng dài về phía cậu, đưa cho cậu bốn tấm thẻ nhỏ. Oliver xếp số ấy lên các ô, chữ số cuối cùng nằm vào ô cuối cùng bên phải.
+
+![Ở ô của chữ số 7, lúc nãy chiếc cúc đáng giá bao nhiêu?](figs/07-vi.svg)
+
+Oliver đưa ngón tay đi dọc các ô, từ phải sang trái. Một, mười, một trăm. Đây rồi! Chữ số 7 đâu có đòi bảy viên kẹo. Chữ số 7 đòi bảy trăm.
 
 *Cho tớ biết cậu nằm ở đâu, tớ nói cậu đáng giá bao nhiêu.*
 
-![Trong những hộp này có bao nhiêu viên kẹo?](figs/07-vi.svg)
+Cậu ôm bảy hộp kẹo lại, mỗi hộp một trăm viên, vậy là bảy trăm viên. Cô Ulla đếm lại, rồi gật đầu.
 
-Bảy hộp, mỗi hộp một trăm viên, vậy là bảy trăm viên. Cô Ulla đếm lại, rồi gật đầu.
+Bây giờ cô mới xâu kim.
 
-Bây giờ cô mới xâu kim. Chiếc cúc từng đáng giá một triệu lại nằm trên tay áo trái của cô, giữa hai vết mực. Ở đó cúc không đáng giá mười, cũng không đáng giá một nghìn. Cúc giữ cho tay áo khỏi mở ra.
+![Bảy hộp kẹo đây rồi. Còn chiếc cúc thì ở đâu?](figs/08-vi.svg)
+
+Cúc lại nằm trên tay áo trái của cô, giữa hai vết mực. Vừa nãy cúc còn đáng giá một triệu. Giờ thì cúc có việc phải làm: giữ cho tay áo khỏi mở ra.
 
 ## Đến lượt em
 
@@ -76,7 +82,7 @@ Em cần một băng giấy dài và ba chiếc cúc. Em vẽ bảy ô liền nh
 1. Đặt một chiếc cúc vào ô cuối cùng bên phải. Ở đó cúc đáng giá một. Em đẩy cúc sang trái, từng ô một, và *trước* mỗi lần đẩy thì nói xem cúc sắp đáng giá bao nhiêu. Sau đó em đẩy ngược trở lại. Bây giờ mỗi lần đẩy thì sao?
 2. Xếp cả ba chiếc cúc như trong hình. Cả ba đáng giá bao nhiêu?
 
-![Ba chiếc cúc trên bảng. Đó là số nào?](figs/08-vi.svg)
+![Ba chiếc cúc trên bảng. Đó là số nào?](figs/09-vi.svg)
 
 3. Một ô có thể chứa nhiều chiếc cúc. Em dùng cả ba chiếc. Số bé nhất em xếp được là số nào? Số lớn nhất là số nào?
 
@@ -93,19 +99,21 @@ Mỗi chỗ trong một số gọi là một **hàng**: hàng đơn vị, hàng 
 3. Một chiếc cúc nằm ở ô nghìn. Phải đặt mấy chiếc vào ô trăm thì mới đáng giá bằng chiếc ấy?
 
 ::: {.answers}
-**Trả lời.** 1. Chữ số 4. Nó đáng giá 4000, còn chữ số 7 chỉ đáng giá 700, tuy 7 là chữ số lớn hơn. 2. Một trăm. Sang bên phải một ô thì giá trị giảm đi mười lần. 3. Mười chiếc, vì mười trăm là một nghìn. Còn trên bảng của em: mỗi lần đẩy sang trái, cúc đáng giá gấp mười lần; mỗi lần đẩy ngược lại, giá trị giảm đi mười lần. Ba chiếc cúc trong hình đáng giá 2100: hai nghìn và một trăm. Số bé nhất là 3, khi cả ba nằm ở ô cuối bên phải. Số lớn nhất là 3 000 000, khi cả ba nằm ở ô cuối bên trái.
+**Trả lời.** 1. Chữ số 4, vì 4 ở hàng nghìn là 4000. Chữ số 7 chỉ được 700, tuy 7 là chữ số lớn hơn. 2. Một trăm. Sang bên phải một ô thì giá trị giảm đi mười lần. 3. Mười chiếc, vì mười trăm là một nghìn.
+
+**Đến lượt em.** Mỗi lần đẩy sang trái, giá trị tăng gấp mười lần. Mỗi lần đẩy ngược lại, giá trị giảm đi mười lần. Ba chiếc cúc trong hình là số 2100: hai nghìn và một trăm. Số bé nhất là 3, khi cả ba nằm ở ô cuối bên phải. Số lớn nhất là 3 000 000, khi cả ba nằm ở ô cuối bên trái.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Chữ số cho biết có mấy, còn chỗ đứng của nó cho biết mấy *cái gì*. Chữ số 7 trong 4752 không đếm viên kẹo, nó đếm trăm. Chiếc cúc cho thấy điều ấy rõ nhất: vật vẫn y nguyên, chỗ nằm thì khác. Mọi số viết ra trong tập này đều dựa trên ý đó.
+**Ý chính.** Chữ số cho biết có mấy, còn chỗ đứng cho biết mấy *cái gì*. Chữ số 7 trong 4752 đếm trăm, chứ không đếm viên kẹo. Chiếc cúc cho thấy điều ấy rõ nhất: vật vẫn y nguyên, chỗ nằm thì khác. Mọi số viết ra trong tập này đều dựa trên ý đó.
 
-**Khi bé nhầm.** Có thể bé bảo chữ số 7 đáng giá bảy. Mắt nhìn thấy sao thì nói vậy. Đừng nói "sai rồi", hãy hỏi: "Nó nằm ở ô nào?" rồi để bé dò ngón tay từ bên phải sang: một, mười, một trăm. Nếu bé dò từ bên trái, hãy chỉ cho bé đầu có hàng đơn vị. Bảng có thể nối dài thêm về phía trái, còn hàng đơn vị thì ở yên một chỗ.
+**Khi bé nhầm.** Có thể bé bảo chữ số 7 là bảy viên kẹo. Bé thấy sao thì nói vậy. Đừng nói "sai rồi", hãy hỏi: "Chữ số 7 nằm ở ô nào?" rồi để bé dò ngón tay từ bên phải sang: một, mười, một trăm. Nếu bé dò từ bên trái, hãy chỉ cho bé đầu có hàng đơn vị. Bảng có thể nối dài thêm về phía trái, còn hàng đơn vị thì ở yên một chỗ.
 
 **Ngày mai.** Tìm một số nhà, một bảng giá hay một số trang, chỉ vào một chữ số và hỏi: "Ở đây, chữ số này đáng giá bao nhiêu?"
 
 ## Ghi chú lịch sử
 
-**Lúc là đồng xu, lúc là cả đống bạc.** Hơn hai nghìn năm trước, người Hy Lạp tính toán bằng những quân tính nhỏ đặt trên một tấm bảng. Nhà văn Hy Lạp Polybius biết loại bảng ấy, và nó làm ông nghĩ đến đám người vây quanh nhà vua. Ông viết rằng họ giống hệt những quân tính trên bảng: người tính muốn sao thì quân ấy nên vậy, lúc này đáng giá một đồng xu, lúc khác đáng giá một talent, tức là cả một đống bạc lớn. Quân tính vẫn là quân tính ấy. Chỉ có người đẩy nó sang chỗ khác.
+**Lúc là đồng xu, lúc là cả đống bạc.** Hơn hai nghìn năm trước, người Hy Lạp tính toán bằng những quân tính nhỏ đặt trên một tấm bảng. Nhà văn Hy Lạp Polybius biết loại bảng ấy, và nó làm ông nghĩ đến đám người vây quanh nhà vua. Ông viết rằng họ giống hệt những quân tính trên bảng: người tính đặt quân ở đâu thì quân đáng giá theo chỗ ấy, lúc này là một đồng xu, lúc khác là một talent, tức là cả một đống bạc lớn. Quân tính vẫn là quân tính ấy. Chỉ có người đẩy nó sang chỗ khác.
 
 *Nguồn: Polybius, "Histories" (Lịch sử), quyển 5, chương 26, bản dịch tiếng Anh trên trang LacusCurtius, Đại học Chicago, mở ngày 1 tháng 1 năm 2027.*

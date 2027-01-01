@@ -13,7 +13,7 @@ Facts of the chapter: Ulla sits behind door 100 of the white lighthouse. She is 
 | 2.5 Two Captains and One Crane | A captain looks only at the first digit | Ulla with the strips, then Oliver from the left |
 
 ## 2.1 The Richest Button / Chiếc cúc giàu nhất
-- Seen first: a button rolls through the room. Hand: push it from field to field. Sentence: "Tell me where you lie, and I tell you what you are worth." / "Cho tớ biết cậu nằm ở đâu, tớ nói cậu đáng giá bao nhiêu." End: the button holds a sleeve closed again.
+- Seen first: a button rolls through the room. Hand: push it from field to field. Sentence: "Tell me where you lie, and I'll tell you what you're worth." / "Cho tớ biết cậu nằm ở đâu, tớ nói cậu đáng giá bao nhiêu." End: the button holds a sleeve closed again.
 - Numbers: 1 to 1 000 000 in six pushes. 4752 = 4000 + 700 + 50 + 2. At home three buttons: 2100, 3, 3 000 000.
 - Pictures: what is lost, one push, three pushes, the last field, first and last place together, 4752 as packs, seven tins, the board at home.
 
