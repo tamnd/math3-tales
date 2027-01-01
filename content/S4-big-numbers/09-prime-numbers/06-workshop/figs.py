@@ -17,9 +17,9 @@ assert all((prime(n) and k == 2) or (not prime(n) and k == 1) for n, (_, k) in G
 assert [n for n in BUNDLES if prime(n)] == [17, 23, 29]
 
 TEXT = {
-    'en': dict(blanket='The blanket with the numbers 2 to 100; 51, 53, 91 and 97 have a red frame, and four moths wait beside it', game='The board of Nell with brown and blue buttons, and two dice that show a 4 and a 3', narrow='The top part of a narrow sheet with six numbers in each row; every second number from 4 on is coloured',
+    'en': dict(blanket='The blanket with the numbers 2 to 100; 57, 59, 87 and 89 have a red frame, and below it wait four moths with the numbers 2, 3, 5 and 7', game='The board of Nell with brown and blue buttons, and two dice that show a 4 and a 3', narrow='The top part of a narrow sheet with six numbers in each row; every second number from 4 on is coloured',
                bundles='Six rolled bundles of cloth with the numbers 15, 17, 21, 23, 27 and 29', cards='Number cards on threads: the card at the top is empty, under it an empty card and a 14; under the empty card a 2 and a 3, under the 14 an empty card and a 7', tied='A scarf of three patches and a scarf of seven patches, tied together with a red knot'),
-    'vi': dict(blanket='Tấm chăn có các số từ 2 đến 100; các số 51, 53, 91 và 97 có khung đỏ, bên dưới có bốn con nhậy đang đợi', game='Bàn cờ của cô Nell có cúc nâu và cúc xanh dương, cạnh đó là hai con xúc xắc ra 4 và 3', narrow='Phần trên của một tờ giấy hẹp, mỗi hàng sáu số; từ số 4 trở đi cứ cách một số lại có một số được tô màu',
+    'vi': dict(blanket='Tấm chăn có các số từ 2 đến 100; các số 57, 59, 87 và 89 có khung đỏ, bên dưới có bốn con nhậy số 2, 3, 5 và 7 đang đợi', game='Bàn cờ của cô Nell có cúc nâu và cúc xanh dương, cạnh đó là hai con xúc xắc ra 4 và 3', narrow='Phần trên của một tờ giấy hẹp, mỗi hàng sáu số; từ số 4 trở đi cứ cách một số lại có một số được tô màu',
                bundles='Sáu cuộn vải có ghi các số 15, 17, 21, 23, 27 và 29', cards='Những tấm bìa treo trên dây: tấm trên cùng để trống, bên dưới là một tấm trống và số 14; dưới tấm trống là số 2 và số 3, dưới số 14 là một tấm trống và số 7', tied='Chiếc khăn ba ô và chiếc khăn bảy ô buộc vào nhau bằng một nút chỉ đỏ'),
 }
 
@@ -65,13 +65,15 @@ def draw(lang, t, num):
         u, v = x + c * a, y + r * a
         s.rect(u + .7, v + .7, a - 1.4, a - 1.4, PASTEL[(c + 2 * r) % 5], INK, 1.5)
         s.text(u + a / 2, v + a * .64, n, size=25, bold=True)
-    for n in (51, 53, 91, 97):
+    for n in (57, 59, 87, 89):
         r, c = divmod(n - 1, 10)
         s.rect(x + c * a + 4, y + r * a + 4, a - 8, a - 8, 'none', '#c03d0a', 5)
     for c in (1, 4, 6, 9):
         s.rect(x + a * (c + .5) - 4, 19, 8, 24, WOOD, DARK, 1.4, r=2)
-    for i, u in enumerate((206, 302, 398, 494)):
+    for i, u in enumerate((96, 246, 396, 546)):
         s.add(moth(u, 712, 1.35, (-10, 6, -5, 12)[i]))
+        s.rect(u + 36, 690, 42, 42, CREAM, INK, 1.8, r=6)
+        s.text(u + 57, 721, (2, 3, 5, 7)[i], size=28, bold=True)
     s.save('01', lang, t['blanket'])
 
     # 2: the board in the middle of a game

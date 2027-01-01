@@ -7,11 +7,11 @@ by: "The scissors"
 
 From the beam in the sewing room hang two threads, and on each thread hangs a card with the number 60.
 
-"My new blanket has 60 patches," says Nell, the sailmaker. "I would like to know how it comes apart. But keep your hands off my blanket! Do it with the cards."
+"My new blanket has 60 patches," says Nell, the sailmaker. "When it is old, I will cut it into equal pieces, and those into equal pieces again. How far does that go? But keep the scissors off my blanket! Do it with the cards."
 
-It goes like this. A blanket has two sides. You count the patches along each side, and you write each of the two numbers on a card of its own. The two cards are hung under the big one. If you multiply them, you get the number above them.
+She shows it once. She counts the patches along one side of the blanket, and then along the other side, and writes each number on a card of its own. She ties both cards under the first 60. The two below, multiplied, must always give the one above.
 
-![Nell shows it once. What do the 6 and the 10 say about the blanket?](figs/01-en.svg)
+![Here are the two threads, and Nell's blanket below. What do the 6 and the 10 say about it?](figs/01-en.svg)
 
 Alice takes the cards that Nell has shown. Oliver finds that too easy. Sixty patches can also lie in 4 rows of 15, so he hangs up a 4 and a 15.
 
@@ -29,9 +29,7 @@ And now? Two patches make one long row, and that is all. With three it is the sa
 
 ![What has changed between the top and the floor?](figs/03-en.svg)
 
-Nell asks what is hanging at the very bottom now.
-
-"A five," says Oliver after a while.
+Nell asks what is hanging at the very bottom now. Oliver goes down on his knees and reads it. It is a five.
 
 So the 1 has taken nothing apart. It has only used up thread. From now on nobody ties a 1 to a card, or there would be no end to it. Oliver cuts his ladder off again and puts the knot back.
 
@@ -41,7 +39,7 @@ So the 1 has taken nothing apart. It has only used up thread. From now on nobody
 
 "Two, two, three, five," reads Oliver.
 
-Then they both talk at once. One of them must have made a mistake! He has a 15, and she has none. She has a 10, and he has none. They might still be standing there today. But red knots are swinging over the floor, and Euclid is a cat. He crouches, he jumps, and eight cards rain down.
+Then they both talk at once. One of them must have made a mistake! "You have lost my 15," says Oliver. Alice never had a 15. She had a 10, and where has he left that? They might still be standing there today. But red knots are swinging over the floor, and Euclid is a cat. He crouches, he jumps, and eight cards rain down.
 
 ![Alice wants her own four cards back. Which ones are they?](figs/05-en.svg)
 
@@ -50,12 +48,12 @@ Alice looks for a 2, a 3, a 2 and a 5. Oliver looks for a 2, a 2, a 3 and a 5. T
 ::: {.verse}
 **Undone**
 
-| Start with six, or start with four,
-| cut until it cuts no more.
-| Two, another two, a three
-| and a five are all you see.
-| Multiply them all, and then
-| there is sixty once again.
+| Sixty hung upon a thread.
+| "Six and ten!" the first one said.
+| "Four, fifteen!" her friend replied.
+| Then they cut and cut, and tied
+| two, another two, a three
+| and a five, for you, for me.
 :::
 
 On the way home each of them has four cards in a pocket, and each one is sure: these are mine.
@@ -64,7 +62,7 @@ On the way home each of them has four cards in a pocket, and each one is sure: t
 
 You need slips of paper and a pencil. If you like, take a thread and tape as well. Your numbers are 48 and 90, and you take each of them apart twice.
 
-![Here are two ways to begin with 48. What do you write on the empty cards?](figs/06-en.svg)
+![Here are two ways to begin with 48. What do you write on the empty cards? And is it finished after this row?](figs/06-en.svg)
 
 1. Write the number on a slip. Under it, lay two slips that give this number when you multiply them. Do not use the 1.
 2. Point to each of the lowest slips and ask: "*Does it still come apart?*" If it does, lay two new slips under it.
@@ -75,7 +73,7 @@ For the last check, multiply all the lowest slips together. What must come out?
 
 ## The mathematical secret
 
-> Take a number apart until only primes are left. You can begin in different ways, but at the end you always hold the same primes.
+> Take a number apart until only primes are left. You can begin in different ways, but at the end you always hold the same primes. Try it! Mathematicians have proved that it is so for each number.
 
 To write 60 as 2 × 2 × 3 × 5 means to take it apart into its **prime factors**.
 
@@ -97,7 +95,7 @@ To write 60 as 2 × 2 × 3 × 5 means to take it apart into its **prime factors*
 
 ## For the grown-up
 
-**The idea.** Each whole number larger than 1 is a prime, or it can be written as a product of primes, and apart from the order there is only one way to do that. Your child sees this here in examples. That it holds for all numbers does not go without saying, and mathematicians have a proof for it. It is also one more reason not to count 1 as a prime: with it, 5 would be 1 × 5 and 1 × 1 × 5 and so on, without an end.
+**The idea.** Each whole number larger than 1 is a prime, or it can be written as a product of primes, and apart from the order there is only one way to do that. Your child sees this here in examples. That it holds for all numbers does not go without saying. It needs a proof, and Euclid's old book already contains the heart of it. It is also one more reason not to count 1 as a prime: with it, 5 would be 1 × 5 and 1 × 1 × 5 and so on, without an end.
 
 **If it goes wrong.** Your child may stop as soon as one card of a pair is prime. Ask about each card that has nothing under it, one after the other. Your child may also add and take 60 apart into 50 and 10. Then put the two cards at the sides of a blanket and ask how many patches it has.
 

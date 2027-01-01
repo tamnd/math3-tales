@@ -4,7 +4,7 @@ A tree is a number, or a pair (left, right) of trees. The number on each upper c
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, INK, WOOD, rectangle, room
+from lighthouse import CREAM, DARK, GOLD, INK, WOOD, rectangle, room
 from sheet import Sheet, both
 
 RED = '#b0302a'
@@ -27,12 +27,12 @@ assert value(ALICE) == value(OLIVER) == SIXTY and all(prime(n) for n in leaves(A
 assert sorted(leaves(ALICE)) == sorted(leaves(OLIVER)) == [2, 2, 3, 5] and [value(t) for t in ALICE + OLIVER] == [6, 10, 4, 15]
 
 TEXT = {
-    'en': dict(blanket='A blanket of six rows of ten patches; a card with 6 stands at its left side, a card with 10 above it, and a card with 60 hangs beside it', first='Two cards with 60 on threads: under the left one hang 6 and 10, under the right one 4 and 15',
+    'en': dict(blanket='Two threads hang from a beam, each with a card 60; under the left card hang a 6 and a 10; below them lies a blanket of six rows of ten patches', first='Two cards with 60 on threads: under the left one hang 6 and 10, under the right one 4 and 15',
                one='A card with 5; under it a 1 and a 5, under that 5 again a 1 and a 5, and so on, down to the floor', trees='Both trees of cards down to the last row: 2, 3, 2 and 5 on the left, 2, 2, 3 and 5 on the right, with a red knot under each of these cards',
-               floor='Eight cards lie on the floor, the cat sits between them, and Alice and Oliver look at them', home='Two cards with 48; under the left one hang 6 and 8, under the right one 4 and 12, and under these hang empty cards', names=('Alice', 'Oliver')),
-    'vi': dict(blanket='Tấm chăn có sáu hàng, mỗi hàng mười ô vải; cạnh bên trái có tấm bìa số 6, cạnh trên có tấm bìa số 10, và tấm bìa số 60 treo bên cạnh', first='Hai tấm bìa số 60 treo trên dây: dưới tấm bên trái treo số 6 và số 10, dưới tấm bên phải treo số 4 và số 15',
+               floor='Eight cards lie on the floor, the cat sits between them, and Alice and Oliver look at them', home='Two cards with 48; under the left one hang 6 and 8, under the right one 4 and 12, under these hang empty cards, and more empty cards lie on the table with a pencil', names=('Alice', 'Oliver')),
+    'vi': dict(blanket='Hai sợi chỉ buông từ thanh xà, mỗi sợi treo một tấm bìa số 60; dưới tấm bên trái treo số 6 và số 10; bên dưới là tấm chăn sáu hàng, mỗi hàng mười ô vải', first='Hai tấm bìa số 60 treo trên dây: dưới tấm bên trái treo số 6 và số 10, dưới tấm bên phải treo số 4 và số 15',
                one='Tấm bìa số 5; bên dưới treo số 1 và số 5, dưới số 5 ấy lại treo số 1 và số 5, cứ thế xuống tận sàn', trees='Cả hai chùm bìa đến hàng cuối cùng: bên trái là 2, 3, 2 và 5, bên phải là 2, 2, 3 và 5, dưới mỗi tấm bìa ấy có một nút chỉ đỏ',
-               floor='Tám tấm bìa nằm trên sàn, con mèo ngồi ở giữa, Alice và Oliver đứng nhìn', home='Hai tấm bìa số 48; dưới tấm bên trái treo số 6 và số 8, dưới tấm bên phải treo số 4 và số 12, dưới nữa là những tấm bìa trống', names=('Alice', 'Oliver')),
+               floor='Tám tấm bìa nằm trên sàn, con mèo ngồi ở giữa, Alice và Oliver đứng nhìn', home='Hai tấm bìa số 48; dưới tấm bên trái treo số 6 và số 8, dưới tấm bên phải treo số 4 và số 12, dưới nữa là những tấm bìa trống, trên bàn còn một xấp bìa trống và một chiếc bút chì', names=('Alice', 'Oliver')),
 }
 
 
@@ -64,14 +64,13 @@ def paper(s, colour='#f6e0e2'):
 
 
 def draw(lang, t, num):
-    # 1: the blanket and its two sides
-    s = Sheet(700, 360)
+    # 1: two threads, the first two cards, and the blanket
+    s = Sheet(700, 530)
     paper(s)
-    a, x, y = 42, 110, 96
-    rectangle(s, x, y, 10, 6, a, 'cloth')
-    s.add(card(x - 50, y + 3 * a - 22, 6, 1.0), card(x + 5 * a, 36, 10, 1.0))
-    s.line(615, 20, 615, 130, DARK, 2)
-    s.add(card(615, 130, SIXTY, 1.5))
+    for x0, show in ((180, 2), (520, 1)):
+        s.line(x0, 20, x0, 58, DARK, 2)
+        hang(s, x0, 58, ALICE, 84, 1.25, 114, show)
+    rectangle(s, 150, 264, 10, 6, 40, 'cloth')
     s.save('01', lang, t['blanket'])
 
     # 2: the first cards
@@ -120,13 +119,19 @@ def draw(lang, t, num):
     s.save('05', lang, t['floor'])
 
     # 6: the cards for home
-    s = Sheet(700, 410)
+    s = Sheet(700, 510)
     paper(s, '#eef3e6')
     left, right = ((2, 3), (2, 4)), ((2, 2), (3, 4))
     assert value(left) == value(right) == 48 and [value(u) for u in left + right] == [6, 8, 4, 12]
     for x0, tree in ((180, left), (520, right)):
         s.line(x0, 20, x0, 50, DARK, 2)
         hang(s, x0, 50, tree, 84, 1.15, 118, 3, blank=2)
+    s.rect(0, 462, 700, 48, WOOD, DARK, 2)
+    for i, turn in enumerate((-5, 4, -2, 6, -3)):  # more cards, because this row is not yet the last one
+        s.add(card(330 + 5 * i, 430 - 5 * i, '', 1.15, turn))
+    for colour, w in ((INK, 12), (GOLD, 8)):
+        s.path('M420 486 L520 474', stroke=colour, width=w, opacity=0, extra='stroke-linecap="round"')
+    s.poly([(419, 492), (406, 488), (418, 481)], fill=INK)
     s.save('06', lang, t['home'])
 
 

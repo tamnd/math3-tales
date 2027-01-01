@@ -4,10 +4,10 @@ The number on each field is ten times its row plus its column. The cat covers fo
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, INK, WOOD, guest, rectangle, room
+from lighthouse import CREAM, DARK, GOLD, INK, WOOD, guest, rectangle, room
 from sheet import Sheet, both
 
-BROWN, CAT, UNDER = '#8a5a2b', '#3b3a36', (2, 4, 5, 6)
+BROWN, BLUE, RED, CAT, UNDER = '#8a5a2b', '#3f78b5', '#c8452f', '#3b3a36', (2, 4, 5, 6)
 FIELDS = [(r, c) for r in range(1, 7) for c in range(1, 7)]
 PRIMES = [10 * r + c for r, c in FIELDS if all((10 * r + c) % k for k in range(2, 10 * r + c))]
 assert len(FIELDS) == 36 and PRIMES == [11, 13, 23, 31, 41, 43, 53, 61] and not any(n % 10 in UNDER for n in PRIMES)
@@ -15,10 +15,18 @@ assert 3 * 21 == 63
 
 TEXT = {
     'en': dict(dice='Two dice show a 3 and a 1, and beside them two empty fields', board='A board with the numbers 11 to 16, 21 to 26 and so on up to 66; a button lies on 31', cat='The cat lies on the board; its body covers the three columns on the right, and its tail covers the second column',
-               rows='Sixty-three patches in three rows of twenty-one', end='The cat sits before a saucer of cream; the board beside it is empty, the buttons lie on the floor, and Nell, Oliver and Alice look on', home='Two dice show a 3 and a 5'),
+               rows='Sixty-three patches in three rows of twenty-one', end='It is night behind the window; the cat sits before a saucer of cream, the board beside it is empty, two brown, two blue and two red buttons lie on the floor, and Nell, Oliver and Alice look on', home='Two dice show a 3 and a 5'),
     'vi': dict(dice='Hai con xúc xắc ra 3 và 1, bên cạnh có hai ô trống', board='Bàn cờ có các số từ 11 đến 16, từ 21 đến 26, cứ thế cho đến 66; trên ô 31 có một chiếc cúc', cat='Con mèo nằm trên bàn cờ; thân nó che ba cột bên phải, đuôi nó che cột thứ hai',
-               rows='Sáu mươi ba ô vải xếp thành ba hàng, mỗi hàng hai mươi mốt ô', end='Con mèo ngồi trước đĩa kem sữa; bàn cờ bên cạnh trống trơn, cúc rơi đầy sàn, cô Nell, Oliver và Alice đứng nhìn', home='Hai con xúc xắc ra 3 và 5'),
+               rows='Sáu mươi ba ô vải xếp thành ba hàng, mỗi hàng hai mươi mốt ô', end='Ngoài cửa sổ trời đã tối; con mèo ngồi trước đĩa sữa, bàn cờ bên cạnh trống trơn, trên sàn có hai chiếc cúc nâu, hai chiếc xanh và hai chiếc đỏ, cô Nell, Oliver và Alice đứng nhìn', home='Hai con xúc xắc ra 3 và 5'),
 }
+
+
+def nell(x, y, k, arm):
+    """Nell with a pencil behind each ear. One of them looks out on the far side of her head."""
+    hy = -119
+    pencil = lambda a, b, c, d: f'<path d="M{a} {b} L{c} {d}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><path d="M{a} {b} L{c} {d}" stroke="{GOLD}" stroke-width="3.6" stroke-linecap="round"/>'  # noqa: E731
+    at = lambda g: f'<g transform="translate({x} {y}) scale({k})">{g}</g>'                                                                                                                                    # noqa: E731
+    return at(pencil(12, hy - 2, 25, hy - 15)) + guest('nell', x, y, k, 1, arm) + at(pencil(-22, hy + 6, 1, hy - 7))
 
 
 def die(x, y, n, a=90, turn=0):
@@ -34,13 +42,12 @@ def button(x, y, k=1.0, colour=BROWN):
     return f'<g transform="translate({x} {y}) scale({k})"><circle r="19" fill="{colour}" stroke="{INK}" stroke-width="2"/><circle r="13" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>{holes}</g>'
 
 
-def board(s, x, y, a, buttons=(), words=True):
+def board(s, x, y, a, buttons=()):
     s.rect(x - 14, y - 14, 6 * a + 28, 6 * a + 28, WOOD, DARK, 2.4, r=8)
     for r, c in FIELDS:
         u, v, n = x + (c - 1) * a, y + (r - 1) * a, 10 * r + c
         s.rect(u, v, a, a, '#f7e7bf' if (r + c) % 2 else '#fffaf0', INK, 1.4)
-        if words:
-            s.text(u + a / 2, v + a * .66, n, size=round(a * .46), bold=True)
+        s.text(u + a / 2, v + a * .66, n, size=round(a * .46), bold=True)
         if n in buttons:
             s.add(f'<g opacity=".93">{button(u + a * .83, v + a * .19, .54)}</g>')
 
@@ -103,15 +110,20 @@ def draw(lang, t, num):
     s.save('04', lang, t['rows'])
 
     # 5: the end of the game
-    s = Sheet(700, 430)
-    room(s, 600, floor=236, window=(350, 110))
-    s.add(guest('nell', 84, 372, 1.5, 1, -40), kit.person('oliver', 548, 372, 1.5, -1, -50), kit.person('alice', 636, 376, 1.5, -1, -30))
-    s.add('<g transform="translate(168 262) rotate(-6)">')
-    board(s, 0, 0, 22, words=False)
+    s = Sheet(700, 560)
+    wx, wy = 470, 104
+    room(s, 600, floor=236, window=(wx, wy))
+    s.path(f'M{wx - 42} {wy + 56} V{wy - 18} A42 42 0 0 1 {wx + 42} {wy - 18} V{wy + 56} Z', fill='#2c3654')
+    s.rect(wx - 42, wy + 14, 84, 42, '#1b2a44')
+    s.add(f'<circle cx="{wx + 20}" cy="{wy - 24}" r="9" fill="#fff3c4"/>', *[f'<circle cx="{wx + u}" cy="{wy + v}" r="2" fill="#fff"/>' for u, v in ((-26, -14), (-12, -38), (-20, 4), (28, 4))])
+    s.path(f'M{wx - 42} {wy + 56} V{wy - 18} A42 42 0 0 1 {wx + 42} {wy - 18} V{wy + 56} Z M{wx} {wy - 60} V{wy + 56} M{wx - 42} {wy} H{wx + 42}', stroke=DARK, width=5, opacity=0)
+    s.add(nell(74, 430, 1.5, -40), kit.person('oliver', 560, 400, 1.5, -1, -50), kit.person('alice', 642, 410, 1.5, -1, -30))
+    s.add('<g transform="translate(152 206) rotate(-4)">')
+    board(s, 0, 0, 42)
     s.add('</g>')
-    s.add(kit.cat(390, 360, 1.7), f'<ellipse cx="462" cy="368" rx="40" ry="13" fill="#9dc3d6" stroke="{INK}" stroke-width="2"/><ellipse cx="462" cy="364" rx="30" ry="8" fill="#fffdf4" stroke="{INK}" stroke-width="1.4"/>')
-    for u, v, c in ((200, 412, BROWN), (262, 406, '#3f78b5'), (328, 300, BROWN), (338, 404, BROWN), (420, 408, '#3f78b5'), (520, 410, '#3f78b5'), (594, 414, BROWN)):
-        s.add(button(u, v, .62, c))
+    s.add(kit.cat(478, 440, 1.5), f'<ellipse cx="548" cy="452" rx="40" ry="13" fill="#9dc3d6" stroke="{INK}" stroke-width="2"/><ellipse cx="548" cy="448" rx="30" ry="8" fill="#fffdf4" stroke="{INK}" stroke-width="1.4"/>')
+    for u, v, c in ((70, 500, BLUE), (176, 524, BROWN), (286, 520, RED), (402, 524, BLUE), (500, 516, RED), (624, 510, BROWN)):
+        s.add(button(u, v, .9, c))
     s.save('05', lang, t['end'])
 
     # 6: a three and a five

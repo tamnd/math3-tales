@@ -22,5 +22,6 @@ if __name__ == '__main__':
     assert all(not prime(n) for n in range(11, 2000) if n % 10 in (0, 2, 4, 5, 6, 8)) and {n % 10 for n in range(11, 200) if prime(n)} == {1, 3, 7, 9}
     assert prime(13) and prime(17)
     assert 3 * 2 < len(primes) and 2 * 2 + 1 < len(primes)  # the game always ends: three players without a winner have at most six buttons
+    assert len([n for n in free if n != 31]) == 11 and len([n for n in primes if n != 31]) == 7     # Alice's button lies on 31
     rolls = {(a, b) for a in range(1, 7) for b in range(1, 7) if prime(10 * a + b) or prime(10 * b + a)}
     assert len(rolls) == 13                                                         # 13 of 36 rolls give a prime at the start
