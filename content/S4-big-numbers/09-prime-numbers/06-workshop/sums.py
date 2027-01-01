@@ -36,5 +36,6 @@ if __name__ == '__main__':
     assert [n for n in range(20, 31) if prime(n)] == [23, 29] and 2 + 9 == 11 and 2 + 3 == 5
     assert 2 * 3 == 6 and 2 * 7 == 14 and 6 * 14 == 84
     assert [(n, n + 2) for n in range(2, 49) if prime(n) and prime(n + 2)] == [(3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43)]
-    assert prime(23) and [(r, 24 // r) for r in range(2, 5) if 24 % r == 0] == [(2, 12), (3, 8), (4, 6)] and [(r, 22 // r) for r in range(2, 12) if 22 % r == 0] == [(2, 11), (11, 2)]
+    assert prime(23) and [(r, 24 // r) for r in range(2, 5) if 24 % r == 0] == [(2, 12), (3, 8), (4, 6)]
+    assert [(r, 22 // r) for r in range(2, 12) if 22 % r == 0] == [(2, 11), (11, 2)]
     assert pairs(10) == [(3, 7), (5, 5)] and pairs(16) == [(3, 13), (5, 11)] and pairs(20) == [(3, 17), (7, 13)] and all(pairs(n) for n in range(4, 2000, 2))

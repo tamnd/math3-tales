@@ -4,7 +4,7 @@ The holes are calculated: a moth keeps its own patch and eats each later patch t
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, INK, WOOD, guest, room
+from lighthouse import DARK, INK, WOOD, guest, room
 from sheet import Sheet, both
 
 SIZE, MOTHS, SMALL = 100, (2, 3, 5, 7), 50

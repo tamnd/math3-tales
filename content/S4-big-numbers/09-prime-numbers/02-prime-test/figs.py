@@ -4,7 +4,7 @@ Each group is drawn from its number and its number of rows, and the patches that
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, INK, WOOD, guest, rectangle, room, square
+from lighthouse import CREAM, DARK, INK, WOOD, rectangle, room, square
 from sheet import BLUE, Sheet, both
 
 WON, CUSHION, BIG, TEST, HOME = (3, 5, 7), 9, 51, 29, 37

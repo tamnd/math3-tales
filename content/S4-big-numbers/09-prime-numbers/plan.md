@@ -1,6 +1,6 @@
 # Plan: Nell Sews Squares
 
-The chapter plays behind door 600, in the sewing room of Nell, the sailmaker. A number is a number of square patches. If the patches make two rows or more, all of the same length, they are a blanket. If they make only one long row, they are a scarf, and the number is a prime. One single patch is neither, because there is nothing to sew.
+The chapter plays behind door 600, in the sewing room of Nell, the sailmaker. Each number stands for so many square patches. If the patches make two rows or more, all of the same length, they are a blanket. If they make only one long row, they are a scarf, and the number is a prime. One single patch is neither, because there is nothing to sew.
 
 Nell always looks for a pencil and has one behind each ear. Euclid is the cat. In a product the English text names the rows first (3 rows of 17 = 3 × 17), the Vietnamese text names the size of a row first (17 × 3).
 

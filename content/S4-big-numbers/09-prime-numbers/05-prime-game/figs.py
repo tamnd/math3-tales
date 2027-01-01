@@ -4,7 +4,7 @@ The number on each field is ten times its row plus its column. The cat covers fo
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, GOLD, INK, WOOD, guest, rectangle, room
+from lighthouse import CREAM, DARK, INK, WOOD, guest, rectangle, room
 from sheet import Sheet, both
 
 BROWN, CAT, UNDER = '#8a5a2b', '#3b3a36', (2, 4, 5, 6)

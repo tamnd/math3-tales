@@ -4,7 +4,7 @@ A tree is a number, or a pair (left, right) of trees. The number on each upper c
 """
 # ruff: noqa: E501
 import kit
-from lighthouse import CREAM, DARK, INK, WOOD, guest, rectangle, room
+from lighthouse import CREAM, DARK, INK, WOOD, rectangle, room
 from sheet import Sheet, both
 
 RED = '#b0302a'
