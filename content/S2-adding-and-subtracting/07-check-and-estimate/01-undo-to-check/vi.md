@@ -37,7 +37,7 @@ Bảy trăm năm mươi hai tấm vé! Thế lúc đầu, cuộn vé có bao nhi
 
 ![Ở trên là cuộn vé lúc đầu. Ở dưới là hai phần ghép lại. Chỗ vạch đứng có gì lạ?](figs/05-vi.svg)
 
-Vé đâu có tự mọc thêm. Bớt đi 278 rồi ghép trả lại 278 thì phải về đúng 604 chứ. Vậy là trang vở của Oliver có chỗ sai.
+Vé đâu có tự mọc thêm. Bớt đi 278 rồi ghép trả lại 278 thì phải ra đúng 604 chứ. Vậy là trang vở của Oliver có chỗ sai.
 
 Oliver xem lại trang đầu, rồi xem trang sau. Hàng đơn vị chỉ có 4, mà phải bớt đi 8. Không bớt được, cậu bèn lấy 8 trừ 4. Hàng chục cũng thế: 0 không bớt được 7, cậu lại lấy 7 trừ 0. Cả hai trang cậu đều làm thế, nét chữ rất đẹp.
 

@@ -69,12 +69,12 @@ Tales.start('nearest-perch', (box, lang) => {
     draw(to);
     flight[big ? 'big' : 'small'] = Math.sign(to - n);
     const you = guess === truth ? (vi ? 'Em đoán đúng như thế.' : 'That is what you said.') : (vi ? 'Em đã đoán khác.' : 'You said something else.');
-    const count = vi ? `Về ${low()} là ${many(back)}, lên ${high()} là ${many(on)}.` : `Back to ${low()} it is ${many(back)}, and on to ${high()} it is ${many(on)}.`;
-    const goes = truth ? (vi ? `Kip ${truth < 0 ? 'bay về' : 'bay lên'} ${to}.` : `Kip flies ${truth < 0 ? 'back' : 'on'} to ${to}.`)
-      : (vi ? `Hai bên xa như nhau. Người ta đã hẹn: ở chính giữa thì đi lên. Kip bay lên ${to}.` : `Neither is nearer. People have agreed that from the middle one goes up. So Kip flies on to ${to}.`);
+    const count = vi ? `Lùi về ${low()} là ${many(back)}, bay lên ${high()} là ${many(on)}.` : `Back to ${low()} it is ${many(back)}, and forward to ${high()} it is ${many(on)}.`;
+    const goes = truth ? (vi ? `Kip ${truth < 0 ? 'lùi về' : 'bay lên'} ${to}.` : `Kip flies ${truth < 0 ? 'back' : 'forward'} to ${to}.`)
+      : (vi ? `Hai bên xa như nhau. Người ta đã hẹn: ở chính giữa thì đi lên. Kip bay lên ${to}.` : `Neither is nearer. People have agreed that from the middle one goes up. So Kip flies up to ${to}.`);
     let more = '';
     if (flight.small && flight.big) {
-      const way = { '-1': vi ? 'bay về' : 'back', 1: vi ? 'bay lên' : 'on' };
+      const way = { '-1': vi ? 'lùi về' : 'back', 1: vi ? 'bay lên' : 'forward' };
       const same = flight.small === flight.big;
       more = vi ? ` Từ ${n}: còn đủ chỗ đậu thì Kip ${way[flight.small]}, chỉ còn chỗ đậu lớn thì Kip ${same ? 'cũng ' : ''}${way[flight.big]}.`
         : ` From ${n}: with all the perches he flies ${way[flight.small]}, and with the big ones only he ${same ? 'also ' : ''}flies ${way[flight.big]}.`;

@@ -10,7 +10,7 @@ from lane import CREAM, DARK, GOLD, INK, RED, cloud, kip, room, wall
 from sheet import Sheet, both
 
 F = runpy.run_path(str(Path(__file__).resolve().parent.parent / 'fair.py'))
-perch, grass, tilted, tag, piece, page = (F[n] for n in 'perch grass tilted tag piece page'.split())
+perch, grass, tag, piece, page = (F[n] for n in 'perch grass tag piece page'.split())
 
 
 def nearest(n, step=10):
@@ -18,10 +18,10 @@ def nearest(n, step=10):
 
 
 # the play and its three birds
-assert [(nearest(n), nearest(n, 100)) for n in (283, 364, 650, 745, 236)] == [(280, 300), (360, 400), (650, 700), (750, 700), (240, 200)]
+assert [(nearest(n), nearest(n, 100)) for n in (283, 364, 650, 595, 236, 418)] == [(280, 300), (360, 400), (650, 700), (600, 600), (240, 200), (420, 400)]
 assert (nearest(37), nearest(37, 100)) == (40, 0)
-# the game: 36 + 48
-assert 36 + 48 == 84 and nearest(36) + nearest(48) == 90 and abs(84 - 80) == 4 and abs(84 - 90) == 6
+# the game: 37 + 52, with both numbers made round, and with the ones forgotten
+assert 37 + 52 == 89 and nearest(37) + nearest(52) == 90 and 30 + 50 == 80 and (90 - 89, 89 - 80) == (1, 9)
 # the puzzles
 BIRDS = ((27, '#5bb04f'), (34, RED), (38, '#4f86c6'))
 assert [nearest(n) for n, _ in BIRDS] == [30, 30, 40]
@@ -77,33 +77,38 @@ def sky(s, ground):
 
 
 def draw(lang, t, num):
-    s = Sheet(700, 290)
-    sky(s, 264)
-    at = wall(s, 60, 200, 580, 280, 290, [280, 283, 290], size=26, stones=False)
-    for n in (280, 290):
-        s.add(perch(at(n), 158, 1.15))
-    s.add(tilted(kip(at(283), 158, 1.2, -1), at(283), 158, -12))
-    s.save('01', lang, 'The wall from 280 to 290 with a perch at each end, and Kip at 283')
+    s = Sheet(700, 520)
+    sky(s, 244)
+    s.rect(0, 268, 700, 252, '#dff0f4')
+    s.add(cloud(90, 316, .8), cloud(360, 306, .7))
+    grass(s, 496)
+    s.rect(0, 262, 700, 7, '#fff')
+    for y, first, last in ((180, 280, 290), (432, 200, 300)):
+        at = wall(s, 60, y, 580, first, last, [first, 283, last], size=26, stones=False)
+        for n in (first, last):
+            s.add(perch(at(n), y - 42, 1.15, big=n % 100 == 0))
+        s.add(kip(at(283), y - 42, 1.15, -1))
+    s.save('01', lang, 'Two walls. Above, from 280 to 290 with a small perch at each end. Below, from 200 to 300 with a big red perch at each end. Kip is at 283 on both')
 
     s = Sheet(700, 320)
     s.rect(0, 0, 700, 320, '#e9d3ae')
-    for x, d in ((196, 3), (278, 6), (422, 4), (504, 8)):
+    for x, d in ((196, 3), (278, 7), (422, 5), (504, 2)):
         s.rect(x - 35, 24, 70, 96, '#fff', INK, 2.6, r=8)
         s.text(x, 92, d, size=56, bold=True)
     s.text(350, 88, '+', size=44, bold=True)
-    for who, x, look, n, nx in (('alice', 90, 1, 90, 215), ('oliver', 610, -1, 80, 485)):
+    for who, x, look, n, nx in (('alice', 90, 1, 80, 215), ('oliver', 610, -1, 90, 485)):
         s.add(kit.person(who, x, 306, 1.3, look, 30), tag(nx, 226, n, 1.7, 70))
-    s.save('02', lang, 'The cards 3, 6 and 4, 8 on the table. Alice has written 90, and Oliver has written 80')
+    s.save('02', lang, 'The cards 3, 7 and 5, 2 on the table. Alice has written 80, and Oliver has written 90')
 
     s = Sheet(700, 300)
     s.rect(0, 0, 700, 300, '#e9d3ae')
     s.rect(44, 66, 250, 166, '#fffdf7', INK, 2.4, r=2)
-    s.line(44, 66, 294, 66, '#c2410c', 7)
     s.add(paper(160, 224, 1.72, flat=True), scissors(66, 262, .9, -52))
+    s.line(160 - 18 * 1.72, 66, 160 + 18 * 1.72, 66, '#c2410c', 8)
     s.arrow(322, 150, 372, 150, INK, 5, head=16)
     at = strip(s, 430, 224, 220, 20, 50, ones=False)
     s.add(paper(at(35), 240, 1.5))
-    s.save('03', lang, 'At the left a folded card with a red line along the fold, with the outline of a parrot and scissors. At the right the parrot stands over a line')
+    s.save('03', lang, 'At the left a folded card with the outline of a parrot and scissors. A red line marks the fold on top of the head. At the right the parrot stands over a line')
 
     s = Sheet(700, 230)
     s.rect(0, 0, 700, 230, '#f3ead8')
