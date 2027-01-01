@@ -7,13 +7,13 @@ by: "A cabbage seed, second row from the door"
 
 The hay farmer owns six fields, one pond and one bed for cabbages. The bed lies beside her kitchen door, two metres long and one metre wide, and round it stand eleven notices. All eleven say KEEP OFF, for the seed was sown on Monday, and seed does not care for boots. The farmer obeys the notices herself. She has not set foot on the bed since Monday, not even to straighten the third notice, which leans.
 
-But she walks round it. Each evening at six, when the wind comes over the kitchen roof, she pushes a measuring wheel once round the bed and counts what the wind does for her on the way. Then she stands at the corner where she began. She has gone nowhere, she has picked nothing, and each evening there is a $1$ left over in her book.
+But she walks round it. Each evening at six, when the wind comes over the kitchen roof, she pushes a measuring wheel once round the bed and counts what the wind does for her on the way. Then she stands at the corner where she began. She has picked nothing, and still there is a $1$ in her book each evening.
 
 Where does the $1$ come from?
 
 ## The wheel and the flag
 
-The wheel counts the metres, and a flag on its handle shows the wind. One counts as in Chapter 12: only the part of the wind that blows along the path. A wind of strength $3$ from behind, for two metres, is $+6$. The same wind in the face is $-6$. A wind from the side is $0$. If the strength changes on the way, one goes in small steps and adds them all up.
+The wheel counts the metres, and a flag on its handle shows the wind. One counts as in Chapter 12: strength times metres, and only the part of the wind that blows along the path. A wind of strength $3$ from behind, for two metres, is $+6$. The same wind in the face is $-6$. A wind from the side is $0$. If the strength changes on the way, one goes in small steps and adds them all up.
 
 The farmer knows her wind by heart. She calls the south-west corner of the bed $(0,0)$ and goes $x$ metres to the east and $y$ metres to the north. At the place $(x,y)$ the evening wind blows to the east with the strength $y^2$, and at the same time to the north with the strength $3xy$. Both together are the arrow $(y^2,\,3xy)$. A rule that gives an arrow at each place is called a **vector field**, and it is the one kind of field on this farm that nobody can mow.
 
@@ -24,7 +24,7 @@ The farmer knows her wind by heart. She calls the south-west corner of the bed $
 | $(0,1)$, the north-west corner | 1 | 0 |
 | $(2,1)$, the north-east corner | 1 | 6 |
 
-![Figure 1. The cabbage bed from above, with the evening wind. Each arrow starts at its place, and a small ring means no wind. The blue line is the walk, with the bed on the left hand.](figs/01-en.svg)
+![Figure 1. The cabbage bed from above, with the evening wind. Each arrow starts at its place, and a small ring means no wind. The blue line is the walk, with the bed on the left hand. Three of the eleven notices are drawn, and the third one leans.](figs/01-en.svg)
 
 Oliver took the wheel. He had no doubt about the result. Whoever comes back to the start, he said, has had the wind behind him as much as in his face, so the answer is $0$, and the farmer has made the same mistake each evening. He walked with the bed on his left hand, and Alice wrote.
 
@@ -43,7 +43,7 @@ That makes $0+3-2+0=1$. Oliver shook the wheel and walked once more, this time t
 
 Alice did not look at the total. She put the sides side by side that lie opposite each other. The south side is walked to the east and the north side to the west. If the same wind blew over both, one would give back what the other had taken. Something is left only because the wind is not the same on both sides. And whatever changes between the south side and the north side changes on the way across the bed.
 
-Take the east side and the west side first, and follow one row from west to east. On the west side the wind to the north is $0$. With each metre to the east, the strength $3xy$ grows by $3y$. In the row at $y=\frac12$ that is $1.5$ for each metre: first $0$, after one metre $1.5$, after two metres $3$. What the east side has more than the west side is the sum of all these small growths. This is the fundamental theorem of N1: the small changes along a line add up to the difference between its ends. Each row does the same. So the two sides together give $3y$, summed over the whole bed. The average of $y$ in the bed is $\frac12$ and its area is $2$, and this makes $3\cdot\frac12\cdot2=3$.
+Take the east side and the west side first, and follow one row from west to east. On the west side the wind to the north is $0$. With each metre to the east, the strength $3xy$ grows by $3y$. In the row at $y=\frac12$ that is $1.5$ for each metre: first $0$, after one metre $1.5$, after two metres $3$. What the east side has more than the west side is the sum of all these small growths. This is the fundamental theorem of calculus from the volume N1: the small changes along a line add up to the difference between its ends. Each row does the same with its own $y$: along it the wind grows by $3y$ for each metre. Now lay all rows side by side. Their ends are the east side and the west side, and so these two sides together give the sum of $3y$ over the whole bed. The average of $y$ in the bed is $\frac12$ and its area is $2$, and this makes $3\cdot\frac12\cdot2=3$.
 
 ![Figure 3. Two rows of the bed. The wind to the north grows from the west side to the east side, and it grows faster in the upper row.](figs/03-en.svg)
 
@@ -53,15 +53,15 @@ Put the two together. At each place of the bed there is a number $3y-2y=y$, and 
 
 ![Figure 4. The bed in eight tiles with sides of half a metre. Each tile holds its area times the average of y in it. Together they make 1.](figs/04-en.svg)
 
-The eight tiles show one thing more. Three quarters of the $1$ come from the northern half of the bed. The walk does not tell you that. The edge knows the sum, and it does not know the place.
+The eight tiles show one thing more. Three quarters of the $1$ come from the northern half of the bed. The walk does not tell you that, for the edge knows only the sum.
 
 ::: {.verse}
 **Notice Number Twelve**
 
 | You may not weed, you may not tread,
-|     You may not take a shoot,
+|     The seed is sown and sleeps,
 | But you may walk around the bed
-|     As long as you're on foot.
+|     And count the sum it keeps.
 |
 | The wind that grows from side to side
 |     Comes out in what you add.
@@ -75,7 +75,7 @@ What we did with the bed can be done with each rectangle $R$ and each wind $(P,Q
 
 $$\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y},$$
 
-is the **scalar curl** of the wind at this place. In the evening wind it is $y$: in the middle of the bed $\frac12$, at the north edge $1$, at the south edge $0$.
+is the **scalar curl** of the wind at this place. In the evening wind it is $y$: in the middle of the bed $\frac12$, at the north edge $1$, at the south edge $0$. So far this is only a number on each tile. What one can see at a place with a large curl, two straws and a pin will show in Chapter 13.6.
 
 The two pairs of sides then read as follows, if the bed goes from $x=a$ to $x=b$ and from $y=c$ to $y=d$:
 
@@ -85,7 +85,7 @@ In the first line one adds along the rows first, in the second along the columns
 
 $$\oint_{\partial R}P\,dx+Q\,dy=\iint_R\Bigl(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\Bigr)\,dA.$$
 
-On the left stands the walk. The small circle on the integral sign says that the walk closes. A step $dx$ counts plus to the east and minus to the west, a step $dy$ plus to the north and minus to the south. And the round letter $\partial$ has two meanings here. In $\frac{\partial Q}{\partial x}$ it marks a slope in one direction. In $\partial R$ it is the edge of $R$, walked with $R$ on the left.
+On the left stands the walk: a line integral, as in Chapter 12. The small circle on the integral sign says that the walk closes. A step $dx$ counts plus to the east and minus to the west, a step $dy$ plus to the north and minus to the south. And the round letter $\partial$ has two meanings here. In $\frac{\partial Q}{\partial x}$ it marks a slope in one direction. In $\partial R$ it is the edge of $R$, walked with $R$ on the left.
 
 ## Three winds, one bed
 
@@ -101,7 +101,7 @@ One may use the law from either end. Here are three winds on the same bed of two
 
 The first wind is the kind that Oliver had in mind. Its arrows show uphill on the hill of height $xy$, and for a hill Chapter 12 found that each round gives $0$: one comes back to the height where one began. Now we see the same from inside, because for such a wind the two slopes are equal at each place. The second wind turns round the corner $(0,0)$ like a plate. Its curl is $2$ everywhere, so each bed gives twice its own area.
 
-And this is what the law is for. If nobody may go in, the edge is enough. If the edge is tedious and the inside is simple, one adds up the inside and stays in the kitchen.
+And this is what the law is for. If nobody may go in, the edge is enough for the sum. If the edge is tedious and the inside is simple, one adds up the inside and stays in the kitchen.
 
 ## The road so far
 

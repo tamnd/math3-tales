@@ -24,14 +24,14 @@ TEXT = {
     'vi': dict(
         keep='CẤM GIẪM', start='xuất phát', east='đông', north='bắc', wind='gió', path='đường đi', names=['nam', 'đông', 'bắc', 'tây'],
         book='ghi trong sổ', metres='số mét đã đi', perm=['tăng 1,5', 'mỗi mét', 'tăng 3', 'mỗi mét'], strength='Con số là sức mạnh của gió thổi về phía bắc.',
-        sums=['hàng trên: 12/16', 'hàng dưới: 4/16'], total='tất cả: 16/16 = 1', round='cả vòng', curl='rot',
+        sums=['hàng trên: 12/16', 'hàng dưới: 4/16'], total='tất cả: 16/16 = 1', round='số của vòng', curl='rot',
         road=[('Bánh xe', 'kể phần gió dọc đường đi'), ('Luống ở bên trái', 'đi chiều kia: âm 1'), ('Hai cạnh đối nhau', 'chỉ còn phần thay đổi'),
               ('Độ dốc trừ độ dốc', 'mỗi điểm có một số'), ('Định lý Green', 'biên = tổng bên trong'), ('Mép luống biết gì', 'biết tổng, không biết chỗ')],
         titles=['Luống hai mét nhân một mét, các mũi tên cam lớn dần về góc đông bắc. Nét xanh đi quanh luống ngược chiều kim đồng hồ',
                 'Đường biểu diễn theo số mét đã đi: bằng 0 trong hai mét, lên 3, trong hai mét xuống 1, rồi nằm ngang ở 1',
                 'Luống rau có hai hàng. Trên mỗi hàng, các mũi tên chỉ về phía bắc dài dần từ cạnh tây sang cạnh đông',
                 'Luống chia thành tám ô. Bốn ô dưới ghi 1/16, bốn ô trên ghi 3/16',
-                'Ba luống với gió (y; x), (−y; x) và (y bình phương; 3xy), số của bốn cạnh và cả vòng 0, 4 và 1',
+                'Ba luống với gió (y; x), (−y; x) và (y bình phương; 3xy), số của bốn cạnh và số của vòng 0, 4 và 1',
                 'Sáu bước: bánh xe, luống ở bên trái, hai cạnh đối nhau, độ dốc trừ độ dốc, định lý Green, mép luống biết gì']),
 }
 
@@ -49,13 +49,15 @@ def bed(s, p, opacity=.75):
 def first(t, num):
     s = Sheet(700, 430)
     p = Plane(150, 350, 215)
-    s.add(kit.person(FARMER, 62, 300, .95))
+    s.add(kit.person(FARMER, 62, 300, .95, look=1))
     bed(s, p)
-    for k in range(3):   # three of the eleven notices, outside the walk
+    for k in range(3):   # three of the eleven notices, outside the walk. The third one leans
         x = 190 + 110 * k
-        s.line(x, 100, x + (7 if k == 1 else 0), 62, '#8a5a2b', 4)
-        s.rect(x - 47 + (7 if k == 1 else 0), 34, 94, 30, '#fff', INK, r=4)
-        s.text(x + (7 if k == 1 else 0), 54, t['keep'], size=14, bold=True)
+        s.add(f'<g transform="rotate({11 if k == 2 else 0} {x} 100)">')
+        s.line(x, 100, x, 62, '#8a5a2b', 4)
+        s.rect(x - 47, 34, 94, 30, '#fff', INK, r=4)
+        s.text(x, 54, t['keep'], size=14, bold=True)
+        s.add('</g>')
     for i in range(5):
         for j in range(3):
             vane(s, p, evening, i / 2, j / 2, .08, width=2.8, head=12)
