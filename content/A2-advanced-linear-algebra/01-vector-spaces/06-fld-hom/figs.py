@@ -8,21 +8,21 @@ TEXT = {
     'en': dict(
         crate='one machine from outside', voice='singer', horn='trumpet', speaker='loudspeaker {}', list1='put 1 for x', mix='a mixture of E₀ to E₃', zeros='from here on only 0', chosen='chosen', follows='follows',
         road=[('One crate', 'two machines, one sum'), ('Eight rules', 'the answers keep them'), ('Free on a basis', '2 and 5, but not 6'),
-              ('Six small ones', 'one hole, one drawer'), ('The size', '2 · 3, and not 2 + 3'), ('Without end', 'the small ones are too few')],
+              ('Six small ones', 'one hole, one drawer'), ('The number', '2 · 3, and not 2 + 3'), ('Without end', 'the small ones are too few')],
         titles=['A shelf with five small machines, each with a funnel with two holes and three drawers. The sixth stands on the floor, the professor stands behind it, Oliver points at it and Forsolk sits beside a door with a chalked 5',
                 'The pair (1, 2) goes into S and into T. S gives 1, 4, 6, T gives 2, 1, -1, and together they give 3, 5, 5',
                 'The points of the plane from (0, 0) to (4, 3), each with its answer 2x + 5y. The 2 at (1, 0) and the 5 at (0, 1) are marked, at (1, 1) there is a 7',
-                'Six plates with three rows and two columns. Each has one 1 in another place and otherwise 0',
+                'Six machines, each with an orange line from one of its two holes to one of its three drawers, and beside each its plate with a single 1 and otherwise 0',
                 'Two microphones with lines down and three loudspeakers with lines across. On the six crossings are knobs with 1 and 0, 2 and 1, 0 and 3',
-                'Two rows of answers to 1, x, x² and so on. Above 1 everywhere, below 3, -1, 2, 5 and then only 0', 'Six steps: one crate, eight rules, free on a basis, six small ones, the size, without end']),
+                'Two rows of answers to 1, x, x² and so on. Above 1 everywhere, below 3, -1, 2, 5 and then only 0', 'Six steps: one crate, eight rules, free on a basis, six small ones, the number, without end']),
     'vi': dict(
-        crate='nhìn ngoài là một cỗ máy', voice='ca sĩ', horn='trumpet', speaker='loa {}', list1='thay x bằng 1', mix='pha từ E₀ đến E₃', zeros='từ đây trở đi toàn số 0', chosen='tự chọn', follows='suy ra',
-        road=[('Một cái thùng', 'hai máy, một tổng'), ('Tám điều luật', 'câu trả lời đã theo'), ('Tự do trên cơ sở', '2 và 5, không thêm 6'),
+        crate='nhìn từ ngoài là một cỗ máy', voice='ca sĩ', horn='trumpet', speaker='loa {}', list1='thay x bằng 1', mix='pha từ E₀ đến E₃', zeros='từ đây trở đi toàn số 0', chosen='tự chọn', follows='suy ra',
+        road=[('Một cái thùng', 'hai máy, một tổng'), ('Tám điều luật', 'câu trả lời tuân theo'), ('Tự do trên cơ sở', '2 và 5, không thêm 6'),
               ('Sáu máy nhỏ', 'một miệng, một ngăn'), ('Số chiều', '2 · 3, không phải 2 + 3'), ('Không có tận cùng', 'máy nhỏ không đủ')],
         titles=['Kệ có năm máy nhỏ, mỗi máy có phễu hai miệng và ba ngăn kéo. Máy thứ sáu đứng dưới sàn, giáo sư đứng sau máy, Oliver chỉ tay vào máy, ông Forsolk ngồi cạnh cánh cửa có số 5 viết phấn',
                 'Cặp (1, 2) đi vào S và vào T. S cho 1, 4, 6, T cho 2, 1, -1, cộng lại được 3, 5, 5',
                 'Các điểm của mặt phẳng từ (0, 0) đến (4, 3), mỗi điểm có câu trả lời 2x + 5y. Số 2 ở (1, 0) và số 5 ở (0, 1) được đánh dấu, ở (1, 1) là số 7',
-                'Sáu tấm biển ba hàng hai cột. Mỗi tấm có một số 1 ở một chỗ khác nhau, còn lại là 0',
+                'Sáu cỗ máy, mỗi máy có một đường màu cam nối một trong hai miệng với một trong ba ngăn kéo, bên cạnh là tấm biển có một số 1, còn lại là 0',
                 'Hai micro với các đường dọc và ba loa với các đường ngang. Ở sáu chỗ giao nhau là các núm 1 và 0, 2 và 1, 0 và 3',
                 'Hai hàng câu trả lời cho 1, x, x² và cứ thế. Hàng trên toàn số 1, hàng dưới là 3, -1, 2, 5 rồi toàn số 0', 'Sáu bước: một cái thùng, tám điều luật, tự do trên cơ sở, sáu máy nhỏ, số chiều, không có tận cùng']),
 }
@@ -82,9 +82,9 @@ def crate(t, num):
 
 def wishes(t, num):
     s = Sheet(700, 330)
-    p = s.plane(90, 262, 74, (0, 4), (0, 3), names=('x', 'y'), numbers=False)
+    p = s.plane(90, 268, 68, (0, 4), (0, 3), names=('x', 'y'), numbers=False)
     for x in range(5):
-        s.text(p(x, 0)[0], 302, x, GREY, size=14)
+        s.text(p(x, 0)[0], 306, x, GREY, size=14)
         for y in range(4):
             if x == 0:
                 s.text(60, p(0, y)[1] + 5, y, GREY, size=14)
@@ -101,9 +101,12 @@ def wishes(t, num):
 def six(t, num):
     s = Sheet(700, 330)
     for (i, j), plate in UNITS.items():
-        x, y = 74 + 222 * (i - 1), 14 + 158 * (j - 1)
-        s.text(x - 30, y + 64, 'E' + '₁₂₃'[i - 1] + '₁₂'[j - 1], size=20, bold=True)
-        s.matrix(x + 14, y, plate, 52, 40, lambda a, b, u=plate: (ORANGE, .4) if u[a][b] else ('#fff', 1))
+        x, y = 54 + 230 * (i - 1), 16 + 160 * (j - 1)
+        machine(s, x, y + 88)
+        s.line(x + (12.9 if j == 2 else -12.9), y + 6, x - 22 + 22 * (i - 1), y + 73, ORANGE, 4)
+        s.dot(x - 22 + 22 * (i - 1), y + 73, ORANGE, 6)
+        s.text(x, y + 116, 'E' + '₁₂₃'[i - 1] + '₁₂'[j - 1], size=20, bold=True)
+        s.matrix(x + 54, y, plate, 46, 40, lambda a, b, u=plate: (ORANGE, .4) if u[a][b] else ('#fff', 1))
     return s
 
 

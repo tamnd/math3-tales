@@ -5,15 +5,15 @@ quote: "I did not fall over it. I was counting machines, and this one came soone
 by: "Professor Abel, from the floor of the passage"
 ---
 
-May one add machines? Behind the humming door stood a whole shelf of them, and none was larger than a bread bin. Each had a funnel with two holes on top and three little drawers at the bottom. One put two numbers into the holes, the machine hummed, and then the drawers slid out, with a number in each.
+May one add machines? Behind the humming door there were many of them, on a shelf and on a workbench, and none was larger than a bread bin. Each had a funnel with two holes on top and three little drawers at the bottom. One put two numbers into the holes, the machine hummed, and then the drawers slid out, with a number in each.
 
-Alice took two of them down and called them $S$ and $T$. She put the pair $(1,2)$ into $S$, and the drawers said 1, 4, 6. She put the same pair into $T$, and the drawers said 2, 1 and $-1$. Each machine carried a plate on its back, a table with three rows and two columns:
+Alice took two from the workbench and called them $S$ and $T$. She put the pair $(1,2)$ into $S$, and the drawers said 1, 4, 6. She put the same pair into $T$, and the drawers said 2, 1 and $-1$. Each machine carried a plate on its back, a table with three rows and two columns:
 
 $$S=\begin{pmatrix}1&0\\2&1\\0&3\end{pmatrix},\qquad T=\begin{pmatrix}0&1\\1&0\\1&-1\end{pmatrix}$$
 
 The first column is the answer to $(1,0)$ and the second is the answer to $(0,1)$. The machines are linear, as in A1: the answer to a sum is the sum of the answers, and a multiple goes in and comes out as the same multiple. So the answer to $(1,2)$ is the first column and twice the second, and the drawers are right.
 
-![Figure 1. The shelf with the machines. Five of them have been tidied away. The sixth stands in the passage.](figs/01-en.svg)
+![Figure 1. The shelf of the small machines. Five of them have been tidied away. The sixth stands in the passage.](figs/01-en.svg)
 
 Forsolk was not at ease with this shelf. Lists can be put together, and recipes too, but a machine is no heap of anything. It *does* something. What should it mean to add one doing to another? And yet a customer had ordered "these two together". In case it was allowed, he had thought about the number for the door as well. The machines swallow pairs, which makes 2, and they give triples, which makes 3. So he had chalked a small 5 on the wood.
 
@@ -37,7 +37,7 @@ Is the machine under the crate still linear? If $u+v$ goes in, then $Su+Sv$ and 
 | $(0,1)$ | $(0,1,3)$ | $(1,0,-1)$ | $(1,1,2)$ |
 | $(1,2)$ | $(1,4,6)$ | $(2,1,-1)$ | $(3,5,5)$ |
 
-Now somebody had to read out the card with the eight rules, and it was Oliver. But this time it went fast. Two machines are equal if they give the same answer to each pair. The answers are triples, and triples have obeyed the card since tale 1.2. So $(S+T)v=Sv+Tv=Tv+Sv=(T+S)v$, and the first rule holds for machines because it holds for triples. The other seven go like this one. There is even a machine $\mathbf 0$. It hums like the others, and its drawers always say 0, 0, 0. Forsolk had sent it for repair four times.
+Now somebody had to read out the card with the eight rules, and it was Oliver. But this time it went fast. Two machines are equal if they give the same answer to each pair. The answers are triples, and triples have obeyed the card since tale 1.2. So $(S+T)v=Sv+Tv=Tv+Sv=(T+S)v$, and the first rule holds for machines because it holds for triples. The other seven go in the same way. For rule 5 one looks at $2(S+T)$: its answer to $v$ is $2(Sv+Tv)=2Sv+2Tv$, and that is the answer of $2S+2T$. There is even a machine $\mathbf 0$. It hums like the others, and its drawers always say 0, 0, 0. Forsolk had sent it for repair four times.
 
 So the linear machines that lead from a space $V$ to a space $W$ are vectors themselves, on a shelf of their own. This space is called $\operatorname{Hom}(V,W)$. The three letters are short for "homomorphism", which is a long word for a map that keeps sums and multiples.
 
@@ -51,7 +51,7 @@ On the workbench lay an order that nobody had been able to fill for three weeks.
 | "Two for the first, five for the next,
 |     For both together six."
 | The smiths were up all night, perplexed,
-|     With hammers, wire and bricks.
+|     With all their tools and tricks.
 |
 | They filed the wheels, they bent the tin,
 |     They hoped for help from heaven.
@@ -67,11 +67,11 @@ But the first two wishes were free. Instead of 2 and 5 one could have ordered an
 
 ## The one in the passage
 
-Now for the number on the door. Forsolk had already laid out a basis. It was a row of small machines, and on the plate of each there was a single 1 and otherwise 0. He had put five of them on the shelf, as $2+3$ demands. There was a sixth one of the same kind left over. It had no place in the count, and so it stood in the passage, where by now everybody had fallen over it, the professor twice.
+Now for the number on the door. Forsolk had already laid out a basis on the shelf. It was a row of small machines, and on the plate of each there was a single 1 and otherwise 0. He had put five of them on the shelf, as $2+3$ demands. There was a sixth one of the same kind left over. It had no place in the count, and so it stood in the passage, where by now everybody had fallen over it, the professor twice.
 
 Oliver rubbed his shin. "It is six," he said. "One for each place on the plate." Alice had some practice with Oliver's numbers, and she began to look for the mistake. She looked for some time. She did not find it, for there was none, but on the way she found the reason.
 
-![Figure 4. The six small machines and their plates. Each leads one hole to one drawer. The one at the bottom right is the one from the passage.](figs/04-en.svg)
+![Figure 4. The six small machines and their plates. The orange line shows which hole leads to which drawer. The machine at the bottom right is the one from the passage.](figs/04-en.svg)
 
 The small machine $E_{ij}$ takes the number from hole $j$ and puts it into drawer $i$. The other hole it ignores, and the other drawers stay at 0. If one mixes the six, with any amounts, each amount stands alone in its own place on the plate. So each plate can be mixed, and in exactly one way: the amounts are its entries. For instance,
 
@@ -79,34 +79,34 @@ $$S=1E_{11}+2E_{21}+1E_{22}+3E_{32}.$$
 
 Without the one from the passage, $E_{32}$, this does not work. Whatever one mixes from the other five, the number from the second hole never gets to the third drawer, and $S$ wants three times $E_{32}$. So the six are a basis, and 5 is too few.
 
-And why a product and not a sum? A machine is fixed by its answers to the 2 members of a basis of $V$, and each answer needs 3 numbers. That makes three numbers, twice:
+Why is it a product and not a sum? A machine is fixed by its answers to the 2 members of a basis of $V$, and each answer needs 3 numbers. That makes three numbers, twice:
 
 $$\dim\operatorname{Hom}(V,W)=\dim V\cdot\dim W=2\cdot3=6$$
 
-The 5 is no nonsense, by the way. It belongs on a shelf with slips on which a pair *and* a triple are written, one behind the other. But a machine is not a pair with a triple. For each hole it has something to say about each drawer.
+There is a shelf for the 5 too. It belongs on a shelf with slips on which a pair *and* a triple are written, one behind the other. But a machine is not a pair with a triple. For each hole it has something to say about each drawer.
 
 Where there are two microphones and three loudspeakers, such a machine stands on a table and has six knobs. The singer sings into microphone 1, the trumpet blows into microphone 2. The knob in row $i$ and column $j$ says how much of microphone $j$ is to be heard from loudspeaker $i$. Sound engineers call this a matrix mixer. Who turns only one knob up to 1 has a small machine $E_{ij}$, and each other setting is a mixture of these six.
 
-![Figure 5. The machine S as a mixing desk. The trumpet is three times as loud in loudspeaker 3, and the singer is not heard there at all.](figs/05-en.svg)
+![Figure 5. The machine S as a matrix mixer. Loudspeaker 3 gets three times as much of the trumpet as loudspeaker 2, and nothing of the singer.](figs/05-en.svg)
 
-On the clock with two hours a knob has only the settings 0 and 1. An operator on pairs has $2\cdot2=4$ knobs there, and so there are exactly $2^4=16$ operators.
+A machine whose answers lie in the same space as the things that go in, for example pairs in and pairs out, is called an **operator** on this space. On the clock with two hours a knob has only the settings 0 and 1. An operator on pairs has $2\cdot2=4$ knobs there, and so there are exactly $2^4=16$ operators.
 
 ## Too few small ones
 
-The professor sat on the floor anyway, and from there he asked what happens if the basis of $V$ has no end. Take machines that swallow a recipe and have one drawer. A basis of the recipes is $1,x,x^2,x^3$ and so on, and a machine may answer to these whatever it likes. So each endless list of numbers is a machine, and each machine is an endless list.
+The professor had just fallen over the sixth machine again. He stayed on the floor, and from there he asked what happens if the basis of $V$ has no end. Take machines that swallow a recipe and have one drawer. A basis of the recipes is $1,x,x^2,x^3$ and so on, and a machine may answer to these whatever it likes. So each endless list of numbers is a machine, and each machine is an endless list.
 
 | Machine | $1$ | $x$ | $x^2$ | $x^3$ | and so on |
 |---|---|---|---|---|---|
 | small machine $E_2$ | 0 | 0 | 1 | 0 | only zeros |
 | put 0 for $x$ | 1 | 0 | 0 | 0 | only zeros |
 | put 1 for $x$ | 1 | 1 | 1 | 1 | only ones |
-| slope at 1 | 0 | 1 | 2 | 3 | 4, 5, 6, ... |
+| slope of the graph at $x=1$ | 0 | 1 | 2 | 3 | 4, 5, 6, ... |
 
 The small machine $E_k$ answers 1 to $x^k$ and 0 to all other powers. There is one for each jar. But from finitely many of them one gets only lists that end in zeros. To put 1 for $x$ is about the simplest thing that one can do with a recipe, and already this machine cannot be mixed. Oliver knew the list 1, 1, 1 and so on. He had carried 43 jars for it.
 
 ![Figure 6. The machine "put 1 for x" answers 1 to each power. Each mixture of small machines answers 0 from some place on.](figs/06-en.svg)
 
-So the small machines are a basis only as long as the basis of $V$ is finite, and only then is the size a product.
+So if the basis of $V$ is endless, the small machines are not a basis any more, and our count with the product does not work.
 
 ## The road so far
 
@@ -120,10 +120,10 @@ So the small machines are a basis only as long as the basis of $V$ is finite, an
 | With three such drawers and holes but two
 |     It's six upon the door.
 |
-| Take some of this and some of that,
-|     And leave the others out:
-| There's no machine, or tall or flat,
-|     That cannot come about.
+| Take some of each, or more, or none,
+|     And add them as you please:
+| Of all such machines there is not one
+|     That is not mixed from these.
 :::
 
 Oliver was allowed to paint the 6 on the door himself, and he took his time over it. On the way back he passed a door that he had passed in the morning. In the morning a card with a 2 had hung there. Now it was a 1, and nobody had carried anything out. Can a space shrink over lunch?
@@ -133,6 +133,8 @@ Oliver was allowed to paint the 6 on the door himself, and he took his time over
 > Let $V$ and $W$ be vector spaces over the same field $F$.
 >
 > **Linear map:** a map $T\colon V\to W$ with $T(u+v)=Tu+Tv$ and $T(cv)=c(Tv)$.
+>
+> **Operator** on $V$: a linear map $T\colon V\to V$.
 >
 > **The space $\operatorname{Hom}(V,W)$:** all linear maps from $V$ to $W$, with $(S+T)v=Sv+Tv$ and $(cT)v=c(Tv)$. It is a vector space over $F$.
 >
