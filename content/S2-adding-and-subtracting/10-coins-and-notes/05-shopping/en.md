@@ -1,7 +1,7 @@
 ---
 title: Each One Is Cheap Enough
 form: 2
-quote: "In the sea one fish cannot be eaten by two cats. Why should it be different in a shop?"
+quote: "One fish cannot be eaten by two cats. Why should it be different in a shop?"
 by: "Euclid, the cat"
 ---
 
@@ -100,6 +100,6 @@ The money that you have and can spend is called your **budget**. Oliver's budget
 
 ## History notes
 
-**The stone at the bottom of the sea.** On the island of Yap in the Pacific, people used large round stones as money. A traveller wrote down this story more than a hundred years ago. A family had its greatest stone on a raft. Then a storm came, and they had to cut the rope. The stone sank. But everybody on the island agreed that it still belonged to the family, just as if it were leaning against their house. So one piece of money lay in only one place for a long time: at the bottom of the sea.
+**The stone at the bottom of the sea.** On the island of Yap in the Pacific, people used large round stones as money. A traveller wrote down this story more than a hundred years ago. Somebody was bringing a huge stone home on a raft. Then a storm came, and he had to cut the rope. The stone sank. But everybody on the island agreed that it still belonged to his family, just as if it were leaning against their house. And so they were rich. That piece of money also lay in only one place, and for a very long time.
 
 *Source: William Henry Furness, "The Island of Stone Money", 1910, archive.org, opened on 1 January 2027.*

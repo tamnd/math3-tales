@@ -1,7 +1,7 @@
 ---
 title: Món nào cũng đủ tiền mua
 form: 2
-quote: "Dưới biển, một con cá chẳng chui vừa hai cái bụng mèo. Ở tiệm thì cũng thế thôi."
+quote: "Một con cá đâu thể nằm trong hai cái bụng mèo. Ở tiệm chắc cũng thế thôi."
 by: "Mèo Euclid"
 ---
 
@@ -56,10 +56,10 @@ Bóng với mũ là bảy mươi lăm, băng giấy thò ra ngoài. Bóng với 
 | Quyển sách cũng đủ tiền,
 | Cái mũ vàng cũng đủ,
 | Cả ba: lại thiếu liền!
-| Đồng xu nằm chỗ này
-| Chẳng nằm chỗ kia nữa.
+| Xu đã nằm chỗ này,
+| Chỗ kia đành trắng tay.
 | Cộng giá vào trước đã,
-| Rồi hãy chọn mua nha!
+| Rồi chọn mua mới hay.
 :::
 
 Oliver về nhà, mũ trên đầu, sách cắp dưới nách. Cậu bỏ ba vỏ sò vào một cái lọ mứt đã hết mứt. Ngoài lọ, cậu viết: BÓNG.
@@ -104,6 +104,6 @@ Số tiền mình có để tiêu gọi là **ngân sách**. Ngân sách của O
 
 ## Ghi chú lịch sử
 
-**Đồng tiền dưới đáy biển.** Trên đảo Yap ở Thái Bình Dương, ngày xưa người ta dùng những phiến đá tròn rất to làm tiền. Hơn một trăm năm trước, một người đi du lịch đã chép lại chuyện này. Có một gia đình chở phiến đá to nhất của mình trên bè. Bão nổi lên, họ phải chặt dây, thế là phiến đá chìm mất. Nhưng cả đảo đều đồng ý rằng phiến đá vẫn là của gia đình ấy, y như đang dựng cạnh nhà họ. Vậy là có một đồng tiền nằm yên mãi một chỗ: dưới đáy biển.
+**Đồng tiền dưới đáy biển.** Trên đảo Yap ở Thái Bình Dương, ngày xưa người ta dùng những phiến đá tròn rất to làm tiền. Hơn một trăm năm trước, một người đi du lịch đã chép lại chuyện này. Có người chở một phiến đá khổng lồ về nhà trên bè. Bão nổi lên, ông phải chặt dây, thế là phiến đá chìm mất. Nhưng cả đảo đều đồng ý rằng phiến đá vẫn là của gia đình ông, y như đang dựng cạnh nhà vậy. Thế là nhà ấy vẫn giàu. Đồng tiền ấy cũng chỉ nằm một chỗ, mà nằm rất lâu.
 
 *Nguồn: William Henry Furness, "The Island of Stone Money", 1910, archive.org, mở ngày 1 tháng 1 năm 2027.*

@@ -27,7 +27,7 @@ The place is the back door of Edmund's shop in Two Baskets Lane: a counter on tw
 
 - First sight: Oliver comes with one note and goes with a kite and three coins. Mistake: he thinks that he is richer now.
 - Hand: count up from the price to the note, with coins. Numbers: 50 and 36, change 2 + 2 + 10 = 14.
-- Sentence: "From the price up to the note." / "Từ giá đếm lên tới tờ tiền." End: "Kite and change together are the note." / "Diều với tiền trả lại, gộp vào bằng tờ tiền."
+- Sentence: "From the price up to the note." / "Từ giá đếm lên tới tờ tiền." End: "Kite and change together make up the note." / "Diều với tiền trả lại, gộp vào bằng tờ tiền."
 - Pictures: 1 before and after. 2 the line, how far is it? 3 the jumps with coins. 4 the note as a strip over kite and coins. 5 the shop at home. 6 a change that is wrong.
 
 ## 10.5 Each One Is Cheap Enough / Món nào cũng đủ tiền mua
@@ -35,9 +35,13 @@ The place is the back door of Edmund's shop in Two Baskets Lane: a counter on tw
 - First sight: ball 46, book 38, cap 29, and 70 shells. Each one costs less than 70. Mistake: Oliver wants all three, and Edmund reads only one label at a time.
 - Hand: lay the money on the label. What lies there is gone for the next one. Numbers: 24 left after the ball, 46 + 29 = 75, 46 + 38 = 84, 38 + 29 = 67, left 3.
 - Sentence: "A coin can lie in only one place." / "Một đồng xu chỉ nằm một chỗ." End: "Add first, then buy." / "Cộng trước, mua sau."
-- Pictures: 1 three things and the money. 2 what can he carry home? 3 the money lies on the ball, what is enough for the rest? 4 the three pairs beside a line at 70. 5 book and cap are paid, what is left? 6 the shop at home.
+- Pictures: 1 three things and the money. 2 what can he carry home? 3 the money lies on the ball, what is enough for the rest? 4 one note has moved to the cap, and now? 5 the three pairs beside a line at 70. 6 book and cap are paid, what is left? 7 the shop at home.
 
-## Workshop: The Back Door / Xưởng: Cửa sau tiệm
+## Workshop: Today the Shop Is Yours / Xưởng: Hôm nay em trông tiệm
 
-- Play `#pay-the-price`: pay a price with pieces of money, then ask if fewer pieces do it too. It works with paper money on the table.
-- A game for two, a purse of paper money, puzzles with pictures, the notebook, a poem, and the door to the clock.
+- Edmund goes out, and the sign on the door says "Back at 4". The child, Alice and Oliver keep the shop.
+- Play `#fewer-pieces`: pay one of seven prices with pieces of money, then say if fewer pieces do it too. The lamp for 87 needs five pieces, the bucket for 100 only one. It works with paper money on the table.
+- Game for two: the customer chooses one of eight prices, pays with a note of 50, and gets a stroke for each piece of change. Numbers: 11, 12, 22, 25, 28, 31, 37, 42 give 5, 5, 4, 2, 2, 4, 3, 3 pieces. If both choose well, it is 14 against 14.
+- To make: sixteen pieces of paper money from one sheet, and a purse from another one.
+- Pictures: 1 the shelf. 2 the prices of the game. 3 the paper money and the purse. 4 three purses. 5 four coins that make 17. 6 a change of 31 for a price of 29. 7 the cat on the price. 8 a note of 20 as two, three, four and five coins.
+- The next door is the sign: nobody in the shop knows when it is four.
