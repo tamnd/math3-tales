@@ -9,7 +9,7 @@ A rod is a one, a red bundle is a ten and a big bundle with a blue band is a hun
 - First picture: a flat cart, a basket with a hole and rods on the floor. Hand: say one word for each rod, and lay a blue bundle aside at a hundred.
 - Sentence: The hundred stays. The small ones start again. / Bó xanh còn đó, lại đếm từ một. End: After a hundred the small numbers come back, and the hundred stays beside them.
 - Numbers: 97 to 201. Mistake: "ninety-ten" and starting again from one without the hundred. Alice is half wrong too.
-- Pictures: the cart, the new bundle, the rod after a hundred, the trail of rods, 129 and one more, the second hundred, the cat, the sheet at home.
+- Pictures: the cart, one rod too many for the tray, the new bundle, the rod after a hundred, three number cards, the second hundred, the cat on a rod, the sheet at home. In the words also 129 and one more.
 
 ## 2.2 The Six That Slept / Số 6 ngủ quên
 
@@ -23,7 +23,7 @@ A rod is a one, a red bundle is a ten and a big bundle with a blue band is a hun
 - First picture: a cart with nine big bundles and one empty place. Question: how many rods are missing?
 - Sentence: One more. / Thêm một nữa. End: Ten hundreds are a thousand. / Mười trăm là một nghìn.
 - Numbers: 999 and 1. Alice reads 999 from the trays before the rod is found. Mistake: to think that a lot is missing. Oliver is right with "ten hundred".
-- Pictures: the cart, cart and trays, the rod in the collar, three rows of nine and one more, 1000 with its digits, Hanno goes, a rod in the grass, three plates at home.
+- Pictures: the cart, cart and trays, the rod in the collar, three rows of nine and one more, 1000 with its digits, Hanno goes, the cart with a bundle that lacks a rod, three plates at home.
 
 ## 2.4 The Snail under the Ivy / Ốc sên dưới lá thường xuân
 
