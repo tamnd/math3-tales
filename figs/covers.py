@@ -277,7 +277,39 @@ def scene_d11(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'T1': scene_t1}
+def goat(x, y, s, flip=1):
+    """Zita the goat with a post bag. The feet stand at (x, y)."""
+    return (f'<g transform="translate({x} {y}) scale({s * flip} {s})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">'
+            '<path d="M-17 -18 V0 M-10 -18 V0 M10 -18 V0 M17 -18 V0" fill="none" stroke-width="4"/>'
+            '<path d="M-20 -34 Q0 -42 18 -34 L30 -50 Q42 -52 47 -40 L36 -35 Q32 -20 20 -16 L-18 -16 Q-25 -24 -20 -34 Z" fill="#fff"/>'
+            '<path d="M33 -51 Q28 -64 18 -64 M37 -51 Q34 -66 24 -69 M41 -37 q1 8 -3 11 M-20 -32 q-8 -4 -7 -10" fill="none" stroke-width="2.4"/>'
+            f'<circle cx="38" cy="-44" r="1.6" fill="{INK}"/><rect x="-11" y="-35" width="20" height="16" rx="2" fill="{BLUE}"/><path d="M-11 -35 L-1 -26 L9 -35" fill="none" stroke="#fff"/></g>')
+
+
+def scene_s4(colour):
+    """The white lighthouse, open in front: five turns with exactly ten steps each, and the lamp on top."""
+    b = [f'<rect y="540" width="{W}" height="1260" fill="#dcebf0"/>', f'<rect y="1290" width="{W}" height="510" fill="#a9cfdd"/>']
+    b += ['<path d="M640 715 L-10 560 V800 Z M640 715 L1210 560 V800 Z" fill="#fbe9b0"/>']
+    b += [f'<path d="M{x} {y} q30 -22 60 0 t60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' for x, y in ((60, 1380), (190, 1480), (980, 1360), (1040, 1500))]
+    b += [boat(190, 1340, HULL[1], 1.9, 1), boat(1080, 1420, HULL[3], 1.7, -1)]
+    b += [f'<path d="M345 1610 L425 860 H855 L935 1610 Z" fill="#fff" stroke="{INK}" stroke-width="5"/>', '<path d="M430 1610 V885 H850 V1610 Z" fill="#f6ead0"/>']
+    b += [f'<rect x="400" y="836" width="480" height="26" fill="{RED}" stroke="{INK}" stroke-width="4"/>', f'<rect x="520" y="630" width="240" height="206" fill="#fff8dc" stroke="{INK}" stroke-width="5"/>',
+          f'<path d="M490 630 L640 535 L790 630 Z" fill="{RED}" stroke="{INK}" stroke-width="5"/>', f'<circle cx="640" cy="720" r="50" fill="{GOLD}" stroke="{INK}" stroke-width="4"/>', line(640, 770, 640, 836, INK, 8)]
+    for k in range(5):  # a turn of ten steps, 30 wide and 14 high; the next turn goes the other way
+        y, left = 1600 - 140 * k, k % 2 == 0
+        pts = [(490 + 30 * i, y - 14 * (i + 1)) for i in range(10)]
+        d = f'M490 {y}' + ''.join(f' V{b_} h30' for _, b_ in pts) + f' V{y - 118} L510 {y} Z'
+        flip = '' if left else ' transform="translate(1280 0) scale(-1 1)"'
+        b += [f'<path d="{d}" fill="{WOOD}" stroke="{INK}" stroke-width="2.5" stroke-linejoin="round"{flip}/>']
+        x = 790 if left else 430
+        b += [f'<rect x="{x}" y="{y - 140}" width="60" height="14" fill="{WOOD}" stroke="{INK}" stroke-width="2.5"/>'] + [f'<path d="M{x + 14} {y - 166} v-34 q16 -22 32 0 v34 Z" fill="#a9d3e6" stroke="{INK}" stroke-width="3"/>'] * (k < 4)
+    b += [f'<rect y="1610" width="{W}" height="190" fill="#efe6d0"/>', line(0, 1610, W, 1610, INK, 4)]
+    b += [person('abel', 300, 1700, 2.0, 1, 20), person('alice', 595, 1544, 1.0, 1, 40), person('oliver', 745, 1432, 1.0, -1, 30)]
+    b += [goat(600, 1264, 1.0), cat(700, 1124, 0.9)]
+    return b
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S4': scene_s4, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
