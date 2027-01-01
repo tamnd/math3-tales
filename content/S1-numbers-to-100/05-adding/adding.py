@@ -167,14 +167,16 @@ def letter(s, x, y, w, h, words='', size=60):
 
 
 # ---- a tray, a box of lanterns, and the jetty in the evening
-def tray(s, things, x, y, k=1.0, squash=1.0):
-    """The tray from above, with its middle at (x, y). things: ('lemon' or 'plum', x, y) from the middle of the tray. squash below 1 shows it from the side."""
+def tray(s, things, x, y, k=1.0, squash=1.0, turn=0):
+    """The tray from above, with its middle at (x, y). things: ('lemon' or 'plum', x, y) from the middle of the tray. squash below 1 shows it from the side.
+
+    turn=180 is for a tray that has been turned: the stalks of the plums then point down."""
     w, h = 500 * k, 180 * k * squash
     s.rect(x - w / 2, y - h / 2 + 7, w, h, DARK, r=22)
     s.rect(x - w / 2, y - h / 2, w, h, '#d99a5b', DARK, 2.4, r=22)
     s.rect(x - w / 2 + 12 * k, y - h / 2 + 10 * k, w - 24 * k, h - 20 * k, '#f0cf9f', DARK, 1.4, r=14)
     for kind, a, b in sorted(things, key=lambda thing: thing[2]):
-        s.add((lemon if kind == 'lemon' else plum)(x + a * k, y + b * k * squash + 3 * k, k * (.9 if kind == 'lemon' else .92) * (1 if squash == 1 else .9)))
+        s.add((lemon if kind == 'lemon' else plum)(x + a * k, y + b * k * squash + 3 * k, k * (.9 if kind == 'lemon' else .92) * (1 if squash == 1 else .9), turn))
 
 
 def box(s, x, y, k=1.0, lid=True, n=6):
