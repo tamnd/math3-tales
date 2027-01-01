@@ -7,15 +7,15 @@ by: "Thầy dạy nhảy, đọc lại đơn đặt hàng của chính mình"
 
 Chín gói hàng dựng cạnh cửa ra ban công, và từ gói nào cũng thò ra một cái mũi.
 
-Thầy dạy nhảy mở từng gói một, cứ tháo thêm một sợi dây thì mặt thầy lại dài thêm một chút. Thầy đặt chín miếng gỗ để lát cái ban công phía sau gian khiêu vũ, mỗi miếng bốn ô. Bác thợ mộc đã đọc rất kỹ và thấy đơn hàng để cho bác được quyền chọn. Ba mươi năm nay bác chỉ toàn cưa ván thẳng. Vì thế những miếng này có ba ô thẳng hàng, còn ô thứ tư gắn vào bên cạnh ô ở giữa. Miếng nào cũng là một chữ T.
+Thầy dạy nhảy mở từng gói một, cứ tháo thêm một sợi dây thì mặt thầy lại dài thêm một chút. Thầy đặt chín miếng gỗ để lát cái ban công phía sau gian khiêu vũ, mỗi miếng bốn ô. Bác thợ mộc đã đọc rất kỹ và thấy đơn hàng để cho bác được quyền chọn. Ba mươi năm nay bác chỉ toàn cưa ván thẳng, nay mới có dịp đổi món. Thế là những miếng này có ba ô thẳng hàng, còn ô thứ tư gắn vào bên cạnh ô ở giữa. Miếng nào cũng là một chữ T.
 
 Cô bé Alice và cậu bạn Oliver giúp thầy khiêng ra. Ngoài ban công nắng ấm. Nhìn qua khe giữa những thanh dầm, người ta thấy nước biển bên dưới.
 
 ## Chín cái mũi trên ban công
 
-Ban công có sáu hàng, mỗi hàng sáu ô, và không có gì đứng trên đó. Chín miếng, mỗi miếng bốn ô, là $9\cdot4=36$ ô, mà $6\cdot6$ cũng là $36$. Miếng gỗ được phép xoay, để mũi chĩa lên trên, xuống dưới, sang trái hay sang phải. Lật úp cũng được, nhưng chữ T lật úp thì vẫn là chữ T ấy. Hai miếng không được chồng lên nhau, và không miếng nào được thò ra ngoài.
+Ban công có sáu hàng, mỗi hàng sáu ô, và không có gì đứng trên đó. Chín miếng, mỗi miếng bốn ô, là $9\cdot4=36$ ô, mà $6\cdot6$ cũng là $36$. Có thể xoay miếng gỗ cho mũi chĩa lên trên, xuống dưới, sang trái hay sang phải. Lật úp cũng được, nhưng chữ T lật úp thì vẫn là chữ T ấy. Không được đặt hai miếng chồng lên nhau, và không để miếng nào thò ra ngoài.
 
-![Hình 1. Ban công còn trống và chín miếng gỗ. Mũi của mỗi miếng được chĩa về bất cứ hướng nào trong bốn hướng.](figs/01-vi.svg)
+![Hình 1. Ban công còn trống và chín miếng gỗ. Mũi của mỗi miếng có thể chĩa về hướng nào trong bốn hướng cũng được.](figs/01-vi.svg)
 
 Ban công có lát kín được không? Đây là một câu đố hay cho buổi tối bên bàn bếp. Bạn hãy vẽ mặt sàn sáu hàng sáu cột, cắt chín miếng như thế từ vỏ hộp bánh, và thử trước khi đọc tiếp.
 
@@ -23,31 +23,31 @@ Oliver đã học được đôi điều trên những mặt sàn kia nên đem 
 
 ![Hình 2. Lần thử đầu tiên. Tám miếng đã nằm, bốn ô còn hở. Trong bốn ô ấy không có hai ô nào chung cạnh.](figs/02-vi.svg)
 
-Miếng thứ chín cần bốn ô, và còn đúng bốn ô hở. Nhưng chúng tản mác khắp ban công như những người khách cuối cùng của một buổi khiêu vũ. Oliver làm lại từ một góc khác, rồi làm lại lần nữa với mọi cái mũi hướng ra biển. Lần nào cũng tám miếng nằm yên, và lần nào cũng có bốn ô lẻ loi hở ra ở bốn nơi khác nhau.
+Miếng thứ chín cần bốn ô, và còn đúng bốn ô hở. Nhưng chúng tản mác khắp ban công. Oliver làm lại từ một góc khác. Rồi cậu quay về bản vẽ đầu và chỉ dời đúng một miếng. Lần nào cũng tám miếng nằm yên, bốn ô hở ra, và trong bốn ô ấy không có hai ô nào chung cạnh.
 
 ::: {.verse}
 **Chín cái mũi**
 
 | Tám miếng nằm yên ổn,
-| Miếng thứ chín đứng chờ.
-| Bốn ô còn bỏ trống
+| Miếng cuối còn đứng chờ.
+| Bốn ô thì bỏ trống,
 | Cách xa nhau, bơ vơ.
 |
-| Xoay mũi ra phía biển,
-| Xoay mũi vào phía tường,
+| Xoay một mũi ra biển,
+| Một mũi vào phía tường,
 | Vẫn bốn ô hở miệng,
 | Mỗi ô nằm một phương.
 :::
 
 ## Một miếng gỗ nói được gì
 
-Lần này bàn cờ đã được hỏi rồi, và nó đáp rằng mọi sự đều ổn. Diện tích cũng đáp như vậy. Còn biết hỏi gì nữa?
+Diện tích thì khớp, mà số ô đen cũng bằng số ô trắng. Còn biết hỏi gì nữa?
 
 Ta có thể hỏi lại bàn cờ, nhưng chỉ hỏi về một miếng thôi. Chữ T có một ô giữa. Ba ô còn lại, ô nào cũng chung cạnh với ô giữa, và không có hai ô nào trong ba ô ấy chung cạnh với nhau. Vậy nếu ô giữa trắng thì ba ô kia đen. Nếu ô giữa đen thì ba ô kia trắng. Không có trường hợp thứ ba, dù miếng gỗ nằm ở đâu và mũi chĩa về hướng nào.
 
 ![Hình 3. Chữ T trên bàn cờ ở cả bốn hướng. Ba ô quanh ô giữa luôn mang màu kia.](figs/03-vi.svg)
 
-Vậy chữ T phủ ba ô đen hoặc một ô đen. Nó có hai câu trả lời, và ta đã gặp một mảnh như thế: tấm ván ba ô ở 8.2, phủ hai ô đen hoặc một ô đen. Ở đó bàn cờ chẳng giúp được gì. Nhưng lần này hai câu trả lời có một điểm chung. Ba là số lẻ, mà một cũng là số lẻ.
+Vậy chữ T phủ ba ô đen hoặc một ô đen. Nó có hai câu trả lời, và ta đã gặp một mảnh như thế: tấm ván ba ô ở truyện 8.2, phủ hai ô đen hoặc một ô đen. Ở đó bàn cờ chẳng giúp được gì. Nhưng lần này hai câu trả lời có một điểm chung. Ba là số lẻ, mà một cũng là số lẻ.
 
 ## Chín số lẻ
 
@@ -71,11 +71,11 @@ Vậy chữ T là thứ bỏ đi sao? Hãy lấy một mặt sàn bất kỳ có
 
 Mặt sàn vuông nhỏ nhất qua được phép thử ấy có bốn hàng bốn cột và cần bốn miếng. Và ở đây thì làm được.
 
-![Hình 5. Bốn miếng trên mặt sàn bốn hàng bốn cột. Con số ở giữa mỗi miếng cho biết nó phủ mấy ô đen. Bên phải là mặt sàn ấy lặp lại bốn lần.](figs/05-vi.svg)
+![Hình 5. Bốn miếng trên bàn cờ bốn hàng bốn cột. Con số ở giữa mỗi miếng cho biết nó phủ mấy ô đen. Bên phải là mặt sàn ấy lặp lại bốn lần.](figs/05-vi.svg)
 
 Thầy cho lát bốn miếng cạnh đàn dương cầm, làm một cái bục nhỏ cho cây đại hồ cầm. Bốn cái bục như thế phủ kín mặt sàn tám hàng tám cột. Cũng theo cách ấy, mặt sàn nào có cả hai cạnh chia hết cho $4$ thì lát kín được.
 
-Còn khi phép thử không cấm gì thì sao? Mặt sàn bốn hàng sáu cột có $12$ ô đen, $12$ ô trắng và cần sáu miếng. Sáu là số chẵn, nên hai màu hài lòng. Nhưng Alice và Oliver thử mãi không được, và khi ấy chỉ còn cách đi qua hết mọi cách đặt, từng cách một. Có người đã kiên nhẫn làm việc đó, và chẳng có cách nào cả. Hai màu đã im lặng, mà im lặng thì không phải là hứa.
+Còn khi phép thử không cấm gì thì sao? Mặt sàn bốn hàng sáu cột có $12$ ô đen, $12$ ô trắng và cần sáu miếng. Sáu là số chẵn, nên phép thử không cấm gì. Nhưng Alice và Oliver thử mãi không được, và khi ấy chỉ còn cách đi qua hết mọi cách đặt, từng cách một. Máy tính đã làm việc đó, và chẳng có cách nào cả.
 
 | Mặt sàn | Số miếng | Phép đếm số lẻ nói gì | Lát kín được không? |
 |---|---:|---|---|
@@ -99,15 +99,15 @@ Bốn trong năm hình luôn phủ hai đen hai trắng. Bác đã chọn trúng
 
 ## Miếng hình móc dễ tính hơn
 
-Có một điều Alice vẫn còn nhớ. Ở 8.2, khi viên gạch đồng nằm trong góc của sàn lớn thì còn lại ba ô hở, và ba ô ấy làm thành cái móc. Nếu ván của sàn lớn đều là miếng hình móc, cả hai mươi mốt tấm, thì viên gạch nằm được ở đâu?
+Có một điều Alice vẫn còn nhớ. Ở truyện 8.2, khi viên gạch đồng nằm trong góc của sàn lớn thì còn lại ba ô hở, và ba ô ấy làm thành cái móc. Nếu ván của sàn lớn đều là miếng hình móc, cả hai mươi mốt tấm, thì viên gạch nằm được ở đâu?
 
 Ở đâu cũng được. Chỉ cần một bức hình là thấy.
 
 ![Hình 7. Bên trái: mặt sàn được chia làm bốn phần, và một miếng hình móc ở chính giữa lấy một ô của mỗi phần không có viên gạch. Bên phải: mặt sàn đã lát xong, viên gạch ở trong góc cùng 21 miếng hình móc.](figs/07-vi.svg)
 
-Chia mặt sàn tám hàng tám cột thành bốn phần, mỗi phần bốn hàng bốn cột. Viên gạch nằm trong một phần. Ở chính giữa sàn, bốn phần gặp nhau. Đặt vào đó một miếng hình móc sao cho nó phủ một ô của mỗi phần trong ba phần không có viên gạch. Bây giờ phần nào cũng có đúng một ô đã bị chiếm. Thế là ta lại có đúng việc ban đầu, bốn lần, trên mặt sàn có cạnh ngắn bằng một nửa. Hãy làm y như vậy trong từng phần. Khi ấy có mười sáu mặt sàn hai hàng hai cột, mỗi cái đã bị chiếm một ô, và chỗ còn lại chính là một cái móc.
+Chia mặt sàn tám hàng tám cột thành bốn phần, mỗi phần bốn hàng bốn cột. Viên gạch nằm trong một phần. Ở chính giữa sàn, bốn phần gặp nhau. Đặt vào đó một miếng hình móc sao cho nó phủ một ô của mỗi phần trong ba phần không có viên gạch. Bây giờ phần nào cũng có đúng một ô đã bị chiếm. Thế là bài toán cũ hiện ra bốn lần, lần này trên những mặt sàn có cạnh chỉ bằng một nửa. Hãy làm y như vậy trong từng phần. Khi ấy có mười sáu mặt sàn hai hàng hai cột, mỗi cái đã bị chiếm một ô, và chỗ còn lại chính là một cái móc.
 
-Cách này dùng được khi cạnh là $2,4,8,16$ và mọi số tiếp theo, số sau gấp đôi số trước. Nó cũng là một công thức để làm, vì ở mỗi bước nó cho biết phải đặt miếng tiếp theo vào đâu.
+Cách này dùng được khi cạnh là $2,4,8,16$ và mọi số tiếp theo, số sau gấp đôi số trước. Đây còn là một cách làm cụ thể, vì ở mỗi bước nó cho biết phải đặt miếng tiếp theo vào đâu.
 
 Nghe nói với những miếng hình móc thì viên gạch có thể nằm trong góc sau cây đại hồ cầm, thầy dạy nhảy nghĩ đến điệu van của mình, một, cót két, ba, và bảo rằng thầy không còn chắc là mình muốn thế nữa.
 
@@ -120,12 +120,12 @@ Ván dài và thẳng khiến ta đếm đến ba, đến bốn. Một mảnh c�
 ::: {.verse}
 **Ba hay một**
 
-| Ô đen, mỗi miếng mấy ô?
-| Một ô, không thế thì vồ cả ba.
-| Chín lần số lẻ cộng ra
-| Vẫn là số lẻ, sàn nhà không ưng.
-| Ban công mười tám, xin dừng,
-| Bốn hàng bốn cột thì mừng, vừa in.
+| Chữ T phủ mấy ô đen?
+| Phủ ba hoặc một, đừng quên điều này.
+| Chín con số lẻ cộng ngay,
+| Vẫn là số lẻ, chẳng ngày nào thôi.
+| Ban công mười tám, than ôi,
+| Bốn hàng bốn cột mới ngồi vừa xinh.
 :::
 
 Sáng hôm sau có người mang đến một tấm thảm cho gian khiêu vũ. Thảm dài ba mét, rộng hai mét rưỡi, đã bị cắt làm năm mảnh, mà mảnh nào dài bao nhiêu thì tùy hứng của cái kéo. Khi chẳng có gì dừng đúng ở mép ô thì đếm ô kiểu gì đây?
@@ -140,7 +140,7 @@ Sáng hôm sau có người mang đến một tấm thảm cho gian khiêu vũ. 
 >
 > **Miếng hình móc.** Lấy một mặt sàn có hai cạnh cùng bằng một lũy thừa của hai, $2^n$, rồi bỏ đi một ô bất kỳ. Phần còn lại luôn lát kín được bằng những miếng hình móc ba ô.
 
-Số $2^n$ là tích của $n$ thừa số $2$, tức là $2,4,8,16$ và cứ thế tiếp tục. Vì sao mặt sàn ấy bỏ đi một ô thì chia được thành từng nhóm ba ô? Mỗi bước của cách làm đều cho thấy điều đó: bốn phần, mỗi phần bỏ một ô, và một miếng hình móc. Đi từ cỡ này sang cỡ kế tiếp như vậy gọi là chứng minh bằng **quy nạp**: trường hợp nhỏ nhất đã rõ, và trường hợp nào cũng kéo theo trường hợp sau.
+Số $2^n$ là tích của $n$ thừa số $2$, tức là $2,4,8,16$ và cứ thế tiếp tục. Vì sao bỏ đi một ô thì số ô còn lại chia hết cho $3$? Mỗi bước của cách làm đều cho thấy điều đó: bốn phần, mỗi phần bỏ một ô, và một miếng hình móc. Đi từ cỡ này sang cỡ kế tiếp như vậy gọi là chứng minh bằng **quy nạp**: trường hợp nhỏ nhất đã rõ, và trường hợp nào cũng kéo theo trường hợp sau.
 
 ## Sổ tay của Alice
 
@@ -149,7 +149,7 @@ Số $2^n$ là tích của $n$ thừa số $2$, tức là $2,4,8,16$ và cứ th
 | Hỏi một miếng xem nó phủ được mấy ô đen | Chữ T có một ô giữa và ba ô quanh nó | Tìm điểm chung của mọi câu trả lời |
 | Chẵn và lẻ | Chín số lẻ và số $18$ | Nói "không" dù diện tích và màu đều khớp |
 | Chỗ trống cuối cùng không bao giờ vừa | Ô hở: $2$, $0$ hoặc $4$ ô đen | Hiểu vì sao lần nào cũng suýt được |
-| Im lặng không phải là hứa | Mặt sàn bốn hàng sáu cột | Đi tìm một cách lát, hoặc một lý do khác |
+| Số miếng chẵn vẫn chưa đủ | Mặt sàn bốn hàng sáu cột | Đi tìm một cách lát, hoặc một lý do khác |
 | Chia bốn, đặt một miếng ở giữa | Miếng hình móc ở chính giữa sàn | Một cách làm cho mọi lũy thừa của hai |
 
 ## Thử nghĩ xem

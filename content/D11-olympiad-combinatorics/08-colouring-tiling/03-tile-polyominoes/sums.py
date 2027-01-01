@@ -109,6 +109,7 @@ if __name__ == '__main__':
     for boards, o in zip(TRIES, opened, strict=True):
         assert len(boards) == 8 and len({q for b in boards for q in b}) == 32 and all(b in places(T, 6, 6) for b in boards)
         assert all(abs(p[0] - q[0]) + abs(p[1] - q[1]) > 1 for p in o for q in o if p != q)
+    assert len({frozenset(b) for b in TRIES[0]} & {frozenset(b) for b in TRIES[2]}) == 7        # the third try moves one piece of the first
     # the small floor, and all floors with sides up to six
     assert sorted(q for b in SMALL for q in b) == floor(4, 4) and all(b in places(T, 4, 4) for b in SMALL)
     assert [black(b) for b in SMALL] == [3, 1, 3, 1]

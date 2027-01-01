@@ -7,7 +7,7 @@ by: "The dance teacher, reading a copy of his own order"
 
 Nine parcels leaned against the balcony door, and out of each parcel stuck a nose.
 
-The dance teacher unpacked them one by one, and his face grew longer with every string that he untied. He had ordered nine pieces of wood for the balcony behind the hall, each with four squares. The joiner had read this carefully and had found that it left him a choice. He had sawn straight boards for thirty years. So these pieces had three squares in one line and a fourth one on the side, at the middle one of the three. Each of them was a T.
+The dance teacher unpacked them one by one, and his face grew longer with every string that he untied. He had ordered nine pieces of wood for the balcony behind the hall, each with four squares. The joiner had read this carefully and had found that it left him a choice. He had sawn straight boards for thirty years, and here was a change at last. So these pieces had three squares in one line and a fourth one on the side, at the middle one of the three. Each of them was a T.
 
 Alice and Oliver helped to carry them out. It was warm on the balcony. One could look down between the beams and see the water.
 
@@ -23,37 +23,37 @@ Oliver had learned two things on the other floors, and he used them at once. He 
 
 ![Figure 2. The first try. Eight pieces lie, and four squares are open. No two of the four are side by side.](figs/02-en.svg)
 
-The ninth piece needs four squares, and four squares were open. But they were spread over the balcony like the last guests of a ball. Oliver began again from another corner, and then once more with all noses towards the sea. Each time eight pieces lay, and each time four single squares were open in four different places.
+The ninth piece needs four squares, and four squares were open. But they were spread over the balcony. Oliver began again from another corner. Then he went back to the first plan and moved a single piece. Each time eight pieces lay and four squares were open, and no two of the four were side by side.
 
 ::: {.verse}
 **Nine Noses**
 
 | Eight pieces lay as still as mice,
 |     The ninth one stood outside.
-| Four squares were left, and that was nice,
-|     But they were scattered wide.
+| Four squares were left, we counted twice,
+|     And they were scattered wide.
 |
-| We turned the noses out to sea,
-|     We turned them to the wall.
+| We turned a nose towards the sea,
+|     Another to the wall.
 | Four squares stayed open, but a T
 |     Was not in them at all.
 :::
 
 ## What one piece has to say
 
-This time the chessboard had already been asked, and it had answered that all was well. So had the area. What does one ask next?
+The area was right, and the floor had as many black squares as white ones. What does one ask next?
 
 One can ask the chessboard again, but about a single piece. A T has a middle square. The other three squares each share a side with the middle one, and no two of them share a side with each other. So if the middle square is white, the other three are black. If the middle square is black, the other three are white. There is no third case, wherever the piece lies and wherever its nose points.
 
 ![Figure 3. The T on the chessboard in its four positions. The three squares round the middle one always have the other colour.](figs/03-en.svg)
 
-So a T covers three black squares or one. It is a piece with two answers, and we have met such a piece before: the board of three squares in 8.2, which covers two black squares or one. There the chessboard was of no use. But this time the two answers have something in common. Three is odd, and one is odd.
+So a T covers three black squares or one. It is a piece with two answers, and we have met such a piece before: the board of three squares in tale 8.2, which covers two black squares or one. There the chessboard was of no use. But this time the two answers have something in common. Three is odd, and one is odd.
 
 ## Nine odd numbers
 
 Nine pieces lie on the balcony. Each one covers an odd number of black squares. Add the nine numbers.
 
-Two odd numbers make an even one. So the first two pieces together cover an even number of black squares, and so do the next two, and the next two, and the next two. Then eight pieces are used, and the sum is even. The ninth one is odd, and it makes the whole sum odd. But the balcony has $18$ black squares, and $18$ is even. **Nine odd numbers never give 18.** The balcony cannot be covered with nine such pieces, by Oliver or by the joiner himself.
+The sum of two odd numbers is even. So the first two pieces together cover an even number of black squares, and so do the next two, and the next two, and the next two. Then eight pieces are used, and the sum is even. The ninth one is odd, and it makes the whole sum odd. But the balcony has $18$ black squares, and $18$ is even. **Nine odd numbers never give 18.** The balcony cannot be covered with nine such pieces, by Oliver or by the joiner himself.
 
 The same reason explains what Oliver had seen. Eight pieces always cover an even number of black squares. So among the four open squares the number of black ones is even too, that is $0$, $2$ or $4$. The last piece wants to cover $1$ or $3$. It will never find a hole that suits it. Alice painted the plans of the three tries and counted.
 
@@ -71,11 +71,11 @@ Is a T then good for nothing? Take any floor with as many black squares as white
 
 The smallest square floor that passes this test has four by four squares and takes four pieces. Here it works.
 
-![Figure 5. Four pieces on a floor of four by four squares. The number in the middle of a piece says how many black squares it covers. On the right the same floor four times.](figs/05-en.svg)
+![Figure 5. Four pieces on a chessboard of four by four squares. The number in the middle of a piece says how many black squares it covers. On the right the same floor four times.](figs/05-en.svg)
 
 The teacher had the four pieces laid beside the piano, as a little stage for the double bass. Four such stages cover a floor of eight by eight. In the same way each floor can be covered whose two sides can both be divided by $4$.
 
-And when the test forbids nothing? A floor of four by six squares has $12$ black and $12$ white ones and needs six pieces. Six is even, so the colours are content. But Alice and Oliver tried in vain, and after that one must go through all the ways, one after the other. Somebody has done this with great patience, and there is none. The colours had kept silent, and silence is no promise.
+And when the test forbids nothing? A floor of four by six squares has $12$ black and $12$ white ones and needs six pieces. Six is even, so the test forbids nothing. But Alice and Oliver tried in vain, and after that one must go through all the ways, one after the other. A computer has done this, and there is none.
 
 | Floor | Pieces | What the count of odd numbers says | Can it be covered? |
 |---|---:|---|---|
@@ -85,7 +85,7 @@ And when the test forbids nothing? A floor of four by six squares has $12$ black
 | 8 by 8 | 16 | nothing | yes, Figure 5 |
 | 10 by 10 | 25 | impossible | no |
 
-The whole truth is known. A floor with straight sides can be covered by such pieces exactly if both its sides can be divided by $4$. We take this on trust here. The proof is longer, it goes along the edges of the pieces, and the history notes say where it stands.
+The whole answer is known. A rectangle can be covered by such pieces exactly if both its sides can be divided by $4$. We take this on trust here. The proof is longer, it goes along the edges of the pieces, and the history notes say where it stands.
 
 ## The five cousins
 
@@ -99,7 +99,7 @@ Four of the five always cover two black and two white squares. He had taken the 
 
 ## A hook is easier to please
 
-One thing Alice had kept in mind. When the brass tile of 8.2 lay in the corner of the large floor, three open squares had been left, and they had formed a hook. What if the boards of the large floor had been hooks, all twenty-one of them? Where could the tile lie then?
+One thing Alice had kept in mind. When the brass tile of tale 8.2 lay in the corner of the large floor, three open squares had been left, and they had formed a hook. What if the boards of the large floor had been hooks, all twenty-one of them? Where could the tile lie then?
 
 Anywhere. This is a result that one can see in one picture.
 
@@ -143,7 +143,7 @@ On the next morning a man brought a carpet for the hall. It was three metres lon
 >
 > **Hooks.** Take a floor whose two sides are the same power of two, $2^n$, and remove any one square. The rest can always be covered with hooks of three squares.
 
-The number $2^n$ is $2$ multiplied by itself, $n$ factors in all, so $2,4,8,16$ and so on. Why can such a floor without one square be counted in threes? Each step of the recipe shows it: four quarters without one square each, and one hook. The step from one size to the next is a proof by **induction**: the smallest case is clear, and each case gives the next.
+The number $2^n$ is $2$ multiplied by itself, $n$ factors in all, so $2,4,8,16$ and so on. Without the one square that is removed, the number of squares can be divided by $3$. Why? Each step of the recipe shows it: four quarters without one square each, and one hook. The step from one size to the next is a proof by **induction**: the smallest case is clear, and each case gives the next.
 
 ## Alice's notebook
 
@@ -152,7 +152,7 @@ The number $2^n$ is $2$ multiplied by itself, $n$ factors in all, so $2,4,8,16$ 
 | Ask one piece how much black it can cover | The T has a middle and three others | Finding something that all answers share |
 | Odd and even | Nine odd numbers and the number $18$ | Saying no although area and colours agree |
 | The last hole never fits | Open squares: $2$, $0$ or $4$ black ones | Understanding why it always nearly works |
-| Silence is no promise | The floor of four by six | Looking for a covering, or for another reason |
+| An even number is not enough | The floor of four by six | Looking for a covering, or for another reason |
 | Cut into four, lay one in the middle | The hook at the centre | A recipe for each power of two |
 
 ## Think about it

@@ -14,11 +14,11 @@ TEXT = {
                        'Eight T pieces on the balcony. Four single squares are open, and the ninth piece stands beside it',
                        'Four small chessboards. On each of them a T in another position is framed',
                        'Three chessboard plans. Only the four open squares of each try are marked',
-                       'A floor of four by four squares with four T pieces, and a floor of eight by eight squares with sixteen of them',
+                       'A chessboard of four by four squares with four framed T pieces, and one of eight by eight squares with sixteen of them',
                        'Five small chessboards with the bar, the square, the L, the S and the T',
                        'Left a floor in four quarters with one hook in the middle and a tile in the corner. Right the same floor full of hooks',
                        'Six boxes: nine pieces, each try, ask one piece, nine odd numbers, the small floor, hooks']),
-    'vi': dict(row='hàng', column='cột', nine='chín miếng', turn='miếng gỗ được phép xoay', left='miếng thứ chín', open='vẫn còn hở', black='đen', white='trắng',
+    'vi': dict(row='hàng', column='cột', nine='chín miếng', turn='có thể xoay miếng gỗ', left='miếng thứ chín', open='vẫn còn hở', black='đen', white='trắng',
                middle=['ô giữa trắng: 3 ô đen', 'ô giữa đen: 1 ô đen'], tries=['lần thứ nhất', 'lần thứ hai', 'lần thứ ba'],
                opened=['2 đen, 2 trắng', '0 đen, 4 trắng', '4 đen, 0 trắng'], four='4 hàng 4 cột', eight='8 hàng 8 cột', sum='3 + 1 + 3 + 1 = 8',
                names=dict(bar='thanh thẳng', square='hình vuông', T='chữ T', L='chữ L', S='chữ S'), two='2 và 2', three='3 và 1', first='miếng đầu tiên', done='21 miếng và viên gạch',
@@ -28,7 +28,7 @@ TEXT = {
                        'Tám miếng chữ T trên ban công. Bốn ô lẻ loi còn hở, miếng thứ chín đứng bên cạnh',
                        'Bốn bàn cờ nhỏ. Trên mỗi bàn có một chữ T nằm theo một hướng khác được đóng khung',
                        'Ba bản vẽ bàn cờ. Chỉ bốn ô hở của mỗi lần thử được đánh dấu',
-                       'Mặt sàn bốn hàng bốn cột với bốn miếng chữ T, và mặt sàn tám hàng tám cột với mười sáu miếng',
+                       'Bàn cờ bốn hàng bốn cột với bốn miếng chữ T đóng khung, và bàn cờ tám hàng tám cột với mười sáu miếng',
                        'Năm bàn cờ nhỏ với thanh thẳng, hình vuông, chữ L, chữ S và chữ T',
                        'Bên trái là mặt sàn chia bốn phần, một miếng hình móc ở giữa và viên gạch trong góc. Bên phải là mặt sàn ấy đã kín',
                        'Sáu khung: chín miếng gỗ, lần thử nào cũng, hỏi một miếng, chín số lẻ, mặt sàn nhỏ, miếng hình móc']),
@@ -151,18 +151,19 @@ def draw(lang, t, num):
 
     # 5: the small floor and four copies
     s, v, w = Sheet(700, 366), 60, 38
+    ground(s, 60, 46, v, floor(4, 4), painted=True)
     for b in SMALL:
         r, c = next(q for q in b if sum(abs(q[0] - p[0]) + abs(q[1] - p[1]) == 1 for p in b) == 3)
-        piece(s, 60, 46, v, b)
+        outline(s, 60, 46, v, b)
         cx, cy = at(60, 46, v, (r, c))
         s.text(cx + v / 2, cy + v / 2 + 8, black(b), size=24, bold=True)
     s.text(60 + 2 * v, 32, t['four'], size=17, bold=True)
     s.text(60 + 2 * v, 318, t['sum'], size=17)
+    ground(s, 372, 46, w, floor(8, 8), painted=True)
     for a in (0, 4):
         for c in (0, 4):
             for b in SMALL:
-                piece(s, 372 + c * w, 46 + a * w, w, b, inset=2)
-    s.rect(372, 46, 8 * w, 8 * w, 'none', INK, 2)
+                outline(s, 372 + c * w, 46 + a * w, w, b, width=4)
     s.text(372 + 4 * w, 32, t['eight'], size=17, bold=True)
     s.save('05', lang, next(titles))
 
