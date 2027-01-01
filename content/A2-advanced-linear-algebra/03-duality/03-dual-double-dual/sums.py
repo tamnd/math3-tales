@@ -1,40 +1,60 @@
-"""Check the numbers of tale 3.3: the book of right readings is the pump at 4 and 1, with one misprint."""
-from fractions import Fraction as F
-from itertools import product
+"""The numbers of A2 3.3: the page of the book, read by rows and by columns, two clerks, and an inspector without a push."""
+from fractions import Fraction as Q
 
-L = {'red': (1, -1), 'green': (-1, 2), '7': (1, 2), '12': (3, 0), '16': (3, -1), '19': (1, -2)}
-read = lambda p: {k: a*p[0]+b*p[1] for k, (a, b) in L.items()}
-book = {'red': 3, 'green': -2, '7': 6, '12': 12, '16': 11, '19': 3}
-D = list(product(range(10), repeat=2))
-hits = lambda bk: {p: sum(read(p)[k] == bk[k] for k in L) for p in D}
+GAUGES = [(1, 2), (1, -1), (1, 0)]               # x + 2y, x - y, x
+PUSHES = [(1, 1), (3, 1), (2, -1)]
+PAGE = [[3, 5, 0], [0, 2, 3], [1, 3, 2]]         # one row for each gauge
+V = (3, 1)
+RODS = ((2, 1), (1, 1))                          # the rods of the second clerk
+DUAL = ((1, -1), (-1, 2))                        # their gauges
+VIEWER, FILM = (2, 1), (3, 1)                    # points for a joke and for a chase; jokes and chases
 
-# at rest all show nought, and the book agrees with nobody
-assert set(read((0, 0)).values()) == {0} and hits(book)[0, 0] == 0
-# one setting gives all but number 19, and no setting gives all six; the next best one gives three at most
-h = hits(book)
-assert h[4, 1] == 5 and read((4, 1))['19'] == 2 and max(v for p, v in h.items() if p != (4, 1)) <= 3
-# Oliver: three red pulls and two green ones back. Alice: red and green together show the right dial
-assert (3*2-2*1, 3*1-2*1) == (4, 1) and [a+b for a, b in zip(L['red'], L['green'], strict=True)] == [0, 1]
-assert book['red']+book['green'] == 1 and book['red']+1 == 4 and book['12']//3 == 4 and 3*4-book['16'] == 1
-assert [(2*i, i) for i in range(4)][-1] == (6, 3) and [(6-j, 3-j) for j in range(3)][-1] == (4, 1)
-# number 19 is the green one turned round, and the misprint is not fair
-assert all(read(p)['19'] == -read(p)['green'] for p in D) and book['19'] != -book['green']
-# where the pump would have to stand to make 19 right with red, and what green says then
-q = [p for p in D if read(p)['red'] == 3 and read(p)['19'] == 3]
-assert q == [(3, 0)] and read((3, 0))['green'] == -3 and read((3, 0))['12'] == 9
-# the table of the professor
-T = [[read(p)[k] for p in ((3, 1), (4, 1), (5, 3))] for k in ('red', 'green', '7', '19')]
-assert T == [[2, 3, 2], [-1, -2, 1], [5, 6, 11], [1, 2, -1]]
-# a setting has no gauge of its own: with the plain levers (4, 1) goes to 4, 1, with red and green to 5, −7
-assert tuple(3*a-2*b for a, b in zip(L['red'], L['green'], strict=True)) == (5, -7)
-# the second and the third book of the play
-second = {'red': -3, 'green': 8, '7': 10, '12': 6, '16': 1, '19': -8}
-h = hits(second)
-assert h[2, 5] == 5 and read((2, 5))['7'] == 12 and max(v for p, v in h.items() if p != (2, 5)) <= 3
-third = dict.fromkeys(L, 2)
-assert max(hits(third).values()) == 3 and [p for p in D if read(p)['red'] == read(p)['green'] == 2] == [(6, 4)] and read((6, 4))['12'] == 18
-# puzzles
-s = [p for p in D if read(p)['red'] == 1 and read(p)['green'] == 2]
-assert s == [(4, 3)] and (read((4, 3))['7'], read((4, 3))['19']) == (10, -2)
-assert F(12, 3) == 4 and [p for p in D if not any(read(p).values())] == [(0, 0)]
-print('sums of 3.3: ok')
+
+def read(gauge, push):
+    return sum(a * x for a, x in zip(gauge, push, strict=True))
+
+
+def mix(a, u, b, v):
+    return tuple(a * x + b * y for x, y in zip(u, v, strict=True))
+
+
+def clerk(rods, push):
+    """The gauge that a clerk with these rods writes for a push: the same amounts, with the dual basis in the place of the rods."""
+    (p, r), (q, s) = rods
+    d = p * s - q * r
+    first, second = (Q(s, d), Q(-q, d)), (Q(-r, d), Q(p, d))
+    return mix(read(first, push), first, read(second, push), second)
+
+
+if __name__ == '__main__':
+    assert [[read(g, v) for v in PUSHES] for g in GAUGES] == PAGE
+    # the inspector with the push (3, 1) is fair: x + 2y and x - y together are 2x + y
+    assert mix(1, GAUGES[0], 1, GAUGES[1]) == (2, 1) and read((2, 1), V) == 7 == 5 + 2 and read(mix(3, GAUGES[1], 0, (0, 0)), V) == 6
+    small = range(-3, 4)
+    for a in small:
+        for b in small:
+            g = (a, b)
+            assert read(g, V) == 3 * a + b                                                      # the lines 3a + b = k in the plane of the gauges
+            assert read(g, mix(1, PUSHES[0], 1, PUSHES[2])) == read(g, PUSHES[0]) + read(g, PUSHES[2])
+            assert read(g, (5, 1)) == 5 * a + b                                                 # the inspector with the answers 5 and 1
+    # different pushes are told apart by x or by y
+    assert all(any(read(g, (x, y)) != 0 for g in ((1, 0), (0, 1))) for x in small for y in small if (x, y) != (0, 0))
+    # two clerks and the push (1, 0)
+    assert mix(1, RODS[0], -1, RODS[1]) == (1, 0) and mix(1, DUAL[0], -1, DUAL[1]) == (2, -3)
+    assert clerk(((1, 0), (0, 1)), (1, 0)) == (1, 0) and clerk(RODS, (1, 0)) == (2, -3)
+    # twice the clerk: pushes to gauges to inspectors, the same for both; the inspector of (1, 0) answers a for ax + by
+    for rods in (((1, 0), (0, 1)), RODS):
+        (p, r), (q, s) = rods
+        d = p * s - q * r
+        gauges = ((Q(s, d), Q(-q, d)), (Q(-r, d), Q(p, d)))
+        for push in PUSHES + [(1, 0)]:
+            c = [read(g, push) for g in gauges]
+            for g in GAUGES:                     # a gauge is known by its readings on the rods, and an inspector i answers with the i-th one
+                assert sum(k * read(g, rod) for k, rod in zip(c, rods, strict=True)) == read(g, push)
+    # the upper road with two different bases: the gauge x is 2 and 1 in the dual basis of the second clerk, and that leads to (5, 3)
+    assert mix(2, DUAL[0], 1, DUAL[1]) == (1, 0) and mix(2, RODS[0], 1, RODS[1]) == (5, 3)
+    assert read(VIEWER, FILM) == 7 and read((0, 5), FILM) == 5
+    # the endless shelf: if all coefficients of a recipe are 0, its sum is 0 and not 1
+    assert sum([0] * 50) == 0
+    assert [read((3, -1), v) for v in ((1, 2),)] == [1]
+    print('ok')
