@@ -153,3 +153,13 @@ def cloth(s, x, y, w, h, colour):
 def finger(x, y, k=1.0, turn=0):
     """A hand that points down; the tip of the finger is at (x, y)."""
     return at(x, y, k, f'<path d="M-6 -4 Q0 4 6 -4 V-30 H20 Q28 -34 26 -48 L22 -72 H-8 Q-16 -60 -14 -46 L-6 -34 Z" fill="{kit.SKIN}"/><path d="M6 -30 V-42 M14 -31 V-42" fill="none" stroke-width="1.6"/>', 1, turn)
+
+
+def letter(s, x, y, w, h, words='', size=60):
+    """A piece of paper that was rolled up in a bottle, its upper left corner at (x, y): two folds and a wavy edge at the right."""
+    edge = ''.join(f' q{5 if i % 2 else -5} {h / 8:.1f} 0 {h / 4:.1f}' for i in range(4))
+    s.path(f'M{x} {y} H{x + w}{edge} H{x} Z', fill='#fffaf0', stroke=DARK, width=2.2)
+    for part in (1 / 3, 2 / 3):
+        s.line(round(x + w * part, 1), y + 3, round(x + w * part, 1), y + h - 3, '#e2d3b2', 2)
+    if words:
+        s.text(x + w / 2, y + h / 2 + size * .35, words, size=size, bold=True)
