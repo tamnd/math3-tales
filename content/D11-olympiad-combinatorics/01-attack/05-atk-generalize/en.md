@@ -5,17 +5,17 @@ quote: "I rolled the first volume in. My cat brought numbers sixty to ninety."
 by: "The postman, sitting down"
 ---
 
-It took four people to roll the first volume of the encyclopedia into the last hall, because it was a metre thick. It went from "a" to "aardvark". Talbrisk had ordered it for the arcade, and he had chosen this one among many because the seller had promised him that it would never end. Now the postman was to bring another volume each week, and he looked at the calendar as if it had done something to him. On the wall hung a shelf of two metres, and under it a card.
+It took the postman and three helpers to roll the first volume of the encyclopedia into the last hall, because it was a metre thick. It went from "a" to "aardvark". Talbrisk had ordered it for the arcade, and he had chosen this one among many because the seller had promised him that it would never end. From now on the postman was to bring another volume each week, and he looked at the calendar as if it had done something to him. On the wall hung a shelf of two metres, and under it a card.
 
 *The first volume is 1 metre thick, the second a quarter of a metre, the third a ninth, and volume number n is 1/n² metre thick. They stand side by side on a shelf of 2 metres. There is no last volume. Will one come some day for which there is no room?*
 
-![Figure 1. The shelf of two metres, and the first four volumes on their way to it.](figs/01-en.svg)
+![Figure 1. The shelf of two metres, and the first four volumes. The postman will need four weeks for them.](figs/01-en.svg)
 
 Make a shelf of paper, 20 centimetres long, and cut strips for it. The first is 10 centimetres wide, and then come $2.5$, $1.1$, $0.6$ and $0.4$. Lay them side by side. How many do you need until you dare to say what will happen?
 
 ## So far they fit
 
-Oliver added up the volumes. Since $1+\tfrac14=1.25$ and $1.25+\tfrac19\approx1.361$, he had his first three lines at once, and then he went on for a good while.
+Oliver added up the volumes. Since $1+\tfrac14=1.25$ and $1.25+\tfrac19\approx1.361$, he had his first three columns at once, and then he went on for a good while.
 
 | Volumes | 1 | 2 | 3 | 4 | 5 | 10 | 100 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -40,7 +40,9 @@ Well, how much is it? The claim says "something". That can be a metre, and it ca
 
 ## Alice claims more
 
-If the word "something" is too little, one has to say how much. Alice looked along the last line of the table: $1$, $0.75$, $0.639$, $0.576$, $0.536$. She was looking for simple numbers that stay below these, and she tried the simplest that she could think of: $1$, $\tfrac12$, $\tfrac13$, $\tfrac14$, $\tfrac15$.
+If the word "something" is too little, you have to say how much. Alice first tried one fixed measure: *at least a third of a metre is free.* The table gives no reason against it. But the step breaks again. If just a third is free, the next volume takes some of it, and less than a third is left. A claim that never gives anything away cannot pay for the next volume.
+
+So she needed measures that get smaller. She looked along the last line of the table: $1$, $0.75$, $0.639$, $0.576$, $0.536$. None of these numbers may be less than what she claims, and she tried the simplest row that she could think of: $1$, $\tfrac12$, $\tfrac13$, $\tfrac14$, $\tfrac15$.
 
 *After volume number $n$ at least $1/n$ metre is free.*
 
@@ -83,24 +85,24 @@ After the first volume the claim is right, since one metre is free. From each vo
 |     And left some room for tea.
 :::
 
-One can see the whole matter on the shelf itself. Alice made chalk marks on it, at $1$, at $\tfrac12$, at $\tfrac13$, at $\tfrac14$ of a metre from the right end, and so on. Up to the first mark and between two marks there are rooms, and each room is for one volume. The first volume fills its room exactly, and every other one is thinner than its room. All the marks are to the left of the end of the shelf, however many she makes. So there is a place for every volume, although there is no last one, and if one pushes them together they need even less.
+You can see all this on the shelf itself. Alice measured from the right end, and made chalk marks at $1$, $\tfrac12$, $\tfrac13$, $\tfrac14$ of a metre from there, and so on. Between two neighbouring marks there is a room for one volume, and the first room goes from the left end to the first mark. The first volume fills its room exactly, and every other one is thinner than its room. However many marks she makes, none of them comes to the right end. So there is a place for every volume, although there is no last one, and if you push them together they need even less.
 
-![Figure 5. The chalk marks divide the shelf into rooms. Each volume stands in its own room, and only the first one fills it.](figs/05-en.svg)
+![Figure 5. The chalk marks divide the shelf into rooms. Under a mark stands how far it is from the right end, in metres. Only the first volume fills its room. The last ones are too thin for a number.](figs/05-en.svg)
 
 ## Why more can be easier
 
-In an induction step one has to show the claim for the next case, but one may *use* it for the case before. Who claims more has more to show. But such a person also has more in hand. With "something" in hand Alice could do nothing. With "a quarter of a metre" she could measure.
+In an induction step you have to show the claim for the next case, but you may *use* it for the case before. If you claim more, you have more to show, and you also have more to use. Alice could not subtract a book from "something". From "a quarter of a metre" she could.
 
-So when a step fails, ask what you would have needed to know, and put that into the claim. This is called **strengthening the claim**. A second way is to say the claim for more things than one was asked about. We did it with the hoop in Section 1.2, without giving it a name.
+So when a step fails, ask what you would have needed to know, and put that into the claim. This is called **strengthening the claim**. A second way is to say the claim for more things than you were asked about. We did it with the hoop in Section 1.2, without giving it a name.
 
-| What one is asked | What one claims | Why the step then works |
+| What you are asked | What you claim | Why the step then works |
 |---|---|---|
-| There is always something free on the shelf | At least $1/n$ metre is free | One can compare it with the next volume |
-| The parts for all strings between ten pegs | The parts for any strings, if no three go through one point: one, plus the strings, plus the crossings | One can add a single string, and the half-finished board is a case too |
+| There is always something free on the shelf | At least $1/n$ metre is free | You can compare it with the next volume |
+| How many parts do all strings between ten pegs give? | Any strings, no three through one point, give one part, plus one for each string and each crossing | You can add a single string, and the half-finished hoop is a case too |
 
-One recognises the place by a step that breaks although all examples are fine. Then try to say what is missing in the claim: how much, how many, where.
+If all examples are fine and the step still breaks, try to say what is missing in the claim: how much, how many, where.
 
-But one can claim too much. Talbrisk, who wanted to save wood, asked for a shelf of a metre and a half. Six volumes need $1.491$ metres and fit. Then $9$ millimetres are free, and the seventh volume is $20$ millimetres thick. So a larger claim has to be tried on the first few cases before one gives an afternoon to it. And for the cheaper encyclopedia no claim of this kind helps, because there the small claim is false already. What is false does not become true by saying more.
+But you can claim too much. Talbrisk, who wanted to save wood, asked for a shelf of a metre and a half. This too is a larger claim, because books that fit on the shorter shelf also fit on the longer one. Six volumes need $1.491$ metres and fit. Then $9$ millimetres are free, and the seventh volume is $20$ millimetres thick. So a larger claim has to be tried on the first few cases before you give an afternoon to it. And for the cheaper encyclopedia no claim of this kind helps, because there the small claim is false already.
 
 Volume 100 was delivered later in a letter. It is a tenth of a millimetre thick, so it has one sheet, and on it stands: "See volume 1."
 
@@ -143,12 +145,12 @@ Read $2-\tfrac1n$ as "the whole shelf without the piece that must stay free". Th
 3. A third encyclopedia has volumes of $\tfrac12$, $\tfrac14$, $\tfrac18$, $\tfrac1{16}$ metre and so on, each half as thick as the one before. The shelf is one metre long. What claim works here?
 
 ::: {.answers}
-**Answers.** 1. It may take $\tfrac19-\tfrac1{10}=\tfrac1{90}$ of a metre, about $11.1$ millimetres. It takes $\tfrac1{100}$, which is $10$ millimetres. 2. Yes. After two volumes $1.75-1.25=0.5$ metres are free, and this is exactly $\tfrac12$. The step is the same as before, because it does not ask how long the shelf is. After the first volume only $0.75$ metres are free, so the claim would be false there, and one has to begin with the second. 3. After each volume exactly as much is free as this volume is thick. After the first it is $\tfrac12$. The next volume takes half of what is free and leaves the other half, which is as much as it is thick itself. So there is always something free.
+**Answers.** 1. It may take $\tfrac19-\tfrac1{10}=\tfrac1{90}$ of a metre, about $11.1$ millimetres. It takes $\tfrac1{100}$, which is $10$ millimetres. 2. Yes. After two volumes $1.75-1.25=0.5$ metres are free, and this is exactly $\tfrac12$. The step is the same as before, because it does not ask how long the shelf is. After the first volume only $0.75$ metres are free, so the claim would be false there, and you have to begin with the second. 3. After each volume exactly as much is free as this volume is thick. After the first it is $\tfrac12$. The next volume takes half of what is free and leaves the other half, which is as much as it is thick itself. So there is always something free.
 :::
 
 ## History notes
 
-**The sum that waited for Euler.** How much room does the whole encyclopedia need? Jacob Bernoulli could show that the sum $1+\tfrac14+\tfrac19+\dots$ comes to a limit, and that this limit is less than $2$. But he could not say which number it is, and others tried without success. In 1735 Leonhard Euler found it: $\pi^2:6$, which is about $1.645$. So the number of the circle, of all numbers, says how long a shelf has to be. On ours about $35$ centimetres will stay free for ever.
+**The sum that waited for Euler.** How much room does the whole encyclopedia need? Jacob Bernoulli could show that the sum $1+\tfrac14+\tfrac19+\dots$ comes to a limit, and that this limit is less than $2$. But he could not say which number it is, and others tried without success. In 1735 Leonhard Euler found it: $\pi^2/6$, which is about $1.645$. So the number of the circle, of all numbers, says how long a shelf has to be. On ours about $35$ centimetres will stay free for ever.
 
 *Source: [MacTutor, Jacob Bernoulli](https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/) and [MacTutor, Leonhard Euler](https://mathshistory.st-andrews.ac.uk/Biographies/Euler/); the last sentence is our own sum.*
 

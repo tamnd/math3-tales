@@ -7,7 +7,7 @@ WOOD = '#b08a5b'
 TEXT = {
     'en': dict(
         metres='metres', ours='the encyclopedia of Talbrisk', poor='the cheaper encyclopedia', free='free', out='sticks out', volume='volume', after='after volume number', left='metres free',
-        real='what is free', claim='what Alice claims: 1/n', zoom='the right half, larger', end='end of the shelf', may='it may take 5 cm', takes='it takes 4 cm', must='20 cm must stay free', least='at least 25 cm are free',
+        real='what is free', claim='what Alice claims: 1/n', zoom='the right half, larger', end='right end', may='it may take 5 cm', takes='it takes 4 cm', must='20 cm must stay free', least='at least 25 cm are free',
         road=[('So far', 'a hundred volumes fit'), ('Thinner', 'true of both encyclopedias'), ('Something is free', 'perhaps only a hair'), ('At least 1/n', 'a claim with a measure'),
               ('May take, takes', '5 cm of room, a book of 4'), ('Too much', 'the shelf of 1.5 metres')],
         titles=['An empty shelf with marks at 0, 1 and 2 metres. Below it roll four volumes, the first is very thick, and the postman walks behind them',
@@ -18,15 +18,15 @@ TEXT = {
                 'Six boxes: so far, thinner, something is free, at least 1/n, may take and takes, too much']),
     'vi': dict(
         metres='mét', ours='bộ sách của ông Talbrisk', poor='bộ sách rẻ tiền', free='còn trống', out='thò ra', volume='tập', after='sau tập thứ', left='số mét còn trống',
-        real='khoảng còn trống', claim='khẳng định của Alice: 1/n', zoom='nửa bên phải, vẽ to hơn', end='đầu kệ', may='được phép chiếm 5 cm', takes='thật ra chiếm 4 cm', must='20 cm phải để trống', least='còn trống ít nhất 25 cm',
-        road=[('Tới giờ', 'một trăm tập vẫn vừa'), ('Mỏng dần', 'bộ sách nào cũng thế'), ('Còn một khoảng', 'có khi chỉ một sợi tóc'), ('Ít nhất 1/n', 'khẳng định có số đo'),
-              ('Được phép, thật ra', 'chỗ 5 phân, sách 4 phân'), ('Đòi quá tay', 'cái kệ một mét rưỡi')],
+        real='khoảng còn trống', claim='khẳng định của Alice: 1/n', zoom='nửa bên phải, vẽ to hơn', end='mép phải', may='được phép chiếm 5 cm', takes='thật ra chiếm 4 cm', must='20 cm phải để trống', least='còn trống ít nhất 25 cm',
+        road=[('Đến giờ', 'một trăm tập vẫn vừa'), ('Mỏng dần', 'bộ sách nào cũng thế'), ('Còn một khoảng', 'có khi chỉ một sợi tóc'), ('Ít nhất 1/n', 'khẳng định có số đo'),
+              ('Được phép, thật ra', 'chỗ 5 cm, sách 4 cm'), ('Đòi quá tay', 'cái kệ một mét rưỡi')],
         titles=['Cái kệ trống có vạch 0, 1 và 2 mét. Bên dưới là bốn tập sách, tập đầu rất dày, bác đưa thư đi phía sau',
-                'Hai cái kệ dài hai mét. Kệ trên có năm tập và còn trống nhiều. Kệ dưới, tập thứ tư thò ra khỏi đầu kệ',
+                'Hai cái kệ dài hai mét. Kệ trên có năm tập và còn trống nhiều. Kệ dưới, tập thứ tư thò ra khỏi mép phải của kệ',
                 'Hai hàng chấm cho một đến mười tập. Chấm xanh chỉ khoảng còn trống không lần nào nằm dưới chấm cam chỉ 1/n',
                 'Đoạn cuối của kệ. Sau tập 4 còn 25 xăng-ti-mét. Tập năm dày 4, đứng trong chỗ rộng 5, và còn 20 để trống',
-                'Cái kệ với các vạch phấn cách đầu bên phải 1, 1/2, 1/3, 1/4, 1/5 và 1/6 mét. Bên dưới vẽ to nửa bên phải. Trong mỗi phòng có một tập sách không chiếm hết phòng',
-                'Sáu ô: tới giờ, mỏng dần, còn một khoảng, ít nhất 1/n, được phép và thật ra, đòi quá tay']),
+                'Cái kệ với các vạch phấn cách mép phải của kệ 1, 1/2, 1/3, 1/4, 1/5 và 1/6 mét. Bên dưới vẽ to nửa bên phải. Trong mỗi phòng có một tập sách không chiếm hết phòng',
+                'Sáu ô: đến giờ, mỏng dần, còn một khoảng, ít nhất 1/n, được phép và thật ra, đòi quá tay']),
 }
 COLOURS = ('#7d3b46', '#2f6f8f', '#c79a2b', '#4d7c5a', '#6b5b8c', '#b8501e', '#8a7a55')
 

@@ -25,6 +25,7 @@ if __name__ == '__main__':
     total = F(0)
     for n in range(1, 301):
         total += F(1, n * n)
+        assert SHELF - total > F(1, 3)  # the claim with one fixed measure, it is right and does not carry the step
         assert SHELF - total >= F(1, n) and (SHELF - total == F(1, n)) == (n == 1)
         if n > 1:
             assert may(n) == F(1, n * (n - 1)) > F(1, n * n)
