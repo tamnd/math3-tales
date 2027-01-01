@@ -2,7 +2,8 @@
 
 if __name__ == '__main__':
     prints, each = 7, 5
-    assert prints + each == 12 and divmod(12, each) == (2, 2) and prints - 3 == 4
+    # Oliver counts one print two times: his number is forty, and five grains are left over
+    assert (prints + 1) * each == 40 and 40 - prints * each == 5
     pairs, alone = divmod(prints, 2)
     assert (pairs, alone) == (3, 1) and pairs * 10 + alone * each == prints * each == 35
     # why an odd number of fives ends in 5
