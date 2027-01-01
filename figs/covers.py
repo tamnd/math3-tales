@@ -117,6 +117,7 @@ def scene_s2(colour):
         b += [f'<rect x="{x - 3}" y="1232" width="76" height="10" fill="{RED}"/>', f'<rect x="{x - 4}" y="1262" width="78" height="22" rx="4" fill="#3b6fb0" stroke="{INK}" stroke-width="2"/>']
     b += [f'<rect x="{808 + 38 * j}" y="1206" width="9" height="132" rx="4" fill="#a9b86a" stroke="{INK}" stroke-width="1.5"/>' for j in range(5)]
     b.append(cat(600, 1334, 2.0))
+    return b
 
 
 def scene_s3(colour):
