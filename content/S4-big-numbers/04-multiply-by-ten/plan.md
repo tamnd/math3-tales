@@ -45,5 +45,6 @@ The guest is Yola, who makes the peppermints behind the door at step 200. A roll
 ## 4.6 Workshop
 
 - The play: a table of rolls, tins and crates goes through the hatch, forwards and backwards. One guesses first.
-- The game for two: "What did the hatch do?" The thing to make: the cards for single, roll, tin and crate.
+- The game for two: "Who belongs to whom?" Sixteen number cards, and two belong together if the hatch makes one from the other. 45 and 4050 look like a family and are not.
+- The thing to make: a shop made of paper, 36 cards for single, roll, tin and crate. Chapters 5 and 6 use them again.
 - The door to Chapter 5: times 10 and times 20 are done. What does one do with times 24?
