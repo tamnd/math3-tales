@@ -7,11 +7,11 @@ by: "A brown hen, second nest from the door"
 
 Behind the school of Red Roof Village stands a long red roof on wooden posts. It has no walls. So every Friday you can see from far away that the Egg Market is open.
 
-People speak in low voices here, because the hens next door are asleep. Or they say that they are. And nobody puts an egg down just like that.
+People speak in low voices here, because the hens next door are asleep. Or they say that they are. And nobody here puts an egg down without a nest, because an egg can roll.
 
 ![An egg has got away. Where is it rolling to?](figs/01-en.svg)
 
-Oliver catches it, one step before Euclid. Euclid is a cat, and he only wanted to help.
+Oliver catches it, one step before Euclid. Euclid is a cat, and he only wanted to help. Alice wanted to help too, but she was laughing.
 
 "You see why everything here needs a nest," whispers old Pim. Pim looks after the hens. He knows each of them by name, and he always has some straw in his hair.
 
@@ -19,7 +19,7 @@ In the hen house he gives Oliver a small slate.
 
 "Four nests," he whispers. "Write down for the kitchen what is in them. One number has room on it, and no more."
 
-It is true. The slate is as big as a slice of bread. A second digit would fall off the edge.
+It is true. The slate is as small as a playing card, and the chalk is as thick as Oliver's thumb. A second digit would fall off the edge.
 
 So Oliver looks into the first nest. He writes a 2, and he runs.
 
@@ -33,13 +33,13 @@ Here come the eggs!
 
 ![Each cup has its egg. What is still in the basket?](figs/04-en.svg)
 
-"The slate says two," says Abel. "Who told it so?"
+Abel holds up the slate. "It says two. Who told it so?"
 
 "The first nest," says Oliver.
 
 And the other nests? Nobody had asked them. Eight cups are on the table, and four eggs have nowhere to sit.
 
-They take the eggs back to the hen house and lay them where they came from. This time the hens are out for a walk, and one can look into every nest.
+Luckily no egg is boiled yet. They take them all back to the hen house. Pim looks at each egg, and he knows whose it is. So each one goes back into its own nest. The hens are out for a walk now, and one can look into every nest.
 
 *Is it the same in each?*
 
@@ -49,25 +49,27 @@ Two, four, three, three. Those are too many numbers for a slate like this.
 
 Oliver holds the chalk in the air. What would *you* do?
 
-Alice looks at the full nest, and then at the poor one. She puts her hand into the straw, as softly as she can.
-
-![Which nest gives an egg away, and which one gets it?](figs/06-en.svg)
+Alice looks at the full nest, and then at the poor one. She puts her hand into the straw, as softly as she can, and one egg moves house.
 
 *Is it the same in each?*
 
 They look into the first nest, the second, the third and the last one. Now Oliver wipes the 2 away. He may write one number for all of them.
 
-![Look into each nest again. Is the slate right this time?](figs/07-en.svg)
+![Look into each nest again. Is the slate right this time?](figs/06-en.svg)
 
-Three and three and three and three is twelve. Abel puts out three cups for each nest. No egg stays in the basket, and no cup stays empty.
+Three and three and three and three is twelve. Abel puts out three cups for each nest, and the eggs come once more.
+
+![Is there an egg without a cup? Is there a cup without an egg?](figs/07-en.svg)
+
+No egg stays in the basket, and no cup stays empty.
 
 *When it is the same in each nest, one number is enough.*
 
 ::: {.verse}
 **Pim's Slate**
 
-| One nest had four and one had two,
-| so which of the numbers would tell you true?
+| One nest had four and one had two.
+| One number for both? It will not do!
 | We moved one egg, we looked once more,
 | and each of the nests had three, all four.
 | One little slate and one little three:
@@ -84,7 +86,7 @@ In the evening the eggs are in the kitchen. Pim goes past the nests once more.
 
 ## Now you
 
-Take four bowls and twelve spoons. If you do not have so many spoons, forks are good too. Lay them in as in the picture.
+Take four bowls and twelve spoons. If you do not have so many spoons, forks are good too. First put five into one bowl, then one, then two, then four.
 
 ![Is it the same in each?](figs/09-en.svg)
 
@@ -112,7 +114,7 @@ Groups with the same number in each are called **equal groups**. Now there are 4
 
 ## For the grown-up
 
-**The idea.** Multiplying will only work with equal groups, because there one number speaks for every group. So the first step is a look and not a calculation: is it the same in each? Alice moves an egg because the slate is so small. The number of all the eggs stays the same. In another story the groups may be unequal and stay so, and then one adds their numbers.
+**The idea.** Multiplying will only work with equal groups, because there one number speaks for every group. So the first step is a look and not a calculation: is it the same in each? Alice moves an egg because the slate is so small. The number of all the eggs stays the same. Sometimes the groups are unequal and one cannot move anything. Then one adds their numbers.
 
 **If it goes wrong.** Your child may look into one bowl and take its number for all of them, as Oliver does. Do not correct it. Point at another bowl and ask: "And this one?" In the first game three spoons must move at the least: two from the bowl with five, and one from the bowl with four. More moves are fine.
 
