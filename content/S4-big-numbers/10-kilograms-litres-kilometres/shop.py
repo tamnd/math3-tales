@@ -6,7 +6,6 @@ No function has words of a language in it. The writer gives the words. What a th
 # ruff: noqa: E501
 from math import cos, pi, radians, sin
 
-import kit
 from landing import CREAM, DARK, GOLD, INK, WOOD
 from landing import cloud as _cloud
 
@@ -242,11 +241,6 @@ def horse(x, y, k=1.0, look=1, colour='#8a5a3a'):
 
 
 DRIVER = ('dealer', dict(coat='#6f7f4f', hair='#4a3626', legs='#3b3a36'))
-
-
-def sitter(who, x, y, k=1.0, look=1, arm=None, drop=32):
-    """A person who sits: the lower part is hidden by the seat. (x, y) is the top of the seat. Draw it before the seat."""
-    return kit.person(who, x, y + drop * k, k, look, arm)
 
 
 def beet(x, y, k=1.0, up=True):
