@@ -1,258 +1,173 @@
 ---
-title: A Shelf Full of Machines
+title: Small Machines on a Shelf
+form: 2
+quote: "I did not fall over it. I was counting machines, and this one came sooner than I expected."
+by: "Professor Abel, from the floor of the passage"
 ---
 
-::: sofar
-**The story so far.** It is Friday evening, and tomorrow at noon the oil carrier comes. Four shelves have their number, and Number Eight has got back a word of its name. Then Forsolk remembered that there is something behind the last shelf. Brass plates, two rows and three columns. He says that five of them stand in front.
+May one add machines? Behind the humming door stood a whole shelf of them, and none was larger than a bread bin. Each had a funnel with two holes on top and three little drawers at the bottom. One put two numbers into the holes, the machine hummed, and then the drawers slid out, with a number in each.
+
+Alice took two of them down and called them $S$ and $T$. She put the pair $(1,2)$ into $S$, and the drawers said 1, 4, 6. She put the same pair into $T$, and the drawers said 2, 1 and $-1$. Each machine carried a plate on its back, a table with three rows and two columns:
+
+$$S=\begin{pmatrix}1&0\\2&1\\0&3\end{pmatrix},\qquad T=\begin{pmatrix}0&1\\1&0\\1&-1\end{pmatrix}$$
+
+The first column is the answer to $(1,0)$ and the second is the answer to $(0,1)$. The machines are linear, as in A1: the answer to a sum is the sum of the answers, and a multiple goes in and comes out as the same multiple. So the answer to $(1,2)$ is the first column and twice the second, and the drawers are right.
+
+![Figure 1. The shelf with the machines. Five of them have been tidied away. The sixth stands in the passage.](figs/01-en.svg)
+
+Forsolk was not at ease with this shelf. Lists can be put together, and recipes too, but a machine is no heap of anything. It *does* something. What should it mean to add one doing to another? And yet a customer had ordered "these two together". In case it was allowed, he had thought about the number for the door as well. The machines swallow pairs, which makes 2, and they give triples, which makes 3. So he had chalked a small 5 on the wood.
+
+Can machines be added, and if they can, is it a 5?
+
+## One pair for two machines
+
+Alice put $S$ and $T$ side by side. Whatever pair came, she gave it to both. Then she poured the drawers together, first to first, second to second and third to third: $(1,4,6)+(2,1,-1)=(3,5,5)$. In the end she turned a crate over the two machines, so that only the holes and the drawers could be seen. From outside it was one machine.
+
+![Figure 2. The same pair goes into both machines, and their answers are added. Whoever sees only the crate sees one machine, S + T.](figs/02-en.svg)
+
+This machine is $S+T$. And $3S$ is the machine that first does what $S$ does and then triples each drawer. In signs, for each pair $v$ and each number $c$:
+
+$$(S+T)v=Sv+Tv,\qquad (cS)v=c(Sv)$$
+
+Is the machine under the crate still linear? If $u+v$ goes in, then $Su+Sv$ and $Tu+Tv$ come out and are added, and in a sum one may change the places. So the same comes out as for $u$ and for $v$ alone, added. Multiples go the same way. And the plate of $S+T$ is the sum of the two plates, place by place, for its columns are again the answers to $(1,0)$ and $(0,1)$.
+
+| Pair | $S$ | $T$ | $S+T$ |
+|---|---|---|---|
+| $(1,0)$ | $(1,2,0)$ | $(0,1,1)$ | $(1,3,1)$ |
+| $(0,1)$ | $(0,1,3)$ | $(1,0,-1)$ | $(1,1,2)$ |
+| $(1,2)$ | $(1,4,6)$ | $(2,1,-1)$ | $(3,5,5)$ |
+
+Now somebody had to read out the card with the eight rules, and it was Oliver. But this time it went fast. Two machines are equal if they give the same answer to each pair. The answers are triples, and triples have obeyed the card since tale 1.2. So $(S+T)v=Sv+Tv=Tv+Sv=(T+S)v$, and the first rule holds for machines because it holds for triples. The other seven go like this one. There is even a machine $\mathbf 0$. It hums like the others, and its drawers always say 0, 0, 0. Forsolk had sent it for repair four times.
+
+So the linear machines that lead from a space $V$ to a space $W$ are vectors themselves, on a shelf of their own. This space is called $\operatorname{Hom}(V,W)$. The three letters are short for "homomorphism", which is a long word for a map that keeps sums and multiples.
+
+## Two answers and all the others
+
+On the workbench lay an order that nobody had been able to fill for three weeks. Wanted was a machine with only one drawer. To $(1,0)$ it should answer 2, to $(0,1)$ it should answer 5, and to $(1,1)$ it should answer 6.
+
+::: {.verse}
+**An Order for the Workshop**
+
+| "Two for the first, five for the next,
+|     For both together six."
+| The smiths were up all night, perplexed,
+|     With hammers, wire and bricks.
+|
+| They filed the wheels, they bent the tin,
+|     They hoped for help from heaven.
+| But put the two together in,
+|     And what comes out is seven.
 :::
 
-The first plate fell on Oliver's other foot.
+The third wish was one too many. Since $(1,1)=(1,0)+(0,1)$, a linear machine has no choice and must answer $2+5$. The same goes for each other pair: to $(3,2)$ it answers $3\cdot2+2\cdot5=16$, whether anybody has asked for it or not.
 
-It was as long as a loaf of bread, and heavier than it looked, like most things in the store. He sat down on the floor and read it, since he was down there already. There were three numbers above and three below.
+![Figure 3. Two answers are chosen, 2 and 5. All the others follow from them. At (1, 1) there is a 7.](figs/03-en.svg)
 
-$$\begin{bmatrix} 1 & 2 & 0 \\ 0 & -1 & 3 \end{bmatrix}$$
+But the first two wishes were free. Instead of 2 and 5 one could have ordered any two numbers, and there would have been a machine for them. This holds for each basis $v_1,\dots,v_n$ of each space $V$. Choose any answers $w_1,\dots,w_n$ you like in $W$. Each $v$ is a combination $a_1v_1+\dots+a_nv_n$ in exactly one way, so the answer can only be $a_1w_1+\dots+a_nw_n$. And this rule really gives a linear machine, because the amounts of a sum are the sums of the amounts. So **a linear machine knows nothing but its answers on a basis, and these one may choose at will**.
 
-"We had these in the summer," he said. "A box of numbers is a machine."
+## The one in the passage
 
-"This one is the inside of a machine," said Forsolk from his place. "The outside is on your left. Mind the levers."
+Now for the number on the door. Forsolk had already laid out a basis. It was a row of small machines, and on the plate of each there was a single 1 and otherwise 0. He had put five of them on the shelf, as $2+3$ demands. There was a sixth one of the same kind left over. It had no place in the count, and so it stood in the passage, where by now everybody had fallen over it, the professor twice.
 
-On the left stood an iron frame. It had three levers at the bottom and two hands at the top, one above the other, and each hand had its own dial. Between them there was a slot. Alice held the lamp, and Oliver pushed the plate in until something clicked.
+Oliver rubbed his shin. "It is six," he said. "One for each place on the plate." Alice had some practice with Oliver's numbers, and she began to look for the mistake. She looked for some time. She did not find it, for there was none, but on the way she found the reason.
 
-"Now the first lever," said Alice. "One notch."
+![Figure 4. The six small machines and their plates. Each leads one hole to one drawer. The one at the bottom right is the one from the passage.](figs/04-en.svg)
 
-The upper hand moved on by one. The lower hand did not care. Oliver put the lever back and tried the second one. The upper hand moved on by two, and the lower one went back by one. With the third lever only the lower hand moved, and it moved by three.
+The small machine $E_{ij}$ takes the number from hole $j$ and puts it into drawer $i$. The other hole it ignores, and the other drawers stay at 0. If one mixes the six, with any amounts, each amount stands alone in its own place on the plate. So each plate can be mixed, and in exactly one way: the amounts are its entries. For instance,
 
-"So each column is a lever," said Alice. "And each row is a hand. One can read off beforehand what it'll do." She pushed the first and the second lever together, and the hands stood at three and at minus one. "And if one pushes two levers, one gets what the one does and what the other does, added up."
+$$S=1E_{11}+2E_{21}+1E_{22}+3E_{32}.$$
 
-![Figure 1. The frame with a plate in its slot. The second column says what the second lever does: two forwards above, and one back below.](figs/6-stand.svg)
+Without the one from the passage, $E_{32}$, this does not work. Whatever one mixes from the other five, the number from the second hole never gets to the third drawer, and $S$ wants three times $E_{32}$. So the six are a basis, and 5 is too few.
 
-## Is it a shelf at all?
+And why a product and not a sum? A machine is fixed by its answers to the 2 members of a basis of $V$, and each answer needs 3 numbers. That makes three numbers, twice:
 
-There were about two hundred plates. They leaned against the wall in the dark like people who are waiting for a train.
+$$\dim\operatorname{Hom}(V,W)=\dim V\cdot\dim W=2\cdot3=6$$
 
-"First question," said Alice. "With which numbers does it count?"
+The 5 is no nonsense, by the way. It belongs on a shelf with slips on which a pair *and* a triple are written, one behind the other. But a machine is not a pair with a triple. For each hole it has something to say about each drawer.
 
-"Plain ones," said Forsolk. "With halves, too. I've got one with two sevenths. Nobody asks for it."
+Where there are two microphones and three loudspeakers, such a machine stands on a table and has six knobs. The singer sings into microphone 1, the trumpet blows into microphone 2. The knob in row $i$ and column $j$ says how much of microphone $j$ is to be heard from loudspeaker $i$. Sound engineers call this a matrix mixer. Who turns only one knob up to 1 has a small machine $E_{ij}$, and each other setting is a mixture of these six.
 
-"Second question. The ten laws."
+![Figure 5. The machine S as a mixing desk. The trumpet is three times as loud in loudspeaker 3, and the singer is not heard there at all.](figs/05-en.svg)
 
-"There's a *yes* there already," said Forsolk. "Since Tuesday."
+On the clock with two hours a knob has only the settings 0 and 1. An operator on pairs has $2\cdot2=4$ knobs there, and so there are exactly $2^4=16$ operators.
 
-That was true. On Tuesday, in the dark, they had felt six numbers on each plate with a finger, and one can add numbers place by place. But on Tuesday they had not known that these were machines. What is the sum of two *machines*? In the summer the machines had been those who did something to others.
+## Too few small ones
 
-Oliver looked into the frame. "There's another slot," he said.
+The professor sat on the floor anyway, and from there he asked what happens if the basis of $V$ has no end. Take machines that swallow a recipe and have one drawer. A basis of the recipes is $1,x,x^2,x^3$ and so on, and a machine may answer to these whatever it likes. So each endless list of numbers is a machine, and each machine is an endless list.
 
-It was right behind the first one. He put a second plate in it, and now both of them pulled at the same hands. When he pushed a lever, each hand moved by what the one plate wanted and by what the other plate wanted.
+| Machine | $1$ | $x$ | $x^2$ | $x^3$ | and so on |
+|---|---|---|---|---|---|
+| small machine $E_2$ | 0 | 0 | 1 | 0 | only zeros |
+| put 0 for $x$ | 1 | 0 | 0 | 0 | only zeros |
+| put 1 for $x$ | 1 | 1 | 1 | 1 | only ones |
+| slope at 1 | 0 | 1 | 2 | 3 | 4, 5, 6, ... |
 
-$$\begin{bmatrix} 1 & 2 & 0 \\ 0 & -1 & 3 \end{bmatrix} + \begin{bmatrix} 0 & 1 & 1 \\ 2 & 1 & -1 \end{bmatrix} = \begin{bmatrix} 1 & 3 & 1 \\ 2 & 0 & 2 \end{bmatrix}$$
+The small machine $E_k$ answers 1 to $x^k$ and 0 to all other powers. There is one for each jar. But from finitely many of them one gets only lists that end in zeros. To put 1 for $x$ is about the simplest thing that one can do with a recipe, and already this machine cannot be mixed. Oliver knew the list 1, 1, 1 and so on. He had carried 43 jars for it.
 
-"That's a plate too," said Oliver. "One could engrave it. Then one would need only one slot."
+![Figure 6. The machine "put 1 for x" answers 1 to each power. Each mixture of small machines answers 0 from some place on.](figs/06-en.svg)
 
-Beside each slot there was a small wheel, and on it one could set how strongly the plate should pull: twice, half, minus once. So one could stretch a machine as well. "And nought?" asked Alice. "There has to be one that does nothing."
+So the small machines are a basis only as long as the basis of $V$ is finite, and only then is the size a product.
 
-"There is," said Forsolk. "It's quite blank. I eat my bread off it."
+## The road so far
 
-So the *yes* could stay where it was. But Alice went on looking at the shelf.
+![Figure 7. The road of this tale. The sixth machine is now on the shelf.](figs/07-en.svg)
 
-"In the summer the arrows lay there, and the machines came and did something to them," she said. "And now the machines are lying there themselves. As if they were arrows."
+::: {.verse}
+**Six on the Door**
 
-"Does it bother them?" asked Professor Abel.
+| Each small one knows one thing to do:
+|     One hole and then one drawer.
+| With three such drawers and holes but two
+|     It's six upon the door.
+|
+| Take some of this and some of that,
+|     And leave the others out:
+| There's no machine, or tall or flat,
+|     That cannot come about.
+:::
 
-"No," said Alice. "They don't notice."
-
-## Forsolk's five
-
-"The third question, then," said Forsolk, and one could hear that he had been looking forward to it. "I've thought about it. I've had time since the spring."
-
-He pulled a string. In the dark a drawer opened, and in it lay five plates, polished, on a cloth.
-
-"Two rows," he said. "So I need one plate for each row. Three columns, so I need one for each column. Two and three."
-
-On the first plate there were ones in the upper row and noughts in the lower one. On the second it was the other way round. Then came one with the first column full of ones, one with the second and one with the third. They were beautiful. Oliver put the upper row into one slot and the middle column into the other one.
-
-$$\begin{bmatrix} 1 & 1 & 1 \\ 0 & 0 & 0 \end{bmatrix} + \begin{bmatrix} 0 & 1 & 0 \\ 0 & 1 & 0 \end{bmatrix} = \begin{bmatrix} 1 & 2 & 1 \\ 0 & 1 & 0 \end{bmatrix}$$
-
-"It works," he said.
-
-"I'd like something quite small," said Alice. "The first lever moves the upper hand, by one. And that's all. The other five places are empty."
-
-"That should be no trouble," said Forsolk.
-
-Stop here for a moment and take a pencil. You have the two full rows and the three full columns, as many of each as you like, and you may also take them away. Can you make the plate with a single one in the corner?
-
-Oliver took the upper row. Now there were ones in all three places above. He took away the second column, and he took away the third.
-
-$$\begin{bmatrix} 1 & 0 & 0 \\ 0 & -1 & -1 \end{bmatrix}$$
-
-"Above it's right," he said. "But below there's rubbish now." So he added the lower row. The rubbish was gone, and in its place there was a one where no one had asked for it.
-
-$$\begin{bmatrix} 1 & 0 & 0 \\ 1 & 0 & 0 \end{bmatrix}$$
-
-He turned the wheels for a while longer. Then he stopped and looked at the plate, and then into the drawer, and then at the plate again.
-
-"I know this one," he said. "It's *in* there. It's the first column."
-
-Nobody said anything.
-
-"I've made it from the other four. Upper row and lower row, that's all six places. The three columns, that's all six places too. If I take away two columns from the two rows, the third one is left over." He scratched his head. "I'm sorry, Forsolk. They aren't five. They're four and a guest."
-
-Forsolk took off his hat, looked into it and put it on again. "So I've got one too many," he said slowly.
-
-"And too few at the same time," said Alice. "Because he can't make the corner."
-
-![Figure 2. Forsolk's five. The two rows together are the full plate, and so are the three columns. So one of the five is a double, and still they never make a single one in a corner.](figs/6-five.svg)
-
-## Who has to do with whom?
-
-It was after ten. Euclid had lain down on the blank plate, because there were crumbs on it. Oliver did not turn the wheels any more. He sat in front of the frame and pushed the levers up and down without a plate, so that nothing at all happened.
-
-"Why doesn't it work?" he said. "A row and a column, that sounds so sensible. But a full row is the upper hand with *all* the levers. And a full column is a lever with *both* hands. He's only got plates for whole families. If the first lever does more than the second one to the upper hand, then it does just as much more to the lower hand. His plates can't tell the hands apart."
-
-"What would you like to have, then?" asked Alice.
-
-"One lever and one hand, and nobody else in the room." He let go of the levers. "The upper hand can have something to do with each of the three. And the lower one also, with each of the three, and the upper one mustn't mind. So there are three, and then three again. It isn't how many levers and hands there are. It's how many *pairs*!"
-
-He jumped up. He had found six plain plates in no time, now that he knew what he was looking for. Each had a single one on it and otherwise noughts. He laid them on the floor, in two rows and three columns, and they looked like a large plate made of small ones.
-
-"Now make me the one that fell on your foot," said Alice.
-
-"Once the top left one," said Oliver. "Twice the one next to it. The top right one I don't need. Below, once the middle one, but backwards. And three times the last one." He did not even look up. "I'm only reading it out."
-
-"Is there another way?"
-
-"No. Each place has only one plate that can do anything about it. If I take too much of one, no other can put it right." He held up six fingers, for which he needed both hands. "Nothing missing, nothing double. Six."
-
-![Figure 3. The six plain plates. Each joins one lever to one hand. The plate that fell on Oliver's foot is 1 of the first, 2 of the second, minus 1 of the fifth and 3 of the sixth.](figs/6-six.svg)
-
-"Two and three," said Forsolk. "And all the time it wanted to be *times*." He took his pencil and wrote a six in the fourth column. He pressed so hard that one could feel it on the back. Then he put his five polished plates back on their cloth. "They'll do for guests," he said.
-
-## The box that was screwed shut
-
-Behind the plates there was one more thing. It was a small box with two levers and one hand. It had no slot, and it was screwed shut all round.
-
-"Does it belong here?" asked Oliver. "I'll get a screwdriver."
-
-"We don't need one," said Alice. "One knows a machine by what it does. And one doesn't even have to try everything. If I know what it does with the first lever, and what it does with the second one, then I know the rest." She pushed. "First lever: two. Second lever: five. So its plate is only one row, *two, five*. And if I push both, it's seven. I don't have to look."
-
-"Six," said Oliver, who had looked.
-
-She put the levers back and pushed again. It was six. She pushed the second one first, and then the first one. Six.
-
-"Then it isn't one," she said, and she was almost angry with it. "Two and five and six! There's no such plate. What both levers do has to be what the one does and what the other does. It doesn't keep to the rule, so it can't be on the shelf."
-
-"May I?" said somebody.
-
-It was Dunmirra. She stood at the edge of the light and had perhaps been standing there for some time. She had been very quiet since the evening. She knelt down, shut her eyes, laid two fingers on the box and let Alice push the levers.
-
-"It wants to go on," she said. "It's running into something." She felt along the slit under the hand, and then she took a pair of tongs from her apron, and pulled. It was a nail. Somebody had once knocked it in, exactly at six.
-
-Alice pushed both levers. Seven.
-
-"There you are," said Dunmirra to the box, and it was the friendliest thing that they had heard from her so far.
-
-![Figure 4. The box with two levers. Two and five, and both together six: no plate does that. Behind the hand there was a nail.](figs/6-box.svg)
+Oliver was allowed to paint the 6 on the door himself, and he took his time over it. On the way back he passed a door that he had passed in the morning. In the morning a card with a 2 had hung there. Now it was a 1, and nobody had carried anything out. Can a space shrink over lunch?
 
 ## The mathematical secret
 
-Let $V$ and $W$ be two spaces that count with the same field $F$. The linear maps from $V$ to $W$ can be added and stretched:
+> Let $V$ and $W$ be vector spaces over the same field $F$.
+>
+> **Linear map:** a map $T\colon V\to W$ with $T(u+v)=Tu+Tv$ and $T(cv)=c(Tv)$.
+>
+> **The space $\operatorname{Hom}(V,W)$:** all linear maps from $V$ to $W$, with $(S+T)v=Sv+Tv$ and $(cT)v=c(Tv)$. It is a vector space over $F$.
+>
+> **Theorem.** If $v_1,\dots,v_n$ is a basis of $V$ and $w_1,\dots,w_n$ are any vectors of $W$, then there is exactly one linear map $T$ with $Tv_j=w_j$ for all $j$. The same holds for an infinite basis, with one $w$ for each member.
+>
+> **Dimension:** if $V$ and $W$ are finite-dimensional, then $\dim\operatorname{Hom}(V,W)=\dim V\cdot\dim W$. If $w_1,\dots,w_m$ is a basis of $W$, then the maps $E_{ij}$ are a basis, with $E_{ij}v_j=w_i$ and $E_{ij}v_k=\mathbf 0$ for $k\ne j$.
+>
+> **Warning:** $\operatorname{Hom}(F[x],F)$ is a copy of the space of all endless lists, and there the maps with a single 1 are not a basis.
 
-$$(S + T)v = Sv + Tv, \qquad (cT)v = c \cdot Tv.$$
+How to read the signs: $T\colon V\to W$ says where the machine takes its things from and where it puts them. In $E_{ij}$ the first number is the row, where something comes out, and the second is the column, where it went in. $F[x]$ is the space of all polynomials, which are called recipes in the store.
 
-With this they form a space themselves, and it is called $\operatorname{Hom}(V, W)$.
+## Alice's notebook
 
-A linear map is known as soon as one knows what it does to the vectors of a basis of $V$. Their images may be chosen freely, but then nothing else is free. If $T(1, 0) = 2$ and $T(0, 1) = 5$, then $T(1, 1) = 2 + 5 = 7$, and no linear map gives 6.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $S+T$ | Two machines under one crate | To calculate with machines as with lists |
+| $\operatorname{Hom}(V,W)$ | The humming shelf | To treat all machines from $V$ to $W$ as one space |
+| Free on a basis | 2 and 5 may be ordered, 6 may not | To make a machine from a few answers |
+| $E_{ij}$ | One hole, one drawer | To take a machine apart into its entries |
+| $\dim V\cdot\dim W$ | Six knobs for two microphones and three loudspeakers | To know how many numbers a machine needs |
 
-If $V$ has the dimension $n$ and $W$ has the dimension $m$, then there are $n$ images to choose, and each has $m$ coordinates. So
+## Think about it
 
-$$\dim \operatorname{Hom}(V, W) = m \cdot n.$$
+1. A linear machine with one drawer answers 3 to $(1,1)$ and 1 to $(1,-1)$. Is there such a machine for the usual numbers, and what does it answer to $(1,0)$ and to $(0,1)$?
+2. Of the 16 operators on pairs over the clock with two hours, how many can be undone?
+3. Dials 7 and 8 of Number Eight work with the operator $T=\begin{pmatrix}0&-1\\1&-1\end{pmatrix}$. Let $I$ be the operator that changes nothing. Why must $I,T,T^2,T^3,T^4$ be dependent? Show that already $I+T+T^2=\mathbf 0$.
 
-A basis is given by the plain maps $E_{ij}$. The map $E_{ij}$ sends the basis vector number $j$ of $V$ to the basis vector number $i$ of $W$, and it sends all the others to nought. So the plate from the beginning is
-
-$$\begin{bmatrix} 1 & 2 & 0 \\ 0 & -1 & 3 \end{bmatrix} = E_{11} + 2E_{12} - E_{22} + 3E_{23}.$$
-
-::: verse
-| Three levers below and two hands up above,
-| and each of the levers can give each a shove.
-| One plate for each pair, and the rest of it bare:
-| that's six, and there's nothing to add anywhere.
-
-*Scratched on the inside of the drawer with the five polished plates. The writing is Oliver's.*
+::: {.answers}
+**Answers.** 1. Yes. $(1,1)$ and $(1,-1)$ are a basis, and so the two answers may be chosen. Since $(1,0)$ is half of the sum of both, the answer is $\tfrac12(3+1)=2$. Since $(0,1)$ is half of the difference, the answer is $\tfrac12(3-1)=1$. 2. An operator can be undone if its two columns are a basis. For the first column there are 3 choices, all but $(0,0)$. The second must be neither $(0,0)$ nor the first, which leaves 2. So there are $3\cdot2=6$. 3. The operators on pairs are a space of dimension $2\cdot2=4$, and five vectors in it are never independent. We have $T^2=\begin{pmatrix}-1&1\\-1&0\end{pmatrix}$, and if one adds $T$ and $I$ to it, each place becomes 0.
 :::
 
-## Try it at home: who touched the table?
+## History notes
 
-Draw a table with three rows and three columns. Write any number in front of each row and any number above each column. In each of the nine places write the sum of the two. Then rub out the numbers at the edge. You have made a plate from full rows and full columns, as Forsolk did.
+**A letter for a whole table.** In 1867 Edmond Laguerre wrote a letter to Charles Hermite about calculating with linear systems. He took the table of the coefficients of such a system and wrote for it one single capital letter. Then he explained how to add, subtract and multiply these letters. He wanted to bring together things that had looked different until then, such as the complex numbers and the quaternions of Hamilton. Whoever writes $S+T$ for two tables with six numbers each does what stood in this letter.
 
-Now turn round, and let somebody change one of the nine numbers. You will find it. Take any four places that are the corners of a rectangle, and add them crosswise. If nobody has touched them, both sums are the same. Each rectangle in which they differ contains the false number, and each one in which they agree does not. This is also why Forsolk could never make a single one in a corner. Crosswise that would be one on the one side and nought on the other.
+**No pictures, please.** Olga Taussky-Todd, born in Austria, worked from 1943 to 1946 on the theory of flight at the National Physical Laboratory near London. There, she said, she learned a lot of matrix theory, and later it became the field for which she is best known. She had firm ideas about how one writes mathematics. One of her students reported that pictures were not allowed. For the size of a matrix he had to write "n-by-n" with words between the letters, and he and his own students still do so. This tale has broken the first rule seven times.
 
-::: {.play #plain-plates}
-![](figs/play-still.svg)
-
-**What can one make?** First you have only Forsolk's five plates, the full rows and the full columns. Later you get the six plain ones. Touch a plate to add it or to take it away, until the plate in the frame is like the one that is ordered. There are five jobs, and two of them cannot be done. If you think that you have found one of these, say so. *On paper: draw two rows and three columns, and write the numbers with a pencil that one can rub out.*
-:::
-
-## Puzzles
-
-1. Another frame has four levers and three hands. How many plates stand in front? How many would Forsolk have put there?
-2. A closed box has two levers and one hand. With the first lever it shows 3, and with the second one it shows −1. It has no nail in it. What does it show if one pushes the first lever by two notches and the second one by five?
-3. Which of these two plates can Forsolk make with his five, and how?
-
-$$\begin{bmatrix} 3 & 4 & 5 \\ 1 & 2 & 3 \end{bmatrix} \qquad \begin{bmatrix} 3 & 4 & 5 \\ 1 & 2 & 4 \end{bmatrix}$$
-
-::: answers
-**1.** There are 3 · 4 = 12. Forsolk would have put 3 + 4 = 7 there, and one of them would be a double. **2.** It shows 2 · 3 + 5 · (−1) = 1. **3.** He can make the first one: the upper row three times, the lower row once, the second column once and the third column twice. He cannot make the second one. Take the last two columns crosswise: 4 + 4 = 8, but 5 + 2 = 7.
-:::
-
-## Where the story is not quite true
-
-Six is two times three because both numbers come to an end. With the endless shelf of recipes this no longer works. Think of a box into which one puts a recipe, and which shows one number. To describe it, one must say what it does to each of the jars 1, *x*, *x*², *x*³ and so on. One may choose this number freely for each jar, and *all* of them may be different from nought. There is, for example, the box that shows 1 for each jar. It puts the number one in the place of *x*. But plain boxes look at one jar only, and from a handful of them one never gets a box that looks at all jars. So there the plain boxes are not a basis. The shelf of the boxes is far larger than the shelf of the recipes.
-
-## On the landing
-
-They found a use for the nail at once.
-
-At five to twelve somebody whistled in the wall. It was the tube that led up to the upper store. It coughed, and a rolled sheet of paper fell into the jug. The writing on it was thin and very upright, and it had been written in daylight. Oliver hung it up beside the form, and Alice held the lamp.
-
-*To the lower store. Corrected numbers for the shelf that we hold in common. Boards with one dial: 1. Boards with two dials: 2. Boards with three dials: 3. I must ask you once more not to write everything twice.*
-
-"And what have you got there, Forsolk?" asked Oliver.
-
-Forsolk did not have to look. "Two," he said. "Four. Six."
-
-"But they're the same boards?"
-
-"The same boards," said Forsolk. "I've counted them each year. He's counted them each year."
-
-Alice looked from the one sheet to the other. That very day she had proved that nobody can count a shelf differently. It had been such a good proof.
-
-She went to bed with her shoes on.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · A knob for each pair**
-
-In a theatre several sounds come in, and several loudspeakers stand in the room. Somebody has to say which sound goes to which loudspeaker, and how loud. For this there is the matrix mixer. In the manual of the program QLab it says that "the signal from each input can be sent to each output at an individually set level". One sees a table there, and at each place where a row and a column cross there is one level that can be set. With three inputs and two loudspeakers these are six, not five. Only the table lies on its side: there the rows are the inputs.
-
-*Source: Figure 53, QLab 5 Documentation, "Introduction to Audio".*
-:::
-
-::: card
-**In their own words · They have crept in everywhere**
-
-Emmy Noether came from a family of wholesale hardware dealers, at least on her father's side. When she began to study in Erlangen, women could only sit in on the courses, and each professor had to give permission. She is best known for her work in abstract algebra. It does not ask first what the things are, but which laws they keep. In 1931 she wrote in a letter to Helmut Hasse: "My methods are really methods of working and thinking; this is why they have crept in everywhere anonymously." Tonight they have crept in behind the last shelf.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Emmy Amalie Noether", MacTutor, University of St Andrews; AMMOC, The archive of quotations.*
-:::
-
-::: links
-**Next tale:** 1.7, *One Dial for Them, Two for Us*, in which two people count the same shelf, and both of them count well.
-
-**Look back:** A1 4.1, *The Laws of a World*, and tale 1.5, in which another storekeeper had one plate too many in front.
-
-**A postcard from the station P2** (Statistics): *"Dear Forsolk, our price list needs one number for each row and one for each column. We added them, and it was right everywhere except in one box. We weighed the box twice. Rows and columns are not everything. Edmund & Sons, Weights and Doubts Branch."*
-
-**In the Math3 Handbook:** A2, section 1.6, the definition `def:fld-hom-space`, the theorem `thm:fld-free-on-basis`, the proposition `prop:fld-dim-hom` and the pitfall `pit:fld-hom-infinite`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Abstract linear spaces" and "Olga Taussky-Todd", MacTutor, University of St Andrews.*
