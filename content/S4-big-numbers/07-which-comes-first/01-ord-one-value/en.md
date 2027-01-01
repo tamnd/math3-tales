@@ -66,10 +66,12 @@ Alice looks at the benches and at the window. She takes a deep breath for a long
 ::: {.verse}
 **Two Ways to Read**
 
-| Five cups travel loose, and the rest ride on trays.
-| The cook has one line, and he reads it two ways.
-| Begin with the plus, and you climb twice a day.
-| Begin with the times, and the cups find their way.
+| Five cups go loose, and twelve by tray.
+| The cook can read it either way.
+| The plus goes first? He climbs in vain,
+| and fifteen cups come down again.
+| The times goes first? Then all agree,
+| and seventeen can have their tea.
 :::
 
 ## Now you
