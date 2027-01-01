@@ -1,262 +1,191 @@
 ---
-title: The Third Side Is Never Longer
+title: The Hut in Between
+form: 2
+quote: "SHORT CUT. Hot soup. Kindly do not bring string."
+by: "Notice on an inn with runners"
 ---
 
-::: sofar
-**The story so far.** The last station lies under the snow, and the white patch lies on the map. The herders of the Upper Fields want to know before midsummer if there is water in it, and nobody may go in to look. Barsev, the mule driver, has brought all loads to the wrong roof, which is now called the First Hut. From here they must go to the Third Hut, but only when the fog has a hole.
+There is an inn in these mountains that stands on runners like a sledge, and its name is The Short Cut. The landlord had the sign painted first and looked for the right place afterwards. For eleven years he has been pulling the inn over the slope, because he wants to put it where the way through his dining room is shorter than the way past it.
+
+Sevlumma, the mapmaker of the mountains, draws a thing only after she has stood beside it. She had stood beside this inn many times and rubbed it out again each time. So she sent Alice and Oliver to ask the landlord where he meant to stay. He would stay, he said, as soon as the sign was true.
+
+This autumn he was trying the road from the well to the customs hut. Is there a place beside this road for which the sign is true? And if there is none, how can one know it without pulling an inn to every place in the country?
+
+## The length of a walk
+
+First one must know how long the road itself is. On Sevlumma's map the well is at $(1,2)$ and the customs hut at $(4,6)$. The first number counts the squares to the east, the second those to the north, and a square is a hundred metres wide. There minus here gives the walk $(3,4)$: three east, four north.
+
+Oliver said that this made seven. It does for somebody who goes east first and north afterwards. But a string from one end to the other cuts the corner. East and north stand at a right angle, and so Pythagoras knows the length: $\sqrt{3^2+4^2}=\sqrt{25}=5$.
+
+On a slope there is a third number. The walk from the pine to the quarry is $(-1,-2,1)$. On the flat map it is $\sqrt{1+4}=\sqrt5$ long. Then it goes up by $1$, again at a right angle, and Pythagoras is used a second time: $\sqrt{5+1}=\sqrt6$. Each new number has brought one more square under the root.
+
+![Figure 1. Pythagoras once for two numbers, and twice for three. With four numbers only the sum is left.](figs/01-en.svg)
+
+| The walk | The squares | The length |
+|---|---|---:|
+| From the well to the customs hut, $(3,4)$ | $9+16=25$ | $5$ |
+| From the pine to the quarry, $(-1,-2,1)$ | $1+4+1=6$ | about $2.449$ |
+| The loads of four mules, from Monday to Tuesday, $(1,-2,0,2)$ | $1+4+0+4=9$ | $3$ |
+
+In the last row nobody can draw a triangle. Four mules carried one sack more, two fewer, the same, and two more, and this change is a walk with four numbers. We simply go on in the same way, and *call* the result its length. For any list $\mathbf x$ this length is written $\lVert\mathbf x\rVert$ and is called the **norm** of $\mathbf x$. The word does not mean here that something is normal, or that anybody has to behave. It means a length.
+
+Squares have no minus sign, so the way back is as long as the way there. A walk that is stretched by $2$ is twice as long. And only the walk $(0,0,\dots,0)$, on which one stays where one is, has the length $0$. So far the number has the manners of a length. But there is one more thing that one expects of a length, and the landlord had been fighting against it for eleven years.
+
+## Three places for one inn
+
+The guest who eats at the inn goes from the well to the inn and from the inn to the customs hut. Alice calculated both parts for three places.
+
+| The inn at | To the inn | From the inn | Together |
+|---|---|---|---:|
+| $(4,2)$ | $(3,0)$, length $3$ | $(0,4)$, length $4$ | $7$ |
+| $(2,5)$ | $(1,3)$, length $\sqrt{10}\approx3.162$ | $(2,1)$, length $\sqrt5\approx2.236$ | about $5.398$ |
+| $(2.5,4)$ | $(1.5,2)$, length $2.5$ | $(1.5,2)$, length $2.5$ | $5$ |
+
+![Figure 2. The straight road and the ways through the inn at three places. The third inn stands on the road.](figs/02-en.svg)
+
+At the third place the inn stood exactly on the straight road. The way through the dining room was not shorter, but it was not longer either. The landlord was so moved that he served the soup without charge.
+
+::: {.verse}
+**The Short Cut**
+
+| The Short Cut Inn has runners on,
+|     It's pulled from hill to hill.
+| Eleven years it's looked for short,
+|     And it is looking still.
+|
+| They tried it near the eastern edge,
+|     They tried it in the west.
+| The string that went there for a soup
+|     Came off as second best.
+|
+| One day they stood it on the road,
+|     Exactly in between.
+| No shorter! But, for once, no worse:
+|     The proudest day they'd seen.
 :::
 
-On Tuesday the smoke lay down on the roofs and stayed there.
+Three places are not all places. Perhaps the right one is behind the next hill. To be sure for all of them at once, we need a reason.
 
-"No hole," said Sevlumma, and she shut the hatch. One went into the First Hut from above, like the soup into a jar. Down there it was warm, and there was a table, a stove and a wall of planks. Euclid had been outside for as long as it takes to put one paw into the snow and to think better of it.
+## Two shadows on the road
 
-"Then we mark the way today," said Sevlumma. "When the hole comes, we want to run and not to look for the hut."
+Take the inn at $(2,5)$, and think of the two parts of the way as two poles that lie on the snow. Now let light fall on them square to the straight road, and look at the shadows that they throw on the road. The first shadow begins at the well. It ends where the second begins, and the second ends at the customs hut. So the two shadows together are as long as the road. They are $3$ and $2$, and the road is $5$.
 
-Barsev put down a bundle beside the stove. They were poles, each taller than Oliver. "One pole at the end of each length," he said. "One can hear a man call over a hundred metres of fog. Not over two hundred. I have sixteen."
+![Figure 3. The light falls square to the road. The first pole is about 3.162 long and its shadow is 3. The second is about 2.236 long and its shadow is 2.](figs/03-en.svg)
 
-"And how many do we need?" asked Alice.
+In this light a shadow is never longer than its pole. The pole, its shadow and the piece between them make a triangle with a right angle, and Pythagoras says: pole squared is shadow squared plus piece squared. For the first pole this is $10=9+1$, and for the second $5=4+1$. The piece can be $0$, but its square cannot be less than $0$.
 
-Edmund had come over from his shed in order to see that nobody bent a pole. He pointed at the wall. There hung a table, printed, in a frame, with the name of his firm in gold.
+So the two poles together are at least as long as the two shadows, and the two shadows cover the road. The way through the inn is never shorter, wherever the inn may stand. If it stands behind the well, say at $(0.4,1.2)$, the first shadow runs backwards and is counted as $-1$. The second one is $6$, and $-1+6$ is $5$ again, but the guest walks $1+6=7$.
 
-| From | To | Straight, in lengths |
-|---|---|---|
-| First Hut | Second Hut | 7 |
-| Second Hut | Third Hut | 9 |
-| First Hut | Third Hut | 17 |
+When is the way not longer either? Each pole must lie in its own shadow, and no shadow may run backwards. Then the inn stands on the road, between the two ends. This is the proudest day of the poem, and there is no better one.
 
-"Seventeen," said Alice.
+## The shadow without the light
 
-"I have sixteen," said Barsev.
+For four mules there is no light and no snow. But the length of a shadow can be calculated. Multiply east by east and north by north, and add. This number is the **dot product** of A1 Chapter 1, and it is written with a dot. Then divide by the length of the road:
 
-Everybody looked at the bundle. It stayed as it was.
+$$\frac{(1,3)\cdot(3,4)}{5}=\frac{3+12}{5}=3,\qquad\frac{(2,1)\cdot(3,4)}{5}=\frac{6+4}{5}=2$$
 
-![Figure 1. In the First Hut. Sixteen poles stand by the stove, and the table on the wall asks for seventeen.](figs/2-table.svg)
+Why does this give the shadow? Square the numbers of a sum $\mathbf x+\mathbf y$, and in each place $x^2+2xy+y^2$ comes out. So
 
-## Sixteen, with the eyes shut
+$$\lVert\mathbf x+\mathbf y\rVert^2=\lVert\mathbf x\rVert^2+2\,\mathbf x\cdot\mathbf y+\lVert\mathbf y\rVert^2.$$
 
-"Order one more," said Oliver.
+At a right angle Pythagoras wants the middle part to be gone. Therefore **two walks stand at a right angle exactly when their dot product is $0$.** Now test the first shadow. It is $3$ of the $5$ squares of the road, so it is the walk $\frac35(3,4)=(1.8,2.4)$. From its end to the tip of the pole it is $(1,3)-(1.8,2.4)=(-0.8,0.6)$, and the dot product of this piece with the road is $-2.4+2.4=0$. The piece stands square to the road, as the light does.
 
-"With the next train," said Edmund. "In three weeks."
+![Figure 4. The first pole is its shadow plus a piece that stands square to the road.](figs/04-en.svg)
 
-"Then we go over the Second Hut," said Oliver. "First to second is seven, and second to third is nine. That's sixteen. That's *exactly* sixteen! We walk around by the second one, and we've enough." He was already at the bundle, and then he stopped, with a pole in each hand.
+The same sum works for any two lists $\mathbf x$ and $\mathbf y$, if $\mathbf y$ is not $\mathbf 0$. The shadow of $\mathbf x$ is the walk $t\,\mathbf y$ with $t=\mathbf x\cdot\mathbf y/\lVert\mathbf y\rVert^2$; for the first pole this was $15/25=\frac35$. The dot product of what is left with $\mathbf y$ is $\mathbf x\cdot\mathbf y-t\,\lVert\mathbf y\rVert^2=0$. So the shadow is not longer than the pole. Its length is $\mathbf x\cdot\mathbf y$ divided by $\lVert\mathbf y\rVert$, with a minus if it runs backwards, and if we multiply by $\lVert\mathbf y\rVert$, we can write
 
-"What is it?" asked Alice.
+$$\lvert\mathbf x\cdot\mathbf y\rvert\le\lVert\mathbf x\rVert\,\lVert\mathbf y\rVert.$$
 
-"Seventeen is the *straight* way," said Oliver slowly.
+It is the **Cauchy-Schwarz inequality**. We have used sums only and no picture, so it holds for four mules and for a thousand. Both sides are equal only when nothing is left beside the shadow, and then one list is a multiple of the other.
 
-"It says so there," said Edmund. "In print."
+With it the landlord's sorrow spreads to all lists. In the formula with the middle part, $2\,\mathbf x\cdot\mathbf y$ is at most $2\lVert\mathbf x\rVert\lVert\mathbf y\rVert$. So the left side is at most $(\lVert\mathbf x\rVert+\lVert\mathbf y\rVert)^2$, and $\lVert\mathbf x+\mathbf y\rVert\le\lVert\mathbf x\rVert+\lVert\mathbf y\rVert$. A detour is not shorter, in any number of directions. This is the **triangle inequality**, and now the norm has earned the name of a length.
 
-"So going round by the Second Hut is shorter than going straight." Oliver put the poles down. "No. No! If I've got a way that has sixteen, then the straight one can't have more. Straight is the least that there is. It has sixteen *at most*." He shut his eyes, and he held one hand over them as well. "I'm not even looking. I've never been at the Third Hut. I've never been *anywhere* here. And your table is wrong."
+## What the dot product also knows
 
-"It hangs there since my grandfather's day," said Edmund.
+A pole of length $1$ that is turned away from the road has a shorter and shorter shadow. The length of this shadow, with its sign, is the cosine of the angle.
 
-"Then it has been wrong since then."
+![Figure 5. One pole of length 1 at four angles, and its shadow on the road.](figs/05-en.svg)
 
-Sevlumma had been sharpening a pencil. She did not sharpen it any more.
+For longer poles one divides by both lengths. The two parts of the way through the inn, $(1,3)$ and $(2,1)$, have the dot product $5$, and the lengths multiply to $\sqrt{10}\cdot\sqrt5=\sqrt{50}\approx7.071$. The cosine is $5/7.071\approx0.707$, and the angle is 45°. By Cauchy-Schwarz the quotient lies between $-1$ and $1$ for any two lists that are not $\mathbf 0$. So changes of loads have an angle too. "One sack more for everybody", $(1,1,1,1)$, and "two mules give a sack each to the other two", $(1,1,-1,-1)$, have the dot product $1+1-1-1=0$. They stand at a right angle, though nobody has seen it.
 
-You know 7 and 9, and you have not been outside. Which numbers can stand in the third line of the table, and which cannot? There is a largest one. Is there also a smallest one? Try it before you read on.
+The inequality is also a promise. Suppose you hear only that the change of the four loads has the length $3$. How much can the total have changed? The total is the dot product with $(1,1,1,1)$, and this list has the length $\sqrt4=2$. So the answer is at most $2\cdot3=6$ sacks, and $6$ is reached when each mule gets $1.5$ sacks more.
 
-::: {.play #third-hut}
-![](figs/play-still.svg)
+![Figure 6. Three changes of length 3, and what they do to the total.](figs/06-en.svg)
 
-**Third hut.** The two ways are two rods, 7 and 9 long, with a hinge at the Second Hut. Turn the long rod and look at the red line, which is the straight way. There are four jobs. In one of them Edmund asks for something. On paper, use two pencils of different lengths. Hold two ends together, turn one of them, and measure between the free ends.
+The **distance** of two places is the length of the walk between them. Three rules hold for it in every $\mathbb R^n$, the collection of all lists with $n$ numbers.
+
+| Rule of distance | At the inn |
+|---|---|
+| It is never below $0$, and it is $0$ only from a place to itself | Who stays at the table saves his shoes |
+| There and back are equal | The guest walks home on the same string |
+| By way of a third place it is never shorter | The sign is not true |
+
+One more thing will be useful wherever we want to say "near". The square of each single number stands in the sum under the root. So no number of a walk is larger than its length, and two places that are near each other are near in each of their numbers.
+
+## The road so far
+
+![Figure 7. From the squares to the promise. The shadow is the step that does not need a drawing.](figs/07-en.svg)
+
+The landlord took the sign down, and under the name he painted a second line: *Not longer, on good days.* On the back of the old bill Professor Abel wrote:
+
+::: {.verse}
+**The Shadow and the Pole**
+
+| When light falls square, no pole can throw
+|     A shadow past its size.
+| So put your inn in front, behind,
+|     Or where the eagle flies:
+|
+| The shadows of the two ways there
+|     Will cover all the road,
+| And no one walks a shorter sum,
+|     With or without a load.
+|
+| A list of four, a list of ten,
+|     No string will ever reach.
+| But add the squares and take the root:
+|     One rule will do for each.
 :::
 
-Alice had taken two pieces of string, one of seven spans and one of nine. She pinned the seven on the table. At its end she held the nine, and she let the loose end go round.
-
-"Out here it's sixteen," she said. "Then the Second Hut lies exactly on the way. And if I fold the nine back over the seven, it's two. It can't be less than two. The nine must go somewhere." The string went round once more. "It can be all that is between them. But never seventeen."
-
-![Figure 2. The Third Hut lies somewhere on the circle around the Second Hut. From the First Hut that is 2 at least and 16 at most.](figs/2-reach.svg)
-
-"So it's something from two to sixteen," said Oliver. He opened his eyes. "Well, sixteen poles are enough for each of them."
-
-"But which one is it?" asked Barsev. "I have to know where I stop."
-
-## Three numbers for each hut
-
-"There are boards on the chimneys," said Alice. "Doesn't that say it?"
-
-"Two numbers," said Sevlumma. "And in the mountains one needs three. Here, the third one is how high it is. Also in lengths, from the sea." She wrote them down without looking anything up, because she had stood beside each of the huts.
-
-| | east | north | up |
-|---|---|---|---|
-| First Hut | 5 | 3 | 7 |
-| Second Hut | 11 | 1 | 10 |
-| Third Hut | 17 | 7 | 13 |
-
-Alice did what she had learned on Monday: where to, minus where from. From the First Hut to the third it was twelve to the east, four to the north and six up.
-
-"And how long is a step like that?" asked Oliver.
-
-"Pythagoras," said Alice. "First flat on the ground: twelve times twelve and four times four, that's a hundred and sixty. That's the square of the way on the ground. And then up. The way on the ground and the way up make a right angle too! So Pythagoras once more, and thirty-six comes on top."
-
-$$12^2+4^2+6^2=196=14^2$$
-
-"Fourteen," said Oliver.
-
-She did the other two as well, in order to test Edmund's grandfather. Six east, two south, three up: thirty-six and four and nine is forty-nine, and that is seven. Six, six and three: eighty-one, and that is nine. The first two lines of the table were right to a hair. Only the third one was wrong.
-
-"Fourteen poles," said Barsev. "Two are left over." He did not trust left-over things. They always turn out to be good for something, and then one has to carry them.
-
-## The shadow of a detour
-
-"Everybody knows that the straight way is the shortest," said the professor. "Each goose knows it. For that reason I have never been able to ask anyone *why*." He looked hopefully at the children.
-
-"Because it's straight," said Oliver.
-
-"Because the other one has a corner," said Alice.
-
-"That is how it looks. I had hoped for a reason."
-
-Oliver took the lamp from the hook. He did not know yet what he wanted with it, but he thinks better when he is holding something. He held it high above the table. Alice's strings were still there, the seven and the nine, propped up on a spoon where the corner was. Below, on the wood, lay their shadows.
-
-"The shadow is shorter than the string," he said. "Always. Unless the string lies flat, and then it's just as long. It can't be longer, if the light comes straight down."
-
-"So?"
-
-"So think that the straight way is the table. The first string throws a shadow on it, and the second string throws one, and the two of them together..." He put his finger on the First Hut, ran it along the shadow of the seven, came to the edge of it, and there the shadow of the nine began. "They cover *all* of it. There's no gap. They have to, they begin here and end there. So the straight way is two shadows. And the detour is the two things that throw them."
-
-Nobody said anything for a moment.
-
-"Five point nine and eight point one," said Alice, who had been calculating. "That's the shadows. Together fourteen."
-
-"And seven and nine are sixteen," said Oliver. "You lose something in each shadow. You only lose nothing if both strings lie flat on the way, and then the Second Hut isn't a detour. It's just a hut on the way."
-
-![Figure 3. Each part of the detour throws a shadow on the straight way. The two shadows cover it, and no shadow is longer than its string.](figs/2-shadows.svg)
-
-"I have taught it for many years," said the professor, "and I've always said 'corner'." He wrote it down.
-
-## The little blue lake
-
-"But seventeen!" said Edmund. He was offended for his grandfather. "Somebody *measured* that. He rode it with a wheel. My grandfather did not make up numbers."
-
-"Perhaps he didn't go straight," said Alice. She had Edmund's map in her hand, the one without any white. She put her finger on the place between the First Hut and the third, which she had not been able to forget since yesterday. "Perhaps he went around *this*."
-
-Around the little blue lake there was a path, neatly dotted. Alice laid a string on it. On the map it came to almost sixteen. "And six up, that comes on top, as before," she said. She calculated. "Seventeen."
-
-"What lake?" said Barsev.
-
-![Figure 4. On the map of Edmund a path goes around the lake, and it has seventeen lengths. The straight way has fourteen.](figs/2-lake.svg)
-
-He came closer, and he took off his hat, as one does at a grave or in front of large machines. "I've gone through there for twenty summers," he said. "With forty mules. I've never had wet feet."
-
-"The lake is on the map," said Edmund. "We've had it from the beginning. It's the most popular thing on it. We sell bathing suits."
-
-It was quiet in the hut. The stove ticked. Alice had not wanted to look at Sevlumma, but now she did.
-
-"There is no lake," said Sevlumma. "I drew it."
-
-She put the pencil down, exactly along the edge of the table.
-
-"I was eleven. My uncle made maps for the firm, and I was allowed to colour them. Here, in this place, there was nothing. It was white. It looked so untidy. So I made a lake, a small one, with a bay. I had some blue left over." She was silent for a while. "They printed it. In the summer a herder came over the shoulder with his sheep, in the great heat. He had the map. He counted on the lake for the evening."
-
-"And then?" asked Oliver.
-
-"They walked through the night. They all got to the river, every one of them. But I was at the station when he came down. He wasn't angry. He only showed me the place on the map, and he asked me on which side of the stones he should have looked." She turned the pencil round. "Since then I draw what I have stood beside. The rest stays white. They say that my maps look poor. There are only two things that I can write on a map: *I was there*, or *I made it up*. And I've done with the second one."
-
-The professor cleaned his glasses. Edmund looked at his map, and for the first time that anyone could remember he did not say what it weighed.
-
-"But that isn't all," said Oliver.
-
-"What isn't?"
-
-"Those two. *I* wasn't there. I've never seen the Third Hut. And I didn't make it up either. I *know* that it isn't seventeen." He had said it before he had thought about it, and now he thought about it. "So there's something else. A third thing."
-
-Sevlumma looked at him for so long that he began to feel for the pencil behind his ear. It was not there. She still had it from Monday. She pulled it out of her hair and gave it back to him.
+So now Sevlumma could write a $5$ beside the road. Outside the customs hut stood the mule that had brought the landlord's onions from the well that morning. It had walked between walls, now east and now north, and it had counted seven. Who says that it is five?
 
 ## The mathematical secret
 
-The length of a step $x=(x_1,\dots,x_n)$ is its **Euclidean norm**:
+> **Norm** (Euclidean norm, length) of a list $\mathbf x$ in $\mathbb R^n$: $\lVert\mathbf x\rVert=\sqrt{\mathbf x\cdot\mathbf x}=\sqrt{x_1^2+\dots+x_n^2}$. It is $0$ only for $\mathbf x=\mathbf 0$, and $\lVert c\,\mathbf x\rVert=\lvert c\rvert\,\lVert\mathbf x\rVert$ for each number $c$.
+>
+> **Cauchy-Schwarz inequality:** $\lvert\mathbf x\cdot\mathbf y\rvert\le\lVert\mathbf x\rVert\,\lVert\mathbf y\rVert$. Equality holds exactly when one of the lists is a multiple of the other.
+>
+> **Angle:** for $\mathbf x,\mathbf y\ne\mathbf 0$ the angle $\alpha$ from 0° to 180° has $\cos\alpha=\dfrac{\mathbf x\cdot\mathbf y}{\lVert\mathbf x\rVert\,\lVert\mathbf y\rVert}$. It is a right angle exactly when $\mathbf x\cdot\mathbf y=0$.
+>
+> **Triangle inequality:** $\lVert\mathbf x+\mathbf y\rVert\le\lVert\mathbf x\rVert+\lVert\mathbf y\rVert$.
+>
+> **Distance** of the points $\mathbf p$ and $\mathbf q$: $d(\mathbf p,\mathbf q)=\lVert\mathbf q-\mathbf p\rVert$. Always $d(\mathbf p,\mathbf q)\ge0$, with $0$ only for $\mathbf p=\mathbf q$, and $d(\mathbf p,\mathbf q)=d(\mathbf q,\mathbf p)$, and $d(\mathbf p,\mathbf q)\le d(\mathbf p,\mathbf r)+d(\mathbf r,\mathbf q)$ for each third point $\mathbf r$.
 
-$$\lVert x\rVert=\sqrt{x_1^2+x_2^2+\dots+x_n^2}$$
+The single bars in $\lvert c\rvert$ take the minus sign away from a number, and the double bars measure a list. With one number only, both are the same. The letter $\alpha$, a Greek a, is called alpha. Two places are written $\mathbf p$ and $\mathbf q$, and the $\mathbf r$ of the last rule is the inn.
 
-It is Pythagoras, used once for each new number. The **distance** of two places is the length of the step between them, $\lVert y-x\rVert$.
+## Alice's notebook
 
-The shadow of a step $x$ on the direction of another step $y$ has the length $|x\cdot y|/\lVert y\rVert$, where $x\cdot y=x_1y_1+\dots+x_ny_n$. That no shadow is longer than its string is the **inequality of Cauchy and Schwarz**:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Norm | One more square for each new number | Measure a walk, also one that nobody can draw |
+| Dot product $0$ | The light falls square to the road | Test for a right angle by a sum |
+| Shadow | $3$ and $2$ on a road of $5$ | See why a detour is not shorter |
+| Cauchy-Schwarz inequality | No shadow is longer than its pole | Promise how large a dot product can be |
+| Angle | Four poles and four shadows | Compare the directions of two lists |
+| Distance | The inn on runners | Say how far it is between two places |
 
-$$|x\cdot y|\le\lVert x\rVert\,\lVert y\rVert$$
+## Think about it
 
-One needs no lamp for it, and so it holds for a hundred numbers as well. Make both steps one long. A square is never negative, so $0\le(x_i-y_i)^2$, and that says $2x_iy_i\le x_i^2+y_i^2$ for each $i$. Add all of these. On the right there is $1+1$, and so $x\cdot y\le1$.
+1. How long is the walk $(1,2,2,4)$? Is the walk $(-2,3,6)$ longer?
+2. Compare both sides of the Cauchy-Schwarz inequality for $(1,2)$ and $(4,8)$, and then for $(1,2)$ and $(4,-2)$. What do the two results say about the walks?
+3. The landlord hears of a road that is $5$ long and of a place from which it is $2$ to one end and $2$ to the other. Should he go there?
 
-And from the shadows comes the **triangle inequality**:
-
-$$\lVert x+y\rVert\le\lVert x\rVert+\lVert y\rVert$$
-
-The two sides are equal only if both steps point the same way, or if one of them is nought. In the hut: $x=(6,-2,3)$, $y=(6,6,3)$, and $14\le7+9$.
-
-## Try it at home: catch the misprint
-
-At the back of an old road atlas there is a table with the distances between towns. Take three towns, look up the three numbers, and check them: none of them may be larger than the other two together. This works for roads too, though they are not straight. If the way over the third town were shorter, the atlas would have taken it.
-
-Ask a friend to copy six lines of the table and to change one number a good deal. You can often find it, and you do not have to know where the towns are.
-
-## Puzzles
-
-1. Three tables hang in a shop. One has the distances 5, 8, 12, the next one 4, 6, 11, and the last one 3, 3, 6. Which of them can be true? What do you know about the three huts in the last one?
-2. Sevlumma notes four numbers for each spring: east, north, up, and the day on which it begins to run. One spring has 1, 2, 3, 4 and another one 2, 0, 3, 6. How far apart are they, if one counts with all four numbers?
-3. Perhaps, the mule, is 4 lengths from the First Hut, and nobody knows in which direction. How far can she be from the Second Hut, at least and at most?
-
-::: answers
-**1.** The first one can be true, since 5 and 8 are 13. The second one is wrong, because 4 and 6 are only 10. In the third one, 3 and 3 are exactly 6, so the second hut lies on the straight way, in the middle. **2.** The step is $(1,-2,0,2)$, and $1+4+0+4=9$. The distance is 3. **3.** At least $7-4=3$ and at most $7+4=11$.
+::: {.answers}
+**Answers.** 1. $1+4+4+16=25$, so its length is $5$. The other is longer: $4+9+36=49$, and its length is $7$. 2. First $4+16=20$, and $\sqrt5\cdot\sqrt{80}=\sqrt{400}=20$ too. Both sides are equal, because the second walk is $4$ times the first. Then $4-4=0$, and the right side is $\sqrt5\cdot\sqrt{20}=10$. The walks stand at a right angle. 3. He should stay at home. By the triangle inequality the two parts are together at least $5$, and $2+2$ is $4$. There is no such place.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Poles stand on the ground, and the ground is not a string. A real way over snow goes up and down a little, and so it is a bit longer than the fourteen lengths through the air. The two poles that are left over would be used up fast on a bumpy slope.
+**Twenty-five years before Schwarz.** The inequality of this tale has the names of Cauchy and Schwarz. Viktor Bunyakovsky was born in 1804 in Bar, now in Ukraine. He became a doctor in Paris in 1825, after working under Cauchy, and went back to Russia. In 1859 he printed the inequality in a paper about integrals, that is, for areas under curves and not for lists of numbers. This was twenty-five years before the work of Schwarz. He wrote more than 150 works, and he is best known for the one on which his name is often missing. The pole and its shadow are behind his form of it too.
 
-And not everything with the name "distance" keeps the rule. A flight over a third town can be cheaper than the straight one. Prices have no shadows.
-
-## On the landing
-
-In the afternoon Barsev went out with fourteen poles and a compass, and the two snow clearers of the railway went before him. One of them clears only along, and the other one clears only up and down. They have done it like this for years, and there has never been a quarrel about the shovel. They sang as they went, one line each.
-
-::: verse
-| Go round by the well, go round by the mill,
-| go round by your grandmother's door:
-| the straight way is least to the top of the hill,
-| and the others are equal or more.
-:::
-
-Edmund had taken the table off the wall and rubbed out the seventeen. He wrote 14 in the place, and he did it in gold. The lake stayed on his map. It was printed, he said, and one cannot pour out a lake like a cup.
-
-When it got dark, the men came back, and on the platform there were still two poles, leaning on the clock.
-
-Sevlumma stood in front of the hatch with her head back. The smoke had got up from the roofs. It did not go straight yet, but it was thinking about it.
-
-"Tomorrow," she said. "Three hours. How far does the mule go with a full load?"
-
-"Five lengths," said Barsev. "Then she wants hay. If there's hay, she goes on. If there's none, she sits."
-
-"Then we put the hay five lengths away," said Oliver. "That's easy. We know now how to measure."
-
-Perhaps turned one ear towards him. Only one.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The Mountains of Kong**
-
-In 1798 the geographer James Rennell drew a map for the book of the traveller Mungo Park. Park had seen some mountains far away, and people had told him that they lay in a kingdom called Kong. Rennell thought that the river Niger began there, and he drew a whole range. It stands on several hundred maps. Writers called it barren or covered with snow, and nearly all of them called it blue. Some travellers even said that they had crossed it. Between 1887 and 1889 Louis-Gustave Binger went there with an expedition. He reported that the mountains did not exist.
-
-*Source: S. Ferro, "The Mountains of Kong: The Majestic West African Range That Never Existed", Mental Floss.*
-:::
-
-::: card
-**Who was it? · Viktor Bunyakovsky**
-
-The inequality of the shadows is called after Cauchy and Schwarz. Between them there was somebody else. Viktor Bunyakovsky was born in 1804 in Bar, which is now in Ukraine. He worked under Cauchy in Paris, and got his doctorate there in 1825. Then he went to St Petersburg. In 1859 he published the inequality for integrals, 25 years before Schwarz. He wrote more than 150 works, on numbers, on machines and on water. In some books all three names stand beside the inequality. That is fair, and it takes a little longer to say.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Viktor Yakovlevich Bunyakovsky", MacTutor.*
-:::
-
-::: links
-**Next tale:** 1.3, *How Mules Measure*. The hay lies five lengths away, and the hole in the fog lasts for three hours.
-
-**Look back:** A1 10.1, *The Angle between Two Tunes*. There two songs had an angle, and it was the shadow of the one on the other.
-
-**A postcard from the station P2** (Statistics): *"Dear Oliver, we let one thing throw its shadow on another, for example ice cream on sunshine. The shadow is never longer than one. If somebody reports 1.2 to us, we do not ask how many ice creams it was. We ask for a second calculation. Edmund & Sons, Branch for Weights and Doubts."*
-
-**In the Math3 Handbook:** N2, section 1.2, definitions `def:euclidean-norm` and `def:distance-rn`, propositions `prop:rn-cauchy-schwarz-sums` and `prop:rn-distance-rules`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Viktor Yakovlevich Bunyakovsky", MacTutor History of Mathematics.*
