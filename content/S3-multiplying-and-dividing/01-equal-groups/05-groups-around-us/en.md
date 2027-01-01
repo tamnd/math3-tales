@@ -17,7 +17,7 @@ The window shuts again.
 
 "I know what the buttons are for," says Alice. A large one is a mother, and a small one is a chick.
 
-Three was the first number. So she takes three large buttons. Five was the other one. So she lays five small buttons beside each of them.
+First Pim said three. So she takes three large buttons. Then he said five. So she lays five small buttons beside each of them.
 
 ![How many hens has Alice laid down? And how many chicks for each hen?](figs/02-en.svg)
 
@@ -27,13 +27,13 @@ Then the mothers themselves come over the yard. Alice wants to give each of them
 
 ![Which hens go without a button?](figs/03-en.svg)
 
-Oliver bends down and looks behind the brown hen. Then he looks behind all the others.
+Two hens have none. Oliver bends down and looks behind the first hen. Then he looks behind all the others.
 
 *How many groups? How many in each?*
 
 "A mother and her chicks walk together," he says slowly. So each mother has a group. There are five mothers, and behind each one there are three chicks.
 
-He takes five large buttons, and he lays three small ones beside each. Five times three is fifteen.
+Alice fetches her three buttons back. Oliver takes five large ones out of the box, and he lays three small ones beside each. Five times three is fifteen.
 
 ![Look at both sides of the table. What is the same? What is not?](figs/04-en.svg)
 
@@ -41,7 +41,9 @@ Alice counts the small buttons on her side, and then the small ones on his side.
 
 Fifteen here, and fifteen there. "So my number is right!" she says.
 
-It is. But Pim wants to lay out straw tonight, one heap for each mother with her chicks. If he looks at Alice's buttons, he lays out three heaps. Then two mothers stand in the door and look at him. And on each heap there is room for five chicks, but only three come.
+It is. But tonight Pim lays out straw, one heap for each mother with her chicks. What happens if he looks at Alice's buttons first?
+
+![Who has a heap of straw? And who has none?](figs/05-en.svg)
 
 Alice pushes her buttons together and lays them down once more, like the hens in the yard.
 
@@ -53,11 +55,11 @@ Now the window opens again.
 
 Alice already has her hand in the box. Then she takes it out again, and she looks at the yard.
 
-![How many groups? Is it the same in each?](figs/05-en.svg)
+![How many groups? Is it the same in each?](figs/06-en.svg)
 
 *How many groups? How many in each?*
 
-There are two groups. But there are eight in one and three in the other. No number is there for both, so there is nothing to multiply. Alice puts them together: eight plus three is eleven.
+There are two groups. But there are eight in one and three in the other. The groups are not equal, so Alice cannot multiply. She puts them together: eight plus three is eleven.
 
 ::: {.verse}
 **Five Mothers**
@@ -66,13 +68,13 @@ There are two groups. But there are eight in one and three in the other. No numb
 | three behind each, and the number is right.
 | Three with five? That is fifteen too,
 | but that is not what the mothers do.
-| Find the groups before you begin,
-| then look at each and count what is in.
+| Look for the mothers before you begin,
+| then count the chicks that each brings in.
 :::
 
-In the evening they all go home to the hen house, each mother with three chicks behind her. Pim stands inside and counts in a whisper.
+In the evening they all go home to the hen house. Three mothers are inside already, each with her chicks on her own heap of straw. Pim counts in a whisper and waits for the last two.
 
-![Who comes last? And how many chicks run behind him?](figs/06-en.svg)
+![Who comes last? And how many chicks run behind him?](figs/07-en.svg)
 
 Euclid is a cat. He stops and looks behind him, to be quite sure. Then he walks on, and his tail goes up.
 
@@ -80,17 +82,17 @@ Euclid is a cat. He stops and looks behind him, to be quite sure. Then he walks 
 
 You need cups and spoons. A cup is a group, and the spoons go into it. First listen to this story: "Two spoons go into each cup, and there are four cups."
 
-![Which picture belongs to the story, A or B?](figs/07-en.svg)
+![Which picture belongs to the story, A or B?](figs/08-en.svg)
 
 1. Lay the story on the table with real cups and spoons. Say how many groups there are, and how many are in each. How many spoons is that?
-2. Now somebody tells this one: "Six spoons are in the drawer, and two are in the sink." Lay it down. Is it the same in each group? What do you do with the numbers?
-3. Tell a story of your own with "in each" in it. Say the small number first one time, and the large number first the next time. The others lay it down.
+2. Now somebody tells this one: "Six spoons are in the drawer, and three are in the sink." Lay it down. Is it the same in each group? What do you do with the numbers?
+3. Tell a story of your own with "in each" in it. Tell it twice. The first time, say first how many groups there are. The second time, say first how many are in each. The others lay it down.
 
 ## The mathematical secret
 
 > Before you calculate, look for the groups, and then look at how many are in each. The number that comes first in the story may be the one or the other.
 
-A calculation that is hidden in a story is called a **word problem**. In this one there are 5 groups of 3, so you write 5 × 3 = 15.
+A calculation that is hidden in a story is called a **word problem**. In Pim's story there are 5 groups of 3, so you write 5 × 3 = 15.
 
 ## Think about it
 
@@ -99,7 +101,7 @@ A calculation that is hidden in a story is called a **word problem**. In this on
 3. Two cats sleep on the roof. Each of them is 5 years old. Oliver writes 2 × 5 = 10. Is one of the cats ten?
 
 ::: {.answers}
-**Answers.** 1. The boats are the groups: 4 × 2 = 8 sails. 2. The 3. The legs belong together under one cat, so each cat is a group: 3 × 4 = 12 legs. 3. No. They have lived ten years if you put the years of both together, but each cat is still five. Now your table: picture B belongs to the story, 4 × 2 = 8 spoons. In A there are 8 spoons too, but four in each of two cups. In the drawer and the sink it is not the same, so you add: 6 + 2 = 8. No chick runs behind Euclid.
+**Answers.** 1. The boats are the groups: 4 × 2 = 8 sails. 2. The 3. The legs belong together under one cat, so each cat is a group: 3 × 4 = 12 legs. 3. No. They have lived ten years if you put the years of both together, but each cat is still five. Now your table: picture B belongs to the story, 4 × 2 = 8 spoons. In A there are 8 spoons too, but four in each of two cups. In the drawer and the sink it is not the same, so you add: 6 + 3 = 9. With Alice's first buttons Pim lays out three heaps, and two mothers with their chicks stand in the door. No chick runs behind Euclid.
 :::
 
 ## For the grown-up
