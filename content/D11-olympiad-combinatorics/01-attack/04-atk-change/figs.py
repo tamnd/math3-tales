@@ -1,16 +1,15 @@
 """The seven pictures of D11 1.4, drawn from the games and the lamps in sums.py."""
-import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import GOAL, MOST, QUIET, good_to_say
 
 WOOD, GLOW = '#ecdcc0', '#ffd65a'
 TEXT = {
     'en': dict(
-        guest='the guest', host='the host', turns=['first turn', 'second turn', 'third turn'], i='I say', you='the other one says', again='I say again',
+        guest='Alice, the guest', host='Talbrisk, the host', turns=['first turn', 'second turn', 'third turn'], i='I say', you='the other one says', again='I say again',
         end='the end', begin='the beginning', bows='counted', times=['once', 'once', 'twice', 'four times'], dark='last lamp dark', lit='last lamp lit',
         road=[('Forwards', '6, 36, 216, too many'), ('From the end', '50, then 43, then 36'), ('The answer', 'to a step a comes 7 − a'), ('Counted twice', '8 + 8 + 8 + 8 is too much'),
               ('The complement', '32 − 13 = 19'), ('No last number', 'the bell that just rings')],
-        titles=['A small table with two empty chairs. The host with his hat stands beside it. Below is a strip with the numbers 0 to 50',
+        titles=['Alice and Talbrisk sit at a small table with a card. His hat is under his chair. Below is a strip with the numbers 0 to 50, and 1 to 6 are marked',
                 'A tree that grows to the right. From 0 go six branches, from each of them six, and from each of these six again',
                 'From the number 43 six arrows go to 44 to 49, and from each of these an arrow goes to 50',
                 'A staircase with eight steps. On the lowest stands 1, then 8, 15, 22, 29, 36, 43 and on top 50. Arrows lead downwards',
@@ -18,19 +17,19 @@ TEXT = {
                 'Thirteen rows of five lamps without two lit ones side by side. In eight the last lamp is dark, in five it is lit',
                 'Six boxes: forwards, from the end, the answer, counted twice, the complement, no last number']),
     'vi': dict(
-        guest='khách', host='chủ nhà', turns=['lượt một', 'lượt hai', 'lượt ba'], i='tôi nói', you='người kia nói', again='tôi lại nói',
+        guest='Alice, khách', host='ông Talbrisk, chủ nhà', turns=['lượt một', 'lượt hai', 'lượt ba'], i='tôi nói', you='người kia nói', again='tôi lại nói',
         end='đoạn cuối', begin='đoạn đầu', bows='bị đếm', times=['một lần', 'một lần', 'hai lần', 'bốn lần'], dark='đèn cuối tắt', lit='đèn cuối sáng',
         road=[('Đi từ đầu', '6, 36, 216, nhiều quá'), ('Đi từ cuối', '50, rồi 43, rồi 36'), ('Câu đáp', 'người kia a, ta 7 − a'), ('Đếm trùng', '8 + 8 + 8 + 8 là quá nhiều'),
               ('Phần bù', '32 − 13 = 19'), ('Không có số cuối', 'chuông thích thì reo')],
-        titles=['Chiếc bàn nhỏ với hai cái ghế trống. Ông chủ phố đội mũ đứng bên cạnh. Phía dưới là dải số từ 0 đến 50',
+        titles=['Alice và ông Talbrisk ngồi bên chiếc bàn nhỏ có tấm thẻ. Mũ của ông ở dưới gầm ghế. Phía dưới là dải số từ 0 đến 50, các số từ 1 đến 6 được đánh dấu',
                 'Một cái cây mọc sang phải. Từ 0 tỏa ra sáu nhánh, từ mỗi nhánh lại sáu, rồi từ mỗi nhánh ấy lại sáu',
-                'Từ số 43 có sáu mũi tên tới các số 44 đến 49, và từ mỗi số này có một mũi tên tới 50',
+                'Từ số 43 có sáu mũi tên đến các số 44 đến 49, và từ mỗi số này có một mũi tên đến 50',
                 'Cầu thang tám bậc. Bậc thấp nhất ghi 1, rồi 8, 15, 22, 29, 36, 43 và trên cùng là 50. Các mũi tên đi xuống',
                 'Bốn hàng, mỗi hàng năm ngọn đèn. Vòng cung nối hai đèn sáng cạnh nhau: một, một, hai và bốn vòng cung',
                 'Mười ba hàng năm ngọn đèn không có hai đèn sáng cạnh nhau. Tám hàng có đèn cuối tắt, năm hàng có đèn cuối sáng',
                 'Sáu ô: đi từ đầu, đi từ cuối, câu đáp, đếm trùng, phần bù, không có số cuối']),
 }
-HOST = ('dealer', dict(coat='#b3262e', hair='#3a2a22', h=150, legs='#2b2b2b'))
+SKIN, RED = '#f0cfae', '#b3262e'
 
 
 def chair(s, x, y, way):
@@ -38,6 +37,20 @@ def chair(s, x, y, way):
     s.line(x - 18 * way, y, x + 18 * way, y, INK, 4)
     s.line(x + 18 * way, y, x + 18 * way, y + 34, INK, 4)
     s.rect(x - 18 * way - 5, y - 66, 10, 34, WOOD, INK, r=3)
+
+
+def sitter(s, x, y, way, coat, hair, legs, tall):
+    """Somebody who sits on the chair at (x, y) and looks to the table."""
+    at = lambda dx, dy: f'{x + dx * way} {y + dy}'
+    s.path(f'M{at(-2, -7)}L{at(26, -7)}L{at(28, 31)}L{at(35, 31)}', stroke=legs, width=8, extra='stroke-linejoin="round" stroke-linecap="round"')
+    s.path(f'M{at(-9, -8)}L{at(-6, -tall)}L{at(6, -tall)}L{at(10, -8)}Z', coat, coat, 7, extra='stroke-linejoin="round"')
+    s.path(f'M{at(2, -tall + 4)}L{at(22, -38)}L{at(56, -43)}', stroke='#fffdf7', width=11, extra='stroke-linejoin="round" stroke-linecap="round"')
+    s.path(f'M{at(2, -tall + 4)}L{at(22, -38)}L{at(56, -43)}', stroke=coat, width=8, extra='stroke-linejoin="round" stroke-linecap="round"')
+    s.dot(x + 58 * way, y - 43, SKIN, 5)
+    top = y - tall - 19
+    s.dot(x + 2 * way, top, SKIN, 15)
+    s.path(f'M{x - 13 * way} {top + 5}C{x - 20 * way} {top - 20} {x + 14 * way} {top - 25} {x + 16 * way} {top - 5}C{x + 6 * way} {top - 4} {x - 2 * way} {top - 7} {x - 13 * way} {top + 5}Z', hair)
+    s.dot(x + 9 * way, top + 1, INK, 1.8)
 
 
 def table(t, num):
@@ -48,18 +61,26 @@ def table(t, num):
     s.poly([(326, 91), (340, 76), (382, 76), (370, 91)], '#fffdf7', INK)
     chair(s, 212, 130, 1)
     chair(s, 488, 130, -1)
-    s.add(kit.person(HOST, 590, 166, 1, -1, 20))
-    s.text(212, 50, t['guest'], size=15)
-    s.text(500, 50, t['host'], size=15)
+    sitter(s, 212, 130, 1, '#d9a41c', '#2f2320', '#7a4a2b', 50)
+    s.path('M201 64C192 74 196 84 191 94', stroke='#2f2320', width=8, extra='stroke-linecap="round"')
+    sitter(s, 488, 130, -1, RED, '#3a2a22', '#2b2b2b', 64)
+    s.path('M479 53L471 55', stroke='#3a2a22', width=3, extra='stroke-linecap="round"')
+    s.rect(479, 143, 24, 20, INK, r=2)
+    s.line(471, 163, 511, 163, INK, 4)
+    s.line(479, 158, 503, 158, RED, 3)
+    s.text(150, 64, t['guest'], size=15, at='end')
+    s.text(540, 64, t['host'], size=15, at='start')
     s.line(30, 166, 670, 166, GREY, 1.5)
     for k in range(GOAL + 1):
         x = 35 + 12.6 * k
         s.line(x, 214, x, 236 if k % 5 == 0 else 228, INK, 2 if k % 5 == 0 else 1.2)
+        if 1 <= k <= MOST:
+            s.dot(x, 214, ORANGE, 4.5)
+            s.text(x, 204, k, ORANGE, size=14, bold=True)
         if k % 5 == 0:
             s.text(x, 256, k, size=15, bold=k in (0, GOAL))
     s.line(35, 214, 35 + 12.6 * GOAL, 214, INK, 2)
-    for k in range(1, MOST + 1):
-        s.curve([(35, 214), (35 + 6.3 * k, 214 - 5.4 * k), (35 + 12.6 * k, 214)], ORANGE, 1.5)
+    s.text(128, 204, t['turns'][0], ORANGE, size=14, at='start')
     return s
 
 

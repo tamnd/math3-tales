@@ -7,7 +7,7 @@ SECOND = [1, 4, 8, 13, 15, 21, 22, 24, 29, 30, 36, 40, 43, 48, 50]  # the second
 
 
 def good_to_say(goal=GOAL, most=MOST):
-    """The numbers that one wants to say: from there the other one cannot win. Found from the end, number by number."""
+    """The numbers that you want to say: from there the other one cannot win. Found from the end, number by number."""
     good = set()
     for said in range(goal, -1, -1):
         if said == goal or not any(x in good for x in range(said + 1, min(said + most, goal) + 1)):
@@ -34,7 +34,7 @@ if __name__ == '__main__':
     for game in (FIRST, SECOND):
         assert all(1 <= b - a <= MOST for a, b in zip([0] + game, game, strict=False)) and game[-1] == 50
     assert FIRST[1::2] == good_to_say()[1:] and SECOND[0::2] == good_to_say() and len(FIRST) == 14
-    assert 6 ** 10 == 60_466_176 and [6 ** k for k in (1, 2, 3, 4)] == [6, 36, 216, 1296] and 8 * 6 < 50 <= 9 * 6
+    assert 6 ** 8 == 1_679_616 and [6 ** k for k in (1, 2, 3, 4)] == [6, 36, 216, 1296] and 8 * 6 < 50 <= 9 * 6
     assert len(ROWS) == 32 and len(QUIET) == 13 and sum(map(touch, ROWS)) == 19
     pairs = [sum(r[k] and r[k + 1] for r in ROWS) for k in range(4)]
     assert pairs == [8, 8, 8, 8]  # the sum is 32, which is wrong: many rows are counted more than once
