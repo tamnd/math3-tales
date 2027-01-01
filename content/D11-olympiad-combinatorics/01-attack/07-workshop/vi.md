@@ -90,7 +90,7 @@ Bây giờ tới các câu đố.
 | Khi chưa có ý tưởng nào | Đã dùng được ở câu đố nào | Chỗ nào thì chưa đủ |
 |---|---|---|
 | **Đọc.** Viết ra cái đã cho, cái cần tìm và những đáp án có thể có | Chín người trả lời chín số khác nhau, mà chỉ có các số từ $0$ đến $8$ | Nếu có hai câu trả lời bằng nhau, đề bài có thể không đủ để biết kết quả |
-| **Thử các trường hợp nhỏ** rồi lập bảng | Chiếc vòng có từ $1$ đến $5$ cọc | Bảng bảo là $32$, mà sáu cọc chỉ cho $31$ phần |
+| **Thử các trường hợp nhỏ** rồi lập bảng | Chiếc vòng có từ $1$ đến $5$ cọc | Bảng bảo là $32$, mà sáu cọc chỉ cho $31$ mảnh |
 | **Hỏi xem một bước làm được gì**, và biến điều dự đoán thành chứng minh | Mười đứa trẻ thành năm đứa mang số mới | Cứ ba em ra một: trò khác thì quy tắc khác |
 | **Đổi câu hỏi.** Bắt đầu từ cuối, hoặc đếm phần bù | Từ $50$ lùi về $1$; $32-13=19$ kiểu đèn | Trò không có số cuối thì không có chỗ để lùi |
 | **Khẳng định nhiều hơn** | Sau tập $n$ còn trống ít nhất $1/n$ mét | Khẳng định nhiều quá thì thành sai |

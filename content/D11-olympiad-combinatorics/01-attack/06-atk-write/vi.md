@@ -23,7 +23,7 @@ Bạn hãy cắt mấy mẩu giấy, ghi các số $1$, $2$, $3$ rồi thử. Sa
 
 Giáo sư Abel đội mũ vào. Ông tuyên bố từ giờ phút này ông là người đọc đa nghi nhất trần đời. Ông chưa gặp Oliver bao giờ, ông không biết hai tiếng đồng hồ dài chừng nào, trong tay ông chỉ có tờ giấy. Ông đọc dòng đầu rồi chỉ ngón tay vào chữ "và cứ thế". Với $100$ có làm được không?
 
-Oliver chưa thử $100$. Nhưng từ đầu tới giờ cứ hai số được lại hai số không kia mà! Alice nhắc rằng trên chiếc vòng, có một quy luật cũng đúng năm lần liền, tới chốt thứ sáu thì hết đúng. Tám ví dụ vẫn chỉ là tám ví dụ.
+Oliver chưa thử $100$. Nhưng từ đầu tới giờ cứ hai số được lại hai số không kia mà! Alice nhắc rằng trên chiếc vòng, có một quy luật cũng đúng năm lần liền, tới cọc thứ sáu thì hết đúng. Tám ví dụ vẫn chỉ là tám ví dụ.
 
 Rồi ngón tay chuyển xuống dòng cuối. Với năm quả cân, Oliver đã thử rất lâu. Cậu thử mấy cách? Chín. Thế có tất cả mấy cách?
 

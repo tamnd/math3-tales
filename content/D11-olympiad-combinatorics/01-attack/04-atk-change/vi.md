@@ -113,8 +113,8 @@ Alice đã lật hai tấm thẻ, và lần nào câu hỏi mới cũng dễ hơ
 |---|---|---|
 | Bắt đầu từ cuối | Hỏi xem ngay trước đích là gì | $50$, rồi $43$, rồi $36$ |
 | Đếm điều ngược lại | Tất cả, trừ đi những thứ không được hỏi | $32-13=19$ |
-| Nói bằng ngôn ngữ khác | Vẫn điều ấy, dưới một cái tên đã quen | Vì sao $10\cdot9\cdot8\cdot7$ chia hết cho $24$? Vì kết quả đếm một thứ có thật: số cách chọn bốn cái chốt trong mười cái, như ở Mục 1.2 |
-| Thêm hoặc bớt một điều kiện | Xem một câu trên thẻ dùng để làm gì | Cho phép ba dây cùng đi qua một điểm: khi đó sáu chốt có thể chỉ cho $30$ phần chứ không phải $31$ |
+| Nói bằng ngôn ngữ khác | Vẫn điều ấy, dưới một cái tên đã quen | Vì sao $10\cdot9\cdot8\cdot7$ chia hết cho $24$? Vì kết quả đếm một thứ có thật: số cách chọn bốn cái cọc trong mười cái, như ở Mục 1.2 |
+| Thêm hoặc bớt một điều kiện | Xem một câu trên thẻ dùng để làm gì | Cho phép ba dây cùng đi qua một điểm: khi đó sáu cọc có thể chỉ cho $30$ mảnh chứ không phải $31$ |
 
 Ta nhận ra những tấm thẻ như vậy khi thấy mình đang đứng nhầm phía. Ở đầu thì chuyện gì cũng có thể, còn ở cuối chỉ còn lại ít khả năng. Hoặc những thứ cần đếm chồng lên nhau đủ kiểu, còn những thứ không cần thì dễ tả.
 
@@ -146,7 +146,7 @@ Trong trò đếm tới năm mươi, $N=50$ và $k=6$, nên mỗi lần lùi $k+
 | Câu đáp $7-a$ | Hai bước lúc nào cũng gộp thành bảy | Biến các số thành một kế hoạch đáp được mọi nước đi |
 | Phần bù | Mười ba kiểu lặng lẽ | Khi "ít nhất một" xảy ra theo nhiều cách |
 | Đếm trùng | Năm đèn cùng sáng, gặp tới bốn lần | Nhận ra một tổng quá lớn |
-| Ngôn ngữ khác | Một phân số biết đếm chốt | Dùng điều mình đã biết |
+| Ngôn ngữ khác | Một phân số biết đếm cọc | Dùng điều mình đã biết |
 | Không có số cuối | Cái chuông thích reo lúc nào thì reo | Nhận ra khi lối đi từ cuối bị chặn |
 
 ## Thử nghĩ xem

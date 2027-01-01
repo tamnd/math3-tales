@@ -95,7 +95,7 @@ Vậy khi bước quy nạp gãy, hãy hỏi xem lẽ ra ta cần biết điều
 | Điều được hỏi | Điều ta khẳng định | Vì sao bước quy nạp đi được |
 |---|---|---|
 | Trên kệ lúc nào cũng còn trống | Còn trống ít nhất $1/n$ mét | So được với bề dày tập kế tiếp |
-| Số phần khi căng hết dây giữa mười chốt | Số phần với những dây bất kỳ, miễn là không có ba dây nào cùng đi qua một điểm: một, cộng số dây, cộng số giao điểm | Thêm được từng dây một, và chiếc vòng mới căng nửa chừng cũng là một trường hợp |
+| Số mảnh khi căng hết dây giữa mười cọc | Số mảnh với những dây bất kỳ, miễn là không có ba dây nào cùng đi qua một điểm: một, cộng số dây, cộng số giao điểm | Thêm được từng dây một, và chiếc vòng mới căng nửa chừng cũng là một trường hợp |
 
 Ta nhận ra chỗ cần làm vậy khi ví dụ nào cũng đúng mà bước quy nạp vẫn gãy. Khi đó hãy thử gọi tên thứ còn thiếu trong khẳng định: bao nhiêu, mấy cái, ở đâu.
 
