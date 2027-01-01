@@ -30,7 +30,8 @@ Facts of the chapter: Ulla sits behind door 100 of the white lighthouse. She is 
 
 ## 2.4 A Fold in Another Place / Nếp gấp ở chỗ khác
 - Seen first: a sign that nobody knows; the Vietnamese tale begins with the old word "vạn". Hand: fold one strip twice. Sentence: "The fold moves, the digits stay." / "Nếp gấp dời chỗ, các chữ số ở yên." End: a fan for each helper.
-- Numbers: 25万 = 250 000 fans, 500 in a crate, 500 crates, 10 crates for each of 50 people. Wrong: 25 000 fans, 50 crates, 5 people. 3 040 500 = 304万0500.
+- The sign for ten thousand stands only in pictures, on a card above the fold, so that no digit moves. In the text it is the word wan or vạn.
+- Numbers: 25 wan = 250 000 fans, 500 in a crate, 500 crates, 10 crates for each of 50 people. Wrong: 25 000 fans, 50 crates, 5 people. 3 040 500 = 304 wan 0500.
 - Change against the volume plan: the professor makes the mistake, because Oliver makes those of 2.1 and 2.3.
 - Pictures: the label, five people, where to fold, the sign at the fold, both strips, the empty fields, fifty people, the strip at home.
 
@@ -42,7 +43,8 @@ Facts of the chapter: Ulla sits behind door 100 of the white lighthouse. She is 
 ## 2.6 The Cat Sleeps on the Millions / Mèo ngủ trên lớp triệu (workshop)
 - Seen first: Euclid the cat sleeps on the left end of a strip. The last two groups can be read, the millions cannot.
 - Play `fold-strip`: a number with up to nine digits folds by threes or by fours and is read aloud. Game: Place the Digit. To make: a strip with the names on its back. Seven puzzles. Next door: a shorter number that is still true.
-- Numbers of the play: 12 030 456, 70 015, 806 000, 2 000 090, 45 600 700, 10 000 000, 300 040 005.
+- The number under the cat is 12 030 456, and only the answers say it. The play begins with another number.
+- Numbers of the play: 18 020 350, 70 015, 806 000, 2 000 090, 45 600 700, 10 000 000, 300 040 005.
 
 ## Sources of the history notes
 - 2.1 Polybius, Histories 5.26. 2.2 The resolutions of the General Conference on Weights and Measures of 1948 and 2003. 2.3 and 2.4 MacTutor, University of St Andrews. 2.5 The pages of the GIMPS project about its primes.
