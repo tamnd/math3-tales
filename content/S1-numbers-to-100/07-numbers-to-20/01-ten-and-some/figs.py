@@ -6,11 +6,11 @@ import sys
 from pathlib import Path
 
 import kit
-from landing import CREAM, DARK, INK, cloud, ferry, ferry_side, guest, harbour, jump, rope, rope_ring, seat, waves
+from landing import CREAM, DARK, INK, RUST, cloud, ferry, ferry_side, guest, harbour, rope, rope_ring, seat, waves
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from quay import COLOURS, board, crossing, hat, peg, rowing_side, rowing_top, seats, table, walker, water  # noqa: E402
+from quay import COLOURS, board, crossing, hat, peg, rowing_side, rowing_top, seats, steers, table, walker, water  # noqa: E402
 
 WAITING = list(range(1, 14))
 WRONG = {'en': 31, 'vi': 30}
@@ -20,15 +20,18 @@ assert len(WAITING) == len(set(WAITING)) == 13 and len(FULL) == 10 and len(REST)
 assert divmod(len(WAITING), 10) == (1, 3)
 assert divmod(WRONG['en'], 10) == (3, 1) and divmod(WRONG['vi'], 10) == (3, 0)     # three ferries, and a small boat only in English
 
+GUESTS = ('shoes', 'bucket', 'hat', 'professor')                                  # Vietnamese: who sits in the empty ferry
+assert 10 - len(GUESTS) == 6
+
 TEXT = {
-    'en': dict(crowd='A crowd of people in hats waits on the landing, Oliver has an empty board, and Carla stands far away on the other side of the water', board='Carla looks over the water at Oliver, who holds up a board with 31',
-               come='Carla brings three ferries and a small rowing boat on a rope', above='The boats from above: the first ferry is full, three people sit in the second, and the third ferry and the rowing boat are empty',
+    'en': dict(crowd='A crowd of people in hats waits on the landing, Oliver has an empty board, and Carla stands far away on the other side of the water beside three ferries and a small red rowing boat', board='Carla looks over the water at Oliver, who holds up a board with 31',
+               come='Carla brings three ferries and a small rowing boat on a rope', above='The boats from above: the first ferry is full and Carla stands at its end, three people sit in the second, and the third ferry and the rowing boat are empty',
                right='A rope goes from the 1 of 13 to the full ferry, and another one from the 3 to the three people in the next ferry', many='For 31 people there are three full ferries and one more person in the rowing boat',
                end='Professor Abel sits in the rowing boat and fishes', home='Ten clothes pegs lie on a tray with ten squares, and three pegs and an empty sheet of paper lie beside it'),
-    'vi': dict(crowd='Một đám đông đội mũ đứng chờ ở bến, Oliver có tấm bảng trống, còn bác Carla đứng tít bên kia', board='Bác Carla nhìn sang bên này, Oliver giơ tấm bảng ghi số 30',
-               come='Bác Carla dắt theo ba con đò nối nhau bằng dây', above='Nhìn từ trên xuống: đò thứ nhất kín chỗ, đò thứ hai có ba người, đò thứ ba trống không',
+    'vi': dict(crowd='Một đám đông đội mũ đứng chờ ở bến, Oliver có tấm bảng trống, còn bác Carla đứng tít bên kia, cạnh ba con đò', board='Bác Carla nhìn sang bên này, Oliver giơ tấm bảng ghi số 30',
+               come='Bác Carla dắt theo ba con đò nối nhau bằng dây', above='Nhìn từ trên xuống: đò thứ nhất kín chỗ và có bác Carla đứng ở cuối, đò thứ hai có ba người, đò thứ ba trống không',
                right='Một sợi dây nối chữ số 1 của số 13 với con đò đầy, sợi kia nối chữ số 3 với ba người ở đò sau', many='Ba mươi người ngồi kín ba con đò',
-               end='Giáo sư Abel ngồi câu thử từng chỗ trên con đò trống', home='Mười cái kẹp quần áo nằm trên khay mười ô, ba cái nữa và một tờ giấy trắng nằm bên cạnh'),
+               end='Giáo sư Abel ngồi câu trên con đò trống; đôi giày, cái xô và cái mũ rơm của ông mỗi thứ ngồi một ghế', home='Mười cái kẹp quần áo nằm trên khay mười ô, ba cái nữa và một tờ giấy trắng nằm bên cạnh'),
 }
 
 
@@ -38,6 +41,8 @@ def draw(lang, t, num):
     s = Sheet(700, 480)
     crossing(s, 232)
     s.add(guest('carla', 560, 104, .5, -1), ferry_side(470, 126, .34), ferry_side(360, 126, .34), ferry_side(250, 126, .34))
+    if en:
+        s.add(rowing_side(148, 128, .6))
     board(s, 24, 246, 128, 88, legs=60)
     s.add(kit.person('oliver', 90, 466, 1, 1, 60), kit.person('alice', 166, 466, 1, 1, 5))
     places = [(214 + 74 * i, 342) for i in range(7)] + [(262 + 76 * i, 464) for i in range(6)]
@@ -53,7 +58,11 @@ def draw(lang, t, num):
     board(s, 210, 14, 128, 84, str(WRONG[lang]), 66)
     for k, c in enumerate(WAITING):
         s.add(walker(380 + 25 * k, 104, .5, c, -1))
-    s.add(guest('carla', 560, 392, 1.72, -1, 46), ferry_side(200, 272, .9))
+    for x in (76, 212, 348) if en else (96, 260, 424):
+        s.add(ferry_side(x, 274, .5 if en else .6))
+    if en:
+        s.add(rowing_side(469, 276, .8))
+    s.add(guest('carla', 580, 392, 1.72, -1, 46))
     s.save('02', lang, t['board'])
 
     # 3: the boats come
@@ -80,6 +89,7 @@ def draw(lang, t, num):
     assert sum(map(len, who)) == len(WAITING)
     ferry(s, 18, 12, .97, who[0], seats(who[0]))
     ferry(s, 362, 12, .97, who[1], seats(who[1]))
+    steers(s, 18, 12, .97)
     ferry(s, 18 if en else 190, 188, .97)
     if en:
         s.add(rowing_top(500, 270, 1.1))
@@ -90,6 +100,7 @@ def draw(lang, t, num):
     water(s)
     ferry(s, 18, 12, .97, who[0], seats(who[0]))
     ferry(s, 362, 12, .97, who[1], seats(who[1]))
+    steers(s, 18, 12, .97)
     x, y = seat(362, 12, 2, .97)
     rope_ring(s, x, y, 84, 25, .7)
     rope(s, 'M324 246 C324 200 180 226 180 172', .8)
@@ -127,12 +138,13 @@ def draw(lang, t, num):
     else:
         water(s)
         ferry(s, 90, 26, 1.58)
-        spots = [seat(90, 26, n, 1.58) for n in range(1, 11)]
-        for (x1, y1), (x2, _) in zip(spots[:3], spots[1:4], strict=True):
-            jump(s, x1 + 8, x2 - 14, y1 - 4, 18)
-        x, y = spots[3]
-        s.line(x + 18, y - 8, 520, 96, DARK, 5)
-        s.add(f'<path d="M520 96 Q600 66 652 110 T660 190" fill="none" stroke="{INK}" stroke-width="1.6"/><circle cx="660" cy="194" r="8" fill="#cf4a3c" stroke="{INK}"/>')
+        shoes, bucket, straw, (x, y) = (seat(90, 26, n, 1.58) for n in range(1, 1 + len(GUESTS)))
+        for side in (-1, 1):
+            s.add(f'<g transform="translate({shoes[0] + 9 * side} {shoes[1]}) rotate({6 * side})" stroke="{INK}" stroke-width="1.8"><path d="M-7 15 Q-9 -2 -6 -12 Q0 -21 6 -12 Q9 -2 7 15 Q0 20 -7 15 Z" fill="#6b4a32"/><ellipse cy="8" rx="4.6" ry="6" fill="{INK}"/></g>')
+        s.add(f'<g transform="translate({bucket[0]} {bucket[1]})" stroke="{INK}" stroke-width="2"><circle r="21" fill="#8fa3ad"/><circle r="15" fill="#dfe7ea"/><path d="M-21 0 Q0 30 21 0" fill="none" stroke-width="2.6"/></g>')
+        s.add(f'<g transform="translate({straw[0]} {straw[1]})" stroke="{INK}" stroke-width="1.8"><circle r="25" fill="#e6c774"/><circle r="13" fill="#e6c774" stroke="{RUST}" stroke-width="5"/><circle r="10" fill="#eed48e" stroke-width="1"/></g>')
+        s.line(x + 16, y + 10, 566, 284, DARK, 5)
+        s.add(f'<path d="M566 284 Q600 268 616 286" fill="none" stroke="{INK}" stroke-width="1.6"/><circle cx="618" cy="291" r="8" fill="#cf4a3c" stroke="{INK}"/>')
         s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale(1.5)" stroke="{INK}" stroke-width="1.4"><ellipse cy="5" rx="21" ry="11" fill="#6b5b8c"/><circle r="12" fill="{kit.SKIN}"/>'
               '<path d="M-12 1 C-17 -12 -6 -17 0 -14 C6 -17 17 -12 12 1 C8 -6 -8 -6 -12 1 Z" fill="#e9e6de"/><circle cx="-4.5" cy="4" r="3.4" fill="none"/><circle cx="4.5" cy="4" r="3.4" fill="none"/></g>')
     s.save('07', lang, t['end'])

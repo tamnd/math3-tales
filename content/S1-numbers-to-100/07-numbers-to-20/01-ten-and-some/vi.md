@@ -9,29 +9,29 @@ by: "Con đò thứ ba"
 
 Bờ bên kia xa lắm, gọi khản cả cổ bác cũng chẳng nghe thấy. Được cái mắt bác rất tinh. Vì thế Oliver có một tấm bảng thật to.
 
-![Có bao nhiêu người muốn sang bờ bên kia? Em chạm vào từng chiếc mũ nhé.](figs/01-vi.svg)
+![Có bao nhiêu người đang đứng chờ cạnh Alice? Em chạm vào từng chiếc mũ nhé.](figs/01-vi.svg)
 
 Alice đi dọc đám đông, chỉ tay vào từng chiếc mũ.
 
 "Mười ba!" cô bé gọi to.
 
-Oliver chạy ra chỗ tấm bảng. Cậu vừa chạy vừa lẩm nhẩm cho khỏi quên: mười ba, mười ba, mười ba mười ba mươi, ba mươi, ba mươi.
+Oliver chạy ra chỗ tấm bảng. Cậu vừa chạy vừa lẩm nhẩm cho khỏi quên: "Mười ba! Mười ba! Mười, ba mười, ba mười, ba mươi!"
 
 Cậu viết số 3, rồi viết số 0. Viết xong, cậu giơ bảng lên thật cao.
 
 ![Bác Carla nhìn sang và đọc thấy số này.](figs/02-vi.svg)
 
-Bác Carla gật đầu. Bác lấy một sợi dây dài, buộc đò này vào đò kia, rồi chèo sang. Đò nối đuôi nhau như vịt con theo vịt mẹ.
+"Ba mươi!" bác Carla đọc to rồi gật đầu. Bác lấy một sợi dây dài, buộc đò này vào đò kia, rồi chèo sang. Đò nối đuôi nhau như vịt con theo vịt mẹ.
 
 ![Em có thấy gì lạ không?](figs/03-vi.svg)
 
-Một đò, hai đò, ba đò! Trên bảng ghi bao nhiêu người, bác Carla mang sang đủ bấy nhiêu chỗ.
+Một đò, hai đò, ba đò! Đò nào cũng có mười chỗ. Trên bảng ghi bao nhiêu người, bác Carla mang sang đủ bấy nhiêu chỗ.
 
-"Còn những ai nữa đâu cả rồi?" bác hỏi.
+"Thế những người kia đâu cả rồi?" bác hỏi.
 
 Mọi người ngoái lại sau lưng. Có ông nhấc mũ lên, ngó cả vào trong mũ. Chẳng còn ai.
 
-Mọi người xuống đò. Ngồi kín ghế dài phía trước rồi mới tới ghế phía sau.
+Mọi người xuống đò. Họ ngồi kín dãy dưới trước, rồi mới ngồi lên dãy trên.
 
 ![Nhìn từ trên xuống nhé. Chỗ nào đã có người ngồi?](figs/04-vi.svg)
 
@@ -43,7 +43,7 @@ Lúc nãy Oliver viết số gì lên bảng nhỉ? Nếu là em, em sẽ viết
 
 Alice xóa bảng bằng tay áo. Lần này hai bạn không lẩm nhẩm nữa. Hai bạn nhìn đò mà viết.
 
-Có một đò đầy. Alice viết số 1 cho đò đầy.
+Có một đò đầy, đủ mười người. Alice viết số 1 cho đò đầy.
 
 Có ba người ngồi đò sau. Cô bé viết số 3 cho ba người ấy.
 
@@ -68,15 +68,15 @@ Còn ba mươi người thì phải đông thế này cơ.
 | Đò đầy viết trước, rồi sang ba người.
 :::
 
-Hai con đò sang bờ bên kia. Con đò thứ ba ở lại.
+Hai con đò sang bờ bên kia. Con đò thứ ba ở lại, buồn thiu.
 
-Giáo sư Abel ngắm con đò ấy. Ngày nào ông cũng ngồi câu ở đúng một chỗ. Ở đây có tới mười chỗ để chọn.
+Giáo sư Abel, ông già hay ngồi câu trên bến, thấy thương quá. Ông bước xuống đò, đếm ghế: mười. Ông đếm khách: một.
 
-Ông ngồi câu ở chỗ thứ nhất, rồi chỗ thứ hai, rồi chỗ thứ ba.
+Ông cởi giày, cho giày ngồi một ghế. Cái xô ngồi một ghế. Cái mũ rơm cũng ngồi một ghế.
 
-"Chỗ nào ngồi cũng êm," ông bảo.
+"Đấy," ông bảo con đò, "hôm nay cũng đông khách đấy chứ."
 
-![Ông đã đổi chỗ mấy bước rồi?](figs/07-vi.svg)
+![Mấy ghế đã có "khách"? Còn mấy ghế trống?](figs/07-vi.svg)
 
 ## Đến lượt em
 
@@ -85,7 +85,7 @@ Em lấy một cái khay, lót một tờ giấy vào trong. Trên giấy, em v�
 ![Trên khay đã đủ mười. Em sẽ viết số nào?](figs/08-vi.svg)
 
 1. Đặt mỗi ô một cái kẹp cho tới khi đầy khay. Còn thừa bao nhiêu, em để bên cạnh.
-2. Viết số ra giấy. Viết số 1 cho khay đầy trước. Rồi viết xem bên cạnh còn mấy cái.
+2. Viết số ra giấy. Viết số 1 cho khay đầy trước. Rồi đếm xem bên cạnh còn mấy cái, viết số ấy vào sau.
 3. Cất đi một cái ở bên cạnh khay, rồi viết số mới. Cứ thế cho tới khi bên cạnh chẳng còn cái nào.
 
 Em nhìn lại các số vừa viết nhé. Chữ số nào thay đổi? Chữ số nào đứng yên?
@@ -104,13 +104,15 @@ Trong số 13, chữ số 1 là 1 **chục**, chữ số 3 là 3 **đơn vị**.
 
 ::: {.answers}
 **Trả lời.** 1. Số 17. Viết 1 cho đò đầy, viết 7 cho bảy người ở đò sau. 2. Một đò đầy, đò sau có sáu người. Chữ số đầu nói về đò đầy, chữ số sau nói về những người còn lại. 3. Nói rằng không còn ai phải ngồi đò sau.
+
+Trong các số em viết cho cái khay, chữ số 1 đứng yên, vì khay vẫn đầy. Chữ số đứng sau bé dần: 13, 12, 11, 10. Còn trên đò của giáo sư, bốn ghế đã có "khách", sáu ghế trống.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Mỗi số từ 11 đến 19 gồm một chục và mấy đơn vị. Khi bé nhìn mười cái như một chục trọn vẹn, không phải mười cái rời nhau, thì sau này học số lớn hơn và đặt tính sẽ nhẹ nhàng hơn nhiều.
+**Ý chính.** Mỗi số từ 11 đến 19 gồm một chục và mấy đơn vị. Bé cần nhìn số mười theo cả hai cách: đó là một con đò đầy, mà trong đò vẫn có đủ mười người. Sau này học số lớn hơn và đặt tính đều dựa vào đó.
 
-**Khi bé nhầm.** Mười ba và ba mươi nghe na ná nhau, nên bé dễ viết lẫn. Đừng vội bảo là sai. Hãy hỏi: "Số của con có mấy đò đầy?" Có bé lại đếm từ một cho đến mười ba. Khi ấy, bố mẹ lấy tay che cái khay đầy rồi hỏi: "Dưới tay mẹ có mấy cái?"
+**Khi bé nhầm.** Mười ba và ba mươi nghe na ná nhau, nên bé dễ viết lẫn. Đừng vội bảo là sai. Hãy hỏi: "Số của con có mấy đò đầy?" Cũng có thể bé viết 103, vì nghe thấy "mười" rồi "ba". Bé nghĩ như thế là có lý. Bố mẹ cắt một số 3 nhỏ, đặt đè lên số 0 của số 10: số mười vẫn nằm nguyên bên dưới. Truyện sau sẽ làm đúng như thế với mấy tấm biển. Có bé lại đếm từ một cho đến mười ba. Khi ấy, bố mẹ lấy tay che cái khay đầy rồi hỏi: "Dưới tay mẹ có mấy cái?"
 
 **Ngày mai.** Trên đường đi, cùng bé tìm các số từ 11 đến 19 ở số nhà hay bảng giá. Bố mẹ nói: "Một đò đầy, thêm sáu người." Bé đoán xem là số nào. Rồi đổi vai.
 

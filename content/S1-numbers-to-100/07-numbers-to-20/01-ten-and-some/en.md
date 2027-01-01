@@ -9,7 +9,7 @@ Carla is on the far side of the water, and so are all the ferries.
 
 She cannot hear a word from there. But she has good eyes, and Oliver has a big board.
 
-![How many people want to cross? Touch each hat.](figs/01-en.svg)
+![How many people are waiting beside Alice? Touch each hat.](figs/01-en.svg)
 
 Alice walks past the people and touches the air in front of each hat.
 
@@ -21,17 +21,17 @@ So he writes the three, and after it he writes the one. He holds up the board wi
 
 ![This is what Carla reads.](figs/02-en.svg)
 
-Carla nods. She takes a long rope and ties her boats together. Then she rows, and the boats come after her like ducks.
+"Thirty-one!" says Carla, and she nods. She takes a long rope and ties her boats together. Then she rows, and the boats come after her like ducks.
 
 ![What is odd here?](figs/03-en.svg)
 
-One ferry, two ferries, three ferries! And a little rowing boat with one seat. Carla has brought a seat for everybody on the board.
+One ferry, two ferries, three ferries, and ten seats in each of them! And a little red rowing boat with one seat. Carla has read the board well. She has brought exactly as many seats as it says.
 
 "And where are the others?" she asks.
 
 The people look behind them. One man looks under his hat. There are no others.
 
-They climb in and sit down, first on the front bench and then on the bench behind it.
+They climb in and sit down. First they fill the near row, and then the far row.
 
 ![Look down from above. Which seats are taken?](figs/04-en.svg)
 
@@ -43,7 +43,7 @@ What did Oliver write on the board? And what would *you* write?
 
 Alice wipes the board with her sleeve. This time nobody listens. They look.
 
-One ferry is full. For the full ferry Alice writes a 1.
+One ferry is full, and that is ten people. For the full ferry Alice writes a 1.
 
 Three people sit in the next one. For the three people she writes a 3.
 
@@ -53,7 +53,7 @@ Three people sit in the next one. For the three people she writes a 3.
 
 "But I heard the three first," says Oliver.
 
-That is true. In the word, the three pushes in at the front. On the board, the full ferry goes first.
+That is true. In the word, the three pushes in at the front. But everybody has agreed that on a board the full ferry goes first. Otherwise Carla would bring the wrong boats every day.
 
 And for 31? Carla had brought the right boats for that. Only the people were missing.
 
@@ -66,8 +66,8 @@ And for 31? Carla had brought the right boats for that. Only the people were mis
 
 | Ten on the ferry, and then it is full.
 | Three on the next one, and Carla can pull.
-| Say it out loud, and the three is first out.
-| Write it, and turn it the right way about.
+| Three is the first when you say it out loud.
+| Ten is the first when you write for the crowd.
 :::
 
 Off they go, and the third ferry goes home with its wind.
@@ -88,7 +88,7 @@ Take a baking tray and lay a sheet of paper in it. Draw two rows of five large s
 2. Write the number on a slip of paper. First write a 1 for the full tray. Then write how many lie beside it.
 3. Take one of the loose things away and write the new number. Do it again, until nothing lies beside the tray.
 
-Look at the numbers that you have written. Which digit changes each time? Which one stays?
+Look at the numbers that you have written. What stays at the front each time? And what changes behind it?
 
 ## The mathematical secret
 
@@ -103,14 +103,16 @@ In 13, the 1 is one **ten**, and the 3 is three **ones**.
 3. One ferry is full, and nobody sits in the next one. So what is the 0 in 10 telling Carla?
 
 ::: {.answers}
-**Answers.** 1. 15. A 1 for the full ferry, and a 5 for the five people. 2. One ferry is full, and seven people sit in the next one. The first digit tells of the full ferry, and the second one of the others. 3. That nobody is left over for the next ferry.
+**Answers.** 1. 15. A 1 for the full ferry, and a 5 for the five people. 2. One ferry is full, and seven people sit in the next one. The 1 tells of the full ferry, and the 7 of the others. 3. That nobody is left over for the next ferry.
+
+In your numbers from the tray, the 1 stays at the front, because the tray stays full. Behind it the number gets smaller: 13, 12, 11, 10.
 :::
 
 ## For the grown-up
 
-**The idea.** The numbers from 11 to 19 are one ten and some ones. When your child sees the ten as one full thing, and no longer as ten single ones, the larger numbers and the written sums have a floor to stand on.
+**The idea.** The numbers from 11 to 19 are one ten and some ones. Your child needs two views of the ten: it is one full ferry, and there are also ten people in it. The larger numbers and the written sums stand on that.
 
-**If it goes wrong.** Many children write 31 for thirteen. They have listened well, because English says the three first. Do not say that it is wrong. Ask: "Where is the full ferry in your number?" If your child starts at one again and counts all thirteen, cover the full tray with your hand and ask: "How many are under my hand?"
+**If it goes wrong.** Your child may write 31 for thirteen. That is well heard, because English says the three first. Ask: "Where is the full ferry in your number?" Or your child may write 103, a ten and then a three. That is well thought. Cut out a small 3 and lay it over the 0 of a 10. Then the ten is still there underneath, and the next tale does the same with plates. If your child starts at one again and counts all thirteen, cover the full tray with your hand and ask: "How many are under my hand?"
 
 **Tomorrow.** Look for house numbers, prices or buses from 11 to 19. Say one as a ferry: "One ferry full, and six." Your child says which number it is. Then change over.
 

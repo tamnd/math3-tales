@@ -34,10 +34,13 @@ def seats(numbers, special=None):
     return lambda x, y, k, seat: hat(x, y, k, numbers.get(seat, 0), (special or {}).get(seat))
 
 
-def walker(x, y, k=1.0, number=0, look=1):
-    """A person from the side, 108 high with the hat; the feet stand at (x, y). Two walkers 42 k apart do not touch."""
+def walker(x, y, k=1.0, number=0, look=1, kind=None):
+    """A person from the side, 108 high with the hat; the feet stand at (x, y). Two walkers 42 k apart do not touch. kind: as for hat()."""
     c, coat, size = COLOURS[number % 7], COATS[number % 6], (1, .93, .97, .9, 1.03)[number % 5]
     band = ('', '<path d="M-9 -95 H9" stroke="#fff" stroke-width="4"/>', '<path d="M0 -104 V-93" stroke="#fff" stroke-width="5"/>')[number // 7 % 3]
+    if kind:
+        c, band = {'star': ('#3f4f8f', f'<path d="{STAR}" transform="translate(0 -99) scale(.8)" fill="{GOLD}" stroke-width="1"/>'),
+                   'flower': ('#cf5f86', f'<g transform="translate(0 -99) scale(.75)">{flower()}</g>')}[kind]
     return (f'<g transform="translate({x} {y}) scale({k * size * look} {k * size})" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M-6 -28 V-2 h6 M6 -28 V-2 h6" fill="none" stroke="#4a4a55" stroke-width="6.5"/>'
             f'<path d="M-9 -66 Q0 -71 9 -66 L15 -26 H-15 Z" fill="{coat}"/><path d="M-9 -60 L-14 -38 M9 -60 L14 -38" fill="none"/><circle cy="-80" r="12.5" fill="{kit.SKIN}"/>'
             f'<path d="M-11 -90 Q-10 -108 0 -108 Q10 -108 11 -90 Z" fill="{c}"/>{band}<path d="M-17 -90 H17" stroke="{INK}" stroke-width="5"/><path d="M-16 -90 H16" stroke="{c}" stroke-width="2.6"/>'
@@ -159,7 +162,7 @@ def bowl_top(x, y, k=1.0):
 
 
 def frame(s, x, y, size, filled, draw):
-    """A paper ferry: ten squares in two rows of five, filled like the ferry (front row first). draw(x, y, i) gives one thing."""
+    """A paper ferry: ten squares in two rows of five, filled like the ferry (the near row first). draw(x, y, i) gives one thing."""
     assert filled <= 10
     s.rect(x, y, 5 * size, 2 * size, CREAM, INK, 2.4, r=5)
     for i in range(10):
@@ -183,7 +186,7 @@ def closed_box(x, y, w, h, ribbon='#cf4a3c', words='10'):
 
 
 def open_box(s, x, y, things, draw, w=62, h=84):
-    """The box from above: two rows of five places. things: the numbers of the places that are still taken, 0 to 9, the front row first."""
+    """The box from above: two rows of five places. things: the numbers of the places that are still taken, 0 to 9, the near row first."""
     s.rect(x - 12, y - 12, 5 * w + 24, 2 * h + 24, '#d3ae74', DARK, 2.6, r=4)
     for i in range(10):
         row, column = divmod(i, 5)
@@ -203,3 +206,42 @@ def paper_person(x, y, k=1.0, number=0):
     c = COLOURS[number % 7]
     return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"><path d="M-18 -76 H26 L34 -7 H24 Z" fill="#d9d2c0"/><path d="M-22 -70 H22 L26 0 H-26 Z" fill="#fff"/>'
             f'<path d="M-11 -12 Q0 -38 11 -12 Z" fill="{c}"/><circle cy="-38" r="10" fill="{kit.SKIN}"/><path d="M-9 -45 Q0 -60 9 -45 Z" fill="{c}"/><path d="M-13 -45 H13" stroke-width="3"/><path d="M-3.5 -38 h.1 M3.5 -38 h.1" stroke-width="3" stroke-linecap="round"/><path d="M-3 -33.5 q3 2.4 6 0" fill="none" stroke-width="1.2"/></g>')
+
+
+def carla_top(x, y, k=1.0):
+    """Carla from above at the round end of a ferry, with a white cap and her long oar. She has no seat, and the white cap is on no passenger."""
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{INK}" stroke-width="1.6"><path d="M8 -50 L26 74" stroke="{DARK}" stroke-width="5" stroke-linecap="round"/><path d="M21 62 L33 60 L39 96 L27 98 Z" fill="{WOOD}"/>'
+            f'<ellipse rx="13" ry="25" fill="#1f6f8f"/><path d="M4 -20 L13 -12 M4 20 L17 12" stroke="#1f6f8f" stroke-width="8" stroke-linecap="round"/><circle cx="13" cy="-12" r="4.4" fill="#b98058"/><circle cx="17" cy="12" r="4.4" fill="#b98058"/>'
+            f'<path d="M-3 -13 Q-18 -11 -17 0 Q-18 11 -3 13" fill="{INK}"/><circle r="14.5" fill="#fff"/><path d="M-9 -12 Q-20 0 -9 12 Q-14 0 -9 -12 Z" fill="{INK}"/><circle cx="-6" r="3" fill="{GOLD}" stroke-width="1"/></g>')
+
+
+def steers(s, x, y, k=1.0):
+    """Carla on the ferry(s, x, y, k): she stands at the round end, where there is no seat."""
+    s.add(carla_top(x + 305 * k, y + 85 * k, .72 * k))
+
+
+def two_plates(x, y, number, k=1.0, turn=0):
+    """The number plate of a post from 11 to 20. On 11 to 19 a small yellow plate lies over the 0 of the 10; on the 20 a small 2 lies over the 1."""
+    assert 11 <= number <= 20
+    small, side = (str(number)[1], 1) if number < 20 else ('2', -1)
+    return (f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})">' + plate(0, 0, str(number), 1)
+            + f'<rect x="{-2 if side == 1 else -47}" y="-41" width="49" height="82" rx="7" fill="{GOLD}" stroke="{DARK}" stroke-width="3"/>'
+            + f'<text x="{21 * side + side * 2}" y="23" font-size="64" font-weight="600" text-anchor="middle" fill="{INK}">{small}</text></g>')
+
+
+def posts(s, at, y, numbers, size):
+    """These plates below the boards of landing.jetty, which has the boards at y. The digits are as high as the numbers that the jetty writes itself."""
+    for n in numbers:
+        s.add(two_plates(at(n), y + 18 + size * .65, n, size / 64))
+
+
+def asleep(x, y, k=1.0, number=0, kind=None):
+    """A passenger with a full stomach, flat on the grass, 108 k long. (x, y) is the middle; the face looks up to the sky."""
+    belly = f'<ellipse cx="9" cy="-46" rx="11" ry="19" fill="{COATS[number % 6]}" stroke="{INK}" stroke-width="1.6"/>'
+    return f'<g transform="translate({x + 54 * k} {y}) rotate(-90) scale({k})"><g>{belly}</g></g>' + f'<g transform="translate({x + 54 * k} {y}) rotate(-90)">{walker(0, 0, k, number, 1, kind)}</g>'
+
+
+def box_side(x, y, w, h, things, draw, gap):
+    """An open box from the side with its lower left corner at (x, y): the things stand in it and look over the rim. draw(x, y, i) gives one thing on its base."""
+    first = x + w / 2 - gap * (len(things) - 1) / 2
+    return ''.join(draw(first + gap * j, y - h + 14, i) for j, i in enumerate(things)) + f'<path d="M{x} {y - h} H{x + w} V{y} H{x} Z" fill="#e6c99a" stroke="{DARK}" stroke-width="2.6" stroke-linejoin="round"/><path d="M{x} {y - h + 12} H{x + w}" stroke="{DARK}" stroke-width="1.4"/>'
