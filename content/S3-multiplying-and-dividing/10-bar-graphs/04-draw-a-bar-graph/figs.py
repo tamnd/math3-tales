@@ -7,7 +7,6 @@ from pathlib import Path
 from types import SimpleNamespace
 
 import kit
-from landing import DARK, INK
 from market import BOX, board, closed_box, cloth, egg, hall
 from sheet import Sheet, both
 
