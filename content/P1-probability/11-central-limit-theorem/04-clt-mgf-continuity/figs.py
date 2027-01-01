@@ -6,16 +6,16 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import WHEEL, crowd, parcel, poisson, rare, sold, wheel
 
 TEXT = {
-    'en': dict(crates=('LAWS', 'HANGERS'), notice='1 cheese', field='field', weight='weight at t = 1/2', mean='mean 2.41', nail='at 0 all have the height 1',
-               laws=['tubas', 'wheel', 'always 1'], visitors='{} visitors', limit='limit', tubas='tubas sold in a day', chance='chance', day='day {}', parcel='parcel', shows='scale at t = 1: {}',
-               road=[('Two crates', 'tables or curves'), ('The scale', 'with a screw t'), ('One nail', 'at 0 each is 1'), ('Near hangers', 'give near laws'), ('1 + c/n', 'to the power n'), ('One way only', 'the parcel')],
-               titles=['A cart with a heavy crate and a light crate, and the market master with a cheese', 'Five weights on the scale: 1, 1, 1, 1.65 and 7.39', 'Three curves that meet at the height 1 above 0',
-                       'The hangers for 4, 10 and 100 visitors and their limit', 'Bars for 0 to 6 tubas, for 10 and 100 visitors and in the limit', 'The parcel on three days, and what the scale shows', 'The road of this tale']),
-    'vi': dict(crates=('PHÂN PHỐI', 'MÓC ÁO'), notice='1 phô mai', field='phần ghi', weight='trọng lượng tại t = 1/2', mean='trung bình 2,41', nail='ở số 0, tất cả cao bằng 1',
-               laws=['kèn tuba', 'vòng quay', 'luôn bằng 1'], visitors='{} khách', limit='giới hạn', tubas='số kèn tuba bán được trong một ngày', chance='xác suất', day='ngày thứ {}', parcel='bưu kiện', shows='cân tại t = 1: {}',
-               road=[('Hai chiếc thùng', 'bảng số hay đường cong'), ('Chiếc cân', 'có núm vặn t'), ('Chung một chiếc đinh', 'ở số 0 đều bằng 1'), ('Móc áo gần nhau', 'thì phân phối gần nhau'), ('1 + c/n', 'lũy thừa n'), ('Chỉ một chiều', 'chiếc bưu kiện')],
-               titles=['Chiếc xe chở một thùng nặng, một thùng nhẹ, và ông quản chợ với bánh phô mai', 'Năm trọng lượng trên cân: 1, 1, 1, 1,65 và 7,39', 'Ba đường cong gặp nhau ở độ cao 1 phía trên số 0',
-                       'Móc áo khi có 4, 10 và 100 khách, cùng giới hạn', 'Các cột cho 0 đến 6 cây kèn, với 10 khách, 100 khách và ở giới hạn', 'Bưu kiện trong ba ngày và số mà cân chỉ', 'Con đường của câu chuyện này']),
+    'en': dict(crates=('LAWS', 'HANGERS'), notice='1 cheese', field='field with the number', left='left side, 15 times as high', weight='weight at t = 1/2', mean='mean 2.41', nail='at 0 all have the height 1',
+               laws=['tubas', 'wheel', 'always 1'], visitors='{} visitors', limit='limit', tubas='tubas sold in a day', chance='chance', day='day {}', parcel='parcel', shows='hanger at t = 1: {}',
+               road=[('Two crates', 'tables or curves'), ('The hanger', 'the mean of weights'), ('One nail', 'at 0 each is 1'), ('Near hangers', 'give near laws'), ('1 + c/n', 'to the power n'), ('One way only', 'the parcel')],
+               titles=['A cart with a heavy crate and a light crate, and the market master with a cheese', 'The five weights 1, 1, 1, 1.65 and 7.39', 'Three curves that meet at the height 1 above 0',
+                       'The hangers for 4, 10 and 100 visitors and their limit', 'Bars for 0 to 6 tubas, for 10 and 100 visitors and in the limit', 'The parcel on three days, and the hanger at t = 1', 'The road of this tale']),
+    'vi': dict(crates=('PHÂN PHỐI', 'MÓC ÁO'), notice='1 bánh phô mai', field='phần ghi số', left='bên trái, cao gấp 15 lần', weight='trọng lượng tại t = 1/2', mean='trung bình 2,41', nail='ở số 0, tất cả cao bằng 1',
+               laws=['kèn tuba', 'vòng quay', 'luôn bằng 1'], visitors='{} khách', limit='giới hạn', tubas='số kèn tuba bán được trong một ngày', chance='xác suất', day='ngày thứ {}', parcel='bưu kiện', shows='móc áo tại t = 1: {}',
+               road=[('Hai chiếc thùng', 'bảng số hay đường cong'), ('Móc áo', 'trung bình trọng lượng'), ('Chung một chiếc đinh', 'ở số 0 đều bằng 1'), ('Móc áo gần nhau', 'thì phân phối gần nhau'), ('1 + c/n', 'lũy thừa n'), ('Chỉ một chiều', 'chiếc bưu kiện')],
+               titles=['Chiếc xe chở một thùng nặng, một thùng nhẹ, và ông quản chợ với bánh phô mai', 'Năm trọng lượng 1, 1, 1, 1,65 và 7,39', 'Ba đường cong gặp nhau ở độ cao 1 phía trên số 0',
+                       'Móc áo khi có 4, 10 và 100 khách, cùng giới hạn', 'Các cột cho 0 đến 6 cây kèn, với 10 khách, 100 khách và ở giới hạn', 'Bưu kiện trong ba ngày và móc áo tại t = 1', 'Con đường của câu chuyện này']),
 }
 
 
@@ -42,8 +42,8 @@ def crate(s, x, y, w, h, words, notice, low=0):
         s.line(x, y + k * h / 3, x + w, y + k * h / 3, '#8f6d3f', 1.5)
     s.rect(x + w / 2 - 58, y + h / 2 - 17 + low, 116, 32, '#fffdf4', INK, r=3)
     s.text(x + w / 2, y + h / 2 + 5 + low, words, bold=True, size=17)
-    s.rect(x + w - 88, y + 8, 80, 24, '#f6edc9', GREY, r=2)
-    s.text(x + w - 48, y + 25, notice, size=14)
+    s.rect(x + w - 128, y + 8, 120, 24, '#f6edc9', GREY, r=2)
+    s.text(x + w - 68, y + 25, notice, size=14)
 
 
 def crates(t, num):
@@ -116,6 +116,14 @@ def nearer(t, num):
     s.path('M' + 'L'.join(f'{X(-1 + i / 60):.1f} {Y(rare(-1 + i / 60)):.1f}' for i in range(121)), stroke=INK, width=3)
     s.text(X(1) + 10, Y(rare(1)) - 4, t['limit'], at='start', bold=True)
     s.dot(X(0), Y(1), INK, 6)
+    U, V = (lambda x: 262 + 150 * x), (lambda y: 232 - 144 * y)
+    s.rect(70, 64, 204, 180, '#fff', GREY, 1.5, r=5)
+    for h in (.28, 1):
+        s.line(U(-1), V(h), U(0), V(h), PALE, 1)
+        s.text(U(-1) - 5, V(h) + 5, num(h), at='end', size=13)
+    for n, colour in ((4, GREY), (10, BLUE), (100, ORANGE), (0, INK)):
+        s.path('M' + 'L'.join(f'{U(-i / 60):.1f} {V(crowd(n, -i / 60) if n else rare(-i / 60)):.1f}' for i in range(61)), stroke=colour, width=2)
+    s.text(172, 54, t['left'], size=14, bold=True)
     return s
 
 

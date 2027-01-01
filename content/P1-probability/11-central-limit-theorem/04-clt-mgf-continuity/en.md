@@ -9,31 +9,31 @@ The next morning two crates from the archive stood at the market gate, and on ea
 
 ![Figure 1. Two crates and one cheese. The left crate holds all the numbers, and the right one holds only curves.](figs/01-en.svg)
 
-First the model, because a tuba is quickly sold on paper. There are $n$ visitors. Each of them buys a tuba with the chance $2/n$, and none of them looks at what the others do. So the mean is $n\cdot\frac2n=2$ tubas a day, whether many people come or few. The question is whether the rest also stays the same.
+First the model. There are $n$ visitors. Each of them buys a tuba with the chance $2/n$, independently of the others. So the mean is $n\cdot\frac2n=2$ tubas a day, whether many people come or few. The question is whether the rest of the law also stays nearly the same.
 
-## A scale with a screw
+## What a hanger is
 
-A hanger is a whole law on one curve; we know this from chapter 9. One can think of it as a scale with a screw. Let us put the market wheel on it, the one with the five equal fields 0, 0, 0, 1 and 4. The screw is set to a number $t$. Then the scale does not weigh a field with $x$ buns as $x$. It weighs it as $e^{tx}$, and it shows the mean of all the weights. For $t=\frac12$ this looks as follows.
+Choose a number $t$, give each value $x$ of a law the weight $e^{tx}$, and take the mean of the weights: this mean, for each $t$, is the hanger of the law. The name comes from chapter 9, where all the chances of a law hung like tickets on one curve. Take the market wheel with the five equal fields 0, 0, 0, 1 and 4. For $t=\frac12$ its weights are these.
 
 | Field | 0 | 0 | 0 | 1 | 4 | Mean |
 |---|---:|---:|---:|---:|---:|---:|
 | Weight | 1 | 1 | 1 | 1.65 | 7.39 | 2.41 |
 
-If one turns the screw up, the large numbers become very heavy. If one turns it below 0, they become light, and the small numbers count most. So each position of the screw looks at the law in another way, and if one draws the mean weight above each $t$, one gets a curve. Its long name is the **moment generating function**, and it is written like this:
+For a large $t$ the large numbers become very heavy. For a $t$ below 0 they become light, and the small numbers count most. So each $t$ looks at the law in another way, and if one draws the mean weight above each $t$, one gets a curve. Its long name is the **moment generating function**, and it is written like this:
 
 $$M(t)=\text{the mean of }e^{tX}.$$
 
-![Figure 2. The market wheel on the scale, with the screw at one half. The four buns weigh more than all the rest together.](figs/02-en.svg)
+![Figure 2. The weights of the five fields of the market wheel for t = 1/2. The four buns weigh more than all the rest together.](figs/02-en.svg)
 
-We bring two things along from chapter 9. If one adds independent numbers, their hangers are multiplied. And if two laws have the same finite hanger on some interval around 0, they are the same law, and nothing has been lost on the scale.
+We bring two things along from chapter 9. If one adds independent numbers, their hangers are multiplied. And if two laws have the same finite hanger on some interval around 0, they are the same law.
 
-But the same is a strict word. The market master needed only *nearly* the same. Alice proposed to weigh each law once and to compare the results, and because $t=0$ is the simplest number, she took $t=0$. The wheel weighed 1. The tubas weighed 1. Everything in the market weighed 1. Oliver had seen it coming: $e^{0\cdot x}$ is 1 for each $x$, so at 0 all hangers hang from the same nail. One has to look to both sides of the nail.
+The market master needed only *nearly* the same. Alice proposed to weigh each law once and to compare the results, and because $t=0$ is the simplest number, she took $t=0$. The wheel weighed 1. The tubas weighed 1. Everything in the market weighed 1. Oliver had seen it coming: $e^{0\cdot x}$ is 1 for each $x$, so at 0 all hangers hang from the same nail. One has to look to both sides of the nail.
 
 ![Figure 3. Three hangers: exactly one bun for each customer, the market wheel, and the tubas. At 0 they all have the height 1. Next to it they separate.](figs/03-en.svg)
 
-How far to each side? A small interval is enough, and this is the news of today. If the hangers of some laws come near to the hanger of a law, for each $t$ in a small interval around 0, then the laws themselves come near to this law, in the way of 11.2: the chance of "at most $x$" tends to the right one wherever the limit does not jump. This is called the **continuity theorem**. A small change in the hanger means a small change in the law.
+How far to each side? A small interval is enough, and this is the news of today. If the hangers of some laws come near to the hanger of a law, for each $t$ in a small interval around 0, then the laws themselves come near to this law, in the way of 11.2: the chance of "at most $x$" tends to the right one wherever the limit does not jump. This is called the **continuity theorem**.
 
-We take it on trust. The full proof is in the volume on measure and probability (P3), but one can say what it has to do. First it must show that no chance runs away to very large numbers. The hangers see to that. If the scale shows 31 at $t=1$, then ten or more tubas can only have a small chance, since each such case weighs at least $e^{10}\approx22\,000$, and $31/22\,000$ is about 0.0014. Second, it must show that only one law can be waiting at the end. It is so because two laws cannot share a hanger. The market master wrapped up the cheese, sighed and paid for the light crate.
+We take it on trust. The full proof is in the volume on measure and probability (P3), but one can say what it has to do. First it must show that no chance runs away to very large numbers. We shall see below, at the tubas, how the hangers prevent this. Second, suppose that some of the laws came near to one law and some to another. Both would have the same hanger, and two different laws cannot share one. The market master wrapped up the cheese, sighed and paid for the light crate.
 
 ::: {.verse}
 **On the Nail**
@@ -48,15 +48,15 @@ We take it on trust. The full proof is in the volume on measure and probability 
 | The curves that together began at the nail
 |     Grow apart there, some narrow, some wide.
 |
-| And two that are close on both sides of the nail,
-|     However you squint or you stare,
-| Are close in their chances as well, at each place
-|     Where there isn't a jump standing there.
+| And if they come close on both sides of the nail,
+|     The laws will come close as a pair
+| In every "at most", if you ask as you should,
+|     And not at a jump in the stair.
 :::
 
 ## Many times nearly one
 
-In the crate lay a slip of paper with a single line. The reason is this. One visitor buys nothing with the chance $1-\frac2n$, which weighs 1, and one tuba with the chance $\frac2n$, which weighs $e^t$. So his hanger is
+In the crate lay a slip of paper, and on it stood only $e^{2(e^t-1)}$. Where does this come from? One visitor buys nothing with the chance $1-\frac2n$, which weighs 1, and one tuba with the chance $\frac2n$, which weighs $e^t$. So his hanger is
 
 $$\left(1-\frac2n\right)\cdot1+\frac2n\cdot e^t=1+\frac{2(e^t-1)}n.$$
 
@@ -64,7 +64,7 @@ The visitors are independent, so $n$ equal hangers are multiplied, and that make
 
 $$\left(1+\frac{2(e^t-1)}n\right)^n.$$
 
-What becomes of it when the crowd grows? Oliver said 1, for the bracket goes to 1, and 1 times 1 stays 1. Alice said that a number above 1 grows beyond all limits if one multiplies it with itself often enough. Both reasons sound good, and both answers are wrong. The bracket creeps towards 1 just as fast as the power grows. Take the simplest case $\left(1+\frac1n\right)^n$: for $n=10$ it is 2.594, for 100 it is 2.705, for 1000 it is 2.717, and it tends to $e=2.718\dots$. The logarithm shows the reason. For a small $u$, $\ln(1+u)$ is nearly $u$, so $n$ times the logarithm of $1+\frac cn$ is nearly $n\cdot\frac cn=c$. Hence
+What becomes of it when the crowd grows? Oliver said 1, for the bracket goes to 1, and 1 times 1 stays 1. Alice said that a fixed number above 1 grows beyond all limits if one multiplies it with itself often enough. Both sentences are true, but neither fits: the bracket is never quite 1, and it is not fixed either. Take the simplest case $\left(1+\frac1n\right)^n$: for $n=10$ it is 2.594, for 100 it is 2.705, for 1000 it is 2.717, and it tends to $e=2.718\dots$. The logarithm shows the reason. For a small $u$, $\ln(1+u)$ is nearly $u$, so $n$ times the logarithm of $1+\frac cn$ is nearly $n\cdot\frac cn=c$. Hence
 
 $$\left(1+\frac cn\right)^n\to e^c.$$
 
@@ -77,9 +77,15 @@ This remains true if $c$ still changes a little with $n$, as long as it settles 
 | 1000 | 0.28 | 3.66 | 30.90 |
 | limit | 0.28 | 3.66 | 31.08 |
 
-![Figure 4. The hangers of the tuba stall for 4, 10 and 100 visitors, and the curve to which they tend.](figs/04-en.svg)
+Here we also see why no chance can run away. At $t=1$ no hanger in the table is higher than 31.08. But each case with ten or more tubas has at least the weight $e^{10}\approx22\,000$. So the chance of such a day is at most $31.08/22\,000$, about 0.0014, for each number of visitors.
 
-Whose hanger is the limit? It belongs to the law of Poisson with the mean 2, which we met in chapter 5 and which gives the chance $e^{-2}\,2^k/k!$ to the number $k$. One finds its hanger by weighing each $k$ with $e^{tk}$ and adding up, and the series of the exponential function does the rest. Now the theorem may speak: the hangers come near, so the laws come near. Between two whole numbers nothing jumps, so we may ask there, for example at one half: "at most a half" means no tuba at all. In this way we get each single chance.
+![Figure 4. The hangers of the tuba stall for 4, 10 and 100 visitors, and the curve to which they tend. The small window shows the left side 15 times as high.](figs/04-en.svg)
+
+Whose hanger is the limit? It belongs to the law of Poisson with the mean 2, which we met in chapter 5 and which gives the chance $e^{-2}\,2^k/k!$ to the number $k$. To find its hanger we weigh each $k$ with $e^{tk}$ and add up. The series $1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots=e^x$ helps us, with $x=2e^t$:
+
+$$\sum_{k\ge0}e^{tk}\cdot e^{-2}\frac{2^k}{k!}=e^{-2}\sum_{k\ge0}\frac{(2e^t)^k}{k!}=e^{-2}\,e^{2e^t}.$$
+
+This is $e^{2(e^t-1)}$. The hangers come near, so the laws come near, says the theorem. Between two whole numbers nothing jumps, so we may ask there, for example at one half: "at most a half" means no tuba at all. In this way we get each single chance.
 
 | Tubas | 0 | 1 | 2 | 3 or more |
 |---|---:|---:|---:|---:|
@@ -88,17 +94,17 @@ Whose hanger is the limit? It belongs to the law of Poisson with the mean 2, whi
 | 1000 visitors | 0.135 | 0.271 | 0.271 | 0.323 |
 | limit | 0.135 | 0.271 | 0.271 | 0.323 |
 
-(The last digits are rounded.) So one does not have to know how many visitors come, if only there are many: on 0.135 of all days no tuba is sold, and this is about one day in 7.4. The market master wrote it down, and the heavy crate went back unopened. In Chapter 5 this law came from the formulas of the single bars. Now it came from the hangers, and we did not need to look at one bar.
+(The last digits are rounded.) So one does not have to know how many visitors come, if only there are many: on about 135 of 1000 days no tuba is sold, and this is one day in 7.4. The market master wrote it down, and the heavy crate went back unopened. In chapter 5 this law came from the formulas of the single bars. Now it came from the hangers.
 
 ![Figure 5. The number of tubas that are sold in a day, for 10 visitors, for 100 visitors and in the limit.](figs/05-en.svg)
 
 ## A parcel and an empty hook
 
-At the bottom of the crate lay two more things. The first was the hanger of a parcel. On day number $n$ a parcel comes with the chance $1/n$, and if it comes, it weighs $n$ pounds. Otherwise the postman brings 0 pounds. The chance of 0 is $1-\frac1n$, so 0.9 on day 10 and 0.99 on day 100, and it tends to 1. The laws come near to the law of somebody who never gets anything. And the hangers? At $t=1$ the scale shows
+At the bottom of the crate lay two more things. The first was the hanger of a parcel. On day number $n$ a parcel comes with the chance $1/n$, and if it comes, it weighs $n$ pounds. Otherwise the postman brings 0 pounds. The chance of 0 is $1-\frac1n$, so 0.9 on day 10 and 0.99 on day 100, and it tends to 1. The laws come near to the law of somebody who never gets anything. And the hangers? At $t=1$ the hanger of day $n$ is
 
 $$1-\frac1n+\frac{e^n}n.$$
 
-This is 2203.5 on day 10, and on day 20 more than 24 million. But the hanger of "always 0" is 1 everywhere. The laws come together, and the hangers fly apart, because the scale gives an enormous weight to a parcel that hardly ever comes. So the theorem has a direction. From near hangers one may conclude near laws. Nobody has promised the way back.
+This is 2203.5 on day 10, and on day 20 more than 24 million. But the hanger of "always 0" is 1 everywhere. The laws come near one another and the hangers do not, because $e^{tx}$ gives an enormous weight to a parcel that hardly ever comes. So the theorem has a direction. From near hangers one may conclude near laws, but not the other way round.
 
 ![Figure 6. The parcel on days 2, 5 and 10. The bar at 0 grows, and the parcel moves away to the right. The hanger at t = 1 does not settle down at all.](figs/06-en.svg)
 
@@ -117,9 +123,9 @@ The second thing was a hook with nothing on it. It belonged to a quite orderly l
 |     With a parcel too big for the door.
 |
 | We look at his days, and we nod, and we say
-|     There is nothing, as good as, to weigh.
-| But the scale on the wall gives a groan, for it thinks
-|     Of the parcel by night and by day.
+|     That nothing is nearly his load.
+| But the hanger bends down, for it thinks of the day
+|     When the parcel comes up the road.
 :::
 
 We came to the market for the hill and not for the tubas. The hill has a hanger too, chapter 9 has calculated it, and it is a short one: $e^{t^2/2}$. So the way is open. We must weigh a standardized sum, for the coins, for the wheel, for anything with a hanger, and look what comes out for many terms. But the wheel and the coin look so different. Why should $t^2/2$ come out both times, and what becomes of all that is lopsided in the wheel?
@@ -142,7 +148,7 @@ How to read the signs: $\mathbb E$ is the mean, and $M_X$ is the hanger of $X$. 
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| The hanger M(t) | A scale with a screw t | Put a whole law on one curve |
+| The hanger M(t) | The mean of the weights of all fields | Put a whole law on one curve |
 | At 0 each hanger is 1 | All of them on one nail | Compare on an interval around 0, one place is too little |
 | Near hangers give near laws | Pay for the light crate | Find a limit without looking at the bars |
 | 1 + c/n to the power n | Many times nearly one | Limits of products with many equal factors |
