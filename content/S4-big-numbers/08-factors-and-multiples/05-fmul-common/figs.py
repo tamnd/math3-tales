@@ -44,9 +44,9 @@ def night(s, x, w, h, second, k=1.0, look=1, lamp_at=None, cat_at=None):
     s.add(lantern(round(tx, 1), round(top, 1), round(.86 * k, 3), False))
     if big:
         s.add(f'<circle cx="{tx:.1f}" cy="{top - 45 * k:.1f}" r="{34 * k:.1f}" fill="{FLASH}" opacity=".8"/>', spark(tx, top - 45 * k, 17 * k))
-    s.add(quay_lamp(round(lx, 1), round(g + 30 * k, 1), 1.15 * k, False) if not small else '<g transform="translate({:.1f} 0) scale(-1 1) translate({:.1f} 0)">'.format(lx, -lx) + quay_lamp(round(lx, 1), round(g + 30 * k, 1), 1.15 * k, True) + '</g>')
+    s.add(quay_lamp(round(lx, 1), round(g + 30 * k, 1), 1.15 * k, False) if not small else f'<g transform="translate({lx:.1f} 0) scale(-1 1) translate({-lx:.1f} 0)">' + quay_lamp(round(lx, 1), round(g + 30 * k, 1), 1.15 * k, True) + '</g>')
     if not small:                                                           # the same lamp, turned to the cat, when it is dark
-        s.body[-1] = '<g transform="translate({:.1f} 0) scale(-1 1) translate({:.1f} 0)">'.format(lx, -lx) + s.body[-1] + '</g>'
+        s.body[-1] = f'<g transform="translate({lx:.1f} 0) scale(-1 1) translate({-lx:.1f} 0)">' + s.body[-1] + '</g>'
     cy = g + 26 * k
     if small:
         s.add(lies(cx, cy, 1.25 * k, -1))

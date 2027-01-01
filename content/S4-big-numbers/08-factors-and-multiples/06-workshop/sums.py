@@ -21,13 +21,13 @@ if __name__ == '__main__':
     beans = sorted((len(frames(n)) + 1 for n in cards), reverse=True)       # one for each pair and one for the full floor
     assert beans[0] == 6 and sum(beans[:6]) <= 40                           # five cards, and one more when it is a draw
     strip = factors(24)
-    assert strip == [1, 2, 3, 4, 6, 8, 12, 24] and [(a, b) for a, b in zip(strip[:4], strip[::-1])] == [(1, 24), (2, 12), (3, 8), (4, 6)]
+    assert strip == [1, 2, 3, 4, 6, 8, 12, 24] and [(a, b) for a, b in zip(strip[:4], strip[::-1], strict=False)] == [(1, 24), (2, 12), (3, 8), (4, 6)]
     assert len(factors(36)) == 9 and factors(36)[4] == 6 and factors(12)[-1] == 12 and 9 * 3 == 27
     gap = [n for n in strip if n not in (3, 8)]                              # two partners forgotten: the strip does not notice
-    assert all(a * b == 24 for a, b in zip(gap, gap[::-1]))
+    assert all(a * b == 24 for a, b in zip(gap, gap[::-1], strict=True))
     for out in strip:                                                       # one forgotten: it does
         rest = [n for n in strip if n != out]
-        assert any(a * b != 24 for a, b in zip(rest, rest[::-1]))
+        assert any(a * b != 24 for a, b in zip(rest, rest[::-1], strict=True))
     assert [n for n in (18, 26, 30, 44, 60) if n % 6] == [26, 44] and 26 - 24 == 44 - 42 == 2
     assert [f for f in frames(20) if f[1] <= 6] == [(4, 5)]
     assert factors(18) == [1, 2, 3, 6, 9, 18]
