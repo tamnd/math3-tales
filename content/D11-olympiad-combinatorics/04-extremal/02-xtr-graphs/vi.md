@@ -7,7 +7,7 @@ by: "Bác thủy thủ, nói về chuyện phơi phóng"
 
 Bác thủy thủ chưa bao giờ có được con tàu như ý, nên bác vẽ nó lên sàn nhà mà giữ. Bức vẽ bằng phấn trắng chiếm gần hết gian phòng. Không ai được giẫm lên tàu, vì vậy khách muốn đến bàn trà thì phải đi men theo tường.
 
-Đó là một con tàu để giặt giũ. Tàu khác, bác bảo, người ta tính chỗ chở hàng trước, còn áo thì gặp sợi dây nào vắt lên sợi ấy. Con tàu này có mười cột buồm, hai mươi sợi dây, và sợi nào cũng để phơi áo. Hai cây cột cái là $A$ và $B$. Tám cây cột con đứng thành từng đôi: $C$ và $D$, $E$ và $F$, $G$ và $H$, $I$ và $J$. Mỗi đôi có một sợi dây nối hai cột với nhau, thế là bốn sợi. Rồi từ mỗi cột con, một sợi chạy sang $A$ và một sợi chạy sang $B$, thêm mười sáu sợi nữa.
+Đó là một con tàu để giặt giũ. Tàu có mười cột buồm, hai mươi sợi dây, và sợi nào cũng để phơi áo. Hai cây cột cái là $A$ và $B$. Tám cây cột con đứng thành từng đôi: $C$ và $D$, $E$ và $F$, $G$ và $H$, $I$ và $J$. Mỗi đôi có một sợi dây nối hai cột với nhau, thế là bốn sợi. Rồi từ mỗi cột con, một sợi chạy sang $A$ và một sợi chạy sang $B$, thêm mười sáu sợi nữa.
 
 ![Hình 1. Con tàu mười cột, nhìn từ trên xuống. Các đoạn thẳng là hai mươi sợi dây.](figs/01-vi.svg)
 
@@ -21,7 +21,7 @@ Các điểm, với những đoạn nối một số cặp điểm, gọi chung 
 
 ## Oliver về nhà quá sớm
 
-Oliver được phép đi trên bức vẽ, miễn là cởi giày. Cậu xuất phát từ $A$, sang $C$, rồi sang $D$. Một trong ba sợi dây ở $D$ dẫn về $A$, và cậu đi luôn sợi ấy, vì người ta đã dặn là phải về chỗ cũ. Được một vòng ba cột. Cậu bèn thử lại từ những chỗ khác.
+Oliver được phép đi trên bức vẽ, miễn là cởi giày. Cậu xuất phát từ $A$, sang $C$, rồi sang $D$. Một trong ba sợi dây ở $D$ dẫn về $A$, và cậu đi luôn sợi ấy. Cậu bảo: gặp dây dẫn về nhà mà bỏ qua thì biết bao giờ mới gặp lại. Được một vòng ba cột. Cậu thử từ những chỗ khác, lần nào cũng thế.
 
 | Cậu đã đi | Sợi dây đưa cậu về | Số cột trong vòng |
 |---|---|---:|
@@ -31,17 +31,17 @@ Oliver được phép đi trên bức vẽ, miễn là cởi giày. Cậu xuất
 
 ![Hình 2. Ba chuyến đi của Oliver. Chuyến nào cũng chỉ có ba cột.](figs/02-vi.svg)
 
-Trong lúc ấy, Alice đã nhìn ra chuyến đi $A$, $C$, $B$, $E$ rồi về $A$. Vòng này có bốn cột, vậy là con tàu này ổn. Nhưng đây mới là một con tàu. Mùa đông tới sẽ có con tàu khác, và một vòng tình cờ trông thấy trên sàn hôm nay chẳng nói gì về con tàu ấy. Cái ta cần là biết nhìn vào đâu trên mọi con tàu, kể cả những con tàu chưa vẽ.
+Vì vậy cậu tin rằng con tàu này không có vòng nào lớn hơn. Nhưng trong lúc ấy, Alice đã nhìn ra chuyến đi $A$, $C$, $B$, $E$ rồi về $A$. Vòng này có bốn cột, vậy là con tàu này ổn. Mùa đông tới sẽ có con tàu khác, và một vòng tình cờ trông thấy trên sàn hôm nay chẳng nói gì về con tàu ấy. Ta cần biết phải nhìn vào đâu, dù gặp con tàu nào, kể cả những con tàu chưa vẽ.
 
 Lúc Oliver đứng ở $D$ vẫn còn một sợi dây sang $B$, mà $B$ thì cậu chưa ghé. Cậu đã quay về khi còn đi tiếp được. Vậy hãy để cậu đi tiếp chừng nào còn tới được một cột mới, và chỉ nghĩ đến đường về khi không còn cột nào như thế.
 
 ## Lối đi dài nhất
 
-Ta gọi là một **lối đi** khi ai đó theo dây đi từ cột này sang cột kia mà không dùng cột nào hai lần. Sách vở gọi lối đi như thế là **đường đi đơn**, còn vòng thì gọi là **chu trình**. Ở bàn kẹo trong mục 4.1, Alice đã hỏi đứa nhiều kẹo nhất trước tiên, vì hai đứa bên cạnh không thể hơn nó. Lần này cô bé hỏi lối đi dài nhất, nghĩa là lối đi qua nhiều cột nhất.
+Theo dây đi từ cột này sang cột kia, không dùng cột nào hai lần, thì ta gọi đó là một **lối đi**. Sách vở gọi lối đi như thế là **đường đi đơn**, còn vòng thì gọi là **chu trình**. Ở bàn kẹo, Alice đã hỏi đứa nhiều kẹo nhất. Lần này cô hỏi lối đi dài nhất, nghĩa là lối đi qua nhiều cột nhất.
 
 Có lối đi dài nhất không? Không cột nào được dùng hai lần, nên một lối đi có nhiều nhất mười cột. Vì thế chỉ có hữu hạn lối đi, mà trong hữu hạn con số thì bao giờ cũng có số lớn nhất. Ta không cần biết lối đi dài nhất là lối nào mà vẫn biết chắc là có.
 
-Trên con tàu này, ta còn chỉ ra được một lối: $C$, $D$, $A$, $E$, $F$, $B$, $G$, $H$. Lối ấy có tám cột, và không thể có nhiều hơn. Vì muốn đi từ một đôi cột con sang đôi khác thì phải qua $A$ hoặc $B$, mà mỗi cột cái chỉ dùng được một lần. Do đó một lối đi ghé được nhiều nhất ba đôi, tức là có nhiều nhất $3\cdot2+2=8$ cột.
+Trên con tàu này, ta còn chỉ ra được một lối: $C$, $D$, $A$, $E$, $F$, $B$, $G$, $H$. Lối ấy có tám cột, và không thể có nhiều hơn. Muốn từ một đôi cột con sang đôi khác thì phải qua $A$ hoặc qua $B$, mà mỗi cột cái chỉ dùng được một lần. Vậy chỉ đổi đôi được nhiều nhất hai lần, và ghé được nhiều nhất ba đôi, tức là có nhiều nhất $3\cdot2+2=8$ cột.
 
 Giờ hãy nhìn vào cột cuối cùng, cột $H$. Ở đó có ba sợi dây. Ba sợi ấy dẫn đi đâu?
 
@@ -55,13 +55,13 @@ Chúng dẫn về $G$, về $B$ và về $A$, và cả ba cột này đều đã
 
 Phần còn lại là đếm, đếm từ cột cuối ngược về. Lùi một bước: có một cột. Lùi hai bước: cũng có một cột. Thế nhưng có tới ba sợi dây dẫn ngược, và chúng dẫn đến ba cột khác nhau, vì giữa hai cột không bao giờ có hai sợi. Hai sợi có thể kết thúc trong hai bước ấy. Sợi thứ ba thì phải lùi ít nhất ba bước.
 
-![Hình 5. Trong vòng hai bước chỉ có hai chỗ. Sợi dây thứ ba phải lùi xa hơn.](figs/05-vi.svg)
+![Hình 5. Lùi một hoặc hai bước thì chỉ có hai chỗ. Sợi dây thứ ba phải lùi xa hơn.](figs/05-vi.svg)
 
 Hãy lấy sợi dây lùi xa nhất và bắt đầu từ cây cột ở đầu kia của sợi ấy. Từ đó cứ theo lối đi cho tới cột cuối. Quãng này có ít nhất ba bước, nghĩa là ít nhất bốn cột. Rồi sợi dây đưa ta về chỗ cũ, và vòng khép lại. Trên con tàu của bác thủy thủ, sợi lùi xa nhất đi năm bước, từ $H$ về $A$, và ta được vòng $A$, $E$, $F$, $B$, $G$, $H$ gồm sáu cột.
 
 ![Hình 6. Vòng mà cột cuối tìm ra. Hai cột C và D có trên lối đi nhưng không có trong vòng. Còn I và J thì lối đi không hề ghé.](figs/06-vi.svg)
 
-Ta chỉ dùng ba điều luật, và dùng việc số cột là hữu hạn. Vậy con tàu nào bác thủy thủ vẽ ra cũng có một vòng đi qua ít nhất bốn cột. Nếu đổi số dây, vẫn đếm y như thế.
+Ta chỉ dùng ba điều luật, và dùng đến chuyện số cột hữu hạn. Vậy con tàu nào bác thủy thủ vẽ ra cũng có một vòng đi qua ít nhất bốn cột. Đổi số dây đi thì vẫn đếm y như thế.
 
 | Mỗi cột có ít nhất | Sợi xa nhất lùi ít nhất | Vòng có ít nhất |
 |---:|---:|---:|
@@ -78,40 +78,38 @@ Khi mỗi cột có ít nhất ba sợi, liệu có hứa được năm cột kh
 
 Oliver đi lại trên bức vẽ một lần nữa. Cậu chẳng tìm lối đi dài nhất. Cậu chỉ sang cột mới chừng nào còn sang được: $A$, $C$, $B$, $D$. Tới đó cậu đứng co một chân và báo rằng mình bí rồi. Cả ba sợi dây ở $D$ đều dẫn về những cột cậu đã ghé. Bác thủy thủ bắt tay cậu.
 
-Bởi vì phép chứng minh chẳng có chỗ nào hỏi lối đi dài bao nhiêu. Ta chỉ cần lối đi không kéo dài được nữa ở cột cuối. Mà cứ sang cột mới mãi thì sớm muộn cũng đến lúc ấy, chậm nhất là khi đã dùng hết các cột. Thế là ta biết rằng có một vòng, và còn có hẳn một cách tìm: cứ sang cột mới cho tới khi bí, rồi theo sợi dây lùi xa nhất mà về. Từ $D$, đó là sợi dây về $A$, lùi ba bước, và vòng tìm được là $A$, $C$, $B$, $D$.
+Thế là đủ. Phép chứng minh chẳng có chỗ nào hỏi lối đi dài bao nhiêu. Ta chỉ cần lối đi không kéo dài được nữa ở cột cuối. Mà cứ sang cột mới mãi thì sớm muộn cũng đến lúc ấy, chậm nhất là khi đã dùng hết các cột. Thế là ta biết rằng có một vòng, và còn có hẳn một cách tìm: cứ sang cột mới cho tới khi bí, rồi theo sợi dây lùi xa nhất mà về. Từ $D$, đó là sợi dây về $A$, lùi ba bước, và vòng tìm được là $A$, $C$, $B$, $D$.
 
 ::: {.verse}
 **Lời cây cột cuối**
 
-| Theo dây, hết cột này sang
-| Cột kia, cột mới, cả hàng chưa qua.
-| Tới cùng, dây buộc có ba,
-| Sợi nào cũng dẫn về nhà đã quen.
-| Dây đầu lùi cột kế bên,
-| Dây hai thì cột trước liền, hoặc xa.
-| Dây ba phải vượt hai nhà,
-| Bốn cây hoặc nữa, thành ra một vòng.
+| Theo dây đi mãi, đi hoài,
+| Toàn sang cột mới, không hai lượt nào.
+| Cột cùng, dây buộc trên cao:
+| Ba dây đều dẫn trở vào lối quen.
+| Dây đầu về cột kế bên,
+| Dây hai lùi một bước thêm, hết rồi.
+| Dây ba phải vượt xa xôi,
+| Thành vòng bốn cột, đủ nơi phơi đồ.
 :::
 
-Sao Alice không hỏi luôn vòng dài nhất? Nghe thế gọn hơn. Nhưng lúc đầu chưa ai biết là có vòng nào hay không, mà trong một cái hộp rỗng thì lấy đâu ra cái dài nhất. Còn lối đi thì lúc nào cũng có, vì chỉ một cây cột đứng một mình cũng đã là một lối đi.
-
-Có những thứ khác cũng đẩy tới tận cùng được. Hãy sơn mỗi cột màu đỏ hoặc màu xanh. Chỉ có hữu hạn cách sơn, nên có một cách cho nhiều dây nối đỏ với xanh nhất. Trong cách sơn ấy, ở cột nào cũng có ít nhất một nửa số dây dẫn sang màu kia. Vì nếu ở một cột có quá nửa số dây dẫn đến cột cùng màu, ta chỉ việc sơn cột ấy sang màu kia, và được một cách sơn tốt hơn cách tốt nhất.
+Sao Alice không hỏi luôn vòng dài nhất? Lúc đầu chưa ai biết là có vòng nào hay không. Còn lối đi thì lúc nào cũng có, vì chỉ một cây cột đứng một mình cũng đã là một lối đi.
 
 ## Tấm lưới dài ra mãi
 
-Việc số cột là hữu hạn cần cho chỗ nào? Hãy hình dung một con tàu không có chỗ tận cùng. Từ một cột ở giữa, ba sợi dây chạy ra ba cột mới. Từ mỗi cột này lại có hai sợi chạy ra hai cột mới nữa, rồi từ mỗi cột ấy lại hai sợi, cứ thế không dứt. Cột nào cũng có ba sợi dây, đúng như luật. Đi ra một bước thì có $4$ cột, hai bước thì $10$, rồi $22$, rồi $46$.
+Ta đã dùng đến chuyện số cột hữu hạn ở chỗ nào? Hãy hình dung một con tàu không có chỗ tận cùng. Từ một cột ở giữa, ba sợi dây chạy ra ba cột mới. Từ mỗi cột này lại có hai sợi chạy ra hai cột mới nữa, rồi từ mỗi cột ấy lại hai sợi, cứ thế không dứt. Sợi dây nào cũng dẫn ra xa thêm một bước, không sợi nào nối hai cột cách đều cột giữa. Cột nào cũng có ba sợi dây, đúng như luật. Đi ra một bước thì có $4$ cột, hai bước thì $10$, rồi $22$, rồi $46$.
 
 ![Hình 8. Tấm lưới chỉ mọc ra ngoài. Cột nào cũng có ba sợi dây, và chỉ một sợi trong số đó dẫn vào phía trong.](figs/08-vi.svg)
 
-Con tàu này không có vòng nào. Giả sử có một vòng, hãy nhìn vào cột xa tâm nhất trên vòng ấy. Vòng vào cột này theo một sợi dây và đi ra theo một sợi khác. Không sợi nào trong hai sợi dẫn ra xa hơn, nên cả hai đều dẫn vào trong. Thế nhưng mỗi cột chỉ có một sợi dẫn vào trong, riêng cột ở giữa thì chẳng có sợi nào. Vậy ở đây kết luận sai, và phép chứng minh không bắt đầu được: cứ đi ra ngoài mãi thì không bao giờ bí, và không có lối đi nào là dài nhất.
+Con tàu này không có vòng nào. Giả sử có một vòng, hãy nhìn vào cột xa tâm nhất trên vòng ấy. Vòng vào cột này theo một sợi dây và đi ra theo một sợi khác. Không sợi nào trong hai sợi dẫn ra xa hơn, nên cả hai đều dẫn vào trong. Thế nhưng mỗi cột chỉ có một sợi dẫn vào trong, riêng cột ở giữa thì chẳng có sợi nào. Vậy ở đây kết luận sai, và phép chứng minh vấp ngay ở bước đầu: cứ đi ra ngoài mãi thì không bao giờ bí, và không có lối đi nào là dài nhất.
 
 ## Con đường đã đi
 
 ![Hình 9. Bốn bước để tìm ra vòng.](figs/09-vi.svg)
 
-Dấu hiệu của loại câu đố này là ta có thể ghép dần từng mảnh một, thành một lối đi, một chuỗi hay một hàng, mà số mảnh thì hữu hạn. Khi đó hãy lấy một cái không kéo dài thêm được nữa và nhìn vào chỗ cuối của nó. Thứ mà ta định nối thêm vào hẳn đã có mặt ở đó rồi.
+Loại câu đố này có một dấu hiệu: ta ghép dần được từng mảnh một, chẳng hạn thành một lối đi, mà số mảnh thì hữu hạn. Khi đó hãy lấy một cái không kéo dài thêm được nữa và nhìn vào mảnh cuối. Mảnh nào nối được với mảnh cuối cũng đã có mặt trong đó rồi, nếu không thì ta đã nối thêm được.
 
-Bác thủy thủ xóa một sợi dây trên sàn rồi vẽ lại cho thẳng hơn một chút. Oliver đi tìm đôi giày ở phía sau cột buồm và gặp một cái thùng. Trong thùng đầy những miếng mút ngâm nước lạnh, ngoài thùng dán một tờ giấy, mời năm người đứng rải rác trong phòng rồi cùng một lúc ném vào người đứng gần mình nhất. Cậu quay lại, chân vẫn đi tất, vì có một điều cậu muốn biết trước đã. Có chắc là sẽ có một người khô không?
+Oliver đi tìm đôi giày ở phía sau cột buồm và gặp một cái thùng. Trong thùng đầy những miếng mút ngâm nước lạnh, ngoài thùng dán một tờ giấy, mời năm người đứng rải rác trong phòng rồi cùng một lúc ném vào người đứng gần mình nhất. Cậu quay lại, chân vẫn đi tất, vì có một điều cậu muốn biết trước đã. Có chắc là sẽ có một người khô không?
 
 ## Bí mật toán học
 
@@ -131,18 +129,19 @@ Cách đọc các ký hiệu: $d$ là số dây ít nhất ở mỗi cột. Các
 |---|---|---|
 | Một vòng | Lối đi dài nhất, rồi nhìn vào cột cuối | Số cột phải hữu hạn |
 | Một vòng mà tự tôi tìm được | Một lối đi đã bí | Chỉ sang cột mới, và về theo sợi dây lùi xa nhất |
-| Thật nhiều dây nối đỏ với xanh | Cách sơn có nhiều dây như thế nhất | Sơn lại một cột thì không được tốt hơn |
-| Đừng chọn | Vòng dài nhất | Đã biết là có vòng nào chưa? |
-| Chứng tỏ không hứa được quá bốn | Bốn cột nối với nhau từng đôi một | Một lời hứa cho mọi con tàu, và một con tàu không thể hơn |
+| Thật nhiều dây nối đỏ với xanh (bài 4) | Cách sơn có nhiều dây như thế nhất | Sơn lại một cột thì không thể tốt hơn |
+| Biết chắc rằng có vòng | Đừng lấy vòng dài nhất, vì có khi chẳng có vòng nào | Lối đi thì lúc nào cũng có, vòng thì chưa chắc |
+| Chứng tỏ không hứa được năm cột | Bốn cột nối với nhau từng đôi một | Lời hứa phải đúng với mọi con tàu, nên muốn bác bỏ thì một con tàu là đủ |
 
 ## Thử nghĩ xem
 
 1. Một bức vẽ có hữu hạn cột, có ít nhất một sợi dây, và không có vòng nào. Hãy chứng tỏ rằng có một cột mang đúng một sợi dây.
 2. Trên một con tàu, cột nào cũng có ít nhất hai sợi dây. Bạn hứa được gì về các vòng của nó? Có vẽ được một con tàu như thế với sáu cột mà không vòng nào có quá ba cột không?
-3. Trên một con tàu có ít nhất một sợi dây. Với mỗi cột, những cột ở đầu kia các sợi dây của nó luôn có số dây khác nhau từng đôi một. Hãy chứng tỏ rằng có một cột mang đúng một sợi dây. Gợi ý: trước hết hãy hỏi cột nhiều dây nhất.
+3. Trên một con tàu có ít nhất một sợi dây. Lấy một cột bất kỳ: trong những cột có dây nối với cột ấy, không có hai cột nào cùng số dây. Hãy chứng tỏ rằng có một cột mang đúng một sợi dây. Gợi ý: trước hết hãy hỏi cột nhiều dây nhất.
+4. Mỗi cột của một con tàu được sơn đỏ hoặc xanh, và cách sơn này cho nhiều dây nối đỏ với xanh nhất có thể. Hãy chứng tỏ rằng ở cột nào cũng có ít nhất một nửa số dây dẫn sang màu kia.
 
 ::: {.answers}
-**Lời giải.** 1. Lấy một lối đi dài nhất. Lối ấy có ít nhất hai cột, vì có một sợi dây. Mọi sợi dây ở cột cuối đều dẫn trở lại lối đi. Nếu có hai sợi thì sợi xa hơn sẽ khép thành một vòng. Vậy chỉ có một sợi. 2. Có một vòng đi qua ít nhất ba cột, như trong bảng. Với sáu cột, hãy vẽ hai vòng rời nhau, mỗi vòng ba cột. Cột nào cũng có hai sợi dây, và ngoài hai vòng ấy không còn vòng nào khác. 3. Gọi $A$ là cột nhiều dây nhất, chẳng hạn có năm sợi. Năm cột ở đầu kia, mỗi cột có ít nhất một sợi và nhiều nhất năm sợi, vì không cột nào hơn $A$. Chúng mang năm số khác nhau lấy từ $1$, $2$, $3$, $4$, $5$, nên số nào cũng phải có mặt, kể cả số $1$. Thay năm bằng một số khác thì lý do vẫn thế.
+**Lời giải.** 1. Lấy một lối đi dài nhất. Lối ấy có ít nhất hai cột, vì có một sợi dây. Mọi sợi dây ở cột cuối đều dẫn trở lại lối đi. Nếu có hai sợi thì sợi xa hơn sẽ khép thành một vòng. Vậy chỉ có một sợi. 2. Có một vòng đi qua ít nhất ba cột, như trong bảng. Với sáu cột, hãy vẽ hai vòng rời nhau, mỗi vòng ba cột. Cột nào cũng có hai sợi dây, và ngoài hai vòng ấy không còn vòng nào khác. 3. Gọi $A$ là cột nhiều dây nhất, chẳng hạn có năm sợi. Năm cột nối với nó, mỗi cột có ít nhất một sợi và nhiều nhất năm sợi, vì không cột nào hơn $A$. Chúng mang năm số khác nhau lấy từ $1$, $2$, $3$, $4$, $5$, nên số nào cũng phải có mặt, kể cả số $1$. Thay năm bằng một số khác thì lý do vẫn thế. 4. Chỉ có hữu hạn cách sơn, nên có một cách tốt nhất. Giả sử ở một cột nào đó có quá nửa số dây dẫn đến cột cùng màu. Sơn cột ấy sang màu kia. Khi đó ở cột ấy có nhiều dây nối đỏ với xanh hơn trước, còn những chỗ khác không đổi. Thế là được một cách sơn tốt hơn cách tốt nhất, vô lý.
 :::
 
 ## Ghi chú lịch sử

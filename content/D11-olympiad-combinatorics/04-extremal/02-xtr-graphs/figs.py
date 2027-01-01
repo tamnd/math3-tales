@@ -6,7 +6,7 @@ from sums import FOUR, ROPES, TRIANGLES, WAY, net, reach, ring, tree
 
 HULL = '#efe6d2'
 TEXT = {
-    'en': dict(bow='bow', back='{} back', step='1 step back', steps='{} steps back', last='last mast', new='a new mast?', longer='then the way would go on',
+    'en': dict(back='{} back', step='1 step back', steps='{} steps back', last='last mast', new='a new mast?', longer='then the way would go on',
                one='one place', third='the third rope', far='3 steps or more', four='4 masts, 3 ropes at each', round='a ring over all four', on='and so on', after=['1 step: {} masts', '2 steps: {} masts', '3 steps: {} masts'],
                road=[('A longest way', 'finitely many ways'), ('Its last mast', 'nowhere new to go'), ('Three ropes back', 'one goes 3 steps or more'), ('The ring', 'at least 4 masts')],
                titles=['A ship from above with masts A to J. Each small mast is joined to its partner, to A and to B',
@@ -16,7 +16,7 @@ TEXT = {
                        'The last mast and the masts one and two steps before it. The third rope reaches farther back',
                        'The ship with the ring A, E, F, B, G, H', 'Four masts that are all joined, and a ring over all four',
                        'A net that grows outward from one mast: 1, 3, 6 and 12 masts', 'Four boxes: a longest way, its last mast, three ropes back, the ring']),
-    'vi': dict(bow='mũi tàu', back='lùi {}', step='lùi 1 bước', steps='lùi {} bước', last='cột cuối', new='cột mới?', longer='thế thì còn đi tiếp được',
+    'vi': dict(back='lùi {}', step='lùi 1 bước', steps='lùi {} bước', last='cột cuối', new='cột mới?', longer='thế thì còn đi tiếp được',
                one='một chỗ', third='sợi dây thứ ba', far='từ 3 bước trở lên', four='4 cột, mỗi cột 3 sợi dây', round='một vòng qua cả bốn cột', on='cứ thế mãi', after=['1 bước: {} cột', '2 bước: {} cột', '3 bước: {} cột'],
                road=[('Lối đi dài nhất', 'chỉ có hữu hạn lối'), ('Cột cuối', 'không còn cột mới'), ('Ba sợi dây lùi', 'một sợi lùi ít nhất 3 bước'), ('Vòng khép lại', 'ít nhất 4 cột')],
                titles=['Con tàu nhìn từ trên xuống với các cột từ A đến J. Mỗi cột con nối với cột cùng đôi, với A và với B',
@@ -49,7 +49,6 @@ def closed(way):
 def problem(t, num):
     s = Sheet(700, 380)
     ship(s, t)
-    s.text(652, 272, t['bow'], size=15)
     return s
 
 
