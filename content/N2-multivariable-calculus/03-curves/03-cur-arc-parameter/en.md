@@ -1,251 +1,168 @@
 ---
-title: A Clock That Counts Steps
+title: The Clock Stays at Home
+form: 2
+quote: "The distance is always the same. It is only I who am different."
+by: "Barsev, asked why he had come so late"
 ---
 
-::: sofar
-**The story so far.** The rope for the Long Bend has been bought. It has 800 metres, it weighs 80 kilos, and only the mule can carry it up. At the top somebody must knock pegs into the rock, somebody must hand over the pegs, and somebody must let out the rope, all at the same time and at the same place. For this Barsev has written a list. He sat over it until after ten, and it is a good list.
+"An hour," said Barsev. "A quarter of an hour," said the boy who rode with the post. Alice had only asked how far it was to the spring.
+
+They would have quarrelled until dark, and both of them were right. Barsev the mule driver, who starts each step from where he is, walked there with his mule Perhaps in an hour. The post had a young mule that had never yet thought about anything, and it did the same path in fifteen minutes. So how far is it?
+
+Oliver meant to settle the matter with science. He tied the alarm clock from the station to the saddle of Perhaps and sent her off. The clock was old and rang when it liked. It rang after ten minutes. Perhaps heard a bell, thought that it was three o'clock, and sat down for her oats. Ten minutes later she gave up hope and walked on. At forty past it rang again. She reached the spring after exactly one hour. "I told you so," said Barsev. "She always sits down twice. She does not need a clock for it."
+
+## Two timetables
+
+Alice had laid the rope of yesterday along the path, all its bends included, and found $600$ metres. She wrote down for both mules how many metres of the path were behind them at each time.
+
+| Minutes | 0 | 10 | 15 | 20 | 30 | 40 | 50 | 60 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Perhaps with the clock, metres | 0 | 150 | 150 | 150 | 300 | 450 | 450 | 600 |
+| The mule of the post, metres | 0 | 400 | 600 | | | | | |
+
+These two rows have nothing in common but the first number and the last. Then she asked the other way round. Not "how many metres after so many minutes", but "when was she at this metre".
+
+| At the metre | 0 | 150 | 300 | 450 | 600 |
+|---|---:|---:|---:|---:|---:|
+| Perhaps, minutes | 0 | 10 to 20 | 30 | 40 to 50 | 60 |
+| The mule of the post, minutes | 0 | 3.75 | 7.5 | 11.25 | 15 |
+| What one sees there | station | bent pine | white rock | gate | spring |
+
+![Figure 1. One path, 600 metres long, with a post at each 150 metres. Above it the minutes of Perhaps, below it those of the post.](figs/01-en.svg)
+
+Look at the last row. It is the same for both mules. At metre $300$ there is a white rock, and it is there for a slow mule, for a quick one, for one that sits, and at night when nobody comes. Minutes belong to a walk. Metres belong to the path.
+
+"So we leave the clock out," said Alice. Barsev untied it. He had wanted to do so for some time.
+
+## Marks instead of hours
+
+A curve needs a number for each place, we said in 3.1, and we took the hour. But nobody forces us to. Let the number be $s$, the metres that lie behind us on the path. For each $s$ from $0$ to $600$ there is exactly one place. This number $s$ is called the **arc parameter**. "Arc" is only an old word for a piece of a bent line.
+
+Whoever walks so that $s$ itself is the clock walks one metre in each unit of time. The speed is always $1$: one metre of path for each metre of path. That sounds like a joke, but it is the whole use of the thing. The pace is gone, and what is left tells about the path alone.
+
+![Figure 2. Metres walked against minutes. For Perhaps the line has two level steps, for the post it is steep and straight. The height of 600 is the same.](figs/02-en.svg)
+
+How does one get from hours to metres? One adds up. The metres walked until the time $t$ are the integral of the speed from the start to $t$, by 3.2. Call this number $s(t)$. By the fundamental theorem of N1 Chapter 9 the function $s(t)$ grows exactly as fast as the speed says: $s'(t)$ is the speed at the time $t$. In the picture the speed is the slope, and a rest is a level step.
+
+::: {.verse}
+**How Far?**
+
+| "How far is the spring?" "An hour," said he.
+|     "A quarter," the post boy cried.
+| And both of them told what was true to see,
+|     And nobody there had lied.
+|
+| "How far is the spring?" "As far as the rope,"
+|     Said Alice, and showed the end.
+| "Six hundred metres along the slope,
+|     Whoever may ride it, friend."
 :::
 
-*After 20 minutes, duck*, it said on the cardboard. *After 45 minutes, do not shout. After 70 minutes, drink. After 90 minutes, half way, wait. After two hours, the top. After two hours and 56 minutes, slowly. After three hours, there.*
+## The stairs round the tower
 
-"There is a rock hanging over the path," said Barsev. "And snow over another piece of it, and that doesn't like noise. There's one spring. You can't see any of it in the fog. So you go by this."
+A path with a speed that never changes is easiest. Halfway to the spring stands a round watchtower with its stairs on the outside. Its wall is $4$ metres from the middle. The steps go up by $3$ metres while one goes round by the angle $1$, so after the angle $t$ one is at $(4\cos t,\ 4\sin t,\ 3t)$. This curve is called a **helix**.
 
-"By this," said Oliver and looked at the back of the cardboard too. But there was nothing on it.
+How long is one round? Its angle is $2\pi$. On the ground the round is $2\pi\cdot4=8\pi\approx25.1$ metres, and it climbs $2\pi\cdot3=6\pi\approx18.8$ metres. Now Alice did what she did with the label on a jar. She took the wall off in her mind and rolled it flat. The stairs become a straight line, the long side of a triangle:
 
-They wanted to practise first, in the morning and without the mule. She went at half past two, with a rope or without one, and not before. Everybody copied the list. Everybody got a watch from Barsev, and at nine o'clock by all the watches they left stone two. Oliver took the hammer. The professor took the pegs. Alice pulled the little sledge with a ball of red thread on it, that was the rope.
+$$\sqrt{(8\pi)^2+(6\pi)^2}=10\pi\approx31.4.$$
 
-After five minutes none of them saw the others any more. But that did not matter, they had the list.
+![Figure 3. Left, the stairs round the tower, dashed where the tower hides them. Right, one round with the wall rolled out flat. It is the long side of a triangle.](figs/03-en.svg)
 
-## Half way
+The speed says the same. The velocity is $(-4\sin t,\ 4\cos t,\ 3)$, and its length is $\sqrt{16\sin^2t+16\cos^2t+9}=\sqrt{25}=5$ at each time. Five metres for each unit of angle make $5\cdot2\pi=10\pi$ for a round. So after $s$ metres the angle is $\frac s5$. We put this in place of $t$ and have the stairs with metre marks:
 
-After twenty minutes Oliver ducked. He was standing on an open slope, and over him there was only fog. He counted to ten and came up again. He was in a bad temper anyway, because five minutes before a rock had hit him on the head.
+$$\Bigl(4\cos\frac s5,\ 4\sin\frac s5,\ \frac{3s}5\Bigr).$$
 
-After forty-five minutes he did not shout. He did not even cough. It was just that he had been bored after thirty-four minutes, and had called out to ask whether the others were coming. They had heard him. The snow had heard him too. He was still getting it out of his collar.
+Try it. After $5$ metres of stairs one is $3$ metres higher, and this is the same triangle again, with the sides $4$, $3$ and $5$. The mark of metre $1$ is at about $(3.92,\ 0.79,\ 0.6)$.
 
-After twenty minutes the professor ducked as well, very politely, in front of nothing. Ten minutes later the rock took his hat off.
+## Changing the clock
 
-Alice ducked, and the rock went by over her red ribbon. She was quiet, and the snow stayed where it was. She drank from the spring. She thought that it was an excellent list.
+What happens to the arrow if the same path is walked by another clock? Take the straight path $(3t,4t)$ with the arrow $(3,4)$ and replace $t$.
 
-After ninety minutes, all at the same moment, each of them read *half way, wait*. So they waited.
+| New clock $u$ | Rule for the path | Velocity | Speed |
+|---|---|---|---:|
+| $t=u$, the old one | $(3u,\ 4u)$ | $(3,4)$ | 5 |
+| $t=2u$, runs twice as fast | $(6u,\ 8u)$ | $(6,8)$ | 10 |
+| $t=-u$, runs backwards | $(-3u,\ -4u)$ | $(-3,-4)$ | 5 |
 
-Alice stood at the flat stone, in the third corner of the zigzag. There one cannot see much on a day like this, so she took a glove and wiped the snow off the stone. On Monday she had felt a groove there under her fingers. It was a letter, and behind it came others. The stone said:
+The old arrow gets multiplied by a number, and the number is the rate of the clock: how much $t$ changes for each unit of $u$. That is the chain rule of N1, done in each coordinate. So at one place of a path all arrows, of all walkers, lie on one line. A clock can make the arrow longer or shorter or turn it round. It cannot turn it to the side.
 
-**HALF WAY. NOBODY HERE. B.**
+![Figure 4. Three clocks at one place of a path. The arrows have different lengths, one even points back, but all lie on the same tangent line.](figs/04-en.svg)
 
-She looked at it for some time. It was cold, and nobody came but Euclid, and he does not count minutes.
+And the length of the path? Twice the speed for half the time gives the same. In general this is the substitution rule for integrals of N1 Chapter 9. Only one thing is asked of the clock: its rate may never be $0$. At a rate $0$ the arrow disappears, the walker rests, and we know from 3.1 what may happen at a rest.
 
-![Figure 1. Half past ten. Everybody is waiting at half way, just as it was written.](figs/1-halfway.svg)
+So each regular curve can be marked in metres. Its speed is never $0$, so $s(t)$ grows all the time, and for each metre there is exactly one time. How many ways are there to put the marks? The boy of the post counted from the spring, of course, because he lived there. His marks and ours differ only in two things: where $0$ is, and which way is forward. A third way does not exist. If both have speed $1$, the rate from one clock to the other has the size $1$ everywhere, and because it has no jump it is always $1$ or always $-1$.
 
-At noon they were all sitting in Barsev's kitchen, and none of them was speaking to the other two.
+## Where are the marks?
 
-"I was at half way," said Oliver at last. "The whole time. For half an hour."
+"Then do it for a bent path," said Oliver. He meant the path $y=x^2$, which he could draw without help. Alice wrote it as $(t,\ t^2)$. The speed is $\sqrt{1+4t^2}$, and so at $x=0$ it is $1$, and at $x=2$ more than $4$. The metres walked from $0$ to $t$ are
 
-"*I* was at half way," said Alice.
+$$s(t)=\tfrac12t\sqrt{1+4t^2}+\tfrac14\ln\bigl(2t+\sqrt{1+4t^2}\bigr).$$
 
-"I was there too," said the professor. "I even called, but only quite softly."
+We found this in a table of integrals. Whoever takes the derivative gets the speed back, and this is a good exercise for a train. Up to $x=1$ it gives $1.479$ metres, and up to $x=2$ it gives $4.647$. So the second step to the east has more than $3$ metres of path in it.
 
-"Then you must have seen me!"
+Now Oliver wanted the marks, that is $t$ for a given $s$. He tried to solve the line above for $t$. After half an hour there were two sheets full, and he had $t$ on both sides of each. It is not his fault: $t$ stands there once outside and once inside a logarithm, and no formula of the usual functions turns this round. But the marks exist. One can look for them with a machine, by going a little forward and a little back.
 
-At the stove something fell down. It was the lid of the kettle, and Barsev picked it up. "All three of you were there," he said, "and none of you saw anybody." He said it to the kettle. Then he went out to the mule, although she had been brushed.
+| Mark, metres from the lowest point | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| $x$ of the mark, about | 0.76 | 1.21 | 1.55 | 1.84 |
 
-## The broken clock
+![Figure 5. The path y = x². Left, marks at equal steps of x. They get further and further apart on the path. Right, marks at each metre of the path.](figs/05-en.svg)
 
-"It's quite simple," said Oliver. "You're too slow. We all go at one speed. Mine."
+This is the usual state of affairs. One knows that the metre marks are there, one uses them for thinking, and one calculates with any clock that is at hand.
 
-"The mule carries eighty kilos," said Alice. "You can tell her."
+## The road so far
 
-"Then at hers."
+![Figure 6. From hours to metres, and what is left when the pace is gone.](figs/06-en.svg)
 
-"I am afraid," said the professor, "that this is still too quick for me."
-
-Oliver groaned and pulled up his trouser leg. There was the clock from Edmund's sledge, on its red strap. He had only put it on because it had been half price. "This thing here is no use either," he said. "Look at it. I got to the top at half past ten, I waited half an hour, and it shows the same as when I arrived. When I run, it runs. When I stand still, it falls asleep. It can't even do a minute."
-
-"What does it show?" asked Alice.
-
-"Two thousand four hundred. What time is that supposed to be?"
-
-"And at the larch? Did you look at it there?"
-
-He had looked at it, because he had been hoping. "Six hundred. And at the next corner twelve hundred. And there I had even been running for half of the leg."
-
-Alice put down her spoon. "You ran," she said, "and it was six hundred all the same?"
-
-"I told you. Broken."
-
-Three people walk on the same path, and each of them has their own speed. What must a list say, so that it is right for all three?
-
-## Metres
-
-"The rock doesn't come after twenty minutes," said Alice slowly. "It isn't a train. It just hangs there. *We* come to *it*, and one of us comes sooner and one comes later."
-
-"That's what I said. Too slow."
-
-"No, listen. Six hundred, and six hundred again, quick or slow. Your clock doesn't care at all how long you take. It counts how often your leg goes round! And from the stone to the larch it's nine hundred metres. So each time it ticks you're a metre and a half further on. It isn't a broken clock. It's a clock for the path."
-
-Oliver looked at his leg with new respect.
-
-"But the rock has no leg," said the professor. "What do we write for the rock?"
-
-"The metres. How far along the path it is." Alice already had the pencil. "The list is Barsev's own walk, from three years ago. Up the zigzag he needs two hours, and it's 3,600 metres. That's thirty in a minute. So after twenty minutes *he* is at metre 600. And there's the rock. It's at metre 600 for everybody, for you and for the mule and for somebody who has a sore foot."
-
-She crossed out and wrote. It went quickly, thirty times twenty, thirty times forty-five, thirty times seventy. After the top came the level piece. For this Sevlumma gave 3,200 metres on her map, and Barsev gave an hour.
-
-| Barsev's list | Alice's list |
-| --- | --- |
-| After 20 minutes, duck | Metre 600, duck |
-| After 45 minutes, do not shout | Metre 1,350, do not shout |
-| After 70 minutes, drink | Metre 2,100, drink |
-| After two hours, the top | Metre 3,600, the top |
-| After two hours and 56 minutes, slowly | Metre 6,600, slowly |
-| After three hours, there | Metre 6,800, there |
-
-She had left out one line. She did not say anything about it.
-
-"And I've got no clock on my leg," said the professor.
-
-"You have two feet," said Alice. "They stand still when you stand still."
-
-They tried it in the yard. When Oliver's left foot had gone round once, he was a metre and a half further on. With the professor it was a metre and twenty. So for Oliver the rock came after 400 ticks and for the professor after 500, and it was the same rock.
-
-![Figure 2. The three walks. The list with minutes is the upright line, and it meets them at three places. The rock is the level line.](figs/2-list.svg)
-
-When they went out, a new sign was hanging on the shed next door. *Edmund & Sons. Path Clocks. The Latest.* They cost double.
-
-"Yesterday it was broken," said Oliver.
-
-"Yesterday I had not yet understood it," said Edmund.
-
-## At five
-
-Now it also became clear who had to leave when. The mule was to be at the top at half past four, so she left at half past two, as always. The professor left at half past one. Oliver was allowed to play cards until three.
-
-At metre 600 all of them ducked, each at another time. At metre 1,350 nobody said a word. And at half past four, in thick fog, three people and a mule came to the same place on the mountain within the same minute, and no two of them had walked alike.
-
-Then they had thirty minutes. The old holes were still in the wall, one every 25 metres. The professor handed over a peg, Oliver hit it, three times on the peg and once on his thumb, and Alice walked beside the mule on the safe side and let out the rope. To their right the wall went down into the white. Nobody looked there very much. Metre 3,800. Metre 4,000, there they were at the back of the bend. At metre 4,400 Oliver tied the last knot, and there were not two metres of rope left over.
-
-The mule raised her head. It was five o'clock. She turned around on a path that was as wide as herself, and nobody knew how she did it. Then she went home, and the four others went after her. One of them was the cat. He had a hand on the rope only once, and it was a paw.
-
-![Figure 3. The Long Bend, a quarter to five. The peg, the hammer and the rope are at the same place.](figs/3-rope.svg)
-
-Shortly after the top Oliver ran into a post. He had lost his place in the counting, because he was telling them how well he had counted. Alice raised the lamp. It was an iron post, somebody had driven it deep into the rock, and letters had been beaten into it.
-
-**HALF WAY. NOBODY HERE. D.**
-
-"That's the letter from the bag," said Oliver. "The D that looks like a hammer." Then he remembered what Alice had told him about the flat stone. "But that's nonsense. A path has *one* half. One of the two must be lying."
-
-"What does your leg say?" asked Alice.
-
-He worked it out backwards. "Metre 3,400."
-
-She did not need any paper for this. "The whole path is 6,800," she said. "So D. is right. That is exactly half."
-
-"And B. is wrong!"
-
-"B. needs two hours up and one hour across. That makes three. After an hour and a half he's at the flat stone." She let the lamp sink. "He is right too. It is half of his time. And this here is half of the metres. They wanted to meet at half way, Oliver. Three years ago. They were both there, and they were both on time, and they waited until it was dark."
-
-"How far apart?" asked the professor.
-
-"Seven hundred metres," said Alice. "In fog like this."
-
-![Figure 4. One path and two halves.](figs/4-halves.svg)
-
-::: {.play #one-list}
-![](figs/play-still.svg)
-
-**One line for all.** You write a line for the list, and Oliver, Alice and the professor do what it says. Then you see where each of them was. There are four jobs, and in the last one somebody has to go back for his hat. On paper, draw a path of 18 centimetres with a rock at 6. Three coins go 4, 3 and 2 centimetres in each turn. After how many turns must each of them duck? Then write one line that is right for all three.
-:::
+In the evening Alice walked the path once more, from mark to mark, always at one metre for each beat of a song. Her arrow was now exactly $1$ long at every place. It could not grow and it could not shrink. But on the meadow it kept its direction for a hundred metres, and at the gate it swung round within two. If an arrow has nothing left to do but turn, can one read from it how sharp a bend is?
 
 ## The mathematical secret
 
-A curve $\gamma(t)$ says for each time where somebody is. Another walker goes along the same path in another way. If they never stop and never turn around, their walk is a **reparametrization** of the first one. The path is the same, the times are not. The length is the same as well, whoever walks: Oliver has 2,400 ticks of 1.5 metres, the professor has 3,000 of 1.2, and both make 3,600.
+> Let $\boldsymbol\gamma:[a,b]\to\mathbb R^n$ be a regular curve.
+>
+> **Arc parameter.** The metres walked up to the time $t$ are
+>
+> $$s(t)=\int_a^t\lVert\boldsymbol\gamma'(u)\rVert\,du,\qquad s'(t)=\lVert\boldsymbol\gamma'(t)\rVert>0.$$
+>
+> So for each $s$ from $0$ to the whole length $L$ there is one time $t(s)$, and the curve $\boldsymbol\beta(s)=\boldsymbol\gamma(t(s))$ has the same trace and the speed $1$ everywhere.
+>
+> **Change of the clock.** If $t=\varphi(u)$, where $\varphi'$ is continuous and never $0$, then
+>
+> $$\frac{d}{du}\boldsymbol\gamma(\varphi(u))=\varphi'(u)\,\boldsymbol\gamma'(\varphi(u)).$$
+>
+> The trace and the length stay the same. The unit tangent stays the same if $\varphi'>0$, and it is turned round if $\varphi'<0$.
+>
+> **Only two choices.** Two curves with speed $1$ that come from each other by such a change of the clock differ only in the starting point and in the direction.
 
-So one can take the length itself as the name of a place. The clock on Oliver's leg shows how long the path has been up to the time $t$:
+How to read the signs: $s$ is a length on the path, $t$ and $u$ are clocks. In the integral the letter $u$ only runs from the start $a$ to the time $t$. $\boldsymbol\beta$ is the Greek letter beta, the same path as $\boldsymbol\gamma$ but told by metres. $\varphi$ is the rule that says what the old clock shows when the new one shows $u$, and $\varphi'(u)$ is its rate.
 
-$$s(t)=\int_a^t\lVert\gamma'(u)\rVert\,du$$
+## Alice's notebook
 
-If the walker never stands still, $s$ always grows, and one can turn the question around: at which time $t(s)$ was he at metre $s$? The curve $\beta(s)=\gamma(t(s))$ has thrown away the times. In each metre it goes one metre, so its speed is always 1. This is called the **parametrization by arc length**. On the first leg of the zigzag it is
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Arc parameter | Milestones instead of hours | Name the places of a path without a walker |
+| Speed 1 | One metre for each metre | Forget the pace and keep the shape |
+| $s'(t)$ is the speed | The slope of metres against minutes | Go from hours to metres |
+| Helix | The stairs rolled out to a straight line | Measure one round with Pythagoras |
+| Change of the clock | One line, longer and shorter arrows | Know what every walker agrees on |
+| Marks without a formula | Marks found a little forward, a little back | Use the metres even if nobody can solve for $t$ |
 
-$$\beta(s)=s\cdot\Bigl(\frac89,\ \frac49,\ \frac19\Bigr),\qquad\frac{64+16+1}{81}=1$$
+## Think about it
 
-For each metre one goes eight ninths of a metre to the east, four ninths to the north and one ninth up. There is no speed in it any more, only the path.
+1. A path goes by $(12t,\ 5t)$ for $t$ from $0$ to $3$. Write it with the arc parameter. How long is it?
+2. Perhaps sits for ten minutes at the bent pine. What does her velocity do there, and why can her own clock not be used for "one time for each metre"?
+3. A helix winds round a pole by $(\cos t,\ \sin t,\ t)$. How long is one round? How long would it be without climbing?
 
-On a bend one must not hope for so nice a formula. For the simple bend $y=x^2$ one can still write down $s(t)$, but there is no formula with the usual functions that turns it around. The metre marks are there all the same. One finds them with a number machine, or on foot.
-
-## Try it at home: a list for two
-
-Choose a way in your house, from your bed to the kitchen perhaps, with at least one door and one corner. Write a list for it in seconds: after 4 seconds, open the door. Let somebody else walk by it with closed eyes, and go beside them so that nothing happens. Then write the same list in feet, heel to toe. Do you need a new list for a small brother?
-
-## Puzzles
-
-1. A snail is at $(3t,4t)$ after $t$ minutes, in centimetres. How fast is it? Where is it when it has crawled $s$ centimetres?
-2. The step clock on your leg counts 2 metres for each tick. You walk from home to the shop, and there you find that you have left your purse at the gate, 200 metres back. You fetch it, and at the shop the clock shows 2,200 ticks. How far is it from home to the shop?
-3. Two friends live 12 kilometres apart, and one of them walks the whole way to visit the other. The first 6 kilometres take one hour, the other 6 kilometres take two. Where is the half of the way? Where is the half of the time?
-
-::: answers
-**1.** The speed is 5 centimetres in a minute. After $s$ centimetres it is at $\bigl(\tfrac35s,\tfrac45s\bigr)$. **2.** The clock has counted 4,400 metres. You walked 200 metres back and the same 200 again, so it is 4,000 metres to the shop. A step clock counts the walk and not the place. **3.** Half of the way is at kilometre 6. Half of the time is after an hour and a half, and that is at kilometre 7.5.
+::: {.answers}
+**Answers.** 1. The speed is $\sqrt{144+25}=13$, so $s=13t$ and $t=\frac s{13}$. The path is $\bigl(\frac{12s}{13},\ \frac{5s}{13}\bigr)$ for $s$ from $0$ to $39$, and it is $39$ long. 2. The velocity is $0$ there. At the metre $150$ she is at all times from the tenth minute to the twentieth, so this one metre has many times. 3. The speed is $\sqrt{\sin^2t+\cos^2t+1}=\sqrt2$, so one round is $2\pi\sqrt2\approx8.89$ long. Without climbing it is $2\pi\approx6.28$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody makes steps that are all alike, least of all in snow and uphill. Whoever counts steps for 3,600 metres may well be a hundred metres wrong at the end, and in the story all three were lucky. A good list also names something that one can see, as real walkers do. And at the sharp corners of the zigzag even the best metre marks do not help. One arrives with an arrow of the length 1 and leaves with another one, and between them it jumps. The secret above is for paths without such corners, and there the walker may not stand still.
+**A wheel that counted miles.** The Roman architect Vitruvius describes a carriage that measures its own road. Its wheel is four feet high, and after 400 turns, with toothed wheels in between, a small ball drops into a brass vessel. By his count that is one mile, 5,000 feet. In the evening one counts the balls and knows how far one has come, however slow the horses were. He wanted to have the same thing on ships, with wheels that the water turns.
 
-## On the landing
+*Source: Vitruvius, "On Architecture", book X, chapter 9, translated by Joseph Gwilt.*
 
-"Well?" said Barsev in the evening.
+**A watch for steps.** The pedometer looks like a watch and counts steps. A small weight inside falls at each step and pushes a toothed wheel on by one tooth. One sets it by walking a measured mile. An encyclopaedia of 1911 thought little of it: an ingenious toy that depends on all steps being equal. It counts the steps of the walker, and not the metres of the path.
 
-"It hangs," said Oliver. "Eight hundred metres. You can hold on to it all the way."
-
-Barsev nodded. He looked at the lamp for a while. "There's a post up there," he said. "So I've been told."
-
-Nobody had told him. The professor cleaned his glasses.
-
-"It's right, what is on it," said Alice carefully. "And what is on the stone is right too. D. measured in metres, and you measured in hours."
-
-"How far?" asked Barsev.
-
-"Seven hundred metres."
-
-"Or twenty-three minutes," said Oliver, to be polite.
-
-Barsev took his hat and went to bed. He did not say good night to anybody, not even to the mule. The professor had written something into Alice's book, which he seldom did.
-
-::: verse
-| He walked by the hour and she by the yard,
-| and both of them came to the place.
-| They stood in the fog, and they waited hard,
-| and neither one saw a face.
-:::
-
-In the morning Alice's list lay on the table. Somebody had put it into clean writing, in big letters, and had added three words to the last line.
-
-*Metre 6,600, slowly,* it said there. *Metre 6,800, there. Knock for me.*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A ball for each mile**
-
-The Roman builder Vitruvius describes a cart that measures the road. He says that he has it from the ancients. The wheel is four feet high, and he counts twelve and a half feet of road for each turn. A drum with four hundred teeth moves on by one tooth each time. After four hundred turns, which makes five thousand feet or one mile, the drum lets a small ball fall through a hole into a bronze pot. One hears it drop. In the evening one counts the balls and knows the miles of the day. The cart does not ask how long it took. For ships he describes the same thing with paddles.
-
-*Source: Vitruvius, "On Architecture", Book X, Chapter 9, translated by J. Gwilt, on the site LacusCurtius.*
-:::
-
-::: card
-**Somebody was wrong · "Little better than an ingenious toy"**
-
-In 1911 the Encyclopaedia Britannica described the pedometer. It looks like a watch. Inside hangs a small weight, each step makes it fall, a spring lifts it again, and a fine wheel moves on by one tooth. One walks a measured mile with it and turns a screw until it shows a mile. The article does not think much of it. It calls the thing "little better than an ingenious toy, depending even for rough measurements on the uniformity of pace maintained throughout the journey measured." About the pace it is right. About the toy one may think again. Today a great many telephones count the steps of their owners.
-
-*Source: "Pedometer", Encyclopaedia Britannica, 11th edition, volume 21, 1911, on Wikisource.*
-:::
-
-::: links
-**Next tale:** 3.4, *Which Circle Fits the Bend?*. At metre 6,600 the list says "slowly". It does not say how slowly.
-
-**Look back:** N1 6.5, *The Way Down Is the Way Up*, where one could turn a rule around because it always went up. This is how metres become times. And N1 6.2, *The Same Place at the Same Hour*, where two walkers on one path had more luck.
-
-**A postcard from the station G3** (Curves and Surfaces): *"Dear Oliver, here all trains go at speed one. So the timetable and the map are the same sheet of paper, and we sell it twice. Nobody has complained. Edmund & Sons, Branch for Punctuality."*
-
-**In the Math3 Handbook:** N2, section 3.3, definitions `def:reparametrization` and `def:unit-speed`, proposition `prop:cur-length-invariant`, theorem `thm:arc-length-parametrization`, and the warning `pit:cur-arc-length-explicit`.
-:::
+*Source: Encyclopaedia Britannica, 11th edition, volume 21, 1911, article "Pedometer".*

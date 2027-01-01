@@ -1,5 +1,5 @@
 ---
-title: Sợi dây và vệt phấn
+title: Sợi dây trên những cái đinh
 form: 2
 quote: "Bảy mét rưỡi thì ai dùng cũng đủ."
 by: "Oliver, lần đầu đến cửa hàng"
