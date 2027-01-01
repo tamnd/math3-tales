@@ -11,7 +11,7 @@ def together(row):
 
 
 def walk(row):
-    """The first person leaves the front and stands directly before the own partner."""
+    """The first person leaves the front and stands directly before his or her partner."""
     j = row.index(row[0].swapcase())
     return row[1:j] + row[0] + row[j:]
 

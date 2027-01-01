@@ -7,33 +7,33 @@ by: "A man with a hat, asked for the secret of a long marriage"
 
 The couple with the hats wanted to see in the mirror how well they looked together. The couple with the gloves wanted to see how they looked with somebody else in between. So all four agreed to try every order in which four people can stand in a row, and to have a proper look each time.
 
-The mirror cleaner was to keep the score on a slate. On one side she would make a stroke for each row in which **at least one couple stands side by side**, and on the other side a stroke for each row with no couple side by side. Before they began, she wanted to draw the line between the two sides, and one side had to get more room than the other.
+The mirror cleaner was to keep the score on a slate. On the left side she would make a stroke for each row with no couple side by side, and on the right side a stroke for each row in which **at least one couple stands side by side**. Before they began, she wanted to draw the line between the two sides, and one side had to get more room than the other.
 
 **On which side will there be more strokes? And is it the same side if three couples come, or ten?**
 
 She did not ask for the numbers. She only wanted to know where to draw the line.
 
-![Figure 1. H and h are the couple with the hats, G and g the couple with the gloves. The upper row belongs on the left side of the slate, the lower row on the right side.](figs/01-en.svg)
+![Figure 1. H and h are the couple with the hats, G and g the couple with the gloves. The row on the left of the slate has no couple side by side. The row on the right has one.](figs/01-en.svg)
 
-To stand side by side means that nobody stands in between. It does not matter who of the two is on the left. Write H, h, G, g on four slips of paper and lay out a few rows. What would you tell her?
+To stand side by side means that nobody stands in between. It does not matter who of the two is on the left. The front of a row is its left end. Write H, h, G, g on four slips of paper and lay out a few rows. What would you tell her?
 
 ## Half of the rows, and then a third
 
-Oliver looked at the couple with the hats alone. They can take the places 1 and 2, or 2 and 3, or 3 and 4. They can stand as H h or as h H, and the other two can stand in two orders as well. That makes $3\cdot2\cdot2=12$ rows. All in all there are $4\cdot3\cdot2\cdot1=24$ rows. So in half of all rows the hats alone are enough, and the gloves can only add some more. H G g h, for example, belongs on the left side as well. So there are more rows with a couple than without.
+Oliver looked at the couple with the hats alone. They can take the places 1 and 2, or 2 and 3, or 3 and 4. They can stand as H h or as h H, and the other two can stand in two orders as well. That makes $3\cdot2\cdot2=12$ rows. All in all there are $4\cdot3\cdot2\cdot1=24$ rows. So in half of all rows the hats alone are enough, and the gloves can only add some more. H G g h, for example, belongs on the right side as well. So there are more rows with a couple than without.
 
 That was quite right, and the line could have been drawn. But at this moment a third couple came in, in long scarves, and wanted to take part.
 
 ![Figure 2. How many of all rows have the hats side by side. With four people it is one half, with six people only one third.](figs/02-en.svg)
 
-Six people can stand in $6\cdot5\cdot4\cdot3\cdot2\cdot1=720$ orders. The hats have five pairs of places now, two orders, and 24 orders of the other four: $5\cdot2\cdot24=240$. That is only a third. The gloves have a third too, and so have the scarves. Three thirds would be everything, but a row with two couples side by side has been counted twice, and a row with three couples even three times. So the left side has more than one third and less than the whole. Where is the half? Oliver's count could not say it, and with ten couples a single couple has only one tenth.
+Six people can stand in $6\cdot5\cdot4\cdot3\cdot2\cdot1=720$ orders. The hats have five pairs of places now, two orders, and 24 orders of the other four: $5\cdot2\cdot24=240$. That is only a third. The gloves have a third too, and so have the scarves. Three thirds would be everything, but a row with two couples side by side has been counted twice, and a row with three couples even three times. So the right side has more than one third and less than the whole. Where is the half? Oliver's count could not say it, and with ten couples a single couple has only one tenth.
 
 ## The first one goes over
 
-Alice did not look at the couples who stood together. She looked at a row in which nobody stood beside the own partner: H G h g. At the very front stood the man with the hat, and his wife was only two steps away. She felt sorry for him, and let him go over.
+Alice did not look at the couples who stood together. She looked at a row in which nobody stood beside his or her partner: H G h g. At the front stood the man with the hat, and his wife was only two steps away. She felt sorry for him, and let him go over.
 
-![Figure 3. The walk. The first person leaves the front and stands directly before the own partner. Below it is the way back.](figs/03-en.svg)
+![Figure 3. The walk. The first person leaves the front and stands directly before his or her partner. Below it is the way back.](figs/03-en.svg)
 
-From this she made a rule for all rows without a couple side by side: **the first person goes along the row and stands directly before the own partner.** All others stay in their order. What is new in the row after that? One has to look only at the places where the walk has changed something.
+From this she made a rule for all rows without a couple side by side: **the first person goes along the row and stands directly before his or her partner.** All others stay in their order. We call this rule *the walk*. What is new in the row after that? One has to look only at the places where the walk has changed something.
 
 | Two neighbours | Are they a couple? |
 |---|---|
@@ -42,20 +42,20 @@ From this she made a rule for all rows without a couple side by side: **the firs
 | the walker and the one now in front of him or her | No, for everybody has only one partner |
 | all other neighbours | No, for they were neighbours before, and there was no couple side by side |
 
-So after the walk exactly one couple stands side by side. Each row from the right side of the slate has become a row that belongs on the left side.
+So after the walk exactly one couple stands side by side. Each row from the left side of the slate has become a row that belongs on the right side.
 
 ::: {.verse}
 **The Walk**
 
 | The first in line looks down the row,
-|     And there her partner stands.
-| She leaves the front and walks along
+|     And there his partner stands.
+| He leaves the front and walks along
 |     Until they can hold hands.
 |
 | Who was it that has come this way?
 |     Look for the pair you see,
 | And send the left one to the front.
-|     That's where she used to be.
+|     That's where he used to be.
 :::
 
 ## Nobody shares a place
@@ -68,11 +68,11 @@ But each child needs its own chair. So can two different rows become the same ro
 
 This says: there are at least as many rows with a couple side by side as without. But the cleaner wanted to know which side has **more**. For that one free chair is needed. It is easy to find: H h G g. Here two couples stand side by side, and after the walk there is always only one. So no row ever becomes this one.
 
-Now count what was used. The partner does not stand at the second place, each person has one partner only, and somewhere there is a row with two couples side by side. All this is true for three couples and for ten. In a row such as H S G h s g, where S and s are the scarves, H goes over to h, and it becomes S G H h s g.
+Now look at what was used. In the old row the partner does not stand at the second place, each person has one partner only, and somewhere there is a row with two couples side by side. All this is true for three couples and for ten. In a row such as H S G h s g, where S and s are the scarves, H goes over to h, and it becomes S G H h s g.
 
 ![Figure 5. Three couples. Above, the first person goes over as before. Below are two rows that no walk ever reaches.](figs/05-en.svg)
 
-So with two couples or more, the left side always gets more strokes. With one couple there are only the rows H h and h H, and both belong on the left side. The mirror cleaner drew the line and gave the left side more room.
+So with two couples or more, the right side always gets more strokes. With one couple there are only the rows H h and h H, and both belong on the right side. The mirror cleaner drew the line and gave the right side more room.
 
 | Couples | All rows | No couple side by side | Exactly one | Two or more |
 |---:|---:|---:|---:|---:|
@@ -80,13 +80,13 @@ So with two couples or more, the left side always gets more strokes. With one co
 | 2 | 24 | 8 | 8 | 8 |
 | 3 | 720 | 240 | 288 | 192 |
 
-These numbers were counted by going through all the rows. They agree with the walk: the third number is never larger than the fourth one. For three couples the fourth one is larger by 48. These are the rows in which the only couple stands at the front. The walk does not reach them: the partner was at the third place or later, so after the walk somebody always stands before the couple.
+These numbers were counted by going through all the rows. They agree with the walk: the number under "No couple side by side" is never larger than the number under "Exactly one". For three couples it is 240 against 288, and 48 are missing. These are the rows in which the only couple stands at the front. The walk does not reach them: the partner was at the third place or later, so after the walk somebody always stands before the couple.
 
 ## What the walk does not tell
 
-Somebody asked how many strokes there would be on the left side. For two couples there are 16, and for three couples 480, but the walk does not say so. It compares and does not count. So think of a walk in one direction when a question asks "which are more?" or "are there at least as many?", and when nobody needs the two numbers.
+Somebody asked how many strokes there would be on the right side. For two couples there are 16, and for three couples 480, but the walk does not say so. The walk only compares, it does not count. So think of a walk in one direction when a question asks "which are more?" or "are there at least as many?", and when nobody needs the two numbers.
 
-And not every walk helps. Let the couple with the hats go to the front, always H first and then h, whatever the row was. This brings all 24 rows to only two, H h G g and H h g G. Nobody will believe that 24 is at most 2. Here the children sit on each other's laps, twelve on each chair.
+And not every walk helps. Let the couple with the hats go to the front, always H first and then h, whatever the row was. This brings all 24 rows to only two, H h G g and H h g G. Nobody would say for that reason that 24 is at most 2. Here the children sit on each other's laps, twelve on each chair.
 
 ## The road so far
 
@@ -105,12 +105,12 @@ And not every walk helps. Let the couple with the hats go to the front, always H
 | If every child has found a chair,
 |     And one chair still is free,
 | Then there are fewer children there
-|     Than chairs for them, you see.
+|     Than chairs that you can see.
 |
-| You did not have to count them all,
-|     No children and no chairs.
-| But if you ask how many came,
-|     Then no one knows or cares.
+| You need not count a single one,
+|     No child and not one chair.
+| But ask how many came today:
+|     The answer is not there.
 :::
 
 The couples began with the first row, and there was no reason to think that they would be done before midnight. On the bench by the door lay what the evening had left behind: a strip of paper, a wheel of cardboard, and a handful of dried beans. Which of all these pairings can you do with your own hands, so that each thing really comes home?
@@ -149,6 +149,6 @@ How to read the signs: $|A|$ is the number of things in the list $A$. In our tal
 
 *Source: The problems of the 30th International Mathematical Olympiad, 1989, imo-official.org.*
 
-**The numbers 0, 8, 240.** The On-Line Encyclopedia of Integer Sequences has a page for the number of ways in which $n$ couples can sit in a row so that nobody sits beside the own partner. It begins with 1, 0, 8, 240 and 13,824. The first number belongs to no couple at all: there is one way to seat nobody.
+**The numbers 0, 8, 240.** The On-Line Encyclopedia of Integer Sequences has a page for the number of ways in which $n$ couples can sit in a row so that nobody sits beside his or her partner. It begins with 1, 0, 8, 240 and 13,824. The first number belongs to no couple at all: there is one way to seat nobody.
 
 *Source: The On-Line Encyclopedia of Integer Sequences, A007060.*

@@ -6,27 +6,27 @@ COAT = {'h': '#2f6f8f', 'g': '#a8561c', 's': '#6b5b8c'}
 TEXT = {
     'en': dict(
         names=dict(h='h', g='g', s='s', H='H', G='G', S='S'),
-        sides=['at least one couple', 'side by side', 'no couple', 'side by side'], eg='for example', front='front',
+        sides=['no couple', 'side by side', 'at least one couple', 'side by side'], eg='for example',
         bars=['four people, 24 rows', 'six people, 720 rows'], hats='hats side by side: {}', half='half',
         walk=['before: no couple side by side', 'after: exactly one', 'the way back: find the couple', 'the left one goes to the front'],
         cols=['no couple side by side', 'exactly one'], free='never reached: two couples side by side',
         missed=['two couples side by side', 'one couple, but at the front'], never='never reached',
         kinds=[['equally many'], ['fewer on the left'], ['always three meet:', 'divide by 3'], ['no more on the right', 'than on the left']],
-        titles=['Two rows of four people, one under each side of the slate: G H h g with a couple side by side, H G h g without', 'Two bars: 12 of 24 rows are one half, 240 of 720 rows are one third',
+        titles=['Two rows of four people, one under each side of the slate: H G h g without a couple side by side, G H h g with one', 'Two bars: 12 of 24 rows are one half, 240 of 720 rows are one third',
                 'The first person H walks over G and stops before h. Backwards the left one of the couple goes to the front',
                 'Eight rows on the left, eight rows on the right, eight arrows. Below are eight more rows without an arrow',
                 'H S G h s g becomes S G H h s g. Below are two rows without an arrow: H h S G g s and H h G s g S',
                 'Four small diagrams with dots and arrows between two columns']),
     'vi': dict(
         names=dict(h='m', g='g', s='k', H='M', G='G', S='K'),
-        sides=['ít nhất một cặp', 'đứng sát nhau', 'không có cặp nào', 'đứng sát nhau'], eg='ví dụ', front='đầu hàng',
+        sides=['không có cặp nào', 'đứng sát nhau', 'ít nhất một cặp', 'đứng sát nhau'], eg='ví dụ',
         bars=['bốn người, 24 hàng', 'sáu người, 720 hàng'], hats='cặp đội mũ sát nhau: {}', half='một nửa',
-        walk=['lúc trước: không cặp nào sát nhau', 'lúc sau: đúng một cặp', 'lối về: tìm cặp đứng sát nhau', 'người bên trái về đầu hàng'],
-        cols=['không có cặp nào sát nhau', 'đúng một cặp'], free='không được đến: cả hai cặp đứng sát nhau',
-        missed=['hai cặp đứng sát nhau', 'một cặp, nhưng ở đầu hàng'], never='không được đến',
-        kinds=[['hai bên bằng nhau'], ['bên trái ít hơn'], ['luôn ba thứ gặp nhau:', 'chia cho 3'], ['bên phải nhiều nhất', 'bằng bên trái']],
-        titles=['Hai hàng bốn người, mỗi hàng dưới một bên của tấm bảng: G M m g có một cặp sát nhau, M G m g không có', 'Hai thanh: 12 trong 24 hàng là một nửa, 240 trong 720 hàng là một phần ba',
-                'Người đầu hàng M đi qua G và dừng trước m. Lối về: người bên trái của cặp ra đầu hàng',
+        walk=['lúc trước: không có cặp nào sát nhau', 'lúc sau: đúng một cặp', 'lối về: tìm cặp đứng sát nhau', 'người bên trái về chỗ đầu tiên'],
+        cols=['không có cặp nào sát nhau', 'đúng một cặp'], free='không hàng nào biến thành: cả hai cặp đứng sát nhau',
+        missed=['hai cặp đứng sát nhau', 'một cặp, nhưng ở hai chỗ đầu'], never='không hàng nào biến thành',
+        kinds=[['hai bên bằng nhau'], ['bên trái ít hơn'], ['luôn ba thứ gặp nhau:', 'chia cho 3'], ['bên phải không', 'nhiều hơn bên trái']],
+        titles=['Hai hàng bốn người, mỗi hàng dưới một bên của tấm bảng: M G m g không có cặp nào sát nhau, G M m g có một cặp', 'Hai thanh: 12 trong 24 hàng là một nửa, 240 trong 720 hàng là một phần ba',
+                'Người đứng đầu M đi qua G và dừng trước m. Lối về: người bên trái của cặp về chỗ đầu tiên',
                 'Tám hàng bên trái, tám hàng bên phải, tám mũi tên. Phía dưới là tám hàng nữa không có mũi tên',
                 'M K G m k g thành K G M m k g. Phía dưới là hai hàng không có mũi tên: M m K G g k và M m G k g K',
                 'Bốn sơ đồ nhỏ với chấm tròn và mũi tên giữa hai cột']),
@@ -46,7 +46,7 @@ def slate(t, num):
     s = Sheet(700, 210)
     s.rect(70, 12, 560, 186, '#fff', INK, 3, r=8)
     s.line(350, 12, 350, 198, INK, 2, '7 6')
-    for i, row in enumerate((walk('HGhg'), 'HGhg')):
+    for i, row in enumerate(('HGhg', walk('HGhg'))):
         x = 210 + i * 280
         s.text(x, 42, t['sides'][2 * i], size=16, bold=True)
         s.text(x, 62, t['sides'][2 * i + 1], size=16, bold=True)
