@@ -47,7 +47,7 @@ Tales.start('falling-drop', (box, lang) => {
     shut = false; seen.add(at); show();
     say.textContent = (vi ? `Ngăn ${at}. ` : `Box ${at}. `) + (at === GOAL ? (vi ? 'Cái còi đây rồi! Tu u u! Đò chạy được rồi.' : 'Here is the whistle! Toot! The ferry can leave.') : THINGS[at] || (vi ? 'Ngăn này trống.' : 'It is empty.'));
   }
-  const button = (words, f) => el('button', { type: 'button', onclick: f, style: 'flex:1 1 9rem;min-height:56px;font-size:1.05rem' }, words);
+  const button = (words, f) => el('button', { type: 'button', onclick: f, style: 'flex:1 1 40%;min-height:56px;font-size:1.05rem' }, words);
   const moves = ['down', 'up', 'left', 'right'].map(k => button(`${MOVES[k].sign} ${MOVES[k].label}`, () => move(MOVES[k])));
   const door = button(vi ? 'Mở cửa' : 'Open the door', open);
   const begin = () => { at = STARTS[turn]; shut = false; seen = new Set([at]); show(); say.textContent = vi ? `Giọt nước ở ngăn ${at}. Em đưa giọt nước đến chỗ cái còi, ở ngăn 64 nhé.` : `The drop is in box ${at}. Bring it to the whistle in box 64.`; };

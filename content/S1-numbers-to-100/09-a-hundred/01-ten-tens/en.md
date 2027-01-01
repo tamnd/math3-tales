@@ -21,6 +21,8 @@ Flora puts the last nine on a string, one by one. She holds it up to the light.
 
 ![Here is the last string. Is it full?](figs/02-en.svg)
 
+All three of them look at it for a long time.
+
 *One more, and it is full.*
 
 But there is no button on the table. There is none under the table either. Oliver has looked.
@@ -44,6 +46,8 @@ The professor picks it up. He is delighted.
 *One more, and it is full.*
 
 ![Go along the hooks with your finger. Count in tens.](figs/05-en.svg)
+
+The professor claps. He is glad for Flora.
 
 Ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred!
 

@@ -37,6 +37,8 @@ Rồi cô bé nghĩ: sáu mươi tư chắc ở gần sáu mươi. Thế là cô
 
 ![Đây là 60. Em chỉ xem các số đi tiếp ở chỗ nào.](figs/05-vi.svg)
 
+Alice nhìn bức tường. Bức tường chẳng giúp được gì.
+
 Hàng này đầy rồi. Các số phải xuống hàng dưới, bắt đầu lại từ mép trái.
 
 Alice quay lại tận đầu hàng, xuống thêm một ô. Sáu mươi mốt! Giờ thì sang ngang: sáu mươi hai, sáu mươi ba.
@@ -44,6 +46,8 @@ Alice quay lại tận đầu hàng, xuống thêm một ô. Sáu mươi mốt! 
 *Xuống một ô là mười, sang một ô là một.*
 
 ![Em bắt đầu từ 1, đi theo mũi tên. Mấy bước xuống? Mấy bước sang?](figs/06-vi.svg)
+
+Ngón tay dừng lại. Alice nín thở.
 
 Sáu bước xuống, ba bước sang. Alice mở cửa ra. Cái còi nằm trong ấy!
 
@@ -66,7 +70,7 @@ Thế còn Oliver? Cậu mới mở đến ngăn 12, và đang gọi cả nhà l
 
 ![Oliver tìm được gì thế?](figs/07-vi.svg)
 
-Chiếc giày còn lại!
+Thế là món đồ ở ngăn 1 hết lẻ loi rồi.
 
 ## Đến lượt em
 

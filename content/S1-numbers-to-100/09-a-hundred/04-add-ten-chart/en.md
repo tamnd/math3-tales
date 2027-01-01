@@ -17,7 +17,9 @@ It is the cupboard. There is a small hole in the roof, and all night the rain ha
 
 ![What lies in box 27? Is it wet?](figs/02-en.svg)
 
-It is a sponge. It is quite dry, and it is not pleased. Nobody knocked.
+Oliver puts in his hand, and he pulls it out again at once.
+
+It is only a sponge. It is quite dry, and it is not pleased. Nobody knocked.
 
 *Drip.*
 

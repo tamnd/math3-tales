@@ -25,7 +25,9 @@ Alice đến bên chiếc găng đỏ. Cô bé không nhìn găng. Cô bé nhìn
 
 ![Em cũng chạm tay vào đi. Mấy cái kẹp giữ một chiếc găng này?](figs/03-vi.svg)
 
-Kẹp, kẹp, kẹp, kẹp, kẹp. Mới có một chiếc găng thôi đấy. Còn năm chiếc nữa đang chờ.
+Alice chạm vào từng cái một, khẽ thật khẽ.
+
+Kẹp, kẹp, kẹp, kẹp, kẹp. Mới có một chiếc găng thôi đấy.
 
 *Thêm một chiếc găng, thêm năm cái kẹp.*
 

@@ -37,6 +37,8 @@ Then she thinks: sixty-four must be close to sixty. So she goes along the row of
 
 ![Here is 60. Show with your finger where the numbers go on.](figs/05-en.svg)
 
+Alice looks at the wall. The wall does not help her.
+
 The row is full. So the numbers go on below, at the left edge again.
 
 Alice walks all the way back and goes one step down. Sixty-one! And now across: sixty-two, sixty-three.
@@ -44,6 +46,8 @@ Alice walks all the way back and goes one step down. Sixty-one! And now across: 
 *Down for ten, across for one.*
 
 ![Start at 1 and follow the arrows. How many steps go down? How many go across?](figs/06-en.svg)
+
+Her finger stands still. Alice holds her breath.
 
 Six steps down and three across. She opens the door, and there lies the whistle.
 
@@ -64,7 +68,7 @@ And Oliver? He has reached box 12, and he is calling for everybody to come.
 
 ![What has Oliver found?](figs/07-en.svg)
 
-It is the other shoe.
+Now the one in box 1 is not alone any more.
 
 ## Now you
 

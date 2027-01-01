@@ -25,7 +25,9 @@ Alice goes up to the red glove. She does not look at the glove. She looks at wha
 
 ![Touch them too. How many pegs hold this one glove?](figs/03-en.svg)
 
-Peg, peg, peg, peg, peg. And that was only one glove. Five more are waiting.
+Alice touches them one after another, and she is very quiet.
+
+Peg, peg, peg, peg, peg. And that was only one glove.
 
 *One glove, five more.*
 

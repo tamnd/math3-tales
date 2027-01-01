@@ -21,6 +21,8 @@ Cô Flora xâu nốt chín chiếc ấy, từng chiếc, từng chiếc một. C
 
 ![Đây là xâu cuối cùng. Đã đầy chưa?](figs/02-vi.svg)
 
+Cả ba người ngắm nghía một lúc lâu.
+
 *Thêm một chiếc là đầy.*
 
 Nhưng trên bàn hết cúc rồi. Dưới gầm bàn cũng không có. Oliver đã chui vào xem.
@@ -44,6 +46,8 @@ Giáo sư cúi xuống nhặt. Ông mừng quá.
 *Thêm một chiếc là đầy.*
 
 ![Em đưa ngón tay dọc hàng móc, mỗi xâu đếm thêm mười nhé.](figs/05-vi.svg)
+
+Giáo sư vỗ tay. Ông mừng cho cô Flora.
 
 Mười, hai mươi, ba mươi, bốn mươi, năm mươi, sáu mươi, bảy mươi, tám mươi, chín mươi, một trăm!
 

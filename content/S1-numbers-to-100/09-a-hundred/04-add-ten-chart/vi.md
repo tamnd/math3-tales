@@ -17,7 +17,9 @@ Cái tủ kêu đấy. Mái nhà cô Flora có một lỗ thủng bé tí. Cả 
 
 ![Trong ngăn 27 có gì? Có ướt không?](figs/02-vi.svg)
 
-Một miếng bọt biển, khô cong. Miếng bọt biển cau mặt. Vào nhà người ta mà chẳng gõ cửa gì cả.
+Oliver thò tay vào, rồi rụt ngay ra.
+
+Chỉ là một miếng bọt biển, khô cong. Miếng bọt biển cau mặt. Vào nhà người ta mà chẳng gõ cửa gì cả.
 
 *Tách!*
 
