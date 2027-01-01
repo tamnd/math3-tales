@@ -20,7 +20,7 @@ TEXT = {
     'vi': dict(blind='nan', oliver='Oliver', alice='Alice', both='gộp lại', before='trước', after='sau', change='tráo',
                slat='nan', floor='sàn nhà V', quot='V/W', zero='vector 0', q='q', days=('thứ hai', 'thứ ba', 'cái tên'), keys='phím', first='số thứ nhất',
                second='số thứ hai', road=[
-                   ('Hai lối đi', 'hai chỗ dừng, một nan'), ('Tổng hai đường', 'mỗi đường lấy một điểm'), ('Đúng đắn không?', 'so hai cách chọn'),
+                   ('Hai lối đi', 'hai chỗ dừng, một nan'), ('Tổng hai đường', 'mỗi đường lấy một điểm'), ('Xác định đúng?', 'so hai cách chọn'),
                    ('V/W', 'vector là đường thẳng'), ('Ánh xạ q', 'quên đi đúng W'), ('Số chiều', 'dim V trừ dim W')],
                titles=['Sàn nhà nhìn từ trên xuống với hai quãng của Oliver và hai quãng của Alice. Hai chỗ dừng nằm trên đường của nan 5',
                        'Hai hiệu (2, 1) và (4, 2) nối nhau, gộp lại là (6, 3)',
@@ -131,12 +131,17 @@ def exchange(t, num):
 def quotient(t, num):
     s = Sheet(700, 350)
     xs, ys = (-2, 4), (-1, 3)
-    p = Plane(150, 240, 62)
+    p = Plane(172, 240, 60)
     grid(s, p, xs, ys)
     colours = {-2: FIVE[3], -1: GREY, 0: INK, 1: ORANGE, 2: GREY, 3: GREY, 4: BLUE, 5: GREY}
     for n, colour in colours.items():
         a, b = beam(n, xs, ys)
         s.line(*p(*a), *p(*b), colour, 4 if colour != GREY else 1.5)
+        x, y = p(*a)
+        if a[0] == xs[0] and n > 2 * ys[0] - xs[0]:
+            s.text(x - 9, y + 5, num(n), colour, 'end', 15, bold=colour != GREY)
+        else:
+            s.text(x, y + 20, num(n), colour, size=15, bold=colour != GREY)
     s.text(p(4, 2)[0] + 10, p(4, 2)[1] + 6, 'W', at='start', size=18, bold=True)
     s.dot(*p(0, 0), BRASS, 7)
     s.text(p(1, 0)[0], 334, t['floor'], size=16, bold=True)

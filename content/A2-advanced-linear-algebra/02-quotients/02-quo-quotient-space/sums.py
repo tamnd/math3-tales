@@ -46,6 +46,7 @@ SPAN = [tuple(t * a % HOURS for a in LINE) for t in range(HOURS)]
 if __name__ == '__main__':
     assert ENDS == [(1, 3), (7, 6)] and [slat(p) for p in ENDS] == [5, 5]
     assert [slat(p) for p in OLIVER] == [slat(p) for p in ALICE] == [1, 4]
+    assert [sum(map(sum, who)) for who in (OLIVER, ALICE)] == [4, 13]   # steps in all
     d1, d2 = minus(ALICE[0], OLIVER[0]), minus(ALICE[1], OLIVER[1])
     assert (d1, d2) == ((2, 1), (4, 2)) and minus(ENDS[1], ENDS[0]) == (6, 3) == plus(d1, d2) == times(3, W)
     assert times(3, (1, 1)) == (3, 3) and times(3, (3, 2)) == (9, 6) and slat((3, 3)) == slat((9, 6)) == 3
