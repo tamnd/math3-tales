@@ -1,6 +1,6 @@
 # S2 Chapter 10: Edmund Counts It Twice / Edmund đếm hai lần
 
-The place is the back door of Edmund's shop in Two Baskets Lane: a counter on two barrels, a door with a bell. Edmund counts everything twice. Money is counted in shells. The pieces are 1 (brown, the largest coin), 2 (with a hole), 5 (silver, wavy edge), 10 (gold, the smallest coin), 20 (green, boat), 50 (blue, lighthouse), 100 (red, oak). The shared drawings of the chapter are in `shop.py`. The 5 is drawn clearly smaller than the 2, so the order of size is 20, 1, 2, 5, 10. In Vietnamese the children say "ông" to Edmund, a piece of money is "mảnh tiền" (explained once in 10.1), and the change is "tiền trả lại".
+The place is the back door of Edmund's shop in Two Baskets Lane: a counter on two barrels, a door with a bell. Edmund counts everything twice. Money is counted in shells. The pieces are 1 (brown, the largest coin), 2 (with a hole), 5 (silver, wavy edge), 10 (gold, the smallest coin), 20 (green, boat), 50 (blue, lighthouse), 100 (red, oak). The shared drawings of the chapter are in `shop.py`. The 5 is drawn smaller than the 2, so the order of size is 20, 1, 2, 5, 10. In Vietnamese the children say "ông" to Edmund, a piece of money is "mảnh tiền" (explained once in 10.1), and the change is "tiền trả lại".
 
 ## 10.1 The Biggest Coin / Đồng xu to nhất
 
