@@ -112,7 +112,7 @@ def draw(lang, t, num):
     # 4: read the boards
     s = Sheet(700, 320)
     s.rect(0, 0, 700, 320, '#e6ecdc')
-    for i, (name, (tens, ones)) in enumerate(zip('ABC', READ)):
+    for i, (name, (tens, ones)) in enumerate(zip('ABC', READ, strict=True)):
         x = 10 + 232 * i
         s.text(x + 108, 30, name, size=24, bold=True)
         s.rect(x, 108, 126, 200, CREAM, DARK, 2)
@@ -146,7 +146,7 @@ def draw(lang, t, num):
     # 7: before and after
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#e6ecdc')
-    for i, (name, (old, new)) in enumerate(zip('ABC', DAYS)):
+    for i, (name, (old, new)) in enumerate(zip('ABC', DAYS, strict=True)):
         x = 14 + 232 * i
         s.text(x + 104, 32, name, size=24, bold=True)
         s.rect(x, 46, 208, 270, CREAM, DARK, 2, r=6)
@@ -170,12 +170,12 @@ def draw(lang, t, num):
     # 9: leaves on the slates
     s = Sheet(700, 200)
     s.rect(0, 0, 700, 200, '#e6ecdc')
-    for i, (name, pairs) in enumerate(zip('AB', COVERED)):
+    for i, (name, pairs) in enumerate(zip('AB', COVERED, strict=True)):
         x = 10 + 350 * i
         s.rect(x, 48, 330, 130, CREAM, DARK, 2, r=6)
         s.text(x + 165, 34, name, size=24, bold=True)
         s.text(x + 165, 121, t['or_'], size=22)
-        for a, pair in zip((x + 8, x + 195), pairs):
+        for a, pair in zip((x + 8, x + 195), pairs, strict=True):
             for j, digit in enumerate(pair):
                 slate(s, a + 65 * j, 80, digit, 62, 64, cover=digit is None)
     s.save('09', lang, t['leaves'])
