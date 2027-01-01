@@ -1,7 +1,7 @@
 ---
 title: Folded from Both Ends
 form: 2
-quote: "They promised me the clouds. I got the chimney, and the chimney smokes."
+quote: "They promised me the clouds. I got the gulls, and the gulls talk all day."
 by: "Oliver's kite"
 ---
 
@@ -13,31 +13,31 @@ The spool is still fat. If you lay it along the lane, you have to walk 400 steps
 
 ![What does Oliver's kite still need?](figs/01-en.svg)
 
-Before noon Nell uses 125 steps of thread for a sail. In the afternoon she uses 168 steps for a tent. Then it is evening.
+Before noon Nell uses 85 steps of thread for a sail. In the afternoon she uses 108 steps for a tent. Then it is evening.
 
 How much thread is left for the kite?
 
-Alice tears a strip for the whole thread, all 400 steps of it. Oliver folds the left end under. That is the morning. 400 take away 125 is 275.
+Alice tears a strip for the whole thread, all 400 steps of it. Oliver folds the left end under. That is the morning. 400 take away 85 is 315.
 
-![The morning is folded away. Is there something that is not folded away yet?](figs/02-en.svg)
+![The sail of the morning is folded away. What about the tent of the afternoon?](figs/02-en.svg)
 
-"There are 275 steps left!" he calls. "My kite will go up to the clouds!"
+"There are 315 steps left!" he calls. "My kite will go up to the clouds!"
 
 He takes the spool, Alice takes the tail of the kite, and off they run.
 
 *Is the story over?* asks Nell. But only Euclid, the cat, is still there to hear it.
 
-Out on the lane the kite goes up. It is as high as the hedge. It is as high as the roof. It is a little higher than the chimney. Then it stops with a jerk.
+Out on the lane the kite goes up. It is as high as the fence. It is as high as the roof. It is up among the gulls. Then it stops with a jerk.
 
-![Oliver thought that he had 275 steps of thread. What can have happened?](figs/03-en.svg)
+![Oliver thought that he had 315 steps of thread. What can have happened?](figs/03-en.svg)
 
-The spool is empty. Oliver looks into the grass, but there is no more thread in the grass.
+The spool is empty. Oliver looks into the grass, but there is no more thread in the grass. So he ties the end to the fence, and the kite must stay where it is.
 
 They go back with long faces. The strip still lies on the floor.
 
 *Is the story over?* asks Nell once more, and now they hear it.
 
-Alice goes through the day with her finger. The morning: that is folded away. The afternoon: that is not!
+Alice goes through the day with her finger. The sail of the morning: that is folded away. The tent of the afternoon: that is not!
 
 "The afternoon has been waiting here all the time," she says.
 
@@ -47,15 +47,15 @@ Nell folds the other end under. That is the afternoon.
 
 ![Both ends are folded under. What is the piece in the middle?](figs/04-en.svg)
 
-The piece in the middle is the thread that is left. Now they take the afternoon away too. 275 take away a hundred is 175. Take away sixty, and it is 115. Take away eight, and it is 107.
+The piece in the middle is the thread that is left. Now they take the afternoon away too. 315 take away a hundred is 215. Take away eight more, and it is 207.
 
-So 275 was not wrong. It was the thread that was left at noon. But nobody had asked about noon.
+So 315 was not wrong. It was the thread that was left at noon. But nobody had asked about noon.
 
-"Could we fold only once?" asks Alice. She lays the morning and the afternoon end to end. Together that is 293, all the thread that Nell has used today. She folds all of it under at once.
+"Could we fold only once?" asks Alice. She tears a blue strip for the morning and a yellow strip for the afternoon, and lays them end to end. Together that is 193, all the thread that Nell has used today. Now she opens the long strip and folds just as much under, all at once.
 
-![One fold is as long as both together. How much is left now?](figs/05-en.svg)
+![One fold is as long as both together. Is the rest longer now, or shorter, or the same as before?](figs/05-en.svg)
 
-From 293 it is seven to three hundred, and then a hundred more to four hundred. Again 107 are left. First one and then the other, or both at once: the same thread is gone.
+From 193 it is seven to two hundred, and then two hundred more to four hundred. Again 207 are left. First one and then the other, or both at once: the same thread is gone.
 
 ::: {.verse}
 **Two Folds**
@@ -66,26 +66,26 @@ From 293 it is seven to three hundred, and then a hundred more to four hundred. 
 | what is left, the strip will tell.
 :::
 
-In the evening light the kite still stands over the chimney, at the end of 107 steps of thread. Oliver has asked Nell what she wants to sew tomorrow. He hopes that it is something small.
+In the evening light the kite still stands among the gulls, at the end of 207 steps of thread. Oliver has asked Nell what she wants to sew tomorrow. He hopes that it is something small.
 
 ## Now you
 
 You need a long strip of paper, a pencil and one plate of biscuits that you only think of.
 
-![There were 20 biscuits on the strip. How many are still there, and how many have gone?](figs/06-en.svg)
+![There are 20 biscuits on this strip. Which ones will you fold away?](figs/06-en.svg)
 
 1. Draw 20 biscuits in a row on your strip.
-2. Somebody tells you: "In the morning we ate 5. In the evening we ate 8. How many are left?"
+2. Somebody tells you: "In the morning we ate 5. In the evening we ate 4. How many are left?"
 3. Fold the morning under at one end. Stop and ask: "Is the story over?" Then fold the evening under at the other end.
-4. Count the biscuits in the middle. Open the strip, and fold both parts under at the same end. Are just as many biscuits left?
+4. Count the biscuits in the middle. Open the strip, and fold both parts under at the same end, in one go. Are just as many biscuits left?
 
-There are 7 biscuits left, and 13 have gone. It is 7 with both kinds of folding. Then tell your own story with two folds. The two parts together must not be more than 20.
+There are 11 biscuits left, and 9 have gone. It is 11 with both kinds of folding. Then tell your own story with two folds. The two parts together must not be more than 10. If you fold away more than half, the end sticks out on the other side.
 
 ## The mathematical secret
 
 > Some stories need two steps. After the first step, ask: is the story over? Go back to the question, and see if your number answers it.
 
-Here there are two ways: 400 − 125 − 168 = 107, or 125 + 168 = 293 and then 400 − 293 = 107.
+Here there are two ways: 400 − 85 − 108 = 207, or 85 + 108 = 193 and then 400 − 193 = 207.
 
 ## Think about it
 
@@ -101,7 +101,7 @@ Here there are two ways: 400 − 125 − 168 = 107, or 125 + 168 = 293 and then 
 
 **The idea.** In a story with two steps, the first result is a true number, but it answers another question. The strip shows at a glance which part has not been used. If two parts go away, one can take them away one after the other, or add them first and take away the sum. Both ways remove the same things.
 
-**If it goes wrong.** If your child stops after the first step, do not say that the number is wrong. Ask: "What is this the number of?" Then read the question aloud once more. If it folds both parts under at one end, they must lie one after the other and not on top of each other.
+**If it goes wrong.** If your child stops after the first step, do not say that the number is wrong. Ask: "What is this the number of?" Then read the question aloud once more. If it folds both parts under at one end, they must lie one after the other and not on top of each other. If a folded end is longer than the rest, it sticks out on the other side. Then tear it off, and keep it.
 
 **Tomorrow.** Tell a small story from the day: "We had 10 eggs. We used 3 for the cake and 2 for supper." Ask at first only: "What has happened?" Ask how many are left after that.
 
