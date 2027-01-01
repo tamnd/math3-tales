@@ -38,7 +38,11 @@ Lời giải ở cuối phần câu đố.
 
 Trò này chơi hai người. Cần năm mẩu giấy, một cái cốc, một cái bát và mười cái thìa. Viết lên mỗi mẩu giấy một lá thư:
 
-1 + 4 = 5, 3 + 3 = 6, 2 + 6 = 8, 5 + 0 = 5, 4 + 3 = 7
+- 1 + 4 = 5
+- 3 + 3 = 6
+- 2 + 6 = 8
+- 5 + 0 = 5
+- 4 + 3 = 7
 
 Gấp giấy lại, bỏ vào cốc. Cốc là biển, còn bát là hòm thư.
 

@@ -7,6 +7,7 @@ Tales.start('turn-tray', (box, lang) => {
   let left = 'lemon', note = '';
   const other = kind => (kind === 'lemon' ? 'plum' : 'lemon');
   const name = (kind, n) => (vi ? `${WORD[n]} quả ${kind === 'lemon' ? 'chanh' : 'mận'}` : `${n ? WORD[n] : 'no'} ${kind}${n === 1 ? '' : 's'}`);
+  const has = kind => (count[kind] ? `có ${name(kind, count[kind])}` : `không có quả ${kind === 'lemon' ? 'chanh' : 'mận'} nào`);
   const svg = el('svg', { viewBox: '0 0 640 250', role: 'img' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
 
@@ -28,7 +29,7 @@ Tales.start('turn-tray', (box, lang) => {
       el('rect', { x: 26, y: 53, width: 588, height: 148, rx: 14, fill: '#f0cf9f', stroke: '#6b4a2c', 'stroke-width': 1.4 }),
       ...end(left, -1), ...end(right, 1));
     svg.replaceChildren(el('rect', { x: 0, y: 0, width: 640, height: 250, fill: '#e7efe2' }), tray);
-    svg.setAttribute('aria-label', vi ? `Chiếc khay: bên trái có ${name(left, count[left])}, bên phải có ${name(right, count[right])}.` : `The tray: ${name(left, count[left])} at the left, ${name(right, count[right])} at the right.`);
+    svg.setAttribute('aria-label', vi ? `Chiếc khay: bên trái ${has(left)}, bên phải ${has(right)}.` : `The tray: ${name(left, count[left])} at the left, ${name(right, count[right])} at the right.`);
     if (turning && tray.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       tray.style.transformOrigin = '320px 127px';
       tray.animate([{ transform: 'rotate(-180deg) scale(1)' }, { transform: 'rotate(-90deg) scale(.38)' }, { transform: 'rotate(0deg) scale(1)' }], { duration: 1400, easing: 'ease-in-out' });
@@ -43,7 +44,7 @@ Tales.start('turn-tray', (box, lang) => {
   }
   const where = () => {
     const right = other(left);
-    return vi ? `Bên trái có ${name(left, count[left])}, bên phải có ${name(right, count[right])}.` : `There ${count[left] === 1 ? 'is' : 'are'} ${name(left, count[left])} at the left and ${name(right, count[right])} at the right.`;
+    return vi ? `Bên trái ${has(left)}, bên phải ${has(right)}.` : `There ${count[left] === 1 ? 'is' : 'are'} ${name(left, count[left])} at the left and ${name(right, count[right])} at the right.`;
   };
   function ask() {
     draw(false);
@@ -57,9 +58,10 @@ Tales.start('turn-tray', (box, lang) => {
     draw(true);
     const fact = vi ? ['Ít hơn.', 'Vẫn bằng thế.', 'Nhiều hơn.'][truth + 1] : ['Fewer words.', 'Just as many words.', 'More words.'][truth + 1];
     const you = guess === truth ? (vi ? 'Em đoán đúng như thế.' : 'That is what you said.') : (vi ? 'Em đã đoán khác.' : 'You said something else.');
+    const found = truth ? '' : (vi ? ' Chiếc khay phải tìm đây rồi.' : ' This is a tray that you were looking for.');
     say.textContent = vi
-      ? `Khay xoay đi, chẳng quả nào rơi. ${where()} ${counting()} ${fact} ${you} Vẫn là ${WORD[sum]} quả: ${after} + ${a} = ${a} + ${after}.`
-      : `The tray turns. Nothing falls off. ${where()} ${counting()} ${fact} ${you} There are still ${WORD[sum]}: ${after} + ${a} = ${a} + ${after}.`;
+      ? `Khay xoay đi, chẳng quả nào rơi. ${where()} ${counting()} ${fact} ${you}${found} Vẫn là ${WORD[sum]} quả: ${after} + ${a} = ${a} + ${after}.`
+      : `The tray turns. Nothing falls off. ${where()} ${counting()} ${fact} ${you}${found} All together still ${WORD[sum]}: ${after} + ${a} = ${a} + ${after}.`;
   }
   const button = (label, title, f) => el('button', { type: 'button', 'aria-label': title, onclick: f, style: 'font-size:1.15rem;min-width:3.2rem;min-height:3rem' }, label);
   function chooser(kind) {
@@ -67,7 +69,7 @@ Tales.start('turn-tray', (box, lang) => {
     const show = () => { many.textContent = vi ? `${count[kind]} quả ${kind === 'lemon' ? 'chanh' : 'mận'}` : `${count[kind]} ${kind}${count[kind] === 1 ? '' : 's'}`; };
     const change = d => () => {
       const sum = count.lemon + count.plum + d;
-      if (count[kind] + d < 0) note = vi ? 'Hết rồi, không bớt được nữa. ' : 'There is none left to take away. ';
+      if (count[kind] + d < 0) note = vi ? 'Hết rồi, không bớt được nữa. ' : 'There is nothing left to take away. ';
       else if (sum > MOST) note = vi ? 'Khay chỉ vừa mười quả. ' : 'The tray has room for ten. ';
       else if (sum < 1) note = vi ? 'Để lại một quả chứ. ' : 'One has to stay on the tray. ';
       else count[kind] += d;

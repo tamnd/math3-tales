@@ -38,7 +38,11 @@ The answers stand at the end of the puzzles.
 
 This is a game for two people. You need five slips of paper, a cup, a bowl and ten spoons. Write one letter on each slip:
 
-1 + 4 = 5, 3 + 3 = 6, 2 + 6 = 8, 5 + 0 = 5, 4 + 3 = 7
+- 1 + 4 = 5
+- 3 + 3 = 6
+- 2 + 6 = 8
+- 5 + 0 = 5
+- 4 + 3 = 7
 
 Fold the slips and put them into the cup. The cup is the sea, and the bowl is the letter box.
 
