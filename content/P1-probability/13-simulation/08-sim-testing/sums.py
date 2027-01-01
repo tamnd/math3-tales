@@ -102,10 +102,12 @@ if __name__ == '__main__':
     # the old machine
     print([round(u, 4) for u in OLD[:6]], tens(OLD[:1000]))
     row = [round(gap(tens(OLD[:1000])), 2), round(gap(hundred(OLD[:2000])), 1), round(gap(boxes(coins(OLD[:200]))), 2)]
-    ours = [round(gap(tens(NUMBERS[:1000])), 2), round(gap(hundred(NUMBERS[:2000])), 1), round(gap(boxes(THROWN)), 2)]
+    ours = [round(gap(tens(NUMBERS[:1000])), 2), round(gap(hundred(NUMBERS[:2000])), 1), round(GAPS[0], 2)]  # the new page: numbers 201 to 400
     print(row, ours)
-    assert row == [10.78, 100.4, .72] and ours == [14.12, 82, .64]
+    assert row == [10.78, 100.4, .72] and ours == [14.12, 82, 3.36]
     assert OLD_TIMES**2 == 4_295_360_521 == 2 * OLD_WHEEL + 6 * OLD_TIMES - 9
+    at = [round(u * OLD_WHEEL) for u in OLD[:2]]
+    assert at == [137_697_439, 826_165_725] and at[1] == 6 * at[0] - 9 * OLD_START
     floors = [9 * a - 6 * b + c for a, b, c in zip(OLD, OLD[1:], OLD[2:], strict=False)]
     assert all(f == round(f) for f in floors) and {round(f) for f in floors[:2000]} == set(range(-5, 10))
     print([(round(9 * a, 4), round(6 * b, 4), round(c, 4), f) for a, b, c, f in zip(OLD, OLD[1:], OLD[2:], floors[:4], strict=False)])

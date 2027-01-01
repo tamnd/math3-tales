@@ -11,7 +11,7 @@ TEXT = {
                 'A bar chart of the 1000 sums. The first three bars are the highest, and then they fall to the right. One arrow points at 0.64 and one at 12.96',
                 'A bar chart of the longest rows. There is no bar at four, and the highest bar is at seven',
                 'The curve of the tea with two staircases. One stays near the curve with the largest gap 0.100, the other lies below it at first, with the largest gap 0.161',
-                'On the left a square filled with scattered dots. On the right the dots lie on 15 slanting lines',
+                'On the left a square filled with scattered dots. On the right the dots lie on 15 slanting lines. They begin at the bottom at the whole numbers from \u22125 to 9',
                 'The road of the tale in six steps'],
         road=[('Two pages', 'one is made up'), ('Boxes', 'counted and expected'), ('Squared gaps', '3 is usual, 12.96 is much'),
               ('Too tidy', 'the other end'), ('No boxes', 'the largest gap'), ('Fifteen floors', 'passed and yet wrong')]),
@@ -23,7 +23,7 @@ TEXT = {
                 'Biểu đồ cột của 1000 tổng. Ba cột đầu cao nhất, các cột sau thấp dần về bên phải. Một mũi tên chỉ vào 0,64, một mũi tên chỉ vào 12,96',
                 'Biểu đồ cột của các chuỗi dài nhất. Không có cột nào ở số bốn, cột cao nhất ở số bảy',
                 'Đường cong của trà và hai cầu thang. Một cầu thang đi sát đường cong, khoảng cách lớn nhất là 0,100. Cầu thang kia lúc đầu nằm dưới đường cong, khoảng cách lớn nhất là 0,161',
-                'Bên trái là hình vuông đầy những chấm rải rác. Bên phải các chấm nằm trên 15 đường thẳng nghiêng',
+                'Bên trái là hình vuông đầy những chấm rải rác. Bên phải các chấm nằm trên 15 đường thẳng nghiêng, bắt đầu ở cạnh dưới tại các số nguyên từ \u22125 đến 9',
                 'Con đường của truyện qua sáu bước'],
         road=[('Hai tờ giấy', 'một tờ là bịa'), ('Các ô', 'đếm được và dự kiến'), ('Bình phương độ lệch', '3 là thường, 12,96 là nhiều'),
               ('Ngăn nắp quá', 'đầu bên kia'), ('Không cần ô', 'khoảng cách lớn nhất'), ('Mười lăm tầng', 'qua được mà vẫn sai')]),
@@ -36,6 +36,11 @@ def pages(t, num):
         s.text(x + 155, 24, t[name], bold=True)
         for k, side in enumerate(page):
             s.rect(x + 15.5 * (k % 20), 40 + 17.5 * (k // 20), 14, 16, BLUE if side == 'H' else SAND, None)
+        if name == 'first':  # the ten heads from throw 74 to 83, over the end of a line
+            at = page.index('H' * 10)
+            line, end = at // 20, 20 - at % 20
+            for a, n, row in ((at % 20, end, line), (0, 10 - end, line + 1)):
+                s.rect(x + 15.5 * a - 1.5, 38.5 + 17.5 * row, 15.5 * n + 1.5, 19, None, ORANGE, 2.5, r=2)
     return s
 
 
@@ -132,7 +137,7 @@ def floors(t, num):
             s.text(x - 7, y0 - q * h + 5, q, GREY, at='end', size=14)
     for q in (0, 1):
         s.text(50 + 260 * q, y0 + 21, q, GREY, size=14)
-    for q in (-6, 0, 9):
+    for q in range(-5, 10):
         s.text(375 + (q + 6) * 310 / 15, y0 + 21, str(q).replace('-', '\u2212'), GREY, size=14)
     dots = []
     for a, b, c in zip(OLD[:1500], OLD[1:], OLD[2:], strict=False):

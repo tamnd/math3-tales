@@ -7,7 +7,7 @@ by: "House rules in the hotel of Bodmur"
 
 "Ten heads in a row," said Oliver and pushed the first page away. "Nobody throws that. This one is made up." On both pages the heads were blue and the tails were pale, and each had two hundred little squares. The first page had $104$ heads. The second had exactly $100$, and nowhere were there more than four alike in a row. The guest who had brought them stirred his tea and swore that he had thrown both. Before you read on, choose the page that you would believe.
 
-![Figure 1. Two hundred throws on each page, to be read line by line. Blue is heads.](figs/01-en.svg)
+![Figure 1. Two hundred throws on each page, to be read line by line. Blue is heads. The frames mark the ten heads in a row, which run on into the next line.](figs/01-en.svg)
 
 ## Four boxes
 
@@ -20,7 +20,7 @@ A single throw says nothing. So Alice cut each page into $100$ pairs, the first 
 | tails, heads | 23 | 34 | 25 |
 | tails, tails | 23 | 16 | 25 |
 
-Nobody will get $25$ four times. But how far off is a whole page? The gaps themselves add up to zero, so one takes their squares. And a gap of $9$ is a lot where $25$ are expected, and hardly worth a word where one expects $2500$. For that reason each square is divided by the expected number. Then one adds up. For the second page this is
+Nobody will get $25$ four times. But how far off is a whole page? The gaps themselves add up to zero, so one takes their squares. And a gap of $9$ is a lot where $25$ are expected, and hardly worth a word where one expects $2500$. With a hundred times as many throws the usual gap is ten times as large, and its square a hundred times, just like the expected number. So each square is divided by the expected number. Then one adds up. For the second page this is
 
 $$ \frac{9^2}{25}+\frac{9^2}{25}+\frac{9^2}{25}+\frac{9^2}{25}=12.96, $$
 
@@ -28,9 +28,9 @@ and for the first page, where each gap is $2$, it is only $0.64$.
 
 ## How much is much?
 
-Without a comparison, $12.96$ is just a number. What does an honest page usually have? In each box one counts $100$ independent trials with the chance $\frac14$. By Chapter 5 the variance of such a count is $100\cdot\frac14\cdot\frac34=18.75$, and that is the mean of the squared gap. Divided by $25$ it gives $\frac34$. Four boxes give $4\cdot\frac34=3$. The mean is one less than the number of boxes, since three counts already fix the fourth.
+Without a comparison, $12.96$ is just a number. What does an honest page usually have? In each box one counts $100$ independent trials with the chance $\frac14$. By Chapter 5 the variance of such a count is $100\cdot\frac14\cdot\frac34=18.75$, and that is the mean of the squared gap. Divided by $25$ it gives $\frac34$. Four boxes give $4\cdot\frac34=3$. Each box gives $1$ less its own chance, and the chances together are $1$. So the mean is one less than the number of boxes.
 
-Then Alice let the machine throw coins, with heads for each fair number below one half. After the first two hundred numbers she took the next $200\,000$ and made $1000$ pages out of them. Their sums had the mean $2.89$. Most were small, some were large, and $47$ of them were above $7.81$.
+Then Alice let the machine throw coins, with heads for each fair number below one half. She took $200\,000$ numbers and made $1000$ pages out of them. Their sums had the mean $2.89$. Most were small, some were large, and $47$ of them were above $7.81$.
 
 ![Figure 2. The sums of 1000 honest pages. The arrows show where the two pages of the guest lie.](figs/02-en.svg)
 
@@ -48,6 +48,8 @@ And the ten heads in a row? Of the $1000$ honest pages, $962$ had somewhere at l
 
 The guest put down his spoon. The first page he had thrown, he said, on the carpet of room $4$. But then the coin had rolled under the wardrobe, and he had written the second one in the bath, as fairly as he could.
 
+Here we owe you a word too. Only the guest in the story has thrown a coin. The first page printed here comes from the machine in the hall: it is its first $200$ numbers from the start $2100$. Alice's thousand pages begin with the next number, so that no throw is counted twice.
+
 ::: {.verse}
 **The Invented Page**
 
@@ -57,7 +59,7 @@ The guest put down his spoon. The first page he had thrown, he said, on the carp
 |     He thought it hardly fair.
 |
 | He gave to every side its turn,
-|     He let no side get ahead.
+|     And neither got ahead.
 | "A coin would never be so kind,"
 |     Was all that Alice said.
 |
@@ -71,7 +73,7 @@ The guest put down his spoon. The first page he had thrown, he said, on the carp
 
 Half an hour later the guest came back with a third page, and he looked pleased. Now each kind of pair was there exactly $25$ times. The sum was $0$. Oliver wanted to shake his hand.
 
-But an honest page has this sum only about once in a thousand times, as was calculated elsewhere. The usual value is about $3$, not $0$, and below $0.35$ there are again only about $5$ of $100$ honest pages. A sum near zero says that somebody has helped. In this way the measure works at both ends: too far from the law, and too near to it. But one has to say beforehand which end one will look at. If one waits until one has seen the page, one always finds something odd.
+But an honest page has this sum only about once in a thousand times; a computer has counted all the cases. The usual value is about $3$, not $0$, and below $0.35$ there are again only about $5$ of $100$ honest pages. A sum near zero says that somebody has helped. In this way the measure works at both ends: too far from the law, and too near to it. But one has to say beforehand which end one will look at. If one waits until one has seen the page, one always finds something odd.
 
 ## The tea without boxes
 
@@ -79,7 +81,7 @@ What about waiting times for tea? They do not come in boxes, and if one makes bo
 
 ![Figure 4. The curve of the tea and two staircases of 100 guests. The dark strokes show the largest gap.](figs/04-en.svg)
 
-For the times that were read backwards from the curve the largest gap was $0.100$. For Oliver's times from the first tea evening, twenty times the fair number, it was $0.161$. The professor's book allows $\frac{1.36}{\sqrt{100}}=0.136$, with the same promise as before: about $95$ of $100$ honest rows stay below it. This one bound serves for every law whose curve has no jumps. The reason is an old friend. If one goes from the waiting times up to the curve, one gets fair numbers back, and the gaps do not change on the way.
+For the times that were read backwards from the curve the largest gap was $0.100$. For Oliver's times from the first tea evening, twenty times the fair number, it was $0.161$. The professor's book allows $\frac{1.36}{\sqrt{100}}=0.136$, with the same promise as before: about $95$ of $100$ honest rows stay below it. This one bound serves for every law whose curve has no jumps. For if one reads at each waiting time how high the curve is there, one gets a fair number back, as in the second tale. The gaps are differences of height, so they stay as they were. In the end one always asks only how evenly $100$ fair numbers lie between $0$ and $1$.
 
 ## The fifteen floors
 
@@ -89,7 +91,7 @@ The guest went to look for his coin. But in the hall stood a machine without any
 |---|---:|---:|---:|
 | 1000 numbers in 10 boxes | 16.92 | 10.78 | 14.12 |
 | 1000 pairs in 100 boxes | 123.2 | 100.4 | 82.0 |
-| a page of 200 coins, 4 boxes | 7.81 | 0.72 | 0.64 |
+| a new page of 200 coins, 4 boxes | 7.81 | 0.72 | 3.36 |
 
 It passed everywhere. Then the professor took three numbers in a row and calculated: nine times the first, minus six times the second, plus the third.
 
@@ -100,31 +102,35 @@ It passed everywhere. Then the professor took three numbers in a row and calcula
 | 0.7312, 0.9248, 0.9678 | 6.5808 | 5.5486 | 2 |
 | 0.9248, 0.9678, 0.4839 | 8.3229 | 5.8068 | 3 |
 
-It is always a whole number. For fair numbers such a result would come within $0.01$ of a whole number only in about $2$ of $100$ cases. It is no accident either, because $65\,539\cdot65\,539=2\cdot2\,147\,483\,648+6\cdot65\,539-9$. The two full turns drop out. So two turns of the crank do the same as six times one turn, minus nine times no turn.
+It is always a whole number. For fair numbers such a result would come within $0.01$ of a whole number only in about $2$ of $100$ cases. It is no accident either. The wheel begins at $2101$. After one turn of the crank it stands at $137\,697\,439$, after two at $826\,165\,725$. And this is exactly
+
+$$ 6\cdot137\,697\,439-9\cdot2101. $$
+
+In this way one gets each position from the two before it. If the result is below $0$ or larger than the wheel, one adds or takes away whole turns of the wheel. The reason is one line: $65\,539\cdot65\,539=2\cdot2\,147\,483\,648+6\cdot65\,539-9$, and the two whole turns do not count. In fair numbers a whole turn is $1$. So the third number, minus six times the second, plus nine times the first, is a whole number.
 
 What does that mean for a picture? If one takes the three numbers as length, width and height in a box, the dots should fill the box like snow in the air. But the result lies between $-6$ and $10$, so there are only the whole numbers from $-5$ to $9$. That makes $15$ slanting floors, and between them the box is empty.
 
-![Figure 5. On the left two neighbours of the old machine. On the right three numbers in a row, seen from the side: 15 floors.](figs/05-en.svg)
+![Figure 5. On the left two neighbours of the old machine. On the right three numbers in a row, seen from the side: 15 floors. Each floor begins at the bottom at its whole number, from $-5$ to $9$.](figs/05-en.svg)
 
-"And ours?" asked Oliver. It does not have these floors. On the first evening they had seen that it has other patterns, and very fine ones. A test can only ask one question. Whoever passes has not been caught at this question, and nobody can ask them all. So one proves what can be proved, tests what is left, and says aloud what one assumes.
+"And ours?" asked Oliver. It does not have these floors. On the first evening they had seen that it has other patterns, and very fine ones. A test can only ask one question. Whoever passes has not been caught at this question, and nobody can ask them all. So one proves what one can, tests the rest, and writes down what was only assumed.
 
 ## The road so far
 
 ![Figure 6. From two pages to a machine that has to answer questions.](figs/06-en.svg)
 
-The gong had sounded long ago. In the hall stood the pheasant, the umbrellas and a machine that had never thrown a coin in its life. For eight evenings it had played tea, tiger, hot-water bottles and saucers, and they had always written down how wrong it might be. "Tomorrow you can use the kitchen," said Bodmur. "Real peas. Real coins. And somebody could look under the wardrobe."
+The gong had sounded long ago. In the hall stood the pheasant, the umbrellas and a machine that had never held a coin. For eight evenings it had played tea, tiger, hot-water bottles and saucers, and they had always written down how wrong it might be. "Tomorrow you can use the kitchen," said Bodmur. "Real peas. Real coins. And somebody could look under the wardrobe."
 
 ## The mathematical secret
 
 There are $k$ boxes with the chances $p_1,\dots,p_k$, all larger than $0$, and $n$ independent values. In box $i$ one finds $O_i$ values, and one expects $E_i=n\,p_i$.
 
-> **With boxes:** the measure
+> **With boxes** (chi-square test): the measure
 >
 > $$ X^2=\frac{(O_1-E_1)^2}{E_1}+\dots+\frac{(O_k-E_k)^2}{E_k} $$
 >
 > has the mean $k-1$.
 >
-> **Without boxes:** $D$ is the largest upright gap between the staircase of the values and the curve $F$ of the law. For all laws without jumps $D$ has the same law.
+> **Without boxes** (Kolmogorov-Smirnov test): $D$ is the largest upright gap between the staircase of the values and the curve $F$ of the law. For all laws without jumps $D$ has the same law.
 >
 > **The bounds:** for large $n$ about $5$ of $100$ honest rows lie above $7.81$ with $4$ boxes, above $16.92$ with $10$ boxes, and above $\frac{1.36}{\sqrt n}$ with $D$.
 
@@ -156,6 +162,6 @@ Read $O$ as "observed" and $E$ as "expected". The mean of $X^2$ is exact for eac
 
 *Source: Ana M. Pires and João A. Branco, A Statistical Model to Explain the Mendel-Fisher Controversy, Statistical Science 25 (4), 2010, pages 545 to 565, arxiv.org.*
 
-**The machine from the cellar.** It is called RANDU, it came with large computers of the 1960s, and it was used everywhere. The multiplier was chosen because $65\,539$ is $2^{16}+3$, which makes the multiplication simple for a machine that counts in twos. Stephen Park and Keith Miller wrote in 1988 that RANDU had been a mistake, and they quoted Donald Knuth, who called it "really horrible". They also reported that textbooks of the 1980s still recommended it.
+**The machine from the cellar.** It is called RANDU, and it came with large computers of the 1960s. The multiplier was chosen because $65\,539$ is $2^{16}+3$, which makes the multiplication simple for a machine that counts in twos. Stephen Park and Keith Miller wrote in 1988 that RANDU had been a mistake, and they quoted Donald Knuth, who called it "really horrible". They also reported that textbooks of the 1980s still recommended it.
 
 *Source: Stephen K. Park and Keith W. Miller, Random Number Generators: Good Ones Are Hard to Find, Communications of the ACM 31 (10), 1988, pages 1192 to 1201.*
