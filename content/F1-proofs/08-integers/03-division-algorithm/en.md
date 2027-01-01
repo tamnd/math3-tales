@@ -128,7 +128,7 @@ The rest used to be the thing that made a stone or a cart fail. Now it is a seco
 | The rest is too little, and stays on the ground.
 | If it were as much as a full cart, or more,
 | Another could go where the last went before.
-
+|
 | And if you owe stones, let the carts pay for all.
 | The rest is what comes back again, and it's small.
 :::

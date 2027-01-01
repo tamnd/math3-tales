@@ -32,7 +32,7 @@ Với dãy, người ta viết con số nhỏ và thấp xuống: $a_n$ thay cho
 | thợ ta cứ thế, có gì mà sai.
 | Rời tiền sảnh, bước ra ngoài,
 | móc theo chân bác nối dài ra khơi.
-
+|
 | Trên cầu gió thổi tơi bời,
 | bác còn vặn mãi nếu người ta quên.
 :::
@@ -104,7 +104,7 @@ Mã số bí mật của thẻ ngân hàng cũng là một bộ như thế: bố
 | thành ngay một đống, hết rồi trước sau.
 | Hai hàng muốn biết giống nhau
 | phải so từng móc, từ đầu so ra.
-
+|
 | Lệch nhau một móc thôi mà
 | hai hàng đã khác, dẫu là áo, ô.
 :::

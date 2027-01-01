@@ -111,7 +111,7 @@ To find something that fits two things, one may replace the longer one by what s
 | The short and the rest are the next pair of friends.
 | A rod that fits both of them fits the new two.
 | When nothing sticks out, then the answer's in view.
-
+|
 | The cat has the cuttings, and sleeps on the lot.
 | The rod fits them too, if he likes it or not.
 :::

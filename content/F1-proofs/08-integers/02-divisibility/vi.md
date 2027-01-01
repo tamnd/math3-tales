@@ -113,7 +113,7 @@ Mấy chữ "đo vừa khít" đã thu gọn thành một đẳng thức ngắn,
 | Đem ra nối lại, cả hai vẫn vừa.
 | Đem dài bớt ngắn, còn thừa
 | Bao nhiêu, thước cũng đo vừa, chẳng sai.
-
+|
 | Chớ suy ngược lại như ai:
 | Thước năm đo khít hàng dài, mà sao
 | Từng viên lại chẳng viên nào
