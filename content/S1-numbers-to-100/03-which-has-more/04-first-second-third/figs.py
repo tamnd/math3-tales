@@ -57,7 +57,7 @@ def sailor(x, y, hat):
 def boats(s, ribbons=(), prizes=False):
     """The line of the six boats with the flag beside the first one."""
     s.add(flag(676, Y))
-    for x, name in zip(X, LINE):
+    for x, name in zip(X, LINE, strict=True):
         s.add(sailor(x - 31 * K, Y - 15 * K, HATS[name]), boat(name, x, Y, 0, K), foam(x, Y, 46))
         if name in ribbons:
             s.add(ribbon(x, Y - MAST * K - 2, .94))

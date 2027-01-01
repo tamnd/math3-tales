@@ -1,8 +1,8 @@
 """The pictures of the workshop of S1 Chapter 3: the bench for the play, two ferry cards, a prize, and four puzzles."""
-from math import atan2, degrees, hypot
+from math import hypot
 
 import kit
-from landing import CRATE, CREAM, DARK, INK, RUST, WOOD, duck, fifi, goose, harbour, meadow, stack
+from landing import CREAM, DARK, INK, WOOD, duck, fifi, goose, harbour, meadow, stack
 from sheet import Sheet, both
 
 CHALK, SLATE, GREEN, EDGE = '#fffdf7', '#3f4a4d', '#3f8f5b', '#22573a'
