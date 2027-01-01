@@ -128,12 +128,12 @@ While the soup was on the fire, Alice wrote the whole chapter on the back of the
 |     A seventh makes a ring.
 | And trees that lose a leaf are trees,
 |     In winter as in spring.
-
+|
 | The cheapest cable goes up first,
 |     Unless it makes a round.
 | Of all that cross a border line
 |     The cheapest one is sound.
-
+|
 | For seven isles five numbers tell
 |     Which net it was you drew.
 | Strike out one isle and turn the crank,
