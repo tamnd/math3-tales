@@ -3,11 +3,11 @@
 import sys
 from pathlib import Path
 
-from lighthouse import CREAM, DARK, INK, ROOMS, guest
+from lighthouse import CREAM, DARK, INK, ROOMS
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from kitchen import at, calculator, note, roll  # noqa: E402
+from kitchen import at, calculator, cook, note, roll  # noqa: E402
 
 LOOSE, BAGS, EACH = 2, 3, 4
 PRESSED = (str(LOOSE), '+', str(BAGS), '×', str(EACH), '=')
@@ -57,13 +57,13 @@ TEXT = {
                rolls='Two loose rolls and three bags with four rolls each.',
                keys='A table. The keys 2, plus, 3, times, 4, equals stand on top. Under them the red machine shows 2, 2, 3, 5, 4, 20, and the blue one shows 2, 2, 3, 3, 4, 14.',
                empty='The red calculator, and beside it the keys 5, 3, 4, plus and times in a muddle. Above them are five empty places for keys, then the equals key and a 17.',
-               same='The keys 3, times, 4, plus, 5, equals. Under them both calculators show 17.',
+               same='The keys 3, times, 4, plus. Under them both calculators with empty displays. On each of them the plus key is lit.',
                bill='Tibor sits with a long strip of paper with seven numbers and only plus signs between them. The red calculator lies beside it.'),
     'vi': dict(two='Hai chiếc máy tính trên giá, một chiếc nhỏ màu đỏ và một chiếc lớn màu xanh dương. Mảnh giấy bên cạnh ghi 2 + 3 × 4. Máy đỏ hiện 20, máy xanh dương hiện 14.',
                rolls='Hai ổ bánh mì nhỏ để rời và ba túi, mỗi túi bốn ổ.',
                keys='Một bảng. Hàng trên cùng là các phím 2, cộng, 3, nhân, 4, bằng. Phía dưới, máy đỏ lần lượt hiện 2, 2, 3, 5, 4, 20, còn máy xanh dương hiện 2, 2, 3, 3, 4, 14.',
                empty='Máy tính đỏ, bên cạnh là các phím 5, 3, 4, cộng và nhân nằm lộn xộn. Phía trên có năm chỗ trống cho phím, rồi đến phím bằng và số 17.',
-               same='Các phím 3, nhân, 4, cộng, 5, bằng. Phía dưới, cả hai máy tính đều hiện 17.',
+               same='Các phím 3, nhân, 4, cộng. Phía dưới là hai chiếc máy tính, màn hình còn trống. Trên mỗi máy, phím cộng sáng lên.',
                bill='Bác Tibor cầm một dải giấy dài ghi bảy số, ở giữa chỉ có dấu cộng. Máy tính đỏ nằm bên cạnh.'),
 }
 
@@ -137,11 +137,13 @@ def empty_places(lang, t):
 def both_right(lang, t):
     s = Sheet(700, 400)
     s.rect(0, 0, 700, 400, ROOMS[0])
-    for i, words in enumerate(TURNED):
-        key(s, 130 + i * 88, 50, words, 1.25)
+    done = TURNED.index('+') + 1
+    assert hasty(TURNED)[done - 1] == waiting(TURNED)[done - 1] == 12       # the answer: the displays stay empty
+    for i, words in enumerate(TURNED[:done]):
+        key(s, 218 + i * 88, 50, words, 1.25)
     s.rect(30, 372, 640, 14, '#b98a55', DARK, 2, r=3)
-    calculator(s, 126, 128, str(hasty(TURNED)[-1]), 1.12)
-    calculator(s, 388, 107, str(waiting(TURNED)[-1]), 1.01, hasty=False)
+    calculator(s, 126, 128, '', 1.12, press=('+',))
+    calculator(s, 388, 107, '', 1.01, hasty=False, press=('+',))
     s.save('05', lang, t['same'])
 
 
@@ -149,7 +151,7 @@ def long_bill(lang, t):
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, ROOMS[0])
     s.rect(0, 372, 700, 58, '#dcbb8c', DARK, 2)
-    s.add(guest('tibor', 130, 414, 1.9, 1, 16))
+    s.add(cook(130, 414, 1.9, 1, 16))
     s.path('M256 22 H394 V392 q-18 14 -35 0 t-35 0 t-34 0 t-34 0 Z', '#fffdf6', DARK, 2)
     for i, n in enumerate(WEEK):
         s.text(372, 66 + i * 50, str(n), at='end', size=38, bold=True)

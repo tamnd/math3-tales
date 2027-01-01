@@ -5,9 +5,9 @@ quote: "Tôi lúc nào cũng trả lời trước nhất. Cứ hỏi đi. Bằng
 by: "Chiếc máy tính nhỏ màu đỏ"
 ---
 
-"Có một chiếc bị hỏng rồi," bác Tibor, người đầu bếp, bảo. "Nhưng là chiếc nào?"
+Bác đầu bếp Tibor gãi đầu: "Có một chiếc hỏng rồi. Nhưng là chiếc nào nhỉ?"
 
-Trên giá bếp của ngọn hải đăng trắng có hai chiếc máy tính bỏ túi. Chiếc lớn màu xanh dương đã ở đó nhiều năm. Chiếc nhỏ màu đỏ mới đến hôm qua, là quà tặng kèm một bao bột mì. Bác Tibor vừa bấm trên cả hai máy những phím y như nhau, theo thứ tự y như nhau.
+Trên giá bếp của ngọn hải đăng trắng có hai chiếc máy tính bỏ túi. Chiếc lớn màu xanh dương đã ở đó nhiều năm. Chiếc nhỏ màu đỏ mới đến hôm qua, là quà tặng kèm một bao bột mì. Bác Tibor vừa bấm trên cả hai máy những phím y như nhau, theo thứ tự y như nhau: hai cộng ba nhân bốn, rồi phím bằng.
 
 ![Hai chiếc máy, hai đáp số. Em tin chiếc nào?](figs/01-vi.svg)
 
@@ -23,9 +23,9 @@ Ba người đặt hai chiếc máy cạnh nhau. Oliver bấm máy đỏ, Alice 
 
 ![Đến phím nào thì hai chiếc máy bắt đầu khác nhau?](figs/03-vi.svg)
 
-Chuyện xảy ra ở phím nhân. Chưa ai bấm phím bằng, thế mà máy đỏ đã hiện số 5. Nó không đợi xem sau số ba còn có gì. Thế rồi nó lấy năm nhân bốn, được hai mươi.
+Chuyện xảy ra ở phím nhân. Chưa ai bấm phím bằng, thế mà máy đỏ đã hiện số 5. Vừa thấy phím nhân là nó vội làm xong phép cộng: hai cộng ba. Sau đó nó lấy năm nhân bốn, được hai mươi.
 
-Còn ở phím ấy, máy xanh dương chưa làm gì cả. Nó nhớ số hai trong đầu và nhường cho phép nhân đi trước. Ba nhân bốn bằng mười hai, rồi số hai mới được cộng vào.
+Còn máy xanh dương vẫn hiện số 3. Nó nhớ số hai và dấu cộng trong đầu, nhường cho phép nhân làm trước. Ba nhân bốn bằng mười hai, bấy giờ nó mới cộng thêm hai.
 
 "*Một chiếc biết chờ, một chiếc hấp tấp*," Alice nói.
 
@@ -33,24 +33,24 @@ Còn ở phím ấy, máy xanh dương chưa làm gì cả. Nó nhớ số hai t
 **Đỏ và xanh dương**
 
 | Máy kia vội vội vàng vàng,
-| Cộng liền một mạch, chẳng màng phía sau.
-| Máy này đợi một lúc lâu,
-| Ngó xem có dấu nhân đâu, rồi làm.
+| Cộng liền một mạch, chẳng màng dấu nhân.
+| Máy này cứ đứng tần ngần,
+| Nhân xong rồi mới đến phần cộng thêm.
 :::
 
-Chẳng chiếc nào hỏng cả. Nhân trước, cộng sau là một quy ước, và những người làm ra máy xanh dương đã đặt quy ước ấy vào máy. Chiếc máy đỏ do những người khác làm ra, cứ thấy dấu tiếp theo là nó tính luôn dấu vừa rồi. Còn bánh mì với túi bánh thì cả hai chiếc máy đều chẳng biết gì.
+Chẳng chiếc nào hỏng cả. Những người làm ra máy xanh dương đã dạy nó rằng phép nhân được tính trước phép cộng. Chiếc máy đỏ do những người khác làm ra. Em vừa bấm sang dấu mới là nó làm xong ngay phép tính trước đó, chẳng hề xem phép nào phải làm trước. Còn bánh mì với túi bánh thì cả hai chiếc máy đều chẳng biết gì.
 
-Bác Tibor hiểu rồi. Nhưng bác thích chiếc máy đỏ và muốn dùng nó. Cho bàn tiếp theo, bác cần 5 + 3 × 4 cái chén, tức là mười bảy cái. Bác bấm đúng như thế, máy đỏ trả lời: ba mươi hai.
+Bác Tibor hiểu rồi. Nhưng bác thích chiếc máy đỏ và muốn dùng nó. Để dọn bàn tiếp theo, bác cần 5 + 3 × 4 cái chén, tức là mười bảy cái. Bác bấm đúng như thế, máy đỏ trả lời: ba mươi hai.
 
 Có cách nào bấm để chiếc máy hấp tấp cũng ra mười bảy không? Em hãy thử với những phím trong hình rồi hẵng đọc tiếp.
 
 ![Em sẽ bấm năm phím này theo thứ tự nào?](figs/04-vi.svg)
 
-Bác Tibor giơ một ngón tay lên, nghĩ thật lâu. Nếu chiếc máy này thấy gì là làm ngay, thì việc cần làm trước phải được bấm trước. Ba nhân bốn. Máy đỏ vội vàng hiện mười hai. Cộng năm. Mười bảy.
+Bác Tibor giơ một ngón tay lên, nghĩ thật lâu. Chiếc máy này chẳng bao giờ chờ, vậy việc gì làm trước thì bác phải bấm trước. Thế là bác bấm ba nhân bốn, rồi phím cộng, trên máy đỏ và cả trên máy xanh dương.
 
-Trên bàn, đặt năm cái chén xuống trước hay đặt các khay xuống trước thì cũng thế. Vậy nên được phép đổi chỗ hai bên dấu cộng, và bây giờ chiếc máy hấp tấp cũng tính đúng.
+![Bác đã bấm bốn phím. Bây giờ mỗi máy hiện số mấy?](figs/05-vi.svg)
 
-![Sau phím cộng, mỗi máy hiện số mấy?](figs/05-vi.svg)
+Cả hai đều hiện mười hai. Rồi đến năm, bằng: mười bảy. Trên bàn, đặt năm cái chén xuống trước hay đặt các khay xuống trước thì cũng thế. Vì thế, đổi chỗ hai bên dấu cộng cũng chẳng sao, và bây giờ chiếc máy hấp tấp cũng tính đúng.
 
 "*Một chiếc biết chờ, một chiếc hấp tấp*," bác Tibor nói rồi cất cái hộp đi. Bác đã tìm được việc cho chiếc máy đỏ. Cứ hết tuần, bác lại cộng xem đã nướng bao nhiêu ổ bánh, cả một dải số dài, ở giữa chỉ có dấu cộng. Ở đó chẳng có gì phải chờ. Bác Tibor còn chưa tìm thấy kính thì máy đỏ đã tính xong.
 
@@ -68,7 +68,9 @@ Nếu không có máy tính, các em hãy đóng vai máy tính. Một người 
 
 ## Bí mật toán học
 
-> Máy tính làm theo điều mà người ta đã đặt vào máy. Còn những gì đi cùng nhau thì chính em mới biết. Vậy nên trước hết hãy xem máy của em làm gì với 2 + 3 × 4.
+> Máy tính làm theo điều mà người ta đã cài vào máy. Còn số nào phải đi với số nào thì chỉ em mới biết. Vậy nên trước hết hãy xem máy của em tính biểu thức 2 + 3 × 4 thế nào.
+
+Em được đổi chỗ hai bên dấu cộng: 5 + 12 và 12 + 5 đều bằng 17. Hai bên dấu trừ thì không được đổi. Có hai mươi ổ bánh, em cho đi mười hai ổ được, đó là 20 − 12. Chỉ có mười hai ổ thì em không thể cho đi hai mươi ổ.
 
 Trong ngoặc trước, rồi × và :, rồi + và −: ở trường, điều này gọi là *thứ tự thực hiện các phép tính*. Trên máy tính, phím chia thường là ÷.
 
@@ -79,7 +81,7 @@ Trong ngoặc trước, rồi × và :, rồi + và −: ở trường, điều 
 3. Bác Tibor cần tính (2 + 3) × 4. Hai chiếc máy đều không có phím ngoặc. Nếu bấm 2 + 3 × 4 thì máy nào ra đúng? Với máy kia, bác có thể làm thế nào?
 
 ::: {.answers}
-**Trả lời.** Với máy hấp tấp, thứ tự là 3 × 4 + 5, hoặc 4 × 3 + 5 cũng được. Sau phím cộng, cả hai máy hiện 12. Tuần này có 14 + 20 + 17 + 12 + 24 + 16 + 17 = 120 ổ bánh. Khi tự thử, em bấm 2 × 5 + 4, vì 4 + 2 × 5 trên máy hấp tấp sẽ ra 30. Với 20 − 3 × 4, em tính 3 × 4 = 12 trước rồi ghi ra giấy. Sau đó em bấm 20 − 12, được 8.
+**Trả lời.** Với máy hấp tấp, thứ tự là 3 × 4 + 5, hoặc 4 × 3 + 5 cũng được. Tuần này có 14 + 20 + 17 + 12 + 24 + 16 + 17 = 120 ổ bánh. Khi tự thử, em bấm 2 × 5 + 4, vì 4 + 2 × 5 trên máy hấp tấp sẽ ra 30. Với 20 − 3 × 4, em tính 3 × 4 = 12 trước rồi ghi ra giấy. Sau đó em bấm 20 − 12, được 8. Em đừng bấm 12 − 20, vì lúc đầu có hai mươi.
 
 1. Máy đỏ hiện 10 × 5 = 50, máy xanh dương hiện 6 + 20 = 26. Trên máy đỏ, em bấm 4 × 5 + 6.
 
@@ -90,9 +92,9 @@ Trong ngoặc trước, rồi × và :, rồi + và −: ở trường, điều 
 
 ## Dành cho người lớn
 
-**Ý chính.** Có nhiều máy tính đơn giản bấm đến đâu tính đến đó, có máy lại đợi phép nhân và phép chia. Máy nào cũng làm đúng như người ta đã thiết kế. Từ đó bé học được hai điều: thứ tự các phép tính là một quy ước, và phải biết mình muốn tính gì rồi mới bấm phím.
+**Ý chính.** Có máy tính đơn giản bấm đến đâu tính đến đó, có máy lại đợi phép nhân và phép chia. Máy nào cũng làm đúng như người ta đã thiết kế. Vì thế phải biết mình muốn tính gì rồi mới bấm phím.
 
-**Khi bé nhầm.** Bé có thể nghĩ rằng máy thì phải đúng, vì nó là máy. Hãy bày 2 đồ vật để rời và 3 nhóm, mỗi nhóm 4 đồ vật, rồi để bé đếm. Đếm xong thì chẳng ai phải tin ai nữa. Nếu sau một phím nào đó, máy của bạn hiện số khác trong truyện, hoặc hiện cả dòng tính, thì cũng không sao. Ở đây ta xem số cuối cùng.
+**Khi bé nhầm.** Bé có thể nghĩ rằng máy thì phải đúng, vì nó là máy. Hãy bày 2 đồ vật để rời và 3 nhóm, mỗi nhóm 4 đồ vật, rồi để bé đếm. Ba túi, mỗi túi bốn ổ: ở đây viết 3 × 4, còn ở trường bé có thể viết là 4 × 3, tích vẫn thế và hai máy đều hiện 12. Nếu sau một phím nào đó, máy của bạn hiện số khác trong truyện, hoặc hiện cả dòng tính, thì cũng không sao. Ở đây ta xem số cuối cùng.
 
 **Ngày mai.** Hai người cùng tính một hoá đơn nhỏ: hai món cùng giá và một món nữa. Hãy đoán trước xem hết khoảng bao nhiêu, rồi mới bấm máy.
 
