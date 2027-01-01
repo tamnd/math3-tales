@@ -103,7 +103,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 3.4 | A Room Described from Outside | Căn phòng tả từ bên ngoài | Nobody enters the narrow shaft along (1, 1, 1), so they list the gauges ax + by + cz that show 0 on all of it: a + b + c is 0. The shaft has size 1, its list has size 2, and together it is 3 |
 | 3.5 | The Belt Runs Backwards | Dây đai chạy ngược | The machine sends (x, y) to (x + y, 2y, x). A gauge at its exit shows the first number less the third. Alice follows the belt back to the entrance and finds which gauge it is there: y. Machines go forward and gauges come back |
 | 3.6 | Counted from Behind | Đếm từ phía sau | The plate with the rows 1 2 1 and 2 4 2 has one direction left in its rows and one in its columns. They count for Number Eight too: after one beat 6 directions are left, and 6 gauges are enough to read them. The belts explain why the two counts agree |
-| 3.7 | Three Lookouts | Ba trạm quan sát | A curve of degree at most 2 is read at 0, 1 and 2, and shows 1, 2 and 5. Three numbers fix it: x squared plus 1. The area under it up to 2 is a third of the first, four thirds of the second and a third of the third number, and this holds for each such curve |
+| 3.7 | Three Lookouts | Ba người gác | A curve of degree at most 2 is read at 0, 1 and 2, and shows 1, 2 and 5. Three numbers fix it: x squared plus 1. The area under it up to 2 is a third of the first, four thirds of the second and a third of the third number, and this holds for each such curve |
 
 ### Chapter 4: Rooms That Keep to Themselves | Phòng nào lo việc phòng nấy
 
