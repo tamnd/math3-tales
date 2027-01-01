@@ -1,7 +1,7 @@
 ---
 title: Một cú gõ đánh thức cả cỗ máy
 form: 2
-quote: "Cứ gõ cửa thì cửa sẽ mở. Gõ lần thứ hai thì tôi tháo luôn cái vòng gõ."
+quote: "Cứ gõ cửa thì cửa sẽ mở. Gõ lần thứ hai thì tôi tháo luôn cái vòng gõ cửa."
 by: "Bác gác cổng một ngôi nhà vách mỏng"
 ---
 
@@ -30,7 +30,7 @@ Chẳng hạn $(1,0)=3\,(1,1)-(2,3)$. Trên những tờ phiếu của mục 7.1
 | Sau hai nhịp | $(4,0)$ | $(4,9)$ |
 | Các tổ hợp tới được | một đường thẳng | cả mặt phẳng |
 
-Tất cả những gì các công thức làm ra được từ cú gõ $v$ hợp thành **không gian con xiclic** của $v$. Ta gọi cho gọn là căn phòng của cú gõ, vì nó đúng là căn phòng theo nghĩa cũ: máy không bao giờ đưa ta ra ngoài. Nếu căn phòng ấy là cả không gian thì bản thân cỗ máy được gọi là **xiclic**. "Xiclic" nghe như xe cộ quay vòng, nhưng đừng hiểu là máy chạy vòng tròn. Cỗ máy này cứ nhân đôi, nhân ba mãi, có quay về bao giờ đâu.
+Tất cả những gì các công thức làm ra được từ cú gõ $v$ hợp thành **không gian con xiclic** của $v$. Ta gọi cho gọn là căn phòng của cú gõ, vì nó đúng là căn phòng theo nghĩa cũ: máy không bao giờ đưa ta ra ngoài. Nếu căn phòng ấy là cả không gian thì bản thân cỗ máy được gọi là **xiclic**. "Xiclic" nghe như chạy vòng tròn, nhưng đừng hiểu thế. Cỗ máy này cứ nhân đôi, nhân ba mãi, có quay về bao giờ đâu.
 
 ## Căn phòng ngừng lớn lúc nào?
 
@@ -42,11 +42,11 @@ Oliver đang rảnh, nên cậu trông mong vào các nhịp sau. Biết đâu c
 
 ![Hình 2. Mũi tên (4, 9) ghép từ hai mũi tên trước: năm bản của (2, 3) và sáu bản ngược chiều của (1, 1).](figs/02-vi.svg)
 
-Viết theo kiểu phiếu, tổ hợp này nói $x^2=-6+5x$. Thế nên $x^2-5x+6$ đưa cú gõ của Alice về $\mathbf 0$, và không một công thức nào bậc thấp hơn làm được việc ấy. Ở mục 7.1, cũng chính công thức này đã làm rỗng mọi gói hàng của cỗ máy.
+Viết theo kiểu phiếu, tổ hợp này nói $x^2=-6+5x$. Thế nên $x^2-5x+6$ đưa cú gõ của Alice về $\mathbf 0$, còn công thức bậc thấp hơn thì chịu. Ở mục 7.1, cũng chính công thức này đã làm rỗng mọi gói hàng của cỗ máy.
 
 ## Tấm biển đọc được ngay
 
-Bây giờ Alice lấy hai mũi tên của mình làm mặt số mới. Mặt số mới thứ nhất đếm số bản của cú gõ $v$, mặt số mới thứ hai đếm số bản của mũi tên sau một nhịp. Tấm biển trên hai mặt số ấy trông ra sao? Mỗi cột của tấm biển cho biết một mặt số biến thành gì. Sau một nhịp, mũi tên thứ nhất thành mũi tên thứ hai, nên cột đầu là $0,1$. Mũi tên thứ hai thành $(4,9)$, tức $-6$ lần mũi tên thứ nhất và $5$ lần mũi tên thứ hai.
+Bây giờ Alice lấy hai mũi tên của mình làm mặt số mới. Mặt số mới thứ nhất cho biết có bao nhiêu bản của cú gõ $v$, mặt số mới thứ hai cho biết có bao nhiêu bản của mũi tên sau một nhịp. Tấm biển trên hai mặt số ấy trông ra sao? Mỗi cột của tấm biển cho biết một mặt số biến thành gì. Sau một nhịp, mũi tên thứ nhất thành mũi tên thứ hai, nên cột đầu là $0,1$. Mũi tên thứ hai thành $(4,9)$, tức $-6$ lần mũi tên thứ nhất và $5$ lần mũi tên thứ hai.
 
 $$\begin{pmatrix}2&0\\0&3\end{pmatrix}\quad\text{nay thành}\quad\begin{pmatrix}0&-6\\1&5\end{pmatrix}$$
 
@@ -54,25 +54,25 @@ $$\begin{pmatrix}2&0\\0&3\end{pmatrix}\quad\text{nay thành}\quad\begin{pmatrix}
 
 ![Hình 3. Cách đọc tấm biển. Số 1 chuyển mũi tên đi, còn cột cuối là công thức đã đổi dấu.](figs/03-vi.svg)
 
-Tấm biển như vậy gọi là **ma trận đồng hành** của công thức. Đồng hành là cùng đi một đường: có tấm biển thì đọc ra công thức, có công thức thì viết ra tấm biển. Hơn thế, công thức ấy vừa là đa thức tối tiểu vừa là đa thức đặc trưng của tấm biển. Kiểm tra đa thức đặc trưng nhé: $\det(xI-C)=x\,(x-5)+6=x^2-5x+6$.
+Tấm biển như vậy gọi là **ma trận đồng hành** của công thức. Đồng hành là cùng đi một đường: có tấm biển thì đọc ra công thức, có công thức thì viết ra tấm biển. Hơn thế, công thức ấy vừa là đa thức tối tiểu vừa là đa thức đặc trưng của tấm biển. Với tấm biển của ta, thử ngay được đa thức đặc trưng: $\det(xI-C)=x\,(x-5)+6=x^2-5x+6$.
 
-Vì sao được cả hai? Gõ vào mặt số mới thứ nhất, mũi tên sẽ lần lượt đi qua mọi mặt số. Chừng nào còn gặp mũi tên mới thì chưa công thức nào đưa được cú gõ về $\mathbf 0$. Vì vậy bậc của đa thức tối tiểu ít nhất phải bằng số mặt số. Mà theo Chương 5, nó là ước của đa thức đặc trưng, và bậc của đa thức đặc trưng đúng bằng số mặt số. Hai đa thức đành phải trùng nhau.
+Vì sao công thức $p$ nào cũng được cả hai? Công thức $p$ đưa cú gõ vào mặt số mới thứ nhất về $\mathbf 0$. Vậy nhịp nào sau đó cũng bị $p$ đưa về $\mathbf 0$, vì áp $p$ trước rồi cho máy chạy sau thì cũng như nhau. Mà các nhịp ấy chính là toàn bộ mặt số mới, nên $p$ đưa mọi thứ về $\mathbf 0$. Công thức bậc thấp hơn thì ngay cú gõ cũng chưa đưa về $\mathbf 0$ được, vì tới lúc ấy vẫn chỉ gặp toàn mũi tên mới. Vậy $p$ là đa thức tối tiểu. Theo Chương 5, đa thức tối tiểu là ước của đa thức đặc trưng. Cả hai có bậc bằng số mặt số, hệ số cao nhất đều là $1$, nên chúng trùng nhau.
 
 ::: {.verse}
 **Kẻ đứng cuối hàng**
 
-| Mặt này tựa mặt kế bên
-| Trao tay lần lượt, mũi tên xuống hàng
+| Mặt này chuyển mặt kế bên
+| Trao tay từng nhịp, mũi tên xuôi hàng
 | Đến người đứng cuối ngó sang
 | Phía sau hết chỗ, bẽ bàng quá thôi
 |
 | Ngoái nhìn các mặt qua rồi
-| Mỗi nơi một ít, chép xuôi cột này
+| Trả từng mặt trước, chép xuôi cột này
 :::
 
 ## Hai quy tắc gõ máy
 
-Bà thợ khuôn đặt lên bàn một cỗ máy ba mặt số. Hai mặt số đầu có một bậc thang như ở Chương 6: mỗi nhịp, mặt số thứ nhất thành hai lần chính nó cộng với mặt số thứ hai. Mặt số thứ ba thì nhân ba.
+Bà thợ khuôn đặt lên bàn một cỗ máy ba mặt số. Hai mặt số đầu là một cầu thang hai nấc như ở Chương 6: mỗi nhịp, mặt số thứ nhất thành hai lần chính nó cộng với mặt số thứ hai. Mặt số thứ ba thì nhân ba.
 
 $$A=\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}$$
 
@@ -93,11 +93,11 @@ Công thức của cô là $x^3-7x^2+16x-12=(x-2)^2(x-3)$, còn ma trận đồn
 
 ![Hình 4. Căn phòng của cú gõ lớn dần theo từng nhịp. Phòng của Oliver dừng ở hai chiều, phòng của Alice lên tới ba.](figs/04-vi.svg)
 
-Oliver rút ra hai quy tắc. Một là đừng bỏ sót mặt số nào. Hai là nếu chưa được thì gõ lại chỗ khác. Quy tắc thứ hai cậu nói khẽ thôi, vì tấm bảng vẫn treo kia.
+Oliver rút ra hai quy tắc. Một là đừng bỏ sót mặt số nào. Hai là nếu chưa được thì gõ lại chỗ khác. Quy tắc thứ hai cậu nói khẽ thôi, vì tấm bảng vẫn treo kia. Quy tắc thứ nhất thì chặt quá mức cần thiết. Ở máy này, mỗi nhịp mặt số 1 đều được mặt số 2 chuyền cho một phần, nên gõ $(0,1,1)$ cũng đủ: nhịp sau đã là $(1,2,3)$. Nhưng mặt số 2 và mặt số 3 thì không được ai cho gì. Bỏ sót một trong hai mặt ấy là máy không dậy hết.
 
 ## Cỗ máy không ai gọi dậy nổi
 
-Cỗ máy tiếp theo cứ như quà tặng: hai mặt số, mỗi nhịp mặt nào cũng nhân đôi. Oliver gõ $(1,1)$, được $(2,2)$ rồi $(4,4)$. Cậu xin gõ thêm lần nữa, bà cho, cậu gõ $(1,3)$. Mặt số hiện $(2,6)$. Cậu thử $(5,-2)$. Lúc này bà thợ khuôn đã gỡ hẳn tấm bảng xuống. Bà chẳng rộng lượng gì đâu, bà chỉ tò mò xem cậu còn gõ đến bao giờ.
+Cỗ máy tiếp theo cứ như quà tặng: hai mặt số, mỗi nhịp mặt nào cũng nhân đôi. Oliver gõ $(1,1)$, được $(2,2)$ rồi $(4,4)$. Cậu xin gõ thêm lần nữa, bà cho, cậu gõ $(1,3)$. Mặt số hiện $(2,6)$. Cậu thử $(5,-2)$. Lúc này bà thợ khuôn đã gỡ hẳn tấm bảng xuống. Bà tò mò xem cậu còn gõ đến bao giờ.
 
 Tấm biển này biến mũi tên nào cũng thành hai lần mũi tên ấy. Như vậy ngay nhịp đầu đã là tổ hợp của cú gõ. Gõ ở đâu thì căn phòng cũng chỉ là một đường thẳng, mà đường thẳng thì không phải mặt phẳng.
 
@@ -113,7 +113,7 @@ Có người khách mang tới một công thức mà không có máy: mỗi s�
 
 Gõ vào mặt số 1, ta thấy $(1,0)$, $(0,1)$, $(1,1)$, $(1,2)$, $(2,3)$, $(3,5)$, $(5,8)$. Nói chung, cứ có một đa thức với hệ số cao nhất bằng $1$ là có một cỗ máy cho nó, và chẳng cần tìm nghiệm nào.
 
-Kèm theo là một lời dặn. Trên cỗ máy đầu tiên của Alice, sau mười nhịp mặt số hiện $1024$ và $59049$. Các mũi tên dài ra và ngày càng ngả về hướng của mặt số 2. Tính bằng số chính xác thì hai mũi tên kề nhau vẫn là một cơ sở. Trong máy tính, mọi số đều bị làm tròn, các nhịp muộn gần như cùng một hướng, và chia cho một số gần bằng $0$ thì kết quả hỏng hết. Làm lý thuyết thì cứ dùng các nhịp như chúng vốn có. Tính với số làm tròn thì phải nắn chúng lại dọc đường đi.
+Kèm theo là một lời dặn. Trên cỗ máy đầu tiên của Alice, sau mười nhịp mặt số hiện $1024$ và $59049$. Các nhịp muộn đều gần như chỉ về hướng của mặt số 2. Tính bằng số chính xác thì hai mũi tên kề nhau vẫn là một cơ sở. Máy tính thì làm tròn, nên khó phân biệt hai mũi tên như vậy. Khi ấy, cứ có một nhịp mới, người ta bớt đi phần nằm dọc theo các nhịp trước rồi mới tính tiếp.
 
 ![Hình 7. Hướng của cú gõ và năm nhịp đầu, vẽ với cùng một độ dài. Chúng chen nhau về một phía.](figs/07-vi.svg)
 
@@ -126,11 +126,11 @@ Kèm theo là một lời dặn. Trên cỗ máy đầu tiên của Alice, sau m
 
 | Gõ riêng mặt số đầu tiên
 | Mặt kia vẫn cứ ngủ yên như thường
-| Gõ chung, mỗi nhịp thêm phương
-| Phòng dài rồi rộng, tìm đường lên cao
+| Gõ chung, ra khỏi con đường
+| Nhịp sau mở rộng căn buồng thêm ra
 |
-| Gặp khi nhịp cũ pha vào
-| Thế là hết lớn, nhịp nào cũng thôi
+| Nhịp nào ghép tự nhịp qua
+| Thì phòng ngừng lớn, thế là xong xuôi
 | Còn như máy chỉ nhân đôi
 | Gõ đâu thì cũng mỗi nơi một đường
 :::
@@ -174,6 +174,6 @@ Cách đọc các ký hiệu: $v$ là cú gõ, $T^2v$ là mũi tên sau hai nh�
 
 ## Ghi chú lịch sử
 
-**Chống lối mòn.** Aleksei Krylov là sĩ quan hải quân và nhà đóng tàu người Nga. Có lần đọc diễn văn, ông kêu gọi các sĩ quan trong phòng ủng hộ mình "chống lối mòn trong ngành đóng tàu", và nhận về một lời khiển trách chính thức. Năm 1931 ông công bố một phương pháp cho phương trình dùng để tìm các tần số dao động. Với hai hay ba ẩn thì lập phương trình ấy dễ thôi, ông viết, nhưng khi nhiều hơn năm thì lập trực tiếp là chuyện hoàn toàn không làm nổi. Vì thế ông tìm những cách không phải khai triển định thức. Sách giáo khoa lấy tên ông đặt cho dãy $v,Tv,T^2v,\dots$, đúng cái dãy Alice đã chép sau cú gõ của mình.
+**Chống lối mòn.** Aleksei Krylov là sĩ quan hải quân và nhà đóng tàu người Nga. Có lần đọc diễn văn, ông kêu gọi các sĩ quan trong phòng ủng hộ mình "chống lối mòn trong ngành đóng tàu", rồi bị khiển trách chính thức. Năm 1931 ông công bố một phương pháp cho phương trình dùng để tìm các tần số dao động. Với hai hay ba ẩn thì lập phương trình ấy dễ thôi, ông viết, nhưng khi nhiều hơn năm thì lập trực tiếp là "hoàn toàn không thể làm được". Vì thế ông tìm những cách không phải khai triển định thức. Sách giáo khoa lấy tên ông đặt cho dãy $v,Tv,T^2v,\dots$, đúng cái dãy Alice đã chép sau cú gõ của mình.
 
 *Nguồn: MacTutor History of Mathematics, "Aleksei Krylov".*

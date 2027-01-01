@@ -10,8 +10,8 @@ TEXT = {
         dial=['dial 1', 'dial 2'], oliver='Oliver knocks (1, 0)', alice='Alice knocks (1, 1)', whole='the room is a line', plane='the room is the plane',
         five='5 copies of (2, 3)', six='6 copies of (1, 1), backwards', recipe='recipe', passes='1: go on to the next arrow', signs='last column: −6 and 5, the signs turned round',
         beat='beat', dims='dimensions', knocks=['Oliver: (1, 1, 0)', 'Alice: (1, 1, 1)'], old='mixture', new='new', knock='knock', dial2='dial 2',
-        order='direction of', same='all drawn with the same length',
-        road=[('One knock', 'its room: all slips'), ('First mixture', 'the room is finished'), ('Companion', 'plate = recipe'), ('Three dials', '2 stands twice, one knock'), ('Both doubled', 'only lines'), ('Made to order', 'x² = x + 1')],
+        same='all drawn with the same length',
+        road=[('One knock', '(1, 1), (2, 3): the plane'), ('First mixture', '(4, 9) = −6 (1, 1) + 5 (2, 3)'), ('Companion', 'x² − 5x + 6: column −6, 5'), ('Three dials', '(1, 1, 1): one knock will do'), ('Both doubled', '(1, 3) → (2, 6): a line'), ('Made to order', 'x² = x + 1: 1, 1, 2, 3, 5, 8')],
         titles=['Left the beats (1, 0), (2, 0), (4, 0) on one axis, right the beats (1, 1), (2, 3), (4, 9) in the plane',
                 'The arrow (4, 9) as five copies of (2, 3) and six copies of (1, 1) backwards',
                 'The companion matrix 0, −6 over 1, 5 with the recipe x² − 5x + 6 above it',
@@ -19,13 +19,13 @@ TEXT = {
                 'Three knocks (1, 1), (1, 3) and (5, −2) with their first beats, each on its own line through 0',
                 'The plate 0, 1 over 1, 1 and the beats (1, 0), (0, 1), (1, 1), (1, 2), (2, 3), (3, 5), (5, 8)',
                 'A fan of six arrows of one length, which close up on the axis of dial 2',
-                'The steps of the tale: one knock, first mixture, companion, three dials, both doubled, made to order']),
+                'The steps of the tale, each with its example: one knock, first mixture, companion, three dials, both doubled, made to order']),
     'vi': dict(
         dial=['mặt số 1', 'mặt số 2'], oliver='Oliver gõ (1, 0)', alice='Alice gõ (1, 1)', whole='căn phòng: một đường thẳng', plane='căn phòng: cả mặt phẳng',
         five='5 bản của (2, 3)', six='6 bản của (1, 1), ngược chiều', recipe='công thức', passes='số 1: sang mũi tên kế tiếp', signs='cột cuối: −6 và 5, đã đổi dấu',
         beat='nhịp', dims='số chiều', knocks=['Oliver: (1, 1, 0)', 'Alice: (1, 1, 1)'], old='tổ hợp', new='mới', knock='cú gõ', dial2='mặt số 2',
-        order='hướng của', same='tất cả vẽ dài bằng nhau',
-        road=[('Một cú gõ', 'phòng: mọi tờ phiếu'), ('Tổ hợp đầu tiên', 'phòng thôi lớn'), ('Đồng hành', 'biển là công thức'), ('Ba mặt số', 'hai số 2, một cú gõ'), ('Cùng nhân đôi', 'chỉ có đường thẳng'), ('Đặt làm biển', 'x² = x + 1')],
+        same='tất cả vẽ dài bằng nhau',
+        road=[('Một cú gõ', '(1, 1), (2, 3): cả mặt phẳng'), ('Tổ hợp đầu tiên', '(4, 9) = −6 (1, 1) + 5 (2, 3)'), ('Đồng hành', 'x² − 5x + 6: cột −6, 5'), ('Ba mặt số', '(1, 1, 1): một cú gõ đủ'), ('Cùng nhân đôi', '(1, 3) → (2, 6): đường thẳng'), ('Đặt làm biển', 'x² = x + 1: 1, 1, 2, 3, 5, 8')],
         titles=['Bên trái là các nhịp (1, 0), (2, 0), (4, 0) trên một trục, bên phải là các nhịp (1, 1), (2, 3), (4, 9) trong mặt phẳng',
                 'Mũi tên (4, 9) ghép từ năm bản của (2, 3) và sáu bản ngược chiều của (1, 1)',
                 'Ma trận đồng hành với hàng 0, −6 và hàng 1, 5, phía trên là công thức x² − 5x + 6',
@@ -33,7 +33,7 @@ TEXT = {
                 'Ba cú gõ (1, 1), (1, 3) và (5, −2) cùng nhịp đầu của chúng, mỗi cú gõ nằm trên một đường thẳng riêng qua gốc',
                 'Tấm biển với hàng 0, 1 và hàng 1, 1 cùng các nhịp (1, 0), (0, 1), (1, 1), (1, 2), (2, 3), (3, 5), (5, 8)',
                 'Sáu mũi tên dài bằng nhau xòe ra như nan quạt rồi khép dần về trục của mặt số 2',
-                'Các bước của truyện: một cú gõ, tổ hợp đầu tiên, đồng hành, ba mặt số, cùng nhân đôi, đặt làm biển']),
+                'Các bước của truyện, mỗi bước một ví dụ: một cú gõ, tổ hợp đầu tiên, đồng hành, ba mặt số, cùng nhân đôi, đặt làm biển']),
 }
 
 
@@ -119,7 +119,11 @@ def growth(t, num):
 
 def lines(t, num):
     s = Sheet(700, 392)
-    p = s.plane(300, 230, 32, (-6, 11), (-4, 6), num=num)
+    p = s.plane(300, 230, 32, (-6, 11), (-4, 6), num=num, numbers=False)
+    for k in (-6, -4, 4, 8):
+        s.text(p(k, 0)[0], p(k, 0)[1] + 18, num(k), GREY, size=14)
+    for k in (-4, -2, 2, 4, 6):
+        s.text(p(0, k)[0] - (8 if k > 0 else -8), p(0, k)[1] + 5, num(k), GREY, at='end' if k > 0 else 'start', size=14)
     for v, colour, k, dx, dy in (((1, 1), BLUE, 5.6, 14, 8), ((1, 3), ORANGE, 2, 14, 6), ((5, -2), GREEN, 2, 0, 24)):
         back = 3.6 if v[0] == 1 and v[1] == 1 else 1.1
         s.line(*p(-back * v[0], -back * v[1]), *p(k * v[0], k * v[1]), colour, 1.5, dash='5 5')
@@ -161,9 +165,10 @@ def crowd(t, num):
         s.arrow(x0, y0, x, y, BLUE if k < 2 else ORANGE, 3.5, head=11)
         if k < 3:
             s.text(x + 14, y + 2, pt(v), BLUE if k < 2 else ORANGE, at='start', size=16, bold=True)
-    s.text(470, 90, f"{t['order']} {pt(b[3])},", ORANGE, at='start', size=16, bold=True)
-    s.text(470, 114, f'{pt(b[4])}, {pt(b[5])}', ORANGE, at='start', size=16, bold=True)
-    s.line(462, 86, x0 + 78, 60, ORANGE, 1.2, dash='4 4')
+    for k in (3, 4, 5):
+        d = hypot(*b[k])
+        s.text(x0 + (r + 12) * b[k][0] / d, y0 - (r + 12) * b[k][1] / d, num(k), ORANGE, size=14, bold=True)
+        s.text(470, 74 + 26 * (k - 3), f"{t['beat']} {k}: {pt(b[k])}", ORANGE, at='start', size=16, bold=True)
     s.text(470, 200, t['same'], at='start', size=15)
     return s
 

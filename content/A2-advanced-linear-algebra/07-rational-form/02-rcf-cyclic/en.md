@@ -54,27 +54,27 @@ There is nothing to calculate here. The recipe is $x^2-5x+6$, and its numbers st
 
 ![Figure 3. How to read the plate. The one passes the arrow on, and the last column is the recipe with the signs turned round.](figs/03-en.svg)
 
-Such a plate is called the **companion matrix** of its recipe. A companion is somebody who goes along with you, and this one never goes anywhere without its recipe. From the plate one gets the recipe, and from the recipe the plate. The recipe is even its minimal polynomial and its characteristic polynomial at the same time. Let us check the second one: $\det(xI-C)=x\,(x-5)+6=x^2-5x+6$.
+Such a plate is called the **companion matrix** of its recipe. A companion is somebody who goes along with you. From the plate one gets the recipe, and from the recipe the plate. The recipe is even the minimal polynomial and the characteristic polynomial of its plate at the same time. For our plate we can check the second one: $\det(xI-C)=x\,(x-5)+6=x^2-5x+6$.
 
-Why both? The knock on the new dial 1 runs through all the dials, one after the other. No recipe shorter than the number of dials can make $\mathbf 0$ of it, because until then only new arrows appear. So the degree of the minimal polynomial is at least the number of dials. It divides the characteristic polynomial, as we know from Chapter 5, and the degree of that one is exactly the number of dials. So they are equal.
+Why is it so for every recipe $p$? It makes $\mathbf 0$ of the knock on the new dial 1. Then it makes $\mathbf 0$ of each later beat as well, for one may apply $p$ first and let the machine beat afterwards. But these beats are all the new dials, so $p$ makes $\mathbf 0$ of everything. A shorter recipe cannot do it even for the knock, because until then only new arrows appear. So $p$ is the minimal polynomial. It divides the characteristic polynomial, as we know from Chapter 5. Both have the number of dials as their degree, and both begin with the coefficient $1$. So they are equal.
 
 ::: {.verse}
 **The Companion**
 
 | Each dial hands the arrow on
-| To the next one down the line.
-| The last looks round: the dials are gone.
-| "And who," it asks, "takes mine?"
+| To the dial that stands next.
+| Behind the last the line is gone,
+| And it looks round, perplexed.
 |
-| It pays in mixtures, coin by coin,
-| To dials that went before,
-| And what it pays, from first to last,
-| Is all the plate must store.
+| It gives a share to each before,
+| To some it gives a debt.
+| The column on the right side says
+| How much each one will get.
 :::
 
 ## Two rules for knocking
 
-The pattern maker put a machine with three dials on the bench. For the first two dials it had a step of the stairs of Chapter 6: at each beat the first dial becomes twice itself plus the second one. The third dial is tripled.
+The pattern maker put a machine with three dials on the bench. For the first two dials it had a stair with two steps, as in Chapter 6: at each beat the first dial becomes twice itself plus the second one. The third dial is tripled.
 
 $$A=\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}$$
 
@@ -95,11 +95,11 @@ Her recipe is $x^3-7x^2+16x-12=(x-2)^2(x-3)$, and the companion matrix has the l
 
 ![Figure 4. The room of a knock, beat by beat. Oliver's stops at two dimensions, and Alice's reaches three.](figs/04-en.svg)
 
-So Oliver made himself two rules. Do not leave out a dial. Then, if need be, knock again somewhere else. The second rule he did not say very loudly, because of the notice.
+So Oliver made himself two rules. Do not leave out a dial. Then, if need be, knock again somewhere else. The second rule he did not say very loudly, because of the notice. The first one is stricter than it need be. Dial 1 of this machine gets something from dial 2 at each beat, so $(0,1,1)$ wakes it too: the next beat is $(1,2,3)$. But dials 2 and 3 get nothing from the others. Whoever leaves out one of them will not wake it.
 
 ## The machine that nobody can wake
 
-The next machine looked like a present. It has two dials, and both are doubled at each beat. Oliver knocked on $(1,1)$ and got $(2,2)$ and $(4,4)$. He asked for one more try and got it, and took $(1,3)$. The dials showed $(2,6)$. He tried $(5,-2)$. By then the pattern maker had taken down the notice, not out of kindness, but because she wanted to see how long he would go on.
+The next machine looked like a present. It has two dials, and both are doubled at each beat. Oliver knocked on $(1,1)$ and got $(2,2)$ and $(4,4)$. He asked for one more try and got it, and took $(1,3)$. The dials showed $(2,6)$. He tried $(5,-2)$. By then the pattern maker had taken down the notice. She wanted to see how long he would go on.
 
 This plate makes out of each arrow twice that arrow. So the first beat is already a mixture of the knock. The room is a line, wherever one knocks, and no line is a plane.
 
@@ -113,9 +113,9 @@ A customer brought a recipe and no machine: each number is the sum of the two be
 
 ![Figure 6. The plate of the recipe x² - x - 1. After a knock on dial 1, dial 2 runs through 1, 1, 2, 3, 5, 8.](figs/06-en.svg)
 
-After a knock on dial 1 the dials show $(1,0)$, $(0,1)$, $(1,1)$, $(1,2)$, $(2,3)$, $(3,5)$, $(5,8)$. So for every recipe that begins with a plain power of $x$ there is a machine, and it is made without any roots.
+After a knock on dial 1 the dials show $(1,0)$, $(0,1)$, $(1,1)$, $(1,2)$, $(2,3)$, $(3,5)$, $(5,8)$. So for every recipe in which the highest power of $x$ has the coefficient $1$ there is a machine, and it is made without any roots.
 
-A warning goes with it. On the machine of Alice's first knock the dials show $1024$ and $59049$ after ten beats. The arrows get long, and they all point more and more in the direction of dial 2. In exact numbers any two neighbours still make a basis. In a computer that rounds, late beats are almost one direction, and dividing by almost nothing spoils the result. For theory one takes the beats as they come. For calculations with rounding one straightens them out on the way.
+A warning goes with it. On the machine of Alice's first knock the dials show $1024$ and $59049$ after ten beats. The late beats all point almost in the direction of dial 2. In exact numbers any two neighbours still make a basis. In a computer that rounds, two such arrows are hard to tell apart. There one takes away from each new beat the part that lies along the earlier ones, before one goes on.
 
 ![Figure 7. The directions of the knock and of the first five beats, all drawn with the same length. They crowd together.](figs/07-en.svg)
 
@@ -160,7 +160,7 @@ How to read the signs: $v$ is the knock and $T^2v$ is the arrow after two beats.
 |---|---|---|
 | Cyclic subspace | The room of one knock | What one start can reach |
 | First mixture | The beat that brings nothing new | One knows when to stop |
-| Companion matrix | Pass it on, and the last one pays | A plate for each recipe, without roots |
+| Companion matrix | Pass it on, and the last one shares out | A plate for each recipe, without roots |
 | Cyclic machine | Alice's two hands | One arrow tells all about the machine |
 | No waking knock | Both dials doubled | The minimal polynomial has too small a degree |
 

@@ -75,6 +75,7 @@ if __name__ == '__main__':
     s, c = tuple(zip(*b[:3], strict=True)), ((0, 0, 12), (1, 0, -16), (0, 1, 7))
     assert mul(THREE, s) == mul(s, c)
     assert all(x**3 - 7 * x**2 + 16 * x - 12 == (x - 2) ** 2 * (x - 3) for x in range(-5, 6))
+    assert beats(THREE, (0, 1, 1), 1)[1] == (1, 2, 3) and reach(THREE, (0, 1, 1)) == 3
     # which knocks wake it: the second and the third number must both differ from 0
     assert all((reach(THREE, v) == 3) == (v[1] != 0 and v[2] != 0) for v in product(range(-2, 3), repeat=3) if any(v))
     # 2 and 2: each knock reaches a line
