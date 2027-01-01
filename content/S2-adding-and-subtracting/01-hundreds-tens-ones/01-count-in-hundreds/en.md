@@ -9,6 +9,8 @@ Behind the square of Red Roof Village a lane begins. A sign hangs there with two
 
 In the first house lives Greta. She weaves baskets, and her stool is too high for her. She never looks up.
 
+Today two children from the village stop at her door, Alice and Oliver. Greta knows them by their steps.
+
 "There are willow rods by my door," she says. "How many?"
 
 ![How many rods do you think there are? Just say a number.](figs/01-en.svg)
@@ -17,9 +19,9 @@ A willow rod is long and thin. This heap of them is as high as Oliver.
 
 Oliver takes the rods from the heap, one by one, and lays them in the sand. One, two, three. After a long time he is at forty-five, forty-six, forty-seven.
 
-Then Euclid the cat comes along. He goes where he likes best to go, and that is through the middle.
+Then Euclid the cat comes along. He likes high places, so he walks over the top of the heap. And the top of the heap comes down, right on the rods in the sand.
 
-![Which of these rods has Oliver counted already?](figs/02-en.svg)
+![Which of the rods in the sand has Oliver counted already?](figs/02-en.svg)
 
 Nobody knows that now. So Oliver starts again with one.
 
@@ -29,13 +31,13 @@ Oliver sits down in the sand. On a nail by the door hang Greta's bands, red ones
 
 ![How many rods go into the red band?](figs/03-en.svg)
 
-Ten! Oliver ties a bow. Then he sneezes again, twice. The ten is still a ten.
+Ten! That is as many as he has fingers. Oliver ties a bow. Then he sneezes again, twice. The ten is still a ten.
 
 Now Alice helps. They tie and tie, until no loose rod is left. They stand the bundles in rows.
 
 ![Each bundle is ten rods. Count along the first row: ten, twenty, thirty. How far do you get?](figs/04-en.svg)
 
-To one hundred! And a hundred gets a band of its own, a wide blue one.
+To one hundred! And a hundred gets a band of its own, a wide blue one. Greta puts a slate beside it. She does not look up. One hundred is written like this: 100.
 
 *Ten red ones, one blue band.*
 
@@ -49,13 +51,13 @@ They tie the third row.
 
 *Ten red ones, one blue band.*
 
-"Three hundred!" says Alice. She takes a slate and writes a 3, and after it 100.
+"Three hundred!" says Alice. She takes another slate and writes a 3, and after it 100.
 
 ![Did Alice write three hundred?](figs/06-en.svg)
 
-Oliver looks at the slate. It is rather long. He starts again with one big bundle. For that he writes 100. He puts the second one beside it, and for that he writes 200. Then he puts the third one on top.
+Oliver looks at the slate. It is rather long. He starts again with one big bundle and the slate from Greta. Then he puts a second one beside it. The 1 is not right any more, so he writes 200. Then he puts the third one on top.
 
-![First one, then two, then three. What comes on the third slate?](figs/07-en.svg)
+![The same place, three times: one big bundle, then two, then three. What comes on the third slate?](figs/07-en.svg)
 
 "The 1 is one big bundle," says Alice. "The 2 is two big bundles. Then I only need the 3, and two zeros!" She wipes her slate and writes 300.
 
@@ -78,12 +80,12 @@ Nothing rolls. Euclid walks to the end, and then he walks back, to make sure.
 | round the whole row goes a band that is blue.
 |
 | One hundred, two hundred, three in a row!
-| Cats may walk over, and nothing will go.
+| Nothing rolls now, be the cat quick or slow.
 :::
 
 ## Now you
 
-You need a box of cotton buds, ten small rubber bands and a piece of blue string or wool. The rubber bands are for the cotton buds and not for fingers.
+You need at least 100 cotton buds, ten small rubber bands and a piece of blue string or wool. The rubber bands are for the cotton buds and not for fingers.
 
 ![Which of these can you count in tens?](figs/09-en.svg)
 
@@ -96,21 +98,21 @@ You need a box of cotton buds, ten small rubber bands and a piece of blue string
 
 > Ten tens are one hundred. You can count hundreds as you count rods: one hundred, two hundred, three hundred.
 
-The first digit of 300 is the number of the **hundreds**.
+In 300 the 3 says how many **hundreds** there are. The two zeros say that no red bundle and no loose rod is left over.
 
 ## Think about it
 
 1. Two big bundles with a blue band lie on Greta's step. How many rods are they?
 2. Greta has nine red bundles. How many rods are they? Then she ties one more red bundle. How many are they now, and which band does she need next?
-3. Alice and Oliver tied three hundred rods. How many bands did they use? Guess first. Then look under the blue bands.
+3. Alice and Oliver tied three hundred rods. How many bands did they use? Guess first. Then look closely at one big bundle. Which bands are on it?
 
 ::: {.answers}
-**Answers.** When one bundle of cotton buds is hidden, nine are left, and that is ninety. 1. Two hundred. 2. Ninety. With one more it is one hundred, and she needs a blue band. 3. Thirty-three. Each big bundle has ten red bands and one blue one, so that is thirty red bands and three blue ones.
+**Answers.** In the picture with the cotton buds you can count the four bundles in tens, and that makes forty. The seven loose ones are counted one by one. When one bundle of cotton buds is hidden, nine are left, and that is ninety. 1. Two hundred. 2. Ninety. With one more it is one hundred, and she needs a blue band. 3. Thirty-three. Each big bundle has ten red bands and one blue one, so that is thirty red bands and three blue ones.
 :::
 
 ## For the grown-up
 
-**The idea.** If you count three hundred things one by one, one sneeze is enough to get lost. Ten tens in one band can be counted like a single thing, and nothing gets lost. All written numbers work like this: ten of one kind make one of the next kind. Later your child will carry and borrow with the same bands.
+**The idea.** If you count three hundred things one by one, one sneeze is enough to get lost. Ten tens in one band can be counted like a single thing, and nothing gets lost. Our written numbers work like this: ten of one kind make one of the next kind. Later your child will carry and borrow with the same bands.
 
 **If it goes wrong.** Your child may write 3100 for three hundred, because that is what one hears: three, hundred. Do not wipe it off. Put one big bundle over a slip with 100 and two over a slip with 200, and ask: "What does the first digit tell you?"
 

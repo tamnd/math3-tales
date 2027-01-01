@@ -1,9 +1,8 @@
-"""The things of S2 Chapter 1 that figs/lane.py does not have: the pile that shows the end of each rod, the slate, number cards, woven tubs, plates and cotton buds."""
+"""The things of S2 Chapter 1 that figs/lane.py does not have: the pile that shows the end of each rod, the slate, number cards, the cat as a ring, Greta with free hands, woven tubs, plates and cotton buds."""
 # ruff: noqa: E501
-from lane import BLUE, BLUE_EDGE, CREAM, CUT, DARK, INK, RED, RED_EDGE, TINT, TRAY, WILLOW, WILLOW_EDGE, WOOD
+from lane import CREAM, CUT, DARK, INK, RED, RED_EDGE, TRAY, WILLOW, WILLOW_EDGE, WOOD, guest
 
 SLATE, CHALK = '#3f4a4d', '#fffdf7'
-PLACE = {3: 'blue', 2: 'red', 1: 'plain'}                 # how many digits a card has, and the tray that it belongs to
 STEP = (62, 92)                                           # one digit of a card: wide, high
 
 
@@ -38,11 +37,11 @@ def slip(x, y, words, k=1.0, turn=0, wide=130):
 
 
 def card(x, y, value, k=1.0, turn=0):
-    """A number card: one field for each digit, in the colour of its tray. (x, y) is its lower RIGHT corner, so cards with the same corner lie over each other."""
+    """A number card of stiff paper: one field for each digit. (x, y) is its lower RIGHT corner, so cards with the same corner lie over each other."""
     digits = str(value)
     w, h = STEP
-    wide, name = w * len(digits), PLACE[len(digits)]
-    g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})"><path d="M0 0 h8 v{-h} l-8 -6 h{-wide} z" fill="{TRAY[name][1]}"/><rect x="{-wide}" y="{-h}" width="{wide}" height="{h}" rx="5" fill="{TINT[name]}" stroke="{TRAY[name][1]}" stroke-width="3"/>'
+    wide = w * len(digits)
+    g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})"><path d="M0 0 h8 v{-h} l-8 -6 h{-wide} z" fill="{DARK}"/><rect x="{-wide}" y="{-h}" width="{wide}" height="{h}" rx="5" fill="{CREAM}" stroke="{DARK}" stroke-width="3"/>'
     return g + ''.join(f'<text x="{-wide + w * (i + .5)}" y="-22" font-size="68" font-weight="600" text-anchor="middle" fill="{INK}">{d}</text>' for i, d in enumerate(digits)) + '</g>'
 
 
@@ -52,6 +51,30 @@ def label(x, y, number, k=1.0, pulled=(0, 0, 0)):
     parts = [int(d) * 10 ** (2 - i) for i, d in enumerate(digits)]
     assert len(parts) == 3 and sum(parts) == number
     return ''.join(card(x + k * (3.5 * i + away), y - k * 3.5 * i, part, k) for i, (part, away) in enumerate(zip(parts, pulled, strict=True)) if part)
+
+
+def closed_label(x, y, number, k=1.0, turn=0):
+    """The same label from some steps away: it looks like one card, and only its edge is thick. (x, y) is its lower right corner."""
+    w, h = STEP
+    wide = 3 * w
+    g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" stroke="{DARK}" stroke-width="2.6" stroke-linejoin="round">'
+    g += ''.join(f'<rect x="{a - wide}" y="{-h - b}" width="{wide}" height="{h}" rx="5" fill="#dccfae"/>' for a, b in ((18, 12), (12, 8), (6, 4))) + f'<rect x="{-wide}" y="{-h}" width="{wide}" height="{h}" rx="5" fill="{CREAM}"/></g>'
+    return g + f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})"><text x="{-wide / 2}" y="-22" font-size="68" font-weight="600" text-anchor="middle" letter-spacing="14" dx="7" fill="{INK}">{number}</text></g>'
+
+
+def ring_cat(x, y, k=1.0):
+    """Euclid from above, asleep in a ring with a hole in the middle, 76 x 96 times k: he looks like a 0. (x, y) is the middle of the hole."""
+    grey = '#6b675e'
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke-linecap="round" stroke-linejoin="round"><ellipse rx="25" ry="35" fill="#f8d6cf" stroke="{INK}" stroke-width="25"/>'
+            f'<path d="M30 20 Q16 46 -6 40" fill="none" stroke="{grey}" stroke-width="2.4"/><path d="M-37 14 L-40 -5 L-25 6 Z M-20 6 L-6 -4 L-7 15 Z" fill="{INK}" stroke="{grey}" stroke-width="1.6"/>'
+            f'<circle cx="-22" cy="20" r="16" fill="{INK}" stroke="{grey}" stroke-width="2"/><path d="M-32 19 q3.5 4 7 0 M-19 19 q3.5 4 7 0" fill="none" stroke="#fffdf7" stroke-width="2.2"/><path d="M-23.5 26 h3 l-1.5 2 Z" fill="#e9a9a0"/></g>')
+
+
+def greta_undoes(x, y, k=1.0, look=1):
+    """Greta without the small basket on her knees, so that her hands are free for another one. Her front hand is at (x + 44 k look, y - 101 k)."""
+    g = guest('greta', x, y, k, look)
+    first, last = g.index('<path d="M4 -98 L'), g.index('<path d="M2 -110 L16 -96"')
+    return g[:first] + '<path d="M6 -108 L42 -101" stroke="#6a4b72" stroke-width="8"/>' + g[last:]
 
 
 def tub(x, y, w, h, rows, k=1.0, inside=''):
@@ -90,12 +113,6 @@ def buds(x, y, k=1.0, turn=0):
     """Ten cotton buds in a red rubber band, 62 k wide: four at the back and six in front."""
     g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})">' + ''.join(bud(a, -9, 1, 0) for a in (-15, -5, 5, 15)) + ''.join(bud(a, 3, 1, 0) for a in (-25, -15, -5, 5, 15, 25))
     return g + f'<rect x="-32" y="-7" width="64" height="13" rx="5" fill="{RED}" stroke="{RED_EDGE}" stroke-width="2"/></g>'
-
-
-def big_buds(x, y, k=1.0):
-    """Ten bundles of cotton buds side by side, held by one blue string. It is 380 k wide; (x, y) is its middle."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">' + ''.join(buds(-171 + 38 * i, 0, .58) for i in range(10))
-    return g + f'<path d="M-196 -12 H196 V12 H-196 Z" fill="none" stroke="{BLUE_EDGE}" stroke-width="8" stroke-linejoin="round"/><path d="M-196 -12 H196 V12 H-196 Z" fill="none" stroke="{BLUE}" stroke-width="5" stroke-linejoin="round"/></g>'
 
 
 def yard(s):
