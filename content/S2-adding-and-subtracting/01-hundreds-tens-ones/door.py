@@ -96,3 +96,11 @@ def big_buds(x, y, k=1.0):
     """Ten bundles of cotton buds side by side, held by one blue string. It is 380 k wide; (x, y) is its middle."""
     g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">' + ''.join(buds(-171 + 38 * i, 0, .58) for i in range(10))
     return g + f'<path d="M-196 -12 H196 V12 H-196 Z" fill="none" stroke="{BLUE_EDGE}" stroke-width="8" stroke-linejoin="round"/><path d="M-196 -12 H196 V12 H-196 Z" fill="none" stroke="{BLUE}" stroke-width="5" stroke-linejoin="round"/></g>'
+
+
+def yard(s):
+    """The place of the counting table: a strip of grass and the sand before Greta's house."""
+    s.rect(0, 0, s.w, s.h, '#ecdcb4')
+    s.path(f'M0 0 H{s.w} V30 Q{s.w / 2:.0f} 54 0 34 Z', fill='#b7cf96')
+    for x, y in ((.06, 24), (.3, 8), (.52, 20), (.77, 12), (.95, 26)):
+        s.add(f'<ellipse cx="{s.w * x:.0f}" cy="{s.h - y}" rx="9" ry="3.4" fill="#d3bd8b"/>')
