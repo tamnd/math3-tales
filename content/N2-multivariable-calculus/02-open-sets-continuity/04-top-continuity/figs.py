@@ -8,15 +8,15 @@ from sums import front, straight, wall
 GRASS, WOOD = '#dcebd0', '#8a6237'
 WALL, WATER = ('#f3e3c6', '#e3bf88', '#cf9a52'), ('#dfe9f5', '#b9d0ea', '#8fb4dc')
 TEXT = {
-    'en': dict(demand='demand', strip='0.1 up or down', answer='answer', ground='the ground', map='the map', steps='x', height='height', ways=['y = x', 'y = 2x', 'y = 10x'], wall='wall', ditch='ditch', north='north', cuts=['y = 1', 'y = 1/2', 'y = 1/4'], crest='crest',
+    'en': dict(demand='demand', strip='less than 0.1 up or down', answer='answer', ground='the ground', map='the map', steps='x', height='height', ways=['y = x', 'y = 2x', 'y = 10x'], wall='wall', ditch='ditch', north='north', cuts=['y = 1', 'y = 1/2', 'y = 1/4'], crest='crest',
                grounds=['before the house', 'behind the house'], far='distance', goat='goat', east='x', up='y', divide='divide', harm=['lower number 0', 'only at the post'], wet='wet', dry='dry', level='height c',
                ask=[('Is there a', 'division by 0?'), ('Do two ways give', 'two numbers?'), ('Is there a bound', 'by the distance?')], result=[('continuous:', 'put the place in'), ('there is', 'no limit'), ('the limit', 'is there')], yes='yes', no='no', again='look for stranger ways',
                titles=['The height of the ground in a strip round 0, and the circle on the map that belongs to it', 'The heights along three straight ways, over the places from 10 to a thousandth of a step', 'Map of the wall and the ditch with the goat on the crest and three straight ways',
                        'Three cuts through the wall and the ditch. The heights are one half and the widths shrink', 'Many heights over their distance to the post, for both grounds', 'The rule built from x and y by products, a sum and a division', 'A hollow with its contour line from above and in a cut, with three sheep in the wet', 'Three questions about a limit and their answers']),
-    'vi': dict(demand='ra đề', strip='0,1 lên hay xuống', answer='câu đáp', ground='mặt đất', map='bản đồ', steps='x', height='độ cao', ways=['y = x', 'y = 2x', 'y = 10x'], wall='bờ đất', ditch='rãnh', north='phía bắc', cuts=['y = 1', 'y = 1/2', 'y = 1/4'], crest='nóc bờ',
+    'vi': dict(demand='mức bác đưa ra', strip='lệch chưa đến 0,1', answer='câu đáp', ground='mặt đất', map='bản đồ', steps='x', height='độ cao', ways=['y = x', 'y = 2x', 'y = 10x'], wall='bờ đất', ditch='rãnh', north='phía bắc', cuts=['y = 1', 'y = 1/2', 'y = 1/4'], crest='sống bờ',
                grounds=['trước nhà', 'sau nhà'], far='khoảng cách', goat='con dê', east='x', up='y', divide='chia', harm=['mẫu số bằng 0', 'chỉ ở cây cọc'], wet='ướt', dry='khô', level='độ cao c',
-               ask=[('Có phép chia', 'cho 0 không?'), ('Hai lối có cho', 'hai số khác nhau?'), ('Có cái chặn theo', 'khoảng cách không?')], result=[('liên tục:', 'thay số vào là xong'), ('không có', 'giới hạn'), ('có', 'giới hạn')], yes='có', no='không', again='tìm lối lạ hơn',
-               titles=['Độ cao mặt đất trong một dải quanh số 0, và vòng tròn tương ứng trên bản đồ', 'Độ cao dọc theo ba lối thẳng, từ chỗ 10 bước đến chỗ một phần nghìn bước', 'Bản đồ bờ đất và rãnh, con dê ở trên nóc bờ, cùng ba lối thẳng',
+               ask=[('Có phép chia', 'cho 0 không?'), ('Có hai lối cho', 'hai số khác nhau?'), ('Có chặn trên theo', 'khoảng cách không?')], result=[('liên tục:', 'thay số vào là xong'), ('không có', 'giới hạn'), ('có', 'giới hạn')], yes='có', no='không', again='tìm lối lạ hơn',
+               titles=['Độ cao mặt đất trong một dải quanh số 0, và vòng tròn tương ứng trên bản đồ', 'Độ cao dọc theo ba lối thẳng, từ chỗ 10 bước đến chỗ một phần nghìn bước', 'Bản đồ bờ đất và rãnh, con dê ở trên sống bờ, cùng ba lối thẳng',
                        'Ba nhát cắt ngang bờ đất và rãnh. Chiều cao là một phần hai, chiều rộng thu hẹp lại', 'Nhiều độ cao vẽ theo khoảng cách đến cây cọc, cho cả hai mảnh đất', 'Quy tắc được ghép từ x và y bằng phép nhân, phép cộng và phép chia', 'Một vùng trũng cùng đường mức, nhìn từ trên xuống và cắt ngang, có ba con cừu ở chỗ ướt', 'Ba câu hỏi về một giới hạn và các câu trả lời']),
 }
 
@@ -131,7 +131,7 @@ def wall_map(t, num):
     s.text(*p(-1.3, -.5), t['ditch'], BLUE, bold=True, size=18)
     for m, x, y, at in ((1, 1.13, .95, 'start'), (2, .44, 1.04, 'end')):
         s.text(*p(x, y), t['ways'][m - 1], bold=True, at=at, size=15)
-    s.text(*p(1.95, .84), 'y = x/2', bold=True, size=15)
+    s.text(*p(1.95, .72), 'y = x/2', bold=True, size=15)
     for x in (-2, -1, 1, 2):
         s.line(p(x, 0)[0], 355, p(x, 0)[0], 361, INK, 1.5)
         s.text(p(x, 0)[0], 377, num(x), size=14)
@@ -188,6 +188,9 @@ def clouds(t, num):
                 x = q * y * y
                 if hypot(x, y) <= 1:
                     s.dot(*p(hypot(x, y), wall(x, y)), INK, 2)
+            for _ in range(320):
+                r, a = rng.random() ** 1.5, rng.random() * 2 * pi
+                s.dot(*p(r, wall(r * cos(a), r * sin(a))), INK, 2)
             s.line(*p(0, .5), *p(1, .5), ORANGE, 3)
             s.text(*p(.5, .58), t['goat'], ORANGE, bold=True)
         s.text(p(.5, 0)[0], 20, name, bold=True)
