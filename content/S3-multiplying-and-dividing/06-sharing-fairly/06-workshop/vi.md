@@ -84,7 +84,7 @@ Lời giải ở cuối trang. Em cứ thong thả.
 
 ![Mẩu giấy nào ghi đúng: mặt trời, mặt trăng hay ngôi sao?](figs/06-vi.svg)
 
-**3. Hai đơn hàng.** Bác Rufus gọi: "Hai mươi bốn quả trứng, mỗi giỏ sáu quả!" Rồi bác lại gọi: "Hai mươi bốn quả trứng, chia đều cho sáu giỏ!"
+**3. Hai đơn hàng.** Chú Rufus gọi: "Hai mươi bốn quả trứng, mỗi giỏ sáu quả!" Rồi chú lại gọi: "Hai mươi bốn quả trứng, chia đều cho sáu giỏ!"
 
 ![Hình nào là của đơn hàng đầu, hình nào là của đơn hàng sau?](figs/07-vi.svg)
 

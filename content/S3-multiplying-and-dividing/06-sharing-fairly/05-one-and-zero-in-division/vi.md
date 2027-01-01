@@ -5,11 +5,11 @@ quote: "Trong bụng tôi chẳng có gì, nhưng nơ thì buộc đẹp lắm."
 by: "Chiếc túi giấy thứ mười bốn"
 ---
 
-Cả ngày hôm nay chợ rất bận. Bác khuân vác Rufus đã chạy vào năm lần, lần nào cũng lấy đi một chiếc giỏ trên móc. Bây giờ chỉ còn mỗi chiếc giỏ đỏ. Trên bàn còn tám quả trứng cuối cùng.
+Cả ngày hôm nay chợ rất bận. Chú Rufus là người khuân vác, và chú đã chạy vào năm lần, lần nào cũng lấy đi một chiếc giỏ trên móc. Bây giờ chỉ còn mỗi chiếc giỏ đỏ. Trên bàn còn tám quả trứng cuối cùng.
 
 ![Nếu phải xếp hết trứng vào giỏ thì mỗi giỏ có mấy quả?](figs/01-vi.svg)
 
-"Chia đều cho các giỏ giúp bác nhé," bác Rufus nói, rồi lại chạy ra xe.
+"Chia đều cho các giỏ giúp chú nhé," chú Rufus nói, rồi lại chạy ra xe.
 
 Việc này xong ngay. Chiếc giỏ đỏ được một quả. Đến lượt chiếc tiếp theo, thì lại là chiếc giỏ đỏ. Giỏ này được cả tám quả. Tám chia cho một bằng tám.
 
@@ -27,7 +27,7 @@ Tám chiếc túi há miệng đứng đợi, mà chẳng túi nào được gì
 
 Tám lần cô ngó vào, tám lần chẳng thấy gì, và cô không kêu. Túi nào cũng bằng túi bên cạnh. Số không đem chia cho tám thì vẫn bằng không.
 
-Trong lúc ấy, bác Rufus lại vừa chạy vào. Bác vội quá, lấy luôn chiếc giỏ đỏ mà chẳng nhìn lên bàn.
+Trong lúc ấy, chú Rufus lại vừa chạy vào. Chú vội quá, lấy luôn chiếc giỏ đỏ mà chẳng nhìn lên bàn.
 
 Oliver ngước nhìn mấy cái móc. Chẳng có gì đem chia cho tám túi thì dễ. Vậy tám quả trứng đem chia khi chẳng có giỏ nào chắc cũng dễ. Cậu cầm một quả trứng lên, vì quả đầu tiên bao giờ cũng vào chiếc giỏ đầu tiên.
 
@@ -74,9 +74,9 @@ Chẳng viết gì cả, số 0 cũng không. Tám chia cho số không thì kh�
 | Trên bàn tám quả cứ ngồi đợi ai.
 :::
 
-Trời gần tối thì bác Rufus quay lại. Tay bác khoác chiếc giỏ đỏ, miệng thở hổn hển. "Bác để quên trứng rồi," bác nói.
+Trời gần tối thì chú Rufus quay lại. Tay chú khoác chiếc giỏ đỏ, miệng thở hổn hển. "Chú để quên trứng rồi," chú nói.
 
-Rồi bác thấy mười bốn chiếc túi, chiếc nào cũng thắt nơ rất đẹp. Mặt bác tươi hẳn lên. Bác đặt chiếc giỏ xuống cho rảnh tay, rồi ôm hết túi ra xe. Sao mà nhẹ thế không biết.
+Rồi chú thấy mười bốn chiếc túi, chiếc nào cũng thắt nơ rất đẹp. Mặt chú tươi hẳn lên. Chú đặt chiếc giỏ xuống cho rảnh tay, rồi ôm hết túi ra xe. Sao mà nhẹ thế không biết.
 
 *Và tám quả trứng vẫn nằm trên bàn.*
 

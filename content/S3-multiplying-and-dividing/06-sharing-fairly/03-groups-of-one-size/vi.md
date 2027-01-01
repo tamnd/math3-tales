@@ -1,15 +1,15 @@
 ---
 title: Alice ba giỏ, Oliver năm giỏ
 form: 2
-quote: "Bác ấy gọi đơn hàng to lắm. Nhưng tôi vừa đẻ trứng, tin ấy mới quan trọng chứ."
+quote: "Chú ấy gọi đơn hàng to lắm. Nhưng tôi vừa đẻ trứng, tin ấy mới quan trọng chứ."
 by: "Một chị gà mái trắng"
 ---
 
-Bác Rufus khuân vác đứng ngoài sân gọi đơn hàng. Giọng bác sang sảng. Nhưng ngay cạnh bác có một chị gà mái vừa đẻ trứng, và chị muốn cả chợ phải biết tin.
+Chú Rufus là người khuân vác của chợ, giọng chú sang sảng. Chú đang đứng ngoài sân gọi đơn hàng. Nhưng ngay cạnh chú có một chị gà mái vừa đẻ trứng, và chị muốn cả chợ phải biết tin.
 
 ![Còn nghe được hai số nào?](figs/01-vi.svg)
 
-*Mười lăm*, rồi cục ta cục tác. *Ba*, rồi lại cục ta cục tác. Rồi bác Rufus đẩy xe đi mất.
+*Mười lăm*, rồi cục ta cục tác. *Ba*, rồi lại cục ta cục tác. Rồi chú Rufus đẩy xe đi mất.
 
 "Mười lăm với ba," Alice nói. "Thế là đủ cho tớ rồi."
 
@@ -64,11 +64,11 @@ Mỗi vòng của Alice lấy đi ba quả trứng. Mỗi giỏ của Oliver cũ
 | Năm quả, năm giỏ, phải hỏi cho rõ.
 :::
 
-Bác Rufus đẩy xe quay lại, hai bạn mới hỏi lại cho rõ. Khách dặn mỗi giỏ ba quả. Thế là năm chiếc giỏ trên bàn của Oliver được xếp lên xe. Alice đành lấy trứng ra. Phép tính của cô bé đúng, nhưng khách lại cần thứ khác.
+Chú Rufus đẩy xe quay lại, hai bạn mới hỏi lại cho rõ. Khách dặn mỗi giỏ ba quả. Thế là năm chiếc giỏ trên bàn của Oliver được xếp lên xe. Alice đành lấy trứng ra. Phép tính của cô bé đúng, nhưng khách lại cần thứ khác.
 
-Bác Rufus ra sân gọi đơn hàng tiếp theo. Bác cất giọng. Và chị gà mái lại vừa đẻ thêm một quả.
+Chú Rufus ra sân gọi đơn hàng tiếp theo. Chú cất giọng. Và chị gà mái lại vừa đẻ thêm một quả.
 
-![Hai bạn phải hỏi bác ấy câu gì?](figs/06-vi.svg)
+![Hai bạn phải hỏi chú ấy câu gì?](figs/06-vi.svg)
 
 "Ba *cái gì* cơ ạ?" Alice và Oliver cùng hét lên.
 
