@@ -99,7 +99,7 @@ Câu hỏi ngược thứ hai: nếu cái lồng không tìm thấy gì ở bấ
 
 Hai trường bất kỳ trong số này chỉ khác nhau một thứ gió của ngọn đồi, mà thứ ấy thì guồng không nhận ra. Trường thứ hai trừ trường thứ nhất là $\bigl(-\frac12y;-\frac12x;0\bigr)$, tức là gradient của $-\frac12xy$. Với các trường khác không có mạch nước, có một công thức làm sẵn. Nó nằm trong khung ở phía dưới.
 
-Còn ở đây, chỉ thiếu một điểm là đã có hại. Trong ánh sáng của ngọn nến, cái lồng không tìm thấy gì ở mọi chỗ ngoài ngọn lửa. Nếu ánh sáng ấy là rot của một trường thì qua một cái túi kín bọc quanh ngọn lửa, tất cả phải là $0$. Nhưng có $4\pi$ đi qua túi. Vậy quanh ngọn lửa, nó không là rot của trường nào.
+Còn ở đây, chỉ thiếu một điểm là đã có hại. Trong ánh sáng của ngọn nến, cái lồng không tìm thấy gì ở mọi chỗ ngoài ngọn lửa. Nếu ánh sáng ấy là rot của một trường thì qua một cái túi kín bọc quanh ngọn lửa, tất cả phải là $0$. Nhưng có $4\pi$ đi qua túi. Vậy quanh ngọn lửa, nó không phải là rot của trường nào.
 
 | Trường tốt ở | Guồng nào cũng đứng yên: có ngọn đồi không? | Lồng nào cũng không gặp mạch nước: có phải là rot không? |
 |---|---|---|

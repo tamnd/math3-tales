@@ -40,7 +40,7 @@ Now cut the twisted belt along its middle line, all the way round, until you are
 ![Figure 3. The strip with its five walks. The dashed line is for the scissors. Below, the right end has been turned over by half a twist, and then the ends are glued.](figs/03-en.svg)
 
 - Before you cut: into how many pieces will it fall?
-- What you hold then is made of narrow squares, $3$ centimetres wide. Draw new walks into them. Do all seams fit now?
+- What you hold then is made of narrow fields, $3$ centimetres wide. Draw new walks into them. Do all seams fit now?
 - How many edges does it have? Think of the pond with the hole, where the edge of the twisted belt gave $4\pi$. What does one get now along all edges together?
 
 ### Third experiment: the shadow of a card

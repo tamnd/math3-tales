@@ -137,7 +137,7 @@ Ký hiệu $\partial c/\partial t$ là tốc độ thay đổi ở một điểm
 
 1. Cuối mùa hè có người đo lại. Bây giờ $300$ lít mỗi giây chảy ra, còn lượng nước bên trong tăng $50$ lít mỗi giây. Mạch nước trừ hố cho bao nhiêu?
 2. Bốn chỗ thẳng hàng trong một bức tường có nhiệt độ $20$, $40$, $60$ và $80$ độ. Hai chỗ ở giữa sẽ ra sao? Nhiệt có chảy không?
-3. Một quả cầu rỗng có vỏ dày đều ở mọi chỗ. Nó kéo một con ruồi đậu lơ lửng trong khoang rỗng mạnh tới đâu?
+3. Một quả cầu rỗng có vỏ dày đều ở mọi chỗ. Nó kéo một con ruồi bay lơ lửng trong khoang rỗng mạnh tới đâu?
 
 ::: {.answers}
 **Lời giải.** 1. Mạch nước trừ thay đổi thì bằng chảy ra, nên mạch nước trừ hố là $300+50=350$ lít mỗi giây. 2. Với cả hai chỗ, hai bên trừ hai lần ở giữa đều cho $0$, chẳng hạn $20-80+60=0$. Vậy nhiệt độ giữ nguyên. Nhiệt vẫn chảy, $20$ đơn vị qua mỗi chỗ, đến bao nhiêu thì đi bấy nhiêu. 3. Không kéo chút nào. Mỗi mặt cầu nằm trong khoang rỗng không chứa khối lượng nào, nên $g\cdot4\pi r^2=0$. Lực kéo của mọi phần trên vỏ triệt tiêu lẫn nhau.

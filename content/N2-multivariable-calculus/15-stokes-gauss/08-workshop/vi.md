@@ -70,7 +70,7 @@ Trên giấy: các cột có tên từ A tới D theo chiều từ tây sang đ�
 | hàng phía bắc, A4 tới D4 | $+2$ |
 :::
 
-- Nửa phía tây có phải là không có gì không? Hãy nói trước bạn nghĩ sao, rồi tìm xem mỗi phần tư trong bốn phần tư cho chảy ra bao nhiêu.
+- Nửa phía tây có trống không? Hãy nói trước bạn nghĩ sao, rồi tìm xem mỗi phần tư trong bốn phần tư cho chảy ra bao nhiêu.
 - Bạn có thể gọi tên chắc chắn những ô nào?
 
 ## Câu đố
