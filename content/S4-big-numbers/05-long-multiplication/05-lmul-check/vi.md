@@ -7,7 +7,7 @@ by: "Nồi súp"
 
 Nồi súp chín từ lúc mười hai giờ. Nhưng ông William có một lệ: bao giờ cũng ghi sàn nhà vào sổ trước, rồi mới cho thìa vào súp.
 
-Hôm nay ông vừa lát xong nhà bếp, nên cái bếp lò còn phải đứng đợi bên ngoài. Nhà bếp có hai cửa. Alice đứng ở cửa bên cạnh dài, Oliver đứng ở cửa bên cạnh ngắn.
+Hôm nay ông vừa lát xong nhà bếp, nên cái bếp lò còn đứng ngoài sân, nồi súp đặt ở trên. Nhà bếp có hai cửa. Một cửa mở ở cạnh dài, Alice đứng đó. Cửa kia mở ở cạnh ngắn, Oliver đứng đó.
 
 ![Hàng gạch ngay trước mặt Alice có bao nhiêu viên? Hàng ngay trước mặt Oliver có bao nhiêu viên?](figs/01-vi.svg)
 
@@ -15,9 +15,9 @@ Hôm nay ông vừa lát xong nhà bếp, nên cái bếp lò còn phải đứn
 
 Ông William chấm bút vào mực. Rồi ông dừng tay. "Có thể như thế được không nhỉ?"
 
-Muốn biết, mọi người nghĩ đến hai cái sàn dễ tính hơn. Một cái 30 nhân 20, đặt lọt vào trong nhà bếp. Một cái 40 nhân 30, đủ rộng để nhà bếp lọt vào trong.
+Muốn biết, mọi người nghĩ đến hai cái sàn dễ tính hơn. Một cái 30 nhân 20, tức là sáu trăm viên, đặt lọt vào trong nhà bếp. Một cái 40 nhân 30, tức là một nghìn hai trăm viên, nhà bếp đặt lọt vào trong.
 
-![Số nào chắc chắn quá nhỏ so với nhà bếp? Số nào chắc chắn quá lớn?](figs/02-vi.svg)
+![Ba cái sàn chồng lên nhau. Số nào chắc chắn quá nhỏ so với nhà bếp? Số nào chắc chắn quá lớn?](figs/02-vi.svg)
 
 Số của Alice nằm giữa hai số ấy. Vậy là có thể đúng, và ông William định viết luôn.
 
@@ -25,13 +25,13 @@ Số của Alice nằm giữa hai số ấy. Vậy là có thể đúng, và ôn
 
 Phải rồi. Từ sáu trăm đến một nghìn hai trăm còn xa lắm, ở giữa thừa chỗ cho bao nhiêu số sai.
 
-Hay là Alice tính lại lần nữa? Nhưng đã một lần bước hụt xuống hố thì đi lại đường cũ rất dễ hụt đúng cái hố ấy. May mà còn một cánh cửa khác. Nhìn từ đó, sàn vẫn là sàn này, nhưng phép tính thì khác hẳn.
+Hay là Alice tính lại lần nữa? Nhưng vừa vấp ở đâu, đi lại đường ấy rất dễ vấp đúng chỗ cũ. May mà còn một cánh cửa khác. Nhìn từ đó, sàn vẫn là sàn này, nhưng phép tính thì khác.
 
-![Em tìm viên gạch xanh dương trên cả hai hình. Từ cửa của mình, Oliver thấy bao nhiêu hàng?](figs/03-vi.svg)
+![Hàng xanh lá nằm ngay trước mặt mỗi bạn. Em tìm viên gạch xanh dương trên cả hai hình. Oliver thấy bao nhiêu hàng?](figs/03-vi.svg)
 
 *Sang cửa bên kia, đếm lại xem.*
 
-Oliver thấy ba mươi bảy hàng, mỗi hàng hai mươi tư viên. Cậu viết 168, rồi viết 72 lùi sang bên trái một cột, cộng lại. Xong cậu ngẩng lên.
+Oliver thấy ba mươi bảy hàng, mỗi hàng hai mươi tư viên. Cậu viết 168, rồi viết 72 lùi sang bên trái một cột, cộng lại. Rồi hai bạn cầm giấy ra sân, đứng hai bên bếp lò.
 
 ![Một sàn nhà mà hai con số. Bây giờ em biết được điều gì? Còn điều gì em chưa biết?](figs/04-vi.svg)
 
@@ -48,7 +48,7 @@ Chẳng ai nói câu nào. Chỉ có nồi súp sôi lục bục.
 
 Ai nhầm? Hai con số không mách được. Thế là mỗi bạn dò lại phép tính của mình, từng bước một. Oliver dò mãi không thấy gì. Alice bắt đầu từ bảy nhân bốn.
 
-![Đây là bốn nhóm, mỗi nhóm bảy viên. Em buộc được mấy bó, mỗi bó mười viên? Còn mấy viên lẻ?](figs/05-vi.svg)
+![Đây là bốn nhóm, mỗi nhóm bảy viên, bên cạnh là phép tính của Alice. Em buộc được mấy bó mười viên? Em có thấy Alice nhầm ở đâu không?](figs/05-vi.svg)
 
 Hai mươi tám. Còn tám viên lẻ, và có hai bó phải đợi đến lượt các bó. Thế mà Alice chỉ nhớ trong đầu có một bó.
 
@@ -56,11 +56,15 @@ Ba bó nhân bốn là mười hai bó. Mười hai thêm hai là mười bốn,
 
 ![Hai phép tính có gì giống nhau? Có gì khác nhau?](figs/06-vi.svg)
 
-Mấy dòng tô màu chẳng dòng nào giống dòng nào, vậy mà cả hai phép tính đều ra 888. Hai phép tính khác nhau mà cùng nhầm, lại nhầm ra đúng một số, thì phải tình cờ lắm.
+Mấy dòng tô màu chẳng dòng nào giống dòng nào, vậy mà cả hai phép tính đều ra 888. Hai chỗ nhầm khác nhau thì ít khi ra đúng cùng một số.
+
+"Nhưng nếu tớ cứ tin bảy nhân bốn là 27," Alice nói, "thì cửa nào tớ cũng ra 887."
+
+Phải rồi. Thuộc sai bảng nhân thì sang cửa nào cái sai cũng đi theo. Chỉ có bày gạch ra đếm mới biết.
 
 Ông William ghi tám trăm tám mươi tám vào sổ, thổi cho khô mực, rồi gập sổ lại.
 
-Lúc này súp đã nguội ngắt. Oliver bưng bát đi vòng quanh bàn, nếm thử từ phía bên kia. Từ phía bên kia, súp cũng nguội.
+Chẳng ai trông bếp lửa, nên súp đã nguội ngắt. Oliver bưng bát đi vòng quanh bàn, nếm thử từ phía bên kia. Từ phía bên kia, súp cũng nguội.
 
 ## Đến lượt em
 
@@ -68,7 +72,7 @@ Tờ giấy này có bao nhiêu ô? Em cần giấy kẻ ô, hai cái bút chì 
 
 ![Tờ giấy rộng 18 ô, cao 23 ô. Phép tính nào là của em?](figs/07-vi.svg)
 
-1. Vẽ tờ giấy rồi đặt vào góc bàn. Một người ngồi ở phía có 18 ô, người kia ngồi ở phía có 23 ô. Mỗi người thấy bao nhiêu hàng?
+1. Kẻ trên giấy ô vuông một hình rộng 18 ô, cao 23 ô, cắt ra rồi đặt vào góc bàn. Một người ngồi ở phía có 18 ô, người kia ngồi ở phía có 23 ô. Mỗi người thấy bao nhiêu hàng?
 2. Cùng ước lượng trước: tờ giấy 10 nhân 20 có bao nhiêu ô? Tờ 20 nhân 30 có bao nhiêu ô?
 3. Bây giờ mỗi người tính từ phía của mình. Khoan cho người kia xem.
 4. Cùng lật hai mảnh giấy lên một lúc. Hai số có bằng nhau không? Nếu không, ai dò lại phép tính của người ấy.
@@ -92,14 +96,14 @@ Khi đổi chỗ các thừa số trong một tích thì tích không thay đổ
 
 1. Bắt được 88, vì 88 bé hơn 600, và bắt được 8880, vì 8880 lớn hơn 1200. Số 898 thì lọt, dù 898 vẫn sai.
 
-2. Có thể, nhưng ít khi xảy ra. Có khi cả hai cùng nhầm và tình cờ ra cùng một số sai. Cũng có khi một cạnh bị đếm nhầm. Nếu đếm 36 thay cho 37 thì từ cửa nào cũng ra 864, và cả hai đều sai.
+2. Có thể. Ai cứ tin 7 × 4 bằng 27 thì từ cửa nào cũng ra 887, vì cả hai phép tính đều cần đến số ấy. Cũng có khi một cạnh bị đếm nhầm: đếm 36 thay cho 37 thì từ cửa nào cũng ra 864. Còn hai chỗ nhầm khác nhau mà ra cùng một số thì hiếm.
 
 3. Từ cửa nào cũng là phép tính 25 × 25. Đã nhầm ở 5 nhân 5 thì lần sau dễ nhầm lại đúng chỗ ấy. Nên tính theo cách khác, ví dụ chia làm bốn mảnh: 400 + 100 + 100 + 25 = 625.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Hai cách kiểm tra bắt được hai loại lỗi. Ước lượng bắt được lỗi lớn, chẳng hạn đánh rơi một số 0. Đổi chỗ hai thừa số bắt được cả lỗi nhỏ, vì phải đi qua những bước khác. Cả hai cách đều không chứng minh được rằng kết quả đúng, và cũng không chỉ ra nhầm ở chỗ nào.
+**Ý chính.** Hai cách kiểm tra bắt được hai loại lỗi. Ước lượng bắt được lỗi lớn, chẳng hạn đánh rơi một số 0. Đổi chỗ hai thừa số bắt được nhiều lỗi nhỏ, vì số phải nhớ khác đi, các tích riêng cũng khác đi. Nhưng cả hai phép tính đều dùng chung mấy kết quả trong bảng nhân, ở đây là 7 × 4, 3 × 4, 7 × 2 và 3 × 2. Nếu bé thuộc sai một kết quả, hai cửa sẽ cho cùng một số sai. Khi ấy hãy để bé bày riêng phép nhân đó ra bằng gạch hoặc khuy áo. Cả hai cách đều không chứng minh được rằng kết quả đúng, và cũng không chỉ ra nhầm ở chỗ nào.
 
 **Khi bé nhầm.** Khi hai kết quả khác nhau, bé có thể tin người viết đẹp hơn hoặc người lớn tuổi hơn. Đừng nói ngay ai đúng. Hãy hỏi: "Bước nào con có thể dùng gạch bày lại được?" Rồi để bé tự tìm ra chỗ nhầm.
 
@@ -107,6 +111,6 @@ Khi đổi chỗ các thừa số trong một tích thì tích không thay đổ
 
 ## Ghi chú lịch sử
 
-**Một bảng số, hai ngôi nhà.** Từ năm 1767, ở Anh có một cuốn sách cho thủy thủ biết mặt trăng và các ngôi sao sẽ ở đâu trên trời. Các con số trong sách do nhiều người ngồi tính tại nhà, và thời ấy họ được gọi là "computer", nghĩa là người làm tính. Mỗi bảng có hai người tính, rồi người thứ ba so lại. Năm 1770, người so nhận ra hai người tính nhà gần nhau ở London đã cho nhau xem kết quả. Họ đã không chịu sang cửa bên kia mà đếm lại. Cả hai đều mất việc.
+**Một bảng số, hai ngôi nhà.** Từ năm 1767, ở Anh có một cuốn sách cho thủy thủ biết mặt trăng và các ngôi sao sẽ ở đâu trên trời. Các con số trong sách do nhiều người ngồi tính tại nhà, và thời ấy họ được gọi là "computer", nghĩa là người làm tính. Mỗi bảng có hai người tính, rồi người thứ ba đối chiếu. Năm 1770, người đối chiếu nhận ra hai người tính nhà gần nhau ở London đã cho nhau xem kết quả. Thế thì số thứ hai chỉ là bản chép của số thứ nhất, mà bản chép thì chẳng kiểm tra được gì. Cả hai đều mất việc.
 
 *Nguồn: Carolyn Kennett, "An 18th-century astronomical hub in west Cornwall", The Antiquarian Astronomer 11 (2017), archaeoastronomycornwall.com, mở ngày 1 tháng 1 năm 2027.*

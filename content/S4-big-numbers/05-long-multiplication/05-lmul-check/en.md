@@ -7,7 +7,7 @@ by: "The soup"
 
 The soup has been ready since twelve o'clock. But William has a rule: first the floor goes into his book, and only then the spoon goes into the soup.
 
-Today he has laid the kitchen, and the stove still has to wait outside. The kitchen has two doors. Alice stands in the door of the long side, and Oliver stands in the door of the short side.
+Today he has laid the kitchen. So the stove still stands outside in front of the house, and the pot stands on it. The kitchen has two doors. Alice stands in the door of the long side, and Oliver stands in the door of the short side.
 
 ![How many tiles lie in the row right in front of Alice? And how many in the row right in front of Oliver?](figs/01-en.svg)
 
@@ -15,9 +15,9 @@ Today he has laid the kitchen, and the stove still has to wait outside. The kitc
 
 William dips his pen. Then he holds it still. "Can that be?"
 
-To find out, they think of two easier floors. One is 30 by 20, and it fits into the kitchen. The other is 40 by 30, and the kitchen fits into it.
+To find out, they think of two easier floors. One is 30 by 20. That is six hundred tiles, and it fits into the kitchen. The other is 40 by 30. That is twelve hundred tiles, and the kitchen fits into it.
 
-![Which number is surely too small for the kitchen? Which one is surely too large?](figs/02-en.svg)
+![Three floors lie on top of each other. Which number is surely too small for the kitchen? Which one is surely too large?](figs/02-en.svg)
 
 Alice's number lies between the two. So it can be right, and William wants to write.
 
@@ -25,13 +25,13 @@ Alice's number lies between the two. So it can be right, and William wants to wr
 
 That is true. Six hundred is far from twelve hundred, and there is room for many wrong numbers in between.
 
-Should Alice do her sum again? If you have put your foot into a hole, you can easily find the same hole a second time. But there is another door. From there it is the same floor, and another sum altogether.
+Should Alice do her sum again? If you have put your foot into a hole, you can easily find the same hole a second time. But there is another door. From there it is the same floor, but another sum.
 
-![Find the blue tile on both floors. How many rows does Oliver see from his door?](figs/03-en.svg)
+![The green row lies right in front of each child. Find the blue tile on both floors. How many rows does Oliver see?](figs/03-en.svg)
 
 *Go round and count again.*
 
-Oliver sees thirty-seven rows with twenty-four tiles in each. He writes 168 and 720, and adds them. Then he looks up.
+Oliver sees thirty-seven rows with twenty-four tiles in each. He writes 168 and 720, and adds them. Then both of them carry their notes outside to the stove.
 
 ![One floor and two numbers. What do you know now? And what do you not know?](figs/04-en.svg)
 
@@ -42,13 +42,13 @@ Nobody says anything, apart from the soup, which bubbles.
 
 | One kitchen, two doors, and one pot on the fire.
 | One number is lower, one number is higher.
-| No tile wandered in, and no tile wandered out,
-| So one of them slipped, or else both did, no doubt.
+| A floor has one number, and now it has two,
+| So somebody slipped. Was it me? Was it you?
 :::
 
 But which one? The two numbers do not tell. So each of them goes through the sum once more, step by step. Oliver finds nothing. Alice begins with four times seven.
 
-![Here are four times seven tiles. How many sticks of ten can you tie? How many single tiles stay?](figs/05-en.svg)
+![Here are four times seven tiles, and beside them is Alice's sum. How many sticks of ten can you tie? Can you find her slip?](figs/05-en.svg)
 
 Twenty-eight: eight tiles stay, and two sticks have to wait until the sticks have their turn. Alice had kept only one of them in her head.
 
@@ -56,11 +56,15 @@ Four times three sticks is twelve sticks. Twelve and two are fourteen, and not t
 
 ![What is the same in the two sums? And what is not?](figs/06-en.svg)
 
-Not one of the coloured lines is like another, and both sums end at 888. It would be a strange accident if two different sums had slipped and still met at the same number.
+Not one of the coloured lines is like another, and both sums end at 888. Two different slips hardly ever meet at the same number.
+
+"But if I believe that four times seven is 27," says Alice, "then I get 887 at both doors."
+
+That is so. A wrong number from the tables walks along to every door. Only laying the tiles helps against that.
 
 William writes eight hundred and eighty-eight into his book, blows on the ink and shuts it.
 
-The soup is cold by now. Oliver carries his bowl round the table and tries it from the other side. From there it is cold too.
+Nobody has looked after the fire, and the soup is cold. Oliver carries his bowl round the table and tries it from the other side. From there it is cold too.
 
 ## Now you
 
@@ -68,7 +72,7 @@ How many squares has this sheet? You need squared paper, two pencils and somebod
 
 ![The sheet is 18 squares wide and 23 squares high. Which of the two sums is yours?](figs/07-en.svg)
 
-1. Draw the sheet and lay it on a corner of the table. One of you sits at the side with 18 squares, the other at the side with 23. How many rows does each of you see?
+1. Draw a rectangle on squared paper, 18 squares wide and 23 high. Cut it out and lay it on a corner of the table. One of you sits at the side with 18 squares, the other at the side with 23. How many rows does each of you see?
 2. First the rough check together: how many squares has a sheet of 10 by 20? And one of 20 by 30?
 3. Now each of you does the sum from your own side. Do not show it yet.
 4. Turn both notes over at the same time. Are the numbers the same? If not, each of you looks through your own sum.
@@ -92,14 +96,14 @@ You may swap the two numbers that you multiply: 37 × 24 = 24 × 37 = 888.
 
 1. It catches 88, which is less than 600, and 8880, which is more than 1200. It lets 898 pass, although 898 is wrong.
 
-2. Yes, but it seldom happens. Both sums could have slipped and met at the same wrong number by accident. Or somebody has counted a side badly. With 36 instead of 37 both doors give 864, and both are wrong.
+2. Yes. Whoever believes that 4 × 7 is 27 gets 887 at both doors, because both sums need this number. Or somebody has counted a side badly: with 36 instead of 37 both doors give 864. But two different slips that end at the same number are rare.
 
 3. From both doors the sum is 25 × 25. Somebody who slips at 5 × 5 can slip there again. It is better to do it another way, for example in four parts: 400 + 100 + 100 + 25 = 625.
 :::
 
 ## For the grown-up
 
-**The idea.** Two checks catch two kinds of mistakes. The rough check catches large ones, such as a lost 0. The turned sum catches small ones too, because it goes through other steps. Neither of them proves that a number is right, and neither shows where the slip is.
+**The idea.** Two checks catch two kinds of mistakes. The rough check catches large ones, such as a lost 0. The turned sum catches many small ones too, because other digits are carried and other lines are added. But both sums need the same facts from the tables, here 4 × 7, 4 × 3, 2 × 7 and 2 × 3. If your child has learned one of them wrongly, both doors show the same wrong number. Then let the child lay this one fact with tiles or buttons. Neither of them proves that a number is right, and neither shows where the slip is.
 
 **If it goes wrong.** If two results differ, your child may believe the neater writing or the older person. Do not say who is right. Ask: "Which of your steps can you show me with tiles?" Then let your child find the slip alone.
 
@@ -107,6 +111,6 @@ You may swap the two numbers that you multiply: 37 × 24 = 24 × 37 = 888.
 
 ## History notes
 
-**Two houses for one table.** From 1767 a British book told sailors where the moon and the stars would stand. The numbers in it were worked out by people at home, and such people were called computers. Two of them did each table, and a third person compared. In 1770 he noticed that two computers, who lived near each other in London, had shared their results. One of them had not gone round to the other door. Both lost their work.
+**Two houses for one table.** From 1767 a British book told sailors where the moon and the stars would stand. The numbers in it were worked out by people at home, and such people were called computers. Two of them did each table, and a third person compared. In 1770 he noticed that two computers, who lived near each other in London, had shared their results. So the second number was only a copy of the first, and a copy checks nothing. Both lost their work.
 
 *Source: Carolyn Kennett, "An 18th-century astronomical hub in west Cornwall", The Antiquarian Astronomer 11 (2017), archaeoastronomycornwall.com, opened on 1 January 2027.*

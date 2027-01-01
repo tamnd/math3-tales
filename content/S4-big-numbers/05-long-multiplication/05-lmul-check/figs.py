@@ -8,7 +8,7 @@ from pathlib import Path
 
 import kit
 from landing import CREAM, DARK, INK
-from lighthouse import TINTS, _at, rectangle, room
+from lighthouse import TINTS, _at, quay, rectangle
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
@@ -22,11 +22,11 @@ assert LONG * WIDE == 888 == 148 + 740 == 168 + 720 and 138 + 740 == 878 and LON
 assert 30 * 20 == 600 and 40 * 30 == 1200 and HOME[0] * HOME[1] == 414
 
 TEXT = {
-    'en': dict(kitchen='A kitchen from above, its floor has 37 by 24 tiles; Alice stands in the door of the long side, Oliver in the door of the short side, and a pot steams on the stove', turn="The same floor twice, as Alice and as Oliver see it from their doors; each time the first row is green",
-               rough='Three floors on top of each other: a small one of 30 by 20, the kitchen, and a large one of 40 by 30', notes='Alice holds a note with 878, Oliver holds a note with 888, and the soup pot stands between them', seven='Four groups of seven single tiles',
+    'en': dict(kitchen='A kitchen from above, its floor has 37 by 24 tiles; Alice stands in the door of the long side, Oliver in the door of the short side, and a pot steams on the stove outside', turn="The same floor twice, as Alice and as Oliver see it from their doors; each time the first row is green",
+               rough='Three floors on top of each other: a small one of 30 by 20, the kitchen, and a large one of 40 by 30; beside them 600 for the small one, a question mark for the kitchen, and 1200 for the large one', notes='Alice holds a note with 878, Oliver holds a note with 888, and the soup pot stands on the stove between them, outside by the sea', seven="Four groups of seven single tiles, and Alice's sum 37 times 24 with the lines 138 and 740 and the result 878",
                sums='Two written sums beside each other: 37 times 24 and 24 times 37, both with the result 888', home='A rectangle of squared paper, 18 squares wide and 23 squares high, and beside it two notes with 18 times 23 and 23 times 18 without results'),
-    'vi': dict(kitchen='Nhà bếp nhìn từ trên xuống, sàn lát 37 nhân 24 viên gạch; Alice đứng ở cửa bên cạnh dài, Oliver đứng ở cửa bên cạnh ngắn, nồi súp bốc khói trên bếp', turn='Vẫn một sàn nhà vẽ hai lần, như Alice nhìn và như Oliver nhìn từ cửa của mình; lần nào hàng gạch đầu tiên cũng tô màu xanh lá',
-               rough='Ba cái sàn chồng lên nhau: cái nhỏ 30 nhân 20, sàn bếp, và cái lớn 40 nhân 30', notes='Alice cầm mảnh giấy ghi 878, Oliver cầm mảnh giấy ghi 888, nồi súp đặt ở giữa', seven='Bốn nhóm gạch lẻ, mỗi nhóm bảy viên',
+    'vi': dict(kitchen='Nhà bếp nhìn từ trên xuống, sàn lát 37 nhân 24 viên gạch; Alice đứng ở cửa mở trên cạnh dài, Oliver đứng ở cửa mở trên cạnh ngắn, nồi súp bốc khói trên bếp lò ngoài sân', turn='Vẫn một sàn nhà vẽ hai lần, như Alice nhìn và như Oliver nhìn từ cửa của mình; lần nào hàng gạch đầu tiên cũng tô màu xanh lá',
+               rough='Ba cái sàn chồng lên nhau: cái nhỏ 30 nhân 20, sàn bếp, và cái lớn 40 nhân 30; bên cạnh ghi 600 cho cái nhỏ, dấu hỏi cho sàn bếp và 1200 cho cái lớn', notes='Alice cầm mảnh giấy ghi 878, Oliver cầm mảnh giấy ghi 888, ở giữa là nồi súp trên bếp lò, ngoài sân cạnh biển', seven='Bốn nhóm gạch lẻ, mỗi nhóm bảy viên, và phép nhân 37 nhân 24 của Alice có hai dòng 138 và 74, kết quả 878',
                sums='Hai phép nhân đặt theo cột cạnh nhau: 37 nhân 24 và 24 nhân 37, cả hai đều ra 888', home='Hình chữ nhật bằng giấy kẻ ô, rộng 18 ô, cao 23 ô, bên cạnh là hai mảnh giấy ghi 18 nhân 23 và 23 nhân 18 chưa có kết quả'),
 }
 
@@ -49,7 +49,7 @@ def floor(s, x, y, a, turn=False, row=False):
     w, h = (WIDE, LONG) if turn else (LONG, WIDE)
     rectangle(s, x, y, w, h, a, tints=[SAND])
     if row:
-        rectangle(s, x, y + (h - 1) * a, w, 1, a, tints=['#8fc07a'])
+        rectangle(s, x, y + (h - 1) * a, w, 1, a, tints=['#3f9a45'])
     c, r = turned(*ODD) if turn else ODD
     s.rect(x + c * a, y + r * a, a, a, '#2a6fbb', INK, 1.6)
     s.rect(x, y, w * a, h * a, 'none', INK, 4)
@@ -70,36 +70,41 @@ def draw(lang, t, num):
     s.add(pot(634, 300, .78))
     s.save('01', lang, t['kitchen'])
 
-    # 2: is the number possible? A small floor and a large one
-    s = Sheet(700, 420)
-    s.rect(0, 0, 700, 420, '#f6ead0')
-    a, x, y = 12, 70, 42
-    s.rect(x, y, 40 * a, 30 * a, '#efe3c6', DARK, 3)
+    # 2: is the number possible? A small floor and a large one, and a list in the same colours
+    s = Sheet(700, 400)
+    s.rect(0, 0, 700, 400, '#f6ead0')
+    a, x, y = 11, 56, 44
+    small, large = '#a9c5d4', '#efe3c6'
+    s.rect(x, y, 40 * a, 30 * a, large, DARK, 3)
     rectangle(s, x, y, LONG, WIDE, a, tints=[SAND])
-    s.rect(x, y, 30 * a, 20 * a, '#7fa8bf', INK, 4, opacity=.6)
-    for u, n in ((30, 30), (40, 40)):
-        s.text(x + u * a - 18, y - 12, n, size=27, bold=True)
-    for v, n in ((20, 20), (30, 30)):
-        s.text(x - 12, y + v * a - 4, n, at='end', size=27, bold=True)
-    s.rect(x + 15 * a - 46, y + 10 * a - 24, 92, 46, CREAM, DARK, 2, r=6)
-    s.text(x + 15 * a, y + 10 * a + 11, 600, size=34, bold=True)
-    s.text(x + 20 * a, y + 30 * a - 22, 1200, size=34, bold=True)
-    s.add(above('alice', 634, 110, 1.1, 90), above('william', 634, 240, 1.1, 90))
+    s.rect(x, y, LONG * a, WIDE * a, 'none', INK, 3)
+    s.rect(x, y, 30 * a, 20 * a, small, INK, 4, opacity=.75)
+    for u in (30, LONG, 40):
+        s.text(x + u * a - 13, y - 12, u, size=23, bold=True)
+    for v in (20, WIDE, 30):
+        s.text(x - 10, y + v * a - 3, v, at='end', size=23, bold=True)
+    for v, tint, words in ((70, small, '30 × 20 = 600'), (170, SAND, '37 × 24 = ?'), (270, large, '40 × 30 = 1200')):
+        s.rect(510, v, 180, 56, tint, INK, 3, r=6)
+        s.text(600, v + 36, words, size=22, bold=True)
     s.save('02', lang, t['rough'])
 
     # 3: the same floor from both doors
-    s = Sheet(700, 400)
-    s.rect(0, 0, 700, 400, '#f6ead0')
+    s = Sheet(700, 430)
+    s.rect(0, 0, 700, 430, '#f6ead0')
     a = 8
-    floor(s, 40, 108, a, row=True)
-    s.add(above('alice', 40 + LONG * a / 2, 108 + WIDE * a + 44, .9, 180))
-    floor(s, 440, 26, a, turn=True, row=True)
-    s.add(above('oliver', 440 + WIDE * a / 2, 26 + LONG * a + 42, .9, 180))
+    floor(s, 60, 146, a, row=True)
+    s.text(60 + LONG * a / 2, 132, LONG, size=27, bold=True)
+    s.text(48, 146 + WIDE * a / 2 + 9, WIDE, at='end', size=27, bold=True)
+    s.add(above('alice', 60 + LONG * a / 2, 146 + WIDE * a + 42, .9, 180))
+    floor(s, 440, 42, a, turn=True, row=True)
+    s.text(440 + WIDE * a / 2, 30, WIDE, size=27, bold=True)
+    s.text(440 + WIDE * a + 14, 42 + LONG * a / 2 + 10, '?', at='start', size=34, bold=True)
+    s.add(above('oliver', 440 + WIDE * a / 2, 42 + LONG * a + 42, .9, 180))
     s.save('03', lang, t['turn'])
 
     # 4: one floor, two numbers
     s = Sheet(700, 380)
-    room(s, None, 280, None)
+    quay(s, 280, door_at=None)
     s.add(kit.person('alice', 150, 350, 1.75, 1, 42), kit.person('oliver', 550, 350, 1.75, -1, 42))
     for u, n in ((46, 878), (476, 888)):
         paper(s, u, 36, 178, 92, -3 if u < 300 else 3)
@@ -108,14 +113,16 @@ def draw(lang, t, num):
     s.add(pot(350, 280, .95))
     s.save('04', lang, t['notes'])
 
-    # 5: four times seven
-    s = Sheet(700, 230)
-    boards(s, 0, 0, 700, 230)
-    places = [(46 + g * 160 + (i % 4) * 31 + (16 if i > 3 else 0), 84 + (i // 4) * 34) for g in range(4) for i in range(7)]
+    # 5: four times seven, and the sum with the slip
+    s = Sheet(700, 340)
+    boards(s, 0, 0, 700, 340)
+    places = [(44 + (g % 2) * 184 + (i % 4) * 36 + (18 if i > 3 else 0), 70 + (g // 2) * 136 + (i // 4) * 40) for g in range(4) for i in range(7)]
     assert len(places) == 28
     for g in range(4):
-        s.rect(32 + g * 160, 58, 152, 112, 'none', CREAM, 4, r=16)
-    tiles(s, places, 27)
+        s.rect(28 + (g % 2) * 184, 48 + (g // 2) * 136, 172, 116, 'none', CREAM, 4, r=16)
+    tiles(s, places, 32)
+    paper(s, 426, 20, 244, 296, 1)
+    written(s, 620, 84, LONG, WIDE, [('138', 0), ('740', 0) if lang == 'en' else ('74', 1)], 878, lang, 46, places=4, lines=1.08)
     s.save('05', lang, t['seven'])
 
     # 6: both sums
