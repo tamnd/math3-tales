@@ -42,11 +42,11 @@ if __name__ == '__main__':
     assert [value(x) for x in ('18 − 6 − 4', '18 − 6 + 4', '24 ÷ 6 × 2', '7 + 3 × 5')] == [8, 16, 8, 22]
     assert [value(x) for x in ('(3 × 4) + 5', '3 × (4 + 5)', '(9 − 4) − 2', '9 − (4 − 2)')] == [17, 27, 3, 7]
     assert 3 * 4 + 5 == 17 and 3 * 4 + 5 != 27 and 9 - 4 - 2 == 3
-    assert value('5 × (1 + 2) − 3') == 12
+    assert value('5 × (1 + 2) − 3') == value('(5 − 1) × (1 + 2)') == 12
     assert [value(x) for x in ('5 × 3 + 2', '5 + 3 × 2', '(5 + 3) × 2', '20 − 4 − 3', '20 − 4 × 3', '(20 − 4) × 3')] == [17, 11, 16, 13, 8, 48]
     found = {}
     for a, b in product('+−×÷', repeat=2):
         found.setdefault(value(f'9 {a} 3 {b} 2'), []).append(a + b)
     assert [found[n] for n in (15, 8, 25, 1)] == [['+×'], ['−+'], ['×−'], ['÷−']]
     assert [value(x) for x in ('2 + 3 × 4', '(2 + 3) × 4', '2 × 3 + 4', '2 × (3 + 4)')] == [14, 20, 10, 14]
-    assert 3 * 8 == 4 * 6 == 24
+    assert 4 * 6 == 24 and [(n, 24 // n) for n in range(1, 25) if 24 % n == 0] == list(zip((1, 2, 3, 4, 6, 8, 12, 24), (24, 12, 8, 6, 4, 3, 2, 1), strict=True))

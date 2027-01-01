@@ -2,9 +2,9 @@
 
 The guest is Tibor the cook. A brass tube goes from the lamp room down to his kitchen. He hears each word and sees nothing, and he does what he hears. Each tale can be read alone. The numbers are 17, then 20, then 12, then 6, then 14.
 
-Two things stay apart in every tale. The order of the signs is an agreement between people. That a tray belongs to its cups, or that a minus takes away only the number after it, one sees on the table. Each tale says which is which. Brackets come in with tale 7.2, and 7.1 does without them.
+Two things stay apart. The order of the signs is an agreement between people. That a tray belongs to its cups, or that a minus takes away only the number after it, you see on the table. Tales 7.1 and 7.2 say this, and the later ones only use it. Brackets come in with tale 7.2, and 7.1 does without them.
 
-The lines of numbers are the same in both languages (5 + 3 × 4), in the order in which one says "three trays of four" and "ba khay, mỗi khay bốn chén". The Vietnamese text of 7.1 tells the grown-up that the school book writes 4 × 3, with the same product.
+The lines of numbers are the same in both languages (5 + 3 × 4), in the order of "three trays of four" and "ba khay, mỗi khay bốn chén". The notes for the grown-up in both languages say that a school book may write 4 × 3, with the same product.
 
 ## 7.1 Seventeen Cups or Thirty-two? / Mười bảy chén hay ba mươi hai?
 
@@ -40,7 +40,7 @@ The lines of numbers are the same in both languages (5 + 3 × 4), in the order i
 - The hand: one heap of apples, then four bowls.
 - Sentence: "What happens first?" / "Việc gì xảy ra trước?"
 - Numbers: (15 + 9) ÷ 4 = 6. 50 − 3 × 8 = 26. Mistake: 15 + 9 ÷ 4 shares only the green apples.
-- Pictures: 1 the busy tube, 2 24 apples and 4 bowls, 3 the pot, 4 what Tibor has heard, 5 one heap, 6 50 napkins, 7 the pot again.
+- Pictures: 1 the busy tube, 2 24 apples and 4 bowls, 3 the pot, 4 what Tibor has heard, 5 one heap, 6 50 napkins, 7 the pot again. The text names the chalk signs on the pot.
 
 ## 7.5 The Hasty Machine / Chiếc máy hấp tấp
 
@@ -49,11 +49,11 @@ The lines of numbers are the same in both languages (5 + 3 × 4), in the order i
 - The hand: press slowly and look after each key.
 - Sentence: "One waits, one hurries." / "Một chiếc biết chờ, một chiếc hấp tấp."
 - Numbers: 2 + 3 × 4 = 14 and 20. 5 + 3 × 4 as 3 × 4 + 5 = 17. Mistake: a machine is always right.
-- Pictures: 1 two machines, 2 the rolls, 3 key after key, 4 an empty row of keys, 5 both show 17, 6 the long bill.
+- Pictures: 1 two machines, 2 the rolls, 3 key after key, 4 an empty row of keys, 5 four keys are pressed (what do both show?), 6 the long bill.
 
 ## Workshop: When the Cook Is Asleep / Khi bác Tibor đi ngủ
 
-- Play: trays and loose cups with a line of numbers. The child moves the brackets and says the number first.
+- Play: trays and loose cups with a line of numbers. The child moves the brackets and says the number first. With a real cloth and beans it also works on paper.
 - Game for two: four numbers, all signs and brackets, and the goal is 24.
-- To make: two hands of card that lie round a part of a sum.
-- Door: 3 trays of 8 and 4 trays of 6 hold the same number of cups. Which other trays are possible?
+- To make: two hands of card that lie round a part of a line.
+- Door: 24 cups on 4 trays, 6 on each. Which other numbers of trays are possible?

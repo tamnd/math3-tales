@@ -34,7 +34,11 @@ Tales.start('cups-brackets', (box, lang) => {
       x += wide(c);
     }
     if (guess === null) {
-      kids.push(el('path', { d: 'M50 346 V144 Q50 104 92 104 H548 Q590 104 590 144 V346 Z', fill: '#bcd9e6', stroke: INK, 'stroke-width': 2.2 }),
+      // the cloth: it hangs over the cups, with folds, a stripe and a wavy hem
+      const fold = d => el('path', { d, fill: 'none', stroke: '#7ba9bf', 'stroke-width': 3 });
+      kids.push(el('path', { d: `M604 344 C586 300 596 124 556 112 C520 100 496 120 462 106 C420 90 392 116 350 102 C310 90 284 114 242 102 C200 92 176 116 130 108 C92 104 82 108 74 124 C48 176 54 300 36 344 ${'q14.2 16 28.4 0 '.repeat(20)}Z`, fill: '#bcd9e6', stroke: INK, 'stroke-width': 2.2 }),
+        el('path', { d: 'M41 326 Q320 344 599 326', fill: 'none', stroke: '#f4f7f9', 'stroke-width': 6 }),
+        ...['M84 140 Q74 240 64 322', 'M130 110 Q128 200 120 326', 'M242 104 Q246 130 242 160', 'M350 104 Q352 130 350 158', 'M462 108 Q466 210 474 326', 'M552 130 Q566 230 574 322'].map(fold),
         el('text', { x: 320, y: 264, 'text-anchor': 'middle', 'font-size': 110, 'font-weight': 700, fill: RUST }, '?'));
     } else {
       // everything is as large as it fits: two trays side by side, and the loose cups in two columns at the left
@@ -62,7 +66,7 @@ Tales.start('cups-brackets', (box, lang) => {
     let s = guess === n ? (vi ? 'Đúng rồi. ' : 'That is right. ') : vi ? `Em đoán ${guess}. Em thử đếm số chén nhé. ` : `You said ${guess}. Count the cups. `;
     s += `${words()} = ${step} = ${n}. `;
     s += loose ? (vi ? `Số khay: ${trays}, mỗi khay ${each} cái chén. Để rời: ${loose}. ` : `Trays: ${trays}, with ${each} cups on each. Loose cups: ${loose}. `) : vi ? `Số khay: ${trays}, mỗi khay ${each} cái chén, không có chén nào để rời. ` : `Trays: ${trays}, with ${each} cups on each, and no loose cups. `;
-    if (idle()) s += vi ? 'Ngoặc ở chỗ này chẳng thay đổi gì, vì nhân vốn đã được tính trước cộng.' : 'In this place the brackets change nothing, because times comes before plus anyway.';
+    if (idle()) s += vi ? 'Ngoặc ở chỗ này chẳng thay đổi gì, vì phép nhân vốn được tính trước phép cộng.' : 'In this place the brackets change nothing, because the times comes before the plus anyway.';
     else s += vi ? 'Bây giờ em đặt ngoặc vào chỗ khác xem.' : 'Now lay the brackets in another place.';
     say.textContent = tie(s);
   }

@@ -22,7 +22,7 @@ assert (9 + 3 * 2, 9 - 3 + 2, 9 * 3 - 2, 9 // 3 - 2) == GAPS
 
 TEXT = {
     'en': dict(play=['First say how many cups', 'there are in all.'],
-               asleep='Tibor lies asleep in his bed. His hat hangs on the bedpost, and beside the bed the brass tube comes out of the wall. In a bubble over his head one sees a bowl of soup between two brackets.',
+               asleep='Tibor lies asleep in his bed. His hat hangs on the bedpost, and beside the bed the brass tube comes out of the wall. In a bubble over his head is a bowl of soup between two brackets.',
                still='The line 2 + 3 × 4 and under it a place for the cups, which is still covered by a cloth with a question mark.',
                game='Four cards with the numbers 2, 4, 5 and 6, and beside them a paper on which stands 24.',
                strip='A strip of paper with the line 24 − 12 ÷ 4 + 2. Under it lie a left hand and a right hand, cut out of card.',
@@ -31,7 +31,7 @@ TEXT = {
                slate='The slate with four lines: 18 − 6 − 4 = 8, 18 − 6 + 4 = 8, 24 ÷ 6 × 2 = 2 and 7 + 3 × 5 = 22.',
                machines='The red and the blue calculator, and between them four notes: 5 × 3 + 2, 5 + 3 × 2, 20 − 4 − 3 and 20 − 4 × 3.',
                gaps='Four lines with the numbers 9, 3 and 2 and two empty circles between them. The results are 15, 8, 25 and 1.'),
-    'vi': dict(play=['Em đoán trước xem', 'có tất cả mấy cái chén.'],
+    'vi': dict(play=['Em nói trước xem', 'có tất cả mấy cái chén.'],
                asleep='Bác Tibor ngủ trên giường. Mũ treo ở cột giường, cạnh giường có ống đồng chui ra từ bức tường. Trong bong bóng trên đầu bác có một bát xúp nằm giữa hai dấu ngoặc.',
                still='Dòng tính 2 + 3 × 4, phía dưới là chỗ để chén, còn phủ tấm khăn có dấu hỏi.',
                game='Bốn tấm thẻ ghi các số 2, 4, 5 và 6, bên cạnh là tờ giấy ghi số 24.',
@@ -74,7 +74,11 @@ def still(lang, t):
     s.rect(0, 0, 700, 300, '#fbf3e2')
     s.text(350, 74, '2 + 3 × 4', size=58, bold=True)
     s.rect(40, 250, 620, 16, '#b98a55', DARK, 2, r=3)
-    s.path('M60 250 V150 Q60 112 104 112 H596 Q640 112 640 150 V250 Z', '#bcd9e6', DARK, 2.4)
+    hem = ' '.join('q-15.5 15 -31 0' for _ in range(20))
+    s.path(f'M660 250 C646 226 648 132 604 122 C568 112 548 126 516 114 C470 100 448 122 404 110 C364 100 340 122 296 110 C254 100 232 122 190 112 C150 104 136 118 100 124 C52 134 54 226 40 250 M660 250 {hem}', '#bcd9e6', DARK, 2.4)
+    s.path('M44 236 Q350 250 656 236', 'none', '#f4f7f9', 5)                # a stripe, and the folds
+    for x, top, lean, low in ((86, 138, -16, 234), (190, 116, -6, 234), (296, 114, 0, 138), (404, 114, 2, 138), (516, 118, 4, 138), (612, 138, 18, 234)):
+        s.path(f'M{x} {top} Q{x + lean * .2} {(top + low) / 2} {x + lean} {low}', 'none', '#7ba9bf', 3)
     s.text(140, 212, '?', size=84, bold=True, colour=RUST)
     for i, words in enumerate(t['play']):
         s.text(396, 174 + i * 36, words, size=28)
@@ -102,11 +106,15 @@ def strip(lang, t):
 
 
 def three_tables(lang, t):
-    s = Sheet(700, 660)
+    s = Sheet(700, 786)
     for i, ((trays, each, loose), name) in enumerate(zip(SHEETS, 'ABC', strict=True)):
-        y = i * 222
-        s.rect(0, y, 700, 216, ('#fbf3e2', '#eaf1ee', '#f3ecdf')[i])
-        s.text(36, y + 52, name, size=40, bold=True)
+        y = i * 264 + 26
+        s.rect(0, y - 26, 700, 258, ('#fbf3e2', '#eaf1ee', '#f3ecdf')[i])
+        for x in (46, 632):                                                 # the table: two legs, the top, and its front edge
+            s.rect(x, y + 190, 22, 36, '#8a5f3c', DARK, 2)
+        s.path(f'M40 {y + 50} H660 L688 {y + 184} H12 Z', '#d9b27c', DARK, 2.2)
+        s.rect(12, y + 184, 676, 15, '#b98a55', DARK, 2.2, r=3)
+        s.text(34, y + 24, name, size=40, bold=True)
         for j in range(loose):
             s.add(cup(110 + (j % 2) * 60, y + 92 + (j // 2) * 72, 1.4))
         left, per = (232, 2) if loose else (66, 3)
