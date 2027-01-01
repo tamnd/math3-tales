@@ -1,4 +1,4 @@
-"""The eight pictures of D11 10.5. Every nail inside or on an edge is drawn because sums.py has found it there."""
+"""The nine pictures of D11 10.5. Every nail inside or on an edge is drawn because sums.py has found it there."""
 import os
 import sys
 
@@ -6,31 +6,33 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kit import cat, person
 from sheet import BLUE, GREY, INK, SAND, Sheet, both
-from sums import BOTH, BOX, CORNER, ELL, HALVES, LEFT, ONE, RIGHT, RING, SIX, SLANTED, TWO, count, nails
+from sums import BOTH, BOX, CORNER, ELL, HALF, HALVES, LEFT, ONE, PIECES, RIGHT, RING, SEWN, SIX, SLANTED, STUBBORN, TWO, count, nails
 from wall import HADRISK, LOOP, WALL
 
 TEXT = {
     'en': dict(
         fields='{} fields', box='9 fields', four='4 times 1 field', rest='9 − 4 = 5 fields', two=['two patches', 'sewn together'],
-        chain=['rectangle', 'half of it', 'triangle in its box', 'cut into triangles'], up=['1 layer up', '2 layers up', '5 layers up'], vol=['1/6', '2/6', '5/6'],
+        chain=['rectangle', 'half of it', 'triangle in its box', 'cut into triangles'], bend=['cut the box: 6 fields', 'sew 1, 2, 3: 3.5 fields', 'last seam: 2.5 fields'], up=['1 layer up', '2 layers up', '5 layers up'], vol=['1/6', '2/6', '5/6'],
         steps=[('Nails inside', 'too few'), ('Half the edge', 'one too many'), ('Rectangle', 'where the 1 comes from'), ('The seam', 'the sum stays right'), ('Triangles', 'half a rectangle'), ('All patches', 'sewn from triangles')],
         titles=['A board with nails in rows and columns. A slanted square of cloth has four nails on its edge and four nails inside. Hadrisk, Alice and Oliver stand beside the board',
                 'Five patches on rows of nails: one field, two fields in a row, a rectangle of 3 by 2, a right triangle and a shape like an L',
                 'The slanted patch in a square box of nine fields. Four right triangles are left over in the box',
                 'Left: two patches side by side with a common edge. Right: the same patches sewn together. On the seam are four nails, and the two in the middle are inside now',
                 'Four small boards: a rectangle, the rectangle cut from corner to corner, a triangle in its box, a patch cut into triangles',
+                'Three small boards with the same triangle in a box of 4 by 3 fields. First the box is cut along the long side of the triangle. Then two right triangles and a small rectangle lie beside the triangle. Last they are one piece, and the seam to the triangle has a bend at a nail',
                 'A large board with rows of nails. The string runs round A, B, C, D and E. Two lines cut the shape into three triangles. The cat sits on two nails',
                 'Three tents in space, each on four pegs. The fourth peg is one, two and five layers above the ground',
                 'Six boxes joined by arrows: nails inside, half the edge, rectangle, the seam, triangles, all patches']),
     'vi': dict(
         fields='{} ô', box='9 ô', four='4 lần 1 ô', rest='9 − 4 = 5 ô', two=['hai mảnh', 'sau khi may liền'],
-        chain=['hình chữ nhật', 'một nửa', 'tam giác trong hộp', 'cắt thành tam giác'], up=['lên 1 tầng', 'lên 2 tầng', 'lên 5 tầng'], vol=['1/6', '2/6', '5/6'],
+        chain=['hình chữ nhật', 'một nửa', 'tam giác trong hộp', 'cắt thành tam giác'], bend=['cắt hộp: 6 ô', 'may 1, 2, 3: 3,5 ô', 'đường may cuối: 2,5 ô'], up=['lên 1 tầng', 'lên 2 tầng', 'lên 5 tầng'], vol=['1/6', '2/6', '5/6'],
         steps=[('Đinh bên trong', 'đếm thế thì thiếu'), ('Nửa số đinh ở mép', 'lại thừa đúng một'), ('Hình chữ nhật', 'số 1 từ đâu ra'), ('Đường may', 'cộng lại vẫn đúng'), ('Tam giác', 'nửa hình chữ nhật'), ('Mọi mảnh vải', 'may từ tam giác')],
         titles=['Tấm ván có đinh xếp thành hàng, thành cột. Mảnh vải vuông đặt chéo có bốn đinh ở mép và bốn đinh bên trong. Bà Hadrisk, Alice và Oliver đứng bên cạnh',
                 'Năm mảnh vải trên những hàng đinh: một ô, hai ô liền nhau, hình chữ nhật 3 nhân 2, tam giác vuông và hình chữ L',
                 'Mảnh vải chéo nằm trong cái hộp vuông chín ô. Trong hộp còn thừa bốn tam giác vuông',
                 'Bên trái: hai mảnh vải đặt cạnh nhau có chung một cạnh. Bên phải: hai mảnh ấy đã may liền. Trên đường may có bốn đinh, hai đinh ở giữa nay nằm bên trong',
                 'Bốn tấm ván nhỏ: hình chữ nhật, hình chữ nhật cắt từ góc đến góc, tam giác trong cái hộp, mảnh vải cắt thành tam giác',
+                'Ba tấm ván nhỏ với cùng một tam giác trong cái hộp 4 nhân 3 ô. Đầu tiên hộp được cắt dọc theo cạnh dài của tam giác. Tiếp theo, bên cạnh tam giác có hai tam giác vuông và một hình chữ nhật nhỏ. Cuối cùng ba mảnh ấy đã liền thành một, và đường may với tam giác có chỗ gãy ở một cây đinh',
                 'Tấm ván lớn có nhiều hàng đinh. Sợi dây chạy quanh A, B, C, D và E. Hai đường thẳng cắt hình thành ba tam giác. Con mèo ngồi lên hai cây đinh',
                 'Ba cái lều trong không gian, mỗi lều có bốn cái cọc. Cọc thứ tư cao hơn mặt đất một, hai và năm tầng',
                 'Sáu ô nối bằng mũi tên: đinh bên trong, nửa số đinh ở mép, hình chữ nhật, đường may, tam giác, mọi mảnh vải']),
@@ -151,6 +153,34 @@ def chain(t):
     return s
 
 
+def bent(t):
+    s = Sheet(700, 246)
+    for k in range(3):
+        b = Board(s, 46 + 228 * k, 178, 38, 4, 3)
+        if k == 0:
+            b.cloth(BOX, fill='#ffffff', stroke=GREY, width=1.5)
+            b.cloth(HALF, fill='#f2d8c9')
+            b.cloth(STUBBORN)
+            b.line((0, 0), (4, 3), LOOP, 4)
+            b.nails(HALF, r=4.5)
+        else:
+            for p in PIECES if k == 1 else [SEWN]:
+                b.cloth(p, fill='#f2d8c9', stroke=LOOP)
+            b.cloth(STUBBORN)
+            if k == 1:
+                for p, words in (((2.3, .33), 1), ((3.5, .5), 2), ((3.72, 1.6), 3)):
+                    x, y = b(p)
+                    s.text(x, y + 5, words, INK, size=15, bold=True)
+                b.nails(STUBBORN, r=4.5)
+            else:
+                b.line((0, 0), (3, 1), LOOP, 4.5)
+                b.line((3, 1), (4, 3), LOOP, 4.5)
+                b.nails(STUBBORN, r=4.5)
+        s.dot(46 + 228 * k - 10, 22, GREY, 11, k + 1)
+        s.text(46 + 228 * k + 76, 228, t['bend'][k], size=15)
+    return s
+
+
 def ring(t):
     s = Sheet(700, 430)
     b = Board(s, 116, 366, 52, 9, 6)
@@ -200,7 +230,7 @@ def draw(lang, t, num):
     assert count(LEFT)[2] + count(RIGHT)[2] == count(BOTH)[2]
     count(TILT)
     count(PATCH)
-    for k, picture in enumerate((scene, five, boxed, seam, chain, ring, tents, road)):
+    for k, picture in enumerate((scene, five, boxed, seam, chain, bent, ring, tents, road)):
         picture(t).save(f'{k + 1:02d}', lang, t['titles'][k])
 
 

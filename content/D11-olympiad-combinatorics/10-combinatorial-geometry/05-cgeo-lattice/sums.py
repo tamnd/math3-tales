@@ -78,6 +78,16 @@ parts = [count([WALL[n] for n in c]) for c in CUTS]
 assert sum(p[2] for p in parts) == 36
 assert all(count(t) == (0, 3, Fraction(1, 2)) for t in SPECKS)
 
+# A triangle whose box leaves a small rectangle over, and the order of the cuts: half the box, three pieces sewn into one, one seam with a bend
+STUBBORN = [(0, 0), (3, 1), (4, 3)]
+HALF = [(0, 0), (4, 0), (4, 3)]
+PIECES = [[(0, 0), (3, 0), (3, 1)], [(3, 0), (4, 0), (4, 1), (3, 1)], [(3, 1), (4, 1), (4, 3)]]
+SEWN = [(0, 0), (4, 0), (4, 3), (3, 1)]
+assert count(HALF) == (3, 8, 6) and count(SEWN) == (0, 9, Fraction(7, 2)) and count(STUBBORN) == (2, 3, Fraction(5, 2))
+assert sum(count(p)[2] for p in PIECES) == count(SEWN)[2] and count(SEWN)[2] + count(STUBBORN)[2] == count(HALF)[2] == count(BOX)[2] / 2
+bend = [q for q in nails(SEWN)[1] if q in nails(STUBBORN)[1]]
+assert bend == [(0, 0), (3, 1), (4, 3)] and set(bend) & set(nails(HALF)[0]) == {(3, 1)}
+
 # A hole makes the rule wrong by one: a cloth of nine squares without its middle
 ring = nails([(0, 0), (3, 0), (3, 3), (0, 3)])
 assert (len(ring[1]), len(ring[0]), Fraction(12 + 4, 2) - 1) == (12, 4, 7)
