@@ -189,10 +189,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 11.1 | Sand over a Board with Pins | Cát chảy qua bàn đinh | Each grain goes left or right at each pin. Below is always nearly the same hill |
-| 11.2 | When Are Two Curves Nearly One? | Khi nào hai đường cong gần là một? | A staircase comes nearer to a slope at each place where the slope does not jump. That is the meaning of near here |
-| 11.3 | A Thousand Coins by Hand | Một nghìn đồng xu bằng tay | They compute how likely exactly 500 heads are, with the great numbers of Stirling. The bars grow into the hill |
+| 11.2 | When Are Two Curves Nearly One? | Khi nào hai đường cong gần như là một? | A staircase comes nearer to a slope at each place where the slope does not jump. That is the meaning of near here |
+| 11.3 | A Thousand Coins by Hand | Tính tay một nghìn đồng xu | They compute how likely exactly 500 heads are, with the great numbers of Stirling. The bars grow into the hill |
 | 11.4 | Compare the Hangers | So những chiếc móc áo | If the curves of the archive come near each other, so do the laws. A crate of numbers and a crate of curves arrive at the market, and they need to open only one |
-| 11.5 | Why Always This One | Sao cứ là ngọn đồi này | They take the hanger of one term, add and shrink. Only the mean and the spread are left, and all else goes to 0 |
+| 11.5 | Why Always This One | Sao cứ phải là ngọn đồi này? | They take the hanger of one term, add and shrink. Only the mean and the spread are left, and all else goes to 0 |
 | 11.6 | Terms That Are Not Alike | Những số hạng không giống nhau | Apples, lamps and fish in one sum. It is the hill again, if no single one decides everything |
 | 11.7 | The Order for the Great Fair | Đơn hàng cho phiên chợ lớn | From a hundred customers they tell the market master how much is enough for ten thousand, with a number for the risk |
 | 11.8 | How Good Is the Hill? | Ngọn đồi khít đến đâu? | For small sums the hill is a bad fit, and there is a bound on how bad. The market master writes it on the board under the price |
