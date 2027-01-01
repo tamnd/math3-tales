@@ -87,7 +87,7 @@ If the whole is missing, you **add** the parts, and equal parts you can **multip
 
 **If it goes wrong.** "If you see *more*, add" sounds like good advice, and with some exercises it even works. Do not give your child such a list of words. Ask instead: "Who has more?" And then: "Is that the one whom the question is about?"
 
-**Tomorrow.** When you lay the table, say: "I have 6 potatoes, and that is 2 more than you have." Your child says how many lie on the other plate. Next time it is "2 fewer than you have".
+**Tomorrow.** When you lay the table, say: "I have 6 potatoes, and that is 2 more than you have." Your child says how many lie on the other plate. That is 4. Next time it is "2 fewer than you have", and then it is 8.
 
 ## History notes
 

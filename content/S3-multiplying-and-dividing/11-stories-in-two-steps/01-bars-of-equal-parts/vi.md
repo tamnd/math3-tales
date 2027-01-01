@@ -86,7 +86,7 @@ Em cần ba dải giấy dài bằng nhau và một cái kéo. Có người lớ
 
 **Khi bé nhầm.** Bé muốn có ba nếp gấp nên có thể gấp đôi ba lần. Hãy cùng bé mở ra đếm: 7 nếp gấp và 8 phần. Mỗi lần gấp, lớp giấy nào cũng bị chia đôi. Cũng có khi bé bảo "bốn phần thì cắt bốn nhát". Đừng giảng, cứ đưa kéo cho bé, rồi hỏi trước nhát đầu tiên: "Bây giờ đang có mấy khúc?"
 
-**Ngày mai.** Hỏi bé phải cắt quả dưa chuột mấy nhát để được năm khúc. Rồi cắt thật, và đếm cả nhát lẫn khúc.
+**Ngày mai.** Hỏi bé phải cắt quả dưa chuột mấy nhát để được năm khúc. Rồi cắt thật, và đếm cả nhát lẫn khúc: 4 nhát, 5 khúc.
 
 ## Ghi chú lịch sử
 

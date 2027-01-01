@@ -85,7 +85,7 @@ Em cần khoảng 25 hạt đậu và một cái bàn đủ chỗ cho một hàn
 
 **Khi bé nhầm.** Bé có thể đặt dải giấy xuống, rồi đặt thêm ba dải nữa, thành ra bốn dải. Hãy nói: "Gấp ba lần dải này. Thế gấp một lần thì là bao nhiêu?" Gấp một lần chính là dải ấy. Gấp hai lần thì thêm một dải, đến dải thứ ba là đủ.
 
-**Ngày mai.** Trong bữa ăn, lấy 2 hạt lạc và nói: "Cho bố mẹ gấp ba chỗ này." Lần sau thì nói "thêm ba". Bé lấy lạc, người lớn đếm to lên.
+**Ngày mai.** Trong bữa ăn, lấy 2 hạt lạc và nói: "Cho bố mẹ gấp ba chỗ này." Lần sau thì nói "thêm ba". Bé lấy lạc, người lớn đếm to lên. Gấp ba là 6 hạt, thêm ba là 5 hạt.
 
 ## Ghi chú lịch sử
 

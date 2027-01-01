@@ -73,8 +73,9 @@ Tales.start('letter-strips', (box, lang) => {
     if (kind === own) {
       const sum = { A: [`${x} + ${y}`, x + y], B: [`${x} − ${y}`, x - y], C: [times(x, y), x * y], D: [`${y} ${SIGN.D} ${x}`, y / x] }[own], r = sum[1];
       const back = { A: `${r} − ${y} = ${x}`, B: `${r} + ${y} = ${x}`, C: `${r} ${SIGN.D} ${x} = ${y}`, D: `${times(x, r)} = ${y}` }[own];
+      const keep = t => t.replace(/ /g, '\u00a0');
       done = true; draw(r);
-      say.textContent = vi ? `${sum[0]} = ${r}. Thử lại bằng cách đi ngược: ${back}. Khớp rồi.` : `${sum[0]} = ${r}. Now go back to check: ${back}. It fits.`;
+      say.textContent = vi ? `${keep(`${sum[0]} = ${r}`)}. Thử lại bằng cách đi ngược: ${keep(back)}. Khớp rồi.` : `${keep(`${sum[0]} = ${r}`)}. Now go back to check: ${keep(back)}. It fits.`;
     } else if (own === 'C' && kind === 'A') {
       const long = Array(x).fill(y).join(' + ');
       say.textContent = vi ? `Cộng cũng được, nhưng phải cộng ${long}. Có dấu nào viết ngắn hơn không?` : `You can add, but then it is ${long}. Is there a sign that makes it shorter?`;

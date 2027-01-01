@@ -85,7 +85,7 @@ Here 6 + 3 = 9, but 3 × 6 = 18. In school we say that 18 is **three times as ma
 
 **If it goes wrong.** Your child may lay the strip, and then lay it three more times, which makes four strips. Say: "Three times as many as this one. Show me one time as many." That is the strip itself. Two times as many is one strip more, and with the third you are there.
 
-**Tomorrow.** At the table, take 2 peas and say: "I would like three times as many." Next time it is "three more". Your child serves you, and you count aloud.
+**Tomorrow.** At the table, take 2 peas and say: "I would like three times as many." Next time it is "three more". Your child serves you, and you count aloud. Three times as many are 6 peas, and three more are 5.
 
 ## History notes
 

@@ -86,7 +86,7 @@ Such a strip of paper is called a **bar**, and its parts are **equal parts**. He
 
 **If it goes wrong.** Your child may want three creases and fold the strip three times. Then open it together and count: 7 creases and 8 parts. Each fold cuts all the layers in two. Or your child may say "four parts, so four cuts". Do not explain, but hand over the scissors and ask before the first snip: "How many pieces are there now?"
 
-**Tomorrow.** Let your child say how often you have to cut a cucumber, so that there are five pieces. Then cut it, and count both.
+**Tomorrow.** Let your child say how often you have to cut a cucumber, so that there are five pieces. Then cut it, and count both: 4 cuts, 5 pieces.
 
 ## History notes
 

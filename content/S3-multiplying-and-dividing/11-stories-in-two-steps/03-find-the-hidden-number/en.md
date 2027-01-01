@@ -91,7 +91,7 @@ This is a story in **two steps**. The first step is 5 × 6 = 30, and the second 
 
 **If it goes wrong.** Your child may take all numbers that stand there, as Rufus does. Or the child may stop after the first step and say 30. Ask for a whole sentence as the answer: "The cook can still use ..." Whoever says the sentence to its end often hears that the broken eggs are still in it.
 
-**Tomorrow.** In the shop, put three bags with two rolls each into the basket and say: "We'll eat one on the way home. How many will reach the kitchen?" Before your child calculates, ask: "What must you know first?"
+**Tomorrow.** In the shop, put three bags with two rolls each into the basket and say: "We'll eat one on the way home. How many will reach the kitchen?" Before your child calculates, ask: "What must you know first?" There are 6 rolls at first, and 5 reach the kitchen.
 
 ## History notes
 

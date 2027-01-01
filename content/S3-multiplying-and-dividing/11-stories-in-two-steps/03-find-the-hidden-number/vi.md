@@ -91,7 +91,7 @@ Em cần giấy, bút chì và khoảng 15 hạt đậu hoặc cái cúc áo. C�
 
 **Khi bé nhầm.** Bé có thể lấy hết mọi con số nhìn thấy, như chú Rufus. Cũng có khi bé dừng lại sau bước đầu và trả lời là 30. Hãy bảo bé trả lời thành một câu trọn vẹn: "Bà đầu bếp còn dùng được ..." Nói đến hết câu, bé thường tự nghe ra là những quả vỡ vẫn còn nằm trong đó.
 
-**Ngày mai.** Đi chợ, mua ba túi bánh mì, mỗi túi hai cái, rồi nói: "Trên đường về mình ăn một cái nhé. Thế về đến bếp còn mấy cái?" Trước khi bé tính, hãy hỏi: "Con phải biết điều gì trước đã?"
+**Ngày mai.** Đi chợ, mua ba túi bánh mì, mỗi túi hai cái, rồi nói: "Trên đường về mình ăn một cái nhé. Thế về đến bếp còn mấy cái?" Trước khi bé tính, hãy hỏi: "Con phải biết điều gì trước đã?" Lúc đầu có 6 cái bánh, về đến bếp còn 5 cái.
 
 ## Ghi chú lịch sử
 

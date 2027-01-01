@@ -87,7 +87,7 @@ Chưa biết cả dải thì **cộng** các phần lại, nếu các phần b�
 
 **Khi bé nhầm.** "Thấy chữ nhiều hơn thì cộng" nghe như một mẹo hay, và có những bài dùng mẹo ấy vẫn ra đúng. Đừng đưa cho bé một danh sách chữ như thế. Hãy hỏi: "Ai có nhiều hơn?" Rồi hỏi tiếp: "Đề bài hỏi về đúng người ấy à?"
 
-**Ngày mai.** Lúc dọn cơm, hãy nói: "Bát của mẹ có 6 miếng đậu, nhiều hơn bát của con 2 miếng." Bé nói xem bát của bé có mấy miếng. Hôm sau thì đổi thành "ít hơn bát của con 2 miếng".
+**Ngày mai.** Lúc dọn cơm, hãy nói: "Bát của mẹ có 6 miếng đậu, nhiều hơn bát của con 2 miếng." Bé nói xem bát của bé có mấy miếng. Đúng ra là 4 miếng. Hôm sau thì đổi thành "ít hơn bát của con 2 miếng", và lần này là 8 miếng.
 
 ## Ghi chú lịch sử
 
