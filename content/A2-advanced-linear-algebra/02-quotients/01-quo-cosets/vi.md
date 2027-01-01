@@ -2,7 +2,7 @@
 title: Chung một nan mành
 form: 2
 quote: "Xô: một cái. Ai đếm ra ba là đã đứng trong hơi nước quá lâu."
-by: "Sổ kê đồ nghề của người đốt lò, thứ hai"
+by: "Sổ kê đồ nghề của người đốt lò, ghi hôm thứ hai"
 ---
 
 Bà Gessolk, người đốt lò, vừa mất hai cái xô đựng than, mà mất ngay sau lưng cái thứ ba.
@@ -15,13 +15,13 @@ Ba vật trên sàn sao lại thành một vật trên mành? Tấm mành đã b
 
 ## Nhìn sàn nhà từ trên xuống
 
-Trên sàn có đóng một chiếc đinh đồng. Từ chiếc đinh, ta đếm bước: trước hết là $x$ bước ra xa tấm mành, sau đó là $y$ bước đi dọc theo mành. Ba cái xô đặt ở $(1,1)$, $(3,2)$ và $(5,3)$. Ánh sáng đi từ phía bên kia lại. Cứ tiến $2$ bước về phía mành thì nó lệch sang bên $1$ bước.
+Trên sàn, ngay chân tấm mành, có đóng một chiếc đinh đồng. Từ chiếc đinh, ta đếm bước: trước hết là $x$ bước ra xa tấm mành, sau đó là $y$ bước đi dọc theo mành. Ba cái xô đặt ở $(1,1)$, $(3,2)$ và $(5,3)$. Ánh sáng chiếu từ phía đối diện tới. Cứ tiến $2$ bước về phía mành thì nó lệch sang bên $1$ bước.
 
 ![Hình 1. Sàn gian lò nhìn từ trên xuống. Mỗi số ở mép trái là một nan mành. Vệt sáng đi qua ba cái xô kết thúc ở nan 1.](figs/01-vi.svg)
 
-Ta đi theo ánh sáng từ cái xô ở $(5,3)$. Hai bước về phía mành, một bước sang bên, thế là tới $(3,2)$, đúng chỗ cái xô thứ hai. Lại hai bước và một bước nữa, tới $(1,1)$, chỗ cái xô cuối cùng. Từ đây đến mành chỉ còn một bước, nên ánh sáng lệch thêm nửa bước và chạm mành ở độ cao $\frac12$. Các nan cách nhau nửa bước, vậy đó là nan 1.
+Ta đi theo ánh sáng từ cái xô ở $(5,3)$. Hai bước về phía mành, một bước sang bên, thế là tới $(3,2)$, đúng chỗ cái xô thứ hai. Lại hai bước và một bước nữa, tới $(1,1)$, chỗ cái xô gần mành nhất. Từ đây đến mành chỉ còn một bước, nên ánh sáng lệch thêm nửa bước. Nó chạm mành ở chỗ cách chiếc đinh nửa bước. Các nan cách nhau nửa bước, vậy đó là nan 1.
 
-Chỗ nào trên sàn cũng tính được như vậy, và có một cách viết ngắn gọn. Muốn tới mành, ánh sáng phải đi $x$ bước, dọc đường nó mất $\frac x2$ bước độ cao. Nó chạm mành ở độ cao $y-\frac x2$. Mỗi bước có hai nan, nên đó là nan mang số $2y-x$.
+Chỗ nào trên sàn cũng tính được như vậy, và có một cách viết ngắn gọn. Muốn tới mành, ánh sáng phải đi $x$ bước, dọc đường nó lệch sang bên $\frac x2$ bước. Vậy nó chạm mành ở chỗ cách chiếc đinh $y-\frac x2$ bước. Mỗi bước có hai nan, nên đó là nan mang số $2y-x$.
 
 | Vật | Chỗ đứng | $2y-x$ | Nan |
 |---|---|---:|---:|
@@ -34,7 +34,7 @@ Chỗ nào trên sàn cũng tính được như vậy, và có một cách viế
 
 Giữa hai nan, ta hình dung còn những nan khác, mảnh bao nhiêu tùy ý, để chỗ nào trên sàn cũng có nan của mình. Sàn nhà thì cứ coi như rộng mãi, cần đến đâu có đến đó.
 
-## Ta thỏa thuận không nhìn thấy những khác biệt nào?
+## Ta hẹn nhau bỏ qua những khác biệt nào?
 
 Bà Gessolk nhờ cô bé Alice tìm xem ba cái xô có gì chung. Alice không nhìn mấy cái xô. Cô nhìn quãng đường từ cái nọ sang cái kia:
 
@@ -46,17 +46,17 @@ Chiều ngược lại cũng đúng. Giả sử hai chỗ có chung một nan, v
 
 $$W=\{t\,(2,1): t\in\mathbb R\}$$
 
-$W$ chính là vệt sáng đi qua chiếc đinh. Đó là một không gian con, như trong Chương 4 của cuốn sách đầu tiên: có chứa $(0,0)$, và cộng hay co giãn bên trong thì không bao giờ ra ngoài.
+Dòng này đọc là "mọi vector $t\,(2,1)$, với $t$ là số thực bất kỳ". Cặp ngoặc nhọn chứa một tập hợp, còn dấu $\in$ đọc là "thuộc". $W$ chính là vệt sáng đi qua chiếc đinh. Đó là một không gian con, như trong Chương 4 của cuốn sách đầu tiên: có chứa $(0,0)$, và cộng hay co giãn bên trong thì không bao giờ ra ngoài.
 
-Có thể coi tấm mành là một lời thỏa thuận. Ai đã ngồi sau mành thì đồng ý không nhìn thấy những khác biệt thuộc $W$. Mọi khác biệt còn lại vẫn nguyên đó. Con mèo chỉ cách cái xô thứ nhất một bước theo mỗi chiều, nhưng $(1,1)$ không phải là bội của $(2,1)$, cho nên mèo có cái bóng riêng.
+Có thể coi tấm mành là một lời hẹn. Những ai ngồi sau mành đã hẹn nhau bỏ qua những khác biệt thuộc $W$. Mọi khác biệt còn lại vẫn nguyên đó. Con mèo chỉ cách cái xô thứ nhất một bước theo mỗi chiều, nhưng $(1,1)$ không phải là bội của $(2,1)$, cho nên mèo có cái bóng riêng.
 
 ## Ba tấm nhãn, một đường thẳng
 
-Oliver muốn lấy phấn ra cho rõ trắng đen. Cậu vẽ lên sàn đường thẳng gồm mọi chỗ bị cái xô ở $(1,1)$ che khuất hoặc che khuất cái xô ấy. Muốn có đường này thì xuất phát từ $(1,1)$ rồi cộng thêm lần lượt mọi thứ trong $W$:
+Oliver muốn lấy phấn ra cho rõ trắng đen. Cậu vẽ lên sàn đường thẳng gồm mọi chỗ nằm ngay trước hoặc ngay sau cái xô ở $(1,1)$, dọc theo tia sáng. Muốn có đường này thì xuất phát từ $(1,1)$ rồi cộng thêm lần lượt mọi thứ trong $W$:
 
 $$(1,1)+W=\{(1,1)+t\,(2,1): t\in\mathbb R\}$$
 
-Với $t=-1$ ta được $(-1,0)$, với $t=\frac12$ được $(2,\frac32)$, với $t=1$ được $(3,2)$. Một tập hợp như thế gọi là một **lớp kề** của $W$. Ta đọc là "một, một cộng $W$", và ý muốn nói cả đường thẳng, không phải một điểm.
+Với $t=1$ ta được $(3,2)$, với $t=\frac12$ được $(2,\frac32)$. Với $t=-1$ ta được $(-1,0)$, một chỗ nằm sau tấm mành, vì đường thẳng không dừng lại ở mành. Một tập hợp như thế gọi là một **lớp kề** của $W$. Ta đọc là "một, một cộng $W$", và ý muốn nói cả đường thẳng, không phải một điểm.
 
 Rồi cậu viết nhãn thứ hai cho cái xô thứ hai, $(3,2)+W$, và nhãn thứ ba cho cái thứ ba, $(5,3)+W$. Tay cầm hai tấm nhãn, cậu đi tới đi lui tìm hai đường thẳng ứng với chúng. Nhưng từ $(3,2)$, lấy $t=-1$ thì về $(1,1)$, lấy $t=1$ thì tới $(5,3)$, đi tiếp nữa cũng chỉ gặp lại những chỗ lúc nãy. Trên sàn có một đường thẳng, và cuối cùng cả ba tấm nhãn đều nằm trên đó.
 
@@ -64,15 +64,17 @@ Rồi cậu viết nhãn thứ hai cho cái xô thứ hai, $(3,2)+W$, và nhãn 
 
 Điểm được ghi trong tên gọi là **phần tử đại diện**. Nó thay mặt cho cả đường thẳng, và điểm nào khác trên đường ấy cũng làm được việc này. Khi nào hai cái tên chỉ cùng một đường? Không cần so từng điểm, chỉ cần một phép trừ: $u+W$ và $v+W$ là cùng một lớp kề khi và chỉ khi $u-v$ thuộc $W$.
 
+Lý do như sau. Giả sử $u-v$ là một vector $w$ của $W$, tức $u=v+w$. Mỗi điểm của $u+W$ có dạng $u+w'$ với $w'$ thuộc $W$, mà $u+w'=v+(w+w')$. Vì $w+w'$ vẫn thuộc $W$, điểm ấy cũng thuộc $v+W$. Đi từ $v$ sang $u$ cũng vậy, vì $v=u-w$. Thế là hai đường có cùng các điểm. Bây giờ tới chiều kia: nếu hai đường là một thì $u$, vốn nằm trên đường của chính nó, cũng nằm trên $v+W$. Vậy $u=v+w$, và $u-v=w$ thuộc $W$.
+
 ::: {.verse}
 **Một cái bóng**
 
 | Ba xô đứng giữa làn hơi,
-| Nhìn lên mành chỉ bóng rơi một hình.
+| Lên mành chỉ một bóng rơi, một hình.
 | Đẩy theo ánh sáng: lặng thinh,
 | Bóng kia vẫn đậu nan mình, chẳng đi.
-| Đẩy ngang nửa bước: tức thì
-| Bóng sang nan khác, còn gì giống xưa.
+| Đẩy ngang nửa bước: khó gì,
+| Bóng sang nan khác tức thì, thấy chưa?
 :::
 
 ## Không kẽ hở, không cắt nhau
@@ -81,7 +83,7 @@ Hai vệt sáng khác nhau có thể đi qua chung một điểm không? Giả s
 
 Cũng không điểm nào bị bỏ sót, vì mỗi $v$ đều nằm trên lớp kề $v+W$ của chính nó: cứ lấy $w=0$. Cả sàn nhà được kẻ dòng như một trang vở tập viết. Mỗi chỗ nằm trên đúng một dòng, và mỗi dòng có nan của mình.
 
-![Hình 3. Sàn nhà được kẻ bằng các lớp kề. Đường đậm đi qua chiếc đinh, và đó chính là W.](figs/03-vi.svg)
+![Hình 3. Sàn nhà được kẻ bằng các lớp kề, số của mỗi lớp ghi ở nan bên trái. Đường đậm đi qua chiếc đinh, và đó chính là W.](figs/03-vi.svg)
 
 Ai đã đọc cuốn sách về tập hợp thì biết tên chung của chuyện này. Một quan hệ như "có chung bóng với" là quan hệ tương đương nếu nó giữ ba quy tắc, và khi ấy nó chia tất cả thành những lớp không chồng lên nhau. Ở đây các lớp là các lớp kề, và mỗi quy tắc có được là nhờ một tính chất của $W$:
 
@@ -93,33 +95,33 @@ Ai đã đọc cuốn sách về tập hợp thì biết tên chung của chuy�
 
 Oliver đề nghị một tấm mành dễ tính hơn. Theo cậu, hai cái bóng cách nhau chưa tới một nan thì cứ coi là một. Alice vẽ ba cái bóng, ở $0$, ở $0{,}6$ và ở $1{,}2$. Theo luật của Oliver, bóng đầu giống bóng giữa, bóng giữa giống bóng cuối. Nhưng từ bóng đầu tới bóng cuối là $1{,}2$, nên hai bóng này lại khác nhau. Quy tắc thứ ba hỏng, và chẳng ai nói được nhóm này hết ở đâu, nhóm kia bắt đầu từ đâu.
 
-![Hình 4. Quan hệ "gần giống" không truyền tiếp được. Hai bóng cạnh nhau thì đủ gần, còn hai bóng ở hai đầu thì không.](figs/04-vi.svg)
+![Hình 4. Quan hệ "gần giống" không truyền tiếp được (không bắc cầu). Hai bóng cạnh nhau thì đủ gần, còn hai bóng ở hai đầu thì không.](figs/04-vi.svg)
 
 ## Bạn đã gặp chúng rồi
 
-Còn một cái bẫy. Vệt sáng trông giống không gian con, nhưng nói chung thì không phải. Ta cộng hai điểm của nó, $(1,1)+(3,2)=(4,3)$, rồi xem nan: $6-4=2$. Tổng đã ra khỏi đường thẳng, còn vector $0$ thì chưa bao giờ nằm trên đó. Trong tất cả các lớp kề, chỉ riêng $W$ là không gian con. Những lớp kề khác là không gian con bị đẩy sang một bên, và chúng có tên là **không gian con afin**.
+Còn một cái bẫy. Vệt sáng trông giống không gian con, nhưng nói chung thì không phải. Ta cộng hai điểm của nó, $(1,1)+(3,2)=(4,3)$, rồi xem nan: $6-4=2$. Tổng đã ra khỏi đường thẳng. Cũng có thể hỏi về vector $0$, thứ mà không gian con nào cũng phải chứa. Nếu $0=v+w$ với $w$ thuộc $W$ thì $v=-w$ thuộc $W$, và lớp kề $v+W$ chính là $W$. Vậy trong tất cả các lớp kề, chỉ riêng $W$ là không gian con. Mỗi lớp kề là một không gian con có thể đã bị đẩy sang một bên, và tên chung của những tập hợp như thế là **không gian con afin**.
 
-Đường thẳng của chúng ta cũng là tập hợp mọi nghiệm của phương trình $2y-x=1$. Ở Chương 6 của cuốn sách đầu tiên, mọi nghiệm của một hệ tuyến tính là một nghiệm cộng với tất cả những gì bị ma trận đưa về vector $0$. Đó đã là một lớp kề, lúc ấy chỉ thiếu cái tên.
+Đường thẳng của chúng ta cũng là tập hợp mọi nghiệm của phương trình $2y-x=1$. Ở Chương 6 của cuốn sách đầu tiên, mọi nghiệm của một hệ tuyến tính là một nghiệm cộng với tất cả những gì bị ma trận đưa về vector $0$. Tập hợp như thế là một lớp kề.
 
-Trong một căn phòng cần ba số cũng vậy. Ba bao than nặng $x$, $y$ và $z$ tạ, cả thảy là $3$ tạ. Một nghiệm là $(1,1,1)$, một nghiệm khác là $(3,0,0)$. Hiệu của chúng là $(2,-1,-1)$, có tổng các số bằng $0$. Lần này $W$ là mặt phẳng gồm mọi bộ số có tổng bằng $0$. Các lớp kề của nó cũng là mặt phẳng, tấm nọ sau tấm kia như những tờ giấy trong một xấp, mỗi tổng khối lượng có một tờ.
+Với ba con số cũng vậy. Ba bao than nặng $x$, $y$ và $z$ tạ, cả thảy là $3$ tạ. Ta cho phép cả số âm: bao nặng $-2$ tạ là bao than mà người ta còn nợ mình. Một nghiệm là $(1,1,1)$, một nghiệm khác là $(3,0,0)$. Hiệu của chúng là $(2,-1,-1)$, có tổng các số bằng $0$. Lần này $W$ là mặt phẳng gồm mọi bộ số có tổng bằng $0$. Các lớp kề của nó cũng là mặt phẳng, tấm nọ sau tấm kia như những tờ giấy trong một xấp, mỗi tờ ứng với một tổng khối lượng.
 
-![Hình 5. Ba lớp kề trong phòng: những bộ số có tổng bằng 1, 2 và 3. Hình chỉ vẽ góc nằm giữa các trục. Các mặt phẳng còn kéo ra mọi phía và không bao giờ gặp nhau.](figs/05-vi.svg)
+![Hình 5. Ba lớp kề trong không gian: những bộ số có tổng bằng 1, 2 và 3. Hình chỉ vẽ phần không có số âm. Các mặt phẳng còn kéo ra mọi phía và không bao giờ gặp nhau. Cả hai điểm được đánh dấu đều nằm trên mặt có tổng bằng 3, phía trước hai mặt kia.](figs/05-vi.svg)
 
-Lại có lớp kề chẳng đứng ở chỗ nào cả. Những hàm số có độ dốc $2x$ là $x^2$, $x^2+3$, $x^2-7$ và nhiều nữa. Ở trường người ta viết $x^2+C$. Cái mà ta thỏa thuận không nhìn thấy ở đây là hằng số.
+Vector cũng có thể là hàm số. Những hàm số có đạo hàm $2x$ là $x^2$, $x^2+3$, $x^2-7$ và nhiều nữa. Ở trường người ta viết $x^2+C$. Thứ mà ta hẹn nhau bỏ qua ở đây là hằng số.
 
-| Ở đâu | Thứ ta không nhìn thấy: $W$ | Một lớp kề |
+| Ở đâu | Thứ ta bỏ qua: $W$ | Một lớp kề |
 |---|---|---|
 | Sàn nhà | các bội của $(2,1)$ | đường thẳng của ba cái xô |
 | Ba bao than | những bộ số có tổng bằng $0$ | mọi bộ số có tổng bằng $3$ |
-| Hàm số có độ dốc | các hằng số | $x^2+C$ |
+| Hàm số có đạo hàm $2x$ | các hằng số | $x^2+C$ |
 
 ## Con đường đã đi
 
 ![Hình 6. Từ ba cái xô đến sàn nhà kẻ dòng.](figs/06-vi.svg)
 
-Chiều tối bà Gessolk sửa lại sổ. Một cái bóng, bà ghi, sau lưng nó là cả một đường thẳng. Đã nhiều năm rồi sổ kê đồ nghề của bà mới dài thêm ra.
+Chiều tối bà Gessolk sửa lại sổ. Một cái bóng, bà ghi, sau lưng nó là cả một đường thẳng.
 
-Rồi bà giơ hai mảnh giấy lên trước đèn. Mảnh thứ nhất ghi "một quãng đường tới nan 1", mảnh kia ghi "một quãng đường tới nan 4", chẳng mảnh nào nói rõ tới chỗ nào. "Mai hai cháu đi nối hai quãng này với nhau," bà bảo. "Rồi cho ta biết số nan." Chỉ biết hai cái bóng thì có cộng được hai cái bóng không?
+Rồi bà giơ hai mảnh giấy lên trước đèn. Mảnh thứ nhất ghi "một quãng đường tới nan 1", mảnh kia ghi "một quãng đường tới nan 4", chẳng mảnh nào nói rõ tới chỗ nào. "Mai hai cháu đi nối hai quãng này với nhau," bà bảo. "Rồi cho bà biết số nan." Chỉ biết hai cái bóng thì có cộng được hai cái bóng không?
 
 ## Bí mật toán học
 
@@ -131,7 +133,7 @@ Rồi bà giơ hai mảnh giấy lên trước đèn. Mảnh thứ nhất ghi "m
 >
 > **Có phải không gian con không.** Lớp kề $v+W$ là không gian con chỉ khi $v\in W$, và khi ấy nó là $W$.
 
-Dấu $\in$ đọc là "thuộc". Cặp ngoặc nhọn chứa một tập hợp, và dấu hai chấm trong đó ở đây có nghĩa là "với mọi": lấy $v+w$ với mọi $w$ thuộc $W$. Trong khung không có chỗ nào đòi hỏi số thực hay số chiều hữu hạn. Mọi điều đều đúng trên trường bất kỳ, kể cả khi không gian có vô hạn chiều.
+Trong khung không có chỗ nào đòi hỏi số thực hay số chiều hữu hạn. Mọi điều đều đúng trên trường bất kỳ, kể cả khi không gian có vô hạn chiều.
 
 ## Sổ tay của Alice
 
@@ -142,7 +144,7 @@ Dấu $\in$ đọc là "thuộc". Cặp ngoặc nhọn chứa một tập hợp,
 | Phần tử đại diện | Một cái xô thay mặt cả đường thẳng | Đặt tên cho đường thẳng |
 | Phép thử $u-v\in W$ | Một quãng dọc theo ánh sáng | So hai đường bằng một phép trừ |
 | Phân hoạch | Sàn nhà kẻ dòng như trang vở | Biết mỗi vật có đúng một lớp |
-| Không gian con afin | Đường thẳng không đi qua đinh | Tả mọi nghiệm cùng một lúc |
+| Không gian con afin | Một vệt sáng, qua đinh hay không cũng được | Tả mọi nghiệm cùng một lúc |
 
 ## Thử nghĩ xem
 
@@ -156,6 +158,6 @@ Dấu $\in$ đọc là "thuộc". Cặp ngoặc nhọn chứa một tập hợp,
 
 ## Ghi chú lịch sử
 
-**Tên mới và dấu mới.** Năm 1801, Carl Friedrich Gauss mở đầu cuốn *Disquisitiones arithmeticae* bằng một thỏa thuận giống như ở tấm mành. Nếu số $a$ chia hết hiệu của $b$ và $c$ thì $b$ và $c$ được gọi là đồng dư, còn $a$ gọi là môđun. Chẳng hạn $-16$ và $9$ đi với nhau theo môđun $5$, vì chúng cách nhau $25$. Ông dùng dấu $\equiv$ để viết điều đó. Một nhà phê bình trên tờ *Monthly Review* thì không vui. Năm 1808, người này ước gì Gauss "đừng sa vào việc bày ra tên mới và dấu mới", vì chúng làm người đọc thêm nhọc. Dấu ấy đến nay vẫn dùng, và các lớp kề trong truyện này cũng dựa trên ý ấy, với một không gian con ở chỗ của môđun.
+**Tên mới và dấu mới.** Năm 1801, Carl Friedrich Gauss mở đầu cuốn *Disquisitiones arithmeticae* bằng một lời hẹn giống như ở tấm mành. Nếu hiệu của $b$ và $c$ chia hết cho $a$ thì $b$ và $c$ được gọi là đồng dư, còn $a$ gọi là môđun. Chẳng hạn $-16$ và $9$ đi với nhau theo môđun $5$, vì chúng cách nhau $25$. Ông dùng dấu $\equiv$ để viết điều đó. Một nhà phê bình trên tờ *Monthly Review* thì không vui. Năm 1808, người này ước gì Gauss "đừng sa vào việc bày ra tên mới và dấu mới", vì chúng làm người đọc thêm nhọc. Dấu ấy đến nay vẫn dùng, và các lớp kề trong truyện này cũng dựa trên ý ấy, với một không gian con ở chỗ của môđun.
 
 *Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (C)", mục "Congruent", MacTutor History of Mathematics Archive.*

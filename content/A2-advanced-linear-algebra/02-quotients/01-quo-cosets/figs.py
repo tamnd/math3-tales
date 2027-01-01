@@ -9,16 +9,16 @@ TEXT = {
                      ('Test', 'is u − v in W?'), ('Partition', 'no gap, no crossing'), ('Solutions', 'one plus all of W')],
                titles=['The floor from above: the light of the lamp passes three buckets and ends on slat 1 of the blind',
                        'One line of light with three labels, and the differences (2, 1) and (4, 2)',
-                       'Many parallel lines on the floor, each with the number of its slat. The line through the nail is dark',
+                       'Many parallel lines on the floor, each with the number of its slat. The line through the nail is dark. The blind is on the left',
                        'Three shadows at 0, 0.6 and 1.2 on a line of slats',
                        'Three parallel planes in space, with the sums 1, 2 and 3, and the difference of two points of the third',
                        'Six steps: one shadow, W, coset, test, partition, solutions']),
     'vi': dict(blind='mành', lamp='đèn', nail='đinh', cat='mèo', stool='ghế', bucket='ba cái xô', slats='nan', one='chưa tới 1 nan', far='1,2 nan: quá xa', sum='tổng',
-               road=[('Một cái bóng', 'ba cái xô'), ('W', 'thứ ta không nhìn thấy'), ('Lớp kề v + W', 'mọi thứ chung một bóng'),
-                     ('Phép thử', 'u − v có thuộc W?'), ('Phân hoạch', 'không hở, không cắt'), ('Tập nghiệm', 'một nghiệm cộng cả W')],
+               road=[('Một cái bóng', 'ba cái xô'), ('W', 'thứ ta bỏ qua'), ('Lớp kề v + W', 'mọi thứ chung một bóng'),
+                     ('Phép thử', 'u − v thuộc W?'), ('Phân hoạch', 'không hở, không cắt'), ('Tập nghiệm', 'một nghiệm cộng cả W')],
                titles=['Sàn nhà nhìn từ trên xuống: ánh đèn đi qua ba cái xô và kết thúc ở nan 1 của tấm mành',
                        'Một vệt sáng mang ba tấm nhãn, và hai hiệu (2, 1), (4, 2)',
-                       'Nhiều đường song song trên sàn, mỗi đường mang số nan của mình. Đường qua chiếc đinh được tô đậm',
+                       'Nhiều đường song song trên sàn, mỗi đường mang số nan của mình. Đường qua chiếc đinh tô đậm. Tấm mành ở bên trái',
                        'Ba cái bóng ở 0, ở 0,6 và ở 1,2 trên một hàng nan',
                        'Ba mặt phẳng song song trong không gian, có tổng 1, 2 và 3, và hiệu của hai điểm trên mặt thứ ba',
                        'Sáu bước: một cái bóng, W, lớp kề, phép thử, phân hoạch, tập nghiệm']),
@@ -102,27 +102,26 @@ def three_names(t, num):
 
 
 def ruled(t, num):
-    xs, ys = (-3, 6), (-2, 4)
-    s, p = Sheet(700, 430), Plane(230, 300, 62)
+    xs, ys = (0, 8), (-2, 4)
+    s, p = Sheet(700, 440), Plane(130, 300, 62)
     grid(s, p, xs, ys)
-    for n in range(-9, 11):
+    for n in range(2 * ys[0] - xs[1] + 1, 2 * ys[1]):
         a, b = beam(n, xs, ys)
-        if a == b:
-            continue
         s.line(*p(*a), *p(*b), INK if n == 0 else ORANGE, 4 if n == 0 else 1.8)
-        x, y = p(*b)
-        if b[0] == xs[1]:
-            s.text(x + 10, y + 5, num(n), at='start', size=15, bold=n == 0)
-        else:
-            s.text(x + 3, y - 8, num(n), size=15)
-    s.text(p(6, 0)[0] + 62, p(6, 3)[1] + 5, 'W', size=19, bold=True)
-    s.text(p(6, 0)[0] + 44, p(6, 3)[1] + 5, '=', size=16)
+    left = p(0, 0)[0]
+    s.rect(left - 9, p(0, ys[1])[1] - 8, 9, 62 * 6 + 16, INK)
+    for n in range(2 * ys[0], 2 * ys[1] + 1):
+        y = p(0, n / 2)[1]
+        s.line(left - 15, y, left - 1, y, INK, 3)
+        s.text(left - 24, y + 5, num(n), at='end', size=18 if n == 0 else 15, bold=n == 0)
+    s.text(p(8, 4)[0] + 10, p(8, 4)[1] + 6, 'W', at='start', size=19, bold=True)
     s.dot(*p(0, 0), '#b58b45', 7)
-    s.text(p(0, 0)[0] + 6, p(0, 0)[1] + 24, t['nail'], at='start', size=15, bold=True)
+    s.rect(left + 8, p(0, 0)[1] + 10, 52, 22, '#fff')
+    s.text(left + 34, p(0, 0)[1] + 26, t['nail'], size=15, bold=True)
     for q in BUCKETS:
         s.dot(*p(*q), INK, 6)
     s.dot(*p(*CAT), BLUE, 6)
-    s.text(p(6, 4)[0] + 34, p(6, 4)[1] - 12, t['slats'], size=15, bold=True)
+    s.text(left - 38, p(0, 4)[1] - 18, t['slats'], size=15, bold=True)
     return s
 
 
@@ -158,15 +157,16 @@ def pad(t, num):
         s.text(x, y + 5, name, size=16, italic=True)
     for total, colour, shade in ((1, BLUE, .30), (2, BLUE, .22), (3, ORANGE, .20)):
         s.poly([at(total, 0, 0), at(0, total, 0), at(0, 0, total)], colour, colour, 2, shade)
-        x, y = at(0, total / 2, total / 2)
-        s.text(x + 10, y - 6, f"{t['sum']} {total}", colour, 'start', 16, bold=True)
+        x, y = at(0, 0, total)
+        s.text(x + 14, y + 6, f"{t['sum']} {total}", colour, 'start', 16, bold=True)
     a, b = at(1, 1, 1), at(3, 0, 0)
     s.arrow(*a, *b, INK, 3)
     s.dot(*a, INK, 6)
     s.dot(*b, INK, 6)
-    s.text(a[0] - 10, a[1] - 8, '(1, 1, 1)', at='end', bold=True)
-    s.text(b[0] - 14, b[1] + 4, '(3, 0, 0)', at='end', bold=True)
-    s.text((a[0] + b[0]) / 2 + 6, (a[1] + b[1]) / 2 + 24, '(2, \u22121, \u22121)', at='start', size=15)
+    for x, y, words in ((a[0] + 46, a[1] + 1, '(1, 1, 1)'), ((a[0] + b[0]) / 2 - 20, (a[1] + b[1]) / 2 - 20, '(2, \u22121, \u22121)')):
+        s.rect(x - 38, y - 12, 76, 24, '#fff', INK, 1, r=5)
+        s.text(x, y + 5, words, size=15, bold=True)
+    s.text(b[0] - 12, b[1] - 8, '(3, 0, 0)', at='end', bold=True)
     return s
 
 
