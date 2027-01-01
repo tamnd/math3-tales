@@ -11,7 +11,7 @@ TEXT = {
         per="given in each minute", areaa="0.25 · 4π = π", areao="triangle: area π", there="from the henhouse", back="back again", sq="A square", two="Two rounds", sum="sum",
         once="once: 2π", twice="twice: 4π", start="start", eve="evening", morning="morning",
         road=[("Six pieces", "wind · step, no clock"), ("Slow or quick", "time · speed cancels"), ("A new clock", "same sum"),
-              ("Backwards", "the sign changes"), ("The rounds", "two rounds, twice as much"), ("The evening wind", "here the clock counts")],
+              ("Backwards", "the sign changes"), ("The rounds", "two rounds, twice as much"), ("The evening wind", "here the clock matters")],
         t1="The half circle in six equal pieces with the wind", t2="What the wind gives in each minute, for Alice and for Oliver", t3="The half circle walked in two directions",
         t4="The sides of a square, and two rounds", t5="The gains per minute in a wind that dies down", t6="The road so far"),
     "vi": dict(
@@ -19,7 +19,7 @@ TEXT = {
         per="gió cho trong mỗi phút", areaa="0,25 · 4π = π", areao="tam giác: diện tích π", there="từ chuồng gà đi", back="quay về", sq="Hình vuông", two="Hai vòng", sum="tổng",
         once="một vòng: 2π", twice="hai vòng: 4π", start="xuất phát", eve="chiều tối", morning="buổi sáng",
         road=[("Sáu khúc đường", "gió · bước, không đồng hồ"), ("Chậm hay nhanh", "thời gian · tốc độ bù nhau"), ("Đồng hồ mới", "tổng như cũ"),
-              ("Đi ngược lại", "tổng đổi dấu"), ("Đếm số vòng", "hai vòng được gấp đôi"), ("Gió chiều tối", "đồng hồ có can hệ")],
+              ("Đi ngược lại", "tổng đổi dấu"), ("Đếm số vòng", "hai vòng được gấp đôi"), ("Gió chiều tối", "đồng hồ có ảnh hưởng")],
         t1="Nửa vòng tròn chia sáu khúc bằng nhau, và gió", t2="Gió cho trong mỗi phút, với Alice và với Oliver", t3="Nửa vòng tròn đi theo hai hướng",
         t4="Bốn cạnh hình vuông, và hai vòng đi", t5="Phần được trong mỗi phút khi gió yếu dần", t6="Con đường đã đi"),
 }
@@ -43,7 +43,10 @@ def half(s, p, colour=INK, width=3, r=1.0):
 def draw(lang, t, num):
     # 1. six pieces
     s = Sheet(700, 360)
-    p = s.plane(350, 300, 215, (-1, 1), (0, 1), names=("x", "y"), num=num)
+    p = s.plane(350, 300, 215, (-1, 1), (0, 1), names=("x", "y"), numbers=False)
+    for a, b, i in ((-1, 0, -1), (0, 0, 0), (1, 0, 1)):
+        s.text(p(a, b)[0] - (12 if i == 0 else 0), 320, num(i), GREY, size=14)
+    s.text(p(0, 1)[0] - 8, p(0, 1)[1] + 24, num(1), GREY, at="end", size=14)
     half(s, p, ORANGE, 5)
     for k in range(7):
         a = k * pi / 6
@@ -117,14 +120,15 @@ def draw(lang, t, num):
     s.text(530, 26, t["two"], bold=True)
     def q(x, y):
         return 530 + 92 * x, 170 - 92 * y
-    pts = [q((1 + a / 120 * .18) * cos(a * pi / 30), (1 + a / 120 * .18) * sin(a * pi / 30)) for a in range(121)]
+    # two circles that touch in the start, so that the walk is closed
+    pts = [q(1 - r + r * cos(a * pi / 30), r * sin(a * pi / 30)) for r in (1, 1.16) for a in range(61)]
     s.curve(pts, ORANGE, 3)
-    for k in (16, 76):
+    for k in (16, 77):
         s.arrow(*pts[k - 1], *pts[k], ORANGE, 3, head=14)
         (x1, y1), (x2, y2) = pts[k - 3], pts[k]
         s.arrow(x1, y1, x2, y2, ORANGE, 3, head=14)
     s.dot(*pts[0], INK, 5)
-    s.dot(*pts[-1], INK, 5)
+    s.text(pts[0][0] + 12, pts[0][1] + 5, t["start"], at='start', size=14)
     s.dot(*q(0, 0), INK, 5)
     s.text(530, 302, f"{t['once']}", size=15)
     s.text(530, 322, f"{t['twice']}", size=15)

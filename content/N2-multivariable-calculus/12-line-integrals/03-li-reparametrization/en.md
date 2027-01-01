@@ -17,7 +17,7 @@ Who got more from the wind, the slow one or the fast one?
 
 The reader cut the half circle into six equal pieces. The radius is 1, in hundreds of metres, so the whole path has the length $\pi$, about 3.14, and each piece has the length $\frac\pi6$, about 0.52. At the distance 1 from the pole the wind is an arrow of length 1, and it points along the path. So for each piece she wrote $1\cdot0.52$ in the ledger.
 
-Then she looked at the watch. Alice had walked evenly, 25 metres in each minute. Oliver had started slowly, because one has to believe in a goose first. After that he had run faster and faster.
+Then she looked at the watch. Alice had walked evenly, 25 metres in each minute. Oliver had started slowly, because at first he did not quite believe in the goose. After that he had run faster and faster.
 
 | Piece | Alice, minutes | Oliver, minutes | The wind gives |
 |---:|---:|---:|---:|
@@ -31,11 +31,11 @@ Then she looked at the watch. Alice had walked evenly, 25 metres in each minute.
 
 ![Figure 1. The footpath in six equal pieces. The blue arrows are the wind, drawn at a third of its length. The goose is at the pole.](figs/01-en.svg)
 
-The last column has only one number for both. For the sum one needs the wind at the place and the step that is made there, and the step has no clock in it.
+The numbers are rounded, so a column can miss its sum by 0.01 or 0.02. The last column has only one number for both. For the sum one needs the wind at the place and the step that is made there, and the step has no clock in it.
 
 But the professor was also right about something: Alice did stay longer in the wind. What became of her extra minutes? Look at the last piece. Oliver ran it in 0.154 minutes at a speed of about 3.4, and $0.154\cdot3.4$ is about 0.52. Alice was there for 2.09 minutes at the speed 0.25, and $2.09\cdot0.25$ is about 0.52 again. Whoever goes more slowly is pushed for more minutes, and in each minute he is pushed along a shorter way. The two things cancel exactly, because time multiplied by speed is the way.
 
-Once Alice even stood still, to count the eggs. The wind blew at her back for the whole of this pause. Her step was 0, and the ledger got 0.
+Suppose that Alice had even stood still for a minute, to count the eggs. The wind would have gone on pushing at her back. But her step in this minute would have been 0, and so would the number in the ledger.
 
 ![Figure 2. What the wind gives in each minute. Alice: low and long. Oliver: a triangle, short and high. Both areas are π.](figs/02-en.svg)
 
@@ -65,7 +65,7 @@ Alice has $t=\frac u4$. Her factor is $\frac14$, her time is $4\pi$, and $\frac1
 
 In general a new clock is a function $t=\varphi(u)$, read "phi of u". It tells how far along the old clock one is after $u$ new minutes. Write $g(t)$ for the product of wind and velocity by the old clock. By the new clock the velocity gets the factor $\varphi'(u)$, so one has to add $g(\varphi(u))\,\varphi'(u)\,du$. This is the sum which N1 treats with the substitution $t=\varphi(u)$, $dt=\varphi'(u)\,du$, and the result is the integral of $g(t)\,dt$. Of the wind we used only that it is continuous. So this works for every such wind and every smooth path, as long as the new clock also runs without jumps in its speed.
 
-To go by another clock is called **reparametrization**. The word is almost longer than the path. It says that the same road gets new time marks.
+To go by another clock is called **reparametrization**. The road stays the same and only gets new time marks.
 
 ## There and back
 
@@ -75,7 +75,7 @@ If a path is walked from its end to its beginning, each step turns round, and th
 
 ![Figure 3. The same half circle in both directions. Left the steps, orange, go with the wind, blue. Right they go against it.](figs/03-en.svg)
 
-The fence of 12.2 is different. Its pieces count with their length, and a length does not turn round. One needs the same paint from left to right and from right to left.
+The fence of the last tale is different. Its pieces count with their length, and a length does not turn round. One needs the same paint from left to right and from right to left.
 
 | What one changes | $\int F\cdot d\mathbf r$, the wind | $\int f\,ds$, the fence |
 |---|---|---|
@@ -99,13 +99,13 @@ On a round walk one need not say where it began. Take the square with the corner
 
 Whoever begins at another corner adds the same four numbers in another order, and the sum is 2. For a closed path one writes $\oint F\cdot d\mathbf r$, with a small ring on the sign.
 
-![Figure 4. Left: the square and what each side gets. Right: two rounds, drawn a little apart. On a true map they are one circle.](figs/04-en.svg)
+![Figure 4. Left: the square and what each side gets. Right: two rounds from the same start, drawn a little apart. On a true map they are one circle.](figs/04-en.svg)
 
 In the evening the wind dropped. It still blew round the pole, but at the minute $u$ it had only the part $1-\frac u4$ of its strength, and after four minutes it was calm. They went again, just as in the morning. Oliver got
 
 $$\int_0^{\sqrt\pi}2u\left(1-\tfrac u4\right)du\approx2.21,$$
 
-and Alice, who had gone only 100 metres when the calm came, got $\frac14\cdot2=0.5$, because $1-\frac u4$ has the integral 2 from 0 to 4. Now the clock counts. Our rule needs one fixed arrow at each place, and the evening wind has a new one at each moment.
+and Alice, who had gone only 100 metres when the calm came, got $\frac14\cdot2=0.5$, because $1-\frac u4$ has the integral 2 from 0 to 4. Now the clock matters. Our rule needs one fixed arrow at each place, and the evening wind has a new one at each moment.
 
 ![Figure 5. The evening. The pale line is what each would have got per minute in the morning. The full area is what the falling wind gives.](figs/05-en.svg)
 
@@ -123,7 +123,7 @@ In the kitchen the eggs were counted. Alice's ten were whole. Oliver's two had a
 | The line you draw is thin and black,
 |     It shows where someone goes.
 | But was it there, or there and back?
-|     It's not the line that knows.
+|     The drawing never shows.
 |
 | So put an arrow by the trace
 |     And count the rounds as well.
@@ -131,17 +131,17 @@ In the kitchen the eggs were counted. Alice's ten were whole. Oliver's two had a
 |     No clock has more to tell.
 :::
 
-The sum has forgotten the clock. It still remembers the path: in 12.2 the straight way got $\frac56$ and the bent one $\frac{13}{15}$. Is there also a wind that forgets the path, and asks only where one began and where one stopped?
+The sum has forgotten the clock. It still remembers the path: in the last tale the straight way got $\frac56$ and the bent one $\frac{13}{15}$. Is there also a wind that forgets the path, and asks only where one began and where one stopped?
 
 ## The mathematical secret
 
-> **New clock.** Let $\mathbf r:[a,b]\to\mathbb R^n$ be a piecewise smooth path and $\varphi:[c,d]\to[a,b]$ a map onto $[a,b]$ with a continuous derivative that is never 0. Then $\mathbf q(u)=\mathbf r(\varphi(u))$ is a reparametrization of $\mathbf r$.
+> **New clock.** Let $\mathbf r:[a,b]\to\mathbb R^n$ be a piecewise smooth path and $\varphi:[c,d]\to[a,b]$ a map onto $[a,b]$ with a continuous derivative. Let $\varphi'\ge0$ everywhere, or $\varphi'\le0$ everywhere. Then $\mathbf q(u)=\mathbf r(\varphi(u))$ is called a reparametrization of $\mathbf r$.
 >
-> **Theorem.** Let $F$ and $f$ be continuous on an open set that contains the path. If $\varphi'>0$, then $\int F\cdot d\mathbf r$ has the same value along $\mathbf q$ as along $\mathbf r$. If $\varphi'<0$, the value changes its sign. The value of $\int f\,ds$ is the same in both cases.
+> **Theorem.** Let $F$ and $f$ be continuous on an open set that contains the path. If $\varphi'\ge0$, then $\int F\cdot d\mathbf r$ has the same value along $\mathbf q$ as along $\mathbf r$. If $\varphi'\le0$, the value changes its sign. The value of $\int f\,ds$ is the same in both cases.
 >
 > **Reason.** On each smooth piece $\mathbf q'(u)=\mathbf r'(\varphi(u))\,\varphi'(u)$. With $g(t)=F(\mathbf r(t))\cdot\mathbf r'(t)$ the substitution rule gives $\int_c^dg(\varphi(u))\,\varphi'(u)\,du=\int_{\varphi(c)}^{\varphi(d)}g(t)\,dt$.
 
-If $\varphi'>0$, the clock $\varphi$ goes from $a$ to $b$. If $\varphi'<0$, it goes from $b$ to $a$, and the exchanged ends give the minus sign. For the fence the factor is $|\varphi'(u)|$, because a length has no sign, and so the minus disappears. A walk with a pause or a walk back and forth is not a reparametrization in this strict sense. For it one cuts the walk into pieces and adds.
+If $\varphi'\ge0$, the clock $\varphi$ goes from $a$ to $b$. If $\varphi'\le0$, it goes from $b$ to $a$, and the exchanged ends give the minus sign. For the fence the factor is $|\varphi'(u)|$, because a length has no sign, and so the minus disappears. At single moments $\varphi'$ may be 0, as for Oliver, whose clock $u^2$ has the derivative 0 at the start. It may also be 0 for a while, and that is a pause. Many books ask that $\varphi'$ is never 0, because then one can also go back from the new clock to the old one. For the sum this is not needed. A walk back and forth is not a reparametrization. For it one cuts the walk into pieces and adds.
 
 ## Alice's notebook
 
