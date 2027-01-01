@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 from kit import person
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import CALLS, EIGHT_CALLS, falls
 
 sys.path.append(str(Path(__file__).parents[1]))
@@ -24,14 +24,14 @@ TEXT = {
                 'Six steps: a curtain, the calls, the first fall, the k-th fall, no second set, similar plates']),
     'vi': dict(
         stove='lò sưởi', behind='sau màn', beats=['lúc đầu', 'sau 1 nhịp', 'sau 2 nhịp'], sets=['2 và 2', '3 và 1'], total=['còn 4', 'còn 2', 'còn 0', 'còn 1'],
-        fall=['độ tụt thứ 1: 2', 'độ tụt thứ 2: 1', 'độ tụt thứ 3: 1'], falls='các độ tụt', columns='các cầu thang', named=['3', '1'], eight=['cuối cùng về 0', 'không bao giờ mất'],
+        fall=['độ tụt thứ nhất: 2', 'độ tụt thứ hai: 1', 'độ tụt thứ ba: 1'], falls='các độ tụt', columns='các cầu thang', named=['3', '1'], eight=['cuối cùng về 0', 'không bao giờ mất'],
         beat=['0 nhịp', '1 nhịp', '2 nhịp', '3 nhịp', '4 nhịp'], lost='mất ', number=['số 2', 'số 3'], left=['còn 3', 'còn 2', 'còn 1'],
         road=[('Tấm màn', 'mỗi nhịp một con số'), ('Dãy hạng', 'hạng của các lũy thừa'), ('Độ tụt đầu tiên', 'có mấy cầu thang'),
               ('Độ tụt thứ k', 'mấy chiếc đủ dài'), ('Không có bộ thứ hai', 'hạng là của cỗ máy'), ('Đồng dạng', 'cùng dãy hạng')],
-        titles=['Alice đứng sau màn, bên cỗ máy bốn mặt số, đọc 4, 2, 1, 0. Trước màn, ông Edmund ngồi gần lò sưởi, đầu trùm thảm, quay lưng về phía màn',
-                'Hai bộ cầu thang có đồng xu. Bộ 2 và 2 còn 4, 2, 0 đồng xu, bộ 3 và 1 còn 4, 2, 1 đồng xu',
-                'Các chấm xếp thành hàng 2, 1 và 1. Cột thứ nhất có ba chấm, cột thứ hai có một chấm',
-                'Năm cột cao 8, 6, 5, 4, 4. Bốn ô dưới của mỗi cột màu xanh, phần trên màu cam và nhỏ dần 4, 2, 1, 0, 0',
+        titles=['Alice đứng sau màn, bên cỗ máy bốn mặt số, đọc 4; 2; 1; 0. Trước màn, ông Edmund ngồi gần lò sưởi, đầu trùm thảm, quay lưng về phía màn',
+                'Hai bộ cầu thang có đồng xu. Bộ 2 và 2 lần lượt còn 4; 2; 0 đồng xu, bộ 3 và 1 lần lượt còn 4; 2; 1 đồng xu',
+                'Các chấm xếp thành ba hàng 2; 1 và 1. Cột thứ nhất có ba chấm, cột thứ hai có một chấm',
+                'Năm cột cao 8; 6; 5; 4; 4. Bốn ô dưới của mỗi cột màu xanh, phần trên màu cam và nhỏ dần: 4; 2; 1; 0; 0',
                 'Một cầu thang xanh hai bậc và một bậc rời màu cam, lúc đầu, sau một nhịp và sau hai nhịp. Đồng xu xanh mất dần, đồng xu cam vẫn còn',
                 'Sáu bước: tấm màn, dãy hạng, độ tụt đầu tiên, độ tụt thứ k, không có bộ thứ hai, đồng dạng']),
 }
@@ -102,6 +102,8 @@ def rows(lang, t, num):
         s.text(220, y + 6, t['fall'][j], at='end', size=16)
         for i in range(k):
             s.dot(274 + 56 * i, y, BLUE, 13)
+    for i, k in enumerate((f.count(2) * 3, 1)):
+        s.add(f'<rect x="{253 + 56 * i}" y="43" width="42" height="{46 + (k - 1) * gap}" rx="20" fill="none" stroke="{ORANGE}" stroke-width="2.2" stroke-dasharray="6 5"/>')
     s.arrow(394, 112, 436, 112, width=2.5)
     stair(s, 462, 172, 3, 44, 30)
     stair(s, 616, 172, 1, 44, 30)
@@ -131,8 +133,8 @@ def numbers(lang, t, num):
     for k in range(3):
         x = 24 + 228 * k
         s.text(x + 88, 24, t['beats'][k], bold=True)
-        stair(s, x, 140, 2, w, h, [''] * max(2 - k, 0) + [None] * k, BLUE, PALE, r=12)
-        stair(s, x + 118, 140, 1, 52, h, [''], ORANGE, r=12)
+        stair(s, x, 140, 2, w, h, [''] * max(2 - k, 0) + [None] * k, BLUE, '#bcd5f0', r=12)
+        stair(s, x + 118, 140, 1, 52, h, [''], ORANGE, '#f8d5b0', r=12)
         s.text(x + 44, 164, t['number'][0], BLUE, size=15)
         s.text(x + 144, 164, t['number'][1], ORANGE, size=15)
         s.text(x + 88, 192, t['left'][k], size=17, bold=True)

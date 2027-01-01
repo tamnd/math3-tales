@@ -17,11 +17,11 @@ The curtain was drawn aside, and he was right. How can four numbers show him wha
 
 ## What Alice counts
 
-What had Alice called? Not the steps, for one cannot see any. Behind the curtain there is only a machine with four dials and the plate
+What had Alice called? There are no steps to be seen. Behind the curtain there is only a machine with four dials and the plate
 
 $$N=\begin{pmatrix}0&-1&0&0\\-1&0&1&0\\0&-1&0&0\\-1&-2&1&0\end{pmatrix}.$$
 
-At the start one can set the four dials freely, so she calls four. One beat turns the push $(a,b,c,d)$ into $(-b,\ c-a,\ -b,\ c-a-2b)$. These are four numbers, but they are no longer free. Write $p=-b$ and $q=c-a$. Then the dials show $(p,\ q,\ p,\ q+2p)$, and if you know two of them, $p$ and $q$, you know all. So she calls two. In this way she goes on, always with the numbers that have just come out:
+At the start one can set the four dials freely, so she calls four. One beat turns the push $(a,b,c,d)$ into $(-b,\ c-a,\ -b,\ c-a-2b)$. These are four numbers, but they are no longer free. Write $p=-b$ and $q=c-a$. Then the first and the third dial both show $p$, the second shows $q$, and the fourth shows $q+2p$. Whoever reads the first two can work out the others. So she calls two. In this way she goes on, always with the numbers that have just come out:
 
 | Beats | What the dials show | Free numbers | She calls |
 |---|---|---|---:|
@@ -44,7 +44,7 @@ The first half of this is right, and we know why. Every stair, long or short, lo
 
 ## The falls name the stairs
 
-Now to Edmund's method. He does not look at the numbers but at the **falls**, that is, at how much is lost from one call to the next. In this show they are
+Now to Edmund's method. He looks at the **falls**, that is, at how much is lost from one call to the next. In this show they are
 
 $$4-2=2,\qquad2-1=1,\qquad1-0=1.$$
 
@@ -63,7 +63,7 @@ $$(r_{k-1}-r_k)-(r_k-r_{k+1})=r_{k-1}-2r_k+r_{k+1}.$$
 | 3 | $1-0=1$ | $1-0=1$ |
 | 4 | $0-0=0$ | $0-0=0$ |
 
-![Figure 3. The falls as rows of dots. The first fall is the first row, the second fall the second row, and so on. Read the columns, and you have the stairs: 3 and 1.](figs/03-en.svg)
+![Figure 3. The falls as rows of dots: 2, 1 and 1. A dashed line goes round each column. The first column has three dots and the second has one, and that is the set 3 and 1.](figs/03-en.svg)
 
 ::: {.verse}
 **The Thursday Show**
@@ -75,8 +75,8 @@ $$(r_{k-1}-r_k)-(r_k-r_{k+1})=r_{k-1}-2r_k+r_{k+1}.$$
 |
 | Four, then two: a loss of two,
 | So I know two stairs are there.
-| Which is long? I wait for you.
-| One more beat will tell the pair.
+| Two and two? That may be true.
+| Three and one would lose that pair.
 |
 | Two, then one, and one, then none:
 | Twice a single step must go.
@@ -88,7 +88,7 @@ $$(r_{k-1}-r_k)-(r_k-r_{k+1})=r_{k-1}-2r_k+r_{k+1}.$$
 
 Professor Abel had a place in the first row, near the stove. He wanted to know only one thing. In the last tale Alice and Oliver had built with different vectors. Could somebody build a *different set* for the same machine, one day, with much skill?
 
-He cannot. What can come out of a machine after $k$ beats is a space, and its dimension is what it is, whoever looks at it and whatever basis he takes. So the calls belong to the machine and not to the builder. If one builder has the set 3 and 1 and another has some other set, both sets belong to the same calls. But from the calls one can work out the number of stairs of each length, and there is no choice in it. So both sets are the same. This is the **uniqueness of the Jordan form**. The steps can be chosen in many ways. The stairs, except for the order in which one puts them side by side, cannot.
+Nobody can. What can come out of a machine after $k$ beats is a space, and its dimension is the same in every basis. So the calls belong to the machine. Suppose that two builders come with two sets for the machine behind the curtain. Both sets must lose their steps as the machine does, so both give the calls 4, 2, 1, 0. Now take the table above. It makes the number of stairs of each length out of the calls, and nowhere does it ask who built them. So it says "one of three steps and a single one" to both builders, and their sets are the same. This is the **uniqueness of the Jordan form**. The steps can be chosen in many ways. The stairs, except for the order in which one puts them side by side, cannot.
 
 ## When not everything falls
 
@@ -100,7 +100,7 @@ After that nothing changed any more. The falls are $2,1,1,0$. So for the number 
 
 ![Figure 4. The calls for Number Eight. The four directions at the bottom are never lost, and they do not change the falls. The part above them loses 2, 1 and 1.](figs/04-en.svg)
 
-What do these four do? About that the calls say nothing, except that the number $0$ is not theirs. This is what helps us. Take a machine $T$ with several eigenvalues, and ask for the stairs of one of them, $\lambda$. Take away its stretching and call the ranks of the powers of $T-\lambda I$. In the Jordan form this changes the number on each diagonal by $\lambda$. On the stairs for $\lambda$ there is now a $0$, and they fall. On a stair for another number $\mu$ there is $\mu-\lambda$, and that is not $0$. (The Greek letter $\mu$ is called mu.) Such a block has only zeros below its diagonal and no zero on it, so its determinant, the product of the diagonal, is not $0$ (A1, Chapter 7), and it loses nothing. The stairs for $\mu$ are in each call with the same number, and in the falls they cancel. So one can go from eigenvalue to eigenvalue and count for each of them alone.
+What do these four do? About that the calls say nothing, except that on these four directions $0$ is not an eigenvalue. But this helps us. Take a machine $T$ with several eigenvalues, and ask for the stairs of one of them, $\lambda$. Take away its stretching and call the ranks of the powers of $T-\lambda I$. In the Jordan form this takes $\lambda$ away from each number on the diagonal. On the stairs for $\lambda$ there is now a $0$, and they fall. On a stair for another number $\mu$ there is $\mu-\lambda$, and that is not $0$. (The Greek letter $\mu$ is called mu.) Such a block has only zeros below its diagonal and no zero on it, so its determinant, the product of the diagonal, is not $0$ (A1, Chapter 7), and it loses nothing. The stairs for $\mu$ are in each call with the same number, and in the falls they cancel. So one can go from eigenvalue to eigenvalue and count for each of them alone.
 
 ![Figure 5. The machine of tale 6.2 with its stair of two for the number 2 (blue) and its single step for the number 3 (orange). Take 2 away and beat: the blue part falls to 0, and the orange part stays.](figs/05-en.svg)
 
@@ -124,7 +124,7 @@ The whole show hangs on one thing: Alice must know if a number on a dial is free
 
 ## The mathematical secret
 
-> **The calls.** Let $T$ be an operator on a space of finite dimension $n$, and let $\lambda$ be a number of the field. Write $r_k=\operatorname{rank}(T-\lambda I)^k$, with $r_0=n$.
+> **The calls.** Let $T$ be a linear map from $V$ to itself, where $V$ is a space of finite dimension $n$, and let $\lambda$ be a number of the field. Write $r_k=\operatorname{rank}(T-\lambda I)^k$, with $r_0=n$.
 >
 > **The falls.** If $T$ has a Jordan form, then $r_{k-1}-r_k$ is the number of its blocks for $\lambda$ with size at least $k$. The number of those with size exactly $k$ is $r_{k-1}-2r_k+r_{k+1}$.
 >
@@ -159,6 +159,6 @@ The rank is the dimension of what can come out. One need not go on for ever: as 
 
 ## History notes
 
-**The man who counted.** Eduard Weyr was born in Prague in 1852. In 1885 he published a short paper in the Comptes Rendus of Paris on how matrices fall into kinds, and a longer one followed in 1890. His canonical form is made from the falls, where Jordan's is made from the lengths of the stairs. It describes the same thing in rows that Jordan describes in columns. It remained obscure beside Jordan's: a Handbook of Linear Algebra with 1,400 pages, printed in 2007, does not mention it. Weyr, for his part, never mentioned Jordan. His form is of use in questions about matrices that commute, and it seems that Weyr himself never saw this.
+**The man who counted.** Eduard Weyr was born in Prague in 1852. In 1885 he published a short paper in the Comptes Rendus of Paris on how matrices fall into kinds, and a longer one followed in 1890. His canonical form is made from the falls, and Jordan's from the lengths of the stairs. So in the dots of Figure 3 Weyr reads the rows, and Jordan reads the columns. His form remained obscure beside Jordan's: a Handbook of Linear Algebra with 1,400 pages, printed in 2007, does not mention it. Weyr, for his part, never mentioned Jordan. Today his form is of use in questions about matrices that commute.
 
 *Source: "Eduard Weyr", MacTutor, University of St Andrews.*
