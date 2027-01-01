@@ -634,7 +634,7 @@ def hand_of(name, x, y, k=1.0, look=1, arm=-62):
 
 def guest(name, x, y, k=1.0, look=1, arm=None, **more):
     """One of the ten people of S2. A guest looks the same in each chapter. look: 1 to the right, -1 to the left. arm: the angle of the front arm, 0 is forward.
-    magnus takes belt=False when his blue belt holds a big bundle. jonas takes apples=(3, 2) for what looks over the edge of his baskets, or labels=(47, 8) for a number on each. rosamund and nell take holding=False for empty hands."""
+    magnus takes belt=False when his blue belt holds a big bundle: then his trousers slip. jonas takes apples=(3, 2) for what looks over the edge of his baskets, or labels=(47, 8) for a number on each. rosamund and nell take holding=False for empty hands."""
     if name == 'greta':
         return greta(x, y, k, look)
     if name == 'jonas':
@@ -644,7 +644,7 @@ def guest(name, x, y, k=1.0, look=1, arm=None, **more):
     hy, hip = top + 17, -h * .14
     a = radians(arm if arm is not None else {'ida': 34, 'boris': -50}.get(name, -62))
     if arm is None and name == 'magnus' and more.get('belt', True) is False:
-        a = radians(-97)
+        a = radians(-80)
     ax, ay = 7 + 42 * cos(a), sh + 6 - 42 * sin(a)
     turn = a * 180 / pi
     extra = ''
@@ -654,7 +654,7 @@ def guest(name, x, y, k=1.0, look=1, arm=None, **more):
                  + ''.join(f'<g transform="translate({b} {hy + c}) rotate(-98)" stroke="{INK}" stroke-width="1.3"><rect x="-2.6" y="{-d}" width="5.2" height="{d + 8}" fill="{GOLD}"/><path d="M-2.6 8 L0 16 L2.6 8 Z" fill="{CREAM}"/><path d="M-.8 13.6 L0 16 L.8 13.6 Z" fill="{INK}"/>{f'<rect x="-2.6" y="{-d - 4}" width="5.2" height="5" fill="{RED}"/>' if d > 9 else ''}</g>' for b, c, d in ((-11, -3, 15), (18, -8, 4)))
                  + f'<circle cx="-10" cy="{hy + 2}" r="4" fill="{kit.SKIN}" stroke="{INK}" stroke-width="1"/>'
                  + f'<path d="M6 {hy + 5} q5 -1 8 1" fill="none" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/><path d="M-9 {sh + 2} L0 {sh + 14} L9 {sh + 2}" fill="{CREAM}" stroke="{INK}" stroke-width="1.2"/>'
-                 + (small_book(-15, sh + 46) if more.get('holding', True) else ''))
+                 + (small_book(-15, sh + 46, flip=look < 0) if more.get('holding', True) else ''))
     elif name == 'ida':
         body = figure(PEOPLE['ida'], a, dress=True)
         curls = ''.join(f'<circle cx="{b}" cy="{hy + c}" r="{r}"/>' for b, c, r in ((-13, 5, 6.4), (-16, -4, 6.6), (-12, -12, 7), (-4, -17, 7), (5, -17, 6.6), (12, -12, 5.6)))
@@ -665,9 +665,7 @@ def guest(name, x, y, k=1.0, look=1, arm=None, **more):
         who, other = PEOPLE[name]
         body = kit.person((who, other), 0, 0, 1, 1, turn)
         if name == 'magnus':
-            belt = more.get('belt', True)
-            extra = f'<path d="M-20 {hip - 8:.1f} H20" stroke="{BLUE if belt else "#b8501e"}" stroke-width="{9 if belt else 7}"/>' + (f'<rect x="-1" y="{hip - 14:.1f}" width="13" height="12" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/>' if belt else '')
-            extra += redraw_hand(ax, ay, a, sh, '#b8501e') if turn < -75 else ''
+            body = magnus_body(x, y, a, more.get('belt', True))
         elif name == 'boris':
             b, c = 9 + 20 * cos(a), sh + 6 - 20 * sin(a)
             extra = f'<path d="M{b:.1f} {c:.1f} L{ax:.1f} {ay:.1f}" stroke="{kit.SKIN}" stroke-width="10" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="6.8" fill="{kit.SKIN}"/><path d="M{b - 6.5 * sin(a):.1f} {c - 6.5 * cos(a):.1f} L{b + 6.5 * sin(a):.1f} {c + 6.5 * cos(a):.1f}" stroke="#8fb0e6" stroke-width="5" stroke-linecap="round"/>'
@@ -682,6 +680,22 @@ def guest(name, x, y, k=1.0, look=1, arm=None, **more):
         elif name == 'rosamund':
             extra = f'<path d="M-8 {sh - 1} Q-5 {sh + 22} 3 {sh + 30} Q8 {sh + 20} 9 {sh}" fill="none" stroke="{GOLD}" stroke-width="2.4"/>' + watch(3, sh + 44, .8)
     return f'<g transform="translate({x} {y}) scale({k * look} {k})">{body}{extra}</g>'
+
+
+def magnus_body(x, y, a, belt=True):
+    """Magnus with a jacket that ends at the waist, so that one can see his trousers. belt=False: the belt is lent, the trousers slip, the white shirt shows, and his front hand holds them. (x, y) only names the clip of his head."""
+    grey, edge, coat = '#6f7684', '#3b3f4a', '#b8501e'
+    left, right = (-82, -82) if belt else (-62, -76)           # the upper edge of the trousers
+    g = '<path d="M-22 -92 H22 L22 -62 H-22 Z" fill="#fff" stroke="#9aa0a6" stroke-width="1.6"/><path d="M-12 -84 V-64 M0 -84 V-64 M12 -84 V-64" stroke="#c9d6dd" stroke-width="2"/>'
+    g += f'<path d="M-23 {left} L23 {right} L21 -6 H3 L0 -48 L-3 -6 H-21 Z" fill="{grey}" stroke="{edge}" stroke-width="2.4" stroke-linejoin="round"/><path d="M-20 -3 H-2 M4 -3 H24" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>'
+    g += f'<path d="M-25 -126 H25 L23 -86 H-23 Z" fill="{coat}" stroke="{coat}" stroke-width="5" stroke-linejoin="round"/>'
+    if belt:
+        g += f'<path d="M-24 -81 H24" stroke="{BLUE_EDGE}" stroke-width="12"/><path d="M-23 -81 H23" stroke="{BLUE}" stroke-width="9"/><rect x="-2" y="-89" width="17" height="16" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/><rect x="3" y="-85" width="7" height="8" fill="{BLUE}"/>'
+    else:
+        g += f'<path d="M-9 -60 q3 10 0 20 M11 -68 q-4 12 -2 24 M-17 -14 h12 M6 -14 h12 M-16 -20 h10" fill="none" stroke="{edge}" stroke-width="2" stroke-linecap="round"/>'
+    g += redraw_hand(7 + 42 * cos(a), -120 - 42 * sin(a), a, -126, coat)
+    head = f'm{int(x)}{int(y)}'
+    return f'<clipPath id="{head}"><rect x="-60" y="-190" width="120" height="62"/></clipPath>{g}<g clip-path="url(#{head})">{kit.person(PEOPLE["magnus"], 0, 0, 1, 1, -88)}</g>'
 
 
 def figure(look, a, narrow=False, dress=False):
@@ -702,9 +716,9 @@ def redraw_hand(ax, ay, a, sh, coat):
     return f'<path d="M9 {sh + 6} L{ax:.1f} {ay:.1f}" stroke="{kit.PAPER}" stroke-width="15" stroke-linecap="round"/><path d="M9 {sh + 6} L{ax:.1f} {ay:.1f}" stroke="{coat}" stroke-width="12" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="6.4" fill="{kit.SKIN}"/>'
 
 
-def small_book(x, y, k=1.0):
-    """Luka's book, closed or in his arm: three columns in the colours of the trays. 30 x 36 times k, its middle at (x, y)."""
-    g = f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="1.6"><rect x="-15" y="-18" width="30" height="36" rx="2" fill="{CREAM}"/>'
+def small_book(x, y, k=1.0, flip=False):
+    """Luka's book, closed or in his arm: three columns in the colours of the trays. 30 x 36 times k, its middle at (x, y). flip=True inside of a drawing that is turned over, so that blue stays on the left."""
+    g = f'<g transform="translate({x} {y}) scale({-k if flip else k} {k})" stroke="{INK}" stroke-width="1.6"><rect x="-15" y="-18" width="30" height="36" rx="2" fill="{CREAM}"/>'
     g += ''.join(f'<rect x="{-12 + 8 * i}" y="-15" width="8" height="30" fill="{TRAY[name][0]}" stroke-width="1"/>' for i, name in enumerate(TRAYS))
     return g + '<path d="M-12 -7.5 H12 M-12 0 H12 M-12 7.5 H12" stroke-width="1"/></g>'
 

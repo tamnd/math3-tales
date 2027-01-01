@@ -43,7 +43,7 @@ def spread(s, x, y, w, h):
 
 def sitting(x, y, k=1.0, look=1):
     """Magnus on a chest, with folded arms: he waits for something that has a band."""
-    coat, grey = '#b8501e', '#4a4a55'
+    coat, grey = '#b8501e', '#6f7684'
     g = f'<rect x="-34" y="-36" width="58" height="36" rx="3" fill="#c69a68" stroke="{DARK}" stroke-width="3"/><path d="M-34 -24 H24" stroke="{DARK}" stroke-width="2"/>'
     g += f'<path d="M-4 -40 H33 V-4 H42" fill="none" stroke="{INK}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M-4 -40 H33 V-8" fill="none" stroke="{grey}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>'
     g += f'<path d="M-25 -110 H23 L19 -46 H-21 Z" fill="{coat}" stroke="{coat}" stroke-width="6" stroke-linejoin="round"/><path d="M-23 -50 H21" stroke="{BLUE}" stroke-width="9"/><rect x="3" y="-57" width="13" height="13" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/>'

@@ -2,10 +2,9 @@
 
 START and LOAD are numbers as (big bundles, bundles, loose rods). The asserts follow the hands.
 """
-from math import cos, radians, sin
 
 import kit
-from lane import BLUE, BLUE_EDGE, CREAM, DARK, GOLD, GROOVES, INK, WOOD, band, bundle, guest, heap, heap_width, lane, raft, redraw_hand, table
+from lane import BLUE, BLUE_EDGE, CREAM, DARK, GOLD, GROOVES, INK, WOOD, band, bundle, guest, heap, heap_width, lane, raft, table
 from sheet import Sheet, both
 
 START, LOAD = (2, 5, 4), (1, 7, 2)                             # 254 and 172
@@ -24,24 +23,6 @@ def scene(height=548):
     s = Sheet(700, height)
     lane(s, 130)
     return s
-
-
-def magnus(x, y, k=1.0, look=1, arm=-62, belt=True):
-    """Magnus of lane.py with a jacket that ends at the waist, so that one can see his trousers. belt=False: the belt is lent, the trousers slip, the white shirt shows, and his front hand holds them."""
-    grey, edge, coat = '#6f7684', '#3b3f4a', '#b8501e'
-    a = radians(arm if belt else -80)
-    left, right = (-82, -82) if belt else (-62, -76)           # the upper edge of the trousers
-    g = '<path d="M-22 -92 H22 L22 -62 H-22 Z" fill="#fff" stroke="#9aa0a6" stroke-width="1.6"/><path d="M-12 -84 V-64 M0 -84 V-64 M12 -84 V-64" stroke="#c9d6dd" stroke-width="2"/>'
-    g += f'<path d="M-23 {left} L23 {right} L21 -6 H3 L0 -48 L-3 -6 H-21 Z" fill="{grey}" stroke="{edge}" stroke-width="2.4" stroke-linejoin="round"/><path d="M-20 -3 H-2 M4 -3 H24" stroke="{INK}" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-25 -126 H25 L23 -86 H-23 Z" fill="{coat}" stroke="{coat}" stroke-width="5" stroke-linejoin="round"/>'
-    if belt:
-        g += f'<path d="M-24 -81 H24" stroke="{BLUE_EDGE}" stroke-width="12"/><path d="M-23 -81 H23" stroke="{BLUE}" stroke-width="9"/><rect x="-2" y="-89" width="17" height="16" rx="2" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/><rect x="3" y="-85" width="7" height="8" fill="{BLUE}"/>'
-    else:
-        g += f'<path d="M-9 -60 q3 10 0 20 M11 -68 q-4 12 -2 24 M-17 -14 h12 M6 -14 h12 M-16 -20 h10" fill="none" stroke="{edge}" stroke-width="2" stroke-linecap="round"/>'
-    g += redraw_hand(9 + 42 * cos(a), -120 - 42 * sin(a), a, -126, coat)
-    head = 'm' + str(int(x)) + str(int(y))
-    return (f'<clipPath id="{head}"><rect x="-60" y="-190" width="120" height="62"/></clipPath>'
-            f'<g transform="translate({x} {y}) scale({k * look} {k})">{g}<g clip-path="url(#{head})">{guest('magnus', 0, 0, 1, 1, -88)}</g></g>')
 
 
 def belted(x, y, k):
@@ -90,14 +71,14 @@ def draw(lang, t, num):
 
     # 1: 254, and 172 on the cloth
     s = scene(606)
-    s.add(magnus(300, 214, 1.05), oliver, alice)
+    s.add(guest('magnus', 300, 214, 1.05), oliver, alice)
     counting(s, *START)
     cloth(s, LOAD, 588, .62)
     s.save('01', lang, t['start'])
 
     # 2: nine bundles lie, three are in the arm
     s = scene()
-    s.add(magnus(270, 214, 1.05, 1, -6), oliver, alice)
+    s.add(guest('magnus', 270, 214, 1.05, 1, -6), oliver, alice)
     for i in range(IN_ARM):
         s.add(bundle(304 + 28 * i, 128, .5))
     counting(s, BIG, GROOVES, ONES)
@@ -106,7 +87,7 @@ def draw(lang, t, num):
     # 3: the empty box, and the belt
     s = Sheet(700, 470)
     lane(s, 150)
-    s.add(magnus(500, 446, 2.35, -1), kit.person('oliver', 350, 440, 1.5, -1, 15), band(288, 309, .6), kit.person('alice', 150, 380, 1.5, 1, -50))
+    s.add(guest('magnus', 500, 446, 2.35, -1), kit.person('oliver', 350, 440, 1.5, -1, 15), band(288, 309, .6), kit.person('alice', 150, 380, 1.5, 1, -50))
     s.path('M84 340 H296 L274 318 H106 Z', fill=WOOD, stroke=DARK, width=3)
     s.path('M102 336 H278 L264 322 H116 Z', fill='#5c4630')
     s.rect(84, 340, 212, 96, '#d9a766', DARK, 3, r=4)
@@ -116,7 +97,7 @@ def draw(lang, t, num):
     # 4: ten bundles in the belt, and two beside it
     s = Sheet(700, 480)
     lane(s, 130)
-    s.add(magnus(350, 258, 1.4, 1, belt=False), kit.person('oliver', 590, 250, 1.15, -1, -30), kit.person('alice', 130, 250, 1.15, 1, -30))
+    s.add(guest('magnus', 350, 258, 1.4, 1, belt=False), kit.person('oliver', 590, 250, 1.15, -1, -30), kit.person('alice', 130, 250, 1.15, 1, -30))
     spread(s, 26, 262, 648, 200)
     xs = [78 + 49 * i for i in range(10)]
     for x in xs:
@@ -130,13 +111,13 @@ def draw(lang, t, num):
 
     # 5: the hundred waits on the edge
     s = scene()
-    s.add(magnus(300, 214, 1.05, -1, belt=False), kit.person('oliver', 560, 218, 1, -1, -20), alice)
+    s.add(guest('magnus', 300, 214, 1.05, -1, belt=False), kit.person('oliver', 560, 218, 1, -1, -20), alice)
     counting(s, BIG, STAY, ONES, 'edge')
     s.save('05', lang, t['edge'])
 
     # 6: 426
     s = scene()
-    s.add(magnus(300, 214, 1.05, 1, belt=False), oliver, alice)
+    s.add(guest('magnus', 300, 214, 1.05, 1, belt=False), oliver, alice)
     counting(s, BIG, STAY, ONES, 'tray')
     s.save('06', lang, t['last'])
 
