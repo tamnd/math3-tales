@@ -5,7 +5,7 @@ quote: "The scissors are inside the parcel. Please cut the string carefully."
 by: "A note on a parcel"
 ---
 
-The gauge knew how much, and had no idea where to. The arrow knew where to, and had no idea how much. They lay on the two trays, each perfect in its way, and nothing happened.
+The gauge could only tell how much, and the arrow could only tell where to. They lay on the two trays, and nothing happened.
 
 The gauge shows $3x+y$ when it is given the push $(x,y)$. The arrow is $(1,2)$. The clerk had no list for the left tray and no custom for such a visit, so he took the string from the parcel and tied the gauge to the arrow. The rule for the string was his own. The gauge reads the push, and then as many copies of the arrow go out as the gauge shows.
 
@@ -24,13 +24,17 @@ So a push goes in and a push comes out. With twice the push, the gauge shows twi
 
 $$\begin{pmatrix}3\cdot1&1\cdot1\\3\cdot2&1\cdot2\end{pmatrix}=\begin{pmatrix}3&1\\6&2\end{pmatrix}$$
 
-The clerk knew this table. It has every product of a number of the gauge, $3$ or $1$, with a number of the arrow, $1$ or $2$. That is a ticket. It is only turned over, because the clerk gives the rows to the left tray, and a plate gives the rows to whatever comes out.
+The clerk knew this table. It has every product of a number of the gauge, $3$ or $1$, with a number of the arrow, $1$ or $2$. That is a ticket, with the gauge on the left tray and the arrow on the right one. It is only turned over:
+
+$$\text{ticket}\ \begin{pmatrix}3&6\\1&2\end{pmatrix}\qquad\text{plate}\ \begin{pmatrix}3&1\\6&2\end{pmatrix}$$
+
+On the ticket each row belongs to a number of the gauge. On the plate each column does.
 
 A gauge may lie on a tray, then. We know from Chapter 3 that the gauges for the pushes of a space $V$ can be added and multiplied by numbers, so they form a space of their own, the dual space $V^*$. The tray asks for no more than that. If $\alpha$ is a gauge on $V$ and $\mathbf w$ is an arrow of $W$, the pair has the ticket $\alpha\otimes\mathbf w$, and we read it as the machine that sends $\mathbf v$ to $\alpha(\mathbf v)\,\mathbf w$.
 
 Such a machine is narrow. Whatever one pushes in, the answer lies on the line through $(1,2)$. And the pushes for which the gauge shows $0$ are lost.
 
-![Figure 2. Left, the pushes: on each grey line the gauge shows one number. Right, the answers: all of them lie on one line.](figs/02-en.svg)
+![Figure 2. Left, the pushes: on each grey line the gauge shows one number. Right, the answers: all of them lie on one line. A push and its answer have the same colour.](figs/02-en.svg)
 
 ## How many ties make a machine?
 
@@ -40,11 +44,11 @@ $$\begin{pmatrix}1&4\\2&3\end{pmatrix}=\begin{pmatrix}1&0\\2&0\end{pmatrix}+\beg
 
 ![Figure 3. The machine is taken apart column by column. Each column is an arrow, and it is tied to the gauge that reads its place.](figs/03-en.svg)
 
-The same works for each plate, with one tie for each column. So in finite dimension every linear machine is a sum of ties. How well do the two worlds fit, the tickets of a gauge and an arrow here, and the machines there? The rule "tie them" is linear in each half, so the promise on the wall makes it one linear map from tickets to machines. A gauge that reads place $j$, tied to a rod $\mathbf f_i$, gives the plate with a single $1$ in row $i$ and column $j$. These tickets are a basis on the one side, those plates are a basis on the other. So the match is exact: each machine from $V$ to $W$ has one ticket in $V^*\otimes W$, and each ticket is one machine.
+The same works for each plate, with one tie for each column. So in finite dimension every linear machine is a sum of ties. How well do the two worlds fit, the tickets of a gauge and an arrow here, and the machines there? The rule "tie them" is linear in each half, so the promise on the wall makes it one linear map from tickets to machines. Let $\mathbf f_i$ be a vector of the basis of $W$. In the Works such a vector is called a rod, because one measures with it. A gauge that reads place $j$, tied to the rod $\mathbf f_i$, gives the plate with a single $1$ in row $i$ and column $j$. These tickets are a basis on the one side, those plates are a basis on the other. So the match is exact: each machine from $V$ to $W$ has one ticket in $V^*\otimes W$, and each ticket is one machine.
 
-Often one can do with fewer ties than columns. By tale 11.3 the least number is the rank of the table, and this is the rank of the machine. That can save a lot of paper. A plate of size $40$ has $1600$ entries. If its rank is only $3$, then three gauges and three arrows say the same with $3\cdot(40+40)=240$ numbers. The singular value decomposition of A1, Chapter 13, is a sum of this kind for real plates. It uses the least possible number of ties, and its arrows stand at right angles to each other.
+Often one can do with fewer ties than columns. By tale 11.3 the least number is the rank of the table, and this is the rank of the machine. That can save a lot of paper. A plate of size $40$ has $1600$ entries. If its rank is only $3$, then three gauges and three arrows say the same with $3\cdot(40+40)=240$ numbers. The singular value decomposition in our volume A1, Chapter 13, is a sum of this kind for real plates. It uses the least possible number of ties, and its arrows stand at right angles to each other.
 
-But the shelves must not be endless. Take the machine that changes nothing, on the space of all polynomials. Whatever a sum of five ties sends out is a combination of five polynomials. The machine that changes nothing has to send out $1,x,x^2,x^3,x^4$ and $x^5$, which are six independent ones. Five ties are too few, and any other finite number fails in the same way. On endless shelves only the machines of finite rank have a ticket.
+On endless shelves one has to take care. Take the machine that changes nothing, on the space of all polynomials. Whatever a sum of five ties sends out is a combination of five polynomials. The machine that changes nothing has to send out $1,x,x^2,x^3,x^4$ and $x^5$, which are six independent ones. Five ties are too few, and any other finite number fails in the same way. So if the shelves of $V$ and of $W$ are both endless, only the machines of finite rank have a ticket. If one of the two is finite, every machine has one.
 
 ::: {.verse}
 **How Long and Which Way**
@@ -52,12 +56,12 @@ But the shelves must not be endless. Take the machine that changes nothing, on t
 | One knew the way, but not how long.
 |     One knew how long, but not the way.
 | A bit of string, not very strong,
-|     Has made them one machine today.
+|     Now holds the two, and there they stay.
 |
-| You push, and one begins to count.
-|     The other takes the road it knows,
-| Exactly by the told amount,
-|     And if the count is nought, none goes.
+| You push. The gauge calls out a three:
+|     Three times the arrow makes its run.
+| It calls a nought, and quietly
+|     The arrow sits and sends out none.
 :::
 
 ## The gauge reads its own arrow
@@ -70,7 +74,7 @@ On the plate the $5$ is not far to seek. The products $3\cdot1$ and $1\cdot2$ st
 
 ![Figure 4. The string is bent round to a ring. No push goes in and none comes out, and what is left is a number.](figs/04-en.svg)
 
-And now something can be seen that had to be calculated in A1. Nobody needs rods in order to let a gauge read an arrow. So the trace cannot depend on the rods. Let us measure with the rods $(1,0)$ and $(1,1)$ in place of the old ones. The machine sends the first to $(3,6)=-3\,(1,0)+6\,(1,1)$ and the second to $(4,8)=-4\,(1,0)+8\,(1,1)$. All four entries of the plate are new, and the diagonal is not:
+And now something can be seen that volume A1 had to calculate. Nobody needs rods in order to let a gauge read an arrow. So the trace cannot depend on the rods. Let us measure with the rods $(1,0)$ and $(1,1)$ in place of the old ones. The machine sends the first to $(3,6)=-3\,(1,0)+6\,(1,1)$ and the second to $(4,8)=-4\,(1,0)+8\,(1,1)$. All four entries of the plate are new, and the diagonal is not:
 
 $$\begin{pmatrix}3&1\\6&2\end{pmatrix}\ \longrightarrow\ \begin{pmatrix}-3&-4\\6&8\end{pmatrix}\qquad 3+2=-3+8=5$$
 
@@ -86,7 +90,7 @@ $$\begin{pmatrix}1&1\\-1&-1\end{pmatrix}\begin{pmatrix}3&1\\6&2\end{pmatrix}=3\c
 
 ![Figure 5. Two machines, one after the other. The gauge of the second reads the arrow of the first, and only a number stays in the middle.](figs/05-en.svg)
 
-That is why plates are multiplied as they are. Cut the second plate into rows and the first one into columns. Each row is a gauge, each column is an arrow, and in the middle each of these gauges reads each of these arrows. "Row times column" is a contraction.
+That is why plates are multiplied as they are. The second machine has the plate on the left, and the first machine has the plate on the right. Cut the left plate into rows and the right one into columns. Each row is a gauge, each column is an arrow, and in the middle each of these gauges reads each of these arrows. The row $(1,1)$ reads $3+6=9$ from the column $(3,6)$, and $9$ stands in the upper left corner of the product. "Row times column" is a contraction.
 
 ## Euclid and the ring
 
@@ -105,7 +109,7 @@ Euclid the cat had been looking at the string for some time. The clerk threaded 
 
 In the first ring $A$ reads the arrow of $B$, $B$ reads that of $C$, and $C$ reads that of $A$. In the second, $B$ reads the arrow of $A$, and there it finds a $1$. But $A$ now reads $(1,0)$ from $C$, and its gauge $y$ shows $0$. A ring may be turned, but one may not change its order. Two beads have only one order on a ring. With three beads there are two.
 
-![Figure 6. Turning the ring changes nothing. The other order is another ring.](figs/06-en.svg)
+![Figure 6. The number between two beads is what the gauge of the one reads from the arrow of the next, going with the clock.](figs/06-en.svg)
 
 ## The road so far
 

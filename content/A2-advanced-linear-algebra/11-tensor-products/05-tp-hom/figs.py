@@ -23,14 +23,14 @@ TEXT = {
     'vi': dict(
         push='cú đẩy', out='đi ra', copies='{} bản sao của', shows='đồng hồ chỉ', pushes='các cú đẩy', answers='các kết quả', gauge='đồng hồ', arrow='mũi tên',
         first='số thứ nhất', second='số thứ hai', tied='buộc vào', trace='vết', first_machine='máy thứ nhất', second_machine='máy thứ hai',
-        middle='đồng hồ ở giữa đọc được 1 + 2 = 3', left='còn lại', turned='đã xoay', other='xâu theo thứ tự khác', start='tấm biển',
+        middle='đồng hồ ở giữa đo được 1 + 2 = 3', left='còn lại', turned='đã xoay', other='xâu theo thứ tự khác', start='tấm biển',
         road=[('Đồng hồ và mũi tên', 'bao nhiêu, về đâu'), ('Một lần buộc', 'tấm biển hạng 1'), ('Tổng các cặp buộc', 'tấm biển nào cũng được'),
-              ('Đọc chính mình', 'vết, 3 + 2 = 5'), ('Đồng hồ ở giữa', 'hai máy nối tiếp'), ('Cái vòng', 'xoay được, giữ thứ tự')],
+              ('Đo mũi tên của mình', 'vết, 3 + 2 = 5'), ('Đồng hồ ở giữa', 'hai máy nối tiếp'), ('Cái vòng', 'xoay được, giữ thứ tự')],
         titles=['Cú đẩy (1; 1) đi vào đồng hồ đang chỉ 4, sợi dây dẫn tới mũi tên (1; 2), và (4; 8) đi ra',
                 'Hai mặt phẳng có trục ghi số. Bên trái là bốn cú đẩy trên các đường xám, bên phải là kết quả trên một đường thẳng qua gốc',
                 'Tấm biển có hai hàng 1, 4 và 2, 3 là tổng của hai tấm biển, mỗi tấm có một cột, kèm đồng hồ và mũi tên',
                 'Đồng hồ và mũi tên có sợi dây khép thành vòng, và đường chéo 3 + 2 = 5 của tấm biển',
-                'Hai cỗ máy trên một sợi dây. Đồng hồ thứ hai đọc được 3 từ mũi tên thứ nhất',
+                'Hai cỗ máy trên một sợi dây. Đồng hồ thứ hai đo được 3 từ mũi tên thứ nhất',
                 'Ba cái vòng, mỗi vòng ba hạt, và một con mèo đen. Hai vòng đầu có vết 1, vòng thứ ba có vết 0',
                 'Con đường của truyện trong sáu ô'])}
 
@@ -100,6 +100,10 @@ def planes(t, num):
         s.line(*p(*pts[0]), *p(*pts[1]), GREY, 1.6)
         q = p(*pts[1])
         s.text(q[0] + 4, q[1] + 22, n, GREY, size=15, bold=True)
+    s.text(p(1, 0)[0] - 12, 370, t['shows'], GREY, 'end', 15)
+    q = p(0, 2)
+    s.rect(q[0] - 21, q[1] - 7, 14, 16, '#fff', None)
+    s.text(q[0] - 10, q[1] + 5, 2, GREY, at='end', size=14)
     for v, colour in places.items():
         q = p(*v)
         s.dot(*q, colour, 6.5)
