@@ -74,9 +74,9 @@ Dò nốt hai tổng kia, ta có một chứng minh cho mọi tấm biển cỡ 
 | Lại bớt một phép nhân.
 |
 | Ông giữ quầy viết vội,
-| Bảy dòng là vừa xong.
+| Bảy dòng là vừa đầy.
 | Cậu giúp việc cặm cụi
-| Cộng, trừ đến đỏ lòng.
+| Cộng, trừ đến mỏi tay.
 :::
 
 ## Những tấm biển ghép từ tấm biển

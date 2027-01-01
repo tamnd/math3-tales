@@ -5,7 +5,7 @@ quote: "My wife's watch is slow and mine is fast. Together we are punctual twice
 by: "A man in a railway carriage"
 ---
 
-The clerk unpacked the two hands, laid one on each tray, and waited politely for them to begin. In the end he fetched the squared paper himself. A hand has no list in it, as a bag has. But it has a plate, and the plates were in the parcels.
+The clerk unpacked the two hands, laid one on each tray, and waited politely for them to begin. In the end he fetched the squared paper himself. Unlike a bag, a hand has no list in it. But it has a plate, and the plates were in the parcels.
 
 $$A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\qquad B=\begin{pmatrix}0&-1\\1&-1\end{pmatrix}$$
 
