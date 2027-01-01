@@ -55,6 +55,20 @@ def insert(x):
     return tuple(y.values())
 
 
+def through(n, limit):
+    """The bottom card of n cards: with i cards below it, i + 1 of n places lie below it. The first number of shuffles after which the chance that it is not yet pushed in itself is below the limit."""
+    chance, k = [1.0] + [0.0] * n, 0
+    while 1 - chance[n] >= limit:
+        up = [p * (i + 1) / n for i, p in enumerate(chance[:n])]
+        chance = [(chance[i] - up[i] if i < n else chance[n]) + (up[i - 1] if i else 0) for i in range(n + 1)]
+        k += 1
+    return k
+
+
+def mean_through(n):
+    return n * sum(F(1, i) for i in range(1, n + 1))
+
+
 MOTHS = walk(lambda v: push(P, v), (F(1), F(0)), 40)
 RING8, RING16 = walk(lazy, one(8), 60), walk(lazy, one(16), 120)
 CARDS = walk(insert, one(6), 6)
@@ -103,7 +117,17 @@ if __name__ == '__main__':
         [1, 0, 0, 0, 0, 0], [1, 0, 1, 1, 0, 0], [2, 1, 2, 2, 1, 1], [5, 4, 5, 5, 4, 4], [14, 13, 14, 14, 13, 13]]
     assert [astray(v, level(6)) for v in CARDS[:5]] == [F(5, 6), F(1, 2), F(1, 6), F(1, 18), F(1, 54)]
     assert insert(tuple(map(F, (1, -1, 1, 1, -1, -1)))) == tuple(F(s, 3) for s in (1, -1, 1, 1, -1, -1))
-    assert len(str(factorial(52))) == 68 and F(50, 52) == 1 - F(2, 52)
+    # the pack: the bottom card comes up, on average after 236 shuffles
+    assert round(float(mean_through(52))) == 236 and through(52, .01) == 441 and round(float(mean_through(10))) == 29
+    assert factorial(3) == len(ORDERS) and F(50, 52) == 1 - F(1, 26)
+    # for three cards the share astray is never more than the chance that the bottom card is not yet through
+    for k in range(1, 7):
+        assert through(3, float(astray(CARDS[k], level(6))) - 1e-12) > k
+    # steps of the size of one over the gap
+    assert round(.9 ** 10, 2) == .35 and round(.99 ** 100, 2) == round(exp(-1), 2) == .37
+    wave = (1, .707, 0, -.707, -1, -.707, 0, .707)
+    assert all(abs((wave[j - 1] + wave[(j + 1) % 8]) / 2 - .707 * wave[j]) < 1e-3 for j in range(8))
+    assert P[1][0] * 10 == 1 == P[0][1] * 5
     # the eigenvalues of the shuffle for four cards: the traces of the powers fit 1, (1/2) six times, (1/4) eight times and 0 nine times
     four = [''.join(s) for s in permutations('ABCD')]
     m = {s: {} for s in four}

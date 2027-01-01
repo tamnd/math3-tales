@@ -7,26 +7,26 @@ from sums import CARDS, MOTHS, ORDERS, RING8, RING16, astray, busy, level, one, 
 TEXT = {
     'en': dict(
         halls=('left hall', 'right hall'), share='share on the left', nights='nights', steady='two thirds', lamps='lamps', astray='share astray', beats='beats', after='after {} beats', shuffles=('no shuffle', 'one shuffle', 'two shuffles', 'three shuffles'),
-        road=[('Two halls', 'moths fly each night'), ('What is too much', '0.7 of it stays each night'), ('The gap', 'how far from 1'),
-              ('Two rings', 'double ring, fourfold wait'), ('A little rest', 'a swinging chain settles'), ('Three cards', 'six orders, one sixth each')],
+        road=[('Two halls', 'moths fly each night'), ('The share astray', '0.7 of it stays each night'), ('The gap', 'how far from 1'),
+              ('Two rings', 'double ring, fourfold wait'), ('A little rest', 'a swinging chain settles'), ('A pack of cards', 'the bottom card comes up')],
         titles=['Two rooms with arrows: 0.9 stays on the left, 0.1 flies right, 0.2 flies left, 0.8 stays on the right',
                 'Bars for the nights 0 to 8 that sink from 1 to two thirds. The part above two thirds is orange',
                 'A ring of 8 dots of nearly equal size and a ring of 16 dots that are large at the top and tiny at the bottom',
                 'Two falling lines on a scale of tenths over the beats. The line for 8 lamps reaches one hundredth at beat 26, the line for 16 lamps at beat 107',
                 'Two rings of 8 lamps. After 10 beats only the even lamps have moths, after 11 beats only the odd lamps',
                 'Four small bar charts for the six orders of A, B and C. The bars come nearer to one sixth',
-                'Six steps: two halls, what is too much, the gap, two rings, a little rest, three cards']),
+                'Six steps: two halls, the share astray, the gap, two rings, a little rest, a pack of cards']),
     'vi': dict(
         halls=('phòng trái', 'phòng phải'), share='tỉ lệ ở phòng trái', nights='đêm', steady='hai phần ba', lamps='đèn', astray='phần lạc chỗ', beats='nhịp', after='sau {} nhịp', shuffles=('chưa xáo', 'xáo một lần', 'xáo hai lần', 'xáo ba lần'),
-        road=[('Hai phòng', 'bướm bay mỗi đêm'), ('Phần thừa', 'mỗi đêm còn lại 0,7'), ('Khoảng hở', 'cách số 1 bao xa'),
-              ('Hai vòng đèn', 'dài gấp 2, lâu gấp 4'), ('Nghỉ một chút', 'xích luân phiên lắng lại'), ('Ba lá bài', 'sáu thứ tự, đều một phần 6')],
+        road=[('Hai phòng', 'bướm bay mỗi đêm'), ('Phần lạc chỗ', 'mỗi đêm còn lại 0,7'), ('Khe phổ', 'cách số 1 bao xa'),
+              ('Hai vòng đèn', 'dài gấp 2, lâu gấp 4'), ('Nghỉ một chút', 'xích luân phiên lắng lại'), ('Cỗ bài', 'lá dưới cùng lên đến nơi')],
         titles=['Hai phòng với các mũi tên: 0,9 ở lại bên trái, 0,1 bay sang phải, 0,2 bay sang trái, 0,8 ở lại bên phải',
                 'Các cột cho đêm 0 đến đêm 8, thấp dần từ 1 xuống hai phần ba. Phần phía trên mức hai phần ba có màu cam',
                 'Một vòng 8 chấm gần như to bằng nhau và một vòng 16 chấm, to ở trên và rất nhỏ ở dưới',
                 'Hai đường đi xuống theo số nhịp, trên thang đo theo phần mười. Đường của 8 đèn tới một phần trăm ở nhịp 26, đường của 16 đèn ở nhịp 107',
                 'Hai vòng 8 ngọn đèn. Sau 10 nhịp chỉ các đèn số chẵn có bướm, sau 11 nhịp chỉ các đèn số lẻ có bướm',
                 'Bốn biểu đồ cột nhỏ cho sáu thứ tự của A, B và C. Các cột tiến dần đến một phần sáu',
-                'Sáu bước: hai phòng, phần thừa, khoảng hở, hai vòng đèn, nghỉ một chút, ba lá bài']),
+                'Sáu bước: hai phòng, phần lạc chỗ, khe phổ, hai vòng đèn, nghỉ một chút, cỗ bài']),
 }
 
 
@@ -39,11 +39,11 @@ def moth(s, x, y, k, colour):
 
 def halls(t, num):
     s = Sheet(700, 245)
-    for x, name, many in ((130, t['halls'][0], 8), (430, t['halls'][1], 4)):
+    for x, name, many in ((130, t['halls'][0], 10), (430, t['halls'][1], 5)):
         s.rect(x, 90, 140, 110, SAND, GREY, r=8)
         s.text(x + 70, 226, name, size=16, bold=True)
         for i in range(many):
-            moth(s, x + 28 + 28 * (i % 4), 124 + 46 * (i // 4) + 8 * (i % 2), 1, BLUE)
+            moth(s, x + 21 + 24.5 * (i % 5), 124 + 46 * (i // 5) + 8 * (i % 2), .85, GREY)
     for y, x1, x2, v, up in ((118, 282, 418, .1, -12), (172, 418, 282, .2, 24)):
         s.arrow(x1, y, x2, y, ORANGE, 3)
         s.text(350, y + up, num(v), size=18, bold=True)
