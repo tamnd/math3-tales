@@ -120,7 +120,7 @@ At the end, lay a long string round all the things. Say the last word once more,
 
 > Give each thing one word, and leave nothing out. Then the last word tells how many things there are. You can start where you like.
 
-This is the **number** of things. The number of boats is 6.
+How many there are is called the **number** of things. The number of boats is 6.
 
 ## Think about it
 
@@ -134,14 +134,14 @@ This is the **number** of things. The number of boats is 6.
 
 ## For the grown-up
 
-**The idea.** A count gives one word to each thing, and the last word belongs to the whole group. The order does not matter, because the same things use up the same words. Later your child will count on from a group without counting it again, and add in any order. Both rest on this.
+**The idea.** A count gives one word to each thing, and the last word belongs to the whole group. The order does not matter, because the same things use up the same words. Later your child will count on from a group without counting it again, and add in any order. Both rest on this. There is one trap in our words. "The sixth boat" is one boat, and another one as soon as you start at the other end. "Six boats" are the whole row.
 
 **If it goes wrong.** Ask "How many are there?" after the count. Some children count again from one, and some point at the last thing and say "This one is six". Do not correct it. Ask: "And if you start over there?" If a boat gets two words, ask: "Has this one got a word already?"
 
-**Tomorrow.** Count the steps to the front door on the way out, and count them again on the way back. Ask before the second count what the last word will be.
+**Tomorrow.** Count the stairs in front of your door on the way out, and count them again on the way back. Ask before the second count what the last word will be.
 
 ## History notes
 
-**You can count with your nose.** In the mountains of New Guinea live the Oksapmin. In their old way of counting, each number has the name of a part of the body. A count starts at one thumb. It goes over the fingers, up the arm and over the face, and down to the little finger of the other hand. That makes 27 places. Number 14 is the nose. So if a count of pigs ends at the nose, there are 14 pigs, and not one of them is a nose. You may start at the left hand or at the right hand. The middle is the nose both times.
+**You can count with your nose.** In the mountains of New Guinea live the Oksapmin. In their old way of counting, each number has the name of a part of the body. A count starts at one thumb. It goes over the fingers, up the arm and over the face, and down to the little finger of the other hand. That makes 27 places. Number 14 is the nose. So if a count of pigs ends at the nose, there are 14 pigs, and not one of them is a nose.
 
 *Source: Geoffrey B. Saxe, University of California, Berkeley, "Oksapmin Counting System", culturecognition.com, opened on 1 January 2027.*
