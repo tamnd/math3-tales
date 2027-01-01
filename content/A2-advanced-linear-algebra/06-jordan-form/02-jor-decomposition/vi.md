@@ -40,7 +40,7 @@ Một mặt phẳng và một đường thẳng, trong không gian ba chiều! A
 
 Oliver có lời giải thích. Sau mỗi cửa, cậu chỉ đếm những mũi tên giữ nguyên hướng, và được hai đường, đường của $(1;\ 1;\ 0)$ và đường của $(1;\ 1;\ 1)$. Hai đường thì sinh ra nhiều nhất là một mặt phẳng. Không gian có ba chiều, vậy thiếu một đường, vậy phải có cánh cửa thứ ba. Cậu gõ dọc bức tường cho đến khi nghe tiếng rỗng, và quả thật sau lớp giấy dán có một cánh cửa. Cửa ấy mở vào tủ đựng chổi.
 
-Hướng thứ ba vẫn nằm sau cửa $2$ từ đầu đến giờ. Đó là $(0;\ 1;\ 0)$. Mũi tên này không giữ nguyên hướng nên Oliver không đếm. Nhưng chỉ cần thêm một lần cân nữa là nó cũng mất. Nếu đếm tất cả những gì sớm muộn sẽ mất, hai căn phòng có $2+1=3$ chiều, và chẳng thiếu gì cả.
+Hướng thứ ba vẫn nằm sau cửa $2$ từ đầu đến giờ. Đó là $(0;\ 1;\ 0)$. Mũi tên này không giữ nguyên hướng nên Oliver không đếm. Nhưng chỉ cần thêm một lần cân nữa là cũng mất. Nếu đếm tất cả những gì sớm muộn sẽ mất, hai căn phòng có $2+1=3$ chiều, và chẳng thiếu gì cả.
 
 Hành lang thì vẫn chưa dọn được, vì $(1;\ 2;\ 1)$ vẫn không thuộc về cửa nào. Alice ngồi xuống cạnh gói hàng và ngắm sợi dây buộc. Người đưa thư chỉ được giao gói nguyên vẹn. Nhưng ai bảo gói hàng thì phải nguyên vẹn mãi?
 
