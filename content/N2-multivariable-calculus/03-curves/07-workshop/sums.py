@@ -3,7 +3,6 @@ from fractions import Fraction as F
 from itertools import product
 from math import cos, hypot, isclose, pi, sin, sqrt
 
-
 MEADOW = (30, 40)  # metres up in 100 metres to the east, and to the north
 
 

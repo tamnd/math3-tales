@@ -157,6 +157,6 @@ It was late when they looked out of the window, and there was no mule in it. Per
 
 Barsev put on his boots. He starts each step from where he is, and on a path that had always been enough. A path goes on or it goes back, and at each place it has one slope. Now he stood in the middle of a meadow and looked round. Up there, to the north, it was steep. To the south it went down. To the north-west he could go almost level.
 
-![Figure 6. One place on the meadow and eight directions. The numbers say how many metres one would climb in 100 metres on the map, if the meadow went on as it does here.](figs/06-en.svg)
+![Figure 6. One place on the meadow and eight directions. The numbers say how many metres one would climb in 100 metres on the map, if the meadow went on as it does here. Along the pale stripes one stays level.](figs/06-en.svg)
 
 Oliver wanted to paint a sign for the meadow. He had the board, the brush and the word SLOPE, and then he held the brush in the air, because he did not know which number comes after it. What is the slope of a mountain on which one may go in every direction?

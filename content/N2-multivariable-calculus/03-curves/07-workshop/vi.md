@@ -155,6 +155,6 @@ Lúc họ nhìn ra cửa sổ thì đêm đã khuya, và trong khung cửa chẳ
 
 Bác Barsev xỏ giày. Bước nào bác cũng bắt đầu từ chỗ mình đang đứng, và trên đường mòn thì như thế lúc nào cũng đủ. Đường mòn chỉ có đi tới hoặc đi lui, và ở mỗi chỗ nó có một độ dốc. Giờ bác đứng giữa bãi cỏ mà nhìn quanh. Phía bắc thì dốc ngược lên. Phía nam thì đổ xuống. Còn đi về phía tây bắc thì gần như bằng phẳng.
 
-![Hình 6. Một chỗ trên bãi cỏ và tám hướng. Con số cho biết nếu bãi cỏ cứ tiếp tục như ở đây thì đi 100 mét trên bản đồ sẽ lên cao bao nhiêu mét.](figs/06-vi.svg)
+![Hình 6. Một chỗ trên bãi cỏ và tám hướng. Con số cho biết nếu bãi cỏ cứ tiếp tục như ở đây thì đi 100 mét trên bản đồ sẽ lên cao bao nhiêu mét. Đi dọc theo các vệt nhạt thì không lên cũng không xuống.](figs/06-vi.svg)
 
 Oliver muốn sơn một tấm biển cho bãi cỏ. Cậu có tấm ván, có chổi sơn, có hai chữ ĐỘ DỐC, rồi cậu giơ chổi giữa không trung, vì không biết sau hai chữ ấy phải viết số nào. Một ngọn núi mà ta muốn đi về hướng nào cũng được thì có độ dốc là bao nhiêu?

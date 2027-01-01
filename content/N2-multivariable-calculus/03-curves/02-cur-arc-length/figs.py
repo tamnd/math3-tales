@@ -13,7 +13,7 @@ TEXT = {
                        'The speed of the nail and the boards under it', 'Three pieces of a path in shorter and shorter time', 'The path t sin(1/t) between two lines',
                        'The road of the section']),
     'vi': dict(wall='tường', nail='đinh', wide='6,28 m', high='2 m', pieces=['1 đoạn', '2 đoạn', '4 đoạn', '8 đoạn'], metre='m', speed='tốc độ',
-               time='góc quay t', dt='Δt', area='diện tích 8', halves=['thời gian dài', 'một nửa thời gian', 'một phần tư thời gian'], middle='đường giữa', boards='hai thanh gỗ',
+               time='góc t', dt='Δt', area='diện tích 8', halves=['thời gian dài', 'một nửa thời gian', 'một phần tư thời gian'], middle='đường giữa', boards='hai thanh gỗ',
                near='không đủ chỗ cho phần còn lại',
                steps=[('dây kéo thẳng', 'không bao giờ quá dài'), ('số nhỏ nhất', 'không dây nào vượt qua'), ('cộng tốc độ', 'vẫn con số ấy')],
                titles=['Bánh xe, hình vòm trên tường và sợi chỉ trên ba cái đinh', 'Hình vòm với 1, 2, 4 và 8 đoạn dây thẳng',

@@ -17,7 +17,7 @@ TEXT = {
                hand='kim phút', quick='bọ nhanh', back='bọ ngược chiều', start='bắt đầu', rounds=['một vòng mỗi giờ', 'hai vòng mỗi giờ', 'một vòng, đi ngược'],
                trips=['nửa giờ', '1/10 giờ', '1/100 giờ'], velocity='vận tốc', one='lúc 1:00', three='lúc 3:00', post='cọc', rope='dây dài 5',
                stop='2:00: mũi tên 0', tipped='con đường có gai',
-               steps=[('mỗi lúc một vị trí', 'các vết phấn'), ('những chuyến ngắn dần', 'phần thêm chia thời gian'), ('vận tốc', 'hướng và tốc độ')],
+               steps=[('mỗi lúc một vị trí', 'các vết phấn'), ('chuyến đi ngắn dần', 'phần thêm chia thời gian'), ('vận tốc', 'hướng và tốc độ')],
                titles=['Đường đi của con la, không có giờ và có giờ', 'Ba chuyến đi quanh một đường tròn', 'Những chuyến ngắn từ một giờ và vận tốc',
                        'Hai mũi tên ở tảng đá cao', 'Sợi dây và vận tốc vuông góc với nó', 'Con đường có gai và các mũi tên', 'Con đường của bài']),
 }

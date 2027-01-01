@@ -5,13 +5,13 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
 from sums import MEADOW, arch, walked
 
 TEXT = {
-    'en': dict(ruler='along the ruler: 31.4 cm', arch='over the arch: 40 cm', strings='blue strings: 39.1 cm', lid='lid of 10 cm', high='18.8 cm', once='once round: 25.1 cm', long='31.4 cm', one='one way round', other='the other way round',
-               cut='cut away: 72°', hole='6.25', left='288° are left', pulled='pulled up', start='start', bend='bend number', metres='metres', here='here',
+    'en': dict(ruler='along the ruler: 31.4 cm', arch='over the arch: 40 cm', strings=['blue strings:', '39.1 cm'], lid='lid of 10 cm', high='18.8 cm', once='once round: 25.1 cm', long='31.4 cm', one='one way round', other='the other way round',
+               cut='cut away: 72°', hole='6.25 cm', left='288° are left', pulled='pulled up', start='start', bend='bend number', metres='metres', here='here',
                pieces=['L, bend number 1', 'S, bend number 0', 'R, bend number −1'], winds=['E', 'NE', 'N', 'NW', 'W', 'SW', 'S', 'SE'],
                titles=['A lid rolls along a ruler, and the dot on its rim draws an arch', 'A paper triangle wound round a bottle makes stairs', 'A flat ring, cut open and pulled up, becomes stairs of cardboard',
                        'The road L, S, L, R and its bend numbers', 'The three pieces from which the road is made', 'Eight directions from one place on a meadow']),
-    'vi': dict(ruler='dọc theo thước: 31,4 cm', arch='theo mái vòm: 40 cm', strings='dây màu lam: 39,1 cm', lid='nắp rộng 10 cm', high='18,8 cm', once='một vòng quanh chai: 25,1 cm', long='31,4 cm', one='quấn chiều này', other='quấn chiều kia',
-               cut='cắt bỏ 72°', hole='6,25', left='còn lại 288°', pulled='kéo lên', start='xuất phát', bend='số cong', metres='mét', here='chỗ này',
+    'vi': dict(ruler='dọc theo thước: 31,4 cm', arch='theo mái vòm: 40 cm', strings=['dây màu lam:', '39,1 cm'], lid='nắp rộng 10 cm', high='18,8 cm', once='một vòng quanh chai: 25,1 cm', long='31,4 cm', one='quấn chiều này', other='quấn chiều kia',
+               cut='cắt bỏ 72°', hole='6,25 cm', left='còn lại 288°', pulled='kéo lên', start='xuất phát', bend='số cong', metres='mét', here='chỗ này',
                pieces=['L, số cong 1', 'S, số cong 0', 'R, số cong −1'], winds=['Đ', 'ĐB', 'B', 'TB', 'T', 'TN', 'N', 'ĐN'],
                titles=['Cái nắp lăn dọc theo thước, và cái chấm trên vành vẽ ra mái vòm', 'Tam giác giấy quấn quanh chai thành cầu thang', 'Cái vành phẳng, cắt đứt rồi kéo lên, thành cầu thang bằng bìa',
                        'Con đường L, S, L, R và các số cong của nó', 'Ba mẩu làm nên con đường', 'Tám hướng đi từ một chỗ trên bãi cỏ']),
@@ -34,23 +34,25 @@ def lid(t, num):
     for a in marks:
         s.dot(*a, INK, 6)
     s.text(350, 82, t['arch'], ORANGE, bold=True)
-    s.text(350, 244, t['strings'], BLUE, size=15)
+    for k, words in enumerate(t['strings']):
+        s.text(350, 212 + 20 * k, words, BLUE, size=15)
     s.text(350, 281, t['ruler'], size=15)
     s.text(122, 100, t['lid'], size=15)
     return s
 
 
-def bottle(s, x0, y0, u, high, hand=1):
+def bottle(s, x0, y0, u, high, hand=1, tilt=TILT):
     """A bottle of radius 4; returns the function that puts a place (angle, distance, height) on the page. hand = -1 is the mirror image."""
     half, top = R * u, y0 - high * u
     s.rect(x0 - half, top, 2 * half, y0 - top, SAND)
-    s.ring(x0, y0, half, half * TILT, GREY, 1.3, '')
-    s.rect(x0 - half + 1, y0 - half * TILT - 2, 2 * half - 2, half * TILT + 1, SAND)
+    foot = [(x0 - half * cos(k * pi / 30), y0 + half * tilt * sin(k * pi / 30)) for k in range(31)]
+    s.poly(foot, SAND, SAND, 1, closed=True)
+    s.curve(foot, GREY, 1.3)
     for side in (-1, 1):
         s.line(x0 + side * half, top, x0 + side * half, y0, GREY, 1.3)
         s.curve([(x0 + side * half, top), (x0 + side * half * .9, top - 14), (x0 + side * 12, top - 26), (x0 + side * 12, top - 52)], GREY, 1.3)
     s.ring(x0, top - 52, 12, 4, GREY, 1.3, '')
-    return lambda a, far, z: (x0 + hand * u * far * cos(a), y0 - u * z - TILT * u * far * sin(a))
+    return lambda a, far, z: (x0 + hand * u * far * cos(a), y0 - u * z - tilt * u * far * sin(a))
 
 
 def triangle(t, num):
@@ -59,7 +61,7 @@ def triangle(t, num):
     p = Plane(40, 300, u)
     s.poly([p(0, 0), p(8 * pi, 0), p(8 * pi, 6 * pi)], PALE, GREY, 1.3, closed=True)
     s.line(*p(0, 0), *p(8 * pi, 6 * pi), ORANGE, 4)
-    s.poly([p(8 * pi - 1.3, 0), p(8 * pi - 1.3, 1.3), p(8 * pi, 1.3)], 'none', GREY, 1.3)
+    s.curve([p(8 * pi - 1.3, 0), p(8 * pi - 1.3, 1.3), p(8 * pi, 1.3)], GREY, 1.3)
     s.text(p(4 * pi, 0)[0], 326, t['once'], size=15)
     s.text(p(8 * pi, 0)[0] + 8, p(0, 3 * pi)[1], t['high'], at='start', size=15)
     s.text(p(4 * pi, 0)[0] - 10, p(0, 3 * pi)[1] - 20, t['long'], ORANGE, at='end', bold=True)
@@ -93,16 +95,16 @@ def ring(t, num):
     s.line(*p(0, 0), *at(part * .6, 6.25), GREY, 1.2, '5 4')
     s.dot(*p(0, 0), GREY, 4)
     x, y = at(part * .6, 3.1)
-    s.text(x + 4, y - 12, t['hole'], size=16)
-    s.text(175, 182 + 3.6 * u, t['cut'], size=15)
+    s.text(x + 10, y - 2, t['hole'], at='start', size=15)
+    s.text(175, 182 + 5.2 * u, t['cut'], size=15)
     s.text(175, 345, t['left'], bold=True)
-    v = 13.5
-    x0, y0 = 520, 330
-    half, high = R * v, 6 * pi + 1.6
-    q = lambda a, far, z: (x0 + v * far * cos(a), y0 - v * z - TILT * v * far * sin(a))
+    v, tilt = 12.5, .5
+    x0, y0 = 500, 325
+    half, high = R * v, 6 * pi + .8
+    q = lambda a, far, z: (x0 + v * far * cos(a), y0 - v * z - tilt * v * far * sin(a))
     strip = lambda lo, hi: [q(k * pi / 40 - pi / 2, R, C * k * pi / 40) for k in range(lo, hi + 1)] + [q(k * pi / 40 - pi / 2, R + 1, C * k * pi / 40) for k in range(hi, lo - 1, -1)]
     s.poly(strip(20, 60), PALE, GREY, 1.3, closed=True)
-    bottle(s, x0, y0, v, high)
+    bottle(s, x0, y0, v, high, tilt=tilt)
     for lo, hi in ((0, 20), (60, 80)):
         s.poly(strip(lo, hi), PALE, GREY, 1.3, closed=True)
         s.curve([q(k * pi / 40 - pi / 2, R, C * k * pi / 40) for k in range(lo, hi + 1)], ORANGE, 4)
@@ -126,12 +128,14 @@ def road(t, num):
     p = Plane(190, 350, 64)
     grid(s, p, -2, 2, 0, 5)
     names = 'LSLR'
+    colours = {'L': ORANGE, 'S': INK, 'R': BLUE}
     for n, name in enumerate(names):
         places = walked(names[:n + 1])[0][-41:]
-        s.curve([p(*a) for a in places], ORANGE if n % 2 == 0 else BLUE, 5)
+        s.curve([p(*a) for a in places], colours[name], 5)
         x, y = p(*places[20])
         s.text(x + (22 if n < 2 else 20 if n == 2 else -20), y + (16 if n == 0 else 5 if n == 1 else -8 if n == 2 else 18), name, size=18, bold=True)
-        s.dot(*p(*places[-1]), INK, 5)
+    for n in range(1, 5):
+        s.dot(*p(*walked(names[:n])[0][-1]), INK, 6)
     s.dot(*p(0, 0), INK, 7)
     s.text(p(0, 0)[0] - 12, p(0, 0)[1] + 24, t['start'], size=15)
     end = p(-1, 2 + pi / 2 + 1)
@@ -143,13 +147,13 @@ def road(t, num):
         s.text(c(0, v)[0] - 8, c(0, v)[1] + 5, num(v, 0), at='end', size=15)
     for n, (name, v) in enumerate(zip(names, (1, 0, 1, -1), strict=True)):
         a, b = n * pi / 2, (n + 1) * pi / 2
-        s.line(*c(a, v), *c(b, v), ORANGE if n % 2 == 0 else BLUE, 5)
+        s.line(*c(a, v), *c(b, v), colours[name], 5)
         if n:
             s.line(*c(a, -1.2), *c(a, 1.2), GREY, 1, '3 4')
         s.text(c((a + b) / 2, 0)[0], c(0, v)[1] - 12, name, size=18, bold=True)
     for n in range(1, 5):
         s.text(c(n * pi / 2, 0)[0] + (16 if n < 4 else 0), c(0, 0)[1] + 20, num(n * pi / 2, 2), size=13)
-    s.text(c(3.4, 0)[0], c(0, -1.5)[1] + 30, t['metres'], size=15)
+    s.text(c(6.3, 0)[0], c(0, 0)[1] + 42, t['metres'], size=15)
     s.text(c(0, 0)[0], c(0, 1.7)[1] - 12, t['bend'], size=15)
     return s
 
