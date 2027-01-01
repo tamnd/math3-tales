@@ -25,7 +25,7 @@ Hãy đếm cùng cậu. Theo mép trái có đèn đỏ ở bậc $1$, bậc $3
 
 ![Hình 2. Chụp đỏ lần lượt ở đầu bên phải và đầu bên trái. Mép trái có ba ngọn đỏ, mép phải có bốn.](figs/02-vi.svg)
 
-Bốn đã hơn sáu. Họ làm tiếp. Mỗi người một lượt dời chụp, hai người kia đi tìm con đường tham ăn nhất. Sau một tiếng, trên tờ giấy của Oliver có mười chín cách bày. Có cách thì đường tốt nhất gặp ba ngọn đỏ, có cách thì bốn hay năm, và không cách nào chỉ có hai.
+Bốn cái bánh đã đỡ hơn sáu. Họ làm tiếp. Mỗi người một lượt dời chụp, hai người kia đi tìm con đường tham ăn nhất. Sau một tiếng, trên tờ giấy của Oliver có mười chín cách bày. Có cách thì đường tốt nhất gặp ba ngọn đỏ, có cách thì bốn hay năm, và không cách nào chỉ có hai.
 
 "Tớ không tìm được cách nào chỉ có hai," Oliver nói, và lần này cậu không im. "Tớ biết rồi. Câu này nói về tớ thôi."
 
