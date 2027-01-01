@@ -7,7 +7,7 @@ by: "Nồi súp"
 
 Nồi súp chín từ lúc mười hai giờ. Nhưng ông William có một lệ: bao giờ cũng ghi sàn nhà vào sổ trước, rồi mới cho thìa vào súp.
 
-Hôm nay ông vừa lát xong nhà bếp. Nhà bếp có hai cửa. Alice đứng ở cửa bên cạnh dài, Oliver đứng ở cửa bên cạnh ngắn.
+Hôm nay ông vừa lát xong nhà bếp, nên cái bếp lò còn phải đứng đợi bên ngoài. Nhà bếp có hai cửa. Alice đứng ở cửa bên cạnh dài, Oliver đứng ở cửa bên cạnh ngắn.
 
 ![Hàng gạch ngay trước mặt Alice có bao nhiêu viên? Hàng ngay trước mặt Oliver có bao nhiêu viên?](figs/01-vi.svg)
 

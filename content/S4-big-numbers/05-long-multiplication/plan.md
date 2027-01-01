@@ -48,4 +48,4 @@ English writes 920 in the second line, and Vietnamese writes 92 one column to th
 
 ## The workshop: The Floor on the Table / Sàn nhà trên mặt bàn
 
-- Play: cut-the-floor. Two cuts can be pulled. First the child says if the whole will change, then the numbers come. Game: biggest floor, four digit cards. Make: a floor in four pieces with its numbers on the back. Puzzles: seven, and five of them have a picture.
+- Play: cut-the-floor. Two cuts can be pulled. First the child says if the whole will change, then the numbers come. Game: biggest floor, four digit cards. Make: a corner of card that shows each floor up to 30 by 30 on a sheet with heavy ten-lines. Puzzles: seven, and four of them have a picture.

@@ -7,7 +7,7 @@ by: "The soup"
 
 The soup has been ready since twelve o'clock. But William has a rule: first the floor goes into his book, and only then the spoon goes into the soup.
 
-Today he has laid the kitchen. It has two doors. Alice stands in the door of the long side, and Oliver stands in the door of the short side.
+Today he has laid the kitchen, and the stove still has to wait outside. The kitchen has two doors. Alice stands in the door of the long side, and Oliver stands in the door of the short side.
 
 ![How many tiles lie in the row right in front of Alice? And how many in the row right in front of Oliver?](figs/01-en.svg)
 
