@@ -5,7 +5,7 @@ The day is data: BEFORE has each pair in which one picture must come first. The 
 from itertools import permutations
 
 import kit
-from landing import CREAM, DARK, GOLD, INK, WOOD, guest, harbour
+from landing import CREAM, DARK, GOLD, INK, WOOD, cloud, guest, waves
 from sheet import Sheet, both
 
 CARDS = ['wake', 'eat', 'boots', 'home', 'sleep']
@@ -102,30 +102,61 @@ def curled(x, y, k=1.0):
 
 DAYS = dict(en='Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split(), vi=['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'])
 TODAY = 2                                                                          # Wednesday
+SIGNS = [                                                                          # a small drawing for each day, for a child who cannot read yet
+    ('boot', f'<path d="M-14 20 V-20 H6 V4 Q24 5 24 20 Z" fill="{BOOT}"/>'),
+    ('fish', f'<path d="M-30 0 Q-8 -20 14 0 L30 -14 V14 L14 0 Q-8 20 -30 0 Z" fill="#9cc3d8"/><circle cx="-16" cy="-3" r="2" fill="{INK}"/>'),
+    ('roll', '<path d="M-28 12 Q-30 -16 0 -16 Q30 -16 28 12 Q0 20 -28 12 Z" fill="#d99a4a"/><path d="M-12 -8 l7 9 M4 -10 l7 9" fill="none"/>'),
+    ('apple', '<path d="M0 -9 Q-22 -18 -20 4 Q-16 24 0 18 Q16 24 20 4 Q22 -18 0 -9 Z" fill="#cf4a3c"/><path d="M0 -9 Q0 -18 6 -22" fill="none"/>'),
+    ('boat', f'<path d="M-28 8 H28 L18 22 H-18 Z" fill="{WOOD}"/><path d="M-2 4 V-26 L20 4 Z" fill="#fff"/>'),
+    ('flower', '<path d="M0 0 V24" fill="none" stroke="#5f8f5b" stroke-width="4"/><circle cx="0" cy="-18" r="8" fill="#fff"/><circle cx="-10" cy="-8" r="8" fill="#fff"/><circle cx="10" cy="-8" r="8" fill="#fff"/><circle cx="-6" cy="3" r="8" fill="#fff"/><circle cx="6" cy="3" r="8" fill="#fff"/>'
+     f'<circle cx="0" cy="-7" r="6" fill="{GOLD}"/>'),
+    ('sun', f'<path d="M0 -17 V-25 M0 17 V25 M17 0 H25 M-17 0 H-25 M12 -12 L18 -18 M-12 12 L-18 18 M12 12 L18 18 M-12 -12 L-18 -18" fill="none"/><circle r="13" fill="{GOLD}"/>'),
+]
+assert SIGNS[TODAY - 1][0] == 'fish' and len(SIGNS) == 7                           # yesterday was the day of the fish
 assert all(len(days) == 7 for days in DAYS.values()) and DAYS['en'][TODAY] == 'Wednesday' and DAYS['vi'][TODAY] == 'Thứ Tư'
 
 TEXT = {
-    'en': dict(wind='Five pictures fly through the air over the landing, and Carla and Oliver reach for them', mixed='Five pictures on a line: Carla sleeps, comes home in wet boots, puts her boots on, wakes up, eats a roll',
+    'en': dict(wind='In front of the ticket hut five pictures fly through the air, and five yellow pegs stay on the line. Oliver, Alice and Carla reach for the pictures', mixed='Five pictures on a line: Carla sleeps, comes home in wet boots, puts her boots on, wakes up, eats a roll',
                boots='Two pictures: Carla comes home in wet boots, and Carla puts her dry boots on', beds='Two pictures: Carla sits up in bed while the sun shines, and Carla sleeps under the moon beside two wet boots',
-               two='Two lines with five pictures each. In the upper line the roll comes before the boots, in the lower line after them', week='Seven signs with the days of the week, and a red peg on Wednesday',
+               two='Two lines with five pictures each. In the upper line the roll comes before the boots, in the lower line after them', week='Seven signs with the days of the week and a small drawing on each one: a boot, a fish, a roll, an apple, a boat, a flower, a sun. A red peg lies on the floor beside the cat',
                cat='Two pictures of a sleeping cat that look alike', home='Three drawings on a table: a bowl with a spoon, a bed with the sun, a pair of shoes at a door'),
-    'vi': dict(wind='Năm bức tranh bay tung trên cầu tàu, bác Carla và Oliver với tay bắt lại', mixed='Năm bức tranh trên dây: bác Carla ngủ, về nhà với đôi ủng ướt, xỏ ủng, thức dậy, ăn bánh mì',
+    'vi': dict(wind='Trước nhà bán vé, năm bức tranh bay tung, năm chiếc kẹp vàng còn nằm trên dây. Oliver, Alice và bác Carla với tay bắt tranh', mixed='Năm bức tranh trên dây: bác Carla ngủ, về nhà với đôi ủng ướt, xỏ ủng, thức dậy, ăn bánh mì',
                boots='Hai bức tranh: bác Carla về nhà với đôi ủng ướt, và bác Carla xỏ đôi ủng khô', beds='Hai bức tranh: bác Carla ngồi dậy trên giường lúc mặt trời lên, và bác Carla ngủ dưới ánh trăng, cạnh giường có đôi ủng ướt',
-               two='Hai sợi dây, mỗi dây năm bức tranh. Dây trên bánh mì đứng trước đôi ủng, dây dưới bánh mì đứng sau', week='Bảy tấm biển ghi các ngày trong tuần, một chiếc kẹp đỏ ở Thứ Tư',
+               two='Hai sợi dây, mỗi dây năm bức tranh. Dây trên bánh mì đứng trước đôi ủng, dây dưới bánh mì đứng sau', week='Bảy tấm biển ghi các ngày trong tuần, mỗi tấm một hình nhỏ: chiếc ủng, con cá, bánh mì, quả táo, con thuyền, bông hoa, mặt trời. Một chiếc kẹp đỏ rơi dưới sàn, cạnh chú mèo',
                cat='Hai bức tranh giống hệt nhau vẽ chú mèo đang ngủ', home='Ba bức vẽ trên bàn: cái bát với chiếc thìa, cái giường với mặt trời, đôi giày cạnh cửa'),
 }
 
 
 def draw(lang, t, num):
-    # 1: the wind
-    s = Sheet(700, 360)
-    harbour(s, sun=(120, 40), ends=False)
-    s.path('M20 120 Q170 150 300 112 T690 90', stroke='#7a5a2c', width=3.5, opacity=0)
-    s.add(guest('carla', 110, 172, .95, 1, 50), kit.person('oliver', 585, 172, .95, -1, 62))
-    for name, x, y, turn in (('boots', 190, 34, -18), ('sleep', 322, 10, 14), ('home', 452, 40, -28), ('wake', 250, 196, 24), ('eat', 430, 204, -12)):
-        s.add(card(name, x, y, .84, turn))
-    for x, y in ((40, 220), (560, 250), (150, 300), (590, 22)):
-        s.path(f'M{x} {y} q34 -16 62 0 q18 12 6 20 q-12 4 -12 -8', stroke='#fff', width=4, opacity=0, extra='stroke-linecap="round"')
+    # 1: the wind in front of the ticket hut
+    s = Sheet(700, 430)
+    s.rect(0, 0, 700, 430, '#dff0f4')
+    s.add(cloud(470, 190, .8))
+    s.path('M150 262 Q260 214 380 246 T600 238 T700 252 V270 H150 Z', fill='#c6d9c0')
+    s.rect(0, 260, 700, 72, '#9dcbd8')
+    waves(s, [(330, 292), (470, 280), (620, 300)])
+    s.rect(0, 330, 700, 100, WOOD)
+    for y in (330, 362, 396):
+        s.line(0, y, 700, y, DARK, 2.5 if y == 330 else 1)
+    s.rect(-4, 50, 176, 290, '#3f78b5', DARK, 2.5)
+    for x in (44, 88, 132):
+        s.line(x, 50, x, 340, '#2f6497', 1.5)
+    s.path('M-4 54 H196 L164 4 H-4 Z', fill='#cf4a3c', stroke=DARK, width=2.5)
+    s.rect(18, 160, 72, 180, '#8a5a32', DARK, 2.5)
+    s.dot(78, 254, GOLD, 5)
+    s.path('M172 146 Q420 168 664 146', stroke='#7a5a2c', width=4, opacity=0)
+    s.rect(658, 120, 12, 222, DARK)
+    for i in range(len(CARDS)):                                                    # one peg for each picture, and the wind leaves them on the line
+        x = 236 + 92 * i
+        s.rect(x - 5, 142 + 14 * (1 - ((x - 418) / 246) ** 2), 10, 26, GOLD, DARK, 2, r=3)
+    s.rect(104, 306, 104, 10, '#b98f5e', DARK, 2, r=3)
+    for x in (116, 196):
+        s.line(x, 316, x, 348, DARK, 5)
+    s.add(kit.person('alice', 250, 366, 1.05, 1, 62), kit.cat(330, 372, 1.0, '#26241f'), kit.person('oliver', 440, 372, 1.05, 1, 66), guest('carla', 540, 366, 1.05, -1, 40))
+    for name, x, y, turn in (('boots', 220, 20, -14), ('sleep', 346, 24, 12), ('home', 486, 20, -18), ('wake', 332, 186, 20), ('eat', 576, 176, -14)):
+        s.add(card(name, x, y, .72, turn))
+    for x, y in ((296, 34), (446, 196), (590, 74)):
+        s.path(f'M{x} {y} q24 -12 44 0 q13 9 4 15 q-9 3 -9 -6', stroke='#fff', width=4, opacity=0, extra='stroke-linecap="round"')
     s.save('01', lang, t['wind'])
 
     # 2: how Oliver hangs them up
@@ -148,20 +179,22 @@ def draw(lang, t, num):
         hang(s, order, y, 1.06, 9)
     s.save('05', lang, t['two'])
 
-    # 6: the days of the week
-    s = Sheet(700, 190)
+    # 6: the days of the week, and the red peg on the floor
+    s = Sheet(700, 290)
     planks(s)
+    s.rect(0, 232, 700, 58, WOOD)
+    s.line(0, 232, 700, 232, DARK, 2.5)
     x = 5
     for i, day in enumerate(DAYS[lang]):
         wide = 108 if i == TODAY else 94                                           # Wednesday is the longest word
-        s.rect(x, 54, wide, 58, GOLD if i == TODAY else CREAM, DARK, 2.5, r=6)
-        s.text(x + wide / 2, 96, day, size=18)
+        s.rect(x, 44, wide, 130, CREAM, DARK, 2.5, r=6)
+        s.text(x + wide / 2, 82, day, size=18)
+        s.add(f'<g transform="translate({x + wide / 2} 130)" stroke="{DARK}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">{SIGNS[i][1]}</g>')
         for nail in (x + 9, x + wide - 9):
-            s.dot(nail, 63, INK, 2.6)
-        if i == TODAY:
-            s.rect(x + wide / 2 - 7, 38, 14, 34, '#c2410c', DARK, 2, r=3)
+            s.dot(nail, 53, INK, 2.6)
         x += wide + 3
-    s.add(kit.cat(620, 188, 1.05, '#26241f', -1))
+    s.add(kit.cat(600, 268, 1.05, '#26241f', -1))
+    s.add(f'<rect x="-8" y="-19" width="16" height="38" rx="3" fill="#c2410c" stroke="{DARK}" stroke-width="2" transform="translate(530 262) rotate(70)"/>')
     s.save('06', lang, t['week'])
 
     # 7: two pictures of Euclid
