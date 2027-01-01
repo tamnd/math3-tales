@@ -17,11 +17,11 @@ Here is the first slip.
 
 ![Kip is laughing already. What is so funny about this number?](figs/02-en.svg)
 
-*How big? And what does it end in?* These are Kip's two questions, and he needs nothing else to laugh.
+*How big? And what does it end in?* Kip asks nothing else.
 
 Two hundred and eighty-six is not quite three hundred, and 315 is a little more than three hundred. So it must be about six hundred. This number has four digits, and six hundred has only three! Somebody has added the hundreds, the tens and the ones, and has written 5, 9 and 11 beside each other.
 
-Kip needs a sip of water. The second slip comes.
+The second slip comes.
 
 ![This one is about six hundred. Why does Kip laugh all the same?](figs/03-en.svg)
 
@@ -33,15 +33,15 @@ The third slip says 501.
 
 *How big? And what does it end in?*
 
-The end is right. And the size? This time it is not so clear, so Alice looks more closely. She goes to the nearest tens: 290 and 320. That is 610.
+The end is right. And the size? This time it is not so clear, so Alice goes to the nearest tens: 290 and 320. That is 610.
 
-To the nearest ten it is never more than five steps. Here are two numbers. Five and five, that is ten. So the right answer is ten steps from 610 at most. It lies somewhere from 600 to 620.
+To the nearest ten it is never more than five steps. For two numbers it is five and five, and that is ten. So the right answer is ten steps from 610 at most. It lies somewhere from 600 to 620.
 
 ![The right number must lie in the yellow part. Where does 501 lie?](figs/05-en.svg)
 
 Much too small. Somebody has forgotten a little 1 that was carried. Kip laughs until he has hiccups.
 
-Now there is only one slip left. It says 601. The size fits, and the end fits too. Everybody looks at Kip, and Kip makes no sound.
+The last slip says 601. The size fits, and the end fits too. Everybody looks at Kip, and Kip makes no sound.
 
 "He isn't laughing!" cries Alice, and she picks up the apple for the winner. "So it is right!"
 
@@ -68,7 +68,7 @@ Two hundred and eighty-six, the tickets of Saturday. Now it is certain.
 
 The two questions find many mistakes, but they can only say no. If you want a yes, you have to check.
 
-The last slip is damp and smells of fish. It belongs to Professor Abel, who comes from the river with his rod and takes the apple. After the first bite his teeth stick together, and he can say nothing before supper.
+This slip is damp and smells of fish. It belongs to Professor Abel, who comes from the river and takes the apple. After the first bite his teeth stick together, and he can say nothing before supper.
 
 ## Now you
 

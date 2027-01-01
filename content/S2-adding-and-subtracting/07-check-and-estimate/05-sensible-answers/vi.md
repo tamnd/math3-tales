@@ -17,11 +17,11 @@ Mẩu giấy thứ nhất đây.
 
 ![Kip đã cười rồi. Số này có gì mà buồn cười thế?](figs/02-vi.svg)
 
-*Lớn cỡ nào? Tận cùng là mấy?* Kip chỉ hỏi có hai câu ấy, và thế là đủ để cười.
+*Lớn cỡ nào? Tận cùng là mấy?* Kip chỉ hỏi có hai câu ấy.
 
 Hai trăm tám mươi sáu thì gần ba trăm, còn 315 thì hơn ba trăm một chút. Vậy phải được khoảng sáu trăm. Số này có tới bốn chữ số, mà sáu trăm thì chỉ có ba! Có ai đó đã cộng hàng trăm, hàng chục, hàng đơn vị, rồi cứ thế viết 5, 9 và 11 cạnh nhau.
 
-Kip phải uống một ngụm nước. Đến mẩu giấy thứ hai.
+Đến mẩu giấy thứ hai.
 
 ![Số này đúng là khoảng sáu trăm. Sao Kip vẫn cười?](figs/03-vi.svg)
 
@@ -33,7 +33,7 @@ Mẩu giấy thứ ba ghi 501.
 
 *Lớn cỡ nào? Tận cùng là mấy?*
 
-Tận cùng thì đúng rồi. Thế còn lớn cỡ nào? Lần này khó thấy ngay, nên Alice nhìn kỹ hơn. Cô bé làm tròn đến hàng chục: 290 với 320. Thế là 610.
+Tận cùng thì đúng rồi. Thế còn lớn cỡ nào? Lần này khó thấy ngay, nên Alice làm tròn đến hàng chục: 290 với 320. Thế là 610.
 
 Mỗi số nhích đi không quá năm bước. Hai số gộp lại thì không quá mười bước. Vậy đáp số đúng chỉ cách 610 nhiều nhất mười bước. Nó nằm đâu đó từ 600 đến 620.
 
@@ -41,7 +41,7 @@ Mỗi số nhích đi không quá năm bước. Hai số gộp lại thì không
 
 Bé quá rồi. Có ai đó đã quên cộng số 1 phải nhớ. Kip cười đến nấc cụt.
 
-Chỉ còn mỗi một mẩu giấy. Trên đó ghi 601. Lớn cỡ ấy là vừa, tận cùng cũng đúng. Mọi người nhìn sang Kip, Kip im phăng phắc.
+Mẩu giấy cuối cùng ghi 601. Lớn cỡ ấy là vừa, tận cùng cũng đúng. Mọi người nhìn sang Kip, Kip im phăng phắc.
 
 "Kip có cười đâu!" Alice reo lên, tay đã cầm quả táo để trao giải. "Vậy là đúng rồi!"
 
@@ -70,7 +70,7 @@ Hai trăm tám mươi sáu, đúng số vé của thứ Bảy. Bây giờ thì c
 
 Hai câu hỏi ấy bắt được nhiều lỗi, nhưng không nói được là đúng. Muốn biết chắc là đúng thì phải thử lại.
 
-Mẩu giấy cuối cùng âm ẩm, có mùi cá. Hóa ra là của ông giáo sư Abel, vừa đi câu ngoài sông về. Ông nhận quả táo, cắn một miếng. Đường dính chặt hai hàm răng, thế là đến tận bữa tối ông chẳng nói được câu nào.
+Mẩu giấy này âm ẩm, có mùi cá. Hóa ra là của ông giáo sư Abel, vừa đi câu ngoài sông về. Ông nhận quả táo, cắn một miếng. Đường dính chặt hai hàm răng, thế là đến tận bữa tối ông chẳng nói được câu nào.
 
 ## Đến lượt em
 

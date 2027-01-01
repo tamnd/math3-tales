@@ -45,7 +45,7 @@ In the evening the cook opens her money box. Each guest has paid one shell for t
 
 "About eight hundred and thirty," says Oliver, and he says it soon.
 
-But money does not get cold. The cook has the whole evening, and she wants to know it to the last shell. Now Alice opens her page again. It is exactly what is needed.
+But money does not get cold, and the cook wants to know it to the last shell. Now Alice opens her page again. It is exactly what is needed.
 
 ::: {.verse}
 **About**
@@ -62,7 +62,7 @@ If it must be quick, a near number is good enough. If it must be exact, take you
 
 ![Who still gets soup? Count the bowls. Why are there just so many?](figs/06-en.svg)
 
-Two bowls too many and three bowls too many: five clean bowls were left on the cart. The cook warms the rest of the soup and fills them. One is for Alice, because her first soup was cold. One is for Oliver and his quick number. One is for old Professor Abel, who came too late at noon. One is for Euclid the cat, and the last one is for the cook herself. This time Alice's soup is so hot that she has to wait for it.
+Two bowls too many and three bowls too many: five clean bowls were left on the cart. The cook warms the rest of the soup. One bowl is for Alice, because her first soup was cold. One is for Oliver, and one for old Professor Abel, who came too late at noon. Euclid the cat gets one, and so does the cook. This time Alice's soup is so hot that she has to wait for it.
 
 ## Now you
 

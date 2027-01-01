@@ -45,7 +45,7 @@ Buổi tối, cô đầu bếp mở hộp tiền. Mỗi người khách trả m�
 
 "Khoảng tám trăm ba mươi ạ," Oliver đáp, mà đáp rất nhanh.
 
-Nhưng tiền thì có nguội đi đâu. Cô đầu bếp rảnh cả buổi tối, và cô muốn biết đúng đến từng vỏ sò một. Lúc này Alice mới mở lại trang vở. Đó chính là con số cô đang cần.
+Nhưng tiền thì có nguội đi đâu, mà cô đầu bếp lại muốn biết đúng đến từng vỏ sò một. Lúc này Alice mới mở lại trang vở. Đó chính là con số cô đang cần.
 
 ::: {.verse}
 **Khoảng**
@@ -60,7 +60,7 @@ Việc cần nhanh thì một số gần đúng là đủ rồi. Việc cần đ
 
 ![Còn ai được ăn súp nữa? Em đếm số bát. Sao lại vừa đúng từng ấy cái?](figs/06-vi.svg)
 
-Thừa hai cái, lại thừa ba cái nữa: trên xe còn đúng năm cái bát sạch. Cô đầu bếp hâm lại chỗ súp còn thừa rồi múc ra. Một bát cho Alice, vì bát trưa nay nguội mất rồi. Một bát cho Oliver, vì cậu nói nhanh. Một bát cho ông giáo sư Abel, trưa nay ông đến muộn. Một bát cho mèo Euclid, còn bát cuối cùng cô để phần mình. Lần này súp của Alice nóng đến nỗi cô bé phải ngồi đợi cho bớt nóng.
+Thừa hai cái, lại thừa ba cái nữa: trên xe còn đúng năm cái bát sạch. Cô đầu bếp hâm lại chỗ súp còn thừa rồi múc ra. Một bát cho Alice, vì bát trưa nay nguội mất rồi. Một bát cho Oliver, một bát cho ông giáo sư Abel, trưa nay ông đến muộn. Mèo Euclid cũng có một bát, và cô để phần mình một bát. Lần này súp của Alice nóng đến nỗi cô bé phải ngồi đợi cho bớt nóng.
 
 ## Đến lượt em
 
