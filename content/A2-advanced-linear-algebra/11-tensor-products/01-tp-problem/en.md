@@ -11,7 +11,7 @@ The counter has a brass tray on the left and a brass tray on the right. Whatever
 
 ![Figure 1. The counter in the coupling room. A pair of bags always comes together, one for each tray.](figs/01-en.svg)
 
-Professor Abel had sent Oliver and Alice down with two bags. In the left bag were $2$ iron bolts and $3$ brass bolts. In the right bag were $6$ round nuts and $1$ square nut. As lists the bags are $(2,3)$ and $(6,1)$. Oliver counted twelve things, supposed that there would be about twelve introductions, and sat down to wait.
+Professor Abel had sent Oliver and Alice down with two bags. In the left bag were $2$ iron bolts and $3$ brass bolts. In the right bag were $6$ round nuts and $1$ square nut. As lists the bags are $(2,3)$ and $(6,1)$. Oliver counted twelve things, expected about twelve introductions, and sat down to wait.
 
 ## Everybody meets everybody
 
@@ -19,7 +19,7 @@ It took the better part of an hour. There were thirty-five introductions, since 
 
 ![Figure 2. Each dot is one introduction. A row of dots belongs to one bolt, and a column of dots belongs to one nut.](figs/02-en.svg)
 
-There are four kinds of meeting, and one can count each kind without counting dots. Two iron bolts meet six round nuts, which makes $2\cdot6=12$ meetings between iron and round. The other three kinds are found in the same way. The clerk wrote the four numbers on squared paper, with a row for each kind of bolt and a column for each kind of nut:
+There are four kinds of meeting, and one need not count dots. Two iron bolts meet six round nuts, which makes $2\cdot6=12$ meetings between iron and round. The clerk wrote the four numbers on squared paper, with a row for each kind of bolt and a column for each kind of nut:
 
 $$\begin{pmatrix}2\cdot6&2\cdot1\\3\cdot6&3\cdot1\end{pmatrix}=\begin{pmatrix}12&2\\18&3\end{pmatrix}$$
 
@@ -39,23 +39,23 @@ Oliver paid $71$ pence and asked what it would cost the next time, when they had
 
 Suppose first that only the left bag changes. With $4$ iron and $6$ brass bolts and the same nuts, each kind of meeting happens twice as often. The bill is twice $71$, which is $142$. If one iron bolt is added to the old left bag, the old meetings stay as they were, and the newcomer meets seven nuts, at a cost of $6\cdot1+1\cdot4=10$. So the bill goes from $71$ to $81$.
 
-These are the two laws of a linear machine: twice the push gives twice the answer, and the answer to a sum is the sum of the answers. As long as the right bag stays the same, the bill is a linear machine that is fed with the left bag. As long as the left bag stays the same, it is a linear machine that is fed with the right bag. In this sense the clerk is fair to each of the two.
+These are the two laws of a linear machine: if twice as much goes in, twice as much comes out, and the answer to a sum is the sum of the answers. As long as the right bag stays the same, the bill is a linear machine that is fed with the left bag. As long as the left bag stays the same, it is a linear machine that is fed with the right bag. In this sense the clerk is fair to each of the two.
 
 The next day Oliver brought twice of everything. Twice the bolts cost $142$, he had been told, so he counted $142$ pence onto the counter and wished the clerk a good morning. The clerk did not touch the money. He wrote $284$ on a slip and turned it round so that Oliver could read it.
 
 ![Figure 3. The old bill is one tile. Twice the bolts make two tiles, twice the bolts and twice the nuts make four.](figs/03-en.svg)
 
-The slip was right. Each old meeting now takes place four times, because there are two bolts where there was one, and for each of them two nuts where there was one. First the bill doubles for the bolts, and then the doubled bill doubles again for the nuts.
+The slip was right. Each old meeting now takes place four times, because there are two bolts where there was one, and for each of them two nuts where there was one.
 
 If a rule takes two vectors and is linear in each of them while the other one is held still, it is called **bilinear**. We write $\beta(\mathbf v,\mathbf w)$ for the answer. In signs, the doubling of both bags reads
 
 $$\beta(2\mathbf v,2\mathbf w)=2\,\beta(\mathbf v,2\mathbf w)=4\,\beta(\mathbf v,\mathbf w).$$
 
-The bags may hold more than whole things. The clerk writes a minus for bolts that somebody owes him, and he has been seen to introduce half a nut. So the entries of a bag can be any real numbers. The whole story works in the same way over every field $F$, which means over any numbers that one can add, subtract, multiply and divide by the usual rules.
+The clerk writes a minus for bolts that somebody owes him, and he has been seen to introduce half a nut. So the entries of a bag can be any real numbers. The whole story works in the same way over every field $F$, which means over any numbers that one can add, subtract, multiply and divide by the usual rules.
 
 ## One bag at a time
 
-Two hundred and eighty-four pence is a good deal of money, and Oliver looked for a cheaper way. The bill, he argued, is a sort of machine, and a linear machine may be fed in portions. The pair of bags is the sum of two portions: the bolts with an empty bag, and an empty bag with the nuts.
+Two hundred and eighty-four pence is a good deal of money, and Oliver looked for a cheaper way. The bill, he argued, is a sort of machine, and a linear machine may be fed in portions. Two pairs of bags are added tray by tray: left bag to left bag, right bag to right bag. So his pair is the sum of two portions, the bolts with an empty bag, and an empty bag with the nuts.
 
 $$(\mathbf v,\mathbf w)=(\mathbf v,\mathbf 0)+(\mathbf 0,\mathbf w)$$
 
@@ -65,12 +65,12 @@ On Monday he carried the bolts in and put an empty bag on the right tray. The cl
 **Introductions**
 
 | "Good evening, Bolt, and this is Nut."
-|     "How do you do?" "How do?"
+|     "Dear sir, how do you do?"
 | And five and thirty times they bowed
 |     Before the queue was through.
 |
-| One bolt came late, and off went he
-|     To greet the nuts, all seven.
+| One bolt came late. He had to greet
+|     The nuts, and there were seven.
 | And by the time the last had bowed
 |     The clock had struck eleven.
 |
@@ -80,11 +80,11 @@ On Monday he carried the bolts in and put an empty bag on the right tray. The cl
 |     And two times two is four."
 :::
 
-So a bilinear rule and a linear rule are two different things, although the names are cousins. If the bill were linear on the whole pair, it would have to be the sum of the two empty visits, and this is $0+0$, whatever is in the bags. Only the rule that always answers $0$ is linear on pairs and bilinear too.
+So a bilinear rule and a linear rule are two different things, although the names sound alike. If the bill were linear on the whole pair, it would have to be the sum of the two empty visits, and this is $0+0$, whatever is in the bags. Only the rule that always answers $0$ is linear on pairs and bilinear too.
 
 ## The table does the hard part
 
-This looks like bad news. All that one learns about linear machines, their kernels, their plates and their ranks, seems to be of no use for a rule that takes two vectors. But look again at how the bill was made. Entries from the left were multiplied by entries from the right only once, when the clerk filled in his table. After that he multiplied each number of the table by a fixed fee and added. If the table is $X$, then
+All that we know about linear machines, their kernels, their ranks and their plates (in the Works a matrix is called a plate), seems to be of no use for a rule that takes two vectors. But look again at how the bill was made. Entries from the left were multiplied by entries from the right only once, when the clerk filled in his table. After that he multiplied each number of the table by a fixed fee and added. If the table is $X$, then
 
 $$L(X)=1\cdot X_{11}+4\cdot X_{12}+2\cdot X_{21}+5\cdot X_{22},$$
 
@@ -96,7 +96,7 @@ The table of all products of an entry of $\mathbf v$ with an entry of $\mathbf w
 
 $$(2,3)\otimes(6,1)=\begin{pmatrix}12&2\\18&3\end{pmatrix}$$
 
-In the coupling room it is called the **ticket** of the pair. The office upstairs wanted to know how many minutes the work had taken, and it sent down a second card: $2$ and $1$ minutes for iron, $1$ and $3$ minutes for brass. Nobody had to be introduced again. The clerk laid the new card on the old ticket and calculated $12\cdot2+2\cdot1+18\cdot1+3\cdot3=53$ minutes.
+In the coupling room it is called the **ticket** of the pair. The office upstairs wanted to know how many minutes the work had taken, and it sent down a second card: $2$ and $1$ minutes for iron, $1$ and $3$ minutes for brass. Nobody had to be introduced again. The clerk laid the new card on the old ticket: $12\cdot2+2\cdot1+18\cdot1+3\cdot3=53$ minutes.
 
 ## Any card will do
 
@@ -104,11 +104,11 @@ Is there a bilinear rule that needs more than a card? Take a rule $\beta$ of whi
 
 $$\begin{gathered}\beta(2\mathbf a+3\mathbf b,\ 6\mathbf c+\mathbf d)\\=2\,\beta(\mathbf a,6\mathbf c+\mathbf d)+3\,\beta(\mathbf b,6\mathbf c+\mathbf d)\\=12\,\beta(\mathbf a,\mathbf c)+2\,\beta(\mathbf a,\mathbf d)+18\,\beta(\mathbf b,\mathbf c)+3\,\beta(\mathbf b,\mathbf d)\end{gathered}$$
 
-The ticket has come out by itself, and nobody asked for it. What is left of the rule are its four answers for single things, and these are the four numbers on the card. The other way round, any four numbers can be printed on a card, and the rule "ticket times card, then add" is bilinear.
+The four numbers of the ticket have come out by themselves. What is left of the rule are its four answers for single things, and these are the four numbers on the card. The other way round, any four numbers can be printed on a card, and the rule "ticket times card, then add" is bilinear: if one bag is held still, each number of the ticket is the entry of the other bag times a fixed number.
 
-So one can count the rules of this kind. With $m$ kinds on the left and $n$ kinds on the right, a card has $mn$ places. If the answer is not one number but a list, as with pence and minutes, there is one card for each number in the list. Here that makes $2\cdot2\cdot2=8$ numbers that one may choose freely.
+So one can count the rules of this kind. With $m$ kinds on the left and $n$ kinds on the right, a card has $mn$ places. If the answer is a list, such as pence and minutes, one needs a card for the pence and a card for the minutes. Here that makes $2\cdot2\cdot2=8$ numbers that one may choose freely.
 
-Many old acquaintances turn out to be cards for the same ticket:
+Some rules that we know already are cards for the same ticket:
 
 | The rule | Its card | Answer for $(2,3)$ and $(6,1)$ |
 |---|:---:|---|
@@ -116,21 +116,21 @@ Many old acquaintances turn out to be cards for the same ticket:
 | Area with a sign, as in Chapter 10 | $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ | $2-18=-16$ |
 | Product of $2+3t$ and $6+t$ | three cards | $12+20t+3t^2$ |
 
-For the last one, the product of two polynomials, the first card picks out $12$, the second one adds $2$ and $18$, and the third one picks out $3$. The product of two matrices is bilinear too, and tale 11.7 will lay out its cards.
+For the product of the polynomials, the first card picks out $12$, the second one adds $2$ and $18$, and the third one picks out $3$. The product of two matrices is bilinear too. Its cards come in tale 11.7.
 
 ![Figure 5. One ticket and five cards. A white square is a fee of 0.](figs/05-en.svg)
 
-Not every rule with two bags is of this kind. The post office charges a penny for each thing, no matter in which bag it lies. The two bags together cost $5+7=12$ pence, and with twice the bolts $10+7=17$. That is not twice as much. And if the iron bolts scratch the brass ones on the way, there are $2\cdot3=6$ scratches, and with twice the bolts $4\cdot6=24$. That is four times as many, although only one bag was doubled. A rule that lets a bag meet itself is not fair in our sense.
+Not every rule with two bags is of this kind. The post office charges a penny for each thing. The two bags cost $5+7=12$ pence, and with twice the bolts $10+7=17$, which is not twice as much. And if each iron bolt scratches each brass one on the way, there are $2\cdot3=6$ scratches, and with twice the bolts $4\cdot6=24$. That is four times as many, although only one bag was doubled.
 
 ![Figure 6. What happens to each rule if only the left bag is doubled. A bilinear rule must land on the dashed line. Each pair of bars has its own scale.](figs/06-en.svg)
 
 ## Two tickets on one nail
 
-In the evening the clerk adds up the tickets of the day, because one large table gives the bill of the day as well as fifty small ones. This has a consequence. One customer had brought one iron bolt and one round nut. Another had brought one brass bolt and one square nut. Their tickets add up like this:
+The clerk puts the tickets of the day on one nail. In the evening he adds them up, because one large table gives the bill of the day as well as fifty small ones. One customer had brought one iron bolt and one round nut. Another had brought one brass bolt and one square nut. Their tickets add up like this:
 
 $$\begin{pmatrix}1&0\\0&0\end{pmatrix}+\begin{pmatrix}0&0\\0&1\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}$$
 
-No single pair of bags has this ticket. Its left bag would need iron and brass, its right bag would need round and square, and then the iron would have met the square nut as well, so that the upper right corner could not be $0$. So a sum of tickets need not be a ticket. The clerk keeps such tables with the others. All the tables together are a vector space, and there his linear cards can work. The tickets of single pairs are only some of the points in it.
+No single pair of bags has this ticket. Its left bag would need iron and brass, its right bag would need round and square, and then the iron would have met the square nut as well, so that the upper right corner could not be $0$. So a sum of tickets need not be a ticket. All the tables together are a vector space, and the tickets of single pairs are only some of the points in it.
 
 ## The road so far
 
@@ -177,6 +177,6 @@ How to read the signs: the two signs $\sum$ say that one adds over all rows $i$ 
 
 ## History notes
 
-**The product that keeps everything.** In the 1880s J. Willard Gibbs, who taught at Yale, had notes printed for his students in which two vectors are written side by side and multiplied without any further rule. He called this "the most general form of product of two vectors" and gave it the name "indeterminate product". The mathematician Grassmann had looked at such a product before him and had put it aside, because it did not seem to have important uses. Gibbs wrote that he was inclined to regard it as "the most important of all", since other products can be derived from it. The clerk would agree: first the ticket, then the card.
+**The product that keeps everything.** In the 1880s J. Willard Gibbs, who taught at Yale, had notes printed for his students in which two vectors are written side by side and multiplied without any further rule. He called this "the most general form of product of two vectors" and gave it the name "indeterminate product". The mathematician Grassmann had looked at such a product before him and had put it aside, because it did not seem to have important uses. Gibbs wrote that he was inclined to regard it as "the most important of all", since other products can be derived from it.
 
 *Source: J. W. Gibbs, "Elements of Vector Analysis", No. 114, and "Multiple Algebra", in The Scientific Papers of J. Willard Gibbs, vol. 2, 1906.*

@@ -30,15 +30,15 @@ TEXT = {
         bags='hai túi', ticket='tấm phiếu', cost='hóa đơn', one='mỗi số bên trái', two='nhân mỗi số bên phải', three='nhân với phí,', four='rồi cộng lại',
         cards=['tích vô hướng', 'diện tích có dấu', 'không có t', 'đi với t', 'đi với t²'],
         rules=['hóa đơn ở quầy', 'bưu phí theo món', 'vết xước trong túi'], before='trước', after='sau', twice='gấp đôi',
-        road=[('Hai chiếc túi', '(2; 3) và (6; 1)'), ('Mọi cuộc gặp', '35 lượt, 4 kiểu'), ('Tấm phiếu', 'bảng các tích'),
-              ('Tờ biểu', 'mỗi kiểu một mức phí'), ('Hóa đơn', 'nhân với phí rồi cộng'), ('Quy tắc công bằng khác', 'phiếu cũ, tờ biểu mới')],
+        road=[('Hai chiếc túi', '(2; 3) và (6; 1)'), ('Mọi cuộc gặp', '35 lượt, 4 kiểu'), ('Tấm phiếu', 'bảng tích'),
+              ('Tờ phí', 'mỗi kiểu một mức phí'), ('Hóa đơn', 'nhân với phí rồi cộng'), ('Quy tắc khác', 'phiếu cũ, tờ phí mới')],
         titles=['Một cái quầy có tấm bảng gỗ, ông giữ quầy đứng sau, hai chiếc túi trên hai khay, một túi bu lông, một túi đai ốc',
                 'Năm hàng, bảy cột chấm với bốn màu, gồm 12, 2, 18 và 3 chấm',
                 'Một viên gạch ghi 71, hai viên thành 142 và bốn viên thành 284',
                 'Hai chiếc túi, mũi tên tới bảng số 12, 2, 18, 3, rồi mũi tên tới hóa đơn 71',
-                'Bảng số 12, 2, 18, 3 và năm tờ biểu cho các kết quả 15, -16, 12, 20 và 3',
+                'Bảng số 12, 2, 18, 3 và năm tờ phí cho các kết quả 15, -16, 12, 20 và 3',
                 'Ba cặp cột: 71 và 142, 12 và 17, 6 và 24, với vạch gấp đôi',
-                'Sáu bước: hai túi, mọi cuộc gặp, tấm phiếu, tờ biểu, hóa đơn, quy tắc khác']),
+                'Sáu bước: hai túi, mọi cuộc gặp, tấm phiếu, tờ phí, hóa đơn, quy tắc khác']),
 }
 
 
@@ -141,16 +141,23 @@ def machine(t, num):
 
 
 def cards(t, num):
-    s = Sheet(700, 340)
-    s.text(100, 34, t['ticket'], bold=True)
-    s.matrix(42, 54, TICKET, fill=lambda i, j: (KIND[i][j], .22))
+    s = Sheet(700, 376)
+
+    def names(x, y, w, h):
+        for k in (0, 1):
+            s.text(x - 12, y + h * (k + .5) + 5, t[('iron', 'brass')[k]], at='end', size=13)
+            s.text(x + w * (k + .5), y - 7, t[('round', 'square')[k]], size=13)
+    s.text(108, 24, t['ticket'], bold=True)
+    s.matrix(58, 54, TICKET, 50, 36, fill=lambda i, j: (KIND[i][j], .22))
+    names(58, 54, 50, 36)
     for k, (card, name) in enumerate(zip((DOT, AREA) + POLY, t['cards'], strict=True)):
-        x, y = (282, 504)[k] if k < 2 else 48 + 228 * (k - 2), 54 if k < 2 else 222
-        s.text(x + 47, y - 18, name, size=15, bold=True)
+        x, y = (290, 518)[k] if k < 2 else 58 + 230 * (k - 2), 54 if k < 2 else 248
+        s.text(x + 47, y - 30, name, size=15, bold=True)
+        names(x, y, 47, 37)
         s.matrix(x, y, [[str(n).replace('-', '−') for n in row] for row in card], 44, 34,
                  lambda i, j, card=card: (KIND[i][j], .22) if card[i][j] else ('#fff', 1))
         s.text(x + 112, y + 44, f'= {str(bill(card, TICKET)).replace("-", "−")}', at='start', size=18, bold=True)
-    s.line(20, 178, 680, 178, PALE, 1.5)
+    s.line(20, 180, 680, 180, PALE, 1.5)
     return s
 
 
