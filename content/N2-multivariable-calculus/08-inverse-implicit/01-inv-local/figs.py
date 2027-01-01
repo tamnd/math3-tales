@@ -9,7 +9,7 @@ GREEN, STONE = '#398d76', '#cfc8ba'
 TEXT = {
     'en': dict(
         pole='pole', hat='hat', snail='snail', east='east', north='north', places='places on the moor', numbers='their two numbers',
-        first='first', second='second', onmoor='on the moor', oftable='at the numbers', truth='truth', table='table',
+        first='first', second='second', onmoor='on the moor', oftable='the two numbers', truth='truth', table='table',
         start='start', round=['start', '1/8', '1/4', '3/8', '1/2'], startend='start and 1/2',
         sheet='before', folded='after the fold', fold='the fold', cube='the cube', root='the way back: the cube root', level='level here', upright='upright here',
         q='Is the determinant 0 here?', no='no', yes='yes', near=['Near here: one way back,', 'and it has slopes'], far=['Far away: no answer.', 'A twin is possible'],
@@ -23,8 +23,8 @@ TEXT = {
                 'A chart with one question, is the determinant 0 here, and what follows from no and from yes']),
     'vi': dict(
         pole='cọc', hat='mũ', snail='ốc sên', east='đông', north='bắc', places='các chỗ trên bãi đá', numbers='hai số của chúng',
-        first='số thứ nhất', second='số thứ hai', onmoor='trên bãi đá', oftable='ở phía hai số', truth='sự thật', table='theo bảng',
-        start='lúc đầu', round=['lúc đầu', '1/8', '1/4', '3/8', '1/2'], startend='đầu và 1/2',
+        first='số thứ nhất', second='số thứ hai', onmoor='trên bãi đá', oftable='hai số tương ứng', truth='sự thật', table='theo bảng',
+        start='lúc đầu', round=['lúc đầu', '1/8', '1/4', '3/8', '1/2'], startend='lúc đầu và 1/2',
         sheet='lúc đầu', folded='sau khi gấp', fold='nếp gấp', cube='lập phương', root='đường về: căn bậc ba', level='ở đây bằng phẳng', upright='ở đây dựng đứng',
         q='Định thức ở đây có bằng 0 không?', no='khác 0', yes='bằng 0', near=['Quanh đây: một đường về,', 'và nó có độ dốc'], far=['Nơi xa: không trả lời.', 'Có thể có chỗ sinh đôi'],
         none=['Không có đường về nào', 'có độ dốc'], twins=['Có thể có cặp sinh đôi,', 'gần mấy cũng có', '(nếp gấp)'], steep=['Có thể có đường về', 'dựng đứng', '(lập phương)'],
@@ -55,7 +55,7 @@ def moor(t, num):
         q = p(float(x), float(y))
         rock(s, *q)
         u, v = chalk(float(x), float(y))
-        s.text(q[0], q[1] + 31, f'{num(u)} ; {num(v)}' if t['pole'] != 'pole' else f'{num(u)}, {num(v)}', size=16, bold=(x, y) in (ALICE, OLIVER))
+        s.text(q[0], q[1] + 31, f'({num(u)}; {num(v)})' if t['pole'] != 'pole' else f'({num(u)}, {num(v)})', size=16, bold=(x, y) in (ALICE, OLIVER))
     x, y = p(1, .5)
     s.path(f'M{x - 17} {y - 14}h34M{x - 10} {y - 15}v-13h20v13z', ORANGE, ORANGE, 4)
     s.add(kit.person('alice', x + 48, y + 14, .62, -1), kit.person('oliver', *(a + b for a, b in zip(p(-1, -.5), (-50, 14), strict=False)), .62, 1))
@@ -136,7 +136,7 @@ def four(t, num):
 def winding(t, num):
     s, r = Sheet(700, 340), 100
     marks = [INK, BLUE, ORANGE, GREEN, INK]
-    for x0, end, word in ((160, pi, t['onmoor']), (500, 2 * pi, t['numbers'])):
+    for x0, end, word in ((160, pi, t['onmoor']), (480, 2 * pi, t['numbers'])):
         y0 = 190
         s.line(x0 - 142, y0, x0 + 130, y0, PALE, 2)
         s.line(x0, y0 - 128, x0, y0 + 128, PALE, 2)
@@ -147,11 +147,11 @@ def winding(t, num):
         s.text(x0, 30, word, bold=True)
         s.dot(x0, y0, INK, 5)
     for k, place, n in ROUND:
-        for x0, (x, y) in ((160, place), (500, n)):
-            if x0 == 500 and k == 4:
+        for x0, (x, y) in ((160, place), (480, n)):
+            if x0 == 480 and k == 4:
                 continue
             s.dot(x0 + r * x, 190 - r * y, marks[k], 7)
-            word = t['startend'] if x0 == 500 and k == 0 else t['round'][k]
+            word = t['startend'] if x0 == 480 and k == 0 else t['round'][k]
             far = 16 if abs(x) > .1 else 0
             at = 'start' if x > .1 else 'end' if x < -.1 else 'start'
             dx, dy = (far if x > 0 else -far) + (12 if not far else 0), -12 if y > -.1 else 22
