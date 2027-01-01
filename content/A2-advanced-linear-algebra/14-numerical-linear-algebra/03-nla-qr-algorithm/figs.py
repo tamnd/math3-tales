@@ -10,7 +10,7 @@ TEXT = {
         rounds='number of rounds', size='last number under the diagonal', none='without a shift', quick='with the Wilkinson shift',
         mirror='mirror {}', rattle='rattle', big='upper corner', small='lower corner', eig=['eigenvalue 3', 'eigenvalue 1'],
         road=[('Swap the parts', 'QR becomes RQ'), ('Another chair', 'same eigenvalues'), ('Powers of A', 'factor 1/3 a round'),
-              ('Mirrors first', 'a map of zeros'), ('Shift', 'rounds become few'), ('Deflation', 'the plate shrinks')],
+              ('Mirrors first', 'many zeros at once'), ('Shift', 'rounds become few'), ('Deflation', 'the plate shrinks')],
         titles=['A circle with two marked radii, the slanted ellipse that the triangle makes of it, and the same ellipse after a turn',
                 'The corners of the plate after 0 to 4 rounds go to 3 and 1, and the rattle beside the diagonal goes to 0',
                 'Four arrows of the same length from (1, 0) by way of (2, 1) and (5, 4) to (14, 13), and the dashed direction (1, 1)',
@@ -22,7 +22,7 @@ TEXT = {
         rounds='số vòng', size='số cuối cùng dưới đường chéo', none='không có phép dịch', quick='phép dịch Wilkinson',
         mirror='gương {}', rattle='tiếng rè', big='góc trên', small='góc dưới', eig=['trị riêng 3', 'trị riêng 1'],
         road=[('Đảo hai mảnh', 'QR thành RQ'), ('Chiếc ghế khác', 'trị riêng vẫn thế'), ('Lũy thừa của A', 'mỗi vòng còn 1/3'),
-              ('Gương đi trước', 'tấm bản đồ số 0'), ('Phép dịch', 'bớt được nhiều vòng'), ('Cắt bớt', 'tấm biển nhỏ dần')],
+              ('Gương đi trước', 'dọn sẵn các số 0'), ('Phép dịch', 'bớt được nhiều vòng'), ('Cắt bớt', 'tấm biển nhỏ dần')],
         titles=['Một đường tròn có hai bán kính được đánh dấu, hình elip nghiêng mà tam giác làm ra từ nó, và chính elip ấy sau một phép quay',
                 'Hai góc của tấm biển sau 0 đến 4 vòng tiến về 3 và 1, tiếng rè bên cạnh đường chéo tiến về 0',
                 'Bốn mũi tên dài bằng nhau đi từ (1; 0) qua (2; 1) và (5; 4) đến (14; 13), cùng phương (1; 1) vẽ nét đứt',
@@ -75,7 +75,7 @@ def draw(lang, t, num):
     s = Sheet(700, 330)
     L, ox, oy = 360, 120, 290
     s.line(ox + 272, oy - 272, ox, oy, GREY, 2, '7 6')
-    s.text(ox + 258, oy - 264, t['goal'], GREY, 'end')
+    s.text(ox + 240, oy - 264, t['goal'], GREY, 'end')
     names = (t['zero'], t['one'], t['after'].format(2), t['after'].format(3))
     semi = ';' if lang == 'vi' else ','
     for n, (x, y) in enumerate(ARROWS):

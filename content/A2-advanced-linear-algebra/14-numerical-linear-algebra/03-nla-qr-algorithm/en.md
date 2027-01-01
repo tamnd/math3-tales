@@ -13,15 +13,15 @@ On the back was a small brass plate that told how the two hammers depend on each
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}.$$
 
-Each column belongs to one hammer. If one pushes hammer 1 by $1$, hammer 1 itself answers with $2$ and its neighbour with $1$. The $1$ beside the diagonal is the rattle. If it were $0$, each hammer would mind its own business, and the two numbers on the diagonal would be the eigenvalues, the pure tones of the bell.
+Each column belongs to one hammer. If one pushes hammer 1 with the strength $1$, hammer 1 itself answers with $2$ and its neighbour with $1$. The $1$ beside the diagonal is the rattle. If it were $0$, each hammer would mind its own business, and the two numbers on the diagonal would be the eigenvalues, the pure tones of the bell.
 
 ## A turn and a triangle
 
-The clockwork came apart into two pieces. Alice knew the kind from Chapter 10 of A1: each plate is a turn $Q$ times a triangle $R$. A turn here means a plate that changes no lengths and no angles, and a triangle is a plate with zeros below the diagonal. The first column of $A$ is $(2,1)$, and its length is $\sqrt5$. So $Q$ is the turn that carries the first direction onto $(2,1)$. What remains is $R$:
+The clockwork came apart into two pieces. Alice knew the kind from Chapter 10 of A1: each plate is a turn $Q$ times a triangle $R$. A turn here means a plate that changes no lengths and no angles, so mirrors count too; its name in books is orthogonal matrix. A triangle is a plate with zeros below the diagonal. The first column of $A$ is $(2,1)$, and its length is $\sqrt5$. So $Q$ is the turn that carries the first direction onto $(2,1)$. What remains is $R$:
 
 $$\begin{pmatrix}2&1\\1&2\end{pmatrix}=\frac1{\sqrt5}\begin{pmatrix}2&-1\\1&2\end{pmatrix}\cdot\frac1{\sqrt5}\begin{pmatrix}5&4\\0&3\end{pmatrix}.$$
 
-One can multiply it back: $2\cdot5$ divided by $5$ is $2$, then $2\cdot4-1\cdot3=5$ divided by $5$ is $1$, and so on.
+One can multiply it back: $2\cdot5$ divided by $5$ is $2$, and so on.
 
 ![Figure 1. What the plate does to a circle, in two steps. First the triangle stretches and slants it, then the turn swings it round.](figs/01-en.svg)
 
@@ -40,12 +40,12 @@ It rattled less.
 | "It can't be right," said Oliver,
 |     "The wrong way round is wrong."
 | The bell gave out a clearer note
-|     Than it had had so long.
+|     Than it had had for long.
 |
-| He did the same mistake again,
+| He made the same mistake again,
 |     And then again with care.
 | And every time he got it wrong
-|     Less rattle was in there.
+|     There was less rattle there.
 :::
 
 Alice calculated what stood on the plate now:
@@ -82,53 +82,59 @@ But why does the chair turn in this direction, and not in some other? Call the p
 
 $$\begin{gathered}A^2=Q_1R_1\,Q_1R_1=Q_1\,(R_1Q_1)\,R_1\\=Q_1Q_2\,R_2R_1.\end{gathered}$$
 
-The same trick works for $A^3$ and for each power. All turns together, $Q_1Q_2\cdots Q_k$, times a triangle give $A^k$. And a triangle sends the first direction only to a multiple of itself. So the first arrow of the turned chair, $Q_1Q_2\cdots Q_k$ applied to $(1,0)$, has the same direction as $A^k$ applied to $(1,0)$. The swapping of pieces has secretly used the old plate again and again:
+In the same way one finds $A^3$ and each other power. All turns together, $Q_1Q_2\cdots Q_k$, times a triangle give $A^k$. And a triangle sends the first direction only to a multiple of itself. So the first arrow of the turned chair, $Q_1Q_2\cdots Q_k$ applied to $(1,0)$, has the same direction as $A^k$ applied to $(1,0)$. The swapping of pieces has used the old plate again and again:
 
 $$(1,0)\to(2,1)\to(5,4)\to(14,13)\to\cdots$$
 
 ![Figure 3. The first arrow of the chair after 0, 1, 2 and 3 rounds, all drawn with the same length. The dashed line is the direction (1, 1).](figs/03-en.svg)
 
-These arrows lean to $(1,1)$, the direction that the plate stretches by $3$, because $A$ sends $(1,1)$ to $(3,3)$. This is the power method from Chapter 8 of A1. The direction $(1,-1)$ is stretched by $1$ only. So in each round the part that is wrong loses a factor $3$ against the part that is right. In the table the rattle does this too: $0.2195$, $0.0740$, $0.0247$. The ratio of the two eigenvalues is the speed.
+These arrows lean to $(1,1)$, the direction that the plate stretches by $3$, because $A$ sends $(1,1)$ to $(3,3)$. This is the power method from Chapter 8 of A1. The direction $(1,-1)$ is stretched by $1$ only. So in each round the part that is wrong becomes three times smaller beside the part that is right.
 
-If a plate has more dials, each number just under the diagonal has its own speed. Arrange the eigenvalues by size, $\lvert\lambda_1\rvert>\lvert\lambda_2\rvert>\cdots$. If all sizes are different, and the start is not one of the rare unlucky ones, the number in column $j$ shrinks in the long run by the factor $\lvert\lambda_{j+1}/\lambda_j\rvert$ in each round. The reason is the same one, with planes and larger spaces in place of the first arrow; volume C3 works it out.
+And what has this to do with the rattle? Suppose that the first arrow of the chair has reached the direction $(1,1)$. The plate only stretches this arrow, by $3$. Whoever sits in this chair calls it $(1,0)$, and sees it go to $(3,0)$. So the first column of his plate is $(3,0)$, and where the rattle was there is a $0$. The nearer the arrow comes to $(1,1)$, the smaller is the rattle: $0.2195$, $0.0740$, $0.0247$, each about a third of the one before. The speed is the ratio of the two eigenvalues.
+
+If a plate has more dials, each number just under the diagonal has its own speed. Arrange the eigenvalues by size, $\lvert\lambda_1\rvert>\lvert\lambda_2\rvert>\cdots$. If all sizes are different, and the start is not one of the rare unlucky ones, the number in column $j$ shrinks in the long run by the factor $\lvert\lambda_{j+1}/\lambda_j\rvert$ in each round. We take this on trust until volume C3.
 
 ## Lifting the scale
 
-With $3$ and $1$ things go fast. With $10$ and $9.9$ the factor is $0.99$, and it takes about $229$ rounds to win a single digit, because $0.99^{229}$ is about a tenth. Gilmirk is in no hurry, but he wishes to ring the bell in this century.
+With $3$ and $1$ things go fast. With $10$ and $9.9$ the factor is $0.99$, and it takes about $229$ rounds to win a single digit, because $0.99^{229}$ is about a tenth.
 
 There is a way to help. Take a number $s$ away from the whole diagonal. All eigenvalues go down by $s$. Do the round, and add $s$ again:
 
 $$A-sI=QR,\qquad A'=RQ+sI.$$
 
-A turn there and back does nothing to $sI$, so $A'$ is still $Q^{\mathsf T}AQ$, the same bell. But the speed has changed. After round 1 the lower corner says $1.2$, and the true value is $1$. With the **shift** $s=1.2$ the eigenvalues are $1.8$ and $-0.2$ for the moment, and the ratio of their sizes is $\frac19$ in place of $\frac13$. So the rattle falls from $0.6$ to about $0.074$ in a single round. Without the shift this took two. If the next shift is the new lower corner, it falls to $0.0001$. The better the corner, the better the shift, and the better the next corner.
+A turn there and back does nothing to $sI$, so $A'$ is still $Q^{\mathsf T}AQ$, the same bell. But the speed has changed. After round 1 the lower corner says $1.2$, and the true value is $1$. With the **shift** $s=1.2$ the eigenvalues are $1.8$ and $-0.2$ for the moment, and the ratio of their sizes is $\frac19$ in place of $\frac13$. So the rattle falls from $0.6$ to about $0.074$ in a single round. Without the shift this took two. If the next shift is the new lower corner, it falls to $0.0001$.
 
-![Figure 4. The last number under the diagonal of a plate with five dials, without a shift and with a good one. Each mark on the vertical axis is a thousand times smaller than the one above it.](figs/04-en.svg)
+Why does just the last corner profit? The second arrow of the chair always stands at a right angle to the first one, so it turns to $(1,-1)$, the direction with the smallest eigenvalue. After a shift, the smallest one is the one that was nearest to $s$. So the last corner runs to the eigenvalue nearest to the shift, and the nearer the shift is, the faster it runs. On larger plates it is the same.
 
-Oliver, who had tasted success, wanted to begin with the corner at once, with $s=2$ in the very first plate. This leaves $0$ on the diagonal and $1$ beside it. Such a plate is a mirror, so the triangle has nothing to do. The round gives back $2$ and $2$, and the rattle can at most change its sign. One could go on like this until supper, and on the next day, and for ever.
+![Figure 4. The last number under the diagonal of a plate with five dials, without a shift and with a good one. The plate has 5, 4, 3, 2, 1 on the diagonal, 1 in all places next to it, and 0 elsewhere. Each mark on the vertical axis is a thousand times smaller than the one above it.](figs/04-en.svg)
 
-The cure is called the **Wilkinson shift**. Take the four numbers in the lower right corner as a small plate of its own. Its equation has degree two only, so one can solve it. Of its two roots take the one that is nearer to the last corner; if both are equally near, take any. For the bell this gives $3$ or $1$ at once, as a bell with two hammers is all corner.
+Oliver, who had tasted success, wanted to begin with the corner at once, with $s=2$ in the very first plate. This leaves $0$ on the diagonal and $1$ beside it. Such a plate is a mirror, so the triangle has nothing to do. The round gives back $2$ and $2$, and the rattle can at most change its sign. The next round is no better, and so on for ever.
 
-## A plate with five dials
+The cure is called the **Wilkinson shift**. Take the four numbers in the lower right corner as a small plate of its own. Its equation has degree two only, so one can solve it. Of its two roots take the one that is nearer to the last corner; if both are equally near, take any. For the bell this gives $3$ or $1$ at once, because there the corner is the whole plate.
 
-Now for the hall that was waiting. A plate with five lines has ten numbers below the diagonal. First one makes as many zeros as possible with mirrors, before the rounds begin. A mirror that works on lines 2 to 5 can send the first column to a multiple of two directions, so that only its two upper numbers remain. To stay with the same machine, one must use the mirror also from the right, and there it mixes the columns 2 to 5. It leaves column 1 alone, so the new zeros stay. Three such mirrors are enough for five dials, and $n-2$ for $n$.
+## Three mirrors for five dials
 
-![Figure 5. Three mirrors. A filled cell may hold any number, an empty one is a zero. Each mirror cleans one column, but only below the first line under the diagonal.](figs/05-en.svg)
+Now for the hall that was waiting. A plate with five rows has ten numbers below the diagonal. First one makes as many zeros as possible with mirrors, before the rounds begin. A mirror that works on rows 2 to 5 leaves the top number of column 1 alone. It can swing the four numbers below it into one direction, so that the first of them gets their whole length and the other three become $0$. To stay with the same machine, one must use the mirror also from the right, and there it mixes the columns 2 to 5. It leaves column 1 alone, so the new zeros stay. Three such mirrors are enough for five dials, and $n-2$ for $n$.
 
-What is left is a **Hessenberg matrix**: below the diagonal only the first slanting line may have numbers. Why not clean this line too? A mirror that did it would have to work on line 1 as well. Then, from the right, it would mix column 1 with the others, and fill it again.
+![Figure 5. Three mirrors. An empty cell is a zero, and a coloured one may hold any number. Blue cells lie on the diagonal or above it, and dark orange ones directly below it. The light orange ones are to become empty, one column with each mirror.](figs/05-en.svg)
 
-Nobody has a better trick of this kind. A list of mirrors that always ended at a triangle would show the eigenvalues after finitely many roots, sums and products. And each equation is the characteristic equation of some plate. So such a list would be a formula for all equations of degree five, and Niels Abel proved in 1824 that there is none. We take his proof on trust; it is in volume A5.
+What is left is a **Hessenberg matrix**: below the diagonal only the first slanting line may have numbers. Why not clean this line too? A mirror that did it would have to work on row 1 as well. Then, from the right, it would mix column 1 with the others, and fill it again.
 
-That was the answer for Gilmirk. If no rule solves the equation, one does not solve it. One goes round and round, and each round comes nearer. The rounds keep the form of Hessenberg, so they are cheap. When the last rattle is so small that the engine can no longer tell it from $0$ beside its neighbours, one writes $0$. The last corner is then an eigenvalue of a plate that is nearly ours. One notes it, crosses out the last line and the last column, and goes on with a smaller plate. This is **deflation**. With good shifts two or three rounds for each eigenvalue are usual.
+Nobody has a better trick of this kind. A list of mirrors that always ended at a triangle would show the eigenvalues after finitely many roots, sums and products. And each equation is the characteristic equation of some plate. So such a list would be a formula for all equations of degree five, and Niels Henrik Abel (not our professor) proved in 1824 that there is none. We take his proof on trust; it is in volume A5.
 
-| Part of the work | How often | What it is for |
-|---|---|---|
-| Mirrors | $n-2$ times, then never again | Zeros below the line under the diagonal |
-| Rounds with shift | Usually two or three for each eigenvalue | The last rattle goes to $0$ |
-| Deflation | Once for each eigenvalue | The plate becomes smaller |
+## One corner after another
 
-And since turns and mirrors do not enlarge an error, the whole method is backward stable, in the sense of the last tale. We take that on trust as well.
+That was the answer for Gilmirk. If no rule solves the equation, one goes round and round, and each round comes nearer. The rounds keep the form of Hessenberg, so they are cheap; this one can check by following the zeros. When the last rattle is so small that the engine can no longer tell it from $0$ beside its neighbours, one writes $0$. The last corner is then an eigenvalue of a plate that is nearly ours. One notes it, crosses out the last row and the last column, and goes on with a smaller plate. This is **deflation**.
 
-One plate remained in the drawer and made fun of it all. It is the quarter turn, $0$ and $-1$ above $1$ and $0$. It is a turn already, so $R$ does nothing, and each round gives the same plate. This is no wonder. The quarter turn keeps no direction in the plane, and its eigenvalues $i$ and $-i$ are not real. No real shift can come near to both. John Francis found a round that uses two such shifts at once and still calculates with real numbers only. Then the two numbers stay together in a small block of two lines, and one reads them from there.
+| Part of the work | How often |
+|---|---|
+| Mirrors | $n-2$ times, then never again |
+| Rounds with shift | Usually two or three for each eigenvalue |
+| Deflation | Once for each eigenvalue |
+
+The whole method is backward stable, in the sense of the last tale. We take that on trust as well.
+
+One plate remained in the drawer. It is the quarter turn, $0$ and $-1$ above $1$ and $0$. It is a turn already, so $R$ does nothing, and each round gives the same plate. The quarter turn keeps no direction in the plane, and its eigenvalues $i$ and $-i$ are not real. Each real number is equally far from both, so with a real shift neither of them is nearer. John Francis found a round that uses two such shifts at once and still calculates with real numbers only. Then the two numbers stay together in a small block of two rows, and one reads them from there.
 
 By evening the tube had its five eigenvalues, and the bell rang with two clear tones. Then somebody below cleared his throat, for a long time. He had a plate too, he said. It had a million dials. He had not brought it, because there is no cloth on which one could spread it. What do you do with a plate that is too large to be taken apart?
 
@@ -136,19 +142,19 @@ By evening the tube had its five eigenvalues, and the bell rang with two clear t
 
 ![Figure 6. The way of the tale. The upper row tells why it works, the lower row how one makes it fast.](figs/06-en.svg)
 
-Taking apart and putting together the other way round changes only the chair. Secretly the chair follows the powers of the plate, so the largest eigenvalue comes to the top and the smallest to the bottom. Mirrors do the coarse work once. Shifts make the rounds few.
+Taking apart and putting together the other way round changes only the chair. The chair follows the powers of the plate. So without shifts the largest eigenvalue comes to the top and the smallest to the bottom. Mirrors do the coarse work once, and shifts make the rounds few.
 
 ::: {.verse}
 **Round and Round**
 
-| Unscrew the turn, unscrew the wedge,
+| Unscrew the triangle and turn,
 |     And swap the two about.
 | The tones were always in the bell.
 |     The rounds will bring them out.
 |
-| A shift will make the rattle fall,
+| A shift will make the rattle fall
 |     If it is near a tone.
-| And when it is too small to hear,
+| When there is nothing left to hear,
 |     That corner stands alone.
 :::
 
@@ -182,7 +188,7 @@ The letter $I$ is the plate that does nothing, with $1$ on the diagonal, and $Q^
 | Shift | Lifting the scale | To make the rounds few |
 | Deflation | The last corner stands alone | To be finished some day |
 
-Programs ask for eigenvalues when a bridge sways, when a molecule sings in the light, and when a page of the web wants to know its rank. For plates of moderate size they nearly all go round like this.
+Programs ask for eigenvalues when a bridge sways, when a molecule sings in the light, and when the wing of an aeroplane must not begin to flutter. For plates of moderate size they nearly all go round like this.
 
 ## Think about it
 
@@ -196,7 +202,7 @@ Programs ask for eigenvalues when a bridge sways, when a molecule sings in the l
 
 ## History notes
 
-**Two people at the same time.** John Francis in England sent in his first paper on the QR algorithm in October 1959. Vera Kublanovskaya in Leningrad sent in hers in July 1960, and her papers came out in 1961 and 1962. Both had begun independently, and both had started from an earlier method of Heinz Rutishauser, with other triangles in place of the turn. In 2000 the method of Francis was number six in a list of ten algorithms of the century.
+**Two people at the same time.** John Francis in England sent in his first paper on the QR algorithm in October 1959. Vera Kublanovskaya in Leningrad sent in hers in July 1960, and her papers came out in 1961 and 1962. Both had begun independently, and both had started from an earlier method of Heinz Rutishauser, with a second triangle in place of the turn. In 2000 the method of Francis was number six in a list of ten algorithms of the century.
 
 *Source: G. Golub and F. Uhlig, The QR algorithm: 50 years later, IMA Journal of Numerical Analysis 29 (2009).*
 
@@ -204,6 +210,6 @@ Programs ask for eigenvalues when a bridge sways, when a molecule sings in the l
 
 *Source: G. Golub and F. Uhlig, The QR algorithm: 50 years later, IMA Journal of Numerical Analysis 29 (2009).*
 
-**An example that said no.** At school Niels Abel believed that he had a formula for equations of degree five. The mathematician Ferdinand Degen asked him for an example with numbers, and while Abel worked it out, he found his own mistake. In 1824 he proved that no such formula exists, and had the work printed at his own expense.
+**An example that said no.** At school Niels Henrik Abel believed that he had a formula for equations of degree five. The mathematician Ferdinand Degen asked him for an example with numbers, and while Abel worked it out, he found his own mistake. In 1824 he proved that no such formula exists, and had the work printed at his own expense.
 
 *Source: J. J. O'Connor and E. F. Robertson, Niels Henrik Abel, MacTutor History of Mathematics, University of St Andrews.*

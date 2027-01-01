@@ -13,15 +13,15 @@ Phía sau bộ máy có một tấm biển nhỏ bằng đồng, cho biết hai 
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}.$$
 
-Mỗi cột thuộc về một cái búa. Đẩy búa thứ nhất một cú $1$ thì chính nó đáp lại $2$, còn búa bên cạnh đáp lại $1$. Số $1$ nằm ngoài đường chéo chính là tiếng rè. Nếu chỗ ấy là $0$ thì búa nào lo việc búa nấy, và hai số trên đường chéo sẽ là hai trị riêng, tức là hai tiếng trong của chuông.
+Mỗi cột thuộc về một cái búa. Đẩy búa thứ nhất một cú mạnh bằng $1$ thì chính nó đáp lại $2$, còn búa bên cạnh đáp lại $1$. Số $1$ nằm ngoài đường chéo chính là tiếng rè. Nếu chỗ ấy là $0$ thì búa nào lo việc búa nấy, và hai số trên đường chéo sẽ là hai trị riêng, tức là hai tiếng trong của chuông.
 
 ## Một phép quay và một tam giác
 
-Bộ máy tháo ra được hai mảnh. Alice nhận ra kiểu này từ Chương 10 của A1: tấm biển nào cũng là một phép quay $Q$ nhân với một tam giác $R$. Phép quay ở đây là tấm biển không làm đổi độ dài nào, góc nào, còn tam giác là tấm biển chỉ có số $0$ bên dưới đường chéo. Cột đầu của $A$ là $(2;1)$, dài $\sqrt5$. Vậy $Q$ là phép quay đưa phương thứ nhất vào phương của $(2;1)$. Phần còn lại là $R$:
+Bộ máy tháo ra được hai mảnh. Alice nhận ra kiểu này từ Chương 10 của A1: tấm biển nào cũng là một phép quay $Q$ nhân với một tam giác $R$. Phép quay ở đây là tấm biển không làm đổi độ dài nào, góc nào, nên kể cả tấm gương; trong sách nó tên là ma trận trực giao. Còn tam giác là tấm biển chỉ có số $0$ bên dưới đường chéo. Cột đầu của $A$ là $(2;1)$, dài $\sqrt5$. Vậy $Q$ là phép quay đưa phương thứ nhất vào phương của $(2;1)$. Phần còn lại là $R$:
 
 $$\begin{pmatrix}2&1\\1&2\end{pmatrix}=\frac1{\sqrt5}\begin{pmatrix}2&-1\\1&2\end{pmatrix}\cdot\frac1{\sqrt5}\begin{pmatrix}5&4\\0&3\end{pmatrix}.$$
 
-Có thể nhân lại để thử: $2\cdot5$ chia cho $5$ được $2$, rồi $2\cdot4-1\cdot3=5$ chia cho $5$ được $1$, và cứ thế.
+Có thể nhân lại để thử: $2\cdot5$ chia cho $5$ được $2$, và cứ thế.
 
 ![Hình 1. Tấm biển làm gì với một đường tròn, chia thành hai bước. Trước hết tam giác kéo dài và làm nghiêng, sau đó phép quay xoay nó đi.](figs/01-vi.svg)
 
@@ -34,7 +34,7 @@ Chuông bớt rè.
 
 | Mười giờ tháo chuông ra,
 | Hai giờ lắp xong xuôi.
-| Mảnh đáng nằm phía trước
+| Mảnh lẽ ra phía trước
 | Cậu vặn ra sau rồi.
 |
 | "Lắp ngược là hỏng mất!"
@@ -82,53 +82,59 @@ Nhưng vì sao ghế lại xoay về phía này chứ không phải phía khác?
 
 $$\begin{gathered}A^2=Q_1R_1\,Q_1R_1=Q_1\,(R_1Q_1)\,R_1\\=Q_1Q_2\,R_2R_1.\end{gathered}$$
 
-Với $A^3$ và mọi lũy thừa khác cũng làm được như thế. Tất cả các phép quay gộp lại, $Q_1Q_2\cdots Q_k$, nhân với một tam giác thì được $A^k$. Mà tam giác chỉ đưa phương thứ nhất thành một bội của chính nó. Vậy mũi tên thứ nhất của chiếc ghế đã xoay, tức là $Q_1Q_2\cdots Q_k$ đặt vào $(1;0)$, có cùng phương với $A^k$ đặt vào $(1;0)$. Việc đảo các mảnh đã âm thầm dùng lại tấm biển cũ hết lần này đến lần khác:
+Với $A^3$ và mọi lũy thừa khác cũng thế. Tất cả các phép quay gộp lại, $Q_1Q_2\cdots Q_k$, nhân với một tam giác thì được $A^k$. Mà tam giác chỉ đưa phương thứ nhất thành một bội của chính nó. Vậy mũi tên thứ nhất của chiếc ghế đã xoay, tức là $Q_1Q_2\cdots Q_k$ đặt vào $(1;0)$, có cùng phương với $A^k$ đặt vào $(1;0)$. Việc đảo các mảnh đã dùng lại tấm biển cũ hết lần này đến lần khác:
 
 $$(1;0)\to(2;1)\to(5;4)\to(14;13)\to\cdots$$
 
 ![Hình 3. Mũi tên thứ nhất của chiếc ghế sau 0, 1, 2 và 3 vòng, đều vẽ dài bằng nhau. Đường nét đứt là phương (1; 1).](figs/03-vi.svg)
 
-Các mũi tên này ngả dần về $(1;1)$, phương mà tấm biển kéo dài $3$ lần, vì $A$ đưa $(1;1)$ thành $(3;3)$. Đó là phương pháp lũy thừa ở Chương 8 của A1. Phương $(1;-1)$ thì chỉ được nhân với $1$. Vậy qua mỗi vòng, phần lệch lại kém phần đúng thêm $3$ lần. Trong bảng, tiếng rè cũng giảm như vậy: $0{,}2195$, $0{,}0740$, $0{,}0247$. Nhanh hay chậm là do tỉ số của hai trị riêng.
+Các mũi tên này ngả dần về $(1;1)$, phương mà tấm biển kéo dài $3$ lần, vì $A$ đưa $(1;1)$ thành $(3;3)$. Đó là phương pháp lũy thừa ở Chương 8 của A1. Phương $(1;-1)$ thì chỉ được nhân với $1$. Vậy qua mỗi vòng, tỉ số giữa phần lệch và phần đúng lại nhỏ đi $3$ lần.
 
-Nếu tấm biển có nhiều mặt số hơn thì mỗi số nằm ngay dưới đường chéo giảm theo tốc độ riêng. Hãy xếp các trị riêng theo độ lớn, $\lvert\lambda_1\rvert>\lvert\lambda_2\rvert>\cdots$. Nếu các độ lớn đều khác nhau, và lúc đầu không rơi vào một trong những trường hợp xui xẻo hiếm gặp, thì về lâu dài, số ở cột $j$ mỗi vòng giảm theo hệ số $\lvert\lambda_{j+1}/\lambda_j\rvert$. Lý do vẫn như trên, chỉ thay mũi tên thứ nhất bằng mặt phẳng và những không gian lớn hơn. Tập C3 sẽ trình bày đầy đủ.
+Chuyện ấy thì liên quan gì đến tiếng rè? Giả sử mũi tên thứ nhất của chiếc ghế đã tới đúng phương $(1;1)$. Tấm biển chỉ kéo mũi tên này dài ra $3$ lần. Ai ngồi ở chiếc ghế ấy thì gọi nó là $(1;0)$, và thấy nó biến thành $(3;0)$. Vậy cột đầu trên tấm biển của người ấy là $(3;0)$, và ở chỗ của tiếng rè chỉ còn số $0$. Mũi tên càng gần $(1;1)$ thì tiếng rè càng nhỏ: $0{,}2195$, $0{,}0740$, $0{,}0247$, số sau chừng một phần ba số trước. Nhanh hay chậm là do tỉ số của hai trị riêng.
+
+Nếu tấm biển có nhiều mặt số hơn thì mỗi số nằm ngay dưới đường chéo giảm theo tốc độ riêng. Hãy xếp các trị riêng theo độ lớn, $\lvert\lambda_1\rvert>\lvert\lambda_2\rvert>\cdots$. Nếu các độ lớn đều khác nhau, và lúc đầu không rơi vào một trong những trường hợp xui xẻo hiếm gặp, thì về lâu dài, số ở cột $j$ mỗi vòng giảm theo hệ số $\lvert\lambda_{j+1}/\lambda_j\rvert$. Điều này ta tạm tin cho đến tập C3.
 
 ## Nhích thước đi một chút
 
-Với $3$ và $1$ thì mọi chuyện nhanh. Với $10$ và $9{,}9$ thì hệ số là $0{,}99$, và phải chừng $229$ vòng mới được thêm một chữ số, vì $0{,}99^{229}$ vào khoảng một phần mười. Bác Gilmirk chẳng vội gì, nhưng bác cũng muốn được nghe chuông trong thế kỷ này.
+Với $3$ và $1$ thì mọi chuyện nhanh. Với $10$ và $9{,}9$ thì hệ số là $0{,}99$, và phải chừng $229$ vòng mới được thêm một chữ số, vì $0{,}99^{229}$ vào khoảng một phần mười.
 
-Có một cách giúp. Hãy bớt một số $s$ ở cả đường chéo. Mọi trị riêng cùng giảm đi $s$. Làm một vòng, rồi cộng trả lại $s$:
+Có một cách giúp. Hãy bớt cùng một số $s$ ở mọi số trên đường chéo. Mọi trị riêng cùng giảm đi $s$. Làm một vòng, rồi cộng trả lại $s$:
 
 $$A-sI=QR,\qquad A'=RQ+sI.$$
 
-Quay đi rồi quay lại thì $sI$ vẫn là $sI$, nên $A'$ vẫn bằng $Q^{\mathsf T}AQ$, vẫn cái chuông ấy. Nhưng tốc độ thì đã khác. Sau vòng 1, góc dưới ghi $1{,}2$, mà giá trị thật là $1$. Với **phép dịch** $s=1{,}2$, các trị riêng tạm thời là $1{,}8$ và $-0{,}2$, và tỉ số độ lớn của chúng là $\frac19$ thay cho $\frac13$. Thế là tiếng rè giảm từ $0{,}6$ xuống chừng $0{,}074$ chỉ trong một vòng. Không có phép dịch thì phải mất hai vòng. Nếu lần sau lại dịch theo góc dưới mới thì tiếng rè còn $0{,}0001$. Góc càng tốt thì phép dịch càng tốt, và góc tiếp theo lại càng tốt hơn.
+Quay đi rồi quay lại thì $sI$ vẫn là $sI$, nên $A'$ vẫn bằng $Q^{\mathsf T}AQ$, vẫn cái chuông ấy. Nhưng tốc độ thì đã khác. Sau vòng 1, góc dưới ghi $1{,}2$, mà giá trị thật là $1$. Với **phép dịch** $s=1{,}2$, các trị riêng tạm thời là $1{,}8$ và $-0{,}2$, và tỉ số độ lớn của chúng là $\frac19$ thay cho $\frac13$. Thế là tiếng rè giảm từ $0{,}6$ xuống chừng $0{,}074$ chỉ trong một vòng. Không có phép dịch thì phải mất hai vòng. Nếu lần sau lại dịch theo góc dưới mới thì tiếng rè còn $0{,}0001$.
 
-![Hình 4. Số cuối cùng dưới đường chéo của một tấm biển năm mặt số, khi không có phép dịch và khi có phép dịch tốt. Trên trục đứng, mỗi vạch nhỏ hơn vạch trên nó một nghìn lần.](figs/04-vi.svg)
+Vì sao chính góc cuối được lợi? Mũi tên thứ hai của chiếc ghế lúc nào cũng vuông góc với mũi tên thứ nhất, nên nó ngả về $(1;-1)$, phương có trị riêng nhỏ nhất. Sau phép dịch, trị riêng nhỏ nhất chính là trị riêng trước đó gần $s$ nhất. Vậy góc cuối tiến về trị riêng gần $s$ nhất, và $s$ càng gần thì nó tiến càng nhanh. Với những tấm biển lớn hơn cũng vậy.
 
-Oliver đang đà thắng lợi, muốn bắt đầu luôn bằng con số ở góc, tức là $s=2$ ngay với tấm biển đầu tiên. Khi ấy trên đường chéo còn lại $0$, bên cạnh là $1$. Một tấm biển như thế là tấm gương, và tam giác chẳng có việc gì làm. Vòng ấy trả lại $2$ và $2$, còn tiếng rè thì cùng lắm là đổi dấu. Cứ thế có thể làm đến bữa tối, sang hôm sau, rồi mãi mãi.
+![Hình 4. Số cuối cùng dưới đường chéo của một tấm biển năm mặt số, khi không có phép dịch và khi có phép dịch tốt. Tấm biển ấy có 5, 4, 3, 2, 1 trên đường chéo, số 1 ở mọi chỗ sát đường chéo và số 0 ở các chỗ khác. Trên trục đứng, mỗi vạch nhỏ hơn vạch trên nó một nghìn lần.](figs/04-vi.svg)
 
-Thuốc chữa có tên là **phép dịch Wilkinson**. Lấy bốn số ở góc dưới bên phải làm một tấm biển nhỏ riêng. Phương trình của nó chỉ có bậc hai nên giải được. Trong hai nghiệm, chọn nghiệm gần con số ở góc cuối hơn, còn nếu hai nghiệm cách đều con số ấy thì chọn nghiệm nào cũng được. Với cái chuông thì cách này cho ngay $3$ hoặc $1$, vì chuông hai búa thì cả tấm biển chính là góc ấy.
+Oliver đang đà thắng lợi, muốn bắt đầu luôn bằng con số ở góc, tức là $s=2$ ngay với tấm biển đầu tiên. Khi ấy trên đường chéo còn lại $0$, bên cạnh là $1$. Một tấm biển như thế là tấm gương, và tam giác chẳng có việc gì làm. Vòng ấy trả lại $2$ và $2$, còn tiếng rè thì cùng lắm là đổi dấu. Vòng sau cũng chẳng khá hơn, và cứ thế mãi.
 
-## Tấm biển năm mặt số
+Thuốc chữa có tên là **phép dịch Wilkinson**. Lấy bốn số ở góc dưới bên phải làm một tấm biển nhỏ riêng. Phương trình của nó chỉ có bậc hai nên giải được. Trong hai nghiệm, chọn nghiệm gần con số ở góc cuối hơn, còn nếu hai nghiệm cách đều con số ấy thì chọn nghiệm nào cũng được. Với cái chuông thì cách này cho ngay $3$ hoặc $1$, vì ở đây góc ấy chính là cả tấm biển.
 
-Giờ đến gian xưởng đang chờ. Tấm biển năm dòng có mười số nằm dưới đường chéo. Trước khi bắt đầu các vòng, người ta dùng gương tạo ra càng nhiều số $0$ càng tốt. Một tấm gương chỉ động đến các dòng từ 2 đến 5 có thể làm cho cột thứ nhất chỉ còn hai số trên cùng. Muốn vẫn là cỗ máy cũ thì phải dùng gương cả ở bên phải, và ở đó nó trộn các cột từ 2 đến 5. Nó không đụng đến cột 1, nên những số $0$ mới vẫn còn nguyên. Với năm mặt số, ba tấm gương như thế là đủ. Với $n$ mặt số thì cần $n-2$ tấm.
+## Ba tấm gương cho năm mặt số
 
-![Hình 5. Ba tấm gương. Ô tô màu có thể chứa số bất kỳ, ô trống là số 0. Mỗi tấm gương dọn một cột, nhưng chỉ dọn bên dưới đường xiên đầu tiên dưới đường chéo.](figs/05-vi.svg)
+Giờ đến gian xưởng đang chờ. Tấm biển năm hàng có mười số nằm dưới đường chéo. Trước khi bắt đầu các vòng, người ta dùng gương tạo ra càng nhiều số $0$ càng tốt. Một tấm gương chỉ động đến các hàng từ 2 đến 5 thì để yên số trên cùng của cột 1. Nó có thể xoay bốn số bên dưới về cùng một phương, để số đầu trong bốn số nhận trọn độ dài, còn ba số kia thành $0$. Muốn vẫn là cỗ máy cũ thì phải dùng gương cả ở bên phải, và ở đó nó trộn các cột từ 2 đến 5. Nó không đụng đến cột 1, nên những số $0$ mới vẫn còn nguyên. Với năm mặt số, ba tấm gương như thế là đủ. Với $n$ mặt số thì cần $n-2$ tấm.
 
-Cái còn lại là một **ma trận Hessenberg**: bên dưới đường chéo, chỉ đường xiên đầu tiên được phép có số. Sao không dọn nốt đường xiên ấy? Tấm gương làm việc đó phải động đến cả dòng 1. Thế rồi khi dùng ở bên phải, nó trộn cột 1 với các cột khác, và cột ấy lại đầy số như cũ.
+![Hình 5. Ba tấm gương. Ô trống là số 0, ô có màu có thể chứa số bất kỳ. Ô xanh nằm trên đường chéo hoặc phía trên nó, ô cam đậm nằm ngay dưới đường chéo. Các ô cam nhạt là chỗ cần dọn, mỗi tấm gương dọn một cột.](figs/05-vi.svg)
 
-Theo kiểu này thì chẳng ai có mẹo nào hay hơn. Giả sử có một danh sách gương bao giờ cũng dẫn đến tam giác, thì sau hữu hạn phép cộng, trừ, nhân, chia và khai căn, ta đọc được mọi trị riêng. Mà phương trình nào cũng là phương trình đặc trưng của một tấm biển nào đó. Vậy danh sách ấy sẽ là công thức nghiệm cho mọi phương trình bậc năm, còn Niels Abel đã chứng minh năm 1824 rằng không có công thức như thế. Chứng minh của ông ta tạm tin, nó nằm ở tập A5.
+Cái còn lại là một **ma trận Hessenberg**: bên dưới đường chéo, chỉ đường xiên đầu tiên được phép có số. Sao không dọn nốt đường xiên ấy? Tấm gương làm việc đó phải động đến cả hàng 1. Thế rồi khi dùng ở bên phải, nó trộn cột 1 với các cột khác, và cột ấy lại đầy số như cũ.
 
-Đó là câu trả lời cho bác Gilmirk. Không quy tắc nào giải được phương trình thì ta đừng giải nữa. Ta cứ đi hết vòng này đến vòng khác, và mỗi vòng lại đến gần hơn. Các vòng giữ nguyên dạng Hessenberg nên tốn ít công. Khi tiếng rè cuối cùng nhỏ đến mức đứng cạnh các số bên cạnh, máy không còn phân biệt được nó với $0$, thì người ta ghi luôn $0$. Lúc ấy con số ở góc cuối là một trị riêng của một tấm biển gần như tấm của ta. Ghi nó lại, gạch dòng cuối và cột cuối, rồi làm tiếp với tấm biển nhỏ hơn. Việc này gọi là **cắt bớt**. Với phép dịch tốt, thường chỉ cần hai hay ba vòng cho mỗi trị riêng.
+Theo kiểu này thì chẳng ai có mẹo nào hay hơn. Giả sử có một danh sách gương bao giờ cũng dẫn đến tam giác, thì sau hữu hạn phép cộng, trừ, nhân, chia và khai căn, ta đọc được mọi trị riêng. Mà phương trình nào cũng là phương trình đặc trưng của một tấm biển nào đó. Vậy danh sách ấy sẽ là công thức nghiệm cho mọi phương trình bậc năm, còn Niels Henrik Abel (không phải Giáo sư Abel của chúng ta) đã chứng minh năm 1824 rằng không có công thức như thế. Chứng minh ấy thì ta tạm tin, nó nằm ở tập A5.
 
-| Phần việc | Bao nhiêu lần | Để làm gì |
-|---|---|---|
-| Gương | $n-2$ lần, rồi thôi hẳn | Tạo số $0$ bên dưới đường xiên dưới đường chéo |
-| Vòng có phép dịch | Thường hai hay ba vòng cho mỗi trị riêng | Đưa tiếng rè cuối cùng về $0$ |
-| Cắt bớt | Mỗi trị riêng một lần | Làm tấm biển nhỏ đi |
+## Hết góc này đến góc khác
 
-Và vì phép quay cũng như tấm gương không làm sai số lớn lên, cả cách tính này ổn định lùi, theo nghĩa của truyện trước. Điều này ta cũng tạm tin.
+Đó là câu trả lời cho bác Gilmirk. Không quy tắc nào giải được phương trình thì ta cứ đi hết vòng này đến vòng khác, và mỗi vòng lại đến gần hơn. Các vòng giữ nguyên dạng Hessenberg nên tốn ít công; cứ lần theo các số $0$ là thử lại được điều này. Khi tiếng rè cuối cùng nhỏ đến mức so với các số xung quanh, máy coi nó như $0$, thì người ta ghi luôn $0$. Lúc ấy con số ở góc cuối là một trị riêng của một tấm biển gần như tấm của ta. Ghi nó lại, gạch hàng cuối và cột cuối, rồi làm tiếp với tấm biển nhỏ hơn. Việc này gọi là **cắt bớt** (deflation).
 
-Trong ngăn kéo còn một tấm biển cứ như trêu ngươi tất cả. Đó là phép quay một phần tư vòng, hàng trên ghi $0$ và $-1$, hàng dưới ghi $1$ và $0$. Nó vốn đã là phép quay, nên $R$ chẳng làm gì, và vòng nào cũng trả lại đúng tấm biển ấy. Cũng chẳng có gì lạ. Phép quay này không giữ nguyên phương nào trong mặt phẳng, và các trị riêng $i$ và $-i$ của nó không phải số thực. Chẳng số thực nào nằm gần được cả hai. John Francis đã tìm ra một kiểu vòng dùng hai phép dịch như thế cùng một lúc mà vẫn chỉ tính với số thực. Khi ấy hai số này ở lại cùng nhau trong một khối nhỏ hai dòng, và người ta đọc chúng từ đó.
+| Phần việc | Bao nhiêu lần |
+|---|---|
+| Gương | $n-2$ lần, rồi thôi hẳn |
+| Vòng có phép dịch | Thường hai hay ba vòng cho mỗi trị riêng |
+| Cắt bớt | Mỗi trị riêng một lần |
+
+Cả cách tính này ổn định lùi, theo nghĩa của truyện trước. Điều này ta cũng tạm tin.
+
+Trong ngăn kéo còn một tấm biển. Đó là phép quay một phần tư vòng, hàng trên ghi $0$ và $-1$, hàng dưới ghi $1$ và $0$. Nó vốn đã là phép quay, nên $R$ chẳng làm gì, và vòng nào cũng trả lại đúng tấm biển ấy. Phép quay này không giữ nguyên phương nào trong mặt phẳng, và các trị riêng $i$ và $-i$ của nó không phải số thực. Số thực nào cũng cách đều hai số ấy, nên dịch theo số thực thì chẳng số nào gần hơn số nào. John Francis đã tìm ra một kiểu vòng dùng hai phép dịch như thế cùng một lúc mà vẫn chỉ tính với số thực. Khi ấy hai số này ở lại cùng nhau trong một khối nhỏ hai hàng, và người ta đọc chúng từ đó.
 
 Chiều tối, cái ống đã nhận đủ năm trị riêng, và chuông ngân lên hai tiếng trong. Rồi bên dưới có ai hắng giọng, hắng mãi. Người ấy bảo mình cũng có một tấm biển. Nó có một triệu mặt số. Người ấy không mang theo, vì chẳng tấm vải nào trải đủ cho nó. Làm gì đây với một tấm biển lớn đến mức không tháo ra được?
 
@@ -136,15 +142,15 @@ Chiều tối, cái ống đã nhận đủ năm trị riêng, và chuông ngân
 
 ![Hình 6. Đường đi của truyện. Hàng trên cho biết vì sao cách này đúng, hàng dưới cho biết làm sao để nó nhanh.](figs/06-vi.svg)
 
-Tháo ra rồi lắp theo thứ tự ngược lại chỉ làm xoay chiếc ghế. Chiếc ghế âm thầm đi theo các lũy thừa của tấm biển, nên trị riêng lớn nhất lên trên cùng, trị riêng nhỏ nhất xuống dưới cùng. Gương làm phần việc nặng đúng một lần. Phép dịch làm cho số vòng ít đi.
+Tháo ra rồi lắp theo thứ tự ngược lại chỉ làm xoay chiếc ghế. Chiếc ghế đi theo các lũy thừa của tấm biển. Vì thế, khi không có phép dịch, trị riêng lớn nhất lên trên cùng, trị riêng nhỏ nhất xuống dưới cùng. Gương làm phần việc nặng đúng một lần, còn phép dịch làm cho số vòng ít đi.
 
 ::: {.verse}
 **Hết vòng này đến vòng kia**
 
-| Tháo phép quay ra trước,
-| Tam giác đổi chỗ sau.
+| Tháo phép quay, tam giác,
+| Rồi đổi chỗ cho nhau.
 | Hai tiếng trong vẫn đó,
-| Đi vòng là gặp nhau.
+| Nào có mất đi đâu.
 |
 | Dịch thước gần đúng chỗ,
 | Tiếng rè lặng rất mau.
@@ -160,7 +166,7 @@ Tháo ra rồi lắp theo thứ tự ngược lại chỉ làm xoay chiếc gh�
 >
 > nên $A'$ có cùng các trị riêng với $A$.
 >
-> **Các phép quay gom lại điều gì.** Khi không có phép dịch, $A^k=(Q_1\cdots Q_k)(R_k\cdots R_1)$.
+> **Gộp các phép quay.** Khi không có phép dịch, $A^k=(Q_1\cdots Q_k)(R_k\cdots R_1)$.
 >
 > **Dạng Hessenberg.** Với mỗi ma trận thực $n\times n$ có $n-2$ phép phản xạ mà tích $Q$ của chúng làm cho $Q^{\mathsf T}AQ$ chỉ có số $0$ bên dưới đường xiên đầu tiên dưới đường chéo. Một bước QR làm bằng các phép quay trong hai tọa độ liền nhau thì giữ nguyên dạng này.
 >
@@ -170,7 +176,7 @@ Tháo ra rồi lắp theo thứ tự ngược lại chỉ làm xoay chiếc gh�
 >
 > ở mỗi bước, trừ những cách bắt đầu xui xẻo hiếm gặp.
 
-Chữ $I$ là tấm biển không làm gì, trên đường chéo toàn số $1$, còn $Q^{\mathsf T}$ là $Q$ đã đổi hàng thành cột. Khẳng định thứ nhất không cần điều kiện nào. Nó chỉ dài hai dòng: $R=Q^{\mathsf T}(A-sI)$, nên $RQ+sI=Q^{\mathsf T}AQ-sQ^{\mathsf T}Q+sI$, và hai số hạng cuối triệt tiêu nhau. Tốc độ khi không có phép dịch cũng theo công thức ấy, với $s=0$.
+Chữ $I$ là tấm biển không làm gì, trên đường chéo toàn số $1$, còn $Q^{\mathsf T}$ là $Q$ đã đổi hàng thành cột. Khẳng định thứ nhất không cần điều kiện nào. Chỉ cần viết: $R=Q^{\mathsf T}(A-sI)$, nên $RQ+sI=Q^{\mathsf T}AQ-sQ^{\mathsf T}Q+sI$, và hai số hạng cuối triệt tiêu nhau. Tốc độ khi không có phép dịch cũng theo công thức ấy, với $s=0$.
 
 ## Sổ tay của Alice
 
@@ -182,7 +188,7 @@ Chữ $I$ là tấm biển không làm gì, trên đường chéo toàn số $1$
 | Phép dịch | Nhích thước đi một chút | Làm số vòng ít đi |
 | Cắt bớt | Góc cuối đứng một mình | Để có ngày xong việc |
 
-Người ta cần đến trị riêng khi một cây cầu đung đưa, khi một phân tử rung lên dưới ánh sáng, khi một trang mạng muốn biết mình đứng thứ mấy. Với những tấm biển cỡ vừa, hầu như các chương trình đều đi vòng như thế này.
+Người ta cần đến trị riêng khi một cây cầu đung đưa, khi một phân tử rung lên dưới ánh sáng, khi cánh máy bay không được phép rung bần bật. Với những tấm biển cỡ vừa, hầu như các chương trình đều đi vòng như thế này.
 
 ## Thử nghĩ xem
 
@@ -196,7 +202,7 @@ Người ta cần đến trị riêng khi một cây cầu đung đưa, khi mộ
 
 ## Ghi chú lịch sử
 
-**Hai người cùng một lúc.** John Francis ở Anh gửi bài báo đầu tiên về thuật toán QR vào tháng 10 năm 1959. Vera Kublanovskaya ở Leningrad gửi bài của bà vào tháng 7 năm 1960, và các bài báo của bà ra mắt năm 1961 và 1962. Hai người bắt đầu độc lập với nhau, và đều xuất phát từ một cách tính có trước của Heinz Rutishauser, trong đó chỗ của phép quay là một tam giác khác. Năm 2000, cách tính của Francis đứng thứ sáu trong một danh sách mười thuật toán của thế kỷ.
+**Hai người cùng một lúc.** John Francis ở Anh gửi bài báo đầu tiên về thuật toán QR vào tháng 10 năm 1959. Vera Kublanovskaya ở Leningrad gửi bài của bà vào tháng 7 năm 1960, và các bài báo của bà ra mắt năm 1961 và 1962. Hai người bắt đầu độc lập với nhau, và đều xuất phát từ một cách tính có trước của Heinz Rutishauser, trong đó thay cho phép quay là một tam giác nữa. Năm 2000, cách tính của Francis đứng thứ sáu trong một danh sách mười thuật toán của thế kỷ.
 
 *Nguồn: G. Golub và F. Uhlig, The QR algorithm: 50 years later, IMA Journal of Numerical Analysis 29 (2009).*
 
@@ -204,6 +210,6 @@ Người ta cần đến trị riêng khi một cây cầu đung đưa, khi mộ
 
 *Nguồn: G. Golub và F. Uhlig, The QR algorithm: 50 years later, IMA Journal of Numerical Analysis 29 (2009).*
 
-**Một ví dụ biết nói không.** Hồi còn đi học, Niels Abel tin rằng mình đã có công thức cho phương trình bậc năm. Nhà toán học Ferdinand Degen xin ông một ví dụ bằng số, và khi làm ví dụ ấy, Abel tự tìm ra chỗ sai của mình. Năm 1824 ông chứng minh rằng không có công thức nào như thế, rồi bỏ tiền túi ra in công trình.
+**Một ví dụ biết nói không.** Hồi còn đi học, Niels Henrik Abel tin rằng mình đã có công thức cho phương trình bậc năm. Nhà toán học Ferdinand Degen xin ông một ví dụ bằng số, và khi làm ví dụ ấy, Abel tự tìm ra chỗ sai của mình. Năm 1824 ông chứng minh rằng không có công thức nào như thế, rồi bỏ tiền túi ra in công trình.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, Niels Henrik Abel, MacTutor History of Mathematics, University of St Andrews.*
