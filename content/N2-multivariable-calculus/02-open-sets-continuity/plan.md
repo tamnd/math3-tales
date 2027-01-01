@@ -1,6 +1,6 @@
 # Plan: A Fence in the Fog
 
-N2, Chapter 2, sections 2.1 to 2.6 and the workshop. This page is for writers. The place is a mountain meadow in the fog. The guest is the shepherd, who has no name. He has seventeen sheep, one goat with a bell, a round meadow, a square meadow, and a house of wood.
+N2, Chapter 2, sections 2.1 to 2.6 and the workshop. This page is for writers. The place is a mountain meadow in the fog. The guest is the shepherd, who has no name. He has seventeen sheep, one goat with a bell, a round meadow, and a house of wood.
 
 The question of the chapter: what does "near" mean when nobody can see the place? The answer: one person names a circle, and the other person must answer it.
 
@@ -8,7 +8,8 @@ The question of the chapter: what does "near" mean when nobody can see the place
 
 - The round meadow has a radius of 100 steps. Its middle post stands at (0, 0). The first number is steps to the east, the second is steps to the north.
 - The post of the goat stands on the fence at (60, 80). The distance to the middle is 100.
-- The square meadow is 128 steps long. The south-west corner is at (0, 0).
+- The map of Alice is a square sheet for 256 steps. The middle post is in its middle, so the round meadow fits.
+- Behind the house stands the garden post. There an old wall of earth and its ditch end, with the height xy²/(x² + y⁴). Before the house the ground has the height x²y/(x² + y²). Each of the two grounds has its own (0, 0).
 - "Without its fence" and "with its fence" say if the places on the line belong to the meadow. A dashed line does not belong, a full line does.
 - The fog stays from the first tale to the last one. It hurts nobody. It goes away in the workshop.
 
