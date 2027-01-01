@@ -34,7 +34,7 @@ What can the bender make? One sheet with one gutter has a height such as $x^2$ o
 
 $$(x+2y)^2=x^2+4xy+4y^2.$$
 
-There it was, the bit in the middle! Her square had swallowed $4xy$ whole. It had only brought too much of $y^2$ with it, four pieces where the order wanted one. So three have to go back:
+There it was, the bit in the middle! But too much of $y^2$ had come with it, four pieces where the order wanted one. So three have to go back:
 
 $$x^2+4xy+y^2=(x+2y)^2-3y^2.$$
 
@@ -50,7 +50,7 @@ At $(1,1)$ the two sheets give $9-3=6$, and at $(1,-1)$ they give $1-3=-2$. Two 
 
 The meter of the last tale can show the height. Its plate is $\begin{pmatrix}1&2\\2&1\end{pmatrix}$, and if you push the same arrow under both feet, it reads $x^2+4xy+y^2$. The plate has the $2$ twice, and together they make the $4$. Now the plate depends on the rods. Which rods clear the $2$?
 
-The first new rod should be flat for the second sheet, so it needs $y=0$, and $x+2y=1$ gives it its length. It is $\mathbf r_1=(1,0)$. The second one lies in the gutter of the first sheet, where $x+2y=0$, and it has $y=1$. It is $\mathbf r_2=(-2,1)$. Alice put them under her feet, two at a time:
+Each sheet has its gauge, $x+2y$ or $y$, and each new rod should read $1$ on its own gauge and $0$ on the other. For the first rod $x+2y=1$ and $y=0$, so it is $\mathbf r_1=(1,0)$. For the second $x+2y=0$ and $y=1$, so it is $\mathbf r_2=(-2,1)$, and it lies in the gutter of the first sheet. Alice put them under her feet, two at a time:
 
 $$B(\mathbf r_1,\mathbf r_2)=1\cdot(-2)+2\cdot1=0,\qquad B(\mathbf r_2,\mathbf r_2)=4-8+1=-3.$$
 
@@ -64,9 +64,11 @@ Two vectors with $B(\mathbf u,\mathbf v)=0$ are called **orthogonal for the form
 
 The next line of the order said $4xy$, and that was all. No $x^2$, no $y^2$, so no square to complete. The floor layer sat down on her bucket.
 
-Alice took a walk on the paper instead. Along each rod the height stays $0$. But along the diagonal, where $y=x$, it is $4x^2$, and there is a square after all. If the rods have no square, a sum of two rods can have one. So she took the two diagonals $(1,1)$ and $(1,-1)$. With themselves they read $4$ and $-4$, and with each other $0$. For the bender this means
+Alice took a walk on the paper instead. Along each rod the height stays $0$. But along the diagonal, where $y=x$, it is $4x^2$, and there is a square after all. If the rods have no square, a sum of two rods can have one. So she took the two diagonals $(1,1)$ and $(1,-1)$. With themselves they read $4$ and $-4$, and with each other $0$.
 
-$$4xy=(x+y)^2-(x-y)^2.$$
+On the order for the bender stand other numbers. In the new rods the arrow $(x,y)$ has the numbers $\frac{x+y}2$ and $\frac{x-y}2$. Each half is squared, which makes a quarter, and that uses up the $4$:
+
+$$4xy=4\Bigl(\frac{x+y}2\Bigr)^2-4\Bigl(\frac{x-y}2\Bigr)^2=(x+y)^2-(x-y)^2.$$
 
 ## Can one get stuck?
 
@@ -78,7 +80,7 @@ $$B(\mathbf u+\mathbf v,\mathbf u+\mathbf v)=B(\mathbf u,\mathbf u)+2B(\mathbf u
 
 If every arrow read $0$ with itself, then $2B(\mathbf u,\mathbf v)=0$ for all pairs. Then the plate is full of zeros already, and we can go home. That was the walk along the diagonal.
 
-Then every other arrow $\mathbf w$ is made orthogonal to $\mathbf v$, as in Chapter 8:
+Then every other arrow $\mathbf w$ is made orthogonal to $\mathbf v$. As in Chapter 8, we take away just so much of $\mathbf v$ that the reading with $\mathbf v$ becomes $0$:
 
 $$\mathbf w'=\mathbf w-\frac{B(\mathbf v,\mathbf w)}{B(\mathbf v,\mathbf v)}\,\mathbf v.$$
 
@@ -88,17 +90,21 @@ Somewhere we divided by $2$. On the clock with two hours, where $1+1=0$, this ca
 
 ## The same with a pencil
 
-On the plate one can do all this without any letters. Subtract multiples of the first row, so that its column becomes empty, and do the same to the columns. That is $P^{\mathsf T}AP$ step by step: $P$ works on the columns, $P^{\mathsf T}$ on the rows. For three variables take
+On the plate one can do all this without any letters. Subtract multiples of the first row, so that its column becomes empty, and do the same to the columns. That is $P^{\mathsf T}AP$ step by step, for a matrix on the right changes the columns and one on the left the rows. For three variables take
 
 $$x^2+4y^2+6z^2+4xy+6xz+10yz.$$
 
-![Figure 5. A plate with three rows. Rows 2 and 3 lose twice and three times row 1, and the columns do the same. Then row 2 loses a third of row 3.](figs/05-en.svg)
+![Figure 5. A plate with three rows. Rows 2 and 3 lose twice and three times row 1, and the columns do the same. Then row 3 clears row 2, which loses a third of it, and column 2 does the same.](figs/05-en.svg)
 
-After the first step a $0$ stands in the second place on the diagonal. This is no accident of arithmetic but the old trouble with $4xy$, only that here the third place has a $-3$. So one begins there. The result is
+The first square is $(x+2y+3z)^2$. It has $4y^2$, $9z^2$ and $12yz$ in it, and the order wants $4y^2$, $6z^2$ and $10yz$. So what is left is $-3z^2-2yz$, without a $y^2$. But there is a $z^2$, and one begins with that:
+
+$$-3z^2-2yz=-3\bigl(z+\tfrac13y\bigr)^2+\tfrac13y^2.$$
+
+Altogether the floor is
 
 $$(x+2y+3z)^2-3\bigl(z+\tfrac13y\bigr)^2+\tfrac13y^2.$$
 
-People who measure land and people who calculate bridges have huge symmetric plates, with thousands of rows. They clear them in just this way. Because both sides of the diagonal always agree, they need to store only half of the plate, and it costs about half of the work.
+People who measure land and people who calculate bridges have huge symmetric plates, with thousands of rows. They clear them in this way, only with more care about the order of the rows. Because both sides of the diagonal always agree, half of the plate and about half of the work are enough.
 
 ::: {.verse}
 **The Bit in the Middle**
@@ -110,8 +116,8 @@ People who measure land and people who calculate bridges have huge symmetric pla
 |
 | If not a single square is there,
 | Walk x plus y, and you've a square.
-| The numbers in between are nought,
-| And sheets that bend one way are bought.
+| Two sheets will do, and in between
+| No middle term is to be seen.
 :::
 
 | Trouble | Example | What to do |

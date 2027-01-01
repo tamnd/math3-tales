@@ -6,7 +6,7 @@ TEXT = {
     'en': dict(
         floor='the order', up='(x + 2y)²', down='−3y²', a='(1, 1): 6', b='(1, −1): −2', have='in the order', owe='borrowed',
         judge='the set square: 153°', dial='the dial', first='(1, 0)', second='(−2, 1)', gutter='x + 2y = 0',
-        s1='rows and columns\n2 and 3 cleared', s2='row and column\n2 cleared',
+        s1='rows and columns\n2 and 3 cleared', s2='row 3 clears\nrow and column 2',
         road=[('Cross term', 'asleep on the rods'), ('Square', 'x + 2y takes 4xy in'), ('Debt', '3y² go back'),
               ('New rods', '(1, 0) and (−2, 1)'), ('No square?', 'walk along the diagonal'), ('Always', 'if 1 + 1 is not 0')],
         titles=['A saddle floor with a high place at (1, 1) and a low place at (1, -1)',
@@ -18,9 +18,9 @@ TEXT = {
     'vi': dict(
         floor='đơn đặt hàng', up='(x + 2y)²', down='−3y²', a='(1; 1): 6', b='(1; −1): −2', have='có trong đơn', owe='đi vay',
         judge='ê-ke nói: 153°', dial='máy đo', first='(1; 0)', second='(−2; 1)', gutter='x + 2y = 0',
-        s1='dọn các hàng, cột\n2 và 3', s2='dọn hàng 2\nvà cột 2',
-        road=[('Số hạng chéo', 'ngủ dọc theo thước'), ('Bình phương', 'x + 2y ôm trọn 4xy'), ('Món nợ', 'trả lại 3y²'),
-              ('Đôi thước mới', '(1; 0) và (−2; 1)'), ('Không có ô vuông?', 'đi theo đường chéo'), ('Luôn làm được', 'nếu 1 + 1 khác 0')],
+        s1='dọn các hàng, cột\n2 và 3', s2='hàng 3 dọn\nhàng 2 và cột 2',
+        road=[('Số hạng chéo', 'nằm yên trên thước'), ('Bình phương', 'x + 2y ôm trọn 4xy'), ('Món nợ', 'trả lại 3y²'),
+              ('Đôi thước mới', '(1; 0) và (−2; 1)'), ('Hết bình phương?', 'đi theo đường chéo'), ('Luôn làm được', 'nếu 1 + 1 khác 0')],
         titles=['Cái nền hình yên ngựa, cao ở (1; 1) và thấp ở (1; -1)',
                 'Hình vuông cạnh x + 2y chia thành x², hai mảnh 2xy và bốn mảnh y², ba mảnh trong đó là đi vay',
                 'Một tấm uốn lên cộng một tấm uốn xuống thành cái nền hình yên ngựa',
@@ -53,6 +53,10 @@ def surface(s, f, ox, oy, unit, rise, reach=N, n=14, low=-8, high=8):
 def order(t, num):
     s = Sheet(700, 330)
     at = surface(s, floor, 340, 150, 100, 9, high=11, low=-5)
+    for dx, dy, name in ((1, 0, 'x'), (0, 1, 'y')):
+        s.curve([at(dx * k / 10, dy * k / 10) for k in range(11)], INK, 2)
+        x, y = at(1.13 * dx, 1.13 * dy, 1)
+        s.text(x + 4, y + 6, name, italic=True, bold=True, size=18)
     for p, name in (((1, 1), t['a']), ((1, -1), t['b'])):
         x, y = at(*p)
         s.dot(x, y, INK, 5)
