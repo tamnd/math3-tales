@@ -8,7 +8,7 @@ from lighthouse import DARK, RED, ROOMS, guest, tube
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from kitchen import apple, bowl, mouth, napkin, pot, visitor  # noqa: E402
+from kitchen import apple, bowl, cook, mouth, napkin, pot, visitor  # noqa: E402
 
 RED_ONES, GREEN, BOWLS = 15, 9, 4
 EACH = (RED_ONES + GREEN) // BOWLS
@@ -75,7 +75,7 @@ def top_of_stairs(lang, t, num, sign, mood):
     s.path('M150 322 V112 Q150 38 224 38 H316 Q390 38 390 112 V322 Z', '#b9a98a', DARK, 3)
     for i in range(6):                                                      # the last steps, which come up in the door
         s.rect(153, 300 - i * 17, 234, 17, ('#efe2c4', '#e2d2b0')[i % 2], DARK, 1.2)
-    s.add(guest('tibor', 250, 360, 1.5, 1, 0))
+    s.add(cook(250, 360, 1.5, 1, 0))
     s.add(pot(312, 262, 1.25, sign))
     s.add(kit.person('oliver', 566, 362, 1.7, -1, 24 if mood else 70))
     if mood:

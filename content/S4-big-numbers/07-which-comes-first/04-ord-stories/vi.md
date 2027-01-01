@@ -7,19 +7,19 @@ by: "Bác Tibor, đầu bếp"
 
 Ống nói đang bận. Có con tàu muốn vào cảng, mà lối đi giữa những tảng đá thì hẹp. Bác Vesta, người trông ngọn đèn lớn, đứng trên đỉnh hải đăng nên nhìn thấy hết. Bác gọi xuống qua ống đồng. Dưới bếp, Alice đứng bên cửa sổ, hét lại cho tàu nghe. Sang trái! Dừng! Giờ sang phải một chút!
 
-Giữa hai lần gọi, thời gian chỉ đủ cho một hơi thở. Oliver đang đứng chờ bên bác Vesta và mong được dùng cái hơi ấy.
+Giữa hai lần gọi, thời gian chỉ đủ cho một hơi thở. Oliver đứng bên bác Vesta, chỉ chờ đúng lúc ấy để nói chen vào. Cậu cầm tờ giấy dặn việc cho bữa tối, còn dưới bếp, bác đầu bếp Tibor đang đợi nghe xem trong giấy dặn gì.
 
 ![Ai đang dùng ống nói, và ai đang muốn dùng?](figs/01-vi.svg)
 
-Trong bếp có mười lăm quả táo đỏ và chín quả táo xanh. Táo sẽ được chia vào bốn cái bát cho bốn bàn, bàn nào cũng được số quả như nhau. Bác Tibor, đầu bếp, đang đợi nghe xem phải chia thế nào.
+Trong bếp có mười lăm quả táo đỏ và chín quả táo xanh. Tờ giấy dặn: chia đều tất cả vào bốn cái bát, mỗi bàn một bát.
 
 ![Nếu là em, em sẽ bỏ mấy quả táo vào mỗi bát?](figs/02-vi.svg)
 
 Bác Vesta dừng lại lấy hơi. Oliver cúi xuống ống nói. "Mười lăm cộng chín chia bốn!" cậu gọi, rồi lại đến lượt bác Vesta.
 
-Bác Tibor nghe rõ từng lời. Thế nhưng nhìn mấy quả táo, bác thấy không ổn. Bác muốn hỏi lại, mà ống nói thì bận, Alice thì đang hét. Thế là bác tự leo lên, một nghìn bậc. Lên đến nơi, bác hết cả hơi, một lời cũng không nói nổi. May mà bác có mang theo cái nồi.
+Bác Tibor nghe rõ từng lời. Thế nhưng nhìn mấy quả táo, bác thấy không ổn. Bác muốn hỏi lại, mà ống nói thì bận, còn Alice đang hét to quá nên chẳng nghe thấy bác. Thế là bác tự leo lên, một nghìn bậc. Lên đến nơi, bác hết cả hơi, một lời cũng không nói nổi. May mà bác có mang theo cái nồi đỏ. Trên nồi, bác đã viết sẵn một dấu hỏi thật to bằng phấn.
 
-![Bác Tibor muốn nói gì?](figs/03-vi.svg)
+![Bác Tibor muốn hỏi gì?](figs/03-vi.svg)
 
 ::: {.verse}
 **Một nghìn bậc thang**
@@ -27,18 +27,18 @@ Bác Tibor nghe rõ từng lời. Thế nhưng nhìn mấy quả táo, bác th�
 | Bác leo nghìn bậc lên đây,
 | Hơi thì hết sạch, chân tay rã rời.
 | Đứng im, chẳng nói, chẳng cười,
-| Bác giơ nồi đỏ thay lời hỏi han.
+| Trên nồi, dấu hỏi thay lời: "Chia sao?"
 :::
 
-Lời gọi của Oliver có gì không ổn? Em thử tự nói to lên, và nghĩ đến mấy quả táo.
+Em thử nói to lời gọi của Oliver, và nghĩ đến mấy quả táo. Có gì không ổn?
 
-Oliver nói lại lần nữa, lần này thật chậm, và cậu cũng nhận ra. Chia được tính trước cộng. Mọi người đã quy ước như thế, và bác Tibor làm đúng như thế. Vậy thì có mỗi chín quả táo xanh được đem chia. Mỗi bát hai quả, còn thừa một quả, và mười lăm quả táo đỏ vẫn nằm trên bàn.
+Oliver nói lại lần nữa, lần này thật chậm, và cậu cũng nhận ra. Phép chia được tính trước phép cộng, và bác Tibor làm đúng như thế. Vậy thì chỉ có chín quả táo xanh được đem chia. Mỗi bát hai quả, còn thừa một quả, và mười lăm quả táo đỏ vẫn nằm trên bàn.
 
-![Những quả táo nào chẳng bàn nào được ăn?](figs/04-vi.svg)
+![Những quả táo nào chưa được chia?](figs/04-vi.svg)
 
 "*Việc gì xảy ra trước?*" Oliver tự hỏi. Trong bếp, tất cả táo được dồn vào một đống trước. Sau đó mới đem chia. Vậy phải giữ cả đống táo lại với nhau. Trên giấy, hai dấu ngoặc sẽ làm việc ấy: (15 + 9) : 4. Nhưng làm sao gọi dấu ngoặc qua ống nói?
 
-Có thể đọc cả dấu ngoặc lên: mở ngoặc, mười lăm cộng chín, đóng ngoặc, chia bốn. Dài quá, bác Vesta đã lấy xong hơi tiếp theo rồi. Oliver tìm được cách ngắn hơn.
+Có thể đọc cả dấu ngoặc lên: mở ngoặc, mười lăm cộng chín, đóng ngoặc, chia bốn. Dài quá, chưa nói hết thì bác Vesta đã lấy hơi xong. Oliver tìm được cách ngắn hơn.
 
 "Mười lăm cộng chín, *tất cả* chia bốn!"
 
@@ -56,9 +56,9 @@ Cậu hít một hơi.
 
 "Năm mươi trừ ba nhân tám!"
 
-Ở đây chẳng phải giữ thứ gì lại với nhau, vì nhân vốn đã được tính trước trừ. Ba nhân tám bằng hai mươi tư, năm mươi trừ hai mươi tư bằng hai mươi sáu.
+Ở đây không cần dấu ngoặc, vì phép nhân được tính trước phép trừ. Ba nhân tám bằng hai mươi tư, năm mươi trừ hai mươi tư bằng hai mươi sáu.
 
-Oliver tin chắc là lần này mình gọi đúng. Thế rồi cậu nghe có bước chân trên cầu thang. Bước chân chậm chạp, mỗi lúc một gần. Cửa mở ra, bác Tibor đứng đó, hết cả hơi, và bác giơ cái nồi lên.
+Oliver tin chắc là lần này mình gọi đúng. Thế rồi cậu nghe có bước chân trên cầu thang. Bước chân chậm chạp, mỗi lúc một gần. Cửa mở ra, bác Tibor đứng đó, hết cả hơi. Bác giơ cái nồi lên. Lần này trên nồi là một dấu chấm than.
 
 ![Còn bây giờ bác muốn nói gì?](figs/07-vi.svg)
 
@@ -75,9 +75,11 @@ Rồi hai người đổi vai, mỗi người tự nghĩ ra một câu chuyện.
 
 ## Bí mật toán học
 
-> Hãy hỏi việc gì xảy ra trước. Nếu theo các dấu thì việc khác lại được làm trước, hãy đặt ngoặc quanh phần cần làm trước.
+> Hãy hỏi: trong câu chuyện, việc gì xảy ra trước? Nếu biểu thức lại bắt đầu tính từ chỗ khác, em đặt việc xảy ra trước vào trong ngoặc.
 
-Trong (15 + 9) : 4, ta chia một *tổng* cho một số. Số táo trong mỗi bát gọi là *thương*.
+Chuyện chia táo bắt đầu từ đống táo, còn biểu thức 15 + 9 : 4 lại bắt đầu từ 9 : 4. Vì thế đống táo cần dấu ngoặc: (15 + 9) : 4.
+
+Kết quả của phép cộng gọi là *tổng*. Ở đây tổng là 24, và ta đem tổng ấy chia đều. Kết quả của phép chia gọi là *thương*. Ở đây thương là 6.
 
 ## Thử nghĩ xem
 
@@ -86,13 +88,13 @@ Trong (15 + 9) : 4, ta chia một *tổng* cho một số. Số táo trong mỗi
 3. Oliver tự hỏi (50 − 3) × 8 thì có nghĩa là gì. Em thử tính. Khăn giấy có đủ không?
 
 ::: {.answers}
-**Trả lời.** Với hạt đậu: (12 + 6) : 3 = 18 : 3 = 6, ở đây cần dấu ngoặc. 30 − 4 × 5 = 30 − 20 = 10, ở đây không cần. Lần đầu, cái nồi hỏi phải chia táo thế nào. Lần sau, cái nồi bảo rằng bây giờ đúng cả rồi.
+**Trả lời.** Với hạt đậu: (12 + 6) : 3 = 18 : 3 = 6, ở đây cần dấu ngoặc. 30 − 4 × 5 = 30 − 20 = 10, ở đây không cần. Với dấu hỏi, bác Tibor hỏi phải chia táo thế nào. Với dấu chấm than, bác bảo rằng bây giờ đúng cả rồi.
 
-1. 12 + 8 : 4 = 12 + 2 = 14, còn (12 + 8) : 4 = 20 : 4 = 5. Chuyện cho dòng thứ nhất: em có mười hai hạt dẻ, rồi em được thêm phần của mình trong tám hạt dẻ chia đều cho bốn bạn. Chuyện cho dòng thứ hai: bốn bạn chia đều mười hai hạt dẻ và tám hạt dẻ.
+1. 12 + 8 : 4 = 12 + 2 = 14, còn (12 + 8) : 4 = 20 : 4 = 5. Chuyện cho dòng thứ nhất: em có mười hai hạt dẻ. Rồi em với ba bạn nữa chia đều tám hạt khác. Bây giờ em có mấy hạt? Chuyện cho dòng thứ hai: mười hai hạt dẻ và tám hạt dẻ dồn thành một đống, bốn bạn chia đều cả đống. Mỗi bạn được mấy hạt?
 
 2. (40 − 5) : 7 = 35 : 7 = 5. Năm ổ bánh được lấy ra trước, nên cần dấu ngoặc.
 
-3. (50 − 3) × 8 = 47 × 8 = 376. Đó là câu chuyện có bốn mươi bảy người, mỗi người lấy tám chiếc khăn giấy. Năm mươi chiếc thì không đủ.
+3. (50 − 3) × 8 = 47 × 8 = 376. Trong chuyện này, 50 là số người. Ba người ra về, bốn mươi bảy người còn lại mỗi người lấy tám chiếc khăn giấy. Bác Tibor chỉ có năm mươi chiếc, thiếu nhiều lắm.
 :::
 
 ## Dành cho người lớn
@@ -105,6 +107,6 @@ Trong (15 + 9) : 4, ta chia một *tổng* cho một số. Số táo trong mỗi
 
 ## Ghi chú lịch sử
 
-**Lời thì thầm dưới lòng Paris.** Nhà khoa học Pháp Jean-Baptiste Biot muốn biết trong ống thì lời nói đi được bao xa. Ông dùng những ống dẫn nước của Paris lúc ống còn rỗng. Một ống sắt dài 3120 feet, tức là gần một ki-lô-mét. Ông thấy rằng hai người ở hai đầu ống có thể nói chuyện khe khẽ với nhau, và lời thì thầm nhỏ nhất ở đầu kia cũng nghe được. Một phát súng ngắn còn làm được hơn thế: bắn ở đầu này, nó thổi tắt ngọn nến ở đầu kia.
+**Lời thì thầm dưới lòng Paris.** Nhà khoa học Pháp Jean-Baptiste Biot muốn biết trong ống thì lời nói đi được bao xa. Ông dùng những ống dẫn nước của Paris lúc ống còn rỗng. Một ống sắt dài khoảng 950 mét (3120 feet). Ông thấy rằng hai người ở hai đầu ống có thể nói chuyện khe khẽ với nhau, và lời thì thầm nhỏ nhất ở đầu kia cũng nghe được. Một phát súng ngắn còn làm được hơn thế: bắn ở đầu này, nó thổi tắt ngọn nến ở đầu kia.
 
 *Nguồn: John Tyndall, "Sound", Project Gutenberg, gutenberg.org/ebooks/54969, mở ngày 1 tháng 1 năm 2027.*

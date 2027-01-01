@@ -137,9 +137,11 @@ def bowl(x, y, k=1.0, inside=()):
         x, y, k, '<path d="M-48 -34 H48 Q44 0 16 0 H-16 Q-44 0 -48 -34 Z" fill="#5b86a8"/><path d="M-44 -23 H44" stroke="#dff0f4" stroke-width="3.4"/>')
 
 
-def napkin(x, y, k=1.0, colour='#f4f7f9'):
-    """A folded napkin, 30 x 30 k, with its middle at (x, y)."""
-    return at(x, y, k, f'<path d="M-15 -15 H15 V15 H-15 Z" fill="{colour}"/><path d="M-15 -15 L15 15 M-15 -5 L5 15" fill="none" stroke="#b7c6cf" stroke-width="1.6"/>', line=1.5)
+def napkin(x, y, k=1.0, colour='#fdfefe'):
+    """A paper napkin, 32 x 32 k, with a wavy edge and a blue pattern. Its middle is at (x, y)."""
+    edge = 'M-15 -15 ' + 'q3.75 -4 7.5 0 ' * 4 + 'q4 3.75 0 7.5 ' * 4 + 'q-3.75 4 -7.5 0 ' * 4 + 'q-4 -3.75 0 -7.5 ' * 4 + 'Z'
+    return at(x, y, k, f'<path d="{edge}" fill="{colour}"/><path d="M0 -14 V14 M-14 0 H14" fill="none" stroke="#b9cfdc" stroke-width="1.4"/>'
+              + ''.join(f'<circle cx="{u}" cy="{v}" r="2.6" fill="#5f9cc0" stroke="none"/>' for u in (-7.5, 7.5) for v in (-7.5, 7.5)), line=1.4)
 
 
 def pot(x, y, k=1.0, sign='?'):
