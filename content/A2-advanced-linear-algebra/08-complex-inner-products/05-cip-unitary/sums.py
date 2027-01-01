@@ -117,7 +117,18 @@ if __name__ == '__main__':
     assert dot((ONE, ONE), (ONE, Z(-1))) == Z(0) and all((z * z.conj()) == ONE for z in VALUES)
     assert act(QUARTER, (ONE, Z(0, -1))) == times(I, (ONE, Z(0, -1))) and act(QUARTER, (ONE, I)) == times(Z(0, -1), (ONE, I))
     assert dot((ONE, Z(0, -1)), (ONE, I)) == Z(0)
+    # the other copy without i, and the new rods: P is the plate of plus and minus signs over the root of 2
+    minus = [[Z(3 * FIFTH), Z(-4 * FIFTH)], [Z(4 * FIFTH), Z(3 * FIFTH)]]
+    assert product(star(minus), minus) == EYE
+    signs, half = [[ONE, ONE], [ONE, Z(-1)]], Z(Fraction(1, 2))
+    assert [times(half, r) for r in product(star(signs), product(U, signs))] == [(VALUES[0], Z(0)), (Z(0), VALUES[1])]
+    for w, v in ((TESTED[2], TESTED[3]), (TESTED[3], (I, ONE))):
+        for a in (EYE, U):
+            x, y = act(a, w), act(a, v)
+            four = [p * Z(square(tuple(p * m + n for m, n in zip(x, y, strict=True)))) for p in (ONE, I, Z(-1), Z(0, -1))]
+            assert total(four) == Z(4) * dot(w, v)
     # Number Eight, dials 5 to 8
+    assert act(THIRD, (ONE, ONE)) == (Z(-1), Z(0)) and act(THIRD, (Z(-1), Z(0))) == (Z(0), Z(-1)) and act(THIRD, (Z(0), Z(-1))) == (ONE, ONE)
     assert beats(QUARTER, (ONE, ONE), 3) == [2, 2, 2, 2] and beats(THIRD, (ONE, ONE), 3) == [2, 1, 1, 2]
     assert product(THIRD, product(THIRD, THIRD)) == EYE and square(column(THIRD, 1)) == 2
     # questions

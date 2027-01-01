@@ -7,11 +7,11 @@ from sums import LETTER, PLAIN, QUARTER, SQUARES, TESTED, THIRD, VALUES, U, Z, a
 TEXT = {
     'en': dict(
         before='before', old='after L', new='after U', one='first dial', two='second dial', t1='Squares of the lengths before and after two machines', first='first column', second='second column', shows='the ruler shows', good='the new machine', cheap='the cheap copy', t2='The ruler between the two columns, for two plates',
-        start='before', quarter='a quarter turn', letter='the old machine L', t3='What two machines make of the circle of all arrows of length 1', size='size 1', t4='Eigenvalues on the circle of the numbers of size 1', pair1='dials 5 and 6', pair2='dials 7 and 8', square='square of the length', beat='beat', t5='Squares of the lengths during three beats of Number Eight',
+        start='before', quarter='a quarter turn', letter='the old machine L', t3='What two machines make of the circle of all arrows of length 1', size='size 1', t4='Eigenvalues on the circle of the numbers of size 1', pair1='dials 5 and 6', pair2='dials 7 and 8', square='square of the length', beat='beat', t5='Squares of the lengths during four beats of Number Eight',
         road=[('A complaint', '1 became √2'), ('Three measurements', 'columns tell it all'), ('The ruler agrees', 'lengths, then angles'), ('The way back', 'the partner undoes it'), ('Factors of size 1', 'they turn the hands'), ('Dials that come back', 'and yet not unitary')], t6='The steps of the tale'),
     'vi': dict(
         before='lúc đi', old='sau L', new='sau U', one='mặt số thứ nhất', two='mặt số thứ hai', t1='Bình phương độ dài lúc đi và sau hai cỗ máy', first='cột thứ nhất', second='cột thứ hai', shows='cây thước chỉ', good='máy mới', cheap='bản sao rẻ tiền', t2='Cây thước đo giữa hai cột của hai tấm biển',
-        start='lúc đi', quarter='quay một phần tư vòng', letter='máy cũ L', t3='Hai cỗ máy làm gì với đường tròn gồm mọi mũi tên dài 1', size='độ lớn 1', t4='Các trị riêng trên đường tròn gồm các số có độ lớn 1', pair1='mặt 5 và mặt 6', pair2='mặt 7 và mặt 8', square='bình phương độ dài', beat='nhịp', t5='Bình phương độ dài trong ba nhịp của Số Tám',
+        start='lúc đi', quarter='quay một phần tư vòng', letter='máy cũ L', t3='Hai cỗ máy làm gì với đường tròn gồm mọi mũi tên dài 1', size='độ lớn 1', t4='Các trị riêng trên đường tròn gồm các số có độ lớn 1', pair1='mặt 5 và mặt 6', pair2='mặt 7 và mặt 8', square='bình phương độ dài', beat='nhịp', t5='Bình phương độ dài trong bốn nhịp của Số Tám',
         road=[('Lá thư phàn nàn', '1 thành √2'), ('Ba phép đo', 'hỏi các cột là đủ'), ('Cây thước đồng ý', 'độ dài, rồi góc'), ('Đường trở về', 'máy bạn gỡ hết'), ('Hệ số độ lớn 1', 'chỉ quay các kim'), ('Mặt số quay về', 'mà vẫn chưa unita')], t6='Các bước của câu chuyện'),
 }
 
@@ -132,14 +132,17 @@ def draw(lang, t, num):
     s.save('04', lang, t['t4'])
 
     # 5: dials 5 to 8
-    s = Sheet(700, 236)
+    s = Sheet(700, 258)
     s.text(350, 22, t['square'], GREY, size=15)
     for k, (words, plate, colour) in enumerate(((t['pair1'], QUARTER, BLUE), (t['pair2'], THIRD, ORANGE))):
-        x0 = 50 + k * 340
-        s.text(x0 + 130, 52, words, bold=True)
-        s.line(x0, 196, x0 + 270, 196, INK, 2)
-        for b, value in enumerate(beats(plate, (Z(1), Z(1)), 3)):
-            x = x0 + 16 + b * 64
+        x0 = 14 + k * 348
+        s.text(x0 + 162, 52, words, bold=True)
+        s.line(x0, 196, x0 + 324, 196, INK, 2)
+        v = (Z(1), Z(1))
+        for b, value in enumerate(beats(plate, v, 4)):
+            x = x0 + 13 + b * 64
+            s.text(x + 21, 238, f'({says(v[0])}, {says(v[1])})', size=14, bold=v == (Z(1), Z(1)))
+            v = act(plate, v)
             s.rect(x, 196 - float(value) * 52, 42, float(value) * 52, colour, opacity=.7)
             s.text(x + 21, 196 - float(value) * 52 - 7, num(value), bold=True)
             s.text(x + 21, 216, f"{t['beat']} {b}", size=14)
