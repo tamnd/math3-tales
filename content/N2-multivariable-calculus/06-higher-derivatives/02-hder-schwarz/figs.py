@@ -1,4 +1,4 @@
-"""The six pictures of N2 6.2, drawn from the four heights of the table and from the two rules."""
+"""The seven pictures of N2 6.2, drawn from the four heights of the table and from the two rules."""
 from itertools import pairwise
 from math import cos, radians, sin
 
@@ -8,22 +8,26 @@ from sums import CORNERS, f, odd, share, walk
 WOOD = '#b9a27e'
 TEXT = {
     'en': dict(
-        n='north', e='east', gap='gap 3 cm', map='heights on the map (cm)', rows='by rows', cols='by columns', climb='climb', result='9 − 6 = 3', result2='8 − 5 = 3', post='post', ten='10 m', smaller='smaller and smaller', share='side → wobble ÷ area', wide='wide field: {}', deep='deep field: {}',
+        n='north', e='east', gap='gap 4 cm', map='heights on the map (cm)', rows='by rows', cols='by columns', climb='climb', result='12 − 8 = 4', result2='10 − 6 = 4',
+        first='the first way', second='the second way', one='D grows by the wobble', two='the slope east grows by D′(c)', across='D(x)', post='post', ten='10 m', smaller='smaller and smaller', share='side → wobble ÷ area', wide='wide field: {}', deep='deep field: {}',
         higher='higher', lower='lower', start='start', up='up', down='down', level='level', end='1 m above the start', walk='height on the way (m)',
-        road=[('Table', 'one leg hangs'), ('Wobble', '+ − − +'), ('Two bills', 'rows or columns'), ('Divide by area', 'the field shrinks'), ('Any jump?', 'if none, go on'), ('Same number', 'the order is free')],
-        titles=['A table whose northwest leg hangs above twisted ground, and a map with the four heights 0, 6, 5 and 14',
-                'Two squares with the same four heights. On the left the climbs 6 and 9 to the east, on the right the climbs 5 and 8 to the north',
+        road=[('Table', 'one leg hangs'), ('Wobble', '+ − − +'), ('Two counts', 'rows or columns'), ('Divide by area', 'the field shrinks'), ('Any jump?', 'if none, go on'), ('Same number', 'the order is free')],
+        titles=['A table whose northwest leg hangs above twisted ground, and a map with the four heights 0, 8, 6 and 18',
+                'Two squares with the same four heights. On the left the climbs 8 and 12 to the east, on the right the climbs 6 and 10 to the north',
                 'A field at the post with the heights 6, 6.662, 6.51 and 7.2051, and smaller and smaller fields in its southwest corner',
+                'The field twice. First Oliver walks to the east and finds the line x = c. Then he walks to the north on this line and finds the place P',
                 'A map of the strange ground in two colours, with a wide field whose number is 0.6 and a deep field whose number is -0.6',
                 'A walk round a square with the climbs 0, 2, -1 and 0, and a graph of the height, which ends at 1',
-                'Six steps: table, wobble, two bills, divide by the area, any jump, same number']),
+                'Six steps: table, wobble, two counts, divide by the area, any jump, same number']),
     'vi': dict(
-        n='bắc', e='đông', gap='hở 3 cm', map='độ cao trên bản đồ (cm)', rows='theo hàng', cols='theo cột', climb='lên', result='9 − 6 = 3', result2='8 − 5 = 3', post='cột', ten='10 m', smaller='nhỏ dần', share='cạnh → độ kênh ÷ diện tích', wide='thửa rộng: {}', deep='thửa sâu: {}',
+        n='bắc', e='đông', gap='hở 4 cm', map='độ cao trên bản đồ (cm)', rows='theo hàng', cols='theo cột', climb='lên', result='12 − 8 = 4', result2='10 − 6 = 4',
+        first='quãng thứ nhất', second='quãng thứ hai', one='D tăng thêm độ kênh', two='độ dốc về đông tăng thêm D′(c)', across='D(x)', post='cột', ten='10 m', smaller='nhỏ dần', share='cạnh → độ kênh ÷ diện tích', wide='thửa rộng: {}', deep='thửa sâu: {}',
         higher='cao hơn', lower='thấp hơn', start='xuất phát', up='lên', down='xuống', level='đi ngang', end='cao hơn lúc đầu 1 m', walk='độ cao trên đường đi (m)',
         road=[('Chiếc bàn', 'một chân bị hở'), ('Độ kênh', '+ − − +'), ('Hai cách tính', 'theo hàng, theo cột'), ('Chia cho diện tích', 'ruộng co lại'), ('Có gì nhảy không?', 'không thì đi tiếp'), ('Cùng một số', 'thứ tự nào cũng được')],
-        titles=['Một chiếc bàn có chân tây bắc hở trên mặt đất vặn, và bản đồ với bốn độ cao 0, 6, 5 và 14',
-                'Hai ô vuông có cùng bốn độ cao. Bên trái là hai mức lên 6 và 9 về đông, bên phải là hai mức lên 5 và 8 về bắc',
+        titles=['Một chiếc bàn có chân tây bắc hở trên mặt đất vặn, và bản đồ với bốn độ cao 0, 8, 6 và 18',
+                'Hai ô vuông có cùng bốn độ cao. Bên trái là hai mức lên 8 và 12 về đông, bên phải là hai mức lên 6 và 10 về bắc',
                 'Thửa ruộng ở chân cột với các độ cao 6, 6,662, 6,51 và 7,2051, và những thửa nhỏ dần ở góc tây nam',
+                'Thửa ruộng vẽ hai lần. Trước hết Oliver đi về đông và tìm ra đường x = c. Sau đó cậu đi về bắc trên đường ấy và tìm ra chỗ P',
                 'Bản đồ hai màu của mặt đất kỳ lạ, có một thửa rộng cho số 0,6 và một thửa sâu cho số -0,6',
                 'Một vòng quanh ô vuông với các mức lên 0, 2, -1 và 0, và đồ thị độ cao kết thúc ở 1',
                 'Sáu bước: chiếc bàn, độ kênh, hai cách tính, chia cho diện tích, có gì nhảy không, cùng một số']),
@@ -43,7 +47,7 @@ def table(t, num):
     a, b = radians(12), radians(40)
 
     def at(x, y, z):
-        return 118 + 175 * x * cos(a) + 130 * y * cos(b), 290 + 175 * x * sin(a) - 130 * y * sin(b) - 7 * z
+        return 118 + 175 * x * cos(a) + 130 * y * cos(b), 290 + 175 * x * sin(a) - 130 * y * sin(b) - 5.6 * z
 
     def ground(x, y):
         return SW * (1 - x) * (1 - y) + SE * x * (1 - y) + NW * (1 - x) * y + NE * x * y
@@ -58,7 +62,7 @@ def table(t, num):
         v = low + (high - low) * j / 6
         s.line(*at(low, v, ground(low, v)), *at(high, v, ground(high, v)), '#d8cfbd', 1.2)
         s.line(*at(v, low, ground(v, low)), *at(v, high, ground(v, high)), '#d8cfbd', 1.2)
-    tall = 13
+    tall = 16
     for x, y in ((0, 1), (1, 1), (0, 0), (1, 0)):
         s.line(*at(x, y, plane(x, y)), *at(x, y, plane(x, y) + tall), WOOD, 7)
     s.poly([at(x, y, plane(x, y) + tall) for x, y in ((-.06, -.06), (1.06, -.06), (1.06, 1.06), (-.06, 1.06))], '#cdb994', INK, 1.5, .3)
@@ -120,6 +124,32 @@ def shrink(t, num):
         s.text(560, y, side if t['n'] == 'north' else side.replace('.', ','), at='end')
         s.arrow(570, y - 5, 592, y - 5, GREY, 1.5, head=8)
         s.text(600, y, num(v, d), at='start', bold=True)
+    return s
+
+
+def two_ways(t, num):
+    s = Sheet(700, 350)
+    u, y0, c, d = 190, 270, .56, .45
+    for x0, word, below in ((90, t['first'], t['one']), (430, t['second'], t['two'])):
+        s.text(x0 + u / 2, 30, word, bold=True)
+        s.text(x0 + u / 2, y0 + 58, below, size=15)
+        s.rect(x0, y0 - u, u, u, SAND, INK, 1.5)
+        for w, h, at in ((-10, 20, 'a'), (u + 8, 20, 'a + h')):
+            s.text(x0 + w, y0 + h, at, size=15)
+        s.text(x0 - 10, y0 - 2, 'b', at='end', size=15)
+        s.text(x0 - 10, y0 - u + 8, 'b + k', at='end', size=15)
+        s.line(x0 + c * u, y0, x0 + c * u, y0 - u, ORANGE if x0 < 400 else GREY, 2 if x0 < 400 else 1.5, '6 5')
+        s.text(x0 + c * u, y0 + 20, 'c', ORANGE, bold=True)
+    for k in (.14, .28, .42, .7, .84):
+        s.line(90 + k * u, y0 - 4, 90 + k * u, y0 - u + 4, '#cbbf9f', 1.5)
+    s.arrow(90 + 6, y0 - u / 2, 90 + u - 6, y0 - u / 2, BLUE, 4)
+    s.text(90 + .28 * u, y0 - u / 2 - 14, t['across'], BLUE, bold=True, size=15)
+    x = 430 + c * u
+    s.arrow(x, y0 - 6, x, y0 - u + 6, BLUE, 4)
+    s.line(430, y0 - d * u, x, y0 - d * u, GREY, 1.5, '4 4')
+    s.text(420, y0 - d * u + 5, 'd', ORANGE, at='end', bold=True)
+    s.dot(x, y0 - d * u, ORANGE, 8)
+    s.text(x + 16, y0 - d * u + 6, 'P', at='start', bold=True)
     return s
 
 
@@ -189,7 +219,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((table, bills, shrink, strange, round_walk, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((table, bills, shrink, two_ways, strange, round_walk, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

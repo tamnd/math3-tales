@@ -1,7 +1,7 @@
 """The numbers of N2 6.2: the wobble of a table, the same sum for the slope x^3 y + y^2, and the ground on which the two orders differ."""
 from fractions import Fraction as F
 
-CORNERS = dict(sw=0, se=6, nw=5, ne=14)  # centimetres
+CORNERS = dict(sw=0, se=8, nw=6, ne=18)  # centimetres
 
 
 def wobble(sw, se, nw, ne):
@@ -40,11 +40,11 @@ def walk(p, q):
 
 if __name__ == '__main__':
     c = CORNERS
-    assert wobble(**c) == 3
-    assert (c['se'] - c['sw'], c['ne'] - c['nw']) == (6, 9) and (c['nw'] - c['sw'], c['ne'] - c['se']) == (5, 8)
-    assert c['se'] + c['nw'] - c['sw'] == 11
-    # three legs on SW, SE and NE: the plane of the feet stands at 8 above NW, the ground at 5
-    assert c['sw'] + c['ne'] - c['se'] - c['nw'] == 3
+    assert wobble(**c) == 4
+    assert (c['se'] - c['sw'], c['ne'] - c['nw']) == (8, 12) and (c['nw'] - c['sw'], c['ne'] - c['se']) == (6, 10)
+    assert c['se'] + c['nw'] - c['sw'] == 14
+    # three legs on SW, SE and NE: the plane of the feet stands at 10 above NW, the ground at 6
+    assert c['sw'] + c['ne'] - c['se'] - c['nw'] == 4
     x, y = F(1), F(2)
     s = F(1, 10)
     assert (f(x, y), f(x + s, y), f(x, y + s), f(x + s, y + s)) == (6, F('6.662'), F('6.51'), F('7.2051'))
@@ -54,6 +54,11 @@ if __name__ == '__main__':
     assert shares[0] == 3 + 3 * s + s * s  # the second way: the rule ((1 + h)^3 - 1) / h
     place = (3.31 / 3) ** .5
     assert round(place, 2) == 1.05 and 1 < place < 1.1 and abs(3 * place**2 - 3.31) < 1e-12
+    # the two steps of the reason: D(x) = f(x, b + k) - f(x, b) grows by the wobble, and D' is a difference of slopes east
+    def rise(u):
+        return f(u, y + s) - f(u, y)
+    assert rise(x + s) - rise(x) == square(f, x, y, s, s)
+    assert abs(s * (3 * place**2 * (2.1 - 2)) - .0331) < 1e-12
     # the ground with two answers
     for h, k in FIELDS:
         assert square(odd, F(0), F(0), F(h), F(k)) / (h * k) == share(h, k)
