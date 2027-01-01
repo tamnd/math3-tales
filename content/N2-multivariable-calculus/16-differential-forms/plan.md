@@ -16,7 +16,7 @@ The chapter closes the volume. Tale 16.7 and the workshop gather the road of the
 | 16.1 | What stands under the integral sign is a form. It waits for 0, 1, 2 or 3 steps | A form is a shape | Professor Abel dries the bowls |
 | 16.1 | The edge of an edge is empty | The edge of a bed has corners, so it has ends | Each corner has one side that arrives and one that leaves |
 | 16.2 One step | A 1-form sits at each place, eats a step and gives a number, and it is linear | The same step gives the same number everywhere | The bill for the cat |
-| 16.2 | $dx$ and $dy$ read one number of the step, and each 1-form is built from them | $dx$ is a very small number | The jar with the slit |
+| 16.2 | $dx$ and $dy$ read one number of the step, and each 1-form is built from them | $dx$ is a small number | Two readers of one step |
 | 16.2 | $df$ counts the contour lines that a step crosses | | The map of the hut |
 | 16.2 | The integral along a path is the sum of many small meals | One big step is as good | The whole path in one bite gives 0, in small bites 1 |
 | 16.2 | A form needs no ruler. An arrow does | The two are the same | The map is counted in half kilometres |
