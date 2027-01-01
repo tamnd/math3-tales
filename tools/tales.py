@@ -261,6 +261,10 @@ def heading_id(text):
     return re.sub(r"^[\W\d_]+", "", re.sub(r"\s+", "-", text.strip())) or "section"
 
 
+# scripts that Libertinus does not have, such as Chinese: one such sign stops the PDF and so the whole release
+FOREIGN = re.compile(r"[\u0530-\u1dff\u2e80-\uffef\U00010000-\U0001d3ff\U0001f000-\U0003ffff]")
+
+
 def check_text(path, lang, kind, faults):
     """The marks, the words and the shape of the paragraphs."""
     lines = path.read_text(encoding="utf-8").split("\n")
@@ -268,6 +272,8 @@ def check_text(path, lang, kind, faults):
     code = math = head = False
     before = ""
     for n, line in enumerate(lines, 1):
+        if path.name in ("en.md", "vi.md") and (m := FOREIGN.search(line)):
+            faults.add(path, n, f"the fonts of the books have no '{m[0]}' (U+{ord(m[0]):04X}): write the word in Latin letters")
         if n == 1 and line == "---":
             head = True
             continue

@@ -167,9 +167,9 @@ end
 
 -- A table that is too wide for the page gets columns with a width, so that the text in it breaks into lines. All other
 -- tables get their natural width, also those with a long line in the source, to which pandoc gives equal columns.
--- LINE is the number of letters of the small type that fit into one line, GAP is the space between two columns, and
--- BOLD is the width of a letter in the head row, which has bold type.
-local LINE, GAP, BOLD = 68, 2.7, 1.13
+-- LINE is the number of letters of the small type that fit into one line, and fewer fit in the large print for children.
+-- GAP is the space between two columns, and BOLD is the width of a letter in the head row, which has bold type.
+local LINE, GAP, BOLD = PANDOC_WRITER_OPTIONS.variables.large and 46 or 68, 2.7, 1.13
 
 -- The length of a cell and of its longest word, in letters. A command of a formula counts as one letter, and a sign
 -- with space around it, such as "=" or "+", counts as two.

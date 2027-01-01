@@ -41,7 +41,7 @@ Nhưng gọi to hơn cũng chẳng ích gì. Nếu là em, em sẽ hỏi lại b
 
 "Một trăm!" bức tường đáp.
 
-Thế là hai bạn ôm cả cuộn dây chạy ra chỗ vạch sơn trắng trên bức tường thấp. Mỗi bước trên vạch là một xăng-ti-mét. Hai bạn giữ đầu dây ở số 0, rồi cứ thế đi.
+Thế là hai bạn ôm cả cuộn dây chạy ra chỗ đường sơn trắng trên bức tường thấp. Mỗi bước trên đường sơn là một xăng-ti-mét. Hai bạn giữ đầu dây ở số 0, rồi cứ thế đi.
 
 ![Đến đâu thì đủ một mét? Đến đâu thì đủ hai mét? Tranh nhỏ quá, nên cứ mười bước mới vẽ một vạch.](figs/04-vi.svg)
 

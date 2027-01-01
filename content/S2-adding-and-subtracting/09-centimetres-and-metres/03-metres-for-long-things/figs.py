@@ -21,7 +21,7 @@ OLIVER, ALICE = 131, 118
 TEXT = {
     'en': dict(call='Two!', hole='Alice and Oliver stand before a wall, and a voice comes out of a hole', short='A red string lies on a ruler from 0 to 2', beard='William from near, with a very short red string in his beard', line='A red string lies along the white line from 0 to 200',
                door='The red string with a stone hangs in the doorway, and the stone is just above the floor', rods='Two heaps of rods: five bundles of ten and nine rods, and five bundles of a hundred and nine rods', shake='William shakes his beard, and a short string and a pencil fall out', home='Two hands hold a red string beside Alice, one end on the floor and the knot at the height of her eyes'),
-    'vi': dict(call='Hai!', hole='Alice và Oliver đứng trước bức tường, có tiếng gọi vọng ra từ một cái lỗ', short='Sợi dây đỏ nằm trên thước từ số 0 đến số 2', beard='Bác William nhìn gần, trong râu có một mẩu dây đỏ ngắn tí', line='Sợi dây đỏ nằm dọc vạch sơn trắng từ 0 đến 200',
+    'vi': dict(call='Hai!', hole='Alice và Oliver đứng trước bức tường, có tiếng gọi vọng ra từ một cái lỗ', short='Sợi dây đỏ nằm trên thước từ số 0 đến số 2', beard='Bác William nhìn gần, trong râu có một mẩu dây đỏ ngắn tí', line='Sợi dây đỏ nằm dọc đường sơn trắng từ 0 đến 200',
                door='Sợi dây đỏ buộc hòn đá treo trong khung cửa, từ trên xuống sát sàn', rods='Hai đống que: năm bó mười với chín que, và năm bó một trăm với chín que', shake='Bác William giũ râu, một mẩu dây và một cây bút chì rơi ra', home='Hai bàn tay giữ sợi dây đỏ cạnh Alice, một đầu dây ở sàn, nút thắt ở ngang mắt cô bé'),
 }
 
