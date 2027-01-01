@@ -65,7 +65,7 @@ Hai bạn lần từng ống tay áo, và tìm ra chiếc áo chẳng ai mang đ
 | mà sao bảy móc treo đầy, bạn ơi?
 | Áo thừa ai bỏ quên rồi?
 | Thưa không, áo của chính người trông coi.
-
+|
 | Năm mươi năm chẳng nghỉ ngơi,
 | giữ cho hàng móc nụ cười đủ răng.
 :::
@@ -116,7 +116,7 @@ Người bán vé tàu có đúng hai điều ước ấy. Điều thứ nhất 
 | hóa ra một áo mang cùng hai tên.
 | Móc nào bạn trỏ tay lên,
 | tôi tìm được áo treo trên móc này.
-
+|
 | Móc chung, điều một bó tay,
 | móc còn để trống, hỏng ngay điều nhì.
 :::

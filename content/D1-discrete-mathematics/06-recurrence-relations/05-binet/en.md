@@ -65,7 +65,7 @@ $$\varphi^n=F_n\,\varphi+F_{n-1}.$$
 |     To cut a root in two.
 | She looked at it from left and right
 |     And found no work to do.
-
+|
 | She laid two kinds of stone in line,
 |     And none of them was cracked.
 | The box went home with nothing in,
@@ -130,12 +130,12 @@ The last number has twenty-one digits, and all of them are right. Alice wrote th
 |     And neither could be laid.
 | A square is worth the number and one:
 |     Of this the rest is made.
-
+|
 | So count how often each is used:
 |     As often here as there.
 | Take line from line, and all the ones
 |     Have vanished from the pair.
-
+|
 | Now only roots of five remain,
 |     A whole amount, no less.
 | Divide them out, and you have all

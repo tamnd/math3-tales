@@ -139,7 +139,7 @@ Oliver định cứ đổ mãi để xem lượng nào không đong được. B�
 | Đo hai bình ấy đều vừa, mới hay.
 | Giả như còn sót chút này,
 | Thì đong được nó, xong ngay, khó gì.
-
+|
 | Bé hơn bé nhất là chi?
 | Thôi đừng mơ nữa, mang đi phơi giày."
 :::

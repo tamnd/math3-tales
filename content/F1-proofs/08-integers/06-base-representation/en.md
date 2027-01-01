@@ -113,7 +113,7 @@ Two notes with different digits need not contradict each other. One has to ask h
 | As the very last digit, the one on the right.
 | Then pack up the packs, and write left of it then
 | What is over this time. And then pack up again.
-
+|
 | But write the first remnant in front, at the head,
 | And a thousand and one stones will come to the shed.
 :::

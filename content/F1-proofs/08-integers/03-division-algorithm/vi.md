@@ -128,7 +128,7 @@ Lúc trước, phần thừa là thứ khiến thước không vừa, xe không 
 | Phần dư chưa đủ, nằm lì co ro.
 | Dư mà đủ chuyến, xin cho
 | Thêm xe chở nốt, khỏi lo để dành.
-
+|
 | Nợ thì cũng chở cho nhanh,
 | Viên nào được trả lại thành số dư.
 :::

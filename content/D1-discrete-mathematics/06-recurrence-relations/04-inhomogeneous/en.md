@@ -44,7 +44,7 @@ Think of a yard that owes one stone to the neighbour. In the morning its debt is
 |     One stone is what is due.
 | The foreman doubles what I have,
 |     And so the debt is two.
-
+|
 | But then the extra stone arrives,
 |     And half of it is paid.
 | Tomorrow he will come again.
@@ -144,7 +144,7 @@ So $4c=1$, and $c=\frac14$ fits. This is the quarter from 6.3.
 |     The extra shows its shape.
 | And if that shape is taken, then
 |     An $n$ is your escape.
-
+|
 | Then add the plain rows. Their amount
 |     Is not decided yet.
 | The starting day comes last of all,
