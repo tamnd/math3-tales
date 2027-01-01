@@ -114,4 +114,4 @@ Làm từng bước thì 3449 thành 3450, rồi 3500, rồi 4000. Làm một l�
 
 **Lời nhắn đi từ tháp này sang tháp kia.** Hơn hai trăm năm trước, ông Claude Chappe làm ra một hệ thống truyền tin ở nước Pháp. Đó là một dãy tháp, tháp nọ cách tháp kia mười đến mười lăm ki-lô-mét. Trên nóc tháp có những thanh gỗ dài như cánh tay, xoay được thành các dấu hiệu. Người ở tháp bên cạnh nhìn qua ống nhòm rồi làm lại đúng dấu hiệu ấy. Họ không biết lời nhắn nói gì. Nhưng họ có một việc quan trọng: xem tháp tiếp theo có làm lại đúng dấu hiệu không. Nếu có việc ấy, hẳn cô áo đỏ đã ngoái lại nghe thêm lần nữa, và chiếc túi đã không bị lấy nhầm.
 
-*Nguồn: Jean-Marie Dilhac, "The Telegraph of Claude Chappe, an Optical Telecommunication Network for the XVIIIth Century", ethw.org, mở ngày 1 tháng 1 năm 2027.*
+*Nguồn: J-M. Dilhac, "The Telegraph of Claude Chappe, an Optical Telecommunication Network for the XVIIIth Century", ethw.org, mở ngày 1 tháng 1 năm 2027.*

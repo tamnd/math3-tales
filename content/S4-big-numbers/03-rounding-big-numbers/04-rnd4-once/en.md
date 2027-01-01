@@ -114,4 +114,4 @@ In steps, 3449 becomes 3450, then 3500, then 4000. In one step, it becomes 3000.
 
 **A message from tower to tower.** More than two hundred years ago Claude Chappe built a telegraph in France. It was a chain of towers, ten to fifteen kilometres apart. On each roof stood long arms of wood that could show signs. The men in the next tower looked through a telescope and made the same sign. They did not know what the message said. But they had one important duty: to look whether the next tower repeated the sign correctly. With such a duty the lady in red would have turned round once more, and the bag would have been the right one.
 
-*Source: Jean-Marie Dilhac, "The Telegraph of Claude Chappe, an Optical Telecommunication Network for the XVIIIth Century", ethw.org, opened on 1 January 2027.*
+*Source: J-M. Dilhac, "The Telegraph of Claude Chappe, an Optical Telecommunication Network for the XVIIIth Century", ethw.org, opened on 1 January 2027.*

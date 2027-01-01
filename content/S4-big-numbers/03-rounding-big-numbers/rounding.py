@@ -165,3 +165,22 @@ def tune(x, y, k=1.0, turn=0):
 
 def potato(x, y, k=1.0, turn=0, peeled=True):
     return _at(x, y, k, f'<ellipse rx="13" ry="9.5" fill="{"#f2dc94" if peeled else "#b98a55"}"/>' + ('' if peeled else '<path d="M-5 -2 h2 M4 2 h2 M2 -5 h1"/>'), turn, line=1.5)
+
+
+# ---- the newspaper and the chalk
+def newspaper(x, y, k=1.0, turn=0, head=(), number=''):
+    """The front page, 300 wide and 330 high, its upper left corner at (x, y): two lines of headline, a door with a number in the picture, and grey lines for the rest."""
+    title = ''.join(f'<text x="150" y="{46 + 34 * i}" font-size="28" font-weight="700" text-anchor="middle" fill="{INK}" stroke="none">{w}</text>' for i, w in enumerate(head))
+    grey = ''.join(f'<path d="M{u} {v} h{w}" stroke="#a9a59b" stroke-width="5"/>' for u, w in ((18, 74), (208, 74)) for v in range(108, 250, 17)) + ''.join(f'<path d="M18 {v} h{264 if v < 305 else 150}" stroke="#a9a59b" stroke-width="5"/>' for v in range(262, 320, 17))
+    door = f'<rect x="102" y="100" width="96" height="146" fill="#efe6cf"/><path d="M118 246 V150 Q118 116 150 116 Q182 116 182 150 V246 Z" fill="#8b8b88"/><rect x="126" y="140" width="48" height="26" rx="3" fill="#fff"/><text x="150" y="160" font-size="20" font-weight="700" text-anchor="middle" fill="{INK}" stroke="none">{number}</text>'
+    return _at(x, y, k, f'<path d="M0 0 H300 V330 H0 Z" fill="#fbf8ef"/><path d="M14 90 H286" stroke-width="3"/>{title}{grey}{door}', turn)
+
+
+def chalk(x, y, k=1.0, turn=0):
+    """A piece of white chalk, its middle at (x, y)."""
+    return _at(x, y, k, '<rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#ffffff"/>', turn, line=1.6)
+
+
+def hoof(x, y, k=1.0, turn=0):
+    """The print of a hoof in chalk, 22 long: two toes that point to the right."""
+    return f'<g transform="translate({x} {y}) rotate({turn}) scale({k})" fill="#ffffff" stroke="#a9814f" stroke-width=".9"><path d="M-10 -2 Q-11 -9 -2 -9 Q8 -8 12 -3 Q2 -1.6 -10 -2 Z"/><path d="M-10 2 Q-11 9 -2 9 Q8 8 12 3 Q2 1.6 -10 2 Z"/></g>'
