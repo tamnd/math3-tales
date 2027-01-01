@@ -46,7 +46,7 @@ Cột cuối tiến về $300$. Thì ra tấm biển thếp vàng nói đúng, n
 
 Số này gọi là **đạo hàm riêng** của độ cao theo $x$ tại căn nhà gỗ: đó là độ dốc khi chỉ có $x$ thay đổi còn $y$ đứng yên. Gọi là "riêng" vì nó chỉ nói về phần thay đổi do riêng một mình $x$ gây ra. Người ta viết nó bằng chữ d tròn:
 
-![Hình 3. Cách đọc ký hiệu. Chữ d tròn báo rằng chỉ chữ nằm dưới thay đổi, mọi chữ khác đứng yên.](figs/03-vi.svg)
+![Hình 3. Cách đọc ký hiệu. Chữ d tròn báo rằng chỉ biến nằm dưới thay đổi, mọi biến khác đứng yên.](figs/03-vi.svg)
 
 ## Nhát cắt về phía bắc
 
@@ -95,7 +95,7 @@ Thêm vài nhát cắt nữa là có độ dốc theo tám hướng, xòe ra nh�
 
 ## Khi biến kia ở lại
 
-Trên ngọn núi, chữ nào đứng yên thì biến mất khỏi phép tính. Không phải lúc nào cũng vậy. Ông Edmund gói các lát núi trong những chiếc hộp đáy vuông. Với chiếc hộp, $x$ và $y$ mang nghĩa mới: $x$ bây giờ là chiều cao của hộp, $y$ là cạnh đáy, đều tính bằng đềximét. Thể tích là $xy^2$. Chiếc hộp cao $2$, cạnh đáy $3$, chứa được $18$ đềximét khối. Nới chiều cao hay nới cạnh đáy thì hộp to ra nhanh hơn?
+Trên ngọn núi, biến nào đứng yên thì biến mất khỏi phép tính. Không phải lúc nào cũng vậy. Ông Edmund gói các lát núi trong những chiếc hộp đáy vuông. Với chiếc hộp, $x$ và $y$ mang nghĩa mới: $x$ bây giờ là chiều cao của hộp, $y$ là cạnh đáy, đều tính bằng đềximét. Thể tích là $xy^2$. Chiếc hộp cao $2$, cạnh đáy $3$, chứa được $18$ đềximét khối. Nới chiều cao hay nới cạnh đáy thì hộp to ra nhanh hơn?
 
 Nếu chỉ tăng chiều cao từ $2$ lên $2{,}01$, thể tích thành $2{,}01\cdot9=18{,}09$. Thêm $0{,}01$ chiều cao thì được thêm $0{,}09$, vậy độ dốc là $9$. Cái đáy vuông đứng yên, nhưng vẫn ở lại trong kết quả dưới dạng thừa số $y^2=9$. Nếu chỉ tăng cạnh đáy từ $3$ lên $3{,}01$, thể tích thành $2\cdot9{,}0601=18{,}1202$, và độ dốc tiến về $12$. Vậy nới cạnh đáy thì nhanh hơn, và lần này chính chiều cao ở lại làm thừa số:
 
@@ -148,7 +148,7 @@ Cách đọc các ký hiệu: $\lim_{t\to0}$ là số mà thương tiến về k
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đạo hàm riêng | Mép của một nhát cắt, về đông hoặc về bắc | Xem riêng một chữ làm kết quả đổi thế nào |
+| Đạo hàm riêng | Mép của một nhát cắt, về đông hoặc về bắc | Xem riêng một biến làm kết quả đổi thế nào |
 | Chữ d tròn | Mọi biến khác đứng yên | Biết biến nào đang thay đổi |
 | Đạo hàm theo hướng | Nhát cắt theo mũi tên dài 1 | Biết độ dốc theo hướng tùy ý |
 | Mũi tên dài quá | Con bò trên bức tường | Nhớ chia cho độ dài |

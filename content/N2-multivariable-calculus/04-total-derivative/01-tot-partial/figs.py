@@ -12,7 +12,7 @@ from sums import SLOPES, WHEEL, U
 TEXT = {
     'en': dict(
         N='N', E='E', plaster='plaster, 40 cm by 40 cm', map='the map, in km', way='way to the east, in km', high='height, in m', climb='300 m', one='1 km',
-        label='touches at A', sign=['the round d', 'only one letter moves'], what=['what changes?', 'the height h'], who=['who moves?', 'only x, and y waits'],
+        label='touches at A', sign=['the round d', 'only one variable moves'], what=['what changes?', 'the height h'], who=['who moves?', 'only x, and y waits'],
         where=['where?', 'at the hut (0, 0)'], result='the slope to the east, here', along='way along the cut, in km', east='to the east', third='along the arrow', length='length 1',
         unit='metres for a kilometre, at the hut', top='area 3 · 3 = 9', side='two plates, each 2 · 3 = 6', taller='the height grows', wider='the side grows', x='x = 2', y='y = 3',
         road=[('Gold sign', 'one number: 300'), ('Cut to the east', 'y waits, slope 300'), ('Cut to the north', 'x waits, slope 300'), ('Third cut', '(0.6, 0.8): slope 420'), ('Wheel', 'from −424 to 424')],
@@ -25,7 +25,7 @@ TEXT = {
                 'Five steps: gold sign, cut to the east, cut to the north, third cut, wheel']),
     'vi': dict(
         N='bắc', E='đông', plaster='thạch cao, 40 cm × 40 cm', map='bản đồ, tính bằng km', way='quãng đường về đông, km', high='độ cao, m', climb='300 m', one='1 km',
-        label='tiếp xúc tại A', sign=['chữ d tròn', 'chỉ một chữ thay đổi'], what=['cái gì thay đổi theo?', 'độ cao h'], who=['chữ nào thay đổi?', 'chỉ x, còn y đứng yên'],
+        label='tiếp xúc tại A', sign=['chữ d tròn', 'chỉ một biến thay đổi'], what=['cái gì thay đổi theo?', 'độ cao h'], who=['biến nào thay đổi?', 'chỉ x, còn y đứng yên'],
         where=['ở đâu?', 'tại nhà gỗ (0; 0)'], result='độ dốc về đông, tại đây', along='quãng đường dọc nhát cắt, km', east='về đông', third='theo mũi tên', length='dài 1',
         unit='mét trên một kilômét, tại nhà gỗ', top='diện tích 3 · 3 = 9', side='hai tấm, mỗi tấm 2 · 3 = 6', taller='chiều cao tăng', wider='cạnh đáy tăng', x='x = 2', y='y = 3',
         road=[('Biển thếp vàng', 'một con số: 300'), ('Cắt về đông', 'y đứng yên: 300'), ('Cắt về bắc', 'x đứng yên: 300'), ('Nhát cắt thứ ba', '(0,6; 0,8): dốc 420'), ('Vòng tám hướng', 'từ −424 đến 424')],

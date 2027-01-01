@@ -46,7 +46,7 @@ The last column goes to $300$. So the gold sign told the truth about one place a
 
 This number is called the **partial derivative** of the height with respect to $x$ at the hut: the slope that one finds when only $x$ changes and $y$ stays where it is. It tells only the part of the change that $x$ alone brings about. One writes it with a round d:
 
-![Figure 3. How to read the sign. The round d says that only the letter below it moves, and that all others stand still.](figs/03-en.svg)
+![Figure 3. How to read the sign. The round d says that only the variable below it moves, and that all others stand still.](figs/03-en.svg)
 
 ## The cut to the north
 
