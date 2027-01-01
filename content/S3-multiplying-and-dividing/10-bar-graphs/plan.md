@@ -24,7 +24,7 @@ Handbook: S3 bar-graphs. Guest: Mina, mistress of the market, who wants one shor
 - 10.2: the ladybird at 9 (which number?); she has walked across (how many steps are left?); sixteen crumbs; the nine that are left (why nine?); the piece that sticks out; both bars from the ground; the button at home.
 - 10.3: the board of the painter (how many on Tuesday?); 31 and 32 in chalk (what is wrong?); ten small steps (where does it end?); the trays in the store; the geese (is it also 5 more?); the ruler at home.
 - 10.4: six boxes and four other things (who has no box?); Oliver's board (is each number right?); what Mina sees from far away (how many would you order?); the real stacks; the ladder with the gaps (where do you fall?); the new board; the kitchen at home.
-- 10.5: 8 squares of ten (how many eggs?); 8 and 9 squares (which Friday sold more?); the cart before the door; the same Fridays in fives and in tens (what is the same?); cups and beans at home, one scale and then two.
-- Workshop: "Pull up the bars" (the scale changes, the eggs do not), the race of six bars for two, the week on the kitchen door, 7 puzzles.
+- 10.5: 8 squares of ten (how many eggs?); 8 and 9 squares (which Friday sold more?); the boxes before the door (where is it?); 90 and 45 from one bar (who is right?); the same Fridays in fives and in tens (what is the same?); cups and beans at home, one scale and then two.
+- Workshop: "Pull up the bars" (the scale changes, the eggs do not), the race of six bars for two (the dice can win), the week on the kitchen door, 8 puzzles with the clues, the lost scale and the lost worth of one square.
 
 **History.** Playfair 1786 (Linda Hall Library); ladybirds for a space shuttle, 1999 (University of Colorado); the Nilometer in Cairo (waterhistory.org); the step in the New York subway, 2012 (The New York Times); the rule of Isotype (Isotype Revisited).

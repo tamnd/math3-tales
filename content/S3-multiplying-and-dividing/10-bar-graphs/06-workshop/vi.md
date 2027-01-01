@@ -52,7 +52,7 @@ Chơi ba lần, rồi đặt ba tờ giấy cạnh nhau. Có phải lần nào c
 
 Em chọn một thứ mà ngày nào cũng đếm được: những chú chó em gặp, những bậc thang em nhảy lò cò, hay những cái thìa em lau khô.
 
-Lấy một tờ giấy to. Trên cùng viết tên biểu đồ. Dưới cùng viết bảy ngày trong tuần, cách nhau thật đều. Bên trái viết cột số, bắt đầu từ 0, bậc nào cũng cao bằng bậc nào. Cắt sẵn những ô giấy cao đúng bằng một bậc. Rồi treo lên cửa bếp, chỗ em bé cũng với tới được.
+Lấy một tờ giấy to. Trên cùng viết tên biểu đồ. Dưới cùng viết bảy ngày trong tuần, ngày nọ cách ngày kia một quãng như nhau. Bên trái viết cột số, bắt đầu từ 0, bậc nào cũng cao bằng bậc nào. Cắt sẵn những ô giấy cao đúng bằng một bậc. Rồi treo lên cửa bếp, chỗ em bé cũng với tới được.
 
 Mỗi tối em dán cột của ngày hôm ấy, dán từ dưới lên, không để hở. Hôm nào nhiều quá thì nghĩ một chút đã: có cần cho mỗi ô là nhiều hơn không? Nếu có thì cả bảy ngày phải đổi như thế.
 
