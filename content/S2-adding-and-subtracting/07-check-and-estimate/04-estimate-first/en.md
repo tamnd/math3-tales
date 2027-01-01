@@ -5,9 +5,9 @@ quote: "I can wait for a long time. I just do not stay the same."
 by: "The soup"
 ---
 
-The soup is hot, and nobody can eat it. At the noon meal of the fair the bowls are missing. They are in the bowl house, at the other end of the lane.
+The soup is ready, and nobody can eat it. At the noon meal of the fair the bowls are missing. They are in the bowl house, at the other end of the lane.
 
-The cook has the cart ready. Four hundred and sixty-eight guests sit on the benches, and 357 more stand at the gate. Each of them gets one bowl.
+The cook will fetch them with the donkey cart. Four hundred and sixty-eight guests sit on the benches, and Alice and Oliver are two of them. Outside the gate stand 357 more. Each guest gets one bowl.
 
 ![Who is inside already? Who still stands at the gate? How many bowls must come?](figs/01-en.svg)
 
@@ -15,19 +15,19 @@ The cook has the cart ready. Four hundred and sixty-eight guests sit on the benc
 
 Alice sits down at once and writes the two numbers under each other. She wants to get it exactly right.
 
-"About nine hundred!" cries Kip. The green parrot says "about" before each number, and this time he only looked at the hundreds: five hundred and four hundred.
+"About nine hundred!" cries Kip. The green parrot says "about" before each number. This time he went to the nearest hundreds: five hundred and four hundred.
 
-Oliver looks at the tens. "Four hundred and seventy," he mutters. "Three hundred and sixty. About eight hundred and thirty!"
+Oliver goes to the nearest tens. "Four hundred and seventy," he mutters. "Three hundred and sixty. About eight hundred and thirty!"
 
 ![Two quick numbers, and Alice is still writing. Which one would you tell the cook?](figs/02-en.svg)
 
 *Say about, and say it soon.*
 
-The cook likes the number 830, and off she goes. But will it be enough? Nobody has worked it out to the end.
-
-Oliver whispers it again. From 468 to 470 he went two steps up. From 357 to 360 he went three steps up. Both times up, and never down.
+The cook takes the number 830. Kip went with giant steps and Oliver with little ones, so she trusts Oliver more. And each bowl too many is heavy for the donkey. Off she goes! But will it be enough? Nobody has worked it out to the end.
 
 ![The cart comes back with 830 bowls. Will somebody have no bowl?](figs/03-en.svg)
+
+Oliver whispers it again. From 468 to 470 he went two steps up. From 357 to 360 he went three steps up. Both times up, and never down.
 
 So nobody goes without. A few bowls too many, that is all. The cook pours, the guests eat, and for a while one hears only spoons.
 
@@ -58,11 +58,11 @@ But money does not get cold. The cook has the whole evening, and she wants to kn
 | sit down and take the longer way.
 :::
 
-If it must be quick, a near number is good. If it must be exact, take your time.
+If it must be quick, a near number is good enough. If it must be exact, take your time.
 
 ![Who still gets soup? Count the bowls. Why are there just so many?](figs/06-en.svg)
 
-Two bowls too many and three bowls too many: five clean bowls were left on the cart. The cook fills them once more, for Alice and Oliver, for old Professor Abel, for Euclid the cat and for herself. This time Alice's soup is so hot that she has to wait for it.
+Two bowls too many and three bowls too many: five clean bowls were left on the cart. The cook warms the rest of the soup and fills them. One is for Alice, because her first soup was cold. One is for Oliver and his quick number. One is for old Professor Abel, who came too late at noon. One is for Euclid the cat, and the last one is for the cook herself. This time Alice's soup is so hot that she has to wait for it.
 
 ## Now you
 
@@ -75,7 +75,7 @@ Choose three places at home on the same floor: your bed, the kitchen table and t
 3. Now quickly: about how many steps is it altogether? Go to the nearest ten with both numbers, and add them.
 4. Then take a pencil and work it out exactly. How near was your quick number?
 
-If you only want to know which way is longer, this one or the one through the garden, is the quick number enough? And if you want to lay one button on each step?
+Is it more than a hundred steps? Is the quick number enough to answer that? And if you want to lay one button on each step?
 
 ## The mathematical secret
 
@@ -90,7 +90,7 @@ This is an **estimate**. We say: 468 + 357 is about 830. The sign = is kept for 
 3. On another day 464 guests sit inside, and 353 stand at the gate. Oliver goes to the nearest tens again. Will there be enough bowls?
 
 ::: {.answers}
-**Answers.** Oliver's number is five steps from Alice's, and Kip's is 75 steps from it. In the picture of the three ways there are 23 and 18 steps: about 20 and 20, so about 40. Exactly it is 41. To see which way is longer, the quick number is mostly enough, if the two ways are not almost the same. For the buttons you need the exact one. 1. About 400, for 200 and 200 are 400. 2. The number on the door must be exact. For your grandmother "about" is good. 3. No. He says 460 and 350, about 810, and this time he went down both times. There are 817 guests, so seven have no bowl. If something must be enough, take a few more.
+**Answers.** Oliver's number is five steps from Alice's, and Kip's is 75 steps from it. In the picture of the three ways there are 23 and 18 steps: about 20 and 20, so about 40. Exactly it is 41. It is about 40, and that is far from a hundred, so the quick number is enough. Only if yours lies very near to a hundred, work it out. For the buttons you need the exact number. 1. About 400, for 200 and 200 are 400. 2. The number on the door must be exact. For your grandmother "about" is good. 3. No. He says 460 and 350, about 810, and this time he went down both times. There are 817 guests, so seven have no bowl. If something must be enough, take a few more.
 :::
 
 ## For the grown-up
@@ -103,6 +103,6 @@ This is an **estimate**. We say: 468 + 357 is about 830. The sign = is kept for 
 
 ## History notes
 
-**Eight hundred people and one ox.** More than a hundred years ago there was a show of farm animals at Plymouth in England. For sixpence one could buy a card and write on it how heavy the meat of a certain ox would be. About 800 people did it. Francis Galton got the cards and laid the 787 that he could use in order, from the smallest number to the largest. The one in the middle said 1207 pounds. The scales said 1198. Nobody had been asked to calculate, and the middle was only nine pounds away.
+**Eight hundred people and one ox.** More than a hundred years ago there was a show of farm animals at Plymouth in England. For sixpence one could buy a card and write on it how heavy the meat of a certain ox would be. About 800 people did it. Francis Galton got the cards and laid the 787 that he could use in order, from the smallest number to the largest. The one in the middle said 1207 pounds. The scales said 1198. Each card was only an "about", and the middle one was just nine pounds away.
 
 *Source: Francis Galton, "Vox populi", Nature, 7 March 1907, read at galton.org, opened on 1 January 2027.*

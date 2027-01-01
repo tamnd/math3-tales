@@ -43,10 +43,12 @@ def table(s, x, y, w, h=62):
 def draw(lang, t, num):
     s = Sheet(700, 350)
     lane(s, 130, houses=False)
-    for y in (196, 250):
-        s.add(crowd(22, y, 8, 1, 1.1))
-        bench(s, 14, y, 280)
-    s.add(crowd(528, 276, 4, 4, 1.15), gate(506, 292, 1), tag(150, 128, INSIDE, 1.1), tag(606, 130, GATE, 1.1))
+    benches, outside = ((168, 7), (222, 7), (276, 7)), (4, 4)
+    assert sum(n for _, n in benches) > outside[0] * outside[1]                 # more guests are drawn for 468 than for 357
+    for y, n in benches:
+        s.add(crowd(22, y, n, 1, 1.1))
+        bench(s, 14, y, 250)
+    s.add(crowd(528, 276, *outside, 1.15), gate(506, 292, 1), tag(140, 98, INSIDE, 1.1), tag(606, 130, GATE, 1.1))
     s.add(pot(350, 300, 1), cook(440, 322, 1.25, -1, 30))
     s.save('01', lang, 'Guests on benches with the number 468, more guests behind a gate with the number 357, and between them the cook with a hot pot and no bowls')
 
@@ -91,7 +93,7 @@ def draw(lang, t, num):
         s.add(tag(x, y, n, .95))
         s.line(x, y - 19, at(n), 174, '#c2410c', 3)
         s.dot(at(n), 170, '#c2410c', 7)
-    s.add(kit.person('alice', at(EXACT) - 36, 150, 1.15, 1, -50), kit.person('oliver', at(OLIVER) + 36, 150, 1.1, -1, -50), kip(at(KIP), 156, 1.1, -1))
+    s.add(kit.person('alice', at(EXACT), 158, .9, 1), kit.person('oliver', at(OLIVER), 158, .9, 1), kip(at(KIP), 158, .9, -1))
     s.save('05', lang, 'A line with Alice at 825, Oliver at 830 and Kip at 900')
 
     s = Sheet(700, 340)
