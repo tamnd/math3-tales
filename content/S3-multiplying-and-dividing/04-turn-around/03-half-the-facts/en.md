@@ -25,9 +25,11 @@ Alice lifts the cloth a little and looks in between. Fifteen lies on fifteen. Tw
 
 Is that luck? What do *you* say?
 
-Mina opens the cloth again. One 28 stands in row 4, in column 7. The other one stands in row 7, in column 4. So the one is a tray with 4 rows of 7, and the other is a tray with 7 rows of 4. That is the same tray, turned by a quarter!
+Mina opens the cloth again. Not a single number has changed its place.
 
 ![Two squares of the same colour are twins. Look at the row and at the column of each. What do you notice?](figs/02-en.svg)
+
+One 28 stands in row 4, in column 7. The other one stands in row 7, in column 4. So the one is a tray with 4 rows of 7, and the other is a tray with 7 rows of 4. That is the same tray, turned by a quarter!
 
 Oliver puts his finger on a number, and Alice must find the other one.
 

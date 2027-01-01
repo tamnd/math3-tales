@@ -41,6 +41,8 @@ Sáu người nhìn cậu.
 
 Oliver đếm lại trứng. Có mười sáu quả, mà mười sáu là đúng. Vậy sai ở đâu? Em nói thử xem.
 
+Có tiếng ai húng hắng ho. Người khách đứng cuối hàng lật úp chiếc giỏ của mình, rồi ngó từ dưới lên.
+
 "*Xoay trong đầu, đừng xoay trong giỏ,*" bà Mina thì thào.
 
 Oliver nhìn vào hai chiếc giỏ đầy. Mỗi người khách này chỉ mua 2 quả mà lại có 8 quả. Thế là thừa 6 quả, và 6 quả thì vừa đủ cho ba người khác. Vậy là người đội mũ lưỡi trai đưa trứng cho ba người, còn người đội mũ rơm đưa trứng cho ba người kia.
@@ -85,7 +87,7 @@ Em xin người lớn 9 chiếc cốc và 18 hạt đậu thật to. Bỏ vào m
 3. Alice phải tính 6 × 6, và cô bé xoay khay trong đầu. Xoay như thế có dễ hơn không?
 
 ::: {.answers}
-**Trả lời.** Ở bàn của em: em thấy hai hàng, mỗi hàng 9 hạt, và 9 + 9 = 18. 1. Tính cách nào cũng đúng. Đếm thêm bốn thì phải mười bước, còn đếm thêm mười thì chỉ bốn bước: 10, 20, 30, 40. Có 40 quả trứng. 2. Chỉ có 16 người được ngồi, nên 4 người phải đứng. Mỗi ghế 4 người thì phải có 5 ghế. 3. Không. Sáu hàng, mỗi hàng 6 quả, xoay rồi vẫn là sáu hàng, mỗi hàng 6 quả. Phép nhân ấy nằm ngay trên nếp gấp của chiếc khăn của bà Mina.
+**Trả lời.** Ở bàn của em: em thấy hai hàng, mỗi hàng 9 hạt, và 9 + 9 = 18. 1. Tính cách nào cũng đúng. Đếm thêm bốn thì phải mười bước, còn đếm thêm mười thì chỉ bốn bước: 10, 20, 30, 40. Có 40 quả trứng. 2. Chỉ có 16 người được ngồi, nên 4 người phải đứng. Mỗi ghế 4 người thì phải có 5 ghế. 3. Không. Sáu hàng, mỗi hàng 6 quả, xoay rồi vẫn là sáu hàng, mỗi hàng 6 quả. Khay như thế thì xoay lần nào trông cũng như cũ.
 :::
 
 ## Dành cho người lớn

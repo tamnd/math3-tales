@@ -3,7 +3,7 @@ Tales.start('turn-the-table', (box, lang) => {
   const { el } = Tales, vi = lang === 'vi';
   const rowsOf = (r, c) => vi ? `${r} hàng, mỗi hàng ${c} quả` : `${r} rows of ${c}`;
   const W = vi ? {
-    title: 'Chiếc khay trên bàn xoay', trays: 'Lấy khay', clicks: 'Xoay', times: ['', 'Một lần cạch', 'Hai lần cạch', 'Ba lần cạch', 'Bốn lần cạch'], picks: ['Hàng sẽ khác đi', 'Hàng vẫn như cũ'],
+    title: 'Chiếc khay trên bàn xoay', trays: 'Lấy khay', clicks: 'Xoay', times: ['', 'Cạch một lần', 'Cạch hai lần', 'Cạch ba lần', 'Cạch bốn lần'], picks: ['Hàng sẽ khác đi', 'Hàng vẫn như cũ'],
     corner: ['ở góc trên bên trái', 'ở góc trên bên phải', 'ở góc dưới bên phải', 'ở góc dưới bên trái'],
     now: (r, c, q) => `Khay có ${rowsOf(r, c)}. Chấm đỏ ${W.corner[q]}. Cho bàn kêu cạch mấy lần?`, ask: (n, r, c) => `${W.times[n]}. Bây giờ là ${rowsOf(r, c)}. Xoay xong thì hàng sẽ thế nào?`,
     yes: 'Đúng như em nói.', no: 'Lần này khác với em nói.', changed: (r, c) => `Hàng khác rồi: ${rowsOf(r, c)}.`, same: (r, c) => `Hàng vẫn như cũ: ${rowsOf(r, c)}.`,
@@ -11,7 +11,7 @@ Tales.start('turn-the-table', (box, lang) => {
   } : {
     title: 'The tray on the turning table', trays: 'Take a tray', clicks: 'Turn it', times: ['', 'One click', 'Two clicks', 'Three clicks', 'Four clicks'], picks: ['The rows will be other ones', 'The rows will be as before'],
     corner: ['at the top left', 'at the top right', 'at the bottom right', 'at the bottom left'],
-    now: (r, c, q) => `The tray has ${rowsOf(r, c)}. The red dot is ${W.corner[q]}. How often shall the table click?`, ask: (n, r, c) => `${W.times[n]}. Now there are ${rowsOf(r, c)}. What will the rows be after that?`,
+    now: (r, c, q) => `The tray has ${rowsOf(r, c)}. The red dot is ${W.corner[q]}. How often shall the table click?`, ask: (n, r, c) => `${W.times[n]}. Now there are ${rowsOf(r, c)}. Will the rows be other ones after that?`,
     yes: 'It is as you said.', no: 'This time it is not as you said.', changed: (r, c) => `The rows are other ones: ${rowsOf(r, c)}.`, same: (r, c) => `The rows are as before: ${rowsOf(r, c)}.`,
     dot: q => `The red dot is ${W.corner[q]}.`, still: (r, c) => `The number of eggs has stayed: ${r} × ${c} = ${r * c}.`, square: 'This tray has as many rows as eggs in a row.',
   };

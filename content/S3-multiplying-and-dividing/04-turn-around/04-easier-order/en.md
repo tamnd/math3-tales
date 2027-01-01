@@ -41,6 +41,8 @@ Six people look at him.
 
 Oliver counts the eggs again. There are sixteen, and sixteen is right. So what has gone wrong? What do *you* say?
 
+Somebody coughs. The last customer in the row turns her basket upside down and looks inside from below.
+
 "*Turn it in your head, not in the basket,*" whispers Mina.
 
 Oliver looks into the two full baskets. Each of these customers wanted 2 eggs and has 8. That is 6 too many, and 6 eggs are enough for three other people. So the cap gives eggs to three customers, and the straw hat gives eggs to the other three.
@@ -85,7 +87,7 @@ Eight twos turn into two eights: 8 × 2 = 2 × 8 = 16. The product stays, but in
 3. Alice has to find 6 × 6, and she turns the tray in her head. Does it help her?
 
 ::: {.answers}
-**Answers.** At the table: you see two rows of 9, and 9 + 9 = 18. 1. Both are right. Ten fours are ten steps, and four tens are only four: 10, 20, 30, 40. There are 40 eggs. 2. Only 16 customers sit, so 4 are left standing. With 4 on a bench he needs 5 benches. 3. No. Six rows of 6 are still six rows of 6 after a quarter turn. That fact lies on the crease of Mina's cloth.
+**Answers.** At the table: you see two rows of 9, and 9 + 9 = 18. 1. Both are right. Ten fours are ten steps, and four tens are only four: 10, 20, 30, 40. There are 40 eggs. 2. Only 16 customers sit, so 4 are left standing. With 4 on a bench he needs 5 benches. 3. No. Six rows of 6 are still six rows of 6 after a quarter turn. Such a tray looks the same after each click.
 :::
 
 ## For the grown-up

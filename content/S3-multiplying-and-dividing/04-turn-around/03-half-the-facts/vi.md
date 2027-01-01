@@ -25,9 +25,11 @@ Alice hé khăn ra nhìn vào giữa. Mười lăm úp lên mười lăm. Hai m�
 
 May mà trùng nhau chăng? Em nói thử xem.
 
-Bà Mina lại mở khăn ra. Một số 28 ở hàng 4, cột 7. Số 28 kia ở hàng 7, cột 4. Vậy một bên là khay 4 hàng, mỗi hàng 7 quả, bên kia là khay 7 hàng, mỗi hàng 4 quả. Vẫn là một chiếc khay ấy, xoay đi một phần tư vòng!
+Bà Mina lại mở khăn ra. Không số nào đổi chỗ cả.
 
 ![Hai ô cùng màu là hai anh em sinh đôi. Em xem hàng và cột của từng ô. Em thấy điều gì?](figs/02-vi.svg)
+
+Một số 28 ở hàng 4, cột 7. Số 28 kia ở hàng 7, cột 4. Vậy một bên là khay 4 hàng, mỗi hàng 7 quả, bên kia là khay 7 hàng, mỗi hàng 4 quả. Vẫn là một chiếc khay ấy, xoay đi một phần tư vòng!
 
 Oliver chỉ vào một số, còn Alice phải tìm ra số kia.
 
