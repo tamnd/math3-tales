@@ -15,7 +15,7 @@ def slopes(x, y):
 
 
 def keep(x, want=10):
-    """The place of the right handle at which the first dial shows the number that we want."""
+    """The place of the second handle at which the first dial shows the number that we want."""
     a, b = 0.0, 10.0
     for _ in range(80):
         m = (a + b) / 2
@@ -37,6 +37,11 @@ if __name__ == '__main__':
     assert round(float(machine(F('1.5'), F('1.62'))[1]), 2) == 6.55
     a, b = slopes(1.5, 1.62)
     assert (round(a, 2), round(b, 2), round(a / b, 2), round(12 / 13, 2)) == (9.11, 14.06, .65, .92)
+    # the other place with 10 and 7: wheels 5 and 2, so y^3 - 5y + 2 = 0 = (y - 2)(y^2 + 2y - 1)
+    y = 2 ** .5 - 1
+    p, q = machine(2 / y, y)
+    assert isclose(p, 10) and isclose(q, 7) and (round(2 / y, 2), round(y, 2)) == (4.83, .41)
+    assert all(y ** 3 - 2 * y + 5 > 0 for y in (k / 100 for k in range(1000)))
     # sugar
     assert CUBES[:4] == [1, 8, 27, 64] and LAYERS == [7, 19, 37, 61] and [6 * n * n for n in (1, 2, 3)] == [6, 24, 54]
     assert 3 * 9 == 27 and 27 + 9 + 1 == 37 and 3 * 27 == 3 * 27 and 101 ** 3 - 100 ** 3 == 30301
@@ -47,7 +52,9 @@ if __name__ == '__main__':
     assert 2 * -3 * F(1, 2) * F('0.04') == F('-0.12')
     assert (6 * 1 + 2 * 1, 6 * 1 + 2 * -1) == (8, 4) == (4 * 2, 4 * 1)
     assert 3 * 4 + 2 * 4 + 2 * 3 == 26 and F('2.1') * F('3.1') * F('4.1') - 24 == F('2.691')
-    assert (900 + 3 * 200, 900 - 3 * 200) == (1500, 300)
+    assert F(-7 - 3, 4) == F('-2.5')
+    last = [x * x + 1 for x in (1, 2, 4)]
+    assert last == [2, 5, 17] and (F(5, 2), F(17, 5)) == (F('2.5'), F('3.4'))
     assert 3 * 5 + 1 * 5 == 20 == 2 * 10
     assert isclose(hypot(4 / 9, 1 / 3), 5 / 9) and isclose(1 / (3 / 5) ** 2 / 5, 5 / 9)
     for x, t in ((.3, .2), (1.1, .4)):

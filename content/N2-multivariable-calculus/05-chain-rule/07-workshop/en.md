@@ -5,20 +5,20 @@ quote: "Please put the cloth back over the mountain. It dries better if nobody a
 by: "Note on the workbench"
 ---
 
-The keeper's workshop smells of plaster and sugar. The mountain of double size stands under a cloth, because the door for it has not come yet. Beside it stands the machine from the engine house, its bell stuffed with wool, because the first dial shows 10 again. The keeper has gone to look after the cheese. On the workbench lie a box of sugar cubes, a bag of lentils and a plate. Whoever comes in may try the things out.
+The keeper's workshop smells of plaster and sugar. The mountain of double size stands under a cloth, because the door for it has not come yet. Beside it stands the machine from the engine house. Somebody has taken off its bell, for the first dial shows 10 again. The keeper has gone to look after the cheese. On the workbench lie a box of sugar cubes, a bag of lentils and a plate. Whoever comes in may try the things out.
 
 ## The laboratory
 
 ### First experiment: Two handles, one dial
 
-It is the machine of 5.2. The left handle stands at 1 and the right one at 2, and the first dial shows 10. Now somebody turns the left handle to $1.5$. The first dial would rise, so the right handle must go back until it shows 10 again. The slopes of 5.2 were 12 for the left handle and 13 for the right one. For half a step on the left they say: go back by $0.5\cdot\frac{12}{13}$, about $0.46$, on the right.
+It is the machine of 5.2. The first handle stands at 1 and the second one at 2, and the first dial shows 10. Now somebody turns the first handle to $1.5$. The first dial rises, so one must turn the second handle back until the dial shows 10 again. The slopes of the first dial in 5.2 were 12 for the first handle and 13 for the second one. So for half a unit forward at the first handle they say: turn the second one back by $0.5\cdot\frac{12}{13}$, about $0.46$.
 
 ::: {.play #two-handles}
-![Figure 1. The machine at the start. Left handle 1, right handle 2, dials 10 and 7.](figs/01-en.svg)
+![Figure 1. The machine at the start. The handles stand at 1 and 2, the dials show 10 and 7.](figs/01-en.svg)
 
-**Is $0.46$ the right amount, too much or too little?** Say your guess, then turn the left handle to $1.5$ and look for the place of the right handle. Afterwards keep an eye on the second dial as well: can both dials be kept?
+**Is $0.46$ the right amount, too much or too little?** Say your guess, then turn the first handle to $1.5$ and look for the place of the second one. Afterwards keep an eye on the second dial as well: can both dials be kept?
 
-On paper: with the left handle at $1.5$ and the right handle at $y$, the first wheel shows $1.5+y^2$ and the second one $1.5\cdot y$. The first dial shows their product. Try $y=1.54$ first, and then go on until the product is nearly 10.
+On paper: with the first handle at $1.5$ and the second one at $y$, the first wheel shows $1.5+y^2$ and the second one $1.5\cdot y$. The first dial shows their product. Try $y=1.54$ first, and then go on until the product is nearly 10.
 :::
 
 ### Second experiment: The house of sugar
@@ -29,8 +29,8 @@ For this you need sugar cubes, or dice. One cube is a house with the edge 1. Bui
 
 - How many cubes does the house with the edge 4 need? Guess before you build.
 - Do not tear down the house with the edge 3. Only add cubes at three of its faces, until the edge is 4. How many cubes do you add?
-- Hold this against Euler's identity (5.5). The number of cubes $n^3$ has the degree 3, and its slope at $n=3$ is $3\cdot3^2=27$. Why do you need more than 27?
-- How many squares of paper do you need to paste all the outside of the houses 1, 2 and 3? Which degree is that?
+- A house with the edge $n$ has $n^3$ cubes, and the slope of $n^3$ at $n=3$ is $3\cdot3^2=27$. Why do you need more than 27?
+- How many squares of paper do you need to paste all the outside of the houses 1, 2 and 3? Which degree (5.5) has this number, and which degree has the number of cubes?
 
 ### Third experiment: Lentils on a plate
 
@@ -46,26 +46,26 @@ If field 1 has ten lentils, how many do you expect in the fields 2, 3 and 4? Wri
 2. Three wheels stand one behind the other. The first hands on twice its turn to the second, the second hands on $-3$ times its turn to the third, and the third moves a pointer by half of its turn. The first is turned by $0.04$. What does the pointer do?
 3. Let $u=x+y$, $v=x-y$ and $z=u^2-v^2$. What are the slopes of $z$ for $x$ and for $y$ at $(1,2)$? Is there a shorter way?
 4. A crate has the edges 2, 3 and 4. Each edge grows by $0.1$. How much does the volume grow by the slopes, and how much does it really grow?
-5. Somebody starts at the height 900 metres and walks 3 kilometres straight on. Nowhere is it steeper than 200 metres per kilometre. Between which heights does the walk end?
+5. Two thermometers hang 4 kilometres apart. One shows 3 degrees, the other one $-7$. What can you say about the slope of the temperature on the straight way between them?
 6. Which of these functions are homogeneous, and of which degree? $x^2y-4y^3$, $\sqrt{x^4+y^4}$, $\frac{x-y}{x+y}$ for $x+y>0$, and $x^2+y+1$.
 7. A function is homogeneous of degree 2. At $(3,1)$ it has the value 10 and the slope 5 to the east. What is its slope to the north there?
-8. For $x>0$ let $u=\frac yx$. What is $u$ in polar coordinates? How steep is $u$ at $(3,4)$? Find it in both languages.
-9. For this one take a chair. A bump runs along a shaken rope, 3 metres to the right in each second, without changing its shape. So at the place $x$ and the time $t$ the rope has the height $F(x-3t)$, where $F(x)$ is its shape at the time 0. Show that at each place the height changes as fast as $-3$ times the slope of the rope. Why is there a minus sign?
+8. For $x>0$ let $u=\frac yx$. What is $u$ in polar coordinates? How steep is $u$ at $(3,4)$? Find it with $r$ and $\theta$, and once more with $x$ and $y$.
+9. This one is longer than the others. A bump runs along a shaken rope, 3 metres to the right in each second, without changing its shape. So at the place $x$ and the time $t$ the rope has the height $F(x-3t)$, where $F(x)$ is its shape at the time 0. For example, if $F$ has its top at $x=0$, then after 2 seconds the top is at $x=6$, because $F(6-3\cdot2)=F(0)$. Show that at each place the height changes as fast as $-3$ times the slope of the rope. Why is there a minus sign?
 
 ::: {.answers}
 **Answers.**
 
-*First experiment.* It is too much. With the left handle at $1.5$ one finds:
+*First experiment.* It is too much. With the first handle at $1.5$ one finds:
 
-| Right handle | 1.54 | 1.6 | 1.62 | 1.7 |
+| Second handle | 1.54 | 1.6 | 1.62 | 1.7 |
 |---|---:|---:|---:|---:|
 | First dial | 8.94 | 9.74 | 10.02 | 11.19 |
 
-So one must go back only by about $0.38$. The slopes 12 and 13 hold at the place $(1,2)$, and on the way they change. The second dial shows $6.55$ then and no longer 7. By the table of 5.2 no small turn leaves both dials alone: its determinant is 21 and not 0, so only the turn 0 gives the change 0 at both dials.
+So one turns back only by about $0.38$. The slopes 12 and 13 hold at the place $(1,2)$, and on the way they change. The second dial shows $6.55$ then and no longer 7. Can both dials be kept? Not by a small turn. The table of 5.2 has the determinant 21 and not 0, so in the table only the turn 0 gives the change 0 at both dials. But far away, at about $(4.83,0.41)$, there is a second place of the handles where the dials show 10 and 7. The slopes at the start do not know about it.
 
-*Second experiment.* The houses have 1, 8 and 27 cubes, and the next has 64. So one adds $64-27=37$. The slope counts only the three plates of 9 cubes on the three faces. There are also three rods of 3 cubes along the edges and one cube at the corner: $27+9+1=37$. For a house with the edge 100 the three plates are 30,000 cubes, and the rest is only 301. The outside has 6, 24 and 54 squares, so it has the degree 2.
+*Second experiment.* The houses have 1, 8 and 27 cubes, and the next has 64. So one adds $64-27=37$. The slope counts only the three plates of 9 cubes on the three faces. There are also three rods of 3 cubes along the edges and one cube at the corner: $27+9+1=37$. For a house with the edge 100 the three plates are 30,000 cubes, and the rest is only 301. The outside has 6, 24 and 54 squares, which is $6n^2$, so it has the degree 2. The number of cubes $n^3$ has the degree 3.
 
-*Third experiment.* The middles of the fields are 1, 3, 5 and 7 centimetres from the middle of the plate, and all fields are equally deep and have the same turn. So the areas are as 1 to 3 to 5 to 7, and ten lentils inside mean about 30, 50 and 70. Your numbers will be a little different, since lentils roll.
+*Third experiment.* The middles of the fields are 1, 3, 5 and 7 centimetres from the middle of the plate, and all fields are equally deep and have the same turn. So the areas are as 1 to 3 to 5 to 7, and ten lentils inside mean about 30, 50 and 70. Your numbers will be a little different.
 
 *Puzzles.*
 
@@ -73,11 +73,11 @@ So one must go back only by about $0.38$. The slopes 12 and 13 hold at the place
 2. $2\cdot(-3)\cdot\frac12=-3$, so it moves by $-0.12$.
 3. At $(1,2)$ we have $u=3$ and $v=-1$, so the slopes of $z$ are $2u=6$ for $u$ and $-2v=2$ for $v$. For $x$ that gives $6+2=8$, for $y$ it gives $6-2=4$. The shorter way: $z=4xy$, with the slopes $4y=8$ and $4x=4$.
 4. By the slopes $(3\cdot4+2\cdot4+2\cdot3)\cdot0.1=2.6$. In truth $2.1\cdot3.1\cdot4.1-24=2.691$.
-5. Between 300 and 1500 metres. The promise holds downwards too.
-6. The first has the degree 3, the second the degree 2, the third the degree 0. The last one is not homogeneous.
+5. The mean slope on this way is $\frac{-7-3}{4}=-2.5$ degrees per kilometre. If the temperature has a slope everywhere on the way, then by 5.4 the slope along the way is exactly $-2.5$ at some place between them. So somewhere the gradient is at least $2.5$ long.
+6. The first has the degree 3, the second the degree 2, the third the degree 0. The last one is not homogeneous. From $(1,0)$ to $(2,0)$ its value goes from 2 to 5, which is the factor $2.5$. From $(2,0)$ to $(4,0)$ it goes from 5 to 17, which is the factor $3.4$. But a doubling would always have the same factor $2^k$.
 7. Euler: $3\cdot5+1\cdot s=2\cdot10$, so $s=5$.
-8. It is $\frac{r\sin\theta}{r\cos\theta}=\tan\theta$, with the slope 0 outwards. For a unit of turn the slope is $\frac{1}{\cos^2\theta}$. At $(3,4)$ we have $r=5$ and $\cos\theta=\frac35$, so this is $\frac{25}{9}$, and divided by 5 it is $\frac59$. In the other language the gradient is $(-\frac{y}{x^2},\frac1x)=(-\frac49,\frac13)$, with the length $\sqrt{\frac{16+9}{81}}=\frac59$.
-9. Let $s=x-3t$. When only $t$ grows, $s$ changes by $-3$ times as much. When only $x$ grows, $s$ changes by the same amount. So the rate is $-3F'(s)$ and the slope is $F'(s)$. Where the rope rises to the right, a lower piece is coming from the left, and so the height falls.
+8. It is $\frac{r\sin\theta}{r\cos\theta}=\tan\theta$, with the slope 0 outwards. For a unit of turn the slope is $\frac{1}{\cos^2\theta}$. At $(3,4)$ we have $r=5$ and $\cos\theta=\frac35$, so this is $\frac{25}{9}$, and divided by 5 it is $\frac59$. With $x$ and $y$ the gradient is $(-\frac{y}{x^2},\frac1x)=(-\frac49,\frac13)$, with the length $\sqrt{\frac{16+9}{81}}=\frac59$.
+9. Let $s=x-3t$, and let $F'(s)$ be the slope of the shape at $s$. When only $t$ grows, $s$ changes by $-3$ times as much. When only $x$ grows, $s$ changes by the same amount. So by the chain rule the height changes at the rate $-3F'(s)$, and the slope of the rope is $F'(s)$. Where the rope rises to the right, a lower piece is coming from the left, and so the height falls.
 :::
 
 ## The notebook of the chapter
@@ -104,16 +104,16 @@ So one must go back only by about $0.38$. The slopes 12 and 13 hold at the place
 | Can say how high it goes at most
 | And never see the goal.
 |
-| You give the place another name,
-| The numbers rearrange.
-| The arrow on the ground's the same,
-| It does not feel the change.
+| You give the place another name
+| And change the numbers so.
+| The arrow on the ground's the same
+| As it was long ago.
 :::
 
 ## The next door
 
-Alice could not leave the two handles in peace. At the start the slopes had said $\frac{12}{13}$, so about $0.92$ back for each 1 forward. At the end, with the handles at $1.5$ and $1.62$, she read the slopes again. Now they were $9.11$ and $14.06$, which makes only $0.65$ back. In between it must have been something in between, and $0.38$ for the half step is $0.76$ for a whole one. So nobody had made a mistake. The slope itself had moved while she was turning.
+Alice could not leave the two handles in peace. At the start the slopes had said $\frac{12}{13}$, so about $0.92$ back for each 1 forward. At the end, with the handles at $1.5$ and $1.62$, she read the slopes again. Now they were $9.11$ and $14.06$, which makes only $0.65$ back for each 1 forward. On the way this number had gone down from $0.92$ to $0.65$. She had turned back $0.38$ for half a unit, so $0.76$ for a whole one, and that lies between the two. Nobody had made a mistake. The slope itself had changed while she was turning.
 
 ![Figure 4. All places of the handles at which the first dial shows 10. The straight line belongs to the slopes at the start.](figs/04-en.svg)
 
-"Then a slope is a thing like a height," said Alice. "It is different from place to place." Oliver lifted a corner of the cloth and ran his finger up a ridge of the big mountain, from the middle outwards. Under his finger it did get steeper, step by step. The slope is not the same one step farther. How does the slope change?
+"Then a slope is a thing like a height," said Alice. "It is different from place to place." Oliver lifted a corner of the cloth and ran his finger up a ridge of the big mountain, from the middle outwards. Under his finger it became steeper and steeper. One step farther the slope is not the same. How does the slope change?

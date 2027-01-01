@@ -27,23 +27,23 @@ Tales.start('two-handles', (box, lang) => {
     const s = el('input', { type: 'range', min: 0.5, max, step: 0.01, value: get(), 'aria-label': name, oninput: e => { set(+e.target.value); draw(); } });
     return [s, el('label', {}, name + ' ', s)];
   };
-  const [left, leftRow] = slider(vi ? 'Tay quay trái' : 'Left handle', 2, () => x, v => { x = v; });
-  const [right, rightRow] = slider(vi ? 'Tay quay phải' : 'Right handle', 2.5, () => y, v => { y = v; });
-  const back = el('button', { type: 'button', onclick: () => { x = 1; y = 2; left.value = 1; right.value = 2; draw(); } }, vi ? 'Về lúc đầu' : 'Back to the start');
+  const [one, oneRow] = slider(vi ? 'Tay quay 1' : 'Handle 1', 2, () => x, v => { x = v; });
+  const [two, twoRow] = slider(vi ? 'Tay quay 2' : 'Handle 2', 2.5, () => y, v => { y = v; });
+  const back = el('button', { type: 'button', onclick: () => { x = 1; y = 2; one.value = 1; two.value = 2; draw(); } }, vi ? 'Về lúc đầu' : 'Back to the start');
   function draw() {
     const u = x + y * y, v = x * y, p = u * v, q = u + v, kids = [];
     for (const a of [88, 242]) for (const b of [88, 242]) kids.push(line(92, a, 300, b, GREY, 2.5), line(300, a, 520, b, GREY, 2.5));
     kids.push(...crank(92, 88, x, 1), ...crank(92, 242, y, 2), ...wheel(300, 88, u, BLUE, x + y), ...wheel(300, 242, v, GREEN, x * y));
-    kids.push(...face(520, 88, p, 20, 2, vi ? 'mặt số 1' : 'dial 1', 10), ...face(520, 248, q, 14, 1, vi ? 'mặt số 2' : 'dial 2', 7));
+    kids.push(...face(520, 88, p, 14, 1, vi ? 'mặt số 1' : 'dial 1', 10), ...face(520, 248, q, 14, 1, vi ? 'mặt số 2' : 'dial 2', 7));
     svg.replaceChildren(el('rect', { x: 180, y: 6, width: 440, height: 318, rx: 12, fill: SAND }), ...kids);
-    const state = vi ? `Tay quay trái ${num(x, 2)}, phải ${num(y, 2)}. Mặt số 1 chỉ ${num(p, 2)}, mặt số 2 chỉ ${num(q, 2)}. ` : `Left handle ${num(x, 2)}, right handle ${num(y, 2)}. Dial 1 shows ${num(p, 2)}, dial 2 shows ${num(q, 2)}. `;
+    const state = vi ? `Tay quay 1 ở ${num(x, 2)}, tay quay 2 ở ${num(y, 2)}. Mặt số 1 chỉ ${num(p, 2)}, mặt số 2 chỉ ${num(q, 2)}. ` : `Handle 1 is at ${num(x, 2)}, handle 2 at ${num(y, 2)}. Dial 1 shows ${num(p, 2)}, dial 2 shows ${num(q, 2)}. `;
     const ten = Math.abs(p - 10) < 0.05, moved = Math.abs(x - 1.5) < 0.005;
     let more;
-    if (x === 1 && y === 2) more = vi ? 'Hãy đoán đã, rồi xoay tay quay trái đến 1,5.' : 'Guess first, then turn the left handle to 1.5.';
-    else if (!moved) more = vi ? 'Nhiệm vụ: tay quay trái ở 1,5 và mặt số 1 chỉ 10.' : 'Your task: the left handle at 1.5, and dial 1 at 10.';
-    else if (ten) more = vi ? `Được rồi. Tay quay phải đã lùi ${num(2 - y, 2)} chứ không phải 0,46. Còn mặt số 2 thì sao?` : `Done. The right handle went back by ${num(2 - y, 2)}, not by 0.46. And what about dial 2?`;
+    if (x === 1 && y === 2) more = vi ? 'Hãy đoán đã, rồi xoay tay quay 1 đến 1,5.' : 'Guess first, then turn handle 1 to 1.5.';
+    else if (!moved) more = vi ? 'Nhiệm vụ: tay quay 1 ở 1,5 và mặt số 1 chỉ 10.' : 'Your task: handle 1 at 1.5, and dial 1 at 10.';
+    else if (ten) more = vi ? `Được rồi. Tay quay 2 đã lùi ${num(2 - y, 2)} chứ không phải 0,46. Còn mặt số 2 thì sao?` : `Done. Handle 2 went back by ${num(2 - y, 2)}, not by 0.46. And what about dial 2?`;
     else more = p > 10 ? (vi ? 'Mặt số 1 chỉ quá 10.' : 'Dial 1 is above 10.') : (vi ? 'Mặt số 1 chỉ dưới 10.' : 'Dial 1 is below 10.');
     say.textContent = state + more;
   }
-  box.append(svg, say, el('div', { class: 'row' }, leftRow, rightRow), el('div', { class: 'row' }, back)); draw();
+  box.append(svg, say, el('div', { class: 'row' }, oneRow, twoRow), el('div', { class: 'row' }, back)); draw();
 });

@@ -7,14 +7,14 @@ from sums import keep, machine
 GREEN = '#398d76'
 TEXT = {
     'en': dict(
-        sep=',', left='left handle', right='right handle', one='dial 1', two='dial 2', edge='edge {}', guess='edge 4: ?', start='start', end='end',
+        sep=',', left='handle 1', right='handle 2', one='dial 1', two='dial 2', edge='edge {}', guess='edge 4: ?', start='start', end='end',
         slope='by the slopes at the start', line='dial 1 shows 10',
         titles=['The machine with two handles at 1 and 2, two wheels with 5 and 2, two dials with 10 and 7',
                 'Three houses of sugar cubes with the edges 1, 2 and 3, and an empty frame with the edge 4',
                 'Four circles about one middle and eight rays. Four neighbouring fields have the numbers 1 to 4',
                 'A falling curved line of handle places. From the start at (1, 2) the straight line runs to 1.54, the curve to 1.62']),
     'vi': dict(
-        sep=';', left='tay quay trái', right='tay quay phải', one='mặt số 1', two='mặt số 2', edge='cạnh {}', guess='cạnh 4: ?', start='lúc đầu', end='lúc cuối',
+        sep=';', left='tay quay 1', right='tay quay 2', one='mặt số 1', two='mặt số 2', edge='cạnh {}', guess='cạnh 4: ?', start='lúc đầu', end='lúc cuối',
         slope='theo các độ dốc lúc đầu', line='mặt số 1 chỉ 10',
         titles=['Chiếc máy có hai tay quay ở 1 và 2, hai bánh răng chỉ 5 và 2, hai mặt số chỉ 10 và 7',
                 'Ba ngôi nhà bằng đường viên cạnh 1, 2 và 3, và một cái khung trống cạnh 4',
@@ -62,7 +62,7 @@ def start(t, num):
         s.text(100, y + 56, words, size=15)
     gear(s, 312, 88, 5, BLUE, num)
     gear(s, 312, 250, 2, GREEN, num)
-    face(s, 500, 88, p, 20, 2, 10, t['one'], num)
+    face(s, 500, 88, p, 14, 1, 10, t['one'], num)
     face(s, 500, 250, q, 14, 1, 7, t['two'], num)
     return s
 
@@ -84,10 +84,10 @@ def house(s, x, y, n, u, empty=False):
 
 
 def sugar(t, num):
-    s = Sheet(700, 290)
+    s = Sheet(700, 312)
     for x, n in ((70, 1), (200, 2), (370, 3), (580, 4)):
-        house(s, x, 240, n, 30, n == 4)
-        s.text(x, 272, t['edge'].format(num(n)) if n < 4 else t['guess'], bold=True)
+        house(s, x, 262, n, 30, n == 4)
+        s.text(x, 294, t['edge'].format(num(n)) if n < 4 else t['guess'], bold=True)
     return s
 
 
@@ -101,8 +101,8 @@ def plate(t, num):
             for k in range(8):
                 s.line(x, y, x + 8 * u * cos(k * pi / 4), y - 8 * u * sin(k * pi / 4), INK, 1.5)
     for k in range(4):
-        r, a = (2 * k + 1.15) * u, pi / 8
-        s.text(x + r * cos(a), y - r * sin(a) + 6, num(k + 1), ORANGE, size=17, bold=True)
+        r, a = (2 * k + (1.15 if k else 1.45)) * u, pi / 8
+        s.text(x + r * cos(a), y - r * sin(a) + 6, num(k + 1), ORANGE, size=17 if k else 14, bold=True)
     for r in (2, 4, 6, 8):
         s.text(x + 4, y + r * u - 5, num(r), at='start', size=14)
     s.text(x + 4, y + 8 * u + 14, 'cm', at='start', size=14)
