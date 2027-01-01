@@ -13,7 +13,7 @@ Bây giờ thì gần như không còn lối đi. Ông Edmund đã viết ba mư
 
 ## Sau mỗi cánh cửa có gì
 
-Hai cánh cửa ấy là của một cỗ máy ba mặt số có tấm biển
+Hai cánh cửa ấy thuộc về một cỗ máy ba mặt số. Tấm biển của máy là
 
 $$P=\begin{pmatrix}1&1&1\\-1&3&1\\0&0&3\end{pmatrix}.$$
 
@@ -34,7 +34,7 @@ Sau cửa $3$ thì ít hơn. $P-3I$ biến $(x;\ y;\ z)$ thành $(-2x+y+z;\ -x+z
 | $(1;\ 2;\ 1)$ | không | không | dưới sàn |
 | $(4;\ 7;\ 3)$ | không | không | dưới sàn |
 
-Một mặt phẳng và một đường thẳng, trong không gian ba chiều! Ai gói hàng mà không nghĩ đến hai cánh cửa thì gói ấy gần như chắc chắn sẽ nằm dưới sàn.
+Gói hàng mà không nghĩ đến hai cánh cửa thì gần như chắc chắn hàng sẽ nằm dưới sàn.
 
 ## Oliver đi tìm cánh cửa thứ ba
 
@@ -52,19 +52,19 @@ $$(x;\ y;\ z)=\underbrace{(x-z;\ y-z;\ 0)}_{\text{cửa }2}+\underbrace{(z;\ z;\
 
 ![Hình 3. Ba gói hàng và hai phần của mỗi gói. Phần cho cửa 2 có số cuối bằng 0, phần cho cửa 3 có ba số bằng nhau.](figs/03-vi.svg)
 
-Khi mỗi vector của không gian $V$ là tổng của một vector lấy ở mỗi phòng, và chỉ có một cách viết như thế, ta nói $V$ là **tổng trực tiếp** của các căn phòng, và viết $V=G_2\oplus G_3$. (Chương 1 của quyển A2 dùng dấu này lần đầu.) Đây chính là **sự phân tích thành các không gian riêng suy rộng**: gộp các căn phòng $G_\lambda$ của mọi trị riêng lại thì vừa đầy không gian, không gì bị đếm hai lần.
+Khi mỗi vector của không gian $V$ là tổng của một vector lấy ở mỗi phòng, và chỉ có một cách viết như thế, ta nói $V$ là **tổng trực tiếp** của các căn phòng, và viết $V=G_2\oplus G_3$. (Chương 1 của quyển A2 dùng dấu này lần đầu.) Cách làm này gọi là **phân tích thành các không gian riêng suy rộng**: gộp các căn phòng $G_\lambda$ của mọi trị riêng lại thì vừa đầy không gian, không gì bị đếm hai lần.
 
 ::: {.verse}
 **Khiếu nại số 32**
 
-| Gói này gửi đến hành lang,
-| Hai phòng, hai cửa, chẳng sang cửa nào.
-| Người đưa thư chấm, cúi chào,
-| Hàng nằm lại đó, lối vào như nêm.
+| Gói nằm chắn lối người ta,
+| Cửa Hai thì chật, cửa Ba thì cao.
+| Người đưa thư chép: "Đã giao",
+| Rồi đi, để lối ra vào chật căng.
 |
-| Kéo đưa một nhát êm êm,
-| Hai phần hai cửa, không thêm chút nào.
-| Chiều về, sạch bóng lối vào,
+| Kéo đưa một nhát, dây văng,
+| Hai phần hai cửa, phăng phăng bê vào.
+| Bốn giờ, sàn sạch làm sao,
 | Riêng mèo đen ngủ, ai nào dám khiêng.
 :::
 
@@ -72,19 +72,21 @@ Khi mỗi vector của không gian $V$ là tổng của một vector lấy ở m
 
 Có phải chỉ là gặp may? Trong ví dụ này, nhìn các con số là thấy ngay cách cắt. Alice muốn biết chính cỗ máy có tự cắt được không. Cô xem lại lần cân thứ hai. Gói hàng còn lại $(z;\ z;\ z)$, đúng là phần dành cho cửa $3$! Vậy bình phương $(P-2I)^2$ là một con dao. Con dao ấy bỏ đi phần của cửa $2$ và giữ nguyên phần kia.
 
-Lý do nằm trong một phép tính nhỏ với các công thức. Công thức ở đây là thứ sách gọi là đa thức, và Chương 5 của quyển A2 đã thả cỗ máy vào chỗ chữ $t$. Lấy hai công thức này:
+Phần kia được giữ nguyên vẹn thì đúng là nhờ may. $P$ gấp ba phần ấy, nên $P-2I$ nhân phần ấy với $3-2=1$. Nếu trên cửa là số $7$ thì sẽ là $7-2=5$, và bình phương cho ra $25$ lần phần ấy. Khi đó ta chia cho $25$.
 
-$$(t-2)^2-(t-1)(t-3)=(t^2-4t+4)-(t^2-4t+3)=1.$$
+Còn vì sao lúc nào cũng cắt được thì phải nhờ một phép tính nhỏ với các đa thức, những công thức như $t^2-4t+4$. Chương 5 của quyển A2 đã thả cỗ máy vào chỗ chữ $t$ của chúng. Hãy chia $(t-2)^2=t^2-4t+4$ cho $t-3$. Thương là $t-1$, vì $(t-1)(t-3)=t^2-4t+3$, và số dư là $1$:
+
+$$(t-2)^2-(t-1)(t-3)=1.$$
 
 Thay $t$ bằng tấm biển $P$ thì số $1$ thành tấm biển $I$, tấm biển không làm thay đổi gì. Vậy với mỗi cú đẩy $v$ ta có
 
 $$v=(P-2I)^2v\;-\;(P-I)(P-3I)v.$$
 
-Bây giờ hãy nhìn từng phần. **Đa thức đặc trưng** của $P$ là $\chi=(t-2)^2(t-3)$, và theo định lý Cayley và Hamilton (Chương 5), thả $P$ vào đó thì được tấm biển toàn số 0. ($\chi$ là chữ Hy Lạp, đọc là khi.) Dùng $P-3I$ cho phần thứ nhất thì ta đã dùng trọn $\chi$, nên phần này mất ứng với số $3$. Dùng $(P-2I)^2$ cho phần thứ hai thì ta cũng dùng trọn $\chi$, nên phần này mất ứng với số $2$. Phần thứ nhất ở sau cửa $3$, phần thứ hai ở sau cửa $2$.
+**Đa thức đặc trưng** của $P$ là $\chi=(t-2)^2(t-3)$, và theo định lý Cayley và Hamilton (Chương 5), thả $P$ vào đó thì được tấm biển toàn số 0. ($\chi$ là chữ Hy Lạp, đọc là "khi".) Lấy phần thứ nhất, $(P-2I)^2v$, đem cân một lần theo số $3$. Thế là $v$ đã đi qua đủ mọi nhân tử của $\chi$, nên kết quả là vector 0, và phần thứ nhất ở sau cửa $3$. Lấy phần thứ hai đem cân hai lần theo số $2$. Lần này $v$ cũng đi qua đủ mọi nhân tử của $\chi$, nên phần thứ hai ở sau cửa $2$.
 
-Còn vì sao chỉ có một cách cắt? Giả sử có một cú đẩy khác vector 0 nằm sau cả hai cửa. Hãy cân theo số $2$ cho đến ngay trước khi mất. Thứ còn trong tay lúc ấy bị máy gấp đôi, mà vẫn ở sau cửa $3$, vì máy không bao giờ ra khỏi căn phòng này. Nhưng $P-3I$ chỉ biến một cú đẩy bị gấp đôi thành cú đẩy ngược lại, nên cân theo số $3$ thì cú đẩy ấy không bao giờ mất, trái với việc đang ở sau cửa $3$. Vậy ngoài vector 0 ra, không có cú đẩy nào như thế. Hai căn phòng chỉ có chung vector 0, mà hai cách cắt khác nhau của cùng một gói thì chênh nhau một cú đẩy nằm trong cả hai phòng.
+Còn vì sao chỉ có một cách cắt? Giả sử có một cú đẩy khác vector 0 nằm sau cả hai cửa. Hãy cân theo số $2$ cho đến ngay trước khi mất. Thứ còn trong tay lúc ấy bị máy gấp đôi, mà vẫn ở sau cửa $3$, vì máy không bao giờ ra khỏi căn phòng này. Nhưng $P-3I$ chỉ biến một cú đẩy bị gấp đôi thành cú đẩy ngược lại, nên cân theo số $3$ thì cú đẩy ấy không bao giờ mất, trái với việc đang ở sau cửa $3$. Vậy ngoài vector 0 ra, không có cú đẩy nào như thế. Bây giờ giả sử có hai cách cắt cùng một gói, $a+b$ và $a'+b'$, với $a$, $a'$ cho cửa $2$ và $b$, $b'$ cho cửa $3$. Khi đó $a-a'=b'-b$ nằm sau cả hai cửa, nên bằng vector 0. Vậy hai cách cắt là một.
 
-Với nhiều hơn hai con số, cách làm vẫn thế, chỉ có điều phép tính cho kết quả $1$ dài hơn. Vì sao phép tính ấy luôn có, hễ các công thức không có nhân tử chung, thì Chương 5 đã chứng minh, ở đây ta tin lời chương ấy.
+Khi có nhiều cửa hơn, phép tính cho kết quả $1$ sẽ dài hơn. Hễ các đa thức không có nhân tử chung thì phép tính ấy luôn có. Chương 5 đã chứng minh điều đó, ở đây ta tin lời chương ấy.
 
 ## Cửa cho biết gì về máy
 
@@ -92,15 +94,15 @@ Alice bèn chọn những mũi tên hợp với các căn phòng: $(1;\ 1;\ 0)$ 
 
 ![Hình 4. Cỗ máy của tấm biển P, viết theo các mũi tên của từng phòng. Mỗi phòng có khối riêng, và ngoài các khối chỉ có số 0.](figs/04-vi.svg)
 
-Khối thứ nhất chỉ nói về cửa $2$, khối thứ hai chỉ nói về cửa $3$. Giữa hai căn phòng không lọt một chút gió nào. Từ tấm biển như thế, ta đọc ra ba điều đúng với mọi cỗ máy có đa thức đặc trưng tách được thành những nhân tử như $(t-2)$.
+Khối thứ nhất chỉ nói về cửa $2$, khối thứ hai chỉ nói về cửa $3$. Từ tấm biển như thế, ta đọc ra ba điều đúng với mọi cỗ máy có đa thức đặc trưng tách được thành những nhân tử như $(t-2)$.
 
 | Câu hỏi | Tìm câu trả lời ở đâu | Ở đây, với 2 và với 3 |
 |---|---|---|
 | Căn phòng $G_\lambda$ có mấy chiều? | $\lambda$ xuất hiện mấy lần trong $\chi=(t-2)^2(t-3)$ | 2 và 1 |
-| Trong đó có mấy chiều giữ nguyên hướng? | hạt nhân thứ nhất, tức không gian riêng $E_\lambda$ | 1 và 1 |
-| Sau mấy lần cân thì cả phòng mất hết? | số mũ trong công thức ngắn nhất $m$ | 2 và 1 |
+| Các mũi tên giữ nguyên hướng trong đó họp thành mấy chiều? | hạt nhân thứ nhất, tức không gian riêng $E_\lambda$ | 1 và 1 |
+| Sau mấy lần cân thì cả phòng mất hết? | số mũ trong đa thức ngắn nhất $m$ | 2 và 1 |
 
-Hàng thứ nhất suy ra từ các khối. Trong khối của một phòng chỉ có một con số $\lambda$, nên phòng có bao nhiêu chiều thì khối góp bấy nhiêu nhân tử $(t-\lambda)$, và $\chi$ là tích của mọi khối. Hai hàng đầu gộp lại cho biết khi nào thì Oliver đúng. Nếu trong phòng nào mọi hướng cũng được giữ nguyên, tức là $G_\lambda=E_\lambda$ với mọi $\lambda$, thì riêng các vector riêng đã đủ sinh ra không gian, và máy **chéo hóa được**. Ở đây thì không, vì cửa $2$. Công thức ngắn nhất cho ra tấm biển toàn số 0 gọi là đa thức tối tiểu (Chương 5). Ở đây $m=(t-2)^2(t-3)$, dài đúng bằng $\chi$.
+Hàng thứ nhất suy ra từ các khối. Căn phòng hai chiều có khối hai hàng và chỉ một con số $\lambda$, nên góp vào hai nhân tử $(t-\lambda)$. Phòng nào cũng thế, có bao nhiêu chiều thì góp bấy nhiêu nhân tử, và $\chi$ là tích của tất cả. Hai hàng đầu gộp lại cho biết khi nào thì Oliver đúng. Nếu trong phòng nào mọi hướng cũng được giữ nguyên, tức là $G_\lambda=E_\lambda$ với mọi $\lambda$, thì riêng các vector riêng đã đủ sinh ra không gian, và máy **chéo hóa được**. Ở đây thì không, vì cửa $2$. Đa thức ngắn nhất cho ra tấm biển toàn số 0 gọi là đa thức tối tiểu (Chương 5). Đa thức ấy phải đưa mọi thứ trong từng phòng về vector 0. Trong phòng $2$ thì nhân tử $t-3$ không giúp được gì, vì như đã thấy, ngoài vector 0 ra, $P-3I$ không đưa cú đẩy nào ở đó về vector 0. Vậy nhân tử $t-2$ phải làm một mình, và phòng cần mấy lần cân thì nhân tử ấy phải có mặt bấy nhiêu lần trong $m$. Đó là hàng thứ ba. Ở đây $m=(t-2)^2(t-3)$, dài đúng bằng $\chi$.
 
 ![Hình 5. Sau mỗi lần cân, mỗi phòng đã mất mấy chiều. Đường dừng ở độ cao nào thì phòng có bấy nhiêu chiều, và dừng từ lần cân thứ mấy thì đó là số mũ trong m.](figs/05-vi.svg)
 
@@ -108,16 +110,16 @@ Có một ngôi nhà không cửa. Phép quay một phần tư vòng $\begin{pma
 
 ## Mười nhịp, xếp riêng từng phòng
 
-Làm thế được lợi gì? Mỗi phần đi qua cửa của mình, và sau mỗi cửa mọi việc đều đơn giản. Mười nhịp cho gói $(1;\ 2;\ 1)$:
+Sau mỗi cửa, mọi việc đều đơn giản. Mười nhịp cho gói $(1;\ 2;\ 1)$:
 
 - Sau cửa $3$: $(1;\ 1;\ 1)$ chỉ gấp ba, mười lần. Mỗi chỗ được $3^{10}=59\,049$.
 - Sau cửa $2$: mỗi nhịp $(0;\ 1;\ 0)$ gấp đôi và thả thêm ra một $(1;\ 1;\ 0)$. Đó là quy tắc của truyện 6.1, nên có $2^{10}=1024$ mũi tên loại đầu và $10\cdot2^9=5120$ mũi tên loại sau. Cộng lại được $(5120;\ 6144;\ 0)$.
 
-Tất cả là $(64\,169;\ 65\,193;\ 59\,049)$. Không ai phải nhân tấm biển mười lần.
+Tất cả là $(64\,169;\ 65\,193;\ 59\,049)$.
 
-![Hình 6. Hai phần của gói (1; 2; 1) qua mười nhịp, chỉ vẽ số thứ nhất. Mỗi vạch trên trục đứng gấp mười lần vạch dưới. Phần sau cửa 3 dẫn trước ngay từ đầu.](figs/06-vi.svg)
+![Hình 6. Hai phần của gói (1; 2; 1) qua mười nhịp, chỉ vẽ số thứ nhất. Mỗi vạch trên trục đứng gấp mười lần vạch dưới. Ở nhịp 0, con số màu xanh bằng 0, mà trên trục như thế không có chỗ cho số 0.](figs/06-vi.svg)
 
-Bốn giờ chiều, hành lang trống trơn. Người đưa thư đi lên, thấy sàn nhà sạch bóng thì không biết đặt thư vào đâu. Chỉ còn Euclid nằm giữa hai cánh cửa, đen, tròn và ngủ say. Không ai nói được chú thuộc về phòng nào, và cũng không ai dám cắt dây.
+Bốn giờ chiều, gói hàng cuối cùng đã nằm sau hai cánh cửa. Người đưa thư đi lên, thấy sàn nhà sạch bóng thì không biết đặt thư vào đâu. Chỉ còn chú mèo Euclid nằm giữa hai cánh cửa, đen, tròn và ngủ say. Không ai nói được chú thuộc về phòng nào, và cũng không ai dám cắt dây.
 
 ## Con đường đã đi
 
@@ -162,6 +164,6 @@ Ký hiệu $v\in V$ nghĩa là $v$ nằm trong $V$. $\dim$ là số chiều, $\c
 
 ## Ghi chú lịch sử
 
-**Biết đề gì lên cửa.** Con số trên cửa gọi là trị riêng, tiếng Anh là "eigenvalue", nhưng cái tên ấy từng có rất nhiều bạn đồng hành. Năm 1958, Paul Halmos viết trong một cuốn giáo trình rằng gần như mọi cách ghép các tính từ "proper", "latent", "characteristic", "eigen", "secular" với các danh từ "root", "number", "value" đều đã có người dùng, còn ông thì viết "proper value". Lạ nhất là chữ "secular", nghĩa là kéo dài qua nhiều thời đại. Chữ ấy đến từ thiên văn: Laplace và Lagrange gặp loại phương trình này khi hỏi về lâu về dài hệ Mặt Trời sẽ ra sao. Bưu điện Xưởng Tối hẳn phải làm mười lăm tấm biển cho mỗi cánh cửa.
+**Biết đề gì lên cửa.** Con số trên cửa gọi là trị riêng, tiếng Anh là "eigenvalue", nhưng trước đây con số này từng mang rất nhiều tên khác. Năm 1958, Paul Halmos viết trong một cuốn giáo trình rằng gần như mọi cách ghép các tính từ "proper", "latent", "characteristic", "eigen", "secular" với các danh từ "root", "number", "value" đều đã có người dùng, còn ông thì viết "proper value". Lạ nhất là chữ "secular", nghĩa là kéo dài qua nhiều thời đại. Chữ ấy đến từ thiên văn: Laplace và Lagrange gặp loại phương trình này khi hỏi xem về lâu về dài hệ Mặt Trời sẽ ra sao. Bưu điện Xưởng Tối hẳn phải làm mười lăm tấm bảng tên cho mỗi cánh cửa.
 
 *Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (E)", MacTutor, Đại học St Andrews, có trích P. R. Halmos, "Finite Dimensional Vector Spaces" (1958), trang 102.*

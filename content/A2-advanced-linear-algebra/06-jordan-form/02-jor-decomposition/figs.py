@@ -16,7 +16,7 @@ TEXT = {
         x='first number', y='second number', line='keeps its direction', first='1st weighing', gone='the line is gone at the 2nd', behind='behind door {}',
         rooms=['door 2', 'door 3'], k='weighings', d='dimensions that are gone', size='room of size {}', beats='beats', number='first number',
         road=[('Two rooms', 'G of 2 and G of 3'), ('A parcel in neither', 'cut the string'), ('Direct sum', 'only one way to cut'),
-              ('The knife', 'recipes with the sum 1'), ('Blocks', 'no draught between them'), ('Use', 'each part by itself')],
+              ('The knife', 'recipes with the sum 1'), ('Blocks', 'one for each room'), ('Use', 'each part by itself')],
         titles=['A corridor with a door 2 and a door 3, parcels with three numbers on the floor, Edmund and the cat',
                 'The plane of the first two numbers: the arrow (0, 1) falls onto the line of (1, 1), and this line goes to 0',
                 'Three parcels, and each is the sum of a part whose last number is 0 and a part with three equal numbers',
@@ -25,15 +25,15 @@ TEXT = {
                 'Two rows of points over 0 to 10 beats: the powers of 3, and below them the numbers m times 2 to the power m - 1',
                 'Six steps: two rooms, a parcel in neither, direct sum, the knife, blocks, the use']),
     'vi': dict(
-        x='số thứ nhất', y='số thứ hai', line='giữ nguyên hướng', first='lần cân thứ 1', gone='đường này mất ở lần thứ 2', behind='sau cửa {}',
+        x='số thứ nhất', y='số thứ hai', line='giữ nguyên hướng', first='lần cân thứ nhất', gone='đường này mất ở lần thứ hai', behind='sau cửa {}',
         rooms=['cửa 2', 'cửa 3'], k='số lần cân', d='số chiều đã mất', size='căn phòng {} chiều', beats='số nhịp', number='số thứ nhất',
         road=[('Hai căn phòng', 'G của 2 và G của 3'), ('Gói hàng lạc cửa', 'hãy cắt dây'), ('Tổng trực tiếp', 'chỉ có một cách cắt'),
-              ('Con dao', 'các công thức có tổng 1'), ('Các khối', 'giữa hai phòng kín gió'), ('Dùng', 'tính riêng từng phần')],
+              ('Con dao', 'các đa thức có tổng 1'), ('Các khối', 'mỗi phòng một khối'), ('Dùng', 'tính riêng từng phần')],
         titles=['Hành lang có cửa 2 và cửa 3, những gói hàng ghi ba con số nằm dưới sàn, ông Edmund và con mèo',
                 'Mặt phẳng của hai số đầu: mũi tên (0; 1) rơi xuống đường của (1; 1), rồi đường này về 0',
                 'Ba gói hàng, mỗi gói là tổng của một phần có số cuối bằng 0 và một phần có ba số bằng nhau',
-                'Tấm biển ba hàng có khối 2 1, 0 2 và khối 3, bên ngoài các khối toàn số 0',
-                'Hai đường ứng với 0 đến 3 lần cân: với cửa 2 là 0, 1, 2, 2, với cửa 3 là 0, 1, 1, 1',
+                'Tấm biển ba hàng có một khối hai hàng (2; 1) và (0; 2), một khối chỉ có số 3, bên ngoài các khối toàn số 0',
+                'Hai đường ứng với 0 đến 3 lần cân: với cửa 2 là 0; 1; 2; 2, với cửa 3 là 0; 1; 1; 1',
                 'Hai dãy điểm ứng với 0 đến 10 nhịp: các lũy thừa của 3, và bên dưới là m nhân với 2 mũ m - 1',
                 'Sáu bước: hai căn phòng, gói hàng lạc cửa, tổng trực tiếp, con dao, các khối, công dụng']),
 }
@@ -71,9 +71,9 @@ def room_two(lang, t, num):
     s.arrow(*p(0, 0), *p(*v[:2]), ORANGE, 5, head=16)
     s.arrow(*p(0, 0), *p(*w[:2]), INK, 5, head=16)
     s.arrow(p(0, 1)[0] + 10, p(0, 1)[1] - 6, p(1, 1)[0] - 12, p(1, 1)[1] - 6, GREY, 2, '5 4')
-    s.text(p(.5, 1)[0], p(.5, 1)[1] - 18, t['first'], size=14)
+    s.text(p(.5, 1)[0] + 8, p(.5, 1)[1] - 18, t['first'], size=14)
     s.text(p(1.7, 1.7)[0] + 24, p(1.7, 1.7)[1] + 6, t['line'], at='start', bold=True)
-    s.text(p(1, 1)[0] + 20, p(1, 1)[1] + 12, t['gone'], at='start', size=15)
+    s.text(p(2, 1)[0] + 16, p(2, 1)[1] + 5, t['gone'], at='start', size=15)
     s.text(p(0, 1)[0] - 28, p(0, 1)[1] + 5, triple(v, lang), at='end', bold=True)
     return s
 
