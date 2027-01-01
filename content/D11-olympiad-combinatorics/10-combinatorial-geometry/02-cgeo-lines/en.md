@@ -37,7 +37,7 @@ Then Alice drew her board. On hers the iron nails were at F and G, and the coppe
 
 Now F hangs inside a triangle of copper nails. Think of any cut, with F on one side of it. If all three copper nails were on the other side, then the whole triangle would be on the other side, and F with it. So on F's side there is always copper too. No single cut can free F, and for G it is the same.
 
-Oliver was not at a loss. He sawed close above F and close below it, and then close above G and close below it. That made four cuts, and it works for each board, because every iron nail gets a narrow piece of its own. "Four," he said to the man, who sighed and counted the hours on his fingers. Hadrisk pinned the note to the wall: *One cut for each iron nail. Broke at F.*
+Oliver was not at a loss. He sawed close above F and close below it, and then close above G and close below it. That made four cuts, and it works for each board, because one can saw so close to an iron nail that no copper nail lies between the two cuts. "Four," he said to the man, who sighed and counted the hours on his fingers. Hadrisk pinned the note to the wall: *One cut for each iron nail. Broke at F.*
 
 ::: {.verse}
 **The Song of the Saw**
@@ -50,7 +50,7 @@ Oliver was not at a loss. He sawed close above F and close below it, and then cl
 
 ## A lane for two
 
-Alice looked at the four cuts on her sheet. Two of them ran above the iron nails and two below, and they nearly lay on top of each other.
+Alice looked at the four cuts on her sheet. Two of them ran above the iron nails and two below, and each two of them nearly lay on top of each other.
 
 So she laid a string through both iron nails at once. On this string there is no copper nail, for otherwise three nails would stand in one line. So on both sides of the string there is a little free space, perhaps a narrow one. She put one cut into the free space on the one side and another cut into the free space on the other side, both parallel to the string and both closer to it than the nearest copper nail. Between the two cuts runs a narrow **lane**. In the lane are both iron nails, and nothing else.
 
@@ -85,17 +85,17 @@ The question "how many are always enough?" has two halves, and each half is show
 | Two are enough | For each board there are two good cuts | A way to make them: the lane |
 | One is not enough | There is a board for which no single cut is good | A count: four changes, two for each cut |
 
-With only the first half, the man would perhaps sharpen too often. With only the second, he would perhaps stand there with a blunt saw. Together they give the number two.
+With only the first half, the man might sharpen for an hour too many. With only the second, he might come with a saw that is sharp for too few cuts. Together they give the number two.
 
 ## Three iron nails
 
 A lane holds two nails. What happens with three iron nails and four copper ones, when one is left over?
 
-If one of the iron nails is at a corner of the string, a single cut takes it away, and the other two get a lane. That makes three cuts. If all the corners are copper, we take away copper instead. Two neighbours on the string, such as A and C in the picture, have all other nails on one side of their line. One cut just inside this line takes both away. The two copper nails that are left get the lane, and again it makes three.
+If one of the iron nails is at a corner of the string, a single cut takes it away, and the other two get a lane. That makes three cuts. If all the corners are copper, we take away copper instead. Two neighbours on the string, such as A and C in the picture, have all other nails on one side of their line. One cut runs beside this line, a little farther in, and it has A and C on one side and all the rest on the other. Two copper nails are left, and this time they get the lane, so that the iron nails are outside it. Again that makes three.
 
 ![Figure 5. Three cuts for three iron nails and four copper nails. On the left the iron nail B is at a corner. On the right all corners are copper, and the first cut takes A and C.](figs/05-en.svg)
 
-It goes on in the same way. With an even number of iron nails one makes pairs, and each pair gets a lane. With an odd number one makes a cut of this kind first, and the rest are pairs. And the bad boards go on too: iron and copper in turn round the string, and only at one place two copper nails side by side.
+It goes on in the same way. With an even number of iron nails one makes pairs, and each pair gets a lane. With an odd number one makes a cut of this kind first, and the rest are pairs. Two lanes may cross. That does no harm, for what is in a lane is never copper, and what is in no lane is never iron. And the bad boards go on too: iron and copper in turn round the string, and only at one place two copper nails side by side.
 
 | Iron | Copper | Changes on the bad board | At least | Always enough |
 |---:|---:|---:|---:|---:|
@@ -103,9 +103,11 @@ It goes on in the same way. With an even number of iron nails one makes pairs, a
 | 3 | 4 | 6 | 3 cuts | 3 cuts |
 | 4 | 5 | 8 | 4 cuts | 4 cuts |
 
-People who sort things use such lines. Each plum is a dot on a sheet, its weight to the right and its length upwards, and a few straight lines are to part the ripe dots from the hard ones. Then a simple machine can ask of each new plum: on which side of this line, and on which side of that one?
+So Oliver's first number was right: as many cuts as iron nails. Only his way of making them broke at F. They need not be one cut for each nail.
 
-You recognise the method by the question "how many lines are always enough?". Then count how often the kind changes round the outside. But this count says only "at least". On Alice's board the string touches nothing but copper, and nothing changes at all. The count says "at least 0 cuts". That is true, and it does not help, because on this board one cut is not enough either. That two cuts are enough, the count does not know at all. This needed the lane.
+Machines that sort fruit use such lines too. Each plum is a dot, its weight to the right and its length upwards, and a few lines part the ripe dots from the hard ones.
+
+You recognise the method by the question "how many lines are always enough?". Then count how often the kind changes round the outside. But this count says only "at least". On Alice's board the string touches nothing but copper, and nothing changes at all. The count says "at least 0 cuts". That is true, and it does not help, because on this board one cut is not enough either.
 
 Next day the man came with a saw that was sharp for two cuts. They pulled the board out and turned it over, and the two iron nails sat side by side in one corner. One cut would have been enough. He made the second one all the same, since he had sung for it.
 
@@ -118,11 +120,11 @@ Next day the man came with a saw that was sharp for two cuts. They pulled the bo
 
 | Two iron nails, one string between,
 | No copper on it to be seen.
-| One cut this side and one cut that,
-| And there they lie, and that is that.
+| One cut to left and one to right,
+| And both are in the lane, shut tight.
 |
-| Four changes wait along the string.
-| A cut can meet it twice, poor thing.
+| Along the string four changes wait.
+| A cut serves two, for cuts are straight.
 | So one cut leaves two changes more,
 | And two cuts are enough for four.
 :::
@@ -151,7 +153,7 @@ The second half is a count. Put the points at the corners of a convex polygon, r
 | Cut at a corner | A line past the nail, pushed in a little | To free one nail, or two neighbours, with one cut |
 | Lane | Two parallel cuts close beside a string | To free any two nails with two cuts |
 | Changes along the string | Copper, iron, copper, iron, copper | To show that fewer cuts cannot do it |
-| A cut meets the loop twice | Once in, once out | To say how much one cut can do |
+| A cut meets the loop twice | It goes in at one place and out at another | To say how much one cut can do |
 
 ## Think about it
 

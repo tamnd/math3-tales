@@ -14,7 +14,7 @@ COPPER_RIM = (dict(G=(7, 3), H=(6, 2), J=(5, 2)), dict(A=(0, 1), C=(9, 1), D=(7,
 
 # the cuts of the pictures, each through two places that are no nails
 CORNER_CUTS = [((0, .5), (9, .5)), ((2, 7.7), (7, 5.2))]
-FOUR_CUTS = [((4, 3.3), (7, 2.94)), ((4, 2.7), (7, 2.34)), ((4, 2.94), (7, 3.3)), ((4, 2.34), (7, 2.7))]
+FOUR_CUTS = [((4, 3.35), (7, 3.6)), ((4, 2.65), (7, 2.4)), ((4, 3.6), (7, 3.35)), ((4, 2.4), (7, 2.65))]   # above and below F, above and below G
 FIRST_CUTS = [((0, .5), (9, .5)), ((0, 1.5), (9, 1.5))]   # the first cut for ODD and for COPPER_RIM
 HALF = .42   # half the width of a drawn lane
 
@@ -26,9 +26,15 @@ def beside(p, q, d=HALF):
     return [((p[0] - e * dy / long, p[1] + e * dx / long), (q[0] - e * dy / long, q[1] + e * dx / long)) for e in (d, -d)]
 
 
+def away(cut, p):
+    """How far the nail p is from the whole cut, in squares."""
+    (x, y), (u, v) = cut
+    return abs(turn(*cut, p)) / ((u - x) ** 2 + (v - y) ** 2) ** .5
+
+
 def parted(iron, copper, cuts):
-    """No cut meets a nail, and for each iron and each copper nail one of the cuts goes between them."""
-    assert all(abs(turn(*c, p)) > .01 for c in cuts for p in [*iron, *copper])
+    """No cut comes nearer than a third of a square to a nail, so no drawn cut meets a drawn nail, and for each iron and each copper nail one of the cuts goes between them."""
+    assert all(away(c, p) > 1 / 3 for c in cuts for p in [*iron, *copper])
     return all(any(turn(*c, i) * turn(*c, k) < 0 for c in cuts) for i in iron for k in copper)
 
 
@@ -86,6 +92,8 @@ if __name__ == '__main__':
     for (iron, copper), cuts in ((RING, CORNER_CUTS), (RING, beside(WALL['B'], WALL['D'])), (INSIDE, FOUR_CUTS), (INSIDE, beside(WALL['F'], WALL['G'])),
                                  (ODD, FIRST_CUTS[:1] + beside(WALL['D'], WALL['G'])), (COPPER_RIM, FIRST_CUTS[1:] + beside((4, 3), (7, 6)))):
         assert parted(iron.values(), copper.values(), cuts), cuts
+    # two of the four cuts run above both iron nails and two below
+    assert [sum(turn(*c, WALL[n]) < 0 for c in FOUR_CUTS) for n in 'FG'] == [2, 2] and all(turn(*c, WALL['F']) * turn(*c, WALL['G']) > 0 for c in FOUR_CUTS)
     assert not parted(RING[0].values(), RING[1].values(), CORNER_CUTS[:1])
     # all boards of five nails on sixteen places, and all ways to choose two iron ones
     count = {}

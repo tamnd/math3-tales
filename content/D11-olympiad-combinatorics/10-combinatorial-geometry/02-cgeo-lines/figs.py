@@ -17,18 +17,18 @@ TEXT = {
         steps=[('A hidden board', 'two iron, three copper'), ('One cut each', 'broke at F'), ('Two cuts each', 'four, but too many'), ('A lane', 'two are enough'), ('Four changes', 'one is not enough'), ('More nails', 'n cuts for n iron nails')],
         titles=['A man with a long saw beside his cart, and three small boards: one with iron nails, one with copper nails, and one with both',
                 'The board with iron at B and D. One cut beside B and one beside D take these corners away',
-                'Two boards with iron at F and G inside the copper nails A, C and D. On the left four cuts, on the right two cuts with a lane between them',
+                'Two boards with iron at F and G inside the copper nails A, C and D. On the left two cuts run above both iron nails and two below, on the right two cuts with a lane between them',
                 'The tight string round the five nails with the numbers 1 to 4 at the changes of kind. One cut crosses it at 1 and 2',
                 'Two boards with three cuts each. On the left B is cut off and a lane holds D and G. On the right A and C are cut off and a lane holds F and D',
                 'Six boxes joined by arrows: a hidden board, one cut each, two cuts each, a lane, four changes, more nails']),
     'vi': dict(
         buy='ông mua những tấm này', no='không mua tấm này', iron='sắt', copper='đồng',
         two=['hai nhát quanh mỗi đinh sắt', 'một dải cho cả hai'], lane='dải', cut='nhát cưa', first='nhát đầu', same='không đổi loại',
-        odd=['có đinh sắt ở đỉnh', 'các đỉnh toàn đinh đồng'],
+        odd=['có đinh sắt ở góc', 'góc nào cũng là đinh đồng'],
         steps=[('Tấm ván chưa thấy', 'hai sắt, ba đồng'), ('Mỗi đinh một nhát', 'hỏng ở F'), ('Mỗi đinh hai nhát', 'bốn nhát, quá nhiều'), ('Cái dải', 'hai nhát là đủ'), ('Bốn chỗ đổi loại', 'một nhát không đủ'), ('Nhiều đinh hơn', 'n đinh sắt, n nhát')],
         titles=['Người đàn ông có cái cưa dài đứng cạnh chiếc xe, và ba tấm ván nhỏ: một tấm đinh sắt, một tấm đinh đồng, một tấm có cả hai',
                 'Tấm ván có đinh sắt ở B và D. Một nhát cưa cạnh B và một nhát cạnh D cắt rời hai góc ấy',
-                'Hai tấm ván có đinh sắt ở F và G, nằm giữa các đinh đồng A, C và D. Bên trái bốn nhát cưa, bên phải hai nhát với một dải ở giữa',
+                'Hai tấm ván có đinh sắt ở F và G, nằm giữa các đinh đồng A, C và D. Bên trái có hai nhát cưa phía trên hai đinh sắt và hai nhát phía dưới, bên phải hai nhát với một dải ở giữa',
                 'Vòng dây căng quanh năm cây đinh, các số từ 1 đến 4 ghi ở chỗ đổi loại. Một nhát cưa cắt vòng dây ở 1 và 2',
                 'Hai tấm ván, mỗi tấm ba nhát cưa. Bên trái, B bị cắt rời và một dải chứa D và G. Bên phải, A và C bị cắt rời và một dải chứa F và D',
                 'Sáu ô nối bằng mũi tên: tấm ván chưa thấy, mỗi đinh một nhát, mỗi đinh hai nhát, cái dải, bốn chỗ đổi loại, nhiều đinh hơn']),
@@ -103,7 +103,7 @@ def lanes(t, num):
     s = Sheet(700, 300)
     for k in (0, 1):
         x = 34 + 350 * k
-        w, nails = board(s, x, 226, 31, INSIDE, shift=dict(A=(0, 22), C=(0, 22), D=(17, 6), F=(0, -18), G=(0, -18)))
+        w, nails = board(s, x, 226, 31, INSIDE, shift=dict(A=(0, 22), C=(0, 22), D=(17, 6), F=(0, -18 - 10 * (k == 0)), G=(0, -18 - 10 * (k == 0))))
         if k:
             strip(s, w, 'F', 'G')
             s.text(*w((1, 2.84)), t['lane'], size=15)
@@ -122,7 +122,7 @@ def ring(t, num):
     w.through(*CORNER_CUTS[0], dash='10 5')
     p = RING[0] | RING[1]
     for k, (a, b) in enumerate(('AB', 'BC', 'CD', 'DE')):
-        f = (.22, .76, .5, .5)[k]
+        f = (.17, .9, .5, .5)[k]
         m = (p[a][0] + f * (p[b][0] - p[a][0]), p[a][1] + f * (p[b][1] - p[a][1]))
         s.dot(*w(m), BLUE, 12, k + 1)
     s.text(*w((1.35, 3)), t['same'], GREY, 'start', 15)

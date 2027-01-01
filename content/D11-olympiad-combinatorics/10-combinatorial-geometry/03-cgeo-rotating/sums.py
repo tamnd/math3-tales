@@ -108,6 +108,13 @@ if __name__ == '__main__':
         u = (97, 89)
         (name,) = [n for n in nails if len(sides(n, u, nails)[0]) == k]
         assert {a for a, *_ in run((name, u), nails, size * size)} == set(nails)
+        # with three nails or more two bells in a row belong to different pairs of nails
+        pairs = [frozenset((a, n)) for a, _, _, _, n, _ in run((name, u), nails, size * size)]
+        assert all(p != q for p, q in zip(pairs, pairs[1:], strict=False))
+        # and each nail has its turn within half a turn, which is as many bells as half the changes of direction
+        half = run((name, u), nails, 200)
+        end = next(k for k, step in enumerate(half) if k and cross(u, step[3]) < 0)
+        assert {n for *_, n, _ in half[:end]} == set(nails)
     # question 3: on a larger board a start with one nail on the left can leave a nail out
     for _ in range(200):
         nails = dict(zip('ABCDEFG', random.sample(list(product(range(10), repeat=2)), 7), strict=True))

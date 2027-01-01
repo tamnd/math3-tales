@@ -17,8 +17,8 @@ The nails hang where they hung on the wall, but D and G are missing, for Hadrisk
 
 | Nail | A | B | C | E | F |
 |---|---:|---:|---:|---:|---:|
-| Squares from the left | 0 | 3 | 9 | 2 | 4 |
-| Squares from the bottom | 1 | 0 | 1 | 5 | 3 |
+| Squares to the right | 0 | 3 | 9 | 2 | 4 |
+| Squares upwards | 1 | 0 | 1 | 5 | 3 |
 
 Copy the five nails on squared paper and put a ruler against one of them. Turn the ruler as the string turns, and write down which bell rings.
 
@@ -59,7 +59,7 @@ In position 3 the string turns round B, and F lies ahead of B. The front half mo
 
 B has left the right side, and F has come to the right side. All other nails have stayed where they were. So it is two and two again.
 
-Is it always like that? There are only two ways to meet a nail. The string turns against the clock, so its front half sweeps to the left and can only meet nails from the left. Its back half sweeps to the right and can only meet nails from the right.
+Is it always like that? There are only two ways to meet a nail. The string turns against the clock. So its front half moves towards the left side, and each nail that it meets comes from the left. The back half moves towards the right side, and each nail that it meets comes from the right.
 
 | The new nail is met by | Where it was before | Where the old nail is afterwards | The count |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Is it always like that? There are only two ways to meet a nail. The string turns
 
 ![Figure 4. The other way to meet a nail. The string passes from B to E. Before, E is on the left. Afterwards B is on the left. The left side is shaded.](figs/04-en.svg)
 
-Both times the old nail comes to the side from which the new one was taken. So with each bell the nails change, but the numbers on the left and on the right do not. Something that stays the same while everything else moves is called an **invariant**.
+Both times the old nail comes to the side from which the new one was taken. So with each bell the nails change, but the numbers on the left and on the right do not. What stays the same at each step of such a walk is called an **invariant**.
 
 Yet this alone does not ring all the bells. Oliver's start at the edge kept its "four and none" just as faithfully, and F was silent. So what is special about two and two?
 
@@ -91,9 +91,9 @@ Now we hold a nail and not the direction. Take C, at the far right. Lay the stri
 
 It is the same with each nail. Before the half turn there is some number on its left. Afterwards there are as many on its right. If less than 2 were on the left before, then more than 2 are there now, or the other way round. And since the number changes only by one each time, it cannot jump over 2.
 
-![Figure 6. The string turns round C by half a turn. On the left are 4, 3, 2, 1 and at last 0 nails.](figs/06-en.svg)
+![Figure 6. The string turns round C by half a turn. Each number stands at the front end and says how many nails are on the left.](figs/06-en.svg)
 
-Now everything is there. The walking string goes through all directions, and it has two and two in each of them. When it comes to the direction in which C has two and two, then it must lie against C, for in this direction no other nail has it. The same is true for A, for B, for E and for F. So each bell has its turn in each half turn, and nobody has to walk to know it.
+Now everything is there. The walking string goes through all directions, and between two bells it has two and two all the time. When it comes to the direction in which C has two and two, then it must lie against C, for in this direction no other nail has it. The same is true for A, for B, for E and for F. And half a turn is enough. For if C has two and two in some direction, it also has two and two in the opposite one, with front and back exchanged, and each half turn comes to one of these two. So each bell has its turn in each half turn, and nobody has to walk to know it.
 
 They walked all the same.
 
@@ -111,7 +111,7 @@ They walked all the same.
 
 Position 7 is position 1 with front and back exchanged. Half a turn has six bells, and F has two of them. In the third round Euclid caught the end of the string at last and sat down on it. For this case there was no rule.
 
-Strings with the same number on both sides are in use wherever a large heap of points is searched, for example the shops on a map. One line with half of them on each side, then again one in each half, and with each question "left or right?" half of the rest can be forgotten.
+Lines with the same number on both sides help to search through many points, for example the shops on a map. With each question "left or right?" half of the rest can be forgotten.
 
 You recognise the method by a line that turns or moves. It passes the points one at a time, so count what is on its left and on its right. But it gives little if the count is chosen badly: with four and none everything stays the same too, and one learns only the nails at the edge.
 
@@ -122,10 +122,10 @@ You recognise the method by a line that turns or moves. It passes the points one
 ::: {.verse}
 **Two and Two**
 
-| Two on the left and two on the right,
-| I turn by day, I turn by night.
+| Two to the left, to the right two more,
+| And one I lean on besides these four.
 | I meet a nail, I let one go,
-| And two and two it stays, just so.
+| But two and two will stay, I know.
 |
 | Whichever way I point, it's true:
 | One nail, no more, has two and two.
@@ -143,11 +143,11 @@ It had become dark in the gallery. Hadrisk lit a lamp, and it lit everything exc
 >
 > **Theorem.** Let $k=\lfloor\tfrac{n-1}{2}\rfloor$. If a windmill starts with exactly $k$ points on its left and with only its pivot on the line, then each point of $S$ is a pivot again and again, without end.
 
-The signs $\lfloor\ \rfloor$ mean: leave out what is behind the decimal point. For $n=5$ is $k=2$, and for $n=6$ is $k=\lfloor2.5\rfloor=2$, with two points on the left and three on the right.
+The signs $\lfloor\ \rfloor$ stand for the whole part of a number: leave out what is behind the decimal point. For $n=5$ is $k=2$, and for $n=6$ is $k=\lfloor2.5\rfloor=2$, with two points on the left and three on the right.
 
-The reason is the one of the story. In each direction in which no two points lie behind each other, exactly one point has $k$ points on the left of its line, namely the one in place $k+1$. For each point there is such a direction: if $j$ points are on the left, then after half a turn there are $n-1-j$, one of these two numbers is at most $k$ and the other at least $k$, and the count changes by one at a time.
+The reason is the one of the story. In each direction that is not parallel to a line through two points of $S$, exactly one point has $k$ points on the left of its line, namely the one in place $k+1$. For each point there is such a direction: if $j$ points are on the left, then after half a turn there are $n-1-j$, one of these two numbers is at most $k$ and the other at least $k$, and the count changes by one at a time.
 
-One thing was not said in the story. The string could turn less and less at each bell and never come round. This does not happen. At each bell it lies on two nails, and there are only finitely many pairs of nails. Two bells in a row belong to different pairs, and their directions differ, because no three nails are in one line. So between two bells it turns at least by the smallest angle between two such directions.
+One thing was not said in the story. The string could turn less and less at each bell and never come round. This does not happen. For $n=2$ it makes half a turn from each bell to the next. Let $n\ge3$. At a bell the string lies on two nails. Before it could lie on the same two again, it would have to make half a turn round one of them, and on this way it would pass over each of the other nails. So one of these rings first. Two bells in a row therefore belong to different pairs of nails, and the two directions differ, because no three nails are in one line. There are only finitely many pairs. So between two bells the string turns at least by the smallest angle between two such directions.
 
 ## Alice's notebook
 
@@ -161,7 +161,7 @@ One thing was not said in the story. The string could turn less and less at each
 
 ## Think about it
 
-1. In position 2 of the last table the string lies against B, with A and E on the left. It meets E. Which nails are on the left afterwards, and why?
+1. In position 2 of the table of positions the string lies against B, with A and E on the left. It meets E. Which nails are on the left afterwards, and why?
 2. Seven nails hang on a board, no three in one line. With how many nails on the left should one start? What if there are six nails?
 3. Oliver starts at F with one nail on the left and three on the right. Does he know from the story that every bell will ring?
 

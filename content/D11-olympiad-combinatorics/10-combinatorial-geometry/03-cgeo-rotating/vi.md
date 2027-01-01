@@ -5,7 +5,7 @@ quote: "Người ta bảo tôi cứ đi lòng vòng. Còn tôi thì gọi đó l
 by: "Một sợi dây dài"
 ---
 
-Mèo Euclid bám theo đầu sợi dây, vì tin chắc rằng đầu dây ấy sắp bỏ trốn. Đầu dây nằm trong tay Alice, nên cô bé đi đến đâu thì Euclid theo đến đó. Đầu kia do Oliver cầm, và cậu cũng đang đi. Giữa hai người là một tấm ván đặt trên giá đỡ, đinh chĩa lên trên, năm cây đinh treo năm quả chuông. "Ngược chiều kim đồng hồ nhé," bà Hadrisk gọi với theo. Mọi cây đinh và mọi cuộn dây trong gian trường bắn cũ đều do bà trông coi. "Mà đừng có giật. Mấy cây đinh ấy ta còn cần."
+Mèo Euclid bám theo đầu sợi dây, vì tin chắc rằng đầu dây ấy sắp bỏ trốn. Đầu dây nằm trong tay Alice, nên cô bé đi đến đâu thì Euclid theo đến đó. Đầu kia do Oliver cầm, và cậu cũng đang đi. Giữa hai người là một tấm ván đặt trên giá đỡ, đinh chĩa lên trên, năm cây đinh treo năm quả chuông. "Ngược chiều kim đồng hồ nhé," bà Hadrisk gọi với theo. Mọi cây đinh và mọi cuộn dây trong gian bắn súng cũ đều do bà trông coi. "Mà đừng có giật. Mấy cây đinh ấy ta còn cần."
 
 Luật là do bà đặt ra. Sợi dây lúc nào cũng thẳng, và lúc nào cũng tựa vào một cây đinh. Dây xoay quanh cây đinh ấy, ngược chiều kim đồng hồ, cho đến khi gặp một cây khác. Lúc đó chuông ở cây đinh mới kêu lên, dây rời cây đinh cũ, rồi xoay quanh cây đinh mới, vẫn ngược chiều kim đồng hồ. Cứ thế dây đi từ chuông này sang chuông khác.
 
@@ -17,8 +17,8 @@ Các cây đinh vẫn ở đúng chỗ như trên tường, chỉ thiếu D và 
 
 | Đinh | A | B | C | E | F |
 |---|---:|---:|---:|---:|---:|
-| Số ô tính từ mép trái | 0 | 3 | 9 | 2 | 4 |
-| Số ô tính từ mép dưới | 1 | 0 | 1 | 5 | 3 |
+| Số ô sang phải | 0 | 3 | 9 | 2 | 4 |
+| Số ô lên trên | 1 | 0 | 1 | 5 | 3 |
 
 Bạn hãy chép năm cây đinh lên giấy kẻ ô, rồi áp một cái thước vào một cây. Xoay thước như sợi dây xoay, và ghi lại chuông nào kêu.
 
@@ -59,18 +59,18 @@ Hai bạn xoay dây, và chuông B kêu. Mọi chuyện ở đó chỉ diễn ra
 
 Bên phải vừa mất B thì lại được F. Các đinh khác vẫn ở phía cũ. Vậy vẫn là hai trái, hai phải.
 
-Lần nào cũng thế chăng? Dây chỉ có hai cách gặp một cây đinh. Vì dây xoay ngược chiều kim đồng hồ nên nửa trước quét sang trái, chỉ có thể gặp đinh ở bên trái. Nửa sau quét sang phải, chỉ có thể gặp đinh ở bên phải.
+Lần nào cũng thế chăng? Dây chỉ có hai cách gặp một cây đinh. Dây xoay ngược chiều kim đồng hồ. Vì thế nửa trước của dây tiến về phía bên trái, và gặp cây đinh nào thì cây ấy vốn ở bên trái. Nửa sau tiến về phía bên phải, và gặp cây đinh nào thì cây ấy vốn ở bên phải.
 
 | Phần dây gặp đinh mới | Trước đó đinh mới ở đâu | Sau đó đinh cũ ở đâu | Số đinh mỗi bên |
 |---|---|---|---|
-| nửa sau, như khi từ F sang B | bên phải | ở phía trước, nửa trước quét đi và để đinh cũ lại bên phải | giữ nguyên |
-| nửa trước, như khi từ B sang E | bên trái | ở phía sau, nửa sau quét đi và để đinh cũ lại bên trái | giữ nguyên |
+| nửa sau, như khi từ F sang B | bên phải | ở phía trước; nửa trước quét qua, đinh cũ thành ở bên phải | giữ nguyên |
+| nửa trước, như khi từ B sang E | bên trái | ở phía sau; nửa sau quét qua, đinh cũ thành ở bên trái | giữ nguyên |
 
 ![Hình 4. Cách thứ hai để gặp một cây đinh. Dây chuyển từ B sang E. Trước đó E ở bên trái. Sau đó B ở bên trái. Phần tô màu là phía bên trái.](figs/04-vi.svg)
 
-Trong cả hai cách, đinh cũ về đúng bên mà đinh mới vừa rời đi. Vậy mỗi lần chuông kêu, các đinh có đổi chỗ cho nhau, nhưng số đinh bên trái và số đinh bên phải thì không đổi. Cái gì giữ nguyên trong khi mọi thứ khác thay đổi được gọi là một **bất biến**.
+Trong cả hai cách, đinh cũ về đúng bên mà đinh mới vừa rời đi. Vậy mỗi lần chuông kêu, các đinh có đổi chỗ cho nhau, nhưng số đinh bên trái và số đinh bên phải thì không đổi. Cái gì giữ nguyên qua mỗi bước đi như thế thì gọi là một **bất biến**.
 
-Nhưng chỉ có bất biến thì chưa đủ làm mọi chuông kêu. Lần bắt đầu ở mép ngoài, con số "bốn bên trái, không cây nào bên phải" cũng giữ nguyên không kém, mà F vẫn im lặng. Vậy "hai trái, hai phải" có gì đặc biệt?
+Nhưng chỉ có bất biến thì chưa đủ làm mọi chuông kêu. Lần bắt đầu ở mép ngoài, con số "bốn bên trái, không cây nào bên phải" cũng giữ nguyên y như thế, mà F vẫn im lặng. Vậy "hai trái, hai phải" có gì đặc biệt?
 
 ## Mỗi hướng có một cây đinh
 
@@ -87,13 +87,13 @@ Bây giờ ta giữ nguyên hướng của dây, không xoay. Chỉ đẩy dây 
 
 ## Mỗi cây đinh có một hướng
 
-Giờ ta giữ cây đinh chứ không giữ hướng. Lấy C, ở tận cùng bên phải. Áp dây vào C sao cho cả bốn đinh kia ở bên trái, rồi xoay dây quanh C nửa vòng. Dây lại nằm đúng chỗ cũ, nhưng đầu trước và đầu sau đã đổi chỗ, nên cả bốn đinh giờ ở bên phải. Trong lúc xoay, chúng đã sang phải từng cây một: bên trái còn 4, rồi 3, rồi 2, rồi 1, rồi 0. Vậy đã có một hướng cho hai trái, hai phải.
+Giờ ta giữ cây đinh chứ không giữ hướng. Lấy C, ở tận cùng bên phải. Áp dây vào C sao cho cả bốn đinh kia ở bên trái, rồi xoay dây quanh C nửa vòng. Dây lại nằm đúng chỗ cũ, nhưng đầu trước và đầu sau đã đổi chỗ, nên cả bốn đinh giờ ở bên phải. Trong lúc xoay, chúng đã sang phải từng cây một: bên trái còn 4, rồi 3, rồi 2, rồi 1, rồi 0. Vậy giữa chừng phải có lúc hai trái, hai phải.
 
 Với đinh nào cũng thế. Trước khi xoay nửa vòng, bên trái có một số đinh nào đó. Sau khi xoay, số đinh ấy lại là số đinh bên phải. Nếu trước đó bên trái có ít hơn 2 thì giờ bên trái có nhiều hơn 2, hoặc ngược lại. Mà mỗi lần con số chỉ đổi một đơn vị, nên không thể nhảy qua số 2.
 
-![Hình 6. Dây xoay quanh C nửa vòng. Số đinh ở bên trái lần lượt là 4, 3, 2, 1 và cuối cùng là 0.](figs/06-vi.svg)
+![Hình 6. Dây xoay quanh C nửa vòng. Mỗi con số ghi ở đầu trước của dây, cho biết có bao nhiêu đinh ở bên trái.](figs/06-vi.svg)
 
-Thế là đủ cả. Khi hai bạn đi, dây lần lượt qua mọi hướng, và ở hướng nào cũng có hai trái, hai phải. Đến đúng cái hướng mà C có hai trái, hai phải thì dây buộc phải tựa vào C, vì ở hướng ấy không đinh nào khác có được như vậy. Với A, B, E và F cũng thế. Vậy cứ mỗi nửa vòng, quả chuông nào cũng đến lượt, và chẳng cần đi cũng biết.
+Giờ thì ghép lại được rồi. Khi hai bạn đi, dây lần lượt qua mọi hướng, và giữa hai tiếng chuông lúc nào cũng có hai trái, hai phải. Đến đúng cái hướng mà C có hai trái, hai phải thì dây buộc phải tựa vào C, vì ở hướng ấy chỉ mình C được hai trái, hai phải. Với A, B, E và F cũng thế. Và nửa vòng là đủ. Bởi vì nếu theo một hướng nào đó C có hai trái, hai phải thì theo hướng ngược lại, khi đầu trước và đầu sau đổi chỗ, C vẫn có hai trái, hai phải, mà nửa vòng nào cũng đi qua một trong hai hướng ấy. Vậy cứ mỗi nửa vòng, quả chuông nào cũng đến lượt, và chẳng cần đi cũng biết.
 
 Dù vậy hai bạn vẫn đi.
 
@@ -111,7 +111,7 @@ Dù vậy hai bạn vẫn đi.
 
 Vị trí 7 chính là vị trí 1 với đầu trước và đầu sau đổi chỗ. Nửa vòng có sáu tiếng chuông, riêng F được hai tiếng. Đến vòng thứ ba, Euclid rốt cuộc cũng chộp được đầu dây rồi ngồi luôn lên đó. Trường hợp này thì trong luật không có.
 
-Những đường thẳng có số điểm hai bên bằng nhau được dùng khi phải tìm kiếm giữa rất nhiều điểm, chẳng hạn các cửa hàng trên bản đồ. Kẻ một đường để mỗi bên có một nửa, rồi trong mỗi nửa lại kẻ một đường nữa. Khi ấy, cứ mỗi câu hỏi "trái hay phải?" là bỏ qua được một nửa số còn lại.
+Những đường thẳng có số điểm hai bên bằng nhau giúp ta tìm kiếm giữa rất nhiều điểm, chẳng hạn các cửa hàng trên bản đồ. Cứ mỗi câu hỏi "trái hay phải?" là bỏ qua được một nửa số còn lại.
 
 Dấu hiệu để nhận ra cách này là một đường thẳng xoay hoặc trượt. Đường ấy đi qua từng điểm một, vì thế hãy đếm xem bên trái có mấy, bên phải có mấy. Nhưng nếu chọn con số không khéo thì chẳng được bao nhiêu: với bốn trái và không cây nào bên phải, mọi thứ cũng giữ nguyên, mà ta chỉ biết về những đinh ở mép ngoài.
 
@@ -124,16 +124,16 @@ Dấu hiệu để nhận ra cách này là một đường thẳng xoay hoặc 
 
 | Trái hai, phải cũng hai cây,
 | Tôi xoay suốt tối suốt ngày chẳng thôi.
-| Gặp cây mới, cũ buông rồi,
-| Trái hai vẫn đủ, phải thời cũng hai.
+| Chuông reo, đinh cũ buông rồi,
+| Mỗi bên vẫn đủ một đôi chẳng rời.
 |
-| Hướng nào cũng chỉ một cây
-| Được hai mỗi phía, dây này ghé sang.
-| Mỗi cây có hướng sẵn sàng,
-| Nửa vòng dây đến, chuông vang một hồi.
+| Hướng nào cũng một cây thôi,
+| Hai bên hai cặp, là tôi ghé vào.
+| Mỗi cây có hướng đón chào,
+| Nửa vòng dây đến, chuông nào cũng vang.
 :::
 
-Gian trường bắn đã tối. Bà Hadrisk thắp một ngọn đèn. Đèn soi sáng khắp nơi, trừ gian kho bên cạnh, vì gian kho ấy ngoặt qua lắm góc tường đến nỗi ánh sáng không theo vào được. Bà trải bản vẽ gian kho ra. Gian kho có mười hai góc. Một gian như thế cần mấy ngọn đèn, nếu đèn chỉ được đặt ở góc và không chỗ nào bị tối?
+Gian bắn súng cũ đã tối. Bà Hadrisk thắp một ngọn đèn. Đèn soi sáng khắp nơi, trừ gian kho bên cạnh, vì gian kho ấy ngoặt qua lắm góc tường đến nỗi ánh sáng không theo vào được. Bà trải bản vẽ gian kho ra. Gian kho có mười hai góc. Một gian như thế cần mấy ngọn đèn, nếu đèn chỉ được đặt ở góc và không chỗ nào bị tối?
 
 ## Bí mật toán học
 
@@ -143,11 +143,11 @@ Gian trường bắn đã tối. Bà Hadrisk thắp một ngọn đèn. Đèn so
 >
 > **Định lý.** Đặt $k=\lfloor\tfrac{n-1}{2}\rfloor$. Nếu lúc đầu bên trái cối xay gió có đúng $k$ điểm, và trên đường thẳng chỉ có một điểm là tâm quay, thì mỗi điểm của $S$ đều trở thành tâm quay vô số lần.
 
-Dấu $\lfloor\ \rfloor$ nghĩa là bỏ đi phần sau dấu phẩy. Với $n=5$ ta có $k=2$. Với $n=6$ ta có $k=\lfloor2{,}5\rfloor=2$, khi ấy bên trái có hai điểm, bên phải có ba.
+Dấu $\lfloor\ \rfloor$ chỉ **phần nguyên** của một số: bỏ đi phần sau dấu phẩy. Với $n=5$ ta có $k=2$. Với $n=6$ ta có $k=\lfloor2{,}5\rfloor=2$, khi ấy bên trái có hai điểm, bên phải có ba.
 
-Lý do cũng là lý do trong truyện. Ở mỗi hướng mà không có hai điểm nào nằm trước sau nhau, có đúng một điểm mà đường thẳng qua điểm đó có $k$ điểm ở bên trái, chính là điểm đứng thứ $k+1$. Điểm nào cũng có một hướng như vậy: nếu bên trái có $j$ điểm thì sau nửa vòng có $n-1-j$ điểm, một trong hai số này không quá $k$, số kia ít nhất là $k$, mà con số mỗi lần chỉ đổi một đơn vị.
+Lý do cũng là lý do trong truyện. Ở mỗi hướng không song song với đường thẳng nào nối hai điểm của $S$, có đúng một điểm mà đường thẳng qua điểm đó có $k$ điểm ở bên trái, chính là điểm đứng thứ $k+1$. Điểm nào cũng có một hướng như vậy: nếu bên trái có $j$ điểm thì sau nửa vòng có $n-1-j$ điểm, một trong hai số này không quá $k$, số kia ít nhất là $k$, mà con số mỗi lần chỉ đổi một đơn vị.
 
-Có một điều truyện chưa nói. Biết đâu sau mỗi tiếng chuông dây lại xoay ít hơn, ít hơn nữa, và không bao giờ đi hết một vòng? Chuyện ấy không xảy ra. Mỗi lần chuông kêu, dây nằm trên hai cây đinh, mà số cặp đinh là hữu hạn. Hai tiếng chuông liền nhau ứng với hai cặp khác nhau, và hướng của hai cặp cũng khác nhau, vì không có ba đinh nào thẳng hàng. Vậy giữa hai tiếng chuông, dây xoay ít nhất một góc bằng góc nhỏ nhất giữa hai hướng như thế.
+Có một điều truyện chưa nói. Biết đâu sau mỗi tiếng chuông dây lại xoay ít hơn, ít hơn nữa, và không bao giờ đi hết một vòng? Chuyện ấy không xảy ra. Khi $n=2$, từ tiếng chuông này đến tiếng chuông sau dây xoay đúng nửa vòng. Xét $n\ge3$. Khi chuông kêu, dây nằm trên hai cây đinh. Muốn nằm lại trên đúng hai cây ấy, dây phải xoay nửa vòng quanh một trong hai cây, mà trên đường xoay như thế dây quét qua mọi đinh còn lại. Vậy một trong các đinh còn lại sẽ kêu trước. Cho nên hai tiếng chuông liền nhau ứng với hai cặp đinh khác nhau, và hướng của hai cặp cũng khác nhau, vì không có ba đinh nào thẳng hàng. Số cặp đinh là hữu hạn. Vậy giữa hai tiếng chuông, dây xoay ít nhất một góc bằng góc nhỏ nhất giữa hai hướng như thế.
 
 ## Sổ tay của Alice
 
@@ -161,7 +161,7 @@ Có một điều truyện chưa nói. Biết đâu sau mỗi tiếng chuông d�
 
 ## Thử nghĩ xem
 
-1. Ở vị trí 2 trong bảng cuối cùng, dây tựa vào B, bên trái có A và E. Dây gặp E. Sau đó bên trái có những đinh nào, và vì sao?
+1. Ở vị trí 2 trong bảng các vị trí, dây tựa vào B, bên trái có A và E. Dây gặp E. Sau đó bên trái có những đinh nào, và vì sao?
 2. Trên tấm ván có bảy cây đinh, không có ba đinh nào thẳng hàng. Nên bắt đầu với mấy đinh ở bên trái? Còn nếu có sáu cây đinh thì sao?
 3. Oliver bắt đầu ở F với một đinh bên trái và ba đinh bên phải. Dựa vào truyện, cậu có biết chắc rằng mọi chuông sẽ kêu không?
 
