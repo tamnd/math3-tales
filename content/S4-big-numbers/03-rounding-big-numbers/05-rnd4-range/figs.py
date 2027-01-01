@@ -8,30 +8,32 @@ from lighthouse import DARK, GOLD, INK, room, stairs, wall, zita
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from rounding import FAR, NEAR, chalk, hoof, mouth, near, newspaper  # noqa: E402
+from rounding import FAR, NEAR, chalk, hand, hoof, mouth, near, newspaper, panes  # noqa: E402
 
 DOOR, ABOUT = 400, 4400
 BAND = [n for n in range(200, 700) if near(n, 100) == DOOR]
 assert (BAND[0], BAND[-1], len(BAND)) == (350, 449, 100)
 
 TEXT = {
-    'en': dict(head=('The Goat Rests', 'at Door 400'), paper='The front page of a newspaper with a picture of door 400. Alice and Oliver stand beside it, and Alice holds a piece of chalk',
+    'en': dict(head=('The Goat Rests', 'at Door 400'), paper='The front page of a newspaper with a picture of door 400. Alice and Oliver stand beside it, and Alice points at the door',
                ask='The stairs from door 300 to door 500, with door 400 in the middle and a window at each tenth step', low='The steps 345 to 355 seen near. Alice stands on step 346 with her chalk, and the goat stands on step 353',
-               high='The steps 445 to 455 seen near. The steps 445 to 449 have a stroke of chalk. Zita stands on step 450, and Alice stands behind her with the chalk',
+               high='The steps 446 to 454 seen near. The steps 446 to 449 have a stroke of chalk. Zita stands on step 450, and Alice stands behind her on step 449 with the chalk',
                band='The stairs from 300 to 500. Each step from 350 to 449 has a stroke of chalk. Below the door the blue piece goes from 350 to 399, and above it the red piece goes from 401 to 449',
                prints='The room behind door 400. Zita lies in the straw, and white hoof prints go over the whole floor and over the newspaper. Alice and Oliver stand there with open mouths',
                home='A paper with a line from 4300 to 4500 and a mark at each ten, and a yellow crayon'),
-    'vi': dict(head=('Cô dê nghỉ', 'ở cửa 400'), paper='Trang nhất của tờ báo có hình cửa 400. Alice và Oliver đứng bên cạnh, Alice cầm một viên phấn',
+    'vi': dict(head=('Cô dê nghỉ', 'ở cửa 400'), paper='Trang nhất của tờ báo có hình cửa 400. Alice và Oliver đứng bên cạnh, Alice chỉ vào cánh cửa',
                ask='Cầu thang từ cửa 300 đến cửa 500, cửa 400 ở giữa, cứ mười bậc có một cửa sổ', low='Các bậc 345 đến 355 nhìn gần. Alice cầm phấn đứng ở bậc 346, cô dê đứng ở bậc 353',
-               high='Các bậc 445 đến 455 nhìn gần. Các bậc 445 đến 449 có vệt phấn. Zita đứng ở bậc 450, Alice cầm phấn đứng phía sau',
+               high='Các bậc 446 đến 454 nhìn gần. Các bậc 446 đến 449 có vệt phấn. Cô Zita đứng ở bậc 450, Alice cầm phấn đứng ngay phía sau, ở bậc 449',
                band='Cầu thang từ 300 đến 500. Mỗi bậc từ 350 đến 449 có một vệt phấn. Phía dưới cửa là đoạn xanh dương từ 350 đến 399, phía trên là đoạn đỏ từ 401 đến 449',
-               prints='Căn phòng sau cửa 400. Zita nằm trên rơm, dấu móng trắng in khắp sàn nhà và cả trên tờ báo. Alice và Oliver đứng há miệng',
+               prints='Căn phòng sau cửa 400. Cô Zita nằm trên rơm, dấu móng trắng in khắp sàn nhà và cả trên tờ báo. Alice và Oliver đứng há miệng',
                home='Tờ giấy có đoạn tia số từ 4300 đến 4500, có vạch ở mỗi chục, và một cây bút sáp màu vàng'),
 }
 
 
 def far(s, marks=()):
-    return stairs(s, 28, 400, 300, 500, 3.2, 1.36, labels=(300, 400, 500), chalk=marks, body=52, size=20)
+    at = stairs(s, 28, 400, 300, 500, 3.2, 1.36, labels=(300, 400, 500), chalk=marks, body=52, size=20)
+    panes(s, at, 300, 400, 500)
+    return at
 
 
 def draw(lang, t, num):
@@ -39,7 +41,7 @@ def draw(lang, t, num):
     s = Sheet(700, 430)
     wall(s)
     s.rect(0, 388, 700, 42, '#dcbb8c', DARK, 2)
-    s.add(newspaper(66, 34, 1.06, -2, t['head'], str(DOOR)), kit.person('alice', 490, 404, 1.9, -1, 30), chalk(416, 236, 1.1, -40), kit.person('oliver', 612, 404, 1.9, -1))
+    s.add(newspaper(66, 34, 1.06, -2, t['head'], str(DOOR)), kit.person('alice', 490, 404, 1.9, -1, 30), kit.person('oliver', 612, 404, 1.9, -1))
     s.save('01', lang, t['paper'])
 
     # 2: from where?
@@ -56,12 +58,13 @@ def draw(lang, t, num):
 
     # 4: the upper end
     s = Sheet(700, 400)
-    at = stairs(s, 9, 354, 445, 455, 62, 18, body=40, windows=False, size=20)
-    for n in range(445, 450):
+    at = stairs(s, 8, 354, 446, 454, 76, 21, body=40, windows=False, size=20)
+    for n in range(446, 450):
         u, v = at(n)
-        s.rect(u - 20, v - 7, 40, 7, '#ffffff', '#8a7f6a', 1.2, r=3)
-    (a, b), (c, d) = at(447), at(450)
-    s.add(kit.person('alice', a, b, 1.55, 1, 10), chalk(a + 68, b - 112, 1.1, 30), zita(c + 8, d, 1.35, 1))
+        s.rect(u - 26, v - 7, 52, 7, '#ffffff', '#8a7f6a', 1.2, r=3)
+    (a, b), (c, d) = at(449), at(450)
+    u, v = hand('alice', a - 14, b - 5, 1.5, 1, -38)
+    s.add(kit.person('alice', a - 14, b - 5, 1.5, 1, -38), zita(c + 11, d, 1.25, 1), chalk(u + 6, v + 6, 1.1, 50))
     s.save('04', lang, t['high'])
 
     # 5: the whole band
@@ -75,10 +78,11 @@ def draw(lang, t, num):
         s.text((u + v) / 2, 54, str(last - first + 1), size=30, bold=True)
     s.dot(at(400)[0], 74, GOLD, 8)
     s.text(at(400)[0], 54, '1', size=30, bold=True)
-    for n, side in ((350, -1), (449, 1)):
+    for n in (350, 449):
         x, y = at(n)
-        s.rect(x - 26 + 30 * side, y - 46, 52, 32, '#ffffff', DARK, 1.8, r=5)
-        s.text(x + 30 * side, y - 22, str(n), size=22, bold=True)
+        s.line(x, y + 20, x, y + 34, DARK, 2)
+        s.rect(x - 26, y + 32, 52, 32, '#ffffff', DARK, 1.8, r=5)
+        s.text(x, y + 56, str(n), size=22, bold=True)
     s.save('05', lang, t['band'])
 
     # 6: hoof prints

@@ -9,7 +9,7 @@ Beside the front door of the lighthouse hangs the newspaper, and today it has gr
 
 ![What does the newspaper tell Alice and Oliver? And what does it not tell them?](figs/01-en.svg)
 
-The goat is Zita, who carries the post. In this house everybody knows how she came to door 400. Somebody whistled twice, and two whistles mean: rest at the nearest door. So she went there and folded up her legs.
+The goat is Zita, who carries the post. In this house everybody knows how she came to door 400. Yesterday, while the children were away at the harbour, somebody whistled twice, and two whistles mean: rest at the nearest door. So she went there and folded up her legs.
 
 "But where did she come from?" asks Alice.
 
@@ -17,7 +17,7 @@ The newspaper does not say. Nobody saw it. Zita knows, but she has her mouth ful
 
 "Then I will chalk every step that she could have come from," says Alice.
 
-Oliver looks up the stairs. It is a hundred steps from each door to the next one. "All right," he says, "but where do you begin? And where do you stop?"
+Oliver looks up the stairs. It is a hundred steps from each door to the next one. "All right," he says, "but where do you begin? And where do you stop?" A step belongs to door 400 if the goat goes to door 400 from there.
 
 ![Doors 300, 400 and 500. Which steps belong to door 400?](figs/02-en.svg)
 
@@ -37,11 +37,11 @@ But on step 450 there are four hooves. Oliver whistles twice.
 
 ![Does step 450 belong to door 400? Where will Zita go?](figs/04-en.svg)
 
-Zita goes up to door 500. Step 450 is the exact middle again, this time between 400 and 500. Nobody can have two nearest doors. She would have to rest at both, half a goat at each.
+Zita goes up to door 500. Step 450 is the exact middle again, this time between 400 and 500. Both doors are equally near. She cannot rest at both, half a goat at each, so the agreement has to help: in the middle one goes up.
 
 So 449 is the last one, and Alice puts the chalk into her pocket.
 
-![Blue below the door, gold at the door, red above it. How many steps are white?](figs/05-en.svg)
+![Blue for the steps below the door, gold for the step at the door, red for the steps above it. How many steps are white?](figs/05-en.svg)
 
 Fifty and one and forty-nine are a hundred. From any of these hundred steps a goat comes to door 400. Step 349 belongs to door 300, and step 450 belongs to door 500. So no step is left over, and none has to be shared.
 
@@ -49,8 +49,8 @@ Fifty and one and forty-nine are a hundred. From any of these hundred steps a go
 **Chalk**
 
 | Fifty below, and the step at the door,
-| Forty-nine over it. Nobody more.
-| Chalk them in white: that's a hundred, you see.
+| Forty-nine over, and not a step more.
+| Chalk them in white, and a hundred there'll be.
 | Which one was hers? She has never told me.
 :::
 
@@ -67,24 +67,24 @@ You need paper, a pencil and a yellow crayon. In a newspaper stands: "About 4400
 ![Where could the true number be? Colour all the places.](figs/07-en.svg)
 
 1. Draw the line from 4300 to 4500 with a mark for each ten.
-2. Colour with the crayon where the true number can be. Where does the yellow begin, and where does it end?
+2. Colour with the crayon where the true number can be. Where does the yellow begin, and where does it end? Look closely at the last mark. Does it still belong to the yellow?
 3. Somebody in your family says a number, and you say whether it can be the true one. Begin with 4360, 4449 and 4450.
 4. Now one without a line: a village has about 3000 people, rounded to the nearest thousand. What is the smallest number that it can be, and what is the greatest?
 
 ## The mathematical secret
 
-> Many numbers have the same round number. If 400 is rounded to the nearest hundred, it can come from 350, from 449 and from every number between them.
+> Many numbers have the same round number. If 400 is the round number to the nearest hundred, the true number can be 350, or 449, or any number between them.
 
-Go half a hundred down, and that step still belongs to it. Go half a hundred up, and that step already belongs to the next one.
+Half a hundred back from 400 is 350, and it still belongs to 400. Half a hundred on is 450, and it already belongs to 500.
 
 ## Think about it
 
 1. Which steps belong to door 200? How many are there?
-2. One whistle means: rest at the nearest *window*. There is a window on each tenth step. Zita rests at window 430. Where could she have come from?
+2. One whistle means: rest at the nearest *window*. There is a window on each tenth step. One evening Zita rests at window 430. Where could she have come from?
 3. Oliver says: "The newspaper says 400, so it was step 400." What would you tell him?
 
 ::: {.answers}
-**Answers.** At the table: the yellow goes from 4350 to 4449. So 4360 and 4449 can be the true number, but 4450 cannot, because it goes up to 4500. The village has at least 2500 people and at most 3499.
+**Answers.** At the table: the yellow begins at the mark 4350 and ends just before the mark 4450, because 4449 is the last one. So 4360 and 4449 can be the true number, but 4450 cannot, because it goes up to 4500. The village has at least 2500 people and at most 3499.
 
 1. The steps from 150 to 249. That is a hundred again: 50 below the door, the step at the door, and 49 above it.
 
@@ -105,4 +105,4 @@ Go half a hundred down, and that step still belongs to it. Go half a hundred up,
 
 **A round number for the round Earth.** More than two thousand years ago Eratosthenes wanted to know how long the way round the Earth is. He compared the shadows at noon in two cities in Egypt, and he calculated with the distance between them. His answer was 250 000 stadia. A stadium was a measure of length, and scholars still argue about how long it was. The number looks as round as door 400. Did he round it, and from which number? If it was rounded to the nearest ten thousand, it could come from any number from 245 000 to 254 999. His own book about it is lost.
 
-*Source: MacTutor History of Mathematics, "Eratosthenes of Cyrene", opened on 1 January 2027.*
+*Source: MacTutor History of Mathematics, "Eratosthenes of Cyrene", mathshistory.st-andrews.ac.uk, opened on 1 January 2027.*
