@@ -137,4 +137,8 @@ if __name__ == '__main__':
                 n = count(floor(r, s), k=k)
                 assert n[word(1, s, k) - 1] == r and r * k > r * s
     assert count(floor(10, 10), k=4) == [25, 26, 25, 24]
+    # boards of six on eight by nine: the corner has two "threes", the floor thirteen
+    assert count(floor(2, 3), k=6) == [1, 2, 2, 1, 0, 0] and 8 * 9 == 12 * 6 and count(floor(8, 9), k=6)[2] == 13
+    # question 3: the area is right, and no side can be divided by 8
+    assert 12 * 20 == 15 * 2 * 8 and 12 % 8 and 20 % 8
     print('8.2: all sums are right', opened)

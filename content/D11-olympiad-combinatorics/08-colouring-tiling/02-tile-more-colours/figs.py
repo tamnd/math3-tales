@@ -9,7 +9,7 @@ TEXT = {
                left='one board is left over', open='still open', each='each board: 1, 2, 3', lefts='from the left: 22', rights='from the right: 22', cross='both: 4 places',
                strip='a strip of 4 rows', strip2='a strip of 4 columns', corner='the corner: 1, 2, 2, 3', counts=['1: 9 squares', '2: 10 squares', '3: 9 squares', '4: 8 squares'],
                turns=['Figure 2', 'one quarter', 'two quarters', 'three quarters'],
-               road=[('One floor', 'tile in row 6, column 3'), ('The corner', '20 boards and a hook'), ('Black and white', 'two answers, no objection'),
+               road=[('One floor', 'tile in row 6, column 3'), ('The corner', '20 boards and a hook'), ('Black and white', 'two answers, no help'),
                      ('Count to three', 'the tile is a "two": 22'), ('From the other side', 'both allow 4 places'), ('Boards of any length', 'as many colours')],
                titles=['A bare floor of eight by eight squares with a board of three along a row, one along a column and a small brass tile beside it',
                        'A floor covered with twenty-one boards of three and the small tile in row six and column three',
@@ -153,11 +153,11 @@ def draw(lang, t, num):
     s.save('04', lang, next(titles))
 
     # 5: two plans with strokes
-    s, v = Sheet(700, 342), 36
-    strokes(s, 30, 14, v, SLASH, ())
-    strokes(s, 382, 14, v, (), BACK)
-    s.text(30 + 4 * v, 328, t['lefts'], size=17, bold=True)
-    s.text(382 + 4 * v, 328, t['rights'], size=17, bold=True)
+    s, v = Sheet(700, 382), 34
+    for px, up, down, name in ((66, SLASH, (), t['lefts']), (414, (), BACK, t['rights'])):
+        numbers(s, t, px, 46, v)
+        strokes(s, px, 46, v, up, down)
+        s.text(px + 4 * v, 354, name, size=17, bold=True)
     s.save('05', lang, next(titles))
 
     # 6: one on the other
@@ -186,13 +186,13 @@ def draw(lang, t, num):
     s.save('07', lang, next(titles))
 
     # 8: the balcony counts to four
-    s, v = Sheet(700, 318), 46
+    s, v = Sheet(700, 334), 46
     words(s, 40, 20, v, floor(6, 6), 4)
     s.rect(42, 22, 6 * v - 4, 4 * v - 4, 'none', BLUE, 4)
     s.rect(42, 22 + 4 * v, 4 * v - 4, 2 * v - 4, 'none', BLUE, 4)
     s.rect(42 + 4 * v, 22 + 4 * v, 2 * v - 4, 2 * v - 4, 'none', ORANGE, 5)
     s.text(334, 20 + 2 * v + 5, t['strip'], at='start', size=16)
-    s.text(40 + 2 * v, 313, t['strip2'], size=16)
+    s.text(40 + 2 * v, 317, t['strip2'], size=16)
     s.text(334, 20 + 5 * v + 5, t['corner'], at='start', size=16, bold=True)
     for k, line in enumerate(t['counts']):
         s.rect(540, 30 + 34 * k, 24, 24, SHADES[k + 1], INK, 1)
