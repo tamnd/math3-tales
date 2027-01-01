@@ -1,7 +1,7 @@
 ---
 title: Tấm nỉ cho chiếc kệ góc
 form: 2
-quote: "Ai lại xây bậc thang dưới chân tôi thế. Bước hụt thì ngã chứ sao."
+quote: "Có phải tại tôi đâu. Tôi chỉ đứng yên thôi mà."
 by: "Một cái cốc đựng trứng, khi được hỏi vì sao ngã"
 ---
 
@@ -11,7 +11,7 @@ Chiếc kệ mới của cô Nora biết rẽ. Kệ chạy theo bức tường n
 
 ![Chiếc kệ trong góc phòng, nhìn từ trên xuống. Em định đếm từ chỗ nào?](figs/01-vi.svg)
 
-Oliver nhận phần dài, sát bức tường phía trong. Alice nhận phần bên cạnh, và cô bé bắt đầu từ tít trên góc. Ai đếm phần người nấy, ai cắt phần người nấy, chẳng ai ngó sang bên kia.
+Oliver nhận phần ngang, phần dài hơn. Alice nhận phần dọc, và cô bé bắt đầu từ tít trên góc. Ai đếm phần người nấy, ai cắt phần người nấy, chẳng ai ngó sang bên kia.
 
 "Mỗi hàng chín ô, ba hàng!" Oliver hô.
 
@@ -33,7 +33,7 @@ Mấy cô cháu dọn hết cốc đi, rồi nhìn kệ từ trên xuống.
 
 ![Em chỉ tay vào xem: chỗ nào có hai lớp nỉ chồng lên nhau?](figs/04-vi.svg)
 
-Ở góc! Góc thuộc phần dài, nên Oliver đã lót. Góc cũng thuộc phần bên cạnh, nên Alice cũng lót. Chỗ ấy có ba hàng, mỗi hàng hai ô, tất cả sáu ô bị lót hai lớp. Trong số 41, sáu ô này đã bị đếm hai lần.
+Ở góc! Góc nằm trong phần ngang, nên Oliver đã lót. Góc cũng nằm trong phần dọc, nên Alice cũng lót. Chỗ ấy có ba hàng, mỗi hàng hai ô, tất cả sáu ô bị lót hai lớp. Trong số 41, sáu ô này đã bị đếm hai lần.
 
 "Vậy tớ sai hay cậu sai?" Oliver hỏi.
 
@@ -45,7 +45,7 @@ Alice cầm kéo, cắt bỏ cái góc khỏi miếng nỉ của mình. Ba hàng
 
 ![Hai miếng nỉ bây giờ đây, để hơi cách nhau một chút. Tất cả có bao nhiêu ô?](figs/05-vi.svg)
 
-Mỗi hàng chín ô, ba hàng là hai mươi bảy. Mỗi hàng hai ô, bốn hàng là tám. Hai mươi bảy cộng tám bằng ba mươi lăm. Cô Nora gạch số 41 đi, còn cái cốc thì đứng vững như cột đình.
+Mỗi hàng chín ô, ba hàng là hai mươi bảy. Mỗi hàng hai ô, bốn hàng là tám. Hai mươi bảy cộng tám bằng ba mươi lăm. Cô Nora gạch số 41 đi, còn cái cốc thì đứng yên, không nhúc nhích.
 
 "Cắt miếng của tớ cũng được mà," Oliver nói. Cậu lấy phấn vẽ thử lên sàn nhà. Lần này Alice giữ nguyên bảy hàng, còn các hàng của cậu thì ngắn lại.
 
@@ -53,11 +53,11 @@ Mỗi hàng chín ô, ba hàng là hai mươi bảy. Mỗi hàng hai ô, bốn h
 
 Mười bốn với hai mươi mốt. Lại là ba mươi lăm! Mà cũng phải thôi, vẫn là chiếc kệ ấy chứ đâu. Cắt ở đâu tùy em, miễn là không bỏ sót chỗ nào, cũng không chỗ nào có hai lớp.
 
-Sáu ô cắt từ góc ra còn nằm trên bàn. Vứt đi thì tiếc. Alice nhìn sáu ô nỉ, rồi nhìn một cái hộp trứng đang để không, rồi bật cười.
+Miếng cắt từ góc ra còn nằm trên bàn. Vứt đi thì tiếc. Alice cắt rời miếng ấy thành sáu ô. Cô bé nhìn sáu ô nỉ, rồi nhìn một cái hộp trứng đang để không, rồi bật cười.
 
 ![Alice nghĩ ra điều gì thế nhỉ?](figs/07-vi.svg)
 
-Mỗi ổ được một tấm đệm, và không ổ nào được hai.
+Sáu ô nỉ, mà hộp cũng có sáu ổ! Mỗi ổ được một tấm đệm, và không ổ nào được hai.
 
 ::: {.verse}
 **Cốc ngồi chẳng yên**
@@ -82,23 +82,23 @@ Em cần giấy kẻ ô, một cây bút chì và hai cây bút màu khác nhau.
 
 ## Bí mật toán học
 
-> Có những hình không phải hình chữ nhật, nhưng em cắt ra được thành các hình chữ nhật. Mỗi chỗ phải nằm trong một hình, và không được nằm trong hai hình. Rồi em cộng các diện tích lại.
+> Có những hình không phải hình chữ nhật, nhưng em cắt ra được thành các hình chữ nhật. Chỗ nào cũng thuộc một hình, và chỉ một hình thôi. Rồi em cộng các diện tích lại.
 
 Chiếc kệ của cô Nora: 9 × 3 + 2 × 4 = 27 + 8 = 35. Hoặc cắt cách kia: 2 × 7 + 7 × 3 = 14 + 21 = 35.
 
 ## Thử nghĩ xem
 
-1. Một chiếc kệ khác rẽ qua hai góc phòng. Phần phía trong có 2 hàng, mỗi hàng 10 ô. Bên dưới phần ấy, ở đầu bên trái và ở đầu bên phải, mỗi đầu có thêm 3 hàng, mỗi hàng 2 ô. Kệ có bao nhiêu ô?
+1. Một chiếc kệ khác rẽ qua hai góc phòng, nhìn từ trên xuống giống chữ U lộn ngược. Phần phía trong có 2 hàng, mỗi hàng 10 ô. Bên dưới phần ấy, ở đầu bên trái và ở đầu bên phải, mỗi đầu có thêm 3 hàng, mỗi hàng 2 ô. Kệ có bao nhiêu ô?
 2. Oliver bảo: "Cứ để số 41 rồi bớt đi sáu cũng được." Cậu nói có đúng không? Vì sao lại là sáu?
 3. Một tấm nỉ có 4 hàng, mỗi hàng 13 ô. Tấm nỉ vốn đã là hình chữ nhật rồi. Cắt ra thì có ích gì cho em không?
 
 ::: {.answers}
-**Trả lời.** *Trong truyện.* Sáu ô nỉ của Alice được lót vào sáu ổ của hộp trứng. *Đến lượt em.* Hình chữ L có 22 ô. Cắt một cách thì được 2 × 6 + 5 × 2 = 12 + 10, cắt cách kia thì được 2 × 4 + 7 × 2 = 8 + 14. Ai ra 26 là đã đếm cái góc hai lần. 1. Ba mươi hai ô: phần phía trong 20 ô, hai đầu 6 ô và 6 ô. 2. Đúng, 41 − 6 = 35. Trong số 41, sáu ô ở góc bị đếm hai lần. Bớt đi một lần thì còn được đếm đúng một lần. 3. Có, nếu em chưa thuộc 13 × 4. Em cắt sau ô thứ mười: 10 × 4 = 40 và 3 × 4 = 12, cộng lại là 52.
+**Trả lời.** *Trong truyện.* Sáu ô nỉ của Alice được lót vào sáu ổ của hộp trứng. *Đến lượt em.* Hình chữ L có 22 ô. Cắt một cách thì được 2 × 6 + 5 × 2 = 12 + 10, cắt cách kia thì được 2 × 4 + 7 × 2 = 8 + 14. Ai ra 26 là đã đếm cái góc hai lần. *Thử nghĩ xem.* 1. Ba mươi hai ô: phần phía trong 20 ô, hai đầu 6 ô và 6 ô. 2. Đúng, 41 − 6 = 35. Trong số 41, sáu ô ở góc bị đếm hai lần. Bớt đi một lần thì còn được đếm đúng một lần. 3. Có, nếu em chưa thuộc 13 × 4. Em cắt sau ô thứ mười: 10 × 4 = 40 và 3 × 4 = 12, cộng lại là 52.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Có thể tách một diện tích thành nhiều phần rồi cộng lại, miễn là các phần không chồng lên nhau và không sót chỗ nào. Bé sẽ dùng điều này với mọi bản vẽ mặt bằng, và sau này với cả hình tam giác, hình tròn.
+**Ý chính.** Có thể tách một diện tích thành nhiều phần rồi cộng lại, miễn là các phần không chồng lên nhau và không sót chỗ nào. Bé sẽ dùng điều này với mọi bản vẽ mặt bằng, và sau này với cả hình tam giác.
 
 **Khi bé nhầm.** Bé có thể đếm cái góc hai lần và ra 41. Đừng vội bảo là sai. Hãy để bé tô màu cả hai hình chữ nhật, cái góc sẽ có hai màu. Bé cũng có thể lấy hàng dài nhất nhân với tất cả số hàng, 9 × 7. Khi ấy hãy vẽ hình chữ nhật bao quanh chữ L rồi hỏi: "Chỗ này có kệ không?"
 
@@ -106,6 +106,6 @@ Chiếc kệ của cô Nora: 9 × 3 + 2 × 4 = 27 + 8 = 35. Hoặc cắt cách k
 
 ## Ghi chú lịch sử
 
-**Thửa ruộng chia thành mảnh.** Ở miền nam Lưỡng Hà, nay thuộc nước Iraq, người ta tìm thấy hai tấm đất sét đã hơn bốn nghìn năm tuổi. Trên mỗi tấm có vẽ một thửa ruộng, và thửa ruộng ấy không phải một hình chữ nhật đơn giản. Ruộng như thế rộng bao nhiêu? Người thư lại chia phần bên trong thành các hình chữ nhật. Trong mỗi hình có ghi diện tích, mà ghi đến hai lần. Ở mặt sau một tấm, các diện tích được cộng lại, và tổng khớp với mặt trước. Thế là câu hỏi về chiếc kệ của cô Nora đã có lời giải từ rất lâu rồi.
+**Thửa ruộng chia thành mảnh.** Ở miền nam Lưỡng Hà, nay thuộc nước Iraq, người ta tìm thấy hai tấm đất sét đã hơn bốn nghìn năm tuổi. Trên mỗi tấm có vẽ một thửa ruộng, và thửa ruộng ấy không phải một hình chữ nhật đơn giản. Ruộng như thế rộng bao nhiêu? Người ghi chép thời ấy chia phần bên trong thành các hình chữ nhật. Trong mỗi hình có ghi diện tích, mà ghi đến hai lần. Ở mặt sau một tấm, các diện tích được cộng lại, và tổng khớp với mặt trước. Thế là người ta đã biết chia ruộng thành hình chữ nhật từ rất lâu, trước khi cô Nora có chiếc kệ cần lót.
 
 *Nguồn: Jacques Quillien, "Deux cadastres de l'époque d'Ur III", Revue d'histoire des mathématiques 9 (2003), tr. 9-31, www.numdam.org/item/RHM_2003__9_1_9_0, mở ngày 1 tháng 1 năm 2027.*

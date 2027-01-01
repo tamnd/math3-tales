@@ -1,9 +1,9 @@
 """The pictures of S3 9.5: a shelf in the form of an L with 35 squares, two felts that both cover its corner, and the two ways to cut them."""
-from market import DARK, FELT, cloth, egg_box
+from market import DARK, FELT, cloth
 from sheet import Sheet, both
 
 EDGE, WALL, BOARD = '#3f6b43', '#a9a39a', '#dcb47c'
-OLIVER, ALICE, TWO = FELT, '#cfdf9a', '#4f8a5b'        # the felt of each child keeps its colour; where both lie, it is dark
+OLIVER, ALICE = FELT, '#cfdf9a'                        # the felt of each child keeps its colour
 C = 40
 
 
@@ -20,11 +20,11 @@ assert len(HOME) == 22
 
 TEXT = {
     'en': dict(a='A shelf in the form of an L in the corner of a room, seen from above, with squares in chalk', b='Two pieces of felt, a wide one and a tall one', names=('Oliver', 'Alice'),
-               c='A shelf from the side. The felt has a step, and a cup on the step leans over', d='Both felts on the shelf. In the corner it is darker',
-               e='Two pieces of felt, a wide one and below it a small one', f='Two pieces of felt, a tall one and beside it a shorter one', g='An open egg box with a green square in each nest', h='An L on squared paper'),
+               c='A shelf from the side. The felt has a step, and a cup on the step leans over', d="Both felts on the shelf, Alice's light one on top",
+               e='Two pieces of felt, a wide one and below it a small one', f='Two pieces of felt, a tall one and beside it a shorter one', g='An empty egg box of cardboard, and green squares beside it', h='An L on squared paper'),
     'vi': dict(a='Chiếc kệ hình chữ L trong góc phòng, nhìn từ trên xuống, có kẻ ô bằng phấn', b='Hai miếng nỉ, một miếng nằm ngang và một miếng nằm dọc', names=('Oliver', 'Alice'),
-               c='Chiếc kệ nhìn ngang. Mặt nỉ có một bậc, cái cốc đặt trên bậc bị nghiêng', d='Cả hai miếng nỉ nằm trên kệ. Ở góc màu đậm hơn',
-               e='Hai miếng nỉ, một miếng nằm ngang và một miếng nhỏ ở dưới', f='Hai miếng nỉ, một miếng nằm dọc và một miếng ngắn hơn ở bên cạnh', g='Một hộp trứng mở nắp, mỗi ổ có một ô xanh lá', h='Hình chữ L trên giấy kẻ ô'),
+               c='Chiếc kệ nhìn ngang. Mặt nỉ có một bậc, cái cốc đặt trên bậc bị nghiêng', d='Cả hai miếng nỉ nằm trên kệ, miếng màu nhạt của Alice ở trên',
+               e='Hai miếng nỉ, một miếng nằm ngang và một miếng nhỏ ở dưới', f='Hai miếng nỉ, một miếng nằm dọc và một miếng ngắn hơn ở bên cạnh', g='Một hộp trứng bằng bìa để không, bên cạnh là mấy ô xanh lá', h='Hình chữ L trên giấy kẻ ô'),
 }
 
 
@@ -61,23 +61,23 @@ def draw(lang, t, num):
         s.text(x, y, name, size=22, bold=True)
     s.save('02', lang, t['b'])
 
-    # from the side: one layer of felt is 26 high, and the step is at x = 350
+    # from the side: one layer of felt is 26 high, and the step is after 2 of the 9 squares
     s = Sheet(700, 290)
     s.rect(0, 0, 700, 290, '#f6efe2')
     s.rect(30, 222, 640, 30, '#c98f55', DARK, 3)
     s.rect(30, 196, 640, 26, OLIVER, EDGE, 3, r=3)
-    s.rect(30, 170, 320, 26, ALICE, EDGE, 3, r=3)
-    s.add(cup(150, 169), cup(560, 195), cup(377, 182, 25.7))
+    step = 30 + 640 * 2 / 9
+    s.rect(30, 170, step - 30, 26, ALICE, EDGE, 3, r=3)
+    s.add(cup(84, 169), cup(390, 195), cup(500, 195), cup(610, 195), cup(round(step) + 27, 182, 25.7))
     for d in (0, 16):
-        s.path(f'M{446 + d} {92 - d / 2} q14 {20} 10 {42 + d / 2}', stroke='#8a8378', width=3)
+        s.path(f'M{step + 96 + d:.0f} {92 - d / 2} q14 {20} 10 {42 + d / 2}', stroke='#8a8378', width=3)
     s.save('03', lang, t['c'])
 
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#efe6d6')
     room(s, 170, 46)
-    cells(s, 170, 46, TOP - CORNER, OLIVER)
-    cells(s, 170, 46, SIDE - CORNER, ALICE)
-    cells(s, 170, 46, CORNER, TWO, '#234a2b')
+    cells(s, 170, 46, TOP, OLIVER)
+    cells(s, 175, 51, SIDE, ALICE)                     # a little aside, so that the felt below it shows at the edge
     s.save('04', lang, t['d'])
 
     s = Sheet(700, 370)
@@ -94,11 +94,16 @@ def draw(lang, t, num):
 
     s = Sheet(700, 350)
     cloth(s, '#ead9bd')
-    at = egg_box(s, 350, 226, 1.8, 0)
-    for r in (1, 2):
-        for c in (1, 2, 3):
-            x, y = at(r, c)
-            s.add(f'<rect x="{x - 22:.1f}" y="{y - 22:.1f}" width="44" height="44" rx="3" fill="{ALICE}" stroke="{EDGE}" stroke-width="3" transform="rotate({(r * 7 + c * 23) % 30 - 15} {x:.1f} {y:.1f})"/>')
+    s.rect(50, 30, 340, 96, '#b79b74', '#6f5a3c', 3, r=14)                 # the open lid, and below it the box with its nests
+    s.rect(72, 46, 296, 64, '#a68a63', '#6f5a3c', 1.6, r=10)
+    s.rect(44, 126, 352, 198, '#c9ad84', '#6f5a3c', 3, r=14)
+    for r in (0, 1):
+        for c in (0, 1, 2):
+            x, y = 104 + c * 116, 176 + r * 98
+            s.add(f'<circle cx="{x}" cy="{y}" r="43" fill="#8f744f" stroke="#6f5a3c" stroke-width="2.4"/><circle cx="{x}" cy="{y + 4}" r="31" fill="#a68a63"/>')
+    for k, (x, y, turn) in enumerate(((470, 84, -9), (560, 70, 6), (622, 134, 14), (478, 190, 4), (570, 212, -12), (500, 276, 9))):
+        s.add(f'<rect x="{x - 23}" y="{y - 23}" width="46" height="46" rx="3" fill="{ALICE}" stroke="{EDGE}" stroke-width="3" transform="rotate({turn} {x} {y})"/>')
+        assert k < len(CORNER)
     s.save('07', lang, t['g'])
 
     s = Sheet(700, 330)
