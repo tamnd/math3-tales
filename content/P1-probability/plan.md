@@ -189,10 +189,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 11.1 | Sand over a Board with Pins | Cát chảy qua bàn đinh | Each grain goes left or right at each pin. Below is always nearly the same hill |
-| 11.2 | When Are Two Curves Nearly One? | Khi nào hai đường cong gần là một? | A staircase comes nearer to a slope at each place where the slope does not jump. That is the meaning of near here |
-| 11.3 | A Thousand Coins by Hand | Một nghìn đồng xu bằng tay | They compute how likely exactly 500 heads are, with the great numbers of Stirling. The bars grow into the hill |
+| 11.2 | When Are Two Curves Nearly One? | Khi nào hai đường cong gần như là một? | A staircase comes nearer to a slope at each place where the slope does not jump. That is the meaning of near here |
+| 11.3 | A Thousand Coins by Hand | Tính tay một nghìn đồng xu | They compute how likely exactly 500 heads are, with the great numbers of Stirling. The bars grow into the hill |
 | 11.4 | Compare the Hangers | So những chiếc móc áo | If the curves of the archive come near each other, so do the laws. A crate of numbers and a crate of curves arrive at the market, and they need to open only one |
-| 11.5 | Why Always This One | Sao cứ là ngọn đồi này | They take the hanger of one term, add and shrink. Only the mean and the spread are left, and all else goes to 0 |
+| 11.5 | Why Always This One | Sao cứ phải là ngọn đồi này? | They take the hanger of one term, add and shrink. Only the mean and the spread are left, and all else goes to 0 |
 | 11.6 | Terms That Are Not Alike | Những số hạng không giống nhau | Apples, lamps and fish in one sum. It is the hill again, if no single one decides everything |
 | 11.7 | The Order for the Great Fair | Đơn hàng cho phiên chợ lớn | From a hundred customers they tell the market master how much is enough for ten thousand, with a number for the risk |
 | 11.8 | How Good Is the Hill? | Ngọn đồi khít đến đâu? | For small sums the hill is a bad fit, and there is a bound on how bad. The market master writes it on the board under the price |
@@ -206,7 +206,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 12.3 | Can It Get Everywhere? | Nó có tới được khắp nơi? | A walk that only goes around the ring is on even places on even nights. The garden, where it may stay, breaks this rhythm |
 | 12.4 | How Long until the Garden? | Bao lâu thì tới vườn? | They look only at the first step and get the answer from itself |
 | 12.5 | Does It Come Back? | Nó có trở lại không? | On a street a fair walk comes back for sure, and on a net of streets too. With one direction more it can get lost |
-| 12.6 | Weights That Stay | Những trọng lượng đứng yên | They look for five weights that a night does not change. 2/5 for the garden, and 3/20 for each of the others |
+| 12.6 | Weights That Stay | Những trọng số đứng yên | They look for five weights that a night does not change. 2/5 for the garden, and 3/20 for each of the others |
 | 12.7 | Two Paper Tigers | Hai con cọp giấy | They let two paper tigers walk, one from the garden and one from the long run. Once they meet, they go on together. So the beginning is forgotten |
 | 12.8 | Three Nights, One Bowl of Milk | Ba đêm, một bát sữa | Forward and backward the long run looks the same. Murloda wants to leave a bowl of milk for three nights. They compare all plans, and the best one has no running in it |
 
