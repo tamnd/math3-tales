@@ -9,11 +9,11 @@ Corbren boils his eggs by three coins. The salt in the air has eaten the hands o
 
 The coins lie in a row on the window sill above the little stove, and they have places that are counted from the left: 1, 2, 3. Once in a minute a marble comes round on its long way through the hall and rings a bell. Each time it rings, Corbren makes one move.
 
-**Count the coins that show heads. If there are $k$ of them, turn over the coin at place $k$. If no coin shows heads, the egg is done.**
+**Count the coins that show heads. If there are $k$ of them, turn over the coin at place $k$. If no coin shows heads, the egg is done.** There are never more heads than coins, so there is always a coin at place $k$.
 
 ![Figure 1. One move. Two coins show heads (H), so the coin at place 2 is turned. Now it shows tails (T).](figs/01-en.svg)
 
-On that day there were to be four eggs, and Professor Abel had asked for a hard one. The day before, Corbren had laid down the coins just as they came out of his pocket, and the professor's egg had run across his notes.
+On that day there were to be three eggs, and Professor Abel had asked for a hard one. The day before, Corbren had laid down the coins just as they came out of his pocket, and the professor's egg had run across his notes.
 
 Lay three coins in a row and try it. Does it stop from each start? And how many minutes does it take?
 
@@ -41,7 +41,7 @@ If one may look at the river, everything is known: $0$, $1$, $2$, $3$, $3$, $4$,
 
 ## What a single head costs
 
-What they were looking for is a special falling number. The number of minutes that are left falls by **exactly one** with each move. It does not fall by two, and it does not rest. Such a number is a clock. They knew what this clock had to show. They only did not know how to get it from the coins.
+What they were looking for is a special monovariant: the number of minutes that are left. It falls by **exactly one** with each move, so one can use it as a clock. They knew what this clock had to show. They only did not know how to get it from the coins.
 
 They began with the rows that have one single head. At place 1 it takes $1$ minute, at place 2 it takes $3$ and at place 3 it takes $5$. These are the odd numbers, and the head at place $p$ costs $2p-1$ minutes.
 
@@ -58,20 +58,22 @@ It was six. So they compared the other rows too.
 
 Two heads save two minutes, wherever they lie. Three heads save six, and among three heads there are three pairs: 1 and 2, 1 and 3, 2 and 3. So it looks as if each pair of heads saves two minutes.
 
-![Figure 3. What each head costs, and what the pairs save. Each arc joins a pair and saves two minutes.](figs/03-en.svg)
+Why two? If the head at place 2 is alone, the run is THT, HHT, HTT, TTT. The coin at place 1 is turned up and later down again, and these are two of the three minutes. In THH the head at place 3 counts too, so $k$ is $2$ from the start, and the coin at place 2 is turned at once. The coin at place 1 is left alone, and two minutes are saved. Then the head at place 3 takes its full five.
+
+![Figure 3. What each head costs in minutes, and what the pairs save. Each arc joins a pair and saves two minutes.](figs/03-en.svg)
 
 ::: {.verse}
 **The Price of Heads**
 
-| A head at Three costs minutes five,
-|     A head at Two costs three.
-| "So both take eight," I told the egg.
-|     "Just six," it said to me.
+| A head at Two will cost you three,
+|     A head at Three costs five.
+| "That's eight," I said. The egg said, "Six,
+|     If both of them arrive."
 |
-| A head alone, like any guest,
-|     Will sit till it is late.
+| A head alone must pay in full
+|     And wait the minutes through.
 | But let a pair go arm in arm:
-|     It takes off two from eight.
+|     The bill goes down by two.
 :::
 
 Now this can be written shorter. If $k$ heads have the sum of places $P$, then the single prices $2p-1$ add up to $2P-k$. Each of the $k$ heads forms a pair with each of the $k-1$ others. If one counts like this, each pair is counted twice, and that is just right, because each pair saves two. So $k(k-1)=k^2-k$ minutes are saved:
@@ -93,9 +95,9 @@ Why do the squares change like that? One can see it with a board of little squar
 
 ![Figure 4. From 3 · 3 to 2 · 2 an edge of 5 squares goes away. From 2 · 2 to 3 · 3 an edge of 5 comes back. In general, the edge between k · k and the next smaller square has 2k − 1 squares.](figs/04-en.svg)
 
-In the first line of the table $2k$ goes away, and the square gives back $2k-1$. In the second line $2k$ comes in, and the square takes $2k+1$. In both lines one minute is missing at the end, whether the coin was turned this way or that. There is no third kind of move.
+Take $k=3$ and a head at place 3. Then $2P$ falls by $6$. The square is taken away from $2P$, and it falls from $9$ to $4$, so we take away $5$ less than before. Together that is $-6+5=-1$. If there are tails at place 3, then $2P$ rises by $6$, and the square rises from $9$ to $16$, so we take away $7$ more: $6-7=-1$. With any other $k$ it is the same: $-2k+(2k-1)=-1$ and $2k-(2k+1)=-1$. There is no third kind of move.
 
-Here is the run of the first egg once more. The number of heads swings, the sum of the places swings, and the last column does not.
+Here is the run of the first egg once more. $2P$ and $k^2$ go up and down, and the last column only goes down.
 
 | Minute | Coins | $2P$ | $k^2$ | $2P-k^2$ |
 |---:|---|---:|---:|---:|
@@ -117,7 +119,7 @@ So the clock falls by one each minute, it shows $0$ only when all coins are tail
 
 Now Corbren could boil to order. For Alice he laid HTH, which is $2\cdot4-2^2=4$ minutes, and a bell rang when the white was firm and the middle was still soft. The professor wanted ten minutes. Three coins never take more than six, so a fourth coin came out of the tea tin.
 
-![Figure 6. All sixteen rows of four coins with their minutes. The average is 5, and the longest row TTHH takes 10.](figs/06-en.svg)
+![Figure 6. All sixteen rows of four coins with their minutes. In each row the top coin is at place 1. The average is 5, and TTHH takes the longest time, 10.](figs/06-en.svg)
 
 The row TTHH takes $2\cdot(3+4)-2^2=10$ minutes. And how long does one wait for four coins that fall as they like? Look at the prices. Each head costs its $1$, $3$, $5$ or $7$ minutes, and it is there in half of all rows. Each of the six pairs saves its two minutes only if both coins show heads, and this happens in a quarter of all rows. So the average is
 
@@ -129,7 +131,7 @@ For three coins the same sum gives $4.5-1.5=3$, just as in the river.
 
 The sign for this tale is the question "how long". If it is asked, a number that merely falls is not enough. Look for one that falls by exactly one and is $0$ just at the end. One finds it by writing down the true number of moves for small cases and asking what it is made of.
 
-But there is not always such a clock. Think of a bag with one single ball with a 2, for which one may put in as many balls with a 1 as one likes. From this start there is a run with $1$ move and a run with $101$ moves. No number that is fixed at the start can be right for both. Corbren's coins leave him no choice, and so each row has just one length.
+But there is not always such a clock. Think of a bag with one single ball with a 2, for which one may put in as many balls with a 1 as one likes. From this start there is a run with $1$ move and a run with $101$ moves. No number that is fixed at the start can be right for both. Corbren's coins leave him no choice, and so each row has just one number of minutes.
 
 ![Figure 7. How the clock was found, and how it was checked. The last box is the condition that is easily forgotten.](figs/07-en.svg)
 
@@ -160,7 +162,7 @@ The average comes as in the story: half of $1+3+\cdots+(2n-1)=n^2$, minus a quar
 | Price and discount | 1, 3, 5 minutes, and each pair saves two | Build the formula from simple pieces |
 | Check both kinds of moves | An edge of little squares | Turn a good guess into a proof |
 | Zero only at the end | Two equal stairs | Be sure that the clock does not stop too early |
-| One length for each start | The bag with one 2 | See when no such clock can exist |
+| One time for each start | The bag with one 2 | See when no such clock can exist |
 
 ## Think about it
 

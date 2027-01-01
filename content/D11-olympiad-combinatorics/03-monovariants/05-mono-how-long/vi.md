@@ -9,11 +9,11 @@ Bác Corbren luộc trứng bằng ba đồng xu. Gió biển mặn đã ăn c�
 
 Ba đồng xu nằm thành hàng trên bậu cửa sổ, ngay phía trên chiếc bếp nhỏ. Vị trí của chúng được đếm từ trái sang: 1, 2, 3. Cứ đúng một phút, một viên bi chạy hết vòng dài quanh phòng rồi gõ vào chuông. Mỗi lần chuông kêu, bác Corbren đi một nước.
 
-**Đếm số đồng xu đang ngửa. Nếu có $k$ đồng ngửa thì lật đồng xu ở vị trí $k$. Nếu không còn đồng nào ngửa thì trứng chín.**
+**Đếm số đồng xu đang ngửa. Nếu có $k$ đồng ngửa thì lật đồng xu ở vị trí $k$. Nếu không còn đồng nào ngửa thì trứng chín.** Số đồng ngửa không bao giờ vượt quá số đồng xu, nên lúc nào cũng có đồng xu ở vị trí $k$.
 
 ![Hình 1. Một nước đi. Có hai đồng ngửa (N), nên đồng ở vị trí 2 bị lật. Bây giờ đồng ấy sấp (S).](figs/01-vi.svg)
 
-Hôm ấy phải luộc bốn quả, và giáo sư Abel dặn cho ông một quả thật chín. Hôm trước, bác Corbren móc túi ra sao thì đặt xu y như vậy, và quả trứng của giáo sư chảy tràn lên tập giấy ghi chép.
+Hôm ấy phải luộc ba quả, và giáo sư Abel dặn cho ông một quả thật chín. Hôm trước, bác Corbren móc túi ra sao thì đặt xu y như vậy, và quả trứng của giáo sư chảy tràn lên tập giấy ghi chép.
 
 Bạn hãy xếp ba đồng xu thành hàng mà thử. Bắt đầu kiểu nào cũng dừng chứ? Và mất bao nhiêu phút?
 
@@ -41,7 +41,7 @@ Nếu được nhìn vào dòng sông thì biết hết: $0$, $1$, $2$, $3$, $3$
 
 ## Một đồng ngửa giá bao nhiêu
 
-Thứ cần tìm là một con số giảm rất đặc biệt. Số phút còn lại cứ sau mỗi nước đi thì giảm **đúng một đơn vị**. Không lần nào giảm hai, cũng không lần nào đứng yên. Một con số như thế là một chiếc đồng hồ. Hai bạn đã biết chiếc đồng hồ này phải chỉ bao nhiêu. Chỉ còn chưa biết tính số ấy từ hàng xu ra sao.
+Thứ cần tìm là một nửa bất biến rất đặc biệt: số phút còn lại. Cứ sau mỗi nước đi, số này giảm **đúng một đơn vị**, nên dùng làm đồng hồ được. Hai bạn đã biết chiếc đồng hồ này phải chỉ bao nhiêu. Chỉ còn chưa biết tính số ấy từ hàng xu ra sao.
 
 Hai bạn bắt đầu với những hàng có đúng một đồng ngửa. Ở vị trí 1 thì mất $1$ phút, ở vị trí 2 mất $3$ phút, ở vị trí 3 mất $5$ phút. Đó là các số lẻ, và đồng ngửa ở vị trí $p$ có giá $2p-1$ phút.
 
@@ -58,15 +58,19 @@ Thực ra là sáu. Thế là hai bạn so sánh luôn cả những hàng khác.
 
 Hai đồng ngửa thì bớt được hai phút, nằm ở đâu cũng vậy. Ba đồng ngửa bớt được sáu phút, mà trong ba đồng có ba cặp: 1 với 2, 1 với 3, 2 với 3. Vậy có vẻ cứ mỗi cặp đồng ngửa bớt được hai phút.
 
-![Hình 3. Giá của từng đồng ngửa, và phần bớt nhờ các cặp. Mỗi cung nối một cặp và bớt hai phút.](figs/03-vi.svg)
+Vì sao lại là hai? Nếu chỉ có đồng ở vị trí 2 ngửa thì cuộc chơi là SNS, NNS, NSS, SSS. Đồng ở vị trí 1 bị lật lên rồi lại bị lật xuống, riêng việc ấy đã mất hai trong ba phút. Còn ở hàng SNN, đồng ngửa ở vị trí 3 cũng được đếm, nên ngay từ đầu $k$ đã là $2$, và đồng ở vị trí 2 bị lật luôn. Đồng ở vị trí 1 không phải động đến, thế là bớt được hai phút. Sau đó đồng ngửa ở vị trí 3 vẫn mất đủ năm phút.
+
+![Hình 3. Giá của từng đồng ngửa, tính bằng phút, và phần bớt nhờ các cặp. Mỗi cung nối một cặp và bớt hai phút.](figs/03-vi.svg)
 
 ::: {.verse}
 **Giá một đồng ngửa**
 
-| Đồng ba năm phút mới xong,
-| Đồng hai ba phút, ngồi không cũng dài.
-| Nhưng mà cùng ngửa cả hai,
-| Bớt hai, sáu phút, khoan thai trứng vừa.
+| Đồng ba: năm phút mới xong,
+| Đồng hai: ba phút, ngồi không cũng dài.
+| Cộng vào là tám, chẳng sai,
+| Mà sao sáu phút đã nhai trứng rồi?
+| Hai đồng cùng ngửa thành đôi,
+| Mỗi đôi bớt được hai hồi chuông kêu.
 :::
 
 Bây giờ ta viết cho gọn. Nếu $k$ đồng ngửa có tổng các vị trí là $P$ thì cộng các giá $2p-1$ lại được $2P-k$. Mỗi đồng trong $k$ đồng ngửa ghép cặp với $k-1$ đồng kia. Đếm như thế thì cặp nào cũng được đếm hai lần, và vừa khéo, vì mỗi cặp bớt hai phút. Vậy số phút bớt được là $k(k-1)=k^2-k$:
@@ -88,9 +92,9 @@ Vì sao các bình phương thay đổi như vậy? Nhìn vào bảng ô vuông 
 
 ![Hình 4. Từ 3 · 3 xuống 2 · 2 mất đi một viền gồm 5 ô. Từ 2 · 2 lên 3 · 3 viền 5 ô ấy quay lại. Nói chung, phần viền giữa hình k · k và hình vuông nhỏ hơn kế nó có 2k − 1 ô.](figs/04-vi.svg)
 
-Ở dòng thứ nhất của bảng, ta mất $2k$, còn hình vuông trả lại $2k-1$. Ở dòng thứ hai, ta được thêm $2k$, còn hình vuông lấy đi $2k+1$. Dù đồng xu lật kiểu này hay kiểu kia, cuối cùng vẫn hụt đúng một phút. Không có loại nước đi thứ ba.
+Lấy $k=3$ và đồng ở vị trí 3 đang ngửa. Khi đó $2P$ giảm $6$. Bình phương là phần bị trừ đi, mà bình phương giảm từ $9$ xuống $4$, nên ta trừ ít hơn trước $5$ đơn vị. Gộp lại là $-6+5=-1$. Nếu đồng ở vị trí 3 đang sấp thì $2P$ tăng $6$, còn bình phương tăng từ $9$ lên $16$, nên ta phải trừ thêm $7$: $6-7=-1$. Với $k$ nào khác cũng vậy: $-2k+(2k-1)=-1$ và $2k-(2k+1)=-1$. Không có loại nước đi thứ ba.
 
-Đây là quả trứng đầu tiên, xem lại từ đầu. Số đồng ngửa lên xuống, tổng các vị trí lên xuống, còn cột cuối cùng thì không.
+Đây là quả trứng đầu tiên, xem lại từ đầu. $2P$ và $k^2$ lúc lên lúc xuống, còn cột cuối cùng chỉ có xuống.
 
 | Phút | Hàng xu | $2P$ | $k^2$ | $2P-k^2$ |
 |---:|---|---:|---:|---:|
@@ -112,9 +116,9 @@ Tóm lại, mỗi phút đồng hồ giảm một, chỉ về $0$ khi mọi đ�
 
 Từ đó bác Corbren luộc trứng theo yêu cầu được. Cho Alice, bác xếp NSN, tức là $2\cdot4-2^2=4$ phút, và chuông kêu đúng lúc lòng trắng đã đông mà lòng đỏ còn dẻo. Giáo sư thì muốn mười phút. Ba đồng xu không bao giờ quá sáu phút, nên bác lấy thêm đồng thứ tư trong hộp trà.
 
-![Hình 6. Cả mười sáu hàng bốn đồng xu và số phút của từng hàng. Trung bình là 5 phút, lâu nhất là hàng SSNN, mất 10 phút.](figs/06-vi.svg)
+![Hình 6. Cả mười sáu hàng bốn đồng xu và số phút của từng hàng. Ở mỗi hàng, đồng trên cùng nằm ở vị trí 1. Trung bình là 5 phút, lâu nhất là hàng SSNN, mất 10 phút.](figs/06-vi.svg)
 
-Hàng SSNN mất $2\cdot(3+4)-2^2=10$ phút. Còn nếu thả bốn đồng xu thế nào cũng được thì trung bình phải đợi bao lâu? Hãy nhìn vào giá. Mỗi đồng ngửa có giá $1$, $3$, $5$ hay $7$ phút, và nửa số hàng có đồng ngửa ở đúng vị trí ấy. Sáu cặp, mỗi cặp bớt hai phút, nhưng chỉ bớt khi cả hai đồng cùng ngửa, mà điều này xảy ra ở một phần tư số hàng. Vậy trung bình là
+Hàng SSNN mất $2\cdot(3+4)-2^2=10$ phút. Còn nếu cứ thả đại bốn đồng xu thì trung bình phải đợi bao lâu? Hãy nhìn vào giá. Mỗi đồng ngửa có giá $1$, $3$, $5$ hay $7$ phút, và nửa số hàng có đồng ngửa ở đúng vị trí ấy. Sáu cặp, mỗi cặp bớt hai phút, nhưng chỉ bớt khi cả hai đồng cùng ngửa, mà điều này xảy ra ở một phần tư số hàng. Vậy trung bình là
 
 $$\tfrac12(1+3+5+7)-\tfrac14\cdot6\cdot2=8-3=5$$
 
@@ -124,13 +128,13 @@ Với ba đồng xu, tính tương tự được $4{,}5-1{,}5=3$, đúng như �
 
 Dấu hiệu của loại bài này là câu hỏi "bao lâu". Khi đã hỏi như vậy thì một con số chỉ biết giảm là chưa đủ. Hãy tìm con số giảm đúng một đơn vị sau mỗi nước và chỉ bằng $0$ lúc kết thúc. Muốn tìm ra, ta ghi số nước đi thật của các trường hợp nhỏ, rồi xem những số ấy ghép từ đâu mà thành.
 
-Nhưng không phải lúc nào cũng có một chiếc đồng hồ như thế. Hãy nghĩ đến một chiếc túi chỉ có một quả bóng số 2, lấy quả ấy ra thì được bỏ vào bao nhiêu quả số 1 tùy thích. Từ cùng một lúc đầu, có cuộc chơi chỉ $1$ nước và có cuộc chơi $101$ nước. Không con số nào định trước mà đúng được cho cả hai. Còn những đồng xu của bác Corbren không cho bác chọn lựa gì, nên mỗi hàng xu chỉ có một độ dài.
+Nhưng không phải lúc nào cũng có một chiếc đồng hồ như thế. Hãy nghĩ đến một chiếc túi chỉ có một quả bóng số 2, lấy quả ấy ra thì được bỏ vào bao nhiêu quả số 1 tùy thích. Từ cùng một lúc đầu, có cuộc chơi chỉ $1$ nước và có cuộc chơi $101$ nước. Không con số nào định trước mà đúng được cho cả hai. Còn những đồng xu của bác Corbren không cho bác chọn lựa gì, nên mỗi hàng xu chỉ ứng với một số phút.
 
 ![Hình 7. Chiếc đồng hồ được tìm ra và được kiểm tra thế nào. Ô cuối cùng là điều kiện người ta hay quên.](figs/07-vi.svg)
 
 Sau mười phút, quả trứng của giáo sư được vớt ra. Quả trứng lăn khỏi bàn, nảy lên hai lần mà vẫn nguyên vẹn. Ông hài lòng lắm.
 
-Alice nhặt mấy đồng xu trên bậu cửa sổ. Cả mười sáu hàng đều chạy về cùng một chỗ kết thúc, chỉ khác nhau thời gian. Nếu một thứ có thể nằm yên ở nhiều chỗ khác nhau thì sao? Liệu từ đầu có nói được là ở chỗ nào không?
+Alice nhặt mấy đồng xu trên bậu cửa sổ. Cả mười sáu hàng đều chạy về cùng một chỗ kết thúc, chỉ khác nhau thời gian. Nếu một thứ có thể dừng lại ở nhiều chỗ khác nhau thì sao? Liệu từ đầu có nói được là sẽ dừng ở chỗ nào không?
 
 ## Bí mật toán học
 
@@ -155,7 +159,7 @@ Số trung bình tính như trong truyện: một nửa của $1+3+\cdots+(2n-1)
 | Giá và phần bớt | 1, 3, 5 phút, mỗi cặp bớt hai | Ghép công thức từ những mảnh đơn giản |
 | Kiểm tra cả hai loại nước đi | Viền ô vuông nhỏ | Biến điều đoán đúng thành điều đã chứng minh |
 | Chỉ bằng 0 lúc kết thúc | Hai cầu thang bằng nhau | Chắc chắn đồng hồ không ngừng quá sớm |
-| Mỗi lúc đầu chỉ một độ dài | Chiếc túi có một quả số 2 | Thấy khi nào không thể có chiếc đồng hồ như thế |
+| Mỗi cách bắt đầu chỉ một số phút | Chiếc túi có một quả số 2 | Thấy khi nào không thể có chiếc đồng hồ như thế |
 
 ## Thử nghĩ xem
 

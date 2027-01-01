@@ -7,23 +7,23 @@ from sums import FOUR, THREE, clock, places, step
 GOLD, RIM, TAIL = '#e8b64c', '#8f6a17', '#cfd3d6'
 TEXT = {
     'en': dict(
-        h='H', t='T', place='place', two='two heads, so k = 2', turn='turn the coin at place 2', minutes='minutes', price='price', saved='saved', take='it takes', mean='average 5', back='−5 or +5',
-        sq=['k = 3', 'k = 2'], stair='1 + 2 + 3 + 4, twice: 4 · 5 = 20',
+        h='H', t='T', unit='min', place='place', two='two heads, so k = 2', turn='turn the coin at place 2', minutes='minutes', price='price', saved='saved', take='it takes', mean='average 5', back='−5 or +5',
+        sq=['k = 3', 'k = 2'], stair='2 · (1 + 2 + 3 + 4) = 4 · 5 = 20',
         road=[('Two first tries', 'both rise and fall'), ('All small rows', 'the true minutes'), ('Price and discount', '2P − k²'),
-              ('Each kind of move', 'exactly one less'), ('One length only', 'or there is no clock')],
+              ('Each kind of move', 'exactly one less'), ('One time only', 'or there is no clock')],
         titles=['Three coins T, H, H; the coin at place 2 is turned and the row is T, T, H', 'The eight rows of three coins; THH leads over six moves to TTT, and THT joins at HHT',
                 'Four rows of coins with the prices 1, 3, 5 and an arc for each pair of heads', 'A square of 3 by 3 and a square of 2 by 2, which differ by an edge of five small squares',
                 'Two equal stairs of little squares that fill a rectangle of 4 by 5', 'Sixteen bars for the rows of four coins, from 0 to 10 minutes',
-                'Five steps: two first tries, all small rows, price and discount, each kind of move, one length only']),
+                'Five steps: two first tries, all small rows, price and discount, each kind of move, one time only']),
     'vi': dict(
-        h='N', t='S', place='vị trí', two='hai đồng ngửa, vậy k = 2', turn='lật đồng ở vị trí 2', minutes='phút', price='giá', saved='bớt', take='mất', mean='trung bình 5', back='−5 hoặc +5',
-        sq=['k = 3', 'k = 2'], stair='1 + 2 + 3 + 4, hai lần: 4 · 5 = 20',
+        h='N', t='S', unit='phút', place='vị trí', two='hai đồng ngửa, vậy k = 2', turn='lật đồng ở vị trí 2', minutes='phút', price='giá', saved='bớt', take='mất', mean='trung bình 5', back='−5 hoặc +5',
+        sq=['k = 3', 'k = 2'], stair='2 · (1 + 2 + 3 + 4) = 4 · 5 = 20',
         road=[('Hai cách thử đầu', 'đều lên rồi xuống'), ('Mọi hàng nhỏ', 'ghi số phút thật'), ('Giá và phần bớt', '2P − k²'),
-              ('Từng loại nước đi', 'đều giảm đúng 1'), ('Chỉ một độ dài', 'mới có đồng hồ')],
+              ('Từng loại nước đi', 'đều giảm đúng 1'), ('Chỉ một đáp số', 'mới có đồng hồ')],
         titles=['Ba đồng xu S, N, N; đồng ở vị trí 2 bị lật và hàng xu thành S, S, N', 'Tám hàng ba đồng xu; SNN đi sáu nước đến SSS, còn SNS nhập vào ở NNS',
                 'Bốn hàng xu với các giá 1, 3, 5 và một cung cho mỗi cặp đồng ngửa', 'Hình vuông 3 nhân 3 và hình vuông 2 nhân 2, khác nhau một viền năm ô nhỏ',
                 'Hai cầu thang bằng nhau gồm các ô nhỏ ghép kín hình chữ nhật 4 nhân 5', 'Mười sáu cột cho các hàng bốn đồng xu, từ 0 đến 10 phút',
-                'Năm bước: hai cách thử đầu, mọi hàng nhỏ, giá và phần bớt, từng loại nước đi, chỉ một độ dài']),
+                'Năm bước: hai cách thử đầu, mọi hàng nhỏ, giá và phần bớt, từng loại nước đi, chỉ một đáp số']),
 }
 
 
@@ -88,7 +88,7 @@ def prices(t, num):
             s.path(f'M{xa} {y-24}Q{(xa+xb)/2} {y-24-h} {xb} {y-24}', stroke=ORANGE, width=3)
             s.text((xa + xb) / 2, y - (30 if b - a == 1 else 54), '−2', bold=True)
         for p in places(c):
-            s.text(x0 + (p - 1) * 62, y + 44, 2 * p - 1, bold=True, size=17)
+            s.text(x0 + (p - 1) * 62, y + 44, f"{2 * p - 1} {t['unit']}", bold=True, size=16)
         cost, less = sum(2 * p - 1 for p in places(c)), 2 * len(pairs)
         assert cost - less == clock(c)
         s.text(x0 + 168, y - 14, f"{t['price']}: {cost}", at='start')
