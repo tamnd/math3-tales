@@ -1,0 +1,42 @@
+# Plan: In the Sail Loft
+
+The chapter is for children from about 5 to 7. Its place is the sail loft of Red Roof Village: a large light room with a window to the sea, a rope across the room, a long table and a floor of sand. Alma sews the sails. She has a yellow tape measure round her neck. She gives a job and does not explain. The form is in [young.md](../../../docs/young.md).
+
+The shared things of the chapter are drawn by `loft.py`: the room, the striped sail, the brass rings, the pieces of cloth, the corner of a page, the prints in the sand and the four solids. The crate is a cube with a red lid, the can has a blue label with a white wave, the ball is red and white, and the cone is made of yellow paper.
+
+## 10.1 The Sail on Its Head / Cánh buồm lộn ngược
+
+- First: a striped sail hangs on the rope with one point down. Through the window one sees boats whose sails stand the other way up.
+- Question: is it still a triangle? Oliver says no. He bends down and looks through his legs, and there the triangle is back.
+- The hand: a finger walks round the edge. It goes straight along each side and turns at each corner. At each turn Alma sews on a ring.
+- Sentence: "Go along the side, turn at the corner." / "Đi hết một cạnh, rẽ ở một góc." At the end: "Three sides, three corners. It may hang as it likes." / "Ba cạnh, ba góc. Treo kiểu nào cũng được."
+- Numbers: 3 sides, 3 corners, 3 rings. The round cloth has no corner. In "Now you" an open napkin has 4.
+- Mistake: a triangle must stand on its base with the point up.
+- Pictures: 1 the sail on the rope (what is odd?). 2 Oliver looks through his legs (what does he see?). 3 the path of the finger (how often does it turn?). 4 the round cloth (where does the ring go?). 5 the sail hangs by one ring (is it still one?). 6 four more ways to hang it (has one lost a corner?). 7 the napkin with spoons (for the hands). 8 eight scraps, some thin, askew or on a corner (which are triangles?).
+
+## 10.2 May the Square Come In? / Hình vuông có được vào không?
+
+- First: pieces of cloth stand in a queue before a box for rectangles. Oliver is the doorman.
+- Question: who may go in? The hand lays the corner of a page on each corner of the cloth.
+- Sentence: "Four sides? Four square corners?" / "Bốn cạnh chưa? Bốn góc vuông chưa?" At the end: "A square is a rectangle too." / "Hình vuông cũng là hình chữ nhật."
+- Numbers: the blue cloth is 5 steps by 3, the green square 3 by 3. The red cloth has 3 sides. The leaning yellow cloth has 4 sides and no square corner.
+- Mistake: a square is not a rectangle, because it looks different. And a square on its corner is a new shape.
+- Pictures: 1 the queue (who may go in?). 2 the page on the blue cloth (does it fit each time?). 3 the page on the yellow cloth (does it fit?). 4 Oliver stops the green square (why?). 5 the page on the green square (what does it answer?). 6 the white square stands on its corner (may it come in?). 7 the towel with things from the home (for the hands).
+
+## 10.3 Who Stood in the Sand? / Ai đứng trên cát?
+
+- First: three prints in the smooth sand, and four things by the wall that look innocent.
+- Question: who was it? Then a long stripe is found, and no thing has a foot like that. Oliver looks for a fifth thing behind the door.
+- The hand: each thing is set into the sand in each way.
+- Sentence: "Stand up, lie down, roll." / "Đứng lên, nằm xuống, lăn đi." At the end: "One can, more than one print." / "Một cái lon, mấy kiểu dấu."
+- Numbers: 3 prints, 4 things, 1 stripe. The paws beside the stripe are not counted.
+- Mistake: one solid has one print.
+- Pictures: 1 the sand and the four things (who stood here?). 2 each thing on a print (who is left?). 3 the stripe with small paws beside it (who has such a foot?). 4 the crate on its sides (what does it leave?). 5 the can stands, lies and rolls. 6 Euclid asleep with sandy paws. 7 the tray with flour (for the hands). 8 a tower (who may stand below?).
+
+## Workshop
+
+- Play `sand-prints`: choose a thing, choose how it goes down, guess the print, then see it. Twelve cases.
+- Game for two: the doorman thinks of a rule, the other offers shapes. Nine shapes and five rules are in a picture. Each is doorman twice.
+- To make: a paper sail with three loops, to hang by each corner.
+- Puzzles: seven, five of them with a picture.
+- The next door opens to chapter 11: the sail is ready, and somebody asks when the ferry leaves.
