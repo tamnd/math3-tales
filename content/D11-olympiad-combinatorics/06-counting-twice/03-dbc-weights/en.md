@@ -104,7 +104,7 @@ If a fifth person comes, a fifth row comes too, with one stroke in each group of
 
 ![Figure 8. The mean number of heads for queues of up to a hundred people. It grows more and more slowly.](figs/08-en.svg)
 
-With a hundred people in the queue the cashier sees about five of them. Does the number stop somewhere? It never does. If a queue becomes twice as long, from $n$ to $2n$ people, then $n$ new rows come, and each of them adds at least $\frac1{2n}$. Together they add at least one half. But one must be able to wait: the mean reaches ten heads only when $12{,}367$ people stand in the queue.
+With a hundred people in the queue the cashier sees about five of them. Does the number stop somewhere? It never does. If a queue becomes twice as long, from $n$ to $2n$ people, then $n$ new rows come, and each of them adds at least $\frac1{2n}$. Together they add at least one half. But one must be able to wait: the mean reaches ten heads only when $12{,}367$ people stand in the queue. (A computer added the fractions.)
 
 The sign of this kind of puzzle is a mean or a total over all cases, where the cases are many and the single case is a muddle. Then one cuts the thing that is counted into strokes, and adds them in the direction in which they lie in good order. The counting gives a mean. It gives neither the most frequent case nor the next one.
 

@@ -103,7 +103,7 @@ Có người thứ năm đến thì bảng có thêm hàng thứ năm, và cứ 
 
 ![Hình 8. Số đầu trung bình với những hàng người dài đến một trăm người. Số ấy tăng càng lúc càng chậm.](figs/08-vi.svg)
 
-Với một trăm người đứng trước cửa, chị thu ngân thấy chừng năm người. Con số này có dừng lại ở đâu không? Không bao giờ. Nếu hàng người dài gấp đôi, từ $n$ thành $2n$ người, thì bảng có thêm $n$ hàng mới, và mỗi hàng ấy góp thêm ít nhất $\frac1{2n}$. Tất cả góp thêm ít nhất một nửa. Nhưng phải biết đợi: muốn trung bình lên đến mười cái đầu thì cần $12\,367$ người đứng xếp hàng.
+Với một trăm người đứng trước cửa, chị thu ngân thấy chừng năm người. Con số này có dừng lại ở đâu không? Không bao giờ. Nếu hàng người dài gấp đôi, từ $n$ thành $2n$ người, thì bảng có thêm $n$ hàng mới, và mỗi hàng ấy góp thêm ít nhất $\frac1{2n}$. Tất cả góp thêm ít nhất một nửa. Nhưng phải biết đợi: muốn trung bình lên đến mười cái đầu thì cần $12\,367$ người đứng xếp hàng. (Các phân số ấy do máy tính cộng.)
 
 Dấu hiệu của loại câu đố này là một trung bình hay một tổng lấy trên mọi trường hợp, khi có rất nhiều trường hợp và từng trường hợp thì lộn xộn. Lúc ấy ta chẻ thứ cần đếm thành các nét gạch, rồi cộng theo chiều mà chúng nằm ngay ngắn. Phép đếm ấy cho ta trung bình. Còn trường hợp nào hay gặp nhất, hay trường hợp nào sắp đến, thì không.
 
