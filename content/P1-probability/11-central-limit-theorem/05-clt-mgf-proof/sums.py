@@ -60,6 +60,12 @@ if __name__ == '__main__':
     assert all(abs(n * (one(WHEEL, 1 / sqrt(n)) - 1) - .5 - LOPSIDED / 6 / sqrt(n)) < .14 / n for n in (16, 100, 10000))
     # the hanger of the sum, by the law itself
     assert isclose(many(WHEEL, 16, 1), sum(p * exp(x) for x, p in passes(WHEEL, 4)), rel_tol=1e-12)
+    # all parts from the third on together, without signs: s ten times smaller, they at least 1000 times smaller
+    rest = [sum(exp(s * y) - 1 - s * y - (s * y) ** 2 / 2 for y in (abs(x - 1) / SIGMA for x in WHEEL)) for s in (1, .1, .01)]
+    assert rest[0] > 1000 * rest[1] > 10 ** 6 * rest[2]
+    # picture 4: the coin comes from below, the wheel from above
+    assert all(log(cosh(t)) < 4 * log(cosh(t / 2)) < 16 * log(cosh(t / 4)) < t * t / 2 for t in (.3, .6, .9, 1.2))
+    assert all(log(many(WHEEL, 1, t)) > log(many(WHEEL, 16, t)) > log(many(WHEEL, 100, t)) > t * t / 2 for t in (.3, .6, .9, 1.2))
     # two wheels, one hill
     chances = [round(sum(p for a, p in law(fields, 100).items() if a > 131), 3) for fields in (WHEEL, MIRROR)]
     print(chances, 1 - below(31.5 / sqrt(240)))

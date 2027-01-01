@@ -7,15 +7,15 @@ from sums import MIRROR, WHEEL, law, one, passes
 
 TEXT = {
     'en': dict(notice=('Two in, one out.', 'Unchanged?', 'Money back.'), start='start', after='{} turns', hill='the hill', passes='passes through the box', factor='factor', parts=['mean', 'width', 'lopsided', 'finer shape'],
-               coin='coin', wheel='wheel', one='1 term', n='n = {}', turn='one turn', hundred='100 turns', mean='mean 1, variance 2.4',
+               coin='coin', wheel='wheel', one='1 term', n='n = {}', turn='one turn', hundred='100 turns', mean='one turn of either wheel: mean 1, variance 2.4',
                road=[('A box with a crank', 'two in, one out'), ('The hill', 'comes out unchanged'), ('A list of luggage', 'mean, width, shape'), ('Only s²', 'has the factor 1'), ('The lopsided part', 'dies slowly'), ('Two wheels', 'one order')],
                titles=['A box with two funnels, a crank and a drawer, between Alice and Oliver', 'The law of the wheel after 0 to 4 passes, and the hill that stays', 'Four curves: the mean part grows, the width stays, two parts die out',
                        'Curves for the coin and for the wheel that tend to the same dashed curve', 'The two wheels and their laws for one turn and for a hundred turns', 'The road of this tale']),
-    'vi': dict(notice=('Vào hai, ra một.', 'Y nguyên?', 'Trả lại tiền.'), start='lúc đầu', after='{} lần quay', hill='ngọn đồi', passes='số lượt qua hộp', factor='hệ số', parts=['trung bình', 'độ rộng', 'độ lệch lạc', 'nét nhỏ hơn'],
-               coin='đồng xu', wheel='vòng quay', one='1 số hạng', n='n = {}', turn='một lần quay', hundred='100 lần quay', mean='trung bình 1, phương sai 2,4',
-               road=[('Hộp có tay quay', 'vào hai, ra một'), ('Ngọn đồi', 'đi ra y nguyên'), ('Bản kê hành lý', 'vị trí, độ rộng, dáng'), ('Chỉ riêng s²', 'có hệ số 1'), ('Phần lệch lạc', 'tắt chậm'), ('Hai vòng quay', 'một đơn hàng')],
-               titles=['Chiếc hộp có hai phễu, tay quay và ngăn kéo, đứng giữa Alice và Oliver', 'Phân phối của vòng quay sau 0 đến 4 lượt, và ngọn đồi giữ nguyên', 'Bốn đường: phần trung bình lớn lên, độ rộng giữ nguyên, hai phần kia tắt dần',
-                       'Các đường của đồng xu và của vòng quay tiến tới cùng một đường nét đứt', 'Hai vòng quay cùng phân phối của một lần quay và của một trăm lần quay', 'Con đường của câu chuyện này']),
+    'vi': dict(notice=('Vào hai, ra một.', 'Y nguyên?', 'Trả lại tiền.'), start='lúc đầu', after='{} lượt quay', hill='ngọn đồi', passes='số lần qua hộp', factor='hệ số', parts=['trung bình', 'độ rộng', 'độ xiên', 'nét nhỏ hơn'],
+               coin='đồng xu', wheel='vòng quay', one='1 số hạng', n='n = {}', turn='một lượt quay', hundred='100 lượt quay', mean='một lượt của mỗi vòng quay: trung bình 1, phương sai 2,4',
+               road=[('Hộp có tay quay', 'vào hai, ra một'), ('Ngọn đồi', 'đi ra y nguyên'), ('Bản kê hành lý', 'trung bình, rộng, dáng'), ('Chỉ riêng s²', 'có hệ số 1'), ('Phần xiên', 'tắt chậm'), ('Hai vòng quay', 'một đơn hàng')],
+               titles=['Chiếc hộp có hai phễu, tay quay và ngăn kéo, đứng giữa Alice và Oliver', 'Phân phối của vòng quay sau 0 đến 4 lần qua hộp, và ngọn đồi giữ nguyên', 'Bốn đường: phần trung bình lớn lên, độ rộng giữ nguyên, hai phần kia tắt dần',
+                       'Các đường của đồng xu và của vòng quay tiến tới cùng một đường đứt nét', 'Hai vòng quay cùng phân phối của một lượt quay và của một trăm lượt quay', 'Con đường của câu chuyện này']),
 }
 
 
@@ -46,7 +46,9 @@ def box(t, num):
     s.dot(504, 140, ORANGE, 9)
     for x in (258, 384):
         s.rect(x, 26, 68, 46, '#fff', GREY, 1.5, r=4)
-        hill(s, x + 6, 66, 56, 32, BLUE)
+        s.line(x + 8, 66, x + 60, 66, INK, 1.5)
+        for u in (20, 42):
+            s.rect(x + u, 40, 6, 26, BLUE)
         s.arrow(x + 34, 72, x + 34, 90, INK, 2, head=7)
     s.add(kit.person('alice', 130, 298, 1), kit.person('oliver', 592, 298, 1, -1))
     return s
@@ -95,21 +97,21 @@ def parts(t, num):
 
 def slow(t, num):
     s = Sheet(700, 350)
-    for side, (words, f, ns) in enumerate(((t['coin'], cosh, (1, 4, 16)), (t['wheel'], lambda u: one(WHEEL, u), (1, 4, 100)))):
+    for side, (words, f, ns) in enumerate(((t['coin'], cosh, (1, 4, 16)), (t['wheel'], lambda u: one(WHEEL, u), (1, 16, 100)))):
         x0 = 54 + side * 350
-        X, Y = (lambda x, x0=x0: x0 + 104 * x), (lambda y: 300 - 92 * y)
-        s.line(X(0), Y(0), X(2.1), Y(0), INK, 2)
-        s.line(X(0), Y(0), X(0), Y(2.7), INK, 2)
-        for k in (0, 1, 2):
-            s.text(X(k), Y(0) + 22, k, size=15)
-            s.text(X(0) - 10, Y(k) + 5, k, at='end', size=15)
-        s.text(X(2.1) + 12, Y(0) + 5, 't', italic=True)
-        s.text(X(.15), 38, words, at='start', bold=True, size=17)
+        X, Y = (lambda x, x0=x0: x0 + 190 * x), (lambda y: 300 - 255 * y)
+        s.line(X(0), Y(0), X(1.25), Y(0), INK, 2)
+        s.line(X(0), Y(0), X(0), Y(1.02), INK, 2)
+        for k in (0, .5, 1):
+            s.text(X(k), Y(0) + 22, num(k), size=15)
+            s.text(X(0) - 10, Y(k) + 5, num(k), at='end', size=15)
+        s.text(X(1.25) + 12, Y(0) + 5, 't', italic=True)
+        s.text(X(.08), 50, words, at='start', bold=True, size=17)
         for n, colour in zip(ns, (GREY, BLUE, ORANGE), strict=True):
-            pts = [(X(i / 20), Y(n * log(f(i / 20 / sqrt(n))))) for i in range(41)]
+            pts = [(X(.03 * i), Y(n * log(f(.03 * i / sqrt(n))))) for i in range(41)]
             s.curve(pts, colour, 2.5)
-            s.text(X(2) + 10, pts[-1][1] + ({1: 5, 4: 10, 16: -2}[n] if side == 0 else {1: 5, 4: 2, 100: 18}[n]), t['n'].format(n), colour, at='start', bold=True, size=15)
-        s.path('M' + 'L'.join(f'{X(i / 20):.1f} {Y((i / 20) ** 2 / 2):.1f}' for i in range(41)), stroke=INK, width=2.5, extra='stroke-dasharray="7 5"')
+            s.text(X(1.2) + 8, pts[-1][1] + ({1: 9, 4: 10, 16: 0}[n] if side == 0 else {1: 5, 16: 3, 100: 7}[n]), t['n'].format(n), colour, at='start', bold=True, size=15)
+        s.path('M' + 'L'.join(f'{X(.03 * i):.1f} {Y((.03 * i) ** 2 / 2):.1f}' for i in range(41)), stroke=INK, width=2.5, extra='stroke-dasharray="7 5"')
     return s
 
 
