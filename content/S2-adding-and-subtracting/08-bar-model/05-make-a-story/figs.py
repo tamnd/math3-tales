@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).parents[1]))
 import kit
-from floor import goat, paper_sheet, pie, sheep, studio, swallow, table_top
+from floor import goat, hand, paper_sheet, pie, sheep, studio, swallow, table_top
 from landing import crown
 from lane import INK, RED, strips
 from sheet import Sheet, both
@@ -22,11 +22,11 @@ assert WHITE + BLUE_PART == 15
 MID = (700 - WHOLE * U) // 2
 
 TEXT = {
-    'en': dict(left='A strip of two parts lies alone on a floor, 28 is white and 42 is blue, and the whole is 70', king='A king with a paper crown stands between 28 pies on the left and 42 pies on the right. Below them lies the strip, and its whole has a question mark',
-               birds='28 swallows fly away from a roof, and 42 swallows still sit on it. Below lies the strip, its part 28 is folded under, and the other part has a question mark', abel='The upper strip has the parts 28 and 42, and the whole 70. The lower strip begins with 70 sheep, then come 28 goats, and it is longer',
+    'en': dict(left='A strip of two parts lies alone on a floor, 28 is white and 42 is blue, and the whole is 70', king='A king with a paper crown stands between 28 pies on the left and 42 pies on the right. Below them lies the strip, and a hand covers the number for the whole',
+               birds='28 swallows fly away from a roof, and 42 swallows still sit on it. Below lies the strip, its part 28 is folded under, and a hand covers the number of the other part', abel='The upper strip has the parts 28 and 42, and the whole 70. The lower strip begins with 70 sheep, then come 28 goats, and it is longer',
                three='The same strip three times. Beside the crown the whole has a question mark, beside the swallow the blue part has one, beside the goat the white part has one', home='A strip of squares, some of them white and some of them blue'),
-    'vi': dict(left='Một băng giấy gồm hai phần nằm trơ trọi trên sàn, 28 màu trắng, 42 màu xanh, tất cả là 70', king='Một ông vua đội vương miện giấy đứng giữa 28 chiếc bánh bên trái và 42 chiếc bánh bên phải. Bên dưới là băng giấy, chỗ tất cả có dấu hỏi',
-               birds='28 con én bay khỏi mái nhà, 42 con vẫn đậu. Bên dưới là băng giấy, phần 28 đã gập đi, phần kia có dấu hỏi', abel='Băng trên có hai phần 28 và 42, tất cả là 70. Băng dưới bắt đầu bằng 70 con cừu, tiếp theo là 28 con dê, và dài hơn',
+    'vi': dict(left='Một băng giấy gồm hai phần nằm trơ trọi trên sàn, 28 màu trắng, 42 màu xanh, tất cả là 70', king='Một ông vua đội vương miện giấy đứng giữa 28 chiếc bánh bên trái và 42 chiếc bánh bên phải. Bên dưới là băng giấy, một bàn tay che số tất cả',
+               birds='28 con én bay khỏi mái nhà, 42 con vẫn đậu. Bên dưới là băng giấy, phần 28 đã gập đi, một bàn tay che số của phần kia', abel='Băng trên có hai phần 28 và 42, tất cả là 70. Băng dưới bắt đầu bằng 70 con cừu, tiếp theo là 28 con dê, và dài hơn',
                three='Vẫn băng giấy ấy vẽ ba lần. Cạnh vương miện, dấu hỏi ở chỗ tất cả. Cạnh con én, dấu hỏi ở phần xanh. Cạnh con dê, dấu hỏi ở phần trắng', home='Một băng giấy gồm các ô vuông, có ô trắng và ô xanh'),
 }
 
@@ -56,21 +56,23 @@ def draw(lang, t, num):
     s.save('01', lang, t['left'])
 
     # 2: the hungry king
-    s = studio(420, 250)
+    s = studio(440, 250)
     for x, n in ((20, 4), (480, 6)):                         # two white cloths, one for each part of the day
         s.rect(x, 22, 198, 36 + 27 * (n - 1), '#fffdf7', INK, 2, r=10)
     pies(s, 38, 40, ONE, 7)
     pies(s, 498, 40, TWO, 7)
     s.add(kit.person('oliver', 350, 268, 1.55, 1), crown(350, 100, 1.25))
-    strips(s, MID, 300, [ONE, TWO], U, h=56, whole='?', under=True, size=28)
+    strips(s, MID, 352, [ONE, TWO], U, h=56, whole=' ', size=28)               # the number for the whole lies under the hand
+    hand(s, 350, 292, 'oliver', 0, 1.15)
     s.save('02', lang, t['king'])
 
     # 3: the swallows
-    s = Sheet(700, 370)
+    s = Sheet(700, 400)
     s.rect(0, 0, 700, 256, '#dfeef2')
-    s.rect(0, 256, 700, 114, '#f6eedd')
+    s.rect(0, 256, 700, 144, '#f6eedd')
     swallows(s)
-    strips(s, MID, 286, [ONE, TWO], U, labels=[str(ONE), '?'], h=56, folded=(0,), size=28)
+    strips(s, MID, 286, [ONE, TWO], U, labels=[str(ONE), ''], h=56, folded=(0,), size=28)
+    hand(s, MID + U * (ONE + TWO / 2), 294, 'alice', -6, 1.1)
     s.save('03', lang, t['birds'])
 
     # 4: seventy sheep and then the goats

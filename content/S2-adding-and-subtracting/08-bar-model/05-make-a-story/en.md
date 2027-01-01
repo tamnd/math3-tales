@@ -21,7 +21,7 @@ Oliver lays his hand on the 70. "How many pies did the king eat?"
 
 *Does it fit the strip?*
 
-It does. The pies before noon are one part, and the pies after noon are the other part. The whole is hidden, so you must add. 28 and two are thirty, and forty more are seventy. Not one pie is left in the kitchen, and still you add!
+It does. The pies before noon are one part, and the pies after noon are the other part. Oliver's hand hides the whole, so you must add. 28 and two are thirty, and forty more are seventy. Not one pie is left in the kitchen, and still you add!
 
 Now Alice. On a roof sat 70 swallows. 28 of them flew away to the south.
 
@@ -31,7 +31,7 @@ She folds the white part under, and she lays her hand on the 42. "How many are s
 
 *Does it fit the strip?*
 
-Yes, this story fits too! This time a part is hidden, so you take away. 70 take away thirty is 40. But only 28 flew away, so two come back to the roof: 42.
+Yes, this story fits too! This time a part is hidden, so you take away. 70 take away thirty is 40. But we took away two too many, so we put them back: 42.
 
 Abel has come to take the children home in his boat. He wants to tell one as well.
 
@@ -54,10 +54,10 @@ Now it fits. Nobody comes in this story, and nobody flies away. They only stand 
 ::: {.verse}
 **One Strip**
 
-| One strip can be a hungry king,
-| or swallows that have taken wing,
-| or goats and sheep upon the green.
-| One number hides and can't be seen.
+| One strip can be a king who eats,
+| or swallows on their rooftop seats,
+| or goats and sheep, all brown and white.
+| One number always hides from sight.
 :::
 
 Nell pins the strip to the wall, over her bed. On the way home Alice counts 42 swallows in her head. Oliver counts pies. He gets to 70, and then he is hungry.
@@ -68,7 +68,7 @@ Draw a strip of 15 squares. Leave 9 of them white, and make 6 of them blue.
 
 ![Which three numbers can you find on this strip?](figs/06-en.svg)
 
-Tell three stories for this one strip. They can be about spoons, about cats or about pirates.
+Count the squares. Write three numbers: one on the white part, one on the blue part, and one above for all the squares. Then tell three stories for this one strip. They can be about spoons, about cats or about pirates.
 
 1. In the first story two lots come together. Lay your hand on the whole.
 2. In the second story somebody goes away. Lay your hand on one part.
@@ -82,7 +82,7 @@ The three numbers are 9, 6 and 15. If two pirates come along with 9 and with 6 g
 
 > One strip fits many stories. Hide one of its three numbers, and you have a question. If the whole is hidden, you add. If a part is hidden, you take away.
 
-On this strip live four sums: 28 + 42 = 70, 42 + 28 = 70, 70 − 28 = 42 and 70 − 42 = 28.
+You can read Nell's strip in four ways: 28 + 42 = 70, 42 + 28 = 70, 70 − 28 = 42 and 70 − 42 = 28.
 
 ## Think about it
 
@@ -96,14 +96,14 @@ On this strip live four sums: 28 + 42 = 70, 42 + 28 = 70, 70 − 28 = 42 and 70 
 
 ## For the grown-up
 
-**The idea.** A child who can make up a story for a strip has understood how its numbers belong together. It is not the words that decide. In the first story somebody eats, and yet one adds. What counts is which number is hidden, the whole or a part.
+**The idea.** A child who can make up a story for a strip has understood how its numbers belong together. A single word is a bad guide: in the first story somebody eats, and yet one adds. So ask each time which number is hidden, the whole or a part.
 
-**If it goes wrong.** A first story often has no question. Ask: "And what do you want to know from me?" If the story does not fit, do not throw it away. Tear a strip for it together, and lay it under the first one.
+**If it goes wrong.** The first story of your child may have no question. Ask: "And what do you want to know from me?" If the story does not fit, do not throw it away. Tear a strip for it together, and lay it under the first one.
 
 **Tomorrow.** Write three numbers on a piece of paper, 4, 6 and 10 for example. On the way to school each of you tells a story in which all three are right and one is hidden.
 
 ## History notes
 
-**Lunch with the swallow.** About 1200 years ago somebody wrote down a book of puzzles to make young people sharp. It was most likely the teacher Alcuin, and he probably collected many of the puzzles from others. In one of them a swallow invites a snail to lunch. But the lunch is a long way off, and the snail creeps only one inch a day, which is as far as your thumb is wide. When does it arrive? After 246 years and 210 days.
+**Lunch with the swallow.** About 1200 years ago somebody wrote down a book of puzzles to make young people sharp. It was most likely the teacher Alcuin, and he probably collected many of the puzzles from others. In one of them a swallow invites a snail to lunch. But the lunch is a long way off, and the snail creeps only one inch a day, which is as far as the thumb of a grown-up is wide. When does it arrive? After 246 years and 210 days.
 
 *Source: J J O'Connor and E F Robertson, "Propositiones ad acuendos iuvenes by Alcuin", MacTutor History of Mathematics, University of St Andrews, mathshistory.st-andrews.ac.uk, opened on 1 January 2027.*

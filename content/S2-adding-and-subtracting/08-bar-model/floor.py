@@ -93,8 +93,10 @@ def biscuit(x, y, r=13):
 
 
 def pie(x, y, k=1.0):
-    """A small round pie seen from above, 24 wide times k, with a cross cut into its lid."""
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({k})" stroke="{DARK}" stroke-linecap="round"><circle r="12" fill="#c98b45" stroke-width="2"/><circle r="8.5" fill="#ecc27c" stroke-width="1"/><path d="M-4 0 H4 M0 -4 V4" stroke-width="1.8"/></g>'
+    """A small cherry pie seen from above, 25 wide times k: a wavy crust, a red middle and a lattice of dough."""
+    crust = ''.join(f'<circle cx="{9.4 * cos(i * pi / 5):.1f}" cy="{9.4 * sin(i * pi / 5):.1f}" r="3.2"/>' for i in range(10))
+    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({k})"><g fill="{DARK}" stroke="{DARK}" stroke-width="2">{crust}</g><g fill="#e0a858">{crust}<circle r="9"/></g><circle r="7.4" fill="#b5392c"/>'
+            f'<path d="M-2.700 -6.600 V6.600 M2.700 -6.600 V6.600 M-6.600 -2.700 H6.600 M-6.600 2.700 H6.600" stroke="#f0cd8c" stroke-width="2"/></g>')
 
 
 def swallow(x, y, k=1.0, turn=0, fly=True):
@@ -114,7 +116,7 @@ def sheep(x, y, k=1.0):
 def goat(x, y, k=1.0):
     """A goat with horns and a beard that stands on (x, y) and looks to the right, 50 wide times k."""
     return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M-14 0 V-12 M-8 0 V-12 M6 0 V-12 M12 0 V-12" stroke-width="3.2"/><path d="M-19 -26 L-24 -32" stroke-width="3.2"/>'
-            f'<path d="M14 -37 Q8 -48 0 -46 M18 -38 Q14 -50 5 -51" fill="none" stroke-width="2.6"/><path d="M-18 -26 Q-6 -29 6 -26 L12 -37 L20 -38 L29 -29 L26 -24 L19 -25 L14 -10 Q-4 -7 -17 -11 Z" fill="#a9937a"/><path d="M21 -24 L22 -16 L25 -24 Z" fill="#fffdf7" stroke-width="1.4"/><circle cx="20" cy="-32" r="1.2" fill="{INK}"/></g>')
+            f'<path d="M14 -37 Q8 -48 0 -46 M18 -38 Q14 -50 5 -51" fill="none" stroke-width="2.6"/><path d="M-18 -26 Q-6 -29 6 -26 L12 -37 L20 -38 L29 -29 L26 -24 L19 -25 L14 -10 Q-4 -7 -17 -11 Z" fill="#a9937a"/><path d="M20 -24.500 Q18 -16 22 -10 Q26 -16 25.500 -24 Z" fill="#5f4e3b" stroke-width="1.2"/><circle cx="20" cy="-32" r="1.2" fill="{INK}"/></g>')
 
 
 def spoon(x, y, k=1.0, turn=0, colour='#cfd8dc'):
