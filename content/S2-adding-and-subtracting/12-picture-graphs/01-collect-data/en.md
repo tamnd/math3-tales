@@ -43,11 +43,11 @@ She stands there for a long time. One mark cannot be in two rows. At last she ma
 
 *One child, one mark.*
 
-Soon the marks stand close together, like the posts of a fence. Alice wants to count them and gets lost in the middle. So she has an idea. Four marks stand, and the fifth one lies across them.
+Soon the marks stand close together, like the posts of a fence. Alice wants to count the row of the cat and gets lost in the middle. So she wipes it out and begins again. Four marks stand, and the fifth one lies across them.
 
 ![There are as many marks above as below. In which row do you count faster?](figs/05-en.svg)
 
-Four posts and one across: that is five. You know it without counting. Then you go on from there.
+Four posts and one across: that is five. You know it without counting. Then you go on: six, seven, eight.
 
 At the end the piece of chalk is as small as a bean.
 
@@ -57,19 +57,19 @@ At the end the piece of chalk is as small as a bean.
 
 "Wait," says Alice. "Are we all on the board?"
 
-Nobody has added up the marks. So they do it together, aloud. Thirteen and ten is twenty-three. Twenty-three and six is twenty-nine. Twenty-nine and two is thirty-one.
+So they add: thirteen, ten, six and two. That makes thirty-one, one mark for each child.
 
-*One child, one mark.* There are 31 marks and 31 children. Nobody is missing, and nobody is there twice.
+Oliver is still thinking. What if one child made two marks, and another made none? Then there would be 31 marks too. The sum cannot see that. But the chalk went from hand to hand, and each child had it once. *One child, one mark.*
 
 ::: {.verse}
 **The Chalk Goes Round**
 
 | One child, one mark. The chalk goes round.
-| Four little posts stand on the ground.
-| The fifth one lies across the four.
-| Now count by fives, and then some more.
-| Add all the rows, and you will see
-| if each is there, and one is me.
+| It makes a tiny scratching sound.
+| Four stand up straight. The fifth one lies
+| across the four, for tired eyes.
+| Now count in fives, and then the rest:
+| which animal do we like best?
 :::
 
 Now the brush may begin.
@@ -82,13 +82,13 @@ Euclid sits down in front of the door. He stays there until the paint is dry.
 
 Ask everybody at home: "What do you like best, soup, rice or bread?"
 
-![Who has made the first mark?](figs/08-en.svg)
+![Which food has the first mark?](figs/08-en.svg)
 
 1. Take a sheet of paper. Draw a bowl of soup, a bowl of rice and a loaf of bread, one below the other.
 2. Each person makes one mark beside one of them. You do it too. The fifth mark in a row lies across the other four.
 3. Count all the marks. Then count the people.
 
-Both numbers must be the same. Too few marks? Then somebody has not been asked. Too many? Then somebody has made two. If you are only two at home, the bear and the doll may answer too.
+Both numbers should be the same. Too few marks? Then one is missing. Too many? Then there is one that nobody needs. Go from person to person and look for it. If you are only two at home, the bear and the doll may answer too.
 
 ## The mathematical secret
 
@@ -103,12 +103,12 @@ The marks are called **tally marks**, and a board with such rows is a **tally ch
 3. Could the donkey get more marks than there are children in the school?
 
 ::: {.answers}
-**Answers.** 1. Eleven. Five, ten, and one more. 2. One mark is missing. Perhaps one child has not been at the board, or a sleeve has wiped a mark away. With one mark for each child there would be 20. 3. No, not if each child makes one mark. If all the children choose the donkey, it gets 31 marks, and that is the most.
+**Answers.** 1. Eleven. Five, ten, and one more. 2. With one mark for each child there would be 20, so one is missing. Perhaps one child has not been at the board, or a sleeve has wiped a mark away. 3. No, not if each child makes one mark. If all the children choose the donkey, it gets 31 marks, and that is the most.
 :::
 
 ## For the grown-up
 
-**The idea.** To collect answers we need a rule that gives each person one place. Then the sum of the rows is a check. It tells us if somebody is missing or is there twice. It does not tell us if a mark is in the wrong row. The groups of five make the counting quick and safe.
+**The idea.** To collect answers we need a rule that gives each person one place. Then the sum of the rows is a check. If it is wrong, a mark is missing, or there is one too many. If it is right, there can still be a mistake: one child missing and another one there twice give the same sum, and a mark can stand in the wrong row. So the rule has to be kept while the chalk goes round. The groups of five make the counting quick and safe.
 
 **If it goes wrong.** Your child may be content as soon as the winner is known. Ask: "How can we find out if everybody is on the paper?" Let the child add the rows and count the people. If the two numbers are not the same, look for the reason together.
 
@@ -116,6 +116,6 @@ The marks are called **tally marks**, and a board with such rows is a **tally ch
 
 ## History notes
 
-**A stick that remembers.** In a museum in London there is a stick of hazel wood from the year 1694. The government had borrowed money from the Bank of England. Somebody cut notches into the stick to show how much it was. Then the stick was split from end to end, and each side kept one part. So both had the same notches, and nobody could add one in secret. Later the two parts were laid together to see if they matched. Try it with a strip of paper. Draw five lines across it, and tear it from end to end. How many lines are on each part?
+**A stick that remembers.** In a museum in London there is a stick of hazel wood from the year 1694. It is more than three hundred years old. The government had borrowed money from the Bank of England. Somebody cut notches into the stick to show how much it was. Then the stick was split from end to end, and each side kept one part. So both had the same notches, and nobody could add one in secret. Later the two parts were laid together to see if they matched. Try it with a strip of paper. Draw five lines across it, and tear it from end to end. How many lines are on each part?
 
 *Source: Bank of England Museum, "Payments through time", bankofengland.co.uk, and Science Museum Group, "Medieval Exchequer Tally Sticks", sciencemuseumgroup.org.uk, both opened on 1 January 2027.*

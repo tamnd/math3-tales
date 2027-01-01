@@ -4,9 +4,11 @@ They are the four animals in squares, tally marks, the graph, the children of th
 
 An animal of a graph fills a square of 60 x 60 times k. The votes of the school are in VOTES, so that all tales draw the same numbers.
 """
+import re
+
 import kit
 from landing import CREAM, DARK, INK, WOOD
-from lane import RED, basket, cart
+from lane import RED, basket, cart, guest, hand_of
 
 VOTES = dict(cat=13, donkey=10, parrot=6, snail=2)
 CHILDREN = 31
@@ -101,14 +103,18 @@ def graph(s, x, y, cell, lang, columns=7, order=('cat', 'donkey', 'parrot', 'sna
             s.text(x - 14, y + (i + .5) * cell + 7, NAMES[lang][kind], at='end', size=size)
 
 
-def key(s, x, y, lang, k=.62, size=22, frame=True):
-    """The line under the graph: one picture is two children. (x, y) is its left end, in the middle of the line; it is about 250 wide."""
-    if frame:
-        s.rect(x - 14, y - 28, 262, 56, '#fdf3d6', DARK, 2, r=8)
-    s.add(animal('cat', x + 20, y, k))
-    s.text(x + 58, y + 8, dict(en='is', vi='là')[lang], size=size)
-    s.add(kid(x + 92, y + 24, .62, 3), kid(x + 124, y + 24, .62, 8))
-    s.text(x + 146, y + 8, dict(en='2 children', vi='2 bạn')[lang], at='start', size=size)
+TITLE = dict(en='Which animal for the door?', vi='Vẽ con gì lên cửa?')
+KEY = dict(en='One picture is 2 children.', vi='Một hình là 2 bạn.')
+
+
+def key(s, x, y, lang, size=22):
+    """The sentence under the graph, with an empty square and two children for those who do not read yet: it holds for each animal.
+
+    (x, y) is its middle; it is 400 wide and 56 high."""
+    s.rect(x - 200, y - 28, 400, 56, '#fdf3d6', DARK, 2, r=8)
+    s.rect(x - 188, y - 18, 36, 36, '#fffdf7', INK, 2)
+    s.add(kid(x - 126, y + 23, .58, 3), kid(x - 99, y + 23, .58, 8))
+    s.text(x - 78, y + 8, KEY[lang], at='start', size=size)
 
 
 # ---- the children of the school
@@ -117,10 +123,11 @@ HAIRS = ('#3a2a20', '#8a5a2b', '#26211f', '#c9973f', '#5a3a28', '#a8492e')
 SKINS = ('#f1c9a5', '#dba77b', '#b98058', '#8f5f3f')
 
 
-def kid(x, y, k=1.0, i=0, hand=False, hat=False, face=True):
+def kid(x, y, k=1.0, i=0, hand=False, hat=False, face=True, hold=0):
     """A child of the school from the front, 74 k high; (x, y) is the point between the shoes.
 
-    i chooses coat, hair and skin. hand: one arm is up, to 96 k. hat: the girl with the red pointed hat."""
+    i chooses coat, hair and skin. hand: one arm is up, to 96 k. hat: the girl with the red pointed hat.
+    hold: the arm on this side, 1 is right and -1 left, reaches out so far that the two hands of a pair meet; its size is half of the way in units of k."""
     coat, hair, skin = COATS[(i * 3 + i // 8) % 8], HAIRS[(i * 5 + i // 6) % 6], SKINS[(i * 7 + i // 4) % 4]
     style = i % 5
     if hat:
@@ -136,8 +143,8 @@ def kid(x, y, k=1.0, i=0, hand=False, hat=False, face=True):
               f'<path d="M9 -38 L17 -86" stroke="{coat}" stroke-width="7.4" stroke-linecap="round"/>'
               f'<circle cx="17.6" cy="-91" r="5.4" fill="{skin}" stroke="#8a6238" stroke-width="1"/>')
     else:
-        g += f'<path d="M10 -38 L14 -21" stroke="{coat}" stroke-width="7" stroke-linecap="round"/>'
-    g += (f'<path d="M-10 -38 L-14 -21" stroke="{coat}" stroke-width="7" stroke-linecap="round"/>'
+        g += f'<path d="M10 -38 L{f"{hold:.1f} -25" if hold > 0 else "14 -21"}" stroke="{coat}" stroke-width="7" stroke-linecap="round"/>'
+    g += (f'<path d="M-10 -38 L{f"{hold:.1f} -25" if hold < 0 else "-14 -21"}" stroke="{coat}" stroke-width="7" stroke-linecap="round"/>'
           f'<path d="M-9 -41 H9 L13 -15 H-13 Z" fill="{coat}" stroke="{coat}" stroke-width="4" stroke-linejoin="round"/>')
     g += (f'<circle cx="0" cy="-58" r="14" fill="{skin}" stroke="#8a6238" stroke-width=".8"/>'
           f'<path d="M-14.6 {brow} C-18 -80 18 -80 14.6 {brow} C8 -64 -6 -66 -14.6 {brow} Z" fill="{hair}"/>')
@@ -199,6 +206,12 @@ def naps(s, x, y, cell, columns=8):
             s.add(spot(x + (j + .5) * cell, y + (i + .5) * cell, cell / 50))
 
 
+def pair(kind, j, x, y, d, k=1.0):
+    """The children j and j + 1 of this animal, hand in hand; the middle between them is x, and each stands d from it."""
+    return (voter(kind, j, x - d, y, k, hold=d / k) + voter(kind, j + 1, x + d, y, k, hold=-d / k)
+            + f'<circle cx="{x:.1f}" cy="{y - 25 * k:.1f}" r="{5.2 * k:.1f}" fill="{SKINS[1]}" stroke="#8a6238" stroke-width="1"/>')
+
+
 # ---- two kinds of fruit; the apple is in lane
 def pear(x, y, k=1.0, half=False):
     clip = '<defs><clipPath id="half-pear"><rect x="-30" y="-30" width="30" height="60"/></clipPath></defs>' if half else ''
@@ -217,11 +230,12 @@ def banana(x, y, k=1.0):
 
 
 # ---- the school
-def board(s, x, y, w, h):
-    """The blackboard in its wooden frame, with a ledge for the chalk."""
+def board(s, x, y, w, h, chalk=True):
+    """The blackboard in its wooden frame, with a ledge; chalk: a piece lies on it."""
     s.rect(x, y, w, h, SLATE, DARK, 9, r=4)
     s.rect(x - 4, y + h + 3, w + 8, 9, WOOD, DARK, 2)
-    s.rect(x + w - 70, y + h - 3, 22, 7, '#fff', INK, 1)
+    if chalk:
+        s.rect(x + w - 70, y + h - 3, 22, 7, '#fff', INK, 1)
 
 
 def door(x, y, k=1.0, kind=None, wall=True):
@@ -251,6 +265,19 @@ def desk(s, x, y, w, h=26):
     for a in (x + 14, x + w - 14):
         s.line(a, y + 10, a, y + 70, DARK, 8)
     s.rect(x, y, w, h, WOOD, DARK, 2.5, r=4)
+
+
+def ida(x, y, k=1.0, look=1, arm=34, holds=''):
+    """Ida without her chalk. holds: a drawing that lies in her hand, with its own zero there; it is not turned round when she looks left."""
+    g, n = re.subn(r'<rect x="[^"]*" y="[^"]*" width="6" height="14" rx="2" fill="#fff"[^>]*/>', '', guest('ida', x, y, k, look, arm))
+    assert n == 1
+    a, b = hand_of('ida', x, y, k, look, arm)
+    return g + (f'<g transform="translate({a:.1f} {b:.1f}) scale({k})">{holds}</g>' if holds else '')
+
+
+SCISSORS = (f'<g transform="rotate(-38)" stroke="{INK}" stroke-width="1.4"><path d="M4 0 L36 -9 L33 -3 Z M4 0 L36 8 L32 9 Z" fill="#cfd8dc"/>'
+            f'<circle cx="-4" cy="-5" r="5" fill="none" stroke="{RED}" stroke-width="3.4"/>'
+            f'<circle cx="-4" cy="6" r="5" fill="none" stroke="{RED}" stroke-width="3.4"/></g>')
 
 
 def cat(x, y, k=1.0, look=1):

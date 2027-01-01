@@ -29,11 +29,11 @@ Cô Ida hỏi lại lần nữa. Lần này ai cũng nhìn vào ghế đầu. C�
 
 Alice đưa ngón tay chỉ từng bạn một. Đến một bạn, cô bé quay lại rồi dừng tay.
 
-Bạn gái đội mũ đỏ thích mèo. Bạn ấy thích cả lừa. Thế là năm bạn mà có sáu cánh tay giơ lên.
+Bạn đội mũ đỏ thích mèo. Bạn ấy thích cả lừa. Thế là năm bạn mà có sáu cánh tay giơ lên.
 
 Trong trường còn hai bạn nữa cũng làm như vậy. Có 31 bạn, mà thừa ra ba cánh tay.
 
-"Thế thì mình làm chậm thôi," cô Ida bảo. *"Mỗi bạn một vạch."*
+"Thế thì mình làm từ từ thôi," cô Ida bảo. *"Mỗi bạn một vạch."*
 
 Từng bạn lên bảng, cầm phấn vạch đúng một vạch. Bạn mũ đỏ lên đầu tiên.
 
@@ -43,11 +43,11 @@ Bạn ấy đứng nghĩ rất lâu. Một vạch thì không thể nằm ở ha
 
 *Mỗi bạn một vạch.*
 
-Chẳng mấy chốc, các vạch đã đứng san sát như cọc rào. Alice đếm đến giữa chừng thì lẫn mất. Cô bé bèn nghĩ ra một cách. Cứ bốn vạch đứng thì vạch thứ năm nằm vắt ngang qua.
+Chẳng mấy chốc, các vạch đã đứng san sát như cọc rào. Alice đếm dãy của mèo, đến giữa chừng thì lẫn mất. Cô bé bèn xóa đi, vạch lại kiểu khác. Cứ bốn vạch đứng thì vạch thứ năm nằm vắt ngang qua.
 
 ![Trên và dưới có số vạch bằng nhau. Dãy nào em đếm nhanh hơn?](figs/05-vi.svg)
 
-Bốn cọc đứng, một cọc vắt ngang, thế là năm. Không cần đếm lại từng vạch. Từ đó em đếm tiếp.
+Bốn cọc đứng, một cọc vắt ngang, thế là năm. Khỏi đếm lại từng vạch. Em cứ thế đếm tiếp: sáu, bảy, tám.
 
 Khi bạn cuối cùng vạch xong, viên phấn chỉ còn bé bằng hạt đậu.
 
@@ -57,22 +57,22 @@ Khi bạn cuối cùng vạch xong, viên phấn chỉ còn bé bằng hạt đ�
 
 "Khoan đã," Alice nói. "Trên bảng đã đủ hết chúng mình chưa?"
 
-Chưa ai cộng các vạch lại cả. Thế là cả lớp cùng cộng thật to. Mười ba cộng mười bằng hai mươi ba. Hai mươi ba cộng sáu bằng hai mươi chín. Hai mươi chín cộng hai bằng ba mươi mốt.
+Thế là cả lớp cùng cộng lại: mười ba, mười, sáu rồi hai. Được ba mươi mốt, vừa đúng mỗi bạn một vạch.
 
-*Mỗi bạn một vạch.* Có 31 vạch và 31 bạn. Không thiếu ai, cũng không ai được tính hai lần.
+Oliver vẫn còn nghĩ. Nhỡ có bạn vạch hai lần, còn bạn khác chưa vạch thì sao? Thế thì cũng vẫn là 31 vạch. Cộng lại không thấy được chuyện ấy. Nhưng viên phấn đã đi từ tay bạn này sang tay bạn kia, bạn nào cũng cầm đúng một lần. *Mỗi bạn một vạch.*
 
 ::: {.verse}
-**Viên phấn đi một vòng**
+**Bốn anh đứng, một anh nằm**
 
-| Mỗi bạn một vạch phấn thôi,
-| bốn anh đứng cạnh nhau rồi, anh sau
-| nằm ngang gác xuống thật mau,
-| cứ năm vạch ở cùng nhau một nhà.
-| Xong rồi cộng hết cả ra,
-| bao nhiêu vạch phấn là ta bấy người.
+| Mỗi người một vạch phấn thôi,
+| bốn anh đứng thẳng, xong rồi anh năm
+| gác ngang lưng bạn mà nằm,
+| cứ theo từng nhóm đủ năm đếm nào.
+| Cuối cùng cộng lại xem sao:
+| con gì nhiều vạch, được vào cửa xanh.
 :::
 
-Bây giờ thì cây cọ được vẽ rồi.
+Giờ thì được vẽ rồi!
 
 ![Chú mèo nào là mèo vẽ, chú nào là mèo thật?](figs/07-vi.svg)
 
@@ -80,15 +80,15 @@ Euclid ngồi xuống ngay trước cửa. Mèo ta ngồi đó cho tới lúc s�
 
 ## Đến lượt em
 
-Em hỏi mọi người trong nhà: "Canh, cơm với bánh mì, cả nhà thích món nào nhất?"
+Em hỏi mọi người trong nhà: "Phở, cơm với bánh mì, cả nhà thích món nào nhất?"
 
 ![Vạch đầu tiên chọn món nào?](figs/08-vi.svg)
 
-1. Em lấy một tờ giấy. Em vẽ bát canh, bát cơm và ổ bánh mì, hình nọ dưới hình kia.
+1. Em lấy một tờ giấy. Em vẽ bát phở, bát cơm và ổ bánh mì, hình nọ dưới hình kia.
 2. Mỗi người vạch một vạch cạnh món mình thích nhất. Em cũng vạch nhé. Trong một dãy, vạch thứ năm nằm vắt ngang bốn vạch trước.
 3. Em đếm tất cả các vạch. Rồi em đếm số người.
 
-Hai số phải bằng nhau. Vạch ít hơn à? Vậy là còn người chưa được hỏi. Vạch nhiều hơn à? Vậy là có người vạch hai lần. Nếu nhà chỉ có hai người, em cho gấu bông và búp bê chọn cùng.
+Hai số phải bằng nhau. Vạch ít hơn à? Vậy là thiếu vạch. Vạch nhiều hơn à? Vậy là có vạch thừa. Em hỏi lại từng người để tìm ra nhé. Nếu nhà chỉ có hai người, em cho gấu bông và búp bê chọn cùng.
 
 ## Bí mật toán học
 
@@ -103,12 +103,12 @@ Những vạch ấy gọi là **vạch đếm**. Tấm bảng có các dãy vạ
 3. Chú lừa có thể được nhiều vạch hơn số bạn trong trường không?
 
 ::: {.answers}
-**Trả lời.** 1. Mười một vạch. Năm, mười, thêm một nữa. 2. Thiếu một vạch. Có thể một bạn chưa lên bảng, cũng có thể tay áo ai quệt mất một vạch. Mỗi bạn một vạch thì phải có 20 vạch. 3. Không, nếu mỗi bạn chỉ vạch một vạch. Cả trường chọn lừa thì lừa được 31 vạch, không thể hơn nữa.
+**Trả lời.** 1. Mười một vạch. Năm, mười, thêm một nữa. 2. Mỗi bạn một vạch thì phải có 20 vạch, vậy là thiếu một. Có thể một bạn chưa lên bảng, cũng có thể tay áo ai quệt mất một vạch. 3. Không, nếu mỗi bạn chỉ vạch một vạch. Cả trường chọn lừa thì lừa được 31 vạch, không thể hơn nữa.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Muốn thu thập ý kiến thì phải có quy ước để mỗi người chỉ được tính một lần. Khi đó tổng các dãy giúp ta kiểm tra xem có thiếu ai, có ai bị tính hai lần không. Tổng ấy không cho biết có vạch nào bị ghi nhầm dãy. Gộp năm vạch thành một nhóm thì đếm nhanh và khó nhầm.
+**Ý chính.** Muốn thu thập ý kiến thì phải có quy ước để mỗi người chỉ được tính một lần. Khi đó tổng các dãy giúp ta kiểm tra. Tổng sai thì chắc chắn có vạch thiếu hoặc vạch thừa. Tổng đúng thì vẫn có thể còn lỗi: một bạn chưa vạch, một bạn khác vạch hai lần, cộng lại vẫn ra số ấy. Cũng có thể có vạch bị ghi nhầm dãy. Vì thế phải giữ đúng quy ước ngay trong lúc viên phấn đi một vòng. Gộp năm vạch thành một nhóm thì đếm nhanh và khó nhầm.
 
 **Khi bé nhầm.** Có thể bé thấy ai thắng là thôi, không xem tiếp. Anh chị hỏi: "Làm sao biết cả nhà đã có mặt đủ trên giấy?" Để bé cộng các dãy rồi đếm số người. Nếu hai số khác nhau, cả hai cùng tìm lý do.
 
@@ -116,6 +116,6 @@ Những vạch ấy gọi là **vạch đếm**. Tấm bảng có các dãy vạ
 
 ## Ghi chú lịch sử
 
-**Chiếc que biết nhớ.** Ở một bảo tàng tại London có chiếc que gỗ phỉ từ năm 1694. Hồi đó chính phủ vay tiền của Ngân hàng Anh. Người ta khắc những khía lên que để ghi số tiền. Sau đó họ chẻ dọc chiếc que làm đôi, mỗi bên giữ một nửa. Hai nửa có khía giống hệt nhau, nên không ai lén khắc thêm được. Về sau người ta ghép hai nửa lại xem có khớp không. Em thử với một băng giấy nhé. Em kẻ năm vạch ngang qua băng giấy, rồi xé dọc từ đầu này sang đầu kia. Mỗi nửa có mấy vạch?
+**Chiếc que biết nhớ.** Ở một bảo tàng tại London có chiếc que gỗ phỉ từ năm 1694, tức là hơn ba trăm năm trước. Hồi đó chính phủ vay tiền của Ngân hàng Anh. Người ta khắc những khía lên que để ghi số tiền. Sau đó họ chẻ dọc chiếc que làm đôi, mỗi bên giữ một nửa. Hai nửa có khía giống hệt nhau, nên không ai lén khắc thêm được. Về sau người ta ghép hai nửa lại xem có khớp không. Em thử với một băng giấy nhé. Em kẻ năm vạch ngang qua băng giấy, rồi xé dọc từ đầu này sang đầu kia. Mỗi nửa có mấy vạch?
 
 *Nguồn: Bảo tàng Ngân hàng Anh, "Payments through time", bankofengland.co.uk, và Science Museum Group, "Medieval Exchequer Tally Sticks", sciencemuseumgroup.org.uk, mở ngày 1 tháng 1 năm 2027.*
