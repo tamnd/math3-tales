@@ -77,6 +77,7 @@ def field(t, num):
     s.text(p(1, 0)[0] + 6, p(1, 0)[1] + 24, '1400', at='start')
     s.text(p(0, 1)[0] - 12, p(0, 1)[1] + 5, '1400', at='end')
     s.text(p(.5, 0)[0], p(.5, 0)[1] + 24, t['zero'], size=15)
+    s.text(p(0, .5)[0] - 12, p(0, .5)[1] + 5, t['zero'], at='end', size=15)
     s.text(X - 12, Y + 8, '1475', at='end', bold=True)
     s.text(p(2, 1)[0] + 8, p(2, 1)[1] + 5, 'x + y = 3', GREY, at='start', size=15)
     s.add(goat(560, 268, 1.25, -1))
@@ -189,7 +190,7 @@ def disc(t, num):
         a, b = 2 * x - 1, 4 * y
         s.arrow(X, Y, X + 17 * a, Y - 17 * b, INK, 4)
         s.dot(X, Y, ORANGE if number == 2 else INK, 8 if number == 2 else 6)
-    s.text(p(.5, 0)[0] - 4, p(0, 0)[1] - 12, num(-.25), size=15, bold=True)
+    s.text(p(.5, 0)[0], p(0, 0)[1] + 43, num(-.25), size=14, bold=True)
     s.text(p(1, 0)[0] + 24, p(0, 0)[1] - 10, '0', at='start', bold=True)
     s.text(p(-1, 0)[0] + 12, p(0, 0)[1] + 6, '2', at='start', bold=True)
     for sign in (1, -1):
