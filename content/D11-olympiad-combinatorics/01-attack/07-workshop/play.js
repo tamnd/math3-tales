@@ -34,8 +34,8 @@ Tales.start('third-coin', (box, lang) => {
     let s;
     if (over) {
       const turn = gone.indexOf(mine) + 1;
-      s = vi ? `Đồng ${ring[0]} ở lại. ` + (turn ? `Đồng ${mine} của bạn ra thứ ${turn}.` : 'Bạn đã chọn đúng đồng ấy.') : `Coin ${ring[0]} stays. ` + (turn ? `Your coin ${mine} was number ${turn} to go.` : 'That is the coin you chose.');
-      s += (vi ? ' Các ván đã chơi: ' : ' Played so far: ') + [...played].sort((a, b) => a[0] - b[0]).map(([k, v]) => vi ? `${k} đồng, số ${v} ở lại` : `${k} coins, number ${v}`).join('; ') + '.';
+      s = vi ? `Đồng ${ring[0]} ở lại. ` + (turn ? `Đồng ${mine} của bạn ra ${turn === 1 ? 'đầu tiên' : 'thứ ' + turn}.` : 'Bạn đã chọn đúng đồng ấy.') : `Coin ${ring[0]} stays. ` + (turn ? (turn === 1 ? `Your coin ${mine} was the first to go.` : `Your coin ${mine} was number ${turn} to go.`) : 'That is the coin you chose.');
+      s += (vi ? ' Các ván đã chơi (số đồng xu → đồng ở lại): ' : ' Played so far (coins → the one that stays): ') + [...played].sort((a, b) => a[0] - b[0]).map(([k, v]) => `${k} → ${v}`).join(', ') + '.';
       if (played.size > 3 && played.size < 10) s += vi ? ' Ván tiếp theo bạn nói trước được không?' : ' Can you tell the next one before you play it?';
     } else if (gone.length) {
       s = vi ? `Đồng ${last} ra, còn lại ${left} đồng. Đếm tiếp từ đồng ${ring[at]}.` : `Coin ${last} goes, and ${left} are left. The count goes on at coin ${ring[at]}.`;
