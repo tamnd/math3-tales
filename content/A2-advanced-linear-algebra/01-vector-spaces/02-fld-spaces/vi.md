@@ -1,282 +1,190 @@
 ---
-title: Mười điều luật trong bóng tối
+title: Tám điều luật trên một cây đinh
+form: 2
+quote: "Tớ đã lắc thử, đã soi lên đèn, đã hỏi han tử tế. Chẳng thấy chỉ về hướng nào cả."
+by: "Oliver, nói về một công thức"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sâu dưới Thung lũng Cỗ Máy, Oliver và Alice đã hứa xếp lại một cái kho. Nếu trưa thứ Bảy mà xong thì mùa đông này sẽ có dầu, và hai anh em được ở lại với Số Tám, cỗ máy chưa ai từng nhìn thấy trọn vẹn. Họ đã biết những chiếc đồng hồ nào dùng để đếm được. Phần còn lại là một cái đống to và một ngọn đèn nhỏ. Hôm nay là thứ Ba, và Dunmirra cần ngọn đèn.
+Một bộ số, một công thức và một mặt số thì có điểm gì chung? Bước qua cửa kho, hai bạn thấy ngay ít nhất một thứ mà chúng dùng chung, đó là một cây đinh.
+
+Nhà kho không có cửa sổ. Ghế đẩu của ông Forsolk kê ngay trên ngưỡng cửa, nửa ngoài nửa trong, nên trong hay ngoài có việc ông cũng khỏi phải rời chỗ. Từ chỗ ông, ba dãy kệ chạy thẳng vào bóng tối. Kệ bên trái xếp những tờ phiếu, mỗi phiếu ghi hai con số. Kệ giữa xếp những công thức như $2+3x$ hay $1-3x+x^2$, dặn người ta phải làm gì với một số $x$, bất kể $x$ là số nào. Kệ bên phải cất các trạng thái của Số Tám. Đó là cỗ máy nằm dưới đáy Xưởng Tối: máy có tám mặt số, và mỗi nhịp của máy làm cả tám mặt số cùng đổi theo một quy luật cố định. Còn máy dùng để làm gì thì không ai biết.
+
+Ba kệ khác nhau đến thế thì phải có ba tấm thẻ hướng dẫn mới phải. Vậy mà trên tường chỉ có một cây đinh, treo đúng một tấm thẻ. Trên thẻ có tám dòng, đầu thẻ có ai đó ghi: *Dùng cho cả ba kệ.*
+
+![Hình 1. Bên trong nhà kho. Ba dãy kệ xếp ba loại đồ vật, và một tấm thẻ trên một cây đinh dùng cho tất cả.](figs/01-vi.svg)
+
+Oliver phản đối. Ở tập A1, những thứ đem cộng và kéo giãn được gọi là vector, mà vector là mũi tên, ai chẳng biết. Cậu lấy một công thức trên kệ xuống, lắc lắc, giơ lên đèn soi xem đầu nhọn ở đâu. Không thấy gì. "Vậy đây đâu phải vector," cậu nói, "tấm thẻ treo nhầm đinh rồi."
+
+Làm sao tám dòng chữ lại có thể đúng cùng lúc cho một tờ phiếu, một công thức và một cỗ máy?
+
+## Đến kệ thì làm gì?
+
+Giáo sư không hỏi những thứ kia là gì. Ông hỏi có thể làm gì với chúng. Theo lời ông Forsolk, ngày nào khách cũng chỉ đặt hai kiểu: "gộp hai thứ này lại" và "lấy thứ này gấp ba lên". Thế là Alice lấy ở mỗi kệ hai thứ rồi làm thử cả hai việc.
+
+| Kệ | Thứ nhất | Thứ hai | Gộp lại | Gấp đôi thứ nhất |
+|---|---|---|---|---|
+| Bộ số | $(1,2)$ | $(3,1)$ | $(4,3)$ | $(2,4)$ |
+| Công thức | $2+3x$ | $1-3x+x^2$ | $3+x^2$ | $4+6x$ |
+
+Với bộ số, ta cộng từng vị trí. Với công thức, ta cộng các số đứng một mình với nhau, rồi các lượng của $x$, rồi các lượng của $x^2$. Với các mặt số, cô lấy trạng thái mà mặt nào cũng chỉ 1, và trạng thái của Số Tám đúng một nhịp sau đó. Quy luật của một nhịp khá ngắn. Mặt 1 nhận số của mặt 2, mặt 2 nhận số của mặt 3, còn mặt 3 và mặt 4 về 0. Mặt 5 nhận số đối của mặt 6, mặt 6 nhận số của mặt 5. Mặt 7 nhận số đối của mặt 8, mặt 8 nhận số của mặt 7 trừ số của mặt 8. Hai trạng thái ấy cũng cộng được, cứ từng mặt số một.
+
+![Hình 2. Tám mặt số cùng chỉ 1, vẫn tám mặt số ấy sau một nhịp, và tổng của hai trạng thái, cộng từng mặt số một.](figs/02-vi.svg)
+
+Không việc nào ở đây cần tới một đầu nhọn. Chỉ cần một phép cộng và một phép kéo giãn, miễn là cả hai đều cư xử tử tế: cộng cái nào trước cũng được, kéo giãn trước hay sau khi cộng cũng thế. Thế nào là "tử tế" thì tấm thẻ đã ghi rõ.
+
+| | Điều luật | Nói theo kiểu nhà kho |
+|---|---|---|
+| 1 | $u+v=v+u$ | Lấy cái này trước hay cái kia trước đều được |
+| 2 | $(u+v)+w=u+(v+w)$ | Gói hai thứ nào trước cũng được |
+| 3 | $v+\mathbf 0=v$ | Có một thứ $\mathbf 0$ thêm vào mà như không |
+| 4 | $v+(-v)=\mathbf 0$ | Thứ gì cũng có một thứ đối lại, gộp vào là hết |
+| 5 | $a(u+v)=au+av$ | Kéo giãn cả gói, hay kéo giãn từng thứ trong gói, đều như nhau |
+| 6 | $(a+b)v=av+bv$ | Gấp hai thêm gấp ba là gấp năm |
+| 7 | $(ab)v=a(bv)$ | Gấp ba của gấp đôi là gấp sáu |
+| 8 | $1v=v$ | Nhân với 1 thì vẫn là thứ ấy |
+
+Ở đây $u$, $v$, $w$ là những thứ bất kỳ trên cùng một kệ, còn $a$ và $b$ là những số bất kỳ của một **trường**. Như ở truyện 1.1, trường là một tập hợp số trong đó chia được cho mọi số khác 0, chẳng hạn các số hữu tỉ, hay đồng hồ năm giờ.
+
+Một chiếc kệ có phép cộng và phép kéo giãn tuân theo đủ tám điều luật được gọi là một **không gian vector** trên trường ấy, còn những thứ nằm trên kệ gọi là **vector**. Từ này chỉ có nghĩa như vậy. Mũi tên là vector vì mũi tên cộng được và kéo giãn được theo các luật này, và cũng chính vì thế mà một công thức là vector. Trong sách, loại công thức này tên là **đa thức**. Oliver đặt công thức về chỗ cũ và chúc ngủ ngon.
+
+## Điều luật chẳng ai cần
+
+Đọc đến dòng cuối thì cậu bật cười. Nhân với 1 thì vẫn là thứ ấy! Viết một câu như thế mà cũng được trả công à?
+
+Giáo sư Abel không nói gì, chỉ xoay ngọn đèn đi một chút. Trong góc còn một chiếc kệ thứ tư, nhỏ xíu, không có thẻ. Trên kệ cũng xếp những phiếu ghi hai con số như kệ đầu tiên, và có ai đó đã chế cho kệ một cái máy kéo giãn. Máy nhân con số thứ nhất, còn con số thứ hai thì làm rơi tuột ra sau kệ:
+
+$$c\cdot(x,y)=(cx,\,0)$$
+
+![Hình 3. Chiếc kệ hỏng. Bảo máy gấp đôi (3, 2) thì máy trả về (6, 0). Ngay cả khi chỉ bảo nhân với 1, máy vẫn trả về (3, 0).](figs/03-vi.svg)
+
+"Kỳ cục thật, nhưng chắc không phạm luật nào," Oliver nói. Alice dò tấm thẻ từng dòng một. Bốn dòng đầu chỉ nói về phép cộng, mà phép cộng thì vẫn đâu ra đấy. Với những dòng còn lại, cô viết ra cả hai vế, lấy $u=(x,y)$ và $v=(s,t)$.
+
+| Điều | Vế trái | Vế phải | Có đúng không? |
+|---|---|---|---|
+| 5 | $a(u+v)=(ax+as,\,0)$ | $au+av=(ax+as,\,0)$ | đúng |
+| 6 | $(a+b)u=(ax+bx,\,0)$ | $au+bu=(ax+bx,\,0)$ | đúng |
+| 7 | $(ab)u=(abx,\,0)$ | $a(bu)=(abx,\,0)$ | đúng |
+| 8 | $1u=(x,\,0)$ | $u=(x,\,y)$ | chỉ khi $y=0$ |
+
+Vậy với cái máy này, bảy điều luật đều đúng, và chỉ điều thứ tám cho thấy máy làm mất một thứ.
+
+::: {.verse}
+**Điều luật thứ tám**
+
+| Thứ gì nhân một vẫn y,
+| Ai mà chẳng biết, viết chi thêm thừa.
+| Ba, hai nằm đó, nhìn chưa?
+| Nhân lên với một, hai vừa rơi ngay.
+| Bảy điều kia đứng khoanh tay,
+| Riêng điều thứ tám phơi bày lỗi ra.
 :::
 
-Sáu giờ sáng, ánh đèn đi theo lối hầm về phía máy bơm, và chẳng còn lại gì.
+## Những thứ rơi khỏi kệ
 
-Không giống ban đêm đâu. Ban đêm thì đợi một lúc là sẽ thấy cái cửa sổ. Ở đây Alice đợi một lúc, và kết quả là cô đã đợi một lúc.
+Còn một điều kiện nữa, giấu ngay trong chữ "kệ". Cộng hay kéo giãn xong, kết quả vẫn phải nằm trên chính chiếc kệ ấy.
 
-"Mọi người có đủ cả không?" cô hỏi.
+Oliver muốn dọn dẹp cho gọn, bèn xếp riêng lên một tấm ván mọi công thức có lũy thừa cao nhất đúng bằng $x^2$. Cậu để $x+x^2$ lên, để $1-x^2$ cạnh đó, rồi có khách tới mua gộp cả hai. Hai số hạng bình phương triệt tiêu nhau, còn lại $1+x$. Trong đó chẳng có $x^2$ nào, thế là rơi khỏi ván. Ngay cả $\mathbf 0$ cũng không có chỗ trên tấm ván này.
 
-"Anh nghĩ là đủ," tiếng Oliver đáp.
+![Hình 4. Giá trị của hai công thức có lũy thừa cao nhất là 2, và giá trị của tổng. Đồ thị của tổng là một đường thẳng, nên tổng phải nằm ở tấm ván khác.](figs/04-vi.svg)
 
-"Bác thì đủ," Forsolk nói. "Từ hồi mùa xuân."
+Tấm ván sẽ thành một không gian vector nếu ta xếp mọi công thức chỉ gồm $x^2$ và những lũy thừa thấp hơn. Một phần như thế của chiếc kệ lớn gọi là một **không gian con**. Ở đây không cần thử lại tám điều luật: những điều ấy đúng với mọi thứ trên kệ lớn, nên cũng đúng với những thứ trên tấm ván. Chỉ cần thử xem $\mathbf 0$ có ở đó không, và mọi tổng, mọi bội có còn nằm trên ván không. Nếu còn, ta nói tấm ván **đóng kín** đối với phép cộng và phép nhân với một số. Trên một tấm ván khác, cậu xếp mọi bộ hai số nguyên, và cho nhân với các số hữu tỉ. Ở đó một nửa của $(1,0)$ là $(\tfrac12,0)$, mà giữa các số nguyên thì không có chỗ cho bộ số này.
 
-"Thú vị thật đấy," giáo sư Abel nói, từ một chỗ mà lúc trước ông không đứng.
+## Trên những số nào?
 
-## Mềm, lạnh và tròn
+Trên cùng tấm thẻ có một dòng mà lúc đầu Alice không để ý: *Dùng các số:* rồi bỏ trống. Cô hỏi chỗ trống ấy có quan trọng không.
 
-Oliver đã nghĩ suốt đêm và đã có kế hoạch. Người ta có mười ngón tay. Sờ là biết ngay cái gì ra cái gì. Thế là cậu ngồi xuống mép đống, và suốt hai tiếng đồng hồ cậu đặt đồ mềm sang trái, đồ lạnh sang phải, đồ tròn ra sau lưng. Cậu làm nhanh thoăn thoắt, vừa làm vừa hát ư ử.
+Có chứ. Lấy các cặp số trên đồng hồ năm giờ, và cũng dùng năm số ấy để nhân. Có $5\cdot5=25$ cặp như thế, nên cả không gian nằm gọn trên một trang giấy. Những bội của $(1,2)$ là gì? Gấp ba là $(3,6)$, mà 6 trên đồng hồ này là 1, vậy là $(3,1)$.
 
-"Anh được gì rồi?" Alice hỏi.
+![Hình 5. Mọi bội của (1, 2). Bên trái, nhân với các số từ 0 đến 4 của đồng hồ, ta được năm điểm trong một mặt phẳng chỉ có 25 điểm. Bên phải, nhân với 0, 1, 2 và 3 theo cách thông thường, các điểm nằm trên một đường thẳng.](figs/05-vi.svg)
 
-"Ba cái kệ rất ra trò," Oliver nói. "Kệ mềm sắp đầy rồi."
+Trên $\mathbb F_5$, cặp số $(3,1)$ là một bội của $(1,2)$. Trên trường số hữu tỉ thì không. Vẫn tờ phiếu ấy, nhưng những số được phép dùng để nhân đã khác, nên không gian cũng khác. Vì vậy không ai nói "không gian vector các bộ số" mà không nói trên trường nào, và ông Forsolk không phát thứ gì khi chỗ trống chưa được điền. Phép khử, cách giải hệ phương trình ở A1, chỉ cần bốn phép tính, nên trên trường nào cũng dùng được.
 
-Cô lần tay dọc theo kệ. Có một cái bao, một chiếc găng, nửa ổ bánh mì, một cái khăn của bác Forsolk, rồi đến một thứ vừa mềm vừa ấm, và nó cắn cô.
+## Vì sao tám điều luật đáng được treo lên
 
-"Đấy là Euclid," Alice nói.
+Giả sử ta chứng minh được một điều mà chỉ dùng tám dòng này, ngoài ra không dùng gì khác. Thế là chứng minh một lần mà dùng cho mọi kệ, kể cả những kệ chưa ai đóng. Alice thử luôn. Có phải 0 nhân với thứ gì cũng ra $\mathbf 0$?
 
-Trên kệ lạnh có một tay bơm, một tấm đồng, và cái mũi của Euclid, vì con mèo đã dời nhà. Trên kệ tròn cô tìm thấy một cái rây, một chiếc đồng hồ và cái mũ của bác Forsolk. Tờ khai nằm trong túi cô. Cô không đọc được nó, nhưng cô đã thuộc lòng, và trong đó không có lấy một chữ nào nói về lạnh.
+$$0v=(0+0)v=0v+0v$$
 
-"Người chở dầu có hỏi nó *là* cái gì đâu," cô nói. "Người ta hỏi trên kệ có đúng mười điều luật không. Mà luật thì nói về cộng và về kéo dài ra. Vậy cái kệ không phải để cho những thứ giống nhau. Nó để cho những thứ *ghép được với nhau*."
+Đây là điều 6. Cộng thứ đối lại của $0v$ vào cả hai vế, ta còn $\mathbf 0=0v$. Với bộ số thì nhìn qua cũng thấy. Nhưng bây giờ điều này đúng cả với công thức, cả với mặt số của Số Tám. Cũng theo cách ấy, $v+(-1)v=(1-1)v=0v=\mathbf 0$, nên $(-1)v$ là một thứ đối lại của $v$. Ở đây phải nhờ tới điều 8, vì chính điều ấy cho phép viết $v$ thành $1v$. Mà thứ đối lại thì chỉ có một. Nếu $v+w=\mathbf 0$ và $v+w'=\mathbf 0$ thì $w=w+(v+w')=(w+v)+w'=w'$. Vậy $(-1)v=-v$.
 
-Một lúc im lặng. Rồi nghe thấy có người lấy một món từ trên kệ xuống, rồi món thứ hai, rồi rất nhiều món.
+![Hình 6. Chứng minh chỉ dùng tám điều luật thì làm một lần, và chiếc kệ nào tuân theo tám điều luật cũng được dùng.](figs/06-vi.svg)
 
-![Hình 1. Ba cái kệ sáng thứ Ba, đúng như không ai nhìn thấy chúng: mềm, lạnh và tròn. Có một thứ nằm trên cả hai kệ.](figs/2-heaps.svg)
+Bởi vậy người ta tìm xem tấm thẻ này còn treo được ở những kệ nào nữa.
 
-## Bốn câu hỏi cho một cái hộp
+| Thứ gì | Tổng | Bội | Trường |
+|---|---|---|---|
+| Âm thanh, tức là áp suất không khí theo thời gian | hai âm cùng vang lên | vẫn âm ấy, to hơn hay nhỏ hơn | số thực |
+| Trạng thái của Số Tám | cộng từng mặt số | mọi mặt số nhân với cùng một số | số hữu tỉ |
+| Nghiệm của $x+y+z=0$ | vẫn là nghiệm | vẫn là nghiệm | trường nào cũng được |
+| Bộ gồm các số 0 và 1 trên đồng hồ hai giờ | ở mỗi vị trí, $1+1=0$ | chỉ nhân với 0 và 1 | $\mathbb F_2$, gồm hai số 0 và 1 của đồng hồ ấy |
 
-Ăn sáng xong, họ làm cách khác. Trong đống có những cái hộp, và mỗi hộp đựng một loại đồ. Một người đặt hộp lên đùi, những người kia hỏi.
+Bàn trộn âm thanh chạy được là nhờ dòng đầu tiên. Không khí tự cộng hai âm thanh lại với nhau, và mọi điều đã chứng minh cho vector đều dùng được cho âm nhạc.
 
-"Ghép hai cái lại. Có ra một cái cùng loại không?"
+## Con đường đã đi
 
-"Có cái nào ghép vào mà chẳng làm thay đổi gì không?"
+![Hình 7. Con đường của truyện này. Hai phép thử ở giữa là hai phép thử mà Oliver và Alice đã phải dùng tới.](figs/07-vi.svg)
 
-"Cái nào cũng có cái đối chứ, để hai cái ghép lại thành cái không làm thay đổi gì ấy?"
+::: {.verse}
+**Vector là gì?**
 
-"Lấy một cái ba lần, hay lấy nửa cái, thì cái đó có trong hộp không?"
+| Không cần có đầu nhọn,
+| Chẳng cần chỉ về đâu.
+| Miễn cộng và co giãn
+| Đúng tám luật từng câu.
+|
+| Bộ số hay công thức,
+| Tiếng đàn hay tiếng chim,
+| Tám điều luật đều thuận,
+| Vector đấy, khỏi tìm.
+:::
 
-Cuốn sách của bà Linnet có mười điều luật, và sáu điều còn lại nói về thứ tự và dấu ngoặc. Họ cũng hỏi cả sáu điều ấy. Nhưng hộp nào rơi khỏi kệ thì đều rơi ở một trong bốn câu này.
-
-Rơi đầu tiên là mấy bao bột. "Bột với bột thành bột," Oliver nói. "Bao rỗng thì chẳng làm thay đổi gì. Còn cái đối..." Cậu nghĩ. "Cho cái gì vào một bao bột để không còn gì nữa nhỉ?"
-
-"Chuột," Forsolk nói.
-
-Đó là câu trả lời hay nhất, nhưng trong hộp không có. Bột được đưa xuống bếp.
-
-Tiếp đến là mấy cái rây. Để hai cái rây chồng lên nhau thì chỉ thứ gì lọt được cái mau hơn mới rơi xuống. Vậy hai cái rây lại là một cái rây. Có một cái lỗ to bằng nắm tay, và nó chẳng làm thay đổi gì. "Giống cái bao rỗng," Oliver nói. "Giờ đến cái đối của một cái rây mau. Một cái rây nhả ra những gì cái kia đã giữ." Cậu bật cười. Rây cũng xuống bếp nốt.
-
-Nhưng những thanh sắt thì ở lại. Người ta đặt chúng nối nhau, thanh tiến thanh lùi, mà tiến với lùi thì bằng không. Những tấm đồng ở lại, trên mỗi tấm có sáu con số, lấy ngón tay sờ được. Những tấm thẻ công thức có đục lỗ cũng ở lại. Những bảng ba công tắc thì hơi rắc rối.
-
-"Lấy nó ba lần đi," Alice nói.
-
-Oliver bấm các công tắc, bấm nữa, rồi bấm nữa. "Ba lần thì y như một lần," cậu nói.
-
-"Còn nửa lần?"
-
-Cậu thử bấm một nửa. "Nó không chịu."
-
-"Vậy là nó đếm bằng đồng hồ hai giờ," Alice nói. "Trên đồng hồ ấy làm gì có một nửa. Chỉ được kéo một thứ bằng những con số của chính cái kệ đó. Vì thế người ta mới hỏi con số *trước tiên*." Nghe giọng thì biết cô rất hài lòng về người chở dầu.
-
-Lại có một cái máy kéo dài thanh sắt. Cho thanh sắt vào, vặn một con số, thanh sắt đi ra dài gấp bấy nhiêu lần. Đáng lẽ là thế. Nhưng vặn số nào thì thứ đi ra cũng là một thanh sắt chẳng dài tí nào. Giáo sư đặt nó lên đùi, thử lần lượt từng điều luật, và mỗi lúc một vui hơn. "Nó giữ đúng chín điều," ông nói. "Dấu ngoặc cũng không làm khó được nó. Nó chỉ không biết rằng một lần một vật thì là chính vật ấy. Hiếm khi ông gặp ai chẳng làm gì cả mà lại lễ phép đến thế."
-
-Cái máy cũng phải ra ngoài. Đến mười một giờ thì họ có bốn cái kệ. Oliver đóng kệ bằng cách sờ, và nếu có cái nào xiêu thì đến sáu giờ mới có người biết.
-
-## Hai và ba
-
-Hộp thứ năm nặng trịch, và nó thuộc về Oliver.
-
-"Bánh răng," cậu nói. "Cái nào cũng có một cái khung nhỏ. Quay bên này thì bên kia quay." Cậu sờ dọc vành cái thứ nhất và thấy một con số dập vào đồng. "Hai. Mình quay một vòng, nó quay hai vòng." Còn những cái khác mang số ba, số năm, số sáu, có cả một phần hai và một phần ba. Lại có thể cắm đuôi cái này vào đầu cái kia, kêu đánh cách.
-
-"Hai với hai," Oliver nói, rồi cậu cắm lại và quay tay quay một vòng. Ở đầu kia cậu đặt ngón tay lên trục mà đếm. "Bốn! Tốt. Cái hộp này tử tế."
-
-Cậu lấy cái hai và cái ba.
-
-Cậu quay một vòng và đếm. Cậu làm lại, chậm hơn. "Sáu," cậu nói.
-
-"Trong đó không có cái năm à?" Alice hỏi.
-
-"Có chứ. Đây này. Nhưng hai với ba không ra nó. Ra *sáu*." Từ hôm gặp chiếc đồng hồ có sáu bằng một, cậu đã nhẫn nhịn được nhiều chuyện. Nhưng bánh răng là một vật thật thà, trên mình có ghi số hẳn hoi. "Mà trong này cũng chẳng có số không. Anh sờ hết rồi. Một cái hộp không biết cộng hai với ba, lại không có số không! Đấy không phải là kệ, đấy là nhầm lẫn." Và cậu lấy chân đẩy cái hộp một cái.
-
-Nền kho bằng sắt, rất trơn. Họ nghe cái hộp trượt ra khỏi cửa. Họ nghe nó trượt rất lâu. Cuối cùng, ở tít đằng xa, có một tiếng *keng* nho nhỏ.
-
-"Tiếng gì thế?" Alice hỏi.
-
-"Tiếng hết chuyện," Oliver nói.
-
-Nhưng cậu có đúng không? Bạn hãy đem bốn câu hỏi ra hỏi bánh răng, từng câu một. Bạn có tìm được câu nào làm chúng rơi khỏi kệ không?
-
-## Một thứ chẳng làm gì
-
-Muốn đưa đồ lên kệ cao thì có một cái tời: một tay quay, một trục cuốn dây, và ở giữa có một cái khe để lắp bánh răng. Oliver móc một cái thùng vào. Cậu đã cởi giày, vì bàn chân rành về nền nhà, và đến bước thứ ba cậu giẫm phải một thứ rồi thốt ra một từ của dân bến cảng.
-
-Đó là một cái bánh răng. Chắc nó văng ra khỏi hộp. "Thôi, ít ra cũng còn được việc," cậu nói. Cậu ấn nó vào khe và nắm lấy tay quay. May ra nó là cái năm, thế thì cái thùng sẽ bay vèo lên.
-
-Cậu quay một vòng. Trục cuốn quay một vòng.
-
-Cậu quay ba vòng, trục cuốn quay ba vòng. Cái thùng thong thả đi lên. Y hệt như trong khe chẳng có cái bánh răng nào.
-
-"Đồ vô tích sự," Oliver nói. "Nó *chẳng làm gì cả!*"
-
-Rồi im lặng đến mức nghe được tiếng nước nhỏ vào cái bình dưới thang máy.
-
-"Anh Oliver?" Alice hỏi.
-
-"Nó chẳng làm gì cả," Oliver nói, bằng một giọng khác hẳn. "Nó không làm thay đổi gì. Anh đã hỏi mấy cái rây đúng câu ấy! *Cái nào không làm thay đổi gì?* Cắm cái này vào cái hai thì được cái hai. Cắm vào cái ba thì được cái ba." Cậu rút nó ra khỏi khe và sờ dọc vành. "Mà trên nó ghi số *một*. Anh cứ đi tìm cái ghi số không. Anh nhìn con số, mà không hỏi nó làm gì."
-
-"Anh nhìn bằng ngón tay," Alice nói.
-
-"Hai với ba *là* sáu, trong cái hộp ấy. Sao lại không? Có điều luật nào bảo hai với ba phải là năm đâu. Luật chỉ bảo ghép lại phải ra một cái trong hộp. Thì đúng thế còn gì." Cậu đi đi lại lại, và nghe tiếng những thứ cậu giẫm phải thì biết. "Còn cái đối của cái hai. Hai cái ghép lại phải thành cái một. Quay nhanh gấp đôi, rồi quay chậm đi một nửa."
-
-"Cái một phần hai," Alice nói.
-
-"Cái một phần hai! Nó nằm sẵn trong hộp, thế mà anh chẳng thèm thắc mắc nó ở đấy làm gì. Cái một phần ba là cái đối của cái ba. Còn ba lần cái hai là hai với hai với hai." Cậu đếm trên ngón chân. "Tám! *Trông* chẳng giống ba lần cái hai chút nào. Nhưng nó đúng là thế."
-
-$$2 \oplus 3 = 2 \cdot 3 = 6, \qquad 2 \oplus \tfrac12 = 1, \qquad 3 \odot 2 = 2 \cdot 2 \cdot 2 = 8.$$
-
-![Hình 2. Phép cộng của bánh răng. Hai với ba thành sáu. Hai với một phần hai thành một, và một là cái bánh răng chẳng làm gì. Oliver khoanh tròn dấu cộng để không ai nhầm với dấu cộng thường ngày.](figs/2-gears.svg)
-
-"Còn một nửa của cái hai?" Alice hỏi. "Tức là cái bánh răng mà lấy hai lần thì thành cái hai."
-
-Không ai nói gì. Một phẩy năm thì quá, vì 1,5 nhân 1,5 là 2,25.
-
-"Trong hộp ấy có hai cái chóp dài với một sợi dây đai," Forsolk nói từ chỗ của mình. "Đẩy dây đai đi thì nó cho ra mọi thứ ở giữa. Ông bác của bác hay dùng nó những lúc phân vân."
-
-"Vậy là đúng cả mười điều," Oliver nói. "Nó là một trong những cái hộp tốt nhất của mình." Rồi một lát sau cậu hỏi: "Thế nó đâu rồi?"
-
-## Tám thứ trên tường
-
-Cậu đi một mình, vì đó là cái chân của cậu.
-
-Đi tìm một cái hộp do chính mình đá đi trong bóng tối là một việc kỳ cục. Cậu men theo tường bằng tay phải và lê từng bước. Sắt lạnh ngắt. Có một cái ống, rồi một cái khung cửa, rồi rất lâu chẳng có gì. Rồi dưới tay cậu là kính.
-
-Mặt kính tròn, to bằng cái đĩa. Cậu biết mình đang ở đâu.
-
-Hôm qua thì cậu sẽ nói là cậu đã thấy Số Tám, mỗi lần ba phần tám. Bây giờ cậu thấy nó rõ hơn. Sau mặt kính thứ nhất là mặt kính thứ hai, và tất cả đứng thành một hàng, cao bằng nhau, sát cạnh nhau. Quanh mỗi mặt có một vòng khắc những vạch nhỏ. Cậu lấy móng tay mà đếm. Cứ mười vạch lại có một vạch dài, và giữa hai vạch lại có mười vạch nữa, mảnh hơn nhiều. Đã có người muốn biết điều này chính xác đến phần trăm. Phía dưới hàng mặt số cậu tìm thấy một cái bánh xe to bằng bánh xe bò, có má phanh ép vào, ép rất chặt. Rồi đến một cái tay quay.
-
-Cái tay quay nhỏ, cán bằng gỗ, gỗ đã mòn. Người ta làm nó cho một vòng quay và một bàn tay. Cậu nắm lấy, và nó vừa khít.
-
-Cậu không quay. Cậu chỉ đứng đó một lúc, như đứng bên giường một người đang ngủ.
-
-"Một nhịp," có tiếng nói sau lưng cậu. "Nó dùng để làm thế. Quay một vòng là một nhịp."
-
-Đó là Dunmirra. Cậu không nghe thấy bà đến, và cũng chẳng thấy đèn đâu. Đèn ở tay kia của bà, và nó tắt.
-
-"Để đỡ tốn dầu," bà nói. "Cháu tìm gì?"
-
-"Một cái hộp ạ," Oliver nói.
-
-"Nó ở cạnh chân cháu ấy," Dunmirra nói. "Nó va vào Số Tám lúc mười một giờ mười. Tôi nghe tiếng Số Tám kêu." Bà đặt hai ngón tay lên lớp vỏ sắt, như xin lỗi thay cho cậu. Rồi bà cúi xuống trong bóng tối và đưa cậu cái hộp, mà chẳng cần phải lần tìm.
-
-![Hình 3. Những gì ở dưới tay Oliver: tám mặt số thành một hàng, cái bánh xe có phanh, và tay quay cho một nhịp. Cái hộp nằm dưới chân tường.](figs/2-wall.svg)
-
-## Sáu giờ
-
-Đến sáu giờ thì lại có ánh sáng. Nó vào qua cửa, rộng ba bước, và chói đến mức ai cũng phải nhắm mắt.
-
-Rồi họ nhìn xem mình đã làm được gì. Đó là một cái đống có cắm mấy tấm ván. Một cái kệ xiêu đến nỗi đồ trên đó đã dọn hết về ở một đầu. Nhưng đó là năm cái kệ. Kệ thứ nhất có thanh sắt, kệ thứ hai có tấm đồng. Kệ thứ ba có những tấm công thức với lọ của chúng, kệ thứ tư có bảng công tắc, còn kệ thứ năm có bánh răng. Có đèn thì nhìn qua cũng biết chúng chẳng liên quan gì đến nhau.
-
-"Vậy mà cái nào cũng làm y như nhau," Alice nói. Cô thấy điều đó đẹp hơn mức cô muốn nói ra.
-
-Dunmirra cầm đèn đi dọc các kệ và chạm tay vào từng cái. Đến kệ thứ năm thì bà dừng lại. "Bánh răng," bà nói. "Hai với ba là sáu. Tốt." Bà nói câu ấy như người khác nói rằng trời tạnh rồi.
-
-"Trong sách của bà Linnet có một câu đố về người đổi tiền," giáo sư Abel nói. "Ông ta cũng cộng theo kiểu ấy."
-
-"Câu đó cháu bỏ qua ạ," Oliver nói.
-
-"Ông biết," giáo sư nói.
-
-Forsolk kê tờ khai lên mũ và viết *có*, rồi *có*, rồi *có*, tất cả năm lần, sau câu hỏi về mười điều luật. Alice đã cầm đèn đi xem mấy cái lọ. Chúng đứng thành hàng trước những tấm công thức, cái nào cũng có nhãn. Nhãn cái đầu tiên ghi 1, cái thứ hai ghi *x*. Rồi đến *x* có số 2 nhỏ, rồi *x* có số 3 nhỏ. Cô đi ba bước, ánh sáng đi theo, và hàng lọ vẫn còn. Cô đi thêm ba bước nữa.
-
-"Bác Forsolk ơi," cô gọi, "kệ này hết ở đâu ạ?"
-
-"Bác chịu," Forsolk nói. "Bác đứng đây."
+Alice treo tấm thẻ lại lên đinh. Rồi cô đi dọc theo kệ công thức, một tay lần trên mặt gỗ. Sau $x^2$ là $x^3$, sau $x^{40}$ là $x^{41}$. Cô đi một lúc lâu mà kệ vẫn chưa hết. Dưới sàn đặt chiếc giỏ cho khách, và là một chiếc giỏ nhỏ. Kệ thì dài vô tận, giỏ thì chỉ đựng được chừng ấy, vậy lấy đồ kiểu gì đây?
 
 ## Bí mật toán học
 
-Một **không gian vector** trên trường $F$ là một tập hợp những thứ cộng được với nhau và nhân được với các số của $F$, sao cho mười điều luật đều đúng. Luật không nói những thứ ấy là gì. Luật cũng không nói dấu cộng trông ra sao hay số không tên là gì. Luật chỉ hỏi tất cả những cái đó cư xử thế nào.
+> Cho $F$ là một trường. Một **không gian vector trên trường $F$** là một tập hợp $V$, trong đó với mọi $u,v$ thuộc $V$ có tổng $u+v$ thuộc $V$, và với mọi $a$ thuộc $F$, mọi $v$ thuộc $V$ có bội $av$ thuộc $V$, sao cho với mọi $u,v,w$ thuộc $V$ và mọi $a,b$ thuộc $F$:
+>
+> 1. $u+v=v+u$
+> 2. $(u+v)+w=u+(v+w)$
+> 3. có một phần tử $\mathbf 0$ thuộc $V$ sao cho $v+\mathbf 0=v$ với mọi $v$
+> 4. với mỗi $v$ có một phần tử $-v$ thuộc $V$ sao cho $v+(-v)=\mathbf 0$
+> 5. $a(u+v)=au+av$
+> 6. $(a+b)v=av+bv$
+> 7. $(ab)v=a(bv)$
+> 8. $1v=v$
+>
+> Các phần tử của $V$ gọi là **vector**, các phần tử của $F$ gọi là **vô hướng**.
+>
+> **Hệ quả:** trong mọi không gian vector, $0v=\mathbf 0$ và $(-1)v=-v$.
+>
+> **Không gian con:** một phần $W$ của $V$, với cùng phép cộng và cùng phép nhân, là một không gian vector khi và chỉ khi $\mathbf 0$ thuộc $W$ và mọi tổng $u+v$, mọi bội $av$ của các phần tử thuộc $W$ lại thuộc $W$.
+>
+> **Ví dụ:** $F^n$, tập hợp các bộ gồm $n$ số của $F$, và $F[x]$, tập hợp các đa thức của $x$ có hệ số thuộc $F$. Một đa thức chính là bộ các hệ số của đa thức ấy.
 
-Với dãy số, bảng số và đa thức thì người ta cộng từng chỗ một, và số không trông ra số không. Bánh răng là một ví dụ mà nó không trông như thế. Ở đây các vật là mọi số dương $g$, trường là $\mathbb{R}$, và
+Cách đọc các ký hiệu: $u,v,w$ là vector, $a,b$ là số. Số $0$ và vector $\mathbf 0$ là hai thứ khác nhau, và trong $0v=\mathbf 0$ có mặt cả hai. Ở điều 6, dấu cộng bên trái cộng hai số, dấu cộng bên phải cộng hai vector. Dấu ngoặc vuông trong $F[x]$ cho biết $x$ là một ký hiệu để tính toán.
 
-$$g \oplus h = g \cdot h, \qquad c \odot g = g^c.$$
+## Sổ tay của Alice
 
-Cái không làm gì là 1. Cái đối của $g$ là $\tfrac1g$. Còn hai điều luật cuối, đọc trong danh sách của bà Linnet thì rất chán, lại chính là các quy tắc về lũy thừa mà ta học ở trường:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không gian vector | Một tấm thẻ trên một cây đinh | Chứng minh một lần cho bộ số, công thức, âm thanh và mặt số |
+| Vector | Thứ nằm trên một chiếc kệ như thế, có đầu nhọn hay không cũng được | Để cộng và kéo giãn |
+| Điều 8 | Cái máy làm rơi số 2 | Một điều luật nghe như đùa vẫn có thể cần thiết |
+| Đóng kín | Tổng rơi khỏi tấm ván | Phép thử đầu tiên cho mỗi chiếc kệ mới |
+| Trên trường $F$ | Chỗ trống ở đầu tấm thẻ | Nói rõ được nhân với những số nào |
 
-$$(g h)^c = g^c h^c, \qquad g^{a+b} = g^a \cdot g^b.$$
+## Thử nghĩ xem
 
-Trường là một phần của không gian. Các bảng công tắc là một không gian trên $\mathbb{F}_2$, và ở đó người ta chỉ lấy một vật không lần hoặc một lần. Các thanh sắt là một không gian trên các phân số, nếu ta chỉ kéo chúng bằng phân số. Đến truyện cuối chương, cùng một cái kệ sẽ được đếm bằng hai thứ số, và hai lần đếm sẽ không ra cùng một cỡ.
+1. Một cái máy khác thì giữ lại số thứ hai: $c\cdot(x,y)=(cx,y)$. Điều luật nào bắt được máy này?
+2. Trên đồng hồ hai giờ, công thức $x+x^2$ cho giá trị nào khi $x=0$ và khi $x=1$? Đó có phải là công thức $\mathbf 0$ không?
+3. Hãy giải hệ $x+2y=1$ và $2x+y=1$ trên đồng hồ năm giờ.
 
-::: verse
-| Chẳng cần hỏi họ hỏi tên,
-| gộp hai món lại có nên món nào?
-| Ai thêm mà chẳng làm sao,
-| ai đưa món đã đi vào trở ra?
-| Đáp xuôi, mời tới kệ nhà,
-| đáp sai, về lại đống mà nằm chung.
-
-*Làm trong bóng tối, từ chín giờ đến mười một giờ. Không ai còn nhớ câu nào của ai.*
+::: {.answers}
+**Lời giải.** 1. Điều 6. Với $a=b=1$, vế trái là $2(x,y)=(2x,y)$, vế phải là $(x,y)+(x,y)=(2x,2y)$. Hai vế khác nhau khi $y$ khác 0. Các điều 5, 7 và 8 vẫn đúng. 2. Ta được $0+0=0$ và $1+1=0$. Mọi giá trị đều là 0, nhưng công thức này không phải $\mathbf 0$, vì công thức ghi "một $x$ và một $x^2$". Trên kệ xếp công thức chứ không xếp giá trị. Trên trường số hữu tỉ, ta không bao giờ gặp sự khác nhau này. Có vô hạn số hữu tỉ, mà công thức nào khác $\mathbf 0$ cũng chỉ cho giá trị 0 với hữu hạn số $x$. (Nửa sau này ở đây ta tạm tin.) 3. Lấy phương trình thứ hai trừ hai lần phương trình thứ nhất: $-3y=-1$, tức là $3y=1$. Nghịch đảo của 3 là 2, nên $y=2$ và $x=1-4=-3=2$. Thử lại: $2+4=6$ và $4+2=6$, cả hai đều là 1.
 :::
 
-## Thử tại nhà: cờ ca-rô chín ô không bao giờ hòa
+## Ghi chú lịch sử
 
-Bạn biết trò chín ô vuông, ai được ba dấu thẳng hàng thì thắng. Người chơi giỏi thì lần nào cũng hòa. Vậy hãy đánh số các cột 0, 1, 2 và các hàng 0, 1, 2, rồi coi cái bảng là một không gian đếm bằng đồng hồ ba giờ. Sau hai là đến không. Thế nên đường nào đi ra khỏi mép phải thì lại đi vào từ mép trái.
+**Tấm thẻ của Peano.** Bảng luật đầu tiên thuộc loại này nằm trong cuốn "Calcolo geometrico" của Giuseppe Peano, in ở Torino năm 1888. Trong đó có luật $a+b=b+a$, có luật nói rằng một số nhân được phân phối vào tổng, và có cả luật $1a=a$. Peano kể tên những người đi trước mà ông học theo: Leibniz, Möbius, Grassmann và Hamilton. Ông cũng biết rằng các đa thức tuân theo những luật ấy. Suốt nhiều năm cuốn sách ít được ai để ý. Trong thập niên 1890, Salvatore Pincherle nghiên cứu các toán tử trên những không gian vô tận, nhưng không dựa vào Peano. Đến luận án năm 1920, Stefan Banach lại đặt những luật như vậy lên đầu, vì ông cần chúng cho các không gian gồm những hàm số.
 
-![Hình 4. Tất cả mười hai đường của cái bảng: ba đường ngang, ba đường dọc, và mỗi hướng chéo ba đường. Mỗi đường một màu. Có bốn đường trông như bị gãy, nhưng với đồng hồ ba giờ thì chẳng có gì khác.](figs/2-lines.svg)
-
-Bây giờ có mười hai đường chứ không phải tám, và ô nào cũng có bốn đường đi qua. Bạn cứ chơi theo luật cũ, nhưng tính cả mười hai đường. Sẽ không bao giờ hòa nữa, dù cả hai chơi giỏi đến đâu. Khi bảng đầy thì một người có năm dấu, mà trên bảng này không ai đặt nổi năm dấu mà tránh được ba dấu thẳng hàng.
-
-::: {.play #strange-sums}
-![](figs/play-still.svg)
-
-**Cái nào chẳng làm gì?** Bác Forsolk còn năm cái hộp nữa, và trời thì tối. Mỗi hộp có một kiểu cộng riêng. Hãy ghép hai thứ lại rồi sờ xem ra cái gì. Sau đó nói xem cái nào không làm thay đổi gì, và cái nào là cái đối của cái được đánh dấu. Có một hộp không có cái đối, và hộp ấy phải xuống bếp. *Trên giấy: một người nghĩ ra một kiểu cộng cho các số từ 1 đến 9, người kia hỏi các tổng.*
-:::
-
-## Câu đố
-
-1. Trong hộp bánh răng, hai lần cái 3 là cái nào, và trừ một lần cái 5 là cái nào?
-2. Có người dán nhầm nhãn trên một cái kệ, và nhãn nào cũng lớn hơn 3 đơn vị. Vì thế hai thứ mang nhãn 5 và 6 ghép lại thành thứ mang nhãn 8. Cái không làm gì mang nhãn nào? Cái đối của 5 mang nhãn nào?
-3. Bạn hãy lấy một cái bảng chín ô và viết vào mỗi ô một số của đồng hồ ba giờ. Người ta cộng hai bảng theo từng ô. Trên kệ này có bao nhiêu bảng? Bảng nào là cái không làm gì? Và ba lần một bảng là gì?
-
-::: answers
-**1.** Hai lần cái 3 là 3 · 3 = 9. Trừ một lần cái 5 là cái một phần năm, tức cái đối của nó. **2.** Thật ra hai thứ ấy là 2 và 3, cộng lại là 5, nên nhãn là 8. Cái không làm gì là 0, nên nhãn của nó là 3. Cái đối của 5 thật ra là −2, nên nhãn là 1. Thử lại: 5 với 1 thành 5 + 1 − 3 = 3. **3.** Mỗi ô có 3 cách chọn, mà có chín ô, nên có 3⁹ = 19.683 bảng. Cái không làm gì là bảng có chín số không. Ba lần một bảng bất kỳ cũng là bảng ấy, vì trên đồng hồ này ba là không.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bánh răng thật có số răng nguyên, nên con số của nó bao giờ cũng là phân số. Cái bánh răng mà lấy hai lần thì thành cái hai phải mang một số không phải là phân số. Vì thế Forsolk mới cần hai cái chóp, và chúng phải dài vô tận thì mới cho ra được mọi thứ, từ rất chậm đến rất nhanh. Nếu chỉ có bánh răng thì một nửa của cái hai không có trong hộp.
-
-Và bốn câu hỏi thì chưa phải là mười. Oliver và Alice đã hỏi cả sáu câu kia, nhưng truyện không kể, vì trời tối và việc ấy mất đến mười một giờ.
-
-## Trên bến tàu
-
-Trên ghế dài trước cửa thang máy có bốn cái đĩa, và hôm nay nhìn được trong đĩa có gì. Bàn chân Oliver có một miếng băng. Dunmirra đã dán nó mà không nói một lời. Dưới miếng băng là một vết nhỏ có hình số một.
-
-"Biết thế này cũng hay," cậu nói. "Anh tìm số không khắp nơi, hóa ra anh đang giẫm lên nó."
-
-"Ngày mai," Alice nói, "em sẽ đi tìm chỗ hết của cái kệ ấy."
-
-Từ trong kho vọng ra một tiếng ho khẽ. Đó là kiểu ho của một người lịch sự muốn nói rằng ông bác của mình cũng thử việc ấy rồi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện đã xảy ra thế nào · Một cuối tuần mất toi**
-
-Năm 1947, nhà toán học Richard Hamming làm việc ở Bell Labs, nước Mỹ. Máy tính ở đó chạy suốt cuối tuần, lúc không có ai trông. Một sáng thứ Hai ông đến và thấy rằng một lỗi từ rất sớm đã làm hỏng mọi thứ phía sau. Nếu máy nhận ra được là có lỗi, ông tự hỏi, thì sao nó không tìm được luôn chỗ lỗi mà sửa? Câu trả lời của ông được in vào tháng 4 năm 1950. Người ta thêm vào bản tin vài con số không và một, mỗi con canh chừng một phần bản tin. Các bản tin tốt khi ấy cũng thành một cái kệ như kệ bảng công tắc: cộng hai bản tin tốt thì lại được một bản tin tốt.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Richard Wesley Hamming", MacTutor, Đại học St Andrews.*
-:::
-
-::: card
-**Có thật đấy · Tám mươi mốt lá bài**
-
-Trò chơi Set có 81 lá bài. Trên mỗi lá có những hình vẽ với bốn đặc điểm, và mỗi đặc điểm có ba giá trị. Người chơi tìm ba lá mà ở đặc điểm nào cũng giống hệt nhau cả ba hoặc khác nhau cả ba. Đó chính là các đường thẳng của một không gian gồm những bộ bốn số trên đồng hồ ba giờ. Có thể bày ra nhiều nhất bao nhiêu lá mà không có đường nào như thế? Đáp số là 20, và Giuseppe Pellegrino đã chứng minh điều đó năm 1971, ba năm trước khi trò chơi ra đời. Với nhiều đặc điểm hơn thì câu hỏi khó suốt một thời gian dài. Tháng 5 năm 2016 có một ý tưởng mới, và nhờ nó mà có một chứng minh dài ba trang rằng tỉ lệ những lá bày được như thế nhỏ dần đi rất nhanh.
-
-*Nguồn: Erica Klarreich, "Simple Set Game Proof Stuns Mathematicians", Quanta Magazine, ngày 31 tháng 5 năm 2016.*
-:::
-
-::: links
-**Truyện sau:** 1.3, *Kệ dài vô tận, giỏ nhỏ xíu*, ở đó phòng máy bơm đặt hàng mỗi thứ một ít.
-
-**Quay lại:** A1 4.1, *Những điều luật của một thế giới*. Ở đó có danh sách mười điều luật, còn người đổi tiền ở trong câu đố thứ ba.
-
-**Bưu thiếp từ ga N2** (Giải tích nhiều biến): *"Gửi cháu Alice, trên này điểm nào của ngọn núi cũng có một mũi tên chỉ đường lên. Cộng được hai ngọn núi, và khi ấy thì cộng các mũi tên. Thế một vùng đất bằng phẳng thì cộng thế nào? Edmund & Sons, chi nhánh Miền Núi."*
-
-**Trong Math3 Handbook:** A2, mục 1.2, lời cảnh báo `pit:fld-polynomial-function`, thuật toán `alg:fld-rref`, các ví dụ `ex:fld-system-f5` và `ex:fld-rank-depends`, và hình `fig:fld-finite-plane-lines`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Abstract linear spaces", MacTutor, University of St Andrews.*
