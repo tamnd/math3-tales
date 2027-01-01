@@ -7,7 +7,7 @@ from sums import FOUR, LADY, MAN, SEVEN, good, pairs, saucers
 THIRD = '#f6d9bd'
 TEXT = {
     'en': dict(rule=['take exactly three', 'their sum must be', 'divisible by 3'], one='left over', box='{} left over', right='the box Oliver needs', wrong='the fullest box', rest=['the rests', 'together'], remainder='remainder {}', empty='empty',
-               ask='Is a saucer empty?', yes='yes', no='no', five=['five tickets in two saucers:', 'one has at least three'], each=['one ticket from', 'each saucer'], three=['r + r + r = 3r'], sums='the four sums', left='{} left over', half='half', pair='pair', total='8 + 14 + 17 + 33 = 72 = 4 · 18',
+               ask='Is a saucer empty?', yes='yes', no='no', five=['five tickets in two saucers:', 'one has at least three'], each=['one ticket from', 'each saucer'], sums='the four sums', left='{} left over', half='half', pair='pair', total='8 + 14 + 17 + 33 = 72 = 4 · 18',
                road=[('Three out of five', 'sum divisible by 3?'), ('Ten sums as things', 'fail: wrong box is full'), ('Only the remainder', '104 counts as a 2'),
                      ('Three saucers', 'tickets are the things'), ('One empty, or none', 'three alike, or 0 + 1 + 2'), ('Pairs of pairs', 'seven tickets for the 4')],
                titles=['Five tickets with the numbers 25, 47, 64, 82 and 104, and the rule for paying',
@@ -20,12 +20,12 @@ TEXT = {
                        'Seven tickets, the pairs 16, 22 and 50, their halves 8, 11 and 25, and the sum 72',
                        'Six steps from ten sums to the pairs of pairs']),
     'vi': dict(rule=['lấy đúng ba tấm', 'tổng của chúng phải', 'chia hết cho 3'], one='còn thừa', box='còn thừa {}', right='hộp Oliver cần', wrong='hộp đầy nhất', rest=['các phần', 'thừa ghép lại'], remainder='số dư {}', empty='trống',
-               ask='Có đĩa nào trống không?', yes='có', no='không', five=['năm tấm trong hai đĩa:', 'một đĩa có ít nhất ba'], each=['mỗi đĩa', 'lấy một tấm'], three=['r + r + r = 3r'], sums='bốn tổng', left='còn thừa {}', half='một nửa', pair='cặp', total='8 + 14 + 17 + 33 = 72 = 4 · 18',
-               road=[('Năm tấm lấy ba', 'tổng chia hết cho 3?'), ('Mười tổng làm đồ vật', 'hỏng: đầy nhầm hộp'), ('Chỉ cần số dư', 'tấm 104 giá là 2'),
-                     ('Ba cái đĩa', 'đồ vật là tấm phiếu'), ('Trống hay không trống', 'ba tấm giống nhau, 0 + 1 + 2'), ('Ghép cặp các cặp', 'bảy tấm cho số 4')],
+               ask='Có đĩa nào trống không?', yes='có', no='không', five=['năm tấm trong hai đĩa:', 'một đĩa có ít nhất ba'], each=['mỗi đĩa', 'lấy một tấm'], sums='bốn tổng', left='còn thừa {}', half='một nửa', pair='cặp', total='8 + 14 + 17 + 33 = 72 = 4 · 18',
+               road=[('Năm tấm lấy ba', 'tổng chia hết cho 3?'), ('Món là mười tổng', 'hỏng: đầy hộp không cần'), ('Chỉ cần số dư', 'tấm 104 giá là 2'),
+                     ('Ba cái đĩa', 'món là tấm phiếu'), ('Trống hay không trống', 'ba tấm giống nhau, 0 + 1 + 2'), ('Ghép cặp các cặp', 'bảy tấm cho số 4')],
                titles=['Năm tấm phiếu 25, 47, 64, 82 và 104 cùng quy tắc trả phiếu',
                        'Ba hộp chứa mười cách chọn ba tấm phiếu. Hộp 0 có một, hộp 1 có sáu, hộp 2 có ba',
-                       'Các số 25, 64 và 82 xếp thành hàng những đoạn ba, mỗi số thừa 1, và ba phần thừa ghép lại',
+                       'Các số 25, 64 và 82 xếp thành hàng những đoạn dài 3, mỗi số thừa 1, và ba phần thừa ghép lại',
                        'Đĩa 0 trống, đĩa 1 có 25, 64 và 82, đĩa 2 có 47 và 104',
                        'Đĩa 0 có 30, đĩa 1 có 16 và 82, đĩa 2 có 47 và 59. Mỗi đĩa có một tấm được đánh dấu',
                        'Câu hỏi có đĩa nào trống không, với một cửa cho có và một cửa cho không',
@@ -103,7 +103,7 @@ def fifth(s, t):
 def sixth(s, t):
     s.rect(215, 12, 270, 42, SAND, INK, 2, 8)
     s.text(350, 39, t['ask'], bold=True, size=17)
-    for x, word, lines, end in ((175, t['yes'], t['five'], 'r + r + r = 3r'), (525, t['no'], t['each'], '0 + 1 + 2 = 3')):
+    for x, word, lines, end in ((175, t['yes'], t['five'], '1 + 1 + 1 = 3'), (525, t['no'], t['each'], '0 + 1 + 2 = 3')):
         s.arrow(350 + (-60 if x < 350 else 60), 54, x, 96, INK)
         s.text(x + (22 if x < 350 else -22), 78, word, bold=True, at='end' if x < 350 else 'start')
         s.rect(x - 155, 98, 310, 170, '#fff', INK, 2, 6)
