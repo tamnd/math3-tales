@@ -141,7 +141,7 @@ def draw(lang, t, num):
     # 8: cups at home
     s = Sheet(700, 360)
     s.rect(0, 0, 700, 360, '#e9d3ac')
-    for row, y in enumerate((158, 330)):
+    for _row, y in enumerate((158, 330)):
         for i in range(3):
             x = 190 + 160 * i
             if i == 0:

@@ -3,7 +3,7 @@
 A number is a triple (big bundles, red bundles, loose rods). after() puts one rod more into the trays and ties when a tray is full, and the asserts compare the result with the words of the tale.
 """
 import kit
-from lane import CREAM, DARK, GOLD, INK, RUST, TINT, TRAY, WOOD, band, bundle, cart, euclid_asleep, lane, raft, rod, room, table
+from lane import DARK, INK, RUST, bundle, cart, euclid_asleep, lane, raft, rod, room, table
 from sheet import Sheet, both
 
 

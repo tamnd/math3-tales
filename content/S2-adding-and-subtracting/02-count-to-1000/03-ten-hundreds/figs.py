@@ -120,7 +120,7 @@ def draw(lang, t, num):
     lane(s, 130, houses=False)
     s.add(f'<ellipse cx="196" cy="334" rx="17" ry="11" fill="#a9a39a" stroke="{DARK}" stroke-width="2.4"/>')
     s.add(cart(330, 330, .98, PLACES, 1))
-    s.add(f'<ellipse cx="100" cy="352" rx="84" ry="20" fill="#b7cf96"/><path d="M40 352 q-2 -14 -8 -20 M50 354 q0 -16 4 -24 M150 352 q0 -14 6 -22 M160 354 q4 -10 10 -14" fill="none" stroke="#5f8f3a" stroke-width="4" stroke-linecap="round"/>')
+    s.add('<ellipse cx="100" cy="352" rx="84" ry="20" fill="#b7cf96"/><path d="M40 352 q-2 -14 -8 -20 M50 354 q0 -16 4 -24 M150 352 q0 -14 6 -22 M160 354 q4 -10 10 -14" fill="none" stroke="#5f8f3a" stroke-width="4" stroke-linecap="round"/>')
     s.add(rod(44, 356, .96, 84))
     s.save('07', lang, t['stops'])
 
