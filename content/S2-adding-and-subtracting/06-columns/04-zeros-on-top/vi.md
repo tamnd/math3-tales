@@ -55,11 +55,11 @@ Oliver nhìn hai sợi dây rơi dưới sàn. Một sợi xanh, một sợi đ�
 
 Thế là chú Luka làm lại từ đầu.
 
-"3 không trừ được 8, lấy 13 trừ 8 bằng 5. Viết 5, nhớ 1."
+3 không trừ được 8, lấy 13 trừ 8 bằng 5. Viết 5, nhớ 1.
 
-"6 thêm 1 bằng 7. Lấy 10 trừ 7 bằng 3. Viết 3, nhớ 1."
+6 thêm 1 bằng 7. Lấy 10 trừ 7 bằng 3. Viết 3, nhớ 1.
 
-"1 thêm 1 bằng 2. 4 trừ 2 bằng 2. Viết 2."
+1 thêm 1 bằng 2. 4 trừ 2 bằng 2. Viết 2.
 
 "Trên bàn là chín bớt sáu," Oliver nói. "Trên giấy là mười bớt bảy, vì chú tính luôn bó đã tháo."
 

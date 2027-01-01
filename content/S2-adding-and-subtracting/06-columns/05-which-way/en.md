@@ -88,7 +88,7 @@ Write these six sums on six cards. Do not work out anything yet!
 
 ![Which cards look easy to you?](figs/08-en.svg)
 
-1. Make four places on the table: "Hops on the line", "A rod or two move over", "I know it at once" and "Squared page".
+1. Make four places on the table: one for hops, one for a rod or two that move over, one for the sums that you know at once, and one for the squared page.
 2. A grown-up mixes the cards and holds them up one by one. You look, and put each card on its place.
 3. Say why it belongs there. The grown-up does not say "right" or "wrong", but only asks: "What did you see?"
 4. When all six are lying there, work them out, each in its own way.

@@ -94,7 +94,7 @@ Em viết sáu phép tính này lên sáu tấm thẻ. Khoan tính vội nhé!
 
 ![Em thấy những thẻ nào dễ?](figs/08-vi.svg)
 
-1. Em chia mặt bàn làm bốn chỗ: "Nhảy trên tia số", "Chuyển một hai que", "Biết ngay" và "Giấy kẻ ô". Tia số là vạch có ghi các số, như vạch trắng trên tường.
+1. Em chia mặt bàn làm bốn chỗ: chỗ nhảy trên tia số, chỗ chuyển một hai que, chỗ biết ngay kết quả và chỗ giấy kẻ ô. Tia số là vạch có ghi các số, như vạch trắng trên tường.
 2. Người lớn trộn thẻ rồi giơ lên từng tấm. Em nhìn, rồi đặt thẻ vào một chỗ.
 3. Em nói vì sao em đặt ở đó. Người lớn không bảo đúng hay sai, chỉ hỏi: "Con nhìn thấy gì?"
 4. Khi cả sáu thẻ đã nằm trên bàn, em mới tính, thẻ ở chỗ nào thì tính theo cách ấy.

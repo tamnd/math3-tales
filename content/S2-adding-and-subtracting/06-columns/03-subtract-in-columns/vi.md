@@ -25,7 +25,7 @@ Chỉ có bốn que. Alice bèn tháo một bó. Tách! Dây đỏ bay vèo qua 
 
 ![Bây giờ khay đỏ còn mấy bó? Em đếm được mấy que lẻ?](figs/03-vi.svg)
 
-Còn một bó, và mười bốn que lẻ. Đưa đi tám que, còn sáu. Chú Luka nói: "14 trừ 8 bằng 6. Viết 6, nhớ 1."
+Còn một bó, và mười bốn que lẻ. Đưa đi tám que, còn sáu. 14 trừ 8 bằng 6. Chú Luka viết 6, nhớ 1.
 
 *Mỗi lần nhớ là một sợi dây đã tháo.*
 
@@ -43,21 +43,21 @@ Tách! Dây xanh! Một bó to bung ra thành mười bó.
 
 Còn sáu bó to. Mười bó thêm một bó là mười một bó. Đưa đi năm bó, còn sáu.
 
-Nhưng chú Luka lại nói: "5 thêm 1 bằng 6. 12 trừ 6 bằng 6. Viết 6, nhớ 1."
+Nhưng chú Luka lại tính thế này: 5 thêm 1 bằng 6, 12 trừ 6 bằng 6. Chú viết 6, nhớ 1.
 
 "Sao lại mười hai hả chú?" Oliver hỏi.
 
 "Trên bàn, bó tháo ra đã đi trước rồi: mười một bớt năm," chú Luka đáp. "Trên giấy, bó ấy đi cùng chuyến với năm bó kia: mười hai bớt sáu. Đằng nào cũng còn sáu bó."
 
-Trong sáu bó to phải đưa đi ba bó, còn ba. "3 thêm 1 bằng 4. 7 trừ 4 bằng 3," chú Luka nói, rồi viết 3.
+Trong sáu bó to phải đưa đi ba bó, còn ba. Chú Luka tính 3 thêm 1 bằng 4, 7 trừ 4 bằng 3, rồi viết 3.
 
 *Mỗi lần nhớ là một sợi dây đã tháo.*
 
-Oliver chạy về chỗ trang gà bới. Giờ thì cậu đọc được rồi. "Số 1 này là dây đỏ!" cậu nói. "Còn số 1 kia là dây xanh!"
+Oliver chạy về chỗ trang gà bới. Giờ thì cậu đọc được rồi. "Số 1 này là dây đỏ, còn số 1 kia là dây xanh!"
 
 ![Em lần theo mũi tên. Số nhớ nào là của dây đỏ, số nhớ nào là của dây xanh?](figs/06-vi.svg)
 
-"Ba trăm sáu mươi sáu," Oliver đọc.
+Bên dưới là 366.
 
 Có đúng không nhỉ? Gộp 366 que này với 358 que trên xe thì phải ra đủ số que buổi sáng.
 
