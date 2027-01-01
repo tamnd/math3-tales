@@ -21,13 +21,13 @@ Older answers hung under the card: 249, 251, 254, 260. All of them had been coun
 
 Oliver wanted to count better. He wrote a small number in each part, first in red. At 83 he found that he had two parts with the number 57. He wiped the board clean and began again in blue, along the rim first and then inwards. This time he got to the end, and it was 252. Alice counted after him and got 255. Professor Abel remarked that a number which comes out differently each time has not been counted yet.
 
-The way is right, and it breaks for a plain reason. There are far too many parts, some of them are as thin as a hair, and nobody can see whether the result is wrong. Oliver pinned his 252 beside the others and wrote the reason on it.
+The way is right, but it is too long. There are far too many parts, some of them are as thin as a hair, and nobody can see whether the result is wrong. Oliver pinned his 252 beside the others and wrote the reason on it.
 
-Alice looked at the card once more. Ten pegs were asked. But nothing on the card said that one has to *begin* with ten. She let all the strings down and pulled out nine pegs.
+Alice looked at the card once more. Ten pegs were asked. But nothing on the card said that you have to *begin* with ten. She let all the strings down and pulled out nine pegs.
 
 ## Fewer pegs
 
-With one peg there is no string, and the board is in one piece. With two pegs there is one string and there are two parts. It felt silly to write this down, and she wrote it down. Then came three pegs, four, and five. Each time she counted once and Oliver counted once, and only after that did they tell each other the number.
+With one peg there is no string, and the board is in one piece. With two pegs there is one string and there are two parts. It felt silly to write this down, but she wrote it down. Then came three pegs, four, and five. Each time she counted once and Oliver counted once, and only after that did they tell each other the number.
 
 ![Figure 2. One, two, three, four and five pegs. You can count the parts yourself.](figs/02-en.svg)
 
@@ -39,7 +39,7 @@ A problem with a smaller number in it, but with the same rules, is called a **sm
 
 Nobody needs to look at this table for long. Each number is twice the one before, as if each new peg cut every old part in two. So six pegs should give $32$, and then it goes on with $64$, $128$, $256$, and for ten pegs $512$.
 
-Five cases agreed. Oliver was so sure of the sixth that he wrote $32$ under it in ink. Alice had nothing against the number. But she put the sixth peg in and pulled the strings tight, because one should try a guess on a case that one did not use when one made it. Before you read on, draw six pegs yourself, with no three strings through one point, and count.
+Five cases agreed. Oliver was so sure of the sixth that he wrote $32$ under it in ink. Alice had nothing against the number. But she put the sixth peg in and pulled the strings tight, because a guess must be tried on a case that was not used for making it. Before you read on, draw six pegs yourself, with no three strings through one point, and count.
 
 ## Thirty-one
 
@@ -57,21 +57,21 @@ It was $31$. Oliver counted again, in the other colour, and it was $31$ again. H
 |
 | The pegs stood still, the strings were tight,
 |     And nothing was undone.
-| The number in his ink was right
-|     For nobody. Thirty-one.
+| He held the chalk against the light
+|     And still had thirty-one.
 :::
 
 A lady at the next hoop had placed her six pegs at equal distances, because that looked better. She had $30$. So the number depends on the places of the pegs after all? Abel put his finger on the middle of her board. Three of her long strings went through one point there. When she moved one peg a little to the side, the three strings came apart, and a small triangle opened between them. That was her missing part.
 
 ![Figure 4. On the left the six pegs are at equal distances, and three strings meet in the middle. On the right one peg has moved, and a small part has opened.](figs/04-en.svg)
 
-So that is what the odd sentence on the card is for. With three strings through one point the number is a different one. Without them it is $31$, wherever the pegs are.
+So that is what the odd sentence on the card is for. With three strings through one point the number is a different one. Without them it had been $31$ each time, wherever Oliver had put the pegs. But would it always be so? Nobody at the hoop could say why.
 
 The $32$ in ink stayed on the wall, with a note: "Right five times, then wrong. I never knew why it should double." This note is worth more than it seems to be. Any number of cases can agree with a guess, and the next one may not. What was missing was a reason.
 
 ## Two more columns
 
-A table with two rows had told them too little. So Alice drew it again and wrote down everything else that one can count on these hoops: how many strings there are, and how many places where two strings cross inside.
+A table with two rows had told them too little. So Alice drew it again and wrote down everything else that you can count on these hoops: how many strings there are, and how many places where two strings cross inside.
 
 | Pegs | Strings | Crossings | Parts |
 |---:|---:|---:|---:|
@@ -90,18 +90,18 @@ Take the empty board. It is one part. Now pull the strings one after the other. 
 
 ![Figure 5. The new string crosses three old ones. It goes through four parts, and each of them becomes two.](figs/05-en.svg)
 
-It works in the same way with any number in the place of three. Here the sentence on the card is needed again: if the new string went through an old crossing, it would meet two strings at once and would open only one part there. When all strings are up, each string and each crossing has added exactly one part. That is the reason, and it does not care how many pegs there are.
+It works in the same way with any number in the place of three. Here the sentence on the card is needed again: if the new string went through an old crossing, it would meet two strings at once and would open only one part there. Each crossing is counted once, at the moment when the second of its two strings is pulled. So when all strings are up, each string and each crossing has added exactly one part. That is the reason, and it does not care how many pegs there are.
 
 ::: {.verse}
 **How to Count without Counting**
 
 | The empty board is one. We start
 | With nothing but this single part.
-| Each string that runs from peg to peg
-| Adds one, as each good hen one egg.
+| Each string that we pull straight and tight
+| Cuts one part into left and right.
 | And where two strings have crossed their ways,
 | One more is added, and it stays.
-| So count the strings and crossings too,
+| So count the strings, the crossings too,
 | Add one, and all the work is through.
 :::
 
@@ -111,7 +111,7 @@ Ten pegs went back into the hoop. Nobody took any chalk.
 
 *The strings.* Each of the ten pegs has nine strings. In this way each string is counted at both of its ends, so there are $10\cdot9:2=45$.
 
-*The crossings.* To count them on the board would be as bad as before. But what does a crossing consist of? Two strings, and these have four ends, on four different pegs. Now choose any four pegs and ask the other way round. One can tie them together as two strings in three ways. In two of these ways the strings lie side by side. In the third way each string joins two pegs that are opposite, and the strings cross. So each choice of four pegs gives one crossing and no more.
+*The crossings.* To count them on the board would be as bad as before. But what does a crossing consist of? Two strings, and these have four ends, on four different pegs. Now choose any four pegs and ask the other way round. You can tie them together as two strings in three ways. In two of these ways the strings lie side by side. In the third way each string joins two pegs that are opposite, and the strings cross. So each choice of four pegs gives one crossing and no more. Can two different choices give the same one? Then at least three strings would go through this point, and the card does not allow that. So there are exactly as many crossings as choices of four pegs.
 
 ![Figure 6. The same four pegs, tied in pairs in three ways. Only one of them has a crossing.](figs/06-en.svg)
 
@@ -127,15 +127,15 @@ None of the old answers on the wall was right, and $251$, $252$, $254$ and $255$
 
 ## When a table helps
 
-One recognises such a card by its number. There is a ten in it, or a hundred, and the same question makes sense with a two. Then one makes the number small, counts carefully, and writes down more than one was asked for. The thirty-first part and the two new columns said more about the puzzle than all the counting with ten pegs.
+Look for a number on the card, a ten or a hundred, and ask the same question with a two. If it still makes sense, make the number small, count carefully, and write down more than you were asked for. With six pegs one part was missing from the $32$, and this, with the two new columns, said more about the puzzle than all the counting with ten pegs.
 
-What a table cannot do has been seen too. It gives a guess. Five numbers that double are no promise for the sixth, and ten thousand numbers would be none for the next. If one looks for the reason and finds none, one has a guess and has to call it so.
+A table gives you a guess and no reason. If you look for the reason and find none, you still have only a guess, and you should say so.
 
 ## The road so far
 
 ![Figure 7. From a number that was too large to a reason.](figs/07-en.svg)
 
-At the far side of the street a bell was ringing. Ten children were running round a ring of stools, and a boy with an ice cream told everybody who would listen that only one of them could stay, and that one could know beforehand which one. He had a table, and the pattern in it had never been wrong. But if a pattern goes on being right, how would one ever find out that it always is?
+At the far side of the street a bell was ringing. Ten children were sitting on a ring of stools, and a boy with an ice cream told everybody who would listen that only one of them could stay, and that he knew beforehand which one. He had a table, and the pattern in it had never been wrong. But if a pattern goes on being right, how do you find out that it always will be?
 
 ## The mathematical secret
 
@@ -153,7 +153,7 @@ In the second fraction, read $n$ as the choices for the first peg, $n-1$ as the 
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| A small case | Nine pegs pulled out | See the whole puzzle with one's own eyes |
+| A small case | Nine pegs pulled out | See the whole puzzle with your own eyes |
 | A table | 1, 2, 4, 8, 16 | Find a guess |
 | A new case as a test | 32 in ink and 31 on the board | Notice early that a guess is wrong |
 | More columns | Strings and crossings | See what the number is made of |
@@ -164,7 +164,7 @@ In the second fraction, read $n$ as the choices for the first peg, $n-1$ as the 
 
 1. How many parts are there with seven pegs? Find it without drawing, and then count on a large sheet whether Alice's rule is right.
 2. The sixth peg brings five new strings with it. How many crossings lie on these five strings together? Check with them why the number of parts goes from $16$ to $31$.
-3. Somebody allows that strings cross outside the hoop if one makes them longer. Does this change the number of parts inside?
+3. If you make the strings longer, some of them also cross outside the hoop. Does this change the number of parts inside?
 
 ::: {.answers}
 **Answers.** 1. There are $7\cdot6:2=21$ strings and $7\cdot6\cdot5\cdot4:24=35$ crossings, so $1+21+35=57$ parts. 2. There were $5$ crossings before and there are $15$ now, so ten lie on the new strings. Five strings and ten crossings add $15$ parts, and $16+15=31$. 3. No. Only the crossings inside cut a string into pieces that go through parts of the board.
@@ -172,9 +172,9 @@ In the second fraction, read $n$ as the choices for the first peg, $n-1$ as the 
 
 ## History notes
 
-**Forty times right.** In the eighteenth century Leonhard Euler looked at the rule "a number times itself, plus the number, plus $41$". For $0$ it gives $41$, for $1$ it gives $43$, for $2$ it gives $47$, and all these are prime numbers: nothing but $1$ and the number itself divides them. It stays so up to $39$, which is forty different prime numbers one after the other. But for $40$ one gets $40\cdot40+40+41=41\cdot41$, and this is no prime number. Here the small cases are right forty times before the first one fails.
+**Forty times right.** In the eighteenth century Leonhard Euler looked at the rule "a number times itself, minus the number, plus $41$". For $1$ it gives $41$, for $2$ it gives $43$, for $3$ it gives $47$, and all these are prime numbers: nothing but $1$ and the number itself divides them. It stays so up to $40$, which is forty different prime numbers one after the other. But for $41$ you get $41\cdot41-41+41=41\cdot41$, and this is no prime number. Here the small cases are right forty times before the first one fails.
 
-*Source: [MathWorld, Prime-Generating Polynomial](https://mathworld.wolfram.com/Prime-GeneratingPolynomial.html); the case 40 is our own sum.*
+*Source: [MathWorld, Prime-Generating Polynomial](https://mathworld.wolfram.com/Prime-GeneratingPolynomial.html); the case 41 is our own sum.*
 
 **A list with a warning.** There is a large collection of sequences of numbers, the On-Line Encyclopedia of Integer Sequences. The parts of our hoop are in it under the number A000127. A remark there points out how misleading the beginning is: for six points the number is one less than $2^5$, and for ten points it is exactly $2^8$. So the doubled numbers come back once more, as if nothing had happened.
 

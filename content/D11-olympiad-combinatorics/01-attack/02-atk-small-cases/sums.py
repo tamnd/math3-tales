@@ -77,5 +77,5 @@ if __name__ == '__main__':
     for a, b, c, d in combinations(range(6), 4):  # of the three ways to make two strings from four pegs, one crosses
         ways = [((a, b), (c, d)), ((a, c), (b, d)), ((a, d), (b, c))]
         assert [(p < r < q) != (p < s < q) for (p, q), (r, s) in ways] == [False, True, False]
-    assert all(n * n + n + 41 > 1 and all((n * n + n + 41) % d for d in range(2, 41)) for n in range(40)) and 40 * 40 + 40 + 41 == 41 * 41
+    assert all(all((n * n - n + 41) % d for d in range(2, 41)) for n in range(1, 41)) and 41 * 41 - 41 + 41 == 41 * 41 and [n * n - n + 41 for n in (1, 2, 3)] == [41, 43, 47]
     print('ok')

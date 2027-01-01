@@ -7,7 +7,7 @@ by: "Một sợi dây"
 
 Dưới chân chiếc vòng có một đống phấn, viên nào cũng mòn chỉ còn bằng móng tay. Đã có rất nhiều người đứng đếm ở đây. Chiếc vòng bằng gỗ, cao bằng cánh cửa, phía sau áp một tấm bảng tròn màu trắng. Trên vành cắm mười cái cọc. Ông chủ phố vừa kéo căng sợi dây cuối cùng thì đánh rơi mũ ra sau bảng, và đang thò cánh tay dài ngoằng vào mò. Trên tấm thẻ bên cạnh ghi:
 
-*Mười cái cọc cắm trên vành. Từ mỗi cọc có một sợi dây căng thẳng đến từng cọc khác. Bên trong vòng, không có ba dây nào cùng đi qua một điểm. Hỏi các sợi dây chia tấm bảng thành bao nhiêu mảnh?*
+*Mười cái cọc cắm trên vành. Hai cọc nào cũng được nối với nhau bằng một sợi dây kéo thẳng. Bên trong vòng, không có ba dây nào cùng đi qua một điểm. Hỏi các sợi dây chia tấm bảng thành bao nhiêu mảnh?*
 
 Mảnh nào cũng được tính, kể cả những mảnh mỏng nằm giữa dây ngoài cùng và vành gỗ. Ở ngay chân cọc thì nhiều dây chụm lại một chỗ, điều đó không sao.
 
@@ -19,15 +19,15 @@ Muốn thử, bạn hãy úp một cái đĩa lên giấy, vẽ theo mép, chấ
 
 Dưới tấm thẻ còn ghim những đáp án cũ: 249, 251, 254, 260. Số nào cũng do đếm mà có, và nét chữ nào trông cũng chắc như đinh đóng cột.
 
-Oliver muốn đếm cẩn thận hơn. Cậu đánh số từng mảnh, lần đầu bằng phấn đỏ. Đến mảnh 83, cậu phát hiện mình có hai mảnh số 57. Cậu lau sạch bảng, lấy phấn xanh làm lại, đi hết một vòng sát vành rồi mới tiến dần vào trong. Lần này cậu đếm được đến cùng, và ra 252. Alice đếm lại, ra 255. Giáo sư Abel nhận xét rằng một con số mỗi lần đếm lại ra một khác thì coi như chưa đếm được.
+Oliver muốn đếm cẩn thận hơn. Cậu đánh số từng mảnh, lần đầu bằng phấn đỏ. Đến mảnh 83, cậu phát hiện mình có hai mảnh số 57. Cậu lau sạch bảng, lấy phấn xanh làm lại, đi hết một vòng sát vành rồi mới tiến dần vào trong. Lần này cậu đếm được đến cùng, và ra 252. Alice đếm lại, ra 255. Giáo sư Abel nhận xét rằng một con số mà mỗi lần đếm ra một kiểu thì coi như chưa đếm được.
 
-Cách làm ấy không sai, và hỏng vì một lẽ đơn giản: có quá nhiều mảnh, lắm mảnh mỏng như sợi tóc, và nếu kết quả sai cũng chẳng ai biết. Oliver ghim số 252 cạnh những số kia, ghi cả lý do vào đó.
+Cách làm ấy không sai, chỉ là quá dài. Mảnh thì nhiều, lắm mảnh lại mỏng như sợi tóc, và nếu kết quả sai cũng chẳng ai biết. Oliver ghim số 252 cạnh những số kia, ghi cả lý do vào đó.
 
 Alice đọc lại tấm thẻ. Đề hỏi mười cái cọc. Nhưng không có chữ nào bảo phải *bắt đầu* từ mười. Cô tháo hết dây và nhổ chín cái cọc ra.
 
 ## Bớt cọc đi
 
-Một cọc thì không có dây, tấm bảng còn nguyên một mảnh. Hai cọc thì có một dây và hai mảnh. Ghi những điều như thế ra giấy trông hơi ngớ ngẩn, và cô cứ ghi. Rồi đến ba cọc, bốn cọc, năm cọc. Lần nào cũng vậy, Alice đếm một lượt, Oliver đếm một lượt, xong cả hai mới nói cho nhau biết con số.
+Một cọc thì không có dây, tấm bảng còn nguyên một mảnh. Hai cọc thì có một dây và hai mảnh. Ghi những điều như thế ra giấy trông hơi ngớ ngẩn, nhưng cô vẫn ghi. Rồi đến ba cọc, bốn cọc, năm cọc. Lần nào cũng vậy, Alice đếm một lượt, Oliver đếm một lượt, xong cả hai mới nói cho nhau biết con số.
 
 ![Hình 2. Một, hai, ba, bốn và năm cọc. Bạn có thể tự đếm số mảnh.](figs/02-vi.svg)
 
@@ -52,22 +52,22 @@ Năm trường hợp đều khớp. Trường hợp thứ sáu thì Oliver tin c
 
 | Đếm xuôi, lại đếm ngược,
 | Phấn đỏ, tiếp phấn xanh.
-| Mảnh cuối đi đâu mất
-| Mà trốn kỹ như ranh?
+| Mảnh cuối đi đâu mất,
+| Tìm mãi vẫn vắng tanh.
 |
 | Cậu lần trong túi áo,
 | Dốc cả chiếc giày ra.
 | Có ba hạt cát nhỏ,
-| Mảnh kia vẫn vắng nhà.
+| Mảnh kia vẫn trốn xa.
 :::
 
-Ở chiếc vòng bên cạnh, một bà khách cắm sáu cọc cách đều nhau cho đẹp mắt. Bà đếm được $30$. Hóa ra số mảnh còn tùy vào chỗ cắm cọc? Abel đặt ngón tay vào giữa tấm bảng của bà. Ở đó có ba sợi dây dài cùng đi qua một điểm. Bà nhích một cái cọc sang bên một chút, ba sợi dây rời nhau ra, và giữa chúng hé ra một tam giác nhỏ. Đó chính là mảnh bà còn thiếu.
+Ở chiếc vòng bên cạnh, một bà khách cắm sáu cọc cách đều nhau cho đẹp mắt. Bà đếm được $30$. Hóa ra số mảnh còn tùy vào chỗ cắm cọc? Giáo sư Abel đặt ngón tay vào giữa tấm bảng của bà. Ở đó có ba sợi dây dài cùng đi qua một điểm. Bà nhích một cái cọc sang bên một chút, ba sợi dây rời nhau ra, và giữa chúng hé ra một tam giác nhỏ. Đó chính là mảnh bà còn thiếu.
 
 ![Hình 4. Bên trái, sáu cọc cách đều nhau, ba dây gặp nhau ở chính giữa. Bên phải, một cọc đã dời chỗ và một mảnh nhỏ hé ra.](figs/04-vi.svg)
 
-Thì ra câu lạ tai trên tấm thẻ có mặt là vì thế. Nếu có ba dây cùng đi qua một điểm thì số mảnh sẽ khác. Nếu không có, sáu cọc cho $31$ mảnh, cắm ở đâu cũng vậy.
+Thì ra vì thế mà trên thẻ mới có cái câu nghe hơi lạ ấy. Nếu có ba dây cùng đi qua một điểm thì số mảnh sẽ khác. Còn khi không có, Oliver cắm cọc ở đâu cũng đếm được $31$. Nhưng có phải lúc nào cũng thế không? Quanh chiếc vòng chưa ai nói được vì sao.
 
-Số $32$ viết bằng mực ở lại trên tường, kèm dòng chữ: "Năm lần đúng, rồi sai. Vì sao phải gấp đôi thì tôi chưa bao giờ biết." Đừng coi thường mảnh giấy ấy. Bao nhiêu trường hợp khớp với điều ta đoán cũng được, trường hợp tiếp theo vẫn có thể không khớp. Cái còn thiếu là một lý do.
+Số $32$ viết bằng mực ở lại trên tường, kèm dòng chữ: "Năm lần đúng, rồi sai. Vì sao phải gấp đôi thì tôi chưa bao giờ biết." Đừng coi thường mảnh giấy ấy. Dù bao nhiêu trường hợp đã khớp với điều ta đoán, trường hợp tiếp theo vẫn có thể không khớp. Cái còn thiếu là một lý do.
 
 ## Thêm hai cột
 
@@ -90,19 +90,19 @@ Tấm bảng lúc chưa có dây là một mảnh. Giờ ta căng từng sợi m
 
 ![Hình 5. Sợi dây mới cắt ba sợi cũ. Dây chạy qua bốn mảnh, và mỗi mảnh bị tách làm hai.](figs/05-vi.svg)
 
-Thay số ba bằng số nào thì lý lẽ cũng như vậy. Câu lạ tai trên tấm thẻ lại cần đến ở đây: nếu sợi dây mới đi qua một giao điểm cũ thì sẽ gặp hai dây cùng một lúc, và ở đó chỉ tách thêm được một mảnh. Khi căng xong tất cả, mỗi sợi dây và mỗi giao điểm đã góp đúng một mảnh. Lý do là thế, và lý do này không cần biết có bao nhiêu cái cọc.
+Thay số ba bằng số nào thì lý lẽ cũng như vậy. Câu lạ tai trên tấm thẻ lại cần đến ở đây: nếu sợi dây mới đi qua một giao điểm cũ thì sẽ gặp hai dây cùng một lúc, và ở đó chỉ tách thêm được một mảnh. Mỗi giao điểm được tính một lần, vào lúc căng sợi thứ hai trong hai sợi dây của điểm ấy. Vậy khi căng xong tất cả, mỗi sợi dây và mỗi giao điểm đã góp đúng một mảnh. Lý do là thế, và lý do này không cần biết có bao nhiêu cái cọc.
 
 ::: {.verse}
 **Đếm mà không cần đếm**
 
 | Bảng còn chưa mắc sợi nào
-| Là nguyên một mảnh, ghi vào đầu tiên.
+| Là nguyên một mảnh, tính vào đầu tiên.
 | Mỗi dây nối cọc hai bên
-| Tách thêm một mảnh, viết lên thẳng hàng.
-| Chỗ nào hai sợi cắt ngang
-| Lại thêm một mảnh, ghi sang bên này.
-| Đếm dây, đếm chỗ cắt dây,
-| Cộng thêm số 1, được ngay số cần.
+| Tách đôi một mảnh, cộng lên một lần.
+| Mỗi giao điểm cũng góp phần,
+| Là thêm mảnh nữa, tính dần vào đây.
+| Đếm giao điểm, đếm số dây,
+| Cộng thêm số 1, có ngay số cần.
 :::
 
 ## Bây giờ mới đến mười cọc
@@ -111,7 +111,7 @@ Mười cái cọc được cắm trở lại. Không ai cầm đến phấn.
 
 *Số dây.* Mười cọc, cọc nào cũng có chín dây. Đếm như vậy thì mỗi dây bị đếm ở cả hai đầu, nên có $10\cdot9:2=45$ dây.
 
-*Số giao điểm.* Đếm trên bảng thì lại khổ như lúc đầu. Nhưng một giao điểm do những gì làm nên? Do hai sợi dây, mà hai dây thì có bốn đầu, nằm ở bốn cọc khác nhau. Bây giờ hỏi ngược lại: chọn bốn cọc bất kỳ thì sao? Có ba cách nối bốn cọc ấy thành hai dây. Ở hai cách, hai dây nằm cạnh nhau. Ở cách thứ ba, mỗi dây nối hai cọc đối diện, và hai dây cắt nhau. Vậy cứ chọn bốn cọc thì được một giao điểm, không hơn.
+*Số giao điểm.* Đếm trên bảng thì lại khổ như lúc đầu. Nhưng một giao điểm từ đâu mà có? Từ hai sợi dây, mà hai dây thì có bốn đầu, nằm ở bốn cọc khác nhau. Bây giờ hỏi ngược lại: chọn bốn cọc bất kỳ thì sao? Có ba cách nối bốn cọc ấy thành hai dây. Ở hai cách, hai dây nằm cạnh nhau. Ở cách thứ ba, mỗi dây nối hai cọc đối diện, và hai dây cắt nhau. Vậy cứ chọn bốn cọc thì được một giao điểm, không hơn. Hai cách chọn khác nhau có thể cho cùng một giao điểm không? Nếu thế thì ít nhất ba dây cùng đi qua điểm ấy, mà tấm thẻ không cho phép. Vậy có bao nhiêu cách chọn bốn cọc thì có đúng bấy nhiêu giao điểm.
 
 ![Hình 6. Vẫn bốn cọc ấy, nối thành hai dây theo ba cách. Chỉ một cách có giao điểm.](figs/06-vi.svg)
 
@@ -123,23 +123,23 @@ Với sáu cọc, phép tính này cho $6\cdot5\cdot4\cdot3:24=15$, đúng như 
 
 $$R(10)=1+45+210=256 .$$
 
-Trong những đáp án cũ trên tường không có số nào đúng, dù $251$, $252$, $254$ và $255$ cũng suýt soát. Ông Talbrisk đã lấy lại được mũ, trên mũ vướng hai sợi mạng nhện. Ông cầm phấn đánh một dấu thật to cạnh chiếc vòng.
+Trong những đáp án cũ trên tường không có số nào đúng, dù $251$, $252$, $254$ và $255$ cũng suýt soát. Ông Talbrisk đã lấy lại được mũ, trên mũ vướng hai sợi mạng nhện. Ông cầm phấn đánh một dấu đúng thật to cạnh chiếc vòng.
 
 ## Khi nào nên lập bảng
 
-Loại thẻ này nhận ra được nhờ con số trong đề. Trong đó có số mười, hay số một trăm, mà thay bằng số hai thì câu hỏi vẫn có nghĩa. Khi ấy ta làm cho con số nhỏ lại, đếm thật cẩn thận, và ghi nhiều hơn những gì đề hỏi. Mảnh thứ ba mươi mốt và hai cột ghi thêm đã kể về câu đố này nhiều hơn mọi lần đếm với mười cọc.
+Hãy tìm con số trong đề, số mười hay số một trăm chẳng hạn, rồi thay bằng số hai. Nếu câu hỏi vẫn có nghĩa thì cứ làm cho con số nhỏ lại, đếm thật cẩn thận, và ghi nhiều hơn những gì đề hỏi. Với sáu cọc, số mảnh kém $32$ đúng một. Cái mảnh bị thiếu ấy, cùng với hai cột ghi thêm, đã kể về câu đố này nhiều hơn mọi lần đếm với mười cọc.
 
-Cái bảng không làm được gì thì ta cũng đã thấy. Từ bảng ta chỉ có được một điều để đoán. Năm con số gấp đôi nhau chẳng hứa gì về số thứ sáu, và mười nghìn con số cũng chẳng hứa gì về số tiếp theo. Ai tìm lý do mà chưa ra thì trong tay mới có một điều dự đoán, và nên gọi đúng tên như thế.
+Cái bảng cho ta điều để dự đoán, nhưng không cho lý do. Nếu tìm lý do mà chưa ra thì trong tay ta mới chỉ có một điều dự đoán, và nên nói rõ như thế.
 
 ## Con đường đã đi
 
 ![Hình 7. Từ một con số quá lớn đến một lý do.](figs/07-vi.svg)
 
-Bên kia phố có tiếng chuông. Mười đứa trẻ đang chạy quanh một vòng ghế đẩu. Một cậu bé cầm que kem kể với bất cứ ai chịu nghe rằng cuối cùng chỉ một đứa được ngồi lại, và có thể biết trước là đứa nào. Cậu có một cái bảng, và quy luật trong bảng chưa sai lần nào. Nhưng nếu một quy luật cứ đúng mãi, thì làm sao biết được rằng sẽ luôn luôn đúng?
+Bên kia phố có tiếng chuông. Mười đứa trẻ đang ngồi trên một vòng ghế đẩu. Một cậu bé cầm que kem gặp ai cũng kể rằng cuối cùng chỉ một đứa được ngồi lại, và cậu biết trước là đứa nào. Cậu có một cái bảng, và quy luật trong bảng chưa sai lần nào. Nhưng nếu một quy luật cứ đúng mãi, thì làm sao ta biết được quy luật ấy sẽ luôn luôn đúng?
 
 ## Bí mật toán học
 
-> **Trường hợp nhỏ:** nếu trong đề có một con số lớn, hãy giải trước với $1$, $2$, $3$ và tiếp nữa, giữ nguyên luật. Mỗi trường hợp đếm hai lần, rồi ghi đáp án vào bảng. Quy luật nhìn thấy trong bảng mới là **điều dự đoán**. Hãy thử dự đoán ấy ở một trường hợp chưa dùng đến, và đi tìm lý do.
+> **Trường hợp nhỏ:** nếu trong đề có một con số lớn, hãy giải trước với $1$, $2$, $3$ và tiếp nữa, giữ nguyên luật. Mỗi trường hợp đếm hai lần, rồi ghi đáp án vào bảng. Quy luật nhìn thấy trong bảng mới chỉ là **điều dự đoán**. Hãy thử dự đoán ấy ở một trường hợp chưa dùng đến, và đi tìm lý do.
 >
 > **Chiếc vòng:** trên vòng có $n$ cọc, hai cọc nào cũng được nối bằng một dây thẳng, và bên trong không có ba dây nào cùng đi qua một điểm. Khi đó
 >
@@ -147,7 +147,7 @@ Bên kia phố có tiếng chuông. Mười đứa trẻ đang chạy quanh mộ
 >
 > **Tính ra số:** có $\dfrac{n(n-1)}{2}$ dây và $\dfrac{n(n-1)(n-2)(n-3)}{24}$ giao điểm. Với $n=1,\dots,7$ ta được $1, 2, 4, 8, 16, 31, 57$ mảnh, và với $n=10$ ta được $256$.
 
-Trong phân số thứ hai, hãy đọc $n$ là số cách chọn cọc thứ nhất, $n-1$ là số cách chọn cọc thứ hai, và cứ thế. Số $24$ là số thứ tự của bốn cọc. Khi có ít hơn bốn cọc thì một trong các thừa số bằng $0$, nên không có giao điểm nào, đúng như phải thế.
+Trong phân số thứ hai, hãy đọc $n$ là số cách chọn cọc thứ nhất, $n-1$ là số cách chọn cọc thứ hai, và cứ thế. Số $24$ là số thứ tự của bốn cọc. Khi có ít hơn bốn cọc thì một trong các thừa số bằng $0$, nên không có giao điểm nào, đúng như ta chờ đợi.
 
 ## Sổ tay của Alice
 
@@ -172,9 +172,9 @@ Trong phân số thứ hai, hãy đọc $n$ là số cách chọn cọc thứ nh
 
 ## Ghi chú lịch sử
 
-**Đúng bốn mươi lần.** Ở thế kỷ 18, Leonhard Euler để ý đến quy tắc "một số nhân với chính nó, cộng số ấy, cộng $41$". Số $0$ cho $41$, số $1$ cho $43$, số $2$ cho $47$, toàn là số nguyên tố, tức là những số chỉ chia hết cho $1$ và cho chính mình. Cứ thế đến số $39$, được bốn mươi số nguyên tố khác nhau liền một mạch. Nhưng với số $40$ thì $40\cdot40+40+41=41\cdot41$, và đây không phải số nguyên tố. Các trường hợp nhỏ đúng bốn mươi lần rồi mới hỏng lần đầu.
+**Đúng bốn mươi lần.** Ở thế kỷ 18, Leonhard Euler để ý đến quy tắc "một số nhân với chính nó, trừ đi số ấy, cộng $41$". Số $1$ cho $41$, số $2$ cho $43$, số $3$ cho $47$, toàn là số nguyên tố, tức là những số chỉ chia hết cho $1$ và cho chính mình. Cứ thế đến số $40$, được bốn mươi số nguyên tố khác nhau liền một mạch. Nhưng với số $41$ thì $41\cdot41-41+41=41\cdot41$, và đây không phải số nguyên tố. Các trường hợp nhỏ đúng bốn mươi lần rồi mới hỏng lần đầu.
 
-*Nguồn: [MathWorld, Prime-Generating Polynomial](https://mathworld.wolfram.com/Prime-GeneratingPolynomial.html); trường hợp số 40 do chúng tôi tự tính.*
+*Nguồn: [MathWorld, Prime-Generating Polynomial](https://mathworld.wolfram.com/Prime-GeneratingPolynomial.html); trường hợp số 41 do chúng tôi tự tính.*
 
 **Một danh sách kèm lời dặn.** Có một bộ sưu tập rất lớn gồm các dãy số, tên là On-Line Encyclopedia of Integer Sequences. Số mảnh trên chiếc vòng của chúng ta nằm trong đó, mang mã A000127. Một lời ghi ở trang ấy nhắc rằng đoạn đầu của dãy dễ làm người ta hiểu lầm: với sáu điểm, số mảnh kém $2^5$ đúng một, còn với mười điểm lại đúng bằng $2^8$. Vậy là dãy số gấp đôi còn trở lại một lần nữa, cứ như chưa có chuyện gì xảy ra.
 
