@@ -1,5 +1,5 @@
 ---
-title: Chẳng còn chiếc giỏ nào
+title: Chẳng có chiếc giỏ nào
 form: 2
 quote: "Trong bụng tôi chẳng có gì, nhưng nơ thì buộc đẹp lắm."
 by: "Chiếc túi giấy thứ mười bốn"
