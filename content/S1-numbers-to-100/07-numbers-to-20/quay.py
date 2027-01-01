@@ -190,3 +190,15 @@ def open_box(s, x, y, things, draw, w=62, h=84):
         s.rect(a, b, w, h, '#fdf3dc', DARK, 1.6)
         if i in things:
             s.add(draw(a + w / 2, b + h / 2, i))
+
+
+def lemon(x, y, k=1.0, turn=-14):
+    """A lemon, 60 wide, its middle at (x, y)."""
+    return f'<g transform="translate({x} {y}) rotate({turn}) scale({k})" stroke="{INK}" stroke-width="2" stroke-linejoin="round"><path d="M-31 0 Q-25 -3 -21 -11 C-10 -25 12 -25 21 -11 Q25 -4 31 0 Q25 4 21 11 C12 25 -10 25 -21 11 Q-25 3 -31 0 Z" fill="#f2cf3a"/><path d="M-12 -10 Q-3 -16 7 -13" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".8"/></g>'
+
+
+def paper_person(x, y, k=1.0, number=0):
+    """A strip of paper, folded in the middle, that stands like a little roof and has a person on it, 50 x 76. (x, y) is the middle of its foot."""
+    c = COLOURS[number % 7]
+    return (f'<g transform="translate({x} {y}) scale({k})" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"><path d="M-18 -76 H26 L34 -7 H24 Z" fill="#d9d2c0"/><path d="M-22 -70 H22 L26 0 H-26 Z" fill="#fff"/>'
+            f'<path d="M-11 -12 Q0 -38 11 -12 Z" fill="{c}"/><circle cy="-38" r="10" fill="{kit.SKIN}"/><path d="M-9 -45 Q0 -60 9 -45 Z" fill="{c}"/><path d="M-13 -45 H13" stroke-width="3"/><path d="M-3.5 -38 h.1 M3.5 -38 h.1" stroke-width="3" stroke-linecap="round"/><path d="M-3 -33.5 q3 2.4 6 0" fill="none" stroke-width="1.2"/></g>')
