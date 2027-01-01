@@ -7,7 +7,7 @@ by: "The mirror cleaner, when Oliver asked for a saw"
 
 In the seventh hall of the arcade on the pier, everything happened at least twice. A man who came in alone with a paper bag of fried fish saw three other men with fried fish coming towards him, and he wished all of them a good evening. This was the Hall of Mirrors. Its floor was always wet, partly because the sea lay just below the boards, and partly because the woman who cleaned the mirrors did not believe in half a bucket.
 
-She had trouble with the small children. They could not see themselves in the glass, and they said so, loudly. So a plank six metres long was to be laid along the wall for them to stand on. It could stay in one piece, or it could be sawn into shorter pieces which lay one after the other. Before she touched the saw, she wished to know how many different steps she could choose from. In the arcade one writes such a wish on a card and pins it up, and anybody may try, for nothing:
+She had trouble with the small children. They could not see themselves in the glass, and they said so, loudly. So a plank six metres long was to lie along the wall for them to stand on. But each night she had to mop below it, and no single woman lifts six metres of wet wood. Sawn into shorter pieces, which lie one after the other, it can be carried away piece by piece. Before she touched the saw, she wished to know in how many ways she could cut it. In the arcade one writes such a wish on a card and pins it up, and anybody may try, for nothing:
 
 **In how many ways can a plank of six metres be cut into pieces of whole metres, if the order of the pieces counts?**
 
@@ -30,7 +30,7 @@ The mirror cleaner read the list from her ladder, as slowly as she looked for fi
 
 ![Figure 2. Oliver's list, sorted by the number of pieces. One way stands there twice, and the line for four pieces is empty.](figs/02-en.svg)
 
-There is nothing silly in such a list. It fails at a point where every list of this kind fails: each line says that it is there itself, and no line says that another one is missing. Oliver wrote "21 lines, 20 ways, broke off at four pieces" under it and pinned it to the wall beside many others.
+There is nothing silly in such a list. It fails at a point where every list of this kind fails: each line says that it is there itself, and no line says that another one is missing. Oliver wrote "21 lines, 20 ways, nothing with four pieces" under it and pinned it to the wall beside many others.
 
 Alice took shorter planks, because with those one can really come to an end.
 
@@ -67,7 +67,7 @@ Five questions, and each of them has two answers that do not care about the othe
 
 $$2\cdot2\cdot2\cdot2\cdot2=32$$
 
-rows of five answers. That was quickly done, perhaps too quickly. The card asked for planks, and we have counted rows of answers. Why should there be as many of the one as of the other?
+rows of five answers. But the card asked for planks, and we have counted rows of answers. Why should there be as many of the one as of the other?
 
 ## The way there and the way back
 
@@ -92,7 +92,7 @@ The guess of Alice has its reason now too. One metre more is one mark more, and 
 
 ## The pairing answers more than it was asked
 
-Suppose the mirror cleaner wants exactly three pieces. For three pieces one saws twice. So we look for rows with exactly two answers "saw", and that means: choose two of the five marks. There are 5 possibilities for one mark and 4 for the other. This counts each pair of marks twice, once in each order, so there are $5\cdot4:2=10$.
+Suppose the mirror cleaner wants exactly three pieces. For three pieces one saws twice. So we look for rows with exactly two answers "saw", and that means: choose two of the five marks. There are 5 possibilities for one mark and 4 for the other. This counts each pair of marks twice, once in each order, so there are $5\cdot4\div2=10$.
 
 ![Figure 5. All ten ways with three pieces. Each one is a choice of two marks out of five. The two with a dark frame were missing in Oliver's list.](figs/05-en.svg)
 
@@ -104,9 +104,9 @@ The same can be done for each number of pieces. To choose the marks where one sa
 | Ways | 1 | 5 | 10 | 10 | 5 | 1 |
 | In Oliver's list | 1 | 5 | 8 | 0 | 5 | 1 |
 
-The third line has the sum 32, as it must. The last one shows where the 12 missing ways were.
+The numbers in the line "Ways" add up to 32, as they must. The last line shows where the 12 missing ways were.
 
-By what can you recognise a problem of this kind? By small cases that double: 1, 2, 4, 8. Then look for questions with two answers that do not disturb each other. Somebody who writes a tune of six equal beats and lets each note last for some whole beats stands in front of the same five marks. After each beat there is a new note, or the old one goes on.
+By what can you recognise a problem of this kind? By small cases that double: 1, 2, 4, 8. Then look for questions with two answers that do not disturb each other. Somebody who writes a tune of six equal beats and lets each note last for one or more whole beats stands in front of the same five marks. After each beat there is a new note, or the old one goes on.
 
 ## Into the box
 
@@ -116,7 +116,7 @@ When the plank was sawn, Oliver threw the pieces into a box, as one does, and as
 
 The method breaks down here, and dividing does not help either, because the boxes do not get equally many planks. The box with 1, 2 and 3 gets six, and the box with 2, 2 and 2 gets one. Alice wrote down all the boxes, from the largest piece to the smallest, and found 11.
 
-Is the way there worth nothing, then? It still says something. Each box gets at least one plank, so there cannot be more boxes than planks. Before anybody has counted boxes, one knows that there are at most 32. A pairing without a way back does not give a number, but it can give a limit.
+Is the way there worth nothing, then? It still says something. Each box gets at least one plank, so there cannot be more boxes than planks. Before anybody has counted boxes, one knows that there are at most 32. So even a pairing without a way back can give a limit.
 
 ## The road so far
 
@@ -132,7 +132,7 @@ Is the way there worth nothing, then? It still says something. Each box gets at 
 |
 | So every plank has got its mate,
 |     And no row has got two.
-| Why saw them all and work till late?
+| Now let the saw and timber wait:
 |     To count the rows will do.
 :::
 
@@ -165,7 +165,7 @@ Both conditions are needed. The first one alone says that no two things of $A$ c
 3. Somebody pairs each plank of six metres with the number of its pieces. Is that a bijection with the numbers 1 to 6?
 
 ::: {.answers}
-**Answers.** 1. Six. Five metres have four marks, and one chooses two of them: $4\cdot3:2=6$. 2. Sixteen. The first mark must say "saw", and the other four are free, so there are $2^4=16$. 3. No. There is a way there, but the number 2 cannot say which of its five planks is meant. There are 32 planks and only 6 numbers.
+**Answers.** 1. Six. Five metres have four marks, and one chooses two of them: $4\cdot3\div2=6$. 2. Sixteen. The first mark must say "saw", and the other four are free, so there are $2^4=16$. 3. No. There is a way there, but the number 2 cannot say which of its five planks is meant. There are 32 planks and only 6 numbers.
 :::
 
 ## History notes
@@ -174,6 +174,6 @@ Both conditions are needed. The first one alone says that no two things of $A$ c
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor, University of St Andrews.*
 
-**The lamps of Madrid.** In 2008 a problem of the International Mathematical Olympiad asked about two kinds of plans for switching lamps. All of them have equally many switchings, and at the end the first $n$ of $2n$ lamps are on and the others are off. One kind of plan may touch all the lamps, and the other kind may touch only the first $n$. The question was how many times as many plans the first kind has. One can answer it with a way there: each time a plan switches one of the last $n$ lamps, switch its partner among the first $n$ instead. Here several plans of the first kind end at the same plan of the second kind, and always equally many. So one divides. The next tale does this too, with a wheel.
+**The lamps of Madrid.** In 2008 a problem of the International Mathematical Olympiad asked about two kinds of plans for switching $2n$ lamps. At the start all the lamps are off. All plans have equally many switchings, and at the end the first $n$ lamps are on and the others are off. One kind of plan may touch all the lamps, and the other kind may touch only the first $n$. The question was how many times as many plans the first kind has. One can answer it with a way there: each time a plan switches one of the last $n$ lamps, switch its partner among the first $n$ instead. Here several plans of the first kind end at the same plan of the second kind, and always equally many. Puzzle 7 in the workshop of this chapter shows why, with four playing cards. So one divides. The next tale does this too, with a wheel.
 
 *Source: 49th International Mathematical Olympiad, Madrid 2008, Problem 5, official paper in English.*
