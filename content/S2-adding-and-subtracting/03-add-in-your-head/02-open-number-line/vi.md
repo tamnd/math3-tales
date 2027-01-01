@@ -27,7 +27,7 @@ Oliver bèn tự vạch từng bước một. Bốn mươi bảy, bốn mươi t
 
 ![Mỗi lần đáp xuống, dưới chân Oliver là số mấy?](figs/03-vi.svg)
 
-Cậu đáp xuống hai lần. Lần nào cậu cũng cúi nhìn mũi giày rồi dõng dạc báo cho cả nhà biết. Sáu mươi sáu. Bảy mươi ba!
+Cậu đáp xuống hai lần. Lần nào cậu cũng cúi nhìn mũi giày rồi dõng dạc đọc to lên. Sáu mươi sáu. Bảy mươi ba!
 
 Alice lại thích đứng ở số 50 trước đã. Số ấy đứng mới vững. Cô bé cũng xuất phát từ 46, nhưng chỉ nhảy ngắn thôi, bốn bước. Rồi nhảy dài hai mươi bước. Rồi ba bước nữa.
 
