@@ -1,7 +1,7 @@
 ---
 title: The Cat in the Middle
 form: 2
-quote: "Forty, you say? I have only met eighteen of them."
+quote: "Count if you must. But count quietly."
 by: "Euclid, the professor's cat"
 ---
 
@@ -23,7 +23,7 @@ Somebody could lift the cat. They look at each other, and they look at his claws
 
 But how does one count squares that one cannot see?
 
-Alice bends down until her nose is level with the table. In the first row nothing is in the way. There she counts eight squares. In the second row she sees one square, and then a great deal of cat, and then one more square.
+Alice bends down until her nose is level with the table. In the first row nothing is in the way. There she counts eight squares. In the third row she sees one square, and then a great deal of cat, and then one more square.
 
 ![Does this row stop at the cat? How many squares does it have?](figs/02-en.svg)
 
@@ -45,7 +45,7 @@ Eight, sixteen, twenty-four, thirty-two, forty. Five rows of eight squares are f
 
 "Forty egg cups," says Nora, "and nobody has been scratched."
 
-Oliver works it out on his fingers. He saw twenty-two, and there are forty. So eighteen squares were hidden. That is a lot of squares for one cat.
+Oliver works it out on his fingers. He saw twenty-two, and there are forty. So the cat lies on eighteen squares. On some he puts only a paw or the tip of his tail. Still, that is a lot of squares for one cat.
 
 Something creaks in the yard. Euclid opens one eye. He gets up, he makes his back round, and he walks away as if he had never been interested in felt.
 
@@ -56,10 +56,10 @@ Alice lays her hand on the felt and finds them: three rows of six, right in the 
 ::: {.verse}
 **Under the Cat**
 
-| Squares in front and squares behind,
-| but in between it's cat you find.
-| Do not lift him, do not shake.
-| Woe to you if he should wake!
+| Squares to left and squares to right,
+| underneath it's dark as night.
+| Do not lift him, do not shake,
+| he is cross when he's awake!
 | Count one row from end to end,
 | count the rows as well, my friend.
 | No row stops for paws and fur.
@@ -68,18 +68,18 @@ Alice lays her hand on the felt and finds them: three rows of six, right in the 
 
 ## Now you
 
-You need squared paper, a pencil and a small book. The book plays the cat.
+You need squared paper, a pencil and an eraser. The eraser plays the cat. Squares with sides of 1 cm are best. If yours are smaller, make the rectangle longer and higher.
 
-![How many squares has this rectangle? The book stays where it is.](figs/06-en.svg)
+![How many squares has this rectangle? The eraser stays where it is.](figs/06-en.svg)
 
-1. Draw a rectangle along the lines of the squared paper, with six rows of nine squares.
-2. Put the book on the middle of it. One whole row at the top and one whole column at the side must still be seen.
+1. Draw a rectangle along the lines of the squared paper, longer and higher than the eraser. Do not tell anybody how many squares it has.
+2. Put the eraser on the middle of it. One whole row at the top and one whole column at the side must still be seen.
 3. Ask somebody how many squares there are in the whole rectangle, and listen to how that person counts.
-4. Then the other one draws a rectangle, and you have to find the number. Take the book away and check.
+4. Then the other one draws a rectangle, and you have to find the number. Take the eraser away and check.
 
 ## The mathematical secret
 
-> In a rectangle made of squares all rows are equally long. So you do not need to see all the squares. Count the squares in one row, count the rows, and multiply.
+> In a rectangle made of squares all rows are equally long. So you do not need to see all the squares. Count the squares in one row, count the rows, and multiply. In a shape with long rows and short rows this does not work.
 
 The felt has 5 rows with 8 squares in each row: 5 × 8 = 40. Its area is 40 squares.
 
@@ -90,12 +90,12 @@ The felt has 5 rows with 8 squares in each row: 5 × 8 = 40. Its area is 40 squa
 3. Next time Euclid lies down on the corner at the top, on the left. Now you see neither the whole first row nor the whole left edge. Can you still find the number?
 
 ::: {.answers}
-**Answers.** *In the story.* The warm squares are the 18 in the middle: 3 rows of 6, and 22 + 18 = 40. *Now you.* The rectangle has 6 rows of 9 squares, and 6 × 9 = 54. 1. Forty-two, for 6 × 7 = 42. 2. Oliver is right. If you add 8, 8, 5 and 5, you count each of the four corners twice, once in a row and once at the side. 26 − 4 = 22. 3. Yes. Any row that you can see whole will do, for instance the last one. And the rows can be counted on the right edge.
+**Answers.** *In the story.* The warm squares are the 18 in the middle: 3 rows of 6, and 22 + 18 = 40. *Now you.* The rectangle in the picture has 6 rows of 9 squares, and 6 × 9 = 54. *Think about it.* 1. Forty-two, for 6 × 7 = 42. 2. Oliver is right. If you add 8, 8, 5 and 5, you count each of the four corners twice, once in a row and once at the side. 26 − 4 = 22. 3. Yes. Any row that you can see whole will do, for instance the last one. And the rows can be counted on the right edge.
 :::
 
 ## For the grown-up
 
-**The idea.** The area of a rectangle is the number of rows times the number of squares in a row. Your child should see why. The rows are equally long, and so one row tells about all the others. Then the hidden squares are no trouble.
+**The idea.** The area of a rectangle is the number of rows times the number of squares in a row. Your child should see why. The rows are equally long, and so one row tells about all the others. Then the hidden squares are no trouble. At school this is later called "length times width".
 
 **If it goes wrong.** Your child may count only the squares along the edge, as Oliver did, or may add the two sides, 5 + 8. Ask: "What is under the cat?" Let your child slide a finger along a row, in on the left and out on the right, and count the steps aloud.
 
