@@ -1,242 +1,165 @@
 ---
-title: A Board That Fits the Slope
+title: A Board on the Snow
+form: 2
+quote: "I do not mind being stood on. I only ask to be laid down properly first."
+by: "A board, the third from the left, behind the hut"
 ---
 
-::: sofar
-**The story so far.** Two strings on a model were level, and between them there was a cliff. So Oliver has made his law smaller. That one can add up east and north now counts only at the red stake, and why it should count there he doesn't know. The lid of the soup pot rocked on the plaster whichever way it was laid. On the shoulder, they think, a lid would lie still. For snow one needs something bigger than a lid, and Barsev has thought of the door of the woodshed.
+Snow is soft, and it is wet, and for the second reason Edmund sold boards to sit on.
+
+They leaned in a stack behind the door. Each of them carried the stamp FITS, for Edmund tested his boards. Behind the hut, on a smooth slope, stood a stake. He laid the board against the foot of the stake and looked at the gap between wood and snow. Nearer to the stake the gap got smaller, and at the stake it was $0$. Then he stamped. He did this twice for each board, and no board had ever failed.
+
+Professor Abel bought one, took his seat beside the stake, and admired the view.
+
+"From near enough," he said, "every smooth slope looks like a", and then he was gone. The board went with him. They heard the end of the sentence from further down.
+
+He came back up with snow in his sleeves and said that the board was at fault, and not the sentence. But it had the stamp. What does it mean that a board fits a slope?
+
+## A slope that one can calculate
+
+Edmund had measured the ground behind the hut. This slope has its own map, with a corner of the fence at $(0,0)$. One unit to the side is ten metres, $x$ goes to the east, and $y$ to the north. The height in metres is simple:
+
+$$\text{height at }(x,y)=x\,y$$
+
+The stake stands at $(2,1)$, where the height is $2$ metres. If one goes $h$ units further to the east and $k$ units further to the north, one is at the height $(2+h)(1+k)$. For the step $(0.1,\ 0.1)$ that is $2.1\cdot1.1=2.31$ metres.
+
+![Figure 1. The slope behind the hut, with a board at the stake S, and its map. The thin lines on the map join places of equal height on the snow. The blue straight lines do the same on the board. At S the two sorts of lines have the same direction. The northeast and the southwest corner of the board lie under the snow, so one does not see them on the left.](figs/01-en.svg)
+
+A flat board through the foot of the stake is described by two tilts. The board of the Professor was at the height $2+h+k$: it climbed by one metre for each unit to the east and by one metre for each unit to the north. In the stack was another, of the height $2+h+2k$, which climbs by two metres for each unit to the north.
+
+## Edmund's test and Alice's test
+
+Let us walk to the northeast, with equal steps to the east and to the north, and look at the Professor's board. The gap is the difference between the two heights.
+
+| Step | Height of the snow | Height of the board | Gap | Gap divided by distance |
+|---|---:|---:|---:|---:|
+| (1, 1) | 6 | 4 | 2 | 1.414 |
+| (0.1, 0.1) | 2.31 | 2.2 | 0.11 | 0.778 |
+| (0.01, 0.01) | 2.0301 | 2.02 | 0.0101 | 0.714 |
+
+Edmund had always looked at the fourth column. There the numbers go to $0$, and so he had stamped. But they go to $0$ for every board that touches the foot of the stake, even for one that stands up like a ladder. The gap gets small because one comes near, and that says nothing in favour of the board.
+
+Alice asked another question: how large is the gap when one compares it with the distance from the stake? The step $(0.1,\ 0.1)$ is about $0.1414$ long, as Pythagoras says, and $0.11$ divided by $0.1414$ is about $0.778$. This is the last column, and it does not go to $0$. It settles near $0.707$. Between the wood and the snow there stays a wedge, and it is as open at one centimetre as at one metre. On a wedge one slides.
+
+Now the other board:
+
+| Step | Height of the snow | Height of the board | Gap | Gap divided by distance |
+|---|---:|---:|---:|---:|
+| (1, 1) | 6 | 5 | 1 | 0.707 |
+| (0.1, 0.1) | 2.31 | 2.30 | 0.01 | 0.0707 |
+| (0.01, 0.01) | 2.0301 | 2.03 | 0.0001 | 0.00707 |
+
+One takes a tenth of the distance, and the gap becomes a hundredth. So the last column goes to $0$: the wedge closes.
+
+![Figure 2. The cut to the northeast through the stake, seen with a naked eye, through a glass that makes everything 10 times as large, and through one of 100 times. The snow is black. The wrong board keeps its wedge in each glass. The right board and the snow become one line.](figs/02-en.svg)
+
+"Nearer" is therefore not enough for a board. It must be nearer **compared with the distance**. Edmund wrote that on the wall.
+
+::: {.verse}
+**How to Buy a Board**
+
+| To touch the snow deserves no praise:
+| A ladder does it, many ways.
+| So take a step and look below,
+| And measure wood against the snow.
+| Then take a step a tenth the size
+| And trust your ruler, not your eyes.
+| A tenth the gap? Then pass it by.
+| A hundredth? That's the board to buy.
 :::
 
-Darsev took the door off its hinges with two blows. It had stuck for six years, and it came off as if it had only waited to be asked.
+## All ways at once
 
-It was a good broad door, two metres high and nearly as wide, because the sledge had to go through. On the outside somebody had painted PLEASE SHUT in white letters. It also had a round hole for the cat. Barsev had made the door, and he had measured from the top and from the bottom, and then from the left and from the right, and he had been so careful about it that the hole had come out exactly in the middle. That was a metre above the ground. No cat had ever used it.
+But that was one direction. The ant of 4.2 had taught them to be careful. Must they try the north too, and every other direction, and all the bent ways?
 
-"It's a very good hole," said Barsev.
+One calculation does it for all of them:
 
-They left at six on Tuesday. The professor and Oliver carried the door in front and Alice and Sevlumma behind. Euclid lay on top. He had found out that a door at rest is a thing one wants to be on the other side of, but a door that is carried is a sofa.
+$$(2+h)(1+k)=\underbrace{2+h+2k}_{\text{the board}}+\underbrace{h\,k}_{\text{the gap}}$$
 
-The light was on the shoulder again.
+The height of this slope is the area of a rectangle, and the picture shows what each part is.
 
-"It's nearer than yesterday," said Alice.
+![Figure 3. The height as an area. The rectangle has the sides 2 and 1. If the sides grow by h and k, two strips are added, h · 1 and 2 · k. They are the board. The little corner h · k is the gap.](figs/03-en.svg)
 
-"And no higher," said Sevlumma, and that was all she could do, because she needed both hands for the door.
+So after any step $(h,k)$ the gap is exactly $hk$. Let $d$ be the distance $\sqrt{h^2+k^2}$ that one has gone from the stake. Neither $h$ nor $k$ is larger than $d$, whatever their signs are. So the gap is at most $d\cdot d$, and divided by the distance it is at most $d$.
 
-"HELLO!" shouted Oliver. "WE'VE GOT A DOOR!"
+The direction does not occur in this. Within $0.01$ of the stake the last column is at most $0.01$, for a person who walks to the east, and for an ant on a parabola. There is one "near" for all of them together, and this is what the models of 4.2 could not offer.
 
-There was silence for a while, as if somebody was thinking it over.
+![Figure 4. The gap divided by the distance, along twelve directions. For the right board all lines lie in the coloured part and go to 0 together; some of them lie on one another. The orange line is the wrong board on its way to the northeast.](figs/04-en.svg)
 
-"*Here, up is that way!*" called the voice.
+Now one can say what a derivative is on a slope with many directions. **A board fits at a place if the gap, divided by the distance from the place, goes to 0 when the distance goes to 0, and this for all ways at once. The rule of its rise, here $h+2k$, is called the total derivative at this place.** One also calls it the differential, or the Fréchet derivative.
 
-## The drawer
+## There is only one
 
-The idea was simple. If one had a flat thing that lay on the snow like the snow itself, one could do all the measuring on the flat thing, and in all directions.
+How had Edmund found the tilts $1$ and $2$? Nobody must try boards until one fits. Suppose that a board does fit, and walk only to the east. The gap becomes small compared with the way. So the slope of the snow to the east and the tilt of the board to the east cannot differ, or there would remain a wedge. To the north it is the same.
 
-"Then it has to lie level first," said Alice. "Yesterday we held the stick level, and the lid too. One always begins with level."
+So the tilts of a fitting board are the partial derivatives. With $y$ held still, the height $xy$ has the slope $y$, which is $1$ at the stake. With $x$ held still it has the slope $x$, which is $2$. At one place there is at most one board that fits. The two slopes name the candidate, and the last column decides whether it fits.
 
-But a door does not lie level on a slope. On the lower side one could hold it up, and there the professor and Oliver stood with their arms stretched out. On the upper side the mountain was in the way. So Sevlumma cut a slot into the snow with the soup ladle, and they pushed the door in, lifted it over the stake so that the red wood came up through the cat's hole, and let it down until the hole touched the snow. There it lay. One half was in the mountain and the other half was in the air, like a drawer that somebody has forgotten to push in.
+Oliver's law gets its reason too. On a flat board tilts add: $0.6$ to the east and $0.8$ to the north give a rise of $0.6\cdot1+0.8\cdot2=2.2$. Since in this direction too no wedge remains between board and snow, the snow has the same slope, $2.2$. The stamp *Two slopes know everything* had been right wherever a board fits.
 
-Euclid lay down on it at once. It was the only level place for an hour in each direction.
+With such a board one can also calculate in one's head. What is $2.03\cdot1.02$? The board says $2+0.03+2\cdot0.02=2.07$. The true number is $2.0706$.
 
-"It fits," said Alice.
+## Where no board fits
 
-"It what?" said the professor from below, whose arms were beginning to tremble.
+If a board fits, there is no jump at that place. For when one comes near, the board comes near to its own height at the foot of the stake, the gap goes to $0$, and so the snow comes near to this height as well. Both models of 4.2 jump at the middle. So no board fits there, and no certificate will change this.
 
-"It fits the mountain at the stake. Look." She was lying on her stomach with the ruler. "One metre to the east there are forty centimetres of air under it. We know that from yesterday. But I'm going nearer to the stake. Ten centimetres away, there are four. One centimetre away, there are four *millimetres*. And at the stake there's nothing at all. The gap goes to nought!"
+The other way round it is not true. The tip of a tent has no jump. Let it be round and as steep as this: for each metre that one goes away from the tip, one goes down by one metre.
 
-![Figure 1. The first try. At the stake the door touches the snow. To the east there is air under it, and to the west there is snow on top of it.](figs/1-drawer.svg)
+![Figure 5. The tip T of a tent, cut from west to east. Below the level board the gap is as large as the distance. If one tilts the board to one side, it gets worse on the other.](figs/05-en.svg)
 
-She was quite sure of it, and it was true too.
+Under a level board the gap is as large as the distance, so the quotient is $1$, at a metre and at a millimetre. If one tilts the board until it lies better on the east side, the wedge on the west side gets wider. The tip of a tent has no board.
 
-Does the door fit the slope? Before you say so, tilt it a little in your mind, this way or that way, and let it still touch at the stake. What does the gap do then? And what would you have to look at, if the gap alone does not tell you?
+Two more rules cost nothing. If fresh snow falls on the slope, and a board fits the ground and another one fits the depth of the fresh snow, then the sum of both boards fits the new surface, because the gap of the sum is at most the two gaps together. And if a place has several numbers, for example its height and its temperature, one tests each number with a board of its own.
 
-"It doesn't look as if it fits," said Oliver. "It looks like a shelf."
+| At the place | Does a board fit? |
+|---|---|
+| The two slopes give a candidate, and gap divided by distance goes to 0 | yes, and only this one |
+| The gap goes to 0, but gap divided by distance does not | not this board |
+| The ground jumps | no board |
+| The ground has no jump | one has to test |
 
-"One can't measure *looks*," said Alice.
+## The road so far
 
-That was a sentence of Oliver's own, and he had to swallow it.
+![Figure 6. What one asks a board, and in which order.](figs/06-en.svg)
 
-## Forty for a hundred
+Edmund took all boards out of the stack again. He scratched off the old stamp, and on each he put a new one: FITS AT, with an empty line for the place. For at the next stake, at $(3,1)$, the same board would have a wedge again.
 
-He held the door and had nothing to do, and with nothing to do he counted best.
-
-"Forty centimetres at a hundred," he said. "Four at ten. Four millimetres at one centimetre, that's 0.4 at 1. Alice! It's always the *same*."
-
-"It gets smaller."
-
-"You get nearer! You come ten times nearer, and it gets ten times smaller. It gets smaller because *you* do, and not because it fits. Each board does that. If I nail a board to the stake standing on its edge, it does that too. A house wall touches the street. So does it *fit* the street?"
-
-Alice looked at the ruler for a while. "Then touching is nothing," she said.
-
-"Touching is only the entrance fee. If it's to *fit*, it has to beat the distance." He was so pleased with this that he let go of the door in order to show it with his hands, and the professor said something in Latin. "When I come ten times nearer, the gap must become a good deal more than ten times smaller. The gap *per metre* has to go to nought."
-
-"Four for ten," said Alice slowly, "is forty for a hundred. It'll be forty for a hundred when I'm an ant." She crept out backwards. "All right. It's a drawer. Take it out."
-
-## The door lies down
-
-They lifted it off, filled the slot and stamped it smooth. Then they put the door over the stake once more, and this time they just let it go.
-
-The door lay down. It tilted to the east and a little to the south, the way the snow did, and said *flop*, and lay. Professor Abel pressed on the first corner, then on the second, the third and the fourth. Nothing rocked.
-
-"It did that all by itself," he said, and was a little hurt. "It could have done that before."
-
-Sevlumma laid the stick on the wood and the tube on the stick. One metre to the east it was forty centimetres down. One metre to the north it was thirty up.
-
-"Our two numbers," said Oliver. "Nobody told the door."
-
-"And the gap?"
-
-This was hard to say, because under the door one could not even push a sheet of paper in. So Sevlumma went down on her stomach and looked along the wood with one eye, to the east and out over the edge, as if the door went on and on. Alice went down the slope with the string. Ten metres away, the door came past her at the sole of her boot. A hundred metres away, it went over her cap, and over the stick that she held up in her hand.
-
-"The door goes over your head!" called Sevlumma. "Two and a half metres!"
-
-"*Here, up is that way!*" called the voice from somewhere behind the snow.
-
-Oliver wrote it all down in two columns.
-
-| To the east of the stake | Drawer: gap | per metre | Door: gap | per metre |
-|---|---|---|---|---|
-| 100 metres | 42.5 m | 0.425 | 2.5 m | 0.025 |
-| 10 metres | 4.025 m | 0.4025 | 2.5 cm | 0.0025 |
-| 1 metre | 40 cm | 0.4 | 0.25 mm | 0.00025 |
-
-"On the left it stands still," said Alice. "On the right there's one more nought in each row. Ten times nearer, a *hundred* times smaller."
-
-![Figure 2. Three times the same stake: 200, 20 and 2 metres to each side of it, with the gap per metre under each picture. The drawer never fits any better. With the door you soon can't see any more which is the board and which is the snow.](figs/2-glass.svg)
-
-"So the door doesn't lie on the mountain," said the professor. "It lies on the mountain *here*! And the nearer one comes, the less one can tell the two of them apart. How polite of a mountain, to behave like a door."
-
-"Couldn't there be a second one?" asked Alice. "One that fits as well, but lies differently?"
-
-They tried it with the two pages of the brown book, which Oliver opened a little. Two boards that both touch the same stake and do not lie the same way open like a book. And the gap between two pages is a drawer again: ten times nearer, ten times smaller, and never better. If the one beats the distance, the other can't.
-
-"One door for each place," said Alice. "And only one."
-
-## Why one may add
-
-Now it became comfortable. Nobody had to go out into the snow for a slope any more. They all sat on the door and laid the stick across the wood. To the northwest: plus 0.49. To the southwest: plus 0.07. Euclid lay to the southeast and was not moved, so this one was worked out from the opposite side.
-
-![Figure 3. The door lies on the snow, and the stake looks out of the cat's hole. All directions are on one board.](figs/3-door.svg)
-
-"I'd like to have the corner," said Oliver. "One to the east and one to the north."
-
-"Minus 0.1," said Alice. "You know that."
-
-"But now I know why." He had the brown book on his knees, open at the law. "On a mountain, the metre to the north is a different one after I've gone to the east. It's somewhere else! Perhaps there's a hole there, or a hotel. But a board is the same everywhere. A metre to the north costs plus 0.3 on this door, no matter where on the door I begin. On a *board* one can add up. And the snow does what the board does, as long as I stay close to the stake."
-
-"And on the plaster?" asked Sevlumma.
-
-"There was no board. That's what the lid was trying to tell us."
-
-Professor Abel lifted his finger. He looked at it, saw that everything had been said already, and used it to scratch his ear.
-
-"Two numbers," said Oliver, "and I know them *all*. If there's a door."
-
-::: {.play #fitting-door}
-![](figs/play-still.svg)
-
-**The door and the glass.** Tilt the door to the east and to the north, and come nearer to the stake. You see the gap at this distance in the worst direction, and the gap per metre. There are three jobs, and the last one takes place on Edmund's plaster.
-
-*On paper: at the distance d from the stake, straight to the north, the right door has a gap of d times d, divided by 2,000. A door that goes up only 0.2 to the north has 0.1 times d more or less. Work out both for 100, 10 and 1 metres, and each time divide by d. Which column goes to nought?*
-:::
+He had not finished when a lady came in with a question about a tablecloth. Her table was round, and she wanted to know where each thread of a square cloth would lie on it. A board tells one height for each place. But what does one do if a place goes to a place?
 
 ## The mathematical secret
 
-Let $h=(a,b)$ be a step from the stake, $a$ metres to the east and $b$ metres to the north, and let $\lVert h\rVert$ be its length. A board through the stake is a **linear map** of the step: here $L(h)=-0.4\,a+0.3\,b$. The function $f$ is **differentiable** at the place $\mathbf p$ if there is a linear map $L$ with
+> Let $f$ give a number to each place near $\mathbf a=(a,b)$, and let $\mathbf h=(h,k)$ be a step with the length $\lVert\mathbf h\rVert=\sqrt{h^2+k^2}$.
+>
+> $f$ is **differentiable** at $\mathbf a$ if there are two numbers $p$ and $q$ with
+>
+> $$\lim_{\mathbf h\to\mathbf 0}\frac{\bigl|f(\mathbf a+\mathbf h)-f(\mathbf a)-(ph+qk)\bigr|}{\lVert\mathbf h\rVert}=0$$
+>
+> The linear rule $Df(\mathbf a)(h,k)=ph+qk$ is the **total derivative** of $f$ at $\mathbf a$.
+>
+> **If it exists, there is only one.** Then $p=\frac{\partial f}{\partial x}(\mathbf a)$ and $q=\frac{\partial f}{\partial y}(\mathbf a)$, the directional derivative along each arrow $\mathbf u$ of length $1$ is $Df(\mathbf a)\mathbf u$, and $f$ is continuous at $\mathbf a$.
 
-$$\frac{f(\mathbf p+h)-f(\mathbf p)-L(h)}{\lVert h\rVert}\longrightarrow0\qquad\text{when }h\to0.$$
+How to read the signs: $f(\mathbf a)+ph+qk$ is the height of the board after the step $\mathbf h$, and the numerator is the gap. $\mathbf h\to\mathbf 0$ means that the step gets short in any way whatever, also along a bend. $Df(\mathbf a)$ is read "D f at a". With more than two letters there are more tilts, one for each letter.
 
-Above the line is the gap, below it the distance. This $L$ is the **total derivative** of $f$ at $\mathbf p$, written $Df(\mathbf p)$. There is at most one.
+## Alice's notebook
 
-On the shoulder the gap is $(a^2+2b^2)/4000$. This is at most $2\lVert h\rVert^2/4000$, so
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A board fits | The wedge closes in every glass | Know whether there is a derivative |
+| Gap divided by distance | A tenth of the way, a hundredth of the gap | See the difference between touching and fitting |
+| Only one board | The two slopes give its tilts | Nobody has to search |
+| No jump is not enough | The tip of a tent | Know a place without a board |
 
-$$\frac{\text{gap}}{\lVert h\rVert}\le\frac{\lVert h\rVert}{2000}\longrightarrow0,$$
+## Think about it
 
-and that holds for all directions at the same time.
+1. Find the board for the height $xy$ at the place $(3,1)$. How large is the gap after the step $(h,k)$?
+2. Show that for the height $x^2+y^2$ a board fits at $(1,2)$. What are its tilts, and what is the gap?
+3. A board touches the slope at a stake. After a step of length $0.1$ the gap is $0.05$, after a step of length $0.01$ it is $0.005$, and so on. Does the board fit?
 
-Now walk with a step $t\mathbf u$ in one direction. As $L(t\mathbf u)=t\,L(\mathbf u)$, the slope in this direction is $L(\mathbf u)$ itself:
-
-$$D_{\mathbf u}f(\mathbf p)=Df(\mathbf p)\,\mathbf u=u_1\frac{\partial f}{\partial x}(\mathbf p)+u_2\frac{\partial f}{\partial y}(\mathbf p).$$
-
-That is Oliver's law, with its reason. And where there is a board, there is no cliff: a differentiable function is continuous. **To be differentiable means that near one place the function can be replaced by a linear one, with an error that is small even when compared with the step.**
-
-## Try it at home: a postcard on a football
-
-Lay a postcard on a football, so that it touches at one point, and hold it there with a finger. Look at it from the side. Four centimetres from the finger the gap is about seven millimetres. Two centimetres from it there are not even two. So half as far away, and the gap is a quarter. Now open a book a little, stand it on the table like a roof, and lay the postcard level on its ridge. Here half as far away means half the gap, always, however near you look. No postcard fits on a ridge.
-
-## Puzzles
-
-1. Take $f(x,y)=xy$ and stand at $(2,3)$. For a step $(h,k)$ the board is $6+3h+2k$. How large is the gap at $h=k=0.1$, and how large at $h=k=0.01$? By how much did it shrink when you came ten times nearer?
-2. Somebody lays the door so that it goes down 0.4 to the east, as is right, but goes up only 0.2 to the north. How large is the gap one metre north of the stake, and how large ten centimetres north of it? What is it per metre?
-3. The roof of a tent runs up to a point. All around, its height is the same as that of the point, minus the distance from the pole. Is there a board that fits on the point?
-
-::: answers
-**1.** $(2+h)(3+k)=6+3h+2k+hk$, so the gap is $hk$: first 0.01 and then 0.0001. That is a hundred times smaller. The gap beats the distance, and the board fits. **2.** The right door goes up 0.3, so this one is 0.1 too low for each metre: ten centimetres, and one centimetre. (The bend of the snow changes this by half a millimetre at most.) Per metre it is 0.1 both times, and so it stays. **3.** No. A level board has the gap $d$ at the distance $d$, so 1 per metre. If you tilt the board, it gets better on one side and worse on the other.
+::: {.answers}
+**Answers.** 1. $(3+h)(1+k)=3+h+3k+hk$. The board is $3+h+3k$, and the gap is again $hk$. 2. $(1+h)^2+(2+k)^2=5+2h+4k+h^2+k^2$. The tilts are $2$ and $4$, and the gap is $h^2+k^2$, the square of the distance. Divided by the distance it is the distance itself, and this goes to $0$. 3. No. The gap divided by the distance is $0.5$ each time, so the wedge stays.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A quarter of a millimetre can't be measured under a door, and a door two metres long is not as flat as that itself. One grain of old snow is larger. The numbers in the last row come from the formula of the shoulder.
+**An idea with many owners.** In 1912 Maurice Fréchet told in an article how he had found a good definition of the differential, one that compares a curved surface with its tangent plane. He had believed that it was new. Then he found it in a book by Otto Stolz of 1893 and in one by James Pierpont of 1905, and he wrote that W. H. Young had been the first, in 1910, to show all its advantages. His article might seem superfluous, he said, but it would be useful to have the definition in French. Today one of its names is "Fréchet derivative".
 
-And if one keeps on going nearer, the snow stops being a smooth shoulder at some point and becomes a heap of grains, on which no board fits at all. The mathematics is about the smooth shoulder.
-
-## On the landing
-
-At ten to nine Sevlumma said that they should go. The question was only what one does with a door that lies well.
-
-"We'll take it to the next place," said Oliver. "And then to the one after that."
-
-"And how many places are there?" asked the professor, who had carried in front.
-
-They lifted the door over the stake, all four together, and set it down on the snow for one moment, to get a better grip.
-
-Now this was a door that fitted. No edge dug itself in and no corner stood up, and there was no longer a stake in its hole. Euclid was the first to understand. He got off, without haste, as one gets off at one's own stop. Then the door left.
-
-It went southeast by east at first, silently and very politely, with the letters upwards. It went faster. For a long time they could still read PLEASE SHUT, and then only that something was written there, and then it was blue down there, and in the blue somewhere there was already an apple.
-
-"It fits *everywhere*," said Alice at last.
-
-![Figure 4. Ten to nine.](figs/4-gone.svg)
-
-At noon Barsev looked for a long time at the hole in his woodshed. The mule had moved in. She had her head out, like somebody who is waiting for a visitor.
-
-"A door," said Edmund, who had stayed for the soup, "is on page forty of the list." He turned the pages. He read the price, and nobody said anything, and he looked at the faces and shut the list again. "On the other hand, the firm has lost a cheese up there. In autumn. It's under the snow above that stake of yours, and we have a map of it. One could talk about a door, if somebody were to dig."
-
-"What kind of a map?" asked Sevlumma.
-
-"A very good one," said Edmund. "It's got corners."
-
-::: verse
-| To touch is no trouble, for anyone can:
-| a ball on a wall, or a heel on the floor.
-| Come ten times as near, and then look at the gap:
-| has it shrunk by just ten, or by very much more?
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · The man who came fourth**
-
-Maurice Fréchet, professor in Poitiers, had found out what one ought to mean by a differential for a function of several numbers. In 1912 he wrote about it: "I had thus arrived at a definition that I believed to be new." Then he noticed that it was already in a book by Stolz, of 1893, and also in one by Pierpont, of 1905. And William Henry Young had been the first to show what it is good for. After that, Fréchet said, his own paper might seem superfluous. He printed it all the same, because he thought it useful to have these things in French. Today people often call this derivative by his name.
-
-*Source: Maurice Fréchet, "Sur la notion de différentielle totale", Nouvelles annales de mathématiques, series 4, volume 12, 1912, pages 385 to 403 (Numdam).*
-:::
-
-::: card
-**Go and see · Eighty centimetres**
-
-In the high land of Bolivia there is a dry lake of salt, the salar de Uyuni. In September 2002 scientists measured with satellite receivers a part of it that is 54 kilometres long and 45 wide. Between the highest and the lowest place in it there were 80 centimetres. When it rains, the water dissolves some salt and lays it down again, so the ground becomes as level as the water was. But that is not as flat as a door. Level means level like the sea, and so the salt bends with the Earth. And there are still bumps on it, five centimetres high and about five kilometres long.
-
-*Source: Adrian Borsa, Bruce Bills and Jean-Bernard Minster, "Modeling the topography of the salar de Uyuni, Bolivia, as an equipotential surface of Earth's gravity field", Journal of Geophysical Research: Solid Earth, 2008.*
-:::
-
-::: links
-**Next tale:** 4.4, *A Machine at Each Spot*. Somebody has a map with corners, and there is a cheese on it.
-
-**Look back:** N2 4.2, where the lid rocked. On the second plaster a board that suits both strings would have to be level, and to the northeast the gap is 35 centimetres for each metre, at any distance. And A1 6.1, where a gate kept two rules, and one could add before it or after it. The door is such a gate.
-
-**A postcard from the station N7** (Functional Analysis): *"Dear Oliver, our places have infinitely many directions, and still a board fits here and there. The gap has to beat the distance, exactly as with you. We only have trouble with the hinges. Edmund & Sons, Branch for Large Rooms."*
-
-**In the Math3 Handbook:** N2, section 4.3, definition `def:total-derivative`, theorem `thm:total-derivative-unique`, and the propositions `prop:tot-directional-linear` and `prop:differentiable-continuous-rn`.
-:::
+*Source: Maurice Fréchet, "Sur la notion de différentielle totale", Nouvelles annales de mathématiques, series 4, volume 12 (1912), pages 385 to 403, Numdam.*
