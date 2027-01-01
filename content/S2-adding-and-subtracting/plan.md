@@ -4,7 +4,7 @@ S2 has 12 chapters and 57 sections. This page is for writers. It says what each 
 
 **The question of the volume:** my hands are full, so how do I add and take away when there are hundreds?
 
-The answer is a band. Ten loose things become one bundle, and one can carry a bundle. If the loose things are not enough, one opens a bundle. At the end the child can read, compare, add and subtract numbers up to 1 000, in the head and in columns. The child can say which bundle each small digit is, and can check the answer. The child can also measure in centimetres and metres, pay and give change, read a clock, and ask a picture graph a question.
+The answer is a band. Ten loose things become one bundle, and one can carry a bundle. If the loose things are not enough, one opens a bundle. At the end the child can read, compare, add and subtract numbers up to 1000, in the head and in columns. The child can say which bundle each small digit is, and can check the answer. The child can also measure in centimetres and metres, pay and give change, read a clock, and ask a picture graph a question.
 
 The child is six to eight and comes from S1: numbers to 100, bundles of ten, adding and subtracting of small numbers, length with any unit, and the full hour.
 
@@ -17,7 +17,7 @@ These things come again. A tale says again in a few words what the thing is, bec
 - **The rods.** One willow rod is one. Ten rods with a red band are a bundle, which is ten. Ten red bundles lie side by side like a small raft with a blue band, and this big bundle is a hundred. Greta the basket maker sells them.
 - **The counting table.** It stands in front of Greta's house. It has three trays: the blue tray for big bundles at the left, the red tray for bundles in the middle, and the plain tray for loose rods at the right. Each tray has nine grooves and not one more. A tenth thing has no groove, so it must be tied.
 - **The cart.** Hanno the donkey pulls it. Ten big bundles fill it, and that is a thousand.
-- **The white line.** It is painted on the low wall along the lane and goes from 0 to 1 000. One step of the line is one finger wide. Each ten has a thin mark, and each hundred has a thick mark and its number.
+- **The white line.** It is painted on the low wall along the lane and goes from 0 to 1000. One step of the line is one finger wide. Each ten has a thin mark, and each hundred has a thick mark and its number.
 - **The two baskets.** Jonas the apple man always has both of them on his arms, a round one and a tall one. He has no hand free, so he counts in his head.
 - **The squared book.** Luka writes in it what comes into the storehouse. Three columns have the colours of the trays. One square holds one digit, as one tray holds no more than nine.
 - **Nell's paper strips.** They are long and narrow. One folds or tears them. Nell alone uses scissors.
@@ -31,7 +31,7 @@ At home the child needs cotton buds or straws, rubber bands (only for sticks, no
 | Chapter | Title | Vietnamese title | Place and main objects | Guest | What the child can do and say afterwards |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Red Band, Blue Band | Dây đỏ, dây xanh | Greta's door: rods, bands, the counting table | Greta, the basket maker | Read and write a number up to 999, and say what each digit is worth and why a zero must stay |
-| 2 | The Donkey Who Wanted One More | Chú lừa đòi thêm một que | The lane with the cart and the white line | Hanno, the donkey with the cart | Count to 1 000 by ones, tens and hundreds, find a number on a line, and say which of two is greater |
+| 2 | The Donkey Who Wanted One More | Chú lừa đòi thêm một que | The lane with the cart and the white line | Hanno, the donkey with the cart | Count to 1000 by ones, tens and hundreds, find a number on a line, and say which of two is greater |
 | 3 | Apples Change Baskets | Táo đổi giỏ | Under the apple trees: a round and a tall basket | Jonas, the apple man | Add and subtract in the head, by filling a ten or by hops, and say why the sum stays when apples move |
 | 4 | Magnus Carries Only Bundles | Magnus chỉ bê que đã bó | The counting table and bands | Magnus, the fair giant | Add with bundles and say what is carried, and when, and where it goes |
 | 5 | Boris Opens the Band | Boris tháo dây | The counting table and the bands that are too tight | Boris, the dark giant | Subtract with bundles and say what it means to open a ten or a hundred |
@@ -64,7 +64,7 @@ In Vietnamese the narrator says bà Greta, bác Jonas, chú Luka, cô Ida, chú 
 | Chapter | New sign or word |
 | --- | --- |
 | 1 | hundred, place, digit, "expanded" as three cards that hide each other |
-| 2 | thousand, and the line to 1 000 |
+| 2 | thousand, and the line to 1000 |
 | 3 | open number line, hop |
 | 4 | 4.1 in Vietnamese: số hạng, tổng. 4.2: carry (nhớ) |
 | 5 | 5.1 in Vietnamese: số bị trừ, số trừ, hiệu. 5.2: open a ten |
@@ -76,7 +76,7 @@ In Vietnamese the narrator says bà Greta, bác Jonas, chú Luka, cô Ida, chú 
 | 11 | minute, quarter past, half past, quarter to, and the two dots in 9:05 |
 | 12 | tally, picture graph, key |
 
-**Nothing from later volumes.** There is no multiplication sign, no division sign, no fraction as a number, no decimal point in lengths or money, no millimetre and no number over 1 000. "Half" and "quarter" are a folded plate or a picture that is cut in the middle.
+**Nothing from later volumes.** There is no multiplication sign, no division sign, no fraction as a number, no decimal point in lengths or money, no millimetre and no number over 1000. "Half" and "quarter" are a folded plate or a picture that is cut in the middle.
 
 ## The tales
 
@@ -206,11 +206,11 @@ Each play on the screen shows something that the child can also do on the table.
 | Chapter | Play on the screen and on the table | Game for two | A thing to make |
 | --- | --- | --- | --- |
 | 1 | Three trays: drag rods into the grooves; a tenth one is refused until a band is tied. The number stands under the trays | The biggest number: throw a die three times and put each digit into a tray at once, without changing it later | Three cards that slide over each other, for the hidden zeros |
-| 2 | The white line: a snail hides, and you say a number; the line answers "more" or "less" | Guess my number, from 0 to 1 000, with as few questions as possible | A paper strip line for the wall of your room, folded at the tens |
+| 2 | The white line: a snail hides, and you say a number; the line answers "more" or "less" | Guess my number, from 0 to 1000, with as few questions as possible | A paper strip line for the wall of your room, folded at the tens |
 | 3 | Two baskets: drag apples over, and the two numbers change while the sum stays. 37 + 9 and 25 + 38 + 75 belong here | Pairs that make 100, with cards face down | A string with beads in two colours, changing after each ten |
 | 4 | Magnus waits at the tray and takes only what has a band | Throw and tie: two dice, add rods, and who first has ten bundles wins. 26 + 38 + 17 is the puzzle with two bands | Ten bundles of ten straws and one blue ribbon |
 | 5 | Tap a band, and it opens; the total above never changes | Open and take: start with a hundred, throw two dice, take away, and who first has nothing wins | A band of paper with the number of rods on it, which one closes with a clip |
-| 6 | The squared page: a small digit appears only when its band has been tied or opened | Closest to 1 000: six digit cards, two numbers of three digits, one sum | A squared book with three coloured columns |
+| 6 | The squared page: a small digit appears only when its band has been tied or opened | Closest to 1000: six digit cards, two numbers of three digits, one sum | A squared book with three coloured columns |
 | 7 | Kip flies from the number that you choose to the nearest perch | Quick estimate: four digit cards, both say "about", and then you calculate who was nearer | A parrot of paper that stands over a line with tens |
 | 8 | Fold a strip: the hidden part shows a question mark and then its number | Story maker: one draws the strip, the other tells the story | A box of strips with your own stories on the back |
 | 9 | Move a ruler, also a broken one, to a thing and count the steps | Guess the length: both guess, one measures, the nearer one gets a point | A metre of string with a knot at each ten centimetres |
@@ -250,7 +250,7 @@ Each chapter closes with a question, and another chapter starts with it. A tale 
 | digit, place | chữ số, hàng | con số for a digit |
 | ones, tens, hundreds | hàng đơn vị, hàng chục, hàng trăm | cột chục |
 | 305 | ba trăm linh năm | ba trăm lẻ năm |
-| 1 000 | một nghìn | một ngàn, mười trăm as the name |
+| 1000 | một nghìn | một ngàn, mười trăm as the name |
 | number zero | số 0 | số không |
 | addend, sum | số hạng, tổng | |
 | minuend, subtrahend, difference | số bị trừ, số trừ, hiệu | |
@@ -278,12 +278,12 @@ Each chapter closes with a question, and another chapter starts with it. A tale 
 
 ## Facts that a writer must not change
 
-The sums on this page were calculated by a script. If a writer changes a number, all three rules stay true: two things in a tale have different numbers, the wrong way gives another result, and no result is greater than 1 000.
+The sums on this page were calculated by a script. If a writer changes a number, all three rules stay true: two things in a tale have different numbers, the wrong way gives another result, and no result is greater than 1000.
 
-- One red band holds 10 rods. One blue band holds 10 red bundles, which is 100 rods. The cart holds 10 big bundles, which is 1 000 rods. Each tray has 9 grooves, so the table holds at most 999.
+- One red band holds 10 rods. One blue band holds 10 red bundles, which is 100 rods. The cart holds 10 big bundles, which is 1000 rods. Each tray has 9 grooves, so the table holds at most 999.
 - Blue is left, red is in the middle, loose is right. This is the order of the digits for the reader of the picture.
 - Magnus ties and carries. Boris opens. Magnus is fair, has a moustache and wears orange, and only his belt is blue. Boris is dark and wears blue.
-- The white line has 1 000 steps of 1 cm, so it is 10 m long. Before chapter 9 a tale says "steps" and never "centimetres".
+- The white line has 1000 steps of 1 cm, so it is 10 m long. Before chapter 9 a tale says "steps" and never "centimetres".
 - The perches of Kip stand at all tens. In the middle one rounds up, and this is an agreement: nobody proves it.
 - The village money: coins of 1 (brown, the largest), 2 (with a hole), 5 (silver, with a wavy edge) and 10 shells (gold colour, the smallest); notes of 20 (green, a boat), 50 (blue, a lighthouse) and 100 shells (red, an oak). There are no parts of a shell.
 - The purse of 10.2 has 50, 20, 10, 10, 5, 2, 1, which is 98 in seven pieces.
