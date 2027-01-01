@@ -15,7 +15,7 @@ The big ships are coming home from far across the sea. Each ship blows its horn 
 
 Oliver and Alice want to know how many ships there are. But a horn is hard to count. You cannot touch it. And when you turn round to look at it, it has gone.
 
-So Oliver takes a piece of chalk. He goes to the old board on the landing and draws a stroke. That is for the ship just now.
+So Oliver takes a piece of chalk. He goes to the old board on the landing and draws a stroke. That one is for the ship he has just heard.
 
 Toot! He draws another one.
 
@@ -27,7 +27,7 @@ Toot! And another one.
 
 ![How many horns have blown by now?](figs/02-en.svg)
 
-Toot! Toot! It goes on for quite a time.
+Toot! Toot! It goes on for quite a while.
 
 Then it is quiet. All the horns are gone, and all the strokes are still there. They stand side by side like a fence.
 
