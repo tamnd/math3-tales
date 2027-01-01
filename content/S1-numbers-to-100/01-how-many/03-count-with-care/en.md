@@ -31,7 +31,7 @@ She gets six.
 
 Eight is too many, and six is too few.
 
-The sheep with the bell had walked round behind Oliver. She stood at the other end and got a second word. She looks very pleased.
+The sheep with the bell had walked round behind Oliver, all the way to the other end. There she got a second word. She looks very pleased.
 
 And the lamb had stood behind the big sheep with the horns. It got no word at all.
 
@@ -43,13 +43,13 @@ Oliver stands beside it and waits. The big sheep with the horns walks through, f
 
 "One," says Oliver.
 
-*Here, not yet. There, already.*
+*This side waits. That side is counted.*
 
 The sheep with the spot walks through. Two.
 
-*Here, not yet. There, already.*
+*This side waits. That side is counted.*
 
-The sheep with the bell walks through. Three. She turns round and would like another word. But she is there already.
+The sheep with the bell walks through. Three. She turns round and would like another word. But she is on that side, and that side is counted.
 
 ![Show the sheep that have a word. Show the sheep that still need one.](figs/04-en.svg)
 
@@ -57,11 +57,11 @@ Four. Five. Six.
 
 Then comes the lamb. It puts its head through the gate, and stops.
 
-![Is the lamb here or there?](figs/05-en.svg)
+![Is the lamb on this side or on that side?](figs/05-en.svg)
 
-The head is there. The tail is here.
+The head is on that side. The tail is on this side.
 
-Oliver holds his word back. Alice holds out a dandelion on the other side. The lamb thinks about it with its head, and after a while the tail comes too.
+Oliver holds his word back. Alice holds out a dandelion. The head thinks about it, and after a while the tail comes too.
 
 "Seven!"
 
@@ -69,7 +69,7 @@ And now? Is the count at an end? How can Oliver know?
 
 ![Look at the side with the stones. Is there still a sheep?](figs/06-en.svg)
 
-*This side is empty. So each sheep has its word.*
+*One sheep, one word. This side is empty. So that was all.*
 
 Seven sheep go home over the hill.
 
@@ -80,8 +80,8 @@ Seven sheep go home over the hill.
 | One by one they find the gate.
 | Say a word and let one through.
 | Then the next one gets one too.
-| When this side has none to show,
-| that was all, and home they go.
+| When no sheep is left to go,
+| that was all, and now you know.
 :::
 
 It is quiet on the quay. Professor Abel opens one eye.
@@ -90,9 +90,9 @@ It is quiet on the quay. Professor Abel opens one eye.
 
 ## Now you
 
-Fetch some toys, as many as you can carry. Lay two towels on the floor, one beside the other. Put all the toys on one towel.
+Fetch some toys, but not more than ten. Lay two towels on the floor, one beside the other. Put all the toys on one towel.
 
-![Which towel is "here", and which one is "there"?](figs/07-en.svg)
+![Which towel is "this side", and which one is "that side"?](figs/07-en.svg)
 
 1. Take one toy, say one word, and lay it on the other towel.
 2. Go on until the first towel is empty. Your last word tells how many toys there are.
@@ -102,7 +102,7 @@ Look for this: when was it harder to know which toys had a word already?
 
 ## The mathematical secret
 
-> Keep what you have counted away from what you have not counted. When nothing is left on this side, each thing has one word.
+> Say one word for each thing that you move to that side. When nothing is left on this side, each thing has one word.
 
 A count is **correct** when nothing is left out and nothing is counted twice. There are 7 sheep.
 
@@ -113,14 +113,14 @@ A count is **correct** when nothing is left out and nothing is counted twice. Th
 3. The windows of a house cannot walk through a gate. How can you count them, so that no window gets two words?
 
 ::: {.answers}
-**Answers.** 1. No. Two toys still need a word. 2. No. A slice that has a word is gone from the plate. Her mouth is the gate. 3. Begin at the front door and go round the house once, from window to window. At the door you stop. In a picture of a house you can also make a small mark on each window.
+**Answers.** 1. No. Two toys still need a word. 2. No. A slice that has a word is gone from the plate. Her mouth is the gate. 3. Begin at the door and go round one floor, from window to window. Back at the door you stop. If there are stairs, do the next floor in the same way, and go on with your words. In a picture of a house you can also make a small mark on each window.
 :::
 
 ## For the grown-up
 
 **The idea.** A correct count needs a border between "counted" and "not yet". Three ways make one: move each thing, mark it, or put all of them in a line first. Your child will need this border again and again, with coins, with squares on paper and with long lists.
 
-**If it goes wrong.** Many children walk over a heap with one finger and come back to the same things. The result is often too big, and sometimes too small. Do not name the right number. Ask: "Which ones have a word already?" If nobody can tell, the two of you need a second place to put things.
+**If it goes wrong.** Your child may walk over a heap with one finger and come back to the same things. The result is often too big, and sometimes too small. Do not name the right number. Ask: "Which ones have a word already?" If nobody can tell, the two of you need a second place to put things.
 
 **Tomorrow.** Let your child put the shopping away, or the clean socks. One thing out of the bag, one word. When the bag is empty, ask how you both know that the count is at an end.
 

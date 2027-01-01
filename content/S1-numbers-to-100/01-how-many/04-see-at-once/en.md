@@ -45,13 +45,13 @@ Alice finds an old sack and hangs it over a part of the fence.
 
 Oliver gives it one look, and now his number stays where it is.
 
-Do it too. Go back to the long fence, and take your hand for a sack. Let two strokes look out. Then three. Then four. Then five. Then six. When must you begin to count?
+Your hand can be a sack, too. Cover a part of the long fence with it. How many strokes do you see at one look?
 
-Most eyes can see four at once. After that the strokes get mixed up.
+Three or four fit into one look. After that the strokes get mixed up.
 
-So the next stroke must not stand there like all the others. Oliver draws the whole fence again, stroke for stroke. Four strokes stand up. And then one lies down across them, like the bar on a gate.
+So the next stroke must not stand there like all the others. Oliver draws the whole fence again, stroke for stroke. Four strokes stand up. And then one lies right across them, like the long bar on a gate.
 
-*The fifth lies down.*
+*The fifth lies across.*
 
 After that they stand up again.
 
@@ -59,7 +59,7 @@ After that they stand up again.
 
 Oliver gives it two looks and says a number. He gives it two looks more, to be quite sure. It is the same number.
 
-By now the fog has stood there long enough. It goes away over the hill, and the lighthouse gets its legs back.
+By now the fog has stood there long enough. It goes away over the hill and leaves the lighthouse where it was.
 
 ![Has each ship got its stroke?](figs/06-en.svg)
 
@@ -69,9 +69,9 @@ There are eight ships. Five lie in front, and three lie behind.
 **Toot**
 
 | A horn is loud, and then it's gone.
-| My stroke stays where I put it on.
+| A stroke of chalk stays on and on.
 | Four strokes stand up, all in a row.
-| The fifth lies down across them, so!
+| The fifth one lies across them, so!
 | And when the fog has blown away,
 | a ship for each lies in the bay.
 :::
@@ -82,7 +82,7 @@ That one was very deep. Oliver lifts his chalk and looks for one more ship.
 
 ![Who was that?](figs/07-en.svg)
 
-Professor Abel has a cold. He does not get a stroke, but he gets a hot lemon.
+Professor Abel has a cold. He does not get a stroke, but he gets a cup of hot lemonade.
 
 ## Now you
 
@@ -90,8 +90,8 @@ Take ten spoons, or ten long strips of paper. Sit down at the table. Somebody go
 
 ![How many claps were there? Two looks are enough.](figs/08-en.svg)
 
-1. Lay down one spoon for each clap. Four spoons stand side by side.
-2. The fifth spoon lies across them. The next one stands by itself again.
+1. Lay down one spoon for each clap. The first four lie side by side.
+2. The fifth spoon lies across them. The next one starts a new row of its own.
 3. When it is quiet, give the spoons two looks. Say how many claps there were.
 4. Now you clap, and the other one lays the spoons.
 
@@ -99,7 +99,7 @@ Look for this: which part did you see at once, and where did you have to count?
 
 ## The mathematical secret
 
-> Make one stroke for each thing. Lay each fifth stroke across the four before it. Then you see a five at once, and you only count the rest.
+> Make one stroke for each thing. The fifth stroke goes across the other four. Then you see a five at once, and you only count the rest.
 
 Such strokes are called **tally marks**. There are 8 ships: one five, and 3 more.
 
@@ -115,14 +115,16 @@ Such strokes are called **tally marks**. There are 8 ships: one five, and 3 more
 
 ## For the grown-up
 
-**The idea.** We see up to three or four things at once, without counting. For more than that we need groups, and a five with a bar is such a group. Later your child will see eight fingers as five and three, and after that ten as one group. Adding gets much calmer that way.
+**The idea.** We see up to three or four things at once, without counting. For more than that we need groups, and a five with a bar is such a group. Later your child will see eight fingers as five and three, and after that ten as one group. That can make adding calmer.
 
-**If it goes wrong.** Some children guess at a long row, and some begin again from one each time, even when the five lies there. Both are quite usual. Ask: "Which part can you see at once?" Cover the rest with your hand. Then take your hand away and let your child count on from there.
+**If it goes wrong.** Your child may guess at a long row, or begin again from one each time, even when the five lies there. And perhaps three strokes are the most that it sees at one look. Three is fine. Ask: "Which part can you see at once?" Cover the rest with your hand. Then take your hand away and let your child count on from there.
 
-**Tomorrow.** On the way, make a stroke on a piece of paper for each red car or each dog. Let your child lay the fifth stroke across. At home, ask how many there were.
+**Tomorrow.** On the way, make a stroke on a piece of paper for each red car. Let your child draw the fifth stroke across. At home, ask how many there were.
 
 ## History notes
 
-**A box of five.** Not everybody draws a gate. In South America many people draw a little box. The first four strokes are its four sides, and the fifth runs across it from corner to corner. In China, Japan and Korea many people write a sign that has just five strokes. They make one stroke for each thing. When the sign is complete, that is five. Draw a box of five yourself. Then look at it and at your gate. Which one do you see faster?
+**A box of five.** Not everybody draws a gate. In South America many people draw a little box, and in Vietnam the votes of an election are counted with one. The first four strokes are its four sides, and the fifth runs across it from corner to corner. In China, Japan and Korea many people write a sign that has just five strokes. They make one stroke for each thing. When the sign is complete, that is five. Draw a box of five yourself. Then look at it and at your gate. Which one do you see faster?
 
-*Source: Ken Lunde and Daisuke Miura, "Proposal to encode tally marks", 2015, and "Proposal to encode five ideographic tally marks", 2016, The Unicode Consortium, unicode.org, opened on 1 January 2027.*
+![A gate, a box and a sign. Each one grows to five strokes.](figs/09-en.svg)
+
+*Source: Ken Lunde and Daisuke Miura, "Proposal to encode tally marks", 2015, and "Proposal to encode five ideographic tally marks", 2016, The Unicode Consortium, unicode.org; for the votes in Vietnam, a page of the Government of Vietnam on the election of 2026, xaydungchinhsach.chinhphu.vn. All opened on 1 January 2027.*

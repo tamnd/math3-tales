@@ -7,6 +7,11 @@ from sheet import Sheet, both
 SHIPS = [(86, 356, 1, 1, '#3b4a5a', '#cf4a3c', 'bar'), (222, 350, 1, 1, '#7a3b2e', '#edc03e', 'dot'), (352, 360, 1, 1, '#2f6b5e', '#ffffff', 'bar'), (486, 350, 1, 1, '#3b4a5a', '#5f9e78', 'star'),
          (618, 358, 1, 1, '#5b4a7a', '#e58a2e', 'bar'), (150, 252, .74, -1, '#2f6b5e', '#8161ab', 'dot'), (352, 246, .74, -1, '#7a3b2e', '#3f78b5', 'star'), (556, 252, .74, -1, '#3b4a5a', '#ee9dba', 'dot')]
 GUESSES, EARLY, SEEN, SPOONS = (7, 9), 3, 4, 7
+# three ways to draw a five, each stroke by stroke in a field of 84 x 76
+GATE = ['M14 4 V72', 'M32 4 V72', 'M50 4 V72', 'M68 4 V72', 'M0 62 L84 14']
+BOX = ['M12 6 V70', 'M12 6 H72', 'M72 6 V70', 'M12 70 H72', 'M12 70 L72 6']
+SIGN = ['M8 6 H76', 'M42 6 V70', 'M42 36 H70', 'M18 34 V70', 'M2 70 H82']
+assert len(GATE) == len(BOX) == len(SIGN) == 5
 CHALK, WALL = '#fffdf7', '#5a5148'
 assert len(SHIPS) == 8 and len({s[:2] for s in SHIPS}) == 8
 assert len(SHIPS) not in GUESSES
@@ -28,7 +33,8 @@ def wall(s, x, y, w, h):
 
 def fog(s, strength=.9):
     s.rect(0, 0, s.w, s.h, '#e9edee', opacity=strength)
-    s.add('<g fill="#fff" opacity=".75">' + ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * .24:.0f}"/>' for x, y, r in ((120, 90, 150), (420, 60, 170), (620, 130, 140), (260, 190, 190), (560, 250, 180), (90, 290, 150), (350, 330, 210), (660, 370, 130))) + '</g>')
+    s.add('<defs><radialGradient id="mist"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".55" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>')
+    s.add('<g fill="url(#mist)">' + ''.join(f'<ellipse cx="{x}" cy="{y}" rx="{r * 1.5:.0f}" ry="{r * .5:.0f}"/>' for x, y, r in ((120, 90, 150), (420, 60, 170), (620, 130, 140), (260, 190, 190), (560, 250, 180), (90, 290, 150), (350, 330, 210), (660, 370, 130))) + '</g>')
 
 
 def ship(x, y, k, look, hull, funnel, mark):
@@ -42,19 +48,19 @@ def ship(x, y, k, look, hull, funnel, mark):
     return g + foam(x, y + 3, 56 * k)
 
 
-def spoon(x, y, turn=0, colour='#c98f4e'):
-    """A wooden spoon, 130 long, its middle at (x, y)."""
-    return (f'<g transform="translate({x} {y}) rotate({turn})" stroke="{INK}" stroke-width="2.4"><path d="M-4 66 L-3 -20 H3 L4 66 Q0 70 -4 66 Z" fill="{colour}"/><ellipse cy="-40" rx="14" ry="23" fill="{colour}"/>'
+def spoon(x, y, turn=0, colour='#c98f4e', end=66):
+    """A wooden spoon that turns about (x, y). end: how far the handle goes from there; the bowl goes 64 the other way."""
+    return (f'<g transform="translate({x} {y}) rotate({turn})" stroke="{INK}" stroke-width="2.4"><path d="M-4 {end} L-3 -20 H3 L4 {end} Q0 {end + 4} -4 {end} Z" fill="{colour}"/><ellipse cy="-40" rx="14" ry="23" fill="{colour}"/>'
             f'<ellipse cy="-41" rx="8" ry="15" fill="none" stroke-width="1.4" opacity=".5"/></g>')
 
 
 TEXT = {
     'en': dict(fog='Fog over the landing. One can see only a little of each thing', first='Oliver has drawn some strokes of chalk on the old board', fence='Many strokes of chalk side by side, like a fence',
-               sack='An old sack hangs over a part of the fence', five='The fence, and under it the same strokes again: four that stand with one across them, and some more', clear='The fog has gone, and large ships lie on the water',
+               signs='Three rows on the board. In each row a sign of five strokes grows, stroke by stroke: a gate, a box and a sign from China', sack='An old sack hangs over a part of the fence', five='The fence, and under it the same strokes again: four that stand with one across them, and some more', clear='The fog has gone, and large ships lie on the water',
                nose='Professor Abel holds a large handkerchief in front of his nose', spoons='Spoons on a table: some stand side by side, and one lies across them'),
     'vi': dict(fog='Sương mù trên bến. Thứ gì cũng chỉ thấy lờ mờ một chút', first='Oliver đã vạch mấy vạch phấn lên tấm bảng gỗ cũ', fence='Nhiều vạch phấn đứng cạnh nhau như một hàng rào',
-               sack='Một chiếc bao cũ che mất một phần hàng rào', five='Hàng rào phấn, bên dưới là các vạch ấy vẽ lại: bốn vạch đứng có một vạch nằm ngang qua, rồi thêm mấy vạch nữa', clear='Sương đã tan, nhiều con tàu lớn đậu trên mặt nước',
-               nose='Giáo sư Abel đưa chiếc khăn tay to lên mũi', spoons='Mấy chiếc thìa trên bàn: có thìa xếp đứng cạnh nhau, có thìa nằm ngang qua'),
+               signs='Ba hàng trên bảng. Ở mỗi hàng, một hình năm vạch lớn dần, mỗi lần thêm một vạch: cái cổng, ô vuông và một chữ của Trung Quốc', sack='Một chiếc bao cũ che mất một phần hàng rào', five='Hàng rào phấn, bên dưới là các vạch ấy vẽ lại: bốn vạch đứng có một vạch vắt ngang qua, rồi thêm mấy vạch nữa', clear='Sương đã tan, nhiều con tàu lớn đậu trên mặt nước',
+               nose='Giáo sư Abel đưa chiếc khăn tay to lên mũi', spoons='Mấy chiếc thìa trên bàn: có thìa xếp dọc cạnh nhau, có thìa vắt ngang qua'),
 }
 
 
@@ -131,8 +137,16 @@ def draw(lang, t, num):
     s.add('<ellipse cx="350" cy="182" rx="345" ry="150" fill="#dcb888"/><ellipse cx="350" cy="174" rx="345" ry="148" fill="#ead0a5"/>')
     for i in range(SPOONS - 1):
         s.add(spoon(190 + 44 * i if i < 4 else 470 + 62 * (i - 4), 172))
-    s.add(f'<g transform="translate(266 194) scale(1.5)">{spoon(0, 0, 66, "#dcb071")}</g>')
+    s.add(f'<g transform="translate(326 190) scale(1.5)">{spoon(0, 0, 68, "#dcb071", 110)}</g>')
     s.save('08', lang, t['spoons'])
+
+    s = Sheet(700, 400)
+    s.rect(0, 0, 700, 400, '#e9edee')
+    wall(s, 20, 20, 660, 360)
+    for row, sign in enumerate((GATE, BOX, SIGN)):
+        for n in range(1, 6):
+            s.path(' '.join(sign[:n]), stroke=CHALK, width=6, opacity=0, extra=f'stroke-linecap="round" transform="translate({72 + 118 * (n - 1)} {52 + 110 * row})"')
+    s.save('09', lang, t['signs'])
 
 
 both(draw, TEXT)

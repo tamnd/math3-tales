@@ -45,13 +45,13 @@ Alice kiếm được một chiếc bao cũ. Cô bé đem treo lên, che bớt h
 
 Oliver liếc một cái. Lần này con số chịu đứng yên.
 
-Em cũng thử xem. Em quay lại hàng rào dài, lấy bàn tay làm chiếc bao. Để ló ra hai vạch thôi. Rồi ba vạch. Rồi bốn. Rồi năm. Rồi sáu. Đến mấy vạch thì em phải đếm?
+Bàn tay em cũng làm bao được đấy. Em che bớt hàng rào dài đi. Liếc một cái, em thấy mấy vạch?
 
-Bốn vạch thì phần lớn chúng ta liếc qua là biết. Nhiều hơn nữa là mắt bắt đầu rối.
+Ba, bốn vạch thì liếc qua là biết. Nhiều hơn nữa thì mắt bắt đầu rối.
 
-Vậy vạch tiếp theo không nên đứng giống các vạch kia. Oliver vẽ lại cả hàng rào, từng vạch một. Bốn vạch đứng thẳng. Rồi một vạch nằm ngang qua cả bốn, như cái then cài cổng.
+Thế thì vạch tiếp theo đừng đứng như mấy vạch kia nữa. Oliver vẽ lại cả hàng rào, từng vạch một. Bốn vạch đứng thẳng. Rồi một vạch vắt ngang qua cả bốn, như thanh gỗ chéo trên cánh cổng.
 
-*Vạch thứ năm nằm ngang.*
+*Vạch thứ năm vắt ngang.*
 
 Sau đó các vạch lại đứng thẳng như cũ.
 
@@ -71,7 +71,7 @@ Có tám con tàu. Năm chiếc đậu phía trước, ba chiếc đậu phía s
 | Còi kêu xong là hết,
 | Vạch phấn vẫn xếp hàng.
 | Bốn vạch cùng đứng thẳng,
-| Vạch thứ năm nằm ngang.
+| Vạch thứ năm vắt ngang.
 | Sương tan, em nhìn thử:
 | Vạch nào cũng có tàu.
 | Năm chiếc và ba chiếc
@@ -84,7 +84,7 @@ Tiếng này trầm lắm. Oliver giơ phấn lên, ngó xem còn con tàu nào 
 
 ![Ai vừa kêu thế?](figs/07-vi.svg)
 
-Giáo sư Abel bị cảm, ông vừa hỉ mũi. Ông không có vạch nào, nhưng có một cốc nước chanh nóng.
+Giáo sư Abel đấy! Ông bị cảm, vừa hỉ mũi. Ông không được vạch nào, nhưng được một cốc nước chanh nóng.
 
 ## Đến lượt em
 
@@ -92,8 +92,8 @@ Em lấy mười chiếc thìa, hoặc mười dải giấy dài, rồi ngồi v
 
 ![Vừa rồi có mấy tiếng vỗ tay? Chỉ cần nhìn hai lần.](figs/08-vi.svg)
 
-1. Nghe một tiếng vỗ tay, em đặt một chiếc thìa. Bốn chiếc đầu xếp thẳng đứng cạnh nhau.
-2. Chiếc thứ năm đặt nằm ngang qua bốn chiếc ấy. Chiếc tiếp theo lại xếp đứng, cách ra một chút.
+1. Nghe một tiếng vỗ tay, em đặt một chiếc thìa. Bốn chiếc đầu xếp dọc, cạnh nhau.
+2. Chiếc thứ năm đặt vắt ngang qua bốn chiếc ấy. Chiếc tiếp theo lại xếp dọc, cách ra một chút.
 3. Khi không còn tiếng vỗ tay nào nữa, em nhìn thìa hai lần rồi nói xem có mấy tiếng.
 4. Đổi vai: em vỗ tay, người kia đặt thìa.
 
@@ -101,30 +101,32 @@ Em để ý xem: chỗ nào em nhìn là biết ngay, chỗ nào em phải đế
 
 ## Bí mật toán học
 
-> Mỗi thứ một vạch. Cứ đến vạch thứ năm thì gạch ngang qua bốn vạch trước. Nhìn vào là thấy ngay năm, chỉ còn phải đếm phần lẻ.
+> Mỗi thứ một vạch. Cứ đến vạch thứ năm thì gạch ngang qua bốn vạch trước. Nhìn vào là thấy ngay năm, chỉ còn phải đếm phần còn lại.
 
 Những vạch như thế gọi là **vạch đếm**. Có 8 con tàu: một nhóm năm và 3 chiếc nữa.
 
 ## Thử nghĩ xem
 
-1. Trên bảng có một cái cổng đã cài then, bên cạnh có thêm một vạch. Vậy là mấy tiếng còi?
+1. Trên bảng có một cái cổng đủ năm vạch, bên cạnh có thêm một vạch. Vậy là mấy tiếng còi?
 2. Em giơ cả bàn tay này lên, rồi giơ thêm hai ngón của bàn tay kia. Có mấy ngón? Những ngón nào em không phải đếm?
-3. Oliver ngủ quên. Một con tàu kéo còi mà chẳng ai vạch. Nếu đếm theo vạch thì số tàu bị thừa hay bị thiếu?
+3. Oliver ngủ quên. Một con tàu kéo còi mà chẳng ai vạch. Nếu đếm theo vạch thì ra nhiều hơn số tàu thật hay ít hơn?
 
 ::: {.answers}
-**Trả lời.** 1. Sáu tiếng. Cái cổng là năm, thêm một vạch là sáu. 2. Bảy ngón. Cả bàn tay có năm ngón, em biết sẵn rồi nên không phải đếm. 3. Bị thiếu. Chỉ tiếng còi nào có người nghe thấy thì mới có vạch.
+**Trả lời.** 1. Sáu tiếng. Cái cổng là năm, thêm một vạch là sáu. 2. Bảy ngón. Cả bàn tay có năm ngón, em biết sẵn rồi nên không phải đếm. 3. Ít hơn. Chỉ tiếng còi nào có người nghe thấy thì mới có vạch.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Ba hay bốn vật thì ta nhìn là biết ngay, không cần đếm. Nhiều hơn thì phải chia nhóm, và bốn vạch đứng với một vạch ngang là một nhóm năm. Sau này bé sẽ thấy tám ngón tay là năm với ba, rồi thấy mười là một nhóm. Nhờ thế, lúc học cộng bé sẽ đỡ vất vả hơn nhiều.
+**Ý chính.** Ba hay bốn vật thì ta nhìn là biết ngay, không cần đếm. Nhiều hơn thì phải chia nhóm, và bốn vạch đứng với một vạch vắt ngang là một nhóm năm. Sau này bé sẽ thấy tám ngón tay là năm với ba, rồi thấy mười là một nhóm. Nhờ thế, lúc học cộng bé có thể đỡ vất vả hơn.
 
-**Khi bé nhầm.** Có bé nhìn một hàng dài rồi đoán bừa. Có bé lần nào cũng đếm lại từ một, dù nhóm năm đã nằm sẵn đó. Cả hai chuyện đều rất thường gặp. Hãy hỏi: "Chỗ nào con nhìn là biết ngay?" rồi lấy tay che phần còn lại. Sau đó bỏ tay ra và để bé đếm tiếp từ chỗ ấy.
+**Khi bé nhầm.** Có khi bé nhìn một hàng dài rồi đoán bừa, hoặc lần nào cũng đếm lại từ một, dù nhóm năm đã nằm sẵn đó. Cũng có thể bé chỉ liếc được đến ba vạch. Ba cũng tốt rồi. Hãy hỏi: "Chỗ nào con nhìn là biết ngay?" rồi lấy tay che phần còn lại. Sau đó bỏ tay ra và để bé đếm tiếp từ chỗ ấy.
 
-**Ngày mai.** Lúc đi đường, cứ gặp một chiếc xe màu đỏ hay một con chó thì vạch một vạch lên giấy. Đến vạch thứ năm, để bé tự gạch ngang. Về đến nhà, hãy hỏi bé hôm nay gặp mấy lần.
+**Ngày mai.** Lúc đi đường, cứ gặp một chiếc xe màu đỏ thì vạch một vạch lên giấy. Đến vạch thứ năm, để bé tự gạch ngang. Về đến nhà, hãy hỏi bé hôm nay gặp mấy chiếc xe đỏ.
 
 ## Ghi chú lịch sử
 
-**Cái hộp có năm vạch.** Không phải ở đâu người ta cũng vẽ cái cổng. Ở Nam Mỹ, nhiều người vẽ một cái hộp nhỏ. Bốn vạch đầu là bốn cạnh, vạch thứ năm gạch chéo từ góc này sang góc kia. Ở Trung Quốc, Nhật Bản và Hàn Quốc, nhiều người viết một chữ có đúng năm nét. Đếm một thứ thì viết một nét. Viết xong cả chữ là được năm. Em thử vẽ một cái hộp có năm vạch, rồi đặt cạnh cái cổng. Hình nào em nhìn ra nhanh hơn?
+**Ô vuông có năm vạch.** Không phải ở đâu người ta cũng vẽ cái cổng. Ở Việt Nam, lúc kiểm phiếu bầu cử, người ta vẽ một ô vuông. Nhiều người ở Nam Mỹ cũng làm như thế. Bốn vạch đầu là bốn cạnh, vạch thứ năm gạch chéo từ góc này sang góc kia. Ở Trung Quốc, Nhật Bản và Hàn Quốc, nhiều người viết một chữ có đúng năm nét. Đếm một thứ thì viết một nét. Viết xong cả chữ là được năm. Em thử vẽ một ô vuông có năm vạch bên cạnh một cái cổng. Hình nào em nhìn ra nhanh hơn?
 
-*Nguồn: Ken Lunde và Daisuke Miura, "Proposal to encode tally marks", 2015, và "Proposal to encode five ideographic tally marks", 2016, The Unicode Consortium, unicode.org, mở ngày 1 tháng 1 năm 2027.*
+![Cái cổng, ô vuông và một chữ. Hình nào cũng lớn dần cho đủ năm vạch.](figs/09-vi.svg)
+
+*Nguồn: Ken Lunde và Daisuke Miura, "Proposal to encode tally marks", 2015, và "Proposal to encode five ideographic tally marks", 2016, The Unicode Consortium, unicode.org; về kiểm phiếu: bài "Việc kiểm đếm số phiếu bầu cho từng người ứng cử được thực hiện thế nào?", Cổng Thông tin điện tử Chính phủ, xaydungchinhsach.chinhphu.vn. Mở ngày 1 tháng 1 năm 2027.*
