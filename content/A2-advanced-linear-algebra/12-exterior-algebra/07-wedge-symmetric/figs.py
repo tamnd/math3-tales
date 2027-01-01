@@ -30,7 +30,7 @@ TEXT = {
                 'Bảng chín cặp bánh: đường chéo màu vàng, ba cặp phía trên màu cam, ba cặp phía dưới màu xanh',
                 'Mười loại túi đựng ba chiếc bánh, mỗi túi vẽ thành một hàng ba chiếc bánh và hai tờ giấy',
                 'Các cột cho số loại túi 1, 3, 6, 10, 15, 21 và số loại kiện 1, 3, 3, 1, 0, 0',
-                'Bảng có hai hàng 1 2 và 0 3 là tổng của bảng 1 1, 1 3 và bảng 0 1, trừ 1 0',
+                'Bảng có hai hàng 1 2 và 0 3 là tổng của bảng 1 1, 1 3 và bảng 0 1, âm 1 0',
                 'Chín ô gồm 6 và 3, và hai mươi bảy ô gồm 10, 1 và 16',
                 'Sáu bước: hai chiếc bánh, chín cặp, bánh và vách giấy, đường chéo, tách cái bảng, ba chỗ']),
 }
