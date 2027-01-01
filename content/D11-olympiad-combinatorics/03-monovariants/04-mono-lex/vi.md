@@ -1,270 +1,176 @@
 ---
-title: Chiếc túi rồi sẽ rỗng
+title: Chiếc túi càng lấy càng đầy
+form: 2
+quote: "Mười một năm nay lúc nào tôi cũng sắp cạn."
+by: "Một chiếc túi, khi có người thử nhấc lên"
 ---
 
-::: sofar
-**Chuyện đã qua.** Gian thứ ba của Phố Thách Đố đầy bi. Đến nửa đêm, Alice và Oliver phải trả lời ba dòng về một cái túi. Mỗi giây có một viên bi rơi ra, và sau đó người ta được bỏ vào bao nhiêu viên nhỏ hơn cũng được. Nhà vô địch nói rằng nó dừng. Trong mấy giờ đầu hai anh em đã tìm ra cách biết những chuyện như thế: phải có cái gì đi một chiều, từng bước nguyên, tới một cái sàn. Oliver đã thấy một vị tướng thua dưới cầu cảng, và cậu nghĩ là tại vị tướng ấy có ít lính quá.
+Trên tấm thẻ buộc ở miệng túi, bà cô của bác Corbren viết nắn nót: *Bao giờ túi rỗng thì được về nhà.* Bà coi phòng máng lăn bi trước bác, và ai cũng biết bà là người mến khách.
+
+Trong túi có sáu quả bóng gỗ ghi số: hai quả số 3, một quả số 2 và ba quả số 1. Cách làm cho túi rỗng ghi ở mặt sau tấm thẻ.
+
+**Lấy một quả bóng ra. Sau đó muốn bỏ thêm bao nhiêu quả mới vào cũng được, một trăm, một triệu hay không quả nào. Nhưng quả mới nào cũng phải mang số nhỏ hơn quả vừa lấy ra.**
+
+Vậy lấy ra quả số 3 thì được bỏ vào các quả số 2 và số 1. Lấy ra quả số 2 thì chỉ được bỏ vào các quả số 1. Lấy ra quả số 1 thì không được bỏ gì vào, vì ở đây chẳng có số nào nhỏ hơn. Quả vừa lấy ra được đem cất xuống hầm.
+
+![Hình 1. Ba loại nước đi. Bên trái là quả lấy ra, bên phải là những quả được phép bỏ vào thay.](figs/01-vi.svg)
+
+Liệu chiếc túi có lúc nào phải rỗng không? Người chơi được tự quyết định trước mỗi nước đi sẽ lấy quả nào ra, bỏ những gì vào, và muốn ngang ngược đến đâu cũng được. Bạn hãy thử với những mẩu giấy và một cái nồi. Cố chơi sao cho cái nồi không bao giờ hết giấy xem.
+
+## Sáu quả, rồi một trăm năm mươi tám quả
+
+Alice lấy bóng ra, còn bác Corbren chở bóng mới từ dưới hầm lên bằng chiếc xe cút kít kêu cót két. Giáo sư Abel ngồi đọc sách trên chiếc ghế dài, chiếc túi cũng đặt trên ghế ấy.
+
+| Nước đi | Lấy ra | Bỏ vào | Số bóng trong túi |
+|---|---|---|---:|
+| lúc đầu | | | 6 |
+| 1 | một quả số 3 | bốn quả số 2, hai quả số 1 | 11 |
+| 2 | một quả số 2 | chín quả số 1 | 19 |
+| 3 | một quả số 1 | | 18 |
+| 4 | một quả số 3 | ba mươi quả số 2, mười hai quả số 1 | 59 |
+| 5 | một quả số 2 | một trăm quả số 1 | 158 |
+
+Sau mỗi nước đi, giáo sư lại lịch sự nhích sang một bên. Sau nước thứ năm thì ghế kín chỗ, và ông ngồi dưới sàn đọc tiếp.
+
+![Hình 2. Chiếc túi sau mỗi nước đi, và phần ghế còn lại.](figs/02-vi.svg)
+
+"Chẳng bao giờ rỗng được," Oliver nói. "Mình đã lấy ra năm quả, thế mà trong túi lại nhiều hơn lúc đầu một trăm năm mươi hai quả."
+
+Số bóng chỉ giảm khi ta lấy ra quả số 1, hoặc khi có ai lấy ra mà chẳng bỏ gì vào. Nếu đem cộng các số ghi trên bóng thì cũng chẳng khá hơn. Lúc đầu tổng là $3+3+2+1+1+1=11$, sau nước thứ nhất đã là $18$.
+
+## Bảng giá của Oliver
+
+Trong truyện về những chiếc chốt, cái lỗ gần đích nặng hơn cái lỗ dưới hầm, và nhờ vậy mà tìm ra lời giải. Oliver bèn cho mỗi loại bóng một trọng lượng: quả số 1 nặng $1$, quả số 2 nặng $10$, quả số 3 nặng $100$. Rồi cậu cân lại từ đầu.
+
+| Sau nước thứ | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Túi nặng | 213 | 155 | 154 | 153 | 365 | 455 |
+
+Ba nước đầu rất êm. Đến nước thứ tư, một quả số 3 ra đi, nhẹ bớt $100$, nhưng ba mươi quả số 2 và mười hai quả số 1 chui vào, nặng thêm $312$. Thế là bảng giá hỏng.
+
+"Thế thì cho quả số 3 nặng một nghìn," Oliver nói.
+
+Bác Corbren nhìn cậu, hiền từ, rồi nắm lấy càng xe. Quả số 1 phải nặng một chút, nếu không thì lấy quả ấy ra, túi chẳng nhẹ đi. Nhưng thế thì gom đủ nhiều quả số 1 là nặng hơn một quả số 2, dù quả số 2 nặng đến đâu, và bác Corbren sẽ chở lên đủ. Chẳng hạn quả số 1 nặng $1$. Quả số 2 nặng $10$ thì mười một quả số 1 là đủ, quả số 2 nặng một triệu thì một triệu lẻ một quả là đủ. Trọng lượng phải định trước khi chơi, còn xe bóng thì bác chất sau khi đã biết trọng lượng. Cho nên **không bảng giá nào đứng vững trước bác**.
+
+Lỗi là ở phép cộng, dù ta có chọn trọng lượng khéo đến đâu. Khi cộng lại, nhiều cái nhỏ gộp vào có thể nặng hơn một cái lớn, mà ở đây chuyện ấy không được phép xảy ra.
+
+## Chỗ đầu tiên quyết định
+
+Alice thôi không cộng nữa. Cô bé viết ba số lượng cạnh nhau, số quả 3 trước, rồi đến số quả 2, cuối cùng là số quả 1. Lúc đầu là $(2,1,3)$. Sau đó cô so sánh những bộ ba như thế theo cách từ điển xếp các từ.
+
+Trong từ điển, từ *áy náy* đứng trước từ *ba*. Chữ y trong *áy* đứng cuối bảng chữ cái, nhưng chẳng ai để ý, vì chữ cái đầu của hai từ là a và b đã quyết định xong. Chỉ khi chữ cái đầu giống nhau, người ta mới nhìn đến chữ cái thứ hai.
+
+Với các bộ số cũng vậy. **Đi từ trái sang phải đến chỗ đầu tiên mà hai bộ số khác nhau. Bộ nào có số nhỏ hơn ở chỗ ấy thì là bộ nhỏ hơn, phía sau có gì cũng mặc.** Cách so sánh này gọi là **thứ tự từ điển**.
+
+![Hình 3. Ba lần so sánh trong cuộc chơi của chúng ta. Ô có màu là chỗ khác nhau đầu tiên, và ô ấy quyết định. Những số nhạt thì không tính.](figs/03-vi.svg)
+
+Thế là $(0,33,125)$ nhỏ hơn $(2,1,3)$, tuy béo hơn rất nhiều. Bây giờ ta kiểm tra từng loại nước đi.
+
+| Lấy ra | Số quả 3 | Số quả 2 | Số quả 1 | Chỗ quyết định |
+|---|---|---|---|---|
+| quả số 3 | bớt 1 | giữ nguyên hoặc tăng | giữ nguyên hoặc tăng | số quả 3 |
+| quả số 2 | giữ nguyên | bớt 1 | giữ nguyên hoặc tăng | số quả 2 |
+| quả số 1 | giữ nguyên | giữ nguyên | bớt 1 | số quả 1 |
+
+Ở mỗi dòng, con số đầu tiên bị đổi, tính từ trái sang, đều giảm. Vậy nước đi nào cũng làm bộ số nhỏ đi, bất kể bao nhiêu xe bóng từ dưới hầm chở lên. Bộ số ấy là một nửa bất biến không lúc nào đứng yên, gồm ba số xếp theo một thứ tự cố định:
+
+$$(2,1,3)>(1,5,5)>(1,4,14)>(1,4,13)>(0,34,25)>(0,33,125)$$
+
+::: {.verse}
+**Lời bà cô dặn sau tấm thẻ**
+
+| Rút ra một quả số ba,
+| Số hai, số một cả nhà kéo sang.
+| Rút hai, số một rộn ràng
+| Ùa vào, túi béo, hai càng ít đi.
+| Bao giờ cạn túi, hỏi chi,
+| Chẳng ai nói trước, đến kỳ thì thôi.
 :::
 
-"Cháu cuộc là lúc đóng cửa thì nó vẫn chạy," Oliver nói.
+## Vì sao phải có lúc kết thúc
 
-Bà quét dọn tựa vào chổi. "Còn nếu không?"
+Alice chưa yên tâm. Một số tự nhiên giảm dần thì chỉ có hữu hạn bậc để đi xuống đến số 0. Còn dưới bộ $(1,0,0)$ lại có vô số bộ khác: $(0,1,0)$, $(0,2,0)$, $(0,1000,7)$ và nhiều nữa. Sao không thể lang thang mãi trong đám ấy?
 
-"Thì cháu quét. Quét cả gian."
+Hãy nhìn riêng các quả số 3. Không nước đi nào bỏ quả số 3 vào túi, nên số quả 3 không bao giờ tăng, và chỉ giảm được vài lần, với chiếc túi của chúng ta thì nhiều nhất là hai lần. Sau lần giảm cuối cùng, không ai lấy ra quả số 3 nào nữa. Có thể trong túi vẫn còn một quả số 3 mà người chơi không muốn đụng đến. Chẳng sao cả: quả số 3 nằm yên trong túi thì không kéo thêm gì vào.
 
-"Còn nếu có?"
+Từ lúc ấy cũng không còn quả số 2 mới nào vào túi, vì quả số 2 chỉ vào thay cho quả số 3. Thế là bây giờ số quả 2 chỉ còn có thể giảm. Có thể đó là một số khổng lồ. Nhưng đó cũng là một số tự nhiên, và sẽ đến lần giảm cuối cùng.
 
-"Thì bà quét ạ."
+Từ lúc ấy không còn quả số 1 mới nào vào túi, và mỗi nước đi lấy bớt một quả số 1. Vậy các nước đi phải có lúc hết. Còn vì sao khi ấy túi lại rỗng? Hễ trong túi còn bóng, dù mang số mấy, thì vẫn lấy được quả ấy ra. Cho nên **cuộc chơi chỉ có thể dừng khi túi rỗng**, và quả số 3 chẳng ai muốn đụng kia rồi cũng phải ra khỏi túi.
 
-"Đằng nào tôi chẳng phải quét," bà nói, và bà bắt tay.
+![Hình 4. Trọn một cuộc chơi, từ hai quả số 3 đến chiếc túi rỗng, gồm 23 nước đi. Sau lần giảm cuối cùng của quả số 3, không quả số 2 nào vào thêm. Sau lần giảm cuối cùng của quả số 2, không quả số 1 nào vào thêm.](figs/04-vi.svg)
 
-Đồng hồ vừa đánh chín tiếng. Talbrisk trèo lên chỗ cái móc, nắm lấy cái nút bần và rút nó ra khỏi túi. *Cạch.* Một viên bi to như quả táo rơi xuống sàn gỗ, lăn ngang qua gian và nằm im bên giày của Alice. Trên viên bi có số 3.
+Nếu có bốn hay mười loại bóng, ta lặp lại cách nghĩ ấy bốn lần hay mười lần. Vậy với những bộ số có **độ dài cố định** gồm toàn số tự nhiên, không bộ nào giảm mãi được theo thứ tự từ điển.
 
-"Một!" đám đông reo.
+## Chắc chắn hết, nhưng không có ngày
 
-"Nhỏ hơn!" Talbrisk hô. "Bao nhiêu cũng được! Bao nhiêu cũng được! Bao nhiêu cũng được, miễn là nhỏ hơn!"
+"Vậy bao giờ thì rỗng?" giáo sư Abel hỏi từ dưới sàn.
 
-## Táo, óc chó, đậu
+Ta lấy trường hợp nhỏ nhất: trong túi chỉ có một quả số 2. Nước đầu tiên lấy quả ấy ra và bỏ vào một số quả số 1. Sau đó mỗi nước lấy đi một quả.
 
-Bên cạnh túi có ba cái thùng. Thùng thứ nhất đựng những viên số 3, to như quả táo. Thùng thứ hai đựng những viên số 2, to như quả óc chó. Thùng thứ ba giống cái bồn tắm hơn, đựng những viên số 1. Chúng to bằng hạt đậu, và trên miệng thùng có treo một cái ca sắt. Mỗi ca được một trăm hạt.
+| Số quả 1 bỏ vào thay quả số 2 | 0 | 5 | 100 | 1 000 000 |
+|---|---:|---:|---:|---:|
+| Số nước đi đến khi túi rỗng | 1 | 6 | 101 | 1 000 001 |
 
-Oliver đứng trên thang. Vừa rơi một quả táo, nên cậu được bỏ cả óc chó lẫn đậu. Cậu cẩn thận. Cậu bỏ vào ba quả óc chó.
+Cuộc chơi nào cũng có lúc kết thúc. Nhưng không có số nước đi nào đủ cho mọi cuộc chơi, vì bác Corbren bao giờ cũng chở thêm được một quả. Ngay từ đầu, câu "rồi sẽ xong" là đúng, còn câu "sau một triệu nước là xong" thì không.
 
-*Cạch.* Một giây sau, một quả đã lại ra ngoài. Sau óc chó thì chỉ được bỏ đậu. Cậu cầm ca và đổ. Một ca, hai, năm, chín ca. Chín trăm hạt đậu chảy vào túi, lọt qua giữa hai quả óc chó và xuống tận cái lỗ.
+![Hình 5. Từ một quả số 2, có thể xảy ra những gì. Mỗi hàng là một cuộc chơi, hàng nào cũng có chỗ kết thúc. Không có hàng nào dài nhất.](figs/05-vi.svg)
 
-*Tách*, cái túi kêu. *Tách. Tách. Tách.*
+Đó cũng là lý do sâu hơn khiến Oliver không tìm được trọng lượng. Giả sử túi nào cũng có một số tự nhiên đi kèm, và cứ mỗi nước đi thì số ấy lại giảm. Nếu với chiếc túi chỉ có một quả số 2, số ấy là $500$ thì có nhiều nhất $500$ nước đi. Nhưng bác Corbren chở lên năm trăm quả số 1, và cuộc chơi dài $501$ nước. Thay $500$ bằng số nào khác thì cũng vậy. Cho nên **không có một số tự nhiên duy nhất nào** giảm ở mọi nước đi, và ta thật sự cần đến cả bộ ba.
 
-"Thấy chưa?" Oliver nói. "Một viên ra, chín trăm viên vào. Nó đầy lên chứ có rỗng đi đâu!" Cậu lại nhúng ca vào thùng.
+## Cuốn từ điển không có trang đầu
 
-"Vừa rơi một hạt đậu," Talbrisk nói. "Chỉ được bỏ viên nhỏ hơn."
+Mấy chữ "độ dài cố định" rất dễ bị đọc lướt. Trong từ điển thật, các từ dài ngắn khác nhau. Alice tưởng tượng một xứ sở mà dân ở đó chỉ nói được hai âm a và b, rồi viết ra vài từ trong từ điển của họ:
 
-"Cái gì nhỏ hơn hạt đậu ạ?"
+$$\text{b},\quad \text{ab},\quad \text{aab},\quad \text{aaab},\quad \text{aaaab},\ \ldots$$
 
-"Không có gì," Talbrisk nói và dang hai tay, như thể đó là tin vui nhất buổi tối. "Ở đây không có thứ gì như thế."
+![Hình 6. Từ viết sau đứng gần đầu từ điển hơn từ viết trước. Lúc nào cũng tìm được thêm một từ nữa, và không từ nào trong số này đứng đầu.](figs/06-vi.svg)
 
-Vậy là Oliver phải chờ. Hai quả óc chó ngồi ở trên, đậu chảy ra ở dưới, và cậu không được đổ gì trước khi quả óc chó sau rơi. Chín trăm giây là mười lăm phút. Cậu ngồi xuống thang, cái ca đặt trên đầu gối.
+Từ *ab* đứng trước *b*, vì a đứng trước b. Từ *aab* đứng trước *ab*: chữ cái đầu giống nhau, đến chỗ thứ hai thì a đứng trước b. Cứ thế mà đi mãi được. Mỗi từ dài hơn từ trước một chỗ, nên lần nào chỗ quyết định cũng là một chỗ mới. Với chiếc túi, chuyện này không xảy ra, vì bộ số có ba chỗ và không bao giờ mọc thêm chỗ thứ tư.
 
-![Hình 1. Cái túi lúc chín giờ. Sau một quả táo thì được bỏ óc chó và đậu, sau một quả óc chó thì chỉ được bỏ đậu, còn sau một hạt đậu thì không được bỏ gì.](figs/4-bag.svg)
+## Con đường đã đi
 
-## Cái gì đi xuống?
+Dấu hiệu của loại bài này là một nước đi làm một thứ bớt đi, còn những thứ khác thì có thể tăng lên bao nhiêu cũng được. Khi ấy hãy hỏi thứ nào quan trọng hơn, thứ nào kém hơn, viết chúng ra theo thứ tự ấy, rồi xem ở mỗi loại nước đi, chỗ đầu tiên thay đổi có giảm hay không.
 
-Alice đã mở trang sổ có đầu đề "Cái gì đi một chiều". Cô có thì giờ, và cô thử mọi thứ đếm được.
+![Hình 7. Từ đống bóng đến bộ ba số. Ô cuối cùng ghi điều mà bộ số không cho biết.](figs/07-vi.svg)
 
-Số bi trong túi: lúc đầu một, rồi ba, rồi chín trăm linh hai, rồi chín trăm linh một. Vô ích. Cộng các số in trên bi: ba, rồi sáu, rồi chín trăm linh bốn. Còn tệ hơn.
+Gần tối, chiếc xe cút kít long mất bánh. Bác Corbren dựng xe vào góc, và từ đó không còn quả bóng mới nào. Trong túi còn $33+125=158$ quả. Sau $158$ nước nữa, tất cả là $163$ nước, chiếc túi đổ xẹp xuống vì chẳng còn gì bên trong chống đỡ, còn giáo sư Abel lại ngồi lên ghế và giở sang trang.
 
-"Có khi nhà vô địch sai," Oliver nói từ trên thang.
-
-"Nhà vô địch không bao giờ sai."
-
-"Thế thì phải có cái gì đi xuống."
-
-"Có chứ," Alice nói. "Chỉ là em chưa thấy. Hễ cái này xuống thì cái khác lại lên." Cô cắn bút chì. "Cái gì *không bao giờ* lên được?"
-
-Họ nghĩ. Cái túi cứ tách, tách.
-
-"Táo," Oliver nói. "Không ai bỏ thêm táo được. Chẳng có gì to hơn nó cả."
-
-"Vậy số táo chỉ có xuống. Lúc trước có một, bây giờ không còn, và sẽ mãi như thế." Cô viết số không. "Còn óc chó?"
-
-"Cứ có táo rơi là anh bỏ được óc chó vào."
-
-"Làm gì còn táo nữa."
-
-Cậu im lặng ba hạt đậu. "Vậy óc chó không bao giờ nhiều thêm được nữa," cậu nói. "Hai. Rồi một. Rồi không. Anh chẳng làm gì được."
-
-"Còn đậu thì anh cứ được thêm mãi. Nhưng chỉ khi một quả óc chó ra đi."
-
-Cô xoay ngang cuốn sổ và viết ba số cạnh nhau. Táo bên trái, óc chó ở giữa, đậu bên phải. Mỗi giây một dòng.
-
-![Hình 2. Ba con số của Alice. Bên trái là táo, ở giữa là óc chó, bên phải là đậu. Từ dòng này sang dòng sau, hãy so từ bên trái. Con số đầu tiên thay đổi thì đi về đâu?](figs/4-lines.svg)
-
-"Trông như cái đồng hồ," Oliver nói.
-
-Đúng là giống thật. Giờ, phút, giây. "Như cái đồng hồ trong bếp," Alice nói, "loại chạy ngược ấy. Khi nó chỉ một giờ, không phút, không giây, thì tiếp theo là gì?"
-
-"Không giờ, năm mươi chín, năm mươi chín."
-
-"Số phút lên, lên những năm mươi chín. Số giây cũng thế. Vậy có phải còn nhiều thời gian hơn không?"
-
-"Không! Ít đi một giây chứ. Số giờ xuống, và cái ấy quan trọng hơn tất cả những số sau."
-
-Họ cúi xuống trang giấy, và hai cái đầu cụng vào nhau. Một, không, không. Không, ba, không. Số thứ nhất đã xuống, và những số sau nó muốn nhảy thế nào thì nhảy. Không, ba, không. Không, hai, chín trăm. Số thứ nhất đứng yên, số thứ hai xuống, số thứ ba nhảy lên. Rồi đến đậu. Chín trăm, tám trăm chín mươi chín. Hai số đầu đứng yên, và số thứ ba xuống.
-
-"Phải nhìn từ bên trái," Alice nói chậm rãi. "Con số đầu tiên thay đổi thì đi *xuống*. Lần nào cũng vậy. Nó không thể làm khác. Viên rơi ra là một viên loại ấy, còn những viên anh bỏ vào thì luôn ở phía bên phải."
-
-"Trên đồng hồ thì nó nhảy lên năm mươi chín," Oliver nói. "Còn ở đây anh bảo bao nhiêu thì nó nhảy lên bấy nhiêu."
-
-"Anh bảo bao nhiêu cũng được. Nhưng mất một quả óc chó."
-
-## Thứ tự trong từ điển
-
-"Có một loại sách xếp đúng như thế," giáo sư nói. Ông đang cầm viên bi to như quả táo, và trông ông như đang cân nhắc xem có nên cắn một miếng không. "Trong từ điển, *âm* đứng trước *ba*, dù chữ m đứng sau chữ a rất xa. Chừng nào chữ đầu còn khác nhau thì không ai hỏi đến chữ thứ hai. Người ta gọi đó là thứ tự từ điển. Việc gì trước thì xét trước."
-
-"Nhưng đồng hồ chỉ có từng ấy giây," Oliver nói. "Nó phải dừng. Còn khi cháu được chọn số thì sao ạ? Nó có phải dừng không?"
-
-Đó là một câu hỏi hay, và Alice không trả lời ngay. Giây của đồng hồ trong bếp thì đếm được. Ở đây chưa ai đếm được gì.
-
-"Bắt đầu từ bên trái," cô nói. "Số táo không lên được. Nó xuống vài lần, rồi đến một lúc nó đứng yên mãi. Vì nó là số nguyên."
-
-"Từng bước nguyên," Oliver nói. Dù sao đó cũng là điều luật của cậu.
-
-"Từ lúc ấy không ai bỏ thêm óc chó được nữa. Vậy số óc chó cũng không lên được. Nó xuống vài lần rồi cũng đứng yên. Từ lúc ấy không ai bỏ thêm đậu được nữa."
-
-"Thế là đậu chỉ còn xuống." Cậu nhìn vào cái ca. "Hết hạt này đến hạt khác. Cho đến khi hết."
-
-"Lúc nào cũng có một quả óc chó *cuối cùng*," Alice nói. "Không biết là khi nào. Nhưng có. Và sau nó thì anh chỉ còn ngồi nhìn thôi."
-
-Cô viết xuống dưới dòng về những người lính của vị tướng. *Ba con số, và số đầu tiên thay đổi thì đi xuống.*
-
-*Cạch*, cái túi kêu. Lúc ấy là chín giờ mười lăm, và quả óc chó thứ hai nằm trên sàn.
-
-## Chín nghìn
-
-Oliver đổ vào hai mươi mốt ca. Rồi cậu ngồi trên thang tính toán rất lâu, và nhìn lưng cũng biết là cậu đang có một ý.
-
-"Nó phải dừng," cuối cùng cậu nói. "Được. Nhưng có ai bảo nó phải dừng *hôm nay* đâu."
-
-Alice ngẩng lên.
-
-"Quả óc chó cuối cùng rơi lúc mười giờ kém mười. Khi ấy anh còn được đổ một lần nữa. Từ đó đến nửa đêm là một trăm ba mươi phút. Bảy nghìn tám trăm giây. Nếu anh bỏ vào nhiều hơn thế thì lúc đóng cửa nó vẫn chạy." Cậu nhảy xuống thang. "Anh lấy chín nghìn cho chắc. Phải có xô!"
-
-Họ cần chín cái xô, mỗi xô mười ca. Ông béo xách, hai cậu con trai xách, còn anh thủy thủ đứng giữa vì anh biết những việc thế này phải làm ra sao. "Thế bao giờ thì xong?" anh hỏi, khi cái xô thứ tư đi qua tay. Ai cũng bận tay nên không ai trả lời.
-
-Mười giờ kém mười, quả óc chó cuối cùng rơi. *Cạch.* Cả dây người chuyển động. Chín cái xô đi lên thang, và chín nghìn hạt đậu ầm ầm đổ vào túi da, đến nỗi nó phình ra khỏi tường như con bò no cỏ. Rồi cả gian im lặng.
-
-*Tách. Tách. Tách.*
-
-"Chín nghìn giây," Oliver nói. "Hai tiếng rưỡi. Nó sẽ chạy đến mười hai giờ hai mươi." Đậu dính trên tóc cậu, đậu chui vào cổ áo cậu. Cậu ngồi xuống cạnh Alice, như người đã làm xong việc của một ngày. "Anh thắng rồi."
-
-![Hình 3. Buổi tối của cái túi. Mỗi quả óc chó rơi đưa cái túi sang cột tiếp theo, và ở đó Oliver muốn bắt đầu cao bao nhiêu cũng được. Sau cột cuối cùng còn cột nào không?](figs/4-stairs.svg)
-
-## Lần thứ ba
-
-"Lúc mình vào, Talbrisk hô câu gì nhỉ?" Alice hỏi.
-
-"Rằng nửa đêm đóng cửa."
-
-"Rồi sao nữa?"
-
-"Rằng nửa đêm đóng cửa. Ông ấy nói cái gì cũng ba lần."
-
-"Thế lần thứ ba?"
-
-Oliver mở miệng ra rồi lại ngậm vào. Cậu không nghe. Có ai nghe bao giờ đâu. Nhưng Talbrisk đang ngồi trên thang ngay phía trên, và ông đã chờ câu hỏi này nhiều năm rồi.
-
-"Nửa đêm đóng cửa," ông nói, và lần này ông nói nhỏ, "nếu đến lúc ấy thứ cuối cùng đã dừng."
-
-*Tách*, cái túi kêu.
-
-"Họ không đóng cửa lúc nửa đêm," Alice nói. "Họ đóng cửa khi nó rỗng. Nó còn chạy thì họ còn mở."
-
-"Vậy anh bỏ thêm! Chín mươi nghìn!"
-
-"Thì họ đóng cửa muộn hơn một ngày. Và lúc ấy nó cũng rỗng." Cô thương cậu, nhưng cô vẫn nói. "Anh cuộc là lúc họ đóng cửa thì nó vẫn chạy. Nhưng họ chờ đến khi nó dừng. Mà nó phải dừng. Chính anh vừa chứng minh đấy thôi."
-
-Oliver nhìn lên tường. Ở đó, bằng chính chữ của cậu, viết khá to, là hai chữ PHẢI DỪNG.
-
-"Vậy là anh thua," cậu nói, "từ trước hạt đậu đầu tiên."
-
-"Từ trước quả táo," Alice nói.
-
-Bà quét dọn không cười. Trông bà cũng chẳng giống người thắng cuộc. Bà ngồi xuống cái ghế băng cạnh cửa, bên đôi giày của mình.
-
-"Mười hai giờ hai mươi," bà nói. "Được. Đó là hôm nay. Còn mai thì người khác đứng trên kia." Bà nhìn tấm bảng, nơi dòng giữa vẫn còn trống. "Hai cháu thông minh. Cho tôi hỏi một câu. Tối nào người ta cũng làm thế, thì nó kéo dài bao lâu? Lâu nhất ấy?"
-
-Alice tính nhẩm trong đầu, và không ra được gì. Cái đó tùy ở chỗ có người đứng trên thang nói số mấy. "Cháu không biết ạ," cô nói. "Nó sẽ dừng. Hơn thế thì cháu không nói được."
-
-"Ừ," bà nói. "Ba mươi năm trước người ta cũng bảo tôi thế." Bà nhìn đôi giày. "Chỉ là con bé cứ ngủ quên ở dưới kia, trên cát."
-
-Không ai nói gì. Oliver đứng dậy, đi đến và cầm lấy cái chổi trong tay bà. Nó dài gấp rưỡi người cậu, và nhát đầu tiên đã đập bẹp mái tóc cậu.
-
-Đồng hồ trên cầu cảng đánh mười tiếng.
-
-![Hình 4. Mười giờ. Cái túi vẫn chạy, và không ai nói được một cái túi như thế chạy lâu nhất là bao lâu.](figs/4-broom.svg)
+Từ trưa ông đã biết thế nào cũng có lúc này, mà chẳng thể nói cho ai biết là lúc nào. Liệu có thứ gì mà ngay từ đầu ta đã nói được khi nào xong, đúng đến từng phút?
 
 ## Bí mật toán học
 
-Viết trạng thái của túi thành một danh sách $(a, w, p)$: số táo, số óc chó và số đậu. Một danh sách **nhỏ hơn** danh sách kia nếu ở chỗ đầu tiên chúng khác nhau, số của nó nhỏ hơn. Đó là thứ tự từ điển. Vậy
+> **Thứ tự từ điển.** Cho hai bộ số khác nhau, dài bằng nhau $a=(a_1,\ldots,a_k)$ và $b=(b_1,\ldots,b_k)$. Gọi $i$ là chỗ đầu tiên có $a_i\neq b_i$. Khi đó $a < b$ nếu $a_i<b_i$.
+>
+> **Phải dừng.** Nếu mọi số trong bộ đều là số tự nhiên thì không bộ số nào có độ dài cố định $k$ giảm mãi được theo thứ tự này. Số thứ nhất không bao giờ tăng, nên chỉ giảm hữu hạn lần. Sau lần giảm cuối cùng của số thứ nhất, số thứ hai cũng như vậy, và cứ thế đến số cuối cùng. Với trò chơi chiếc túi, hễ còn bóng là còn nước đi, nên bộ số cuối cùng là $(0,0,0)$.
+>
+> **Chiếc túi.** Nếu có $c_j$ quả bóng mang số $j$ thì mỗi nước đi làm bộ $(c_3,c_2,c_1)$ nhỏ đi. Vậy cuộc chơi nào cũng kết thúc.
+>
+> **Không có giới hạn chung.** Từ bộ $(0,1,0)$ có những cuộc chơi dài $m+1$ nước, với mỗi $m=0,1,2,\ldots$
 
-$$(1,0,0) > (0,3,0) > (0,2,900) > (0,2,899) .$$
+Con số nhỏ ở dưới mỗi chữ cái chỉ cho biết đó là chỗ thứ mấy trong bộ: $a_2$ là số thứ hai của $a$.
 
-Khi một viên rơi, một trong ba số giảm đi $1$. Những viên bỏ vào đều nhỏ hơn viên ấy, nên chúng chỉ làm thay đổi các số ở xa hơn về bên phải. Vì thế *mỗi* viên rơi đều làm danh sách nhỏ đi.
+## Sổ tay của Alice
 
-**Một danh sách các số tự nhiên không thể nhỏ đi mãi mãi.** Số thứ nhất không bao giờ tăng, vì nếu tăng thì danh sách đã lớn hơn. Một số tự nhiên không bao giờ tăng thì chỉ giảm được hữu hạn lần, và từ một lúc nào đó nó đứng yên. Từ lúc ấy số thứ hai quyết định, và với nó cũng vậy. Cuối cùng chỉ còn số cuối, và số ấy cũng có sàn. Chứng minh này đúng cho danh sách bốn số hay một trăm số, miễn là mọi danh sách đều dài bằng nhau.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chỗ đầu tiên quyết định | Từ *áy náy* đứng trước từ *ba* | So sánh các bộ số mà không cần cộng |
+| Không có trọng lượng cố định | Bác Corbren và chiếc xe cút kít | Biết khi nào phép cộng không giúp được |
+| Hết chỗ này đến chỗ khác | Quả 3 cuối cùng, quả 2 cuối cùng, quả 1 cuối cùng | Hiểu vì sao bộ số cứ giảm thì phải dừng |
+| Chắc chắn hết, không có ngày | Một quả số 2 và một triệu quả số 1 | Phân biệt "sẽ xong" với "sẽ xong trước lúc nào" |
+| Độ dài cố định | b, ab, aab, aaab | Thấy chỗ mà thứ tự từ điển không hứa gì |
 
-Vậy cái túi sẽ rỗng, dù người ta bỏ gì vào. Nhưng mất bao lâu? Nếu trong túi có một quả óc chó và sau nó là $m$ hạt đậu thì có đúng $m + 1$ viên rơi. Mà $m$ thì là số nào cũng được.
+## Thử nghĩ xem
 
-::: verse
-| Đã đi chỉ xuống không lên,
-| bước nào cũng trọn, dưới nền là thôi.
-| Nghìn viên bi nhỏ thêm rồi,
-| túi kia cũng rỗng, hết chơi, đi về.
+1. Hãy xếp các bộ số sau từ nhỏ đến lớn: $(1,5,2)$, $(1,4,9)$, $(0,9,9)$, $(1,5,0)$.
+2. Có người đổi luật: lấy ra một quả số 1 thì được bỏ vào một quả số 1 mới. Dòng nào trong bảng các loại nước đi bị hỏng, và có thể chơi mãi không?
+3. Một vị khách có mấy đồng bạc và mấy đồng xu lẻ. Mỗi nước đi, ông hoặc cho đi một đồng xu lẻ, hoặc cho đi một đồng bạc rồi nhận về bao nhiêu đồng xu lẻ tùy thích. Ông có phải dừng lại không? Ngay từ đầu có nói được ông đi nhiều nhất bao nhiêu nước không?
+
+::: {.answers}
+**Lời giải.** 1. $(0,9,9)$, $(1,4,9)$, $(1,5,0)$, $(1,5,2)$. Hai bộ cuối giống nhau ở hai chỗ đầu, nên chỗ thứ ba quyết định. 2. Dòng cuối cùng. Lấy ra một quả số 1 và bỏ vào một quả số 1 thì bộ số giữ nguyên, và ta có thể lặp lại mãi. 3. Ông phải dừng, vì bộ (số đồng bạc, số đồng xu lẻ) nhỏ đi sau mỗi nước. Nếu ông có ít nhất một đồng bạc thì không con số nào đủ lớn cho mọi cuộc chơi, vì ông có thể xin nhiều đồng xu lẻ hơn con số ấy. Nếu không có đồng bạc nào thì số nước đi đúng bằng số đồng xu lẻ.
 :::
 
-## Thử tại nhà: cái túi giấy
+## Ghi chú lịch sử
 
-Bạn cần một cái túi, một con xúc xắc và nhiều mẩu giấy nhỏ. Viết số 3 lên một mẩu rồi bỏ vào túi. Sau đó rút mà không nhìn. Rút được số 3 thì tung xúc xắc và bỏ vào từng ấy số 2. Rút được số 2 thì tung và bỏ vào từng ấy số 1. Rút được số 1 thì không làm gì. Sau mỗi mẩu, hãy viết ba con số như Alice, và xem số nào thay đổi đầu tiên. Khi túi rỗng, đếm xem bạn đã rút bao nhiêu mẩu. Có thể lâu hơn không? Lâu nhất là bao nhiêu?
+**Liệu có lúc nào dừng?** Tháng 6 năm 1949, ở Cambridge có một hội nghị về những chiếc máy tính mới, và Alan Turing đến nói về cách kiểm tra một bản chỉ dẫn dài viết cho máy. Ông còn đòi phải có lý do khiến máy chạy rồi sẽ dừng. Ông cho rằng với một nhà toán học, cách tự nhiên là chỉ ra một đại lượng cứ nhỏ dần, và ông nhắc đến các số thứ tự (ordinal) trong lý thuyết tập hợp. Những bộ ba số của chúng ta, xếp theo thứ tự từ điển, là một ví dụ nhỏ về loại số này. Với người thấy cách ấy uyên bác quá, ông có một cách giản dị hơn dùng số tự nhiên, vì máy của ông không chứa được số nào lớn hơn $2^{40}$.
 
-::: {.play #empty-bag}
-![](figs/play-still.svg)
-
-**Cái túi.** Hãy chạm vào một loại bi, và một viên rơi ra. Trước đó bạn được chọn sẽ bỏ vào bao nhiêu viên của mỗi loại nhỏ hơn. Ba con số đứng cạnh nhau, và số đầu tiên thay đổi được đánh dấu. Bạn có làm cho túi chạy lâu hơn túi của Oliver được không? Có làm cho nó chạy mãi mãi được không? *Trên giấy: làm như với cái túi giấy.*
-:::
-
-## Câu đố
-
-1. Hãy xếp bốn danh sách này từ lớn đến nhỏ: $(1, 5, 2)$, $(1, 4, 9)$, $(0, 9, 9)$, $(1, 5, 0)$.
-2. Trong túi có một quả táo. Có người muốn đúng năm viên rơi rồi túi rỗng. Người ấy có thể bỏ gì vào?
-3. Một cái ví đựng xu bạc và xu đồng. Mỗi lượt bạn tiêu một xu đồng, hoặc đổi một xu bạc lấy bao nhiêu xu đồng tùy bạn. Ví có nhất định rỗng không? Và nếu lúc đầu trong ví có một xu bạc, có nói được nhiều nhất là mấy lượt không?
-
-::: answers
-**1.** $(1,5,2)$, $(1,5,0)$, $(1,4,9)$, $(0,9,9)$. Hai danh sách đầu giống nhau ở hai chỗ, nên chỗ thứ ba quyết định. **2.** Chẳng hạn bốn hạt đậu sau quả táo. Hoặc một quả óc chó sau quả táo, rồi ba hạt đậu sau quả óc chó. **3.** Có. Hãy xét cặp số xu bạc và xu đồng, so xu bạc trước. Lượt nào cũng làm nó nhỏ đi. Nhưng không ai nói được nhiều nhất là mấy lượt: với một xu bạc, người ta đổi được bao nhiêu xu đồng cũng được.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Trong từ điển, các từ dài ngắn khác nhau, và ở đó thì hỏng. Các từ *b*, *ab*, *aab*, *aaab* và cứ thế đứng mỗi lúc một gần đầu sách hơn, và không bao giờ hết. Chứng minh cần những danh sách dài bằng nhau. Alice thì có ba con số từ giây đầu đến giây cuối.
-
-Còn nữa, không cái túi da nào chứa nổi chín nghìn viên bi, và không cái thang nào chịu nổi ông béo.
-
-## Trên bến tàu
-
-Hạt đậu không muốn bị quét. Nó chạy trước cái chổi, đứng chờ, rồi lại chạy. Oliver đã quét cùng một góc ba lần, mà góc ấy chẳng vắng thêm chút nào.
-
-"Từ ngoài vào trong," bà quét dọn nói. Bà nhìn cậu một lúc, rồi thở dài và đi đến một cái máng dài gần sàn. Trong máng có mười viên bi to mang số nằm thành hàng, và không viên nào nằm đúng chỗ. "Phải xếp đúng thứ tự mấy viên này thì tôi mới được về. Mà chỉ đổi chỗ được hai viên nằm cạnh nhau. Máng hẹp quá, không làm cách khác được."
-
-"Việc ấy mất bao lâu ạ?" Alice hỏi.
-
-"Còn tùy," bà nói. "Ở đây cái gì cũng còn tùy."
-
-Alice quỳ xuống bên cái máng. "Lần này," cô nói, "có khi không tùy đâu ạ."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Ba trang về chuyện dừng lại**
-
-Ngày 24 tháng 6 năm 1949, Alan Turing đọc một bài nói chuyện ở Cambridge. Ở đó người ta vừa làm xong một cái máy tính mới. Ông hỏi làm sao biết chắc một chương trình làm đúng việc, và làm sao biết chắc có lúc nó dừng. Với câu thứ hai ông khuyên: hãy tìm một thứ cứ mỗi bước lại ít đi, và dùng hết khi máy dừng. Ví dụ của ông có vòng lặp này nằm trong vòng lặp kia, như phút nằm trong giờ. Bài chỉ dài ba trang. Hầu như không ai để ý. Khoảng hai mươi năm sau, những người khác lại nghĩ ra đúng điều ấy.
-
-*Nguồn: The Turing Digital Archive, AMT/B/8; C. B. Jones, Turing and Software Verification, Đại học Newcastle, CS-TR-1441, 2014.*
-:::
-
-::: card
-**Có thật đấy · Con rắn lúc nào cũng thua**
-
-Năm 1982, Laurie Kirby và Jeff Paris nghĩ ra một trận đấu với con hydra. Nó trông như một cái cây, và mỗi lần ta chặt một cái đầu. Nếu cái đầu không mọc thẳng từ đất thì cả một mảng cây mọc lại, mọc nhiều lần, và ta còn được chọn mọc lại mấy lần. Con hydra to mãi ra. Vậy mà lần nào ta cũng thắng, dù đánh dở đến đâu. Chỉ có điều, nếu chỉ dùng những quy tắc quen thuộc của số tự nhiên thì không ai chứng minh được việc ấy. Kirby và Paris cũng đã chứng minh cả điều này.
-
-*Nguồn: L. Kirby và J. Paris, Accessible independence results for Peano arithmetic, Bulletin of the London Mathematical Society 14 (1982); Andrej Bauer, The hydra game, 2008.*
-:::
-
-::: links
-**Truyện sau:** 3.5, *Lâu nhất là bao lâu?*, nơi lần đầu tiên sau ba mươi năm bà quét dọn được nghe một con số.
-
-**Quay lại:** 3.1, *Chỉ một chiều*, nơi Talbrisk đã nói đủ ba lần.
-
-**Bưu thiếp từ ga D2** (Tổ hợp): *"Oliver thân mến, theo ý cậu chúng tôi đã đếm đậu của cậu. Được mười hai nghìn hạt, và một quả óc chó không phải của chúng tôi. Tiền công đếm là mỗi hạt một giây. Chúng tôi không vội. Edmund & Sons, Danh sách và Hóa đơn."*
-
-**Trong Math3 Handbook:** D11, mục 3.4, định nghĩa `def:mono-lex` và định lý `thm:mono-lex-wellfounded`.
-:::
+*Nguồn: C. B. Jones, "Turing and Software Verification", Đại học Newcastle, báo cáo kỹ thuật CS-TR-1441, 2014; A. Turing, "Checking a large routine", 1949, Turing Digital Archive, AMT/B/8.*

@@ -1,61 +1,86 @@
-"""The numbers of D11 3.1: the Grumbler with its twelve discs, every way of mending it, and the frames of the puzzles."""
+"""The numbers of D11 3.1: a board of nine flaps, six bells and the total of the whole board."""
 from itertools import product
+from random import Random
 
-START = ((-5, -5, 4, 6), (3, 1, 1, -6), (2, 4, -4, 1))
-WAY = (('r', 1), ('c', 0), ('c', 1), ('c', 2), ('r', 2), ('c', 2))      # Oliver's six turns
-
-
-def total(t): return sum(map(sum, t))
-
-
-def sizes(t): return sum(abs(v) for row in t for v in row)
+START = (2, 3, -1, -1, 6, -6, 5, 2, -6)
+LINES = [(0, 1, 2), (3, 4, 5), (6, 7, 8), (0, 3, 6), (1, 4, 7), (2, 5, 8)]  # rows 1 to 3, then columns 1 to 3
+PULLS = [1, 4, 0, 2, 3]  # Oliver: row 2, column 2, row 1, row 3, column 1
+OTHER = [1, 5, 4]        # the way to the other silent board: row 2, column 3, column 2
 
 
-def lines(t):
-    """The sum of each row and each column."""
-    return {('r', i): sum(row) for i, row in enumerate(t)} | {('c', j): sum(c) for j, c in enumerate(zip(*t, strict=True))}
+def line_sum(board, i):
+    return sum(board[j] for j in LINES[i])
 
 
-def bad(t): return [m for m, s in lines(t).items() if s < 0]
+def ringing(board):
+    return [i for i in range(6) if line_sum(board, i) < 0]
 
 
-def flip(t, m):
-    k, n = m
-    return tuple(tuple(-v if (i if k == 'r' else j) == n else v for j, v in enumerate(row)) for i, row in enumerate(t))
+def pull(board, i):
+    return tuple(-v if j in LINES[i] else v for j, v in enumerate(board))
 
 
-def states(way=WAY, t=START):
-    out = [t]
-    for m in way: out.append(flip(out[-1], m))
-    return out
+def run(board, pulls):
+    boards = [board]
+    for i in pulls:
+        boards.append(pull(boards[-1], i))
+    return boards
 
 
-def ways(t, memo):
-    """Fewest turns, most turns and all quiet frames that one can reach by turning a grumbling line."""
-    if t not in memo:
-        r = [ways(flip(t, m), memo) for m in bad(t)]
-        memo[t] = (1+min(x[0] for x in r), 1+max(x[1] for x in r), set().union(*(x[2] for x in r))) if r else (0, 0, {t})
-    return memo[t]
+RUN = run(START, PULLS)
+TOTALS = [sum(b) for b in RUN]
+BELLS = [len(ringing(b)) for b in RUN]
+MINUS = [sum(v < 0 for v in b) for b in RUN]
+CEILING = sum(map(abs, START))
+
+
+def ends(board):
+    """All silent boards that one can reach, with the numbers of pulls that lead there."""
+    found, todo = {}, [(board, 0)]
+    while todo:
+        b, n = todo.pop()
+        loud = ringing(b)
+        if not loud:
+            found.setdefault(b, set()).add(n)
+        todo += [(pull(b, i), n + 1) for i in loud]
+    return found
 
 
 if __name__ == '__main__':
-    s = states()
-    for a, m, b in zip(s, WAY, s[1:], strict=False):
-        assert m in bad(a) and total(b) == total(a)-2*lines(a)[m] > total(a)
-        print(m, lines(a)[m], '->', total(b), [(x, lines(b)[x]) for x in bad(b)], b)
-    assert [total(t) for t in s] == [2, 4, 16, 20, 22, 24, 38] and not bad(s[-1])
-    assert {sizes(t) for t in s} == {42} and s[-1] == ((5, 5, 4, 6), (3, 1, -1, 6), (2, 4, 4, -1))
-    assert [len(bad(t)) for t in s] == [1, 3, 3, 2, 1, 1, 0] and len(set(s)) == 7
-    memo = {}; few, most, ends = ways(START, memo)
-    print('fewest', few, 'most', most, 'ends', ends, [total(e) for e in ends])
-    assert (few, most, len(ends)) == (3, 6, 2)
-    assert (42-2)//2 == 20 and all(total(t) % 2 == 0 for t in memo)
-    # the same again with every frame of two rows and two columns: a turn of a grumbling line lifts the sum by 2 or more
-    n = 0
-    for v in product(range(-3, 4), repeat=4):
-        t = (v[:2], v[2:])
-        for m in bad(t): assert total(flip(t, m)) >= total(t)+2; n += 1
-    print('checked', n, 'turns')
-    # puzzles
-    p = ((-5, 4), (2, -2)); print('puzzle 1', lines(p), ways(p, {}))
-    q = ((1, -2), (-2, 1)); print('puzzle 1b', lines(q), ways(q, {}))
+    assert [line_sum(START, i) for i in range(6)] == [4, -1, 1, 6, 11, -13]
+    for b, i in zip(RUN, PULLS, strict=False):
+        assert i in ringing(b)
+        assert sum(pull(b, i)) == sum(b) + 2 * -line_sum(b, i)
+    assert [line_sum(b, i) for b, i in zip(RUN, PULLS, strict=False)] == [-1, -1, -2, -3, -6]
+    assert TOTALS == [4, 6, 8, 12, 18, 30] and BELLS == [2, 2, 3, 1, 1, 0] and MINUS == [4, 3, 4, 3, 2, 1]
+    assert RUN[1] == (2, 3, -1, 1, -6, 6, 5, 2, -6) and [line_sum(RUN[1], i) for i in (3, 4, 5)] == [8, -1, -1]
+    assert RUN[-1] == (2, 3, 1, -1, 6, 6, 5, 2, 6) and not ringing(RUN[-1])
+    assert [line_sum(RUN[-1], i) for i in range(6)] == [6, 11, 13, 6, 11, 13]
+    assert CEILING == 32 and (CEILING - TOTALS[0]) // 2 == 14
+    # one pull would have been enough, and another way ends on another board
+    assert pull(START, 5) == RUN[-1]
+    last = run(START, OTHER)
+    assert all(i in ringing(b) for b, i in zip(last, OTHER, strict=False))
+    assert last[-1] == (2, -3, 1, 1, 6, -6, 5, -2, 6) and sum(last[-1]) == 10
+    assert [line_sum(last[-1], i) for i in range(6)] == [0, 1, 9, 8, 1, 1]
+    assert ends(START) == {RUN[-1]: {1, 3, 5}, last[-1]: {3}}
+    # the levers without a lock: the total goes down and up again
+    assert sum(pull(RUN[-1], 0)) == 18 and pull(pull(RUN[-1], 0), 0) == RUN[-1]
+    # puzzle 1: a board of two rows and two columns
+    small = (-1, 2, 3, -5)
+    assert sum(small) == -1 and sum(small[2:]) == -2 and small[1] + small[3] == -3
+    # each choice of signs of this board, and boards with random numbers: each way ends within the bound
+    assert 2 ** 9 == 512
+    for signs in product((1, -1), repeat=9):
+        b = tuple(s * abs(v) for s, v in zip(signs, START, strict=True))
+        for silent, ways in ends(b).items():
+            assert not ringing(silent) and max(ways) <= (CEILING - sum(b)) // 2
+    rnd = Random(1)
+    for _ in range(3000):
+        b, n = tuple(rnd.randint(-9, 9) for _ in range(9)), 0
+        room = (sum(map(abs, b)) - sum(b)) // 2
+        while loud := ringing(b):
+            c = pull(b, rnd.choice(loud))
+            assert sum(c) >= sum(b) + 2
+            b, n = c, n + 1
+        assert n <= room

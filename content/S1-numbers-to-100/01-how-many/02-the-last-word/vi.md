@@ -1,92 +1,149 @@
 ---
-title: Từ cuối cùng
+title: Chiếc nào là số sáu?
+form: 2
+quote: "Tôi được làm số sáu một lúc. Thích lắm, mà chẳng được lâu."
+by: "Chiếc thuyền hồng"
 ---
 
-Buổi sáng, thuyền về bến.
+Thuyền về bến rồi.
 
-Oliver đếm thuyền. Cậu đếm từ phía ngọn hải đăng.
+Thuyền nằm cạnh nhau dọc cầu tàu. Thỉnh thoảng chiếc này lại huých chiếc kia một cái, y như đàn vịt.
 
-"Một, hai, ba, bốn, năm, sáu!"
+![Có mấy chiếc thuyền? Em chạm ngón tay vào từng chiếc nhé.](figs/01-vi.svg)
 
-*Mỗi chiếc một từ. Không sót chiếc nào.*
+Oliver đứng bên ngọn hải đăng. Cậu vừa làm xong một chiếc vương miện giấy, mà chưa biết đội cho ai.
 
-![Sáu chiếc thuyền ở bến. Oliver đếm từ trái sang phải.](figs/1-oliver.svg)
+Cậu chỉ tay vào từng chiếc thuyền.
 
-Alice cũng đếm thuyền. Cô bé đếm từ phía cây sồi.
+Một, hai, ba, bốn, năm, sáu.
 
-"Một, hai, ba, bốn, năm, sáu!"
+*Mỗi thuyền một số. Không sót thuyền nào.*
 
-*Mỗi chiếc một từ. Không sót chiếc nào.*
+Số cuối cùng nhảy vào thuyền hồng.
 
-![Cũng sáu chiếc thuyền ấy. Alice đếm từ phải sang trái.](figs/2-alice.svg)
+"Thuyền hồng là số sáu!" Oliver reo lên. Thế là thuyền hồng được đội vương miện.
 
-"Của anh là sáu," Oliver nói.
+![Số cuối cùng nhảy vào thuyền hồng.](figs/02-vi.svg)
 
-"Của em cũng là sáu," Alice nói.
+Bây giờ Alice đếm. Cô bé đứng ở đầu bên kia, dưới gốc sồi.
 
-Hai anh em nhìn nhau. Sao lại giống nhau nhỉ?
+Một, hai, ba, bốn, năm, sáu.
 
-Đúng lúc ấy, mèo Euclid nhảy lên chiếc thuyền xanh. Tõm! Thuyền xanh trôi ra. Thuyền đỏ trôi vào. Thuyền vàng xoay một vòng.
+*Mỗi thuyền một số. Không sót thuyền nào.*
 
-"Ôi, lộn xộn hết rồi!" Oliver kêu. "Phải đếm lại thôi."
+Thế số cuối cùng của Alice nhảy vào đâu?
 
-![Euclid làm các thuyền đổi chỗ.](figs/3-cat.svg)
+![Em đưa ngón tay theo từng bước nhảy. Bước cuối cùng tới thuyền nào?](figs/03-vi.svg)
 
-Alice nghĩ một chút.
+Vào thuyền đỏ!
 
-"Có chiếc nào đi mất không anh?"
+"Ơ, thuyền đỏ mới là số sáu chứ!" Alice nói.
 
-"Không."
+Thế là vương miện lại sang thuyền đỏ. Thuyền hồng trông buồn thiu.
 
-"Có chiếc nào mới về không?"
+Mèo Euclid nãy giờ vẫn nhìn theo chiếc vương miện. Chú nhảy phốc theo.
 
-"Không."
+Cộp! Thuyền đỏ va vào thuyền xanh. Thuyền xanh va vào thuyền vàng. Cộp, cộp, cộp! Chẳng còn chiếc nào nằm ở chỗ cũ.
 
-"Thế thì vẫn là sáu!"
+![Bây giờ ai đội vương miện?](figs/04-vi.svg)
 
-Oliver đếm lại cho chắc. *Mỗi chiếc một từ. Không sót chiếc nào.*
+"Euclid làm số sáu sao được," Alice nói. Euclid là mèo mà.
 
-Rồi cậu hát, và Alice hát theo.
+Đành đếm lại vậy. Lần này hai bạn bắt đầu từ giữa.
 
-::: verse
+Một, hai, ba, bốn, năm, sáu.
+
+*Mỗi thuyền một số. Không sót thuyền nào.*
+
+![Lần này số cuối cùng nhảy vào thuyền nào?](figs/05-vi.svg)
+
+Vào thuyền vàng!
+
+Oliver ngồi phịch xuống. Lúc đầu thuyền hồng là số sáu. Rồi đến thuyền đỏ là số sáu. Giờ lại đến thuyền vàng. Vương miện chỉ có một chiếc, mà sao lắm số sáu thế này?
+
+Có chiếc nào đi mất không? Không.
+
+Có chiếc nào mới về không? Không.
+
+Lần nào đếm đến cuối cũng là sáu. Nhưng mỗi lần, số sáu lại nhảy vào một chiếc khác.
+
+Vậy chiếc nào là số sáu? Em nói thử xem.
+
+Oliver nhìn đoàn thuyền, nhìn lâu thật lâu.
+
+"Chẳng phải một chiếc nào cả," cậu nói. "Sáu là cả đoàn thuyền!"
+
+*Số cuối cùng là của cả đoàn.*
+
+Vương miện giấy bé quá, cả đoàn thuyền đội sao vừa. Hai bạn bèn lấy sợi dây dài nhất trên bến, vòng một vòng quanh tất cả.
+
+![Đây mới là sáu.](figs/06-vi.svg)
+
+::: {.verse}
+**Đếm thuyền**
+
 | Đếm từ hải đăng,
-| Đếm từ cây sồi,
-| Thuyền nào cũng vậy,
-| Một từ mà thôi.
-| Đỏ xanh đổi chỗ,
-| Vàng quay một vòng,
-| Từ cuối vẫn thế:
-| Sáu thuyền, đếm xong.
+| Đếm từ gốc sồi,
+| Đếm ngược, đếm xuôi,
+| Đếm từ giữa bến.
+| Chẳng ai mới đến,
+| Chẳng ai ra khơi,
+| Nghe số cuối thôi:
+| Sáu thuyền, đủ cả!
 :::
 
-Từ cuối cùng là gì, bé có biết không?
+Cuối cầu tàu, giáo sư Abel đang câu cá.
 
-::: {.play #boats}
-![](figs/3-cat.svg)
+"Ông câu được mấy con rồi ạ?" Alice hỏi.
 
-**Bé đếm nhé.** Chạm vào từng chiếc thuyền, chiếc nào trước cũng được. Nếu đọc trên giấy, bé hãy đặt một hạt đậu lên mỗi chiếc thuyền.
+Ông nhìn vào xô một lúc.
+
+"Ông chưa phải dùng đến số nào cả," ông đáp.
+
+![Trong xô có gì?](figs/07-vi.svg)
+
+Còn chiếc vương miện giấy? Euclid giữ luôn. Hai bạn cũng đếm cả Euclid rồi. Mới đếm đến một đã hết.
+
+## Đến lượt em
+
+Em tìm trong bếp mấy thứ chẳng giống nhau: cái cốc, cái thìa, quả chanh, củ khoai tây, miếng bọt biển, cái vung nồi và một chiếc tất. (Tất thì không ở trong bếp. Nhưng hôm nay tất cũng được vào chơi.) Lấy một dải giấy dán thành vòng tròn. Đó là vương miện.
+
+![Thứ nào nhận số cuối cùng?](figs/08-vi.svg)
+
+1. Em đếm đi. Chạm vào mỗi thứ, nói một số. Thứ nào nhận số cuối cùng thì được đội vương miện.
+2. Đẩy các thứ trên bàn cho lộn xộn lên. Đừng cất đi thứ nào, cũng đừng lấy thêm.
+3. Bắt đầu từ một thứ khác rồi đếm lại. Chuyển vương miện sang chỗ mới.
+
+Em để ý hai điều nhé. Vương miện bây giờ ở đâu? Còn số cuối cùng của em là số mấy?
+
+Xong rồi, em lấy một sợi dây dài vòng quanh tất cả. Nói lại số cuối cùng một lần nữa, và đưa ngón tay đi một vòng theo sợi dây.
+
+## Bí mật toán học
+
+> Đếm mỗi thứ một số, không sót thứ nào. Số cuối cùng cho biết có tất cả bao nhiêu. Em bắt đầu từ đâu cũng được.
+
+Đó là **số lượng**. Số thuyền là 6.
+
+## Thử nghĩ xem
+
+1. Alice đếm vịt trên mặt nước: "Một, hai, ba, bốn, năm." Có mấy con vịt?
+2. Oliver đếm đĩa trên bàn. Có 8 cái. Rồi cậu xếp tất cả thành một chồng. Chồng ấy có mấy cái đĩa? Sao em biết?
+3. Em nhắm mắt lại. Người lớn vỗ tay, em đếm xem mấy tiếng. Bây giờ tiếng vỗ tay hết rồi. Em còn nói được là có mấy tiếng không?
+
+::: {.answers}
+**Trả lời.** 1. Năm con. Số cuối cùng là của cả đàn vịt. 2. Vẫn 8 cái. Không cái nào mất đi, không cái nào thêm vào. 3. Được chứ. Thứ không nhìn thấy, không chạm vào được, em vẫn đếm được. Tiếng vỗ tay hết rồi mà số cuối cùng vẫn còn.
 :::
 
-Giáo sư Abel đang câu cá ở cuối bến.
+## Dành cho người lớn
 
-"Bác câu được mấy con rồi ạ?" Alice hỏi.
+**Ý chính.** Khi đếm, mỗi vật ứng với một số, và số cuối cùng là của cả nhóm chứ không phải của vật cuối cùng. Đếm theo thứ tự nào cũng được, vì vẫn từng ấy vật thì vẫn dùng hết từng ấy số. Sau này bé đếm tiếp từ một nhóm có sẵn, hay đổi chỗ các số khi cộng, đều dựa vào ý này.
 
-Giáo sư nhìn vào xô.
+**Khi bé nhầm.** Bé đếm xong, hãy hỏi: "Có tất cả mấy cái?" Có bé đếm lại từ đầu, có bé chỉ vào cái cuối và bảo: "Cái này là sáu." Đừng sửa ngay. Hãy hỏi: "Thế nếu đếm từ đằng kia thì sao?" Nếu một chiếc thuyền bị đếm hai lần, hãy hỏi: "Chiếc này có số chưa nhỉ?"
 
-"Bác chưa cần dùng đến từ nào cả," ông nói.
+**Ngày mai.** Lúc ra khỏi nhà, cùng bé đếm các bậc thềm hay bậc cầu thang. Lúc về, hãy hỏi trước: "Lần này số cuối cùng sẽ là mấy?" Rồi cùng đếm lại.
 
-![Giáo sư câu cá trên bến, bên cạnh là chiếc xô.](figs/4-bucket.svg)
+## Ghi chú lịch sử
 
-::: card
-**Một tấm thẻ cho người lớn · Đến mà xem**
+**Đếm đến mũi.** Người Oksapmin sống ở vùng núi New Guinea. Theo cách đếm cổ của họ, mỗi số mang tên một chỗ trên người. Họ đếm từ một ngón tay cái, qua các ngón tay, lên cánh tay, lên mặt, rồi xuống đến ngón út của bàn tay bên kia. Tất cả có 27 chỗ. Số 14 là cái mũi. Vậy nếu đếm lợn mà dừng ở mũi thì có 14 con lợn, chứ chẳng con nào là cái mũi cả. Bắt đầu từ tay trái hay tay phải đều được. Đằng nào thì ở giữa cũng là cái mũi.
 
-Trong Bảo tàng Khoa học Tự nhiên ở Brussels có một mẩu xương dài khoảng 10 cm, tìm thấy ở Ishango, nước Congo. Nó gần 20.000 năm tuổi, trên đó có những vạch khắc dường như xếp thành nhóm, chẳng hạn ba và sáu, hay bốn và tám. Có phải ai đó đã đếm bằng chúng, và đếm cái gì? Không ai biết. *(Điều gì viết trên thẻ đều có thật. Còn lại là truyện.)*
-
-*Nguồn: Viện Khoa học Tự nhiên, Brussels, "The Ishango Bone", naturalsciences.be.*
-:::
-
-::: {.links}
-**Dành cho người lớn.** Hai ý của truyện này: từ cuối cùng khi đếm cho biết có bao nhiêu, và đếm theo thứ tự nào cũng ra cùng một số. Khi đọc, hãy để bé nói từ cuối cùng. Nếu bé đếm một chiếc hai lần, đừng sửa ngay, hãy hỏi: "Chiếc này có từ chưa nhỉ?" Hôm sau, đếm bát trên bàn từ hai phía khác nhau. Câu nói cuối của giáo sư là cánh cửa sang số 0.
-
-**Truyện sau:** 1.3, *Đếm cho cẩn thận*. **Trong Math3 Handbook:** S1, mục 1.2, `prop:count-any-order`.
-:::
+*Nguồn: Geoffrey B. Saxe, Đại học California, Berkeley, "Oksapmin Counting System", culturecognition.com, mở ngày 1 tháng 1 năm 2027.*

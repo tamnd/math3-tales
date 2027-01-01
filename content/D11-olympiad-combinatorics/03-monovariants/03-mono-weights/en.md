@@ -1,235 +1,171 @@
 ---
-title: Soldiers in the Sand
+title: Pegs Want to Go Up
+form: 2
+quote: "From down here the peppermint looks near. From up there, I am told, it looks near too."
+by: "A peg in the seventh row below the line"
 ---
 
-::: sofar
-**The story so far.** It is the third evening at the Contest Arcade. Alice keeps a page with the heading "What goes one way". So far two things stand on it, the sum of all and a star of strings, and both of them have shown that a game must stop. The bag for the midnight question begins at nine. Now it is five past eight. Alice and Oliver have gone down the stair under the pier, and Oliver is standing on somebody's left wing.
+On the back wall of the marble hall hung a peppermint that nobody had ever eaten. It hung on a thread in front of a board with holes, five rows above a white line, and it had been green once.
+
+Below the line there was a wooden peg in every hole. Above the line all holes were empty. The board ran down through a slot in the floor towards the sea, and it had no end there, or at least nobody had heard of one. Corbren, who finds it hard to say no, had given his word: whoever needed another row of holes with pegs in it would get it, at the bottom or at the sides, and however many he asked for. He brought each new peg between two fingers, like an egg.
+
+Two things are allowed. A peg may **jump** over a peg next to it, to the left, to the right, up or down, into the hole directly behind, if that hole is empty. And the peg that was jumped over must be taken out of the board. Who brings a peg into the hole behind the peppermint may have the peppermint.
+
+![Figure 1. The board. Below the line each hole has a peg, without end. The goal is the hole in row 5.](figs/01-en.svg)
+
+Can it be done? Draw squares on a sheet of paper, draw a line across, and lay coins below it. How many coins do you need to bring one of them into row 1? And into row 2?
+
+## Two, four, eight, twenty
+
+For row 1 two pegs are enough, one below the other. The lower one jumps over the upper one, and there it stands. Row 2 takes four.
+
+![Figure 2. Four pegs bring one peg into row 2. Each jump uses up one peg, so three jumps leave one peg.](figs/02-en.svg)
+
+Row 3 took them half an hour and eight pegs. Alice wrote the numbers 2, 4 and 8 on the wall and felt that she knew the rest. But with sixteen pegs row 4 would not work, and only with twenty did they find a way. You will see it further on.
+
+| To reach row | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Pegs that are needed | 2 | 4 | 8 | 20 | ? |
+
+"Fifty, then," said Oliver. "Or a hundred, to be safe."
+
+Corbren nodded and went for pegs. Oliver called the pegs that set out together an **army**. The army of fifty did not get there. From the army of a hundred, which Corbren had brought between two fingers, a peg came into row 4 with three others near it, and there it stuck. Oliver asked for the tenth row below the line, and for the twentieth. But a peg down there must jump to come up, each jump costs a peg, and the longer the way is, the less is left of those who set out.
+
+On the wall there were now fourteen pictures of armies that had not arrived. They look like a proof, and they prove nothing. Fourteen failures tell us about fourteen attempts, and there are endlessly many others. To say "it cannot be done", one needs a reason that also covers the attempts that nobody has made.
+
+## What a peg is worth
+
+"Why should they all count the same?" asked Alice. "One that is near the top is worth more than one in the cellar."
+
+So she gave up counting pegs and began to weigh them. Each hole gets a weight that depends on its **distance** from the goal. This is the number of steps from hole to hole, sideways and up. The goal itself has the weight $1$. One step away the weight is some number $x$, which is smaller than $1$. Two steps away it is $x\cdot x=x^2$, three steps away it is $x^3$, and so on. The weight of a whole position is the sum of the weights under its pegs.
+
+How large should $x$ be? That depends on what we want, and we want a number that no jump can make larger. The jump to worry about is the one that goes straight towards the goal. Two pegs at the distances $2$ and $1$ disappear, and one peg stands in the goal. Before the jump they weigh $x^2+x$, and after it there is the weight $1$.
+
+| We try | Before, $x+x^2$ | After | The jump makes the weight |
+|---|---|---:|---|
+| $x=0.5$ | $0.5+0.25=0.75$ | $1$ | larger, so this is useless |
+| $x=0.6$ | $0.6+0.36=0.96$ | $1$ | still a little larger |
+| $x=0.62$ | $0.62+0.3844=1.0044$ | $1$ | a little smaller |
+
+Between $0.6$ and $0.62$ there is a number with which the two sides agree exactly:
+
+$$x+x^2=1,\qquad x=\frac{\sqrt5-1}2\approx0.618$$
+
+We take this one. Then nothing is lost in the best jump, and nothing is gained.
+
+![Figure 3. The weight of each hole near the goal, for x = 0.618, rounded to three places. Holes at the same distance have the same weight. The lowest row shows the topmost pegs of the full board, just below the white line.](figs/03-en.svg)
+
+Further away from the goal this stays as it is, because all weights only shrink together. If one multiplies $x^2+x=1$ by $x$, one gets $x^3+x^2=x$, and so on for each distance. In Figure 3 one can check it: $0.236+0.382=0.618$.
+
+But not each jump goes straight towards the goal. A peg that jumps takes two steps in a straight line, and each step leads one nearer to the goal or one farther away. Either both steps lead nearer, or both lead away, or the first leads nearer and the second away, because the peg passes the column or the row of the goal. First away and then nearer is not possible in a straight line. So there are three kinds of jumps, and no more.
+
+![Figure 4. The three kinds of jumps. The pale pegs vanish, and the dark peg is the one that arrives. The weight never becomes larger.](figs/04-en.svg)
+
+If a peg jumps towards the goal, the weight stays the same. If it jumps away from the goal, two pegs vanish that are both nearer than the new one, so the weight falls. And if it jumps across the column of the goal, it comes down just as far from the goal as it was before, and the weight of the peg in the middle is lost. The same happens when it jumps across the row of the goal. So the weight of the whole position can stay or fall, but **no jump can make it larger**. It is a monovariant.
+
+The total of the bells and the pairs of the marbles changed at every move, and so they could promise an end. The weight is a monovariant of the other sort. In the best jumps it stands still, so it does not tell us that the jumping stops. But that is not our question. We want to know whether the goal can be reached, and for this it is enough that the weight never grows. A peg in the goal weighs $1$. So an army that weighs less than $1$ at the start will never get there, whatever jumps it makes.
+
+::: {.verse}
+**The Peg's Arithmetic**
+
+| Two of us went, and one arrived,
+|     A single peg of wood.
+| It weighs as much as both of us
+|     Together, where we stood.
+|
+| Another jumped the other way
+|     To look down at the sea.
+| Three quarters of the weight is gone,
+|     As far as I can see.
 :::
 
-"Whose left wing?" asked Oliver.
+## How much does an endless army weigh?
 
-"Mine. I'm the general."
+Oliver's armies were different each time, but all of them were parts of one army, the full board. So Alice weighed that. It has endlessly many pegs. Is an endless sum not endlessly large?
 
-The general was seven years old. She wore a hat of folded newspaper, and one could still read half of the weather on it. In front of her a rope lay in the sand. On this side of it were squares, drawn with a finger, and in the squares stood wooden pegs. On the other side were squares too, but no pegs. Five rows behind the rope stood a flag on a stick.
+She took a wooden lath and called its length $1$. Because of $1=x^2+x$ she could saw it into a piece of length $x^2$ and a rest of length $x$. Because of $x=x^3+x^2$ she could saw the rest into a piece $x^3$ and a new rest $x^2$. From this rest came a piece $x^4$ and a rest $x^3$, and so on. Each time the rest is only $0.618$ of the rest before, so it becomes as small as one likes, and no part of the lath is left over for ever.
 
-"That's my army," said the general. "And that's where it has to go."
+![Figure 5. One lath, sawn again and again. The blue pieces are x², x³, x⁴ and so on, and the grey rest goes to nothing. So all the pieces together have the length 1.](figs/05-en.svg)
 
-"What are you doing here so late?" asked Alice.
+$$x^2+x^3+x^4+x^5+\cdots=1$$
 
-"I'm waiting for Grandma. She's sweeping up." The general pointed upwards with her thumb. Above her head the marbles rumbled in the hall. "She can only go home when it's all down. And when is it over?"
+Endlessly many pieces, and they all come out of one lath. If one starts later, everything is smaller by the same factor: $x^3+x^4+\cdots=x$, and $x^4+x^5+\cdots=x^2$, and $x^5+x^6+\cdots=x^3$. The sum is always the power **two places before its first one**.
 
-Alice did not know that. She took a step back instead, off the left wing.
+Now to the board. Under the goal stands the middle column. Its top peg is $5$ steps away from the goal, the next one $6$, then $7$. So this column weighs $x^5+x^6+\cdots=x^3$. In the column beside it each peg is one step farther away, so the column weighs $x^4$, and the next one $x^5$, and so on.
 
-## The fifth row
+![Figure 6. The weight of each column, written above it. All columns on the right weigh x⁴ + x⁵ + ... = x² together, and so do all columns on the left.](figs/06-en.svg)
 
-The army had only one way of moving. A soldier jumped straight over the one next to him, forwards or sideways or back, and he landed on the square behind him, if it was empty. He never jumped askew. And the one he had jumped over went home.
+All columns to the right of the middle weigh $x^4+x^5+x^6+\cdots=x^2$ together. All columns to the left weigh $x^2$ as well. So the whole army weighs
 
-"To supper," said the general, and she put the peg into her bucket. She did not like to lose soldiers.
+$$x^3+x^2+x^2=(x^3+x^2)+x^2=x+x^2=1$$
 
-She showed them. For the first row she needed two: one stood in front and one behind him, and the hind one jumped over the rope. For the second row she needed four. For the third, eight.
+Alice put down her pencil. The endless army weighs exactly $1$, and the goal weighs exactly $1$.
 
-"And for the fourth, twenty," she said. "That's the least. I found that out in the holidays."
+"Then it just fits!" cried Oliver.
 
-"And for the fifth?" asked Oliver.
+It just does not. Whoever gets to the goal gets there after some number of jumps, and in so many jumps only finitely many pegs can take part. All the others stand in their holes and watch. So somewhere a peg is left out, in fact endlessly many, and each of them had a weight that is missing from the sum. **Each finite part of the army weighs less than $1$.** No jump makes up for it. A peg in the goal would weigh $1$. So none ever gets there, not with a hundred pegs and not with a million.
 
-The general pulled her hat straight. "I've got a flag there," she said.
+## What the weight does not forbid
 
-![Figure 1. Under the pier at five past eight. The rope lies in the sand, the army stands on this side of it, and five rows behind it stands the flag.](figs/3-sand.svg)
+If the goal is one row lower, each peg is one step nearer to it, and each weight is divided by $x$. In this way one finds the weight of the whole army for the other rows too.
 
-Oliver knelt down. Two, four, eight, twenty. So perhaps fifty for the next one. They took fifty. It came as far as the fourth row, and there one soldier stood all alone and had nobody left to jump over. They took a hundred. The general had a whole bucket full. Alice held the lantern, Oliver jumped, the general said "To supper", and after a quarter of an hour one soldier stood in the fourth row, all alone.
+| Goal in row | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Weight of the whole army | 6.854 | 4.236 | 2.618 | 1.618 | 1 |
 
-"I've got more," said the general.
+For row 4 there is $1.618$, and that is more than $1$. Does this show that row 4 can be reached? No. It shows only that the weight does not forbid it. Whoever says "it can be done" must do it, and here it is done.
 
-She had. But should one go on fetching more? What if there was some number of soldiers that was enough, and they always stopped just before it? And what if there was none?
+![Figure 7. Twenty pegs bring one peg into row 4. Each picture shows the pegs before its jumps, and the numbers give the order of the jumps. After jump 19 one peg is left, and it stands in the goal.](figs/07-en.svg)
 
-![Figure 2. The smallest armies for the first, the second, the third and the fourth row. They need 2, 4, 8 and 20 soldiers. How would you guess the next number?](figs/3-rows.svg)
+These twenty pegs weigh exactly $1$ together, for the goal in row 4, so not one of the nineteen jumps may lose anything. None does. Whether fewer than twenty could be enough is another question. The answer is no, but this we take on trust here. The history notes say where it stands.
 
-## How heavy is a soldier?
+## The road so far
 
-"The ones at the back are no use at all," said Oliver. "Before he gets to the front, that one there, half of them have gone to supper."
+This is the sign of such a problem: something gets used up on the way to a goal. Then give each place a weight, as small as it can be without any move making the whole heavier, and weigh the start.
 
-Alice looked at the one there. He stood far out in the dark, beside the last post of the pier. "He's some use," she said slowly. "But less. The farther away he is, the less he counts." She took out her notebook. "I'll give him a weight. The one at the flag weighs one. The one next to that weighs less, and so on. Whoever stands ten steps away from the flag weighs almost nothing."
+![Figure 8. The way from the failed attempts to the reason. The boxes say what is checked at each step.](figs/08-en.svg)
 
-"What's it good for?"
+Corbren thought about this for some time. Then he climbed on his stool, took the peppermint off its thread and broke it into three parts, since it was no longer waiting for anybody. It tasted of dust and a little of the sea.
 
-"I want an army that never gets heavier. Whatever she jumps. Then we weigh it before it starts, and we know what can arrive."
-
-That was a good plan, and it had one gap. How much less?
-
-Oliver tried a half for each step. Two soldiers stood one behind the other, one step and two steps away from the flag. The hind one jumped, and he landed at the flag. "Before that it was a half and a quarter," he said. "Three quarters. Afterwards it's one. It has got heavier!"
-
-"Then a half is too little. The two who go must weigh as much as the one who comes." Alice took six tenths. 0.6 and, for two steps, 0.36. Together 0.96. Still too light. She took 0.62, and then it was a tiny bit more than one. She rubbed it out and took 0.618, and got 0.999924.
-
-"It isn't any of those," she said. "But it must be there, in between."
-
-"It is there," said somebody. The professor had come down the stair and had stopped on the last step, because of his shoes. "It's a famous one. Together with its own square it makes exactly one. People have built temples with it, or at least they say so afterwards."
-
-"And what is it called?"
-
-"The golden ratio, or its little brother. You found it by weighing soldiers. That's more honest."
-
-Alice wrote beside each square how many steps it was from the flag, and below that its weight. One: 0.618. Two: 0.382. Three: 0.236. Each of them was exactly as heavy as the next two together.
-
-"Towards the flag it stays the same," she said. "And away from it?"
-
-Oliver jumped away from it. There somebody light arrived, and two heavier ones left. Lighter. He jumped sideways, past the column with the flag. One arrived who weighed as much as the one who had jumped, and the one between them was gone. Lighter too.
-
-"It never gets heavier," said Oliver. "Never!"
-
-*The weight, never up*, wrote Alice.
-
-![Figure 3. The numbers say how many steps each square is from the flag. The three arrows show the three kinds of jump: towards the flag, sideways past its column, and away from it. For which of them does the army stay as heavy as it was?](figs/3-weights.svg)
-
-## The whole beach
-
-"Then weigh it," said the general. She had not said anything for a while. "Weigh my army."
-
-"How many have you got?"
-
-"All of them," said the general. She made a movement with her arm that took in the beach, the bucket and the night.
-
-So they weighed all of them. A soldier in each square on this side of the rope, to the left as far as one could see, to the right as far as one could see, and backwards into the sea and through it, as far as the horizon. Oliver swallowed. That was endlessly many. Can one add up such a thing at all?
-
-"Only one row first," said Alice. "One line of soldiers, one behind the other. The first stands two steps away from the flag, the next one three, and so on, to the horizon."
-
-Oliver broke a long stem of dry grass. "That is one," he said. "One is the same as place one and place two. Place two is the first of our row, so I put that piece down." He broke it off. "Now place one is left. That's place two and place three. I put down place three, and place two is left. That's place three and place four. I put down place four." He had stopped. In his fingers was a piece of grass as long as a fingernail. "It's the cake! There's always a piece left, and it gets smaller and smaller."
-
-"So the whole row weighs one," said Alice. "Exactly one, if it goes to the horizon. And if it stops anywhere at all, it weighs a little less."
-
-"A row that begins at place two weighs as much as place nought. Always two places nearer!"
-
-After that it was a matter of a few minutes. The soldier right below the flag, at the rope, stood five steps away. The column behind him weighed as much as one soldier at place three. The columns beside it began at six and weighed as much as one at place four. The next ones weighed place five, then place six, and so to the left as far as the horizon. But that was a row again! From place four on, and it weighed like place two. The same on the right.
-
-Alice wrote down what was left. Place three, for the column in the middle. Place two for everything on the left. Place two for everything on the right.
-
-"Three and two make place one," said Oliver. "And place one and place two make," and he did not go on.
-
-"One," said Alice.
-
-![Figure 4. The stem of grass is broken again and again, and a whole row of soldiers makes exactly one stem. Below it the beach: the middle, the left side and the right side.](figs/3-bars.svg)
-
-They all looked at the flag. All the soldiers of the beach, as far as the horizon and in endlessly many rows, weighed as much as one single soldier who stood there.
-
-"So it would be just enough," said Oliver in a small voice.
-
-"If nobody is missing," said Alice. "And if they all go to supper except one. That's endlessly many jumps." She looked into the bucket. "Each army that you can put down stops somewhere. And then it weighs less than one. And it never gets heavier. And at the flag he would weigh one."
-
-The sea came a little nearer. For a while nobody said anything.
-
-"So I can't do it with a thousand," said the general.
-
-"No."
-
-"And not with a million."
-
-"No," said Oliver. "Not with all the soldiers in the world. I'm sorry."
-
-The general thought about it. She had gone down to this beach each evening since the summer, and each evening she had been one row short. Oliver was already looking for something kind to say. Then she stepped over the rope, walked with large steps to the fifth row, pulled the stick out of the sand, and put the flag into the fourth.
-
-"It's *my* flag," she said.
-
-Then she set up twenty soldiers. One saw that she had practised it. She did not think, and she did not take back a jump. Nineteen times she said "To supper", and after the nineteenth a small wooden soldier stood in the light of the lantern beside a flag of red cloth.
-
-"There," said the general. "And now they're all at home, too."
-
-Above their heads the clock struck nine.
+Alice put the last peg back into its bucket. On this board each jump had cost something. But suppose that, for each thing you give away, you get a whole handful back. Could that ever come to an end?
 
 ## The mathematical secret
 
-Let $x$ be the positive number with $x^2 + x = 1$, so $x = \frac{\sqrt5 - 1}{2} \approx 0.618$. A square that is $n$ steps from the flag has the weight $x^n$. One counts the steps forwards and sideways, not askew. The weight $W$ of an army is the sum of the weights of its squares.
+> **Weights.** Let $x=\dfrac{\sqrt5-1}2$, so that $x+x^2=1$. A hole at the distance $d$ from the goal has the weight $x^d$.
+>
+> **Each jump.** Towards the goal: $x^{d+2}+x^{d+1}=x^d$, so the total weight stays the same. Away from the goal, or across its row or column: the total weight falls.
+>
+> **Endless sum.** $x^n+x^{n+1}+x^{n+2}+\cdots=x^{n-2}$.
+>
+> **Row 5.** All pegs below the line weigh exactly $1$, so finitely many of them weigh less than $1$. The goal weighs $1$. So no finite number of jumps brings a peg into row 5.
+>
+> **Rows 1 to 4** can be reached, with 2, 4, 8 and 20 pegs.
 
-A jump towards the flag takes away $x^{n+2}$ and $x^{n+1}$ and brings $x^n$. And
+The three points after the last plus sign mean that the sum goes on without end. Its value is the length that the pieces fill up, when one adds more and more of them.
 
-$$x^{n+2} + x^{n+1} = x^n\,(x^2 + x) = x^n .$$
+## Alice's notebook
 
-So $W$ stays the same. In a jump away from the flag or past its column $W$ gets smaller. So $W$ is a monovariant: it never goes up. This time it does not show that something stops. It shows how far one can get.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Weight for each place | A peg near the top and a peg in the cellar | Turn a position into one number |
+| Choice of $x$ | The best jump loses nothing | Get a bound that is as sharp as possible |
+| Three kinds of jumps | Nearer, farther, across | Be sure that no jump was forgotten |
+| Endless sum | A lath that is sawn again and again | Weigh endlessly many pegs |
+| A missing peg | The army on tiptoe, just below 1 | Show that something cannot be done in any way |
+| Not forbidden | Twenty pegs and nineteen arrows | Remember that only moves show that it can be done |
 
-For a line of squares from $n$ steps to the horizon one has
+## Think about it
 
-$$x^n + x^{n+1} + x^{n+2} + \cdots = \frac{x^n}{1-x} = \frac{x^n}{x^2} = x^{n-2} .$$
+1. Why is it not enough to check the jump towards the goal?
+2. What goes wrong with the proof if one takes $x=0.5$, and what goes wrong with $x=0.9$?
+3. The peppermint hangs in row 5 above the middle of the board. Does it help to hang it in row 5 farther to the right?
 
-The column under the flag begins at $5$ steps and weighs $x^3$. The columns on one side weigh $x^4 + x^5 + \cdots = x^2$. All squares below the rope together weigh
-
-$$x^3 + x^2 + x^2 = x + x^2 = 1 .$$
-
-A real army has only finitely many soldiers. So it weighs less than $1$, and it can never bring a soldier to the flag, who alone weighs $1$. If the flag stands in the fourth row, each square is one step nearer, and the beach weighs $\frac1x \approx 1.618$. There the weighing forbids nothing.
-
-::: verse
-| Two for the first row, and four for the second,
-| eight for the third, as the general reckoned.
-| Twenty will do for the fourth, if you're clever.
-| How many more for the fifth? There is never.
-|
-| Call up the beach to the end of the sea,
-| call up the sand where no lantern can be.
-| All of them weigh just as much as the one
-| who'd stand at the flag when the marching is done.
+::: {.answers}
+**Answers.** 1. The promise is "no jump makes the weight larger". If one kind of jump has not been checked, somebody could use exactly this kind to gain weight, and the whole reason would have a hole. 2. With $x=0.5$ the jump towards the goal raises the weight from $0.75$ to $1$, so the weight of the start forbids nothing. With $x=0.9$ no jump raises the weight, but the army is far too heavy: three pegs at the distances $5$, $6$ and $6$ already weigh $0.59+0.53+0.53$, which is more than $1$. Then the weight allows too much. 3. No. The board goes on to both sides without end, so below the new place the army looks just the same.
 :::
 
-## Try it at home: eight coins
+## History notes
 
-Draw squares on a sheet of paper and a thick line across it. Below the line lay five coins side by side in the first row, and three more in a column below the middle one. Coins jump like the general's soldiers. Can you bring one into the third row above the line? If it doesn't work, count which coins nobody has jumped over. All eight are needed.
+**Conway's soldiers.** The mathematician John Conway, who was born in Liverpool in 1937, thought of this problem in 1961. He found weights like those of our story and proved with them that no army gets farther than four rows, if it jumps only along rows and columns. In 2007 George Bell, Daniel Hirschberg and Pablo Guerrero-García gave the sizes of the smallest armies for the four rows, 2, 4, 8 and 20 pegs, with a book by John Beasley as their source. They ask the same question, how small an army can be, also for armies that may jump along the diagonals, and those get farther.
 
-::: {.play #sand-army}
-![](figs/play-still.svg)
-
-**The army in the sand.** Touch a soldier and then the square on which he shall land. Above you can read how heavy the army is. One at the flag would weigh 1. There are armies for the second, the third and the fourth row. If you are stuck, the general shows you a jump. *On paper: as with the eight coins.*
-:::
-
-## Puzzles
-
-1. Four soldiers: three stand side by side at the rope, and the fourth stands behind the one at the right-hand end. How does one of them get into the second row?
-2. Somebody jumps away from the flag, from 5 steps over 6 to 7. How much lighter does the army get? The weights of 5, 6 and 7 steps are about $0.090$, $0.056$ and $0.034$.
-3. The general's twenty soldiers weigh $0.618$ if the flag stands in the fifth row. After nineteen jumps one stands in the fourth row. How heavy is he? And what does that say about her jumps?
-
-::: answers
-**1.** The fourth one jumps forwards over the one before him and stands in the first row. Of the two others the outer one jumps over his neighbour and lands right behind the soldier in the first row. Then he jumps forwards over that one into the second row. **2.** $0.090 + 0.056$ go, and $0.034$ comes. The army is lighter by about $0.112$, and that is more than one soldier at 5 steps. **3.** He stands one step away from the flag, and he weighs $0.618$ too. So she lost no weight on the whole way. All nineteen jumps went towards the flag.
-:::
-
-## Where the story is not quite true
-
-The weighing shows only what is impossible. That the fourth row works one sees when somebody does it. And that it does not work with nineteen, the general has only tried out. It is right, but it takes a longer proof.
-
-And 0.618 is only the beginning of the number. It has endlessly many digits, and they never begin to repeat. The rule with the square is exact, and so all sums on the beach are exact too.
-
-## On the landing
-
-"You need to go up," said the general. "It's nine. The bag is beginning."
-
-"Aren't you coming?" asked Alice.
-
-"I have to stay here. Otherwise Grandma can't find me." She laid the pegs into the bucket, one after the other, and one could see that she counted them. Then she looked up. "Can you ask her when we're going home? She never knows."
-
-Oliver was halfway up the stair. He was thinking of the bag, and of the slate, and of the three points. "It's a matter of putting in enough," he said to himself. "The general had too little. I've got a hall full."
-
-Alice heard it, and she did not like the sound of it.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · An army without a war**
-
-John Conway thought about this army in 1961. He found the weights too, and so he knew that the fifth row is out of reach. It seems to have been first printed in 1976. Later others let computers look for armies. To reach the fourth row, 20 are needed, and there are exactly four ways to set them up, if one does not count mirror images. The puzzle also turns up in a novel, *The Curious Incident of the Dog in the Night-Time* by Mark Haddon.
-
-*Source: G. I. Bell, D. S. Hirschberg and P. Guerrero-García, The minimum size required of a solitaire army, Integers 7 (2007), G07.*
-:::
-
-::: card
-**It really exists · The fifth row after all**
-
-Simon Tatham did not want to leave it at that. If all soldiers up to the horizon weigh exactly one, why not use them all? He made a new rule for it. The first jump comes at once, the second half a minute later, the third after a quarter, the next after an eighth. After one minute endlessly many jumps are done, and one may go on. Together with Gareth Taylor he found such a way. In the end one soldier stands in the fifth row, and the whole beach is empty.
-
-*Source: Simon Tatham, Reaching row 5 in Solitaire Army, chiark.greenend.org.uk.*
-:::
-
-::: links
-**Next tale:** 3.4, *A Bag That Must Get Empty*, where Oliver makes a bet and has a hall full of peas.
-
-**Look back:** 3.2, *It Goes Down for Ever and Stops?*, where a piece of cake was never finished. The stem of grass knows that too.
-
-**A postcard from the station G1** (Topology): *"Dear Oliver, we have sold a customer the beach as far as the horizon, but without the horizon. Now he complains. He would like to see the last grain of sand that belongs to him, and there is none. We have offered him a rope. Edmund & Sons, Fences and Borders."*
-
-**In the Math3 Handbook:** D11, section 3.3, the proposition `prop:mono-conway` and the picture `fig:mono-conway`.
-:::
+*Source: G. I. Bell, D. S. Hirschberg and P. Guerrero-García, "The minimum size required of a solitaire army", Integers 7 (2007), G07; MacTutor History of Mathematics, "John Horton Conway".*

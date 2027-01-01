@@ -1,276 +1,171 @@
 ---
-title: One Way Only
+title: Minus Signs Everywhere
+form: 2
+quote: "I add up to minus thirteen, and then they ask me why I am so loud."
+by: "The bell of column 3, when somebody asked"
 ---
 
-::: riddle
-| I never turn, and I can never climb.
-| I take whole stairs, however long the way.
-| There is a floor. I cannot tell the time
-| when I shall rest, but rest I will, one day.
+Most bells ring to say that somebody has come. The bells on the wall of the marble hall rang to complain. Two of the six had begun at noon, they did not keep time with each other, and there was no door to open that would have made them stop.
 
-*Chapter 3. Always Downhill*
+This suited nobody less than Corbren, who keeps the marble run. When he lets a marble go, he takes off his cap and listens until it has come to rest at the bottom, and only then does he put the cap on again. Since noon he had not heard one marble arrive. So he had stood there since noon with his cap in his hand, and his ears were getting cold.
+
+Under the bells hung a board with nine flaps in three rows and three columns. Each flap has a number on the front, and the same number with the other sign on the back: behind $3$ there is $-3$, and behind $-6$ there is $6$. Each row and each column has a bell and a lever of its own. The bell adds up the three numbers of its line. If the sum is negative, it rings. The lever turns over all three flaps of its line at once, but it is locked while its bell is silent. Only a bell that rings sets its lever free.
+
+![Figure 1. The board at noon. The orange bells ring: row 2 adds up to −1, and column 3 to −13. An orange knob marks a lever that is free.](figs/01-en.svg)
+
+Can one always bring the bells to rest, whatever numbers stand on the flaps? And can one go about it so clumsily that they ring for ever?
+
+Before you read on, try it. Write the nine numbers on nine slips of paper, each with the other sign on its back, and turn a whole row or a whole column whenever its sum is negative.
+
+## Oliver runs
+
+Oliver took the nearest lever that was free, the one of row 2. The flaps clattered round. In place of $-1$, $6$, $-6$ there now stood $1$, $-6$, $6$. The sum had been $-1$, and now it was $1$.
+
+![Figure 2. One pull of the lever of row 2. Three flaps turn over, and the sum of the row turns over with them.](figs/02-en.svg)
+
+The bell of row 2 was silent at once, and for as long as it takes to be pleased with oneself Oliver was pleased. Then column 2 began. It had been as quiet as a column can be, with the sum $11$. But it had a flap in row 2, its $6$ was now a $-6$, and $3-6+2$ is $-1$.
+
+So he pulled column 2. Now row 1 and row 3 rang. He pulled row 1, he pulled row 3, and there was column 1, which had not said a word all day. Whoever repairs a row may well spoil a column, because each flap belongs to two lines and cannot turn for one of them alone.
+
+![Figure 3. The board at the start and after each of Oliver's five pulls. The blue frame shows the line that he pulls next, and the orange marks are the bells that ring. After the fifth pull there is none.](figs/03-en.svg)
+
+After the fifth pull it was quiet. Corbren lifted one finger, far away a marble clicked, and he put on his cap.
+
+But was that luck? Another board will come tomorrow, and a boy can run only for so long. Oliver wanted to be able to promise the end before he began, so he looked for something that got better with each pull. First he counted the bells that rang, and then the minus signs.
+
+| After pull | Lever | Bells that ring | Minus signs |
+|---|---|---:|---:|
+| start | | 2 | 4 |
+| 1 | row 2 | 2 | 3 |
+| 2 | column 2 | 3 | 4 |
+| 3 | row 1 | 1 | 3 |
+| 4 | row 3 | 1 | 2 |
+| 5 | column 1 | 0 | 1 |
+
+The second pull spoils both. It made more bells ring and it made more minus signs. So neither of the two numbers can promise anything. A number that sometimes gets worse can get worse again, and perhaps it can go round in a ring.
+
+::: {.verse}
+**The Repairer**
+
+| He hushed a row. A column cried.
+|     He ran to hush it too.
+| Two rows woke up on either side
+|     And wanted something new.
+|
+| "I mended you!" he told the row.
+|     "You did," the row agreed,
+| "But that was half an hour ago,
+|     And now I am in need."
 :::
 
-::: sofar
-**The story so far.** It is the third evening at the Contest Arcade on the pier. Over its door hang twelve lamps, and whoever lights all of them wins the arcade. Each evening one hall is open, and only the winner of the hall may pull one lever. Twice that was the champion, who says one word at five past six and is always right. Five lamps are lit now, and it stands eight to fourteen. Last night Oliver and Alice lay awake at the inn and heard something roll.
+## One number for the whole board
+
+Alice had stopped looking at the lines. Each of them cared only for itself, and it was no use asking an offended bell how the board was getting on. She wanted one number that belonged to all nine flaps, so she did the plainest thing one can do with nine numbers. She added them up. At noon the **total of the board** was $T=4$.
+
+What does a pull do to $T$? It changes three flaps. The other six do not notice. So $T$ changes just as much as the sum of the pulled line, and about this sum we know two things. It was negative, or the lever would have been locked. And it changes its sign, because each of its three numbers does. A line with the sum $-3$ becomes a line with the sum $3$, and then $T$ has grown by $6$. In general:
+
+$$-s\ \longrightarrow\ s,\qquad T\ \longrightarrow\ T+2s\qquad(s>0)$$
+
+![Figure 4. The fourth pull, row 3. The six flaps that are not touched keep their sum, 15. Before the pull, row 3 takes 3 away from it. After the pull, row 3 adds 3. So the total goes from 12 to 18.](figs/04-en.svg)
+
+It does not matter whether the line is a row or a column, or how many bells wake up somewhere else. Here is the same run again, with the total in the last column.
+
+| Pull | Lever | Sum of the line before | and after | Total $T$ |
+|---|---|---:|---:|---:|
+| start | | | | 4 |
+| 1 | row 2 | −1 | 1 | 6 |
+| 2 | column 2 | −1 | 1 | 8 |
+| 3 | row 1 | −2 | 2 | 12 |
+| 4 | row 3 | −3 | 3 | 18 |
+| 5 | column 1 | −6 | 6 | 30 |
+
+The bells say "better" and "worse" in turn. The total says only "better". A number like this, which belongs to the whole position and never goes back, whatever move the rules allow, is called a **monovariant**. In Chapter 2 we looked for numbers that stay the same at each move. A monovariant may change, but only in one direction. It may also stand still at some moves, and we shall meet two in this chapter that do. The total of the board does more than it must: it grows at every pull, and we need this now.
+
+## Why it cannot go on for ever
+
+"It always grows, so it must stop," said Oliver.
+
+That was half of a reason. The number of seconds since noon grows too, and it has no plans to stop. Something must stand in the way, and here it is a ceiling. Whatever one turns, a flap with a $6$ can give the total at most $6$. If all nine flaps showed their positive side, the total would be
+
+$$2+3+1+1+6+6+5+2+6=32$$
+
+and more than $32$ it can never be. Nor can it creep towards this ceiling in smaller and smaller steps. The sums are whole numbers, so $s$ is at least $1$, and each pull lifts $T$ by at least $2$. From $4$ to $32$ there are $28$, so there is room for at most $28:2=14$ pulls. Oliver could have run as foolishly as he liked. After the fourteenth pull at the latest, there would have been no lever left to pull.
+
+![Figure 5. The total after each pull. Each step is at least 2 high, and no step can go through the ceiling at 32.](figs/05-en.svg)
+
+There is a second reason, and it needs no whole numbers. Each flap shows one of two sides, so there are $2^9=512$ ways in which the board can look. If $T$ grows at each pull, no way of looking can come back, because it would bring its old, smaller total with it. So after at most $511$ pulls nothing is left that one has not seen. That is a much worse bound than $14$, but it also holds for a board full of fractions.
+
+And when it stops, what do we know? It stops only if no lever is free. This means that no bell rings, and so no line has a negative sum. We have found out something about tables of numbers that had nothing to do with bells. **In every table of numbers one can choose whole rows and columns and change their signs so that in the end no row and no column has a negative sum.** This holds for any number $m$ of rows and any number $n$ of columns. The pulled line still turns from $-s$ to $s$, and there are still only finitely many ways for the board to look, $2^{mn}$ of them. Nobody has to guess which lines. One pulls until it is quiet, and the rising number promises that it will be quiet.
+
+## What the total does not say
+
+Then Alice put the flaps back as they had been at noon and pulled one single lever, the one of column 3. All the bells stopped. It was the same board that Oliver had reached after five pulls. He looked at that lever for some time, as one looks at a bridge after one has swum.
+
+The total does not know the shortest way. It does not even know where the way ends. Begin with row 2, then pull column 3 and column 2, and the bells are silent too, but on another board.
+
+![Figure 6. Two silent boards that come from the same start. On the right the total is only 10, and row 1 adds up to exactly 0, which offends nobody. The sums of the lines stand at the edges.](figs/06-en.svg)
+
+On the right the total could be larger, for the left board has $30$. But no lever is free, so nobody can move. A monovariant promises that we come to rest. It does not promise that we come to rest at the best place.
+
+And it lives on the rules. Corbren had heard the word "locked" and did not like it. Slowly he went from lever to lever with his oil can, and then each of them moved whenever one liked. Oliver pulled row 1 on the quiet board. Its sum was $6$, so the total fell from $30$ to $18$. He pulled it again, and the total was $30$. He could have gone on like this until supper. As soon as lines with a positive sum may be turned as well, $T$ goes up and down, and it tells us nothing at all.
+
+## The road so far
+
+So this is the sign by which one knows such a problem: a repair in one place can do damage in another. Then it is no use to follow the damage round the board. Look for one number for the whole, check what every allowed move does to it, and then look for the ceiling or the floor.
+
+![Figure 7. What one has to do, and what each step gives.](figs/07-en.svg)
+
+::: {.verse}
+**What the Ceiling Said**
+
+| Climb any crooked way you please,
+| By twos and fours, or more than these,
+| While bells complain to left and right.
+| I shall not move by day or night.
+| You never fall. I never rise.
+| So you must stop. That's no surprise.
 :::
 
-One could hear the third hall before one could see it. It rattled and clacked and dripped, and far up under the roof something went round and round and could not make up its mind.
-
-It was a marble run. It began in the rafters and ended on the floor, and it took its time in between. Wooden gutters came down the walls, went through each other and lost themselves in loops. There were marbles from the size of an apple down to the size of a pea. In between, on shelves and on little tables, stood machines that ran by themselves once somebody had pushed them.
-
-"We close at midnight!" cried Talbrisk from a ladder. "We close at midnight! We close at midnight, if by then the last thing has stopped."
-
-Nobody listened to the third one. Alice was looking at a pair of shoes.
-
-They stood beside the door, side by side, with the toes to the street. A broad woman in felt slippers had just put them there. She held a broom that was taller than she was, and she looked up at the marbles like somebody who looks at rain.
-
-"I sweep up," she said, when she saw that Alice was looking. "When it's all down. The shoes are there in case it's early." She thought about it. "It's never early. When is it over tonight?"
-
-But she asked it over her shoulder, and just then the champion came in.
-
-## Two taps
-
-Beside the entrance hung a leather bag on a hook, with a hole in the bottom. In front of it stood a slate, and on the slate stood the question for midnight.
-
-> **THE BAG. ONE BALL FALLS OUT IN EACH SECOND.**
->
-> *When a ball has fallen out, you may put in as many smaller ones as you like.*
->
-> Does it stop, and why? *(3 points)*
->
-> How long, at most? *(2 points)*
->
-> What does it look like at the end? *(2 points)*
-
-The champion bent over the bag and looked into it for as long as one looks into a letter box. Then the stick came down, twice. *Tap. Tap.*
-
-"It stops," said the champion. "It ends empty."
-
-"Oooh," said the crowd. "Three points! And two! And two and three are five!" cried Talbrisk from his ladder, and he wrote them on the slate. The champion went to the window, where the tea was already waiting.
-
-Alice counted the taps once more in her head. Two. She counted the lines on the slate. Three. In the middle one stood nothing.
-
-![Figure 1. The hall of the marbles at five past six. On the slate there are three lines, and one of them is still empty.](figs/1-hall.svg)
-
-"Two points are left," she said to Oliver.
-
-"First we must know why it stops," said Oliver. A label was tied to the bag: *From nine o'clock.* "So what do we do until nine?"
-
-Something beside him growled.
-
-## The Grumbler
-
-It was a wooden frame with twelve discs in it, in three rows of four. Each disc had a number on both sides, with a plus on one side and with a minus on the other. At the end of each row was a knob, and below each column was one too. Whoever turned the knob turned the whole row over, or the whole column. And somewhere inside sat a reed pipe that sounded like an uncle after lunch.
-
-"It's bad-tempered," said the fat man. His two sons sat on the floor and had their fingers in their ears. "It adds up. Each row and each column. If one of them comes out below nought, it grumbles, and you may turn that one. Only that one. When none is below nought, it's quiet." He wiped his forehead. "They say."
-
-"That's easy," said Oliver.
-
-"That's what I said."
-
-![Figure 2. The Grumbler. At the end of each row and below each column stands its sum. Only one of them is below nought. What happens if you turn that row over?](figs/1-grumbler.svg)
-
-Only the second row was below nought. Its discs said 3, 1, 1 and minus 6, and that made minus 1. Oliver turned the knob. The discs flapped over, and now the row made plus 1 and was content. For half a second it was still.
-
-Then the Grumbler grumbled in three places at once.
-
-"I mended one," said Oliver, "and I broke three!"
-
-"Welcome," said the fat man.
-
-Now the first column made minus 6, the second minus 2, and the third minus 1. Oliver turned the first one over. Then the second. Then the third. He worked fast, with his tongue between his teeth, and Alice wrote down the whole frame after each turn, because she wrote down everything. Then only the third row grumbled. He turned it. And now the third column was below nought again, and worse than before.
-
-"But I did that one already!" said Oliver.
-
-"I had it twice too," said the fat man. "Then I gave up. You mend the top and it breaks at the side, you mend the side and it breaks at the top. You go round in a circle here, and they shut at midnight."
-
-"And when is it over?" asked the sweeper, who was passing with her broom. Nobody answered her.
-
-Oliver had his hand on the knob and did not turn it. It looked like a circle. But was it one? How could one know that this frame had not been here before?
-
-## Marks on the wall
-
-"I've got them all here," said Alice, and she held the notebook under his nose. "Six frames. No two of them are the same."
-
-"That's only six. The circle may be longer."
-
-He was right, and she did not like it. So they looked for something in the six frames that could tell them. First Alice counted how many places grumbled. One, three, three, two, one, one. That went up and down like the fat man's sons on a stair, and it was no use.
-
-"Everything," said Oliver. "Add up everything. All twelve."
-
-She did it. At the beginning all twelve discs together made 2. After the first turn it was 4. Then 16. Then 20, then 22, then 24.
-
-Oliver took the chalk that hung at the slate. He went to the wall between two gutters and made a mark for each of them, one above the other.
-
-"Oh, please not on the wall," said the sweeper.
-
-"It only goes up!" said Oliver.
-
-"It did so five times," said Alice. "Why?"
-
-He looked at the first column. "It made minus six. I turned it, and it made plus six. The rest stayed as it was. So the whole got twelve more. From four to sixteen!" He laid his finger on the two marks. "I may only turn one that's below nought. So it always gets more. It *can't* get less."
-
-"Then it can't be a circle," said Alice slowly. "If you came back to an old frame, it would have its old sum. And you can't get back down to that."
-
-The fat man looked at the marks. "So I was somewhere else each time?" he asked. "It looked just the same."
-
-"You were always higher," said Oliver.
-
-"But that's not enough," said Alice.
-
-"Why not?"
-
-"There's a lot of wall." She pointed upwards, where it went on as far as the rafters. "It goes up each time. Good. Then perhaps it goes up for ever, and it grumbles the whole way."
-
-They both looked at the frame. The discs had a plus and a minus. What was the highest sum that they could ever have?
-
-Alice wrote down the twelve numbers once more, and she left out every minus. 5, 5, 4, 6. Then 3, 1, 1, 6. Then 2, 4, 4, 1. "If all of them show the plus, it's forty-two," she said. "No turn makes a two into a seven. The numbers stay, and only the signs change. More than forty-two isn't in there." She took the chalk out of his hand, stood on her toes and drew a thick line across the wall. The sweeper shut her eyes.
-
-"It goes up," said Oliver, "in whole numbers, and there's a lid on it. So it must stop. And it only stops when there's nothing left to turn."
-
-"And there's only nothing left to turn," said Alice, "when nobody grumbles."
-
-They had not seen the end yet, and they knew that it would come. The third column still made minus 7. Oliver put his hand on the knob and looked round to see if everybody was watching.
-
-"Fourteen more," said Alice. "Thirty-eight."
-
-He turned it.
-
-The Grumbler said nothing. It said nothing for a whole second, and then for another one, and the two boys took their fingers out of their ears. Something inside the frame gave a small click, like somebody who puts down a cup.
-
-Alice added up all twelve. "Thirty-eight," she said into the silence.
-
-![Figure 3. The marks on the wall. Each turn lifts the sum of all twelve discs. The thick line at the top is Alice's.](figs/1-wall.svg)
-
-## The rule
-
-"There's a word for that," said the professor. He was sitting on a bench under the lowest gutter, and marbles ran past behind his head like thoughts. "Yesterday you looked for something that stays. Today you've got something that moves in one direction only. It's called a monovariant."
-
-"That sounds like something one has on the chest," said Oliver.
-
-"One wears it like that, too, once one has found it."
-
-Alice turned over a page. *What goes one way*, she wrote at the top, and she drew a line under it. Below it she wrote: *the sum of all, up*. Then she looked at the word *stays* on the page before. "The forty-two stays," she said. "I needed both. One that moves, and one that doesn't."
-
-Oliver was already at the wall again. He was in that mood in which one makes laws. Under the marks he wrote, in large letters:
-
-*WHAT ALWAYS GOES ONE WAY, AND HAS A WALL IN FRONT OF IT, MUST STOP.*
-
-"That will do for the bag too," he said. "It gets emptier, and it has a bottom. Finished! Three points."
-
-"Must it?" said somebody.
-
-At the next table sat the old lady from yesterday, with a piece of cherry cake on a plate. She read Oliver's law from the first word to the last. Then she cut her cake exactly in half, ate one of the halves, looked with satisfaction at the rest, and cut that in half too.
-
-The clock on the pier struck seven.
+Corbren screwed the locks on again. In the quiet one could hear a marble in the longest gutter, then two marbles, and then a click, as if one had pushed the other. Can a thing that gets pushed about ever come to rest, if each one that gives way disturbs the next?
 
 ## The mathematical secret
 
-Write whole numbers into a table. You may pick a row or a column whose sum is below nought, and change the sign of all numbers in it. Does that come to an end each time?
+> A **monovariant** of a process is a number that belongs to each position and never goes back. At every move that the rules allow, it changes in one fixed direction or stands still.
+>
+> **To prove that a process stops**, this is not enough. The number must change at every move, or at least it must not be able to stand still for ever. And there must be a reason why it cannot change without end.
+>
+> **Table of numbers.** A move changes all signs in a row or a column with a negative sum $-s$. The total $T$ of the table then grows by $2s$, so it never stands still.
+>
+> **Why it ends.** $T$ is never larger than $A$, the sum of the numbers without their minus signs. If all numbers are whole, each move adds at least $2$, so there are at most $\dfrac{A-T}2$ moves from a table with the total $T$.
+>
+> **Without whole numbers.** The table can look in only finitely many ways, and none comes back, so it ends too.
+>
+> **At the end** no row and no column has a negative sum. So each table has such a choice of signs.
 
-Look at the sum $T$ of all numbers in the table. A row with the sum $r < 0$ gives $r$ to it. After the turn it gives $-r$, and all the others give what they gave before. So
+The arrow in the story says "becomes". The sum of a number without its minus sign is often called the sum of the absolute values. This sum $A$ does not change when one turns flaps, so it is an invariant, and it holds the ceiling up for the monovariant.
 
-$$T_{\text{new}} = T_{\text{old}} - 2r > T_{\text{old}} .$$
+## Alice's notebook
 
-Each turn lifts $T$. That is why no table ever comes back.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Monovariant | The total of the board under the six bells | See progress that no single line shows |
+| Check the move | Six flaps do not notice | Know that it grows each time, and not only in the examples |
+| Ceiling and least step | A stair under a ceiling | Promise the end, and a bound for the number of moves |
+| No position comes back | One board, 512 ways to look | Promise the end also for fractions |
+| What it does not say | Two silent boards, 30 and 10 | Not to take the end for the best place |
 
-Now take the sum $A$ of all the numbers without their signs. No turn changes it, and $T$ can never be larger than $A$. In the hall $A = 42$. Whole numbers that rise at each step and never pass $42$ come to an end. And the end can only be a table in which no row and no column is below nought.
+## Think about it
 
-A quantity that each step moves in the same direction, or leaves as it is, is called a **monovariant**. If each step moves it, it is a strict one. Here are Oliver's six turns:
+1. Why does the bell of a line with the sum $0$ not ring? What would go wrong with the promise if such a line might also be turned?
+2. Another board has the numbers $-1$, $2$ in the first row and $3$, $-5$ in the second. How many pulls can there be at most?
+3. Suppose that all numbers are halves, such as $1.5$ or $-0.5$. How small can one step of the total be now?
 
-| Turned | Its sum | Sum of all |
-| --- | --- | --- |
-| at first | | $2$ |
-| row 2 | $-1$ | $4$ |
-| column 1 | $-6$ | $16$ |
-| column 2 | $-2$ | $20$ |
-| column 3 | $-1$ | $22$ |
-| row 3 | $-1$ | $24$ |
-| column 3 | $-7$ | $38$ |
-
-One gets something for nothing here. *Each* table of whole numbers can be made quiet by turning rows and columns. One only has to keep mending what grumbles.
-
-::: verse
-| You mend the top, it breaks below,
-| you mend it there, it breaks above.
-| And round and round you seem to go
-| with every knob you turn or shove.
-|
-| But put a mark upon the wall
-| each time, and you will see it climb.
-| You were not in a ring at all.
-| You were a little higher each time.
+::: {.answers}
+**Answers.** 1. The sum $0$ is not negative, so the bell has no reason to ring. If one turns such a line, the sum is $0$ again and the total does not grow. Then one could turn it again and again, and nobody could promise an end. 2. The total is $-1$, and the ceiling is $1+2+3+5=11$. That is a room of $12$, and so there are at most $6$ pulls. 3. The sum of a line is now a multiple of $0.5$. If it is negative, it is at most $-0.5$, and the total grows by at least $1$. So the same reason works, with another least step.
 :::
 
-## Try it at home: a grumbler of coins
+## History notes
 
-Lay nine coins in three rows of three. If a row or a column has more tails than heads, turn over all three coins in it. Go on until there is no such row or column. Count the heads after each turn. The number only goes up, and at nine at the latest it must be over.
+**A pentagon in Warsaw.** On 9 July 1986, in Warsaw, the International Mathematical Olympiad set a problem with the same heart. At each corner of a regular pentagon stands a whole number, and the sum of the five is positive. If three numbers $x$, $y$, $z$ stand side by side and the middle one is negative, they may be replaced by $x+y$, $-y$ and $z+y$. This goes on as long as one of the five is negative. The question was whether it has to end. Here the total does not help, because it stays the same at each move. One has to find a better number, and in our workshop you can watch one fall.
 
-::: {.play #one-grumbler}
-![](figs/play-still.svg)
-
-**The Grumbler.** The red sums are below nought. Touch one of them, and its row or column turns over. Look at the mark on the wall after each turn. You can be done after three turns. And if you want to keep it grumbling for as long as you can? Nobody gets more than six. *On paper: write the twelve numbers of the second picture on slips, plus on the front and minus on the back, and turn them.*
-:::
-
-## Puzzles
-
-1. A small frame has the rows $-5, 4$ and $2, -2$. Which line may you turn at first, and what does the sum of all become after each turn?
-2. Somebody gives you a frame, and all its discs show the plus. Can it ever grumble?
-3. The sweeper asked twice when it would be over. In the frame of the hall the sum began at $2$ and can never pass $42$. Each turn lifts it by at least $2$. What can one tell her?
-
-::: answers
-**1.** Row 1 makes $-1$, and column 1 makes $-3$. The others are not below nought. With row 1 first, the sum goes from $-1$ to $1$, and then column 2 makes $-6$ and takes it to $13$. With column 1 first, it goes to $5$, and then row 2 makes $-4$ and takes it to $13$ too. Then it is quiet. **2.** No. All sums are above nought, and nobody may turn anything. **3.** "After at most 20 turns." From $2$ to $42$ it is $40$, and that is $20$ steps of $2$. With the numbers of this frame nobody gets further than six, but for the 20 one need not try anything out.
-:::
-
-## Where the story is not quite true
-
-Oliver's law on the wall is wrong. It is right for the Grumbler, because there the sum goes up by whole numbers. What happens without the whole numbers is what the old lady is just showing him with her cake.
-
-A monovariant may also stand still for a while, and then one may well come back to an old position. Against the circle of the fat man one needs a strict one.
-
-And nobody tells you beforehand what to add up. Alice tried the number of grumblers first, and that was no worse an idea.
-
-## On the landing
-
-They had five minutes, and Oliver spent them on the lowest step with his chin on his fists. Under the pier the sea came in, and went out, and came in.
-
-"That one doesn't go one way," said Alice.
-
-"I'm not talking about the sea. I'm talking about cake." He drew with a wet finger on the wood. "It gets less each time. And it can't get less than nothing. So it has a wall. So it must stop."
-
-"She's still eating," said Alice.
-
-They listened. Through the planks one heard the marbles, and then, small and clear, a knife on a plate. Then a pause. Then the knife again.
-
-"Perhaps it's a large piece," said Oliver. But he did not believe it himself.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really exists · The clock that rolls**
-
-Most clocks have a pendulum or a balance wheel. In 1808 William Congreve took out a patent for a clock with a steel ball. The ball runs down a zigzag on a tilted table. At the bottom it hits a lever, and the lever tilts the table the other way, so that the ball runs back. In a copy in Greenwich one way takes about fifteen seconds. The ball always goes downhill, and still it never gets to the bottom for good, as long as somebody winds up the spring. Congreve is better known for his war rockets.
-
-*Source: Royal Museums Greenwich, object ZAA0176; Science Museum Group, object 1976-353.*
-:::
-
-::: card
-**In their own words · Please bring the machine**
-
-Whoever wants a patent in the United States sends a description and drawings. One need not send the machine. One exception stands in the manual for the examiners: "With the exception of cases involving perpetual motion, a model is not ordinarily required by the Office to demonstrate the operability of a device." So whoever says that a machine runs for ever, with nothing to drive it, may be asked to show it.
-
-*Source: Manual of Patent Examining Procedure, section 608.03, United States Patent and Trademark Office, uspto.gov.*
-:::
-
-::: links
-**Next tale:** 3.2, *It Goes Down for Ever and Stops?*, where a piece of cake breaks a law, and five people pay each other's debts.
-
-**Look back:** 2.1, *Can Eight Be Left?*, where Alice began the page with the heading "What stays". Today she needed one line from there as well.
-
-**A postcard from the station C7** (Combinatorial Optimization): *"Dear Oliver, our carter improves his round a little each day. He is sure that one day he will have the best of all. We have looked: one day he will have one that he cannot improve any more. We have not told him yet that this is not the same. Edmund & Sons, Axle Grease."*
-
-**In the Math3 Handbook:** D11, section 3.1, the proposition `prop:mono-signs`, the definition `def:mono-monovariant`, and a second table in `fig:mono-signs`.
-:::
+*Source: International Mathematical Olympiad, official paper of 1986, problem 3.*
