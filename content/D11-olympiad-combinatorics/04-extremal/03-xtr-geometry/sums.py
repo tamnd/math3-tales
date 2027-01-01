@@ -7,7 +7,7 @@ from math import comb, isclose, sqrt
 FIVE = {'cat': (-10, 2), 'alice': (-5, 4), 'oliver': (-1, 3), 'abel': (0, 0), 'sailor': (2, 0)}
 MOVED = FIVE | {'cat': (3, 0)}                        # Oliver carries the cat to the other side of the sailor
 APART = {'P': (0, 0), 'Q': (1, 0), 'R': (6, 1), 'S': (8, 2), 'T': (7, 5)}     # the closest two are hit by nobody else
-SIX = {'P': (1, 3), 'Q': (0, 2), 'R': (3, 6), 'S': (6, 6), 'T': (4, 0), 'U': (8, 1)}
+SIX = {'P': (0, 2), 'Q': (1, 1), 'R': (3, 6), 'S': (4, 6), 'T': (7, 0), 'U': (9, 0)}
 PEGS = [(0, 0), (12, 0), (5, 9), (6, 0), (2.5, 4.5), (8.5, 4.5), (17 / 3, 3)]     # corners, middles of the sides, and the crossing of the middle lines
 
 
@@ -64,6 +64,8 @@ if __name__ == '__main__':
     assert [round(sqrt(v), 1) for v in (29, 17, 10, 4)] == [5.4, 4.1, 3.2, 2.0]
     assert throws(MOVED) == {'cat': 'sailor', 'alice': 'oliver', 'oliver': 'abel', 'abel': 'sailor', 'sailor': 'cat'} and dry(MOVED) == {'alice'}
     assert dry(APART) and throws(APART)['P'] == 'Q' and throws(APART)['Q'] == 'P' and not {'P', 'Q'} & {throws(APART)[m] for m in 'RST'}
+    near = [square(SIX[a], SIX[b]) for a, b in ('PQ', 'RS', 'TU')]
+    assert max(near) == 4 and sorted(square(SIX[a], SIX[b]) for a, b in combinations(SIX, 2))[3] >= 25      # the pairs are far from each other
     assert dry(SIX) == set() and throws(SIX) == {'P': 'Q', 'Q': 'P', 'R': 'S', 'S': 'R', 'T': 'U', 'U': 'T'}
 
     rng = random.Random(3)

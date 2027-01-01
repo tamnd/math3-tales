@@ -14,7 +14,7 @@ TEXT = {
                        'Four boxes: the shortest distance, two hit each other, the others, somebody is dry']),
     'vi': dict(names=dict(cat='con mèo', alice='Alice', oliver='Oliver', abel='giáo sư', sailor='bác thủy thủ'), step='1 bước', dry='còn khô', out='hai người này đi ra',
                left='còn lại ba người', two='đúng hai chốt', peg='hai chốt gần nhau nhất', g='g', short='ngắn hơn',
-               road=[('Khoảng cách ngắn nhất', 'chỉ có hữu hạn khoảng cách'), ('Hai người ném nhau', 'không ai gần họ hơn'), ('Những người khác', 'thiếu mút, hoặc câu đố nhỏ lại'), ('Có người còn khô', 'nếu số người là số lẻ')],
+               road=[('Khoảng cách ngắn nhất', 'chỉ có hữu hạn khoảng cách'), ('Hai người ném trúng nhau', 'không ai gần họ hơn'), ('Những người khác', 'thiếu mút, hoặc câu đố nhỏ lại'), ('Có người còn khô', 'nếu số người là số lẻ')],
                titles=['Sàn nhà kẻ ô với chỗ đứng của con mèo, Alice, Oliver, giáo sư và bác thủy thủ', 'Vẫn sàn nhà ấy với năm mũi tên. Giáo sư và bác thủy thủ ném vào nhau',
                        'Năm người. P và Q ném vào nhau, R và S ném vào nhau, còn T ném vào S', 'Ba cặp người, hai người trong mỗi cặp ném vào nhau',
                        'Bảy cái chốt trong một tam giác với chín đường thẳng. Ba đường nét đứt nối các điểm giữa cạnh', 'Đường thẳng g với các chốt A, B và C, chốt P ở phía trên, và đường xiên từ P đến C',
@@ -85,7 +85,7 @@ def apart(t, num):
     s.ring(x, y, 62, 34)
     s.text(x + 14, y - 48, t['out'], size=15)
     s.ring(*at((7, 2.6)), 112, 156, turn=-8)
-    s.text(*at((3.6, 5)), t['left'], size=15)
+    s.text(*at((4.5, 5.1)), t['left'], size=15)
     all_throws(s, APART, at)
     for who, p in APART.items():
         x, y = at(p)
