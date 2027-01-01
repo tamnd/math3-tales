@@ -31,7 +31,7 @@ Ten red bundles roll out, and each still has its own band on. Ten and two are tw
 
 Seven red bundles go to Greta, and five stay. One big bundle goes too.
 
-The blue band lies on the table, round and wide and empty. Euclid puts one paw in. He puts four paws in. He turns round three times, and then he sleeps.
+The open blue band lies on the table in a big ring. Euclid puts one paw in. He puts four paws in. He turns round three times, and then he sleeps.
 
 ![Now Oliver counts what is left. How many rods do you count?](figs/03-en.svg)
 
@@ -49,13 +49,13 @@ Oliver puts both hands under the cat and lifts. A sleeping cat is much longer th
 
 There is not one rod. There is only a warm place.
 
-*An empty band is no hundred.*
+*An empty band is not a hundred.*
 
 Then where is the hundred?
 
 ![Follow the ten red bundles that came out of the blue band.](figs/05-en.svg)
 
-Seven of them are with Greta. The other three lie on the table with the two old ones. So the hundred is counted already, in red.
+Seven of them are with Greta. The other three lie on the table with the two old ones. That was the whole hundred. Nothing of it is left in the blue band.
 
 One big bundle, five red ones and three loose rods stay. Three hundred and twenty-five take away one hundred and seventy-two is one hundred and fifty-three.
 
@@ -74,13 +74,13 @@ Oliver puts the cat back into the band, and the cat does not wake up. Professor 
 
 "Two hundred?" he asks.
 
-*An empty band is no hundred*, the children whisper.
+*An empty band is not a hundred*, the children whisper.
 
 Boris would like to have his band again. He can open every band in the lane. He stands in front of this one for a long time, with his big hands on his back, and then he goes home on tiptoe.
 
 ## Now you
 
-You need 114 cotton buds, rubber bands, a long ribbon and a toy animal. A grown-up helps you to make packs of ten. Put the ribbon round ten packs. One pack and four cotton buds stay outside.
+You need 114 cotton buds, rubber bands, a long ribbon and a toy animal. A grown-up makes packs of ten with you, best on the day before. Put the ribbon round ten packs. One pack and four cotton buds stay outside.
 
 ![Greta wants sixty of these, and that is six packs. Where do you get them?](figs/06-en.svg)
 
@@ -109,14 +109,14 @@ This is called **opening a hundred**. 325 is 300 + 20 + 5, and it is 200 + 120 +
 
 ## For the grown-up
 
-**The idea.** It is the same step as with a ten, one place further to the left. If the tens are too few, one hundred changes into ten tens. The hundreds then have one less. Your child should be able to say where the hundred went: it lies among the tens, and some of it has already been given away.
+**The idea.** It is the same step as with a ten, one place further to the left. If the tens are too few, one hundred changes into ten tens. The hundreds then have one less. Your child should be able to tell where the hundred went: seven of its ten bundles are with Greta, and three lie among the red ones.
 
-**If it goes wrong.** Your child may open a hundred and still count it, as Oliver does. Both 253 in this tale come from that place, once from the empty band and once from taking two from seven. Do not ask "Is that right?". Ask: "Show me the two hundreds." A hand finds a cat and no rods.
+**If it goes wrong.** Your child may open a hundred and still count it, as Oliver does. He gets 253. Do not ask if that is right. Say: "Show me the two hundreds." Your child points at the second one and finds a cat and no rods. In question 2 somebody gets 253 too, but there nobody has opened a band.
 
-**Tomorrow.** Put ten small things into a bag and tie it. Ask what the bag is worth. Take the things out, lay the empty bag beside them and ask again, for both together. It is still ten.
+**Tomorrow.** Put ten small things into a bag and tie it. Ask how many things are in it. Take them all out and lay the empty bag beside them. Ask how many things came out of the bag. It is still ten, and the bag is not one of them.
 
 ## History notes
 
-**A hundred in one band.** The large banks of America count their paper money with bands too. A hundred notes of one kind get one paper band. Ten of these packs together are a bundle, and that is a thousand notes. The bank puts its stamp on the band, and in a bundle all the stamps must look the same way. But it is the notes that are worth something. With an empty band you can buy nothing at all. You can only make a small bed.
+**A hundred in one band.** The large banks of America count their paper money with bands too. A hundred notes of one kind get one paper band. Ten times a hundred notes are tied together again, and that is a thousand. The bank puts its stamp on each paper band, and all ten stamps must look the same way. In a shop you can pay with the notes. With an empty band you can only make a small bed.
 
 *Source: Federal Reserve Banks, FedCash Services, "Currency Depositing and Ordering", frbservices.org, opened on 1 January 2027.*

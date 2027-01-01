@@ -3,7 +3,7 @@
 START, WANTED, OPEN and LEFT are (big bundles, bundles, loose rods). The asserts compare them with the words of the tale.
 """
 import kit
-from lane import BLUE, BLUE_EDGE, DARK, INK, TINT, TRAY, band, bundle, cottage, euclid_asleep, guest, lane, raft, rod, table
+from lane import BLUE, BLUE_EDGE, DARK, INK, TINT, TRAY, bundle, cottage, euclid_asleep, guest, lane, raft, rod, table
 from sheet import Sheet, both
 
 START, WANTED = (3, 2, 5), (1, 7, 2)                     # 325 and 172
@@ -33,9 +33,9 @@ def board(s, high=400):
         s.rect(x, 14, wide, high, TINT[name], TRAY[name][1], 4, r=12)
 
 
-def reds(n, y=128, k=.74, step=42.5, rows=6, gone=0):
-    """n red bundles in rows of six in the red part; the last ones are only an outline."""
-    return ''.join(bundle(ZONE['red'][0] + 26 + step * (i % rows), y + 128 * (i // rows), k, ghost=i >= n - gone) for i in range(n))
+def reds(n, y=128, k=.8, step=50):
+    """n red bundles in rows of five in the red part."""
+    return ''.join(bundle(ZONE['red'][0] + 32 + step * (i % 5), y + 118 * (i // 5), k) for i in range(n))
 
 
 def rods(n, y=196, k=1.1):
@@ -69,15 +69,28 @@ def toy(x, y, k=1.0):
     return g + f'<ellipse cx="-20" cy="-4" rx="16" ry="9"/><ellipse cx="20" cy="-4" rx="16" ry="9"/><path d="M-26 -42 l-14 16 M26 -42 l14 16" stroke-width="9"/><circle cx="-8" cy="-76" r="3" fill="{INK}"/><circle cx="8" cy="-76" r="3" fill="{INK}"/><path d="M-5 -64 q5 5 10 0" fill="none"/></g>'
 
 
+def opened(x, y, k=1.0, colour=(BLUE, BLUE_EDGE), size=(62, 36, 14), turn=0):
+    """A band that somebody has opened, with its middle at (x, y): no bow, and two loose ends at the lower side."""
+    (c, edge), (rx, ry, w) = colour, size
+    d = f'M{-rx * .5:.1f} {ry * 1.7:.1f} Q{-rx * .1:.1f} {ry * 1.25:.1f} {-rx * .42:.1f} {ry * .9:.1f} A{rx} {ry} 0 1 1 {rx * .42:.1f} {ry * .9:.1f} Q{rx * .2:.1f} {ry * 1.3:.1f} {rx * .62:.1f} {ry * 1.6:.1f}'
+    return f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="{d}" stroke="{edge}" stroke-width="{w + 4}"/><path d="{d}" stroke="{c}" stroke-width="{w}"/></g>'
+
+
+def other_arm(x1, y1, x2, y2):
+    """The second arm of Oliver, in the colours and the width of his first one at 2.3."""
+    way = f'<path d="M{x1} {y1} Q{(x1 + x2) / 2} {max(y1, y2) + 14} {x2} {y2}" fill="none" stroke-linecap="round" stroke='
+    return f'{way}"#fffdf7" stroke-width="25"/>{way}"#2f6f8f" stroke-width="18"/><circle cx="{x2}" cy="{y2}" r="10.6" fill="{kit.SKIN}"/>'
+
+
 TEXT = {
     'en': dict(start='Three big bundles with blue bands, two red bundles and five loose rods lie on the counting table, and the black cat sits on its edge. Greta sits at the left, Boris stands at the right',
-               open='The table from above. Two big bundles and an open blue band lie at the left, twelve red bundles in the middle and three loose rods at the right',
+               open='The table from above. Two big bundles and an open blue band lie at the left, two red bundles above and ten below in the middle, and three loose rods at the right',
                nest='One big bundle and an empty blue band lie at the left, and the cat sleeps in the band. Five red bundles lie in the middle and three loose rods at the right',
-               long='Oliver holds up the sleeping cat, who is very long. Under him is an empty blue band',
+               long='Oliver holds up the sleeping cat, who is very long. Under him is an open blue band with nothing in it',
                where='Twelve red bundles in two groups: two old ones, and ten that came out of the blue band. Seven of the ten are only an outline',
                home='Ten packs of cotton buds in a blue ribbon, one more pack, four loose cotton buds, and a toy rabbit'),
     'vi': dict(start='Ba bó to buộc dây xanh, hai bó đỏ và năm que lẻ nằm trên bàn đếm, mèo đen ngồi trên mép bàn. Bà Greta ngồi bên trái, bác Boris đứng bên phải',
-               open='Mặt bàn nhìn từ trên xuống. Bên trái là hai bó to và một sợi dây xanh đã tháo, ở giữa là mười hai bó đỏ, bên phải là ba que lẻ',
+               open='Mặt bàn nhìn từ trên xuống. Bên trái là hai bó to và một sợi dây xanh đã tháo, ở giữa, phía trên có hai bó đỏ, phía dưới có mười bó đỏ, bên phải là ba que lẻ',
                nest='Bên trái là một bó to và một vòng dây xanh, mèo Euclid ngủ trong vòng dây. Ở giữa là năm bó đỏ, bên phải là ba que lẻ',
                long='Oliver nhấc mèo Euclid đang ngủ lên, mèo dài thườn thượt. Bên dưới là vòng dây xanh trống không',
                where='Mười hai bó đỏ chia làm hai nhóm: hai bó cũ, và mười bó từ dây xanh lăn ra. Bảy trong mười bó ấy chỉ còn nét đứt',
@@ -99,36 +112,39 @@ def draw(lang, t, num):
     board(s)
     s.add(raft(88, 176, 1), raft(236, 176, 1))
     assert OPEN[0] == 2
-    s.add(band(164, 300, 1.5, 'blue', 'open'), reds(OPEN[1], 150), rods(LEFT[2]))
+    s.add(opened(152, 296, 1.5), reds(START[1], 132), reds(10, 278), rods(LEFT[2]))               # the two old bundles lie above, the ten new ones below
+    assert START[1] + 10 == OPEN[1]
+    s.line(338, 152, 570, 152, TRAY['red'][1], 2.5, dash='8 7')
+    s.arrow(262, 290, 316, 262, BLUE, 6)
     s.save('02', lang, t['open'])
 
     # 3: the nest
     s = Sheet(700, 430)
     board(s)
-    s.add(raft(164, 166, 1.06), band(164, 304, 1.55, 'blue', 'closed'), euclid_asleep(164, 300, 1.75), reds(LEFT[1], 180), rods(LEFT[2]))
+    s.add(raft(164, 166, 1.06), opened(164, 304, 1.55), euclid_asleep(164, 300, 1.75), reds(LEFT[1], 180), rods(LEFT[2]))
     assert LEFT[0] == 1
     s.save('03', lang, t['nest'])
 
     # 4: a long cat
     s = Sheet(700, 430)
     lane(s, 130, houses=False)
-    s.add(kit.person('oliver', 300, 420, 2.3, 1, 33), long_cat(418, 92, 1.06))
+    s.add(kit.person('oliver', 300, 420, 2.3, 1, 33), long_cat(418, 92, 1.06), other_arm(318, 252, 412, 236))
     s.rect(0, 318, 700, 112, '#c69a68')
     s.line(0, 318, 700, 318, DARK, 4)
-    s.add(band(418, 364, 1.12, 'blue', 'closed'))
+    s.add(opened(418, 352, 1))
     s.save('04', lang, t['long'])
 
     # 5: where the hundred went
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, TINT['red'])
-    s.add(''.join(bundle(44 + 62 * i, 300, 1.05) for i in range(START[1])))
-    xs = [205 + 52 * i for i in range(10)]
+    s.add(''.join(bundle(40 + 54 * i, 300, .95) for i in range(START[1])))
+    xs = [176 + 54 * i for i in range(10)]
     stay = 10 - WANTED[1]
     s.add(''.join(bundle(x, 300, .95, ghost=i >= stay) for i, x in enumerate(xs)))
     assert stay + START[1] == LEFT[1]
-    s.add(band(437, 52, 1.05, 'blue', 'closed'))
+    s.add(opened(419, 52, .95))
     for x in xs:
-        s.arrow(437 + (x - 437) * .30, 104, x, 164, BLUE, 3)
+        s.arrow(419 + (x - 419) * .32, 116, x, 166, BLUE, 3)
     s.save('05', lang, t['where'])
 
     # 6: now you

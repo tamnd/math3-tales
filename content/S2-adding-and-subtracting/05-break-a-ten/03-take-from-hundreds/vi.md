@@ -23,7 +23,7 @@ Mà trên bàn chỉ có hai.
 
 Bác Boris khổng lồ xắn tay áo. Tháo dây đỏ thì chỉ ra que lẻ, mà que lẻ thì chẳng ai cần nữa. Vì thế bác nắm lấy một sợi dây xanh. Bác kéo mạnh đến nỗi bộ râu đen cũng rung lên.
 
-Bựt!
+Bung!
 
 ![Dây xanh đã tháo. Có gì từ trong bó to lăn ra?](figs/02-vi.svg)
 
@@ -31,7 +31,7 @@ Mười bó đỏ lăn ra, bó nào cũng còn nguyên dây. Mười thêm hai l
 
 Bảy bó đỏ sang chỗ bà Greta, còn lại năm bó. Một bó to cũng sang theo.
 
-Sợi dây xanh nằm trên bàn thành một vòng tròn rộng, trống không. Euclid thò một chân vào. Rồi cả bốn chân. Mèo ta xoay ba vòng, rồi ngủ khì.
+Sợi dây xanh đã tháo nằm trên bàn thành một vòng rộng. Euclid thò một chân vào. Rồi cả bốn chân. Mèo ta xoay ba vòng, rồi ngủ khì.
 
 ![Giờ Oliver đếm chỗ còn lại. Em đếm được bao nhiêu que?](figs/03-vi.svg)
 
@@ -55,22 +55,22 @@ Vậy một trăm que ấy đâu rồi?
 
 ![Em dõi theo mười bó đỏ từ vòng dây xanh lăn ra nhé.](figs/05-vi.svg)
 
-Bảy bó ở chỗ bà Greta. Ba bó kia nằm trên bàn, cạnh hai bó cũ. Thế là một trăm que ấy đã được đếm rồi, đếm theo bó đỏ.
+Bảy bó ở chỗ bà Greta. Ba bó kia nằm trên bàn, cạnh hai bó cũ. Thế là đủ cả một trăm que ấy. Trong vòng dây xanh chẳng còn lại gì.
 
 Còn lại một bó to, năm bó đỏ và ba que lẻ. Ba trăm hai mươi lăm trừ một trăm bảy mươi hai bằng một trăm năm mươi ba.
 
 ::: {.verse}
 **Giường của Euclid**
 
-| Mười bó đỏ lăn ra,
-| Dây xanh thành cái ổ.
-| Euclid nằm vào đó,
-| Ngủ một giấc thật ngon.
+| Mười bó lăn ra ngoài,
+| Vòng dây xanh bỏ trống.
+| Ổ này êm, lại rộng,
+| Mèo ngủ một giấc dài.
 |
-| Đếm những que đang còn,
+| Đếm số que đang còn,
 | Mèo thì đừng đếm nhé!
 | Nhấc mèo lên thật khẽ:
-| Chẳng có một trăm nào.
+| Chỉ thấy một vòng tròn.
 :::
 
 Oliver đặt Euclid trở lại vòng dây, mèo ta vẫn ngủ say. Giáo sư Abel đi ngang qua, chỉ vào hai vòng dây xanh.
@@ -83,7 +83,7 @@ Bác Boris muốn lấy lại sợi dây. Dây nào trong ngõ bác cũng tháo 
 
 ## Đến lượt em
 
-Em cần 114 cái tăm bông, dây chun, một sợi ruy băng dài và một con thú đồ chơi. Người lớn giúp em buộc từng bó mười cái. Lấy ruy băng buộc mười bó lại với nhau. Để riêng một bó và bốn cái lẻ ở ngoài.
+Em cần 114 cái tăm bông, dây chun, một sợi ruy băng dài và một con thú đồ chơi. Người lớn cùng em buộc từng bó mười cái, tốt nhất là buộc sẵn từ hôm trước. Lấy ruy băng buộc mười bó lại với nhau. Để riêng một bó và bốn cái lẻ ở ngoài.
 
 ![Bà Greta cần sáu mươi cái, tức là sáu bó. Em lấy ở đâu?](figs/06-vi.svg)
 
@@ -112,14 +112,14 @@ Làm như thế gọi là **mở một trăm**. 325 là 300 + 20 + 5, mà cũng 
 
 ## Dành cho người lớn
 
-**Ý chính.** Vẫn là cách mở một chục, chỉ lùi sang trái một hàng. Khi không đủ chục, ta đổi một trăm thành mười chục, và số trăm bớt đi một. Bé nên nói được một trăm ấy đi đâu: nó đã nằm ở hàng chục, và một phần đã đưa cho bà Greta.
+**Ý chính.** Vẫn là cách mở một chục, chỉ lùi sang trái một hàng. Khi không đủ chục, ta đổi một trăm thành mười chục, và số trăm bớt đi một. Bé nên kể được một trăm ấy đã đi đâu: bảy bó sang chỗ bà Greta, ba bó nằm cùng các bó đỏ trên bàn.
 
-**Khi bé nhầm.** Có thể bé tháo một trăm ra rồi mà vẫn đếm nó, như Oliver. Cả hai lần ra 253 trong truyện đều sai ở hàng trăm: một lần vì đếm sợi dây trống, một lần vì lấy bảy trừ hai. Đừng hỏi: "Có đúng không đấy?" Hãy bảo: "Con chỉ cho bố mẹ xem hai trăm ở đâu nào." Bé chỉ tay vào thì sẽ thấy con mèo, chứ không thấy que nào.
+**Khi bé nhầm.** Có thể bé tháo một trăm ra rồi mà vẫn đếm nó, như Oliver. Cậu ra 253. Đừng hỏi bé có đúng không. Hãy bảo: "Con chỉ cho bố mẹ xem hai trăm ở đâu nào." Bé chỉ tay vào trăm thứ hai thì chỉ thấy con mèo, không thấy que nào. Ở câu hỏi 2 cũng có bạn ra 253, nhưng ở đó chưa ai tháo dây cả.
 
-**Ngày mai.** Bỏ mười món đồ nhỏ vào một cái túi rồi buộc lại. Hỏi bé trong túi có bao nhiêu món. Lấy hết ra, đặt cái túi rỗng bên cạnh rồi hỏi lại: cả hai thứ này là bao nhiêu? Vẫn là mười.
+**Ngày mai.** Bỏ mười món đồ nhỏ vào một cái túi rồi buộc lại. Hỏi bé trong túi có bao nhiêu món. Lấy hết ra, đặt cái túi rỗng bên cạnh rồi hỏi: từ trong túi ra được bao nhiêu món? Vẫn là mười, không tính cái túi.
 
 ## Ghi chú lịch sử
 
-**Một trăm trong một vòng giấy.** Các ngân hàng lớn ở Mỹ cũng đếm tiền giấy bằng cách buộc lại. Một trăm tờ cùng loại được quấn một vòng giấy. Mười tập như thế gộp thành một bó, tức là một nghìn tờ. Ngân hàng đóng dấu lên vòng giấy, và trong một bó, các con dấu phải quay về cùng một phía. Nhưng thứ có giá trị là những tờ tiền. Vòng giấy trống không thì chẳng mua được gì. Nó chỉ làm được một cái giường tí hon thôi.
+**Một trăm trong một vòng giấy.** Các ngân hàng lớn ở Mỹ cũng đếm tiền giấy bằng cách buộc lại. Một trăm tờ cùng loại được quấn một vòng giấy. Mười tập một trăm tờ lại buộc chung với nhau, thế là một nghìn tờ. Ngân hàng đóng dấu lên từng vòng giấy, và cả mười con dấu phải quay về cùng một phía. Ra cửa hàng, ta trả bằng những tờ tiền. Còn vòng giấy trống không thì chỉ làm được một cái giường tí hon thôi.
 
 *Nguồn: Ngân hàng Dự trữ Liên bang Mỹ, FedCash Services, "Currency Depositing and Ordering", frbservices.org, mở ngày 1 tháng 1 năm 2027.*
