@@ -65,7 +65,7 @@ And the area is of no use. The place has $6.25$ square metres, and since the sci
 
 ## Squares where there are none
 
-In 8.1 and 8.3 a chessboard helped. But these pieces do not end at the lines of any chessboard. One cannot count how many black squares lie under a piece if the edge runs through the middle of a square.
+In tales 8.1 and 8.3 a chessboard helped. But these pieces do not end at the lines of any chessboard. One cannot count how many black squares lie under a piece if the edge runs through the middle of a square.
 
 One cannot count. But one can measure. And nobody had said how large the squares of the chessboard must be. Alice took chalk and coal and drew one on the floor whose squares had sides of half a metre. Then she laid a thread of exactly one metre on it, along a row.
 
@@ -75,7 +75,7 @@ If the thread begins at a line, it lies on one black square and one white one, h
 
 Now think of a piece of carpet as woven from many threads, all in the same direction as the side that was measured with the stick. Each thread is half black and half white. So the whole piece is too: **it covers as much black area as white area**, wherever it lies and however wide it is.
 
-So the chessboard is a question that each piece of the seller answers in the same way. Alice drew it under the first carpet and checked all five pieces.
+Alice drew the first carpet on paper, with the chessboard under it, and checked all five pieces.
 
 ![Figure 5. The first carpet on the chessboard with squares of half a metre. Each piece covers as much black as white.](figs/05-en.svg)
 
@@ -100,11 +100,11 @@ This also explains the three tries. The pieces take equally much from both colou
 
 ## Every other rectangle
 
-Must it be five by five squares? Take a place whose length and whose width are both no whole number, for example $1.7$ by $2.6$ metres. Put its corner at the corner of a black square. Cut off all the whole metres with a pencil. Those strips are half black and half white, and we can forget them. A small corner of $0.7$ by $0.6$ metres remains.
+Must it be five by five squares? Take a place whose length and whose width are both no whole number, for example $1.7$ by $2.6$ metres. Put its corner at the corner of a black square. Cut off all the whole metres with a pencil. Those strips are half black and half white, and we can forget them. A small corner of $0.7$ by $0.6$ metres remains. It begins on black again, because a whole metre is two squares, and two squares further on the colour is the same.
 
 ![Figure 7. The corner of 0.7 by 0.6 metres on the chessboard. Black is ahead in both directions.](figs/07-en.svg)
 
-Along the longer side there are $0.5$ metres of black and then only $0.2$ of white. Along the other side there are $0.5$ of black and only $0.1$ of white. So the corner falls into four small rectangles, two black ones and two white ones.
+Along the longer side there are $0.5$ metres of black and then only $0.2$ of white. Along the other side there are $0.5$ of black and only $0.1$ of white. These lengths cut the corner into four small rectangles. The large one, $0.5$ by $0.5$, is the first square, and it is black. The one to the right of it, $0.2$ by $0.5$, lies in a white square, and so does the one below it, $0.5$ by $0.1$. The fourth has the sides $0.2$ and $0.1$. To get there one goes one square to the right and one square down. The colour changes twice, and so it is black.
 
 $$
 \begin{aligned}
@@ -113,13 +113,13 @@ $$
 \end{aligned}
 $$
 
-Black has $0.12$ more, and this number is a product: $0.12=(0.5-0.2)\cdot(0.5-0.1)$. It is always like this. Let the one side of the corner have the black length $b$ and the white length $w$, and the other side $c$ and $v$. Then the black area is $bc+wv$, the white one is $bv+wc$, and
+Black has $0.12$ more, and this number is a product: $0.12=(0.5-0.2)\cdot(0.5-0.1)$. It is always like this. Let one side of the corner run through a length $b$ of black and then a length $w$ of white, and the other side through $c$ of black and then $v$ of white. The first and the fourth small rectangle are black, with the areas $bc$ and $wv$. The two others are white, with the areas $bv$ and $wc$. So black has more by
 
 $$bc+wv-bv-wc=(b-w)(c-v).$$
 
-A side that is shorter than a metre first runs through black. If it reaches white at all, it ends before the white half metre is over. So both brackets are greater than zero, and so is their product. Black wins at each corner of this kind. The rule holds for every rectangle: if it can be put together from pieces that each have a whole side, then it has a whole side itself.
+A side that is shorter than a metre first runs through black. If it reaches white at all, it ends before the white half metre is over. So both brackets are greater than zero, and so is their product. Black has more at each corner of this kind. The rule holds for every rectangle: if it can be put together from pieces that each have a whole side, then it has a whole side itself.
 
-The rule does not say which one. In the first carpet A and B have their whole side along the length, and C, D and E have it across. The pieces do not agree on a direction, and it does not matter.
+The rule does not say which one. In the first carpet A and B have their whole side along the length, and C, D and E have it across.
 
 ## The place where one begins
 
@@ -127,28 +127,28 @@ The dance teacher had listened with one foot in the air. What happens, he asked,
 
 ![Figure 8. A rug of half a metre by half a metre. In the corner it is all black. Moved by a quarter of a metre, it is half black and half white.](figs/08-en.svg)
 
-It was a good question. A rug of half a metre by half a metre has no whole side. In the corner of a black square it is all black, and the chessboard says no. Moved by a quarter of a metre it lies half on black and half on white, and the chessboard says nothing at all. The rug has not changed. Only the question was badly put. That is why we lay the corner of the large place on the corner of a black square. We are allowed to choose, so we choose the place where the answer is clear.
+It was a good question. A rug of half a metre by half a metre has no whole side. In the corner of a black square it is all black, and this shows that no side is whole. Moved by a quarter of a metre it lies half on black and half on white, and now one learns nothing, although the rug is the same. That is why we lay the corner of the large place on the corner of a black square. We may choose where the chessboard begins, and so we choose the place where it helps.
 
-The seller was not sad. He sold the teacher the two pieces of his first try. For the bare corner he cut a small third piece without the stick, and looked away while he did it.
+The seller was not sad about it. He sold the teacher the two pieces of his first try. For the bare corner he cut a small third piece without the stick, and looked away while he did it.
 
 ## The road so far
 
 ![Figure 9. From five rolls to a rule for every rectangle.](figs/09-en.svg)
 
-There were no squares to count, so we measured areas. The chessboard was not given by the task, and we chose the size of its squares: half a metre, because then a whole metre goes once through both colours. And we chose where it begins.
+There were no squares to count, so we measured areas. We chose the size of the squares, half a metre, because then a whole metre goes once through both colours. And we chose where the chessboard begins.
 
 ::: {.verse}
 **The Thread**
 
-| One metre, lay it as you like,
-|     Is half on black and white.
-| However far the scissors strike,
-|     The piece comes out just right.
+| Lay down one metre as you will,
+|     And half will lie on black.
+| What at the start is missing still
+|     The other end gives back.
 |
-| But black is first where walls begin,
-|     And white must follow after.
+| But black comes first where walls begin,
+|     And white comes after it.
 | A broken metre lets black win,
-|     To all the scissors' laughter.
+|     And then no pieces fit.
 :::
 
 When the handcart had gone, a small wooden horse stood on the chessboard floor. It had fallen out of a game of chess. It did not want to lie on the floor or to cover it. It wanted to jump on each square once, and then to be back in its stable. Does a colour also help with somebody who does not stand still?
@@ -161,7 +161,7 @@ When the handcart had gone, a small wooden horse stood on the chessboard floor. 
 >
 > **Why.** Lay a corner of it on the corner of a black square. If no side were whole, black would have more area, by the product of two numbers greater than zero. But the pieces cover both colours equally.
 
-Instead of two colours one can also take two numbers: $+1$ for each square metre of black and $-1$ for each of white. Then each piece has the sum $0$, and the large rectangle must have the sum $0$ too. Such numbers on a floor are called **weights**. A colouring is a question with a few answers, and a weight is a question whose answers one can add.
+Instead of two colours one can also take two numbers: $+1$ for each square metre of black and $-1$ for each of white. Then each piece has the sum $0$, and the large rectangle must have the sum $0$ too. Such numbers on a floor are called **weights**. They also work on squares. Write $+1$ on each black square of the floor in tale 8.1 and $-1$ on each white one. Each board of two squares has the sum $0$, and the floor without its two black corners has $16-18=-2$. So the boards cannot cover it.
 
 ## Alice's notebook
 
@@ -185,6 +185,6 @@ Instead of two colours one can also take two numbers: $+1$ for each square metre
 
 ## History notes
 
-**Fourteen reasons for one fact.** In 1987 Stan Wagon wrote an article in which he proved the rule of the whole side not once but fourteen times. Why should one do that, if the first proof is right? Because each proof shows the fact from another side. There is, for example, a way without any colour. Choose two opposite whole sides of each piece and walk along them, starting in a corner of the large rectangle. At every other point where pieces have their corners, two or four of them meet, so a walk that arrives there can also go on. It can end only in another corner of the large rectangle, and all its steps were whole numbers.
+**Fourteen reasons for one fact.** In 1987 Stan Wagon wrote an article in which he proved the rule of the whole side not once but fourteen times. Why should one do that, if the first proof is right? Because each proof shows the fact from another side. There is, for example, a way without any colour. Choose two opposite whole sides of each piece and walk along them, starting in a corner of the large rectangle. At every other point where pieces have their corners, two or four of them meet, so a walk that arrives there can also go on. It can end only in another corner of the large rectangle. All its steps along the length were whole numbers, and all its steps across too. From one corner to another one has gone the whole length, the whole width or both. So the large rectangle must have a whole side.
 
 *Source: Federico Ardila and Richard P. Stanley, "Tilings", 2005, [arXiv math/0501170](https://arxiv.org/abs/math/0501170), which names Stan Wagon, "Fourteen proofs of a result about tiling a rectangle", American Mathematical Monthly 94 (1987), pages 601 to 617.*

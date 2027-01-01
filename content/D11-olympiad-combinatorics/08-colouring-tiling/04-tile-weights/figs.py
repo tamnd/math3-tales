@@ -5,7 +5,7 @@ from sums import CARPET, CORNER, HALF, HOLES, INSIDE, MILL, PIECES, STRIPS, WISH
 WOOL, DARK, PALE = '#e9cfc0', '#98a2ae', '#f6ebe4'
 TEXT = {
     'en': dict(place='the empty place', tries=['first try', 'the mill', 'two more pieces'], bare='bare', black='black', white='white', metre='1 metre', half='0.5 m',
-               count=['13 black squares', '12 white squares'], rest=['bare in the first try', 'bare in the mill'], more='black has 0.25 more', off='whole metres off', corner='the corner',
+               count=['13 black squares', '12 white squares'], more='black has 0.25 more', off='whole metres off', corner='the corner',
                rug=['in the corner', 'moved by 0.25'], all='all black: 0.25 and 0', same='0.125 and 0.125',
                road=[('Five rolls', 'one side of each is whole'), ('A square place', '0.25 stays bare'), ('A metre of thread', 'half black, half white'),
                      ('The place has colours', '3.25 and 3: impossible'), ('The corner', 'a product, above zero'), ('The rule', 'one side must be whole')],
@@ -14,24 +14,24 @@ TEXT = {
                        'Three square places with pieces of carpet. In each of them one rectangle stays bare',
                        'Three rows of black and white squares with a thread of one metre on each, beginning at three places',
                        'The carpet on a chessboard of six by five squares with the outlines of the five pieces',
-                       'A chessboard of five by five squares, and the bare places of two tries on it',
+                       'A chessboard of five by five squares, and below it the bare places of the three tries with their black and white areas',
                        'A rectangle of 1.7 by 2.6 metres with its corner, and the corner enlarged, in two black and two white rectangles',
                        'Two small chessboards. The rug lies on one black square, and then half on black and half on white',
                        'Six boxes: five rolls, a square place, a metre of thread, the colours, the corner, the rule']),
     'vi': dict(place='chỗ trống', tries=['lần thử đầu', 'cối xay', 'thêm hai mảnh'], bare='còn trống', black='đen', white='trắng', metre='1 mét', half='0,5 m',
-               count=['13 ô đen', '12 ô trắng'], rest=['chỗ trống lần đầu', 'chỗ trống trong cối xay'], more='đen hơn 0,25', off='bỏ các mét nguyên', corner='góc nhỏ',
+               count=['13 ô đen', '12 ô trắng'], more='đen nhiều hơn 0,25', off='bỏ các mét nguyên', corner='góc nhỏ',
                rug=['trong góc', 'dịch đi 0,25'], all='toàn đen: 0,25 và 0', same='0,125 và 0,125',
-               road=[('Năm cuộn thảm', 'mảnh nào cũng có cạnh nguyên'), ('Chỗ hình vuông', 'còn trống 0,25'), ('Một mét chỉ', 'nửa đen, nửa trắng'),
+               road=[('Năm cuộn thảm', 'đều có cạnh nguyên'), ('Chỗ hình vuông', 'còn trống 0,25'), ('Sợi chỉ một mét', 'nửa đen, nửa trắng'),
                      ('Chỗ ấy có màu', '3,25 và 3: không thể'), ('Góc nhỏ', 'một tích lớn hơn 0'), ('Quy tắc', 'phải có một cạnh nguyên')],
                titles=['Năm hình chữ nhật bằng thảm có ghi kích thước, và một hình chữ nhật trống dài 3 mét, rộng 2,5 mét',
                        'Năm mảnh lấp kín hình chữ nhật. Bốn mảnh nối nhau thành vòng, mảnh thứ năm ở giữa',
                        'Ba chỗ hình vuông với các mảnh thảm. Mỗi chỗ còn trống một hình chữ nhật',
                        'Ba hàng ô đen trắng, trên mỗi hàng có một sợi chỉ một mét bắt đầu ở ba chỗ khác nhau',
                        'Tấm thảm trên bàn cờ năm hàng sáu cột với đường viền của năm mảnh',
-                       'Bàn cờ năm hàng năm cột, và chỗ trống của hai lần thử trên đó',
+                       'Bàn cờ năm hàng năm cột, bên dưới là chỗ trống của ba lần thử với diện tích đen và trắng',
                        'Hình chữ nhật 1,7 nhân 2,6 mét cùng góc nhỏ của nó, và góc nhỏ phóng to gồm hai hình đen và hai hình trắng',
-                       'Hai bàn cờ nhỏ. Tấm thảm con nằm trên một ô đen, rồi nằm nửa trên đen nửa trên trắng',
-                       'Sáu khung: năm cuộn thảm, chỗ hình vuông, một mét chỉ, các màu, góc nhỏ, quy tắc']),
+                       'Hai bàn cờ nhỏ. Tấm thảm con nằm trên một ô đen, rồi một nửa nằm trên ô đen, một nửa nằm trên ô trắng',
+                       'Sáu khung: năm cuộn thảm, chỗ hình vuông, sợi chỉ một mét, các màu, góc nhỏ, quy tắc']),
 }
 
 
@@ -152,15 +152,16 @@ def draw(lang, t, num):
     s.save('05', lang, next(titles))
 
     # 6: the square place
-    s, m = Sheet(700, 300), 100
-    chess(s, 20, 12, m, WISH[2], WISH[3])
+    s, m = Sheet(700, 462), 84
+    chess(s, 150, 12, m, WISH[2], WISH[3])
     for k, line in enumerate(t['count']):
-        s.rect(296, 62 + 76 * k, 26, 26, '#fff' if k else DARK, INK, 1)
-        s.text(332, 72 + 76 * k, line, at='start', size=16)
-        s.text(332, 94 + 76 * k, num(float(areas(WISH)[k])), at='start', size=17, bold=True)
-    small = 42
-    for k, hole in enumerate(HOLES[:2]):
-        x, y = 560, 12 + 146 * k
+        s.rect(396, 32 + 62 * k, 26, 26, '#fff' if k else DARK, INK, 1)
+        s.text(434, 42 + 62 * k, line, at='start', size=16)
+        s.text(434, 64 + 62 * k, num(float(areas(WISH)[k])), at='start', size=17, bold=True)
+    s.text(396, 184, t['more'], at='start', size=17, bold=True)
+    small = 62
+    for k, hole in enumerate(HOLES):
+        x, y = 42 + 230 * k, 252
         s.rect(x, y, 2.5 * small, 2.5 * small, WOOL, INK, 1.5)
         px, py, w, h = box(x, y, small, hole)
         for i in range(round(float(hole[2]) * 2)):
@@ -168,8 +169,9 @@ def draw(lang, t, num):
                 dark = (i + j + round(float(hole[0] + hole[1]) * 2)) % 2 == 0
                 s.rect(px + i * small / 2, py + j * small / 2, small / 2, small / 2, DARK if dark else '#fff', INK, 1)
         s.rect(px, py, w, h, 'none', ORANGE, 4)
-        s.text(x + 1.25 * small, y + 2.5 * small + 20, t['rest'][k], size=14)
-    s.text(145, 290, t['more'], size=17, bold=True)
+        s.text(x + 1.25 * small, y + 2.5 * small + 22, t['tries'][k], size=16)
+        black, white = (num(float(a)) for a in areas(hole))
+        s.text(x + 1.25 * small, y + 2.5 * small + 45, f"{t['black']} {black}, {t['white']} {white}", size=16, bold=True)
     s.save('06', lang, next(titles))
 
     # 7: the corner
