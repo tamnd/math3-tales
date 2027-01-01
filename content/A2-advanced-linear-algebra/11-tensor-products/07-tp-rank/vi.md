@@ -11,9 +11,9 @@ Việc phải làm là
 
 $$\begin{pmatrix}1&2\\3&4\end{pmatrix}\begin{pmatrix}5&6\\7&8\end{pmatrix}=\begin{pmatrix}19&22\\43&50\end{pmatrix}$$
 
-và Oliver tính theo lối quen thuộc. Số đầu tiên là $1\cdot5+2\cdot7=19$, tốn hai phép nhân, và mỗi số trong ba số còn lại cũng tốn hai phép. Cả thảy là tám. Cộng thì không mất tiền. Văn phòng trả mỗi phép nhân một xu, còn việc cộng đã có một cậu giúp việc ăn lương ngày lo.
+và Oliver tính theo lối quen thuộc. Số đầu tiên là $1\cdot5+2\cdot7=19$, tốn hai phép nhân, và mỗi số trong ba số còn lại cũng tốn hai phép. Cả thảy tám phép. Cộng thì không mất tiền. Văn phòng trả mỗi phép nhân một xu, còn việc cộng đã có một cậu giúp việc ăn lương ngày lo.
 
-"Vậy hôm nay cậu ấy sẽ bận đấy," ông giữ quầy nói.
+"Thế thì hôm nay cậu ấy bận rồi," ông giữ quầy nói.
 
 ## Ba phép thay cho bốn
 
@@ -31,15 +31,17 @@ Với hai tấm biển, ta cũng phải nhìn cả bảng như thế. Tấm bên
 
 ![Hình 2. Cả mười sáu tích. Tám tích cần dùng được tô màu, các ô cùng màu thì cộng lại.](figs/02-vi.svg)
 
+Mỗi màu là một tờ phí như ở truyện 11.1, có số $1$ ở hai ô của mình và số $0$ ở các ô khác.
+
 Một xu mua được gì? Văn phòng trả tiền cho một phép nhân hai số, mà mỗi số ấy có thể đã được cộng sẵn từ các số trên tấm biển của mình. Nhờ thế, một xu mua được cả một nhóm ô, chẳng hạn $(1+4)(5+8)=5+8+20+32$. Nói theo truyện 11.3, một xu mua được một bảng do một cặp duy nhất sinh ra, tức là một bảng có hạng $1$.
 
-Câu hỏi bây giờ là có ghép được bốn tổng tô màu từ ít hơn tám bảng như thế hay không. Chuyện này khó hơn với đa thức. Nhóm ô nào cũng kéo theo những ô chẳng ai cần, và phải có nhóm khác đến xóa chúng đi.
+Câu hỏi bây giờ là có ghép được bốn tờ phí ấy từ ít hơn tám bảng như thế hay không. Chuyện này khó hơn trường hợp đa thức nhiều. Nhóm ô nào cũng kéo theo những ô chẳng ai cần, và phải có nhóm khác đến xóa chúng đi.
 
 ## Tờ hóa đơn
 
 Ông giữ quầy đặt tờ giấy của mình lên mặt quầy.
 
-| Số | Từ tấm bên trái | Từ tấm bên phải | Tích |
+| Dòng | Từ tấm bên trái | Từ tấm bên phải | Tích |
 |:---:|:---:|:---:|:---:|
 | 1 | $1+4=5$ | $5+8=13$ | $65$ |
 | 2 | $3+4=7$ | $5$ | $35$ |
@@ -55,13 +57,13 @@ $$\begin{gathered}65+8-24-30=19\qquad-2+24=22\\35+8=43\qquad65-35-2+22=50\end{ga
 
 Cả bốn số đều đúng. Oliver nghĩ chắc ông giữ quầy gặp may với hai tấm biển này.
 
-Không phải gặp may, và muốn thấy điều đó ta chẳng cần thêm con số nào. Hãy xét số $22$, ghép từ tích số 3 và tích số 5. Tích số 3 là $1\cdot(6-8)$. Tích này đem về ô $1\cdot6$ mà ta cần, cùng với ô $1\cdot8$ mang dấu trừ mà ta không cần. Tích số 5 là $(1+2)\cdot8$, đem về $1\cdot8$ và $2\cdot8$. Hai ô $1\cdot8$ triệt tiêu nhau, còn lại $1\cdot6+2\cdot8$. Đó đúng là tổng tô màu, và ta chỉ dùng đến chỗ đứng của các số, không dùng đến chuyện chúng lớn hay nhỏ.
+Nhưng tờ hóa đơn đúng với mọi tấm biển cỡ $2$. Hãy xét số $22$, ghép từ dòng 3 và dòng 5 của hóa đơn. Dòng 3 là $1\cdot(6-8)$. Dòng này đem về ô $1\cdot6$ mà ta cần, cùng với ô $1\cdot8$ mang dấu trừ mà ta không cần. Dòng 5 là $(1+2)\cdot8$, đem về $1\cdot8$ và $2\cdot8$. Hai ô $1\cdot8$ triệt tiêu nhau, còn lại $1\cdot6+2\cdot8$. Đó đúng là tổng tô màu, và ta chỉ dùng đến chỗ đứng của các số, không dùng đến chuyện chúng lớn hay nhỏ.
 
-![Hình 3. Tích số 3 và tích số 5 gộp lại. Ô không ai cần xuất hiện một lần với dấu trừ, một lần với dấu cộng.](figs/03-vi.svg)
+![Hình 3. Dòng 3 và dòng 5 của hóa đơn. Các hàng là của bốn số 1 đến 4 ở tấm bên trái, các cột là của bốn số 5 đến 8 ở tấm bên phải. Ô 1 · 8 xuất hiện một lần với dấu trừ, một lần với dấu cộng.](figs/03-vi.svg)
 
-Tổng $19$ thì cần tới bốn tích, và ở đó có nhiều ô phải triệt tiêu hơn hẳn. Alice cầm bút chì dò từng ô một.
+Tổng $19$ thì cần tới bốn dòng, và ở đó có nhiều ô phải triệt tiêu hơn hẳn. Alice cầm bút chì dò từng ô một.
 
-![Hình 4. Tổng cho số 19. Trong mọi ô mà bốn tích đem về, chỉ còn lại hai ô.](figs/04-vi.svg)
+![Hình 4. Tổng cho số 19, hàng và cột như ở Hình 3. Trong mọi ô mà bốn dòng đem về, chỉ còn lại hai ô.](figs/04-vi.svg)
 
 Dò nốt hai tổng kia, ta có một chứng minh cho mọi tấm biển cỡ $2$. Còn làm sao tìm ra được một tờ hóa đơn như vậy thì ông giữ quầy không nói. Ông cũng không phải người tìm ra. Người công bố là Volker Strassen, năm 1969.
 
@@ -81,11 +83,11 @@ Dò nốt hai tổng kia, ta có một chứng minh cho mọi tấm biển cỡ 
 
 ## Những tấm biển ghép từ tấm biển
 
-Với tấm biển cỡ $2$ thì chẳng ai tính như thế này. Lối quen thuộc tốn $8$ phép nhân và $4$ phép cộng. Tờ hóa đơn tốn $7$ phép nhân và $18$ phép cộng trừ. Vậy bày vẽ ra làm gì?
+Với tấm biển cỡ $2$ thì chẳng ai tính như thế này. Lối quen thuộc tốn $8$ phép nhân và $4$ phép cộng. Tờ hóa đơn tốn $7$ phép nhân và $18$ phép cộng trừ. Phải đến những tấm biển lớn hơn mới có lời.
 
 Trong suốt quá trình triệt tiêu, không tích nào bị đổi thứ tự. Số của tấm bên trái luôn đứng bên trái. Vì vậy tờ hóa đơn đúng cả với những thứ mà thứ tự có ý nghĩa, tức là đúng cả với các tấm biển. Ta cắt được một tấm biển cỡ $4$ thành bốn mảnh cỡ $2$ rồi coi mỗi mảnh như một con số. Khi ấy tờ hóa đơn đòi $7$ phép nhân các mảnh. Mỗi phép như thế là nhân hai tấm biển cỡ $2$, mà việc này thì đã có tờ hóa đơn. Tổng cộng ta cần $7\cdot7=49$ phép nhân số, trong khi lối quen thuộc cần $8\cdot8=64$.
 
-![Hình 5. Một tấm biển cỡ 4 chia thành bốn mảnh, và số phép nhân cần dùng: 49 trên 64.](figs/05-vi.svg)
+![Hình 5. Bên trái là một tấm biển cỡ 4 chia thành bốn mảnh. Bên phải, mỗi ô là một phép nhân số: lối quen thuộc cần 64 phép, tờ hóa đơn cần 49 phép.](figs/05-vi.svg)
 
 | Cỡ | Số phép nhân, lối quen thuộc | Số phép nhân theo hóa đơn |
 |:---:|---:|---:|
@@ -94,17 +96,19 @@ Trong suốt quá trình triệt tiêu, không tích nào bị đổi thứ tự
 | $8$ | $512$ | $343$ |
 | $1024$ | $1\,073\,741\,824$ | $282\,475\,249$ |
 
-Ở dòng cuối, tấm biển được cắt mười lần, và $7^{10}$ chỉ nhỉnh hơn một phần tư của $8^{10}$. Thế còn bao nhiêu phép cộng kia? Cộng hai mảnh thì mỗi ô tốn một phép cộng. Nhân hai mảnh theo lối quen thuộc thì tốn nhiều bước hơn hẳn, và mảnh càng to, chênh lệch càng lớn. Vậy với những mảnh to, đổi một phép nhân lấy nhiều phép cộng là có lời. Nếu chỉ cắt một lần, và tính một phép nhân ngang với một phép cộng, thì tờ hóa đơn thắng ở mọi cỡ chẵn từ $16$ trở lên. Ở cỡ $16$, tờ hóa đơn tốn $7872$ bước, lối kia tốn $7936$ bước.
+Ở dòng cuối, tấm biển được cắt mười lần, và $7^{10}$ chỉ nhỉnh hơn một phần tư của $8^{10}$. Thế còn bao nhiêu phép cộng kia? Cộng hai mảnh thì mỗi ô tốn một phép cộng. Nhân hai mảnh theo lối quen thuộc thì tốn nhiều bước hơn hẳn, và mảnh càng to, chênh lệch càng lớn. Vậy với những mảnh to, đổi một phép nhân lấy nhiều phép cộng là có lời.
 
-Đếm số bước chưa phải là đo thời gian trên một máy tính thật, vì ở đó việc lấy các con số ra nhanh hay chậm cũng có ảnh hưởng. Nhưng phương pháp này không chỉ hay trên giấy. Người ta có dùng cho các ma trận lớn.
+Ta đếm thử ở cỡ $16$, cắt một lần thành các mảnh cỡ $8$, và tính một phép nhân ngang với một phép cộng. Nhân hai mảnh theo lối quen thuộc tốn $8\cdot64=512$ phép nhân và $7\cdot64=448$ phép cộng, tức là $960$ bước. Cộng hai mảnh tốn $64$ bước. Vậy tờ hóa đơn tốn $7\cdot960+18\cdot64=7872$ bước. Với cả hai tấm biển, lối quen thuộc tốn $16\cdot256=4096$ phép nhân và $15\cdot256=3840$ phép cộng, tổng cộng $7936$ bước. Ở cỡ $14$ tờ hóa đơn còn thua, nhưng từ $16$ trở lên thì cỡ chẵn nào cũng thắng. Trên một máy tính thật, việc lấy các con số ra nhanh hay chậm cũng có ảnh hưởng, nên ở đó ranh giới nằm ở chỗ khác.
 
 ## Có khi nào chỉ cần sáu?
 
 Oliver muốn biết có thể gửi trả thêm một xu nữa không.
 
-Mỗi dòng của tờ hóa đơn cần ba thứ: một đồng hồ đọc tấm bên trái, một đồng hồ đọc tấm bên phải, và một mẩu giấy ghi tích ấy đi về số nào trong bốn số của kết quả, với dấu gì. Đó là một cặp có thêm người thứ ba, giống hôm thứ Sáu có ba cái khay. Cả bài toán khi ấy là một cái hộp có $4\cdot4\cdot4=64$ ngăn, và tờ hóa đơn dựng cái hộp này từ bảy bộ ba. Số bộ ba ít nhất đủ để dựng được gọi là hạng của cái hộp.
+Mỗi dòng của tờ hóa đơn cần ba thứ: một đồng hồ đo tấm bên trái, một đồng hồ đo tấm bên phải, và một mẩu giấy ghi tích ấy đi về số nào trong bốn số của kết quả, với dấu gì. Ở dòng 3, đồng hồ thứ nhất chỉ số ở góc trên bên trái của tấm trái, ở đây là $1$. Đồng hồ thứ hai chỉ hiệu của số góc trên bên phải và số góc dưới bên phải của tấm phải, ở đây là $6-8$. Mẩu giấy ghi: cộng vào $22$, cộng vào $50$.
 
-Với bảng phẳng thì tìm hạng không khó: ta gỡ dần từng cặp cho đến khi chẳng còn gì. Với hộp thì không có cách nào đơn giản như thế. Năm 1971, S. Winograd chứng minh rằng với tấm biển cỡ $2$, sáu phép nhân là không đủ. Điều này ta tạm tin. Với cỡ $3$, người ta biết một tờ hóa đơn có $23$ dòng thay cho $27$, nhưng đến nay chưa ai biết số ít nhất là bao nhiêu.
+Cặp đôi nay thành bộ ba, giống hôm thứ Sáu có ba cái khay ở truyện 11.3, và cả bài toán là một cái hộp có $4\cdot4\cdot4=64$ ngăn. Mỗi ngăn ứng với một số của tấm trái, một số của tấm phải và một số của kết quả. Trong ngăn là số $1$ nếu kết quả ấy cần tích của hai số kia, và là số $0$ nếu không cần. Có cả thảy tám số $1$. Tờ hóa đơn dựng cái hộp này từ bảy bộ ba. Số bộ ba ít nhất đủ để dựng được gọi là hạng của cái hộp.
+
+Với bảng phẳng, muốn tìm hạng ta chỉ cần khử các hàng. Với hộp thì chưa ai biết cách nào vừa nhanh vừa lúc nào cũng dùng được. Năm 1971, S. Winograd chứng minh rằng với tấm biển cỡ $2$, sáu phép nhân là không đủ. Ta thừa nhận điều này, không chứng minh. Với cỡ $3$, người ta biết một tờ hóa đơn có $23$ dòng thay cho $27$, nhưng đến nay chưa ai biết số ít nhất là bao nhiêu.
 
 "Vậy đồng xu thứ hai ở lại với chúng ta," giáo sư Abel nói, rồi bỏ luôn đồng xu ấy vào ngăn kéo trước khi ai kịp gửi đi đâu.
 
@@ -130,9 +134,9 @@ Với bảng phẳng thì tìm hạng không khó: ta gỡ dần từng cặp ch
 >
 > **Cỡ hai:** phép nhân ma trận $2\times2$ trên một trường có hạng đúng bằng $7$.
 >
-> **Ma trận lớn:** với $n=2^k$, phép đệ quy cần $7^k=n^{\log_2 7}$ phép nhân số, và $\log_2 7\approx2{,}807$. Nếu nhân được hai ma trận $m\times m$ bằng $r$ tích kiểu này thì nhân được hai ma trận $n\times n$ bằng $O(n^{\tau})$ phép tính, với mọi $\tau>\log_m r$.
+> **Ma trận lớn:** với $n=2^k$, phép đệ quy cần $7^k=n^{\log_2 7}$ phép nhân số, và $\log_2 7\approx2{,}807$. Kể cả các phép cộng thì tất cả là $O(n^{\log_2 7})$ phép tính. Cũng theo cách ấy, nếu nhân được hai ma trận $m\times m$ với $m\ge2$ bằng $r$ tích kiểu này thì nhân được hai ma trận $n\times n$ bằng $O(n^{\log_m r})$ phép tính.
 
-Cách đọc các ký hiệu: $A_{21}$ là phần tử của $A$ ở hàng $2$, cột $1$. $U^*$ là không gian các đồng hồ đo trên $U$. $O(n^{\tau})$ nghĩa là không quá một số cố định nhân với $n^{\tau}$. Số mũ nhỏ nhất có thể được ký hiệu là $\omega$. Người ta biết $2\le\omega\le\log_2 7$ và còn có những chặn trên tốt hơn thế, nhưng đến cuối năm 2026 giá trị chính xác vẫn chưa ngã ngũ.
+Cách đọc các ký hiệu: $A_{21}$ là phần tử của $A$ ở hàng $2$, cột $1$. $U^*$ là không gian các đồng hồ đo trên $U$. $O(n^{c})$ nghĩa là không quá một số cố định nhân với $n^{c}$. Số mũ nhỏ nhất có thể được ký hiệu là $\omega$. Người ta biết $2\le\omega\le\log_2 7$ và còn có những chặn trên tốt hơn thế, nhưng đến cuối năm 2026 giá trị chính xác vẫn chưa ngã ngũ.
 
 ## Sổ tay của Alice
 
@@ -161,6 +165,6 @@ Cách đọc các ký hiệu: $A_{21}$ là phần tử của $A$ ở hàng $2$, 
 
 *Nguồn: V. Strassen, "Gaussian elimination is not optimal", Numerische Mathematik 13 (1969), các trang 354 đến 356. K. Hartnett, Quanta Magazine, ngày 23 tháng 3 năm 2021.*
 
-**Trò chơi một người.** Năm 2022, một nhóm do A. Fawzi đứng đầu biến việc tìm những tờ hóa đơn như thế thành một trò chơi dành cho một người. Trên bàn là cái hộp đầy số. Mỗi nước đi, người chơi lấy ra một bộ ba tùy ý, và thắng khi trong hộp chỉ còn toàn số 0. Càng ít nước đi, tờ hóa đơn càng ngắn. Một chương trình máy tính học trò này bằng cách tự chơi. Ở một số cỡ, chương trình tìm được những tờ hóa đơn ngắn hơn mọi tờ đã biết. Với tấm biển cỡ bốn có các số lấy từ đồng hồ hai giờ, chương trình chỉ cần $47$ phép nhân, trong khi tờ hóa đơn của Strassen dùng hai lần thì cần $49$.
+**Trò chơi một người.** Năm 2022, một nhóm do A. Fawzi đứng đầu biến việc tìm những tờ hóa đơn như thế thành một trò chơi dành cho một người. Trên bàn là cái hộp đầy số. Mỗi nước đi, người chơi lấy ra một bộ ba tùy ý, và thắng khi trong hộp chỉ còn toàn số 0. Càng ít nước đi, tờ hóa đơn càng ngắn. Một chương trình máy tính học trò này bằng cách tự chơi. Ở một số cỡ, chương trình tìm được những tờ hóa đơn ngắn hơn mọi tờ đã biết. Với tấm biển cỡ bốn mà các số chỉ là $0$ và $1$, với $1+1=0$, chương trình chỉ cần $47$ phép nhân, trong khi tờ hóa đơn của Strassen dùng hai lần thì cần $49$.
 
 *Nguồn: A. Fawzi và các đồng tác giả, "Discovering faster matrix multiplication algorithms with reinforcement learning", Nature 610 (2022), các trang 47 đến 53.*

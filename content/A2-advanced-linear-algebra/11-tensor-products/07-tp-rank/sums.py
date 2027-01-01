@@ -107,6 +107,8 @@ if __name__ == '__main__':
     assert [(n ** 3, 7 ** k) for n, k in SIZES] == [(8, 7), (64, 49), (512, 343), (1073741824, 282475249)]
     assert round(1073741824 / 282475249, 1) == 3.8
     # one step pays from size 16 on
+    assert 8 * 64 == 512 and 7 * 64 == 448 and 512 + 448 == 960 and 7 * 960 + 18 * 64 == 7872 and 16 * 256 + 15 * 256 == 4096 + 3840 == 7936
+    assert SEVEN[2] == ((1, 0, 0, 0), (0, 1, 0, -1), (0, 1, 0, 1)) and sum(len(w) for w in WANTED) == 8
     assert plain(2) == 12 and one_step(2) == 25
     assert all((one_step(n) < plain(n)) == (n > 15) for n in range(2, 400, 2)) and (one_step(16), plain(16)) == (7872, 7936)
     assert all(7 * 7 ** k - 6 * 4 ** k >= plain(2 ** k) for k in range(1, 10)) and 7 * 7 ** 10 - 6 * 4 ** 10 < plain(1024)

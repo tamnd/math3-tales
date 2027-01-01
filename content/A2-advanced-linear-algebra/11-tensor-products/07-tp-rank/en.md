@@ -31,15 +31,17 @@ For the two plates one has to look at the whole table in the same way. The left 
 
 ![Figure 2. All sixteen products. The eight that are needed have a colour, and squares of the same colour are added.](figs/02-en.svg)
 
+Each colour is a card in the sense of tale 11.1, with a $1$ on its two squares and $0$ on the others.
+
 What does one penny buy? The office pays for a product of two numbers, and each of these may first be added up from the numbers of its plate. So one penny buys a whole pattern of squares, for instance $(1+4)(5+8)=5+8+20+32$. In the words of tale 11.3, one penny buys one table that comes from a single pair, a table of rank $1$.
 
-The question is now whether the four coloured sums can be put together from fewer than eight such tables. This is less simple than with the polynomials. Each pattern brings squares along that nobody wanted, and another pattern has to take them away again.
+The question is now whether the four cards can be put together from fewer than eight such tables. This is harder than with the polynomials. Each pattern brings squares along that nobody wanted, and another pattern has to take them away again.
 
 ## The bill
 
 The clerk put his sheet on the counter.
 
-| No. | From the left plate | From the right plate | Product |
+| Line | From the left plate | From the right plate | Product |
 |:---:|:---:|:---:|:---:|
 | 1 | $1+4=5$ | $5+8=13$ | $65$ |
 | 2 | $3+4=7$ | $5$ | $35$ |
@@ -55,13 +57,13 @@ $$\begin{gathered}65+8-24-30=19\qquad-2+24=22\\35+8=43\qquad65-35-2+22=50\end{ga
 
 All four numbers were right. Oliver thought that the clerk had been lucky with these plates.
 
-It is not luck, and one can see this without new numbers. Take the $22$, which is made of products 3 and 5. Product 3 is $1\cdot(6-8)$. It brings the square $1\cdot6$, which is wanted, and $1\cdot8$ with a minus sign, which is not. Product 5 is $(1+2)\cdot8$, and it brings $1\cdot8$ and $2\cdot8$. The two squares $1\cdot8$ cancel, and $1\cdot6+2\cdot8$ is left. That is exactly the coloured sum, and we have only used where the numbers stand, not how large they are.
+But the bill is right for all plates of size $2$. Take the $22$, which is made of lines 3 and 5 of the bill. Line 3 is $1\cdot(6-8)$. It brings the square $1\cdot6$, which is wanted, and $1\cdot8$ with a minus sign, which is not. Line 5 is $(1+2)\cdot8$, and it brings $1\cdot8$ and $2\cdot8$. The two squares $1\cdot8$ cancel, and $1\cdot6+2\cdot8$ is left. That is exactly the coloured sum, and we have only used where the numbers stand, not how large they are.
 
-![Figure 3. Product 3 and product 5 together. The square that nobody wanted comes once with minus and once with plus.](figs/03-en.svg)
+![Figure 3. Lines 3 and 5 of the bill. The rows belong to the numbers 1 to 4 of the left plate, the columns to the numbers 5 to 8 of the right plate. The square 1 · 8 comes once with minus and once with plus.](figs/03-en.svg)
 
-The sum for $19$ needs four products, and there much more has to cancel. Alice checked it with a pencil, square by square.
+The sum for $19$ needs four lines, and there much more has to cancel. Alice checked it with a pencil, square by square.
 
-![Figure 4. The sum for 19. Of all the squares that the four products bring, only two are left.](figs/04-en.svg)
+![Figure 4. The sum for 19, with rows and columns as in Figure 3. Of all the squares that the four lines bring, only two are left.](figs/04-en.svg)
 
 If one checks the other two sums as well, one has a proof for all plates of size $2$. The clerk did not say how one finds such a bill. He had not found it himself. Volker Strassen published it in 1969.
 
@@ -73,19 +75,19 @@ If one checks the other two sums as well, one has a proof for all plates of size
 | But cut a large one the same way,
 |     And cut the pieces once again.
 |
-| Eight products of the blocks were due,
-|     And seven do, at every cut.
-| The boy who adds has much to do,
-|     And wants the office window shut.
+| Each cut will spare us one in eight,
+|     For seven products do it all.
+| The boy who adds is working late
+|     And writes his sums along the wall.
 :::
 
 ## Plates made of plates
 
-For plates of size $2$ nobody would calculate like this. The usual way takes $8$ products and $4$ additions. The bill takes $7$ products and $18$ additions or subtractions. Why, then, the trouble?
+For plates of size $2$ nobody would calculate like this. The usual way takes $8$ products and $4$ additions. The bill takes $7$ products and $18$ additions or subtractions. The gain comes with larger plates.
 
 In all the cancelling no product was ever turned round. The number from the left plate always stood on the left. So the bill is also right for things where the order matters, and that means for plates. We can cut a plate of size $4$ into four blocks of size $2$ and treat each block as if it were one number. The bill then asks for $7$ products of blocks. Each of these is a product of two plates of size $2$, and for that we have the bill again. In all one needs $7\cdot7=49$ products of numbers, where the usual way takes $8\cdot8=64$.
 
-![Figure 5. A plate of size 4 as four blocks, and the products that are needed: 49 of 64.](figs/05-en.svg)
+![Figure 5. Left, a plate of size 4 as four blocks. Right, each square is one product of numbers: the usual way takes 64 of them, the bill takes 49.](figs/05-en.svg)
 
 | Size | Products, usual way | Products with the bill |
 |:---:|---:|---:|
@@ -94,17 +96,19 @@ In all the cancelling no product was ever turned round. The number from the left
 | $8$ | $512$ | $343$ |
 | $1024$ | $1\,073\,741\,824$ | $282\,475\,249$ |
 
-In the last line the plate was cut ten times, and $7^{10}$ is only a little more than a quarter of $8^{10}$. What about all the additions? Adding two blocks takes one addition for each square. Multiplying them in the usual way takes many more steps, and the larger the block, the greater the difference. So with large blocks it pays to give away one product for many additions. If one cuts only once and counts products and additions alike, the bill wins for each even size from $16$ on: there it takes $7872$ steps against $7936$.
+In the last line the plate was cut ten times, and $7^{10}$ is only a little more than a quarter of $8^{10}$. What about all the additions? Adding two blocks takes one addition for each square. Multiplying them in the usual way takes many more steps, and the larger the block, the greater the difference. So with large blocks it pays to give away one product for many additions.
 
-Counting steps is not the same as measuring time on a real computer, where it also matters how fast the numbers are fetched. But the method is not only good on paper. It is used for large matrices.
+Let us count for size $16$, with one cut into blocks of size $8$, and let products and additions cost the same. The usual product of two blocks takes $8\cdot64=512$ products and $7\cdot64=448$ additions, which makes $960$ steps. One addition of blocks takes $64$ steps. So the bill takes $7\cdot960+18\cdot64=7872$ steps. The usual way for the whole plates takes $16\cdot256=4096$ products and $15\cdot256=3840$ additions, together $7936$. For size $14$ the bill still loses, and from $16$ on it wins for each even size. On a real computer it also matters how fast the numbers are fetched, so there the border lies somewhere else.
 
 ## Could it be six?
 
 Oliver wanted to know whether one could send back a second penny.
 
-Each line of the bill needs three things: a gauge that reads the left plate, a gauge that reads the right plate, and a note that says to which of the four answers the product goes, and with which sign. This is a pair with a third partner, as on the Friday with three trays. The whole task is then a box with $4\cdot4\cdot4=64$ cells, and the bill builds this box from seven threefold products. The least number that is enough is called the rank of the box.
+Each line of the bill needs three things: a gauge that reads the left plate, a gauge that reads the right plate, and a note that says to which of the four answers the product goes, and with which sign. In line 3 the first gauge shows the upper left number of the left plate, here $1$. The second gauge shows the upper right number of the right plate minus the lower right one, here $6-8$. The note says: plus to the $22$, plus to the $50$.
 
-For a flat table the rank was easy to find: one takes away one pair after the other until nothing is left. For boxes there is no such simple way. S. Winograd proved in 1971 that six products are not enough for plates of size $2$. We take this on trust. For size $3$ one knows a bill with $23$ lines instead of $27$, but nobody has found out yet what the least number is.
+So there are three trays, as on the Friday in tale 11.3, and the whole task is a box with $4\cdot4\cdot4=64$ cells. A cell belongs to one number of the left plate, one number of the right plate and one answer. It holds a $1$ if the product of the two numbers is needed for this answer, and a $0$ if it is not. There are eight ones. The bill builds this box from seven triples. The least number of triples that is enough is called the rank of the box.
+
+For a flat table one finds the rank by clearing rows. For boxes no quick method is known that always works. S. Winograd proved in 1971 that six products are not enough for plates of size $2$. We take this on trust. For size $3$ one knows a bill with $23$ lines instead of $27$, but nobody has found out yet what the least number is.
 
 "So the second penny stays with us," said Professor Abel, and put it into the drawer before it could travel again.
 
@@ -130,9 +134,9 @@ The first penny still lay on the counter, and no one wanted to have it. Alice la
 >
 > **Size two:** the product of $2\times2$ matrices over a field has rank exactly $7$.
 >
-> **Large matrices:** for $n=2^k$ the recursion needs $7^k=n^{\log_2 7}$ products of numbers, and $\log_2 7\approx2.807$. If $m\times m$ matrices can be multiplied with $r$ products of this kind, then $n\times n$ matrices can be multiplied with $O(n^{\tau})$ operations for each $\tau>\log_m r$.
+> **Large matrices:** for $n=2^k$ the recursion needs $7^k=n^{\log_2 7}$ products of numbers, and $\log_2 7\approx2.807$. With the additions it is $O(n^{\log_2 7})$ operations. In the same way, $r$ products of this kind for $m\times m$ matrices with $m\ge2$ lead to $O(n^{\log_m r})$ operations for $n\times n$ matrices.
 
-How to read the signs: $A_{21}$ is the entry of $A$ in row $2$ and column $1$. $U^*$ is the space of the gauges on $U$. $O(n^{\tau})$ means: at most a fixed number times $n^{\tau}$. The smallest possible exponent is called $\omega$. One knows that $2\le\omega\le\log_2 7$, and there are better upper bounds than this one, but at the end of 2026 the exact value was not settled.
+How to read the signs: $A_{21}$ is the entry of $A$ in row $2$ and column $1$. $U^*$ is the space of the gauges on $U$. $O(n^{c})$ means: at most a fixed number times $n^{c}$. The smallest possible exponent is called $\omega$. One knows that $2\le\omega\le\log_2 7$, and there are better upper bounds than this one, but at the end of 2026 the exact value was not settled.
 
 ## Alice's notebook
 
@@ -161,6 +165,6 @@ How to read the signs: $A_{21}$ is the entry of $A$ in row $2$ and column $1$. $
 
 *Source: V. Strassen, "Gaussian elimination is not optimal", Numerische Mathematik 13 (1969), pages 354 to 356. K. Hartnett, Quanta Magazine, 23 March 2021.*
 
-**A game for one player.** In 2022 a group led by A. Fawzi turned the search for such bills into a game with one player. On the board lies the box of numbers. In each move the player takes away one threefold product of his choice, and he wins when only zeros are left. The fewer moves he needs, the better is the bill. A computer program learned the game by playing. For several sizes it found bills shorter than those known before. For plates of size four with numbers from the clock with two hours it needed $47$ products, where Strassen's bill, used twice, needs $49$.
+**A game for one player.** In 2022 a group led by A. Fawzi turned the search for such bills into a game with one player. On the board lies the box of numbers. In each move the player takes away one triple of his choice, and he wins when only zeros are left. The fewer moves he needs, the better is the bill. A computer program learned the game by playing. For several sizes it found bills shorter than those known before. For plates of size four with the numbers $0$ and $1$, where $1+1=0$, it needed $47$ products, where Strassen's bill, used twice, needs $49$.
 
 *Source: A. Fawzi and others, "Discovering faster matrix multiplication algorithms with reinforcement learning", Nature 610 (2022), pages 47 to 53.*
