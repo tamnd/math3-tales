@@ -13,16 +13,16 @@ from sums import CARDS, EVENINGS, MORNING, NEXT, SLIPS, pieces
 TEXT = {
     'en': dict(
         kinds=('crate', 'tin', 'roll', 'single'), letters=('A', 'B', 'C'), evening='evening', morning='morning', times='×', by='÷', m='m', each='for each boat',
-        t1='Above lie three rolls and six singles. Below are four empty places with question marks.', t2='Sixteen cards on a table. Two of them lie open: 450 and 4050.',
-        t3='A sheet with four columns for crates, tins, rolls and singles. In it lie two crates, three tins and four singles as cards.',
+        t2='Above lie three rolls and six singles. Below are four empty places with question marks.', t3='Sixteen cards on a table. Two of them lie open: 450 and 4050.',
+        t1='A sheet with four columns for crates, tins, rolls and singles. In it lie two crates, three tins and four singles as cards.',
         t4='Three evenings. A: two tins and a roll. B: two rolls and a single. C: two tins and a single. In the morning there are two crates and a roll.',
         t5='At the left ten bags with three tins in front of each. At the right three bags with ten tins in front of each.', t6='Three slips: 20 × 40 = 800, 60 × 300 = 18 000, 50 × 60 = 300',
         t7='Five singles at the left of the hatch, and a question mark and five crates at the right. Seven tins stand in the lower row, and seven singles.', t8='Three rolls of ribbon with labels: 3 m, 250 cm and 30 cm',
         t9='A hundred small boats in ten rows of ten, and a bag with two rolls', t10='Three notes of a hundred, and Euclid the cat sitting on a heap of coins of ten', t11='Twenty-four boats: two rows of ten and four more'),
     'vi': dict(
         kinds=('thùng', 'hộp', 'thỏi', 'viên'), letters=('A', 'B', 'C'), evening='buổi tối', morning='buổi sáng', times='×', by=':', m='m', each='mỗi thuyền',
-        t1='Phía trên có ba thỏi và sáu viên rời. Phía dưới là bốn chỗ trống có dấu hỏi.', t2='Mười sáu tấm thẻ trên bàn. Hai tấm đã lật: 450 và 4050.',
-        t3='Tờ giấy chia bốn cột cho thùng, hộp, thỏi và viên rời. Trên đó có các thẻ: hai thùng, ba hộp và bốn viên rời.',
+        t2='Phía trên có ba thỏi và sáu viên rời. Phía dưới là bốn chỗ trống có dấu hỏi.', t3='Mười sáu tấm thẻ trên bàn. Hai tấm đã lật: 450 và 4050.',
+        t1='Tờ giấy chia bốn cột cho thùng, hộp, thỏi và viên rời. Trên đó có các thẻ: hai thùng, ba hộp và bốn viên rời.',
         t4='Ba buổi tối. A: hai hộp và một thỏi. B: hai thỏi và một viên rời. C: hai hộp và một viên rời. Buổi sáng có hai thùng và một thỏi.',
         t5='Bên trái có mười túi, trước mỗi túi là ba hộp. Bên phải có ba túi, trước mỗi túi là mười hộp.', t6='Ba mảnh giấy: 40 × 20 = 800, 300 × 60 = 18 000, 60 × 50 = 300',
         t7='Bên trái ô cửa có năm viên rời, bên phải có năm thùng. Ở hàng dưới có bảy hộp và bảy viên rời.', t8='Ba cuộn ruy băng có nhãn: 3 m, 250 cm và 30 cm',
@@ -52,30 +52,6 @@ def lie(s, kind, n, x, y, k):
 
 
 def draw(lang, t, num):
-    s = Sheet(700, 400)
-    for c in range(4):
-        x = 92 + 172 * c
-        s.text(x, 32, t['kinds'][c], size=25, bold=True)
-        s.rect(x - 78, 46, 156, 140, '#fff8e6', '#c9b88f', 2, r=10)
-        s.rect(x - 78, 244, 156, 140, '#fffdf7', PAPER, 2.6, r=10)
-        s.text(x, 332, '?', size=50, bold=True)
-        lie(s, c, pieces(36)[c], x, 166, 1.1)
-    s.arrow(350, 192, 350, 236, RUST, 7, head=20)
-    s.save('01', lang, t['t1'])
-
-    s = Sheet(700, 370)
-    wood(s, 370)
-    for i in range(16):
-        x, y = 30 + 82 * (i % 8), 30 + 168 * (i // 8)
-        value = {3: 450, 13: 4050}.get(i)
-        s.rect(x, y, 68, 140, '#fffdf7' if value else PAPER, DARK, 2.4, r=8)
-        if value:
-            assert value in CARDS
-            s.text(x + 34, y + 80, str(value), size=28, bold=True)
-        else:
-            s.add(mint(x + 34, y + 92, 1.9))
-    s.save('02', lang, t['t2'])
-
     s = Sheet(700, 500)
     wood(s, 500)
     for c, n in enumerate(pieces(2304)):
@@ -85,6 +61,30 @@ def draw(lang, t, num):
         s.text(x, 50, t['kinds'][c], size=25, bold=True)
         for i in range(n):
             s.add(card(('crate', 'tin', 'roll', 'mint')[c], x + (-38 if i % 2 == 0 else 38) * (n > 1), 176 + 104 * (i // 2), .7))
+    s.save('01', lang, t['t1'])
+
+    s = Sheet(700, 400)
+    for c in range(4):
+        x = 92 + 172 * c
+        s.text(x, 32, t['kinds'][c], size=25, bold=True)
+        s.rect(x - 78, 46, 156, 140, '#fff8e6', '#c9b88f', 2, r=10)
+        s.rect(x - 78, 244, 156, 140, '#fffdf7', PAPER, 2.6, r=10)
+        s.text(x, 332, '?', size=50, bold=True)
+        lie(s, c, pieces(36)[c], x, 166, 1.1)
+    s.arrow(350, 192, 350, 236, RUST, 7, head=20)
+    s.save('02', lang, t['t2'])
+
+    s = Sheet(700, 370)
+    wood(s, 370)
+    for i in range(16):
+        x, y = 30 + 82 * (i % 8), 30 + 168 * (i // 8)
+        value = {3: 450, 13: 4050}.get(i)
+        s.rect(x, y, 68, 140, '#fffdf7' if value else PAPER, DARK, 2.4, r=8)
+        if value:
+            assert value in CARDS
+            s.text(x + 34, y + 80, str(value), size=23, bold=True)
+        else:
+            s.add(mint(x + 34, y + 92, 1.9))
     s.save('03', lang, t['t3'])
 
     s = Sheet(700, 500)
@@ -94,7 +94,7 @@ def draw(lang, t, num):
         s.text(x, 46, f"{t['letters'][i]}: {t['evening']}", size=23, bold=True, colour='#ffffff')
         s.rect(x - 98, 196, 196, 14, '#c99b62', DARK, 2, r=3)
         _, a, b, c = pieces(e)
-        p = packs(s, x - (88 if a and b else 72), 196, tins=a, rolls=b, mints=c, k=.66 if a and b else .8, gap=20)
+        p = packs(s, x - (88 if a and b else 72), 196, tins=a, rolls=b, mints=c, k=.66, gap=20)
         assert sum(len(v) for k, v in p.items() if k != 'end') == 3
     s.rect(110, 262, 480, 224, '#fff3cf', DARK, 2, r=12)
     s.text(350, 298, t['morning'], size=25, bold=True)
@@ -104,18 +104,18 @@ def draw(lang, t, num):
     s.save('04', lang, t['t4'])
 
     s = Sheet(700, 420)
-    for x, w in ((10, 300), (322, 368)):
+    for x, w in ((10, 342), (364, 326)):
         s.rect(x, 10, w, 400, '#fff8e6', '#c9b88f', 2, r=14)
     for i in range(10):
-        x, y = 22 + 144 * (i // 5), 82 + 78 * (i % 5)
+        x, y = 20 + 166 * (i // 5), 82 + 78 * (i % 5)
         s.add(bag(x + 20, y, .62))
         for j in range(3):
-            s.add(tin(x + 54 + 31 * j, y, .4))
+            s.add(tin(x + 60 + 38 * j, y, .5))
     for i in range(3):
         y = 128 + 128 * i
-        s.add(bag(364, y, 1))
+        s.add(bag(412, y, 1))
         for j in range(10):
-            s.add(tin(426 + 54 * (j % 5), y - 48 * (1 - j // 5), .66))
+            s.add(tin(474 + 46 * (j % 5), y - 42 * (1 - j // 5), .5))
     s.save('05', lang, t['t5'])
 
     s = Sheet(700, 200)

@@ -23,7 +23,7 @@ def same(a, b):
 if __name__ == '__main__':
     # the play and its table
     assert (36 * 10, 405 * 10, 270 // 10) == (360, 4050, 27) and divmod(405, 10) == (40, 5)
-    assert 405 * 10 // 10 == 405 and 405 // 10 * 10 == 400
+    assert 405 * 10 // 10 == 405 and 405 // 10 * 10 == 400 and 270 * 10 // 10 == 270 == 270 // 10 * 10
     # the game: each card has a partner, and only its own family
     assert len(set(CARDS)) == 16 and sorted(CARDS) == sorted(n for f in FAMILIES for n in f) and all(len(f) % 2 == 0 for f in FAMILIES)
     for a in CARDS:
