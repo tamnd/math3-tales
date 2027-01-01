@@ -10,32 +10,32 @@ PORTER = ('edmund', dict(coat='#5f7565', hair='#8c8c8c'))
 TEXT = {
     'en': dict(
         tag=['Box with four edges.', 'For Number Eight.', 'Please do not draw.'], lift='LIFT',
-        floor='floor', wall='wall',
+        floor='floor 12', wall=['wall 13', 'wall 23'],
         kinds='label of the sheet', gauges=['Floor in the dark', 'Draught', 'The third one'], shows='shows',
         shelf='shelf 12', none='no edge', edges=['0 edges', '1 edge', '2 edges', '3 edges', '4 edges'],
         road=[('Four edges', 'nobody sees them at once'), ('Choose two', '6 kinds of sheets'), ('Take the sums apart', 'the label 1, 3, 6'),
               ('Each gauge', 'reads the same label'), ('Five leaning sheets', 'one shelf in the plane'), ('The whole rack', '1, 4, 6, 4, 1')],
         titles=['A lift with a large tag on a string. The porter and the cat stand in front of it',
                 'Four dots with the numbers 1 to 4, and six lines between them with the names 12, 13, 14, 23, 24 and 34',
-                'A leaning sheet in the corner of a room, with a shadow on the floor and one on each wall. Areas 1, 3 and 6',
+                'A leaning sheet in the corner of a room with the axes 1, 2, 3. Its shadow on floor 12 has area 1, on wall 13 area 3, on wall 23 area 6',
                 'A tag with 1, 3, 6 and three gauges. They show 1, 8 and 3',
                 'Five sheets on tiles with the labels 5, 1, 6, −2 and 0. The last one is only a line. All stand on one shelf',
                 'A rack with five columns of 1, 4, 6, 4 and 1 places. Each place has the numbers of its edges',
                 'Six steps: four edges, choose two, take the sums apart, each gauge, five leaning sheets, the whole rack']),
     'vi': dict(
         tag=['Hộp bốn cạnh.', 'Gửi cho Số Tám.', 'Xin đừng vẽ.'], lift='THANG MÁY',
-        floor='sàn', wall='tường',
-        kinds='nhãn của tấm', gauges=['Sàn bị che tối', 'Gió lùa', 'Chiếc thứ ba'], shows='chỉ',
+        floor='sàn 12', wall=['tường 13', 'tường 23'],
+        kinds='nhãn của tấm', gauges=['Sàn bị che tối', 'Gió lùa', 'Chiếc thứ ba'], shows='chỉ số',
         shelf='ngăn 12', none='không cạnh', edges=['0 cạnh', '1 cạnh', '2 cạnh', '3 cạnh', '4 cạnh'],
         road=[('Bốn cạnh', 'không ai thấy cùng lúc'), ('Chọn hai', '6 loại tấm'), ('Tách các tổng', 'nhãn 1, 3, 6'),
-              ('Mỗi đồng hồ đo', 'đọc cùng một nhãn'), ('Năm tấm xiên', 'một ngăn trong mặt phẳng'), ('Cả cái giá', '1, 4, 6, 4, 1')],
+              ('Mỗi đồng hồ đo', 'đọc cùng một nhãn'), ('Năm tấm xiên', 'một ngăn trong mặt phẳng'), ('Cả cái kệ', '1, 4, 6, 4, 1')],
         titles=['Thang máy có một tấm thẻ lớn treo bằng dây. Bác gác kho và con mèo đứng phía trước',
                 'Bốn chấm mang số từ 1 đến 4, sáu đường nối mang tên 12, 13, 14, 23, 24 và 34',
-                'Một tấm chếch trong góc phòng, một bóng trên sàn và hai bóng trên tường. Diện tích 1, 3 và 6',
+                'Một tấm chếch trong góc phòng có các trục 1, 2, 3. Bóng trên sàn 12 có diện tích 1, trên tường 13 là 3, trên tường 23 là 6',
                 'Tấm thẻ ghi 1, 3, 6 và ba đồng hồ đo. Chúng chỉ 1, 8 và 3',
                 'Năm tấm trên nền gạch với nhãn 5, 1, 6, −2 và 0. Tấm cuối chỉ là một đoạn thẳng. Tất cả nằm chung một ngăn',
-                'Cái giá có năm cột gồm 1, 4, 6, 4 và 1 ngăn. Mỗi ngăn ghi số các cạnh của nó',
-                'Sáu bước: bốn cạnh, chọn hai, tách các tổng, mỗi đồng hồ đo, năm tấm xiên, cả cái giá']),
+                'Cái kệ có năm cột gồm 1, 4, 6, 4 và 1 ngăn. Mỗi ngăn ghi số các cạnh của nó',
+                'Sáu bước: bốn cạnh, chọn hai, tách các tổng, mỗi đồng hồ đo, năm tấm xiên, cả cái kệ']),
 }
 
 
@@ -62,7 +62,7 @@ def lift(t, num):
 def graph(t, num):
     s = Sheet(700, 300)
     at = {1: (90, 60), 2: (330, 60), 3: (330, 240), 4: (90, 240)}
-    colours = dict(zip(combinations((1, 2, 3, 4), 2), (BLUE, GREEN, ORANGE, ORANGE, GREEN, BLUE), strict=True))
+    colours = dict(zip(combinations((1, 2, 3, 4), 2), (BLUE,) * 6, strict=True))
     for (a, b), c in colours.items():
         s.line(*at[a], *at[b], c, 4)
     for (a, b), (x, y) in {(1, 2): (210, 60), (2, 3): (330, 150), (3, 4): (210, 240), (1, 4): (90, 150), (1, 3): (150, 105), (2, 4): (270, 105)}.items():
@@ -79,16 +79,20 @@ def graph(t, num):
 
 
 def room(t, num):
-    s = Sheet(700, 430)
+    s = Sheet(700, 480)
     ux, uy, uz = (-39, 21), (47, 17), (0, -47)
     x0, y0, z0 = -2.2, -1.9, -1.3
 
     def p(x, y, z):
-        return 322 + x * ux[0] + y * uy[0], 238 + x * ux[1] + y * uy[1] + z * uz[1]
+        return 322 + x * ux[0] + y * uy[0], 282 + x * ux[1] + y * uy[1] + z * uz[1]
     a, b, c = 2.2, 3.9, 3.6
     s.poly([p(x0, y0, z0), p(a, y0, z0), p(a, b, z0), p(x0, b, z0)], '#efeade', GREY, 1.5)
     s.poly([p(x0, y0, z0), p(x0, b, z0), p(x0, b, c), p(x0, y0, c)], '#f6f3ec', GREY, 1.5)
     s.poly([p(x0, y0, z0), p(a, y0, z0), p(a, y0, c), p(x0, y0, c)], '#fbf9f4', GREY, 1.5)
+    for n, end, (dx, dy) in ((1, (a + .6, y0, z0), (-12, 8)), (2, (x0, b + .5, z0), (12, 10)), (3, (x0, y0, c + .1), (-14, 8))):
+        q = p(*end)
+        s.arrow(*p(x0, y0, z0), *q, INK, 2, head=10)
+        s.text(q[0] + dx, q[1] + dy, str(n), size=18, bold=True)
     corners = [(0, 0, 0), U, add(U, V), V]
     lab = label(U, V)
     shadows = ([(x, y, z0) for x, y, z in corners], BLUE, lab[0]), ([(x, y0, z) for x, y, z in corners], GREEN, lab[1]), ([(x0, y, z) for x, y, z in corners], ORANGE, lab[2])
@@ -112,10 +116,10 @@ def room(t, num):
         s.text(x, y, num(value), size=24, bold=True)
     m = p(1.7, 3.2, z0)
     s.text(m[0], m[1], t['floor'], GREY, size=15)
-    m = p(1.5, y0, -.7)
-    s.text(m[0], m[1], t['wall'], GREY, size=15)
-    m = p(x0, 3.3, -.7)
-    s.text(m[0], m[1], t['wall'], GREY, size=15)
+    m = p(1.38, y0, -.7)
+    s.text(m[0], m[1], t['wall'][0], GREY, size=15)
+    m = p(x0, 3.1, -.7)
+    s.text(m[0], m[1], t['wall'][1], GREY, size=15)
     return s
 
 

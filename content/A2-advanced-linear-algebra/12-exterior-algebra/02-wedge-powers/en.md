@@ -19,16 +19,11 @@ Number the edges $1,2,3,4$. A sheet needs two of them. For the first edge there 
 
 $$12,\quad13,\quad14,\quad23,\quad24,\quad34$$
 
-There are $6$ kinds. The porter was pleased. A box has six faces, he said, everybody knows that, and so this was a perfectly decent box after all.
+Read them as one-two, one-three and so on. There are $6$ kinds. The porter was pleased. A box has six faces, he said, everybody knows that, and so this was a perfectly decent box after all.
 
 ![Figure 2. Four edges, drawn as four dots. Each line between two dots is one kind of sheet.](figs/02-en.svg)
 
-It was a pity to correct him. The six faces of an ordinary box are only three kinds, and each kind is there twice, once at the front and once at the back. With three edges the pairs are $12$, $13$ and $23$. In the box with four edges each kind is there four times: each of the two edges that are not used can be at its start or at its end. So it has $24$ faces, and the porter would have to believe in every one of them.
-
-| Edges at a corner | Kinds of sheets | Of each kind | Faces |
-|---:|---:|---:|---:|
-| 3 | 3 | 2 | 6 |
-| 4 | 6 | 4 | 24 |
+It was a pity to correct him. The six faces of an ordinary box are only three kinds, and each kind is there twice, once at the front and once at the back. With three edges the pairs are $12$, $13$ and $23$. There the sheet $12$ lies once at the start of edge $3$ and once at its end. In the box with four edges it lies at the start or the end of edge $3$, and also at the start or the end of edge $4$. So it is there $2\cdot2=4$ times, and the box has $6\cdot4=24$ faces. But a shelf is for a kind, and $6$ shelves are enough.
 
 ## A name for a sheet
 
@@ -47,17 +42,17 @@ Because the wedge is fair, one may take both sums apart. Four pieces come out, a
 
 $$u\wedge v=1\,e_1\wedge e_2+3\,e_1\wedge e_3+6\,e_2\wedge e_3$$
 
-So the leaning sheet is a mixture of the three kinds, and three numbers describe it: $1,3,6$. This is its **label**. One can even see the three numbers. Hold the sheet in the corner of a room and let a lamp shine straight down. The shadow on the floor has the signed area $1$. On the two walls the shadows have $3$ and $6$. The reason is short: the light from above forgets the third coordinate, and $u$ and $v$ become $(1,2)$ and $(0,1)$. The rule in the cover of the porter's book gives $1\cdot1-2\cdot0=1$. For the walls one forgets the second or the first coordinate and calculates in the same way.
+So the leaning sheet is a mixture of the three kinds, and three numbers describe it: $1,3,6$. This is its **label**. One can even see the three numbers. Hold the sheet in the corner of a room, where edge $3$ goes up and the edges $1$ and $2$ run along the walls. Let a lamp shine straight down. The shadow on the floor has the signed area $1$, because the light from above forgets the third coordinate: $u$ and $v$ become $(1,2)$ and $(0,1)$, and the rule in the cover of the porter's book gives $1\cdot1-2\cdot0=1$. Each wall needs a lamp of its own, which shines straight at it. For wall $13$ the light forgets the second coordinate, and the shadow has $3$. For wall $23$ it forgets the first, and the shadow has $6$.
 
-![Figure 3. The sheet of (1, 2, 0) and (0, 1, 3) in the corner of a room, and its three shadows. Their signed areas are the label.](figs/03-en.svg)
+![Figure 3. The sheet of (1, 2, 0) and (0, 1, 3) in the corner of a room, and its three shadows. Each shadow has its own lamp, which shines straight at the floor or the wall. The signed areas are the label.](figs/03-en.svg)
 
-Labels can be added, number by number, and multiplied. So they are vectors, three numbers long. The space of all labels for sheets is the **second exterior power** of $V$, written $\Lambda^2V$. "Exterior" is only an old word for "outer" and says nothing about the outside of the box. For space it has dimension $3$, and for the four edges it has dimension $6$. Do not expect that everything in it is one sheet. A vector of $\Lambda^2V$ is a sum of sheets, and sometimes no single sheet will do.
+Labels can be added, number by number, and multiplied. So they are vectors, three numbers long. The space of all labels for sheets is the **second exterior power** of $V$, written $\Lambda^2V$. "Exterior" means "outer": a wedge is not $0$ only if each edge points out of the space of the others. For space $\Lambda^2V$ has dimension $3$, and there every label belongs to one sheet. For the four edges it has dimension $6$, and there some sums of sheets are not one sheet. We shall meet one on Friday.
 
 ## One label for every gauge
 
 Oliver found this a great effort for a few pieces of copper. Why not measure what one needs, and leave the sheet without a name?
 
-The answer hangs on the wall of the Dark Works in the shape of gauges. One gauge asks how much of the floor a sheet darkens. Another asks how much draught it stops. A third one nobody has understood for years. But if a gauge is fair to each edge and shows $0$ for equal edges, then it is an alternating rule $f$, and it can take the sheet apart as we have done:
+The answer hangs on the wall of the Dark Works in the shape of gauges. One gauge asks how much of the floor a sheet darkens. Another asks how much draught it stops. A third one nobody has understood for years. All three answer with a sign, like the porter's book. And if a gauge is fair to each edge and shows $0$ for equal edges, then it is an alternating rule $f$, and it can take the sheet apart as we have done:
 
 $$f(u,v)=1\cdot f(e_1,e_2)+3\cdot f(e_1,e_3)+6\cdot f(e_2,e_3).$$
 
@@ -77,7 +72,7 @@ Now it is also certain that no shelf is there for nothing. The floor gauge shows
 
 ## Oliver brings five sheets
 
-In the afternoon Oliver went to the workshop and came back with five sheets under his arm. All were cut from flat tin, from edges in the plane, and no two leaned alike. He asked the porter for five new shelves.
+In the afternoon Oliver went to the workshop and came back with five sheets under his arm. Each was made from two edges in the plane, and no two leaned alike. He asked the porter for five new shelves.
 
 | Sheet | First edge | Second edge | Label |
 |---:|---|---|---:|
@@ -87,13 +82,13 @@ In the afternoon Oliver went to the workshop and came back with five sheets unde
 | 4 | $(0,2)$ | $(1,1)$ | −2 |
 | 5 | $(1,2)$ | $(2,4)$ | 0 |
 
-In the plane there are only two edges to choose from, and one can choose two of two in one way. So the label of each sheet is a single number, and all five go on the same shelf. A new slope is not a new kind. The fifth was in truth no sheet at all, because its second edge is twice the first. The porter looked along it, found that it was a wire, and used it to hang up his hat.
+In the plane there are only two edges to choose from, and one can choose two of two in one way. So the label of each sheet is a single number, and all five go on the same shelf. The fifth is no sheet at all but a wire, because its second edge is twice the first. The porter used it to hang up his hat.
 
 ![Figure 5. Oliver's five sheets, drawn from their edges. All of them are multiples of one tile, and one shelf is enough.](figs/05-en.svg)
 
 ## The whole rack
 
-If two edges make a sheet, then three make a box, and four make the whole parcel. For $k$ edges one writes $\Lambda^kV$, the $k$-th exterior power, with one kind for each choice of $k$ edges. From four edges one can choose three in $4$ ways, because one only has to say which edge stays out. All four can be chosen in $1$ way. A single edge gives $4$ kinds, and then there is the parcel without any edge, of which there is $1$ kind. It is a plain number.
+If two edges make a sheet, then three make a box, and four make the whole parcel. For $k$ edges one writes $\Lambda^kV$, the $k$-th exterior power, with one kind for each choice of $k$ edges. From four edges one can choose three in $4$ ways, because one only has to say which edge stays out. All four can be chosen in $1$ way. The number of ways to choose $k$ things out of $n$ is written $\binom nk$, so $\binom42=6$ and $\binom43=4$. A single edge gives $4$ kinds, and then there is the parcel without any edge, of which there is $1$ kind. It is a plain number.
 
 | $k$ edges in the parcel | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -105,7 +100,7 @@ Each number is the sum of the one above it and the one to the left of that. For 
 
 ![Figure 6. The rack for a box with four edges. Each place has the numbers of the edges that it uses.](figs/06-en.svg)
 
-The tag said that the box was meant for Number Eight, the machine at the bottom of the Works with its eight dials. Out of eight edges one can choose two in $8\cdot7:2=28$ ways. So a sheet for Number Eight has a label with $28$ numbers, and its whole rack has $256$ places.
+The tag said that the box was meant for Number Eight, the machine with eight dials, one stair below the last stop of the lift. Out of eight edges one can choose two in $8\cdot7:2=28$ ways. So a sheet for Number Eight has a label with $28$ numbers, and its whole rack has $256$ places.
 
 ::: {.verse}
 **The Rack**
@@ -115,17 +110,17 @@ The tag said that the box was meant for Number Eight, the machine at the bottom 
 | Six for the sheets along the ledge,
 |     Then four, then one, and done.
 |
-| Each edge says yes, each edge says no,
-|     Four times we make them choose.
-| So sixteen places in a row,
-|     With not a place to lose.
+| I ask four edges, yes or no,
+|     Each answer doubles all.
+| From one to sixteen places grow
+|     The shelves along my wall.
 :::
 
 ## The road so far
 
 ![Figure 7. From a pair of edges to the rack.](figs/07-en.svg)
 
-The porter built the rack before supper. He did not look at the box while he worked. He looked at the list. When the last sheet was on its shelf, the lift was empty, and he hung the tag over the rack with some new lines on its back.
+The porter built the rack before supper, and he looked only at the list, never at the box. When the last sheet was on its shelf, the lift was empty, and he hung the tag over the rack with some new lines on its back.
 
 ::: {.verse}
 **On the Back of the Tag**
@@ -153,7 +148,7 @@ At the bottom of the rack was the place $1234$, with room for one kind only. Oli
 >
 > **Coordinates:** the coordinate of $v_1\wedge\cdots\wedge v_k$ for one choice of $k$ columns is the determinant of these columns in the matrix with the rows $v_1,\ldots,v_k$.
 
-These statements hold over every field, for finite dimension $n$. The numbers $\binom nk$ add up to $2^n$. Is there such a space at all? One may simply take the lists of the coordinates as its vectors. This works, but it needs a basis. One can also build the space without a basis, as a quotient (Chapter 2) of the tensor power of Chapter 11: one sets every tensor with two equal places to zero.
+These statements hold over every field, for finite dimension $n$. The numbers $\binom nk$ add up to $2^n$. Is there such a space at all? One may simply take the lists of the coordinates as its vectors. This works, but it needs a basis. One can also build the space without a basis, as a quotient (Chapter 2) of the tensor power of Chapter 11. There one counts each product $v_1\otimes\cdots\otimes v_k$ in which two of the vectors are equal as $0$, and with these products also all their sums.
 
 ## Alice's notebook
 

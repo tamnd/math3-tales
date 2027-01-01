@@ -7,7 +7,7 @@ by: "Tờ giấy dán trên vách thang máy"
 
 Chiếc hộp nằm lại trong thang máy đến tận trưa, vì xoay cách nào cũng thừa ra một cạnh. Một chiếc hộp bình thường có ba cạnh ở mỗi góc, một cạnh sang trái, một cạnh sang phải, một cạnh lên trên. Chiếc này có bốn, và cả bốn độc lập tuyến tính, tức là không cạnh nào ghép được từ ba cạnh kia. Trên hộp buộc một tấm thẻ: *Hộp bốn cạnh. Gửi cho Số Tám. Xin đừng vẽ.*
 
-Bác gác kho chẳng thiết gì chuyện vẽ. Bác chỉ muốn cất nó đi. Hộp được gửi đến dưới dạng tháo rời, gồm những tấm căng trên hai cạnh, mà trong phòng bưu kiện thì mỗi loại tấm phải có một ngăn riêng. Vì thế bác chỉ hỏi đúng một câu: cần mấy ngăn? Alice và Oliver ngồi xuống bậu cửa thang máy. Hai bạn sờ được từng cạnh một, nhưng không lúc nào nhìn thấy cả bốn cạnh cùng một lúc.
+Bác gác kho chẳng thiết gì chuyện vẽ. Bác chỉ muốn cất nó đi. Hộp được gửi đến dưới dạng tháo rời, gồm những tấm căng trên hai cạnh, mà trong phòng bưu kiện thì mỗi loại tấm phải có một ngăn riêng. Vì thế bác chỉ hỏi đúng một câu: cần mấy ngăn? Alice và Oliver ngồi xuống bậu cửa thang máy. Hai bạn sờ được từng cạnh một, nhưng chưa khi nào nhìn thấy cả bốn cạnh cùng một lượt.
 
 Làm sao đếm được các tấm của một thứ mà không ai vẽ nổi?
 
@@ -19,20 +19,15 @@ Làm sao đếm được các tấm của một thứ mà không ai vẽ nổi?
 
 $$12,\quad13,\quad14,\quad23,\quad24,\quad34$$
 
-Có $6$ loại. Bác gác kho rất hài lòng. Bác bảo hộp nào mà chẳng có sáu mặt, chuyện ấy ai cũng biết, vậy ra đây vẫn là một chiếc hộp đàng hoàng.
+Các tên này đọc là một-hai, một-ba, một-bốn, vì đó là số của hai cạnh. Có $6$ loại. Bác gác kho rất hài lòng. Bác bảo hộp nào mà chẳng có sáu mặt, chuyện ấy ai cũng biết, vậy ra đây vẫn là một chiếc hộp đàng hoàng.
 
 ![Hình 2. Bốn cạnh vẽ thành bốn chấm. Mỗi đường nối hai chấm là một loại tấm.](figs/02-vi.svg)
 
-Phải nói lại cho bác rõ thì cũng hơi tội. Sáu mặt của chiếc hộp bình thường thật ra chỉ có ba loại, mỗi loại hai mặt, một mặt trước và một mặt sau. Với ba cạnh thì các cặp là $12$, $13$ và $23$. Trong chiếc hộp bốn cạnh, mỗi loại có mặt bốn lần, vì mỗi cạnh trong hai cạnh không dùng đến có thể ở điểm đầu hoặc ở điểm cuối. Vậy hộp này có $24$ mặt, và bác gác kho đành phải tin vào từng mặt một.
-
-| Số cạnh ở một góc | Số loại tấm | Mỗi loại | Số mặt |
-|---:|---:|---:|---:|
-| 3 | 3 | 2 | 6 |
-| 4 | 6 | 4 | 24 |
+Phải nói lại cho bác rõ thì cũng hơi tội. Sáu mặt của chiếc hộp bình thường thật ra chỉ có ba loại, mỗi loại hai mặt, một mặt trước và một mặt sau. Với ba cạnh thì các cặp là $12$, $13$ và $23$. Ở đó, tấm $12$ có một mặt tại đầu cạnh $3$ và một mặt tại cuối cạnh $3$. Trong chiếc hộp bốn cạnh, tấm $12$ có thể nằm ở đầu hay cuối cạnh $3$, và cũng có thể ở đầu hay cuối cạnh $4$. Vậy nó có $2\cdot2=4$ mặt, và cả hộp có $6\cdot4=24$ mặt. Nhưng mỗi ngăn dành cho một loại, nên $6$ ngăn là đủ.
 
 ## Đặt tên cho một tấm
 
-Tấm căng trên $e_1$ và $e_2$ cần một cái tên nói rõ đó là những cạnh nào và theo thứ tự nào. Giáo sư Abel viết $e_1\wedge e_2$ lên ngăn đầu tiên. Phép ghép này gọi là **tích ngoài**, và dấu $\wedge$ trông như một mái nhà nhỏ chưa có nhà ở dưới. Nó nghe theo đúng hai điều mong muốn hôm thứ Hai, ngoài ra không theo điều nào khác. Nó công bằng với từng cạnh, tức là tuyến tính theo từng cạnh, và bằng $0$ khi hai cạnh bằng nhau. Do đó $e_2\wedge e_1=-e_1\wedge e_2$.
+Tấm căng trên $e_1$ và $e_2$ cần một cái tên nói rõ đó là những cạnh nào và theo thứ tự nào. Giáo sư Abel viết $e_1\wedge e_2$ lên ngăn đầu tiên. Phép ghép này gọi là **tích ngoài**, và ông đọc dòng chữ ấy là "$e_1$ tích ngoài $e_2$". Dấu $\wedge$ trông như một mái nhà nhỏ chưa có nhà ở dưới. Phép này chỉ tuân theo đúng hai điều mong muốn hôm thứ Hai. Nó công bằng với từng cạnh, tức là tuyến tính theo từng cạnh, và bằng $0$ khi hai cạnh bằng nhau. Do đó $e_2\wedge e_1=-e_1\wedge e_2$.
 
 Nhưng phần lớn các tấm đâu có nằm gọn trên hai cạnh nào trong số đó. Chúng nằm chếch. Hãy lấy một tấm trong không gian ba chiều với
 
@@ -47,17 +42,17 @@ Tích ngoài công bằng, nên ta được phép tách cả hai tổng. Có b�
 
 $$u\wedge v=1\,e_1\wedge e_2+3\,e_1\wedge e_3+6\,e_2\wedge e_3$$
 
-Vậy tấm chếch ấy là pha trộn của ba loại, và ba con số mô tả nó: $1,3,6$. Đó là **nhãn** của tấm. Thậm chí có thể nhìn thấy ba con số này. Hãy đưa tấm ấy vào góc phòng rồi chiếu đèn thẳng từ trên xuống. Bóng trên sàn có diện tích có dấu là $1$. Trên hai bức tường, bóng có diện tích $3$ và $6$. Lý do rất ngắn: ánh đèn từ trên xuống bỏ quên tọa độ thứ ba, nên $u$ và $v$ chỉ còn $(1,2)$ và $(0,1)$. Quy tắc trong bìa sổ của bác gác kho cho $1\cdot1-2\cdot0=1$. Với hai bức tường thì bỏ tọa độ thứ hai hoặc thứ nhất, rồi tính y như vậy.
+Vậy tấm chếch ấy là pha trộn của ba loại, và ba con số mô tả nó: $1,3,6$. Đó là **nhãn** của tấm. Thậm chí có thể nhìn thấy ba con số này. Hãy đưa tấm ấy vào góc phòng, nơi cạnh $3$ đi lên, còn cạnh $1$ và cạnh $2$ chạy dọc hai chân tường. Chiếu một ngọn đèn thẳng từ trên xuống. Bóng trên sàn có diện tích có dấu là $1$, vì ánh đèn từ trên xuống bỏ quên tọa độ thứ ba: $u$ và $v$ chỉ còn $(1,2)$ và $(0,1)$, và quy tắc trong bìa sổ của bác gác kho cho $1\cdot1-2\cdot0=1$. Mỗi bức tường cần một ngọn đèn riêng, soi thẳng vào nó. Với tường $13$, ánh đèn bỏ quên tọa độ thứ hai, và bóng có diện tích $3$. Với tường $23$, ánh đèn bỏ quên tọa độ thứ nhất, và bóng có diện tích $6$.
 
-![Hình 3. Tấm có hai cạnh (1, 2, 0) và (0, 1, 3) trong góc phòng, cùng ba cái bóng. Diện tích có dấu của ba bóng chính là nhãn.](figs/03-vi.svg)
+![Hình 3. Tấm có hai cạnh (1, 2, 0) và (0, 1, 3) trong góc phòng, cùng ba cái bóng. Mỗi bóng có một ngọn đèn riêng, soi thẳng vào sàn hay vào tường. Diện tích có dấu của ba bóng chính là nhãn.](figs/03-vi.svg)
 
-Các nhãn cộng được với nhau, từng số một, và nhân được với một số. Vậy chúng là những vector, mỗi vector gồm ba số. Không gian của mọi nhãn dành cho tấm gọi là **lũy thừa ngoài bậc hai** của $V$, viết là $\Lambda^2V$. Chữ "ngoài" ở đây chỉ là tên gọi có từ xưa, không dính gì đến mặt ngoài của chiếc hộp. Với không gian ba chiều, $\Lambda^2V$ có số chiều $3$. Với bốn cạnh, số chiều là $6$. Đừng nghĩ rằng thứ gì trong đó cũng là một tấm. Mỗi vector của $\Lambda^2V$ là một tổng của nhiều tấm, và có khi không một tấm đơn lẻ nào thay được cho cả tổng.
+Các nhãn cộng được với nhau, từng số một, và nhân được với một số. Vậy chúng là những vector, mỗi vector gồm ba số. Không gian của mọi nhãn dành cho tấm gọi là **lũy thừa ngoài bậc hai** của $V$, viết là $\Lambda^2V$. Có thể nhớ chữ "ngoài" thế này: tích ngoài chỉ khác $0$ khi cạnh nào cũng chỉ ra ngoài không gian của các cạnh kia. Với không gian ba chiều, $\Lambda^2V$ có số chiều $3$, và ở đó nhãn nào cũng là nhãn của một tấm. Với bốn cạnh, số chiều là $6$, và ở đó có những tổng của nhiều tấm mà không phải là một tấm. Thứ Sáu ta sẽ gặp một tổng như thế.
 
 ## Một nhãn cho mọi đồng hồ đo
 
 Oliver thấy bày vẽ như thế cho vài mảnh đồng thì phiền quá. Cần gì thì đo nấy, đặt tên cho tấm làm chi?
 
-Câu trả lời treo trên tường Xưởng Tối, dưới dạng những chiếc đồng hồ đo. Có chiếc cho biết tấm che tối bao nhiêu sàn nhà. Có chiếc cho biết tấm chắn được bao nhiêu gió lùa. Chiếc thứ ba thì nhiều năm nay chưa ai hiểu nó đo cái gì. Nhưng hễ một chiếc công bằng với từng cạnh và chỉ số $0$ khi hai cạnh bằng nhau thì nó là một quy tắc thay phiên $f$, và nó cũng tách tấm ra được như ta vừa làm:
+Câu trả lời treo trên tường Xưởng Tối, dưới dạng những chiếc đồng hồ đo. Có chiếc cho biết tấm che tối bao nhiêu sàn nhà. Có chiếc cho biết tấm chắn được bao nhiêu gió lùa. Chiếc thứ ba thì nhiều năm nay chưa ai hiểu nó đo cái gì. Cả ba đều trả lời kèm theo dấu, như cuốn sổ của bác gác kho. Và hễ một chiếc công bằng với từng cạnh và chỉ số $0$ khi hai cạnh bằng nhau thì nó là một quy tắc thay phiên $f$, và nó cũng tách tấm ra được như ta vừa làm:
 
 $$f(u,v)=1\cdot f(e_1,e_2)+3\cdot f(e_1,e_3)+6\cdot f(e_2,e_3).$$
 
@@ -71,13 +66,13 @@ Các số $1,3,6$ là của tấm, dùng đồng hồ nào cũng vậy. Phần c
 
 ![Hình 4. Nhãn chỉ viết một lần. Mỗi đồng hồ nhân nhãn với ba giá trị của riêng nó rồi cộng lại.](figs/04-vi.svg)
 
-Vậy chỉ cần đo tấm một lần, viết nhãn, rồi muốn gửi tấm đồng đi đâu cũng được. Mọi quy tắc thay phiên, kể cả những quy tắc chưa ai nghĩ ra, đều đọc được cái nhãn này, và đọc theo cách tuyến tính. Lũy thừa ngoài sinh ra là để làm việc ấy: nó biến những quy tắc hai cạnh khó chịu thành những quy tắc tuyến tính nhận một cái nhãn, tức là các phiếm hàm tuyến tính quen thuộc ở Chương 3.
+Vậy chỉ cần đo tấm một lần, viết nhãn, rồi muốn gửi tấm đồng đi đâu cũng được. Mọi quy tắc thay phiên, kể cả những quy tắc chưa ai nghĩ ra, đều đọc được cái nhãn này, và đọc theo cách tuyến tính. Lũy thừa ngoài sinh ra là để làm việc ấy: nó biến những quy tắc hai cạnh khó nhằn thành những quy tắc tuyến tính nhận một cái nhãn, tức là các phiếm hàm tuyến tính quen thuộc ở Chương 3.
 
 Bây giờ cũng có thể yên tâm rằng không ngăn nào thừa. Đồng hồ đo sàn chỉ số $1$ ở loại thứ nhất và số $0$ ở hai loại kia. Vậy loại thứ nhất không thể pha từ hai loại còn lại, và loại nào cũng có một chiếc đồng hồ như thế của riêng mình.
 
 ## Oliver mang đến năm tấm
 
-Buổi chiều, Oliver sang xưởng thợ rồi trở về, tay cắp năm tấm tôn. Tất cả cắt từ tôn phẳng, theo những cạnh nằm trong mặt phẳng, và không tấm nào xiên giống tấm nào. Cậu xin bác gác kho năm ngăn mới.
+Buổi chiều, Oliver sang xưởng thợ rồi trở về, tay cắp năm tấm tôn. Tấm nào cũng dựng từ hai cạnh trong mặt phẳng, và không tấm nào xiên giống tấm nào. Cậu xin bác gác kho năm ngăn mới.
 
 | Tấm | Cạnh đầu | Cạnh sau | Nhãn |
 |---:|---|---|---:|
@@ -87,13 +82,13 @@ Buổi chiều, Oliver sang xưởng thợ rồi trở về, tay cắp năm tấ
 | 4 | $(0,2)$ | $(1,1)$ | −2 |
 | 5 | $(1,2)$ | $(2,4)$ | 0 |
 
-Trong mặt phẳng chỉ có hai cạnh để chọn, mà chọn hai trong hai thì chỉ có một cách. Vậy nhãn của mỗi tấm chỉ là một con số, và cả năm tấm nằm chung một ngăn. Độ xiên mới chưa phải là loại mới. Còn tấm thứ năm thì chẳng phải là tấm, vì cạnh sau của nó gấp đôi cạnh đầu. Bác gác kho nheo mắt ngắm dọc theo nó, nhận ra đó là một sợi dây thép, và dùng luôn để treo mũ.
+Trong mặt phẳng chỉ có hai cạnh để chọn, mà chọn hai trong hai thì chỉ có một cách. Vậy nhãn của mỗi tấm chỉ là một con số, và cả năm tấm nằm chung một ngăn. Tấm thứ năm thì chẳng phải là tấm mà là một sợi dây thép, vì cạnh sau của nó gấp đôi cạnh đầu. Bác gác kho dùng luôn nó để treo mũ.
 
 ![Hình 5. Năm tấm của Oliver, vẽ theo đúng các cạnh. Tấm nào cũng là một bội của viên gạch, nên một ngăn là đủ.](figs/05-vi.svg)
 
-## Cả cái giá
+## Cả cái kệ
 
-Hai cạnh làm thành một tấm, vậy ba cạnh làm thành một chiếc hộp, và bốn cạnh làm thành cả bưu kiện. Với $k$ cạnh, ta viết $\Lambda^kV$, gọi là lũy thừa ngoài bậc $k$, và mỗi cách chọn $k$ cạnh cho một loại. Chọn ba trong bốn cạnh thì có $4$ cách, vì chỉ cần nói cạnh nào ở lại. Chọn cả bốn thì có $1$ cách. Mỗi lần một cạnh thì có $4$ loại. Còn lại là bưu kiện không có cạnh nào, chỉ có $1$ loại. Đó là một con số bình thường.
+Hai cạnh làm thành một tấm, vậy ba cạnh làm thành một chiếc hộp, và bốn cạnh làm thành cả kiện hàng. Với $k$ cạnh, ta viết $\Lambda^kV$, gọi là lũy thừa ngoài bậc $k$, và mỗi cách chọn $k$ cạnh cho một loại. Chọn ba trong bốn cạnh thì có $4$ cách, vì chỉ cần nói cạnh nào ở lại. Chọn cả bốn thì có $1$ cách. Số cách chọn $k$ thứ trong $n$ thứ được viết là $\binom nk$, vậy $\binom42=6$ và $\binom43=4$. Mỗi lần một cạnh thì có $4$ loại. Còn lại là bưu kiện không có cạnh nào, chỉ có $1$ loại. Đó là một con số bình thường.
 
 | Bưu kiện dùng $k$ cạnh | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -101,30 +96,30 @@ Hai cạnh làm thành một tấm, vậy ba cạnh làm thành một chiếc h�
 | lấy từ 3 cạnh | 1 | 3 | 3 | 1 | |
 | lấy từ 4 cạnh | 1 | 4 | 6 | 4 | 1 |
 
-Mỗi số bằng số ngay phía trên nó cộng với số bên trái của số ấy. Hãy lấy số $6$. Nếu cạnh $4$ ở lại thì phải chọn hai trong ba cạnh kia, có $3$ cách. Nếu cạnh $4$ đi cùng thì chỉ cần thêm một cạnh, cũng có $3$ cách. Tổng của một hàng là $2^n$, vì mỗi cạnh trong $n$ cạnh đều được hỏi đúng một lần, đi hay ở. Với bốn cạnh thì tổng là $16$. Khi số cạnh lớn hơn số chiều thì giá hết ngăn. Năm cạnh trong không gian bốn chiều phụ thuộc tuyến tính, nên tích ngoài của chúng bằng $0$, cũng như ba cạnh nằm trên sàn hôm thứ Hai.
+Mỗi số bằng số ngay phía trên nó cộng với số đứng bên trái số phía trên ấy. Hãy lấy số $6$. Nếu cạnh $4$ ở lại thì phải chọn hai trong ba cạnh kia, có $3$ cách. Nếu cạnh $4$ đi cùng thì chỉ cần thêm một cạnh, cũng có $3$ cách. Tổng của một hàng là $2^n$, vì mỗi cạnh trong $n$ cạnh đều được hỏi đúng một lần, đi hay ở. Với bốn cạnh thì tổng là $16$. Khi số cạnh lớn hơn số chiều thì kệ hết ngăn. Năm cạnh trong không gian bốn chiều phụ thuộc tuyến tính, nên tích ngoài của chúng bằng $0$, cũng như ba cạnh nằm trên sàn hôm thứ Hai.
 
-![Hình 6. Cái giá cho chiếc hộp bốn cạnh. Mỗi ngăn ghi số của những cạnh mà nó dùng.](figs/06-vi.svg)
+![Hình 6. Cái kệ cho chiếc hộp bốn cạnh. Mỗi ngăn ghi số của những cạnh mà nó dùng.](figs/06-vi.svg)
 
-Tấm thẻ ghi rằng hộp này gửi cho Số Tám, cỗ máy tám mặt số ở tầng đáy của Xưởng. Chọn hai trong tám cạnh thì có $8\cdot7:2=28$ cách. Vậy một tấm dành cho Số Tám có nhãn gồm $28$ số, và cả cái giá của nó có $256$ ngăn.
+Tấm thẻ ghi rằng hộp này gửi cho Số Tám, cỗ máy tám mặt số, ở dưới chỗ thang máy dừng cuối cùng thêm một đoạn cầu thang nữa. Chọn hai trong tám cạnh thì có $8\cdot7:2=28$ cách. Vậy một tấm dành cho Số Tám có nhãn gồm $28$ số, và cả cái kệ của nó có $256$ ngăn.
 
 ::: {.verse}
-**Cái giá**
+**Cái kệ**
 
-| Kiện không có cạnh: một ô.
-| Bốn ô một cạnh, xếp cho thẳng hàng.
-| Sáu ô cho tấm, xếp ngang.
-| Bốn ô ba cạnh, rồi sang ô cùng.
-| Cạnh nào cũng hỏi: đi không?
-| Hai nhân hai mãi, xếp chồng lên nhau.
-| Cộng vào, mười sáu trước sau,
-| Không ô nào trống, chẳng đâu để thừa.
+| Kiện không cạnh, một ô thôi,
+| Bốn ô một cạnh cùng ngồi kề nhau.
+| Sáu ô cho tấm một màu,
+| Bốn ô ba cạnh, theo sau: ô cùng.
+| Hỏi từng cạnh: có đi chung?
+| Mỗi lần hỏi, số ngăn cùng nhân đôi.
+| Một, hai, bốn, tám, đủ rồi?
+| Hỏi thêm cạnh nữa là mười sáu ngăn.
 :::
 
 ## Con đường đã đi
 
-![Hình 7. Từ một cặp cạnh đến cả cái giá.](figs/07-vi.svg)
+![Hình 7. Từ một cặp cạnh đến cả cái kệ.](figs/07-vi.svg)
 
-Trước bữa tối, bác gác kho đóng xong cái giá. Trong lúc làm, bác không nhìn chiếc hộp lần nào. Bác nhìn bản kê. Khi tấm cuối cùng đã vào ngăn, thang máy trống trơn, bác treo tấm thẻ lên phía trên giá, mặt sau có thêm mấy dòng mới viết.
+Trước bữa tối, bác gác kho đóng xong cái kệ. Trong lúc làm, bác chỉ nhìn bản kê, không nhìn chiếc hộp lần nào. Khi tấm cuối cùng đã vào ngăn, thang máy trống trơn, bác treo tấm thẻ lên phía trên kệ, mặt sau có thêm mấy dòng mới viết.
 
 ::: {.verse}
 **Mặt sau tấm thẻ**
@@ -135,12 +130,12 @@ Trước bữa tối, bác gác kho đóng xong cái giá. Trong lúc làm, bác
 | Sáu loại, đếm xem sao.
 |
 | Chỗ mắt không nhìn tới,
-| Một bản kê tới nơi.
+| Một bản kê đến nơi.
 | Kê xong là biết đủ,
 | Không loại nào đánh rơi.
 :::
 
-Ở dưới cùng của giá là ngăn $1234$, chỉ chứa được đúng một loại. Lúc ra về, Oliver còn vỗ vỗ lên đó. Thứ Tư, hai bạn sẽ đếm những thứ ra khỏi cỗ máy ép lớn ở gian bên cạnh. Máy ép có thể kéo giãn một tấm, lật nó lại, làm nó to ra. Nhưng với một thứ chỉ có đúng một loại, máy làm được gì?
+Ở cuối kệ là ngăn $1234$, chỉ chứa được đúng một loại. Lúc ra về, Oliver còn vỗ vỗ lên đó. Thứ Tư, hai bạn sẽ đếm những thứ ra khỏi cỗ máy ép lớn ở gian bên cạnh. Máy ép có thể kéo giãn một tấm, lật mặt nó, ép cho nó to ra. Nhưng với một thứ chỉ có đúng một loại, máy làm được gì?
 
 ## Bí mật toán học
 
@@ -152,7 +147,7 @@ Trước bữa tối, bác gác kho đóng xong cái giá. Trong lúc làm, bác
 >
 > **Tọa độ:** tọa độ của $v_1\wedge\cdots\wedge v_k$ ứng với một cách chọn $k$ cột là định thức của các cột ấy trong ma trận có các hàng $v_1,\ldots,v_k$.
 
-Những điều này đúng trên mọi trường, với số chiều $n$ hữu hạn. Các số $\binom nk$ cộng lại bằng $2^n$. Nhưng có thật là tồn tại một không gian như thế không? Ta có thể lấy ngay các danh sách tọa độ làm vector của nó. Cách này dùng được, nhưng phải có một cơ sở. Cũng có cách dựng không cần cơ sở, bằng một không gian thương (Chương 2) của lũy thừa tensor ở Chương 11: mọi tensor có hai chỗ bằng nhau đều được coi là bằng $0$.
+Những điều này đúng trên mọi trường, với số chiều $n$ hữu hạn. Các số $\binom nk$ cộng lại bằng $2^n$. Nhưng có thật là tồn tại một không gian như thế không? Ta có thể lấy ngay các danh sách tọa độ làm vector của nó. Cách này dùng được, nhưng phải có một cơ sở. Cũng có cách dựng không cần cơ sở, bằng một không gian thương (Chương 2) của lũy thừa tensor ở Chương 11. Ở đó, mỗi tích $v_1\otimes\cdots\otimes v_k$ có hai vector bằng nhau được coi là bằng $0$, và mọi tổng của những tích như thế cũng vậy.
 
 ## Sổ tay của Alice
 
@@ -160,16 +155,16 @@ Những điều này đúng trên mọi trường, với số chiều $n$ hữu 
 |---|---|---|
 | $\binom42=6$ loại | Sáu đường nối bốn chấm | Đếm các tấm mà không ai vẽ được |
 | $u\wedge v$ | Một tấm chếch và cái nhãn 1, 3, 6 | Viết một tấm thành pha trộn của các loại |
-| Tọa độ | Ba cái bóng trong góc phòng | Tính nhãn bằng những định thức nhỏ |
-| Lũy thừa ngoài | Cái giá, mỗi loại một ngăn | Cộng các tấm như cộng vector |
+| Tọa độ | Ba cái bóng trong góc phòng | Tính nhãn bằng những định thức con |
+| Lũy thừa ngoài | Cái kệ, mỗi loại một ngăn | Cộng các tấm như cộng vector |
 | Một nhãn, mọi đồng hồ | Tấm thẻ mà đồng hồ nào cũng đọc được | Biến quy tắc thay phiên thành tuyến tính |
-| $1,4,6,4,1$ | Cả cái giá | Biết ngay mọi cỡ bưu kiện |
+| $1,4,6,4,1$ | Cả cái kệ | Biết ngay mọi cỡ kiện hàng |
 
 ## Thử nghĩ xem
 
 1. Từ năm cạnh có thể làm ra bao nhiêu loại hộp, mỗi hộp dùng ba cạnh? Có cần viết hết ra không?
 2. Tấm có hai cạnh $(1,2,0)$ và $(1,3,3)$ mang nhãn gì? Vì sao chưa tính đã biết?
-3. Trong không gian ba chiều, trên giá có bao nhiêu loại một cạnh thì có bấy nhiêu loại tấm. Trong không gian $4$ chiều có còn như vậy không? Muốn như vậy thì phải có điều gì?
+3. Trong không gian ba chiều, trên kệ có bao nhiêu loại một cạnh thì có bấy nhiêu loại tấm. Trong không gian $4$ chiều có còn như vậy không? Muốn như vậy thì phải có điều gì?
 
 ::: {.answers}
 **Lời giải.** 1. $10$. Chọn ba cạnh tức là chỉ ra hai cạnh ở lại, mà chọn hai trong năm thì có $5\cdot4:2=10$ cách. 2. Vẫn là $1,3,6$. Cạnh sau là $v+u$, mà $u\wedge(v+u)=u\wedge v+u\wedge u=u\wedge v$. 3. Trong không gian $4$ chiều có $4$ loại một cạnh và $6$ loại tấm. Hai số $n$ và $\frac{n(n-1)}2$ chỉ bằng nhau khi $n=3$ (hoặc $n=0$). Vậy chỉ trong không gian ba chiều người ta mới có thể lẫn một tấm với một mũi tên.
