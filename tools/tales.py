@@ -329,13 +329,26 @@ PARTS = {
         "en": ("The road so far", "The mathematical secret", "Alice's notebook", "Think about it", "History notes"),
         "vi": ("Con đường đã đi", "Bí mật toán học", "Sổ tay của Alice", "Thử nghĩ xem", "Ghi chú lịch sử"),
     },
+    # the tales of S1 to S8, for a child and an adult who reads aloud: docs/young.md
+    "young": {
+        "en": ("Now you", "The mathematical secret", "Think about it", "For the grown-up", "History notes"),
+        "vi": ("Đến lượt em", "Bí mật toán học", "Thử nghĩ xem", "Dành cho người lớn", "Ghi chú lịch sử"),
+    },
     "workshop": {
         "en": ("The laboratory", "Puzzles", "The notebook of the chapter", "The next door"),
         "vi": ("Phòng thí nghiệm", "Câu đố", "Sổ tay của cả chương", "Cánh cửa tiếp theo"),
     },
 }
 OLD_BLOCKS = ("riddle", "sofar", "links", "card")
+PICTURES = {"tale": (6, 12), "young": (4, 9)}
+TABLES = {"tale": 2, "young": 0}
+STORY = {"young": 900}  # the most words of a story that is read aloud
 SPEECH = 8  # the most pieces of speech in a story: a story describes and shows, and talks little
+
+
+def page_kind(tale):
+    """Which fixed parts the page has."""
+    return "workshop" if tale.workshop else "young" if tale.chapter.volume.level == "elementary" else "tale"
 
 
 def blocks(body, name):
@@ -361,7 +374,8 @@ def shape(body):
 def check_form2(tale, lang, body, faults):
     """The parts of a tale or a workshop as docs/writing.md describes them."""
     path = tale.source(lang)
-    heads = PARTS["workshop" if tale.workshop else "tale"][lang]
+    sort = page_kind(tale)
+    heads = PARTS[sort][lang]
 
     def fault(text):
         faults.add(path, 1, text)
@@ -389,11 +403,15 @@ def check_form2(tale, lang, body, faults):
             fault("a block 'play' is missing")
         return
     before, history = body.split(f"\n## {heads[1]}\n")[0], body.split(f"\n## {heads[-1]}\n")[1]
-    if not 6 <= len(pictures) <= 12:
-        fault(f"{len(pictures)} pictures: a tale has 6 to 12")
-    if (tables := shape(before)["tables"]) < 2:
-        fault(f"{tables} tables before the mathematical secret: a tale has two or more")
+    least, most = PICTURES[sort]
+    if not least <= len(pictures) <= most:
+        fault(f"{len(pictures)} pictures: a tale has {least} to {most}")
+    if (tables := shape(before)["tables"]) < TABLES[sort]:
+        fault(f"{tables} tables before the mathematical secret: a tale has {TABLES[sort]} or more")
     story = "\n".join(line for line in before.split("\n") if not line.startswith("|"))
+    words = len(re.sub(r"!\[[^\]]*\]\([^)]*\)", "", body.split(f"\n## {heads[0]}\n")[0]).split())
+    if words > STORY.get(sort, words) * (1.4 if lang == "vi" else 1):  # a Vietnamese word of two syllables counts twice
+        fault(f"{words} words of story: {STORY[sort]} are the most for a child who listens")
     speech = [q for q in re.findall(r'["\u201c]([^"\u201c\u201d\n]+)["\u201d]', story) if len(q.split()) >= 4]
     if len(speech) > SPEECH:
         fault(f"{len(speech)} pieces of speech, and {SPEECH} are the most: tell it, or show it in a picture or a table")
@@ -477,7 +495,8 @@ def check_tale(tale, level, first, faults):
         for svg in tale.path.glob("figs/*.svg"):
             if f"figs/{svg.name}" not in seen:
                 faults.add(svg, 1, "no tale uses this picture")
-    for name in ("figs.py",) + (() if level == "elementary" else ("sums.py",)):
+    counts_only = tale.chapter.volume.code in ("S1", "S2")  # there the numbers are counts, and figs.py checks them
+    for name in ("figs.py",) + (() if counts_only or form == 1 else ("sums.py",)):
         if not (tale.path / name).exists():
             faults.add(tale.path / name, 1, "the file is missing")
 
@@ -614,7 +633,8 @@ def place(tale, lang):
 
 
 # The names of the parts in the style files, in the order of PARTS.
-PART_CLASSES = {"tale": ("road", "secret", "notebook", "think", "history"), "workshop": ("laboratory", "puzzles", "notebook", "door")}
+PART_CLASSES = {"tale": ("road", "secret", "notebook", "think", "history"), "young": ("turn", "secret", "think", "grownup", "history"),
+                "workshop": ("laboratory", "puzzles", "notebook", "door")}
 SOURCE = re.compile(r"^\*((?:Sources?|Nguồn)\b[^\n]*)\*$", re.M)
 ANSWERS = re.compile(r"^(::: \{\.answers\}\n)(\*\*[^*\n]+?)\.?\*\*\s+(1\. [^\n]+)(?=\n)", re.M)
 
@@ -638,8 +658,8 @@ def dress(tale, lang):
         return body
     if quote := meta.get("quote"):
         body = f"::: {{.motto}}\n{quote}\n\n{meta.get('by', '')}\n:::\n\n{body.lstrip()}"
-    kind = "workshop" if tale.workshop else "tale"
-    names = dict(zip(PARTS[kind][lang], PART_CLASSES[kind], strict=True))
+    sort = page_kind(tale)
+    names = dict(zip(PARTS[sort][lang], PART_CLASSES[sort], strict=True))
     out, opened = [], False
     for piece in re.split(r"^(?=## )", body, flags=re.M):
         name = names.get(piece.split("\n", 1)[0][3:].strip())
