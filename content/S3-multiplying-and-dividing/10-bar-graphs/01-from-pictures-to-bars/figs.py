@@ -71,11 +71,11 @@ def draw(lang, t, num):
 
     s = Sheet(700, 560)
     cloth(s, '#e9dfc8')
-    b = board(s, 270, 510, 1, 7, gap=46, width=46, between=94, size=22)
+    b = board(s, 250, 486, 1, 8, gap=44, width=44, between=94, names=[t['ducks']], size=22)
     assert squares_with_air(b, 1, LAID['ducks'], 2, D.DUCKS) == 7
-    x, y = b.at(1, 7)
-    s.add(D.finger(x, y, -90, 1.15), kit.arrow(x + 190, y + 40, x + 190, y + 150, '#c2410c', 7, 26))
-    s.save('05', lang, 'Two squares already lie close together, and the hand pushes the other three down')
+    x, y = b.at(1, 3.5)             # the third square is the next one, and the finger lies on it
+    s.add(D.finger(x + 6, y, 0, 1.25), kit.arrow(x + 190, y - 120, x + 190, y - 50, '#c2410c', 7, 26))
+    s.save('05', lang, 'Two squares already lie close together, and a finger pushes the third one down')
 
     s = Sheet(700, 480)
     cloth(s, '#dfe8d6')
@@ -91,7 +91,7 @@ def draw(lang, t, num):
     b.bar(2, 5, '#8fa4ae', each=1)
     s.add(*[D.cup(400 + 100 * i, 150, 1.35) for i in range(3)])
     s.add(*[D.spoon(372 + 50 * i, 270, 1.25) for i in range(6)])
-    s.rect(440, 380, 42, 42, '#8fa4ae', INK, 2)
+    s.rect(440, 380, 42, 42, '#ffffff', INK, 2)         # white: its colour must not tell where it belongs
     s.save('07', lang, 'Three cups and six spoons lie on the table; on the paper are 3 squares and 5 squares, and one square lies free')
 
 
