@@ -1,249 +1,168 @@
 ---
 title: The Highest Sheep
+form: 2
+quote: "I have been the highest sheep three times. Each time it lasted until I looked uphill."
+by: "A sheep with no bell"
 ---
 
-::: sofar
-**The story so far.** The goat has eaten the salt, and nothing calls the flock any more. The meadow is round, with a fence three lengths away from the post, and in the lease of Edmund it says *less than* three. One sheep of forty has been found. The others are on their way up through the fog, with all their bells, because sheep sleep at the highest place.
+By noon the golden bell had hung round five different necks, and the sixth sheep was already clearing her throat. The bell was a prize from the village, and the rule on the card had two sentences. "Find the highest place in the meadow. The bell goes to the sheep that stands on it." The shepherd had promised to hand it over before soup.
+
+The meadow is round, with its middle post at $(0,0)$ and its fence at a distance of $100$ steps, and it is not level. It rises towards the north-east, where the goat has her post on the fence at $(60,\ 80)$. At the place $x$ steps to the east and $y$ steps to the north the ground has the height
+
+$$h(x,y)=\frac{0.6x+0.8y}{10}$$
+
+So the middle post stands at the height $0$, and places lower than it have a minus sign. The shepherd went up towards the goat, from sheep to sheep.
+
+| Sheep | Her place | Height |
+|---:|---|---:|
+| 1 | $(30,\ 40)$ | 5 |
+| 2 | $(40,\ 53.3)$ | 6.67 |
+| 3 | $(45,\ 60)$ | 7.5 |
+| 4 | $(48,\ 64)$ | 8 |
+| 9 | $(54,\ 72)$ | 9 |
+| 17 | $(56.7,\ 75.6)$ | 9.44 |
+
+Each time he had just tied the bell, somebody bleated from farther up. Sheep $k$ stands at the height $10-\frac{10}{k+1}$. Sheep $17$ is the last one, and she stands higher than all the others. But the rule asks for the highest place, and above her there is still grass. The herd could be larger, and each new sheep would stand a little higher than the one before, but none would reach $10$. For by the old custom the meadow was counted without its fence.
+
+![Figure 1. A cut through the upper part of the meadow, up to the post of the goat. Without the fence each sheep has room for another one above her.](figs/01-en.svg)
+
+## The fence decides
+
+Is there no highest place at all? In this meadow there is none. By tale 2.1 each place in it has a circle that lies inside the meadow, so from each place one can still take a small step uphill.
+
+The shepherd thought of his feet. "From today the fence belongs to the meadow," he said. Then the search was over in a moment. Nobody in the meadow can be higher than one tenth of her distance to the middle post. This is so because $0.6x+0.8y$ is the dot product of $(x,y)$ with the arrow $(0.6,\ 0.8)$, which has the length $1$, and by Chapter 1 such a product is never larger than the length of $(x,y)$. The distance is at most $100$, so the height is at most $10$. And at $(60,\ 80)$ it is $\frac{36+64}{10}=10$.
+
+On this post sat the goat. She had been there since breakfast.
+
+If $f$ is a function on a set $K$ and $q$ is a point in $K$ with $f(x)\le f(q)$ for all $x$ in $K$, then $f(q)$ is the **largest value** of $f$ on $K$. For the smallest value the sign is turned round. The largest value must be reached at some point. A number that the heights only come near to, as the sheep came near to $10$, is no largest value.
+
+![Figure 2. The round meadow from above with its contour lines. With the fence, the highest place is the post of the goat, and the lowest is the place across from it.](figs/02-en.svg)
+
+::: {.verse}
+**The Golden Bell**
+
+| The first sheep wore it on the hill,
+|     The second wore it, too.
+| The third one stood up higher still
+|     And had a better view.
+|
+| The fourth was tall, the fifth was tall,
+|     The ninth was on her toes.
+| The goat sat up above them all
+|     And softly scratched her nose.
 :::
 
-"Then it's easy," said Alice.
+## Three meadows without a winner
 
-It was the first time on this Monday that somebody had said so, and the old ewe looked at her with pity.
+Oliver wanted to know whether one fence is always enough. Alice said, "Let us try to spoil the contest." It took them an hour, and they found three ways.
 
-"If they all want to go to the highest place," said Alice, "we go there first. Then we sit down and wait, and they come to us. All thirty-nine." She already had the big map on her knees. "And I know where it is. There's a hill in the meadow. A hundred and twelve metres from here. It's got a proper top, look. It goes down on all sides."
+| The meadow | What is wrong | The heights | The highest place |
+|---|---|---|---|
+| The slope without its fence | It is not closed | They come near to 10 | None |
+| A strip that begins at $x=0$ and runs to the east without end, with the height $\frac{x}{1+x}$ | It is not bounded | 1/2, 2/3, 3/4, 4/5, ... | None, for they stay below 1 |
+| A round hill with its fence, with the height 10 minus one tenth of the distance, and a hole of depth 10 just at the top | The height jumps | They come near to 10 | None, for the top is missing |
+| The slope with its fence | Nothing | From -10 to 10 | The goat's post |
 
-"Is that the highest?" the professor asked the herder.
+![Figure 3. Three ways to lose the highest place: a missing fence, a strip without end, and a hole just at the top.](figs/03-en.svg)
 
-"No idea," said the herder. "I've never been a sheep. *They* know it."
+In the first meadow a sequence of sheep leaves through the missing fence, and in the second it leaves towards the east. A set in which this cannot happen was called **compact** in tale 2.3: each sequence in it has a subsequence with a limit in the set. In $\mathbb R^n$ the compact sets are exactly those that are closed and bounded. The third meadow is compact, but its height is not **continuous**. Near the top the heights are close to $10$, and at the top the height is $0$.
 
-## On top of the hill
+If nothing of all this is wrong, there is always a highest place. A continuous function on a compact set that is not empty has a largest value and a smallest value. This is the **extreme value theorem**, and many books name it after Weierstrass.
 
-They walked up along a rope. The professor had a little glass tube with a bubble in his waistcoat, and the herder had her crook with the notches, and with these two things one can measure a slope step by step. The top lay twenty-one metres above the post. Alice walked around it once. In each direction it went down.
+## Why there must be a highest place
 
-"Here," she said, and she sat down on it.
+The reason is the crowd of tale 2.3. Let $K$ be a compact meadow with a continuous height $f$.
 
-It worked at once. A bell came up through the fog, and under the bell was a sheep. It stopped before Alice and looked at her for a while, politely, as one looks at somebody who has sat down on the stairs. Then it walked around her and went down again on the other side.
+First, could the heights grow beyond every number? Then there would be a place in $K$ higher than $1$, one higher than $2$, one higher than $3$, and so on. Put a sheep on each. By tale 2.3 some endless part of this herd crowds towards a place $q$ in $K$. Since the ground is continuous, the heights of these sheep go to the height of $q$, which is one fixed number. But they also grow beyond every number. Both cannot be true, so there is a ceiling.
 
-"That's the wrong way!" called Alice.
+There are many ceilings. If $12$ is one, then so is $13$. Let $M$ be the lowest of them, which is also called the **supremum**. There is such a lowest ceiling because the line of numbers has no gap between the heights and their ceilings. This is the completeness of N1. Nobody stands higher than $M$. Is there anybody at $M$?
 
-The next one came. It did the same. Then came three together. By half past three thirty-one sheep had walked past her, and not a single one had lain down. All of them went down on the north side, and there, a good way off, the bells went up again.
+The number $M-\frac1k$ is lower than $M$, so it is no ceiling. Hence for each $k$ there is a place $x_k$ in $K$ with
 
-"They don't find it," said Alice.
+$$M-\frac1k<f(x_k)\le M$$
 
-"Or they don't look for it here," said Oliver.
+Again put a sheep on each, and again some of them crowd towards a place $q$ in $K$. Their heights go to $M$, because they are squeezed between $M-\frac1k$ and $M$. Their heights also go to $f(q)$, because the ground is continuous. So $f(q)=M$, and $q$ is a highest place. For the lowest place, use the same words with the ground turned upside down.
 
-"But there's nothing higher *around* here!"
+![Figure 4. Each sheep stands in a thinner strip below the ceiling M. Some of them crowd towards a place q of the meadow, and the height of q is M.](figs/04-en.svg)
 
-"Around here, no," said Oliver. "How far around did you look?"
+We needed a compact $K$ to get the place $q$ in $K$, and a continuous $f$ to know its height. The proof does not tell where $q$ is. There may also be several highest places, and on a level meadow each place is one. Chapter 7 shows how to find them.
 
-Alice opened her mouth. She thought of the round thing she had walked. It had been about as large as a kitchen.
+The theorem is useful all the same. In Chapter 1 the size $\lVert T\rVert$ of a linear map was its greatest stretch for arrows of length $1$. The tips of these arrows form a circle, which is closed and bounded, and the stretched length is continuous. So some arrow has the greatest stretch. For the cloth with $T(x,y)=(x+y,\ y)$ this stretch is about $1.618$.
 
-![Figure 1. The meadow with lines of equal height. The hill has a top, but the yellow strip at the fence is higher than the top.](figs/5-map.svg)
+![Figure 5. The arrows of length 1 and what the cloth makes of them. By the theorem one of them has the greatest stretch.](figs/05-en.svg)
 
-## A chair with a guarantee
+## One table for all places
 
-They followed the bells to the north. First it went down seven metres, and then it went up and did not stop going up. After three hundred paces a sign came out of the fog, and beside it stood a folding chair, and beside the chair stood Edmund.
+After soup the shepherd came back to his table. In tale 2.4 he had named a bound for the difference of the heights under it, and the answer was a circle round one post. But he likes to eat in different places, and he owns one table. Is there one circle that is small enough everywhere?
 
-*THE HIGHEST PLACE OF THE MEADOW. Sitting 2, standing 1. Should anybody be higher, you get your money back. Edmund & Sons, Summit Branch.*
+If each demand can be answered with one radius that is good for all places at once, the function is called **uniformly continuous**. For a continuous function the radius may be a different one at each place.
 
-"One sitting, please," said the professor, because his feet were wet. He paid and sat down. He was allowed to be the highest for about half a minute. Then a sheep pushed past him on the left, went one step further up and stood there.
+Take the ground with the height $\frac{xy}{100}$. In the round meadow with its fence, a move of $s$ steps from $(x,y)$ to $(x',y')$ changes each of the two numbers by at most $s$, and neither is larger than $100$. The product changes in two stages, first $y$ and then $x$:
 
-"She's higher," said the professor.
+$$x'y'-xy\;=\;(x'-x)\,y'+x\,(y'-y)$$
 
-Edmund gave him back his two. He did it like a man who has had practice. "The seventh time," he said. "Since three o'clock. I've moved the chair six times." He folded it up, carried it past the sheep and put it down again. Another sheep went past the chair.
+Each of the two parts is at most $100s$ in size. So the height changes by at most $\frac{100s+100s}{100}=2s$. If the shepherd demands a change of less than one step, the radius $\frac12$ will do from fence to fence. Now let the same ground go on without end, and go far to the east:
 
-Now they saw it. There was a pushing in the fog all along the fence. Nobody lay down. Each sheep stood for a moment, looked up, found a place that was higher by a hand's width, and went there. Then the one behind her was lower than before, and she went too. It rang and rang.
+| The table at | Move to the north | Height before | Height after |
+|---|---:|---:|---:|
+| $(100,\ 0)$ | 1 | 0 | 1 |
+| $(1000,\ 0)$ | 1/10 | 0 | 1 |
+| $(10\,000,\ 0)$ | 1/100 | 0 | 1 |
 
-"What have they got?" asked Alice. "They're nearly at the wire. They could just lie down."
+Each place still has its own circle, but the circles shrink towards $0$, and no table is good for all. This cannot happen in a compact meadow. There a continuous function is always uniformly continuous, and this is the theorem of **Heine and Cantor**.
 
-"Tired they are," said the herder. "And they can't. As long as there's a higher place, they can't. They're like that." She bent down to the nearest one. "Forgive me for saying it, my dear. But you are."
+Suppose it were false for some demand $\varepsilon$. Then no radius is good, and the radius $\frac1k$ is not good either. So for each $k$ there are two sheep less than $\frac1k$ apart whose heights differ by $\varepsilon$ or more. Call one sheep of each pair the first and the other the second. By tale 2.3 endlessly many of the first sheep crowd towards a place $a$ in the meadow. The second sheep of these pairs come to $a$ too, since each is less than $\frac1k$ away from her partner. At $a$ the ground is continuous, so the heights of both go to $f(a)$, and their difference goes to $0$. But it is always $\varepsilon$ or more, and this is a contradiction.
 
-It was twenty minutes past four. At dark each one had to be in the fold, and a flock that is climbing over itself cannot be counted and cannot be led.
+![Figure 6. On the left one circle size is good for the whole meadow. On the right the meadow has no end, and for the same demand the circles shrink to about 1, 1/10 and 1/100 of a step. The circles are drawn too large for the meadows.](figs/06-en.svg)
 
-Alice measured the way to the north with the tube and the crook, from the last hundred metres on. Then she wrote the numbers down.
+![Figure 7. The sheep of each pair stand closer together than those of the pair before, and the pairs crowd towards a. Their two heights must then have the same limit. Blue dots are the first sheep, black dots the second.](figs/07-en.svg)
 
-| From the post | Above the post |
-|---|---|
-| 2 lengths | 16.10 m |
-| 2.9 lengths | 23.48 m |
-| 2.99 lengths | 24.25 m |
-| 2.999 lengths | 24.32 m |
+A linear map $T$ needs no fence for this, because a move of $s$ steps changes $T(x)$ by at most $\lVert T\rVert s$ everywhere. In Chapter 10 the theorem will measure the earth in a hill: one cuts the ground into small squares, and one size of square is good for the whole.
 
-"It goes up, right to the end," she said.
+## The road so far
 
-Which place is the highest one of the meadow? And what would you do, so that forty sheep can lie down?
+![Figure 8. From the prize to the two theorems.](figs/08-en.svg)
 
-## Two words
+With the fence, the goat sat on the highest place, but the card said "sheep", and so the bell went to nobody. When the shepherd looked for it, it was gone, and the goat was chewing something that rang.
 
-Oliver was not looking at the numbers. He was looking at a blade of grass by the wire, and he remembered how Alice had lain there in the morning with the peg.
-
-"It's the last blade again," he said.
-
-"I don't want a peg again," said Alice.
-
-"You looked for the last one, and there wasn't one. They're looking for the highest one. And here the highest one would be the last." He pointed with his boot. "Wherever a sheep stands, there's a place halfway from her to the wire. It's still less than three. And it's higher. So she goes there. And then there's halfway again."
-
-"So where *is* the highest place of the meadow?" asked the professor. He asked it with one eye on Edmund's sign.
-
-"Nowhere," said Oliver. "There isn't one. It isn't that they don't find it."
-
-It was quiet for a moment, except for the bells.
-
-"But there it is!" said Alice. She laid her finger on the wire. "Twenty-four metres and thirty-three centimetres. I can touch it!"
-
-"You can," said Oliver. "It just isn't *meadow*. It says so in the lease."
-
-They all turned to Edmund. Edmund held his sign in front of his stomach. One could see that he was calculating how much a guarantee costs if it goes on until midsummer.
-
-"What if the wire were part of it?" said Oliver. "*At most* three. Instead of *less than* three."
-
-"That costs extra," said Edmund, from habit. Then he took back the *extra* with a small movement of his hand. "And who tells me that there *is* a highest place then? Perhaps they go on like this, and I've given away a fence."
-
-It was a good question. One could not see even a tenth of the wire. Oliver sat down on the free chair, and nobody asked him to pay.
-
-"Suppose they go on," he said. "Always one place higher than the one before. That makes an endless row of places, and each one's in the meadow. Then it's like the holes in the cheese. They have to crowd somewhere."
-
-"In the meadow or at the wire," said Alice.
-
-"And now the wire's *in* it. So the place where they crowd belongs to the meadow, whatever happens. That's the rind." He was speaking faster now. "And then the snow. The heights go up and up, and right beside this place they're almost as high as they can get. Then the place itself can't suddenly be lower. The ground doesn't jump here. So it's as high as all of them together. And there's nothing above it."
-
-"You don't know where it is, though," said Edmund.
-
-"No," said Oliver. "But it's *there*. They'll find it. They're good at that."
-
-![Figure 2. The same slope under two leases. Under the first one there is always a higher place. Under the second one somebody can stand on the highest.](figs/5-lease.svg)
-
-Edmund looked at his chair. He took out his pencil, crossed out two words and wrote two others above them. He blew on the paper as if it were ink.
-
-*The meadow is every place that is at most three lengths from the post. The fence is included.*
-
-"Read it to them," said Oliver.
-
-The herder took the lease. She did not shout. She cleared her throat, held the paper far away from herself and read it out to the flock, slowly and with all the commas, as one reads a letter from an uncle. At the word *included* some of them lifted their heads.
-
-## Forty
-
-The first bell stopped after a minute.
-
-A sheep was lying at the wire with her back against a post. She was chewing. The next one looked up, and there was nothing to go up to. She lay down next to the first one. Then the third lay down. It went along the fence to the left and to the right, bell after bell, like lamps that somebody puts out in a long corridor.
-
-And right in the middle, six metres to the west of the north, there was a gap. Nobody lay there. They had left it free.
-
-They heard one last bell, slow and thick. It came half of the way and stopped. It came half of the rest and stopped. The old ewe had set out from the post when all the others did, and she had had to think a lot. Now she came out of the fog, passed the professor, passed the chair, thought it over once more, and put her nose on the wire. She sniffed at it. It was meadow.
-
-She let herself down with a sigh. Nobody was higher. Then it was quiet on the whole mountain.
-
-![Figure 3. Forty sheep lie at the fence, and it is quiet. The old ewe has the highest place. Who stands on the chair does not count.](figs/5-row.svg)
-
-"Shh," said the herder, though nobody had said anything. She walked along the row with her crook and touched each one on the back, and her lips moved. When she came back out of the fog, she had taken off her hat.
-
-"Forty," she said. She said it not to them, but to the old ewe.
-
-There was one more bell, exactly one. The goat was standing on the folding chair, forty-five centimetres above everybody.
-
-"She isn't on the meadow," said Edmund. "She's on the chair. The chair is mine."
-
-"She doesn't count," said the herder. "She doesn't want to."
-
-"And Euclid?" asked Alice. He was sitting on the fence post above the old ewe, still one head higher than the goat, and he was washing himself. But he had not come for the height.
-
-"By the way," said the herder, and she turned to Edmund. "*The fence is included*. And what hangs on it too?" She looked at the sack over his shoulder. By now it was full enough for a pillow. For two, in fact.
-
-"From now on," said Edmund. "Not backwards."
-
-"It says *is*," said the herder. "It doesn't say from when."
-
-Edmund read the paper again. He had written it himself. Then he took the sack from his shoulder, slowly, as one takes leave of a relative.
-
-::: {.play #one-step-higher}
-![](figs/play-still.svg)
-
-**One step higher.** You are a sheep and look for the highest place. Choose how far you go to the east and to the north. If there is a higher place, another sheep will stand on it. There are three meadows, and each has its own lease. In one of them there is no highest place, and you have to say so. On paper, write down a number less than 3, as large as you can. Then somebody else writes a larger one that is also less than 3. Now play it with *at most*.
-:::
+Two sheep had missed the whole contest. One lay far in the west of the meadow and one far in the east, and for three days each had been calling for the other. Between them grew the thistles. Can they meet?
 
 ## The mathematical secret
 
-A set is **compact** if it is closed and bounded, and then each endless row of its places crowds somewhere in it. That was the cheese with the rind. The meadow in the old lease is bounded, but it is not closed. With *at most* it becomes the closed ball, and this one is compact.
+> **Extreme value theorem:** if $K\subseteq\mathbb R^n$ is compact and not empty and $f:K\to\mathbb R$ is continuous, then there are points $p$ and $q$ in $K$ with $f(p)\le f(x)\le f(q)$ for all $x$ in $K$.
+>
+> **Uniformly continuous:** for each $\varepsilon>0$ there is a $\delta>0$, the same for all points, such that $\lvert f(x)-f(y)\rvert<\varepsilon$ for all $x$ and $y$ in the set with $\lVert x-y\rVert<\delta$.
+>
+> **Heine and Cantor:** a continuous function on a compact set is uniformly continuous.
 
-The **extreme value theorem** says: if $K$ is compact and not empty, and $f$ is continuous on $K$, then there is a place $q$ in $K$ with
+How to read the signs: $f:K\to\mathbb R$ means that $f$ gives one real number for each point of $K$. The letters $p$ and $q$ are points, and $f(p)$ and $f(q)$ are the smallest and the largest value. In the second box $\delta$ may depend on $\varepsilon$, but not on $x$ and $y$.
 
-$$f(x)\le f(q)\quad\text{for all }x\text{ in }K$$
+## Alice's notebook
 
-There is also a lowest place. The proof is the one of Oliver. One takes places whose heights come as near as one likes to the upper bound of all heights. By the way, for this one must first know that there is an upper bound. If there were none, one could take places with the heights 1, 2, 3 and so on, and these too would have to crowd somewhere, and there the height would not be a number any more. The places crowd at a $q$, and $q$ belongs to $K$. The height is continuous, so $f(q)$ is this upper bound.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Largest value | The goat on her post | It must be reached at some place |
+| Closed, bounded, continuous | The three spoiled meadows | Check all three before you look for the highest place |
+| The proof by a crowd | Sheep in thinner and thinner strips below the ceiling | Know that a highest place exists, not where |
+| Greatest stretch | One arrow on the circle | The size of a linear map is reached by an arrow |
+| Uniformly continuous | One table for the whole meadow | Cut a ground into equal small squares |
 
-The theorem says *that* there is a highest place. It does not say where. And it does not say that without a rind there is none. If the hill had been higher than the fence, the sheep could have slept under the old lease too.
+## Think about it
 
-A second thing comes with the rind for nothing. On a compact set each continuous function is **uniformly continuous**: one length of step is good for the whole set. On our meadow a sheep that walks 28 centimetres gets less than ten centimetres higher or lower, wherever she starts and in whichever direction she walks.
+1. Has $x^2+y^2$ a largest value on the square with $0\le x\le1$ and $0\le y\le1$? And on the same square without its four sides?
+2. Let $A$ be a closed set that is not empty, and let the goat sit outside it. Why is there a place of $A$ that is nearest to her, even if $A$ has no end?
+3. The height $\dfrac1{x^2+y^2}$ on the disc of radius $1$ without its middle is continuous. Is it uniformly continuous?
 
-## Try it at home: the highest crumb
-
-Take a soup plate, turn it upside down, and lay a small ball or a pea on it at different places. It rolls to the edge and falls off. Now turn the plate around. The pea rolls to the middle, and there it stays.
-
-For the pea the deepest place is what the highest place is for a sheep. On the first plate the pea would have its deepest place at the edge, but the edge does not hold it. Stick a ring of clay around the edge. What has changed, the slope or the lease?
-
-## Puzzles
-
-1. On a square with the corners $(0,0)$, $(1,0)$, $(0,1)$ and $(1,1)$, the height is $x^2+y^2$. Where is the highest place if the edge belongs to the square? And if it does not?
-2. A strip of meadow begins at the gate and has no end to the east. After $x$ lengths its height is $\frac{x}{1+x}$. The fence belongs to it, wherever there is one. Is there a highest place?
-3. Edmund wants to sell a lease under which there is no highest and no lowest place, though the meadow is bounded and has its whole edge. What must he do with the ground?
-
-::: answers
-**1.** With the edge it is the corner $(1,1)$ with the height 2. Without the edge there is none, because from each place one can go a bit nearer to this corner. **2.** No. The heights are $\frac12,\frac23,\frac34$ and so on. They come near to 1 and never reach it. This set is closed but not bounded, and the row runs away. **3.** He must break it, so that the height jumps. For example, let the ground be as high as the old one, but dig a pit exactly at the highest place and pile up a heap exactly at the lowest one. As long as the ground is continuous, there is always a highest and a lowest place.
+::: {.answers}
+**Answers.** 1. With its sides the square is compact, and the largest value is $2$, at the corner $(1,1)$. Without its sides there is none: the values come as near to $2$ as you like and never reach it. 2. Take any place $b$ of $A$. Only places in the closed disc round the goat that has $b$ on its edge can be nearer. This part of $A$ is closed and bounded, so the distance, which is continuous, has a smallest value on it. 3. No. On a straight way to the middle, at the distances $\frac1k$ and $\frac1{k+1}$, the heights are $k^2$ and $(k+1)^2$. They differ by $2k+1$, although the places come as near to each other as you like.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real sheep do like to sleep high up, as you can read on the second card. But they do not compare hands' widths, and they do not listen to leases. One millimetre before a real wire a sheep lies down, because she is wider than a millimetre.
+**Where a state is highest.** The highest place of the American state of Connecticut is not a summit. The Geological Survey of the United States names it as Mount Frissel, on the south slope at the state line, 2,380 feet or about 725 m high. The mountain goes on rising, but its top lies in the next state. In Delaware, too, the highest place lies on the state line, on a road, at 448 feet or about 137 m. Who leaves out the line of the border, as the village left out the fence, finds no highest place on such a slope.
 
-And forty sheep cannot all have the highest place. Only one has it, and the others lie a little lower. In the tale it is enough for them that it exists. We do not know if this is enough for sheep.
+*Source: United States Geological Survey, "Elevations and Distances in the United States".*
 
-## On the landing
+**One radius for all.** Eduard Heine used the words "uniformly continuous" in a paper on the elements of the theory of functions in 1872, and proved there that a continuous function on a closed and bounded interval has this property. Peter Gustav Lejeune Dirichlet had already proved it in his lectures on integrals, but these lectures were printed only in 1904, long after his death. The theorem carries the names of Heine and Cantor.
 
-They stood still for a while, because it was so quiet. It was the first time since Saturday that they could hear the wire hum. Barsev came along the fence with a lantern that he did not need yet. He wanted to know what had happened, and why it was not ringing.
-
-"They've got their highest place," said Alice. She was already writing. She had been wrong for a whole hour on top of a hill, and she wrote the verse in the voice of the old ewe, because the old ewe had been right.
-
-::: verse
-| Wherever I lay down to sleep
-| there was a place for higher sheep.
-| Now that the edge belongs to me,
-| I lie on it and let them be.
-:::
-
-"Let them lie a bit," said the herder. "Then hay. At the rack. After that one behind the other, west, and into the fold. Before it comes."
-
-"Before what comes?" asked Oliver.
-
-She laid her hand flat on the ground, as one feels a forehead. The warm wind had been blowing all day above the fog. Under the grass, quite far down, something was running.
-
-"The mule goes home at five," said Barsev. "Whatever comes."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · A highest place that is no top**
-
-Each state of the USA has a highest place, and the Geological Survey keeps a list of them. Most of them are mountains, but not all. For Connecticut the list says: "Mount Frissel on south slope at State line", 2,380 feet, which is 725 metres. So the highest place of Connecticut is on a slope. One can go on uphill from there, but then one is no longer in Connecticut. It is similar in Delaware. There the highest place is on Ebright Road, again "at Delaware-Pennsylvania State line", 137 metres above the sea. Alice would have looked for a hill in both of them.
-
-*Source: U.S. Geological Survey, "Elevations and Distances in the United States", table of the highest and lowest places.*
-:::
-
-::: card
-**Read on · The green tops of Tutira**
-
-Herbert Guthrie-Smith kept sheep at Tutira in New Zealand and wrote a thick book about this one piece of land. In it he tells what sheep did to the tops of his hills. First they ate and trod away the thin fern, and then the wind blew the soil off, down to the bare red sand. But the sheep came back each night, "camping at night on the highest ground within reasonable reach", and their dung was left there. From the edges grass and clover crept up the bare tops, inch by inch, until they were green. "Sheep which had caused the scar had also contrived the cure."
-
-*Source: H. Guthrie-Smith, "Tutira: The Story of a New Zealand Sheep Station", 1921, Chapter 20, Wikisource.*
-:::
-
-::: links
-**Next tale:** 2.6, *One Meadow or Two?* The water comes out, and it runs right through the flock.
-
-**Look back:** N1 6.3, *The Highest Point Exists*, for a path that has both its ends; N1 6.4, *One Rope Length for the Whole Slope*, where one step was good for a whole slope; 2.1, *Inside, Outside or On the Fence*, for the last blade of grass.
-
-**A postcard from the station P2** (Statistics): *"Dear Alice, of forty sheep that one has measured, one is always the highest. That is cheap. The highest of all those that one has not measured yet is dearer, and we sell it only with a margin on both sides. Edmund & Sons, Branch for Most of the Time."*
-
-**In the Math3 Handbook:** N2, section 2.5, theorems `thm:extreme-value-rn` and `thm:uniform-continuity-rn`, and the figure `fig:top-compact-not`.
-:::
+*Source: E. Heine, "Die Elemente der Functionenlehre", Journal für die reine und angewandte Mathematik 74 (1872), p. 184; G. Lejeune Dirichlet, "Vorlesungen über die Lehre von den einfachen und mehrfachen bestimmten Integralen", edited by G. Arendt, Braunschweig 1904.*

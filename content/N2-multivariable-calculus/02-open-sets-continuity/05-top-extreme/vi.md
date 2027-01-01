@@ -1,249 +1,169 @@
 ---
-title: Con cừu ở cao nhất
+title: Con cừu đứng cao nhất
+form: 2
+quote: "Tôi từng là con cừu đứng cao nhất những ba lần. Lần nào cũng chỉ đến khi tôi ngoảnh nhìn lên dốc."
+by: "Một con cừu không có chuông"
 ---
 
-::: sofar
-**Chuyện đã qua.** Con dê đã ăn mất tảng muối, nên chẳng còn gì gọi được đàn cừu nữa. Đồng cỏ tròn, hàng rào cách cây cọc ba đoạn, và hợp đồng của Edmund ghi là *ít hơn* ba. Trong bốn mươi con cừu mới tìm được một con. Những con kia đang đi lên trong sương, chuông rung khắp nơi, vì cừu ngủ ở chỗ cao nhất.
+Chưa đến trưa mà quả chuông vàng đã lần lượt đeo trên năm cái cổ khác nhau, và con cừu thứ sáu đang hắng giọng. Quả chuông là phần thưởng dưới làng gửi lên, kèm một tấm thiếp ghi thể lệ gồm hai câu: "Hãy tìm chỗ cao nhất trên đồng cỏ. Con cừu nào đứng ở đó thì được quả chuông." Bác chăn cừu đã hứa sẽ trao xong trước bữa xúp.
+
+Đồng cỏ tròn, cọc giữa ở $(0;\ 0)$, hàng rào cách cọc giữa $100$ bước, và mặt đất không bằng phẳng. Đất dốc lên về phía đông bắc, nơi con dê có cây cọc của nó trên hàng rào, ở $(60;\ 80)$. Tại chỗ cách cọc giữa $x$ bước về phía đông và $y$ bước về phía bắc, mặt đất có độ cao
+
+$$h(x,y)=\frac{0{,}6x+0{,}8y}{10}$$
+
+Vậy cọc giữa đứng ở độ cao $0$, còn những chỗ thấp hơn nó thì mang dấu trừ. Bác chăn cừu đi lên dốc về phía con dê, hết con cừu này đến con cừu khác.
+
+| Cừu số | Chỗ đứng | Độ cao |
+|---:|---|---:|
+| 1 | $(30;\ 40)$ | 5 |
+| 2 | $(40;\ 53{,}3)$ | 6,67 |
+| 3 | $(45;\ 60)$ | 7,5 |
+| 4 | $(48;\ 64)$ | 8 |
+| 9 | $(54;\ 72)$ | 9 |
+| 17 | $(56{,}7;\ 75{,}6)$ | 9,44 |
+
+Lần nào cũng vậy, bác vừa buộc xong quả chuông thì từ phía trên lại có tiếng be be. Con cừu số $k$ đứng ở độ cao $10-\frac{10}{k+1}$. Con số $17$ là con cuối cùng, và nó đứng cao hơn mọi con khác. Nhưng thể lệ hỏi chỗ cao nhất, mà phía trên nó vẫn còn cỏ. Đàn cừu có đông hơn nữa thì mỗi con thêm vào lại đứng cao hơn con trước một chút, nhưng không con nào lên tới $10$. Ấy là vì theo lệ cũ, đồng cỏ tính không kể hàng rào.
+
+![Hình 1. Nhát cắt dọc phần trên của đồng cỏ, lên đến cây cọc của con dê. Không kể hàng rào thì phía trên con cừu nào cũng còn chỗ cho một con nữa.](figs/01-vi.svg)
+
+## Hàng rào quyết định
+
+Vậy là không có chỗ nào cao nhất ư? Trong đồng cỏ này thì không có. Theo truyện 2.1, quanh chỗ nào cũng có một vòng tròn nằm lọt trong đồng cỏ, nên từ chỗ nào cũng còn bước lên dốc được một bước nhỏ.
+
+Bác chăn cừu nghĩ đến đôi chân của mình. "Từ hôm nay, hàng rào thuộc về đồng cỏ," bác nói. Thế là tìm một loáng là xong. Không ai trong đồng cỏ đứng cao hơn một phần mười khoảng cách từ mình đến cọc giữa. Đó là vì $0{,}6x+0{,}8y$ là tích vô hướng của $(x;\ y)$ với vector $(0{,}6;\ 0{,}8)$ có độ dài $1$, và theo Chương 1, một tích như thế không bao giờ vượt quá độ dài của $(x;\ y)$. Khoảng cách nhiều nhất là $100$, nên độ cao nhiều nhất là $10$. Và tại $(60;\ 80)$, độ cao bằng $\frac{36+64}{10}=10$.
+
+Ngồi trên cây cọc ấy là con dê. Nó ngồi đó từ bữa sáng.
+
+Giả sử $f$ là một hàm số trên tập hợp $K$, và $q$ là một điểm của $K$ sao cho $f(x)\le f(q)$ với mọi $x$ trong $K$. Khi đó $f(q)$ gọi là **giá trị lớn nhất** của $f$ trên $K$. Với giá trị nhỏ nhất thì đổi chiều bất đẳng thức. Giá trị lớn nhất phải đạt được tại một điểm nào đó. Một con số mà các độ cao chỉ lại gần, như đàn cừu lại gần số $10$, thì không phải là giá trị lớn nhất.
+
+![Hình 2. Đồng cỏ tròn nhìn từ trên xuống, có các đường mức. Kể cả hàng rào thì chỗ cao nhất là cây cọc của con dê, chỗ thấp nhất nằm ở phía đối diện.](figs/02-vi.svg)
+
+::: {.verse}
+**Quả chuông vàng**
+
+| Cừu đầu đeo quả chuông vàng,
+| Vừa nghiêng cổ ngắm, đã sang cừu nhì.
+| Cừu nhì mới dợm bước đi,
+| Cừu ba trên dốc thầm thì: "Cho tôi!"
+| Chuông leo từng cổ lên đồi,
+| Cổ nào cũng ấm một hồi lại không.
+| Bác chăn ngước mắt mà trông:
+| Trên rào ai đó thong dong gãi đầu.
+| Dê ta ở đấy từ lâu,
+| Chẳng thi, chẳng hỏi một câu, chỉ ngồi.
 :::
 
-"Thế thì dễ," Alice nói.
+## Ba đồng cỏ không có chỗ cao nhất
 
-Đây là lần đầu tiên trong ngày thứ hai này có người nói như vậy, và cừu già nhìn cô ái ngại.
+Oliver muốn biết có phải cứ có hàng rào là đủ hay không. "Mình thử phá cuộc thi xem sao," Alice nói. Hai bạn loay hoay một tiếng đồng hồ và tìm được ba cách.
 
-"Nếu con nào cũng muốn lên chỗ cao nhất," Alice nói, "thì mình lên đó trước. Rồi mình ngồi chờ, và chúng tự đến với mình. Cả ba mươi chín con." Tấm bản đồ to đã nằm trên đầu gối cô. "Mà em biết chỗ ấy ở đâu. Trong đồng cỏ có một ngọn đồi. Cách đây một trăm mười hai mét. Có đỉnh hẳn hoi nhé. Phía nào cũng đi xuống."
+| Đồng cỏ | Hỏng ở đâu | Các độ cao | Chỗ cao nhất |
+|---|---|---|---|
+| Sườn dốc không kể hàng rào | Không đóng | Lại gần số 10 | Không có |
+| Một dải đất bắt đầu từ $x=0$ và kéo dài vô tận về phía đông, độ cao $\frac{x}{1+x}$ | Không bị chặn | 1/2, 2/3, 3/4, 4/5, ... | Không có, vì luôn dưới 1 |
+| Một quả đồi tròn kể cả hàng rào, độ cao bằng 10 trừ một phần mười khoảng cách, đúng ở đỉnh có cái hố sâu 10 | Độ cao nhảy bậc | Lại gần số 10 | Không có, vì thiếu đỉnh |
+| Sườn dốc kể cả hàng rào | Không hỏng gì | Từ -10 đến 10 | Cây cọc của con dê |
 
-"Đấy có phải là chỗ cao nhất không?" giáo sư hỏi chị chăn cừu.
+![Hình 3. Ba cách đánh mất chỗ cao nhất: thiếu hàng rào, dải đất dài vô tận, và cái hố đúng ở đỉnh.](figs/03-vi.svg)
 
-"Chịu," chị chăn cừu nói. "Tôi đã làm cừu bao giờ đâu. *Chúng nó* biết."
+Ở đồng cỏ thứ nhất, có một dãy cừu đi lọt qua chỗ thiếu hàng rào. Ở đồng cỏ thứ hai, chúng đi biệt về phía đông. Một tập hợp không để xảy ra chuyện ấy được gọi là tập **compact** trong truyện 2.3: mọi dãy trong tập hợp đều có một dãy con với giới hạn thuộc tập hợp. Trong $\mathbb R^n$, các tập compact chính là các tập đóng và bị chặn. Đồng cỏ thứ ba compact, nhưng độ cao của nó không **liên tục**. Ở gần đỉnh, độ cao xấp xỉ $10$, còn ở đỉnh thì độ cao bằng $0$.
 
-## Trên đỉnh đồi
+Nếu không mắc lỗi nào trong ba lỗi ấy thì bao giờ cũng có chỗ cao nhất. Một hàm số liên tục trên một tập compact khác rỗng có giá trị lớn nhất và giá trị nhỏ nhất. Đó là **định lý giá trị lớn nhất, nhỏ nhất**, còn gọi là định lý Weierstrass.
 
-Họ lần theo một sợi thừng mà lên. Trong túi áo gi-lê giáo sư có một ống thủy tinh nhỏ với một cái bọt khí, còn chị chăn cừu có cây gậy khắc vạch, và có hai thứ đó thì đo được con dốc theo từng bậc. Đỉnh đồi cao hơn cây cọc hai mươi mốt mét. Alice đi một vòng quanh đỉnh. Hướng nào cũng đi xuống.
+## Vì sao phải có chỗ cao nhất
 
-"Đây rồi," cô nói, và ngồi xuống.
+Lý do là cảnh chen chúc của truyện 2.3. Lấy $K$ là một đồng cỏ compact với độ cao $f$ liên tục.
 
-Được việc ngay. Một tiếng chuông đi lên trong sương, và dưới cái chuông là một con cừu. Nó dừng trước mặt Alice và nhìn cô một lúc, lịch sự, như người ta nhìn ai đó ngồi chắn giữa cầu thang. Rồi nó đi vòng qua cô và xuống phía bên kia.
+Trước hết, các độ cao có thể vượt qua mọi con số không? Nếu có, thì trong $K$ có một chỗ cao hơn $1$, một chỗ cao hơn $2$, một chỗ cao hơn $3$, và cứ như vậy. Đặt ở mỗi chỗ một con cừu. Theo truyện 2.3, có một phần vô tận của đàn cừu này dồn về một chỗ $q$ trong $K$. Vì mặt đất liên tục, độ cao của những con cừu ấy tiến đến độ cao của $q$, mà đó là một con số cố định. Nhưng chúng lại vượt qua mọi con số. Hai điều không thể cùng đúng, vậy phải có một mức trần, tức là một **cận trên**.
 
-"Nhầm đường rồi!" Alice gọi.
+Mức trần thì có nhiều. Nếu $12$ là một mức trần thì $13$ cũng vậy. Gọi $M$ là mức trần thấp nhất, tên trong toán học là **cận trên đúng** (supremum). Có mức thấp nhất ấy là vì trên trục số không có khe hở nào giữa các độ cao và các mức trần. Đó là tính đầy đủ của các số, đã kể ở tập N1. Không ai đứng cao hơn $M$. Vậy có ai đứng đúng ở $M$ không?
 
-Con tiếp theo đến. Nó cũng làm y như thế. Rồi ba con đến cùng một lúc. Đến ba rưỡi thì ba mươi mốt con cừu đã đi qua mặt cô, và chẳng con nào nằm xuống. Con nào cũng xuống ở phía bắc, và ở đằng ấy, khá xa, tiếng chuông lại đi lên.
+Số $M-\frac1k$ nhỏ hơn $M$, nên nó không phải là mức trần. Do đó với mỗi $k$ có một điểm $x_k$ trong $K$ sao cho
 
-"Chúng nó không tìm thấy," Alice nói.
+$$M-\frac1k<f(x_k)\le M$$
 
-"Hoặc là chúng nó không tìm ở đây," Oliver nói.
+Lại đặt ở mỗi chỗ một con cừu, và lại có một phần đàn cừu dồn về một chỗ $q$ trong $K$. Độ cao của chúng tiến đến $M$, vì bị kẹp giữa $M-\frac1k$ và $M$. Độ cao của chúng cũng tiến đến $f(q)$, vì mặt đất liên tục. Vậy $f(q)=M$, và $q$ là chỗ cao nhất. Với chỗ thấp nhất thì nói lại y như thế, chỉ lật ngược mặt đất.
 
-"Nhưng quanh đây có chỗ nào cao hơn đâu!"
+![Hình 4. Mỗi con cừu đứng trong một dải mỏng hơn dưới mức trần M. Một phần đàn cừu dồn về một chỗ q của đồng cỏ, và độ cao của q là M.](figs/04-vi.svg)
 
-"*Quanh đây* thì không," Oliver nói. "Em xem quanh đây rộng đến đâu?"
+Nhờ $K$ compact mà ta có điểm $q$ nằm trong $K$, và nhờ $f$ liên tục mà ta biết độ cao của $q$. Còn $q$ ở đâu thì chứng minh này không nói. Cũng có thể có nhiều chỗ cùng cao nhất, và trên một đồng cỏ bằng phẳng thì chỗ nào cũng vậy. Chương 7 sẽ chỉ cách tìm những chỗ ấy.
 
-Alice há miệng. Cô nghĩ đến cái vòng mình vừa đi. Nó to cỡ một gian bếp.
+Dù vậy, định lý vẫn rất có ích. Ở Chương 1, chuẩn $\lVert T\rVert$ của một ánh xạ tuyến tính là độ giãn lớn nhất của nó đối với các vector độ dài $1$. Đầu mút của các vector ấy lập thành một đường tròn, là tập đóng và bị chặn, còn độ dài sau khi giãn là một hàm liên tục. Vậy có một vector đạt độ giãn lớn nhất. Với tấm vải có $T(x,y)=(x+y,\ y)$, độ giãn này khoảng $1{,}618$.
 
-![Hình 1. Đồng cỏ với các dải cùng độ cao. Ngọn đồi có đỉnh, nhưng dải vàng cạnh rào cao hơn đỉnh ấy.](figs/5-map.svg)
+![Hình 5. Các vector độ dài 1 và ảnh của chúng khi kéo tấm vải. Theo định lý, có một vector đạt độ giãn lớn nhất.](figs/05-vi.svg)
 
-## Chiếc ghế có bảo đảm
+## Một cái bàn cho mọi chỗ
 
-Họ đi theo tiếng chuông về phía bắc. Mới đầu đường xuống bảy mét, rồi nó lên và cứ thế lên mãi. Sau ba trăm bước, một tấm biển hiện ra trong sương, cạnh tấm biển có một chiếc ghế gấp, và cạnh chiếc ghế là Edmund.
+Ăn xúp xong, bác chăn cừu lại nhớ đến cái bàn của mình. Ở truyện 2.4, bác đưa ra mức chênh lệch độ cao dưới chân bàn, và câu đáp là một vòng tròn quanh một cây cọc. Nhưng bác thích mỗi hôm ăn ở một chỗ, mà bàn thì chỉ có một. Có vòng tròn nào đủ nhỏ cho mọi chỗ không?
 
-*CHỖ CAO NHẤT ĐỒNG CỎ. Ngồi 2, đứng 1. Nếu có ai ở cao hơn, quý khách được hoàn tiền. Edmund & Sons, chi nhánh Đỉnh Núi.*
+Nếu mức nào bác đưa ra cũng được đáp bằng một bán kính dùng chung cho mọi chỗ, ta nói hàm số **liên tục đều**. Còn với hàm số liên tục, bán kính ở mỗi chỗ có thể một khác.
 
-"Cho tôi một chỗ ngồi," giáo sư nói, vì chân ông ướt. Ông trả tiền và ngồi xuống. Ông được làm người cao nhất chừng nửa phút. Rồi một con cừu lách qua bên trái ông, bước lên thêm một bước và đứng đó.
+Lấy mảnh đất có độ cao $\frac{xy}{100}$. Trong đồng cỏ tròn kể cả hàng rào, khi dời $s$ bước từ $(x;\ y)$ đến $(x';\ y')$ thì mỗi số thay đổi nhiều nhất $s$, và không số nào vượt quá $100$. Tích thay đổi qua hai chặng, trước là $y$, sau là $x$:
 
-"Nó cao hơn," giáo sư nói.
+$$x'y'-xy\;=\;(x'-x)\,y'+x\,(y'-y)$$
 
-Edmund trả lại ông hai đồng, thạo như người đã quen tay. "Lần thứ bảy rồi," ông nói. "Từ ba giờ đến giờ. Tôi đã dời ghế sáu bận." Ông gấp ghế lại, vác nó qua mặt con cừu và đặt xuống. Một con cừu khác đi qua chiếc ghế.
+Mỗi phần có độ lớn nhiều nhất là $100s$. Vậy độ cao thay đổi nhiều nhất $\frac{100s+100s}{100}=2s$. Nếu bác đòi chênh lệch chưa đến một bước thì bán kính $\frac12$ dùng được ở khắp nơi, từ bên này rào sang bên kia rào. Bây giờ cứ cho mảnh đất ấy kéo dài vô tận, rồi đi thật xa về phía đông:
 
-Bây giờ họ mới thấy. Dọc theo rào, cả màn sương cứ chen nhau mà nhích. Chẳng con nào nằm. Con nào cũng đứng một lúc, ngước lên, thấy một chỗ cao hơn chừng một bàn tay, và đi tới đó. Thế là con đằng sau thành ra thấp hơn lúc nãy, và nó cũng đi.
+| Bàn đặt ở | Dời về phía bắc | Độ cao trước | Độ cao sau |
+|---|---:|---:|---:|
+| $(100;\ 0)$ | 1 | 0 | 1 |
+| $(1000;\ 0)$ | 1/10 | 0 | 1 |
+| $(10\,000;\ 0)$ | 1/100 | 0 | 1 |
 
-"Chúng nó làm sao thế ạ?" Alice hỏi. "Gần đến dây thép rồi còn gì. Cứ nằm xuống là xong."
+Chỗ nào cũng vẫn có vòng tròn riêng, nhưng các vòng nhỏ dần về $0$, và không cái bàn nào dùng được cho tất cả. Trong một đồng cỏ compact thì không thể có chuyện ấy. Ở đó hàm số liên tục nào cũng liên tục đều, và đây là định lý **Heine-Cantor**.
 
-"Mệt lắm rồi đấy," chị chăn cừu nói. "Mà không nằm được. Còn chỗ cao hơn thì còn chưa nằm được." Chị cúi xuống con gần nhất. "Tôi nói thế này cụ bỏ quá cho. Nhưng đúng là thế đấy ạ."
+Giả sử điều ấy sai với một mức $\varepsilon$ nào đó. Khi ấy không bán kính nào dùng được, bán kính $\frac1k$ cũng không. Vậy với mỗi $k$ có hai con cừu cách nhau dưới $\frac1k$ mà độ cao chênh nhau ít nhất $\varepsilon$. Trong mỗi cặp, gọi một con là con thứ nhất, con kia là con thứ hai. Theo truyện 2.3, có vô số con thứ nhất dồn về một chỗ $a$ của đồng cỏ. Con thứ hai của những cặp ấy cũng tiến đến $a$, vì mỗi con chỉ cách bạn cùng cặp chưa đến $\frac1k$. Mặt đất liên tục tại $a$, nên độ cao của cả hai con đều tiến đến $f(a)$, và độ chênh tiến đến $0$. Nhưng độ chênh lúc nào cũng ít nhất là $\varepsilon$. Mâu thuẫn.
 
-Đã bốn giờ hai mươi. Đến tối thì con nào cũng phải vào chuồng, mà một đàn cừu đang trèo qua nhau thì không ai đếm được, cũng không ai dẫn đi được.
+![Hình 6. Bên trái, một cỡ vòng tròn dùng được cho cả đồng cỏ. Bên phải, đồng cỏ dài vô tận, và với cùng một mức bác đưa ra, vòng tròn nhỏ dần, còn khoảng 1, 1/10 rồi 1/100 bước. Các vòng tròn được vẽ to hơn thật so với đồng cỏ.](figs/06-vi.svg)
 
-Alice lấy ống thủy tinh và cây gậy đo đoạn đường về phía bắc, từ một trăm mét cuối cùng. Rồi cô ghi các con số ra.
+![Hình 7. Hai con của cặp sau đứng gần nhau hơn hai con của cặp trước, và các cặp cùng dồn về a. Khi ấy hai độ cao phải có chung một giới hạn. Chấm xanh là con thứ nhất, chấm đen là con thứ hai.](figs/07-vi.svg)
 
-| Cách cây cọc | Cao hơn cây cọc |
-|---|---|
-| 2 đoạn | 16,10 m |
-| 2,9 đoạn | 23,48 m |
-| 2,99 đoạn | 24,25 m |
-| 2,999 đoạn | 24,32 m |
+Ánh xạ tuyến tính $T$ thì không cần hàng rào, vì dời đi $s$ bước thì ở đâu $T(x)$ cũng thay đổi nhiều nhất $\lVert T\rVert s$. Đến Chương 10, định lý này sẽ giúp đo lượng đất trong một quả đồi: ta cắt mặt đất thành những ô vuông nhỏ, và một cỡ ô dùng được cho tất cả.
 
-"Nó lên cho đến tận cùng," cô nói.
+## Con đường đã đi
 
-Chỗ cao nhất của đồng cỏ là chỗ nào? Và bạn sẽ làm gì để bốn mươi con cừu nằm xuống được?
+![Hình 8. Từ phần thưởng đến hai định lý.](figs/08-vi.svg)
 
-## Hai chữ
+Kể cả hàng rào thì con dê ngồi đúng chỗ cao nhất. Nhưng tấm thiếp ghi là "con cừu", nên chẳng ai được quả chuông. Lúc bác chăn cừu tìm đến thì không thấy quả chuông đâu nữa, còn con dê đang nhai một thứ gì đó kêu leng keng.
 
-Oliver không nhìn các con số. Cậu nhìn một ngọn cỏ cạnh dây thép, và nhớ lại buổi sáng Alice nằm bò ở đó với cái cọc nhỏ.
-
-"Lại là ngọn cỏ cuối cùng," cậu nói.
-
-"Em không cắm cọc nữa đâu," Alice nói.
-
-"Em tìm ngọn cuối cùng, mà không có ngọn nào như thế. Chúng nó tìm ngọn cao nhất. Mà ở đây ngọn cao nhất chính là ngọn cuối cùng." Cậu lấy mũi giày chỉ. "Con cừu đứng ở đâu thì cũng có một chỗ chính giữa nó và dây thép. Chỗ ấy vẫn ít hơn ba. Và cao hơn. Thế là nó đến đó. Rồi lại có một chỗ chính giữa."
-
-"Vậy chỗ cao nhất của đồng cỏ *ở đâu*?" giáo sư hỏi. Ông vừa hỏi vừa liếc tấm biển của Edmund.
-
-"Không ở đâu cả," Oliver nói. "Không có chỗ nào như thế. Không phải là chúng nó tìm không ra."
-
-Mọi người im lặng một lúc, chỉ có chuông là không.
-
-"Nhưng nó ở ngay đây này!" Alice nói. Cô đặt ngón tay lên dây thép. "Hai mươi bốn mét ba mươi ba phân. Em sờ được đây!"
-
-"Sờ được," Oliver nói. "Có điều nó không phải là *đồng cỏ*. Hợp đồng ghi thế."
-
-Tất cả quay sang Edmund. Edmund giữ tấm biển trước bụng. Nhìn là biết ông đang tính xem một lời bảo đảm kéo dài đến giữa hè thì tốn bao nhiêu.
-
-"Nếu dây thép cũng thuộc về nó thì sao?" Oliver nói. "*Nhiều nhất là* ba. Thay cho *ít hơn* ba."
-
-"Cái đó tính thêm tiền," Edmund nói theo thói quen. Rồi ông khẽ phẩy tay, rút lại chữ *thêm*. "Nhưng ai bảo tôi là khi ấy sẽ *có* một chỗ cao nhất? Nhỡ chúng cứ thế mãi, mà tôi thì đã mất không một cái hàng rào."
-
-Có ai nhìn được đến một phần mười cái rào đâu. Oliver ngồi xuống chiếc ghế trống, và không ai đòi tiền cậu.
-
-"Cứ cho là chúng đi mãi," cậu nói. "Chỗ sau lúc nào cũng cao hơn chỗ trước. Thế là có một dãy chỗ vô tận, và chỗ nào cũng thuộc đồng cỏ. Vậy thì giống như mấy cái lỗ trong bánh pho mát. Chúng phải tụ lại ở đâu đó."
-
-"Trong đồng cỏ hoặc ngay dây thép," Alice nói.
-
-"Mà bây giờ dây thép *thuộc về* đồng cỏ rồi. Nên cái chỗ chúng tụ lại thì kiểu gì cũng thuộc đồng cỏ. Cái vỏ bánh đấy." Cậu nói nhanh dần. "Rồi đến chuyện tuyết. Độ cao cứ lên, lên mãi, và ngay sát chỗ ấy thì gần như cao hết mức. Vậy bản thân chỗ ấy không thể tự dưng thấp xuống được. Ở đây mặt đất có nhảy bậc đâu. Nên nó cao bằng tất cả gộp lại. Và phía trên nó không còn gì."
-
-"Nhưng cậu có biết nó ở đâu đâu," Edmund nói.
-
-"Không ạ," Oliver nói. "Nhưng nó *có*. Chúng nó sẽ tìm ra. Việc ấy chúng nó giỏi."
-
-![Hình 2. Cùng một con dốc dưới hai bản hợp đồng. Ở bản đầu lúc nào cũng có chỗ cao hơn. Ở bản sau có con đứng được ở chỗ cao nhất.](figs/5-lease.svg)
-
-Edmund nhìn chiếc ghế của mình. Ông rút bút chì, gạch đi mấy chữ và viết mấy chữ khác lên trên. Ông thổi lên tờ giấy như thể đó là mực.
-
-*Đồng cỏ gồm mọi nơi cách cây cọc giữa đồng nhiều nhất là ba đoạn. Kể cả hàng rào.*
-
-"Chị đọc cho chúng nghe đi," Oliver nói.
-
-Chị chăn cừu cầm tờ hợp đồng. Chị không quát. Chị hắng giọng, đưa tờ giấy ra thật xa và đọc cho cả đàn nghe, chậm rãi, đủ mọi dấu phẩy, như người ta đọc thư của một ông bác. Đến chữ *kể cả*, mấy con ngẩng đầu lên.
-
-## Bốn mươi
-
-Một phút sau thì chiếc chuông đầu tiên im.
-
-Một con cừu nằm cạnh dây thép, lưng tựa vào cọc rào. Nó nhai. Con bên cạnh ngước lên, và chẳng còn gì để lên nữa. Nó nằm xuống cạnh con đầu. Rồi con thứ ba nằm. Cứ thế dọc theo rào về bên trái và bên phải, hết chuông này đến chuông khác, như ai đó tắt từng ngọn đèn trong một hành lang dài.
-
-Và ở ngay chính giữa, lệch sáu mét về phía tây của hướng bắc, có một khoảng trống. Không con nào nằm đó. Chúng để dành.
-
-Họ nghe thấy một tiếng chuông cuối cùng, chậm và đục. Nó đi được nửa đường thì dừng. Nó đi nửa chỗ còn lại rồi dừng. Cừu già rời cây cọc cùng lúc với mọi con khác, và dọc đường cụ phải nghĩ nhiều quá. Bây giờ cụ ra khỏi màn sương, đi qua giáo sư, đi qua chiếc ghế, nghĩ thêm một lần nữa, rồi đặt mũi lên dây thép. Cụ ngửi. Đúng là đồng cỏ.
-
-Cụ thở ra một tiếng rồi nằm xuống. Không ai cao hơn. Thế là cả ngọn núi im phăng phắc.
-
-![Hình 3. Bốn mươi con cừu nằm cạnh rào, và tất cả im lặng. Cừu già ở chỗ cao nhất. Ai đứng trên ghế thì không tính.](figs/5-row.svg)
-
-"Suỵt," chị chăn cừu nói, dù chẳng ai nói gì. Chị đi dọc hàng cừu, lấy gậy chạm vào lưng từng con, môi mấp máy. Khi chị từ trong sương quay lại, chị đã bỏ mũ ra.
-
-"Bốn mươi," chị nói. Chị không nói với họ, chị nói với cừu già.
-
-Còn đúng một tiếng chuông nữa. Con dê đang đứng trên chiếc ghế gấp, cao hơn tất cả bốn mươi lăm phân.
-
-"Nó có ở trên đồng cỏ đâu," Edmund nói. "Nó ở trên ghế. Mà ghế là của tôi."
-
-"Nó không tính," chị chăn cừu nói. "Nó không thích bị tính."
-
-"Thế còn Euclid ạ?" Alice hỏi. Nó ngồi trên cọc rào phía trên cừu già, cao hơn con dê một cái đầu nữa, và đang rửa mặt. Nhưng nó đâu có đến đây vì độ cao.
-
-"À này," chị chăn cừu nói và quay sang Edmund. "*Kể cả hàng rào.* Thế cái gì vướng trên rào cũng kể chứ?" Chị nhìn cái bao trên vai ông. Lúc này nó đủ cho hai cái gối.
-
-"Kể từ bây giờ," Edmund nói. "Không tính ngược."
-
-"Trong này có ghi từ bao giờ đâu," chị chăn cừu nói.
-
-Edmund đọc lại tờ giấy. Chính tay ông viết. Rồi ông nhấc cái bao khỏi vai, chậm rãi, như tiễn một người bà con.
-
-::: {.play #one-step-higher}
-![](figs/play-still.svg)
-
-**Cao hơn một bước.** Bạn là một con cừu đi tìm chỗ cao nhất. Hãy chọn đi về đông bao nhiêu và về bắc bao nhiêu. Nếu có chỗ cao hơn, một con cừu khác sẽ đứng ở đó. Có ba đồng cỏ, mỗi đồng cỏ một hợp đồng. Ở một trong ba thì không có chỗ cao nhất, và bạn phải nói ra điều đó. Nếu chơi trên giấy, bạn viết một số nhỏ hơn 3, càng lớn càng tốt. Rồi người kia viết một số lớn hơn mà vẫn nhỏ hơn 3. Bây giờ chơi lại với luật *nhiều nhất là 3*.
-:::
+Có hai con cừu không hay biết gì về cuộc thi. Một con nằm tận phía tây đồng cỏ, một con nằm tận phía đông, và đã ba ngày nay con nọ gọi con kia. Ở giữa chúng là một đám cây kế đầy gai. Liệu chúng có gặp được nhau không?
 
 ## Bí mật toán học
 
-Một tập hợp là **compact** nếu nó đóng và bị chặn, và khi ấy mọi dãy vô tận những nơi của nó đều tụ lại ở đâu đó trong nó. Đó là miếng pho mát còn vỏ. Đồng cỏ trong hợp đồng cũ thì bị chặn, nhưng không đóng. Với *nhiều nhất là* thì nó thành hình cầu đóng, và hình cầu đóng là compact.
+> **Định lý giá trị lớn nhất, nhỏ nhất:** nếu $K\subseteq\mathbb R^n$ là tập compact khác rỗng và $f:K\to\mathbb R$ liên tục thì trong $K$ có những điểm $p$ và $q$ sao cho $f(p)\le f(x)\le f(q)$ với mọi $x$ trong $K$.
+>
+> **Liên tục đều:** với mỗi $\varepsilon>0$ có một $\delta>0$ dùng chung cho mọi điểm, sao cho $\lvert f(x)-f(y)\rvert<\varepsilon$ với mọi $x$ và $y$ trong tập hợp thỏa mãn $\lVert x-y\rVert<\delta$.
+>
+> **Heine-Cantor:** hàm số liên tục trên một tập compact thì liên tục đều.
 
-**Định lý giá trị lớn nhất** nói rằng: nếu $K$ compact, không rỗng, và $f$ liên tục trên $K$, thì trong $K$ có một nơi $q$ với
+Cách đọc các ký hiệu: $f:K\to\mathbb R$ nghĩa là $f$ cho mỗi điểm của $K$ một số thực. Các chữ $p$ và $q$ chỉ các điểm, còn $f(p)$ và $f(q)$ là giá trị nhỏ nhất và giá trị lớn nhất. Trong khung thứ hai, $\delta$ có thể phụ thuộc vào $\varepsilon$, nhưng không phụ thuộc vào $x$ và $y$.
 
-$$f(x)\le f(q)\quad\text{với mọi }x\text{ trong }K$$
+## Sổ tay của Alice
 
-Nơi thấp nhất cũng có. Chứng minh chính là lời của Oliver. Ta lấy những nơi có độ cao gần chặn trên của mọi độ cao đến mức tùy ý. Trước đó phải biết là có chặn trên. Nếu không có, ta lấy được những nơi cao 1, 2, 3, cứ thế, và chúng cũng phải tụ ở đâu đó, mà ở đấy thì độ cao không còn là một con số nữa. Các nơi ta lấy tụ lại ở một $q$, và $q$ thuộc $K$. Độ cao liên tục, nên $f(q)$ đúng bằng chặn trên ấy.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Giá trị lớn nhất | Con dê trên cọc của nó | Phải đạt được tại một điểm nào đó |
+| Đóng, bị chặn, liên tục | Ba đồng cỏ bị phá | Xem đủ cả ba rồi hãy đi tìm chỗ cao nhất |
+| Chứng minh bằng cảnh chen chúc | Cừu đứng trong những dải ngày càng mỏng dưới mức trần | Biết rằng có chỗ cao nhất, chưa biết ở đâu |
+| Độ giãn lớn nhất | Một vector trên đường tròn | Chuẩn của ánh xạ tuyến tính đạt được tại một vector nào đó |
+| Liên tục đều | Một cái bàn cho cả đồng cỏ | Cắt mặt đất thành các ô vuông nhỏ bằng nhau |
 
-Định lý nói là *có* chỗ cao nhất. Nó không nói ở đâu. Nó cũng không nói rằng thiếu vỏ thì nhất định không có. Nếu ngọn đồi cao hơn hàng rào thì với hợp đồng cũ đàn cừu vẫn ngủ được.
+## Thử nghĩ xem
 
-Có vỏ thì ta còn được thêm một thứ không mất tiền. Trên một tập compact, mọi hàm liên tục đều **liên tục đều**, nghĩa là một độ dài bước chân dùng được cho cả tập. Trên đồng cỏ của chúng ta, con cừu nào đi 28 xăng-ti-mét thì cũng lên hoặc xuống chưa đến mười xăng-ti-mét, dù nó đi từ đâu và về hướng nào.
+1. Hàm số $x^2+y^2$ có giá trị lớn nhất trên hình vuông gồm các chỗ $0\le x\le1$ và $0\le y\le1$ không? Còn trên hình vuông ấy khi bỏ đi bốn cạnh?
+2. Cho $A$ là một tập đóng khác rỗng, và con dê ngồi ở ngoài $A$. Vì sao trong $A$ có một chỗ gần con dê nhất, ngay cả khi $A$ dài vô tận?
+3. Độ cao $\dfrac1{x^2+y^2}$ trên hình tròn bán kính $1$ bỏ đi tâm là một hàm liên tục. Hàm ấy có liên tục đều không?
 
-## Thử tại nhà: chỗ thấp nhất của hạt đậu
-
-Lấy một cái đĩa sâu lòng, úp xuống, rồi đặt một hạt đậu tròn lên vài chỗ khác nhau. Nó lăn ra mép và rơi. Bây giờ lật ngửa cái đĩa lên. Hạt đậu lăn vào giữa và nằm lại đó.
-
-Với hạt đậu thì chỗ thấp nhất cũng giống như chỗ cao nhất với con cừu. Trên cái đĩa úp, chỗ thấp nhất đáng ra nằm ở mép, nhưng cái mép không giữ được nó. Hãy đắp một vòng đất nặn quanh mép. Cái gì đã đổi, con dốc hay bản hợp đồng?
-
-## Câu đố
-
-1. Trên hình vuông có các góc $(0,0)$, $(1,0)$, $(0,1)$ và $(1,1)$, độ cao là $x^2+y^2$. Chỗ cao nhất ở đâu nếu biên thuộc về hình vuông? Còn nếu biên không thuộc?
-2. Một dải cỏ bắt đầu từ cổng và về phía đông thì không có điểm cuối. Sau $x$ đoạn thì độ cao của nó là $\frac{x}{1+x}$. Chỗ nào có rào thì rào thuộc về nó. Có chỗ cao nhất không?
-3. Edmund muốn bán một đồng cỏ không có chỗ cao nhất và cũng không có chỗ thấp nhất, dù nó bị chặn và có đủ biên. Ông phải làm gì với mặt đất?
-
-::: answers
-**1.** Có biên thì đó là góc $(1,1)$, cao 2. Không có biên thì không có chỗ nào, vì từ chỗ nào ta cũng nhích lại gần góc ấy thêm được một chút. **2.** Không. Các độ cao là $\frac12,\frac23,\frac34$, cứ thế. Chúng đến gần 1 và không bao giờ tới. Tập này đóng nhưng không bị chặn, và cái dãy chạy đi mất. **3.** Ông phải làm nó gãy, để độ cao nhảy bậc. Chẳng hạn cứ để mặt đất như cũ, nhưng đào một cái hố đúng ở chỗ cao nhất và đắp một ụ đất đúng ở chỗ thấp nhất. Chừng nào mặt đất còn liên tục thì lúc nào cũng có chỗ cao nhất và chỗ thấp nhất.
+::: {.answers}
+**Lời giải.** 1. Kể cả các cạnh thì hình vuông compact, và giá trị lớn nhất là $2$, ở góc $(1;\ 1)$. Không kể các cạnh thì không có: các giá trị gần $2$ bao nhiêu cũng được mà không bao giờ bằng $2$. 2. Lấy một chỗ $b$ tùy ý của $A$. Chỉ những chỗ trong hình tròn đóng quanh con dê, có $b$ nằm trên đường biên, mới có thể gần hơn. Phần này của $A$ đóng và bị chặn, nên khoảng cách, vốn là hàm liên tục, có giá trị nhỏ nhất trên đó. 3. Không. Trên một lối thẳng vào tâm, ở các khoảng cách $\frac1k$ và $\frac1{k+1}$, độ cao là $k^2$ và $(k+1)^2$. Chúng chênh nhau $2k+1$, dù hai chỗ gần nhau bao nhiêu cũng được.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Cừu thật đúng là thích ngủ trên cao, bạn có thể đọc ở tấm thẻ thứ hai. Nhưng chúng không so nhau từng bàn tay, và chúng không nghe đọc hợp đồng. Cách dây thép thật một mi-li-mét thì cừu cứ thế mà nằm, vì nó rộng hơn một mi-li-mét.
+**Một bang cao nhất ở đâu?** Chỗ cao nhất của bang Connecticut ở Mỹ không phải là một đỉnh núi. Cục Khảo sát Địa chất Mỹ ghi đó là núi Frissel, trên sườn phía nam, ngay tại đường ranh giới bang, cao 2380 feet, khoảng 725 m. Ngọn núi còn cao lên nữa, nhưng đỉnh của nó thuộc bang bên cạnh. Ở bang Delaware, chỗ cao nhất cũng nằm trên đường ranh giới, ở một con đường, cao 448 feet, khoảng 137 m. Ai bỏ đường ranh giới ra, như ngôi làng kia bỏ hàng rào ra, thì sẽ không tìm thấy chỗ cao nhất trên một sườn dốc như thế.
 
-Hơn nữa, bốn mươi con không thể cùng ở chỗ cao nhất. Chỉ một con ở đó, những con kia nằm thấp hơn một chút. Trong truyện thì với chúng, có chỗ ấy là đủ.
+*Nguồn: United States Geological Survey, "Elevations and Distances in the United States".*
 
-## Trên bến tàu
+**Một bán kính cho tất cả.** Eduard Heine dùng cụm từ "liên tục đều" trong một bài báo năm 1872 về những điều cơ bản của lý thuyết hàm số. Trong bài ấy ông chứng minh rằng hàm số liên tục trên một đoạn đóng và bị chặn có tính chất này. Trước đó, Peter Gustav Lejeune Dirichlet đã chứng minh điều ấy trong các bài giảng về tích phân, nhưng mãi đến năm 1904, rất lâu sau khi ông mất, các bài giảng mới được in. Định lý mang tên Heine và Cantor.
 
-Họ đứng yên một lúc, vì xung quanh lặng quá. Từ thứ bảy đến giờ, đây là lần đầu họ nghe được tiếng dây thép ngân. Barsev đi dọc theo rào tới, tay xách chiếc đèn chưa cần thắp.
-
-"Chúng nó có chỗ cao nhất rồi ạ," Alice nói. Cô đang viết. Cô đã nhầm suốt một tiếng đồng hồ trên đỉnh đồi, và cô viết khổ thơ bằng giọng của cừu già, vì cừu già thì đúng.
-
-::: verse
-| Nằm đâu cũng có chỗ hơn,
-| nhích lên một chút vẫn còn chỗ cao.
-| Từ khi biên cũng được vào,
-| ta nằm ngay mép, trời sao mặc trời.
-:::
-
-"Cho chúng nằm một tí," chị chăn cừu nói. "Rồi ăn cỏ khô. Ở giàn. Rồi con nọ sau con kia, về phía tây, vào chuồng. Trước khi nó ra."
-
-"Cái gì ra ạ?" Oliver hỏi.
-
-Chị áp bàn tay xuống đất, như người ta sờ trán. Cả ngày gió ấm đã thổi trên màn sương. Dưới lớp cỏ, khá sâu, có cái gì đang chảy.
-
-"Năm giờ là con la về nhà," Barsev nói. "Cái gì ra thì cũng thế."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · Chỗ cao nhất mà không phải đỉnh**
-
-Bang nào ở Hoa Kỳ cũng có một chỗ cao nhất, và Cục Khảo sát Địa chất giữ danh sách. Phần lớn là đỉnh núi, nhưng không phải tất cả. Với bang Connecticut, danh sách ghi rằng chỗ ấy ở trên sườn nam của núi Frissel, ngay tại đường ranh giới bang, cao 2.380 bộ, tức là 725 mét. Vậy chỗ cao nhất của Connecticut nằm trên một con dốc. Từ đó ta còn đi lên được nữa, nhưng khi ấy ta không còn ở Connecticut. Bang Delaware cũng tương tự. Chỗ cao nhất ở đó nằm trên đường Ebright, cũng ngay tại ranh giới với bang Pennsylvania, cách mặt biển 137 mét.
-
-*Nguồn: U.S. Geological Survey, "Elevations and Distances in the United States", bảng các chỗ cao nhất và thấp nhất.*
-:::
-
-::: card
-**Đọc thêm · Những đỉnh đồi xanh ở Tutira**
-
-Herbert Guthrie-Smith nuôi cừu ở Tutira, New Zealand, và viết cả một cuốn sách dày về mảnh đất ấy. Trong sách ông kể cừu đã làm gì với những đỉnh đồi của ông. Mới đầu chúng gặm và giẫm hết lớp dương xỉ thưa, rồi gió cuốn đất đi, trơ ra lớp cát đỏ. Nhưng đêm nào cừu cũng quay lại ngủ trên chỗ đất cao nhất trong tầm chân chúng, và để phân lại đó. Từ mép ngoài, cỏ và cỏ ba lá bò dần lên những đỉnh trọc, từng chút một, cho đến khi tất cả xanh rì. Theo lời ông, chính đàn cừu gây ra vết sẹo cũng đã tìm ra cách chữa nó.
-
-*Nguồn: H. Guthrie-Smith, "Tutira: The Story of a New Zealand Sheep Station", 1921, chương 20, Wikisource.*
-:::
-
-::: links
-**Truyện sau:** 2.6, *Một đồng cỏ hay hai?* Nước trào ra, và nó chảy ngay giữa đàn cừu.
-
-**Quay lại:** N1 6.3, *Điểm cao nhất có thật*, về một con đường có đủ hai đầu; N1 6.4, *Một sợi dây cho cả sườn núi*, ở đó một độ dài bước dùng được cho cả sườn núi; 2.1, *Trong, ngoài hay ngay trên rào*, về ngọn cỏ cuối cùng.
-
-**Bưu thiếp từ ga P2** (Thống kê): *"Alice thân mến, trong bốn mươi con cừu đã đo thì lúc nào cũng có một con cao nhất. Cái đó rẻ. Con cao nhất trong tất cả những con chưa đo thì đắt hơn, và chúng tôi chỉ bán kèm một khoảng xê dịch ở cả hai phía. Edmund & Sons, chi nhánh Phần Lớn Trường Hợp."*
-
-**Trong Math3 Handbook:** N2, mục 2.5, định lý `thm:extreme-value-rn` và `thm:uniform-continuity-rn`, cùng hình `fig:top-compact-not`.
-:::
+*Nguồn: E. Heine, "Die Elemente der Functionenlehre", Journal für die reine und angewandte Mathematik 74 (1872), tr. 184; G. Lejeune Dirichlet, "Vorlesungen über die Lehre von den einfachen und mehrfachen bestimmten Integralen", do G. Arendt biên tập, Braunschweig 1904.*
