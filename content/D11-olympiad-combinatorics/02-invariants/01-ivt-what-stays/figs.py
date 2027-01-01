@@ -161,7 +161,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((first, game1, sums, beans, small, way, rooms, road), t['titles']), 1):
+    for n, (picture, title) in enumerate(zip((first, game1, sums, beans, small, way, rooms, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

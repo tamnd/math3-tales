@@ -2,7 +2,7 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import ALONE, N, START, SWEEP, after, colours, sweep
+from sums import ALONE, START, SWEEP, N, after, colours, sweep
 
 TEXT = {
     'en': dict(
@@ -113,7 +113,7 @@ def wish(t, num):
 
 def families(t, num):
     s = Sheet(700, 290)
-    for i, (name, out) in enumerate(zip(t['families'], (5, 4, 6, 0))):
+    for i, (name, out) in enumerate(zip(t['families'], (5, 4, 6, 0), strict=True)):
         x, y = 12 + 346 * (i % 2), 10 + 140 * (i // 2)
         s.rect(x, y, 330, 126, '#fff', ORANGE if i == 0 else INK, 3 if i == 0 else 1.5, 10)
         s.text(x + 14, y + 26, name, at='start', bold=True)
@@ -139,7 +139,7 @@ PICTURES = (start, wander, painted, wish, families, road)
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip(PICTURES, t['titles']), 1):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

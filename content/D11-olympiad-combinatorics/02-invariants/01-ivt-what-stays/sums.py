@@ -1,5 +1,5 @@
 """The numbers of D11 2.1: wipe two numbers, write their difference, until one is left."""
-from functools import lru_cache
+from functools import cache
 from math import prod
 
 START = tuple(range(1, 11))
@@ -30,7 +30,7 @@ def recipe(t):
     return [(rest[i + 1], rest[i]) for i in range(0, 8, 2)]
 
 
-@lru_cache(maxsize=None)
+@cache
 def ends(board):
     """All numbers that can be the last one."""
     if len(board) == 1:

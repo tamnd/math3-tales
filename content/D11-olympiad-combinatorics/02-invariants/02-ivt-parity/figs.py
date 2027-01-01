@@ -2,7 +2,7 @@
 from itertools import combinations
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import N, OLIVER, SHAKES, THREE7, odd_guests, play
+from sums import OLIVER, SHAKES, THREE7, N, odd_guests, play
 
 TEXT = {
     'en': dict(
@@ -111,7 +111,7 @@ def islands(t, num):
         place = [(cx - 88, 60), (cx + 88, 60), (cx - 88, 250), (cx + 88, 250)]
         for p, q in combinations(place, 2):
             s.line(*p, *q, ORANGE, 2.5)
-        for (x, y), state in zip(place, states):
+        for (x, y), state in zip(place, states, strict=True):
             s.rect(x - 62, y - 28, 124, 56, '#fff', INK, 1.5, 9)
             for k, up in enumerate(state):
                 cup(s, x - 40 + 38 * k, y, up, t, .72)
@@ -127,7 +127,7 @@ def party(t, num):
     side = dict(A=1, B=1, C=1, D=-1, E=-1)
     for a, b in SHAKES:
         s.line(*place[a], *place[b], ORANGE, 3)
-    for g, name in zip('ABCDE', t['guests']):
+    for g, name in zip('ABCDE', t['guests'], strict=True):
         x, y = place[g]
         s.dot(x, y, INK, 7)
         d = side[g]
@@ -146,7 +146,7 @@ PICTURES = (goal, lambda t, num: rows(t, OLIVER), kinds, stones, islands, party,
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip(PICTURES, t['titles']), 1):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

@@ -95,7 +95,7 @@ def trip(t, num):
 
     def mid(p):
         return x0 + u * p[1] + u / 2, y0 + u * p[0] + u / 2
-    for k, (p, q) in enumerate(zip(way, way[1:])):
+    for p, q in zip(way, way[1:], strict=False):
         (a, b), (c, d) = mid(p), mid(q)
         f = 17 / u
         s.arrow(a + (c - a) * f, b + (d - b) * f, c - (c - a) * f, d - (d - b) * f, ORANGE, 2.5)
@@ -111,9 +111,9 @@ def rings(t, num):
     for cx, start, name in ((178, (1, 2, 3, 4), t['first']), (522, (1, 3, 2, 4), t['second'])):
         states = ring(start)
         places = [(cx + 132 * sin(2 * pi * k / 12), 182 - 132 * cos(2 * pi * k / 12)) for k in range(12)]
-        for (a, b), (c, d) in zip(places, places[1:] + places[:1]):
+        for (a, b), (c, d) in zip(places, places[1:] + places[:1], strict=True):
             s.line(a, b, c, d, ORANGE, 2.5)
-        for (x, y), state in zip(places, states):
+        for (x, y), state in zip(places, states, strict=True):
             u = 23
             for i, n in enumerate(state):
                 a, b = x - u + u * (i % 2), y - u + u * (i // 2)
@@ -136,7 +136,7 @@ PICTURES = (two, lambda t, num: one(t, num, OLIVER, (11, 12), t['after']), strol
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip(PICTURES, t['titles']), 1):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

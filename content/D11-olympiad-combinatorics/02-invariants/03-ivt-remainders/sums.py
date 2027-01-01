@@ -6,8 +6,8 @@ NAMES = 'RYB'
 
 def meet(box, pair):
     """One lizard of each of the two colours meets, and both take the third colour. None if one of them is not there."""
-    after = tuple(n - 1 if c in pair else n + 2 for c, n in zip(NAMES, box))
-    return after if min(after) >= 0 and all(n for c, n in zip(NAMES, box) if c in pair) else None
+    after = tuple(n - 1 if c in pair else n + 2 for c, n in zip(NAMES, box, strict=True))
+    return after if min(after) >= 0 and all(n for c, n in zip(NAMES, box, strict=True) if c in pair) else None
 
 
 def walk(box, meetings):
@@ -39,7 +39,7 @@ def reach(box):
 def alike(box):
     """The colours that all lizards can have at the end, with the number of meetings."""
     got, n = reach(box), sum(box)
-    return {c: got[end] for c, end in zip(NAMES, ((n, 0, 0), (0, n, 0), (0, 0, n))) if end in got}
+    return {c: got[end] for c, end in zip(NAMES, ((n, 0, 0), (0, n, 0), (0, 0, n)), strict=True) if end in got}
 
 
 if __name__ == '__main__':

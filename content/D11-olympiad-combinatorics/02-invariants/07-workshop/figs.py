@@ -2,7 +2,7 @@
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import COINS, GOALS, N, START, WISHES, row
+from sums import COINS, GOALS, START, WISHES, N, row
 
 TEXT = {
     'en': dict(
@@ -90,7 +90,7 @@ def wishes(t, num):
         s.rect(x - 13, 36, 26, 24, '#fff', INK, 1.5, 4)
         s.rect(x - 13, 36, 26, 24, FILL[c][0], None, 1, 4, FILL[c][1])
         s.text(x, 54, t['letters'][c], bold=True, size=15)
-    rows = [(t['start'], START)] + [(f"{t['wish']} {n}", row(w)) for n, w in zip('ABCD', WISHES)]
+    rows = [(t['start'], START)] + [(f"{t['wish']} {n}", row(w)) for n, w in zip('ABCD', WISHES, strict=True)]
     for i, (name, lit) in enumerate(rows):
         y = 90 + 52 * i
         if i == 0:
@@ -147,7 +147,7 @@ PICTURES = (hands, bag, wishes, boards, square, two_moves)
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip(PICTURES, t['titles']), 1):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

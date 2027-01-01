@@ -63,10 +63,10 @@ if __name__ == '__main__':
     assert sorted(dark(r)[0] for r in found if sum(r) == 11) == [2, 5, 8, 11]
     # a lever changes one lamp of each colour; levers k and k + 1 change only the lamps k and k + 3
     for k in range(1, 11):
-        assert all(abs(a - b) == 1 for r in everything for a, b in zip(colours(r), colours(pull(r, k))))
+        assert all(abs(a - b) == 1 for r in everything for a, b in zip(colours(r), colours(pull(r, k)), strict=True))
         assert {sum(pull(r, k)) - sum(r) for r in everything} == {-3, -1, 1, 3}
         if k < 10:
-            assert [i for i, (a, b) in enumerate(zip(START, after(START, [k, k + 1])[2]), 1) if a != b] == [k, k + 3]
+            assert [i for i, (a, b) in enumerate(zip(START, after(START, [k, k + 1])[2], strict=True), 1) if a != b] == [k, k + 3]
     # the sweep finds each allowed picture, and each picture with its own set of levers
     recipes = {}
     for goal in allowed:

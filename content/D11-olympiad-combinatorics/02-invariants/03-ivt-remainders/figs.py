@@ -65,7 +65,7 @@ def chip(s, x, y, c, t, r=15):
 def box(t, num):
     s = Sheet(700, 190)
     s.rect(8, 8, 684, 174, '#fff', INK, 2, 10)
-    for i, (c, n) in enumerate(zip(NAMES, START)):
+    for i, (c, n) in enumerate(zip(NAMES, START, strict=True)):
         y = 42 + 54 * i
         chip(s, 34, y, c, t)
         s.text(72, y + 6, n, bold=True, size=18)
@@ -86,7 +86,7 @@ def meeting(t, num):
             chip(s, x + dx * 2.7, 118, third, t, 13)
         s.arrow(x, 54, x, 92, ORANGE, 3)
         after = meet(START, pair)
-        for k, c in enumerate(NAMES):
+        for k in range(len(NAMES)):
             s.text(x - 60 + 60 * k, 170, START[k], GREY, size=15)
             s.text(x - 60 + 60 * k, 198, after[k], bold=True)
     return s
@@ -103,7 +103,7 @@ def chairs(s, cx, cy, left, t, r=58, k=1.0):
     for n in range(3):
         x, y = seat(cx, cy, n, r)
         s.rect(x - 23 * k, y - 23 * k, 46 * k, 46 * k, '#fff', INK, 1.5, 7)
-        here = [c for c, v in zip(NAMES, left) if v == n]
+        here = [c for c, v in zip(NAMES, left, strict=True) if v == n]
         for j, c in enumerate(here):
             chip(s, x + (j - (len(here) - 1) / 2) * 36, y, c, t, 15 * k)
         a = radians(-90 + 120 * n)
@@ -149,7 +149,7 @@ def wish(t, num):
             s.line(x - 28, 130, x - 28, 172, INK, 3)
             s.line(x + 28, 130, x + 28, 172, INK, 3)
             s.text(x, 162, n, bold=True, size=18)
-            here = [c for c, v in zip(NAMES, left) if v == n]
+            here = [c for c, v in zip(NAMES, left, strict=True) if v == n]
             for j, c in enumerate(here):
                 chip(s, x, 112 - 32 * j, c, t)
         s.text(cx, 222, name, bold=True)
@@ -163,7 +163,7 @@ def family(t, num):
     s.line(20, 240, 680, 240, INK, 2)
     for i, now in enumerate(boxes):
         cx = 110 + 240 * i
-        for k, (c, n) in enumerate(zip(NAMES, now)):
+        for k, (c, n) in enumerate(zip(NAMES, now, strict=True)):
             x, h = cx - 52 + 52 * k, 4 * n
             fill, opacity = FILL[c]
             if n:
@@ -206,7 +206,7 @@ PICTURES = (box, meeting, one_meeting, rounds, wish, family, paper, road)
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip(PICTURES, t['titles']), 1):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

@@ -160,7 +160,7 @@ def tub(t, num):
     x, w = 210, 420
     s.text(x + w / 2, 26, t['hour'], size=15)
     parts = ([(0, F(1, 3), BLUE)], [(0, F(1, 6), ORANGE)], [(0, F(1, 3), BLUE), (F(1, 3), F(1, 6), ORANGE)])
-    for i, (name, part) in enumerate(zip(t['tap'], parts)):
+    for i, (name, part) in enumerate(zip(t['tap'], parts, strict=True)):
         y = 44 + 56 * i
         s.text(16, y + 24, name, at='start', bold=True)
         s.rect(x, y, w, 38, '#fff', INK, 1.5, 4)
@@ -184,7 +184,7 @@ PICTURES = (machine, orders, rectangle, stairs, fair, tub, road)
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip(PICTURES, t['titles']), 1):
+    for n, (picture, title) in enumerate(zip(PICTURES, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 
