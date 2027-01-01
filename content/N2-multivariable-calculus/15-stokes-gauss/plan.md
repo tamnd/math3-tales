@@ -56,4 +56,4 @@ Each law is first seen on small pieces, in a picture and in a small table. The f
 - The land of the cranes has eight stones at its edge and gives 540 litres a second.
 - The hill of 15.7 is $f=x^2y$. Its corners have the heights 1, 4, 8 and 2, and the climbs are $+3$, $+4$, $-6$ and $-1$.
 - The bowl of the workshop has the speed $r-r^3$ and the curl $2-4r^2$. It is a model, and the tale says so.
-- What is taken on trust, and the tales say so: that each surface and each solid of the theorems can be cut into good pieces, and that one may go back beside a hole of the harmless kind (both volume G4); that the rate of change may be taken under the integral sign (15.6).
+- What is taken on trust, and the tales say so: that each surface and each solid of the theorems can be cut into good pieces, and that one may go back beside a hole of the harmless kind (both volume G4); that the rate of change may be taken under the integral sign, and that the law of the pull holds for a skin that runs through the mass (15.6).

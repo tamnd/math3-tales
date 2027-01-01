@@ -34,6 +34,9 @@ if __name__ == '__main__':
     # the same with small steps: T = x^2 in the middle of a layer has the second derivative 2
     h = 1e-3
     assert isclose(((1 + h)**2 - 2 + (1 - h)**2) / h**2, 2, rel_tol=1e-6)
+    # T = x^3 at 2 with the step 0.1: the neighbours minus twice the middle, divided by the square of the step, is 6x
+    low, high, step = Fraction(19, 10)**3, Fraction(21, 10)**3, Fraction(1, 10)
+    assert (low, high) == (Fraction(6859, 1000), Fraction(9261, 1000)) and (low - 16 + high) / step**2 == 12 == 6 * 2
     # the ball: outside as from one point, inside in proportion to r
     assert [pull(r) for r in (1, 2, 3)] == [1, Fraction(1, 4), Fraction(1, 9)] and pull(Fraction(1, 2)) == Fraction(1, 2)
     for r in (Fraction(1, 2), 1, 2):                       # flux through the globe: 4 pi times the mass inside

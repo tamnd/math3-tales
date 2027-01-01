@@ -21,15 +21,15 @@ TEXT = {
     'vi': dict(
         unit='lít mỗi giây', north='bắc', unknown='không ai vào', springs='mạch nước 540', lake='hồ −540 mỗi giây', holes='mạch 900, hố 360', out='ra 540',
         value='giá trị của biểu thức', place='vị trí', box='hộp nhỏ', stove='bếp lò', open='ngoài trời', keeps='giữ lại 30', gets='50 đến', gives='20 đi', degrees='{} độ',
-        pull='lực kéo', far='khoảng cách tới tâm', inside='trong quả cầu', outside='ngoài quả cầu',
+        pull='lực hút', far='khoảng cách tới tâm', inside='trong quả cầu', outside='ngoài quả cầu',
         road=[('Tám hòn đá', '540 lít mỗi giây chảy ra'), ('Sự cân bằng', 'mạch − thay đổi = ra'), ('Mọi cái hộp nhỏ', 'biểu thức bằng 0 mọi nơi'),
-              ('Hơi nóng trong tường', '10 − 2·30 + 80 = 30'), ('Một quả cầu nặng', 'chỉ tính khối lượng bên trong'), ('Chong chóng đứng yên', 'trường từ đâu mà ra?')],
+              ('Nhiệt trong tường', '10 − 2·30 + 80 = 30'), ('Một quả cầu nặng', 'chỉ tính phần bên trong'), ('Chong chóng đứng yên', 'trường từ đâu mà ra?')],
         titles=['Một vùng đất có tám hòn đá đánh số ở rìa. Ở bảy hòn mũi tên chỉ ra, ở hòn 3 mũi tên chỉ vào, mỗi mũi tên có số lít',
                 'Ba vùng đất có cùng một cái rìa: một vùng có mạch nước, một vùng có hồ đang hạ xuống, một vùng có mạch nước và một cái hố. Lần nào cũng có 540 chảy ra',
                 'Một đường cong cao 0,2 ở một điểm. Trên một cái hộp nhỏ quanh điểm ấy nó nằm phía trên mức 0,1',
                 'Ba lớp của một bức tường có 10, 30 và 80 độ. Từ phía nóng 50 đơn vị đến chỗ ở giữa, và 20 đơn vị đi sang phía lạnh',
-                'Đường cong của lực kéo đi lên thẳng tới 1 ở khoảng cách a, sau đó giảm còn một phần tư ở 2a và một phần chín ở 3a',
-                'Sáu ô: tám hòn đá, sự cân bằng, mọi cái hộp nhỏ, hơi nóng trong tường, một quả cầu nặng, chong chóng đứng yên']),
+                'Đường cong của lực hút đi lên thẳng tới 1 ở khoảng cách a, sau đó giảm còn một phần tư ở 2a và một phần chín ở 3a',
+                'Sáu ô: tám hòn đá, sự cân bằng, mọi cái hộp nhỏ, nhiệt trong tường, một quả cầu nặng, chong chóng đứng yên']),
 }
 
 
