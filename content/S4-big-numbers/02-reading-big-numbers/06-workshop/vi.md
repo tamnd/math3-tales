@@ -25,7 +25,7 @@ Chơi trên bàn: em viết 18020350 lên một băng giấy, viết liền, cá
 
 Xong mỗi lượt, em hỏi: có chữ số nào đổi chỗ không? Vì sao mảnh bên trái được phép ngắn hơn các mảnh kia?
 
-Bảng này dành cho người lớn, có đủ mọi số của trò chơi. Ở cột cuối, một vạn là mười nghìn, nên 7 vạn 0015 là bảy lần mười nghìn, thêm 15. Một ức ở đây là một trăm triệu. Trong truyện và trong trò chơi, ở chỗ hai chữ "vạn" và "ức" là chữ Hán.
+Bảng này dành cho người lớn, có đủ mọi số của trò chơi. Ở cột cuối, một vạn là mười nghìn, nên 7 vạn 0015 là bảy lần mười nghìn, thêm 15. Một ức ở đây là một trăm triệu. Trên các tấm thẻ của trò chơi, "vạn" và "ức" được viết bằng chữ Hán.
 
 | Gấp theo ba | Đọc | Gấp theo bốn |
 | --- | --- | --- |

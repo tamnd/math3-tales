@@ -25,7 +25,7 @@ On the table: write 18020350 on a strip of paper, without gaps and with all digi
 
 After each round ask: has any digit moved? And why may the left piece be shorter than the others?
 
-This table is for the grown-up. All the numbers of the play stand in it. In the last column, "wan" is the Chinese word for ten thousand, so 7 wan 0015 is seven times ten thousand, and 15 more. "Yi" stands for a hundred million. In the tale and in the play, signs take the place of these words.
+This table is for the grown-up. All the numbers of the play stand in it. In the last column, "wan" is the Chinese word for ten thousand, so 7 wan 0015 is seven times ten thousand, and 15 more. "Yi" stands for a hundred million. On the cards of the play, signs take the place of these words.
 
 | By threes | Read aloud | By fours |
 | --- | --- | --- |
