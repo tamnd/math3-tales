@@ -10,18 +10,18 @@ from sums import field, heap, reach, slab
 
 TEXT = {
     'en': dict(
-        east='east', north='north', m='{} m', floor='seen from above', side='seen from the side', round='round', square='square', bigger='larger round', area='{} m²',
+        east='east', north='north', m='{} m high', discs='whole discs', floor='seen from above', side='seen from the side', round='round', square='square', bigger='larger round', area='{} m²',
         bell='the bell', same='rectangle {} wide, 1 high', low='height 1/r', steep='height 1/r²', row='row: 0', first='column: 1', col='0', x='x, in metres',
         road=[('No wall', 'a fence that grows'), ('No minus', 'sums only go up'), ('Any fence', 'round or square'), ('Level slices', 'the heap holds π'),
               ('A bell', 'its area is √π'), ('Plus and minus', 'first take them as plus')],
         titles=['A heap on a floor without an end', 'A square fence between two round fences', 'Level slices of the heap', 'The area under the bell', 'Two heaps without a top',
                 'A heap and a pit in each row', 'The road of the tale']),
     'vi': dict(
-        east='đông', north='bắc', m='{} m', floor='nhìn từ trên xuống', side='nhìn từ bên cạnh', round='tròn', square='vuông', bigger='tròn lớn hơn', area='{} m²',
+        east='đông', north='bắc', m='cao {} m', discs='cả hình tròn', floor='nhìn từ trên xuống', side='nhìn từ bên cạnh', round='tròn', square='vuông', bigger='tròn lớn hơn', area='{} m²',
         bell='cái chuông', same='hình chữ nhật rộng {}, cao 1', low='cao 1/r', steep='cao 1/r²', row='hàng: 0', first='cột: 1', col='0', x='x, tính bằng mét',
-        road=[('Không có tường', 'hàng rào lớn dần'), ('Không có dấu trừ', 'tổng chỉ tăng'), ('Rào nào cũng được', 'tròn hay vuông'), ('Lát nằm ngang', 'đống tuyết chứa π'),
+        road=[('Không có tường', 'hàng rào lớn dần'), ('Không có dấu trừ', 'tổng chỉ tăng'), ('Rào nào cũng được', 'tròn hay vuông'), ('Mặt cắt ngang', 'đống tuyết chứa π'),
               ('Cái chuông', 'diện tích bằng √π'), ('Cộng và trừ', 'thử toàn cộng trước')],
-        titles=['Đống tuyết trên một cái sàn vô tận', 'Rào vuông nằm giữa hai rào tròn', 'Những lát nằm ngang của đống tuyết', 'Diện tích dưới cái chuông', 'Hai đống tuyết không có đỉnh',
+        titles=['Đống tuyết trên một cái sàn vô tận', 'Rào vuông nằm giữa hai rào tròn', 'Các mặt cắt ngang của đống tuyết', 'Diện tích dưới cái chuông', 'Hai đống tuyết không có đỉnh',
                 'Mỗi hàng một ụ và một hố', 'Con đường của truyện']),
 }
 
@@ -45,8 +45,8 @@ def first(t, num):
         ring(s, m, d, BLUE, 1.8, shade)
     s.dot(*m(0, 0), INK, 4)
     s.text(m(0, 0)[0], m(0, 0)[1] - 12, t['m'].format(num(1)), bold=True, size=15)
-    s.text(m(0, -1)[0], m(0, -1)[1] + 22, t['m'].format(num(heap(1, 0), 2)), bold=True, size=15)
-    s.text(m(0, -2)[0], m(0, -2)[1] - 10, t['m'].format(num(heap(2, 0), 2)), bold=True, size=15)
+    s.text(m(0, -1)[0], m(0, -1)[1] + 19, t['m'].format(num(heap(1, 0), 2)), bold=True, size=15)
+    s.text(m(0, -2)[0], m(0, -2)[1] - 18, t['m'].format(num(heap(2, 0), 2)), bold=True, size=15)
     m.marks((-2, -1, 0, 1, 2), (-2, -1, 0, 1, 2), num, -a, -a)
     s.text(560, 30, t['floor'], size=15)
     return s
@@ -70,23 +70,25 @@ def fences(t, num):
 
 def slices(t, num):
     s = Sheet(700, 330)
-    x0, y0, u, v, a = 200, 275, 84, 200, 2
+    x0, y0, u, v, a = 180, 275, 74, 200, 2
     curve = [(x0 + u * k / 20, y0 - v * heap(k / 20, 0)) for k in range(-20 * a, 20 * a + 1)]
     s.poly([(x0 - a * u, y0), *curve, (x0 + a * u, y0)], SNOW, None)
-    m = Map(s, 545, 165, 72)
+    m = Map(s, 458, 160, 65)
     ring(s, m, reach(.1), INK, 1.5, SNOW)
-    for z, colour in ((.1, ORANGE), (.5, BLUE), (.8, INK)):
+    s.text(572, 62, t['discs'], at='start', size=15)
+    for z, colour, tip, y in ((.1, ORANGE, .75, 92), (.5, BLUE, .5, 128), (.8, INK, .1, 164)):
         w = reach(z)
         s.line(x0 - u * w, y0 - v * z, x0 + u * w, y0 - v * z, colour, 5)
         s.text(x0 + u * w + 12, y0 - v * z - 4, num(z), colour, at='start', bold=True, size=15)
         ring(s, m, w, colour, 2.6, {.1: '#f7e3cb', .5: SIDE, .8: '#ffffff'}[z])
-        s.text(m(0, 0)[0], m(0, -w)[1] - 8 if z < .8 else m(0, 0)[1] + 5, t['area'].format(num(slab(z), 2)), colour, bold=True, size=15)
+        s.line(*m(w * sqrt(1 - tip**2), w * tip), 566, y - 5, colour, 1.3)
+        s.text(572, y, f'{num(z)}: ' + t['area'].format(num(slab(z), 2)), colour, at='start', bold=True, size=15)
     s.curve(curve, BLUE, 2.4)
     s.line(x0 - a * u, y0, x0 + a * u, y0, INK, 2)
     for k in range(-2, 3):
         s.text(x0 + k * u, y0 + 20, num(k), GREY, size=14)
     s.text(x0, y0 + 44, t['side'], size=15)
-    s.text(545, y0 + 44, t['floor'], size=15)
+    s.text(458, y0 + 44, t['floor'], size=15)
     return s
 
 

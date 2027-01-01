@@ -64,6 +64,7 @@ if __name__ == '__main__':
         low = exp(-a * a)  # the round fence in slices: full discs below the height low, smaller ones above
         assert isclose(pi * a * a * low + middle(slab, low, 1, 20000), round_(a), rel_tol=1e-4)
     assert isclose(middle(slab, 0, 1, 200000), pi, rel_tol=1e-5)
+    assert [round(z * log(z), 4) for z in (.1, .01, .001)] == [-.2303, -.0461, -.0069] and round(log(10), 1) == 2.3
     for z in (.1, .5, .8):
         assert isclose(heap(reach(z), 0), z) and isclose(pi * reach(z)**2, slab(z))
     assert [round(reach(z), 2) for z in (.1, .5, .8)] == [1.52, .83, .47]

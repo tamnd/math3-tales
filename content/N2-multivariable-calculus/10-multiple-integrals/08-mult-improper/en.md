@@ -40,15 +40,15 @@ All the sums of this chapter need a floor of finite size. So Alice put up a fenc
 | Square, side $2a$ | 2.231 | 3.112 | 3.141 | 3.142 |
 | Round, radius $a$ | 1.986 | 3.084 | 3.141 | 3.142 |
 
-(The table gives cubic metres, and it was calculated elsewhere.) No height is below $0$. So a larger fence can only add snow, and the numbers rise. Numbers that only rise can do just two things: they pass every bound, or they come as near as one wants to one certain number. Here they settle down. This certain number is called the **improper integral** over the whole plane:
+(The table gives cubic metres, and a computer has added the many fields. For the round fences the first question at the end finds a formula.) No height is below $0$. So a larger fence can only add snow, and the numbers rise. Numbers that only rise can do just two things: they pass every bound, or they come as near as one wants to one certain number. Here they settle down. This certain number is called the **improper integral** over the whole plane:
 
 $$\iint_{\mathbb R^2}f\,dA=\lim_{a\to\infty}\iint_{[-a,a]^2}f\,dA$$
 
-The sign $\mathbb R^2$ means the whole endless floor. If the numbers pass every bound, one says that the integral is infinite.
+The sign $\mathbb R^2$ means the whole endless floor. When the numbers settle down, one says that the integral **converges**. If they pass every bound, the integral is infinite, and one says that it **diverges**.
 
 "And if I prefer a round fence?" asked Oliver, who had only a rope with him.
 
-Then he gets the same. A round fence with the radius $a$ fits into the square fence, and the square fits into a round one with the radius $a\sqrt2$. Since no height is below $0$, the snow in the square lies between the snow in the two round fences. When both of these go to the same number, the square has no other choice. This works for all fences that grow over the whole floor, if each fits into some later one of the other kind.
+Then he gets the same. A round fence with the radius $a$ fits into the square fence, and the square fits into a round one with the radius $a\sqrt2$. Since no height is below $0$, the snow in the square lies between the snow in the two round fences. When both of these go to the same number, the square has no other choice. The same reason holds for other fences, for example for rectangles that are twice as long as wide. Each of them must fit into a large square, and each square must fit into one of them as soon as they are large enough.
 
 ![Figure 2. The square fence lies between two round fences. So does its snow.](figs/02-en.svg)
 
@@ -62,7 +62,7 @@ Here $r$ is the distance from the middle. For $z$ between $0$ and $1$ the logari
 
 ![Figure 3. Three level slices at the heights 0.8, 0.5 and 0.1, from the side and from above. The heights are drawn larger than the widths.](figs/03-en.svg)
 
-As in Tale 10.5, the volume is the integral of the areas of the slices. An antiderivative of $-\ln z$ is $z-z\ln z$. It is $1$ at $z=1$, and it goes to $0$ when $z$ goes to $0$. Therefore
+As in Tale 10.5, the volume is the integral of the areas of the slices. An antiderivative of $-\ln z$ is $z-z\ln z$. It is $1$ at $z=1$. But what does it do near $z=0$, where the logarithm falls without a bound? Look at $z\ln z$ for $z=0.1$, $0.01$ and $0.001$: it is about $-0.23$, $-0.046$ and $-0.0069$. With each step $z$ becomes ten times smaller, while the logarithm only falls by $2.3$ more. So the factor $z$ wins, and $z\ln z$ goes to $0$. Therefore
 
 $$\iint_{\mathbb R^2}e^{-x^2-y^2}\,dA=\int_0^1-\pi\ln z\,dz=\pi$$
 
@@ -93,7 +93,8 @@ Again the knife is held level. Above the height $1$ a slice of the first heap ha
 | Snow with the height $\frac1r$ | 5.97 | 6.25 | 6.28 |
 | Snow with the height $\frac1{r^2}$ | 10.38 | 17.61 | 24.84 |
 
-The first row goes to $\pi+\pi=2\pi$ cubic metres. In the second row each new zero adds the same $\pi\ln10\approx7.23$ cubic metres, and this never ends. No milk is enough for that heap. In general the height $\frac1{r^p}$ has a finite volume over this floor exactly when $p<2$.
+The first row goes to $\pi+\pi=2\pi$ cubic metres. In the second row each new zero adds the same $\pi\ln10\approx7.23$ cubic metres, and this never ends. No milk is enough for that heap.
+What decides is how fast the slices shrink. For the height $\frac1{r^p}$ the slice at the height $z$ has the radius $z^{-1/p}$ and the area $\pi z^{-2/p}$. For $p=1$ this is $\frac\pi{z^2}$, for $p=2$ it is $\frac\pi z$. From N1, the volume on functions of one variable, we know that $\int_1^\infty\frac{dz}{z^q}$ is finite exactly when $q>1$. Here $q=\frac2p$. So the heap has a finite volume exactly when $p<2$, and $\frac1{r^2}$ is the first one that nobody can pay for.
 
 ## Heaps and pits
 
@@ -103,9 +104,9 @@ But we have used all the time that no height is below $0$. Take an endless floor
 
 ![Figure 6. Each row has a heap (+1) and a pit (−1). The thick fence holds four heaps and three pits. The thin one, a field wider, also holds the fourth pit.](figs/06-en.svg)
 
-Count by rows: each row makes $0$, so everything makes $0$. Count by columns: the first column has only a heap, and each other column has a pit and a heap. So everything makes $1$. Square fences always give $1$, and fences that are one field wider always give $0$. The snow does not have a wrong amount here. It has none.
+Count by rows: each row makes $0$, so everything makes $0$. Count by columns: the first column has only a heap, and each other column has a pit and a heap. So everything makes $1$. Square fences always give $1$, and fences that are one field wider always give $0$. So the snow on this floor has no definite amount.
 
-The cure is a question that one asks first: how much would it be if every pit were a heap as well? Here that is endlessly much. But if $|f|$ has a finite integral, the heaps alone and the pits alone have finite integrals too. Each of the two numbers is the same for all fences, and so is their difference.
+One avoids this with a question that one asks first: how much would it be if every pit were a heap as well? Here that is endlessly much. But if $|f|$ has a finite integral, the heaps alone and the pits alone have finite integrals too. In each of the two there is no minus any more, so each has one value for all fences. Then their difference has one value too.
 
 ## The road so far
 
@@ -127,9 +128,9 @@ The milkman paid, closed the last door and hung the knife back on its nail. Some
 >
 > **A heap without a top:** the integral of $\frac1{r^p}$ over the disc of radius $1$ is finite exactly when $p<2$, and then it is $\frac{2\pi}{2-p}$.
 >
-> **Plus and minus:** if $\iint_{\mathbb R^2}|f|\,dA$ is finite, then $\iint_{\mathbb R^2}f\,dA$ does not depend on the fences either.
+> **Plus and minus:** let $f$ be continuous on $\mathbb R^2$. If $\iint_{\mathbb R^2}|f|\,dA$ is finite, then $\iint_{\mathbb R^2}f\,dA$ does not depend on the fences either.
 
-How to read the signs: $\lim_{a\to\infty}$ is the number to which the integrals come as near as one wants when $a$ gets large. The distance is $r=\sqrt{x^2+y^2}$. For the heap without a top one first leaves out a small disc around the middle and then lets it shrink. Above the height $1$ its slices have the radius $z^{-1/p}$ and the area $\pi z^{-2/p}$, and $\int_1^\infty z^{-2/p}\,dz$ is finite only for $\frac2p>1$. $|f|$ is the height in which every pit has become a heap.
+How to read the signs: $\lim_{a\to\infty}$ is the number to which the integrals come as near as one wants when $a$ gets large. The distance is $r=\sqrt{x^2+y^2}$. For the heap without a top one first leaves out a small disc around the middle and then lets it shrink. And $|f|$ is the height in which every pit has become a heap.
 
 ## Alice's notebook
 
