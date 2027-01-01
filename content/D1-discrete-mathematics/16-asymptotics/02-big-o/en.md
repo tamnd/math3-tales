@@ -50,7 +50,7 @@ This answers the question of the last tale. The machine makes every search three
 | It has a whistle, shrill and loud.
 | And Oliver hangs tag by tag
 | Upon his board, and seems to lag.
-
+|
 | At forty boats he's far behind,
 | But let the harbour grow: you'll find
 | He draws up slowly to its side,
@@ -120,7 +120,7 @@ On hook 14 hung two tags. One of the two boats got a new number, and since then 
 | The lid can cover all.
 | We raise it by as much, and then
 | No count will be too tall.
-
+|
 | But $C$ times $n$, for all its height,
 | Is no lid for a square.
 | When $n$ is more than $C$, the light

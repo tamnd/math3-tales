@@ -72,7 +72,7 @@ After the seventh look the east pile is empty, and the 90 goes on without a look
 | In each the small before the tall.
 | Compare two heads, and not all eight,
 | To find the smallest of them all.
-
+|
 | He goes. The next one steps ahead,
 | And two heads are compared once more.
 | When one queue ends, the other's head
@@ -135,7 +135,7 @@ Alice went to the bottom drawer once more and took out the second book, the one 
 | Then four of two, then two of four.
 | Each round makes one pile of each pair,
 | So after three we merge no more.
-
+|
 | Lay out the double, and one round
 | Is all that you will have to add.
 | A thousand slips lay on the ground,

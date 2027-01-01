@@ -28,7 +28,7 @@ Một ông khách hỏi chiếc áo mưa xanh. Hai bạn dò danh sách từ tr�
 | lại ghi móc bốn, thế là giằng co.
 | Bên này kéo lại bếp lò,
 | bên kia ra cửa, toạc cho một đường.
-
+|
 | Áo mưa nằm ghế, thấy thương:
 | chủ tra sổ mãi, không tường áo đâu.
 | Riêng đôi đỏ, xám bên nhau,
@@ -122,7 +122,7 @@ Năm chiếc áo đã về nhà, nhưng phép thử ấy thì ngày nào cũng c
 | bay ra một mũi tên.
 | Chẳng áo nào hai mũi,
 | chẳng áo nào bị quên.
-
+|
 | Còn móc thì tùy móc:
 | móc nhiều áo chen nhau,
 | móc suốt đêm để trống,

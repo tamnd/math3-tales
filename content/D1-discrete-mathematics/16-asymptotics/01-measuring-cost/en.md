@@ -70,7 +70,7 @@ Oliver was delighted, and he did the same with the first book, because it lay on
 | There is no need for you to look
 | At any page beneath the cat.
 | A sorted book makes sure of that.
-
+|
 | But if the numbers stand pell-mell,
 | What lies beneath him, who can tell?
 | The boat you want may well be there,
@@ -120,7 +120,7 @@ The man got his answer, and the pilot got into her boat, though it was late and 
 | Count looks, and leave the clock behind.
 | Read line by line: the worst you do
 | Is read the thousand entries through.
-
+|
 | But sorted numbers, cut in two,
 | Leave only half of them to you.
 | Five hundred, then two-fifty, then
