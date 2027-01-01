@@ -9,26 +9,26 @@ TEXT = {
     'en': dict(
         tray='the paper in the tray', out='the mountain', p='P', at='(2, θ)', there='(1.2, 1.6)', steps=('(1, 0)', '(0, 1)', '(0.6, 0.8)', '(−1.6, 1.2)'), names=('r', 'θ', 'x', 'y'),
         flat='area on the paper 6.28', round='area outside 9.42',
-        clocks=('clock t', 'clock u'), sums='sum 1',
+        clocks=('clock t', 'clock s'), sums='sum 1',
         faces=('the front', 'the back'), signs=('+ 3π', '− 3π'), east=('east', 'west'),
-        grind='grind', carry='carry in', height='x²y', far='2xy dx + x² dy', near='r³ cos²θ sin θ', end='3.456 dr − 4.416 dθ', where=('on the mountain', 'on the paper'),
+        grind='grind', carry='carry in', height='x²y', far='2xy dx + x² dy', near='r³ cos²θ sin θ', end='3.456 dr − 4.416 dθ', place='at r = 2, cos θ = 0.6', where=('on the mountain', 'on the paper'),
         road=[('Two steps', 'from the paper outside'), ('The pullback', 'the numbers come in'), ('The brackets', 'dx ∧ dy = r dr ∧ dθ'), ('Two clocks', 'one road, one sum'), ('The glass map', 'the minus stays'), ('Mill and tray', 'both orders agree')],
-        titles=['Left squared paper with r and theta and two small steps at r = 2, right x and y with the circle of radius 2 and two arrows (0.6, 0.8) and (minus 1.6, 1.2) at the place (1.2, 1.6)',
+        titles=['Left squared paper with r and theta and two steps at r = 2, right x and y with the circle of radius 2 and two arrows (0.6, 0.8) and (minus 1.6, 1.2) at the place (1.2, 1.6)',
                 'Left a rectangle of small squares, r from 1 to 2 and theta from 0 to 2 pi, right the ring with the same pieces; three pieces are coloured in both',
-                'The road from (0, 0) to (1, 1) twice, left with the dots of the clock t, right with the dots of the clock u, close together at first and far apart at the end',
+                'The road from (0, 0) to (1, 1) twice, left with the dots of the clock t, right with the dots of the clock s, close together at first and far apart at the end',
                 'A glass map with a ring and a round arrow from the front and from the back, where the arrow turns the other way, with a cat beside it',
                 'Four boxes in a square: x squared y, 2xy dx + x squared dy, r cubed cos squared theta sin theta, and 3.456 dr minus 4.416 d theta, joined by arrows for grinding and carrying in',
                 'Six boxes: two steps, the pullback, the brackets, two clocks, the glass map, mill and tray']),
     'vi': dict(
         tray='tờ giấy trong khay', out='ngọn núi', p='P', at='(2; θ)', there='(1,2; 1,6)', steps=('(1; 0)', '(0; 1)', '(0,6; 0,8)', '(−1,6; 1,2)'), names=('r', 'θ', 'x', 'y'),
         flat='diện tích trên giấy 6,28', round='diện tích ngoài kia 9,42',
-        clocks=('đồng hồ t', 'đồng hồ u'), sums='tổng bằng 1',
+        clocks=('đồng hồ t', 'đồng hồ s'), sums='tổng bằng 1',
         faces=('mặt trước', 'mặt sau'), signs=('+ 3π', '− 3π'), east=('đông', 'tây'),
-        grind='xay', carry='mang về', height='x²y', far='2xy dx + x² dy', near='r³ cos²θ sin θ', end='3,456 dr − 4,416 dθ', where=('trên núi', 'trên giấy'),
-        road=[('Hai bước đi', 'từ tờ giấy ra ngoài'), ('Kéo lùi', 'những con số vào nhà'), ('Mở ngoặc', 'dx ∧ dy = r dr ∧ dθ'), ('Hai đồng hồ', 'một đường, một tổng'), ('Bản đồ kính', 'dấu trừ ở lại'), ('Cối và khay', 'hai thứ tự như nhau')],
-        titles=['Bên trái là giấy kẻ ô với r và theta cùng hai bước nhỏ tại r = 2, bên phải là x và y với đường tròn bán kính 2 và hai mũi tên (0,6; 0,8) và (trừ 1,6; 1,2) tại chỗ (1,2; 1,6)',
+        grind='xay', carry='mang về', height='x²y', far='2xy dx + x² dy', near='r³ cos²θ sin θ', end='3,456 dr − 4,416 dθ', place='tại r = 2, cos θ = 0,6', where=('trên núi', 'trên giấy'),
+        road=[('Hai bước đi', 'từ tờ giấy ra ngoài'), ('Kéo lùi', 'những con số vào nhà'), ('Mở ngoặc', 'dx ∧ dy = r dr ∧ dθ'), ('Hai đồng hồ', 'một đường, một tổng'), ('Bản đồ kính', 'dấu trừ ở lại'), ('Cối và khay', 'thứ tự nào cũng được')],
+        titles=['Bên trái là giấy kẻ ô với r và theta cùng hai bước tại r = 2, bên phải là x và y với đường tròn bán kính 2 và hai mũi tên (0,6; 0,8) và (trừ 1,6; 1,2) tại chỗ (1,2; 1,6)',
                 'Bên trái là hình chữ nhật gồm các ô nhỏ, r từ 1 đến 2 và theta từ 0 đến 2 pi, bên phải là vành khuyên với cùng những mẩu ấy; ba mẩu được tô màu ở cả hai bên',
-                'Con đường từ (0; 0) đến (1; 1) vẽ hai lần, bên trái với các chấm của đồng hồ t, bên phải với các chấm của đồng hồ u, lúc đầu sát nhau và về cuối xa nhau',
+                'Con đường từ (0; 0) đến (1; 1) vẽ hai lần, bên trái với các chấm của đồng hồ t, bên phải với các chấm của đồng hồ s, lúc đầu sát nhau và về cuối xa nhau',
                 'Tấm bản đồ kính có vành khuyên và mũi tên vòng, nhìn từ mặt trước và từ mặt sau, ở mặt sau mũi tên quay chiều kia, bên cạnh có một con mèo',
                 'Bốn ô xếp thành hình vuông: x bình phương y, 2xy dx + x bình phương dy, r lập phương cos bình phương theta sin theta, và 3,456 dr trừ 4,416 d theta, nối bằng các mũi tên xay và mang về',
                 'Sáu ô: hai bước đi, kéo lùi, mở ngoặc, hai đồng hồ, bản đồ kính, cối và khay']),
@@ -114,6 +114,7 @@ def square(t, num):
         s.rect(x - 110, y - 26, 220, 52, fill, INK, 1.4, r=5), s.text(x, y + 7, words, bold=True, size=18)
     a, b, c, d = (230, 74), (560, 74), (230, 220), (560, 220)
     box(*a, t['height'], SAND), box(*b, t['far'], SAND), box(*c, t['near'], '#dfe9f2'), box(*d, t['end'], '#dfe9f2')
+    s.text(560, 268, t['place'], size=15)
     for y in (74, 220):
         s.arrow(345, y, 445, y, ORANGE, 4, head=13), s.text(395, y - 12, 'd', ORANGE, bold=True, italic=True, size=20), s.text(395, y + 24, t['grind'], ORANGE, size=15)
     for x in (230, 560):

@@ -21,9 +21,9 @@ $$\mathbf P(r,\theta)=(r\cos\theta,\ r\sin\theta).$$
 
 Alice took the point with $r=2$ and with the angle for which $\cos\theta=0.6$ and $\sin\theta=0.8$. Out there this is the place $(1.2,\,1.6)$.
 
-Now take a step on the paper, one to the right, so that only $r$ grows. Out there this is the step $(0.6,\,0.8)$, straight away from the rock. And a step up on the paper, so that only the angle grows, is out there at this moment a step along the circle, $(-1.6,\,1.2)$. These numbers are the slopes of the two formulas, by $r$ and by $\theta$: the columns of the Jacobian matrix from Chapter 5.
+Now take a step on the paper, one to the right, so that only $r$ grows. Out there this is the step $(0.6,\,0.8)$, straight away from the rock. And a step up on the paper, so that only the angle grows, is out there the step $(-1.6,\,1.2)$. It points along the tangent of the circle and is 2 long, because at the distance 2 one walks 2 units for each unit of the angle. These numbers are the slopes of the two formulas, by $r$ and by $\theta$: the columns of the Jacobian matrix from Chapter 5.
 
-![Figure 1. Left the paper in the tray, right the mountain. The two small steps on the paper become two arrows outside.](figs/01-en.svg)
+![Figure 1. Left the paper in the tray, right the mountain. The two steps on the paper become two arrows outside, and the blue one touches the circle.](figs/01-en.svg)
 
 Out there sit the eaters, $dx$ and $dy$. They only eat steps on the mountain. So Alice sent them her steps, and they sent back numbers.
 
@@ -32,15 +32,15 @@ Out there sit the eaters, $dx$ and $dy$. They only eat steps on the mountain. So
 | $(1,0)$ | $(0.6,\,0.8)$ | $0.6$ | $0.8$ |
 | $(0,1)$ | $(-1.6,\,1.2)$ | $-1.6$ | $1.2$ |
 
-Whoever sits at the table does not notice anything of the way there and back. For him a thing sits on the paper that eats a step on the paper and says a number, in the first case $0.6\,dr-1.6\,d\theta$ and in the second $0.8\,dr+1.2\,d\theta$. So $dx$ has been brought in, and the mountain is still outside. Professor Abel, who was wringing out the cloth, told them the name for it. The form on the paper is called the **pullback** of the form out there, and one writes $\mathbf P^*dx$. The star says: send the step out, and bring the number in.
+Whoever sits at the table does not notice anything of the way there and back. For him a thing sits on the paper that eats a step on the paper and says a number, in the first case $0.6\,dr-1.6\,d\theta$ and in the second $0.8\,dr+1.2\,d\theta$. Professor Abel, who was wringing out the cloth, told them the name for it. The form on the paper is called the **pullback** of the form out there, and one writes $\mathbf P^*dx$. The star says: send the step out, and bring the number in.
 
 ::: {.verse}
 **Room for a Mountain**
 
 | The mountain was too big to bring,
 |     The door was far too small.
-| So carry in the question, please,
-|     And leave outside the wall.
+| So bring the question in, and leave
+|     The snow and rocks and all.
 |
 | You make a step upon the tray
 |     And send it up the hill.
@@ -68,28 +68,28 @@ $$\int_0^{2\pi}\int_1^2 r\,dr\,d\theta=2\pi\cdot\tfrac32=3\pi\approx9.42.$$
 
 ## The same road by another clock
 
-A road can be brought in as well. Then the tray is only a ruler, and on it stands the time. The road $(t,t^2)$ with the form $y\,dx+x\,dy$ was done in Tale 16.2, and on the ruler the form was $3t^2dt$. What if somebody walks the same road by another clock, at first slowly and then faster? Let his time be $u$, with $t=u^2$. Then he is at $(u^2,u^4)$, and with $dx=2u\,du$, $dy=4u^3du$ the form on his ruler is $u^4\cdot2u\,du+u^2\cdot4u^3\,du=6u^5\,du$.
+A road can be brought in as well. Then the tray is only a ruler, and on it stands the time. The road $(t,t^2)$ with the form $y\,dx+x\,dy$ was done in Tale 16.2, and on the ruler the form was $3t^2dt$. What if somebody walks the same road by another clock, at first slowly and then faster? Let his time be $s$, with $t=s^2$. Then he is at $(s^2,s^4)$, and with $dx=2s\,ds$, $dy=4s^3ds$ the form on his ruler is $s^4\cdot2s\,ds+s^2\cdot4s^3\,ds=6s^5\,ds$.
 
 | Clock | Where one is at half time | Form on the ruler | Sum from 0 to 1 |
 |---|---|---|---:|
 | $t$ | $(0.5,\,0.25)$ | $3t^2\,dt$ | $1$ |
-| $u$, with $t=u^2$ | $(0.25,\,0.0625)$ | $6u^5\,du$ | $1$ |
+| $s$, with $t=s^2$ | $(0.25,\,0.0625)$ | $6s^5\,ds$ | $1$ |
 
 ![Figure 3. The same road with the dots of two clocks, ten dots each. The distances between the dots are different, the sum is the same.](figs/03-en.svg)
 
-It had to be so. If one writes $t=u^2$ and $dt=2u\,du$ into $3t^2dt$, the result is $3u^4\cdot2u\,du=6u^5du$. That is the substitution rule from volume N1, which in school one learns as a trick. Here it says that one may carry the form back in one go or in two.
+It had to be so. If one writes $t=s^2$ and $dt=2s\,ds$ into $3t^2dt$, the result is $3s^4\cdot2s\,ds=6s^5ds$. That is the substitution rule from volume N1, which in school one learns as a trick. Here it says: one may carry the form from the road to the ruler of $t$ and from there to the ruler of $s$, or straight to the ruler of $s$. The result is the same.
 
 ## The glass map
 
 For the last check Sevlumma fetched the map that she had drawn on glass, so that one could lay it over the paper. Oliver laid it over, and the strip came out as $-3\pi$.
 
-He laid it down once more, and calculated it once more. It was still as if somebody had to bring snow. Then Euclid walked across the glass, and his paw prints were on the wrong side: the glass was lying with its back up.
+He laid it down once more, and calculated it once more. It was still $-3\pi$, as if there were less than no snow up there. Then Euclid walked across the glass, and his paw prints were on the wrong side: the glass was lying with its back up.
 
 Turned over, east becomes west, so the map is $(x,y)\mapsto(-x,y)$, and $dx$ becomes $-dx$. Therefore $dx\wedge dy$ becomes $-dx\wedge dy$.
 
 ![Figure 4. The glass map from the front and from the back. The round arrow turns counterclockwise on the left and clockwise on the right.](figs/04-en.svg)
 
-In Chapter 11 there were bars round the determinant, and they threw away such a minus. A form keeps it. In general, for a map from a flat piece with two directions into a land with two directions, $dx\wedge dy$ becomes the determinant of the Jacobian matrix times $du\wedge dv$, without bars. So one has to say beforehand which side of the map is up. If the determinant is positive everywhere, and no two points of the paper lie on the same place, then the sum on the paper is the sum out there. If it is negative everywhere, one gets the opposite number.
+In Chapter 11 there were bars round the determinant, and they threw away such a minus. A form keeps it. In general, take a flat piece of paper whose two directions are called $u$ and $v$, and any map from it into the land of $x$ and $y$. Then $dx\wedge dy$ becomes the determinant of the Jacobian matrix times $du\wedge dv$, without bars. So one has to say beforehand which side of the map is up. If the determinant is positive everywhere, and no two points of the paper lie on the same place, then the sum on the paper is the sum out there. If it is negative everywhere, one gets the opposite number.
 
 ## First the mill or first the tray?
 
@@ -97,9 +97,19 @@ One more thing must be certain. The mill from Tale 16.4 stands in the kitchen. D
 
 Alice tried it with the height $x^2y$ at the same place as before, $r=2$. *First grind:* this gives $2xy\,dx+x^2\,dy$, and at $(1.2,\,1.6)$ it is $3.84\,dx+1.44\,dy$. Carried in, this becomes $3.84\,(0.6\,dr-1.6\,d\theta)+1.44\,(0.8\,dr+1.2\,d\theta)$, and that is $3.456\,dr-4.416\,d\theta$. *First carry in:* the height is $r^3\cos^2\theta\sin\theta$. Its slope by $r$ is $3r^2\cos^2\theta\sin\theta=3.456$, and its slope by $\theta$ is $r^3(\cos^3\theta-2\cos\theta\sin^2\theta)=-4.416$.
 
-![Figure 5. Two ways from the height on the mountain to the slopes on the paper. Both end at the same form.](figs/05-en.svg)
+![Figure 5. Two ways from the height on the mountain to the slopes on the paper. Both end at the same form, and the last box shows it at the place with r = 2 and cos θ = 0.6.](figs/05-en.svg)
 
-For a height this is the chain rule from Chapter 5. For the other forms it follows from it, because $dx$ and $dy$ themselves come out of the mill. They are carried in as $d(r\cos\theta)$ and $d(r\sin\theta)$, and when these are put into the mill again, they give 0. So only the numbers in front are ground, and those are heights.
+For a height this is the chain rule from Chapter 5. In particular $x$ and $y$ are heights. So $dx$ is carried in as $d(r\cos\theta)$ and $dy$ as $d(r\sin\theta)$.
+
+For a form that already eats a step, Alice took $x\,dy$. *First grind:* this gives $dx\wedge dy$, and carried in
+
+$$d(r\cos\theta)\wedge d(r\sin\theta).$$
+
+*First carry in:* this gives $r\cos\theta\;d(r\sin\theta)$, a height times a form. By the product rule of Tale 16.4 the mill makes two pieces of it:
+
+$$d(r\cos\theta)\wedge d(r\sin\theta)+r\cos\theta\;d\,d(r\sin\theta).$$
+
+In the second piece something goes through the mill twice, so it is 0. The first piece is the same as before, and the brackets make $r\,dr\wedge d\theta$ of it. Every other form is a sum of such pieces, with a height in front and some $dx$ and $dy$ behind. In each of them only the height in front is ground, and the rest gives 0. So the two orders always agree.
 
 ## The road so far
 
@@ -116,9 +126,9 @@ The last white corner got its number, $9.42$, and the puddle was dry. Sevlumma w
 |     Then throw the x away.
 |
 | The factor r need not be learned,
-|     It comes without a call
+|     It comes out on its own
 | When all the brackets are undone
-|     And noughts swept off the hall.
+|     And every nought is thrown.
 |
 | Go fast or slow along the road,
 |     The sum remains the same.
@@ -126,7 +136,7 @@ The last white corner got its number, $9.42$, and the puddle was dry. Sevlumma w
 |     Has minus in its name.
 :::
 
-Now it was past midnight, and everything that was bent out there could be brought onto a flat piece of paper: roads onto a ruler, nets and rings onto a tray. And what was inside a round thing would fit into a box. So only one question remained, and it was about straight things. How does one prove the sentence on the label for a flat square, or for a cube?
+Now it was past midnight. A road could be brought onto a ruler and a ring onto a tray, and so could each bent piece for which one has a map from flat paper. So only one question remained, and it was about straight things. How does one prove the sentence on the label for a flat square, or for a cube?
 
 ## The mathematical secret
 
@@ -138,9 +148,9 @@ Now it was past midnight, and everything that was bent out there could be brough
 >
 > **Two rules:** $\boldsymbol\varphi^*(\alpha\wedge\beta)=\boldsymbol\varphi^*\alpha\wedge\boldsymbol\varphi^*\beta$ and $\boldsymbol\varphi^*(d\omega)=d(\boldsymbol\varphi^*\omega)$.
 >
-> **Change of variables:** if $m=n$, $\boldsymbol\varphi$ is smooth and one to one with a smooth way back, and $\det D\boldsymbol\varphi>0$ everywhere, then $\displaystyle\int_{\boldsymbol\varphi(D)}\omega=\int_D\boldsymbol\varphi^*\omega$ for each continuous $n$-form $\omega$. If $\det D\boldsymbol\varphi<0$ everywhere, the right side gets a minus.
+> **Change of variables:** if $m=n$, $\boldsymbol\varphi$ is smooth and one to one and the inverse map is smooth too, and $\det D\boldsymbol\varphi>0$ everywhere, then $\displaystyle\int_{\boldsymbol\varphi(K)}\omega=\int_K\boldsymbol\varphi^*\omega$ for each region $K$ of the paper, such as a closed box, and each continuous $n$-form $\omega$. If $\det D\boldsymbol\varphi<0$ everywhere, the right side gets a minus.
 
-Smooth means that one may take slopes as often as one likes. $D\boldsymbol\varphi(\mathbf x)$ is the Jacobian matrix, and it turns a step on the paper into a step outside. The integral of $g\,dx_1\wedge\dots\wedge dx_n$ over a region is the ordinary integral of $g$ from Chapter 10, as long as the directions stand in this order. That the last line holds for each such map was the theorem of Chapter 11. At the strip of snow the two edges $\theta=0$ and $\theta=2\pi$ lie on one line out there. That a line has no area is the reason why this does no harm.
+Smooth means that one may take slopes as often as one likes. The $D$ in $D\boldsymbol\varphi(\mathbf x)$ stands for the Jacobian matrix, and this matrix turns a step on the paper into a step outside. The integral of $g\,dx_1\wedge\dots\wedge dx_n$ over a region is the ordinary integral of $g$ from Chapter 10, as long as the directions stand in this order. That the last line holds for each such map was the theorem of Chapter 11. At the strip of snow the two edges $\theta=0$ and $\theta=2\pi$ lie on one line out there. That a line has no area is the reason why this does no harm.
 
 ## Alice's notebook
 
