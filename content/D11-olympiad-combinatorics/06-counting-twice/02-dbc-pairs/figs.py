@@ -23,7 +23,7 @@ TEXT = {
                 'Four judges against one, then one judge has changed sides, and it is three against two',
                 'Six steps: poster, two who differ, one act, eight acts, ten rows, one evening']),
     'vi': dict(
-        judges=['đô đốc', 'thợ cạo', 'đầu bếp', 'nha sĩ', 'nhà báo'], word=['dở', 'hay'], poster=['HAI GIÁM KHẢO', 'CÙNG Ý VỚI NHAU', 'ít nhất bốn lần', 'trong tám tiết mục,', 'SAI THÌ TRẢ LẠI TIỀN'],
+        judges=['đô đốc', 'thợ cạo', 'đầu bếp', 'nha sĩ', 'nhà báo'], word=['dở', 'hay'], poster=['HAI GIÁM KHẢO', 'CÙNG Ý', 'ít nhất bốn lần', 'trong tám tiết mục,', 'SAI THÌ TRẢ LẠI TIỀN'],
         act='tiết mục', differ='hai người đầu luôn trái ý', agree='hai người đầu cùng ý ba lần', counts=['đầu bếp và đô đốc', 'đầu bếp và thợ cạo', 'đô đốc và thợ cạo'], times='lần',
         splits=['5 chọi 0', '4 chọi 1', '3 chọi 2'], lines=['10 cặp cùng ý', '6 cặp cùng ý', '4 cặp cùng ý'], atleast='tất cả ít nhất 32', row='Hàng', three='mỗi hàng ba nét: 30', over='thừa 2 nét',
         lost='mất 3', found='được 1', before='trước', after='sau',

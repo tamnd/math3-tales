@@ -8,32 +8,32 @@ from sums import BILL, SEVEN, STAR, met
 TEXT = {
     'en': dict(
         people=['baker', 'diver', 'aunt', 'nephew'], dishes=['soup', 'fish', 'cake', 'tea'], across='across', down='down', table='Table', guest='guest',
-        one='one table of four', six='six pairs', used='42 pairs', left='3 left over', total='45 pairs that must meet', places='places on the rim', late='the latecomer', first='the first table',
-        need='six tables needed', have='three suppers', turn=['first table', 'after one turn', 'after two turns'],
-        road=[('Bill', 'strokes, two sums'), ('Sheet', 'guests and tables'), ('10 at fours', '30 : 4 is not whole'),
+        one='one table of four', six='six pairs', used='42 pairs', left='3 have not met', total='45 pairs that must meet', places='places on the rim', late='the latecomer', first='the first table',
+        need='six tables needed', have='three tables', turn=['first table', 'after one turn', 'after two turns'],
+        road=[('Bill', 'strokes, two sums'), ('Sheet', 'guests and tables'), ('10 at fours', '30 is no multiple of 4'),
               ('7 at threes', 'a turning triangle'), ('16 at sixes', 'whole, and no plan'), ('Two sums', 'necessary only')],
         titles=['A bill with four rows, four columns and ten strokes. Sums across 3, 2, 4, 1, sums down 2, 3, 2, 3',
                 'A star of five straight lines with ten numbered crossings. Each line has four crossings. Guest 1 is marked',
                 'A sheet with five rows and ten columns. Four strokes in each row, two in each column, twenty in all',
-                'Four guests joined by six lines, and a bar of 45 cells: seven groups of six, and three cells left over',
+                'Four guests joined by six lines, and a bar of 45 cells: seven groups of six, and three cells for pairs that have not met',
                 'Three plates with the places 0 to 6. A triangle lies at 0, 1, 3, then at 1, 2, 4, then at 2, 3, 5',
                 'A sheet with seven rows and seven columns. Three strokes in each row and in each column',
                 'Six people at one table and the latecomer outside. Six lines lead from him to them, and he has only three strokes',
                 'Six steps: bill, sheet, ten guests, seven guests, sixteen guests, two sums are necessary only']),
     'vi': dict(
         people=['thợ làm bánh', 'thợ lặn', 'bà dì', 'cậu cháu'], dishes=['súp', 'cá', 'bánh', 'trà'], across='cộng ngang', down='cộng dọc', table='Bàn', guest='khách',
-        one='một bàn bốn người', six='sáu cặp', used='42 cặp', left='thừa 3 cặp', total='45 cặp phải gặp nhau', places='chỗ trên vành đĩa', late='người đến muộn', first='bàn thứ nhất',
-        need='cần sáu bàn', have='chỉ có ba bữa', turn=['bàn thứ nhất', 'sau một lần xoay', 'sau hai lần xoay'],
-        road=[('Hóa đơn', 'nét gạch, hai tổng'), ('Bảng gạch', 'khách và bàn'), ('10 khách, bàn 4', '30 không chia hết cho 4'),
+        one='một bàn bốn người', six='sáu cặp', used='42 cặp', left='còn sót 3 cặp', total='45 cặp phải gặp nhau', places='chỗ trên vành đĩa', late='người đến muộn', first='bàn thứ nhất',
+        need='cần sáu bàn', have='chỉ có ba bàn', turn=['bàn thứ nhất', 'sau một lần xoay', 'sau hai lần xoay'],
+        road=[('Hóa đơn', 'nét gạch, hai tổng'), ('Tờ bảng', 'khách và bàn'), ('10 khách, bàn 4', '30 không chia hết cho 4'),
               ('7 khách, bàn 3', 'xoay hình tam giác'), ('16 khách, bàn 6', 'chia hết, vẫn không có'), ('Hai tổng', 'chỉ là điều kiện cần')],
         titles=['Hóa đơn bốn hàng, bốn cột, mười nét gạch. Tổng ngang 3, 2, 4, 1, tổng dọc 2, 3, 2, 3',
                 'Ngôi sao gồm năm đường thẳng và mười giao điểm đánh số. Trên mỗi đường có bốn giao điểm. Khách số 1 được đánh dấu',
                 'Bảng năm hàng, mười cột. Mỗi hàng bốn nét, mỗi cột hai nét, tất cả hai mươi nét',
-                'Bốn người khách nối với nhau bằng sáu đoạn, và một dải 45 ô: bảy nhóm sáu ô, còn thừa ba ô',
+                'Bốn người khách nối với nhau bằng sáu đoạn, và một dải 45 ô: bảy nhóm sáu ô, còn sót ba ô',
                 'Ba chiếc đĩa có các chỗ từ 0 đến 6. Hình tam giác nằm ở 0, 1, 3, rồi 1, 2, 4, rồi 2, 3, 5',
                 'Bảng bảy hàng, bảy cột. Mỗi hàng và mỗi cột có ba nét gạch',
                 'Sáu người ngồi một bàn, người đến muộn đứng ngoài. Từ người ấy có sáu đường nối tới họ, mà cột của người ấy chỉ có ba nét',
-                'Sáu bước: hóa đơn, bảng gạch, mười khách, bảy khách, mười sáu khách, hai tổng chỉ là điều kiện cần']),
+                'Sáu bước: hóa đơn, tờ bảng, mười khách, bảy khách, mười sáu khách, hai tổng chỉ là điều kiện cần']),
 }
 
 
@@ -154,9 +154,10 @@ def seven_sheet(t):
 
 def latecomer(t):
     s, cx, cy = Sheet(700, 330), 210, 160
-    seats = [(cx + 104 * cos(pi * i / 3 + pi / 6), cy + 104 * sin(pi * i / 3 + pi / 6)) for i in range(6)]
+    turn = pi * 8 / 180  # no dashed line touches another seat
+    seats = [(cx + 104 * cos(pi * i / 3 + turn), cy + 104 * sin(pi * i / 3 + turn)) for i in range(6)]
     s.ring(cx, cy, 78, colour=GREY, dash='')
-    lx, ly = 470, 160
+    lx, ly = 450, 160
     for p in seats:
         s.line(lx, ly, *p, ORANGE, 2.5, '7 6')
     for i, p in enumerate(seats):

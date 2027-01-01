@@ -13,15 +13,15 @@ The bill of this evening had four rows for four hungry people and four columns f
 
 Across, the baker had three strokes, the diver two, the aunt four and the nephew one. That makes ten. Downwards, the soup had two, the fish three, the cake two and the tea three, and that makes ten too. Oliver wanted to know how she could be so sure of it beforehand.
 
-Each stroke stands in exactly one row and in exactly one column. So the way across counts it once, and the way down counts it once. Both sums are simply the number of strokes. This is called **double counting**: one counts the same strokes in two ways, and the two results must be equal. If somebody brings a bill whose two sums can never become equal, then no supper in the world belongs to it.
+Each stroke stands in exactly one row and in exactly one column. So the way across counts it once, and the way down counts it once. Both sums are simply the number of strokes. This is called **double counting**: one counts the same strokes in two ways, and the two results must be equal. So if somebody describes a supper for which the way across must give one number and the way down another, there is no such supper.
 
 ## The society with ten stories
 
 Under the bills lay a letter from the Society of One Story. It has ten members. Each of them knows exactly one story and tells it at every supper. Nobody wants to miss a story, and nobody wants to hear one twice. So the society asked for a seating plan with these rules:
 
-- At each table sit exactly four of the ten members, and they stay together until the last story is told.
+- At each table sit exactly four of the ten members, and they stay together until the last of their four stories is told.
 - There may be as many tables as one likes, on as many evenings as one likes.
-- Each two members sit together at exactly one table of the whole plan. Never is too few, and twice is too many.
+- Each two members sit together at exactly one table of the whole plan.
 
 Who sits where? Ten slips of paper with the numbers $1$ to $10$ are enough to try it. Take a little time for it before you read on. The cashier had taken the whole afternoon.
 
@@ -33,13 +33,13 @@ Her best plan had five tables. Alice drew it as a star, and then it was easy to 
 
 Two lines cross only once. So two guests never lie together on a second line, and nobody hears a story twice. But there are not enough lines. Guest $1$ has met $2$, $3$ and $4$ at one table and $5$, $6$ and $7$ at the other. He still has to meet $8$, $9$ and $10$. These three would fill up his next table, and there the plan breaks. Guests $8$ and $9$ have met already, and so have $8$ and $10$, and also $9$ and $10$. Every guest of the star has this trouble.
 
-The cashier had begun anew, with other tables, and each time it broke in some other corner. Nineteen plans lay in the basket. They show that nineteen plans have failed, and nothing more. The twentieth may be the good one. Whoever wants to say "it cannot be done" needs a reason that fits every plan, also the plans that nobody has tried.
+The cashier had begun anew, with other tables, and each time it broke in some other corner. Nineteen plans lay in the basket, and the twentieth might still be the good one. Whoever wants to say "it cannot be done" needs a reason that fits every plan, also the plans that nobody has tried.
 
 ## A sheet for every plan
 
 Alice put the star on a sheet of the kind that the cashier uses. There is a row for each table and a column for each guest. A stroke now says: this guest sits at this table.
 
-![Figure 3. The star as a sheet. The strokes say who sits where. The sums across are the seats of a table, and the sums at the bottom are the suppers of a guest.](figs/03-en.svg)
+![Figure 3. The star as a sheet. The strokes say who sits where. The sums across are the seats of a table, and the sums at the bottom are the tables of a guest.](figs/03-en.svg)
 
 Here both ways give $20$. Now let us forget the star and think of a plan that the society would accept, whatever it may look like. What would its sheet say?
 
@@ -54,7 +54,7 @@ One can see the same thing in pairs. Ten guests make $45$ pairs: each of the ten
 
 Seven tables are not enough, and with eight somebody must hear about the goose again.
 
-![Figure 4. One table of four has six pairs. Seven tables use 42 of the 45 pairs, and three pairs are left.](figs/04-en.svg)
+![Figure 4. One table of four has six pairs. If no pair meets twice, seven tables use 42 of the 45 pairs, and three pairs have not met.](figs/04-en.svg)
 
 This is a second sheet. Its rows are again the tables, but its columns are the $45$ pairs, and a stroke says: this pair sits at this table. Across there are six strokes in each row, and downwards there is one in each column. So the first thing to ask about any sheet is what a stroke means.
 
@@ -76,25 +76,25 @@ This is a second sheet. Its rows are again the tables, but its columns are the $
 
 The cashier wrote to the society, and the society wrote back that three members had fallen out with the goose and would stay at home. That left seven. Tables of three were wanted now.
 
-The sums first. Each guest has six others and meets two at each table, so he needs three tables. That makes $7\cdot3=21$ strokes. With three in each row there are seven tables. All numbers are whole. But whole numbers are no plan yet, and somebody has to say who sits where.
+The sums first. Each guest has six others and meets two at each table, so he needs three tables. That makes $7\cdot3=21$ strokes. With three in each row there are seven tables. All numbers are whole. That does not give us the plan, and somebody still has to say who sits where.
 
 Oliver took a plate and wrote the numbers $0$ to $6$ round its rim, in equal steps. Then he cut a triangle out of paper, with its corners at $0$, $1$ and $3$. This was the first table. He turned the triangle on by one place and had the second one, $1$, $2$ and $4$. After seven turns it was back at the start.
 
-![Figure 5. The paper triangle on the plate. Each turn by one place gives the next table. The small numbers on the sides say how many places lie between two corners, on the shorter way round.](figs/05-en.svg)
+![Figure 5. The paper triangle on the plate. Each turn by one place gives the next table. The small numbers on the sides say how many steps two corners are apart, on the shorter way round.](figs/05-en.svg)
 
-Why does each pair meet exactly once? On the shorter way round the rim, two guests are $1$, $2$ or $3$ places apart. From $0$ to $1$ it is one place, from $1$ to $3$ two, and from $3$ to $0$ three. So the triangle has one side of each length. For each length there are seven pairs round the plate. In seven turns the side of this length lies on each of them once. Now take any pair. It has one of the three lengths, so it gets exactly one table.
+Why does each pair meet exactly once? On the shorter way round the rim, two guests are $1$, $2$ or $3$ steps apart. From $0$ to $1$ it is one step, from $1$ to $3$ two, and from $3$ to $0$ three. So the triangle has one side of each length. For each length there are seven pairs round the plate. In seven turns the side of this length lies on each of them once. Now take any pair. It has one of the three lengths, so it gets exactly one table.
 
 ![Figure 6. The sheet of the seven tables. Each row is the row above, moved on by one place. There are three strokes in each row and in each column.](figs/06-en.svg)
 
-In the same way thirteen guests can sit at tables of four, with corners at $0$, $1$, $3$ and $9$ on a rim with thirteen places.
+In the same way thirteen guests can sit at tables of four, with corners at $0$, $1$, $3$ and $9$ on a rim with thirteen places. Between these corners there are $1$, $3$, $4$, $2$, $5$ and $6$ steps, so each distance from $1$ to $6$ comes once.
 
 ## Sixteen guests, and all sums are right
 
 The cashier was fond of her two pencils by now. When another society wrote, with sixteen members and tables of six, she counted first.
 
-Each guest has fifteen others and meets five at a table, so he needs three tables. That makes $16\cdot3=48$ strokes, and with six in each row there are eight tables. The pairs agree as well. There are $16\cdot15:2=120$ of them, a table uses $15$, and $120:15=8$. Nothing is left over anywhere. She ordered eight large tablecloths.
+Each guest has fifteen others and meets five at a table, so he needs three tables. That makes $16\cdot3=48$ strokes, and with six in each row there are eight tables. The pairs agree as well. There are $\frac{16\cdot15}2=120$ of them, a table uses $15$, and $\frac{120}{15}=8$. Nothing is left over anywhere. She ordered eight large tablecloths.
 
-They are still in their paper, for no such plan exists. Suppose that there is one. Look at one of its tables. Six people sit there, and ten do not. Take one of the ten and call him the latecomer. He must meet each of the six somewhere else. Can he meet two of them at one table? Then these two sit together there, and they have sat together at the first table already. That would be twice. So he meets the six at six different tables. But he has only three suppers.
+They are still in their paper, for no such plan exists. Suppose that there is one. Look at one of its tables. Six people sit there, and ten do not. Take one of the ten and call him the latecomer. He must meet each of the six somewhere else. Can he meet two of them at one table? Then these two sit together there, and they have sat together at the first table already. That would be twice. So he meets the six at six different tables. But he has only three tables.
 
 ![Figure 7. The latecomer must meet the six people of the first table at six different tables. His column has only three strokes.](figs/07-en.svg)
 
@@ -113,14 +113,14 @@ How does one recognize a puzzle for two pencils? There are two sorts of things i
 
 ![Figure 8. From the strokes of a bill to a plan that cannot exist.](figs/08-en.svg)
 
-The cashier pinned the nineteen plans to the wall. Beside each she wrote where it had broken, and below them all she wrote $30:4$. Then she wrote a rule for her pencils on the back of the letter.
+The cashier pinned the nineteen plans to the wall. Beside each she wrote where it had broken, and below them all she wrote $\frac{30}4$. Then she wrote a rule for her pencils on the back of the letter.
 
 ::: {.verse}
 **Two Pencils**
 
 | Across the sheet, and write the sum,
 |     Then down, and write that too.
-| To one same number both must come,
+| The pencils to one number come,
 |     Whatever guests may do.
 |
 | If they can never be the same,
@@ -139,9 +139,9 @@ In the next heap lay no bills but the mark sheets of five judges. Nobody wanted 
 >
 > $$nr=mk,\qquad \lambda(n-1)=r(k-1),\qquad \lambda\binom n2=m\binom k2.$$
 >
-> These equations are necessary for such a plan. They are not sufficient.
+> These equations are necessary for such a plan. They are not sufficient: for $n=16$, $k=6$, $r=3$, $m=8$ and $\lambda=1$ all three hold, and there is no plan.
 
-In the story the points are the guests and the sets are the tables, $\lambda$ is $1$, and $r$ is the number of suppers of one guest. The sign $\binom n2$ is the number of pairs among $n$ things, $\frac{n(n-1)}2$. The first equation adds the strokes of the guests. The second one counts whom a single guest meets, from his own side and from the side of his tables. The third one adds the strokes of the pairs. The table with the strokes is called the **incidence matrix**, if one writes $1$ for a stroke and $0$ for an empty cell.
+In the story the points are the guests and the sets are the tables, $\lambda$ is $1$, and $r$ is the number of tables of one guest. The sign $\binom n2$ is the number of pairs among $n$ things, $\frac{n(n-1)}2$. The first equation adds the strokes of the guests. The second one counts whom a single guest meets, from his own side and from the side of his tables. The third one adds the strokes of the pairs. The table with the strokes is called the **incidence matrix**, if one writes $1$ for a stroke and $0$ for an empty cell.
 
 ## Alice's notebook
 
@@ -151,7 +151,7 @@ In the story the points are the guests and the sets are the tables, $\lambda$ is
 | Say what a stroke is | "This guest sits at this table" | Keep the two sums about the same thing |
 | The sums cannot agree | 30 strokes in rows of four | Exclude all plans at once |
 | The sums agree | Eight tablecloths in their paper | Know that the plan is still to be found |
-| The latecomer | Six people, three suppers | Find a second obstacle |
+| The latecomer | Six people, three tables | Find a second obstacle |
 | A plan that turns | A paper triangle on a plate | Build a plan and check it with three lengths |
 
 ## Think about it
@@ -161,7 +161,7 @@ In the story the points are the guests and the sets are the tables, $\lambda$ is
 3. Could the latecomer also spoil the plan for seven guests at tables of three?
 
 ::: {.answers}
-**Answers.** 1. Each guest has eight others and needs four tables. That makes $36$ strokes and twelve tables. Three tables are the rows of the square and three are its columns. The other six are slanted: take one guest from each row, and from row to row go one column to the right, or one to the left. Whoever leaves the square on one side comes in again on the other. 2. No. There are again seven rows and seven columns with three strokes. But the sides of this triangle have the lengths $1$, $1$ and $2$. Neighbours meet twice, and guests who are three places apart never meet. 3. No. A table has three people. The latecomer needs three different tables for them, and he has three.
+**Answers.** 1. Each guest has eight others and needs four tables. That makes $36$ strokes and twelve tables. Three tables are the rows of the square and three are its columns. The other six are slanted: take one guest from each row, and from row to row go one column to the right, or one to the left. Whoever leaves the square on one side comes in again on the other. 2. No. There are again seven rows and seven columns with three strokes. But the sides of this triangle have the lengths $1$, $1$ and $2$. Neighbours meet twice, and guests who are three steps apart never meet. 3. No. A table has three people. The latecomer needs three different tables for them, and he has three.
 :::
 
 ## History notes

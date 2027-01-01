@@ -45,6 +45,10 @@ if __name__ == '__main__':
     print([(PAIRS[i], sum(r)) for i, r in enumerate(SAME)])
     assert least_of_most() == (4, comb(23, 8))
 
+    # Question 2: a unanimous act in place of act 8 leaves no pair with five.
+    other = [sum(r) - r[7] + 1 for r in SAME]
+    assert max(other) == 4 and sum(other) == 38 and -(-38 // 10) == 4
+
     three = [sum(a == b for a, b in zip(THREE[p], THREE[q], strict=True)) for p, q in combinations(range(3), 2)]
     assert three == [3, 3, 2]
     for m in (1, 2, 3, 10):  # 2m + 1 judges

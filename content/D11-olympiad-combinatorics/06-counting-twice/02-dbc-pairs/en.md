@@ -23,7 +23,7 @@ Oliver had it at once. Take two judges who always contradict each other, he said
 
 ![Figure 2. On the left the first two judges differ at every act, and the third agrees with one of them each time. On the right they agree three times, and nobody reaches four.](figs/02-en.svg)
 
-Every word of this is right, except the first one. Nobody has said that there are two judges who contradict each other every time. Suppose that the admiral and the barber agree at the first three acts and quarrel at the other five. At the first three acts the cook can now contradict both at once. Then the cook may have three agreements with the admiral and two with the barber. Three judges have been put in front of us, and no two of them agree four times.
+The sum is right. But Oliver has assumed that two such judges exist, and nobody has promised that two of them contradict each other every time. Suppose that the admiral and the barber agree at the first three acts and quarrel at the other five. At the first three acts the cook can now contradict both at once. Then the cook may have three agreements with the admiral and two with the barber. Three judges have been put in front of us, and no two of them agree four times.
 
 So three judges are not enough to save the jar. There are five, though, and nobody knows how they will behave. One would have to go through all mark sheets. With five judges and eight acts there are forty places for a yes or a no, and that makes more than a million millions of sheets.
 
@@ -41,7 +41,7 @@ Five judges form ten pairs. If all five say the same word, all ten pairs agree. 
 
 ![Figure 3. The five judges at one act. A line joins two who say the same word. There are ten lines, or six, or four, and never fewer.](figs/03-en.svg)
 
-There is no other case, for it does not matter here which word is yes. So at each act at least four pairs agree, however quarrelsome the judges may be. They have five mouths and only two words.
+There is no other case, for it does not matter here which word is yes. So at each act at least four pairs agree, however quarrelsome the judges may be.
 
 ## A sheet without strokes
 
@@ -83,11 +83,11 @@ It was the worst evening that the house could have: three against two, eight tim
 
 ![Figure 7. The strokes of the evening. Each column has four, and the rows have two, three or four. Three pairs have reached four, and no pair has five.](figs/07-en.svg)
 
-Downwards there were eight times four strokes. Across, three pairs had four, six pairs had three, and one pair had two, which is $12+18+2=32$ again. The admiral and the barber had agreed only twice, and they shook hands on it. But the cook and the dentist had agreed four times, without noticing. All coins went into the cash box.
+Downwards there were eight times four strokes. Across, three pairs had four, six pairs had three, and one pair had two, which is $12+18+2=32$ again. The admiral and the barber had agreed only twice, and they shook hands on it. But the admiral and the reporter had agreed four times without noticing it. So had the barber and the reporter, and so had the cook and the dentist. All coins went into the cash box.
 
-The house was so pleased that it ordered a new poster with the word "five" on it. The cashier pointed at her sheet. There they have had an evening on which no two judges agreed five times. One such evening is enough, and nobody may promise five. So four is the best promise that is always kept. The count says that four is sure, and the example says that five is not.
+The house was so pleased that it ordered a new poster with the word "five" on it. The cashier pointed at her sheet. There stood an evening on which no two judges had agreed five times. One such evening is enough, and nobody may promise five. So four is the best promise that is always kept.
 
-The sheet also keeps something to itself. It said that there would be two such judges. It did not say that they would be the cook and the dentist, and at seven o'clock nobody could have known it.
+There is one thing that the sheet does not tell. It promised at least one pair with four strokes. Which pairs they would be, nobody could have known at seven o'clock.
 
 ## More judges, more quarrel
 
@@ -105,9 +105,9 @@ He loses all the others of his old group and gains all members of the new one. A
 | Strokes for eight acts, at least | 8 | 32 | 72 |
 | So some pair agrees at least | 3 times | 4 times | 4 times |
 
-With seven judges there are $72$ strokes on $21$ rows. Three in each row would use up $63$, so four is sure, and seven judges with their seven suppers save the house nothing. The share grows from $\frac13$ to $\frac25$ and $\frac37$, but it always stays below one half.
+With seven judges there are $72$ strokes on $21$ rows. Three in each row would use up $63$, so four is sure. That is the same promise as with five judges, and the house would have to feed two more. The share grows from $\frac13$ to $\frac25$ and $\frac37$, but it always stays below one half.
 
-The sign of this kind of puzzle is the little phrase "two of them". It asks for a sheet whose rows are pairs. One then says what each column must give at least, and looks for a row that has its full share. It gives nothing when a column may be empty. Ask whether two of the judges must quarrel at least four times, and the answer is no: if all five say yes to everything, there is no quarrel in any column.
+The sign of this kind of puzzle is the little phrase "two of them". It asks for a sheet whose rows are pairs. One then says what each column must give at least, and looks for a row that has its full share. It gives nothing when every column may be empty. Ask whether two of the judges must quarrel at least four times, and the answer is no: if all five say yes to everything, there is no quarrel in any column.
 
 ## The road so far
 
@@ -118,10 +118,10 @@ The cashier has now added strokes that did not yet exist. She says that she pref
 ::: {.verse}
 **Before the Show**
 
-| What will they say? I cannot tell,
+| What will they say? I cannot guess,
 |     Nor which two will agree.
-| But five with only two words to yell
-|     Leave four strokes there for me.
+| But every act, with no or yes,
+|     Leaves four strokes there for me.
 |
 | Each act leaves four, and there are eight.
 |     Ten rows of three, I know,
@@ -151,9 +151,9 @@ Here $\binom m2=\frac{m(m-1)}2$ is the number of pairs among $m$ people, so the 
 |---|---|---|
 | Rows that are pairs | "Cook and dentist" is one row | Answer a question about "two of them" |
 | Ask one column at a time | One act, and how many pairs agree | Know something about strokes that nobody has seen |
-| A bound for each column | Three against two leaves four | Get at least 32 strokes |
+| A least number for each column | Three against two leaves four | Get at least 32 strokes |
 | Some row has its full share | Ten rows of three hold only thirty | Find a pair without naming it |
-| An example beside the bound | The evening without a five | Know that no larger promise is sure |
+| An example beside the count | The evening without a five | Know that no larger promise is sure |
 | Groups as equal as possible | One judge changes sides | Find the worst case without trying all |
 
 ## Think about it
@@ -163,7 +163,7 @@ Here $\binom m2=\frac{m(m-1)}2$ is the number of pairs among $m$ people, so the 
 3. Ten people form seven committees with five members each. Show that some two committees have at least three members in common.
 
 ::: {.answers}
-**Answers.** 1. Three against three leaves $3+3=6$ pairs of fifteen, and the other splits leave more. This gives $48$ strokes on fifteen rows, and some pair agrees at least four times. The share is $\frac6{15}=\frac25$, as with five judges. 2. The first column has ten strokes, the others at least four each. That makes at least $10+7\cdot4=38$ strokes on ten rows, and the promise is still four. 3. The rows are the people, and each pair of committees puts a stroke at each person whom it shares. A person on $d$ committees has $\frac{d(d-1)}2$ strokes. There are $35$ seats for ten people. The sum is smallest when five people have four seats and five have three, for taking a seat from a person with two or more seats more than another, and giving it to that other, makes the sum smaller. This gives at least $5\cdot6+5\cdot3=45$ strokes. But $21$ pairs of committees with at most two people in common would have at most $42$.
+**Answers.** 1. Three against three leaves $3+3=6$ pairs of fifteen, and the other splits leave more. This gives $48$ strokes on fifteen rows, and some pair agrees at least four times. The share is $\frac6{15}=\frac25$, as with five judges. 2. The first column has ten strokes, the others at least four each. That makes at least $10+7\cdot4=38$ strokes on ten rows, and the promise is still four. Five is not sure: take the evening of Figure 6, and put an act with five equal words in place of act 8. Then no two judges agree more than four times. 3. The rows are the people, and each pair of committees puts a stroke at each person whom it shares. A person on $d$ committees has $\frac{d(d-1)}2$ strokes. There are $35$ seats for ten people. If somebody has at least two seats more than another person, let him give that person one of them. Then strokes are lost, as with the judge who changed sides. So the sum is smallest when five people have four seats and five have three. This gives at least $5\cdot6+5\cdot3=45$ strokes. But $21$ pairs of committees with at most two people in common would have at most $42$.
 :::
 
 ## History notes

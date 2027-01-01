@@ -1,5 +1,5 @@
 ---
-title: Khi giám khảo đồng ý với nhau
+title: Khi giám khảo cùng ý
 form: 2
 quote: "Tiết mục nào tôi cũng cho cùng một điểm. Vừa nhanh, vừa chỉ bất công với tiết mục hay."
 by: "Một giám khảo, khi được hỏi về cách chấm"
@@ -19,11 +19,11 @@ Lúc đó là năm giờ chiều. Tám giờ mới diễn, mà chị thu ngân m
 
 ## Hai người luôn trái ý
 
-Oliver nghĩ ra ngay. Cậu bảo hãy lấy hai giám khảo lúc nào cũng trái ý nhau, chẳng hạn ông đô đốc và bác thợ cạo. Bây giờ nhìn sang bác đầu bếp. Ở mỗi tiết mục, bác đầu bếp hoặc nói giống đô đốc, hoặc nói giống thợ cạo. Vậy là có tám lần cùng ý, chia cho hai người. Nếu với đô đốc nhiều nhất ba lần và với thợ cạo cũng nhiều nhất ba lần thì mới có sáu. Cho nên với một trong hai người, bác đầu bếp cùng ý ít nhất bốn lần.
+Oliver nghĩ ra ngay. Cậu bảo hãy lấy hai giám khảo lúc nào cũng trái ý nhau, chẳng hạn ông đô đốc và bác thợ cạo. Bây giờ nhìn sang bác đầu bếp. Ở mỗi tiết mục, bác đầu bếp hoặc nói giống đô đốc, hoặc nói giống thợ cạo. Vậy là có tám lần cùng ý, chia cho hai người. Nếu bác cùng ý với mỗi người nhiều nhất ba lần thì tổng cộng nhiều nhất là sáu, mà ta cần tám. Cho nên với một trong hai người, bác đầu bếp cùng ý ít nhất bốn lần.
 
 ![Hình 2. Bên trái, hai giám khảo đầu trái ý ở mọi tiết mục, và lần nào người thứ ba cũng cùng ý với một trong hai. Bên phải, hai người đầu cùng ý ba lần, và không cặp nào đạt đến bốn.](figs/02-vi.svg)
 
-Câu nào cũng đúng, trừ câu đầu tiên. Có ai nói rằng sẽ có hai giám khảo lúc nào cũng trái ý nhau đâu. Giả sử đô đốc và thợ cạo cùng ý ở ba tiết mục đầu, rồi cãi nhau ở năm tiết mục còn lại. Ở ba tiết mục đầu, bác đầu bếp có thể trái ý với cả hai người một lúc. Khi ấy bác có thể cùng ý với đô đốc ba lần và với thợ cạo hai lần. Thế là có ba giám khảo ngồi ngay trước mắt ta, mà không có hai người nào cùng ý bốn lần.
+Phép tính thì đúng. Nhưng Oliver đã giả sử rằng có hai giám khảo lúc nào cũng trái ý nhau, mà có ai hứa điều ấy đâu. Giả sử đô đốc và thợ cạo cùng ý ở ba tiết mục đầu, rồi cãi nhau ở năm tiết mục còn lại. Ở ba tiết mục đầu, bác đầu bếp có thể trái ý với cả hai người một lúc. Khi ấy bác có thể cùng ý với đô đốc ba lần và với thợ cạo hai lần. Thế là có ba giám khảo ngồi ngay trước mắt ta, mà không có hai người nào cùng ý bốn lần.
 
 Vậy ba giám khảo chưa đủ để giữ được lọ tiền. Nhưng ở đây có năm người, và không ai biết họ sẽ chấm ra sao. Muốn biết chắc thì phải xem hết mọi phiếu chấm. Năm giám khảo và tám tiết mục cho bốn mươi ô "hay" hoặc "dở", tức là hơn một nghìn tỉ phiếu khác nhau.
 
@@ -41,7 +41,7 @@ Năm giám khảo tạo thành mười cặp. Nếu cả năm nói cùng một c
 
 ![Hình 3. Năm giám khảo ở một tiết mục. Hai người nói cùng một chữ thì được nối với nhau. Có mười đoạn, hoặc sáu, hoặc bốn, không bao giờ ít hơn.](figs/03-vi.svg)
 
-Không còn trường hợp nào khác, vì ở đây phe nào nói "hay" cũng thế thôi. Vậy ở mỗi tiết mục có ít nhất bốn cặp cùng ý, dù các giám khảo thích cãi nhau đến đâu. Họ có năm cái miệng mà chỉ có hai chữ.
+Không còn trường hợp nào khác, vì phe nào nói "hay", phe nào nói "dở" thì số cặp vẫn thế. Vậy ở mỗi tiết mục có ít nhất bốn cặp cùng ý, dù các giám khảo thích cãi nhau đến đâu.
 
 ## Tờ bảng chưa có nét gạch nào
 
@@ -64,7 +64,7 @@ Chị thu ngân buông một tay khỏi cái lọ.
 
 | Ôi củ cải, em tròn như củ cải,
 | Khuôn mặt em đúng mặt củ cải thôi.
-| Đêm em ngủ giữa luống đời củ cải,
+| Đêm em ngủ giữa luống toàn củ cải,
 | Sáng mở mắt ra, củ cải đây rồi.
 |
 | Ai có hỏi tôi còn biết gì khác
@@ -83,11 +83,11 @@ Với nhà hát thì không thể có buổi tối nào xấu hơn: tám lần �
 
 ![Hình 7. Các nét gạch của buổi tối. Cột nào cũng có bốn nét, còn các hàng có hai, ba hoặc bốn. Ba cặp đạt đến bốn, không cặp nào có năm.](figs/07-vi.svg)
 
-Cộng dọc là tám lần bốn nét. Cộng ngang thì ba cặp có bốn nét, sáu cặp có ba, một cặp có hai, nên $12+18+2=32$, lại đúng số ấy. Đô đốc và thợ cạo chỉ cùng ý có hai lần, và hai ông bắt tay nhau về chuyện đó. Nhưng đầu bếp và nha sĩ đã cùng ý bốn lần mà không hay biết. Tất cả tiền xu được đổ vào két.
+Cộng dọc là tám lần bốn nét. Cộng ngang thì ba cặp có bốn nét, sáu cặp có ba, một cặp có hai, nên $12+18+2=32$, lại đúng số ấy. Đô đốc và thợ cạo chỉ cùng ý có hai lần, và hai người bắt tay nhau về chuyện đó. Nhưng đô đốc và nhà báo đã cùng ý bốn lần mà không hay biết. Thợ cạo và nhà báo cũng thế, đầu bếp và nha sĩ cũng thế. Tất cả tiền xu được đổ vào két.
 
-Nhà hát mừng quá, đặt ngay một tờ quảng cáo mới có chữ "năm lần". Chị thu ngân chỉ vào tờ bảng. Vừa có một buổi tối mà không có hai giám khảo nào cùng ý năm lần. Chỉ một buổi như thế là đủ để không ai được hứa năm lần. Vậy bốn là lời hứa tốt nhất mà lúc nào cũng giữ được. Phép đếm cho biết bốn lần thì chắc chắn có, còn ví dụ cho biết năm lần thì không chắc.
+Nhà hát mừng quá, đặt in ngay tờ quảng cáo mới, lần này hứa "năm lần". Chị thu ngân chỉ vào tờ bảng. Vừa có một buổi tối mà không có hai giám khảo nào cùng ý năm lần. Chỉ một buổi như thế là đủ để không ai được hứa năm lần. Vậy bốn là lời hứa tốt nhất mà lúc nào cũng giữ được.
 
-Tờ bảng cũng giữ lại một điều không nói. Các tổng chỉ nói rằng sẽ có hai giám khảo như thế. Còn hai người ấy là đầu bếp và nha sĩ thì lúc bảy giờ không ai biết được.
+Nhưng có một điều tờ bảng không chịu nói. Các tổng chỉ hứa rằng có ít nhất một cặp đạt bốn nét. Còn những cặp nào đạt được thì lúc bảy giờ không ai biết.
 
 ## Thêm giám khảo, thêm cãi nhau
 
@@ -105,9 +105,9 @@ Với bảy giám khảo thì có hứa được nhiều hơn không? Muốn bi�
 | Số nét gạch của tám tiết mục, ít nhất | 8 | 32 | 72 |
 | Vậy có một cặp cùng ý ít nhất | 3 lần | 4 lần | 4 lần |
 
-Với bảy giám khảo thì có $72$ nét trên $21$ hàng. Mỗi hàng ba nét mới hết $63$, nên bốn lần là chắc chắn, và bảy giám khảo ăn bảy suất cơm tối cũng chẳng giúp nhà hát hứa thêm được gì. Phần ấy tăng từ $\frac13$ lên $\frac25$ rồi $\frac37$, nhưng lúc nào cũng nhỏ hơn một nửa.
+Với bảy giám khảo thì có $72$ nét trên $21$ hàng. Mỗi hàng ba nét mới hết $63$, nên bốn lần là chắc chắn. Vậy lời hứa vẫn như với năm giám khảo, mà nhà hát phải đãi cơm thêm hai người. Phần ấy tăng từ $\frac13$ lên $\frac25$ rồi $\frac37$, nhưng lúc nào cũng nhỏ hơn một nửa.
 
-Dấu hiệu của loại câu đố này là mấy chữ "có hai người trong số họ". Mấy chữ ấy đòi một tờ bảng có các hàng là các cặp. Sau đó ta nói mỗi cột phải có ít nhất bao nhiêu nét, rồi tìm một hàng nhận đủ phần của mình. Cách này không cho gì cả khi một cột có thể để trống. Thử hỏi có chắc hai giám khảo nào đó trái ý nhau ít nhất bốn lần không. Câu trả lời là không chắc: nếu cả năm người chấm "hay" cho mọi tiết mục thì cột nào cũng chẳng có lần trái ý nào.
+Dấu hiệu của loại câu đố này là mấy chữ "có hai người trong số họ". Gặp mấy chữ ấy thì hãy kẻ bảng mỗi hàng là một cặp. Sau đó ta nói mỗi cột phải có ít nhất bao nhiêu nét, rồi tìm một hàng có ít nhất bằng mức trung bình. Cách này vô dụng nếu cột nào cũng có thể trống. Thử hỏi có chắc hai giám khảo nào đó trái ý nhau ít nhất bốn lần không. Câu trả lời là không chắc: nếu cả năm người chấm "hay" cho mọi tiết mục thì cột nào cũng chẳng có lần trái ý nào.
 
 ## Con đường đã đi
 
@@ -118,12 +118,12 @@ Vậy là chị thu ngân đã cộng cả những nét gạch chưa có. Chị 
 ::: {.verse}
 **Trước giờ diễn**
 
-| Ai rồi cùng ý với ai,
-| Năm giờ chiều hỏi, chẳng ai biết gì.
-| Hai từ, năm miệng, khó chi,
-| Mỗi lần bốn cặp giống y nhau rồi.
-| Tám lần bốn nét, ai ơi,
-| Ba mươi nét đã chật nơi mười hàng.
+| Cặp nào cùng ý đêm nay,
+| Năm giờ chiều hỏi, ai hay biết gì.
+| Dù ai chấm thế nào đi,
+| Màn nào ít nhất cũng ghi bốn lần.
+| Tám màn bốn nét, cộng dần,
+| Ba mươi hai nét chia phần mười đôi.
 | Mỗi hàng ba nét đàng hoàng,
 | Còn thừa hai nét lang thang chỗ nào?
 :::
@@ -150,9 +150,9 @@ Khi đèn đã tắt, có bốn người đứng xếp hàng trước ô cửa n
 |---|---|---|
 | Mỗi hàng là một cặp | "Đầu bếp và nha sĩ" là một hàng | Trả lời câu hỏi về "hai người trong số họ" |
 | Hỏi từng cột một | Một tiết mục, mấy cặp cùng ý | Biết được về những nét gạch chưa ai thấy |
-| Chặn dưới cho mỗi cột | Ba chọi hai còn lại bốn cặp | Được ít nhất 32 nét gạch |
-| Có một hàng nhận đủ phần | Mười hàng ba nét chỉ chứa ba mươi | Tìm ra một cặp mà không cần nêu tên |
-| Một ví dụ bên cạnh chặn dưới | Buổi tối không ai được năm | Biết rằng không hứa thêm được nữa |
+| Số nét ít nhất ở mỗi cột | Ba chọi hai còn lại bốn cặp | Được ít nhất 32 nét gạch |
+| Có một hàng ít nhất bằng trung bình | Mười hàng ba nét chỉ chứa ba mươi | Tìm ra một cặp mà không cần nêu tên |
+| Một ví dụ bên cạnh phép đếm | Buổi tối không ai được năm | Biết rằng không hứa thêm được nữa |
 | Hai phe gần bằng nhau nhất | Một giám khảo đổi phe | Tìm trường hợp xấu nhất mà không phải thử hết |
 
 ## Thử nghĩ xem
@@ -162,7 +162,7 @@ Khi đèn đã tắt, có bốn người đứng xếp hàng trước ô cửa n
 3. Mười người lập thành bảy ủy ban, mỗi ủy ban năm người. Hãy chứng tỏ rằng có hai ủy ban có ít nhất ba người chung.
 
 ::: {.answers}
-**Lời giải.** 1. Ba chọi ba còn lại $3+3=6$ cặp trong mười lăm cặp, các cách chia phe khác còn lại nhiều hơn. Thế là có $48$ nét gạch trên mười lăm hàng, và có một cặp cùng ý ít nhất bốn lần. Phần ấy là $\frac6{15}=\frac25$, giống như với năm giám khảo. 2. Cột đầu có mười nét, mỗi cột còn lại có ít nhất bốn. Vậy có ít nhất $10+7\cdot4=38$ nét trên mười hàng, và lời hứa vẫn là bốn lần. 3. Mỗi hàng là một người, và mỗi cặp ủy ban vạch một nét ở từng người chung của hai ủy ban ấy. Người ở trong $d$ ủy ban thì có $\frac{d(d-1)}2$ nét. Có $35$ ghế cho mười người. Tổng nhỏ nhất khi năm người có bốn ghế và năm người có ba ghế, vì nếu một người có nhiều hơn người khác từ hai ghế trở lên thì chuyển một ghế sang cho người kia sẽ làm tổng nhỏ đi. Vậy có ít nhất $5\cdot6+5\cdot3=45$ nét. Nhưng nếu hai ủy ban nào cũng có nhiều nhất hai người chung thì $21$ cặp ủy ban chỉ cho nhiều nhất $42$ nét.
+**Lời giải.** 1. Ba chọi ba còn lại $3+3=6$ cặp trong mười lăm cặp, các cách chia phe khác còn lại nhiều hơn. Thế là có $48$ nét gạch trên mười lăm hàng, và có một cặp cùng ý ít nhất bốn lần. Phần ấy là $\frac6{15}=\frac25$, giống như với năm giám khảo. 2. Cột đầu có mười nét, mỗi cột còn lại có ít nhất bốn. Vậy có ít nhất $10+7\cdot4=38$ nét trên mười hàng, và lời hứa vẫn là bốn lần. Năm lần thì không chắc: lấy buổi tối ở Hình 6 và thay tiết mục thứ tám bằng một tiết mục cả năm người cùng ý. Khi ấy không có hai giám khảo nào cùng ý quá bốn lần. 3. Mỗi hàng là một người, và mỗi cặp ủy ban vạch một nét ở từng người chung của hai ủy ban ấy. Người ở trong $d$ ủy ban thì có $\frac{d(d-1)}2$ nét. Có $35$ ghế cho mười người. Nếu ai có nhiều hơn một người khác từ hai ghế trở lên thì hãy nhường cho người kia một ghế. Khi ấy số nét giảm đi, giống như lúc một giám khảo đổi phe. Vậy tổng nhỏ nhất khi năm người có bốn ghế và năm người có ba ghế. Vậy có ít nhất $5\cdot6+5\cdot3=45$ nét. Nhưng nếu hai ủy ban nào cũng có nhiều nhất hai người chung thì $21$ cặp ủy ban chỉ cho nhiều nhất $42$ nét.
 :::
 
 ## Ghi chú lịch sử
