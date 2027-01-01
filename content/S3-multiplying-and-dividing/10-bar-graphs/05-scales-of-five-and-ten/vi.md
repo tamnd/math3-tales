@@ -9,7 +9,7 @@ Thứ Sáu tuần trước chợ bán được tám mươi quả trứng. Oliver
 
 "Hay là mỗi ô mười quả?" Alice hỏi.
 
-Thế là chỉ cần mấy ô thôi. Trứng đâu có ít đi, chỉ có việc cắt giấy là ít đi.
+Thế là chỉ cần mấy ô thôi. Ở mép bảng, Alice viết 10, 20, 30 và cứ thế lên mãi, mỗi ô một số. Trứng đâu có ít đi, chỉ có việc cắt giấy là ít đi.
 
 ![Ở đây mỗi ô là 10 quả trứng. Có mấy ô, và có bao nhiêu quả?](figs/01-vi.svg)
 
@@ -17,11 +17,11 @@ Hồ còn chưa khô mà Oliver đã xong việc.
 
 Thứ Sáu này chợ chỉ bán được bốn mươi lăm quả. Oliver dán bốn ô lên bảng, thế là bốn mươi. Còn năm quả nữa thì cần nửa ô. Nhưng Oliver không thích cái gì nửa vời. Cậu bảo nửa ô giấy trông cứ như bị dê gặm.
 
-Cậu gỡ hết xuống và nghĩ ra cách khác. Cho mỗi ô là năm quả! Lần này thì vừa khít. Năm quả lấy chín lần là bốn mươi lăm, vậy cậu dán chín ô, chẳng còn miếng nào cho dê gặm nữa.
+Cậu gỡ hết xuống và nghĩ ra cách khác. Cho mỗi ô là năm quả! Cậu chẳng hỏi ai, cũng chẳng nhìn dãy số ở mép bảng. Lần này thì vừa khít. Năm quả lấy chín lần là bốn mươi lăm, vậy cậu dán chín ô, chẳng còn miếng nào cho dê gặm nữa.
 
 ![Hai thứ Sáu trên cùng một bảng. Cột nào cao hơn? Còn thứ Sáu nào bán được nhiều trứng hơn?](figs/02-vi.svg)
 
-Bà Mina trông coi cả khu chợ nên lúc nào cũng vội. Lần này bà còn đến tận nơi để xem. Bà lên tới đỉnh cột mới, nhìn ngang sang, rồi rung chuông mừng rỡ. Hơn cả tuần trước! Thế thì tuần sau còn đông nữa, và sẽ không ai phải đựng trứng trong mũ mà mang về. Bà cho gọi bác đánh xe để đặt hộp. Bà đặt nhiều ơi là nhiều.
+Bà Mina lúc nào cũng vội, nhưng lần này bà đến tận nơi để xem. Bà nhìn lên đỉnh cột mới, nhìn ngang sang, rồi rung chuông mừng rỡ. Hơn cả tuần trước! Thế thì tuần sau còn đông nữa, và sẽ không ai phải đựng trứng trong mũ mà mang về. Bà cho gọi bác đánh xe để đặt hộp. Bà đặt nhiều ơi là nhiều.
 
 ![Thứ Sáu tuần sau đã đến. Cửa chợ đâu rồi?](figs/03-vi.svg)
 
@@ -33,15 +33,17 @@ Khách đứng cả ngoài kia, chẳng ai vào được.
 
 Hai người cùng chỉ tay vào đúng một cột.
 
-![Ai đúng? Sao cùng một cột mà hai người lại đọc ra hai số?](figs/04-vi.svg)
+![Một cột mà hai con số. Cột này sai ở chỗ nào?](figs/04-vi.svg)
 
 Bỗng có ai lên tiếng từ sau đống hộp. Đó là giáo sư Abel, ông đang mắc kẹt ở trong ấy. Ông chỉ muốn hỏi một ô là mấy quả.
 
-"Mười," bà Mina đáp. "Năm," Oliver đáp. Hai người nói cùng một lúc, rồi cùng im bặt.
+"Mười," bà Mina đáp. "Mép bảng ghi thế mà." "Năm," Oliver đáp. Rồi cậu nhìn sang mép bảng, bây giờ mới nhìn lần đầu, và hai tai cậu đỏ ửng lên.
 
-"Chung một bảng, chung một cách đếm," mãi sau bà Mina mới nói. Bà viết luôn câu ấy lên khung bảng, để không ai quên. Kể cả bà.
+Bà Mina đọc bảng rất đúng. Oliver đếm trứng cũng rất đúng. Chỉ có điều cậu đã dán những ô năm quả bên cạnh một thang số mỗi ô mười quả.
 
-Alice cắt những ô nhỏ, mỗi ô năm quả, cho cả hai thứ Sáu. Tuần trước được mười sáu ô, tuần này được chín ô. Oliver thì thử bằng những ô to, mỗi ô mười quả, cũng cho cả hai thứ Sáu. Được tám ô, và bốn ô rưỡi. Chính tay cậu dán nửa ô ấy lên. Chẳng có con dê nào gặm cả. Đó là năm quả trứng.
+"Chung một bảng, chung một thang số," mãi sau bà Mina mới nói. Bà viết luôn câu ấy lên khung bảng, để không ai quên.
+
+Alice làm một bảng mới cho cả hai thứ Sáu, thang số mỗi ô thêm năm. Cô bé cắt những ô nhỏ, chỉ cao bằng nửa ô to, mỗi ô năm quả. Tuần trước được mười sáu ô, tuần này được chín ô. Oliver thì giữ thang số mỗi ô thêm mười và dùng những ô to, mỗi ô mười quả, cũng cho cả hai thứ Sáu. Được tám ô, và bốn ô rưỡi. Chính tay cậu dán nửa ô ấy lên. Chẳng có con dê nào gặm cả. Đó là năm quả trứng.
 
 ![Ở bảng bên trái mỗi ô là 5 quả, ở bảng bên phải mỗi ô là 10 quả. Trên hai bảng có gì giống nhau?](figs/05-vi.svg)
 
@@ -49,34 +51,34 @@ Alice cắt những ô nhỏ, mỗi ô năm quả, cho cả hai thứ Sáu. Tu�
 **Chín ô giấy**
 
 | Chín ô mà nói hai lời:
-| Ô năm, ô chục, ai người biết đây?
-| Một ô mấy quả, hỏi ngay,
-| Hai bên chung cách đếm này mới yên.
-| Bây giờ mới thấy, nhìn liền:
-| Tuần nào nhiều trứng, cột lên cao vời.
+| Bà kêu chín chục, cậu cười: bốn lăm.
+| Ô mười chen với ô năm,
+| Bảng chung mà thế thì nhầm như chơi.
+| Thang chung một chiếc, bạn ơi,
+| Tuần nào nhiều trứng, cột vời vợi cao.
 :::
 
-Còn đống hộp ư? Dùng mãi đến mùa thu mới hết. Từ đó tới mùa thu, mỗi đêm mèo Euclid ngủ trong một cái hộp khác nhau.
+Còn đống hộp ư? Dùng mãi đến mùa thu mới hết. Từ đó tới mùa thu, mỗi đêm mèo Euclid ngủ trong một cái hộp khác.
 
 ## Đến lượt em
 
-Em cần 7 cái cốc to bằng nhau và hai đống đậu khô: một đống 15 hạt, một đống 20 hạt. Nhà có em nhỏ thì đừng để em cho đậu vào miệng.
+Em cần 7 cái cốc to bằng nhau và hai đống đậu khô: một đống 15 hạt, một đống 20 hạt. Nhà có em nhỏ thì đừng để bé cho đậu vào miệng.
 
-1. Đặt 5 hạt đậu xuống, sau lưng là một cái cốc, rồi 5 hạt nữa và cái cốc tiếp theo, cho tới khi hết đống thứ nhất. Ở phía dưới, làm y như thế với đống đậu kia. Hai dãy cốc của em là hai cột nằm ngang.
+1. Đặt 5 hạt đậu xuống, phía sau là một cái cốc. Sát ngay bên cạnh là 5 hạt nữa và cái cốc tiếp theo, cho tới khi hết đống thứ nhất. Ở phía dưới, làm y như thế với đống đậu kia, cũng bắt đầu từ mép ấy. Hai dãy cốc của em là hai cột nằm ngang.
 2. Dãy nào dài hơn? Dãy ấy có nhiều đậu hơn không?
-3. Bây giờ em đóng vai Oliver. Ở dãy dưới, em để 10 hạt đậu trước mỗi cái cốc. Lấy khăn che đậu đi, rồi gọi một người đến hỏi xem dãy nào nhiều đậu hơn.
+3. Bây giờ em đóng vai Oliver. Ở dãy dưới, em để 10 hạt đậu trước mỗi cái cốc, xếp thành hai hàng năm hạt. Lấy khăn che đậu đi, rồi gọi một người đến hỏi xem dãy nào nhiều đậu hơn.
 
 ![Dãy nào cũng 5 hạt đậu một cốc. Dãy trên có mấy hạt, dãy dưới có mấy hạt?](figs/06-vi.svg)
 
 ![Chẳng ai ăn mất hạt đậu nào. Sao bây giờ dãy dưới lại ngắn hơn?](figs/07-vi.svg)
 
-Em viết hai tấm nhãn nhỏ cho hai dãy cốc, để không ai bị lừa nữa. Trên nhãn phải ghi gì?
+Em viết cho mỗi dãy một tấm nhãn nhỏ, để không ai bị lừa nữa. Trên nhãn phải ghi gì? Sau đó em xếp lại dãy dưới cho đúng, mỗi cốc 5 hạt. Bây giờ chỉ cần một tấm nhãn cho cả hai dãy.
 
 ## Bí mật toán học
 
-> Chung một bảng, chung một cách đếm. Ở cột nào thì một ô cũng phải là chừng ấy quả.
+> Chung một bảng, chung một thang số. Ở cột nào thì một ô cũng phải là cùng một số quả.
 
-Một cột là bao nhiêu quả trứng? Em đếm số ô rồi nhân: mỗi ô 10 quả, có 8 ô, vậy là 10 × 8 = 80 quả. Mỗi ô là mấy quả thì nhìn **cột số bên cạnh** là biết.
+Một cột là bao nhiêu quả trứng? Em đếm số ô rồi nhân: mỗi ô 10 quả, có 8 ô, vậy là 10 × 8 = 80 quả. Mỗi ô là mấy quả thì nhìn **thang số** là biết.
 
 ## Thử nghĩ xem
 
@@ -85,12 +87,12 @@ Một cột là bao nhiêu quả trứng? Em đếm số ô rồi nhân: mỗi �
 3. Oliver còn muốn đỡ mất công hơn nữa. Cậu cho mỗi ô là 80 quả. Khi ấy thứ Sáu tuần trước cao mấy ô, thứ Sáu này cao mấy ô?
 
 ::: {.answers}
-**Trả lời.** Thứ Sáu tuần trước có 8 ô và 80 quả trứng. Trên bảng có cả hai thứ Sáu, cột thứ Sáu này cao hơn, nhưng tuần trước mới bán được nhiều hơn: 80 quả, chứ không phải 45. Cửa chợ nằm sau đống hộp. Oliver đúng, cậu bán được 45 quả. Bà Mina tính mỗi ô mười quả, 10 × 9 = 90, còn Oliver tính mỗi ô năm quả, 5 × 9 = 45. Trên hai bảng cuối, các đỉnh cột cao ngang nhau, vì số trứng vẫn thế: 80 và 45. Với những cái cốc, dãy trên có 15 hạt, dãy dưới có 20 hạt. Sau đó dãy dưới ngắn hơn, vì ở đó mỗi cốc ứng với nhiều đậu hơn. Vậy trên nhãn phải ghi mỗi cốc là mấy hạt đậu. 1. 30 quả, vì 5 × 6 = 30. 2. Cột cao 7 ô: 10 × 7 = 70, còn 5 × 12 thì chỉ có 60. Nhiều ô hơn chưa chắc đã nhiều trứng hơn. 3. Tuần trước cao một ô, tuần này cao hơn nửa ô một chút. Thế là rốt cuộc cậu lại phải gọi dê.
+**Trả lời.** Thứ Sáu tuần trước có 8 ô và 80 quả trứng. Trên bảng có cả hai thứ Sáu, cột thứ Sáu này cao hơn, nhưng tuần trước mới bán được nhiều hơn: 80 quả, chứ không phải 45. Cửa chợ nằm sau đống hộp. Bà Mina đọc bảng đúng: theo thang số thì mỗi ô là mười quả, 10 × 9 = 90. Nhưng chợ chỉ bán được 45 quả, vì Oliver tính mỗi ô năm quả, 5 × 9 = 45. Vậy cột này sai. Nó được dán theo một thang số khác với dãy số ở mép bảng. Trên hai bảng cuối, các đỉnh cột cao ngang nhau, vì số trứng vẫn thế: 80 và 45. Với những cái cốc, dãy trên có 15 hạt, dãy dưới có 20 hạt. Sau đó dãy dưới ngắn hơn, vì ở đó mỗi cốc ứng với nhiều đậu hơn. Vậy trên nhãn phải ghi mỗi cốc là mấy hạt đậu: dãy trên 5 hạt, dãy dưới 10 hạt. Cuối cùng thì cốc nào cũng 5 hạt, và dãy dài hơn lại là dãy nhiều đậu hơn. 1. 30 quả, vì 5 × 6 = 30. 2. Cột cao 7 ô: 10 × 7 = 70, còn 5 × 12 thì chỉ có 50 + 10 = 60. Nhiều ô hơn chưa chắc đã nhiều trứng hơn. 3. Tuần trước cao một ô, tuần này cao hơn nửa ô một chút. Thế là rốt cuộc cậu lại phải gọi dê.
 :::
 
 ## Dành cho người lớn
 
-**Ý chính.** Một ô không phải là một quả trứng. Một ô thay cho một số quả, và số ấy phải như nhau trong cả biểu đồ. Khi ấy cột cao hơn bao giờ cũng là nhiều hơn. Hai cột đếm theo hai cách thì không được đứng cạnh nhau.
+**Ý chính.** Một ô không phải là một quả trứng. Một ô thay cho một số quả, và số ấy phải như nhau trong cả biểu đồ. Khi ấy cột cao hơn bao giờ cũng là nhiều hơn. Hai cột theo hai thang số khác nhau thì không được đứng cạnh nhau. Vì thế trò chơi với cốc kết thúc bằng việc xếp lại dãy dưới cho đúng.
 
 **Khi bé nhầm.** Bé có thể lấy luôn số ô làm câu trả lời: "chín quả". Hãy đặt ngón tay vào một ô và hỏi: "Trong này có mấy quả trứng?" Rồi cùng bé đếm thêm năm hoặc thêm mười, hết ô này đến ô khác. Gặp nửa ô thì để bé cắt đôi một ô thật, và chia mười quả ra làm hai.
 

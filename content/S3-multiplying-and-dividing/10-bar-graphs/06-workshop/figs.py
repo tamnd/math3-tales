@@ -15,7 +15,7 @@ N = SimpleNamespace(**runpy.run_path(str(Path(__file__).resolve().parent / 'sums
 SAGE, PLUM, GOLD, TEAL = '#dfe8d6', '#a779a8', '#d8b04a', '#4c9a8f'
 TEXT = {'en': dict(hens='hens', ducks='ducks', geese='geese', laid='Eggs of one week', eggs='Eggs', race='The race', days='Mon Tue Wed Thu Fri Sat Sun'.split(), dogs='Dogs that we met', a='A', b='B', c='C', tue='Tuesday',
                    drawer='In the drawer', worth='5 eggs', left='Mina\'s board', right='Oliver\'s board', what='? eggs'),
-        'vi': dict(hens='gà', ducks='vịt', geese='ngỗng', laid='Trứng trong một tuần', eggs='Trứng', race='Cuộc đua', days='T2 T3 T4 T5 T6 T7 CN'.split(), dogs='Những chú chó em gặp', a='A', b='B', c='C', tue='thứ Ba',
+        'vi': dict(hens='gà', ducks='vịt', geese='ngỗng', laid='Trứng trong một tuần', eggs='Trứng', race='Cuộc đua', days='T2 T3 T4 T5 T6 T7 CN'.split(), dogs='Những chú chó em gặp', a='A', b='B', c='C', tue='Thứ Ba',
                    drawer='Trong ngăn kéo', worth='5 quả', left='Bảng của bà Mina', right='Bảng của Oliver', what='? quả')}
 
 

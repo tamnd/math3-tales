@@ -18,7 +18,7 @@ OLIVER = THIS // 5                            # his squares, 5 eggs in each
 READ = OLIVER * 10                            # what the scale of tens says beside them
 assert (LAST // 10, OLIVER, READ, LAST // 5) == (8, 9, 90, 16) and READ > LAST > THIS
 TEXT = {'en': dict(last='last Friday', this='this Friday', title='Eggs sold', l='last', t='this', five='1 square: 5 eggs', ten='1 square: 10 eggs'),
-        'vi': dict(last='thứ Sáu trước', this='thứ Sáu này', title='Trứng đã bán', l='trước', t='này', five='1 ô: 5 quả', ten='1 ô: 10 quả')}
+        'vi': dict(last='tuần trước', this='tuần này', title='Trứng đã bán', l='trước', t='này', five='1 ô: 5 quả', ten='1 ô: 10 quả')}
 
 
 def bean(x, y, turn=0):
@@ -29,10 +29,17 @@ def cups(s, y, n, each):
     """A bar that lies on its side: n cups, and the beans of each cup in front of it in rows of five. It returns the number of beans."""
     for i in range(n):
         x = 142 + 140 * i
-        s.add(D.cup(x, y, 1.5, RED if each == 5 else BLUE))
+        s.add(D.cup(x, y, 1.5, RED))
         for j in range(each):
             s.add(bean(x - 50 + 25 * (j % 5), y + 24 + 24 * (j // 5), 17 * (j * 3 + i) % 40 - 20))
     return n * each
+
+
+def key(s, x, y, side, colour, eggs):
+    """What one square is worth: the square, as large as in the bar, and its eggs below it in a frame. (x, y) is the left upper corner."""
+    s.rect(x + 62 - side / 2, y + 16, side, side, colour, INK, 2.2)
+    s.add(*[egg(x + 20 + 21 * (i % 5), y + 78 + 32 * (i // 5), .74) for i in range(eggs)])
+    s.rect(x, y, 124, 72 + 32 * (eggs // 5), 'none', DARK, 2.4, r=10)
 
 
 def bubble(s, x, y, words, to):
@@ -49,17 +56,17 @@ def draw(lang, t, num):
     cloth(s, '#dfe8d6')
     b = board(s, 88, 430, 2, 9, gap=36, step=10, width=36, between=120, names=days, title=t['title'], size=20)
     b.bar(1, LAST, RED, each=10)
-    s.rect(584, 120, 54, 54, RED, INK, 2.2)
-    s.add(*[egg(569 + 21 * (i % 5), 236 + 32 * (i // 5), .74) for i in range(10)])
-    s.rect(550, 96, 124, 196, 'none', DARK, 2.4, r=10)
+    key(s, 550, 130, 36, RED, 10)
     s.save('01', lang, 'The bar of last Friday has 8 squares and reaches 80; a small picture says that one square is 10 eggs')
 
     s = Sheet(700, 530)
     cloth(s, '#dfe8d6')
-    b = board(s, 154, 460, 2, 10, gap=36, step=10, width=36, between=120, names=days, title=t['title'], size=20)
+    b = board(s, 88, 460, 2, 10, gap=36, step=10, width=36, between=120, names=days, title=t['title'], size=20)
     b.bar(1, LAST, RED, each=10)
     b.bar(2, READ, BLUE, each=10)
-    s.save('02', lang, 'Last Friday has 8 squares and this Friday has 9 squares, all of one size, beside a scale of tens')
+    key(s, 550, 130, 36, RED, 10)
+    key(s, 550, 300, 36, BLUE, 5)
+    s.save('02', lang, 'Last Friday has 8 squares and this Friday has 9 squares, all of one size, beside a scale of tens; but a red square is 10 eggs and a blue one only 5')
 
     s = Sheet(700, 480)
     yard(s, 250)
@@ -72,7 +79,7 @@ def draw(lang, t, num):
             s.add(closed_box(172 + (i - (wide - 1) / 2) * 112, 414 - row * BOX * k, k))
             n += 1
     s.add(kit.cat(172, 414 - 6 * BOX * k + 2, 1.15, '#26241f', 1))
-    s.add(cart(530, 430, 1.05, -1))
+    s.add(cart(530, 430, 1.05, 1))
     for row, wide in enumerate((2, 2, 1)):
         for i in range(wide):
             s.add(closed_box(530 + (i - (wide - 1) / 2) * 96, 430 - BED * 1.05 - row * BOX * .6, .6))
@@ -84,9 +91,13 @@ def draw(lang, t, num):
     hall(s, 460, behind=False)
     b = board(s, 292, 462, 1, 10, gap=32, step=10, width=36, between=60, size=18)
     b.bar(1, READ, BLUE, each=10)
-    s.add(guest('mina', 120, 490, 1.75, 1, arm=40, holds=False), kit.person('oliver', 590, 490, 1.75, -1, 48))
+    x, y = b.at(1, READ)
+    s.line(292, y, x - 18, y, '#c2410c', 4, '3 9')               # what Mina does: to the top, then across
+    s.add(guest('mina', 120, 490, 1.75, 1, arm=40, holds=False), kit.person('oliver', 612, 490, 1.75, -1, 48))
+    s.rect(501, 352, 32, 32, BLUE, INK, 2.2)                      # what Oliver did: one square for five eggs
+    s.add(*[egg(485 + 16 * i, 404, .58) for i in range(5)])
     bubble(s, 104, 148, READ, (124, 246))
-    bubble(s, 600, 168, THIS, (588, 262))
+    bubble(s, 606, 168, THIS, (610, 262))
     s.save('04', lang, 'Mina and Oliver point at the same bar of 9 squares. She says 90, and he says 45')
 
     s = Sheet(700, 556)

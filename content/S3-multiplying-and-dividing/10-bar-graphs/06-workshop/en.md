@@ -15,7 +15,7 @@ Oliver puts it back in the bag. It was five eggs, he says, and that is that.
 
 ### Pull up the bars
 
-Here is a board that is 10 squares high. The hens have laid 30 eggs and the ducks 45, and the eggs stay as they are. You choose what one square is worth. Then say what the bars will do. Will there be whole squares only? Must one be cut? Or will a bar go through the roof? Now pull them up.
+Here is a board that is 10 squares high. The hens have laid 30 eggs and the ducks 45, and the eggs stay as they are. You choose what one square is worth. Then say what the bars will do. Will there be whole squares only? Must one be cut? Or will a bar go through the roof? Now pull them up, or draw them on squared paper.
 
 ::: {.play #pull-bars}
 ![One square is 10 eggs. How many squares will the hens need, and how many the ducks?](figs/01-en.svg)
@@ -25,8 +25,11 @@ Here is a board that is 10 squares high. The hens have laid 30 eggs and the duck
 
 **Find what one square must be worth, so that both bars fit on the board and no square is cut.**
 
+This is how you read the table. One finger goes to the row that says what a square is worth. Then it goes across, until it is below the bird. There you find how many squares this bar needs. The first row is filled in already: with 1 egg for each square the hens need 30 squares.
+
 | One square is | 30 eggs of the hens | 45 eggs of the ducks |
 |---|---|---|
+| 1 egg | 30 squares | 45 squares |
 | 10 eggs | ? | ? |
 | 5 eggs | ? | ? |
 | 2 eggs | ? | ? |
@@ -44,17 +47,17 @@ This is a game for two people, with one dice. On squared paper draw a line and w
 3. As soon as one of the six bars is 5 squares high, the race is over.
 4. Who has the higher bar of you two? That player wins. If your two bars are of the same height, the dice has won.
 
-Play three times and lay the three sheets side by side. Did the same number win each time? And before you go to bed: how often did you roll the dice in the longest race? It is all on the paper.
+Play three times and lay the three sheets side by side. Did the same number win each time? And before you go to bed: how often did you roll the dice in the longest race? It is all on the paper, for each roll has left one square there.
 
 ![Oliver has the 2 and Alice has the 4. Why is the race over? Who has won, and how often did they roll the dice?](figs/02-en.svg)
 
 ### A week on the door
 
-Choose something that you can count on each day: dogs that you meet, stairs that you hop up on one leg, or spoons that you dry.
+Choose something that you can count on each day: dogs that you meet, birds on the window sill, or spoons that you dry.
 
 Take a big sheet of paper. Write the title at the top. At the bottom write the seven days, all at the same distance, and at the left the scale, from 0 up, each step as high as the last. Cut paper squares that are as high as one step. Then hang it on the kitchen door, where a small child can reach it too.
 
-Each evening you stick on the bar of the day, from the bottom up and with no air. If there are very many on one day, think about it first: must one square be worth more? Then that goes for all seven days.
+Each evening you stick on the bar of the day, from the bottom up and with no air. If there are very many on one day, think about it first: must one square be worth more? Then that goes for all seven days, and the days that are already on the sheet must be stuck on again.
 
 ![It is Wednesday evening. Did somebody forget Tuesday? How many dogs have they met so far?](figs/03-en.svg)
 
@@ -84,29 +87,45 @@ Puzzles 1 and 2 are the easiest. Puzzle 8 is the hardest.
 
 ![Only one of them is a good ladder. Which one? What should the other two say?](figs/08-en.svg)
 
-6. In the night the wind blew the board over, and now the bars lie on their sides.
+6. In the night the wind blew the board over, and now the bars lie on their sides. Mina has written the names anew, so that you can read them. The square that stands alone shows what one square is worth.
 
 ![How many eggs did each kind lay? How many are there together?](figs/09-en.svg)
 
 7. Alice has a sheet with room for 8 squares above each other. She wants to draw 40 spoons, 15 cups and 25 forks, and she doesn't want to cut a square. What must one square be worth? How high are the three bars then?
 
-8. Mina and Oliver have drawn the same eggs, each on a board of their own. Oliver has written down what one of his squares is worth. Mina has forgotten it.
+8. Mina and Oliver have drawn the same eggs, each on a board of their own. Beside each bar one square stands alone. Oliver has written below his how many eggs it is worth. Mina has forgotten it.
 
 ![How many eggs is one square on Mina's board?](figs/10-en.svg)
 
 ::: {.answers}
-**The bars.** With ten eggs for each square the hens have 3 squares, and the ducks have 4 and a half. With five the hens have 6 and the ducks have 9. Both fit, and no square is cut. With two the hens would need 15 squares and the ducks 22 and a half, and so both go through the roof. With 50 eggs and 1 egg it can't be done here. With tens or fives the one egg is only a small piece of a square, and with twos or ones the 50 goes through the roof. For that you need a board with room for 50 squares.
+**The bars.** With ten eggs for each square the hens have 3 squares, and the ducks have 4 and a half. With five the hens have 6 and the ducks have 9. Both fit, and no square is cut. With two the hens would need 15 squares and the ducks 22 and a half, and so both go through the roof. There is one more good answer, and the play has no button for it: with 15 eggs for each square the hens have 2 squares and the ducks 3. With 50 eggs and 1 egg it can't be done here. With tens or fives the one egg is only a small piece of a square, and with twos or ones the 50 goes through the roof. For that you need a board with room for 50 squares.
 
-**The race.** It is over because the bar of the 5 has 5 squares. Oliver has won, for his bar has 4 squares and Alice's has 3. They rolled the dice 15 times, because each roll gave one square: 2 + 4 + 0 + 3 + 5 + 1 = 15. In your three races the winner is often a different number. The dice doesn't know who won last time.
+**The race.** It is over because the bar of the 5 has 5 squares. Oliver has won, for his bar has 4 squares and Alice's has 3. They rolled the dice 15 times, because each roll gave one square: 2 + 4 + 0 + 3 + 5 + 1 = 15. In your three races the winner is often a different number. The dice doesn't know who won last time. To find the longest race, count all the squares on each sheet.
 
 **The week.** They have met 7 dogs, 3 on Monday and 4 on Wednesday. About Tuesday one can't be sure. Perhaps they met no dog, for a bar for 0 has no height. Or perhaps somebody forgot it. Write a 0 above the day, and then everybody knows.
 
-**Puzzles.** 1. 25 eggs, and that is 15 more than the geese, who have 10. 2. Bar B. It reaches the 8, but there is air between its squares. Count them: it is 6 eggs. 3. B is the spoons, 9. D is the knives, 7. A is the cups, 5. C is the forks, 3. The cups can't be 3, because then no bar would be left for the forks. 4. The hens are 4 steps high, and 4 steps are 20 eggs, so one step is 5. The ducks have 7 steps, 7 × 5 = 35 eggs, and the geese have 2 steps, 2 × 5 = 10 eggs. 5. B. It goes up by 3 each time, and that is allowed. On A it must be 15 and 20 after the 10. On C it must be 40 after the 30. 6. The hens 30, the ducks 50 and the geese 15, because half a square is 5 eggs. Together that is 95. 7. Five. Then the spoons have 8 squares, the cups 3 and the forks 5. With tens she would have to cut two squares, and with twos the spoons would not fit on the sheet. 8. Ten. On Oliver's board there are 6 squares with 5 eggs each, 6 × 5 = 30 eggs. Mina shows the same 30 eggs with 3 squares, so each of hers is 30 : 3 = 10.
+**Puzzles.**
+
+1. 25 eggs, and that is 15 more than the geese, who have 10.
+
+2. Bar B. It reaches the 8, but there is air between its squares. Count them: it is 6 eggs.
+
+3. B is the spoons, 9. D is the knives, 7. A is the cups, 5. C is the forks, 3. The cups can't be 3, because then no bar would be left for the forks.
+
+4. The hens are 4 steps high, and 4 steps are 20 eggs, so one step is 5. The ducks have 7 steps, 7 × 5 = 35 eggs, and the geese have 2 steps, 2 × 5 = 10 eggs.
+
+5. B. It goes up by 3 each time, and that is allowed. On A it must be 15 and 20 after the 10. On C it must be 40 after the 30.
+
+6. The hens 30, the ducks 50 and the geese 15, because half a square is 5 eggs. Together that is 95.
+
+7. Five. Then the spoons have 8 squares, the cups 3 and the forks 5. With tens she would have to cut two squares, and with twos the spoons would not fit on the sheet.
+
+8. Ten. On Oliver's board there are 6 squares with 5 eggs each, 6 × 5 = 30 eggs. Mina shows the same 30 eggs with 3 squares, so each of hers is 30 ÷ 3 = 10.
 :::
 
 ## For the grown-up
 
-**For one sitting.** Take one thing only: the play, or the race, or two or three puzzles. The race needs one dice and squared paper with large squares, and it is over after 25 rolls at the latest. For the week on the door, cut the paper squares together on the first evening. After that it takes one minute a day.
+**For one sitting.** Take one thing only: the play, or the race, or two or three puzzles. The race needs one dice and squared paper with large squares, and it is over after 25 rolls at the latest. For the week on the door, cut the paper squares on the first evening. You cut strips as wide as one step, and your child snips the squares off them. After that it takes one minute a day.
 
 **If it goes wrong.** Your child may look at the height only and say that there are more eggs now, because the bars have grown. Point to the eggs beside the board: "Has anybody laid one?" Then ask what one square is worth, and count the bar in that step. In the race your child may think that a number is lucky. Play again and let the sheets answer.
 
@@ -117,20 +136,20 @@ Puzzles 1 and 2 are the easiest. Puzzle 8 is the hardest.
 | Tale | Picture word | What I can say |
 |---|---|---|
 | Too Many Fingers on the Board | a smear of paint | Go to the top, then look across |
-| The Ladybird Wants to Go Higher | steps up the wall | She is at nine already. 16 − 9 = 7 |
+| The Ladybird Wants to Go Higher | a ladybird on a bar | She was at nine already. 16 − 9 = 7 |
 | The Painter Ran Out of Numbers | a pot with no paint in it | How much is one step here? |
-| A Ladder for Numbers | a ladder with a gap | Each step as high as the last |
+| A Ladder for Numbers | a ladder with a gap | Each step as high as the last, and worth as much |
 | Why Is This Friday So High? | nine squares and a goat | One board, one scale. 9 × 5 = 45 |
 
 ::: {.verse}
 **The door says good night**
 
-| On Monday three, on Tuesday none,
-| on Wednesday four, and then the sun.
-| By Sunday night the week stands here,
-| and every day is straight and clear.
-| Tomorrow they will take it down.
-| I'll be a door again, and brown.
+| On Monday there were three dogs here.
+| The Tuesday dogs are not so clear.
+| On Wednesday four. By Sunday night
+| The week stands up from left to right.
+| They'll take it down, and I'll be clean,
+| A kitchen door again, and green.
 :::
 
 ## The next door

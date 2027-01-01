@@ -23,6 +23,7 @@ if __name__ == '__main__':
     from itertools import permutations
     assert [fits(PLAY, e) for e in (1, 2, 5, 10)] == ['roof', 'roof', 'whole', 'cut']
     assert [[n / e for n in PLAY] for e in (10, 5, 2, 1)] == [[3, 4.5], [6, 9], [15, 22.5], [30, 45]]
+    assert [e for e in range(1, 46) if fits(PLAY, e) == 'whole'] == [5, 15] and [n // 15 for n in PLAY] == [2, 3]      # two answers
     assert 'whole' not in [fits((50, 1), e) for e in (1, 2, 5, 10)] and fits((50, 1), 5) == 'cut'
     assert sum(RACE) == 15 and max(RACE) == RACE[5 - 1] == 5 and RACE[2 - 1] > RACE[4 - 1] and 6 * 4 + 1 == 25
     assert sum(DOGS) == 7
