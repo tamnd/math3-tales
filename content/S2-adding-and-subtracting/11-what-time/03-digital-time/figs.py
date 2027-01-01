@@ -2,7 +2,7 @@
 
 The times are data. The asserts say what lies in the trays for five and for fifty minutes.
 """
-from math import cos, radians, sin
+from math import cos, pi, radians, sin
 
 import kit
 from lane import BLUE, CREAM, DARK, GOLD, INK, RED, RUST, TRAY, guest, lane, table, table_width, tower, town_clock
@@ -31,7 +31,15 @@ def poster(s, x, y, k, lang, words, added=''):
     s.text(x + 150 * k, y + 52 * k, WORD[lang], size=round(40 * k, 1), bold=True)
     size = round((112 if len(words + added) < 5 else 96) * k, 1)
     s.add(f'<text x="{x + 150 * k:.1f}" y="{y + 164 * k:.1f}" font-size="{size}" font-weight="700" text-anchor="middle" fill="{RUST}">{words}<tspan fill="{BLUE}">{added}</tspan></text>')
-    s.add(note(x + 30 * k, y + 196 * k, .7 * k), note(x + 260 * k, y + 196 * k, .7 * k))
+    s.add(note(x + 26 * k, y + 201 * k, .5 * k), note(x + 268 * k, y + 201 * k, .5 * k))
+
+
+def broad_hands(x, y, r, hour, minute):
+    """Both hands once more over a clock. The short one is so broad that the long one cannot hide it at ten to ten."""
+    g = ''
+    for turn, far, width, colour in (((hour % 12 + minute / 60) / 12, .36, .17, RUST), (minute / 60, .57, .045, INK)):
+        g += f'<path d="M{x} {y:.1f} L{x + r * far * sin(2 * pi * turn):.1f} {y - r * far * cos(2 * pi * turn):.1f}" stroke="{colour}" stroke-width="{r * width:.1f}" stroke-linecap="round"/>'
+    return g + f'<circle cx="{x}" cy="{y:.1f}" r="{r * .1:.1f}" fill="{INK}"/>'
 
 
 def board(s, x, y, lang, words, added=''):
@@ -68,11 +76,11 @@ TEXT = {
     'en': dict(poster='Oliver stands with a brush beside a poster. Under the word CONCERT it says 9:5', empty='The clock of the tower shows five past nine. Five musicians play on the square, with a drum, a trumpet, a flute, a fiddle and a bass. Only Oliver on a stool and the black cat listen',
                late='The clock shows ten to ten. Greta, Nell and Luka are on the square with stools. Alice points at the poster, which now says 9:50. The 0 is blue', five='Two trays on a table. The red tray for tens is empty. Five rods lie in the plain tray',
                two='Table A: no bundle in the red tray and five single rods, with the cards 0 and 5. Table B: five bundles in the red tray and no single rod, with the cards 5 and 0', clocks='Two clocks A and B. On A the long hand is at the 10, on B it is at the 1. Under them are the signs 9:05 and 9:50',
-               full='The clock shows five past ten, and the poster says 10:05. The five musicians play, and Greta, Nell, Luka, Rosamund, Alice and Oliver listen. The cat sits beside the drum', boxes='An empty poster: one box, two dots, then a red box and a plain box'),
+               full='The clock shows five past ten, and the poster says 10:05. The five musicians play, and Greta, Nell, Luka, Rosamund, Alice and Oliver listen. The cat sits beside the drum', boxes='An empty poster: one wide box, two dots, then a red box and a plain box'),
     'vi': dict(poster='Oliver cầm cọ đứng cạnh tấm áp phích. Dưới chữ HÒA NHẠC ghi 9:5', empty='Đồng hồ trên tháp chỉ 9 giờ 5 phút. Năm nhạc công chơi trên quảng trường với trống, kèn, sáo, vĩ cầm và đàn to. Chỉ có Oliver ngồi trên ghế đẩu và chú mèo đen nghe',
                late='Đồng hồ chỉ 10 giờ kém 10 phút. Bà Greta, bà Nell và chú Luka mang ghế đẩu ra quảng trường. Alice chỉ vào tấm áp phích, bây giờ ghi 9:50. Chữ số 0 màu xanh', five='Hai chiếc khay trên bàn. Khay đỏ để bó chục đang trống. Trong khay gỗ có năm que lẻ',
                two='Bàn A: khay đỏ không có bó nào, khay gỗ có năm que lẻ, thẻ ghi 0 và 5. Bàn B: khay đỏ có năm bó, khay gỗ không có que nào, thẻ ghi 5 và 0', clocks='Hai chiếc đồng hồ A và B. Trên đồng hồ A kim dài ở số 10, trên đồng hồ B kim dài ở số 1. Bên dưới là hai tấm biển 9:05 và 9:50',
-               full='Đồng hồ chỉ 10 giờ 5 phút, tấm áp phích ghi 10:05. Năm nhạc công chơi đàn, bà Greta, bà Nell, chú Luka, bà Rosamund, Alice và Oliver ngồi nghe. Chú mèo ngồi cạnh trống', boxes='Một tấm áp phích trống: một ô, hai chấm, rồi một ô đỏ và một ô màu gỗ'),
+               full='Đồng hồ chỉ 10 giờ 5 phút, tấm áp phích ghi 10:05. Năm nhạc công chơi đàn, bà Greta, bà Nell, chú Luka, bà Rosamund, Alice và Oliver ngồi nghe. Chú mèo ngồi cạnh trống', boxes='Một tấm áp phích trống: một ô rộng, hai chấm, rồi một ô đỏ và một ô màu gỗ'),
 }
 
 
@@ -101,7 +109,7 @@ def draw(lang, t, num):
     # 3: everybody comes
     s = Sheet(700, 430)
     lane(s, 180)
-    s.add(tower(110, 390, 1.2, *READ))
+    s.add(tower(110, 390, 1.2, *READ), broad_hands(110, 390 - 187 * 1.2, 33 * 1.2, *READ))
     board(s, 560, 370, lang, '9:5', '0')
     s.add(guest('greta', 225, 392, 1.0, 1))                                   # she sits on her own stool
     for name, x in (('nell', 318), ('luka', 410)):
@@ -130,7 +138,7 @@ def draw(lang, t, num):
     s = Sheet(700, 430)
     s.rect(0, 0, 700, 430, '#e8d6b4')
     for x, name, time in ((180, 'A', READ), (520, 'B', BEGIN)):
-        s.add(town_clock(x, 150, 132, *time))
+        s.add(town_clock(x, 150, 132, *time), broad_hands(x, 150, 132, *time))
         s.text(x, 322, name, size=32, bold=True)
     for x, time in ((265, BEGIN), (435, READ)):
         s.rect(x - 70, 345, 140, 66, CREAM, INK, 2.4, r=5)
@@ -154,12 +162,12 @@ def draw(lang, t, num):
     s = Sheet(700, 250)
     s.rect(0, 0, 700, 250, '#cba06b')
     s.rect(80, 20, 540, 210, CREAM, INK, 3, r=6)
-    for x, name in ((120, None), (330, 'red'), (470, 'plain')):
+    for x, w, name in ((100, 170, None), (340, 120, 'red'), (475, 120, 'plain')):      # the hour may have two digits, so its box is wide
         fill, edge = TRAY[name] if name else ('#fff', INK)
-        s.rect(x, 50, 120, 150, fill, edge, 5, r=8)
-        s.rect(x + 12, 62, 96, 126, '#fff', r=5, opacity=.75)
+        s.rect(x, 50, w, 150, fill, edge, 5, r=8)
+        s.rect(x + 12, 62, w - 24, 126, '#fff', r=5, opacity=.75)
     for y in (95, 155):
-        s.dot(285, y, INK, 11)
+        s.dot(305, y, INK, 11)
     s.save('08', lang, t['boxes'])
 
 

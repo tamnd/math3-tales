@@ -1,11 +1,11 @@
 ---
 title: Nine, Dots, Five
 form: 2
-quote: "We played to a cat. He left before the last song."
+quote: "We played to one boy and one cat. The cat left before the last song."
 by: "Five musicians, at breakfast"
 ---
 
-Five musicians want to play on the square. The concert will begin at five past nine. At nine o'clock the bell strikes nine times, and then nobody hears a flute.
+Five musicians want to play on the square. The concert will begin at five past nine. Why not at nine o'clock? Then the bell strikes nine times, and nobody would hear the flute.
 
 Oliver may paint the poster. First comes the hour, then two dots, then the minutes. Nine, dots, five. Done!
 
@@ -15,11 +15,11 @@ At five past nine they play.
 
 ![Five people are playing. Who is listening?](figs/02-en.svg)
 
-Nobody else comes. The musicians play all their songs, pack up and go to breakfast.
+Nobody else comes. The musicians play all their songs and go to breakfast.
 
-At ten minutes to ten the doors open. Everybody comes, and everybody brings a stool. "Where is the music?" asks Greta.
+Then only ten minutes are missing until ten o'clock. It is ten to ten, and all the doors open. Everybody comes, and everybody brings a stool. "Where is the music?" asks Greta in her green headscarf.
 
-Alice points at the poster. She is proud. "A digit had fallen off," she says, "so I painted a new one."
+Alice points at the poster. She is proud. "A digit had fallen off," she says, "so I painted a new one at breakfast time."
 
 ![Which digit is Alice's? What time does the poster show now?](figs/03-en.svg)
 
@@ -35,13 +35,13 @@ There are five single rods, and there is no bundle at all. So Oliver had painted
 
 That sign is the 0. It stands first and keeps the place of the tens.
 
-"*Two dots, then two digits*," says Rosamund.
+"*Two dots, then two digits*," says Rosamund. So five past nine is 9:05. Many people read it aloud as nine oh five.
 
 But Alice had painted her 0 behind the 5. For that, Oliver must put five bundles into the red tray. Ten, twenty, thirty, forty, fifty minutes!
 
 ![A 5 and a 0 on both tables. What does the 5 count on A, and what on B?](figs/05-en.svg)
 
-On A the 5 counts single minutes. On B it counts tens. In the time between them, all the songs were over.
+On A the 5 counts single minutes. On B it counts tens. When it was 9:50 at last, all the songs were over.
 
 ![Which sign belongs to clock A, and which to clock B?](figs/06-en.svg)
 
@@ -72,7 +72,7 @@ Make a poster for your own concert, with pots and spoons if you like.
 
 ![Which box is for the tens of the minutes?](figs/08-en.svg)
 
-1. Draw one box for the hour, two dots, and then two boxes for the minutes. The first of these two is for the tens, the second for the ones.
+1. Draw a wide box for the hour, because an hour such as 10 has two digits. Then come two dots and two boxes for the minutes, first the tens, then the ones.
 2. Somebody says a time: five past four. You write it with your finger into the boxes. No box may stay empty.
 3. Now ten past four, and then twenty-five past four. Which digits change?
 4. Choose the time of your concert and write it with a thick pen. Ask somebody to read the poster aloud. Did they say the time that you meant?
@@ -81,16 +81,16 @@ Make a poster for your own concert, with pots and spoons if you like.
 
 > Behind the two dots stand two digits: the tens of the minutes and the ones. If there is no ten, a 0 stands there.
 
-**9:05** is five past nine. **9:50** is fifty minutes past nine, or ten to ten. From 05 to 50 it is 45 minutes, because 50 − 5 = 45.
+**9:05** is five past nine. **9:50** is fifty minutes past nine, or ten to ten. Some clocks write a 0 before the hour too: 09:05 is the same time as 9:05. From 05 to 50 it is 45 minutes, because 50 − 5 = 45.
 
 ## Think about it
 
 1. Which comes later, 8:20 or 8:02? How much later?
 2. It is 4:59. What does the clock show one minute later?
-3. On a digital clock you can read 7:0, but the last digit is dark. What is the latest time that it can be?
+3. A digital clock is a little broken, and its last digit stays dark. You see the 7, the two dots and a 0. What is the latest time that it can be?
 
 ::: {.answers}
-**Answers.** Oliver painted 9:5, and people did not know if a digit was missing. Only Oliver and the cat listened. The red tray was empty. Clock A belongs to 9:50, because its long hand is at the 10. Clock B belongs to 9:05. The last poster is right: 10:05 is five past ten. On your poster the red box is for the tens. 1. 8:20, and it is 18 minutes later. 2. 5:00. Sixty minutes are a whole hour, so 4:60 is never shown. 3. 7:09. One minute later the clock shows 7:10.
+**Answers.** Oliver painted 9:5, and people did not know if a digit was missing. Only Oliver and the cat listened. The red tray was empty. Clock A belongs to 9:50, because its long hand is at the 10. Clock B belongs to 9:05. The last poster is right: 10:05 is five past ten. On your poster the red box is for the tens. From 4:05 to 4:10 both digits of the minutes change, and from 4:10 to 4:25 they both change again. The 4 stays. 1. 8:20, and it is 18 minutes later. 2. 5:00. Sixty minutes are a whole hour, so 4:60 is never shown. 3. 7:09. One minute later the clock shows 7:10.
 :::
 
 ## For the grown-up
@@ -103,6 +103,6 @@ Make a poster for your own concert, with pots and spoons if you like.
 
 ## History notes
 
-**A clock for the last row.** Nearly two hundred years ago, the court clock maker in Dresden built a clock for the opera house. Everybody should be able to read it, even from the seats far away. So it had no hands. High above the stage it showed the hour on the left and the minutes on the right. The minutes changed only every five minutes: 5, 10, 15, and so on. Behind the front two large drums turned, each more than one and a half metres wide. So a clock with digits is older than the telephone.
+**A clock for the last row.** Nearly two hundred years ago, the court clock maker in Dresden built a clock for the opera house. Everybody should be able to read it, even from the seats far away. So it had no hands. High above the stage it showed the hour on the left and the minutes on the right. The minutes changed only every five minutes, from 5 to 55. At the full hour their place was empty. So a clock with numbers and no hands is older than the telephone. But its 5 stood alone, as on Oliver's poster!
 
-*Source: Semperoper Dresden, page on the partnership with A. Lange & Söhne, semperoper.de, and WorldTempus, "Lange's Numeric Coups", both opened on 1 January 2027.*
+*Source: Semperoper Dresden, page on the partnership with A. Lange & Söhne, semperoper.de, and A. Lange & Söhne, "The time in five-minute increments", press.alange-soehne.com, both opened on 1 January 2027.*
