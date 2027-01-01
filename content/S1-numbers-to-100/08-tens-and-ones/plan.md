@@ -31,7 +31,7 @@ The guest is Benno, who cuts the reeds and lays the roofs. The reed shed has one
 - Sentence: "First the bundles, then the loose ones." / "Xem bó trước, xem lẻ sau."
 - Numbers: 29, 31, and Benno's 35. After the trade both would have 30.
 - Mistake: the large digit wins.
-- Pictures: 1 the two fists (who has more?), 2 the bundles in the grass, 3 bundle against bundle (who has no partner?), 4 the loose band (why does it not hold?), 5 Alice and Benno (who has more now?), 6 straws and a cloth at home.
+- Pictures: 1 the two fists (how many loose reeds?), 2 bundle against bundle (which one has no partner?), 3 the loose band (what is it doing?), 4 Alice and Benno (who has more now?), 5 Oliver looks for one more reed (where could it be?), 6 straws and a kitchen towel at home.
 
 ## 8.4 A Spider on the Door / Con nhện trên cửa
 
