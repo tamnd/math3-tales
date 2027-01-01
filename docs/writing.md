@@ -21,7 +21,7 @@ The reader is afraid of formal mathematics, or left it at school and was glad to
 
 | Level | The reader | Words of story |
 | --- | --- | --- |
-| Elementary, S1 to S8 | A child of 5 to 10, and an adult who reads aloud | 250 to 600 |
+| Elementary, S1 to S8 | A child of 5 to 11, and an adult who reads aloud. These tales have a form of their own: [young.md](young.md) | 250 to 800 |
 | Middle, S9 to S14 | A pupil of 11 to 14 | 600 to 1,000 |
 | High, S15 to S24 | A pupil of 15 to 18 | 900 to 1,400 |
 | Undergraduate and later | An adult who finished school | 1,200 to 1,800 |
