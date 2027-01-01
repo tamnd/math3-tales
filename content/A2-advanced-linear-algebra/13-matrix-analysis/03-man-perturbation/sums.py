@@ -6,6 +6,7 @@ from fractions import Fraction as F
 from itertools import product
 
 C = F(1, 100)
+WIDE = F(3, 10)  # the hundredth as it is drawn in Figure 2
 A = ((F(1), F(1)), (F(1), 1 + C))
 G = ((F(1), F(1)), (F(1), F(-1)))
 SMALL = ((C, F(0)), (F(0), C))
@@ -93,6 +94,16 @@ if __name__ == '__main__':
     # residual and backward error of the answer (2, 0)
     assert tuple(b - a for a, b in zip(push(A, (2, 0)), READINGS[0], strict=True)) == (0, C)
     assert push(plus(A, SHIFT), (2, 0)) == READINGS[0] and norm(SHIFT) == F(1, 200) == C / size((2, 0))
+    # the smallest E with E y = r has one column, r divided by the largest entry of y; it also gives the nearest plate without inverse
+    for m in (A, G, SMALL, ((F(1), F(2)), (F(2), F(3)))):
+        v = max(product((F(1), F(-1)), repeat=2), key=lambda v, m=m: size(push(inverse(m), v)))
+        y = push(inverse(m), v)
+        j = max((0, 1), key=lambda j, y=y: abs(y[j]))
+        E = tuple(tuple(-v[i] / y[j] if k == j else F(0) for k in (0, 1)) for i in (0, 1))
+        assert push(E, y) == (-v[0], -v[1]) and det(plus(m, E)) == 0 and norm(E) == 1 / norm(inverse(m))
+    # the picture with 0.3 in place of 0.01 has the same two crossings
+    W = ((F(1), F(1)), (F(1), 1 + WIDE))
+    assert push(W, (1, 1)) == (2, 2 + WIDE) and push(W, (2, 0)) == (2, 2)
     # the complete bound, for a change of the plate and of the readings together
     for a, b, c, d in product([-F(1, 1000), 0, F(1, 1000)], repeat=4):
         E = ((a, b), (c, d))

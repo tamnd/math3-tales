@@ -1,6 +1,6 @@
 """The six pictures of A2 13.3, drawn from the two rods and the moth in sums.py."""
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import ANSWERS, NEAREST, SHIFT, A, C, G, inverse, plus, push
+from sums import NEAREST, SHIFT, WIDE, A, G, inverse, plus, push
 
 TEXT = {
     'en': dict(
@@ -11,7 +11,7 @@ TEXT = {
         road=[('A moth', '0.01 on the needle'), ('A wrong answer', '(2, 0), not (1, 1)'), ('The inverse', 'it holds the hundreds'),
               ('Condition number', 'the greatest factor'), ('Residual', 'a small one can deceive'), ('Backward error', 'a neighbour’s answer')],
         titles=['Two handles below, two rods, and two dials above. The dials show x + y and x + 1.01 y. A moth sits at the needle of the second',
-                'Two planes. On the left two lines that nearly coincide, with the points (1, 1) and (2, 0). On the right two lines at a right angle through (1, 1)',
+                'Two planes. On the left two lines cross at a small angle in (1, 1). A dashed line beside the second one crosses the first line in (2, 0). On the right two lines cross at a right angle in (1, 1), and a dashed line beside the second one crosses the first line close by',
                 'A square, a diamond and a strip as thin as a line',
                 'Three plates in a row: 200/201 1 over 202/201 1.01, then 1 1 over 1 1.01, then 1 1 over 1.005 1.01',
                 'Three rows of sixteen boxes. For the condition 1 all are blue, for 1000 thirteen, for ten to the eighth eight',
@@ -24,7 +24,7 @@ TEXT = {
         road=[('Con bướm đêm', '0,01 trên cây kim'), ('Kết quả sai', '(2; 0) thay cho (1; 1)'), ('Ma trận nghịch đảo', 'chứa những số hàng trăm'),
               ('Số điều kiện', 'lớn lên nhiều nhất mấy lần'), ('Phần dư', 'nhỏ mà vẫn có thể lừa'), ('Sai số lùi', 'đúng cho nhà hàng xóm')],
         titles=['Hai tay quay ở dưới, hai thanh, hai mặt số ở trên. Hai mặt số chỉ x + y và x + 1,01 y. Con bướm đậu ở kim mặt số thứ hai',
-                'Hai mặt phẳng. Bên trái hai đường gần như trùng nhau, có điểm (1; 1) và (2; 0). Bên phải hai đường vuông góc đi qua (1; 1)',
+                'Hai mặt phẳng. Bên trái hai đường cắt nhau dưới góc nhỏ tại (1; 1), một đường đứt nằm cạnh đường thứ hai cắt đường thứ nhất tại (2; 0). Bên phải hai đường vuông góc tại (1; 1), đường đứt cắt đường thứ nhất ở ngay gần đó',
                 'Một hình vuông, một hình thoi và một dải mỏng như một đoạn thẳng',
                 'Ba tấm biển cạnh nhau: 200/201 1 và 202/201 1,01, rồi 1 1 và 1 1,01, rồi 1 1 và 1,005 1,01',
                 'Ba hàng, mỗi hàng mười sáu ô. Với số điều kiện 1 cả hàng xanh, với 1000 còn mười ba ô, với mười mũ tám còn tám ô',
@@ -48,14 +48,15 @@ def machine(t, num):
     s = Sheet(700, 370)
     dials, handles = ((190, 92), (510, 92)), ((190, 290), (510, 290))
     for k, (x, y) in enumerate(dials):
-        for j, (hx, hy) in enumerate(handles):
-            s.line(x + (-14 if j == 0 else 14), y + 60, hx + (-14 if k == 0 else 14), hy - 30, (BLUE, ORANGE)[k], 5)
+        s.line(x, y + 58, x, y + 92, (BLUE, ORANGE)[k], 7)
+        for hx, hy in handles:
+            s.line(x, y + 92, hx + (-12 if k == 0 else 12), hy - 26, (BLUE, ORANGE)[k], 5)
     for k, (x, y) in enumerate(dials):
         s.add(f'<circle cx="{x}" cy="{y}" r="58" fill="{SAND}" stroke="{INK}" stroke-width="2.5"/>')
         s.arrow(x, y + 14, x + 36, y - 16, INK, 4, head=13)
         s.dot(x, y + 14, INK, 5)
-        s.text(x, y + 44, t['rods'][k], size=15, bold=True)
-        s.text(x - 72 if k == 0 else x + 72, y + 5, t['dials'][k], at='end' if k == 0 else 'start', size=15)
+        s.text(x - 72 if k == 0 else x + 72, y + 2, t['dials'][k], at='end' if k == 0 else 'start', size=15)
+        s.text(x - 72 if k == 0 else x + 72, y + 24, t['rods'][k], at='end' if k == 0 else 'start', size=15, bold=True)
     moth(s, 510 + 34, 92 - 26)
     for k, (x, y) in enumerate(handles):
         s.add(f'<circle cx="{x}" cy="{y}" r="28" fill="#e3c982" stroke="{INK}" stroke-width="2.5"/>')
@@ -72,19 +73,23 @@ def crossing(t, num):
         p = s.plane(60 + 345 * k, 290, 86, (0, 3), (0, 2), num=num, names=t['scales'])
         s.text(60 + 345 * k + 130, 28, t['two'][k], bold=True)
         s.line(*p(0, 2), *p(2, 0), BLUE, 3.5)
+        w = float(WIDE)
         if k == 0:
-            y0, x1 = (2 + C) / (1 + C), 2 + C
-            s.line(*p(0, float(y0)), *p(float(x1), 0), ORANGE, 2)
-            for x, word in ((ANSWERS[0], t['right']), (ANSWERS[1], t['moth'])):
-                s.dot(*p(*map(float, x)), INK if x == (1, 1) else ORANGE, 7)
-                s.text(p(*map(float, x))[0] + 14, p(*map(float, x))[1] - 26, pair(num, x), at='start', bold=True)
-                s.text(p(*map(float, x))[0] + 14, p(*map(float, x))[1] - 7, word, at='start', size=15)
+            s.line(*p(0, (2 + w) / (1 + w)), *p(2 + w, 0), ORANGE, 3.5)
+            s.line(*p(0, 2 / (1 + w)), *p(2, 0), ORANGE, 2.5, '7 5')
+            moved = (2, 0)
         else:
             s.line(*p(0, 0), *p(2, 2), ORANGE, 3.5)
-            y = push(inverse(G), (2, -C))
-            s.dot(*p(*map(float, y)), ORANGE, 7)
-            s.dot(*p(1, 1), INK, 5)
-            s.text(p(1, 1)[0] + 16, p(1, 1)[1] + 5, pair(num, (1, 1)), at='start', bold=True)
+            s.line(*p(0, w), *p(2 - w, 2), ORANGE, 2.5, '7 5')
+            moved = push(inverse(G), (2, -WIDE))
+        s.dot(*p(1, 1), INK, 7)
+        s.dot(*p(*map(float, moved)), ORANGE, 7)
+        x, y = p(1, 1)
+        s.text(x + 16, y - 9 if k == 0 else y + 5, pair(num, (1, 1)), at='start', bold=True)
+        if k == 0:
+            s.text(x + 72, y - 9, t['right'], at='start', size=15)
+            s.text(p(2, 0)[0] + 14, p(2, 0)[1] - 34, pair(num, (2, 0)), at='start', bold=True)
+            s.text(p(2, 0)[0] + 14, p(2, 0)[1] - 15, t['moth'], at='start', size=15)
     return s
 
 
