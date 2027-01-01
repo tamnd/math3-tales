@@ -1,6 +1,7 @@
 """The eight pictures of D11 10.1, drawn from the seven nails in sums.py."""
 import os
 import sys
+from math import cos, radians, sin
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from kit import cat, person
@@ -21,7 +22,7 @@ TEXT = {
                 'The loop with its five nails is pale, and a second string goes from F to G and back',
                 'Six boxes joined by arrows: seven nails, four directions, one line, one triangle, turn the string, a second string']),
     'vi': dict(
-        four=['xa nhất bên trái', 'thấp nhất', 'xa nhất bên phải', 'cao nhất'], missing='không có trong danh sách', line='đường thẳng', up='giờ "phía trên" là hướng này',
+        four=['xa nhất bên trái', 'thấp nhất', 'xa nhất bên phải', 'cao nhất'], missing='không có trong danh sách', line='đường thẳng', up='giờ "lên trên" là hướng này',
         hold=['giữ ở A, xoay đến B', 'giữ ở B, xoay đến C'], second='vòng dây thứ hai',
         steps=[('Bảy cây đinh', 'không có thứ tự'), ('Bốn hướng', 'hỏng ở E'), ('Một đường thẳng', 'nói "có"'), ('Một tam giác', 'nói "không"'), ('Xoay sợi dây', 'chỉ hỏi trái hay phải'), ('Vòng dây thứ hai', 'cho phần bên trong')],
         titles=['Bức tường ván có kẻ ô và bảy cây đinh từ A đến G. Bên cạnh là bà Hadrisk đang chỉ bằng sợi dây, phía trước có con mèo đen',
@@ -123,8 +124,12 @@ def turning(t, num):
         m = 1.08 if k else 1.45
         end = (x + m * (u - x), y + m * (v - y))
         s.line(*w(here), *w(end), LOOP, 3)
-        first = ((.35, -.45) if k == 0 else (6, -.5))
+        first = (0, -.6) if k == 0 else (4.8, -.6)      # straight down from A, or straight on from A over B
         s.line(*w(here), *w(first), GREY, 2, '5 5')
+        r, low, high = ((1.5, -84, -24), (2.3, -14, 6))[k]      # the sense of the turn
+        arc = [w((x + r * cos(radians(d)), y + r * sin(radians(d)))) for d in range(low, high + 1, 2)]
+        s.curve(arc, BLUE, 2)
+        s.arrow(*arc[-7], *arc[-1], BLUE, 2)
         w.nails(shift=dict(A=(-1, -14), B=(-16 if k == 0 else -18, -12), C=(0, -14), E=(0, -14), D=(17, 6)))
         x, y = w(here)
         s.ring(x, y, 12, colour=BLUE, width=2.5, dash='')

@@ -5,18 +5,18 @@ quote: "I was inside all my life, and nobody told me."
 by: "The sixth nail"
 ---
 
-Hadrisk owned eleven rulers, and she stirred paint with all of them. She was the keeper of the old shooting gallery on the pier, where nobody shot any more. What was left was a long wall of planks with nails in it. "I never measure," she said, and pointed at the nails with a piece of string, because she pointed at everything with a piece of string.
+Hadrisk owned eleven balls of string and not one ruler. She was the keeper of the old shooting gallery on the pier, where nobody shot any more. What was left was a long wall of planks with nails in it. "I never measure," she said, and pointed at the nails with a piece of string, because she pointed at everything with a piece of string.
 
 Seven nails stuck out of the wall. For the winter a green cloth was to hang over them, just large enough to cover all seven. So Hadrisk tied a loop in her string, laid it round the nails, and did not pull yet. When she pulled, the loop would become tight, and where it ran, there the cloth would have its hem. "Seven nails," she said to Alice and Oliver. "Which of them will the string touch?"
 
-![Figure 1. The wall of Hadrisk. Seven nails, and no three of them stand in one line. The cat Euclid sits in front of it.](figs/01-en.svg)
+![Figure 1. The wall of Hadrisk. Seven nails, and no three of them stand in one line. The small numbers count the squares from the lines marked 0.](figs/01-en.svg)
 
-On squared paper the wall is easy to copy. Count the squares from the left edge and from the bottom edge.
+On squared paper the wall is easy to copy. Start at the two lines marked 0 and count the squares, first to the right and then upwards.
 
 | Nail | A | B | C | D | E | F | G |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Squares from the left | 0 | 3 | 9 | 7 | 2 | 4 | 7 |
-| Squares from the bottom | 1 | 0 | 1 | 6 | 5 | 3 | 3 |
+| Squares to the right | 0 | 3 | 9 | 7 | 2 | 4 | 7 |
+| Squares upwards | 1 | 0 | 1 | 6 | 5 | 3 | 3 |
 
 Take a pencil and say which nails the tight string touches. And then say how you know it without the string.
 
@@ -49,11 +49,11 @@ She was right. If one leans the head to the left, then "up" no longer points to 
 
 Instead of leaning the head one can lay down a line. Hadrisk laid a second string, long and straight, over nail E, so that it went up one square for each square to the right. All six other nails were on the same side of it.
 
-This is the first test. *If a straight line can pass through a nail so that all other nails are on one side, the tight string touches this nail.* For on the empty side there is nothing that could hold the string, so it must come as far as this nail. And where the string bends round a nail, one can always lay such a line against the bend from outside.
+This is the first test. *If a straight line can pass through a nail so that all other nails are on one side, the tight string touches this nail.* The loop has to go round this nail too, and beyond the line there is no other nail that could keep the string away from it. So the string lies against this nail. It also works the other way round. Where the tight string bends round a nail, lay a line against the bend from outside. The whole loop is then on one side of the line, and with it all the other nails.
 
 ![Figure 3. A straight line through E. All the other nails are on the shaded side, below the line, so the string touches E.](figs/03-en.svg)
 
-Now try the nail G. Oliver tried eleven lines with one of the rulers, and each of them had nails on both sides. "So there's none," he said.
+Now try the nail G. Oliver laid the long string through G in eleven ways, and each time there were nails on both sides. "So there's none," he said.
 
 "You've tried eleven," said Alice. "What about the twelfth?"
 
@@ -76,7 +76,7 @@ With seven nails there are six others, and they make $20$ triangles. One can go 
 | F | none | 8 of 20 | does not touch |
 | G | none | 4 of 20 | does not touch |
 
-The two tests never say the same about one nail. Where there is a line, there is no triangle, and where there is a triangle, there is no line. But could there be a nail for which both are silent?
+The two tests never say the same about one nail. A nail in a triangle has no such line, as we have just seen. But could there be a nail for which both are silent?
 
 There is none, and a few more pieces of string show why. Tie one from A to C and one from A to D. The space inside the loop falls into three triangles, ABC, ACD and ADE. A nail that the loop does not touch hangs somewhere inside, so it is in one of the three. It cannot hang exactly on one of the two new strings, because no three nails are in one line. So each nail has exactly one of the two answers, yes by a line or no by a triangle.
 
@@ -88,15 +88,15 @@ The figure inside the tight string has a name. It is called the **convex hull** 
 
 "And without pulling?" asked Professor Abel. He had been looking for his glasses, which Hadrisk had hung on nail B.
 
-Hadrisk held the end of the string at A. The nail that is farthest to the left is always touched, so one can begin there. Then she turned the string, without a hurry, until it lay against another nail. That was B, and all other nails were now to the left of the string. She held it fast at B and turned on until it met C, and again all others were to the left. Then came D, then E, and then she was back at A.
+Hadrisk held the end of a string at A and let the rest hang straight down. The nail that is farthest to the left is always touched, so one can begin there. Then she swung the loose end to the right and upwards, against the clock, until the string lay against another nail. That was B. *Left* and *right* are meant here as for an ant that crawls along the string, away from the nail that is held. For this ant all other nails were now on the left. Hadrisk held the string fast at B and swung the loose end on in the same way until it met C, and again all others were on the left. Then came D, then E, and then she was back at A.
 
-![Figure 6. The first two steps. The string is held at A and turned until it meets B. Then it is held at B and turned until it meets C. All other nails are left of it each time.](figs/06-en.svg)
+![Figure 6. The first two steps. The string is held at A and turned until it meets B. Then it is held at B and turned until it meets C. The dashed line shows where the string was before the turn. Each time all other nails are on its left.](figs/06-en.svg)
 
 She had wound the string round the nails, and nobody had asked how long anything was or how wide an angle. The only question was: is this nail left of the string, or right of it?
 
 That evening five hooks went into the cloth, for A, B, C, D and E. F and G got none, and the cloth covered them too.
 
-This is good to know whenever something must go round things that stand about without an order: a fence round apple trees, a net round stones, a cloth round nails. The sign is always the same: many points, and no first one among them. Then begin with the outermost ones, for about them one can say something at once.
+This is good to know whenever something must go round things that stand about without an order: a fence round apple trees, for example, or a net round a heap of stones. The sign is always the same: many points, and no first one among them. Then begin with the outermost ones, for about them one can say something at once.
 
 And where does it give nothing? Hadrisk took G out and put it back one square farther to the left. The string did not notice. It did not move at all. What the loop has inside is hidden from it, be it two nails or two hundred. Whoever wants to know something about them takes the touched nails away and lays a second string round the rest. Here only F and G are left, and the second string is a straight piece from one to the other.
 
@@ -116,8 +116,8 @@ And where does it give nothing? Hadrisk took G out and put it back one square fa
 |
 | One line, one triangle, that's all.
 | No ruler ever touched the wall.
-| But ask it what hangs deep inside,
-| And it must let another decide.
+| But nails that hang inside the ring
+| Are never noticed by the string.
 :::
 
 At six o'clock there was a knock. Outside stood a man with a cart and a very long saw. He bought old boards, he said, boards with iron nails or boards with copper nails, but never with both in one piece. Hadrisk had a board with two iron nails and three copper ones. How many straight cuts does one need, if one does not yet know where the nails are?
