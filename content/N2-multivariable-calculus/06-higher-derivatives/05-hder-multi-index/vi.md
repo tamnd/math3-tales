@@ -7,7 +7,7 @@ by: "Một chiếc găng tay, mùa xuân mới tìm thấy"
 
 Bác thợ mộc phải dùng bốn chuyến xe trượt mới chở hết cái tủ, và khi đến cửa nhà gỗ, bác hỏi được phép phá bức tường nào. Tủ có 1024 ngăn kéo, ngăn nào cũng có khung đồng nhỏ để cài nhãn. Người đặt đóng tủ là Oliver.
 
-Cậu có lý do hẳn hoi. Bác canh tuyết muốn có những tấm ván tốt hơn. Tấm ván phẳng biết hai độ dốc của một chỗ. Tấm ván cong ở mục 6.4 còn biết mỗi độ dốc thay đổi thế nào theo từng hướng, tức là biết thêm bốn số, các đạo hàm cấp hai. Muốn tốt hơn nữa, tấm ván phải biết bốn số ấy thay đổi thế nào, rồi cả sự thay đổi ấy lại thay đổi thế nào. Oliver đã đếm. Mỗi lần lấy đạo hàm lại phải chọn giữa đông và bắc, nên cứ thêm một cấp thì số lượng tăng gấp đôi: 2, 4, 8, đến đạo hàm cấp mười là $2^{10}=1024$. Mỗi số một ngăn.
+Cậu có lý do hẳn hoi. Bác canh tuyết muốn có những tấm ván tốt hơn. Tấm ván phẳng biết hai độ dốc của một chỗ. Tấm ván cong ở mục 6.4 còn biết mỗi độ dốc thay đổi thế nào theo từng hướng, tức là biết thêm bốn số, các đạo hàm cấp hai. Muốn tốt hơn nữa, tấm ván phải biết bốn số ấy thay đổi thế nào, rồi chính những thay đổi ấy lại đổi ra sao. Oliver đã đếm. Mỗi lần lấy đạo hàm lại phải chọn giữa đông và bắc, nên cứ thêm một cấp thì số lượng tăng gấp đôi: 2, 4, 8, đến đạo hàm cấp mười là $2^{10}=1024$. Mỗi số ấy cậu dành cho một ngăn. Còn các cấp thấp hơn để đâu thì cậu quên chưa tính.
 
 "Thế cần tìm một số thì bác mở ngăn nào?" bác canh tuyết hỏi. Chuyện đó thì chưa ai nghĩ tới.
 
@@ -21,7 +21,7 @@ Mặt đất vẫn là sườn núi của bác canh tuyết, cao hơn nhà bác 
 
 Ba ngăn cùng đựng số 6. Chẳng phải tình cờ. Đổi chỗ hai chữ cuối thì ĐĐB thành ĐBĐ, đổi chỗ hai chữ đầu thì ĐBĐ thành BĐĐ. Theo định lý Schwarz ở mục 6.2, hai chữ đứng cạnh nhau đổi chỗ được cho nhau mà con số vẫn giữ nguyên, miễn là các đạo hàm không nhảy. Vậy mọi dãy có hai chữ Đ và một chữ B đều phải dẫn đến cùng một số 6.
 
-Chỉ cần biết mấy lần về đông, mấy lần về bắc, ngoài ra không cần gì nữa. Nhãn chung của ba ngăn này là $(2;\ 1)$. Đạo hàm cấp ba có bốn nhãn: $(3;\ 0)$, $(2;\ 1)$, $(1;\ 2)$ và $(0;\ 3)$.
+Vậy chỉ cần biết mấy lần về đông, mấy lần về bắc. Nhãn chung của ba ngăn này là $(2;\ 1)$. Đạo hàm cấp ba có bốn nhãn: $(3;\ 0)$, $(2;\ 1)$, $(1;\ 2)$ và $(0;\ 3)$.
 
 ![Hình 2. Dãy nào rơi về nhãn nấy. Những dãy chỉ khác nhau ở thứ tự thì về chung một nhãn.](figs/02-vi.svg)
 
@@ -32,7 +32,7 @@ Chỉ cần biết mấy lần về đông, mấy lần về bắc, ngoài ra kh
 | 3 | 8 | 4 |
 | 10 | 1024 | 11 |
 
-Cấp $m$ có $m+1$ nhãn, vì số chữ Đ có thể là 0, 1, 2, ..., $m$, còn lại là chữ B. Vậy bác canh tuyết chỉ cần mười một ngăn, và đang thừa 1013 ngăn. Mèo Euclid chui vào xem xét vài ngăn rồi nhận một ngăn ở hàng thứ hai.
+Cấp $m$ có $m+1$ nhãn, vì số chữ Đ có thể là 0, 1, 2, ..., $m$, còn lại là chữ B. Vậy riêng đạo hàm cấp mười chỉ cần mười một ngăn. Tấm ván bậc mười còn cần cả độ cao và mọi cấp thấp hơn. Tất cả là $1+2+3+\cdots+11=66$ ngăn, thừa ra 958 ngăn. Mèo Euclid nhận một ngăn thừa ở hàng thứ hai.
 
 ## Mỗi ngăn góp bao nhiêu?
 
@@ -40,17 +40,29 @@ Bây giờ phải lấy các số trong ngăn mà làm ra tấm ván tốt hơn.
 
 "Giống lần trước thôi," Oliver nói. "Độ cong được một phần hai. Thế thì đạo hàm cấp ba được một phần ba."
 
-Giáo sư Abel khuyên hãy xem trước chuyện gì xảy ra trên một đường thẳng. Ở mục 6.4, đi được quãng $t$ thì độ cong $b$ cho độ dốc $bt$, và mức lên là diện tích dưới đường độ dốc, tức là $\frac{bt^2}{2}$. Lần này cho chính độ cong tăng từ 0, mỗi đơn vị đường đi tăng $c$. Khi ấy độ cong là $ct$. Độ dốc là diện tích dưới đường độ cong, bằng $\frac{ct^2}{2}$. Mức lên là diện tích dưới đường độ dốc, bằng $\frac{ct^3}{6}$, vì đạo hàm của $\frac{t^3}{6}$ là $\frac{t^2}{2}$. Thêm một bước nữa thì gặp $\frac{t^4}{24}$. Cứ mỗi bước lại chia thêm cho số nguyên kế tiếp, nên đạo hàm cấp $m$ được nhân với
+Giáo sư Abel khuyên hãy xem trước trường hợp chỉ đi về một hướng. Ở mục 6.4, đi được quãng $t$ thì độ cong $b$ cho độ dốc $bt$, và mức lên là diện tích dưới đường độ dốc, tức là $\frac{bt^2}{2}$. Lần này cho chính độ cong tăng từ 0, mỗi đơn vị đường đi tăng $c$. Khi ấy độ cong là $ct$. Độ dốc là diện tích dưới đường độ cong, bằng $\frac{ct^2}{2}$. Mức lên là diện tích dưới đường độ dốc, bằng $\frac{ct^3}{6}$, vì đạo hàm của $\frac{t^3}{6}$ là $\frac{t^2}{2}$. Thêm một bước nữa thì gặp $\frac{t^4}{24}$. Cứ mỗi bước lại chia thêm cho số nguyên kế tiếp, nên đạo hàm cấp $m$ được nhân với
 
 $$\frac1{1\cdot2\cdot3\cdots m}=\frac1{m!}.$$
 
 Vậy phải là một phần sáu, không phải một phần ba. Ký hiệu $m!$ đọc là "$m$ giai thừa", và người ta quy ước $0!$ bằng 1.
 
-Bây giờ cho đường đi chéo, và đi trọn bước $(h;\ k)$ trong một đơn vị thời gian. Dọc theo đường này, mỗi sự thay đổi gồm một phần do hướng đông, nhân với $h$, và một phần do hướng bắc, nhân với $k$. Vì thế, lấy đạo hàm dọc đường ba lần thì gặp đủ tám dãy, mỗi chữ Đ kèm một thừa số $h$, mỗi chữ B kèm một thừa số $k$. Dãy ĐĐB góp $f_{xxy}\,h^2k$, dãy ĐBĐ và dãy BĐĐ cũng góp đúng như vậy. Nhãn $(2;\ 1)$ xuất hiện ba lần, lần nào cũng chia cho $3!=6$. Vậy con số của nhãn này được nhân với $\frac36=\frac12$.
+Bây giờ ta đi chéo, thẳng từ $(a;\ b)$ đến $(a+h;\ b+k)$, trong một đơn vị thời gian. Ở thời điểm $t$, độ cao là
+
+$$g(t)=f(a+th;\ b+tk).$$
+
+Độ cao ấy đổi nhanh hay chậm? Nó đổi một phần vì ta đi về đông, phần này nhân với $h$, và một phần vì ta đi về bắc, phần này nhân với $k$:
+
+$$g'=h\,f_x+k\,f_y.$$
+
+Dọc đường, chính $f_x$ và $f_y$ cũng đổi, và đổi theo đúng quy tắc ấy. Vậy mỗi số hạng lại tách thành hai. Vì $f_{xy}=f_{yx}$ nên trong bốn số hạng có hai số hạng gộp được với nhau:
+
+$$\begin{aligned}g''&=h\,(h\,f_{xx}+k\,f_{xy})+k\,(h\,f_{yx}+k\,f_{yy})\\&=h^2f_{xx}+2hk\,f_{xy}+k^2f_{yy}.\end{aligned}$$
+
+Đó chính là biểu thức trong ngoặc ở mục 6.4. Đến lần thứ ba thì có tám số hạng, mỗi dãy một số hạng, mỗi chữ Đ kèm một thừa số $h$, mỗi chữ B kèm một thừa số $k$. Dãy ĐĐB góp $h^2k\,f_{xxy}$, dãy ĐBĐ và dãy BĐĐ cũng góp đúng như vậy. Nhãn $(2;\ 1)$ xuất hiện ba lần, mà $g'''$ được nhân với $\frac1{3!}=\frac16$. Vậy ta nhân con số ở nhãn này với $\frac36=\frac12$.
 
 ## Ba tấm thẻ
 
-Có phải viết hết các dãy ra mới biết là ba không? Alice lấy ba tấm thẻ Đ, Đ và B. Ba tấm thẻ xếp được theo $3!=6$ thứ tự. Nhưng hai thẻ Đ trông y như nhau. Hai thẻ ấy có đổi chỗ thì cũng chẳng ai biết, nên mỗi dãy bị đếm hai lần. Vậy có $6:2=3$ dãy.
+Không viết hết các dãy ra, làm sao biết là ba? Alice lấy ba tấm thẻ Đ, Đ và B. Ba tấm thẻ xếp được theo $3!=6$ thứ tự. Nhưng hai thẻ Đ trông y như nhau. Hai thẻ ấy có đổi chỗ thì cũng chẳng ai biết, nên mỗi dãy bị đếm hai lần. Vậy có $6:2=3$ dãy.
 
 ![Hình 3. Sáu thứ tự của ba tấm thẻ mà chỉ có ba dãy. Ở đây hai thẻ Đ được tô màu để dễ phân biệt.](figs/03-vi.svg)
 
@@ -64,15 +76,15 @@ $$\text{số dãy}=\frac{m!}{a!\,b!}.$$
 
 ## Một dòng cho mọi tấm ván
 
-Cái nhãn như thế gọi là **đa chỉ số**. Người ta thường đặt tên cho nó bằng chữ cái Hy Lạp $\alpha$, đọc là "an-pha". Với $\alpha=(a;\ b)$, ta viết $|\alpha|=a+b$ cho cấp, $\alpha!=a!\,b!$ cho giai thừa, $\mathbf h^\alpha=h^ak^b$ cho tích của các bước, và $\partial^\alpha f$ cho đạo hàm lấy $a$ lần về đông, $b$ lần về bắc. Với những ký hiệu ấy, **đa thức Taylor bậc $m$** nằm gọn trên một dòng. Oliver nhìn dòng ấy rồi nhìn bốn tờ giấy kín chữ của mình, lòng có chút ghen tị:
+Cái nhãn như thế gọi là **đa chỉ số**. Người ta thường đặt tên cho nó bằng chữ cái Hy Lạp $\alpha$, đọc là "an-pha". Với $\alpha=(a;\ b)$, ta viết $|\alpha|=a+b$ cho cấp, $\alpha!=a!\,b!$ cho giai thừa, và $\partial^\alpha f$ cho đạo hàm lấy $a$ lần về đông, $b$ lần về bắc. Cả bước đi là $\mathbf h=(h;\ k)$, và $\mathbf h^\alpha$ nghĩa là $h^ak^b$. Với những ký hiệu ấy, **đa thức Taylor bậc $m$** nằm gọn trên một dòng. Oliver nhìn dòng ấy rồi nhìn bốn tờ giấy kín chữ của mình, lòng có chút ghen tị:
 
 $$T_m=\sum_{|\alpha|\le m}\frac{\partial^\alpha f}{\alpha!}\,\mathbf h^\alpha.$$
 
-Đọc thành lời: với mỗi nhãn đến cấp $m$, lấy số trong ngăn, chia cho giai thừa của nhãn, nhân với tích các bước, rồi cộng tất cả lại.
+Mọi đạo hàm đều tính tại chỗ đã chọn. Đọc thành lời: với mỗi nhãn đến cấp $m$, lấy số trong ngăn, chia cho giai thừa của nhãn, nhân với tích các bước, rồi cộng tất cả lại.
 
 Ở mục 6.4, tấm ván cong tại chân cột báo mức lên $1{,}76$ cho bước $(0{,}1;\ 0{,}2)$, còn thiếu $0{,}0082$. Alice mở các ngăn cấp ba. Ngăn $(3;\ 0)$ đựng 12, góp $\frac{12}{6}\cdot0{,}1^3=0{,}002$. Ngăn $(2;\ 1)$ đựng 6, góp $\frac62\cdot0{,}1^2\cdot0{,}2=0{,}006$. Ở cấp 4 chỉ có một số khác 0, là số 6 trong ngăn $(3;\ 1)$, góp $\frac66\cdot0{,}1^3\cdot0{,}2=0{,}0002$. Cộng lại vừa đúng $0{,}0082$, không còn thiếu gì. Bản thân mặt đất $x^3y+y^2$ là một đa thức bậc 4, nên tấm ván bậc 4 chính là mặt đất.
 
-Phần lớn hàm số không dừng lại như thế, và mỗi cấp đưa ta đến gần hơn. Với $e^x\cos y$ tại $(0;\ 0)$, các đạo hàm cấp ba theo thứ tự nhãn là 1, 0, $-1$ và 0, nên tấm ván có thêm $\frac{x^3}{6}-\frac{xy^2}{2}$. Tại $(0{,}1;\ 0{,}2)$, giá trị của hàm số là khoảng $1{,}0831411$, còn các tấm ván báo:
+Phần lớn hàm số không dừng lại như thế. Nhưng ở gần chỗ đã chọn, các tấm ván vẫn có thể ngày càng tốt hơn. Với $e^x\cos y$ tại $(0;\ 0)$, các đạo hàm cấp ba theo thứ tự nhãn là 1, 0, $-1$ và 0, nên tấm ván có thêm $\frac{x^3}{6}-\frac{xy^2}{2}$. Tại $(0{,}1;\ 0{,}2)$, giá trị của hàm số là khoảng $1{,}0831411$, còn các tấm ván báo:
 
 | Bậc | Tấm ván | Sai khoảng |
 |---:|---:|---:|
@@ -91,11 +103,11 @@ Lấy ba hạt cườm, mỗi hạt là một lần lấy đạo hàm, và hai q
 
 ![Hình 5. Hạt và que. Mỗi cách xếp ba hạt với hai que là một nhãn cho ba hướng.](figs/05-vi.svg)
 
-Trên nhãn bây giờ có ba số, nhưng dòng công thức của đa thức Taylor vẫn y nguyên từng chữ. Vì thế người ta viết $\alpha$ mà không viết $a$ và $b$.
+Trên nhãn bây giờ có ba số, nhưng dòng công thức của đa thức Taylor vẫn y nguyên từng chữ.
 
 ## Khi thêm ngăn cũng chẳng ích gì
 
-Thế thì cứ đủ ngăn là sai số nhỏ bao nhiêu cũng được? Ở chỗ gần thì thường là vậy. Nhưng hãy xem $\frac1{1-x-y}$. Bước về đông và bước về bắc làm $x+y$ thay đổi như nhau, nên đây là hàm số $\frac1{1-s}$ với $s=x+y$. Các tấm ván chính là cấp số nhân của hàm số ấy: $1$, rồi $1+s$, rồi $1+s+s^2$, và tiếp tục như thế.
+Thế thì cứ đủ ngăn là sai số nhỏ bao nhiêu cũng được? Ở chỗ gần thì thường là vậy. Nhưng hãy xem $\frac1{1-x-y}$. Bước về đông và bước về bắc làm $x+y$ thay đổi như nhau, nên đây là hàm số $\frac1{1-s}$ với $s=x+y$. Các tấm ván lần lượt là $1$, rồi $1+s$, rồi $1+s+s^2$, và tiếp tục như thế.
 
 | Bậc | Tại (0,1; 0,2) | Tại (1; 1) |
 |---:|---:|---:|
@@ -105,15 +117,17 @@ Thế thì cứ đủ ngăn là sai số nhỏ bao nhiêu cũng được? Ở ch
 | 3 | 1,417 | 15 |
 | hàm số | 1,42857 | −1 |
 
-Ở cột bên phải, tấm ván sau lại tệ hơn tấm ván trước. Giữa $(0;\ 0)$ và $(1;\ 1)$ có đường thẳng $x+y=1$, nơi mẫu số bằng 0 và hàm số chạy ra vô cực. Không tấm ván nào vượt qua được đường ấy. Lời hứa nói về một bậc cố định và những bước đi nhỏ dần. Nó không nói gì về một bước đi cố định và những bậc lớn dần.
+Tại $(1;\ 1)$, tấm ván sau lại tệ hơn tấm ván trước. Ở đây $s=2$, mà mỗi tấm ván mới cộng thêm lũy thừa kế tiếp của $s$, tức là 2, 4, 8 và cứ thế. Muốn tổng ổn định dần thì các lũy thừa ấy phải nhỏ dần, vậy $s$ phải nằm giữa $-1$ và $1$. Tại $s=1$, mẫu số bằng 0 và hàm số chạy ra vô cực. Tại $s=-1$, hàm số chẳng có chuyện gì cả. Thế mà quá đường ấy, các tấm ván cũng hỏng: tại $(-1;\ -1)$, nơi $s=-2$, chúng báo $1$, $-1$, $3$, $-5$, còn hàm số là $\frac13$.
 
-![Hình 6. Các tấm ván bậc 1, 2 và 3 của 1/(1 − s), với s = x + y. Bên trái, chúng tiến lại gần hàm số, còn quá đường s = 1 thì chúng đi lạc.](figs/06-vi.svg)
+Lời hứa nói về một bậc cố định và những bước đi nhỏ dần. Nó không nói gì về một bước đi cố định và những bậc lớn dần.
+
+![Hình 6. Các tấm ván bậc 1, 2 và 3 của 1/(1 − s), với s = x + y. Giữa hai đường đứt, chúng tiến lại gần hàm số. Ra ngoài thì chúng đi lạc, ở cả hai phía.](figs/06-vi.svg)
 
 ## Con đường đã đi
 
 ![Hình 7. Từ một cái tủ quá lớn đến một dòng cho mọi tấm ván.](figs/07-vi.svg)
 
-Cái tủ được ở lại, vì chẳng ai muốn khiêng xuống núi lần nữa. Mười một ngăn đựng đạo hàm. Những ngăn còn lại là chỗ ở của găng tay, thìa, dây buộc, một con mèo, và một tờ hóa đơn mà Oliver chưa cho ai xem. Mặt trong cánh tủ có mấy dòng Alice viết:
+Cái tủ được ở lại, vì chẳng ai muốn khiêng xuống núi lần nữa. Có 66 ngăn đựng đạo hàm. Những ngăn còn lại là chỗ ở của găng tay, thìa, dây buộc, một con mèo, và một tờ hóa đơn mà Oliver chưa cho ai xem. Mặt trong nắp tủ có mấy dòng Alice viết:
 
 ::: {.verse}
 **Tủ nghìn ngăn**
@@ -121,16 +135,14 @@ Cái tủ được ở lại, vì chẳng ai muốn khiêng xuống núi lần n
 | Cậu ghi từng lối bắc đông,
 | Dãy nào ngăn nấy, chất chồng lên nhau.
 | Tủ về đến cửa đã lâu,
-| Nghìn ngăn chật vách, biết đâu mà vào.
-| Trước sau đổi chỗ thế nào
-| Cũng con số ấy, xếp vào chung ngăn.
-| Hóa ra mười một cũng bằng
-| Cả nghìn ngăn gỗ. Mèo lăng xăng trèo,
-| Chọn ngăn vừa ý nằm khoèo,
-| Khen người đặt tủ thương mèo biết bao.
+| Nghìn ngăn, một số, biết đâu mà lần.
+| Trước sau đổi chỗ xoay vần,
+| Vẫn con số ấy, chỉ cần một ngăn.
+| Ngăn thừa để cất găng khăn,
+| Một ngăn hàng dưới, mèo lăn ra nằm.
 :::
 
-Lúc xếp các ngăn cấp hai cho $e^x\cos y$, Alice để ý thấy một chuyện. Ngăn $(2;\ 0)$ đựng số 1, ngăn $(0;\ 2)$ đựng số $-1$, cộng lại thành 0. Cô thử ở chỗ khác, rồi chỗ khác nữa. Lần nào hai số cũng khác lần trước, và lần nào chúng cũng triệt tiêu nhau. Mặt đất mà độ cong về đông và độ cong về bắc luôn triệt tiêu nhau thì trông ra sao?
+Lúc xếp các ngăn cấp hai cho $e^x\cos y$, Alice để ý thấy một chuyện. Ngăn $(2;\ 0)$ đựng số 1, ngăn $(0;\ 2)$ đựng số $-1$, cộng lại thành 0. Cô thử ở chỗ khác, rồi chỗ khác nữa. Lần nào hai số cũng khác lần trước, và lần nào chúng cũng bù nhau vừa hết. Mặt đất mà độ cong về đông và độ cong về bắc luôn bù nhau vừa hết thì trông ra sao?
 
 ## Bí mật toán học
 
@@ -148,7 +160,7 @@ Lúc xếp các ngăn cấp hai cho $e^x\cos y$, Alice để ý thấy một chu
 >
 > và $R(\mathbf h)$ chia cho lũy thừa bậc $m$ của độ dài $\mathbf h$ tiến về 0 khi $\mathbf h$ tiến về $\mathbf 0$.
 >
-> **Phần dư viết chính xác.** Nếu $f$ thuộc cả lớp $C^{m+1}$ trên trọn đoạn thẳng từ $\mathbf a$ đến $\mathbf a+\mathbf h$ thì trên đoạn ấy có một điểm $\mathbf c$ sao cho
+> **Dạng chính xác của phần dư.** Nếu $f$ thuộc cả lớp $C^{m+1}$ trên trọn đoạn thẳng từ $\mathbf a$ đến $\mathbf a+\mathbf h$ thì trên đoạn ấy có một điểm $\mathbf c$ sao cho
 >
 > $$R(\mathbf h)=\sum_{|\alpha|=m+1}\frac{\partial^\alpha f(\mathbf c)}{\alpha!}\,\mathbf h^\alpha.$$
 
@@ -159,7 +171,7 @@ Cách đọc các ký hiệu: $\sum_{|\alpha|\le m}$ nghĩa là "cộng theo m�
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Dãy và nhãn | ĐĐB, ĐBĐ và BĐĐ cùng đựng số 6 | Chỉ giữ $m+1$ số thay vì $2^m$ số |
-| $\frac1{m!}$ | Diện tích dưới đường diện tích | Biết sự thay đổi của sự thay đổi góp bao nhiêu |
+| $\frac1{m!}$ | Độ cong, độ dốc, độ cao: mỗi thứ là diện tích dưới đường của thứ trước | Biết đạo hàm cấp cao góp bao nhiêu |
 | $\frac{m!}{a!\,b!}$ | Ba tấm thẻ, hai tấm giống nhau | Đếm số dãy chung một nhãn |
 | Đa chỉ số | Cái nhãn trên ngăn kéo | Viết mọi tấm ván trên một dòng |
 | Hạt và que | Ba hạt, hai que, 10 cách xếp | Đếm nhãn khi có ba hướng |
@@ -168,15 +180,15 @@ Cách đọc các ký hiệu: $\sum_{|\alpha|\le m}$ nghĩa là "cộng theo m�
 ## Thử nghĩ xem
 
 1. Đạo hàm cấp hai theo ba hướng có những nhãn nào, và hệ số của từng nhãn là bao nhiêu?
-2. Trong tấm ván bậc 4, hệ số đứng trước $h^2k^2$ là bao nhiêu nếu số trong ngăn là $f_{xxyy}$?
+2. Trong tấm ván bậc 4, $f_{xxyy}\,h^2k^2$ được nhân với số nào?
 3. Ở một chỗ khác của mặt đất $x^3y+y^2$, ngăn $(3;\ 0)$ đựng số 0. Chỗ ấy ở đâu?
 
 ::: {.answers}
-**Lời giải.** 1. Có sáu nhãn: $(2;\ 0;\ 0)$, $(0;\ 2;\ 0)$ và $(0;\ 0;\ 2)$ với hệ số $\frac12$, rồi $(1;\ 1;\ 0)$, $(1;\ 0;\ 1)$ và $(0;\ 1;\ 1)$ với hệ số 1. 2. Giai thừa của $(2;\ 2)$ là $2!\cdot2!=4$, nên hệ số là $\frac14$. Có thể thử lại bằng cách đếm dãy: có $\frac{24}{4}=6$ dãy, và $\frac6{24}=\frac14$. 3. Số trong ngăn $(3;\ 0)$ là $6y$, nên bằng 0 khi $y=0$, tức là ở thẳng về đông hoặc thẳng về tây của nhà bác canh tuyết.
+**Lời giải.** 1. Có sáu nhãn: $(2;\ 0;\ 0)$, $(0;\ 2;\ 0)$ và $(0;\ 0;\ 2)$ với hệ số $\frac12$, rồi $(1;\ 1;\ 0)$, $(1;\ 0;\ 1)$ và $(0;\ 1;\ 1)$ với hệ số 1. 2. Giai thừa của $(2;\ 2)$ là $2!\cdot2!=4$, nên số ấy là $\frac14$. Có thể thử lại bằng cách đếm dãy: có $\frac{24}{4}=6$ dãy, và $\frac6{24}=\frac14$. 3. Số trong ngăn $(3;\ 0)$ là $6y$, nên bằng 0 khi $y=0$, tức là ở thẳng về đông hoặc thẳng về tây của nhà bác canh tuyết.
 :::
 
 ## Ghi chú lịch sử
 
-**Hai mươi nghìn cái nhãn.** Nhà toán học Pháp Laurent Schwartz nổi tiếng nhờ lý thuyết phân bố, công bố lần đầu năm 1948. Đó là một phép tính vi phân mở rộng, trong đó cả những hàm số có chỗ nhảy cũng lấy được đạo hàm. Ngoài toán học, ông còn một niềm say mê nữa là sưu tầm bướm, và bộ sưu tập của ông có hơn 20 000 mẫu. Ai có ngần ấy ngăn kéo thì biết một cái nhãn tốt đáng giá ra sao. Ngày nay, đạo hàm trong lý thuyết của ông thường được viết bằng đa chỉ số, vì ở đó cũng chỉ cần biết lấy mấy lần, không cần biết theo thứ tự nào.
+**Hai mươi nghìn cái nhãn.** Nhà toán học Pháp Laurent Schwartz (có chữ t) không phải ông Schwarz của định lý ở mục 6.2, người sống trước ông một thế kỷ. Ông nổi tiếng nhờ lý thuyết phân bố, công bố lần đầu năm 1948. Đó là một phép tính vi phân mở rộng, trong đó cả những hàm số có chỗ nhảy cũng lấy được đạo hàm. Ngoài toán học, ông còn một niềm say mê nữa là sưu tầm bướm, và bộ sưu tập của ông có hơn 20 000 mẫu. Ngày nay, đạo hàm trong lý thuyết của ông thường được viết bằng đa chỉ số, vì ở đó cũng chỉ cần biết lấy mấy lần, không cần biết theo thứ tự nào.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Laurent Schwartz", MacTutor.*

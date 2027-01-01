@@ -7,7 +7,7 @@ by: "A glove, found again in the spring"
 
 The carpenter needed four sledges to bring the chest of drawers, and at the door of the hut he asked which wall might go. It had 1,024 drawers, each with a small brass frame for a label, and it had been ordered by Oliver.
 
-He had his reasons. The snow warden wanted better boards. Her flat board knew the two slopes of a place. The bent one of 6.4 also knew how each slope changes in each of the two directions, and that is four numbers, the second derivatives. To be better still, a board must know how these change, and then how the changes change. Oliver had counted. In each derivative one decides once more between east and north, so their number doubles each time: 2, 4, 8, and for the tenth derivatives $2^{10}=1024$. One number, one drawer.
+He had his reasons. The snow warden wanted better boards. Her flat board knew the two slopes of a place. The bent one of 6.4 also knew how each slope changes in each of the two directions, and that is four numbers, the second derivatives. To be better still, a board must know how these change, and then how the changes change. Oliver had counted. In each derivative one decides once more between east and north, so their number doubles each time: 2, 4, 8, and for the tenth derivatives $2^{10}=1024$. Each of these was to have its own drawer. He had not thought of a place for the lower orders.
 
 "And which drawer do I open if I am looking for something?" asked the warden. Nobody had thought about that.
 
@@ -21,7 +21,7 @@ The ground was the warden's slope again, which lies $x^3y+y^2$ metres above her 
 
 Three drawers held the same 6. That was no accident. The list EEN becomes ENE when its last two letters change places, and ENE becomes NEE when its first two do. By Schwarz's theorem of 6.2 two neighbours may change places without changing the number, as long as the derivatives do not jump. So all lists that contain two E and one N must lead to the same 6.
 
-What counts is how often east and how often north, and nothing else. The label of these three drawers is $(2,1)$. For the third derivatives there are four labels: $(3,0)$, $(2,1)$, $(1,2)$ and $(0,3)$.
+So it is enough to know how often east and how often north. The label of these three drawers is $(2,1)$. For the third derivatives there are four labels: $(3,0)$, $(2,1)$, $(1,2)$ and $(0,3)$.
 
 ![Figure 2. Each list falls under its label. Lists that differ only in their order come together.](figs/02-en.svg)
 
@@ -32,7 +32,7 @@ What counts is how often east and how often north, and nothing else. The label o
 | 3 | 8 | 4 |
 | 10 | 1024 | 11 |
 
-Of order $m$ there are $m+1$ labels, for the number of E can be 0, 1, 2 and so on up to $m$, and the rest are N. So the warden needed eleven drawers, and she had 1,013 too many. Euclid the cat inspected a few of them from the inside and took one on the second row.
+Of order $m$ there are $m+1$ labels, for the number of E can be 0, 1, 2 and so on up to $m$, and the rest are N. So for the tenth derivatives eleven drawers are enough. A board of degree ten also needs the height and all lower orders. Together these are $1+2+3+\cdots+11=66$ drawers, and 958 were left over. Euclid the cat took one of them, on the second row.
 
 ## How much does each drawer bring?
 
@@ -40,17 +40,29 @@ With the numbers from the drawers the better board is to be built. How much does
 
 "That is the same as last time," said Oliver. "The bend got one half. So the third derivatives get one third."
 
-Professor Abel advised them to see first what happens along a straight path. In 6.4 a bend $b$ made the slope $bt$ after the way $t$, and the climb was the area under this slope, $\frac{bt^2}{2}$. Now let the bend itself grow from 0, by $c$ for each unit of the way. Then the bend is $ct$, the slope is the area under it, $\frac{ct^2}{2}$, and the climb is the area under that. It is $\frac{ct^3}{6}$, because the derivative of $\frac{t^3}{6}$ is $\frac{t^2}{2}$. One step farther comes $\frac{t^4}{24}$. In each step one divides by the next whole number, so the derivatives of order $m$ get the factor
+Professor Abel advised them to look first at a walk in one direction only. In 6.4 a bend $b$ made the slope $bt$ after the way $t$, and the climb was the area under this slope, $\frac{bt^2}{2}$. Now let the bend itself grow from 0, by $c$ for each unit of the way. Then the bend is $ct$, the slope is the area under it, $\frac{ct^2}{2}$, and the climb is the area under that. It is $\frac{ct^3}{6}$, because the derivative of $\frac{t^3}{6}$ is $\frac{t^2}{2}$. One step farther comes $\frac{t^4}{24}$. In each step one divides by the next whole number, so the derivatives of order $m$ get the factor
 
 $$\frac1{1\cdot2\cdot3\cdots m}=\frac1{m!}.$$
 
 So it is one sixth and not one third. The sign $m!$ is read "$m$ factorial", and $0!$ is set to be 1.
 
-Now the path goes slantwise, and on it one makes the whole step $(h,k)$ in one unit of time. A change along this path comes partly from the east, with the factor $h$, and partly from the north, with the factor $k$. Taking the derivative along the path three times therefore gives all eight lists, each with an $h$ for each E and a $k$ for each N. The list EEN brings $f_{xxy}\,h^2k$, and so do ENE and NEE. The label $(2,1)$ thus occurs three times, each time divided by $3!=6$. Its number gets the factor $\frac36=\frac12$.
+Now we walk slantwise, from $(a,b)$ straight to $(a+h,b+k)$, in one unit of time. At the time $t$ the height is
+
+$$g(t)=f(a+th,\,b+tk).$$
+
+How fast does it change? Partly because we go east, and this part has the factor $h$, and partly because we go north, with the factor $k$:
+
+$$g'=h\,f_x+k\,f_y.$$
+
+The slopes $f_x$ and $f_y$ change on the way too, and by the same rule. So each of the two terms becomes two again, and $f_{xy}=f_{yx}$ brings two of the four together:
+
+$$\begin{aligned}g''&=h\,(h\,f_{xx}+k\,f_{xy})+k\,(h\,f_{yx}+k\,f_{yy})\\&=h^2f_{xx}+2hk\,f_{xy}+k^2f_{yy}.\end{aligned}$$
+
+Those are the brackets of 6.4. The third time there are eight terms, one for each list, with an $h$ for each E and a $k$ for each N. The list EEN brings $h^2k\,f_{xxy}$, and so do ENE and NEE. The label $(2,1)$ thus occurs three times, and $g'''$ gets the factor $\frac1{3!}=\frac16$. So the number under $(2,1)$ gets $\frac36=\frac12$.
 
 ## Three cards
 
-Must one write out all the lists to see that it was three? Alice took three cards, E, E and N. Three cards can be laid in $3!=6$ orders. But the two E look the same. If they change places, nobody notices it, and so each list turns up twice. That makes $6:2=3$ lists.
+Can one see without all the lists that it was three? Alice took three cards, E, E and N. Three cards can be laid in $3!=6$ orders. But the two E look the same. If they change places, nobody notices it, and so each list turns up twice. That makes $6:2=3$ lists.
 
 ![Figure 3. Six orders of three cards, but only three lists. The two E are coloured here, so that one can tell them apart.](figs/03-en.svg)
 
@@ -64,15 +76,15 @@ If this is divided by $m!$, the $m!$ disappears. What remains is $\frac1{a!\,b!}
 
 ## One line for all boards
 
-A label of this kind is called a **multi-index**. It is usually given the Greek letter $\alpha$, which is read "alpha". For $\alpha=(a,b)$ one writes $|\alpha|=a+b$ for the order, $\alpha!=a!\,b!$ for the factorial, $\mathbf h^\alpha=h^ak^b$ for the product of the steps, and $\partial^\alpha f$ for the derivative, $a$ times to the east and $b$ times to the north. With these signs the **Taylor polynomial of degree $m$** fits on one line, as Oliver noted with some envy of his own four sheets:
+A label of this kind is called a **multi-index**. It is usually given the Greek letter $\alpha$, which is read "alpha". For $\alpha=(a,b)$ one writes $|\alpha|=a+b$ for the order, $\alpha!=a!\,b!$ for the factorial, and $\partial^\alpha f$ for the derivative, $a$ times to the east and $b$ times to the north. The whole step is $\mathbf h=(h,k)$, and $\mathbf h^\alpha$ means $h^ak^b$. With these signs the **Taylor polynomial of degree $m$** fits on one line, as Oliver noted with some envy of his own four sheets:
 
 $$T_m=\sum_{|\alpha|\le m}\frac{\partial^\alpha f}{\alpha!}\,\mathbf h^\alpha.$$
 
-In words: for each label up to order $m$, take the number in the drawer, divide it by the factorial of the label, multiply it by the steps, and add up everything.
+All the derivatives are taken at the chosen place. In words: for each label up to order $m$, take the number in the drawer, divide it by the factorial of the label, multiply it by the steps, and add up everything.
 
 In 6.4 the bent board at the post had promised a climb of $1.76$ for the step $(0.1,0.2)$, and $0.0082$ were missing. Alice opened the drawers of the third order. $(3,0)$ holds 12, which brings $\frac{12}{6}\cdot0.1^3=0.002$. $(2,1)$ holds 6, which brings $\frac62\cdot0.1^2\cdot0.2=0.006$. Of order 4 there is only one number that is not 0, a 6 under $(3,1)$, and it brings $\frac66\cdot0.1^3\cdot0.2=0.0002$. Together that is $0.0082$, and nothing is missing any more. The ground $x^3y+y^2$ is itself a polynomial of degree 4, so the board of degree 4 is the ground.
 
-Most functions do not end like that, and then each order brings one closer. For $e^x\cos y$ at $(0,0)$ the third derivatives are 1, 0, $-1$ and 0 in the order of the labels, and the board gets the terms $\frac{x^3}{6}-\frac{xy^2}{2}$. At $(0.1,0.2)$ the value is about $1.0831411$, and the boards say:
+Most functions do not end like that. But near the place the boards may still become better and better. For $e^x\cos y$ at $(0,0)$ the third derivatives are 1, 0, $-1$ and 0 in the order of the labels, and the board gets the terms $\frac{x^3}{6}-\frac{xy^2}{2}$. At $(0.1,0.2)$ the value is about $1.0831411$, and the boards say:
 
 | Degree | Board | Misses by about |
 |---:|---:|---:|
@@ -91,7 +103,7 @@ Take three beads, one for each derivative, and two sticks. The beads in front of
 
 ![Figure 5. Beads and sticks. Each arrangement of three beads and two sticks is a label for three directions.](figs/05-en.svg)
 
-On the label stand three numbers now, but the line for the Taylor polynomial remains as it is, letter for letter. That is why one writes $\alpha$ and does not write $a$ and $b$.
+On the label stand three numbers now, but the line for the Taylor polynomial remains as it is, letter for letter.
 
 ## When more drawers do not help
 
@@ -105,15 +117,17 @@ So with enough drawers one can have each mistake as small as one likes? At a pla
 | 3 | 1.417 | 15 |
 | the function | 1.42857 | −1 |
 
-On the right each new board is worse than the last. Between $(0,0)$ and $(1,1)$ lies the line $x+y=1$, on which the denominator is 0 and the function runs away to infinity. No board comes across this line. The promise spoke of a fixed degree and smaller and smaller steps. It did not speak of a fixed step and a larger and larger degree.
+At $(1,1)$ each new board is worse than the last. Here $s=2$, and a new board adds the next power of $s$, which is 2, 4, 8 and so on. Such sums can only settle if the powers become small, and for that $s$ must lie between $-1$ and $1$. At $s=1$ the denominator is 0 and the function runs away to infinity. At $s=-1$ nothing happens to the function at all. And yet the boards fail beyond it as well: at $(-1,-1)$, where $s=-2$, they say $1,-1,3,-5$, and the function is $\frac13$.
 
-![Figure 6. The boards of degree 1, 2 and 3 for 1/(1 − s), where s = x + y. On the left they come closer, and beyond the line s = 1 they go the wrong way.](figs/06-en.svg)
+The promise is about a fixed degree and smaller and smaller steps. It says nothing of a fixed step and a larger and larger degree.
+
+![Figure 6. The boards of degree 1, 2 and 3 for 1/(1 − s), where s = x + y. Between the dashed lines they come closer, and outside they go the wrong way, on both sides.](figs/06-en.svg)
 
 ## The road so far
 
 ![Figure 7. From a chest that is too large to one line for all boards.](figs/07-en.svg)
 
-The chest stayed, because nobody wanted to carry it down again. In eleven drawers there are derivatives. Gloves live in the others, as well as spoons, string, one cat, and a bill that Oliver has not shown to anybody. Inside the lid Alice has written:
+The chest stayed, because nobody wanted to carry it down again. In 66 drawers there are derivatives. Gloves live in the others, as well as spoons, string, one cat, and a bill that Oliver has not shown to anybody. Inside the lid Alice has written:
 
 ::: {.verse}
 **The Order from the Carpenter**
@@ -123,13 +137,13 @@ The chest stayed, because nobody wanted to carry it down again. In eleven drawer
 | He stood upon a chair, and then
 | The top ones still were out of reach.
 |
-| But east, then north, or north, then east,
-| Will leave the number as it stood.
-| Eleven do the work, at least,
-| Of all that thousand made of wood.
+| But swap the letters as you please,
+| The number stays the way it stood.
+| It takes but sixty-six of these
+| To do what all the thousand could.
 |
 | So write how often, never when,
-| And let the letters change their place.
+| And let each label find its place.
 | The cat moved in at half past ten
 | And thanked him for the extra space.
 :::
@@ -163,7 +177,7 @@ How to read the signs: $\sum_{|\alpha|\le m}$ means "add up over all labels of a
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Lists and labels | EEN, ENE and NEE hold the same 6 | Keep $m+1$ numbers in place of $2^m$ |
-| $\frac1{m!}$ | The area under the area under the area | Know how much a change of the change brings |
+| $\frac1{m!}$ | Bend, slope, height: each is the area under the one before | Know how much a derivative of high order brings |
 | $\frac{m!}{a!\,b!}$ | Three cards, of which two look alike | Count the lists under one label |
 | Multi-index | The label on a drawer | Write all boards in one line |
 | Beads and sticks | Three beads, two sticks, 10 arrangements | Count labels for three directions |
@@ -172,7 +186,7 @@ How to read the signs: $\sum_{|\alpha|\le m}$ means "add up over all labels of a
 ## Think about it
 
 1. Which labels are there for the second derivatives in three directions, and what are their factors?
-2. Which factor stands in the board of degree 4 in front of $h^2k^2$, if $f_{xxyy}$ is the number in the drawer?
+2. In the board of degree 4, with which factor does $f_{xxyy}\,h^2k^2$ occur?
 3. At another place the third derivatives of the ground $x^3y+y^2$ hold 0 under $(3,0)$. Where is this place?
 
 ::: {.answers}
@@ -181,6 +195,6 @@ How to read the signs: $\sum_{|\alpha|\le m}$ means "add up over all labels of a
 
 ## History notes
 
-**Twenty thousand labels.** The French mathematician Laurent Schwartz became known for the theory of distributions, which he first published in 1948. It is a broader kind of differential calculus, in which also functions with jumps may be differentiated. Besides mathematics he had another passion: he collected butterflies, and his collection had more than 20,000 specimens. Whoever owns so many drawers knows what a good label is worth. The derivatives in his theory are usually written with multi-indices today, for there too only how often counts, and not in which order.
+**Twenty thousand labels.** The French mathematician Laurent Schwartz, with a t, is not the Schwarz of the theorem in 6.2, who lived a century earlier. He became known for the theory of distributions, which he first published in 1948. It is a broader kind of differential calculus, in which also functions with jumps may be differentiated. Besides mathematics he had another passion: he collected butterflies, and his collection had more than 20,000 specimens. The derivatives in his theory are usually written with multi-indices today, for there too only how often counts, and not in which order.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Laurent Schwartz", MacTutor.*

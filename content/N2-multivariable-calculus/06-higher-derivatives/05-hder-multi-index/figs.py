@@ -14,7 +14,7 @@ TEXT = {
                 'Six orders of the cards E, E and N. Two of them in each case make the same list',
                 'A grid of the labels up to order 4, each with its factor one over alpha factorial',
                 'Four arrangements of three beads and two sticks with their labels (3,0,0), (1,1,1), (0,2,1) and (1,0,2)',
-                'The curve of 1 over 1 minus s and the boards of degree 1, 2 and 3. Beyond s = 1 they rise while the function is negative',
+                'The curve of 1 over 1 minus s and the boards of degree 1, 2 and 3. Outside the lines s = -1 and s = 1 they run away from it',
                 'Six steps: the chest, the free order, the label, three cards, one line, near only']),
     'vi': dict(
         e='Đ', n='B', lists='dãy', labels='nhãn', times='mấy lần về đông, mấy lần về bắc', orders='sáu thứ tự', three='ba dãy', order='cấp', east='mấy lần về đông', north='mấy lần về bắc', factor='hệ số', first='đông', second='bắc', third='lên', function='hàm số', degree='bậc', s='s = x + y',
@@ -24,7 +24,7 @@ TEXT = {
                 'Sáu thứ tự của ba tấm thẻ Đ, Đ và B. Cứ hai thứ tự cho cùng một dãy',
                 'Lưới các nhãn đến cấp 4, mỗi nhãn kèm hệ số một chia cho alpha giai thừa',
                 'Bốn cách xếp ba hạt và hai que với các nhãn (3;0;0), (1;1;1), (0;2;1) và (1;0;2)',
-                'Đường cong 1 chia cho 1 trừ s và các tấm ván bậc 1, 2, 3. Quá s = 1 chúng đi lên trong khi hàm số âm',
+                'Đường cong 1 chia cho 1 trừ s và các tấm ván bậc 1, 2, 3. Ngoài hai đường s = -1 và s = 1 chúng chạy xa khỏi hàm số',
                 'Sáu bước: cái tủ, thứ tự tùy ý, cái nhãn, ba tấm thẻ, một dòng, chỉ ở gần']),
 }
 
@@ -128,28 +128,32 @@ def beads(t, num):
 
 
 def astray(t, num):
-    s = Sheet(700, 430)
-    x0, y0, u, v = 130, 300, 210, 17
+    s = Sheet(700, 480)
+    x0, y0, u, v = 330, 290, 138, 17
 
     def at(a, z):
         return x0 + a * u, y0 - z * v
     for z in (-5, 0, 5, 10, 15):
-        s.line(*at(-.3, z), *at(2.15, z), GREY if z == 0 else PALE, 1.3)
-        s.text(at(-.3, z)[0] - 8, at(0, z)[1] + 5, num(z), GREY, at='end', size=14)
-    for a in (0, 1, 2):
-        s.text(at(a, 0)[0] + (14 if a == 1 else 0), at(0, 0)[1] + (-8 if a == 2 else 20), a, GREY, size=14)
-    s.line(*at(1, -7), *at(1, 16.2), GREY, 1.5, '6 5')
-    left = [-.3 + k * .01 for k in range(124)]
+        s.line(*at(-2.1, z), *at(2.15, z), GREY if z == 0 else PALE, 1.3)
+        s.text(at(-2.1, z)[0] - 7, at(0, z)[1] + 5, num(z), GREY, at='end', size=14)
+    for a in (-2, -1, 0, 1, 2):
+        s.line(*at(a, -7.4), *at(a, -7.8), GREY, 1.5)
+        s.text(at(a, 0)[0], at(0, -9)[1], num(a), GREY, size=14)
+    for a in (-1, 1):
+        s.line(*at(a, -7.2), *at(a, 16.2), GREY, 1.5, '6 5')
+    left = [-2.1 + k * .01 for k in range(304)]
     s.curve([at(a, 1 / (1 - a)) for a in left], INK, 3.5)
     s.curve([at(a, 1 / (1 - a)) for a in (1.145 + k * .01 for k in range(101))], INK, 3.5)
     for m, colour in ((1, GREEN), (2, BLUE), (3, ORANGE)):
-        s.curve([at(a, sum(a**k for k in range(m + 1))) for a in (-.3 + k * .02 for k in range(116))], colour, 2.5)
-        s.dot(*at(2, 2**(m + 1) - 1), colour, 5)
+        s.curve([at(a, sum(a**k for k in range(m + 1))) for a in (-2.1 + k * .02 for k in range(206))], colour, 2.5)
+        for a in (-2, 2):
+            s.dot(*at(a, sum(a**k for k in range(m + 1))), colour, 5)
         s.text(at(2.07, 0)[0], at(0, 2**(m + 1) - 1)[1] + (18 if m > 1 else 22), f"{t['degree']} {m}", at='start', size=15, bold=True)
     s.dot(*at(2, -1), INK, 5)
-    s.text(at(1.6, 0)[0], at(0, -3.6)[1], t['function'], size=15, bold=True)
-    s.text(at(.3, 0)[0], at(0, 11)[1], t['function'], size=15, bold=True)
-    s.text(at(.3, 0)[0], at(0, -6.9)[1], t['s'], size=15)
+    s.dot(*at(-2, 1 / 3), INK, 5)
+    s.text(at(1.74, 0)[0], at(0, -5)[1], t['function'], size=15, bold=True)
+    s.text(at(.4, 0)[0], at(0, 11)[1], t['function'], size=15, bold=True)
+    s.text(at(0, 0)[0], at(0, -10.4)[1], t['s'], size=15)
     return s
 
 

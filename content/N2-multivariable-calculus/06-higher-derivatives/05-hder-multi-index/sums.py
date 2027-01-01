@@ -72,6 +72,7 @@ if __name__ == '__main__':
     assert LISTS == ['EEE', 'EEN', 'ENE', 'ENN', 'NEE', 'NEN', 'NNE', 'NNN']
     assert [drawer(w) for w in LISTS] == [12, 6, 6, 0, 6, 0, 0, 0]
     assert [(2**m, len(labels(m))) for m in (1, 2, 3, 10)] == [(2, 2), (4, 3), (8, 4), (1024, 11)]
+    assert sum(len(labels(m)) for m in range(11)) == 66 and 1024 - 66 == 958
     assert labels(3) == [(3, 0), (2, 1), (1, 2), (0, 3)]
     assert len(list(permutations('EeN'))) == 6 and len(set(permutations('EEN'))) == 3
     for m in range(1, 7):
@@ -92,3 +93,4 @@ if __name__ == '__main__':
     one = boards(lambda a, b: factorial(a + b), 3, *STEP)
     assert one == [1, F(13, 10), F(139, 100), F(1417, 1000)] and abs(1 / .7 - 1.428571) < 1e-6
     assert boards(lambda a, b: factorial(a + b), 3, 1, 1) == [1, 3, 7, 15]
+    assert boards(lambda a, b: factorial(a + b), 3, -1, -1) == [1, -1, 3, -5]
