@@ -8,21 +8,21 @@ from sums import BACK, LISTS, STEPS, WALK, reach
 GREEN = '#398d76'
 GLOW = '#f6d77a'
 TEXT = {
-    'en': dict(
-        home='home', river='to the river', woods='to the woods', window='window', lamp='lamp', flights='number of flights', throws='number of throws',
+    'en': dict(big=('1,000', '10,000'),
+        home='home', river='to the river', woods='to the woods', window='window', lamp='lamp', flights='number of flights', throws='number of throws', up='up: lamps towards the river', visits='mean number of returns',
         names=['street', 'net', 'space'], net='in the net: 1/4 each', space='in space: 1/6 each',
-        road=[('A fair moth', 'left or right, 1/2 each'), ('A street with an end', 'from lamp 1: 1/N'), ('No end', 'the return is certain'), ('The time', 'its mean is infinite'), ('The visits', 'add the chances'), ('Street, net, space', 'yes, yes, no')],
+        road=[('A fair moth', 'left or right, 1/2 each'), ('A window at lamp N', 'from lamp 1: 1/N'), ('Certain return', 'with an infinite mean time'), ('Count the visits', 'add the chances at home'), ('Compare the sums', 'do they have a bound?'), ('Street, net, space', 'certain, certain, not')],
         titles=['A street with a row of lamps at night, a moth beside the lamp next to home', 'Points that rise in equal steps from 0 at home to 1 at the window at lamp 4',
                 'A line of 200 throws that goes up and down and meets the height of home seven times', 'A crossing with four arrows, and a crossing in space with six arrows',
-                'Three curves for the mean number of returns: the street runs off the sheet, the net rises evenly, space stays near one half', 'Six steps from a fair moth to the answers for street, net and space',
+                'Three curves for the mean number of returns: the street runs off the sheet, the net rises evenly, space stays near one half', 'Two rows of three boxes: the street with a window, and the count of the visits for street, net and space',
                 'Oliver, Alice and the small girl under the first lamp, with a moth on it']),
-    'vi': dict(
-        home='nhà', river='về phía sông', woods='về phía rừng', window='cửa sổ', lamp='ngọn đèn', flights='số lần bay', throws='số lần tung',
+    'vi': dict(big=('1000', '10 000'),
+        home='nhà', river='về phía sông', woods='về phía rừng', window='cửa sổ', lamp='ngọn đèn', flights='số lần bay', throws='số lần tung', up='lên trên: số đèn về phía sông', visits='số lần trở lại trung bình',
         names=['con phố', 'mạng lưới phố', 'không gian'], net='trên mạng lưới phố: mỗi hướng 1/4', space='trong không gian: mỗi hướng 1/6',
-        road=[('Con bướm công bằng', 'trái hoặc phải, mỗi bên 1/2'), ('Phố có điểm cuối', 'từ ngọn đèn số 1: 1/N'), ('Không có điểm cuối', 'chắc chắn trở lại'), ('Thời gian', 'trung bình là vô hạn'), ('Số lần ghé', 'cộng các xác suất'), ('Phố, lưới, không gian', 'có, có, không')],
+        road=[('Bướm không thiên vị', 'trái, phải: mỗi bên 1/2'), ('Cửa sổ ở đèn số N', 'từ ngọn đèn số 1: 1/N'), ('Chắc chắn trở lại', 'chờ trung bình vô hạn'), ('Đếm số lần ghé', 'cộng xác suất đang ở nhà'), ('So các tổng', 'tổng có bị chặn không?'), ('Phố, lưới, không gian', 'chắc, chắc, không chắc')],
         titles=['Một con phố ban đêm với một hàng đèn, con bướm ở cạnh ngọn đèn kế bên nhà', 'Các điểm tăng từng bước bằng nhau, từ 0 ở nhà đến 1 ở cửa sổ tại ngọn đèn số 4',
                 'Đường gấp khúc của 200 lần tung, lên lên xuống xuống và bảy lần gặp lại độ cao của nhà', 'Một ngã tư với bốn mũi tên, và một nút trong không gian với sáu mũi tên',
-                'Ba đường cho số lần trở lại trung bình: con phố vọt ra khỏi hình, mạng lưới phố tăng đều, không gian đứng gần một nửa', 'Sáu bước từ con bướm công bằng đến câu trả lời cho con phố, mạng lưới phố và không gian',
+                'Ba đường cho số lần trở lại trung bình: con phố vọt ra khỏi hình, mạng lưới phố tăng đều, không gian đứng gần một nửa', 'Hai hàng, mỗi hàng ba ô: con phố có cửa sổ, và cách đếm số lần ghé cho con phố, mạng lưới phố và không gian',
                 'Oliver, Alice và cô bé dưới ngọn đèn đầu tiên, trên đèn có một con bướm']),
 }
 
@@ -107,6 +107,7 @@ def walk(t, num):
     for n in (0, 50, 100, 150, 200):
         s.text(70 + 2.95 * n, 262, n, size=14)
     s.text(365, 284, t['throws'], size=15)
+    s.text(78, 20, t['up'], at='start', size=14)
     return s
 
 
@@ -148,10 +149,11 @@ def returns(t, num):
     for v in range(4):
         s.line(80, 256 - 74 * v, 600, 256 - 74 * v, PALE if v else GREY, 1.5)
         s.text(70, 261 - 74 * v, v, at='end', size=14)
-    for k, words in enumerate(('1', '10', '100', num(1000, 0), num(10000, 0))):
+    for k, words in enumerate(('1', '10', '100', *t['big'])):
         s.line(80 + 130 * k, 252, 80 + 130 * k, 260, GREY, 1.5)
         s.text(80 + 130 * k, 278, words, size=14)
     s.text(340, 302, t['flights'], size=15)
+    s.text(56, 18, t['visits'], at='start', size=15)
     ends = []
     for u, colour in zip(LISTS, (BLUE, ORANGE, GREEN), strict=True):
         total, points = 0, []
@@ -164,14 +166,15 @@ def returns(t, num):
         s.curve(points, colour, 3)
         ends.append(points[-1])
     s.text(ends[0][0] + 12, ends[0][1] + 8, t['names'][0], BLUE, at='start', bold=True)
-    s.text(ends[1][0], ends[1][1] + 34, t['names'][1], ORANGE, at='end', bold=True)
+    s.text(ends[1][0] - 130, ends[1][1] + 34, t['names'][1], ORANGE, at='end', bold=True)
     s.text(ends[2][0] - 60, ends[2][1] - 14, t['names'][2], GREEN, at='end', bold=True)
     return s
 
 
 def road(t, num):
-    s = Sheet(700, 214)
-    s.road(t['road'], w=208)
+    s = Sheet(700, 190)
+    s.road(t['road'][:3], w=208)
+    s.road(t['road'][3:], w=208, y=106)
     return s
 
 

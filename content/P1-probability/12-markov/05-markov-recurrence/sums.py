@@ -94,6 +94,9 @@ if __name__ == '__main__':
     for n in (1, 2, 3, 10, 60):
         assert all(abs(u[n] - float(x)) < 1e-12 for u, x in zip(LISTS, (street(n), street(n) ** 2, space(n)), strict=True))
         assert 4 * n * street(n) ** 2 >= 1
+    ways = [w for w in product('LR', repeat=4) if w.count('L') == 2]
+    assert [''.join(w) for w in ways] == ['LLRR', 'LRLR', 'LRRL', 'RLLR', 'RLRL', 'RRLL']
+    assert [n for n in range(1, 40) if sum(LISTS[0][1:n + 1]) <= 3.15][-1] * 2 == 24     # where the line of the street leaves figure 5
     # First returns on the street: not back after 2n flights has the same chance as being at home after 2n flights.
     gone = missing(LISTS[0][:400])
     assert all(abs(x - y) < 1e-9 for x, y in zip(gone, LISTS[0][:400], strict=True))
