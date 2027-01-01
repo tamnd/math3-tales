@@ -61,15 +61,24 @@ def rain(s, x1, y1, x2, y2):
 
 
 TEXT = {
-    'en': dict(sign='Only full bags', line='26 ÷ 4 = 6 r 2', p1='A sign, six bags of four eggs, and two eggs beside them', p2='Rain comes through three holes in the roof of the hall. On the table stand six bags of eggs and a dish with two eggs',
-               p3='In the kitchen stand six bags on the table, and Pim holds an empty pan', p4='The table in the hall: only a dish with two eggs stands on it, and the rain falls through the roof',
-               p5='Oliver runs across the yard in the rain with a bag that holds two eggs', p6='The line 26 ÷ 4 = 6 r 2, and three pictures with question marks: a bag with a coin, a bag under an umbrella, and a pan',
+    'en': dict(ask=('Bags to sell?', 'Bags to carry?', 'Eggs to fry?'), sign='Only full bags', line='26 ÷ 4 = 6 r 2', p1='A sign, six bags of four eggs, and two eggs beside them', p2='Rain comes through three holes in the roof of the hall. On the table stand six bags of eggs and a dish with two eggs',
+               p3='In the kitchen stand six bags on the table, and Pim stands at the stove before a pan with nothing in it but butter', p4='The table in the hall: only a dish with two eggs stands on it, and the rain falls through the roof',
+               p5='Oliver runs across the yard in the rain with a bag that holds two eggs', p6='The line 26 ÷ 4 = 6 r 2, and three pictures with a question each: a full bag with a coin, bags to sell; a bag with two eggs under an umbrella, bags to carry; and a pan, eggs to fry',
                p7='Pim cooks two eggs and holds an umbrella over the pan, because water drips through the ceiling', p8='26 beans and eight paper cups'),
-    'vi': dict(sign='Chỉ bán túi đầy', line='26 : 4 = 6 (dư 2)', p1='Tấm biển, sáu túi trứng mỗi túi bốn quả, và hai quả nằm bên cạnh', p2='Mưa dột qua ba lỗ thủng trên mái chợ. Trên bàn có sáu túi trứng và một cái đĩa đựng hai quả',
-               p3='Trong bếp, sáu túi trứng đặt trên bàn, ông Pim cầm chiếc chảo không', p4='Cái bàn ngoài chợ chỉ còn một đĩa hai quả trứng, mưa dột qua mái',
-               p5='Oliver chạy qua sân dưới mưa, tay xách một túi có hai quả trứng', p6='Dòng 26 : 4 = 6 (dư 2) và ba hình có dấu hỏi: túi trứng với đồng tiền, túi trứng dưới chiếc ô, và chiếc chảo',
+    'vi': dict(ask=('Bán mấy túi?', 'Mang mấy túi?', 'Rán mấy quả?'), sign='Chỉ bán túi đầy', line='26 : 4 = 6 (dư 2)', p1='Tấm biển, sáu túi trứng mỗi túi bốn quả, và hai quả nằm bên cạnh', p2='Mưa dột qua ba lỗ thủng trên mái chợ. Trên bàn có sáu túi trứng và một cái đĩa đựng hai quả',
+               p3='Trong bếp, sáu túi trứng đặt trên bàn, ông Pim đứng bên bếp lò, trong chảo mới chỉ có bơ', p4='Cái bàn ngoài chợ chỉ còn một đĩa hai quả trứng, mưa dột qua mái',
+               p5='Oliver chạy qua sân dưới mưa, tay xách một túi có hai quả trứng', p6='Dòng 26 : 4 = 6 (dư 2) và ba hình, mỗi hình một câu hỏi: túi đầy với đồng tiền, bán mấy túi; túi hai quả dưới chiếc ô, mang mấy túi; chiếc chảo, rán mấy quả',
                p7='Ông Pim rán hai quả trứng, tay giơ ô che chảo vì trần bếp bị dột', p8='26 hạt đậu và tám cái cốc giấy'),
 }
+
+
+def stove(s, x, y):
+    """The stove, 190 wide, with its upper left corner at (x, y). A pan on it has its handle at (x + 6, y - 12)."""
+    s.rect(x, y, 190, 112, '#5d6670', INK, 2.6, r=4)
+    s.rect(x + 22, y + 30, 88, 60, '#3a3f47', INK, 2, r=4)
+    s.add(f'<path d="M{x + 36} {y + 88} q4 -26 12 -34 q2 14 10 18 q2 -20 14 -28 q2 24 14 44 Z" fill="#e8872e"/>')
+    s.dot(x + 140, y + 38, GOLD, 6)
+    s.dot(x + 164, y + 38, GOLD, 6)
 
 
 def kitchen(s, ground):
@@ -103,12 +112,12 @@ def draw(lang, t, num):
     # 3: in the kitchen
     s = Sheet(700, 360)
     kitchen(s, 300)
-    table(s, 222, 336, 410, 92)
+    table(s, 198, 336, 384, 92)
     for i in range(FULL):
-        s.add(bag(54 + 66 * i, 200, k=.66))
-    s.add(guest('pim', 620, 340, 1.75, -1, 10, holds=False))
-    hx, hy = hand('pim', 620, 340, 1.75, -1, 10)
-    s.add(f'<g transform="translate({hx} {hy}) scale(-1 1)">{pan(0, 0, .72)}</g>')
+        s.add(bag(40 + 63 * i, 200, k=.62))
+    stove(s, 502, 232)
+    s.add(guest('pim', 452, 340, 1.6, 1, -18, holds=False))
+    s.add('<path d="M584 211 q3 -12 14 -12 h16 q9 0 11 7 q12 -1 18 5 Z" fill="#f2c84b" stroke="#b9802a" stroke-width="1.8" stroke-linejoin="round"/>', pan(506, 220, 1.02))
     s.save('03', lang, t['p3'])
 
     # 4: still out there
@@ -141,9 +150,9 @@ def draw(lang, t, num):
     for i in range(3):
         x = 122 + 228 * i
         s.rect(x - 102, 92, 204, 244, '#fffdf7', DARK, 2.4, r=10)
-        s.text(x + 68, 312, '?', RUST, size=52, bold=True)
-    s.add(bag(100, 224, k=1.05), f'<circle cx="184" cy="146" r="25" fill="{GOLD}" stroke="#a87c1c" stroke-width="3"/><circle cx="184" cy="146" r="17" fill="none" stroke="#a87c1c" stroke-width="2"/>')
-    s.add(umbrella(350, 300, .8), bag(308, 256, k=.66))
+        s.text(x, 320, t['ask'][i], RUST, size=25, bold=True)
+    s.add(bag(100, 204, k=1.05), f'<circle cx="184" cy="146" r="25" fill="{GOLD}" stroke="#a87c1c" stroke-width="3"/><circle cx="184" cy="146" r="17" fill="none" stroke="#a87c1c" stroke-width="2"/>')
+    s.add(umbrella(362, 280, .8), bag(318, 234, REST, k=.66))
     s.add(pan(510, 222, 1.02))
     s.path('M588 196 q-8 -12 0 -24 t0 -24 M610 196 q-8 -12 0 -24 t0 -24', stroke='#8b9aa5', width=3.4, opacity=0, extra='stroke-linecap="round"')
     s.save('07', lang, t['p6'])
@@ -155,11 +164,7 @@ def draw(lang, t, num):
     s.add('<ellipse cx="404" cy="20" rx="42" ry="9" fill="#a9b6b4"/>')
     for y in (50, 84):
         s.add(drop(404, y))
-    s.rect(330, 262, 190, 112, '#5d6670', INK, 2.6, r=4)
-    s.rect(352, 292, 88, 60, '#3a3f47', INK, 2, r=4)
-    s.add('<path d="M366 350 q4 -26 12 -34 q2 14 10 18 q2 -20 14 -28 q2 24 14 44 Z" fill="#e8872e"/>')
-    s.dot(470, 300, GOLD, 6)
-    s.dot(494, 300, GOLD, 6)
+    stove(s, 330, 262)
     s.add(guest('pim', 232, 374, 1.85, 1, 24, holds=False))
     hx, hy = hand('pim', 232, 374, 1.85, 1, 24)
     s.add(f'<g transform="rotate(20 {hx:.1f} {hy:.1f})">{umbrella(hx, hy + 14, .8)}</g>')

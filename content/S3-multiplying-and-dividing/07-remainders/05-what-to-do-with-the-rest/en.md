@@ -37,9 +37,9 @@ Alice runs to the window.
 
 ![What can she see from there?](figs/04-en.svg)
 
-Two eggs in the rain. *May these two stay here?* No, not now!
+Two eggs in the rain. "*May these two stay here?*" Oliver asked that a little while ago, and the answer was yes. Now it is no.
 
-Was the line wrong? Alice works it out once more in her head. Six fours are 24, and two more are 26. It is right, as it was before the rain. But at the table she wanted to know how many bags are full. Now she has to know how many bags bring in every single egg. For that, the two need a bag as well.
+Was the line wrong? Alice works it out once more in her head. Six fours are 24, and two more are 26. It is right, as it was before the rain. But at the table she wanted to know how many bags are full. Now she has to know how many bags bring in every single egg. For that, the two need a bag as well. In their dish they would roll about, and at the first puddle they would jump out.
 
 Oliver is out already, with bag number seven.
 
@@ -53,7 +53,7 @@ Everybody looks up. There is a dark spot on the ceiling.
 
 ![Why does Pim need an umbrella in the kitchen?](figs/06-en.svg)
 
-So Pim cooks with an umbrella. He gives the pan a shake and asks whether anybody knows how many bowls one needs for a kitchen like this.
+So Pim fries his eggs under an umbrella. They taste of egg, he says, and only a little of rain.
 
 ::: {.verse}
 **Bag Number Seven**
@@ -68,7 +68,7 @@ So Pim cooks with an umbrella. He gives the pan a shake and asks whether anybody
 
 ## Now you
 
-Count out 26 small things, for example beans or pieces of pasta, and put eight cups beside them. No more than four things may go into a cup.
+Count out 26 small things, for example beans or pieces of pasta, and put eight cups beside them. No more than four things may go into a cup, and none into a mouth.
 
 ![How many cups will you need?](figs/08-en.svg)
 
@@ -76,9 +76,11 @@ Count out 26 small things, for example beans or pieces of pasta, and put eight c
 2. Then somebody calls: "It is raining!" Now everything has to go under the table, and it may only travel in cups. How many cups do you carry?
 3. Look into the last cup. How many things are in it?
 
-Do it again with 24 things, and then with 27. When do you need the same number of cups for the shop and for the rain?
+Do it again with 24 things, and then with 27. With which number of things do the shop and the rain need the same number of cups?
 
-![Which number belongs to which question?](figs/07-en.svg)
+Pim had three questions about his 26 eggs, too. One line answers them all.
+
+![Which number answers which question?](figs/07-en.svg)
 
 ## The mathematical secret
 
@@ -93,19 +95,19 @@ The line is **26 ÷ 4 = 6 r 2**. How many full bags can Pim sell? **6.** How man
 3. Think of a story for 14 ÷ 4 = 3 r 2 in which the answer is 3. Then think of one in which it is 4, and of one in which it is 2.
 
 ::: {.answers}
-**Answers.** 1. He can sell 7 full bags, and for the rain he needs 8, because 2 eggs are left over. 2. No. With 24 eggs six bags are full and nothing is left over, so six bags are enough for the rain too. 3. For example, 14 children. They make teams of four: 3 teams are full. They sit down on benches for four: they need 4 benches. And how many sit on the last bench? 2.
+**Answers.** 1. He can sell 7 full bags, and for the rain he needs 8, because 2 eggs are left over. 2. No. With 24 eggs six bags are full and nothing is left over, so six bags are enough for the rain too. It is the same with your cups: 6 and 6 for 24 things, but 6 and 7 for 27. 3. For example, 14 children. They make teams of four: 3 teams are full. They sit down on benches for four: they need 4 benches. And how many sit on the last bench? 2.
 :::
 
 ## For the grown-up
 
-**The idea.** One line can answer three questions: the full bags, all the bags, and the rest. The calculation is the same each time, and only the story tells which number one needs. This is why your child plays shop first and rain afterwards, with the same 26 things.
+**The idea.** One line can answer three questions: the full bags, all the bags, and the rest. The calculation is the same each time, and only the story tells which number is needed. This is why your child plays shop first and rain afterwards, with the same 26 things.
 
-**If it goes wrong.** Your child may answer "6 remainder 2" when somebody asks how many bags to fetch. The working is right, but one cannot fetch that. Ask: "Where are the two now?" Point to them, and let your child find a place for them. If your child takes one bag more each time from now on, play it with 24.
+**If it goes wrong.** Your child may answer "6 remainder 2" when somebody asks how many bags to fetch. The working is right, but nobody can fetch "6 remainder 2" bags. Ask: "Where are the two now?" Point to them, and let your child find a place for them. If your child takes one bag more each time from now on, play it with 24.
 
 **Tomorrow.** Let your child tidy up and carry no more than three things at a time. How many times will you have to walk? Say a number first, then count. The last walk counts too, even if it is for one small car.
 
 ## History notes
 
-**Thirty-one buses and a bit.** More than forty years ago, thousands of pupils in the United States, all 13 years old, got this question. 1128 soldiers have to travel by bus, and a bus holds 36. How many buses are needed? One divides, and it comes to 31, remainder 12. Most of the pupils worked that out correctly. But of every hundred, 29 wrote as their answer: 31 remainder 12. Nobody can order a bus called "remainder 12". Only 23 of every hundred wrote 32. In all the other answers, somebody would have had a long walk, or there was a mistake in the sum.
+**Thirty-one buses and a bit.** More than forty years ago, thousands of pupils in the United States, all 13 years old, got this question. 1128 soldiers have to travel by bus, and a bus holds 36. How many buses are needed? Divide, and you get 31, remainder 12. So 31 buses are full, and 12 soldiers still stand there. They need a bus too: 32 buses. Most of the pupils worked that out correctly. But of every hundred, 29 wrote as their answer: 31 remainder 12. Nobody can order a bus called "remainder 12". Only 23 of every hundred gave the right answer, 32.
 
 *Source: Alan H. Schoenfeld, "When Good Teaching Leads to Bad Results", Educational Psychologist 23, 1988, opened on 1 January 2027.*

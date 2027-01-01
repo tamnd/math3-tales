@@ -23,9 +23,9 @@ Bỗng một giọt nước rơi trúng mũi Alice.
 
 Mái chợ trứng cũ lắm rồi, có bao nhiêu lỗ thủng là mưa tìm ra hết. Giờ này chẳng còn ai mua trứng nữa. Phải đưa hết trứng sang bếp nhà ông Pim, thật nhanh. Mà phải cho vào túi nhé! Tay ướt dễ làm rơi trứng lắm.
 
-"Sáu túi!" Alice gọi to. "Tớ tính sẵn rồi!"
+"Sáu túi!" Alice gọi to. "Tính sẵn cả rồi!"
 
-Cô bé xách hai túi, Oliver hai túi, giáo sư Abel hai túi. Cả nhóm chạy ào qua sân, cửa đóng sầm lại, trong nhà khô ráo cả. Chỉ có giáo sư là còn nhỏ nước một chút.
+Cô bé xách hai túi, Oliver hai túi, giáo sư Abel hai túi. Cả nhóm chạy ào qua sân. Cửa đóng sầm. Trong nhà khô ráo cả. Chỉ có giáo sư là còn nhỏ nước một chút.
 
 Ông Pim đứng bên bếp. Bơ đang chảy ra. Ông nhìn sáu túi trứng, rồi nhìn vào chiếc chảo.
 
@@ -37,9 +37,9 @@ Alice chạy ra cửa sổ.
 
 ![Từ cửa sổ Alice nhìn thấy gì?](figs/04-vi.svg)
 
-Hai quả trứng đang dầm mưa. *Hai quả này để lại được không?* Không, bây giờ thì không!
+Hai quả trứng đang dầm mưa. "*Hai quả này để lại được không ạ?*" Lúc nãy Oliver hỏi thế, và câu trả lời là được. Bây giờ thì không được nữa rồi.
 
-Hay là dòng tính kia sai? Alice nhẩm lại một lượt. Bốn nhân sáu bằng hai mươi tư, thêm hai là hai mươi sáu. Vẫn đúng, y như lúc trời chưa mưa. Nhưng lúc ở bàn, cô bé muốn biết có mấy túi đầy. Còn bây giờ phải biết cần mấy túi để mang hết trứng về, không sót quả nào. Muốn thế thì hai quả kia cũng phải có túi.
+Hay là dòng tính kia sai? Alice nhẩm lại một lượt. Bốn nhân sáu bằng hai mươi tư, thêm hai là hai mươi sáu. Vẫn đúng, y như lúc trời chưa mưa. Nhưng lúc ở bàn, cô bé muốn biết có mấy túi đầy. Còn bây giờ phải biết cần mấy túi để mang hết trứng về, không sót quả nào. Muốn thế thì hai quả kia cũng phải có túi. Cứ để trên đĩa mà chạy thì chúng lăn qua lăn lại, gặp vũng nước đầu tiên là nhảy ra ngoài mất.
 
 Oliver đã chạy ra ngoài, tay cầm cái túi thứ bảy.
 
@@ -53,7 +53,7 @@ Ai cũng ngẩng lên. Trên trần nhà có một vệt sẫm màu.
 
 ![Sao đứng trong bếp mà ông Pim cũng phải che ô?](figs/06-vi.svg)
 
-Thế là ông Pim vừa che ô vừa rán trứng. Ông lắc nhẹ cái chảo, rồi hỏi xem có ai biết một căn bếp thế này thì cần mấy cái chậu hứng nước.
+Thế là ông Pim đứng che ô mà rán trứng. Ông bảo trứng ăn vẫn ra vị trứng, chỉ hơi có vị mưa một chút.
 
 ::: {.verse}
 **Túi thứ bảy**
@@ -66,7 +66,7 @@ Thế là ông Pim vừa che ô vừa rán trứng. Ông lắc nhẹ cái chảo
 
 ## Đến lượt em
 
-Em đếm lấy 26 món đồ nhỏ, ví dụ hạt đậu hay nui khô, rồi đặt tám cái cốc bên cạnh. Mỗi cốc chỉ được đựng nhiều nhất bốn món.
+Em đếm lấy 26 món đồ nhỏ, ví dụ hạt đậu hay nui khô, rồi đặt tám cái cốc bên cạnh. Mỗi cốc chỉ được đựng nhiều nhất bốn món, và không món nào được cho vào miệng.
 
 ![Em sẽ cần mấy cái cốc?](figs/08-vi.svg)
 
@@ -74,7 +74,9 @@ Em đếm lấy 26 món đồ nhỏ, ví dụ hạt đậu hay nui khô, rồi �
 2. Rồi có người gọi: "Mưa rồi!" Bây giờ phải đưa hết mọi thứ xuống gầm bàn, mà chỉ được mang bằng cốc. Em phải mang mấy cốc?
 3. Em nhìn vào cốc cuối cùng. Trong đó có mấy món?
 
-Em chơi lại với 24 món, rồi 27 món. Khi nào thì lúc bán hàng và lúc trời mưa cần số cốc bằng nhau?
+Em chơi lại với 24 món, rồi 27 món. Với bao nhiêu món thì hai lần chơi ra cùng một số cốc?
+
+Ông Pim cũng có ba câu hỏi về 26 quả trứng. Chỉ một dòng tính là trả lời được cả ba.
 
 ![Số nào trả lời cho câu hỏi nào?](figs/07-vi.svg)
 
@@ -91,7 +93,7 @@ Ta có **26 : 4 = 6 (dư 2)**. Ông Pim bán được mấy túi đầy? **6** t
 3. Em nghĩ ra một câu chuyện cho 14 : 4 = 3 (dư 2) mà câu trả lời là 3. Rồi một chuyện mà câu trả lời là 4, và một chuyện mà câu trả lời là 2.
 
 ::: {.answers}
-**Trả lời.** 1. Ông bán được 7 túi đầy. Khi trời mưa ông cần 8 túi, vì còn dư 2 quả. 2. Không đúng. Với 24 quả thì vừa đầy sáu túi, không dư quả nào, nên trời mưa cũng chỉ cần sáu túi. 3. Ví dụ có 14 bạn. Các bạn chia thành đội bốn người: được 3 đội đủ người. Các bạn ngồi vào những chiếc ghế dài, mỗi ghế bốn bạn: cần 4 chiếc ghế. Còn chiếc ghế cuối cùng có mấy bạn ngồi? 2 bạn.
+**Trả lời.** 1. Ông bán được 7 túi đầy. Khi trời mưa ông cần 8 túi, vì còn dư 2 quả. 2. Không đúng. Với 24 quả thì vừa đầy sáu túi, không dư quả nào, nên trời mưa cũng chỉ cần sáu túi. Với cốc của em cũng thế: 24 món thì bán 6 cốc, mang 6 cốc, còn 27 món thì bán 6 cốc mà phải mang 7. 3. Ví dụ có 14 bạn. Các bạn chia thành đội bốn người: được 3 đội đủ người. Các bạn ngồi vào những chiếc ghế dài, mỗi ghế bốn bạn: cần 4 chiếc ghế. Còn chiếc ghế cuối cùng có mấy bạn ngồi? 2 bạn.
 :::
 
 ## Dành cho người lớn
@@ -104,6 +106,6 @@ Ta có **26 : 4 = 6 (dư 2)**. Ông Pim bán được mấy túi đầy? **6** t
 
 ## Ghi chú lịch sử
 
-**Ba mươi mốt chiếc xe, và một chút nữa.** Hơn bốn mươi năm trước, hàng nghìn học sinh 13 tuổi ở Mỹ nhận được câu hỏi này. Có 1128 người lính phải đi bằng xe buýt, mỗi xe chở được 36 người. Cần mấy chiếc xe? Chia ra thì được 31, dư 12. Phần lớn học sinh tính đúng như vậy. Nhưng cứ một trăm bạn thì có 29 bạn viết câu trả lời là: 31 dư 12. Chẳng ai gọi được một chiếc xe tên là "dư 12". Chỉ có 23 bạn trong một trăm viết 32. Với những câu trả lời còn lại, hoặc là có người lính phải đi bộ một quãng rất dài, hoặc là bạn ấy đã tính nhầm.
+**Ba mươi mốt chiếc xe, và một chút nữa.** Hơn bốn mươi năm trước, hàng nghìn học sinh 13 tuổi ở Mỹ nhận được câu hỏi này. Có 1128 người lính phải đi bằng xe buýt, mỗi xe chở được 36 người. Cần mấy chiếc xe? Chia ra thì được 31, dư 12. Vậy là 31 xe đầy, còn 12 người vẫn đứng đó. Họ cũng cần một xe: tất cả 32 xe. Phần lớn học sinh chia đúng. Nhưng cứ một trăm bạn thì có 29 bạn viết câu trả lời là: 31 dư 12. Chẳng ai gọi được một chiếc xe tên là "dư 12". Trong một trăm bạn, chỉ có 23 bạn trả lời đúng: 32.
 
 *Nguồn: Alan H. Schoenfeld, "When Good Teaching Leads to Bad Results", Educational Psychologist 23, 1988, mở ngày 1 tháng 1 năm 2027.*
