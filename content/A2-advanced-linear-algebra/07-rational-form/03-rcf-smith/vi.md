@@ -77,7 +77,7 @@ Với bảng lớn hơn, ta xét thêm định thức của những bảng nhỏ
 
 ## Đơn hàng chẳng giao gì
 
-Giờ tới các cỗ máy. Với máy có tấm biển $A$, bà thợ khuôn lấy phấn kẻ một bảng khác, $xI-A$. Ở Chương 5 ta đem nó tính định thức. Ở đây, nó là một danh sách đơn hàng.
+Giờ tới các cỗ máy. Với máy có tấm biển $A$, bà thợ khuôn lấy phấn kẻ một bảng khác, $xI-A$. Ở Chương 5 ta tính định thức của bảng này. Ở đây, bảng là một danh sách đơn hàng.
 
 Lấy $A=\begin{pmatrix}2&0\\0&3\end{pmatrix}$ và nhớ rằng mỗi chữ $x$ là một nhịp, như trên các tờ phiếu ở mục 7.1. Cú gõ 1 là mũi tên $(1,0)$ của mặt số 1, cú gõ 2 là mũi tên $(0,1)$ của mặt số 2. Một nhịp nhân đôi cú gõ 1, nên đặt đơn $x-2$ cho cú gõ 1 thì chẳng được giao gì cả. Với cú gõ 2, đơn ấy là $x-3$. Mỗi cột của $xI-A$ là một đơn như thế, còn mỗi hàng là của một cú gõ. Sang máy có tấm biển $\begin{pmatrix}2&1\\0&2\end{pmatrix}$, một nhịp biến cú gõ 2 thành $(1,2)$. Cột thứ hai của bảng đọc là: một nhịp của cú gõ 2, trừ $2$ bản cú gõ 2, trừ $1$ bản cú gõ 1.
 

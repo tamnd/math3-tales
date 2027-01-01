@@ -38,7 +38,8 @@ The place is the pattern store of the Dark Works, a long vault with shelves up t
 | 7.3 | The result: a diagonal on which each entry divides the next | A diagonal is tidy enough | 2 and 3 become 1 and 6 |
 | 7.3 | The result does not depend on the way: the greatest common divisor of the entries stays, and so does that of the minors | Two people get two results | Alice and Oliver tidy the same table with their backs to each other |
 | 7.3 | The same works with polynomials, because one can divide with a remainder, and the degree falls | It works for numbers only | Recipes on the table |
-| 7.3 | The columns of $xI-A$ are orders that deliver nothing | $xI-A$ is a formula to learn | A slip and an empty box |
+| 7.3 | The columns of $xI-A$ are orders that deliver nothing, and each other empty order is made of them | $xI-A$ is a formula to learn | A slip and an empty box |
+| 7.3 | A row move on $xI-A$ changes the knocks as well | The moves change only the table | Knock 2 becomes $(-1,1)$ |
 | 7.3 | The number of entries that are not 1 is the least number of knocks | One must try knocks all night | 2 and 3 need one, 2 and 2 need two |
 | 7.3 | A step of a stair gives a power | | $1$, $x-2$, $(x-2)^2$ |
 | 7.4 | Similar plates are one machine on two sets of dials, and the key is the translation $SA=BS$ | A key is found by luck | An iron door with two hooks |
@@ -92,4 +93,4 @@ Number Eight comes in 7.5 and 7.6 only, after a small example, with the numbers 
 | 7.4 | 7.5 | Two different lists shut the door. Do two equal lists open it? |
 | 7.5 | 7.6 | Where are the stairs of Number Eight in a block of size 7? |
 | 7.6 | 7.7 | Abroad a piece can be cut. Can two plates be one machine abroad and two at home? |
-| Workshop | Chapter 8 | We allow numbers that turn. How long is an arrow if its entries are such numbers? |
+| Workshop | Chapter 8 | How long is an arrow if its entries are numbers that turn, such as $i$? |
