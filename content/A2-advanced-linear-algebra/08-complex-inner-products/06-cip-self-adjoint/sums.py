@@ -105,6 +105,8 @@ if __name__ == '__main__':
                 x = tuple(power * a + b for a, b in zip(u, w, strict=True))
                 acc, power = acc + power * number(T, x), power * I
             assert acc * Z(Fraction(1, 4)) == dot(u, act(T, w))
+    # the partner gives the mirror image of the same number
+    assert all(number(star(T), v) == number(T, v).conj() for v in boxes)
     # the two parts
     assert star(REAL) == REAL and star(IMAGINARY) == IMAGINARY
     for j in range(2):

@@ -9,7 +9,7 @@ Oliver cược hẳn một cái bánh quy. Tấm biển nhặt được trong đ
 
 $$A=\begin{pmatrix}2&1-i\\1+i&3\end{pmatrix},$$
 
-và cậu bảo rằng cỗ máy có tấm biển như thế thì phải nhân những mũi tên nó ưa thích với một số có chữ $i$. Không thì chữ $i$ chạy đi đâu? Alice không nói gì. Cô đặt cái bánh của mình cạnh cái bánh của cậu rồi cầm lấy viên phấn.
+và cậu bảo rằng cỗ máy có tấm biển như thế thì phải nhân các vector riêng, tức những mũi tên chỉ được nhân thêm một hệ số, với một số có chữ $i$. Không thì chữ $i$ chạy đi đâu? Alice không nói gì. Cô đặt cái bánh của mình cạnh cái bánh của cậu rồi cầm lấy viên phấn.
 
 Cô tìm những số $\lambda$ sao cho $Av=\lambda v$ có nghiệm khác $0$. Muốn vậy, định thức của tấm biển có $2-\lambda$ và $3-\lambda$ trên đường chéo chính phải bằng $0$:
 
@@ -19,9 +19,9 @@ Mà $(1-i)(1+i)=1+1=2$, thế là chữ $i$ biến mất. Còn lại $\lambda^2-
 
 $$\overline{(i-1)}\,(1-i)+1\cdot2=(-1-i)(1-i)+2=-2+2=0.$$
 
-Vậy là ra hai số thực, lại được khuyến mãi thêm một góc vuông. Hai cái bánh đổi chủ. Nhưng đây là may mắn, hay tấm biển đã biết trước điều gì?
+Vậy là ra hai số thực, lại được khuyến mãi thêm một góc vuông. Cái bánh của Oliver đổi chủ. Nhưng đây là may mắn, hay tấm biển đã biết trước điều gì?
 
-![Hình 1. Hai mũi tên ưa thích của A. Một mũi tên đi ra y nguyên, mũi tên kia dài gấp bốn. Không kim nào bị quay.](figs/01-vi.svg)
+![Hình 1. Hai vector riêng của A. Một mũi tên đi ra y nguyên, mũi tên kia dài gấp bốn. Không kim nào bị quay. Mũi tên thứ hai được vẽ một nửa để mọi mặt số có cùng tỉ lệ.](figs/01-vi.svg)
 
 ## Một dòng thôi
 
@@ -33,7 +33,7 @@ Alice đặt cùng một mũi tên vào cả hai bên và đọc số $\langle v
 
 $$\overline{\langle v,Av\rangle}=\langle Av,v\rangle=\langle v,Av\rangle.$$
 
-Số nào là ảnh trong gương của chính nó thì là số thực. Với mọi mũi tên $v$, dù chứa bao nhiêu chữ $i$ đi nữa, cây thước vẫn chỉ một số thực giữa $v$ và $Av$. Nếu $v$ là một mũi tên ưa thích, $Av=\lambda v$, thì thước chỉ $\lambda\lVert v\rVert^2$. Số này thực, $\lVert v\rVert^2$ cũng thực và khác $0$, vậy $\lambda$ là số thực. Cả vụ cược nằm gọn trong đó.
+Số nào là ảnh trong gương của chính nó thì là số thực. Với mọi mũi tên $v$, dù chứa bao nhiêu chữ $i$ đi nữa, cây thước vẫn chỉ một số thực giữa $v$ và $Av$. Nếu $v$ là một vector riêng, $Av=\lambda v$, thì thước chỉ $\lambda\lVert v\rVert^2$. Số này thực, $\lVert v\rVert^2$ cũng thực và khác $0$, vậy $\lambda$ là số thực. Cả vụ cược nằm gọn trong đó.
 
 | Mũi tên $v$ | $\langle v,Av\rangle$ | $\lVert v\rVert^2$ | Số thứ nhất chia số thứ hai |
 |---|---|---|---|
@@ -45,22 +45,22 @@ Số nào là ảnh trong gương của chính nó thì là số thực. Với m
 
 Góc vuông cũng chỉ cần một dòng. Cho $Au=\lambda u$ và $Av=\mu v$ với $\lambda\ne\mu$. Đặt $A$ ở bên trái thì thước chỉ $\lambda\langle u,v\rangle$ (hệ số là số thực nên gương không làm gì được nó), đặt $A$ ở bên phải thì thước chỉ $\mu\langle u,v\rangle$. Hai lần đo cho cùng một số, nên $\langle u,v\rangle$ buộc phải bằng $0$.
 
-Còn vì sao cột cuối cùng cứ nằm trong khoảng từ $1$ đến $4$? Hãy lấy hai mũi tên ưa thích làm hai thanh đo $f_1$ và $f_2$ dài $1$. Nếu $v=af_1+bf_2$ thì thước chỉ $1\cdot|a|^2+4\cdot|b|^2$. Chia cho $|a|^2+|b|^2$, ta được một trung bình của $1$ và $4$, mà trung bình thì không bao giờ vượt ra ngoài hai đầu.
+Còn vì sao cột cuối cùng cứ nằm trong khoảng từ $1$ đến $4$? Hãy cắt hai vector riêng cho dài đúng $1$ và lấy chúng làm hai thanh đo $f_1$ và $f_2$. Nếu $v=af_1+bf_2$ thì thước chỉ $1\cdot|a|^2+4\cdot|b|^2$. Chia cho $|a|^2+|b|^2$, ta được một trung bình của $1$ và $4$, mà trung bình thì không bao giờ vượt ra ngoài hai đầu.
 
-![Hình 2. Các số ở cột cuối của bảng. Hai mũi tên ưa thích cho hai đầu mút.](figs/02-vi.svg)
+![Hình 2. Các số ở cột cuối của bảng. Hai vector riêng cho hai đầu mút.](figs/02-vi.svg)
 
 ::: {.verse}
 **Cái bánh quy**
 
-| Tớ đem bánh cược chữ i,
-| Tưởng rằng kết quả thế gì cũng ra.
-| Đem nhân với ảnh, thế là
-| Hai còn ở lại, i đà trốn đi.
+| Chữ i nằm giữa tấm này,
+| Tớ đem bánh cược: ra ngay chữ i.
+| Đem nhân với ảnh, còn chi?
+| Số hai ở lại, i đi mất rồi.
 |
-| Gặp i trên biển, nhớ ghi:
-| Lật qua đường chéo, rồi thì soi gương.
+| Lần sau, trước lúc cược chơi,
+| Lật qua đường chéo, rồi soi thử gương.
 | Nếu còn y hệt như thường,
-| Đừng mong kết quả vấn vương i nào.
+| Trị riêng đều thực, đừng vương vấn gì.
 :::
 
 ## Phải có chiếc gương
@@ -71,17 +71,33 @@ $$\begin{pmatrix}1&i\\i&1\end{pmatrix}.$$
 
 Nhưng nó đưa $(1,1)$ thành $(1+i)(1,1)$ và đưa $(1,-1)$ thành $(1-i)(1,-1)$. Chữ $i$ của cậu đây rồi! Chỉ lật thôi thì chưa đủ. Gấp tấm biển theo đường chéo chính, hai số chạm vào nhau phải là ảnh trong gương của nhau. Các số nằm ngay trên đường chéo thì chạm vào chính mình, nên chúng phải là số thực.
 
-![Hình 3. Các số ưa thích của hai tấm biển. Các số của A nằm trên đường thẳng các số thực, các số của tấm biển Oliver vẽ thì không.](figs/03-vi.svg)
+![Hình 3. Các trị riêng của hai tấm biển. Các số của A nằm trên đường thẳng các số thực, các số của tấm biển Oliver vẽ thì không.](figs/03-vi.svg)
 
 Cỗ máy có $A^*=A$ được gọi là **toán tử tự liên hợp**, và tấm biển của nó theo các thanh đo được gọi là **ma trận Hermite**. Nếu trên tấm biển chỉ có số thực thì chẳng có gì để soi gương, và đó là ma trận đối xứng như ở tập A1.
 
 ## Từ con số trở lại cỗ máy
 
-Nếu một cỗ máy là máy bạn của chính nó thì giữa $v$ và mũi tên đi ra, thước luôn chỉ số thực. Điều ngược lại có đúng không? Hãy lấy phép quay mặt phẳng một phần tư vòng. Mũi tên đi ra luôn vuông góc với mũi tên đi vào, nên thước luôn chỉ $0$, mà số $0$ thì thực quá rồi còn gì. Thế nhưng tấm biển của nó, có $0,-1$ nằm trên $1,0$, lại không đối xứng. Vậy câu trả lời là không, chừng nào ta chỉ có các mũi tên với số thực.
+Nếu một cỗ máy là máy bạn của chính nó thì giữa $v$ và mũi tên đi ra, thước luôn chỉ số thực. Điều ngược lại có đúng không? Hãy lấy phép quay mặt phẳng một phần tư vòng. Mũi tên đi ra luôn vuông góc với mũi tên đi vào, nên thước luôn chỉ $0$, mà số $0$ thì thực quá rồi còn gì. Thế nhưng tấm biển của nó,
 
-Trên bàn đo của ta thì có nhiều mũi tên hơn. Phép quay ấy đưa $(1,i)$ thành $(-i,1)$, và thước chỉ $-i-i=-2i$. Những mũi tên có chữ $i$ đã phát hiện ra. Và lần nào chúng cũng phát hiện ra: ở câu chuyện 8.2, bốn độ dài là đủ để tính $\langle u,v\rangle$. Cũng với bốn mũi tên $x=i^ku+w$ như thế, ta tính được $\langle u,Tw\rangle$ từ bốn số $\langle x,Tx\rangle$. Nếu mọi số này đều thực thì $T$ và $T^*$ cho cùng bốn số ấy. Khi đó chúng giống nhau ở mọi chỗ, tức là $T=T^*$.
+$$\begin{pmatrix}0&-1\\1&0\end{pmatrix},$$
 
-![Hình 4. Phép quay một phần tư vòng. Với các mũi tên thực, thước luôn chỉ 0. Với mũi tên (1, i), thước chỉ −2i.](figs/04-vi.svg)
+lại không đối xứng. Vậy câu trả lời là không, chừng nào ta chỉ có các mũi tên với số thực.
+
+Trên bàn đo của ta thì có nhiều mũi tên hơn. Phép quay ấy đưa $(1,i)$ thành $(-i,1)$, và thước chỉ $-i-i=-2i$. Vậy chỉ một mũi tên có chữ $i$ đã đủ để phát hiện ra cỗ máy này. Có phải lúc nào cũng có một mũi tên như thế không?
+
+Ở câu chuyện 8.2, hệ số $p$ lần lượt là $1,i,-1,-i$, và từ một tổng dài chỉ còn lại một số hạng. Ta làm đúng như vậy, lần này có thêm $T$ ở bên phải. Với hai mũi tên $u$, $w$ và với $x=pu+w$, cây thước cho
+
+$$\begin{aligned}p\,\langle x,Tx\rangle&=p\,\bigl(\langle u,Tu\rangle+\langle w,Tw\rangle\bigr)\\&\quad+p\,\bar p\,\langle u,Tw\rangle+p\,p\,\langle w,Tu\rangle.\end{aligned}$$
+
+Đây đúng là các hệ số trong bảng ở câu chuyện 8.2. Cộng theo bốn giá trị của $p$ thì được $0$, $4$ và $0$. Vậy bốn số $\langle x,Tx\rangle$ là đủ để tính $4\langle u,Tw\rangle$.
+
+Cũng với $x$ ấy thì máy bạn cho số nào? Nó đổi bên, rồi ta đổi chỗ hai bên cho nhau:
+
+$$\langle x,T^*x\rangle=\langle Tx,x\rangle=\overline{\langle x,Tx\rangle}.$$
+
+Nếu $\langle x,Tx\rangle$ là số thực với mọi $x$ thì soi gương không làm nó thay đổi. Khi đó $T^*$ và $T$ cho cùng bốn số, nên $\langle u,T^*w\rangle=\langle u,Tw\rangle$ với mọi $u$ và $w$. Điều này có nghĩa là $T^*=T$. Vậy câu trả lời là có, nếu các mũi tên được phép chứa chữ $i$, và hệ số $p=i$ cần đến điều đó.
+
+![Hình 4. Phép quay một phần tư vòng. Với các mũi tên thực, thước luôn chỉ 0. Với mũi tên (1, i), thước chỉ −2i. Ở bên trái, nét liền là mũi tên đi vào, nét đứt là mũi tên đi ra.](figs/04-vi.svg)
 
 ## Cuốn từ điển
 
@@ -95,17 +111,17 @@ Trên bàn đo của ta thì có nhiều mũi tên hơn. Phép quay ấy đưa $
 | độ lớn $1$, $\bar zz=1$ | unita, $T^*T=I$ |
 | $z=x+iy$ với $x,y$ thực | $T=A+iB$ với $A,B$ tự liên hợp |
 
-Dòng cuối đúng với mọi cỗ máy. Chỉ cần lấy $A=\frac12(T+T^*)$ và $B=\frac1{2i}(T-T^*)$, giống như khi tìm $x$ và $y$ từ $z$ và $\bar z$. Với tấm biển có $1+i,\ 2$ nằm trên $0,\ 2-i$ thì được
+Dòng cuối đúng với mọi cỗ máy. Chỉ cần lấy $A=\frac12(T+T^*)$ và $B=\frac1{2i}(T-T^*)$, giống như khi tìm $x$ và $y$ từ $z$ và $\bar z$. Chẳng hạn, một cỗ máy $T$ tách ra như sau:
 
 $$\begin{pmatrix}1+i&2\\0&2-i\end{pmatrix}=\begin{pmatrix}1&1\\1&2\end{pmatrix}+i\begin{pmatrix}1&-i\\i&-1\end{pmatrix}.$$
 
-Với các mũi tên $v$ dài $1$, số $\langle v,Tv\rangle$ có phần thực là $\langle v,Av\rangle$ và phần ảo là $\langle v,Bv\rangle$. Vì vậy nó nằm trong một khung chữ nhật mà các cạnh do trị riêng của $A$ và của $B$ quyết định.
+Với một mũi tên $v$ dài $1$, số $\langle v,Tv\rangle$ bằng $\langle v,Av\rangle+i\langle v,Bv\rangle$, và cả hai phần đều là số thực. Như ở Hình 2, mỗi phần là một trung bình của các trị riêng. Các trị riêng của $A$ này vào khoảng $0{,}38$ và $2{,}62$, của $B$ vào khoảng $-1{,}41$ và $1{,}41$. Vậy mọi số ấy đều nằm trong hình chữ nhật có các đầu mút này.
 
-![Hình 5. Các số mà cây thước chỉ giữa v và Tv, tính cho nhiều mũi tên v dài 1. Hai trị riêng của T được đánh dấu, còn khung chữ nhật là của A và B.](figs/05-vi.svg)
+![Hình 5. Mỗi chấm là số đo giữa v và Tv của một mũi tên v dài 1. Không chấm nào ra khỏi hình chữ nhật của A và B. Các trị riêng của T cũng được đánh dấu.](figs/05-vi.svg)
 
-Từ điển thì không phải là chứng minh, và cuốn này có chỗ thiếu. Trong một tích, các số đổi chỗ cho nhau được, các cỗ máy thì không. Chẳng hạn, các trị riêng của $T$ nói chung không phải là tổng của trị riêng của $A$ và trị riêng của $iB$.
+Cuốn từ điển không dịch được mọi thứ. Trong một tích, các số đổi chỗ cho nhau được, các cỗ máy thì không. Chẳng hạn, các trị riêng của $T$ nói chung không phải là tổng của trị riêng của $A$ và trị riêng của $iB$.
 
-Ở đâu có phép đo thì ở đó ta gặp những cỗ máy này. Trong cơ học lượng tử, lý thuyết về những vật nhỏ nhất, mỗi trạng thái được mô tả bằng một mũi tên dài $1$ với các số phức, và mỗi đại lượng đo được bằng một cỗ máy tự liên hợp $A$. Số $\langle v,Av\rangle$ là trung bình của rất nhiều lần đo. Điều này ta tạm tin, không chứng minh ở đây. Nhưng trung bình đo được thì phải là số thực, và bây giờ bạn có thể thấy điều đó ngay trên tấm biển.
+Vật lý cũng dùng những cỗ máy này. Trong cơ học lượng tử, lý thuyết về những vật nhỏ nhất, mỗi trạng thái được mô tả bằng một mũi tên $v$ dài $1$ với các số phức, còn mỗi đại lượng đo được thì ứng với một cỗ máy tự liên hợp $A$. Khi đó $\langle v,Av\rangle$ là trung bình của rất nhiều lần đo. Đây là một định luật vật lý, ta không chứng minh ở đây. Nhưng trung bình của các lần đo thì phải là số thực, và bây giờ bạn đã biết vì sao cỗ máy này luôn cho ra số thực.
 
 ## Con đường đã đi
 
@@ -118,13 +134,13 @@ Oliver không được ăn cái bánh nào, Alice ăn cả hai, còn bác thợ 
 
 | Gạch ngang dành cho số,
 | Dấu sao dành cho máy.
-| Gạch mà số y nguyên
-| Thì chẳng còn i đấy.
+| Số nào gạch chẳng đổi
+| Thì không còn i đấy.
 |
-| Sao mà máy y nguyên
-| Cũng thực thà như vậy.
-| Còn bao nhiêu máy khác
-| Tách đôi là sẽ thấy.
+| Máy nào sao chẳng đổi,
+| Trên biển cứ có i,
+| Trị riêng vẫn là thực,
+| Không vướng một chút gì.
 :::
 
 Chiều tối, đường ống phía trên bàn đo bắt đầu gõ: bốn tiếng, tiếng sau to hơn tiếng trước một chút, rồi lặp lại từ đầu. "Lúc nào cũng cái tiếng ồn ấy," bác thợ làm thước nói, "mà bác chưa bao giờ thấy trong nó có gì." Có thể tháo rời một tiếng ồn bằng những thanh đo biết quay không?
@@ -139,7 +155,7 @@ Chiều tối, đường ống phía trên bàn đo bắt đầu gõ: bốn ti�
 >
 > **Hai phần.** Mọi toán tử đều viết được thành $T=A+iB$ với đúng một cặp toán tử tự liên hợp, $A=\frac12(T+T^*)$ và $B=\frac1{2i}(T-T^*)$.
 
-Mũi tên ưa thích trong câu chuyện là vector riêng, còn số ưa thích là trị riêng. $a_{jk}$ là số ở hàng $j$, cột $k$. Chỉ có đúng một cặp như thế, vì từ $T=A+iB$ suy ra $T^*=A-iB$, và từ hai đẳng thức này ta tìm lại được $A$ và $B$. Toán tử có $T^*=-T$ được gọi là phản tự liên hợp. Nó bằng $i$ nhân với một toán tử tự liên hợp, nên các trị riêng của nó là số thực nhân với $i$.
+$a_{jk}$ là số ở hàng $j$, cột $k$. Chỉ có đúng một cặp như thế, vì từ $T=A+iB$ suy ra $T^*=A-iB$, và từ hai đẳng thức này ta tìm lại được $A$ và $B$. Toán tử có $T^*=-T$ được gọi là phản tự liên hợp. Nó bằng $i$ nhân với một toán tử tự liên hợp, nên các trị riêng của nó là số thực nhân với $i$.
 
 ## Sổ tay của Alice
 
@@ -153,7 +169,10 @@ Mũi tên ưa thích trong câu chuyện là vector riêng, còn số ưa thích
 
 ## Thử nghĩ xem
 
-1. Trong hai tấm biển sau, tấm nào là ma trận Hermite: $1,\ i$ nằm trên $-i,\ 0$; hay $i,\ 1$ nằm trên $1,\ i$?
+1. Trong hai tấm biển sau, tấm nào là ma trận Hermite?
+
+   $$\begin{pmatrix}1&i\\-i&0\end{pmatrix},\qquad\begin{pmatrix}i&1\\1&i\end{pmatrix}$$
+
 2. Tìm các trị riêng của tấm biển có hai hàng $(1,\ -2i)$ và $(2i,\ 1)$.
 3. Cho $A$ và $B$ tự liên hợp. Khi nào thì $AB$ cũng tự liên hợp?
 

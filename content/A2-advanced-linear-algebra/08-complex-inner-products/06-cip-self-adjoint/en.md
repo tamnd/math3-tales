@@ -9,7 +9,7 @@ Oliver bet a whole biscuit. The plate from the straw said
 
 $$A=\begin{pmatrix}2&1-i\\1+i&3\end{pmatrix},$$
 
-and he said that a machine with such a plate multiplies its favourite arrows by something with $i$. Where else should the $i$ go? Alice did not say anything. She put her own biscuit next to his and took the chalk.
+and he said that a machine with such a plate multiplies its eigenvectors, the arrows that only get a factor, by something with $i$. Where else should the $i$ go? Alice did not say anything. She put her own biscuit next to his and took the chalk.
 
 She was looking for the numbers $\lambda$ for which $Av=\lambda v$ has a solution other than $0$. For this the determinant of the plate with $2-\lambda$ and $3-\lambda$ on the main diagonal must be $0$:
 
@@ -19,9 +19,9 @@ Now $(1-i)(1+i)=1+1=2$, and the $i$ was gone. What was left, $\lambda^2-5\lambda
 
 $$\overline{(i-1)}\,(1-i)+1\cdot2=(-1-i)(1-i)+2=-2+2=0.$$
 
-So two real numbers came out, and a right angle as a bonus. The biscuits changed owner. But was it luck, or does the plate know something?
+So two real numbers came out, and a right angle as a bonus. Oliver's biscuit changed its owner. But was it luck, or does the plate know something?
 
-![Figure 1. The two favourite arrows of A. One comes out unchanged, the other four times as long. No hand has turned.](figs/01-en.svg)
+![Figure 1. The two eigenvectors of A. One comes out unchanged, the other four times as long. No hand has turned. Of the second arrow the half is drawn, so that all dials have the same scale.](figs/01-en.svg)
 
 ## One line
 
@@ -33,7 +33,7 @@ Alice put the same arrow on both sides and read off $\langle v,Av\rangle$. If th
 
 $$\overline{\langle v,Av\rangle}=\langle Av,v\rangle=\langle v,Av\rangle.$$
 
-A number that is its own mirror image is real. For every arrow $v$, with as many $i$ as you like, the ruler shows a real number between $v$ and $Av$. If $v$ is a favourite arrow with $Av=\lambda v$, it shows $\lambda\lVert v\rVert^2$. This is real, $\lVert v\rVert^2$ is real and not $0$, and so $\lambda$ is real. That was the whole bet.
+A number that is its own mirror image is real. For every arrow $v$, with as many $i$ as you like, the ruler shows a real number between $v$ and $Av$. If $v$ is an eigenvector with $Av=\lambda v$, it shows $\lambda\lVert v\rVert^2$. This is real, $\lVert v\rVert^2$ is real and not $0$, and so $\lambda$ is real. That was the whole bet.
 
 | Arrow $v$ | $\langle v,Av\rangle$ | $\lVert v\rVert^2$ | The first divided by the second |
 |---|---|---|---|
@@ -45,9 +45,9 @@ A number that is its own mirror image is real. For every arrow $v$, with as many
 
 The right angle needs one line as well. Let $Au=\lambda u$ and $Av=\mu v$ with $\lambda\ne\mu$. The ruler shows $\lambda\langle u,v\rangle$ if $A$ stands on the left (the factor is real, and the mirror does nothing to it), and it shows $\mu\langle u,v\rangle$ if $A$ stands on the right. It is the same number, so $\langle u,v\rangle$ must be $0$.
 
-And why does the last column stay between $1$ and $4$? Take the two favourite arrows as rods $f_1$ and $f_2$ of length $1$. If $v=af_1+bf_2$, the ruler shows $1\cdot|a|^2+4\cdot|b|^2$. Divided by $|a|^2+|b|^2$ this is a mean of $1$ and $4$, and a mean never leaves the space between.
+And why does the last column stay between $1$ and $4$? Cut the two eigenvectors to length $1$ and take them as rods $f_1$ and $f_2$. If $v=af_1+bf_2$, the ruler shows $1\cdot|a|^2+4\cdot|b|^2$. Divided by $|a|^2+|b|^2$ this is a mean of $1$ and $4$, and a mean never leaves the space between.
 
-![Figure 2. The numbers in the last column of the table. The favourite arrows give the two ends.](figs/02-en.svg)
+![Figure 2. The numbers in the last column of the table. The eigenvectors give the two ends.](figs/02-en.svg)
 
 ::: {.verse}
 **The Biscuit**
@@ -58,9 +58,9 @@ And why does the last column stay between $1$ and $4$? Take the two favourite ar
 | And two is left, that's all.
 |
 | So if you see a plate with i,
-| Then turn it, and compare.
-| If it looks back the way it was,
-| Expect no i from there.
+| Try this before you bet:
+| Turn over, mirror. Still the same?
+| Then real is all you get.
 :::
 
 ## The mirror must be there
@@ -71,17 +71,33 @@ $$\begin{pmatrix}1&i\\i&1\end{pmatrix}.$$
 
 But it sends $(1,1)$ to $(1+i)(1,1)$ and $(1,-1)$ to $(1-i)(1,-1)$. Here he had his $i$! Turning over alone does not help. Two numbers that meet when the plate is folded at its main diagonal must be mirror images of each other. The numbers on the diagonal itself meet themselves, so they must be real.
 
-![Figure 3. The favourite numbers of the two plates. Those of A lie on the line of the real numbers, those of Oliver's plate do not.](figs/03-en.svg)
+![Figure 3. The eigenvalues of the two plates. Those of A lie on the line of the real numbers, those of Oliver's plate do not.](figs/03-en.svg)
 
 A machine with $A^*=A$ is called **self-adjoint**, and its plate with respect to rods is called **Hermitian**. If there are only real numbers on the plate, there is nothing to mirror, and it is a symmetric plate as in A1.
 
 ## From the numbers back to the machine
 
-If a machine is its own partner, the ruler always shows real numbers between $v$ and the arrow that comes out. Does it also hold the other way round? Take the quarter turn of the plane. The arrow that comes out is always at a right angle to the one that went in, so the ruler always shows $0$, and this is as real as can be. But its plate, with $0,-1$ over $1,0$, is not symmetric. So the answer is no, as long as one only has arrows with real numbers.
+If a machine is its own partner, the ruler always shows real numbers between $v$ and the arrow that comes out. Does it also hold the other way round? Take the quarter turn of the plane. The arrow that comes out is always at a right angle to the one that went in, so the ruler always shows $0$, and this is as real as can be. But its plate
 
-On our bench there are more arrows. The quarter turn makes $(-i,1)$ of $(1,i)$, and the ruler shows $-i-i=-2i$. The arrows with $i$ in them have found it out. And they always do: in 8.2 four lengths were enough to calculate $\langle u,v\rangle$. With the same four arrows $x=i^ku+w$ one gets $\langle u,Tw\rangle$ from the four numbers $\langle x,Tx\rangle$. If all of these are real, $T$ and $T^*$ give the same four numbers. Then they agree everywhere, and $T=T^*$.
+$$\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
 
-![Figure 4. The quarter turn. For real arrows the ruler always shows 0. For the arrow (1, i) it shows −2i.](figs/04-en.svg)
+is not symmetric. So the answer is no, as long as one only has arrows with real numbers.
+
+On our bench there are more arrows. The quarter turn makes $(-i,1)$ of $(1,i)$, and the ruler shows $-i-i=-2i$. So one arrow with $i$ in it is enough to find this machine out. Is there always such an arrow?
+
+In 8.2 a factor $p$ went through $1,i,-1,-i$, and of a long sum only one term was left. We do the same with $T$ on the right side. For two arrows $u$ and $w$ and for $x=pu+w$ the ruler gives
+
+$$\begin{aligned}p\,\langle x,Tx\rangle&=p\,\bigl(\langle u,Tu\rangle+\langle w,Tw\rangle\bigr)\\&\quad+p\,\bar p\,\langle u,Tw\rangle+p\,p\,\langle w,Tu\rangle.\end{aligned}$$
+
+These are the factors of the table in 8.2, and over the four values of $p$ they add up to $0$, $4$ and $0$. So the four numbers $\langle x,Tx\rangle$ are enough to calculate $4\langle u,Tw\rangle$.
+
+What does the partner give for the same $x$? It changes sides, and then the two sides are exchanged:
+
+$$\langle x,T^*x\rangle=\langle Tx,x\rangle=\overline{\langle x,Tx\rangle}.$$
+
+If $\langle x,Tx\rangle$ is real for every $x$, the mirror changes nothing. Then $T^*$ and $T$ give the same four numbers, and so $\langle u,T^*w\rangle=\langle u,Tw\rangle$ for all $u$ and $w$. This means $T^*=T$. So the answer is yes if the arrows may have $i$ in them, and the factor $p=i$ needs this.
+
+![Figure 4. The quarter turn. For real arrows the ruler always shows 0. For the arrow (1, i) it shows −2i. On the left the whole lines go in, and the dashed ones come out.](figs/04-en.svg)
 
 ## A dictionary
 
@@ -95,17 +111,17 @@ By now Alice had a suspicion, and she wrote it down as a table.
 | size $1$, $\bar zz=1$ | unitary, $T^*T=I$ |
 | $z=x+iy$ with $x,y$ real | $T=A+iB$ with $A,B$ self-adjoint |
 
-The last line works for every machine. One takes $A=\frac12(T+T^*)$ and $B=\frac1{2i}(T-T^*)$, as one finds $x$ and $y$ from $z$ and $\bar z$. For the plate with $1+i,\ 2$ over $0,\ 2-i$ this gives
+The last line works for every machine. One takes $A=\frac12(T+T^*)$ and $B=\frac1{2i}(T-T^*)$, as one finds $x$ and $y$ from $z$ and $\bar z$. For example, one machine $T$ splits like this:
 
 $$\begin{pmatrix}1+i&2\\0&2-i\end{pmatrix}=\begin{pmatrix}1&1\\1&2\end{pmatrix}+i\begin{pmatrix}1&-i\\i&-1\end{pmatrix}.$$
 
-For arrows $v$ of length $1$ the number $\langle v,Tv\rangle$ has the real part $\langle v,Av\rangle$ and the imaginary part $\langle v,Bv\rangle$. So it lies in a box whose sides are given by the eigenvalues of $A$ and $B$.
+For an arrow $v$ of length $1$ the number $\langle v,Tv\rangle$ is $\langle v,Av\rangle+i\langle v,Bv\rangle$, and the two parts are real. As in Figure 2, each part is a mean of eigenvalues. The eigenvalues of this $A$ are about $0.38$ and $2.62$, and those of $B$ are about $-1.41$ and $1.41$. So all these numbers lie in the rectangle between these ends.
 
-![Figure 5. The numbers that the ruler shows between v and Tv, calculated for many arrows v of length 1. The two eigenvalues of T are marked, and the box belongs to A and B.](figs/05-en.svg)
+![Figure 5. Each dot is the number between v and Tv for one arrow v of length 1. No dot leaves the rectangle of A and B. The eigenvalues of T are marked too.](figs/05-en.svg)
 
-A dictionary is no proof, and it has gaps. Numbers may be exchanged in a product, machines may not. For instance the eigenvalues of $T$ are in general not sums of those of $A$ and $iB$.
+The dictionary does not translate everything. Numbers may be exchanged in a product, machines may not. For instance the eigenvalues of $T$ are in general not sums of those of $A$ and $iB$.
 
-You meet such machines wherever something is measured. In quantum mechanics, the theory of the smallest things, a state is described by an arrow of length $1$ with complex numbers, and each quantity that one can measure by a self-adjoint machine $A$. The number $\langle v,Av\rangle$ is the mean of many measurements. This we take on trust here. But that a measured mean must be a real number is something you can now see on the plate.
+Physics uses such machines. In quantum mechanics, the theory of the smallest things, an arrow $v$ of length $1$ with complex numbers describes a state, and a self-adjoint machine $A$ stands for each quantity that one can measure. Then $\langle v,Av\rangle$ is the mean of many measurements. This is a law of physics, and we do not prove it here. But a measured mean must be a real number, and now you know why this machine always gives one.
 
 ## The road so far
 
@@ -121,10 +137,10 @@ Oliver ate no biscuit, Alice ate two, and the ruler maker fixed the plate to a m
 | A bar that changes nothing says:
 | There is no i between.
 |
-| A star that changes nothing says
-| The very same to you.
-| And every other plate will split
-| In parts where this is true.
+| A star that changes nothing lets
+| The i stay on the plate,
+| But factors that come out of it
+| Are real at any rate.
 :::
 
 In the evening the pipes above the bench began to knock: four strokes, each a little louder than the last, and then again from the start. "Always the same noise," said the ruler maker, "and I have never seen what is in it." Can one take a noise apart, with rods that turn?
@@ -139,7 +155,7 @@ In the evening the pipes above the bench began to knock: four strokes, each a li
 >
 > **Two parts.** Every operator is $T=A+iB$ with exactly one pair of self-adjoint operators, $A=\frac12(T+T^*)$ and $B=\frac1{2i}(T-T^*)$.
 
-The favourite arrows of the story are the eigenvectors, and the favourite numbers the eigenvalues. $a_{jk}$ is the entry in row $j$ and column $k$. There is exactly one such pair, because $T=A+iB$ gives $T^*=A-iB$, and from these two one gets $A$ and $B$ back. An operator with $T^*=-T$ is called skew-adjoint. It is $i$ times a self-adjoint one, so its eigenvalues are real multiples of $i$.
+$a_{jk}$ is the entry in row $j$ and column $k$. There is exactly one such pair, because $T=A+iB$ gives $T^*=A-iB$, and from these two one gets $A$ and $B$ back. An operator with $T^*=-T$ is called skew-adjoint. It is $i$ times a self-adjoint one, so its eigenvalues are real multiples of $i$.
 
 ## Alice's notebook
 
@@ -153,7 +169,10 @@ The favourite arrows of the story are the eigenvectors, and the favourite number
 
 ## Think about it
 
-1. Which of these plates are Hermitian: $1,\ i$ over $-i,\ 0$; or $i,\ 1$ over $1,\ i$?
+1. Which of these plates are Hermitian?
+
+   $$\begin{pmatrix}1&i\\-i&0\end{pmatrix},\qquad\begin{pmatrix}i&1\\1&i\end{pmatrix}$$
+
 2. Find the eigenvalues of the plate with the rows $(1,\ -2i)$ and $(2i,\ 1)$.
 3. Let $A$ and $B$ be self-adjoint. When is $AB$ self-adjoint too?
 

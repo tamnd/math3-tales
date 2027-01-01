@@ -1,4 +1,5 @@
 """The pictures of A2 8.6: two eigenvectors, the numbers between 1 and 4, the eigenvalues of two plates, the quarter turn, and a machine in the box of its two parts."""
+from fractions import Fraction
 from math import cos, pi, sin, sqrt
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
@@ -7,11 +8,11 @@ from sums import HIGH, LOW, QUARTER, TESTED, A, T, Z, act, number, share
 TEXT = {
     'en': dict(
         goes='goes in', comes='comes out', t1='Two eigenvectors of A before and after the machine', mean='the ruler between v and Av, divided by the square of the length of v', t2='Every arrow gives a number between 1 and 4', a='plate A', o="Oliver's plate", real='real numbers', t3='The eigenvalues of two plates in the plane of the complex numbers', partA='sides from A', partB='sides from B', dots='one dot for each arrow v', eig='eigenvalue', only='real arrows', more='an arrow with i', shows='the ruler shows', t45='The quarter turn, asked with real arrows and with an arrow that has i in it',
-        t4='The numbers between v and Tv lie in a box that belongs to the two parts of T',
+        t4='The numbers between v and Tv lie in a rectangle that belongs to the two parts of T',
         road=[('A lost biscuit', 'eigenvalues 1 and 4'), ('One line', 'its own mirror image'), ('The mirror', 'turned over is too little'), ('From the numbers', 'the way back needs i'), ('A dictionary', 'machines like numbers')], t5='The steps of the tale'),
     'vi': dict(
         goes='đi vào', comes='đi ra', t1='Hai vector riêng của A trước và sau khi qua máy', mean='số thước chỉ giữa v và Av, chia cho bình phương độ dài của v', t2='Mũi tên nào cũng cho một số từ 1 đến 4', a='tấm biển A', o='tấm biển của Oliver', real='số thực', t3='Các trị riêng của hai tấm biển trên mặt phẳng số phức', partA='hai cạnh của A', partB='hai cạnh của B', dots='một chấm: một mũi tên v', eig='trị riêng', only='mũi tên với số thực', more='mũi tên có số i', shows='cây thước chỉ', t45='Phép quay một phần tư vòng, hỏi bằng mũi tên thực và bằng mũi tên có số i',
-        t4='Các số giữa v và Tv nằm trong khung chữ nhật của hai phần của T',
+        t4='Các số giữa v và Tv nằm trong hình chữ nhật của hai phần của T',
         road=[('Cái bánh thua cược', 'trị riêng 1 và 4'), ('Một dòng thôi', 'ảnh gương của chính nó'), ('Phải có gương', 'chỉ lật thì chưa đủ'), ('Đi ngược trở lại', 'phải có số i'), ('Cuốn từ điển', 'máy giống như số')], t5='Các bước của câu chuyện'),
 }
 
@@ -50,18 +51,18 @@ def says(z):
 
 def draw(lang, t, num):
     # 1: two eigenvectors
-    s = Sheet(700, 326)
-    s.text(150, 22, t['goes'], bold=True)
-    s.text(550, 22, t['comes'], bold=True)
+    s = Sheet(700, 342)
+    s.text(129, 22, t['goes'], bold=True)
+    s.text(571, 22, t['comes'], bold=True)
     for k, (v, colour) in enumerate(((LOW, BLUE), (HIGH, ORANGE))):
-        y, unit = 34 + k * 146, (30, 5)[k]
+        y, size = 34 + k * 156, (1, Fraction(1, 2))[k]
         out = act(A, v)
-        for x, w in ((40, v), (440, out)):
-            box(s, x, y, w, 42, unit, colour)
-            s.text(x + 105, y + 132, f'({says(w[0])}, {says(w[1])})')
-        s.matrix(302, y + 26, [[says(z) for z in row] for row in A], 48, 32, lambda i, j: (GREY, .16))
-        s.arrow(264, y + 56, 292, y + 56, INK, 2)
-        s.arrow(406, y + 56, 432, y + 56, INK, 2)
+        for x, w in ((16, v), (458, out)):
+            box(s, x, y, [z * Z(size) for z in w], 46, 11, colour)
+            s.text(x + 113, y + 142, ('½ · ' if k else '') + f'({says(w[0])}, {says(w[1])})')
+        s.matrix(298, y + 30, [[says(z) for z in row] for row in A], 48, 32, lambda i, j: (GREY, .16))
+        s.arrow(250, y + 60, 286, y + 60, INK, 2)
+        s.arrow(414, y + 60, 450, y + 60, INK, 2)
     s.save('01', lang, t['t1'])
 
     # 2: the numbers between 1 and 4
