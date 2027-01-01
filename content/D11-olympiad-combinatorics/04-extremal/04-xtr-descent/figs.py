@@ -4,19 +4,19 @@ from sums import packets, partner, stair
 
 TEXT = {
     'en': dict(big='30 × 30', small='8 × 8', cloth='964 squares of cloth', four='4 hammocks with 4 patches: 4 · 241 = 964', hammock='30 × 8', patch='1 × 1',
-               neg='not negative', less='smaller than 8', keep='the 8 and the 4 stay', turn='the pieces change places', whole='whole numbers', halves='fractions', ends='the stair ends', never='there is always one more',
-               road=[('Keep two numbers', 'the 8 and the 4'), ('Find the partner', 'from 30 one gets 2'), ('Check three things', 'whole, not negative, smaller'), ('Go down to 0', 'there one sees the square')],
+               **{'and': 'and'}, neg='not negative', less='smaller than 8', keep='the 8 and the 4 stay', turn='the pieces change places', whole='whole numbers', halves='fractions', ends='the stair ends', never='there is always one more',
+               road=[('Keep two numbers', 'the 8 and the 4'), ('Find the partner', '4 · 8 − 30 = 2'), ('Check three things', 'whole, not negative, smaller'), ('Go down to 0', 'there you see the square')],
                titles=['Two squares of cloth, and beside them four strips of 30 by 8, each with a small patch', 'A strip 32 hands long, cut into 30 and 2, and below it the same strip turned round',
                        'A stair with three steps, for the pairs 30 and 8, 8 and 2, 2 and 0', 'A line of whole numbers from -3 to 31. The part from 0 to 7 is marked, and the partner 2 lies in it',
                        'On the left bars of the heights 30, 8, 2 and 0. On the right each bar has half the height of the one before',
                        'Four boxes: keep two numbers, find the partner, check three things, go down to 0']),
     'vi': dict(big='30 × 30', small='8 × 8', cloth='964 ô vải', four='4 chiếc võng với 4 miếng vá: 4 · 241 = 964', hammock='30 × 8', patch='1 × 1',
-               neg='không âm', less='nhỏ hơn 8', keep='giữ nguyên 8 và 4', turn='hai đoạn đổi chỗ', whole='số nguyên', halves='phân số', ends='cầu thang dừng', never='luôn còn một bậc nữa',
-               road=[('Giữ lại hai số', 'số 8 và số 4'), ('Tìm bạn cặp', 'từ 30 ra 2'), ('Kiểm tra ba điều', 'nguyên, không âm, nhỏ hơn'), ('Xuống đến 0', 'ở đó thấy số chính phương')],
+               **{'and': 'và'}, neg='không âm', less='nhỏ hơn 8', keep='giữ nguyên 8 và 4', turn='hai đoạn đổi chỗ', whole='số nguyên', halves='phân số', ends='cầu thang dừng', never='luôn còn một bậc nữa',
+               road=[('Giữ lại hai số', 'số 8 và số 4'), ('Tìm số kết đôi', '4 · 8 − 30 = 2'), ('Kiểm tra ba điều', 'nguyên, không âm, nhỏ hơn'), ('Xuống đến 0', 'ở đó thấy số chính phương')],
                titles=['Hai hình vuông bằng vải, bên cạnh là bốn dải 30 nhân 8, mỗi dải kèm một miếng vá nhỏ', 'Một dải vải dài 32 gang cắt thành 30 và 2, phía dưới là chính dải ấy quay ngược lại',
-                       'Cầu thang ba bậc, cho các cặp 30 và 8, 8 và 2, 2 và 0', 'Trục số nguyên từ -3 đến 31. Đoạn từ 0 đến 7 được tô màu, và bạn cặp 2 nằm trong đó',
+                       'Cầu thang ba bậc, cho các cặp 30 và 8, 8 và 2, 2 và 0', 'Trục số nguyên từ -3 đến 31. Đoạn từ 0 đến 7 được tô màu, và số kết đôi 2 nằm trong đó',
                        'Bên trái là các cột cao 30, 8, 2 và 0. Bên phải mỗi cột cao bằng nửa cột trước',
-                       'Bốn chiếc hộp: giữ lại hai số, tìm bạn cặp, kiểm tra ba điều, xuống đến 0']),
+                       'Bốn chiếc hộp: giữ lại hai số, tìm số kết đôi, kiểm tra ba điều, xuống đến 0']),
 }
 
 
@@ -66,8 +66,8 @@ def down(t, num):
     for k, (a, b) in enumerate(zip(row, row[1:], strict=False)):
         x, y = 24 + 218 * k, 62 + 76 * k
         s.rect(x, y, 216, 312 - y, (PALE, SAND, '#d3dfcf')[k], INK, 1.5)
-        s.text(x + 108, y + 32, f'{a}  |  {b}', at='middle', bold=True, size=21)
-        s.text(x + 108, y + 62, f'{a * a + b * b} : {a * b + 1} = {packets(a, b)}', at='middle', size=17)
+        s.text(x + 108, y + 32, f"{a} {t['and']} {b}", at='middle', bold=True, size=21)
+        s.text(x + 108, y + 62, f'{a * a + b * b} = {packets(a, b)} · {a * b + 1}', at='middle', size=17)
         if k:
             old = row[k - 1]
             s.path(f'M {x - 50} {y - 88} C {x + 30} {y - 90}, {x + 50} {y - 60}, {x + 50} {y - 22}', 'none', ORANGE, 3)
