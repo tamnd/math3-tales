@@ -1,221 +1,180 @@
 ---
 title: Dividing a Recipe
+form: 2
+quote: "Whoever takes a card apart must put the pieces back in the right order. There is no right order. Put them back."
+by: "Notice inside the drawer"
 ---
 
-::: riddle
-| Wherever you start, I leave you with nought,
-| and nothing that's shorter can do it.
-| If others can too, then divide them by me:
-| there won't be a crumb when you're through it.
+The drawer of the drawing office was eleven metres long, and the office was seven. Whoever wanted one of the last cards had to go out through the door, across the corridor and into the boiler room, where the end of the drawer stuck out of the wall. The stoker dried his socks on it.
 
-*Chapter 5. The Shortest Way to Silence*
+At the other end sat the draughtswoman of the Dark Works. She had a pencil behind each ear and a third one in her hand, and she drew plans of machines that nobody was allowed to open.
+
+Alice asked her in a low voice, as one does down there. In Chapter 4 she had seen that a machine can have rooms, and what is in a room stays in it. But she had no plan, only dials and a button. She could set a number on each dial, and this was her push. One press of the button was one beat, and then the dials showed new numbers. Could one find the rooms in this way?
+
+"Yes," said the draughtswoman, "but you must first learn to cut a recipe."
+
+A recipe says what to do with the beats of a machine. Take 3 times the push, 2 times what the dials show after one beat, and once what they show after two beats, and add it all up. On a card this is $3+2x+x^2$. The power of $x$ counts the beats.
+
+![Figure 1. A card and the recipe on it. Each power of x stands for a number of beats, and the number in front says how much of it one takes.](figs/01-en.svg)
+
+The handbook calls such a recipe a **polynomial** in $x$. The numbers in front are its **coefficients**, and they come from a field: from numbers that one can add, subtract, multiply and divide (but not by 0), such as the fractions, or the hours of a clock with five hours from Chapter 1. The highest power that is really there gives the **degree**, and its coefficient is the leading coefficient. The card above has degree 2.
+
+## A card that says nothing
+
+Oliver had been asked to tidy up. He began with the cards for the clock with two hours. This clock knows only 0 and 1, and on it $1+1$ is 0. One card said $x^2+x$. He tried hour 0 and got $0+0=0$. He tried hour 1 and got $1+1=0$.
+
+"This card says 0 whatever you ask it," said Oliver, and he threw it into the wastepaper basket. It landed on Euclid, the cat, who lived there.
+
+The draughtswoman took the card out again and brushed the hair off. Oliver had asked it both hours, she said, but in this office other things than hours would soon go into the place of $x$.
+
+So a recipe is the list of its coefficients. Two recipes are equal if and only if their lists are equal. The card $x^2+x$ has the list $0,1,1$, and the recipe 0 has only zeros. They give the same value at both hours of this clock, and they are still two cards.
+
+![Figure 2. Two cards for the clock with two hours. They give the same values at both hours, and their lists of coefficients are different.](figs/02-en.svg)
+
+## Seventeen by five
+
+Two cards lay on the table, $x^3-1$ and $x^2-1$. Cards that share a piece were to stand behind the same tab. A piece is a **factor** of degree 1 or more: $x+1$ is a piece of $x^2-1$, because $x^2-1=(x+1)(x-1)$. Oliver held the two cards against the lamp, one behind the other, and saw mainly the lamp.
+
+"How do you divide 17 by 5?" asked Professor Abel. He had been sharpening the same pencil since breakfast.
+
+You take 5 away three times, and 2 is left. Then you stop, because 2 is smaller than 5. With recipes "smaller" means "of smaller degree", and everything else stays as it was. We take $x$ times $x^2-1$ away, so that the highest power goes:
+
+$$(x^3-1)-x\,(x^2-1)=x^3-1-x^3+x=x-1$$
+
+The degree of $x-1$ is 1, and the degree of $x^2-1$ is 2. So we stop.
+
+| We divide | by | It goes in | and leaves |
+| --- | --- | --- | --- |
+| $17$ | $5$ | $3$ times | $2$ |
+| $x^3-1$ | $x^2-1$ | $x$ times | $x-1$ |
+| $x^2-1$ | $x-1$ | $x+1$ times | $0$ |
+
+![Figure 3. The first division, one column for each power. The highest power goes, and what is left has a smaller degree than the divisor.](figs/03-en.svg)
+
+If the divisor begins with $2x^2$, one must divide by 2, and in a field one can. No other number is ever divided by. So this works over each field, and it always ends, because each step makes the degree smaller.
+
+Could Oliver get another result with the same two cards? Suppose $a=qb+r$ and also $a=q'b+r'$. Then $(q-q')\,b=r'-r$. In a product the degrees add up, because in a field the two leading coefficients never give 0. So if $q$ and $q'$ were different, the left side would have at least the degree of $b$. The right side has a smaller one. So $q=q'$, and then $r=r'$.
+
+## What both cards share
+
+Look at the first division from the side of a piece. If a piece is in $x^3-1$ and in $x^2-1$, it is also in $x-1$, because $x-1$ is made of these two. And if a piece is in $x^2-1$ and in $x-1$, it is in $x^3-1=x\,(x^2-1)+(x-1)$. So the pair at the top and the pair below it share exactly the same pieces, and the pair below is smaller.
+
+The second division leaves 0. Every recipe is a factor of 0, because 0 times it is 0. So the pair of $x-1$ and 0 shares just the pieces of $x-1$, and the largest piece that both cards share is $x-1$. This is their **greatest common divisor**: the common factor of the highest degree, with leading coefficient 1. (If the last card before the 0 were $2x-2$, one would divide it by 2.)
+
+"This is Euclid's method," said the professor. The cat raised its head and lowered it again.
+
+![Figure 4. Three pairs with the same common pieces. The remainder of each division goes into the next pair, until 0 is left.](figs/04-en.svg)
+
+::: {.verse}
+**Seventeen and Five**
+
+| Three fives go into seventeen,
+| And two are over. Why?
+| No five will fit in two, so stop
+| And put the scissors by.
+|
+| A recipe is cut like this:
+| Strike out its highest power,
+| And stop when what is left is short.
+| It doesn't take an hour.
 :::
 
-::: sofar
-**The story so far.** The fire doors are closed, and behind one of them four dials of Number Eight go quiet after three beats. The other four never do. Now the Works close for ten nights. Alice has the stethoscope, Oliver owes everybody the washing-up, and nobody knows what the machine is for.
+The first division also gives a line that Alice wanted to rub out, because it was only on the way:
+
+$$x-1=1\cdot(x^3-1)+(-x)\cdot(x^2-1)$$
+
+"Leave it," said the draughtswoman, and she copied it onto her cuff. The common divisor is a mixture of the two cards. If two cards share no piece, the last card before the 0 is a number. Divided by itself it is 1, and so the number 1 is such a mixture. In 5.5 she will use this to cut a machine.
+
+## One number in place of a division
+
+To divide by $x-2$, one hardly has to divide. Take $x^3-1$ again:
+
+$$x^3-1=(x^2+2x+4)(x-2)+7$$
+
+Now put 2 in the place of $x$. The bracket $x-2$ is 0, so the whole product is 0, and only 7 is left. And $2^3-1$ is 7. In the same way the remainder by $x-c$ is always the value at $c$. So $x-c$ is a factor if and only if the value at $c$ is 0, and then $c$ is called a **root**. At 1 the value is $1-1=0$, and there is our piece $x-1$ again.
+
+![Figure 5. The curve of x³ − 1. The height at 2 is the remainder by x − 2, and at 1 the curve meets the axis.](figs/05-en.svg)
+
+## A card in red pencil
+
+The next card said $x^2+1$. Oliver wanted to cut it over the fractions. A recipe of degree 2 can only fall into two factors of degree 1, and each of these brings a root: $ax+b$ is 0 at $-b/a$. But the square of a fraction is not negative, so $c^2+1$ is at least 1 and never 0. There is no root and no cut. A recipe of degree 1 or more that is not a product of two recipes of smaller degree is called **irreducible**. "CANNOT BE CUT," wrote Oliver on the card, in red.
+
+Then Alice carried it to the shelf for the clock with five hours.
+
+| Hour $c$ | $0$ | $1$ | $2$ | $3$ | $4$ |
+| --- | --- | --- | --- | --- | --- |
+| $c^2$ | $0$ | $1$ | $4$ | $4$ | $1$ |
+| $c^2+1$ | $1$ | $2$ | $0$ | $0$ | $2$ |
+
+![Figure 6. The clock with five hours. Outside each hour stands the value of x² + 1 there, and at two hours it is 0.](figs/06-en.svg)
+
+The hours 2 and 3 are roots. So $x-2$ and $x-3$ are factors, and on this clock they are the same as $x+3$ and $x+2$. The test: $(x+2)(x+3)=x^2+5x+6$, and here 5 is 0 and 6 is 1. The card came apart in Alice's hands. Oliver took the red pencil and wrote "OVER THERE" below his words, with an arrow to the fractions.
+
+So "irreducible" says something about a recipe and a field together. The card $x^4-1$ shows it too. Over the fractions it has three pieces. On the clock with five hours it has four, because the piece $x^2+1$ falls into two. (There $x+1$ is also $x-4$.)
+
+![Figure 7. The recipe x⁴ − 1 cut as far as it goes, over the fractions and on the clock with five hours.](figs/07-en.svg)
+
+One warning goes with this. That a card without a root cannot be cut is true for the degrees 2 and 3, because there each cut has a factor of degree 1. The card $x^4+2x^2+1$ has no root over the fractions, and it is $(x^2+1)(x^2+1)$.
+
+This is how the drawer is ordered. Each recipe of degree 1 or more is a number times irreducible pieces with leading coefficient 1. Whoever does the cutting finds the same pieces, and only the order can differ. We take this on trust. The proof is in the handbook, section 5.1, and it needs the line on the cuff.
+
+## The road so far
+
+![Figure 8. From the list on a card to its last pieces.](figs/08-en.svg)
+
+Recipes can be divided like numbers, because each step takes the highest power away. From this come the common piece, the short way through the roots and the last pieces of a card.
+
+::: {.verse}
+**In Red**
+
+| "It can't be cut," he wrote in red,
+| And hung it by the five-hour clock.
+| "Two twos and one are nought," it said.
+| The card fell open at the knock.
+|
+| So when you write "It can't be split",
+| Then write the field beside it too.
+| The five-hour clock has opened it
+| At hour three and hour two.
 :::
 
-On the shortest day everybody went up.
-
-The lift went four times. Gilmirk went with a suitcase that rattled, Gerdisk went with his notebook, and Forsolk went last but one, because he had counted the others in. Isolka had taken the cracked gauge off the wall and hung it beside Number Eight. "So that she isn't alone," she said. She did not say which of the two she meant. Gessolk put a pot on the stove and a slip of paper against it. *Stir it. Do not let it boil.* Then she had to bend down for the door of the lift, because of the hat.
-
-After that one could hear the water.
-
-"Ten nights," said Dunmirra. She was staying. Somebody had to hold the brake, and she had never liked it upstairs. "Until the shift comes back you may turn the machine by hand, if I am there. But not today. Today there is work." And she gave Alice a card.
-
-It had come down in the last lift. It was from the baker of Red Roof Village, and there was flour on it.
-
-*Cake for the Works. A cube, as large as the tin. One little cube is missing at the corner, because I have to try it. With it a sheet of marzipan, as long and as wide as the tin and one thumb thick. A little cube is missing there too. Both to be cut into fingers, one thumb thick, all of one length and nothing left over. They come in half an hour. Cut them warm, or not at all.*
-
-"The boxes for the fingers are my job," said Dunmirra. She had a pile of sheet tin beside her and a pair of shears. "I need half an hour for them. So I must know now how long a finger is. As long as possible, please. Short boxes are a waste of lids."
-
-"How large is the tin?" asked Oliver.
-
-"He takes the one that is clean."
-
-## Four sizes
-
-On the back of the card the baker had written it down once more, for people who are in a hurry. The edge of the tin was called *x*.
-
-$$\text{cake}=x^3-1,\qquad\text{marzipan}=x^2-1$$
-
-"Those are recipes," said Oliver. "Jar *x* three times... no. One spoon from the jar *x*³, and one spoon of ones is taken away." He knew them from the store of Forsolk.
-
-"But this time *x* is something," said Alice. "It's a tin."
-
-![Figure 1. The cake and the sheet of marzipan, here for a tin of four thumbs. Each has lost one little cube.](figs/1-cake.svg)
-
-"Then we try it," said Oliver. "Let's say four thumbs. The cake is sixty-four little cubes less one, sixty-three. The sheet is sixteen less one, fifteen. If a finger is three thumbs long, I get twenty-one fingers of cake and five of marzipan. Nothing left over. And there's nothing longer that goes into both." He turned to Dunmirra. "Three thumbs."
-
-Dunmirra put the shears to the tin.
-
-"And if five is clean?" asked Alice.
-
-Oliver counted. A hundred and twenty-four and twenty-four. Three did not go into a hundred and twenty-four. "Four," he said. "Then it has to be four thumbs. Wait." Dunmirra took the shears away again. "With seven it's three hundred and forty-two and forty-eight. Six! It's always one less than the tin. One less! Make them one thumb shorter than the tin, whatever comes."
-
-"Do you know that?" asked Dunmirra. "Or have you seen it three times?"
-
-"Three times is a lot," said Oliver.
-
-Alice had turned the card over once more. At the very bottom, across the corner, there was something else. "He's sending gingerbread too," she said. "A sheet as large as the tin, with one little cube *on top*, for the cat. And a bar that's one thumb longer than the tin. The same business, all fingers of one length." She wrote it on the floor: *x*² + 1 and *x* + 1.
-
-"Three thumbs, ten and four. Goes with two," said Oliver. He was fast now. "Five thumbs, twenty-six and six. Two. Seven thumbs, fifty and eight. Two! It's always two."
-
-Dunmirra cut a box of two thumbs. She was quick with tin. It lay there with its lid, and it was a good box.
-
-"And four?" asked Alice.
-
-"Seventeen and five," said Oliver, and then for a while he said nothing. Into seventeen and five goes only one.
-
-"Three times," said Dunmirra. She used the box for her matches.
-
-## Without the tin
-
-"I always asked how large it is," said Oliver. "And each time I got an answer for one tin."
-
-"Then don't ask," said Alice. "Divide the *recipes*. You can do it with numbers when you don't know what they count. How often does the sheet go into the cake?"
-
-"The sheet? Into the cake?" He looked at the two drawings. "Well, one on top of the other. The tin is *x* high and the sheet is one thumb. So *x* times."
-
-"And what's left?"
-
-That was harder. They took sugar cubes from the kitchen of Gessolk, sixty-three and a few times fifteen. Four sheets on top of each other made a tower with a slit in it, because at one corner a little cube was missing in each sheet. In the cake only the topmost of these was missing. So the slit was the rest. It was as deep as the tower less one.
-
-$$x^3-1=x\cdot(x^2-1)+(x-1)$$
-
-"The rest is *x* less one," said Alice.
-
-![Figure 2. The cake is a pile of sheets and one finger more. The finger fits in the slit at the corner, and it is one thumb shorter than the tin.](figs/2-divide.svg)
-
-"One less than the tin!" said Oliver. "There it is! But who says that the rest is the answer?"
-
-Euclid had sat down between the sugar tower and the matchbox. He looked from the one to the other.
-
-"Whatever goes into both of them," said Alice slowly, "goes into the cake, and it goes into *x* sheets. So it goes into what's left. It can't help it. No finger can be longer than the rest."
-
-"But perhaps shorter. Now the rest has to go into the sheet." Oliver had already begun. "*x* less one into *x*² less one. *x* times makes *x*² less *x*. Then *x* less one is left. So once more. *x* plus one times, and nothing left over!" He looked up. "And if it goes into the sheet, then it goes into all the sheets, and into itself, and that together's the cake. We never asked about the tin at all."
-
-$$x^2-1=(x+1)(x-1)$$
-
-"One less than the tin," said Alice to Dunmirra. "Now we know it."
-
-And the gingerbread? You can do this one before Oliver does. Divide *x*² + 1 by *x* + 1. Put the bar in as often as you can, first *x* times, and then look at what is there. What is left at the end, and why did Oliver see a two each time?
-
-::: {.play #recipe-division}
-![](figs/play-still.svg)
-
-**How often does it go in?** Take away a piece of the divisor again and again, until the rest is shorter than the divisor. A piece that is chosen badly makes the rest longer. In the third job you look for the largest common part of two recipes. On paper: write the jars side by side as columns, and always get rid of the highest one first.
-:::
-
-"*x* times," said Oliver. "That gives *x*² plus *x*. Now I've got an *x* too many, so I take one bar out again. Then two is left." He frowned. "Is that already a rest? With a tin of one thumb, two is as large as the bar."
-
-"You're asking about the tin again," said Alice. "A recipe isn't large or small. It's *long* or *short*. What counts is the highest jar. In the bar that's the jar *x*. In the two there's only the jar 1. It's shorter, so we stop."
-
-"So whatever goes into the gingerbread and into the bar goes into two," said Oliver. "Into a two! That's no recipe with *x* in it at all. They have nothing in common but a plain number." He hit his forehead. "And I took odd tins. For an odd tin both are even, that's all. It was never about gingerbread."
-
-He looked at the box with the matches. "It was a coincidence," he said, "and it had a lid."
-
-## The tin of six
-
-The bell rang, and the lift came down. It smelled of butter and oranges as far as the pump.
-
-The clean tin had been the one of six thumbs. Nobody had thought of six. Dunmirra had fifty strips of tin ready, all but the last bend. Now she laid them against the edge of the tin, took off one thumb and bent. That made five. She tightened a wire in a frame, and Alice and Oliver pushed.
-
-First they cut one thumb off the side. The large part was five thumbs wide and gave thirty-six fingers. Then they cut one thumb off the slice, and that gave six. And the strip that was left over at the end had lost its little cube to the baker. It was a finger already.
-
-"Thirty-six, six and one," said Alice. "*x*², *x* and one." She wrote it on her sleeve, as she had no paper: *x*² + *x* + 1. She liked how it looked. It was like a stair for somebody small.
-
-![Figure 3. Forty-three fingers of cake in three lots, and seven of marzipan. The calendar over the table hangs there as always.](figs/3-table.svg)
-
-Forty-three fingers of cake and seven of marzipan. Not a crumb was left over, or in any case not one that had anything to do with the sum. Euclid saw to the others.
-
-"The largest common part," said the professor. The professor had a finger of cake in one hand and a finger of marzipan in the other and held them side by side. They were of one length. "It is a strange thing with it. One looks for the largest that goes into both. And one finds it by taking some of the one away from some of the other. One cake, less *x* sheets. No one had to look for divisors."
-
-"My father could do that with ropes," said Dunmirra. She was eating slowly, as one eats something for which one has made the box.
-
-They sat under the calendar. It showed November.
+The draughtswoman pushed the drawer shut, and in the boiler room something fell down softly. Then she put a small machine with two dials on the table and laid a card with an $x$ in front of it. Until now, only numbers had gone into the place of $x$. What happens if the machine goes in?
 
 ## The mathematical secret
 
-A recipe with the jars $1,x,x^2,\dots$ is a **polynomial**. The number of its highest jar is its **degree**. Polynomials can be divided like whole numbers, with a rest. Whatever $a$ and $b$ are, as long as $b$ is not nought, there is exactly one pair $q$, $r$ with
+> **Division with a remainder.** Let $F$ be a field, and let $a$ and $b$ be polynomials over $F$ with $b\neq0$. There is exactly one pair $q$, $r$ with $a=qb+r$, where $r=0$ or $\deg r<\deg b$.
+>
+> **Roots.** The remainder of $a$ by $x-c$ is $a(c)$. So $x-c$ divides $a$ if and only if $a(c)=0$.
+>
+> **Common divisor.** If $a$ and $b$ are not both 0, repeated division gives their greatest common divisor $d$, if one divides the last remainder that is not 0 by its leading coefficient. There are polynomials $s$ and $t$ with $d=sa+tb$. If $d=1$, the two are called coprime.
+>
+> **Irreducible factors.** Over a field each polynomial of degree at least 1 is a number times irreducible factors with leading coefficient 1. The list of the factors is unique up to the order.
 
-$$a=qb+r,\qquad\deg r<\deg b$$
+The sign $\deg r$ means the degree of $r$. To divide $a$ means to be a factor of $a$: nothing is left over. The number 0 as a recipe has no degree, and so the box names it apart.
 
-With numbers the rest must be *smaller*. Here it must be *shorter*. One divides only by the leading number of $b$, so this works over every field.
+## Alice's notebook
 
-Put the rest in the place of the larger one and divide again. In this way Euclid's algorithm finds the **greatest common divisor** $g$. The degrees fall with each step, so it comes to an end. It is fixed only up to a number as a factor, and one takes the one whose leading number is 1. If one goes back through the lines, one gets the sentence of Bézout: there are $s$ and $t$ with
+| Idea | Picture to remember | What it is for |
+| --- | --- | --- |
+| Polynomial | A card with a list, not its values | Put other things than numbers in |
+| Remainder | 2 left from 17, $x-1$ left from $x^3-1$ | Make a question smaller |
+| Root | A curve that meets the axis | Find a factor without a division |
+| Greatest common divisor | Pairs that become smaller | Find what two recipes share |
+| Mixture $sa+tb$ | The line on the cuff | Cut a machine in 5.5 |
+| Irreducible | A card in red, with the field on it | Know where a recipe ends |
 
-$$sa+tb=g$$
+## Think about it
 
-For the cake it is one line: $1\cdot(x^3-1)-x\cdot(x^2-1)=x-1$. If $g=1$, the two are called **coprime**. The gingerbread and the bar are, although their *values* are often both even.
+1. Divide $x^5-3x^3+x+2$ by $x^2-1$.
+2. Is $x^3+x+1$ irreducible on the clock with two hours?
+3. On the clock with two hours, $x^2+1$ is a product of two factors of degree 1. Which ones?
 
-Some recipes cannot be made from shorter ones. They are called **irreducible**, and they do the work of the primes. Each polynomial with an $x$ in it splits into them in just one way, up to the order and up to numbers. The field decides which ones they are: $x^2+1$ is irreducible over the plain numbers, and with the turning numbers it falls into $(x-i)(x+i)$. Soon we shall need this.
-
-## Puzzles
-
-1. Divide $x^4+1$ by $x^2+x+1$. What is the rest?
-2. The baker sends a bar with four edges, $x^4-1$, and nobody knows what that is. It must go into fingers together with the cake, $x^3-1$. How long can they be? And how long can they be for $x^6-1$ and $x^4-1$?
-3. Divide $x^3-3x+5$ by $x-2$. Then put 2 for $x$ in $x^3-3x+5$. What do you see, and why is it so?
-
-::: answers
-**1.** $x^4+1=(x^2-x)(x^2+x+1)+(x+1)$, so the rest is $x+1$. **2.** $x^4-1=x(x^3-1)+(x-1)$, and $x-1$ goes into the cake. So one less than the tin again. For the other pair it is $x^2-1$: the first rest is $x^2-1$, and it goes into $x^4-1$ without a rest. The highest numbers, 6 and 4, have the common divisor 2, and that is no accident. **3.** The rest is 7, and the value is 7 too. In $a=q\cdot(x-2)+r$ the rest has no jar $x$, so it is a number. If one puts 2 for $x$, the first part disappears.
+::: {.answers}
+**Answers.** 1. Take $x^3$ times $x^2-1$ away: $-2x^3+x+2$ is left. Take $-2x$ times $x^2-1$ away: $-x+2$ is left, and its degree is 1. So the quotient is $x^3-2x$ and the remainder $-x+2$. 2. Yes. At 0 the value is 1, and at 1 it is $1+1+1=3$, which is 1 on this clock. There is no root, and for degree 3 this is enough. 3. At 1 the value is $1+1=0$, so $x-1$ is a factor, and here $-1$ is the same as 1. The product is $(x+1)(x+1)=x^2+2x+1=x^2+1$, because 2 is 0.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A cake loses crumbs, and a wire has a thickness. The tin had a whole number of thumbs, and only then can one count little cubes. The division itself needs none of this.
+**Less than nothing, at nineteen.** Al-Samawal grew up in Baghdad and began to study mathematics seriously when he was about thirteen. At eighteen he had read almost all the mathematics that one could find, and at nineteen he wrote a book, *The Brilliant in Algebra*. In it he explains how one adds, subtracts, multiplies and divides polynomials, also with powers such as $x^{-1}$. To divide, he had to take away more than was there. His rule says that a positive number taken from an empty power leaves the same number, negative. He was also a doctor, and several rulers were among his patients.
 
-Alice says that one divides the recipes and not the numbers. That is more than a trick. On the clock with two hours, $x^2+x$ is nought whatever one puts in for $x$. Still it is not the empty recipe. Two polynomials are equal if their jars agree, and not only if their values do.
-
-## On the landing
-
-The washing-up was done by Oliver, as always. Between the fourth and the fifth plate he sang, because the hall was so empty that it sang back.
-
-::: verse
-| Take it away as long as it goes,
-| and when what is left is short,
-| then let the rest divide in its turn,
-| and the last is the one you sought.
-:::
-
-On the way to bed Dunmirra led them past Number Eight. On the wall hung the great crank, on two hooks. It was as long as Oliver. On the lever of the brake there were strokes of chalk in rows of ten, and there were thirty rows.
-
-"Three hundred turns," said Dunmirra. "You two at one handle and the professor at the other. I have reckoned what you eat. After that you have no breath left."
-
-Oliver counted the rows. Then he looked at the dials, and then at the finger of cake that he had kept for the night.
-
-"This morning *x* was a word on paper," he said. "Then it was a tin. Does it have to be a *number*?"
-
-"What else?" asked Alice.
-
-He pointed with the cake.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · A cake for two**
-
-On 20 December 1906 the journal *Nature* printed a letter with the title "Cutting a Round Cake on Scientific Principles". It was signed F. G., and that was Francis Galton, who was 84 years old. Christmas made him think of cakes, he wrote. Two people of moderate appetite eat a small round cake in three days. If one cuts wedges, the open sides get dry, and he called this way "very faulty". He cut a flat slice right through the middle, and the two halves were pushed together and held by an elastic band. The next day he cut across. So nearly nothing dried up.
-
-*Source: F. G., "Cutting a Round Cake on Scientific Principles", Nature, 20 December 1906, page 173.*
-:::
-
-::: card
-**Where the word comes from · A badly built word**
-
-*Poly* is Greek and means "many". *Nomial* was cut out of the word *binomial*, and that comes from Latin. So the word *polynomial* has a Greek head and a Latin tail, and people who love languages have never forgiven it. The etymologist Walter Skeat called it an "ill-formed word" and a hybrid. In a book of 1674 Samuel Jeake explained it to his English readers in this way: "Multinomials, or Polynomials, that is, many named". The first of the two words is Latin throughout. The second one won.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter P.*
-:::
-
-::: links
-**Next tale:** 5.2, *Put the Machine In*, where the great crank comes off its hooks, and one takes away something that one has never done.
-
-**Look back:** 1.2, *Ten Laws in the Dark*, where the recipes lay on a shelf and nobody divided them. And 1.1, *The Clock with Five Hours*, for the clock on which one and one is nought.
-
-**A postcard from the station P2** (Statistics): *"Dear Oliver, we saw it three times, and we have printed it. Now it has rained. Please send us one of your boxes with a lid. Edmund & Sons, Forecast Branch."*
-
-**In the Math3 Handbook:** A2, section 5.1, propositions `prop:minp-division` and `prop:minp-bezout`, definition `def:minp-gcd`, example `ex:minp-gcd`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Ibn Yahya al-Maghribi Al-Samawal", MacTutor History of Mathematics Archive.*

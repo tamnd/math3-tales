@@ -1,96 +1,62 @@
 # Plan: The Last Station
 
-N2, Chapter 1, sections 1.1 to 1.5. This page is for writers. It tells the end. The plan of the volume fixes the first scene, the last scene and the line of the rim book.
+N2, Chapter 1, sections 1.1 to 1.5 and the workshop. This page is for writers. The place is the last station of the railway and the slope above it. The guest is Sevlumma the mapmaker. She draws a thing only after she has stood beside it, so her maps have a lot of white.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The way to the rim starts at a station that lies under the snow. Loads for four months must go to the third hut and from there to stone one. They must be shared by weight, by distance and by the way a mule walks |
-| Clock | A hole in the fog. It opens when the smoke of the station goes straight up, it lasts three hours, and nobody knows when the next one comes. The mule goes home at five whatever people say |
-| Mystery | On the map of Edmund & Sons there is a small blue lake between the first hut and the third. The best mapmaker of the mountains has no lake there, and she does not want to talk about it |
-| Low point | 1.3. The first hole opens, and they lose all of it, because the hay lies five lengths away for people and seven for the mule |
-| Rescue | The hoist from the first hut to the third works in the fog. One number says which rope is enough for every swing of the load |
-| Tool | A step is not a place. It has a length, there is more than one honest way to measure it, a machine has a largest stretch, and one arrow holds a whole slope |
-| Door riddle | It is printed over 1.1. The answer is a step, the arrow from one place to another |
-| Way out | In the second hole they find stone one below the snow with a pole that stands square on the slope. Sevlumma draws the stone and nothing beside it. The rim book has its first line. The fog closes, and somewhere a fence hums |
+The question of the chapter: how does one say where a thing is, how far away it is, and how much a machine can pull it apart, when there is no rail to follow? The answer: a list of numbers, a length that keeps three rules, and one longest radius.
 
-## The quest of the volume
+The chapter opens the volume, so tale 1.1 has two more tasks. It welcomes a reader who is afraid of formulas (the luggage office keeps the fear until the evening train). And it says in the story what the volume is about: on a rail there is one slope, and here there is one for every direction.
 
-| Line | Answer |
-| --- | --- |
-| The wish on page one | To know what is in the white patch of the map, and never to go in |
-| Who needs it | The herders of the Upper Fields. On Midsummer Day they drive three thousand sheep either through the patch, if there is water, or around it over the glacier, which takes a week. They must choose before the cloud lifts |
-| The locked door | Nobody goes in and nobody flies over, because the cranes breed there. A cloud lies over it from the thaw to midsummer. Nothing is thrown in, and the cat stays outside too |
-| What they carry | The map with the white patch, one empty book with eight lines, the notebook of the professor, and boots that are rented by the half hour |
-| Where the wish turns out to be another wish | In 13.5 they stop asking what is in there, and ask how much |
-| The way out | At sunrise on Midsummer Day, in 16.7 |
+## The knowledge list
 
-## The place
-
-A length is 100 metres. A place has two numbers, first the squares to the east and then the squares to the north, and the nought is the clock of the station. From 1.2 on there is a third number for the height, also in lengths, counted from the sea.
-
-| Place | East | North | Up | In the story |
-| --- | --- | --- | --- | --- |
-| The clock of the station | 0 | 0 | 6.4 | The nought of all maps except the maps of Edmund |
-| The well | 2 | 2 | | Barsev starts here on Monday |
-| The hut for the loads | 3 | 1 | | Sevlumma keeps her things here |
-| The wrong roof, which is the first hut | 5 | 3 | 7 | The hoist starts here |
-| Where the shout of Oliver sends Barsev | 8 | 4 | | Nothing is here except snow |
-| The shed of Edmund & Sons, Summit Branch | 7 | 5 | | The nought of the maps of Edmund |
-| The second hut | 11 | 1 | 10 | |
-| The third hut | 17 | 7 | 13 | The hoist ends here |
-| Stone one | 40 | 0 | 14 | It is (4, 0) in kilometres on the big map |
-
-The steps between the huts are (6, −2, 3) with the length 7, (6, 6, 3) with the length 9, and (12, 4, 6) with the length 14. All huts lie outside the white patch. In the snow of March only chimneys can be seen, and each chimney has a board with its two numbers.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 1.1 A Place Is Not a Step | The train stops because the rails stop. Sevlumma shows the map and the white patch. Her message to the mule driver was "three east, one north". He started from the well and stands on the wrong roof, and a shout sends him further away. Alice finds that a place and a step are two things with the same numbers. The wrong roof is the middle between the two sheds, so the loads stay there | so the first load must go to the third hut, and the way must have poles |
-| Tuesday | 1.2 The Third Side Is Never Longer | The table of Edmund says 17 lengths, and there are 16 poles. Oliver sees that 17 is impossible without going out. Alice computes 14. The 17 goes around the little blue lake, and Sevlumma says: "There is no lake. I drew it" | so the way is marked, two poles are left over, and they wait for a hole in the fog |
-| Wednesday | 1.3 How Mules Measure | The hole opens. The mule wants hay after five lengths, and Oliver has put it five lengths away as people measure. The mule stops two lengths before it. Three hours later the fog is back, and nothing is at the third hut. It is a loss | so the loads must go up in the fog, and that can only be done with the hoist |
-| Thursday | 1.4 The Most It Can Stretch | Nobody knows how hard the hoist pulls at the rope when the load swings. Edmund has three ropes. Alice chooses one by the two main directions, and she is wrong. Oliver turns a small bag once around and finds the most | so all loads are at the third hut, and Euclid has walked |
-| Saturday | 1.5 One Arrow for a Whole Slope | The second hole opens. Stone one lies below an even slope of snow. A pole straight down misses it by 15 centimetres. Alice sets the pole square to the snow, and it says clack | so stone one is in the rim book, the fog closes, and there is a fence |
+| 1.1 Points and vectors | A list of $n$ numbers can be read as a place or as a walk | One of the two readings must be wrong | "3 east, 1 north" on the door: Oliver gets soup, Alice gets a hay shed |
+| 1.1 | An address is a walk from a start that has been agreed | A place has its address by nature | The winter zero is the stove, the summer zero is the well |
+| 1.1 | Move the zero: every address changes, and no walk changes | If the numbers change, everything has changed | A table with two addresses for each place |
+| 1.1 | From $\mathbf p$ to $\mathbf q$ the walk is $\mathbf q-\mathbf p$, "there minus here" | The order does not matter | Oliver subtracts the wrong way round and leaves by the other side |
+| 1.1 | Walks are added and stretched number by number. $\mathbf p+t(\mathbf q-\mathbf p)$ runs along the segment, and the middle is $\frac12(\mathbf p+\mathbf q)$ | One must draw each walk | Tea halfway between the pine and the quarry |
+| 1.1 | Four or a thousand numbers work in the same way. Each list is built from the unit walks | What nobody can draw is not a place | The loads of four mules on two days |
+| 1.1 | A function on $\mathbb R^n$ gives one number, or a list, for each place. Contour lines show it on a flat map | A step east always changes the value by the same amount | The snow table $xy$: a step east gives 1 here and 3 there |
+| 1.2 Length | $\lVert\mathbf x\rVert$ is Pythagoras, once for each new number | The lengths of the parts can be added | 3 east and 4 north are 5 for a crow |
+| 1.2 | A detour is never shorter: the triangle inequality | A clever third hut makes the way shorter | The inn "The Short Cut" on runners has tried many places |
+| 1.2 | A shadow on a line is not longer than the pole, and the shadow is $\mathbf x\cdot\mathbf u$ | It must be proved with a drawing, so it holds only on paper | The two parts of the detour throw their shadows on the straight road |
+| 1.2 | $\lvert\mathbf x\cdot\mathbf y\rvert\le\lVert\mathbf x\rVert\lVert\mathbf y\rVert$, and equality only on one line | A formula without a picture | What is left when the shadow is taken away |
+| 1.2 | The same product gives the angle, in any number of directions | Lists of loads have no angle | Two walks at 45 degrees, two changes of loads at a right angle |
+| 1.2 | Distance is the length of the difference and keeps three rules | | The table of the rules |
+| 1.3 Other norms | There are several honest lengths: 4, 5 and 7 for the same road | Two of the three bills are false | The crow, the mule and the two men with shovels |
+| 1.3 | A norm keeps three rules. A rule that fails shows a ruler that lies | Any sum of the parts is a length | Oliver's two rulers. For one of them the inn is a short cut |
+| 1.3 | The shape of all places at most one from here shows the ruler | "One from here" is a circle | Disc, tilted square, level square, and three solids |
+| 1.3 | Each shape, drawn larger, holds each other one, so nearer and nearer means the same to all | Each ruler has its own idea of near | A walk towards the hut, measured in three ways |
+| 1.3 | All norms on $\mathbb R^n$ are like this, but the factor grows with $n$, and with endlessly many directions it fails | It is true everywhere | The snow drift that gets thinner and stays as high |
+| 1.4 Linear maps | A matrix moves each arrow, and its columns show where the unit walks go | | The washed map between two bars, one of which slides with the cat |
+| 1.4 | The largest stretch is not the stretch of the columns | It is enough to test east and north | 1.414 for the columns, 1.581 between them |
+| 1.4 | $\lVert A\rVert$ is the longest radius of the ellipse, about 1.618. It promises $\lVert A\mathbf x\rVert\le\lVert A\rVert\lVert\mathbf x\rVert$ for each arrow | One needs a test for each arrow | The round soup spot that becomes an oval |
+| 1.4 | A promise that costs little: the root of the sum of all squares, about 1.732 | The largest entry says it | Sixteen ones and a stretch of 4 |
+| 1.4 | Two pulls: the numbers are multiplied, and that is a bound only | The product is the true value | Pulled back, the map is as before |
+| 1.4 | So near places stay near places. A rule that is not linear can have no such number | Each rule has a largest stretch | The square of a number |
+| 1.5 Hyperplanes | A flat thing can be described by a start and directions, or by one pole and one number | A slope needs many arrows | Oliver sets the leaning pole upright, and the benches go down |
+| 1.5 | $\mathbf a\cdot(\mathbf x-\mathbf p)=0$, so $\mathbf a\cdot\mathbf x=b$ | The pole points to the top | The pole $(1,2,2)$ and the number 6 |
+| 1.5 | The sign of $\mathbf a\cdot\mathbf x-b$ says on which side one is. The pole points to the larger side | The sign belongs to the slope | Sky and rock |
+| 1.5 | Distance $\lvert\mathbf a\cdot\mathbf q-b\rvert/\lVert\mathbf a\rVert$, with the foot, by the shadow of 1.2 | The difference itself is the distance | A crow above the slope |
+| 1.5 | In $n$ directions one condition leaves $n-1$ of them free | It ends at three | Four mules with two sacks more than usual |
 
-The batons are a roof (1.1), two poles that are left over (1.2), a mule that sits (1.3), a rope (1.4) and a stone (1.5). The two poles of 1.2 come back in 1.5. One of them finds the stone, and the other one marks it.
+## The scenes and the endings
 
-## Who finds what
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 1.1 | The railway looks at the mountains and stops | One message, two people, one bowl of soup | How long is a walk that nobody can draw? |
+| 1.2 | An inn on runners with the sign "The Short Cut" | The inn has tried many places, and is proud when it is not longer | Who says that it is five? |
+| 1.3 | Three bills for the same road | The landlord buys the one ruler for which his inn is a short cut | If a machine pulls at all the arrows, how far can it stretch them? |
+| 1.4 | It is not wise to wash a map | The cat sleeps on the upper bar, the bar slides, and the soup spot is round no more | How does one write down a whole slope, if the book has only one line for it? |
+| 1.5 | Oliver puts a leaning pole upright | A terrace that is level in the book only | Four glasses and an old shirt: what can one find out with them that no one has told us? |
+| Workshop | An old shirt that stretches, four glasses, a string | A string finds all the inns that cost the same | How near is "near", at a fence that nobody can see? |
 
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 1.1 | Alice | Oliver, who corrects a mule driver with the same words that sent him wrong |
-| 1.2 | Oliver, at once. Alice finds the number | The table of Edmund |
-| 1.3 | Alice | Oliver, who puts the hay five lengths away for people. The tale ends with a loss |
-| 1.4 | Oliver | Alice, who looks only in the two main directions |
-| 1.5 | Alice, with the tables of Oliver | Oliver, who probes straight down |
+## What the tales share
 
-## New people
-
-- **Barsev**, the mule driver. He is large and calm, he does what is on the paper, and he starts from where he stands. The name is made from *bar* and *sev*, "flow". A search of the web on 2026-12-29 found one user name and no person of a book, a film or a game.
-- **The two snow clearers** of the railway. They have only their trade. One of them clears only along, and the other one only up and down. They start at the same time and eat when the last one is ready.
-- **Perhaps** is the lead mule, in Vietnamese **Có Lẽ**. She is the only thing in the mountains that is never late. She carries five lengths and then she wants hay, and at five o'clock she goes home.
-- Sevlumma comes from the plan of the volume. This chapter tells the story of her lake, in 1.2.
-- The Edmund of this land has his shed at the last station. He sells maps without white, ropes and hay, and he counts all places from his own door.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 1.1 | Null Island, the place with two noughts · How France took the time of Greenwich without its name |
-| 1.2 | The Mountains of Kong, which were on maps for ninety years · Viktor Bunyakovsky, who was first |
-| 1.3 | Hermann Minkowski, eighteen years old · The king of Richard Réti, for whom slantwise is not longer |
-| 1.4 | A park bench in Kraków · One number on a climbing rope |
-| 1.5 | The probe at a right angle · The square of the carpenter in the word "normal" |
-
-## Things that must agree
-
-- The volume begins on the first Monday of March. The chapter ends on the Saturday of the same week, but nobody says "by Saturday". They wait for the smoke.
-- The patch on the map stays white. Nobody writes in it before 13.5.
-- On the map of Edmund the place of the patch is filled with a list of prices for boots. The little blue lake is not in the patch. It is between the first hut and the third.
-- Sixteen poles, and one stands at the end of each length. Fourteen are used on the way to the third hut. Two are left over. A pole is 2.10 metres long.
-- Perhaps walks along the terraces or straight up and never slantwise. The place for the hay is the step (4, 3) from the first hut.
-- The hoist has the machine with the rows 1 2 and 2 1. Its largest stretch is 3, for a pull that goes evenly into both directions. A load is 100 kilos at most. The ropes of Edmund hold 200, 250 and 310 kilos. With the cat a load has 104 kilos and needs 312.
-- The slope over stone one has the arrow (−1, −4, 8), and this arrow has the length 9. The peg is at (3990, −4, 1399) metres and the top of the stone at (4000, 0, 1400). The stone is 2 metres below the snow along the arrow and 2.25 metres straight down.
-- Rim book, line 1: stone at (4, 0) kilometres, stream after it +100 litres in a second, wind towards the east. The stream is one metre wide and twenty centimetres deep, and a crust of bread goes half a metre in a second.
-- Oliver says for the first time that they are lucky, because the wind is at their back. Nobody finds this odd. Nobody says that the rim book can answer the question of the herders.
-- Sevlumma draws stone one, and she draws nothing beside it.
+- The unit is one square of the map, a hundred metres. The first number is east, the second north, the third up.
+- The winter zero is the stove in the waiting room, $(0,0)$. The summer zero is the well, $(1,2)$. The hut with the soup is at $(3,1)$, the hay shed at $(4,3)$.
+- The pine is at $\mathbf p=(2,3,2)$ and the quarry at $\mathbf q=(1,1,3)$.
+- The loads of the four mules: $(1,2,3,4)$ sacks on Monday, $(2,0,3,6)$ on Tuesday. The change $(1,-2,0,2)$ has length 3.
+- The road of 1.2 and 1.3 goes from the well $(1,2)$ to the customs hut $(4,6)$, so it is the walk $(3,4)$.
+- The washed map of 1.4 is $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$, and the slope of 1.5 is $x+2y+2z=6$ with the pole at $(2,1,1)$. In 1.5 the unit is one metre, and the origin is a cheese in a cellar under the slope.
+- What is taken on trust: the lower half of "all norms on $\mathbb R^n$ agree about near" (1.3), and that the longest radius is a singular value (1.4, A1 Chapter 13). Both tales say so.

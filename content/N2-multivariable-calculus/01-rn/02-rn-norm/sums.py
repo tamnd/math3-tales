@@ -1,43 +1,82 @@
-"""Checks each number of N2 1.2: the table, the three huts, the shadows, the path around the lake, the puzzles and the play."""
-from itertools import pairwise
-from math import acos, cos, degrees, hypot, isclose, pi, radians, sin, sqrt
+"""The numbers of N2 1.2: the road from the well to the customs hut, an inn at four places, shadows, and changes of four loads."""
+from fractions import Fraction as F
+from math import acos, cos, degrees, isclose, radians, sin, sqrt
+
+WELL, CUSTOMS = (1, 2), (4, 6)
+ROAD = (3, 4)
+CORNER, NORTH, MIDDLE, BEHIND = (4, 2), (2, 5), (F(5, 2), 4), (F(2, 5), F(6, 5))
+CHANGE = (1, -2, 0, 2)
+LOADS = {'one': (3, 0, 0, 0), 'real': CHANGE, 'all': (F(3, 2),) * 4}
 
 
-def sub(p, q): return tuple(a-b for a, b in zip(p, q, strict=True))
-def dot(p, q): return sum(a*b for a, b in zip(p, q, strict=True))
-def square(p): return dot(p, p)
+def walk(here, there):
+    return tuple(b - a for a, b in zip(here, there, strict=True))
 
 
-ONE, TWO, THREE = (5, 3, 7), (11, 1, 10), (17, 7, 13)
-x, y, z = sub(TWO, ONE), sub(THREE, TWO), sub(THREE, ONE)
-assert (x, y, z) == ((6, -2, 3), (6, 6, 3), (12, 4, 6))
-assert (square(x), square(y), square(z)) == (7**2, 9**2, 14**2) and 12*12+4*4 == 160 and 14**2 == 196
-assert 7+9 == 16 and 9-7 == 2 and 17 > 16 and 16-14 == 2
+def dot(x, y):
+    return sum(a * b for a, b in zip(x, y, strict=True))
 
-# the two shadows on the straight way
-sx, sy = dot(x, z)/14, dot(y, z)/14
-assert (dot(x, z), dot(y, z)) == (82, 114) and isclose(sx+sy, 14) and round(sx, 1) == 5.9 and round(sy, 1) == 8.1
-assert sx < 7 and sy < 9 and isclose(7**2-sx**2, 9**2-sy**2)
 
-# the path around the lake: a wave on the ground, and six lengths up in an even climb
-H = 4.45
-def path(t):
-    n = (-4/sqrt(160), 12/sqrt(160))
-    return tuple(a+t*(b-a)+H*sin(pi*t)*m for a, b, m in zip(ONE, THREE, n, strict=False))
-P = [path(i/2000) for i in range(2001)]
-ground = sum(hypot(*sub(b, a)) for a, b in pairwise(P))
-assert 15.8 < ground < 16 and abs(hypot(ground, 6)-17) < .06, (ground, hypot(ground, 6))
-assert all(((a-11)/2.7)**2+((b-5.2)/1.9)**2 > 1.1 for a, b in P)  # the path stays dry
+def norm(x):
+    return sqrt(dot(x, x))
 
-# the puzzles
-def can(a, b, c): return max(a, b, c) <= a+b+c-max(a, b, c)
-assert can(5, 8, 12) and not can(4, 6, 11) and can(3, 3, 6) and 3+3 == 6
-assert sub((2, 0, 3, 6), (1, 2, 3, 4)) == (1, -2, 0, 2) and square((1, -2, 0, 2)) == 9
-assert (7-4, 7+4) == (3, 11)
 
-# the play: a hinge of w degrees at the Second Hut
-def straight(w): return sqrt(130-126*cos(radians(w)))
-assert isclose(straight(180), 16) and isclose(straight(0), 2) and round(degrees(acos(-66/126))) == 122
-assert [w for w in range(181) if abs(straight(w)-14) <= .1] == [121, 122, 123]
-assert max(map(straight, range(181))) < 16.0001
-print('N2 1.2: all numbers are right')
+def legs(inn):
+    return walk(WELL, inn), walk(inn, CUSTOMS)
+
+
+def shadow(x, y):
+    """The length, with a sign, of the shadow of x on the line of y."""
+    return dot(x, y) / norm(y)
+
+
+def part(x, y):
+    """The part of x along y, as a list."""
+    t = F(dot(x, y), dot(y, y))
+    return tuple(t * b for b in y)
+
+
+if __name__ == '__main__':
+    assert walk(WELL, CUSTOMS) == ROAD and dot(ROAD, ROAD) == 25 and norm(ROAD) == 5
+    # one square more under the root for each new number
+    assert dot((-1, -2), (-1, -2)) == 5 and dot((-1, -2, 1), (-1, -2, 1)) == 6 and round(sqrt(6), 3) == 2.449
+    assert dot(CHANGE, CHANGE) == 9 and walk((1, 2, 3, 4), (2, 0, 3, 6)) == CHANGE
+    assert norm((-3, -4)) == 5 and norm((6, 8)) == 10
+    # the inn
+    assert legs(CORNER) == ((3, 0), (0, 4)) and sum(map(norm, legs(CORNER))) == 7
+    assert legs(NORTH) == ((1, 3), (2, 1))
+    a, b = map(norm, legs(NORTH))
+    assert (round(a, 3), round(b, 3), round(a + b, 3)) == (3.162, 2.236, 5.398)
+    assert [norm(x) for x in legs(MIDDLE)] == [2.5, 2.5]
+    assert legs(BEHIND) == ((F(-3, 5), F(-4, 5)), (F(18, 5), F(24, 5)))
+    assert [dot(x, x) for x in legs(BEHIND)] == [1, 36]
+    # the shadows
+    assert [dot(x, ROAD) for x in legs(NORTH)] == [15, 10] and [shadow(x, ROAD) for x in legs(NORTH)] == [3, 2]
+    assert [shadow(x, ROAD) for x in legs(CORNER)] == [1.8, 3.2]
+    assert [F(dot(x, ROAD), 5) for x in legs(BEHIND)] == [-1, 6]
+    for inn in (CORNER, NORTH, MIDDLE, BEHIND, (7, -2), (-3, 9)):
+        assert sum(F(dot(x, ROAD), 5) for x in legs(inn)) == 5 and sum(map(norm, legs(inn))) >= 5
+    # the part along the road and the rest
+    along = part((1, 3), ROAD)
+    rest = walk(along, (1, 3))
+    assert along == (F(9, 5), F(12, 5)) and rest == (F(-4, 5), F(3, 5)) and dot(rest, ROAD) == 0
+    assert dot(rest, along) == 0 and dot(along, along) == 9 and dot(rest, rest) == 1 and 9 + 1 == dot((1, 3), (1, 3))
+    # the formula with the double product
+    x, y = (1, 3), (2, 1)
+    assert dot((3, 4), (3, 4)) == dot(x, x) + 2 * dot(x, y) + dot(y, y) == 10 + 10 + 5
+    # the angle
+    c = dot(x, y) / (norm(x) * norm(y))
+    assert dot(x, y) == 5 and round(norm(x) * norm(y), 3) == 7.071 and round(c, 3) == .707 and isclose(degrees(acos(c)), 45)
+    assert isclose(norm(x) * norm(y), sqrt(50)) and 180 - 45 == 135
+    assert dot((1, 1, 1, 1), (1, 1, -1, -1)) == 0
+    assert [round(cos(radians(t)), 2) + 0 for t in (0, 45, 90, 135)] == [1, .71, 0, -.71]
+    # the total of four loads: at most 2 times the length of the change
+    ones = (1, 1, 1, 1)
+    assert norm(ones) == 2 and [dot(v, v) for v in LOADS.values()] == [9, 9, 9] and [dot(v, ones) for v in LOADS.values()] == [3, 1, 6]
+    best = max(3 * (cos(u) * cos(v) + cos(u) * sin(v) + sin(u) * cos(w) + sin(u) * sin(w))
+               for u in [radians(k * 5) for k in range(72)] for v in [radians(k * 5) for k in range(72)] for w in [radians(k * 45) for k in range(8)])
+    assert isclose(best, 6)
+    # the questions
+    assert norm((1, 2, 2, 4)) == 5 and dot((1, 2), (4, 8)) == 20 and isclose(norm((1, 2)) * norm((4, 8)), 20)
+    assert dot((1, 2), (4, -2)) == 0 and norm((-2, 3, 6)) == 7
+    print('ok')
