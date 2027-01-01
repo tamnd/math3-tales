@@ -2,7 +2,7 @@
 from itertools import combinations
 from math import cos, pi, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import BILL, SEVEN, STAR, met
 
 TEXT = {
@@ -129,7 +129,7 @@ def plate(t):
         s.ring(cx, cy, r, colour=GREY, dash='')
         corners = [rim(cx, cy, r, (i + k) % 7) for i in (0, 1, 3)]
         s.poly(corners, BLUE, BLUE, 2.5, .2)
-        for (a, b), far in zip(((0, 1), (1, 2), (2, 0)), (1, 2, 3)):
+        for (a, b), far in zip(((0, 1), (1, 2), (2, 0)), (1, 2, 3), strict=True):
             mx, my = (corners[a][0] + corners[b][0]) / 2, (corners[a][1] + corners[b][1]) / 2
             gx, gy = (sum(p[i] for p in corners) / 3 for i in (0, 1))
             s.text(mx + (gx - mx) * .42, my + (gy - my) * .42 + 5, far, size=14)

@@ -19,7 +19,7 @@ The place is the wooden office at the dry end of the pier. The cashier works the
 | 6.2 | 32 strokes on ten rows put at least four strokes in one row | The mean is a statement about each pair | The bet on the poster |
 | 6.2 | A lower bound needs an example that shows that no larger number is possible | If four is sure, five is probably sure too | A mark sheet on which no pair agrees five times |
 | 6.2 | The least number of agreeing pairs occurs when the two groups are as equal as possible | The number of judges does not change the share | One judge changes sides |
-| 6.3 | A mean over all cases is a number of strokes divided by the number of cases | The mean is in the middle between the smallest and the largest value | A queue of four before a small window |
+| 6.3 | A mean over all cases is the count of strokes divided by the count of cases | The mean is in the middle between the smallest and the largest value | A queue of four before a small window |
 | 6.3 | One can add by places and not by queues | One must list all 24 queues | Row sums 24, 12, 8 and 6 |
 | 6.3 | The head at place k is seen in one k-th of the queues | The places behind are always hidden | The first k people change places among themselves |
 | 6.3 | The mean 25/12 occurs in no single queue | A mean is a value that one can see | Two heads and a small part of a head |

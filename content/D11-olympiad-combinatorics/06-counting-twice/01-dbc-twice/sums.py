@@ -51,7 +51,7 @@ def search(n, k, plan=()):
 
 
 if __name__ == '__main__':
-    assert [sum(row) for row in BILL] == [3, 2, 4, 1] and [sum(c) for c in zip(*BILL)] == [2, 3, 2, 3] and sum(map(sum, BILL)) == 10
+    assert [sum(row) for row in BILL] == [3, 2, 4, 1] and [sum(c) for c in zip(*BILL, strict=True)] == [2, 3, 2, 3] and sum(map(sum, BILL)) == 10
 
     assert STAR == [[1, 2, 3, 4], [1, 5, 6, 7], [2, 5, 8, 9], [3, 6, 8, 10], [4, 7, 9, 10]]
     assert set(met(STAR).values()) == {1} and len(met(STAR)) == 30 and all(sum(g in t for t in STAR) == 2 for g in range(1, 11))
