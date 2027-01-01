@@ -17,7 +17,7 @@ TEXT = {
                heads='số mặt ngửa', chance='xác suất', exact='cột: tính đúng', curve='đường cong: ngọn đồi', area='diện tích 0,4933', edge='số đồng xu đứng trên cạnh', nothing='ở đây trống không', rare='từ 8 trở lên, cao gấp 120 lần',
                road=[('Đúng 500 mặt ngửa', 'bốn mươi ván một lần'), ('Công thức Stirling', 'khổng lồ triệt tiêu'), ('1, 3, 5, 7', 'ghép thành hình vuông'),
                      ('Ngọn đồi', 'x bình phương chia 2'), ('Cột là tấm ván', 'tổng là diện tích'), ('Đứng trên cạnh', 'nhầm phân phối')],
-               titles=['Ông quản chợ, tấm bảng, đống đồng xu và ba con ngỗng', 'Các thanh cho biết số chữ số của ba gã khổng lồ', 'Hình vuông ghép từ các mảnh hình chữ L có 1, 3, 5 và 7 ô',
+               titles=['Ông quản chợ, bảng giá, đống đồng xu và ba con ngỗng', 'Các thanh cho biết số chữ số của ba gã khổng lồ', 'Hình vuông ghép từ các mảnh hình chữ L có 1, 3, 5 và 7 ô',
                        'Các cột từ 450 đến 550 mặt ngửa và đường cong chuẩn', '21 tấm ván từ 490 đến 510 dưới đường cong chuẩn', 'Phân phối của số đồng xu đứng trên cạnh và đường cong không khớp', 'Con đường của câu chuyện này']),
 }
 

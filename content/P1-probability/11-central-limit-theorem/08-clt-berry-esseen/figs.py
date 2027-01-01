@@ -14,7 +14,7 @@ TEXT = {
     'vi': dict(about='khoảng', sign=('30 LÀ', 'ĐỦ'), laws=['đồng xu', 'xúc xắc', 'vòng quay', 'cái giếng'], gap='độ chênh lớn nhất', n='n', jump='nhảy 0,080', half='0,040', heads='số mặt ngửa trong 100 đồng xu', promise='lời hứa', true='độ chênh thật', minutes='số phút cho 30 người', bell='chuông: 42,7',
                hill='ngọn đồi', exact='phân phối đúng', left='đuôi trái', right='đuôi phải', long=('30 LÀ ĐỦ, VỚI ĐỒNG XU, NẾU ĐỘ CHÊNH 0,09', 'KHÔNG LÀM BẠN KHÓ CHỊU, VÀ ĐỪNG DÙNG Ở NGOÀI RÌA.'),
                road=[('Chữ "khoảng"', 'được gắn con số'), ('Một chia căn n', 'gấp bốn, còn một nửa'), ('Nửa bậc', 'không thể tốt hơn'), ('Berry và Esseen', 'lời hứa cho tất cả'), ('Chiếc chuông', 'một trong 59'), ('Danh sách', 'không có ba mươi')],
-               titles=['Ông quản chợ với tấm bảng, và một người đẩy xe chở biển', 'Bốn đường độ chênh lớn nhất giảm dần khi n tăng đến 400', 'Các bậc cầu thang gần 50 mặt ngửa và đường cong cắt giữa bậc',
+               titles=['Ông quản chợ với bảng giá, và một người đẩy xe chở biển', 'Bốn đường độ chênh lớn nhất giảm dần khi n tăng đến 400', 'Các bậc cầu thang gần 50 mặt ngửa và đường cong cắt giữa bậc',
                        'Với bốn phân phối, cột dài của lời hứa và cột ngắn hơn của độ chênh thật', 'Phân phối của ba mươi lần đợi, ngọn đồi, và hai đuôi phóng to', 'Tấm biển rất dài trên tường lò bánh, bên trên xếp bánh', 'Con đường của câu chuyện này']),
 }
 
