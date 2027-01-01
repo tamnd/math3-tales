@@ -1,13 +1,13 @@
 ---
 title: Tiếng còi ở bậc 372
 form: 2
-quote: "Tôi chỉ biết nói có một từ. Thế nên tôi nói thật to."
+quote: "Tôi chỉ biết có mỗi một từ. Thế nên tôi nói thật to."
 by: "Chiếc còi"
 ---
 
-Trong một ngọn tháp tròn, tiếng còi muốn lên cao cũng phải chạy vòng vòng theo cầu thang. Lên đến nơi, tiếng còi hơi chóng mặt, nhưng vẫn cứ là lên đến nơi.
+Trong ngọn tháp tròn, cầu thang cứ uốn vòng vòng. Tiếng còi muốn lên cao cũng phải chạy vòng vòng theo. Lên đến nơi, tiếng còi hơi chóng mặt.
 
-Trên cầu thang của ngọn hải đăng trắng có cô dê Zita. Cô đã già, hai bên sườn đeo hai túi thư. Cứ mười bậc lại có một ô cửa sổ. Cứ một trăm bậc lại có một cánh cửa ghi số. Cô Zita chỉ nghỉ bên cửa sổ hoặc trước cửa, còn chỗ khác thì nhất định không. Vì sao thì cô chưa nói với ai bao giờ.
+Trên cầu thang của ngọn hải đăng trắng có cô dê Zita. Cô đã già, hai bên sườn đeo hai túi thư. Cứ mười bậc lại có một ô cửa sổ. Cứ một trăm bậc lại có một cánh cửa ghi số, trên cánh cửa cũng có một ô cửa sổ nhỏ. (Trong tranh, cầu thang được kéo thẳng ra cho em dễ đếm.) Cô Zita chỉ nghỉ bên cửa sổ hoặc trước cửa, còn chỗ khác thì nhất định không. Bên cửa sổ thì có cái để ngắm, còn sau cánh cửa thì biết đâu lại có rơm.
 
 Alice đi sau cô năm bậc, tay cầm chiếc còi. Thổi một hồi nghĩa là: cô nghỉ ở ô cửa sổ gần nhất nhé.
 
@@ -19,7 +19,7 @@ Cô sẽ đi đâu? Em đếm từ chân cô nhé, một lần đếm xuống, m
 
 Cô Zita nhìn xuống. Cô Zita nhìn lên. Cô nhai nhai một lúc, vì trong râu vẫn còn ít cỏ bữa sáng. Rồi cô quay lại, bước xuống hai bậc và gập chân nằm nghỉ.
 
-![Cô nghỉ ở đây. Mũi tên cho em biết điều gì?](figs/02-vi.svg)
+![Cô nghỉ ở đây. Hai mũi tên cho em biết điều gì?](figs/02-vi.svg)
 
 Xuống thì hai bậc, lên thì tám bậc. Xuống gần hơn.
 
@@ -31,7 +31,7 @@ Oliver muốn đến trước để tặng cô củ cà rốt. "Ba trăm bảy m
 
 *Cửa nào gần hơn?*
 
-Có hai đường, một đường xuống, một đường lên. Em thử nói xem mỗi đường dài mấy bậc, rồi hẵng đọc tiếp. Từ cửa sổ này đến cửa sổ kia là mười bậc.
+Có hai đường, một đường xuống, một đường lên. Em thử nói xem mỗi đường dài mấy bậc, rồi hẵng đọc tiếp. Từ cửa sổ này đến cửa sổ kia là mười bậc, và ô cửa sổ trên cánh cửa cũng được tính.
 
 Oliver nghe tiếng chân dê lộp cộp. Thế là tốt. Nhưng tiếng lộp cộp cứ nhỏ dần, nhỏ dần. Thế thì không tốt lắm. Cậu đợi thêm một lúc. Rồi cậu cắn một miếng cà rốt, cho đỡ phí công đợi.
 
@@ -39,15 +39,15 @@ Oliver nghe tiếng chân dê lộp cộp. Thế là tốt. Nhưng tiếng lộp
 
 Từ 372 xuống 300 là bảy mươi hai bậc. Từ 372 lên 400 có hai mươi tám bậc thôi. Số này mở đầu là số ba, thế mà đã gần tới bốn trăm rồi.
 
-Alice muốn biết cho thật rõ. Cô bé đợi đến lúc cô Zita đứng ở bậc 450 mới thổi hai hồi còi.
+Alice muốn thử cho ra lẽ. Cô bé đợi đến lúc cô Zita đứng ở bậc 450 mới thổi hai hồi còi.
 
-![Bậc 450. Xuống bao nhiêu bậc, lên bao nhiêu bậc?](figs/05-vi.svg)
+![Bậc 450. Xuống bao nhiêu bậc, lên bao nhiêu bậc? Em đếm theo cửa sổ nhé.](figs/05-vi.svg)
 
 *Cửa nào gần hơn?*
 
-Chẳng cửa nào cả. Xuống cửa dưới năm mươi bậc, lên cửa trên cũng năm mươi bậc. Cô dê nào đứng đây mà đợi cho có cửa gần hơn thì râu sẽ dài chấm đất.
+Chẳng cửa nào cả. Xuống cửa dưới năm mươi bậc, lên cửa trên cũng năm mươi bậc. Cô dê nào đứng đây đợi cửa gần hơn thì đợi đến lúc râu dài chấm đất.
 
-Cô Zita đi lên. Đứng đúng chính giữa thì đi lên: luật của loài dê là thế. Ở trường, người ta cũng hẹn với nhau y như vậy, vì thể nào cũng phải có người quyết. Còn ai học của ai thì chẳng ai nhớ nữa.
+Cô Zita đi lên. Đứng đúng chính giữa thì đi lên: luật của loài dê là thế. Ở nhiều trường học, người ta cũng hẹn với nhau y như vậy, vì thể nào cũng phải có người quyết. Còn ai học của ai thì chẳng ai nhớ nữa.
 
 ::: {.verse}
 **Luật của dê**
@@ -58,7 +58,7 @@ Cô Zita đi lên. Đứng đúng chính giữa thì đi lên: luật của loà
 | Luật dê đã định: cứ lên cửa trên.
 :::
 
-Buổi tối, cô Zita nằm trên ổ rơm sau cánh cửa 400. Có tiếng gõ cửa. Là Oliver, cuối cùng cậu cũng mang được cà rốt tới.
+Buổi tối, cô Zita nằm trên ổ rơm sau cánh cửa 400. Có tiếng gõ cửa. Alice và Oliver tới thăm, và cuối cùng Oliver cũng mang được cà rốt cho cô.
 
 ![Trên đường đi, củ cà rốt đã gặp chuyện gì?](figs/06-vi.svg)
 
@@ -66,7 +66,7 @@ Củ cà rốt ngắn đi nhiều. Leo một trăm bậc thì xa lắm, nhất l
 
 ## Đến lượt em
 
-Em cần một chiếc thước dây, giấy, bút chì, và một người lớn cắt giúp em con dê giấy dài bằng ngón tay.
+Em cần một chiếc thước dây, giấy, bút chì, và một người lớn cắt giúp em một cô dê giấy dài chừng bằng bàn tay em.
 
 ![Con dê giấy đứng ở số 37. Dê sẽ đi tới số tròn chục nào?](figs/07-vi.svg)
 
@@ -102,7 +102,7 @@ $$372 \approx 400$$
 
 ## Dành cho người lớn
 
-**Ý chính.** Làm tròn là tìm số tròn gần nhất. Bé đã làm việc này với số nhỏ, nay gặp lại với số lớn hơn. Với số có bốn chữ số cũng không có gì khác: 4372 nằm giữa 4300 và 4400, và gần 4400 hơn. Còn số ở chính giữa thì làm tròn lên là do mọi người quy ước với nhau. Bé có đếm cũng không tự tìm ra được, nên bố mẹ cứ nói cho bé biết.
+**Ý chính.** Làm tròn là tìm số tròn gần nhất. Bé đã làm việc này với số nhỏ, nay gặp lại với số lớn hơn. Với số có bốn chữ số cũng không có gì khác: 4372 nằm giữa 4300 và 4400, và gần 4400 hơn. Còn số ở chính giữa thì làm tròn lên là do mọi người quy ước với nhau, và có nơi dùng quy ước khác. Bé có đếm cũng không tự tìm ra được, nên bố mẹ cứ nói cho bé biết.
 
 **Khi bé nhầm.** Bé có thể bỏ luôn phần đuôi như Oliver: 372 bắt đầu bằng chữ số 3 nên thành 300. Khoan nói đến chữ số. Hãy hỏi: "Con đang đứng giữa hai cửa nào?" Rồi để bé cho ngón tay đi cả hai đường. Hai quãng cộng lại phải bằng cả quãng từ cửa này đến cửa kia, ở đây là 72 và 28.
 

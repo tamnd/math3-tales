@@ -3,7 +3,9 @@
 A function that returns SVG is for s.add(...). A function whose first parameter is s draws on that Sheet. k is a scale.
 """
 # ruff: noqa: E501
-from lighthouse import CREAM, DARK, GOLD, INK
+from math import cos, radians, sin
+
+from lighthouse import CREAM, DARK, GOLD, INK, _window
 
 SKIN = '#f3cfae'
 FAR, NEAR = '#2a6fbb', '#c2410c'                                                   # the two ways from a step; the number beside each tells them apart too
@@ -23,11 +25,24 @@ def _at(x, y, k, body, turn=0, look=1, line=2.0):
     return f'<g transform="translate({x} {y}) rotate({turn}) scale({k * look} {k})" stroke="{INK}" stroke-width="{line}" stroke-linecap="round" stroke-linejoin="round">{body}</g>'
 
 
+def panes(s, at, *doors):
+    """A window in each of these doors of stairs(...), as large as the windows beside them: so a door counts as a window too."""
+    for n in doors:
+        x, y = at(n)
+        s.add(_window(x - 1.5, y - 22, 17, 28))
+
+
 def mouth(x, y, k, look, high, mood):
     """Another mouth for kit.person: 'sad' or 'oh'. high: 118 for Oliver, 104 for Alice, 146 for the professor. It covers the smile, so draw it after the person."""
     hy = -high + 17
     form = f'<path d="M3.5 {hy + 10} q4 -4 7.5 0" fill="none" stroke="{INK}" stroke-width="1.8" stroke-linecap="round"/>' if mood == 'sad' else f'<ellipse cx="7.5" cy="{hy + 8}" rx="2.3" ry="3" fill="{INK}"/>'
     return f'<g transform="translate({x} {y}) scale({k * look} {k})"><ellipse cx="7.5" cy="{hy + 7.5}" rx="5.4" ry="3.6" fill="{SKIN}"/>{form}</g>'
+
+
+def hand(who, x, y, k, look, arm):
+    """Where the front hand of kit.person(who, x, y, k, look, arm) is. For the two children."""
+    high = {'oliver': 118, 'alice': 104}[who]
+    return round(x + look * k * (7 + 34 * cos(radians(arm))), 1), round(y - k * (high - 42 + 34 * sin(radians(arm))), 1)
 
 
 def whistle(x, y, k=1.0, look=1, blows=0):

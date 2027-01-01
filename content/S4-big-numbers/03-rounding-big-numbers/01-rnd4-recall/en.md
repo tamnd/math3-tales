@@ -5,9 +5,9 @@ quote: "I only know one word. I have learned to say it loudly."
 by: "The whistle"
 ---
 
-In a round tower a whistle has to run up the stairs in circles. It arrives a little dizzy, but it arrives.
+In a round tower the stairs go round and round. So the sound of a whistle has to go round and round too. It arrives at the top a little dizzy.
 
-On the stairs of the white lighthouse lives Zita, an old goat with a post bag on each side. Each tenth step has a window there. Each hundredth step has a door with a number on it. Zita rests at windows and at doors, and she rests nowhere else. She has never told anybody why.
+On the stairs of the white lighthouse lives Zita, an old goat with a post bag on each side. Each tenth step has a window there. Each hundredth step has a door with a number on it, and in the door there is a window too. (In our pictures the stairs are pulled straight, so that you can count.) Zita rests at windows and at doors, and she rests nowhere else. At a window there is something to look at, and behind a door there may be straw.
 
 Alice walks five steps behind her, with a whistle. One whistle means: rest at the nearest window.
 
@@ -19,7 +19,7 @@ Where will she go? Count the steps from her hooves, once down and once up.
 
 Zita looks down the stairs. Zita looks up the stairs. She chews for a while, because there is still some breakfast in her beard. Then she turns round, takes two steps down and folds up her legs.
 
-![Here she rests. What does the arrow show?](figs/02-en.svg)
+![Here she rests. What do the two arrows show?](figs/02-en.svg)
 
 Two steps down is nearer than eight steps up.
 
@@ -31,7 +31,7 @@ Oliver wants to be there first, with a carrot. "Three hundred and seventy-two be
 
 *Which door is nearer?*
 
-There are two ways, one down and one up. Say how long each way is, before you read on. From one window to the next there are ten steps.
+There are two ways, one down and one up. Say how long each way is, before you read on. From one window to the next there are ten steps, and the window in the door counts too.
 
 Oliver hears hooves. That is good. But the hooves become quieter, and that is not good. He waits a little longer. Then he takes a bite of the carrot, so that the waiting is good for something.
 
@@ -41,13 +41,13 @@ From 372 down to 300 there are seventy-two steps. From 372 up to 400 there are o
 
 Now Alice wants to know it exactly. She waits until Zita stands on step 450, and there she whistles twice.
 
-![Step 450. How far is it down, and how far is it up?](figs/05-en.svg)
+![Step 450. How far is it down, and how far is it up? Count by the windows.](figs/05-en.svg)
 
 *Which door is nearer?*
 
 None. It is fifty steps to the one and fifty steps to the other. A goat who waited here for the nearer door would grow a very long beard.
 
-Zita goes up. In the exact middle one goes up: that is the rule of the goats. People in schools have agreed on the same rule, because somebody had to decide it. Nobody remembers who asked whom.
+Zita goes up. In the exact middle one goes up: that is the rule of the goats. In many schools people have agreed on the same rule, because somebody had to decide it. Nobody remembers who asked whom.
 
 ::: {.verse}
 **The Rule of the Goat**
@@ -58,7 +58,7 @@ Zita goes up. In the exact middle one goes up: that is the rule of the goats. Pe
 | Up goes the goat, and the rule has her name.
 :::
 
-In the evening Zita lies in her straw behind door 400. There is a knock. It is Oliver, and he has brought the carrot after all.
+In the evening Zita lies in her straw behind door 400. There is a knock. It is Alice and Oliver, and Oliver has brought the carrot after all.
 
 ![What has happened to the carrot on the way?](figs/06-en.svg)
 
@@ -66,7 +66,7 @@ It has become short. A hundred steps are a long way for somebody who is carrying
 
 ## Now you
 
-You need a tape measure, paper, a pencil and a grown-up who cuts out a goat. The goat is as long as your finger.
+You need a tape measure, paper, a pencil and a grown-up who cuts out a goat. The goat is about as long as your hand.
 
 ![The paper goat stands on 37. To which ten will she go?](figs/07-en.svg)
 
@@ -102,7 +102,7 @@ $$372 \approx 400$$
 
 ## For the grown-up
 
-**The idea.** To round means to look for the nearest round number. Your child has done this with small numbers and meets it here with longer ones. Nothing changes with four digits: 4372 lies between 4300 and 4400, and 4400 is nearer. The rule for the middle is an agreement. You cannot find it out by counting, so you may simply say it.
+**The idea.** To round means to look for the nearest round number. Your child has done this with small numbers and meets it here with longer ones. Nothing changes with four digits: 4372 lies between 4300 and 4400, and 4400 is nearer. The rule for the middle is an agreement, and in some places people use another one. Your child cannot find it out by counting, so you may simply say it.
 
 **If it goes wrong.** Your child may cut the end off, as Oliver does, and make 300 out of 372, because it begins with a 3. Do not talk about digits yet. Ask: "Between which two doors are you?" Then let the finger walk both ways. The two numbers together must give the whole way from door to door, here 72 and 28.
 
