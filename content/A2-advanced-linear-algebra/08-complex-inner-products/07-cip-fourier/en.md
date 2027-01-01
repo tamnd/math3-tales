@@ -91,7 +91,7 @@ $$\sin x+\frac{\sin2x}2+\frac{\sin3x}3+\dots$$
 
 ![Figure 5. The saw over two rounds, and the sums of its first 1, 3 and 10 waves.](figs/05-en.svg)
 
-Each sum with finitely many waves is the shadow of the saw in the sense of 8.2, the best that can be made of these rods. Between the jumps the sums come as close to the saw as you like; this we believe here without proof. Next to the jump, though, they overshoot the saw by about nine percent of the jump, and more waves only make the place narrower. The computer shows it in our picture, and it can be proved.
+Each sum with finitely many waves is a projection as in 8.2, a shadow of the saw, and the best that can be made of these rods. Between the jumps the sums come as close to the saw as you like; this we believe here without proof. Next to the jump, though, they overshoot the saw by about nine percent of the jump, and more waves only make the place narrower. The computer shows it in our picture, and it can be proved.
 
 And the squares? The squares of the parts for $k$ and $-k$ together are $\frac1{2k^2}$. The average of $f(x)^2$ is $\frac{\pi^2}{12}$, about $0.8225$. With finitely many parts one always stays below, because a shadow is never longer than its arrow.
 

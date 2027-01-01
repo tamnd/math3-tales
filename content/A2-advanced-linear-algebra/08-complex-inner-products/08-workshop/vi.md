@@ -117,20 +117,20 @@ Mấy câu đầu thì dễ. Đến hai câu cuối, bạn nên kéo ghế lại
 ::: {.verse}
 **Quy tắc của cây thước**
 
-| Muốn hay dài ngắn bao nhiêu
-| Một bên hãy để gương chiều cho ta
-| Kim nào gặp ảnh hiện ra
-| Nhân vào chẳng có ai là số âm
+| Muốn hay dài ngắn bao nhiêu,
+| Soi gương một phía là điều đầu tiên.
+| Kim nào với ảnh kề bên,
+| Nhân nhau là hết ưu phiền số âm.
 |
-| Máy đi sang trái âm thầm
-| Bạn vào thế chỗ, chẳng lầm chút chi
-| Bạn mà là chính máy thì
-| Trị riêng số thực, chữ i không còn
+| Máy đi sang trái âm thầm,
+| Bạn vào thế chỗ, chẳng nhầm một ly.
+| Máy mà giống bạn y xì,
+| Trị riêng đều thực, chữ i không còn.
 |
-| Tiếng ồn là những vòng tròn
-| Kim nhanh kim chậm quay giòn cả đêm
-| Mỗi kim ghép một thanh kèm
-| Từng thanh đo một, biết thêm từng phần
+| Tiếng ồn là những vòng tròn,
+| Kim nhanh, kim chậm, bon bon cả đêm.
+| Mỗi kim ghép một thanh kèm,
+| Từng thanh đo một, biết thêm từng phần.
 :::
 
 ## Cánh cửa tiếp theo

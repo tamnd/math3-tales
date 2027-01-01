@@ -52,15 +52,15 @@ Còn vì sao cột cuối cùng cứ nằm trong khoảng từ $1$ đến $4$? H
 ::: {.verse}
 **Cái bánh quy**
 
-| Tớ đem bánh cược chữ i
-| Tưởng rằng thế mấy nó thì cũng ra
-| Ngờ đâu ảnh nó gần nhà
-| Nhân nhau còn lại hai mà, hết i
+| Tớ đem bánh cược chữ i,
+| Tưởng rằng kết quả thế gì cũng ra.
+| Đem nhân với ảnh, thế là
+| Hai còn ở lại, i đà trốn đi.
 |
-| Gặp i trên biển, nhớ ghi
-| Cứ đem biển lật rồi thì soi gương
-| Nếu còn y hệt như thường
-| Đừng mong kết quả vấn vương i nào
+| Gặp i trên biển, nhớ ghi:
+| Lật qua đường chéo, rồi thì soi gương.
+| Nếu còn y hệt như thường,
+| Đừng mong kết quả vấn vương i nào.
 :::
 
 ## Phải có chiếc gương
@@ -131,7 +131,7 @@ Chiều tối, đường ống phía trên bàn đo bắt đầu gõ: bốn ti�
 
 ## Bí mật toán học
 
-> **Toán tử tự liên hợp.** Toán tử $T$ trên một không gian tích trong phức có số chiều hữu hạn được gọi là tự liên hợp nếu $T^*=T$, tức là nếu $\langle Tu,v\rangle=\langle u,Tv\rangle$ với mọi $u$ và $v$. Trong một cơ sở trực chuẩn, điều này có nghĩa là $a_{jk}=\overline{a_{kj}}$ với ma trận của nó, và ma trận ấy được gọi là ma trận Hermite.
+> **Toán tử tự liên hợp.** Toán tử $T$ trên một không gian vector phức hữu hạn chiều có tích vô hướng Hermite được gọi là tự liên hợp nếu $T^*=T$, tức là nếu $\langle Tu,v\rangle=\langle u,Tv\rangle$ với mọi $u$ và $v$. Trong một cơ sở trực chuẩn, điều này có nghĩa là $a_{jk}=\overline{a_{kj}}$ với ma trận của nó, và ma trận ấy được gọi là ma trận Hermite.
 >
 > **Số thực.** Nếu $T$ tự liên hợp thì $\langle v,Tv\rangle$ là số thực với mọi $v$, mọi trị riêng đều là số thực, và các vector riêng ứng với hai trị riêng khác nhau thì trực giao.
 >
@@ -169,4 +169,4 @@ Mũi tên ưa thích trong câu chuyện là vector riêng, còn số ưa thích
 
 **Tên gọi.** Cụm từ *Hermitian matrix* (ma trận Hermite) xuất hiện trong một bài báo của Arthur Cayley năm 1866. Nhưng ông dùng nó cho một loại ma trận khác, lấy từ một công trình khác của Hermite.
 
-*Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (H)", MacTutor History of Mathematics Archive.*
+*Nguồn: Jeff Miller và cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (H)", MacTutor History of Mathematics Archive.*

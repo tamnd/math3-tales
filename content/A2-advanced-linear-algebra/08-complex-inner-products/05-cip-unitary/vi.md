@@ -59,15 +59,15 @@ Ba phép đo ấy cũng là bắt buộc. Nếu mọi độ dài đều giữ ng
 ::: {.verse}
 **Trước khi gửi hàng**
 
-| Thử tên từng chiếc bao giờ
-| Mới xong, khi chúng xếp chờ mênh mông
-| Thôi thì bày cột ra trông
+| Thử từng chiếc, biết bao giờ
+| Cho xong, khi chúng xếp chờ còn đông?
+| Thôi thì bày cột ra trông:
 | Cột này dài một phải không, cột này?
 |
-| Rồi đo giữa chúng một giây
-| Thước mà chỉ số không ngay là vuông
-| Ba lần thước gật luôn luôn
-| Bao nhiêu gỗ quý lên đường bình an
+| Rồi đo giữa chúng một giây,
+| Thước không nhúc nhích, thế này là vuông.
+| Ba lần đo đủ, tỏ tường:
+| Mũi tên nào cũng đi đường vẹn nguyên.
 :::
 
 ## Cả cây thước cùng chui qua
@@ -125,22 +125,22 @@ Bác thợ làm thước viết thư trả lời Gian Số Ba. Bác bảo phần
 ::: {.verse}
 **Cỗ máy vận chuyển**
 
-| Kim quay, số trộn liên hồi
-| Chẳng còn mặt số đứng ngồi yên đâu
-| Vậy mà thước đọc trước sau
-| Con nào con nấy như đầu không sai
+| Kim quay, số trộn liên hồi,
+| Chẳng còn mặt số nào ngồi yên đâu.
+| Vậy mà thước đọc trước sau,
+| Số nào số nấy giống nhau, chẳng sai.
 |
-| Muốn tên về lại hình hài
-| Thì nhờ máy bạn đi hoài lối xưa
-| Bên này quay mấy cho vừa
-| Bên kia quay ngược, chẳng thừa một ly
+| Muốn về, chẳng phải hỏi ai,
+| Cứ nhờ máy bạn, đường dài cũng quen.
+| Bên này quay trái bao phen,
+| Bên kia quay phải, trả đền bấy nhiêu.
 :::
 
 Trong đống rơm còn sót lại một tấm biển, trên đó có chữ $i$. Alice lật nó, soi gương, và nó vẫn là tấm biển lúc đầu. Một cỗ máy là máy bạn của chính mình thì làm được những gì?
 
 ## Bí mật toán học
 
-> **Toán tử unita.** Cho $U$ là một toán tử trên không gian tích trong phức $V$ có số chiều hữu hạn. Các khẳng định sau tương đương, và khi chúng đúng thì $U$ được gọi là toán tử unita:
+> **Toán tử unita.** Cho $U$ là một toán tử trên không gian vector phức $V$ hữu hạn chiều có tích vô hướng Hermite. Các khẳng định sau tương đương, và khi chúng đúng thì $U$ được gọi là toán tử unita:
 >
 > 1. $\langle Uu,Uv\rangle=\langle u,v\rangle$ với mọi $u,v$ thuộc $V$;
 > 2. $\lVert Uv\rVert=\lVert v\rVert$ với mọi $v$ thuộc $V$;
@@ -178,7 +178,7 @@ Toán tử là ánh xạ tuyến tính từ một không gian vào chính nó. $
 
 **Tên gọi từ đâu ra.** Theo cuốn sách về ma trận của C. C. MacDuffee in năm 1933, người đưa ra thuật ngữ *unitary matrix* (ma trận unita) là Alfred Loewy. Ông dùng nó trong một bài báo năm 1900 về các họ dạng toàn phương thực và dạng Hermite, cũng là đề tài của câu chuyện tiếp theo.
 
-*Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (U)", MacTutor History of Mathematics Archive.*
+*Nguồn: Jeff Miller và cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (U)", MacTutor History of Mathematics Archive.*
 
 **Alfred Loewy (1873 đến 1935).** Ông dạy ở Đại học Freiburg từ năm 1897. Đến năm 1916 ông đã mất thị lực một mắt, và sau một ca mổ thất bại năm 1928 thì ông mù hẳn. Ông vẫn tiếp tục giảng dạy. Năm 1933 ông bị buộc nghỉ hưu, vì đạo luật công chức mới ở Đức loại các giảng viên người Do Thái khỏi trường đại học. Hai năm sau ông mất tại Freiburg.
 

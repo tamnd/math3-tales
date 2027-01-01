@@ -46,15 +46,13 @@ $$\overline{\text{hàng }k,\text{ cột }j\text{ của }S}\;=\;\text{hàng }j,\t
 ::: {.verse}
 **Lời dặn thợ khuân vác**
 
-| Muốn khiêng máy sang bên này
-| Trước tiên hãy lật cả ngay biển đồng
-| Hàng ngang dựng dậy thành dòng
-| Đứng vào làm cột, đừng hòng sót đâu
+| Muốn khiêng máy nọ sang ngang,
+| Trước tiên lật biển cho hàng dựng lên.
+| Hàng đầu thành cột đầu tiên,
+| Cứ theo thứ tự, đừng quên hàng nào.
 |
-| Rồi đem từng số trước sau
-| Soi gương, chép lại từ đầu chỉnh tề
-| Thước đo xem xét bốn bề
-| Chẳng hay máy đã chuyển về bên kia
+| Soi gương từng số, chép vào,
+| Máy sang bên ấy, thước nào có hay.
 :::
 
 ## Máy bạn là gì
@@ -117,22 +115,22 @@ Sau một nhịp, Số Tám luôn chỉ $0$ ở mặt 3 và mặt 4, dù trướ
 ::: {.verse}
 **Điều không bao giờ đi ra**
 
-| Muốn hay thứ chẳng ra đời
-| Đừng ngồi bên cửa mà coi suốt ngày
-| Vòng sang máy bạn bên này
-| Đếm xem mấy thứ vào đây mất rồi
+| Muốn hay thứ chẳng ra ngoài,
+| Đừng ngồi trước cửa trông hoài suốt ngày.
+| Vòng sang máy bạn bên này,
+| Đếm xem mấy thứ vào đây mất rồi.
 |
-| Thứ gì máy bạn quên thôi
-| Thì luôn đứng thẳng, muôn đời chẳng nghiêng
-| Vuông cùng tất cả mũi tên
-| Đã ra và sẽ ra bên cửa này
+| Thứ gì đã mất tăm hơi
+| Thì luôn ngay ngắn, muôn đời chẳng nghiêng,
+| Đứng vuông với mọi mũi tên
+| Đã ra và sẽ ra bên cửa này.
 :::
 
 Alice cho mũi tên $(1,0)$ chui qua bếp lò rồi chui tiếp qua máy bạn, mong là nó sẽ trở lại như cũ. Nó trở lại thành $(1,-i)$. Có cỗ máy nào mà máy bạn gỡ được hết những gì nó làm không?
 
 ## Bí mật toán học
 
-> **Toán tử liên hợp.** Cho $V$ và $W$ là hai không gian tích trong phức có số chiều hữu hạn, và $T:V\to W$ là ánh xạ tuyến tính. Có đúng một ánh xạ $T^*:W\to V$ sao cho
+> **Toán tử liên hợp.** Cho $V$ và $W$ là hai không gian vector phức hữu hạn chiều có tích vô hướng Hermite, và $T:V\to W$ là ánh xạ tuyến tính. Có đúng một ánh xạ $T^*:W\to V$ sao cho
 >
 > $$\langle T^*w,v\rangle=\langle w,Tv\rangle\quad\text{với mọi }v\text{ thuộc }V,\ w\text{ thuộc }W.$$
 >
@@ -170,8 +168,8 @@ Dấu sao biến một cỗ máy thành máy bạn của nó. Cách viết $T:V\
 
 **Một từ, nhiều nghĩa.** Lagrange viết *équation adjointe* (phương trình liên hợp) trong các công trình về phương trình vi phân. Tiếng Anh thì mãi mới chọn được từ. Năm 1889, T. Craig kể với độc giả cuốn sách của mình rằng ông không tìm thấy thuật ngữ tiếng Anh nào nên đã dùng tạm *adjunct*, theo tiếng Đức *adjungirte*. Đến lúc ấy ông lại thích từ *associate* hơn, và chỉ dùng *adjoint* khi nói riêng về phương trình của Lagrange.
 
-*Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (A)", MacTutor History of Mathematics Archive.*
+*Nguồn: Jeff Miller và cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (A)", MacTutor History of Mathematics Archive.*
 
 **Cái bẫy trong sách cũ.** Cuốn sách đại số năm 1907 của Maxime Bôcher dùng từ *adjoint* của một ma trận cho một thứ khác: ma trận gồm các phần phụ đại số, đã lật qua đường chéo chính, thứ ta cần khi tính ma trận nghịch đảo. Một số sách ngày nay vẫn dùng từ này theo nghĩa ấy. Gặp chữ *adjoint*, hãy xem sách đang nói về cây thước hay về định thức.
 
-*Nguồn: Jeff Miller và các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (A)", MacTutor History of Mathematics Archive.*
+*Nguồn: Jeff Miller và cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (A)", MacTutor History of Mathematics Archive.*

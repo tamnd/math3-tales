@@ -11,7 +11,7 @@ $$T=\begin{pmatrix}1&i\\0&2\end{pmatrix}.$$
 
 She wanted her place back. The left end of the bench was free. But a customer was already using the numbers that came out here, and not one of them was allowed to change. So she needed something for the left end that gives the same numbers, for all arrows on both sides. "Then we carry the stove across," said Oliver, and rolled up his sleeves.
 
-## Three machines that are wrong
+## Three tries, two of them wrong
 
 They took two arrows for a test, $w=(i,1)$ for the left side and $v=(1,1)$ for the right. With the stove on the right, $v$ becomes $Tv=(1+i,\ 2)$, and the ruler shows
 

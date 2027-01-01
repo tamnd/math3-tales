@@ -58,15 +58,15 @@ Phép đổi thanh đo này được gọi là **biến đổi Fourier rời r�
 ::: {.verse}
 **Tháo tiếng ồn**
 
-| Ống kêu tháo được làm tư
-| Phần to đứng lặng, hình như ngủ rồi
-| Một phần đổi dấu liên hồi
-| Hai phần ngược hướng thành đôi quay vòng
+| Ống kêu tháo được làm tư,
+| Phần to đứng lặng, hình như ngủ rồi.
+| Một phần đổi dấu liên hồi,
+| Hai phần ngược hướng thành đôi quay vòng.
 |
-| Cộng vào xem có hụt không
-| Vẫn nguyên bốn tiếng ở trong ống dài
-| Ba mươi tính lại chẳng sai
-| Tháo tung ra đó, chẳng ai phải đền
+| Cộng vào xem có hụt không:
+| Vẫn nguyên bốn tiếng ở trong ống dài.
+| Ba mươi tính lại chẳng sai,
+| Tháo tung ra đó, chẳng ai phải đền.
 :::
 
 ## Bỏ bớt một phần
@@ -165,7 +165,7 @@ $\omega$ là chữ cái Hy Lạp omega. Nó là số có độ lớn $1$ mà kim
 
 ## Ghi chú lịch sử
 
-**Một bài viết không thuyết phục được ai.** Ngày 21 tháng 12 năm 1807, bản luận văn của Joseph Fourier về sự truyền nhiệt được đọc trước Viện Hàn lâm ở Paris. Lagrange, Laplace, Monge và Lacroix được giao viết nhận xét. Năm 1808, Lagrange và Laplace phản đối đúng cái điều ngày nay mang tên ông, đó là khai triển hàm số thành chuỗi các sin và cosin, và những lời giải thích của ông không làm họ tin. Cuốn sách của ông về lý thuyết nhiệt ra mắt năm 1822.
+**Một bài viết không thuyết phục được ai.** Ngày 21 tháng 12 năm 1807, bản luận văn của Joseph Fourier về sự truyền nhiệt được đọc trước Institut, viện khoa học quốc gia ở Paris. Lagrange, Laplace, Monge và Lacroix được giao viết nhận xét. Năm 1808, Lagrange và Laplace phản đối đúng cái điều ngày nay mang tên ông, đó là khai triển hàm số thành chuỗi các sin và cosin, và những lời giải thích của ông không làm họ tin. Cuốn sách của ông về lý thuyết nhiệt ra mắt năm 1822.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Joseph Fourier", MacTutor History of Mathematics Archive.*
 
