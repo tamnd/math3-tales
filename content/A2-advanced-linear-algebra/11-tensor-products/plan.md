@@ -17,7 +17,7 @@ Rules for the whole chapter. A table has the entries of the left thing at its ro
 | 11.1 | On the table each such rule is linear. One curved step makes the table, all the rest is linear | Each bilinear rule needs its own theory | The dot product, the signed area and the product of two polynomials as cards |
 | 11.1 | Some rules on two things are not of this kind | Every rule that takes two arrows is bilinear | Postage by weight, and a quarrel of the bolts among themselves |
 | 11.2 The construction | Different pairs can have one ticket. A number may move from one half to the other | A ticket remembers the two bags | (2, 4) with (3, 1) and (1, 2) with (6, 2) |
-| 11.2 | A question about a ticket needs the same answer for each pair that made it. "What was on the left?" fails, the swap and the bill work. The test is bilinearity | One may calculate with any pair that fits | Both ask for their left half back |
+| 11.2 | A question about a ticket needs the same answer for each pair that made it. "What was on the left?" fails, the swap and the bill work. Each bilinear question is safe, but some other questions are safe too, for example "Is the ticket zero?" | One may calculate with any pair that fits | Both ask for their left half back |
 | 11.2 | The construction without a basis: a page for each pair, then four kinds of slips that say which entries count as the same. It is a quotient of a free space | The tensor product is a list of numbers | The endless ledger of the first clerk |
 | 11.2 | The universal property: each bilinear rule on pairs is exactly one linear rule on tickets | This is a definition that one cannot use | The promise on the wall |
 | 11.2 | Two constructions with this promise match in exactly one way | The construction is part of the thing | The office upstairs writes the four numbers in a column |
@@ -29,10 +29,10 @@ Rules for the whole chapter. A table has the entries of the left thing at its ro
 | 11.3 | Order and grouping do not matter up to a natural match, and a tray with two compartments gives two tables | $V\otimes W$ and $W\otimes V$ are the same set | The table turned over |
 | 11.3 | With three trays the table becomes a box, and there the least number is hard to find, depends on the field and can jump up in a limit | A box is only a larger table | A box with three ones |
 | 11.4 Kronecker products | Two machines work on a pair, each on its own half. The plate of the coupled machine has the block $a_{ij}B$ in place $(i,j)$ | One needs a new measurement for the coupled machine | Two hands on one axle, 4 beats and 3 beats, together 12 |
-| 11.4 | Do both, then do both again: $(A\otimes B)(C\otimes D)=AC\otimes BD$. So powers and inverses go half by half | The hands disturb each other | Two quarter turns come back after 2 beats and not after 4 |
+| 11.4 | Do both, then do both again: $(A\otimes B)(C\otimes D)=AC\otimes BD$. So powers and inverses go half by half | The hands disturb each other | Two quarter turns come back after 2 beats and not after 4. The couple is home when both plates are multiples of the identity and the two numbers have product 1 |
 | 11.4 | Eigenvalues multiply, traces multiply, the determinant follows | Eigenvalues add | The plates with 2, 3 and 1, 5 |
-| 11.4 | On the table the machine works as $AXB^{\mathsf T}$, and this saves most of the work | The large plate must be written | 2560000 multiplications against 128000 |
-| 11.4 | $AX+XB=C$ has exactly one solution for each $C$ exactly when no sum $\lambda+\mu$ is 0 | An unknown table needs a new theory | A table in the middle of an equation |
+| 11.4 | On the table the machine works as $AXB^{\mathsf T}$, and this saves most of the work | The large plate must be written | $2\,560\,000$ multiplications against $128\,000$ |
+| 11.4 | $AX+XB=G$ has exactly one solution for each $G$ exactly when no sum $\lambda+\mu$ is 0 | An unknown table needs a new theory | A table in the middle of an equation |
 | 11.5 Hom, trace, contraction | A gauge tied to an arrow is a machine of rank 1, and it is a ticket of $V^*\otimes W$ | Gauges and arrows never meet | 3x + y tied to (1, 2) |
 | 11.5 | In finite dimension each machine is a sum of ties, and the least number of ties is the rank. For endless shelves the machine that changes nothing is no such sum | Every linear map is a tensor | Column by column |
 | 11.5 | The gauge can read its own arrow. This is the trace, and no basis is needed | The diagonal is an accident of the plate | The string is closed to a ring, 5 |
