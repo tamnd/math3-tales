@@ -135,7 +135,7 @@ def draw(lang, t, num):
         s.rect(0, y, 700, 16, '#6e5433', '#1b1f2a', 2)
         for x in (150, 470):
             s.add(f'<g opacity=".55">{rack_side(x, y, .95)}</g>')
-    s.add(f'<g transform="translate(655 290)" stroke="#1b1f2a" stroke-width="2.4" stroke-linejoin="round"><path d="M-20 0 H20 L15 -14 H-15 Z" fill="#8d7434"/><path d="M-15 -14 C-24 -40 -12 -58 -9 -66 H9 C12 -58 24 -40 15 -14 Z" fill="#5d6b80"/><path d="M-11 -66 H11 L7 -76 H-7 Z" fill="#8d7434"/></g>')
+    s.add('<g transform="translate(655 290)" stroke="#1b1f2a" stroke-width="2.4" stroke-linejoin="round"><path d="M-20 0 H20 L15 -14 H-15 Z" fill="#8d7434"/><path d="M-15 -14 C-24 -40 -12 -58 -9 -66 H9 C12 -58 24 -40 15 -14 Z" fill="#5d6b80"/><path d="M-11 -66 H11 L7 -76 H-7 Z" fill="#8d7434"/></g>')
     s.save('09', lang, t['dark'])
 
 
