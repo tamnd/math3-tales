@@ -1,247 +1,159 @@
 ---
-title: The Shortest Recipe
+title: One Beat Too Few
+form: 2
+quote: "Tea is served when the hummer is silent. Nearly silent is a sound."
+by: "House rule of the drawing office"
 ---
 
-::: sofar
-**The story so far.** One can put a machine into a recipe. Then the *x* is a beat, and the one is a beat of nought turns. The great crank has gone round three times, and two hundred and ninety-seven strokes are left on the brake lever. Alice has asked if there is a recipe where nothing at all comes out. Oliver says that one only has to wait.
-:::
+In the drawing office tea was served as soon as the hummer was silent, and so Oliver took a great interest in silence. The hummer is the wooden box with a wire to each dial. It hums as long as one number in front of it is not 0.
 
-"Is she quiet now?" asked Oliver.
+That afternoon two machines stood side by side, and each had three dials. Oliver put his head to one side and read the numbers on the main diagonals of the plates. On the left he read 2, 2, 3, and on the right 2, 2, 3. Then he went to put the kettle on.
 
-"No," said Alice.
+$$D=\begin{pmatrix}2&0&0\\0&2&0\\0&0&3\end{pmatrix}\qquad J=\begin{pmatrix}2&1&0\\0&2&0\\0&0&3\end{pmatrix}$$
 
-That was after the tenth turn. Four of the dials had gone to nought after three beats and had stayed there. The other four had not. For Oliver this was a simple matter. "Those are only slower," he said. "Perhaps they are heavier. Perhaps they get tired." He spat on his hands, because he had seen that in a book.
+![Figure 1. Two machines with the same numbers on the main diagonal. The right one also has a 1 above it, and Oliver has the bell for tea.](figs/01-en.svg)
 
-"Is she quiet now?"
+## The bell rings
 
-"No."
+The task was the same for both. Find a recipe in $x$ that gives a plate of zeros when the machine takes the place of $x$. Oliver had one at once. The 2 has to go, so $x-2$. The 3 has to go, so $x-3$. That makes $(x-2)(x-3)$, and one card would do for two machines.
 
-They cranked eighty turns on the twenty-third. The professor took a pillow along for the shoulder. Alice sat in front of the dials and had only one word to say, and she said it eighty times. Dunmirra wiped off eight rows and said nothing.
+On the left it worked. The plate $D-2I$ has $0,0,1$ on the diagonal, and $D-3I$ has $-1,-1,0$. In the product each place meets a 0 at least once. The hummer was silent, and Oliver rang the bell.
 
-They cranked eighty turns on the twenty-fourth. That evening there was an orange for each of them, and Euclid got the ribbon.
+But the machine on the right was still humming. Alice computed its plate:
 
-"Now?"
+$$\begin{gathered}(J-2I)(J-3I)=\begin{pmatrix}0&1&0\\0&0&0\\0&0&1\end{pmatrix}\begin{pmatrix}-1&1&0\\0&-1&0\\0&0&0\end{pmatrix}\\=\begin{pmatrix}0&-1&0\\0&0&0\\0&0&0\end{pmatrix}\end{gathered}$$
 
-"No," said Alice. She had the feeling that she had said this No before. Not a No like it, but this one.
+One entry of nine was left. "That one hardly counts," said Oliver, with the teapot in his hand. But it was enough for the hummer.
 
-On the twenty-fifth, after forty more, Oliver let go of the handle and slid down with his back against the iron until he sat on the floor. He looked at his hands. They were the colour of the marzipan fingers with jam. On the lever twenty rows had gone, and it looked bald.
+Alice followed the three simplest pushes through the factors. She wrote $e_1$, $e_2$, $e_3$ for the pushes with a single 1 on the first, second and third dial.
 
-"Two hundred," said Dunmirra. "Ninety-seven left. I say that only because you can't see it from down there."
-
-![Figure 1. After two hundred turns. Four dials are quiet, as they were after the third one, and the others are not.](figs/1-tired.svg)
-
-"She doesn't get tired," said Oliver. "*I* get tired."
-
-## A small machine that is never quiet
-
-The soup had not boiled for five days. They ate it beside the trainer. For the holidays Dunmirra had changed the lid, and now it had three dials and a plate with nine numbers.
-
-$$\begin{bmatrix}0&-1&0\\1&0&0\\0&0&0\end{bmatrix}$$
-
-"That one is never quiet either," said Dunmirra. "I use it for the boys who think that everything stops some time."
-
-Oliver decided not to have heard this. He put the start on 1, 0 and 1. Turning was a pleasure here, one finger was enough. Alice wrote the slips and laid them on the floor beside each other.
-
-| Slip | first | second | third |
+| Push into $J$ | after $x-2$ | after $x-3$ | after $x-2$ once more |
 | --- | --- | --- | --- |
-| 0 | 1 | 0 | 1 |
-| 1 | 0 | 1 | 0 |
-| 2 | −1 | 0 | 0 |
-| 3 | 0 | −1 | 0 |
+| $e_1$ | $0$ | $0$ | $0$ |
+| $e_2$ | $e_1$ | $-e_1$ | $0$ |
+| $e_3$ | $e_3$ | $0$ | $0$ |
 
-"The third dial's dead at once," said Oliver. "And the two others go round. One, nought, minus one, nought. For ever. You can wait here till the shift comes back."
+The 1 above the diagonal is to blame. $J-2I$ does not silence $e_2$, it moves it to $e_1$, and it needs a second time to finish with $e_1$. So the factor $x-2$ is needed twice. The recipe $(x-2)^2(x-3)$ silences $J$, and the tea was cold.
 
-"I don't want to wait," said Alice. "I asked for a *recipe*. We mix slips. She needn't be quiet at all. It's enough if the slips cancel."
+![Figure 2. The three pushes in both machines. On the left all are silent after two factors. On the right the second push needs x − 2 twice.](figs/02-en.svg)
 
-Stop here for a moment. There are the four slips. Take some of each, and you may take minus some. The one thing that is not allowed is to take none of anything. Can you make nought, nought, nought? And do you need all four?
+::: {.verse}
+**The Kettle**
 
-::: {.play #add-the-slips}
-![](figs/play-still.svg)
-
-**Nought from slips.** Put a number in front of each slip until everything cancels. In the first job there are two dials, in the second there is the machine from the tale. In the third one recipe must work for two starts. On paper: begin with the last slip and ask which of the earlier ones can make it.
+| The box at left fell still at two.
+| "The same three numbers! Tea!" he said.
+| The box at right was not yet through
+| And hummed while Oliver cut bread.
 :::
 
-"Slip three and slip one," said Oliver with his mouth full. "The one is the other upside down. Three beats plus one beat. That gives nothing." He put down the spoon. "That gives *nothing*! And she's still turning!"
+## Is there always a silence?
 
-$$\text{slip 3}+\text{slip 1}=(0,-1,0)+(0,1,0)=(0,0,0)$$
+Does each machine have such a recipe, or did the draughtswoman choose two kind ones?
 
-"*x*³ plus *x*," said Alice. "That's the recipe."
+A plate of 3 by 3 has nine entries, so it is a list of nine numbers. Take the ten plates $I$, $J$, $J^2$, up to $J^9$. Ten lists of nine numbers are never independent. So there is a mixture of them that gives the plate of zeros, and not all numbers in it are 0. The numbers in this mixture are the coefficients of a recipe, and with $J$ in the place of $x$ it gives silence. It works in the same way for $n$ dials, with $n^2+1$ plates. In the next tale we shall see that far fewer are enough.
 
-"Was that luck again?" asked Dunmirra. "Like with the matchbox?"
+![Figure 3. Nine entries and ten plates. One of the plates must be a mixture of those before it, and this is a recipe that ends in silence.](figs/03-en.svg)
 
-Alice looked at the slips. There were four, and on each there were three numbers. She knew this. It had been on the first card that they had filled in down here, when all the panels lay on the floor. "It has to be so," she said. "Three dials, and so three slips can be new, each in its own way. For the fourth there's no room left. It's a mixture of the others at the latest then. And if it is a mixture, then I take that away from it, and nought is left."
+The count needs finitely many dials. On a shelf without end a machine can hum at each recipe.
 
-"So for Number Eight," said Oliver, "nine slips."
+Among all recipes that silence a machine, there are some of the smallest degree. Divide one of these by its leading coefficient, so that it begins with 1 times the highest power. The draughtswoman calls it the shortest recipe. The handbook calls it the **minimal polynomial** of the operator $T$ and writes $m_T$.
 
-"Nine at the most. Slip nought to slip eight."
+## The shortest one is in all the others
 
-He looked at the bald lever. He did not say it, but he worked it out, and one could see that he worked it out. Eight turns, at the most. He had made two hundred.
+The stoker came in for tea, and he had found an old card in his coat: $x^3-7x^2+16x-12$. It silenced $D$ too. Was that a second secret of the machine?
 
-## Two recipes and one machine
+The professor did what he had shown them in 5.1. He divided the old card by the shortest one, $(x-2)(x-3)=x^2-5x+6$:
 
-It got late. Euclid lay on the plate of the oranges. Oliver tried other starts, because it cost nothing and because it was so pleasant to have a machine that did what one wanted.
+$$x^3-7x^2+16x-12=(x-2)(x^2-5x+6)+0$$
 
-With 0, 0, 1 it was quiet after one beat. There the recipe was *x*, and that was all. With 1, 0, 0 it only went round, and slip two was slip nought upside down. There the recipe was *x*² + 1.
+Nothing was left, and the stoker's card was the shortest recipe with a detour.
 
-"And the start that we had was both together," said Oliver. "Then I'd simply have added the recipes. *x*² plus *x* plus one." He laid it out with the slips. "Nought, one, one," he read. "Hm."
+It is always so. Let $k$ be any recipe that silences $T$, and divide it by $m_T$. We get $k=q\,m_T+r$, where $r$ is 0 or shorter than $m_T$. Now put the machine in. $k(T)$ is silent, and $q(T)\,m_T(T)$ is silent, because $m_T(T)$ is. So $r(T)$ is silent too. But $r$ is too short for that: no recipe shorter than $m_T$ silences $T$, except 0. So $r=0$, and $m_T$ divides $k$.
 
-"You've added two recipes for silence," said Alice, "and you've got noise."
+![Figure 4. A silent card divided by the shortest one. What is left would be silent and shorter still, so nothing is left.](figs/04-en.svg)
 
-"I noticed that."
+It also follows that there is only one shortest recipe. If there were two, each would divide the other. They would have the same degree, both would begin with 1 times the highest power, and so they would be equal.
 
-"The first recipe makes only the one half silent. What does it do to the other half?"
+With this Alice could check whether $(x-2)^2(x-3)$ is the shortest recipe of $J$. The shortest one must divide it. There are two factors of degree 2. The first is $(x-2)(x-3)$, and it left a $-1$ in the plate. The second is $(x-2)^2$, and it does not silence $e_3$, because $J-2I$ leaves $e_3$ as it is. The factors of degree 1 are contained in these two, so they do not give silence either. All three factors are needed.
 
-"It turns it on by a beat. Oh. And the second recipe does its thing with the first half." He pushed the slips about. "Then not both at once. *One after the other*. First the *x*, and the third dial is quiet. Then with what's left the *x*² plus one. And what's nought already stays nought, whatever one does with it afterwards."
+::: {.verse}
+**The Shortest One**
 
-$$x\,(x^2+1)=x^3+x$$
+| Take any card that stops the hum,
+| Divide it by the shortest one.
+| The rest, if any, strikes it dumb
+| And would be shorter. There is none.
+:::
 
-"There it is again," said Alice.
+## What the shortest recipe knows
 
-![Figure 2. One start is quiet after x, the other after x² + 1. If one adds the recipes, both make a noise. If one does them one after the other, both are quiet.](figs/2-after.svg)
+The roots of $m_T$ are the eigenvalues of $T$. If $v$ is not 0 and $Tv=\lambda v$, then $m_T(T)v=m_T(\lambda)v$, as we saw in 5.2. This is 0, so $m_T(\lambda)=0$.
 
-"I've got another one," said Oliver a little later. "After four beats the two dials are back again. So slip five is slip one. *x*⁵ less *x*. That gives nought too." He was proud of the five.
+The other way round, look at the entry that spoiled the tea. The card $(x-2)(x-3)$ makes $-e_1$ of $e_2$, which is not 0. One more factor $x-2$ silences it, so $J(-e_1)=2\,(-e_1)$, and $-e_1$ is an eigenvector for 2.
 
-"It's longer," said Alice.
+It works in this way for each root $c$. Take one factor $x-c$ out of $m_T$. The recipe that remains is too short to silence $T$, so there is a push $v$ of which it makes something that is not 0. The factor $x-c$ silences this something, and so it is an eigenvector for $c$.
 
-"There may be hundreds of them."
+But the shortest recipe knows more than the list of the eigenvalues. $D$ and $J$ have the same eigenvalues 2 and 3, and their shortest recipes are $(x-2)(x-3)$ and $(x-2)^2(x-3)$. No change of basis can make $D$ out of $J$, because it changes the plate and leaves the recipe as it is. Look at two beats: in $P^{-1}JP\,P^{-1}JP$ the two in the middle cancel, and $P^{-1}J^2P$ is left. It is the same for each power, so $p(P^{-1}JP)=P^{-1}p(J)P$ for each recipe $p$. If $p(J)=0$, this is 0 too.
 
-Alice had begun to write already, one jar beside the other. She divided. The short recipe went into the long one *x*² less one times, and nothing was left over. She looked at this for a while.
+## Without any plate
 
-"Something else *couldn't* be left," she said. "Look. Your long one gives nought. The short one gives nought, however often I take it away. So the rest gives nought too. But the rest is shorter than the short one."
+The draughtswoman never computes a plate of nine entries. She gives a push and writes down what the dials show. For $e_2$ in the machine $J$ this is $(0,1,0)$, then $(1,2,0)$, then $(4,4,0)$. The first two are independent. The third one is a mixture of them, $(4,4,0)=4\,(1,2,0)-4\,(0,1,0)$. So $x^2-4x+4=(x-2)^2$ is the shortest recipe for this one push.
 
-"And there's nothing shorter," said Oliver. "Because that's the shortest. So it's nothing at all." He whistled. "So all of them are in the short one. I needn't look for the hundreds. I look for the *shortest*, and then I've got them all."
+| Push | What the dials show | Its shortest recipe |
+| --- | --- | --- |
+| $e_1$ | $(1,0,0)$, $(2,0,0)$ | $x-2$ |
+| $e_2$ | $(0,1,0)$, $(1,2,0)$, $(4,4,0)$ | $(x-2)^2$ |
+| $e_3$ | $(0,0,1)$, $(0,0,3)$ | $x-3$ |
 
-Euclid had put one paw on the slip with *x*³ + *x*. He did not take it away when they wanted to clear the table.
+Let $k$ silence the whole machine. Then it also silences $e_2$. Divide $k$ by $(x-2)^2$: the remainder silences $e_2$ and is shorter than the shortest recipe of $e_2$, so it is 0. In this way all three recipes of the table are factors of $k$. And a recipe that silences the three pushes of a basis silences each mixture of them. So one needs the shortest recipe in which all three are contained, their **least common multiple** $(x-2)^2(x-3)$. She has the recipe from a few readings and has not opened the box.
 
-## Four turns
+![Figure 5. The push on the second dial of J. The third reading is a mixture of the first two, and this mixture is the recipe (x − 2)².](figs/05-en.svg)
 
-On the twenty-fifth, shortly before midnight, they went over to Number Eight once more. Oliver wore gloves.
+## The road so far
 
-"She isn't where she was at the start," said Dunmirra. "She has made two hundred and three turns. Where do you want her? Back to slip nought?"
+![Figure 6. How one comes to the shortest recipe.](figs/06-en.svg)
 
-"Back to slip *three*," said Alice. "Nought to three we've got already."
+In a space of finite size each machine has one shortest recipe. It divides all others that silence the machine, and its roots are the eigenvalues. The power of a factor says how often this factor is needed.
 
-Dunmirra gave her a look for which other people have to work here for ten years. "What has been paid for is not thrown away," she said. She took slip two out of the pocket of her apron, smoothed it and laid it with the others. Then she put a key on each of the eight dials, one after the other, and set them back by hand to slip three.
-
-One turn. Something turned over in its sleep. "Four," said Alice and wrote. Then they sat down on the floor and looked if slip four was a mixture of the earlier ones. It was not. This took half an hour.
-
-One turn. Slip five was not a mixture either. One turn. Slip six was none. It was half past one by now, and Oliver said that perhaps it would need all nine.
-
-One turn. Ninety-three strokes were left. Alice worked, and Oliver worked, each on one side of the lamp, and they did not look over at each other. Then they both laid down their pencils.
-
-"It is one," said Oliver.
-
-They compared. One had it with minus signs, the other had brought everything to one side. It was the same.
-
-$$\begin{gathered}\text{slip 7}+\text{slip 6}+2\cdot\text{slip 5}\\{}+\text{slip 4}+\text{slip 3}=0\end{gathered}$$
-
-"That's eight sums," said Dunmirra. "One for each dial. Tired people make mistakes in eight sums." She pointed at the wall with her thumb. "Ask her."
-
-The cracked gauge had been watching too. Isolka's gauge knew nothing of recipes. It had just added up what the dials gave it, eight times in five days, and Alice had written that down at the edge of the slips.
-
-| Slip | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gauge | 7 | 1 | −4 | 0 | 4 | −2 | −1 | 1 |
-
-"One," said Oliver, "less one, less twice two, plus four, plus nought." He did it a second time from behind. "Nought!"
-
-![Figure 3. The cracked gauge as a witness. Above is what it showed on each slip. Below are the parts that the recipe takes from it, and they cancel.](figs/3-witness.svg)
-
-"She has never been quiet," said Alice. "Not once. And still she has a recipe for it."
-
-She wrote it down properly, with a *t* in place of the *x*, because it was about turns and no longer about tins. *t*⁷ + *t*⁶ + 2*t*⁵ + *t*⁴ + *t*³. It looked like something that somebody had made up. Slips nought, one and two did not appear in it at all.
-
-## Wherever you start
-
-"Now we know the riddle," said Oliver. It had stood on the door for five days, and he had walked past it each morning with a plate in his hand. "It's *it*! I leave you with nought, and nothing shorter can do it. And if others can too, then divide them by me."
-
-"There won't be a crumb," said Alice.
-
-"I would like to give it a name," said the professor, "now that you have caught it. It is called the **minimal polynomial**. That only means: the shortest recipe with nothing left."
-
-Dunmirra had already hung the lamp on her arm. She stopped once more. "How does it begin?" she asked. "The riddle?"
-
-Oliver opened his mouth and said the first line, and in the middle of it he slowed down.
-
-"*Wherever you start*," he said.
-
-They looked at slip nought. It was one start. They had taken what stood there when they came. Nobody had asked how many others there were.
+Oliver made new tea, and this time he waited for the hummer. While the water was getting hot, he did a sum. For ten dials the proof needs 101 plates with 100 entries each, and it says nothing about where to look. Is there a recipe that one can read off the plate at once?
 
 ## The mathematical secret
 
-Let $T$ be a linear machine and $v$ a start. The slips $v,Tv,T^2v,\dots$ are the **Krylov sequence** of $v$. In a space of dimension $n$ at most $n$ slips are independent. So one of the first $n+1$ is a mixture of the ones before, and the first time that this happens gives the shortest recipe $m_{T,v}$ with
+> **Existence.** Let $T$ be an operator on a space $V$ of finite dimension $n\geq1$ over a field $F$. There is a polynomial $p\neq0$ over $F$ with $p(T)=0$.
+>
+> **The minimal polynomial.** Among these polynomials exactly one has the smallest degree and leading coefficient 1. It is $m_T$.
+>
+> **Division.** For each polynomial $p$ over $F$: $p(T)=0$ if and only if $m_T$ divides $p$.
+>
+> **Roots.** A number $\lambda$ in $F$ is a root of $m_T$ if and only if it is an eigenvalue of $T$.
+>
+> **Similar matrices** $A$ and $P^{-1}AP$ have the same minimal polynomial.
 
-$$m_{T,v}(T)\,v=0$$
+The notation $p(T)=0$ means that $p(T)$ is the operator that sends each vector to 0. Two matrices are similar if they belong to the same operator in two bases.
 
-This is good for one start. For all starts at once one asks for $p(T)=0$. Such recipes exist too, as the plates $I,T,T^2,\dots$ lie in a space of dimension $n^2$. The shortest one, with the number 1 in front of its highest jar, is the **minimal polynomial** $m_T$.
+## Alice's notebook
 
-What Alice found with the long division holds for both of them. If $p(T)=0$, then divide: $p=q\,m_T+r$. So $r(T)=0$ too, but $r$ is shorter, and so it is nought:
+| Idea | Picture to remember | What it is for |
+| --- | --- | --- |
+| Existence | Ten plates with nine entries | Know that the search ends |
+| $m_T$ | Silence, and then tea | Describe a machine by one card |
+| $m_T$ divides $p$ | The stoker's old card | Test only a few recipes |
+| Remainder | Silent and too short, so 0 | The step in the proof |
+| Roots | The push $-e_1$ that was left is an eigenvector | Find eigenvalues |
+| A power of a factor | $e_2$ goes to $e_1$ and then to 0 | See the 1 above the diagonal |
 
-$$p(T)=0\quad\text{exactly if}\quad m_T\text{ divides }p$$
+## Think about it
 
-From this one sees how the starts fit together. Take a basis $v_1,\dots,v_n$. Each $m_{T,v_i}$ must divide $m_T$, and what makes all of the basis silent makes everything silent. So $m_T$ is the **least common multiple** of these recipes. One does not add them.
+1. What are the shortest recipes of $\begin{pmatrix}3&0\\0&3\end{pmatrix}$ and of $\begin{pmatrix}3&1\\0&3\end{pmatrix}$?
+2. In the plate $E$ of 3 by 3 each entry is 1. Compute $E^2$ and find the shortest recipe.
+3. The derivative is a machine on the endless shelf of all polynomials in $x$ over the fractions. Why does no recipe other than 0 silence it?
 
-In the minimal polynomial stand also the numbers of all the single directions. If $Tv=\lambda v$ and $v$ is not nought, then $0=m_T(T)v=m_T(\lambda)\,v$, so $\lambda$ is a root. The other way round it is true too: each root in the field is such a number.
-
-A machine that is silent by itself after some beats, so $N^k=0$, is called **nilpotent**. Its shortest recipe is a power of $t$ and nothing else.
-
-## Puzzles
-
-1. On the trainer lies the plate with the rows $2\;1\;0$ and $0\;2\;0$ and $0\;0\;3$. Find the shortest recipe for each of the three starts with one dial at 1 and the others at 0. What is the minimal polynomial of the plate?
-2. The plate with the rows $1\;-2$ and $0\;0$ has a recipe that is shorter than one would think. Find it. What does the machine do in its second beat?
-3. Oliver finds a recipe with twelve beats for the trainer of the tale, and it leaves nought from each start. He has mislaid it. Alice says: "One thing I know about it all the same. The number at the end, with no *x*, is nought." How does she know?
-
-::: answers
-**1.** For the first start $x-2$. For the second the slips are $(0,1,0)$, $(1,2,0)$, $(4,4,0)$, and the last is 4 times the middle one less 4 times the first one. So $x^2-4x+4=(x-2)^2$. For the third $x-3$. The least common multiple is $(x-2)^2(x-3)$. **2.** $x^2-x$. The second beat does the same as the first, so it changes nothing any more. Such a machine is called a projection. **3.** The recipe is a multiple of $x^3+x$, and each jar of that has at least one $x$. So each multiple has too.
+::: {.answers}
+**Answers.** 1. $x-3$ and $(x-3)^2=x^2-6x+9$. In the second one $A-3I$ has a 1 in the corner, and its square is 0. 2. Each entry of $E^2$ is $1+1+1=3$, so $E^2=3E$, and $x^2-3x=x(x-3)$ silences $E$. A recipe $x-c$ is not enough, because $E$ is not a multiple of $I$. 3. Let $a_jx^j$ be the lowest term of a recipe that is really there. Give it the push $x^j$. After $j$ beats this is $1\cdot2\cdots j$, a number that is not 0, and more beats give 0. So the result is $a_j$ times this number, and the machine hums.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Two tired children can work out by midnight if a slip is a mixture of the others, because there are few slips and whole numbers. With a hundred dials and rounded numbers it is a delicate business. After many beats the slips of a large machine point nearly in the same direction, and then a small mistake decides what is new and what is not.
+**A shipbuilder counts swings.** Aleksei Krylov was a Russian naval engineer. In 1898 he received the gold medal of the Institution of Naval Architects in London. As a naval officer he was once reprimanded, because in a speech he had asked the others to join his fight against "the rut in shipbuilding". In 1931 he published a paper on the frequencies of small oscillations. The usual way was to write out a determinant with an unknown in it. For more than five variables, he said, this was completely unrealizable in a direct way. So one should use methods that avoid the full determinant, and he gave one. It starts with one push, notes the readings beat after beat and looks for the mixture that gives 0, as the draughtswoman did with $e_2$.
 
-And that the dials stand at a nice whole number each time is due to the plate. Card number 1 says so: all its numbers are whole.
-
-## On the landing
-
-Oliver washed up in gloves. He said that this was the first time he had been glad of warm water.
-
-::: verse
-| I turned her two hundred times round,
-| and waited, and never was done.
-| She took seven beats and a sum on the ground
-| to add up to nothing but none.
-:::
-
-"That's not quite right," said Alice, who was drying. "*We* took them. She was only turning."
-
-"It's a poem," said Oliver.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Slip after slip**
-
-Aleksei Krylov was a mathematician, and in 1908 he became Russia's chief inspector for the building of warships. He wrote about the rolling and pitching of ships, and he put Newton's *Principia* into Russian. Once he called upon the naval officers at a large meeting to help him in his "fight against the rut in shipbuilding". For this he got an official reprimand. To the sitting of a high committee he brought technicians straight from the ships, so that they could back him up. In 1931 he wanted to know how machines shake. For more than five parts the old way with a determinant was hopeless. So he took one start and let it run, slip after slip.
-
-*Source: "Aleksei Nikolaevich Krylov", MacTutor History of Mathematics Archive, University of St Andrews.*
-:::
-
-::: card
-**At work today · The shortest register**
-
-Somebody shows you a long row of noughts and ones. What is the shortest machine that makes exactly this row, if each new sign is a fixed mixture of the last few? In January 1969 James Massey showed that one already had the answer without knowing it. Elwyn Berlekamp had found a method to repair damaged messages, step by step. Massey saw that it solves "the problem of synthesizing the shortest linear feedback shift register". So the one who repairs a message and the one who looks for the shortest recipe do the same sum.
-
-*Source: James L. Massey, "Shift-Register Synthesis and BCH Decoding", IEEE Transactions on Information Theory, volume IT-15, number 1, January 1969, page 122.*
-:::
-
-::: links
-**Next tale:** 5.4, *Never More Than Eight*, where Oliver proves everything in one line, and the line is a pity.
-
-**Look back:** 1.5, *Seven Lines through Nought*, where three was the only number that came out. And 5.1, *Dividing a Recipe*, for the rest that has to be shorter.
-
-**A postcard from the station N7** (Functional Analysis): *"Dear Oliver, we have been laying slips on the floor since spring, and each one is new. Our machine has endlessly many dials. Please tell us when to stop. Edmund & Sons, Endless Branch."*
-
-**In the Math3 Handbook:** A2, section 5.3, theorem `thm:minp-minimal-polynomial`, lemma `lem:minp-killing`, proposition `prop:minp-lcm`, algorithm `alg:minp-krylov`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Aleksei Nikolaevich Krylov", MacTutor History of Mathematics Archive.*

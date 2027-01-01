@@ -1,236 +1,170 @@
 ---
-title: The Meadow That Lets Nothing Out
+title: A Herd without Room
+form: 2
+quote: "I asked for one step of room. I was told that there were forty of us who had asked for the same step."
+by: "Sheep number 12 of a dream"
 ---
 
-::: sofar
-**The story so far.** Forty sheep and a goat are somewhere in the fog on a round meadow with a fence. The old ewe has come to the post in the middle, and there she got salt. The goat comes to no place. Alice and Oliver hear her on two ropes and call out her two numbers. The herder has taken out a cheese and a needle, and she has said: "Keep a map."
+On the third night the shepherd dreamed that he owned endlessly many sheep. They came through the gate one behind the other, each with a number painted on her back, and each of them made the same demand: no other sheep might stand nearer to her than one step.
+
+He woke up and lit the lamp. In the daytime he has seventeen sheep, and the meadow is round, with a fence at $100$ steps from the middle post. "Seventeen are no trouble," he said at breakfast. "But in the dream somebody began to shout. I should like to know which number she had."
+
+Oliver took the question seriously, as he takes most things that are said at breakfast. The meadow fits into a square that is $200$ steps long and $200$ steps wide. He cut this square into small ones, half a step long and half a step wide. There are $400\cdot400$ of them, which makes 160,000. The two places in a small square that are farthest apart are opposite corners, and their distance is $\sqrt{\frac14+\frac14}\approx0.71$ steps. So two sheep in the same small square would stand nearer to each other than one step. Each small square can hold one sheep at most, and sheep number 160,001, if not an earlier one, has no room left.
+
+![Figure 1. The square round the meadow is cut into small squares. Two places in the same small square are at most 0.71 steps apart.](figs/01-en.svg)
+
+If the sheep were content with a tenth of a step, the small squares would be smaller and there would be more of them, but still finitely many. Whatever distance the sheep demand, endlessly many of them never get it. Some two are nearer to each other than that.
+
+## Two are not yet a crowd
+
+Alice had a question of the same kind, from the evening before. Then the goat had wandered about in the fog with her bell, and her rings had followed no rule. Only one thing was known: not one ring came from outside the fence. After the dream it is certain that some two of these rings come from nearly the same spot. But tomorrow it may be another two, in another corner. Alice wanted more. She wanted one single place at which the rings crowd, so that each circle round it, however small, contains endlessly many of them. Mathematicians call such a place an **accumulation point**.
+
+In the last tale we called an endless list of places a sequence. If one keeps endlessly many of them, in their old order, one has a subsequence. So her question was: does every bell that stays inside the fence have a subsequence with a limit?
+
+She had drawn the map on a square sheet, with the middle post in its middle. The sheet stands for a square of $256$ steps, so there was room for the whole meadow, and each ring was a dot on it. She folded the sheet across and then folded it again the other way. When she opened it, the two folds had divided the map into four quarters, each $128$ steps long and wide.
+
+![Figure 2. The first hundred rings of the third evening, and the map after the first two folds.](figs/02-en.svg)
+
+Oliver counted the first hundred rings. The quarter in the south-west had $42$ of them, the one in the north-east had $41$, and the other two had $9$ and $8$. He was about to call the south-west the winner. But a hundred rings say nothing about endlessly many. The goat may move to the south-east tomorrow and stay there for ever.
+
+One thing is certain without any counting. If each of the four quarters had only finitely many rings, the whole map would have only finitely many. So at least one quarter has endlessly many, and we shall call such a quarter **busy**. Perhaps two are busy, or all four. Alice needs one. Suppose that the north-east is busy. Then she keeps it and forgets the other three.
+
+She does the same with this quarter. It is a square like the sheet, only smaller, and it has endlessly many rings. So one of its own four quarters is busy, and one of the four quarters of that one, and it goes on like this without end.
+
+![Figure 3. Each square is drawn as large as the sheet, and its busy quarter is coloured. The next square is this quarter.](figs/03-en.svg)
+
+| After this many rounds | Side of the busy square | Longest distance in it, the diagonal |
+|---:|---:|---:|
+| 1 | 128 | about 181 |
+| 2 | 64 | about 90.5 |
+| 3 | 32 | about 45.3 |
+| 8 | 1 | about 1.41 |
+| 12 | 1/16 | about 0.09 |
+
+The diagonal is $\sqrt2$ times the side, by Pythagoras, and the side is halved each time. So the squares become as small as anybody can ask.
+
+We must be honest here. Nobody can see from a part of the list which quarter is busy. In our pictures we guess it from the first rings. The reasoning only says that there always is a busy quarter, and this is enough.
+
+## One ring from each square
+
+Now Alice picked the rings. From the first busy square she took ring $5$. From the second she wanted a ring with a larger number, and there had to be one: endlessly many rings come from this square, and only five rings have a number up to $5$. She took ring $7$. From the third square she took ring $11$, then ring $16$, ring $67$ and ring $114$, always one from the next square and always a later one.
+
+![Figure 4. All these squares are busy, and the smaller ones have a deeper colour. Alice picks one ring from each, and the numbers of the rings grow.](figs/04-en.svg)
+
+Do these picked rings have a limit? The squares lie one inside the other. So all rings that she picks from the third square on lie in the third square, and any two of them are at most $45.3$ steps apart. All that she picks from the twelfth on are within $0.09$ steps of each other. This is what we called a Cauchy sequence in tale 2.2. Such a sequence has a limit, even if nobody can name it. Each square has its edge, so it is a closed set and keeps this limit. No second place lies in all of the squares: two different places are some distance apart, and sooner or later the diagonal is shorter than this distance.
+
+So the answer to Alice's question is yes. A set is called **bounded** if some circle, perhaps a very large one, goes round the whole of it, and a sequence is bounded if its places form a bounded set. Every bounded sequence has a subsequence that converges. This is the theorem of **Bolzano and Weierstrass**. The list needs no rule.
+
+There can be more than one crowd. On the second evening the goat went to and fro between an oak and an apple tree. Two quarters were busy then. One choice would have led Alice to the oak, and the other to the apple tree.
+
+::: {.verse}
+**The Herd of the Dream**
+
+| They came in single file at ten,
+|     And each one asked for space:
+| "One step between us, sir, and then
+|     I shall enjoy this place."
+|
+| He put the first upon the hill,
+|     The next beside the brook.
+| The thousandth found a corner still,
+|     However long it took.
+|
+| "I've room," he told the rest, "for some,
+|     For thousands, short and tall.
+| But if without an end you come,
+|     There is no room for all."
 :::
 
-It is hard to draw on a cheese when one has no table.
+## Oliver does it without folding
 
-The herder laid it on the back of the old ewe. The old ewe had just gone half of some way or other, and she was thinking. So she stood still. "Here's the post," said the herder and pointed at the middle of the cheese. "Here all around, that's the fence. And a hole is a ring."
+Oliver does not like to fold, because his folds are never straight. He remembered that a place converges when its first number and its second number converge, and he wanted to treat them one after the other. Alice's numbers, the steps to the east, all lie between $-100$ and $100$. He halves this interval again and again and always keeps a busy half. From each half he picks one ring, always a later one than before. So he gets endlessly many rings whose first numbers converge. The steps to the north can be treated in the same way.
 
-"Why a cheese?" asked Oliver.
+He tried it on an easy goat, who goes to and fro between $(40,\ 30)$ and $(-40,\ -30)$. For the east he kept the even rings, and the first numbers went to $40$. For the north he started afresh with the whole list and kept the odd rings, and the second numbers went to $-30$. Full of hope he carried the hay to $(40,\ -30)$. It lies $60$ steps from the one place of the goat and $80$ steps from the other, and she has never been there.
 
-"Paper gets wet."
+![Figure 5. Left: the east of some rings and the north of others make a place where nobody ever was. Right: first a narrow strip, and then only rings from this strip.](figs/05-en.svg)
 
-"And the cheese?"
+He had chosen twice from the whole list, and so he had the east of some rings and the north of others. The second time one may choose only among the rings that are left after the first time. The east keeps its limit, since every subsequence of a convergent sequence has the same limit. For places with three numbers he needs three rounds, and for places with $n$ numbers he needs $n$ rounds. So the theorem is true in every $\mathbb R^n$.
 
-"Gets eaten," said the herder. "Nobody ever ate a map up here."
+## Is the crowd in the meadow?
 
-The cheese was thirty centimetres across, and the meadow was six hundred metres across. So one centimetre was twenty metres. It rang, and she pricked.
+There is a place at which the rings crowd. But does it belong to the meadow? On the first evening the bell came nearer and nearer to the post of the goat at $(60,\ 80)$, which stands on the fence. Every subsequence went there too. If the meadow does not own its fence, this crowd gathers at a place outside the set.
 
-## A hundred holes
+A set $K$ is called **compact** if every sequence in $K$ has a subsequence with a limit that lies in $K$. At home a thing is compact if it is small and tightly packed. In mathematics a compact set may be as large as a country. What counts is that no bell can get away from it. In tale 2.5 we shall need this to find a highest place.
 
-The goat was offended. Somebody else had been given salt, and she had heard it. From ten o'clock on she rang about fifty times in an hour, and she no longer cared for what she had done in the morning. She rang where she liked.
+| The set | Bounded? | Closed? | A bell that gets away | Compact? |
+|---|---|---|---|---|
+| The round meadow with its fence | yes | yes | none | yes |
+| The round meadow without its fence | yes | no | the bell of the first evening, with the limit $(60,\ 80)$ | no |
+| The eastern path, without an end | no | yes | ring $k$ at $(k,\ 0)$ | no |
+| A curved hedge, all places with $xy=100$ and $x>0$ | no | yes | ring $k$ at $(k,\ 100/k)$ | no |
+| One single post | yes | yes | none | yes |
 
-The children had a lot to do. They pulled the ropes to the west and to the south too, and then their numbers got a minus. "A minus is cheaper than two more words," said the professor. And where the ropes came to an end, the herder held her head to one side and pricked without any number.
+![Figure 6. Five sets and the bells that get away from three of them.](figs/06-en.svg)
 
-"How do you know where that was?" asked Alice.
+The hedge is closed because the product of two converging numbers converges too: if all rings have $xy=100$, so has their limit. And the limit still has $x>0$: limits of positive numbers are not below $0$, and $x=0$ would give $xy=0$.
 
-"It's my goat," said the herder.
+The table has a pattern, and we can now give the reason for it. Suppose that a set is bounded and closed. Then each sequence in it has a convergent subsequence, because it is bounded, and the limit lies in the set, because closed sets keep their limits. So the set is compact.
 
-At noon there were a hundred holes. The herder took her knife. She cut once from north to south, and once from west to east, both times right through the post. The old ewe did not move.
+If the set is not bounded, somebody can ring at a place more than $1$ step from the middle post, then at one more than $2$ steps away, then more than $3$. No subsequence of this has a limit, because its late rings leave every circle. And if the set is not closed, then by tale 2.2 there is a sequence in it with a limit outside. All its subsequences have this same limit, so none of them has a limit in the set. In $\mathbb R^n$ a set is therefore compact exactly when it is closed and bounded. This is the theorem of **Heine and Borel**. The first description is about endless lists, which nobody can ever test. For the second one there are two questions: does the set own its whole edge, and is there a circle round all of it?
 
-"Four pieces," she said. "One we keep. Three we eat. It's noon."
+## Finitely many circles are enough
 
-![Figure 1. The cheese at noon. Each hole is one sound of the goat, and the cuts go through the post.](figs/3-cheese.svg)
+In many books the word is explained in another way. Cover a set completely with open sets, for example with open discs. There may be endlessly many of them. This is called an **open cover**. The set is compact if, for every open cover, one can choose finitely many of its sets that still cover everything.
 
-They counted the holes, and Alice made a table of it.
+The meadow without its fence fails this test. Cover it with the open discs round the middle post that have the radii $50$, $66\frac23$, $75$, $80$, in general $100\,(1-\frac1k)$. Each sheep is in one of these discs. But if you keep only finitely many, the largest of them stops before the fence, and a ring of grass stays uncovered.
 
-| Piece | Holes | The last one |
-|---|---|---|
-| Northeast | 60 | at 11:12 |
-| Northwest | 0 | none |
-| Southwest | 20 | just now |
-| Southeast | 20 | just now |
+![Figure 7. Discs that grow towards the fence. All together cover the meadow without its fence, but finitely many always leave a ring of grass.](figs/07-en.svg)
 
-"We keep the northeast," said Alice. "It has sixty. That's three times as many as in any other. She likes it there."
+In $\mathbb R^n$ this test gives the same compact sets as ours. We take that on trust here. The reason is in Chapter 5 of the volume G1, and we shall not use this test.
 
-"Thistles," said the herder, and she nodded.
+## The road so far
 
-"So we take the salt there and wait." Alice held out her hand for the piece. It was a good plan, and she had counted twice.
+![Figure 8. From the dream to the compact set.](figs/08-en.svg)
 
-Which piece would you keep, and what would you like to know first?
+That night the shepherd dreamed of the herd again. This time he counted seventeen sheep through the gate, shut it, and slept until the morning.
 
-## Not the most
-
-Oliver had eaten nothing since six o'clock, so he looked at the cheese more closely than the others.
-
-"There's something wrong with the thistles," he said. "They're finished."
-
-"Sixty holes!"
-
-"Yes, sixty. And sixty it was at twelve minutes past eleven as well. After that she never rang there again." He put his finger on the time in the table. "Sixty is many. But I don't want to know where she *was* most. I want to know where she doesn't stop."
-
-"Perhaps she stops everywhere," said Alice. "One piece after the other."
-
-"She can't." Oliver said it so fast that he had to think about why. "She goes on ringing. Let's say she goes on for ever. For that she has only these four pieces. If each of the four got its last hole at some time, then after the latest of the four she'd be silent. And she isn't."
-
-It rang. The herder pricked, southwest.
-
-"There," said Oliver. "So there's always a piece that never gets finished. At least one."
-
-"Here there are two," said Alice. She was already looking at the third column and not at the second. "Southwest and southeast. She rings in turn, once here and once there. Which one is right?"
-
-"Both. We need only one."
-
-"Southeast's the hay rack," said the herder. "She's eating there. Nobody comes to salt with his mouth full." So they ate the southeast. Oliver got the northwest, which had no holes at all, and he said that he was the only one with a whole piece. Alice ate the sixty holes. She did it slowly, because she had been so fond of them.
-
-## The crumb
-
-The southwest piece was left, and the herder cut it in four again.
-
-"The same question," said Oliver. "In which one does it go on?" And it went on in the one that lay at the post. They ate the other three. Then came the next cut, and the next. Each time the piece was half as wide, and each time there was one that did not get finished, and each time it was the one with the corner at the post.
-
-| Cut | The piece is as wide as | Holes until noon |
-|---|---|---|
-| 1 | 300 metres | 20 |
-| 2 | 150 metres | 19 |
-| 3 | 75 metres | 18 |
-| 4 | 37.5 metres | 16 |
-| 5 | 18.75 metres | 12 |
-| 6 | 9.4 metres | 3 |
-
-"Now *yours* is running out," said Alice. "Twenty, nineteen, eighteen, sixteen, twelve, three."
-
-"That's only until noon," said Oliver. "Look."
-
-The sixth piece lay on the tip of the knife. It was not half a centimetre wide. Three of its holes were from the morning, and while they were looking, it got another one. The herder had to take the finer end of the needle.
-
-![Figure 2. Six cuts. Of four pieces one is kept each time, and in each of them it goes on. All six have the same corner.](figs/3-cuts.svg)
-
-"And how big is that outside?" asked the professor.
-
-"From corner to corner thirteen metres and a bit," said Alice. She had calculated it without being asked. "So whenever she rings in this crumb, she's no further than that from the post. After ten cuts it would be less than one metre."
-
-They all looked into the fog. The fog looked as before.
-
-"But she doesn't come to the post," said Oliver, and now it was he who had doubts. "In between she's always at the hay. That's no limit. We've had that this morning."
-
-"*She* doesn't come," said Alice. "Every second ring does. If you listen only to those and put your fingers in your ears for the others, she's as good as the old ewe." She thought about it. "This morning I'd have said that a list goes to a place, or it doesn't. But there's something between the two. She can go nowhere, and still there's a place where she *crowds*."
-
-"And that place always exists," said Oliver. "Whatever she does. She may jump around as she wants. As long as she's in the cheese."
-
-"As long as she's in the cheese," said the professor, and he looked at the piece in his hand, of which only the rind was left. "May I ask a question about this?"
-
-## The rind
-
-"The rind stays on," said the herder.
-
-"Why?" asked the professor.
-
-"My cousin makes one without a rind. If you put that one on the table at noon, it's in the next valley in the evening." She said it as one speaks of a cousin.
-
-Alice did not laugh. She was holding the rind to the light. "The rind is the wire," she said. "Suppose it isn't part of it. And suppose she goes to the fence. She rings when there's still a metre missing, and then ten centimetres, and then one. Then she crowds *at the wire*. But the wire isn't meadow. In the lease it says *less than three*. Then she's always in the meadow, and the place where she crowds isn't."
-
-"She'd have got out," said Oliver, "without ever having been outside."
-
-"And if there's no fence at all," said Alice, "then she rings at one length, and at two, and at three, and at four. She never comes back. Then it's no use to cut. Of four pieces one is always as large as before."
-
-"So it needs both," said Oliver. "It must come to an end somewhere. And the end must be part of it."
-
-"That's what I said," said the herder. "A rind."
-
-![Figure 3. With a rind each endless row of holes must crowd somewhere in the cheese. Without one it gets out at the edge, or it runs away.](figs/3-rind.svg)
-
-The professor wrote a word on the paper of the cheese, and he tilted it so that they could read it: *compact*. "That is what one calls a meadow that lets nothing out," he said. "You are the first to explain it to me with a cousin."
-
-"Then our meadow isn't one," said Oliver. "With *less than*. Somebody would have to tell Edmund."
-
-But nobody told him just then, because he was out at the fence and selling something.
-
-::: {.play #keep-one-piece}
-![](figs/play-still.svg)
-
-**Keep one piece.** A goat rings, and each sound is a hole in the cheese. You see how many holes each quarter has. Listen on to a thousand sounds, and to ten thousand. Then keep one piece in which it goes on, and cut again. There are three goats. The second one knows two places where many holes mean nothing, and with the third one you will be surprised. On paper, draw a square, put sixty dots anywhere, cut it in four, and always keep the quarter with the most dots. How many cuts can you make and still be sure that there is a dot on your piece?
-:::
+Behind his house there is an old wall of earth, which becomes thinner and thinner until it ends beside a post. Oliver has walked to this post from twenty sides, always straight ahead, and each time the height of the ground went to $0$. The goat has walked to it as well, and she says nothing. If the height goes to $0$ along every straight way, does it go to $0$ for everybody who walks there? That is the next tale.
 
 ## The mathematical secret
 
-The cheese proves the **theorem of Bolzano and Weierstrass**, in the plane and also in every $\mathbb R^n$. If all places of a list lie in one large square, then there is a part of the list that converges.
+> **Bounded:** $A$ is bounded if there is an $R$ with $\lVert x\rVert\le R$ for all $x\in A$.
+>
+> **Theorem of Bolzano and Weierstrass:** every bounded sequence in $\mathbb R^n$ has a convergent subsequence.
+>
+> **Compact:** $K$ is compact if every sequence in $K$ has a subsequence that converges to a point of $K$.
+>
+> **Theorem of Heine and Borel:** a set $K\subseteq\mathbb R^n$ is compact exactly when it is closed and bounded.
 
-For the proof one cuts. Let the square have the side $L$. One of its four quarters contains infinitely many places of the list. Keep that one, and cut again. After $j$ cuts the piece has the side $L/2^j$, and two places in it are at most this far apart:
+How to read the signs: $\mathbb R^n$ is the set of all points with $n$ coordinates. The sign $\lVert x\rVert$ is the distance from $x$ to the middle post, the point with all coordinates $0$. The sign $\in$ says "is in", and $\subseteq$ says "lies completely in".
 
-$$\sqrt2\cdot\frac{L}{2^j}$$
+## Alice's notebook
 
-The pieces lie in each other and close in on one single place $a$. Now take from each piece one place of the list, each time a later one. This part of the list converges to $a$. In space one cuts into eight cubes, and in $\mathbb R^n$ into $2^n$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Bounded | One large circle round the whole set | Keep the bell from going away into the distance |
+| Busy quarter | Fold the map and keep a quarter with endlessly many rings | Find a crowd without knowing any rule |
+| Bolzano and Weierstrass | Squares one inside the other, one ring from each | Get a limit from any bounded list |
+| First the east, then the north | The hay at $(40,\ -30)$ | Choose the second time only from what is left |
+| Compact | No bell gets away | Be sure that the crowd is in the set |
+| Heine and Borel | The fence belongs to it, and it goes all the way round | Test a set with two questions |
 
-A set $K$ is **compact** if each list in $K$ has a part that converges to a place *in* $K$. The theorem of Heine and Borel says how to see it in $\mathbb R^n$: $K$ is compact exactly if it is **bounded** and **closed**. Bounded means that the cheese comes to an end. Closed means that the rind is part of it.
+## Think about it
 
-There is a second definition, with coverings: however you cover the set with open patches, finitely many of them are enough. In $\mathbb R^n$ it says the same thing. In larger worlds it is the better one, and there closed and bounded is not enough.
+1. A strip between two hedges consists of all places $(x,\ y)$ with $0\le x\le10$. Is it closed? Is it compact? If it is not, find a bell that gets away.
+2. Ring $k$ of a bell comes from $\bigl((-1)^k,\ \frac1k\bigr)$. At which places do its rings crowd?
+3. Two compact sets are put together. Is the result compact? And what about endlessly many compact sets together?
 
-## Try it at home: the slice of bread
-
-Take a square slice of bread and a list that never ends. Somebody says one pair of numbers after another, each from 0 to 10, and tries hard to be nowhere in particular. For each pair you make a dot with the tip of a knife. After thirty dots, cut the slice in four. Keep the quarter with the most dots and eat the others. Go on with the old dots and with new ones.
-
-Nobody can say numbers so cleverly that you end up without a dot on your crumb. Of thirty dots in four quarters, one quarter has at least eight. This is the same thought, for people who have to be finished before supper.
-
-## Puzzles
-
-1. Here are four sets: all places with $x^2+y^2\le9$; all places with $x^2+y^2<9$; the line $y=2x$; the three places $(0,0)$, $(1,2)$ and $(5,5)$. Which of them are compact?
-2. A goat rings at $\left(k,\frac1k\right)$ for $k=1,2,3,\dots$ Does she crowd anywhere?
-3. Alice's table says that the first piece has 20 holes and the sixth has 3. Somebody claims: "So the 30th piece will have none, and the proof is wrong." What do you answer?
-
-::: answers
-**1.** The first and the last. The disc without its edge is not closed, and the line does not come to an end. Three places are compact: if a list has only three places, it must be at one of them again and again. **2.** No. The east number gets larger than each number, and so any two late sounds are at least one length apart. The curve has its edge and is closed, but it is not bounded. **3.** The table counts only the first hundred sounds. The 30th piece has none of those, but among *all* sounds it has infinitely many. One has to wait longer, that is all.
+::: {.answers}
+**Answers.** 1. It is closed, because it has both hedges, but it is not bounded, so it is not compact. A bell with ring $k$ at $(5,\ k)$ gets away. 2. At $(1,\ 0)$, where the even rings go, and at $(-1,\ 0)$, where the odd rings go. 3. Yes, two together are closed and bounded again. With endlessly many this can fail. The single posts at $(1,\ 0)$, $(2,\ 0)$, $(3,\ 0)$ and so on are compact one by one, but together they are not bounded.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody can hear with a needle where a goat stands, not even if it is her own. And nobody can see from a hundred holes where it goes on *for ever*. The last holes of an hour are only a good sign. We know the rule of this goat because we made it. The proof does not need to know the piece. It only says that there is one.
+**A word without a reason.** Maurice Fréchet introduced the word "compact" in 1906, with a meaning close to ours. Not everybody liked it. Schönflies proposed something like "lückenlos", without gaps, but the short word stayed. Near the end of his long life Fréchet was asked why he had chosen it. He could only offer a guess, and he added: "This is a hypothesis because I have completely forgotten the reasons for my choice!"
 
-A real goat also does not ring for ever. A list has infinitely many terms, and a goat has a supper.
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", entry on compact, MacTutor.*
 
-## On the landing
+**Crabs that need the road.** Christmas Island in the Indian Ocean is a bounded place with a great number of red crabs. With the first rain of the wet season, usually in October or November, they leave their homes all over the island at the same time and march to the sea. Then parts of the roads are closed, and there are even bridges for crabs over the roads.
 
-The herder drove a nail into the post, high up, and hung the salt on it by a string.
-
-"Why so high?" asked Oliver.
-
-"One metre sixty," said the herder. "She reaches one metre twenty. I've measured it." She did not say what that had cost her. "If she gets at it, she eats all of it alone. Then I've got nothing left to call them with. Up there she only smells it. She stays, and they all come."
-
-They sat down in the grass with their backs to each other, so that they saw to all sides, which was to say nothing. Around the post there was still old snow from the winter, trodden and grey. Nobody paid any attention to it.
-
-Alice wrote on the paper of the cheese.
-
-::: verse
-| Now cut in four. Don't keep the piece
-| where most of all the holes have been.
-| Keep one in which they never cease,
-| and let the rind hold all within.
-:::
-
-It rang, not at the hay.
-
-"Every second one," whispered Oliver.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · He had forgotten why**
-
-The word *compact* for a set was brought in by the French mathematician Maurice Fréchet in 1906. He called a set by this name if each infinite part of it has at least one place where it crowds. Not everybody liked the word. Schönflies proposed *lückenlos*, "without gaps", or *abschliessbar*, "that can be closed". At the end of his life Fréchet no longer knew how he had come to the word. He supposed that he had wanted to avoid that "a solid dense core with a single thread going off to infinity" is called compact. "This is a hypothesis", he added, "because I have completely forgotten the reasons for my choice!"
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor, with the words of Fréchet from J.-P. Pier.*
-:::
-
-::: card
-**At work today · A cheese that is blind**
-
-In the United States the law says that Swiss cheese has holes. "It has holes or eyes developed throughout the cheese", it says there, after the figures for fat and water. The people who grade it call a hole an *eye*. For the best grade most of the eyes must be between three eighths and thirteen sixteenths of an inch wide, which is about one to two centimetres. They must be round or slightly oval, and spread evenly. If they crowd so much that only a thin leaf of cheese is left between them, the fault is called *cabbage*. And a cheese without any hole is called *blind*.
-
-*Source: United States Code of Federal Regulations, 21 CFR 133.195; USDA, "United States Standards for Grades of Swiss Cheese, Emmentaler Cheese", 2001.*
-:::
-
-::: links
-**Next tale:** 2.4, *Straight Is Not Enough*. The salt hangs high enough, as Oliver can prove in eight directions.
-
-**Look back:** N1 1.6, *The Boxes That Close In*, where one halved a line and not a cheese; N1 3.3, *The Gull That Always Comes Back*, where somebody else came to no place and still came back; G1 5.1, *A Thousand Rugs to Cover the World*, for the definition with the patches.
-
-**A postcard from the station G4** (Manifolds): *"Dear Alice, our country has no fence, no edge and no rind, and still nothing has ever got out. It is round. We sell the rind separately, to people who worry. Edmund & Sons, Branch for All Around."*
-
-**In the Math3 Handbook:** N2, section 2.3, theorem `thm:bolzano-weierstrass-rn`, definition `def:compact-rn` and theorem `thm:heine-borel`.
-:::
+*Source: Parks Australia, "Red crab migration", Christmas Island National Park.*

@@ -1,299 +1,179 @@
 ---
 title: Chiếc đồng hồ năm giờ
+form: 2
+quote: "Đồng hồ của tôi chưa sai bao giờ. Đồng hồ này ít giờ hơn đồng hồ nhà khác, nên cũng ít dịp sai hơn."
+by: "Ông Forsolk, thủ kho Xưởng Tối"
 ---
 
-::: riddle
-| Đổi hết lọ, ta vẫn nguyên,
-| bớt đi một lọ, khách liền về không.
-| Người trên đếm nửa là xong,
-| mà không nói dối. Đố ông: ta gì?
+Thang máy xuống Xưởng Tối chỉ có một nút, trên nút ghi XUỐNG. Bên dưới treo một tấm biển con: *Nút LÊN ở dưới kia.* Oliver đọc đi đọc lại hai lần, công nhận là không cãi vào đâu được, rồi bấm nút.
 
-*Chương 1. Nhà kho không cửa sổ*
+Đường xuống dài lắm. Đâu đó phía trên, Thung lũng Động cơ vẫn phì phò dưới nắng. Còn dưới này, từ thuở xưa, Những người đo đạc đầu tiên đã đục vào đá những gian xưởng mênh mông, và trong đó có những cỗ máy nhiều mặt số đến nỗi không ai vẽ nổi. Giáo sư Abel đã hứa cho Oliver và cô bé Alice xem một cỗ như thế. Nhưng chẳng ai đến gặp cỗ máy ấy với hai bàn tay trắng, giáo sư bảo. Trước hết phải qua nhà kho, xin lấy những con số.
+
+![Hình 1. Lối đi trước nhà kho. Ngọn đèn soi được chừng ba bước chân. Ba cánh cửa bên trái ghi số 3, số 8 và chữ "vô tận". Cửa kho và chiếc tủ đều gắn đồng hồ và tay quay.](figs/01-vi.svg)
+
+Mỗi ngọn đèn ở Xưởng Tối soi được chừng ba bước chân. Quá ba bước là bóng tối, một thứ bóng tối ấm áp thoảng mùi dầu máy và mùi bánh mì nướng. Ai cũng nói khẽ, vì ai cũng đang lắng nghe. Ở đây chưa ai nhìn thấy trọn một cỗ máy. Người ta đẩy máy một cái, ghé tai nghe, đọc mặt số rồi suy ra. Cửa cũng không đề tên. Cửa này ghi số 3, cửa kia ghi số 8, có cửa lại ghi "vô tận", và gió cứ lùa ra từ khe dưới cánh cửa ấy. Còn những con số kia đếm cái gì thì không thấy cửa nào nói.
+
+Cuối lối đi, ông thủ kho Forsolk ngồi trên ghế đẩu. Ông to ngang, và không bao giờ rời chỗ, để ai cần thì tìm là thấy. Một tay ông với tới cửa kho, tay kia với tới chiếc tủ đựng trà. Cả cửa lẫn tủ đều có ổ khóa gắn đồng hồ và tay quay, và khóa nào cũng bật mở ngay khi kim đồng hồ chỉ đúng số 1. Sau mỗi tay quay có một bánh răng thay được. Với bánh răng đang lắp, quay một lượt thì kim nhích thêm hai giờ, bên nào cũng vậy.
+
+"Cửa kho thì sáng nào tôi cũng mở," ông Forsolk nói. "Còn cái tủ, tôi quay đã mười một năm."
+
+Hai tay quay làm y như nhau, và kim nào cũng phải tới số 1. Tại sao chỉ có một khóa mở?
+
+## Hai ổ khóa
+
+Hai chiếc đồng hồ chỉ khác nhau một chỗ. Đồng hồ ở cửa kho có năm giờ, 0, 1, 2, 3 và 4, hết 4 lại về 0. Đồng hồ ở tủ trà có sáu giờ.
+
+Oliver chẳng cần đụng đến tay quay. Cậu giảng rằng mỗi lượt quay được hai giờ, vậy muốn được một giờ thì phải quay nửa lượt. Mà trên mặt đồng hồ không có số nào là một nửa. Suy ra không khóa nào mở được, và cửa kho sáng nào cũng mở chắc là do nhầm. Trong lúc cậu giảng, Alice đã quay tay quay ở cửa. Kim sang 2, sang 4, vượt qua số 0 rồi dừng ở 1. Cánh cửa cuốn lên như một tấm rèm.
+
+![Hình 2. Kim xuất phát từ 0, mỗi lượt quay nhích thêm hai giờ. Các số nhỏ đếm lượt quay. Trên đồng hồ năm giờ, sau ba lượt kim tới 1. Trên đồng hồ sáu giờ, sau ba lượt kim lại về 0.](figs/02-vi.svg)
+
+| Số lượt quay | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| Kim ở cửa kho, năm giờ | 2 | 4 | **1** | 3 | 0 | 2 |
+| Kim ở tủ trà, sáu giờ | 2 | 4 | 0 | 2 | 4 | 0 |
+
+Ba lượt, mỗi lượt hai giờ, là sáu giờ. Trên đồng hồ năm giờ, sáu giờ tức là trọn một vòng và thêm 1. Vòng trọn thì không tính, cho nên trên đồng hồ này $2\cdot3=1$. Còn ở tủ trà, sau ba lượt kim đã về chỗ cũ. Mười một năm quay tiếp, ông Forsolk chỉ gặp đi gặp lại ba con số 2, 4 và 0.
+
+::: {.verse}
+**Tủ trà của ông thủ kho**
+
+| Tủ trà sáu giờ tròn,
+| Quay một, kim đi hai.
+| Hai, bốn, về vạch cũ,
+| Cứ thế suốt đêm dài.
+|
+| Số một đứng lẻ loi,
+| Kim chẳng ghé bao giờ.
+| Mười một năm quay mãi,
+| Tách trà còn phải chờ.
 :::
 
-::: sofar
-**Chuyện đã qua.** Suốt một mùa hè dài ở Làng Mái Đỏ, Oliver và Alice đã học được rằng một dãy số là một mũi tên, một bảng số là một cỗ máy, và muốn biết một cỗ máy thì phải xem nó làm gì. Bây giờ đã là mùa thu, ngày hội ở thị trấn cảng đã xong, và chẳng ai có kế hoạch gì cho mùa đông. Sáng thứ Hai cuối cùng của tháng Mười Một, trong hộp thư có một tấm bưu thiếp in nguyên một dấu ngón tay cái màu đen. Trên đó viết: *Chỗ chúng tôi có một cỗ máy chưa ai từng nhìn thấy trọn vẹn. Xin đến trước khi hết tháng Hai. Nhớ cúi đầu.*
+## Gỡ lại một phép nhân đôi
+
+Alice vẽ xem phép nhân đôi đưa mỗi giờ của hai chiếc đồng hồ đi đâu.
+
+![Hình 3. Mỗi mũi tên đi từ một giờ tới giờ gấp đôi. Với năm giờ, mỗi giờ bên phải nhận đúng một mũi tên. Với sáu giờ, các giờ 0, 2, 4 nhận hai mũi tên, còn 1, 3, 5 không nhận mũi tên nào.](figs/03-vi.svg)
+
+Với năm giờ, mỗi giờ bên phải nhận đúng một mũi tên. Phép nhân đôi ở đây là một song ánh, nên ta đi ngược được mọi mũi tên, và đi ngược chính là chia đôi. Một nửa của 3 là 4, vì $2\cdot4=8$, mà 8 là trọn một vòng và thêm 3. Với sáu giờ thì 1 và 4 nhân đôi lên lại ra cùng một số. Ai thấy số 2 ở đó cũng không tài nào biết được số ấy từ đâu mà ra, nên không có cách nào gỡ lại phép nhân đôi.
+
+Với đồng hồ ở cửa kho, thậm chí chẳng cần nhìn mũi tên. Vì $3\cdot2=1$, nên cứ nhân với 3 là gỡ được phép nhân với 2. Một nửa của 3 là $3\cdot3=9$, và lại ra 4. Ở nhà, số làm được việc ấy là $\tfrac12$. Ở đây, số ấy là 3.
+
+Hai giờ có tích bằng 1 gọi là **nghịch đảo** của nhau. Một tập hợp số mà mọi số khác 0 đều có nghịch đảo gọi là một **trường**. Đây không phải ngôi trường có trống báo giờ ra chơi. Đây là một tập hợp số trong đó ta cộng, trừ, nhân, và chia cho mọi số khác 0, theo đúng những quy tắc đã học, mà không bao giờ phải bước ra ngoài tập hợp. Đồng hồ giữ được những quy tắc ấy, chẳng hạn $a(b+c)=ab+ac$, vì ta có thể tính như với số nguyên thường rồi đến cuối mới bỏ các vòng trọn. Trường có năm phần tử ký hiệu là $\mathbb F_5$. Trong trường ấy, ta giải phương trình y như ở nhà. Lấy $2x+1=4$. Bớt 1, còn $2x=3$. Nhân với 3, ta được $x=4$. Thử lại: $2\cdot4+1=9$, tức là 4.
+
+Vì sao phải trừ số 0 ra? Vì 0 nhân với số nào cũng bằng 0 chứ không bằng 1, trên đồng hồ này cũng như trong mọi trường.
+
+| Các số | Có chia được cho mọi số khác 0? | Là trường? |
+|---|---|---|
+| Số nguyên | không, một nửa của 1 không phải số nguyên | không |
+| Số hữu tỉ $\mathbb Q$, số thực $\mathbb R$, số phức $\mathbb C$ | có | có |
+| Mọi số $a+b\sqrt2$ với $a$, $b$ hữu tỉ | có, chẳng hạn $1/(1+\sqrt2)=\sqrt2-1$ | có |
+| Đồng hồ năm giờ | có: $1\cdot1$, $2\cdot3$ và $4\cdot4$ đều bằng 1 | có |
+| Đồng hồ sáu giờ | không, chẳng số nào nhân với 2 ra 1 | không |
+
+## Đồng hồ nào dùng được?
+
+Năm giờ thì được, sáu giờ thì hỏng, và Oliver đã kịp có ngay định luật: đồng hồ số lẻ thì tốt, số chẵn thì hỏng. Alice thử với chín giờ, mỗi lượt quay nhích ba giờ. Kim sang 3, sang 6 rồi về 0, không bao giờ gặp 1. Rồi cô lấy chiếc đồng hồ chẵn nhỏ nhất, chỉ có hai giờ 0 và 1. Số duy nhất khác 0 là 1, mà $1\cdot1=1$. Vậy là chẵn, mà vẫn là một trường.
+
+![Hình 4. Mọi tích trên đồng hồ năm giờ và sáu giờ. Với năm giờ, trừ hàng của số 0, hàng nào cũng có số 1. Với sáu giờ, hàng của 2, 3, 4 không có số 1, mà lại có số 0 ở chỗ không ngờ.](figs/04-vi.svg)
+
+Sáu giờ hỏng vì $2\cdot3=0$, trong khi cả 2 lẫn 3 đều khác 0. Chín giờ hỏng vì $3\cdot3=0$. Giả sử $a\cdot b=0$ mà cả $a$ và $b$ đều khác 0, và giả sử $a$ có nghịch đảo là $c$. Khi đó
+
+$$b=1\cdot b=(c\cdot a)\cdot b=c\cdot(a\cdot b)=c\cdot0=0,$$
+
+trái với điều $b$ khác 0. Vậy $a$ không có nghịch đảo. Chuyện này xảy ra trên mọi đồng hồ mà số giờ là tích của hai số nhỏ hơn.
+
+Bây giờ cho số giờ là một số nguyên tố $p$, và mỗi lượt quay kim nhích $a$ giờ, với $a$ khác 0. Có thể nào sau $i$ lượt và sau $j$ lượt, với hai số lượt $i<j$ và đều nhỏ hơn $p$, kim lại chỉ cùng một giờ? Nếu thế thì những lượt quay ở giữa làm thành các vòng trọn, tức là $p$ chia hết $a\cdot(j-i)$. Nhưng số nguyên tố đã chia hết một tích thì phải chia hết một trong các thừa số (điều này lấy từ chương về số nguyên tố ở tập F1), mà cả hai thừa số ở đây đều lớn hơn 0 và nhỏ hơn $p$, nên $p$ không chia hết thừa số nào. Vậy không thể có chuyện ấy. Các số lượt $0,1,\dots,p-1$ đưa kim tới $p$ giờ khác nhau, mà đồng hồ cũng chỉ có $p$ giờ. Kim ghé qua khắp lượt, và một trong những giờ ấy là 1.
+
+Tóm lại, các giờ của một chiếc đồng hồ làm thành một trường khi và chỉ khi số giờ là số nguyên tố.
+
+![Hình 5. Các đồng hồ từ 2 đến 12 giờ. Dưới mỗi đồng hồ hỏng là hai giờ có tích đúng bằng một vòng trọn, tức là bằng 0.](figs/05-vi.svg)
+
+## Khỏi cần tay quay
+
+Trên đồng hồ bảy giờ, số nào gỡ lại được phép nhân với 3? Có thể ngồi quay thử. Nhưng chỉ cần viết $7=2\cdot3+1$ là thấy ngay. Hai lượt quay đưa kim tới 6, còn thiếu một giờ nữa mới trọn vòng, nên ở đây $2\cdot3=-1$. Suy ra $(-2)\cdot3=1$, mà lùi hai giờ từ 0 là 5. Thử lại: $5\cdot3=15$, tức là hai vòng và thêm 1. Với đồng hồ lớn hơn, ta cứ lặp lại phép chia có dư như thế cho tới khi còn dư 1. Đó là thuật toán Euclid. (Con mèo đen của giáo sư, cũng tên là Euclid, không có ý kiến gì.)
+
+![Hình 6. Trên đồng hồ bảy giờ, hai lượt nhích 3 dừng trước số 0 một giờ. Năm lượt, tức là 7 bớt 2, thì dừng ở 1.](figs/06-vi.svg)
+
+Nhiều cuốn sách in trước năm 2007 có một chiếc đồng hồ như vậy ở bìa sau. Mã số sách loại mười ký tự có ký tự cuối cùng được tính trên đồng hồ mười một giờ: lấy 1 lần chữ số thứ nhất, 2 lần chữ số thứ hai, cứ thế tới 9 lần chữ số thứ chín, rồi cộng cả lại.
+
+![Hình 7. Mã số của một cuốn bách khoa toán học, 0-8493-9640-9. Các tích cộng lại được 207, tức là 18 vòng mười một giờ và thêm 9.](figs/07-vi.svg)
+
+Nếu người bán sách chép sai một chữ số, tổng sẽ thay đổi một lượng bằng vị trí nhân với độ sai. Trên mặt đồng hồ, cả hai thừa số này đều khác 0, mà 11 là số nguyên tố, nên lượng thay đổi cũng khác 0 và ký tự cuối không còn khớp. Nếu dùng đồng hồ mười giờ thì chép sai 2 đơn vị ở vị trí thứ năm làm tổng thay đổi 10, và chẳng ai hay biết.
+
+## Bao lâu thì về lại số 0?
+
+Bắt đầu từ 0, cứ cộng thêm 1 mãi. Cộng bao nhiêu lần thì về lại 0? Trong $\mathbb F_5$ là năm lần. Với số hữu tỉ thì chẳng bao giờ. Số lần ấy gọi là **đặc số** của trường, và nếu không bao giờ về lại 0 thì ta nói đặc số bằng 0.
+
+![Hình 8. Cứ cộng thêm 1: trên đồng hồ năm giờ, sau năm bước ta về lại 0. Với số hữu tỉ thì không bao giờ.](figs/08-vi.svg)
+
+Đặc số luôn bằng 0 hoặc là một số nguyên tố. Giả sử phải đúng sáu số 1 cộng lại mới ra 0 lần đầu. Khi ấy tổng của hai số 1 nhân với tổng của ba số 1 sẽ bằng 0, trong khi cả hai đều khác 0, mà ta vừa thấy một trường không cho phép điều đó. Số nào là tích của hai số nhỏ hơn cũng bị loại vì lẽ ấy. Khi đặc số bằng 2, một cộng một bằng 0. Ở đó mỗi số là số đối của chính mình, vì $x+x=(1+1)\cdot x=0$, và ai bảo "chia cho 2" tức là bảo chia cho 0.
+
+Đặc số không phải là số phần tử của trường. Có một trường gồm bốn phần tử mà đặc số bằng 2. Đó không phải là đồng hồ bốn giờ, vì trên đồng hồ ấy $2\cdot2=0$. Ta sẽ gặp trường này ở truyện 1.7.
+
+## Con đường đã đi
+
+![Hình 9. Con đường của truyện này. Tất cả xoay quanh một câu hỏi: có phải số nào khác 0 cũng có nghịch đảo?](figs/09-vi.svg)
+
+Còn lại chuyện hộp trà. Đồng hồ sáu giờ không đời nào thành một trường, nhưng Alice dò theo hàng của số 5 ở Hình 4 và thấy trong đó có số 1. Cô bèn xin một bánh răng khác, loại mỗi lượt nhích năm giờ. Kim sang 5, 4, 3, 2 rồi 1, và tủ bật mở. Sau mười một năm, trà đã đóng thành đá. Ông Forsolk ngắm nghía hồi lâu, rồi đem kê cho cửa kho khỏi sập xuống.
+
+::: {.verse}
+**Luật của tay quay**
+
+| Số giờ là nguyên tố,
+| Kim ghé khắp một vòng,
+| Thế nào cũng gặp một,
+| Gặp một là cửa thông.
+|
+| Số giờ là hợp số,
+| Có bánh sớm về không,
+| Quay mãi chẳng gặp một,
+| Đứng ngoài cửa mà trông.
 :::
 
-Thang máy đi xuống mất mười một phút. Sau bảy phút, Oliver thôi không nói "chắc sắp đến rồi" nữa.
-
-Con tàu đã thả họ xuống giữa một đường hầm và chẳng giải thích gì cả. Ở đó có một tấm ván, một sợi cáp và một cái lồng sắt. Bây giờ đường hầm đã ở tít trên cao. Có tiếng nước nhỏ giọt. Mèo Euclid ngồi trong giỏ của Alice, hai tai cụp xuống, ra vẻ một con mèo chưa được ai hỏi ý kiến.
-
-"Lần trước ông xuống đây, ông còn là sinh viên," giáo sư Abel nói. "Hồi ấy cũng tối."
-
-Cái lồng dừng lại êm đến nỗi họ chỉ nhận ra nhờ những giọt nước. Chúng không rơi ngang qua họ nữa mà rơi xuống ngay dưới chân, vào một cái bình năm lít. Oliver quen cái bình này từ một chuyến phiêu lưu khác, và cậu mừng vì gặp được người quen.
-
-Bên ngoài có một ngọn đèn, và phía trên ngọn đèn là một người phụ nữ cao lớn, lưng hơi khom, như thể trần nhà từng có lần nhắc nhở bà. Bà đeo tạp dề da, trong túi có phấn.
-
-"Dunmirra," bà nói. "Tôi là trưởng xưởng. Đèn đây. Các cháu cứ giữ."
-
-"Mỗi người một cái ạ?" Oliver hỏi.
-
-"Một cái," Dunmirra nói.
-
-## Mỗi lần ba cái
-
-Bà vừa đi vừa không nói gì. Đi ngang qua thứ gì trong bóng tối bà cũng đặt tay lên một cái, và có lần bà nói "chào buổi tối" với một vật có dây đai. Ngọn đèn soi được ba bước nền nhà. Phía trước ba bước ấy thì chưa có nền, còn phía sau thì nền đã hết.
-
-Rồi bà dừng lại. "Đấy," bà nói.
-
-Trên tường có ba mặt số, mỗi cái to bằng cái đĩa, với những chiếc kim đồng mảnh đứng im phăng phắc.
-
-"Tất cả chỉ có thế thôi ạ?" Alice hỏi.
-
-"Đèn chỉ soi được có thế thôi," Dunmirra nói.
-
-Thế là Oliver cầm đèn đi sang phải. Ở đó có mặt số thứ tư, rồi thứ năm và thứ sáu. Nhưng bây giờ ba cái đầu tiên biến mất, và Alice, vẫn đứng nguyên chỗ cũ, cũng biến mất theo. Cậu đi dọc hàng mặt số hai lượt, tay lần theo tường, miệng đếm to, và cuối cùng cậu chắc chắn được một điều.
-
-"Tám," cậu nói. "Nhưng cháu có thấy tám cái bao giờ đâu. Cháu thấy ba cái, rồi ba cái, rồi hai cái."
-
-"Chưa ai thấy nhiều hơn," Dunmirra nói. Bà nhắm mắt, đặt hai ngón tay lên lớp vỏ sắt như bác sĩ bắt mạch. "Nó tên là Số Tám. Phanh của nó khóa bốn mươi năm nay rồi."
-
-"Thế Số Một đến Số Bảy ở đâu ạ?"
-
-"Tìm mãi không ra."
-
-![Hình 1. Một ngọn đèn chỉ làm được đến thế. Oliver nhìn thấy mặt số thứ tư, thứ năm và thứ sáu. Những cái kia cũng ở đó, nhưng ta đành phải tin lời cậu.](figs/1-dials.svg)
-
-Ở mặt số thứ nhất có một cái thẻ giấy buộc dây. Alice xoay nó ra phía đèn. *Sắt vụn. Đêm cuối tháng Hai. Edmund & Sons.*
-
-"Ở đây có một quy định," Dunmirra nói. "Cái gì không có bản vẽ và không có công dụng thì là sắt vụn. Bản vẽ thì mất rồi. Công dụng thì chẳng ai biết." Bà nói câu ấy với cỗ máy, nghe như một lời xin lỗi. "Người ta trả tiền theo cân."
-
-Một lúc lâu không ai nói gì. Nghe rõ cả tiếng nước nhỏ vào bình.
-
-Alice ngước nhìn chiếc kim mà cô thấy được, rồi nhìn sang phải, nơi còn bảy chiếc nữa. Cô không thích chuyện một vật bị đem cân bởi những người không biết nó là gì. "Bọn cháu muốn nhìn thấy nó trọn vẹn," cô nói. "Cả tám cái cùng một lúc. Trước khi hết tháng Hai."
-
-"Với một ngọn đèn," Dunmirra nói. Bà mở mắt ra nhìn hai anh em, hết người này đến người kia. "Ai ăn cơm ở đây thì làm việc ở đây," bà nói. "Tôi có một cái kho mà không ai tìm được thứ gì trong đó. Các cháu xếp nó cho có trật tự thì được ở lại với Số Tám đến khi người ta tới cân. Thứ Bảy này, đúng trưa, người chở dầu sẽ đến."
-
-"Dầu thì liên quan gì đến cái kho ạ?" Oliver hỏi.
-
-"Người ta phát dầu cho từng kệ," Dunmirra nói. "Không ai phát dầu cho một đống."
-
-## Người thủ kho đứng im
-
-Nhà kho không có cửa sổ, và có khi cũng chẳng có tường. Nó có một cánh cửa, bên cạnh treo một tờ lịch. Lịch ghi tháng Mười Một, và từ tờ lịch có một sợi dây mảnh chạy vào trong tường. Sau đó là cái đống.
-
-Đó là loại đống bắt đầu ngay dưới chân ta, và đến chỗ ánh đèn hết thì nó vẫn còn. Trong đống có lọ, có thanh sắt, có tấm đồng, có những cái hộp đựng thứ gì kêu tích tắc. Ở giữa, trên đúng một mét vuông nền sạch sẽ, có một người đàn ông to ngang, đội mũ dạ, quàng hai cái khăn.
-
-"Forsolk," người đàn ông chậm rãi nói. "Bác không đi lại đâu, mong mọi người đừng phiền. Trong bóng tối, người đứng im là thứ duy nhất mà ta còn tìm lại được."
-
-"Bác đứng đây bao lâu rồi ạ?" Oliver hỏi.
-
-"Từ hồi mùa xuân." Ông ngẫm nghĩ. "Cái gì bác cũng tìm ra, miễn là đừng ai dọn."
-
-Ông chìa ra một tờ giấy. Đó là tờ khai của người chở dầu. Mỗi kệ được một dòng, và phía trên các dòng là bốn câu hỏi.
-
-| | |
-| --- | --- |
-| 1 | Kệ này đếm bằng những con số nào? |
-| 2 | Trên kệ có đúng cả mười điều luật không? |
-| 3 | Những lọ nào đứng ở hàng đầu, sao cho đơn hàng nào cũng chỉ có đúng một cách lấy? |
-| 4 | Hàng đầu có mấy lọ? |
-
-"Từng chữ thì cháu hiểu," Alice nói.
-
-"Đó là ưu điểm lớn nhất của tờ khai," Forsolk nói. "Những Người Đo Đạc Đầu Tiên cho mỗi kệ một thứ số riêng. Bảng công tắc thì đếm bằng đồng hồ hai giờ. Có thứ đếm bằng năm giờ, có thứ sáu giờ. Đồng hồ nằm trong cái thùng kia, bác nghĩ thế. Bác chưa bao giờ biết chúng để làm gì, trừ mấy cái ở vòi dầu."
-
-Có hai vòi dầu, chìa ra từ hai cái thùng sắt cao bằng ngôi nhà. Trên cả hai thùng đều ghi: *Dầu thượng hạng*. Vòi nào cũng có một tay kéo, và ở chỗ đáng lẽ là ổ khóa thì có một chiếc đồng hồ nhỏ. Đồng hồ bên trái có năm giờ, đồng hồ bên phải có sáu giờ. Chẳng cái nào có số mười hai. Trên đỉnh mỗi cái là số không.
-
-"Trong thùng còn bao nhiêu?" giáo sư hỏi.
-
-Forsolk chẳng cần nhìn. "Thùng trái còn đủ cho một ngọn đèn trong năm ngày. Thùng phải còn đầy nguyên."
-
-"Vậy mình dùng thùng phải," Oliver nói.
-
-"Ừ," Forsolk nói. "Bốn mươi năm nay bọn bác vẫn đang dùng nó đấy."
-
-## Hai nấc
-
-Cách làm là thế này. Kéo tay kéo xuống một nấc thì một bánh răng phía sau đẩy kim đi ba giờ. Hai vòi dùng bánh răng giống hệt nhau. Muốn kéo bao nhiêu nấc cũng được. Khi nào kim đứng ở *một* thì dầu chảy. Còn buông tay ra thì kim nhảy về số không.
-
-Alice chọn vòi bên trái, vì số ấy nhỏ hơn. Một nấc, kim đứng ở ba. Thêm một nấc: bốn, không, một. Trong ống có tiếng ho khẽ, rồi dầu chảy vào đèn, sánh và vàng.
-
-"Ba với ba là sáu," Oliver nói, "mà ở đây sáu là một. Vì sau bốn là đến không."
-
-"Hai lần ba là một," Alice nói. Cô nói lại lần nữa, vì cô thích nghe câu ấy.
-
-$$2 \cdot 3 = 6 = 5 + 1, \qquad\text{nên trên đồng hồ này}\quad 2 \cdot 3 = 1.$$
-
-Rồi Oliver xoa hai tay vào nhau và nắm lấy tay kéo bên phải. Cậu có linh cảm tốt. Sáu là một con số đứng đắn. Nó chia đôi được, chia cho ba người cũng được, và đồng hồ nào cậu tin cậy cũng có số giờ chẵn. Còn với số năm thì chẳng làm ăn gì được.
-
-Một nấc: ba. Hai nấc: không. Ba nấc: ba.
-
-"Phải kiên nhẫn một chút," Forsolk ân cần nói. Sau lưng ông có một tấm bảng dựa vào thùng dầu, chi chít những vạch nhỏ. "Ông bác của bác kéo được đến bốn nghìn nấc. Hồi ấy ông bị cảm, chẳng có việc gì khác để làm."
-
-Bốn nấc: không. Năm nấc: ba. Oliver kéo chậm dần.
-
-![Hình 2. Cùng một bánh răng trên hai chiếc đồng hồ. Bên trái, kim đến ba, đến một, đến bốn, đến hai rồi về nhà. Bên phải, kim đến ba rồi về nhà.](figs/1-clocks.svg)
-
-"Dừng lại đi anh," Alice nói. "Anh đi hết mọi nơi rồi."
-
-"Anh mới đến có hai chỗ!"
-
-"Thì em nói thế mà. Anh ở không, rồi sang ba, rồi lại về không. Mà từ không thì nó sang ba. Nó có nghĩ ra được chỗ nào khác đâu." Cô nhìn tấm bảng đầy vạch. Phải đến hai mươi nghìn vạch, viết bằng năm nét tay khác nhau. "Không phải là lâu đâu, bác Forsolk ạ. Dầu không bao giờ chảy cả."
-
-Forsolk bỏ mũ xuống. Ông cầm nó một lát, rồi lại đội lên.
-
-"Ông bác của bác," ông nói, "mà nghe được thì mừng lắm. Ông cứ tưởng tại mình."
-
-"Hay mình khoan một cái lỗ?" Oliver nói.
-
-"Khoan vào dầu đèn," Dunmirra nói từ phía cửa, "dưới ánh một ngọn đèn." Và chuyện ấy dừng ở đó.
-
-## Một thùng đồng hồ
-
-Vậy là họ có dầu cho năm ngày, một cái đống và một tờ khai bốn câu hỏi. Họ ngồi xuống hai cái thùng gỗ và kéo thùng đồng hồ lại gần ánh đèn.
-
-Từ hai giờ đến chín giờ, mỗi loại có một chiếc. Chiếc nào cũng kèm một bộ bánh răng: cái đẩy kim đi một giờ, cái đẩy đi hai giờ, cứ thế cho đến cái đẩy đi gần trọn một vòng, chỉ thiếu một giờ.
-
-"Cái kệ thì cần gì ở đồng hồ nhỉ?" Alice hỏi.
-
-"Cần cộng được," Oliver nói. "Cái đó thì chiếc nào cũng làm được. Rồi nhân nữa. Một thứ lấy hai lần, một thứ lấy ba lần."
-
-"Và cần quay lại được." Cô đang nghĩ về cái vòi bên trái. "Nếu có người làm nó to lên gấp ba, thì mình phải đưa được nó về như cũ. Với năm giờ thì mình nhân đôi là xong. Gấp ba rồi gấp hai, thế là bằng một. Còn với sáu giờ mà ai đã gấp ba rồi thì..."
-
-"Thì nó ở ba hoặc ở không, và hết đường về," Oliver nói. "Vậy đồng hồ dùng được cho kệ khi bánh răng nào của nó cũng đến được số một. Số sáu thì hỏng. Thế là mọi số chẵn đều hỏng! Tại chúng chia đôi được đấy." Cậu không phải người cứ bám lấy ý kiến cũ. "Còn số lẻ thì tốt."
-
-Nửa phút là cậu phân loại xong cả thùng, hai, bốn, sáu, tám sang trái, ba, năm, bảy, chín sang phải, rồi cậu phủi tay.
-
-Đến lượt bạn. Trong mỗi nhóm của cậu có một chiếc xếp nhầm. Hãy vẽ những vòng tròn hai giờ, ba giờ, bốn giờ và cứ thế, chọn một bánh răng rồi nhảy. Đồng hồ nào có bánh răng không bao giờ đến số một?
-
-Alice bắt đầu từ chiếc nhỏ nhất. Đồng hồ hai giờ chỉ có một bánh răng. Không, một. "Mới một nấc nó đã ở một rồi," cô nói. "Số chẵn, mà vẫn tốt."
-
-Oliver nhìn nó đầy nghi ngờ. Cho chắc ăn, cậu lấy chiếc lớn nhất trong nhóm bên phải. Cậu lắp bánh răng ba. Ba, sáu, không.
-
-"Nhưng chín là số lẻ mà," cậu nói.
-
-"Ba, sáu, không," Alice nói. "Thế nếu không xuất phát từ không thì sao? Anh thử từ một xem."
-
-"Một, bốn, bảy, một."
-
-"Còn từ hai?"
-
-"Hai, năm, tám, hai." Cậu cúi hẳn xuống. "Vòng nào cũng dài bằng nhau. Phải thế thôi. Vẫn là một vòng ấy, chỉ xoay đi một chút. Và chúng không chạm nhau, vì hai vòng mà có chung một giờ thì từ đó chúng phải đi cùng nhau luôn."
-
-"Anh viết chúng thành từng hàng đi," Alice nói.
-
-$$\begin{matrix} 0 & 3 & 6 \\ 1 & 4 & 7 \\ 2 & 5 & 8 \end{matrix}$$
-
-Hai anh em nhìn. Đó là một khay chín giờ, rộng ba, dài ba.
-
-"Hình chữ nhật," Alice nói. "Các giờ trên đồng hồ nằm thành hàng, hàng nào cũng dài như nhau. Kim mà về nhà quá sớm thì có hơn một hàng, thế là thành hình chữ nhật." Mặt cô tái đi vì hồi hộp. "Nhưng năm thứ thì *không* xếp thành hình chữ nhật được! Chỉ được đúng một hàng dài thôi. Vậy với năm giờ chỉ có một vòng, và vòng ấy đi qua tất cả. Nó buộc phải đi qua số một. Bánh răng nào cũng thế."
-
-![Hình 3. Các vòng đi trên ba chiếc đồng hồ. Chín giờ với bánh răng ba thành ba vòng. Tám giờ với bánh răng hai thành hai vòng. Bảy giờ không xếp được vào khay, nên bánh răng nào cũng chỉ có một vòng.](figs/1-walks.svg)
-
-"Hai, ba, năm và bảy," Oliver nói. Cậu đẩy mấy chiếc đồng hồ qua lại trên sàn. "Bốn là hai nhân hai. Sáu là hai nhân ba. Tám là hai nhân bốn." Cậu ngả người ra sau. "Toàn số nguyên tố. Anh không ngờ gặp *chúng* ở dưới này."
-
-"Chúng len được vào mọi nơi," giáo sư Abel nói. Từ nãy ông ngồi trên một cái xô úp ngược, Euclid nằm trên đùi, và mắt ông sáng lên. "Bây giờ ông có một từ cho cái đó, nếu các cháu muốn lấy. Đưa sớm hơn thì nó cũng chỉ đứng vướng chỗ thôi."
-
-Hai anh em muốn lấy.
-
-"Một kho số trong đó ta cộng, trừ, nhân theo những quy tắc quen thuộc, và từ số nào khác không ta cũng quay về một được, thì gọi là một *trường*. Các phân số là một trường. Các số nguyên thì không phải, vì nhân ba với số nguyên nào để được một? Còn chiếc đồng hồ năm giờ của các cháu là một trường. Nó nhỏ, nhưng không thiếu thứ gì."
-
-Forsolk đã rút từ dưới mũ ra một cây bút chì. Trên tờ khai, cạnh câu hỏi thứ nhất, ông viết *hai, ba, năm, bảy*. Việc đó mất một lúc. Rồi ông quay sang thùng dầu bên phải, vỗ nó một cái thân tình. Tiếng nghe chẳng rỗng chút nào.
+Qua khung cửa mở, họ nhận ra ba dãy kệ. Kệ thứ nhất chất những bộ số, kệ thứ hai chất những công thức, còn từ kệ thứ ba có một sợi cáp chạy tuốt vào bóng tối, tới một cỗ máy có tám mặt số. Một bộ số, một công thức và một mặt số thì có điểm gì chung, mà người ta lại xếp cả vào sau cùng một cánh cửa?
 
 ## Bí mật toán học
 
-Trên đồng hồ $n$ giờ, ta tính như với số nguyên và chỉ giữ lại số dư khi chia cho $n$. Vậy trên đồng hồ năm giờ thì $3 + 4 = 2$ và $3 \cdot 4 = 2$, vì 7 và 12 đều dư 2. Mọi quy tắc quen thuộc vẫn đúng, trừ một điều còn phải xem lại: số $a$ nào khác không cũng có một bạn $b$ với $a \cdot b = 1$. Người bạn ấy gọi là *nghịch đảo* của $a$, và chia cho $a$ tức là nhân với $b$.
+> Một **trường** là một tập hợp $F$ có phép cộng, phép nhân và hai phần tử khác nhau $0$ và $1$ sao cho:
+>
+> 1. Với mọi $a,b,c$ thuộc $F$: $a+b=b+a$ và $ab=ba$, $(a+b)+c=a+(b+c)$ và $(ab)c=a(bc)$, và $a(b+c)=ab+ac$.
+> 2. Với mọi $a$ thuộc $F$: $a+0=a$ và $1\cdot a=a$, và có một phần tử $-a$ thuộc $F$ sao cho $a+(-a)=0$.
+> 3. Với mỗi $a\ne0$ thuộc $F$, có một phần tử $a^{-1}$ thuộc $F$, gọi là **nghịch đảo** của $a$, sao cho $a\cdot a^{-1}=1$.
+>
+> **Hai số khác 0 thì có tích khác 0:** trong một trường, nếu $ab=0$ thì $a=0$ hoặc $b=0$.
+>
+> **Đồng hồ:** các số $0,1,\dots,n-1$ với phép cộng và phép nhân theo modulo $n$, với $n\ge2$, làm thành một trường khi và chỉ khi $n$ là số nguyên tố. Khi $p$ là số nguyên tố, trường này ký hiệu là $\mathbb F_p$.
+>
+> **Đặc số:** đặc số của $F$ là số $n\ge1$ nhỏ nhất sao cho tổng $1+1+\dots+1$ gồm $n$ số $1$ bằng $0$. Nếu không có số $n$ nào như vậy thì đặc số bằng $0$. Đặc số bằng $0$ hoặc là một số nguyên tố.
 
-Nếu $n$ viết được thành $a \cdot b$ với hai số nhỏ hơn, thì trên đồng hồ $a \cdot b = 0$. Vòng đi với bánh răng $a$ về nhà sau $b$ nấc. Nó chỉ gặp những bội của $a$, và số một không nằm trong đó. Vậy $a$ không có nghịch đảo.
+Cách đọc các ký hiệu: "modulo $n$" nghĩa là chỉ giữ lại số dư khi chia cho $n$, như đồng hồ bỏ đi những vòng trọn. Ký hiệu $a^{-1}$ là nghịch đảo của $a$, còn $b/a$ viết gọn cho $b\cdot a^{-1}$. Ở chỗ người đọc có thể không nghĩ tới đồng hồ, ta viết $2\cdot3\equiv1\pmod5$ và đọc là "2 nhân 3 đồng dư với 1 theo modulo 5".
 
-Nếu $n$ là số nguyên tố, ta lấy một bánh răng $a$ bất kỳ khác không. Mọi vòng đi với bánh răng ấy dài bằng nhau, và hai vòng khác nhau không có chung giờ nào. Vậy độ dài của chúng là ước của $n$. Nó không phải là 1, vì kim có nhúc nhích. Vậy nó là $n$, vòng ấy đi qua mọi giờ, trong đó có giờ *một*. Đồng hồ $n$ giờ là một **trường** đúng khi $n$ là số nguyên tố. Khi ấy người ta viết nó là $\mathbb{F}_n$. Với $\mathbb{F}_5$ thì muốn chia chỉ cần chừng này:
+## Sổ tay của Alice
 
-| bánh răng | 1 | 2 | 3 | 4 |
-| --- | --- | --- | --- | --- |
-| số nấc để đến một | 1 | 3 | 2 | 4 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Trường | Ổ khóa mà bánh răng nào cũng tìm ra số 1 | Giải phương trình bằng bốn phép tính |
+| Nghịch đảo | Mũi tên có thể đi ngược | Làm phép chia |
+| Đồng hồ có số giờ nguyên tố | Kim ghé qua khắp các giờ | Tính chính xác với hữu hạn số |
+| Đồng hồ có số giờ là hợp số | $2\cdot3=0$, và hộp trà nằm lại trong tủ | Hiểu vì sao có khi không chia được |
+| Đặc số | Những số 1 cộng mãi thì về 0, hoặc không bao giờ | Hỏi trước xem có chia đôi được không |
 
-::: verse
-| Ba với ba là sáu, sáu thành một rồi,
-| hai nấc thôi là dầu chảy vàng trôi.
-|
-| Ba với ba là sáu, sáu thành số không,
-| bốn mươi năm kéo mãi, được mấy giọt trông?
+## Thử nghĩ xem
 
-*Viết bằng phấn trên hai thùng dầu, bên trái và bên phải. Câu bên phải có năm nét tay khác nhau.*
+1. Một chiếc đồng hồ có mười ba giờ. Hãy tìm nghịch đảo của 4 mà không dùng tay quay, rồi giải $4x=7$.
+2. Đồng hồ mười giờ không phải là một trường. Dù vậy, những giờ nào trên đó vẫn có nghịch đảo?
+3. Oliver bảo rằng chỉ cần thêm các nửa vào số nguyên, tức là lấy mọi số $\tfrac n2$ với $n$ nguyên, là được một trường. Còn thiếu gì?
+
+::: {.answers}
+**Lời giải.** 1. $13=3\cdot4+1$, nên $3\cdot4=-1$ và $(-3)\cdot4=1$. Lùi ba giờ từ 0 là 10, và $10\cdot4=40=3\cdot13+1$. Vậy $x=10\cdot7=70=5\cdot13+5$, tức là $x=5$, và $4\cdot5=20$ đúng là 7. 2. Các giờ 1, 3, 7 và 9: $1\cdot1$, $3\cdot7=21$ và $9\cdot9=81$ đều bằng 1. Trừ số 0, còn lại 2, 4, 5, 6 và 8, mỗi giờ này đều nhân được với một giờ khác 0 để ra 0, chẳng hạn $2\cdot5$ hay $4\cdot5=20$. 3. Còn thiếu nhiều lắm. Tích của $\tfrac12$ và $\tfrac12$ là $\tfrac14$, không thuộc tập hợp, và 3 không có nghịch đảo ở đó. Muốn chia được cho mọi số khác 0 thì phải có đủ các số hữu tỉ.
 :::
 
-## Thử tại nhà: những ngôi sao trên đồng hồ
+## Ghi chú lịch sử
 
-Vẽ một vòng tròn và chấm bảy điểm cách đều nhau trên đó. Chọn một số, chẳng hạn số ba, rồi từ một điểm kẻ đường thẳng đến điểm thứ ba sau nó, từ đó lại đến điểm thứ ba tiếp theo, cho đến khi về chỗ cũ. Bạn được một ngôi sao, và không phải nhấc bút lần nào. Thử với hai, bốn, năm xem. Lần nào nét bút cũng đi qua đủ các điểm.
+**Trường từng là một thân thể.** Trong tiếng Đức, trường được gọi là "thân thể". Từ *Zahlenkörper*, thân thể của những con số, là của Richard Dedekind, người đã dùng từ này trong bài giảng từ năm 1858. Ông muốn nói tới một hệ thống số mà trong đó bốn phép tính không bao giờ dẫn ra ngoài, chỉ trừ phép chia cho 0. Năm 1893, Heinrich Weber và Eliakim Hastings Moore, mỗi người một ngả, đưa ra những định nghĩa chỉ dựa vào các quy tắc, không cần biết đó là những số gì. Năm 1910, Ernst Steinitz dựng cả một lý thuyết tổng quát trên các quy tắc ấy. Nhan đề bài báo của ông có nghĩa là "Lý thuyết đại số về các trường".
 
-Bây giờ làm y như thế với tám điểm và nhảy hai. Nét bút về nhà sớm, và nó là một hình vuông. Muốn vẽ nốt phần còn lại phải dùng màu thứ hai. Hãy vẽ ba vòng tròn chín, mười và mười một điểm, rồi mời một người chọn một vòng và một bước nhảy. Bạn nói trước người ấy sẽ cần mấy màu.
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)", MacTutor; J. J. O'Connor và E. F. Robertson, "Ernst Steinitz", MacTutor, University of St Andrews.*
 
-::: {.play #stubborn-tap}
-![](figs/play-still.svg)
+**Chữ X ở bìa sau cuốn sách.** Trên đồng hồ mười một giờ, ký tự cuối của mã số sách có thể là 10, mà chỗ thì chỉ đủ cho một ký tự. Người ta bèn viết số mười La Mã, chữ X. Chép sai một chữ số là ký tự này nhận ra ngay. Đổi chỗ hai chữ số khác nhau cũng vậy, vì khi đó tổng thay đổi một lượng bằng hiệu của hai vị trí nhân với hiệu của hai chữ số, mà trên đồng hồ mười một giờ cả hai hiệu đều khác 0. Từ ngày 1 tháng 1 năm 2007, sách mới mang mã số mười ba chữ số, với chữ số cuối tính trên đồng hồ mười giờ. Mã này vẫn nhận ra mọi lỗi chép sai một chữ số, vì các vị trí lần lượt được nhân với 1 và 3, mà hai số này đều có nghịch đảo trên đồng hồ mười giờ. Nhưng không phải lần đổi chỗ nào mã này cũng nhận ra.
 
-**Năm cái vòi nữa.** Forsolk vừa tìm thấy thêm mấy thùng dầu. Mỗi vòi có đồng hồ riêng và bánh răng riêng. Hãy kéo từng nấc cho đến khi kim đứng ở một và dầu chảy. Nhưng có những vòi không bao giờ nhỏ ra một giọt. Nếu bạn nghĩ mình gặp phải vòi như thế thì cứ nói, và hãy nói trước khi kéo được bốn mươi năm. *Trên giấy: vẽ đồng hồ, đặt ngón tay ở số không, nhảy theo bánh răng, và đánh dấu những giờ đã đến.*
-:::
-
-## Câu đố
-
-1. Trên đồng hồ bảy giờ có cái vòi lắp bánh răng bốn. Sau mấy nấc thì dầu chảy? Và ở đó 5 chia cho 4 bằng mấy?
-2. Thùng dầu còn đầy có đồng hồ sáu giờ. Giả sử Forsolk được thay bánh răng khác. Những bánh răng nào mở được vòi?
-3. Oliver phàn nàn rằng trên đồng hồ năm giờ chẳng chia đôi được thứ gì. Ở đó một nửa của một là mấy?
-
-::: answers
-**1.** Sau hai nấc, vì 2 · 4 = 8 = 1. Vậy chia cho 4 là nhân với 2, và 5 · 2 = 10 = 3. Thử lại: 3 · 4 = 12 = 5. **2.** Bánh răng một, sau một nấc, và bánh răng năm, sau năm nấc, vì 5 · 5 = 25 = 1. Các bánh răng hai, ba, bốn không bao giờ đến một. **3.** Là ba, vì 3 + 3 = 6 = 1. Chính trên đồng hồ *sáu* giờ mới không ai chia đôi được số một.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Đồng hồ không phải là loại trường nhỏ duy nhất. Có cả trường bốn số, trường tám số và trường chín số. Nhưng chúng không phải là đồng hồ: trong trường bốn số thì một cộng một bằng không, còn trên đồng hồ bốn giờ thì bằng hai. Vậy câu "đồng hồ bốn giờ thì hỏng" là đúng, còn câu "không có trường nào có bốn số" lại sai. Trong chương này bạn sẽ được nghe vì sao không có trường nào có sáu số.
-
-Mà nói "hỏng" thì hơi nặng lời. Đồng hồ trên tường bếp nhà bạn có mười hai giờ, và nó không phải là một trường. Dù vậy, cộng trừ trên đó vẫn tốt. Chỉ xin đừng bắt nó chia cho ba.
-
-## Trên bến tàu
-
-Dưới lòng đất cũng có một cái bến. Đó là tấm lưới sắt trước cửa thang máy, có một cái ghế dài, một cái bình và một tấm bảng nhắn tin. Dunmirra đã đặt lên ghế bốn bát súp. Tối đến nỗi phải nếm rồi mới biết là súp gì.
-
-"Bốn chiếc đồng hồ dùng được," Oliver nói. "Thế là xong một câu trong bốn câu. Mà mới là thứ Hai."
-
-"Đã có cái kệ nào đâu," Alice nói. "Mới có bốn chữ trên tờ khai. Cái đống thì vẫn y nguyên."
-
-Đúng thế thật. Cả nhà nhìn về phía cửa kho, hay ít ra là về phía nó phải ở.
-
-"Có hồi bác còn biết lúa mạch nằm ở đâu," tiếng Forsolk vọng ra. Ông ăn súp đứng.
-
-Dunmirra ăn nhanh, như một người có một bên tai để ở chỗ khác. Rồi bà đứng dậy, chùi tay vào tạp dề và lấy ngọn đèn trên móc xuống.
-
-"Máy bơm," bà nói. "Mai tôi cần nó, từ sáu giờ đến sáu giờ."
-
-"Nhưng bác bảo bọn cháu cứ giữ mà!" Oliver nói.
-
-"Thì cứ giữ," Dunmirra nói. "Còn tôi thì cần."
-
-Ánh đèn đi xa dần theo lối hầm, mỗi lần ba bước nền nhà, rồi chỉ còn lại cái bình.
-
-"Vậy là mai mình phải dọn trong bóng tối," một lúc sau Alice nói.
-
-"Không nhìn thấy nó là cái gì," Oliver hỏi, "thì dọn làm sao?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Tuần lễ năm ngày**
-
-Tháng 5 năm 1929, tại Đại hội Xô viết, Yuri Larin đề nghị máy móc trong cả nước không bao giờ được đứng yên. Ít lâu sau, Liên Xô có một tuần lễ mới, gọi là *nepreryvka*, "tuần không ngắt quãng". Tuần ấy có bốn ngày làm và một ngày nghỉ. Người lao động được chia thành năm nhóm, mỗi nhóm nghỉ một ngày khác nhau, nên ngày nào cũng có bốn phần năm số người đi làm. Nhiều cuốn lịch vẽ năm ngày bằng năm màu, và ai cũng chỉ cần nhớ màu của mình. Nhưng vợ và chồng hay khác màu, và thế là họ không có ngày nghỉ chung. Sau năm 1931, tuần năm ngày bị bỏ.
-
-*Nguồn: Tony Wood, "Labor Days", tạp chí Cabinet, số 61, năm 2016.*
-:::
-
-::: card
-**Từ này từ đâu ra · Cánh đồng và cơ thể**
-
-Cái mà tiếng Việt gọi là "trường" thì người Đức gọi là *Körper*, nghĩa là "cơ thể". Richard Dedekind nói về *Zahlkörper*, "cơ thể các số", và với ông cơ thể nhỏ nhất là toàn bộ các phân số. Tiếng Anh gọi là *field*, "cánh đồng", và có vẻ người đầu tiên dùng từ ấy là E. H. Moore. Ngày 25 tháng 8 năm 1893 ông đọc một bài tại một đại hội ở Chicago. Ông cũng là người đầu tiên chấp nhận một trường chỉ có hữu hạn số, như chiếc đồng hồ. Ông viết rằng một hệ gồm s ký hiệu như thế thì "chúng tôi gọi là một trường cấp s". Bài được in vào tháng 12 năm ấy, và ví dụ quen thuộc nhất trong đó là chiếc đồng hồ có số giờ nguyên tố.
-
-*Nguồn: "Earliest Known Uses of Some of the Words of Mathematics", chữ F, Jeff Miller biên soạn, MacTutor, Đại học St Andrews.*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Mười điều luật trong bóng tối*, ở đó Oliver vứt đi một cái hộp rồi phải đi tìm lại nó mà không có đèn.
-
-**Quay lại:** A1 4.7, *Xứ sở chỉ có số không và số một*. Bốn công tắc ở đó đếm bằng chiếc đồng hồ nhỏ nhất trong thùng, chiếc hai giờ.
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân): *"Gửi cháu Oliver, bánh xe cối nhà bác có mười cái gầu, và cứ ba gầu bác lại đổ đầy một gầu. Quay ba vòng thì cả mười gầu đều đầy, không sót gầu nào. Nhưng mười có phải số nguyên tố đâu. Cháu giải thích giúp. Edmund & Sons, chi nhánh Cối Xay."*
-
-**Trong Math3 Handbook:** A2, mục 1.1, định lý `thm:fld-fp-field`, thuật toán `alg:fld-inverse-mod-p`, hình `fig:fld-f5-tables`, định nghĩa `def:fld-characteristic`, và lời cảnh báo `pit:fld-char-not-size`.
-:::
+*Nguồn: E. W. Weisstein, "ISBN", Wolfram MathWorld.*

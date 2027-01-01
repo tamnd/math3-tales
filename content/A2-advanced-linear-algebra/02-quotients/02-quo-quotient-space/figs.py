@@ -1,122 +1,209 @@
-"""The pictures of A2 2.2: two ways to add, the hole on the floor, the pots of Gilmirk, and thirty forgotten turns."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, arrow, line, person, save, text
+"""The pictures of A2 2.2: two walks on the floor, a rule that fails, the quotient map, a tune, and the clock with five hours."""
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Plane, Sheet, both
+from sums import ALICE, ENDS, HOURS, NAME, OLIVER, TUNES, name, slat, swap
 
-DARK, FLOOR, STEAM, IRON, SHADE = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#7b828a'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-GERDISK = ('officer', dict(h=146, coat='#3d4f6b', hair='#77736c'))
-GILMIRK = ('magnus', dict(h=126, coat='#8a7345', hair='#6b4a2f'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gallery(w, h, floor):
-    """The dark gallery with the white steam behind."""
-    b = [rect(0, 0, w, h, DARK), rect(0, 34, w, floor-34, STEAM)]
-    b += [f'<path d="M0 {y} C{w*.2:.0f} {y-14} {w*.35:.0f} {y+12} {w*.5:.0f} {y} S{w*.85:.0f} {y-12} {w} {y+4}" fill="none" stroke="#dde4e6" stroke-width="5"/>' for y in range(60, floor, 44)]
-    return b+[rect(0, 0, w, 34, DARK), rect(0, floor, w, h-floor, FLOOR)]
-
-
-def chain(at, y, marks, size=14, hot=None):
-    """The chain with the numbers: at(s) is the place of the mark s."""
-    b = [line(at(marks[0])-14, y, at(marks[-1])+14, y, INK, 2)]
-    for s in marks:
-        c = RED if s == hot else INK
-        b += [rect(at(s)-13, y+3, 26, 20, '#fffdf7', f'rx="3" stroke="{c}" stroke-width="{2.4 if s == hot else 1}"'), text(at(s), y+18, minus(s), size, c)]
-    return b
+LAMP, BRASS = '#f2d98b', '#b58b45'
+TEXT = {
+    'en': dict(blind='slat', oliver='Oliver', alice='Alice', both='together', before='before', after='after', change='exchange',
+               slat='slat', floor='the floor V', quot='V/W', zero='zero', q='q', days=('Monday', 'Tuesday', 'the name'), keys='keys', first='first number',
+               second='second number', road=[
+                   ('Two walks', 'two ends, one slat'), ('Sum of lines', 'a point of each will do'), ('Well defined?', 'compare two choices'),
+                   ('V/W', 'its vectors are lines'), ('The map q', 'forgets exactly W'), ('Size', 'dim V minus dim W')],
+               titles=['The floor from above with two walks of Oliver and two walks of Alice. Both ends lie on the line of slat 5',
+                       'The differences (2, 1) and (4, 2) one after the other, together (6, 3)',
+                       'The exchange of the two numbers takes two points from one line to two different lines',
+                       'Lines on the floor go to points in the quotient. The line W goes to zero',
+                       'Two tunes of three notes and their common normal form (0, 1, 3)',
+                       'Twenty-five places on the clock with five hours in five colours. The first column has rings',
+                       'Six steps from two walks to the dimension of the quotient']),
+    'vi': dict(blind='nan', oliver='Oliver', alice='Alice', both='gộp lại', before='trước', after='sau', change='tráo',
+               slat='nan', floor='sàn nhà V', quot='V/W', zero='vector 0', q='q', days=('thứ hai', 'thứ ba', 'cái tên'), keys='phím', first='số thứ nhất',
+               second='số thứ hai', road=[
+                   ('Hai lối đi', 'hai chỗ dừng, một nan'), ('Tổng hai đường', 'mỗi đường lấy một điểm'), ('Xác định đúng?', 'so hai cách chọn'),
+                   ('V/W', 'vector là đường thẳng'), ('Ánh xạ q', 'quên đi đúng W'), ('Số chiều', 'dim V trừ dim W')],
+               titles=['Sàn nhà nhìn từ trên xuống với hai quãng của Oliver và hai quãng của Alice. Hai chỗ dừng nằm trên đường của nan 5',
+                       'Hai hiệu (2, 1) và (4, 2) nối nhau, gộp lại là (6, 3)',
+                       'Phép tráo hai con số đưa hai điểm từ một đường sang hai đường khác nhau',
+                       'Các đường thẳng trên sàn đi tới các điểm của không gian thương. Đường W đi tới vector 0',
+                       'Hai giai điệu ba nốt và dạng chuẩn chung (0, 1, 3)',
+                       'Hai mươi lăm chỗ trên đồng hồ năm giờ, tô năm màu. Cột đầu tiên được khoanh tròn',
+                       'Sáu bước từ hai lối đi đến số chiều của không gian thương']),
+}
+FIVE = ['#3b3a36', '#1d4ed8', '#d97706', '#2f8f5b', '#a23b72']
 
 
-def square(x, y, r, c, extra=''):
-    return rect(x-r, y-r, 2*r, 2*r, c, extra)
+def grid(s, p, xs, ys):
+    for x in range(xs[0], xs[1] + 1):
+        s.line(*p(x, ys[0]), *p(x, ys[1]), PALE, 1)
+    for y in range(ys[0], ys[1] + 1):
+        s.line(*p(xs[0], y), *p(xs[1], y), PALE, 1)
 
 
-if __name__ == '__main__':
-    # ---- 1: the table from above, Oliver adds the round pins, Alice adds the square ones
-    W, H, K, R = 760, 380, 34, 44
-    at = lambda s: 383+K*s
-    hole = lambda x, y: (at(x), 104+R*y)
-    ring = f'stroke="{PAPER}" stroke-width="2"'
-    b = [rect(0, 0, W, H, FLOOR), rect(0, 0, W, 92, STEAM)]+chain(at, 14, range(-10, 10), 14, 5)
-    b += [rect(at(0)-19, 92, 9*K+38, 5*R+26, '#dfe3e6', f'stroke="{INK}" stroke-width="2"')]
-    b += [text(at(x), 358, str(x), 15, PAPER) for x in range(10)]+[text(at(0)-33, hole(0, y)[1]+5, str(y), 15, PAPER) for y in range(6)]
-    b += [rect(at(5)-4, 40, 8, 56, SHADE), line(*hole(9.55, 2.275), *hole(5, 0), '#ffd95e', 17, 'opacity=".8"')]
-    b += [dot(*hole(x, y), 4.2, '#8b939b') for x in range(10) for y in range(6)]
-    b += [dot(*hole(*p), 9, BLUE, ring) for p in ((5, 1), (2, 0))]+[dot(*hole(7, 1), 12, BLUE, f'stroke="{INK}" stroke-width="3"')]
-    b += [square(*hole(*p), 8, GREEN, ring) for p in ((3, 0), (6, 2))]+[square(*hole(9, 2), 10.5, GREEN, f'stroke="{INK}" stroke-width="3"')]
-    b += [person('oliver', 50, 230, 1.0, 1, 10), person('alice', 50, 366, 1.0, 1, 20)]
-    b += [dot(104, 160, 8, BLUE, ring), text(120, 166, '(5, 1) + (2, 0)', 19, PAPER, 'start'), text(120, 196, '= (7, 1)', 19, PAPER, 'start')]
-    b += [square(104, 294, 7, GREEN, ring), text(120, 300, '(3, 0) + (6, 2)', 19, PAPER, 'start'), text(120, 330, '= (9, 2)', 19, PAPER, 'start')]
-    save('1-two-ways.svg', W, H, b, 'The table from above. Oliver has the round blue pins in (5, 1) and (2, 0), and their sum is in (7, 1). Alice has the square green pins in (3, 0) and (6, 2), and their sum is in (9, 2). Both sums stand on the same beam of light, which ends at the number 5')
+def beam(n, xs, ys):
+    """The part of the line 2y - x = n inside a window."""
+    ends = []
+    for x, y in ((xs[0], (n + xs[0]) / 2), (xs[1], (n + xs[1]) / 2), (2 * ys[0] - n, ys[0]), (2 * ys[1] - n, ys[1])):
+        if xs[0] <= x <= xs[1] and ys[0] <= y <= ys[1] and (x, y) not in ends:
+            ends.append((x, y))
+    return sorted(ends)[0], sorted(ends)[-1]
 
-    # ---- 2: the table goes on over the floor
-    W, H, K, R = 760, 420, 38, 46
-    at = lambda s: 58+K*s
-    hole = lambda x, y: (at(x), 104+R*y)
-    b = [rect(0, 0, W, H, FLOOR), rect(0, 0, W, 92, STEAM)]+chain(at, 14, range(10), 14, 5)
-    b += [line(0, y, W, y, '#3a4048', 2) for y in (190, 290, 390)]
-    b += [rect(at(0)-19, 92, 9*K+38, 5*R+26, '#dfe3e6', f'stroke="{INK}" stroke-width="2"')]
-    b += [rect(at(5)-4, 40, 8, 56, SHADE), line(*hole(17.5, 6.25), *hole(5, 0), '#ffd95e', 13, 'opacity=".6"'), arrow(*hole(16.6, 5.8), *hole(5.35, .18), GOLD, 3, 13)]
-    for x in range(18):
-        for y in range(7):
-            u, v = hole(x, y)
-            if x < 10 and y < 6:
-                b += [dot(u, v, 4.2, '#8b939b')]
-            else:
-                b += [f'<circle cx="{u}" cy="{v}" r="4" fill="none" stroke="#c9ced3" stroke-width="1.6" stroke-dasharray="4 2"/>']
-    b += [dot(*hole(9, 3), 9, BLUE, ring), dot(*hole(8, 3), 9, BLUE, ring)]
-    u, v = hole(17, 6)
-    b += [line(u-10, v-10, u+10, v+10, PAPER, 5), line(u-10, v+10, u+10, v-10, PAPER, 5), rect(u-104, v+5, 82, 26, FLOOR), text(u-62, v+24, '(17, 6)', 19, PAPER)]
-    b += [person(DUNMIRRA, 560, 214, .92, 1, -25), person('oliver', 640, 214, .95, -1, 20), person('alice', 702, 214, .95, -1)]
-    save('2-floor.svg', W, H, b, 'The iron table with sixty holes, and beside it the same pattern of holes in chalk on the floor. A cross on the floor marks the hole (17, 6). The light goes from there over the floor and over the table and arrives at the number 5')
 
-    # ---- 3: the pots of Gilmirk
-    W, H = 760, 330
-    b = [rect(0, 0, W, H, '#f6f1e3'), rect(0, 292, W, 38, '#d9d0ba')]
-    pot = {0: 210, 2: 380, 4: 550}
-    for n, x in pot.items():
-        b += [poly([(x-58, 60), (x+58, 60), (x+46, 142), (x-46, 142)], '#8d959c', f'stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"'), rect(x-64, 50, 128, 13, '#6d7680', f'rx="6" stroke="{INK}" stroke-width="2"'), text(x, 36, str(n), 22, INK, 'middle', 'font-weight="700"')]
-        for i, q in enumerate((n, n+1)):
-            b += [dot(x-24+48*i, 102, 17, PAPER if i == 0 else '#ffe7b0', f'stroke="{INK}" stroke-width="1.8"'), text(x-24+48*i, 109, str(q), 20)]
-    b += [text(300, 226, '0 + 2 = 2', 26, BLUE), arrow(338, 200, 372, 152, BLUE, 3, 12), text(470, 270, '1 + 3 = 4', 26, RED), arrow(512, 244, 546, 152, RED, 3, 12)]
-    b += [person(GILMIRK, 80, 306, 1.35, 1), person('alice', 680, 306, 1.35, -1, 25)]
-    save('3-pots.svg', W, H, b, 'Three pots with the names 0, 2 and 4. In them are the numbers 0 and 1, 2 and 3, 4 and 5. The sum 0 + 2 = 2 goes into the pot 2, but 1 + 3 = 4 goes into the pot 4')
+def pair(q):
+    return f'({q[0]}, {q[1]})'
 
-    # ---- 4: a hundred and twenty quarters
-    W, H, C = 760, 370, 26
-    b = [rect(0, 0, W, H, FLOOR)]
-    for d in range(5):
-        y = 26+66*d
-        b += [text(208, y+34, str(d+1), 20, PAPER)]
-        for t in range(6):
-            x = 238+66*t
-            b += [rect(x+C*(q % 2), y+C*(q//2), C, C, '#e8c45a' if t % 2 else '#f3e3ad', f'stroke="{INK}" stroke-width="1.4"') for q in range(4)]
-            b += [rect(x, y, 2*C, 2*C, 'none', f'stroke="{PAPER}" stroke-width="2.6"')]
-    b += [text(710, 201, '30', 54, PAPER, 'middle', 'font-weight="700"'), arrow(636, 184, 658, 184, PAPER, 3, 10)]
-    b += [person(GILMIRK, 56, 352, 1.4, 1), person('oliver', 136, 354, 1.3, 1, 40)]
-    save('4-quarters.svg', W, H, b, 'Five rows of small squares on the floor, one row for each day, one square for each hour. Four squares make a block, there are six blocks in each row, and beside them stands the number 30')
 
-    # ---- the play
-    W, H, K, R = 460, 250, 21, 28
-    at = lambda s: 241+K*s
-    hole = lambda x, y: (at(x), 70+R*y)
-    b = [rect(0, 0, W, H, FLOOR), rect(0, 0, W, 58, STEAM)]
-    b += [text(at(s), 22, minus(s), 12, RED if s == 5 else INK, 'middle', 'font-weight="700"' if s == 5 else '') for s in range(-10, 10)]
-    b += [rect(at(0)-14, 58, 9*K+28, 5*R+26, '#dfe3e6', f'stroke="{INK}" stroke-width="1.6"')]
-    b += [dot(*hole(x, y), 3.4, '#8b939b') for x in range(10) for y in range(6)]
-    b += [dot(*hole(3, 0), 7, BLUE), dot(*hole(5, 1), 7, BLUE), dot(*hole(7, 2), 7, BLUE), dot(*hole(9, 3), 7, BLUE)]
-    b += [square(*hole(*p), 6, GREEN) for p in ((2, 0), (4, 1), (6, 2), (8, 3))]
-    b += [dot(60, 130, 9, BLUE, ring), text(100, 138, '+', 26, PAPER), square(140, 130, 8, GREEN, ring), text(100, 186, '= 5 ?', 26, PAPER)]
-    save('play-still.svg', W, H, b, 'The table from above with the four round pins of the order three and the four square pins of the order two. Does it matter which ones one adds?')
+def walks(t, num):
+    xs, ys = (0, 9), (0, 7)
+    s, p = Sheet(700, 520), Plane(90, 470, 60)
+    grid(s, p, xs, ys)
+    for n in (1, 4, 5):
+        a, b = beam(n, xs, ys)
+        s.line(*p(*a), *p(*b), INK if n == 5 else LAMP, 3 if n == 5 else 4)
+    s.rect(80, 44, 9, 428, INK)
+    for n in range(15):
+        x, y = p(0, n / 2)
+        s.line(x - 14, y, x - 1, y, INK, 3)
+        s.text(x - 22, y + 5, n, at='end', size=18 if n in (1, 4, 5) else 14, bold=n in (1, 4, 5))
+    s.text(56, 28, t['blind'], size=15, bold=True)
+    for (first, second), end, colour in ((OLIVER, ENDS[0], BLUE), (ALICE, ENDS[1], ORANGE)):
+        s.arrow(*p(0, 0), *p(*first), colour, 3.5)
+        s.arrow(*p(*first), *p(*end), colour, 3.5)
+        s.dot(*p(*end), colour, 8)
+        mx, my = p(first[0] + second[0] / 2, first[1] + second[1] / 2)
+        s.text(mx + 10, my + 14, pair(second), colour, 'start', 16, bold=True)
+    s.text(*(v + d for v, d in zip(p(1, 1), (-4, -8), strict=True)), pair(OLIVER[0]), BLUE, 'end', 16, bold=True)
+    s.text(*(v + d for v, d in zip(p(3, 2), (4, 22), strict=True)), pair(ALICE[0]), ORANGE, 'start', 16, bold=True)
+    x, y = p(*ENDS[0])
+    s.add(person('oliver', x + 4, y - 6, .72))
+    s.text(x + 34, y - 76, t['oliver'], BLUE, 'start', 15, bold=True)
+    s.text(x + 34, y - 58, pair(ENDS[0]), BLUE, 'start', 15, bold=True)
+    x, y = p(*ENDS[1])
+    s.add(person('alice', x + 4, y - 6, .72, -1))
+    s.text(x + 34, y - 74, t['alice'], ORANGE, 'start', 15, bold=True)
+    s.text(x + 34, y - 56, pair(ENDS[1]), ORANGE, 'start', 15, bold=True)
+    s.dot(*p(0, 0), BRASS, 7)
+    return s
+
+
+def ahead(t, num):
+    s, p = Sheet(700, 325), Plane(70, 272, 74)
+    grid(s, p, (0, 7), (0, 3))
+    s.line(*p(-.4, -.2), *p(6.7, 3.35), LAMP, 7)
+    s.arrow(*p(0, 0), *p(2, 1), BLUE, 4)
+    s.arrow(*p(2, 1), *p(6, 3), ORANGE, 4)
+    s.dot(*p(0, 0), INK, 6)
+    s.text(*(v + d for v, d in zip(p(1, .5), (-14, -12), strict=True)), '(2, 1)', BLUE, 'end', 17, bold=True)
+    s.text(*(v + d for v, d in zip(p(4, 2), (-14, -12), strict=True)), '(4, 2)', ORANGE, 'end', 17, bold=True)
+    ox, oy = 20, 40
+    a, b = p(0, 0), p(6, 3)
+    for q in (a, b):
+        s.line(*q, q[0] + ox, q[1] + oy, GREY, 1.2, '3 4')
+    s.arrow(a[0] + ox, a[1] + oy, b[0] + ox, b[1] + oy, INK, 3)
+    s.text((a[0] + b[0]) / 2 + ox + 22, (a[1] + b[1]) / 2 + oy + 26, f"{t['both']}: (6, 3)", at='start', size=17, bold=True)
+    s.text(p(6.7, 3.35)[0] + 14, p(6.7, 3.35)[1] + 6, 'W', size=19, bold=True)
+    return s
+
+
+def exchange(t, num):
+    s, u = Sheet(700, 290), 58
+    xs, ys = (0, 4), (0, 3)
+    left, right = Plane(60, 230, u), Plane(410, 230, u)
+    a, b = OLIVER[0], ALICE[0]
+    for p, points, lines, word in ((left, (a, b), (1,), t['before']), (right, (swap(a), swap(b)), (1, 4), t['after'])):
+        grid(s, p, xs, ys)
+        for n in lines:
+            c, d = beam(n, xs, ys)
+            s.line(*p(*c), *p(*d), LAMP, 5)
+            s.text(p(*c)[0] - 6, p(*c)[1] + 5, n, at='end', size=17, bold=True)
+        s.text(p(0, 3)[0] - 6, p(0, 3)[1] - 14, t['slat'], at='end', size=15)
+        s.text(p(2, 0)[0], 268, word, size=16, bold=True)
+        for q, colour in zip(points, (BLUE, ORANGE), strict=True):
+            s.dot(*p(*q), colour, 8)
+            s.text(p(*q)[0] + 10, p(*q)[1] + 22, pair(q), colour, 'start', 16, bold=True)
+        s.dot(*p(0, 0), BRASS, 6)
+    s.arrow(315, 142, 372, 142, INK, 3)
+    s.text(343, 128, t['change'], size=15, bold=True)
+    assert [slat(swap(q)) for q in (a, b)] == [1, 4]
+    return s
+
+
+def quotient(t, num):
+    s = Sheet(700, 350)
+    xs, ys = (-2, 4), (-1, 3)
+    p = Plane(172, 240, 60)
+    grid(s, p, xs, ys)
+    colours = {-2: FIVE[3], -1: GREY, 0: INK, 1: ORANGE, 2: GREY, 3: GREY, 4: BLUE, 5: GREY}
+    for n, colour in colours.items():
+        a, b = beam(n, xs, ys)
+        s.line(*p(*a), *p(*b), colour, 4 if colour != GREY else 1.5)
+        x, y = p(*a)
+        if a[0] == xs[0] and n > 2 * ys[0] - xs[0]:
+            s.text(x - 9, y + 5, num(n), colour, 'end', 15, bold=colour != GREY)
+        else:
+            s.text(x, y + 20, num(n), colour, size=15, bold=colour != GREY)
+    s.text(p(4, 2)[0] + 10, p(4, 2)[1] + 6, 'W', at='start', size=18, bold=True)
+    s.dot(*p(0, 0), BRASS, 7)
+    s.text(p(1, 0)[0], 334, t['floor'], size=16, bold=True)
+    s.arrow(450, 176, 520, 176, INK, 3)
+    s.text(485, 162, t['q'], size=20, italic=True)
+    x = 580
+    s.line(x, 30, x, 312, PALE, 5)
+    for n, colour in colours.items():
+        y = 215 - 34 * n
+        s.dot(x, y, colour, 9 if colour != GREY else 5)
+        s.text(x - 18, y + 5, num(n), colour, 'end', 16, bold=colour != GREY)
+    s.text(x + 18, 220, f"W = {t['zero']}", at='start', size=16, bold=True)
+    s.text(x, 334, t['quot'], size=17, bold=True)
+    return s
+
+
+def tune(t, num):
+    s = Sheet(700, 300)
+    x0, y0, w, h = 60, 250, 190, 26
+    for k, (notes, colour, day) in enumerate(zip((*TUNES, NAME), (BLUE, ORANGE, INK), t['days'], strict=True)):
+        x = x0 + k * (w + 28)
+        for v in range(9):
+            s.line(x, y0 - v * h, x + w, y0 - v * h, INK if v == 0 else PALE, 2 if v == 0 else 1.2)
+            if k == 0:
+                s.text(x - 10, y0 - v * h + 5, v, GREY, 'end', 14)
+        points = [(x + 34 + 60 * j, y0 - v * h) for j, v in enumerate(notes)]
+        s.poly(points, stroke=colour, width=1.5, closed=False)
+        for (a, b), v in zip(points, notes, strict=True):
+            s.dot(a, b, colour, 11, v)
+        s.text(x + w / 2, 284, f'{day}: ({", ".join(map(str, notes))})', colour, size=15, bold=True)
+    s.text(x0 - 10, 26, t['keys'], GREY, size=14)
+    return s
+
+
+def hours(t, num):
+    s, u, x0, y0 = Sheet(700, 400), 62, 230, 320
+    for x in range(HOURS):
+        s.text(x0 + u * x, y0 + 40, x, size=16)
+        s.text(x0 - 44, y0 - u * x + 5, x, size=16)
+        for y in range(HOURS):
+            n = name((x, y))
+            s.dot(x0 + u * x, y0 - u * y, FIVE[n[1]], 17, n[1])
+            if x == 0:
+                s.ring(x0, y0 - u * y, 25, colour=FIVE[n[1]], width=3, dash='')
+    s.text(x0 + 2 * u, y0 + 66, t['first'], size=15)
+    s.add(f'<g transform="translate({x0 - 76} {y0 - 2 * u}) rotate(-90)">')
+    s.text(0, 0, t['second'], size=15)
+    s.add('</g>')
+    for q in ((1, 4), (3, 3)):
+        s.rect(x0 + u * q[0] - 23, y0 - u * q[1] - 23, 46, 46, stroke=INK, width=2.5, r=6)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((walks, ahead, exchange, quotient, tune, hours, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

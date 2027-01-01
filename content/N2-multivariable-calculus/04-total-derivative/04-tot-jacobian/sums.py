@@ -1,74 +1,94 @@
-"""Checks each number of N2 4.4. The post stands 40 metres west and 30 metres north of the stake.
+"""The numbers of tale 4.4: the rubber cloth on the round table, its four numbers at (1.5, 0.6), the price of a square, and the parcel."""
+from fractions import Fraction as F
+from math import cos, hypot, pi, sin
 
-On the map one goes to the right by metres of rope and up by teeth, and a tooth is a fiftieth of the rope."""
-from math import atan2, cos, hypot, isclose, pi, sin
-
-T0 = atan2(-30, 40)                                        # the direction from the post to the stake
-
-
-def place(r, n):                                           # from the stake: metres to the east, metres to the north
-    t = T0 + n/50
-    return r*cos(t) - 40, r*sin(t) + 30
+PLACE = 1.5, .6
+RADIUS = 2
 
 
-def machine(r, n):                                         # what one metre of rope does, and what one tooth does
-    t = T0 + n/50
-    return (cos(t), sin(t)), (-r/50*sin(t), r/50*cos(t))
+def table(r, a):
+    """The place on the table, in feet, of the crossing (r, a) of the cloth."""
+    return r * cos(a), r * sin(a)
 
 
-def step(m, a, n): return a*m[0][0] + n*m[1][0], a*m[0][1] + n*m[1][1]
-def near(p, q, e=.006): return hypot(p[0] - q[0], p[1] - q[1]) <= e
-def far(p, q): return hypot(p[0] - q[0], p[1] - q[1])
-def high(a, b): return -.4*a + .3*b - (a*a + 2*b*b)/4000
+def four(r, a):
+    """The matrix of the cloth at (r, a), row by row."""
+    return (cos(a), -r * sin(a)), (sin(a), r * cos(a))
 
 
-assert near(place(50, 0), (0, 0), 1e-9) and round(2*pi*50) == 314                       # 314 teeth
-M0 = machine(50, 0)
-assert near(M0[0], (.8, -.6), 1e-9) and near(M0[1], (.6, .8), 1e-9)
-# the trial: one to the right and one up
-assert near(step(M0, 1, 1), (1.4, .2), 1e-9) and near(place(51, 1), (1.40, .22)) and .02 < far(step(M0, 1, 1), place(51, 1)) < .025
-# the cheese: ten to the left and 32 up
-OLD, CHEESE = step(M0, -10, 32), place(40, 32)
-assert near(OLD, (11.2, 31.6), 1e-9) and near(CHEESE, (0, 30), .15) and 11 < far(OLD, CHEESE) < 11.5
-assert near(step(M0, -10, 0), (-8, 6), 1e-9) and near(step(M0, 0, 32), (19.2, 25.6), 1e-9)
-# how far the hole is from the post: not 40 metres
-assert round(hypot(OLD[0] + 40, OLD[1] - 30), 1) == 51.2
-# the machine at the cheese
-M1 = machine(40, 32)
-assert near(M1[0], (1, 0)) and near(M1[1], (0, .8))
-# at 40 metres of rope, after 16 teeth
-assert near(machine(40, 16)[1], (.25, .76))
-# both places are higher than the stake, and what slides from the hole comes to the height of the stake after nine metres
-assert round(high(*OLD), 1) == 4.5 and high(*CHEESE) > 8
-x, y, way = *OLD, 0
-while high(x, y) > 0:
-    gx, gy = -.4 - x/2000, .3 - y/1000
-    k = hypot(gx, gy); x, y, way = x - .01*gx/k, y - .01*gy/k, way + .01
-assert 9 < way < 9.7 and 15 < x < 22, (x, y, way)
+def times(m, h, k):
+    return tuple(row[0] * h + row[1] * k for row in m)
 
 
-# a new machine after each k teeth, first the rope and then the teeth
-def walk(k):
-    p = step(M0, -10, 0)
-    for n in range(0, 32, k):
-        d = step(machine(40, n), 0, k); p = p[0] + d[0], p[1] + d[1]
-    return far(p, CHEESE)
+def step(h, k, at=PLACE):
+    """The true step on the table, the step of the four numbers, the gap, and the gap divided by the distance."""
+    a, b = table(*at), table(at[0] + h, at[1] + k)
+    true, flat = (b[0] - a[0], b[1] - a[1]), times(four(*at), h, k)
+    gap = hypot(true[0] - flat[0], true[1] - flat[1])
+    return true, flat, gap, gap / hypot(h, k)
 
 
-print([(k, round(walk(k), 2)) for k in (32, 16, 8, 4, 2, 1)])
-# puzzles
-f = lambda x, y: (x + y, x*y)
-assert f(2.1, 3.2) == (2.1 + 3.2, 2.1*3.2) and isclose(2.1*3.2, 6.72) and isclose(.1*3 + .2*2 + 6, 6.7)
-# without any new machine, and with a new one after so many teeth: the numbers of the table
-assert [round(walk(k), 1) for k in (16, 8, 4)] == [4.0, 2.0, 1.0] and round(walk(1), 2) == .25 and round(far(OLD, CHEESE), 1) == 11.3
-# the first eight teeth and the last eight
-assert machine(40, 0)[1][1]*8 > machine(40, 0)[1][0]*8 > 3 and abs(machine(40, 32)[1][0]) < .01
-# the paper version: nearly two metres to the east instead of 0
-assert 1.7 < -8 + sum(8*.8*sin(.64 - n/50) for n in (0, 8, 16, 24)) < 2
-# the thread of 20 cm: one arrow of 10 cm, and five arrows of 2 cm
-assert .024 < hypot(.2 - .2*cos(.5), .1 - .2*sin(.5)) < .026
-# a sixth of a tooth is missing in the ring
-assert .15 < 2*pi*50 - 314 < .17
-# the play: job 1 with the machine of the stake, job 2 with 8 teeth, job 3 with 4 teeth and 8 machines
-assert far(step(M0, -5, 4), place(45, 4)) < 1 and walk(16) > 2.5 > walk(8) > 1.1 > walk(4) and 32//4 <= 9 < 32//2
-print('N2 4.4: all numbers are right')
+def determinant(m):
+    return m[0][0] * m[1][1] - m[0][1] * m[1][0]
+
+
+def piece(r, side):
+    """The exact area of the crooked piece from r to r + side with the angle side: the piece of a ring."""
+    r, side = F(str(r)), F(str(side))
+    return side * ((r + side) ** 2 - r ** 2) / 2
+
+
+STRIP = [(r, piece(r, '.1'), piece(r, '.1') / F('.01')) for r in (0, .5, 1, 1.5, 1.9)]
+
+
+def parcel(x, y, z):
+    """The volume and the postal number of a parcel."""
+    return x * y * z, x * x + z
+
+
+if __name__ == '__main__':
+    def near(a, b, digits):
+        assert all(abs(u - v) < .5001 * 10 ** -digits for u, v in zip(a, b, strict=True)), (a, b)
+
+    near(table(*PLACE), (1.238, .847), 3)
+    near([q for row in four(*PLACE) for q in row], (.825, -.847, .565, 1.238), 3)
+    near([*step(.1, 0)[0], *step(.1, 0)[1], step(.1, 0)[2]], (.0825, .0565, .0825, .0565, 0), 4)
+    near([*step(0, .1)[0], *step(0, .1)[1], *step(0, .1)[2:]], (-.0907, .1194, -.0847, .1238, .0075, .075), 4)
+    near([*step(.1, .1)[0], *step(.1, .1)[1], step(.1, .1)[2]], (-.0143, .1838, -.0022, .1803, .0126), 4)
+    near([step(.1, .1)[3], step(.01, .01)[3]], (.089, .0088), 3)
+    near([*step(.01, .01)[0], *step(.01, .01)[1]], (-.00033, .01807, -.00022, .01803), 5)
+    near([step(.01, .01)[2], step(.01, .01)[3]], (.000125, .00885), 5)
+    # the four numbers once more, from small steps on both sides
+    for j, (h, k) in enumerate(((1e-6, 0), (0, 1e-6))):
+        for i in (0, 1):
+            there, back = table(PLACE[0] + h, PLACE[1] + k)[i], table(PLACE[0] - h, PLACE[1] - k)[i]
+            assert abs((there - back) / 2e-6 - four(*PLACE)[i][j]) < 1e-8
+    # the determinant is r, and the exact factor of a square is the radius at its middle
+    for r in (0, .5, 1, 1.5, 2):
+        for a in (0, .6, 2, 5):
+            assert abs(determinant(four(r, a)) - r) < 1e-12
+    for r in (0, .5, 1, 1.5, 1.9):
+        for side in ('.1', '.01'):
+            assert piece(r, side) / F(side) ** 2 == F(str(r)) + F(side) / 2
+    assert [float(q[1]) for q in STRIP] == [.0005, .0055, .0105, .0155, .0195]
+    assert [float(q[2]) for q in STRIP] == [.05, .55, 1.05, 1.55, 1.95]
+    assert piece(1.5, '.01') == F('.0001505')
+    # the piece as a part of the whole ring
+    assert abs(.1 / (2 * pi) * (pi * 1.6 ** 2 - pi * 1.5 ** 2) - .0155) < 1e-12
+    # the same area as many thin slices
+    n = 400
+    assert abs(sum((1.5 + .1 * (i + .5) / n) * .1 / n * .1 for i in range(n)) - .0155) < 1e-12
+    # the strip with four large squares
+    assert [float(piece(r, '.5') / F('.25')) for r in (0, .5, 1, 1.5)] == [.25, .75, 1.25, 1.75]
+    # the whole cloth and the whole table
+    assert abs(RADIUS * 2 * pi - pi * RADIUS ** 2) < 1e-12
+    # the square of question 2
+    assert piece(1, '.15') == F('.0241875') and F('.15') ** 2 == F('.0225')
+    # the parcel at (1, 2, 3)
+    t, at = F(1, 10 ** 6), (F(1), F(2), F(3))
+    rows = [[(parcel(*[q + t * (j == i) for i, q in enumerate(at)])[m] - parcel(*at)[m]) / t for j in range(3)] for m in range(2)]
+    assert parcel(*at) == (6, 4) and [[round(q) for q in row] for row in rows] == [[6, 3, 2], [2, 0, 1]]
+    assert parcel(F('1.01'), 2, 3) == (F('6.06'), F('4.0201'))
+    # the map (x + 2y + 5, 4x - 1): the matrix is exact for a large step
+    go = lambda x, y: (x + 2 * y + 5, 4 * x - 1)
+    assert [go(7, 9)[i] - go(1, 2)[i] for i in (0, 1)] == list(times(((1, 2), (4, 0)), 6, 7))

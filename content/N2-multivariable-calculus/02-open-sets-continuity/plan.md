@@ -1,87 +1,56 @@
 # Plan: A Fence in the Fog
 
-N2, Chapter 2, sections 2.1 to 2.6. This page is for writers. It tells the end. The plan of the volume fixes the first scene, the last scene and line 2 of the rim book. Chapter 1 takes a week, and this chapter takes one long day.
+N2, Chapter 2, sections 2.1 to 2.6 and the workshop. This page is for writers. The place is a mountain meadow in the fog. The guest is the shepherd, who has no name. He has seventeen sheep, one goat with a bell, a round meadow, and a house of wood.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Forty sheep are somewhere in the fog on the meadow of the lower huts. A warm wind blows above the fog. In the evening the water will come out from under the rim |
-| Clock | Each sheep must be in the fold before dark, and the mule goes home at five |
-| Mystery | The lead goat never comes straight. Her bell comes nearer and then it does not, and nobody has ever seen her arrive |
-| Low point | 2.4. The goat eats the salt that was the only thing that could call the flock |
-| Rescue | The fence itself. When the edge belongs to the meadow, some sheep stands highest, and the flock lies still at last |
-| Tool | An edge that belongs to a set or does not, a place where a list must crowd, a value that is the same on all ways, and a path that stays inside |
-| Door riddle | It is printed over 2.1. The answer is the edge, the line of the fence |
-| Way out | The meadow is one piece after all, and so the herd is one piece. The mule knows the path and does not wait. She walks around stone two. The rim book has its second line |
+The question of the chapter: what does "near" mean when nobody can see the place? The answer: one person names a circle, and the other person must answer it.
 
-## The place
+## Facts that stay the same
 
-The meadow is round and green in March, because warm water runs below it. All places have two numbers in lengths, east and north, and the nought is a post in the middle. A length is 100 metres.
+- The round meadow has a radius of 100 steps. Its middle post stands at (0, 0). The first number is steps to the east, the second is steps to the north.
+- The post of the goat stands on the fence at (60, 80). The distance to the middle is 100.
+- The map of Alice is a square sheet for 256 steps. The middle post is in its middle, so the round meadow fits.
+- Behind the house stands the garden post. There an old wall of earth and its ditch end, with the height xy²/(x² + y⁴). Before the house the ground has the height x²y/(x² + y²). Each of the two grounds has its own (0, 0).
+- The height of the meadow is (0.6x + 0.8y)/10. So the post of the goat is the highest place, if the fence belongs to the meadow. In tale 2.5 sheep k stands at the height 10 - 10/(k+1), and sheep 1 is at (30, 40), outside the thistles.
+- Thistles grow round the middle post up to a distance of 20 steps. After rain the brook covers the strip with |x| < 10.
+- The frame with the rule of the grandfather has two more rules on its back: xy³/(x² + y⁶) behind the barn, and x²y²/(x² + y⁴) at the well. The workshop uses them.
+- "Without its fence" and "with its fence" say if the places on the line belong to the meadow. A dashed line does not belong, a full line does.
+- The fog stays from the first tale to the last one. It hurts nobody. It goes away at the end of the workshop, on the last morning.
 
-| Place | East | North | In the story |
+- A demand always means "less than": under the table the height differs from the limit by less than the named number.
+
+## The knowledge list
+
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| The post | 0 | 0 | It is (6.9, 0.74) in kilometres on the big map, and 1,290 metres above the sea |
-| The fence | | | A circle with the radius 3 around the post, 1,885 metres long. Edmund laid it with a rope |
-| The gate, the fold and the lower huts | −3 | 0 | The way to the west |
-| The hill | −1 | 0.5 | Its top lies 21 metres above the post |
-| The highest place of the fence | 0 | 3 | It lies a little more than 24 metres above the post. Behind it the white begins |
-| Stone two | 1 | 2.6 | It is (7, 1) in kilometres. It stands inside the fence, and there are 21 metres between it and the fence |
-| The hay rack | 2 | −1 | Barsev and the mule bring hay there |
-
-Stone one has the place (4, 0) in kilometres. From there it is 2.7 kilometres to the gate.
-
-## The chain
-
-It is Monday, and Monday is one line in the table for each tale.
-
-| Time | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Saturday to first light | 2.1 Inside, Outside or On the Fence | The fence of Saturday had an end, and so it had no side. The fence of Monday goes around and meets itself. The herder says "in" and the cat sits on it. The lease says "less than three lengths from the post". Alice looks for the last blade of grass of the meadow and does not find it. Oliver sees why: each place of the meadow has room around it | so no sheep is at the wire, all forty are somewhere inside, and one must listen |
-| The morning | 2.2 A Bell That Comes Nearer | Oliver listens on the rope to the east, and Alice on the rope to the north. The east number of the goat goes to nought, and Oliver shouts that she comes. She does not. Alice puts both numbers together. The old ewe comes nearer in both, and she arrives | so one sheep is found, and the goat would bring the others |
-| Noon | 2.3 The Meadow That Lets Nothing Out | The herder pricks a hole into a round cheese for each sound of the bell. They cut it in four, keep a piece with endlessly many holes and eat the others. The holes crowd at the post | so they hang the salt on the post and wait there |
-| The afternoon | 2.4 Straight Is Not Enough | Oliver checks the old snow at the post on eight straight ways. On each of them it goes down to nought, so no goat can reach the salt. The goat comes on a bent way, and there the trodden snow is half a metre high up to the end. The salt is gone | so nothing calls the flock any more, and the flock goes up the hill for the night |
-| The late afternoon | 2.5 The Highest Sheep | Sheep want to sleep at the highest place. The hill is not the highest. Near the fence there is always a higher place, and so they push without an end. Edmund changes two words of the lease. Now the edge belongs to the meadow, one sheep is highest, and the bells are silent | so they can be counted and led down, and there are forty |
-| From five until dark | 2.6 One Meadow or Two? | The water comes out at stone two and cuts the herd, 23 to the west and 17 to the east. Oliver proves that there is no dry way. Alice asks if there is water at each place of the line. The mule goes home around the stone, and the 17 follow her | so the fold is full, stone two is in the book, and the mule has gone on |
-
-The batons are a bell (2.1), the goat (2.2), the post (2.3), the salt that is gone (2.4), a flock in a row (2.5) and a mule that does not wait (2.6).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 2.1 | Oliver | Alice, who looks for the last blade of grass |
-| 2.2 | Alice | Oliver, who hears one number and shouts |
-| 2.3 | Oliver | Alice, who keeps the piece with the most holes |
-| 2.4 | Alice, too late | Oliver, who looks only along straight ways. The tale ends with a loss |
-| 2.5 | Oliver | Alice, who waits on top of the hill |
-| 2.6 | Alice asks the question, and the mule has the answer | Oliver, whose proof has a hole of 21 metres |
-
-## New people
-
-- **The herder** of the lower huts. She has only her trade. She speaks to people in the way in which others speak to sheep, short and loud, and she speaks to sheep as others speak to people. She comes from the Upper Fields and is one of those who need the answer at midsummer.
-- **Certainly** is the lead goat, in Vietnamese **Chắc Chắn**. She is the opposite of the mule Perhaps. Whatever one expects of her with certainty does not happen.
-- The old ewe. She walks half of what is left and then stops to think.
-- Edmund, Barsev, Perhaps and Sevlumma come from Chapter 1.
-
-## Cards
-
-| Tale | Subjects |
-| --- | --- |
-| 2.1 | A ball without its skin, René Baire 1899 · To whom does the line belong, in football and in basketball |
-| 2.2 | The bell of a ship at anchor in fog · Lawrence Bragg, who listened for guns |
-| 2.3 | Maurice Fréchet, who forgot why he said "compact" · The holes of Swiss cheese in the law, and a cheese that is blind |
-| 2.4 | A sentence of Cauchy that Genocchi and Peano put right in 1884 · Scott on tracks that stand up out of the snow |
-| 2.5 | The highest place of Connecticut is on a slope · The hilltops that sheep made green, Tutira in New Zealand |
-| 2.6 | The Northwest Angle, a piece of Minnesota behind a lake · The bridges for crabs on Christmas Island |
-
-## Things that must agree
-
-- Nobody goes to the north side of the north part of the fence, because the white begins there. The cat sits on a post of the fence and looks in, and he stays outside too.
-- The lease of the morning says "less than three lengths from the post". From 2.5 on it says "at most". In 2.6 the edge belongs to the meadow, and it helps nobody, because the gap is wide enough.
-- Forty sheep and one goat. The herder counts forty, and the goat is never counted, because she does not allow it. In 2.2 one ewe is found. In 2.5 all forty are counted, and in 2.6 there are 23 and 17.
-- The paces of 2.2 are counted from the post. The old ewe stands at (80, 60), (40, 30), (20, 15) and so on. The goat has the east number 60 divided by the number of the sound, and the north number 0 or 40 in turn.
-- The snow of 2.4 has the height $x^2y/(x^4+y^2)$ north of the rope that goes from west to east, and it has the height nought south of it. Here x and y count tens of metres, and the height is in metres. On the way of the goat, $y=x^2$, the height is one half. The salt hangs 1.60 metres above the ground, and the goat can reach 1.20 metres.
-- The heights of 2.5 are counted from the post. They come from one formula, and it stands in the sums of the tale.
-- Rim book, line 2: stone at (7, 1) kilometres, stream after it +80 litres in a second, wind towards the northeast. At the stone the stream is 80 centimetres wide and 20 deep, and a crust goes half a metre in a second. Lower down it is 4 metres wide and 10 centimetres deep, and a crust goes 20 centimetres in a second.
-- Oliver says for the second time that they are lucky, because the wind is at their back. Nobody finds this odd. Nobody says that the rim book can answer the question of the herders.
-- The patch on the map stays white. Sevlumma draws stone two and the fence, and she draws nothing behind it.
-- The last picture for Chapter 3 is a mule on a zigzag path. She takes no map and is never late.
+| 2.1 Open and closed sets | A place is inside if some circle round it lies in the meadow. The circle can be small, and it depends on the place | One circle must be good for all places | The shepherd walks round each sheep with a rope |
+| 2.1 | A set is open if each of its places has such a circle. The triangle inequality shows it for a round meadow | Near the fence the rule stops | A sheep one step from the fence has a rope of one step |
+| 2.1 | A place is on the edge if each circle round it has places of the set and places outside | A short rope decides the question | The goat on the post |
+| 2.1 | A set is closed if its outside is open, or if it contains its full edge | A set that is not open is closed | A strip with one hedge, an endless country, a single post |
+| 2.1 | Interior, closure and edge | Each set has an inside | A path as thin as a line |
+| 2.1 | All unions of open sets are open. For overlaps this is sure only for finitely many | What is true for two is true for endlessly many | Circles with the radii 1, 1/2, 1/3 and so on |
+| 2.2 Sequences | A sequence has a limit if for each circle all rings from some number on are in it | To come nearer each time is to arrive | The shepherd names circles and Oliver names ring numbers |
+| 2.2 | It converges exactly when each coordinate converges | One must listen for the distance itself | Alice walks on the east path, Oliver on the north path, and each of them has one number |
+| 2.2 | A sequence can have no limit and still have parts with limits | A thing that does not come runs away | The goat goes to and fro between two trees |
+| 2.2 | A closed set contains the limits of its sequences, and this decides if a set is closed | What is always inside comes to a place inside | The bell goes to the post of the goat |
+| 2.2 | A Cauchy sequence converges, although nobody names the place | Small steps are enough | Oliver compares each ring only with the next one |
+| 2.3 Compact sets | A bounded sequence in the plane has a subsequence with a limit (Bolzano-Weierstrass) | Endlessly many dots can keep a distance from each other | Alice folds the map |
+| 2.3 | The proof divides the square in four and takes a quarter with endlessly many dots. A second proof goes one coordinate at a time | One can count which quarter is the full one | The busy quarter of the map, folded again and again |
+| 2.3 | A set is compact if each sequence in it has a subsequence with a limit in it. In the plane this is the same as closed and bounded (Heine-Borel) | Bounded is enough, or closed is enough | A table of five sets |
+| 2.4 Limits and continuity | Limit and continuity of a function of two variables | A limit along each straight line is a limit | The goat on the wall x = y² |
+| 2.4 | The sequence test, and how it shows that there is no limit | To show no limit is as hard as to show one | Oliver reads 0, the goat reads 1/2 |
+| 2.4 | A bound that depends only on the distance shows a limit for all ways at once | One must test all ways | The ground before the house |
+| 2.4 | Sums, products, quotients and chains of continuous functions are continuous. Only places with denominator 0 need a test | Each place needs a test | The rule of the wall, built from x and y |
+| 2.4 | For a continuous function the places below a level are an open set, and the places on a level are a closed set | These are new facts | The wet grass |
+| 2.5 Extreme values | A continuous function on a compact set that is not empty has a largest and a smallest value | There is always a highest place | The prize: the bell goes to the sheep that stands on the highest place of the meadow |
+| 2.5 | If the fence is missing, the meadow is endless or the ground has a jump, the statement can fail | One of the conditions is there for safety only | Three meadows with no highest place |
+| 2.5 | The proof uses the crowd of 2.3 | One finds the place by a sum | A sheep for each step below the ceiling |
+| 2.5 | Uniform continuity: one circle size for all places. It holds on compact sets | Continuity gives one size | One table for all places, and the ground xy/100 without an end |
+| 2.6 Path-connected sets | A path, its start and its end. A set is path-connected if a path in it joins each two places | One piece means that the straight way is free | A ring of grass round the thistles |
+| 2.6 | A convex set contains each straight way between two of its places, so it is path-connected | The two words mean the same | Three meadows |
+| 2.6 | On a path each value between two values is met | One can get past a height without standing on it | The heights on the way to the meeting |
+| 2.6 | A continuous rule with only the values 0 and 1 shows two pieces | A rule with two values has a jump somewhere | Each place of the grass gets a 0 or a 1, and then each sheep gets the hat of her place |
+| 2.6 | A line falls apart if a point is missing, a plane does not | One missing place always divides | The goat on the ridge path |
+| 2.6 | A curve can be in one piece (connected) and still have no path between two of its places | The two meanings are always the same | The curve y = sin(1/x) with the post at its end |
+| Workshop | Rice on a square sheet: grains that keep a distance, and the busy square (2.3) | More patience always finds room for one more grain | The table of the shepherd |
+| Workshop | Two lakes in a baking dish, with the pass at the level of the water (2.6, and the contour lines of 2.4) | "One lake or two" has an answer without the shore | Foil, water and a peppercorn |
+| Workshop | A play: the reader looks for a bad way to one of two posts, and finds a bound for the other (2.4) | The old way of the goat finds each fault | The back of the frame |

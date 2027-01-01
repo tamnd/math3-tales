@@ -1,139 +1,191 @@
-"""The pictures of tale 3.5: Oliver behind the pump, the label that comes back on the belts, and two machines."""
-from math import cos, radians, sin
+"""The seven pictures of A2 3.5: a belt that runs back below, a gauge that goes home, and the same number found from two sides."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BLIND, HILL, MISSED, PLATE, area, read, run, slope, turned, value
 
-from kit import BLUE, GOLD, INK, PAPER, RED, arrow, cat, line, person, save, text
-
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
-
-
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
-
-
-def pot(x, y, n, s=1.0, c='#3a2f24', full=8):
-    """A pot of glass with a scale, filled up to n. (x, y) is the middle."""
-    w, h = 46*s, 58*s; f = max(0, min(h-4, (h-6)*n/full)) if n is not None else 0
-    return [rect(x-w/2, y-h/2, w, h, PAPER, f'rx="5" opacity=".9" stroke="{INK}" stroke-width="2.4"'), rect(x-w/2+2, y+h/2-2-f, w-4, f, c, 'rx="3"')]+[line(x-w/2+2, y+h/2-2-(h-6)*k/4, x-w/2+9, y+h/2-2-(h-6)*k/4, IRON, 1.2) for k in range(1, 4)]
+GREEN = '#398d76'
+BRASS = '#a9873a'
+READER = ('officer', dict(coat='#4a5560', hair='#777777'))
+TEXT = {
+    'en': dict(
+        entrance='entrance', exit='exit', handles='handles x, y', pointers='pointers p, q, r', gauge='gauge p − r',
+        pushes='pushes', places='places of the pointers', number='number', machine='machine T', after='first T, then ψ: the gauge y',
+        plate='plate of T', back='plate of T′', right='right handle', q='pointer q',
+        forward='the push', home='the gauge', one='T', two='S',
+        left='(1, 0, 1)', up='(1, 2, 0)', reached='reached by pushes', missed='(0, 0, 1): the gauge shows −2',
+        road='height h = t² + 3t', slope='steepness 2t + 3', area='area 4', climb='climbs by 4',
+        way=[('Exit gauge', 'p − r is y'), ('Back is not undo', '(1, 1) and (3, 1) give 1'), ('Rows as columns', 'A is 3 by 2, Aᵀ is 2 by 3'),
+             ('Two machines', 's − t, p + r, 2x + y'), ('Home as nothing', '2p − q − 2r becomes 0'), ('A thousand handles', 'one row of 1,000 numbers')],
+        titles=['A long belt on two drums between entrance and exit, with a cap on the lower side that travels back to the entrance',
+                'Pushes go by T to the places of the pointers and by psi to a number. A curved arrow goes from the pushes to the number at once',
+                'The plate of T with rows 1 1, 0 2, 1 0 and the plate of its dual with rows 1 0 1, 1 2 0. The number 2 is marked in both',
+                'Three rows of names joined by arrows: x, y through T to p, q, r and through S to s, t. Below, s − t comes home as p + r and as 2x + y',
+                'A plane through the origin in the space of p, q and r, and the point (0, 0, 1) outside it',
+                'Left the curve t² + 3t from 0 to 4, right the line 2t + 3 from 3 to 5 with the area 4 under it',
+                'Six steps with an example each: exit gauge, back is not undo, rows as columns, two machines, home as nothing, a thousand handles']),
+    'vi': dict(
+        entrance='lối vào', exit='lối ra', handles='tay gạt x, y', pointers='ba kim p, q, r', gauge='đồng hồ p − r',
+        pushes='cú đẩy', places='vị trí ba kim', number='con số', machine='máy T', after='T trước, ψ sau: đồng hồ y',
+        plate='tấm biển của T', back='tấm biển của T′', right='tay gạt phải', q='kim q',
+        forward='cú đẩy', home='đồng hồ', one='T', two='S',
+        left='(1; 0; 1)', up='(1; 2; 0)', reached='cú đẩy với tới', missed='(0; 0; 1): đồng hồ chỉ −2',
+        road='độ cao h = t² + 3t', slope='độ dốc 2t + 3', area='diện tích 4', climb='lên thêm 4',
+        way=[('Đồng hồ ở lối ra', 'p − r chính là y'), ('Không hoàn lại', '(1; 1) và (3; 1) cùng ra 1'), ('Hàng thành cột', 'A cỡ 3 × 2, Aᵀ cỡ 2 × 3'),
+             ('Hai cỗ máy', 's − t, p + r, 2x + y'), ('Về tay không', '2p − q − 2r thành 0'), ('Nghìn tay gạt', 'một hàng 1.000 số')],
+        titles=['Dây đai dài vòng qua hai cái trống giữa lối vào và lối ra, trên tầng dưới có chiếc mũ đang chạy về lối vào',
+                'Cú đẩy đi qua T tới vị trí ba kim rồi qua psi tới một con số. Một mũi tên cong đi thẳng từ cú đẩy tới con số',
+                'Tấm biển của T có các hàng 1 1, 0 2, 1 0 và tấm biển của ánh xạ đối ngẫu có các hàng 1 0 1, 1 2 0. Số 2 được tô ở cả hai',
+                'Các tên nối bằng mũi tên: x, y qua T tới p, q, r rồi qua S tới s, t. Bên dưới, s − t về nhà thành p + r rồi thành 2x + y',
+                'Một mặt phẳng qua gốc trong không gian của p, q, r và điểm (0; 0; 1) nằm ngoài',
+                'Bên trái là đường cong t² + 3t từ 0 tới 4, bên phải là đường thẳng 2t + 3 từ 3 tới 5 với diện tích 4 phía dưới',
+                'Sáu bước, mỗi bước một ví dụ: đồng hồ ở lối ra, không hoàn lại, hàng thành cột, hai cỗ máy, về tay không, nghìn tay gạt']),
+}
 
 
-def belt(p, q, r=9, c='#8a6a4a', w=3):
-    """A belt round two wheels: the upper half and the lower half."""
-    (x1, y1), (x2, y2) = p, q; d = ((x2-x1)**2+(y2-y1)**2)**.5; nx, ny = -(y2-y1)/d*r, (x2-x1)/d*r
-    return [line(x1+nx, y1+ny, x2+nx, y2+ny, c, w), line(x1-nx, y1-ny, x2-nx, y2-ny, c, w), dot(x1, y1, r-1, TIN, f'stroke="{INK}" stroke-width="1.6"'), dot(x2, y2, r-1, TIN, f'stroke="{INK}" stroke-width="1.6"')]
+def cap(s, x, y):
+    s.path(f'M{x - 20},{y} a20,18 0 0 1 40,0 z', BLUE, INK, 1.5)
+    s.line(x - 34, y, x - 18, y, INK, 5)
 
 
-def between(p, q, t):
-    return p[0]+(q[0]-p[0])*t, p[1]+(q[1]-p[1])*t
+def belt(t, num):
+    s = Sheet(700, 330)
+    s.line(20, 310, 680, 310, GREY, 2)
+    left, right, y, r = 150, 550, 150, 46
+    s.path(f'M{left},{y - r} H{right} A{r},{r} 0 0 1 {right},{y + r} H{left} A{r},{r} 0 0 1 {left},{y - r} z', 'none', INK, 5)
+    for x in (left, right):
+        s.dot(x, y, SAND, 34)
+        s.ring(x, y, 34, INK, 2)
+        s.dot(x, y, INK, 4)
+    s.arrow(250, y - r + 20, 440, y - r + 20, ORANGE, 3)
+    s.text(345, y - r - 22, t['forward'], ORANGE, bold=True)
+    s.arrow(330, y + r - 20, 230, y + r - 20, BLUE, 3)
+    for x in (200, 290, 380, 470):                       # the hooks stand on the outer side of the belt
+        for side in (-1, 1):
+            s.line(x, y + side * r, x, y + side * (r + 9), INK, 3)
+    cap(s, 380, y + r + 27)
+    s.text(left, 34, t['entrance'], bold=True)
+    s.text(left, 56, t['handles'])
+    s.text(right, 34, t['exit'], bold=True)
+    s.text(right, 56, t['pointers'])
+    s.text(right, 78, t['gauge'])
+    s.add(kit.person(READER, 70, 310, .95, 1, 20), kit.person('oliver', 632, 310, .95, -1, 30))
+    return s
 
 
-def tag(x, y, s, c, r=14, size=17):
-    return [dot(x, y, r, PAPER, f'stroke="{c}" stroke-width="2.4"'), text(x, y+size*.35, minus(s), size, c, 'middle', 'font-weight="700"')]
+def triangle(t, num):
+    s = Sheet(700, 250)
+    for x, w, name, under in ((20, 150, 'V', 'pushes'), (270, 190, 'W', 'places'), (560, 120, 'F', 'number')):
+        s.rect(x, 50, w, 74, SAND, INK, 1.5, r=10)
+        s.text(x + w / 2, 82, name, bold=True, size=20)
+        s.text(x + w / 2, 108, t[under], size=15)
+    s.arrow(176, 87, 264, 87, ORANGE, 3)
+    s.text(220, 76, t['machine'], bold=True, size=15)
+    s.arrow(466, 87, 554, 87, BLUE, 3)
+    s.text(510, 76, 'ψ = p − r', bold=True, size=15)
+    s.path('M95,130 C95,215 620,215 620,146', 'none', GREEN, 3)
+    s.poly([(620, 128), (613, 147), (627, 147)], fill=GREEN)
+    s.text(357, 226, t['after'], bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: Oliver behind the pump
-    W, H, FL = 760, 400, 330
-    b = [rect(0, 0, W, H, BRICK), rect(0, FL, W, H-FL, '#4a4f57')]+[line(0, y, W, y, '#6a544a', 1.5) for y in range(20, FL, 20)]
-    b += [rect(356, 214, 404, 130, '#3a2f2a'), rect(356, 340, 404, 60, '#7d838a'), rect(340, 0, 22, 214, '#7b6257', f'stroke="{INK}" stroke-width="2"'), rect(340, 214, 420, 10, '#7b6257', f'stroke="{INK}" stroke-width="2"')]
-    b += belt((326, 262), (500, 246), 8)+belt((326, 284), (566, 246), 8)+belt((326, 270), (632, 246), 8)
-    for x, n in ((500, 5), (566, 8), (632, 1)):
-        b += pot(x, 288, n, .95, '#a9772e', 9)
-    b += gauge(712, 262, 26, 4, IRON, -9, 9, 16)+tin(712, 312, (1, 0, -1), 21, 20, 13)
-    b += [rect(186, 262, 148, 84, '#b5533c', f'rx="10" stroke="{INK}" stroke-width="3"')]+gauge(224, 304, 27, 1, INK, -9, 9, 17)+gauge(294, 304, 27, 4, INK, -9, 9, 17)
-    # Oliver lies on his stomach, his boots to the left
-    b += [f'<g transform="translate(420 374) rotate(84)">{person("oliver", 0, 0, 1.2, -1, 62)}</g>', dot(628, 376, 10, GOLD, f'stroke="{INK}" stroke-width="2"'), f'<circle cx="628" cy="372" r="52" fill="{GOLD}" opacity=".25"/>']
-    b += [person('alice', 136, 384, 1.02, 1, -20), rect(140, 372, 42, 24, PAPER, f'stroke="{INK}" stroke-width="1.6" transform="rotate(-6 160 384)"'), text(161, 391, '4', 18, INK, 'middle', 'font-weight="700" transform="rotate(-6 160 384)"')]
-    b += [person(IRMIRK, 56, 376, 1.04, 1, 20), cat(246, 256, .7)]
-    save('1-crawl.svg', W, H, b, 'A wall cut open. In front of it stands the red pump with its dials on 1 and 4, and Alice has a slip of paper with a 4 on the floor. Behind the wall, in a low dark space, Oliver lies on his stomach with a lamp. Before him are three pots with oil and a gauge with the label 1, 0, −1 that shows 4')
+def plates(t, num):
+    s = Sheet(700, 270)
+    marked = {(1, 1): (ORANGE, .45)}
+    for x, y, title, rows, columns, names in ((110, 90, 'plate', PLATE, 'xy', 'pqr'), (440, 111, 'back', turned(PLATE), 'pqr', 'xy')):
+        w = 61 * len(columns) - 5
+        s.text(x + w / 2, 28, t[title], bold=True)
+        s.matrix(x, y, [[num(a) for a in row] for row in rows], fill=lambda i, j: marked.get((i, j), (PALE, .5)))
+        for j, name in enumerate(columns):
+            s.text(x + 28 + 61 * j, y - 14, name, BLUE if len(columns) == 3 else ORANGE, bold=True)
+        for i, name in enumerate(names):
+            s.text(x - 24, y + 25 + 43 * i, name, BLUE if len(names) == 3 else ORANGE, bold=True)
+    s.arrow(275, 152, 385, 152, GREY, 3)
+    s.text(350, 248, f'{t["q"]}, {t["right"]}: 2', bold=True)
+    return s
 
-    # ---- 2: there and back
-    W, H = 760, 520
-    b = [line(20, 262, W-20, 262, '#c9c2b0', 2)]
-    for j, y0 in enumerate((36, 304)):
-        L, R, P, G = (110, y0+48), (110, y0+142), [(400, y0+24+72*k) for k in range(3)], (640, y0+96)
-        for p, q in ((L, P[0]), (L, P[2]), (R, P[0]), (R, P[1])):
-            b += belt((p[0]+38, p[1]), (q[0]-40, q[1]), 7, '#b7a48c', 2.4)
-        c = RED if j else BLUE
-        for k in (0, 2):
-            p, q = (P[k][0]+30, P[k][1]), (G[0]-42, G[1])
-            b.append(arrow(*(q if j else p), *(p if j else q), c, 3, 11))
-        if not j:
-            b += gauge(*L, 30, 3, INK, -9, 9, 18)+gauge(*R, 30, 1, INK, -9, 9, 18)
-            for (x, y), n in zip(P, (4, 2, 3), strict=True):
-                b += pot(x, y, n, 1, '#a9772e', 7)+[text(x+13, y-10, str(n), 19, INK, 'middle', 'font-weight="700"')]
-            b += gauge(*G, 38, 1, IRON, -9, 9, 22)
-            for p, q in ((L, P[0]), (L, P[2]), (R, P[0]), (R, P[1])):
-                p, q = (p[0]+38, p[1]), (q[0]-40, q[1]); b.append(arrow(*between(p, q, .3), *between(p, q, .7), BLUE, 3, 11))
-            b += tag(*between((R[0]+38, R[1]), (P[1][0]-40, P[1][1]), .84), '2', INK, 12, 15)
-        else:
-            b += [dot(*L, 30, PAPER, f'stroke="{INK}" stroke-width="3"'), dot(*R, 30, PAPER, f'stroke="{INK}" stroke-width="3"')]
-            b += [text(L[0], L[1]+8, '0', 26, RED, 'middle', 'font-weight="700"'), text(R[0], R[1]+8, '1', 26, RED, 'middle', 'font-weight="700"')]
-            for (x, y), n in zip(P, (1, 0, -1), strict=True):
-                b += pot(x, y, None)+[text(x+2, y+9, minus(n), 24, RED, 'middle', 'font-weight="700"')]
-            b += [dot(*G, 38, PAPER, f'stroke="{IRON}" stroke-width="4"'), text(G[0], G[1]+10, '?', 28, INK)]+tin(G[0]+8, G[1]+66, (1, 0, -1), 30, 26, 18, RED)
-            for p, q, n, t in ((L, P[0], 1, .5), (L, P[2], -1, .84), (R, P[0], 1, .8), (R, P[1], 0, .84)):
-                p, q = (p[0]+38, p[1]), (q[0]-40, q[1]); b.append(arrow(*between(p, q, t-.09), *between(p, q, .08), RED, 3, 11)); b += tag(*between(p, q, t), n, RED)
-    save('2-belts.svg', W, H, b, 'The same mill twice. Above, blue arrows lead from the dials 3 and 1 to the pots with 4, 2 and 3 and to the gauge, which shows 1. Below, red arrows lead back from the label 1, 0, −1. At the left dial arrive 1 and −1, which make 0, and at the right dial arrive 1 and 0, which make 1')
 
-    # ---- 3: two machines
-    W, H = 760, 300
-    b = []
-    X = (70, 300, 530, 690)
-    b += [rect(140, 54, 100, 150, '#8b8f86', f'rx="10" stroke="{INK}" stroke-width="3"'), rect(372, 54, 100, 150, '#8b8f86', f'rx="10" stroke="{INK}" stroke-width="3"')]
-    for cx in (190, 422):
-        b += [dot(cx-16, 116, 22, TIN, f'stroke="{INK}" stroke-width="2.4"'), dot(cx+18, 146, 17, TIN, f'stroke="{INK}" stroke-width="2.4"'), dot(cx-16, 116, 5, INK), dot(cx+18, 146, 4, INK)]
-    b += gauge(X[0], 92, 28, 3, INK, -9, 9, 17)+gauge(X[0], 162, 28, 1, INK, -9, 9, 17)
-    for k, n in enumerate((4, 2, 3)):
-        b += pot(X[1]+6, 70+60*k, n, .82, '#a9772e', 7)
-    for k, n in enumerate((7, 5)):
-        b += pot(X[2], 96+66*k, n, .9, '#a9772e', 9)
-    b += gauge(X[3], 128, 34, 12, IRON, -15, 15, 20)
-    b += [arrow(24, 22, W-24, 22, BLUE, 4, 14), arrow(W-24, 284, 24, 284, RED, 4, 14)]
-    b += tin(X[3]-6, 240, (1, 1), 34, 28, 19, RED)+tin(X[2]-124+18, 240, (1, 1, 2), 32, 28, 19, RED)+tin(X[0]+46, 240, (3, 3), 34, 28, 19, RED)
-    b += [arrow(640, 240, 482, 240, RED, 2.6, 10), arrow(364, 240, 162, 240, RED, 2.6, 10)]
-    save('3-two.svg', W, H, b, 'Two machines in a row. The dials are on 3 and 1, the three pots have 4, 2 and 3, the two bottles have 7 and 5, and the last gauge shows 12. Below, the label goes back from right to left: first 1, 1, then 1, 1, 2, and at the dials 3, 3')
+def chain(t, num):
+    s = Sheet(700, 250)
+    for x, w, up, down in ((130, 130, 'x, y', '2x + y'), (340, 130, 'p, q, r', 'p + r'), (550, 130, 's, t', 's − t')):
+        s.rect(x, 40, w, 50, ORANGE, r=8, opacity=.2)
+        s.text(x + w / 2, 72, up, bold=True, size=18)
+        s.rect(x, 160, w, 50, BLUE, r=8, opacity=.2)
+        s.text(x + w / 2, 192, down, bold=True, size=18)
+    s.text(118, 71, t['forward'], at='end', bold=True)
+    s.text(118, 191, t['home'], at='end', bold=True)
+    for x, name in ((265, 'one'), (475, 'two')):
+        s.arrow(x, 65, x + 70, 65, ORANGE, 3)
+        s.text(x + 35, 52, t[name], bold=True)
+        s.arrow(x + 70, 185, x, 185, BLUE, 3)
+        s.text(x + 35, 172, t[name] + '′', bold=True)
+    return s
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, '#f6f1e3')]
-    L, R, P, G = (58, 76), (58, 172), [(232, 52+72*k) for k in range(3)], (386, 98)
-    for p, q in ((L, P[0]), (L, P[2]), (R, P[0]), (R, P[1])):
-        b += belt((p[0]+34, p[1]), (q[0]-32, q[1]), 6, '#b7a48c', 2.4)
-    b += gauge(*L, 28, 3, INK, -9, 9, 17)+gauge(*R, 28, 1, INK, -9, 9, 17)
-    for (x, y), n in zip(P, (4, 2, 3), strict=True):
-        b += pot(x, y, n, .95, '#a9772e', 7)+[line(x+24, y, G[0]-38, G[1], IRON, 2)]
-    b += gauge(*G, 36, 9, IRON, -12, 12, 21)+tin(G[0], 166, (1, 1, 1), 30, 26, 18)+tin(58, 226, ('?', '?'), 30, 26, 18)
-    save('play-still.svg', W, H, b, 'Two dials, belts to three pots with oil, and behind them a gauge with the label 1, 1, 1 that shows 9. In front is a label with two empty windows')
+
+def reach(t, num):
+    s = Sheet(700, 330)
+
+    def at(p, q, r):
+        return 262 + 62 * (p + .5 * q), 285 - 62 * (r + .32 * q)
+
+    def push(x, y):
+        return at(*run(PLATE, (x, y)))
+
+    hidden = 6.375                                       # the axis of q is behind the plane up to here, and then it comes out at the edge
+    s.line(*at(0, 0, 0), *at(0, hidden, 0), INK, 2, '6 5')
+    for name, start, end in (('p', (0, 0, 0), (5.6, 0, 0)), ('q', (0, hidden, 0), (0, 7.6, 0)), ('r', (0, 0, 0), (0, 0, 3.2))):
+        x, y = at(*end)
+        s.arrow(*at(*start), x, y, INK, 2)
+        s.text(x + (12 if name == 'p' else 0), y + (4 if name == 'p' else -10), name, bold=True)
+    s.poly([push(0, 0), push(1.5, 0), push(1.5, 1.5), push(0, 1.5)], fill=ORANGE, stroke=ORANGE, width=2, opacity=.25)
+    s.line(*push(1, 0), *push(1, 1.5), ORANGE, 1.5)
+    s.line(*push(0, 1), *push(1.5, 1), ORANGE, 1.5)
+    for v in ((1, 0), (0, 1)):
+        s.arrow(*at(0, 0, 0), *push(*v), ORANGE, 4)
+    x, y = push(1, 0)
+    s.text(x - 1, y - 16, t['left'], at='end', size=15)
+    x, y = push(0, 1)
+    s.text(x + 8, y + 20, t['up'], size=15, at='start')
+    x, y = at(*MISSED)
+    assert read(BLIND, MISSED) == -2
+    s.dot(x, y, BLUE, 8)
+    s.text(x - 14, y + 5, t['missed'], at='end', bold=True)
+    x, y = push(1.5, 1.5)
+    s.text(x - 6, y + 52, t['reached'], ORANGE, at='start', bold=True)
+    return s
+
+
+def slopes(t, num):
+    s = Sheet(700, 360)
+    steep = slope(HILL)
+    for x0, title in ((70, 'road'), (420, 'slope')):
+        s.text(x0 + 110, 26, t[title], bold=True)
+        s.arrow(x0, 320, x0 + 250, 320, INK, 1.5)
+        s.arrow(x0, 320, x0, 44, INK, 1.5)
+        s.text(x0 + 262, 325, 't')
+        for k in (0, 1):
+            s.text(x0 + 200 * k, 342, num(k), size=14)
+        for k in range(1, 6):
+            s.line(x0 - 4, 320 - 50 * k, x0 + 4, 320 - 50 * k, INK, 1.5)
+            s.text(x0 - 12, 325 - 50 * k, num(k), size=14, at='end')
+    s.curve([(70 + 10 * k, 320 - 50 * value(HILL, k / 20)) for k in range(21)], ORANGE, 4)
+    s.arrow(270, 320, 270, 126, GREEN, 3)
+    s.text(278, 230, t['climb'], at='start', bold=True)
+    s.poly([(420, 320), (620, 320), (620, 320 - 50 * value(steep, 1)), (420, 320 - 50 * value(steep, 0))], fill=GREEN, opacity=.25)
+    s.line(420, 320 - 50 * value(steep, 0), 620, 320 - 50 * value(steep, 1), ORANGE, 4)
+    assert area(steep) == 4
+    s.text(520, 240, t['area'], bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['way'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((belt, triangle, plates, chain, reach, slopes, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
