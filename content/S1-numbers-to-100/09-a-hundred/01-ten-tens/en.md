@@ -118,6 +118,6 @@ We write **one hundred** as 100: one hundred, no tens beside it and no ones besi
 
 ## History notes
 
-**A hundred beads to push.** In a museum in Sydney there is a counting frame from Russia.. It has twelve wires, and wooden beads sit on them. Two wires have only four beads. Each of the other wires has ten: four light ones, two black ones, and four light ones again. So the eye finds the middle at once. The wires are a little bent, and a bead stays on the side to which you push it. Now count. Ten wires have ten beads each. How many beads is that?
+**A hundred beads to push.** In a museum in Sydney there is a counting frame from Russia. It has twelve wires, and wooden beads sit on them. Two wires have only four beads. Each of the other wires has ten: four light ones, two black ones, and four light ones again. So the eye finds the middle at once. The wires are a little bent, and a bead stays on the side to which you push it. Now count. Ten wires have ten beads each. How many beads is that?
 
 *Source: Powerhouse, Sydney, "Abacus, Schoty", object 372324, collection.powerhouse.com.au, opened on 1 January 2027.*

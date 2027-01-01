@@ -27,6 +27,8 @@ Alice chẳng mở ngăn nào. Cô bé đứng ở mép trái, đưa ngón tay �
 
 ![Alice đi xuống nữa. Mấy cánh cửa tiếp theo ghi số gì?](figs/04-vi.svg)
 
+Ngón tay chẳng thấy mệt. Đi xuống dốc mà.
+
 Ba mươi mốt, bốn mươi mốt, năm mươi mốt. Mỗi lần xuống một ô, ngón tay nhảy qua cả một hàng ngang. Một hàng là mười ngăn.
 
 *Xuống một ô là mười, sang một ô là một.*

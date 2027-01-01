@@ -27,6 +27,8 @@ Alice opens nothing. She stands at the left edge and goes down with her finger. 
 
 ![Alice goes on down. What is written on the next doors?](figs/04-en.svg)
 
+The finger does not get tired. It is on its way down, and that is the easy direction.
+
 Thirty-one, forty-one, fifty-one. With each step down, her finger jumps over a whole row. That is ten boxes.
 
 *Down for ten, across for one.*
