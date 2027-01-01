@@ -5,9 +5,9 @@ quote: "Seven and a half metres is enough for anybody."
 by: "Oliver, on his first visit to the shop"
 ---
 
-A nail stuck out of the left wheel of the cart, right on the rim, and it wrote on walls. Barsev, the mule driver, who starts each step from where he is, had known this for years and thought nothing of it. But today the cart rolled past the long stable, which was freshly whitewashed, and when it had passed there was a grey arch on the wall, as fine as the door of a cathedral.
+A nail stuck out of the left wheel of the cart, right on the rim, and it wrote on walls. Barsev, the mule driver, had known this for years and thought nothing of it. But today the cart rolled past the long stable, which was freshly whitewashed, and when it had passed there was a grey arch on the wall, as fine as the door of a cathedral.
 
-Perhaps, his mule, looked back at it once and walked on. Barsev looked longer. The arch should stay, he said, with an orange rope nailed along the line, from one foot to the other. "How much rope does one buy for that?"
+The mule Perhaps looked back at it once and walked on. Barsev looked longer. The arch should stay, he said, with an orange rope nailed along the line, from one foot to the other. "How much rope does one buy for that?"
 
 The wheel had a radius of exactly one metre. So in one turn it rolls $2\pi\approx6.28$ metres along the ground, and that is how far apart the two feet of the arch stand. Its top is two metres high. Oliver, who wanted to be back before lunch, drove three nails, one into each foot and one into the top, and pulled a string tight from nail to nail.
 
@@ -17,7 +17,7 @@ Each half goes $\pi$ metres across and $2$ metres up, so it is $\sqrt{\pi^2+2^2}
 
 ## Oliver goes to the shop
 
-So he drove two more nails, in the middle of each side by the clock of the wheel, after a quarter of a turn and after three quarters. Now the rope had to go round by way of them, and it was too short. He went back to the shop.
+So he drove two more nails, one at the place that the wheel had drawn after a quarter of a turn, and one at the place after three quarters. Now the rope had to go round by way of them, and it was too short. He went back to the shop.
 
 Why must it be too short? Between two nails the string goes straight. If a third nail is driven between them, a little to the side, the string makes a detour by it. And a detour is never shorter than the straight way. That is the triangle inequality of Chapter 1. So a new nail can only ask for more rope, never for less.
 
@@ -28,9 +28,9 @@ Why must it be too short? Between two nails the string goes straight. If a third
 | 4 | 7.820 | 0.371 |
 | 8 | 7.951 | 0.131 |
 | 16 | 7.987 | 0.037 |
-| 32 | 7.997 | 0.010 |
+| 32 | 7.997 | 0.009 |
 
-The nails stand at equal parts of the turn. The numbers are calculated, each one from Pythagoras, in the same way as the second line above.
+The nails stand at equal parts of the turn. The numbers are calculated, each one from Pythagoras, in the same way as the second line above. The last column was calculated before rounding.
 
 ![Figure 2. The same arch with 1, 2, 4 and 8 straight pieces. The gap between rope and chalk gets narrow very quickly.](figs/02-en.svg)
 
@@ -43,25 +43,25 @@ This gives the meaning of the word. The **length** of a curved path is the small
 ::: {.verse}
 **The Rope**
 
-| He bought a rope. It was too short.
-|     He hammered in a nail.
-| He bought a longer of the sort
-|     And told the same old tale.
+| He bought some rope and hung it tight.
+|     It missed the line of chalk.
+| He drove a nail to put it right,
+|     And had another walk.
 |
-| He hammered nails, he bought again,
-|     And never rope too long.
-| A string that cuts a corner, then,
-|     Is short, but never wrong.
+| He drove more nails, and every time
+|     He needed rope once more.
+| It cut the corners of the climb,
+|     But less than just before.
 |
-| The shop has rope for forty miles,
-|     And now the rest can wait:
-| However many nails he files,
-|     He won't need more than eight.
+| The shop has rope in heaps and piles,
+|     But most of it can wait.
+| "Drive all your nails," the teacher smiles,
+|     "You won't need more than eight."
 :::
 
 ## The same number from the speed
 
-So far it only seems to be 8. To be sure, Alice asked not the wall, but the nail. How fast does it go?
+So far it only seems to be 8. To be sure, Alice watched the nail in the wheel. How fast does it go?
 
 Let the time $t$ be the angle by which the wheel has turned, so a whole turn is $t=2\pi$. The nail was at the bottom when the turn began. Its place is $(t-\sin t,\ 1-\cos t)$: the hub has rolled on by $t$ and is one metre high, and the nail goes round the hub. By the last section the velocity has one derivative in each coordinate. It is $(1-\cos t,\ \sin t)$.
 
@@ -82,13 +82,17 @@ Eight metres exactly, four times the height of the wheel, for a curve drawn by a
 
 ## Why the two numbers agree
 
-The ropes say how the length is meant. The speed says how it is calculated. Somebody has to check that they speak of the same number, and there are two halves to it.
+For one arch the ropes and the speed gave the same number. Is it so for other paths? There are two halves to check.
 
-**No rope is longer than the integral.** Take one straight piece, from nail to nail. The nail on the wheel went from the one to the other too, in many little steps. All its little steps laid end to end make the same gain as the straight piece, only with bends. So the straight piece is at most as long as all the little steps together, and these are what the integral adds up.
+**No rope is longer than the integral.** Take one straight piece of rope and stand so that you look along it. The moving nail goes from its one end to the other. At each moment it gains ground in the direction of the rope, and never faster than its speed, because a part of its motion may go to the side. At the end the whole gain in this direction is the length of the straight piece. So this length is at most the integral of the speed over the same time. Add all pieces.
 
-**Good ropes come as close as one likes.** Now make the pieces of time so short that in none of them does the velocity change by more than a tiny number $\varepsilon$. That one shortness serves for the whole path at once is uniform continuity, from Chapter 2. During such a piece the nail goes nearly straight ahead. So the straight piece of rope misses at most about $2\varepsilon$ for each unit of time, once for the changing velocity and once more for the changing speed. In the whole turn the ropes miss at most $2\varepsilon\cdot2\pi$. Choose $\varepsilon$ as small as you like, and so is the loss.
+**Good ropes come as close as one likes.** Cut the time into pieces so short that in none of them does the velocity change by more than a tiny number $\varepsilon$. That one shortness serves for the whole path at once is uniform continuity, from Chapter 2. Look at one piece, which lasts the time $h$ and begins with the speed $v$. If the nail kept its first velocity, it would go straight on by $v\cdot h$. Its velocity is never off by more than $\varepsilon$, and so its place at the end is off by at most $\varepsilon h$. The speed is never off by more than $\varepsilon$ either, and so the integral is at most $\varepsilon h$ larger than $vh$:
 
-![Figure 4. Three pieces of one path, in shorter and shorter time. The shorter the piece, the less its arrows turn, and the less the straight rope misses.](figs/04-en.svg)
+$$\text{rope}\ge vh-\varepsilon h,\qquad\text{integral}\le vh+\varepsilon h.$$
+
+The rope therefore misses at most $2\varepsilon h$ of the integral. All pieces of time together are $2\pi$, so for the whole turn the ropes miss at most $2\varepsilon\cdot2\pi$. Choose $\varepsilon$ as small as you like, and so is the loss.
+
+![Figure 4. Three pieces of one path, in shorter and shorter time. The shorter the piece, the less its arrows turn, and the less the straight rope misses. The arrows show only the direction. The speed, too, changes less in a shorter piece.](figs/04-en.svg)
 
 Two conditions were used: the velocity exists, and it has no jumps, up to both ends. If a path has a few corners, one measures the pieces between the corners and adds.
 
@@ -106,21 +110,21 @@ One should not get used to such luck. Under the root there is usually something 
 
 "Then each path has a length," said Oliver. He had begun to like the number 8. The professor drew something between two boards that come together in a point, and did not say a word.
 
-![Figure 5. The path t·sin(1/t) goes up and down between two straight lines. It is drawn much wider than it is. Near 0 there is no room in the picture for all its tops.](figs/05-en.svg)
+![Figure 5. The path t·sin(1/t) from t = 0 to t = 0.36, drawn much wider than it is. It goes up and down between two straight lines, and the dots are the touches 1 to 6. Near 0 there is no room in the picture for all the others.](figs/05-en.svg)
 
-It is the graph of $t\sin\frac1t$ for $t$ from $0$ to $1$, with the value $0$ at $0$. It has no jump, and the whole drawing fits on a sheet of paper. It touches the two boards again and again. Touch number $k$ is at $t=\frac2{(2k+1)\pi}$, and there the path is just that far above or below the middle line. To get from the middle line to the board and back, the path needs more than twice this height. So its length is more than the sum of all the heights. And these behave like $\frac13+\frac15+\frac17+\dots$, which N1 Chapter 4 showed to grow beyond every number.
+It is the graph of $t\sin\frac1t$ for $t$ from $0$ to $1$, with the value $0$ at $0$. It has no jump, and the whole drawing fits on a sheet of paper. It touches the two boards again and again. Count them from $t=0.36$ down to $0$. Touch number $k$ is at $t=\frac2{(2k+1)\pi}$, and there the path is just that far above or below the middle line. To get from the middle line to the board and back, the path needs more than twice this height. So its length is more than the sum of all the heights. This sum is $\frac2\pi$ times $\frac13+\frac15+\frac17+\dots$, and N1 Chapter 4 showed that such a sum grows beyond every number.
 
 | Sum of the heights exceeds | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
 | after this many touches | 23 | 555 | 12,852 | 297,408 |
 
-It grows slowly, but it does not stop. For each number somebody names there is a rope along this little drawing that is longer. Such a path has no length. Its velocity has no limit as $t$ comes to $0$, and so the condition of the last section is broken at just this one end.
+It grows slowly, but it does not stop. For each number somebody names there is a rope along this little drawing that is longer. Such a path has no finite length. The theorem does not speak of it, because at $t=0$ this path has no velocity at all. But a broken condition alone does not prove that there is no length. The path $(t,\ t^2\sin\frac1t)$ breaks it at $0$ too, because there its velocity has no limit. It has a length all the same: from $0$ to $1$ its speed never exceeds $\sqrt{10}$, and so no rope does. The condition is enough, and it is not necessary.
 
 ## The road so far
 
 ![Figure 6. Straight ropes give the meaning, the speed gives the calculation.](figs/06-en.svg)
 
-At noon the orange rope hung on the wall, eight metres of it, with so many nails that the stable looked like a hedgehog along one line. Barsev walked along it slowly and wanted to know where he would be after exactly one metre. After two. Can one put the milestones on a path that has no hours on it at all?
+At noon the orange rope hung on the wall, cut from a piece of eight metres, with so many nails that the stable looked like a hedgehog along one line. Barsev walked along it slowly and wanted to know where he would be after exactly one metre. After two. Can one put the milestones on a path that has no hours on it at all?
 
 ## The mathematical secret
 

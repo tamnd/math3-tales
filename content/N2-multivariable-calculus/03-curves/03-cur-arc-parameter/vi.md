@@ -5,27 +5,27 @@ quote: "Quãng đường lúc nào cũng vậy. Chỉ có tôi là mỗi hôm m�
 by: "Bác Barsev, khi bị hỏi sao đến muộn thế"
 ---
 
-"Một tiếng," bác Barsev nói. "Mười lăm phút," cậu bé đi xe thư nói. Alice chỉ vừa hỏi đường đến mạch nước xa bao nhiêu.
+"Một tiếng," bác Barsev nói. "Bốn phút," cậu bé đi xe thư nói. Alice chỉ vừa hỏi đường đến mạch nước xa bao nhiêu.
 
-Hai người có thể cãi nhau đến tối, mà cả hai đều đúng. Bác Barsev, người dắt la mà bước nào cũng bắt đầu từ chỗ mình đang đứng, đi với con la Perhaps của bác thì mất một tiếng. Xe thư có một con la non chưa bao giờ phải nghĩ ngợi điều gì, và con la ấy đi cũng con đường đó hết mười lăm phút. Thế thì xa bao nhiêu?
+Hai người có thể cãi nhau đến tối, mà cả hai đều đúng. Bác Barsev đi với con la Perhaps thì mất một tiếng. Xe thư có một con la non chưa biết nghĩ ngợi là gì, và nó chạy nước kiệu hết con đường ấy trong bốn phút. Thế thì xa bao nhiêu?
 
 Oliver định giải quyết chuyện này bằng khoa học. Cậu buộc chiếc đồng hồ báo thức của nhà ga vào yên của Perhaps rồi cho đi. Đồng hồ đã cũ, thích lúc nào thì reo lúc ấy. Đi được mười phút thì nó reo. Perhaps nghe tiếng chuông, tưởng đã ba giờ, liền ngồi xuống đợi yến mạch. Mười phút sau Perhaps hết hy vọng, lại đi tiếp. Đến phút thứ bốn mươi thì chuông reo lần nữa. Perhaps đến mạch nước sau đúng một tiếng. "Tôi đã bảo mà," bác Barsev nói. "Lần nào chẳng ngồi xuống hai bận. Cần gì đến đồng hồ."
 
 ## Hai bảng giờ
 
-Alice đã trải sợi dây hôm qua dọc theo con đường, qua đủ mọi khúc quanh, và đo được $600$ mét. Với mỗi con la, cô ghi lại sau bao nhiêu phút thì đã đi được bao nhiêu mét.
+Alice đã trải một sợi dây dọc theo con đường, hết dây lại trải tiếp, qua đủ mọi khúc quanh, và đếm được $600$ mét. Với mỗi con la, cô ghi lại sau bao nhiêu phút thì đã đi được bao nhiêu mét.
 
-| Phút | 0 | 10 | 15 | 20 | 30 | 40 | 50 | 60 |
+| Phút | 0 | 4 | 10 | 20 | 30 | 40 | 50 | 60 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Perhaps mang đồng hồ, mét | 0 | 150 | 150 | 150 | 300 | 450 | 450 | 600 |
-| Con la của xe thư, mét | 0 | 400 | 600 | | | | | |
+| Perhaps mang đồng hồ, mét | 0 | 60 | 150 | 150 | 300 | 450 | 450 | 600 |
+| Con la của xe thư, mét | 0 | 600 | | | | | | |
 
-Hai hàng này chẳng có gì chung ngoài số đầu và số cuối. Cô bèn hỏi theo chiều ngược lại. Lần này cô hỏi "đến mét này là lúc nào" thay cho "sau chừng này phút thì được bao nhiêu mét".
+Sau bốn phút, con la này đã đến nơi, còn con la kia mới bắt đầu. Rồi Alice hỏi theo chiều ngược lại: mỗi con la đến mét này vào phút thứ mấy?
 
 | Ở mét thứ | 0 | 150 | 300 | 450 | 600 |
 |---|---:|---:|---:|---:|---:|
 | Perhaps, phút thứ | 0 | 10 đến 20 | 30 | 40 đến 50 | 60 |
-| Con la của xe thư, phút thứ | 0 | 3,75 | 7,5 | 11,25 | 15 |
+| Con la của xe thư, phút thứ | 0 | 1 | 2 | 3 | 4 |
 | Ở đó nhìn thấy | nhà ga | cây thông cong | tảng đá trắng | cánh cổng | mạch nước |
 
 ![Hình 1. Một con đường dài 600 mét, cứ 150 mét có một cái cọc. Bên trên là số phút của Perhaps, bên dưới là số phút của xe thư.](figs/01-vi.svg)
@@ -36,9 +36,9 @@ Hãy nhìn hàng cuối. Hàng này giống nhau cho cả hai con la. Ở mét t
 
 ## Mốc thay cho giờ
 
-Ở bài 3.1 ta nói rằng đường cong cần một con số cho mỗi vị trí, và ta đã dùng giờ. Nhưng không ai bắt phải như thế. Hãy lấy số $s$ là số mét đã nằm lại phía sau ta trên đường. Với mỗi $s$ từ $0$ đến $600$ có đúng một chỗ. Số $s$ này được gọi là **tham số độ dài cung**. "Cung" chỉ là tên gọi của một mẩu đường cong.
+Ở bài 3.1 ta nói rằng đường cong là một quy tắc cho biết vị trí ứng với mỗi con số, và con số ta dùng là thời gian. Nhưng không ai bắt phải dùng thời gian. Hãy lấy số $s$ là số mét đã nằm lại phía sau ta trên đường. Với mỗi $s$ từ $0$ đến $600$ có đúng một chỗ. Số $s$ này được gọi là **tham số độ dài cung**. "Cung" chỉ là tên gọi của một mẩu đường cong.
 
-Ai đi sao cho chính $s$ là đồng hồ thì cứ mỗi đơn vị thời gian đi được một mét. Tốc độ lúc nào cũng là $1$: một mét đường cho mỗi mét đường. Nghe như nói đùa, nhưng cái lợi của nó nằm cả ở đó. Nhịp đi nhanh chậm đã biến mất, và những gì còn lại chỉ nói về con đường.
+Ai đi sao cho chính $s$ là đồng hồ thì cứ mỗi đơn vị thời gian đi được một mét. Tốc độ lúc nào cũng là $1$: một mét đường cho mỗi mét đường. Nghe như nói đùa, nhưng được lợi chính là ở chỗ ấy. Chuyện đi nhanh hay chậm không còn nữa, chỉ còn lại con đường.
 
 ![Hình 2. Số mét đã đi theo số phút. Với Perhaps, đường vẽ có hai bậc nằm ngang, với xe thư thì dốc và thẳng. Cả hai cùng lên đến 600.](figs/02-vi.svg)
 
@@ -48,9 +48,9 @@ Làm sao đi từ giờ sang mét? Cộng lại. Theo bài 3.2, số mét đã �
 **Bao xa?**
 
 | "Bao xa thì đến mạch nguồn?"
-|     Bác rằng một tiếng, la luôn nghỉ ngồi.
-| Cậu kia: "Chỉ một khắc thôi."
-|     Hai người hai số, đúng rồi cả hai.
+|     Bác rằng một tiếng, la luôn đòi ngồi.
+| Cậu kia: "Bốn phút đến rồi!"
+|     Hai người hai số, không lời nào sai.
 |
 | Cô đem dây trải đường dài,
 |     Sáu trăm mét đúng, chẳng ai bớt gì.
@@ -60,19 +60,19 @@ Làm sao đi từ giờ sang mét? Cộng lại. Theo bài 3.2, số mét đã �
 
 ## Cầu thang quanh tháp
 
-Dễ nhất là một con đường có tốc độ không bao giờ đổi. Nửa đường đến mạch nước có một tháp canh tròn, cầu thang chạy vòng bên ngoài. Tường tháp cách tâm $4$ mét. Cứ đi vòng được một góc bằng $1$ thì bậc thang lên cao $3$ mét, nên sau góc $t$ ta ở vị trí $(4\cos t;\ 4\sin t;\ 3t)$. Đường cong này được gọi là **đường xoắn ốc trụ**.
+Dễ nhất là một con đường có tốc độ không bao giờ đổi. Nửa đường đến mạch nước có một tháp canh tròn, cầu thang chạy vòng bên ngoài. Tường tháp cách tâm $4$ mét. Cứ đi vòng được một góc bằng $1$, tức là 1 radian, thì bậc thang lên cao $3$ mét. Vậy sau góc $t$ ta ở vị trí $(4\cos t;\ 4\sin t;\ 3t)$. Đường cong này được gọi là **đường xoắn ốc trụ**.
 
-Một vòng dài bao nhiêu? Góc của một vòng là $2\pi$. Trên mặt đất, một vòng là $2\pi\cdot4=8\pi\approx25{,}1$ mét, và nó lên cao $2\pi\cdot3=6\pi\approx18{,}8$ mét. Rồi Alice làm như vẫn làm với cái nhãn trên lọ mứt. Cô bóc bức tường ra trong tưởng tượng và trải phẳng. Cầu thang thành một đường thẳng, cạnh dài của một tam giác vuông:
+Một vòng dài bao nhiêu? Góc của một vòng là $2\pi$. Trên mặt đất, một vòng là $2\pi\cdot4=8\pi\approx25{,}1$ mét, và nó lên cao $2\pi\cdot3=6\pi\approx18{,}8$ mét. Alice nghĩ đến cái nhãn trên lọ mứt. Nhãn cong theo lọ, nhưng bóc ra thì trải phẳng được. Cô cũng bóc bức tường tháp như thế trong tưởng tượng rồi trải phẳng. Cầu thang thành một đường thẳng, cạnh huyền của một tam giác vuông:
 
 $$\sqrt{(8\pi)^2+(6\pi)^2}=10\pi\approx31{,}4.$$
 
-![Hình 3. Bên trái là cầu thang quanh tháp, nét đứt ở chỗ bị tháp che. Bên phải là một vòng với bức tường đã trải phẳng. Nó là cạnh dài của một tam giác vuông.](figs/03-vi.svg)
+![Hình 3. Bên trái là cầu thang quanh tháp, nét đứt ở chỗ bị tháp che. Bên phải là một vòng với bức tường đã trải phẳng. Nó là cạnh huyền của một tam giác vuông.](figs/03-vi.svg)
 
 Tốc độ cũng nói như thế. Vận tốc là $(-4\sin t;\ 4\cos t;\ 3)$, và độ dài của nó lúc nào cũng là $\sqrt{16\sin^2t+16\cos^2t+9}=\sqrt{25}=5$. Năm mét cho mỗi đơn vị góc, vậy một vòng là $5\cdot2\pi=10\pi$. Cho nên sau $s$ mét, góc là $\frac s5$. Ta đặt số ấy vào chỗ của $t$ và được cầu thang có mốc theo mét:
 
 $$\Bigl(4\cos\frac s5;\ 4\sin\frac s5;\ \frac{3s}5\Bigr).$$
 
-Thử xem. Sau $5$ mét cầu thang, ta ở cao thêm $3$ mét, và đó lại là tam giác lúc nãy, với các cạnh $4$, $3$ và $5$. Mốc của mét thứ $1$ nằm ở khoảng $(3{,}92;\ 0{,}79;\ 0{,}6)$.
+Thử xem. Sau $5$ mét cầu thang, ta lên cao thêm $3$ mét và đi vòng quanh tháp được $4$ mét. Trên bức tường trải phẳng, đó là một tam giác nhỏ với các cạnh $4$, $3$ và $5$. Mốc của mét thứ $1$ nằm ở khoảng $(3{,}92;\ 0{,}79;\ 0{,}6)$.
 
 ## Đổi đồng hồ
 
@@ -84,11 +84,11 @@ Nếu đi cũng con đường ấy theo một đồng hồ khác thì mũi tên 
 | $t=2u$, chạy nhanh gấp đôi | $(6u;\ 8u)$ | $(6;8)$ | 10 |
 | $t=-u$, chạy lùi | $(-3u;\ -4u)$ | $(-3;-4)$ | 5 |
 
-Mũi tên cũ được nhân với một số, và số ấy là nhịp của đồng hồ: $t$ thay đổi bao nhiêu khi $u$ tăng một đơn vị. Đó là quy tắc đạo hàm của hàm hợp ở N1, làm cho từng tọa độ. Cho nên tại một chỗ trên đường, mũi tên của mọi người đi đều nằm trên cùng một đường thẳng. Đồng hồ có thể làm mũi tên dài ra, ngắn lại hay quay ngược. Nó không thể làm mũi tên lệch sang bên.
+Mũi tên cũ được nhân với một số, và số ấy là nhịp của đồng hồ: $t$ thay đổi bao nhiêu khi $u$ tăng một đơn vị. Đó là quy tắc đạo hàm của hàm hợp ở N1, làm cho từng tọa độ. Cho nên tại mỗi mốc trên đường, ai đi qua thì mũi tên cũng nằm trên cùng một đường thẳng. Đồng hồ có thể làm mũi tên dài ra, ngắn lại hay quay ngược, nhưng không bao giờ làm nó lệch sang bên. Ở chỗ con đường tự cắt mình, như chỗ tảng đá cao ở bài 3.1, một vị trí có hai mốc. Mỗi mốc có đường thẳng riêng.
 
-![Hình 4. Ba đồng hồ tại một chỗ trên đường. Các mũi tên dài ngắn khác nhau, một cái còn chỉ ngược lại, nhưng tất cả nằm trên cùng một tiếp tuyến.](figs/04-vi.svg)
+![Hình 4. Ba đồng hồ tại một mốc trên đường. Các mũi tên dài ngắn khác nhau, một cái còn chỉ ngược lại, nhưng tất cả nằm trên cùng một tiếp tuyến.](figs/04-vi.svg)
 
-Còn độ dài con đường? Tốc độ gấp đôi trong một nửa thời gian thì vẫn thế. Nói chung, đó là quy tắc đổi biến của tích phân ở N1 Chương 11. Chỉ đòi hỏi đồng hồ một điều: nhịp của nó không lúc nào được bằng $0$. Nhịp bằng $0$ thì mũi tên biến mất, người đi đứng yên, mà bài 3.1 đã cho biết chuyện gì có thể xảy ra khi đứng yên.
+Còn độ dài con đường? Tốc độ gấp đôi trong một nửa thời gian thì vẫn thế. Nói chung, đó là quy tắc đổi biến của tích phân ở N1 Chương 11. Đồng hồ chỉ cần một điều kiện: nhịp không bao giờ bằng $0$. Nhịp bằng $0$ thì mũi tên biến mất, người đi đứng yên, mà bài 3.1 đã cho biết chuyện gì có thể xảy ra khi đứng yên.
 
 Như vậy mọi đường cong chính quy đều đánh mốc được theo mét. Tốc độ của nó không bao giờ bằng $0$, nên $s(t)$ tăng mãi, và mỗi mét ứng với đúng một thời điểm. Có bao nhiêu cách đặt mốc? Cậu bé xe thư tất nhiên đếm từ mạch nước, vì nhà cậu ở đó. Mốc của cậu và mốc của ta chỉ khác nhau ở hai điều: số $0$ nằm đâu, và hướng nào là hướng tới. Không có cách thứ ba. Nếu cả hai đều có tốc độ $1$ thì nhịp đổi từ đồng hồ này sang đồng hồ kia ở đâu cũng có độ lớn $1$, và vì nhịp không có bước nhảy nên nó luôn là $1$ hoặc luôn là $-1$.
 
@@ -98,9 +98,9 @@ Như vậy mọi đường cong chính quy đều đánh mốc được theo mé
 
 $$s(t)=\tfrac12t\sqrt{1+4t^2}+\tfrac14\ln\bigl(2t+\sqrt{1+4t^2}\bigr).$$
 
-Chúng tôi tìm thấy công thức này trong một bảng tích phân. Lấy đạo hàm thì lại được tốc độ, và đó là một bài tập tốt để làm trên tàu. Đến $x=1$, công thức cho $1{,}479$ mét, đến $x=2$ cho $4{,}647$ mét. Thế là bước thứ hai về phía đông chứa hơn $3$ mét đường.
+Công thức này tra được trong bảng tích phân. Lấy đạo hàm thì lại được tốc độ, và đó là một bài tập tốt để làm trên tàu. Đến $x=1$, công thức cho $1{,}479$ mét, đến $x=2$ cho $4{,}647$ mét. Thế là bước thứ hai về phía đông chứa hơn $3$ mét đường.
 
-Bây giờ Oliver muốn có các mốc, tức là $t$ ứng với một $s$ cho trước. Cậu thử giải dòng trên để tìm $t$. Sau nửa tiếng cậu có hai tờ giấy kín chữ, và tờ nào cũng có $t$ ở cả hai vế. Không phải lỗi của cậu: trong công thức ấy $t$ có mặt cả bên ngoài lẫn bên trong logarit, và không công thức nào gồm các hàm số quen thuộc lật ngược lại được. Nhưng các mốc vẫn có thật. Ta có thể nhờ máy đi tìm, cứ nhích tới một chút, nhích lui một chút.
+Bây giờ Oliver muốn có các mốc, tức là $t$ ứng với một $s$ cho trước. Cậu thử giải dòng trên để tìm $t$. Sau nửa tiếng cậu có hai tờ giấy kín chữ, và tờ nào cũng có $t$ ở cả hai vế. Không phải lỗi của cậu: trong công thức ấy $t$ có mặt cả bên ngoài lẫn bên trong logarit. Không thể rút $t$ ra bằng các hàm quen thuộc, điều này ở đây bạn hãy tạm tin. Nhưng các mốc vẫn có thật. Ta có thể nhờ máy đi tìm, cứ nhích tới một chút, nhích lui một chút.
 
 | Mốc, số mét tính từ điểm thấp nhất | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
@@ -114,7 +114,7 @@ Chuyện thường vẫn như vậy. Ta biết là có các mốc theo mét, ta 
 
 ![Hình 6. Từ giờ sang mét, và những gì còn lại khi nhịp đi đã biến mất.](figs/06-vi.svg)
 
-Chiều tối, Alice đi lại con đường một lần nữa, từ mốc này sang mốc kia, mỗi nhịp của bài hát đúng một mét. Lúc này mũi tên của cô ở chỗ nào cũng dài đúng $1$. Nó không dài ra được, cũng không ngắn lại được. Nhưng trên đồng cỏ, nó giữ nguyên hướng suốt một trăm mét, còn ở chỗ cánh cổng thì nó quay ngoắt trong vòng hai mét. Nếu một mũi tên không còn việc gì khác ngoài việc xoay, liệu có thể nhìn nó mà biết khúc cua gắt đến đâu không?
+Chiều tối, Alice đi lại con đường đến mạch nước một lần nữa, từ mốc này sang mốc kia, mỗi nhịp của bài hát đúng một mét. Lúc này mũi tên của cô ở chỗ nào cũng dài đúng $1$. Nó không dài ra được, cũng không ngắn lại được. Nhưng trên đồng cỏ, nó giữ nguyên hướng suốt một trăm mét, còn ở chỗ cánh cổng thì nó quay ngoắt trong vòng hai mét. Nếu một mũi tên không còn việc gì khác ngoài việc xoay, liệu có thể nhìn nó mà biết khúc cua gắt đến đâu không?
 
 ## Bí mật toán học
 
@@ -150,11 +150,11 @@ Cách đọc các ký hiệu: $s$ là độ dài trên đường, còn $t$ và $
 ## Thử nghĩ xem
 
 1. Một con đường đi theo $(12t;\ 5t)$ với $t$ từ $0$ đến $3$. Hãy viết nó theo tham số độ dài cung. Nó dài bao nhiêu?
-2. Perhaps ngồi mười phút bên cây thông cong. Lúc ấy vận tốc của Perhaps ra sao, và vì sao với đồng hồ của riêng Perhaps, ta không thể nói "mỗi mét có đúng một thời điểm"?
+2. Con la Perhaps ngồi mười phút bên cây thông cong. Lúc ấy vận tốc của nó là bao nhiêu? Theo đồng hồ của nó, có một mét đường ứng với nhiều thời điểm. Đó là mét thứ mấy?
 3. Một đường xoắn ốc trụ quấn quanh cái cột theo $(\cos t;\ \sin t;\ t)$. Một vòng dài bao nhiêu? Nếu không lên cao thì dài bao nhiêu?
 
 ::: {.answers}
-**Lời giải.** 1. Tốc độ là $\sqrt{144+25}=13$, nên $s=13t$ và $t=\frac s{13}$. Con đường là $\bigl(\frac{12s}{13};\ \frac{5s}{13}\bigr)$ với $s$ từ $0$ đến $39$, và nó dài $39$. 2. Lúc ấy vận tốc bằng $0$. Từ phút thứ mười đến phút thứ hai mươi, Perhaps đều ở mét thứ $150$, nên riêng mét này có rất nhiều thời điểm. 3. Tốc độ là $\sqrt{\sin^2t+\cos^2t+1}=\sqrt2$, nên một vòng dài $2\pi\sqrt2\approx8{,}89$. Nếu không lên cao thì dài $2\pi\approx6{,}28$.
+**Lời giải.** 1. Tốc độ là $\sqrt{144+25}=13$, nên $s=13t$ và $t=\frac s{13}$. Con đường là $\bigl(\frac{12s}{13};\ \frac{5s}{13}\bigr)$ với $s$ từ $0$ đến $39$, và nó dài $39$. 2. Lúc ấy vận tốc bằng $0$. Từ phút thứ mười đến phút thứ hai mươi, con la đều ở mét thứ $150$, nên mét này ứng với rất nhiều thời điểm. Ở mét thứ $450$ cũng vậy. 3. Tốc độ là $\sqrt{\sin^2t+\cos^2t+1}=\sqrt2$, nên một vòng dài $2\pi\sqrt2\approx8{,}89$. Nếu không lên cao thì dài $2\pi\approx6{,}28$.
 :::
 
 ## Ghi chú lịch sử

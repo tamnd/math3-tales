@@ -4,7 +4,7 @@ from math import asinh, atan2, cos, degrees, hypot, isclose, pi, sin, sqrt
 MINUTES = [0, 10, 20, 30, 40, 50, 60]
 SLOW = [0, 150, 150, 300, 450, 450, 600]  # metres after these minutes: 15 metres a minute, and two rests
 METRES = [0, 150, 300, 450, 600]
-FAST = 40  # metres a minute, without a rest
+FAST = 150  # metres a minute, without a rest: 9 kilometres an hour, a trot
 
 R, C = 4, 3  # the tower: radius 4, and 3 up for each unit of the angle
 
@@ -43,7 +43,7 @@ def speed_of(path, t, h=1e-5):
 if __name__ == '__main__':
     gains = [b - a for a, b in zip(SLOW, SLOW[1:], strict=False)]
     assert gains.count(0) == 2 and set(gains) == {0, 150} and sum(gains) == 600
-    assert [m / FAST for m in METRES] == [0, 3.75, 7.5, 11.25, 15]
+    assert [m / FAST for m in METRES] == [0, 1, 2, 3, 4] and 4 * 150 / 10 == 60
     # the stairs: speed 5, one round is 10 pi long and 6 pi high, and the wall unrolls to a triangle with the sides 8 pi, 6 pi, 10 pi
     assert all(isclose(speed_of(stairs, t), 5, rel_tol=1e-8) and isclose(speed_of(stairs_by_metre, 5 * t), 1, rel_tol=1e-8) for t in (0, .7, 2, 5))
     assert isclose(hypot(2 * pi * R, 2 * pi * C), 10 * pi) and round(10 * pi, 1) == 31.4 and round(6 * pi, 2) == 18.85 and round(8 * pi, 1) == 25.1

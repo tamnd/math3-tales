@@ -1,5 +1,5 @@
 """The pictures of N2 3.3: one path with two timetables, metres against minutes, the stairs of the tower rolled flat, three clocks, and the metre marks."""
-from math import cos, pi, sin
+from math import cos, hypot, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
 from sums import FAST, METRES, MINUTES, SLOW, C, R, mark
@@ -12,8 +12,8 @@ TEXT = {
                titles=['One path and the minutes of two mules', 'Metres walked against minutes for two mules', 'The stairs round the tower and the same stairs rolled out flat',
                        'Three clocks and their arrows at one place', 'Marks at equal steps of x and marks at each metre', 'The road of the section']),
     'vi': dict(perhaps='Perhaps, phút thứ', post='xe thư, phút thứ', to='đến', metres='mét', minutes='phút', slow='Perhaps', fast='xe thư',
-               places=['nhà ga', 'cây thông cong', 'tảng đá trắng', 'cánh cổng', 'mạch nước'], up='lên 6π', round='vòng 8π', stairs='10π cầu thang', map='nhìn từ trên',
-               clocks=['t = u', 't = 2u', 't = −u'], tangent='tiếp tuyến', even='bước x bằng nhau', metre='bước trên đường bằng nhau', m='m',
+               places=['nhà ga', 'cây thông cong', 'tảng đá trắng', 'cánh cổng', 'mạch nước'], up='cao 6π', round='một vòng: 8π', stairs='cầu thang dài 10π', map='nhìn từ trên',
+               clocks=['t = u', 't = 2u', 't = −u'], tangent='tiếp tuyến', even='cách đều theo x', metre='cách đều theo đường', m='m',
                steps=[('giờ', 'chuyến đi của ai đó'), ('mét', 'cộng tốc độ lại'), ('tốc độ 1', 'chỉ còn hình dạng')],
                titles=['Một con đường và số phút của hai con la', 'Số mét đã đi theo số phút của hai con la', 'Cầu thang quanh tháp và cầu thang ấy trải phẳng',
                        'Ba đồng hồ và các mũi tên tại một chỗ', 'Mốc theo bước x bằng nhau và mốc theo từng mét', 'Con đường của bài']),
@@ -22,22 +22,17 @@ TEXT = {
 
 def one_path(t, num):
     s = Sheet(700, 290)
-    # the bent line is made of four arcs of 60 degrees with the same length, so the posts stand at equal pieces
-    r = 135
-    half = r * sin(pi / 6)
-    points, posts = [], []
-    for k in range(4):
-        cx, up = 75 + half * (2 * k + 1), 1 if k % 2 == 0 else -1
-        cy = 150 + up * r * cos(pi / 6)
-        for j in range(31):
-            a = -pi / 6 + j * pi / 90
-            points.append((cx + r * sin(a), cy - up * r * cos(a)))
-        posts.append((75 + 2 * half * k, 150))
-    posts.append((75 + 8 * half, 150))
+    # a bent line, and a post after each quarter of its length
+    wave = lambda x: 158 - 21 * sin((x - 70) / 43) - 13 * sin((x - 70) / 17 + .6) * sin((x - 70) / 178)
+    points = [(x, wave(x)) for x in range(70, 631)]
+    gone = [0]
+    for (x, y), (u, v) in zip(points, points[1:], strict=False):
+        gone.append(gone[-1] + hypot(u - x, v - y))
+    posts = [next(p for p, g in zip(points, gone, strict=True) if g >= gone[-1] * k / 4 - 1e-9) for k in range(5)]
     s.curve(points, BLUE, 4)
     slow = ['0', f'10 {t["to"]} 20', '30', f'40 {t["to"]} 50', '60']
     for k, ((x, y), m) in enumerate(zip(posts, METRES, strict=True)):
-        s.line(x, y - 34, x, y + 34, GREY, 1.2, '4 4')
+        s.line(x, 113, x, 197, GREY, 1.2, '4 4')
         s.dot(x, y, ORANGE, 6)
         s.text(x, 82, slow[k], bold=True)
         s.text(x, 105, f'{m} {t["m"]}', size=14)
@@ -62,7 +57,7 @@ def timetable(t, num):
     s.line(*p(0, 0), *p(600 / FAST, 600), ORANGE, 4)
     s.text(102, 24, t['metres'], at='start', size=15)
     s.text(660, 322, t['minutes'], size=15)
-    s.text(p(11, 0)[0] - 10, p(0, 480)[1], t['fast'], at='end', bold=True)
+    s.text(p(6, 0)[0], p(0, 530)[1], t['fast'], at='start', bold=True)
     s.text(p(36, 0)[0] + 12, p(0, 360)[1] + 12, t['slow'], at='start', bold=True)
     return s
 

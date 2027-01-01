@@ -38,12 +38,23 @@ if __name__ == '__main__':
     ramp = lambda x: (x, 2 / 3 * x**1.5)
     assert isclose(simpson(lambda x: sqrt(1 + x), 0, 3), 14 / 3) and 14 / 3 - .001 < sum(rope(ramp, 0, 3, 200)) < 14 / 3
     assert round(hypot(3, 2 * sqrt(3)), 2) == 4.58 and round(14 / 3, 2) == 4.67
+    # the last column of the table, before rounding
+    assert [round(ROPES[2 * n] - ROPES[n], 3) for n in (1, 2, 4, 8, 16)] == [1.165, .371, .131, .037, .009]
+    # in a piece of the time h with the speed v at its start, the velocity changes by at most e: rope >= vh - eh and integral <= vh + eh
+    for n in (8, 32, 128):
+        h = 2 * pi / n
+        for k, piece in enumerate(rope(arch, 0, 2 * pi, n)):
+            a, turn = k * h, [(1 - cos(k * h + j * h / 50), sin(k * h + j * h / 50)) for j in range(51)]
+            e = max(hypot(x - turn[0][0], y - turn[0][1]) for x, y in turn)
+            part = 4 * cos(a / 2) - 4 * cos((a + h) / 2)
+            assert (speed(a) - e) * h < piece <= part + 1e-12 and part < (speed(a) + e) * h
     # one round of the ellipse (2 cos t, sin t)
     oval = lambda t: (2 * cos(t), sin(t))
     assert round(simpson(lambda t: hypot(2 * sin(t), cos(t)), 0, 2 * pi), 3) == 9.688 and 9.687 < sum(rope(oval, 0, 2 * pi, 400)) < 9.689
     # t sin(1/t): the top or valley number k stands at t = 2/((2k + 1) pi) with the height t, and sides are longer than their heights
     peak = lambda k: 2 / ((2 * k + 1) * pi)
     assert all(isclose(abs(peak(k) * sin(1 / peak(k))), peak(k)) for k in range(1, 50))
+    assert round(2 / pi, 2) == .64 and peak(1) < .36 and all(hypot(1, 2 * t * sin(1 / t) - cos(1 / t)) < sqrt(10) for t in (k / 997 for k in range(1, 998)))
     total, passed = 0, {}
     for k in range(1, 300000):
         total += peak(k)

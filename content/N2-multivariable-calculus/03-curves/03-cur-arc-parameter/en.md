@@ -5,27 +5,27 @@ quote: "The distance is always the same. It is only I who am different."
 by: "Barsev, asked why he had come so late"
 ---
 
-"An hour," said Barsev. "A quarter of an hour," said the boy who rode with the post. Alice had only asked how far it was to the spring.
+"An hour," said Barsev. "Four minutes," said the boy who rode with the post. Alice had only asked how far it was to the spring.
 
-They would have quarrelled until dark, and both of them were right. Barsev the mule driver, who starts each step from where he is, walked there with his mule Perhaps in an hour. The post had a young mule that had never yet thought about anything, and it did the same path in fifteen minutes. So how far is it?
+They would have quarrelled until dark, and both of them were right. Barsev walked there with his mule Perhaps in an hour. The post had a young mule that had never yet thought about anything, and it trotted the same path in four minutes. So how far is it?
 
-Oliver meant to settle the matter with science. He tied the alarm clock from the station to the saddle of Perhaps and sent her off. The clock was old and rang when it liked. It rang after ten minutes. Perhaps heard a bell, thought that it was three o'clock, and sat down for her oats. Ten minutes later she gave up hope and walked on. At forty past it rang again. She reached the spring after exactly one hour. "I told you so," said Barsev. "She always sits down twice. She does not need a clock for it."
+Oliver meant to settle the matter with science. He tied the alarm clock from the station to the saddle of Perhaps and sent her off. The clock was old and rang when it liked. It rang after ten minutes. The mule heard a bell, thought that it was three o'clock, and sat down for her oats. Ten minutes later she gave up hope and walked on. At forty past it rang again. She reached the spring after exactly one hour. "I told you so," said Barsev. "She always sits down twice. She does not need a clock for it."
 
 ## Two timetables
 
-Alice had laid the rope of yesterday along the path, all its bends included, and found $600$ metres. She wrote down for both mules how many metres of the path were behind them at each time.
+Alice had laid a rope along the path, again and again from its end, all the bends included, and counted $600$ metres. She wrote down for both mules how many metres of the path were behind them at each time.
 
-| Minutes | 0 | 10 | 15 | 20 | 30 | 40 | 50 | 60 |
+| Minutes | 0 | 4 | 10 | 20 | 30 | 40 | 50 | 60 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Perhaps with the clock, metres | 0 | 150 | 150 | 150 | 300 | 450 | 450 | 600 |
-| The mule of the post, metres | 0 | 400 | 600 | | | | | |
+| Perhaps with the clock, metres | 0 | 60 | 150 | 150 | 300 | 450 | 450 | 600 |
+| The mule of the post, metres | 0 | 600 | | | | | | |
 
-These two rows have nothing in common but the first number and the last. Then she asked the other way round. Not "how many metres after so many minutes", but "when was she at this metre".
+After four minutes the one mule had finished, and the other had just begun. Then Alice asked the other way round: at how many minutes was each mule at this metre?
 
 | At the metre | 0 | 150 | 300 | 450 | 600 |
 |---|---:|---:|---:|---:|---:|
 | Perhaps, minutes | 0 | 10 to 20 | 30 | 40 to 50 | 60 |
-| The mule of the post, minutes | 0 | 3.75 | 7.5 | 11.25 | 15 |
+| The mule of the post, minutes | 0 | 1 | 2 | 3 | 4 |
 | What one sees there | station | bent pine | white rock | gate | spring |
 
 ![Figure 1. One path, 600 metres long, with a post at each 150 metres. Above it the minutes of Perhaps, below it those of the post.](figs/01-en.svg)
@@ -36,7 +36,7 @@ Look at the last row. It is the same for both mules. At metre $300$ there is a w
 
 ## Marks instead of hours
 
-A curve needs a number for each place, we said in 3.1, and we took the hour. But nobody forces us to. Let the number be $s$, the metres that lie behind us on the path. For each $s$ from $0$ to $600$ there is exactly one place. This number $s$ is called the **arc parameter**. "Arc" is only an old word for a piece of a bent line.
+A curve is a rule that gives a place for each number, we said in 3.1, and our number was the time. But nobody forces us to take the time. Let the number be $s$, the metres that lie behind us on the path. For each $s$ from $0$ to $600$ there is exactly one place. This number $s$ is called the **arc parameter**. "Arc" is only an old word for a piece of a bent line.
 
 Whoever walks so that $s$ itself is the clock walks one metre in each unit of time. The speed is always $1$: one metre of path for each metre of path. That sounds like a joke, but it is the whole use of the thing. The pace is gone, and what is left tells about the path alone.
 
@@ -48,31 +48,31 @@ How does one get from hours to metres? One adds up. The metres walked until the 
 **How Far?**
 
 | "How far is the spring?" "An hour," said he.
-|     "A quarter," the post boy cried.
-| And both of them told what was true to see,
-|     And nobody there had lied.
+|     "Four minutes," the post boy cried.
+| One walked and one rode, and they could not agree,
+|     And neither of them had lied.
 |
-| "How far is the spring?" "As far as the rope,"
-|     Said Alice, and showed the end.
-| "Six hundred metres along the slope,
+| "How far is the spring?" "I asked with a rope,"
+|     Said Alice, "from end to end:
+| Six hundred metres along the slope,
 |     Whoever may ride it, friend."
 :::
 
 ## The stairs round the tower
 
-A path with a speed that never changes is easiest. Halfway to the spring stands a round watchtower with its stairs on the outside. Its wall is $4$ metres from the middle. The steps go up by $3$ metres while one goes round by the angle $1$, so after the angle $t$ one is at $(4\cos t,\ 4\sin t,\ 3t)$. This curve is called a **helix**.
+A path with a speed that never changes is easiest. Halfway to the spring stands a round watchtower with its stairs on the outside. Its wall is $4$ metres from the middle. The steps go up by $3$ metres while one goes round by the angle $1$, that is, one radian. So after the angle $t$ one is at $(4\cos t,\ 4\sin t,\ 3t)$. This curve is called a **helix**.
 
-How long is one round? Its angle is $2\pi$. On the ground the round is $2\pi\cdot4=8\pi\approx25.1$ metres, and it climbs $2\pi\cdot3=6\pi\approx18.8$ metres. Now Alice did what she did with the label on a jar. She took the wall off in her mind and rolled it flat. The stairs become a straight line, the long side of a triangle:
+How long is one round? Its angle is $2\pi$. On the ground the round is $2\pi\cdot4=8\pi\approx25.1$ metres, and it climbs $2\pi\cdot3=6\pi\approx18.8$ metres. Now Alice thought of the label on a jar of jam. It is bent round the glass, and it lies flat when one has peeled it off. In the same way she peeled the wall off the tower in her mind and laid it flat. The stairs become a straight line, the longest side of a triangle with a right angle:
 
 $$\sqrt{(8\pi)^2+(6\pi)^2}=10\pi\approx31.4.$$
 
-![Figure 3. Left, the stairs round the tower, dashed where the tower hides them. Right, one round with the wall rolled out flat. It is the long side of a triangle.](figs/03-en.svg)
+![Figure 3. Left, the stairs round the tower, dashed where the tower hides them. Right, one round with the wall rolled out flat. It is the longest side of a triangle with a right angle.](figs/03-en.svg)
 
 The speed says the same. The velocity is $(-4\sin t,\ 4\cos t,\ 3)$, and its length is $\sqrt{16\sin^2t+16\cos^2t+9}=\sqrt{25}=5$ at each time. Five metres for each unit of angle make $5\cdot2\pi=10\pi$ for a round. So after $s$ metres the angle is $\frac s5$. We put this in place of $t$ and have the stairs with metre marks:
 
 $$\Bigl(4\cos\frac s5,\ 4\sin\frac s5,\ \frac{3s}5\Bigr).$$
 
-Try it. After $5$ metres of stairs one is $3$ metres higher, and this is the same triangle again, with the sides $4$, $3$ and $5$. The mark of metre $1$ is at about $(3.92,\ 0.79,\ 0.6)$.
+Try it. After $5$ metres of stairs one is $3$ metres higher and has gone $4$ metres round the tower. On the flat wall this is a small triangle with the sides $4$, $3$ and $5$. The mark of metre $1$ is at about $(3.92,\ 0.79,\ 0.6)$.
 
 ## Changing the clock
 
@@ -84,9 +84,9 @@ What happens to the arrow if the same path is walked by another clock? Take the 
 | $t=2u$, runs twice as fast | $(6u,\ 8u)$ | $(6,8)$ | 10 |
 | $t=-u$, runs backwards | $(-3u,\ -4u)$ | $(-3,-4)$ | 5 |
 
-The old arrow gets multiplied by a number, and the number is the rate of the clock: how much $t$ changes for each unit of $u$. That is the chain rule of N1, done in each coordinate. So at one place of a path all arrows, of all walkers, lie on one line. A clock can make the arrow longer or shorter or turn it round. It cannot turn it to the side.
+The old arrow gets multiplied by a number, and the number is the rate of the clock: how much $t$ changes for each unit of $u$. That is the chain rule of N1, done in each coordinate. So at each mark of the path the arrows of all walkers lie on one line. A clock can make an arrow longer or shorter or turn it back, but never to the side. Where a path crosses itself, as at the tall stone of 3.1, the one place has two marks. Each of them has its own line.
 
-![Figure 4. Three clocks at one place of a path. The arrows have different lengths, one even points back, but all lie on the same tangent line.](figs/04-en.svg)
+![Figure 4. Three clocks at one mark of a path. The arrows have different lengths, one even points back, but all lie on the same tangent line.](figs/04-en.svg)
 
 And the length of the path? Twice the speed for half the time gives the same. In general this is the substitution rule for integrals of N1 Chapter 11. Only one thing is asked of the clock: its rate may never be $0$. At a rate $0$ the arrow disappears, the walker rests, and we know from 3.1 what may happen at a rest.
 
@@ -100,7 +100,7 @@ $$s(t)=\tfrac12t\sqrt{1+4t^2}+\tfrac14\ln\bigl(2t+\sqrt{1+4t^2}\bigr).$$
 
 We found this in a table of integrals. Whoever takes the derivative gets the speed back, and this is a good exercise for a train. Up to $x=1$ it gives $1.479$ metres, and up to $x=2$ it gives $4.647$. So the second step to the east has more than $3$ metres of path in it.
 
-Now Oliver wanted the marks, that is $t$ for a given $s$. He tried to solve the line above for $t$. After half an hour there were two sheets full, and he had $t$ on both sides of each. It is not his fault: $t$ stands there once outside and once inside a logarithm, and no formula of the usual functions turns this round. But the marks exist. One can look for them with a machine, by going a little forward and a little back.
+Now Oliver wanted the marks, that is $t$ for a given $s$. He tried to solve the line above for $t$. After half an hour there were two sheets full, and he had $t$ on both sides of each. It is not his fault: $t$ stands there once outside and once inside a logarithm. That no formula of the usual functions gives $t$, you must take on trust here. But the marks exist. One can look for them with a machine, by going a little forward and a little back.
 
 | Mark, metres from the lowest point | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
@@ -114,7 +114,7 @@ This is the usual state of affairs. One knows that the metre marks are there, on
 
 ![Figure 6. From hours to metres, and what is left when the pace is gone.](figs/06-en.svg)
 
-In the evening Alice walked the path once more, from mark to mark, always at one metre for each beat of a song. Her arrow was now exactly $1$ long at every place. It could not grow and it could not shrink. But on the meadow it kept its direction for a hundred metres, and at the gate it swung round within two. If an arrow has nothing left to do but turn, can one read from it how sharp a bend is?
+In the evening Alice walked the path to the spring once more, from mark to mark, always at one metre for each beat of a song. Her arrow was now exactly $1$ long at every place. It could not grow and it could not shrink. But on the meadow it kept its direction for a hundred metres, and at the gate it swung round within two. If an arrow has nothing left to do but turn, can one read from it how sharp a bend is?
 
 ## The mathematical secret
 
@@ -150,11 +150,11 @@ How to read the signs: $s$ is a length on the path, $t$ and $u$ are clocks. In t
 ## Think about it
 
 1. A path goes by $(12t,\ 5t)$ for $t$ from $0$ to $3$. Write it with the arc parameter. How long is it?
-2. Perhaps sits for ten minutes at the bent pine. What does her velocity do there, and why can her own clock not be used for "one time for each metre"?
+2. The mule Perhaps sits for ten minutes at the bent pine. What is her velocity there? By her clock, one metre of the path has more than one time. Which one?
 3. A helix winds round a pole by $(\cos t,\ \sin t,\ t)$. How long is one round? How long would it be without climbing?
 
 ::: {.answers}
-**Answers.** 1. The speed is $\sqrt{144+25}=13$, so $s=13t$ and $t=\frac s{13}$. The path is $\bigl(\frac{12s}{13},\ \frac{5s}{13}\bigr)$ for $s$ from $0$ to $39$, and it is $39$ long. 2. The velocity is $0$ there. At the metre $150$ she is at all times from the tenth minute to the twentieth, so this one metre has many times. 3. The speed is $\sqrt{\sin^2t+\cos^2t+1}=\sqrt2$, so one round is $2\pi\sqrt2\approx8.89$ long. Without climbing it is $2\pi\approx6.28$.
+**Answers.** 1. The speed is $\sqrt{144+25}=13$, so $s=13t$ and $t=\frac s{13}$. The path is $\bigl(\frac{12s}{13},\ \frac{5s}{13}\bigr)$ for $s$ from $0$ to $39$, and it is $39$ long. 2. The velocity is $0$ there. She is at metre $150$ at all times from the tenth minute to the twentieth, so this metre has many times. The same happens at metre $450$. 3. The speed is $\sqrt{\sin^2t+\cos^2t+1}=\sqrt2$, so one round is $2\pi\sqrt2\approx8.89$ long. Without climbing it is $2\pi\approx6.28$.
 :::
 
 ## History notes
