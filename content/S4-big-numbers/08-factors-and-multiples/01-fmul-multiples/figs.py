@@ -1,4 +1,4 @@
-"""The pictures of tale S4 8.1. The lamp flashes each 6 seconds, and the program draws each flash from that number."""
+"""The pictures of tale S4 8.1. The lamp flashes every 6 seconds, and the program draws each flash from that number."""
 # ruff: noqa: E501
 import sys
 from pathlib import Path
@@ -6,16 +6,16 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).parents[1]))
 import kit  # noqa: E402
 from lighthouse import CREAM, DARK, FLASH, GOLD, INK, NIGHT, RUST  # noqa: E402
-from mirrors import camera, card, crown, lamp, photo, shadow, sheet_on_wall, spark, stool, top_room  # noqa: E402
+from mirrors import camera, card, crown, lamp, photo, shadow, sheet_on_wall, silhouette, spark, stool, top_room  # noqa: E402
 from sheet import Sheet, both  # noqa: E402
 
 EVERY, FIRST, GOOD, LAST = 6, 20, 42, 54
 
 TEXT = {
-    'en': dict(second='second', t1='The camera has the number 20, Euclid sits on a stool before a white sheet', t2='A flash, and a large shadow of a cat on the sheet', t3='Oliver holds a picture that is all black',
-               t4='The seconds from 0 to 24 with the flashes and the camera', t5='Hops of six, and most cards are empty', t6='The picture of second 42: the cat and his shadow, Clara, Alice and Oliver', t7='The picture of second 54: the stool is empty'),
-    'vi': dict(second='giây', t1='Máy ảnh đặt số 20, mèo Euclid ngồi trên ghế trước tấm khăn trắng', t2='Đèn loé, trên khăn có bóng một con mèo to', t3='Oliver cầm một bức ảnh đen kịt',
-               t4='Các giây từ 0 đến 24, có những lần loé đèn và chiếc máy ảnh', t5='Những bước nhảy dài sáu, phần lớn các thẻ còn trống', t6='Bức ảnh ở giây 42: mèo và bóng mèo, bà Clara, Alice và Oliver', t7='Bức ảnh ở giây 54: chiếc ghế trống không'),
+    'en': dict(second='second', t1='The lamp is dark, the dial of the camera is empty, and Euclid sits on a stool before a white sheet', t2='A flash, and a large shadow of a cat on the sheet', t3='Oliver holds a picture that is all black',
+               t4='The seconds from 0 to 24 with the flashes and the camera', t5='Hops of six, and most cards are empty', t6='The picture of second 42: the cat and his shadow, Clara, Alice and Oliver', t7='The picture of second 54: a crown on the stool, its large shadow, and no cat'),
+    'vi': dict(second='giây', t1='Đèn còn tối, mặt máy ảnh chưa có số, mèo Euclid ngồi trên ghế đẩu trước tấm vải trắng', t2='Đèn nháy, trên tấm vải có bóng một con mèo to', t3='Oliver cầm một bức ảnh đen kịt',
+               t4='Các giây từ 0 đến 24, có những lần đèn nháy và chiếc máy ảnh', t5='Những bước nhảy dài sáu, phần lớn các thẻ còn trống', t6='Bức ảnh ở giây 42: mèo và bóng mèo, bà Clara, Alice và Oliver', t7='Bức ảnh ở giây 54: trên ghế có chiếc vương miện, sau ghế là bóng vương miện thật to, không có mèo'),
 }
 
 
@@ -38,7 +38,14 @@ def inside(cat, tail=False):
         s.rect(x + 1, floor, b - 2, y + b - 1 - floor, '#a8926d')
         if cat:
             s.add(shadow(round(x + 130 * k, 1), round(floor, 1), 3.3 * k))
-        s.add(kit.person('clara', round(x + 230 * k, 1), round(y + 244 * k, 1), 1.05 * k, -1), kit.person('oliver', round(x + 34 * k, 1), round(y + 242 * k, 1), 1.0 * k, 1), kit.person('alice', round(x + 72 * k, 1), round(y + 250 * k, 1), 1.0 * k, 1))
+        else:
+            s.add(silhouette(crown(x + 130 * k, y + 176 * k, 2.7 * k)))
+        who = [('clara', 230, 244, 1.05, -1), ('oliver', 32, 242, 1.0, 1), ('alice', 72, 250, 1.0, 1)]
+        for name, u, v, big, look in who:                                   # they stand near the sheet, so their shadows are only a little larger; each one falls away from the lamp
+            s.add(silhouette(kit.person(name, round(x + (u + (16 if u > 130 else -15)) * k, 1), round(floor + 6 * k, 1), 1.14 * big * k, look), '#6b6872'))
+        s.rect(x + 1, floor, b - 2, y + b - 1 - floor, '#a8926d')
+        for name, u, v, big, look in who:
+            s.add(kit.person(name, round(x + u * k, 1), round(y + v * k, 1), big * k, look))
         s.add(stool(x + 130 * k, y + 250 * k, .9 * k))
         if cat:
             s.add(kit.cat(round(x + 130 * k, 1), round(y + 195 * k, 1), .95 * k, '#15181f'))
@@ -50,12 +57,12 @@ def inside(cat, tail=False):
 def draw(lang, t, num):
     s = Sheet(700, 350)
     scene(s, False)
-    s.add(kit.person('clara', 122, 322, 1.0, 1), kit.person('alice', 166, 336, 1.0, 1), kit.person('oliver', 212, 332, 1.0, 1, 18), camera(284, 342, 1.0, FIRST))
+    s.add(camera(262, 346, .66), kit.person('clara', 122, 330, 1.0, 1), kit.person('alice', 160, 344, 1.0, 1), kit.person('oliver', 204, 342, 1.0, 1, -12))
     s.save('01', lang, t['t1'])
 
     s = Sheet(700, 350)
     scene(s, True)
-    s.add(camera(284, 342, 1.0, ''), kit.person('clara', 122, 322, 1.0, 1), kit.person('alice', 166, 336, 1.0, 1, 50), kit.person('oliver', 212, 332, 1.0, 1, 40))
+    s.add(camera(262, 346, .66), kit.person('clara', 122, 330, 1.0, 1), kit.person('alice', 160, 344, 1.0, 1, -20), kit.person('oliver', 204, 342, 1.0, 1, -8))      # all of them stand under the beam
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 300)
@@ -63,7 +70,6 @@ def draw(lang, t, num):
     s.rect(0, 262, 700, 38, '#8d7a5e')
     photo(s, 262, 34, 190)
     s.add(kit.person('oliver', 196, 280, 1.45, 1, 24), kit.person('alice', 528, 280, 1.45, -1, 10), camera(64, 288, 1.0, FIRST))
-    s.add(kit.cat(636, 282, .95, look=-1))
     s.save('03', lang, t['t3'])
 
     s = Sheet(700, 270)                                                     # the seconds from 0 to 24

@@ -1,5 +1,6 @@
 """The things of S4 Chapter 8 that figs/lighthouse.py does not have: the camera, the lamp seen near, the dancers of tin, seconds on a line, a cat that walks."""
 # ruff: noqa: E501
+import re
 from math import cos, radians, sin
 
 import kit
@@ -39,6 +40,11 @@ def sheet_on_wall(s, x, y, w, h, lit=False):
 def shadow(x, y, k=1.0, colour='#4b4a55'):
     """The shadow of the cat that sits: a cat without an eye."""
     return kit.cat(x, y, k, colour) + f'<circle cx="{x + 6 * k:.1f}" cy="{y - 44 * k:.1f}" r="{2.6 * k:.1f}" fill="{colour}"/>'
+
+
+def silhouette(svg, colour='#4b4a55'):
+    """The same drawing in one colour: the shadow of a thing or of a person."""
+    return re.sub(r'(fill|stroke)="(#[0-9a-fA-F]+)"', rf'\1="{colour}"', svg)
 
 
 def stool(x, y, k=1.0):
