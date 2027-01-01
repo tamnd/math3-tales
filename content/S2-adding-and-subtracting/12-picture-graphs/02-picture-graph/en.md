@@ -7,21 +7,23 @@ by: "The sixth parrot"
 
 "The parrot wins!" shouts the whole school.
 
+"But yesterday the cat was first," says Alice.
+
 A long sheet of paper hangs on the wall, and all the children stand in front of it.
 
 ![Which row is the longest? How many animals are in it?](figs/01-en.svg)
 
-The 31 children have chosen an animal for the school door. Each child made one mark on the blackboard. Today they have drawn one picture for each mark, and everybody drew as they liked.
+The 31 children have chosen an animal for the school door. Yesterday each child made one mark on the blackboard. Today there is one picture on the paper for each mark, and everybody drew as they liked.
 
-Ida, the teacher, looks at the paper. Then she looks at the blackboard. Ten marks are for the donkey, and six are for the parrot.
+Ida, the teacher, looks at the paper. Then she looks at the blackboard. Thirteen marks are for the cat, and ten for the donkey. Only six are for the parrot.
 
 "So why is the row of the parrots longer?" she asks. She has been thinking about it since lunch.
 
 ![Who draws which animal? Look at the paper that each one needs.](figs/02-en.svg)
 
-Oliver has drawn donkeys. They are as narrow as a finger.
+Oliver has drawn all the donkeys. They are as narrow as a finger.
 
-Alice has drawn parrots. "I gave them a good lunch," she says.
+Alice has drawn all the parrots. "I gave them a good lunch," she says.
 
 Her parrots are so fat that six of them need more room than ten donkeys. The row is long because the parrots are fat. It is not long because there are many.
 
@@ -33,6 +35,8 @@ Ida folds paper and cuts it into squares. She hands them out, one square for eac
 
 ![What must the parrot do to fit in?](figs/04-en.svg)
 
+The parrot breathes in, and it stays like that.
+
 Then the children lay all the squares on the floor, in rows, edge to edge.
 
 "Now the donkey wins!" shouts Oliver. His last donkey reaches further than all the others.
@@ -43,9 +47,18 @@ Alice puts her finger on the last donkey. She goes back along the row to the fir
 
 Oliver's row reaches so far because it started later. It does not have more donkeys than before.
 
-Ida takes the red chalk and draws a long line on the floor. Each row is pushed up to the line.
+Ida takes the red chalk and draws a long line on the floor. The children push each row up to the line, and they sing.
 
-*Same size, same start.*
+::: {.verse}
+**Come into Your Square**
+
+| Fat parrot, come into your square.
+| Breathe in, breathe in, and now you're there!
+| One line for all, and no one may
+| begin a row a step away.
+| Now look how far each row can go:
+| the most are in the longest row.
+:::
 
 ![Which row is the longest now?](figs/06-en.svg)
 
@@ -59,32 +72,21 @@ Ida does not answer. She lays the parrots above the donkeys, square above square
 
 Each parrot stands above one donkey. Then the parrots are used up, and four donkeys have nobody above them. So there are four donkeys more.
 
-That is why the longer row has more. But it is true only with the line and with equal squares. *Same size, same start.*
-
-::: {.verse}
-**Come into Your Square**
-
-| Fat parrot, come into your square.
-| The donkey has the same one there.
-| One line for all, and no one may
-| begin his row a step away.
-| Now look how far each row can go:
-| the most are in the longest row.
-:::
+That is why the longer row has more. But you can trust it only with the red line and with equal squares. *Same size, same start.*
 
 The first fat parrot hangs beside the door now. It has a whole sheet for itself, and it fills it.
 
 ## Now you
 
-Take four large spoons and five small ones from the kitchen.
+Take four tablespoons and five teaspoons from the kitchen.
 
-![Each spoon has a place of its own. Which row has more spoons?](figs/08-en.svg)
+![Which row is longer? Which row has more spoons?](figs/08-en.svg)
 
-1. Lay the large spoons on the floor, one behind the other. Lay the small ones below them in the same way. Which row is longer? Which row has more spoons?
+1. Lay the tablespoons on the floor, one behind the other. Lay the teaspoons below them in the same way. Which row is longer? Which row has more spoons?
 2. Now take nine sheets of paper of the same size. Lay them in two rows that start at one line. Put one spoon on each sheet.
 3. Ask again: Which row is longer, and which row has more spoons?
 
-The first time the large spoons make the longer row, and there are only four of them. The second time the longer row has more spoons too.
+The first time the tablespoons make the longer row, and there are only four of them. The second time the longer row has more spoons too.
 
 ## The mathematical secret
 
