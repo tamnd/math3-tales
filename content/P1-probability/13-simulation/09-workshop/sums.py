@@ -114,6 +114,11 @@ if __name__ == '__main__':
     assert len(MINE) == 100 and (MINE.count('H'), changes(MINE), longest(MINE)) == (49, 65, 4)
     assert (THROWN.count('H'), changes(THROWN), longest(THROWN)) == (50, 42, 8)
     assert round(sqrt(99 / 4), 2) == 4.97 and round(1000 * short(100, 4)) == 28 and round(1000 * (short(100, 9) - short(100, 4))) == 885
+    good = [2, 4, 8, 16]  # pages of 1, 2, 3, 4 letters without a row of five
+    while len(good) < 100:
+        good.append(sum(good[-4:]))
+    assert good[4] == 30 and abs(good[99] / 2**100 - short(100, 4)) < 1e-12
+    assert [round(1 - short(100, k), 3) for k in (4, 5, 6)] == [.972, .807, .542]  # the friend
     # the pancake
     loose, fields = sum(inside(*p) for p in LOOSE), sum(inside(*p) for p in FIELDS)
     q, parts = AREA / 600, [share(k) for k in range(100)]
@@ -121,7 +126,10 @@ if __name__ == '__main__':
     assert round(1.96 * 600 * sqrt(.4 * .6 / 99)) == 58
     assert round(600 * sqrt(q * (1 - q) / 100)) == 30 and round(6 * sqrt(sum(p * (1 - p) for p in parts))) == 12
     assert sum(0 < p < 1 for p in parts) == 29 and abs(6 * sum(parts) - AREA) < 1
+    wide = [sum(inside((10 * i + a + .5) * .6, (10 * j + b + .5) * .4) for a in range(10) for b in range(10)) / 100 for i in range(5) for j in range(5)]
+    assert round(600 * sqrt(q * (1 - q) / 25)) == 59 and round(24 * sqrt(sum(p * (1 - p) for p in wide))) == 33
     # the fences
+    assert round(1.96 * sqrt(TRUE * (1 - TRUE) / 19), 2) == .2 and 20 * (3 + 2 * .6 / 9) < 63  # 20 rounds, and a slip with 0 is drawn again
     assert [missing(FENCES[n]) for n in (100, 400, 1600)] == [[8], [10, 15, 16, 19], [4]]
     assert [round(sum(e for _, e in FENCES[n]) / 20, 3) for n in (100, 400, 1600)] == [.085, .043, .022]
     lost = [misses(n) for n in (100, 400, 1600)]

@@ -15,7 +15,7 @@ TEXT = {
                 'A board with thirteen hooks in two rows. On each hook hangs a key with a tag, numbered from 1 to 13']),
     'vi': dict(
         pages='số tờ trong 1000', row='chuỗi dài nhất gồm những chữ giống nhau', loose='100 hạt đậu để tự do', fields='mỗi ô một hạt đậu', rounds='mỗi hàng rào {} lượt', fence='hàng rào', true='11/15',
-        keys=['chắc không?', 'tin mới', 'một con số', 'giá cả', 'đếm', 'đợi', 'cả hai số', 'phỏng đoán', 'một hàm số', 'về lâu dài', 'ngọn đồi', 'bước đi', 'trên giấy'],
+        keys=['chắc không?', 'tin mới', 'một con số', 'giá cả', 'đếm', 'đợi', 'từng cặp số', 'phỏng đoán', 'một hàm số', 'về lâu dài', 'ngọn đồi', 'chuyến đi', 'trên giấy'],
         titles=['Biểu đồ cột. Cột ở số 6 cao nhất với 264 tờ trong 1000, cột ở số 4 có 28 tờ',
                 'Cái khay vẽ hai lần, với cùng một đường viền tròn méo. Bên trái các hạt đậu chỗ dày chỗ thưa, bên phải mỗi ô trong 100 ô có một hạt',
                 'Hai mươi đoạn thẳng ngắn xếp từ trên xuống, có đánh số, và một đường thẳng đứng ở 11/15',

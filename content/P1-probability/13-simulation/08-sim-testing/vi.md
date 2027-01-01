@@ -113,7 +113,7 @@ Vẽ ra thì điều đó có nghĩa gì? Nếu lấy ba số làm chiều dài,
 
 ![Hình 6. Từ hai tờ giấy đến một cái máy phải trả lời câu hỏi.](figs/06-vi.svg)
 
-Tiếng cồng đã vang từ lâu. Trong sảnh có con chim trĩ, mấy cây dù và một cái máy chưa bao giờ được cầm một đồng xu. Suốt tám buổi tối, cái máy đã đóng vai trà, cọp, túi nước nóng và đĩa lót, và lần nào họ cũng ghi lại con số có thể sai đến đâu. "Ngày mai mọi người cứ dùng nhà bếp," ông Bodmur nói. "Đậu thật. Xu thật. Và ai đó làm ơn nhìn giúp vào gầm tủ."
+Tiếng cồng đã vang từ lâu. Trong sảnh có con chim trĩ, mấy cái ô che mưa và một cái máy chưa bao giờ được cầm một đồng xu. Suốt tám buổi tối, cái máy đã đóng vai trà, cọp, túi nước nóng và đĩa lót, và lần nào họ cũng ghi lại con số có thể sai đến đâu. "Ngày mai mọi người cứ dùng nhà bếp," ông Bodmur nói. "Đậu thật. Xu thật. Và ai đó làm ơn nhìn giúp vào gầm tủ."
 
 ## Bí mật toán học
 
