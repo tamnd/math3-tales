@@ -33,7 +33,7 @@ Alice blows the crumb away and tries once more, this time with a 0 that says tac
 
 ![Does the new number go with the slip on the wall?](figs/04-en.svg)
 
-4256. That is near 4200, and a little more, as it has to be, because 608 is a little more than 600. No one winces. The machine gets its cover, and Eleanor puts the small metal figures into the white box with her own hands. The press begins to run.
+Now it shows 4256. That is near 4200, and a little more, as it has to be, because 608 is a little more than 600. No one winces. The machine gets its cover, and Eleanor puts the small metal figures into the white box with her own hands. The press begins to run.
 
 ![This is in the newspaper now. Are you content?](figs/05-en.svg)
 

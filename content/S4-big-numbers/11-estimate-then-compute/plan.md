@@ -27,7 +27,7 @@ Vietnamese says the size of a group first (43 × 28), and English the number of 
 - First sight: 24 bundles of 100 newspapers and 16 loose ones. Eight boys and girls take 32 each, and the pile looks as before.
 - Numbers: 2416 ÷ 8 = 302; 8 × 32 = 256; 2160 are left; 8 × 300 = 2400. Mistake: Alice lost the 0 in the quotient.
 - Sentence: Eight times what? | Tám lần mấy?
-- Pictures: the pile; eight go down; the pile again; the written division; eight heaps; the right division; the free floor; 35 bundles and 28 loose ones.
+- Pictures: the pile; eight go down; the pile again; the written division; eight heaps; the right division; the piano that stood behind the pile; 35 bundles and 28 loose ones.
 
 ## 11.4 Eleanor Hears a Wrong Note | Cô Eleanor nghe thấy nốt sai
 
@@ -46,4 +46,5 @@ Vietnamese says the size of a group first (43 × 28), and English the number of 
 ## Workshop | Chào nhé, nghìn bậc thang
 
 - Play `two-rugs`: a small and a big rug over a field of chairs. Game: Nearest guess. To make: a purse slip with about, exactly, enough.
+- The fields of the play: 28 × 43, 32 × 57, 17 × 36, 23 × 52 and 30 × 50.
 - Seven puzzles, the notebook, goodbye to the lighthouse, and a long cake behind the next door.

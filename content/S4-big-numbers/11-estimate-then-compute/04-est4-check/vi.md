@@ -33,7 +33,7 @@ Alice thổi mẩu vụn đi rồi bấm lại từ đầu. Lần này phím s�
 
 ![Số mới này có hợp với mẩu giấy trên tường không?](figs/04-vi.svg)
 
-4256. Số này gần 4200, lại nhỉnh hơn một chút. Phải nhỉnh hơn mới đúng, vì 608 nhỉnh hơn 600. Không ai giật mình nữa. Chiếc máy được trùm khăn đi nghỉ, còn cô Eleanor tự tay lắp những con số bằng kim loại vào ô trống. Máy in bắt đầu chạy.
+Máy hiện ra 4256. Số này gần 4200, lại nhỉnh hơn một chút. Phải nhỉnh hơn mới đúng, vì 608 nhỉnh hơn 600. Không ai giật mình nữa. Chiếc máy được trùm khăn đi nghỉ, còn cô Eleanor tự tay lắp những con số bằng kim loại vào ô trống. Máy in bắt đầu chạy.
 
 ![Báo đã in như thế này. Em có hài lòng không?](figs/05-vi.svg)
 
