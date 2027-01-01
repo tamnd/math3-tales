@@ -21,7 +21,7 @@ Alice puts him down once more.
 
 ![Now he is at 43. Which perch is nearer?](figs/02-en.svg)
 
-"About forty!" cries Kip. He has gone back three steps, and not on seven.
+"About forty!" cries Kip. It was three steps back, and on to 50 it would have been seven.
 
 Now Oliver wants to have a turn. He puts Kip at 38 and holds a nut up at 30. Thirty-eight begins with a 3, so Kip will surely come to the 30.
 
@@ -45,9 +45,9 @@ Bump.
 
 ![Where is Kip now? Where was he a moment ago?](figs/06-en.svg)
 
-Nothing hurts. But he says no number at all, and that has never happened before.
+Nothing hurts. Euclid the cat comes to have a look. But Kip says no number at all, and that has never happened before.
 
-Counting can't help him here, because neither perch is nearer. So people settled it long ago: from the middle one goes up. Nobody can prove that it must be so. It is like shaking hands with the right hand. It helps if all do the same.
+Counting can't help him here, because neither perch is nearer. So the whole lane agreed long ago: from the middle one goes up. Up means to the larger ten. Nobody can prove that it must be so. It is like shaking hands with the right hand. It helps if all do the same.
 
 Alice takes a piece of chalk and draws an arrow on the wall. Now Kip can see it too.
 
@@ -57,14 +57,14 @@ Alice takes a piece of chalk and draws an arrow on the wall. Now Kip can see it 
 **Forty or Fifty**
 
 | From forty-one to forty-four
-| he flies to forty, as before.
+| it's back to forty, and no more.
 | From forty-six to forty-nine
 | he flies to fifty on the line.
 | The lane agreed what he should do
 | at forty-five: go up. Will you?
 :::
 
-Forty-seven is about fifty, and forty-three is about forty. You go to the nearest ten, and from the middle you go up.
+Forty-seven is about fifty, and forty-three is about forty. You go to the nearest ten, and from the middle you go up. Such a number is not exact. But it is quickly said, and one can easily remember it.
 
 Kip sleeps at 50 that night. He holds on tight with both feet, even with the left one.
 
@@ -89,7 +89,7 @@ This is called **rounding** to the nearest ten. 47 is rounded to 50, and 43 is r
 ## Think about it
 
 1. Kip sits down at 62. Where does he fly?
-2. How do you know, without counting, if he goes up or back? Look at the last digit.
+2. How do you know, without counting, if he goes up or back? The last digit will tell you.
 3. Kip already sits at 40. What does he do if you say "forty"?
 
 ::: {.answers}

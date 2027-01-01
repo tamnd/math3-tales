@@ -52,22 +52,22 @@ def draw(lang, t, num):
     s.save('02', lang, 'Kip at 43, between the perches of 40 and 50')
 
     s, at = scene(25, 55, [30, 38, 40, 50])
-    s.add(kip(at(38), TOP, 1.15, 1), nut(at(26) + 1.35 * 31, 330 - 1.35 * 120, 1.3), kit.person('oliver', at(26), 330, 1.35, 1, 66))
+    s.add(kip(at(38), TOP, 1.15, -1), nut(at(30), 330 - 1.6 * 122, 1.3), kit.person('oliver', at(30) - 1.6 * 31, 330, 1.6, 1, 66))
     s.save('03', lang, 'Kip at 38, and Oliver points to the perch of 30')
 
-    s, at = scene(29, 42, [30, 38, 40])
+    s, at = scene(29, 42, [30, 38, 40], high=356)
+    s.add(kip(at(38), TOP, 1.15, -1))
+    s.rect(0, 304, 700, 52, CREAM)                       # the steps go along a light band under the numbers, so that Kip hides none of them
+    s.line(0, 304, 700, 304, '#5d5043', 1.5)
     for n in range(30, 38):
-        jump(s, at(n + 1), at(n), TOP - 4, 26, RUST)
+        jump(s, at(n + 1) - 3, at(n) + 3, 346, 26, RUST)
     for n in (38, 39):
-        jump(s, at(n), at(n + 1), TOP - 4, 26, '#2f66ad')
-    for n in (30, 40):
-        s.add(perch(at(n), TOP, 1.1))
-    s.add(kip(at(40) + 6, TOP - 29, 1.15, -1))
-    s.save('04', lang, 'From 38 small steps go back to 30, and small steps go on to 40, where Kip sits')
+        jump(s, at(n) + 3, at(n + 1) - 3, 346, 26, '#2f66ad')
+    s.save('04', lang, 'Kip stands at 38. Under the wall eight red steps go back to 30, and two blue steps go on to 40')
 
     s, at = scene(30, 60, [30, 40, 45, 50, 60])
-    s.add(tilted(kip(at(45), TOP, 1.15, -1), at(45), TOP, -8), dizzy(at(45) - 4, TOP - 112, 1.5))
-    s.save('05', lang, 'Kip at 45 with a turning head, and a perch at each side')
+    s.add(tilted(kip(at(45), TOP, 1.15, -1), at(45), TOP, -8))
+    s.save('05', lang, 'Kip at 45, and a perch at each side')
 
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#dff0f4')
