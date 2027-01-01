@@ -25,8 +25,8 @@ The signs arrive as things. The sign + is two pieces of rope that cross where Eb
 ## 5.4 Lanterns on the Water
 
 - Numbers: 4 above and 4 below, 8; 4 and 0, 4; 5 and 5, 10. Mistake: plus always gives more.
-- Hand: one lantern goes up, and one comes below. Sentence: One above, one below. / Trên một chiếc, dưới một chiếc. Idea: Nothing came, so four stay four. / Chẳng thêm chiếc nào, bốn vẫn là bốn.
-- Pictures: 1 four lanterns and the water (how many lights?), 2 Oliver with the net (what will he catch?), 3 wrinkled water and a slate (what comes after the oars?), 4 one more lantern (how many are below now?), 5 two hands (five and five), 6 the cat's paw, 7 spoons before a mirror.
+- Hand: one lantern goes up, and one comes below. Sentence: One above, one below. / Trên một chiếc, dưới một chiếc. Idea: Nothing comes, so four stay four. / Chẳng thêm gì, bốn vẫn là bốn.
+- Pictures: 1 four lanterns and the water (how many lights?), 2 Oliver with the net (what will he catch?), 3 wrinkled water and a slate (what comes after the oars?), 4 one more lantern (how many are below now?), 5 two hands (five and five), 6 the cat's paw, 7 a hand before a mirror on the wall.
 
 ## 5.5 A Letter in a Bottle
 
