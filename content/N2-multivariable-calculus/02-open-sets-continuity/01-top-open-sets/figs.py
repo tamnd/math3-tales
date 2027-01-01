@@ -1,91 +1,252 @@
-"""The pictures of N2 2.1. The meadow is a circle of three lengths around a post, and the distances are the numbers of sums.py."""
-from math import cos, pi, sin
+"""The eight pictures of N2 2.1, drawn from the places of the sheep, the goat on the fence and the circles of sums.py."""
+from math import atan2, cos, hypot, pi, sin
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, WOOD, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import CIRCLES, GOAT, RADIUS, RINGS, ROPES, SHEEP, STRANGER, beside
 
-SKY, GRASS, MEADOW, SNOW = '#e4ebee', '#b9cfa0', '#dcebd0', '#f7fafb'
-
-
-def folk(x, y, s, look, h, w, coat, arm, hair, back='', front=''):
-    """A person of this chapter in a winter coat: h is the height, w the half width, arm the place of the hand."""
-    top, (ax, ay) = -h + 17, arm
-    g = back + '<path d="M-7 -20 V-4 H1 M7 -20 V-4 H15" fill="none" stroke="#4b3a2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M{-w*.75:.0f} {top+21} H{w*.75:.0f} L{w} -18 H{-w} Z" fill="{coat}" stroke="{coat}" stroke-width="8" stroke-linejoin="round"/>' + front
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{coat}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="{top}" r="15" fill="{SKIN}"/><g transform="translate(0 {top})">{hair}</g><circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def bold(x, y, s, size, c, anchor='middle'): return text(x, y, s, size, c, anchor, 'font-weight="bold"')
-def dot(x, y, c, r=6): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" stroke="{PAPER}" stroke-width="1.5"/>'
-
-
-def herder(x, y, s=1.0, look=1, arm=(30, -74)):
-    """The herder: broad, in a coat of several fleeces, with a hood and a long staff."""
-    hair = '<path d="M-17 14 C-24 -10 -14 -24 2 -22 C16 -22 20 -8 15 -5 C6 -9 -4 -9 -8 -2 C-10 6 -11 10 -17 14 Z" fill="#6b4a33"/><path d="M4 7 q4 2 8 0" fill="none" stroke="#3b3a36" stroke-width="1.6" stroke-linecap="round"/>'
-    wool = ''.join(f'<circle cx="{a}" cy="{b}" r="8" fill="#e9dfc8" stroke="#c4b697" stroke-width="1.2"/>' for b in range(-90, -18, 13) for a in range(-16 - (b+90)//26, 18 + (b+90)//26, 10))
-    staff = f'<path d="M{arm[0]} 0 V-138 C{arm[0]} -156 {arm[0]+18} -154 {arm[0]+16} -140" fill="none" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/>'
-    return folk(x, y, s, look, 132, 18, '#d8caa8', arm, hair, staff, wool)
-
-
-def sheep(x, y, s=1.0, look=1, bell=False, face='#4b423b'):
-    """A sheep; (x, y) is on the ground under her middle."""
-    g = ''.join(f'<path d="M{a} -16 V-2" stroke="{face}" stroke-width="5" stroke-linecap="round"/>' for a in (-15, -8, 9, 16))
-    g += ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="#f4efe2" stroke="#b9ad93" stroke-width="1.6"/>' for a, b, r in ((-17, -24, 10), (-9, -34, 11), (4, -36, 11), (15, -30, 10), (16, -20, 9), (2, -18, 10), (-9, -18, 9)))
-    g += '<ellipse cx="0" cy="-26" rx="19" ry="12" fill="#f4efe2"/>'
-    g += f'<path d="M20 -42 C28 -48 38 -40 40 -30 C40 -24 34 -23 30 -26 L20 -31 Z" fill="{face}"/><path d="M22 -42 L12 -44 L20 -36 Z" fill="{face}"/><circle cx="30" cy="-37" r="1.8" fill="#fff"/>'
-    if bell: g += '<path d="M21 -30 l8 4 l-2 9 h-9 z" fill="#d6a531" stroke="#3b3a36" stroke-width="1"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">{g}</g>'
+GRASS, WOOD = '#dcebd0', '#8a6237'
+TEXT = {
+    'en': dict(post='middle post', goat='goat', fence='fence', sheep='sheep', twenty='20 times as large', rope='a rope of 1/2 step', steps='steps to the east', north='steps to the north',
+               less20='less than 20', less100='less than 100', place='place x', meadow='meadow', out='outside', ropes=['rope 10', 'rope 1', 'rope 1/10'],
+               panels=['without its fence', 'with its fence'], stranger='rope 25', strip='the strip', left='not its own', right='its own',
+               four=['the set A', 'interior', 'closure', 'edge'], empty='empty', third='0.3 steps', radii=['1', '1/2', '1/3', '1/4'],
+               road=[('Is there a rope?', 'then it is inside'), ('Does no rope work?', 'then it is on the edge'), ('Who owns the edge?', 'none: open, all: closed'),
+                     ('And the untidy sets?', 'interior and closure'), ('And many together?', 'endlessly many: take care')],
+               titles=['A round meadow with four sheep. Each has a circle that lies in the meadow. The smallest circle is shown again on the right',
+                       'A triangle of the middle post, the sheep and a place near the sheep', 'The fence at the post of the goat in three magnifying glasses, each with grass of the meadow and grass outside',
+                       'Two round meadows, the left one with a dashed line, the right one with a full line, and a sheep outside', 'A strip between a dashed line at 0 and a full line at 10, with three sheep',
+                       'A meadow with half a fence and a path as thin as a line, each with its interior, its closure and its edge', 'Eight discs with the same middle and the radii 1, 1/2, 1/3 and so on', 'Five questions and their answers, joined by arrows']),
+    'vi': dict(post='cọc giữa', goat='con dê', fence='hàng rào', sheep='cừu', twenty='to gấp 20 lần', rope='sợi dây 1/2 bước', steps='số bước về phía đông', north='số bước về phía bắc',
+               less20='chưa đến 20', less100='chưa đến 100', place='chỗ x', meadow='đồng cỏ', out='bên ngoài', ropes=['dây 10 bước', 'dây 1 bước', 'dây 1/10 bước'],
+               panels=['không kể rào', 'kể cả rào'], stranger='dây 25 bước', strip='dải đất', left='không thuộc', right='thuộc dải đất',
+               four=['tập hợp A', 'phần trong', 'bao đóng', 'biên'], empty='rỗng', third='0,3 bước', radii=['1', '1/2', '1/3', '1/4'],
+               road=[('Chỗ này có dây không?', 'có dây là ở phần trong'), ('Dây nào cũng dính rào?', 'vậy là nằm trên biên'), ('Biên thuộc về ai?', 'bỏ hết: mở, giữ hết: đóng'),
+                     ('Tập hợp lôi thôi?', 'lấy phần trong, bao đóng'), ('Ghép nhiều tập hợp?', 'vô số thì phải coi chừng')],
+               titles=['Đồng cỏ tròn với bốn con cừu. Mỗi con có một vòng tròn nằm trong đồng cỏ. Vòng nhỏ nhất được vẽ lại ở bên phải',
+                       'Tam giác gồm cọc giữa, con cừu và một chỗ gần con cừu', 'Hàng rào ở cây cọc của con dê nhìn qua ba kính lúp, lần nào cũng có cỏ bên trong và cỏ bên ngoài',
+                       'Hai đồng cỏ tròn, bên trái viền nét đứt, bên phải viền nét liền, và một con cừu ở ngoài', 'Dải đất giữa nét đứt ở 0 và nét liền ở 10, với ba con cừu',
+                       'Một đồng cỏ có nửa hàng rào và một lối đi mảnh như đường kẻ, cùng phần trong, bao đóng và biên', 'Tám hình tròn chung tâm với bán kính 1, 1/2, 1/3, ...', 'Năm câu hỏi và câu trả lời, nối bằng mũi tên']),
+}
 
 
-def fence(xs, y, h=62, c='#7d6a52', wires=(20, 44)):
-    """Posts on the ground at y and wires between them."""
-    g = [f'<path d="M{x:.0f} {y} V{y-h}" stroke="{c}" stroke-width="9" stroke-linecap="round"/>' for x in xs]
-    return ''.join([f'<path d="M{xs[0]:.0f} {y-h+w} H{xs[-1]:.0f}" stroke="#5d6b75" stroke-width="2.2"/>' for w in wires]+g)
+def sheep(s, x, y, k=1.0, dark='#4b423b'):
+    """A small sheep that looks to the right; (x, y) is her middle."""
+    legs = ''.join(f'<path d="M{a} 5V13" stroke="{dark}" stroke-width="2.6" stroke-linecap="round"/>' for a in (-6, -2, 4, 8))
+    wool = ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="#fffdf6" stroke="#8f8672" stroke-width="1.1"/>' for a, b, r in ((-8, 0, 6), (-3, -5, 6), (4, -5, 6), (8, 1, 6), (0, 3, 7)))
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k})">{legs}{wool}<ellipse cx="1" cy="-1" rx="9" ry="5" fill="#fffdf6"/><ellipse cx="15" cy="-5" rx="5" ry="6.5" fill="{dark}"/><circle cx="16.5" cy="-7" r="1.1" fill="#fff"/></g>')
 
 
-def mist(x, y, w, h, o=.75):
-    """A soft band of fog."""
-    return ''.join(f'<ellipse cx="{x+a*w:.0f}" cy="{y+b*h:.0f}" rx="{w*r:.0f}" ry="{h*r:.0f}" fill="#fff" opacity="{o}"/>' for a, b, r in ((.2, .5, .3), (.45, .35, .34), (.72, .5, .32), (.5, .7, .4)))
+def goat(s, x, y, k=1.0, look=1):
+    """The goat sits on her post; (x, y) is the top of the post."""
+    s.add(f'<g transform="translate({x:.1f} {y:.1f}) scale({k * look} {k})"><rect x="-3" y="0" width="6" height="17" rx="1.5" fill="{WOOD}"/>'
+          '<path d="M-10 0C-12 -12 -4 -17 4 -16L9 -25C12 -28 18 -25 20 -20L13 -16C12 -8 11 -3 9 0Z" fill="#cfc4ae" stroke="#5a5147" stroke-width="1.3"/>'
+          '<path d="M10 -26C8 -32 4 -34 1 -33M13 -27C12 -33 9 -36 6 -37" fill="none" stroke="#5a5147" stroke-width="1.8" stroke-linecap="round"/>'
+          '<path d="M17 -18l-1 6" stroke="#5a5147" stroke-width="1.6"/><circle cx="14" cy="-22" r="1.2" fill="#3b3a36"/><path d="M7 -11l6 1-1 6h-6z" fill="#d6a531" stroke="#5a5147" stroke-width=".8"/></g>')
 
 
-# ---- 1: the wire, the herder inside, the children outside, the cat on the post
-b = [f'<rect width="800" height="420" fill="{SKY}"/><path d="M0 250 C200 232 600 232 800 250 V420 H0 Z" fill="{GRASS}"/>']
-b += [sheep(92, 238, .5, 1), sheep(700, 232, .4, -1), mist(-60, 90, 460, 170, .7), mist(380, 70, 480, 190, .7)]
-b += [herder(250, 330, 1.18, 1, (34, -78)), mist(60, 270, 330, 70, .3)]
-b += [fence([20, 150, 400, 560, 780], 372, 96, wires=(18, 48)), f'<path d="M388 296 C404 306 420 300 414 290 M396 300 L382 344 L392 346 M400 300 L402 350 L411 347" fill="none" stroke="{RED}" stroke-width="8" stroke-linecap="round"/>']
-b += [cat(400, 280, .82, look=1), person('oliver', 520, 402, 1.12, -1, 12), person('alice', 620, 402, 1.12, -1, -35)]
-b += [f'<path d="M{x} {y} q5 -9 11 -2 q9 -3 6 6 q-8 8 -17 -4 Z" fill="#fff" stroke="#b9ad93"/>' for x, y in ((84, 292), (196, 322), (318, 291), (690, 322), (740, 290))]
-b += [text(196, 408, 'in', 24, INK, extra='font-weight="bold"'), text(724, 408, 'out', 24, INK, extra='font-weight="bold"'), bold(400, 176, '?', 40, INK)]
-save('1-wire.svg', 800, 420, b, 'A wire fence in the fog. A herder stands behind it, two children stand before it, and a cat sits on a post')
+def round_meadow(s, x, y, r, dash='7 6'):
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{GRASS}"/>')
+    s.ring(x, y, r, colour=WOOD, width=3, dash=dash)
 
-# ---- 2: the peg under three glasses
-b = [f'<rect width="800" height="330" fill="{PAPER}"/>']
-for k, (gap, name) in enumerate((('a hand', '10 centimetres'), ('a finger', '1 centimetre'), ('a hair', '0.1 millimetres'))):
-    x, y = 140+260*k, 148
-    b += [f'<clipPath id="g{k}"><circle cx="{x}" cy="{y}" r="112"/></clipPath><g clip-path="url(#g{k})"><rect x="{x-120}" y="{y-120}" width="240" height="240" fill="#fff"/><rect x="{x-120}" y="{y+50}" width="172" height="90" fill="{GRASS}"/><rect x="{x+52}" y="{y+50}" width="90" height="90" fill="#dfe3dc"/>']
-    b += [f'<path d="M{a} {y+54} q{s} -40 {s*1.6:.0f} -{h}" fill="none" stroke="{GREEN}" stroke-width="5" stroke-linecap="round"/>' for a, s, h in ((x-96, 5, 70), (x-76, -5, 84), (x-14, 4, 76), (x+12, -3, 88), (x+30, 3, 70))]
-    b += [f'<path d="M{x-46} {y+66} V{y-40}" stroke="{WOOD}" stroke-width="13" stroke-linecap="round"/><path d="M{x+52} {y+120} V{y-120}" stroke="#5d6b75" stroke-width="5"/>', '</g>', f'<circle cx="{x}" cy="{y}" r="112" fill="none" stroke="{INK}" stroke-width="5"/>']
-    b += [f'<path d="M{x-40} {y-58} H{x+48}" stroke="{RED}" stroke-width="2.6"/><path d="M{x-40} {y-65} v14 M{x+48} {y-65} v14" stroke="{RED}" stroke-width="2.6"/>', bold(x+3, y-70, gap, 18, RED), text(x, 294, name, 17)]
-    if k < 2: b += [f'<path d="M{x+117} {y} H{x+139}" stroke="{INK}" stroke-width="3"/><path d="M{x+133} {y-6} l9 6 l-9 6 Z" fill="{INK}"/>']
-save('1-peg.svg', 800, 330, b, 'Three round glasses. In each of them a peg stands before the wire, and blades of grass stand between them')
 
-# ---- 3: three circles
-u, X, Y = 92, 330, 300
-P = lambda r, a: (X+r*u*cos(a*pi/180), Y-r*u*sin(a*pi/180))  # noqa: E731
-b = [f'<rect width="760" height="600" fill="{SNOW}"/><circle cx="{X}" cy="{Y}" r="{3*u}" fill="{MEADOW}" stroke="#5d6b75" stroke-width="3.5"/>']
-b += [f'<circle cx="{P(3, a)[0]:.1f}" cy="{P(3, a)[1]:.1f}" r="4.5" fill="#7d6a52"/>' for a in range(0, 360, 12)]
-b += [line(X, Y, *P(3, 200), INK, 2, 'stroke-dasharray="7 6"'), f'<rect x="{X-6}" y="{Y-26}" width="12" height="32" rx="3" fill="{WOOD}" stroke="{INK}"/>', text(P(1.5, 200)[0]+6, P(1.5, 200)[1]-12, '3 lengths', 17), text(X+12, Y+22, 'the post', 17, INK, 'start')]
-for r, a, rad, c in ((2, 118, .82, GREEN), (3, 52, .55, GOLD), (3, 52, .3, GOLD), (3, 52, .12, GOLD), (3.75, 14, .6, BLUE)):
-    x, y = P(r, a)
-    b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rad*u:.1f}" fill="{c}" fill-opacity=".16" stroke="{c}" stroke-width="3.4"/>']
-x, y = P(2, 118); b += [sheep(x, y+13, .72, -1)]
-x, y = P(3, 52); b += [cat(x, y+4, .5)]
-x, y = P(3.75, 14); b += [person('alice', x, y+30, .5, -1)]
-b += [bold(P(2, 118)[0]+8, P(2, 118)[1]+.82*u+24, 'in: room on all sides', 18, GREEN), bold(556, 60, 'on the edge:', 19, '#8a6414', 'start'), text(556, 84, 'in and out,', 17, INK, 'start'), text(556, 106, 'however small', 17, INK, 'start'), bold(P(3.75, 14)[0]+18, P(3.75, 14)[1]+.6*u+24, 'out: room too', 18, BLUE)]
-save('1-circles.svg', 760, 600, b, 'A round meadow with a post in the middle. One circle lies inside, one outside, and three smaller and smaller ones around a cat on the fence')
+def post(s, x, y):
+    s.rect(x - 3, y - 7, 6, 14, WOOD, r=1)
 
-# ---- the still picture of the play
-b = [f'<rect width="418" height="230" fill="#dfe3dc"/><circle cx="-560" cy="115" r="880" fill="{MEADOW}" stroke="#5d6b75" stroke-width="3.5"/><circle cx="200" cy="115" r="78" fill="{GREEN}" fill-opacity=".18" stroke="{GREEN}" stroke-width="3.4"/>', line(200, 115, 278, 115, GREEN, 3), dot(200, 115, INK, 6)]
-b += [bold(238, 105, '9 m', 16, GREEN), text(60, 210, 'the meadow', 15), text(374, 210, 'out', 15)]
-save('play-still.svg', 418, 230, b, 'A dot in the meadow with a circle around it. The circle does not reach the fence')
+
+def the_map(t, num):
+    s, u, cx, cy = Sheet(700, 430), 1.7, 232, 205
+    round_meadow(s, cx, cy, RADIUS * u)
+    for v in (-100, -50, 50, 100):
+        s.line(cx + v * u, cy - 4, cx + v * u, cy + 4, GREY, 1.5)
+        s.line(cx - 4, cy - v * u, cx + 4, cy - v * u, GREY, 1.5)
+        s.text(cx + v * u + (16 if v == 100 else -18 if v == -100 else 0), cy + 20, num(v), '#666', size=14)
+        if abs(v) == 100:
+            s.text(cx, cy - v * u + (-8 if v > 0 else 20), num(v), '#666', size=14)
+    s.line(cx - 100 * u, cy, cx + 100 * u, cy, '#b7c6a6', 1)
+    s.line(cx, cy - 100 * u, cx, cy + 100 * u, '#b7c6a6', 1)
+    post(s, cx, cy)
+    s.text(cx + 9, cy - 10, t['post'], at='start', size=14)
+    beside_it = [(0, -24), (-32, 24), (22, -8), (-13, 2)]
+    for i, ((x, y), r) in enumerate(zip(SHEEP, ROPES, strict=True)):
+        px, py = cx + float(x) * u, cy - float(y) * u
+        s.ring(px, py, max(float(r) * u, 1), colour=BLUE, width=2, dash='')
+        if i < 2:
+            sheep(s, px, py, .8 if i == 0 else .62)
+        else:
+            s.dot(px, py, INK, 3)
+        s.text(px + beside_it[i][0], py + beside_it[i][1] + 6, i + 1, bold=True)
+    gx, gy = cx + GOAT[0] * u, cy - GOAT[1] * u
+    goat(s, gx, gy, .9)
+    s.text(gx + 24, gy - 8, t['goat'], at='start', size=15)
+    s.text(cx, 424, t['steps'], size=14)
+    s.text(16, 24, t['north'], at='start', size=14)
+    # sheep 4 once more, twenty times as large
+    k, X, Y, R, (a, b) = 20 * u, 560, 225, 112, (float(c) for c in SHEEP[3])
+    s.add(f'<defs><clipPath id="glass"><circle cx="{X}" cy="{Y}" r="{R}"/></clipPath></defs>')
+    turn = atan2(b, a)
+    bow = [(X + (RADIUS * cos(turn + d / 400) - a) * k, Y - (RADIUS * sin(turn + d / 400) - b) * k) for d in range(-20, 21)]
+    far = [(X + (80 * cos(turn + d) - a) * k, Y - (80 * sin(turn + d) - b) * k) for d in (.3, -.3)]
+    s.add(f'<g clip-path="url(#glass)"><rect x="{X - R}" y="{Y - R}" width="{2 * R}" height="{2 * R}" fill="#f6f3ea"/><polygon points="{" ".join(f"{p:.1f},{q:.1f}" for p, q in bow + far)}" fill="{GRASS}"/>'
+          f'<polyline points="{" ".join(f"{p:.1f},{q:.1f}" for p, q in bow)}" fill="none" stroke="{WOOD}" stroke-width="4" stroke-dasharray="9 7"/></g>')
+    s.ring(X, Y, R, colour=INK, width=2.5, dash='')
+    s.ring(X, Y, float(ROPES[3]) * k, colour=BLUE, width=2.5, dash='')
+    sheep(s, X, Y, .6)
+    s.text(X - 30, Y + 6, 4, bold=True)
+    s.text(X, Y - R - 14, t['twenty'], size=15)
+    s.text(X, Y + R + 24, t['rope'], size=15)
+    s.line(cx + a * u + 6, cy - b * u + 3, X - R - 2, Y - 20, GREY, 1.2, '3 4')
+    return s
+
+
+def detour(t, num):
+    s, u, cx, cy = Sheet(700, 400), 4.2, 90, 60
+    a, turn = tuple(float(c) for c in SHEEP[1]), .38
+    x = (a[0] + 16 * cos(turn), a[1] + 16 * sin(turn))
+    assert hypot(*x) < 96
+
+    def at(p):
+        return cx + p[0] * u, cy - p[1] * u
+    grass = [at((RADIUS * cos(-d / 60), RADIUS * sin(-d / 60))) for d in range(-4, 60)]
+    grass = [(p, q) for p, q in grass if q < 395]
+    s.poly([*grass, (grass[-1][0], 396), (20, 396), (20, 20), (grass[0][0], 20)], GRASS)
+    s.curve(grass, WOOD, 3)
+    s.ring(*at(a), 20 * u, colour=BLUE, width=2, dash='7 5')
+    s.line(*at((0, 0)), *at(a), INK, 3)
+    s.line(*at(a), *at(x), INK, 3)
+    s.line(*at((0, 0)), *at(x), ORANGE, 3, '9 6')
+    post(s, *at((0, 0)))
+    s.text(cx - 2, cy - 16, t['post'], size=15)
+    sheep(s, *at(a), .95)
+    s.text(at(a)[0] - 4, at(a)[1] + 32, 'a', italic=True, size=17)
+    s.dot(*at(x), ORANGE, 6)
+    for (p, q), y, word in ((at(x), 200, t['place']), (((at(a)[0] + at(x)[0]) / 2, (at(a)[1] + at(x)[1]) / 2), 300, t['less20'])):
+        s.line(p + 5, q + (2 if y > 250 else 0), 560, y, GREY, 1.2)
+        s.text(567, y + 5, word, at='start', size=15)
+    s.text(212, 185, '80', size=17, bold=True)
+    s.text(300, 108, t['less100'], ORANGE, at='start', size=16, bold=True)
+    s.text(560, 60, t['fence'], WOOD, at='start', size=15)
+    return s
+
+
+def glasses(t, num):
+    s, R = Sheet(700, 275), 98
+    turn = atan2(GOAT[1], GOAT[0])
+    for i, rope in enumerate(RINGS):
+        X, Y, k = 117 + 233 * i, 125, R / float(rope)
+        wide = 1.6 * float(rope) / RADIUS
+
+        def at(p, X=X, Y=Y, k=k):
+            return X + (float(p[0]) - GOAT[0]) * k, Y - (float(p[1]) - GOAT[1]) * k
+        bow = [at((RADIUS * cos(turn + wide * d / 20), RADIUS * sin(turn + wide * d / 20))) for d in range(-20, 21)]
+        deep = [(p - cos(turn) * 2.5 * R, q + sin(turn) * 2.5 * R) for p, q in (bow[-1], bow[0])]
+        s.add(f'<defs><clipPath id="g{i}"><circle cx="{X}" cy="{Y}" r="{R}"/></clipPath></defs><g clip-path="url(#g{i})"><rect x="{X - R}" y="{Y - R}" width="{2 * R}" height="{2 * R}" fill="#f6f3ea"/>'
+              f'<polygon points="{" ".join(f"{p:.1f},{q:.1f}" for p, q in bow + deep)}" fill="{GRASS}"/><polyline points="{" ".join(f"{p:.1f},{q:.1f}" for p, q in bow)}" fill="none" stroke="{WOOD}" stroke-width="4"/></g>')
+        s.ring(X, Y, R, colour=BLUE, width=2.5, dash='')
+        for p, colour in zip(beside(rope), (BLUE, ORANGE), strict=True):
+            s.dot(*at(p), colour, 6)
+        goat(s, X, Y, .8)
+        s.text(X - 42, Y + 66, t['meadow'], size=14)
+        s.text(X + 22, Y - 70, t['out'], size=14)
+        s.text(X, 250, t['ropes'][i], bold=True)
+    return s
+
+
+def two_papers(t, num):
+    s, u = Sheet(700, 350), 1.2
+    for i, dash in enumerate(('8 7', '')):
+        cx, cy = 140 + 340 * i, 186
+        round_meadow(s, cx, cy, RADIUS * u, dash)
+        post(s, cx, cy)
+        goat(s, cx + GOAT[0] * u, cy - GOAT[1] * u, .8, -1)
+        x, y = cx + STRANGER[0] * u + (0), cy - STRANGER[1] * u
+        s.ring(x, y, 25 * u, colour=ORANGE, width=2, dash='')
+        sheep(s, x + 2, y, .7)
+        s.text(x + 38, y + 6, t['stranger'], at='start', size=14)
+        s.text(cx, 336, t['panels'][i], bold=True)
+    return s
+
+
+def strip(t, num):
+    s, k, x0, y0 = Sheet(700, 330), 24, 235, 262
+    s.rect(x0, 30, 10 * k, 232, GRASS)
+    s.line(x0, 30, x0, y0, WOOD, 3.5, '9 8')
+    s.line(x0 + 10 * k, 30, x0 + 10 * k, y0, WOOD, 3.5)
+    s.arrow(x0 - 8 * k, y0, x0 + 17.5 * k, y0, GREY, 1.5, head=9)
+    for v in (-5, 0, 5, 10, 15):
+        s.line(x0 + v * k, y0 - 4, x0 + v * k, y0 + 4, GREY, 1.5)
+        s.text(x0 + v * k, y0 + 22, num(v), '#555', size=14)
+    s.text(x0 + 17.5 * k + 8, y0 + 5, 'x', italic=True, at='start')
+    for v, y, colour in ((0, 90, ORANGE), (5, 145, BLUE), (10, 200, ORANGE)):
+        s.ring(x0 + v * k, y, 36, colour=colour, width=2.2, dash='')
+        sheep(s, x0 + v * k, y, .9)
+    s.text(x0 + 5 * k, 54, t['strip'], bold=True)
+    s.text(x0 - 46, 95, 'x = 0', at='end', size=15)
+    s.text(x0 - 46, 115, t['left'], at='end', size=14)
+    s.text(x0 + 10 * k + 46, 205, 'x = 10', at='start', size=15)
+    s.text(x0 + 10 * k + 46, 225, t['right'], at='start', size=14)
+    s.text(x0 + 5 * k, 316, t['steps'], size=14)
+    return s
+
+
+def four_sets(t, num):
+    s, r = Sheet(700, 330), 64
+    for i, word in enumerate(t['four']):
+        x, y = 92 + 172 * i, 118
+        s.text(x, 30, word, bold=True, size=17)
+        if i < 3:
+            s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{GRASS}"/>')
+        if i < 2:
+            s.ring(x, y, r, colour=WOOD, width=3, dash='7 7')
+        if i == 0:
+            s.arc(x, y, r, 180, 360, WOOD, 4)
+        if i > 1:
+            s.ring(x, y, r, colour=WOOD, width=4, dash='')
+        y = 262
+        if i == 1:
+            s.text(x, y + 6, t['empty'], '#666', italic=True)
+            continue
+        s.line(x - 62, y, x + 62, y, WOOD, 4)
+        s.dot(x - 62, y, WOOD, 6)
+        if i == 0:
+            s.add(f'<circle cx="{x + 62}" cy="{y}" r="6" fill="#fff" stroke="{WOOD}" stroke-width="2.5"/>')
+        else:
+            s.dot(x + 62, y, WOOD, 6)
+    s.line(20, 212, 680, 212, '#ddd', 1)
+    for v, word in ((0, '0'), (1, '30')):
+        s.text(30 + 124 * v, 292, word, '#666', size=14)
+    s.text(92, 316, t['steps'], '#666', size=14)
+    return s
+
+
+def nested(t, num):
+    s, k, cx, cy = Sheet(700, 400), 180, 250, 200
+    for r in CIRCLES:
+        s.add(f'<circle cx="{cx}" cy="{cy}" r="{float(r) * k:.1f}" fill="{BLUE}" fill-opacity=".09"/>')
+        s.ring(cx, cy, float(r) * k, colour=BLUE, width=1.8, dash='5 4')
+    s.dot(cx, cy, WOOD, 4)
+    for n, word in enumerate(t['radii']):
+        y = 60 + 55 * n
+        r, turn = float(CIRCLES[n]) * k, (38, 52, 28, -8)[n] * pi / 180
+        s.line(cx + r * cos(turn), cy - r * sin(turn), 478, y, GREY, 1.2)
+        s.text(488, y + 6, word, at='start', bold=True)
+    s.dot(cx - .3 * k, cy, ORANGE, 6)
+    s.line(cx - .3 * k, cy + 8, cx - 120, 352, ORANGE, 1.4)
+    s.text(cx - 126, 372, t['third'], ORANGE, size=15, bold=True)
+    s.line(cx, cy + 6, 478, 290, WOOD, 1.2)
+    s.text(488, 296, t['post'], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'], w=206)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (the_map, detour, glasses, two_papers, strip, four_sets, nested, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

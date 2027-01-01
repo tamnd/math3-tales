@@ -1,265 +1,191 @@
 ---
 title: Inside, Outside or On the Fence
+form: 2
+quote: "I stand behind the fence. Which side is behind, the other sheep and I have never settled."
+by: "A sheep, in a statement to nobody"
 ---
 
-::: riddle
-| I have no width, and yet I keep
-| the grass from grass, the sheep from sheep.
-| Stand on me, take the smallest stride:
-| you may be in, or be outside.
+The village charges the shepherd one penny a month for each animal inside his meadow, and of all his animals only the goat costs nothing. She owes this to the place where she likes to sit.
 
-*Chapter 2. A Fence in the Fog*
+The clerk of the village wanted the list of the animals by noon. The shepherd had written it the evening before: seventeen sheep and one goat, each of them with her place. In the night the goat ate the list. So Alice and Oliver, who had come up the mountain for a week, were given two pencils and asked to write a new one.
+
+There was a difficulty. A fog lay on the meadow, and it was so thick that you could see a sheep only after you had bumped into her. Nobody could see the fence at all. And how do you find out whether an animal is inside, when you cannot see what she is inside of?
+
+The shepherd was a calm man, and he had been asked this before, mostly by sheep. He took a rope from its nail.
+
+## A rope for each sheep
+
+The meadow is round. A post stands in the middle, and the fence runs round it at a distance of $100$ steps. Alice marked each place with two numbers: how many steps it lies to the east of the middle post, and how many to the north. West and south got a minus sign. The distance to the middle post came from Pythagoras, as in Chapter 1: for the sheep at $(-30,\ 40)$ it is $\sqrt{30^2+40^2}=50$ steps.
+
+The shepherd gave Oliver one end of the rope and made him stand beside this sheep. He himself took the other end, pulled the rope tight, and walked once round the two of them. He met no fence. So the whole round patch of grass that the rope had swept lay in the meadow, and the sheep could take a small step in any direction she liked and still be at home.
+
+"Then she is inside," said the shepherd, and Alice wrote her down.
+
+At the third sheep he took a rope of $10$ steps and walked into the fence. This proved nothing against the sheep. It only proved that the rope was too long. With a rope of $4$ steps he came round without any trouble.
+
+| Sheep | Her place | Steps to the middle post | Room up to the fence | A rope that works |
+|---|---|---:|---:|---:|
+| 1 | $(-30,\ 40)$ | 50 | 50 | 40 |
+| 2 | $(64,\ -48)$ | 80 | 20 | 15 |
+| 3 | $(-57,\ -76)$ | 95 | 5 | 4 |
+| 4 | $(79.2,\ 59.4)$ | 99 | 1 | 1/2 |
+
+![Figure 1. The map that the shepherd carried in his head. Each circle is a rope that works. The circle of sheep 4 is so small that it stands on the right once more, twenty times as large.](figs/01-en.svg)
+
+Oliver was cold, and he proposed to use the rope of half a step for all the others, since it was sure to be short enough. He was unlucky with the very next sheep. She had leaned towards the grass outside until she was $99.9$ steps from the middle post, and her room was one tenth of a step. No single rope is short enough for every place in the meadow. But each place has a rope of its own, and that is all the shepherd asks for.
+
+A **set** is any collection of places, and this meadow, without the line of its fence, is a set of a special kind. A set is **open** if round each of its places there is some circle whose whole disc lies in the set. The circle may be as small as you like, and each place may have a different one. The disc without its rim, with the middle $a$ and the radius $r$, is written $B(a,r)$ and called an **open ball**. In a flat meadow it is only a disc, but the same words work in space, where it is a real ball.
+
+At home, "open" is said of a door that is not shut. An open set has no door. It is open because nowhere in it do you stand at the very end.
+
+## Why there is always a rope
+
+Five sheep are not the whole meadow, and nobody can walk round endlessly many places before noon. We need a reason that covers them all.
+
+Take sheep 2. She is $80$ steps from the middle post, so she has $20$ steps to spare. Choose any place at less than $20$ steps from her. If you go from the post to the sheep and then on to this place, you walk less than $80+20=100$ steps. And the straight way from the post to the place is not longer than this detour, because no detour is ever shorter than the straight way. That was the **triangle inequality** of Chapter 1. So the place is less than $100$ steps from the post, and it lies in the meadow.
+
+![Figure 2. The way over the sheep is shorter than 100 steps, and the straight way is not longer than that.](figs/02-en.svg)
+
+Nothing here depends on the number $80$. If a place $a$ lies at the distance $\lVert a\rVert$ from the post, and this is less than $100$, then its room is $r=100-\lVert a\rVert$. Each place $x$ in the disc $B(a,r)$ satisfies
+
+$$\lVert x\rVert\le\lVert a\rVert+\lVert x-a\rVert<\lVert a\rVert+r=100$$
+
+So the round meadow without its fence is open. No sheep will ever turn up in it who has no rope.
+
+## The goat has no rope
+
+The goat was sitting on a fence post, at $(60,\ 80)$. Her distance to the middle post is $\sqrt{60^2+80^2}=100$ steps exactly. The shepherd tried a rope of $10$ steps, then one of $1$ step, and then a piece of string as long as a finger.
+
+| Rope | A place in the disc, nearer to the middle | Its distance | A place in the disc, farther out | Its distance |
+|---|---|---:|---|---:|
+| 10 | $(57,\ 76)$ | 95 | $(63,\ 84)$ | 105 |
+| 1 | $(59.7,\ 79.6)$ | 99.5 | $(60.3,\ 80.4)$ | 100.5 |
+| 1/10 | $(59.97,\ 79.96)$ | 99.95 | $(60.03,\ 80.04)$ | 100.05 |
+
+However short the rope, half of it towards the middle post leads into the meadow, and half of it the other way leads out. A place with this property is on the **edge** of the set: each disc round it, small or large, contains places of the set and places outside. The edge of a set $A$ is written $\partial A$. (In Chapter 4 the same bent d will mean something quite different.)
+
+![Figure 3. The post of the goat through three magnifying glasses. The picture is the same each time, because the fence looks straighter and never goes away.](figs/03-en.svg)
+
+Then a voice said "baa" at $(75,\ 100)$. This is $125$ steps from the middle post, so by the same detour argument there is a rope of $25$ steps that touches no grass of the meadow. That sheep belonged to somebody else.
+
+So each place in the world is of just one kind. It has a rope that stays in the meadow, or a rope that stays outside, or no rope that stays on one side. The village charges for the first kind only, and its rules have no word for the third.
+
+::: {.verse}
+**No Dinner for the Edge**
+
+| A sheep inside can take a step
+|     Whichever way she will.
+| A sheep outside can take one too
+|     And be outside there still.
+|
+| But draw a ring around the goat,
+|     The smallest ever drawn.
+| It holds a blade that's in the field
+|     And one that's on the lawn.
+|
+| "So which am I?" the goat inquires,
+|     "The outer or the inner?"
+| The shepherd says, "You're on the list
+|     Of those who get no dinner."
 :::
 
-::: sofar
-**The story so far.** In the middle of the best map of the mountains is a white patch, where the cranes breed and nobody goes in. Around it stand eight stones. Sevlumma, the professor, Alice, Oliver and Euclid the cat have found the first one, and it is in the rim book. Then the fog closed. On Saturday at four o'clock they stood in it with their hands on a humming wire, and Oliver asked on which side of the fence they were.
-:::
+## Who owns the line?
 
-The answer was: on both.
+Does the goat belong to the meadow? No rope can answer that. The grass directly under the fence belongs to the meadow or it does not, and this is a matter for the paper that was signed. On our maps a dashed line means "without its fence", and a full line means "with its fence". The edge is the same circle in both cases. Only the owner of the edge is different.
 
-They followed the fence with one hand on the wire. It went on for twenty-seven lengths, always a little downhill, and after an hour and a half it stopped. There was a last post, and after the last post there was nothing. Oliver walked around it. Now he was on the other side, and he had climbed over nothing.
+A set is **closed** if it contains its whole edge. One can say the same from the other side: a set is closed if everything outside it is open. For if the set owns its whole edge, a place outside is not on the edge, so it has a rope that stays outside, as the strange sheep has. And if every place outside has such a rope, no place outside can be on the edge.
 
-"So it never had any sides," he said, and he was a little offended. "It only looked like it."
+![Figure 4. The same edge twice. On the left it does not belong to the meadow, on the right it does. The sheep outside has a rope in both pictures.](figs/04-en.svg)
 
-"A fence with an end is a handrail," said Sevlumma.
+If the fence belongs to the meadow, the goat sits in the meadow and still pays nothing, since she is in the set and not inside it. She has no rope, so the meadow with its fence is not open. Now you might think that every set is either open or closed, like a door. Sets are more relaxed than doors.
 
-Behind the last post were the lower huts, 1,290 metres above the sea, with three roofs and a stove. There they slept. On Sunday the fog was so thick that the professor buttered his bread by ear. In the afternoon Barsev came out of the white with the mule Perhaps and two bales of hay, and Edmund came with him. He said that he had business here.
+| Set | Which part of its edge it owns | Open? | Closed? |
+|---|---|---|---|
+| The round meadow without its fence | none | yes | no |
+| The round meadow with its fence | all of it | no | yes |
+| An endless strip between two hedges that owns only the right one | one line of two | no | no |
+| A country without end | there is no edge | yes | yes |
+| A single post, seen as one place | all of it: the post is its own edge | no | yes |
 
-And on Monday at first light it hummed again.
+In numbers, the strip is the set of all places $(x,\ y)$ with $0<x\le10$. A sheep at $x=10$ is in it and has no rope. A sheep at $x=0$ is not in it, and she has no rope either.
 
-## The scarf
+![Figure 5. The strip is neither open nor closed. The two sheep on its hedges have no rope.](figs/05-en.svg)
 
-This time it hummed low and evenly. It came from the back of the huts, and it did not stop, because above the fog a warm wind was blowing. There stood a second fence. Oliver tied his scarf to the first post, laid his hand on the wire and walked. Alice walked behind him and counted.
+The set with no places at all, written $\varnothing$, has no edge either, so it is open and closed as well. The clerk calls it the most honest of his customers.
 
-They walked for half an hour. The wire went on, always a little to the left. There was grass under their boots, green grass, in March. Water came up warm from below here, Barsev had said, and so the snow never stayed. A last post did not come. After one thousand eight hundred and eighty-five metres Oliver ran with his face into something wet and woollen.
+## The largest inside, the smallest cover
 
-It was his scarf.
+Each set, however untidy, comes with two tidy ones. Leave out all places that are on the edge, and what remains is the **interior** $\operatorname{int}A$: all places that have a rope in $A$. Or add the whole edge, and you have the **closure** $\overline A$.
 
-"This one hasn't got an end," he said.
+The interior is the largest open set that lies in $A$, because each place of an open set in $A$ has a rope in that set, and so a rope in $A$. For the same reason, applied to the outside, the closure is the smallest closed set that contains $A$. A set is open if it is its own interior, and closed if it is its own closure.
 
-"Then it's got an inside," said Alice.
+![Figure 6. A meadow that owns only the southern half of its fence, with its interior, its closure and its edge. Below, the same for a path that is as thin as a line.](figs/06-en.svg)
 
-They both looked into the fog on the one side of the wire. Then they looked into the fog on the other side. It was the same fog.
+Oliver was fond of the path in the lower row. It is as thin as a line, and its eastern end is missing. Its interior is empty, because each disc round a place on it has places beside the path. A penny for each animal inside would never bring in a penny here, although a whole flock could stand on it in single file.
 
-"It always bent to the left," Alice said slowly. "So the inside is left. So we're out."
+## Many meadows
 
-Euclid had not gone with them. He was sitting on the post above the scarf, exactly on top. His tail hung down into the one side, and with his face he looked into the other one.
+The shepherd dreams of having more meadows. If he puts together two open meadows, or endlessly many, the result is open again: each place lies in at least one of them, and there it has a rope.
 
-"And you?" asked Oliver. "In or out?"
+With the part that two meadows have in common, one must be a little careful. If a place has the rope $3$ in one meadow and the rope $1$ in the other, the shorter rope is good for both. This works for two meadows and for two hundred, because among finitely many ropes there is a shortest one. Among endlessly many there may be none. Take the open discs round the middle post with the radii $1$, $\frac12$, $\frac13$, $\frac14$ and so on. A place that is $0.3$ steps from the post is lost at the fourth disc, because $\frac14<0.3$, and every other place is lost at some disc too. Only the post itself lies in all of them, and a single post is not open.
 
-He had been asked this at every door of his life, and he had never answered.
+![Figure 7. All these discs are open, and together they have only one place in common.](figs/07-en.svg)
 
-"STAND!" shouted somebody.
+For closed sets it is the other way round, because their outsides are open. What closed sets have in common is always closed. Finitely many of them together are closed. Endlessly many together need not be: the discs with their rims and with the radii $0$, $\frac12$, $\frac23$, $\frac34$ and so on fill the open disc of radius $1$, and not one of them reaches its rim.
 
-They stood.
+And if the shepherd's rope swept squares instead of circles? Each circle has a smaller square in it, and each square has a smaller circle in it. So a place that has a square has a circle too, and the other way round. Every answer in this tale stays the same.
 
-"You there! How many legs?"
+## The road so far
 
-"Four," Oliver called into the fog. "And a cat."
+![Figure 8. Five questions of the morning and what became of them.](figs/08-en.svg)
 
-"Mine have four *each*," said the voice, and it was disappointed.
+At noon the new list was ready: seventeen sheep inside, one goat on the edge, and one stranger outside. Not once had anybody seen the fence and the middle post at the same time. Each answer came from one place and a rope, and it was found by somebody who could see no farther than his own boots.
 
-Out of the fog came a woman with a long staff, in a coat that must have been several sheep. She was the herder of the lower huts. She spoke to people short and loud, as others speak to sheep. One step before the wire she stopped, on the inside.
-
-"Forty!" she said. "Forty in there. And a goat. Since Saturday not one seen!" Then she bent down to a sheep's footprint in the grass, and her voice was quite different. "Should you come by here again, my dear," she said, "would you be so kind as to tell the others that I asked for them?"
-
-She stood up. "Hear that?" She pointed at the wire. "Warm wind. Blows all day. Then the mountain lets go of its water, and in the evening it comes out up there. By dark each one's in the fold. *Each one.* Thirty-nine is not a number!"
-
-"Then we'll help you," said Alice.
-
-"I know how," said Oliver. "Sheep always stand at the fence. So we go around once more and collect everything that's leaning on the wire."
-
-![Figure 1. Monday at first light. The herder is in, the children are out, and Euclid does not say.](figs/1-wire.svg)
-
-## Three is not less than three
-
-They did not get far. After ten steps somebody was coming towards them along the wire. It was Edmund, and he had a sack. Everywhere on the wire hung small tufts of wool, which the wind had put there, and he was picking them off like cherries.
-
-"Mine!" shouted the herder.
-
-"Good morning," said Edmund. "The wool hangs on the wire, and the wire is mine. We've got a lease, madam." He had it with him. He always had it with him.
-
-*The meadow is every place that is less than three lengths from the post. The fence is not included. Edmund & Sons, Summit Branch.*
-
-In the middle of the meadow stood a post, he said. When his grandfather built the fence, he tied a rope of three lengths to the post and walked around with the other end. Where the end came, he put the wire.
-
-"So the wire is exactly three lengths from the post," said Alice.
-
-"And three isn't less than three," said Oliver. He did not say it gladly.
-
-"The young man can read," said Edmund, and a tuft went into the sack.
-
-The herder chewed on that for a while. "Good," she said. "Then where does my meadow stop? There I want a peg. At my last blade of grass! What grows up to the peg is mine, and what hangs on it too."
-
-"Go ahead," said Edmund kindly. "Pegs are four a piece."
-
-## The last blade
-
-Alice took the peg. She liked a thing to be exact. She climbed through under the wire, knelt down and held the peg a hand's width in front of it.
-
-"The blade behind it is mine too," said the herder.
-
-Half a hand's width, then.
-
-"That one also."
-
-A finger's width. Half a finger's width. Alice was lying on her stomach now. She had found a blade that stood so near to the wire that it was humming too.
-
-"This one!"
-
-"Does it touch?" asked the herder.
-
-"No. There's a hair between them."
-
-"Then half a hair is mine," said the herder. "I don't give half hairs away."
-
-Somewhere the meadow must stop. Where would you put the peg?
-
-![Figure 2. The peg of Alice through three magnifying glasses. Between it and the wire there is always room for one more blade.](figs/1-peg.svg)
-
-Oliver had squatted down beside her. He looked at the blade, then at the wire, then at the blade.
-
-"There isn't a last one," he said. "Whichever you take, there's a place halfway from there to the wire. And that's still less than three. Then you take that one, and there's a halfway again. You can lie here until midsummer."
-
-"But it *does* stop!" said Alice into the grass. "It doesn't go on behind the wire!"
-
-"It stops," said Oliver. "But it doesn't stop with anything of its own." He listened to that sentence. It was odd, and it was right. "It stops at something that isn't in it."
-
-"Say that once more," said the professor. He had come along the wire with a mug of tea in each hand, and now he did not know with what to write.
-
-But Oliver had already turned the thing around. That was how he did it with drawers too, when they stuck. "We mustn't look at the edge at all," he said. "We must look at the sheep. If one stands in the meadow, how much room does she have?"
-
-They made a list on the back of the lease.
-
-| Distance from the post | Room on all sides |
-|---|---|
-| 2 lengths | 100 metres |
-| 2.9 lengths | 10 metres |
-| 2.99 lengths | 1 metre |
-| 2.999 lengths | 10 centimetres |
-| 3 lengths, on the wire | none |
-
-"The room gets smaller and smaller," said Oliver. "But as long as she's *in*, there is some. She can always take one more step, in each direction. It only has to be small enough. There's no place in the whole meadow where you can't."
-
-"And out here?" asked Alice. She had crept back under the wire and was picking grass out of her hair. She answered it herself. "Out here it's the same. If I'm out, I'm out by a bit, and then I've got room too."
-
-They both looked up at the cat.
-
-Alice took the string out of her pocket and held a circle around the post on which he sat. A piece of the circle lay in the meadow, and a piece lay out here. She made it smaller. A piece in, a piece out. She made it as small as a ring for a finger.
-
-"He can have it as small as he likes," she said. "He's never only in, and he's never only out."
-
-"One calls that the *edge*," said the professor. "Though I think he calls it his place."
-
-![Figure 3. Three circles. Whoever is in has room, whoever is out has room too, and on the edge even the smallest circle has two sides.](figs/1-circles.svg)
-
-"And if the wire belonged to the meadow?" asked Alice. "*At most* three, and not *less than* three?"
-
-"Then there'd be a last blade," said Oliver. "In every direction one. The whole edge would be in it. And whoever stands there has no step to the outside any more."
-
-"That lease costs extra," said Edmund.
-
-## Nobody at the wire
-
-They thought about it while the tea got cold. Then Alice put down her mug.
-
-"Oliver," she said. "Your plan's wrong."
-
-"Which one?"
-
-"Go around and collect the sheep that are leaning on the wire. None of them is leaning. *At the wire* is no place of the meadow. If a sheep stands in the meadow, there's room between her and the wire."
-
-"They wouldn't dare," said the herder. "I read them the lease every autumn."
-
-So one could walk around the meadow all day long with a hand on the wire and not touch a single sheep. Oliver looked at his hand. It was wet and cold, and it had already walked 1,885 metres for nothing.
-
-"All forty are somewhere in there," he said, "with room around them." He looked into the fog. In there was a circle six lengths wide, and one could see as far as one's boots.
-
-"And how do you find something in there?" asked Alice.
-
-The herder put a finger as thick as a carrot to her lips. They all stopped breathing for a moment, and even Edmund let his sack hang.
-
-The wire hummed. And then, far away and as thin as a pin, there was a bell.
-
-::: {.play #how-much-room}
-![](figs/play-still.svg)
-
-**How much room is there?** Edmund names a place, and you choose the longest rope with which one can walk around it and stay in the meadow. There are five jobs, and once no rope helps. On paper, draw a circle and a dot in it. Draw the largest circle around the dot that stays inside. Then put the dot nearer to the edge, and do it again.
-:::
+In the evening the goat left her post and went for a walk. From somewhere in the fog came the sound of her bell, and after a while it came again, a little nearer. How can you say that something is coming to a certain place, if you never see it arrive? That is the next tale.
 
 ## The mathematical secret
 
-All places that are less than $r$ away from a place $a$ are a **ball** around $a$, written $B(a,r)$. In the plane it is a disc without its rim. The meadow in the lease is the ball $B(\text{post},3)$.
+> **Open ball:** $B(a,r)=\{x:\lVert x-a\rVert<r\}$ with $r>0$.
+>
+> **Open set:** $U$ is open if for each $a\in U$ there is an $r>0$ with $B(a,r)\subseteq U$.
+>
+> **Closed set:** $A$ is closed if its outside $\mathbb R^n\setminus A$ is open.
+>
+> **Edge:** $a\in\partial A$ if each ball $B(a,r)$ contains places of $A$ and places outside $A$.
+>
+> **Interior and closure:** $\operatorname{int}A=A\setminus\partial A$ and $\overline A=A\cup\partial A$. So $A$ is open exactly when $A=\operatorname{int}A$, and closed exactly when $A=\overline A$.
+>
+> **Putting together:** any union of open sets is open, and so is the common part of finitely many. Any common part of closed sets is closed, and so is the union of finitely many.
 
-A set is **open** if around each of its places there is a ball that lies completely in the set. How large the ball is may depend on the place. The meadow is open, and Oliver has the proof on the back of the lease. If a place has the distance $d<3$ from the post, take the ball with the radius $3-d$. Whatever is in it is less than $d+(3-d)=3$ away from the post, because the detour over the place is never shorter than the straight way.
+How to read the signs: $\mathbb R^n$ is the set of all places with $n$ numbers, so the meadow lies in $\mathbb R^2$. The sign $\lVert x-a\rVert$ is the distance from $a$ to $x$. The braces $\{x:\dots\}$ mean "all $x$ for which this is true". The sign $\in$ says "is in", $\subseteq$ says "lies completely in", $\cup$ puts two sets together, and $\setminus$ takes the second set away from the first.
 
-A set is **closed** if everything outside it is an open set. The meadow *with* its wire is closed, because whoever is really out has room. The **boundary** of a set contains the places at which no ball is small enough: each one meets the set and also meets what is not in it. So the wire is the boundary of both meadows, the one with it and the one without it.
+## Alice's notebook
 
-$$\text{open: no place of the boundary is in it}\qquad\text{closed: all of them are}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Open set | Each sheep has a rope of her own | One can take a small step in every direction |
+| Edge | The goat on her post | Find the places that no rope can settle |
+| Closed set | The full line on the map | Know that the edge belongs to it |
+| Interior, closure | Edge taken away, edge added | Make a tidy set from an untidy one |
+| Triangle inequality | The way over sheep 2 | Prove it for all places at once |
+| Discs 1, 1/2, 1/3 and so on | Only the post is left | Remember that endlessly many ropes may have no shortest one |
 
-These are not opposites. A meadow to which only a piece of its wire belongs is neither open nor closed. And the whole plane is both at once, because it has no boundary.
+## Think about it
 
-## Try it at home: the highest bid
+1. The shepherd takes the middle post out of the open disc of radius $1$. Is the rest still open? Which rope has the place $(0.3,\ 0.4)$?
+2. Take all places with two whole numbers, which are the corners on squared paper without end. Is this set open or closed?
+3. Between any two different numbers there is a fraction, and there is also a number that is not a fraction. What is the edge of the set of all places $(x,\ y)$ for which $x$ and $y$ are both fractions?
 
-Two people play. Take turns to name a number that is less than 3, and each number must be larger than the one before. With 2.9 and 2.95 and 2.951 it goes on until somebody has to go to bed. Nobody can win.
-
-Now change one thing. A number may also be 3. Whoever begins says "three", and the game is over. It is the same edge, only this time it belongs to it.
-
-## Puzzles
-
-1. A sheep stands two lengths east and 2.1 lengths north of the post. Is she in the meadow, and how much room does she have?
-2. For his own vegetables Edmund has fenced a strip. It contains the places whose east number is more than 0 and at most 1. Is it open, closed, or what?
-3. Edmund sells meadows around the post, each of them open: one of less than 2 lengths, one of less than $1\tfrac12$, one of less than $1\tfrac13$, and so on, with $1+\tfrac1k$ for each $k$. The herder wants only what lies in *all* of them. What does she get?
-
-::: answers
-**1.** The distance is $\sqrt{4+4.41}=\sqrt{8.41}=2.9$. She is in, with 10 metres of room. **2.** Neither. The edge at 1 belongs to it, and there a place has no room. The edge at 0 is missing. **3.** All places that are *at most* 1 from the post. A place with the distance 1.01 is thrown out by $k=100$ at the latest, and a place with the distance 1 by nobody. So endlessly many open meadows can have a closed piece in common. With finitely many this cannot happen.
+::: {.answers}
+**Answers.** 1. Yes. The place is $0.5$ steps from the middle and $0.5$ steps from the rim, so each rope up to $0.5$ avoids both. In general the rope is the smaller of the two distances. 2. Closed and not open. No disc round a corner consists of corners only. And round each other place there is a disc that stops before the nearest corner. 3. The whole plane. Each disc, wherever it lies, contains places of the set and places outside. The interior is empty, and the closure is everything.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real wire is as thick as a match, and real grass is made of cells. So there *is* a last blade, and a judge would find it. The meadow of the lease is made of places without a size, and between two of them there is always another one. Mountains are not like that. The numbers are.
+**A closed set and an open ball.** Georg Cantor used the words "ensemble fermé", closed set, in a paper in French that is dated 4 March 1884. The word for the other kind came later. In 1899 René Baire distinguished a "sphère fermée" from a "sphère ouverte", a closed ball and an open one, and he called a region of space open if a ball round each of its points stays in it. Dave L. Renfro believes that this is the first appearance of the term.
 
-That a fence which meets itself has an inside sounds like nothing. For a round fence one sees it from the post. For a fence that is bent in any mad way it is a theorem, and its proof is long. You will meet it in topology.
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", entries on closed sets and open sets, MacTutor.*
 
-## On the landing
+**On the line is in.** In football the question of the goat was settled on paper too. The first law of the game says of the lines on the field: "These lines belong to the areas of which they are boundaries." A foul on the line of the penalty area therefore counts as a foul in the penalty area. In the words of this tale, the penalty area is a closed set.
 
-Edmund kept the wool. The herder looked after him until the fog had eaten him and his sack. "*Less than*," she said to the footprint in the grass. "Two words. For that he's got half a pillow." Then she took her coil of rope from her shoulder and walked in, and they walked behind her.
-
-Alice made the verse on the way, in time with her steps. She had stuck the peg into her belt. She had paid four for it.
-
-::: verse
-| Go up to the wire as near as you dare,
-| a blade stands nearer still.
-| There is no last one anywhere,
-| so lie there as long as you will.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · A ball without its skin**
-
-In 1899 the French mathematician René Baire needed two kinds of ball for his work on functions. He called one of them *fermée*, "closed", and the other one *ouverte*, "open". The difference, he wrote, is this: around any given point of the open one there is a ball with a positive radius, and all points of it belong to the open one too. Then he gave the name *domaine ouvert* to each set with this property, in any number of dimensions. Dave Renfro, who found this page, believes that these are the first open sets in print. Before that, people only spoke of the inside of a set.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (O)", MacTutor.*
-:::
-
-::: card
-**At work today · Whose is the line?**
-
-In football the white lines belong to the areas that they mark. So a foul on the line of the penalty area is a foul inside it, and there is a penalty kick. In basketball it is the other way round. The rules of the world federation say that the boundary line is not part of the court. A player with the ball who puts one foot on it is out. The football field is closed, and the basketball court is open. In both games somebody has to say so in the rules, because nobody can see it from the line.
-
-*Source: IFAB, Laws of the Game, Law 1; FIBA, Official Basketball Rules 2024, Articles 2 and 23.*
-:::
-
-::: links
-**Next tale:** 2.2, *A Bell That Comes Nearer*. Something is ringing in the fog. Is it coming here?
-
-**Look back:** N1 1.3, *The First Mark Not Too Small*. For the blades of Alice the wire is such a mark. It is the first one that is not too small, and no blade reaches it.
-
-**A postcard from the station N6** (Measure): *"Dear Alice, we have weighed your fence. The line itself weighs nothing. The meadow with it and the meadow without it have the same size, down to the last square millimetre. So here nobody quarrels about an edge. We have found other things to quarrel about. Edmund & Sons, Branch for Dust and Edges."*
-
-**In the Math3 Handbook:** N2, section 2.1, definitions `def:open-ball`, `def:open-set`, `def:closed-set` and `def:boundary`, propositions `prop:top-balls-open` and `prop:top-unions-intersections`.
-:::
+*Source: The International Football Association Board, "Laws of the Game", Law 1.*
