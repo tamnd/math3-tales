@@ -15,35 +15,41 @@ Trong hộp có mười quả lê. Còn ba quả xếp không vừa, đành đ�
 
 Bác Carla từ dưới đò đi lên. Trên đò có bốn người khách chưa ăn sáng. Một người đã bắt đầu nhìn mái chèo rồi nuốt nước bọt.
 
-"Cho bác bốn quả lê nhé," bác Carla nói. Rồi bác bày ra bốn cái đĩa.
+"Mười ba quả lê cơ à!" bác Carla reo. "Cho bác bốn quả nhé." Rồi bác bày ra bốn cái đĩa.
 
 ![Lê ở ngoài hộp có đủ không?](figs/02-vi.svg)
 
 Oliver nhìn ba quả lê. Cậu nhìn bốn cái đĩa. Cậu nhìn cái nơ.
 
-"Không được mở hộp!" cậu kêu lên. "Bốn bớt ba còn một. Vậy ngoài này để lại một quả, trong hộp vẫn mười quả. Còn mười một quả."
+Cậu ôm lấy cái nơ. "Không được mở hộp!" cậu kêu lên. "Bốn bớt ba còn một. Vậy ngoài này để lại một quả." Cậu vỗ vỗ nắp hộp. "Trong này vẫn mười quả. Còn mười một quả."
 
 Cậu giấu một quả ra sau lưng. Mấy quả kia thì đưa bác Carla.
 
 ![Bác Carla đã có đủ lê chưa?](figs/03-vi.svg)
 
-Chẳng ai ăn cả. Khách của bác Carla đã ăn là cùng cắn một lúc, không thì thôi. Hai quả lê lại về đứng cạnh hộp.
+Hai đĩa có lê, hai đĩa không. Bác Carla xin bốn quả mà mới được hai.
+
+Chẳng ai ăn cả. Khách của bác Carla có lệ: ai cũng có phần thì mới cùng cắn. Hai quả lê lại về đứng cạnh hộp.
 
 Thế là lại có ba quả lê, và bốn cái đĩa không. Lấy đâu ra bốn quả bây giờ?
 
+Oliver nhìn cái nơ. Cái nơ nhìn Oliver.
+
 Alice cầm một đầu ruy băng, kéo nhẹ.
 
-Soạt! Cái nơ thắt cả buổi sáng, tuột ra chỉ trong nháy mắt.
+Soạt! Cái nơ thắt mất cả buổi sáng, nháy mắt đã tuột.
 
 *Mở hộp mười ra!*
 
 ![Em sẽ lấy bốn quả nào trong hộp?](figs/04-vi.svg)
 
-Cả bốn quả, Alice đều lấy ở trong hộp. Ba quả bên ngoài, cô bé không đụng tới. Mỗi đĩa một quả.
+Alice lấy cả bốn quả ở trong hộp. Như thế chỉ phải nhìn một chỗ, còn ba quả bên ngoài cứ đứng yên. Mỗi đĩa một quả.
 
 ![Trong hộp còn mấy quả? Thêm ba quả bên ngoài nữa là mấy?](figs/05-vi.svg)
 
 Rộp! Bốn người khách cùng cắn một lúc.
+
+![Bây giờ ai cũng có lê chưa?](figs/06-vi.svg)
 
 Hộp mở rồi, ai cũng nhìn được vào trong. Oliver cũng ghé mắt nhìn. *Mở hộp mười ra*, lấy bốn quả, trong hộp còn sáu. Bên ngoài vẫn ba quả như lúc nãy. Sáu với ba là chín. Chín quả lê, mà quả nào cũng chín rồi.
 
@@ -54,15 +60,15 @@ Hộp mở rồi, ai cũng nhìn được vào trong. Oliver cũng ghé mắt nh
 
 | Bên ngoài chỉ có ba thôi,
 | Mở ra mới thấy mười ngồi bên trong.
-| Bác bưng bốn quả thong dong,
+| Bốn người cùng cắn, giòn không?
 | Sáu thêm ba nữa, đếm xong: chín rồi!
 :::
 
-Lê thì đủ cả. Chỉ thiếu dải ruy băng.
+Mười ba quả bớt bốn, còn chín. Chỉ có dải ruy băng là biến mất.
 
-Oliver tìm dưới đáy hộp. Cậu tìm sau mấy cái đĩa.
+Oliver nhấc cả hộp lên tìm. Cậu tìm sau mấy cái đĩa.
 
-![Cái nơ này để tặng ai?](figs/06-vi.svg)
+![Em đếm xem còn mấy quả lê. Mà cái nơ này để tặng ai?](figs/07-vi.svg)
 
 Cả làng vẫn không có cái nơ nào oách bằng. Chỉ có điều bây giờ nơ biết leo lên mái nhà.
 
@@ -70,7 +76,7 @@ Cả làng vẫn không có cái nơ nào oách bằng. Chỉ có điều bây g
 
 Lấy mười ba khối đồ chơi, hoặc mười ba cái thìa. Xếp mười cái vào hộp, ba cái để bên ngoài. Đậy nắp lại, lấy khăn quàng buộc quanh hộp.
 
-![Muốn cho đi bốn khối thì làm thế nào?](figs/07-vi.svg)
+![Có bạn xin bốn khối. Em lấy ở đâu?](figs/08-vi.svg)
 
 1. Có người xin bốn cái. Em đoán trước xem sẽ còn lại mấy cái.
 2. Mở hộp ra. Lấy cả bốn cái ở trong hộp, để yên ba cái bên ngoài.
@@ -80,7 +86,7 @@ Em xếp lại mười cái vào hộp, ba cái bên ngoài. Lần này có ngư
 
 ## Bí mật toán học
 
-> Khi những cái lẻ bên ngoài không đủ, hãy mở mười ra. Lấy bớt ở mười, rồi gộp những gì còn lại.
+> Khi những cái lẻ bên ngoài không đủ, hãy mở hộp mười ra. Lấy ở trong hộp, rồi gộp những gì còn lại.
 
 13 − 4 = 9, vì 10 − 4 = 6 và 6 + 3 = 9. Cách này gọi là **tách 10 để trừ**.
 
@@ -92,13 +98,15 @@ Em xếp lại mười cái vào hộp, ba cái bên ngoài. Lần này có ngư
 
 ::: {.answers}
 **Trả lời.** 1. Bảy quả: trong hộp còn năm, bên ngoài có hai. 2. Không. Lê bên ngoài đủ rồi. Còn lại mười quả với một quả, là mười một quả. Cái nơ của Oliver vẫn nguyên. 3. Không. Hộp có mười chỗ mà chỉ có chín quả, nên trống một chỗ. Với lại mèo cũng chẳng chịu trả ruy băng đâu.
+
+Với mười ba khối của em: cho bốn khối thì còn chín, cho năm khối thì còn tám, cho sáu khối thì còn bảy.
 :::
 
 ## Dành cho người lớn
 
 **Ý chính.** Mười là một hộp, mà cũng là mười quả lê. Khi những quả lẻ không đủ, bé được phép mở hộp. Sau này bé lại làm đúng như thế với 43 − 8, và khi đặt tính trừ có nhớ.
 
-**Khi bé nhầm.** Nhiều bé đổi ngược hai số, lấy 4 − 3 vì phép ấy làm được, nên ra 11. Hãy bày đồ vật ra rồi hỏi: "Bác Carla xin bốn quả. Bác có đủ bốn chưa?" Cũng có bé đưa hết ba quả bên ngoài trước, rồi lấy thêm một quả trong hộp. Làm thế cũng đúng, và vẫn còn 9.
+**Khi bé nhầm.** Có thể bé đổi ngược hai số, lấy 4 − 3 vì phép ấy làm được, nên ra 11. Hãy bày đồ vật ra rồi hỏi: "Bác Carla xin bốn quả. Bác có đủ bốn chưa?" Cũng có bé đưa hết ba quả bên ngoài trước, rồi lấy thêm một quả trong hộp. Làm thế cũng đúng, và vẫn còn 9. Trong truyện, cả bốn quả đều lấy ở hộp vì như thế chỉ phải nhìn một chỗ.
 
 **Ngày mai.** Khi nhà có một gói mười cái còn nguyên, ví dụ khăn giấy, và vài cái lẻ để bên cạnh, hãy hỏi bé trước khi lấy: "Mấy cái lẻ có đủ không? Hay phải bóc gói mới?"
 

@@ -15,21 +15,25 @@ Ten pears are inside. Three more did not fit in, and so they stand beside it.
 
 Then Carla comes up from the ferry. Four of her passengers have had no breakfast, and one of them has begun to look at the oar.
 
-"Four pears, please," says Carla. She puts down a plate for each of them.
+"Thirteen pears!" says Carla. "I would like four of them, please." She puts down a plate for each of them.
 
 ![Are there enough pears beside the box?](figs/02-en.svg)
 
 Oliver looks at the three pears. He looks at the four plates. He looks at his bow.
 
-"The box stays shut!" he says. "Four take away three is one. So one pear stays outside, and the ten stay in the box. Eleven are left."
+He lays his arm over the bow. "The box stays shut!" he says. "Four take away three is one. So one pear stays outside." He pats the lid. "And ten stay in here. Eleven are left."
 
 He hides one pear behind his back. Carla may have the others.
 
 ![Did Carla get what she asked for?](figs/03-en.svg)
 
+Two plates have a pear, and two have none. Carla asked for four, and she got two.
+
 Nobody eats. On Carla's ferry all of them bite at the same time, or nobody bites. So the two pears go back beside the box.
 
 Now there are three pears again, and four empty plates. Where can four pears come from?
+
+Oliver looks at the bow. The bow looks at Oliver.
 
 Alice takes one end of the ribbon and pulls.
 
@@ -39,11 +43,13 @@ The bow took a whole morning. It is gone in one second.
 
 ![Which four would you take out of the box?](figs/04-en.svg)
 
-Alice takes all four out of the box. She does not touch the three outside. She puts one pear on each plate.
+Alice takes all four out of the box. So she has to look in only one place, and the three outside can stay as they are. She puts one pear on each plate.
 
 ![How many are still in the box? And with the three beside it?](figs/05-en.svg)
 
 "Crunch," say four passengers, all at the same time.
+
+![Does everybody have a pear now?](figs/06-en.svg)
 
 Oliver cannot hide anything now. Everybody can look into the box, and he looks too. *Open the ten*, and there are six left in it. Three stand outside, as before. Six and three are nine.
 
@@ -54,15 +60,15 @@ Oliver cannot hide anything now. Everybody can look into the box, and he looks t
 
 | Carla wants four, and we only see three.
 | Pull at the ribbon and set the ten free.
-| Four go to Carla, and six stay behind.
-| Three stand beside them: that's nine that you find.
+| Four for the passengers: crunch, that was fine!
+| Six in the box and three more: that is nine.
 :::
 
-Thirteen pears, and four are eaten. Nine are left, and all of them are there.
+Thirteen pears, and four are eaten. Nine are left.
 
-Only the ribbon is not there. Oliver looks under the box. He looks behind the plates.
+Only the ribbon is gone. Oliver looks under the box. He looks behind the plates.
 
-![Who was the bow for?](figs/06-en.svg)
+![Count the pears that are left. And who was the bow for?](figs/07-en.svg)
 
 It is still the finest bow in the village. But now it walks about, and it does not come when you call.
 
@@ -70,7 +76,7 @@ It is still the finest bow in the village. But now it walks about, and it does n
 
 Take thirteen toy bricks or thirteen spoons. Put ten of them in a box, and the other three beside it. Shut the box and tie a scarf round it.
 
-![How can you give away four bricks?](figs/07-en.svg)
+![How can you give away four bricks?](figs/08-en.svg)
 
 1. Somebody wants four. Say first how many will be left.
 2. Open the box. Take all four out of it, and leave the three where they are.
@@ -92,13 +98,15 @@ Shut ten in the box again, with three beside it. Now somebody wants five, and th
 
 ::: {.answers}
 **Answers.** 1. Seven. Five stay in the box, and two are beside it. 2. No. There are enough beside the box. Ten and one are left, and that is eleven. Oliver may keep his bow. 3. No. Ten fit in, and there are only nine. One place stays empty, and the cat will not give back the ribbon.
+
+With your thirteen bricks: four go, and nine are left. Five go, and eight are left. Six go, and seven are left.
 :::
 
 ## For the grown-up
 
 **The idea.** Ten is one box, and it is also ten pears. Your child may open the box whenever there are not enough single ones. Later the same step is used for 43 − 8, and on paper when a ten is borrowed.
 
-**If it goes wrong.** Many children turn the numbers round and work out 4 − 3, because that is possible. This gives 11. Lay out the things and ask: "Carla wanted four. Does she have four?" Some children first give away the three and then take one from the box. That is right too, and 9 comes out again.
+**If it goes wrong.** Your child may turn the numbers round and work out 4 − 3, because that is possible. This gives 11. Lay out the things and ask: "Carla wanted four. Does she have four?" Or your child first gives away the three, and then takes one from the box. That is right too, and 9 comes out again. In the tale everything comes out of the box, because then there is only one place to look.
 
 **Tomorrow.** When you open a new packet with ten in it, for example paper handkerchiefs, and a few single ones lie beside it, ask before you take some: "Are the single ones enough? Or must we open the packet?"
 
