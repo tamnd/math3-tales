@@ -86,7 +86,7 @@ Hãy dừng ở hàng cuối, rồi nhìn lên hàng ngay trên nó. $15+15+1=31
 
 Đây là dự đoán thứ hai, và dự đoán thứ nhất lúc đầu trông cũng ổn y như vậy. Lần này hai bạn hỏi ngay: vì sao?
 
-Hãy lấy tấm bảng chưa có dây. Nó là một mảnh. Giờ ta căng từng sợi một. Sợi dây mới chạy từ cọc này sang cọc kia, dọc đường cắt vài sợi cũ, chẳng hạn ba sợi. Ba giao điểm chia sợi dây mới thành bốn đoạn. Mỗi đoạn chạy xuyên qua một mảnh và tách mảnh ấy làm hai. Vậy có thêm bốn mảnh: một mảnh là nhờ bản thân sợi dây, ba mảnh kia nhờ ba giao điểm trên dây.
+Tấm bảng lúc chưa có dây là một mảnh. Giờ ta căng từng sợi một. Sợi dây mới chạy từ cọc này sang cọc kia, dọc đường cắt vài sợi cũ, chẳng hạn ba sợi. Ba giao điểm chia sợi dây mới thành bốn đoạn. Mỗi đoạn chạy xuyên qua một mảnh và tách mảnh ấy làm hai. Vậy có thêm bốn mảnh: một mảnh là nhờ bản thân sợi dây, ba mảnh kia nhờ ba giao điểm trên dây.
 
 ![Hình 5. Sợi dây mới cắt ba sợi cũ. Dây chạy qua bốn mảnh, và mỗi mảnh bị tách làm hai.](figs/05-vi.svg)
 
@@ -135,7 +135,7 @@ Cái bảng không làm được gì thì ta cũng đã thấy. Từ bảng ta c
 
 ![Hình 7. Từ một con số quá lớn đến một lý do.](figs/07-vi.svg)
 
-Bên kia phố có tiếng chuông. Mười đứa trẻ đang chạy quanh một vòng ghế đẩu. Một cậu bé cầm que kem kể với bất cứ ai chịu nghe rằng cuối cùng chỉ một đứa được ngồi lại, và có thể biết trước là đứa nào. Cậu có một cái bảng, và quy luật trong bảng chưa sai lần nào. Nhưng nếu một quy luật cứ đúng mãi, thì làm sao biết được rằng nó luôn luôn đúng?
+Bên kia phố có tiếng chuông. Mười đứa trẻ đang chạy quanh một vòng ghế đẩu. Một cậu bé cầm que kem kể với bất cứ ai chịu nghe rằng cuối cùng chỉ một đứa được ngồi lại, và có thể biết trước là đứa nào. Cậu có một cái bảng, và quy luật trong bảng chưa sai lần nào. Nhưng nếu một quy luật cứ đúng mãi, thì làm sao biết được rằng sẽ luôn luôn đúng?
 
 ## Bí mật toán học
 
