@@ -21,7 +21,7 @@ $$z=x^3-3xy^2,$$
 
 and $z$ is the height in centimetres. Less than 0 means: in a valley, below the middle. At $(2,1)$ we get $8-6=2$ centimetres.
 
-![Figure 2. The old model, from the side and as a map with contour lines. The number at a line is its height. The point (2, 1) lies on the line 2.](figs/02-en.svg)
+![Figure 2. The old model, from the side and as a map with contour lines. Seen from the west, the north is on the left. The number at a line is its height. The point (2, 1) lies on the line 2.](figs/02-en.svg)
 
 Oliver followed the straight line from the middle through $(2,1)$. Such a line, which begins in the middle and never ends, is a ray. He took the place half as far, twice as far and three times as far.
 
@@ -32,7 +32,7 @@ Oliver followed the straight line from the middle through $(2,1)$. Such a line, 
 | 2 | $(4,\,2)$ | 16 | 8 |
 | 3 | $(6,\,3)$ | 54 | 27 |
 
-These are $2\cdot2\cdot2=8$ and $3\cdot3\cdot3=27$, and one can see why. In $x^3$ three lengths are multiplied, and in $3xy^2$ also three, one $x$ and two times $y$. If each length becomes $t$ times as long, each of the two pieces becomes $t\cdot t\cdot t$ times as large, and so does their difference. That holds on each ray, and the rule can also be used beyond the edge of the board. On the old board the highest place was at $(3,0)$, 27 centimetres above the middle. On the new one it is at $(6,0)$, and $6\cdot6\cdot6=216$ centimetres are more than two metres. The valleys go down just as far.
+These are $2\cdot2\cdot2=8$ and $3\cdot3\cdot3=27$, and one can see why. In $x^3$ three lengths are multiplied, and in $3xy^2$ also three, one $x$ and two times $y$. If each length becomes $t$ times as long, each of the two pieces becomes $t\cdot t\cdot t$ times as large, and so does their difference. That holds on each ray, and the rule can also be used beyond the edge of the board. On the old board the highest place of the eastern ridge was at $(3,0)$, 27 centimetres above the middle. On the new one it is at $(6,0)$, and $6\cdot6\cdot6=216$ centimetres are more than two metres. The other two ridges end at the edge with the same height, and the valleys go down just as far.
 
 A function with such a rule is called **homogeneous**. Its **degree** is the number $k$ with
 
@@ -46,26 +46,26 @@ The keeper needs the slopes of the model, because the plaster slides where it is
 
 Oliver went one per cent farther out along his ray, from $(2,1)$ to $(2.02,1.01)$. By 5.1 each direction gives its own share: $9\cdot0.02-12\cdot0.01=0.18-0.12=0.06$. That is 3 per cent of the height 2. The true height there is $2\cdot1.01^3=2.060602$. So one per cent farther is about three per cent higher.
 
-Behind this stands a fact about every homogeneous function. We walk out along a ray so that after the time $t$ we are at $t$ times the place $(x,y)$. Each unit of time takes us on by $x$ to the east and by $y$ to the north, so our velocity is the place itself. At the time $t=1$ there are two ways to say how fast the height grows:
+Behind this stands a fact about every homogeneous function. We start in the middle at the time 0 and walk out along a ray, so that at the time $t$ we stand at $(tx,ty)$. Each unit of time takes us on by $x$ to the east and by $y$ to the north, so our velocity is $(x,y)$, the same two numbers as the place at $t=1$. At this time there are two ways to say how fast the height grows:
 
 - By the chain rule it is the slope to the east times $x$ plus the slope to the north times $y$. Here that is $9\cdot2-12\cdot1=6$.
 - By the degree the height is $t^3$ times 2, and at $t=1$ this grows $3\cdot2=6$ per unit of time.
 
-Both tell of the same walk, so they are equal. This is **Euler's identity**: place times gradient equals the degree times the height.
+Both tell of the same walk, so they are equal. This is **Euler's identity**: the dot product of place and gradient, in short place times gradient, equals the degree times the height.
 
 $$x\,\frac{\partial f}{\partial x}+y\,\frac{\partial f}{\partial y}=k\,f(x,y)$$
 
 ![Figure 3. The height along the ray through (2, 1). At t = 1 it is 2, and the slope there is 6, three times as much.](figs/03-en.svg)
 
-Alice tried it at once. She covered the heights with her hand and asked the keeper for the slopes at $(1,2)$ only. They are $3-12=-9$ and $-12$. Then $1\cdot(-9)+2\cdot(-12)=-33$, and a third of that is $-11$. Under her hand stood $1-12=-11$. From the slopes at a single place she had found out how deep the valley is there, without measuring a single height.
+Alice tried it at once. She covered the heights with her hand and asked the keeper for the slopes at $(1,2)$ only. They are $3-12=-9$ and $-12$. Then $1\cdot(-9)+2\cdot(-12)=-33$, and a third of that is $-11$. Under her hand stood $1-12=-11$. So the slopes at one place, together with the degree, had told her how deep the valley is there.
 
 ::: {.verse}
 **What the Keeper Hums**
 
-| The rule has three to multiply,
-| Each one a length of ground.
-| Make every length two times as long,
-| And eight times more is found.
+| Three lengths I multiply each time,
+| And then the mountains grow:
+| With every length two times as long,
+| Eight times as high they go.
 |
 | So if the place and slopes are known,
 | You need not climb to see:
@@ -73,9 +73,14 @@ Alice tried it at once. She covered the heights with her hand and asked the keep
 | And then divide by three.
 :::
 
-## The way back
+## The other way round
 
-Could a mountain keep Euler's identity and still not be homogeneous? Suppose we only know that at each place, place times gradient is 3 times the height. On a ray we call the height at the time $t$ simply $h$. After the time $t$ we stand at $t$ times the place. There the identity says that $t$ times the speed of the height is $3h$. So the speed of $h$ is $\frac{3h}{t}$.
+Could a mountain keep Euler's identity and still not be homogeneous? Suppose we only know that at each place, place times gradient is 3 times the height. We walk as before: at the time $t$ we stand at $(tx,ty)$, and our velocity is $(x,y)$. Let $h$ be the height there, and let $a$ and $b$ be the slopes there to the east and to the north.
+
+- The chain rule gives the speed of $h$: it is $a\cdot x+b\cdot y$.
+- The identity at the place $(tx,ty)$ says $tx\cdot a+ty\cdot b=3h$. The left side is $t\cdot(a x+b y)$, so $t$ times the speed of $h$.
+
+So the speed of $h$ is $\frac{3h}{t}$.
 
 Now look at the quotient $\frac{h}{t^3}$. By the rule for quotients its speed is
 
@@ -95,13 +100,19 @@ On the shelf stood other models. Oliver read each one at $(3,4)$ and at the doub
 | one divided by the distance | $\frac15$ | $\frac1{10}$ | $-1$ |
 | $x^2+y$ | 13 | 44 | none |
 
-Two places do not prove a degree, but the count of the lengths does, as with the pass. In $x^2+y$ one piece has two lengths and the other only one. So at $(1,0)$ doubling makes the height 4 times as large, and at $(0,1)$ only twice, and no degree fits both.
+Two places do not prove a degree. For that one puts $tx$ and $ty$ into the rule and counts how many factors $t$ come out:
+
+- In a product the lengths are added up. So $xy$ has the degree $1+1=2$.
+- In a quotient the lengths below the line are taken away. So $\frac xy$ has the degree $1-1=0$, and one divided by the distance has $0-1=-1$.
+- A square root takes half. Under the root $x^2+y^2$ becomes $t^2$ times as large, so the root becomes $t$ times as large, and its degree is $2:2=1$.
+
+In $x^2+y$ one piece has two lengths and the other only one. So at $(1,0)$ doubling makes the height 4 times as large, and at $(0,1)$ only twice, and no degree fits both.
 
 The degree 0 says that on each ray the height stays the same. Euler's identity says the same with arrows: place times gradient is 0, so the gradient stands square to the ray.
 
-![Figure 4. Two maps with their gradients. Left the distance, degree 1: all arrows have the same length. Right x divided by y, degree 0: the contour lines are rays, and the arrows stand square to them.](figs/04-en.svg)
+![Figure 4. Two maps with their gradients. Left the distance, degree 1: all arrows have the same length. Right x divided by y, degree 0: the contour lines are rays, and the arrows stand square to them. Half as far out on a ray, the arrow is twice as long.](figs/04-en.svg)
 
-And what do the slopes do on the doubled board? At $(4,2)$ the gradient is $(48-12,\,-48)=(36,-48)$, 4 times as long as at $(2,1)$ and in the same direction. For the heights became 8 times as large and the ways only twice as long, and $8:2=4$. In general the slopes of a function of degree $k$ have the degree $k-1$. That is why the plaster slides more easily on the big model.
+And what do the slopes do on the doubled board? At $(4,2)$ the gradient is $(48-12,\,-48)=(36,-48)$, 4 times as long as at $(2,1)$ and in the same direction. For the heights became 8 times as large and the ways only twice as long, and $8:2=4$. In general the slopes of a function of degree $k$ have the degree $k-1$. So on the right of Figure 4 the arrows have the degree $-1$. And on the big model the plaster slides more easily.
 
 ![Figure 5. The map of the new board. Twice as far out the gradient is four times as long. Both arrows are drawn at a tenth of their length.](figs/05-en.svg)
 
@@ -109,7 +120,7 @@ And what do the slopes do on the doubled board? At $(4,2)$ the gradient is $(48-
 
 In summer the keeper runs a dairy with a neighbour. She sends the helpers, and the neighbour sends the goats. With $H$ helpers and $G$ goats they make $H^{\frac23}G^{\frac13}$ cheeses a day, or so their books say. For 8 helpers and 27 goats that is $4\cdot3=12$. The degree is $\frac23+\frac13=1$: twice as many helpers and twice as many goats make twice as much cheese.
 
-How do they share the 12 cheeses fairly? The neighbour proposes: each one receives what one more of the kind would add, that is the slope. For a helper it is $\frac23\cdot\frac{12}{8}=1$ cheese, for a goat $\frac13\cdot\frac{12}{27}=\frac4{27}$ of a cheese, and the goats take theirs in hay.
+How do they share the 12 cheeses fairly? The neighbour proposes: each one receives the slope, which is nearly what one more of the kind would add. For a helper the slope is $\frac23\cdot\frac{12}{8}=1$ cheese. In truth a ninth helper would add about $0.98$. For a goat the slope is $\frac13\cdot\frac{12}{27}=\frac4{27}$ of a cheese. The neighbour keeps the share of the goats and gives them hay for it.
 
 | | How many | Cheese for each | Together |
 |---|---:|---:|---:|
@@ -117,7 +128,7 @@ How do they share the 12 cheeses fairly? The neighbour proposes: each one receiv
 | goats | 27 | $\frac4{27}$ | 4 |
 | all | | | 12 |
 
-Nothing is left over and nothing is missing. That is Euler's identity for the degree 1: number times slope, added up, is once the whole. With the degree 2 the shares would come to 24 cheeses on a day on which there are only 12. Whether the proposal is also just is another matter, and the goats were not asked.
+Nothing is left over and nothing is missing. That is Euler's identity for the degree 1: number times slope, added up, is once the whole. With the degree 2 the shares would come to 24 cheeses on a day on which there are only 12. Whether the proposal is also just is another question, which the identity does not answer.
 
 ![Figure 6. Twelve cheeses, shared by the slopes: 8 for the helpers and 4 for the goats.](figs/06-en.svg)
 
@@ -125,7 +136,7 @@ Nothing is left over and nothing is missing. That is Euler's identity for the de
 
 ![Figure 7. From the doubled board to the cheese.](figs/07-en.svg)
 
-The keeper wrote to the customer that the mountain was ready and that he might come for it with a door. When Alice wiped the plaster off the big board, she found strange marks on it. A former owner had drawn circles and rays there, and he had named each place by a distance and a turn. What do the slopes of the mountain look like for somebody who names the places in this way?
+The keeper wrote to the customer that the mountain was ready, and that it would have to leave through the big gate of the cable. When Alice wiped the plaster off the big board, she found strange marks on it. A former owner had drawn circles and rays there, and he had named each place by a distance and a turn. What do the slopes of the mountain look like for somebody who names the places in this way?
 
 ## The mathematical secret
 
@@ -146,7 +157,7 @@ The place $\mathbf x$ has $n$ numbers $x_1,\dots,x_n$. For the model there were 
 | Homogeneous of degree $k$ | Board twice as wide, pass 8 times as high | Know a whole ray from one place |
 | Euler's identity | $9\cdot2-12\cdot1=3\cdot2$ | Get the height from the slopes |
 | Its reason | Walk out along a ray, and look at $t=1$ | Use the chain rule with the place as velocity |
-| The way back | $\frac{h}{t^3}$ has the speed 0 | Recognise homogeneous functions by their slopes |
+| The other way round | $\frac{h}{t^3}$ has the speed 0 | Recognise homogeneous functions by their slopes |
 | Slopes have degree $k-1$ | $8:2=4$ | Know how steep the doubled mountain is |
 | Degree 1 | 12 cheeses, 8 and 4 | Share without a rest |
 

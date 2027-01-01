@@ -13,27 +13,27 @@ TEXT = {
         north='north', east='east', left='distance, degree 1', right='x divided by y, degree 0', old='old board', new='new board',
         helpers='8 helpers, 1 cheese each', goats='27 goats, 4/27 of a cheese each', ray='ray',
         road=[('Twice as wide', 'the pass: 8 times as high'), ('The degree', 'counts the lengths'), ('Along the ray', 'place times gradient'),
-              ('The way back', 'the quotient stands still'), ('The slopes', 'have one degree less'), ('The cheese', 'shared without a rest')],
+              ('The other way round', 'the quotient stands still'), ('The slopes', 'have one degree less'), ('The cheese', 'shared without a rest')],
         titles=['A hall with a very tall spiky model beside a door half as high. Oliver holds a measuring stick, the keeper a letter, and a small model stands on a shelf',
                 'The model with three ridges and three valleys in space, and its map with contour lines. The point (2, 1) lies on the line 2',
                 'The height along a ray grows from 0 over 2 at the time 1 to 16 at the time 2. The straight line at the time 1 has the slope 6',
                 'Two maps. Left circles with arrows of equal length pointing away from the middle, right rays with arrows square to them',
                 'The map of the new board. The arrow at (4, 2) is four times as long as the arrow at (2, 1) and points the same way',
                 'Twelve cheeses: eight above eight helpers, four above twenty-seven goats',
-                'Six steps: twice as wide, the degree, along the ray, the way back, the slopes, the cheese']),
+                'Six steps: twice as wide, the degree, along the ray, the other way round, the slopes, the cheese']),
     'vi': dict(
         sep=';', door='cửa', shelf='năm ngoái', height='độ cao', time='thời gian t', slope='độ dốc 6', map='bản đồ', space='nhìn từ phía tây',
         north='bắc', east='đông', left='khoảng cách, bậc 1', right='x chia y, bậc 0', old='ván cũ', new='ván mới',
         helpers='8 người, mỗi người 1 bánh', goats='27 con dê, mỗi con 4/27 bánh', ray='tia',
-        road=[('Rộng gấp đôi', 'đèo cao gấp 8 lần'), ('Bậc', 'đếm số độ dài'), ('Dọc theo tia', 'điểm nhân gradient'),
-              ('Đường quay về', 'thương đứng yên'), ('Độ dốc', 'bậc giảm đi một'), ('Phô mai', 'chia không thừa không thiếu')],
+        road=[('Rộng gấp đôi', 'đèo cao gấp 8 lần'), ('Bậc', 'đếm số độ dài'), ('Dọc theo tia', 'vị trí nhân gradient'),
+              ('Chiều ngược lại', 'thương đứng yên'), ('Độ dốc', 'bậc giảm đi một'), ('Phô mai', 'chia không thừa không thiếu')],
         titles=['Một gian phòng lớn với mô hình rất cao và nhọn bên cạnh cái cửa thấp bằng nửa. Oliver cầm thước, bác giữ cáp cầm thư, mô hình nhỏ đứng trên kệ',
                 'Mô hình với ba sống núi và ba thung lũng trong không gian, và bản đồ có đường mức. Điểm (2; 1) nằm trên đường mức 2',
                 'Độ cao dọc theo tia tăng từ 0 qua 2 lúc t bằng 1 đến 16 lúc t bằng 2. Đường thẳng lúc t bằng 1 có độ dốc 6',
                 'Hai bản đồ. Bên trái là các đường tròn với mũi tên dài bằng nhau hướng ra ngoài, bên phải là các tia với mũi tên vuông góc',
                 'Bản đồ của tấm ván mới. Mũi tên tại (4; 2) dài gấp bốn mũi tên tại (2; 1) và cùng hướng',
                 'Mười hai bánh phô mai: tám bánh phía trên tám người làm, bốn bánh phía trên hai mươi bảy con dê',
-                'Sáu bước: rộng gấp đôi, bậc, dọc theo tia, đường quay về, độ dốc, phô mai']),
+                'Sáu bước: rộng gấp đôi, bậc, dọc theo tia, chiều ngược lại, độ dốc, phô mai']),
 }
 
 
@@ -123,7 +123,7 @@ def disc(s, p, r, fill='none', stroke=INK, width=2, dash=''):
 
 
 def spot(s, v, words, at='start', dx=12, dy=6):
-    w = 8.6 * len(words) + 4
+    w = 6.8 * len(words) + 2
     x = v[0] + dx - (w - 2 if at == 'end' else 2)
     s.rect(x, v[1] + dy - 14, w, 20, '#fff', '#fff', 0, 4, opacity=.9)
     s.text(v[0] + dx, v[1] + dy, words, at=at, size=15, bold=True)

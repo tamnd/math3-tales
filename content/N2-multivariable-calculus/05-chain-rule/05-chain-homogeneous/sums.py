@@ -33,6 +33,8 @@ if __name__ == '__main__':
     # the two boards: the highest place of a round board with radius r is r^3
     for r, top in ((3, 27), (6, 216)):
         assert isclose(max(model(r * cos(pi * k / 180), r * sin(pi * k / 180)) for k in range(360)), top)
+    for k in (1, 2):        # the other two ridges
+        assert isclose(model(6 * cos(2 * pi * k / 3), 6 * sin(2 * pi * k / 3)), 216)
     assert model(3, 0) == 27 and model(6, 0) == 216 and (2 * 3 * 10, 2 * 6 * 10) == (60, 120)
     assert hypot(2, 1) < 3 and hypot(4, 2) < 6
     # one per cent farther
