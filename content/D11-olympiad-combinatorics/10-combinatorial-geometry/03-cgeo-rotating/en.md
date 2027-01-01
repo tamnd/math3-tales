@@ -89,7 +89,7 @@ In this direction there is exactly one nail with two and two, the third one that
 
 Now we hold a nail and not the direction. Take C, at the far right. Lay the string against C so that all four others are on its left, and turn it round C by half a turn. Now it lies in the same place, but the front is where the back was, and all four are on the right. In between they have changed sides, one at a time: 4 on the left, then 3, then 2, then 1, then 0. So there was a direction with two and two.
 
-It is the same with each nail. Before the half turn there is some number on its left. Afterwards there are as many on its right. If less than 2 were on the left before, then more than 2 are there now, or the other way round. And since the number changes only by one each time, it cannot jump over 2.
+It is the same with each nail. Before the half turn there is some number on its left. Afterwards there are as many on its right. If fewer than 2 were on the left before, then more than 2 are there now, or the other way round. And since the number changes only by one each time, it cannot jump over 2.
 
 ![Figure 6. The string turns round C by half a turn. Each number stands at the front end and says how many nails are on the left.](figs/06-en.svg)
 

@@ -29,7 +29,7 @@ They moved every lamp on by one corner. Then they did it once more, and after th
 
 ![Figure 2. Three times four lamps, each time in every third corner. Each time a dark spot is left.](figs/02-en.svg)
 
-"The counting went round the wall," said Alice. "But the light goes through the room." Hadrisk pinned the note to the wall: *Every third corner. Dark in three places. Cat in all three.*
+"We counted along the wall," said Alice. "But it is the floor that must be lit." Hadrisk pinned the note to the wall: *Every third corner. Dark in three places. Cat in all three.*
 
 ::: {.verse}
 **The Cat in the Dark**
@@ -48,11 +48,13 @@ Our room is no triangle. But it can be cut into triangles. Hadrisk laid the plan
 
 ![Figure 3. Nine strings from corner to corner cut the plan into ten triangles.](figs/03-en.svg)
 
-Was that luck? Could one not get stuck, with a piece that has more than three corners and no place for a string? No. Take a corner of this piece that sticks out as far as possible in one direction, and its two neighbours. We want to stretch a string between the neighbours. If nothing is in the way, it is done.
+Was that luck? Could one not get stuck, with a piece that has more than three corners and no place for a string? No. Choose a direction and take the corner of the piece that lies farthest that way. There the piece has a point and no dent, because nothing of it lies farther out. Now try a string between the two neighbours of this outer corner. If it touches nothing on its way, we have our string.
 
-If a part of the wall is in the way, then corners stick into the triangle that the three make. Push the string towards the outer corner, always keeping its direction, until it has passed all of them but the last one. Between this last corner and the outer one there is nothing any more. So we stretch the string there.
+If the wall is in the way, then other corners lie in the triangle that the three make, or on the string itself. Push the string towards the outer corner and never turn it. It passes these corners one after the other. Stop when it touches the last of them. Between the string and the outer corner nothing is left now. So we stretch the new string from the outer corner to this last corner. If the pushed string touches two last corners at the same moment, we may take either of them.
 
-![Figure 4. Two corners that stick out. On the left nothing lies between corner 3 and corner 5. On the right corner 1 is in the way of the string from 7 to 9, and so the string goes from 8 to 1.](figs/04-en.svg)
+In Figure 4 on the right, the outer corner is 8 and its neighbours are 7 and 9. Only corner 1 lies in their triangle, so it is the last one, and the string goes from 8 to 1.
+
+![Figure 4. Two corners that stick out. On the left nothing is in the way from corner 3 to corner 5. On the right corner 1 is in the way from 7 to 9, and so the string goes from 8 to 1.](figs/04-en.svg)
 
 So there is always one more string until only triangles are left. And it was not by chance that there were ten. Count for each piece its corners, less two. For the whole room this is 10. A string cuts a piece in two, and its two ends are corners of both parts, so there are two corners more than before. But now one takes away two twice. The sum stays 10 with each string. In the end each piece is a triangle, and for it three less two is 1. So there are ten of them.
 
@@ -90,13 +92,13 @@ It cannot. If each colour had five corners or more, that would be fifteen, and t
 
 And are four ever needed? "Ask the man who built the boathouse," said Hadrisk, and she drew its plan. It has twelve corners as well, and four long teeth like a comb.
 
-![Figure 7. The boathouse, a comb with four teeth. The tip of each tooth gets light only from the three corners of its own tooth. Lamps in the corners 1, 4, 7 and 10 light the whole room.](figs/07-en.svg)
+![Figure 7. The boathouse, a comb with four teeth. The teeth are a darker yellow. The tip of each tooth gets light only from the three corners of its own tooth. Lamps in the corners 1, 4, 7 and 10 light the whole room.](figs/07-en.svg)
 
 Look at the tip of a tooth. Light comes to it only from the tip itself and from the two corners at the foot of this tooth. So each tooth has three corners of its own, and one of them must have a lamp. Four teeth, four lamps. With three lamps one tip stays dark, wherever they hang.
 
 Whoever hangs cameras in a museum stands before the same question, and the strings and the colours are a good beginning.
 
-You recognise the method by a figure with many corners and a question that is easy for a triangle. Then cut the figure into triangles and look at how they hang together. But the rule says how many lamps are always enough. It does not say how few are enough for one room. In a room with twelve corners that is nearly round, one lamp does it, and the rule still speaks of four. And for the smallest number in any given room nobody knows a quick way. This last sentence you must take on trust.
+You recognise the method by a figure with many corners and a question that is easy for a triangle. Then cut the figure into triangles and look at how they hang together. But the rule says how many lamps are always enough. It does not say how few are enough for one room. In a room with twelve corners and no dent one lamp does it, and the rule still speaks of four. And for the smallest number in any given room nobody knows a quick way. This last sentence you must take on trust.
 
 ## The road so far
 
@@ -105,15 +107,15 @@ You recognise the method by a figure with many corners and a question that is ea
 ::: {.verse}
 **Three Pots of Paint**
 
-| A crooked room, a ball of string,
-| From nail to nail we cut the thing.
+| A crooked room with dark inside,
+| Nine strings from nail to nail we tied.
 | Ten triangles, and not one more,
 | Lie side by side upon the floor.
 |
-| Now red, now blue, now yellow too,
-| For every three each colour new.
-| The colour that is used the least
-| Shall hold the lamps and light the feast.
+| In every triangle all three:
+| One red, one blue, one yellow. See,
+| The colour that was used the least
+| Has all the lamps. So ends the feast.
 :::
 
 In the morning the three lamps hung, and one could see for the first time what was in the store room: three hammers, a ladder, and behind them a table with a board full of nails, in rows and columns. A piece of cloth was stretched over some of them, at a slant. Hadrisk wanted to know how large it was. There was no ruler in the whole house. How does one find the size of a cloth when one may only count nails?
@@ -132,7 +134,9 @@ That each polygon has a triangulation is shown by **induction**: a diagonal cuts
 
 $$(a-2)+(b-2)=n-2.$$
 
-The gallery theorem is the pigeonhole principle. Three colours share $n$ corners, so one colour has at most a third of them.
+Once the three colours are there, the last step is the pigeonhole principle. Three colours share $n$ corners, so one colour has at most a third of them, and the number of its corners is a whole number.
+
+The comb needs $\tfrac n3$ lamps when $n$ is divisible by three. If one or two corners are left over, put them into the long straight wall, as a shallow bend that no tip can see. The teeth stay as they were, so the comb with $13$ or $14$ corners needs $4$ lamps too.
 
 The dark spots of this tale were found by a small program that tests 3,732 spots of the room. For the three lamps no test is needed, for there we have the reason with the triangles.
 

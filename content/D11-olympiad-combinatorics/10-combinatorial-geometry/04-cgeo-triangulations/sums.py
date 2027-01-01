@@ -191,5 +191,10 @@ if __name__ == '__main__':
     assert all(dark(comb, t) for t in combinations(range(1, 13), 3)) and dark(comb, COMB_LAMPS) == 0
     tips = {3: (12997, 4980), 6: (8997, 4980), 9: (5003, 4980), 12: (1003, 4980)}
     assert {t: [k + 1 for k in range(12) if sees(COMB, k, q)] for t, q in tips.items()} == {3: [2, 3, 4], 6: [5, 6, 7], 9: [8, 9, 10], 12: [1, 11, 12]}
+    # one or two corners more in the long wall, out of sight of every tip: four lamps are still needed
+    for more in ([(7, -1)], [(6.5, -.5), (7.5, -.5)]):
+        bent = COMB[:1] + more + COMB[1:]
+        eyes = [{k for k in range(len(bent)) if sees(bent, k, q)} for q in tips.values()]
+        assert all(len(e) == 3 for e in eyes) and len(set().union(*eyes)) == 12
     assert dark(lit(ROUND), (1,)) == 0
     print('ok')

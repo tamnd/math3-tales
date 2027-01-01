@@ -12,7 +12,7 @@ from wall import HADRISK, LOOP
 TEXT = {
     'en': dict(
         corners='lamps in {}, {}, {}, {}', marks='RBY', step=['one triangle', 'over the string 3, 5', 'over the string 2, 5'], clear='nothing in the way', push='corner 1 in the way',
-        steps=[('Each third corner', 'dark spots are left'), ('Triangle', 'one lamp lights it'), ('Strings', 'ten triangles'), ('Three colours', 'in each triangle'), ('Rarest colour', 'at most four'), ('The comb', 'needs four')],
+        steps=[('Every third corner', 'dark spots are left'), ('Triangle', 'one lamp lights it'), ('Strings', 'ten triangles'), ('Three colours', 'in each triangle'), ('Rarest colour', 'at most four'), ('The comb', 'needs four')],
         titles=['The plan of a room with twelve numbered corners. A lamp in corner 4 lights a small part in the upper right. Hadrisk, Alice and Oliver stand below the plan',
                 'The room three times, with lamps in every third corner. Each time a dark spot is left: between corners 2 and 5, along the wall from 12 to 1, and at corner 7',
                 'The plan with nine red strings between the corners and ten triangles',
@@ -20,23 +20,23 @@ TEXT = {
                 'The first three steps of the painting. First the triangle 3, 4, 5, then corner 2, then corner 6',
                 'The plan with all corners painted in three colours. The lamps hang in the yellow corners 5, 7 and 9, and the whole room is lit',
                 'A room like a comb with four teeth and twelve corners. Lamps in the corners 1, 4, 7 and 10 light everything. Each tooth is shaded',
-                'Six boxes joined by arrows: each third corner, triangle, strings, three colours, rarest colour, the comb']),
+                'Six boxes joined by arrows: every third corner, triangle, strings, three colours, rarest colour, the comb']),
     'vi': dict(
         corners='đèn ở {}, {}, {}, {}', marks='ĐXV', step=['một tam giác', 'qua sợi dây 3, 5', 'qua sợi dây 2, 5'], clear='không vướng gì', push='vướng góc 1',
-        steps=[('Cách ba góc', 'còn chỗ tối'), ('Tam giác', 'một đèn là đủ sáng'), ('Các sợi dây', 'mười tam giác'), ('Ba màu', 'trong mỗi tam giác'), ('Màu ít nhất', 'không quá bốn góc'), ('Cái lược', 'cần bốn đèn')],
+        steps=[('Ba góc một ngọn', 'còn chỗ tối'), ('Tam giác', 'một đèn là đủ sáng'), ('Các sợi dây', 'mười tam giác'), ('Ba màu', 'trong mỗi tam giác'), ('Màu hiếm nhất', 'không quá bốn góc'), ('Cái lược', 'cần bốn đèn')],
         titles=['Bản vẽ gian phòng có mười hai góc được đánh số. Ngọn đèn ở góc 4 chỉ soi sáng một phần nhỏ phía trên bên phải. Bà Hadrisk, Alice và Oliver đứng bên dưới bản vẽ',
-                'Gian phòng vẽ ba lần, cứ cách ba góc lại có một ngọn đèn. Lần nào cũng còn chỗ tối: giữa góc 2 và góc 5, dọc tường từ góc 12 đến góc 1, và ở góc 7',
+                'Gian phòng vẽ ba lần, cứ ba góc có một ngọn đèn. Lần nào cũng còn chỗ tối: giữa góc 2 và góc 5, dọc tường từ góc 12 đến góc 1, và ở góc 7',
                 'Bản vẽ với chín sợi dây đỏ nối các góc và mười tam giác',
                 'Hai phần của bản vẽ. Bên trái: sợi dây từ góc 3 đến góc 5 cắt góc 4 ra. Bên phải: góc 1 nằm trong tam giác 7, 8, 9, và sợi dây đi từ 8 đến 1',
                 'Ba bước sơn đầu tiên. Đầu tiên là tam giác 3, 4, 5, rồi góc 2, rồi góc 6',
                 'Bản vẽ với mọi góc đã sơn ba màu. Đèn treo ở các góc vàng 5, 7 và 9, cả phòng đều sáng',
                 'Gian phòng hình cái lược có bốn răng và mười hai góc. Đèn ở các góc 1, 4, 7 và 10 soi sáng mọi chỗ. Mỗi răng được tô màu',
-                'Sáu ô nối bằng mũi tên: cách ba góc, tam giác, các sợi dây, ba màu, màu ít nhất, cái lược']),
+                'Sáu ô nối bằng mũi tên: cứ ba góc một ngọn, tam giác, các sợi dây, ba màu, màu có ít góc nhất, cái lược']),
 }
 DARK, LIT, WALLS = '#77736b', '#fff1bd', '#3b3935'
 SHADE = ['#c0392b', BLUE, '#e0a800']
 # where the number of each corner stands, in points from the corner
-OUT = {1: (2, -14), 2: (21, 23), 3: (-4, 20), 4: (17, -3), 5: (-3, -13), 6: (-8, -11), 7: (-17, 5), 8: (-14, 15), 9: (4, 21), 10: (16, 12), 11: (17, -2), 12: (-15, -10)}
+OUT = {1: (2, -14), 2: (24, 18), 3: (-4, 20), 4: (17, -3), 5: (-3, -13), 6: (-8, -11), 7: (-17, 5), 8: (-14, 15), 9: (4, 21), 10: (16, 12), 11: (17, -2), 12: (-15, -10)}
 SMALL = {1: (3, -12), 2: (16, 18), 3: (-10, 17), 4: (-2, -11), 5: (-2, -12), 6: (-2, -11), 7: (-14, 5), 8: (-6, 18), 9: (4, 19), 10: (4, 18), 11: (-2, -11), 12: (14, 12)}
 
 
@@ -177,7 +177,7 @@ def painting(t):
         done = {c + 1 for tri in ORDER[:k + 1] for c in tri}
         for c in done:
             p.paint(c, t['marks'][PAINT[c - 1]], 9)
-        p.numbers(14, 1, done, {2: (17, 23), 3: (-8, 25), 4: (19, 6), 5: (-2, -15), 6: (16, -12)})
+        p.numbers(14, 1, done, {2: (25, 19), 3: (-8, -17), 4: (19, 6), 5: (-2, -15), 6: (16, -12)})
         s.text(26 + 233 * k + 98, 218, t['step'][k], size=15)
         s.dot(26 + 233 * k, 22, GREY, 11, k + 1)
     return s
@@ -194,7 +194,7 @@ def painted(t):
         if k in LAMPS:
             p.lamp(k, 13)
         p.paint(k, t['marks'][PAINT[k - 1]])
-    p.numbers(out=OUT | {1: (0, 27), 2: (23, 27), 3: (-4, 27), 5: (-4, -30), 6: (-8, -17), 7: (-32, 6), 8: (-20, 12), 9: (28, 22), 10: (22, 12), 11: (22, 4), 12: (-20, -12), 4: (22, 2)})
+    p.numbers(out=OUT | {1: (0, 27), 2: (27, 20), 3: (-4, 27), 5: (-4, -30), 6: (-8, -17), 7: (-32, 6), 8: (-20, 12), 9: (28, 22), 10: (22, 12), 11: (22, 4), 12: (-20, -12), 4: (22, 2)})
     return s
 
 
@@ -202,7 +202,7 @@ def comb(t):
     s = Sheet(700, 290)
     p = Plan(s, 70, 248, 40, room=COMB, fill=LIT)
     for tooth in ((2, 3, 4), (5, 6, 7), (8, 9, 10), (1, 12, 11)):
-        s.poly([p(k) for k in tooth], fill=BLUE, opacity=.16)
+        s.poly([p(k) for k in tooth], fill='#ffcf66')
     p.walls()
     for k in COMB_LAMPS:
         p.lamp(k)
