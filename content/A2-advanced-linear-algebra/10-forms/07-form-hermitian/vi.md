@@ -135,7 +135,7 @@ Trên bàn ở phòng thí nghiệm, bà để lại một cái nền để tậ
 >
 > **Phần thực và phần ảo:** $H=S+i\,\omega$, trong đó $S$ đối xứng, $\omega$ thay phiên, cả hai đều song tuyến tính trên trường số thực, và $\omega(\mathbf u,\mathbf v)=S(i\,\mathbf u,\mathbf v)$.
 
-Dấu sao nghĩa là chuyển vị rồi lấy liên hợp. Cặp gồm số dấu cộng và số dấu trừ vẫn gọi là ký số như trước: $(2;\ 0)$ với cái nền có số chỉ $4$, và $(1;\ 1)$ với cái nền có đường chéo chính toàn số $0$. Dấu của các trị riêng của $A$ cũng cho cùng một kết quả: ở đây chúng là $1$ và $3$, hai dấu cộng.
+Dấu sao nghĩa là chuyển vị rồi lấy liên hợp. Số dấu cộng, số dấu trừ và số các số $0$ gộp lại vẫn gọi là ký số như trước: $(2;\ 0;\ 0)$ với cái nền đầu tiên của chuyện này, và $(1;\ 1;\ 0)$ với cái nền có đường chéo chính toàn số $0$. Dấu của các trị riêng của $A$ cũng cho cùng một kết quả: ở đây chúng là $1$ và $3$, hai dấu cộng.
 
 ## Sổ tay của Alice
 
@@ -154,7 +154,7 @@ Dấu sao nghĩa là chuyển vị rồi lấy liên hợp. Cặp gồm số d�
 3. Oliver nhặt được một tấm biển có $1$ và $i$ trên đường chéo chính, hai chỗ còn lại là số $0$. Nó có thể là tấm biển của một dạng Hermite không?
 
 ::: {.answers}
-**Lời giải.** 1. $2$, $-2$ và $6$. Hai mũi tên sau đo với nhau được $0$, vì tấm biển biến $(1;\ -i)$ thành $(3;\ -3i)$, và $1\cdot3+(-i)(-3i)=0$. Vậy có một dấu cộng, một dấu trừ, ký số là $(1;\ 1)$. 2. $(1-2i)(3+i)=5-5i$. Tích vô hướng của $(1;\ 2)$ và $(3;\ 1)$ là $5$. Diện tích của chúng là $1\cdot1-2\cdot3=-5$, mang dấu trừ vì phải rẽ sang phải. 3. Không. Cây thước thứ hai đo với chính nó sẽ được $i$, mà $i$ thì không phải ảnh trong gương của chính mình.
+**Lời giải.** 1. $2$, $-2$ và $6$. Hai mũi tên sau đo với nhau được $0$, vì tấm biển biến $(1;\ -i)$ thành $(3;\ -3i)$, và $1\cdot3+(-i)(-3i)=0$. Vậy có một dấu cộng, một dấu trừ, ký số là $(1;\ 1;\ 0)$. 2. $(1-2i)(3+i)=5-5i$. Tích vô hướng của $(1;\ 2)$ và $(3;\ 1)$ là $5$. Diện tích của chúng là $1\cdot1-2\cdot3=-5$, mang dấu trừ vì phải rẽ sang phải. 3. Không. Cây thước thứ hai đo với chính nó sẽ được $i$, mà $i$ thì không phải ảnh trong gương của chính mình.
 :::
 
 ## Ghi chú lịch sử

@@ -135,7 +135,7 @@ On the table of the workshop she had left a floor for practice, $x^2+4xy+y^2$. B
 >
 > **Real and imaginary part:** $H=S+i\,\omega$, where $S$ is symmetric, $\omega$ is alternating, both are bilinear over the real numbers, and $\omega(\mathbf u,\mathbf v)=S(i\,\mathbf u,\mathbf v)$.
 
-The star means transpose and conjugate. The pair of the numbers of plus and minus is the signature, as before: $(2,0)$ for the floor with $4$ and $(1,1)$ for the one with $0$ on its diagonal. The signs of the eigenvalues of $A$ give the same count, here $1$ and $3$, two pluses.
+The star means transpose and conjugate. The numbers of plus, minus and zero together are the signature, as before: $(2,0,0)$ for the first floor of this tale and $(1,1,0)$ for the one with $0$ on its diagonal. The signs of the eigenvalues of $A$ give the same count, here $1$ and $3$, two pluses.
 
 ## Alice's notebook
 
@@ -154,7 +154,7 @@ The star means transpose and conjugate. The pair of the numbers of plus and minu
 3. Oliver finds a plate with $1$ and $i$ on the diagonal and zeros beside it. Can it be the plate of a Hermitian form?
 
 ::: {.answers}
-**Answers.** 1. $2$, $-2$ and $6$. The last two arrows read $0$ with each other, for the plate makes $(3,-3i)$ out of $(1,-i)$, and $1\cdot3+(-i)(-3i)=0$. So there is one plus and one minus, the signature is $(1,1)$. 2. $(1-2i)(3+i)=5-5i$. The dot product of $(1,2)$ and $(3,1)$ is $5$. Their area is $1\cdot1-2\cdot3=-5$, with a minus, because one turns to the right. 3. No. The second rod would read $i$ with itself, and $i$ is not its own mirror image.
+**Answers.** 1. $2$, $-2$ and $6$. The last two arrows read $0$ with each other, for the plate makes $(3,-3i)$ out of $(1,-i)$, and $1\cdot3+(-i)(-3i)=0$. So there is one plus and one minus, the signature is $(1,1,0)$. 2. $(1-2i)(3+i)=5-5i$. The dot product of $(1,2)$ and $(3,1)$ is $5$. Their area is $1\cdot1-2\cdot3=-5$, with a minus, because one turns to the right. 3. No. The second rod would read $i$ with itself, and $i$ is not its own mirror image.
 :::
 
 ## History notes
