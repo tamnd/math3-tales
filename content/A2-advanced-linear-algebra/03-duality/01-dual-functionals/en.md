@@ -15,7 +15,7 @@ Oliver looked at the hat, then at the gauge. How can a gauge miss a push that ta
 
 ## Only two pushes are needed
 
-A **push** is a pair of numbers: the notches of the left handle and the notches of the right handle, counted from the place where the handles rest. A pull back has a minus sign. So the third push was $(2,-1)$.
+A **push** is a pair of numbers: the notches of the left handle and the notches of the right handle, counted from the place where the handles rest. A pull back has a minus sign. A handle may also stop between two notches, so halves and thirds of a notch are allowed. So the third push was $(2,-1)$.
 
 ![Figure 1. The machine with two handles and gauge 19 above it. Both handles stand one notch forward.](figs/01-en.svg)
 
@@ -28,7 +28,7 @@ Alice wanted to know the rule of gauge 19, and she did not want to try all pushe
 | $(2,-1)$ | left twice, right once back | $1+1-2$ | 0 |
 | $(2,2)$ | the push $(1,1)$ twice | $3+3$ | 6 |
 
-So the push $(x,y)$ makes the gauge show $x+2y$. Alice could know this from two pushes because the gauge has two good habits. If two pushes are joined into one, it shows the sum of the two readings. If a push is made $c$ times as large, the reading is $c$ times as large. Both habits belong to the way the gauge is built, and we take the word of the builder for it.
+So the push $(x,y)$ makes the gauge show $x+2y$. Alice could know this from two pushes because the gauge has two good habits. If two pushes are joined into one, it shows the sum of the two readings. If a push is made $c$ times as large, the reading is $c$ times as large. In short, the gauge is *fair to sums and to multiples*. Both habits belong to the way the gauge is built, and we take the word of the builder for it.
 
 An instrument with these two habits is called a **linear functional**. One writes it with a Greek letter, for example $\varphi$ (say "fee"). If $v$ is a push, then $\varphi(v)$ is the number that the gauge shows for it, and the habits are $\varphi(u+v)=\varphi(u)+\varphi(v)$ and $\varphi(cv)=c\,\varphi(v)$. Our gauge can be written with its two numbers in a row, and the row meets the push as in every matrix product:
 
@@ -40,7 +40,7 @@ With ten handles it is the same. Push each handle alone by one notch, write the 
 
 Oliver had a piece of chalk. "The numbers are 1 and 2," he said. "So gauge 19 is the push $(1,2)$." He drew an arrow on the wall and wrote *19* beside it.
 
-Both are pairs of numbers, so it looks harmless. But a push is a thing that one can do. It moves handles. A gauge moves nothing. It is a question that waits for a push and then answers with a number. In other words, it is a function on the space of the pushes, and not one of the pushes.
+Both are pairs of numbers, so it looks harmless. But a push is a thing that one can do. It moves handles. A gauge moves nothing. It waits for a push and gives a number for it. In other words, it is a function on the space of the pushes, and not one of the pushes.
 
 The professor showed the difference with a file. He filed new notches between the old ones on the right handle, so that this handle now has half notches. The machine is the same, and so are the pushes and the gauge. Only the counting is new. The push $(1,1)$ is now written $(1,2)$, because its one old notch on the right is two half notches. And gauge 19? A half notch on the right moves its hand by 1, no longer by 2. So its row is now $(1\ \ 1)$, and for our push it shows $1\cdot1+1\cdot2=3$, as before.
 
@@ -50,13 +50,13 @@ Oliver's arrow would have become $(1,4)$ like all other pushes, for its right nu
 
 ## A gauge sees lines
 
-How should one draw a gauge, if not as an arrow? Mark all pushes for which gauge 19 shows 3. They are $(1,1)$, $(3,0)$, $(5,-1)$ and everything between, and they lie on the straight line $x+2y=3$. The pushes with the reading 2 lie on a second line, the ones with 0 on a third. All these lines are parallel, and the steps from one whole number to the next are equally wide. This stack of lines is the picture of the gauge. A push starts at $(0,0)$, and to read it, you count the lines that it crosses, backwards with a minus sign.
+How should one draw a gauge, if not as an arrow? Mark all pushes for which gauge 19 shows 3. They are $(1,1)$, $(3,0)$, $(5,-1)$ and all the others on the straight line through these three, $x+2y=3$. The pushes with the reading 2 lie on a second line, the ones with 0 on a third. All these lines are parallel, and the steps from one whole number to the next are equally wide. This stack of lines is the picture of the gauge. A push starts at $(0,0)$, on line 0. To read it, you count the lines from there to its tip, and the line on which it ends counts too. If it ends half way between line 3 and line 4, the reading is $3\frac12$. If it runs towards the other side of line 0, the count has a minus sign.
 
 ![Figure 3. Gauge 19 as a stack of lines. The pushes (1, 1) and (3, 0) end on line 3. The push (2, −1) lies along line 0 and crosses nothing.](figs/03-en.svg)
 
-That explains the hat. The push $(2,-1)$ runs along line 0. It is a large push, but gauge 19 counts only crossed lines, and this push crosses none. It tells two pushes apart only when they end on different lines. For $(1,1)$ and $(3,0)$ it has the same number, and their difference is $(3,0)-(1,1)=(2,-1)$, the very push that it cannot see.
+That explains the hat. The push $(2,-1)$ runs along line 0. It is a large push, but it never gets to another line, so gauge 19 has nothing to count. The gauge tells two pushes apart only when they end on different lines. For $(1,1)$ and $(3,0)$ it has the same number, and their difference is $(3,0)-(1,1)=(2,-1)$, the very push that it cannot see.
 
-The pushes with the reading 0 have a name that you know from linear maps: they are the **kernel** of $\varphi$. Here the kernel is a line in a plane. It loses one dimension, and it can't lose more, because all that the gauge can tell is one number. The other way round, a gauge that shows something else than 0 for at least one push can show each number. The push $(1,1)$ gives 3, so $\frac13$ of it gives 1, and $\frac73$ of it gives 7. Chapter 2 would say it so: the shadows that the pushes cast along the kernel are matched one to one with the numbers, so the kernel has **codimension 1**.
+The pushes with the reading 0 have a name that you know from linear maps: they are the **kernel** of $\varphi$. Here the kernel is a line in a plane. It loses one dimension, and it can't lose more, because all that the gauge can tell is one number. The other way round, a gauge that shows something else than 0 for at least one push can show each number. The push $(1,1)$ gives 3, so $\frac13$ of it gives 1, and $\frac73$ of it gives 7. In Chapter 2 we looked along a line, and all pushes that differ only by a piece of that line cast one shadow. Here we look along the kernel. All pushes on line 3 cast one shadow, all pushes on line 4 another one, and so each shadow has its own number. One number is enough to name a shadow, and for this one says that the kernel has **codimension 1**.
 
 ::: {.verse}
 **Gauge Nineteen**
@@ -66,10 +66,10 @@ The pushes with the reading 0 have a name that you know from linear maps: they a
 | If you push me along where my lines are laid out,
 | I shall say I saw nothing at all.
 |
-| But go over one line, just as soft as a mouse,
-| And my hand will move up by a one.
-| I can't say who you are, or describe you the house:
-| I can count, and with that I am done.
+| But step over one line with your boots in your hand,
+| As quiet as snow on a hill,
+| And my pointer moves one. You will now understand
+| Why the hat and the soot left me still.
 :::
 
 ## The wall is a space too
@@ -80,7 +80,7 @@ $$(\varphi+\psi)(v)=\varphi(v)+\psi(v),\qquad (c\,\varphi)(v)=c\cdot\varphi(v)$$
 
 So gauges can be added and stretched, exactly what one asks of the things in a vector space. The zero of this space is a gauge whose hand is nailed at 0. All linear functionals on a space $V$ together form the **dual space** $V^{*}$ (say "V star"). For the machine with two handles it consists of all rows $(a\ \ b)$. Gauge 19 is $\alpha+2\beta$, one of its elements. It is a vector of $V^{*}$, and it is still no vector of $V$. "Dual" means "belonging to a pair": to each space of pushes belongs a space of gauges.
 
-![Figure 4. Left: x has upright lines, y has level lines, and the lines of the sum x + y run through the corners. Right: twice gauge 19 has its lines twice as close.](figs/04-en.svg)
+![Figure 4. Left: x has upright lines, y has level lines, and the lines of the sum x + y run through the corners. Right: twice gauge 19 has all the lines, the blue ones and the dashed ones between them, so its lines are twice as close.](figs/04-en.svg)
 
 The right side of the picture has a small surprise. An arrow that is doubled gets longer. A gauge that is doubled gets denser: more lines, closer together, so that the same push crosses twice as many.
 
@@ -98,7 +98,7 @@ Oliver now found gauges everywhere, and he wanted to hang them all on the wall. 
 | Plates, that is square matrices | the trace, the sum on the diagonal | Yes |
 | Plates with two rows or more | the determinant | No. For $2$ rows, doubling the plate makes it four times as large |
 
-The numbers here come from a field $F$, and they may just as well be the hours of a clock with five hours, on which Chapter 1 showed that one can add, multiply and divide. A linear functional is always a linear map from $V$ to $F$. Only the picture with the equal steps needs the real numbers.
+The numbers here come from a field $F$, and they may just as well be the hours of a clock with five hours, on which Chapter 1 showed that one can add, multiply and divide. A linear functional is always a linear map from $V$ to $F$. For the area under a curve and for the picture with the equal steps we take the real numbers, because a clock with five hours has neither.
 
 You have also met gauges in disguise. Each equation of a linear system is a wish for a reading. "$x+2y=3$ and $x-y=0$" means: find the push for which gauge 19 shows 3 and another gauge shows 0. Each gauge allows one line. Where the lines cross, both are content.
 
@@ -108,7 +108,7 @@ You have also met gauges in disguise. Each equation of a linear system is a wish
 
 ![Figure 6. From a hat that fell off to a space of gauges.](figs/06-en.svg)
 
-The meter reader has listened to all this from his ladder. Under *0, nothing happened* he has crossed out two words. Now the book says: *0*. A gauge does not promise more than that.
+The meter reader has listened to all this from his ladder. Under *0, nothing happened* he has crossed out two words. Now the book says: *0*.
 
 ::: {.verse}
 **What the Zero Means**
@@ -156,6 +156,6 @@ Read $\varphi:V\to F$ as "phi takes a vector and gives a number". $\ker\varphi$ 
 
 ## History notes
 
-**Who gave it the name?** A function that eats whole functions and gives back a number needed a name early in the twentieth century. The Italian Vito Volterra spoke of "functions of lines". MacTutor writes that the French mathematician Jacques Hadamard introduced the word *functional*, and that his lectures on the calculus of variations of 1910 helped to found functional analysis. Jeff Miller's collection of first uses is more careful. Maurice Fréchet, a student of Hadamard, gave his teacher the credit in 1906. But in the paper that he names, the word stands only as an adjective, in "opération fonctionnelle". So perhaps the student made the noun and was too polite to say so.
+**Who gave it the name?** A function that eats whole functions and gives back a number needed a name early in the twentieth century. The Italian Vito Volterra spoke of "functions of lines". MacTutor writes that the French mathematician Jacques Hadamard introduced the word *functional*, and that his lectures on the calculus of variations of 1910 helped to found functional analysis. Jeff Miller's collection of first uses is more careful. Maurice Fréchet, a student of Hadamard, gave his teacher the credit in 1906. But in the paper that he names, the word stands only as an adjective, in "opération fonctionnelle". So it is not certain who used the noun first.
 
 *Source: MacTutor History of Mathematics Archive, "Jacques Hadamard", and Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (F)", same archive.*

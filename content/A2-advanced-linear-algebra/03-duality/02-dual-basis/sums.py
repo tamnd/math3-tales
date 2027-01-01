@@ -59,4 +59,6 @@ if __name__ == '__main__':
     # the questions: rods (1, 2) and (1, 3); three rods in space; the trace of plates
     assert dual((1, 2), (1, 3)) == ((3, -1), (-2, 1))
     assert (read((3, -1), (4, 9)), read((-2, 1), (4, 9))) == (3, 1) and mix(3, (1, 2), 1, (1, 3)) == (4, 9)
+    # the amounts of two pushes add up: (3, 1) and (3, 2) make (6, 3)
+    assert [(read(G1, v), read(G2, v)) for v in ((3, 1), (3, 2), (6, 3))] == [(2, -1), (1, 1), (3, 0)]
     print('ok')

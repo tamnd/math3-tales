@@ -12,26 +12,26 @@ TEXT = {
         gauge='gauge 19', shows='shows 3', left='left handle', right='right handle', whole='Counted in notches', half='Right handle in half notches',
         thepush='the push', thegauge='the gauge', reading='reading', same='Adding two gauges', twice='Gauge 19 and twice gauge 19',
         name='(1, 1)', other='(3, 0)', blind='(2, −1)', first='gauge 19 shows 3', second='x − y shows 0', cross='(1, 1)',
-        road=[('Two pushes', 'give the row (1 2)'), ('Fair to sums', 'a linear functional'), ('Not an arrow', 'a function on pushes'),
-              ('A stack of lines', 'crossed lines count'), ('Line 0', 'all it cannot see'), ('The dual space', 'gauges can be added')],
+        road=[('Two pushes', '(1, 0) gives 1, (0, 1) gives 2'), ('Fair to sums', 'φ(u + v) = φ(u) + φ(v)'), ('A function', '(1, 1) goes to 3'),
+              ('A stack of lines', 'x + 2y = 0, 1, 2, 3'), ('The kernel', '(2, −1) goes to 0'), ('The dual space', 'gauge 19 = α + 2β')],
         titles=['The machine with two handles, both one notch forward, and above it a dial whose hand stands at 3. The meter reader stands beside it',
                 'Two tables of numbers: the push (1, 1) and the row (1 2), then the push (1, 2) and the row (1 1). Both give 3',
                 'The parallel lines x + 2y = 0, 1, 2, 3, 4 with three arrows from the origin',
                 'Left the lines of x, of y and of x + y on one grid, right the lines of gauge 19 and between them the lines of twice gauge 19',
                 'The line x + 2y = 3 and the line x − y = 0 cross at (1, 1)',
-                'Six steps: two pushes, fair to sums, not an arrow, a stack of lines, line 0, the dual space']),
+                'Six steps with an example each: two pushes, fair to sums, a function, a stack of lines, the kernel, the dual space']),
     'vi': dict(
         gauge='đồng hồ 19', shows='chỉ 3', left='tay gạt trái', right='tay gạt phải', whole='Đếm bằng nấc', half='Tay phải đếm bằng nửa nấc',
-        thepush='cú đẩy', thegauge='đồng hồ', reading='số chỉ', same='Cộng hai đồng hồ', twice='Đồng hồ 19 và gấp đôi nó',
+        thepush='cú đẩy', thegauge='đồng hồ', reading='số chỉ', same='Cộng hai đồng hồ', twice='Đồng hồ 19 và bản gấp đôi',
         name='(1; 1)', other='(3; 0)', blind='(2; −1)', first='đồng hồ 19 chỉ 3', second='x − y chỉ 0', cross='(1; 1)',
-        road=[('Hai cú đẩy', 'cho hàng số (1 2)'), ('Công bằng với tổng', 'phiếm hàm tuyến tính'), ('Không phải mũi tên', 'hàm số trên cú đẩy'),
-              ('Chồng đường thẳng', 'đếm đường bị cắt'), ('Đường số 0', 'mọi thứ nó bỏ sót'), ('Không gian đối ngẫu', 'đồng hồ cộng được')],
+        road=[('Hai cú đẩy', '(1; 0) cho 1, (0; 1) cho 2'), ('Công bằng với tổng', 'φ(u + v) = φ(u) + φ(v)'), ('Một hàm số', '(1; 1) cho 3'),
+              ('Chồng đường thẳng', 'x + 2y = 0, 1, 2, 3'), ('Hạt nhân', '(2; −1) cho 0'), ('Không gian đối ngẫu', 'đồng hồ 19 = α + 2β')],
         titles=['Cỗ máy có hai tay gạt cùng ở nấc 1, phía trên là mặt số có kim chỉ số 3. Bác ghi số đứng bên cạnh',
                 'Hai bảng số: cú đẩy (1; 1) với hàng (1 2), rồi cú đẩy (1; 2) với hàng (1 1). Cả hai đều cho 3',
                 'Các đường song song x + 2y = 0, 1, 2, 3, 4 và ba mũi tên từ gốc tọa độ',
                 'Bên trái là các đường của x, của y và của x + y trên cùng một lưới, bên phải là các đường của đồng hồ 19 và của đồng hồ gấp đôi',
                 'Đường thẳng x + 2y = 3 và đường thẳng x − y = 0 cắt nhau tại (1; 1)',
-                'Sáu bước: hai cú đẩy, công bằng với tổng, không phải mũi tên, chồng đường thẳng, đường số 0, không gian đối ngẫu']),
+                'Sáu bước, mỗi bước một ví dụ: hai cú đẩy, công bằng với tổng, một hàm số, chồng đường thẳng, hạt nhân, không gian đối ngẫu']),
 }
 
 
@@ -137,8 +137,10 @@ def together(t, num):
         s.text(x0 + 30, y0 + 5, name, at='start')
     p = s.plane(400, 300, 78, *box, grid=False, num=num)
     for k in range(1, 18):
-        level(s, p, times(2, GAUGE), k, *box, ORANGE, 1.5, '5 4') if k % 2 else level(s, p, GAUGE, k // 2, *box, BLUE, 2.5)
-    s.line(400, 345, 424, 345, BLUE, 3)
+        if k % 2 == 0:
+            level(s, p, GAUGE, k // 2, *box, BLUE, 4)
+        level(s, p, times(2, GAUGE), k, *box, ORANGE, 1.8, '5 4')
+    s.line(400, 345, 424, 345, BLUE, 4)
     s.text(430, 350, 'x + 2y', at='start')
     s.line(510, 345, 534, 345, ORANGE, 2, '5 4')
     s.text(540, 350, '2x + 4y', at='start')
@@ -148,14 +150,15 @@ def together(t, num):
 def crossing(t, num):
     s = Sheet(700, 330)
     xs, ys = (-1, 4), (-1, 2)
-    p = s.plane(190, 210, 80, xs, ys, names=('x', 'y'), num=num)
+    p = s.plane(190, 210, 80, xs, ys, names=('x', 'y'), num=lambda v: '' if v == 0 else num(v))
     x, y = level(s, p, GAUGE, 3, xs, (-1, 2), BLUE, 3)
+    s.rect(x - 64, y + 26, 8 * len(t['first']) + 8, 22, '#fff')
     s.text(x - 60, y + 42, t['first'], at='start', bold=True)
     x, y = level(s, p, (1, -1), 0, (-1, 2), (-1, 2.2), ORANGE, 3)
     s.text(x + 10, y + 4, t['second'], at='start', bold=True)
     a, b = p(1, 1)
     s.dot(a, b, INK, 7)
-    s.text(a + 14, b - 6, t['cross'], at='start', bold=True)
+    s.text(a + 20, b + 6, t['cross'], at='start', bold=True)
     return s
 
 

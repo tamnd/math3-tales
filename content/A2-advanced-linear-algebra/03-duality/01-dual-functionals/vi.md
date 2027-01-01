@@ -5,17 +5,17 @@ quote: "Đồng hồ 212 chỉ số 0 đã ba mươi năm nay. Hoặc bên trong
 by: "Lời ghi trong sổ của bác ghi số"
 ---
 
-Ở cuối gian hầm sâu nhất của Xưởng Tối có một bức tường, và trên tường treo bốn trăm chiếc đồng hồ đo bằng đồng thau. Chúng thuộc về đủ mọi cỗ máy trong xưởng. Chưa ai nhìn thấy cả bốn trăm chiếc cùng một lúc, vì ánh đèn chỉ soi được chừng ba bước chân, mà bức tường thì cao như vách nhà thờ. Tối nào bác ghi số cũng vác thang và kẹp sổ đến đây. Bác trèo lên, nhìn mặt số, đọc to một con số, ghi vào sổ, rồi trèo sang chiếc bên cạnh. Bác ăn lương theo từng con số, nên không phí lời vào việc gì khác.
+Ở cuối gian hầm sâu nhất của Xưởng Tối có một bức tường, và trên tường treo bốn trăm chiếc đồng hồ đo bằng đồng thau. Chúng là của đủ loại máy trong xưởng. Chưa ai nhìn thấy cả bốn trăm chiếc cùng một lúc, vì ánh đèn chỉ soi được chừng ba bước chân, mà bức tường thì cao như vách nhà thờ. Tối nào bác ghi số cũng vác thang và kẹp sổ đến đây. Bác trèo lên, nhìn mặt số, đọc to một con số, ghi vào sổ, rồi trèo sang chiếc bên cạnh. Bác ăn lương theo từng con số, nên không phí lời vào việc gì khác.
 
 Trước bức tường là một cỗ máy có hai tay gạt. Giáo sư Abel dẫn Alice và Oliver xuống để đẩy thử, và Oliver xung phong. Lần đầu, cậu đẩy mỗi tay gạt lên một nấc. Tít trên cao, bác ghi số nhìn đồng hồ số 19 rồi đọc: "Ba." Oliver kéo hai tay gạt về chỗ cũ và lần này chỉ đẩy tay trái, ba nấc liền. "Ba," bác lại đọc. Lần cuối, cậu đẩy tay trái lên hai nấc và kéo tay phải lùi một nấc. Cả cỗ máy rung lên bần bật. Bồ hóng trên trần rơi lả tả, còn chiếc mũ của giáo sư văng khỏi đầu, lăn tuốt vào gầm nồi hơi.
 
-"Không," bác ghi số đọc, rồi viết: *0, không có gì xảy ra*.
+"Số không," bác ghi số đọc, rồi viết: *0, không có gì xảy ra*.
 
 Oliver nhìn chiếc mũ, rồi nhìn đồng hồ. Một cú đẩy làm bay cả mũ giáo sư, sao đồng hồ lại không hay biết? Và nếu đến thế mà nó còn không thấy, thì rốt cuộc nó thấy gì?
 
 ## Chỉ cần hai cú đẩy
 
-Một **cú đẩy** là một cặp số: số nấc của tay gạt trái và số nấc của tay gạt phải, đếm từ vị trí nghỉ. Kéo lùi thì mang dấu trừ. Vậy cú đẩy thứ ba của Oliver là $(2;\ -1)$.
+Một **cú đẩy** là một cặp số: số nấc của tay gạt trái và số nấc của tay gạt phải, đếm từ vị trí nghỉ. Kéo lùi thì mang dấu trừ. Tay gạt cũng dừng được ở giữa hai nấc, nên có cả nửa nấc và một phần ba nấc. Vậy cú đẩy thứ ba của Oliver là $(2;\ -1)$.
 
 ![Hình 1. Cỗ máy có hai tay gạt, phía trên là đồng hồ số 19. Cả hai tay gạt đang ở nấc 1.](figs/01-vi.svg)
 
@@ -28,7 +28,7 @@ Alice muốn biết đồng hồ số 19 tính theo quy tắc nào, mà thử h�
 | $(2;\ -1)$ | trái hai lần, phải lùi một lần | $1+1-2$ | 0 |
 | $(2;\ 2)$ | cú đẩy $(1;\ 1)$ làm hai lần | $3+3$ | 6 |
 
-Vậy với cú đẩy $(x;\ y)$, đồng hồ chỉ $x+2y$. Chỉ hai lần thử mà Alice biết được như thế, là nhờ đồng hồ có hai nết tốt. Nối hai cú đẩy thành một, nó chỉ đúng tổng của hai số chỉ. Phóng một cú đẩy lên $c$ lần, số chỉ cũng lớn lên $c$ lần. Hai nết ấy có sẵn từ lúc người thợ lắp đồng hồ, và ở đây ta tin lời người thợ.
+Vậy với cú đẩy $(x;\ y)$, đồng hồ chỉ $x+2y$. Chỉ hai lần thử mà Alice biết được như thế, là nhờ đồng hồ có hai nết tốt. Nối hai cú đẩy thành một, nó chỉ đúng tổng của hai số chỉ. Nhân một cú đẩy lên $c$ lần, số chỉ cũng được nhân lên $c$ lần. Ta sẽ nói gọn là đồng hồ *công bằng* với phép cộng và phép nhân lên. Hai nết ấy có sẵn từ lúc người thợ lắp đồng hồ, và ở đây ta tin lời người thợ.
 
 Một dụng cụ có đủ hai nết ấy gọi là một **phiếm hàm tuyến tính**. Người ta đặt tên cho nó bằng một chữ cái Hy Lạp, chẳng hạn $\varphi$ (đọc là "phi"). Nếu $v$ là một cú đẩy thì $\varphi(v)$ là con số mà đồng hồ chỉ ra, và hai nết tốt được viết là $\varphi(u+v)=\varphi(u)+\varphi(v)$ và $\varphi(cv)=c\,\varphi(v)$. Hai con số của đồng hồ 19 có thể viết thành một hàng, rồi nhân hàng ấy với cú đẩy như trong mọi phép nhân ma trận:
 
@@ -40,7 +40,7 @@ Máy có mười tay gạt thì cũng vậy. Bạn đẩy riêng từng tay mộ
 
 Oliver tìm được một mẩu phấn. "Hai con số là 1 và 2," cậu bảo. "Thế thì đồng hồ 19 chính là cú đẩy $(1;\ 2)$." Cậu vẽ một mũi tên lên tường và đề số *19* bên cạnh.
 
-Trông cũng có lý, vì cả hai đều là cặp số. Nhưng cú đẩy là việc ta làm được: nó dời hai tay gạt đi. Đồng hồ thì chẳng dời được gì. Nó giống một câu hỏi, chờ một cú đẩy đến rồi đáp lại bằng một con số. Nói cách khác, nó là một hàm số trên không gian các cú đẩy, chứ không nằm trong số các cú đẩy.
+Trông cũng có lý, vì cả hai đều là cặp số. Nhưng cú đẩy là việc ta làm được: nó dời hai tay gạt đi. Đồng hồ thì chẳng dời được gì. Nó chờ một cú đẩy đến rồi cho ra một con số. Nói cách khác, nó là một hàm số trên không gian các cú đẩy, chứ không nằm trong số các cú đẩy.
 
 Giáo sư lấy một chiếc giũa ra để chỉ cho hai bạn thấy chỗ khác nhau. Ông giũa thêm những khấc mới vào giữa các khấc cũ của tay gạt phải, thế là tay phải có nửa nấc. Cỗ máy vẫn vậy, các cú đẩy và đồng hồ cũng vẫn vậy, chỉ cách đếm là mới. Cú đẩy $(1;\ 1)$ bây giờ phải viết là $(1;\ 2)$, vì một nấc cũ bên phải bằng hai nửa nấc. Còn đồng hồ 19 thì sao? Mỗi nửa nấc bên phải chỉ làm kim nhích thêm 1 chứ không phải 2. Vậy hàng số của nó bây giờ là $(1\ \ 1)$, và với cú đẩy của chúng ta nó chỉ $1\cdot1+1\cdot2=3$, y như trước.
 
@@ -50,26 +50,26 @@ Nếu là một cú đẩy, mũi tên của Oliver đã phải thành $(1;\ 4)$ 
 
 ## Đồng hồ nhìn thấy những đường thẳng
 
-Không vẽ đồng hồ thành mũi tên thì vẽ thành gì? Ta hãy đánh dấu mọi cú đẩy khiến đồng hồ 19 chỉ số 3. Đó là $(1;\ 1)$, $(3;\ 0)$, $(5;\ -1)$ và tất cả những gì ở giữa. Chúng nằm trên đường thẳng $x+2y=3$. Những cú đẩy có số chỉ 2 nằm trên một đường khác, những cú có số chỉ 0 lại nằm trên một đường khác nữa. Các đường ấy song song, và từ số nguyên này sang số nguyên kế tiếp, khoảng cách đều bằng nhau. Chồng đường thẳng ấy chính là chân dung của đồng hồ. Mỗi cú đẩy bắt đầu từ $(0;\ 0)$. Muốn đọc nó, bạn đếm xem nó cắt qua bao nhiêu đường, đi ngược thì tính dấu trừ.
+Không vẽ đồng hồ thành mũi tên thì vẽ thành gì? Ta hãy đánh dấu mọi cú đẩy khiến đồng hồ 19 chỉ số 3. Đó là $(1;\ 1)$, $(3;\ 0)$, $(5;\ -1)$ và mọi cú khác nằm trên đường thẳng đi qua ba điểm ấy, $x+2y=3$. Những cú đẩy có số chỉ 2 nằm trên một đường khác, những cú có số chỉ 0 lại nằm trên một đường khác nữa. Các đường ấy song song, và từ số nguyên này sang số nguyên kế tiếp, khoảng cách đều bằng nhau. Chồng đường thẳng ấy chính là chân dung của đồng hồ. Mỗi cú đẩy bắt đầu từ $(0;\ 0)$, trên đường số 0. Muốn đọc một cú đẩy, bạn đếm các đường từ đó đến đầu mũi tên, kể cả đường mà mũi tên dừng lại. Mũi tên dừng đúng giữa đường số 3 và đường số 4 thì số chỉ là $3\frac12$. Mũi tên đi sang phía bên kia đường số 0 thì con số mang dấu trừ.
 
 ![Hình 3. Đồng hồ 19 là một chồng đường thẳng. Hai cú đẩy (1; 1) và (3; 0) cùng dừng ở đường số 3. Cú đẩy (2; −1) nằm dọc theo đường số 0 và không cắt qua đường nào.](figs/03-vi.svg)
 
-Chuyện chiếc mũ thế là có lời giải. Cú đẩy $(2;\ -1)$ chạy dọc theo đường số 0. Nó mạnh thật, nhưng đồng hồ 19 chỉ đếm những đường bị cắt, mà cú này chẳng cắt đường nào. Đồng hồ phân biệt được hai cú đẩy khi và chỉ khi chúng dừng ở hai đường khác nhau. Với $(1;\ 1)$ và $(3;\ 0)$, nó cho cùng một số, và hiệu của chúng là $(3;\ 0)-(1;\ 1)=(2;\ -1)$, đúng cú đẩy mà nó không nhìn thấy.
+Chuyện chiếc mũ thế là có lời giải. Cú đẩy $(2;\ -1)$ chạy dọc theo đường số 0. Nó mạnh thật, nhưng chẳng bao giờ sang tới một đường khác, nên đồng hồ 19 không có gì để đếm. Đồng hồ phân biệt được hai cú đẩy khi và chỉ khi chúng dừng ở hai đường khác nhau. Với $(1;\ 1)$ và $(3;\ 0)$, nó cho cùng một số, và hiệu của chúng là $(3;\ 0)-(1;\ 1)=(2;\ -1)$, đúng cú đẩy mà nó không nhìn thấy.
 
-Những cú đẩy có số chỉ 0 họp thành một thứ bạn đã quen từ bài ánh xạ tuyến tính: đó là **hạt nhân** của $\varphi$. Ở đây hạt nhân là một đường thẳng trong mặt phẳng, tức là kém mặt phẳng một chiều. Kém hơn nữa thì không được, vì mọi điều đồng hồ nói ra chỉ gói trong một con số. Mặt khác, đồng hồ nào chỉ được một số khác 0, dù chỉ với một cú đẩy, thì cũng chỉ được mọi số. Cú $(1;\ 1)$ cho 3, nên $\frac13$ cú ấy cho 1, và $\frac73$ cú ấy cho 7. Theo cách nói của Chương 2, bóng của các cú đẩy chiếu dọc theo hạt nhân ghép vừa khít với các con số, một bóng một số, nên hạt nhân có **đối chiều** 1.
+Những cú đẩy có số chỉ 0 họp thành một thứ bạn đã quen từ bài ánh xạ tuyến tính: đó là **hạt nhân** của $\varphi$. Ở đây hạt nhân là một đường thẳng trong mặt phẳng, tức là kém mặt phẳng một chiều. Kém hơn nữa thì không được, vì mọi điều đồng hồ nói ra chỉ gói trong một con số. Mặt khác, đồng hồ nào đã có lần rời số 0, dù nhờ một cú đẩy thôi, thì số nào kim cũng trỏ tới được. Cú $(1;\ 1)$ cho 3, nên $\frac13$ cú ấy cho 1, và $\frac73$ cú ấy cho 7. Ở Chương 2 ta đã nhìn dọc theo một đường thẳng, và những cú đẩy chỉ hơn kém nhau một đoạn của đường ấy thì có chung một cái bóng. Bây giờ ta nhìn dọc theo hạt nhân. Mọi cú đẩy trên đường số 3 có chung một bóng, mọi cú trên đường số 4 có chung một bóng khác, và mỗi bóng mang một con số riêng. Một con số là đủ để gọi tên một cái bóng, và vì thế người ta nói hạt nhân có **đối chiều** 1.
 
 ::: {.verse}
 **Đồng hồ mười chín**
 
 | Đẩy sao rung cả gian nhà,
 | Mũ văng, bụi đổ, tôi là số không.
-| Dọc theo đường của tôi trông,
-| Dù đi nghìn dặm cũng không thấy gì.
+| Dọc theo đường kẻ chạy rông,
+| Dù đi nghìn dặm, tôi trông thấy gì?
 |
 | Nhẹ như chuột nhắt bước đi,
-| Cắt qua một vạch, kim thì nhích lên.
-| Đừng tra tôi họ với tên:
-| Tôi đi đếm vạch, xong bèn nghỉ ngơi.
+| Cắt qua một vạch, tức thì kim lên.
+| Hỏi tôi ai đẩy, tôi quên,
+| Bao nhiêu vạch cắt, tôi liền báo ngay.
 :::
 
 ## Bức tường cũng là một không gian
@@ -78,9 +78,9 @@ Phía sau tường, có thể nối dây từ hai đồng hồ vào chung một 
 
 $$(\varphi+\psi)(v)=\varphi(v)+\psi(v),\qquad (c\,\varphi)(v)=c\cdot\varphi(v)$$
 
-Vậy là đồng hồ cũng cộng được với nhau và cũng nhân lên được, đúng điều người ta đòi hỏi ở những thứ sống trong một không gian vector. Vector 0 của không gian này là chiếc đồng hồ có kim bị đóng đinh ở số 0. Tất cả các phiếm hàm tuyến tính trên không gian $V$ họp thành **không gian đối ngẫu** $V^{*}$ (đọc là "V sao"). Với cỗ máy hai tay gạt, đó là tất cả các hàng $(a\ \ b)$. Đồng hồ 19 bằng $\alpha+2\beta$ và là một phần tử của không gian ấy. Nó là vector của $V^{*}$, nhưng vẫn không phải vector của $V$. "Đối ngẫu" nghĩa là đi thành đôi: mỗi không gian các cú đẩy sánh đôi với một không gian các đồng hồ.
+Vậy là đồng hồ cũng cộng được với nhau và cũng nhân lên được, đúng điều người ta đòi hỏi ở các phần tử của một không gian vector. Vector 0 của không gian này là chiếc đồng hồ có kim bị đóng đinh ở số 0. Tất cả các phiếm hàm tuyến tính trên không gian $V$ họp thành **không gian đối ngẫu** $V^{*}$ (đọc là "V sao"). Với cỗ máy hai tay gạt, đó là tất cả các hàng $(a\ \ b)$. Đồng hồ 19 bằng $\alpha+2\beta$ và là một phần tử của không gian ấy. Nó là vector của $V^{*}$, nhưng vẫn không phải vector của $V$. "Đối ngẫu" nghĩa là đi thành đôi: mỗi không gian các cú đẩy sánh đôi với một không gian các đồng hồ.
 
-![Hình 4. Bên trái: x có các đường đứng, y có các đường ngang, và các đường của tổng x + y đi qua các góc ô. Bên phải: gấp đôi đồng hồ 19 thì các đường xít lại, cách nhau chỉ còn một nửa.](figs/04-vi.svg)
+![Hình 4. Bên trái: x có các đường đứng, y có các đường ngang, và các đường của tổng x + y đi qua các góc ô. Bên phải: bản gấp đôi của đồng hồ 19 có mọi đường, cả đường xanh lẫn đường đứt nét ở giữa, nên khoảng cách giữa các đường còn một nửa.](figs/04-vi.svg)
 
 Nửa bên phải của hình có một điều hơi lạ. Mũi tên gấp đôi thì dài ra. Đồng hồ gấp đôi thì dày lên: các đường nằm sát nhau hơn, nên cùng một cú đẩy mà cắt qua số đường nhiều gấp đôi.
 
@@ -98,7 +98,7 @@ Oliver bắt đầu thấy đâu đâu cũng là đồng hồ, và thứ gì c�
 | Tấm biển, tức là ma trận vuông | vết, tổng các số trên đường chéo chính | Có |
 | Tấm biển có từ hai hàng trở lên | định thức | Không. Với $2$ hàng, tấm biển gấp đôi thì định thức gấp bốn |
 
-Các con số ở đây lấy từ một trường $F$. Chúng có thể là giờ trên chiếc đồng hồ chỉ có năm giờ, nơi mà ở Chương 1 ta đã thấy vẫn cộng, nhân và chia được. Phiếm hàm tuyến tính bao giờ cũng là một ánh xạ tuyến tính từ $V$ vào $F$. Riêng bức vẽ có các đường cách đều thì cần đến số thực.
+Các con số ở đây lấy từ một trường $F$. Chúng có thể là giờ trên chiếc đồng hồ chỉ có năm giờ, nơi mà ở Chương 1 ta đã thấy vẫn cộng, nhân và chia được. Phiếm hàm tuyến tính bao giờ cũng là một ánh xạ tuyến tính từ $V$ vào $F$. Riêng với diện tích dưới đường cong và bức vẽ có các đường cách đều, ta dùng số thực, vì mặt đồng hồ năm giờ không có cả hai thứ ấy.
 
 Thật ra bạn đã gặp đồng hồ từ lâu mà không biết. Mỗi phương trình trong một hệ phương trình tuyến tính là một lời đặt hàng số chỉ. "$x+2y=3$ và $x-y=0$" có nghĩa là: hãy tìm cú đẩy làm đồng hồ 19 chỉ 3 và làm một đồng hồ khác chỉ 0. Mỗi đồng hồ cho phép một đường thẳng. Chỗ hai đường cắt nhau làm cả hai cùng vừa lòng.
 
@@ -108,15 +108,15 @@ Thật ra bạn đã gặp đồng hồ từ lâu mà không biết. Mỗi phư�
 
 ![Hình 6. Từ chiếc mũ rơi đến không gian của những đồng hồ.](figs/06-vi.svg)
 
-Bác ghi số ở trên thang đã nghe hết. Trong dòng *0, không có gì xảy ra*, bác gạch đi mấy chữ, và giờ sổ chỉ còn: *0*. Đồng hồ cũng chỉ hứa có vậy.
+Bác ghi số ở trên thang đã nghe hết. Trong dòng *0, không có gì xảy ra*, bác gạch đi mấy chữ, và giờ trong sổ còn lại: *0*.
 
 ::: {.verse}
 **Số 0 nói gì**
 
 | Số không chẳng bảo: "Bình yên",
 | Cũng không dám nói: "Khắp miền vắng tanh".
-| Nó thưa một tiếng ngọn ngành:
-| "Thứ tôi biết đếm, lần này không qua."
+| Nó thưa một tiếng rành rành:
+| "Đường tôi chẳng cắt, tôi đành báo không."
 :::
 
 Một đồng hồ không đủ để biết trọn một cú đẩy. Ở hình cuối, hai chiếc là đủ, nhưng ta phải dò tìm chỗ hai đường xiên cắt nhau. Liệu có thể chế ra hai đồng hồ khéo đến mức mỗi chiếc chỉ trông đúng một thứ, còn thứ kia để hàng xóm lo?
@@ -156,6 +156,6 @@ Ký hiệu $\varphi:V\to F$ đọc là "phi nhận một vector và trả ra m�
 
 ## Ghi chú lịch sử
 
-**Ai đặt cái tên này?** Đầu thế kỷ hai mươi, người ta cần một cái tên cho loại hàm nuốt vào cả một hàm số rồi trả ra một con số. Vito Volterra, người Ý, gọi chúng là "hàm của các đường". MacTutor viết rằng nhà toán học Pháp Jacques Hadamard đưa ra từ *functional*, tiếng Việt là phiếm hàm, và những bài giảng về phép tính biến phân ông in năm 1910 đã góp phần đặt nền cho giải tích hàm. Bộ sưu tập của Jeff Miller về những lần đầu xuất hiện của các từ toán học thì dè dặt hơn. Năm 1906, Maurice Fréchet, một học trò của Hadamard, nhường công ấy cho thầy. Nhưng trong bài báo mà ông dẫn ra, từ này chỉ là tính từ, trong cụm "opération fonctionnelle". Vậy có lẽ chính người học trò đã làm ra danh từ ấy mà không kể công.
+**Ai đặt cái tên này?** Đầu thế kỷ hai mươi, người ta cần một cái tên cho loại hàm nuốt vào cả một hàm số rồi trả ra một con số. Vito Volterra, người Ý, gọi chúng là "hàm của các đường". MacTutor viết rằng nhà toán học Pháp Jacques Hadamard đưa ra từ *functional*, tiếng Việt là phiếm hàm, và những bài giảng về phép tính biến phân ông in năm 1910 đã góp phần đặt nền cho giải tích hàm. Bộ sưu tập của Jeff Miller về những lần đầu xuất hiện của các từ toán học thì dè dặt hơn. Năm 1906, Maurice Fréchet, một học trò của Hadamard, nhường công ấy cho thầy. Nhưng trong bài báo mà ông dẫn ra, từ này chỉ là tính từ, trong cụm "opération fonctionnelle". Vì vậy chưa thể nói chắc ai là người đầu tiên dùng danh từ ấy.
 
 *Nguồn: MacTutor History of Mathematics Archive, "Jacques Hadamard", và Jeff Miller cùng các cộng tác viên, "Earliest Known Uses of Some of the Words of Mathematics (F)", cùng kho tư liệu.*

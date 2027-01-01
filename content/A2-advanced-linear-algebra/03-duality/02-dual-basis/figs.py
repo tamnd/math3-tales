@@ -8,28 +8,28 @@ TEXT = {
         rod1='rod 1', rod2='rod 2', old2='old rod 2', new2='new rod 2', left='left handle', right='right handle', pull='one pull', stand='(3, 1)', back='rod 2, backwards',
         g1='Gauge 1: x − y', g2='Gauge 2: −x + 2y', h1='New gauge 1: x/2', pair1='With the old rod 2', pair2='With the new rod 2',
         gauges='gauges', rods='rods', readings='readings', coefficient='coefficient of', mixture='mixture of three gauges', missed='missed', sigma='value at 1: looks at all',
-        road=[('Two rods', 'a basis of pushes'), ('One and nought', 'own rod 1, other rod 0'), ('Inverse matrix', 'its rows are gauges'),
-              ('Borrowed rod', 'new neighbour, new gauge'), ('All gauges', 'mixtures of the two'), ('Endless shelf', 'coordinates miss some')],
+        road=[('Two rods', 'b₁ = (2, 1), b₂ = (1, 1)'), ('Dual basis', 'x − y and −x + 2y'), ('Inverse matrix', 'rows (1 −1) and (−1 2)'),
+              ('Borrowed rod', 'x − y becomes x/2'), ('All gauges', 'x + 2y = 4φ₁ + 3φ₂'), ('Endless shelf', 'the value at 1 is missing')],
         titles=['Two rods with arrows to two handles. Rod 1 moves them by 2 and 1 notches, rod 2 by 1 and 1',
                 'A path in the plane: two arrows (2, 1) lead to (4, 2), then one arrow back by (1, 1) leads to (3, 1)',
                 'Two planes with both rods. Left the lines of gauge 1 along rod 2, right the lines of gauge 2 along rod 1',
                 'The matrix with rows 1 −1 and −1 2 times the matrix with columns (2, 1) and (1, 1) is the identity matrix',
                 'Two planes with rod 1. Left the slanting lines x − y, right the upright lines of x/2 along the new rod (0, 1)',
                 'A row of boxes for the coefficients of 1, t, t², t³, t⁴, t⁵. A mixture reaches the first three, the value at 1 reaches all',
-                'Six steps: two rods, one and nought, inverse matrix, borrowed rod, all gauges, endless shelf']),
+                'Six steps with an example each: two rods, dual basis, inverse matrix, borrowed rod, all gauges, endless shelf']),
     'vi': dict(
         rod1='thanh 1', rod2='thanh 2', old2='thanh 2 cũ', new2='thanh 2 mới', left='tay gạt trái', right='tay gạt phải', pull='kéo một lần', stand='(3; 1)', back='thanh 2, đi ngược',
         g1='Đồng hồ 1: x − y', g2='Đồng hồ 2: −x + 2y', h1='Đồng hồ 1 mới: x/2', pair1='Với thanh 2 cũ', pair2='Với thanh 2 mới',
         gauges='đồng hồ', rods='thanh nối', readings='số chỉ', coefficient='hệ số của', mixture='tổ hợp của ba đồng hồ', missed='bỏ sót', sigma='giá trị tại 1: nhìn tất cả',
-        road=[('Hai thanh nối', 'một cơ sở'), ('Một và không', 'mình 1, hàng xóm 0'), ('Ma trận nghịch đảo', 'hàng là đồng hồ'),
-              ('Thanh bị mượn', 'thay một là sai'), ('Mọi đồng hồ', 'tổ hợp của hai chiếc'), ('Kệ vô tận', 'tọa độ không đủ')],
+        road=[('Hai thanh nối', 'b₁ = (2; 1), b₂ = (1; 1)'), ('Cơ sở đối ngẫu', 'x − y và −x + 2y'), ('Ma trận nghịch đảo', 'hàng (1 −1) và (−1 2)'),
+              ('Thanh bị mượn', 'x − y đổi thành x/2'), ('Mọi đồng hồ', 'x + 2y = 4φ₁ + 3φ₂'), ('Kệ vô tận', 'còn thiếu giá trị tại 1')],
         titles=['Hai thanh nối có mũi tên đến hai tay gạt. Thanh 1 làm chúng đi 2 và 1 nấc, thanh 2 làm chúng đi 1 và 1 nấc',
                 'Một đường đi trên mặt phẳng: hai mũi tên (2; 1) dẫn đến (4; 2), rồi một mũi tên lùi (1; 1) dẫn về (3; 1)',
                 'Hai mặt phẳng có cả hai thanh nối. Bên trái các đường của đồng hồ 1 chạy dọc theo thanh 2, bên phải các đường của đồng hồ 2 chạy dọc theo thanh 1',
                 'Ma trận có hai hàng 1 −1 và −1 2 nhân với ma trận có hai cột (2; 1) và (1; 1) được ma trận đơn vị',
                 'Hai mặt phẳng có thanh 1. Bên trái là các đường xiên x − y, bên phải là các đường đứng của x/2, dọc theo thanh mới (0; 1)',
                 'Một dãy ô cho các hệ số của 1, t, t², t³, t⁴, t⁵. Tổ hợp chỉ với tới ba ô đầu, giá trị tại 1 với tới mọi ô',
-                'Sáu bước: hai thanh nối, một và không, ma trận nghịch đảo, thanh bị mượn, mọi đồng hồ, kệ vô tận']),
+                'Sáu bước, mỗi bước một ví dụ: hai thanh nối, cơ sở đối ngẫu, ma trận nghịch đảo, thanh bị mượn, mọi đồng hồ, kệ vô tận']),
 }
 
 
@@ -128,25 +128,28 @@ def swap(t, num):
     s.text(174, 356, t['g1'], bold=True)
     s.text(524, 356, t['h1'], bold=True)
     panel(s, t, num, 100, G1, t['pair1'], ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (ROD2, GREEN, 'old2', -8, -8, 'end')))
-    panel(s, t, num, 450, H1, t['pair2'], ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (NEW, GREEN, 'new2', -8, -4, 'end')))
+    p = panel(s, t, num, 450, H1, t['pair2'], ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (NEW, GREEN, 'new2', 8, -8, 'start')))
+    x, y = p(2, 0)
+    s.rect(x - 8, y + 4, 16, 17, '#fff')
+    s.text(x, y + 18, num(2), size=15, color=GREY)
     return s
 
 
 def shelf(t, num):
     s = Sheet(700, 300)
-    s.text(645, 158, t['coefficient'], size=15)
+    s.text(112, 197, t['coefficient'], at='end', size=15)
     for k, name in enumerate(('1', 't', 't²', 't³', 't⁴', 't⁵')):
-        x = 40 + 96 * k
-        s.cell(x, 170, 76, 44, name, ORANGE if k < 3 else SAND, .25 if k < 3 else 1, bold=True)
-        s.line(x + 38, 218, 340, 262, BLUE, 2)
+        x = 124 + 88 * k
+        s.cell(x, 170, 70, 44, name, ORANGE if k < 3 else SAND, .25 if k < 3 else 1, bold=True)
+        s.line(x + 35, 218, 390, 262, BLUE, 2)
         if k < 3:
-            s.line(x + 38, 166, 174, 72, ORANGE, 2.5)
-    s.text(648, 198, '…', size=22)
-    s.line(650, 218, 340, 262, BLUE, 2, '5 5')
-    s.text(174, 60, t['mixture'], bold=True)
-    s.text(462, 128, t['missed'], italic=True)
-    s.path('M334 166V140H590V166', stroke=GREY, width=1.5)
-    s.text(340, 286, t['sigma'], bold=True)
+            s.line(x + 35, 166, 247, 72, ORANGE, 2.5)
+    s.text(668, 198, '…', size=22)
+    s.line(668, 218, 390, 262, BLUE, 2, '5 5')
+    s.text(247, 60, t['mixture'], bold=True)
+    s.text(511, 128, t['missed'], italic=True)
+    s.path('M388 166V140H634V166', stroke=GREY, width=1.5)
+    s.text(390, 286, t['sigma'], bold=True)
     return s
 
 

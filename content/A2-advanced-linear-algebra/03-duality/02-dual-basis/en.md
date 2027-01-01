@@ -7,7 +7,7 @@ by: "Small plate under a gauge"
 
 "Two," said the meter reader. "Minus one."
 
-He had read two small gauges that hang to the right of gauge 19, and he was already writing. Alice looked at the machine. Since the morning two long rods were bolted over the handles, so that one can work both handles from the gallery. One pull on rod 1 moves the left handle two notches forward and the right handle one notch. One pull on rod 2 moves each handle one notch. In the night somebody had played with the rods, and now the left handle stood at 3 and the right one at 1.
+He had read two small gauges that hang to the right of gauge 19, and he was already writing. Alice looked at the machine. Overnight somebody had bolted two long rods over the handles, so that one can work both handles from the gallery. One pull on rod 1 moves the left handle two notches forward and the right handle one notch. One pull on rod 2 moves each handle one notch. Whoever it was had also tried the rods and gone home, and now the left handle stood at 3 and the right one at 1.
 
 "Three and one," said Oliver. "Not two and minus one. He must have read the wrong gauges."
 
@@ -36,7 +36,7 @@ It is time to look at what is written under the two gauges. The first one shows 
 | $x-y$ | **1** | **0** | 2 |
 | $-x+2y$ | **0** | **1** | $-1$ |
 
-Look at the fat numbers. The gauge $x-y$ shows 1 for its own rod and 0 for the other. And a gauge is fair to sums. For $a$ pulls on rod 1 and $b$ pulls on rod 2 it must show $a\cdot1+b\cdot0$, and this is $a$. It counts the pulls of rod 1 and is deaf to rod 2. Its neighbour does the same the other way round.
+Look at the bold numbers. The gauge $x-y$ shows 1 for its own rod and 0 for the other. And a gauge is fair to sums. For $a$ pulls on rod 1 and $b$ pulls on rod 2 it must show $a\cdot1+b\cdot0$, and this is $a$. It counts the pulls of rod 1 and is blind to rod 2. Its neighbour does the same the other way round.
 
 Two such gauges are called the **dual basis** of $b_1,b_2$. One writes $\varphi_1$ and $\varphi_2$ for them, and all their good behaviour stands in one line:
 
@@ -46,13 +46,13 @@ The right side has a short name, $\delta_{ij}$, the Kronecker delta. So $\varphi
 
 ## How to build one
 
-The gauge for rod 1 has the form $px+qy$. It must show 1 for $(2,1)$ and 0 for $(1,1)$. These are two wishes, $2p+q=1$ and $p+q=0$, and they give $p=1$, $q=-1$. For rod 2 the wishes are $2p+q=0$ and $p+q=1$, and they give $p=-1$, $q=2$. One has to solve this only once. After that the gauges answer for each push.
+The gauge for rod 1 has the form $px+qy$. It must show 1 for $(2,1)$ and 0 for $(1,1)$. These are two conditions, $2p+q=1$ and $p+q=0$, and they give $p=1$, $q=-1$. For rod 2 the conditions are $2p+q=0$ and $p+q=1$, and they give $p=-1$, $q=2$. One has to solve this only once. After that the gauges answer for each push.
 
 The pictures of the two gauges show the same thing without a calculation.
 
 ![Figure 3. Left: the lines of gauge 1 run along rod 2, and rod 1 ends on line 1. Right: the lines of gauge 2 run along rod 1, and rod 2 ends on line 1.](figs/03-en.svg)
 
-Gauge 1 must not see rod 2, so its line 0 runs along rod 2. That gives the direction of all its lines. It must show 1 for rod 1, so line 1 goes through the tip of rod 1, and that gives the distance. Then no freedom is left.
+Gauge 1 must not see rod 2, so its line 0 runs along rod 2. That gives the direction of all its lines. It must show 1 for rod 1, so line 1 goes through the tip of rod 1, and that gives the distance.
 
 If the rods are the columns of a matrix and the gauges are the rows of another, all four conditions become one product:
 
@@ -74,7 +74,7 @@ He pulled rod 1 twice. The handles went to $(4,2)$, and with the new rod 2 only 
 
 $$(3,1)=\tfrac32\,(2,1)-\tfrac12\,(0,1)$$
 
-How can gauge 1 be wrong, when only its neighbour was changed? Look at its two duties again. It must show 1 for rod 1, and it still does. But it must also show 0 for rod 2, and for the new rod $(0,1)$ it shows $-1$. The gauge for rod 1 belongs to the whole basis. Half of its work is to be deaf to all the *other* rods. The right gauges for the new pair are $\frac12x$ and $y-\frac12x$.
+How can gauge 1 be wrong, when only its neighbour was changed? Look at its two duties again. It must show 1 for rod 1, and it still does. But it must also show 0 for rod 2, and for the new rod $(0,1)$ it shows $-1$. The gauge for rod 1 belongs to the whole basis. Half of its work is to be blind to all the *other* rods. The right gauges for the new pair are $\frac12x$ and $y-\frac12x$.
 
 | Gauge | rod 1, $(2,1)$ | old rod 2, $(1,1)$ | new rod 2, $(0,1)$ | at $(3,1)$ |
 |---|---:|---:|---:|---:|
@@ -84,15 +84,15 @@ How can gauge 1 be wrong, when only its neighbour was changed? Look at its two d
 
 ![Figure 5. Rod 1 is the same in both pictures. Its gauge is not, because its lines must run along the other rod.](figs/05-en.svg)
 
-That is why the small plate is there. A single push does not have "its" gauge. Only a whole basis has a dual basis.
+That is why the small plate is there. One rod alone does not settle what its gauge is. One must know all the rods of the basis.
 
 ::: {.verse}
 **The Neighbour**
 
 | I count the pulls of my own rod,
 | And for the other I am blind.
-| So if you change him, please don't nod
-| And say that I have changed my mind.
+| If after tea my count seems odd,
+| See what the boilerman left behind.
 |
 | My dial is clean, my hand is true,
 | I stand exactly where I stood.
@@ -108,9 +108,9 @@ $$4(x-y)+3(-x+2y)=x+2y$$
 
 It works, and it works for each gauge $\psi$. The mixture $\psi(b_1)\varphi_1+\psi(b_2)\varphi_2$ shows the same as $\psi$ for both rods, and all other pushes are made of the rods. So the dual basis makes the whole dual space. None of its members is superfluous: if some mixture $c\varphi_1+d\varphi_2$ is the nailed gauge, then it shows 0 for rod 1, but there it shows $c$, and for rod 2 it shows $d$. Both are 0. So the dual basis is really a basis of $V^{*}$.
 
-With $n$ rods the same words give $n$ gauges. A space of finite dimension and its dual space have the same dimension.
+With $n$ rods there are $n$ such gauges, and nobody has to solve equations to see it. Look at the amounts themselves. The push $(3,1)$ has the amounts 2 and $-1$, and the push $(3,2)$ has the amounts 1 and 1. Together they are the push $(6,3)$, made with $2+1=3$ pulls on rod 1 and $-1+1=0$ on rod 2. It must be so, because there is only one way to make a push from the rods: if one adds two pushes, the amounts of each rod add up. So "the amount of rod 1" is fair to sums, and to multiples in the same way, and it is a gauge. This holds for each rod of a basis, however many there are. So a space of finite dimension and its dual space have the same dimension.
 
-Is it always so? Think of the endless shelf of Chapter 1, where the recipes $1,t,t^2,\dots$ are a basis for all polynomials. For each power there is a gauge that shows its coefficient, and these gauges are independent. But look at the gauge $\sigma$ (say "sigma") that shows the value at $t=1$. This value is the sum of *all* coefficients. A mixture may use only finitely many coefficient gauges. If the last one is that of $t^{100}$, the mixture shows 0 for $t^{101}$. But $\sigma$ shows 1 there. So $\sigma$ is no mixture of coefficient gauges. On an endless shelf the coordinates are still gauges, but they do not make all the gauges.
+Is it always so? Think of the endless shelf of Chapter 1, where the recipes $1,t,t^2,\dots$ are a basis for all polynomials. For each power there is a gauge that shows its coefficient, and these gauges are independent. But look at the gauge $\sigma$ (say "sigma") that shows the value at $t=1$. This value is the sum of *all* coefficients. A mixture may use only finitely many coefficient gauges. If the last one is that of $t^{100}$, the mixture shows 0 for $t^{101}$. But $\sigma$ shows 1 there. So $\sigma$ is no mixture of coefficient gauges. On an endless shelf the coordinates are still gauges, but they do not make all the gauges. The same reason works for each infinite basis: take the gauge that shows 1 for every member of it.
 
 ![Figure 6. A mixture looks at finitely many coefficients and misses each later power. The value at 1 looks at all of them.](figs/06-en.svg)
 
@@ -118,7 +118,7 @@ Is it always so? Think of the endless shelf of Chapter 1, where the recipes $1,t
 
 A laboratory has the same question every day. In a glass there are two dyes, and nobody can pick them apart. One sends light through the glass and measures how much of it is kept. Suppose that in a thin solution each gram of the first dye keeps 2 units of the blue light and 1 of the red, and each gram of the second keeps 1 of each. Together the glass keeps 8 of the blue and 5 of the red. How much is there of each dye?
 
-Our two gauges answer at once: $8-5=3$ grams of the first and $-8+2\cdot5=2$ grams of the second. Check it: $3\cdot2+2\cdot1=8$ and $3\cdot1+2\cdot1=5$. Real instruments work with such rows. But remember the soup. If one of the dyes is replaced, *all* the rows must be calculated again.
+Our two gauges answer at once: $8-5=3$ grams of the first and $-8+2\cdot5=2$ grams of the second. Check it: $3\cdot2+2\cdot1=8$ and $3\cdot1+2\cdot1=5$. Real instruments work with such rows. But remember the soup. If one of the dyes is replaced, the row of the other dye may be wrong too, so one must look at *all* the rows again.
 
 ## The road so far
 
@@ -150,7 +150,7 @@ One thing remained open. The gauge $x-y$ and the push $(3,1)$ make the number 2 
 >
 > **Infinite dimension.** For an infinite basis the functionals $\varphi_i$ still exist and are linearly independent, but they do not span $V^{*}$.
 
-Read $\sum_{i=1}^{n}$ as "the sum of these terms for $i$ from 1 to $n$". The first formula takes a vector apart with gauges, and the second takes a gauge apart with vectors.
+Read $\sum_{i=1}^{n}$ as "the sum of these terms for $i$ from 1 to $n$". The first formula makes a vector from the rods, and its amounts are readings. The second makes a gauge from the dual basis, and its amounts are readings too.
 
 ## Alice's notebook
 
@@ -179,6 +179,6 @@ Read $\sum_{i=1}^{n}$ as "the sum of these terms for $i$ from 1 to $n$". The fir
 
 *Source: J. W. Gibbs, Elements of Vector Analysis, New Haven 1881, no. 38, scan of the Internet Archive.*
 
-**The banker with the delta.** The sign $\delta_{ij}$ bears the name of Leopold Kronecker. His biography at MacTutor tells that as a young man he went home from Berlin to manage the bank business of his mother's brother, and later a family estate. He worked on mathematics in his free hours, for his own enjoyment. In 1855 he came back to Berlin. He had enough money of his own and did not want a post at the university. So the sign that sorts the diagonal from the rest is named after a man who knew how to keep books.
+**The banker with the delta.** The sign $\delta_{ij}$ bears the name of Leopold Kronecker. His biography at MacTutor tells that as a young man he went home from Berlin to manage the bank business of his mother's brother, and later a family estate. He worked on mathematics in his free hours, for his own enjoyment. In 1855 he came back to Berlin. He had enough money of his own and did not want a post at the university.
 
 *Source: MacTutor History of Mathematics Archive, "Leopold Kronecker".*
