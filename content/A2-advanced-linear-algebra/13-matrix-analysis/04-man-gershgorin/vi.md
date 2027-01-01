@@ -41,7 +41,7 @@ Hãy coi mỗi số trong cú đẩy là một giọng nói, cỡ của số ấ
 
 $$1\cdot(-1)+5\cdot4+1\cdot1=5\cdot4$$
 
-Số $4$ được nhân với số trên đường chéo chính. Hai giọng kia có thể góp thêm vào, nhưng giọng nào cũng chỉ to nhiều nhất bằng $4$, lại được nhân với $1$ và $1$. Cộng cả hai thì chúng chỉ kéo được kết quả lệch khỏi $5\cdot4$ nhiều nhất là $(1+1)\cdot4$. Chia cho $4$, ta thấy trị riêng cách số trên đường chéo chính nhiều nhất là $2$. Ở đây hai giọng kia còn triệt tiêu lẫn nhau.
+Số $4$ được nhân với số trên đường chéo chính. Hai giọng kia có thể góp thêm vào, nhưng giọng nào cũng chỉ to nhiều nhất bằng $4$, lại được nhân với $1$ và $1$. Cộng cả hai thì chúng chỉ kéo được kết quả lệch khỏi $5\cdot4$ nhiều nhất là $(1+1)\cdot4$. Chia cho $4$, ta thấy trị riêng cách số trên đường chéo chính nhiều nhất là $2$.
 
 Lý lẽ này không dựa vào những con số cụ thể. Lấy một trị riêng $\lambda$ bất kỳ cùng cú đẩy $\mathbf v$ của nó, và gọi $v_i$ là giọng to nhất. Hàng thứ $i$ nói rằng
 
@@ -71,9 +71,7 @@ Cả một nhóm đĩa cũng theo luật ấy: nếu $k$ đĩa gộp lại khôn
 
 ## Rút ngắn sợi dây
 
-Có một sợi dây rút ngắn được mà chẳng mất gì. Đổi hàng thành cột thì tấm biển vẫn giữ nguyên các trị riêng, nên ta cũng có thể xét theo cột. Ở cột thứ nhất, bên cạnh số $10$ chỉ có $1+0$. Đĩa của nó trải từ $9$ đến $11$. Ở hai cột kia, bên cạnh số $5$ có $1+1=2$, bên cạnh số $1$ có $1+1=2$, nên hai đĩa chỉ đến $7$ và đến $3$ là hết. Đĩa của số $10$ đứng riêng, và trị riêng lớn nhất nằm ở đây.
-
-Còn một cách nữa. Cho mặt số thứ ba đếm theo đôi, tức là cú đẩy $(x;y;z)$ được ghi thành $(x;y;w)$ với $w=\frac z2$. Hàng thứ ba vốn cho $y+z$. Đếm theo đôi thì chỉ còn một nửa, mà $z$ là $2w$, nên mặt số thứ ba bây giờ chỉ $\frac12(y+2w)=\frac12y+w$. Hàng thứ nhất vốn cho $10x+y+z$, bây giờ là $10x+y+2w$. Cỗ máy vẫn là cỗ máy ấy, các trị riêng vẫn thế, nhưng tấm biển được ghi lại thành
+Muốn rút ngắn một sợi dây, ta có thể đổi đơn vị của một mặt số. Cho mặt số thứ ba đếm theo đôi, tức là cú đẩy $(x;y;z)$ được ghi thành $(x;y;w)$ với $w=\frac z2$. Hàng thứ ba vốn cho $y+z$. Đếm theo đôi thì chỉ còn một nửa, mà $z$ là $2w$, nên mặt số thứ ba bây giờ chỉ $\frac12(y+2w)=\frac12y+w$. Hàng thứ nhất vốn cho $10x+y+z$, bây giờ là $10x+y+2w$. Cỗ máy vẫn là cỗ máy ấy, các trị riêng vẫn thế, nhưng tấm biển được ghi lại thành
 
 $$\begin{pmatrix}10&1&2\\1&5&2\\0&\frac12&1\end{pmatrix}$$
 
@@ -149,7 +147,7 @@ Oliver nhìn chiếc bánh trắng xóa và quyết định là mình không đ�
 
 Cách đọc các ký hiệu: $a_{ij}$ là số ở hàng $i$, cột $j$, và $\sum_{j\ne i}$ là cộng qua mọi chỗ trong hàng trừ chỗ trên đường chéo chính. Đĩa là đường tròn kể cả phần bên trong. Kể cả bội nghĩa là nghiệm kép của đa thức đặc trưng được đếm là hai. $\Lambda$ có các trị riêng trên đường chéo chính và $0$ ở chỗ khác. Cỡ trong định lý Bauer và Fike là tổng hàng lớn nhất, như trong truyện. Cũng có thể dùng tổng cột lớn nhất, hoặc chuẩn ứng với độ dài.
 
-Các đĩa cũng dùng được theo cột, vì $A$ và ma trận chuyển vị của nó có cùng đa thức đặc trưng. Ma trận thực có thể có trị riêng phức, và chúng cũng nằm trong các đĩa.
+Các đĩa cũng dùng được theo cột, vì $A$ và ma trận chuyển vị của nó có cùng đa thức đặc trưng. Ở tấm biển đem ra đánh cược, cột thứ nhất có $1+0=1$ bên cạnh số $10$, nên trị riêng lớn nhất nằm giữa $9$ và $11$. Ma trận thực có thể có trị riêng phức, và chúng cũng nằm trong các đĩa.
 
 ## Sổ tay của Alice
 

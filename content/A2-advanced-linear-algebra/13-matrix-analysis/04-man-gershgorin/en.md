@@ -41,7 +41,7 @@ Think of each entry of the push as a voice, and of its size as the loudness. The
 
 $$1\cdot(-1)+5\cdot4+1\cdot1=5\cdot4$$
 
-The $4$ is multiplied by the diagonal entry. The other two voices may add something, but each is at most as loud as $4$, and they are multiplied by $1$ and $1$. So together they can push the result away from $5\cdot4$ by at most $(1+1)\cdot4$. Divide by the $4$: the eigenvalue is away from the diagonal entry by at most $2$. Here the two voices even cancel each other.
+The $4$ is multiplied by the diagonal entry. The other two voices may add something, but each is at most as loud as $4$, and they are multiplied by $1$ and $1$. So together they can push the result away from $5\cdot4$ by at most $(1+1)\cdot4$. Divide by the $4$: the eigenvalue is away from the diagonal entry by at most $2$.
 
 Nothing in this depends on the numbers. Take any eigenvalue $\lambda$ with a push $\mathbf v$, and let $v_i$ be the loudest voice. Row $i$ says
 
@@ -71,9 +71,7 @@ The same holds for a group: if $k$ discs together touch none of the others, ther
 
 ## Shorter strings
 
-One string can be made shorter for nothing. A plate and the plate with rows and columns exchanged have the same eigenvalues, so one may also go down the columns. The first column has only $1+0$ beside the $10$. Its disc reaches from $9$ to $11$. The other two columns have $1+1=2$ beside the $5$ and $1+1=2$ beside the $1$, so their discs end at $7$ and at $3$. The disc of $10$ stands apart, and the largest eigenvalue is in there.
-
-There is a second way. Let the third dial count in pairs, so that the push $(x,y,z)$ is written as $(x,y,w)$ with $w=\frac z2$. Row 3 gave $y+z$. In pairs this is half as much, and $z$ is $2w$, so the third dial now shows $\frac12(y+2w)=\frac12y+w$. Row 1 gave $10x+y+z$, and this is now $10x+y+2w$. The machine is the same and so are its eigenvalues, but the plate reads
+A string can be made shorter if one dial changes its unit. Let the third dial count in pairs, so that the push $(x,y,z)$ is written as $(x,y,w)$ with $w=\frac z2$. Row 3 gave $y+z$. In pairs this is half as much, and $z$ is $2w$, so the third dial now shows $\frac12(y+2w)=\frac12y+w$. Row 1 gave $10x+y+z$, and this is now $10x+y+2w$. The machine is the same and so are its eigenvalues, but the plate reads
 
 $$\begin{pmatrix}10&1&2\\1&5&2\\0&\frac12&1\end{pmatrix}$$
 
@@ -149,7 +147,7 @@ Oliver looked at the white sandwich and decided that he was not hungry. Alice wa
 
 How to read the signs: $a_{ij}$ is the number in row $i$ and column $j$, and $\sum_{j\ne i}$ adds over all places of the row but the diagonal. A disc is the circle with its inside. With multiplicity means that a double root of the characteristic polynomial counts as two. $\Lambda$ is a plate with the eigenvalues on the diagonal and $0$ elsewhere. The size in Bauer and Fike is the largest row sum, as in the story. It may also be the largest column sum or the norm that belongs to the length.
 
-The discs hold for the columns too, because $A$ and its transpose have the same characteristic polynomial. A real matrix may have complex eigenvalues, and they are in the discs as well.
+The discs hold for the columns too, because $A$ and its transpose have the same characteristic polynomial. In the plate of the bet the first column has $1+0=1$ beside the $10$, so the largest eigenvalue is between $9$ and $11$. A real matrix may have complex eigenvalues, and they are in the discs as well.
 
 ## Alice's notebook
 
