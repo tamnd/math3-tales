@@ -37,7 +37,7 @@ The question of the chapter: when the height changes from place to place, how mu
 | 10.5 | A volume from flat slices, and the principle of Cavalieri | A leaning pile holds more than a straight one | The pile in the corner with the volume abc/6 |
 | 10.6 | Density, and mass as an integral | The weight is the volume times one number | Old and new snow in one chest |
 | 10.6 | The centre of mass: each coordinate weighed by the mass | The balance point is halfway up | The half round lid on the milkman's finger |
-| 10.6 | Symmetry saves one integral | Each coordinate must be calculated | The fold in the lid |
+| 10.6 | Symmetry saves one integral | Each coordinate must be calculated | The mirror line of the lid |
 | 10.6 | The moment of inertia: distance squared times mass | Only the weight decides how hard it is to turn | Two cans on the turning shelf |
 | 10.7 | Product rules with middle points, and why the error falls with the square of the step | Twice as many points, half the error, in every dimension | One rod for each field |
 | 10.7 | The price of many directions: the same error needs far more points | A computer needs only a finer net | A net with two places in each of 20 directions |
