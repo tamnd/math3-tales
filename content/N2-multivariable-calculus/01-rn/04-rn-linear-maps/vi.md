@@ -1,232 +1,173 @@
 ---
-title: Kéo dài nhất là bao nhiêu
+title: Kéo căng được đến đâu?
+form: 2
+quote: "Hình tròn vẫn là hình tròn. Chẳng qua là đang tựa vào cái gì đấy thôi."
+by: "Oliver, nhân chuyện giặt giũ"
 ---
 
-::: sofar
-**Chuyện đã qua.** Mọi chuyến hàng vẫn nằm ở Lán Một. Cái lỗ trong sương mù mở ba tiếng, và Oliver đã dùng gần hết ba tiếng ấy để cãi nhau với một con la. Trong sương mù thì chẳng con la nào chịu lên Lán Ba. Nhưng Barsev chợt nhớ ra một cái tời cũ, dây thừng vắt qua bánh xe. "Từ hồi đứt dây đến giờ không ai dùng nữa," ông nói. "Sao dây lại đứt ạ?" Oliver hỏi. "Tại có người đã tính toán."
+Giặt một tấm bản đồ là điều không nên, và bà Sevlumma biết thế. Nhưng bản đồ của bà bằng vải, còn đĩa súp thì của Oliver.
+
+Bà là người vẽ bản đồ vùng núi này, và bà ưa ngăn nắp. Thế là bà giặt tấm bản đồ trong máng nước sau nhà, rồi kẹp nó vào hai thanh gỗ, một thanh dọc mép dưới, một thanh dọc mép trên. Thanh dưới được đóng đinh vào tường. Thanh trên thì không. Đêm ấy Euclid, con mèo đen, chọn thanh trên làm giường, và thanh gỗ trượt dần sang phải dưới bụng mèo. Sáng ra bản đồ đã khô, và nó nghiêng.
+
+Mực không phai, mà súp cũng không phai. Trước đây vết súp là một hình tròn có bán kính một ô. Bây giờ nó là một quả trứng. Các ô vuông đã xiên đi, và con đường tới trạm hải quan trông rõ là dài hơn trước. Bà Sevlumma không hỏi ai làm chuyện này. Bà hỏi trên một tấm bản đồ như thế thì còn tin được điều gì: một con đường trên đó tệ nhất có thể đã dài ra bao nhiêu?
+
+## Thanh gỗ làm gì với một mũi tên
+
+Alice đặt ngón tay vào giữa vết súp và nhìn những sợi vải chạy từ tây sang đông. Sợi đi qua ngón tay thì cô coi như đứng yên. Sợi nằm cao hơn $1$ ô đã trượt sang đông $1$ ô, sợi cao hơn $2$ ô đã trượt $2$ ô, còn các sợi ở dưới thì trượt sang tây theo cùng kiểu ấy. Phần lên bắc vẫn giữ nguyên. Vậy mũi tên $(x;y)$ đã trở thành $(x+y;y)$.
+
+| Mũi tên trước khi giặt | Sau khi giặt | Độ dài trước | Độ dài sau |
+|---|---|---:|---:|
+| $(1;0)$, một ô sang đông | $(1;0)$ | $1$ | $1$ |
+| $(0;1)$, một ô lên bắc | $(1;1)$ | $1$ | $\sqrt2\approx1{,}414$ |
+| $(3;4)$, đường tới trạm hải quan | $(7;4)$ | $5$ | $\sqrt{65}\approx8{,}06$ |
+
+![Hình 1. Tấm bản đồ trước và sau đêm ấy. Vết súp vốn là hình tròn, bây giờ là một hình bầu dục nằm nghiêng.](figs/01-vi.svg)
+
+Cỗ máy biến mũi tên như thế là người quen cũ từ đại số của A1. Nó là một **ánh xạ tuyến tính**: tổng của hai mũi tên biến thành tổng của hai kết quả, và mũi tên gấp đôi biến thành kết quả gấp đôi. Vì vậy có thể ghi lại cả đêm ấy bằng bốn con số. Cột thứ nhất cho biết $(1;0)$ đi đâu, cột thứ hai cho biết $(0;1)$ đi đâu:
+
+$$A=\begin{bmatrix}1&1\\0&1\end{bmatrix},\qquad A\mathbf x=(x+y;\,y).$$
+
+Cũng vì vậy mà câu hỏi của bà không đến nỗi vô vọng. Có vô số con đường, nhưng con đường dài $5$ ô bị kéo giãn với cùng một hệ số như con đường dài $1$ ô theo cùng hướng. Cho nên chỉ cần hỏi mọi mũi tên có độ dài $1$. Đầu của chúng nằm trên mép vết súp, và hình bầu dục cho thấy ngay chúng đã ra sao. Lần đầu tiên đĩa súp có ích, và Oliver không quên nói điều ấy.
+
+## Hãy hỏi mũi tên ở giữa
+
+"Vậy thì là hướng bắc," Oliver nói. "Hướng đông vẫn là $1$. Hướng bắc được $1{,}414$. Còn hướng nào khác nữa đâu."
+
+Nghe cũng có lý, vì mũi tên nào cũng ghép từ đông và bắc. Nhưng Alice vẫn hỏi thử một mũi tên ở giữa hai hướng ấy. Mũi tên chỉ đúng hướng đông bắc, có độ dài $1$, là $\frac1{\sqrt2}(1;1)$. Nó trở thành $\frac1{\sqrt2}(2;1)$, dài $\sqrt{\frac52}\approx1{,}581$. Thế là hơn hướng bắc.
+
+Lý do nằm ở chuyện trượt. Mũi tên chỉ lên bắc bị đẩy ngang, mà đẩy ngang thì độ dài tăng chẳng mấy. Mũi tên đông bắc đã sẵn chỉ một phần về phía thanh gỗ kéo. Nhưng mũi tên ngả quá nhiều thì lại thấp, mà thanh gỗ kéo được là nhờ chiều cao của mũi tên. Vậy đâu đó ở giữa phải có một hướng tốt nhất.
+
+![Hình 2. Độ dài sau khi giặt của một mũi tên vốn dài 1, cho từng hướng từ đông qua bắc sang tây.](figs/02-vi.svg)
+
+Đỉnh của đường cong nằm gần $58{,}3°$, và con số ở đó khoảng $1{,}618$. Không có đường cong cũng bắt được nó. Hãy tìm một số $g$ có $1+g=g^2$; đó là $g=\frac{1+\sqrt5}2\approx1{,}618$. Bây giờ đem giặt mũi tên $(1;g)$. Nó trở thành $(1+g;g)=(g^2;g)=g\,(g;1)$, mà $(g;1)$ dài bằng $(1;g)$. Vậy mũi tên này dài ra đúng $g$ lần. Và không mũi tên nào hơn được thế, vì độ dài sau khi giặt là $\sqrt{(x+y)^2+y^2}$, và khai triển ra thì ta được
+
+$$g^2(x^2+y^2)-\bigl((x+y)^2+y^2\bigr)=g\left(x-\frac yg\right)^2.$$
+
+Bên phải là một bình phương, không thể nhỏ hơn $0$.
+
+::: {.verse}
+**Mũi tên ở giữa**
+
+| Bản đồ giặt sạch như lau,
+| Hiềm vì nghiêng hẳn từ đầu tới chân.
+| "Hướng đông chẳng nhích nửa phân,
+| Về phương bắc mới dài dần thêm ra."
+| Nào hay ở giữa mới là
+| Mũi tên dài nhất, hỏi mà chẳng thưa.
+| Hỏi đông, hỏi bắc, chưa vừa,
+| Quay tròn mọi hướng mới chừa chỗ sai.
 :::
 
-Sáng thứ Năm sương mù dày đến nỗi Euclid ngồi xuống trước nó, đợi ai đó ra mở.
+## Một con số cho cả đêm
 
-Họ đi vòng ra sau Lán Một thành một hàng, người sau nắm áo người trước. Barsev dẫn đầu và đếm bước. Đến bước bốn mươi, ông gõ vào một thứ, và đó là cánh cửa.
+Độ dài lớn nhất mà một mũi tên dài $1$ có thể đạt tới được gọi là **chuẩn toán tử** của cỗ máy, viết là $\lVert A\rVert$. Ở đây nó là $g\approx1{,}618$. Trong Chương 13 của A1, bên ba cỗ máy của Alice, một đường tròn biến thành hình elip, và nửa trục dài của elip ấy là trị kỳ dị lớn nhất. Đó chính là con số này.
 
-Bên trong có một cái bánh xe cao hơn cả giáo sư. Một thanh ray sắt chui vào dưới mái rồi lại chui ra qua một lỗ trên tường, chạy ngược lên dốc, vào vùng trắng xóa. Trên ray treo một cái hộp sắt có hai con lăn. Đằng trước hộp thò ra một mẩu dây thừng, đầu dây xơ ra như cái chổi. Dưới hộp là một cái móc. Có con én từng làm tổ trong bánh xe, và năm nay tổ còn trống.
+Ta được gì nhờ nó? Một lời hứa cho mọi mũi tên cùng một lúc:
 
-"Cái hộp chạy theo ray, hàng treo bên dưới," Barsev nói. "Trên Lán Ba có tay quay. Dây thừng kéo cái hộp."
+$$\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert.$$
 
-"Thế trong hộp có gì ạ?" Alice hỏi.
+Con đường tới trạm hải quan dài $5$, nên sau khi giặt nó dài nhiều nhất $1{,}618\cdot5=8{,}09$. Thật ra nó dài $8{,}06$. Con đường ấy đã gặp gần đúng hướng tệ nhất.
 
-"Sắt. Các Nhà Đo Đạc Đầu Tiên làm ra nó. Nó làm gì đó với lực kéo. Chưa ai mở được bao giờ." Ông lấy tay áo lau nắp hộp, và hai hàng số hiện ra.
+Lời hứa còn lật ngược lại được. Nếu đẩy thanh gỗ về chỗ cũ, $(x;y)$ trở thành $(x-y;y)$, và cỗ máy này cũng có hệ số lớn nhất là $g$: vẫn cú kéo ấy, nhìn trong gương. Vậy con đường bây giờ đo được $L$ thì trước kia dài nhiều nhất $1{,}618\cdot L$, và ít nhất $L/1{,}618$. Bà Sevlumma ghi điều này vào lề bản đồ. Bản đồ không còn chính xác nữa, nhưng ta biết nó có thể sai đến đâu, mà có được mấy tấm bản đồ nói được như thế?
 
-$$\begin{bmatrix}1&2\\2&1\end{bmatrix}$$
+Lời hứa cũng đúng cho chuyến đi giữa hai nơi, vì $A\mathbf x-A\mathbf y=A(\mathbf x-\mathbf y)$. Hai hòn đá cách nhau nhiều nhất $0{,}01$ ô, tức một mét ngoài thực địa, thì sau khi giặt cách nhau nhiều nhất $0{,}01618$ ô trên bản đồ. Cái gì đã gần thì vẫn gần. Không cú kéo nào kiểu này xé được hai kẻ láng giềng ra khỏi nhau.
 
-Oliver thì nhìn lên tường. Trên đinh treo một tấm nhãn in, viền vàng. *Tải: 100 ki-lô-gam. Số lớn nhất trên hộp: 2. Vậy dây phải chịu được 200. Đã tính. Edmund & Sons, chi nhánh Dây Thừng.* Bên dưới có ai lấy phấn viết thêm đúng một chữ: *Mận.*
+![Hình 3. Mũi tên dài nhất và mũi tên ngắn nhất của hình bầu dục. Trước khi giặt cả hai đều dài 1.](figs/03-vi.svg)
 
-"Một trăm ki-lô-gam mứt mận," Barsev nói. "Người ta móc vào rồi buông tay. Thế là hết tính toán. Quạ từ ba thung lũng kéo về."
+Mũi tên ngắn nhất của hình bầu dục dài $1/g\approx0{,}618$. Ở phía ấy tấm vải đã hẹp lại. Vải không nhiều thêm: diện tích của mỗi ô vẫn như cũ, và vì thế dài nhất nhân với ngắn nhất được $1$.
 
-## Một con số trên nắp hộp
+## Không cần tìm hướng tốt nhất
 
-Edmund đã đi theo để bán dây, thành ra có thể hỏi ông luôn.
+Tìm hướng tốt nhất thì mất công, mà với bốn con la thì chẳng vẽ nổi đường cong cho mọi hướng. Nhiều khi chỉ cần một con số chắc chắn đủ lớn, và nó nằm sẵn trong bốn con số của cỗ máy. Số thứ nhất của $A\mathbf x$ là tích vô hướng của hàng thứ nhất với $\mathbf x$. Theo bất đẳng thức Cauchy-Schwarz, bình phương của nó nhiều nhất bằng tổng các bình phương trong hàng nhân với $\lVert\mathbf x\rVert^2$. Hàng thứ hai cũng thế. Vậy ta bình phương mọi con số của cỗ máy, cộng lại, rồi lấy căn:
 
-"Tấm nhãn ấy đúng," ông nói. "Trên hộp có số hai, và một trăm nhân hai là hai trăm. Khách có hề bảo là định treo cái gì vào đâu."
+$$\lVert A\rVert\le\sqrt{1^2+1^2+0^2+1^2}=\sqrt3\approx1{,}732.$$
 
-Ông mang theo ba cuộn dây và bày thành hàng. Cuộn chịu 200 ki-lô-gam thì rẻ. Cuộn chịu 250 thì bán chạy. Cuộn chịu 310 thì đắt, và có thắt nơ.
+Cách này dùng được cho mọi bảng số, bao nhiêu hàng bao nhiêu cột cũng được. Nó còn cho thấy không có ánh xạ tuyến tính nào từ $\mathbb R^n$ sang $\mathbb R^m$ kéo giãn vô hạn độ.
 
-"Em biết cái hộp này," Alice chậm rãi nói. Cô nói đến mấy con số. Cô từng thấy cả một đại sảnh đầy những thứ như thế. "Nó nhận hai số và làm ra hai số khác. Móc bị kéo *ngang* mạnh bao nhiêu, đó là số thứ nhất. Bị kéo *xuống* mạnh bao nhiêu, đó là số thứ hai. Rồi hàng trên cho lực kéo ngang ở dây, hàng dưới cho lực kéo xuống."
+![Hình 4. Những gì ta biết về hệ số lớn nhất, từng bước một.](figs/04-vi.svg)
 
-Cô thử với một ki-lô-gam. Nếu móc bị kéo ngang một ki-lô-gam và không bị kéo xuống chút nào, thì dây chịu 1 ngang và 2 xuống. Đó là một lực kéo chéo, và nó mạnh đúng bằng độ dài mũi tên của nó: $\sqrt{1+4}$, tức là 2,24.
+"Hoặc là lấy số lớn nhất trong bảng," Oliver nói. "Ở đây là $1$, nhanh hơn nhiều." Nhanh hơn thật, nhưng số ấy nhỏ quá, và càng nhiều la thì càng tệ. Dọc một con đường mòn có bốn căn nhà gỗ. Tối nào mỗi nhà cũng ghi lại xem cả bốn con la đã chở tổng cộng bao nhiêu bao. Cỗ máy này có bốn hàng, hàng nào cũng là $1;1;1;1$. Bây giờ giả sử có người đếm thừa cho mỗi con la một bao. Cái sai $(1;1;1;1)$ có độ dài $2$. Trong sổ của bốn nhà, nó thành $(4;4;4;4)$, dài $8$. Mọi con số trong bảng đều là $1$, vậy mà cái sai đã dài gấp $4$.
 
-"Đấy! Hơn hai rồi," cô nói. "Người ta chỉ lấy số 2 mà quên rằng số 1 cũng có mặt cùng lúc. Giờ thì kéo thẳng xuống." Dây chịu 2 ngang và 1 xuống. "Lại 2,24. Vậy một trăm ki-lô-gam thành 224, dù hàng kéo ngang hay kéo xuống. Hai trăm là thiếu. Hai trăm rưỡi là đủ, còn dư một chút."
+| Ta lấy số nào | Với bản đồ đã giặt | Với bốn căn nhà |
+|---|---:|---:|
+| Số lớn nhất trong bảng: có thể quá nhỏ | $1$ | $1$ |
+| Chuẩn toán tử: vừa đúng | khoảng $1{,}618$ | $4$ |
+| Căn của tổng mọi bình phương: chắc chắn đủ | khoảng $1{,}732$ | $4$ |
 
-"Cuộn bán chạy," Edmund nói. "Cô chọn khéo lắm."
+## Hai đêm, và một đêm vô tận
 
-![Hình 1. Cái hộp treo trên ray. Một lực kéo đi vào ở móc bên dưới, một lực kéo khác đi ra ở dây. Kéo ngang thành 2,24, kéo xuống cũng thành 2,24.](figs/4-box.svg)
+Giả sử hai cỗ máy làm việc nối tiếp nhau. Máy thứ nhất làm mũi tên dài ra nhiều nhất $\lVert A\rVert$ lần, máy thứ hai làm kết quả dài ra nhiều nhất $\lVert B\rVert$ lần, vậy cả hai gộp lại nhiều nhất là $\lVert B\rVert\,\lVert A\rVert$ lần. Chữ "nhiều nhất" ở đây phải hiểu đúng như thế. Giặt và đẩy trả lại, mỗi việc có hệ số $1{,}618$, tích của chúng khoảng $2{,}618$. Nhưng ai làm cả hai việc thì lại có tấm bản đồ cũ, với hệ số $1$. Mũi tên tệ nhất của máy này chưa chắc là mũi tên tệ nhất của máy kia.
 
-Barsev đã vác cuộn dây lên vai. Alice tính đúng. Bạn có dám treo mứt của mình vào đó không?
+Nếu hai cỗ máy cùng kéo một mũi tên rồi ta cộng hai kết quả, thì hệ số nhiều nhất là $\lVert A\rVert+\lVert B\rVert$; đó là bất đẳng thức tam giác cho từng mũi tên một. Cỗ máy có hệ số $0$ thì biến mọi mũi tên thành $\mathbf 0$. Vậy con số này giữ đủ ba quy tắc của viên hải quan, những quy tắc giúp ta nhận ra cái thước thật thà. Máy móc cũng đo được như đo các chuyến đi.
 
-## Một vòng đồng hồ
+Mọi chuyện êm xuôi vì các cỗ máy này tuyến tính. Quy tắc "viết ra bình phương của con số" biến $10$ thành $100$, tức là gấp $10$ lần, và biến $100$ thành $10000$, tức là gấp $100$ lần. Ở đây có hệ số nào thì cũng có hệ số khác lớn hơn. Ngay cả một cỗ máy tuyến tính cũng có thể không có con số như thế, nếu số hướng là vô tận. Hãy lấy một cánh đồng tuyết gợn sóng, sóng cao $1$, và một cỗ máy cho biết ở mỗi chỗ tuyết dốc bao nhiêu. Máy này tuyến tính: cánh đồng cao gấp đôi thì nó báo dốc gấp đôi. Nhưng ta có thể dồn sóng lại mỗi lúc một sát nhau. Chiều cao của sóng vẫn là $1$, còn chỗ dốc nhất thì muốn dốc bao nhiêu cũng được.
 
-"Khoan đã," Oliver nói.
+![Hình 5. Những làn sóng cao bằng nhau. Một, hai và năm làn trên cùng một quãng đất, và độ dốc ở chỗ dốc nhất.](figs/05-vi.svg)
 
-Đó là câu đầu tiên cậu nói sáng hôm ấy. Mặt cậu đỏ bừng, và cậu nhìn cái móc chứ không nhìn mọi người. "Hôm qua anh cũng tính đúng," cậu nói. "Chỉ là hỏi nhầm người. Em đã hỏi hướng ngang, rồi hỏi hướng xuống. Nhưng chuyến hàng có biết ngang với xuống *là gì* đâu. Nó đung đưa."
+Trong $\mathbb R^n$ chuyện đó không thể xảy ra, vì ở đấy chỉ có $n$ hướng, không hơn. Đó là một trong những lý do để tập sách này diễn ra ở đó.
 
-"Cả hai hướng đều đủ thì ở giữa cũng phải đủ chứ," Alice nói.
+## Con đường đã đi
 
-"Chắc thế," Oliver nói. "Nhưng anh muốn nhìn tận mắt."
+![Hình 6. Từ một hình tròn nằm nghiêng tới một con số để hứa.](figs/06-vi.svg)
 
-Họ cần một món hàng nhỏ biết kéo về mọi hướng. Oliver lấy một túi đường một ki-lô-gam, một sợi dây dài và cây gậy của Barsev. Cậu buộc dây vào móc, vắt qua cây gậy, rồi thả cho túi đường treo ở đầu kia. Sợi dây chẳng ngại chỗ ngoặt. Cậu giơ gậy ở đâu thì dây đi về hướng đó, và lúc nào nó cũng kéo đúng một ki-lô-gam. Sevlumma đem cái cân nhà bếp của bà ra, loại có lò xo và kim, và họ treo nó vào giữa cái hộp và mẩu dây thừng.
+Bà Sevlumma không giặt vết súp thêm lần nào nữa. Bà vẽ quanh nó một nét mảnh. Ai cầm bản đồ lên cũng thấy hình bầu dục trước tiên, và biết nó ngả về hướng nào, ngả bao nhiêu. Bên dưới là mấy dòng chữ nhỏ của giáo sư Abel:
 
-![Hình 2. Túi đường lúc nào cũng kéo một ki-lô-gam, còn sợi dây đi về phía cây gậy. Ở đây, trên chiếc đồng hồ phấn, là bốn rưỡi.](figs/4-sugar.svg)
+::: {.verse}
+**Lời nhắn người đi đường**
 
-"Giờ thì cần các hướng," Oliver nói, và cậu lấy phấn vẽ lên tường, sau cái móc, một mặt đồng hồ. "Ba giờ là ngang. Sáu giờ là xuống. Anh đi một vòng, mỗi lần nửa tiếng, còn em ghi."
-
-Cậu bắt đầu từ ba giờ. "Hai phẩy hai tư," Alice đọc. Cái đó cô đã biết. Cậu đi tiếp đến bốn giờ. Cô nhìn cái kim, rồi cô vòng sang phía bên kia nhìn lại lần nữa.
-
-"Hai phẩy *chín mốt*," cô nói.
-
-Đến bốn rưỡi thì chẳng ai cần đọc to. Kim chỉ đúng số ba.
-
-| Cây gậy ở | 3 | 4 | 4 rưỡi | 5 | 6 | 7 | 7 rưỡi | 8 | 9 |
-|---|---|---|---|---|---|---|---|---|---|
-| Dây chịu | 2,24 | 2,91 | 3,00 | 2,91 | 2,24 | 1,24 | 1,00 | 1,24 | 2,24 |
-
-"Ba," Alice nói. "Vậy một trăm ki-lô-gam thành ba trăm. Mà cuộn dây bán chạy thì..."
-
-Tất cả cùng nhìn cuộn dây trên vai Barsev. Ông đặt nó xuống, thật nhẹ, như người ta đặt xuống một thứ đang ngủ.
-
-Oliver đi tiếp vòng đồng hồ. Đến bảy rưỡi thì dây chỉ chịu có một ki-lô-gam, cứ như không có cái hộp nào. Từ chín giờ trở đi, mọi con số lặp lại từ đầu. Alice thì khoảng bảy giờ đã thôi dỗi. Cô đang vẽ. Mỗi lực kéo ở móc là một mũi tên dài như nhau, và đầu của chúng làm thành vòng tròn. Còn đầu của những lực kéo ở dây làm thành một hình gì đó dài và nằm nghiêng.
-
-"Quả trứng," cô nói. "Em quen quả trứng này! Nó dài ba, rộng một, và nằm vẹo. Ngang với xuống có chạm đến đầu nhọn đâu. Chúng chỉ chạm vào vai nó thôi."
-
-![Hình 3. Bên trái là mọi lực kéo một ki-lô-gam ở móc. Bên phải là những gì sợi dây phải chịu. Mũi tên dài nhất là 3, và nó thuộc về bốn rưỡi.](figs/4-clock.svg)
-
-## Giữa hai cái nửa tiếng
-
-"Hai mươi bốn hướng," giáo sư nói. Đuôi khăn quàng của ông bị cuốn vào bánh xe, nên ông không lại gần hơn được. "Thế còn giữa hai hướng?"
-
-"Thì cũng ở giữa thôi ạ," Oliver nói. "Hai phẩy mấy đó."
-
-"Lúc nãy em cũng nói y như thế về ngang với xuống," Alice nói.
-
-Oliver há miệng rồi lại ngậm vào. Câu ấy công bằng.
-
-Cô cầm lấy viên phấn. "Nếu móc bị kéo $x$ ngang và $y$ xuống thì dây chịu $x+2y$ và $2x+y$. Em bình phương lên rồi cộng lại, xem ra cái gì." Mất nửa bức tường. Cuối cùng cô lấy tay áo xóa gần hết, và còn lại một dòng.
-
-$$(x+2y)^2+(2x+y)^2=9\,(x^2+y^2)-4\,(x-y)^2$$
-
-"Cháu đọc cho bác nghe đi," Barsev nói, "cứ coi như bác là con la."
-
-"Bên trái là lực kéo ở dây, bình phương. Đây là lực kéo ở móc, bình phương, rồi nhân chín. Ba lần ba là chín, nên nếu không có cái đuôi thì đúng là mạnh gấp ba. Rồi có thứ bị *trừ đi*. Bốn lần một bình phương. Cái đó không bao giờ âm. Vậy không bao giờ hơn ba. Không hướng nào hết. Kể cả lúc hai giờ mười một phút."
-
-"Và đúng bằng ba khi chẳng bị trừ gì cả," Oliver nói. "Tức là khi $x$ và $y$ bằng nhau. Ngang bao nhiêu thì xuống bấy nhiêu. Bốn rưỡi!"
-
-"Anh tìm ra mà," Alice nói. "Em chỉ khóa cửa lại thôi."
-
-![Hình 4. Lực kéo ở dây theo từng hướng của móc. Sợi dây chịu 250 giữ được hàng treo thẳng xuống, nhưng chỉ lệch đi chín độ là đứt.](figs/4-curve.svg)
-
-Edmund cũng đã tính, ở mặt sau bảng giá của ông. Ông cộng bình phương của cả bốn con số trên nắp, được mười, rồi lấy căn. "Ba phẩy một sáu," ông nói. "Cho chắc thì phải 316 ki-lô-gam. Ở đây tôi không có. Tôi đặt cho loại 320 được. Sáu tuần."
-
-"Thế là sai ạ?" Oliver hỏi giáo sư.
-
-"Không. Tính thế thì không bao giờ thiếu. Người ta cộng tất cả lại, như thể cả cái hộp cùng lúc chống lại mình. Có điều đó không phải con số nhỏ nhất." Giáo sư giật giật cái khăn. "Số của cháu mới là nhỏ nhất. Đến ba trăm, và ta biết điều đó cho mọi chuyến hàng, trước khi có chuyến nào treo lên. Không cần phải thử hết. Cả một cái hộp, chỉ cần một con số."
-
-Sợi dây thắt nơ chịu được 310. Edmund tháo cái nơ ra, vì nơ tính tiền riêng.
-
-::: {.play #loose-hook}
-![](figs/play-still.svg)
-
-**Cái móc đung đưa.** Bạn xoay lực kéo một ki-lô-gam ở móc và xem dây phải chịu gì. Có bốn việc, trong đó có một việc dây đứt sớm hơn người ta tưởng. Ở một việc khác, Edmund có một ước muốn. Nếu chơi trên giấy, bạn chọn vài điểm trên một vòng tròn, vẽ mũi tên từ gốc đến $(x,y)$ bằng bút đỏ, mũi tên đến $(x+2y,\,2x+y)$ bằng bút xanh, rồi đo các mũi tên xanh.
+| Bản đồ này vốn ngay hàng,
+| Giặt xong, mèo ngủ, xiên sang một bề.
+| Đường đi sai lệch, đừng chê,
+| Dài thêm nhiều nhất, bên lề đã ghi.
+| Mũi tên dài một quay đi,
+| Quay tròn một lượt, khó gì không ra.
+| Chỗ gần vẫn cứ gần ta,
+| Vết này là súp, người qua đừng chùi.
 :::
+
+Trên bản đồ, một mũi tên chỉ có hai con số, và ghi lại một con đường thì nhanh thôi. Sáng hôm sau họ sẽ lên các sườn dốc. Một sườn dốc trải ra mọi phía, và trên đó có chỗ cho nhiều mũi tên hơn số ta đếm nổi. Làm sao ghi lại cả một sườn dốc, khi trong sổ chỉ có một dòng cho nó?
 
 ## Bí mật toán học
 
-Cái hộp là một **ánh xạ tuyến tính** $T$: mỗi số đi ra là tổng của những số đi vào, mỗi số nhân với một hệ số cố định. Với một ánh xạ như thế luôn có một mức kéo dài lớn nhất, gọi là **chuẩn toán tử**:
+> **Ánh xạ tuyến tính** từ $\mathbb R^n$ sang $\mathbb R^m$: một quy tắc $A$ có $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ và $A(c\,\mathbf x)=c\,A\mathbf x$. Nó được cho bởi một ma trận có $m$ hàng và $n$ cột; cột thứ $j$ là $A\mathbf e_j$.
+>
+> **Chuẩn toán tử:** $\lVert A\rVert$ là số lớn nhất trong các số $\lVert A\mathbf x\rVert$ với mọi $\mathbf x$ có $\lVert\mathbf x\rVert\le1$.
+>
+> **Lời hứa:** $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ với mỗi $\mathbf x$, và $\lVert A\rVert$ là số nhỏ nhất làm cho điều này đúng. Do đó $\lVert A\mathbf x-A\mathbf y\rVert\le\lVert A\rVert\,\lVert\mathbf x-\mathbf y\rVert$.
+>
+> **Chặn bằng ma trận:** $\max_{i,j}\lvert a_{ij}\rvert\le\lVert A\rVert\le\sqrt{\sum_{i,j}a_{ij}^2}$.
+>
+> **Quy tắc:** chuẩn toán tử là một chuẩn trên các ma trận có $m$ hàng và $n$ cột, và $\lVert BA\rVert\le\lVert B\rVert\,\lVert A\rVert$ khi $A$ làm trước rồi $B$ làm sau.
 
-$$\lVert T\rVert=\text{số lớn nhất trong các }\lVert Tx\rVert\text{ với }\lVert x\rVert\le1$$
+Ở đây $\mathbf e_j$ là mũi tên có số $1$ ở vị trí $j$ và số $0$ ở các vị trí khác, $a_{ij}$ là số ở hàng $i$, cột $j$, còn ký hiệu $\sum_{i,j}$ nghĩa là cộng qua mọi vị trí của ma trận. Việc số lớn nhất thật sự đạt được, chứ không chỉ được tới gần mãi, đã được chỉ ra trong Chương 13 của A1 bằng trị kỳ dị. Vì thế cuốn sổ tay toán viết $\sup$, cận trên nhỏ nhất, và vẫn là cùng một con số.
 
-Ta chỉ hỏi những mũi tên ngắn. Các mũi tên khác cứ thế theo sau, vì kéo móc gấp đôi thì dây cũng chịu gấp đôi:
+## Sổ tay của Alice
 
-$$\lVert Tx\rVert\le\lVert T\rVert\,\lVert x\rVert\quad\text{với mọi }x$$
-
-Và $\lVert T\rVert$ là số nhỏ nhất làm cho điều đó đúng. Ba sợi dây hôm nay là ba câu trả lời cho câu hỏi số ấy lớn bao nhiêu:
-
-| Ai | Bằng cách nào | Với cái hộp này |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| tấm nhãn | số lớn nhất trên nắp | 2, thiếu |
-| Oliver | mũi tên dài nhất trong tất cả | 3 |
-| Edmund, về sau | căn của tổng mọi bình phương | 3,16, đủ |
+| Ánh xạ tuyến tính | Một thanh gỗ trượt, mọi sợi vải trượt theo | Biết mọi mũi tên nhờ vài mũi tên |
+| Chuẩn toán tử | Mũi tên dài nhất của hình bầu dục | Nói con đường tệ nhất bị kéo giãn bao nhiêu |
+| Lời hứa | Dòng ghi ở lề bản đồ | Ước lượng độ dài thật, và cả cái sai |
+| Gần vẫn gần | Hai hòn đá không bị xé rời | Dùng ánh xạ tuyến tính mà không lo |
+| Chặn bằng ma trận | Căn của tổng mọi bình phương | Chắc chắn đủ mà không phải đi tìm |
+| Hai cỗ máy | Giặt rồi đẩy trả lại | Nhân hai hệ số, và nói "nhiều nhất" |
 
-Lúc nào cũng vậy. Con số của cái hộp ít nhất bằng số ở dòng đầu và nhiều nhất bằng số ở dòng cuối. Thế là ta kẹp được nó từ hai phía mà không cần đến dây với túi đường.
+## Thử nghĩ xem
 
-Con số ấy còn giữ cho sợi dây được yên. Nếu lực kéo ở móc giật một chút, thì lực kéo ở dây giật nhiều nhất gấp ba: $\lVert Tx-Ty\rVert\le3\,\lVert x-y\rVert$. Nhỏ thì vẫn nhỏ. Còn nếu một lực kéo đi qua hai cái hộp nối nhau, mang số 3 và số 2, thì đi ra nhiều nhất là $3\cdot2=6$.
+1. Một cỗ máy biến $(x;y)$ thành $(3x;-5y)$. Chuẩn toán tử của nó là bao nhiêu? Còn cỗ máy chỉ xoay bản đồ thì sao?
+2. Với cỗ máy $(x;y)\to(x+2y;\,2x+y)$, theo cách chặn bằng ma trận thì chuẩn toán tử nằm giữa hai số nào? Hãy thử mũi tên $(1;1)$.
+3. Trên bản đồ đã giặt, một lối mòn đo được $3$. Oliver bảo chắc chắn trước kia nó ngắn hơn. Cậu nói có đúng không?
 
-## Thử tại nhà: hỏi cái khăn tay
-
-Bạn cần một miếng vải dệt, chẳng hạn khăn tay bằng vải bông hay khăn ăn. Bạn cầm hai cạnh đối diện, kéo nhẹ dọc theo sợi vải. Nó hầu như không giãn. Xoay đi một phần tư vòng rồi kéo dọc theo sợi kia. Vẫn chẳng có gì mấy.
-
-Giờ bạn cầm hai góc đối diện và kéo mạnh đúng như thế. Miếng vải dài ra thấy rõ, đồng thời hẹp lại. Ai chỉ thử hai hướng mà người ta đã dệt vải thì sẽ bảo bạn rằng vải này không giãn.
-
-## Câu đố
-
-1. Trên một cái hộp khác, hàng trên ghi 3 và 0, hàng dưới ghi 0 và −5. Từ một ki-lô-gam nó làm ra nhiều nhất bao nhiêu? Dấu trừ chỉ có nghĩa là xuống đổi thành lên.
-2. Cái hộp thứ ba xoay mọi lực kéo đi một phần tư vòng, ngoài ra không đổi gì. Con số của nó là bao nhiêu?
-3. Trên cái hộp thứ tư có bốn số một. Tấm nhãn bên cạnh ghi: *Số lớn nhất là 1. Vậy dây chịu 100 ki-lô-gam là đủ cho 100 ki-lô-gam.* Bạn sẽ hỏi hướng nào, và kết quả ra sao?
-
-::: answers
-**1.** Là 5, khi kéo thẳng xuống. Lần này hỏi hai hướng chính là đúng. Trong bình phương thì có $9x^2+25y^2$, và cái đó không bao giờ hơn $25\,(x^2+y^2)$. **2.** Là 1. Mũi tên có hướng mới và độ dài cũ. **3.** Lại là bốn rưỡi, ngang bao nhiêu xuống bấy nhiêu. Khi ấy một ki-lô-gam gồm 0,71 ngang và 0,71 xuống, và mỗi hàng làm ra 1,41. Mũi tên $(1{,}41;\,1{,}41)$ dài 2. Vậy phải có dây chịu 200 ki-lô-gam, và mận lại nằm trên tuyết.
+::: {.answers}
+**Lời giải.** 1. Là $5$, đạt được ở $(0;1)$: độ dài là $\sqrt{9x^2+25y^2}$, nhiều nhất bằng $5\sqrt{x^2+y^2}$. Phép xoay giữ nguyên mọi độ dài, nên chuẩn của nó là $1$. 2. Giữa $2$ và $\sqrt{1+4+4+1}=\sqrt{10}\approx3{,}16$. Mũi tên $(1;1)$ trở thành $(3;3)$, tức là dài gấp $3$. Vậy chuẩn ít nhất là $3$, và thật ra nó đúng bằng $3$. 3. Không. Trước kia nó dài từ $3/1{,}618\approx1{,}85$ đến $3\cdot1{,}618\approx4{,}85$. Lối mòn nào nằm theo hướng mũi tên ngắn nhất của hình bầu dục thì đã ngắn đi.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trong cái tời này, một chuyến hàng lúc nào cũng kéo bằng đúng một trăm ki-lô-gam của nó, và chỉ có hướng là thay đổi. Hàng thật khi đung đưa thì kéo mạnh hơn hàng treo yên, vì nó muốn bay tiếp mà cái móc không cho. Mỗi nút thắt lại làm dây yếu đi. Vậy nên ở công trường thật, chẳng ai mua dây chịu 310 cho một lực kéo 300. Người ta lấy dây chịu được gấp mấy lần.
+**Mỗi nơi một hình elip.** Không ai ép phẳng được Trái Đất tròn mà không kéo giãn nó. Năm 1859 và năm 1881, Nicolas Auguste Tissot công bố một công trình nghiên cứu xem bản đồ làm méo Trái Đất đến mức nào. Ông nghĩ tới một đường tròn nhỏ quanh một nơi trên Trái Đất, nhỏ đến mức kích cỡ của nó chẳng đáng kể. Trên bản đồ, nó thành một hình elip. Trục dài và trục ngắn cho biết độ dài ở nơi ấy bị kéo giãn nhiều nhất và ít nhất bao nhiêu. Ngày nay có những bản đồ in cả dãy elip như thế. Bà Sevlumma chỉ cần một hình, vì ánh xạ tuyến tính kéo giãn ở đâu cũng như nhau.
 
-Với một cái hộp có một nghìn hàng thì không ai đi vòng đồng hồ, vì quá nhiều hướng. Nhưng người ta tính ra được mũi tên dài nhất. Hai anh em đã làm việc đó ở cánh cổng cuối cùng của đại sảnh dài. Và ở những căn phòng mà vật gì cũng có vô số con số, có những cái hộp *không* có mức kéo dài lớn nhất: với bất kỳ con số nào cũng có một lực kéo bị kéo dài hơn thế. Ở đó phải hỏi trước rồi hẵng mua dây.
+*Nguồn: John P. Snyder, "Map Projections: A Working Manual", U.S. Geological Survey Professional Paper 1395, 1987, chương 4.*
 
-## Trên bến tàu
+**Chiếc ghế trong công viên.** Mùa xuân năm 1916, Hugo Steinhaus đi dạo trong một công viên ở Kraków và nghe từ một chiếc ghế dài có tiếng nói "độ đo Lebesgue". Ngồi ở đó là hai chàng trai, Stefan Banach và Otto Nikodym. Steinhaus kể cho Banach một câu hỏi mà ông làm mãi chưa xong, và sau vài ngày Banach đã có ý chính cho lời giải. Năm 1922 ông viết về những không gian mà mỗi điểm có thể là một hàm số, với một chuẩn giữ đủ ba quy tắc. Trong những không gian ấy số hướng là vô tận, và ở đó phải hỏi từng cỗ máy tuyến tính xem nó có hệ số lớn nhất hay không.
 
-Hai người dọn tuyết cầm đầu sợi dây mới đi lên, từ cọc này sang cọc kia. Rồi rất lâu không có gì xảy ra. Rồi sợi dây giật hai cái.
-
-"Chuyến thứ nhất," Barsev nói. Một trăm ki-lô-gam đồ hộp. Ông buông tay.
-
-Bánh xe quay, giáo sư được trả lại khăn, và cái hộp lăn đi. Chuyến hàng đu ra ngoài sương mù, ngang, xuống, và mọi thứ ở giữa. Trước cái hộp có treo cái cân lớn của Edmund, cái cân mà ông cân được cả một con la, và mọi người cùng nhìn theo nó. Hai trăm ba mươi. Hai trăm bảy mươi. Hai trăm chín mươi tám. Cái kim leo lên đến số ba trăm, như thể muốn ngó qua bên kia. Nó chạm vào. Và đến đó thì nó quay lại.
-
-"Nó biết đấy," Oliver nói khẽ.
-
-Mười một chuyến hàng lên theo cách đó. Trên kia, ở tay quay, một người dọn tuyết chỉ đẩy khi tay quay đi xuống, người kia chỉ đẩy khi nó đi lên. Họ hát, và tiếng hát nghe được qua thanh ray.
-
-::: verse
-| Kéo ngang thì nhẹ, kéo dọc thì êm,
-| hai hướng hỏi rồi, tưởng thế là yên.
-| Cầm túi đường đi một vòng đồng hồ:
-| nặng nhất nằm ngay ở giữa hai bên.
-:::
-
-Chuyến cuối cùng là bản đồ. Edmund cân, và vì cái gì ông cũng cân hai lần, ông cân lại. "Một trăm," ông nói. "Một trăm linh bốn."
-
-Giữa mấy tấm bản đồ thò ra một cái đuôi.
-
-"Ba lần một trăm linh bốn là ba trăm mười hai," Alice nói.
-
-"Ba trăm mười," Oliver nói và chỉ vào sợi dây.
-
-Thế là Euclid đi bộ. Nó đi đầu, từ cọc này sang cọc kia, suốt mười bốn đoạn, và không ngoái lại lấy một lần. Sau nó là Sevlumma, giáo sư, Alice và Oliver, người sau nắm áo người trước. Barsev ở lại với con la, còn Edmund ở lại với cửa hàng. Oliver mang theo hai cây cọc vẫn dựng bên chiếc đồng hồ. Biết đâu có lúc cần, cậu bảo, vả lại mỗi bên một cây gậy thì đi cũng dễ.
-
-Buổi tối họ ngồi trong Lán Ba, giữa mười một chuyến hàng, và ai cũng được ăn cá hộp. Euclid ăn hai hộp.
-
-"Vậy là mình đến rồi," Alice nói. "Cột đá đầu tiên ở đâu ạ?"
-
-"Hai mươi ba đoạn về đông, bảy đoạn về nam," Sevlumma nói. Bà đang cắt bánh mì. "Ta biết chỗ ấy đến từng mét. Có điều từ tháng Mười một đến giờ ta chưa nhìn thấy nó."
-
-"Sao thế ạ?"
-
-"Nó nằm dưới tuyết. Hai mét, có khi hơn." Bà giơ con dao về phía cửa sổ, nơi chỉ có màu trắng. "Tuyết không có nắp. Phải biết gõ vào đâu."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào · Ghế đá công viên ở Kraków**
-
-Mùa xuân năm 1916, Hugo Steinhaus sống ở Kraków, chờ đi nhận việc. Buổi tối ông đi dạo qua các con phố. Một lần, từ một chiếc ghế trong công viên, ông nghe thấy mấy chữ "độ đo Lebesgue". Đó là chuyện của toán học cao cấp. Ông đi đến chiếc ghế và tự giới thiệu với hai người trẻ. Họ là Stefan Banach và Otto Nikodym. Steinhaus kể cho Banach nghe một bài toán mà ông đang bí, và vài ngày sau Banach đã có ý chính. Từ đó mà có bài báo đầu tiên của Banach. Về sau Banach dựng nên lý thuyết về những không gian có chuẩn, và ngày nay chúng mang tên không gian Banach.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Stefan Banach", MacTutor.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Một con số trên sợi dây leo núi**
-
-Dây leo núi phải giữ được một người đang rơi. Trước khi bán, nó được thử trong phòng thí nghiệm. Với dây đơn, người ta lấy một khối nặng 80 ki-lô-gam, nâng lên cao hơn điểm cố định 2,30 mét rồi thả cho rơi qua điểm ấy, đến khi dây giữ nó lại ở phía dưới. Trong lần rơi đầu, dây chỉ được kéo nhiều nhất 12 ki-lô-niu-tơn. Lực ấy nhỉnh hơn trọng lượng của 1.200 ki-lô-gam một chút. Rồi khối nặng lại rơi, lại rơi nữa, và dây phải chịu được ít nhất năm lần. Dây nửa và dây đôi có phép thử riêng.
-
-*Nguồn: UIAA, "Dynamic Mountaineering Ropes, EN 892, UIAA 101", bản vẽ, 2020.*
-:::
-
-::: links
-**Truyện sau:** 1.5, *Một mũi tên cho cả sườn dốc*. Một cột đá dưới hai mét tuyết, hai cây cọc, và chỉ có ba tiếng.
-
-**Quay lại:** A1 13.4, *Chiếc căm tệ nhất*. Ở đó có hai cái giá mới hơi sai một chút, và câu hỏi là chiếc căm nào chịu thiệt nhất. Con số ấy chính là con số này. Còn ở 1.2, tổng của hai mũi tên chẳng bao giờ quá dài. Hôm nay có một mũi tên quá dài đối với một sợi dây.
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân): *"Oliver thân mến, mỗi giờ cái hộp của chúng tôi lại làm việc trên thứ nó làm ra giờ trước. Nếu con số của nó nhỏ hơn một thì mọi thứ lặng dần, và chúng tôi đi ăn trưa. Nếu không thì phải có người ở lại. Edmund & Sons, chi nhánh Kiên Nhẫn."*
-
-**Trong Math3 Handbook:** N2, mục 1.4, định nghĩa `def:operator-norm`, các mệnh đề `prop:operator-norm-bound`, `prop:rn-operator-norm-rules` và `prop:linear-maps-continuous`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Stefan Banach", MacTutor History of Mathematics; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (N)", MacTutor.*
