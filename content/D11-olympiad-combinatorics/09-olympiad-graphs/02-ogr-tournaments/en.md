@@ -22,7 +22,7 @@ At home one can play such a week without wrestling. Draw five dots, and throw a 
 
 ## Posts and arrows
 
-Ten slips of paper are hard to look at. The boards of the arcade have a table for it, and Alice made the drawing for it: five posts, and between each two of them one rope. This time the rope needs a direction. Her arrow goes from the winner to the loser.
+Ten slips of paper are hard to look at. Alice made a table from them, and then a drawing: five posts, and between each two of them one rope. This time the rope needs a direction. It becomes an arrow that goes from the winner to the loser.
 
 | Winner | has beaten | Wins |
 |---|---|:-:|
@@ -42,9 +42,9 @@ In the drawing the line on the cup becomes short. Somebody has an answer for eve
 
 Oliver had a good way to look for the best. Take anybody and ask who has beaten him. That one must be better. Ask again who has beaten this one, and so go up until nobody is above.
 
-If one of the five had beaten all the others, this could end with him. But look at the board. The sailor was beaten by Magnus. Magnus was beaten by the tailor. The tailor was beaten by the baker. And the baker was beaten by Magnus, where Oliver had been two steps before. He went up and up, and came round like somebody on a winding stair who meets his own hat.
+If one of the five had beaten all the others, this could end with him. But look at the board. The sailor was beaten by Magnus. Magnus was beaten by the tailor. The tailor was beaten by the baker. And the baker was beaten by Magnus. Oliver had gone up four times, and now he stood before Magnus again.
 
-![Figure 3. Oliver's way. Each time he goes to somebody who has beaten the last one. Magnus, the tailor and the baker make a circle.](figs/03-en.svg)
+![Figure 3. Oliver's four steps. The arrows still go from the winner to the loser, so he always walks against them. Magnus, the tailor and the baker make a circle.](figs/03-en.svg)
 
 The step that breaks is the word "better". If one number is greater than a second, and the second is greater than a third, then the first is greater than the third. For fights nobody has promised this. Magnus beat the baker, the baker beat the tailor, and the tailor beat Magnus.
 
@@ -68,7 +68,7 @@ The arrows alone go round. But the scores are numbers, and among some numbers th
 
 He has beaten three. Only the tailor is left, and he has beaten Magnus. When would Magnus have no answer for the tailor? Only if none of the three whom Magnus has beaten had beaten the tailor. In this ring there is no draw. So the tailor would have beaten all three of them, and Magnus as well. That would be four wins, one more than Magnus has. But nobody has more wins than Magnus. So there must be somebody among the three who has beaten the tailor. On the board there are even two, the baker and the gardener.
 
-Nothing in this thought depends on the names or on the number five. Let $K$ be a person with the most wins, and let $s$ be the number of them. Suppose that $K$ has no answer for some $X$. Then $X$ has beaten $K$. And $X$ has beaten each of the $s$ people whom $K$ has beaten, because otherwise one of them would be an answer. So $X$ has at least $s+1$ wins. This contradicts the choice of $K$, and such an $X$ does not exist. **Whoever has the most wins is a king.**
+Nothing in this argument depends on the names or on the number five. Let $K$ be a person with the most wins, and let $s$ be the number of them. Suppose that $K$ has no answer for some $X$. Then $X$ has beaten $K$. And $X$ has beaten each of the $s$ people whom $K$ has beaten, because otherwise one of them would be an answer. So $X$ has at least $s+1$ wins. This contradicts the choice of $K$, and such an $X$ does not exist. **Whoever has the most wins is a king.**
 
 ![Figure 4. If K had no answer for X, then X would have beaten all whom K has beaten, and K too. He would have one win more.](figs/04-en.svg)
 
@@ -78,7 +78,7 @@ So both questions are answered. There is always such a person, and one need not 
 
 Oliver wanted to know if Magnus was the only one. He checked the others on the board.
 
-| Who | Beaten himself | Through somebody else | Without an answer for |
+| Who | Beaten directly | Through somebody else | Without an answer for |
 |---|---|---|---|
 | Magnus | baker, sailor, gardener | tailor (through the baker) | nobody |
 | Tailor | Magnus, sailor | baker, gardener (through Magnus) | nobody |
@@ -86,11 +86,19 @@ Oliver wanted to know if Magnus was the only one. He checked the others on the b
 | Gardener | baker, tailor | sailor, Magnus (through the tailor) | nobody |
 | Sailor | gardener | baker, tailor (through the gardener) | Magnus |
 
-Four kings stood round one cup, and only the sailor was no king. Whoever has the most wins is a king, but a king need not have the most wins: the tailor has only two.
+There were four kings for one cup, and only the sailor was no king. A king need not have the most wins: the tailor has only two.
 
-There is a reason for the crowd. If somebody has beaten all the others, he is the only king, because nobody has an answer for him. If nobody has beaten all, take a king $K$. Somebody has beaten $K$. Look only at the people who have beaten $K$ and at the fights between them, and take from them a person $L$ with the most wins in this small group. Within the group $L$ has an answer for everybody, as we have just seen. $L$ has beaten $K$. And through $K$ he has an answer for all whom $K$ has beaten. So $L$ is a king too. Now do the same with $L$: among those who have beaten $L$ there is again a king. He is not $K$, because $K$ lost to $L$. So there are at least three. With Magnus as $K$ one gets the tailor as $L$, and then the gardener.
+There is a reason for the crowd. If somebody has beaten all the others, he is the only king, because nobody has an answer for him. Here nobody has beaten all. So for each person there is somebody who has beaten him, and this leads to three kings.
 
-A week with five wrestlers has ten fights, and each can end in two ways. That makes $2^{10}=1024$ possible results. Somebody has gone through all of them and has counted the kings:
+1. Take a king $K$. In our ring this is Magnus.
+2. Look only at those who have beaten $K$, and at the fights between them. Let $L$ have the most wins in this small group. Then $L$ has an answer for everybody in the group, by the rule in bold letters. He has also beaten $K$, and so through $K$ he has an answer for all whom $K$ has beaten. Nobody is left, and $L$ is a king. In our ring only the tailor has beaten Magnus, so $L$ is the tailor.
+3. Somebody has beaten $L$ too. So do the second step again with $L$ in the place of $K$. It gives a king $P$ who has beaten $L$. The tailor lost to the baker and to the gardener, and the gardener beat the baker. So $P$ is the gardener.
+
+Could $P$ be the same person as $K$? No: $P$ has beaten $L$, and $K$ lost to $L$. So there are at least three kings.
+
+![Figure 5. Each new king comes from the group of those who have beaten the king before him. In our ring K is Magnus, L is the tailor and P is the gardener.](figs/05-en.svg)
+
+A week with five wrestlers has ten fights, and each can end in two ways. That makes $2^{10}=1024$ possible results. A computer can go through all of them and count the kings:
 
 | Kings | 1 | 2 | 3 | 4 | 5 |
 |---|:-:|:-:|:-:|:-:|:-:|
@@ -98,9 +106,9 @@ A week with five wrestlers has ten fights, and each can end in two ways. That ma
 
 ## A photograph for everybody
 
-There had to be a photograph as well. The photographer wanted all five in one row, and each, except the last, was to stand in front of somebody whom he had beaten. He did not believe that this was possible with such people.
+There had to be a photograph as well. The photographer wanted all five in one row, and each, except the last, was to stand in front of somebody whom he had beaten.
 
-It is always possible. One calls them one after the other. Each newcomer walks along the row from the front and stops before the first person whom he has beaten. If there is nobody like this, he goes to the end.
+This is always possible. One calls them one after the other. Each newcomer walks along the row from the front and stops before the first person whom he has beaten. If there is nobody like this, he goes to the end.
 
 | Who comes | The row afterwards, from front to back |
 |---|---|
@@ -112,21 +120,21 @@ It is always possible. One calls them one after the other. Each newcomer walks a
 
 Why does it work? The newcomer has beaten the one behind him. He has passed the one in front of him, so he has not beaten that one, and without draws this means that he lost to him. Nobody else has got a new neighbour. So the row is right after each newcomer, for any number of people and any results.
 
-![Figure 5. The photograph. Each has beaten the one behind him. The last has beaten the first.](figs/05-en.svg)
+![Figure 6. The photograph. Each has beaten the one behind him. The last has beaten the first.](figs/06-en.svg)
 
 The row is no list from best to worst. The tailor stood at the very end, and he alone had beaten the man at the front.
 
 ## When to count wins
 
-One can use all this if each two things of a group are compared exactly once and each comparison has a winner. If then somebody is wanted who stands well against all, take the one with the most wins, and ask what follows if he fails. It is the largest number that carries the argument.
+One can use all this if each two things of a group are compared exactly once and each comparison has a winner. If then one is wanted that stands well against all, take the one with the most wins, and ask what follows if it fails.
 
 But it does not say who is the best. Let five people stand in a circle, and let each beat the next two. Then each has two wins, and all five are kings. Of the 1024 results there are 24 in which everybody has two wins, and for these the line on the cup does not help at all. And if a fight can end in a draw, the argument breaks at once, because "not beaten" no longer means "lost".
 
-![Figure 6. Each has beaten the next two in the circle. All have two wins, and all five are kings.](figs/06-en.svg)
+![Figure 7. Each has beaten the next two in the circle. All have two wins, and all five are kings.](figs/07-en.svg)
 
 ## The road so far
 
-![Figure 7. From ten slips of paper to one cup.](figs/07-en.svg)
+![Figure 8. From ten slips of paper to one cup.](figs/08-en.svg)
 
 The photographer wrote some lines on the back of the picture.
 
@@ -139,9 +147,9 @@ The photographer wrote some lines on the back of the picture.
 |     And there you take your place.
 |
 | And if you beat no one at all,
-|     Stand last, and do not fret:
-| The last one made the first one fall
-|     The only time they met.
+|     Then stand behind the rest.
+| The row is there for great and small.
+|     It does not say who's best.
 :::
 
 The professor let all four kings drink, one after the other, and since Magnus had the most wins, he was allowed to hold the handle. The sailor washed the cup.
@@ -158,7 +166,7 @@ Then a carpenter came, and the wrestlers had to leave. He was going to build a n
 >
 > **Reason:** if $K$ does not reach $X$, then there is an arrow from $X$ to $K$ and to each vertex that $K$ has beaten. So the score of $X$ is larger.
 >
-> **More kings:** if no vertex has beaten all the others, there are at least three kings.
+> **More kings:** if no vertex has beaten all the others, there are at least three kings: $K$, then a king $L$ who has beaten $K$, then a king $P$ who has beaten $L$.
 >
 > **A row:** in each tournament all vertices can stand in one row so that each has an arrow to the next.
 

@@ -1,4 +1,4 @@
-"""The seven pictures of D11 9.2, drawn from the ten results in sums.py."""
+"""The eight pictures of D11 9.2, drawn from the ten results in sums.py."""
 from math import cos, hypot, radians, sin
 
 import kit
@@ -10,26 +10,28 @@ LOOKS = dict(magnus='magnus', baker=('bernard', dict(coat='#e8e0cf', hair='#6b4a
              tailor=('oliver', dict(coat='#5b3f73', hair='#8d8a86', h=100)), sailor=('oliver', dict(coat='#26365e', hair='#c79a2b', h=130)))
 TEXT = {
     'en': dict(names=dict(magnus='Magnus', baker='baker', gardener='gardener', tailor='tailor', sailor='sailor'), beat='beat', wins='wins', rule='the row beat the column',
-               arrows='from the winner to the loser', lost='was beaten by', has='{} wins', group='the s whom K has beaten', k='K: s wins', x='X: s + 1 wins',
+               arrows='from the winner to the loser', lost='has beaten', has='{} wins', beatk='they have beaten K', beatl='they have beaten L', byk='K has beaten them', group='the s whom K has beaten', k='K: s wins', x='X: s + 1 wins',
                front='front', back='back', all='each beat the next two', one='how one of them reaches all', road=[
                    ('Ten results', 'who beat whom'), ('Posts and arrows', 'from winner to loser'), ('Up and round', 'a circle of three'),
                    ('The most wins', 'a number has a top'), ('One win more', 'so nobody is missed'), ('Kings and a row', 'never two, always a row')],
                titles=['Ten slips of paper, each with a winner and a loser. Below them the five wrestlers beside a cup with one handle',
                        'Left a table in which row beat column is marked. Right five names with ten arrows from the winner to the loser',
-                       'Oliver goes from the sailor to Magnus, to the tailor, to the baker and again to Magnus',
+                       'Four numbered arrows from the winner to the loser: Magnus to the sailor, the tailor to Magnus, the baker to the tailor, Magnus to the baker',
                        'K has arrows to three people. X has arrows to the same three people and to K',
+                       'Three groups of points in a row. P in the first group has an arrow to L in the second, L has an arrow to K, and K has arrows to the third group',
                        'Five people in one row: Magnus, baker, sailor, gardener, tailor. An arrow goes from each to the next, and one from the tailor back to Magnus',
                        'Left five points in a circle with arrows to the next two. Right the two arrows of one point and two more arrows that reach the rest',
                        'Six steps: ten results, posts and arrows, up and round, the most wins, one win more, kings and a row']),
     'vi': dict(names=dict(magnus='Magnus', baker='thợ bánh', gardener='làm vườn', tailor='thợ may', sailor='thủy thủ'), beat='thắng', wins='thắng', rule='hàng thắng cột',
-               arrows='từ người thắng đến người thua', lost='đã thua', has='{} trận thắng', group='s người thua K', k='K: s trận thắng', x='X: s + 1 trận thắng',
+               arrows='từ người thắng đến người thua', lost='đã thắng', has='{} trận thắng', beatk='nhóm đã thắng K', beatl='nhóm đã thắng L', byk='nhóm đã thua K', group='s người thua K', k='K: s trận thắng', x='X: s + 1 trận thắng',
                front='đầu hàng', back='cuối hàng', all='mỗi người thắng hai người kế tiếp', one='một người đến được tất cả', road=[
                    ('Mười kết quả', 'ai thắng ai'), ('Cọc và mũi tên', 'người thắng chỉ người thua'), ('Đi lên, vòng quanh', 'một vòng ba người'),
                    ('Thắng nhiều nhất', 'con số thì có số lớn nhất'), ('Hơn một trận', 'nên không sót ai'), ('Vua và hàng người', 'không bao giờ đúng hai vua')],
                titles=['Mười mẩu giấy, mỗi mẩu ghi một người thắng và một người thua. Bên dưới là năm đô vật và chiếc cúp một quai',
                        'Bên trái là bảng đánh dấu hàng thắng cột. Bên phải là năm cái tên với mười mũi tên từ người thắng đến người thua',
-                       'Oliver đi từ thủy thủ sang Magnus, sang thợ may, sang thợ bánh rồi lại về Magnus',
+                       'Bốn mũi tên đánh số đi từ người thắng đến người thua: Magnus đến thủy thủ, thợ may đến Magnus, thợ bánh đến thợ may, Magnus đến thợ bánh',
                        'K có mũi tên đến ba người. X có mũi tên đến cả ba người ấy và đến K',
+                       'Ba nhóm điểm nằm cạnh nhau. P ở nhóm thứ nhất có mũi tên đến L ở nhóm thứ hai, L có mũi tên đến K, K có mũi tên đến nhóm thứ ba',
                        'Năm người đứng thành một hàng: Magnus, thợ bánh, thủy thủ, làm vườn, thợ may. Mỗi người có mũi tên đến người kế tiếp, và một mũi tên từ thợ may về Magnus',
                        'Bên trái là năm điểm trên vòng tròn, mỗi điểm có mũi tên đến hai điểm kế tiếp. Bên phải là hai mũi tên của một điểm và hai mũi tên nữa để đến các điểm còn lại',
                        'Sáu bước: mười kết quả, cọc và mũi tên, đi lên rồi vòng quanh, thắng nhiều nhất, hơn một trận, vua và hàng người']),
@@ -111,7 +113,7 @@ def climb(t, num):
     s = Sheet(700, 270)
     at = dict(sailor=(110, 60), magnus=(300, 60), tailor=(560, 60), baker=(430, 210))
     for i, (a, b) in enumerate((('sailor', 'magnus'), ('magnus', 'tailor'), ('tailor', 'baker'), ('baker', 'magnus'))):
-        x1, y1, x2, y2 = between(at[a], at[b], 84, 30, 6)
+        x1, y1, x2, y2 = between(at[b], at[a], 84, 30, 6)
         s.arrow(x1, y1, x2, y2, ORANGE, 3.5, head=14)
         s.dot((x1 + x2) / 2, (y1 + y2) / 2, INK, 12, i + 1)
     for n, p in at.items():
@@ -136,6 +138,26 @@ def reason(t, num):
     s.dot(*x, ORANGE, 20, 'X')
     s.text(k[0], 230, t['k'], BLUE, size=16, bold=True)
     s.text(x[0], 230, t['x'], ORANGE, size=16, bold=True)
+    return s
+
+
+def three(t, num):
+    s, y = Sheet(700, 260), 150
+    p, l, k = (90, y - 44), (290, y - 44), (480, y)
+    for x, name in ((90, 'beatl'), (290, 'beatk'), (625, 'byk')):
+        s.ring(x, y, 62, 88, GREY, 2)
+        s.text(x, 40, t[name], size=15, bold=True)
+    for (x, top), goal in ((p, l), (l, k)):
+        for dx in (-26, 26):
+            q = (x + dx, y + 36)
+            s.arrow(*trim((x, top), q, 20), PALE, 2)
+            s.dot(*q, GREY, 9)
+        s.arrow(*trim((x, top), goal, 24), ORANGE, 3.5)
+    for dy in (-46, 0, 46):
+        s.arrow(*trim(k, (625, y + dy), 22), BLUE, 2.5)
+        s.dot(625, y + dy, GREY, 9)
+    for q, name in ((p, 'P'), (l, 'L'), (k, 'K')):
+        s.dot(*q, ORANGE if name != 'K' else BLUE, 20, name)
     return s
 
 
@@ -180,7 +202,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for i, f in enumerate((slips, translation, climb, reason, photo, circle, road)):
+    for i, f in enumerate((slips, translation, climb, reason, three, photo, circle, road)):
         f(t, num).save(f'0{i + 1}', lang, t['titles'][i])
 
 

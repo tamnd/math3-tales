@@ -48,6 +48,10 @@ if __name__ == '__main__':
     # three kings in turn, as in the reason of the text
     assert [n for n in NAMES if 'magnus' in BEAT[n]] == ['tailor']
     assert [n for n in NAMES if 'tailor' in BEAT[n]] == ['baker', 'gardener'] and 'baker' in BEAT['gardener']
+    def next_king(k):
+        group = [n for n in NAMES if k in BEAT[n]]
+        return max(group, key=lambda n: len(BEAT[n] & set(group)))
+    assert [next_king('magnus'), next_king('tailor')] == ['tailor', 'gardener']
     steps = row(BEAT, ARRIVAL)
     assert steps[2] == ('magnus', 'gardener', 'tailor') and steps[3] == ('magnus', 'sailor', 'gardener', 'tailor')
     assert steps[-1] == ('magnus', 'baker', 'sailor', 'gardener', 'tailor') and 'magnus' in BEAT['tailor']
