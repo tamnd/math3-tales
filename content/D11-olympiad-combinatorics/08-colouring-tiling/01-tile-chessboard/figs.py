@@ -1,6 +1,6 @@
 """The pictures of D11 8.1. Floors, boards and gaps are the data of sums.py."""
 from kit import person
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import FLOOR, OTHER, POSTS, SIX, SQUARES, TRIES, WALK, along, black, left_open
 
 WOOD, DARK, SEA, IRON = '#e6c48f', '#98a2ae', '#d8ebf5', '#4a4a55'
