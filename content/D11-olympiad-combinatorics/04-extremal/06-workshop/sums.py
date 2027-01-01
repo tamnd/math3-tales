@@ -18,6 +18,16 @@ BLUE = {'A': (10, 0), 'B': (2, 1), 'C': (13, 5), 'D': (6, 4)}
 LONG = {(r, b): round(dist(p, q), 1) for r, p in RED.items() for b, q in BLUE.items()}
 START = 'CDBA'
 
+# the heights for puzzle 2, three rows of four
+HEIGHTS = [[150, 168, 163, 155], [144, 159, 154, 147], [149, 146, 152, 170]]
+
+
+def hats(rows):
+    """The places (row, column) of the red hat and of the blue hat."""
+    cols = list(zip(*rows, strict=True))
+    red, blue = min(max(r) for r in rows), max(min(c) for c in cols)
+    return [next((i, j) for i, r in enumerate(rows) for j, v in enumerate(r) if v == w) for w in (red, blue)]
+
 
 def side(p, q, r):
     return (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
@@ -104,6 +114,14 @@ if __name__ == '__main__':
     assert sorted(WAYS, key=length)[:2] == ['DBAC', 'BDAC']
     for w in WAYS:
         assert all(length(exchange(w, *p)) < length(w) for p in crossings(w))
+    # puzzle 2: the example of the picture, and that blue is never the taller one
+    (a, b), (c, d) = hats(HEIGHTS)
+    assert (HEIGHTS[a][b], HEIGHTS[c][d], HEIGHTS[a][d]) == (159, 152, 154) and len({v for r in HEIGHTS for v in r}) == 12
+    for _ in range(2000):
+        v = rng.sample(range(100), 12)
+        rows = [v[:4], v[4:8], v[8:]]
+        (a, b), (c, d) = hats(rows)
+        assert rows[c][d] <= rows[a][d] <= rows[a][b]
     # puzzle 7: no whole numbers but 0
     assert [t for t in product(range(40), range(40), range(40)) if t[0] ** 2 + t[1] ** 2 == 3 * t[2] ** 2] == [(0, 0, 0)]
     assert {x * x % 3 for x in range(9)} == {0, 1}

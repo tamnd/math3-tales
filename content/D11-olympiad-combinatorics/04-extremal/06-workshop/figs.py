@@ -1,19 +1,23 @@
-"""The pictures of the workshop of D11 Chapter 4: three coins that throw at one, the net of ten places, the eight hooks, and the coats."""
+"""The pictures of the workshop of D11 Chapter 4: three coins that throw at one, the net of ten places, the eight hooks, the hats, the even ring, and the coats."""
 from math import hypot
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BLUE as HOOKS
-from sums import LINES, PLACES, RED, STAR, START, crossings
+from sums import HEIGHTS, LINES, PLACES, RED, STAR, START, crossings, hats
 
 CLAY = '#c0392b'
 COATS = [[1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1], [1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]]
 TEXT = {
-    'en': dict(strip='a strip of paper for measuring', free='?',
+    'en': dict(strip='a strip of paper for measuring', free='?', red='red hat', blue='blue hat', last='last place', back=['2 steps back', '4 steps back'],
                titles=['A coin in the middle and three coins round it. A match at each of the three points at the middle', 'A net with ten places K to T and fifteen lines, three at each place',
-                       'Four red hooks 1 to 4 and four blue hooks A to D. Strings go from 1 to C, 2 to D, 3 to B and 4 to A, and two of them cross', 'Two rows of twelve hooks with coats. In the first row hook 7 has two coats, in the second row hook 2']),
-    'vi': dict(strip='dải giấy để đo', free='?',
+                       'Four red hooks 1 to 4 and four blue hooks A to D. Strings go from 1 to C, 2 to D, 3 to B and 4 to A, and two of them cross',
+                       'Three rows of four people with their heights. The red hat is on 159, the blue hat on 152, and a ring is round 154', 'A way of eight places. Two bent lines go from the last one back by 2 and by 4 steps, and a ring of four places is drawn thick',
+                       'Two rows of twelve hooks with coats. In the first row hook 7 has two coats, in the second row hook 2']),
+    'vi': dict(strip='dải giấy để đo', free='?', red='mũ đỏ', blue='mũ xanh', last='điểm cuối', back=['lùi 2 bước', 'lùi 4 bước'],
                titles=['Một đồng xu ở giữa và ba đồng xu xung quanh. Mỗi đồng xu xung quanh có một que diêm chỉ vào giữa', 'Một mạng có mười điểm từ K đến T và mười lăm đường nối, mỗi điểm ba đường',
-                       'Bốn móc đỏ từ 1 đến 4 và bốn móc xanh từ A đến D. Dây nối 1 với C, 2 với D, 3 với B và 4 với A, hai dây cắt nhau', 'Hai hàng, mỗi hàng mười hai cái móc treo áo. Ở hàng đầu móc 7 có hai áo, ở hàng dưới móc 2 có hai áo']),
+                       'Bốn móc đỏ từ 1 đến 4 và bốn móc xanh từ A đến D. Dây nối 1 với C, 2 với D, 3 với B và 4 với A, hai dây cắt nhau',
+                       'Ba hàng, mỗi hàng bốn người, có ghi chiều cao. Mũ đỏ ở người cao 159, mũ xanh ở người cao 152, vòng tròn quanh người cao 154', 'Một đường đi tám điểm. Hai đường cong nối điểm cuối với điểm lùi 2 bước và 4 bước, chu trình bốn điểm vẽ nét đậm',
+                       'Hai hàng, mỗi hàng mười hai cái móc treo áo. Ở hàng đầu móc 7 có hai áo, ở hàng dưới móc 2 có hai áo']),
 }
 
 
@@ -23,9 +27,7 @@ def coins(t, num):
     for k, (x, y) in enumerate(at):
         if k in (0, 1, 2, 5):
             s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="24" fill="{"#e8c46a" if k else "#f0bd8a"}" stroke="{INK}" stroke-width="2"/>')
-        else:
-            s.ring(x, y, 24, 24, GREY, width=1.5)
-            s.text(x, y + 7, t['free'], GREY, size=20)
+    s.text((at[3][0] + at[4][0]) / 2, (at[3][1] + at[4][1]) / 2, t['free'], GREY, size=40)
     mx, my = at[0]
     for k in (1, 2, 5):
         x, y = at[k]
@@ -77,6 +79,46 @@ def hooks(t, num):
     return s
 
 
+def people(t, num):
+    s, red, blue = Sheet(700, 300), *hats(HEIGHTS)
+
+    def at(i, j):
+        return 190 + 95 * j, 62 + 84 * i
+    s.rect(at(0, 0)[0] - 50, at(red[0], 0)[1] - 34, 385, 74, '#f6dcd8', r=8)
+    s.rect(at(0, blue[1])[0] - 38, 14, 76, 268, '#a9cbe8', r=8, opacity=.5)
+    for i, row in enumerate(HEIGHTS):
+        for j, v in enumerate(row):
+            x, y = at(i, j)
+            hat = CLAY if (i, j) == red else BLUE if (i, j) == blue else None
+            s.dot(x, y, SAND if not hat else '#ffffff', 22)
+            s.ring(x, y, 22, 22, hat or GREY, width=3 if hat else 1.5, dash='')
+            if hat:
+                s.poly([(x - 21, y - 17), (x + 21, y - 17), (x, y - 40)], fill=hat, stroke=INK, width=1.5)
+            s.text(x, y + 6, str(v), bold=bool(hat))
+    x, y = at(red[0], blue[1])
+    s.ring(x, y, 29, 29, ORANGE, width=3.5, dash='')
+    for name, colour, y in ((t['red'], CLAY, at(red[0], 0)[1]), (t['blue'], BLUE, at(blue[0], 0)[1])):
+        s.poly([(570, y + 6), (600, y + 6), (585, y - 12)], fill=colour, stroke=INK, width=1.5)
+        s.text(612, y + 4, name, at='start')
+    return s
+
+
+def even(t, num):
+    s, y = Sheet(700, 210), 150
+    x = [60 + 82 * k for k in range(8)]
+    s.line(x[0], y, x[7], y, GREY, 3)
+    s.line(x[3], y, x[5], y, ORANGE, 7)
+    for back, high in ((2, 62), (4, 118)):
+        a = x[7 - back]
+        s.path(f'M {a} {y} C {a + 20} {y - high * 1.25}, {x[7] - 20} {y - high * 1.25}, {x[7]} {y}', 'none', ORANGE, 7)
+    for k, u in enumerate(x):
+        s.dot(u, y, ORANGE if k in (3, 4, 5, 7) else INK, 12)
+    s.text(x[7], y + 38, t['last'])
+    s.text(x[6], y - 27, t['back'][0], size=15)
+    s.text(x[5], y - 122, t['back'][1], size=15)
+    return s
+
+
 def coats(t, num):
     s = Sheet(700, 250)
     for j, row in enumerate(COATS):
@@ -93,7 +135,7 @@ def coats(t, num):
 
 
 def draw(lang, t, num):
-    for k, make in enumerate((coins, net, hooks, coats)):
+    for k, make in enumerate((coins, net, hooks, people, even, coats)):
         make(t, num).save(f'{k + 1:02}', lang, t['titles'][k])
 
 
