@@ -59,14 +59,6 @@ Lấy mười một tấm thẻ, trộn cho đều. Một người giơ thẻ, m
 
 Trò này chẳng ai thắng ai. Chỉ có chồng thẻ là hết, rồi lại hết lần nữa.
 
-### Dành cho người lớn
-
-**Mỗi lần một trò.** Anh chị chỉ cần chọn một thứ: mấy cái cốc, hoặc bộ thẻ, hoặc hai câu đố. Người lớn cắt bìa và kẻ ô. Bé vẽ chấm và viết số.
-
-**Khi bé nhầm.** Hỏi còn mấy chỗ trống, có thể bé đoán bừa, hoặc nói lại số khách. Anh chị cứ để yên chiếc khăn. Cho bé giơ ngón tay, mỗi củ khoai một ngón, rồi hỏi: "Còn mấy ngón đang cụp?" Đó chính là những cái cốc trống. Nếu bé chưa kịp nhìn thẻ trong một hơi thở, hãy lấy tay che hàng dưới khi hàng ấy đã kín, rồi cùng bé nói "năm".
-
-**Ba và bảy.** Anh chị đừng nói trước cái gì đổi chỗ cho nhau. Cứ chơi với cốc, có khi bé tự thấy. Sau đó thử với bốn và sáu.
-
 ## Câu đố
 
 **1. Ba con đò.** Lấy quyển sách che hình lại. Mở cho thấy một con đò, hít vào một hơi rồi che ngay. Trên đò có mấy người khách?
@@ -96,6 +88,14 @@ Trò này chẳng ai thắng ai. Chỉ có chồng thẻ là hết, rồi lại 
 **7. Chín người trong sương.** Bác Carla bảo đò có chín người khách, bác đã đếm hai lần. Một đám sương vừa ngồi xuống hàng ghế sau.
 
 ![Trong sương có mấy người khách? Trong ấy còn chỗ trống không?](figs/09-vi.svg)
+
+## Dành cho người lớn
+
+**Mỗi lần một trò.** Anh chị chỉ cần chọn một thứ: mấy cái cốc, hoặc bộ thẻ, hoặc hai câu đố. Người lớn cắt bìa và kẻ ô. Bé vẽ chấm và viết số.
+
+**Khi bé nhầm.** Hỏi còn mấy chỗ trống, có thể bé đoán bừa, hoặc nói lại số khách. Anh chị cứ để yên chiếc khăn. Cho bé giơ ngón tay, mỗi củ khoai một ngón, rồi hỏi: "Còn mấy ngón đang cụp?" Đó chính là những cái cốc trống. Nếu bé chưa kịp nhìn thẻ trong một hơi thở, hãy lấy tay che hàng dưới khi hàng ấy đã kín, rồi cùng bé nói "năm".
+
+**Ba và bảy.** Anh chị đừng nói trước cái gì đổi chỗ cho nhau. Cứ chơi với cốc, có khi bé tự thấy. Sau đó thử với bốn và sáu.
 
 ## Sổ tay của cả chương
 

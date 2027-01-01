@@ -80,14 +80,6 @@ Bỏ mười cái kẹp quần áo vào hộp, lấy dây buộc quanh hộp r�
 
 Rút được những số nào thì cái nơ được yên?
 
-### Dành cho người lớn
-
-**Mỗi buổi một trò.** Chỉ cần chọn một: hai con đò với thìa và kẹp, hoặc trò chơi, hoặc cái nơ. Người giấy để dành cho một buổi chiều dài. Người lớn cắt, còn bé xé, gấp và vẽ.
-
-**Khi bé nhầm.** Hỏi đò sau còn lại mấy người, có thể bé lại nói số người đổi chỗ. Hãy hỏi: "Ai vẫn đang ngồi ở đò sau?" Với cái nơ, có thể bé lấy hết năm cái bên ngoài rồi quên là còn thiếu. Hãy hỏi: "Bác Carla đã có đủ số bác xin chưa?"
-
-**Ai hay thắng hơn?** Nếu lúc đầu đò có sẵn hai người thì hai bạn thắng gần như ngang nhau. Nếu lúc đầu đò chưa có ai thì người đi sau thắng khoảng hai trong ba ván. Ở lượt đầu tiên, người đi trước không thể làm đầy một con đò trống, vì số lớn nhất trong mũ là 9 mà đò có mười ghế.
-
 ## Câu đố
 
 1. Oliver phải viết số mấy lên từng tấm bảng?
@@ -119,6 +111,14 @@ Rút được những số nào thì cái nơ được yên?
 
 Ở bức tranh của trò chơi, trong tám người khách có ba người còn chỗ, năm người phải sang đò sau. Thế là đò rời bến. Ở phần 4, cái nơ chỉ được yên khi rút được số 4 hoặc số 5. Bác Carla xin bảy cái thì phải tháo nơ: trong hộp còn ba, bên ngoài có năm, tất cả là tám.
 :::
+
+## Dành cho người lớn
+
+**Mỗi buổi một trò.** Chỉ cần chọn một: hai con đò với thìa và kẹp, hoặc trò chơi, hoặc cái nơ. Người giấy để dành cho một buổi chiều dài. Người lớn cắt, còn bé xé, gấp và vẽ.
+
+**Khi bé nhầm.** Hỏi đò sau còn lại mấy người, có thể bé lại nói số người đổi chỗ. Hãy hỏi: "Ai vẫn đang ngồi ở đò sau?" Với cái nơ, có thể bé lấy hết năm cái bên ngoài rồi quên là còn thiếu. Hãy hỏi: "Bác Carla đã có đủ số bác xin chưa?"
+
+**Ai hay thắng hơn?** Nếu lúc đầu đò có sẵn hai người thì hai bạn thắng gần như ngang nhau. Nếu lúc đầu đò chưa có ai thì người đi sau thắng khoảng hai trong ba ván. Ở lượt đầu tiên, người đi trước không thể làm đầy một con đò trống, vì số lớn nhất trong mũ là 9 mà đò có mười ghế.
 
 ## Sổ tay của cả chương
 
