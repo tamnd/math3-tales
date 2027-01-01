@@ -19,18 +19,18 @@ TEXT = {
         titles=['A curved slope in space with a flat board at the stake S. Beside it a map with curved lines of equal height and the straight lines of the board, which touch at S',
                 'Three round glasses. In each the wrong board makes the same angle with the snow. The right board comes together with the snow',
                 'A rectangle with the sides 2 and 1, two strips of the areas h and 2k, and a small corner hk',
-                'Lines for twelve directions that go to 0 with the distance, and a line for the wrong board that goes to 0.707',
+                'Four lines for 24 directions that go to 0 with the distance, and a line for the wrong board that goes to 0.707',
                 'The tip of a tent in two cuts: with a level board and with a board that is tilted to the east',
                 'Five steps: two slopes, lay it down, measure the gap, divide, to 0 on all ways']),
     'vi': dict(
-        N='B', E='Đ', map='bản đồ, mỗi đơn vị 10 m', snow='tuyết', board='ván', glass=['mắt thường', '10 lần', '100 lần'], wrong='ván sai', right='ván đúng',
+        N='bắc', E='đông', map='bản đồ, mỗi đơn vị 10 m', snow='tuyết', board='ván', glass=['mắt thường', '10 lần', '100 lần'], wrong='ván sai', right='ván đúng',
         names=['ván: 2', 'h · 1', '2 · k', 'khe h · k'], side='2', up='1', h='h', k='k', far='khoảng cách đến cọc, mỗi đơn vị 10 m', ratio='khe hở chia cho khoảng cách',
-        most='không quá khoảng cách', level='ván nằm ngang', tilted='ván nghiêng', gap='khe hở', dist='khoảng cách', west='T', east='Đ',
+        most='không quá khoảng cách', level='ván nằm ngang', tilted='ván nghiêng', gap='khe hở', dist='khoảng cách', west='tây', east='đông',
         road=[('Hai độ dốc', 'cho biết thử tấm nào'), ('Kê ván', 'sát chân cọc'), ('Đo khe hở', 'sau một bước'), ('Chia', 'cho khoảng cách'), ('Mọi lối về 0?', 'vậy là ván vừa khít')],
         titles=['Một sườn dốc cong trong không gian, có tấm ván phẳng ở cọc S. Bên cạnh là bản đồ với các đường mức cong của tuyết và các đường thẳng của ván, tiếp xúc nhau tại S',
                 'Ba kính tròn. Trong kính nào tấm ván sai cũng làm với tuyết cùng một góc. Tấm ván đúng nhập vào mặt tuyết',
                 'Hình chữ nhật có cạnh 2 và 1, hai dải có diện tích h và 2k, và một góc nhỏ hk',
-                'Các đường cho mười hai hướng cùng tiến về 0 theo khoảng cách, và một đường cho tấm ván sai tiến về 0,707',
+                'Bốn đường cho 24 hướng cùng tiến về 0 theo khoảng cách, và một đường cho tấm ván sai tiến về 0,707',
                 'Chóp lều trong hai nhát cắt: với tấm ván nằm ngang và với tấm ván nghiêng về đông',
                 'Năm bước: hai độ dốc, kê ván, đo khe hở, chia, về 0 trên mọi lối']),
 }
@@ -67,6 +67,9 @@ def one(s, t, num):
             s.add(f'<polygon points="{at}" fill="{tone}" stroke="{"#fff" if kind == "snow" else tone}" stroke-width=".6"/>')
     q.wall(snow, ((1, 0), (3, 0)), -1.2)
     q.wall(snow, ((3, 0), (3, 2)), -1.2, '#c5cace')
+    edge = [(1.3, .3), (2.7, .3), (2.7, 1.7), (1.3, 1.7), (1.3, .3)]
+    for (a, b), (c, d) in zip(edge, edge[1:], strict=False):
+        s.line(*q.at(a, b, wood(a, b)), *q.at(c, d, wood(c, d)), '#7a5a30', 1.3, '5 4')
     top = q.at(2, 1, 2)
     s.line(*top, top[0], top[1] - 60, '#6b4a2b', 4)
     s.dot(*top, '#b3261e', 5)
@@ -91,7 +94,7 @@ def one(s, t, num):
         s.text(a, b + 5, num(z), GREY, size=14)
     m.numbers([1, 2, 3], [0, 1, 2], num)
     s.text(528, 348, t['map'], GREY, size=14)
-    compass(s, 346, 60, t, 14)
+    compass(s, 326, 60, t, 14)
 
 
 def two(s, t, num):
@@ -145,8 +148,8 @@ def four(s, t, num):
         s.text(x0 - 10, at(0, r)[1] + 5, num(r), GREY, at='end', size=14)
     for d in (0, .5, 1):
         s.text(at(d, 0)[0], y0 + 20, num(d), GREY, size=14)
-    for i in range(12):
-        c, e = cos(pi * i / 6), sin(pi * i / 6)
+    for i in range(24):
+        c, e = cos(pi * i / 12), sin(pi * i / 12)
         s.line(*at(0, 0), *at(1, abs(ground(c, e) - good(c, e))), BLUE, 2)
     way = [i / 20 for i in range(1, 21)]
     s.curve([at(d, abs(ground(d / sqrt(2), d / sqrt(2)) - bad(d / sqrt(2), d / sqrt(2))) / d) for d in way], ORANGE, 3)

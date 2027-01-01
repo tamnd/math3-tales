@@ -48,6 +48,8 @@ if __name__ == '__main__':
         for d in (1, .1, .01):
             h, k = d * cos(pi * i / 18), d * sin(pi * i / 18)
             assert abs(ground(h, k) - good(h, k)) / d <= d / 2 + 1e-9
+    # 24 directions give four different values of gap divided by distance
+    assert sorted({round(abs(cos(pi * i / 12) * sin(pi * i / 12)), 4) for i in range(24)}) == [0, .25, .433, .5]
     # a bent way: the ratio still goes to 0
     assert abs(ground(.01, .0001) - good(.01, .0001)) / hypot(.01, .0001) < .0002
     # the board tells the slope in the direction (3/5, 4/5)

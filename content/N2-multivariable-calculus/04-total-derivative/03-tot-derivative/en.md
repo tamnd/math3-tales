@@ -11,9 +11,9 @@ They leaned in a stack behind the door. Each of them carried the stamp FITS, for
 
 Professor Abel bought one, took his seat beside the stake, and admired the view.
 
-"From near enough," he said, "every smooth slope looks like a", and then he was gone. The board went with him. They heard the end of the sentence from further down.
+"From near enough," he said, "every smooth slope looks like a ..." And then he was gone, in the middle of the sentence, and the board with him. They heard the rest of it from further down.
 
-He came back up with snow in his sleeves and said that the board was at fault, and not the sentence. But it had the stamp. What does it mean that a board fits a slope?
+He came back up with snow in his sleeves and blamed the board. But it had the stamp. What does it mean that a board fits a slope?
 
 ## A slope that one can calculate
 
@@ -23,9 +23,9 @@ $$\text{height at }(x,y)=x\,y$$
 
 The stake stands at $(2,1)$, where the height is $2$ metres. If one goes $h$ units further to the east and $k$ units further to the north, one is at the height $(2+h)(1+k)$. For the step $(0.1,\ 0.1)$ that is $2.1\cdot1.1=2.31$ metres.
 
-![Figure 1. The slope behind the hut, with a board at the stake S, and its map. The thin lines on the map join places of equal height on the snow. The blue straight lines do the same on the board. At S the two sorts of lines have the same direction. The northeast and the southwest corner of the board lie under the snow, so one does not see them on the left.](figs/01-en.svg)
+A flat board through the foot of the stake is described by two tilts. The board of the Professor was at the height $2+h+k$: it climbed by one metre for each unit to the east and by one metre for each unit to the north. In the stack was another, of the height $2+h+2k$, which climbs by two metres for each unit to the north. Figure 1 shows this second board.
 
-A flat board through the foot of the stake is described by two tilts. The board of the Professor was at the height $2+h+k$: it climbed by one metre for each unit to the east and by one metre for each unit to the north. In the stack was another, of the height $2+h+2k$, which climbs by two metres for each unit to the north.
+![Figure 1. The slope behind the hut with the second board, 2 + h + 2k, at the stake S, and the map. The thin lines on the map join places of equal height on the snow, and the blue straight lines do the same on the board. The northeast and the southwest corner of the board lie under the snow. On the left they are only dashed.](figs/01-en.svg)
 
 ## Edmund's test and Alice's test
 
@@ -39,7 +39,7 @@ Let us walk to the northeast, with equal steps to the east and to the north, and
 
 Edmund had always looked at the fourth column. There the numbers go to $0$, and so he had stamped. But they go to $0$ for every board that touches the foot of the stake, even for one that stands up like a ladder. The gap gets small because one comes near, and that says nothing in favour of the board.
 
-Alice asked another question: how large is the gap when one compares it with the distance from the stake? The step $(0.1,\ 0.1)$ is about $0.1414$ long, as Pythagoras says, and $0.11$ divided by $0.1414$ is about $0.778$. This is the last column, and it does not go to $0$. It settles near $0.707$. Between the wood and the snow there stays a wedge, and it is as open at one centimetre as at one metre. On a wedge one slides.
+Alice asked another question: how large is the gap when one compares it with the distance from the stake? The step $(0.1,\ 0.1)$ is about $0.1414$ long, as Pythagoras says, and $0.11$ divided by $0.1414$ is about $0.778$. This is the last column, and it does not go to $0$. It settles near $0.707$. Between the wood and the snow there stays a wedge, and it does not close. On a wedge one slides.
 
 Now the other board:
 
@@ -49,11 +49,11 @@ Now the other board:
 | (0.1, 0.1) | 2.31 | 2.30 | 0.01 | 0.0707 |
 | (0.01, 0.01) | 2.0301 | 2.03 | 0.0001 | 0.00707 |
 
-One takes a tenth of the distance, and the gap becomes a hundredth. So the last column goes to $0$: the wedge closes.
+One takes a tenth of the distance, and the gap becomes a hundredth. So the last column goes to $0$: the wedge closes. For other slopes it need not be a hundredth. It is enough that the gap shrinks so much faster than the distance that the last column goes to $0$.
 
 ![Figure 2. The cut to the northeast through the stake, seen with a naked eye, through a glass that makes everything 10 times as large, and through one of 100 times. The snow is black. The wrong board keeps its wedge in each glass. The right board and the snow become one line.](figs/02-en.svg)
 
-"Nearer" is therefore not enough for a board. It must be nearer **compared with the distance**. Edmund wrote that on the wall.
+So a small gap is not enough. It must be small **compared with the distance**. Edmund wrote that on the wall.
 
 ::: {.verse}
 **How to Buy a Board**
@@ -64,8 +64,8 @@ One takes a tenth of the distance, and the gap becomes a hundredth. So the last 
 | And measure wood against the snow.
 | Then take a step a tenth the size
 | And trust your ruler, not your eyes.
-| A tenth the gap? Then pass it by.
-| A hundredth? That's the board to buy.
+| One tenth the gap? Then let it lie.
+| Far less each time? That board you buy.
 :::
 
 ## All ways at once
@@ -80,17 +80,17 @@ The height of this slope is the area of a rectangle, and the picture shows what 
 
 ![Figure 3. The height as an area. The rectangle has the sides 2 and 1. If the sides grow by h and k, two strips are added, h · 1 and 2 · k. They are the board. The little corner h · k is the gap.](figs/03-en.svg)
 
-So after any step $(h,k)$ the gap is exactly $hk$. Let $d$ be the distance $\sqrt{h^2+k^2}$ that one has gone from the stake. Neither $h$ nor $k$ is larger than $d$, whatever their signs are. So the gap is at most $d\cdot d$, and divided by the distance it is at most $d$.
+So after any step $(h,k)$ the gap is exactly $hk$. Let $d$ be the distance $\sqrt{h^2+k^2}$ that one has gone from the stake. Without their signs, both $h$ and $k$ are at most $d$. So the gap is at most $d\cdot d$, and divided by the distance it is at most $d$.
 
 The direction does not occur in this. Within $0.01$ of the stake the last column is at most $0.01$, for a person who walks to the east, and for an ant on a parabola. There is one "near" for all of them together, and this is what the models of 4.2 could not offer.
 
-![Figure 4. The gap divided by the distance, along twelve directions. For the right board all lines lie in the coloured part and go to 0 together; some of them lie on one another. The orange line is the wrong board on its way to the northeast.](figs/04-en.svg)
+![Figure 4. The gap divided by the distance, for 24 directions. For the right board one sees only four blue lines, because many directions share a line. The steepest is the way to the northeast, and all go to 0 inside the coloured part. The orange line is the wrong board on the same way to the northeast.](figs/04-en.svg)
 
-Now one can say what a derivative is on a slope with many directions. **A board fits at a place if the gap, divided by the distance from the place, goes to 0 when the distance goes to 0, and this for all ways at once. The rule of its rise, here $h+2k$, is called the total derivative at this place.** One also calls it the differential, or the Fréchet derivative.
+Now one can say what a derivative is on a slope with many directions. **A board fits at a place if the gap, divided by the distance from the place, goes to 0 when the distance goes to 0, and this for all ways at once. The rule of its rise, here $h+2k$, is called the total derivative at this place.** One also calls it the differential, or the Fréchet derivative. The fitting board itself, thought of as a whole plane, is the **tangent plane** of the slope at this place.
 
 ## There is only one
 
-How had Edmund found the tilts $1$ and $2$? Nobody must try boards until one fits. Suppose that a board does fit, and walk only to the east. The gap becomes small compared with the way. So the slope of the snow to the east and the tilt of the board to the east cannot differ, or there would remain a wedge. To the north it is the same.
+How does one find the tilts $1$ and $2$? One does not have to try board after board. Suppose that a board does fit, and walk only to the east. The gap becomes small compared with the way. So the slope of the snow to the east and the tilt of the board to the east cannot differ, or there would remain a wedge. To the north it is the same.
 
 So the tilts of a fitting board are the partial derivatives. With $y$ held still, the height $xy$ has the slope $y$, which is $1$ at the stake. With $x$ held still it has the slope $x$, which is $2$. At one place there is at most one board that fits. The two slopes name the candidate, and the last column decides whether it fits.
 
@@ -106,9 +106,9 @@ The other way round it is not true. The tip of a tent has no jump. Let it be rou
 
 ![Figure 5. The tip T of a tent, cut from west to east. Below the level board the gap is as large as the distance. If one tilts the board to one side, it gets worse on the other.](figs/05-en.svg)
 
-Under a level board the gap is as large as the distance, so the quotient is $1$, at a metre and at a millimetre. If one tilts the board until it lies better on the east side, the wedge on the west side gets wider. The tip of a tent has no board.
+Under a level board the gap is as large as the distance, so the quotient is $1$, at a metre and at a millimetre. If one tilts the board until it lies better on the east side, the wedge on the west side gets wider. So whatever the tilt is, the quotient is at least $1$ on one of these two ways, and one bad way is enough to refuse a board. The tip of a tent has no board.
 
-Two more rules cost nothing. If fresh snow falls on the slope, and a board fits the ground and another one fits the depth of the fresh snow, then the sum of both boards fits the new surface, because the gap of the sum is at most the two gaps together. And if a place has several numbers, for example its height and its temperature, one tests each number with a board of its own.
+Boards can also be added. Suppose that one board fits the ground, and another fits the depth of the fresh snow on it. Then their sum fits the new surface, because its gap is at most the two gaps together. And if a place has several numbers, for example a height and a temperature, each number gets a board of its own.
 
 | At the place | Does a board fit? |
 |---|---|
@@ -137,14 +137,14 @@ He had not finished when a lady came in with a question about a tablecloth. Her 
 >
 > **If it exists, there is only one.** Then $p=\frac{\partial f}{\partial x}(\mathbf a)$ and $q=\frac{\partial f}{\partial y}(\mathbf a)$, the directional derivative along each arrow $\mathbf u$ of length $1$ is $Df(\mathbf a)\mathbf u$, and $f$ is continuous at $\mathbf a$.
 
-How to read the signs: $f(\mathbf a)+ph+qk$ is the height of the board after the step $\mathbf h$, and the numerator is the gap. $\mathbf h\to\mathbf 0$ means that the step gets short in any way whatever, also along a bend. $Df(\mathbf a)$ is read "D f at a". With more than two letters there are more tilts, one for each letter.
+How to read the signs: $f(\mathbf a)+ph+qk$ is the height of the board after the step $\mathbf h$, and the numerator is the gap. $\mathbf h\to\mathbf 0$ means that the step gets short in any way whatever, also along a bend. $Df(\mathbf a)$ is read "D f at a". With more than two variables there are more tilts, one for each variable.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | A board fits | The wedge closes in every glass | Know whether there is a derivative |
-| Gap divided by distance | A tenth of the way, a hundredth of the gap | See the difference between touching and fitting |
+| Gap divided by distance | A tenth of the way, and much less than a tenth of the gap | See the difference between touching and fitting |
 | Only one board | The two slopes give its tilts | Nobody has to search |
 | No jump is not enough | The tip of a tent | Know a place without a board |
 

@@ -11,21 +11,21 @@ Ván dựng thành chồng sau cánh cửa. Tấm nào cũng có con dấu VỪA
 
 Giáo sư Abel mua một tấm, ngồi xuống bên cọc và ngắm cảnh.
 
-"Nhìn từ đủ gần," ông nói, "mọi sườn dốc trơn tru đều trông như một", rồi không thấy ông đâu nữa. Tấm ván đi cùng ông. Đoạn cuối của câu nói vọng lên từ mãi phía dưới.
+"Cứ ghé mắt cho thật gần," ông nói, "thì sườn dốc trơn tru nào cũng trông như một tấm..." Câu nói đứt ngang ở đó, vì ông đã trôi mất, cả người lẫn ván. Mấy chữ còn lại vọng lên từ mãi phía dưới.
 
-Ông leo trở lại, tuyết đầy hai ống tay áo, và bảo rằng lỗi ở tấm ván chứ câu nói thì không sai. Nhưng tấm ván có đóng dấu hẳn hoi. Thế nào mới gọi là một tấm ván vừa khít với sườn dốc?
+Ông leo trở lại, tuyết đầy hai ống tay áo, và đổ lỗi cho tấm ván. Nhưng tấm ván có đóng dấu hẳn hoi. Thế nào mới gọi là một tấm ván vừa khít với sườn dốc?
 
 ## Một sườn dốc tính được
 
 Ông Edmund đã đo khoảnh đất sau nhà. Sườn dốc này có bản đồ riêng, góc hàng rào là $(0;0)$. Mỗi đơn vị chiều ngang là mười mét, $x$ tính về đông, $y$ tính về bắc. Độ cao tính bằng mét thì đơn giản:
 
-$$\text{độ cao tại }(x,y)=x\,y$$
+$$\text{độ cao tại }(x;y)=x\,y$$
 
 Cọc cắm ở $(2;1)$, chỗ ấy cao $2$ mét. Từ cọc đi thêm $h$ đơn vị về đông và $k$ đơn vị về bắc, ta đến độ cao $(2+h)(1+k)$. Chẳng hạn với bước $(0{,}1;\ 0{,}1)$, độ cao là $2{,}1\cdot1{,}1=2{,}31$ mét.
 
-![Hình 1. Sườn dốc sau nhà, tấm ván kê ở cọc S, và bản đồ. Những đường mảnh trên bản đồ nối các chỗ cao bằng nhau trên mặt tuyết. Những đường thẳng màu xanh cũng làm như thế, nhưng trên tấm ván. Tại S, hai loại đường cùng một hướng. Góc đông bắc và góc tây nam của tấm ván nằm dưới tuyết nên hình bên trái không thấy.](figs/01-vi.svg)
+Muốn tả một tấm ván phẳng kê ở chân cọc, chỉ cần nói hai độ dốc của nó. Tấm ván của giáo sư có độ cao $2+h+k$: cứ thêm một đơn vị về đông thì lên một mét, thêm một đơn vị về bắc cũng lên một mét. Trong chồng còn một tấm khác, độ cao $2+h+2k$, cứ thêm một đơn vị về bắc thì lên hai mét. Hình 1 vẽ tấm thứ hai này.
 
-Một tấm ván phẳng kê ở chân cọc được xác định bởi hai độ dốc của ván. Tấm ván của giáo sư có độ cao $2+h+k$: cứ thêm một đơn vị về đông thì lên một mét, thêm một đơn vị về bắc cũng lên một mét. Trong chồng còn một tấm khác, độ cao $2+h+2k$, cứ thêm một đơn vị về bắc thì lên hai mét.
+![Hình 1. Sườn dốc sau nhà với tấm ván thứ hai, 2 + h + 2k, kê ở cọc S, và bản đồ. Những đường mảnh trên bản đồ là đường mức của mặt tuyết, những đường thẳng màu xanh là đường mức của tấm ván. Góc đông bắc và góc tây nam của ván nằm dưới tuyết, nên hình bên trái chỉ vẽ bằng nét đứt.](figs/01-vi.svg)
 
 ## Cách thử của ông Edmund và cách thử của Alice
 
@@ -39,7 +39,7 @@ Ta đi về đông bắc, sang đông bao nhiêu thì lên bắc bấy nhiêu, v
 
 Xưa nay ông Edmund chỉ nhìn cột thứ tư. Các số ở đó tiến về $0$, và ông đóng dấu. Nhưng tấm ván nào chạm chân cọc thì cột ấy cũng tiến về $0$, kể cả tấm dựng đứng như cái thang. Khe hẹp lại là vì ta lại gần, tấm ván chẳng có công gì.
 
-Alice hỏi khác: so với khoảng cách đến cọc thì khe hở lớn bao nhiêu? Theo Pythagoras, bước $(0{,}1;\ 0{,}1)$ dài khoảng $0{,}1414$, và $0{,}11$ chia cho $0{,}1414$ được khoảng $0{,}778$. Đó là cột cuối, và cột này không tiến về $0$. Các số dừng lại gần $0{,}707$. Giữa gỗ và tuyết còn lại một khe hình cái nêm, cách cọc một xentimét hay một mét thì cái nêm ấy vẫn há ra như nhau. Ngồi trên một cái nêm thì phải trượt thôi.
+Alice hỏi khác: so với khoảng cách đến cọc thì khe hở lớn bao nhiêu? Theo Pythagoras, bước $(0{,}1;\ 0{,}1)$ dài khoảng $0{,}1414$, và $0{,}11$ chia cho $0{,}1414$ được khoảng $0{,}778$. Đó là cột cuối, và cột này không tiến về $0$. Các số dừng lại gần $0{,}707$. Giữa gỗ và tuyết còn lại một khe hình cái nêm, lại gần mấy nó cũng không chịu khép. Ngồi trên một cái nêm thì phải trượt thôi.
 
 Giờ đến tấm ván kia:
 
@@ -49,11 +49,11 @@ Giờ đến tấm ván kia:
 | (0,1; 0,1) | 2,31 | 2,30 | 0,01 | 0,0707 |
 | (0,01; 0,01) | 2,0301 | 2,03 | 0,0001 | 0,00707 |
 
-Khoảng cách còn một phần mười thì khe hở còn một phần trăm. Vì thế cột cuối tiến về $0$: cái nêm khép lại.
+Khoảng cách còn một phần mười thì khe hở còn một phần trăm. Vì thế cột cuối tiến về $0$: cái nêm khép lại. Ở sườn dốc khác, khe hở không nhất thiết phải còn một phần trăm. Chỉ cần nó thu lại nhanh hơn khoảng cách, nhanh đến mức cột cuối tiến về $0$.
 
 ![Hình 2. Nhát cắt về đông bắc qua chân cọc, nhìn bằng mắt thường, qua kính phóng to 10 lần và qua kính phóng to 100 lần. Đường đen là tuyết. Tấm ván sai thì qua kính nào cũng còn nguyên cái nêm. Tấm ván đúng và mặt tuyết nhập thành một đường.](figs/02-vi.svg)
 
-Vậy với một tấm ván, gần thôi chưa đủ. Phải gần **so với khoảng cách**. Ông Edmund viết câu ấy lên tường.
+Vậy khe hở nhỏ thôi chưa đủ. Nó phải nhỏ **so với khoảng cách**. Ông Edmund viết câu ấy lên tường.
 
 ::: {.verse}
 **Bí quyết chọn ván**
@@ -64,8 +64,8 @@ Vậy với một tấm ván, gần thôi chưa đủ. Phải gần **so với k
 | Cúi nhìn khe hở, đo vài ba nơi.
 | Bước thu còn một phần mười,
 | Khe thu cũng vậy, xin mời cất kho.
-| Trăm phần còn một, khỏi lo:
-| Ván này vừa tuyết, ngồi cho tới chiều.
+| Khe thu nhanh hẳn, khỏi lo:
+| Ván này vừa khít, ngồi cho tới chiều.
 :::
 
 ## Mọi lối đi cùng một lúc
@@ -80,13 +80,13 @@ $$(2+h)(1+k)=\underbrace{2+h+2k}_{\text{tấm ván}}+\underbrace{h\,k}_{\text{kh
 
 ![Hình 3. Độ cao xem như diện tích. Hình chữ nhật có hai cạnh 2 và 1. Khi hai cạnh dài thêm h và k, có thêm hai dải h · 1 và 2 · k. Đó là phần của tấm ván. Góc nhỏ h · k là khe hở.](figs/03-vi.svg)
 
-Vậy sau bước $(h;k)$ bất kỳ, khe hở đúng bằng $hk$. Gọi $d$ là khoảng cách $\sqrt{h^2+k^2}$ từ cọc đến chỗ ta đứng. Cả $h$ lẫn $k$, dù mang dấu gì, cũng không lớn hơn $d$. Vì thế khe hở không quá $d\cdot d$, và chia cho khoảng cách thì không quá $d$.
+Vậy sau bước $(h;k)$ bất kỳ, khe hở đúng bằng $hk$. Gọi $d$ là khoảng cách $\sqrt{h^2+k^2}$ từ cọc đến chỗ ta đứng. Bỏ dấu đi thì cả $h$ lẫn $k$ đều không lớn hơn $d$. Vì thế khe hở không quá $d\cdot d$, và chia cho khoảng cách thì không quá $d$.
 
 Trong câu ấy không hề nhắc đến hướng. Trong vòng $0{,}01$ quanh cọc, cột cuối không bao giờ vượt quá $0{,}01$, dù là người đi về đông hay con kiến đi theo parabol. Tất cả có chung một chữ "gần", và đó là điều mà các mô hình trong 4.2 không làm được.
 
-![Hình 4. Khe hở chia cho khoảng cách, theo mười hai hướng. Với tấm ván đúng, mọi đường đều nằm trong vùng tô màu và cùng tiến về 0, có những đường trùng lên nhau. Đường màu cam là tấm ván sai theo hướng đông bắc.](figs/04-vi.svg)
+![Hình 4. Khe hở chia cho khoảng cách, theo 24 hướng. Với tấm ván đúng, ta chỉ thấy bốn đường xanh, vì nhiều hướng cho cùng một đường. Đường dốc nhất là hướng đông bắc, và tất cả cùng tiến về 0 trong vùng tô màu. Đường màu cam là tấm ván sai, cũng theo hướng đông bắc.](figs/04-vi.svg)
 
-Bây giờ có thể nói đạo hàm là gì trên một sườn dốc có nhiều hướng. **Tấm ván vừa khít tại một chỗ nếu khe hở, chia cho khoảng cách đến chỗ ấy, tiến về 0 khi khoảng cách tiến về 0, và điều này đúng cho mọi lối đi cùng một lúc. Quy tắc cho biết tấm ván lên bao nhiêu, ở đây là $h+2k$, gọi là đạo hàm toàn phần tại chỗ ấy.** Sách ở trường còn gọi là vi phân toàn phần, có nơi gọi là đạo hàm Fréchet.
+Bây giờ có thể nói đạo hàm là gì trên một sườn dốc có nhiều hướng. **Tấm ván vừa khít tại một chỗ nếu khe hở, chia cho khoảng cách đến chỗ ấy, tiến về 0 khi khoảng cách tiến về 0, và điều này đúng cho mọi lối đi cùng một lúc. Quy tắc cho biết tấm ván lên bao nhiêu, ở đây là $h+2k$, gọi là đạo hàm toàn phần tại chỗ ấy.** Sách còn gọi là vi phân toàn phần, có nơi gọi là đạo hàm Fréchet. Còn tấm ván vừa khít, hình dung thành cả một mặt phẳng, chính là **mặt phẳng tiếp xúc**, hay tiếp diện, của sườn dốc tại chỗ ấy.
 
 ## Chỉ có một tấm
 
@@ -94,7 +94,7 @@ Làm sao ông Edmund tìm ra hai độ dốc $1$ và $2$? Không cần thử h�
 
 Cho nên hai độ dốc của tấm ván vừa khít chính là hai đạo hàm riêng. Giữ $y$ đứng yên, độ cao $xy$ có độ dốc $y$, tại cọc là $1$. Giữ $x$ đứng yên, độ dốc là $x$, tại cọc là $2$. Tại mỗi chỗ có nhiều nhất một tấm ván vừa khít. Hai độ dốc cho biết phải thử tấm nào, còn cột cuối quyết định tấm ấy có vừa hay không.
 
-Định luật của Oliver nay cũng có lý do. Trên một tấm ván phẳng, các độ dốc cộng được với nhau: sang đông $0{,}6$ và lên bắc $0{,}8$ thì lên được $0{,}6\cdot1+0{,}8\cdot2=2{,}2$. Theo hướng này giữa ván và tuyết cũng không còn cái nêm nào, nên tuyết có cùng độ dốc $2{,}2$. Thì ra con dấu *Hai độ dốc biết hết mọi thứ* đúng ở mọi nơi có tấm ván vừa khít.
+Giờ cũng rõ vì sao định luật của Oliver đúng. Trên một tấm ván phẳng, các độ dốc cộng được với nhau: sang đông $0{,}6$ và lên bắc $0{,}8$ thì lên được $0{,}6\cdot1+0{,}8\cdot2=2{,}2$. Theo hướng này giữa ván và tuyết cũng không còn cái nêm nào, nên tuyết có cùng độ dốc $2{,}2$. Thì ra con dấu *Hai độ dốc biết hết mọi thứ* đúng ở mọi nơi có tấm ván vừa khít.
 
 Có tấm ván như thế còn tính nhẩm được. $2{,}03\cdot1{,}02$ bằng bao nhiêu? Tấm ván trả lời: $2+0{,}03+2\cdot0{,}02=2{,}07$. Số đúng là $2{,}0706$.
 
@@ -106,9 +106,9 @@ Chiều ngược lại thì không đúng. Chóp một túp lều không có bư
 
 ![Hình 5. Chóp lều T, cắt từ tây sang đông. Bên dưới tấm ván nằm ngang, khe hở bằng đúng khoảng cách. Nghiêng ván về một bên thì bên kia tệ hơn.](figs/05-vi.svg)
 
-Dưới tấm ván nằm ngang, khe hở bằng khoảng cách, nên thương bằng $1$, cách chóp một mét hay một milimét cũng vậy. Nếu nghiêng ván cho sát hơn ở phía đông thì cái nêm ở phía tây lại rộng ra. Chóp lều không có tấm ván nào vừa khít.
+Dưới tấm ván nằm ngang, khe hở bằng khoảng cách, nên thương bằng $1$, cách chóp một mét hay một milimét cũng vậy. Nếu nghiêng ván cho sát hơn ở phía đông thì cái nêm ở phía tây lại rộng ra. Nghiêng kiểu gì thì trên một trong hai lối ấy, thương cũng không dưới $1$, mà chỉ một lối hỏng là đủ để loại tấm ván. Chóp lều không có tấm ván nào vừa khít.
 
-Còn hai quy tắc nữa, chẳng tốn công gì. Khi tuyết mới rơi xuống sườn dốc, nếu một tấm ván vừa với mặt đất và một tấm khác vừa với bề dày lớp tuyết mới, thì tổng hai tấm vừa với mặt tuyết mới, vì khe hở của tổng không quá tổng hai khe hở. Còn nếu một chỗ mang nhiều con số, ví dụ độ cao và nhiệt độ, thì mỗi số được thử bằng một tấm ván riêng.
+Ván còn cộng được với nhau. Giả sử một tấm vừa với mặt đất, một tấm khác vừa với bề dày lớp tuyết mới rơi. Khi ấy tổng của hai tấm vừa với mặt tuyết mới, vì khe hở của tổng không quá tổng hai khe hở. Còn nếu một chỗ mang nhiều con số, ví dụ độ cao và nhiệt độ, thì mỗi số có một tấm ván riêng.
 
 | Tại chỗ đang xét | Có tấm ván nào vừa không? |
 |---|---|
@@ -121,7 +121,7 @@ Còn hai quy tắc nữa, chẳng tốn công gì. Khi tuyết mới rơi xuốn
 
 ![Hình 6. Hỏi tấm ván những gì, và hỏi theo thứ tự nào.](figs/06-vi.svg)
 
-Ông Edmund lôi cả chồng ván ra. Ông cạo con dấu cũ và đóng con dấu mới lên từng tấm: VỪA KHÍT TẠI, kèm một dòng trống để điền chỗ. Bởi ở cọc bên cạnh, tại $(3;1)$, cùng tấm ván ấy lại hở ra một cái nêm.
+Ông Edmund lôi cả chồng ván ra. Ông cạo con dấu cũ và đóng con dấu mới lên từng tấm: VỪA KHÍT TẠI, kèm một dòng trống để điền chỗ. Bởi ở cọc bên cạnh, tại $(3;1)$, vẫn tấm ván ấy mà lại hở ra một cái nêm.
 
 Ông còn chưa đóng xong thì một bà khách bước vào hỏi về khăn trải bàn. Bàn của bà hình tròn, còn khăn thì bốn cạnh đều thẳng, và bà muốn biết từng sợi chỉ trên khăn sẽ nằm ở đâu trên bàn. Một tấm ván cho mỗi chỗ một độ cao. Nhưng nếu một chỗ lại biến thành một chỗ khác thì làm thế nào?
 
@@ -133,18 +133,18 @@ Còn hai quy tắc nữa, chẳng tốn công gì. Khi tuyết mới rơi xuốn
 >
 > $$\lim_{\mathbf h\to\mathbf 0}\frac{\bigl|f(\mathbf a+\mathbf h)-f(\mathbf a)-(ph+qk)\bigr|}{\lVert\mathbf h\rVert}=0$$
 >
-> Quy tắc tuyến tính $Df(\mathbf a)(h,k)=ph+qk$ là **đạo hàm toàn phần** của $f$ tại $\mathbf a$.
+> Quy tắc tuyến tính $Df(\mathbf a)(h;k)=ph+qk$ là **đạo hàm toàn phần** của $f$ tại $\mathbf a$.
 >
 > **Nếu tồn tại thì đạo hàm toàn phần là duy nhất.** Khi đó $p=\frac{\partial f}{\partial x}(\mathbf a)$ và $q=\frac{\partial f}{\partial y}(\mathbf a)$, đạo hàm theo hướng của mỗi mũi tên $\mathbf u$ dài $1$ là $Df(\mathbf a)\mathbf u$, và $f$ liên tục tại $\mathbf a$.
 
-Cách đọc các ký hiệu: $f(\mathbf a)+ph+qk$ là độ cao của tấm ván sau bước $\mathbf h$, và tử số là khe hở. $\mathbf h\to\mathbf 0$ nghĩa là bước ngắn dần theo bất kỳ kiểu nào, kể cả đi cong. "Khả vi" là tên gọi trong sách cho chỗ có tấm ván vừa khít. Nếu có nhiều hơn hai chữ thì tấm ván có nhiều độ dốc hơn, mỗi chữ một độ dốc.
+Cách đọc các ký hiệu: $f(\mathbf a)+ph+qk$ là độ cao của tấm ván sau bước $\mathbf h$, và tử số là khe hở. $\mathbf h\to\mathbf 0$ nghĩa là bước ngắn dần theo bất kỳ kiểu nào, kể cả đi cong. $Df(\mathbf a)$ đọc là "đạo hàm của f tại a". "Khả vi" là tên gọi trong sách cho chỗ có tấm ván vừa khít. Nếu có nhiều hơn hai biến thì tấm ván có nhiều độ dốc hơn, mỗi biến một độ dốc. Có sách dùng chữ "đạo hàm toàn phần" cho đạo hàm dọc theo một con đường. Ở đây chữ ấy nói về cả tấm ván.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Tấm ván vừa khít | Qua kính nào cái nêm cũng khép dần | Biết ở đó có đạo hàm hay không |
-| Khe hở chia cho khoảng cách | Đường còn một phần mười, khe còn một phần trăm | Phân biệt chạm với vừa khít |
+| Khe hở chia cho khoảng cách | Đường còn một phần mười, khe còn ít hơn hẳn một phần mười | Phân biệt chạm với vừa khít |
 | Chỉ có một tấm | Hai độ dốc của tuyết cũng là của ván | Khỏi phải đi tìm |
 | Không có bước nhảy vẫn chưa đủ | Chóp túp lều | Biết một chỗ không có tấm ván nào |
 
