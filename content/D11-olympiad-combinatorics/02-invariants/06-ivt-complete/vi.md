@@ -1,256 +1,161 @@
 ---
-title: Khi nó nói hết mọi điều
+title: Dãy đèn trên cửa
+form: 2
+quote: "Năm nay tôi bị thay bảy lần, mà lần nào cũng chẳng phải lỗi của tôi."
+by: "Bóng đèn ở ngọn đèn số 5"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đây là giờ cuối cùng của buổi tối thứ hai ở Phố Thách Đố. Trong cả năm trò, câu trả lời đều là không, vì có một thứ ở lại mà không bước đi nào thay đổi được. Alice cũng biết vì sao bảy chiếc cốc lớn không bao giờ ngửa hết được khi mỗi lần lật hai chiếc, và đến nửa đêm cô muốn nói điều đó bên cái bàn dài. Còn Edmund thì đã cho Oliver một cái hộp nhỏ có tám miếng gỗ. Ông bảo người ta gửi trả lại khoảng một nửa số hộp như thế.
+Ai muốn về nhà cũng phải đi dưới dãy đèn, và vì thế ai cũng về muộn. Trên cánh cửa lớn của tòa nhà trên cầu tàu treo mười hai ngọn đèn thành một hàng, bên dưới có mười cái cần gạt bằng sắt thò ra khỏi tường. Mười một ngọn đang sáng. Người thợ đèn ngồi trên đỉnh thang, đang lắp bóng mới vào ngọn số $5$, chiếc bóng thứ bảy trong năm. Chiếc bóng cũ lắp vào ngọn nào khác cũng sáng rất tốt. Cạnh cửa treo một tấm bảng: "THẮP SÁNG CẢ MƯỜI HAI, HOẶC CHỈ RA VÌ SAO KHÔNG."
+
+Những người đã mặc áo khoác gạt hết cần này đến cần khác và gọi to các con số. Cô bé Alice và cậu bạn Oliver đặt ô xuống. Họ sẽ cần đến nửa nào của tấm bảng, nửa đầu hay nửa sau?
+
+## Mười hai ngọn đèn và mười cái cần
+
+Các ngọn đèn mang số từ $1$ đến $12$, tính từ trái. Cần $1$ tác động lên các ngọn $1$, $2$ và $3$, cần $2$ lên các ngọn $2$, $3$ và $4$, cứ thế đến cần $10$, tác động lên các ngọn $10$, $11$ và $12$. Khi gạt một cần, cả ba ngọn của cần ấy đều thay đổi: ngọn đang sáng thì tắt, ngọn đang tắt thì sáng lên.
+
+![Hình 1. Dãy đèn lúc đầu. Mọi ngọn đều sáng, trừ số 5. Mỗi cần trong mười cái cần bên dưới tác động lên ba ngọn đèn cạnh nhau.](figs/01-vi.svg)
+
+Gạt các cần theo thứ tự nào cũng như nhau, vì mỗi ngọn đèn chỉ đếm xem mình được đổi bao nhiêu lần. Và một cần được gạt hai lần thì coi như chưa gạt. Vậy với mỗi cần chỉ phải quyết định một điều: gạt hay để yên.
+
+Ở nhà, bạn hãy đặt mười hai đồng xu thành hàng, tất cả ngửa trừ đồng thứ năm. Mỗi nước đi lật ba đồng cạnh nhau. Hãy thử một lúc xem có được mười hai mặt ngửa không.
+
+Oliver có một kế hoạch gọn gàng. Cậu đi từ trái sang phải, và gặp ngọn đèn tắt đầu tiên thì gạt cái cần mang cùng số với ngọn ấy. Như thế cậu không bao giờ làm hỏng những gì đã qua. Cần $5$ làm ngọn $5$ sáng lên, và ngọn $6$, ngọn $7$ tắt. Cần $6$ làm hai ngọn này sáng lên, và ngọn $8$ tắt. Rồi đến cần $8$ và cần $9$. Bây giờ mọi ngọn đều sáng trừ số $11$, mà cần $11$ thì không có.
+
+![Hình 2. Đường đi của Oliver từ trái sang phải. Chỗ tối dời từ 5 đến 8, rồi từ 8 đến 11.](figs/02-vi.svg)
+
+"Gạt tất cả cùng một lúc đi!" có người gọi. Người thợ đèn vác thang, cầm bóng, dời sang ngọn số $11$.
+
+## Một số đếm im lặng
+
+Chẵn lẻ có giúp được không? Mười hai là số chẵn, và lúc đầu có $11$ ngọn sáng. Một cái cần có thể gặp ba ngọn tắt, hai ngọn, một ngọn hoặc không ngọn nào. Vậy số ngọn sáng thay đổi $+3$, $+1$, $-1$ hoặc $-3$. Lần nào đó cũng là một số lẻ, nên số ngọn sáng đổi kiểu sau mỗi lần gạt: lẻ, chẵn, lẻ, chẵn. Sau một số lẻ lần gạt, số ấy chẵn, mà mười hai cũng chẵn.
+
+Vậy số đếm này không phản đối gì. Ta chỉ biết thêm rằng số lần gạt sẽ phải là số lẻ. Phải đếm các ngọn đèn theo cách khác.
+
+Ta hãy sơn màu cho chúng. Ngọn $1$ màu đỏ, ngọn $2$ màu vàng, ngọn $3$ màu xanh lam, rồi lại đỏ, vàng, xanh lam, cứ thế đến hết.
+
+![Hình 3. Các ngọn đèn có ba màu. Mỗi cần, dù ở đâu, đều có một ngọn đỏ, một ngọn vàng và một ngọn xanh lam. Trong hình là cần số 6.](figs/03-vi.svg)
+
+Ba ngọn cạnh nhau luôn có ba màu khác nhau. Vậy mỗi cần làm đổi đúng một ngọn đỏ, một ngọn vàng và một ngọn xanh lam. Số ngọn đỏ đang sáng tăng hoặc giảm $1$, và hai số kia cũng thế. Cả ba số đổi từ chẵn sang lẻ hoặc từ lẻ sang chẵn, và chúng đổi cùng một lúc.
+
+| Số lần đã gạt | Đỏ sáng | Vàng sáng | Xanh lam sáng |
+|---|---|---|---|
+| chưa lần nào | $4$, chẵn | $3$, lẻ | $4$, chẵn |
+| $1;3;5;\dots$ | lẻ | chẵn | lẻ |
+| $2;4;6;\dots$ | chẵn | lẻ | chẵn |
+
+Vàng luôn khác kiểu với đỏ và với xanh lam. Nhưng nếu cả mười hai ngọn cùng sáng thì có $4$ ngọn đỏ, $4$ ngọn vàng và $4$ ngọn xanh lam, tất cả đều chẵn. Điều đó không bao giờ xảy ra. Cũng không thể làm cho tất cả cùng tắt, vì khi ấy ba số là $0$, $0$ và $0$, lại cùng chẵn. Đây là một **bất biến**, một điều mà không nước đi hợp lệ nào làm thay đổi: vàng khác đỏ, và vàng khác xanh lam.
+
+Vậy tốt nhất là mười một ngọn. Ngọn nào được phép tắt? Nếu là một ngọn đỏ thì có $3$ ngọn đỏ, $4$ ngọn vàng và $4$ ngọn xanh lam đang sáng, và vàng cùng kiểu với xanh lam. Với một ngọn xanh lam thì cũng hỏng như thế. Chỉ một ngọn vàng mới có thể là ngọn tắt. Số $5$ vốn màu vàng, và Oliver đã đưa chỗ tối đi tiếp đến $8$ rồi đến $11$. Với cần $2$ và cần $3$, cậu có thể đưa chỗ tối về số $2$.
+
+::: {.verse}
+**Mười hai ngọn đèn**
+
+| Đỏ vàng lam, đỏ vàng lam,
+| Cần nào cũng phải cùng làm cả ba.
+| Mỗi màu đổi một, thế là
+| Số nào đang chẵn hóa ra lẻ liền.
+| Vàng luôn một kiểu đứng riêng,
+| Đỏ, lam cùng kiểu một bên với nhau.
+| Cả ba cùng chẵn hôm nào,
+| Cả hàng mới sáng. Hôm nào cũng không.
 :::
 
-"Mười sáu," Oliver nói lúc mười một giờ bốn phút. "Còn ô trống thì cách góc của nó hai bước. Thế là mười tám, số chẵn."
+## Còn mọi thứ khác?
 
-"Vậy hộp của anh không hỏng," Alice nói.
+Alice cầm bút chì, định viết lý do xuống dưới tấm bảng. Rồi cô dừng lại. Bất biến cho biết điều gì không thể. Nhưng trong số những hình mà các màu cho phép, biết đâu vẫn có hình chẳng ai tìm ra được. Liệu còn một luật thứ hai mà ta chưa thấy?
 
-"Anh muốn xem những cái kia."
+Vậy hãy để ai đó ước một hình bất kỳ mà các màu cho phép. Người thợ đèn ước chỉ ngọn số $2$ sáng, vì như thế ông đỡ phải lau. Hình ấy có $0$ ngọn đỏ, $1$ ngọn vàng và $0$ ngọn xanh lam, nên được phép. Bây giờ cách làm gọn gàng của Oliver có ích. Ta đi từ trái sang phải và so từng ngọn với điều ước. Nếu sai thì gạt cái cần mang số của ngọn ấy. Cái cần này không đụng đến ngọn nào ở xa hơn về bên trái, nên những gì đã đúng thì vẫn đúng.
 
-Edmund mang chúng ra. Có mười hai cái, xếp hai hàng trên giá, và cái nào cũng dán một mẩu giấy của khách. *Hỏng*, trên đó viết. *Hỏng. Cái này cũng hỏng. Chồng tôi từ Chủ nhật đến giờ chưa đi ngủ.*
+![Hình 4. Điều ước "chỉ ngọn số 2". Sáu cái cần lần lượt chỉnh đúng các ngọn từ 1 đến 10. Ngọn 11 và ngọn 12 tự đúng theo.](figs/04-vi.svg)
 
-"Tôi thò tay vào túi," Edmund nói, "gặp miếng nào thì nhét miếng ấy vào. Ô trống thì để ở góc. Rồi tôi bán cái hộp, và rồi nó quay về." Ông nhìn dọc theo cái giá. "Tôi chẳng thấy chúng bị làm sao cả. Cái nào trông cũng như cái nào."
+Với mười cái cần, lúc nào cũng chỉnh được các ngọn từ $1$ đến $10$ theo ý muốn. Nhưng ai lo cho ngọn $11$ và $12$? Chính là các màu. Bây giờ mọi ngọn đỏ đều đúng, vì ngọn đỏ cuối cùng là số $10$. Vậy số ngọn đỏ sáng bằng đúng số trong điều ước. Vàng luôn khác kiểu với đỏ, cả trong dãy đèn của ta lẫn trong điều ước. Vậy số ngọn vàng sáng đã đúng về chẵn lẻ, mà chỉ còn một ngọn vàng chưa kiểm tra là số $11$. Nếu riêng ngọn ấy sai thì chẵn lẻ cũng sai. Vậy ngọn ấy đúng. Với màu xanh lam và số $12$ cũng như thế.
 
-![Hình 1. Mười hai cái hộp bị gửi trả, và cái túi. Ở hộp nào ô trống cũng nằm ở góc. Những hộp nào hỏng?](figs/6-shelf.svg)
+Mọi hình mà các màu cho phép đều đến được. Một bất biến như vậy gọi là **bất biến đầy đủ**: nó cấm đúng những gì không thể, và không cấm gì hơn.
 
-## Mười hai cái hộp hỏng
+## Đếm cả hai phía
 
-"Em đếm," Alice nói, "còn anh đẩy, nếu em cần đẩy cái gì."
+Ta có thể kiểm tra điều đó bằng cách đếm. Mỗi ngọn đèn sáng hoặc tắt, nên có $2^{12}=4096$ hình. Mỗi cái cần được gạt hoặc không, nên có $2^{10}=1024$ cách chọn. Hai cách chọn khác nhau không bao giờ cho cùng một hình, vì tại cái cần đầu tiên mà hai cách khác nhau, tính từ trái, ngọn đèn mang số ấy sáng ở cách này và tắt ở cách kia. Vậy các cần tạo ra $1024$ hình. Các màu cũng cho phép đúng $1024$ hình: mười ngọn đầu được tự do, và khi ấy hai ngọn cuối chỉ còn một khả năng.
 
-Trong hộp đầu tiên là 2, 1, 3, rồi 6, 4, 5, rồi 7, 8. Cô đếm những cặp mà số lớn đứng trước. Số 2 trước số 1, số 6 trước số 4, số 6 trước số 5. "Ba. Trông thì gần xong rồi, mà lại là số lẻ."
+Còn $3072$ hình kia thì sao? Chúng thuộc về những họ khác, và không cái cần nào dẫn từ họ này sang họ kia.
 
-Oliver đã kịp đẩy một cái. "Xin lỗi. Bây giờ em phải đếm lại rồi."
+| Họ | Số hình | Một ví dụ |
+|---|---:|---|
+| vàng khác đỏ và xanh lam | $1024$ | chỉ số $5$ tắt |
+| đỏ khác vàng và xanh lam | $1024$ | chỉ số $4$ tắt |
+| xanh lam khác đỏ và vàng | $1024$ | chỉ số $6$ tắt |
+| cả ba cùng kiểu | $1024$ | cả mười hai ngọn sáng |
 
-Cô đếm lại, và vẫn là ba. Cậu đẩy số 6 sang ngang. Ba. "Phải rồi," Alice nói. "Nếu em đọc cái hộp từng hàng một thì đẩy ngang chẳng thay đổi gì. Các số vẫn đến theo thứ tự cũ, chỉ có ô trống chạy đi thôi." Thế là cậu đẩy số 1 xuống. Lần này cô phải nhìn thật kỹ. Trong hàng số của cô, số 1 đã nhảy qua hai số khác, qua số 3 và qua số 6.
+![Hình 5. Bốn họ, mỗi họ có 1024 hình. Mọi cái cần đều ở lại trong một họ, và dãy đèn trên cửa thuộc họ thứ nhất.](figs/05-vi.svg)
 
-"Qua hai," cô nói. "Lúc nào cũng là hai, vì mỗi hàng có ba chỗ. Cặp nào trong hai cặp ấy cũng đảo ngược. Vậy là em có thêm hai cặp ngược, hoặc bớt hai, hoặc thêm một và bớt một." Cô hạ bút chì xuống. "Thế thì em chẳng cần nhìn ô trống nữa! Ở hộp nhỏ, nó nằm đâu cũng được. Lẻ vẫn cứ lẻ."
+Một bất biến đúng thì chưa chắc đã đầy đủ. Giả sử cần $10$ bị gỉ cứng. Khi ấy luật của các màu vẫn đúng, vì mỗi cần còn lại vẫn đổi một ngọn của mỗi màu. Nhưng bây giờ chỉ có $512$ hình, trong khi các màu vẫn cho phép $1024$. Ở đây có một luật thứ hai, và luật ấy rất giản dị: ngọn $12$ luôn sáng, vì không cái cần nào với tới nữa.
 
-![Hình 2. Hai cách đẩy từ cùng một thế, và bên dưới là các số viết thành hàng. Bên trái số 6 sang ngang, bên phải số 1 đi xuống. Hãy xem số 1 nhảy qua mấy số khác.](figs/6-push.svg)
+Vậy sau mỗi câu "không làm được", ta nên hỏi: mọi thứ khác có làm được không? Hãy đếm những gì bất biến cho phép, rồi đếm những gì các nước đi tạo ra. Nếu hai số bằng nhau thì không thiếu gì cả. Nếu không bằng, hãy đi tìm luật thứ hai.
 
-Sau đó thì nhanh. Cô nói một số, và Oliver đặt cái hộp sang trái hoặc sang phải. Hộp đầu tiên, có ba cặp ngược, sang bên trái. Hộp thứ ba trông như bị ai ngồi lên. Nó có mười sáu cặp, và nó sang bên phải. Mười phút sau, bên trái có năm cái hộp. Những cái ấy không bao giờ xếp được.
+## Con đường đã đi
 
-Bên phải là bảy cái. Alice có bảy cái nhãn trống và một cây bút chì. Cô có được viết lên đó là *Xếp được* không?
+Alice viết xuống dưới tấm bảng: "Vàng luôn khác kiểu. Mười một là tốt nhất, và mọi hình khác mà các màu cho phép đều làm được." Người thợ đèn ngồi trên cao đọc. Ông vặn chiếc bóng tốt trở lại, rồi nhờ mọi người cứ để ngọn số $11$ tắt, vì từ chỗ ấy đến bữa tối của ông không xa.
 
-Cô đã bắt đầu viết cái đầu tiên. Oliver lấy tay che lại.
+![Hình 6. Từ một ngọn đèn tắt đến một bất biến nói hết mọi điều.](figs/06-vi.svg)
 
-"Sao em biết?" cậu hỏi.
+::: {.verse}
+**Nửa còn lại**
 
-Đó là câu hỏi của chính cô, và đứng ở phía bên này thì cô không thích nó. "Vì nó không lẻ," cô nói.
+| "Không ai làm được", nửa lời,
+| Nửa kia: tới được những nơi thế nào?
+| Từ đầu bên trái bước vào,
+| Từng đèn một gạt, đèn nào cũng ngoan.
+| Hai đèn cuối chẳng phải bàn,
+| Ba màu đã định, vẹn toàn cả hai.
+| Hình nào màu nhận thì ai
+| Ước xong cũng có một bài gạt ra.
+:::
 
-"Thế nghĩa là phép đếm của em không phản đối. Nó chỉ nói có vậy thôi. Biết đâu còn cái gì khác phản đối."
-
-Alice nhìn bảy cái hộp. Chúng nhìn lại cô, mỗi cái một ô trống. "Vậy cái gì mới nói được là có?" cô hỏi.
-
-"Người nào làm được," Oliver nói, rồi cậu ngồi xuống sàn và đặt cái hộp đầu tiên lên đầu gối.
-
-## Hai chỗ kết thúc
-
-Cậu không nhanh, nhưng cậu có kế hoạch. Trước hết là hàng trên cùng: 1, 2, 3. Rồi đến 4 và 7, bên dưới số 1. Đôi khi cậu phải phá một hàng ra lần nữa mới đưa được miếng cuối cùng vào.
-
-Thế là năm miếng đã về nhà, và còn lại ba. Chúng có bốn chỗ ở góc hộp, và ở đó chúng chỉ biết đi vòng quanh, như trẻ con chạy quanh giếng. Cậu cho chúng chạy vòng, và *cạch*, cái hộp xong.
-
-Cái thứ hai xong sau năm phút. "Cái nào rồi cũng ra đến giếng," cậu nói. "Lúc ấy chỉ còn số năm, số sáu với số tám chạy vòng quanh." Cậu dừng lại. "Đưa anh một cái hộp hỏng đi."
-
-"Nhưng mấy cái đó không xếp được mà," Alice nói.
-
-"Anh biết. Anh muốn xem chúng dừng ở đâu."
-
-Cậu lấy cái hộp có ba cặp ngược. Số 1, số 2 và số 3 về nhà chẳng khó khăn gì, số 4 và số 7 cũng thế. Ba miếng cuối cùng chạy quanh giếng. Số 8 đã ở đúng chỗ, và ô trống đã ở đúng góc. Còn ở hàng giữa, số 6 đứng trước số 5.
-
-"Lại là hai anh ấy," Oliver nói. "Hai miếng."
-
-![Hình 3. Hai chỗ kết thúc. Năm miếng đã về nhà, và trong khung thì ba miếng cuối cùng chạy vòng. Dưới mỗi hộp là số cặp ngược của nó.](figs/6-ends.svg)
-
-"Vậy hộp nào cũng đưa được về một trong hai chỗ kết thúc," Alice nói chậm rãi. "Ba người chạy vòng thì chỉ có hai kiểu đi nối nhau. Một kiểu là xong, còn kiểu kia là của ông Edmund."
-
-"Và phép đếm của em biết trước đó sẽ là chỗ nào."
-
-"Thế thì nó đã nói hết mọi điều!" Alice nói. "Nó nói không với một nửa, còn anh nói có với nửa kia, và chẳng còn cái nào sót lại ở giữa."
-
-"Có một từ cho chuyện ấy," giáo sư nói, nãy giờ ông vẫn nhặt những mẩu giấy. "Người ta bảo nó đầy đủ. Không mấy khi được thế đâu, và một phép đếm thì không bao giờ tự nói được điều ấy về mình."
-
-Mười hai giờ kém mười lăm thì bảy cái nhãn đã viết xong, và trên mỗi cái Oliver ghi một chữ O, vì chính cậu đã làm. Edmund bẻ cái viền của một hộp ở bên trái ra, lấy hai miếng gỗ rồi đặt chúng vào lại, đổi chỗ cho nhau.
-
-"Chỉ thế thôi à?" ông hỏi.
-
-"Thế là một lần đổi chỗ ạ," Alice nói. "Bây giờ nó chẵn rồi."
-
-"Vậy là một nửa chưa bao giờ hỏng," Edmund nói, "còn nửa kia thì tôi chữa được bằng hai ngón tay. Từ nay tôi sẽ đếm từng cái trước khi bán. Đếm hai lần."
-
-## Mười hai tiếng chuông
-
-Nửa đêm, bảy chiếc cốc đứng trên cái bàn dài, lại úp hết cả, như thể suốt buổi tối chưa ai đụng vào. Đồng hồ bắt đầu đánh, và Talbrisk phải gào lên át tiếng chuông.
-
-"Nhà vô địch đã lên tiếng! Lúc sáu giờ năm phút! *Không thể được!* Bảy điểm! Bảy điểm! Bảy điểm, và có ai hỏi gì không?"
-
-Không ai hỏi gì. Chưa bao giờ có ai hỏi gì.
-
-"Còn ai muốn lên tiếng nữa không?"
-
-Mặt bàn cao đến cằm Alice. "Không thể được ạ," cô nói, "và cháu nói được vì sao." Cô nói rất gọn. Có hai bàn tay, cô nói. Nếu cả hai cùng cầm cốc úp thì bớt đi hai chiếc úp. Nếu cả hai cùng cầm cốc ngửa thì thêm hai chiếc. Nếu mỗi tay một kiểu thì số ấy giữ nguyên. Bảy là số lẻ, nó cứ lẻ mãi, mà không là số chẵn. Bên lò sưởi, ông cụ mặc áo gi-lê nâu gật đầu sau mỗi câu, như người ta gật theo một bài hát.
-
-"Bảy điểm!" Talbrisk kêu, và ông viết số 7 lên bảng. "Nhưng ai có câu hỏi thì cứ hỏi. Câu nào không trả lời được thì mất một điểm. Mất một! Mất một, và tối nay tôi thấy nhiều cái miệng đang há ra lắm."
-
-"Thế thì *được* mấy chiếc ngửa?" bà cụ hỏi.
-
-"Sáu ạ," Alice nói, và Oliver làm cho xem. *Bùm bùm. Bùm bùm. Bùm bùm.* Sáu chiếc ngửa và một chiếc không. Số 7 vẫn còn trên bảng.
-
-![Hình 4. Nửa đêm bên cái bàn dài. Sáu chiếc cốc ngửa, và nếu mỗi lần lật hai chiếc thì không bao giờ được hơn thế.](figs/6-midnight.svg)
-
-"Còn mỗi lần ba chiếc thì sao?" ông béo hỏi. Ông đã chờ từ bảy giờ để được hỏi câu này.
-
-Alice mở miệng. "Ba thì khác ạ," cô nói. "Với ba chiếc thì mỗi lần lật, số ấy đang lẻ thành chẵn, đang chẵn thành lẻ. Vậy là phép đếm không cấm."
-
-"Thế là được chứ gì!"
-
-Một tiếng trước thì cô đã nói là được. Cô nghĩ đến bảy cái nhãn, và đến bàn tay che trên cái nhãn đầu tiên.
-
-"Cháu không biết ạ," cô nói. "Cháu chưa có cách làm."
-
-Talbrisk đếm đến mười. Ông đếm một cách tử tế, nhưng mười là một số nhỏ khi cả gian phòng đang nhìn mình. Rồi ông xóa số 7 và viết số 6.
-
-"Mỗi lần bốn chiếc?" ông cầm túi khoai rán hỏi. "Không ạ," Alice nói. Bốn bàn tay làm số ấy thay đổi bốn, hai hoặc không, và nó cứ lẻ mãi. "Năm?" anh thủy thủ hỏi. Năm cũng như ba, cô cũng chưa có cách nào, và Talbrisk lại đếm, và số 6 thành số 5. "Mỗi lần sáu chiếc?" "Không ạ."
-
-"Thế bảy thì sao?" người bé nhất trong phòng hỏi.
-
-Câu này thì chẳng cần đếm. Oliver gọi ông béo và hai cậu con trai, anh thủy thủ, bà đội mũ cắm lông chim và bà cụ, và bảy người mỗi người nắm một chiếc cốc. *Bùm.* Thế là chúng đứng đó, cả bảy chiếc, ngửa hết lúc nửa đêm. Đó là tiếng reo to nhất cả buổi tối, và nó chẳng đáng điểm nào.
-
-"Năm điểm!" Talbrisk kêu.
-
-Khi ấy Alice làm một việc mà ở Phố Thách Đố không ai làm. Cô quay về phía cửa sổ.
-
-"Làm sao mà *biết* được ạ?" cô hỏi.
-
-Im lặng đến nỗi nghe thấy tiếng ấm nước. Nhà vô địch đã đứng dậy và nhìn cô, và trên gương mặt ấy người ta không thấy được có gì đang diễn ra phía sau hay không. Mọi người chờ tiếng gậy. Cây gậy không gõ. Nhà vô địch nhìn cô lâu bằng thời gian đọc một câu hai lần, rồi đi qua lò sưởi và ra khỏi cửa. Trên cái bàn nhỏ còn lại tách trà, đầy đến miệng.
-
-Ở ngoài, nhà vô địch kéo cần số bảy. Trên cửa, ba ngọn đèn tắt cùng một lúc.
-
-![Hình 5. Những ngọn đèn trên cửa sau buổi tối thứ hai. Bây giờ có năm ngọn sáng. Cái cần đã kéo là cái có núm đỏ.](figs/6-lamps.svg)
-
-"Năm với bảy," Oliver nói. "Tính cả hôm qua là tám với mười bốn."
+Người giữ cốc đứng trong đám đông từ lúc nào, những chiếc cốc nằm trong một hộp mũ. Ông nhìn dãy đèn rất lâu. Dưới dãy đèn này chẳng có gì, cuối cùng ông nói, không bí mật, không giải thưởng, và đó là trò hay nhất buổi tối. Rồi ông giữ cửa cho hai bạn. Bên ngoài nghe thấy tiếng biển. Ông nói thêm rằng ngày mai, từ mười giờ, những chiếc cốc của ông sẽ bày trên bàn, và ai cũng có thể đến để gạt, lật, xé bất cứ thứ gì mình thích. Ta thử trò nào trước?
 
 ## Bí mật toán học
 
-Hãy đọc cái hộp nhỏ từng hàng một và bỏ qua ô trống. Gọi số cặp ngược là $\operatorname{inv}$. Đẩy ngang thì số ấy giữ nguyên. Đẩy lên hoặc đẩy xuống thì một miếng đi qua hai miếng khác, nên $\operatorname{inv}$ thay đổi $-2$, $0$ hoặc $2$. Tính chẵn lẻ của nó là một bất biến. Trong cái hộp lớn thì một miếng nhảy qua ba miếng khác, nên ở đó phải để ý cả ô trống.
+> **Một bất biến là đầy đủ nếu hai hình có cùng giá trị luôn biến được thành nhau. Để chứng minh đó là bất biến, ta xét từng loại nước đi. Để chứng minh bất biến ấy đầy đủ, ta phải chỉ ra một đường đi.**
 
-Tám miếng gỗ và một ô trống có thể nằm theo $9! = 362\,880$ cách, và bất biến cắt chúng thành hai nửa, mỗi nửa có
+Gọi $r$, $y$ và $b$ là số ngọn đỏ, vàng và xanh lam đang sáng. Mỗi cần làm cả ba số thay đổi $1$, tăng hoặc giảm. Vậy $r+y$ và $y+b$ thay đổi $-2$, $0$ hoặc $2$, và mãi mãi là số lẻ:
 
-$$\frac{9!}{2} = 181\,440.$$
+$$
+r+y\equiv1,\qquad y+b\equiv1\pmod 2
+$$
 
-Từ nửa này sang nửa kia không có đường nào. Đó là câu trả lời không. Nhưng có phải thế nào trong nửa chẵn cũng có đường về cái hộp đã xong? Muốn biết thế thì cần những bước đi. Lúc nào cũng đưa được năm miếng về nhà, rồi ba miếng cuối chạy vòng. Vậy hộp nào cũng về đến một trong hai chỗ kết thúc, và tính chẵn lẻ cho biết đó là chỗ nào. Lần đẩy nào cũng đẩy ngược lại được. Vậy giữa hai hộp có cùng tính chẵn lẻ luôn có đường: từ hộp này đến chỗ kết thúc, rồi đi ngược về hộp kia.
+Ta đọc như sau: trong hai số đỏ và vàng có đúng một số chẵn, trong hai số vàng và xanh lam cũng vậy. Với một hàng $n$ ngọn đèn và $n-2$ cái cần, mỗi cần ba ngọn cạnh nhau, có $2^n$ hình, và các cần đến được
 
-Một bất biến gọi là **đầy đủ** nếu hai thế có cùng giá trị thì luôn đi được từ thế này sang thế kia. Khi ấy nó nói hết mọi điều. Cuốn Handbook cho máy tính đi qua mọi thế mà nó đến được, và máy đếm được đúng $181\,440$ thế.
+$$
+2^{n-2}=\frac{2^n}4
+$$
 
-Với bảy chiếc cốc, lúc đầu úp cả, số cốc úp $d$ chỉ nói được thế này:
+hình, tức là một phần tư. Với $n=12$, đó là $1024$. Cách chứng minh từ trái sang phải dùng được cho mọi $n$ từ $3$ trở lên.
 
-| Mỗi lần lật | $d$ thay đổi | Phép đếm nói |
-| --- | --- | --- |
-| 2, 4 hoặc 6 | một số chẵn | không bao giờ |
-| 3, 5 hoặc 7 | một số lẻ | không nói gì |
+## Sổ tay của Alice
 
-"Không nói gì" chưa phải là "có". Nó là một cái nhãn trống.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Sơn màu lần lượt | Ba ngọn cạnh nhau, ba màu | Làm cho mọi nước đi giống nhau |
+| Các số cùng đổi | Ba người luôn đứng lên và ngồi xuống cùng lúc | Thấy rằng chúng không bao giờ cùng kiểu |
+| Từ trái sang phải | Chỗ tối dời dần đến cuối hàng | Chỉ ra cách đến được một hình |
+| Bất biến đầy đủ | Mười ngọn được chỉnh, hai ngọn đi theo | Biết rằng không thiếu luật thứ hai nào |
+| Đếm cả hai phía | Bốn họ, mỗi họ $1024$ hình | Kiểm tra xem bất biến đã đầy đủ chưa |
 
-::: verse
-| Đếm rồi, biết chỗ không qua,
-| xoay ngang xoay dọc vẫn là uổng công.
-| Đếm mà chẳng nói rằng không,
-| chớ mừng vội nhé, đã trông đường nào?
-|
-| Đứng lên mà bước thử vào,
-| ba lần, bảy lượt, cách nào cũng xem.
-| Bao giờ tới đích, anh em
-| hãy cầm cây bút viết thêm: Được rồi.
+## Thử nghĩ xem
+
+1. Có làm được hình mà chỉ ngọn số $5$ sáng không? Còn hình mà chỉ ngọn số $4$ sáng?
+2. Trong một hàng nhỏ có sáu ngọn đèn và bốn cái cần, lúc đầu tất cả đều tắt. Có bao nhiêu hình, và đến được bao nhiêu hình? Có thể làm cả sáu ngọn cùng sáng không?
+3. Bây giờ lúc đầu mọi ngọn đều tắt, và có bảy ngọn với năm cần, hoặc tám ngọn với sáu cần, hoặc chín ngọn với bảy cần. Hàng nào có thể sáng hết?
+
+::: {.answers}
+**Lời giải.**
+
+1. Chỉ ngọn $5$: $0$ đỏ, $1$ vàng, $0$ xanh lam. Vàng khác kiểu, nên đến được. Chỉ ngọn $4$: $1$ đỏ, $0$ vàng, $0$ xanh lam. Ở đây vàng cùng kiểu với xanh lam, nên không bao giờ được.
+2. Có $2^6=64$ hình, và đến được $2^4=16$ hình. Cả sáu ngọn sáng nghĩa là mỗi màu hai ngọn, cả ba số đều chẵn, như lúc đầu. Cần $1$ và cần $4$ làm được việc ấy.
+3. Lúc đầu cả ba số là $0$, tức là cùng kiểu, và chúng luôn cùng kiểu. Với bảy ngọn thì có $3$ đỏ, $2$ vàng và $2$ xanh lam, với tám ngọn là $3$, $3$ và $2$: không bao giờ được. Với chín ngọn là $3$, $3$ và $3$, và các cần $1$, $4$, $7$ làm được.
 :::
 
-## Thử tại nhà: trẻ con chạy quanh giếng
+## Ghi chú lịch sử
 
-Hãy vẽ một hình vuông có bốn chỗ. Viết 5, 6 và 8 lên ba mẩu giấy, đặt số 5 và số 6 ở trên, số 8 ở dưới số 5. Chỗ thứ tư là ô trống. Bây giờ hãy đẩy các mẩu giấy chạy vòng, không đẩy chéo. Đẩy mười hai lần theo cùng một chiều thì bạn trở lại lúc đầu. Trong mười hai thế ấy không có thế nào mà số 6 đứng trước số 5 và số 8 nằm dưới. Muốn thế thì phải nhấc một mẩu giấy lên.
+**Cả một bức tường đèn.** Trong trò chơi có tên Lights Out, các ngọn đèn không treo thành hàng mà lấp đầy một hình chữ nhật, và mỗi công tắc làm đổi ngọn đèn của mình cùng các ngọn kề bên trái, bên phải, bên trên và bên dưới. Ở đó thứ tự cũng không có vai trò gì, và mỗi công tắc được bấm một lần hoặc không bấm. Có người hỏi liệu lúc nào cũng đi được từ "tất cả sáng" đến "tất cả tắt" không. Năm 1989, K. Sutner chứng minh rằng với mọi bảng hình vuông, dù lớn đến đâu, điều đó đều làm được. Nhưng trên một số bảng vuông, chẳng hạn bảng bốn nhân bốn ngọn, lại có những hình khác không bao giờ tắt hết được. Vậy ở đó cũng cần cả hai câu hỏi: điều gì không thể, và mọi thứ còn lại có làm được không?
 
-::: {.play #long-table}
-![](figs/play-still.svg)
-
-**Những câu hỏi của khán giả.** Bảy chiếc cốc đang úp, và con số màu đỏ cho biết mỗi lần phải lật mấy chiếc. Hãy chạm vào đủ ngần ấy chiếc, và chúng lật. Hãy làm cho tất cả ngửa lên, hoặc nói rằng không bao giờ được. Có hai câu hỏi Alice không trả lời được. Còn bạn? *Trên giấy: đặt bảy đồng xu mặt sấp, và lần nào cũng lật ba đồng. Bạn cần mấy lần?*
-:::
-
-## Câu đố
-
-1. Trong một cái hộp nhỏ, mọi miếng gỗ đứng ngược: 8, 7, 6, rồi 5, 4, 3, rồi 2, 1, và ô trống ở đúng góc của nó. Có xếp được không, hay Edmund phải chữa nó?
-2. Trên bàn có năm chiếc cốc, và chỉ một chiếc đang úp. Mỗi lần phải lật cả năm. Số cốc úp nói lên điều gì? Và cả năm chiếc có ngửa hết được không?
-3. Edmund muốn chữa một cái hộp ở bên trái, và ông được đổi chỗ hai miếng một lần. Ông phải lấy hai miếng nào?
-
-::: answers
-**1.** Xếp được. Cặp nào cũng ngược, và có $\frac{8 \cdot 7}{2} = 28$ cặp, một số chẵn. Đường ngắn nhất có 30 lần đẩy. **2.** Mỗi lần lật, số ấy thay đổi một số lẻ, nên tính chẵn lẻ không nói gì. Nhưng cả năm chiếc không bao giờ ngửa hết được, vì số cốc úp là 1, rồi 4, rồi 1, và cứ thế. Ở đây phép đếm không đầy đủ. Cái ở lại là: có một chiếc luôn khác bốn chiếc kia. **3.** Hai miếng nào cũng được. Mỗi lần đổi chỗ hai miếng thì tính chẵn lẻ thay đổi, nên cái hộp sang nửa tốt, dù ông lấy miếng nào.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Lần nào Oliver cũng đưa được năm miếng về nhà, và sau ba cái hộp cậu tin là lúc nào cũng được. Điều ấy đúng, nhưng ba cái hộp thì chưa chứng minh được gì. Một chứng minh phải nói rõ ở mỗi thế thì lấy chỗ trống ra sao.
-
-Còn với những chiếc cốc thì Alice không sai. "Cháu không biết" là câu trả lời đúng, vì cô không biết thật. Chỉ có điều ở Phố Thách Đố thì câu ấy mất một điểm. Ở nơi khác, người ta thường bắt đầu bằng chính câu ấy.
-
-## Trên bến tàu
-
-"Cháu có bảy điểm rồi mà," Alice nói. "Số bảy đã ở trên bảng." Cô ngồi ở bậc thang khô cuối cùng và không nhìn ai. Trong danh sách của cô có một dòng mới. *Nó nói không. Muốn nói có thì phải có cách làm.*
-
-Oliver tìm được mấy cái vỏ trai giữa các tấm ván. Cậu xếp bảy cái thành hàng, mặt sẫm lên trên. "Ba," cậu nói, và lật ba cái đầu. "Ba," và cậu lật ba cái tiếp theo. "Còn một. Không được, vì bảy không chia hết cho ba."
-
-"Vậy thì lần nào cũng phải có một cái đi kèm," Alice nói. Cô chỉ định nhìn một chút thôi. "Lúc nào cũng vẫn cái ấy."
-
-"Nhưng thế thì cái ấy bị lật ba lần."
-
-"Ba lần thì cũng như một lần!"
-
-Hai anh em nhìn nhau chằm chằm. Rồi họ làm. Một, hai, ba. Một, bốn, năm. Một, sáu, bảy. Bảy cái vỏ trai nằm đó, mặt sáng lên trên.
-
-![Hình 6. Ba lần lật, mỗi lần ba cái. Vòng tròn cho biết những vỏ nào sắp được lật, và bên phải là số vỏ còn sẫm. Hãy để ý cái vỏ đầu tiên.](figs/6-shells.svg)
-
-"Muộn mất hai mươi phút," Oliver nói.
-
-"Thế mỗi lần năm cái?" giáo sư hỏi.
-
-"Thì lần nào cũng có bốn cái đi kèm ạ," Alice nói ngay, rồi cô phải bật cười, dù cô không muốn cười.
-
-Oliver làm lại một lần nữa, lần này bắt đầu từ đầu bên kia, và kết quả vẫn y như thế. Alice nhìn cậu làm. Rồi cô giở sổ tay về trang có mười cái cần, nơi có số 1 từ hôm qua. Cô viết số 7 bên cạnh, và bên dưới: *Thứ tự không quan trọng. Hai lần là như không.*
-
-"Cái đó thì liên quan gì đến mấy cái cốc?" Oliver hỏi.
-
-"Em chưa biết," Alice nói. "Trang này còn chỗ."
-
-Cậu thò tay vào túi tìm đồng xu và gặp tấm vé. Mặt sau tấm vé có đúng một chữ cái, chữ O. Ngoài ra không có gì nữa. Thế là cậu cất nó đi, và bên cạnh nó cậu cất cái hộp có tám miếng gỗ. Cậu đã xáo nó lên rồi, và trước đó cậu đã đếm.
-
-Trên cầu cảng yên ắng. Chỉ ở gian bên cạnh có cái gì đang lăn, lúc đầu một, rồi nhiều, xuống nữa, xuống nữa, như cơn mưa đi lạc trong một ngôi nhà. Nó lăn suốt đêm.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Ba mươi mốt, rồi tám mươi**
-
-Thế khó nhất cần bao nhiêu lần đẩy, nếu không đẩy sai lần nào? Với cái hộp tám miếng thì máy tính ghé qua được tất cả các thế. Đáp số là 31, và có đúng hai thế cần nhiều đến vậy, nếu cuối cùng ô trống phải về góc của nó. Với cái hộp mười lăm miếng thì có hơn mười triệu triệu thế đến được. Năm 1999, bốn nhà khoa học máy tính Brüngger, Marzetta, Fukuda và Nievergelt công bố đáp số: 80. Với cái hộp 24 miếng thì chưa ai biết. Tháng Mười một năm 2026 người ta chỉ biết nó nằm giữa 156 và 182.
-
-*Nguồn: Bách khoa toàn thư trực tuyến về các dãy số nguyên (OEIS), các dãy A089473, A087725 và A151944, oeis.org.*
-:::
-
-::: card
-**Chưa ai biết · Nó có nói hết mọi điều không?**
-
-Hãy lấy một vòng dây kín rối tung. Đó là một cái nút thật, hay có thể giũ nó ra thành một vòng tròn? Năm 1985 Vaughan Jones công bố một bất biến cho việc này, một đa thức. Nếu nó khác 1 thì vòng dây là nút thật. Nhưng nếu nó bằng 1, có chắc đó là vòng tròn trơn không? Chưa ai biết. Năm 2020, sau khi xét mọi nút có đến 24 chỗ dây bắt chéo, người ta vẫn chưa tìm thấy cái nào khác. Với một bất biến tinh hơn, đồng điều Khovanov, thì năm 2010 Peter Kronheimer và Tomasz Mrowka chứng minh rằng nó luôn nhận ra vòng tròn trơn.
-
-*Nguồn: R. E. Tuzun và A. S. Sikora, arXiv:2003.06724; P. B. Kronheimer và T. S. Mrowka, arXiv:1005.4346; V. Jones, Bulletin of the American Mathematical Society 12, 1985, dẫn theo Wolfram MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 3.1, *Chỉ một chiều*, trong gian phòng có những viên bi lăn. Ở đó mỗi bước đều có một thứ thay đổi, và lúc nào cũng về cùng một phía.
-
-**Quay lại:** 2.2, *Mỗi lần lật hai cốc*, nơi ông béo ước được lật ba chiếc một lần mà không ai để ý.
-
-**Bưu thiếp từ ga D3** (Lý thuyết đồ thị): *"Alice thân mến, chúng tôi có hai ngôi làng, làng nào cũng sáu nhà, và nhà nào cũng có hai con đường đi ra. Chúng tôi đã đếm hai lần. Thế mà ở làng này thì đi bộ đến được cả sáu nhà, còn ở làng kia chỉ đến được ba. Đếm thì đúng. Chỉ là nó chưa nói hết với chúng tôi. Edmund & Sons, Biển số nhà."*
-
-**Trong Math3 Handbook:** D11, mục 2.6, nói về những bất biến nói hết mọi điều, có cách tìm ở `alg:ivt-bfs-states` và hai nửa ở `fig:ivt-eight-puzzle`.
-:::
+*Nguồn: Eric W. Weisstein, cùng Margherita Barile, "Lights Out Puzzle", MathWorld.*
