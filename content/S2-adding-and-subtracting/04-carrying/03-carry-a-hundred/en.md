@@ -1,15 +1,15 @@
 ---
 title: Magnus Lends His Belt
 form: 2
-quote: "Nobody has ever taken us by the hand before."
+quote: "It was our first walk without a belt. We went down a little."
 by: "Magnus's trousers"
 ---
 
 Magnus wears a blue belt with a golden buckle. The belt has one job. It holds up his trousers, and it has never asked for a second job.
 
-Today the giant is helping at the counting table. 254 willow rods lie there. In the red tray lie the bundles with a red band, and ten rods are in each. In the blue tray lie the big bundles. A big bundle is ten bundles in one blue band. That is a hundred rods.
+Today the giant is helping at the counting table. In the blue tray lie two big bundles. A big bundle is ten bundles in one blue band, and that is a hundred rods. In the red tray lie five bundles, and in the plain tray four loose rods. Two hundreds, five tens and four: 254 rods.
 
-And 172 more are coming.
+And 172 more are coming: one hundred, seven tens and two.
 
 ![Each tray has nine grooves. Which tray will be too small?](figs/01-en.svg)
 
@@ -19,21 +19,23 @@ Magnus carries the seven bundles to the red tray. He lays down one after the oth
 
 ![What has Magnus still got in his arm?](figs/02-en.svg)
 
-Nine lie and three are left over. Oliver knows that. When ten rods lie together, somebody ties them up. So ten bundles must be tied up too!
+Nine lie, and three have no groove. What would you do?
+
+Oliver has seen something like this before. Ten loose rods get a band. So ten bundles get a band too!
 
 *The same game, one tray to the left.*
 
-He takes a red band. It is just long enough for one bundle. For ten bundles one needs a long band, a blue one. Alice opens the box of blue bands and looks in. Then she looks under the box too.
+He takes a red band. It is just long enough for one bundle. For ten bundles one needs a long band, a blue one. Alice opens the box of blue bands and reaches in, down to the bottom.
 
 ![The box is empty. Do you see something else that is long and blue?](figs/03-en.svg)
 
-All look at the same place. Magnus looks there too. He thinks for some time, because a belt is a serious matter.
+All look at Magnus. Magnus looks down at his belt. He thinks for some time, because a belt is a serious matter.
 
-Then he takes the bundles out of the tray again and lays ten of them side by side on a cloth. He pulls his belt out and puts it round all ten. Click, says the buckle. With his other hand he holds his trousers.
+Ten bundles must lie close together for one band. So he takes the bundles out of the red tray and lays ten of them side by side on a cloth. He pulls his belt out and puts it round all ten. Click, says the buckle. The trousers slip at once. He catches them with his other hand.
 
 ![How many bundles are in the belt? How many are not?](figs/04-en.svg)
 
-Now the ten are one thing. It is too wide for the red tray. It goes one tray to the left, to the big bundles. Magnus puts it on the edge, because he must take hold of his trousers again. The two bundles go back into the red tray.
+Now the ten are one big bundle. It is too wide for the red tray. It goes one tray to the left, to the big bundles. Magnus puts it on the edge, because he must take hold of his trousers again. The two bundles go back into the red tray.
 
 Oliver reads what lies in the grooves.
 
@@ -58,25 +60,27 @@ Magnus lays it in the next groove, with one hand.
 | one red band and one red bow.
 | Ten red bundles want one too,
 | only now the band is blue.
-| Nothing new and nothing strange:
-| only tray and colour change.
+| If the box has none to lend,
+| wear a belt and help a friend.
 :::
 
 Four hundreds, two tens and six. Two hundred and fifty-four and one hundred and seventy-two is four hundred and twenty-six.
 
 All afternoon people go by and wave to Magnus. He does not wave back. He nods.
 
+In the evening somebody brings new blue bands. The big bundle gets one of them, and Magnus gets his belt. Click! Now he waves, with both hands.
+
 ## Now you
 
-Take three plates, rubber bands, a box of straws or cotton buds, and a long ribbon. The grown-up ties ten bundles with ten straws in each. The bands and the ribbon are for the straws, and not for fingers or necks.
+Take three plates, rubber bands, a box of straws or cotton buds, and a long ribbon. The grown-up ties ten bundles with ten straws in each. That takes a while, so do it the day before, and keep the bundles for the next tale. The bands and the ribbon are for the straws, and not for fingers or necks.
 
 ![70 lie on the plates, and 30 are waiting. What is the ribbon for?](figs/07-en.svg)
 
 1. Put seven bundles on the middle plate. That is 70.
 2. Now add 30. That is three bundles. Are there more than nine on the plate?
-3. Then lay ten of them close together. The grown-up holds them tight, and you put the ribbon round all ten. Where does the big bundle go?
+3. Then lay ten of them close together. The grown-up holds them tight, and you put the ribbon round all ten. Which plate does the big bundle go to?
 
-What is left on the middle plate? What is on the right plate? Here you can check it: nothing, and nothing. 70 + 30 is 100. You are holding a whole hundred in your arms.
+What is left on the middle plate? What is on the right plate? Here you can check it: the big bundle goes to the left plate, and the other two plates are empty. 70 + 30 is 100.
 
 ## The mathematical secret
 
