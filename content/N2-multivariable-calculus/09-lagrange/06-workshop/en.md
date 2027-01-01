@@ -19,17 +19,17 @@ The round path has the hut in its middle. Everywhere on it one is $\sqrt3$ kilom
 
 $$h(x,y)=1200+100\,(3x-x^3+3y-y^3)$$
 
-Angles are counted from the east, counterclockwise: $0°$ is due east of the hut and $90°$ due north. Where does the bench belong? Guess an angle first and write it down. Then start walking, and when you are content, press the button "My bench stands here".
+Angles are counted from the east, counterclockwise: $0°$ is due east of the hut and $90°$ due north. Where does the bench belong? Guess an angle first and write it down. Then start walking.
 
 ::: {.play #round-walk}
-![Figure 1. The round path on the map of the hut, with a contour line for every 50 metres. The walker stands at 200°. The blue line joins all places that are as high as hers.](figs/01-en.svg)
+![Figure 1. The round path on the map of the hut, with a contour line for every 50 metres. The walker stands at 200°. The blue line joins all places that are as high as hers, $986$ metres.](figs/01-en.svg)
 
-**The round walk.** Walk round the hut and put the bench on the highest place of the whole path. The line under the picture tells you the height, and whether the next metre leads up or down. *On paper:* put a finger on the black point in the picture and follow the path. While it crosses contour lines, it climbs or falls. Make a pencil dot wherever it turns back before the next line, or only touches one. Then read the two numbers of each dot at the edge of the map and calculate its height.
+**The round walk.** Walk round the hut and put the bench on the highest place of the whole path. The line under the picture tells you the height, and whether the next metre leads up or down. When you are content, press "My bench stands here". *On paper:* put a finger on the black point in the picture and follow the path. While the path crosses one contour line after another, it climbs or falls. At some places it comes near the next line, or just touches it, and then turns from climbing to falling or from falling to climbing. Make a pencil dot at each of these places. Then read the two numbers of each dot at the edge of the map and calculate its height.
 :::
 
-On paper you should find six dots. At each of them the path has the same direction as the contour line, and the arrow of the height stands square to the path. That much the arrows tell, and not a word more.
+On paper you should find six dots. At each of them the path has the same direction as the contour line, and the arrow of the height stands square to the path. The arrows do not tell which of the six is the highest.
 
-Oliver had found the place for the bench after two minutes, and the mender of paths after two hours. They were not the same place. Which mistake can one make in two minutes? If you have pressed the button, you may know it already. The heights of all six places stand with the answers of the puzzles.
+Oliver ran his finger along the path on the map and had found a place for the bench after two minutes. Alice's finger went all the way round, and that took ten minutes. She came to another place than Oliver. Which mistake can one make in two minutes? The heights of all six places stand with the answers of the puzzles.
 
 ### A loop of string
 
@@ -47,17 +47,17 @@ With the sides $x$ and $y$ the area is $xy$, and its arrow is $(y,x)$. The const
 
 Then Euclid came and lay down in the loop. The pins fell over, and the string went round him as it liked. So pull out the pins, push the loop of $40$ centimetres from inside until it is as round as a plate, and count once more. Now there are about $127$ squares in it.
 
-The multiplier has not made a mistake. It found the best of all **rectangles**, because that was what we had asked. What a constraint forbids without need, no calculation gives back. That no shape at all holds more than the round one is true, but here we only take it on trust.
+The multiplier has not made a mistake. It found the best of all **rectangles**, because that was what we had asked. With the four pins we had forbidden all other shapes ourselves, and the multiplier cannot know that there is a better one among them. That no shape at all holds more than the round one is true, but here we only take it on trust.
 
 ### A marble that leans
 
-The goat wanted to go up. A marble wants to go down, and apart from that they are alike. Take a round bowl, a marble and a piece of cardboard. Cut the lower edge of the cardboard so that it follows the bowl, and put it upright into the bowl, $6$ centimetres beside the middle. Let the marble go on the outer side. It would like to go to the middle, and the cardboard is its fence.
+The goat looked for the highest place. A marble looks for the lowest, and we can watch it at a fence too. Take a round bowl, a marble and a piece of cardboard. Cut the lower edge of the cardboard so that it follows the bowl, and put it upright into the bowl, $6$ centimetres beside the middle. Let the marble go on the outer side. It would like to go to the middle, and the cardboard is its fence.
 
 At which place of the cardboard will it come to rest? And what will it do if you push the fence slowly to the middle and beyond?
 
-![Figure 3. The bowl from the side and from above. In the first two pictures the marble leans on the cardboard. In the third the cardboard has passed the middle, and the marble has lost interest in it.](figs/03-en.svg)
+![Figure 3. The bowl from the side and from above. In the first two pictures the marble leans on the cardboard. In the third the cardboard has passed the middle, and the marble lies free at the lowest place.](figs/03-en.svg)
 
-It rests where the cardboard is nearest to the middle. There the cardboard touches one of the circles of equal height. Put the cardboard in crooked, and the marble rolls along it to the new nearest place. You can find the foot of a right angle with a marble.
+It rests where the cardboard is nearest to the middle. There the cardboard touches one of the circles of equal height. Put the cardboard in crooked, and the marble rolls along it to the new nearest place. The shortest line from the middle to the cardboard ends there, and it meets the cardboard at a right angle, like the pipe at the stream in the fourth tale.
 
 Real bowls have no formula, but one can be drawn that rises by $\frac1{20}(x^2+y^2)$ centimetres at the distance $\sqrt{x^2+y^2}$ from its middle. If we count the marble as a point, it has these numbers:
 
@@ -66,11 +66,15 @@ Real bowls have no formula, but one can be drawn that rises by $\frac1{20}(x^2+y
 | Height of the marble in cm | 1.8 | 0.8 | 0.2 | 0 | 0 |
 | Steepness of the bowl there | 0.6 | 0.4 | 0.2 | 0 | 0 |
 
-The last row is the price of the fence. If the cardboard stands at $4$ centimetres and is moved by a small piece towards the middle, the marble sinks by about $0.4$ times this piece. The same number is a push that your finger can feel behind the cardboard. In a bowl without friction the marble presses on its fence with $0.4$ times its own weight. Near the edge of the bowl it presses harder, and behind the middle it does not press at all. That is the line $\lambda\,(g-c)=0$, played by a marble.
+The last row is the price of the fence. If the cardboard stands at $4$ centimetres and is moved by a small piece towards the middle, the marble sinks by about $0.4$ times this piece.
+
+In the fifth tale the price at a **lowest** place was $0$ or less, and here it stands without a minus sign. The reason is what we count. The height of the marble changes by $-0.4$ for each centimetre, so for the height the price is $-0.4$. We have counted how much **depth** the marble gains, and the depth is **greatest** at this place. So for the depth the price is $0.4$.
+
+Your finger can feel this number behind the cardboard. In a bowl without friction the marble presses on its fence with $0.4$ times its own weight. Near the edge of the bowl it presses harder. When the cardboard has passed the middle, it does not press at all. Then the fence is not touched, and its price is $0$, as the line $\lambda\,(g-c)=0$ says.
 
 ## Puzzles
 
-1. At some place on a mountain the arrow of the height is $(30,-40)$. A path runs through this place in the direction $(4,3)$. Can it be the highest place of the path? And what if the path runs in the direction $(3,4)$?
+1. At some place on a mountain the arrow of the height is $(30,-40)$. A path runs through this place in the direction $(4,3)$ and goes on beyond it on both sides. Can it be the highest place of the path? And what if the path runs in the direction $(3,4)$?
 2. Figure 4 shows a round hill with its contour lines and a trail from $A$ to $E$. Which of the five places is found by looking for a touching? Which is the highest of the trail, and which is the lowest?
 3. A farmer has $40$ metres of fence and a long straight wall. He fences in a rectangle that needs no fence along the wall. Which is the largest, and about how much does one more metre of fence bring?
 4. An open box without a lid is to be made from $12$ square decimetres of cardboard. Its bottom has the sides $x$ and $y$, and its height is $z$. Which box holds most?
@@ -90,17 +94,19 @@ The last row is the price of the fence. If the cardboard stands at $4$ centimetr
 
 ![Figure 5. The height along the whole round. Three tops, three low places, and one of the tops is the highest.](figs/05-en.svg)
 
-The bench belongs at 45°, at about $(1.22,1.22)$. Oliver had started at the black point and gone uphill as long as the path went uphill. At 159° it began to fall, and there he put the bench down, $267$ metres too low. He had found a local maximum. To know which top is the highest, one has to compare all of them, and there are three. The place at 45° forgives a little: whoever misses it by 4° loses less than $5$ metres. If you want to check the table, call the sum $x+y$ by the name $u$. On this path $xy=\frac12(u^2-3)$, and the height becomes $1200+50\,(u^3-3u)$. The sum $u$ itself lies between $-\sqrt6$ and $\sqrt6$. So the level places are where $u$ is $1$ or $-1$, and at the two ends of its range.
+The bench belongs at 45°, at about $(1.22,1.22)$. Oliver had started at the black point, in the direction in which the path climbed, and had gone on as long as it climbed. At 159° it began to fall, and there his finger stopped, $267$ metres too low. He had found a local maximum. To know which top is the highest, one has to compare all of them, and there are three. The place at 45° is not hard to hit: whoever misses it by 4° loses less than $5$ metres.
 
-1. Yes, it can, because $30\cdot4-40\cdot3=0$: the arrow is square to the path. In the direction $(3,4)$ the product is $90-160=-70$. So the path falls there, and backwards it climbs. That place is not the highest.
+If you want to check the table, call the sum $x+y$ by the name $u$. On this path $xy=\frac12(u^2-3)$, and the height becomes $1200+50\,(u^3-3u)$. The sum $u$ itself lies between $-\sqrt6$ and $\sqrt6$. The slope of $u^3-3u$ is $3u^2-3$, and it is $0$ for $u=1$ and $u=-1$. Each of these values belongs to two places on the path, which makes four. The other two are the ends of the range: $u=\sqrt6$ at 45° and $u=-\sqrt6$ at 225°.
 
-2. Only $B$, where the trail touches a contour line. The highest place is $D$, a sharp corner, and no touching tells you so. The lowest is $A$, the beginning of the trail. At $C$ the trail has only a low place among its neighbours. So with ends and corners one must look for oneself.
+1. Yes, it can, because $30\cdot4-40\cdot3=0$: the arrow is square to the path. In the direction $(3,4)$ the product is $90-160=-70$. So the path falls there, and if one walks it backwards, it climbs. Since it does not end there, that place is not the highest.
+
+2. Only $B$, where the trail touches a contour line. The highest place is $D$, a sharp corner, and no touching tells you so. The lowest is $A$, the beginning of the trail, at $100$ metres. The other end $E$ lies a little below the line of $140$. At $C$ the trail has only a low place among its neighbours. So with ends and corners one must look for oneself.
 
 3. Let $x$ be the side that stands out from the wall, and $y$ the side along it. The constraint is $2x+y=40$ with the arrow $(2,1)$, and the area has the arrow $(y,x)$. So $y=2\lambda$ and $x=\lambda$, and $4\lambda=40$. The rectangle has the sides $10$ and $20$ metres and holds $200$ square metres. It exists, since $x$ runs from $0$ to $20$ and the area is $0$ at both ends. One more metre brings about $10$ square metres. Exactly it is $10.125$.
 
 4. The constraint is $xy+2xz+2yz=12$, and the volume is $xyz$. The equations are $yz=\lambda(y+2z)$, $xz=\lambda(x+2z)$ and $xy=\lambda(2x+2y)$. Multiply the first by $x$ and the second by $y$. The left sides are equal then, so $2xz=2yz$ and $x=y$. The third now says $x=4\lambda$, and the second $z=2\lambda$, so $z=\frac x2$. Then $3x^2=12$. The bottom is a square with sides of $2$ decimetres, the height is $1$, and the box holds $4$ cubic decimetres. That there is a largest box at all we take on trust here.
 
-5. At $(10,\frac1{10})$ the value is $10.1$, and it can be as large as one likes. The curve has no end and does not lie in a bounded field, so nobody had promised a highest value. In truth $2$ is the smallest value on the branch with positive numbers, and $-2$ the greatest on the other branch. The first step of the method is to ask whether a best place exists.
+5. At $(10,\frac1{10})$ the value is $10.1$, and it can be as large as one likes. The curve goes on for ever and does not lie in a bounded field, so nobody had promised a highest value. In truth $2$ is the smallest value on the branch with positive numbers, and $-2$ the greatest on the other branch. The first step of the method is to ask whether a best place exists.
 
 6. No. The fence $x+y=2$ runs exactly over the summit. The goat stands at $(1,1)$ and touches it, but the ground is level there, and the price is $0$. The equation $\lambda\,(g-c)=0$ allows that both factors are $0$.
 
@@ -129,10 +135,10 @@ Alice wrote the poem on the back of the work order, sitting on the bench.
 | Three tops it has, and each a crown,
 | And only one is best.
 |
-| Don't sit down at the first you meet,
+| Don't choose the first one that you meet,
 | However fine the view.
-| Go all the way round on your own two feet.
-| The cat has done it too.
+| Walk all the way on both your feet
+| And try the others too.
 :::
 
 ## The next door
@@ -146,7 +152,7 @@ At one o'clock it began to snow. By the evening the whole map was white. Alice a
 | Height in metres | 800 | 1200 | 1475 | 1600 |
 | Snow in centimetres | 40 | 60 | about 74 | 80 |
 
-They could have told anybody how deep the snow is at a given place, where it gets deeper fastest, and where on a path it is deepest. But the station asked something else. It wanted to send a snowplough, and it asked how much there was altogether.
+Now they knew how deep the snow was at each place of the map, and even where on a path it was deepest. But the stationmaster asked something else. He wanted to send a snowplough, and he asked how much snow there was altogether.
 
 "We add up the depths of all places," said Oliver, and he began a list with the hut. By bedtime he had got as far as the woodpile.
 

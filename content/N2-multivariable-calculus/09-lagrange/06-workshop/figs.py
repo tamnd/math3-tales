@@ -50,6 +50,13 @@ def lines(s, p, fn, levels, box, colour=GREY, width=1, n=56):
             s.curve([p(*q) for q in piece], colour, width)
 
 
+def label(s, x, y, words, colour=INK, bold=False):
+    """Words round the height y, on a piece of the colour of the map, so that no line crosses them."""
+    wide = (9.4 if bold else 8.4) * len(words)
+    s.rect(x - wide / 2 - 2, y - 9, wide + 4, 18, SAND)
+    s.text(x, y + 5, words, colour, size=16 if bold else 14, bold=bold)
+
+
 def walk(t, num):
     s = Sheet(700, 452)
     p = Plane(240, 222, 104)
@@ -57,9 +64,16 @@ def walk(t, num):
     for level in range(850, 1600, 50):
         for piece in contour(h, level, BOX):
             s.curve([p(*q) for q in piece], GREY, 1)
+    lines(s, p, h, (1000, 1200, 1400), BOX, '#777', 1.8)
     for piece in contour(h, height(200), BOX, 80):
         s.curve([p(*q) for q in piece], BLUE, 3)
     s.rect(*p(-2, 2), 416, 416, stroke=INK)
+    for place_, level in (((1, 3 ** .5), 1400), ((-.5, .5), 1200)):
+        assert abs(h(*place_) - level) < 1e-6
+        label(s, *p(*place_), num(level), '#555')
+    for v in (1, -1):
+        s.dot(*p(v, v), INK, 4)
+        label(s, p(v, v)[0], p(v, v)[1] + 18, num(h(v, v)), bold=True)
     s.ring(*p(0, 0), R * 104, colour=ORANGE, width=4.5, dash='')
     x, y = p(0, 0)
     s.poly([(x - 9, y + 7), (x - 9, y - 3), (x, y - 12), (x + 9, y - 3), (x + 9, y + 7)], fill=INK)
@@ -154,8 +168,8 @@ def trail(t, num):
                 piece = []
         if piece:
             s.curve(piece, '#9fbbdc', 1.6)
-        if level in (100, 220, 340, 420):
-            X, Y = p(-radius * cos(.42), -radius * sin(.42))
+        for angle in {100: (.42, 2.96), 140: (2.53,), 220: (.42,), 340: (.42,), 420: (.42,)}.get(level, ()):
+            X, Y = p(-radius * cos(angle), -radius * sin(angle))
             s.rect(X - 17, Y - 10, 34, 20, '#fff')
             s.text(X, Y + 5, num(level), BLUE, size=14)
     s.dot(*p(0, 0), INK, 4)
@@ -223,12 +237,12 @@ def snow(t, num):
 
 
 TEXT = {
-    'en': {'path': 'the round path', 'line': 'contour lines', 'same': 'as high as the walker', 'you': 'the walker', 'cap': ['6 cm before the middle', '2 cm before it', 'beyond the middle'], 'side': 'from the side', 'above': 'from above',
+    'en': {'path': 'the round path', 'line': 'contour lines', 'same': '986 m, like the walker', 'you': 'the walker', 'cap': ['6 cm before the middle', '2 cm before it', 'beyond the middle'], 'side': 'from the side', 'above': 'from above',
            'n': 'north', 'w': 'west', 's': 'south', 'e': 'east', 'metres': 'height in metres', 'start': 'black point of Figure 1', 'high': 'the high box holds too much', 'low': 'the low box holds too little', 'hut': 'hut',
            'titles': ['The map of the hut with contour lines and a round path about the hut; a walker stands on it in the west, a little to the south', 'Four rectangles on squared paper, 1 by 19, 5 by 15, 8 by 12 and 10 by 10, with 19, 75, 96 and 100 squares',
                       'A bowl from the side and from above with a piece of cardboard at three places; the marble leans on it twice, and the third time it lies free in the middle', 'Round contour lines about a top of 500 metres and a trail with the places A, B, C, D and E',
                       'The height along the round path from 0 to 360 degrees, a curve with three tops and three low places', 'The snow along a line of 4 kilometres, between a dashed box of 40 centimetres and a dashed box of 80']},
-    'vi': {'path': 'con đường tròn', 'line': 'đường mức', 'same': 'cao bằng người đi', 'you': 'người đi đường', 'cap': ['cách tâm 6 cm', 'cách tâm 2 cm', 'đã quá tâm'], 'side': 'nhìn từ bên cạnh', 'above': 'nhìn từ trên xuống',
+    'vi': {'path': 'con đường tròn', 'line': 'đường mức', 'same': '986 m, bằng người đi', 'you': 'người đi đường', 'cap': ['cách tâm 6 cm', 'cách tâm 2 cm', 'đã quá tâm'], 'side': 'nhìn từ bên cạnh', 'above': 'nhìn từ trên xuống',
            'n': 'bắc', 'w': 'tây', 's': 'nam', 'e': 'đông', 'metres': 'độ cao (mét)', 'start': 'chấm đen ở Hình 1', 'high': 'hộp cao chứa quá nhiều', 'low': 'hộp thấp chứa quá ít', 'hut': 'nhà gỗ',
            'titles': ['Bản đồ quanh nhà gỗ với các đường mức và một con đường tròn; người đi đường đứng ở phía tây, hơi chếch về nam', 'Bốn hình chữ nhật trên giấy kẻ ô, 1 nhân 19, 5 nhân 15, 8 nhân 12 và 10 nhân 10, với 19, 75, 96 và 100 ô',
                       'Một cái bát nhìn từ bên cạnh và từ trên xuống, với một miếng bìa ở ba chỗ; hai lần hòn bi tựa vào bìa, lần thứ ba nó nằm tự do ở giữa', 'Các đường mức tròn quanh một đỉnh cao 500 mét và một lối mòn có các chỗ A, B, C, D và E',
