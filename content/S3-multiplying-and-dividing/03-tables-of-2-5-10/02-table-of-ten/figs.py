@@ -24,12 +24,12 @@ assert TO_COME == 1
 TEXT = {
     'en': dict(shelf='The long shelf with two places: three full racks and four eggs in a bowl over the label 34, two racks and one egg over the label 21',
                empty='Rufus points at an empty place on the shelf with an empty bowl and the label 60, and Oliver runs off', same='Two places side by side, each with one rack and a bowl with six eggs; one label says 60 and the other says 16',
-               carry='Four full racks stand at the label 60, the bowl beside them is empty, and Rufus brings one more rack', zero='Six full racks and an empty bowl; a line goes from the 6 of the label to the racks, and a line from the 0 to the bowl',
-               cat='Six racks over the label 60, the cat sleeps in the bowl, and Rufus reads the label', hundred='The Hundred Tray with eggs in its first six rows and nothing in the last four', home='Four bundles of sticks, a bowl with three sticks, and an empty label'),
+               carry='Four full racks stand at the label 60, the bowl beside them is empty, and Rufus brings one more rack', zero='Six full racks and an empty bowl; an arrow goes from the 6 of the label to the racks, and an arrow from the 0 to the bowl',
+               cat='Six racks over the label 60, the cat sleeps in the bowl, and Alice and Rufus look at it', hundred='The Hundred Tray with eggs in its first six rows and nothing in the last four', home='Four bundles of sticks, a bowl with three sticks, and an empty label'),
     'vi': dict(shelf='Kệ dài có hai chỗ: ba vỉ đầy và bát có bốn quả trứng trên nhãn 34, hai vỉ đầy và bát có một quả trên nhãn 21',
                empty='Chú Rufus chỉ vào chỗ trống trên kệ, có cái bát không và tờ nhãn 60; Oliver chạy đi lấy trứng', same='Hai chỗ cạnh nhau, chỗ nào cũng có một vỉ và cái bát đựng sáu quả trứng; một nhãn ghi 60, nhãn kia ghi 16',
-               carry='Trên nhãn 60 đã có bốn vỉ đầy, cái bát bên cạnh trống, chú Rufus đang bê thêm một vỉ', zero='Sáu vỉ đầy và một cái bát trống; một đường nối số 6 trên nhãn với các vỉ, một đường nối số 0 với cái bát',
-               cat='Sáu vỉ trên nhãn 60, mèo ngủ trong bát, chú Rufus đọc tờ nhãn', hundred='Khay một trăm có trứng ở sáu hàng đầu, bốn hàng cuối trống', home='Bốn bó que, một cái bát có ba que và một tờ nhãn trống'),
+               carry='Trên nhãn 60 đã có bốn vỉ đầy, cái bát bên cạnh trống, chú Rufus đang bê thêm một vỉ', zero='Sáu vỉ đầy và một cái bát trống; một mũi tên từ chữ số 6 trên nhãn chỉ vào các vỉ, một mũi tên từ chữ số 0 chỉ vào cái bát',
+               cat='Sáu vỉ trên nhãn 60, mèo ngủ trong bát, Alice và chú Rufus đứng nhìn', hundred='Khay một trăm có trứng ở sáu hàng đầu, bốn hàng cuối trống', home='Bốn bó que, một cái bát có ba que và một tờ nhãn trống'),
 }
 
 
@@ -96,7 +96,7 @@ def draw(lang, t, num):
         s.add(rack_side(146, 250 - 37 * i, .8))
     s.add(bowl(348, 250, 1.1, cat=True))
     label(s, 210, 300, 60, 34)
-    s.add(guest('rufus', 560, 402, 1.5, -1, 32))
+    s.add(kit.person('alice', 446, 402, 1.3, -1, 56), guest('rufus', 590, 402, 1.5, -1, 32))
     s.save('06', lang, t['cat'])
 
     # 7: the Hundred Tray
