@@ -3,11 +3,12 @@
 import sys
 from pathlib import Path
 
-from lighthouse import CREAM, DARK, INK, ROOMS, STONE, WOOD, guest, quay
+import kit
+from lighthouse import CREAM, DARK, INK, ROOMS, STONE, WOOD, quay
 from sheet import Sheet, both
 
 sys.path.append(str(Path(__file__).parents[1]))
-from kitchen import cup, glass, hand, note  # noqa: E402
+from kitchen import cook, cup, glass, hand, note  # noqa: E402
 
 TABLES, CUPS, GLASSES = 2, 6, 4
 assert (TABLES * CUPS + GLASSES, TABLES * (CUPS + GLASSES)) == (16, 20)
@@ -15,19 +16,19 @@ PLAIN, HELD = f'{TABLES} × {CUPS} + {GLASSES}', f'{TABLES} × ({CUPS} + {GLASSE
 CLOTH = '#dfe9f2'
 
 TEXT = {
-    'en': dict(missing='Two tables outside. On the first one stand six cups and four glasses. On the second one stand six cups, and four places are empty.',
+    'en': dict(missing='Two tables outside. On the first one stand six cups and four glasses. On the second one stand only six cups.',
                hands='A note with the line 2 × 6 + 4. Two hands lie round 6 + 4.',
                full='Both tables are complete. On each one stand six cups and four glasses.',
                lines='Three pictures: two hands, then only the lines round the two hands, then only two bent lines, left and right.',
-               notes='Two notes. Under 2 × 6 + 4 stand two rows of six cups and one row of four glasses. Under 2 × (6 + 4) stand two trays, and each has six cups and four glasses.',
-               door='The blue kitchen door has a sign with the name Tibor between two round brackets. Tibor stands before it with a bowl of soup.',
+               notes='Two notes. Under 2 × 6 + 4 stand two tables. One has six cups and four glasses, the other has only six cups. Under 2 × (6 + 4) stand two tables, and each has six cups and four glasses.',
+               door='The blue kitchen door has a sign with the name Tibor between two round brackets. On the left stand Oliver and Alice, and on the right Tibor holds a bowl of soup.',
                home='A long strip of paper with the line 2 + 3 × 4 + 1, and two hands beside it.'),
-    'vi': dict(missing='Hai chiếc bàn ngoài trời. Bàn thứ nhất có sáu chén và bốn cốc. Bàn thứ hai có sáu chén, còn bốn chỗ để trống.',
+    'vi': dict(missing='Hai chiếc bàn ngoài trời. Bàn thứ nhất có sáu chén và bốn cốc. Bàn thứ hai chỉ có sáu chén.',
                hands='Tờ giấy ghi dòng 2 × 6 + 4. Hai bàn tay ôm quanh 6 + 4.',
                full='Hai chiếc bàn đã đủ. Bàn nào cũng có sáu chén và bốn cốc.',
                lines='Ba hình: hai bàn tay, rồi nét vẽ quanh hai bàn tay, rồi chỉ còn hai nét cong, một trái một phải.',
-               notes='Hai tờ giấy. Dưới 2 × 6 + 4 là hai hàng sáu chén và một hàng bốn cốc. Dưới 2 × (6 + 4) là hai khay, mỗi khay sáu chén và bốn cốc.',
-               door='Cửa bếp màu xanh dương treo tấm biển ghi tên Tibor nằm giữa hai dấu ngoặc tròn. Bác Tibor đứng trước cửa, tay bưng bát xúp.',
+               notes='Hai tờ giấy. Dưới 2 × 6 + 4 là hai chiếc bàn, một bàn có sáu chén và bốn cốc, bàn kia chỉ có sáu chén. Dưới 2 × (6 + 4) cũng là hai chiếc bàn, bàn nào cũng có sáu chén và bốn cốc.',
+               door='Cửa bếp màu xanh dương treo tấm biển ghi tên Tibor nằm giữa hai dấu ngoặc tròn. Oliver và Alice đứng bên trái, bác Tibor đứng bên phải, tay bưng bát xúp.',
                home='Một dải giấy dài ghi dòng 2 + 3 × 4 + 1, bên cạnh là hai bàn tay.'),
 }
 
@@ -41,11 +42,8 @@ def laid(s, x, y, glasses=True, k=1.0):
     for i in range(CUPS):
         s.add(cup(x + (i - 2.5) * 43 * k - 3, y - 64 * k, 1.08 * k))
     for i in range(GLASSES):
-        gx = x + (i - 1.5) * 66 * k
         if glasses:
-            s.add(glass(gx, y - 9 * k, 1.0 * k))
-        else:
-            s.ring(gx, y - 16 * k, 17 * k, 9 * k, INK, 2.2, '4 4')
+            s.add(glass(x + (i - 1.5) * 66 * k, y - 9 * k, 1.0 * k))
 
 
 def outside(name, second):
@@ -97,17 +95,8 @@ def two_notes(lang, t):
     note(s, 175, 58, 290, 76, PLAIN, 46)
     note(s, 525, 58, 290, 76, HELD, 46)
     for r in range(TABLES):
-        for i in range(CUPS):
-            s.add(cup(52 + i * 48, 180 + r * 64, 1.2))
-    for i in range(GLASSES):
-        s.add(glass(85 + i * 60, 350, 1.3))
-    for r in range(TABLES):
-        y = 270 + r * 146
-        s.rect(376, y - 126, 298, 132, '#dcbb8c', DARK, 2, r=10)
-        for i in range(CUPS):
-            s.add(cup(402 + i * 47, y - 84, 1.12))
-        for i in range(GLASSES):
-            s.add(glass(435 + i * 60, y - 8, 1.1))
+        laid(s, 175, 222 + r * 156, r == 0, 1.03)
+        laid(s, 525, 222 + r * 156, True, 1.03)
     s.save('05', lang, t['notes'])
 
 
@@ -125,7 +114,8 @@ def the_door(lang, t):
     s.path('M300 92 L350 66 L400 92', stroke=INK, width=2.4)
     s.rect(238, 92, 224, 80, CREAM, DARK, 3, r=6)
     s.text(350, 148, '(Tibor)', size=50, bold=True)
-    s.add(guest('tibor', 578, 386, 1.45, -1, 4))
+    s.add(kit.person('oliver', 62, 386, 1.4, 1), kit.person('alice', 150, 386, 1.4, 1))
+    s.add(cook(578, 386, 1.45, -1, 4))
     s.path('M470 198 H536 Q532 232 510 232 H496 Q474 232 470 198 Z', fill='#5b86a8', stroke=INK, width=2.4)
     s.path('M486 190 q-5 -8 0 -15 t0 -15 M503 190 q-5 -8 0 -15 t0 -15 M520 190 q-5 -8 0 -15 t0 -15', stroke='#fff', width=3)
     s.save('06', lang, t['door'])
