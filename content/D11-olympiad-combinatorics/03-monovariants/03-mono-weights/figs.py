@@ -43,7 +43,7 @@ def board(s, x0, y0, u, cols, rows, pegs, goal=None, r=7, v=None):
 
     def at(h):
         return x0 + h[0] * u, y0 - h[1] * v
-    white_line(s, x0 + (cols[0] - .6) * u, x0 + (cols[1] + .6) * u, y0 - .5 * v)
+    white_line(s, x0 + (cols[0] - .45) * u, x0 + (cols[1] + .45) * u, y0 - .5 * v)
     for c in range(cols[0], cols[1] + 1):
         for y in range(rows[0], rows[1] + 1):
             p = at((c, y))
@@ -73,12 +73,12 @@ def leap(s, a, b, r, colour=BLUE, label=None, bend=.35, width=2.4):
     s.arrow(ex - (x2 - mx) / d * 9, ey - (y2 - my) / d * 9, ex, ey, colour, width, head=9)
     if label is not None:
         lx, ly = (x1 + x2) / 2 + px * (n * bend / 2 + 8), (y1 + y2) / 2 + py * (n * bend / 2 + 8)
-        s.add(f'<ellipse cx="{lx:.1f}" cy="{ly:.1f}" rx="{5 * len(str(label)) + 2}" ry="7" fill="#fff"/>')
-        s.text(lx, ly + 5, label, size=14, bold=True)
+        s.add(f'<ellipse cx="{lx:.1f}" cy="{ly:.1f}" rx="{3.6 * len(str(label)) + 2:.1f}" ry="7" fill="#fff"/>')
+        s.text(lx, ly + 5, label, size=13, bold=True)
 
 
 def whole(t, num):
-    s = Sheet(700, 410)
+    s = Sheet(700, 432)
     full = {(c, y) for c in range(-7, 8) for y in range(-4, 1)}
     at = board(s, 350, 250, 34, (-7, 7), (-4, 5), full, (0, 5), 8)
     x, y = at((0, 5))
@@ -86,7 +86,7 @@ def whole(t, num):
     s.text(x + 14, y - 20, t['goal'], at='start', bold=True)
     for k in range(1, 6):
         s.text(at((-7, k))[0] - 24, at((0, k))[1] + 5, f"{t['row']} {k}", at='end', size=15)
-    s.text(at((7, 0))[0] + 26, at((0, .5))[1] + 5, t['line'], at='start', size=14)
+    s.text(at((7, 0))[0] + 30, at((0, .5))[1] + 5, t['line'], at='start', size=14)
     for c in (-5, 0, 5):
         s.arrow(at((c, 0))[0], at((0, -4.45))[1], at((c, 0))[0], at((0, -5.1))[1] - 2, GREY, 2, head=8)
     for side in (-1, 1):
@@ -112,9 +112,9 @@ def weights(t, num):
     x0, y0 = 404, 42
     for k in range(6):
         y = y0 + k * v + (18 if k == 5 else 0)
-        s.text(122, y + 5, t['top'] if k == 5 else f"{t['row']} {5 - k}", at='end', size=15)
-    white_line(s, 138, 670, y0 + 4.5 * v + 9)
-    s.text(122, y0 + 4.5 * v + 14, t['line'], at='end', size=15)
+        s.text(108, y + 5, t['top'] if k == 5 else f"{t['row']} {5 - k}", at='end', size=15)
+    white_line(s, 122, 686, y0 + 4.5 * v + 9)
+    s.text(108, y0 + 4.5 * v + 14, t['line'], at='end', size=15)
     for c in range(-4, 5):
         for k in range(6):
             d = abs(c) + k
@@ -195,7 +195,7 @@ def army(t, num):
         for k in range(3):
             s.dot(x, y0 + k * 48, PEG, 15, abs(c) + 5 + k)
         s.arrow(x, y0 + 118, x, y0 + 148, GREY, 2, head=8)
-    s.line(x0 - 4.6 * u, y0 - 28, x0 + 4.6 * u, y0 - 28, INK, 2)
+    white_line(s, x0 - 4.6 * u, x0 + 4.6 * u, y0 - 28)
     for side in (-1, 1):
         a, b = x0 + side * .6 * u, x0 + side * 4.5 * u
         s.line(a, y0 + 158, b, y0 + 158, BLUE, 2.5)
@@ -214,7 +214,7 @@ CUTS = [(0, 3, -3, 1), (3, 6, -3, 2), (6, 9, -3, 3), (9, 12, -3, 3), (12, 15, -2
 
 
 def twenty(t, num):
-    s, u, v = Sheet(700, 924), 37, 37
+    s, u, v = Sheet(700, 890), 37, 37
     steps = positions(ROW4)
     for n, (a, b, low, high) in enumerate(CUTS):
         x0, y0 = (174, 526)[n % 2], (132, 440, 790)[n // 2]
