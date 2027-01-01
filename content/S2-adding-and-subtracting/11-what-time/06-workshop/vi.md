@@ -86,6 +86,14 @@ Ngày của em dài hơn tám giờ. Vậy em làm thêm dải thứ hai. Dải 
 | Chú lừa ăn cỏ | 4:55 | 45 phút | 5:40 | 5 rồi 40 |
 :::
 
+## Dành cho người lớn
+
+**Chơi một lần bao nhiêu?** Một phần là đủ: hai việc trong trò đẩy kim, hoặc vài lượt trò chơi cho hai người, hoặc ba câu đố. Câu 1 đến câu 3 dễ hơn, câu 5 đến câu 7 khó hơn. Dải giấy thì cần cả một buổi, nên để dành cho ngày nghỉ.
+
+**Khi bé nhầm.** Khi đẩy kim, bé có thể đếm luôn số mà kim dài đang đứng là 5 phút đầu tiên. Hãy đặt ngón tay vào đó và nói: "Chưa phút nào." Rồi mới đẩy: năm, mười, mười lăm. Nếu kim dài đi qua số 12, hãy hỏi kim ngắn đã nhích đến đâu.
+
+**Chuẩn bị.** Người lớn cắt sẵn một dải giấy và sáu mẩu giấy nhỏ. Đồng hồ giấy thì lấy chiếc đĩa của truyện uống trà. Lượt gập thứ ba khá dày, người lớn miết giúp bé. Dải giấy dài bằng hai tờ giấy thì có chỗ để vẽ.
+
 ## Sổ tay của cả chương
 
 ![Năm hình nhỏ. Câu nào đi với hình nào?](figs/07-vi.svg)
@@ -110,14 +118,6 @@ Em lấy tay che bảng lại rồi đọc từng câu. Các hình sẽ giúp em
 | Bảy ngày thoắt cái bay vèo,
 | Thứ Ba lại tới, chuông reo gọi mình.
 :::
-
-## Dành cho người lớn
-
-**Chơi một lần bao nhiêu?** Một phần là đủ: hai việc trong trò đẩy kim, hoặc vài lượt trò chơi cho hai người, hoặc ba câu đố. Câu 1 đến câu 3 dễ hơn, câu 5 đến câu 7 khó hơn. Dải giấy thì cần cả một buổi, nên để dành cho ngày nghỉ.
-
-**Khi bé nhầm.** Khi đẩy kim, bé có thể đếm luôn số mà kim dài đang đứng là 5 phút đầu tiên. Hãy đặt ngón tay vào đó và nói: "Chưa phút nào." Rồi mới đẩy: năm, mười, mười lăm. Nếu kim dài đi qua số 12, hãy hỏi kim ngắn đã nhích đến đâu.
-
-**Dải giấy.** Lượt gập thứ ba khá dày, người lớn miết giúp bé. Dải giấy dài bằng hai tờ giấy thì có chỗ để vẽ.
 
 ## Cánh cửa tiếp theo
 

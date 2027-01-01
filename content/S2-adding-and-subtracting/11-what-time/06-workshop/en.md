@@ -86,6 +86,14 @@ Your day is longer than eight hours. So make a second strip. It begins with the 
 | The donkey | 4:55 | 45 minutes | 5:40 | 5 and 40 |
 :::
 
+## For the grown-up
+
+**For one sitting.** One part is enough: two things of the play, or a few turns of the game, or three puzzles. Puzzles 1 to 3 are easier, and puzzles 5 to 7 are harder. The strip needs an afternoon, and it is best on a free day.
+
+**If it goes wrong.** In the play and in the game your child may count the number at which the long hand stands as the first five minutes. Put a finger on it and say "zero", then push: five, ten, fifteen. If the long hand goes past the 12, ask what the short hand has done.
+
+**Get ready.** Cut a strip of paper and six small slips. A paper clock is the plate of the tale with the tea. The third fold is thick. Press it down for your child. A strip as long as two sheets of paper leaves room to draw.
+
 ## The notebook of the chapter
 
 ![Five small pictures. Which sentence belongs to which?](figs/07-en.svg)
@@ -112,14 +120,6 @@ Cover the table with your hand and say the sentences. The pictures help you.
 | Wind the clock and ring the bell.
 | Now you know the time as well.
 :::
-
-## For the grown-up
-
-**For one sitting.** One part is enough: two things of the play, or a few turns of the game, or three puzzles. Puzzles 1 to 3 are easier, and puzzles 5 to 7 are harder. The strip needs an afternoon, and it is best on a free day.
-
-**If it goes wrong.** In the play and in the game your child may count the number at which the long hand stands as the first five minutes. Put a finger on it and say "zero", then push: five, ten, fifteen. If the long hand goes past the 12, ask what the short hand has done.
-
-**The strip.** The third fold is thick. Press it down for your child. A strip as long as two sheets of paper leaves room to draw.
 
 ## The next door
 

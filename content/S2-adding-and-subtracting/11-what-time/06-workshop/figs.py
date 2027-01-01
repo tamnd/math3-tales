@@ -4,7 +4,7 @@ The same five things are in play.js and in the table of the text. The asserts ho
 """
 from math import cos, pi, sin
 
-from lane import BLUE, CREAM, DARK, GOLD, INK, RED, RUST, TRAY, WOOD, guest, town_clock
+from lane import BLUE, CREAM, DARK, GOLD, INK, RED, RUST, guest, town_clock
 from landing import jump
 from sheet import Sheet, both
 
