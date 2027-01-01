@@ -80,7 +80,7 @@ One thing was used here: that for ways over settled islands the board really has
 | It has to leave the settled land,
 | And where it leaves, you have to pay
 | At least as much as here at hand.
-
+|
 | The rest may be one minute more,
 | Or nothing, if the crossing's free,
 | But minutes that have gone before
@@ -125,7 +125,7 @@ For a road map with a million towns this would be $10^{12}$ steps, mostly to loo
 | Of all the lines he buys kept small.
 | The cook asks when each pot will come,
 | And wants the shortest way for all.
-
+|
 | One map, two questions and two trees:
 | Four lines in both, the others not.
 | The net costs less, but over these

@@ -26,7 +26,7 @@ Bếp lò đứng ngay dưới móc 3 và móc 4. Oliver ngồi nấp sau bếp,
 | vừa ngân tiếng hát, vừa chơi kèn đồng.
 | Chín giờ còn ngóng còn trông,
 | xuống thang lại có hai ông đi cùng.
-
+|
 | Ông kèn, ông hát ung dung,
 | mỗi người một áo, treo chung móc này.
 :::

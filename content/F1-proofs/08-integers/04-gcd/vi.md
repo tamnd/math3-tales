@@ -111,7 +111,7 @@ Muốn tìm thứ vừa với cả hai, ta có thể thay sợi dài bằng mẩ
 | Sợi dài thừa mẩu phía sau, cắt rời.
 | Giữ dây ngắn, giữ mẩu thôi,
 | Thước vừa đôi trước, vừa đôi dây này.
-
+|
 | Hết phần thừa, kéo dừng tay.
 | Mèo ôm đống vụn, ngủ ngày thật êm.
 | Đem cây thước nọ đo thêm,

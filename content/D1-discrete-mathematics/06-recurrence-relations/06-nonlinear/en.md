@@ -59,7 +59,7 @@ Oliver did the multiplying. For page 8 there were 78 digits, and for page 9 ther
 |     As quiet as a mouse.
 | It squared itself ten times, and look,
 |     It's on the painter's house.
-
+|
 | It covers every window pane,
 |     And half the wall, and more.
 | Please do not let it square again.
@@ -140,12 +140,12 @@ If one needs the number itself, one climbs, and five steps lead to 458 330. The 
 |     And mixing fails you then.
 | Look for another name for it,
 |     And start to count again.
-
+|
 | The stones of every path will double,
 |     The litres grow by one,
 | And for one stone it is no trouble
 |     To count what has been done.
-
+|
 | And if no other name is found,
 |     Then climb, and hold on tight.
 | Two fences can be put around

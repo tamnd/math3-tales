@@ -115,7 +115,7 @@ The first ones are easy. For the last two take a chair.
 | Then measure the rod with it. Onward you plod,
 | And do it again till there's nothing to spare:
 | The last thing you measured with fits the whole pair.
-
+|
 | Two jugs and a tub, and you make, if you try,
 | Each multiple of it, the low and the high.
 | For all other numbers no pumping at all:
