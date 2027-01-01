@@ -5,7 +5,7 @@ quote: "I am never late. I am only somewhere else at the time."
 by: "Perhaps, as her driver translates her"
 ---
 
-Oats have to be punctual. Perhaps, the mule of the driver Barsev, ate hers at three in the afternoon, wherever she happened to be, and if there were no oats at three she sat down. Once she had sat down on a bridge, and the post had gone round by the valley for two days.
+Oats have to be punctual. The mule Perhaps, who belonged to the driver Barsev, ate hers at three in the afternoon, wherever she happened to be, and if there were no oats at three she sat down. Once she had sat down on a bridge, and the post had gone round by the valley for two days.
 
 Barsev carried salt and flour from the last station up to the huts, and he was not a man for plans. He started each step, he said, from where he was. "Where will she be at three?" asked Alice, who was to bring the oats. Barsev pointed at the path. It lay on the slope like a dropped ribbon, and it crossed itself once.
 
@@ -81,7 +81,7 @@ At one o'clock and at three the mule stood at the same stone. Was it, then, the 
 
 The shorter the trip, the closer the last column comes to $(-2,2)$. This arrow is called the **velocity** at one o'clock. Its length is the **speed**: $\sqrt{(-2)^2+2^2}\approx2.83$ squares an hour, by Pythagoras.
 
-![Figure 3. Three trips that start at one o'clock. Each grey arrow is the gain divided by the time. They turn towards the orange arrow (−2, 2).](figs/03-en.svg)
+![Figure 3. Trips that start at one o'clock, each gain divided by its time. The grey arrows of the first two turn towards the orange arrow (−2, 2). The arrow of the third trip would lie almost on the orange one.](figs/03-en.svg)
 
 There is a shorter way to it. The gain to the east never asks what the gain to the north is doing. So each coordinate has its own derivative, as in N1 Chapter 7, and the velocity is the pair of them. For $t^2$ and $t^3-t$ this gives the arrow $(2t,\ 3t^2-1)$. At $t=-1$ it is $(-2,2)$. At $t=1$ it is $(2,2)$.
 
@@ -99,36 +99,36 @@ This is true for each path that keeps one distance from a point, also in space, 
 
 ## The day the gate was shut
 
-On the next day somebody had shut the gate beside the spring. Perhaps came down to it, looked at it, and went away again on the other side of the same wall. This time the chalk marks followed the rule $(t^2,\ t^3)$.
+A low wall ran due east from the spring, and its gate was at the tall stone. On the next day somebody had shut this gate, so the mule had to find another path. She went down along the south side of the wall, turned at its end by the spring, and went back up along the north side. This time the chalk marks followed the rule $(t^2,\ t^3)$.
 
 | Time $t$ | −1 | −0.5 | 0 | 0.5 | 1 |
 |---|---|---|---|---|---|
 | Place | $(1,-1)$ | $(0.25,-0.125)$ | $(0,0)$ | $(0.25,\ 0.125)$ | $(1,1)$ |
 | Velocity $(2t,3t^2)$ | $(-2,3)$ | $(-1,\ 0.75)$ | $(0,0)$ | $(1,\ 0.75)$ | $(2,3)$ |
 
-![Figure 6. The path of the shut gate. The arrows get shorter and shorter, are 0 at the tip, and grow again the other way.](figs/06-en.svg)
+![Figure 6. The path of the shut gate, with the wall between its two halves. The arrows get shorter and shorter, are 0 at the tip, and grow again the other way.](figs/06-en.svg)
 
-The path has a tip as sharp as a thorn. Oliver looked for the mistake in the rule, for some jump or break, and there is none. $t^2$ and $t^3$ are as well behaved as functions can be. The secret is in the third line: at two o'clock the velocity is $(0,0)$. Who stands still, if only for a moment, may leave in any direction, and no jump in the velocity gives it away.
+The path has a tip as sharp as a thorn. Oliver looked for the mistake in the rule, for some jump or break, and there is none. $t^2$ and $t^3$ are as well behaved as functions can be. The secret is in the third line: at two o'clock the velocity is $(0,0)$. A mule who stands still, if only for a moment, can turn on the spot and leave in any direction. Her velocity goes down to $0$ and up again, and it does not jump.
 
-A curve whose velocity is never $0$ is called **regular**. Such a curve cannot make a thorn. At each time at least one of the two speeds, east or north, is not $0$. The velocity has no jumps, so this speed keeps its sign for a while (that was Chapter 2). For that while the mule goes strictly east, or strictly west, or strictly north or south, and her path is a piece of an ordinary graph with an ordinary tangent line in the direction of the arrow.
+A curve whose velocity is never $0$ is called **regular**. Such a curve cannot make a thorn. The velocity has an east part and a north part, and at each time at least one of them is not $0$. Say it is the east part, and it is positive. The velocity has no jumps, so the east part stays positive for a while (that was Chapter 2). For that while the mule gains ground to the east and never turns back, so her path is a piece of an ordinary graph, with an ordinary tangent line in the direction of the arrow. With a negative part, or with the north part, it is the same to another side.
 
 The rule works in one direction only. On a regular curve there is no thorn. But a rest need not leave one. By $(t^3,t^3)$ a mule goes along a perfectly straight path, and at $t=0$ she stands still on it for a moment. The trace does not show that either. The chalk would.
 
 ## The road so far
 
-![Figure 7. From a rule for the places to the arrow, and to the question whether the arrow is ever 0.](figs/07-en.svg)
+![Figure 7. From a rule for the places to the arrow. If the arrow is never 0, there is no thorn.](figs/07-en.svg)
 
 ::: {.verse}
 **Chalk and Arrow**
 
 | The line says where, the chalk says when,
 | The arrow, how she hurries then.
-| One stone may see the mule twice over,
-| Once bound for huts and once for clover.
+| One stone has seen her twice this day,
+| And twice she faced another way.
 | The arrow goes with hour, not stone,
 | So do not name the stone alone.
-| And where the arrow shrinks to nought,
-| A path may turn as sharp as thought.
+| But when she stops and has no pace,
+| A thorn may grow in that one place.
 :::
 
 Oliver, without a hat, was looking along the loop from the 1 to the 3. He had walked it after all, to fetch the brim. How long is a path that has not a single straight piece in it, when every ruler in the world is straight?
@@ -172,6 +172,6 @@ How to read the signs: $\boldsymbol\gamma$ is the Greek letter gamma, and here i
 
 ## History notes
 
-**The point between two moving lines.** In October 1666 Isaac Newton wrote a small work about motion and curves. In it a curve is drawn by a point that moves. Two lines move, one gives the place across and the other the place up, and the point is where they meet. The quantities that flow along he called fluents, and their speeds fluxions. The speed up divided by the speed across gave him the direction of the tangent. Many mathematicians saw the work, but it was not published at the time. So the two coordinates that share one clock are as old as the calculus itself.
+**The point between two moving lines.** In October 1666 Isaac Newton wrote a small work about motion and curves. In it a curve is drawn by a point that moves. Two lines move, one gives the place across and the other the place up, and the point is where they meet. The speed up divided by the speed across gave him the direction of the tangent. Many mathematicians saw the work, but it was not published at the time. In Newton's calculus the flowing quantities are called fluents, and their rates fluxions. So the two coordinates that share one clock are as old as the calculus itself.
 
 *Source: J. J. O'Connor and E. F. Robertson, "A history of the calculus", MacTutor History of Mathematics Archive.*

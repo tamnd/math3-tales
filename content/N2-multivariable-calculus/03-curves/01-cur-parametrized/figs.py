@@ -9,16 +9,16 @@ TEXT = {
     'en': dict(spring='spring', stone='tall stone', where='where she has been', when='where she is', east='east', north='north', thistles='thistles',
                hand='minute hand', quick='quick beetle', back='stubborn beetle', start='start', rounds=['one round an hour', 'two rounds an hour', 'one round, backwards'],
                trips=['half an hour', 'a tenth', 'a hundredth'], velocity='velocity', one='at 1:00', three='at 3:00', post='post', rope='rope, 5 long',
-               stop='2:00: arrow 0', tipped='the path with a thorn',
-               steps=[('a place for each time', 'the chalk marks'), ('shorter and shorter trips', 'gain divided by time'), ('the velocity', 'direction and speed')],
+               stop='2:00: arrow 0', wall='wall',
+               steps=[('a place for each time', 'the chalk marks'), ('shorter and shorter trips', 'gain divided by time'), ('the velocity', 'direction and speed'), ('is it never 0?', 'then no thorn')],
                titles=['The path of the mule, without hours and with them', 'Three walks round one circle', 'Short trips from one o’clock and the velocity',
                        'Two arrows at the tall stone', 'A rope and the velocity square to it', 'The path with a thorn and its arrows', 'The road of the section']),
     'vi': dict(spring='mạch nước', stone='tảng đá cao', where='đã đi qua đâu', when='đang ở đâu', east='đông', north='bắc', thistles='bụi gai',
                hand='kim phút', quick='bọ nhanh', back='bọ ngược chiều', start='bắt đầu', rounds=['một vòng mỗi giờ', 'hai vòng mỗi giờ', 'một vòng, đi ngược'],
                trips=['nửa giờ', '1/10 giờ', '1/100 giờ'], velocity='vận tốc', one='lúc 1:00', three='lúc 3:00', post='cọc', rope='dây dài 5',
-               stop='2:00: mũi tên 0', tipped='con đường có gai',
-               steps=[('mỗi lúc một vị trí', 'các vết phấn'), ('chuyến đi ngắn dần', 'phần thêm chia thời gian'), ('vận tốc', 'hướng và tốc độ')],
-               titles=['Đường đi của con la, không có giờ và có giờ', 'Ba chuyến đi quanh một đường tròn', 'Những chuyến ngắn từ một giờ và vận tốc',
+               stop='2:00: mũi tên 0', wall='tường',
+               steps=[('mỗi lúc một vị trí', 'các dấu phấn'), ('chuyến đi ngắn dần', 'phần thêm chia thời gian'), ('vận tốc', 'hướng và tốc độ'), ('không bao giờ bằng 0?', 'thì không có gai')],
+               titles=['Đường đi của con la, không có giờ và có giờ', 'Ba chuyến đi quanh một đường tròn', 'Những chuyến ngắn từ lúc 1 giờ và vận tốc',
                        'Hai mũi tên ở tảng đá cao', 'Sợi dây và vận tốc vuông góc với nó', 'Con đường có gai và các mũi tên', 'Con đường của bài']),
 }
 
@@ -129,6 +129,7 @@ def rope(t, num):
 def thorn(t, num):
     s = Sheet(700, 430)
     p = Plane(170, 230, 135)
+    s.line(*p(.16, 0), *p(2.4, 0), GREY, 9)
     s.curve(points(tip, p, -1.05, 1.05), BLUE, 3)
     for k in (-2, -1, 1, 2):
         u = k / 2
@@ -140,13 +141,13 @@ def thorn(t, num):
         s.text(x + dx, y + dy, CLOCK[k + 3], at=at, size=15, bold=True)
     s.dot(*p(0, 0), INK, 6)
     s.text(158, 236, t['stop'], at='end', bold=True, size=15)
-    s.text(400, 236, t['tipped'], at='start')
+    s.text(*p(2.1, .1), t['wall'], at='start')
     return s
 
 
 def road(t, num):
-    s = Sheet(700, 96)
-    s.road(t['steps'])
+    s = Sheet(700, 214)
+    s.road(t['steps'], each=2, w=270)
     return s
 
 
