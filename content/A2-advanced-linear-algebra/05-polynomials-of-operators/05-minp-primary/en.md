@@ -1,239 +1,177 @@
 ---
-title: Three Parts, Three Rooms
+title: Four Dials, Two Dials, Two Dials
+form: 2
+quote: "Three curtains, please. I cannot say what is behind them. I can say that there are three."
+by: "Order form of the drawing office"
 ---
 
-::: sofar
-**The story so far.** A recipe with eight beats makes Number Eight quiet, wherever one starts. For the one start that they have tried, seven beats are enough: *t*⁷ + *t*⁶ + 2*t*⁵ + *t*⁴ + *t*³. Seven or eight, that is the question. Oliver has lost a proof and found a better one. Ninety-three strokes are left on the brake lever.
+The draughtswoman had ordered three curtains for Number Eight. The first was to be four dials wide, the second and the third two dials each. This made people curious, because nobody is allowed to open Number Eight, and nobody had told her that it has three rooms.
+
+Number Eight stands at the bottom of the Dark Works. It has eight dials, one beat of it is an operator on a space of dimension eight, and nobody can draw this. "I don't look inside," said the draughtswoman. "I cut the recipe into parts, and the parts tell me the rooms." She promised to show it. First she put a smaller machine on the table, one that needs two curtains.
+
+![Figure 1. The sketch for the order: three curtains for Number Eight. Nobody has looked inside, and nothing hangs there yet.](figs/01-en.svg)
+
+## What one factor leaves
+
+The small machine has two dials and the plate
+
+$$A=\begin{pmatrix}4&-2\\1&1\end{pmatrix}\qquad\det(xI-A)=x^2-5x+6=(x-2)(x-3)$$
+
+By 5.4 this recipe silences it. Each factor alone does not. Alice gave the push $(5,3)$, and after one beat the dials showed $(4\cdot5-2\cdot3,\ 5+3)=(14,8)$. The factor $x-2$ leaves $(14,8)-2\,(5,3)=(4,2)$. The factor $x-3$ leaves $(14,8)-3\,(5,3)=(-1,-1)$.
+
+These two rests are worth a second look. The rest $(4,2)$ has already been through $x-2$. If it now goes through $x-3$, both factors have worked, and there must be silence. So $x-3$ silences $(4,2)$, which means that one beat makes it three times as large: $(12,6)$. In the same way $(-1,-1)$ is silenced by $x-2$, and one beat makes it twice as large. What one factor leaves lies in the room of the other.
+
+And there is more. The difference of the two rests is $(4,2)-(-1,-1)=(5,3)$, the push that Alice had given. This is no accident, because
+
+$$(x-2)-(x-3)=1$$
+
+and the recipe 1 gives back each push as it is. This is the line from the draughtswoman's cuff, for two factors that share no piece.
+
+Take care with the sign. In this difference the second factor stands with a minus. It left $(-1,-1)$, so its part in the sum is $(1,1)$. The recipe for this part is $-(x-3)=3-x$, and with the machine in it, $3I-A$. So each push falls into two shares, and one finds them with one beat and two small sums.
+
+| Push | Share for $x-3$: $(A-2I)$ of it | Share for $x-2$: $(3I-A)$ of it | Together |
+| --- | --- | --- | --- |
+| $(5,3)$ | $(4,2)$ | $(1,1)$ | $(5,3)$ |
+| $(1,0)$ | $(2,1)$ | $(-1,-1)$ | $(1,0)$ |
+| $(0,1)$ | $(-2,-1)$ | $(2,2)$ | $(0,1)$ |
+
+The first share lies on the line of $(2,1)$, the second on the line of $(1,1)$. They are the two rooms of the machine, and Alice had found them without looking for an eigenvector.
+
+![Figure 2. The push (5, 3) and its two shares. On one line a beat is "times 2", on the other it is "times 3".](figs/02-en.svg)
+
+Could the same push have other shares? Suppose that $v=a+b$ and also $v=a'+b'$, with $a$ and $a'$ in the room of $x-3$, and $b$ and $b'$ in the room of $x-2$. Then $a-a'=b'-b$. The left side lies in the first room and the right side in the second, so this push, call it $w$, lies in both. Both factors silence $w$, and so does their difference. But their difference is the recipe 1, which gives back $w$ as it is. So $w=0$, and $a=a'$ and $b=b'$. There is only one way to split a push. This is what Chapter 4 calls a **direct sum** of rooms.
+
+::: {.verse}
+**What Is Left**
+
+| Whatever $x-2$ lets through
+| Is silenced then by $x-3$.
+| Subtract the other rest, and you
+| Get back the push, as it must be.
 :::
 
-On the twenty-eighth Dunmirra did the washing. She came with a basket and held out her hand.
+Nothing in this depends on the numbers 2 and 3. Let $p$ and $q$ be two recipes that share no piece, such that $pq$ silences the machine $T$. By 5.1 there are $s$ and $t$ with $sp+tq=1$. Put $T$ in and give it a push $v$:
 
-"The dress," she said. "One can see everything on it that you've eaten since Advent."
+$$v=s(T)\,p(T)\,v+t(T)\,q(T)\,v$$
 
-"All but the sleeve," said Alice.
+The first part has been through $p$, so $q$ silences it. The second has been through $q$, so $p$ silences it.
 
-"The sleeve above all."
+## Scissors that do not cut
 
-On the left sleeve, between a drop of soup and some machine oil, there was still something in pencil from the day of the cake: *x*² + *x* + 1. Alice had not wanted to lose it. She had written it there because the paper with the cake was the baker's, and because she liked it. It looked like a stair for somebody small.
+Oliver wanted curtains for the machine $\begin{pmatrix}2&1\\0&2\end{pmatrix}$ too. Its recipe is $(x-2)(x-2)$. "Two factors, so two rooms," he said, and this was wrong, as the curtains soon showed. He fed it the first factor. The push $(a,b)$ goes to $(2a+b,\ 2b)$, and minus $2\,(a,b)$ this leaves $(b,0)$. He fed it the second factor and got $(b,0)$ again. Both rooms were the line of $(1,0)$. Their two curtains would have hung in front of the same spot, and a push such as $(0,1)$ stood outside both.
 
-"I'll copy it first," she said. She pulled the paper with the long recipe towards her, because it lay on top and had room at the edge. She wrote *t* now and not *x*, as that was the custom here. It was another hour before the dress went into the basket.
+![Figure 3. Two factors that are the same. Whatever x − 2 leaves lies on one line, and this line is the room of both.](figs/03-en.svg)
 
-![Figure 1. Dunmirra wants the sleeve, and Alice needs it. On the paper in front of her is the recipe of Number Eight.](figs/1-sleeve.svg)
+The two factors share a piece, namely all of it. Each mixture of $x-2$ and $x-2$ has the factor $x-2$, so one never gets 1. For this reason the power of one factor must stay together. The recipe $(x-2)^2$ has one room, and this is the whole plane.
 
-"*t* three times you can see from here," she told Oliver. "Each jar has at least three of it. I take it out, and then *t*⁴ + *t*³ + 2*t*² + *t* + 1 is left. And now I'm dividing that by my sleeve."
+## Down to Number Eight
 
-"By your sleeve," said Oliver.
+Now they went down with the lift. The draughtswoman had found the recipe of Number Eight as in 5.3, by a push on each single dial. Her field was the fractions.
 
-"*t*² times the sleeve is *t*⁴ + *t*³ + *t*². Take it away. Then *t*² + *t* + 1 is left. And that is the sleeve again."
-
-There was not one crumb left over.
-
-$$\begin{gathered}t^7+t^6+2t^5+t^4+t^3\\{}=t^3\,(t^2+1)\,(t^2+t+1)\end{gathered}$$
-
-"Three parts," said Alice. "The machine is baked out of three parts!"
-
-## The slips under the table
-
-"And what does one do with the parts of a recipe?" asked Dunmirra. She had sat down on the basket.
-
-Nobody knew. But Oliver had been sweeping since yesterday, and under the table he had found the slips of the trainer from Christmas Day. That was the small machine with three dials that never got quiet. Its recipe had had two parts, *t* and *t*² + 1. He laid down slip nought and slip two, because he wanted to see what happened if one did only one of the parts.
-
-$$\underbrace{(1,0,1)}_{\text{slip 0}}+\underbrace{(-1,0,0)}_{\text{slip 2}}=(0,0,1)$$
-
-"The two that go round have cancelled," he said. "And the third dial stands there as if nothing had been done to it. As it was at the start!" He put his finger on it. "I've got it out. I've got only *that one* out of the machine. By adding up!"
-
-"You've left out the *t*," said Alice slowly. "What does the *t* do? It kills the third dial. If you leave it out, the third dial's the only one that isn't killed." She looked at the long recipe with the three parts, and then she drew three squares below it. "Those are rooms. In each room there's one part that makes it quiet. *t* three times is for the first one, that's the one with the four quiet dials. And the four that never rest aren't one room at all. They're two!"
-
-| Room | is quiet after | what goes on in it |
+| Push on dial | What the beats do | Its shortest recipe |
 | --- | --- | --- |
-| the first | *t*³ | gone after three beats |
-| the second | *t*² + 1 | after two beats the opposite, as with a quarter turn |
-| the third | *t*² + *t* + 1 | three slips in a row cancel, as with a third of a turn |
+| 3 | 3 goes to 2, 2 to 1, and from 1 it is gone | $x^3$ |
+| 2, 1 | the same stair, entered further down | $x^2$, $x$ |
+| 4 | gone after one beat | $x$ |
+| 5, 6 | after two beats the push with the other sign | $x^2+1$ |
+| 7, 8 | push, one beat and two beats add up to 0 | $x^2+x+1$ |
 
-"How big are they?" asked Dunmirra. She had made doors all her life.
+The first beat of these eight pushes also gives the whole rule of the machine. If the dials show $d_1$ to $d_8$, then one beat later they show this:
 
-"The second one is two wide," said Oliver. "There slip nought and slip one are new, and slip two is slip nought upside down. The third one's the same. That's four, and four are left for the first."
+| Dial | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| shows | $d_2$ | $d_3$ | $0$ | $0$ | $-d_6$ | $d_5$ | $-d_8$ | $d_7-d_8$ |
 
-## Only one room
+The least common multiple of the five recipes is the shortest recipe of the whole machine, and it has three parts without a common piece:
 
-And now they wanted to do with Number Eight what they had done under the table. To hear only the second room, one had to make the first and the third quiet. So they left out *t*² + 1 and did the two others.
+$$x^3\,(x^2+1)\,(x^2+x+1)$$
 
-$$t^3\,(t^2+t+1)=t^3+t^4+t^5$$
+She gave a push with 1 on all eight dials. Then she fed the machine two of the three parts, and left out a different one each time. This is a sum of a few readings. Whoever has paper can check it with the rule above, and here we print only the results.
 
-"Slip three plus slip four plus slip five," said Oliver. "Those we've got. It costs nothing."
+| Fed | Left out | The dials 1 to 8 show |
+| --- | --- | --- |
+| $(x^2+1)(x^2+x+1)$ | $x^3$ | $4,2,1,1,0,0,0,0$ |
+| $x^3\,(x^2+x+1)$ | $x^2+1$ | $0,0,0,0,1,1,0,0$ |
+| $x^3\,(x^2+1)$ | $x^2+x+1$ | $0,0,0,0,0,0,1,0$ |
 
-"But is it still *what it was*?" asked Alice. "With the trainer it was untouched. Here it has gone round by three beats and four beats and five."
+"The noise that is left comes from the room that was left out," said Oliver, and he was right. In the last line only dial 7 hums, but this was only one push. To know how wide a room is, she gave a push on each dial singly and fed the same two parts each time. Then she counted how many of the eight rests are independent. With $x^3$ left out there were four, and in the other two cases two. So behind the three curtains there are four dials, two dials and two dials.
 
-She drew the second room as a clock with one hand. Up is slip nought. At each beat the hand goes a quarter further. Slip three points to the left, slip four up, slip five to the right. Left and right cancel. What is left points up.
+![Figure 4. Number Eight, fed with two of its three parts. Only the room of the third part still makes a noise.](figs/04-en.svg)
 
-"As on slip nought," said Oliver. "Exactly! It has gone round and has come home again."
+## Twelve beats
 
-Now the third room. There the hand goes a third further at each beat. If one makes the first and the second quiet, then slip three plus slip five comes out, and in the third room that points somewhere, but not up.
+To hang a curtain one must know where it goes. To split a push one needs the exact shares. There is a mixture of the three parts that gives 1, but for Number Eight the draughtswoman had something shorter. She only pressed the button and waited.
 
-Stop here for a moment and take a pencil. Which of the slips three, four, five and six do you have to add so that the second room is quiet and the hand in the third room points up again? And if you have that: how do you get the first room alone?
+Dials 1 to 4 are at 0 after three beats and stay there. Dials 5 and 6 have the other sign after two beats, so they come back after four. Dials 7 and 8 come back after three, because
 
-::: {.play #one-room}
-![](figs/play-still.svg)
+$$x^3-1=(x-1)(x^2+x+1)$$
 
-**One room alone.** Take slips until only one of the three rooms still shows something, and it must show what it showed at the start. On paper: draw a hand for each slip, a quarter further for the second room and a third further for the third, and join them up like arrows.
+The last factor silences these two dials. So $x^3-1$ silences them too, and this means that three beats and no beat give the same. So twelve beats are right for all: 0 on the dials 1 to 4, and the push as it was on the dials 5 to 8. After six beats the dials 7 and 8 are back too, but 5 and 6 have made a turn and a half and show the other sign. With 1 on all dials:
+
+| Reading | The dials 1 to 8 show |
+| --- | --- |
+| push | $1,1,1,1,1,1,1,1$ |
+| after 6 beats | $0,0,0,0,-1,-1,1,1$ |
+| after 12 beats | $0,0,0,0,1,1,1,1$ |
+
+The push minus the last reading is the share of the first room. Half the sum of the two lower lines is the share of dials 7 and 8, because on 5 and 6 the signs cancel. Half their difference is the share of dials 5 and 6. So all three shares are recipes in the machine: $1-x^{12}$, $\tfrac12(x^{12}+x^6)$ and $\tfrac12(x^{12}-x^6)$.
+
+![Figure 5. Three readings of Number Eight, and the three shares that one makes of them.](figs/05-en.svg)
+
+::: {.verse}
+**Twelve Beats**
+
+| Three beats, and one to four are clear.
+| Four beats, and five and six are back.
+| Three beats bring eight and seven here.
+| At twelve all eight are right on track.
 :::
 
-![Figure 2. The hands of slips three to six. In the second room four in a row cancel, in the third room three in a row. So three slips open the one, and four slips open the other.](figs/2-hands.svg)
+One thing the recipe does not tell. The part $x^3$ has the power 3, and its room has four dials. The power says how long a push can last in the room: three beats, on the stair of dials 3, 2 and 1. Dial 4 is there as well and is gone after one beat, and so the shortest recipe does not notice it. The width of a curtain one must measure as above, by counting independent rests.
 
-"Four in a row," said Alice. "In the second room they go once all round, and that's nothing. In the third room three go once round, and the fourth stands alone and points up. Slips three, four, five and six."
+## The road so far
 
-"And the first room?" asked Dunmirra.
+![Figure 6. From a recipe in parts to the rooms of a machine.](figs/06-en.svg)
 
-Oliver had the slips in both hands. "The first is what's *left*," he said. "Slip nought has all three rooms in it. I take away the second, and I take away the third. Finished."
+If a recipe falls into parts that share no piece, the machine falls into rooms, one for each part. The share of a push in a room is itself a recipe of the machine, so one finds it from outside. A power like $x^3$ is not cut, because its factors share a piece. This does not mean that its room is all of one piece: dial 4 of Number Eight is in the room of $x^3$ and has nothing to do with the stair.
 
-$$\begin{aligned}\text{second room}&=t^3+t^4+t^5\\\text{third room}&=t^3+t^4+t^5+t^6\\\text{first room}&=1-2t^3-2t^4-2t^5-t^6\end{aligned}$$
-
-They worked it out for all eight dials. That made three new slips, and they looked like any others. If one laid them on top of each other, slip nought came out.
-
-## Seven
-
-"But that's all only the one start," said Alice. "Slip nought, the way the dials stood when we came. If somebody starts elsewhere, it could be that *t* three times isn't enough. In the long recipe it's there four times."
-
-Oliver groaned. "So do we have to crank all the starts after all?"
-
-Alice got up and went over to the record card. It hung on its nail by the lever, with four lines on it, and she read it as one reads a letter that has been in the house for a month. She came to the second line, and there she stayed.
-
-*One beat forgets two directions. Six are left.*
-
-"Which room do they lie in, the two?" she asked.
-
-"What two?"
-
-"The two directions that one beat forgets. Not in the second. There, two beats make the opposite of everything, so nothing gets lost. And not in the third, there it's back after three. So both are in the *first*." She was talking fast now. "And suppose somebody in the first room needed *four* beats before he was quiet. Then he'd have four slips on the way, all of them new. The room has only four directions. So it would be full of him! One long stair and nothing beside it. And if one makes one beat then, only the last step drops out. *One* direction. Not two."
-
-It was quiet in the hall. The professor had taken off his glasses.
-
-"But it's two," said Oliver.
-
-"It's two. So nobody needs four beats. Three are enough for all. Seven, and not eight!"
-
-"We measured that in the first week of December," said Dunmirra. "In the steam. And you all complained about it."
-
-## Is she quiet now?
-
-"Then you can write it on the card," said Oliver.
-
-"No," said Dunmirra. "Nothing goes on the card that the dials haven't seen. That's a rule, and it's older than I am." She took the key from her belt. "Give me the slip for your first room."
-
-So she set the eight dials to the first room alone. Each hand stood somewhere. Oliver put on his gloves and took hold, and the professor took the other handle.
-
-One turn. Something turned over in its sleep. One turn. One turn.
-
-Oliver let go of the handle. He listened. He looked as if he did not trust himself to say it.
-
-"Is she quiet now?" he asked.
-
-Alice went along the dials with the lamp, from the first to the eighth. She did it slowly, because she had said the other word two hundred times.
-
-"Yes," she said.
-
-There were eight dials, and they showed 0.00 eight times. For the first time all of Number Eight had come to rest by herself, and not because of a brake. One could hear the water in the wall and Gessolk's pot on the stove.
-
-![Figure 3. Eight times 0.00. Only Euclid looks a little longer at the first dial.](figs/3-quiet.svg)
-
-"I cranked *two hundred turns* for that," said Oliver. "And it was three. If one only knows which room."
-
-Then Dunmirra set the third room. Three turns, and each hand was back where she had put it, to the hair. They did not try the second one. Oliver said that he believed it, and he looked at his gloves.
-
-Eighty-seven strokes were left. Alice took the card from the nail and wrote below the four lines, in her best hand:
-
-*The shortest recipe that ends in silence has seven beats, and not eight. It is made of t three times, of t² + 1 and of t² + t + 1.*
-
-"What does one call such rooms?" she asked, when the ink was dry.
-
-"**Primary components**," said the professor. "And the taking apart is called the **primary decomposition**. The word means nothing worse than this: one part of the recipe for each room, and in no room two different ones."
-
-"And the riddle," said Oliver, "comes off the door tomorrow."
-
-Alice blew on the card once more. "Why is *t* there three times," she asked, "and the others only once?"
-
-Then Dunmirra got the dress.
+The curtains came on a Thursday, and Euclid moved from the basket behind the one with four dials. The small machine on the table had been the kindest of all: in each of its two rooms a beat was only the multiplication by one number. How does one see from the recipe alone that a machine is as kind as that?
 
 ## The mathematical secret
 
-Two recipes $p$ and $q$ without a common factor are called **coprime**. For those there are recipes $r$ and $s$ with $r\,p+s\,q=1$; one finds them with the division of tale 5.1, read backwards. Put the machine $T$ in:
+> **Two parts.** Let $T$ be an operator on $V$, and let $p$ and $q$ be coprime polynomials with $(pq)(T)=0$. Then $V=\ker p(T)\oplus\ker q(T)$.
+>
+> **Primary decomposition.** Let $V$ have finite dimension, and let $m_T=p_1^{e_1}\cdots p_k^{e_k}$ with different irreducible $p_i$ with leading coefficient 1. Let $V_i=\ker p_i(T)^{e_i}$. Then:
+>
+> 1. $V=V_1\oplus\cdots\oplus V_k$, and $T$ maps each $V_i$ to itself.
+> 2. On $V_i$ the minimal polynomial of $T$ is $p_i^{e_i}$.
+> 3. The projection onto $V_i$ along the other rooms is a polynomial in $T$.
 
-$$r(T)\,p(T)\,v+s(T)\,q(T)\,v=v$$
+The sign $\oplus$ means a direct sum: each vector is a sum of shares from the rooms, in one way only. A projection is the operator that gives the share. For $k$ parts one cuts again and again with the first statement. Statement 2 has a short reason. If a recipe shorter than $p_i^{e_i}$ silenced the room $V_i$, then this recipe times the other parts would silence all rooms, and it would be shorter than $m_T$.
 
-Suppose $p(T)\,q(T)=0$. Then $q(T)$ makes the first piece quiet, because $q\cdot p$ stands there. And $p(T)$ makes the second one quiet. So each $v$ is a sum of a piece from $\ker q(T)$ and a piece from $\ker p(T)$. If a $v$ is in both, then both pieces are nought, and so $v=0$. The space splits into two rooms, and the recipes $s\,q$ and $r\,p$ are the **projections** onto them. They open one room and make the other one quiet.
+## Alice's notebook
 
-With more factors one does this again and again. This is the **primary decomposition**: for
+| Idea | Picture to remember | What it is for |
+| --- | --- | --- |
+| The rest of one factor | $(4,2)$ and $(-1,-1)$ | Get into a room without a plan |
+| $(x-2)-(x-3)=1$ | The push comes back | Split each push, in one way only |
+| Coprime parts | Three curtains | Cut a machine into rooms |
+| The same factor twice | Two curtains before one spot | Keep a power together |
+| Shares are recipes | Six beats and twelve beats | Find the shares from outside |
+| Power and width | $x^3$ with four dials | Not confuse time and size |
 
-$$m_T=p_1^{e_1}\cdots p_k^{e_k}$$
+## Think about it
 
-with different irreducible $p_i$, the space is the direct sum of the rooms $V_i=\ker p_i(T)^{e_i}$. Each room is kept by $T$, and in $V_i$ the shortest recipe is $p_i^{e_i}$. Each projection is a polynomial in $T$.
+1. The plate $\begin{pmatrix}1&1\\0&2\end{pmatrix}$ has the recipe $(x-1)(x-2)$. Split the push $(1,3)$ into its two shares.
+2. A machine has the shortest recipe $x^2-x$. Which recipes give the two shares of a push?
+3. On the clock with five hours, $x^2+1$ is $(x+2)(x+3)$, and $x^2+x+1$ has no root. How many curtains does Number Eight need there?
 
-A small example shows how little one needs for it. The plate $A$ has the rows $4\;-2$ and $1\;1$, and the recipe $t^2-5t+6=(t-2)(t-3)$. From $(t-2)-(t-3)=1$ one reads the projections
-
-$$\begin{aligned}3I-A&=\begin{bmatrix}-1&2\\-1&2\end{bmatrix}\\A-2I&=\begin{bmatrix}2&-2\\1&-1\end{bmatrix}\end{aligned}$$
-
-The first one sends everything to the line of $(1,1)$, where $A$ doubles. The second one sends everything to the line of $(2,1)$, where $A$ triples. Nobody has solved an equation for an eigenvector.
-
-## Puzzles
-
-1. Take the plate $A$ from the example and the start $(3,2)$. Which part lies in the room of the doubling, and which in the room of the tripling? What do the dials show after ten beats?
-2. The plate with the rows $1\;1$ and $0\;2$ has the recipe $(t-1)(t-2)$. Find the two projections, and the two rooms.
-3. A machine has the recipe $t^3-t$. It has three rooms. In one of them everything is gone after one beat. Which slips open this room alone, untouched?
-
-::: answers
-**1.** $3I-A$ gives $(1,1)$ and $A-2I$ gives $(2,1)$, and together that is $(3,2)$. After ten beats there is $2^{10}(1,1)+3^{10}(2,1)=(119122,60073)$. **2.** $2I-A$ has the rows $1\;-1$ and $0\;0$, and its room is the first axis. $A-I$ has the rows $0\;1$ and $0\;1$, and its room is the line of $(1,1)$. **3.** $t^3-t=t(t-1)(t+1)$. Slip 0 minus slip 2, thus $1-t^2$. At the parts $t-1$ and $t+1$ this is nought, and in the room of $t$ only the 1 is left of it.
+::: {.answers}
+**Answers.** 1. One beat makes $(4,6)$ of $(1,3)$. The factor $x-1$ leaves $(3,3)$, which lies in the room of $x-2$. Twice the push minus one beat is $(2,6)-(4,6)=(-2,0)$, and this lies in the room of $x-1$. The test: $(3,3)+(-2,0)=(1,3)$. 2. $x$ and $1-x$, because $x+(1-x)=1$. The first gives $Tv$, on which a beat changes nothing. The second gives $v-Tv$, and a beat sends it to 0. Such a machine is a projection. 3. Four. The room of dials 5 and 6 falls into two lines, one for each root. The recipe $x^2+x+1$ has degree 2 and no root, so it stays whole.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The drawing with the hands is prettier than the machine. In a real room for *t*² + *t* + 1 the three slips need not stand at equal distances, and they need not be equally long. That depends on the ruler. But that three in a row cancel is true with any ruler, and nothing else was used.
+**A world champion cuts into parts.** Emanuel Lasker became World Chess Champion in 1894 and kept the title until 1921. In some of these years he played very little, because he was busy with mathematics. In 1905 he published a paper in the *Mathematische Annalen* in which he cut certain sets of polynomials, the ideals, into primary ones. These do for ideals what the prime powers do for whole numbers. In 1921 Emmy Noether carried his result over to a much larger class of rings. The word "primary" in our theorem is the same word: each room belongs to the power of one irreducible factor.
 
-And one must know the factors. Alice had one of them on her sleeve. For whole numbers in the spoons there are good methods, but if the spoons are only known roughly, then two factors that lie close together cannot be told apart, and the rooms run into each other.
-
-## On the landing
-
-The dress hung over the stove. The sleeve was clean. Alice wore a jacket of Dunmirra's in which there would have been room for two.
-
-::: verse
-| Three people talk all at one time,
-| and you hear only din.
-| Add what they said at beat three, four and five,
-| and one voice alone will come in.
-
-| It isn't by listening harder,
-| it isn't by shutting a door.
-| You let all the others say Yes and then No,
-| till nobody hears them any more.
-:::
-
-"I'd like that for breakfast," said Oliver.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The world champion**
-
-The first primary pieces come from a man whom most people know for something else. Emanuel Lasker became world champion in chess in 1894 and stayed it for twenty-seven years. In between he was a mathematician too. He wrote his thesis in Erlangen in 1900, advised by Max Noether. In 1905 he showed that certain systems of polynomials can be taken apart into primary pieces, much as a number can be taken apart into powers of primes. He played little chess in those years. Sixteen years later Emmy Noether built a whole theory on it. In 1933 Lasker had to flee from Germany because he was Jewish.
-
-*Source: "Emanuel Lasker", MacTutor History of Mathematics Archive, University of St Andrews.*
-:::
-
-::: card
-**At work today · One voice out of many**
-
-At the start of the 1950s the pilots' voices came out of one loudspeaker in the control tower, all at the same time. The controllers had to pick out the right one. In 1953 Colin Cherry examined how people do this, and he called it the "cocktail party problem". He played two messages of the same speaker at once. That is "a babel", he wrote, "but nevertheless the messages may be separated". His listeners could do it, though with difficulty. Forty years later people still asked how a machine could do it. Our rooms are the friendly case: there one knows the recipe for each voice.
-
-*Source: Barry Arons, "A Review of The Cocktail Party Effect", MIT Media Lab.*
-:::
-
-::: links
-**Next tale:** 5.6, *Each Factor Only Once*, about the question that Alice asks at the end.
-
-**Look back:** 5.1, *Dividing a Recipe*, where the sleeve gets its writing, and 2.6, *A Row of Halls*, for the second line of the card.
-
-**A postcard from the station C6** (Signal Processing): *"Dear Alice, we too can take one voice out of a choir. On Sunday we took out the one that sang flat. It was the conductor. Edmund & Sons, Single Voice Branch."*
-
-**In the Math3 Handbook:** A2, section 5.5, lemma `lem:minp-coprime-kernels`, theorem `thm:minp-primary-decomposition`, examples `ex:minp-primary-2x2` and `ex:minp-primary-r4`, algorithm `alg:minp-primary-projections`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Emanuel Lasker", MacTutor History of Mathematics Archive.*
