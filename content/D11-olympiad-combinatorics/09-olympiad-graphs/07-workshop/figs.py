@@ -103,7 +103,7 @@ def back(t, num):
     away, without = steps[0]
     assert away == 'B'
     for x, net, name in ((0, without, 'out'), (350, GUESTS, 'back')):
-        at = {'A': (x + 80, 96), 'E': (x + 80, 216), 'B': (x + 190, 188), 'D': (x + 274, 96), 'C': (x + 274, 216)}
+        at = {'A': (x + 80, 96), 'E': (x + 80, 216), 'B': (x + 190, 188), 'D': (x + 254, 96), 'C': (x + 254, 216)}
         s.ring(x + 80, 156, 44, 104, ORANGE, 2)
         s.ring(x + 243, 156, 76, 104, BLUE, 2)
         for a in sorted(net):
