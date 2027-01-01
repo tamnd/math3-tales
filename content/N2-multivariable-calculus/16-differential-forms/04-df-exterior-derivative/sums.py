@@ -76,12 +76,15 @@ if __name__ == '__main__':
     # between the bent path and the straight one: 1/30
     assert F(13, 15) - F(5, 6) == F(1, 30) == F(1, 2) - F(1, 3) - (F(1, 3) - F(1, 5))
     n = 400
-    total = sum((1 - 2 * y) * (1 / n) * (x - x * x) / 50 for i in range(n) for x in [(i + .5) / n] for j in range(50) for y in [x * x + (j + .5) * (x - x * x) / 50])
+    middles = [(i + .5) / n for i in range(n)]
+    total = sum((1 - 2 * (x * x + (j + .5) * (x - x * x) / 50)) * (x - x * x) / 50 / n for x in middles for j in range(50))
     assert abs(total - 1 / 30) < 1e-5
     # the product rule with a minus: x dy and z dx
     a, b = {(1,): {X: 1}}, {(0,): {Z: 1}}
-    assert wedge(a, b) == {(0, 1): {(1, 0, 1): -1}} and d(wedge(a, b)) == {(0, 1, 2): {X: -1}} and wedge(d(a), b) == {} and wedge(a, d(b)) == {(0, 1, 2): {X: 1}}
+    assert wedge(a, b) == {(0, 1): {(1, 0, 1): -1}} and d(wedge(a, b)) == {(0, 1, 2): {X: -1}}
+    assert wedge(d(a), b) == {} and wedge(a, d(b)) == {(0, 1, 2): {X: 1}}
     # questions
     assert d({(2,): {(1, 1, 0): 1}, (0,): {Z: 1}}) == {(1, 2): {X: 1}, (0, 2): {Y: 1, ONE: -1}}
-    assert d({(0,): {(0, 1, 1): 1}, (1,): {(1, 0, 1): 1}, (2,): {(1, 1, 0): 1}}) == {} and d({(): {(1, 1, 1): 1}}) == {(0,): {(0, 1, 1): 1}, (1,): {(1, 0, 1): 1}, (2,): {(1, 1, 0): 1}}
+    assert d({(0,): {(0, 1, 1): 1}, (1,): {(1, 0, 1): 1}, (2,): {(1, 1, 0): 1}}) == {}
+    assert d({(): {(1, 1, 1): 1}}) == {(0,): {(0, 1, 1): 1}, (1,): {(1, 0, 1): 1}, (2,): {(1, 1, 0): 1}}
     print('ok')
