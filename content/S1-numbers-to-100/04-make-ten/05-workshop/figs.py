@@ -16,7 +16,7 @@ RINGS = dict(whole=8, left=6)                        # the right one is the ques
 PEARS = [(4, 0), (3, 1), (1, 3), (0, 4)]             # sun and shade; (2, 2) has blown away
 assert all(a + b == 4 for a, b in PEARS) and (2, 2) not in PEARS
 PEOPLE, FREE = (7, 9, 5), (1, 5, 3)                  # the ferries from left to right, and the boards below them
-assert sorted(TEN - n for n in PEOPLE) == sorted(FREE) and all(TEN - a != b for a, b in zip(PEOPLE, FREE))
+assert sorted(TEN - n for n in PEOPLE) == sorted(FREE) and all(TEN - a != b for a, b in zip(PEOPLE, FREE, strict=True))
 CARDS = (7, 2, 9, 5, 4, 1, 8, 3, 6)
 assert sorted(CARDS) == list(range(1, 10)) and [n for n in CARDS if TEN - n not in CARDS or 2 * n == TEN] == [5]
 DUCKS, IN_GRASS = 9, [(70, 262, .8, 1), (186, 214, .74, -1), (292, 276, .8, 1), (120, 352, .86, -1), (246, 372, .86, 1), (392, 352, .86, 1)]
@@ -178,7 +178,7 @@ def draw(lang, t, num):
 
     s = Sheet(700, 330)
     s.rect(0, 0, 700, 330, '#9dcbd8')
-    for i, (sit, free) in enumerate(zip(PEOPLE, FREE)):
+    for i, (sit, free) in enumerate(zip(PEOPLE, FREE, strict=True)):
         x = 14 + 230 * i
         ferry(s, x, 20, .64, taken=range(1, sit + 1))
         s.dot(x + 104, 148, INK, 7)

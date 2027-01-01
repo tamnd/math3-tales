@@ -91,7 +91,7 @@ def draw(lang, t, num):
         s.add(f'<ellipse cx="494" cy="258" rx="{70 + grow}" ry="{56 + grow}" fill="{colour}"/>')
         s.rect(456 - grow, 290, 76 + 2 * grow, 80, colour)
     s.path('M428 250 Q438 222 462 238 Q474 252 458 266 M556 246 Q530 232 518 254 Q480 250 478 272 Q510 292 548 276', fill='#f0cba8', stroke=INK, width=2.5)
-    for ((_, (x, y)), word) in zip(up, t['words']):
+    for ((_, (x, y)), word) in zip(up, t['words'], strict=True):
         s.text(x + (-22 if x < 450 else 22 if x > 550 else 0), y - 34, word, size=32, bold=True)
     s.save('03', lang, t['t3'])
 
