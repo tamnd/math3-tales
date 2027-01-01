@@ -160,6 +160,8 @@ if __name__ == '__main__':
             pairs[root] = pair
         else:
             raise AssertionError('no four numbers')
+    squares = [k * k for k in range(1, 31)]
+    assert not any(a * b in squares for a, b in combinations([1, 2, 3, 5, 6, 10, 15, 30], 2))  # eight are not enough
     # puzzle 9
     assert moment(WET) == (4, True)
     late = [WET[r][c] for r, c in MARKED]
@@ -168,6 +170,7 @@ if __name__ == '__main__':
     assert pi * LONG * WIDE > 4 and pi * LONG * WIDE / 4 > 1 and inside(POINT_P, .5) and inside(POINT_Q, .5)
     big = [(2 * POINT_P[0], 2 * POINT_P[1]), (-2 * POINT_Q[0], -2 * POINT_Q[1])]
     assert all(inside(p) for p in big) and hypot((big[0][0] + big[1][0]) / 2 - STEP[0], (big[0][1] + big[1][1]) / 2 - STEP[1]) < 1e-9 and inside(STEP)
+    assert [round(x, 2) for x in (*POINT_P, *POINT_Q)] == [.67, .38, -.33, -.62]
     print('area of the mat', pi * LONG * WIDE)
     # the game
     assert not convex(DOTS) and any(convex(list(f)) for f in combinations([*DOTS, FIFTH], 4))

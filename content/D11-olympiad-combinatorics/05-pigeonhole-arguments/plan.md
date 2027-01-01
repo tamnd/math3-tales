@@ -10,8 +10,8 @@ The question of the chapter: two coats share a hook as soon as there are more co
 | --- | --- | --- | --- |
 | 5.1 The boxes again | Three questions: which things, which boxes, and why more things than boxes | The boxes of a problem are given with the problem | Forty hooks and forty-one coats |
 | 5.1 | A good box: any two things in it are what one looks for. The digits 1 and 9 can share a box, because a sum is also allowed | One digit, one box: ten boxes for seven tickets | Oliver's row of ten hooks, three of them empty |
-| 5.1 | Six tickets are not enough: 0, 1, 2, 3, 4, 5. So seven is the exact number | A proof with boxes says at once that the number is the smallest | The best six tickets |
-| 5.1 | The things can be groups: 1023 groups of ten tickets, 936 possible sums | The things are always the objects on the table | Ten tickets of two digits |
+| 5.1 | Six tickets are not enough: 10, 11, 12, 13, 14, 15. So seven is the exact number | A proof with boxes says at once that the number is the smallest | The best six tickets |
+| 5.1 | The things can be groups: 1023 groups of ten tickets, 936 possible sums. These boxes prove ten. Nine are already enough, and the history note names the source | The things are always the objects on the table | Ten tickets of two digits |
 | 5.1 | The boxes say that two exist. They do not say which two | The proof finds the pair | Jorlisk looks away and never names the hook |
 | 5.2 Averages | If some numbers have a fixed sum, one of them is at least the mean | One must go through all ways to lay the numbers | Sixteen wet tickets on sixteen tiles |
 | 5.2 | The boxes are the steps of one walk from the 1 to the 16: at most six steps, 15 to climb | All 24 edges of the floor are equally useful | Oliver steps from ticket to ticket |
@@ -62,5 +62,7 @@ All answers stand after the puzzles, so a reader of the PDF also guesses first.
 - That nine nails are necessary and sufficient for five corners (5.6). The tale says so. The picture with eight nails is checked by `sums.py`, and the other half is taken on trust from the paper of 1935 that the history note names.
 - That 14 tags are enough for three crates (5.5). `sums.py` goes through all cases, and the tale says that it is a search and not a reason.
 - The theorem of 5.4 for every number (Erdos, Ginzburg, Ziv). The tale proves 2, 3 and 4 and says where the rest stands.
+- That nine tickets are always enough for two groups with the same sum (5.1). The text gives the source. `sums.py` tests the eight tickets that fail.
+- Whether fewer than 51 crumbs (puzzle 4) or fewer than 25 numbers (puzzle 8) are enough. The answers say that this is left open.
 
 The plan of the volume takes the exact number 4 in 5.2 on trust. It has a proof of a few lines, and puzzle 9 of the workshop gives it.

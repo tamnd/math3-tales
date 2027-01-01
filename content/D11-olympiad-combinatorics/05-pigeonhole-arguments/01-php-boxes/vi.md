@@ -54,7 +54,7 @@ Mười chữ số, mà giờ chỉ còn sáu móc. Phiếu nào cũng vẫn có
 | 5 | 75 − 45 = 30 | không xảy ra |
 | 0 | 80 − 30 = 50 | không xảy ra |
 
-Bảy phiếu treo lên sáu móc. Vậy có một móc treo ít nhất hai phiếu, và hai phiếu ấy là một cặp bà Jorlisk cần. Lý lẽ này không đụng đến tấm phiếu cụ thể nào, nên đúng với mọi bộ bảy phiếu lấy từ trong tô, và đúng với cả những phiếu chưa ai in ra.
+Bảy phiếu treo lên sáu móc. Vậy có một móc treo ít nhất hai phiếu, và hai phiếu ấy là một cặp bà Jorlisk cần. Lý lẽ này không đụng đến tấm phiếu cụ thể nào, nên đúng với mọi bộ bảy phiếu lấy từ trong bát, và đúng với cả những phiếu chưa ai in ra.
 
 ![Hình 4. Vẫn bảy phiếu ấy trên sáu móc của Alice. Có hai móc treo chung, mỗi móc cho một cặp: 73 + 207 = 280 và 134 + 156 = 290.](figs/04-vi.svg)
 
@@ -172,7 +172,7 @@ Cách đọc các ký hiệu: $n$ là số món, $k$ là số hộp. Dấu ngo�
 
 ## Ghi chú lịch sử
 
-**Mười số có hai chữ số.** Ván cuộc với mười tấm phiếu chính là bài đầu tiên của kỳ thi Olympic Toán quốc tế năm 1972. Đề bài yêu cầu chứng minh rằng từ mười số khác nhau có hai chữ số, luôn chọn được hai nhóm không có phần tử chung mà tổng các số trong hai nhóm bằng nhau. Đề nói đến mười con số, nói đến hai nhóm, nhưng không nhắc gì đến hộp. Ai muốn giải phải tự nhận ra rằng thứ cần đếm là các nhóm, như bà Jorlisk đã làm khi cất kim đi.
+**Mười số có hai chữ số.** Ván cuộc với mười tấm phiếu chính là bài đầu tiên của kỳ thi Olympic Toán quốc tế năm 1972. Đề bài yêu cầu chứng minh rằng từ mười số khác nhau có hai chữ số, luôn chọn được hai nhóm không có phần tử chung mà tổng các số trong hai nhóm bằng nhau. Đề nói đến mười số, nói đến hai nhóm, nhưng không nhắc gì đến hộp. Ai muốn giải phải tự nhận ra rằng thứ cần đếm là các nhóm, như bà Jorlisk đã làm khi cất kim đi.
 
 *Nguồn: [Fourteenth International Olympiad, 1972](https://www.imo-official.org/assets/documents/problems/1972/1972_eng.pdf), bài 1.*
 
