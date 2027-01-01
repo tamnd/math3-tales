@@ -93,7 +93,7 @@ def cut(t, num):
     s.text(350, 36, t['card'], size=15)
     s.cell(60, 130, 470, 50, '', BLUE, .25)
     s.text(292, 161, 'q · m', bold=True)
-    s.text(314, 165, 'T', at='start', size=11, bold=True)
+    s.text(312, 165, 'T', at='start', size=11, bold=True)
     s.cell(536, 130, 104, 50, 'r', ORANGE, .4, bold=True)
     s.text(295, 204, t['card'], size=15)
     s.text(588, 204, t['rest'], size=15)
