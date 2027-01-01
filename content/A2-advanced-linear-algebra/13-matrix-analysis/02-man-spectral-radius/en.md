@@ -31,11 +31,11 @@ Dunmirra had pushed only the second dial, by $1$. This is what the hall said:
 | 5 | 2.5 | 1/32 |
 | 6 | 1.5 | 1/64 |
 
-Oliver is quick at drawing conclusions. From $1$ to $8$ in one beat, he said, so $64$ at the next and $512$ after that, and the roof was old. At the second beat, which was as loud as the first, he left. He did not hear the third beat, nor the fourth. When the hall was silent again, they had to fetch him from the stairs, where he was guarding his hat.
+Oliver is quick at drawing conclusions. From $1$ to $8$ in one beat, he said, so $64$ at the next and $512$ after that, and the roof was old. At the second beat, which was as loud as the first, he left. He did not hear the third beat, nor the fourth. When the hall was silent again, they had to fetch him from the stairs, where he was guarding his hat. (Alice had given it back to him.)
 
 ## One crossing in each story
 
-Why does it become loud, and why does it end? Look at how the loudness reaches the first dial. At each beat both dials lose half of what they have. And at each beat the second dial throws eight times what it has over to the first.
+Why does it become loud, and why does it end? Read the rows of the plate. At each beat each dial keeps half of what it showed. In the same beat the first dial gets something extra: eight times what the second dial showed.
 
 So everything on the first dial has a story. It sat on the second dial for some beats and was halved at each. Then it crossed over and became eight times as large. Then it sat on the first dial and was halved again. In a story of $k$ beats there is one crossing and there are $k-1$ halvings. The crossing can be at the first beat, the second or any later one, so there are $k$ such stories. The first dial shows them all together:
 
@@ -49,11 +49,13 @@ For $k=3$ this is $3\cdot8\cdot\frac14=6$, as in the table. Two forces work in t
 
 ## The number that decides in the end
 
-The end is ruled by the $\frac12$, and one can find it without any stories. The push $(1,0)$ comes back as $(\frac12,0)$, so it is only halved. A push that comes back as a multiple of itself is an **eigenvector**, and the factor is its **eigenvalue**. After $k$ beats the factor is there $k$ times. An eigenvalue $\lambda$ whose size is less than $1$ makes its push die, and one whose size is more than $1$ makes it grow without end.
+In the end the $\frac12$ decides, and one can find it without any stories. The push $(1,0)$ comes back as $(\frac12,0)$, so it is only halved. A push that comes back as a multiple of itself is an **eigenvector**, and the factor is its **eigenvalue**. After $k$ beats the factor is there $k$ times. An eigenvalue $\lambda$ whose size is less than $1$ makes its push die, and one whose size is more than $1$ makes it grow without end.
 
-A plate can have several eigenvalues. The size of the largest is called the **spectral radius** of the plate and is written $\rho(A)$. The sign is the Greek letter rho. One must count the complex eigenvalues too, and the size of $a+bi$ is $\sqrt{a^2+b^2}$. Below the diagonal of our plate there is only $0$, so its eigenvalues are the numbers on the diagonal. Here $\rho(A)=\frac12$.
+A plate can have several eigenvalues. The size of the largest is called the **spectral radius** of the plate and is written $\rho(A)$. The sign is the Greek letter rho. Below the diagonal of our plate there is only $0$, so its eigenvalues are the numbers on the diagonal. Here $\rho(A)=\frac12$.
 
-So two numbers speak about one plate. The norm $8.5$ speaks about one beat, the spectral radius $\frac12$ about the long run. They cannot contradict each other, because an eigenvector is a push too. It becomes $\lvert\lambda\rvert$ times as large, and no push becomes more than $\lVert A\rVert$ times as large. Therefore
+One must count the complex eigenvalues too. The plate with the rows $0$, $-1$ and $1$, $0$ turns each push by a right angle, so no push comes back as a multiple of itself. Yet it keeps every push as long as it was, and its noise never dies. The plate has no real eigenvalue that could tell us this. It has the complex eigenvalues $i$ and $-i$, since two beats together multiply by $-1$. The size of a complex number $a+bi$ is $\sqrt{a^2+b^2}$, also called its modulus, and here it is $1$.
+
+So two numbers speak about one plate. The norm $8.5$ speaks about one beat, the spectral radius $\frac12$ about the long run. They fit together. An eigenvector with a real eigenvalue is a push that becomes $\lvert\lambda\rvert$ times as large, and no push becomes more than $\lVert A\rVert$ times as large. An eigenvector with a complex eigenvalue has complex entries and is no push on two dials. It needs one more step, which stands below the box at the end. Therefore
 
 $$\rho(A)\le\lVert A\rVert$$
 
@@ -61,13 +63,13 @@ for each ruler that measures pushes. But $\rho$ is not itself a norm. The plate 
 
 ## A change of money
 
-But why must the loudness really end? One eigenvector is halved, and that says nothing about all the other pushes. The professor found the reason in his purse. Count the first dial in crates of $64$. If it shows $8$, that is now one eighth of a crate. The second dial stays as it was.
+But why must the loudness really end? One eigenvector is halved, and that says nothing about all the other pushes. The professor found the reason in his purse. An amount of money stays the same, whether one counts it in coins or in rolls of coins. So count the first dial in rolls of $64$. If it shows $8$, that is now one eighth of a roll. The second dial stays as it was.
 
-With the new unit nothing in the hall has changed, only the way of writing. Half of a crate is still half of a crate. The $8$ in the corner becomes $\frac8{64}=\frac18$, and the plate reads $\frac12$, $\frac18$ and $0$, $\frac12$. Its row sums are $\frac58$ and $\frac12$. So, measured by the larger entry in the new money, every beat makes every push at most $\frac58$ times as large, already the first one. After $k$ beats at most $(\frac58)^k$ is left, and that goes to $0$.
+With the new unit nothing in the hall has changed, only the way of writing. The $8$ in the corner becomes $\frac8{64}=\frac18$, and the plate reads $\frac12$, $\frac18$ and $0$, $\frac12$. Its row sums are $\frac58$ and $\frac12$. So, measured by the larger entry in the new money, every beat makes every push at most $\frac58$ times as large, already the first one. After $k$ beats at most $(\frac58)^k$ is left, and that goes to $0$.
 
-And in the old money? An old number is at most $64$ times the new one, always the same $64$, and $64\cdot(\frac58)^k$ goes to $0$ as well. The noise of the first beats was a matter of the ruler, and the end was not.
+And in the old money? An old number is at most $64$ times the new one, always the same $64$, and $64\cdot(\frac58)^k$ goes to $0$ as well. So the noise of the first beats depends on the ruler, and the silence at the end does not.
 
-With still larger crates the corner becomes as small as one likes, and the norm of the plate comes as near to $\frac12$ as one likes. This works for every plate. Over the complex numbers each plate can be written with nothing but $0$ below the diagonal, if one chooses the coordinates well (tale 9.1 does it). Then the eigenvalues stand on the diagonal, and suitable units make the rest small. So there is always a ruler whose norm is as close to $\rho(A)$ as one wants. This gives the theorem of the hall:
+With still larger rolls the corner becomes as small as one likes, and the norm of the plate comes as near to $\frac12$ as one likes. This works for every plate. Over the complex numbers each plate can be written with nothing but $0$ below the diagonal, if one chooses the coordinates well (tale 9.1 does it). Then the eigenvalues stand on the diagonal, and suitable units make the rest small. So there is always a ruler whose norm is as close to $\rho(A)$ as one wants. This gives the theorem of the hall:
 
 $$A^k\to0\quad\text{exactly when}\quad\rho(A)<1$$
 
@@ -88,7 +90,7 @@ There is a way to hear $\rho$ out of the old ruler. The norm of $k$ beats togeth
 
 ![Figure 4. The factor per beat, for 1 to 40 beats. It comes down to the spectral radius one half and never goes below it.](figs/04-en.svg)
 
-The factor per beat sinks to $\frac12$. That it always goes to $\rho(A)$, whatever the plate and whatever the norm, is **Gelfand's formula**. The reason is again the change of ruler. Two rulers differ by a fixed factor $C$ at most, and the $k$-th root of a fixed factor goes to $1$. But look how slow it is. Whoever judges after seven beats has measured the ruler more than the plate.
+The factor per beat sinks to $\frac12$. That it always goes to $\rho(A)$, whatever the plate and whatever the norm, is **Gelfand's formula**. The reason is again the change of ruler. Two rulers differ by a fixed factor $C$ at most, and the $k$-th root of a fixed factor goes to $1$. It can take long: after ten beats the factor per beat is still $0.83$.
 
 Not each plate has a hump. If a plate is normal, which includes all symmetric plates, its eigenvectors stand at right angles (tale 9.3). Then for the usual length $\lVert A^k\rVert_2=\rho(A)^k$ from the first beat on, and nobody needs to leave.
 
@@ -98,11 +100,10 @@ What if $\rho(A)$ is exactly $1$? Then this number alone does not decide.
 
 | Plate with $\rho=1$ | What the hall hears |
 |---|---|
-| Rows $0$, $-1$ and $1$, $0$ | A quarter turn: the push comes back after 4 beats |
+| Rows $\frac12$, $0$ and $0$, $1$ | The first dial fades, the second stays as it is |
+| Rows $0$, $-1$ and $1$, $0$ | The quarter turn: the push comes back after 4 beats |
 | Rows $1$, $1$ and $0$, $1$ | A stair: the push $(0,1)$ becomes $(k,1)$ and grows without end |
-| Number Eight | From the third beat on, all repeats every 12 beats |
 
-Number Eight is the machine with eight dials at the bottom of the Dark Works, and one of its beats is a plate of 8 by 8. Two parts of it only forget and are empty after the third beat, and two parts turn, with periods of $4$ and $3$ beats, so everything together comes back every $12$ beats.
 
 ## A knock at every beat
 
@@ -118,7 +119,7 @@ $$I+A+A^2+A^3+\cdots=(I-A)^{-1}=\begin{pmatrix}2&32\\0&2\end{pmatrix}$$
 
 This is the **Neumann series**, and it holds for each plate with $\rho(A)<1$. For numbers it is an old friend: $1+\frac12+\frac14+\cdots$ is $1/(1-\frac12)=2$.
 
-Read from right to left it is a method. To solve $\mathbf x=A\mathbf x+\mathbf c$, begin with any $\mathbf x$ whatever and put it into the right side, again and again. The error is only pushed by $A$ and gets no knocks, because the true $\mathbf x$ gets the same ones. So it is an echo, and it dies. A poor start costs some beats, and it does not spoil the result. Large systems of equations are solved in this way every day.
+Read from right to left it is a method. To solve $\mathbf x=A\mathbf x+\mathbf c$, begin with any $\mathbf x$ whatever and put it into the right side, again and again. The error is only pushed by $A$ and gets no knocks, because the true $\mathbf x$ gets the same ones. So it is an echo, and it dies. A poor start only costs some beats. Large systems of equations are solved in this way every day.
 
 ## The road so far
 
@@ -154,6 +155,8 @@ Oliver sat down again, on the chair near the door. The hall was right about its 
 
 How to read the signs: $\varepsilon$ is a positive number as small as you like. $A^0$ is $I$. $\lim$ is the number to which the values come as near as one wants, if $k$ is large enough. A real matrix counts as a complex one here, so its complex eigenvalues count too.
 
+Why $\rho(A)\le\lVert A\rVert$ also holds for a complex eigenvalue $\lambda$ of a real plate: multiply its eigenvector by each complex number of size $1$ and keep only the real parts of the entries. This gives a closed loop of real pushes, and one beat turns each of them into $\lvert\lambda\rvert$ times another one of them. Take the largest push of the loop, of size $m$. Then $\lvert\lambda\rvert\,m$ is the size of an answer to a push of size at most $m$, so it is at most $\lVert A\rVert\,m$.
+
 Why the series gives the inverse: multiply $I+A+\cdots+A^{m-1}$ by $I-A$. Everything in the middle cancels, and $I-A^m$ is left. This goes to $I$, because $A^m\to0$. That the series has a limit at all follows from the ruler with a norm $q<1$: the terms are at most as large as $q^k$ up to a fixed factor.
 
 ## Alice's notebook
@@ -162,7 +165,7 @@ Why the series gives the inverse: multiply $I+A+\cdots+A^{m-1}$ by $I-A$. Everyt
 |---|---|---|
 | Norm of the plate | The loudest first beat | A promise for one beat |
 | Spectral radius | The factor that rules in the end | Tell if a noise dies |
-| Another unit | A purse with crates of 64 | See that every beat shrinks |
+| Another unit | A purse with rolls of 64 coins | See that every beat shrinks |
 | Gelfand's formula | The factor per beat sinks to rho | Hear rho out of any ruler |
 | The border $\rho=1$ | A turn, a stair | Know when one must look closer |
 | Neumann series | A knock at every beat | Solve equations by waiting |
@@ -171,7 +174,7 @@ Why the series gives the inverse: multiply $I+A+\cdots+A^{m-1}$ by $I-A$. Everyt
 
 1. Find $\rho$ for the plate with the rows $0.9$, $5$ and $0$, $0.2$. Does its echo die? What is its largest row sum?
 2. A plate has the rows $0$, $\frac12$ and $\frac12$, $0$. What does it do in two beats? Find the sum $I+A+A^2+\cdots$ or, if you prefer, the inverse of $I-A$.
-3. With crates of $800$ for the first dial, what does the plate of the tale read, and what is its largest row sum?
+3. With rolls of $800$ for the first dial, what does the plate of the tale read, and what is its largest row sum?
 
 ::: {.answers}
 **Answers.** 1. Below the diagonal is $0$, so the eigenvalues are $0.9$ and $0.2$, and $\rho=0.9$. The echo dies, though the largest row sum is $5.9$. 2. Two beats give a quarter of the push. The even powers add up to $1+\frac14+\frac1{16}+\cdots=\frac43$ on the diagonal, and the odd ones to half of that, $\frac23$, off it. So the inverse has the rows $\frac43$, $\frac23$ and $\frac23$, $\frac43$. 3. The corner is $\frac8{800}=0.01$, so the rows are $0.5$, $0.01$ and $0$, $0.5$, and the largest row sum is $0.51$.

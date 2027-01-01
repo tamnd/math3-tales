@@ -1,4 +1,6 @@
 """The six pictures of A2 13.2, drawn from the plate 1/2 8 over 0 1/2 in sums.py."""
+import re
+
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import echo, root, totals
@@ -20,7 +22,7 @@ TEXT = {
     'vi': dict(
         plate='tấm biển', wall='tường cuối phòng', answer='câu trả lời', again='quay về thành cú đẩy tiếp theo', door='cửa',
         beat='nhịp', cross='nhảy sang', half='chia đôi', gives='được', all='cộng lại', first='mặt số thứ nhất', beats='số nhịp',
-        per='số nhân cho mỗi nhịp', rho='bán kính phổ', knocks='số lần đã gõ', goal='số cuối cùng', names=['1', '2', '3'],
+        per='hệ số của mỗi nhịp', rho='bán kính phổ', knocks='số lần đã gõ', goal='số cuối cùng', names=['1', '2', '3'],
         road=[('Một nhịp', 'chuẩn đưa ra lời hứa'), ('Nhiều nhịp', 'lũy thừa của tấm biển'), ('Bán kính phổ', '|λ| lớn nhất'),
               ('Đổi đơn vị', 'nhịp nào cũng nhỏ đi'), ('Căn của chuẩn', 'hạ dần về ρ'), ('Cộng mọi tiếng vọng', 'nghịch đảo của I − A')],
         titles=['Tấm biển đồng bên trái, bức tường bên phải. Một mũi tên đi từ tấm biển tới tường, một mũi tên quay về',
@@ -30,6 +32,21 @@ TEXT = {
                 'Các điểm leo từ 0 lên 30 sau bảy lần gõ và tới gần đường gạch ở 32',
                 'Sáu bước: một nhịp, nhiều nhịp, bán kính phổ, đổi đơn vị, căn của chuẩn, cộng mọi tiếng vọng']),
 }
+
+
+def asleep(who, *at):
+    """A person with shut eyes: two small arcs in the place of the two dots."""
+    return re.sub(r'<circle cx="(4|11)" cy="([-\d.]+)" r="1.7" fill="[^"]+"/>', r'<path d="M\1 \2 m-3 0 q3 3 6 0" fill="none" stroke="#222" stroke-width="1.6"/>', kit.person(who, *at))
+
+
+def seated(who, x, y, size):
+    """A person on a chair, looking to the left: the two legs of the kit are replaced by legs that are bent at the knee."""
+    g = re.sub(r'(<path d="M-?[67] [^>]*stroke-width="7"[^>]*/>){2}', '', kit.person(who, 0, 0, 1, -1))
+    hip = {'oliver': -40, 'alice': -35}[who]
+    legs = {'oliver': '#4a4a55', 'alice': '#7a4a2b'}[who]
+    chair = f'<path d="M20 {hip + 9} L20 {hip - 42} M20 {hip + 9} L-16 {hip + 9} M20 {hip + 9} L20 0 M-12 {hip + 9} L-12 0" fill="none" stroke="#8a6a42" stroke-width="5" stroke-linecap="round"/>'
+    bent = f'<path d="M2 {hip} L-25 {hip + 1} L-25 -3 L-32 -3" fill="none" stroke="{legs}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+    return f'<g transform="translate({x} {y}) scale({size})">{chair}{g}{bent}</g>'
 
 
 def hall(t, num):
@@ -47,7 +64,7 @@ def hall(t, num):
     s.arrow(272, 161, 246, 151, BLUE, 4, head=15)
     s.text(436, 96, t['answer'], size=16)
     s.text(436, 158, t['again'], size=16)
-    s.add(kit.person(COAT, 330, 294, .74), kit.person('alice', 420, 294, .68), kit.person('oliver', 520, 294, .68))
+    s.add(asleep(COAT, 290, 294, .74), kit.person('abel', 375, 294, .72), seated('alice', 480, 294, .74), seated('oliver', 575, 294, .74))
     return s
 
 

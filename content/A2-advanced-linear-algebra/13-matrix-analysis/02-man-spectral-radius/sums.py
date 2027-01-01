@@ -2,8 +2,9 @@
 
 All claims are carried by fractions. A root of a norm is rounded for print only, and it is checked by a power.
 """
+from cmath import rect
 from fractions import Fraction as F
-from math import exp, log
+from math import exp, log, pi, sqrt
 
 H = F(1, 2)
 A = ((H, F(8)), (F(0), H))
@@ -79,12 +80,16 @@ if __name__ == '__main__':
     assert times(Z, Z) == ((0, 0), (0, 0)) and row_sum(Z) == 8
     # the border
     T, S = ((0, -1), (1, 0)), ((1, 1), (0, 1))
-    assert power(T, 4) == I2 and power(T, 2) != I2 and all(power(S, k)[0][1] == k for k in range(30))
-    eight = [[0] * 8 for _ in range(8)]
-    for i, j, a in ((0, 1, 1), (1, 2, 1), (4, 5, -1), (5, 4, 1), (6, 7, -1), (7, 6, 1), (7, 7, -1)):
-        eight[i][j] = a
-    eight = tuple(map(tuple, eight))
-    assert power(eight, 3) == power(eight, 15) and all(power(eight, 3) != power(eight, k) for k in range(4, 15)) and power(eight, 2) != power(eight, 14)
+    assert power(T, 4) == I2 and power(T, 2) == ((-1, 0), (0, -1)) and all(power(S, k)[0][1] == k for k in range(30))
+    assert all(power(((H, 0), (0, 1)), k) == ((H**k, 0), (0, 1)) for k in range(30))
+    # the loop of real pushes of a complex eigenvector: one beat gives |lambda| times another push of the loop
+    K = ((3, -5), (1, -1))  # the eigenvalues are 1 + i and 1 - i
+    lam, v = 1 + 1j, (2 + 1j, 1)
+    assert all(abs(sum(a * x for a, x in zip(row, v, strict=True)) - lam * y) < 1e-12 for row, y in zip(K, v, strict=True))
+    for n in range(24):
+        z, turn = rect(1, n * pi / 12), rect(1, (n + 3) * pi / 12)
+        got = push(K, tuple((z * x).real for x in v))
+        assert all(abs(g - sqrt(2) * (turn * x).real) < 1e-12 for g, x in zip(got, v, strict=True))
     # a symmetric plate has no hump: 1/2 1/4 over 1/4 1/2 has the eigenvalues 3/4 and 1/4
     M = ((H, F(1, 4)), (F(1, 4), H))
     assert push(M, (1, 1)) == (F(3, 4), F(3, 4)) and push(M, (1, -1)) == (F(1, 4), F(-1, 4))
