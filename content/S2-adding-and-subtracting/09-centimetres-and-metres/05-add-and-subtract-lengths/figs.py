@@ -18,9 +18,9 @@ RIBBONS = (100, 35)
 SCENE = 1.6                                              # one centimetre in the pictures with people
 
 TEXT = {
-    'en': dict(metres='2 m', centi='200 cm', door='DOOR', start='A plank lies on two trestles. It says 2 m on it, and a pencil line goes across it. William holds the saw', tip='The cat has jumped on the end of the plank, and the plank tips over', other='The plank lies on the floor with its other side up. It says 200 cm there',
+    'en': dict(metres='2 m', centi='200 cm', door='DOOR', start='A plank lies on two trestles. On it stand 85 cm, a pencil line and 2 m. William holds the saw', tip='The cat has jumped on the end of the plank, and the plank tips over', other='The plank lies on the floor with its other side up. It says 200 cm there',
                hops='The plank lies along the white line from 0 to 200. One hop goes from 85 to 100, and one from 100 to 200', fence='The lowest board of the fence is too short. Oliver holds his spread hand in the hole beside it', cat='The cat sits in the hole of the fence, and the word DOOR stands above him', home='A red ribbon of 1 m and a blue ribbon of 35 cm lie end to end'),
-    'vi': dict(metres='2 m', centi='200 cm', door='CỬA', start='Tấm ván gác trên hai giá gỗ, trên ván ghi 2 m và có một vạch bút chì. Bác William cầm cưa', tip='Con mèo nhảy lên đầu tấm ván, tấm ván bênh lên', other='Tấm ván nằm trên sàn, lật mặt kia lên. Mặt này ghi 200 cm',
+    'vi': dict(metres='2 m', centi='200 cm', door='CỬA', start='Tấm ván gác trên hai giá gỗ, trên ván có ghi 85 cm, một vạch bút chì và 2 m. Bác William cầm cưa', tip='Con mèo nhảy lên đầu tấm ván, tấm ván bênh lên', other='Tấm ván nằm trên sàn, lật mặt kia lên. Mặt này ghi 200 cm',
                hops='Tấm ván nằm dọc vạch sơn trắng từ 0 đến 200. Một bước nhảy từ 85 đến 100, một bước nhảy từ 100 đến 200', fence='Tấm ván dưới cùng của hàng rào bị ngắn. Oliver xòe bàn tay đặt vào chỗ hở bên cạnh', cat='Con mèo ngồi trong chỗ hở của hàng rào, phía trên có chữ CỬA', home='Dải ruy băng đỏ 1 m và dải ruy băng xanh 35 cm nằm nối nhau'),
 }
 
@@ -28,11 +28,11 @@ TEXT = {
 def plank(x, y, words, turn=0, line=True, unit=SCENE, h=42):
     """The plank with (x, y) as its upper left corner, turned around the middle of its length."""
     w = PLANK * unit
-    g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn} {w * .65:.1f} {h})"><rect width="{w}" height="{h}" rx="2" fill="{BOARD}" stroke="{BOARD_EDGE}" stroke-width="2.6"/><path d="M14 {h * .25:.0f} h40 M{w - 70:.0f} {h * .78:.0f} h46 M{w * .5:.0f} {h * .2:.0f} h34" stroke="#c69a5a" stroke-width="2" stroke-linecap="round"/>'
+    g = f'<g transform="translate({x:.1f} {y:.1f}) rotate({turn} {w * .65:.1f} {h})"><rect width="{w}" height="{h}" rx="2" fill="{BOARD}" stroke="{BOARD_EDGE}" stroke-width="2.6"/><path d="M14 {h * .25:.0f} h40 M{w - 70:.0f} {h * .78:.0f} h46 M{w * .5:.0f} {h * .2:.0f} h26" stroke="#c69a5a" stroke-width="2" stroke-linecap="round"/>'
     if line:
         a = SHELF * unit
-        g += f'<path d="M{a} 1 V{h - 1}" stroke="{INK}" stroke-width="3" stroke-dasharray="6 4"/>'
-    return g + f'<text x="{w * .7:.0f}" y="{h * .5 + 10:.0f}" font-size="28" font-weight="700" text-anchor="middle" fill="{INK}">{words}</text></g>'
+        g += f'<path d="M{a} 1 V{h - 1}" stroke="{INK}" stroke-width="3" stroke-dasharray="6 4"/><text x="{a / 2:.0f}" y="{h * .5 + 8:.0f}" font-size="21" text-anchor="middle" fill="{INK}">{SHELF} cm</text>'
+    return g + f'<text x="{w * .7:.0f}" y="{h * .5 + 11:.0f}" font-size="32" font-weight="700" text-anchor="middle" fill="{INK}">{words}</text></g>'
 
 
 def fence(s, ground, unit, left, rows=4, h=20):
@@ -48,6 +48,20 @@ def fence(s, ground, unit, left, rows=4, h=20):
     return lambda n: left + n * unit, high
 
 
+STROKES = {                                              # letters 44 high, as a thick pencil writes them, and how wide each one is
+    'C': ('M33 9 Q27 0 17 0 Q0 0 0 22 Q0 44 17 44 Q27 44 33 35', 34), 'A': ('M0 44 L17 0 L34 44 M6 29 H28', 34), 'D': ('M0 0 V44 H10 Q32 44 32 22 Q32 0 10 0 Z', 32),
+    'Ử': ('M0 0 V28 Q0 44 15 44 Q30 44 30 28 V0 M30 5 Q41 5 40 -8 M8 -22 Q11 -30 18 -27 Q25 -23 16 -16 V-11', 38),
+    'O': ('M18 0 Q0 0 0 22 Q0 44 18 44 Q36 44 36 22 Q36 0 18 0 Z', 36), 'R': ('M0 44 V0 H14 Q29 0 29 12 Q29 24 14 24 H0 M14 24 L31 44', 30)}
+
+
+def written(s, x, y, word):
+    """The word that William writes on the fence, letter by letter, so that its marks stay where they belong."""
+    for letter in word:
+        d, w = STROKES[letter]
+        s.add(f'<path transform="translate({x:.1f} {y:.1f})" d="{d}" fill="none" stroke="{INK}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>')
+        x += w + 18
+
+
 def draw(lang, t, num):
     s = Sheet(700, 380)                                                          # 1: the plank and the saw
     site(s, 250, window=(208, 26, 120, 76))
@@ -56,9 +70,9 @@ def draw(lang, t, num):
         trestle(s, x + PLANK * SCENE * a, y + 42, floor - y - 42)
     s.add(kit.person('oliver', 360, 318, 1.6, -1, 10), kit.person('alice', 470, 318, 1.6, -1, -10))
     s.add(plank(x, y, t['metres']))
-    s.add(guest('william', 120, 356, 1.6, 1, 10))
-    hx, hy = hand_of('william', 120, 356, 1.6, 1, 10)
-    s.add(f'<g transform="translate({hx:.1f} {hy:.1f}) scale(-1 1)">{saw(0, 0, .8, 12)}</g>')
+    s.add(guest('william', 112, 356, 1.6, 1, -24))
+    hx, hy = hand_of('william', 112, 356, 1.6, 1, -24)
+    s.add(f'<g transform="translate({hx:.1f} {hy:.1f}) scale(-1 1)">{saw(0, 0, .8, -84)}</g>')
     s.add(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{5.4 * 1.6:.1f}" fill="{kit.SKIN}"/>')
     s.save('01', lang, t['start'])
 
@@ -69,7 +83,7 @@ def draw(lang, t, num):
     turn = 24
     s.add(plank(x, y, t['metres'], turn))
     s.add(f'<g transform="translate({x + PLANK * SCENE * .65:.1f} {y + 42}) rotate({turn}) translate({PLANK * SCENE * .35 - 74:.1f} -43)">{long_cat(0, 0, 40 * SCENE, 1)}</g>')
-    s.add(guest('william', 110, 356, 1.6, 1, 70), kit.person('oliver', 640, 300, 1.6, -1, 60))
+    s.add(guest('william', 110, 356, 1.6, 1, 70), kit.person('oliver', 584, 304, 1.6, -1, 60), kit.person('alice', 652, 304, 1.6, -1, 60))
     s.save('02', lang, t['tip'])
 
     s = Sheet(700, 360)                                                          # 3: the other side
@@ -97,7 +111,7 @@ def draw(lang, t, num):
         s.add(willow(560, 180, 1.1))
         ground = 372
         s.rect(0, ground - 8, 700, 60, '#9fbd7c')
-        at, high = fence(s, ground, unit, left, rows=3 if n == '05' else 2)
+        at, high = fence(s, ground, unit, left, rows=3)
         if n == '05':
             board(s, at(0), ground - high - 2, REST * unit, high)
             s.add(span(at(REST), ground - 30, SPAN['oliver'] * unit, 'oliver', below=False))
@@ -105,7 +119,7 @@ def draw(lang, t, num):
             s.rect(at(REST), ground - high - 2, SPAN['oliver'] * unit, high + 2, '#7f9e5f')
             board(s, at(0), ground - high - 2, REST * unit, high)
             s.add(kit.cat((at(REST) + at(GAP)) / 2, ground + 2, 1.7))
-            s.text(at(REST) - 110, ground - high - 7 - high / 2 + 20, t['door'], size=56, bold=True)
+            written(s, at(REST) - 250, ground - 1.5 * high - 40, t['door'])
         s.save(n, lang, t['fence' if n == '05' else 'cat'])
 
     s = Sheet(700, 200)                                                          # 7: two ribbons at home

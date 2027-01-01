@@ -11,7 +11,7 @@ Bác William đã cầm cưa lên. Rồi bác lại hạ cưa xuống.
 
 ![Bác William ghi gì trên tấm ván?](figs/01-vi.svg)
 
-Oliver nhìn các con số. Chỗ này có số 2, chỗ kia có số 85.
+Oliver nhìn các con số. Cả tấm ván là 2, cái kệ là 85.
 
 "Không được đâu ạ," cậu nói. "Có mỗi hai thì bớt đi 85 làm sao được."
 
@@ -35,13 +35,13 @@ Có ai mang tấm nào khác vào đâu. Vẫn tấm ván lúc nãy, chỉ là m
 
 "Một mặt để lúc mua, một mặt để lúc cưa," bác William nói. Ván của bác tấm nào cũng có hai tên.
 
-Oliver nhìn số 200, rồi nhìn số 85. Cả hai đều là xăng-ti-mét.
+Oliver nhìn số 200, rồi nhìn số 85. Cả hai đều là xăng-ti-mét. Xăng-ti-mét là một đơn vị đo. Mét là một đơn vị đo khác.
 
 *Cùng một đơn vị rồi mới tính.*
 
-Ba bác cháu khiêng tấm ván ra chỗ vạch sơn trắng trên bức tường thấp. Phần màu xám để làm kệ, đến 85 là hết. Từ đó Oliver nhảy đến đầu ván bên kia.
+Ba bác cháu khiêng tấm ván ra chỗ vạch sơn trắng trên bức tường thấp. Cái kệ sẽ hết ở số 85. Từ đó Oliver nhảy đến đầu ván bên kia.
 
-![Bước nhảy thứ nhất dài bao nhiêu? Bước nhảy thứ hai dài bao nhiêu?](figs/04-vi.svg)
+![Phần màu xám để làm kệ. Bước nhảy thứ nhất dài bao nhiêu? Bước nhảy thứ hai dài bao nhiêu?](figs/04-vi.svg)
 
 Từ 85 đến 100 là mười lăm, từ 100 đến 200 là một trăm nữa. Vậy là còn một trăm mười lăm xăng-ti-mét.
 
@@ -49,7 +49,7 @@ Bác William cưa, Alice đo. Đúng một trăm mười lăm!
 
 Rồi họ khiêng phần còn lại ra vườn. Hàng rào thiếu mất tấm ván dưới cùng. "Chỗ hở này dài một mét ba mươi," bác William nói.
 
-Một với ba mươi? Oliver đã há miệng định nói. Rồi cậu ngậm miệng lại, nghĩ một lát.
+Ba mươi mốt à? Oliver đã há miệng định nói. Rồi cậu ngậm miệng lại, nghĩ một lát.
 
 *Cùng một đơn vị rồi mới tính.*
 
@@ -59,7 +59,7 @@ Một mét và ba mươi xăng-ti-mét là 130 xăng-ti-mét. Tấm ván thì d�
 
 Oliver xòe tay hết cỡ, đặt vào chỗ còn hở. Vừa khít. "Ngắn mất một gang," cậu nói. "Một gang tay *cháu* ạ."
 
-Mười lăm xăng-ti-mét! *Muốn cộng hay trừ hai độ dài, em đổi cả hai về cùng một đơn vị đã.*
+130 bớt 115 còn 15, mà gang tay cậu đúng mười lăm xăng-ti-mét! *Muốn cộng hay trừ hai độ dài, em đổi cả hai về cùng một đơn vị đã.*
 
 ::: {.verse}
 **Hai tên**
@@ -67,7 +67,7 @@ Mười lăm xăng-ti-mét! *Muốn cộng hay trừ hai độ dài, em đổi c
 | Ở nhà gọi em Cún,
 | Đến lớp gọi tên dài.
 | Vẫn là em thôi nhé,
-| Em một, chẳng phải hai.
+| Một em, chẳng phải hai.
 |
 | Tấm ván kia cũng vậy:
 | Hai mét, gọi cho nhanh.
@@ -89,9 +89,9 @@ Em đặt hai dải ruy băng nối nhau. Cả hai dài bao nhiêu?
 
 ![Dải đỏ hết ở đâu thì dải xanh bắt đầu ở đó.](figs/07-vi.svg)
 
-1. Người lớn cắt hai dải ruy băng hoặc hai sợi dây: một dải dài 1 m, một dải dài 35 cm.
+1. Người lớn cắt hai dải ruy băng hoặc hai sợi dây: dải đỏ dài 1 m, dải xanh dài 35 cm. Màu khác cũng được.
 2. Em đặt hai dải nối nhau trên sàn, không để hở.
-3. Em nói trước xem cả hai dài bao nhiêu xăng-ti-mét. Rồi đo từ đầu này đến đầu kia. Em nói đúng không?
+3. Em nói trước xem cả hai dài bao nhiêu xăng-ti-mét. Rồi lấy thước dây đo từ đầu này đến đầu kia. Em nói đúng không?
 4. Bây giờ em đặt hai dải cạnh nhau, cùng bắt đầu từ một chỗ. Dải đỏ dài hơn bao nhiêu?
 
 Chơi xong, người lớn cất ruy băng đi.
@@ -105,7 +105,7 @@ Với tấm ván, ta viết **200 cm − 85 cm = 115 cm**. Sau mỗi số ph�
 ## Thử nghĩ xem
 
 1. Hai tấm ván đặt nối nhau. Một tấm dài 30 cm, một tấm dài 40 cm. Cả hai dài bao nhiêu?
-2. Một sợi dây dài 2 m nối với một sợi dài 50 cm, coi như chỗ thắt nút không làm dây ngắn đi. Oliver bảo: "52 xăng-ti-mét." Chưa cần tính, làm sao em biết là sai?
+2. Oliver nối sợi dây 2 m với sợi dây 50 cm. Chỗ thắt nút thì ta bỏ qua nhé. Oliver bảo: "52 xăng-ti-mét." Chưa cần tính, làm sao em biết là sai?
 3. "Một với một là hai," Euclid nói, rồi đặt một mét nối với một xăng-ti-mét. Hai gì cơ?
 
 ::: {.answers}
@@ -114,11 +114,11 @@ Với tấm ván, ta viết **200 cm − 85 cm = 115 cm**. Sau mỗi số ph�
 
 ## Dành cho người lớn
 
-**Ý chính.** Độ dài cũng cộng trừ được như các số, miễn là cùng đơn vị. Vì thế câu hỏi đầu tiên không phải là "cộng hay trừ?", mà là "đang tính bằng gì?". Có 1 m = 100 cm rồi, bé làm được với các số trong phạm vi 1000 đã học. Lần nào nói kết quả cũng nói cả đơn vị.
+**Ý chính.** Độ dài cũng cộng trừ được như các số, miễn là cùng đơn vị. Vì thế hãy hỏi trước: "Đang tính bằng gì?" Rồi mới đến cộng hay trừ. Bé đã biết cộng trừ trong phạm vi 1000, nên chỉ cần nhớ 1 m = 100 cm là làm được. Lần nào nói kết quả cũng nói cả đơn vị.
 
 **Khi bé nhầm.** Có thể bé cộng 2 m với 50 cm thành 52, hoặc bảo 2 m không bớt được 85 cm. Đừng đọc quy tắc ngay. Hãy dang tay, hoặc chỉ vào cánh cửa, cho bé thấy hai mét dài thế nào, rồi hỏi: "85 xăng-ti-mét có nằm vừa trong này không?" Nhìn là thấy ngay con số kia không thể đúng.
 
-**Ngày mai.** Đặt một chiếc giày nối với một cái thìa, đoán xem cả hai dài bao nhiêu, rồi đo. Nhà mình có đôi giày nào mà hai chiếc nối nhau dài hơn một mét không?
+**Ngày mai.** Đặt một chiếc giày nối với một cái thìa, đoán xem cả hai dài bao nhiêu, rồi đo. Phải xếp bao nhiêu chiếc giày của cả nhà nối nhau thì mới dài hơn một mét?
 
 ## Ghi chú lịch sử
 
