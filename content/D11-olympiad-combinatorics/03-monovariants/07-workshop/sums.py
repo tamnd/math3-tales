@@ -126,13 +126,13 @@ def inside(left):
     return sum((a in left) == (b in left) for a, b in PAIRS)
 
 
-WAYS = [inside({n for n, c in zip('ABCDEFG', bits) if c}) for bits in product((0, 1), repeat=7)]
+WAYS = [inside({n for n, c in zip('ABCDEFG', bits, strict=False) if c}) for bits in product((0, 1), repeat=7)]
 
 
 if __name__ == '__main__':
     assert [inside(h) for h in HOPS] == [8, 7, 6, 4, 3, 2] and len(WAYS) == 128 and min(WAYS) == 2
     for way in (WAY1, WAY2):
-        assert all(b in swaps(a) for a, b in zip(way, way[1:]))
+        assert all(b in swaps(a) for a, b in zip(way, way[1:], strict=False))
         print([len(wrong(r)) for r in way])
     assert wrong(CARDS) == [(4, 1), (4, 2), (4, 3), (5, 2), (5, 3)]
     for row in permutations(range(1, 6)):
@@ -140,9 +140,9 @@ if __name__ == '__main__':
         # the differences of neighbouring cards follow the rule of the ring
         for i in range(4):
             if row[i] > row[i + 1]:
-                d = [b - a for a, b in zip(row, row[1:])]
+                d = [b - a for a, b in zip(row, row[1:], strict=False)]
                 new = row[:i] + (row[i + 1], row[i]) + row[i + 2:]
-                e = [b - a for a, b in zip(new, new[1:])]
+                e = [b - a for a, b in zip(new, new[1:], strict=False)]
                 want = d[:]
                 want[i] = -d[i]
                 if i:

@@ -110,7 +110,7 @@ def chart(t, num):
     for data, colour, word in ((INSIDE, BLUE, t['f']), (RESTLESS, ORANGE, t['r'])):
         pts = [p(i, v) for i, v in enumerate(data)]
         s.curve(pts, colour, 3)
-        for (x, y), v in zip(pts, data, strict=True):
+        for x, y in pts:
             s.dot(x, y, colour, 5)
         x, y = p(1.15, 7.3) if data is INSIDE else p(.25, 2.3)
         s.text(x, y, word, at='start', bold=True)

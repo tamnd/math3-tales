@@ -86,7 +86,7 @@ def floors(t, num):
         y = 36 + (6 - c) * 88
         s.rect(34, y - 19, 660, 38, PALE, None, r=8, opacity=.8)
         s.text(18, y + 6, c, bold=True, size=18)
-        for w, d in zip(words, far):
+        for w, d in zip(words, far, strict=False):
             # the right half is the left half with gold and silver exchanged
             at[w], at[w.translate(str.maketrans('GS', 'SG'))] = (364 - d, y), (364 + d, y)
     assert sorted(at) == sorted(ROWS)
@@ -123,7 +123,7 @@ def places(t, num):
 def circle(t, num):
     s = Sheet(700, 300)
     spots = [(70, 66), (450, 66), (450, 238), (70, 238)]
-    for (x, y), w in zip(spots, RUN6):
+    for (x, y), w in zip(spots, RUN6, strict=False):
         assert count(w) == 4
         line_of(s, t, x, y, w, 15, 35, 6, 3)
     s.arrow(288, 66, 418, 66, INK, 2.8)
