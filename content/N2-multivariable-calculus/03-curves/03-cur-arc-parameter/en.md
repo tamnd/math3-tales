@@ -42,7 +42,7 @@ Whoever walks so that $s$ itself is the clock walks one metre in each unit of ti
 
 ![Figure 2. Metres walked against minutes. For Perhaps the line has two level steps, for the post it is steep and straight. The height of 600 is the same.](figs/02-en.svg)
 
-How does one get from hours to metres? One adds up. The metres walked until the time $t$ are the integral of the speed from the start to $t$, by 3.2. Call this number $s(t)$. By the fundamental theorem of N1 Chapter 9 the function $s(t)$ grows exactly as fast as the speed says: $s'(t)$ is the speed at the time $t$. In the picture the speed is the slope, and a rest is a level step.
+How does one get from hours to metres? One adds up. The metres walked until the time $t$ are the integral of the speed from the start to $t$, by 3.2. Call this number $s(t)$. By the fundamental theorem of N1 Chapter 11 the function $s(t)$ grows exactly as fast as the speed says: $s'(t)$ is the speed at the time $t$. In the picture the speed is the slope, and a rest is a level step.
 
 ::: {.verse}
 **How Far?**
@@ -88,7 +88,7 @@ The old arrow gets multiplied by a number, and the number is the rate of the clo
 
 ![Figure 4. Three clocks at one place of a path. The arrows have different lengths, one even points back, but all lie on the same tangent line.](figs/04-en.svg)
 
-And the length of the path? Twice the speed for half the time gives the same. In general this is the substitution rule for integrals of N1 Chapter 9. Only one thing is asked of the clock: its rate may never be $0$. At a rate $0$ the arrow disappears, the walker rests, and we know from 3.1 what may happen at a rest.
+And the length of the path? Twice the speed for half the time gives the same. In general this is the substitution rule for integrals of N1 Chapter 11. Only one thing is asked of the clock: its rate may never be $0$. At a rate $0$ the arrow disappears, the walker rests, and we know from 3.1 what may happen at a rest.
 
 So each regular curve can be marked in metres. Its speed is never $0$, so $s(t)$ grows all the time, and for each metre there is exactly one time. How many ways are there to put the marks? The boy of the post counted from the spring, of course, because he lived there. His marks and ours differ only in two things: where $0$ is, and which way is forward. A third way does not exist. If both have speed $1$, the rate from one clock to the other has the size $1$ everywhere, and because it has no jump it is always $1$ or always $-1$.
 

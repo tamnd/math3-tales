@@ -67,7 +67,7 @@ Cho thời gian $t$ là góc mà bánh xe đã quay, như vậy cả vòng là $
 
 Cái đinh trên bánh xe đang lăn đứng yên đúng lúc chạm đất, và ở trên đỉnh thì đi nhanh gấp đôi chiếc xe. Độ dài của vận tốc là $\sqrt{(1-\cos t)^2+\sin^2t}=\sqrt{2-2\cos t}$, và cũng chính là $2\sin\frac t2$, theo công thức góc nhân đôi ở N1.
 
-Tốc độ thì liên quan gì đến độ dài? Trong một khoảng thời gian ngắn $\Delta t$, cái đinh đi được khoảng tốc độ nhân với $\Delta t$. Đó là diện tích của một tấm ván mỏng, cao bằng tốc độ và rộng bằng $\Delta t$. Xếp mọi tấm ván cạnh nhau thì được diện tích dưới đường cong tốc độ, tức là một tích phân, như ở N1 Chương 9. Ở đây tính được chính xác:
+Tốc độ thì liên quan gì đến độ dài? Trong một khoảng thời gian ngắn $\Delta t$, cái đinh đi được khoảng tốc độ nhân với $\Delta t$. Đó là diện tích của một tấm ván mỏng, cao bằng tốc độ và rộng bằng $\Delta t$. Xếp mọi tấm ván cạnh nhau thì được diện tích dưới đường cong tốc độ, tức là một tích phân, như ở N1 Chương 10. Ở đây tính được chính xác:
 
 $$\int_0^{2\pi}2\sin\frac t2\,dt=\Bigl[-4\cos\frac t2\Bigr]_0^{2\pi}=4+4=8.$$
 
@@ -103,7 +103,7 @@ Sợi chỉ kéo thẳng từ chân dốc lên đỉnh dốc dài $\sqrt{3^2+(2\
 
 ![Hình 5. Con đường t·sin(1/t) lên xuống giữa hai đường thẳng. Hình được kéo ngang ra nhiều lần. Gần số 0, hình vẽ không đủ chỗ cho tất cả các đỉnh của nó.](figs/05-vi.svg)
 
-Đó là đồ thị của $t\sin\frac1t$ với $t$ từ $0$ đến $1$, và có giá trị $0$ tại $0$. Nó không có bước nhảy, cả hình nằm gọn trên một tờ giấy. Nó chạm vào hai thanh gỗ hết lần này đến lần khác. Lần chạm thứ $k$ ở chỗ $t=\frac2{(2k+1)\pi}$, và ở đó con đường cách đường giữa đúng bằng chừng ấy. Đi từ đường giữa ra thanh gỗ rồi quay về, con đường phải dài hơn hai lần độ cao này. Vì thế cả con đường dài hơn tổng của mọi độ cao. Mà các độ cao ấy giống như $\frac13+\frac15+\frac17+\dots$, tổng mà N1 Chương 3 đã cho thấy là vượt qua mọi số.
+Đó là đồ thị của $t\sin\frac1t$ với $t$ từ $0$ đến $1$, và có giá trị $0$ tại $0$. Nó không có bước nhảy, cả hình nằm gọn trên một tờ giấy. Nó chạm vào hai thanh gỗ hết lần này đến lần khác. Lần chạm thứ $k$ ở chỗ $t=\frac2{(2k+1)\pi}$, và ở đó con đường cách đường giữa đúng bằng chừng ấy. Đi từ đường giữa ra thanh gỗ rồi quay về, con đường phải dài hơn hai lần độ cao này. Vì thế cả con đường dài hơn tổng của mọi độ cao. Mà các độ cao ấy giống như $\frac13+\frac15+\frac17+\dots$, tổng mà N1 Chương 4 đã cho thấy là vượt qua mọi số.
 
 | Tổng các độ cao vượt quá | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|

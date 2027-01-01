@@ -42,7 +42,7 @@ Ai đi sao cho chính $s$ là đồng hồ thì cứ mỗi đơn vị thời gia
 
 ![Hình 2. Số mét đã đi theo số phút. Với Perhaps, đường vẽ có hai bậc nằm ngang, với xe thư thì dốc và thẳng. Cả hai cùng lên đến 600.](figs/02-vi.svg)
 
-Làm sao đi từ giờ sang mét? Cộng lại. Theo bài 3.2, số mét đã đi đến lúc $t$ là tích phân của tốc độ từ đầu đến $t$. Gọi số ấy là $s(t)$. Theo định lý cơ bản ở N1 Chương 9, hàm số $s(t)$ tăng nhanh đúng như tốc độ bảo: $s'(t)$ là tốc độ lúc $t$. Trên hình vẽ, tốc độ là độ dốc, còn lúc nghỉ là một bậc nằm ngang.
+Làm sao đi từ giờ sang mét? Cộng lại. Theo bài 3.2, số mét đã đi đến lúc $t$ là tích phân của tốc độ từ đầu đến $t$. Gọi số ấy là $s(t)$. Theo định lý cơ bản ở N1 Chương 11, hàm số $s(t)$ tăng nhanh đúng như tốc độ bảo: $s'(t)$ là tốc độ lúc $t$. Trên hình vẽ, tốc độ là độ dốc, còn lúc nghỉ là một bậc nằm ngang.
 
 ::: {.verse}
 **Bao xa?**
@@ -88,7 +88,7 @@ Mũi tên cũ được nhân với một số, và số ấy là nhịp của đ
 
 ![Hình 4. Ba đồng hồ tại một chỗ trên đường. Các mũi tên dài ngắn khác nhau, một cái còn chỉ ngược lại, nhưng tất cả nằm trên cùng một tiếp tuyến.](figs/04-vi.svg)
 
-Còn độ dài con đường? Tốc độ gấp đôi trong một nửa thời gian thì vẫn thế. Nói chung, đó là quy tắc đổi biến của tích phân ở N1 Chương 9. Chỉ đòi hỏi đồng hồ một điều: nhịp của nó không lúc nào được bằng $0$. Nhịp bằng $0$ thì mũi tên biến mất, người đi đứng yên, mà bài 3.1 đã cho biết chuyện gì có thể xảy ra khi đứng yên.
+Còn độ dài con đường? Tốc độ gấp đôi trong một nửa thời gian thì vẫn thế. Nói chung, đó là quy tắc đổi biến của tích phân ở N1 Chương 11. Chỉ đòi hỏi đồng hồ một điều: nhịp của nó không lúc nào được bằng $0$. Nhịp bằng $0$ thì mũi tên biến mất, người đi đứng yên, mà bài 3.1 đã cho biết chuyện gì có thể xảy ra khi đứng yên.
 
 Như vậy mọi đường cong chính quy đều đánh mốc được theo mét. Tốc độ của nó không bao giờ bằng $0$, nên $s(t)$ tăng mãi, và mỗi mét ứng với đúng một thời điểm. Có bao nhiêu cách đặt mốc? Cậu bé xe thư tất nhiên đếm từ mạch nước, vì nhà cậu ở đó. Mốc của cậu và mốc của ta chỉ khác nhau ở hai điều: số $0$ nằm đâu, và hướng nào là hướng tới. Không có cách thứ ba. Nếu cả hai đều có tốc độ $1$ thì nhịp đổi từ đồng hồ này sang đồng hồ kia ở đâu cũng có độ lớn $1$, và vì nhịp không có bước nhảy nên nó luôn là $1$ hoặc luôn là $-1$.
 

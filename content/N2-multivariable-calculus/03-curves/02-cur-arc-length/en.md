@@ -72,7 +72,7 @@ Let the time $t$ be the angle by which the wheel has turned, so a whole turn is 
 
 A nail on a rolling wheel stands still when it touches the ground, and at the top it goes twice as fast as the cart. The length of the velocity is $\sqrt{(1-\cos t)^2+\sin^2t}=\sqrt{2-2\cos t}$, and this is the same as $2\sin\frac t2$, by the double angle of N1.
 
-What does a speed have to do with a length? In a short time $\Delta t$ the nail goes about as far as its speed times $\Delta t$. That is the area of a thin board, as high as the speed and $\Delta t$ wide. All the boards side by side make the area under the curve of the speed, which is an integral, as in N1 Chapter 9. Here it can be done exactly:
+What does a speed have to do with a length? In a short time $\Delta t$ the nail goes about as far as its speed times $\Delta t$. That is the area of a thin board, as high as the speed and $\Delta t$ wide. All the boards side by side make the area under the curve of the speed, which is an integral, as in N1 Chapter 10. Here it can be done exactly:
 
 $$\int_0^{2\pi}2\sin\frac t2\,dt=\Bigl[-4\cos\frac t2\Bigr]_0^{2\pi}=4+4=8.$$
 
@@ -108,7 +108,7 @@ One should not get used to such luck. Under the root there is usually something 
 
 ![Figure 5. The path t·sin(1/t) goes up and down between two straight lines. It is drawn much wider than it is. Near 0 there is no room in the picture for all its tops.](figs/05-en.svg)
 
-It is the graph of $t\sin\frac1t$ for $t$ from $0$ to $1$, with the value $0$ at $0$. It has no jump, and the whole drawing fits on a sheet of paper. It touches the two boards again and again. Touch number $k$ is at $t=\frac2{(2k+1)\pi}$, and there the path is just that far above or below the middle line. To get from the middle line to the board and back, the path needs more than twice this height. So its length is more than the sum of all the heights. And these behave like $\frac13+\frac15+\frac17+\dots$, which N1 Chapter 3 showed to grow beyond every number.
+It is the graph of $t\sin\frac1t$ for $t$ from $0$ to $1$, with the value $0$ at $0$. It has no jump, and the whole drawing fits on a sheet of paper. It touches the two boards again and again. Touch number $k$ is at $t=\frac2{(2k+1)\pi}$, and there the path is just that far above or below the middle line. To get from the middle line to the board and back, the path needs more than twice this height. So its length is more than the sum of all the heights. And these behave like $\frac13+\frac15+\frac17+\dots$, which N1 Chapter 4 showed to grow beyond every number.
 
 | Sum of the heights exceeds | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
