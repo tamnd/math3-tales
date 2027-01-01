@@ -19,7 +19,7 @@ Both have hopped along the same line in the dust. Both have worked out the same 
 
 He shows them the places again, one after the other. Forty-three, forty, thirty-five. That is where he stands.
 
-Alice has gone the other way. She stood on 28 and hopped up, until she came to 63. Two, thirty, three. She has not hopped wrong.
+Alice has gone the other way. She stood on 28 and hopped up, until she came to 63. Two, thirty, three. She has not made one wrong hop.
 
 Jonas looks into his baskets. If there were still 63 apples in them, he would have sold none at all.
 
@@ -29,7 +29,7 @@ So Alice's answer must be somewhere else. Oliver looks in the round basket and f
 
 "How far did you hop, then?" asks Oliver.
 
-Alice counts her hops on her fingers. Two and thirty and three is ... thirty-five!
+Alice points to her hops, one after the other. Two and thirty and three is ... thirty-five!
 
 It was in her hops the whole time.
 
@@ -37,7 +37,7 @@ It was in her hops the whole time.
 
 But why do both ways give the same number? In Jonas's apron pocket there is a long red ribbon. They lay it on the line from 28 to 63. It is just as long as all of Alice's hops.
 
-"Now pull it to the start of the line," says Jonas.
+"Now pull it back to the 0, where the line begins," says Jonas.
 
 ![Where will the other end lie?](figs/04-en.svg)
 
@@ -47,32 +47,34 @@ They pull. It is hard work, for Euclid is sitting on the ribbon and comes along.
 
 There is a 35 in the dust, and Oliver is standing on it.
 
-Now they want to know exactly. Each of them takes a paper strip, as long as the way to 63. Each of them folds 28 away, because 28 apples are sold. Oliver took them away at the end. Alice left them out at the start, and hopped only over the rest.
+"But I left out 28 at this end," says Oliver, "and you left out 28 at the other end. Does it not matter?"
+
+They try it with two paper strips, each as long as the way from 0 to 63. Oliver folds back 28 at the end of his strip. Alice folds back 28 at the start of hers.
 
 ![Oliver's strip is above, and Alice's is below. Which open piece is longer?](figs/06-en.svg)
 
-They lay one open piece on the other. Neither sticks out. Sixty-three take away twenty-eight is thirty-five.
+They lay one open piece on the other. Neither sticks out. It does not matter at which end you take 28 away: thirty-five are left.
 
 *Going back, look at your feet. Going up, add your hops.*
 
 Jonas wants to have his ribbon back. Euclid is lying on it, and he thinks that he has won it.
 
 ::: {.verse}
-**Two Ways to Thirty-Five**
+**Alice Looks for It**
 
-| Two went to look for thirty-five.
-| One hopped back down and found it there.
-| One hopped right up, and, sakes alive,
-| she stood on sixty-three. But where?
-| She'd brought along a bit each hop:
-| add two and thirty, three, and stop.
+| It was not underneath my shoe.
+| The cat was kind and looked there too.
+| He looked between his two front paws,
+| and all he found was his own claws.
+| I'd hopped it, hop by hop by hop,
+| and never knew it till the stop.
 :::
 
 ## Now you
 
-Ask a grown-up to cut a strip with 41 squares from squared paper. It may be three squares wide. Together you draw a thick line after each ten squares.
+Ask a grown-up to cut a strip from squared paper. It is 41 squares long and one square wide. Together you draw a thick line after each ten squares.
 
-![Which squares go away, and how many stay?](figs/07-en.svg)
+![Which squares do you fold back first?](figs/07-en.svg)
 
 1. Fold back the last 17 squares. How many are left? Use the thick lines to count.
 2. Open the strip. Guess: how many are left if you fold back the first 17?
@@ -82,7 +84,7 @@ Were there more, fewer, or just as many?
 
 ## The mathematical secret
 
-> To take away, you can hop back from the large number. Or you can hop up from the small number to the large one, and add your hops. Both ways leave out the same piece, and so the same is left.
+> To take away, you can hop back from the large number. Or you can hop up from the small number to the large one, and add your hops. One way leaves out a piece at the end, the other way a piece at the start. Both pieces are equally long, and so the same is left.
 
 For "take away" we write **−**. 63 − 28 = 35.
 
@@ -93,7 +95,7 @@ For "take away" we write **−**. 63 − 28 = 35.
 3. Jonas had 63 apples. Now 28 are left. How many has he sold? Do you have to hop again?
 
 ::: {.answers}
-**Answers.** *Who is right?* Oliver's number is right, and Alice's hops are right too. *Now you.* Both times 24 squares are left, just as many. The second time the hops are 3, 20 and 1. 1. Hopping up from 68 to 71 is short: 2 and 1. So 3 are left. 2. The next hop is 5. Thirty and five is 35, so nothing changes. 3. He has sold 35. It is the same gap between 28 and 63, so you need no new hop.
+**Answers.** *Who is right?* Oliver is right. Alice hopped right too, but she called out the wrong number. *Now you.* Both times 24 squares are left, just as many. The second time the hops from the fold are 3, 20 and 1. 1. Hopping up from 68 to 71 is short: 2 and 1. So 3 are left. 2. The next hop is 5. Thirty and five is 35, so nothing changes. 3. He has sold 35. It is the same gap between 28 and 63, so you need no new hop.
 :::
 
 ## For the grown-up

@@ -4,7 +4,7 @@ and the board with a thumb on it.
 Red apples belong to the round basket and yellow ones to the tall basket, in the whole chapter.
 """
 import re
-from math import cos, pi, sin
+from math import cos, hypot, pi, sin
 
 import kit
 from lane import CREAM, DARK, GOLD, INK, RED, RUST, WOOD, apple, basket, guest, jump, lane, ten_basket
@@ -186,11 +186,21 @@ def table_top(s, horizon=0):
         s.line(14, y, s.w - 14, y, '#dcbf8d', 2)
 
 
-def ribbon(s, x1, x2, y, colour='#d8456b'):
+def ribbon(s, x1, x2, y, colour='#d3302f'):
     """A broad ribbon that lies along the line."""
-    s.rect(x1, y - 11, x2 - x1, 22, colour, '#8d2340', 2.6, r=2)
+    s.rect(x1, y - 11, x2 - x1, 22, colour, '#7d1f1f', 2.6, r=2)
     for x in (x1, x2):
-        s.line(x, y - 11, x, y + 11, '#8d2340', 4)
+        s.line(x, y - 11, x, y + 11, '#7d1f1f', 4)
+
+
+def bow(s, start, bend, end, colour=INK, width=4, head=15):
+    """A bent arrow from start to end. bend: the point that pulls the curve. The head sits on the end of the line."""
+    dx, dy = end[0] - bend[0], end[1] - bend[1]
+    d = hypot(dx, dy)
+    dx, dy = dx / d, dy / d
+    a, b = end[0] - head * dx, end[1] - head * dy
+    s.path(f'M{start[0]:.1f} {start[1]:.1f} Q{bend[0]:.1f} {bend[1]:.1f} {a:.1f} {b:.1f}', stroke=colour, width=width, opacity=0, extra='stroke-linecap="round"')
+    s.poly([end, (a - dy * head * .6, b + dx * head * .6), (a + dy * head * .6, b - dx * head * .6)], fill=colour)
 
 
 def puff(s, x, y, k=1.0):
@@ -201,4 +211,4 @@ def puff(s, x, y, k=1.0):
 
 
 __all__ = ['GRASS', 'CLOTH', 'RED', 'GOLD', 'INK', 'RUST', 'WOOD', 'apple_tree', 'grove', 'grass',
-           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'puff']
+           'gilded', 'jonas', 'child', 'on_mark', 'nose', 'flats', 'hops', 'tag', 'board', 'thumb', 'peg', 'plate', 'grid', 'table_top', 'ribbon', 'bow', 'puff']

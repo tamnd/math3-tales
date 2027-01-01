@@ -9,9 +9,9 @@ by: "Kết quả của một phép trừ"
 
 "Sáu mươi ba!" Alice hô từ đầu kia.
 
-Hai bạn vừa nhảy trên cùng một đường kẻ dưới đất, để tính cùng một chuyện. Bác Jonas là người bán táo. Sáng nay bác có 63 quả, và bác đã bán 28 quả. Hỏi còn lại bao nhiêu?
+Hai bạn vừa nhảy trên cùng một đường kẻ dưới đất, để giải cùng một bài toán. Bác Jonas là người bán táo. Sáng nay bác có 63 quả, và bác đã bán 28 quả. Hỏi còn lại bao nhiêu?
 
-![Hai bạn có cùng đúng được không?](figs/01-vi.svg)
+![Có khi nào cả hai bạn đều đúng không?](figs/01-vi.svg)
 
 "Tớ bắt đầu từ 63, vì lúc đầu bác có từng ấy quả," Oliver nói. "Rồi tớ nhảy lùi. Hai mươi, ba, năm. Thế là đủ 28."
 
@@ -19,7 +19,7 @@ Hai bạn vừa nhảy trên cùng một đường kẻ dưới đất, để t�
 
 Cậu chỉ lại từng chỗ cho mọi người xem. Bốn mươi ba, bốn mươi, ba mươi lăm. Cậu đang đứng ở đó.
 
-Alice lại đi ngược chiều với Oliver. Cô bé đứng ở 28 rồi nhảy tới, đến 63 mới thôi. Hai, ba mươi, ba. Cô bé không nhảy sai bước nào.
+Alice lại đi ngược chiều với Oliver. Cô bé đứng ở 28 rồi nhảy tới, đến 63 mới thôi. Hai, ba mươi, ba. Cô bé không nhảy sai lần nào.
 
 Bác Jonas ngó vào giỏ. Nếu trong giỏ vẫn còn 63 quả thì hóa ra bác chưa bán được quả nào.
 
@@ -27,17 +27,17 @@ Vậy kết quả của Alice phải nấp ở chỗ khác. Oliver tìm trong gi
 
 ![Kết quả của Alice nấp ở đâu?](figs/03-vi.svg)
 
-"Thế cậu đã nhảy tất cả mấy bước?" Oliver hỏi.
+"Thế cậu đã nhảy được bao xa?" Oliver hỏi.
 
-Alice xòe ngón tay, cộng các bước nhảy lại. Hai với ba mươi với ba là... ba mươi lăm!
+Alice chỉ vào từng bước nhảy của mình. Hai với ba mươi với ba là... ba mươi lăm!
 
-Thì ra nó nằm trong những bước nhảy, từ nãy đến giờ.
+Thì ra từ nãy đến giờ, nó nấp ngay trong mấy bước nhảy!
 
 *Đi lùi thì nhìn chỗ đứng. Đi tới thì cộng bước nhảy.*
 
 Nhưng sao hai cách lại ra cùng một số? Trong túi tạp dề của bác Jonas có một dải ruy băng đỏ dài. Mọi người trải nó lên đường kẻ từ 28 đến 63. Ruy băng dài đúng bằng các bước nhảy của Alice cộng lại.
 
-"Giờ kéo nó về đầu đường kẻ xem nào," bác Jonas bảo.
+"Giờ kéo nó về số 0 ở đầu đường kẻ xem nào," bác Jonas bảo.
 
 ![Đầu kia của ruy băng sẽ nằm ở đâu?](figs/04-vi.svg)
 
@@ -47,11 +47,13 @@ Kéo mãi mới được. Euclid đang ngồi trên ruy băng, nên mèo ta cũn
 
 Trên đất có số 35, và Oliver đang đứng ngay đó.
 
-Hai bạn muốn xem cho thật chắc. Mỗi bạn lấy một băng giấy dài bằng quãng đường đến 63, rồi gấp đi 28, vì bác đã bán 28 quả. Oliver bỏ 28 quả ở cuối đường. Alice để 28 quả ấy lại ở đầu đường, chỉ nhảy qua phần còn lại.
+"Nhưng tớ bớt 28 ở đầu này, còn cậu bớt 28 ở đầu kia," Oliver thắc mắc. "Thế mà vẫn như nhau à?"
+
+Hai bạn thử bằng hai băng giấy, băng nào cũng dài bằng quãng đường từ 0 đến 63. Oliver gấp 28 ở cuối băng. Alice gấp 28 ở đầu băng.
 
 ![Trên là băng giấy của Oliver, dưới là của Alice. Phần còn lại của ai dài hơn?](figs/06-vi.svg)
 
-Hai bạn đặt phần này lên phần kia. Khít khìn khịt, chẳng thò ra chút nào. Sáu mươi ba bớt hai mươi tám là ba mươi lăm.
+Hai bạn đặt phần này lên phần kia. Khít khìn khịt, chẳng thò ra chút nào. Bớt 28 ở đầu nào cũng thế, vẫn còn ba mươi lăm.
 
 *Đi lùi thì nhìn chỗ đứng. Đi tới thì cộng bước nhảy.*
 
@@ -62,19 +64,19 @@ Bác Jonas xin lại dải ruy băng. Nhưng Euclid nằm ườn trên đó rồ
 
 | Lùi thì nhìn dưới chân,
 | Số nằm ngay ở đó.
-| Tới thì tìm khắp sân,
+| Tới thì tìm xa gần,
 | Ngó cả vào trong giỏ.
-| Hóa ra trong bước nhảy:
+| Nó nấp trong bước nhảy:
 | Hai, ba mươi, rồi ba.
-| Nhặt từng bước cộng lại,
+| Cộng ba lần nhảy ấy,
 | Ba mươi lăm hiện ra!
 :::
 
 ## Đến lượt em
 
-Nhờ người lớn cắt từ giấy kẻ ô một băng dài 41 ô, rộng ba ô. Rồi cùng kẻ một vạch đậm sau mỗi mười ô.
+Nhờ người lớn cắt từ giấy kẻ ô một băng dài 41 ô, rộng một ô. Rồi cùng kẻ một vạch đậm sau mỗi mười ô.
 
-![Ô nào bị gấp đi, và còn lại mấy ô?](figs/07-vi.svg)
+![Lần đầu, em gấp những ô nào?](figs/07-vi.svg)
 
 1. Gấp 17 ô cuối ra sau. Còn lại mấy ô? Nhìn vạch đậm mà đếm cho nhanh.
 2. Mở băng giấy ra. Em đoán xem: nếu gấp 17 ô đầu thì còn lại mấy ô?
@@ -84,18 +86,18 @@ Lần này còn nhiều hơn, ít hơn, hay vẫn thế?
 
 ## Bí mật toán học
 
-> Muốn bớt đi, có thể nhảy lùi từ số lớn. Cũng có thể nhảy tới từ số bé đến số lớn, rồi cộng các bước nhảy. Hai cách cùng bỏ đi một phần như nhau, nên phần còn lại cũng như nhau.
+> Muốn bớt đi, có thể nhảy lùi từ số lớn. Cũng có thể nhảy tới từ số bé đến số lớn, rồi cộng các bước nhảy. Một cách bỏ đi một đoạn ở cuối, cách kia bỏ đi một đoạn ở đầu. Hai đoạn ấy dài bằng nhau, nên phần còn lại cũng bằng nhau.
 
 Bớt đi thì viết dấu **−**. 63 − 28 = 35.
 
 ## Thử nghĩ xem
 
-1. Bác Jonas có 71 quả táo và bán 68 quả. Có một cách đi rất ngắn. Cách nào? Còn lại mấy quả?
-2. Alice lại đi từ 28 đến 63. Lần này cô bé nhảy 30 trước. Bước tiếp theo dài bao nhiêu? Kết quả có khác đi không?
+1. Bác Jonas có 71 quả táo và bán 68 quả. Có một cách nhảy rất ngắn. Cách nào? Còn lại mấy quả?
+2. Alice lại đi từ 28 đến 63. Lần này cô bé nhảy 30 trước. Lần nhảy tiếp theo dài bao nhiêu? Kết quả có khác đi không?
 3. Bác Jonas có 63 quả táo, bây giờ còn 28 quả. Bác đã bán bao nhiêu? Có cần nhảy lại không?
 
 ::: {.answers}
-**Trả lời.** *Ai đúng?* Số của Oliver đúng, còn các bước nhảy của Alice cũng đúng. *Đến lượt em.* Cả hai lần đều còn 24 ô. Lần sau các bước nhảy là 3, 20 và 1. 1. Nhảy tới từ 68 đến 71 thì ngắn: 2 rồi 1. Vậy còn 3 quả. 2. Bước tiếp theo dài 5. Ba mươi với năm là 35, không khác gì. 3. Bác đã bán 35 quả. Từ 28 đến 63 vẫn là quãng đường ấy, nên khỏi phải nhảy lại.
+**Trả lời.** *Ai đúng?* Oliver đọc đúng số. Alice cũng nhảy đúng, chỉ đọc nhầm chỗ. *Đến lượt em.* Cả hai lần đều còn 24 ô. Lần sau, tính từ nếp gấp, các bước nhảy là 3, 20 và 1. 1. Nhảy tới từ 68 đến 71 thì ngắn: 2 rồi 1. Vậy còn 3 quả. 2. Lần nhảy tiếp theo dài 5. Ba mươi với năm là 35, không khác gì. 3. Bác đã bán 35 quả. Từ 28 đến 63 vẫn là quãng đường ấy, nên khỏi phải nhảy lại.
 :::
 
 ## Dành cho người lớn
