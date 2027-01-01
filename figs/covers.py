@@ -415,7 +415,42 @@ def scene_s5(colour):
     return b
 
 
-SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S5': scene_s5, 'T1': scene_t1}
+def scene_s6(colour):
+    """One hump of the Penny Bridge: a hundred planks, a lamp after each ten, and the square board with 45 pennies on it."""
+    def deck(t):  # the top of the deck; t = 0 and t = 1 are the two stone piers
+        u = t % 1
+        return 130 + 940 * t, 1160 - 190 * 4 * u * (1 - u)
+
+    def quad(t, s, depth, fill, width):
+        (x1, y1), (x2, y2) = deck(t), (deck(s)[0], deck(s - 1e-9)[1])
+        return f'<path d="M{x1:.1f} {y1:.1f} L{x2:.1f} {y2:.1f} V{y2 + depth:.1f} L{x1:.1f} {y1 + depth:.1f} Z" fill="{fill}" stroke="{INK}" stroke-width="{width}"/>'
+
+    b = [f'<rect y="540" width="{W}" height="1260" fill="#fdebd6"/>', '<circle cx="960" cy="640" r="62" fill="#fff3c4"/>']
+    b += ['<path d="M-10 1290 V1150 Q160 1085 330 1150 T700 1130 T1210 1140 V1290 Z" fill="#c9d9b8"/>', f'<rect y="1290" width="{W}" height="510" fill="#a9cfdd"/>']
+    b += [f'<path d="M{x} {y} q30 -22 60 0 t60 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>' for x, y in ((300, 1400), (420, 1500), (800, 1380), (760, 1490))]
+    b += [boat(600, 1400, HULL[1], 1.7, 1)]
+    for x in (130, 1070):
+        b += [f'<path d="M{x - 52} 1560 L{x - 40} 1150 H{x + 40} L{x + 52} 1560 Z" fill="#cfc8b8" stroke="{INK}" stroke-width="5"/>']
+        b += [line(x - 42, y, x + 42, y, INK, 2.5) for y in (1270, 1340, 1410, 1480)]
+    for k in range(-14, 114):  # one plank is a hundredth of the hump
+        b += [quad(k / 100, (k + 1) / 100, 30, WOOD if k % 2 else '#d9a866', 1.2)]
+    for k in range(-1, 12):  # a lamp after each ten planks; on the piers the lamp hangs on a stone post
+        x, y = deck(k / 10)
+        pier = k % 10 == 0
+        b += [line(x, y, x, y - 150, '#6b6257' if pier else INK, 16 if pier else 6), f'<circle cx="{x:.1f}" cy="{y - 164:.1f}" r="{20 if pier else 15}" fill="{GOLD}" stroke="{INK}" stroke-width="4"/>']
+    for x, n in ((130, 1), (1070, 2)):
+        b += [f'<circle cx="{x}" cy="1218" r="30" fill="#fff" stroke="{INK}" stroke-width="4"/>', f'<text x="{x}" y="1232" font-size="40" font-weight="bold" text-anchor="middle" fill="{INK}">{n}</text>']
+    b += [person('oliver', *deck(0.45), 1.05, 1, 40), person('alice', *deck(0.6), 1.05, -1, 20), person('abel', *deck(0.24), 1.1, -1, 20), cat(deck(0.77)[0], deck(0.77)[1], 0.9)]
+    b += [f'<rect y="1560" width="{W}" height="240" fill="#efe6d0"/>', line(0, 1560, W, 1560, INK, 4)]
+    side, x0, y0 = 20, 900, 1578
+    b += [f'<rect x="{x0 - 8}" y="{y0 - 8}" width="{10 * side + 16}" height="{10 * side + 16}" rx="6" fill="{WOOD}" stroke="{INK}" stroke-width="4"/>']
+    for c in range(10):  # four dimes and five pennies
+        for r in range(10):
+            b += [f'<rect x="{x0 + side * c}" y="{y0 + side * (9 - r)}" width="{side}" height="{side}" fill="{"#c8743a" if c < 4 or (c == 4 and r < 5) else "#fffdf6"}" stroke="{INK}" stroke-width="1.2"/>']
+    return b
+
+
+SCENES = {'A1': scene_a1, 'A2': scene_a2, 'D1': scene_d1, 'D11': scene_d11, 'F1': scene_f1, 'G1': scene_g1, 'N1': scene_n1, 'N2': scene_n2, 'P1': scene_p1, 'S1': scene_s1, 'S2': scene_s2, 'S3': scene_s3, 'S4': scene_s4, 'S5': scene_s5, 'S6': scene_s6, 'T1': scene_t1}
 
 
 def cover(code, meta, lang, series):
