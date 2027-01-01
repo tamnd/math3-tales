@@ -47,7 +47,7 @@ One step in the table leads to the same number after each whistle. Which one is 
 - Lift the cup. If the hider rounded wrongly, the seeker gets both buttons of this round.
 - Play six rounds. The one with more buttons wins, and if you have the same number, nobody has lost.
 
-So goes one round: Alice hides 281 and says: "About 300!" Oliver names 250 and 349. Both are right, and he takes a button. He asks his six questions and says: "279!" That is close, but it is not worth a button. Now he may hide.
+One round goes like this. Alice hides 281 and says: "About 300!" Oliver names 250 and 349. Both are right, and he takes a button. He asks his six questions and says: "279!" That is close, but it is not worth a button. Now he may hide.
 
 Which first question is a good one, and which one is a waste?
 
