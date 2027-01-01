@@ -12,8 +12,11 @@ from lane import apple, room
 from school import (
     CHALK,
     CHILDREN,
+    LOOKS,
     NAMES,
+    SKINS,
     START,
+    TITLE,
     VOTES,
     animal,
     banana,
@@ -34,16 +37,17 @@ from sheet import Sheet, both
 
 MORE = VOTES['cat'] - VOTES['donkey']
 assert MORE == 3 == 2 * 1 + 1                                                     # one whole picture and a half one stick out
-assert VOTES['cat'] + VOTES['donkey'] == 23 and 23 + VOTES['parrot'] == 29 and 29 + VOTES['snail'] == CHILDREN
+WHOLE, HALF = sum(n // 2 for n in VOTES.values()), sum(n % 2 for n in VOTES.values())
+assert (WHOLE, HALF) == (15, 1) and 2 * WHOLE == 30 and 2 * WHOLE + HALF == CHILDREN   # in twos up to thirty, and one more
 FRUIT = dict(apple=8, pear=5, banana=2)
 assert sum(FRUIT.values()) == 15 and FRUIT['apple'] - FRUIT['pear'] == 3
 
 TEXT = {
     'en': dict(wall='A picture graph hangs beside the blue door. Oliver bows to it, and Alice stands behind him', rows='The rows of the cat and the donkey. A dashed line stands where the donkeys end', three='One cat with two children above it, and half a cat with one child above it',
-               school='All the children of the school stand in four rows, each in the row of its animal', ear='Oliver lays his ear on the snail of the graph', marks='A blackboard with two chalk marks beside a snail. Four children stand in front of it', fruit='A picture graph with apples, pears and a banana',
+               school='The whole graph: six cats and half a cat, five donkeys, three parrots and one snail. Alice and Oliver stand beside it, and Alice points at the cats', ear='Oliver lays his ear on the snail of the graph', marks='The blackboard of the school with the marks for the cat, the donkey, the parrot and the snail. Two marks stand beside the snail. Four children stand in front of it', fruit='A picture graph with apples, pears and a banana',
                fruits='What is in the basket?', one='One picture is 2 pieces of fruit.'),
     'vi': dict(wall='Biểu đồ tranh treo cạnh cánh cửa xanh. Oliver cúi chào tờ giấy, Alice đứng sau lưng cậu', rows='Dãy mèo và dãy lừa. Một vạch đứt đứng ở chỗ dãy lừa kết thúc', three='Một con mèo, ở trên có hai bạn. Nửa con mèo, ở trên có một bạn',
-               school='Cả trường đứng thành bốn hàng, mỗi bạn đứng cạnh con vật của mình', ear='Oliver áp tai vào con ốc sên trên biểu đồ', marks='Trên bảng có hai vạch phấn cạnh con ốc sên. Bốn bạn đứng trước bảng', fruit='Biểu đồ tranh có táo, lê và một quả chuối',
+               school='Cả biểu đồ: sáu con mèo rưỡi, năm con lừa, ba con vẹt và một con ốc sên. Alice và Oliver đứng bên cạnh, Alice chỉ vào dãy mèo', ear='Oliver áp tai vào con ốc sên trên biểu đồ', marks='Tấm bảng của trường với các vạch của mèo, lừa, vẹt và ốc sên. Cạnh ốc sên có hai vạch. Bốn bạn đứng trước bảng', fruit='Biểu đồ tranh có táo, lê và một quả chuối',
                fruits='Trong giỏ có quả gì?', one='Một hình là 2 quả.'),
 }
 
@@ -54,9 +58,10 @@ def draw(lang, t, num):
     room(s, 300)
     s.add(door(110, 312, .98, 'cat'))
     sheet_of_paper(s, 226, 12, 462, 280)
-    graph(s, 322, 32, 50, lang)
-    key(s, 430, 260, lang)
-    s.add(kit.person('alice', 196, 388, 1.2, 1), f'<g transform="rotate(20 300 392)">{kit.person("oliver", 300, 392, 1.2, 1, -60)}</g>')
+    s.text(457, 42, TITLE[lang], size=23)
+    graph(s, 342, 56, 42, lang)
+    key(s, 457, 258, lang)
+    s.add(kit.person('alice', 96, 388, 1.2, 1), f'<g transform="rotate(20 196 392)">{kit.person("oliver", 196, 392, 1.2, 1, -60)}</g>')
     s.save('01', lang, t['wall'])
 
     # 2: two rows
@@ -81,39 +86,44 @@ def draw(lang, t, num):
     s.add(animal('cat', 240, 248, 1.75), half_cat(480, 248, 1.75))
     s.save('03', lang, t['three'])
 
-    # 4: the whole school
-    s = Sheet(700, 430)
-    s.rect(0, 0, 700, 430, CREAM)
-    for i, (kind, n) in enumerate(VOTES.items()):
-        y = 96 + 105 * i
-        s.line(20, y + 6, 690, y + 6, '#dcc9a0', 3)
-        s.add(animal(kind, 50, y - 36, 1.15))
-        for j in range(n):
-            s.add(voter(kind, j, 118 + 45 * j, y, .92))
+    # 4: the whole graph, to count in twos
+    s = Sheet(700, 420)
+    room(s, 330)
+    sheet_of_paper(s, 186, 12, 500, 346)
+    s.text(436, 48, TITLE[lang], size=25)
+    graph(s, 300, 66, 52, lang)
+    key(s, 436, 316, lang)
+    s.add(kit.person('oliver', 58, 410, 1.35, 1, -58), kit.person('alice', 142, 410, 1.45, 1, 46))
     s.save('04', lang, t['school'])
 
     # 5: the ear
     s = Sheet(700, 380)
     room(s, 330)
-    s.rect(200, -20, 480, 296, '#fffdf7', '#a89c80', 2.5)
+    s.rect(166, -20, 524, 296, '#fffdf7', '#a89c80', 2.5)
     for i, kind in enumerate(('parrot', 'snail')):
         y = 8 + 120 * i
+        s.text(286, y + 70, NAMES[lang][kind], at='end', size=30)
         for j in range(3):
             s.rect(300 + 120 * j, y, 120, 120, 'none', '#bfb59c', 2)
             if j < VOTES[kind] // 2:
                 s.add(animal(kind, 360 + 120 * j, y + 60, 1.85))
     s.line(300, -10, 300, 256, START, 6)
-    s.add(kit.person('alice', 78, 374, 1.45, 1), f'<g transform="rotate(7 276 374)">{kit.person("oliver", 276, 374, 1.72, -1, -62)}</g>')
+    s.add(kit.person('alice', 78, 374, 1.45, 1), f'<g transform="rotate(-7 454 374)">{kit.person("oliver", 454, 374, 1.72, 1, -62)}'
+          f'<ellipse cx="431" cy="201" rx="7.5" ry="10" fill="{SKINS[0]}" stroke="#8a6238" stroke-width="1.6"/><path d="M429 196 q6 4 1 9" fill="none" stroke="#8a6238" stroke-width="1.6"/></g>')
     s.save('05', lang, t['ear'])
 
     # 6: two marks without a name
     s = Sheet(700, 400)
     room(s, 300)
-    board(s, 130, 18, 440, 170)
-    s.rect(176, 52, 104, 104, CHALK, r=8)
-    s.add(animal('snail', 228, 104, 1.6), tally(360, 146, VOTES['snail'], 1.9, CHALK))
-    for x, i in ((150, 41), (285, 16), (420, 8), (555, 19)):
-        s.add(kid(x, 388, 1.75, i))
+    board(s, 130, 14, 440, 236)
+    for i, (kind, n) in enumerate(VOTES.items()):
+        y = 44 + 58 * i
+        s.rect(154, y - 24, 48, 48, CHALK, r=6)
+        s.add(animal(kind, 178, y, .74), tally(244, y + 20, n, .88, CHALK))
+    front = (41, 8, 22, 47)
+    assert not set(front) & set(LOOKS['snail'])                                   # nobody sees here who the two are
+    for x, i in zip((150, 285, 420, 555), front, strict=True):
+        s.add(kid(x, 390, 1.5, i))
     s.save('06', lang, t['marks'])
 
     # 7: a graph for the questions at home

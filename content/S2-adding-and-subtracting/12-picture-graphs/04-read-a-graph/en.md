@@ -25,7 +25,7 @@ Which animal has the most? You see it from the gate: the cat. Which one has the 
 
 "Half a child?" asks Oliver. He looks under the bench.
 
-Alice reads the line below the graph once more. One picture is two children. So she calls the children of the last two pictures to her.
+Alice reads the sentence below the graph once more. One picture is two children. So she calls some children who chose the cat to help her. Any of them will do.
 
 ![How many children belong to these two pictures?](figs/03-en.svg)
 
@@ -33,13 +33,11 @@ There are two for the whole cat and one for the half cat. That makes three child
 
 "And how many children are on the paper in all?" asks Ida.
 
-This time everybody wants to be the answer. They stand in rows, each one beside the right animal.
+Alice puts two fingers on the first cat. She wants to count in twos.
 
-![Is the whole school there?](figs/04-en.svg)
+![Count with her in twos. Which picture do you leave for the end?](figs/04-en.svg)
 
-Thirteen plus ten is twenty-three. Twenty-three plus six is twenty-nine. Twenty-nine plus two is thirty-one. Nobody is missing.
-
-Then the bell rings, and all of them run back to their seats.
+Two, four, six: she goes along all the rows, and she leaves out the half cat. At the snail she says thirty. Now comes the half cat with its one child: thirty-one. That is the whole school.
 
 "The paper knows everything," says Oliver. He goes up close. "Paper, which two chose the snail?"
 
@@ -53,7 +51,7 @@ So Oliver looks at the blackboard. The paper was made from the marks there, one 
 
 ![Can you see who made the two marks?](figs/06-en.svg)
 
-Two lines of chalk. They have no name and no face. Each child drew a line, gave the chalk to the next one and sat down.
+Two marks of chalk, and no name beside them. Each child made a mark, gave the chalk to the next one and sat down.
 
 The name is not on the blackboard. So it cannot be on the paper either.
 
@@ -64,8 +62,8 @@ How many? How many more? How many in all? *Ask the paper.* But who was it? For t
 
 | How many, and how many more?
 | Ask the paper beside the door.
-| One picture, two: the line is there,
-| so you can count and can compare.
+| Count in twos along each row:
+| what it was told, it lets you know.
 | But who chose what, and who was who?
 | No one wrote that down for you.
 :::
@@ -95,11 +93,11 @@ To find answers in a graph is called **reading the graph**.
 ## Think about it
 
 1. One picture is two children. The row of the bicycle has five pictures, and the row of the scooter has three pictures and a half. How many more children chose the bicycle?
-2. A graph shows how many children walk to school, how many come by bus and how many by bicycle. Which of these questions can it answer? Who is late today? How do the most children come?
+2. A graph shows how many children walk to school, how many come by bus and how many by bicycle. Which question can it answer? (a) Who is late today? (b) Which way to school do most children use?
 3. Ida would like to see the names in the graph next time. What would the children have to do?
 
 ::: {.answers}
-**Answers.** 1. Three. One picture and a half stick out: two children and one child. Ten minus seven is three too. 2. Only the second one. The longest row shows how the most children come. Nobody asked who is late, so it is not there. 3. Each child would have to write a name instead of a mark. But then each child should say first if that is all right.
+**Answers.** 1. Three. One picture and a half stick out: two children and one child. Ten minus seven is three too. 2. Only (b). The longest row shows it. Nobody asked who is late, so it is not there. 3. Each child would have to write a name instead of a mark. But then each child should say first if that is all right.
 :::
 
 ## For the grown-up
@@ -112,6 +110,6 @@ To find answers in a graph is called **reading the graph**.
 
 ## History notes
 
-**Who stays secret.** In Great Britain all people are counted on one day, as a rule every ten years. This is called a census. Everybody writes down a name, an age and some other things. Soon everybody may know how many people there are. But the sheets with the names stay closed for a hundred years. Nobody may tell before that what one person wrote. For England and Wales the sheets of 1931 are lost for ever, because they burned in a fire in 1942. What would you like better on a graph at school: your name, or only a picture?
+**Who stays secret.** In Great Britain all people are counted on one day, as a rule every ten years. This is called a census. In each house somebody writes down the names, the ages and some other things. Soon everybody may know how many people there are. But the sheets with the names stay closed for a hundred years. Nobody may tell before that what one person wrote. For England and Wales the sheets of 1931 are lost for ever, because they burned in a fire in 1942. What would you like better on a graph at school: your name, or only a picture?
 
 *Source: The National Archives, guide to census records, nationalarchives.gov.uk, opened on 1 January 2027.*
