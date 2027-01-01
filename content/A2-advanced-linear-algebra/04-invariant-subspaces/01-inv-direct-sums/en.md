@@ -120,7 +120,7 @@ What is it all for? A direct sum lets you cut a large space into small ones and 
 
 $$\mathbf u+2\mathbf v+3\mathbf w=\mathbf 0$$
 
-Take the first equation away, and $\mathbf v+2\mathbf w=\mathbf 0$ is left. Run the machine again: $2\mathbf v+6\mathbf w=\mathbf 0$. Take away twice the line before, and $2\mathbf w=\mathbf 0$ is left. So $\mathbf w$ is $\mathbf 0$, then $\mathbf v$ is, then $\mathbf u$ is. The only walk home is to stand still. Eigenvectors for different numbers never mix, and the same subtraction works for any finite number of different eigenvalues.
+Take the first equation away, and $\mathbf v+2\mathbf w=\mathbf 0$ is left. Run the machine again: $2\mathbf v+6\mathbf w=\mathbf 0$. Take away twice the line before, and $2\mathbf w=\mathbf 0$ is left. So $\mathbf w$ is $\mathbf 0$, then $\mathbf v$ is, then $\mathbf u$ is. The only walk home is to stand still. Eigenvectors for different numbers never mix, and the same subtraction works for any finite number of different eigenvalues. If such arrows together reach the whole space, they give a basis of eigenvectors, and the machine is called diagonalizable.
 
 ## The road so far
 

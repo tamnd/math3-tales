@@ -118,7 +118,9 @@ Which numbers are allowed is a question of the field, as in Chapter 1. So the sa
 | $0\ {-1}$, then $1\ 0$ | $x^2+1$ | real numbers | no |
 | the same | $(x-i)(x+i)$ | complex numbers | yes, with $i$ and $-i$ |
 
-With complex numbers it never goes wrong. Every polynomial of degree at least 1 has a root there. This is the fundamental theorem of algebra, and we take it on trust. A root is an eigenvalue, an eigenvalue has a line, and the machine that is left has a polynomial again.
+When does it go well to the end? Each closed line takes one factor $x-\lambda$ out of the polynomial. So if the polynomial is a product of such factors, the machine that is left always has one of them, and with it a line.
+
+With complex numbers it never goes wrong. Every polynomial of degree at least 1 has a root there. This is the fundamental theorem of algebra. We take it on trust here, and the handbook gives the reason in S23, Chapter 11. A root is an eigenvalue, an eigenvalue has a line, and the machine that is left has a polynomial again.
 
 ## A cupboard for two
 

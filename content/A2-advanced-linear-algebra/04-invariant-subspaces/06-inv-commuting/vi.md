@@ -116,7 +116,7 @@ Bà Dunmirra nghe cả hai bên, xem vết phấn, rồi cho làm một tấm bi
 >
 > **Một cơ sở riêng chung.** Cho $S$ và $T$ là hai toán tử *chéo hóa được* trên một không gian hữu hạn chiều. Có một cơ sở gồm các vector riêng của cả hai khi và chỉ khi $ST=TS$.
 
-$ST$ là tích: $T$ trước, $S$ sau. Khẳng định đầu tiên không cần điều kiện nào về số chiều hay về trường. Trong khẳng định cuối cùng, $ST=TS$ không phải là giả thiết, mà là một vế của "khi và chỉ khi". Tất cả vẫn đúng cho cả một họ toán tử, nếu cứ hai toán tử trong họ thì giao hoán.
+$ST$ là tích: $T$ trước, $S$ sau. Khẳng định đầu tiên không cần điều kiện nào về số chiều hay về trường. Trong khẳng định cuối cùng, $ST=TS$ không phải là giả thiết, mà là một vế của "khi và chỉ khi". Tất cả vẫn đúng cho cả một họ toán tử, nếu hai toán tử nào trong họ cũng giao hoán với nhau. Điều này ta tạm tin, sách giáo khoa để lại thành một bài tập.
 
 ## Sổ tay của Alice
 

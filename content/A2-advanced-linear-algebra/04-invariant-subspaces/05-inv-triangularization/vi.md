@@ -113,7 +113,9 @@ $$(1;\ -i)\ \mapsto\ (i;\ 1)=i\cdot(1;\ -i)$$
 | $0\ {-1}$, rồi $1\ 0$ | $x^2+1$ | số thực | không |
 | vẫn tấm ấy | $(x-i)(x+i)$ | số phức | có, với $i$ và $-i$ |
 
-Với số phức thì không bao giờ trục trặc. Trên trường số phức, mọi đa thức bậc ít nhất 1 đều có nghiệm. Đó là định lý cơ bản của đại số, và ta tạm tin mà không chứng minh. Mỗi nghiệm là một trị riêng, mỗi trị riêng có một đường thẳng, và cỗ máy còn lại lại có một đa thức.
+Khi nào thì làm được đến cùng? Mỗi lần đóng một đường thẳng, ta lấy đi một thừa số $x-\lambda$ của đa thức. Vậy nếu đa thức là tích của những thừa số như thế thì cỗ máy còn lại lúc nào cũng có một thừa số, và nhờ đó có một đường thẳng.
+
+Với số phức thì không bao giờ trục trặc. Trên trường số phức, mọi đa thức bậc ít nhất 1 đều có nghiệm. Đó là định lý cơ bản của đại số. Ở đây ta tạm tin, còn lý do thì có trong sách giáo khoa, S23, Chương 11. Mỗi nghiệm là một trị riêng, mỗi trị riêng có một đường thẳng, và cỗ máy còn lại lại có một đa thức.
 
 ## Tủ cho hai thanh
 

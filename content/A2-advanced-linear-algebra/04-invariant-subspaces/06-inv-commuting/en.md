@@ -121,7 +121,7 @@ Dunmirra listened to both, looked at the mark, and had a brass plate made for th
 >
 > **A common eigenbasis.** Let $S$ and $T$ be *diagonalizable* operators on a finite-dimensional space. One basis consists of eigenvectors of both if and only if $ST=TS$.
 
-$ST$ is the product: first $T$, then $S$. The first statement needs no condition on the dimension or the field. In the last one the condition $ST=TS$ is not assumed; it is one side of the "if and only if". All of it holds also for a whole family of operators, if every two of them commute.
+$ST$ is the product: first $T$, then $S$. The first statement needs no condition on the dimension or the field. In the last one the condition $ST=TS$ is not assumed; it is one side of the "if and only if". All of it holds also for a whole family of operators, if every two of them commute. We take this on trust here, and the handbook treats it in an exercise.
 
 ## Alice's notebook
 

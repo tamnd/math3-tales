@@ -120,7 +120,7 @@ Tất cả những chuyện này dùng làm gì? Nhờ tổng trực tiếp, ta 
 
 $$\mathbf u+2\mathbf v+3\mathbf w=\mathbf 0$$
 
-Trừ đi đẳng thức đầu, còn $\mathbf v+2\mathbf w=\mathbf 0$. Cho máy chạy lần nữa: $2\mathbf v+6\mathbf w=\mathbf 0$. Trừ đi hai lần đẳng thức vừa rồi, còn $2\mathbf w=\mathbf 0$. Vậy $\mathbf w$ bằng $\mathbf 0$, kéo theo $\mathbf v$ bằng $\mathbf 0$, rồi $\mathbf u$ cũng thế. Muốn về đèn thì chỉ có cách đứng yên. Các vector riêng ứng với những trị riêng khác nhau không bao giờ lẫn vào nhau, và có bao nhiêu trị riêng khác nhau, miễn là hữu hạn, thì cũng trừ dần như thế được.
+Trừ đi đẳng thức đầu, còn $\mathbf v+2\mathbf w=\mathbf 0$. Cho máy chạy lần nữa: $2\mathbf v+6\mathbf w=\mathbf 0$. Trừ đi hai lần đẳng thức vừa rồi, còn $2\mathbf w=\mathbf 0$. Vậy $\mathbf w$ bằng $\mathbf 0$, kéo theo $\mathbf v$ bằng $\mathbf 0$, rồi $\mathbf u$ cũng thế. Muốn về đèn thì chỉ có cách đứng yên. Các vector riêng ứng với những trị riêng khác nhau không bao giờ lẫn vào nhau, và có bao nhiêu trị riêng khác nhau, miễn là hữu hạn, thì cũng trừ dần như thế được. Nếu các vector riêng hợp sức tới được cả không gian thì từ chúng ta có một cơ sở, và cỗ máy gọi là chéo hóa được.
 
 ## Con đường đã đi
 
