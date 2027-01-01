@@ -1,88 +1,147 @@
 ---
-title: The Last Word
+title: Which Boat Is Six?
+form: 2
+quote: "I was six for a little while. It was very nice, but it did not last."
+by: "The pink boat"
 ---
 
-It is morning. The boats are coming home.
+The boats have come home.
 
-Oliver counts the boats. He starts at the lighthouse.
+They lie side by side at the landing. Now and then one boat gives the next one a little push, as ducks do.
 
-"One, two, three, four, five, six!"
+![How many boats do you see? Touch each boat with one finger.](figs/01-en.svg)
 
-*One word for each boat. No boat left out.*
+Oliver stands by the lighthouse. He has made a paper crown, and he does not know yet who it is for.
 
-![Six boats at the landing. Oliver counts from left to right.](figs/1-oliver.svg)
+He points at the boats.
 
-Alice counts the boats too. She starts at the oak tree.
-
-"One, two, three, four, five, six!"
+One, two, three, four, five, six.
 
 *One word for each boat. No boat left out.*
 
-![The same six boats. Alice counts from right to left.](figs/2-alice.svg)
+The last word lands on the pink boat.
 
-"I got six," says Oliver.
+"The pink boat is six!" says Oliver. So the pink boat gets the crown.
 
-"I got six too," says Alice.
+![The last word lands on the pink boat.](figs/02-en.svg)
 
-They look at each other. Why is it the same?
+Now Alice counts, from the other end, under the oak tree.
 
-Just then, Euclid the cat jumps into the blue boat. Splash! The blue boat floats out. The red boat floats in. The yellow boat goes round and round.
+One, two, three, four, five, six.
 
-"Oh no, they are all mixed up!" says Oliver. "Now we have to count again."
+*One word for each boat. No boat left out.*
 
-![Euclid makes the boats change places.](figs/3-cat.svg)
+And where does her last word land?
 
-Alice thinks for a moment.
+![Follow the jumps with your finger. Where do they end?](figs/03-en.svg)
 
-"Did a boat go away?"
+On the red boat!
 
-"No."
+"No, the red boat is six!" says Alice.
 
-"Did a new boat come?"
+So the red boat gets the crown. The pink boat looks very plain.
 
-"No."
+Euclid the cat has watched the crown go by. He jumps after it.
 
-"Then it is still six!"
+Bump! The red boat bumps the blue boat. The blue boat bumps the yellow boat. Bump, bump, bump! Not one boat is where it was.
 
-Oliver counts again, to be sure. *One word for each boat. No boat left out.*
+![Who has the crown now?](figs/04-en.svg)
 
-Then he sings it, and Alice sings too.
+"Euclid cannot be six," says Alice, "because he is a cat."
 
-::: verse
-| One for the red boat, one for the blue,
-| one for the yellow, the other boats too.
-| Start at the lighthouse or start at the tree:
-| the last word will tell you how many there be.
+They count again, and this time they start in the middle.
+
+One, two, three, four, five, six.
+
+*One word for each boat. No boat left out.*
+
+![Where does the last word land this time?](figs/05-en.svg)
+
+On the yellow boat!
+
+Oliver has to sit down. First the pink boat was six. Then the red boat was six. Now the yellow boat is six. That is a lot of sixes for one crown.
+
+Did a boat sail away? No.
+
+Did a new boat come? No.
+
+The last word is six every time. But every time it lands on another boat.
+
+So which boat is six? What do *you* say?
+
+Oliver looks for a long time.
+
+"It is not one boat," he says. "Six is all the boats!"
+
+*The last word is for all of them.*
+
+A paper crown is too small for so many boats. So they take the longest rope on the landing and put it round them all.
+
+![This is six.](figs/06-en.svg)
+
+::: {.verse}
+**Start Where You Please**
+
+| Start at the lighthouse or start at the tree,
+| start in the middle or far out at sea.
+| Euclid may bump them, now this way, now that:
+| no boat comes, no boat goes. Six boats. One cat.
+| One word for each boat, and when you are done,
+| the last word's for all of them, not just for one.
 :::
 
-What is the last word? Can you say it?
-
-::: {.play #boats}
-![](figs/3-cat.svg)
-
-**Now you count.** Touch each boat. You can start with any boat you like. If you are reading on paper, put a bean on each boat.
-:::
-
-Professor Abel is fishing at the end of the landing.
+At the end of the landing Professor Abel is fishing.
 
 "How many fish have you got?" asks Alice.
 
-The professor looks into his bucket.
+The professor looks into the bucket for a while.
 
 "I have not needed any words yet," he says.
 
-![The professor on the landing, with his bucket.](figs/4-bucket.svg)
+![What is in the bucket?](figs/07-en.svg)
 
-::: card
-**A card for the grown-up · Go and see**
+Euclid keeps the crown. They have counted him too. It took one word.
 
-In the Museum of Natural Sciences in Brussels lies a bone about 10 cm long, from Ishango in the Congo. It is almost 20,000 years old, and it has notches that seem to stand in groups, for example three and six, or four and eight. Did somebody count with them, and what? Nobody knows. *(Everything on a card is true. Everything else is a tale.)*
+## Now you
 
-*Source: Institute of Natural Sciences, Brussels, "The Ishango Bone", naturalsciences.be.*
+Take some things from the kitchen that do not look alike: a cup, a spoon, a lemon, a potato, a sponge, a pot lid and a sock. (The sock does not live in the kitchen. Today it may come.) Make a ring out of a strip of paper. That is the crown.
+
+![Which thing got the last word?](figs/08-en.svg)
+
+1. Count the things. Touch each one and say one word. Put the crown on the thing that gets the last word.
+2. Push the things around on the table. Do not take one away, and do not bring a new one.
+3. Start with another thing and count again. Move the crown.
+
+Look for two things. Where is the crown now? And what was your last word?
+
+At the end, lay a long string round all the things. Say the last word once more, and go round the string with your finger.
+
+## The mathematical secret
+
+> Give each thing one word, and leave nothing out. Then the last word tells how many things there are. You can start where you like.
+
+This is the **number** of things. The number of boats is 6.
+
+## Think about it
+
+1. Alice counts the ducks on the water: "One, two, three, four, five." How many ducks are there?
+2. Oliver counts the plates on the table. There are 8. Then he puts them all into one pile. How many plates are in the pile? How do you know?
+3. Close your eyes. A grown-up claps, and you count the claps. Now the claps are gone. Can you still say how many there were?
+
+::: {.answers}
+**Answers.** 1. Five. The last word is for all the ducks. 2. Still 8. No plate came and no plate went. 3. Yes. You can count a thing that you cannot see or touch. The claps are gone, and your last word is still there.
 :::
 
-::: {.links}
-**For the grown-up.** There are two ideas in this tale: the last word of a count tells how many there are, and the count comes out the same in any order. Let the child say the last word. If the child counts a boat twice, do not correct it at once. Ask: "Does this one have a word already?" Tomorrow, count the bowls on the table from two different sides. The professor's last line opens the door to the number 0.
+## For the grown-up
 
-**Next tale:** 1.3, *Count with Care*. **In the Math3 Handbook:** S1, section 1.2, `prop:count-any-order`.
-:::
+**The idea.** A count gives one word to each thing, and the last word belongs to the whole group. The order does not matter, because the same things use up the same words. Later your child will count on from a group without counting it again, and add in any order. Both rest on this.
+
+**If it goes wrong.** Ask "How many are there?" after the count. Some children count again from one, and some point at the last thing and say "This one is six". Do not correct it. Ask: "And if you start over there?" If a boat gets two words, ask: "Has this one got a word already?"
+
+**Tomorrow.** Count the steps to the front door on the way out, and count them again on the way back. Ask before the second count what the last word will be.
+
+## History notes
+
+**You can count with your nose.** In the mountains of New Guinea live the Oksapmin. In their old way of counting, each number has the name of a part of the body. A count starts at one thumb. It goes over the fingers, up the arm and over the face, and down to the little finger of the other hand. That makes 27 places. Number 14 is the nose. So if a count of pigs ends at the nose, there are 14 pigs, and not one of them is a nose. You may start at the left hand or at the right hand. The middle is the nose both times.
+
+*Source: Geoffrey B. Saxe, University of California, Berkeley, "Oksapmin Counting System", culturecognition.com, opened on 1 January 2027.*
