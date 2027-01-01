@@ -10,16 +10,16 @@ Space, dish, disc = land['Space'], land['dish'], land['disc']
 TEXT = {
     'en': dict(
         hut='hut', x='km east', y='km north', which='Which wood belongs on which pole?', places=['(1, 1)', '(−1, −1)', '(1, −1)'], all=['all ways down', 'all ways up', 'two up, two down'],
-        loss='height against the summit (m)', r='distance from the summit (km)', square='only the square', best='highest possible', least='lowest possible', gx='100 m east', gy='100 m north', top='(0, 0)', low='(1, 1)',
-        map='the map', space='from the south', wa='to the northeast', wb='to the southeast', we='to the east', way='distance from (0, 0)', q0='Bends a, b, c at a level place', q1='D = ac − b²', neg='D < 0', pos='D > 0', zero='D = 0',
+        loss='height against the summit (m)', r='distance from the summit (km)', square='only the cap', best='highest possible', least='lowest possible', gx='100 m east', gy='100 m north', top='(0, 0)', low='(1, 1)',
+        map='the map', space='from the south', wa='to the northeast', wb='to the southeast', we='to the east', way='x in 100 m', hm='height (m)', q0='Bends a, b, c at a level place', q1='D = ac − b²', neg='D < 0', pos='D > 0', zero='D = 0',
         saddle='saddle', bowl='a > 0: bowl', cap='a < 0: cap', silent='no answer', s1='no top, no hollow', s2='hollow', s3='top', s4='look again',
         titles=['The map with four poles, and three wooden shapes beside it', 'The ground around a summit, a hollow and a pass, in space and as maps', 'The square pulls the height down. What the cubes add stays inside a band and wins only at 3 kilometres',
                 'The meadow behind the hut: contour map and space picture, with two level places', 'Three walks over the place (0, 0) of the meadow', 'A chart: from three bends to one number, and from its sign to the shape']),
     'vi': dict(
         hut='nhà gỗ', x='km về đông', y='km về bắc', which='Miếng gỗ nào gắn lên cọc nào?', places=['(1; 1)', '(−1; −1)', '(1; −1)'], all=['hướng nào cũng xuống', 'hướng nào cũng lên', 'hai lên, hai xuống'],
-        loss='độ cao so với đỉnh (m)', r='khoảng cách đến đỉnh (km)', square='chỉ kể bình phương', best='cao nhất có thể', least='thấp nhất có thể', gx='100 m về đông', gy='100 m về bắc', top='(0; 0)', low='(1; 1)',
-        map='bản đồ', space='nhìn từ phía nam', wa='về phía đông bắc', wb='về phía đông nam', we='về phía đông', way='khoảng cách đến (0; 0)', q0='Các độ cong a, b, c ở chỗ ván nằm ngang', q1='D = ac − b²', neg='D < 0', pos='D > 0', zero='D = 0',
-        saddle='cái yên', bowl='a > 0: cái bát', cap='a < 0: cái mũ', silent='chưa trả lời', s1='không đỉnh, không trũng', s2='chỗ trũng', s3='đỉnh', s4='phải xem thêm',
+        loss='độ cao so với đỉnh (m)', r='khoảng cách đến đỉnh (km)', square='chỉ tính cái mũ', best='cao nhất có thể', least='thấp nhất có thể', gx='100 m về đông', gy='100 m về bắc', top='(0; 0)', low='(1; 1)',
+        map='bản đồ', space='nhìn từ phía nam', wa='về phía đông bắc', wb='về phía đông nam', we='về phía đông', way='x, tính bằng 100 m', hm='độ cao (m)', q0='Các độ cong a, b, c ở chỗ ván nằm ngang', q1='D = ac − b²', neg='D < 0', pos='D > 0', zero='D = 0',
+        saddle='cái yên', bowl='a > 0: cái bát', cap='a < 0: cái mũ', silent='chưa trả lời', s1='không phải cực trị', s2='chỗ trũng', s3='đỉnh', s4='phải xem thêm',
         titles=['Bản đồ có bốn cây cọc, bên cạnh là ba miếng gỗ', 'Mặt đất quanh một đỉnh, một chỗ trũng và một cái đèo, trong không gian và trên bản đồ', 'Bình phương kéo độ cao xuống. Phần lập phương chỉ nằm trong một dải, và chỉ thắng khi cách đỉnh 3 kilômét',
                 'Đồng cỏ sau nhà gỗ: bản đồ đường mức và hình trong không gian, có hai chỗ nằm ngang', 'Ba lần đi qua điểm (0; 0) của đồng cỏ', 'Sơ đồ: từ ba độ cong đến một con số, rồi từ dấu của nó đến hình dạng']),
 }
@@ -127,20 +127,24 @@ def meadow(t, num, lang):
 
 
 def walks(t, num, lang):
-    s = Sheet(700, 300)
+    s = Sheet(700, 310)
     for k, (key, f, colour) in enumerate((('we', lambda w: w ** 3, GREY), ('wa', lambda w: 2 * w ** 3 - 3 * w * w, BLUE), ('wb', lambda w: 3 * w * w, ORANGE))):
-        cx, step = 125 + 225 * k, 1 if k == 0 else .5 ** .5
-        q = Sheet().plane(cx, 165, 110, xs=(0, 0), ys=(0, 0), grid=False, numbers=False)
+        cx = 125 + 225 * k
+        q = Sheet().plane(cx, 165, 150, xs=(0, 0), ys=(0, 0), unit_y=90, grid=False, numbers=False)
         s.text(cx, 30, t[key], bold=True)
-        s.line(*q(-.8, 0), *q(.8, 0), GREY, 1.5)
-        s.line(*q(0, -.95), *q(0, .95), GREY, 1.5)
+        s.line(*q(-.62, 0), *q(.62, 0), GREY, 1.5)
+        s.line(*q(0, -1.1), *q(0, 1.1), GREY, 1.5)
+        for z in (-1, 1):
+            s.line(cx - 4, q(0, z)[1], cx + 4, q(0, z)[1], GREY, 1.5)
+            s.text(cx + 9, q(0, z)[1] + 5, num(z), GREY, at='start', size=14)
         for x in (-.5, .5):
             s.line(q(x, 0)[0], 161, q(x, 0)[0], 169, GREY, 1.5)
             s.text(q(x, 0)[0], 165 + (-10 if k == 1 or (k == 0 and x < 0) else 22), num(x), GREY, size=14)
-        pts = [(w / 40, f(w / 40 * step)) for w in range(-32, 33)]
-        s.curve([q(x, z) for x, z in pts if abs(z) <= .95], colour if k else INK, 3.5)
+        pts = [(w / 100, f(w / 100)) for w in range(-60, 61)]
+        s.curve([q(x, z) for x, z in pts if abs(z) <= 1.1], colour if k else INK, 3.5)
         s.dot(*q(0, 0), INK, 5)
-    s.text(350, 288, t['way'] + ' (100 m)', size=15)
+    s.text(350, 296, t['way'], size=15)
+    s.text(20, 62, t['hm'], at='start', size=14)
     s.save('05', lang, t['titles'][4])
 
 

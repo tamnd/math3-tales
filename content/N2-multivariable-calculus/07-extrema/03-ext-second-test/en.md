@@ -24,7 +24,7 @@ Alice took out the table of the first tale again. This time she wrote down only 
 | $(1,-1)$ | −3.1 | −2.9 | 2.9 | 3.1 |
 | $(-1,1)$ | 2.9 | 3.1 | −3.1 | −2.9 |
 
-Look at the first pole and walk past it from west to east. On the $0.1$ kilometres before it the ground rises by $2.9$ metres, so its slope is about $29$ metres for each kilometre. On the $0.1$ kilometres after it the ground falls by $3.1$, and the slope is about $-31$. In between the slope has changed by $-60$, and this took $0.1$ kilometres. For a whole kilometre that makes $-600$.
+Look at the first pole and walk past it from west to east. On the $0.1$ kilometres before it the ground rises by $2.9$ metres, so its slope is about $29$ metres for each kilometre. On the $0.1$ kilometres after it the ground falls by $3.1$, and the slope is about $-31$. The first slope belongs to the middle of its piece, $0.05$ kilometres before the pole, and the second to a place $0.05$ kilometres behind it. So the slope changes by $-60$ on $0.1$ kilometres. For a whole kilometre that makes $-600$.
 
 This number tells how fast the slope changes. It is the second derivative of Chapter 6, and here we call it the **bend**. A negative bend is a hill under the feet, a positive one is a dip. The slopes of the mountain were $300(1-x^2)$ to the east and $300(1-y^2)$ to the north, and from them one gets the bends at each point $(x,y)$ exactly: $-600x$ in the direction east, and $-600y$ in the direction north.
 
@@ -37,11 +37,13 @@ There is a third bend, the mixed one. It tells how fast the slope to the east ch
 | $(1,-1)$ | −600 | 0 | 600 | −360000 |
 | $(-1,1)$ | 600 | 0 | −600 | −360000 |
 
-The last column is the number that sorted the soup bowls in the last tale. There $a$, $b$ and $c$ stood in the formula of the bowl. Here they are bends of the ground, and the bridge between the two is the bent board of Chapter 6. Near a level place, for a step of $u$ to the east and $v$ to the north, it has the height
+The last column is the number that sorted the soup bowls in the last tale. But $a$, $b$ and $c$ now mean something new. There they stood in the formula $ax^2+2bxy+cy^2$ of the bowl, and here they are bends. The bends of a bowl are twice as large: $x^2$ has the slope $2x$ and the bend $2$. All three are doubled, so $ac-b^2$ becomes $4$ times as large and keeps its sign.
+
+On the mountain the bridge between the two is the bent board of Chapter 6. Near a level place, for a step of $u$ to the east and $v$ to the north, it has the height
 
 $$\text{height of the place}+\tfrac12\bigl(au^2+2buv+cv^2\bigr).$$
 
-The $\frac12$ makes the shape flatter and changes no sign. So the bent board is a cap at $(1,1)$, a bowl at $(-1,-1)$ and a saddle at the other two. This time the answer holds for all directions.
+Here the $\frac12$ takes the doubling back. So the bent board is a cap at $(1,1)$, a bowl at $(-1,-1)$ and a saddle at the other two. This time the answer holds for all directions.
 
 ![Figure 2. The ground up to half a kilometre from three of the poles, in space and as a round map. A minus stands where the ground is lower than at the pole, a plus where it is higher.](figs/02-en.svg)
 
@@ -57,7 +59,7 @@ With $v$ to the north it is the same. Now let $r$ be the distance from the pole,
 
 $$h(1+u,1+v)=1600-300r^2-100(u^3+v^3).$$
 
-The first two parts are the cap. The last part is the mistake. Neither $u$ nor $v$ is longer than $r$, so $u^3+v^3$ is at most $r\cdot u^2+r\cdot v^2=r^3$. Even if the mistake pushes upward as hard as it can, it lifts the ground by no more than $100r^3$.
+The first two parts are the cap. The last part is the mistake. It pushes the ground upward where $u^3+v^3$ is negative, for example to the south and to the west. How strong can it be? Neither $u$ nor $v$ is longer than $r$, so the size of $u^3+v^3$, whatever its sign, is at most $r\cdot u^2+r\cdot v^2=r^3$. The mistake lifts the ground by no more than $100r^3$.
 
 | Distance $r$ in km | 0.1 | 0.5 | 1 | 2 | 3 |
 |---|---:|---:|---:|---:|---:|
@@ -66,9 +68,9 @@ The first two parts are the cap. The last part is the mistake. Neither $u$ nor $
 
 Near the pole the cube has no chance. If one halves the distance, the square is divided by $4$ and the cube by $8$. The nearer one comes, the safer is the lead of the cap, and only at $3$ kilometres can the mistake catch up with it. There it really does: the place $(1,-2)$ at the edge of the map is $3$ kilometres south of the summit and has $1600$ metres too.
 
-![Figure 3. In the middle the cap alone. The ground can lie anywhere in the blue band, and the band stays below 0 as long as the distance is less than 3 kilometres.](figs/03-en.svg)
+![Figure 3. The heights around the pole (1, 1). The orange curve is the cap alone. The ground can lie anywhere in the blue band, and the band stays below 0 as long as the distance is less than 3 kilometres.](figs/03-en.svg)
 
-For other mountains the numbers are different, and the reason is the same. A cap goes down in every direction by at least some fixed number times $r^2$. This was the lowest point of the curve in the last tale. The mistake of the bent board becomes smaller than any share of $r^2$ that one likes to name, if one only stays near enough. Chapter 6 showed this for functions whose second derivatives are continuous. So name half of what the cap loses. Near the place the mistake cannot win back more than this half, and the ground stays below the pole. For a bowl one turns the picture over.
+For other mountains the numbers are different, and the reason is the same. A cap goes down in every direction by at least $mr^2$, with a fixed number $m>0$. We found such an $m$ in the last tale, as the lowest point of a curve. Chapter 6 showed for functions with continuous second derivatives that the mistake becomes small even when it is compared with $r^2$. So near enough to the pole it is smaller than $\frac12mr^2$. There the cap takes away at least $mr^2$, the mistake gives back less than half of it, and the ground stays below the pole. For a bowl one turns the picture over.
 
 For a saddle one needs only two directions. At $(1,-1)$ the board goes down to the east by $300u^2$ and up to the north by $300v^2$. In each of these directions the mistake loses against the square, just as before. So close to the pole there is lower ground and higher ground, and the place is neither a top nor a hollow.
 
@@ -77,8 +79,8 @@ For a saddle one needs only two directions. At $(1,-1)$ the board goes down to t
 
 | Put out your hand when fog is near
 |     And feel what wood is there.
-| A cap: you need not climb from here,
-|     For higher is but air.
+| A cap: no step goes up from here,
+|     So sit and breathe the air.
 |
 | A bowl: you need not fear to fall,
 |     All ways go up from you.
@@ -104,7 +106,7 @@ To see it one has to leave the directions of the axes. To the northeast, with $x
 
 At $(1,1)$ the bends are $a=6$, $b=-3$, $c=6$, and $ac-b^2=36-9=27$ is positive. So $a$ decides, and it is a bowl. The height there is $1+1-3=-1$: a hollow, one metre deep, in which the mule has always found his puddle.
 
-The mixed bend can also spoil a place that looks safe. The second soup bowl, $x^2+3xy+y^2$, has the bends $2$ and $2$ to the east and to the north, and both are positive. Its mixed bend is $3$, and $ac-b^2=4-9=-5$.
+The mixed bend can also spoil a place that looks safe. The second soup bowl, $x^2+3xy+y^2$, has the bends $2$ and $2$ to the east and to the north, and both are positive. Its mixed bend is $3$, and $ac-b^2=4-9=-5$. (In the last tale the numbers of this bowl were $1$, $\frac32$, $1$, and we got $-\frac54$, which is a quarter of it.)
 
 ## The road so far
 

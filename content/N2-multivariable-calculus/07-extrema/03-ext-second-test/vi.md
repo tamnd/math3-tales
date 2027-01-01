@@ -7,9 +7,9 @@ by: "Một người khách vừa từ sương mù bước vào"
 
 Giữa sương mù, biển chỉ đường chỉ là một cái cọc giữ kín ý kiến của mình. Muốn đọc thì phải dí mũi vào biển, mà thường thì trán đã đụng cọc từ trước đó rồi.
 
-Vì thế bác giữ nhà gỗ quyết định rằng ngọn núi phải đọc được bằng tay. Ở mỗi nơi trong bốn nơi tấm ván nằm ngang, bác dựng một cây cọc, rồi đẽo bốn miếng gỗ để gắn lên đầu cọc: một cái mũ, một cái bát và hai cái yên. Ai gặp cọc trong sương chỉ cần đưa tay lên sờ. Gặp cái mũ thì biết từ đây lối nào cũng xuống, gặp cái bát thì biết lối nào cũng lên, còn gặp cái yên thì có hai lối lên và hai lối xuống.
+Vì thế bác giữ nhà gỗ quyết định rằng ngọn núi phải đọc được bằng tay. Bốn nơi tấm ván nằm ngang, bác dựng mỗi nơi một cây cọc, rồi đẽo bốn miếng gỗ để gắn lên đầu cọc: một cái mũ, một cái bát và hai cái yên. Ai gặp cọc trong sương chỉ cần đưa tay lên sờ. Gặp cái mũ thì biết từ đây lối nào cũng xuống, gặp cái bát thì biết lối nào cũng lên, còn gặp cái yên thì có hai lối lên và hai lối xuống.
 
-Nhưng trước khi cầm búa, bác muốn nghe một lý do. Trong bảng của cô bé Alice, mỗi nơi chỉ được so với bốn chỗ bên cạnh, mà từ buổi tối đổ canh bác không tin vào bốn hướng nữa. "Bác chỉ đóng đinh một lần thôi," bác nói.
+Nhưng trước khi cầm búa, bác muốn nghe một lý do. Trong bảng của cô bé Alice, mỗi nơi chỉ được so với bốn chỗ bên cạnh, mà từ tối canh đổ bác không tin vào bốn hướng nữa. "Bác chỉ đóng đinh một lần thôi," bác nói.
 
 ![Hình 1. Bốn nơi ván nằm ngang và ba hình dạng. Miếng gỗ nào hợp với cọc nào?](figs/01-vi.svg)
 
@@ -24,9 +24,9 @@ Alice lấy lại bảng số của truyện thứ nhất. Lần này cô chỉ 
 | $(1;\ -1)$ | −3,1 | −2,9 | 2,9 | 3,1 |
 | $(-1;\ 1)$ | 2,9 | 3,1 | −3,1 | −2,9 |
 
-Hãy nhìn dòng đầu và đi ngang qua cây cọc ấy từ tây sang đông. Trên $0{,}1$ kilômét trước cọc, đất lên $2{,}9$ mét, vậy độ dốc vào khoảng $29$ mét trên mỗi kilômét. Trên $0{,}1$ kilômét sau cọc, đất xuống $3{,}1$ mét, độ dốc vào khoảng $-31$. Từ đoạn trước sang đoạn sau, độ dốc đã đổi $-60$ trong vòng $0{,}1$ kilômét. Tính cho cả kilômét thì được $-600$.
+Hãy nhìn dòng đầu và đi ngang qua cây cọc ấy từ tây sang đông. Trên $0{,}1$ kilômét trước cọc, đất lên $2{,}9$ mét, vậy độ dốc vào khoảng $29$ mét trên mỗi kilômét. Trên $0{,}1$ kilômét sau cọc, đất xuống $3{,}1$ mét, độ dốc vào khoảng $-31$. Độ dốc thứ nhất ứng với điểm giữa của đoạn trước, cách cọc $0{,}05$ kilômét, còn độ dốc thứ hai ứng với điểm giữa của đoạn sau, cũng cách cọc $0{,}05$ kilômét. Vậy trên $0{,}1$ kilômét độ dốc thay đổi $-60$. Tính cho cả kilômét thì được $-600$.
 
-Con số này cho biết độ dốc thay đổi nhanh đến đâu. Nó chính là đạo hàm cấp hai của Chương 6, và ở đây ta gọi là **độ cong**. Độ cong âm nghĩa là đất khum lên dưới chân như mu bàn tay, độ cong dương nghĩa là đất trũng xuống như lòng bàn tay. Độ dốc của ngọn núi là $300(1-x^2)$ về phía đông và $300(1-y^2)$ về phía bắc. Từ đó tính được đúng độ cong tại mỗi điểm $(x;\ y)$: theo hướng đông là $-600x$, theo hướng bắc là $-600y$.
+Con số này cho biết độ dốc thay đổi nhanh đến đâu. Nó chính là đạo hàm cấp hai của Chương 6, và ở đây ta gọi là **độ cong**. (Trong sách, "độ cong" còn là tên của một đại lượng khác, đo xem một đường uốn gắt đến đâu. Trong chương này, chữ ấy luôn chỉ đạo hàm cấp hai.) Độ cong âm nghĩa là đất khum lên dưới chân như mu bàn tay, độ cong dương nghĩa là đất trũng xuống như lòng bàn tay. Độ dốc của ngọn núi là $300(1-x^2)$ về phía đông và $300(1-y^2)$ về phía bắc. Từ đó tính được đúng độ cong tại mỗi điểm $(x;\ y)$: theo hướng đông là $-600x$, theo hướng bắc là $-600y$.
 
 Còn một độ cong thứ ba, gọi là độ cong hỗn hợp. Nó cho biết khi ta đi về bắc thì độ dốc về phía đông thay đổi nhanh đến đâu. Trên ngọn núi này nó bằng $0$ ở mọi nơi, vì trong $300(1-x^2)$ không có $y$. Ta viết $a$ cho độ cong theo hướng đông, $b$ cho độ cong hỗn hợp và $c$ cho độ cong theo hướng bắc.
 
@@ -37,17 +37,19 @@ Còn một độ cong thứ ba, gọi là độ cong hỗn hợp. Nó cho biết
 | $(1;\ -1)$ | −600 | 0 | 600 | −360000 |
 | $(-1;\ 1)$ | 600 | 0 | −600 | −360000 |
 
-Cột cuối là con số đã giúp ta phân loại bát canh ở truyện trước. Ở đó $a$, $b$, $c$ nằm trong công thức của cái bát. Ở đây chúng là độ cong của mặt đất. Nối hai bên với nhau là tấm ván cong của Chương 6. Gần một nơi ván nằm ngang, khi bước $u$ về đông và $v$ về bắc, tấm ván cong có độ cao
+Cột cuối là con số đã giúp ta phân loại bát canh ở truyện trước. Nhưng $a$, $b$, $c$ bây giờ mang nghĩa mới. Ở đó chúng nằm trong công thức $ax^2+2bxy+cy^2$ của cái bát, còn ở đây chúng là độ cong. Độ cong của cái bát lớn gấp đôi: $x^2$ có độ dốc $2x$ và độ cong $2$. Cả ba số đều gấp đôi, nên $ac-b^2$ lớn gấp $4$ lần và vẫn giữ dấu.
+
+Trên ngọn núi, nối hai bên với nhau là tấm ván cong của Chương 6. Gần một nơi ván nằm ngang, khi bước $u$ về đông và $v$ về bắc, tấm ván cong có độ cao
 
 $$\text{độ cao tại cọc}+\tfrac12\bigl(au^2+2buv+cv^2\bigr).$$
 
-Số $\frac12$ chỉ làm cho hình dạng bẹt đi chứ không đổi dấu nào. Vậy tấm ván cong là cái mũ tại $(1;\ 1)$, là cái bát tại $(-1;\ -1)$ và là cái yên tại hai nơi còn lại. Lần này câu trả lời đúng cho mọi hướng.
+Số $\frac12$ ở đây trả lại đúng phần đã gấp đôi. Vậy tấm ván cong là cái mũ tại $(1;\ 1)$, là cái bát tại $(-1;\ -1)$ và là cái yên tại hai nơi còn lại. Lần này câu trả lời đúng cho mọi hướng.
 
 ![Hình 2. Mặt đất trong vòng nửa kilômét quanh ba cây cọc, trong không gian và trên bản đồ tròn. Dấu trừ là chỗ thấp hơn chân cọc, dấu cộng là chỗ cao hơn.](figs/02-vi.svg)
 
 ## Bình phương và lập phương
 
-"Ván là ván," bác giữ nhà gỗ nói. "Còn cọc của bác thì cắm xuống đất." Bác có lý. Tấm ván cong chỉ đi sát mặt đất, và giữa hai thứ vẫn có sai số. Liệu sai số có thể đội cái mũ lên ở một chỗ nào đó, đến nỗi nó không còn là cái mũ không?
+"Ván là ván," bác giữ nhà gỗ nói. "Còn cọc của bác thì cắm xuống đất." Bác có lý. Tấm ván cong chỉ đi sát mặt đất, và giữa hai thứ vẫn có sai số. Liệu ở đâu đó sai số có đẩy phồng mặt đất lên, đến mức cái mũ chẳng còn là mũ nữa?
 
 Với ngọn núi này, ta xem được tận mặt sai số ấy. Cách đỉnh một khoảng $u$ về phía đông, ta thay $1+u$ vào $p(t)=3t-t^3$:
 
@@ -57,7 +59,7 @@ $$3(1+u)-(1+3u+3u^2+u^3)=2-3u^2-u^3.$$
 
 $$h(1+u,1+v)=1600-300r^2-100(u^3+v^3).$$
 
-Hai phần đầu là cái mũ. Phần cuối là sai số. Cả $u$ lẫn $v$ đều không dài hơn $r$, nên $u^3+v^3$ nhiều nhất là $r\cdot u^2+r\cdot v^2=r^3$. Dù sai số có ra sức đẩy lên, nó cũng không nâng được mặt đất quá $100r^3$.
+Hai phần đầu là cái mũ. Phần cuối là sai số. Nó đẩy mặt đất lên ở những chỗ $u^3+v^3$ âm, chẳng hạn về phía nam và phía tây. Nó đẩy được mạnh đến đâu? Cả $u$ lẫn $v$ đều không dài hơn $r$, nên độ lớn của $u^3+v^3$, không kể dấu, nhiều nhất là $r\cdot u^2+r\cdot v^2=r^3$. Vậy sai số không nâng được mặt đất quá $100r^3$.
 
 | Khoảng cách $r$ (km) | 0,1 | 0,5 | 1 | 2 | 3 |
 |---|---:|---:|---:|---:|---:|
@@ -66,9 +68,9 @@ Hai phần đầu là cái mũ. Phần cuối là sai số. Cả $u$ lẫn $v$ �
 
 Ở gần cọc, lập phương không có cửa thắng. Khoảng cách giảm một nửa thì bình phương chia cho $4$, còn lập phương chia cho $8$. Càng đến gần, cái mũ càng thắng đậm, và phải ra đến $3$ kilômét thì sai số mới đuổi kịp. Ở đó nó đuổi kịp thật: nơi $(1;\ -2)$ trên mép bản đồ cách đỉnh $3$ kilômét về phía nam và cũng cao $1600$ mét.
 
-![Hình 3. Đường ở giữa chỉ tính cái mũ. Mặt đất có thể nằm ở bất cứ đâu trong dải xanh, và khi chưa đi đủ 3 kilômét thì cả dải nằm dưới số 0.](figs/03-vi.svg)
+![Hình 3. Độ cao quanh cây cọc (1; 1). Đường màu cam chỉ tính cái mũ. Mặt đất có thể nằm ở bất cứ đâu trong dải xanh, và khi chưa đi đủ 3 kilômét thì cả dải nằm dưới số 0.](figs/03-vi.svg)
 
-Ở ngọn núi khác, con số khác nhưng lý do vẫn vậy. Theo hướng nào thì cái mũ cũng hạ xuống ít nhất một số cố định nhân với $r^2$, đó là điểm thấp nhất của đường cong trong truyện trước. Còn sai số của tấm ván cong thì nhỏ hơn bất cứ phần nào của $r^2$ mà ta muốn, miễn là đứng đủ gần. Chương 6 đã chứng tỏ điều này cho các hàm có đạo hàm cấp hai liên tục. Vậy ta chọn phần ấy là một nửa độ hạ của cái mũ. Ở gần cọc, sai số không đòi lại được quá một nửa, nên mặt đất vẫn thấp hơn chân cọc. Với cái bát thì lật ngược hình lại.
+Ở ngọn núi khác, con số khác nhưng lý do vẫn vậy. Theo hướng nào cái mũ cũng hạ xuống ít nhất $mr^2$, với một số cố định $m>0$. Truyện trước đã tìm ra một số $m$ như thế: đó là điểm thấp nhất của một đường cong. Còn sai số thì, như Chương 6 đã chỉ ra cho các hàm có đạo hàm cấp hai liên tục, trở nên rất nhỏ ngay cả khi đem so với $r^2$. Vậy đứng đủ gần cọc thì sai số nhỏ hơn $\frac12mr^2$. Ở đó cái mũ lấy đi ít nhất $mr^2$, sai số chỉ trả lại chưa đến một nửa, nên mặt đất vẫn thấp hơn chân cọc. Với cái bát thì lật ngược hình lại.
 
 Với cái yên, chỉ cần hai hướng. Tại $(1;\ -1)$, tấm ván cong hạ xuống $300u^2$ theo hướng đông và lên cao $300v^2$ theo hướng bắc. Theo từng hướng ấy, sai số lại thua bình phương như trên. Vậy sát bên cọc có chỗ thấp hơn và cũng có chỗ cao hơn, nên nơi này không phải đỉnh, cũng không phải chỗ trũng.
 
@@ -77,15 +79,15 @@ Với cái yên, chỉ cần hai hướng. Tại $(1;\ -1)$, tấm ván cong h�
 
 | Sương dày thì cứ đưa tay,
 | Gỗ trên đầu cọc sẽ bày lối đi.
-| Mũ tròn, lên nữa làm gì?
-| Muốn cao hơn nữa, có đi đằng trời.
-| Bát tròn: bốn phía lên đồi,
-| Yên thì hai xuống, hai thời ngược lên.
+| Mũ tròn: còn phải leo chi,
+| Quanh đây thấp cả, trên thì toàn mây.
+| Bát tròn: bốn phía dốc vây,
+| Yên thì phía xuống, phía này lại lên.
 | Qua đèo nhớ vỗ cái yên,
 | Bên kia dốc núi là miền chưa quen.
 :::
 
-## Cánh đồng cỏ không cong
+## Đồng cỏ không cong
 
 Bác giữ nhà gỗ đóng đinh xong thì nhớ ra đồng cỏ sau nhà. Mặt đất ở đó chỉ nhấp nhô vài mét, nhưng khách đi ra chỗ giặt vẫn hay lạc. Lấy cổng vườn làm gốc, đo $x$ và $y$ bằng trăm mét, thì độ cao tính bằng mét là
 
@@ -93,17 +95,17 @@ $$g(x,y)=x^3+y^3-3xy.$$
 
 Độ dốc về phía đông là $3x^2-3y$, về phía bắc là $3y^2-3x$. Cả hai bằng $0$ khi $y=x^2$ và $x=y^2$. Suy ra $x=x^4$, tức là $x=0$ hoặc $x=1$, và có hai nơi ván nằm ngang: $(0;\ 0)$ ở cổng vườn, và $(1;\ 1)$.
 
-Các độ cong là $a=6x$ và $c=6y$. Oliver ra cổng vườn rồi về báo rằng cả hai đều bằng $0$. Theo cậu, chỗ như thế xứng đáng được một cái đĩa phẳng, và cậu bắt tay vào cưa luôn. Nhưng cậu quên độ cong hỗn hợp. Trong độ dốc $3x^2-3y$ có $y$, cứ đi về bắc là nó giảm: $b=-3$. Vậy tại cổng vườn $ac-b^2=0-9=-9$, và đó là cái yên.
+Các độ cong là $a=6x$ và $c=6y$. Oliver ra cổng vườn rồi về báo rằng cả hai đều bằng $0$. Theo cậu, chỗ như thế chỉ đáng gắn một cái đĩa phẳng, và cậu bắt tay vào cưa luôn. Nhưng cậu quên độ cong hỗn hợp. Trong độ dốc $3x^2-3y$ có $y$, cứ đi về bắc là nó giảm: $b=-3$. Vậy tại cổng vườn $ac-b^2=0-9=-9$, và đó là cái yên.
 
 ![Hình 4. Đồng cỏ. Trên các đường màu đen, độ cao bằng 0. Chúng cắt nhau ở cổng vườn, còn quanh nơi kia thì đường mức khép thành vòng.](figs/04-vi.svg)
 
-Muốn nhìn thấy cái yên, phải rời hướng của hai trục. Đi về đông bắc, với $x=y=t$, độ cao là $2t^3-3t^2$, và khi $t$ nhỏ thì số này âm ở cả hai bên. Đi về đông nam, với $x=t$ và $y=-t$, độ cao là $3t^2$, dương ở cả hai bên. Vậy mặt đất có thể cong, dù theo hướng đông không cong mà theo hướng bắc cũng không cong.
+Muốn nhìn thấy cái yên, phải rời hướng của hai trục. Đi về đông bắc, với $x=y=t$, độ cao là $2t^3-3t^2$, và khi $t$ nhỏ thì số này âm ở cả hai bên. Đi về đông nam, với $x=t$ và $y=-t$, độ cao là $3t^2$, dương ở cả hai bên. Vậy mặt đất vẫn có thể cong, dù cả hướng đông lẫn hướng bắc đều không cong.
 
 ![Hình 5. Ba lần đi qua cổng vườn. Hai lần cho thấy cái yên, còn lần đi về phía đông thì không.](figs/05-vi.svg)
 
-Tại $(1;\ 1)$ thì $a=6$, $b=-3$, $c=6$, và $ac-b^2=36-9=27$ là số dương. Khi đó $a$ quyết định, và nơi này là cái bát. Độ cao ở đó là $1+1-3=-1$: một chỗ trũng sâu một mét, nơi chú la vẫn tìm được vũng nước của mình.
+Tại $(1;\ 1)$ thì $a=6$, $b=-3$, $c=6$, và $ac-b^2=36-9=27$ là số dương. Khi đó $a$ quyết định, và nơi này là cái bát. Độ cao ở đó là $1+1-3=-1$: một chỗ trũng sâu một mét, nơi con la vẫn tìm được vũng nước của mình.
 
-Độ cong hỗn hợp cũng có thể làm hỏng một nơi trông rất yên ổn. Bát canh thứ hai, $x^2+3xy+y^2$, có độ cong $2$ theo hướng đông và $2$ theo hướng bắc, cả hai đều dương. Nhưng độ cong hỗn hợp của nó là $3$, và $ac-b^2=4-9=-5$.
+Độ cong hỗn hợp cũng có thể làm hỏng một nơi trông rất yên ổn. Bát canh thứ hai, $x^2+3xy+y^2$, có độ cong $2$ theo hướng đông và $2$ theo hướng bắc, cả hai đều dương. Nhưng độ cong hỗn hợp của nó là $3$, và $ac-b^2=4-9=-5$. (Ở truyện trước, ba con số của bát này là $1$, $\frac32$, $1$, và ta được $-\frac54$, bằng một phần tư số ở đây.)
 
 ## Con đường đã đi
 
