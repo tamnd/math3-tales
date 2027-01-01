@@ -8,7 +8,7 @@ from types import SimpleNamespace
 
 import kit
 from landing import DARK, INK
-from market import BOX, board, closed_box, cloth, egg, guest, hall
+from market import BOX, board, closed_box, cloth, egg, hall
 from sheet import Sheet, both
 
 D = SimpleNamespace(**runpy.run_path(str(Path(__file__).resolve().parent.parent / 'door.py')))
@@ -42,13 +42,13 @@ def draw(lang, t, num):
 
     s = Sheet(700, 430)
     hall(s, 380, behind=False)
-    k = 42
-    s.rect(70, 150, 236, 220, '#fdf6e6', DARK, 6, r=5)
-    s.line(92, 344, 288, 344, INK, 3)
-    for i, (day, colour) in enumerate(((THURSDAY, RED), (FRIDAY, BLUE))):
-        s.rect(118 + 86 * i, 344 - PLACE[day] * k, 52, PLACE[day] * k, colour, INK, 2.2)
-    s.add(guest('mina', 560, 414, 1.9, -1, arm=52, holds=True))
-    s.save('03', lang, 'From far away Mina sees only two bars and no numbers: one is two steps high and the other three')
+    b = board(s, 302, 356, 2, 4, gap=34, width=34, between=30, numbers={})
+    b.bar(1, PLACE[THURSDAY], RED)
+    b.bar(2, PLACE[FRIDAY], BLUE)
+    for m in range(5):                                            # the numbers are there, but nobody can read them from here
+        s.line(272, 356 - 34 * m, 286, 356 - 34 * m, '#9a9486', 5)
+    s.add(kit.person('oliver', 180, 400, .95, 1, 20), kit.person('alice', 520, 400, .95, -1, 20))
+    s.save('03', lang, 'From far away one sees only two bars and no numbers: one is two steps high and the other three')
 
     s = Sheet(700, 520)
     hall(s, 470, behind=False)
