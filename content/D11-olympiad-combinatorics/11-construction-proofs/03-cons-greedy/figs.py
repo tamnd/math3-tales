@@ -10,14 +10,14 @@ CRUST = '#c98f4e'
 TEXT = {
     'en': dict(
         titles=['The loaf in fifteen parts and the box of flags', 'Three halvings and the rest', 'The share in three pieces', 'Three portions laid along one loaf', 'The numerators go down', 'The flags on the edge of the loaf', 'Coins for the amount 6', 'The road of this tale'],
-        name='Nolbren', loaf='one loaf: 1,200 g', share='7/15 = 560 g', box='flags, one of each kind', rest='rest 35 g', zoom='16 times larger', same='560 : 16 = 35', lastg='10 g',
+        name='Nolbren', loaf='one loaf: 1,200 g', share='7/15 = 560 g', box='flags, one of each kind', rest='rest 35 g', zoom='rest 35 g, 16 times larger', same='16 × 35 = 560', lastg='10 g', third='the piece 1/3',
         portion='portion {}', out='sticks out: 6/15', one='one loaf = 15/15', first='share {}', below='a rest below 1/6', greedy='greedy', best='fewest', stuck='without the 1', coins='{} coins', open='2 is left', zero='nothing left',
-        road=[('Halving', 'less, but never nothing'), ('The largest flag', '1/3, 1/8, 1/120'), ('What falls?', 'the numerator'), ('Why?', 'less than one portion'), ('No flag twice', 'the next one is smaller'), ('Ending is not winning', '3 + 3 beats 4 + 1 + 1')]),
+        road=[('Halving', 'less, but never nothing'), ('The largest flag', '1/3, 1/8, 1/120'), ('What falls?', 'the numerator'), ('Why?', 'less than one portion'), ('No flag twice', 'the next one is smaller'), ('Is it the best?', 'not always: 3 + 3')]),
     'vi': dict(
-        titles=['Ổ bánh chia mười lăm phần và hộp cờ', 'Ba lần chia đôi và phần còn thiếu', 'Phần bánh ghép từ ba miếng', 'Ba phần bánh đặt dọc theo một ổ', 'Các tử số đi xuống', 'Các lá cờ trên mép ổ bánh', 'Những đồng xu để trả 6', 'Con đường của truyện này'],
-        name='bác Nolbren', loaf='một ổ bánh: 1200 g', share='7/15 = 560 g', box='cờ, mỗi loại một lá', rest='thiếu 35 g', zoom='phóng to 16 lần', same='560 : 16 = 35', lastg='10 g',
-        portion='phần {}', out='thò ra: 6/15', one='một ổ = 15/15', first='phần bánh {}', below='chỗ trống dưới 1/6', greedy='tham lam', best='ít nhất', stuck='không có đồng 1', coins='{} đồng', open='còn phải trả 2', zero='hết',
-        road=[('Chia đôi', 'ít dần mà không hết'), ('Cờ lớn nhất', '1/3, 1/8, 1/120'), ('Cái gì giảm?', 'tử số'), ('Vì sao?', 'thò ra chưa tới một phần'), ('Không cờ nào lặp', 'cờ sau luôn nhỏ hơn'), ('Xong chưa phải nhất', '3 + 3 hơn 4 + 1 + 1')]),
+        titles=['Ổ bánh chia mười lăm phần và hộp cờ', 'Ba lần chia đôi và phần còn thiếu', 'Suất bánh ghép từ ba miếng', 'Ba suất bánh đặt dọc theo một ổ', 'Các tử số đi xuống', 'Các lá cờ trên mép ổ bánh', 'Những đồng xu để trả 6', 'Con đường của truyện này'],
+        name='bác Nolbren', loaf='một ổ bánh: 1200 g', share='7/15 = 560 g', box='cờ, mỗi loại một lá', rest='thiếu 35 g', zoom='phần thiếu 35 g, phóng to 16 lần', same='16 × 35 = 560', lastg='10 g', third='miếng 1/3',
+        portion='suất {}', out='thò ra: 6/15', one='một ổ = 15/15', first='suất bánh {}', below='chỗ trống dưới 1/6', greedy='tham lam', best='ít nhất', stuck='không có đồng 1', coins='{} đồng', open='còn phải trả 2', zero='hết',
+        road=[('Chia đôi', 'ít dần mà không hết'), ('Cờ lớn nhất', '1/3, 1/8, 1/120'), ('Cái gì giảm?', 'tử số'), ('Vì sao?', 'thò ra chưa tới một suất'), ('Không cờ nào lặp', 'cờ sau luôn nhỏ hơn'), ('Có tốt nhất không?', 'chưa chắc: 3 + 3')]),
 }
 
 
@@ -67,8 +67,8 @@ def draw(lang, t, num):
     s.text(590, 36, t['rest'], bold=True, at='end')
     s.line(555, 108, 30, 176, ORANGE, 1.5, '6 5')
     s.line(590, 108, 590, 176, ORANGE, 1.5, '6 5')
-    s.text(576, 148, t['zoom'], at='end', size=15)
-    s.text(310, 268, t['same'])
+    s.text(30, 264, t['zoom'], at='start', bold=True)
+    s.text(590, 264, t['same'], at='end')
     s.save('02', lang, next(names))
 
     flags, rests = greedy(SHARE)
@@ -130,7 +130,7 @@ def draw(lang, t, num):
         s.line(a + 2, y, b - 2, y, ORANGE if n == 3 else BLUE, 5)
         s.text((a + b) / 2, y + 22, step, bold=True, size=15)
     s.line(x + 2, 184, x + w / 3, 184, INK, 3)
-    s.text(x + w / 6, 204, '1/3', bold=True)
+    s.text(x + w / 6, 204, t['third'], bold=True)
     s.line(x + 2, 220, x + w / 6, 220, ORANGE, 5)
     s.text(x + w / 6 + 12, 226, t['below'], at='start', size=15)
     s.save('06', lang, next(names))

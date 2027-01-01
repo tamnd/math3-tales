@@ -25,7 +25,7 @@ He picked up the flag with $\frac1{32}$, put it back, because that would be $37.
 
 So after three cuts he stood before the same task as in the beginning, only sixteen times smaller. The next three cuts will leave it once more, again sixteen times smaller, and so on for ever. The rest gets less and less, and it is never nothing.
 
-This is worth a moment. "There is less each time" sounds like a reason why something must come to an end. It is none.
+So "there is less each time" is not enough to show that something must come to an end. Here there is less each time, and it goes on for ever.
 
 ## The largest that fits
 
@@ -64,11 +64,11 @@ The last piece was hardly more than a crumb, and its flag was larger than the br
 
 Look at the last column of the table once more, and only at the upper numbers, the **numerators**: $7$, then $2$, then $1$, then $0$. Each is a whole number, and each is smaller than the one before. A weight can become smaller for ever. A whole number that is not below zero cannot. From $7$ it can go down at most seven times.
 
-With halving, the rest was $\frac{7}{240}$ after three cuts, so the numerator had come back to $7$. That is the difference. But does the greedy rule lower the numerator each time, or only in this case?
+With halving, $35$ of the $1{,}200$ grams were missing after three cuts. That is $\frac{35}{1200}=\frac{7}{240}$ of the loaf, so the numerator had come back to $7$. That is the difference. But does the greedy rule lower the numerator each time, or only in this case?
 
-For the first cut, Alice laid three portions of $\frac{7}{15}$ end to end. She took three, because the flag was $\frac13$. Two portions are shorter than a loaf, because $\frac12$ was too large. Three portions are longer than a loaf, because $\frac13$ did fit.
+For the first cut, Alice laid three portions of $\frac{7}{15}$ end to end. She took three, because the flag was $\frac13$. Two portions are shorter than a loaf, because $\frac12$ was too large. Three portions are at least as long as a loaf, because $\frac13$ did fit.
 
-![Figure 4. Two portions are shorter than the loaf, three are longer. The part that sticks out is less than one portion: 6 fifteenths, and not 7.](figs/04-en.svg)
+![Figure 4. Two portions are shorter than the loaf, and here three are longer. The part that sticks out is less than one portion: 6 fifteenths, and not 7.](figs/04-en.svg)
 
 Three portions are $21$ fifteenths, and a loaf is $15$ of them, so $6$ fifteenths stick out. This is less than one portion, because after two portions we were still inside the loaf. So $6$ is smaller than $7$, and this is the whole reason.
 
@@ -117,7 +117,7 @@ With coins one sees it at one look. In one game of the arcade there are wooden c
 
 ![Figure 7. The amount 6. Greedy takes the 4 first and needs three coins. Two coins are enough. Without the coin 1, greedy gets stuck.](figs/07-en.svg)
 
-So there are three questions about a greedy rule, and each needs its own answer. Does it ever get stuck? Does it come to an end? Is the result the best one? For the loaf we have shown the first two, and the third is false. With the coins $1$, $3$ and $4$ it is the same. With the coins $1$, $2$, $5$ and $10$ the greedy way is always the one with the fewest coins. This needs a proof of its own, and here we take it on trust.
+So there are three questions about a greedy rule, and each needs its own answer. Does it ever get stuck? Does it come to an end? Is the result the best one? For the loaf the answers are no, yes and no: it never gets stuck, it ends, and another way can be better. With the coins $1$, $3$ and $4$ the three answers are the same. With the coins $1$, $2$, $5$ and $10$ the greedy way is always the one with the fewest coins. This needs a proof of its own, and here we take it on trust.
 
 Nolbren carried his bread home in three pieces. The crumb travelled in a matchbox, under its flag.
 
@@ -128,10 +128,10 @@ Nolbren carried his bread home in three pieces. The crumb travelled in a matchbo
 ::: {.verse}
 **Seven, Two, One**
 
-| The knife may halve and halve again
-| And never reach the end.
-| Less bread is left, and less, and then
-| Still less, my hungry friend.
+| Halve what is missing, halve again,
+| From morning until night.
+| There's always something missing then,
+| However small and slight.
 |
 | But watch the number on the top:
 | From seven down to two,
@@ -163,7 +163,7 @@ In tale 3.2 the same two processes stood side by side: a cake of which one alway
 | Greedy rule | The largest board for the gap | Build something without thinking far ahead |
 | The numerator falls | Three portions stick out over one loaf | Prove that the cutting ends |
 | The next flag is smaller | The steps between the flags | Prove that no flag comes twice |
-| Ending is not winning | Two coins with $3$ for the amount $6$ | Ask separately whether the result is the best |
+| An end is not yet the best end | Two coins with $3$ for the amount $6$ | Ask separately whether the result is the best |
 
 ## Think about it
 
@@ -172,7 +172,7 @@ In tale 3.2 the same two processes stood side by side: a cake of which one alway
 3. Could Nolbren's $\frac{7}{15}$ also be made from only two pieces?
 
 ::: {.answers}
-**Answers.** 1. $\frac37=\frac13+\frac1{11}+\frac1{231}$. The rest after $\frac13$ is $\frac2{21}$, and after $\frac1{11}$ it is $\frac1{231}$. The numerators are $3,2,1,0$. 2. Four, because the numerator falls at each cut. For example $\frac{4}{13}$ needs three. 3. No. The larger of two pieces would have to be at least half of the share. Two fifths of the loaf would be $\frac25=\frac6{15}$, less than $\frac7{15}$, so the larger piece is $\frac13$ or $\frac14$. Then $\frac2{15}$ or $\frac{13}{60}$ is left, and neither is a flag.
+**Answers.** 1. $\frac37=\frac13+\frac1{11}+\frac1{231}$. The rest after $\frac13$ is $\frac2{21}$, and after $\frac1{11}$ it is $\frac1{231}$. The numerators are $3,2,1,0$. 2. Four, because the numerator falls at each cut. It can really be four: $\frac4{17}=\frac15+\frac1{29}+\frac1{1233}+\frac1{3039345}$, with the numerators $4,3,2,1,0$. 3. No. The larger of two pieces would have to be at least half of the share. Two fifths of the loaf would be $\frac25=\frac6{15}$, less than $\frac7{15}$, so the larger piece is $\frac13$ or $\frac14$. Then $\frac2{15}$ or $\frac{13}{60}$ is left, and neither is a flag.
 :::
 
 ## History notes

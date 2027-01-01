@@ -49,6 +49,8 @@ if __name__ == '__main__':
     assert greedy(F(4, 13)) == ([4, 18, 468], [F(3, 52), F(1, 468), 0])
     assert greedy(F(3, 7))[0] == [3, 11, 231] and [r.numerator for r in greedy(F(3, 7))[1]] == [2, 1, 0]
     assert greedy(F(4, 5))[0] == [2, 4, 20]
+    assert greedy(F(4, 17))[0] == [5, 29, 1233, 3039345] and [r.numerator for r in greedy(F(4, 17))[1]] == [3, 2, 1, 0]
+    assert F(35, LOAF) == F(7, 240)
     # the top number falls, the pieces are all different, and there are at most as many as the top number
     for q in range(2, 90):
         for p in range(1, q):
