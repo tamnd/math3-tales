@@ -1,4 +1,5 @@
-"""The numbers of N2 6.1. The slope of the warden is f = x^3 y + y^2, and the post stands at (1, 2). Each derivative is calculated twice: by its rule, and from heights or slopes nearby."""
+"""The numbers of N2 6.1. The slope of the warden is f = x^3 y + y^2, and the post stands at (1, 2).
+Each derivative is calculated twice: by its rule, and from heights or slopes nearby."""
 from fractions import Fraction as F
 
 
@@ -48,7 +49,8 @@ if __name__ == '__main__':
     assert (east(2, 2), north(2, 2)) == (24, 12) and (east(1, 3), north(1, 3)) == (9, 7)
     tiny = F(1, 10**9)
     assert abs((f(x + tiny, y) - f(x, y)) / tiny - 6) < F(1, 10**6) and abs((f(x, y + tiny) - f(x, y)) / tiny - 5) < F(1, 10**6)
-    assert [carried(east, s, 0) for s in STEPS] == [(F('7.26'), F('1.26'), F('12.6')), (F('6.1206'), F('0.1206'), F('12.06')), (F('6.012006'), F('0.012006'), F('12.006'))]
+    assert [carried(east, s, 0) for s in STEPS] == [(F('7.26'), F('1.26'), F('12.6')), (F('6.1206'), F('0.1206'), F('12.06')),
+                                                     (F('6.012006'), F('0.012006'), F('12.006'))]
     assert three(lambda t: f(t, y), x, F(1, 10)) == ((F('0.542'), F('0.662')), F('0.12'), 12)
     assert carried(north, F(1, 10), 0) == (F('5.331'), F('0.331'), F('3.31')) and carried(north, F(1, 100), 0)[2] == F('3.0301')
     assert carried(east, 0, F(1, 10)) == (F('6.3'), F('0.3'), 3) and carried(north, 0, F(1, 10)) == (F('5.2'), F('0.2'), 2)

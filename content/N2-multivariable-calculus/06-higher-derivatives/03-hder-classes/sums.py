@@ -50,7 +50,7 @@ if __name__ == '__main__':
     for p, bend in ((RUNS[2], HALF), (RUNS[3], s / 2)):
         assert (value(p, 2 * s) - 2 * value(p, s) + value(p, 0)) / s**2 == bend
     assert [value(p, F(1, 10)) for p in RUNS[2:]] == [F(1, 400), F(1, 12000)]  # 2.5 mm and about 0.08 mm after 10 cm
-    both = [a + b for a, b in zip(RUNS[2] + [0], RUNS[3])]
+    both = [a + b for a, b in zip(RUNS[2] + [0], RUNS[3], strict=True)]
     assert behind(both, 1) == 0 and behind(both, 2) == HALF
     # the trembling path
     assert all(abs(tremble(x) / x) <= abs(x) for x in (.1, .01, -.003))

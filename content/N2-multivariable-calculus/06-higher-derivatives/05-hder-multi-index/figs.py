@@ -111,7 +111,7 @@ def grid(t, num):
 
 def beads(t, num):
     s = Sheet(700, 310)
-    for c, (w, x) in enumerate(((t['first'], 118), (t['second'], 262), (t['third'], 406))):
+    for w, x in ((t['first'], 118), (t['second'], 262), (t['third'], 406)):
         s.text(x, 28, w, size=15)
     for row, label in enumerate(((3, 0, 0), (1, 1, 1), (0, 2, 1), (1, 0, 2))):
         y = 62 + 66 * row

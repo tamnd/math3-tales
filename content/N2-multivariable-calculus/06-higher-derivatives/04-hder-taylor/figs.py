@@ -68,7 +68,7 @@ def summit(t, num):
     s.curve(line, INK, 2.5)
     s.dot(*at(0, 1600), INK, 6)
     s.text(x0, top - 16, t['summit'] + ' 1600', bold=True)
-    for u, name in ((.1, True), (.2, False)):
+    for u in (.1, .2):
         x, y = at(u, h(1 + u, 1 + u))
         s.line(x, top + 4, x, y, GREY, 1.5, '4 4')
         s.dot(x, y, INK, 5)

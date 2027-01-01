@@ -50,3 +50,4 @@ On her slope the warden counts in ropes. One rope is 100 metres. The rule of her
 - The bowl of soup goes through the chapter as an instrument: it finds the low side (6.2), it feels a jump of the bend (6.3), and it makes a hole in the notebook (6.6).
 - Section 6.6 speaks of temperature in the ice and not of its height, because there the mean has a reason that one can tell: heat flows from warm to cold in proportion to the difference.
 - The five examples of the handbook that carry numbers here are $x^3y+y^2$, $xy(x^2-y^2)/(x^2+y^2)$, $e^x\cos y$, $x^2-y^2$ and $xyz+x^2$.
+- The workshop leaves the snow: coins under a card (the wobble), a ruler on a broken plate (the one half and the radius), and a pond on a net (the mean of the neighbours). The play shows no end number before the reader has made it.

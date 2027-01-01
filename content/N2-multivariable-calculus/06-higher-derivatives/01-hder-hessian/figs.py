@@ -70,8 +70,8 @@ def three_boards(t, num):
         s.text(x0 - 14, p(0, j)[1] + 5, j, '#666', at='end', size=14)
     s.text(p(3, 1)[0], y0 + 42, t['ropes_east'], at='end', size=14)
     s.text(40, 66, t['ropes_north'], at='start', size=14)
-    s.arrow(*p(1, 2), *(a + b for a, b in zip(p(2, 2), (-10, 0))), GREY, 2, '6 5')
-    s.arrow(*p(1, 2), *(a + b for a, b in zip(p(1, 3), (0, 10))), GREY, 2, '6 5')
+    s.arrow(*p(1, 2), *(a + b for a, b in zip(p(2, 2), (-10, 0), strict=True)), GREY, 2, '6 5')
+    s.arrow(*p(1, 2), *(a + b for a, b in zip(p(1, 3), (0, 10), strict=True)), GREY, 2, '6 5')
     for a, b in ((1, 2), (2, 2), (1, 3)):
         x, y = p(a, b)
         s.dot(x, y, ORANGE if (a, b) == (1, 2) else INK, 6)

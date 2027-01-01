@@ -30,7 +30,10 @@ def share(h, k):
 
 
 def walk(p, q):
-    """Once round the square of one rope, against the clock from the corner (0, 0), with the slope p to the east and q to the north. Both slopes are linear, so the middle of each side gives its climb exactly."""
+    """Once round the square of one rope, against the clock from the corner (0, 0), with the slope p to the east and q to the north.
+
+    Both slopes are linear, so the middle of each side gives its climb exactly.
+    """
     half = F(1, 2)
     return p(half, 0), q(1, half), -p(half, 1), -q(0, half)
 

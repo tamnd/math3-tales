@@ -1,4 +1,5 @@
 """The six pictures of N2 6.2, drawn from the four heights of the table and from the two rules."""
+from itertools import pairwise
 from math import cos, radians, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
@@ -51,7 +52,7 @@ def table(t, num):
         return SW + (SE - SW) * x + (NE - SE) * y
     low, high = -.15, 1.15
     edge = [(low, low), (high, low), (high, high), (low, high), (low, low)]
-    outline = [at(u + (w - u) * k / 12, v + (q - v) * k / 12, ground(u + (w - u) * k / 12, v + (q - v) * k / 12)) for (u, v), (w, q) in zip(edge, edge[1:]) for k in range(12)]
+    outline = [at(u + (w - u) * k / 12, v + (q - v) * k / 12, ground(u + (w - u) * k / 12, v + (q - v) * k / 12)) for (u, v), (w, q) in pairwise(edge) for k in range(12)]
     s.poly(outline, SAND, GREY, 1.5)
     for j in range(1, 6):
         v = low + (high - low) * j / 6
@@ -155,7 +156,7 @@ def round_walk(t, num):
     climbs = [int(v) for v in walk(lambda x, y: y, lambda x, y: 2 * x)]
     s.rect(x0, y0 - u, u, u, SAND)
     places = [(0, 0), (1, 0), (1, 1), (0, 1), (0, 0)]
-    for (a, b), (c, d), v in zip(places, places[1:], climbs):
+    for (a, b), (c, d), v in zip(places[:-1], places[1:], climbs, strict=True):
         dx, dy = (c - a), (d - b)
         s.arrow(x0 + a * u + 9 * dx, y0 - b * u - 9 * dy, x0 + c * u - 9 * dx, y0 - d * u + 9 * dy, BLUE, 3)
         mx, my = x0 + (a + c) / 2 * u, y0 - (b + d) / 2 * u
