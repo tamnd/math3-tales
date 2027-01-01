@@ -15,7 +15,7 @@ Trước hết, em viết các chữ số từ 0 đến 9 lên những mẩu gi�
 
 ### Ra vào hai cửa
 
-Bó mười ra vào cửa trái. Sậy lẻ ra vào cửa phải. Thường thì thêm bớt một cây, chỉ một bảng phải đổi số. Nhưng cũng có khi chỉ một cây thôi mà cả hai bảng cùng đổi. Em tìm xem đó là những khi nào.
+Bó mười ra vào cửa trái. Sậy lẻ ra vào cửa phải. Thường thì thêm bớt một cây, chỉ một bảng đổi số. Nhưng cũng có khi chỉ một cây thôi mà cả hai bảng cùng đổi. Em tìm xem đó là những khi nào.
 
 ::: {.play #two-doors}
 ![Mũi tên đỏ là vào, mũi tên đen là ra. Bảng nào sẽ đổi số?](figs/01-vi.svg)
