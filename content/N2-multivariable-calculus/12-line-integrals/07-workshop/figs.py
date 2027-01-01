@@ -14,6 +14,9 @@ TEXT = {
         t1="Hai trang gió", t2="Hình số tám nằm ngang và ba chỗ", t3="Hai lá trà trong bát nước", t4="Thửa ruộng sáu ô vuông"),
 }
 
+# where on the eight the finger starts
+START = 80
+
 
 def pair(t, num, x, y):
     return f"({num(x)}{t['sep']} {num(y)})"
@@ -59,6 +62,9 @@ def draw(lang, t, num):
     s.curve([m(*eight(2 * pi * k / 160)) for k in range(161)], INK, 3.2)
     for k in (14, 62, 94, 142):
         s.arrow(*m(*eight(2 * pi * k / 160)), *m(*eight(2 * pi * (k + 2) / 160)), INK, 3, head=15)
+    a, b = m(*eight(2 * pi * START / 160))
+    s.dot(a, b, INK, 7)
+    s.text(a - 14, b + 5, t["start"], at='end', size=15)
     for (name, (x, y)), colour in zip(PLACES.items(), (BLUE, ORANGE, '#5b8c3a'), strict=True):
         a, b = m(x, y)
         s.rect(a - 11, b - 10, 22, 30, fill='#fff', stroke=colour, width=2.4, r=4)

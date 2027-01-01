@@ -11,12 +11,12 @@ Tối cuối cùng, cuốn sổ ghi gió nằm trên bàn bếp, còn con ngỗn
 
 ### Thí nghiệm thứ nhất: Đi từ chong chóng này sang chong chóng kia
 
-Bạn đứng ở cây cột $(0;\ 0)$ và đi từng bước dài 1, lúc nào cũng thẳng về đông, bắc, tây hoặc nam. Có hai trang gió: gió của quả đồi $xy$, tức là $(y;\ x)$, và gió tròn $(-y;\ x)$. Trên một bước như thế, phần gió dọc theo bước đi không đổi từ đầu đến cuối bước. Vậy mỗi bước chỉ cần một phép nhân. Bước về đông thì xem số $y$, bước về bắc thì xem số $x$.
+Bạn đứng ở cây cột $(0;\ 0)$ và đi từng bước dài 1, lúc nào cũng thẳng về đông, bắc, tây hoặc nam. Có hai trang gió: gió của quả đồi $xy$, tức là $(y;\ x)$, và gió tròn $(-y;\ x)$. Trên một bước như thế, phần gió dọc theo bước đi không đổi từ đầu đến cuối bước. Vậy mỗi bước chỉ cần một phép nhân. Ở trang của quả đồi, bước về đông được $y$, bước về bắc được $x$. Ở trang gió tròn, bước về đông được $-y$. Bước về tây và về nam thì đổi dấu.
 
 ::: {.play #wind-walk}
 ![Hình 1. Hai trang gió. Bên trái là gió (y; x), bên phải là gió (−y; x). Mũi tên vẽ bằng một phần năm độ dài thật.](figs/01-vi.svg)
 
-**Chuyến đi được cộng, bị trừ hay bằng 0?** Hãy chọn một trang, đi vài bước rồi đoán. Đoán xong thì cuốn sổ mới mở và cho xem từng bước.
+**Chuyến đi được cộng, bị trừ hay bằng 0?** Hãy chọn một trang, đi vài bước rồi đoán. Đoán xong thì cuốn sổ trên màn hình cho xem từng bước.
 
 Trên giấy: với mỗi chuyến đi trong bảng, hãy đoán dấu trên cả hai trang trước, rồi mới cộng từng bước.
 :::
@@ -33,7 +33,7 @@ Trên một trang, có ba chuyến cho cùng một số. Trên trang kia, không
 
 ### Thí nghiệm thứ hai: Hình số tám
 
-Hãy vẽ một hình số tám lớn nằm ngang trên tờ báo, có mũi tên như trong hình. Buộc chặt một đầu sợi len vào cổ lọ muối. Đặt lọ muối ở chỗ A. Cầm đầu kia, đưa ngón tay đi một lượt hết hình số tám cho đến khi về đúng chỗ xuất phát. Giữ cho sợi len luôn căng, và đừng nhấc len qua đầu lọ.
+Hãy vẽ một hình số tám lớn nằm ngang trên tờ báo, có mũi tên và chỗ xuất phát như trong hình. Buộc chặt một đầu sợi len vào cổ lọ muối. Đặt lọ muối ở chỗ A. Cầm đầu kia, đưa ngón tay đi một lượt hết hình số tám cho đến khi về đúng chỗ xuất phát. Giữ cho sợi len luôn căng, và đừng nhấc len qua đầu lọ.
 
 ![Hình 2. Hình số tám và ba chỗ đặt lọ muối.](figs/02-vi.svg)
 
@@ -43,7 +43,7 @@ Hãy vẽ một hình số tám lớn nằm ngang trên tờ báo, có mũi tên
 
 ### Thí nghiệm thứ ba: Hai lá trà trong bát nước
 
-Trong các ngọn gió của ta có hai ngọn đi thành vòng tròn. Ở khoảng cách $r$, gió tròn $(-y;\ x)$ có tốc độ $r$, còn gió quay ở mục 12.6 có tốc độ $\frac1r$. Giả sử có một lá trà trôi ở khoảng cách 1 tính từ tâm và một lá khác ở khoảng cách 2. Trong mỗi ngọn gió, mỗi lá cần bao lâu để đi hết một vòng?
+Trong các ngọn gió của ta có hai ngọn đi thành vòng tròn. Giờ ta coi độ dài của gió là tốc độ: ở khoảng cách $r$, gió tròn $(-y;\ x)$ cuốn lá trà đi với tốc độ $r$, còn gió góc ở mục 12.6 thì với tốc độ $\frac1r$. Giả sử có một lá trà trôi ở khoảng cách 1 tính từ tâm và một lá khác ở khoảng cách 2. Trong mỗi ngọn gió, mỗi lá cần bao lâu để đi hết một vòng?
 
 ![Hình 3. Bát nước nhìn từ trên xuống, với hai lá trà ở khoảng cách 1 và 2.](figs/03-vi.svg)
 
@@ -75,11 +75,11 @@ Hãy tính trước. Rồi đổ nước vào một cái bát rộng, khuấy v�
 | D | $6-2-2-2+0+0=0$ | $6+2+2+2+0+0=12$ |
 | E | $6-3-3+0+0+0=0$ | $-6-3-3+0+0+0=-12$ |
 
-Trang $(y;\ x)$ có quả đồi $xy$. Ở $(3;\ 2)$ đồi cao 6, nên A, B và C phải bằng nhau, còn hai chuyến đi vòng D và E cho 0. Gió tròn không có đồi, nên ở đó đi đường nào là chuyện đáng kể.
+Trang $(y;\ x)$ có quả đồi $xy$. Ở $(3;\ 2)$ đồi cao 6, nên A, B và C phải bằng nhau. Hai chuyến đi vòng D và E cũng bằng nhau, vì cả hai đều cho 0. Gió tròn không có đồi, nên ở đó tổng còn tùy vào đường đi.
 
 *Thí nghiệm thứ hai.* Ở A có một vòng, $+1$, vì nửa bên trái của hình số tám được đi ngược chiều kim đồng hồ. Ở B là $-1$: cũng một vòng, nhưng len quấn quanh cổ lọ theo chiều kia. Ở C thì trên cổ lọ không còn vòng nào. Muốn có số 2, hãy vẽ hình vòng lồng trong vòng ở mục 12.6 và đặt lọ muối vào vòng nhỏ. Muốn có số 3 thì vẽ thêm một vòng lồng bên trong nữa.
 
-*Thí nghiệm thứ ba.* Ở khoảng cách $r$, một vòng dài $2\pi r$. Trong gió tròn, cả hai lá đều cần $2\pi r/r=2\pi$, nên về chỗ cũ cùng một lúc. Trong gió quay, thời gian là $2\pi r$ chia cho $\frac1r$, tức là $2\pi r^2$. Lá ở trong cần $2\pi$, lá ở ngoài cần $8\pi$, lâu gấp bốn. Bát nước của bạn sẽ không giống hẳn ngọn gió nào. Nước ở sát thành thì bám vào bát nên lá thứ ba bị tụt lại, và dần dần mọi thứ đều chậm đi.
+*Thí nghiệm thứ ba.* Ở khoảng cách $r$, một vòng dài $2\pi r$. Trong gió tròn, cả hai lá đều cần $2\pi r/r=2\pi$, nên về chỗ cũ cùng một lúc. Trong gió góc, thời gian là $2\pi r$ chia cho $\frac1r$, tức là $2\pi r^2$. Lá ở trong cần $2\pi$, lá ở ngoài cần $8\pi$, lâu gấp bốn. Bát nước của bạn sẽ không giống hẳn ngọn gió nào. Nhưng ở gần tâm, nước vừa khuấy quay gần như một khối cứng. Vậy ở đó nó giống gió tròn hơn, và hai lá mất thời gian gần bằng nhau. Nếu có lá nào về trước thấy rõ thì đó hẳn là lá ở trong, vì nước ở sát thành bám vào bát và kéo chậm phần nước bên cạnh. Lá thứ ba vì thế bị tụt lại, và dần dần mọi thứ đều chậm đi.
 
 *Câu đố.*
 
@@ -100,11 +100,11 @@ Trang $(y;\ x)$ có quả đồi $xy$. Ở $(3;\ 2)$ đồi cao 6, nên A, B và
 | Câu hỏi | Chương này trả lời | Cẩn thận khi nào |
 |---|---|---|
 | Dọc đường thì cộng cái gì? | Chỉ cộng phần gió dọc theo bước đi, $F\cdot d\mathbf r$ | Đường cong thì cắt thành khúc nhỏ rồi lấy giới hạn |
-| Đồng hồ có đáng kể không? | Không, chỉ con đường và chiều đi là đáng kể | Chỉ đúng khi gió không đổi theo thời gian |
-| Khi nào chỉ hai đầu đường là đáng kể? | Khi gió có đồi: $f(B)-f(A)$ | Dọc cả con đường đều phải có đồi |
+| Đồng hồ có ảnh hưởng không? | Không, tổng chỉ tùy vào con đường và chiều đi | Chỉ đúng khi gió không đổi theo thời gian |
+| Khi nào tổng chỉ tùy vào hai đầu đường? | Khi gió có đồi: $f(B)-f(A)$ | Suốt dọc đường, chỗ nào cũng phải có đồi |
 | Làm sao biết là không có đồi? | Một vòng đi khác 0, hoặc hai độ dốc khác nhau trong phép thử | Một vòng cho 0 thì chưa chứng tỏ được gì |
 | Khi nào phép thử là đủ? | Khi khu đất là hình sao | Thiếu một điểm cũng có thể hỏng |
-| Cái gì đếm số vòng? | Số vòng quấn, là số nguyên | Cột không được nằm trên đường đi |
+| Đếm số vòng bằng gì? | Bằng số vòng quấn, luôn là số nguyên | Cột không được nằm trên đường đi |
 
 ::: {.verse}
 **Xuôi và ngược**
@@ -115,15 +115,15 @@ Trang $(y;\ x)$ có quả đồi $xy$. Ở $(3;\ 2)$ đồi cao 6, nên A, B và
 | Gió vào trước mặt, sổ ghi trừ dần.
 |
 | Ốc sên đi chậm trăm lần,
-| Cùng đường thì cũng nhận phần như nhau.
+| Chung đường thì cũng nhận phần như nhau.
 | Đồi xem điểm cuối, điểm đầu,
 | Sợi len quanh cột nhớ lâu số vòng.
 :::
 
 ## Cánh cửa tiếp theo
 
-Alice đã khẽ đẩy con ngỗng sang một bên, đủ để thấy chuyến đi D. Tổng của chuyến ấy là 12. Cô vẽ thửa ruộng mà chuyến đi bao quanh, dài ba ô vuông, rộng hai ô vuông. Rồi cô đi quanh riêng từng ô trong sáu ô. Theo câu đố 8 thì ô nào cũng cho 2, dù nằm ở đâu, và $6\cdot2=12$.
+Alice đã khẽ đẩy con ngỗng sang một bên, đủ để thấy chuyến đi D. Tổng của chuyến ấy là 12. Cô vẽ thửa ruộng mà chuyến đi bao quanh, dài ba ô vuông, rộng hai ô vuông. Rồi cô đi vòng quanh từng ô một, đủ cả sáu ô. Theo câu đố 8 thì ô nào cũng cho 2, dù nằm ở đâu, và $6\cdot2=12$.
 
 ![Hình 4. Đi quanh cả thửa ruộng được 12. Mỗi ô trong sáu ô vuông cho 2.](figs/04-vi.svg)
 
-Oliver nhìn hàng rào giữa hai ô. Cậu bảo hàng rào ấy được đi qua hai lần, mỗi lần cho một ô, theo hai chiều ngược nhau. Alice gật đầu và nhìn lại thửa ruộng. Suốt chuyến đi, người ta chỉ men theo bờ, chưa hề đặt chân vào trong. Vậy một chuyến đi quanh ruộng biết được gì về bên trong?
+Oliver nhìn hàng rào giữa hai ô. Cậu bảo ta đi dọc hàng rào ấy hai lần, mỗi lần cho một ô, theo hai chiều ngược nhau. Alice gật đầu và nhìn lại thửa ruộng. Suốt chuyến đi, người ta chỉ men theo bờ, chưa hề đặt chân vào trong. Vậy một chuyến đi quanh ruộng biết được gì về bên trong?

@@ -11,12 +11,12 @@ On the last evening the ledger lay on the kitchen table, and the goose lay on th
 
 ### First experiment: Walks from vane to vane
 
-You stand at the pole $(0,0)$ and walk in steps of 1, always straight to the east, north, west or south. There are two pages of wind: the wind of the hill $xy$, which is $(y,x)$, and the round wind $(-y,x)$. On such a step the part of the wind along the step stays the same from its beginning to its end. So each step needs only one multiplication. On a step to the east the number $y$ counts, on a step to the north the number $x$.
+You stand at the pole $(0,0)$ and walk in steps of 1, always straight to the east, north, west or south. There are two pages of wind: the wind of the hill $xy$, which is $(y,x)$, and the round wind $(-y,x)$. On such a step the part of the wind along the step stays the same from its beginning to its end. So each step needs only one multiplication. On the page of the hill a step to the east gives $y$ and a step to the north gives $x$. On the page of the round wind a step to the east gives $-y$. To the west and to the south the sign is turned round.
 
 ::: {.play #wind-walk}
 ![Figure 1. The two pages. On the left the wind (y, x), on the right the wind (−y, x). Arrows are drawn at a fifth of their length.](figs/01-en.svg)
 
-**Does the walk give plus, minus or nothing?** Choose a page, walk a few steps, and guess. Only then does the ledger open and show each step.
+**Does the walk give plus, minus or nothing?** Choose a page, walk a few steps, and guess. After your guess the ledger on the screen shows each step.
 
 On paper: take each of the five walks in the table, first guess the sign on both pages, then add up the steps.
 :::
@@ -33,7 +33,7 @@ On one page three of the walks give the same number. On the other page no two of
 
 ### Second experiment: The eight
 
-Draw a big lying eight on a sheet of newspaper, with arrows as in the picture. Tie one end of the wool tightly round the neck of the salt shaker. Put the shaker on the place A. Hold the other end and lead it once over the whole eight with your finger, until you are back where you began. Keep the wool taut, and lift it over nothing.
+Draw a big lying eight on a sheet of newspaper, with arrows and a starting place as in the picture. Tie one end of the wool tightly round the neck of the salt shaker. Put the shaker on the place A. Hold the other end and lead it once over the whole eight with your finger, until you are back where you began. Keep the wool taut, and never lift it over the shaker.
 
 ![Figure 2. The eight and three places for the shaker.](figs/02-en.svg)
 
@@ -43,7 +43,7 @@ Draw a big lying eight on a sheet of newspaper, with arrows as in the picture. T
 
 ### Third experiment: Two leaves in a bowl
 
-Two of our winds go round in circles. In the round wind $(-y,x)$ the speed at the distance $r$ is $r$, and in the wind of the turn of 12.6 it is $\frac1r$. Suppose a tea leaf floats at the distance 1 from the middle and another one at the distance 2. How long does each need for one round, in the one wind and in the other?
+Two of our winds go round in circles. Now we read the length of the wind as a speed: at the distance $r$ the round wind $(-y,x)$ carries a leaf along with the speed $r$, and the wind of the turn of 12.6 with the speed $\frac1r$. Suppose a tea leaf floats at the distance 1 from the middle and another one at the distance 2. How long does each need for one round, in the one wind and in the other?
 
 ![Figure 3. The bowl from above, with two leaves at the distances 1 and 2.](figs/03-en.svg)
 
@@ -75,11 +75,11 @@ Calculate first. Then fill a wide bowl with water, stir it round a few times and
 | D | $6-2-2-2+0+0=0$ | $6+2+2+2+0+0=12$ |
 | E | $6-3-3+0+0+0=0$ | $-6-3-3+0+0+0=-12$ |
 
-The page $(y,x)$ has the hill $xy$. At $(3,2)$ it is 6 high, and so A, B and C must agree, and the round trips D and E give 0. The round wind has no hill, and there the way counts.
+The page $(y,x)$ has the hill $xy$. At $(3,2)$ it is 6 high, and so A, B and C must agree. The round trips D and E agree too, for both give 0. The round wind has no hill, and there the sum depends on the way.
 
 *Second experiment.* At A there is one round, $+1$, for the left half of the eight is walked counterclockwise. At B it is $-1$: one round as well, but the wool lies the other way round the neck. At C nothing is left on the neck. For the number 2 draw the loop inside a loop of 12.6 and put the shaker into the inner loop. For 3 draw one more loop inside.
 
-*Third experiment.* A round at the distance $r$ is $2\pi r$ long. In the round wind it takes $2\pi r/r=2\pi$ for both leaves, so they are home together. In the wind of the turn the time is $2\pi r$ divided by $\frac1r$, so $2\pi r^2$. That is $2\pi$ for the inner leaf and $8\pi$ for the outer one, four times as long. Your bowl will be neither the one nor the other exactly. The water at the edge clings to the bowl, so the third leaf falls behind, and with time everything becomes slower.
+*Third experiment.* A round at the distance $r$ is $2\pi r$ long. In the round wind it takes $2\pi r/r=2\pi$ for both leaves, so they are home together. In the wind of the turn the time is $2\pi r$ divided by $\frac1r$, so $2\pi r^2$. That is $2\pi$ for the inner leaf and $8\pi$ for the outer one, four times as long. Your bowl will be neither the one nor the other exactly. But near the middle the stirred water turns almost like one solid piece. So there it is more like the round wind, and the two leaves need nearly the same time. If one of them is clearly first, it should be the inner one, because the water at the edge clings to the bowl and holds back its neighbours. So the third leaf falls behind, and with time everything becomes slower.
 
 *Puzzles.*
 
@@ -100,7 +100,7 @@ The page $(y,x)$ has the hill $xy$. At $(3,2)$ it is 6 high, and so A, B and C m
 | Question | Answer of the chapter | When to be careful |
 |---|---|---|
 | What does one add along a way? | Only the part of the wind along the step, $F\cdot d\mathbf r$ | Cut a bent way into pieces and go to the limit |
-| Does the clock count? | No, only the way and its direction | Only if the wind does not change with time |
+| Does the clock matter? | No, only the way and its direction | Only if the wind does not change with time |
 | When do only the two ends count? | When the wind has a hill: $f(B)-f(A)$ | The hill must be there along the whole way |
 | How does one see that there is no hill? | One round that is not 0, or two different slopes in the test | One round with 0 proves nothing |
 | When is the test enough? | On star-shaped land | One missing point can spoil it |
@@ -109,14 +109,14 @@ The page $(y,x)$ has the hill $xy$. At $(3,2)$ it is 6 high, and so A, B and C m
 ::: {.verse}
 **With and Against**
 
-| A wind from the side is a wind in the hair,
+| A wind from the side only ruffles your hair,
 |     It gives you no push on your way.
-| The wind at your back and the wind in your face
+| The help from behind and the headwind you bear
 |     Are all that the ledger will say.
 |
 | The snail and the runner are written as one,
 |     The hill only looks at the ends,
-| And thread that is wound on a pole in the grass
+| And wool round a pole, when the walking is done,
 |     Is blind to the bumps and the bends.
 :::
 
