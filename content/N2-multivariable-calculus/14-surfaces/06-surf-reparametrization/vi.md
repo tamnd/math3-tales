@@ -37,7 +37,7 @@ Mảnh đất ở dòng cuối không phải là hình vuông có cạnh như c�
 
 ![Hình 2. Ba mảnh đất ứng với miếng vá, nhìn từ trên xuống, vẽ cùng tỷ lệ. Mảnh nào cũng có một góc ở miếng vá và hai cạnh là hai mũi tên của cuốn sổ.](figs/02-vi.svg)
 
-Cuốn sổ nào, chỗ nào cũng khớp như thế chăng? Một bước trong cuốn sổ khác bao giờ cũng pha từ các bước trong sổ của bà Nell. Gọi mũi tên thứ nhất là $a\,\mathbf r_u+b\,\mathbf r_v$ và mũi tên thứ hai là $c\,\mathbf r_u+d\,\mathbf r_v$. Đó là quy tắc dây chuyền ở Chương 7: $a$ và $b$ cho biết hai con số của bà Nell tăng nhanh tới đâu khi số thứ nhất của người kia tăng. Giờ lấy tích có hướng của hai mũi tên. Một mũi tên đi với chính mình thì làm ra tấm ván không có diện tích, nên $\mathbf r_u\times\mathbf r_u$ và $\mathbf r_v\times\mathbf r_v$ đều bằng vector $\mathbf 0$. Còn lại hai tích, và tích thứ hai có thứ tự ngược, nên phải thêm dấu trừ:
+Cuốn sổ nào, chỗ nào cũng khớp như thế chăng? Một bước trong cuốn sổ khác bao giờ cũng pha từ các bước trong sổ của bà Nell. Gọi mũi tên thứ nhất là $a\,\mathbf r_u+b\,\mathbf r_v$ và mũi tên thứ hai là $c\,\mathbf r_u+d\,\mathbf r_v$. Đó là quy tắc đạo hàm của hàm hợp ở Chương 5: $a$ và $b$ cho biết hai con số của bà Nell tăng nhanh tới đâu khi số thứ nhất của người kia tăng. Giờ lấy tích có hướng của hai mũi tên. Một mũi tên đi với chính mình thì làm ra tấm ván không có diện tích, nên $\mathbf r_u\times\mathbf r_u$ và $\mathbf r_v\times\mathbf r_v$ đều bằng vector $\mathbf 0$. Còn lại hai tích, và tích thứ hai có thứ tự ngược, nên phải thêm dấu trừ:
 
 $$\tilde{\mathbf r}_s\times\tilde{\mathbf r}_t=(ad-bc)\,(\mathbf r_u\times\mathbf r_v).$$
 

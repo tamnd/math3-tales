@@ -37,7 +37,7 @@ The tailor's ground in the last line is not a square with Nell's sides. If $s$ g
 
 ![Figure 2. The three pieces of ground that belong to the patch, seen from above, all at the same scale. Each has the patch as its corner and the two arrows of the book as its sides.](figs/02-en.svg)
 
-Does this fit for every book and at every place? One step in another book is always a mixture of steps in Nell's book. Say his first arrow is $a\,\mathbf r_u+b\,\mathbf r_v$ and his second one $c\,\mathbf r_u+d\,\mathbf r_v$. That is the chain rule of Chapter 7: $a$ and $b$ say how fast Nell's two numbers grow while his first number grows. Now multiply the two arrows with the cross. An arrow with itself makes a flat board without area, so $\mathbf r_u\times\mathbf r_u$ and $\mathbf r_v\times\mathbf r_v$ are zero. Two products are left, and the order of the second one is the wrong way round, which gives a minus:
+Does this fit for every book and at every place? One step in another book is always a mixture of steps in Nell's book. Say his first arrow is $a\,\mathbf r_u+b\,\mathbf r_v$ and his second one $c\,\mathbf r_u+d\,\mathbf r_v$. That is the chain rule of Chapter 5: $a$ and $b$ say how fast Nell's two numbers grow while his first number grows. Now multiply the two arrows with the cross. An arrow with itself makes a flat board without area, so $\mathbf r_u\times\mathbf r_u$ and $\mathbf r_v\times\mathbf r_v$ are zero. Two products are left, and the order of the second one is the wrong way round, which gives a minus:
 
 $$\tilde{\mathbf r}_s\times\tilde{\mathbf r}_t=(ad-bc)\,(\mathbf r_u\times\mathbf r_v).$$
 
