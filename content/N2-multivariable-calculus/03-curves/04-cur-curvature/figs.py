@@ -5,16 +5,16 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, Plane, Sheet, both
 from sums import disc, side, through_three
 
 TEXT = {
-    'en': dict(turned=['turned by 1', 'turned by 0.5'], radius='radius', one='1 m', h='h', right='turns right', left='turns left', none='(0, 0)', teeth='teeth 0.1·|k| long',
+    'en': dict(turned=['turned by 1', 'turned by 0.5'], radius='radius', big='drawn larger', wall='wall', circle='circle', one='1 m', h='h', right='turns right', left='turns left', none='(0, 0)', teeth='teeth 0.1·|k| long',
                jam='radius 0.707, jammed', kiss='radius √2, kissing', place='(1/2, 1/4)', lid=['r = 0.3', 'r = 0.5', 'r = 1'],
                steps=[('the arrow turns', 'so much in one metre'), ('a bend number', 'for each place'), ('a circle', 'radius 1 over the number')],
-               titles=['One metre of walking on a small and on a large circle', 'Three lids at the lowest place of the bend', 'Circles through three places that come together',
-                       'The jammed lid and the kissing circle', 'The path x³ − x with teeth on the outer side', 'The road of the section']),
-    'vi': dict(turned=['xoay 1', 'xoay 0,5'], radius='bán kính', one='1 m', h='h', right='rẽ phải', left='rẽ trái', none='(0; 0)', teeth='răng dài 0,1·|k|',
+               titles=['One metre of walking on a small and on a large circle', 'Three lids at the tip of the bend', 'Circles through three places that come together',
+                       'The jammed lid, the kissing circle, and the place where it crosses the wall', 'The path x³ − x with teeth on the outer side', 'The road of the section']),
+    'vi': dict(turned=['xoay 1', 'xoay 0,5'], radius='bán kính', big='phóng to', wall='tường', circle='đường tròn', one='1 m', h='h', right='rẽ phải', left='rẽ trái', none='(0; 0)', teeth='răng dài 0,1·|k|',
                jam='bán kính 0,707, bị kẹt', kiss='bán kính √2, mật tiếp', place='(1/2; 1/4)', lid=['r = 0,3', 'r = 0,5', 'r = 1'],
-               steps=[('mũi tên xoay', 'chừng này trong một mét'), ('một số cong', 'cho mỗi chỗ'), ('một đường tròn', 'bán kính 1 chia số ấy')],
-               titles=['Đi một mét trên đường tròn nhỏ và trên đường tròn to', 'Ba chiếc nắp ở chỗ thấp nhất của khúc cua', 'Các đường tròn qua ba chỗ đang chụm lại',
-                       'Chiếc nắp bị kẹt và đường tròn mật tiếp', 'Con đường x³ − x với những chiếc răng ở phía ngoài', 'Con đường của bài']),
+               steps=[('mũi tên xoay', 'bao nhiêu trong một mét'), ('một số cong', 'cho mỗi chỗ'), ('một đường tròn', 'bán kính 1 chia số ấy')],
+               titles=['Đi một mét trên đường tròn nhỏ và trên đường tròn to', 'Ba chiếc nắp ở đỉnh khúc cua', 'Các đường tròn qua ba chỗ đang chụm lại',
+                       'Chiếc nắp bị kẹt, đường tròn mật tiếp, và chỗ nó cắt qua tường', 'Con đường x³ − x với những chiếc răng ở phía ngoài', 'Con đường của bài']),
 }
 
 
@@ -76,25 +76,39 @@ def three(t, num):
 
 
 def jammed(t, num):
-    s = Sheet(700, 400)
-    u = 110
-    p = Plane(165, 350, u)
-    bend(s, p, -1.35, 1.35)
+    s = Sheet(700, 312)
+    u = 76
+    p = Plane(110, 250, u)
+    bend(s, p, -1.3, 1.3)
     s.ring(*p(0, .75), sqrt(.5) * u, colour=ORANGE, width=3, dash='')
     for v in (-.5, .5):
-        s.dot(*p(v, .25), INK, 6)
-    s.text(165, 388, t['jam'], bold=True)
-    p = Plane(540, 350, u)
-    bend(s, p, -1.68, 1.35)
+        s.dot(*p(v, .25), INK, 5)
+    s.text(110, 300, t['jam'], size=15, bold=True)
+    p = Plane(375, 250, u)
+    bend(s, p, -1.68, 1.3)
     s.ring(*p(-.5, 1.25), sqrt(2) * u, colour=ORANGE, width=3, dash='')
     s.line(*p(-.5, 1.25), *p(.5, .25), GREY, 1.5, '5 5')
     s.dot(*p(-.5, 1.25), ORANGE, 5)
-    s.dot(*p(.5, .25), INK, 6)
-    x, y = p(.5, .25)
-    s.text(x + 14, y + 14, t['place'], at='start', size=15)
+    s.dot(*p(.5, .25), INK, 5)
     x, y = p(-.5, 1.25)
-    s.text(x, y - 12, f'(−1/2{t["place"][4]} 5/4)', size=15)
-    s.text(500, 388, t['kiss'], bold=True)
+    s.text(x, y - 12, f'(−1/2{t["place"][4]} 5/4)', size=14)
+    s.text(350, 300, t['kiss'], size=15, bold=True)
+    # the square around (1/2, 1/4), two and a half times as large
+    half, big = .55, 2.5 * u
+    x, y = p(.5, .25)
+    s.rect(x - half * u, y - half * u, 2 * half * u, 2 * half * u, stroke=GREY, width=1.2)
+    X, Y = 590, 150
+    q = Plane(X - .5 * big, Y + .25 * big, big)
+    w = half * big
+    s.rect(X - w, Y - w, 2 * w, 2 * w, stroke=GREY, width=1.2)
+    inside = lambda way: [(a, b) for a, b in way if abs(a - X) <= w and abs(b - Y) <= w]
+    s.curve(inside([q(k / 400, (k / 400) ** 2) for k in range(-40, 401)]), BLUE, 3)
+    s.curve(inside([q(-.5 + sqrt(2) * cos(a / 400), 1.25 + sqrt(2) * sin(a / 400)) for a in range(-628, 200)]), ORANGE, 2.5)
+    s.text(X - w + 8, Y + 30, t['wall'], BLUE, at='start', size=14)
+    s.text(X - w + 46, Y + w - 10, t['circle'], ORANGE, at='start', size=14)
+    s.dot(X, Y, INK, 6)
+    s.text(X + 14, Y + 16, t['place'], at='start', size=14)
+    s.text(X, 300, t['big'], size=15, bold=True)
     return s
 
 

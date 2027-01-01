@@ -44,6 +44,14 @@ if __name__ == '__main__':
     assert [round(disc(r, .1), 4) for r in (.3, .5, 1)] == [.0172, .0101, .005]
     # a disc of radius r goes to the bottom without touching the sides before exactly if r <= 1/2: x^2 + (x^2 - r)^2 >= r^2 means x^2 >= 2r - 1
     assert all((min(x * x + (x * x - r) ** 2 - r * r for x in (k / 1000 for k in range(1, 1000))) >= 0) == (r <= .5) for r in (.3, .5, .6, 1))
+    # a board that touches at (1/2, 1/4) from inside has its middle on the line across the wall there: 1/sqrt(2) is the largest radius that fits
+    def fits(r):
+        x0, y0 = .5 - r / sqrt(2), .25 + r / sqrt(2)
+        return min(hypot(x - x0, x * x - y0) for x in (k / 1000 for k in range(-1500, 1501))) >= r - 1e-9
+    assert fits(.5) and fits(1 / sqrt(2)) and not fits(.72) and not fits(1)
+    # x^4 has the bend number 0 at 0 and a positive one on both sides
+    flat = lambda x: 12 * x * x / (1 + 16 * x**6) ** 1.5
+    assert flat(0) == 0 and flat(-.1) > 0 and flat(.1) > 0
     # the disc with the middle (0, 3/4) touches at (1/2, 1/4) and (-1/2, 1/4) and nowhere goes through the bend
     r = hypot(.5, .5)
     assert round(r, 3) == .707 and min(hypot(x, x * x - .75) for x in (k / 1000 for k in range(-1500, 1501))) >= r - 1e-9

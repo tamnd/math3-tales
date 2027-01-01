@@ -1,15 +1,15 @@
 ---
 title: Which Circle Fits the Bend?
 form: 2
-quote: "Not sharp at all. I have been round it every day, and I only fell in twice."
+quote: "Not sharp at all. I have been round it every day, and I only fell over twice."
 by: "Barsev, asked about the bend below the gate"
 ---
 
-The sign said SHARP BEND, and it was Oliver's work. He had painted it in the morning and nailed it to the gate. By noon three people had complained. The boy of the post had seen it, slowed down, and found the bend quite mild. A man with a long ladder had seen it, kept going, and was still stuck. Perhaps, the mule of the driver Barsev, had eaten the letter P.
+The sign said SHARP BEND, and it was Oliver's work. He had painted it in the morning and nailed it to the gate. By noon three people had complained. The boy of the post had seen it, slowed down, and found the bend quite mild. A man with a long ladder had seen it, kept going, and was still stuck. The mule Perhaps had eaten the letter P.
 
 "Sharp compared with what?" asked Alice.
 
-Oliver said that one saw it. Barsev, who starts each step from where he is, said that from where he was one did not. So they needed a number. It should be a number for the bend, and not for the ladder.
+Oliver said that one saw it. Barsev said that from where he was one did not. So they needed a number for the bend.
 
 ## What a circle does
 
@@ -29,36 +29,38 @@ The last row is always $1$ divided by the radius. So a circle of radius $r$ gets
 
 ## The bend below the gate
 
-The bend itself was no circle. Somebody had laid its low wall exactly along the curve $y=x^2$, with one metre as the unit. The arrow there has the slope $2x$. So Alice could look up its angle at two places, and the metres between them come from the last section. She divided the one by the other.
+The bend itself was no circle. The road there lies flat on the meadow, and somebody had laid a low wall at its edge exactly along the curve $y=x^2$, with one metre as the unit. All pictures of it are maps, seen from above. "Up" on the map means only a larger $y$. The place $(0,0)$ we call the **tip** of the bend. The arrow has the slope $2x$. So Alice could look up its angle at two places, and the metres between them come from the last section. She divided the angle by the metres.
 
-| Piece of the bend, from $x$ to $x$ | Turned | Metres | Turned in one metre |
+| Piece of the bend, values of $x$ | Turned | Metres | Turned in one metre |
 |---|---:|---:|---:|
 | −0.1 to 0.1 | 0.3948 | 0.2013 | 1.961 |
 | −0.01 to 0.01 | 0.0400 | 0.0200 | 2.000 |
 | 0.4 to 0.6 | 0.2013 | 0.2833 | 0.711 |
 | 0.49 to 0.51 | 0.0200 | 0.0283 | 0.707 |
 
-(The last column is calculated before the others are rounded.) At the lowest place the bend has the number $2$, and half a metre to the side only about $0.707$. So "the bend" has no number. Each place in it has one.
+(The last column is calculated before the others are rounded.) At the tip the bend has the number $2$, and half a metre to the side only about $0.707$. So each place in the bend has its own number.
 
 "Then a circle must fit there," said Oliver. "With $2$ the radius is a half." He went off and came back with Barsev's salt barrels, or rather with their lids. There were three sizes.
 
 ## Lids in the bend
 
-They laid the lids into the bend at its lowest place. The radii were $0.3$, $0.5$ and $1$ metre. A lid can go in only if it is nowhere lower than the wall. Here is the test one step of $0.1$ to the side. There the wall has the height $0.1^2=0.0100$, and the edge of a lid of radius $r$ that lies at the bottom has the height $r-\sqrt{r^2-0.1^2}$.
+They laid the lids flat on the ground and pushed them into the bend, up to the tip. The radii were $0.3$, $0.5$ and $1$ metre. A lid that touches the tip has its middle at $(0,r)$, and it must not cut through the wall anywhere. Here is a test at $x=0.1$. There the wall has $y=0.1^2=0.0100$, and the edge of the lid has $y=r-\sqrt{r^2-0.1^2}$. The edge needs the larger $y$.
 
-| Lid, radius | Height of its edge at $x=0.1$ | Height of the wall | What happens |
+| Lid, radius | $y$ of its edge at $x=0.1$ | $y$ of the wall | What happens |
 |---:|---:|---:|---|
 | 0.3 | 0.0172 | 0.0100 | goes in, and rocks |
 | 0.5 | 0.0101 | 0.0100 | goes in, and lies snug |
-| 1 | 0.0050 | 0.0100 | does not get to the bottom |
+| 1 | 0.0050 | 0.0100 | does not get to the tip |
 
-![Figure 2. Three lids in the bend y = x². The small one has room on both sides, the one with radius 1/2 lies close to the wall, the large one hangs above the bottom.](figs/02-en.svg)
+One test at $x=0.1$ does not speak for the other places. But the place $(x,x^2)$ of the wall is at least as far from $(0,r)$ as the radius says exactly if $x^2\ge2r-1$. This follows from Pythagoras. For $r\le\frac12$ it is true at each $x$. For a larger lid it fails close to the tip.
 
-The large lid hung on both sides of the wall with air under it. Oliver stood on it to help. It jumped out, rolled down the meadow on its edge, and came to rest against Perhaps, who licked off the salt.
+![Figure 2. Three lids in the bend y = x², seen from above. The small one has room on both sides, the one with radius 1/2 lies close to the wall, the large one does not reach the tip.](figs/02-en.svg)
 
-Then they moved half a metre to the side, to the place $(\frac12,\frac14)$, where the number is smaller and the circle should be larger. Oliver tried lids until he had the largest one that touched this place from inside. Its radius was $0.707$. Happily he pushed it in, and it did not move at all.
+The large lid sat between the two sides of the wall, with a gap before the tip. Oliver gave it a kick to help. It jumped out, rolled down the meadow on its edge, and came to rest against Perhaps, who licked off the salt.
 
-"It fits," he said. Alice looked under it. It touched the wall at $(\frac12,\frac14)$, and it touched it at $(-\frac12,\frac14)$ on the other side too. It was simply jammed. That it had the radius $0.707$, and the bend the number $0.707$, was an accident. A lid does not ask how the wall bends at one place. It asks for room everywhere.
+Then they moved half a metre to the side, to the place $(\frac12,\frac14)$, where the number is smaller and the circle should be larger. None of the three lids would do. So Oliver sawed a round board and planed its edge until it was the largest one that could touch this place from inside. Its radius was $0.707$. Happily he pushed it in, and it did not move at all.
+
+"It fits," he said. Alice looked at the other side. The board touched the wall at $(\frac12,\frac14)$, but also at $(-\frac12,\frac14)$. It was simply jammed. That it had the radius $0.707$, and the bend the number $0.707$, was an accident. The largest lid depends on both sides of the wall. The bend number depends on one place only.
 
 ## Three places close together
 
@@ -68,13 +70,13 @@ Through two places there are many circles. Through three that are not in a line 
 |---|---:|---:|---:|---:|
 | Radius of the circle | 1.4252 | 1.4156 | 1.4142 | 1.4142 |
 
-The radius comes to $\sqrt2\approx1.4142$, and the middle comes to $(-\frac12,\frac54)$. And $\frac1{\sqrt2}\approx0.707$ is just the number from the arrow. The arrow and the three places agree. This circle is called the **osculating circle**, and *osculari* is Latin for "to kiss".
+The radius comes to $\sqrt2\approx1.4142$, and the middle comes to $(-\frac12,\frac54)$. And $\frac1{\sqrt2}\approx0.707$ is just the number from the arrow. Here the arrow and the three places agree. That they agree in every bend, you must take on trust. This circle is called the **osculating circle**, and *osculari* is Latin for "to kiss".
 
 ![Figure 3. Three places on the bend, and the circle through them. When the outer two move in, it becomes the circle of radius √2.](figs/03-en.svg)
 
-But no lid of this size goes in here. The circle crosses the wall at the very place where it kisses it. On the one side of $(\frac12,\frac14)$ the bend gets sharper and lies inside the circle, on the other side it gets milder and lies outside. At the lowest place the bend is milder on both sides, and only therefore the lid of radius $\frac12$ went in so nicely.
+But no lid of this size goes in here. The circle crosses the wall at the very place where it kisses it. On the one side of $(\frac12,\frac14)$ the bend gets sharper and lies inside the circle, on the other side it gets milder and lies outside. At the tip the bend is milder on both sides, and only therefore the lid of radius $\frac12$ went in so nicely.
 
-![Figure 4. Left, the jammed lid of radius 0.707. Right, the kissing circle of radius √2. At the place (1/2, 1/4) it goes through the wall.](figs/04-en.svg)
+![Figure 4. Left, the jammed lid of radius 0.707. In the middle, the kissing circle of radius √2. Right, its small square drawn larger: at the place (1/2, 1/4) the circle goes through the wall.](figs/04-en.svg)
 
 ::: {.verse}
 **The Jammed Lid**
@@ -84,23 +86,23 @@ But no lid of this size goes in here. The circle crosses the wall at the very pl
 | "It fits!" he told his thoughtful friend.
 |     "It's stuck," his friend replied.
 |
-| "A cork will also fit a flask,
-|     A foot will fit a shoe.
-| How sharp it bends just here, you ask?
-|     That's not what corks can do."
+| "A lid needs room, and everywhere,
+|     And stops at either wall.
+| How sharp it bends just here, or there,
+|     It cannot tell at all."
 :::
 
 ## With any clock
 
-Nobody wants to look for metre marks first each time. Let the path be $(x(t),y(t))$ with any clock. Its arrow is $(x',y')$, and the direction of the arrow is the angle whose tangent is $\frac{y'}{x'}$. By the chain rule and the quotient rule of N1 this angle changes at the rate
+Nobody wants to look for metre marks first each time. Let the path be $(x(t),y(t))$ with any clock. Its arrow is $(x',y')$, and the direction of the arrow is the angle whose tangent is $m=\frac{y'}{x'}$. By N1 the angle changes $\frac1{1+m^2}$ times as fast as $m$, and the quotient rule gives the rate of $m$. So the angle changes at the rate
 
-$$\frac{x'y''-y'x''}{x'^2+y'^2}$$
+$$\frac1{1+(y'/x')^2}\cdot\frac{x'y''-y'x''}{x'^2}=\frac{x'y''-y'x''}{x'^2+y'^2}$$
 
 for each unit of time. We want it for each metre. In a unit of time one goes as many metres as the speed says, so we divide by the speed once more:
 
 $$k=\frac{x'y''-y'x''}{(x'^2+y'^2)^{3/2}}.$$
 
-The bottom is the speed to the power three. Where the arrow points straight up, $\frac{y'}{x'}$ makes no sense, but there one measures the angle from the other axis and gets the same. For the bend, $x=t$ and $y=t^2$. Then $x'=1$, $x''=0$, $y'=2t$ and $y''=2$, and so $k=\frac2{(1+4t^2)^{3/2}}$. At $t=0$ this is $2$. At $t=\frac12$ it is $\frac2{2^{3/2}}=\frac1{\sqrt2}$. A place that is $2$ metres to the side has only $0.029$ left. There the road is almost straight, although it is very steep. Steep and bent are two different things.
+The bottom is the speed to the power three. Where the arrow points straight up, $\frac{y'}{x'}$ makes no sense, but there one measures the angle from the other axis and gets the same. For the bend, $x=t$ and $y=t^2$. Then $x'=1$, $x''=0$, $y'=2t$ and $y''=2$, and so $k=\frac2{(1+4t^2)^{3/2}}$. At $t=0$ this is $2$. At $t=\frac12$ it is $\frac2{2^{3/2}}=\frac1{\sqrt2}$. A place that is $2$ metres to the side has only $0.029$ left. There the road is almost straight, although its line on the map is very steep.
 
 ## Left and right
 
@@ -110,19 +112,19 @@ The number $k$ can have a minus. We agree, once for all: if the walker's arrow t
 |---|---:|---:|---:|---:|---:|
 | $k$, about | −0.54 | −3.46 | 0 | 3.46 | 0.54 |
 
-![Figure 5. The path y = x³ − x. At many places a tooth stands on the outer side, and it is long where the bend is sharp. At (0, 0) the teeth change sides.](figs/05-en.svg)
+![Figure 5. The path y = x³ − x with its teeth. At (0, 0) the teeth change sides.](figs/05-en.svg)
 
-First the path turns to the right, over a hill, then to the left, through a hollow. In between, at $(0,0)$, there is a moment when it turns neither way. Such a place is called an **inflection point**. There the kissing circle has become a straight line.
+In the picture a tooth stands on the outer side at many places, and it is longer where the bend is sharper. First the path turns to the right, then to the left. In between, at $(0,0)$, the number is $0$ and changes its sign. A place where $k$ changes its sign is called an **inflection point**. The number $0$ alone is not enough: the curve $y=x^4$ has $k=0$ at $x=0$, and it turns to the left on both sides.
 
-A single place with the number $0$ does not make a road straight. But if the number is $0$ along a whole piece, then the arrow never turns there, and the piece is straight. That is the only kind of road that needs no sign.
+A single place with the number $0$ does not make a road straight. But if the number is $0$ along a whole piece, then the arrow never turns there, and the piece is straight.
 
-For a path in space there is no left and no right, and no plus or minus either. There one uses only the size of the number, how much the arrow of length $1$ turns in each metre. It is written $\kappa$.
+For a path in space there is no left and no right, and no plus or minus either. There one uses only the size of the number, how much the arrow of length $1$ turns in each metre. It is written $\kappa$. The usual name of the bend number is **curvature**.
 
 ## The road so far
 
 ![Figure 6. From the turning arrow to a number for each place, and from the number to a circle.](figs/06-en.svg)
 
-In the evening a new sign hung on the gate. It said 2, and below it, smaller, 1/2 m. The man with the ladder found it very helpful. Oliver had another question. If somebody tells him the bend number at every metre, with plus and minus, he can walk a flat path with his eyes shut. But the stairs round the tower bend by the same amount everywhere, just like a circle, and still do not come back to where they began. What has one forgotten to tell him?
+In the evening a new sign hung on the gate. It said 2, and below it, smaller, 1/2 m. The man with the ladder found it very helpful. Oliver had another question. If somebody tells him the bend number at every metre, with plus and minus, he can walk a flat path with his eyes shut, because he always knows how far to turn before the next step. But the stairs round the tower bend by the same amount everywhere, just like a circle, and still do not come back to where they began. What has one forgotten to tell him?
 
 ## The mathematical secret
 
@@ -144,7 +146,7 @@ How to read the signs: $\kappa$ is the Greek letter kappa, and it is never negat
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Curvature | How far the arrow turns in one metre | Say how sharp, without a ladder |
+| Curvature, the bend number | How far the arrow turns in one metre | Say how sharp, without a ladder |
 | Circle | $1$ divided by the radius | Compare each bend with a lid |
 | Osculating circle | Through three places that come together | See the bend as a circle |
 | The jammed lid | It touches at two places | Do not mix up "largest lid" and "best circle" |
@@ -155,10 +157,10 @@ How to read the signs: $\kappa$ is the Greek letter kappa, and it is never negat
 
 1. Find the bend number of the curve $y=\ln x$ at $x=1$. Does it turn to the left or to the right there, if one walks to the right? How large is the kissing circle?
 2. The oval race track is $(2\cos t,\ \sin t)$. Its bend number is $\frac{2}{(4\sin^2t+\cos^2t)^{3/2}}$. How large is it at $(2,0)$, and how large at $(0,1)$?
-3. Oliver draws the curve $y=x^2$ again, but all lengths doubled. What happens to the bend number at the lowest place?
+3. Oliver draws the curve $y=x^2$ again, but all lengths doubled. What happens to the bend number at the tip?
 
 ::: {.answers}
-**Answers.** 1. $f'=\frac1x$ is $1$ and $f''=-\frac1{x^2}$ is $-1$. So $k=\frac{-1}{2^{3/2}}\approx-0.354$. The curve turns to the right, and the circle has the radius $2\sqrt2\approx2.83$. 2. At $(2,0)$ we have $t=0$, and the number is $2$. At $(0,1)$ we have $\sin t=1$, and it is $\frac2{4^{3/2}}=\frac14$. The ends of the long side are eight times as sharp. 3. All radii are doubled too, also that of the kissing circle. It has the radius $1$ now, and the number is $1$ instead of $2$.
+**Answers.** 1. $f'=\frac1x$ is $1$ and $f''=-\frac1{x^2}$ is $-1$. So $k=\frac{-1}{2^{3/2}}\approx-0.354$. The curve turns to the right, and the circle has the radius $2\sqrt2\approx2.83$. 2. At $(2,0)$ we have $t=0$, and the number is $2$. At $(0,1)$ we have $\sin t=1$, and it is $\frac2{4^{3/2}}=\frac14$. At the ends of the long axis the track is eight times as sharp. 3. All radii are doubled too, also that of the kissing circle. It has the radius $1$ now, and the number is $1$ instead of $2$.
 :::
 
 ## History notes
