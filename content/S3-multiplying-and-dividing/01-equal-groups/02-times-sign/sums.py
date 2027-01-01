@@ -21,5 +21,5 @@ if __name__ == '__main__':
     assert heaps(SEEN) == [2, 2, 2, 2, 2, 0, 0] and heaps(PLUS) == [2, 2, 2, 2, 1, 0, 0] and heaps(ALL) == [2] * 7
     assert list(range(2, 15, 2)) == [2, 4, 6, 8, 10, 12, 14]
     assert 4 * 2 == 8 and 3 * 2 == 2 + 2 + 2 == 6 and 2 + 2 == 2 * 2
-    assert 5 + 5 + 4 == 14 and 14 % 3 != 0
+    assert 5 + 5 + 3 == 2 * 5 + 3 == 13                  # question 2
     print('S3 1.2: the numbers are right')

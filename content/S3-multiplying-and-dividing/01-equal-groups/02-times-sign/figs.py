@@ -1,5 +1,6 @@
 """The pictures of S3 1.2: seven hens, a wall with a corner, and a plus that tips over. The numbers come from sums.py."""
 import sys
+from math import cos, radians, sin
 from pathlib import Path
 
 import kit
@@ -9,9 +10,9 @@ from sheet import Sheet, both
 from sums import ALL, FRONT, HENS, PLUS, SCOOPS, SEEN, heaps
 
 sys.path.append(str(Path(__file__).parents[1]))
-from henhouse import CHALK, barrel, corn, cup, scoop, spoon
+from henhouse import CHALK, barrel, corn, cup, scoop, spoon, walking_cat
 
-CAT, WALL, SIDE, SAND = '#26241f', '#8f5f43', '#754a33', '#e6d2a5'
+WALL, SIDE, SAND = '#8f5f43', '#754a33', '#e6d2a5'
 COLOURS = ['brown', 'white', 'grey', 'brown', 'white', 'brown', 'grey']
 AT = [58 + 97 * i for i in range(HENS)]
 
@@ -44,13 +45,11 @@ def flock(s, y, k=.92, food=None):
 
 
 TEXT = {
-    'en': dict(a=HENS, b=SCOOPS, wait='Seven hens stand in front of a barrel of corn, and Pim holds a scoop', line='Oliver writes 2 + 2 + 2 + 2 + 2 + on a wall, and the wall ends there',
-               corner='Alice stands before the front wall and sees five twos. Oliver writes two more twos round the corner', ten='Five hens have two heaps of corn each. Two hens have nothing',
-               twos='Seven twos in chalk, and a hen below each of them', tip='Pim has written 7 × 2. A small plus beside it tips over', nine='Four hens have two heaps of corn, one hen has one heap, and two hens have nothing',
+    'en': dict(a=HENS, b=SCOOPS, wait='Seven hens stand in front of a barrel of corn, and Pim holds a scoop', corner='Alice stands before the front wall and sees five twos. Oliver writes two more twos round the corner', ten='Five hens have two heaps of corn each. Two hens have nothing',
+               twos='Seven twos in chalk, and a hen below each of them', tip='Pim has written 7 × 2. A small plus beside it tips over', nine='Four hens have two heaps of corn, one hen has one heap, and two hens have nothing', fourteen='Each of the seven hens has two heaps of corn. Oliver stands behind them with an empty scoop, and Alice beside him',
                cat='On the wall stand 7, an empty place, 2 = 14. A black cat beside it has a white cross on his side', home='Seven cups with two spoons in each'),
-    'vi': dict(a=SCOOPS, b=HENS, wait='Bảy cô gà đứng trước thùng ngô, ông Pim cầm chiếc xúc', line='Oliver viết 2 + 2 + 2 + 2 + 2 + lên tường, đến đó thì hết tường',
-               corner='Alice đứng trước bức tường dài, nhìn thấy năm số 2. Oliver viết thêm hai số 2 nữa ở bên kia góc tường', ten='Năm cô gà có mỗi cô hai đống ngô. Hai cô chẳng có gì',
-               twos='Bảy số 2 viết bằng phấn, dưới mỗi số có một cô gà', tip='Ông Pim đã viết 2 × 7. Bên cạnh có một dấu cộng nhỏ đang nghiêng đi', nine='Bốn cô gà có hai đống ngô, một cô có một đống, hai cô chẳng có gì',
+    'vi': dict(a=SCOOPS, b=HENS, wait='Bảy cô gà đứng trước thùng ngô, ông Pim cầm chiếc xúc', corner='Alice đứng trước bức tường dài, nhìn thấy năm số 2. Oliver viết thêm hai số 2 nữa ở bên kia góc tường', ten='Năm cô gà có mỗi cô hai đống ngô. Hai cô chẳng có gì',
+               twos='Bảy số 2 viết bằng phấn, dưới mỗi số có một cô gà', tip='Ông Pim đã viết 2 × 7. Bên cạnh có một dấu cộng nhỏ đang nghiêng đi', nine='Bốn cô gà có hai đống ngô, một cô có một đống, hai cô chẳng có gì', fourteen='Cả bảy cô gà, cô nào cũng có hai đống ngô. Oliver cầm chiếc xúc đã hết ngô đứng phía sau, cạnh Alice',
                cat='Trên tường có số 2, một chỗ trống, rồi 7 = 14. Bên cạnh là con mèo đen có dấu chéo trắng trên lưng', home='Bảy cái cốc, mỗi cốc có hai cái thìa'),
 }
 
@@ -66,15 +65,7 @@ def draw(lang, t, num):
         s.add(hen(x, y, .98, 1, COLOURS[i]))
     s.save('01', lang, t['wait'])
 
-    # 2: the end of the wall
-    s = Sheet(700, 360)
-    outside(s, 250)
-    wall(s, 560, 290)
-    chalk(s, 30, 142, ' + '.join([str(SCOOPS)] * FRONT) + ' +', 60)
-    s.add(kit.person('oliver', 500, 334, 1.35, 1, 62))
-    s.save('02', lang, t['line'])
-
-    # 3: round the corner
+    # 2: round the corner
     s = Sheet(700, 400)
     outside(s, 250)
     s.poly([(430, 34), (700, 100), (700, 236), (430, 296)], SIDE, DARK, 2)
@@ -85,15 +76,15 @@ def draw(lang, t, num):
     chalk(s, 18, 150, ' + '.join([str(SCOOPS)] * FRONT) + ' +', 47)
     s.add(f'<g transform="translate(446 158) skewY(4)"><text font-size="46" font-weight="600" fill="{CHALK}">{" + ".join([str(SCOOPS)] * (HENS - FRONT))}</text></g>')
     s.add(kit.person('oliver', 606, 338, 1.3, -1, 58), barrel(62, 372, .92), kit.person('alice', 190, 376, 1.4, 1, -50))
-    s.save('03', lang, t['corner'])
+    s.save('02', lang, t['corner'])
 
-    # 4: ten scoops
+    # 3: ten scoops
     s = Sheet(700, 220)
     s.rect(0, 0, 700, 220, SAND)
     flock(s, 136, food=heaps(SEEN))
-    s.save('04', lang, t['ten'])
+    s.save('03', lang, t['ten'])
 
-    # 5: count the twos
+    # 4: count the twos
     s = Sheet(700, 290)
     s.rect(0, 0, 700, 150, WALL)
     for y in (44, 88, 132):
@@ -105,9 +96,9 @@ def draw(lang, t, num):
             chalk(s, x - 48.5, 88, '+', 40, 'middle')
         s.line(x, 112, x, 166, CREAM, 3, '2 8')
     flock(s, 262)
-    s.save('05', lang, t['twos'])
+    s.save('04', lang, t['twos'])
 
-    # 6: the plus tips over
+    # 5: the plus tips over
     s = Sheet(700, 380)
     s.rect(0, 0, 700, 310, WALL)
     for y in range(44, 310, 44):
@@ -124,13 +115,21 @@ def draw(lang, t, num):
     s.add(guest('pim', 120, 362, 1.75, 1, 38))
     x, y = hand('pim', 120, 362, 1.75, 1, 38)
     s.line(x, y, x + 15, y - 11, CHALK, 9)
-    s.save('06', lang, t['tip'])
+    s.save('05', lang, t['tip'])
 
-    # 7: nine scoops
+    # 6: nine scoops
     s = Sheet(700, 220)
     s.rect(0, 0, 700, 220, SAND)
     flock(s, 136, food=heaps(PLUS))
-    s.save('07', lang, t['nine'])
+    s.save('06', lang, t['nine'])
+
+    # 7: fourteen scoops
+    s = Sheet(700, 330)
+    outside(s, 130)
+    s.add(kit.person('oliver', 210, 236, 1.4, 1, 10), kit.person('alice', 500, 236, 1.4, -1, -30))
+    s.add(scoop(210 + 1.4 * (7 + 34 * cos(radians(10))), 236 - 1.4 * (76 + 34 * sin(radians(10))), .8, full=False))
+    flock(s, 250, food=heaps(ALL))
+    s.save('07', lang, t['fourteen'])
 
     # 8: Euclid has the sign
     s = Sheet(700, 350)
@@ -141,8 +140,7 @@ def draw(lang, t, num):
     chalk(s, 70, 150, t['a'], 100, 'middle')
     s.add('<ellipse cx="160" cy="116" rx="48" ry="34" fill="#a67a5f"/><path d="M124 128 Q160 92 198 110 M130 104 Q166 132 190 124" fill="none" stroke="#b9917a" stroke-width="7" stroke-linecap="round"/>')
     chalk(s, 250, 150, f'{t["b"]} = {ALL}', 100)
-    s.add(f'<g transform="translate(330 318)" fill="{CAT}"><path d="M-74 0 V-52 C-80 -96 -40 -104 10 -98 C50 -96 74 -84 74 -52 V0 H56 V-38 H-52 V0 Z"/><circle cx="86" cy="-96" r="27"/><path d="M62 -108 L66 -142 L88 -120 Z M90 -120 L110 -138 L108 -104 Z"/><path d="M-70 -72 C-104 -84 -96 -130 -112 -146" fill="none" stroke="{CAT}" stroke-width="12" stroke-linecap="round"/>'
-          f'<circle cx="96" cy="-98" r="3.8" fill="{CREAM}"/><path d="M-26 -88 L20 -42 M20 -88 L-26 -42" stroke="{CHALK}" stroke-width="10" stroke-linecap="round"/></g>')
+    s.add(walking_cat(330, 318, 1, mark=f'<path d="M-23 -23 L23 23 M23 -23 L-23 23" stroke="{CHALK}" stroke-width="10" stroke-linecap="round"/>'))
     s.add(kit.person('oliver', 612, 336, 1.45, -1, 10))
     s.save('08', lang, t['cat'])
 
@@ -150,9 +148,8 @@ def draw(lang, t, num):
     s = Sheet(700, 210)
     cloth(s)
     for i, x in enumerate(AT):
-        for turn in (70, 112):
-            s.add(spoon(x - 4 + (14 if turn > 90 else -14), 84, .92, turn))
-        s.add(cup(x - 4, 166, .94, '#3f78b5' if i % 2 else '#cf4a3c'))
+        two = ''.join(spoon(x - 4 + d, 88, .98, turn) for d, turn in ((-15, 76), (11, 104)))
+        s.add(cup(x - 4, 172, 1.0, '#3f78b5' if i % 2 else '#cf4a3c', two))
     s.save('09', lang, t['home'])
 
 
