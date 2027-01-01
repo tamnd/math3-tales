@@ -22,8 +22,8 @@ TEXT = {
                        'Six steps: a promise, nail 6, the odd string, red times blue, 20 minus 18, three against three']),
     'vi': dict(story='tấm bảng bần', net='tấm lưới', mixed='lẫn màu: hai góc', one='cùng màu: không có góc nào', odd='sợi lạc màu', total='{} góc lẫn màu, vậy có {} tam giác lẫn màu',
                each='mỗi đinh: 2 đỏ, 3 xanh', five='vòng ngoài màu đỏ', star='ngôi sao màu xanh', whole='mười tam giác đều lẫn màu', knows='quen 4 người', strange='lạ 5 người',
-               pots='hai chiếc nồi', promise='tam giác được hứa', red='đỏ', blue='xanh', slip=['ở một người khách', 'ở mười người khách', 'nhóm lẫn màu', 'nhóm cùng một kiểu'],
-               road=[('Một lời hứa', 'một tam giác ở đâu đó'), ('Đinh số 6', 'không có tam giác nào'), ('Sợi lạc màu', 'hai góc lẫn màu'),
+               pots='hai chiếc nồi', promise='tam giác phải có', red='đỏ', blue='xanh', slip=['ở một người khách', 'ở mười người khách', 'nhóm lẫn màu', 'nhóm cùng kiểu'],
+               road=[('Một lập luận', 'một tam giác ở đâu đó'), ('Đinh số 6', 'không có tam giác nào'), ('Sợi lạc màu', 'hai góc lẫn màu'),
                      ('Đỏ nhân xanh', 'nhiều nhất 2 · 3 = 6'), ('20 trừ 18', 'ít nhất là hai'), ('Ba đối ba', 'đạt tới số hai')],
                titles=['Bên trái là Magnus với ngón tay quấn băng, cạnh tấm bảng bần có sáu đinh và dây đỏ, dây xanh. Bên phải là tấm lưới sáu điểm tương ứng',
                        'Tấm lưới sáu đinh. Chỉ các sợi dây của đinh 6 và tam giác đỏ 3, 4, 5 vẽ đậm, các sợi khác vẽ nhạt',
@@ -32,7 +32,7 @@ TEXT = {
                        'Ba đinh bên trái, ba đinh bên phải, mỗi bên một tam giác đỏ, chín sợi dây xanh chăng ngang, và hai chiếc nồi súp',
                        'Năm đinh nối thành vòng đỏ, năm đinh ấy với ngôi sao xanh, và cả hai chồng lên nhau',
                        'Bên trái là một người khách với bốn sợi đỏ và năm sợi xanh. Bên phải là bốn dòng: 20, 200, 100 và 120 trừ 100 bằng 20',
-                       'Sáu bước: một lời hứa, đinh số 6, sợi lạc màu, đỏ nhân xanh, 20 trừ 18, ba đối ba']),
+                       'Sáu bước: một lập luận, đinh số 6, sợi lạc màu, đỏ nhân xanh, 20 trừ 18, ba đối ba']),
 }
 
 

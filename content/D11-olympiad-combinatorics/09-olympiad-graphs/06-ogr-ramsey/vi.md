@@ -17,7 +17,7 @@ Tất cả có $\frac{6\cdot5}2=15$ sợi dây, vì mỗi cái đinh trong sáu 
 
 ![Hình 1. Bên trái là tấm bảng bần với 15 sợi dây. Bên phải là tấm lưới tương ứng: dây đỏ vẽ nét liền, dây xanh vẽ nét đứt. Chỗ hai sợi dây bắt chéo nhau ở giữa thì không tính.](figs/01-vi.svg)
 
-Lần này chuyển sang cọc và dây hầu như chẳng mất gì, vì tấm bảng vốn đã gần là một tấm lưới. Những thứ bỏ đi là độ dài của dây và các chỗ bắt chéo. Thứ giữ lại là một màu cho mỗi hai cái đinh.
+Lần này chuyển sang cọc và dây hầu như chẳng mất gì, vì tấm bảng vốn đã gần là một tấm lưới. Những thứ bỏ đi là độ dài của dây và các chỗ bắt chéo. Thứ giữ lại là một màu cho mỗi cặp đinh.
 
 Bạn hãy lấy hai cây bút màu, chấm sáu điểm và tự chăng dây của mình. Bạn phải rửa mấy chiếc nồi?
 
@@ -27,11 +27,11 @@ Trong D1, Chương 14, người ta lập luận thế này. Từ một cái đin
 
 Oliver thuộc lòng đoạn này. Cậu bảo, lập luận ấy bắt đầu từ cái đinh nào cũng được, cho nên đinh nào cũng có tam giác của mình. Sáu cái đinh, mỗi cái cần một tam giác, mà một tam giác dùng chung được cho ba đinh. Thế thì $6:3=2$. Oliver nói: "Hai chiếc nồi", rồi cược luôn chậu bát.
 
-Alice không nhìn vào con số. Cô nhìn cái đinh số 6 trên bảng của Magnus. Từ đó có dây đỏ đến 1 và 2, dây xanh đến 3, 4 và 5. Còn giữa 3, 4 và 5 thì toàn dây đỏ. Tam giác mà lập luận hứa nằm ở đấy, và đinh số 6 không có phần. Thậm chí đinh số 6 không nằm trong tam giác cùng màu nào cả.
+Alice không nhìn vào con số. Cô nhìn cái đinh số 6 trên bảng của Magnus. Từ đó có dây đỏ đến 1 và 2, dây xanh đến 3, 4 và 5. Còn giữa 3, 4 và 5 thì toàn dây đỏ. Tam giác mà lập luận bảo phải có thì nằm ở đấy, và đinh số 6 không có phần. Thậm chí đinh số 6 không nằm trong tam giác cùng màu nào cả.
 
 ![Hình 2. Đinh số 6 có ba sợi dây xanh. Chúng dẫn tới 3, 4 và 5, nơi có tam giác đỏ, không có đinh số 6.](figs/02-vi.svg)
 
-Như vậy lập luận kia cho một tam giác ở đâu đó, chứ không cho mỗi cái đinh một tam giác. Oliver đã đem sáu đinh chia cho ba, trong khi không phải đinh nào trong sáu cái cũng có phần. Con số của cậu vẫn có thể đúng. Nhưng lúc này chưa có gì đỡ cho con số ấy.
+Như vậy lập luận kia cho một tam giác ở đâu đó, chứ không cho mỗi cái đinh một tam giác. Phép chia của Oliver cần mỗi đinh trong sáu cái có một tam giác, mà đinh số 6 thì không có. Con số của cậu vẫn có thể đúng. Nhưng lúc này cậu chưa có lý do cho nó.
 
 ## Nơi hai màu gặp nhau
 
@@ -65,15 +65,15 @@ tam giác cùng màu. Magnus cũng đã tìm ra ba, nhưng lần này không ai 
 ::: {.verse}
 **Sợi lạc màu**
 
-| Xanh hai, đỏ một thành hình,
-|     Đỏ kia một sợi, một mình khác xanh.
-| Hai đầu sợi đỏ chạy quanh,
-|     Đầu nào cũng có sợi xanh đứng chờ.
+| Hai xanh, một đỏ thành hình,
+|     Đỏ kia lạc lõng một mình giữa đôi.
+| Hai đầu buộc ở hai nơi,
+|     Đầu nào cũng gặp một người khác màu.
 |
-| Góc kia xanh cả, làm ngơ,
-|     Cùng xanh có đếm bao giờ mà lo.
-| Dù cho hình nhỏ, hình to,
-|     Hễ hai màu lẫn là cho hai phần.
+| Góc kia hai sợi giống nhau,
+|     Cùng xanh thì chẳng tính đâu, bỏ ngoài.
+| Hình nào lẫn, góp đúng hai,
+|     Cộng xong chia nửa, khỏi sai hình nào.
 :::
 
 ## Hai chiếc nồi
@@ -88,11 +88,11 @@ Và hai chiếc thì làm được. Muốn thế, ở mỗi đinh phải có hai
 
 ![Hình 5. Ba đối ba: hai tam giác đỏ tốn hai chiếc nồi. Cả 18 tam giác kia đều lẫn màu.](figs/05-vi.svg)
 
-Vậy là Oliver nói đúng con số. Giáo sư Abel công nhận con số, không công nhận lý do, và phán rằng như thế thì mỗi người một chiếc. Hai người rửa nồi, xong còn phải phơi cái băng. Trong lúc ấy Euclid vớ được cuộn dây đỏ và kéo nó vòng quanh ba chân bàn. Không ai nhờ chú thêm cái đinh thứ bảy, thứ tám và thứ chín, nên tam giác này chẳng ai rửa nồi cho.
+Vậy là Oliver nói đúng con số. Giáo sư Abel công nhận con số nhưng không công nhận lý do. Có hai chiếc nồi, ông chia cho Magnus một chiếc, Oliver một chiếc. Rửa xong còn phải phơi cái băng. Trong lúc ấy Euclid vớ được cuộn dây đỏ và kéo nó vòng quanh ba chân bàn. Thế là ba chân bàn thành đinh thứ bảy, thứ tám và thứ chín, còn tam giác này thì chẳng ai rửa nồi cho.
 
 ## Năm đinh, và nhiều hơn sáu đinh
 
-Phép đếm không kén con số sáu. Ở mỗi đinh ta chia dây thành hai phần càng đều càng tốt, cộng lại, sau đó chia đôi.
+Phép đếm này không chỉ dùng cho số sáu. Ở mỗi đinh ta chia dây thành hai phần càng đều càng tốt, cộng lại, sau đó chia đôi.
 
 | Số đinh | Tam giác | Góc lẫn màu ở một đinh, nhiều nhất | Tam giác lẫn màu, nhiều nhất | Cùng màu, ít nhất |
 |:-:|:-:|:-:|:-:|:-:|
@@ -102,9 +102,9 @@ Phép đếm không kén con số sáu. Ở mỗi đinh ta chia dây thành hai 
 | 8 | 56 | $3\cdot4=12$ | 48 | 8 |
 | 9 | 84 | $4\cdot4=16$ | 72 | 12 |
 
-Với bảy đinh, phép đếm cho $7\cdot9=63$ góc. Một nửa là 31 rưỡi, nên nhiều nhất là 31 tam giác. Đã có người chăng cho mỗi dòng một tấm bảng, và lần nào cũng đạt tới con số ở cột cuối. Trong năm dòng này, phép đếm không để hụt chút nào.
+Với bảy đinh, phép đếm cho $7\cdot9=63$ góc. Một nửa là 31 rưỡi, nên nhiều nhất là 31 tam giác. Và dòng nào cũng có một tấm bảng đạt đúng con số ở cột cuối, nên ở đây phép đếm không để hụt chút nào.
 
-Dòng đầu ghi số 0, tức là ở đó phép đếm không hứa gì cả. Nó có lý do: với năm đinh, ta chăng vòng ngoài màu đỏ, ngôi sao bên trong màu xanh, và không có lấy một tam giác cùng màu.
+Dòng đầu ghi số 0, tức là ở đó phép đếm chẳng bảo đảm điều gì. Mà cũng phải thôi: với năm đinh, ta chăng vòng ngoài màu đỏ, ngôi sao bên trong màu xanh, và không có lấy một tam giác cùng màu.
 
 ![Hình 6. Năm cái đinh. Mỗi đinh có hai sợi đỏ và hai sợi xanh, cả mười tam giác đều lẫn màu.](figs/06-vi.svg)
 
@@ -118,31 +118,31 @@ Cọc là người, dây đỏ nghĩa là hai người quen nhau, dây xanh ngh�
 
 ## Khi nào nên đếm góc
 
-Khi hai vật bất kỳ thuộc về một trong hai loại, và người ta hỏi có bao nhiêu bộ ba cùng loại, thì hãy nghĩ đến góc lẫn màu. Cách này được việc vì những tam giác lẫn màu, thứ ta không cần, lại để dấu ở đúng hai cái đinh. Ta đếm chúng từ các đinh, phần còn lại là thứ ta cần.
+Khi mỗi *cặp* vật thuộc một trong hai loại, và người ta hỏi có bao nhiêu bộ ba mà cả ba cặp đều cùng loại, thì hãy nghĩ đến góc lẫn màu. Cách này được việc vì những tam giác lẫn màu, thứ ta không cần, lại để dấu ở đúng hai cái đinh. Ta đếm chúng từ các đinh, phần còn lại là thứ ta cần.
 
-Phép đếm không cho biết những tam giác ấy nằm *ở đâu*. Và phải có đúng hai màu mới dùng được. Thêm một cuộn dây lục thì có cả tam giác gồm một sợi đỏ, một sợi xanh và một sợi lục. Tam giác ấy có ba góc lẫn màu chứ không phải hai, và khi đó không thể chỉ chia đôi là xong.
+Phép đếm không cho biết những tam giác ấy nằm *ở đâu*. Và phải có đúng hai màu mới dùng được. Thêm một cuộn dây vàng thì có cả tam giác gồm một sợi đỏ, một sợi xanh và một sợi vàng. Tam giác ấy có ba góc lẫn màu chứ không phải hai, và khi đó không thể chỉ chia đôi là xong.
 
 ## Con đường đã đi
 
-![Hình 8. Từ một tam giác được hứa đến hai tam giác đếm được.](figs/08-vi.svg)
+![Hình 8. Từ một tam giác ở đâu đó đến hai tam giác đếm được.](figs/08-vi.svg)
 
 Tấm bảng vẫn treo ở đấy. Dưới cái đinh số 4 có ai viết bằng bút chì: cái này không phải lỗi của tôi.
 
 ::: {.verse}
 **Hai chiếc nồi**
 
-| Đỏ quây ba đinh trái,
-|     Đỏ quây phải ba đinh,
+| Trái ba đinh, phải ba,
+|     Dây đỏ quây mỗi bên.
 | Dây xanh chăng ở giữa,
-|     Hai nồi đã hiện hình.
+|     Hai nồi đã hiện lên.
 |
-| Đến từng đinh, nhân lại
-|     Số đỏ với số xanh,
+| Đến từng đinh, ta nhân
+|     Số xanh với số đỏ,
 | Cộng vào, đem chia nửa,
-|     Hai mươi trừ, ra nhanh.
+|     Lấy hai mươi trừ nó.
 :::
 
-Quân mã, đô vật, thẻ số, lá bài, cái đinh: lần nào cũng bắt đầu bằng một câu chuyện, và lần nào cuối cùng cũng còn lại cọc với dây. Trong bếp có sẵn dây, đồng xu và một cỗ bài. Ngồi ở bàn ăn, trong lúc đợi súp chín, ta làm lại được bao nhiêu trong số ấy?
+Quân mã, đô vật, sợi dây thứ mười, thẻ số, lá bài, cái đinh: cả sáu lần đều bắt đầu bằng một câu chuyện, và cả sáu lần cuối cùng đều còn lại cọc với dây. Trong bếp có sẵn dây, đồng xu và một cỗ bài. Ngồi ở bàn ăn, trong lúc đợi súp chín, ta làm lại được bao nhiêu trong số ấy?
 
 ## Bí mật toán học
 
@@ -156,13 +156,13 @@ Quân mã, đô vật, thẻ số, lá bài, cái đinh: lần nào cũng bắt 
 >
 > **Sáu đỉnh:** mỗi tích nhiều nhất là $2\cdot3=6$, nên có ít nhất $20-18=2$ tam giác cùng màu. Ba đối ba có đúng hai.
 
-Ký hiệu $\sum_v$ nghĩa là: cộng biểu thức phía sau theo mọi đỉnh $v$. Cách tính một thứ từ hai phía, ở các đỉnh và ở các tam giác, gọi là đếm bằng hai cách. Sáu đỉnh thì luôn có tam giác cùng màu, năm đỉnh thì chưa chắc: điều đó viết gọn là $R(3,3)=6$. Đây là số nhỏ nhất trong các **số Ramsey**.
+Ký hiệu $\sum_v$ nghĩa là: cộng biểu thức phía sau theo mọi đỉnh $v$. Cách tính một thứ từ hai phía, ở các đỉnh và ở các tam giác, gọi là đếm bằng hai cách. Sáu đỉnh thì luôn có tam giác cùng màu, năm đỉnh thì chưa chắc: điều đó viết gọn là $R(3,3)=6$. Đây là số đầu tiên đáng chú ý trong các **số Ramsey**.
 
 ## Sổ tay của Alice
 
 | Ý | Hình để nhớ | Dùng để làm gì |
 |---|---|---|
-| Mỗi hai đinh một màu | Tấm bảng bần và tấm lưới | Viết "quen hoặc lạ" thành dây |
+| Mỗi cặp đinh một màu | Tấm bảng bần và tấm lưới | Viết "quen hoặc lạ" thành dây |
 | Lập luận cho một tam giác, không phải mỗi đinh một cái | Đinh 6 và tam giác đỏ 3, 4, 5 | Không tin một con số đúng có lý do sai |
 | Sợi lạc màu có hai đầu | Tam giác lẫn màu có hai dấu | Nhận ra tam giác lẫn màu từ các đinh |
 | Đỏ nhân xanh | Bảng có 4, 6, 6, 6, 6, 6 | Đếm góc lẫn màu |
@@ -181,7 +181,7 @@ Ký hiệu $\sum_v$ nghĩa là: cộng biểu thức phía sau theo mọi đỉn
 
 ## Ghi chú lịch sử
 
-**Một định lý ông không cần.** Frank Plumpton Ramsey sinh năm 1903 ở Cambridge. Tháng 12 năm 1928 ông đọc một bài trước Hội Toán học London. Bài ấy nói về logic: làm sao biết một công thức có tự mâu thuẫn hay không? Để đi tiếp, ông chứng minh vài định lý ở dọc đường, và từ đó đã lớn lên cả một ngành toán mới, gọi là lý thuyết Ramsey. Ông mất tháng 1 năm 1930, khi mới 26 tuổi, và bài viết được in trong năm ấy. Về sau nhà triết học Mellor viết rằng danh tiếng toán học của Ramsey dựa trên một định lý ông không cần, chứng minh trên đường đi tới một việc mà nay ta biết là không thể làm được.
+**Một định lý ông không cần.** Frank Plumpton Ramsey sinh năm 1903 ở Cambridge. Tháng 12 năm 1928 ông đọc một bài trước Hội Toán học London. Bài ấy nói về logic: làm sao biết một công thức có tự mâu thuẫn hay không? Để đi tiếp, ông chứng minh vài định lý ở dọc đường, và từ đó đã lớn lên cả một ngành toán mới, gọi là lý thuyết Ramsey. Ông mất tháng 1 năm 1930, khi mới 26 tuổi, và bài viết được in trong năm ấy. Về sau nhà triết học Mellor viết rằng danh tiếng toán học của Ramsey dựa trên một định lý mà ông không cần đến. Ông chứng minh nó trên đường đi tới một đích khác, và nay ta biết cái đích ấy không ai tới được.
 
 *Nguồn: MacTutor History of Mathematics, "Frank Plumpton Ramsey".*
 

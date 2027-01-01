@@ -17,7 +17,7 @@ That makes $\frac{6\cdot5}2=15$ strings, as each of the six nails gets five of t
 
 ![Figure 1. Left the cork board with its 15 strings. Right the same as a net: red is a full line, blue is a dashed one. Places where strings cross between the nails do not count.](figs/01-en.svg)
 
-The translation takes away almost nothing this time, for the board is nearly a net already. What goes is the length of the strings and the places where they cross. What stays is one colour for each two nails.
+Going over to posts and ropes takes away almost nothing this time, for the board is nearly a net already. What goes is the length of the strings and the places where they cross. What stays is one colour for each two nails.
 
 Take two pencils, draw six points, and hang your own strings. How many pots are yours?
 
@@ -31,7 +31,7 @@ Alice did not look at the number. She looked at nail 6 on the board of Magnus. I
 
 ![Figure 2. Nail 6 has three blue strings. They lead to 3, 4 and 5, and there the red triangle hangs, without nail 6.](figs/02-en.svg)
 
-So the argument gives one triangle somewhere, and not one for each nail. Oliver divided six nails by three, and not each of the six had a claim. His number can still be right. But for the moment nothing stands behind it.
+So the argument gives one triangle somewhere, and not one for each nail. Oliver's division needs a triangle for each of the six nails, and nail 6 has none. His number can still be right. But for the moment he has no reason for it.
 
 ## Where two colours meet
 
@@ -66,19 +66,19 @@ have one colour. This is what Magnus had found, but nobody had to search for it.
 **The Odd String**
 
 | Two strings are blue, the third is red,
-|     And red has got two ends.
-| At each of these, from nail to thread,
-|     It meets one of its friends.
+|     A red without a friend.
+| It looks for one along its thread:
+|     There's blue at either end.
 |
 | The corner that is left is blue,
 |     It does not count at all.
 | So every mixed one pays us two,
-|     The large one and the small.
+|     And halving counts them all.
 :::
 
 ## Two pots
 
-Now the board may be as it likes. Five strings leave each nail. If they are all of one colour, there are $0\cdot5=0$ mixed corners. If they are divided into 1 and 4, there are 4, and with 2 and 3 there are 6. More is not possible. So six nails have at most $6\cdot6=36$ mixed corners, and at most 18 triangles are mixed. At least
+Now the board may be as it likes. Five strings leave each nail. If they are all of one colour, there are $0\cdot5=0$ mixed corners. If one string has one colour and four have the other, there are 4, and with two and three there are 6. More is not possible. So six nails have at most $6\cdot6=36$ mixed corners, and at most 18 triangles are mixed. At least
 
 $$20-18=2$$
 
@@ -88,11 +88,11 @@ And two can be reached. Each nail must then have two strings of one colour and t
 
 ![Figure 5. Three against three: the two red triangles cost two pots. All 18 others are mixed.](figs/05-en.svg)
 
-So Oliver had the right number. Professor Abel accepted the number, did not accept the reason, and ruled that this makes one pot each. So each of them washed a pot, and the bandage had to be dried as well. Meanwhile Euclid had got hold of the red ball and had drawn it round three legs of the table. Nobody had asked for a seventh, an eighth and a ninth nail, and this triangle was washed by nobody.
+So Oliver had the right number. Professor Abel accepted the number but not the reason. So there were two pots, and he gave one to Magnus and one to Oliver. The bandage had to be dried as well. Meanwhile Euclid had got hold of the red ball and had drawn it round three legs of the table. So the legs became nails seven, eight and nine, and nobody washed a pot for this triangle.
 
 ## Five nails and more
 
-The count does not care for the number six. At each nail the strings are divided as equally as possible, then one adds up, and then one halves.
+The count works for other numbers too. At each nail the strings are divided as equally as possible, then one adds up, and then one halves.
 
 | Nails | Triangles | Mixed corners at a nail, at most | Mixed triangles, at most | One colour, at least |
 |:-:|:-:|:-:|:-:|:-:|
@@ -102,7 +102,7 @@ The count does not care for the number six. At each nail the strings are divided
 | 8 | 56 | $3\cdot4=12$ | 48 | 8 |
 | 9 | 84 | $4\cdot4=16$ | 72 | 12 |
 
-With seven nails the count gives $7\cdot9=63$ corners. Half of that is 31 and a half, so 31 triangles at most. Somebody has hung a board for each line, and each time the number on the right is reached. So for these five lines the count does not lose anything.
+With seven nails the count gives $7\cdot9=63$ corners. Half of that is 31 and a half, so 31 triangles at most. And for each line there is a board that reaches the number on the right, so here the count does not lose anything.
 
 The first line says 0, and then the count promises nothing. With good reason: with five nails one can make the loop around the outside red and the star inside blue, and there is no triangle of one colour at all.
 
@@ -118,9 +118,9 @@ Posts are people, red means that two know each other, and blue that they do not.
 
 ## When one should count the corners
 
-Each two things are of one of two kinds, and one asks for three of the same kind: then one can count the mixed corners. This works well because the mixed triangles, which one does not want, leave a trace at two nails. They can be counted from there, and the wanted ones are the rest.
+Each *pair* of things is of one of two kinds, and one asks for three things whose three pairs are all of the same kind: then one can count the mixed corners. This works well because the mixed triangles, which one does not want, leave a trace at two nails. They can be counted from there, and the wanted ones are the rest.
 
-What the count does not say is *where* the wanted triangles hang. And it needs exactly two colours. With a green ball of string there are also triangles in red, blue and green. They have three mixed corners and not two, and then one can no longer simply halve.
+What the count does not say is *where* the wanted triangles hang. And it needs exactly two colours. With a yellow ball of string there are also triangles in red, blue and yellow. They have three mixed corners and not two, and then one can no longer simply halve.
 
 ## The road so far
 
@@ -142,7 +142,7 @@ The board still hangs there. Under nail 4 somebody has written in pencil: this o
 |     Made even Abel laugh.
 :::
 
-Chessmen, wrestlers, tags, cards and nails: six times there was a story, and six times posts and ropes were left of it. In the kitchen stood string, coins and a pack of cards. How much of all this can one do again at a table, before the soup is ready?
+Chessmen, wrestlers, a tenth rope, tags, cards and nails: six times there was a story, and six times posts and ropes were left of it. In the kitchen stood string, coins and a pack of cards. How much of all this can one do again at a table, before the soup is ready?
 
 ## The mathematical secret
 
@@ -156,7 +156,7 @@ Chessmen, wrestlers, tags, cards and nails: six times there was a story, and six
 >
 > **Six vertices:** each product is at most $2\cdot3=6$, so at least $20-18=2$ triangles have one colour. Three against three has exactly two.
 
-The sign $\sum_v$ means: add this up for all vertices $v$. That six vertices always give a triangle of one colour and five do not is written as $R(3,3)=6$. This is the smallest of the **Ramsey numbers**.
+The sign $\sum_v$ means: add this up for all vertices $v$. That six vertices always give a triangle of one colour and five do not is written as $R(3,3)=6$. This is the first interesting one of the **Ramsey numbers**.
 
 ## Alice's notebook
 
