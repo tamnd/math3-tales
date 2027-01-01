@@ -43,7 +43,8 @@ if __name__ == '__main__':
     assert sum(coins(k) for k in range(5)) == 62 and sum(coins(k) for k in range(4)) == 37
     # the puzzles
     w = .01
-    slow = w * w * sum((x + y) / 10 for x in (-1 + (i + .5) * w for i in range(500)) for y in (-3 + (j + .5) * w for j in range(500)) if 0 < x + y < 2 and 0 < x - y < 4)
+    spots = [(-1 + (i + .5) * w, -3 + (j + .5) * w) for i in range(500) for j in range(500)]
+    slow = w * w * sum((x + y) / 10 for x, y in spots if 0 < x + y < 2 and 0 < x - y < 4)
     assert abs(1 * -1 - 1 * 1) == 2 and F(1, 10) * F(2 ** 2, 2) * 4 == F(4, 5) and abs(slow - .4) < .01
     assert abs(middle(lambda r: r, 0, 3) * 3 * pi - 13.5 * pi) < 1e-6
     assert 30 ** 2 / 10 ** 2 == 9 and round(10 * sqrt(8), 1) == 28.3 and round(30 - 10 * sqrt(8), 1) == 1.7 and abs(pi * (900 - 800) - pi * 100) < 1e-9
