@@ -5,18 +5,18 @@ quote: "Ai bảo tôi rảnh? Tôi đang bận đợi đấy."
 by: "Khay một trăm"
 ---
 
-Chú Rufus đã bê vỉ trứng cuối cùng ra chiếc xe cuối cùng. Khay một trăm treo trong nhà chợ, không còn quả trứng nào. Từ giờ đến sáng mai, em cứ lấy ra mà chơi. Nhưng chơi khẽ thôi nhé, đàn gà ngủ cả rồi.
+Chú Rufus đã bê vỉ trứng cuối cùng ra chiếc xe cuối cùng. Khay một trăm dựng bên tường, không còn quả trứng nào. Từ giờ đến sáng mai, em cứ lấy ra mà chơi. Nhưng chơi khẽ thôi nhé, đàn gà ngủ cả rồi.
 
-Em cần giấy kẻ ô, bút chì, mười lăm hạt đậu, hai con xúc xắc, một cái đĩa giấy, len, và một người chơi cùng.
+Mỗi tối chỉ cần chơi một thứ: xếp khay, một ván xúc xắc, cái đĩa len, hoặc hai câu đố. Em cần giấy kẻ ô, bút chì, kéo, mười lăm hạt đậu, hai con xúc xắc, một cái đĩa giấy, len, và một người chơi cùng.
 
 ## Phòng thí nghiệm
 
 ### Vạch trắng ở đâu?
 
-Chú Rufus đếm theo bước đều nhau, đến số nào thì đặt trứng vào ổ số ấy. Trèo lên thang nhìn xuống, có khay hiện ra mấy vạch trắng. Chưa đặt quả nào, em có nói trước được sẽ có mấy vạch không?
+Khi khay nằm trên sàn, chú Rufus đếm theo bước đều nhau, đến số nào thì đặt trứng vào ổ số ấy. Có bước làm hiện ra những vạch trắng, chạy thẳng từ mép trên xuống mép dưới khay. Chưa đặt quả nào, em có nói trước được sẽ có bao nhiêu vạch không?
 
 ::: {.play #hundred-nests}
-![Khay chưa có quả trứng nào. Cột nào sẽ đầy trứng từ trên xuống dưới?](figs/01-vi.svg)
+![Em chọn bước 2, 5, 10 hoặc 3. Với bước ấy, cột nào sẽ đầy trứng từ trên xuống dưới?](figs/01-vi.svg)
 
 **Chơi trên bàn.** Ba hàng là đủ. Em kẻ ba hàng, mỗi hàng mười ô, ô nào cũng đặt vừa một hạt đậu, rồi viết các số từ 1 đến 30. Một người đọc một dòng trong bảng dưới đây. Người kia đặt ngón tay vào những cột sẽ đầy. Sau đó mới đặt đậu vào các số gặp khi đếm theo bước ấy, đến 30 thì dừng, rồi cùng xem. Nhặt hết đậu ra rồi hãy sang dòng khác.
 
@@ -32,24 +32,24 @@ Trong bốn dòng này, có một dòng chẳng chịu giống ba dòng kia.
 
 ### Ba dấu gạch thẳng hàng
 
-Trò này chơi hai người, còn chọn số là việc của xúc xắc.
+Trò này chơi hai người, còn gạch số nào là do xúc xắc.
 
 ![Gieo được thế này thì gạch ô nào?](figs/02-vi.svg)
 
 - Mỗi người kẻ một tấm thẻ có chín ô như trong hình, rồi viết vào đó chín số khác nhau. Chọn số trong dãy này: 2, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 60.
-- Người ít tuổi hơn gieo trước, sau đó lần lượt thay nhau. Con xúc xắc thứ nhất cho biết đi mấy bước. Con thứ hai cho biết mỗi bước dài bao nhiêu: một hoặc hai chấm là bước 2, ba hoặc bốn chấm là bước 5, năm hoặc sáu chấm là bước 10.
+- Người ít tuổi hơn gieo trước, sau đó lần lượt thay nhau. Gieo từng con một. Con thứ nhất cho biết đi mấy bước. Con thứ hai cho biết mỗi bước dài bao nhiêu: một hoặc hai chấm là bước 2, ba hoặc bốn chấm là bước 5, năm hoặc sáu chấm là bước 10.
 - Người gieo đọc to lên: "Bước 5, đi ba bước, mười lăm."
 - Lần gieo nào cũng tính cho cả hai người. Thẻ của ai có số ấy thì người đó gạch đi.
 - Ai có ba dấu gạch thẳng hàng trước thì thắng: hàng ngang, hàng dọc hay đường chéo đều được. Nếu cả hai cùng xong trong một lần gieo thì cả hai cùng thắng.
 - Gieo hai mươi lần mà chưa ai có ba dấu gạch thẳng hàng thì người gạch được nhiều số hơn thắng.
 
-Chơi hai ván rồi nhìn lại hai tấm thẻ. Ván sau, nhất định em sẽ viết số nào vào thẻ?
+Chơi hai ván rồi nhìn lại hai tấm thẻ. Ván sau, em muốn có số nào trên thẻ?
 
 ### Cái đĩa biết nhìn đuôi
 
 ![Từ cái đĩa đến sợi len. Tiếp theo, sợi len đi đến số nào?](figs/03-vi.svg)
 
-1. Người lớn cắt mười khe ngắn quanh mép một cái đĩa giấy, khe nọ cách đều khe kia. Em viết các chữ số từ 0 đến 9 bên cạnh các khe.
+1. Người lớn cắt mười khe ngắn quanh mép một cái đĩa giấy: trước hết hai khe đối diện nhau, rồi mỗi bên thêm bốn khe cách đều. Em viết lần lượt các chữ số từ 0 đến 9 theo vòng đĩa, chữ số nào sát khe của nó. Thế là số 5 nằm đối diện số 0.
 2. Thắt nút một đầu len, mắc vào khe số 0. Em đếm theo bước 2. Mỗi lần đếm, kéo len đến khe có chữ số giống cái đuôi của số vừa đọc. Về đến khe số 0 thì dừng. Em được hình gì?
 3. Tháo len ra, lại bắt đầu từ khe số 0, lần này đếm theo bước 5.
 
@@ -57,7 +57,7 @@ Trước khi thử bước 10, em nhắm mắt nghĩ xem: sợi len sẽ đi đ�
 
 ## Câu đố
 
-**1. Ủng của các chú khuân vác.** Mỗi đôi chỉ được chạm ngón tay một lần. Có tất cả bao nhiêu chiếc ủng?
+**1. Ủng của các chú khuân vác.** Mỗi đôi em chỉ được chạm một lần. Có tất cả bao nhiêu chiếc ủng?
 
 ![Em đếm theo bước nhé.](figs/04-vi.svg)
 
@@ -69,7 +69,7 @@ Trước khi thử bước 10, em nhắm mắt nghĩ xem: sợi len sẽ đi đ�
 
 ![Nhìn vào đuôi các số nhé.](figs/06-vi.svg)
 
-**4. Hai túi tiền.** Đồng viền lượn sóng đáng giá 5 vỏ sò, đồng bé xíu đáng giá 10 vỏ sò. Em muốn lấy bên nào?
+**4. Bên trái hay bên phải?** Đồng viền lượn sóng đáng giá 5 vỏ sò, đồng bé xíu đáng giá 10 vỏ sò. Em muốn lấy bên nào?
 
 ![Lấy năm đồng hay ba đồng?](figs/07-vi.svg)
 
@@ -91,9 +91,9 @@ Trước khi thử bước 10, em nhắm mắt nghĩ xem: sợi len sẽ đi đ�
 
 ## Dành cho người lớn
 
-**Mỗi buổi một trò.** Mỗi tối chỉ cần một thứ: xếp khay, một ván xúc xắc, cái đĩa len, hoặc hai câu đố. Nên bắt đầu bằng trò xếp khay trên bàn. Câu đố 1, 2, 4 và 5 có thể đếm ngay trên hình. Câu đố 3, 6, 7 và 8 để sau, khi bé tự biết nhìn vào chữ số tận cùng.
+**Mỗi buổi một trò.** Nên bắt đầu bằng trò xếp khay trên bàn. Câu đố 1, 2 và 5 có thể đếm ngay trên hình, còn câu 7 thì lấy ngón tay nhảy thử. Ở câu 4 và câu 8, lời văn cho biết mỗi loại xu đáng giá bao nhiêu, nên hãy đọc to cho bé nghe trước. Câu đố 3 và 6 để sau, khi bé tự biết nhìn vào chữ số tận cùng.
 
-**Lỗi hay gặp.** Khi gieo xúc xắc, bé có thể cộng hai con lại, hoặc lấy số chấm của con thứ hai làm độ dài của bước. Hãy xếp bằng hạt đậu: ba nhóm, mỗi nhóm năm hạt. Với khay trứng, bé có thể tưởng bước 3 cũng có vạch. Để bé tìm lý do ngay trên các ô, đừng vội nói quy tắc.
+**Lỗi hay gặp.** Khi gieo xúc xắc, bé có thể cộng hai con lại, hoặc lấy số chấm của con thứ hai làm độ dài của bước. Hãy xếp bằng hạt đậu: ba nhóm, mỗi nhóm năm hạt, chứ không phải ba hạt và bốn hạt. Với khay trứng, bé có thể tưởng bước 3 cũng có vạch. Để bé tìm lý do ngay trên các ô, đừng vội nói quy tắc.
 
 **Chuẩn bị.** Người lớn cắt khe trên đĩa, bé viết chữ số. Len chỉ cần khoảng hai mét. Cất đậu và len xa tầm tay em nhỏ. Nếu chỉ có một con xúc xắc thì gieo hai lần.
 
@@ -101,9 +101,9 @@ Trước khi thử bước 10, em nhắm mắt nghĩ xem: sợi len sẽ đi đ�
 
 | Hình nhớ | Hình ấy nói gì |
 | --- | --- |
-| Hai mặt trời trong quả trứng | Nhân 2 là lấy vẫn một hàng ấy hai lần. |
-| Cái bát không | Sáu chục là sáu vỉ đầy, không thừa quả nào. Vì thế số ấy có số 0 ở cuối. |
-| Cô gà đứng một chân | Hai số 5 thành một chục. Nếu còn thừa một số 5 thì số ấy có số 5 ở cuối. |
+| Hai mặt trời trong quả trứng | Bảng nhân 2: xếp một hàng, rồi thêm một hàng y như thế. |
+| Cái bát không | Sáu chục là sáu vỉ đầy, không thừa quả nào. Vì thế số ấy có chữ số 0 ở cuối. |
+| Dấu chân trước cửa kho | Hai lần năm là một chục. Một lần năm lẻ bạn thì để lại chữ số 5 ở cuối. |
 | Cái thang | Xuống một hàng là thêm mười, mà đuôi vẫn thế. |
 | Đồng xu trong bóng tối | Loại nào đếm theo bước của loại ấy, cuối cùng mới cộng lại. |
 
@@ -125,15 +125,15 @@ Trước khi thử bước 10, em nhắm mắt nghĩ xem: sợi len sẽ đi đ�
 ::: {.verse}
 **Hai, năm và mười**
 
-| Nhân hai thì hàng ấy
-| Xếp thêm một lần thôi.
-| Hai số năm đi cặp
+| Một hàng, nhân hai nhé:
+| Xếp thêm hàng nữa thôi.
+| Hai lần năm đi cặp
 | Là thành một chục rồi.
 |
 | Nhân mười thì vỉ trứng
 | Đầy cả, bát để không.
-| Biết vì sao như thế,
-| Em nhớ mãi trong lòng.
+| Ai hỏi vì sao thế,
+| Em giải thích là xong.
 :::
 
 ## Cánh cửa tiếp theo
@@ -142,7 +142,7 @@ Trên bàn còn sót lại một cái khay nhỏ. Khay có 3 hàng, mỗi hàng 
 
 ![Vẫn cái khay ấy, trước khi xoay và sau khi xoay.](figs/12-vi.svg)
 
-Nếu em biết 3 hàng, mỗi hàng 7 ổ, có tất cả bao nhiêu ổ, thì em có biết luôn 7 hàng, mỗi hàng 3 ổ không?
+Nếu em biết 3 hàng, mỗi hàng 7 ổ, có tất cả bao nhiêu ổ, thì em có biết luôn 7 hàng, mỗi hàng 3 ổ không? Chương sau mở đầu bằng một lần xoay như thế.
 
 ::: {.answers}
 **Trả lời phần "Vạch trắng ở đâu?".** Bước 2 có năm vạch, vì các số có đuôi là 2, 4, 6, 8 hoặc 0. Bước 5 có hai vạch, vì đuôi là 5 hoặc 0. Bước 10 có một vạch, ở mép bên phải. Bước 3 không có vạch nào. Xuống một hàng lúc nào cũng thêm mười, nên muốn có vạch thì cái đuôi ấy phải gặp lại ở mọi hàng. Ngay dưới số 3 là số 13, mà đếm theo bước 3 thì không gặp 13.

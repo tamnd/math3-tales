@@ -65,7 +65,7 @@ def plate(s, x, y, path=(), r=104):
     for n in range(10):
         (a, b), (c, d) = at(n, 1), at(n, .78)
         s.path(f'M{a:.1f} {b:.1f} L{c:.1f} {d:.1f}', stroke=INK, width=2.6, opacity=0, extra='stroke-linecap="round"')
-        a, b = at(n, .885, .2)
+        a, b = at(n, .87, .135)
         s.text(round(a, 1), round(b + 7, 1), str(n), size=20, bold=True)
     for m, n in zip(path, path[1:], strict=False):
         (a, b), (c, d) = at(m, .78), at(n, .78)
@@ -152,7 +152,7 @@ def draw(lang, t, num):
             s.text(228 + 129 * j, y + 48, str(m), size=38, bold=True)
     s.save('06', lang, t['rows'])
 
-    # 7: two purses
+    # 7: left or right
     s = Sheet(700, 220)
     cloth(s)
     for i in range(PURSES[5]):

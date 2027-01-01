@@ -5,18 +5,18 @@ quote: "Empty? I am waiting, and that is hard work."
 by: "The Hundred Tray"
 ---
 
-Rufus has carried the last rack to the last cart. Now the Hundred Tray hangs in the hall without one egg in it, and you may play with it until tomorrow. Please play quietly. The hens are asleep already.
+Rufus has carried the last rack to the last cart. Now the Hundred Tray leans against the wall without one egg in it, and you may play with it until tomorrow. Please play quietly. The hens are asleep already.
 
-You need squared paper, a pencil, fifteen beans, two dice, a paper plate, wool, and somebody to play with.
+One thing is enough for one evening: the tray, a round of the game, the plate, or two puzzles. You need squared paper, a pencil, scissors, fifteen beans, two dice, a paper plate, wool, and somebody to play with.
 
 ## The laboratory
 
 ### Where will the stripes be?
 
-Rufus counts in equal steps, and on each number that he says he lays an egg. Seen from the top of the ladder, some of these trays have white stripes. Can you say how many, before the first egg lies there?
+When the tray lies flat on the floor, Rufus counts in equal steps, and on each number that he says he lays an egg. Some steps make white stripes that run from the top of the tray to the bottom. Can you say how many stripes, before the first egg lies there?
 
 ::: {.play #hundred-nests}
-![Not one egg is in the tray yet. Which columns will be full from the top to the bottom?](figs/01-en.svg)
+![Choose twos, fives, tens or threes. Which columns will then be full from the top to the bottom?](figs/01-en.svg)
 
 **On the table.** Three rows are enough. Draw three rows of ten squares, large enough for a bean, and write the numbers from 1 to 30 into them. One player reads a line of the table aloud. The other lays a finger on each column that will be full. Then lay a bean on each number of these steps, up to 30, and look. Take the beans away before the next line.
 
@@ -43,13 +43,13 @@ This is a game for two, and the dice do the choosing.
 - The first one with three crosses in a line wins: across, down, or from corner to corner. If you both get there with the same throw, you both win.
 - If nobody has three in a line after twenty throws, the one with more crosses wins.
 
-Play twice. Then look at your cards. Which number would you like to have on your next card, whatever happens?
+Play twice. Then look at your cards. Which number would you like to have on your next card?
 
 ### A plate that knows the ends
 
 ![From the plate to the wool. Where does the wool go next?](figs/03-en.svg)
 
-1. An adult cuts ten short slits into the edge of a paper plate, all the way round and equally far apart. Write the digits from 0 to 9 beside them.
+1. An adult cuts ten short slits into the edge of a paper plate: first two that are opposite each other, and then four on each side between them, equally far apart. Write the digits from 0 to 9 in order all the way round, each one close to its slit. The 5 is then opposite the 0.
 2. Knot one end of the wool and hang it in the slit at 0. Count in twos, and after each step take the wool to the slit with the last digit of your number. Stop when you are back at 0. What have you made?
 3. Take the wool off and begin again at 0, now in steps of five.
 
@@ -69,7 +69,7 @@ Before you begin with the tens, shut your eyes. Where will the wool go? On anoth
 
 ![Look at the ends.](figs/06-en.svg)
 
-**4. Two purses.** The coins with waves are worth 5 shells, and the tiny ones are worth 10. Which side would you like to have?
+**4. Left or right?** The coins with waves are worth 5 shells, and the tiny ones are worth 10. Which side would you like to have?
 
 ![Five coins or three?](figs/07-en.svg)
 
@@ -91,9 +91,9 @@ Before you begin with the tens, shut your eyes. Where will the wool go? On anoth
 
 ## For the grown-up
 
-**One sitting.** One thing is enough for one evening: the tray, a round of the game, the plate, or two puzzles. Begin with the tray on the table. Puzzles 1, 2, 4 and 5 can be counted in the pictures. Puzzles 3, 6, 7 and 8 come later, when your child looks at the last digit without being told.
+**One sitting.** Begin with the tray on the table. Puzzles 1, 2 and 5 can be counted in the pictures, and in puzzle 7 a finger can do the jumps. In puzzles 4 and 8 the words say what the coins are worth, so read them aloud first. Puzzles 3 and 6 come later, when your child looks at the last digit without being told.
 
-**The usual mistake.** In the game, your child may add the two dice, or may take the points of the second dice for the size of the step. Lay the throw with beans: three heaps of five, not three beans and four beans. In the tray, your child may expect a stripe for the threes too. Let your child find the reason in the squares and not in a rule.
+**The usual mistake.** In the game, your child may add the two dice, or may take the dots of the second dice for the size of the step. Lay the throw with beans: three heaps of five, not three beans and four beans. In the tray, your child may expect a stripe for the threes too. Let your child find the reason in the squares and not in a rule.
 
 **What you prepare.** You cut the slits in the plate, and your child writes the digits. About two metres of wool are enough. Keep beans and wool away from small brothers and sisters. If there is only one dice, throw it twice.
 
@@ -103,7 +103,7 @@ Before you begin with the tens, shut your eyes. Where will the wool go? On anoth
 | --- | --- |
 | Two suns in each egg | For the table of 2, take the same row two times. |
 | The empty bowl | Six tens are six full racks and nothing loose. So the number ends in 0. |
-| The hen on one leg | Two fives make a ten. If one five is left over, the number ends in 5. |
+| The footprints at the door | Two fives make a ten, and a five without a partner is the 5 at the end. |
 | The ladder | One row down is ten more, and the end stays the same. |
 | Coins in the dark | Count each kind in its own steps, and add at the end. |
 
@@ -127,7 +127,7 @@ These are the three tables. Nobody has to learn them today. Cover a line with yo
 
 | Twos are a row, and the same row again.
 | Fives go in pairs, and each pair is a ten.
-| Tens are full racks, empty bowl standing by.
+| Tens leave an empty bowl standing nearby.
 | Now you can say them, and you can say why.
 :::
 
@@ -137,7 +137,7 @@ A small tray is still lying on the table. It has 3 rows with 7 nests in each row
 
 ![The same tray, before the turn and after it.](figs/12-en.svg)
 
-If you know how many nests there are in 3 rows of 7, do you also know it for 7 rows of 3?
+If you know how many nests there are in 3 rows of 7, do you also know it for 7 rows of 3? The next chapter begins with such a turn.
 
 ::: {.answers}
 **Answers to "Where will the stripes be?".** In twos there are five stripes, because the numbers end in 2, 4, 6, 8 or 0. In fives there are two, because the numbers end in 5 or 0. In tens there is one, at the right edge. In threes there is none. One row down is always ten more, so a stripe needs an end that comes back in each row. Right below the 3 is the 13, and 13 does not come if you count in threes.
