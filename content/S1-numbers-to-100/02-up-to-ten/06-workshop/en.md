@@ -59,14 +59,6 @@ You need the eleven cards, well mixed. One of you shows, and the other looks.
 
 Nobody wins this game. There is an empty pile, and then there is another one.
 
-### For the grown-up
-
-**For one sitting.** Choose one thing: the cups, or the cards, or two of the puzzles. You cut the cards and draw the squares. Your child does the dots and the numbers.
-
-**If it goes wrong.** Your child may guess the free seats, or say the number of passengers once more. Leave the towel where it is. Let your child hold up one finger for each potato, and ask: "How many fingers are still folded?" They are the empty cups. If a card is hard to see in one breath, cover the lower row when it is full, and say "five" together.
-
-**Three and seven.** Do not say what changes places. Your child may find it with the cups. Then try four and six.
-
 ## Puzzles
 
 **1. Three ferries.** Cover the picture with a book. Uncover one ferry while you breathe in once, and cover it again. How many passengers does it have?
@@ -96,6 +88,14 @@ Nobody wins this game. There is an empty pile, and then there is another one.
 **7. Nine in the fog.** Nine passengers are on this ferry, says Carla, and she has counted twice. A piece of fog has sat down on the bench behind.
 
 ![How many passengers are in the fog? Is there also a free seat in there?](figs/09-en.svg)
+
+## For the grown-up
+
+**For one sitting.** Choose one thing: the cups, or the cards, or two of the puzzles. You cut the cards and draw the squares. Your child does the dots and the numbers.
+
+**If it goes wrong.** Your child may guess the free seats, or say the number of passengers once more. Leave the towel where it is. Let your child hold up one finger for each potato, and ask: "How many fingers are still folded?" They are the empty cups. If a card is hard to see in one breath, cover the lower row when it is full, and say "five" together.
+
+**Three and seven.** Do not say what changes places. Your child may find it with the cups. Then try four and six.
 
 ## The notebook of the chapter
 

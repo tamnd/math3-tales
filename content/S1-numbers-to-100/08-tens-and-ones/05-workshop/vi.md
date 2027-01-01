@@ -62,14 +62,6 @@ Em cất ống hút vào sau hai cửa, đóng lại, rồi đặt lên hai mẩ
 
 Nhiều bó quá thì cửa đóng không kín. Bác Benno bảo cửa kho của bác cũng thế.
 
-### Dành cho người lớn
-
-**Mỗi buổi một trò.** Mỗi tối chỉ cần một thứ: trò hai cửa, chạy đua, gấp kho, hoặc hai câu đố. Nên bắt đầu bằng trò hai cửa trên bàn. Câu đố 1, 3, 4, 5 và 8 chỉ cần nhìn tranh hoặc xếp ống hút. Câu đố 2, 6 và 7 để sau, khi bé đọc được những số như 41 và 14. Người lớn đọc đề cho bé nghe.
-
-**Lỗi hay gặp.** Từ 29 thêm một, bé có thể để nguyên mười que lẻ bên phải, hoặc ghi số 10 lên bảng bên phải. Hãy hỏi: "Đã đủ một bó chưa?" Buộc trước, chuyển bó sang trái, rồi sau cùng mới đổi mẩu giấy.
-
-**Cắt và buộc.** Người lớn cắt giấy, bé viết chữ số. Hãy buộc dây thun giúp bé, và cất dây xa tầm tay em nhỏ. Đừng dùng mì Ý khô, vì que dễ gãy.
-
 ## Câu đố
 
 **1. Bảng ghi gì đây?** Mỗi kho cần hai chữ số.
@@ -101,6 +93,14 @@ Nhiều bó quá thì cửa đóng không kín. Bác Benno bảo cửa kho của
 ![Gió thổi lá rụng, số nào cũng bị che mất một bảng.](figs/10-vi.svg)
 
 **8. Một cây cho ngỗng.** Trong kho có 40 cây sậy, cây nào cũng nằm trong bó. Ngỗng chỉ xin một cây thôi. Bác Benno phải làm gì trước thì mới có cây mà cho? Sau đó hai bảng ghi gì?
+
+## Dành cho người lớn
+
+**Mỗi buổi một trò.** Mỗi tối chỉ cần một thứ: trò hai cửa, chạy đua, gấp kho, hoặc hai câu đố. Nên bắt đầu bằng trò hai cửa trên bàn. Câu đố 1, 3, 4, 5 và 8 chỉ cần nhìn tranh hoặc xếp ống hút. Câu đố 2, 6 và 7 để sau, khi bé đọc được những số như 41 và 14. Người lớn đọc đề cho bé nghe.
+
+**Lỗi hay gặp.** Từ 29 thêm một, bé có thể để nguyên mười que lẻ bên phải, hoặc ghi số 10 lên bảng bên phải. Hãy hỏi: "Đã đủ một bó chưa?" Buộc trước, chuyển bó sang trái, rồi sau cùng mới đổi mẩu giấy.
+
+**Cắt và buộc.** Người lớn cắt giấy, bé viết chữ số. Hãy buộc dây thun giúp bé, và cất dây xa tầm tay em nhỏ. Đừng dùng mì Ý khô, vì que dễ gãy.
 
 ## Sổ tay của cả chương
 
