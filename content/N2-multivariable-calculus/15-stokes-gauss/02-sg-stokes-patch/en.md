@@ -9,11 +9,11 @@ Edmund & Sons had sold it as a fishing net, with a guarantee. In nine years it h
 
 The net is sewn on a flat iron hoop, one metre from the middle to the rim. A cork pulls its middle upwards, so that under water it stands over the hoop like a bell, one metre high. Eight ribs run down from the top, four round threads run across them, and the lowest round thread is the hoop itself. That makes $32$ meshes. At each mesh the warden has done what one does at a small square: she went round its threads once and counted how fast the water runs along the way. In the last tale this was called the round sum. The result stands on a label of oiled paper, and beside it is a round arrow for the way in which the water turns there.
 
-Now the net hung by its top from the kitchen beam to dry, with the hoop at the bottom, and the warden wanted the sum of all labels for her book. Oliver put his head into the bell, where he could turn round and read comfortably. Alice climbed on the table and read from above. A round arrow against the clock counted plus, and one with the clock counted minus. After ten minutes Alice had $+3.10$ and Oliver had $-3.10$.
+Now the net hung by its top from the kitchen beam to dry, with the hoop at the bottom, and the warden wanted the sum of all labels for her book. Oliver put his head into the bell, where he could turn round and read comfortably. Alice put a stool on the table, climbed on it and read from above. A round arrow against the clock counted plus, and one with the clock counted minus. After ten minutes Alice had $+3.10$ and Oliver had $-3.10$.
 
 ![Figure 1. Two people count the same labels. The paper is oiled, so each round arrow can be seen from both sides.](figs/01-en.svg)
 
-They compared. Every single number was the same, and every single sign was different.
+They compared. The numbers agreed, and all the signs were opposite.
 
 | Mesh | Label | Alice, from above | Oliver, from below |
 |---|---|---:|---:|
@@ -21,17 +21,17 @@ They compared. Every single number was the same, and every single sign was diffe
 | lowest ring, first after the west rib | $0.21$, with the clock from above | $-0.21$ | $+0.21$ |
 | all $32$ | | $+3.10$ | $-3.10$ |
 
-Nobody had made a mistake. The warden asked only on which side they had had their heads, and this has to be said before one counts. So one draws an arrow $\mathbf n$ that stands square on the net, on the side that has been chosen. Then the way round the hoop is fixed as well: walk on the hoop with your head on the side of $\mathbf n$, and keep the net on your left hand. The right hand shows the same thing. If the thumb points along $\mathbf n$, the curved fingers go round the right way. From here on we look from above, as Alice did.
+The warden asked only on which side of the net they had had their heads. This has to be said before one counts. So one draws an arrow $\mathbf n$ that stands square on the net, on the side that has been chosen. Then the way round the hoop is fixed as well: walk on the hoop with your head on the side of $\mathbf n$, and keep the net on your left hand. The right hand shows the same thing. If the thumb points along $\mathbf n$, the curved fingers go round the right way. From here on we look from above, as Alice did.
 
 ![Figure 2. The net in space, and the same net on a flat map, seen from above. With n upwards the walk on the hoop goes against the clock.](figs/02-en.svg)
 
 ## Two walks on one thread
 
-Oliver did not mind the sign so much. He minded the ten minutes. But he was sure of one thing: each label belongs to its own mesh, and if one leaves a single mesh out, something is missing.
+Oliver minded the ten minutes more than the sign. But he saw no shorter way: each label belongs to its own mesh, and if one leaves a single mesh out, something is missing.
 
 ![Figure 3. The 32 labels, rounded to hundredths. Each row is a ring of the net, and each column lies between two ribs.](figs/03-en.svg)
 
-Look at two neighbours in the lowest ring, the first two after the east rib. They have one piece of a rib in common. When the warden went round the first mesh, she walked up along this thread, and the water gave $+0.12$. When she went round the second mesh, she walked down along the same thread, in the same water, and it gave $-0.12$. In the two labels together this thread is not there any more.
+Look at two neighbours in the lowest ring, the first two after the east rib. They have one piece of a rib in common. When the warden went round the first mesh, she walked up along this thread, and the water gave $+0.12$, as her book says. When she went round the second mesh, she walked down along the same thread, in the same water, and it gave $-0.12$. In the two labels together this thread is not there any more.
 
 ![Figure 4. The first two meshes of the lowest ring. On the common thread the two walks go in opposite directions, and its two parts fall out.](figs/04-en.svg)
 
@@ -41,9 +41,9 @@ And so it is with every thread inside the net. A thread between two meshes belon
 **The Thread Between**
 
 | I walked along the thread at noon
-|     And wrote the water down.
+|     And twelve was what I read.
 | My neighbour walked it back again
-|     And crossed it with a frown.
+|     And took off twelve instead.
 |
 | So every thread was walked by two,
 |     And nothing had to stay.
@@ -67,21 +67,27 @@ On the round thread at $s$ one walks in the direction $(-\sin\theta,\cos\theta,0
 
 ![Figure 5. Each ring is its outer walk and its inner walk back. Put together, the inner walks are gone.](figs/05-en.svg)
 
-The hoop says $\pi$, about $3.14$, and the labels said $3.10$. The labels were rounded, each by up to half a hundredth, and $32$ such faults can make $0.16$ together. So the one walk round the hoop is shorter than the counting, and here it is also more exact.
+The hoop says $\pi$, about $3.14$, and the labels said $3.10$. The labels were rounded, each by up to half a hundredth, and $32$ such faults can make $0.16$ together. So the one walk is shorter than the counting, and here it is also more exact.
 
 ## The bell laid flat
 
 Is the net rule only true for this net and this water? The meshes say no. In a finer and finer net, each label comes near to the curl along $\mathbf n$ times the area of the mesh, as the last tale showed. So the sum of the labels comes near to an integral over the net, the flow of the curl through it, and the sum along the hoop has stayed the same all the time.
 
-"Comes near" can be made exact. Cut the bell open along the east rib and lay it flat, as a rectangle with $s$ to the right and $\theta$ upwards. Write $\mathbf r_s$ and $\mathbf r_\theta$ for the partial derivatives of $\mathbf r$: these are the arrows along a rib and along a round thread. Now put the water of each place on the flat rectangle as well, as the flat field $(p,q)$ with $p=\mathbf F\cdot\mathbf r_s$ and $q=\mathbf F\cdot\mathbf r_\theta$. By the chain rule a walk on the rectangle gives just the sum of the walk on the net.
+"Comes near" can be made exact. Cut the bell open along the east rib and lay it flat, as a rectangle with $s$ to the right and $\theta$ upwards. Write $\mathbf r_s$ and $\mathbf r_\theta$ for the partial derivatives of $\mathbf r$: these are the arrows along a rib and along a round thread. Now put the water of each place on the flat rectangle as well, as the flat field $(p,q)$ with $p=\mathbf F\cdot\mathbf r_s$ and $q=\mathbf F\cdot\mathbf r_\theta$. A small step $ds$ to the right on the rectangle is the step $\mathbf r_s\,ds$ on the net, and both give $\mathbf F\cdot\mathbf r_s\,ds=p\,ds$. So a walk on the rectangle gives the same sum as the walk on the net.
 
 ![Figure 6. The bell as a rectangle. The left side is only the top point. The lower and the upper side are the same rib, walked in two directions. The hoop remains.](figs/06-en.svg)
 
-For a flat rectangle Chapter 13 has the law already, Green's theorem: the walk round it is the integral of $\partial q/\partial s-\partial p/\partial\theta$ over the inside. What is this number here? The product rule gives two kinds of parts. In one kind the arrow changes, and in $\partial q/\partial s$ that is $\mathbf F\cdot\mathbf r_{\theta s}$, in $\partial p/\partial\theta$ it is $\mathbf F\cdot\mathbf r_{s\theta}$. By Chapter 6 the order of two partial derivatives does not matter if they are continuous. So these two parts fall out, and with them everything that knows how the net is bent. In the other kind the water changes. There, for example, all parts with $\partial Q/\partial x$ and $\partial P/\partial y$ make
+For a flat rectangle Chapter 13 has the law already, Green's theorem: the walk round it is the integral of $\partial q/\partial s-\partial p/\partial\theta$ over the inside. What is this number here?
 
-$$\Bigl(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\Bigr)\bigl(x_s\,y_\theta-y_s\,x_\theta\bigr).$$
+A small letter below now means a partial derivative. So $x_s$ is the derivative of $x$ by $s$, and $\mathbf r_{\theta s}$ is the derivative of $\mathbf r$ first by $\theta$ and then by $s$. Let $\mathbf F=(P,Q,R)$. Then $q=P\,x_\theta+Q\,y_\theta+R\,z_\theta$ and $p=P\,x_s+Q\,y_s+R\,z_s$. In each product either the arrow changes or the water:
 
-The first bracket is the third number of the curl. The second is the third number of the cross product $\mathbf r_s\times\mathbf r_\theta$, the arrow that stands square on the net and is as long as the area of its little mesh (Chapter 14). The other two pairs go the same way, and parts like the one with $\partial P/\partial x$ fall out by themselves. So
+$$\begin{aligned}\frac{\partial q}{\partial s}&=\mathbf F\cdot\mathbf r_{\theta s}+P_s\,x_\theta+Q_s\,y_\theta+R_s\,z_\theta,\\ \frac{\partial p}{\partial\theta}&=\mathbf F\cdot\mathbf r_{s\theta}+P_\theta\,x_s+Q_\theta\,y_s+R_\theta\,z_s.\end{aligned}$$
+
+Subtract the second line from the first. By Chapter 6 the order of two partial derivatives does not matter if they are continuous. So the first parts are equal and fall out, and no second derivative of the net is left. In the other parts the chain rule gives $P_s=P_x\,x_s+P_y\,y_s+P_z\,z_s$, and the same for the others. The part $P_x\,x_s\,x_\theta$ stands in both lines and falls out too. Now collect what has $Q_x$ or $P_y$ in it. The first line has $Q_x\,x_s\,y_\theta$ and $P_y\,y_s\,x_\theta$, the second has $Q_x\,x_\theta\,y_s$ and $P_y\,y_\theta\,x_s$. The difference is
+
+$$(Q_x-P_y)\,(x_s\,y_\theta-y_s\,x_\theta).$$
+
+The first bracket is the third number of the curl. The second is the third number of the cross product $\mathbf r_s\times\mathbf r_\theta$, the arrow that stands square on the net and is as long as the area of its little mesh (Chapter 14). The other parts give the first and the second number in the same way. So
 
 $$\frac{\partial q}{\partial s}-\frac{\partial p}{\partial\theta}=\operatorname{curl}\mathbf F\cdot(\mathbf r_s\times\mathbf r_\theta).$$
 
@@ -97,7 +103,7 @@ There is one place where the warden does not use the net. In the second pond, th
 
 The missing number belongs to the mesh in the middle. There, over the hole, the field has no value, and so no curl and no honest label. A bell would not help: the field is the same at each height, so there is a whole upright line without values, and every net on this hoop is crossed by it. The theorem asks for a good field on the entire net, and not only on its hoop.
 
-There is one thing more that the hoop does not do. It gives the sum, and it does not say where the sum comes from. The $3.14$ does not tell anybody that four meshes near the south-west have negative labels. For that one still has to go and look.
+And the hoop tells only the sum. That four meshes near the south-west have negative labels, one cannot learn from the $3.14$.
 
 ## The road so far
 
@@ -107,12 +113,12 @@ Towards evening the knot at the beam gave way. The hoop now lay across the wash 
 
 ## The mathematical secret
 
-> Let $\mathbf r(s,\theta)$ map a rectangle into space, with continuous second partial derivatives, and let $S$ be its image. Let $\mathbf F$ be a vector field with continuous first partial derivatives on an open region that contains all of $S$.
+> Let $\mathbf r(s,\theta)$ map a rectangle into space, with continuous second partial derivatives, and let $S$ be its image. No place of $S$ may be covered twice, except by points on the sides of the rectangle. Let $\mathbf F$ be a vector field with continuous first partial derivatives on an open region that contains all of $S$.
 >
 > **Stokes's theorem for one piece of net:** if the edge $\partial S$ is walked with the head on the side of $\mathbf n$ and $S$ on the left, then
 > $$\oint_{\partial S}\mathbf F\cdot d\mathbf r=\iint_S\operatorname{curl}\mathbf F\cdot\mathbf n\,dS.$$
 >
-> The arrow $\mathbf n$ has the direction of $\mathbf r_s\times\mathbf r_\theta$, and $\mathbf n\,dS$ stands for $(\mathbf r_s\times\mathbf r_\theta)\,ds\,d\theta$.
+> The arrow $\mathbf n$ has the direction of $\mathbf r_s\times\mathbf r_\theta$, which may be $0$ only on the sides of the rectangle, and $\mathbf n\,dS$ stands for $(\mathbf r_s\times\mathbf r_\theta)\,ds\,d\theta$.
 >
 > A side of the rectangle that becomes one point gives $0$. Two sides that become the same thread, walked in opposite directions, fall out.
 
@@ -125,7 +131,7 @@ On the left the sign $\oint$ is the sum along a closed walk, and $\mathbf F\cdot
 | First the side, then the sign | Oliver's head in the bell | Not to quarrel about plus and minus |
 | Inner threads fall out | A thread walked by two neighbours | Replace $32$ labels by one walk |
 | Stokes's theorem | The bell over its hoop | Change a sum over a net into a sum along its edge, and back |
-| The bell laid flat | A rectangle with four sides | See why the bends of the net do no harm |
+| The bell laid flat | A rectangle with four sides | See why the shape of the net does no harm |
 | A hole spoils it | The mesh without a label | Look for bad places on the net first |
 
 ## Think about it

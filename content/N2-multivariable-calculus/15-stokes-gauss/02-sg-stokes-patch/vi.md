@@ -5,15 +5,15 @@ quote: "Tớ đếm đủ ba mươi hai mắt lưới rồi mới có người n
 by: "Oliver, đầu còn trong lưới"
 ---
 
-Hãng Edmund & Sons bán nó làm lưới đánh cá, có giấy bảo hành hẳn hoi. Chín năm nay nó chưa bắt được con cá nào, vì cá hồi trong suối đều bơi vòng qua. Người coi suối vẫn giữ nó lại. Bà dùng nó để bắt những con số.
+Hãng Edmund & Sons bán tấm lưới này làm lưới đánh cá, có giấy bảo hành hẳn hoi. Chín năm nay chưa có con cá nào mắc vào, vì cá hồi trong suối đều bơi vòng qua. Người coi suối vẫn giữ lại, để bắt những con số.
 
-Tấm lưới được khâu vào một cái vành sắt phẳng, từ tâm ra mép đúng một mét. Một cục bấc kéo phần giữa lên, nên ở dưới nước lưới đứng trên vành như một quả chuông, cao một mét. Tám sợi gân chạy từ đỉnh xuống, bốn sợi tròn chạy ngang qua chúng, và sợi tròn thấp nhất chính là cái vành. Như vậy có $32$ mắt lưới. Ở mỗi mắt, người coi suối đã làm như với một ô vuông nhỏ: đi một vòng theo các sợi chỉ quanh mắt ấy, đếm xem nước chảy dọc lối đi nhanh bao nhiêu. Truyện trước gọi con số này là tổng quanh mép. Bà ghi nó lên một mảnh giấy tẩm dầu buộc vào mắt lưới, bên cạnh vẽ một mũi tên vòng cho biết nước ở đó xoáy theo chiều nào.
+Tấm lưới được khâu vào một cái vành sắt phẳng, từ tâm ra mép đúng một mét. Một cục bấc kéo phần giữa lên, nên ở dưới nước lưới đứng trên vành như một quả chuông, cao một mét. Tám sợi gân chạy từ đỉnh xuống, bốn sợi tròn chạy ngang qua chúng, và sợi tròn thấp nhất chính là cái vành. Như vậy có $32$ mắt lưới. Ở mỗi mắt, người coi suối đã làm như với một ô vuông nhỏ: đi một vòng theo các sợi chỉ quanh mắt ấy, đếm xem nước chảy dọc lối đi nhanh bao nhiêu. Truyện trước gọi con số này là tổng quanh mép. Bà ghi con số lên một mảnh giấy dầu buộc vào mắt lưới, bên cạnh vẽ một mũi tên vòng cho biết nước ở đó xoáy theo chiều nào.
 
-Bây giờ lưới được móc đỉnh lên xà nhà bếp cho khô, vành ở phía dưới, và người coi suối cần tổng của tất cả các nhãn để ghi sổ. Oliver chui đầu vào trong quả chuông, ở đó cậu xoay người một vòng là đọc được hết. Cô bé Alice trèo lên bàn và đọc từ trên xuống. Mũi tên nào ngược chiều kim đồng hồ thì tính dấu cộng, thuận chiều thì tính dấu trừ. Mười phút sau, Alice được $+3{,}10$, còn Oliver được $-3{,}10$.
+Bây giờ lưới được móc đỉnh lên xà nhà bếp cho khô, vành ở phía dưới, và người coi suối cần tổng của tất cả các nhãn để ghi sổ. Oliver chui đầu vào trong quả chuông, ở đó cậu xoay người một vòng là đọc được hết. Cô bé Alice đặt một chiếc ghế đẩu lên bàn, trèo lên và đọc từ trên xuống. Mũi tên nào ngược chiều kim đồng hồ thì tính dấu cộng, thuận chiều thì tính dấu trừ. Mười phút sau, Alice được $+3{,}10$, còn Oliver được $-3{,}10$.
 
-![Hình 1. Hai người đếm cùng những cái nhãn ấy. Giấy tẩm dầu nên đứng ở phía nào cũng nhìn thấy mũi tên vòng.](figs/01-vi.svg)
+![Hình 1. Hai người đếm cùng những cái nhãn ấy. Giấy dầu trong nên đứng ở phía nào cũng nhìn thấy mũi tên vòng.](figs/01-vi.svg)
 
-Họ đem ra so. Con số nào cũng giống nhau, mà dấu nào cũng khác nhau.
+Họ đem ra so. Các con số khớp nhau, còn dấu thì ngược nhau hết.
 
 | Mắt lưới | Nhãn | Alice, nhìn từ trên | Oliver, nhìn từ dưới |
 |---|---|---:|---:|
@@ -21,17 +21,17 @@ Họ đem ra so. Con số nào cũng giống nhau, mà dấu nào cũng khác nh
 | vòng dưới cùng, mắt đầu tiên sau gân phía tây | $0{,}21$, nhìn từ trên là thuận chiều kim đồng hồ | $-0{,}21$ | $+0{,}21$ |
 | cả $32$ mắt | | $+3{,}10$ | $-3{,}10$ |
 
-Không ai đếm sai cả. Người coi suối chỉ hỏi lúc đếm đầu họ ở phía nào của lưới, vì điều đó phải nói trước khi đếm. Ta chọn một phía, rồi ở phía đó vẽ một mũi tên $\mathbf n$ vuông góc với mặt lưới. Khi ấy chiều đi trên vành cũng được định theo: hãy đi dọc vành, đầu ở về phía của $\mathbf n$, sao cho lưới luôn nằm bên tay trái. Bàn tay phải cũng nói như thế. Ngón cái chỉ theo $\mathbf n$ thì các ngón cong lại theo đúng chiều phải đi. Từ đây trở đi ta nhìn từ trên xuống, giống Alice.
+Người coi suối chỉ hỏi lúc đếm đầu họ ở phía nào của lưới. Điều đó phải nói trước khi đếm. Ta chọn một phía, rồi ở phía đó vẽ một mũi tên $\mathbf n$ vuông góc với mặt lưới. Khi ấy chiều đi trên vành cũng được định theo: hãy đi dọc vành, đầu ở về phía của $\mathbf n$, sao cho lưới luôn nằm bên tay trái. Quy tắc bàn tay phải cho cùng kết quả. Ngón cái chỉ theo $\mathbf n$ thì các ngón cong lại theo đúng chiều phải đi. Từ đây trở đi ta nhìn từ trên xuống, giống Alice.
 
 ![Hình 2. Tấm lưới trong không gian, và cũng tấm lưới ấy trên bản đồ phẳng, nhìn từ trên xuống. Khi n hướng lên trên, ta đi quanh vành ngược chiều kim đồng hồ.](figs/02-vi.svg)
 
 ## Hai người đi chung một sợi chỉ
 
-Chuyện cái dấu, Oliver không để bụng lắm. Cậu tiếc mười phút. Nhưng có một điều cậu tin chắc: nhãn nào là của riêng mắt lưới ấy, bỏ sót một mắt thôi là tổng thiếu ngay.
+Oliver tiếc mười phút ấy hơn là để bụng chuyện cái dấu. Nhưng cậu không thấy cách nào nhanh hơn: nhãn nào là của riêng mắt lưới ấy, bỏ sót một mắt thôi là tổng thiếu ngay.
 
 ![Hình 3. Ba mươi hai cái nhãn, làm tròn tới phần trăm. Mỗi hàng là một vòng của lưới, mỗi cột nằm giữa hai sợi gân.](figs/03-vi.svg)
 
-Ta xem hai mắt cạnh nhau ở vòng dưới cùng, hai mắt đầu tiên sau gân phía đông. Chúng có chung một đoạn gân. Khi đi quanh mắt thứ nhất, người coi suối đi lên dọc theo đoạn này, và nước cho $+0{,}12$. Khi đi quanh mắt thứ hai, bà đi xuống cũng dọc theo đoạn này, trong cùng dòng nước ấy, và được $-0{,}12$. Cộng hai nhãn lại thì đoạn gân không còn để lại dấu vết gì.
+Ta xem hai mắt cạnh nhau ở vòng dưới cùng, hai mắt đầu tiên sau gân phía đông. Chúng có chung một đoạn gân. Khi đi quanh mắt thứ nhất, người coi suối đi lên dọc theo đoạn này, và nước cho $+0{,}12$, đúng như sổ của bà ghi. Khi đi quanh mắt thứ hai, bà đi xuống cũng dọc theo đoạn này, trong cùng dòng nước ấy, và được $-0{,}12$. Cộng hai nhãn lại thì đoạn gân không còn để lại dấu vết gì.
 
 ![Hình 4. Hai mắt đầu tiên của vòng dưới cùng. Trên đoạn chung, hai lượt đi ngược chiều nhau, và hai phần của nó triệt tiêu.](figs/04-vi.svg)
 
@@ -41,9 +41,9 @@ Sợi chỉ nào bên trong lưới cũng thế. Một đoạn nằm giữa hai 
 **Sợi chỉ ở giữa**
 
 | Tôi đi dọc sợi chỉ này,
-| Nước xuôi được mấy, ghi ngay vào tờ.
-| Bạn đi ngược lại, không ngờ
-| Những gì tôi chép, bạn giờ xóa đi.
+| Nước xuôi được mấy, ghi ngay thành lời.
+| Bạn đi ngược lại một hơi,
+| Bao nhiêu tôi chép, trừ rồi còn chi!
 | Bên trong chẳng sót chút gì,
 | Vành ngoài một lượt, ai đi ngược chiều?
 :::
@@ -64,37 +64,43 @@ Trên sợi tròn ứng với $s$, ta đi theo hướng $(-\sin\theta;\cos\theta
 
 ![Hình 5. Mỗi vòng là lượt đi ở sợi ngoài cộng với lượt về ở sợi trong. Ghép lại thì các lượt ở bên trong không còn.](figs/05-vi.svg)
 
-Vành cho $\pi$, khoảng $3{,}14$, còn các nhãn cho $3{,}10$. Mỗi nhãn đã làm tròn, lệch tới nửa phần trăm đơn vị, nên $32$ cái lệch như thế có thể gom thành $0{,}16$. Vậy là đi một vòng quanh vành vừa nhanh hơn đếm nhãn, vừa chính xác hơn trong trường hợp này.
+Vành cho $\pi$, khoảng $3{,}14$, còn các nhãn cho $3{,}10$. Mỗi nhãn đã làm tròn, lệch nhiều nhất $0{,}005$, nên $32$ cái lệch như thế có thể gom thành $0{,}16$. Vậy là đi một vòng quanh vành vừa nhanh hơn đếm nhãn, vừa chính xác hơn trong trường hợp này.
 
 ## Trải quả chuông ra cho phẳng
 
-Liệu quy tắc ấy có phải chỉ đúng với tấm lưới này và dòng nước này không? Nhìn các mắt lưới thì thấy là không. Khi lưới càng ngày càng mau, mỗi nhãn tiến gần tới rot theo hướng $\mathbf n$ nhân với diện tích của mắt, như truyện trước đã cho thấy. Vậy tổng các nhãn tiến gần tới một tích phân trên mặt lưới, tức là thông lượng của rot qua lưới, trong khi tổng dọc theo vành từ đầu tới cuối vẫn không đổi.
+Liệu quy tắc ấy có phải chỉ đúng với tấm lưới này và dòng nước này không? Nhìn các mắt lưới thì thấy là không. Khi mắt lưới càng ngày càng nhỏ, mỗi nhãn tiến gần tới rot theo hướng $\mathbf n$ nhân với diện tích của mắt, như truyện trước đã cho thấy. Vậy tổng các nhãn tiến gần tới một tích phân trên mặt lưới, tức là thông lượng của rot qua lưới, trong khi tổng dọc theo vành từ đầu tới cuối vẫn không đổi.
 
-Có thể nói cho chính xác chỗ "tiến gần" này. Ta rạch quả chuông dọc theo gân phía đông rồi trải phẳng, thành một hình chữ nhật có $s$ đi sang phải và $\theta$ đi lên. Viết $\mathbf r_s$ và $\mathbf r_\theta$ cho hai đạo hàm riêng của $\mathbf r$: đó là mũi tên dọc theo một sợi gân và mũi tên dọc theo một sợi tròn. Ta đem nước ở mỗi chỗ trải lên hình chữ nhật theo, thành trường phẳng $(p;q)$ với $p=\mathbf F\cdot\mathbf r_s$ và $q=\mathbf F\cdot\mathbf r_\theta$. Theo quy tắc hàm hợp, một lượt đi trên hình chữ nhật cho đúng tổng của lượt đi tương ứng trên lưới.
+Có thể nói cho chính xác chỗ "tiến gần" này. Ta rạch quả chuông dọc theo gân phía đông rồi trải phẳng, thành một hình chữ nhật có $s$ đi sang phải và $\theta$ đi lên. Viết $\mathbf r_s$ và $\mathbf r_\theta$ cho hai đạo hàm riêng của $\mathbf r$: đó là mũi tên dọc theo một sợi gân và mũi tên dọc theo một sợi tròn. Ta trải luôn cả dòng nước ở mỗi chỗ lên hình chữ nhật, thành trường phẳng $(p;q)$ với $p=\mathbf F\cdot\mathbf r_s$ và $q=\mathbf F\cdot\mathbf r_\theta$. Một bước nhỏ $ds$ sang phải trên hình chữ nhật là bước $\mathbf r_s\,ds$ trên lưới, và cả hai đều cho $\mathbf F\cdot\mathbf r_s\,ds=p\,ds$. Vậy một lượt đi trên hình chữ nhật cho đúng tổng của lượt đi tương ứng trên lưới.
 
 ![Hình 6. Quả chuông thành hình chữ nhật. Cạnh trái chỉ là điểm đỉnh. Cạnh dưới và cạnh trên là cùng một sợi gân, đi theo hai chiều. Còn lại cái vành.](figs/06-vi.svg)
 
-Với hình chữ nhật phẳng, Chương 13 đã có sẵn định lý Green: tổng quanh mép bằng tích phân của $\partial q/\partial s-\partial p/\partial\theta$ trên phần trong. Ở đây con số ấy là gì? Quy tắc đạo hàm của tích cho hai loại số hạng. Ở loại thứ nhất, mũi tên thay đổi: trong $\partial q/\partial s$ đó là $\mathbf F\cdot\mathbf r_{\theta s}$, trong $\partial p/\partial\theta$ đó là $\mathbf F\cdot\mathbf r_{s\theta}$. Theo Chương 6, nếu hai đạo hàm riêng hỗn hợp liên tục thì thứ tự lấy đạo hàm không ảnh hưởng gì. Vậy hai phần này triệt tiêu, và mọi thứ nói về độ cong của lưới cũng đi theo chúng. Ở loại thứ hai, nước thay đổi. Chẳng hạn, mọi số hạng có $\partial Q/\partial x$ và $\partial P/\partial y$ gộp lại thành
+Với hình chữ nhật phẳng, Chương 13 đã có sẵn định lý Green: tổng quanh mép bằng tích phân của $\partial q/\partial s-\partial p/\partial\theta$ trên phần trong. Ở đây con số ấy là gì?
 
-$$\Bigl(\frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}\Bigr)\bigl(x_s\,y_\theta-y_s\,x_\theta\bigr).$$
+Từ giờ, chữ nhỏ viết ở dưới chỉ một đạo hàm riêng. Chẳng hạn $x_s$ là đạo hàm riêng của $x$ theo $s$, còn $\mathbf r_{\theta s}$ là đạo hàm của $\mathbf r$ theo $\theta$ trước, rồi theo $s$. Gọi $\mathbf F=(P;Q;R)$. Khi đó $q=P\,x_\theta+Q\,y_\theta+R\,z_\theta$ và $p=P\,x_s+Q\,y_s+R\,z_s$. Trong mỗi tích, hoặc mũi tên thay đổi, hoặc nước thay đổi:
 
-Dấu ngoặc đầu là con số thứ ba của rot. Dấu ngoặc sau là con số thứ ba của tích có hướng $\mathbf r_s\times\mathbf r_\theta$, mũi tên vuông góc với lưới và dài bằng diện tích của mắt lưới nhỏ (Chương 14). Hai cặp còn lại cũng vậy, còn những số hạng như số hạng có $\partial P/\partial x$ thì tự triệt tiêu. Do đó
+$$\begin{aligned}\frac{\partial q}{\partial s}&=\mathbf F\cdot\mathbf r_{\theta s}+P_s\,x_\theta+Q_s\,y_\theta+R_s\,z_\theta,\\ \frac{\partial p}{\partial\theta}&=\mathbf F\cdot\mathbf r_{s\theta}+P_\theta\,x_s+Q_\theta\,y_s+R_\theta\,z_s.\end{aligned}$$
+
+Lấy dòng trên trừ dòng dưới. Theo Chương 6, nếu hai đạo hàm riêng hỗn hợp liên tục thì thứ tự lấy đạo hàm không ảnh hưởng gì. Vậy hai số hạng đầu bằng nhau và triệt tiêu, không còn đạo hàm cấp hai nào của lưới. Ở các số hạng khác, quy tắc hàm hợp cho $P_s=P_x\,x_s+P_y\,y_s+P_z\,z_s$, các đạo hàm còn lại cũng vậy. Số hạng $P_x\,x_s\,x_\theta$ có mặt ở cả hai dòng nên cũng triệt tiêu. Bây giờ gom những gì chứa $Q_x$ hoặc $P_y$. Dòng trên có $Q_x\,x_s\,y_\theta$ và $P_y\,y_s\,x_\theta$, dòng dưới có $Q_x\,x_\theta\,y_s$ và $P_y\,y_\theta\,x_s$. Hiệu của chúng là
+
+$$(Q_x-P_y)\,(x_s\,y_\theta-y_s\,x_\theta).$$
+
+Dấu ngoặc đầu là con số thứ ba của rot. Dấu ngoặc sau là con số thứ ba của tích có hướng $\mathbf r_s\times\mathbf r_\theta$, mũi tên vuông góc với lưới và dài bằng diện tích của mắt lưới nhỏ (Chương 14). Các số hạng còn lại cho con số thứ nhất và thứ hai theo đúng cách ấy. Do đó
 
 $$\frac{\partial q}{\partial s}-\frac{\partial p}{\partial\theta}=\operatorname{rot}\mathbf F\cdot(\mathbf r_s\times\mathbf r_\theta).$$
 
 Với tấm lưới của ta, rot chỗ nào cũng là $(1;1;1)$, và $\mathbf r_s\times\mathbf r_\theta=(2s^2\cos\theta;\,2s^2\sin\theta;\,s)$. Tích của chúng là $2s^2(\cos\theta+\sin\theta)+s$. Lấy cả vòng, $\cos\theta$ và $\sin\theta$ cho $0$, còn $s$ từ $0$ tới $1$ cho $\frac12$. Ta lại được $2\pi\cdot\frac12=\pi$, mà lần này không hề dùng tới vành.
 
-Đó là **định lý Stokes**. Trong đó cái vành có ký hiệu riêng. Nếu $S$ là tấm lưới thì mép của nó, trong sách gọi là biên, được viết là $\partial S$. Vậy chữ $\partial$ tròn có hai việc trong chương này: đứng trước một mặt hay một khối thì nó chỉ phần mép, đứng trong phân số thì nó chỉ đạo hàm riêng.
+Đó là **định lý Stokes**. Trong đó cái vành có ký hiệu riêng. Nếu $S$ là tấm lưới thì mép của nó, trong sách gọi là biên, được viết là $\partial S$. Vậy trong chương này chữ $\partial$ tròn đóng hai vai: đứng trước một mặt hay một khối thì nó chỉ phần mép, đứng trong phân số thì nó chỉ đạo hàm riêng.
 
 ## Chỗ lưới không có nhãn
 
 Có một nơi người coi suối không dùng lưới. Ở bể thứ hai, bể có cái lỗ dưới đáy, có lần bà đặt một cái vành phẳng quanh lỗ, cách lỗ một mét, rồi căng một tấm lưới phẳng lên. Nước ở đó không làm guồng nhỏ xoay ở bất cứ chỗ nào. Vì thế mắt lưới nào cũng được ghi số $0$. Nhưng đi một vòng quanh vành thì được $2\pi$, khoảng $6{,}28$.
 
-![Hình 7. Bể có lỗ. Quanh mỗi mắt lưới không chứa lỗ, tổng bằng 0. Ở mắt chính giữa thì không có mũi tên nào cho biết nước.](figs/07-vi.svg)
+![Hình 7. Bể có lỗ. Quanh mỗi mắt lưới không chứa lỗ, tổng bằng 0. Ở mắt chính giữa thì không vẽ được mũi tên nào cho dòng nước.](figs/07-vi.svg)
 
 Phần thiếu nằm ở mắt chính giữa. Ngay trên lỗ, trường không có giá trị, nên cũng không có rot, và không thể ghi một cái nhãn đúng. Thay lưới phẳng bằng quả chuông cũng chẳng giúp được gì: ở độ cao nào trường cũng như nhau, nên có cả một đường thẳng đứng không có giá trị, và lưới nào mắc trên vành này cũng bị nó xuyên qua. Định lý đòi hỏi trường phải tốt trên toàn bộ tấm lưới, chứ không chỉ trên vành.
 
-Còn một điều nữa cái vành không làm được. Nó cho biết tổng, nhưng không cho biết tổng ấy từ đâu mà ra. Con số $3{,}14$ không hề báo rằng có bốn mắt lưới ở góc tây nam mang dấu trừ. Muốn biết thì vẫn phải tới nơi mà xem.
+Cái vành cũng chỉ cho biết tổng. Có bốn mắt lưới ở phía tây nam mang dấu trừ, nhìn con số $3{,}14$ thì không ai biết được.
 
 ## Con đường đã đi
 
@@ -104,12 +110,12 @@ Gần tối, cái nút buộc trên xà nhà tuột ra. Vành bây giờ nằm g
 
 ## Bí mật toán học
 
-> Cho $\mathbf r(s;\theta)$ đưa một hình chữ nhật vào không gian, với các đạo hàm riêng cấp hai liên tục, và $S$ là ảnh của nó. Cho $\mathbf F$ là một trường vector có các đạo hàm riêng cấp một liên tục trên một miền mở chứa toàn bộ $S$.
+> Cho $\mathbf r(s;\theta)$ đưa một hình chữ nhật vào không gian, với các đạo hàm riêng cấp hai liên tục, và $S$ là ảnh của nó. Không chỗ nào của $S$ được phủ hai lần, trừ bởi các điểm trên cạnh của hình chữ nhật. Cho $\mathbf F$ là một trường vector có các đạo hàm riêng cấp một liên tục trên một miền mở chứa toàn bộ $S$.
 >
 > **Định lý Stokes cho một mảnh lưới:** nếu đi dọc biên $\partial S$ với đầu ở về phía $\mathbf n$ và $S$ ở bên trái, thì
 > $$\oint_{\partial S}\mathbf F\cdot d\mathbf r=\iint_S\operatorname{rot}\mathbf F\cdot\mathbf n\,dS.$$
 >
-> Mũi tên $\mathbf n$ cùng hướng với $\mathbf r_s\times\mathbf r_\theta$, và $\mathbf n\,dS$ là cách viết gọn của $(\mathbf r_s\times\mathbf r_\theta)\,ds\,d\theta$.
+> Mũi tên $\mathbf n$ cùng hướng với $\mathbf r_s\times\mathbf r_\theta$, vector này chỉ được bằng $0$ trên các cạnh của hình chữ nhật, và $\mathbf n\,dS$ là cách viết gọn của $(\mathbf r_s\times\mathbf r_\theta)\,ds\,d\theta$.
 >
 > Cạnh nào của hình chữ nhật trở thành một điểm thì cho $0$. Hai cạnh trở thành cùng một sợi chỉ, đi theo hai chiều ngược nhau, thì triệt tiêu.
 
