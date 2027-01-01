@@ -35,6 +35,7 @@ GUESTS = {t: sum(without_tallest(c) == t for c in CARDS if len(c) == 2) for t in
 if __name__ == '__main__':
     assert len(CARDS) == 11 and [sum(len(t) == k for t in CARDS) for k in range(3)] == [1, 4, 6] and coins(CARDS) == 1 - 4 + 6 == 3
     assert sorted(map(sorted, ALONE)) == [['M', 'O'], ['M', 'P'], ['O', 'P']]
+    assert sum(len(t) % 2 == 0 for t in CARDS) == 7 and 20 + coins(CARDS) == 23
     assert [GUESTS[frozenset(w)] for w in 'AOMP'] == [3, 2, 1, 0]
     people = 'ABCDEFGHIJKL'
     for n in range(1, 9):

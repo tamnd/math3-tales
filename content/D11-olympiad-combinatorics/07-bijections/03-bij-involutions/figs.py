@@ -17,7 +17,7 @@ TEXT = {
     'vi': dict(
         names=dict(A='A', O='O', P='G', M='C'), empty='trống', pays='nộp một xu', gets='nhận một xu', two='hai người: mỗi thẻ nộp xu', one='một người: mỗi thẻ nhận xu', without='không có Alice', with_='có Alice', no='ba người: không có thẻ này', alone='một mình', refuse='không ai đến',
         signs='có dấu', plain='không có dấu', total=['4 · 0 + 3 = 3', '4 · 2 + 3 = 11'],
-        flow=['Một tấm thẻ', 'chẵn nộp, lẻ nhận', 'Hỏi: có Alice không?', 'có thì bớt, không thì thêm', 'Thẻ mới có trong danh sách?', 'có', 'không', 'Thành cặp', '+1 và −1 cho 0', 'Một mình', 'đồng xu được tính', '1 − 4 + 6 = 3'],
+        flow=['Một tấm thẻ', 'chẵn nộp, lẻ nhận', 'Hỏi: có Alice không?', 'có thì bớt, không thì thêm', 'Thẻ mới có trong danh sách không?', 'có', 'không', 'Thành cặp', '+1 và −1 cho 0', 'Một mình', 'đồng xu được tính', '1 − 4 + 6 = 3'],
         titles=['Mười một tấm thẻ: một thẻ trống, bốn thẻ một chữ cái, sáu thẻ hai chữ cái. Thẻ có số chữ cái chẵn mang khung đậm',
                 'Sáu thẻ hai chữ cái ở bên trái, bốn thẻ một chữ cái ở bên phải. Ba mũi tên đến thẻ A, không mũi tên nào đến thẻ G',
                 'Bốn cặp thẻ có đường nối, và ba thẻ O G, O C, G C không có bạn',

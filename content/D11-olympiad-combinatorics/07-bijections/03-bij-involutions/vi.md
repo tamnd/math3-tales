@@ -7,34 +7,34 @@ by: "Bảng thông báo bên sàn nhảy"
 
 Ban nhạc trong Phòng gương có ba người. Nhìn vào gương thì tưởng cả một dàn nhạc, còn nghe thì vẫn là ba người. Dù vậy ai cũng muốn nhảy, và tối ấy cô lau gương cất cây lau nhà đi để lo chuyện tiền nong. Cô nghĩ ra một luật rất công bằng, chỉ có điều làm theo thì vất vả vô cùng.
 
-Có bốn người sẵn sàng nhảy: Alice, Oliver, giáo sư Abel và chính cô lau gương. Mỗi đội có nhiều nhất hai người. Cứ một đội có thể lập được thì có một tấm thẻ, kể cả đội không có ai, vì cô lau gương đã đếm thì không bỏ sót thứ gì. Luật như sau:
+Có bốn người sẵn sàng nhảy: Alice, Oliver, giáo sư Abel và chính cô lau gương. Mỗi đội có nhiều nhất hai người. Mỗi đội có thể lập được ứng với một tấm thẻ, kể cả đội không có ai, vì cô lau gương đã đếm thì không bỏ sót thứ gì. Lúc đầu trong xô có sẵn hai mươi đồng xu, để có tiền mà trả. Luật như sau:
 
 | Tấm thẻ | Phải làm gì |
 |---|---|
 | Đội có số người chẵn, tức là 0 hoặc 2 | bỏ một đồng xu vào xô |
 | Đội có số người lẻ, tức là 1 | lấy một đồng xu trong xô ra |
 
-**Khi tất cả các thẻ đã xong phần mình, trong xô còn bao nhiêu đồng xu, và đó là xu của những thẻ nào?**
+**Khi tất cả các thẻ đã xong phần mình, trong xô có thêm bao nhiêu đồng xu so với lúc đầu, và những thẻ nào đã mang chúng đến?**
 
 ![Hình 1. Mười một tấm thẻ. A là Alice, O là Oliver, G là giáo sư, C là cô lau gương. Khung đậm nghĩa là thẻ ấy phải nộp xu.](figs/01-vi.svg)
 
-Thẻ trống được tính là chẵn, vì 0 bằng hai lần 0. Có một thẻ trống, bốn thẻ một người, sáu thẻ hai người. Vậy nửa đầu của câu hỏi chỉ là một phép tính nhỏ: $1-4+6=3$. Nửa sau mới hay. Có bốn đồng xu đi vào rồi lại đi ra. Còn ba đồng nằm lại là do những thẻ nào bỏ vào? Bạn hãy cắt mười một mảnh giấy, viết các chữ cái lên, rồi thử ghép mỗi thẻ nộp xu với một thẻ nhận xu, sao cho còn thừa ít thẻ nhất.
+Thẻ trống được tính là chẵn, vì 0 bằng hai lần 0. Có một thẻ trống, bốn thẻ một người, sáu thẻ hai người. Vậy nửa đầu của câu hỏi chỉ là một phép tính nhỏ: $1-4+6=3$. Nửa sau mới hay. Có bảy đồng xu đi vào và bốn đồng đi ra. Liệu có chỉ ra được ba tấm thẻ có xu nằm lại không? Bạn hãy cắt mười một mảnh giấy, viết các chữ cái lên, rồi thử ghép mỗi thẻ nộp xu với một thẻ nhận xu, sao cho còn thừa ít thẻ nhất.
 
 ## Người cao hơn bước ra
 
-Oliver thì muốn bỏ luôn cái xô. Theo cậu, nếu một thẻ nộp xu gặp được một thẻ nhận xu thì cứ trao thẳng tận tay. Cậu có sẵn cả cách ghép: trong mỗi đội hai người, người cao hơn bước ra khỏi sàn, và đội ấy đến gặp thẻ của người ở lại. Trong một căn phòng mà mỗi tối giáo sư va đầu vào đèn hai lần, ý ấy nghe rất có lý.
+Oliver thì muốn bỏ luôn cái xô. Theo cậu, nếu một thẻ nộp xu gặp được một thẻ nhận xu thì cứ trao thẳng tận tay. Cậu có sẵn cả cách ghép: trong mỗi đội hai người, người cao hơn bước ra khỏi sàn, và đội ấy đến gặp thẻ của người ở lại. Ai cao hơn ai thì nhìn là biết. Giáo sư mỗi tối va đầu vào đèn hai lần, kế đến là cô lau gương, rồi Oliver, còn Alice thấp nhất.
 
-Với thẻ đầu tiên, mọi việc trôi chảy. Đội Alice và Oliver đến chỗ thẻ của Alice, vì Oliver cao hơn. Sau đó là đội Alice và cô lau gương, và đội này cũng đến chỗ thẻ của Alice. Rồi đến lượt đội Alice và giáo sư.
+Với thẻ đầu tiên, mọi việc trôi chảy. Đội Alice và Oliver đến gặp thẻ của Alice, vì Oliver cao hơn. Đội Alice và cô lau gương cũng đến đó. Rồi đến lượt đội Alice và giáo sư.
 
-![Hình 2. Cách ghép của Oliver. Ba đội cùng đến chỗ thẻ của Alice, hai đội đến chỗ thẻ của Oliver, một đội đến chỗ thẻ của cô lau gương, còn thẻ của giáo sư thì không ai đến.](figs/02-vi.svg)
+![Hình 2. Cách ghép của Oliver. Ba đội cùng tìm đến thẻ của Alice, hai đội đến thẻ của Oliver, một đội đến thẻ của cô lau gương, còn thẻ của giáo sư thì không ai đến.](figs/02-vi.svg)
 
-Ba tấm thẻ nộp xu đứng trước một tấm thẻ nhỏ chỉ chìa ra một bàn tay, còn giáo sư thì chẳng ai mời. Cách ghép này chỉ được đường từ đội hai người đến đội một người. Nhưng bạn thử đi ngược lại, từ thẻ của Alice, và hỏi ai sẽ vào đứng cùng cô. Oliver, giáo sư và cô lau gương đều giơ tay. Có lối đi mà không có lối về.
+Ba tấm thẻ nộp xu đứng trước một tấm thẻ nhỏ chỉ chìa ra một bàn tay, còn giáo sư thì chẳng ai mời. Cách ghép này cho biết đường từ đội hai người sang đội một người. Nhưng bạn thử đi ngược lại, từ thẻ của Alice, và hỏi ai sẽ vào đứng cùng cô. Oliver, giáo sư và cô lau gương đều giơ tay. Có lối đi mà không có lối về.
 
 ## Có hay không có Alice
 
 Cô bé Alice cầm đúng mười một tấm thẻ ấy và chỉ hỏi mỗi thẻ một câu: trên thẻ có tên Alice không? Nếu có thì bỏ tên cô đi. Nếu không thì thêm tên cô vào.
 
-Thẻ của riêng Oliver biến thành thẻ của Alice và Oliver. Còn thẻ của Alice và Oliver biến thành thẻ của riêng Oliver. Vậy hai thẻ này là một cặp, thẻ này gọi tên thẻ kia.
+Thẻ của riêng Oliver biến thành thẻ của Alice và Oliver. Còn thẻ của Alice và Oliver biến thành thẻ của riêng Oliver. Vậy hai thẻ này là một cặp, từ thẻ này là ra thẻ kia.
 
 ::: {.verse}
 **Có và không**
@@ -45,9 +45,9 @@ Thẻ của riêng Oliver biến thành thẻ của Alice và Oliver. Còn thẻ
 | Thẻ chẳng khác chút nào.
 |
 | Bên nộp gặp bên nhận,
-| Xu trao tận tay nhau.
-| Còn ba đội lẻ bạn
-| Bỏ xu vào xô sau.
+| Xu trao tay liền tay.
+| Còn ba đội lẻ bạn,
+| Ba đồng vào xô này.
 :::
 
 ![Hình 3. Cả mười một tấm thẻ sau câu hỏi của Alice. Bốn đường nối bốn cặp. Ba tấm thẻ còn lại cần một thẻ ba người, mà thẻ ấy không có.](figs/03-vi.svg)
@@ -64,13 +64,13 @@ Thẻ của riêng Oliver biến thành thẻ của Alice và Oliver. Còn thẻ
 
 Điệu đầu tiên, Alice nhảy với tấm thẻ trống. Bạn nhảy này nhẹ bỗng, và không giẫm lên chân cô lần nào.
 
-Vì sao cách này được, còn cách để người cao hơn bước ra thì không? Câu hỏi của Alice có ba tính chất, và cả ba đều cần.
+Vì sao cách này được, còn cách để người cao hơn bước ra thì không? Oliver đã cho sáu đội đến bốn tấm thẻ. Không quy tắc nào xếp được mỗi đội một thẻ riêng, vì sáu thứ vào bốn chỗ thì phải có chỗ dùng chung. Cậu còn quên hỏi tấm thẻ trống, mà thẻ ấy cũng nộp xu. Alice thì để cả mười một tấm thẻ đi tìm bạn, và thẻ nào không tìm được thì cứ đứng một mình. Câu hỏi của cô có ba tính chất, và cả ba đều cần.
 
-- **Lối đi cũng là lối về.** Bỏ Alice ra rồi lại thêm cô vào thì được đúng tấm thẻ cũ. Vì vậy không thể có hai thẻ cùng đến chỗ một thẻ. Một quy tắc làm hai lần liên tiếp thì mọi thứ trở lại như cũ gọi là **phép đối hợp**.
+- **Lối đi cũng là lối về.** Bỏ Alice ra rồi lại thêm cô vào thì được đúng tấm thẻ cũ. Vì vậy không thể có hai thẻ cùng tìm đến một thẻ. Một quy tắc làm hai lần liên tiếp thì mọi thứ trở lại như cũ gọi là **phép đối hợp**.
 - **Dấu luôn đổi.** Thêm hay bớt một người thì chẵn thành lẻ, lẻ thành chẵn. Vì vậy trong mỗi cặp có một thẻ nộp xu và một thẻ nhận xu, cộng lại được $0$.
 - **Biết rõ ai còn thừa.** Nếu thẻ cần tìm không có trong danh sách thì tấm thẻ đứng một mình. Ở đây, đó là những đội hai người không có Alice, vì luật không cho thêm người thứ ba.
 
-Như vậy trong xô chỉ có xu của những thẻ nhảy một mình. Không kể Alice thì còn ba người, và từ ba người lập được ba đội hai người. Số 3 là từ đó mà ra, và bây giờ ta đã gặp mặt từng đội. Nếu tất cả các thẻ hỏi tên Oliver thay vì tên Alice thì những đội còn thừa sẽ khác, đó là các đội không có Oliver. Nhưng cũng sẽ là ba đội.
+Như vậy trong xô chỉ có xu của những thẻ nhảy một mình. Không kể Alice thì còn ba người, và từ ba người lập được ba đội hai người. Số 3 là từ đó mà ra. Nhưng đó là xu của ai? Nếu tất cả các thẻ hỏi tên Oliver thay vì tên Alice thì những đội còn thừa sẽ khác, đó là các đội không có Oliver, và cũng lại là ba đội. Vậy con số 3 thì cố định, còn ba đội nào thừa ra thì tùy vào câu hỏi.
 
 ## Khi đội nào cũng được vào
 
@@ -78,7 +78,7 @@ Nếu sàn nhảy rộng hơn thì cái xô sẽ ra sao? Hãy cho phép đội c
 
 ![Hình 4. Cả mười sáu tấm thẻ khi đội có bao nhiêu người cũng được. Mỗi đường trong tám đường nối một thẻ nộp xu với một thẻ nhận xu.](figs/04-vi.svg)
 
-Không ai phải nhảy một mình, và cái xô rỗng: $1-4+6-4+1=0$. Nếu đặt giới hạn khác thì những thẻ còn thừa cũng khác, nhưng bao giờ cũng cùng một loại: những đội đông nhất được phép, và trong số đó là những đội không có Alice.
+Không ai phải nhảy một mình, và trong xô vẫn đúng hai mươi đồng như lúc đầu: $1-4+6-4+1=0$. Nếu đặt giới hạn khác thì những thẻ còn thừa cũng khác, nhưng bao giờ cũng cùng một loại: những đội đã đủ số người tối đa mà không có Alice.
 
 | Mỗi đội có nhiều nhất | Tổng số xu | Ai nhảy một mình |
 |---:|---|---|
@@ -88,15 +88,15 @@ Không ai phải nhảy một mình, và cái xô rỗng: $1-4+6-4+1=0$. Nếu �
 | 3 người | $1-4+6-4=-1$ | thẻ có mọi người trừ Alice. Thẻ này nhận xu |
 | 4 người | $1-4+6-4+1=0$ | không có ai |
 
-Tối thứ bảy có mười hai người đến, và mỗi đội được có tới bốn người. Khi ấy có $1+12+66+220+495=794$ tấm thẻ. Chẳng cần bắt tất cả phải nhảy. Bốn là số chẵn nên những thẻ còn thừa phải nộp xu, và đó là các đội bốn người lập từ mười một người không phải Alice. Số đội ấy là $11\cdot10\cdot9\cdot8:24=330$. Tính theo đường dài cũng ra như vậy: $1-12+66-220+495=330$.
+Tối thứ bảy có mười hai người đến, và mỗi đội được có tới bốn người. Khi ấy có $1+12+66+220+495=794$ tấm thẻ. Chẳng cần bắt tất cả phải nhảy. Bốn là số chẵn nên những thẻ còn thừa phải nộp xu, và đó là các đội bốn người lập từ mười một người không phải Alice. Số đội ấy là $11\cdot10\cdot9\cdot8\div24=330$. Tính theo đường dài cũng ra như vậy: $1-12+66-220+495=330$.
 
 ## Nhìn lại một phép tính cũ
 
-D1 Chương 5 đã đếm người trong những danh sách chồng lên nhau: lấy tất cả các vị khách, trừ những người đội mũ, trừ những người quàng khăn, rồi cộng lại những người có cả hai. Kết quả là số khách không đội mũ cũng không quàng khăn. Nhưng vì sao làm thế lại đúng? Hãy nhìn một vị khách vừa đội mũ vừa quàng khăn. Tên ông nằm trong bốn danh sách: tất cả khách, người đội mũ, người quàng khăn, người có cả hai. Ông được đếm $1-1-1+1=0$ lần. Đó lại là điệu nhảy lúc nãy. Bốn danh sách ứng với bốn cách chọn trong những món đồ của ông, và câu hỏi bây giờ là: trong đó có mũ không? Mỗi cách chọn có mũ gặp đúng cách chọn ấy mà không có mũ. Ai có ít nhất một món thì hỏi được về món ấy, nên được đếm 0 lần. Ai không có món nào thì chỉ có tên trong danh sách tất cả khách, nên được đếm một lần.
+Chương 5 của tập D1, "Thư lạc phong bì", đã đếm người trong những danh sách chồng lên nhau: lấy tất cả các vị khách, trừ những người đội mũ, trừ những người quàng khăn, rồi cộng lại những người có cả hai. Kết quả là số khách không đội mũ cũng không quàng khăn. Đó là **nguyên lý bù trừ**. Nhưng vì sao làm thế lại đúng? Hãy nhìn một vị khách vừa đội mũ vừa quàng khăn. Tên ông nằm trong bốn danh sách: tất cả khách, người đội mũ, người quàng khăn, người có cả hai. Ông được đếm $1-1-1+1=0$ lần. Đó lại là điệu nhảy lúc nãy. Mỗi danh sách đòi một số món đồ: không đòi gì, đòi mũ, đòi khăn, hoặc đòi cả hai. Câu hỏi bây giờ là: danh sách này có đòi mũ không? Khi ấy danh sách "mũ" gặp danh sách "không đòi gì", còn danh sách "cả hai" gặp danh sách "khăn". Trong mỗi cặp, một bên được cộng và một bên bị trừ. Vậy ai có ít nhất một món thì hỏi được về món ấy, nên được đếm 0 lần. Ai không có món nào thì chỉ có tên trong danh sách tất cả khách, nên được đếm một lần.
 
 Vậy dấu hiệu của phương pháp này rất dễ thấy: dấu cộng và dấu trừ thay phiên nhau. Khi ấy hãy tìm một thay đổi nhỏ biến cộng thành trừ, trừ thành cộng, và làm lại lần nữa thì trở về như cũ. Sau đó chỉ cần đếm những gì còn thừa.
 
-Điều mà điệu nhảy không cho biết cũng dễ thấy như vậy. Có người hỏi Alice tất cả có bao nhiêu tấm thẻ. Cái xô không trả lời được. Mỗi cặp không bỏ vào xô đồng nào, nhưng vẫn là hai tấm thẻ.
+Điều mà điệu nhảy không cho biết cũng dễ thấy như vậy. Có người hỏi Alice tất cả có bao nhiêu tấm thẻ. Cái xô không trả lời được. Một cặp thẻ không bỏ vào xô đồng nào, nhưng vẫn là hai tấm thẻ.
 
 ![Hình 5. Cùng những tấm thẻ ấy, đếm hai kiểu. Có dấu thì mỗi cặp cho 0, và còn lại 3. Không có dấu thì mỗi cặp cho 2, và tổng là 11.](figs/05-vi.svg)
 
@@ -117,11 +117,11 @@ Cách ghép không làm đổi dấu cũng vô ích. Giả sử trên mỗi th�
 | Thì đừng hỏi điệu nhảy vòng vừa qua.
 :::
 
-Cô lau gương vớt ba đồng xu trong xô ra, đem mua sáu viên bi, mỗi đồng hai viên. Cô đặt bi lên khay, và chúng lăn lại gần nhau, rồi tản ra, rồi lại tụ vào. Alice và Oliver mỗi người đặt một luật cho những đống bi được phép có, và hai luật ấy chẳng có gì giống nhau. Vậy mà cả hai đếm ra cùng một số cách. Vì sao?
+Cô lau gương vớt ba đồng xu mới trong xô ra, đem mua sáu viên bi, mỗi đồng hai viên. Cô đặt bi lên khay, và chúng lăn lại gần nhau, rồi tản ra, rồi lại tụ vào. Alice và Oliver mỗi người đặt một luật cho những đống bi được phép có, và hai luật ấy chẳng có gì giống nhau. Vậy mà cả hai đếm ra cùng một số cách. Vì sao?
 
 ## Bí mật toán học
 
-> **Phép đối hợp.** Một quy tắc $t$ trên một danh sách là **phép đối hợp** nếu $t(t(x))=x$ với mọi $x$ trong danh sách. Nếu $t(x)=x$ thì $x$ đứng một mình.
+> **Phép đối hợp.** Một quy tắc $t$ trên một danh sách là **phép đối hợp** nếu $t(t(x))=x$ với mọi $x$ trong danh sách. Nếu $t(x)=x$ thì $x$ đứng một mình, và gọi là một **điểm bất động** của $t$.
 >
 > **Những cặp triệt tiêu.** Cho mỗi $x$ mang giá trị $+1$ hoặc $-1$. Nếu $t$ là phép đối hợp, và $x$ với $t(x)$ mang giá trị trái dấu mỗi khi $t(x)$ khác $x$, thì tổng tất cả các giá trị bằng tổng của riêng những phần tử đứng một mình.
 >
@@ -143,11 +143,11 @@ Cách đọc các ký hiệu: $t(x)$ là bạn nhảy của $x$. Nếu một th�
 ## Thử nghĩ xem
 
 1. Nếu các thẻ hỏi tên Oliver thay vì tên Alice thì ba thẻ nào phải nhảy một mình?
-2. Có năm người đến, và mỗi đội có nhiều nhất ba người. Trong xô có bao nhiêu xu, và dấu của kết quả nói lên điều gì?
+2. Có năm người đến, và mỗi đội có nhiều nhất ba người. Trong xô có thêm bao nhiêu xu so với lúc đầu, và dấu của kết quả nói lên điều gì?
 3. Có người cho mỗi đội gặp đội gồm tất cả những người không ở trong đội ấy. Đội có bao nhiêu người cũng được. Cách này có dùng được với bốn người không? Với ba người thì sao?
 
 ::: {.answers}
-**Lời giải.** 1. Các đội hai người không có Oliver: Alice và giáo sư, Alice và cô lau gương, giáo sư và cô lau gương. 2. Đứng một mình là các đội ba người lập từ bốn người không phải Alice, có 4 đội. Ba là số lẻ nên mỗi đội nhận một xu, và trong xô thiếu 4 đồng: $1-5+10-10=-4$. 3. Cả hai lần, làm hai lượt đều trở lại như cũ. Với bốn người, đội hai người gặp đội hai người, dấu không đổi, nên không dùng được. Với ba người, đội chẵn luôn gặp đội lẻ, và tổng bằng 0.
+**Lời giải.** 1. Các đội hai người không có Oliver: Alice và giáo sư, Alice và cô lau gương, giáo sư và cô lau gương. 2. Đứng một mình là các đội ba người lập từ bốn người không phải Alice, có 4 đội. Ba là số lẻ nên mỗi đội nhận một xu, và trong xô thiếu 4 đồng: $1-5+10-10=-4$. 3. Trong cả hai trường hợp, làm hai lượt là trở lại như cũ. Với bốn người, đội trống gặp đội bốn người, đội một người gặp đội ba người, đội hai người gặp đội hai người. Dấu không bao giờ đổi, nên không dùng được. Với ba người, đội chẵn luôn gặp đội lẻ, và tổng bằng 0.
 :::
 
 ## Ghi chú lịch sử
@@ -156,6 +156,6 @@ Cách đọc các ký hiệu: $t(x)$ là bạn nhảy của $x$. Nếu một th�
 
 *Nguồn: "Montmort's Problême du Treize", MacTutor, Đại học St Andrews. Phép tính với bốn lá bài là của chúng tôi.*
 
-**Một từ đã cũ.** Từ involution, tiếng Việt là phép đối hợp, có từ trước cách dùng của chúng ta rất lâu. Người đặt ra từ ấy là Gérard Desargues, sống từ năm 1593 đến năm 1662.
+**Một từ đã cũ.** Từ involution, tiếng Việt là phép đối hợp, xuất hiện từ rất lâu trước khi người ta dùng nó theo nghĩa này. Từ ấy có từ thời Gérard Desargues, người sống từ năm 1593 đến năm 1662.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", MacTutor, Đại học St Andrews.*
