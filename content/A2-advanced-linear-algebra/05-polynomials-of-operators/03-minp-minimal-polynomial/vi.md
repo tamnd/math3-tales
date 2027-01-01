@@ -5,7 +5,7 @@ quote: "Hộp ù im thì dọn trà. Gần như im vẫn là một tiếng kêu.
 by: "Nội quy phòng vẽ"
 ---
 
-Ở phòng vẽ, hễ hộp ù im tiếng là dọn trà, nên Oliver rất quan tâm đến sự im lặng. Hộp ù là cái hộp gỗ có dây nối tới từng mặt số. Chỉ cần một con số trước hộp khác 0 là hộp còn kêu.
+Ở phòng vẽ, hễ hộp ù im tiếng là dọn trà, nên Oliver rất quan tâm đến sự im lặng. Hộp ù là cái hộp gỗ có dây nối tới từng mặt số. Hễ còn một mặt số chưa về 0 là hộp còn kêu.
 
 Chiều hôm ấy có hai cỗ máy đặt cạnh nhau, máy nào cũng ba mặt số. Oliver nghiêng đầu đọc các số trên đường chéo chính của hai tấm biển. Bên trái là 2, 2, 3. Bên phải cũng 2, 2, 3. Thế là cậu đi đặt ấm nước lên bếp.
 
@@ -23,7 +23,7 @@ Nhưng máy bên phải vẫn kêu. Alice ngồi tính tấm biển của máy �
 
 $$\begin{gathered}(J-2I)(J-3I)=\begin{pmatrix}0&1&0\\0&0&0\\0&0&1\end{pmatrix}\begin{pmatrix}-1&1&0\\0&-1&0\\0&0&0\end{pmatrix}\\=\begin{pmatrix}0&-1&0\\0&0&0\\0&0&0\end{pmatrix}\end{gathered}$$
 
-Trong chín ô vẫn còn một ô khác 0. "Có một ô, coi như không có," Oliver nói, tay vẫn cầm ấm trà. Hộp ù thì không coi như thế.
+Trong chín ô vẫn còn một ô khác 0. "Có một ô, coi như không có," Oliver nói, tay vẫn cầm ấm trà. Nhưng chừng ấy cũng đủ cho hộp ù kêu.
 
 Alice theo dõi ba cú đẩy đơn giản nhất đi qua từng nhân tử. Cô bé viết $e_1$, $e_2$, $e_3$ cho ba cú đẩy có đúng một số 1, lần lượt ở mặt số thứ nhất, thứ hai và thứ ba.
 
@@ -40,21 +40,21 @@ Tại con số 1 nằm phía trên đường chéo chính cả. $J-2I$ không d�
 ::: {.verse}
 **Trà pha sớm**
 
-| Hộp này im bặt từ lâu,
-| Hộp kia số 1 trên đầu vẫn vang.
+| Máy này im bặt từ lâu,
+| Máy kia số 1 trên đầu vẫn vang.
 | Trà pha sớm, bánh dọn sang,
-| Còn thêm nhịp nữa, cả làng ngồi trông.
+| Hộp còn kêu mãi, trà đang nguội dần.
 :::
 
 ## Lúc nào cũng có im lặng ư?
 
-Cỗ máy nào cũng có một công thức như vậy, hay bà họa viên đã chọn sẵn hai cỗ máy dễ tính?
+Cỗ máy nào cũng có một công thức như vậy, hay bà họa viên đã chọn sẵn hai cỗ máy dễ chịu?
 
-Ma trận 3 hàng 3 cột có chín ô, vậy đó là một bộ chín số. Lấy mười ma trận $I$, $J$, $J^2$, cho đến $J^9$. Mười bộ chín số thì không thể độc lập tuyến tính. Thế nên có một tổ hợp của chúng bằng ma trận 0, mà các hệ số không cùng bằng 0. Tổ hợp ấy chính là một công thức theo $J$, và công thức ấy cho im lặng. Với $n$ mặt số cũng lý luận y như thế, chỉ cần $n^2+1$ ma trận. Truyện sau sẽ cho thấy chẳng cần nhiều đến vậy.
+Ma trận 3 hàng 3 cột có chín ô, vậy đó là một bộ chín số. Lấy mười ma trận $I$, $J$, $J^2$, cho đến $J^9$. Mười bộ chín số thì không thể độc lập tuyến tính. Thế nên có một tổ hợp của chúng bằng ma trận 0, mà các hệ số không cùng bằng 0. Các hệ số ấy là hệ số của một công thức, và thả $J$ vào chỗ $x$ thì công thức ấy cho im lặng. Với $n$ mặt số cũng lý luận y như thế, chỉ cần $n^2+1$ ma trận. Truyện sau sẽ cho thấy chẳng cần nhiều đến vậy.
 
 ![Hình 3. Chín ô mà có mười ma trận. Phải có một ma trận là tổ hợp của những ma trận đứng trước, và đó là một công thức dẫn tới im lặng.](figs/03-vi.svg)
 
-Cách đếm này cần số mặt số hữu hạn. Trên một cái kệ dài vô tận, có cỗ máy gặp công thức nào cũng cứ kêu.
+Đếm kiểu này chỉ được khi máy có hữu hạn mặt số. Trên một cái kệ dài vô tận, có cỗ máy mà ngoài công thức 0 ra, không công thức nào làm im được.
 
 Trong tất cả các công thức làm máy im lặng, hãy lấy một công thức có bậc nhỏ nhất, rồi chia cho hệ số cao nhất để hệ số ấy thành 1. Bà họa viên gọi đó là công thức ngắn nhất. Sách toán gọi là **đa thức tối tiểu** của toán tử $T$, ký hiệu $m_T$.
 
@@ -66,21 +66,21 @@ Giáo sư Abel làm đúng như ông đã chỉ ở mục 5.1. Ông đem tấm t
 
 $$x^3-7x^2+16x-12=(x-2)(x^2-5x+6)+0$$
 
-Không còn dư. Tấm thẻ của bác thợ lò chỉ là công thức ngắn nhất đi đường vòng.
+Không còn dư. Tấm thẻ của bác thợ lò chỉ là công thức ngắn nhất, nhân thêm một nhân tử thừa.
 
-Với tấm thẻ khác cũng vậy. Gọi $k$ là một công thức bất kỳ làm $T$ im lặng, đem chia cho $m_T$. Ta được $k=q\,m_T+r$, trong đó $r$ bằng 0 hoặc có bậc thấp hơn $m_T$. Bây giờ thả máy vào. $k(T)$ im, $q(T)\,m_T(T)$ cũng im vì $m_T(T)$ đã im. Vậy $r(T)$ cũng im. Nhưng $r$ lại quá ngắn: ngoài công thức 0 ra, không công thức nào ngắn hơn $m_T$ mà làm $T$ im được. Vậy $r=0$, tức là $m_T$ chia hết $k$.
+Với tấm thẻ khác cũng vậy. Gọi $k$ là một công thức bất kỳ làm $T$ im lặng, đem chia cho $m_T$. Ta được $k=q\,m_T+r$, trong đó $r$ bằng 0 hoặc có bậc thấp hơn $m_T$. Bây giờ thả máy vào. $k(T)$ im, $q(T)\,m_T(T)$ cũng im vì $m_T(T)$ đã im. Vậy $r(T)$ cũng im. Nhưng $r$ lại quá ngắn: ngoài công thức 0 ra, không công thức nào ngắn hơn $m_T$ mà làm $T$ im được. Vậy $r=0$, tức là $m_T$ là ước của $k$.
 
 ![Hình 4. Đem một tấm thẻ đã im chia cho công thức ngắn nhất. Phần dư cũng phải im mà lại ngắn hơn nữa, nên phần dư là 0.](figs/04-vi.svg)
 
-Từ đó suy ra chỉ có một công thức ngắn nhất. Giả sử có hai thì công thức này chia hết công thức kia, và ngược lại. Hai công thức cùng bậc, hệ số cao nhất đều là 1, thế thì phải bằng nhau.
+Từ đó suy ra chỉ có một công thức ngắn nhất. Giả sử có hai thì công thức này là ước của công thức kia, và ngược lại. Hai công thức cùng bậc, hệ số cao nhất đều là 1, thế thì phải bằng nhau.
 
-Nhờ vậy Alice kiểm tra được $(x-2)^2(x-3)$ có đúng là công thức ngắn nhất của $J$ hay không. Công thức ngắn nhất phải là ước của công thức này. Các ước bậc 2 là $(x-2)(x-3)$, còn sót số $-1$, và $(x-2)^2$, còn sót số 1 ở ô cuối cùng, vì $J-2I$ để nguyên $e_3$. Những ước ngắn hơn đều là ước của hai công thức này nên cũng không im được. Vậy phải đủ ba nhân tử.
+Nhờ vậy Alice kiểm tra được $(x-2)^2(x-3)$ có đúng là công thức ngắn nhất của $J$ hay không. Công thức ngắn nhất phải là ước của công thức này. Có hai ước bậc 2. Ước thứ nhất là $(x-2)(x-3)$, và khi nãy nó còn để sót số $-1$ trong ma trận. Ước thứ hai là $(x-2)^2$, và nó không dập được $e_3$, vì $J-2I$ để nguyên $e_3$. Các ước bậc 1 đều nằm trong hai ước này nên cũng không làm máy im được. Vậy phải đủ ba nhân tử.
 
 ::: {.verse}
 **Công thức ngắn nhất**
 
 | Thẻ nào dập được tiếng ù
-| Đem chia thẻ ngắn nhất, dù dài bao.
+| Chia cho thẻ ngắn, cho dù dài bao.
 | Phần dư cũng chẳng xôn xao,
 | Đã im lại ngắn, lẽ nào khác 0?
 :::
@@ -89,9 +89,11 @@ Nhờ vậy Alice kiểm tra được $(x-2)^2(x-3)$ có đúng là công thức
 
 Các nghiệm của $m_T$ chính là các trị riêng của $T$. Nếu $v$ khác vector 0 và $Tv=\lambda v$ thì $m_T(T)v=m_T(\lambda)v$, như ta đã thấy ở mục 5.2. Vế trái là vector 0, vậy $m_T(\lambda)=0$.
 
-Chiều ngược lại, hãy nhìn vào con số đã làm hỏng ấm trà. Tấm thẻ $(x-2)(x-3)$ biến $e_2$ thành $-e_1$, khác vector 0. Thêm một nhân tử $x-2$ thì $-e_1$ cũng im, nghĩa là $J(-e_1)=2\,(-e_1)$. Khi bớt một nhân tử $x-c$ khỏi công thức ngắn nhất, thứ còn sót lại là một vector riêng ứng với $c$. Bao giờ cũng phải còn sót, nếu không thì công thức ấy đã chẳng phải ngắn nhất.
+Chiều ngược lại, hãy nhìn vào con số đã làm hỏng ấm trà. Tấm thẻ $(x-2)(x-3)$ biến $e_2$ thành $-e_1$, khác vector 0. Thêm một nhân tử $x-2$ thì $-e_1$ cũng im, nghĩa là $J(-e_1)=2\,(-e_1)$, và $-e_1$ là một vector riêng ứng với 2.
 
-Nhưng công thức ngắn nhất còn biết nhiều hơn danh sách trị riêng. $D$ và $J$ có cùng các trị riêng 2 và 3, mà công thức ngắn nhất thì một bên là $(x-2)(x-3)$, một bên là $(x-2)^2(x-3)$. Đổi cơ sở kiểu gì cũng không biến được $J$ thành $D$, vì đổi cơ sở chỉ đổi tấm biển chứ không đổi công thức: nếu $p(J)=0$ thì $p(P^{-1}JP)=P^{-1}p(J)P=0$.
+Với nghiệm $c$ nào cũng làm như vậy. Bớt một nhân tử $x-c$ khỏi $m_T$. Công thức còn lại quá ngắn, không làm $T$ im được, nên có một cú đẩy $v$ mà công thức ấy biến thành một vector khác vector 0. Nhân tử $x-c$ dập được vector này, vậy đó là một vector riêng ứng với $c$.
+
+Nhưng công thức ngắn nhất còn biết nhiều hơn danh sách trị riêng. $D$ và $J$ có cùng các trị riêng 2 và 3, mà công thức ngắn nhất thì một bên là $(x-2)(x-3)$, một bên là $(x-2)^2(x-3)$. Đổi cơ sở kiểu gì cũng không biến được $J$ thành $D$, vì đổi cơ sở chỉ đổi tấm biển chứ không đổi công thức. Thử hai nhịp: trong $P^{-1}JP\,P^{-1}JP$, hai ma trận ở giữa khử nhau, còn lại $P^{-1}J^2P$. Lũy thừa nào cũng vậy, nên $p(P^{-1}JP)=P^{-1}p(J)P$ với mọi công thức $p$. Nếu $p(J)=0$ thì vế phải cũng bằng 0.
 
 ## Không cần đến tấm biển
 
@@ -103,7 +105,7 @@ Bà họa viên chẳng bao giờ tính cả tấm biển chín ô. Bà đẩy m
 | $e_2$ | $(0,1,0)$, $(1,2,0)$, $(4,4,0)$ | $(x-2)^2$ |
 | $e_3$ | $(0,0,1)$, $(0,0,3)$ | $x-3$ |
 
-Công thức làm cả cỗ máy im lặng thì phải chia hết cho cả ba công thức trên. Ngược lại, ba cú đẩy của một cơ sở đã im thì mọi tổ hợp của chúng cũng im. Vậy cần tìm công thức ngắn nhất chia hết cho cả ba, tức **bội chung nhỏ nhất** của chúng, là $(x-2)^2(x-3)$. Chỉ bằng vài lần đọc số, bà đã có công thức mà không phải mở máy.
+Gọi $k$ là một công thức làm cả cỗ máy im lặng. Vậy $k$ cũng làm $e_2$ im. Đem $k$ chia cho $(x-2)^2$ thì phần dư vẫn làm $e_2$ im, mà lại ngắn hơn công thức ngắn nhất của $e_2$, nên phần dư bằng 0. Cứ thế, cả ba công thức trong bảng đều là ước của $k$. Ngược lại, ba cú đẩy của một cơ sở đã im thì mọi tổ hợp của chúng cũng im. Vậy cần tìm công thức ngắn nhất chia hết cho cả ba, tức **bội chung nhỏ nhất** của chúng, là $(x-2)^2(x-3)$. Chỉ bằng vài lần đọc số, bà đã có công thức mà không phải mở máy.
 
 ![Hình 5. Cú đẩy vào mặt số thứ hai của J. Lần đọc thứ ba là tổ hợp của hai lần đầu, và tổ hợp ấy chính là công thức (x − 2)².](figs/05-vi.svg)
 
@@ -111,7 +113,7 @@ Công thức làm cả cỗ máy im lặng thì phải chia hết cho cả ba c�
 
 ![Hình 6. Đường tới công thức ngắn nhất.](figs/06-vi.svg)
 
-Trong không gian hữu hạn chiều, mỗi cỗ máy có đúng một công thức ngắn nhất. Mọi công thức khác làm máy im lặng đều chia hết cho công thức này, và các nghiệm của công thức ngắn nhất là các trị riêng. Số mũ của một nhân tử cho biết phải dùng nhân tử ấy mấy lần.
+Trong không gian hữu hạn chiều, mỗi cỗ máy có đúng một công thức ngắn nhất. Công thức ấy là ước của mọi công thức khác làm máy im lặng, và các nghiệm của nó là các trị riêng. Số mũ của một nhân tử cho biết phải dùng nhân tử ấy mấy lần.
 
 Oliver pha ấm trà mới, và lần này cậu đợi hộp ù im hẳn. Trong lúc chờ nước sôi, cậu làm thử một phép tính. Với mười mặt số, chứng minh kia cần đến 101 ma trận, mỗi ma trận 100 ô, mà lại chẳng cho biết nên tìm từ đâu. Có công thức nào nhìn vào tấm biển là đọc ra được ngay không?
 
@@ -121,7 +123,7 @@ Oliver pha ấm trà mới, và lần này cậu đợi hộp ù im hẳn. Trong
 >
 > **Đa thức tối tiểu.** Trong các đa thức ấy, có đúng một đa thức có bậc nhỏ nhất và hệ số cao nhất bằng 1. Đó là $m_T$.
 >
-> **Tính chia hết.** Với mọi đa thức $p$ trên $F$: $p(T)=0$ khi và chỉ khi $m_T$ chia hết $p$.
+> **Tính chia hết.** Với mọi đa thức $p$ trên $F$: $p(T)=0$ khi và chỉ khi $m_T$ là ước của $p$.
 >
 > **Nghiệm.** Một số $\lambda$ trong $F$ là nghiệm của $m_T$ khi và chỉ khi $\lambda$ là trị riêng của $T$.
 >
@@ -135,9 +137,9 @@ Viết $p(T)=0$ nghĩa là $p(T)$ đưa mọi vector về vector 0. Hai ma trậ
 | --- | --- | --- |
 | Sự tồn tại | Mười ma trận, mỗi ma trận chín ô | Yên tâm là tìm sẽ ra |
 | $m_T$ | Im lặng rồi mới uống trà | Tả một cỗ máy bằng một tấm thẻ |
-| $m_T$ chia hết $p$ | Tấm thẻ cũ của bác thợ lò | Chỉ phải thử vài công thức |
-| Số dư | Vừa im vừa quá ngắn nên bằng 0 | Bước chính của chứng minh |
-| Nghiệm | Số $-1$ còn sót là một vector riêng | Tìm trị riêng |
+| $m_T$ là ước của $p$ | Tấm thẻ cũ của bác thợ lò | Chỉ phải thử vài công thức |
+| Phần dư | Vừa im vừa quá ngắn nên bằng 0 | Bước chính của chứng minh |
+| Nghiệm | Cú $-e_1$ còn sót là một vector riêng | Tìm trị riêng |
 | Số mũ của nhân tử | $e_2$ sang $e_1$ rồi mới về 0 | Nhận ra số 1 ở phía trên đường chéo chính |
 
 ## Thử nghĩ xem
@@ -152,6 +154,6 @@ Viết $p(T)=0$ nghĩa là $p(T)$ đưa mọi vector về vector 0. Hai ma trậ
 
 ## Ghi chú lịch sử
 
-**Người đóng tàu đếm dao động.** Aleksei Krylov là kỹ sư hải quân người Nga. Năm 1898, ông được Viện Hoàng gia các kiến trúc sư hàng hải ở Anh trao huy chương vàng. Còn trong hải quân nước mình, ông từng bị khiển trách, vì trong một bài diễn văn ông kêu gọi mọi người cùng chống lại lối mòn của ngành đóng tàu. Năm 1931, ông công bố một bài báo về tần số của những dao động nhỏ. Cách quen thuộc là khai triển một định thức có chứa ẩn. Theo ông, khi có hơn năm biến thì không thể làm trực tiếp như vậy, nên phải dùng những phương pháp tránh khai triển cả định thức, và ông đưa ra một phương pháp. Đọc các mặt số sau từng nhịp của một cú đẩy cũng tránh được định thức.
+**Người đóng tàu đếm dao động.** Aleksei Krylov là kỹ sư hải quân người Nga. Năm 1898, ông được Hội Kỹ sư đóng tàu ở London trao huy chương vàng. Còn trong hải quân nước mình, ông từng bị khiển trách, vì trong một bài diễn văn ông kêu gọi mọi người cùng chống lại lối mòn của ngành đóng tàu. Năm 1931, ông công bố một bài báo về tần số của những dao động nhỏ. Cách quen thuộc là khai triển một định thức có chứa ẩn. Theo ông, khi có hơn năm biến thì không thể làm trực tiếp như vậy, nên phải dùng những phương pháp tránh khai triển cả định thức, và ông đưa ra một phương pháp. Phương pháp ấy bắt đầu từ một cú đẩy, ghi các số đọc được sau từng nhịp rồi tìm tổ hợp bằng 0, đúng như bà họa viên đã làm với $e_2$.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Aleksei Nikolaevich Krylov", MacTutor History of Mathematics Archive.*

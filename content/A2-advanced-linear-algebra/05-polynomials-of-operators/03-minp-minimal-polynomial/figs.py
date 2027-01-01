@@ -5,7 +5,7 @@ from sums import E2, TRACK, D, J
 
 TEXT = {
     'en': dict(
-        left='D', right='J', push='push', steps=['x − 2', 'x − 3', 'x − 2'], silent='silent', entries='one plate: nine entries', plates='ten plates', mix='one of them is a mixture of those before it',
+        left='D', right='J', hummer='hummer', push='push', steps=['x − 2', 'x − 3', 'x − 2'], silent='silent', entries='one plate: nine entries', plates='ten plates', mix='one of them is a mixture of those before it',
         card='silent', short='the shortest', detour='any q', rest='remainder r', restnote='silent and shorter: so 0', beat=['push', 'after 1 beat', 'after 2 beats'],
         sum='4 · (0, 1, 0) − 4 · (1, 2, 0) + (4, 4, 0) = (0, 0, 0)', recipe='x² − 4x + 4 = (x − 2)²', depend='independent', third='a mixture of the two',
         road=[('Readings', 'press the button'), ('First mixture', 'the recipe of a push'), ('All of a basis', 'common multiple'), ('Shortest recipe', 'divides all others')],
@@ -16,14 +16,14 @@ TEXT = {
                 'Three readings of the dials: 0, 1, 0, then 1, 2, 0, then 4, 4, 0, and the mixture that gives 0',
                 'Four boxes: readings, first mixture, all of a basis, shortest recipe']),
     'vi': dict(
-        left='D', right='J', push='cú đẩy', steps=['x − 2', 'x − 3', 'x − 2'], silent='im', entries='một ma trận: chín ô', plates='mười ma trận', mix='có một ma trận là tổ hợp của những ma trận đứng trước',
-        card='đã im', short='ngắn nhất', detour='q tùy ý', rest='số dư r', restnote='im mà ngắn hơn: phải bằng 0', beat=['cú đẩy', 'sau 1 nhịp', 'sau 2 nhịp'],
+        left='D', right='J', hummer='hộp ù', push='cú đẩy', steps=['x − 2', 'x − 3', 'x − 2'], silent='im', entries='một ma trận: chín ô', plates='mười ma trận', mix='có một ma trận là tổ hợp của những ma trận đứng trước',
+        card='đã im', short='ngắn nhất', detour='q tùy ý', rest='phần dư r', restnote='im mà ngắn hơn: phải bằng 0', beat=['cú đẩy', 'sau 1 nhịp', 'sau 2 nhịp'],
         sum='4 · (0, 1, 0) − 4 · (1, 2, 0) + (4, 4, 0) = (0, 0, 0)', recipe='x² − 4x + 4 = (x − 2)²', depend='độc lập tuyến tính', third='tổ hợp của hai cột trước',
-        road=[('Đọc mặt số', 'chỉ cần bấm nút'), ('Tổ hợp đầu tiên', 'công thức của một cú'), ('Đủ một cơ sở', 'bội chung nhỏ nhất'), ('Ngắn nhất', 'chia hết mọi cái khác')],
+        road=[('Đọc mặt số', 'chỉ cần bấm nút'), ('Tổ hợp đầu tiên', 'công thức của một cú đẩy'), ('Đủ một cơ sở', 'bội chung nhỏ nhất'), ('Ngắn nhất', 'là ước của mọi công thức khác')],
         titles=['Hai hộp máy trên bàn mang tấm biển D và J, một hộp ù, Alice, và Oliver cầm chiếc chuông nhỏ',
                 'Ba cú đẩy đi qua các nhân tử. Trong D cả ba im sau hai nhân tử, trong J cú thứ hai cần thêm nhân tử thứ ba',
                 'Một ma trận chín ô, và mười ma trận nhỏ từ I đến J mũ chín',
-                'Một tấm thẻ dài đã im, cắt thành q lần công thức ngắn nhất và một số dư phải bằng 0',
+                'Một tấm thẻ dài đã im, cắt thành q lần công thức ngắn nhất và một phần dư phải bằng 0',
                 'Ba lần đọc mặt số: 0, 1, 0, rồi 1, 2, 0, rồi 4, 4, 0, và tổ hợp cho ra 0',
                 'Bốn ô: đọc mặt số, tổ hợp đầu tiên, đủ một cơ sở, công thức ngắn nhất']),
 }
@@ -40,6 +40,7 @@ def scene(t, num):
         s.text(x + 95, 120, name, size=18, bold=True)
         s.matrix(x + 22, 134, m, 44, 32, fill=lambda i, j, m=m: (ORANGE, .5) if m[i][j] == 1 else ((BLUE, .3) if m[i][j] else (BLUE, .07)))
     s.rect(330, 218, 40, 44, '#8a6a48', INK, 1.5, 4)
+    s.text(350, 208, t['hummer'], size=14)
     for k in range(3):
         s.line(338, 228 + 9 * k, 362, 228 + 9 * k, SAND, 2)
     s.add(kit.person('alice', 60, 340, 1.0, 1))
@@ -75,7 +76,7 @@ def tracks(t, num):
 
 def count(t, num):
     s = Sheet(700, 280)
-    s.matrix(60, 60, [[1, 2, 3], [4, 5, 6], [7, 8, 9]], 42, 36, fill=lambda i, j: (ORANGE, .3))
+    s.matrix(60, 60, ['abc', 'def', 'ghi'], 42, 36, fill=lambda i, j: (ORANGE, .3))
     s.text(130, 34, t['entries'], size=16, bold=True)
     s.text(480, 34, t['plates'], size=16, bold=True)
     names = ['I', 'J'] + [f'J{c}' for c in '²³⁴⁵⁶⁷⁸⁹']
@@ -90,7 +91,9 @@ def cut(t, num):
     s = Sheet(700, 270)
     s.cell(60, 50, 580, 50, 'k', GREY, .3, bold=True)
     s.text(350, 36, t['card'], size=15)
-    s.cell(60, 130, 470, 50, 'q · m', BLUE, .25, bold=True)
+    s.cell(60, 130, 470, 50, '', BLUE, .25)
+    s.text(292, 161, 'q · m', bold=True)
+    s.text(314, 165, 'T', at='start', size=11, bold=True)
     s.cell(536, 130, 104, 50, 'r', ORANGE, .4, bold=True)
     s.text(295, 204, t['card'], size=15)
     s.text(588, 204, t['rest'], size=15)

@@ -23,7 +23,7 @@ But the machine on the right was still humming. Alice computed its plate:
 
 $$\begin{gathered}(J-2I)(J-3I)=\begin{pmatrix}0&1&0\\0&0&0\\0&0&1\end{pmatrix}\begin{pmatrix}-1&1&0\\0&-1&0\\0&0&0\end{pmatrix}\\=\begin{pmatrix}0&-1&0\\0&0&0\\0&0&0\end{pmatrix}\end{gathered}$$
 
-One entry of nine was left. "That one hardly counts," said Oliver, with the teapot in his hand. The hummer thought otherwise.
+One entry of nine was left. "That one hardly counts," said Oliver, with the teapot in his hand. But it was enough for the hummer.
 
 Alice followed the three simplest pushes through the factors. She wrote $e_1$, $e_2$, $e_3$ for the pushes with a single 1 on the first, second and third dial.
 
@@ -42,15 +42,15 @@ The 1 above the diagonal is to blame. $J-2I$ does not silence $e_2$, it moves it
 
 | The box at left fell still at two.
 | "The same three numbers! Tea!" he said.
-| The box at right was not yet through:
-| It had one small one overhead.
+| The box at right was not yet through
+| And hummed while Oliver cut bread.
 :::
 
 ## Is there always a silence?
 
 Does each machine have such a recipe, or did the draughtswoman choose two kind ones?
 
-A plate of 3 by 3 has nine entries, so it is a list of nine numbers. Take the ten plates $I$, $J$, $J^2$, up to $J^9$. Ten lists of nine numbers are never independent. So there is a mixture of them that gives the plate of zeros, and not all numbers in it are 0. This mixture is a recipe in $J$, and it gives silence. It works in the same way for $n$ dials, with $n^2+1$ plates. In the next tale we shall see that far fewer are enough.
+A plate of 3 by 3 has nine entries, so it is a list of nine numbers. Take the ten plates $I$, $J$, $J^2$, up to $J^9$. Ten lists of nine numbers are never independent. So there is a mixture of them that gives the plate of zeros, and not all numbers in it are 0. The numbers in this mixture are the coefficients of a recipe, and with $J$ in the place of $x$ it gives silence. It works in the same way for $n$ dials, with $n^2+1$ plates. In the next tale we shall see that far fewer are enough.
 
 ![Figure 3. Nine entries and ten plates. One of the plates must be a mixture of those before it, and this is a recipe that ends in silence.](figs/03-en.svg)
 
@@ -74,24 +74,26 @@ It is always so. Let $k$ be any recipe that silences $T$, and divide it by $m_T$
 
 It also follows that there is only one shortest recipe. If there were two, each would divide the other. They would have the same degree, both would begin with 1 times the highest power, and so they would be equal.
 
-With this Alice could check whether $(x-2)^2(x-3)$ is the shortest recipe of $J$. The shortest one must divide it. The factors of degree 2 are $(x-2)(x-3)$, which leaves $-1$, and $(x-2)^2$, which leaves a 1 in the last place, because $J-2I$ leaves $e_3$ as it is. Shorter ones divide these two and hum as well. So three factors are needed.
+With this Alice could check whether $(x-2)^2(x-3)$ is the shortest recipe of $J$. The shortest one must divide it. There are two factors of degree 2. The first is $(x-2)(x-3)$, and it left a $-1$ in the plate. The second is $(x-2)^2$, and it does not silence $e_3$, because $J-2I$ leaves $e_3$ as it is. The factors of degree 1 are contained in these two, so they do not give silence either. All three factors are needed.
 
 ::: {.verse}
 **The Shortest One**
 
 | Take any card that stops the hum,
 | Divide it by the shortest one.
-| Is something left? That must keep mum,
-| And shorter still. So there is none.
+| The rest, if any, strikes it dumb
+| And would be shorter. There is none.
 :::
 
 ## What the shortest recipe knows
 
 The roots of $m_T$ are the eigenvalues of $T$. If $v$ is not 0 and $Tv=\lambda v$, then $m_T(T)v=m_T(\lambda)v$, as we saw in 5.2. This is 0, so $m_T(\lambda)=0$.
 
-The other way round, look at the entry that spoiled the tea. The card $(x-2)(x-3)$ makes $-e_1$ of $e_2$, which is not 0. One more factor $x-2$ silences it, so $J(-e_1)=2\,(-e_1)$. What is left when one takes a factor $x-c$ out of the shortest recipe is an eigenvector for $c$. Something is always left, or the recipe would not be the shortest.
+The other way round, look at the entry that spoiled the tea. The card $(x-2)(x-3)$ makes $-e_1$ of $e_2$, which is not 0. One more factor $x-2$ silences it, so $J(-e_1)=2\,(-e_1)$, and $-e_1$ is an eigenvector for 2.
 
-But the shortest recipe knows more than the list of the eigenvalues. $D$ and $J$ have the same eigenvalues 2 and 3, and their shortest recipes are $(x-2)(x-3)$ and $(x-2)^2(x-3)$. No change of basis can make $D$ out of $J$, because it changes the plate and leaves the recipe as it is: if $p(J)=0$, then $p(P^{-1}JP)=P^{-1}p(J)P=0$.
+It works in this way for each root $c$. Take one factor $x-c$ out of $m_T$. The recipe that remains is too short to silence $T$, so there is a push $v$ of which it makes something that is not 0. The factor $x-c$ silences this something, and so it is an eigenvector for $c$.
+
+But the shortest recipe knows more than the list of the eigenvalues. $D$ and $J$ have the same eigenvalues 2 and 3, and their shortest recipes are $(x-2)(x-3)$ and $(x-2)^2(x-3)$. No change of basis can make $D$ out of $J$, because it changes the plate and leaves the recipe as it is. Look at two beats: in $P^{-1}JP\,P^{-1}JP$ the two in the middle cancel, and $P^{-1}J^2P$ is left. It is the same for each power, so $p(P^{-1}JP)=P^{-1}p(J)P$ for each recipe $p$. If $p(J)=0$, this is 0 too.
 
 ## Without any plate
 
@@ -103,7 +105,7 @@ The draughtswoman never computes a plate of nine entries. She gives a push and w
 | $e_2$ | $(0,1,0)$, $(1,2,0)$, $(4,4,0)$ | $(x-2)^2$ |
 | $e_3$ | $(0,0,1)$, $(0,0,3)$ | $x-3$ |
 
-A recipe that silences the machine must contain all three, and if it silences the three pushes of a basis, it silences each mixture. So one needs the shortest recipe in which all three are contained, their **least common multiple** $(x-2)^2(x-3)$. She has the recipe from a few readings and has not opened the box.
+Let $k$ silence the whole machine. Then it also silences $e_2$. Divide $k$ by $(x-2)^2$: the remainder silences $e_2$ and is shorter than the shortest recipe of $e_2$, so it is 0. In this way all three recipes of the table are factors of $k$. And a recipe that silences the three pushes of a basis silences each mixture of them. So one needs the shortest recipe in which all three are contained, their **least common multiple** $(x-2)^2(x-3)$. She has the recipe from a few readings and has not opened the box.
 
 ![Figure 5. The push on the second dial of J. The third reading is a mixture of the first two, and this mixture is the recipe (x − 2)².](figs/05-en.svg)
 
@@ -137,7 +139,7 @@ The notation $p(T)=0$ means that $p(T)$ is the operator that sends each vector t
 | $m_T$ | Silence, and then tea | Describe a machine by one card |
 | $m_T$ divides $p$ | The stoker's old card | Test only a few recipes |
 | Remainder | Silent and too short, so 0 | The step in the proof |
-| Roots | The $-1$ that was left is an eigenvector | Find eigenvalues |
+| Roots | The push $-e_1$ that was left is an eigenvector | Find eigenvalues |
 | A power of a factor | $e_2$ goes to $e_1$ and then to 0 | See the 1 above the diagonal |
 
 ## Think about it
@@ -152,6 +154,6 @@ The notation $p(T)=0$ means that $p(T)$ is the operator that sends each vector t
 
 ## History notes
 
-**A shipbuilder counts swings.** Aleksei Krylov was a Russian naval engineer. In 1898 he received the gold medal of the Royal Institution of Naval Architects. As a naval officer he was once reprimanded, because in a speech he had asked the others to join his fight against "the rut in shipbuilding". In 1931 he published a paper on the frequencies of small oscillations. The usual way was to write out a determinant with an unknown in it. For more than five variables, he said, this was completely unrealizable in a direct way. So one should use methods that avoid the full determinant, and he gave one. The readings of a single push avoid it too.
+**A shipbuilder counts swings.** Aleksei Krylov was a Russian naval engineer. In 1898 he received the gold medal of the Institution of Naval Architects in London. As a naval officer he was once reprimanded, because in a speech he had asked the others to join his fight against "the rut in shipbuilding". In 1931 he published a paper on the frequencies of small oscillations. The usual way was to write out a determinant with an unknown in it. For more than five variables, he said, this was completely unrealizable in a direct way. So one should use methods that avoid the full determinant, and he gave one. It starts with one push, notes the readings beat after beat and looks for the mixture that gives 0, as the draughtswoman did with $e_2$.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Aleksei Nikolaevich Krylov", MacTutor History of Mathematics Archive.*
